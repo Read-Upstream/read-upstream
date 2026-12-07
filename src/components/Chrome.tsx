@@ -1,0 +1,44 @@
+import Link from "next/link";
+import { Mark } from "./Mark";
+import { SITE } from "@/lib/site";
+
+export function Header() {
+  return (
+    <header className="border-b border-rule">
+      <div className="mx-auto flex max-w-5xl items-center justify-between gap-4 px-4 py-3">
+        <Link href="/" className="flex items-center gap-2 no-underline" aria-label="Read Upstream, home">
+          <Mark size={36} />
+          <span className="serif text-xl text-ink">Read Upstream</span>
+        </Link>
+        <nav className="flex items-center gap-4 text-sm font-semibold">
+          <Link href="/lists" className="text-ink hover:underline">Book lists</Link>
+          <Link href="/about" className="text-ink hover:underline">About</Link>
+        </nav>
+      </div>
+    </header>
+  );
+}
+
+export function Footer() {
+  return (
+    <footer className="mt-12 bg-ink text-paper">
+      <div className="mx-auto grid max-w-5xl gap-6 px-4 py-10 sm:grid-cols-[auto_1fr] sm:items-start">
+        <Mark size={48} onInk />
+        <div className="space-y-2 text-sm leading-relaxed">
+          <p className="serif text-lg text-paper">Read Upstream</p>
+          <p>{SITE.mission}</p>
+          <p>
+            A program of the {SITE.foundation}. Free forever, no ads, no affiliate links.{" "}
+            <a href={SITE.repo} className="text-paper underline">Open source</a>: code under Apache-2.0, content under CC BY 4.0.
+          </p>
+          <p className="flex flex-wrap gap-x-4 gap-y-1">
+            <Link href="/start" className="text-paper underline">Start a chapter</Link>
+            <Link href="/lists" className="text-paper underline">Book lists</Link>
+            <Link href="/c/provo-dads" className="text-paper underline">Provo chapter</Link>
+            <Link href="/about" className="text-paper underline">About</Link>
+          </p>
+        </div>
+      </div>
+    </footer>
+  );
+}

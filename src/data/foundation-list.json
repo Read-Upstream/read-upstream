@@ -1,0 +1,461 @@
+{
+ "id": "21cpf",
+ "name": "Books on the Trends Facing Kids",
+ "by": "21st Century Parenting Foundation",
+ "url": null,
+ "note": "For each trend working against kids today, three to five of the strongest books, from more than one camp, including the strongest dissent. Two trends (girls, and boys adrift) are still being researched.",
+ "books": [
+  {
+   "t": "Career and Family",
+   "a": "Claudia Goldin",
+   "y": 2021,
+   "topic": "Culture, women and kids",
+   "hours": 9.4
+  },
+  {
+   "t": "The Case Against the Sexual Revolution",
+   "a": "Louise Perry",
+   "y": 2022,
+   "topic": "Culture, women and kids",
+   "hours": 6.1
+  },
+  {
+   "t": "Feminism Against Progress",
+   "a": "Mary Harrington",
+   "y": 2023,
+   "topic": "Culture, women and kids",
+   "hours": 6.5
+  },
+  {
+   "t": "Cheap Sex",
+   "a": "Mark Regnerus",
+   "y": 2017,
+   "topic": "Culture, women and kids",
+   "hours": 10.0
+  },
+  {
+   "t": "The Second Shift",
+   "a": "Arlie Hochschild",
+   "y": 1989,
+   "topic": "Culture, women and kids",
+   "hours": 11.0
+  },
+  {
+   "t": "After the Spike",
+   "a": "Dean Spears & Michael Geruso",
+   "y": 2025,
+   "topic": "The birth rate",
+   "hours": 9.3
+  },
+  {
+   "t": "Hannah's Children",
+   "a": "Catherine Pakaluk",
+   "y": 2024,
+   "topic": "The birth rate",
+   "hours": 10.1
+  },
+  {
+   "t": "Empty Planet",
+   "a": "Darrell Bricker & John Ibbitson",
+   "y": 2019,
+   "topic": "The birth rate",
+   "hours": 8.7
+  },
+  {
+   "t": "The Human Tide",
+   "a": "Paul Morland",
+   "y": 2019,
+   "topic": "The birth rate",
+   "hours": 10.7
+  },
+  {
+   "t": "8 Billion and Counting",
+   "a": "Jennifer Sciubba",
+   "y": 2022,
+   "topic": "The birth rate",
+   "hours": 7.9
+  },
+  {
+   "t": "The Two-Parent Privilege",
+   "a": "Melissa Kearney",
+   "y": 2023,
+   "topic": "Fatherlessness and marriage",
+   "hours": 7.1
+  },
+  {
+   "t": "Get Married",
+   "a": "Brad Wilcox",
+   "y": 2024,
+   "topic": "Fatherlessness and marriage",
+   "hours": 9.3
+  },
+  {
+   "t": "Coming Apart",
+   "a": "Charles Murray",
+   "y": 2012,
+   "topic": "Fatherlessness and marriage",
+   "hours": 12.4
+  },
+  {
+   "t": "Our Kids",
+   "a": "Robert Putnam",
+   "y": 2015,
+   "topic": "Fatherlessness and marriage",
+   "hours": 10.3
+  },
+  {
+   "t": "Marriage, a History",
+   "a": "Stephanie Coontz",
+   "y": 2005,
+   "topic": "Fatherlessness and marriage",
+   "hours": 15.5
+  },
+  {
+   "t": "Of Boys and Men",
+   "a": "Richard Reeves",
+   "y": 2022,
+   "topic": "Boys falling behind",
+   "hours": 6.9
+  },
+  {
+   "t": "The War Against Boys",
+   "a": "Christina Hoff Sommers",
+   "y": 2000,
+   "topic": "Boys falling behind",
+   "hours": 7.4
+  },
+  {
+   "t": "Men Without Work",
+   "a": "Nicholas Eberstadt",
+   "y": 2016,
+   "topic": "Boys falling behind",
+   "hours": 3.8
+  },
+  {
+   "t": "The Boy Crisis",
+   "a": "Warren Farrell & John Gray",
+   "y": 2018,
+   "topic": "Boys falling behind",
+   "hours": 15.2
+  },
+  {
+   "t": "Angry White Men",
+   "a": "Michael Kimmel",
+   "y": 2013,
+   "topic": "Boys falling behind",
+   "hours": 12.8
+  },
+  {
+   "t": "How Countries Go Broke",
+   "a": "Ray Dalio",
+   "y": 2025,
+   "topic": "The national debt",
+   "hours": 10.0
+  },
+  {
+   "t": "This Time Is Different",
+   "a": "Carmen Reinhart & Kenneth Rogoff",
+   "y": 2009,
+   "topic": "The national debt",
+   "hours": 8.9
+  },
+  {
+   "t": "The Clash of Generations",
+   "a": "Laurence Kotlikoff & Scott Burns",
+   "y": 2012,
+   "topic": "The national debt"
+  },
+  {
+   "t": "The Theft of a Decade",
+   "a": "Joseph Sternberg",
+   "y": 2019,
+   "topic": "The national debt",
+   "hours": 9.8
+  },
+  {
+   "t": "The Deficit Myth",
+   "a": "Stephanie Kelton",
+   "y": 2020,
+   "topic": "The national debt",
+   "hours": 10.9
+  },
+  {
+   "t": "Power and Progress",
+   "a": "Daron Acemoglu & Simon Johnson",
+   "y": 2023,
+   "topic": "AI and the entry-level rungs",
+   "hours": 15.8
+  },
+  {
+   "t": "The Technology Trap",
+   "a": "Carl Benedikt Frey",
+   "y": 2019,
+   "topic": "AI and the entry-level rungs",
+   "hours": 15.5
+  },
+  {
+   "t": "A World Without Work",
+   "a": "Daniel Susskind",
+   "y": 2020,
+   "topic": "AI and the entry-level rungs",
+   "hours": 9.9
+  },
+  {
+   "t": "AI Snake Oil",
+   "a": "Arvind Narayanan & Sayash Kapoor",
+   "y": 2024,
+   "topic": "AI and the entry-level rungs",
+   "hours": 10.5
+  },
+  {
+   "t": "Shop Class as Soulcraft",
+   "a": "Matthew Crawford",
+   "y": 2009,
+   "topic": "AI and the entry-level rungs",
+   "hours": 6.6
+  },
+  {
+   "t": "The Anxious Generation",
+   "a": "Jonathan Haidt",
+   "y": 2024,
+   "topic": "Screens and the phone-based childhood",
+   "hours": 10.5
+  },
+  {
+   "t": "iGen",
+   "a": "Jean Twenge",
+   "y": 2017,
+   "topic": "Screens and the phone-based childhood",
+   "hours": 9.9
+  },
+  {
+   "t": "Glow Kids",
+   "a": "Nicholas Kardaras",
+   "y": 2016,
+   "topic": "Screens and the phone-based childhood",
+   "hours": 11.1
+  },
+  {
+   "t": "Unlocked",
+   "a": "Pete Etchells",
+   "y": 2024,
+   "topic": "Screens and the phone-based childhood",
+   "hours": 9.5
+  },
+  {
+   "t": "It's Complicated",
+   "a": "danah boyd",
+   "y": 2014,
+   "topic": "Screens and the phone-based childhood",
+   "hours": 8.4
+  },
+  {
+   "t": "The New Dark Ages",
+   "a": "James Marriott",
+   "y": 2026,
+   "topic": "Screens and the phone-based childhood",
+   "hours": 4.4
+  },
+  {
+   "t": "Dopamine Nation",
+   "a": "Anna Lembke",
+   "y": 2021,
+   "topic": "Online addictions",
+   "hours": 6.2
+  },
+  {
+   "t": "Addiction by Design",
+   "a": "Natasha Dow Schüll",
+   "y": 2012,
+   "topic": "Online addictions",
+   "hours": 14.5
+  },
+  {
+   "t": "Everybody Loses",
+   "a": "Danny Funt",
+   "y": 2025,
+   "topic": "Online addictions",
+   "hours": 10.1
+  },
+  {
+   "t": "Your Brain on Porn",
+   "a": "Gary Wilson",
+   "y": 2014,
+   "topic": "Online addictions",
+   "hours": 5.4
+  },
+  {
+   "t": "The Myth of Sex Addiction",
+   "a": "David Ley",
+   "y": 2012,
+   "topic": "Online addictions"
+  },
+  {
+   "t": "Free to Learn",
+   "a": "Peter Gray",
+   "y": 2013,
+   "topic": "Free play and independence",
+   "hours": 10.0
+  },
+  {
+   "t": "Free-Range Kids",
+   "a": "Lenore Skenazy",
+   "y": 2009,
+   "topic": "Free play and independence",
+   "hours": 9.2
+  },
+  {
+   "t": "The Coddling of the American Mind",
+   "a": "Greg Lukianoff & Jonathan Haidt",
+   "y": 2018,
+   "topic": "Free play and independence",
+   "hours": 10.1
+  },
+  {
+   "t": "How to Raise an Adult",
+   "a": "Julie Lythcott-Haims",
+   "y": 2015,
+   "topic": "Free play and independence",
+   "hours": 12.5
+  },
+  {
+   "t": "10 to 25",
+   "a": "David Yeager",
+   "y": 2024,
+   "topic": "Free play and independence",
+   "hours": 12.7
+  },
+  {
+   "t": "Arbitrary Lines",
+   "a": "M. Nolan Gray",
+   "y": 2022,
+   "topic": "Housing costs",
+   "hours": 7.1
+  },
+  {
+   "t": "Triumph of the City",
+   "a": "Edward Glaeser",
+   "y": 2011,
+   "topic": "Housing costs",
+   "hours": 12.5
+  },
+  {
+   "t": "The Land Trap",
+   "a": "Mike Bird",
+   "y": 2025,
+   "topic": "Housing costs",
+   "hours": 9.2
+  },
+  {
+   "t": "Golden Gates",
+   "a": "Conor Dougherty",
+   "y": 2020,
+   "topic": "Housing costs",
+   "hours": 8.3
+  },
+  {
+   "t": "Capital City",
+   "a": "Samuel Stein",
+   "y": 2019,
+   "topic": "Housing costs",
+   "hours": 5.5
+  },
+  {
+   "t": "Bowling Alone",
+   "a": "Robert Putnam",
+   "y": 2000,
+   "topic": "Thinning institutions and trust",
+   "hours": 18.9
+  },
+  {
+   "t": "A Time to Build",
+   "a": "Yuval Levin",
+   "y": 2020,
+   "topic": "Thinning institutions and trust",
+   "hours": 6.6
+  },
+  {
+   "t": "Alienated America",
+   "a": "Timothy Carney",
+   "y": 2019,
+   "topic": "Thinning institutions and trust",
+   "hours": 10.4
+  },
+  {
+   "t": "Still Connected",
+   "a": "Claude Fischer",
+   "y": 2011,
+   "topic": "Thinning institutions and trust"
+  },
+  {
+   "t": "Mothers and Others",
+   "a": "Sarah Blaffer Hrdy",
+   "y": 2009,
+   "topic": "Kin and loneliness",
+   "hours": 11.6
+  },
+  {
+   "t": "The WEIRDest People in the World",
+   "a": "Joseph Henrich",
+   "y": 2020,
+   "topic": "Kin and loneliness",
+   "hours": 19.1
+  },
+  {
+   "t": "Loneliness",
+   "a": "John Cacioppo & William Patrick",
+   "y": 2008,
+   "topic": "Kin and loneliness",
+   "hours": 10.5
+  },
+  {
+   "t": "Them",
+   "a": "Ben Sasse",
+   "y": 2018,
+   "topic": "Kin and loneliness",
+   "hours": 9.3
+  },
+  {
+   "t": "Going Solo",
+   "a": "Eric Klinenberg",
+   "y": 2012,
+   "topic": "Kin and loneliness",
+   "hours": 8.6
+  },
+  {
+   "t": "Ultra-Processed People",
+   "a": "Chris van Tulleken",
+   "y": 2023,
+   "topic": "Kids' health",
+   "hours": 11.6
+  },
+  {
+   "t": "The Hungry Brain",
+   "a": "Stephan Guyenet",
+   "y": 2017,
+   "topic": "Kids' health",
+   "hours": 9.1
+  },
+  {
+   "t": "Why We Sleep",
+   "a": "Matthew Walker",
+   "y": 2017,
+   "topic": "Kids' health",
+   "hours": 13.9
+  },
+  {
+   "t": "Bad Therapy",
+   "a": "Abigail Shrier",
+   "y": 2024,
+   "topic": "Kids' health",
+   "hours": 8.9
+  },
+  {
+   "t": "Good Energy",
+   "a": "Casey Means & Calley Means",
+   "y": 2024,
+   "topic": "Kids' health",
+   "hours": 11.9
+  }
+ ]
+}

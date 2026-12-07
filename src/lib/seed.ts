@@ -1,0 +1,56 @@
+// Seed data for the first chapter. Used by the local dev store; the same rows
+// are in supabase/migrations/0002_seed_provo.sql for production.
+
+export const PROVO = {
+  id: "8b0c6a0e-4f6e-4d3a-9a51-2f1f6c1d0a01",
+  slug: "provo-dads",
+  name: "Dad Book Club, Provo",
+  place: "Startup Building, Provo, Utah",
+  schedule: "Saturdays at 8 PM, about once a month",
+  meeting_time: "8 PM",
+  criteria: [
+    "On Audible, 5 to 18 hours long",
+    "Fiction welcome",
+    "Outside the feed",
+    "Ties back to fatherhood or manhood",
+    "No how-to or productivity self-help",
+    "Partisan books welcome if they are the most rigorous of their kind, with balance across camps",
+  ],
+  format: [
+    "Each of us in turn rates the book, 1 to 5 whole stars, and makes his own points while the others chime in",
+    "Go round until everyone is done",
+    "Together we pick the next book and date, no vote",
+    "Fill in the record before we leave",
+  ],
+  // Local development only. Production keys are set in Supabase, never in the repo.
+  record_key: "dev-provo-key",
+};
+
+export const SEED_CHAPTERS = [PROVO];
+
+export const SEED_MEETINGS = [
+  {
+    chapter_id: PROVO.id,
+    number: 1,
+    date: "2026-11-21",
+    book_title: "The New Dark Ages",
+    book_author: "James Marriott",
+    book_cover_url: null as string | null,
+  },
+  {
+    chapter_id: PROVO.id,
+    number: 2,
+    date: "2026-12-12",
+    book_title: "How the West Won",
+    book_author: "Rodney Stark",
+    book_cover_url: "https://covers.openlibrary.org/b/id/7279432-M.jpg" as string | null,
+  },
+  {
+    chapter_id: PROVO.id,
+    number: 3,
+    date: "2027-01-02",
+    book_title: null as string | null,
+    book_author: null as string | null,
+    book_cover_url: null as string | null,
+  },
+];

@@ -1,0 +1,53 @@
+export type Chapter = {
+  id: string;
+  slug: string;
+  name: string;
+  place: string | null;
+  schedule: string | null;
+  meeting_time: string | null; // "8 PM"
+  criteria: string[];
+  format: string[];
+};
+
+export type Results = {
+  members_rated: number;
+  finished_count: number;
+  avg_stars: number | null; // only when finished_count >= 3
+};
+
+export type Notes = {
+  questions: string[];
+  who_should_read: string | null;
+  books_mentioned: string[];
+  next_book_title: string | null;
+  next_date: string | null; // YYYY-MM-DD
+  updated_at?: string | null;
+};
+
+export type Meeting = {
+  id: string;
+  chapter_id: string;
+  number: number;
+  date: string; // YYYY-MM-DD
+  book_title: string | null;
+  book_author: string | null;
+  book_cover_url: string | null;
+  notes: Notes | null;
+  results: Results;
+};
+
+export type ChapterWithMeetings = Chapter & { meetings: Meeting[] };
+
+export type RecordState = {
+  meeting: Meeting;
+  chapter: Chapter;
+  myRating: { finished: boolean; stars: number | null } | null;
+};
+
+export const NOTE_FIELDS = [
+  "questions",
+  "who_should_read",
+  "books_mentioned",
+  "next_book",
+] as const;
+export type NoteField = (typeof NOTE_FIELDS)[number];
