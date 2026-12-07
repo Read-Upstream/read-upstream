@@ -1,22 +1,19 @@
-/** The Read Upstream mark: a salmon heading upstream over an open book whose lower pages are current lines. */
+/** The Read Upstream mark: a salmon heading upstream across an open book, over a current line. */
 export function Mark({ size = 40, onInk = false, className = "" }: { size?: number; onInk?: boolean; className?: string }) {
-  const line = onInk ? "#F6F1E7" : "#1E2E3A";
-  const halo = onInk ? "#1E2E3A" : "#F6F1E7";
   return (
     <svg viewBox="0 0 64 64" width={size} height={size} className={className} aria-hidden="true">
-      <g fill="none" stroke={line} strokeWidth="3.2" strokeLinecap="round" strokeLinejoin="round">
-        <path d="M32 28 C24 22.5 14 22 5 25 V38" />
-        <path d="M32 28 C40 22.5 50 22 59 25 V38" />
-        <path d="M32 28 V39" />
-        <path d="M5 43 C13 39 21 47 32 43 S51 39 59 43" />
-        <path d="M11 51 C18 47.5 25 54.5 32 51 S46 47.5 53 51" />
-        <path d="M19 58.5 C24 56 28 61 32 58.5 S40 56 45 58.5" />
+      {!onInk && <rect width="64" height="64" rx="12" fill="#1E2E3A" />}
+      <path d="M32 20 C24 15 15 14.5 7 17 V44 C15 41.5 24 42 32 47 C40 42 49 41.5 57 44 V17 C49 14.5 40 15 32 20 Z" fill="#F6F1E7" />
+      <path d="M32 20 V46" stroke="#1E2E3A" strokeWidth="2" strokeLinecap="round" />
+      <g transform="translate(4 12)">
+        <path d="M9 13 C11 9.5 15.5 7.6 21.5 7.2 C28.5 6.8 36 8.3 41.5 11.5 L50 6.5 L48 13 L50 19 L41.5 15.5 C36 18.5 28.5 19.6 21.5 19.1 C15.5 18.7 11 16.6 9 13 Z" fill="#D9826A" />
+        <circle cx="14.6" cy="12.3" r="1.5" fill="#F6F1E7" />
       </g>
-      <g stroke={halo} strokeWidth="2.2" strokeLinejoin="round" paintOrder="stroke" fill="#D9826A">
-        <path d="M22 9.2 L27.5 3 L32.5 9.6 Z" />
-        <path d="M9 14 C11 10.5 15.5 8.6 21.5 8.2 C28.5 7.8 36 9.3 41.5 12.5 L50 7.5 L48 14 L50 20 L41.5 16.5 C36 19.5 28.5 20.6 21.5 20.1 C15.5 19.7 11 17.6 9 14 Z" />
+      <g fill="none" stroke="#7A8A92" strokeWidth="2.4" strokeLinecap="round">
+        <path d="M11 35 C16 32.5 21 37.5 27 35" />
+        <path d="M37 35 C42 32.5 47 37.5 53 35" />
       </g>
-      <circle cx="14.6" cy="13.3" r="1.4" fill={halo} />
+      <path d="M8 53 C15 50 22 56 32 53 S49 50 56 53" fill="none" stroke="#F6F1E7" strokeWidth="3" strokeLinecap="round" />
     </svg>
   );
 }
