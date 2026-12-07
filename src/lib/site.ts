@@ -1,7 +1,7 @@
 export const SITE = {
   name: "Read Upstream",
   url: "https://readupstream.org",
-  repo: "https://github.com/Read-Upstream/readupstream",
+  repo: "https://github.com/Read-Upstream/read-upstream",
   foundation: "21st Century Parenting Foundation",
   mission:
     "Everything a book club needs, free forever: good books, a simple format, and a record of what you read together.",
