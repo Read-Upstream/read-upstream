@@ -14,13 +14,14 @@ branch=$(jq -r .head.ref <<<"$pr_json")
 base=$(jq -r .base.ref <<<"$pr_json")
 
 echo "Merging $base into $branch (no-op if already up to date)"
-if ! out=$(gh api -X POST "repos/$REPO/merges" -f base="$branch" -f head="$base" 2>&1); then
-  if grep -q "409\|Merge conflict" <<<"$out"; then
-    echo "Merge conflict between $base and $branch: resolve it on the branch first"
+if ! out=$(gh api -X PUT "repos/$REPO/pulls/$PR/update-branch" 2>&1); then
+  if grep -q "no new commits" <<<"$out"; then
+    echo "Already up to date with $base"
+  elif grep -qi "conflict" <<<"$out"; then
+    echo "Merge conflict between $base and $branch: resolve it on the branch first"; exit 1
   else
-    echo "Could not merge $base into $branch: $out"
+    echo "Could not merge $base into $branch: $out"; exit 1
   fi
-  exit 1
 fi
 
 sleep 5
