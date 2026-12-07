@@ -1,0 +1,62 @@
+@import "tailwindcss";
+
+@theme {
+  --color-ink: #1e2e3a;
+  --color-paper: #f6f1e7;
+  --color-salmon: #d9826a;
+  --color-salmon-deep: #c46f57;
+  --color-stream: #7a8a92;
+  --color-muted: #4a5a64;
+  --color-card: #fffdf8;
+  --color-rule: #d8cfbd;
+  --font-serif: var(--font-newsreader), Georgia, serif;
+  --font-sans: var(--font-inter), system-ui, sans-serif;
+}
+
+html {
+  background: var(--color-paper);
+  color: var(--color-ink);
+  -webkit-text-size-adjust: 100%;
+}
+
+body {
+  font-family: var(--font-sans);
+  background: var(--color-paper);
+  color: var(--color-ink);
+}
+
+h1, h2, h3, .serif {
+  font-family: var(--font-serif);
+  font-weight: 500;
+  letter-spacing: -0.01em;
+}
+
+a { text-underline-offset: 3px; }
+
+:focus-visible {
+  outline: 3px solid var(--color-ink);
+  outline-offset: 2px;
+}
+
+input, textarea, select {
+  font-size: 16px; /* stops iOS zoom */
+}
+
+@utility btn-primary {
+  @apply inline-flex min-h-12 items-center justify-center rounded-md bg-salmon px-5 font-semibold text-ink transition-colors hover:bg-salmon-deep disabled:opacity-60;
+}
+@utility btn-secondary {
+  @apply inline-flex min-h-12 items-center justify-center rounded-md border-[1.5px] border-ink px-5 font-semibold text-ink transition-colors hover:bg-ink hover:text-paper;
+}
+@utility field {
+  @apply block min-h-12 w-full rounded-md border-[1.5px] border-stream bg-card px-3 py-2 text-ink placeholder:text-muted focus:border-ink focus:outline-none;
+}
+@utility label {
+  @apply mb-1 block text-sm font-semibold text-ink;
+}
+@utility card {
+  @apply rounded-lg border border-rule bg-card;
+}
+@utility eyebrow {
+  @apply font-sans text-xs font-semibold tracking-[0.14em] text-muted uppercase;
+}
