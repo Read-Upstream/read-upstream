@@ -1,37 +1,12 @@
 import Link from "next/link";
 import type { Metadata } from "next";
 import { InterestForm } from "@/components/InterestForm";
+import { STEPS, FORMAT, RECORD_INTRO } from "@/lib/content";
 
 export const metadata: Metadata = {
   title: "Start a chapter",
   description: "Everything you need to start a book club that swims against the current. Free forever.",
 };
-
-const STEPS = [
-  {
-    title: "Find a place and a night",
-    body: "A living room, a library room, an office after hours. Pick a regular night, about once a month, so nobody has to ask when the next one is.",
-  },
-  {
-    title: "Set your book criteria",
-    body: "A few plain rules make choosing easy. The Provo dads read books on Audible that run 5 to 18 hours, outside the feed, that tie back to fatherhood. Yours can be anything that fits your people.",
-  },
-  {
-    title: "Choose the first book",
-    body: "Use the book lists to find books that many trusted lists agree on. Give people three to four weeks to read it.",
-  },
-  {
-    title: "Invite a few people",
-    body: "Three is enough to start. Most clubs grow by each member bringing one friend.",
-  },
-];
-
-const FORMAT = [
-  "Each person in turn rates the book, 1 to 5 whole stars, and makes their own points while the others chime in.",
-  "Go round until everyone is done.",
-  "Together, pick the next book and date. No vote needed.",
-  "Fill in the record on your phones before you leave. It takes about two minutes.",
-];
 
 export default function Start() {
   return (
@@ -63,12 +38,7 @@ export default function Start() {
 
       <section id="record" className="mt-12 scroll-mt-4" aria-labelledby="record-h">
         <h2 id="record-h" className="text-2xl">The meeting record</h2>
-        <p className="mt-2">
-          At the end of the night, everyone opens the same link on their phone. Each phone answers, anonymously, whether
-          they finished the book and how many stars it gets. Together you add the two to five questions it raised, one line
-          on who should read it, any books that came up, and the next book and date. It shows on your chapter page, tied to
-          the chapter and never to anyone&rsquo;s name. The average rating appears once at least three people have finished.
-        </p>
+        <p className="mt-2">{RECORD_INTRO}</p>
         <Link href="/c/provo-dads" className="mt-3 inline-block font-semibold underline">See the Provo chapter&rsquo;s page</Link>
       </section>
 

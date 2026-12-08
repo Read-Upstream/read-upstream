@@ -44,3 +44,38 @@ export function Current({ className = "" }: { className?: string }) {
     </svg>
   );
 }
+
+/**
+ * Full-width current band for the homepage. The waves are drawn very wide and scaled by height,
+ * so any screen width shows their full height (only the sides are trimmed). The fish is its own
+ * element, centred and sized independently, so it is never clipped.
+ */
+export function CurrentBand({ className = "" }: { className?: string }) {
+  const rows = Array.from({ length: 9 }, (_, i) => i);
+  const segs = 28; // 28 x 120 = 3360 wide, enough for ultra-wide screens
+  return (
+    <div aria-hidden="true" className={`pointer-events-none relative overflow-hidden [mask-image:linear-gradient(to_bottom,transparent,black_18%,black_78%,transparent)] ${className}`}>
+      <svg viewBox="0 0 3200 180" preserveAspectRatio="xMidYMid slice" className="absolute inset-0 h-full w-full">
+        <g fill="none" stroke="#7A8A92" strokeWidth="1.4" strokeLinecap="round" vectorEffect="non-scaling-stroke">
+          {rows.map((i) => {
+            const y = 20 + i * 18;
+            const a = 6 + (i % 3) * 2;
+            const off = (i * 37) % 120;
+            let d = `M${-120 - off} ${y} c 40 ${-a} 80 ${a} 120 0`;
+            for (let s = 0; s < segs; s++) d += ` s 80 ${s % 2 ? a : -a} 120 0`;
+            return <path key={i} d={d} opacity={0.3 + (i % 4) * 0.13} vectorEffect="non-scaling-stroke" />;
+          })}
+        </g>
+      </svg>
+      <svg
+        viewBox="6 0 47 23"
+        className="absolute left-1/2 top-[34%] w-36 -translate-x-1/2 -translate-y-1/2 sm:w-48 lg:w-56"
+      >
+        <g fill="#D9826A" stroke="#F6F1E7" strokeWidth="1.2" paintOrder="stroke" strokeLinejoin="round">
+          <path d="M22 9.2 L27.5 3 L32.5 9.6 Z" />
+          <path d="M9 14 C11 10.5 15.5 8.6 21.5 8.2 C28.5 7.8 36 9.3 41.5 12.5 L50 7.5 L48 14 L50 20 L41.5 16.5 C36 19.5 28.5 20.6 21.5 20.1 C15.5 19.7 11 17.6 9 14 Z" />
+        </g>
+      </svg>
+    </div>
+  );
+}
