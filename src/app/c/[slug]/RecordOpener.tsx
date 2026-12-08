@@ -4,7 +4,7 @@ import { useState } from "react";
 import { useRouter } from "next/navigation";
 import { checkKey } from "@/app/actions";
 
-/** "Fill in tonight's record": asks for the chapter's record code, then opens the record form. */
+/** "Fill in today's record": asks for the club's record code, then opens the record form. */
 export function RecordOpener({ slug, number, label }: { slug: string; number: number; label: string }) {
   const [open, setOpen] = useState(false);
   const [key, setKey] = useState("");
@@ -30,7 +30,7 @@ export function RecordOpener({ slug, number, label }: { slug: string; number: nu
         if (await checkKey(slug, number, k)) {
           router.push(`/c/${slug}/m/${number}/record?k=${encodeURIComponent(k)}`);
         } else {
-          setError("That code didn't work. Ask your host for the chapter's record code.");
+          setError("That code didn't work. Ask your host for the club's record code.");
           setBusy(false);
         }
       }}

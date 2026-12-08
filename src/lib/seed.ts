@@ -5,6 +5,10 @@ export const PROVO = {
   id: "8b0c6a0e-4f6e-4d3a-9a51-2f1f6c1d0a01",
   slug: "provo-dads",
   name: "Dad Book Club, Provo",
+  audience: "dads" as const,
+  town: "Provo, Utah",
+  ages: null as string | null,
+  about: null as string | null,
   place: "Startup Building, Provo, Utah",
   schedule: "Saturdays at 8 PM, about once a month",
   meeting_time: "8 PM",
@@ -24,6 +28,9 @@ export const PROVO = {
   ],
   // Local development only. Production keys are set in Supabase, never in the repo.
   record_key: "dev-provo-key",
+  // sha256("dev-provo-organizer"): open /c/provo-dads/organize?k=dev-provo-organizer locally.
+  organizer_key_hash: "b0a4703f6b4aed92cc93d1cc8e72fabdff752eee531c3b4151e93fda17909f1a",
+  setup_done: true,
 };
 
 export const SEED_CHAPTERS = [PROVO];
