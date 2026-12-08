@@ -52,7 +52,7 @@ export const STATS: { figure: string; body: string; source: SourceKey; highlight
   },
   {
     figure: "9 hours",
-    body: "A day on screens, for the average member of Gen Z.",
+    body: "A day on screens, on average, for Gen Z.",
     source: "essay",
     highlight: true,
     icon: "clock",

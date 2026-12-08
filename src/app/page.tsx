@@ -2,25 +2,27 @@ import Link from "next/link";
 import type { ReactNode } from "react";
 import { HeroCurrent } from "@/components/Mark";
 import {
-  CurrentDivider,
   IconChapter,
   IconClock,
-  IconEvening,
+  IconCriteria,
   IconExample,
-  IconFormat,
   IconFriends,
+  IconGoRound,
+  IconInvite,
   IconLists,
+  IconMonthly,
   IconOpenBook,
   IconPhone,
+  IconPickNext,
+  IconPlaceTime,
+  IconRate,
   IconRecord,
 } from "@/components/Icons";
+import { ChapterPreview } from "@/components/ChapterPreview";
 import { Cover } from "@/components/Cover";
-import { MeetingHeader } from "@/components/MeetingCard";
 import { getChapters } from "@/lib/db";
-import { todayISO } from "@/lib/dates";
 import { coverFromId, coverFromIsbn } from "@/lib/covers";
-import { SITE } from "@/lib/site";
-import { STEPS, FORMAT, RECORD_INTRO, RECORD_FIELDS, CHAPTER_PAGE } from "@/lib/content";
+import { STEPS, FORMAT, RECORD_FIELDS } from "@/lib/content";
 import { BOOK, SOURCES, LEAD_QUOTE, STATS, BOOK_QUOTE, type SourceKey } from "@/data/new-dark-ages";
 import booksData from "@/data/books.json";
 
@@ -52,8 +54,8 @@ const STAT_ICON = {
   kid: IconExample,
 };
 
-const WHY_CLUB: [typeof IconEvening, string][] = [
-  [IconEvening, "One evening a month"],
+const WHY_CLUB: [typeof IconMonthly, string][] = [
+  [IconMonthly, "One time per month"],
   [IconFriends, "A few friends who hold you to it"],
   [IconExample, "Kids who see a reader at home"],
 ];
@@ -90,6 +92,32 @@ function Tool({ n, icon, title, lead, children }: { n: number; icon: ReactNode; 
   );
 }
 
+const STEP_ICONS = [IconPlaceTime, IconCriteria, IconLists, IconInvite];
+const FORMAT_ICONS = [IconRate, IconGoRound, IconPickNext, IconRecord];
+
+function StepCards({ label, items, icons }: { label: string; items: { title: string; body: string }[]; icons: (typeof IconRate)[] }) {
+  return (
+    <div>
+      <h4 className="label text-base">{label}</h4>
+      <ol className="mt-3 grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
+        {items.map((it, i) => {
+          const I = icons[i];
+          return (
+            <li key={it.title} className="card flex flex-col p-5">
+              <div className="flex items-center justify-between">
+                <I className="size-16" />
+                <span className="serif text-3xl leading-none text-salmon-deep" aria-hidden="true">{i + 1}</span>
+              </div>
+              <p className="serif mt-3 text-xl leading-tight">{it.title}</p>
+              <p className="mt-1.5 text-[0.95rem]">{it.body}</p>
+            </li>
+          );
+        })}
+      </ol>
+    </div>
+  );
+}
+
 function BookRow({ label, books }: { label: string; books: B[] }) {
   return (
     <div>
@@ -109,7 +137,7 @@ function BookRow({ label, books }: { label: string; books: B[] }) {
 
 export default async function Home() {
   const chapters = await getChapters().catch(() => []);
-  const today = todayISO();
+  const provo = chapters.find((c) => c.slug === "provo-dads") ?? null;
   const lists = booksData.lists as L[];
   const books = booksData.books as B[];
   const aud = new Map(lists.map((l) => [l.id, l.audience]));
@@ -137,8 +165,7 @@ export default async function Home() {
         </div>
       </section>
 
-      <section className="mx-auto max-w-5xl px-4 pb-12 pt-8" aria-labelledby="why">
-        <CurrentDivider className="-ml-2 mb-8" />
+      <section className="mx-auto max-w-5xl px-4 pb-12 pt-10" aria-labelledby="why">
         <p className="eyebrow">Why it matters</p>
         <h2 id="why" className="mt-2 max-w-3xl text-3xl leading-tight sm:text-5xl">
           Reading is losing to the feed, and kids are losing the most.
@@ -168,42 +195,44 @@ export default async function Home() {
           })}
         </ul>
 
-        <figure className="mt-14 border-l-4 border-salmon pl-5 sm:pl-8">
-          <blockquote className="serif max-w-3xl text-2xl leading-snug sm:text-3xl">
-            &ldquo;{LEAD_QUOTE.before}
-            <span className="text-muted">{LEAD_QUOTE.insert}</span>
-            {LEAD_QUOTE.after}&rdquo;
-          </blockquote>
-          <figcaption className="mt-3 text-sm text-muted">
-            {BOOK.author}
-            <Ref k={LEAD_QUOTE.source} />
-          </figcaption>
-        </figure>
-
-        <figure className="mt-10 max-w-3xl pl-6 sm:pl-9">
-          <blockquote className="serif text-xl leading-snug sm:text-2xl">&ldquo;{BOOK_QUOTE.text}&rdquo;</blockquote>
-          <figcaption className="mt-2 text-sm text-muted">
-            {BOOK.author},{" "}
-            <a href={BOOK.url} className="italic text-muted underline">
-              {BOOK.title}
-            </a>
-            <Ref k={BOOK_QUOTE.source} />
-          </figcaption>
-        </figure>
+        <div className="mt-14">
+          <h3 className="text-2xl sm:text-3xl">
+            From <span className="italic">{BOOK.title}</span>: Post-Literate Society
+          </h3>
+          <div className="mt-6 grid gap-8 md:grid-cols-2">
+            <figure className="border-l-4 border-salmon pl-5">
+              <blockquote className="serif text-xl leading-snug sm:text-2xl">
+                &ldquo;{LEAD_QUOTE.before}
+                <span className="text-muted">{LEAD_QUOTE.insert}</span>
+                {LEAD_QUOTE.after}&rdquo;
+              </blockquote>
+              <figcaption className="mt-3 text-sm text-muted">
+                {BOOK.author}
+                <Ref k={LEAD_QUOTE.source} />
+              </figcaption>
+            </figure>
+            <figure className="border-l-4 border-salmon pl-5">
+              <blockquote className="serif text-xl leading-snug sm:text-2xl">&ldquo;{BOOK_QUOTE.text}&rdquo;</blockquote>
+              <figcaption className="mt-3 text-sm text-muted">
+                {BOOK.author},{" "}
+                <a href={BOOK.url} className="italic text-muted underline">
+                  {BOOK.title}
+                </a>
+                <Ref k={BOOK_QUOTE.source} />
+              </figcaption>
+            </figure>
+          </div>
+        </div>
       </section>
 
       <section className="bg-card/70 py-14" aria-labelledby="why-club">
         <div className="mx-auto max-w-5xl px-4">
-          <p className="eyebrow">Why start a book club</p>
-          <h2 id="why-club" className="serif mt-2 max-w-3xl text-3xl leading-snug sm:text-4xl">
-            One evening a month swimming against the societal currents with a few friends who hold you to it. Your kids
-            will see what a reader looks like from your example.
-          </h2>
+          <h2 id="why-club" className="text-3xl sm:text-4xl">Why start a book club</h2>
           <ul className="mt-10 grid gap-6 sm:grid-cols-3">
             {WHY_CLUB.map(([I, label]) => (
-              <li key={label} className="flex items-center gap-4">
-                <I className="size-16 shrink-0" />
-                <span className="serif text-xl leading-tight">{label}</span>
+              <li key={label} className="flex items-center gap-5">
+                <I className="size-24 shrink-0" />
+                <span className="serif text-2xl leading-tight sm:text-3xl">{label}</span>
               </li>
             ))}
           </ul>
@@ -212,11 +241,10 @@ export default async function Home() {
 
       <section className="mx-auto max-w-5xl px-4 pb-4 pt-14">
         <p className="eyebrow">Our mission</p>
-        <p className="serif mt-2 max-w-3xl text-2xl leading-snug sm:text-3xl">{SITE.mission}</p>
+        <p className="serif mt-2 max-w-3xl text-3xl leading-tight sm:text-5xl">Everything a book club needs, free forever.</p>
       </section>
 
       <section className="mx-auto max-w-5xl px-4" aria-labelledby="tools">
-        <CurrentDivider className="-ml-2 my-6" />
         <h2 id="tools" className="text-3xl sm:text-4xl">Free tools to start and run a club</h2>
         <p className="mt-2 max-w-2xl text-muted">No sign-up, no subscription, no ads. Use as much or as little as your club needs.</p>
         <ol className="mt-4">
@@ -239,9 +267,9 @@ export default async function Home() {
 
           <Tool
             n={2}
-            icon={<IconFormat className="size-14" />}
+            icon={<IconGoRound className="size-14" />}
             title="A format that works"
-            lead="Four steps to get going, and one simple way to run every night after that."
+            lead="Four steps to get going, and one simple way to run every meeting after that."
           >
             <video
               className="aspect-video w-full max-w-3xl rounded-lg border border-rule bg-paper"
@@ -252,62 +280,19 @@ export default async function Home() {
               playsInline
               preload="metadata"
             />
-            <details className="mt-4 max-w-3xl">
-              <summary className="cursor-pointer font-semibold">Read the steps instead</summary>
-              <div className="mt-4 grid gap-8 sm:grid-cols-2">
-                <ol className="space-y-3">
-                  {STEPS.map((s, i) => (
-                    <li key={s.title}>
-                      <p className="font-semibold">
-                        {i + 1}. {s.title}
-                      </p>
-                      <p className="mt-0.5">{s.body}</p>
-                    </li>
-                  ))}
-                </ol>
-                <div>
-                  <p className="font-semibold">How a night runs</p>
-                  <ol className="mt-2 list-decimal space-y-2 pl-5">
-                    {FORMAT.map((f) => <li key={f}>{f}</li>)}
-                  </ol>
-                </div>
-              </div>
-            </details>
+            <div className="mt-8 space-y-8">
+              <StepCards label="Starting a book club" items={STEPS} icons={STEP_ICONS} />
+              <StepCards label="How a meeting runs" items={FORMAT} icons={FORMAT_ICONS} />
+            </div>
           </Tool>
 
           <Tool
             n={3}
             icon={<IconChapter className="size-14" />}
-            title="A page for your chapter"
+            title="A page for your book club"
             lead="One link for everything your club needs to know, so nobody has to dig through a group chat."
           >
-            <div className="grid gap-8 sm:grid-cols-2">
-              <ul className="space-y-2">
-                {CHAPTER_PAGE.map((c) => <Bullet key={c}>{c}</Bullet>)}
-              </ul>
-              {chapters.length > 0 ? (
-                <div className="space-y-4">
-                  {chapters.map((c) => {
-                    const next = c.meetings.find((m) => m.date >= today);
-                    return (
-                      <Link key={c.id} href={`/c/${c.slug}`} className="card block p-5 no-underline hover:border-ink">
-                        <p className="eyebrow">First chapter</p>
-                        <p className="serif mt-1 text-2xl text-ink">{c.name}</p>
-                        <p className="text-muted">{c.place}</p>
-                        {next && (
-                          <div className="mt-4 border-t border-rule pt-4">
-                            <p className="mb-2 text-sm font-semibold">Next meeting</p>
-                            <MeetingHeader m={next} time={c.meeting_time} />
-                          </div>
-                        )}
-                      </Link>
-                    );
-                  })}
-                </div>
-              ) : (
-                <Link href="/c/provo-dads" className="btn-secondary self-start">See the Provo chapter</Link>
-              )}
-            </div>
+            <ChapterPreview chapter={provo} />
           </Tool>
 
           <Tool
@@ -316,14 +301,11 @@ export default async function Home() {
             title="A record of every meeting"
             lead="Two minutes on your phones before you leave. No names, ever."
           >
-            <div className="grid gap-8 sm:grid-cols-2">
-              <p>{RECORD_INTRO}</p>
-              <div className="card self-start p-5">
-                <p className="label">What the record keeps</p>
-                <ul className="mt-3 space-y-2">
-                  {RECORD_FIELDS.map((f) => <Bullet key={f}>{f}</Bullet>)}
-                </ul>
-              </div>
+            <div className="card max-w-xl p-5">
+              <p className="label">What the record keeps</p>
+              <ul className="mt-3 space-y-2">
+                {RECORD_FIELDS.map((f) => <Bullet key={f}>{f}</Bullet>)}
+              </ul>
             </div>
           </Tool>
         </ol>
@@ -333,7 +315,7 @@ export default async function Home() {
         <div className="relative z-10 mx-auto max-w-5xl px-4">
           <h2 id="start-h" className="max-w-2xl text-3xl text-paper sm:text-5xl">{START_LABEL}</h2>
           <p className="mt-4 max-w-xl text-lg">
-            Three people and a book is enough. We&rsquo;ll set up your chapter page and meeting record. No cost. Completely
+            Three people and a book is enough. We&rsquo;ll set up your book club&rsquo;s page and meeting record. No cost. Completely
             free.
           </p>
           <Link href="/start" className="btn-primary mt-8">Start a book club</Link>

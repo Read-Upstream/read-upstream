@@ -102,19 +102,6 @@ export function IconLists(p: P) {
   );
 }
 
-/** A lamp over a table: one evening a month. */
-export function IconEvening(p: P) {
-  return (
-    <Svg {...p}>
-      <path d="M33 7 a8 8 0 1 0 6 13 a6.5 6.5 0 1 1 -6 -13 Z" fill={SALMON} stroke="none" />
-      <path d="M17 8 V14 M11 22 L17 14 L23 22 Z" />
-      <path d="M14 25 h6" stroke={SALMON} strokeWidth="2" />
-      <path d="M6 32 H42 M11 32 V40 M37 32 V40" />
-      <path d="M26 31 C26 28 31 27 34 28 C37 27 41 28 41 31" strokeWidth="1.3" />
-    </Svg>
-  );
-}
-
 /** Three heads around a book: a few friends. */
 export function IconFriends(p: P) {
   return (
@@ -138,25 +125,9 @@ export function IconExample(p: P) {
       <circle cx="33" cy="18" r="3.8" />
       <path d="M7 40 V27 c0 -6 4 -10 9 -10 s9 4 9 10 V40" />
       <path d="M27 40 V31 c0 -4 2.6 -7 6 -7 s6 3 6 7 V40" />
-      <path d="M11 27 l5 -2 5 2 v6 l-5 -2 -5 2 Z" fill={SALMON} stroke={SALMON} strokeWidth="1" />
-      <path d="M29.5 31 l3.5 -1.4 3.5 1.4 v4.4 l-3.5 -1.4 -3.5 1.4 Z" fill={SALMON} stroke={SALMON} strokeWidth="1" />
+      <path d="M11 25 l5 2 5 -2 v6 l-5 2 -5 -2 Z" fill={SALMON} stroke={SALMON} strokeWidth="1" />
+      <path d="M29.5 29.6 l3.5 1.4 3.5 -1.4 v4.4 l-3.5 1.4 -3.5 -1.4 Z" fill={SALMON} stroke={SALMON} strokeWidth="1" />
       <Ripples y={44} />
-    </Svg>
-  );
-}
-
-/** A format: a round table with turns. */
-export function IconFormat(p: P) {
-  return (
-    <Svg {...p}>
-      <circle cx="24" cy="24" r="9" />
-      <circle cx="24" cy="7" r="3" />
-      <circle cx="40" cy="24" r="3" />
-      <circle cx="24" cy="41" r="3" />
-      <circle cx="8" cy="24" r="3" />
-      <path d="M33 11 a17 17 0 0 1 4 5" stroke={SALMON} strokeWidth="1.8" />
-      <path d="M37 16 l.2 -3.6 -3.4 1.4" stroke={SALMON} strokeWidth="1.8" />
-      <path d="M21 23 l3 -2 3 2 v4 l-3 -2 -3 2 Z" fill={INK} stroke="none" />
     </Svg>
   );
 }
@@ -189,6 +160,136 @@ export function IconRecord(p: P) {
         />
       ))}
       <path d="M17 27 h14 M17 31 h14 M17 35 h9" stroke={STREAM} strokeWidth="1.3" />
+    </Svg>
+  );
+}
+
+/** An open book facing up (spine dipping toward the reader), centred on cx, top at y. */
+function UpBook({ cx, y, w = 7, fill = "#F6F1E7", stroke = INK }: { cx: number; y: number; w?: number; fill?: string; stroke?: string }) {
+  const h = w * 0.85;
+  const d = `M${cx} ${y + w * 0.22} C${cx - w * 0.3} ${y} ${cx - w * 0.7} ${y - w * 0.05} ${cx - w} ${y + w * 0.08} V${y + h} C${cx - w * 0.7} ${y + h - w * 0.12} ${cx - w * 0.3} ${y + h - w * 0.07} ${cx} ${y + h + w * 0.14} C${cx + w * 0.3} ${y + h - w * 0.07} ${cx + w * 0.7} ${y + h - w * 0.12} ${cx + w} ${y + h} V${y + w * 0.08} C${cx + w * 0.7} ${y - w * 0.05} ${cx + w * 0.3} ${y} ${cx} ${y + w * 0.22} Z`;
+  return (
+    <g>
+      <path d={d} fill={fill} stroke={stroke} strokeWidth="1.3" />
+      <path d={`M${cx} ${y + w * 0.22} V${y + h + w * 0.14}`} stroke={stroke} strokeWidth="1.1" />
+    </g>
+  );
+}
+
+/**
+ * People seated in a circle, seen from above, facing each other: a head toward the centre
+ * and shoulders behind it. `lit` marks one person in salmon (the one speaking).
+ */
+function Circle({ n = 5, r = 15, cx = 24, cy = 25, lit = -1 }: { n?: number; r?: number; cx?: number; cy?: number; lit?: number }) {
+  return (
+    <g>
+      <circle cx={cx} cy={cy} r={r - 5.5} fill="#FFFDF8" stroke={STREAM} strokeWidth="1.1" />
+      {Array.from({ length: n }, (_, i) => {
+        const a = -Math.PI / 2 + (i * 2 * Math.PI) / n;
+        const hx = cx + r * Math.cos(a), hy = cy + r * Math.sin(a);
+        const sr = r + 3.6, w = 0.42;
+        const x1 = cx + sr * Math.cos(a - w), y1 = cy + sr * Math.sin(a - w);
+        const x2 = cx + sr * Math.cos(a + w), y2 = cy + sr * Math.sin(a + w);
+        const on = i === lit;
+        return (
+          <g key={i}>
+            <path d={`M${x1.toFixed(2)} ${y1.toFixed(2)} A${sr} ${sr} 0 0 1 ${x2.toFixed(2)} ${y2.toFixed(2)}`} strokeWidth="2.2" stroke={on ? SALMON : INK} />
+            <circle cx={hx.toFixed(2)} cy={hy.toFixed(2)} r="2.6" fill={on ? SALMON : "#F6F1E7"} stroke={on ? SALMON : INK} />
+          </g>
+        );
+      })}
+    </g>
+  );
+}
+
+/** One time per month: people in a circle around a book, with a calendar. */
+export function IconMonthly(p: P) {
+  return (
+    <Svg {...p}>
+      <Circle n={5} r={13} cx={21} cy={27} />
+      <UpBook cx={21} y={23.5} w={5.5} />
+      <rect x="35" y="3" width="11" height="11" rx="1.5" fill="#F6F1E7" />
+      <path d="M35 6.8 h11" />
+      <text x="40.5" y="12.6" fontSize="5.5" textAnchor="middle" fill={SALMON} stroke="none" fontWeight="700">1</text>
+    </Svg>
+  );
+}
+
+/** Format, step: each person rates the book and says their piece (one person lit, stars over them). */
+export function IconRate(p: P) {
+  return (
+    <Svg {...p}>
+      <Circle n={5} r={12} cx={24} cy={29} lit={0} />
+      {[18, 24, 30].map((x) => (
+        <path key={x} d={`M${x} 3 l1 2 2.2 .3 -1.6 1.5 .4 2.2 -2 -1 -2 1 .4 -2.2 -1.6 -1.5 2.2 -.3 Z`} fill={SALMON} stroke="none" />
+      ))}
+      <UpBook cx={24} y={26} w={4.5} />
+    </Svg>
+  );
+}
+
+/** Format, step: go round the circle until everyone is done. */
+export function IconGoRound(p: P) {
+  return (
+    <Svg {...p}>
+      <Circle n={5} r={12} cx={24} cy={24} />
+      <path d="M38.5 12.5 a19 19 0 0 1 3 13" stroke={SALMON} strokeWidth="1.8" />
+      <path d="M42.6 22.6 l-1.1 3.2 -2.6 -2.3" stroke={SALMON} strokeWidth="1.8" />
+      <UpBook cx={24} y={21} w={4.5} />
+    </Svg>
+  );
+}
+
+/** Format, step: pick the next book and date together. */
+export function IconPickNext(p: P) {
+  return (
+    <Svg {...p}>
+      <rect x="6" y="9" width="17" height="17" rx="2" />
+      <path d="M6 14 h17 M11 6.5 v5 M18 6.5 v5" />
+      <rect x="15.5" y="18" width="4" height="4" fill={SALMON} stroke="none" />
+      <UpBook cx={33} y={20} w={9} fill={SALMON} />
+      <Ripples y={41} />
+    </Svg>
+  );
+}
+
+/** Start, step: a place and a time. */
+export function IconPlaceTime(p: P) {
+  return (
+    <Svg {...p}>
+      <path d="M17 41 C17 41 6 29 6 20 a11 11 0 0 1 22 0 c0 9 -11 21 -11 21 Z" />
+      <circle cx="17" cy="20" r="4" fill={SALMON} stroke="none" />
+      <circle cx="34" cy="31" r="9" fill="#F6F1E7" />
+      <path d="M34 26 V31 L37.5 33" />
+    </Svg>
+  );
+}
+
+/** Start, step: book criteria, a short checklist. */
+export function IconCriteria(p: P) {
+  return (
+    <Svg {...p}>
+      <rect x="9" y="5" width="30" height="38" rx="2" />
+      {[13, 22, 31].map((y) => (
+        <g key={y}>
+          <path d={`M14 ${y + 1.5} l2 2 4 -4.5`} stroke={SALMON} strokeWidth="2" />
+          <path d={`M24 ${y + 1} h10`} stroke={STREAM} strokeWidth="1.4" />
+        </g>
+      ))}
+    </Svg>
+  );
+}
+
+/** Start, step: invite a few people. */
+export function IconInvite(p: P) {
+  return (
+    <Svg {...p}>
+      <circle cx="17" cy="14" r="5" />
+      <path d="M7 34 c0 -7 4.5 -11 10 -11 s10 4 10 11" />
+      <circle cx="31" cy="17" r="4" />
+      <path d="M27.5 24.5 c1 -.4 2.2 -.6 3.5 -.6 c4.5 0 8 3.4 8 9.1" />
+      <circle cx="38" cy="38" r="6" fill={SALMON} stroke="none" />
+      <path d="M38 35 v6 M35 38 h6" stroke="#F6F1E7" strokeWidth="1.8" />
     </Svg>
   );
 }

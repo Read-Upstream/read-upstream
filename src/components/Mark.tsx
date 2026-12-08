@@ -56,7 +56,7 @@ export function HeroCurrent() {
       <svg
         viewBox="0 0 1000 560"
         preserveAspectRatio="xMaxYMid slice"
-        className="absolute inset-0 h-full w-full [mask-image:linear-gradient(to_right,transparent_5%,black_55%)] max-sm:opacity-60"
+        className="absolute inset-0 h-full w-full [mask-image:linear-gradient(to_bottom,transparent_62%,black_80%)] sm:[mask-image:linear-gradient(to_right,transparent_56%,black_74%)]"
       >
         <g transform="rotate(-28 760 300)" fill="none" stroke="#7A8A92" strokeLinecap="round">
           {rows.map((i) => {
@@ -67,11 +67,7 @@ export function HeroCurrent() {
             for (let s = 0; s < 22; s++) d += ` s 70 ${s % 2 ? a : -a} 105 0`;
             return <path key={i} d={d} strokeWidth={i % 4 === 1 ? 1.6 : 1.1} opacity={0.25 + (i % 4) * 0.12} />;
           })}
-          {/* flow marks: short strokes showing which way the water runs (down-left) */}
-          {[[880, 250], [980, 420], [820, 540]].map(([x, y]) => (
-            <path key={`${x}-${y}`} d={`M${x} ${y} h -46 m 10 -6 l -10 6 10 6`} strokeWidth="1.3" opacity=".5" />
-          ))}
-        </g>
+</g>
       </svg>
       <svg
         viewBox="4 0 50 24"
