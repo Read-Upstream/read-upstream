@@ -1,0 +1,158 @@
+<!-- Source for public/video/how-a-club-works.mp4. Recorded with Playwright at 1280x720 (served from a running "next start" so the site fonts load; update the CSS chunk href to the current build), call window.play(), record ~39s, then ffmpeg to H.264 mp4. -->
+<!doctype html><html><head><meta charset="utf-8">
+<link rel="stylesheet" href="/_next/static/chunks/0e_-9sda9ml4p.css">
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{width:1280px;height:720px;overflow:hidden;background:#F6F1E7;color:#1E2E3A;font-family:Inter,sans-serif}
+.serif{font-family:Newsreader,serif;font-weight:500;letter-spacing:-.01em}
+.scene{position:absolute;inset:0;opacity:0;transition:opacity .6s ease}
+.scene.on{opacity:1}
+.bg{position:absolute;inset:0}
+.wrap{position:absolute;left:110px;top:0;bottom:0;width:560px;display:flex;flex-direction:column;justify-content:center}
+.num{font-family:Newsreader,serif;color:#C46F57;font-size:64px;line-height:1}
+h1{font-family:Newsreader,serif;font-weight:500;font-size:64px;line-height:1.05;letter-spacing:-.01em}
+h2{font-family:Newsreader,serif;font-weight:500;font-size:54px;line-height:1.08;margin-top:10px;letter-spacing:-.01em}
+p.sub{font-size:26px;line-height:1.4;margin-top:22px;color:#1E2E3A;max-width:520px}
+.art{position:absolute;right:90px;top:110px;width:500px;height:500px}
+.pop{opacity:0;transform:translateY(14px) scale(.96);transition:all .55s cubic-bezier(.2,.8,.2,1)}
+.on .pop{opacity:1;transform:none}
+.d1{transition-delay:.5s}.d2{transition-delay:1s}.d3{transition-delay:1.5s}.d4{transition-delay:2s}.d5{transition-delay:2.5s}
+.line{stroke:#7A8A92;fill:none;stroke-linecap:round}
+@keyframes flow{from{transform:translateX(0)}to{transform:translateX(-210px)}}
+.flowing{animation:flow 6s linear infinite}
+@keyframes swim{0%{transform:translate(-120px,120px) rotate(-28deg) scaleX(-1)}100%{transform:translate(60px,-30px) rotate(-28deg) scaleX(-1)}}
+.swim{transform-box:fill-box;transform-origin:center;animation:swim 4.5s cubic-bezier(.3,.6,.3,1) forwards}
+.seat{fill:#FFFDF8;stroke:#1E2E3A;stroke-width:2.5}
+.seat.lit{fill:#D9826A;stroke:#1E2E3A}
+.card{background:#FFFDF8;border:1.5px solid #D8CFBD;border-radius:12px;padding:18px 22px;font-size:24px;margin-top:12px;display:flex;gap:14px;align-items:center}
+.dot{width:12px;height:12px;border-radius:99px;background:#D9826A;flex:none}
+.cover{position:absolute;width:120px;height:180px;border-radius:4px;background:#1E2E3A;color:#F6F1E7;padding:12px;font-family:Newsreader,serif;font-size:17px;line-height:1.15;box-shadow:0 6px 18px rgba(30,46,58,.18)}
+.badge{position:absolute;bottom:-14px;right:-14px;background:#D9826A;color:#1E2E3A;font:600 15px Inter;padding:5px 9px;border-radius:99px}
+</style></head><body>
+
+<!-- reusable current lines -->
+<svg width="0" height="0" style="position:absolute"><defs>
+<g id="fish"><path d="M22 9.2 L27.5 3 L32.5 9.6 Z"/><path d="M9 14 C11 10.5 15.5 8.6 21.5 8.2 C28.5 7.8 36 9.3 41.5 12.5 L50 7.5 L48 14 L50 20 L41.5 16.5 C36 19.5 28.5 20.6 21.5 20.1 C15.5 19.7 11 17.6 9 14 Z"/></g>
+</defs></svg>
+
+<!-- 0 title -->
+<section class="scene" id="s0">
+  <svg class="bg" viewBox="0 0 1280 720">
+    <g transform="rotate(-28 900 360)"><g class="flowing" id="lines0"></g></g>
+    <g transform="translate(860 330)"><g class="swim"><use href="#fish" transform="scale(4.6)" fill="#D9826A" stroke="#F6F1E7" stroke-width=".5"/></g></g>
+  </svg>
+  <div class="wrap"><p class="pop" style="font:600 18px Inter;letter-spacing:.14em;text-transform:uppercase;color:#4A5A64">Read Upstream</p>
+  <h1 class="pop d1" style="margin-top:14px">How a book club that swims upstream works</h1></div>
+</section>
+
+<!-- 1 place and night -->
+<section class="scene" id="s1">
+  <div class="wrap"><div class="num pop">1</div><h2 class="pop d1">Find a place and a night</h2>
+  <p class="sub pop d2">A living room or a library room. About once a month, on the same night, so nobody has to ask.</p></div>
+  <svg class="art" viewBox="0 0 48 48" fill="none" stroke="#1E2E3A" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round">
+    <g class="pop"><path d="M33 7 a8 8 0 1 0 6 13 a6.5 6.5 0 1 1 -6 -13 Z" fill="#D9826A" stroke="none"/></g>
+    <g class="pop d1"><path d="M17 8 V14 M11 22 L17 14 L23 22 Z"/><path d="M14 25 h6" stroke="#D9826A" stroke-width="1.6"/></g>
+    <g class="pop d2"><path d="M6 32 H42 M11 32 V40 M37 32 V40"/><path d="M26 31 C26 28 31 27 34 28 C37 27 41 28 41 31"/></g>
+  </svg>
+</section>
+
+<!-- 2 criteria -->
+<section class="scene" id="s2">
+  <div class="wrap"><div class="num pop">2</div><h2 class="pop d1">Set your book criteria</h2>
+  <p class="sub pop d2">A few plain rules make choosing easy. Yours can be anything that fits your people.</p></div>
+  <div class="art" style="display:flex;flex-direction:column;justify-content:center">
+    <p class="pop" style="font:600 16px Inter;letter-spacing:.12em;text-transform:uppercase;color:#4A5A64">For example</p>
+    <div class="card pop d1"><span class="dot"></span>5 to 18 hours on audio</div>
+    <div class="card pop d2"><span class="dot"></span>Outside the feed</div>
+    <div class="card pop d3"><span class="dot"></span>Fiction welcome</div>
+    <div class="card pop d4"><span class="dot"></span>Ties back to family life</div>
+  </div>
+</section>
+
+<!-- 3 first book -->
+<section class="scene" id="s3">
+  <div class="wrap"><div class="num pop">3</div><h2 class="pop d1">Choose the first book</h2>
+  <p class="sub pop d2">Pick from books that many trusted lists agree on. Give everyone three to four weeks to read it.</p></div>
+  <div class="art">
+    <div class="cover pop" style="left:40px;top:150px;transform:rotate(-6deg)">The Hobbit<span class="badge">5 lists</span></div>
+    <div class="cover pop d1" style="left:190px;top:110px">To Kill a Mockingbird<span class="badge">4 lists</span></div>
+    <div class="cover pop d2" style="left:340px;top:150px;transform:rotate(6deg)">Man&rsquo;s Search for Meaning<span class="badge">3 lists</span></div>
+    <svg class="pop d3" viewBox="0 0 400 60" style="position:absolute;left:30px;top:390px;width:440px"><g class="line" stroke-width="2"><path d="M0 30 q 25 -8 50 0 t 50 0 t 50 0 t 50 0 t 50 0 t 50 0 t 50 0 t 50 0"/></g><use href="#fish" transform="translate(170 18) scale(1.4)" fill="#D9826A"/></svg>
+  </div>
+</section>
+
+<!-- 4 invite -->
+<section class="scene" id="s4">
+  <div class="wrap"><div class="num pop">4</div><h2 class="pop d1">Invite a few people</h2>
+  <p class="sub pop d2">Three is enough to start. Most clubs grow by each member bringing one friend.</p></div>
+  <svg class="art" viewBox="0 0 48 48" fill="none" stroke="#1E2E3A" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round">
+    <g class="pop"><circle cx="24" cy="13" r="4.5"/><path d="M16 30 c0 -6 3.5 -9 8 -9 s8 3 8 9"/></g>
+    <g class="pop d1"><circle cx="12" cy="17" r="4.5"/><path d="M4 34 c0 -6 3.5 -9 8 -9 c2 0 3.5 .6 4.6 1.6"/></g>
+    <g class="pop d2"><circle cx="36" cy="17" r="4.5"/><path d="M44 34 c0 -6 -3.5 -9 -8 -9 c-2 0 -3.5 .6 -4.6 1.6"/></g>
+    <g class="pop d4" stroke="#D9826A"><circle cx="24" cy="38" r="3.5" stroke-dasharray="2 2"/><path d="M24 36.5 v3 M22.5 38 h3"/></g>
+  </svg>
+</section>
+
+<!-- 5 night runs -->
+<section class="scene" id="s5">
+  <div class="wrap"><p class="pop" style="font:600 18px Inter;letter-spacing:.14em;text-transform:uppercase;color:#4A5A64">How a night runs</p>
+  <h2 class="pop d1">Go round the room</h2>
+  <p class="sub pop d2">Each person rates the book, 1 to 5 stars, and makes their points while the others chime in. Go round until everyone is done.</p></div>
+  <svg class="art" viewBox="0 0 500 500">
+    <circle cx="250" cy="250" r="110" fill="#FFFDF8" stroke="#1E2E3A" stroke-width="2.5"/>
+    <g id="seats"></g>
+    <g id="stars"></g>
+  </svg>
+</section>
+
+<!-- 6 next book -->
+<section class="scene" id="s6">
+  <div class="wrap"><p class="pop" style="font:600 18px Inter;letter-spacing:.14em;text-transform:uppercase;color:#4A5A64">How a night runs</p>
+  <h2 class="pop d1">Pick the next book together</h2>
+  <p class="sub pop d2">No vote needed. Then everyone opens the record on their phone. It takes about two minutes, and it never shows anyone&rsquo;s name.</p></div>
+  <svg class="art" viewBox="0 0 48 48" fill="none" stroke="#1E2E3A" stroke-width="1" stroke-linecap="round" stroke-linejoin="round">
+    <g class="pop"><rect x="13" y="4" width="22" height="40" rx="3.5"/><path d="M21 8 h6"/></g>
+    <g class="pop d1" fill="#D9826A" stroke="#D9826A" stroke-width=".5">
+      <path d="M16.5 14 l1 2 2.2 .3 -1.6 1.5 .4 2.2 -2 -1 -2 1 .4 -2.2 -1.6 -1.5 2.2 -.3 Z"/>
+      <path d="M21 14 l1 2 2.2 .3 -1.6 1.5 .4 2.2 -2 -1 -2 1 .4 -2.2 -1.6 -1.5 2.2 -.3 Z"/>
+      <path d="M25.5 14 l1 2 2.2 .3 -1.6 1.5 .4 2.2 -2 -1 -2 1 .4 -2.2 -1.6 -1.5 2.2 -.3 Z"/>
+      <path d="M30 14 l1 2 2.2 .3 -1.6 1.5 .4 2.2 -2 -1 -2 1 .4 -2.2 -1.6 -1.5 2.2 -.3 Z" fill="none"/>
+    </g>
+    <g class="pop d2" stroke="#7A8A92"><path d="M17 25 h14 M17 29 h14"/></g>
+    <g class="pop d3"><path d="M17 34 h9" stroke="#7A8A92"/><rect x="17" y="36.5" width="14" height="4" rx="1" fill="#D9826A" stroke="none"/></g>
+  </svg>
+</section>
+
+<!-- 7 end -->
+<section class="scene" id="s7" style="background:#1E2E3A;color:#F6F1E7">
+  <svg class="bg" viewBox="0 0 1280 720"><g transform="rotate(-28 900 360)" opacity=".5"><g class="flowing" id="lines7"></g></g></svg>
+  <div class="wrap" style="width:800px"><svg class="pop" viewBox="0 0 64 64" width="96" height="96">
+    <path d="M32 20 C24 15 15 14.5 7 17 V44 C15 41.5 24 42 32 47 C40 42 49 41.5 57 44 V17 C49 14.5 40 15 32 20 Z" fill="#F6F1E7"/><path d="M32 20 V46" stroke="#1E2E3A" stroke-width="2"/>
+    <g transform="translate(4 12)"><path d="M9 13 C11 9.5 15.5 7.6 21.5 7.2 C28.5 6.8 36 8.3 41.5 11.5 L50 6.5 L48 13 L50 19 L41.5 15.5 C36 18.5 28.5 19.6 21.5 19.1 C15.5 18.7 11 16.6 9 13 Z" fill="#D9826A"/></g>
+    <path d="M8 53 C15 50 22 56 32 53 S49 50 56 53" fill="none" stroke="#F6F1E7" stroke-width="3" stroke-linecap="round"/></svg>
+  <h1 class="pop d1" style="margin-top:18px;color:#F6F1E7">Start a book club with your community.</h1>
+  <p class="sub pop d2" style="color:#F6F1E7">No cost. Completely free. readupstream.org</p></div>
+</section>
+
+<script>
+function lines(id, n, gap, color){
+  const g=document.getElementById(id); let h='';
+  for(let i=0;i<n;i++){const y=-200+i*gap, a=6+(i%3)*2, off=(i*53)%140; let d=`M${-600-off} ${y} c 35 ${-a} 70 ${a} 105 0`; for(let s=0;s<30;s++) d+=` s 70 ${s%2?a:-a} 105 0`;
+    h+=`<path d="${d}" stroke="${color}" stroke-width="${i%4==1?2:1.4}" fill="none" stroke-linecap="round" opacity="${.25+(i%4)*.12}"/>`;}
+  g.innerHTML=h;
+}
+lines('lines0',30,40,'#7A8A92'); lines('lines7',30,40,'#7A8A92');
+// seats
+const seats=document.getElementById('seats'); const stars=document.getElementById('stars'); const N=5; const R=170;
+const ratings=[4,5,3,4,5];
+for(let i=0;i<N;i++){const a=-Math.PI/2+i*2*Math.PI/N, x=250+R*Math.cos(a), y=250+R*Math.sin(a);
+  seats.innerHTML+=`<circle class="seat" id="seat${i}" cx="${x}" cy="${y}" r="30"/>`;
+  let st=''; for(let k=0;k<5;k++){const sx=x-36+k*18, sy=y+(y>250?50:-52); st+=`<text x="${sx}" y="${sy}" font-size="18" text-anchor="middle" fill="${k<ratings[i]?'#C46F57':'#D8CFBD'}">★</text>`;}
+  stars.innerHTML+=`<g id="st${i}" style="opacity:0;transition:opacity .4s">${st}</g>`;}
+const T=[0,4.5,9,13.5,18,22.5,29,34]; // scene start seconds
+window.play=()=>{
+  T.forEach((t,i)=>setTimeout(()=>{document.querySelectorAll('.scene').forEach(s=>s.classList.remove('on'));document.getElementById('s'+i).classList.add('on');},t*1000));
+  for(let i=0;i<N;i++){setTimeout(()=>{document.querySelectorAll('.seat').forEach(s=>s.classList.remove('lit'));document.getElementById('seat'+i).classList.add('lit');document.getElementById('st'+i).style.opacity=1;},(T[5]+1.6+i*0.9)*1000);}
+  setTimeout(()=>document.querySelectorAll('.seat').forEach(s=>s.classList.remove('lit')),(T[5]+1.6+N*0.9)*1000);
+};
+</script></body></html>
