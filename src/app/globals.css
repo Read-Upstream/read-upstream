@@ -23,6 +23,8 @@ body {
   font-family: var(--font-sans);
   background: var(--color-paper);
   color: var(--color-ink);
+  /* full-bleed rows use 100vw, which counts the scrollbar */
+  overflow-x: clip;
 }
 
 h1, h2, h3, .serif {

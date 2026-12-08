@@ -20,15 +20,16 @@ import {
 } from "@/components/Icons";
 import { ChapterPreview } from "@/components/ChapterPreview";
 import { Cover } from "@/components/Cover";
+import { RecordDemo } from "@/components/RecordDemo";
 import { getChapters } from "@/lib/db";
 import { coverFromId, coverFromIsbn } from "@/lib/covers";
-import { STEPS, FORMAT, RECORD_FIELDS } from "@/lib/content";
+import { STEPS, FORMAT } from "@/lib/content";
 import { BOOK, SOURCES, LEAD_QUOTE, STATS, BOOK_QUOTE, type SourceKey } from "@/data/new-dark-ages";
 import booksData from "@/data/books.json";
 
 export const dynamic = "force-dynamic";
 
-type B = { t: string; a: string; c?: number; isbn?: string; l: string[]; k?: boolean };
+type B = { t: string; a: string; c?: number; isbn?: string; l: string[]; k?: boolean; topic?: string };
 type L = { id: string; name: string; by: string; audience: string };
 
 const START_LABEL = "Start a book club with your community";
@@ -59,15 +60,6 @@ const WHY_CLUB: [typeof IconMonthly, string][] = [
   [IconFriends, "A few friends who hold you to it"],
   [IconExample, "Kids who see a reader at home"],
 ];
-
-function Bullet({ children }: { children: ReactNode }) {
-  return (
-    <li className="flex gap-3">
-      <span className="mt-2.5 size-2 shrink-0 rounded-full bg-salmon" aria-hidden="true" />
-      <span>{children}</span>
-    </li>
-  );
-}
 
 function Tool({ n, icon, title, lead, children }: { n: number; icon: ReactNode; title: string; lead: string; children: ReactNode }) {
   return (
@@ -118,16 +110,23 @@ function StepCards({ label, items, icons }: { label: string; items: { title: str
   );
 }
 
-function BookRow({ label, books }: { label: string; books: B[] }) {
+function BookRow({ label, by, books, note }: { label: string; by?: string; books: B[]; note: (b: B) => string }) {
   return (
     <div>
-      <p className="label">{label}</p>
-      <ol className="-mx-4 mt-2 flex items-end gap-4 overflow-x-auto px-4 pb-3 [scrollbar-width:thin]">
+      <p className="label">
+        {label}
+        {by && <span className="font-normal normal-case tracking-normal text-muted"> · {by}</span>}
+      </p>
+      {/* Full-bleed: the row scrolls edge to edge, but the first book lines up with the text above. */}
+      <ol className="mx-[calc(50%-50vw)] mt-2 flex gap-4 overflow-x-auto px-[calc(50vw-50%)] pb-3 [scrollbar-width:thin]">
         {books.map((b) => (
-          <li key={b.t} className="w-max shrink-0 text-sm">
-            <Cover src={coverFromId(b.c) ?? coverFromIsbn(b.isbn)} title={b.t} author={b.a} natural className="h-44 text-[10px] sm:h-52" />
-            <p className="mt-1 max-w-36 leading-tight font-semibold">{b.t}</p>
-            <p className="text-xs text-muted">On {b.l.length} lists</p>
+          <li key={b.t} className="w-32 shrink-0 text-sm sm:w-36">
+            <Cover src={coverFromId(b.c) ?? coverFromIsbn(b.isbn)} title={b.t} author={b.a} className="w-full text-[10px]" />
+            <p className="mt-2 line-clamp-2 min-h-[2.5em] leading-tight" title={b.a ? `${b.t}, ${b.a}` : b.t}>
+              <span className="font-semibold">{b.t}</span>
+              {b.a && <span className="text-muted"> {b.a}</span>}
+            </p>
+            <p className="mt-1 line-clamp-1 text-xs text-muted">{note(b)}</p>
           </li>
         ))}
       </ol>
@@ -147,7 +146,13 @@ export default async function Home() {
       .filter((b) => keep(b) && on(b, a) > 0)
       .sort((x, y) => on(y, a) - on(x, a) || y.l.length - x.l.length)
       .slice(0, 12);
-  const topKids = top("kids", (b) => b.k !== false);
+  const cpf = lists.find((l) => l.id === "21cpf");
+  const cpfBooks = books.filter((b) => b.l.includes("21cpf"));
+  // Lead with screens, then one topic after another, in the order the list gives them
+  const topics = [...new Set(cpfBooks.map((b) => b.topic ?? ""))].sort(
+    (x, y) => Number(y.startsWith("Screens")) - Number(x.startsWith("Screens")),
+  );
+  const trends = topics.flatMap((t) => cpfBooks.filter((b) => (b.topic ?? "") === t));
   const topAdults = top("adult", (b) => b.k !== true && !!b.a);
 
   return (
@@ -255,8 +260,10 @@ export default async function Home() {
             lead="Turn trusted best-book lists on and off. Books rise by how many of your chosen lists agree, so the next pick is never a guess."
           >
             <div className="space-y-6">
-              <BookRow label="On the most lists for grown-ups" books={topAdults} />
-              <BookRow label="On the most lists for kids" books={topKids} />
+              <BookRow label="On the most lists for grown-ups" books={topAdults} note={(b) => `On ${b.l.length} lists`} />
+              {cpf && (
+                <BookRow label={cpf.name} by={cpf.by} books={trends} note={(b) => b.topic ?? ""} />
+              )}
             </div>
             <p className="mt-4 text-sm">
               <span className="font-semibold">{lists.length} lists so far:</span>{" "}
@@ -301,12 +308,7 @@ export default async function Home() {
             title="A record of every meeting"
             lead="Two minutes on your phones before you leave. No names, ever."
           >
-            <div className="card max-w-xl p-5">
-              <p className="label">What the record keeps</p>
-              <ul className="mt-3 space-y-2">
-                {RECORD_FIELDS.map((f) => <Bullet key={f}>{f}</Bullet>)}
-              </ul>
-            </div>
+            <RecordDemo />
           </Tool>
         </ol>
       </section>
