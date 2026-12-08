@@ -1,7 +1,13 @@
+export type Audience = "adults" | "dads" | "moms" | "kids" | "family";
+
 export type Chapter = {
   id: string;
   slug: string;
   name: string;
+  audience: Audience;
+  town: string | null;
+  ages: string | null; // kids clubs: "Ages 8 to 12"
+  about: string | null;
   place: string | null;
   schedule: string | null;
   meeting_time: string | null; // "8 PM"

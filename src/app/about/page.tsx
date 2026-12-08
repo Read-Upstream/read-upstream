@@ -28,11 +28,11 @@ export default function About() {
         <a href={SITE.repo} className="font-semibold underline">GitHub</a>.
       </p>
 
-      <h2 className="mt-10 text-2xl">Start a chapter</h2>
+      <h2 className="mt-10 text-2xl">Start a book club</h2>
       <p className="mt-2">
-        All it takes is a place, a date, and a few people who want to read. Each chapter names itself for its own community and sets its own book criteria.
+        All it takes is a place, a date, and a few people who want to read. Each book club names itself for its own community and sets its own book criteria.
       </p>
-      <Link href="/start" className="btn-primary mt-4">How to start a chapter</Link>
+      <Link href="/start" className="btn-primary mt-4">Start a book club</Link>
     </div>
   );
 }

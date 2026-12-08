@@ -18,8 +18,8 @@ export default async function RecordPage({ params, searchParams }: PageProps<"/c
     return (
       <div className="mx-auto max-w-xl px-4 py-12">
         <h1 className="text-3xl">This record link isn&rsquo;t right</h1>
-        <p className="mt-3">Ask your host to share the link again, or open it from the chapter page with the record code.</p>
-        <Link href={`/c/${slug}`} className="btn-secondary mt-6">Back to the chapter</Link>
+        <p className="mt-3">Ask your host to share the link again, or open it from the club page with the record code.</p>
+        <Link href={`/c/${slug}`} className="btn-secondary mt-6">Back to the club page</Link>
       </div>
     );
   }
