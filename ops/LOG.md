@@ -20,3 +20,8 @@ Newest first. One line per change that visitors can see, plus setup milestones.
 - Copy: fire pit as a place; "Consider a book that multiple trusted lists agree on"; "Friends who hold you to it"; full New Dark Ages title; first quote full width, cover beside the second.
 - Lists paragraph replaced by four noteworthy lists with sources plus "And N more".
 - Video: only step titles spoken, reading pauses, step 1 example (one Saturday a month at 8pm), new record scene, no "No cost. Completely free." Draft voice is Kokoro; ElevenLabs voice pending Jordan's API key (cloud proxy blocks ElevenLabs, so it runs on his Mac).
+
+## 2026-12-08 · Homepage round 7 (PR 8)
+- Third book row "Books existing Read Upstream book clubs have read": The New Dark Ages and How the West Won (Provo) centred, then 41 Man Book Club (Bentonville) reads from 2023 to 2026, best-rated nearest the middle (src/data/club-reads.ts, from Micah's "Man Book Club" sheet). Covers looked up on Open Library at request time, cached for 30 days, streamed in with Suspense.
+- Illustrated lower-48 map (src/components/UsMap.tsx, us-atlas outline, engraved current lines, salmon pins) with the club list (Man Book Club first) and a start button at the bottom of tool 1.
+- Bentonville content needs Micah Roberts's approval before merge (ops/COMMON.md rule).

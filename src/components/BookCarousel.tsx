@@ -5,7 +5,7 @@ import { Cover } from "@/components/Cover";
 export type CarouselBook = { t: string; a: string; src: string | null; note: string };
 
 /**
- * A full-width row of books that opens centred on `center` (the best book) and loops:
+ * A full-width row of books that opens centred on `center` (the best book; x.5 centres between two) and loops:
  * scroll far enough either way and you come back round to where you started.
  * The list is drawn three times; when you settle in the outer copies we jump, unseen, to the same spot in the middle one.
  */
@@ -18,8 +18,14 @@ export function BookCarousel({ books, center, label }: { books: CarouselBook[]; 
     if (!el) return;
     const copy = () => el.scrollWidth / 3;
     const place = () => {
-      const target = el.querySelector<HTMLElement>(`[data-copy="1"][data-i="${center}"]`);
-      if (target) el.scrollLeft = target.offsetLeft + target.offsetWidth / 2 - el.clientWidth / 2;
+      // a centre of 4.5 means "between books 4 and 5"
+      const mid = (i: number) => {
+        const t = el.querySelector<HTMLElement>(`[data-copy="1"][data-i="${i}"]`);
+        return t ? t.offsetLeft + t.offsetWidth / 2 : null;
+      };
+      const a = mid(Math.floor(center));
+      const b = mid(Math.ceil(center));
+      if (a !== null && b !== null) el.scrollLeft = (a + b) / 2 - el.clientWidth / 2;
     };
     place();
     setReady(true);

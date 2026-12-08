@@ -1,5 +1,5 @@
 import Link from "next/link";
-import type { ReactNode } from "react";
+import { Suspense, type ReactNode } from "react";
 import { HeroCurrent } from "@/components/Mark";
 import {
   IconChapter,
@@ -23,7 +23,9 @@ import { BookCarousel } from "@/components/BookCarousel";
 import { Cover } from "@/components/Cover";
 import { RecordDemo } from "@/components/RecordDemo";
 import { getChapters } from "@/lib/db";
-import { coverFromId, coverFromIsbn } from "@/lib/covers";
+import { coverFromId, coverFromIsbn, cachedCover } from "@/lib/covers";
+import { UsMap, PIN_XY } from "@/components/UsMap";
+import { CLUBS, CENTRE, CLUB_READS, type ClubRead } from "@/data/club-reads";
 import { STEPS, FORMAT } from "@/lib/content";
 import { BOOK, SOURCES, LEAD_QUOTE, STATS, BOOK_QUOTE, type SourceKey } from "@/data/new-dark-ages";
 import booksData from "@/data/books.json";
@@ -150,6 +152,31 @@ function centreOut<T>(groups: T[][]): { items: T[]; center: number } {
   groups.slice(1).forEach((g, i) => (i % 2 ? left.unshift(g) : right.push(g)));
   const before = left.flat();
   return { items: [...before, ...(groups[0] ?? []), ...right.flat()], center: before.length };
+}
+
+/** Books our clubs have read: the two centre books in the middle, then the best-rated fanning out to either side. Covers stream in. */
+async function ClubRow() {
+  const rest = [...CLUB_READS].sort((x, y) => (y.rating ?? 0) - (x.rating ?? 0));
+  const { items, center } = centreOut<ClubRead>([CENTRE, ...rest.map((b) => [b])]);
+  const covers = await Promise.all(items.map((b) => (b.cover ? Promise.resolve(b.cover) : cachedCover(b.t, b.a))));
+  return (
+    <BookCarousel
+      label="Books existing Read Upstream book clubs have read"
+      center={center + 0.5}
+      books={items.map((b, i) => ({ t: b.t, a: b.a, src: covers[i], note: `${b.club} · ${b.year}` }))}
+    />
+  );
+}
+
+function ClubRowFallback() {
+  const { items, center } = centreOut<ClubRead>([CENTRE, ...CLUB_READS.map((b) => [b])]);
+  return (
+    <BookCarousel
+      label="Books existing Read Upstream book clubs have read"
+      center={center + 0.5}
+      books={items.map((b) => ({ t: b.t, a: b.a, src: b.cover ?? null, note: `${b.club} · ${b.year}` }))}
+    />
+  );
 }
 
 function BookRow({ label, by, books, center, note }: { label: string; by?: string; books: B[]; center: number; note: (b: B) => string }) {
@@ -304,6 +331,14 @@ export default async function Home() {
               {cpf && (
                 <BookRow label={cpf.name} by={cpf.by} books={trends.items} center={trends.center} note={(b) => b.topic ?? ""} />
               )}
+              <div>
+                <p className="label">Books existing Read Upstream book clubs have read</p>
+                <div className="mt-2">
+                  <Suspense fallback={<ClubRowFallback />}>
+                    <ClubRow />
+                  </Suspense>
+                </div>
+              </div>
             </div>
             <div className="mt-8 max-w-3xl">
               <p className="label">Some of the {lists.length} lists so far</p>
@@ -328,6 +363,32 @@ export default async function Home() {
               </ul>
             </div>
             <Link href="/lists" className="btn-secondary mt-5">Choose your lists</Link>
+
+            <div className="mt-14 grid items-center gap-8 md:grid-cols-[3fr_2fr]">
+              <UsMap
+                className="w-full"
+                pins={[
+                  { x: PIN_XY.bentonville[0], y: PIN_XY.bentonville[1], label: "Bentonville" },
+                  { x: PIN_XY.provo[0], y: PIN_XY.provo[1], label: "Provo", dx: -28, anchor: "end" },
+                ]}
+              />
+              <div>
+                <p className="label">Read Upstream book clubs</p>
+                <ul className="mt-2 divide-y divide-rule border-y border-rule">
+                  {CLUBS.map((c) => (
+                    <li key={c.key} className="py-3">
+                      <p className="serif text-2xl leading-tight">{c.name}</p>
+                      <p className="text-muted">
+                        {c.place} · Since {c.founded}
+                      </p>
+                    </li>
+                  ))}
+                </ul>
+                <Link href="/start" className="btn-primary mt-6">
+                  {START_LABEL}
+                </Link>
+              </div>
+            </div>
           </Tool>
 
           <Tool
