@@ -1,0 +1,149 @@
+"use server";
+
+import { headers } from "next/headers";
+import { createHash } from "crypto";
+import { rawChapter } from "@/lib/db";
+import { lookupBook } from "@/lib/covers";
+import {
+  addMember,
+  addProposal,
+  checkCredentials,
+  countOpenProposalsBy,
+  createAccount,
+  currentPerson,
+  endSession,
+  getProposal,
+  roleIn,
+  setProposalStatus,
+  startSession,
+} from "@/lib/members";
+import booksData from "@/data/books.json";
+
+const clean = (v: unknown, len: number) => String(v ?? "").trim().replace(/\s+/g, " ").slice(0, len);
+const EMAIL = /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/;
+
+/** Only allow redirects back into this site. */
+function safeNext(v: unknown) {
+  const s = String(v ?? "");
+  return s.startsWith("/") && !s.startsWith("//") ? s : "/me";
+}
+
+// Small in-memory brake on password guessing (per server instance).
+const attempts = new Map<string, { n: number; until: number }>();
+async function throttled(email: string) {
+  const ip = ((await headers()).get("x-forwarded-for") ?? "").split(",")[0].trim();
+  const k = createHash("sha256").update(ip + email).digest("hex");
+  const now = Date.now();
+  const a = attempts.get(k);
+  if (a && a.until > now && a.n >= 8) return { k, blocked: true };
+  return { k, blocked: false };
+}
+function fail(k: string) {
+  const a = attempts.get(k);
+  const until = Date.now() + 15 * 60 * 1000;
+  attempts.set(k, { n: (a && a.until > Date.now() ? a.n : 0) + 1, until });
+}
+
+export type AuthState = { status: "idle" | "error" | "ok"; message: string; field?: string; next?: string };
+
+export async function signUp(_prev: AuthState, form: FormData): Promise<AuthState> {
+  const name = clean(form.get("name"), 80);
+  const email = clean(form.get("email"), 254).toLowerCase();
+  const password = String(form.get("password") ?? "");
+  const next = safeNext(form.get("next"));
+  if (clean(form.get("website"), 50)) return { status: "error", message: "Something went wrong." };
+  if (name.length < 1) return { status: "error", field: "name", message: "Add your name. Members of your club will see it." };
+  if (!EMAIL.test(email)) return { status: "error", field: "email", message: "Please check your email address." };
+  if (password.length < 8) return { status: "error", field: "password", message: "Use at least 8 characters." };
+  if (password.length > 200) return { status: "error", field: "password", message: "That password is too long." };
+  if (form.get("adult") !== "yes")
+    return { status: "error", field: "adult", message: "Accounts are for grown-ups. Kids join through a parent." };
+  try {
+    const p = await createAccount(name, email, password);
+    if (p === "exists") return { status: "error", field: "email", message: "There's already an account with that email. Sign in instead." };
+    await startSession(p.id);
+  } catch (e) {
+    console.error("signUp", e);
+    return { status: "error", message: "We couldn't create your account just now. Please try again." };
+  }
+  return { status: "ok", message: "", next };
+}
+
+export async function signIn(_prev: AuthState, form: FormData): Promise<AuthState> {
+  const email = clean(form.get("email"), 254).toLowerCase();
+  const password = String(form.get("password") ?? "");
+  const next = safeNext(form.get("next"));
+  const t = await throttled(email);
+  if (t.blocked) return { status: "error", message: "Too many tries. Please wait 15 minutes and try again." };
+  try {
+    const p = await checkCredentials(email, password);
+    if (!p) {
+      fail(t.k);
+      return { status: "error", message: "That email and password don't match." };
+    }
+    await startSession(p.id);
+  } catch (e) {
+    console.error("signIn", e);
+    return { status: "error", message: "We couldn't sign you in just now. Please try again." };
+  }
+  return { status: "ok", message: "", next };
+}
+
+export async function signOut() {
+  await endSession();
+}
+
+// ---------- Joining ----------
+
+export async function joinClub(slug: string, code: string): Promise<{ ok: true } | { ok: false; error: string }> {
+  const me = await currentPerson();
+  if (!me) return { ok: false, error: "Sign in first." };
+  const c = await rawChapter(slug);
+  if (!c || !c.invite_code || c.invite_code !== String(code).trim())
+    return { ok: false, error: "This invite link has expired. Ask for a new one." };
+  await addMember(c.id, me.id, "member");
+  return { ok: true };
+}
+
+// ---------- Proposals (member side) ----------
+
+type BookRow = { t: string; a: string; c?: number };
+const byTitle = new Map((booksData.books as BookRow[]).map((b) => [b.t.toLowerCase(), b]));
+
+export async function proposeBook(
+  slug: string,
+  input: { title: string; author?: string; note?: string },
+): Promise<{ ok: true } | { ok: false; error: string }> {
+  const me = await currentPerson();
+  if (!me) return { ok: false, error: "Sign in to propose a book." };
+  const c = await rawChapter(slug);
+  if (!c || !(await roleIn(c.id, me.id))) return { ok: false, error: "Only members can propose books." };
+  const title = clean(input.title, 200);
+  if (!title) return { ok: false, error: "Choose a book." };
+  if ((await countOpenProposalsBy(c.id, me.id)) >= 5)
+    return { ok: false, error: "You have 5 books proposed already. Withdraw one to add another." };
+  let author = clean(input.author, 120) || null;
+  let cover_url: string | null = null;
+  const known = byTitle.get(title.toLowerCase());
+  if (known) {
+    author = known.a || author;
+    cover_url = known.c ? `https://covers.openlibrary.org/b/id/${known.c}-M.jpg` : null;
+  } else {
+    const found = await lookupBook(author ? `${title} ${author}` : title);
+    author = author ?? found.author;
+    cover_url = found.cover_url;
+  }
+  await addProposal({ chapter_id: c.id, person_id: me.id, title, author, cover_url, note: clean(input.note, 280) || null });
+  return { ok: true };
+}
+
+export async function withdrawProposal(slug: string, id: string): Promise<{ ok: boolean }> {
+  const me = await currentPerson();
+  const c = await rawChapter(slug);
+  const p = await getProposal(id);
+  if (!me || !c || !p || p.chapter_id !== c.id) return { ok: false };
+  const role = await roleIn(c.id, me.id);
+  if (p.person_id !== me.id && role !== "organizer") return { ok: false };
+  await setProposalStatus(id, "removed");
+  return { ok: true };
+}

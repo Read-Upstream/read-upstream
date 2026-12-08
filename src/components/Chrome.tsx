@@ -1,5 +1,6 @@
 import Link from "next/link";
 import { Mark } from "./Mark";
+import { AccountLink } from "./AccountLink";
 import { SITE } from "@/lib/site";
 
 export function Header() {
@@ -8,11 +9,12 @@ export function Header() {
       <div className="mx-auto flex max-w-5xl items-center justify-between gap-4 px-4 py-3">
         <Link href="/" className="flex items-center gap-2 no-underline" aria-label="Read Upstream, home">
           <Mark size={36} />
-          <span className="serif text-xl text-ink">Read Upstream</span>
+          <span className="serif text-xl whitespace-nowrap text-ink">Read Upstream</span>
         </Link>
-        <nav className="flex items-center gap-4 text-sm font-semibold">
+        <nav className="flex items-center gap-4 text-sm font-semibold whitespace-nowrap">
           <Link href="/lists" className="text-ink hover:underline">Book lists</Link>
-          <Link href="/about" className="text-ink hover:underline">About</Link>
+          <Link href="/about" className="hidden text-ink hover:underline sm:inline">About</Link>
+          <AccountLink />
         </nav>
       </div>
     </header>
@@ -36,6 +38,7 @@ export function Footer() {
             <Link href="/lists" className="text-paper underline">Book lists</Link>
             <Link href="/c/provo-dads" className="text-paper underline">Provo book club</Link>
             <Link href="/about" className="text-paper underline">About</Link>
+            <Link href="/home-screen" className="text-paper underline">Add to home screen</Link>
           </p>
         </div>
       </div>

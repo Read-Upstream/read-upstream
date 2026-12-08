@@ -7,7 +7,7 @@ import { recallKey } from "@/lib/organizer-key";
 import { KeyIcon } from "@/components/ClubIcons";
 
 /** No (or a wrong) key in the link: use the one saved on this phone, or ask for the organizer link. */
-export function OrganizerGate({ slug, tried }: { slug: string; tried: boolean }) {
+export function OrganizerGate({ slug, tried, signedIn }: { slug: string; tried: boolean; signedIn: boolean }) {
   const router = useRouter();
   const [link, setLink] = useState("");
   const [error, setError] = useState(tried ? "That organizer link didn't work." : "");
@@ -58,6 +58,12 @@ export function OrganizerGate({ slug, tried }: { slug: string; tried: boolean })
         <button className="btn-primary w-full sm:w-auto">Open organizer tools</button>
       </form>
       <p className="mt-6 text-sm text-muted">
+        {!signedIn && (
+          <>
+            Organizers with an account can{" "}
+            <Link href={`/signin?next=/c/${slug}/organize`} className="text-ink underline">sign in</Link> instead.{" "}
+          </>
+        )}
         Lost it? Look for the email you sent yourself from the setup page, or the browser on the phone you started the club
         from. <Link href={`/c/${slug}`} className="text-ink underline">Back to the club page</Link>
       </p>
