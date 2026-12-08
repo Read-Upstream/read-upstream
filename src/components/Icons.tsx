@@ -144,22 +144,26 @@ export function IconChapter(p: P) {
   );
 }
 
-/** A phone with stars and a pencil line: the meeting record. */
+/** A five-point star centred on cx,cy with outer radius r. */
+function starPath(cx: number, cy: number, r: number) {
+  const pts = Array.from({ length: 10 }, (_, i) => {
+    const a = -Math.PI / 2 + (i * Math.PI) / 5;
+    const rr = i % 2 ? r * 0.45 : r;
+    return `${(cx + rr * Math.cos(a)).toFixed(2)} ${(cy + rr * Math.sin(a)).toFixed(2)}`;
+  });
+  return `M${pts.join(" L")} Z`;
+}
+
+/** A phone with five stars and a few written lines: the meeting record. */
 export function IconRecord(p: P) {
   return (
     <Svg {...p}>
-      <rect x="13" y="5" width="22" height="38" rx="3.5" />
-      <path d="M21 9 h6" />
-      {[17, 21.5, 26, 30.5].map((x, i) => (
-        <path
-          key={x}
-          d={`M${x} 15 l1 2 2.2 .3 -1.6 1.5 .4 2.2 -2 -1 -2 1 .4 -2.2 -1.6 -1.5 2.2 -.3 Z`}
-          fill={i < 3 ? SALMON : "none"}
-          stroke={SALMON}
-          strokeWidth="0.8"
-        />
+      <rect x="8" y="4" width="32" height="40" rx="4" />
+      <path d="M20.5 8 h7" />
+      {[13.4, 18.7, 24, 29.3, 34.6].map((x, i) => (
+        <path key={x} d={starPath(x, 17, 2.4)} fill={i < 4 ? SALMON : "none"} stroke={SALMON} strokeWidth="0.9" />
       ))}
-      <path d="M17 27 h14 M17 31 h14 M17 35 h9" stroke={STREAM} strokeWidth="1.3" />
+      <path d="M14 26 h20 M14 30.5 h20 M14 35 h12" stroke={STREAM} strokeWidth="1.3" />
     </Svg>
   );
 }
@@ -232,10 +236,10 @@ export function IconRate(p: P) {
 export function IconGoRound(p: P) {
   return (
     <Svg {...p}>
-      <Circle n={5} r={12} cx={24} cy={24} />
-      <path d="M38.5 12.5 a19 19 0 0 1 3 13" stroke={SALMON} strokeWidth="1.8" />
-      <path d="M42.6 22.6 l-1.1 3.2 -2.6 -2.3" stroke={SALMON} strokeWidth="1.8" />
-      <UpBook cx={24} y={21} w={4.5} />
+      <Circle n={5} r={11} cx={22} cy={25} />
+      <path d="M34.9 9.7 A20 20 0 0 1 41.7 28.5" stroke={SALMON} strokeWidth="1.8" />
+      <path d="M44.4 25.9 L41.7 28.5 L40 25.1" stroke={SALMON} strokeWidth="1.8" />
+      <UpBook cx={22} y={22} w={4.2} />
     </Svg>
   );
 }
@@ -253,14 +257,20 @@ export function IconPickNext(p: P) {
   );
 }
 
-/** Start, step: a place and a time. */
+/** Start, step: a place, a day on the calendar, and a time. */
 export function IconPlaceTime(p: P) {
   return (
     <Svg {...p}>
-      <path d="M17 41 C17 41 6 29 6 20 a11 11 0 0 1 22 0 c0 9 -11 21 -11 21 Z" />
-      <circle cx="17" cy="20" r="4" fill={SALMON} stroke="none" />
-      <circle cx="34" cy="31" r="9" fill="#F6F1E7" />
-      <path d="M34 26 V31 L37.5 33" />
+      <path d="M14 42 C14 42 4 31 4 22 a10 10 0 0 1 20 0 c0 9 -10 20 -10 20 Z" />
+      <circle cx="14" cy="22" r="3.6" fill={SALMON} stroke="none" />
+      <rect x="27" y="5" width="17" height="15" rx="2" />
+      <path d="M27 9.5 h17 M31.5 3 v4 M39.5 3 v4" />
+      {[[31, 13], [35.5, 13], [40, 13], [31, 16.5], [35.5, 16.5]].map(([x, y]) => (
+        <circle key={`${x}-${y}`} cx={x} cy={y} r=".9" fill={STREAM} stroke="none" />
+      ))}
+      <circle cx="40" cy="16.5" r="1.9" fill={SALMON} stroke="none" />
+      <circle cx="35.5" cy="34" r="8.5" fill="#F6F1E7" />
+      <path d="M35.5 29.5 V34 L38.6 36" />
     </Svg>
   );
 }

@@ -1,4 +1,4 @@
-<!-- Source for public/video/how-a-club-works.mp4. Recorded with Playwright at 1280x720 from a running "next start" (so the site fonts load; update the CSS chunk href to the current build), window.SCENES set from the voiceover clip lengths, then window.play(). Voiceover: scripts/how-a-club-works-voiceover.txt, one line per scene, Kokoro TTS voice am_michael at 0.95 speed, mixed in with ffmpeg. -->
+<!-- Source for public/video/how-a-club-works.mp4. Recorded with Playwright at 1280x720 from a running "next start" (so the site fonts load; update the CSS chunk href to the current build), window.SCENES set from the voiceover clip lengths, then window.play(). Voiceover: scripts/how-a-club-works-voiceover.txt, one clip per line; only step titles are spoken, with pauses long enough to read the on-screen text. window.LATE is when the step 1 example card appears. Mixed in with ffmpeg. -->
 <link rel="stylesheet" href="/_next/static/chunks/2d7m3dpemajrk.css">
 <style>
 *{box-sizing:border-box;margin:0;padding:0}
@@ -15,6 +15,7 @@ p.sub{font-size:26px;line-height:1.4;margin-top:22px;color:#1E2E3A;max-width:520
 .art{position:absolute;right:90px;top:110px;width:500px;height:500px}
 .pop{opacity:0;transform:translateY(14px) scale(.96);transition:all .55s cubic-bezier(.2,.8,.2,1)}
 .on .pop{opacity:1;transform:none}
+.late{opacity:0;transform:translateY(14px);transition:all .6s ease}.late.show{opacity:1;transform:none}
 .d1{transition-delay:.5s}.d2{transition-delay:1s}.d3{transition-delay:1.5s}.d4{transition-delay:2s}.d5{transition-delay:2.5s}
 .line{stroke:#7A8A92;fill:none;stroke-linecap:round}
 @keyframes flow{from{transform:translateX(0)}to{transform:translateX(-210px)}}
@@ -41,16 +42,18 @@ p.sub{font-size:26px;line-height:1.4;margin-top:22px;color:#1E2E3A;max-width:520
     <g transform="translate(860 330)"><g class="swim"><use href="#fish" transform="scale(4.6)" fill="#D9826A" stroke="#F6F1E7" stroke-width=".5"/></g></g>
   </svg>
   <div class="wrap"><p class="pop" style="font:600 18px Inter;letter-spacing:.14em;text-transform:uppercase;color:#4A5A64">Read Upstream</p>
-  <h1 class="pop d1" style="margin-top:14px">How a book club that swims upstream works</h1></div>
+  <h1 class="pop d1" style="margin-top:14px">How a book club that swims upstream can work</h1></div>
 </section>
 
-<!-- 1 place and night -->
+<!-- 1 place and time -->
 <section class="scene" id="s1">
   <div class="wrap"><div class="num pop">1</div><h2 class="pop d1">Find a place and time</h2>
-  <p class="sub pop d2">A living room, a library room, an office after hours. About once a month, at a regular time.</p></div>
+  <p class="sub pop d2">A living room, a library room, an office after hours, or around a fire pit. About once a month, at a regular time.</p>
+  <div class="card late" id="ex1" style="font-size:21px;line-height:1.35;align-items:flex-start"><span class="dot" style="margin-top:8px"></span><span><b>For example:</b> one Saturday a month at 8pm. At the end of each discussion, agree on next month&rsquo;s Saturday.</span></div></div>
   <svg class="art" viewBox="0 0 48 48" fill="none" stroke="#1E2E3A" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round">
-    <g class="pop"><path d="M17 41 C17 41 6 29 6 20 a11 11 0 0 1 22 0 c0 9 -11 21 -11 21 Z"/><circle cx="17" cy="20" r="4" fill="#D9826A" stroke="none"/></g>
-    <g class="pop d1"><circle cx="34" cy="31" r="9" fill="#F6F1E7"/><path d="M34 26 V31 L37.5 33"/></g>
+    <g class="pop"><path d="M14 42 C14 42 4 31 4 22 a10 10 0 0 1 20 0 c0 9 -10 20 -10 20 Z"/><circle cx="14" cy="22" r="3.6" fill="#D9826A" stroke="none"/></g>
+    <g class="pop d1"><rect x="27" y="5" width="17" height="15" rx="2" fill="#FFFDF8"/><path d="M27 9.5 h17 M31.5 3 v4 M39.5 3 v4"/><circle cx="31" cy="13" r=".9" fill="#7A8A92" stroke="none"/><circle cx="35.5" cy="13" r=".9" fill="#7A8A92" stroke="none"/><circle cx="40" cy="13" r=".9" fill="#7A8A92" stroke="none"/><circle cx="31" cy="16.5" r=".9" fill="#7A8A92" stroke="none"/><circle cx="35.5" cy="16.5" r=".9" fill="#7A8A92" stroke="none"/><circle cx="40" cy="16.5" r="1.9" fill="#D9826A" stroke="none"/></g>
+    <g class="pop d2"><circle cx="35.5" cy="34" r="8.5" fill="#F6F1E7"/><path d="M35.5 29.5 V34 L38.6 36"/></g>
   </svg>
 </section>
 
@@ -70,7 +73,7 @@ p.sub{font-size:26px;line-height:1.4;margin-top:22px;color:#1E2E3A;max-width:520
 <!-- 3 first book -->
 <section class="scene" id="s3">
   <div class="wrap"><div class="num pop">3</div><h2 class="pop d1">Choose the first book</h2>
-  <p class="sub pop d2">Pick from books that many trusted lists agree on. Give everyone three to four weeks to read it.</p></div>
+  <p class="sub pop d2">Consider a book that multiple trusted lists agree on. Give everyone three to four weeks to read it.</p></div>
   <div class="art">
     <div class="cover pop" style="left:40px;top:150px;transform:rotate(-6deg)">The Hobbit<span class="badge">5 lists</span></div>
     <div class="cover pop d1" style="left:190px;top:110px">To Kill a Mockingbird<span class="badge">4 lists</span></div>
@@ -95,7 +98,7 @@ p.sub{font-size:26px;line-height:1.4;margin-top:22px;color:#1E2E3A;max-width:520
 <section class="scene" id="s5">
   <div class="wrap"><p class="pop" style="font:600 18px Inter;letter-spacing:.14em;text-transform:uppercase;color:#4A5A64">How a meeting runs</p>
   <h2 class="pop d1">Go round the circle</h2>
-  <p class="sub pop d2">Each person rates the book, 1 to 5 stars, and makes their points while the others chime in. Go round until everyone is done.</p></div>
+  <p class="sub pop d2">Each person in turn rates the book, 1 to 5 whole stars, and makes their points while the others chime in. Keep going round until everyone is done.</p></div>
   <svg class="art" viewBox="-40 -20 580 540">
     <circle cx="250" cy="250" r="95" fill="#FFFDF8" stroke="#7A8A92" stroke-width="2.5"/><g transform="translate(250 235)"><path d="M0 8 C-12 0 -28 -2 -40 3 V40 C-28 35 -12 37 0 45 C12 37 28 35 40 40 V3 C28 -2 12 0 0 8 Z" fill="#F6F1E7" stroke="#1E2E3A" stroke-width="2.5"/><path d="M0 8 V45" stroke="#1E2E3A" stroke-width="2.5"/></g>
     <g id="seats"></g>
@@ -107,29 +110,37 @@ p.sub{font-size:26px;line-height:1.4;margin-top:22px;color:#1E2E3A;max-width:520
 <section class="scene" id="s6">
   <div class="wrap"><p class="pop" style="font:600 18px Inter;letter-spacing:.14em;text-transform:uppercase;color:#4A5A64">How a meeting runs</p>
   <h2 class="pop d1">Pick the next book together</h2>
-  <p class="sub pop d2">No vote needed. Then everyone opens the record on their phone. It takes about two minutes, and it never shows anyone&rsquo;s name.</p></div>
+  <p class="sub pop d2">Choose the next book and date as a group. No vote needed.</p></div>
+  <div class="art">
+    <div class="cover pop" style="left:60px;top:150px;transform:rotate(-6deg)">The Old Man and the Sea<span class="badge">3 lists</span></div>
+    <div class="cover pop d1" style="left:210px;top:110px;background:#D9826A;color:#1E2E3A">Man&rsquo;s Search for Meaning<span class="badge" style="background:#1E2E3A;color:#F6F1E7">Next</span></div>
+    <div class="cover pop d2" style="left:360px;top:150px;transform:rotate(6deg)">Animal Farm<span class="badge">3 lists</span></div>
+    <div class="card pop d3" style="position:absolute;left:120px;top:380px;font-size:22px"><span class="dot"></span>Saturday, 9 January, 8pm</div>
+  </div>
+</section>
+
+<!-- 7 record -->
+<section class="scene" id="s7">
+  <div class="wrap"><p class="pop" style="font:600 18px Inter;letter-spacing:.14em;text-transform:uppercase;color:#4A5A64">How a meeting runs</p>
+  <h2 class="pop d1">Fill in the record</h2>
+  <p class="sub pop d2">Two minutes on your phones before you leave. No names, ever.</p></div>
   <svg class="art" viewBox="0 0 48 48" fill="none" stroke="#1E2E3A" stroke-width="1" stroke-linecap="round" stroke-linejoin="round">
-    <g class="pop"><rect x="13" y="4" width="22" height="40" rx="3.5"/><path d="M21 8 h6"/></g>
-    <g class="pop d1" fill="#D9826A" stroke="#D9826A" stroke-width=".5">
-      <path d="M16.5 14 l1 2 2.2 .3 -1.6 1.5 .4 2.2 -2 -1 -2 1 .4 -2.2 -1.6 -1.5 2.2 -.3 Z"/>
-      <path d="M21 14 l1 2 2.2 .3 -1.6 1.5 .4 2.2 -2 -1 -2 1 .4 -2.2 -1.6 -1.5 2.2 -.3 Z"/>
-      <path d="M25.5 14 l1 2 2.2 .3 -1.6 1.5 .4 2.2 -2 -1 -2 1 .4 -2.2 -1.6 -1.5 2.2 -.3 Z"/>
-      <path d="M30 14 l1 2 2.2 .3 -1.6 1.5 .4 2.2 -2 -1 -2 1 .4 -2.2 -1.6 -1.5 2.2 -.3 Z" fill="none"/>
-    </g>
-    <g class="pop d2" stroke="#7A8A92"><path d="M17 25 h14 M17 29 h14"/></g>
-    <g class="pop d3"><path d="M17 34 h9" stroke="#7A8A92"/><rect x="17" y="36.5" width="14" height="4" rx="1" fill="#D9826A" stroke="none"/></g>
+    <g class="pop"><rect x="8" y="4" width="32" height="40" rx="4" fill="#FFFDF8"/><path d="M20.5 8 h7"/></g>
+    <g class="pop d1" stroke="#D9826A" stroke-width=".8"><path d="M13.40 14.60 L14.03 16.13 L15.68 16.26 L14.43 17.33 L14.81 18.94 L13.40 18.08 L11.99 18.94 L12.37 17.33 L11.12 16.26 L12.77 16.13 Z" fill="#D9826A"/><path d="M18.70 14.60 L19.33 16.13 L20.98 16.26 L19.73 17.33 L20.11 18.94 L18.70 18.08 L17.29 18.94 L17.67 17.33 L16.42 16.26 L18.07 16.13 Z" fill="#D9826A"/><path d="M24.00 14.60 L24.63 16.13 L26.28 16.26 L25.03 17.33 L25.41 18.94 L24.00 18.08 L22.59 18.94 L22.97 17.33 L21.72 16.26 L23.37 16.13 Z" fill="#D9826A"/><path d="M29.30 14.60 L29.93 16.13 L31.58 16.26 L30.33 17.33 L30.71 18.94 L29.30 18.08 L27.89 18.94 L28.27 17.33 L27.02 16.26 L28.67 16.13 Z" fill="#D9826A"/><path d="M34.60 14.60 L35.23 16.13 L36.88 16.26 L35.63 17.33 L36.01 18.94 L34.60 18.08 L33.19 18.94 L33.57 17.33 L32.32 16.26 L33.97 16.13 Z" fill="none"/></g>
+    <g class="pop d2" stroke="#7A8A92"><path d="M14 26 h20 M14 30.5 h20"/></g>
+    <g class="pop d3" stroke="#7A8A92"><path d="M14 35 h12"/></g>
   </svg>
 </section>
 
-<!-- 7 end -->
-<section class="scene" id="s7" style="background:#1E2E3A;color:#F6F1E7">
-  <svg class="bg" viewBox="0 0 1280 720"><g transform="rotate(-28 900 360)" opacity=".5"><g class="flowing" id="lines7"></g></g></svg>
+<!-- 8 end -->
+<section class="scene" id="s8" style="background:#1E2E3A;color:#F6F1E7">
+  <svg class="bg" viewBox="0 0 1280 720"><g transform="rotate(-28 900 360)" opacity=".5"><g class="flowing" id="lines8"></g></g></svg>
   <div class="wrap" style="width:800px"><svg class="pop" viewBox="0 0 64 64" width="96" height="96">
     <path d="M32 20 C24 15 15 14.5 7 17 V44 C15 41.5 24 42 32 47 C40 42 49 41.5 57 44 V17 C49 14.5 40 15 32 20 Z" fill="#F6F1E7"/><path d="M32 20 V46" stroke="#1E2E3A" stroke-width="2"/>
     <g transform="translate(4 12)"><path d="M9 13 C11 9.5 15.5 7.6 21.5 7.2 C28.5 6.8 36 8.3 41.5 11.5 L50 6.5 L48 13 L50 19 L41.5 15.5 C36 18.5 28.5 19.6 21.5 19.1 C15.5 18.7 11 16.6 9 13 Z" fill="#D9826A"/></g>
     <path d="M8 53 C15 50 22 56 32 53 S49 50 56 53" fill="none" stroke="#F6F1E7" stroke-width="3" stroke-linecap="round"/></svg>
   <h1 class="pop d1" style="margin-top:18px;color:#F6F1E7">Start a book club with your community.</h1>
-  <p class="sub pop d2" style="color:#F6F1E7">No cost. Completely free. readupstream.org</p></div>
+  <p class="sub pop d2" style="color:#F6F1E7">readupstream.org</p></div>
 </section>
 
 <script>
@@ -139,7 +150,7 @@ function lines(id, n, gap, color){
     h+=`<path d="${d}" stroke="${color}" stroke-width="${i%4==1?2:1.4}" fill="none" stroke-linecap="round" opacity="${.25+(i%4)*.12}"/>`;}
   g.innerHTML=h;
 }
-lines('lines0',30,40,'#7A8A92'); lines('lines7',30,40,'#7A8A92');
+lines('lines0',30,40,'#7A8A92'); lines('lines8',30,40,'#7A8A92');
 // seats
 const seats=document.getElementById('seats'); const stars=document.getElementById('stars'); const N=5; const R=150;
 const ratings=[4,5,3,4,5];
@@ -148,8 +159,9 @@ for(let i=0;i<N;i++){const a=-Math.PI/2+i*2*Math.PI/N, x=250+R*Math.cos(a), y=25
   seats.innerHTML+=`<g class="person" id="seat${i}"><path d="M${x1} ${y1} A${sr} ${sr} 0 0 1 ${x2} ${y2}" fill="none" stroke-width="20" stroke-linecap="round"/><circle cx="${x}" cy="${y}" r="24" stroke-width="3.5"/></g>`;
   let st=''; for(let k=0;k<5;k++){const tx=250+(R+80)*Math.cos(a), ty=250+(R+72)*Math.sin(a)+6; const sx=tx-36+k*18, sy=ty; st+=`<text x="${sx}" y="${sy}" font-size="18" text-anchor="middle" fill="${k<ratings[i]?'#C46F57':'#D8CFBD'}">★</text>`;}
   stars.innerHTML+=`<g id="st${i}" style="opacity:0;transition:opacity .4s">${st}</g>`;}
-let T=[0,4.5,9,13.5,18,22.5,29,34]; // scene start seconds (overridden by window.SCENES)
+let T=[0,4.5,9,13.5,18,22.5,29,34,40]; // scene start seconds (overridden by window.SCENES)
 window.play=()=>{ if(window.SCENES) T=window.SCENES;
+  if(window.LATE) setTimeout(()=>document.getElementById('ex1').classList.add('show'),window.LATE*1000);
   T.forEach((t,i)=>setTimeout(()=>{document.querySelectorAll('.scene').forEach(s=>s.classList.remove('on'));document.getElementById('s'+i).classList.add('on');},t*1000));
   for(let i=0;i<N;i++){setTimeout(()=>{document.querySelectorAll('.person').forEach(s=>s.classList.remove('lit'));document.getElementById('seat'+i).classList.add('lit');document.getElementById('st'+i).style.opacity=1;},(T[5]+2+i*1.5)*1000);}
   setTimeout(()=>document.querySelectorAll('.person').forEach(s=>s.classList.remove('lit')),(T[5]+2+N*1.5)*1000);

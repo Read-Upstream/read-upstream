@@ -3,7 +3,7 @@
 export const STEPS = [
   {
     title: "Find a place and time",
-    body: "A living room, a library room, an office after hours. Meet about once a month at a regular time, so nobody has to ask when the next one is.",
+    body: "A living room, a library room, an office after hours, or around a fire pit. Meet about once a month at a regular time, so nobody has to ask when the next one is.",
   },
   {
     title: "Set your book criteria",
@@ -11,7 +11,7 @@ export const STEPS = [
   },
   {
     title: "Choose the first book",
-    body: "Use the book lists to find books that many trusted lists agree on. Give people three to four weeks to read it.",
+    body: "Consider a book that multiple trusted lists agree on. Give people three to four weeks to read it.",
   },
   {
     title: "Invite a few people",
