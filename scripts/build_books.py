@@ -2,10 +2,9 @@
 sheet plus src/data/foundation-list.json.
 
 Usage: python scripts/build_books.py path/to/books.xlsx [covers.json]
-Requires openpyxl. Affiliate parameters are stripped from every Amazon link.
+Requires openpyxl. Then merges the extra lists in data/lists/ (see add_lists.py). Affiliate parameters are stripped from every Amazon link.
 """
 import json, re, sys, unicodedata, os
-import openpyxl
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 DATA = os.path.join(HERE, "..", "src", "data")
@@ -65,6 +64,8 @@ def year(v):
 
 
 def main(xlsx, covers_path=None):
+    import openpyxl
+
     wb = openpyxl.load_workbook(xlsx, data_only=True)
     master = {}
     for r in list(wb["Master List"].iter_rows(values_only=True))[1:]:
@@ -146,6 +147,11 @@ def main(xlsx, covers_path=None):
     with open(os.path.join(DATA, "books.json"), "w") as f:
         json.dump({"lists": lists_out, "books": out_books}, f, ensure_ascii=False, separators=(",", ":"))
     print(len(out_books), "books,", len(lists_out), "lists,", sum(1 for b in out_books if "c" in b), "covers")
+
+    # The extra lists kept as text files in data/lists/
+    sys.path.insert(0, HERE)
+    from add_lists import merge
+    merge()
 
 
 if __name__ == "__main__":
