@@ -31,6 +31,8 @@ export const PROVO = {
   // sha256("dev-provo-organizer"): open /c/provo-dads/organize?k=dev-provo-organizer locally.
   organizer_key_hash: "b0a4703f6b4aed92cc93d1cc8e72fabdff752eee531c3b4151e93fda17909f1a",
   setup_done: true,
+  invite_code: "devprovo",
+  who_can_invite: "organizers" as const,
 };
 
 export const SEED_CHAPTERS = [PROVO];

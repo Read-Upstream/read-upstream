@@ -1,6 +1,9 @@
 import { notFound } from "next/navigation";
 import type { Metadata } from "next";
-import { getChapter } from "@/lib/db";
+import { chapterPrivate, getChapter } from "@/lib/db";
+import { currentPerson, membersOf, openProposals, roleIn } from "@/lib/members";
+import { isKidsClub } from "@/lib/clubs";
+import { MemberArea } from "./MemberArea";
 import { todayISO } from "@/lib/dates";
 import { MeetingHeader, MeetingRecord } from "@/components/MeetingCard";
 import { RecordOpener } from "./RecordOpener";
@@ -19,10 +22,20 @@ export async function generateMetadata({ params }: PageProps<"/c/[slug]">): Prom
   return c ? { title: c.name, description: `${c.name}: ${c.schedule ?? ""} at ${c.place ?? ""}.` } : {};
 }
 
-export default async function ChapterPage({ params }: PageProps<"/c/[slug]">) {
+export default async function ChapterPage({ params, searchParams }: PageProps<"/c/[slug]">) {
   const { slug } = await params;
-  const c = await getChapter(slug);
+  const { joined } = await searchParams;
+  const [c, me] = await Promise.all([getChapter(slug), currentPerson()]);
   if (!c) notFound();
+  const role = me ? await roleIn(c.id, me.id) : null;
+  const member =
+    me && role
+      ? await (async () => {
+          const [priv, proposals, members] = await Promise.all([chapterPrivate(slug), openProposals(c.id), membersOf(c.id)]);
+          const canInvite = role === "organizer" || priv?.whoCanInvite === "members";
+          return { proposals, count: members.length, inviteCode: canInvite ? priv?.inviteCode ?? null : null };
+        })()
+      : null;
 
   const today = todayISO();
   const upcoming = c.meetings.filter((m) => m.date >= today);
@@ -76,8 +89,8 @@ export default async function ChapterPage({ params }: PageProps<"/c/[slug]">) {
               url={`${SITE.url}/c/${c.slug}`}
               title={c.name}
               text={`Join us at ${c.name}${next.book_title ? `. We're reading ${next.book_title}` : ""}.`}
-              shareLabel="Invite a friend"
-              copyLabel="Copy invite link"
+              shareLabel="Share this page"
+              copyLabel="Copy page link"
               className="contents"
             />
           </div>
@@ -131,6 +144,20 @@ export default async function ChapterPage({ params }: PageProps<"/c/[slug]">) {
         </section>
       )}
 
+      {me && member && (
+        <MemberArea
+          slug={c.slug}
+          clubName={c.name}
+          proposals={member.proposals}
+          myId={me.id}
+          isOrganizer={role === "organizer"}
+          inviteCode={member.inviteCode}
+          forKids={isKidsClub(c.audience)}
+          memberCount={member.count}
+          joined={joined === "1"}
+        />
+      )}
+
       <div className="mt-10 grid gap-8 sm:grid-cols-2">
         {c.criteria.length > 0 && <section aria-labelledby="criteria">
           <h2 id="criteria" className="text-2xl">How we choose books</h2>
@@ -165,9 +192,18 @@ export default async function ChapterPage({ params }: PageProps<"/c/[slug]">) {
           ))}
         </ol>
       </section>
-      <p className="mt-12 border-t border-rule pt-4 text-sm text-muted">
-        Running this club? <a href={`/c/${c.slug}/organize`} className="font-semibold text-ink underline">Organizer tools</a>
-      </p>
+      {!member && (
+        <p className="mt-12 border-t border-rule pt-4 text-sm text-muted">
+          {me ? (
+            <>Want to join? Ask a member for an invite link.</>
+          ) : (
+            <>
+              Member? <a href={`/signin?next=/c/${c.slug}`} className="font-semibold text-ink underline">Sign in</a>
+            </>
+          )}{" "}
+          · Running this club? <a href={`/c/${c.slug}/organize`} className="font-semibold text-ink underline">Organizer tools</a>
+        </p>
+      )}
     </div>
   );
 }

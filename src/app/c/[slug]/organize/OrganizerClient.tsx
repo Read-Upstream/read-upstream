@@ -5,11 +5,18 @@ import Link from "next/link";
 import QRCode from "qrcode";
 import {
   deleteMeetingAction,
+  dismissProposal,
+  pickProposal,
+  removeMemberAction,
+  resetInviteLink,
   saveDetails,
   saveMeetingAction,
+  setRole,
+  setWhoCanInvite,
   type DetailsInput,
 } from "@/app/club-actions";
-import type { OrganizerView } from "@/lib/db";
+import { InvitePanel, ProposalList } from "../MemberArea";
+import type { OrganizerData as OrganizerView } from "@/lib/organizer";
 import type { Meeting } from "@/lib/types";
 import {
   AUDIENCE_LABEL,
@@ -86,6 +93,7 @@ export function OrganizerClient({ slug, orgKey, initial, startInSetup }: Props) 
   const auth = useMemo(() => ({ slug, key: orgKey }), [slug, orgKey]);
 
   useEffect(() => {
+    if (!orgKey) return;
     rememberKey(slug, orgKey);
     // Keep the key out of the address bar once it's saved on this phone.
     window.history.replaceState(null, "", `/c/${slug}/organize`);
@@ -408,7 +416,14 @@ function ShareStep({ auth, view }: { auth: Auth; view: OrganizerView }) {
         <p className="mt-3 rounded-md bg-paper px-3 py-2 text-sm">{inviteText(view, url)}</p>
         <CopyShare url={url} text={inviteText(view, url)} title={view.chapter.name} shareLabel="Invite people" className="mt-4" />
       </div>
-      <OrganizerLinkCard auth={auth} view={view} />
+      {auth.key ? <OrganizerLinkCard auth={auth} view={view} /> : null}
+      {!view.me && (
+        <p className="text-sm">
+          Want to sign in from anywhere instead?{" "}
+          <Link href={`/signup?next=/c/${auth.slug}/organize`} className="font-semibold underline">Create an account</Link> and this
+          club is tied to it.
+        </p>
+      )}
     </>
   );
 }
@@ -439,19 +454,31 @@ function Dashboard({ auth, view, setView }: { auth: Auth; view: OrganizerView; s
         <section className="card p-5" aria-labelledby="invite">
           <div className="flex items-center gap-2">
             <ShareIcon size={28} />
-            <h2 id="invite" className="text-xl">Invite people</h2>
+            <h2 id="invite" className="text-xl">Share the club page</h2>
           </div>
           <p className="mt-2 text-sm">{inviteText(view, url)}</p>
-          <CopyShare url={url} text={inviteText(view, url)} title={c.name} shareLabel="Invite" className="mt-4" />
+          <CopyShare url={url} text={inviteText(view, url)} title={c.name} shareLabel="Share" className="mt-4" />
+          <p className="mt-3 text-xs text-muted">Anyone can see this page. To let people join and propose books, send the invite link under Members and invites.</p>
         </section>
         {recordable && <RecordCard auth={auth} view={view} m={recordable} tonight={Boolean(tonight)} />}
       </div>
 
       <Meetings auth={auth} view={view} setView={setView} />
+      <Members auth={auth} view={view} setView={setView} />
       <Details auth={auth} view={view} setView={setView} />
 
-      <div className="mt-10">
-        <OrganizerLinkCard auth={auth} view={view} />
+      <div className="mt-10 space-y-4">
+        {view.me ? (
+          <p className="text-sm text-muted">
+            Signed in as {view.me.name}. You can open these tools from any device by signing in.
+          </p>
+        ) : (
+          <p className="text-sm">
+            <Link href={`/signup?next=/c/${auth.slug}/organize`} className="font-semibold underline">Create an account</Link> to open
+            these tools from any device without the private link.
+          </p>
+        )}
+        {auth.key ? <OrganizerLinkCard auth={auth} view={view} /> : null}
       </div>
     </div>
   );
@@ -720,6 +747,146 @@ function Details({ auth, view, setView }: { auth: Auth; view: OrganizerView; set
           {act.saved && !act.pending && <p role="status" className="text-muted">Saved.</p>}
         </div>
       </form>
+    </section>
+  );
+}
+
+function Members({ auth, view, setView }: { auth: Auth; view: OrganizerView; setView: (v: OrganizerView) => void }) {
+  const act = useAction(auth, setView);
+  const c = view.chapter;
+  const today = todayISO();
+  const openMeeting = c.meetings.find((m) => m.date >= today && !m.book_title);
+  const last = c.meetings[c.meetings.length - 1];
+  const sched = parseSchedule(c.schedule, c.meeting_time);
+  const weeks = FREQUENCIES.find((f) => f.id === sched.freq)?.weeks ?? 4;
+  const defaultDate = last && last.date >= today ? addDays(last.date, weeks * 7) : nextOn(sched.weekday, 14);
+  const [picking, setPicking] = useState<string | null>(null);
+  const [date, setDate] = useState(defaultDate);
+  const organizers = view.members.filter((m) => m.role === "organizer").length;
+
+  return (
+    <section className="mt-10" aria-labelledby="members">
+      <div className="flex items-center gap-2">
+        <ShareIcon size={28} />
+        <h2 id="members" className="text-2xl">Members and invites</h2>
+      </div>
+
+      <div className="card mt-4 space-y-5 p-5">
+        <InvitePanel slug={auth.slug} code={view.inviteCode} clubName={c.name} />
+        <fieldset>
+          <legend className="label">Who can invite people</legend>
+          <div className="grid gap-2 sm:grid-cols-2">
+            {([
+              ["organizers", "Only organizers"],
+              ["members", "Any member"],
+            ] as const).map(([v, l]) => (
+              <label
+                key={v}
+                className="flex min-h-12 cursor-pointer items-center gap-2 rounded-md border-[1.5px] border-stream bg-card px-3 has-[:checked]:border-ink has-[:checked]:bg-paper"
+              >
+                <input
+                  type="radio"
+                  name="who"
+                  checked={view.whoCanInvite === v}
+                  onChange={() => act.run(() => setWhoCanInvite(auth, v))}
+                  className="size-4 accent-ink"
+                />
+                <span>{l}</span>
+              </label>
+            ))}
+          </div>
+        </fieldset>
+        <p className="text-sm text-muted">
+          Link shared too widely?{" "}
+          <button type="button" onClick={() => act.run(() => resetInviteLink(auth))} className="font-semibold text-ink underline">
+            Make a new invite link
+          </button>
+          . The old one stops working; members stay members.
+        </p>
+      </div>
+
+      <div className="card mt-4 p-5">
+        <h3 className="text-xl">
+          {view.members.length} {view.members.length === 1 ? "member" : "members"}
+        </h3>
+        {view.members.length === 0 ? (
+          <p className="mt-2 text-muted">Nobody has joined with an account yet. Send the invite link above.</p>
+        ) : (
+          <ul className="mt-3 divide-y divide-rule">
+            {view.members.map((m) => (
+              <li key={m.id} className="flex flex-wrap items-center gap-x-3 gap-y-1 py-2.5">
+                <span className="min-w-0 flex-1 font-semibold">
+                  {m.name}
+                  {view.me?.id === m.id ? <span className="font-normal text-muted"> (you)</span> : null}
+                </span>
+                <span className="text-sm text-muted">{m.role === "organizer" ? "Organizer" : "Member"}</span>
+                {m.role === "member" ? (
+                  <button type="button" onClick={() => act.run(() => setRole(auth, m.id, "organizer"))} className="text-sm font-semibold underline">
+                    Make organizer
+                  </button>
+                ) : organizers > 1 ? (
+                  <button type="button" onClick={() => act.run(() => setRole(auth, m.id, "member"))} className="text-sm font-semibold underline">
+                    Make member
+                  </button>
+                ) : null}
+                {(m.role === "member" || organizers > 1) && view.me?.id !== m.id && (
+                  <button type="button" onClick={() => act.run(() => removeMemberAction(auth, m.id))} className="text-sm font-semibold underline">
+                    Remove
+                  </button>
+                )}
+              </li>
+            ))}
+          </ul>
+        )}
+      </div>
+
+      <div className="card mt-4 p-5">
+        <h3 className="text-xl">Proposed books</h3>
+        <p className="mt-1 text-sm text-muted">
+          {openMeeting
+            ? `“Make it the next book” sets the book for No. ${openMeeting.number} on ${formatDate(openMeeting.date)}.`
+            : "Every meeting on the list has a book, so “Make it the next book” adds a new meeting."}
+        </p>
+        <div className="mt-4">
+          <ProposalList
+            proposals={view.proposals}
+            canRemove={() => false}
+            onRemove={() => {}}
+            extra={(p) =>
+              picking === p.id && !openMeeting ? (
+                <span className="flex flex-wrap items-center gap-2">
+                  <input
+                    type="date"
+                    value={date}
+                    onChange={(e) => setDate(e.target.value)}
+                    aria-label="Meeting date"
+                    className="field min-h-10 w-auto py-1"
+                  />
+                  <button type="button" disabled={act.pending} onClick={() => act.run(() => pickProposal(auth, p.id, date), () => setPicking(null))} className="btn-primary min-h-10 px-3 text-sm">
+                    Add meeting
+                  </button>
+                  <button type="button" onClick={() => setPicking(null)} className="text-sm font-semibold underline">Cancel</button>
+                </span>
+              ) : (
+                <>
+                  <button
+                    type="button"
+                    disabled={act.pending}
+                    onClick={() => (openMeeting ? act.run(() => pickProposal(auth, p.id)) : setPicking(p.id))}
+                    className="btn-primary min-h-10 px-3 text-sm"
+                  >
+                    Make it the next book
+                  </button>
+                  <button type="button" onClick={() => act.run(() => dismissProposal(auth, p.id))} className="text-sm font-semibold underline">
+                    Remove
+                  </button>
+                </>
+              )
+            }
+          />
+        </div>
+      </div>
+      {act.error && <p role="alert" className="mt-3 font-semibold">{act.error}</p>}
     </section>
   );
 }

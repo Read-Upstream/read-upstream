@@ -8,7 +8,8 @@ Ordered list of what's next. Top item is next. Move items to `LOG.md` when done.
 4. Turn on branch protection on main (Jordan: see `FOR-JORDAN.md`).
 
 ## After launch
-- Email organizers their private link (needs an email service in Jordan's name, e.g. Resend) and add "email me my link" recovery.
+- Email service in Jordan's name (e.g. Resend): password reset, meeting reminders, organizer link recovery.
+- Google and Apple sign-in.
 - Let organizers pick a book straight from /lists ("Choose for my club").
 - Show the site to Micah Roberts; get approval and the Bentonville reading history.
 - Research the two missing Foundation-list trends (girls; boys, with Boys Adrift).

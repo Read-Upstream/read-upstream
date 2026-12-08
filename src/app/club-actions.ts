@@ -2,15 +2,10 @@
 
 import { headers } from "next/headers";
 import { createHash } from "crypto";
-import {
-  authorizeOrganizer,
-  createClub,
-  removeMeeting,
-  saveMeeting,
-  updateClub,
-  type ChapterPatch,
-  type OrganizerView,
-} from "@/lib/db";
+import { randomBytes } from "crypto";
+import { createClub, rawChapter, removeMeeting, saveMeeting, updateClub, type ChapterPatch } from "@/lib/db";
+import { organizerAccess, withExtras, type OrganizerData } from "@/lib/organizer";
+import { addMember, currentPerson, getProposal, removeMember, setProposalStatus } from "@/lib/members";
 import {
   CRITERIA_SUGGESTIONS,
   FORMAT_DEFAULTS,
@@ -82,6 +77,9 @@ export async function startClub(_prev: StartState, form: FormData): Promise<Star
     });
     if (r === "rate_limited")
       return { status: "error", message: "That's a lot of new clubs from here today. Please try again tomorrow." };
+    const me = await currentPerson();
+    const c = me ? await rawChapter(r.slug) : null;
+    if (me && c) await addMember(c.id, me.id, "organizer");
     return { status: "ok", slug: r.slug, key: r.key };
   } catch (e) {
     console.error("startClub", e);
@@ -92,20 +90,19 @@ export async function startClub(_prev: StartState, form: FormData): Promise<Star
 // ---------- Organizer tools ----------
 
 type Auth = { slug: string; key: string };
-type Result<T = undefined> = { ok: true; view: OrganizerView; data?: T } | { ok: false; error: string };
+type Result = { ok: true; view: OrganizerData } | { ok: false; error: string };
 
 const NO_ACCESS = { ok: false as const, error: "That organizer link didn't work. Use the full link you saved." };
 
 // No revalidatePath: club pages render fresh on every request (force-dynamic), and a
 // revalidate would refresh, and reset, the organizer page mid-setup.
 async function refreshed(a: Auth): Promise<Result> {
-  const view = await authorizeOrganizer(a.slug, a.key);
-  return view ? { ok: true, view } : NO_ACCESS;
+  const view = await organizerAccess(a.slug, a.key);
+  return view ? { ok: true, view: await withExtras(view) } : NO_ACCESS;
 }
 
 export async function getOrganizer(a: Auth): Promise<Result> {
-  const view = await authorizeOrganizer(a.slug, a.key);
-  return view ? { ok: true, view } : NO_ACCESS;
+  return refreshed(a);
 }
 
 export type DetailsInput = {
@@ -123,7 +120,7 @@ export type DetailsInput = {
 };
 
 export async function saveDetails(a: Auth, input: DetailsInput): Promise<Result> {
-  const v = await authorizeOrganizer(a.slug, a.key);
+  const v = await organizerAccess(a.slug, a.key);
   if (!v) return NO_ACCESS;
   const patch: ChapterPatch = {};
   if (input.name !== undefined) {
@@ -171,7 +168,7 @@ async function resolveBook(title: string, author: string | null) {
 export type MeetingInput = { number: number; date: string; title: string; author?: string };
 
 export async function saveMeetingAction(a: Auth, input: MeetingInput): Promise<Result> {
-  const v = await authorizeOrganizer(a.slug, a.key);
+  const v = await organizerAccess(a.slug, a.key);
   if (!v) return NO_ACCESS;
   const number = Math.round(Number(input.number));
   const existing = v.chapter.meetings.find((m) => m.number === number);
@@ -194,7 +191,7 @@ export async function saveMeetingAction(a: Auth, input: MeetingInput): Promise<R
 }
 
 export async function deleteMeetingAction(a: Auth, number: number): Promise<Result> {
-  const v = await authorizeOrganizer(a.slug, a.key);
+  const v = await organizerAccess(a.slug, a.key);
   if (!v) return NO_ACCESS;
   const m = v.chapter.meetings.find((x) => x.number === number);
   const maxNumber = Math.max(0, ...v.chapter.meetings.map((x) => x.number));
@@ -206,3 +203,85 @@ export async function deleteMeetingAction(a: Auth, number: number): Promise<Resu
   return refreshed(a);
 }
 
+
+// ---------- Members (organizer side) ----------
+
+export async function setWhoCanInvite(a: Auth, who: "organizers" | "members"): Promise<Result> {
+  const v = await organizerAccess(a.slug, a.key);
+  if (!v) return NO_ACCESS;
+  await updateClub(v.chapter.id, { who_can_invite: who === "members" ? "members" : "organizers" });
+  return refreshed(a);
+}
+
+export async function resetInviteLink(a: Auth): Promise<Result> {
+  const v = await organizerAccess(a.slug, a.key);
+  if (!v) return NO_ACCESS;
+  await updateClub(v.chapter.id, { invite_code: randomBytes(6).toString("hex").slice(0, 8) });
+  return refreshed(a);
+}
+
+export async function removeMemberAction(a: Auth, personId: string): Promise<Result> {
+  const base = await organizerAccess(a.slug, a.key);
+  if (!base) return NO_ACCESS;
+  const v = await withExtras(base);
+  const target = v.members.find((m) => m.id === personId);
+  if (!target) return refreshed(a);
+  if (target.role === "organizer" && v.members.filter((m) => m.role === "organizer").length <= 1)
+    return { ok: false, error: "A club needs at least one organizer." };
+  await removeMember(v.chapter.id, personId);
+  return refreshed(a);
+}
+
+export async function setRole(a: Auth, personId: string, role: "organizer" | "member"): Promise<Result> {
+  const base = await organizerAccess(a.slug, a.key);
+  if (!base) return NO_ACCESS;
+  const v = await withExtras(base);
+  const target = v.members.find((m) => m.id === personId);
+  if (!target) return refreshed(a);
+  if (role === "member" && target.role === "organizer" && v.members.filter((m) => m.role === "organizer").length <= 1)
+    return { ok: false, error: "A club needs at least one organizer." };
+  await removeMember(v.chapter.id, personId);
+  await addMember(v.chapter.id, personId, role);
+  return refreshed(a);
+}
+
+/** Make a member's proposal the next book: the first upcoming meeting without a book, or a new meeting. */
+export async function pickProposal(a: Auth, proposalId: string, newDate?: string): Promise<Result> {
+  const v = await organizerAccess(a.slug, a.key);
+  if (!v) return NO_ACCESS;
+  const p = await getProposal(proposalId);
+  if (!p || p.chapter_id !== v.chapter.id || p.status !== "open") return refreshed(a);
+  const today = todayISO();
+  const ms = v.chapter.meetings;
+  const open = ms.find((m) => m.date >= today && !m.book_title);
+  if (open) {
+    await saveMeeting(v.chapter.id, {
+      number: open.number,
+      date: open.date,
+      book_title: p.title,
+      book_author: p.author,
+      book_cover_url: p.cover_url,
+    });
+  } else {
+    if (!newDate || !isValidISODate(newDate)) return { ok: false, error: "Pick a date for the meeting." };
+    const last = ms[ms.length - 1];
+    if (last && newDate <= last.date) return { ok: false, error: "Pick a date after the last meeting." };
+    await saveMeeting(v.chapter.id, {
+      number: (last?.number ?? 0) + 1,
+      date: newDate,
+      book_title: p.title,
+      book_author: p.author,
+      book_cover_url: p.cover_url,
+    });
+  }
+  await setProposalStatus(p.id, "picked");
+  return refreshed(a);
+}
+
+export async function dismissProposal(a: Auth, proposalId: string): Promise<Result> {
+  const v = await organizerAccess(a.slug, a.key);
+  if (!v) return NO_ACCESS;
+  const p = await getProposal(proposalId);
+  if (p && p.chapter_id === v.chapter.id) await setProposalStatus(p.id, "removed");
+  return refreshed(a);
+}

@@ -20,10 +20,15 @@ type ChapterRow = Row<Chapter> & {
   zip?: string | null;
   creator_ip_hash?: string | null;
   setup_done?: boolean | null;
+  invite_code?: string | null;
+  who_can_invite?: "organizers" | "members" | null;
   created_at?: string;
 };
 export type ChapterPatch = Partial<
-  Pick<ChapterRow, "name" | "place" | "schedule" | "meeting_time" | "criteria" | "format" | "ages" | "about" | "town" | "setup_done">
+  Pick<
+    ChapterRow,
+    "name" | "place" | "schedule" | "meeting_time" | "criteria" | "format" | "ages" | "about" | "town" | "setup_done" | "invite_code" | "who_can_invite"
+  >
 >;
 type MeetingRow = Omit<Meeting, "notes" | "results">;
 type RatingRow = { id: string; meeting_id: string; device_id: string; finished: boolean; stars: number | null };
@@ -151,11 +156,27 @@ type LocalDB = {
   notes: NotesRow[];
   ratings: RatingRow[];
   interest: (InterestInput & { id: string; created_at: string })[];
+  // Member accounts (see members.ts). Optional so older local files still load.
+  people?: { id: string; email: string; name: string; password_hash: string; created_at: string }[];
+  sessions?: { token_hash: string; person_id: string; expires_at: string }[];
+  memberships?: { chapter_id: string; person_id: string; role: "organizer" | "member"; joined_at: string }[];
+  proposals?: {
+    id: string;
+    chapter_id: string;
+    person_id: string | null;
+    title: string;
+    author: string | null;
+    cover_url: string | null;
+    note: string | null;
+    status: "open" | "picked" | "removed";
+    created_at: string;
+  }[];
 };
+export type { LocalDB };
 
 const LOCAL_PATH = path.join(process.cwd(), ".data", "local-db.json");
 
-async function loadLocal(): Promise<LocalDB> {
+export async function loadLocal(): Promise<LocalDB> {
   try {
     return JSON.parse(await fs.readFile(LOCAL_PATH, "utf8"));
   } catch {
@@ -176,7 +197,7 @@ async function saveLocal(db: LocalDB) {
   await fs.mkdir(path.dirname(LOCAL_PATH), { recursive: true });
   await fs.writeFile(LOCAL_PATH, JSON.stringify(db, null, 2));
 }
-function mutate(fn: (db: LocalDB) => void | string): Promise<string | void> {
+export function mutate(fn: (db: LocalDB) => void | string): Promise<string | void> {
   const next = writeChain.then(async () => {
     const db = await loadLocal();
     const r = fn(db);
@@ -274,12 +295,28 @@ const localStore: Store = {
 // ---------- Choose a store ----------
 
 let cached: Store | null = null;
+let cachedClient: SupabaseClient | null = null;
+
+/** The Supabase service client, or null when running locally on the JSON file. */
+export function serviceClient(): SupabaseClient | null {
+  store();
+  return cachedClient;
+}
+
+/** A fresh client for one auth call (sign-in sets session state on the client). */
+export function freshAuthClient(): SupabaseClient | null {
+  const url = process.env.SUPABASE_URL || process.env.NEXT_PUBLIC_SUPABASE_URL;
+  const key = process.env.SUPABASE_SERVICE_ROLE_KEY || process.env.SUPABASE_SECRET_KEY;
+  return url && key ? createClient(url, key, { auth: { persistSession: false, autoRefreshToken: false } }) : null;
+}
+
 function store(): Store {
   if (cached) return cached;
   const url = process.env.SUPABASE_URL || process.env.NEXT_PUBLIC_SUPABASE_URL;
   const key = process.env.SUPABASE_SERVICE_ROLE_KEY || process.env.SUPABASE_SECRET_KEY;
   if (url && key) {
-    cached = supabaseStore(createClient(url, key, { auth: { persistSession: false } }));
+    cachedClient = createClient(url, key, { auth: { persistSession: false } });
+    cached = supabaseStore(cachedClient);
   } else if (process.env.VERCEL) {
     throw new Error("Supabase is not connected: set SUPABASE_URL and SUPABASE_SERVICE_ROLE_KEY in Vercel.");
   } else {
@@ -456,6 +493,8 @@ export async function createClub(c: NewClub): Promise<{ slug: string; key: strin
       record_key: newKey(6).replace(/[-_]/g, "x").slice(0, 8).toLowerCase(),
       organizer_key_hash: hashKey(key),
       organizer_email: c.email,
+      invite_code: newKey(6).replace(/[-_]/g, "x").slice(0, 8).toLowerCase(),
+      who_can_invite: "organizers",
       zip: c.zip,
       creator_ip_hash: c.ip_hash,
       setup_done: false,
@@ -470,18 +509,51 @@ export type OrganizerView = {
   recordKey: string;
   email: string | null;
   setupDone: boolean;
+  inviteCode: string;
+  whoCanInvite: "organizers" | "members";
 };
 
-/** Returns the chapter with its private bits if the organizer key is right, otherwise null. */
-export async function authorizeOrganizer(slug: string, key: string): Promise<OrganizerView | null> {
+/** Private chapter fields for the members area (never sent to the public page). */
+export async function chapterPrivate(slug: string) {
   const c = await store().chapterBySlug(slug);
-  if (!c || !key || !c.organizer_key_hash || !safeEqual(c.organizer_key_hash, hashKey(key.trim()))) return null;
+  if (!c) return null;
+  return {
+    id: c.id,
+    recordKey: c.record_key,
+    inviteCode: c.invite_code ?? "",
+    whoCanInvite: (c.who_can_invite ?? "organizers") as "organizers" | "members",
+    email: c.organizer_email ?? null,
+    setupDone: c.setup_done !== false,
+  };
+}
+
+export function keyMatches(c: { organizer_key_hash?: string | null }, key: string) {
+  return Boolean(key && c.organizer_key_hash && safeEqual(c.organizer_key_hash, hashKey(key.trim())));
+}
+
+/** Organizer view by chapter, once the caller has been authorized some other way (e.g. signed-in organizer). */
+export async function organizerViewFor(slug: string): Promise<OrganizerView | null> {
+  const c = await store().chapterBySlug(slug);
+  if (!c) return null;
   return {
     chapter: await assemble(c),
     recordKey: c.record_key,
     email: c.organizer_email ?? null,
     setupDone: c.setup_done !== false,
+    inviteCode: c.invite_code ?? "",
+    whoCanInvite: c.who_can_invite ?? "organizers",
   };
+}
+
+export async function rawChapter(slug: string) {
+  return store().chapterBySlug(slug);
+}
+
+/** Returns the chapter with its private bits if the organizer key is right, otherwise null. */
+export async function authorizeOrganizer(slug: string, key: string): Promise<OrganizerView | null> {
+  const c = await store().chapterBySlug(slug);
+  if (!c || !keyMatches(c, key)) return null;
+  return organizerViewFor(slug);
 }
 
 export async function updateClub(chapterId: string, patch: ChapterPatch) {

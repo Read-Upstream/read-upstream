@@ -1,5 +1,7 @@
 import type { Metadata } from "next";
 import { authorizeOrganizer } from "@/lib/db";
+import { organizerAccess, withExtras } from "@/lib/organizer";
+import { addMember, currentPerson } from "@/lib/members";
 import { OrganizerGate } from "./OrganizerGate";
 import { OrganizerClient } from "./OrganizerClient";
 
@@ -14,8 +16,14 @@ export default async function OrganizePage({ params, searchParams }: PageProps<"
   const { slug } = await params;
   const { k, setup } = await searchParams;
   const key = typeof k === "string" ? k : "";
-  const view = key ? await authorizeOrganizer(slug, key) : null;
+  const me = await currentPerson();
 
-  if (!view) return <OrganizerGate slug={slug} tried={Boolean(key)} />;
-  return <OrganizerClient slug={slug} orgKey={key} initial={view} startInSetup={setup === "1" || !view.setupDone} />;
+  // Signed in and holding the organizer link: tie the club to this account.
+  const byKey = key ? await authorizeOrganizer(slug, key) : null;
+  if (byKey && me) await addMember(byKey.chapter.id, me.id, "organizer");
+
+  const view = byKey ?? (await organizerAccess(slug, ""));
+  if (!view) return <OrganizerGate slug={slug} tried={Boolean(key)} signedIn={Boolean(me)} />;
+  const data = await withExtras(view);
+  return <OrganizerClient slug={slug} orgKey={byKey ? key : ""} initial={data} startInSetup={setup === "1" || !view.setupDone} />;
 }
