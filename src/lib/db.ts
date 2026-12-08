@@ -2,7 +2,7 @@ import "server-only";
 import { createClient, type SupabaseClient } from "@supabase/supabase-js";
 import { promises as fs } from "fs";
 import path from "path";
-import { randomUUID, timingSafeEqual } from "crypto";
+import { createHash, randomBytes, randomUUID, timingSafeEqual } from "crypto";
 import type { Chapter, ChapterWithMeetings, Meeting, Notes, Results } from "./types";
 import { SEED_CHAPTERS, SEED_MEETINGS } from "./seed";
 
@@ -13,7 +13,18 @@ import { SEED_CHAPTERS, SEED_MEETINGS } from "./seed";
  */
 
 type Row<T> = T & { id: string };
-type ChapterRow = Row<Chapter> & { record_key: string };
+type ChapterRow = Row<Chapter> & {
+  record_key: string;
+  organizer_key_hash?: string | null;
+  organizer_email?: string | null;
+  zip?: string | null;
+  creator_ip_hash?: string | null;
+  setup_done?: boolean | null;
+  created_at?: string;
+};
+export type ChapterPatch = Partial<
+  Pick<ChapterRow, "name" | "place" | "schedule" | "meeting_time" | "criteria" | "format" | "ages" | "about" | "town" | "setup_done">
+>;
 type MeetingRow = Omit<Meeting, "notes" | "results">;
 type RatingRow = { id: string; meeting_id: string; device_id: string; finished: boolean; stars: number | null };
 type NotesRow = Notes & { meeting_id: string };
@@ -38,6 +49,10 @@ interface Store {
   upsertNotes(meetingId: string, patch: Partial<Notes>): Promise<void>;
   upsertMeeting(m: Omit<MeetingRow, "id">): Promise<void>;
   addInterest(i: InterestInput): Promise<"ok" | "duplicate" | "rate_limited">;
+  createChapter(c: Omit<ChapterRow, "id">): Promise<"ok" | "taken">;
+  updateChapter(id: string, patch: ChapterPatch): Promise<void>;
+  deleteMeeting(chapterId: string, number: number): Promise<void>;
+  recentChaptersFrom(ipHash: string): Promise<number>;
 }
 
 // ---------- Supabase ----------
@@ -103,6 +118,27 @@ function supabaseStore(client: SupabaseClient): Store {
       if (error?.code === "23505") return "duplicate";
       if (error) throw new Error(error.message);
       return "ok";
+    },
+    async createChapter(c) {
+      const { error } = await client.from("chapters").insert(c);
+      if (error?.code === "23505") return "taken";
+      if (error) throw new Error(error.message);
+      return "ok";
+    },
+    async updateChapter(id, patch) {
+      must(await client.from("chapters").update(patch).eq("id", id));
+    },
+    async deleteMeeting(chapterId, number) {
+      must(await client.from("meetings").delete().eq("chapter_id", chapterId).eq("number", number));
+    },
+    async recentChaptersFrom(ipHash) {
+      const since = new Date(Date.now() - 24 * 60 * 60 * 1000).toISOString();
+      const { count } = await client
+        .from("chapters")
+        .select("id", { count: "exact", head: true })
+        .eq("creator_ip_hash", ipHash)
+        .gte("created_at", since);
+      return count ?? 0;
     },
   };
 }
@@ -204,6 +240,35 @@ const localStore: Store = {
     });
     return r as "ok" | "duplicate" | "rate_limited";
   },
+  async createChapter(c) {
+    const r = await mutate((db) => {
+      if (db.chapters.some((x) => x.slug === c.slug)) return "taken";
+      db.chapters.push({ ...c, id: randomUUID(), created_at: new Date().toISOString() });
+      return "ok";
+    });
+    return r as "ok" | "taken";
+  },
+  async updateChapter(id, patch) {
+    await mutate((db) => {
+      const c = db.chapters.find((x) => x.id === id);
+      if (c) Object.assign(c, patch);
+    });
+  },
+  async deleteMeeting(chapterId, number) {
+    await mutate((db) => {
+      const m = db.meetings.find((x) => x.chapter_id === chapterId && x.number === number);
+      if (!m) return;
+      db.meetings = db.meetings.filter((x) => x !== m);
+      db.notes = db.notes.filter((n) => n.meeting_id !== m.id);
+      db.ratings = db.ratings.filter((r) => r.meeting_id !== m.id);
+    });
+  },
+  async recentChaptersFrom(ipHash) {
+    const dayAgo = Date.now() - 24 * 60 * 60 * 1000;
+    return (await loadLocal()).chapters.filter(
+      (c) => c.creator_ip_hash === ipHash && c.created_at && Date.parse(c.created_at) > dayAgo,
+    ).length;
+  },
 };
 
 // ---------- Choose a store ----------
@@ -247,7 +312,20 @@ export function summarize(ratings: Pick<RatingRow, "finished" | "stars">[]): Res
 function strip(c: ChapterRow): Chapter {
   // never let the record key leave the server
   const { id, slug, name, place, schedule, meeting_time, criteria, format } = c;
-  return { id, slug, name, place, schedule, meeting_time, criteria: criteria ?? [], format: format ?? [] };
+  return {
+    id,
+    slug,
+    name,
+    audience: c.audience ?? "adults",
+    town: c.town ?? null,
+    ages: c.ages ?? null,
+    about: c.about ?? null,
+    place,
+    schedule,
+    meeting_time,
+    criteria: criteria ?? [],
+    format: format ?? [],
+  };
 }
 
 async function assemble(chapter: ChapterRow): Promise<ChapterWithMeetings> {
@@ -335,4 +413,88 @@ export async function updateNotes(chapter: ChapterWithMeetings, meeting: Meeting
 
 export async function addInterest(i: InterestInput) {
   return store().addInterest(i);
+}
+
+// ---------- Clubs and organizers ----------
+
+export function hashKey(key: string) {
+  return createHash("sha256").update(key).digest("hex");
+}
+
+function newKey(bytes: number) {
+  return randomBytes(bytes).toString("base64url");
+}
+
+export type NewClub = Pick<Chapter, "name" | "audience" | "town" | "ages" | "criteria" | "format"> & {
+  baseSlug: string;
+  zip: string | null;
+  email: string | null;
+  ip_hash: string;
+};
+
+export const MAX_CLUBS_PER_DAY = 5;
+
+/** Creates a chapter and returns its slug and the private organizer key (shown once, never stored). */
+export async function createClub(c: NewClub): Promise<{ slug: string; key: string } | "rate_limited"> {
+  const s = store();
+  if ((await s.recentChaptersFrom(c.ip_hash)) >= MAX_CLUBS_PER_DAY) return "rate_limited";
+  const key = newKey(12);
+  for (let i = 1; i <= 50; i++) {
+    const slug = i === 1 ? c.baseSlug : `${c.baseSlug}-${i}`;
+    const r = await s.createChapter({
+      slug,
+      name: c.name,
+      audience: c.audience,
+      town: c.town,
+      ages: c.ages,
+      about: null,
+      place: null,
+      schedule: null,
+      meeting_time: null,
+      criteria: c.criteria,
+      format: c.format,
+      record_key: newKey(6).replace(/[-_]/g, "x").slice(0, 8).toLowerCase(),
+      organizer_key_hash: hashKey(key),
+      organizer_email: c.email,
+      zip: c.zip,
+      creator_ip_hash: c.ip_hash,
+      setup_done: false,
+    });
+    if (r === "ok") return { slug, key };
+  }
+  throw new Error("Could not find a free address for this club.");
+}
+
+export type OrganizerView = {
+  chapter: ChapterWithMeetings;
+  recordKey: string;
+  email: string | null;
+  setupDone: boolean;
+};
+
+/** Returns the chapter with its private bits if the organizer key is right, otherwise null. */
+export async function authorizeOrganizer(slug: string, key: string): Promise<OrganizerView | null> {
+  const c = await store().chapterBySlug(slug);
+  if (!c || !key || !c.organizer_key_hash || !safeEqual(c.organizer_key_hash, hashKey(key.trim()))) return null;
+  return {
+    chapter: await assemble(c),
+    recordKey: c.record_key,
+    email: c.organizer_email ?? null,
+    setupDone: c.setup_done !== false,
+  };
+}
+
+export async function updateClub(chapterId: string, patch: ChapterPatch) {
+  await store().updateChapter(chapterId, patch);
+}
+
+export async function saveMeeting(
+  chapterId: string,
+  m: { number: number; date: string; book_title: string | null; book_author: string | null; book_cover_url: string | null },
+) {
+  await store().upsertMeeting({ chapter_id: chapterId, ...m });
+}
+
+export async function removeMeeting(chapterId: string, number: number) {
+  await store().deleteMeeting(chapterId, number);
 }

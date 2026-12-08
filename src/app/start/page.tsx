@@ -1,53 +1,52 @@
 import Link from "next/link";
 import type { Metadata } from "next";
-import { InterestForm } from "@/components/InterestForm";
-import { STEPS, FORMAT, RECORD_INTRO } from "@/lib/content";
+import { StartForm } from "./StartForm";
+import { CalendarIcon, ListIcon, RecordIcon, ShareIcon } from "@/components/ClubIcons";
 
 export const metadata: Metadata = {
-  title: "Start a chapter",
-  description: "Everything you need to start a book club that swims against the current. Free forever.",
+  title: "Start a book club",
+  description:
+    "Start a book club with your community. A page for your club, book lists, a simple format and a record of every meeting. No cost. Completely free.",
 };
+
+const GET = [
+  { icon: ShareIcon, title: "A page for your club", body: "One link with where and when you meet, the next book and everything you’ve read." },
+  { icon: ListIcon, title: "Books worth reading", body: "Pick from books that many trusted best-book lists agree on." },
+  { icon: CalendarIcon, title: "Dates that stick", body: "Members add each meeting to their calendar in one tap." },
+  { icon: RecordIcon, title: "A record of every night", body: "Two minutes on your phones: stars, the questions it raised, the next book." },
+];
 
 export default function Start() {
   return (
-    <div className="mx-auto max-w-3xl px-4 py-12">
-      <h1 className="text-4xl sm:text-5xl">Start a chapter</h1>
-      <p className="mt-4 text-lg">
-        A chapter is a book club that uses Read Upstream to choose books, run its nights and keep a record of what it read.
-        It costs nothing and always will. Clubs for kids are welcome, with a parent always running the chapter.
+    <div className="mx-auto max-w-4xl px-4 py-10 sm:py-14">
+      <p className="eyebrow">No cost. Completely free.</p>
+      <h1 className="mt-2 text-4xl leading-tight sm:text-5xl">Start a book club with your community</h1>
+      <p className="mt-3 max-w-2xl text-lg">
+        Three people and a book is enough. Answer two questions and your club&rsquo;s page is ready. Then take two minutes to
+        set the place, the night and the first book.
       </p>
 
-      <ol className="mt-10 space-y-6">
-        {STEPS.map((s, i) => (
-          <li key={s.title} className="flex gap-4">
-            <span className="serif w-8 shrink-0 text-3xl leading-none text-ink">{i + 1}</span>
-            <div>
-              <h2 className="text-2xl">{s.title}</h2>
-              <p className="mt-1">{s.body}</p>
-            </div>
-          </li>
-        ))}
-      </ol>
+      <div className="mt-10">
+        <StartForm />
+      </div>
 
-      <section className="card mt-12 p-6" aria-labelledby="night">
-        <h2 id="night" className="text-2xl">How a night runs</h2>
-        <ol className="mt-3 list-decimal space-y-2 pl-5">
-          {FORMAT.map((f) => <li key={f}>{f}</li>)}
-        </ol>
-      </section>
-
-      <section id="record" className="mt-12 scroll-mt-4" aria-labelledby="record-h">
-        <h2 id="record-h" className="text-2xl">The meeting record</h2>
-        <p className="mt-2">{RECORD_INTRO}</p>
-        <Link href="/c/provo-dads" className="mt-3 inline-block font-semibold underline">See the Provo chapter&rsquo;s page</Link>
-      </section>
-
-      <section className="mt-12" aria-labelledby="go">
-        <h2 id="go" className="text-2xl">Tell us you&rsquo;re starting one</h2>
-        <p className="mt-2 mb-4">
-          We&rsquo;ll set up your chapter page and record, and point anyone near you who signs up your way.
+      <section className="mt-16 border-t border-rule pt-10" aria-labelledby="get">
+        <h2 id="get" className="text-2xl sm:text-3xl">What your club gets</h2>
+        <ul className="mt-6 grid gap-6 sm:grid-cols-2">
+          {GET.map(({ icon: Icon, title, body }) => (
+            <li key={title} className="flex gap-4">
+              <span className="mt-0.5 shrink-0"><Icon size={36} /></span>
+              <div>
+                <p className="font-semibold">{title}</p>
+                <p className="mt-0.5 text-muted">{body}</p>
+              </div>
+            </li>
+          ))}
+        </ul>
+        <p className="mt-8 text-muted">
+          No accounts, no ads, no affiliate links. See a club in action:{" "}
+          <Link href="/c/provo-dads" className="font-semibold text-ink underline">Dad Book Club, Provo</Link>.
         </p>
-        <InterestForm defaultIntent="start" />
       </section>
     </div>
   );

@@ -1,0 +1,145 @@
+"use client";
+
+import { useState, useTransition } from "react";
+import { useRouter } from "next/navigation";
+import { startClub, type StartState } from "@/app/club-actions";
+import { AUDIENCES, isKidsClub, suggestName } from "@/lib/clubs";
+import { AudienceIcon } from "@/components/ClubIcons";
+import { rememberKey } from "@/lib/organizer-key";
+import type { Audience } from "@/lib/types";
+
+export function StartForm() {
+  // A plain submit handler (not a form action) so a validation error never clears what was typed.
+  const [state, setState] = useState<StartState>({ status: "idle", message: "" });
+  const [pending, startTransition] = useTransition();
+  const [audience, setAudience] = useState<Audience | null>(null);
+  const [town, setTown] = useState("");
+  const router = useRouter();
+
+  function submit(e: React.FormEvent<HTMLFormElement>) {
+    e.preventDefault();
+    const data = new FormData(e.currentTarget);
+    startTransition(async () => {
+      const r = await startClub(state, data);
+      setState(r);
+      if (r.status === "ok") {
+        rememberKey(r.slug, r.key);
+        router.push(`/c/${r.slug}/organize?k=${encodeURIComponent(r.key)}&setup=1`);
+      }
+    });
+  }
+
+  const kids = audience ? isKidsClub(audience) : false;
+  const err = state.status === "error" ? state : null;
+
+  return (
+    <form onSubmit={submit} className="space-y-8" noValidate>
+      <fieldset>
+        <legend className="serif text-2xl">Who is it for?</legend>
+        <div className="mt-3 grid grid-cols-2 gap-3 sm:grid-cols-5">
+          {AUDIENCES.map((a) => (
+            <label
+              key={a.id}
+              className="card flex cursor-pointer flex-col items-center gap-1 px-2 py-4 text-center transition-colors hover:border-ink has-[:checked]:border-ink has-[:checked]:bg-paper has-[:checked]:ring-2 has-[:checked]:ring-ink has-[:focus-visible]:outline-3 has-[:focus-visible]:outline-ink last:col-span-2 sm:last:col-span-1"
+            >
+              <input
+                type="radio"
+                name="audience"
+                value={a.id}
+                className="sr-only"
+                checked={audience === a.id}
+                onChange={() => setAudience(a.id)}
+                required
+              />
+              <AudienceIcon audience={a.id} size={52} />
+              <span className="font-semibold">{a.label}</span>
+              <span className="text-xs leading-snug text-muted">{a.blurb}</span>
+            </label>
+          ))}
+        </div>
+        {err?.field === "audience" && <p role="alert" className="mt-2 font-semibold">{err.message}</p>}
+      </fieldset>
+
+      {kids && (
+        <div className="card space-y-4 border-salmon p-5">
+          <p>
+            Kids&rsquo; clubs are always run by a parent. You&rsquo;ll be the organizer: you set the books and dates, and
+            you fill in the record with the kids.
+          </p>
+          <label className="flex cursor-pointer items-start gap-3">
+            <input
+              type="checkbox"
+              name="parent"
+              value="yes"
+              onChange={() => err?.field === "parent" && setState({ status: "idle", message: "" })}
+              className="mt-1 size-5 shrink-0 accent-ink"
+            />
+            <span className="font-semibold">I&rsquo;m a parent, and I&rsquo;ll run this club.</span>
+          </label>
+          {err?.field === "parent" && <p role="alert" className="font-semibold">{err.message}</p>}
+          <div>
+            <label htmlFor="ages" className="label">Kids&rsquo; ages (optional)</label>
+            <input id="ages" name="ages" placeholder="Ages 8 to 12" maxLength={40} className="field sm:max-w-xs" />
+          </div>
+        </div>
+      )}
+
+      <fieldset className="space-y-4">
+        <legend className="serif text-2xl">Where?</legend>
+        <div className="grid gap-4 sm:grid-cols-[1fr_10rem]">
+          <div>
+            <label htmlFor="town" className="label">Town</label>
+            <input
+              id="town"
+              name="town"
+              placeholder="Provo, Utah"
+              autoComplete="address-level2"
+              maxLength={80}
+              value={town}
+              onChange={(e) => setTown(e.target.value)}
+              className="field"
+              aria-invalid={err?.field === "town" || undefined}
+            />
+            {err?.field === "town" && <p role="alert" className="mt-1 font-semibold">{err.message}</p>}
+          </div>
+          <div>
+            <label htmlFor="zip" className="label">Zip code <span className="font-normal text-muted">(optional)</span></label>
+            <input id="zip" name="zip" inputMode="numeric" autoComplete="postal-code" maxLength={5} className="field" />
+            {err?.field === "zip" && <p role="alert" className="mt-1 font-semibold">{err.message}</p>}
+          </div>
+        </div>
+        <p className="text-sm text-muted">
+          Your zip code lets us point people near you who sign up toward your club. It is never shown.
+        </p>
+      </fieldset>
+
+      <div>
+        <label htmlFor="email" className="label">Your email <span className="font-normal text-muted">(optional)</span></label>
+        <input id="email" name="email" type="email" autoComplete="email" maxLength={254} className="field sm:max-w-md" />
+        {err?.field === "email" && <p role="alert" className="mt-1 font-semibold">{err.message}</p>}
+        <p className="mt-1 text-sm text-muted">
+          So we can send your private organizer link if you lose it. Never shown or shared.
+        </p>
+      </div>
+
+      <div aria-hidden="true" className="absolute -left-[9999px]">
+        <label htmlFor="website">Leave this empty</label>
+        <input id="website" name="website" tabIndex={-1} autoComplete="off" />
+      </div>
+
+      {err && !err.field && <p role="alert" className="font-semibold">{err.message}</p>}
+
+      <div className="flex flex-wrap items-center gap-4">
+        <button type="submit" disabled={pending || state.status === "ok"} className="btn-primary px-8">
+          {pending || state.status === "ok" ? "Creating your club…" : "Create my club"}
+        </button>
+        {audience && town.trim().length > 1 && (
+          <p className="text-muted">
+            We&rsquo;ll call it <span className="serif text-lg text-ink">{suggestName(audience, town)}</span>. You can
+            rename it next.
+          </p>
+        )}
+      </div>
+    </form>
+  );
+}

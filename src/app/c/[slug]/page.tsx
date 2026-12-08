@@ -4,6 +4,12 @@ import { getChapter } from "@/lib/db";
 import { todayISO } from "@/lib/dates";
 import { MeetingHeader, MeetingRecord } from "@/components/MeetingCard";
 import { RecordOpener } from "./RecordOpener";
+import { Cover } from "@/components/Cover";
+import { Stars } from "@/components/Stars";
+import { CopyShare } from "@/components/CopyShare";
+import { AudienceIcon, CalendarIcon, PinIcon, ShelfIcon } from "@/components/ClubIcons";
+import { AUDIENCE_LABEL, cityOf } from "@/lib/clubs";
+import { SITE } from "@/lib/site";
 
 export const dynamic = "force-dynamic";
 
@@ -24,14 +30,36 @@ export default async function ChapterPage({ params }: PageProps<"/c/[slug]">) {
   const later = upcoming.slice(1);
   const past = c.meetings.filter((m) => m.date < today).reverse();
   const tonight = next && next.date === today ? next : null;
-  const recordable = tonight ?? past[0] ?? next;
+  // Only offer the record once a meeting has happened (or is tonight).
+  const recordable = tonight ?? past[0] ?? null;
+  const city = c.town ? cityOf(c.town) : null;
+  const where = [c.place, city && c.place?.includes(city) ? null : c.town].filter(Boolean).join(", ");
 
   return (
     <div className="mx-auto max-w-3xl px-4 py-10">
-      <p className="eyebrow">Read Upstream chapter</p>
-      <h1 className="mt-1 text-4xl leading-tight sm:text-5xl">{c.name}</h1>
-      <p className="mt-2 text-lg">{c.place}</p>
-      <p className="text-muted">{c.schedule}</p>
+      <div className="flex items-center gap-3">
+        <AudienceIcon audience={c.audience} size={44} />
+        <p className="eyebrow">
+          Book club · {AUDIENCE_LABEL[c.audience]}
+          {c.ages ? ` · ${c.ages}` : ""}
+        </p>
+      </div>
+      <h1 className="mt-2 text-4xl leading-tight sm:text-5xl">{c.name}</h1>
+      {c.about && <p className="serif mt-2 text-xl leading-snug">{c.about}</p>}
+      <ul className="mt-4 space-y-1.5">
+        {where && (
+          <li className="flex items-center gap-2 text-lg">
+            <PinIcon size={22} />
+            <span>{where}</span>
+          </li>
+        )}
+        {c.schedule && (
+          <li className="flex items-center gap-2">
+            <CalendarIcon size={22} />
+            <span>{c.schedule}</span>
+          </li>
+        )}
+      </ul>
 
       {next && (
         <section className="card mt-8 p-5" aria-labelledby="next">
@@ -39,6 +67,20 @@ export default async function ChapterPage({ params }: PageProps<"/c/[slug]">) {
             {tonight ? "Tonight" : "Next meeting"}
           </h2>
           <MeetingHeader m={next} time={c.meeting_time} big />
+          <div className="mt-4 flex flex-wrap gap-2">
+            <a href={`/c/${c.slug}/m/${next.number}/calendar`} className="btn-secondary gap-2">
+              <CalendarIcon size={20} />
+              Add to calendar
+            </a>
+            <CopyShare
+              url={`${SITE.url}/c/${c.slug}`}
+              title={c.name}
+              text={`Join us at ${c.name}${next.book_title ? `. We're reading ${next.book_title}` : ""}.`}
+              shareLabel="Invite a friend"
+              copyLabel="Copy invite link"
+              className="contents"
+            />
+          </div>
           {tonight && (tonight.results.members_rated > 0 || tonight.notes) ? (
             <div className="mt-5 border-t border-rule pt-4">
               <MeetingRecord m={tonight} />
@@ -57,8 +99,40 @@ export default async function ChapterPage({ params }: PageProps<"/c/[slug]">) {
 
       {recordable && <RecordOpener slug={c.slug} number={recordable.number} label={tonight ? "Fill in tonight’s record" : `Fill in the record for No. ${recordable.number}`} />}
 
+      {!next && c.meetings.length === 0 && (
+        <section className="card mt-8 p-5">
+          <p className="serif text-xl">The first meeting is being planned.</p>
+          <p className="mt-1 text-muted">Check back soon for the date and the first book.</p>
+        </section>
+      )}
+
+      {past.length > 0 && (
+        <section className="mt-10" aria-labelledby="shelf">
+          <div className="flex items-center gap-2">
+            <ShelfIcon size={26} />
+            <h2 id="shelf" className="text-2xl">Our shelf</h2>
+            <span className="text-muted">· {past.length} {past.length === 1 ? "book" : "books"}</span>
+          </div>
+          <ol className="mt-4 flex gap-4 overflow-x-auto border-b-4 border-ink/80 pb-3">
+            {[...past].reverse().map((m) => (
+              <li key={m.id} className="w-24 shrink-0">
+                <a href={`#m${m.number}`} className="block no-underline">
+                  <Cover src={m.book_cover_url} title={m.book_title ?? "Untitled"} author={m.book_author} className="w-full text-[8px]" />
+                  <p className="mt-1 line-clamp-2 text-sm leading-tight font-semibold text-ink">{m.book_title}</p>
+                  {m.results.avg_stars ? (
+                    <Stars value={m.results.avg_stars} label={`${m.results.avg_stars} out of 5 stars`} />
+                  ) : (
+                    <p className="text-xs text-muted">No. {m.number}</p>
+                  )}
+                </a>
+              </li>
+            ))}
+          </ol>
+        </section>
+      )}
+
       <div className="mt-10 grid gap-8 sm:grid-cols-2">
-        <section aria-labelledby="criteria">
+        {c.criteria.length > 0 && <section aria-labelledby="criteria">
           <h2 id="criteria" className="text-2xl">How we choose books</h2>
           <ul className="mt-3 space-y-2">
             {c.criteria.map((x) => (
@@ -68,13 +142,13 @@ export default async function ChapterPage({ params }: PageProps<"/c/[slug]">) {
               </li>
             ))}
           </ul>
-        </section>
-        <section aria-labelledby="format">
+        </section>}
+        {c.format.length > 0 && <section aria-labelledby="format">
           <h2 id="format" className="text-2xl">How a night runs</h2>
           <ol className="mt-3 list-decimal space-y-2 pl-5">
             {c.format.map((x) => <li key={x}>{x}</li>)}
           </ol>
-        </section>
+        </section>}
       </div>
 
       <section className="mt-12" aria-labelledby="past">
@@ -82,7 +156,7 @@ export default async function ChapterPage({ params }: PageProps<"/c/[slug]">) {
         {past.length === 0 && <p className="mt-3 text-muted">Our first meeting is coming up.</p>}
         <ol className="mt-4 space-y-4">
           {past.map((m) => (
-            <li key={m.id} className="card p-5">
+            <li key={m.id} id={`m${m.number}`} className="card scroll-mt-4 p-5">
               <MeetingHeader m={m} />
               <div className="mt-4 border-t border-rule pt-4">
                 <MeetingRecord m={m} />
@@ -91,6 +165,9 @@ export default async function ChapterPage({ params }: PageProps<"/c/[slug]">) {
           ))}
         </ol>
       </section>
+      <p className="mt-12 border-t border-rule pt-4 text-sm text-muted">
+        Running this club? <a href={`/c/${c.slug}/organize`} className="font-semibold text-ink underline">Organizer tools</a>
+      </p>
     </div>
   );
 }
