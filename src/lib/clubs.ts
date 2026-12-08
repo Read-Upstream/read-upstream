@@ -85,7 +85,7 @@ export const CRITERIA_SUGGESTIONS: Record<Audience, string[]> = {
   ],
   moms: [
     "Ties back to motherhood, family or the life of the mind",
-    "Readable in a month of busy evenings",
+    "Readable in a busy month",
     "Fiction and nonfiction both welcome",
     "Outside the feed",
     "No how-to or productivity self-help",

@@ -13,7 +13,7 @@ const GET = [
   { icon: ShareIcon, title: "A page for your club", body: "One link with where and when you meet, the next book and everything you’ve read." },
   { icon: ListIcon, title: "Books worth reading", body: "Pick from books that many trusted best-book lists agree on." },
   { icon: CalendarIcon, title: "Dates that stick", body: "Members add each meeting to their calendar in one tap." },
-  { icon: RecordIcon, title: "A record of every night", body: "Two minutes on your phones: stars, the questions it raised, the next book." },
+  { icon: RecordIcon, title: "A record of every meeting", body: "Two minutes on your phones: stars, the questions it raised, the next book." },
 ];
 
 export default function Start() {
@@ -23,7 +23,7 @@ export default function Start() {
       <h1 className="mt-2 text-4xl leading-tight sm:text-5xl">Start a book club with your community</h1>
       <p className="mt-3 max-w-2xl text-lg">
         Three people and a book is enough. Answer two questions and your club&rsquo;s page is ready. Then take two minutes to
-        set the place, the night and the first book.
+        set the place, the time and the first book.
       </p>
 
       <div className="mt-10">

@@ -7,18 +7,18 @@ import { formatDate, todayISO } from "@/lib/dates";
 import type { ChapterWithMeetings } from "@/lib/types";
 
 /**
- * Homepage section 3, "A page for your chapter", shown rather than told:
+ * Homepage section 3, "A page for your book club", shown rather than told:
  * a phone with a real chapter page on it, and what each part does beside it.
- * Pass the Provo chapter (from getChapter("provo-dads")). Parts it hasn't filled in yet
+ * Pass the Provo club (from getChapter("provo-dads")). Parts it hasn't filled in yet
  * show as empty outlines, never made-up data.
  */
 
 const CALLOUTS = [
-  { icon: PinIcon, title: "Where and when", body: "Your place, your night and how often you meet. Nobody has to ask in the group chat." },
+  { icon: PinIcon, title: "Where and when", body: "Your place, your time and how often you meet. Nobody has to ask in the group chat." },
   { icon: CalendarIcon, title: "The next book and date", body: "With its cover. Members add it to their calendar in one tap." },
   { icon: ShareIcon, title: "One link to invite people", body: "Send it to a friend. Everything they need to know is on it." },
   { icon: ShelfIcon, title: "Your shelf", body: "Every book you’ve read together, its stars and the questions it raised." },
-  { icon: RecordIcon, title: "The record, filled in on your phones", body: "Two minutes at the end of the night. No names, ever." },
+  { icon: RecordIcon, title: "The record, filled in on your phones", body: "Two minutes at the end of each meeting. No names, ever." },
 ];
 
 export function ChapterPreview({ chapter }: { chapter?: ChapterWithMeetings | null }) {

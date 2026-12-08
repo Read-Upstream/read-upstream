@@ -473,10 +473,10 @@ function RecordCard({ auth, view, m, tonight }: { auth: Auth; view: OrganizerVie
     <section className="card p-5" aria-labelledby="rec">
       <div className="flex items-center gap-2">
         <RecordIcon size={28} />
-        <h2 id="rec" className="text-xl">{tonight ? "Tonight’s record" : `Record for No. ${m.number}`}</h2>
+        <h2 id="rec" className="text-xl">{tonight ? "Today’s record" : `Record for No. ${m.number}`}</h2>
       </div>
       <p className="mt-2 text-sm">
-        At the end of the night, everyone opens this on their phone. Record code:{" "}
+        At the end of the meeting, everyone opens this on their phone. Record code:{" "}
         <span className="font-mono font-semibold">{view.recordKey}</span>
       </p>
       <div className="mt-4 flex flex-wrap gap-2">
@@ -711,7 +711,7 @@ function Details({ auth, view, setView }: { auth: Auth; view: OrganizerView; set
           <textarea id="cr" value={f.criteria} onChange={set("criteria")} rows={5} className="field" />
         </div>
         <div>
-          <label htmlFor="fm" className="label">How a night runs <span className="font-normal text-muted">(one step per line)</span></label>
+          <label htmlFor="fm" className="label">How a meeting runs <span className="font-normal text-muted">(one step per line)</span></label>
           <textarea id="fm" value={f.format} onChange={set("format")} rows={5} className="field" />
         </div>
         {act.error && <p role="alert" className="font-semibold">{act.error}</p>}

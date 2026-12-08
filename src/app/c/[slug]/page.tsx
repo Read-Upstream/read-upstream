@@ -64,7 +64,7 @@ export default async function ChapterPage({ params }: PageProps<"/c/[slug]">) {
       {next && (
         <section className="card mt-8 p-5" aria-labelledby="next">
           <h2 id="next" className="mb-4 text-sm font-semibold">
-            {tonight ? "Tonight" : "Next meeting"}
+            {tonight ? "Today" : "Next meeting"}
           </h2>
           <MeetingHeader m={next} time={c.meeting_time} big />
           <div className="mt-4 flex flex-wrap gap-2">
@@ -97,7 +97,7 @@ export default async function ChapterPage({ params }: PageProps<"/c/[slug]">) {
         </section>
       )}
 
-      {recordable && <RecordOpener slug={c.slug} number={recordable.number} label={tonight ? "Fill in tonight’s record" : `Fill in the record for No. ${recordable.number}`} />}
+      {recordable && <RecordOpener slug={c.slug} number={recordable.number} label={tonight ? "Fill in today’s record" : `Fill in the record for No. ${recordable.number}`} />}
 
       {!next && c.meetings.length === 0 && (
         <section className="card mt-8 p-5">
@@ -144,7 +144,7 @@ export default async function ChapterPage({ params }: PageProps<"/c/[slug]">) {
           </ul>
         </section>}
         {c.format.length > 0 && <section aria-labelledby="format">
-          <h2 id="format" className="text-2xl">How a night runs</h2>
+          <h2 id="format" className="text-2xl">How a meeting runs</h2>
           <ol className="mt-3 list-decimal space-y-2 pl-5">
             {c.format.map((x) => <li key={x}>{x}</li>)}
           </ol>

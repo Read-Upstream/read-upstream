@@ -359,7 +359,7 @@ export function RecordClient({
           </button>
           {snap.next && (
             <p className="text-sm text-muted" aria-live="polite">
-              On the chapter page: No. {snap.next.number}, {formatDate(snap.next.date)}
+              On the club page: No. {snap.next.number}, {formatDate(snap.next.date)}
               {snap.next.book_title ? `, ${snap.next.book_title}` : ", book to be chosen"}.
             </p>
           )}
@@ -386,7 +386,7 @@ export function RecordClient({
       </section>
 
       <Link href={`/c/${refInfo.slug}`} className="btn-secondary mt-6 w-full">
-        Done: see the chapter page
+        Done: see the club page
       </Link>
     </div>
   );
