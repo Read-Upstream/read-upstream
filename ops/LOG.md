@@ -13,3 +13,15 @@ Newest first. One line per change that visitors can see, plus setup milestones.
 - Book rows: covers all one size and bottom-aligned; title and author share two lines, cut with "..." after that. Rows scroll edge to edge of the screen while the first book lines up with the text.
 - Kids row removed; added the 21st Century Parenting Foundation "Books on the Trends Facing Kids" row (65 books, screens first, topic under each) below the grown-ups row.
 - Tool 4 now has a tap-through phone demo of the meeting record (src/components/RecordDemo.tsx): sample data, nothing saved.
+
+## 2026-12-08 · Homepage rounds 5 and 6
+- Book rows are looping carousels (src/components/BookCarousel.tsx): open centred on the best book, scroll forever both ways, arrow buttons on desktop. Grown-ups: top 31, best in the middle. Trends row: renamed "Books on the trends facing our kids", seeded shuffle so no two neighbours share a topic, 10 to 25 in the middle.
+- Icons: place and time gets a calendar, go-round arrow moved clear of the people, record shows five stars.
+- Copy: fire pit as a place; "Consider a book that multiple trusted lists agree on"; "Friends who hold you to it"; full New Dark Ages title; first quote full width, cover beside the second.
+- Lists paragraph replaced by four noteworthy lists with sources plus "And N more".
+- Video: only step titles spoken, reading pauses, step 1 example (one Saturday a month at 8pm), new record scene, no "No cost. Completely free." Draft voice is Kokoro; ElevenLabs voice pending Jordan's API key (cloud proxy blocks ElevenLabs, so it runs on his Mac).
+
+## 2026-12-08 · Homepage round 7 (PR 8)
+- Third book row "Books existing Read Upstream book clubs have read": The New Dark Ages and How the West Won (Provo) centred, then 41 Man Book Club (Bentonville) reads from 2023 to 2026, best-rated nearest the middle (src/data/club-reads.ts, from Micah's "Man Book Club" sheet). Covers looked up on Open Library at request time, cached for 30 days, streamed in with Suspense.
+- Illustrated lower-48 map (src/components/UsMap.tsx, us-atlas outline, engraved current lines, salmon pins) with the club list (Man Book Club first) and a start button at the bottom of tool 1.
+- Bentonville content needs Micah Roberts's approval before merge (ops/COMMON.md rule).

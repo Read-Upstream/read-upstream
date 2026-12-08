@@ -31,3 +31,23 @@ export async function lookupBook(
     return { author: null, cover_url: null };
   }
 }
+
+/** Cover for a known title and author, looked up once on Open Library and cached for a month. Null if none or too slow. */
+export async function cachedCover(title: string, author: string): Promise<string | null> {
+  try {
+    const url =
+      "https://openlibrary.org/search.json?" +
+      new URLSearchParams({ title, author: author.split(/ and | with /)[0], fields: "cover_i", limit: "1" });
+    const res = await fetch(url, {
+      headers: { "User-Agent": "ReadUpstream/1.0 (readupstream.org)" },
+      signal: AbortSignal.timeout(2500),
+      cache: "force-cache",
+      next: { revalidate: 60 * 60 * 24 * 30 },
+    });
+    if (!res.ok) return null;
+    const j = (await res.json()) as { docs?: { cover_i?: number }[] };
+    return coverFromId(j.docs?.[0]?.cover_i ?? null);
+  } catch {
+    return null;
+  }
+}

@@ -1,5 +1,5 @@
 import Link from "next/link";
-import type { ReactNode } from "react";
+import { Suspense, type ReactNode } from "react";
 import { HeroCurrent } from "@/components/Mark";
 import {
   IconChapter,
@@ -19,10 +19,13 @@ import {
   IconRecord,
 } from "@/components/Icons";
 import { ChapterPreview } from "@/components/ChapterPreview";
+import { BookCarousel } from "@/components/BookCarousel";
 import { Cover } from "@/components/Cover";
 import { RecordDemo } from "@/components/RecordDemo";
 import { getChapters } from "@/lib/db";
-import { coverFromId, coverFromIsbn } from "@/lib/covers";
+import { coverFromId, coverFromIsbn, cachedCover } from "@/lib/covers";
+import { UsMap, PIN_XY } from "@/components/UsMap";
+import { CLUBS, CENTRE, CLUB_READS, type ClubRead } from "@/data/club-reads";
 import { STEPS, FORMAT } from "@/lib/content";
 import { BOOK, SOURCES, LEAD_QUOTE, STATS, BOOK_QUOTE, type SourceKey } from "@/data/new-dark-ages";
 import booksData from "@/data/books.json";
@@ -30,7 +33,7 @@ import booksData from "@/data/books.json";
 export const dynamic = "force-dynamic";
 
 type B = { t: string; a: string; c?: number; isbn?: string; l: string[]; k?: boolean; topic?: string };
-type L = { id: string; name: string; by: string; audience: string };
+type L = { id: string; name: string; by: string; audience: string; url?: string | null };
 
 const START_LABEL = "Start a book club with your community";
 
@@ -57,7 +60,7 @@ const STAT_ICON = {
 
 const WHY_CLUB: [typeof IconMonthly, string][] = [
   [IconMonthly, "One time per month"],
-  [IconFriends, "A few friends who hold you to it"],
+  [IconFriends, "Friends who hold you to it"],
   [IconExample, "Kids who see a reader at home"],
 ];
 
@@ -110,26 +113,87 @@ function StepCards({ label, items, icons }: { label: string; items: { title: str
   );
 }
 
-function BookRow({ label, by, books, note }: { label: string; by?: string; books: B[]; note: (b: B) => string }) {
+/**
+ * Shuffle the trend books so no two neighbours share a topic (counting the wrap-around, since the row loops),
+ * then turn the order so `centreTitle` sits in the middle. Seeded, so every visit sees the same order.
+ */
+function mixTopics(list: B[], centreTitle: string): { items: B[]; center: number } {
+  for (let seed = 7; seed < 200; seed++) {
+    let x = seed;
+    const rand = () => ((x = (x * 1103515245 + 12345) % 2147483648) / 2147483648);
+    const pools = new Map<string, B[]>();
+    for (const b of list) pools.set(b.topic ?? "", [...(pools.get(b.topic ?? "") ?? []), b]);
+    for (const pool of pools.values()) pool.sort(() => rand() - 0.5);
+    const out: B[] = [];
+    let prev = "";
+    while (out.length < list.length) {
+      // the fullest topic that isn't the last one, ties broken at random
+      const options = [...pools.entries()].filter(([t, p]) => p.length && t !== prev);
+      if (!options.length) break;
+      const most = Math.max(...options.map(([, p]) => p.length));
+      const top = options.filter(([, p]) => p.length === most);
+      const [t, pool] = top[Math.floor(rand() * top.length)];
+      out.push(pool.pop()!);
+      prev = t;
+    }
+    if (out.length !== list.length || out[0].topic === out[out.length - 1].topic) continue;
+    const at = Math.max(0, out.findIndex((b) => b.t === centreTitle));
+    const half = Math.floor(out.length / 2);
+    const turned = out.map((_, i) => out[(at - half + i + out.length) % out.length]);
+    return { items: turned, center: half };
+  }
+  return { items: list, center: 0 };
+}
+
+/** Lay groups out so the first sits in the middle, the next to its right, the next to its left, and so on. */
+function centreOut<T>(groups: T[][]): { items: T[]; center: number } {
+  const left: T[][] = [];
+  const right: T[][] = [];
+  groups.slice(1).forEach((g, i) => (i % 2 ? left.unshift(g) : right.push(g)));
+  const before = left.flat();
+  return { items: [...before, ...(groups[0] ?? []), ...right.flat()], center: before.length };
+}
+
+/** Books our clubs have read: the two centre books in the middle, then the best-rated fanning out to either side. Covers stream in. */
+async function ClubRow() {
+  const rest = [...CLUB_READS].sort((x, y) => (y.rating ?? 0) - (x.rating ?? 0));
+  const { items, center } = centreOut<ClubRead>([CENTRE, ...rest.map((b) => [b])]);
+  const covers = await Promise.all(items.map((b) => (b.cover ? Promise.resolve(b.cover) : cachedCover(b.t, b.a))));
+  return (
+    <BookCarousel
+      label="Books existing Read Upstream book clubs have read"
+      center={center + 0.5}
+      books={items.map((b, i) => ({ t: b.t, a: b.a, src: covers[i], note: `${b.club} · ${b.year}` }))}
+    />
+  );
+}
+
+function ClubRowFallback() {
+  const { items, center } = centreOut<ClubRead>([CENTRE, ...CLUB_READS.map((b) => [b])]);
+  return (
+    <BookCarousel
+      label="Books existing Read Upstream book clubs have read"
+      center={center + 0.5}
+      books={items.map((b) => ({ t: b.t, a: b.a, src: b.cover ?? null, note: `${b.club} · ${b.year}` }))}
+    />
+  );
+}
+
+function BookRow({ label, by, books, center, note }: { label: string; by?: string; books: B[]; center: number; note: (b: B) => string }) {
+  const name = by ? `${label}, ${by}` : label;
   return (
     <div>
       <p className="label">
         {label}
         {by && <span className="font-normal normal-case tracking-normal text-muted"> · {by}</span>}
       </p>
-      {/* Full-bleed: the row scrolls edge to edge, but the first book lines up with the text above. */}
-      <ol className="mx-[calc(50%-50vw)] mt-2 flex gap-4 overflow-x-auto px-[calc(50vw-50%)] pb-3 [scrollbar-width:thin]">
-        {books.map((b) => (
-          <li key={b.t} className="w-32 shrink-0 text-sm sm:w-36">
-            <Cover src={coverFromId(b.c) ?? coverFromIsbn(b.isbn)} title={b.t} author={b.a} className="w-full text-[10px]" />
-            <p className="mt-2 line-clamp-2 min-h-[2.5em] leading-tight" title={b.a ? `${b.t}, ${b.a}` : b.t}>
-              <span className="font-semibold">{b.t}</span>
-              {b.a && <span className="text-muted"> {b.a}</span>}
-            </p>
-            <p className="mt-1 line-clamp-1 text-xs text-muted">{note(b)}</p>
-          </li>
-        ))}
-      </ol>
+      <div className="mt-2">
+        <BookCarousel
+          label={name}
+          center={center}
+          books={books.map((b) => ({ t: b.t, a: b.a, src: coverFromId(b.c) ?? coverFromIsbn(b.isbn), note: note(b) }))}
+        />
+      </div>
     </div>
   );
 }
@@ -145,15 +209,15 @@ export default async function Home() {
     books
       .filter((b) => keep(b) && on(b, a) > 0)
       .sort((x, y) => on(y, a) - on(x, a) || y.l.length - x.l.length)
-      .slice(0, 12);
+      .slice(0, 31);
   const cpf = lists.find((l) => l.id === "21cpf");
   const cpfBooks = books.filter((b) => b.l.includes("21cpf"));
   // Lead with screens, then one topic after another, in the order the list gives them
-  const topics = [...new Set(cpfBooks.map((b) => b.topic ?? ""))].sort(
-    (x, y) => Number(y.startsWith("Screens")) - Number(x.startsWith("Screens")),
-  );
-  const trends = topics.flatMap((t) => cpfBooks.filter((b) => (b.topic ?? "") === t));
-  const topAdults = top("adult", (b) => b.k !== true && !!b.a);
+  const trends = mixTopics(cpfBooks, "10 to 25");
+  const noteworthy = ["oedb-50", "bestsellers", "britannica-12", "aom-100"]
+    .map((id) => lists.find((l) => l.id === id))
+    .filter((l): l is L => !!l);
+  const adults = centreOut(top("adult", (b) => b.k !== true && !!b.a).map((b) => [b]));
 
   return (
     <>
@@ -202,20 +266,23 @@ export default async function Home() {
 
         <div className="mt-14">
           <h3 className="text-2xl sm:text-3xl">
-            From <span className="italic">{BOOK.title}</span>: Post-Literate Society
+            <span className="italic">{BOOK.title}</span>: {BOOK.subtitle}
           </h3>
-          <div className="mt-6 grid gap-8 md:grid-cols-2">
-            <figure className="border-l-4 border-salmon pl-5">
-              <blockquote className="serif text-xl leading-snug sm:text-2xl">
-                &ldquo;{LEAD_QUOTE.before}
-                <span className="text-muted">{LEAD_QUOTE.insert}</span>
-                {LEAD_QUOTE.after}&rdquo;
-              </blockquote>
-              <figcaption className="mt-3 text-sm text-muted">
-                {BOOK.author}
-                <Ref k={LEAD_QUOTE.source} />
-              </figcaption>
-            </figure>
+          <figure className="mt-6 border-l-4 border-salmon pl-5">
+            <blockquote className="serif text-2xl leading-snug sm:text-3xl">
+              &ldquo;{LEAD_QUOTE.before}
+              <span className="text-muted">{LEAD_QUOTE.insert}</span>
+              {LEAD_QUOTE.after}&rdquo;
+            </blockquote>
+            <figcaption className="mt-3 text-sm text-muted">
+              {BOOK.author}
+              <Ref k={LEAD_QUOTE.source} />
+            </figcaption>
+          </figure>
+          <div className="mt-10 flex flex-col gap-6 sm:flex-row sm:items-center sm:gap-8">
+            <a href={BOOK.url} className="shrink-0 self-start sm:self-center" aria-label={`${BOOK.title} by ${BOOK.author}`}>
+              <Cover src={BOOK.cover} title={BOOK.title} author={BOOK.author} className="w-32 text-[13px] shadow-md sm:w-40" />
+            </a>
             <figure className="border-l-4 border-salmon pl-5">
               <blockquote className="serif text-xl leading-snug sm:text-2xl">&ldquo;{BOOK_QUOTE.text}&rdquo;</blockquote>
               <figcaption className="mt-3 text-sm text-muted">
@@ -260,16 +327,68 @@ export default async function Home() {
             lead="Turn trusted best-book lists on and off. Books rise by how many of your chosen lists agree, so the next pick is never a guess."
           >
             <div className="space-y-6">
-              <BookRow label="On the most lists for grown-ups" books={topAdults} note={(b) => `On ${b.l.length} lists`} />
+              <BookRow label="On the most lists for grown-ups" books={adults.items} center={adults.center} note={(b) => `On ${b.l.length} lists`} />
               {cpf && (
-                <BookRow label={cpf.name} by={cpf.by} books={trends} note={(b) => b.topic ?? ""} />
+                <BookRow label={cpf.name} by={cpf.by} books={trends.items} center={trends.center} note={(b) => b.topic ?? ""} />
               )}
+              <div>
+                <p className="label">Books existing Read Upstream book clubs have read</p>
+                <div className="mt-2">
+                  <Suspense fallback={<ClubRowFallback />}>
+                    <ClubRow />
+                  </Suspense>
+                </div>
+              </div>
             </div>
-            <p className="mt-4 text-sm">
-              <span className="font-semibold">{lists.length} lists so far:</span>{" "}
-              <span className="text-muted">{lists.map((l) => l.name).join(" · ")}</span>
-            </p>
+            <div className="mt-8 max-w-3xl">
+              <p className="label">Some of the {lists.length} lists so far</p>
+              <ul className="mt-2 divide-y divide-rule border-y border-rule">
+                {noteworthy.map((l) => (
+                  <li key={l.id} className="flex flex-col gap-0.5 py-3 sm:flex-row sm:items-baseline sm:justify-between sm:gap-6">
+                    {l.url ? (
+                      <a href={l.url} className="serif text-lg leading-snug underline decoration-rule underline-offset-4 hover:decoration-ink">
+                        {l.name}
+                      </a>
+                    ) : (
+                      <span className="serif text-lg leading-snug">{l.name}</span>
+                    )}
+                    <span className="shrink-0 text-sm text-muted">{l.by}</span>
+                  </li>
+                ))}
+                <li className="py-3">
+                  <Link href="/lists" className="font-semibold underline underline-offset-4">
+                    And {lists.length - noteworthy.length} more
+                  </Link>
+                </li>
+              </ul>
+            </div>
             <Link href="/lists" className="btn-secondary mt-5">Choose your lists</Link>
+
+            <div className="mt-14 grid items-center gap-8 md:grid-cols-[3fr_2fr]">
+              <UsMap
+                className="w-full"
+                pins={[
+                  { x: PIN_XY.bentonville[0], y: PIN_XY.bentonville[1], label: "Bentonville" },
+                  { x: PIN_XY.provo[0], y: PIN_XY.provo[1], label: "Provo", dx: -28, anchor: "end" },
+                ]}
+              />
+              <div>
+                <p className="label">Read Upstream book clubs</p>
+                <ul className="mt-2 divide-y divide-rule border-y border-rule">
+                  {CLUBS.map((c) => (
+                    <li key={c.key} className="py-3">
+                      <p className="serif text-2xl leading-tight">{c.name}</p>
+                      <p className="text-muted">
+                        {c.place} · Since {c.founded}
+                      </p>
+                    </li>
+                  ))}
+                </ul>
+                <Link href="/start" className="btn-primary mt-6">
+                  {START_LABEL}
+                </Link>
+              </div>
+            </div>
           </Tool>
 
           <Tool
