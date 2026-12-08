@@ -28,13 +28,13 @@ export function Footer() {
           <p className="serif text-lg text-paper">Read Upstream</p>
           <p>{SITE.mission}</p>
           <p>
-            A program of the {SITE.foundation}. Free forever, no ads, no affiliate links.{" "}
+            A program of the {SITE.foundation}. No cost. Completely free. No ads, no affiliate links.{" "}
             <a href={SITE.repo} className="text-paper underline">Open source</a>: code under Apache-2.0, content under CC BY 4.0.
           </p>
           <p className="flex flex-wrap gap-x-4 gap-y-1">
-            <Link href="/start" className="text-paper underline">Start a chapter</Link>
+            <Link href="/start" className="text-paper underline">Start a book club</Link>
             <Link href="/lists" className="text-paper underline">Book lists</Link>
-            <Link href="/c/provo-dads" className="text-paper underline">Provo chapter</Link>
+            <Link href="/c/provo-dads" className="text-paper underline">Provo book club</Link>
             <Link href="/about" className="text-paper underline">About</Link>
           </p>
         </div>

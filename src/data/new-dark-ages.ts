@@ -34,46 +34,44 @@ export const SOURCES = {
 export type SourceKey = keyof typeof SOURCES;
 
 export const LEAD_QUOTE = {
-  text: "If the reading revolution represented the greatest transfer of knowledge to ordinary men and women in history, the screen revolution represents the greatest theft of knowledge from ordinary people in history.",
+  // "[of the 1700s]" is our insertion, in brackets, for context: Marriott's reading revolution is the 1700s
+  // spread of books and mass reading in Europe.
+  before: "If the reading revolution ",
+  insert: "[of the 1700s]",
+  after:
+    " represented the greatest transfer of knowledge to ordinary men and women in history, the screen revolution represents the greatest theft of knowledge from ordinary people in history.",
   source: "essay" as SourceKey,
 };
 
-export const STATS: { figure: string; body: string; source: SourceKey }[] = [
-  {
-    figure: "28% → 16%",
-    body: "Share of Americans who read for pleasure on an average day, 2004 to 2023. A drop of more than 40% in twenty years.",
-    source: "atus",
-  },
-  {
-    figure: "35% → 17%",
-    body: "Share of 13-year-olds who read for fun almost every day, 1984 to 2020. Those who never or hardly ever do rose from 8% to 29%.",
-    source: "naep",
-  },
+export const STATS: { figure: string; body: string; source: SourceKey; highlight?: boolean; icon: "phone" | "clock" | "book" | "kid" }[] = [
   {
     figure: "7 hours",
-    body: "Time the average person now spends staring at a screen each day, Marriott writes. For Gen Z, nine.",
+    body: "A day on screens, for the average person.",
     source: "essay",
+    icon: "phone",
+  },
+  {
+    figure: "9 hours",
+    body: "A day on screens, on average, for Gen Z.",
+    source: "essay",
+    highlight: true,
+    icon: "clock",
+  },
+  {
+    figure: "28% \u2192 16%",
+    body: "Americans who read for pleasure on an average day, 2004 to 2023.",
+    source: "atus",
+    icon: "book",
+  },
+  {
+    figure: "35% \u2192 17%",
+    body: "13-year-olds who read for fun almost every day, 1984 to 2020.",
+    source: "naep",
+    icon: "kid",
   },
 ];
 
-export const QUOTES: { text: string; source: SourceKey }[] = [
-  {
-    text: "[C]omplex and elaborate forms of knowledge like history, philosophy and science are not inevitable parts of human culture. Rather, they depend on literacy.",
-    source: "larb",
-  },
-  {
-    text: "[T]o discover the things that really enrich us we have to pay attention.",
-    source: "larb",
-  },
-  {
-    text: "As reading fades, I believe that we may find ourselves facing a post-literate future that resembles the pre-literate past.",
-    source: "larb",
-  },
-];
-
-/** The book's argument, in our words. */
-export const POINTS = [
-  "Reading built the habits of mind we take for granted: following a long argument, weighing evidence, holding a thought for more than a minute.",
-  "Screens pull the other way. They are fast, emotional and built to keep you scrolling, and they are taking the hours that used to go to books.",
-  "Those habits aren’t inherited. Each generation has to learn them by reading, and fewer kids are.",
-];
+export const BOOK_QUOTE = {
+  text: "[C]omplex and elaborate forms of knowledge like history, philosophy and science are not inevitable parts of human culture. Rather, they depend on literacy.",
+  source: "larb" as SourceKey,
+};

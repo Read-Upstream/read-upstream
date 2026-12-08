@@ -46,35 +46,38 @@ export function Current({ className = "" }: { className?: string }) {
 }
 
 /**
- * Full-width current band for the homepage. The waves are drawn very wide and scaled by height,
- * so any screen width shows their full height (only the sides are trimmed). The fish is its own
- * element, centred and sized independently, so it is never clipped.
+ * Hero art: engraved current lines flowing down and to the left across the hero, with one salmon
+ * swimming up and to the right against them. Sits behind the hero text (the parent must be relative).
  */
-export function CurrentBand({ className = "" }: { className?: string }) {
-  const rows = Array.from({ length: 9 }, (_, i) => i);
-  const segs = 28; // 28 x 120 = 3360 wide, enough for ultra-wide screens
+export function HeroCurrent() {
+  const rows = Array.from({ length: 22 }, (_, i) => i);
   return (
-    <div aria-hidden="true" className={`pointer-events-none relative overflow-hidden [mask-image:linear-gradient(to_bottom,transparent,black_18%,black_78%,transparent)] ${className}`}>
-      <svg viewBox="0 0 3200 180" preserveAspectRatio="xMidYMid slice" className="absolute inset-0 h-full w-full">
-        <g fill="none" stroke="#7A8A92" strokeWidth="1.4" strokeLinecap="round" vectorEffect="non-scaling-stroke">
+    <div aria-hidden="true" className="pointer-events-none absolute inset-0 overflow-hidden [mask-image:linear-gradient(to_bottom,black_82%,transparent)]">
+      <svg
+        viewBox="0 0 1000 560"
+        preserveAspectRatio="xMaxYMid slice"
+        className="absolute inset-0 h-full w-full [mask-image:linear-gradient(to_bottom,transparent_62%,black_80%)] sm:[mask-image:linear-gradient(to_right,transparent_56%,black_74%)]"
+      >
+        <g transform="rotate(-28 760 300)" fill="none" stroke="#7A8A92" strokeLinecap="round">
           {rows.map((i) => {
-            const y = 20 + i * 18;
-            const a = 6 + (i % 3) * 2;
-            const off = (i * 37) % 120;
-            let d = `M${-120 - off} ${y} c 40 ${-a} 80 ${a} 120 0`;
-            for (let s = 0; s < segs; s++) d += ` s 80 ${s % 2 ? a : -a} 120 0`;
-            return <path key={i} d={d} opacity={0.3 + (i % 4) * 0.13} vectorEffect="non-scaling-stroke" />;
+            const y = -60 + i * 32;
+            const a = 5 + (i % 3) * 2;
+            const off = (i * 53) % 140;
+            let d = `M${-300 - off} ${y} c 35 ${-a} 70 ${a} 105 0`;
+            for (let s = 0; s < 22; s++) d += ` s 70 ${s % 2 ? a : -a} 105 0`;
+            return <path key={i} d={d} strokeWidth={i % 4 === 1 ? 1.6 : 1.1} opacity={0.25 + (i % 4) * 0.12} />;
           })}
-        </g>
+</g>
       </svg>
       <svg
-        viewBox="6 0 47 23"
-        className="absolute left-1/2 top-[34%] w-36 -translate-x-1/2 -translate-y-1/2 sm:w-48 lg:w-56"
+        viewBox="4 0 50 24"
+        className="absolute bottom-[16%] right-[10%] w-28 -rotate-[28deg] -scale-x-100 sm:bottom-auto sm:right-[6%] sm:top-[38%] sm:w-40 lg:right-[4%] lg:w-56"
       >
-        <g fill="#D9826A" stroke="#F6F1E7" strokeWidth="1.2" paintOrder="stroke" strokeLinejoin="round">
+        <g fill="#D9826A" stroke="#F6F1E7" strokeWidth="1.4" paintOrder="stroke" strokeLinejoin="round">
           <path d="M22 9.2 L27.5 3 L32.5 9.6 Z" />
           <path d="M9 14 C11 10.5 15.5 8.6 21.5 8.2 C28.5 7.8 36 9.3 41.5 12.5 L50 7.5 L48 14 L50 20 L41.5 16.5 C36 19.5 28.5 20.6 21.5 20.1 C15.5 19.7 11 17.6 9 14 Z" />
         </g>
+        <circle cx="14.5" cy="13.4" r="1.2" fill="#F6F1E7" />
       </svg>
     </div>
   );

@@ -7,11 +7,14 @@ export function Cover({
   title,
   author,
   className = "w-16 text-[9px]",
+  natural = false,
 }: {
   src?: string | null;
   title: string;
   author?: string | null;
   className?: string;
+  /** Keep the image's own shape (e.g. wide picture books) instead of cropping to 2:3. Size it by height. */
+  natural?: boolean;
 }) {
   const [failed, setFailed] = useState(false);
   if (src && !failed) {
@@ -26,7 +29,7 @@ export function Cover({
           // Open Library returns a 1x1 image when it has no cover
           if ((e.target as HTMLImageElement).naturalWidth < 5) setFailed(true);
         }}
-        className={`${className} aspect-[2/3] h-auto shrink-0 self-start rounded-sm bg-rule object-cover shadow-sm`}
+        className={`${className} ${natural ? "w-auto max-w-none" : "aspect-[2/3] h-auto object-cover"} shrink-0 self-start rounded-sm bg-rule shadow-sm`}
       />
     );
   }
