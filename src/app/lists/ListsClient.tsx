@@ -29,9 +29,18 @@ const SHORT: Record<string, string> = {
   "booktrust-100": "BookTrust 100",
   "nypl-110": "NYPL 110",
   "rd-25": "Reader\u2019s Digest 25",
-  "time-100": "TIME 100",
+  "time-100": "TIME 100 kids",
   "reedsy-125": "Reedsy 125",
   "csm-50": "Common Sense 50",
+  "ml-novels": "Modern Library novels",
+  "ml-nonfiction": "Modern Library nonfiction",
+  "time-novels": "TIME novels",
+  "nyt-21st": "NYT 21st century",
+  "great-american-read": "Great American Read",
+  "bbc-big-read": "BBC Big Read",
+  newbery: "Newbery Medal",
+  caldecott: "Caldecott Medal",
+  "time-ya": "TIME YA",
 };
 const KIDS_LISTS = new Set(LISTS.filter((l) => l.audience === "kids").map((l) => l.id));
 const isKids = (b: Book) => (b.k !== undefined ? b.k : b.l.every((id) => KIDS_LISTS.has(id)));

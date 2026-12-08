@@ -10,6 +10,7 @@ export const BOOK = {
   author: "James Marriott",
   year: 2026,
   url: "https://www.penguinrandomhouse.com/books/829140/the-new-dark-ages-by-james-marriott/",
+  cover: "https://images1.penguinrandomhouse.com/cover/9780385552943",
 };
 
 export const SOURCES = {

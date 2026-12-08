@@ -1,0 +1,76 @@
+[
+  {
+    "id": "ml-novels",
+    "file": "ml-novels.txt",
+    "name": "100 Best Novels",
+    "by": "Modern Library",
+    "url": "https://sites.prh.com/modern-library-top-100",
+    "audience": "adult"
+  },
+  {
+    "id": "ml-nonfiction",
+    "file": "ml-nonfiction.txt",
+    "name": "100 Best Nonfiction",
+    "by": "Modern Library",
+    "url": "https://sites.prh.com/modern-library-top-100",
+    "audience": "adult"
+  },
+  {
+    "id": "time-novels",
+    "file": "time-novels.txt",
+    "name": "All-TIME 100 Novels",
+    "by": "TIME",
+    "url": "https://time.com/archive/6675063/times-100-best-novels",
+    "audience": "adult"
+  },
+  {
+    "id": "nyt-21st",
+    "file": "nyt-21st.txt",
+    "name": "The 100 Best Books of the 21st Century",
+    "by": "The New York Times",
+    "url": "https://www.nytimes.com/interactive/2024/books/best-books-21st-century.html",
+    "audience": "adult"
+  },
+  {
+    "id": "great-american-read",
+    "file": "great-american-read.txt",
+    "name": "The Great American Read: America’s 100 Best-Loved Novels",
+    "by": "PBS",
+    "url": "https://www.pbs.org/about/about-pbs/blogs/news/the-great-american-read-reveals-americas-100-favorite-novels/",
+    "audience": "all"
+  },
+  {
+    "id": "bbc-big-read",
+    "file": "bbc-big-read.txt",
+    "name": "The Big Read: The Nation’s Best-Loved Novels",
+    "by": "BBC",
+    "url": "https://en.wikipedia.org/wiki/The_Big_Read",
+    "audience": "all"
+  },
+  {
+    "id": "newbery",
+    "file": "newbery.txt",
+    "name": "Newbery Medal Winners",
+    "by": "American Library Association",
+    "url": "https://www.ala.org/alsc/awardsgrants/bookmedia/newbery",
+    "audience": "kids",
+    "award": true
+  },
+  {
+    "id": "caldecott",
+    "file": "caldecott.txt",
+    "name": "Caldecott Medal Winners",
+    "by": "American Library Association",
+    "url": "https://ala.org/alsc/caldecott",
+    "audience": "kids",
+    "award": true
+  },
+  {
+    "id": "time-ya",
+    "file": "time-ya.txt",
+    "name": "The 100 Best YA Books of All Time",
+    "by": "TIME",
+    "url": "https://time.com/collections/100-best-ya-books/",
+    "audience": "kids"
+  }
+]
