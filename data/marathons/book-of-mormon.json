@@ -1,0 +1,206 @@
+{
+  "id": "book-of-mormon",
+  "title": "The Book of Mormon",
+  "tradition": "Latter-day Saint",
+  "text": "book-of-mormon",
+  "edition": "Word counts from the 1981 text. Any edition works; counts differ by a few percent.",
+  "about": "Fifteen books, from Lehi's family leaving Jerusalem to Moroni's farewell. Long, varied and very finishable as a weekend lock-in: fast war chapters in Alma, slow poetry in the Isaiah chapters of 2 Nephi.",
+  "finish": {
+    "passage": "Moroni 10:3–5",
+    "note": "Many groups end by reading Moroni's promise aloud together, then sharing a favorite verse or a short testimony before the last word."
+  },
+  "contributors": [],
+  "chunks": [
+    {
+      "from": "1 Nephi 1",
+      "to": "1 Nephi 11",
+      "difficulty": 2
+    },
+    {
+      "from": "1 Nephi 12",
+      "to": "1 Nephi 22",
+      "difficulty": 3,
+      "setup": "Chapters 20 and 21 quote Isaiah 48 and 49. Tell listeners Nephi is reading his favorite prophet to his brothers: the poems are about a scattered family being gathered home."
+    },
+    {
+      "from": "2 Nephi 1",
+      "to": "2 Nephi 11",
+      "difficulty": 3,
+      "setup": "Lehi's last words to his sons (chapters 1 to 4), then Jacob's sermon, which quotes Isaiah 50 and 51. Ask listeners to catch one line about choice in chapter 2."
+    },
+    {
+      "from": "2 Nephi 12",
+      "to": "2 Nephi 24",
+      "difficulty": 5,
+      "setup": "Thirteen chapters of Isaiah, quoted whole. It's Hebrew poetry: images of a proud world brought low and a remnant restored. Listen for pictures rather than every sentence; chapter 22 is a short song of thanks."
+    },
+    {
+      "from": "2 Nephi 25",
+      "to": "2 Nephi 33",
+      "difficulty": 3,
+      "setup": "Nephi explains Isaiah in plain words, then gives his own closing testimony. A good moment to tell the group the hardest stretch of the first night is behind them."
+    },
+    {
+      "from": "Jacob 1",
+      "to": "Jacob 4",
+      "difficulty": 3
+    },
+    {
+      "from": "Jacob 5",
+      "to": "Jacob 7",
+      "difficulty": 5,
+      "setup": "Jacob 5 is one long allegory: a master and his servant tend an olive vineyard over generations, grafting wild branches into tame trees. Keep track of the tame tree, the wild branches, and how often the master says it grieves him to lose the tree."
+    },
+    {
+      "from": "Enos 1",
+      "to": "Words of Mormon 1",
+      "label": "Enos, Jarom, Omni and Words of Mormon",
+      "difficulty": 2
+    },
+    {
+      "from": "Mosiah 1",
+      "to": "Mosiah 10",
+      "difficulty": 4,
+      "setup": "King Benjamin's address (chapters 2 to 5): an old king speaks from a tower to his whole people, who pitch their tents facing him. Ask listeners to notice what he asks of them and how they answer."
+    },
+    {
+      "from": "Mosiah 11",
+      "to": "Mosiah 20",
+      "difficulty": 3,
+      "setup": "Abinadi before King Noah. Chapter 14 quotes Isaiah 53, the suffering servant: slow down there."
+    },
+    {
+      "from": "Mosiah 21",
+      "to": "Mosiah 29",
+      "difficulty": 2
+    },
+    {
+      "from": "Alma 1",
+      "to": "Alma 10",
+      "difficulty": 3
+    },
+    {
+      "from": "Alma 11",
+      "to": "Alma 20",
+      "difficulty": 2
+    },
+    {
+      "from": "Alma 21",
+      "to": "Alma 30",
+      "difficulty": 2
+    },
+    {
+      "from": "Alma 31",
+      "to": "Alma 42",
+      "difficulty": 4,
+      "setup": "Alma's sermons and his counsel to his three sons: faith as a seed (32), his own conversion (36) and justice and mercy (40 to 42). Dense, but personal; these are a father's words to his boys."
+    },
+    {
+      "from": "Alma 43",
+      "to": "Alma 52",
+      "difficulty": 1,
+      "setup": "The war chapters start here. Fast, vivid and a good stretch for newer readers."
+    },
+    {
+      "from": "Alma 53",
+      "to": "Alma 63",
+      "difficulty": 2
+    },
+    {
+      "from": "Helaman 1",
+      "to": "Helaman 16",
+      "difficulty": 3,
+      "setup": "Samuel the Lamanite preaches from the city wall in chapters 13 to 15. Long, but the sixteen chapters move quickly."
+    },
+    {
+      "from": "3 Nephi 1",
+      "to": "3 Nephi 10",
+      "difficulty": 2
+    },
+    {
+      "from": "3 Nephi 11",
+      "to": "3 Nephi 20",
+      "difficulty": 4,
+      "setup": "Christ's visit and his sermon at the temple, which parallels the Sermon on the Mount (Matthew 5 to 7). Many groups slow down and let the strongest readers carry chapters 11 to 18."
+    },
+    {
+      "from": "3 Nephi 21",
+      "to": "4 Nephi 1",
+      "label": "3 Nephi 21–30 and 4 Nephi",
+      "difficulty": 3,
+      "setup": "Chapter 22 quotes Isaiah 54 and chapters 24 and 25 quote Malachi. 4 Nephi is one short chapter covering two hundred peaceful years."
+    },
+    {
+      "from": "Mormon 1",
+      "to": "Mormon 9",
+      "difficulty": 2
+    },
+    {
+      "from": "Ether 1",
+      "to": "Ether 15",
+      "difficulty": 3
+    },
+    {
+      "from": "Moroni 1",
+      "to": "Moroni 10",
+      "difficulty": 2
+    }
+  ],
+  "presets": [
+    {
+      "id": "weekend",
+      "name": "Weekend lock-in",
+      "days": [
+        {
+          "label": "Friday",
+          "start": "17:00",
+          "end": "24:00"
+        },
+        {
+          "label": "Saturday",
+          "start": "07:00",
+          "end": "20:00"
+        }
+      ],
+      "nightAfter": 9,
+      "breaks": [
+        {
+          "after": 2,
+          "label": "Dinner",
+          "minutes": 45
+        },
+        {
+          "after": 4,
+          "label": "Stretch",
+          "minutes": 15
+        },
+        {
+          "after": 9,
+          "label": "Wind down",
+          "minutes": 15
+        },
+        {
+          "after": 12,
+          "label": "Speed hike",
+          "minutes": 30
+        },
+        {
+          "after": 15,
+          "label": "Lunch",
+          "minutes": 45
+        },
+        {
+          "after": 18,
+          "label": "Activity",
+          "minutes": 30
+        },
+        {
+          "after": 22,
+          "label": "Dinner",
+          "minutes": 40
+        }
+      ],
+      "finishMinutes": 30
+    }
+  ]
+}

@@ -8,6 +8,8 @@ Ordered list of what's next. Top item is next. Move items to `LOG.md` when done.
 4. Turn on branch protection on main (Jordan: see `FOR-JORDAN.md`).
 
 ## After launch
+- Merge the read-aloud marathons PR (Book of Mormon page + wall chart must be live by 30 Dec for Jordan's pilot, 1–2 Jan or 15–16 Jan).
+- Marathons follow-ups: no-account "suggest a better split" form; get non-LDS ways to finish reviewed; New Testament pilot with a Salt Lake City church.
 - Email service in Jordan's name (e.g. Resend): password reset, meeting reminders, organizer link recovery.
 - Google and Apple sign-in.
 - Let organizers pick a book straight from /lists ("Choose for my club").

@@ -432,6 +432,21 @@ export default async function Home() {
         </ol>
       </section>
 
+      <section className="mx-auto max-w-5xl px-4 pt-6 pb-8" aria-labelledby="marathons-h">
+        <div className="card grid gap-4 p-6 sm:grid-cols-[2fr_1fr] sm:items-center">
+          <div>
+            <p className="eyebrow">Also free</p>
+            <h2 id="marathons-h" className="mt-1 text-3xl">Read a whole book aloud, together</h2>
+            <p className="mt-2 max-w-2xl">
+              The lists help you choose what to read. A read-aloud marathon is how you read one thing all the way through: a group, one
+              voice at a time, cover to cover in a day or a weekend. Plans with done-by times, a pacing calculator and role sheets,
+              starting with scripture.
+            </p>
+          </div>
+          <Link href="/marathons" className="btn-secondary justify-self-start sm:justify-self-end">See the marathons</Link>
+        </div>
+      </section>
+
       <section className="relative mt-6 overflow-hidden bg-ink py-16 text-paper" aria-labelledby="start-h">
         <div className="relative z-10 mx-auto max-w-5xl px-4">
           <h2 id="start-h" className="max-w-2xl text-3xl text-paper sm:text-5xl">{START_LABEL}</h2>

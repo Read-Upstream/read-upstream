@@ -1,0 +1,203 @@
+{
+  "id": "four-gospels",
+  "title": "The Four Gospels",
+  "tradition": "Christian",
+  "text": "kjv-new-testament",
+  "books": [
+    "Matthew",
+    "Mark",
+    "Luke",
+    "John"
+  ],
+  "edition": "Word counts from the King James Version. Any translation works; counts differ by a few percent.",
+  "about": "Matthew, Mark, Luke and John, read straight through: the life of Jesus told four times by four witnesses. About nine hours of reading, so it fits one long day.",
+  "finish": {
+    "passage": "John 20:30–31 and 21:24–25",
+    "note": "John's own closing words say why the book was written. Read them slowly, then let each person share the moment from the four tellings that stayed with them."
+  },
+  "contributors": [],
+  "chunks": [
+    {
+      "from": "Matthew 1",
+      "to": "Matthew 4",
+      "difficulty": 2
+    },
+    {
+      "from": "Matthew 5",
+      "to": "Matthew 7",
+      "difficulty": 4,
+      "setup": "The Sermon on the Mount. Familiar lines come thick and fast; give it to steady readers and ask listeners to keep one sentence."
+    },
+    {
+      "from": "Matthew 8",
+      "to": "Matthew 12",
+      "difficulty": 2
+    },
+    {
+      "from": "Matthew 13",
+      "to": "Matthew 17",
+      "difficulty": 2
+    },
+    {
+      "from": "Matthew 18",
+      "to": "Matthew 23",
+      "difficulty": 3
+    },
+    {
+      "from": "Matthew 24",
+      "to": "Matthew 25",
+      "difficulty": 4,
+      "setup": "Jesus speaks about the end of the age on the Mount of Olives, then three parables: the ten virgins, the talents, the sheep and the goats."
+    },
+    {
+      "from": "Matthew 26",
+      "to": "Matthew 28",
+      "difficulty": 2
+    },
+    {
+      "from": "Mark 1",
+      "to": "Mark 4",
+      "difficulty": 1,
+      "setup": "Mark is the shortest and fastest Gospel. A good place for newer readers to take longer turns."
+    },
+    {
+      "from": "Mark 5",
+      "to": "Mark 8",
+      "difficulty": 1
+    },
+    {
+      "from": "Mark 9",
+      "to": "Mark 12",
+      "difficulty": 2
+    },
+    {
+      "from": "Mark 13",
+      "to": "Mark 16",
+      "difficulty": 2
+    },
+    {
+      "from": "Luke 1",
+      "to": "Luke 2",
+      "difficulty": 2
+    },
+    {
+      "from": "Luke 3",
+      "to": "Luke 6",
+      "difficulty": 3,
+      "setup": "Chapter 3 includes a long genealogy. Read the names steadily without stopping; it goes faster than it looks."
+    },
+    {
+      "from": "Luke 7",
+      "to": "Luke 9",
+      "difficulty": 2
+    },
+    {
+      "from": "Luke 10",
+      "to": "Luke 14",
+      "difficulty": 2
+    },
+    {
+      "from": "Luke 15",
+      "to": "Luke 19",
+      "difficulty": 2
+    },
+    {
+      "from": "Luke 20",
+      "to": "Luke 24",
+      "difficulty": 2
+    },
+    {
+      "from": "John 1",
+      "to": "John 4",
+      "difficulty": 4,
+      "setup": "John opens with a poem about the Word. It is slower and more reflective than the other three Gospels; let it breathe."
+    },
+    {
+      "from": "John 5",
+      "to": "John 8",
+      "difficulty": 3
+    },
+    {
+      "from": "John 9",
+      "to": "John 12",
+      "difficulty": 2
+    },
+    {
+      "from": "John 13",
+      "to": "John 17",
+      "difficulty": 4,
+      "setup": "The Last Supper and Jesus' long farewell to his disciples, ending with his prayer in chapter 17. Give it to readers who can keep a quiet, even pace."
+    },
+    {
+      "from": "John 18",
+      "to": "John 21",
+      "difficulty": 2
+    }
+  ],
+  "presets": [
+    {
+      "id": "day",
+      "name": "One long day",
+      "days": [
+        {
+          "label": "Saturday",
+          "start": "08:30",
+          "end": "20:00"
+        }
+      ],
+      "breaks": [
+        {
+          "after": 4,
+          "label": "Activity",
+          "minutes": 20
+        },
+        {
+          "after": 9,
+          "label": "Lunch",
+          "minutes": 45
+        },
+        {
+          "after": 15,
+          "label": "Activity",
+          "minutes": 20
+        },
+        {
+          "after": 18,
+          "label": "Dinner",
+          "minutes": 40
+        }
+      ],
+      "finishMinutes": 30
+    },
+    {
+      "id": "weekend",
+      "name": "Friday night and Saturday",
+      "days": [
+        {
+          "label": "Friday",
+          "start": "18:00",
+          "end": "21:30"
+        },
+        {
+          "label": "Saturday",
+          "start": "08:30",
+          "end": "16:00"
+        }
+      ],
+      "nightAfter": 9,
+      "breaks": [
+        {
+          "after": 13,
+          "label": "Activity",
+          "minutes": 20
+        },
+        {
+          "after": 16,
+          "label": "Lunch",
+          "minutes": 45
+        }
+      ],
+      "finishMinutes": 30
+    }
+  ]
+}
