@@ -8,7 +8,6 @@ export const SITE = {
   vision:
     "Screen addiction is a powerful current, and it’s carrying a whole generation away from reading. Kids who read deeply learn to think for themselves, and no one shapes a kid’s reading more than their parents. So put the phone down and pick up a book, alongside families who want the same. Read upstream.",
   timeZone: "America/Denver",
-  founder: { name: "Jordan Clive", title: "Founder" },
   supporters: [
     {
       name: "Patrol Family",
