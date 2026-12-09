@@ -33,8 +33,7 @@ export function Footer() {
           <p className="serif text-lg text-on-band">Read Upstream</p>
           <p>{SITE.mission}</p>
           <p>
-            A free program of the {SITE.foundation}. Founded by{" "}
-            <Link href="/about#founder" className="text-on-band underline">{SITE.founder.name}</Link>. Supported by{" "}
+            A free program of the {SITE.foundation}. Supported by{" "}
             <a href={SITE.supporters[0].url} className="text-on-band underline">{SITE.supporters[0].name}</a>.
           </p>
           <p>

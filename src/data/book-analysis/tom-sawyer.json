@@ -1,0 +1,249 @@
+{
+ "slug": "tom-sawyer",
+ "source": {
+  "name": "Project Gutenberg",
+  "id": 74,
+  "title": "The Adventures of Tom Sawyer, Complete",
+  "url": "https://www.gutenberg.org/ebooks/74"
+ },
+ "role": "anchor",
+ "label": "Tom Sawyer",
+ "words": 72189,
+ "sentences": 4752,
+ "hours_silent": 4.8,
+ "hours_aloud": 8.0,
+ "difficulty": {
+  "fk_grade": 5.7,
+  "words_per_sentence": 15.2,
+  "median_sentence": 11.0,
+  "long_sentence_share": 0.061,
+  "syllables_per_word": 1.3
+ },
+ "dialogue_share": 0.324,
+ "generated": "2026-12-09",
+ "vocabulary": {
+  "unique_words": 7471,
+  "ttr_1000": 0.435,
+  "rare_share": 0.0395,
+  "distinctive": [
+   {
+    "w": "afeard",
+    "n": 8
+   },
+   {
+    "w": "becuz",
+    "n": 13
+   },
+   {
+    "w": "ferryboat",
+    "n": 8
+   },
+   {
+    "w": "dono",
+    "n": 9
+   },
+   {
+    "w": "skiff",
+    "n": 11
+   },
+   {
+    "w": "lordy",
+    "n": 8
+   },
+   {
+    "w": "spunk",
+    "n": 8
+   },
+   {
+    "w": "presently",
+    "n": 82
+   },
+   {
+    "w": "trifle",
+    "n": 11
+   },
+   {
+    "w": "reckon",
+    "n": 73
+   },
+   {
+    "w": "whitewash",
+    "n": 8
+   },
+   {
+    "w": "sprang",
+    "n": 13
+   },
+   {
+    "w": "exclaimed",
+    "n": 11
+   },
+   {
+    "w": "whispered",
+    "n": 27
+   },
+   {
+    "w": "stillness",
+    "n": 9
+   },
+   {
+    "w": "auntie",
+    "n": 17
+   },
+   {
+    "w": "glanced",
+    "n": 11
+   },
+   {
+    "w": "splendor",
+    "n": 8
+   },
+   {
+    "w": "crept",
+    "n": 10
+   },
+   {
+    "w": "dismal",
+    "n": 11
+   },
+   {
+    "w": "melancholy",
+    "n": 14
+   },
+   {
+    "w": "tavern",
+    "n": 17
+   },
+   {
+    "w": "cautiously",
+    "n": 10
+   },
+   {
+    "w": "ling",
+    "n": 14
+   }
+  ],
+  "words_to_know": [
+   {
+    "w": "sprang",
+    "n": 13
+   },
+   {
+    "w": "trifle",
+    "n": 11
+   },
+   {
+    "w": "skiff",
+    "n": 11
+   },
+   {
+    "w": "glanced",
+    "n": 11
+   },
+   {
+    "w": "exclaimed",
+    "n": 11
+   },
+   {
+    "w": "dismal",
+    "n": 11
+   },
+   {
+    "w": "crept",
+    "n": 10
+   },
+   {
+    "w": "stillness",
+    "n": 9
+   },
+   {
+    "w": "whitewash",
+    "n": 8
+   },
+   {
+    "w": "spunk",
+    "n": 8
+   },
+   {
+    "w": "splendor",
+    "n": 8
+   },
+   {
+    "w": "lordy",
+    "n": 8
+   },
+   {
+    "w": "ferryboat",
+    "n": 8
+   },
+   {
+    "w": "schoolhouse",
+    "n": 7
+   },
+   {
+    "w": "ragged",
+    "n": 7
+   },
+   {
+    "w": "marbles",
+    "n": 7
+   },
+   {
+    "w": "knowed",
+    "n": 7
+   },
+   {
+    "w": "groan",
+    "n": 7
+   },
+   {
+    "w": "dreary",
+    "n": 7
+   },
+   {
+    "w": "awoke",
+    "n": 7
+   },
+   {
+    "w": "warts",
+    "n": 6
+   },
+   {
+    "w": "shudder",
+    "n": 6
+   },
+   {
+    "w": "rustling",
+    "n": 6
+   },
+   {
+    "w": "roused",
+    "n": 6
+   },
+   {
+    "w": "panting",
+    "n": 6
+   },
+   {
+    "w": "murmur",
+    "n": 6
+   },
+   {
+    "w": "intolerable",
+    "n": 6
+   },
+   {
+    "w": "hurried",
+    "n": 6
+   },
+   {
+    "w": "homeward",
+    "n": 6
+   },
+   {
+    "w": "feeble",
+    "n": 6
+   }
+  ]
+ }
+}

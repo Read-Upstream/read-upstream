@@ -1,0 +1,249 @@
+{
+ "slug": "peter-pan",
+ "source": {
+  "name": "Project Gutenberg",
+  "id": 16,
+  "title": "Peter Pan",
+  "url": "https://www.gutenberg.org/ebooks/16"
+ },
+ "role": "anchor",
+ "label": "Peter Pan",
+ "words": 47519,
+ "sentences": 3101,
+ "hours_silent": 3.2,
+ "hours_aloud": 5.3,
+ "difficulty": {
+  "fk_grade": 5.6,
+  "words_per_sentence": 15.3,
+  "median_sentence": 12,
+  "long_sentence_share": 0.049,
+  "syllables_per_word": 1.29
+ },
+ "dialogue_share": 0.207,
+ "generated": "2026-12-09",
+ "vocabulary": {
+  "unique_words": 4884,
+  "ttr_1000": 0.4,
+  "rare_share": 0.0332,
+  "distinctive": [
+   {
+    "w": "redskin",
+    "n": 9
+   },
+   {
+    "w": "frightfully",
+    "n": 10
+   },
+   {
+    "w": "mermaids",
+    "n": 18
+   },
+   {
+    "w": "kennel",
+    "n": 19
+   },
+   {
+    "w": "lagoon",
+    "n": 33
+   },
+   {
+    "w": "fairies",
+    "n": 24
+   },
+   {
+    "w": "exclaimed",
+    "n": 11
+   },
+   {
+    "w": "cried",
+    "n": 136
+   },
+   {
+    "w": "crocodile",
+    "n": 24
+   },
+   {
+    "w": "whispered",
+    "n": 21
+   },
+   {
+    "w": "flung",
+    "n": 16
+   },
+   {
+    "w": "leapt",
+    "n": 8
+   },
+   {
+    "w": "redskins",
+    "n": 26
+   },
+   {
+    "w": "pirates",
+    "n": 56
+   },
+   {
+    "w": "nursery",
+    "n": 39
+   },
+   {
+    "w": "awfully",
+    "n": 12
+   },
+   {
+    "w": "plank",
+    "n": 12
+   },
+   {
+    "w": "heartless",
+    "n": 8
+   },
+   {
+    "w": "pirate",
+    "n": 32
+   },
+   {
+    "w": "claw",
+    "n": 11
+   },
+   {
+    "w": "chimney",
+    "n": 10
+   },
+   {
+    "w": "dagger",
+    "n": 8
+   },
+   {
+    "w": "dreadful",
+    "n": 10
+   },
+   {
+    "w": "tick",
+    "n": 12
+   }
+  ],
+  "words_to_know": [
+   {
+    "w": "kennel",
+    "n": 19
+   },
+   {
+    "w": "mermaids",
+    "n": 18
+   },
+   {
+    "w": "exclaimed",
+    "n": 11
+   },
+   {
+    "w": "frightfully",
+    "n": 10
+   },
+   {
+    "w": "redskin",
+    "n": 9
+   },
+   {
+    "w": "leapt",
+    "n": 8
+   },
+   {
+    "w": "sternly",
+    "n": 7
+   },
+   {
+    "w": "peeping",
+    "n": 7
+   },
+   {
+    "w": "gaily",
+    "n": 7
+   },
+   {
+    "w": "frightful",
+    "n": 7
+   },
+   {
+    "w": "threateningly",
+    "n": 6
+   },
+   {
+    "w": "thimble",
+    "n": 6
+   },
+   {
+    "w": "sprang",
+    "n": 6
+   },
+   {
+    "w": "retorted",
+    "n": 6
+   },
+   {
+    "w": "darted",
+    "n": 6
+   },
+   {
+    "w": "screech",
+    "n": 5
+   },
+   {
+    "w": "puzzled",
+    "n": 5
+   },
+   {
+    "w": "gazed",
+    "n": 5
+   },
+   {
+    "w": "cypher",
+    "n": 5
+   },
+   {
+    "w": "crowing",
+    "n": 5
+   },
+   {
+    "w": "clung",
+    "n": 5
+   },
+   {
+    "w": "uncomfortably",
+    "n": 4
+   },
+   {
+    "w": "spectacles",
+    "n": 4
+   },
+   {
+    "w": "shuddering",
+    "n": 4
+   },
+   {
+    "w": "rapped",
+    "n": 4
+   },
+   {
+    "w": "peeped",
+    "n": 4
+   },
+   {
+    "w": "obeyed",
+    "n": 4
+   },
+   {
+    "w": "muttered",
+    "n": 4
+   },
+   {
+    "w": "lovable",
+    "n": 4
+   },
+   {
+    "w": "hoarsely",
+    "n": 4
+   }
+  ]
+ }
+}

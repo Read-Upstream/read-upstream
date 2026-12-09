@@ -151,6 +151,7 @@ function Setup({
   const [weekday, setWeekday] = useState(c.schedule ? sched.weekday : kids ? 6 : 4);
   const [time, setTime] = useState(c.schedule ? sched.time : kids ? "10:00" : "19:30");
   const [freq, setFreq] = useState<string>(sched.freq);
+  const [noTime, setNoTime] = useState(Boolean(c.schedule) && !c.meeting_time);
   const first = existing ? nextUp : c.meetings.find((m) => m.number === 1);
   const [date, setDate] = useState(first?.date ?? nextOn(weekday, 21));
   const [dateTouched, setDateTouched] = useState(Boolean(first));
@@ -168,7 +169,7 @@ function Setup({
   function save() {
     if (existing) {
       if (step === 0) act.run(() => saveDetails(auth, { name, place, about, ages, founded }), next);
-      if (step === 1) act.run(() => saveDetails(auth, { weekday, time, freq }), next);
+      if (step === 1) act.run(() => saveDetails(auth, noTime ? { freq, noTime } : { weekday, time, freq }), next);
       if (step === 2) {
         if (!history.text.trim()) return next();
         act.run(
@@ -276,7 +277,13 @@ function Setup({
 
         {step === 1 && (
           <>
-            <fieldset>
+            {existing && (
+              <label className="flex cursor-pointer items-start gap-3">
+                <input type="checkbox" checked={noTime} onChange={(e) => setNoTime(e.target.checked)} className="check mt-1" />
+                <span>We don&rsquo;t have a set day or time</span>
+              </label>
+            )}
+            {!(existing && noTime) && <fieldset>
               <legend className="label">Day</legend>
               <div className="grid grid-cols-7 gap-1.5">
                 {WEEKDAYS.map((w, i) => (
@@ -295,12 +302,12 @@ function Setup({
                   </button>
                 ))}
               </div>
-            </fieldset>
+            </fieldset>}
             <div className="grid gap-5 sm:grid-cols-2">
-              <div>
+              {!(existing && noTime) && <div>
                 <label htmlFor="time" className="label">Time</label>
                 <input id="time" type="time" value={time} onChange={(e) => setTime(e.target.value)} step={900} className="field" />
-              </div>
+              </div>}
               <div>
                 <label htmlFor="freq" className="label">How often</label>
                 <select id="freq" value={freq} onChange={(e) => setFreq(e.target.value)} className="field">
@@ -419,6 +426,16 @@ function Setup({
                     ? "Skip for now"
                     : "Save and continue"}
             </button>
+            {existing && step === 3 && !nextUp && (
+              <button
+                type="button"
+                disabled={act.pending}
+                onClick={() => act.run(() => saveDetails(auth, { setup_done: true }), next)}
+                className="btn-secondary"
+              >
+                No date yet
+              </button>
+            )}
             {step > 0 && (
               <button type="button" onClick={() => setStep((s) => s - 1)} className="link">
                 Back
@@ -759,6 +776,7 @@ function Details({ auth, view, setView }: { auth: Auth; view: OrganizerView; set
     format: c.format.join("\n"),
     founded: c.founded?.slice(0, 7) ?? "",
   });
+  const [noTime, setNoTime] = useState(Boolean(c.schedule) && !c.meeting_time);
   const [listed, setListed] = useState(view.listed);
   const set = (k: keyof typeof f) => (e: React.ChangeEvent<HTMLInputElement | HTMLTextAreaElement | HTMLSelectElement>) =>
     setF((x) => ({ ...x, [k]: k === "weekday" ? Number(e.target.value) : e.target.value }));
@@ -779,6 +797,7 @@ function Details({ auth, view, setView }: { auth: Auth; view: OrganizerView; set
             criteria: f.criteria.split("\n"),
             format: f.format.split("\n"),
             listed,
+            ...(noTime ? { noTime: true, weekday: undefined, time: undefined } : {}),
           };
           act.run(() => saveDetails(auth, input));
         }}
@@ -813,8 +832,12 @@ function Details({ auth, view, setView }: { auth: Auth; view: OrganizerView; set
           <label htmlFor="ab" className="label">One line about the club</label>
           <input id="ab" value={f.about} onChange={set("about")} maxLength={280} className="field" />
         </div>
+        <label className="flex cursor-pointer items-start gap-3">
+          <input type="checkbox" checked={noTime} onChange={(e) => setNoTime(e.target.checked)} className="check mt-1" />
+          <span>No set day or time</span>
+        </label>
         <div className="grid gap-5 sm:grid-cols-3">
-          <div>
+          {!noTime && <><div>
             <label htmlFor="wd" className="label">Day</label>
             <select id="wd" value={f.weekday} onChange={set("weekday")} className="field">
               {WEEKDAYS.map((w, i) => <option key={w} value={i}>{w}</option>)}
@@ -823,7 +846,7 @@ function Details({ auth, view, setView }: { auth: Auth; view: OrganizerView; set
           <div>
             <label htmlFor="tm" className="label">Time</label>
             <input id="tm" type="time" value={f.time} onChange={set("time")} step={900} className="field" />
-          </div>
+          </div></>}
           <div>
             <label htmlFor="fq" className="label">How often</label>
             <select id="fq" value={f.freq} onChange={set("freq")} className="field">

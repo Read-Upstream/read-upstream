@@ -1,0 +1,249 @@
+{
+ "slug": "frankenstein",
+ "source": {
+  "name": "Project Gutenberg",
+  "id": 84,
+  "title": "Frankenstein; or, The modern Prometheus",
+  "url": "https://www.gutenberg.org/ebooks/84"
+ },
+ "role": "anchor",
+ "label": "Frankenstein",
+ "words": 75232,
+ "sentences": 3308,
+ "hours_silent": 5.0,
+ "hours_aloud": 8.4,
+ "difficulty": {
+  "fk_grade": 10.1,
+  "words_per_sentence": 22.7,
+  "median_sentence": 20.0,
+  "long_sentence_share": 0.111,
+  "syllables_per_word": 1.43
+ },
+ "dialogue_share": 0.277,
+ "generated": "2026-12-09",
+ "vocabulary": {
+  "unique_words": 7019,
+  "ttr_1000": 0.443,
+  "rare_share": 0.037,
+  "distinctive": [
+   {
+    "w": "countenances",
+    "n": 9
+   },
+   {
+    "w": "cottagers",
+    "n": 23
+   },
+   {
+    "w": "quitted",
+    "n": 22
+   },
+   {
+    "w": "wretchedness",
+    "n": 14
+   },
+   {
+    "w": "beheld",
+    "n": 31
+   },
+   {
+    "w": "endeavoured",
+    "n": 28
+   },
+   {
+    "w": "ardour",
+    "n": 13
+   },
+   {
+    "w": "hovel",
+    "n": 14
+   },
+   {
+    "w": "abhorred",
+    "n": 12
+   },
+   {
+    "w": "toils",
+    "n": 8
+   },
+   {
+    "w": "endeavouring",
+    "n": 9
+   },
+   {
+    "w": "countenance",
+    "n": 39
+   },
+   {
+    "w": "wretch",
+    "n": 25
+   },
+   {
+    "w": "ardently",
+    "n": 10
+   },
+   {
+    "w": "labours",
+    "n": 17
+   },
+   {
+    "w": "trembled",
+    "n": 11
+   },
+   {
+    "w": "miseries",
+    "n": 9
+   },
+   {
+    "w": "misfortunes",
+    "n": 17
+   },
+   {
+    "w": "fiend",
+    "n": 33
+   },
+   {
+    "w": "tranquillity",
+    "n": 14
+   },
+   {
+    "w": "amiable",
+    "n": 14
+   },
+   {
+    "w": "frightful",
+    "n": 13
+   },
+   {
+    "w": "repose",
+    "n": 10
+   },
+   {
+    "w": "gentleness",
+    "n": 10
+   }
+  ],
+  "words_to_know": [
+   {
+    "w": "countenance",
+    "n": 39
+   },
+   {
+    "w": "fiend",
+    "n": 33
+   },
+   {
+    "w": "sensations",
+    "n": 32
+   },
+   {
+    "w": "beheld",
+    "n": 31
+   },
+   {
+    "w": "endeavoured",
+    "n": 28
+   },
+   {
+    "w": "wretch",
+    "n": 25
+   },
+   {
+    "w": "cottagers",
+    "n": 23
+   },
+   {
+    "w": "quitted",
+    "n": 22
+   },
+   {
+    "w": "exclaimed",
+    "n": 19
+   },
+   {
+    "w": "misfortunes",
+    "n": 17
+   },
+   {
+    "w": "labours",
+    "n": 17
+   },
+   {
+    "w": "awoke",
+    "n": 15
+   },
+   {
+    "w": "wretchedness",
+    "n": 14
+   },
+   {
+    "w": "tranquillity",
+    "n": 14
+   },
+   {
+    "w": "sufferings",
+    "n": 14
+   },
+   {
+    "w": "hovel",
+    "n": 14
+   },
+   {
+    "w": "bestow",
+    "n": 14
+   },
+   {
+    "w": "amiable",
+    "n": 14
+   },
+   {
+    "w": "agitation",
+    "n": 14
+   },
+   {
+    "w": "sledge",
+    "n": 13
+   },
+   {
+    "w": "protectors",
+    "n": 13
+   },
+   {
+    "w": "frightful",
+    "n": 13
+   },
+   {
+    "w": "ardour",
+    "n": 13
+   },
+   {
+    "w": "hitherto",
+    "n": 12
+   },
+   {
+    "w": "abhorred",
+    "n": 12
+   },
+   {
+    "w": "trembled",
+    "n": 11
+   },
+   {
+    "w": "longed",
+    "n": 11
+   },
+   {
+    "w": "gazed",
+    "n": 11
+   },
+   {
+    "w": "shone",
+    "n": 10
+   },
+   {
+    "w": "repose",
+    "n": 10
+   }
+  ]
+ }
+}

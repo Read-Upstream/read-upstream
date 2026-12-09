@@ -1,0 +1,249 @@
+{
+ "slug": "alice-in-wonderland",
+ "source": {
+  "name": "Project Gutenberg",
+  "id": 11,
+  "title": "Alice's Adventures in Wonderland",
+  "url": "https://www.gutenberg.org/ebooks/11"
+ },
+ "role": "anchor",
+ "label": "Alice in Wonderland",
+ "words": 26776,
+ "sentences": 1342,
+ "hours_silent": 1.8,
+ "hours_aloud": 3.0,
+ "difficulty": {
+  "fk_grade": 7.3,
+  "words_per_sentence": 20.0,
+  "median_sentence": 14.0,
+  "long_sentence_share": 0.117,
+  "syllables_per_word": 1.28
+ },
+ "dialogue_share": 0.547,
+ "generated": "2026-12-09",
+ "vocabulary": {
+  "unique_words": 2635,
+  "ttr_1000": 0.368,
+  "rare_share": 0.0249,
+  "distinctive": [
+   {
+    "w": "timidly",
+    "n": 9
+   },
+   {
+    "w": "croquet",
+    "n": 10
+   },
+   {
+    "w": "anxiously",
+    "n": 14
+   },
+   {
+    "w": "tarts",
+    "n": 8
+   },
+   {
+    "w": "hastily",
+    "n": 16
+   },
+   {
+    "w": "hurried",
+    "n": 11
+   },
+   {
+    "w": "whiting",
+    "n": 8
+   },
+   {
+    "w": "twinkle",
+    "n": 8
+   },
+   {
+    "w": "puzzled",
+    "n": 9
+   },
+   {
+    "w": "gardeners",
+    "n": 8
+   },
+   {
+    "w": "angrily",
+    "n": 9
+   },
+   {
+    "w": "serpent",
+    "n": 9
+   },
+   {
+    "w": "eagerly",
+    "n": 8
+   },
+   {
+    "w": "remarked",
+    "n": 10
+   },
+   {
+    "w": "remark",
+    "n": 10
+   },
+   {
+    "w": "queer",
+    "n": 12
+   },
+   {
+    "w": "mushroom",
+    "n": 8
+   },
+   {
+    "w": "replied",
+    "n": 29
+   },
+   {
+    "w": "shouted",
+    "n": 9
+   },
+   {
+    "w": "tone",
+    "n": 40
+   },
+   {
+    "w": "cried",
+    "n": 20
+   },
+   {
+    "w": "interrupted",
+    "n": 9
+   },
+   {
+    "w": "offended",
+    "n": 10
+   },
+   {
+    "w": "gloves",
+    "n": 11
+   }
+  ],
+  "words_to_know": [
+   {
+    "w": "anxiously",
+    "n": 14
+   },
+   {
+    "w": "hurried",
+    "n": 11
+   },
+   {
+    "w": "croquet",
+    "n": 10
+   },
+   {
+    "w": "timidly",
+    "n": 9
+   },
+   {
+    "w": "puzzled",
+    "n": 9
+   },
+   {
+    "w": "whiting",
+    "n": 8
+   },
+   {
+    "w": "twinkle",
+    "n": 8
+   },
+   {
+    "w": "tarts",
+    "n": 8
+   },
+   {
+    "w": "gardeners",
+    "n": 8
+   },
+   {
+    "w": "treacle",
+    "n": 7
+   },
+   {
+    "w": "slates",
+    "n": 7
+   },
+   {
+    "w": "lobsters",
+    "n": 7
+   },
+   {
+    "w": "hedgehog",
+    "n": 7
+   },
+   {
+    "w": "trembling",
+    "n": 6
+   },
+   {
+    "w": "sneezing",
+    "n": 6
+   },
+   {
+    "w": "exclaimed",
+    "n": 6
+   },
+   {
+    "w": "dreadfully",
+    "n": 6
+   },
+   {
+    "w": "sighed",
+    "n": 5
+   },
+   {
+    "w": "shrill",
+    "n": 5
+   },
+   {
+    "w": "shriek",
+    "n": 5
+   },
+   {
+    "w": "impatiently",
+    "n": 5
+   },
+   {
+    "w": "hookah",
+    "n": 5
+   },
+   {
+    "w": "flamingo",
+    "n": 5
+   },
+   {
+    "w": "executioner",
+    "n": 5
+   },
+   {
+    "w": "ventured",
+    "n": 4
+   },
+   {
+    "w": "twinkling",
+    "n": 4
+   },
+   {
+    "w": "thoughtfully",
+    "n": 4
+   },
+   {
+    "w": "thimble",
+    "n": 4
+   },
+   {
+    "w": "solemnly",
+    "n": 4
+   },
+   {
+    "w": "puzzling",
+    "n": 4
+   }
+  ]
+ }
+}

@@ -1,0 +1,1903 @@
+{
+ "slug": "anne-of-green-gables",
+ "source": {
+  "name": "Project Gutenberg",
+  "id": 45,
+  "title": "Anne of Green Gables",
+  "url": "https://www.gutenberg.org/ebooks/45"
+ },
+ "role": "page",
+ "label": null,
+ "words": 103189,
+ "sentences": 6665,
+ "hours_silent": 6.9,
+ "hours_aloud": 11.5,
+ "difficulty": {
+  "fk_grade": 6.1,
+  "words_per_sentence": 15.5,
+  "median_sentence": 13,
+  "long_sentence_share": 0.041,
+  "syllables_per_word": 1.33
+ },
+ "dialogue_share": 0.47,
+ "generated": "2026-12-09",
+ "vocabulary": {
+  "unique_words": 7524,
+  "ttr_1000": 0.423,
+  "rare_share": 0.0433,
+  "distinctive": [
+   {
+    "w": "ridgepole",
+    "n": 8
+   },
+   {
+    "w": "reproachfully",
+    "n": 8
+   },
+   {
+    "w": "mournfully",
+    "n": 12
+   },
+   {
+    "w": "liniment",
+    "n": 9
+   },
+   {
+    "w": "unromantic",
+    "n": 9
+   },
+   {
+    "w": "boughs",
+    "n": 15
+   },
+   {
+    "w": "birches",
+    "n": 11
+   },
+   {
+    "w": "recitations",
+    "n": 8
+   },
+   {
+    "w": "manse",
+    "n": 14
+   },
+   {
+    "w": "croup",
+    "n": 8
+   },
+   {
+    "w": "clasped",
+    "n": 17
+   },
+   {
+    "w": "brooch",
+    "n": 34
+   },
+   {
+    "w": "gable",
+    "n": 36
+   },
+   {
+    "w": "dreadfully",
+    "n": 14
+   },
+   {
+    "w": "puffed",
+    "n": 22
+   },
+   {
+    "w": "firs",
+    "n": 16
+   },
+   {
+    "w": "sorrel",
+    "n": 10
+   },
+   {
+    "w": "wistfully",
+    "n": 8
+   },
+   {
+    "w": "muslin",
+    "n": 10
+   },
+   {
+    "w": "retorted",
+    "n": 10
+   },
+   {
+    "w": "maples",
+    "n": 9
+   },
+   {
+    "w": "sighed",
+    "n": 25
+   },
+   {
+    "w": "exclaimed",
+    "n": 20
+   },
+   {
+    "w": "dimples",
+    "n": 9
+   }
+  ],
+  "words_to_know": [
+   {
+    "w": "gable",
+    "n": 36
+   },
+   {
+    "w": "brooch",
+    "n": 34
+   },
+   {
+    "w": "sighed",
+    "n": 25
+   },
+   {
+    "w": "puffed",
+    "n": 22
+   },
+   {
+    "w": "exclaimed",
+    "n": 20
+   },
+   {
+    "w": "recite",
+    "n": 18
+   },
+   {
+    "w": "cordial",
+    "n": 17
+   },
+   {
+    "w": "clasped",
+    "n": 17
+   },
+   {
+    "w": "kindred",
+    "n": 16
+   },
+   {
+    "w": "boughs",
+    "n": 15
+   },
+   {
+    "w": "bosom",
+    "n": 15
+   },
+   {
+    "w": "pantry",
+    "n": 14
+   },
+   {
+    "w": "manse",
+    "n": 14
+   },
+   {
+    "w": "dreadfully",
+    "n": 14
+   },
+   {
+    "w": "solemnly",
+    "n": 12
+   },
+   {
+    "w": "ferns",
+    "n": 12
+   },
+   {
+    "w": "lonesome",
+    "n": 11
+   },
+   {
+    "w": "lilies",
+    "n": 11
+   },
+   {
+    "w": "gasped",
+    "n": 11
+   },
+   {
+    "w": "birches",
+    "n": 11
+   },
+   {
+    "w": "sprang",
+    "n": 10
+   },
+   {
+    "w": "sorrel",
+    "n": 10
+   },
+   {
+    "w": "shawl",
+    "n": 10
+   },
+   {
+    "w": "retorted",
+    "n": 10
+   },
+   {
+    "w": "muslin",
+    "n": 10
+   },
+   {
+    "w": "flushed",
+    "n": 10
+   },
+   {
+    "w": "amethyst",
+    "n": 10
+   },
+   {
+    "w": "unromantic",
+    "n": 9
+   },
+   {
+    "w": "maples",
+    "n": 9
+   },
+   {
+    "w": "loveliest",
+    "n": 9
+   }
+  ]
+ },
+ "chapters": [
+  {
+   "n": 1,
+   "label": "CHAPTER I.",
+   "title": "Mrs. Rachel Lynde Is Surprised",
+   "words": 2875,
+   "aloud_min": 19,
+   "silent_min": 12
+  },
+  {
+   "n": 2,
+   "label": "CHAPTER II.",
+   "title": "Matthew Cuthbert Is Surprised",
+   "words": 4983,
+   "aloud_min": 33,
+   "silent_min": 20
+  },
+  {
+   "n": 3,
+   "label": "CHAPTER III.",
+   "title": "Marilla Cuthbert Is Surprised",
+   "words": 2185,
+   "aloud_min": 15,
+   "silent_min": 9
+  },
+  {
+   "n": 4,
+   "label": "CHAPTER IV.",
+   "title": "Morning at Green Gables",
+   "words": 2309,
+   "aloud_min": 15,
+   "silent_min": 9
+  },
+  {
+   "n": 5,
+   "label": "CHAPTER V.",
+   "title": "Anne’s History",
+   "words": 2123,
+   "aloud_min": 14,
+   "silent_min": 8
+  },
+  {
+   "n": 6,
+   "label": "CHAPTER VI.",
+   "title": "Marilla Makes Up Her Mind",
+   "words": 1938,
+   "aloud_min": 13,
+   "silent_min": 8
+  },
+  {
+   "n": 7,
+   "label": "CHAPTER VII.",
+   "title": "Anne Says Her Prayers",
+   "words": 1207,
+   "aloud_min": 8,
+   "silent_min": 5
+  },
+  {
+   "n": 8,
+   "label": "CHAPTER VIII.",
+   "title": "Anne’s Bringing-up Is Begun",
+   "words": 2943,
+   "aloud_min": 20,
+   "silent_min": 12
+  },
+  {
+   "n": 9,
+   "label": "CHAPTER IX.",
+   "title": "Mrs. Rachel Lynde Is Properly Horrified",
+   "words": 2413,
+   "aloud_min": 16,
+   "silent_min": 10
+  },
+  {
+   "n": 10,
+   "label": "CHAPTER X.",
+   "title": "Anne’s Apology",
+   "words": 2481,
+   "aloud_min": 17,
+   "silent_min": 10
+  },
+  {
+   "n": 11,
+   "label": "CHAPTER XI.",
+   "title": "Anne’s Impressions of Sunday-school",
+   "words": 1789,
+   "aloud_min": 12,
+   "silent_min": 7
+  },
+  {
+   "n": 12,
+   "label": "CHAPTER XII.",
+   "title": "A Solemn Vow and Promise",
+   "words": 2031,
+   "aloud_min": 14,
+   "silent_min": 8
+  },
+  {
+   "n": 13,
+   "label": "CHAPTER XIII.",
+   "title": "The Delights of Anticipation",
+   "words": 1850,
+   "aloud_min": 12,
+   "silent_min": 7
+  },
+  {
+   "n": 14,
+   "label": "CHAPTER XIV.",
+   "title": "Anne’s Confession",
+   "words": 3057,
+   "aloud_min": 20,
+   "silent_min": 12
+  },
+  {
+   "n": 15,
+   "label": "CHAPTER XV.",
+   "title": "A Tempest in the School Teapot",
+   "words": 5287,
+   "aloud_min": 35,
+   "silent_min": 21
+  },
+  {
+   "n": 16,
+   "label": "CHAPTER XVI.",
+   "title": "Diana Is Invited to Tea with Tragic Results",
+   "words": 4025,
+   "aloud_min": 27,
+   "silent_min": 16
+  },
+  {
+   "n": 17,
+   "label": "CHAPTER XVII.",
+   "title": "A New Interest in Life",
+   "words": 2036,
+   "aloud_min": 14,
+   "silent_min": 8
+  },
+  {
+   "n": 18,
+   "label": "CHAPTER XVIII.",
+   "title": "Anne to the Rescue",
+   "words": 3448,
+   "aloud_min": 23,
+   "silent_min": 14
+  },
+  {
+   "n": 19,
+   "label": "CHAPTER XIX.",
+   "title": "A Concert, a Catastrophe, and a Confession",
+   "words": 4049,
+   "aloud_min": 27,
+   "silent_min": 16
+  },
+  {
+   "n": 20,
+   "label": "CHAPTER XX.",
+   "title": "A Good Imagination Gone Wrong",
+   "words": 2249,
+   "aloud_min": 15,
+   "silent_min": 9
+  },
+  {
+   "n": 21,
+   "label": "CHAPTER XXI.",
+   "title": "A New Departure in Flavorings",
+   "words": 3661,
+   "aloud_min": 24,
+   "silent_min": 15
+  },
+  {
+   "n": 22,
+   "label": "CHAPTER XXII.",
+   "title": "Anne Is Invited Out to Tea",
+   "words": 1499,
+   "aloud_min": 10,
+   "silent_min": 6
+  },
+  {
+   "n": 23,
+   "label": "CHAPTER XXIII.",
+   "title": "Anne Comes to Grief in an Affair of Honor",
+   "words": 2342,
+   "aloud_min": 16,
+   "silent_min": 9
+  },
+  {
+   "n": 24,
+   "label": "CHAPTER XXIV.",
+   "title": "Miss Stacy and Her Pupils Get Up a Concert",
+   "words": 1549,
+   "aloud_min": 10,
+   "silent_min": 6
+  },
+  {
+   "n": 25,
+   "label": "CHAPTER XXV.",
+   "title": "Matthew Insists on Puffed Sleeves",
+   "words": 3498,
+   "aloud_min": 23,
+   "silent_min": 14
+  },
+  {
+   "n": 26,
+   "label": "CHAPTER XXVI.",
+   "title": "The Story Club Is Formed",
+   "words": 2668,
+   "aloud_min": 18,
+   "silent_min": 11
+  },
+  {
+   "n": 27,
+   "label": "CHAPTER XXVII.",
+   "title": "Vanity and Vexation of Spirit",
+   "words": 2544,
+   "aloud_min": 17,
+   "silent_min": 10
+  },
+  {
+   "n": 28,
+   "label": "CHAPTER XXVIII.",
+   "title": "An Unfortunate Lily Maid",
+   "words": 2856,
+   "aloud_min": 19,
+   "silent_min": 11
+  },
+  {
+   "n": 29,
+   "label": "CHAPTER XXIX.",
+   "title": "An Epoch in Anne’s Life",
+   "words": 3226,
+   "aloud_min": 22,
+   "silent_min": 13
+  },
+  {
+   "n": 30,
+   "label": "CHAPTER XXX.",
+   "title": "The Queen’s Class Is Organized",
+   "words": 4320,
+   "aloud_min": 29,
+   "silent_min": 17
+  },
+  {
+   "n": 31,
+   "label": "CHAPTER XXXI.",
+   "title": "Where the Brook and River Meet",
+   "words": 2283,
+   "aloud_min": 15,
+   "silent_min": 9
+  },
+  {
+   "n": 32,
+   "label": "CHAPTER XXXII.",
+   "title": "The Pass List Is Out",
+   "words": 2707,
+   "aloud_min": 18,
+   "silent_min": 11
+  },
+  {
+   "n": 33,
+   "label": "CHAPTER XXXIII.",
+   "title": "The Hotel Concert",
+   "words": 3359,
+   "aloud_min": 22,
+   "silent_min": 13
+  },
+  {
+   "n": 34,
+   "label": "CHAPTER XXXIV.",
+   "title": "A Queen’s Girl",
+   "words": 2530,
+   "aloud_min": 17,
+   "silent_min": 10
+  },
+  {
+   "n": 35,
+   "label": "CHAPTER XXXV.",
+   "title": "The Winter at Queen’s",
+   "words": 1644,
+   "aloud_min": 11,
+   "silent_min": 7
+  },
+  {
+   "n": 36,
+   "label": "CHAPTER XXXVI.",
+   "title": "The Glory and the Dream",
+   "words": 1935,
+   "aloud_min": 13,
+   "silent_min": 8
+  },
+  {
+   "n": 37,
+   "label": "CHAPTER XXXVII.",
+   "title": "The Reaper Whose Name Is Death",
+   "words": 2358,
+   "aloud_min": 16,
+   "silent_min": 9
+  },
+  {
+   "n": 38,
+   "label": "CHAPTER XXXVIII.",
+   "title": "The Bend in the Road",
+   "words": 2932,
+   "aloud_min": 20,
+   "silent_min": 12
+  }
+ ],
+ "meeting_splits": {
+  "2": [
+   18
+  ],
+  "3": [
+   13,
+   24
+  ],
+  "4": [
+   9,
+   18,
+   27
+  ],
+  "6": [
+   6,
+   13,
+   18,
+   24,
+   30
+  ]
+ },
+ "arc": {
+  "points": [
+   -0.5,
+   -0.547,
+   -0.527,
+   -0.482,
+   -0.398,
+   -0.276,
+   -0.231,
+   -0.278,
+   -0.222,
+   -0.15,
+   0.035,
+   0.194,
+   0.32,
+   0.267,
+   0.185,
+   0.148,
+   0.196,
+   0.12,
+   -0.021,
+   -0.269,
+   -0.532,
+   -0.74,
+   -0.751,
+   -0.721,
+   -0.712,
+   -0.743,
+   -0.667,
+   -0.558,
+   -0.509,
+   -0.533,
+   -0.627,
+   -0.731,
+   -0.902,
+   -1.086,
+   -1.331,
+   -1.59,
+   -1.731,
+   -1.804,
+   -1.741,
+   -1.649,
+   -1.638,
+   -1.471,
+   -1.221,
+   -0.877,
+   -0.67,
+   -0.704,
+   -0.589,
+   -0.52,
+   -0.492,
+   -0.419,
+   -0.39,
+   -0.497,
+   -0.647,
+   -0.573,
+   -0.197,
+   -0.051,
+   0.065,
+   0.283,
+   0.431,
+   0.444,
+   0.631,
+   0.774,
+   0.664,
+   0.314,
+   0.049,
+   -0.212,
+   -0.554,
+   -0.74,
+   -0.705,
+   -0.824,
+   -0.843,
+   -0.693,
+   -0.429,
+   -0.047,
+   0.277,
+   0.561,
+   0.615,
+   0.55,
+   0.657,
+   0.673,
+   0.785,
+   0.857,
+   0.776,
+   0.909,
+   1.153,
+   1.628,
+   2.0,
+   2.186,
+   2.431,
+   2.402,
+   2.394,
+   2.481,
+   2.328,
+   2.097,
+   1.671,
+   1.299,
+   1.154,
+   0.941,
+   0.871,
+   0.747
+  ],
+  "chapter_marks": [
+   0.0,
+   2.79,
+   7.62,
+   9.73,
+   11.97,
+   14.03,
+   15.91,
+   17.08,
+   19.93,
+   22.27,
+   24.67,
+   26.4,
+   28.37,
+   30.17,
+   33.13,
+   38.25,
+   42.15,
+   44.12,
+   47.47,
+   51.39,
+   53.57,
+   57.12,
+   58.57,
+   60.84,
+   62.34,
+   65.73,
+   68.32,
+   70.78,
+   73.55,
+   76.68,
+   80.86,
+   83.07,
+   85.7,
+   88.95,
+   91.41,
+   93.0,
+   94.87,
+   97.16
+  ],
+  "method": "VADER sentence sentiment, 100 equal slices, smoothed, z-scored"
+ },
+ "cast": {
+  "nodes": [
+   {
+    "id": "Anne",
+    "mentions": 1196,
+    "first_chapter": 3,
+    "by_chapter": [
+     0,
+     0,
+     20,
+     20,
+     14,
+     16,
+     21,
+     34,
+     30,
+     44,
+     27,
+     25,
+     18,
+     45,
+     90,
+     49,
+     36,
+     43,
+     65,
+     27,
+     36,
+     15,
+     35,
+     12,
+     39,
+     17,
+     34,
+     45,
+     33,
+     38,
+     23,
+     33,
+     56,
+     36,
+     21,
+     28,
+     27,
+     44
+    ]
+   },
+   {
+    "id": "Marilla",
+    "mentions": 843,
+    "first_chapter": 1,
+    "by_chapter": [
+     23,
+     5,
+     27,
+     24,
+     10,
+     19,
+     12,
+     26,
+     29,
+     33,
+     15,
+     20,
+     28,
+     56,
+     30,
+     41,
+     10,
+     21,
+     30,
+     30,
+     45,
+     17,
+     21,
+     14,
+     24,
+     11,
+     36,
+     7,
+     25,
+     36,
+     24,
+     4,
+     6,
+     21,
+     0,
+     12,
+     17,
+     34
+    ]
+   },
+   {
+    "id": "Diana",
+    "mentions": 414,
+    "first_chapter": 2,
+    "by_chapter": [
+     0,
+     3,
+     0,
+     0,
+     0,
+     0,
+     0,
+     5,
+     0,
+     0,
+     0,
+     27,
+     12,
+     2,
+     43,
+     44,
+     24,
+     19,
+     50,
+     8,
+     11,
+     1,
+     11,
+     3,
+     15,
+     18,
+     4,
+     16,
+     23,
+     17,
+     2,
+     18,
+     15,
+     4,
+     1,
+     7,
+     8,
+     3
+    ]
+   },
+   {
+    "id": "Matthew",
+    "mentions": 358,
+    "first_chapter": 1,
+    "by_chapter": [
+     25,
+     32,
+     22,
+     12,
+     1,
+     14,
+     2,
+     1,
+     5,
+     15,
+     0,
+     4,
+     4,
+     11,
+     1,
+     8,
+     0,
+     30,
+     12,
+     1,
+     6,
+     3,
+     1,
+     4,
+     53,
+     2,
+     4,
+     2,
+     6,
+     7,
+     3,
+     9,
+     9,
+     9,
+     0,
+     17,
+     21,
+     2
+    ]
+   },
+   {
+    "id": "Mrs. Lynde",
+    "mentions": 190,
+    "first_chapter": 1,
+    "by_chapter": [
+     29,
+     2,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     24,
+     17,
+     5,
+     4,
+     1,
+     1,
+     6,
+     7,
+     0,
+     8,
+     8,
+     0,
+     15,
+     3,
+     2,
+     1,
+     7,
+     5,
+     3,
+     3,
+     4,
+     11,
+     5,
+     5,
+     0,
+     0,
+     0,
+     1,
+     4,
+     9
+    ]
+   },
+   {
+    "id": "Gilbert",
+    "mentions": 113,
+    "first_chapter": 15,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     31,
+     2,
+     9,
+     1,
+     3,
+     0,
+     0,
+     0,
+     0,
+     0,
+     1,
+     0,
+     0,
+     13,
+     0,
+     10,
+     1,
+     7,
+     3,
+     2,
+     14,
+     4,
+     2,
+     10
+    ]
+   },
+   {
+    "id": "Jane Andrews",
+    "mentions": 96,
+    "first_chapter": 2,
+    "by_chapter": [
+     0,
+     1,
+     0,
+     0,
+     0,
+     4,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     1,
+     2,
+     0,
+     0,
+     4,
+     0,
+     0,
+     2,
+     0,
+     4,
+     1,
+     0,
+     4,
+     0,
+     12,
+     4,
+     8,
+     2,
+     8,
+     12,
+     6,
+     8,
+     11,
+     2,
+     0
+    ]
+   },
+   {
+    "id": "Ruby Gillis",
+    "mentions": 84,
+    "first_chapter": 15,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     8,
+     1,
+     1,
+     3,
+     0,
+     1,
+     3,
+     0,
+     4,
+     4,
+     1,
+     10,
+     0,
+     12,
+     1,
+     11,
+     2,
+     6,
+     0,
+     6,
+     7,
+     1,
+     2,
+     0
+    ]
+   },
+   {
+    "id": "Josie Pye",
+    "mentions": 73,
+    "first_chapter": 15,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     2,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     13,
+     4,
+     2,
+     3,
+     4,
+     0,
+     2,
+     6,
+     2,
+     8,
+     3,
+     10,
+     5,
+     3,
+     5,
+     1
+    ]
+   },
+   {
+    "id": "Miss Stacy",
+    "mentions": 59,
+    "first_chapter": 23,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     2,
+     8,
+     0,
+     3,
+     1,
+     0,
+     1,
+     24,
+     9,
+     9,
+     1,
+     0,
+     1,
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "id": "Mrs. Allan",
+    "mentions": 57,
+    "first_chapter": 21,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     20,
+     7,
+     2,
+     0,
+     0,
+     7,
+     4,
+     3,
+     2,
+     2,
+     1,
+     1,
+     2,
+     1,
+     0,
+     1,
+     3,
+     1
+    ]
+   },
+   {
+    "id": "Mrs. Barry",
+    "mentions": 45,
+    "first_chapter": 8,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     2,
+     0,
+     0,
+     0,
+     4,
+     0,
+     0,
+     0,
+     17,
+     1,
+     9,
+     4,
+     1,
+     3,
+     0,
+     2,
+     0,
+     0,
+     0,
+     0,
+     1,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     1,
+     0
+    ]
+   },
+   {
+    "id": "Aunt Josephine",
+    "mentions": 45,
+    "first_chapter": 19,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     19,
+     0,
+     0,
+     0,
+     0,
+     0,
+     1,
+     2,
+     0,
+     0,
+     18,
+     0,
+     0,
+     1,
+     0,
+     2,
+     1,
+     1,
+     0,
+     0
+    ]
+   },
+   {
+    "id": "Mr. Phillips",
+    "mentions": 41,
+    "first_chapter": 15,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     20,
+     3,
+     6,
+     4,
+     2,
+     1,
+     4,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     1,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "id": "Mrs. Spencer",
+    "mentions": 33,
+    "first_chapter": 1,
+    "by_chapter": [
+     2,
+     11,
+     5,
+     2,
+     2,
+     10,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     1,
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "id": "Minnie May",
+    "mentions": 14,
+    "first_chapter": 18,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     11,
+     1,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     1,
+     1,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "id": "Mrs. Blewett",
+    "mentions": 10,
+    "first_chapter": 6,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     10,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   }
+  ],
+  "edges": [
+   {
+    "a": "Anne",
+    "b": "Marilla",
+    "w": 325
+   },
+   {
+    "a": "Anne",
+    "b": "Diana",
+    "w": 196
+   },
+   {
+    "a": "Marilla",
+    "b": "Matthew",
+    "w": 134
+   },
+   {
+    "a": "Anne",
+    "b": "Matthew",
+    "w": 111
+   },
+   {
+    "a": "Diana",
+    "b": "Marilla",
+    "w": 80
+   },
+   {
+    "a": "Marilla",
+    "b": "Mrs. Lynde",
+    "w": 75
+   },
+   {
+    "a": "Anne",
+    "b": "Mrs. Lynde",
+    "w": 73
+   },
+   {
+    "a": "Anne",
+    "b": "Gilbert",
+    "w": 63
+   },
+   {
+    "a": "Anne",
+    "b": "Jane Andrews",
+    "w": 49
+   },
+   {
+    "a": "Anne",
+    "b": "Ruby Gillis",
+    "w": 42
+   },
+   {
+    "a": "Jane Andrews",
+    "b": "Ruby Gillis",
+    "w": 37
+   },
+   {
+    "a": "Anne",
+    "b": "Josie Pye",
+    "w": 33
+   },
+   {
+    "a": "Matthew",
+    "b": "Mrs. Lynde",
+    "w": 32
+   },
+   {
+    "a": "Diana",
+    "b": "Jane Andrews",
+    "w": 30
+   },
+   {
+    "a": "Diana",
+    "b": "Ruby Gillis",
+    "w": 30
+   },
+   {
+    "a": "Anne",
+    "b": "Mrs. Allan",
+    "w": 30
+   },
+   {
+    "a": "Diana",
+    "b": "Mrs. Lynde",
+    "w": 27
+   },
+   {
+    "a": "Anne",
+    "b": "Mr. Phillips",
+    "w": 26
+   },
+   {
+    "a": "Diana",
+    "b": "Matthew",
+    "w": 23
+   },
+   {
+    "a": "Marilla",
+    "b": "Mrs. Allan",
+    "w": 23
+   },
+   {
+    "a": "Anne",
+    "b": "Miss Stacy",
+    "w": 22
+   },
+   {
+    "a": "Diana",
+    "b": "Gilbert",
+    "w": 20
+   },
+   {
+    "a": "Marilla",
+    "b": "Miss Stacy",
+    "w": 20
+   },
+   {
+    "a": "Diana",
+    "b": "Mrs. Barry",
+    "w": 19
+   },
+   {
+    "a": "Marilla",
+    "b": "Mrs. Barry",
+    "w": 19
+   },
+   {
+    "a": "Anne",
+    "b": "Mrs. Barry",
+    "w": 19
+   },
+   {
+    "a": "Marilla",
+    "b": "Ruby Gillis",
+    "w": 19
+   },
+   {
+    "a": "Josie Pye",
+    "b": "Ruby Gillis",
+    "w": 19
+   },
+   {
+    "a": "Jane Andrews",
+    "b": "Marilla",
+    "w": 18
+   },
+   {
+    "a": "Jane Andrews",
+    "b": "Josie Pye",
+    "w": 18
+   },
+   {
+    "a": "Aunt Josephine",
+    "b": "Diana",
+    "w": 15
+   },
+   {
+    "a": "Diana",
+    "b": "Josie Pye",
+    "w": 14
+   },
+   {
+    "a": "Anne",
+    "b": "Aunt Josephine",
+    "w": 14
+   },
+   {
+    "a": "Josie Pye",
+    "b": "Marilla",
+    "w": 13
+   },
+   {
+    "a": "Josie Pye",
+    "b": "Miss Stacy",
+    "w": 11
+   },
+   {
+    "a": "Miss Stacy",
+    "b": "Ruby Gillis",
+    "w": 11
+   },
+   {
+    "a": "Marilla",
+    "b": "Mr. Phillips",
+    "w": 10
+   },
+   {
+    "a": "Gilbert",
+    "b": "Ruby Gillis",
+    "w": 10
+   },
+   {
+    "a": "Mrs. Lynde",
+    "b": "Ruby Gillis",
+    "w": 10
+   },
+   {
+    "a": "Gilbert",
+    "b": "Mr. Phillips",
+    "w": 9
+   },
+   {
+    "a": "Gilbert",
+    "b": "Jane Andrews",
+    "w": 9
+   },
+   {
+    "a": "Diana",
+    "b": "Mrs. Allan",
+    "w": 9
+   },
+   {
+    "a": "Diana",
+    "b": "Miss Stacy",
+    "w": 9
+   },
+   {
+    "a": "Marilla",
+    "b": "Mrs. Spencer",
+    "w": 8
+   },
+   {
+    "a": "Anne",
+    "b": "Mrs. Spencer",
+    "w": 8
+   },
+   {
+    "a": "Diana",
+    "b": "Mr. Phillips",
+    "w": 8
+   },
+   {
+    "a": "Gilbert",
+    "b": "Marilla",
+    "w": 8
+   },
+   {
+    "a": "Jane Andrews",
+    "b": "Miss Stacy",
+    "w": 8
+   },
+   {
+    "a": "Gilbert",
+    "b": "Josie Pye",
+    "w": 7
+   },
+   {
+    "a": "Aunt Josephine",
+    "b": "Marilla",
+    "w": 7
+   },
+   {
+    "a": "Mrs. Allan",
+    "b": "Ruby Gillis",
+    "w": 7
+   },
+   {
+    "a": "Matthew",
+    "b": "Mrs. Allan",
+    "w": 7
+   },
+   {
+    "a": "Mrs. Allan",
+    "b": "Mrs. Lynde",
+    "w": 7
+   },
+   {
+    "a": "Matthew",
+    "b": "Mrs. Spencer",
+    "w": 6
+   },
+   {
+    "a": "Anne",
+    "b": "Mrs. Blewett",
+    "w": 6
+   },
+   {
+    "a": "Mr. Phillips",
+    "b": "Ruby Gillis",
+    "w": 6
+   },
+   {
+    "a": "Jane Andrews",
+    "b": "Mrs. Lynde",
+    "w": 6
+   },
+   {
+    "a": "Anne",
+    "b": "Minnie May",
+    "w": 6
+   },
+   {
+    "a": "Josie Pye",
+    "b": "Mrs. Allan",
+    "w": 6
+   },
+   {
+    "a": "Mrs. Barry",
+    "b": "Mrs. Lynde",
+    "w": 5
+   },
+   {
+    "a": "Diana",
+    "b": "Minnie May",
+    "w": 5
+   },
+   {
+    "a": "Miss Stacy",
+    "b": "Mrs. Lynde",
+    "w": 5
+   },
+   {
+    "a": "Josie Pye",
+    "b": "Mrs. Lynde",
+    "w": 5
+   },
+   {
+    "a": "Miss Stacy",
+    "b": "Mrs. Allan",
+    "w": 5
+   },
+   {
+    "a": "Jane Andrews",
+    "b": "Matthew",
+    "w": 4
+   },
+   {
+    "a": "Matthew",
+    "b": "Ruby Gillis",
+    "w": 4
+   },
+   {
+    "a": "Mrs. Blewett",
+    "b": "Mrs. Spencer",
+    "w": 3
+   },
+   {
+    "a": "Marilla",
+    "b": "Mrs. Blewett",
+    "w": 3
+   },
+   {
+    "a": "Mr. Phillips",
+    "b": "Mrs. Lynde",
+    "w": 3
+   },
+   {
+    "a": "Gilbert",
+    "b": "Mrs. Lynde",
+    "w": 3
+   },
+   {
+    "a": "Matthew",
+    "b": "Mr. Phillips",
+    "w": 3
+   },
+   {
+    "a": "Aunt Josephine",
+    "b": "Mrs. Lynde",
+    "w": 3
+   },
+   {
+    "a": "Jane Andrews",
+    "b": "Mrs. Allan",
+    "w": 3
+   },
+   {
+    "a": "Matthew",
+    "b": "Miss Stacy",
+    "w": 3
+   },
+   {
+    "a": "Jane Andrews",
+    "b": "Mrs. Spencer",
+    "w": 2
+   },
+   {
+    "a": "Jane Andrews",
+    "b": "Mr. Phillips",
+    "w": 2
+   },
+   {
+    "a": "Gilbert",
+    "b": "Matthew",
+    "w": 2
+   },
+   {
+    "a": "Minnie May",
+    "b": "Mrs. Barry",
+    "w": 2
+   },
+   {
+    "a": "Matthew",
+    "b": "Minnie May",
+    "w": 2
+   },
+   {
+    "a": "Aunt Josephine",
+    "b": "Matthew",
+    "w": 2
+   },
+   {
+    "a": "Aunt Josephine",
+    "b": "Mrs. Allan",
+    "w": 2
+   },
+   {
+    "a": "Matthew",
+    "b": "Mrs. Barry",
+    "w": 2
+   }
+  ],
+  "method": "Name mentions; two characters are linked when named in the same paragraph (2+ times)."
+ }
+}

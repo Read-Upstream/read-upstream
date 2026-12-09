@@ -134,6 +134,8 @@ export type DetailsInput = {
   setup_done?: boolean;
   founded?: string; // "2018-06", or "" to clear
   listed?: boolean;
+  /** No set day or time: the schedule is just how often ("About once a month"). */
+  noTime?: boolean;
 };
 
 export async function saveDetails(a: Auth, input: DetailsInput): Promise<Result> {
@@ -149,7 +151,11 @@ export async function saveDetails(a: Auth, input: DetailsInput): Promise<Result>
   if (input.about !== undefined) patch.about = clean(input.about, 280) || null;
   if (input.town !== undefined) patch.town = clean(input.town, 80) || null;
   if (input.ages !== undefined) patch.ages = isKidsClub(v.chapter.audience) ? clean(input.ages, 40) || null : null;
-  if (input.weekday !== undefined || input.time !== undefined) {
+  if (input.noTime) {
+    const f = FREQUENCIES.find((x) => x.id === input.freq) ?? FREQUENCIES[0];
+    patch.schedule = f.label;
+    patch.meeting_time = null;
+  } else if (input.weekday !== undefined || input.time !== undefined) {
     const wd = Number(input.weekday);
     const time = String(input.time ?? "");
     if (!(wd >= 0 && wd <= 6) || !/^\d{2}:\d{2}$/.test(time))

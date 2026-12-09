@@ -17,33 +17,11 @@ export default function About() {
 
       <h2 className="mt-10 text-heading">Who runs it</h2>
       <p className="mt-2">
-        Read Upstream is a free program of the {SITE.foundation}, founded by{" "}
-        <a href="#founder" className="link">{SITE.founder.name}</a>. It started with a dads&rsquo; book club
+        Read Upstream is a free program of the {SITE.foundation}, supported by{" "}
+        <a href="#supporters" className="link">{SITE.supporters[0].name}</a>. It started with a dads&rsquo; book club
         in Provo, Utah, in November 2026. It is for anyone: dads, moms, families, and kids&rsquo; clubs, always with a parent
         running the club. It is free forever, with no ads, no affiliate links, and nothing to sell.
       </p>
-
-      <h2 id="founder" className="mt-10 scroll-mt-6 text-heading">A note from the founder</h2>
-      <div className="mt-2 space-y-4">
-        <p>
-          I&rsquo;ve been in a book club since June 2018, when I joined Man Book Club in Bentonville, Arkansas. Some of the best
-          conversations of my adult life have happened around a book none of us would have finished alone. This fall I
-          started a dads&rsquo; club in Provo to keep that going.
-        </p>
-        <p>
-          I&rsquo;m also a dad of four, and I can feel the feed pulling at my kids, and at me. I don&rsquo;t think the answer
-          is a lecture. I think it&rsquo;s a better habit, kept with a few people you trust: put the phone down, pick up a
-          book, and talk about it.
-        </p>
-        <p>
-          So I built the tools I wished we&rsquo;d had: good lists, a simple format, and a record of what you&rsquo;ve read
-          together. It&rsquo;s free and open source so any parent can start a club, for themselves or for their kids, and so
-          it can outlast me.
-        </p>
-        <p className="serif text-lg">
-          {SITE.founder.name}, {SITE.founder.title}
-        </p>
-      </div>
 
       <h2 id="supporters" className="mt-10 scroll-mt-6 text-heading">Supporters</h2>
       <ul className="mt-2 space-y-3">
