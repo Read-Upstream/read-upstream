@@ -219,7 +219,8 @@ def cast_network(chapters: list[dict], cast: dict[str, list[str]]) -> dict:
 def vocabulary(ws: list[str]) -> dict:
     lower = [w.lower().replace("’", "'") for w in ws]
     counts = Counter(lower)
-    cap = Counter(w for w in ws if w[0].isupper())
+    # how often each word appears all in lower case; names and titles rarely do
+    low = Counter(w.lower().replace("\u2019", "'") for w in ws if w.islower())
     total = len(lower)
     types = len(counts)
     # share of running words that are rare in modern English (Zipf < 3: fewer than ~1 per million words)
@@ -229,7 +230,7 @@ def vocabulary(ws: list[str]) -> dict:
     for w, c in counts.items():
         if c < 8 or w in STOP or len(w) < 4 or "'" in w:
             continue
-        if cap[w.capitalize()] + cap[w.upper()] > c * 0.6:  # mostly capitalised: a name
+        if low[w] < c * 0.5:  # mostly capitalised: a name
             continue
         zf = zipf[w]
         if zf <= 0:
@@ -240,7 +241,7 @@ def vocabulary(ws: list[str]) -> dict:
     distinctive.sort(reverse=True)
     words_to_know = sorted(
         ((c, w) for w, c in counts.items() if 2.0 <= zipf[w] < 3.3 and c >= 3 and len(w) > 4 and "'" not in w
-         and cap[w.capitalize()] < c * 0.5),
+         and low[w] >= c * 0.5),
         reverse=True,
     )
     # type-token ratio on fixed 1,000-word windows (comparable across lengths)
