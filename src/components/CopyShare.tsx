@@ -11,6 +11,7 @@ export function CopyShare({
   shareLabel = "Share",
   copyLabel = "Copy link",
   className = "",
+  secondary = false,
 }: {
   url: string;
   text?: string;
@@ -18,6 +19,8 @@ export function CopyShare({
   shareLabel?: string;
   copyLabel?: string;
   className?: string;
+  /** Use secondary buttons only, for pages whose primary action is something else. */
+  secondary?: boolean;
 }) {
   const [copied, setCopied] = useState(false);
   const canShare = typeof navigator !== "undefined" && typeof navigator.share === "function";
@@ -37,14 +40,14 @@ export function CopyShare({
       {canShare && (
         <button
           type="button"
-          className="btn-primary gap-2"
+          className={`${secondary ? "btn-secondary" : "btn-primary"} gap-2`}
           onClick={() => navigator.share({ url, text, title }).catch(() => {})}
         >
-          <ShareIcon size={20} onSalmon />
+          <ShareIcon size={20} onSalmon={!secondary} />
           {shareLabel}
         </button>
       )}
-      <button type="button" className={canShare ? "btn-secondary" : "btn-primary"} onClick={copy}>
+      <button type="button" className={canShare || secondary ? "btn-secondary" : "btn-primary"} onClick={copy}>
         <span aria-live="polite">{copied ? "Copied" : copyLabel}</span>
       </button>
     </div>
