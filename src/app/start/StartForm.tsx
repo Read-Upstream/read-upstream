@@ -8,12 +8,14 @@ import { AudienceIcon } from "@/components/ClubIcons";
 import { rememberKey } from "@/lib/organizer-key";
 import type { Audience } from "@/lib/types";
 
-export function StartForm() {
+export function StartForm({ initialKind = "new" }: { initialKind?: "new" | "existing" }) {
   // A plain submit handler (not a form action) so a validation error never clears what was typed.
   const [state, setState] = useState<StartState>({ status: "idle", message: "" });
   const [pending, startTransition] = useTransition();
   const [audience, setAudience] = useState<Audience | null>(null);
   const [town, setTown] = useState("");
+  const [kind, setKind] = useState<"new" | "existing">(initialKind);
+  const existing = kind === "existing";
   const router = useRouter();
 
   function submit(e: React.FormEvent<HTMLFormElement>) {
@@ -34,6 +36,49 @@ export function StartForm() {
 
   return (
     <form onSubmit={submit} className="space-y-8" noValidate>
+      <fieldset>
+        <legend className="serif text-2xl">Is your club new?</legend>
+        <div className="mt-3 grid gap-3 sm:grid-cols-2">
+          {([
+            ["new", "A new club", "We'll help you start one from scratch."],
+            ["existing", "A club that already meets", "Keep your name and schedule. Bring your past books and members."],
+          ] as const).map(([id, label, blurb]) => (
+            <label
+              key={id}
+              className="card flex cursor-pointer flex-col gap-1 px-4 py-4 transition-colors hover:border-ink has-[:checked]:border-ink has-[:checked]:ring-2 has-[:checked]:ring-ink has-[:focus-visible]:outline-3 has-[:focus-visible]:outline-ink"
+            >
+              <input type="radio" name="kind" value={id} className="sr-only" checked={kind === id} onChange={() => setKind(id)} />
+              <span className="font-semibold">{label}</span>
+              <span className="text-sm leading-snug text-muted">{blurb}</span>
+            </label>
+          ))}
+        </div>
+      </fieldset>
+
+      {existing && (
+        <fieldset className="space-y-4">
+          <legend className="serif text-2xl">Your club</legend>
+          <div className="grid gap-4 sm:grid-cols-[1fr_12rem]">
+            <div>
+              <label htmlFor="name" className="label">Club name</label>
+              <input
+                id="name"
+                name="name"
+                placeholder="Man Book Club"
+                maxLength={80}
+                className="field"
+                aria-invalid={err?.field === "name" || undefined}
+              />
+              {err?.field === "name" && <p role="alert" className="mt-1 font-semibold">{err.message}</p>}
+            </div>
+            <div>
+              <label htmlFor="founded" className="label">Meeting since <span className="font-normal text-muted">(optional)</span></label>
+              <input id="founded" name="founded" type="month" max={new Date().toISOString().slice(0, 7)} className="field" />
+            </div>
+          </div>
+        </fieldset>
+      )}
+
       <fieldset>
         <legend className="serif text-2xl">Who is it for?</legend>
         <div className="mt-3 grid grid-cols-2 gap-3 sm:grid-cols-5">
@@ -131,9 +176,9 @@ export function StartForm() {
 
       <div className="flex flex-wrap items-center gap-4">
         <button type="submit" disabled={pending || state.status === "ok"} className="btn-primary px-8">
-          {pending || state.status === "ok" ? "Creating your club…" : "Create my club"}
+          {pending || state.status === "ok" ? (existing ? "Bringing your club…" : "Creating your club…") : existing ? "Bring my club" : "Create my club"}
         </button>
-        {audience && town.trim().length > 1 && (
+        {!existing && audience && town.trim().length > 1 && (
           <p className="text-muted">
             We&rsquo;ll call it <span className="serif text-lg text-ink">{suggestName(audience, town)}</span>. You can
             rename it next.

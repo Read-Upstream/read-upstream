@@ -13,6 +13,7 @@ export type Chapter = {
   meeting_time: string | null; // "8 PM"
   criteria: string[];
   format: string[];
+  founded: string | null; // YYYY-MM-01: the month an existing club started meeting
 };
 
 export type Results = {
@@ -30,6 +31,8 @@ export type Notes = {
   updated_at?: string | null;
 };
 
+export type DatePrecision = "day" | "month" | "year" | "none";
+
 export type Meeting = {
   id: string;
   chapter_id: string;
@@ -38,6 +41,12 @@ export type Meeting = {
   book_title: string | null;
   book_author: string | null;
   book_cover_url: string | null;
+  /** How precise `date` is. "none": the club never recorded it; the date only keeps the order. */
+  date_precision: DatePrecision;
+  /** The club's own rating from before it moved here, e.g. 4.5. */
+  club_rating: number | null;
+  /** Pasted in from the club's old list. */
+  imported: boolean;
   notes: Notes | null;
   results: Results;
 };

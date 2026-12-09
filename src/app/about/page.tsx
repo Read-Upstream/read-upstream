@@ -18,7 +18,7 @@ export default function About() {
       <h2 className="mt-10 text-2xl">Who runs it</h2>
       <p className="mt-2">
         Read Upstream is a program of the {SITE.foundation}. It started with a dads&rsquo; book club in Provo, Utah, in
-        November 2026. It is for anyone: dads, moms, families, and kids&rsquo; clubs, always with a parent running the chapter.
+        November 2026. It is for anyone: dads, moms, families, and kids&rsquo; clubs, always with a parent running the club.
         It is free forever, with no ads, no affiliate links, and nothing to sell.
       </p>
 

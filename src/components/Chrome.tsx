@@ -36,6 +36,8 @@ export function Footer() {
           </p>
           <p className="flex flex-wrap gap-x-4 gap-y-1">
             <Link href="/start" className="text-paper underline">Start a book club</Link>
+            <Link href="/bring" className="text-paper underline">Bring your club</Link>
+            <Link href="/clubs" className="text-paper underline">What clubs are reading</Link>
             <Link href="/lists" className="text-paper underline">Book lists</Link>
             <Link href="/marathons" className="text-paper underline">Read-aloud marathons</Link>
             <Link href="/c/provo-dads" className="text-paper underline">Provo book club</Link>

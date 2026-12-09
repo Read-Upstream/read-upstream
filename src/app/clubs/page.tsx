@@ -1,0 +1,210 @@
+import Link from "next/link";
+import type { Metadata } from "next";
+import { getListedChapters } from "@/lib/db";
+import { todayISO } from "@/lib/dates";
+import { AUDIENCE_LABEL, cityOf } from "@/lib/clubs";
+import { meetingDateLabel, monthLabel } from "@/lib/history";
+import { AudienceIcon } from "@/components/ClubIcons";
+import { Cover } from "@/components/Cover";
+import { Stars } from "@/components/Stars";
+import type { ChapterWithMeetings, Meeting } from "@/lib/types";
+
+export const dynamic = "force-dynamic";
+
+export const metadata: Metadata = {
+  title: "What clubs are reading",
+  description:
+    "Every Read Upstream book club's shelf, ratings and the questions their books raised, so your next pick is never a guess.",
+};
+
+type Read = { m: Meeting; club: ChapterWithMeetings; rating: number | null };
+
+const norm = (t: string) =>
+  t
+    .toLowerCase()
+    .replace(/^(the|a|an) /, "")
+    .replace(/[:(].*$/, "")
+    .replace(/[^a-z0-9]+/g, " ")
+    .trim();
+
+function ratingOf(m: Meeting) {
+  return m.results.avg_stars ?? m.club_rating ?? null;
+}
+
+export default async function ClubsPage() {
+  const clubs = await getListedChapters();
+  const today = todayISO();
+  const reads: Read[] = clubs.flatMap((club) =>
+    club.meetings.filter((m) => m.date < today && m.book_title).map((m) => ({ m, club, rating: ratingOf(m) })),
+  );
+
+  const recent = reads
+    .filter((r) => r.m.date_precision !== "none")
+    .sort((a, b) => b.m.date.localeCompare(a.m.date))
+    .slice(0, 9);
+
+  const top = reads
+    .filter((r) => r.rating !== null && r.rating >= 4)
+    .sort((a, b) => (b.rating ?? 0) - (a.rating ?? 0) || b.m.date.localeCompare(a.m.date))
+    .slice(0, 12);
+
+  const byBook = new Map<string, Read[]>();
+  for (const r of reads) {
+    const k = norm(r.m.book_title!);
+    byBook.set(k, [...(byBook.get(k) ?? []), r]);
+  }
+  const shared = [...byBook.values()]
+    .filter((rs) => new Set(rs.map((r) => r.club.id)).size > 1)
+    .sort((a, b) => b.length - a.length)
+    .slice(0, 12);
+
+  const withQuestions = reads
+    .filter((r) => r.m.notes?.questions.length)
+    .sort((a, b) => b.m.date.localeCompare(a.m.date))
+    .slice(0, 6);
+
+  return (
+    <div className="mx-auto max-w-5xl px-4 py-10 sm:py-14">
+      <p className="eyebrow">The network</p>
+      <h1 className="mt-2 max-w-3xl text-4xl leading-tight sm:text-5xl">What clubs are reading</h1>
+      <p className="mt-3 max-w-2xl text-lg">
+        Book clubs led by parents, keeping their families reading. Every club&rsquo;s shelf, ratings and the questions its books
+        raised are open to the others, so your next pick is never a guess.
+      </p>
+      <p className="mt-2 text-muted">
+        {clubs.length} {clubs.length === 1 ? "club" : "clubs"} · {reads.length} books read together
+      </p>
+
+      <section className="mt-10" aria-labelledby="clubs">
+        <h2 id="clubs" className="text-3xl">The clubs</h2>
+        <ul className="mt-4 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
+          {clubs.map((c) => {
+            const past = c.meetings.filter((m) => m.date < today && m.book_title);
+            const shelf = past.slice(-4).reverse();
+            return (
+              <li key={c.id}>
+                <Link href={`/c/${c.slug}`} className="card flex h-full flex-col p-5 no-underline transition-colors hover:border-ink">
+                  <div className="flex items-center gap-3">
+                    <AudienceIcon audience={c.audience} size={36} />
+                    <p className="eyebrow">{AUDIENCE_LABEL[c.audience]}{c.ages ? ` · ${c.ages}` : ""}</p>
+                  </div>
+                  <p className="serif mt-2 text-2xl leading-tight text-ink">{c.name}</p>
+                  <p className="text-sm text-muted">
+                    {[c.town ? cityOf(c.town) : null, c.founded ? `since ${monthLabel(c.founded)}` : null, `${past.length} ${past.length === 1 ? "book" : "books"}`]
+                      .filter(Boolean)
+                      .join(" · ")}
+                  </p>
+                  {shelf.length > 0 && (
+                    <div className="mt-4 flex gap-2">
+                      {shelf.map((m) => (
+                        <Cover key={m.id} src={m.book_cover_url} title={m.book_title!} author={m.book_author} className="w-12 text-[6px]" />
+                      ))}
+                    </div>
+                  )}
+                </Link>
+              </li>
+            );
+          })}
+        </ul>
+      </section>
+
+      {recent.length > 0 && (
+        <section className="mt-14" aria-labelledby="recent">
+          <h2 id="recent" className="text-3xl">Just read</h2>
+          <ul className="mt-4 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
+            {recent.map((r) => <ReadCard key={r.m.id} r={r} />)}
+          </ul>
+        </section>
+      )}
+
+      {top.length > 0 && (
+        <section className="mt-14" aria-labelledby="top">
+          <h2 id="top" className="text-3xl">Clubs loved these</h2>
+          <p className="mt-1 text-muted">Rated 4 stars or more by the club that read it.</p>
+          <ul className="mt-4 flex gap-4 overflow-x-auto pb-3">
+            {top.map((r) => (
+              <li key={r.m.id} className="w-28 shrink-0">
+                <Link href={`/c/${r.club.slug}#m${r.m.number}`} className="block no-underline">
+                  <Cover src={r.m.book_cover_url} title={r.m.book_title!} author={r.m.book_author} className="w-full text-[8px]" />
+                  <p className="mt-1 line-clamp-2 text-sm leading-tight font-semibold text-ink">{r.m.book_title}</p>
+                  <Stars value={r.rating!} size={14} />
+                  <p className="text-xs text-muted">{r.club.name}</p>
+                </Link>
+              </li>
+            ))}
+          </ul>
+        </section>
+      )}
+
+      {shared.length > 0 && (
+        <section className="mt-14" aria-labelledby="shared">
+          <h2 id="shared" className="text-3xl">Read by more than one club</h2>
+          <ul className="mt-4 divide-y divide-rule border-y border-rule">
+            {shared.map((rs) => {
+              const first = rs[0].m;
+              const rated = rs.map((r) => r.rating).filter((x): x is number => x !== null);
+              const avg = rated.length ? Math.round((rated.reduce((a, b) => a + b, 0) / rated.length) * 2) / 2 : null;
+              return (
+                <li key={first.id} className="flex items-center gap-4 py-3">
+                  <Cover src={first.book_cover_url} title={first.book_title!} author={first.book_author} className="w-10 text-[5px]" />
+                  <div className="min-w-0 flex-1">
+                    <p className="serif text-lg leading-tight">{first.book_title}</p>
+                    <p className="text-sm text-muted">{[...new Set(rs.map((r) => r.club.name))].join(", ")}</p>
+                  </div>
+                  {avg ? <Stars value={avg} size={16} /> : null}
+                </li>
+              );
+            })}
+          </ul>
+        </section>
+      )}
+
+      {withQuestions.length > 0 && (
+        <section className="mt-14" aria-labelledby="questions">
+          <h2 id="questions" className="text-3xl">Questions clubs are asking</h2>
+          <ul className="mt-4 grid gap-4 md:grid-cols-2">
+            {withQuestions.map((r) => (
+              <li key={r.m.id} className="card p-5">
+                <p className="eyebrow">{r.club.name}</p>
+                <p className="serif mt-1 text-xl leading-tight">{r.m.book_title}</p>
+                <ol className="mt-3 list-decimal space-y-1 pl-5">
+                  {r.m.notes!.questions.slice(0, 3).map((q, i) => <li key={i}>{q}</li>)}
+                </ol>
+              </li>
+            ))}
+          </ul>
+        </section>
+      )}
+
+      <section className="mt-16 border-t border-rule pt-10" aria-labelledby="join">
+        <h2 id="join" className="text-3xl">Your club isn&rsquo;t the only one reading upstream</h2>
+        <p className="mt-3 max-w-2xl text-lg">
+          Already in a book club? Bring it here, with its name, schedule and every book you&rsquo;ve read. Starting fresh? Three
+          people and a book is enough.
+        </p>
+        <div className="mt-6 flex flex-wrap gap-3">
+          <Link href="/bring" className="btn-primary">Bring your club</Link>
+          <Link href="/start" className="btn-secondary">Start a book club</Link>
+        </div>
+      </section>
+    </div>
+  );
+}
+
+function ReadCard({ r }: { r: Read }) {
+  const label = meetingDateLabel(r.m, { weekday: false });
+  return (
+    <li>
+      <Link href={`/c/${r.club.slug}#m${r.m.number}`} className="card flex h-full gap-4 p-4 no-underline transition-colors hover:border-ink">
+        <Cover src={r.m.book_cover_url} title={r.m.book_title!} author={r.m.book_author} className="w-16 text-[8px]" />
+        <div className="min-w-0">
+          <p className="text-sm text-muted">{r.club.name}{label ? ` · ${label}` : ""}</p>
+          <p className="serif text-lg leading-tight text-ink">{r.m.book_title}</p>
+          {r.m.book_author && <p className="text-sm text-muted">{r.m.book_author}</p>}
+          {r.rating ? <div className="mt-1"><Stars value={r.rating} size={14} /></div> : null}
+          {r.m.notes?.questions[0] ? <p className="mt-2 text-sm">&ldquo;{r.m.notes.questions[0]}&rdquo;</p> : null}
+        </div>
+      </Link>
+    </li>
+  );
+}

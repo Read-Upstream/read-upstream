@@ -3,7 +3,8 @@
 import { headers } from "next/headers";
 import { createHash } from "crypto";
 import { randomBytes } from "crypto";
-import { createClub, rawChapter, removeMeeting, saveMeeting, updateClub, type ChapterPatch } from "@/lib/db";
+import { createClub, placeHistory, rawChapter, removeMeeting, saveMeeting, updateClub, type ChapterPatch, type NewMeeting } from "@/lib/db";
+import { MAX_HISTORY_ROWS, parseHistory, placeDates } from "@/lib/history";
 import { organizerAccess, withExtras, type OrganizerData } from "@/lib/organizer";
 import { addMember, currentPerson, getProposal, removeMember, setProposalStatus } from "@/lib/members";
 import {
@@ -18,7 +19,7 @@ import {
   suggestName,
 } from "@/lib/clubs";
 import { lookupBook } from "@/lib/covers";
-import { isValidISODate, todayISO } from "@/lib/dates";
+import { addDays, isValidISODate, todayISO } from "@/lib/dates";
 import booksData from "@/data/books.json";
 
 const clean = (v: unknown, len: number) => String(v ?? "").trim().replace(/\s+/g, " ").slice(0, len);
@@ -32,6 +33,13 @@ async function ipHash() {
   const h = await headers();
   const ip = (h.get("x-forwarded-for") ?? "").split(",")[0].trim() || "local";
   return createHash("sha256").update(ip + "read-upstream").digest("hex").slice(0, 32);
+}
+
+/** "2018-06" -> "2018-06-01"; anything else, or a month in the future, -> null. */
+function monthToDate(v: string): string | null {
+  if (!/^\d{4}-\d{2}$/.test(v)) return null;
+  const d = `${v}-01`;
+  return isValidISODate(d) && d <= todayISO() && d >= "1900-01-01" ? d : null;
 }
 
 // ---------- Step 1: start a club ----------
@@ -49,8 +57,12 @@ export async function startClub(_prev: StartState, form: FormData): Promise<Star
   const email = clean(form.get("email"), 254).toLowerCase();
   const ages = clean(form.get("ages"), 40);
   const parent = form.get("parent") === "yes";
+  const existing = form.get("kind") === "existing";
+  const name = clean(form.get("name"), 80);
+  const founded = monthToDate(clean(form.get("founded"), 7));
 
   if (!isAudience(audience)) return { status: "error", field: "audience", message: "Choose who the club is for." };
+  if (existing && name.length < 3) return { status: "error", field: "name", message: "Add your club's name, as you call it." };
   if (town.length < 2) return { status: "error", field: "town", message: "Add your town, like “Provo, Utah”." };
   if (zip && !/^\d{5}$/.test(zip)) return { status: "error", field: "zip", message: "Zip code should be 5 digits." };
   if (email && !/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(email))
@@ -64,12 +76,15 @@ export async function startClub(_prev: StartState, form: FormData): Promise<Star
 
   try {
     const r = await createClub({
-      name: suggestName(audience, town),
+      name: existing ? name : suggestName(audience, town),
       audience,
       town,
       ages: isKidsClub(audience) ? ages || null : null,
-      criteria: CRITERIA_SUGGESTIONS[audience].slice(0, 3),
-      format: FORMAT_DEFAULTS[audience],
+      // A club that already meets has its own ways; it can add them later instead of inheriting ours.
+      criteria: existing ? [] : CRITERIA_SUGGESTIONS[audience].slice(0, 3),
+      format: existing ? [] : FORMAT_DEFAULTS[audience],
+      founded: existing ? founded : null,
+      existing,
       baseSlug: baseSlug(audience, town),
       zip: zip || null,
       email: email || null,
@@ -117,6 +132,8 @@ export type DetailsInput = {
   criteria?: string[];
   format?: string[];
   setup_done?: boolean;
+  founded?: string; // "2018-06", or "" to clear
+  listed?: boolean;
 };
 
 export async function saveDetails(a: Auth, input: DetailsInput): Promise<Result> {
@@ -143,6 +160,8 @@ export async function saveDetails(a: Auth, input: DetailsInput): Promise<Result>
   }
   if (input.criteria !== undefined) patch.criteria = cleanLines(input.criteria, 10, 200);
   if (input.format !== undefined) patch.format = cleanLines(input.format, 8, 240);
+  if (input.listed !== undefined) patch.listed = Boolean(input.listed);
+  if (input.founded !== undefined) patch.founded = monthToDate(clean(input.founded, 7));
   if (input.setup_done !== undefined) patch.setup_done = Boolean(input.setup_done);
   await updateClub(v.chapter.id, patch);
   return refreshed(a);
@@ -203,6 +222,78 @@ export async function deleteMeetingAction(a: Auth, number: number): Promise<Resu
   return refreshed(a);
 }
 
+
+// ---------- Past books (clubs that already meet) ----------
+
+export type HistoryInput = { text: string; newestFirst?: boolean; total?: number | null };
+
+async function mapLimit<T, R>(items: T[], limit: number, fn: (t: T) => Promise<R>): Promise<R[]> {
+  const out: R[] = new Array(items.length);
+  let i = 0;
+  await Promise.all(
+    Array.from({ length: Math.min(limit, items.length) }, async () => {
+      while (i < items.length) {
+        const k = i++;
+        out[k] = await fn(items[k]);
+      }
+    }),
+  );
+  return out;
+}
+
+/**
+ * Saves a pasted list of past books as numbered past meetings. Pasting again
+ * replaces the earlier paste (as long as none of those meetings has a record yet).
+ * Upcoming meetings move up to follow the past ones.
+ */
+export async function importHistoryAction(a: Auth, input: HistoryInput): Promise<Result> {
+  const v = await organizerAccess(a.slug, a.key);
+  if (!v) return NO_ACCESS;
+  const today = todayISO();
+  const ms = v.chapter.meetings;
+  const hasRecord = (m: (typeof ms)[number]) => m.results.members_rated > 0 || Boolean(m.notes);
+  if (ms.some((m) => m.date < today && !m.imported))
+    return { ok: false, error: "Your club already has past meetings here. Add more one at a time under Meetings and books." };
+  const old = ms.filter((m) => m.imported);
+  if (old.some(hasRecord))
+    return { ok: false, error: "Some of your pasted meetings have a record now, so the list can't be replaced. Edit meetings one at a time instead." };
+  const upcoming = ms.filter((m) => !m.imported && m.date >= today);
+  if (upcoming.some(hasRecord)) return { ok: false, error: "Something went wrong. Please reload." };
+
+  const text = String(input.text ?? "").slice(0, 60000);
+  const parsed = parseHistory(text, { newestFirst: Boolean(input.newestFirst) });
+  if (parsed.rows.length > MAX_HISTORY_ROWS) return { ok: false, error: `That's more than ${MAX_HISTORY_ROWS} books. Paste the most recent ones.` };
+  const future = parsed.rows.find((r) => r.date && r.date >= today);
+  if (future) return { ok: false, error: `“${future.title}” has a date that hasn't happened yet. Past books only here; add your next meeting in the next step.` };
+
+  const yesterday = addDays(today, -1);
+  const placed = placeDates(parsed.rows, v.chapter.founded, yesterday);
+  if (placed.length && placed[placed.length - 1].date >= today)
+    return { ok: false, error: "Too many books on the last few days. Check the dates and try again." };
+
+  const n = parsed.rows.length;
+  const total = Math.round(Number(input.total));
+  const start = Number.isFinite(total) && total >= n && total <= 5000 ? total - n + 1 : 1;
+  const books = await mapLimit(parsed.rows, 6, (r) => resolveBook(r.title, r.author));
+  const rows: NewMeeting[] = parsed.rows.map((r, i) => ({
+    number: start + i,
+    date: placed[i].date,
+    date_precision: placed[i].precision,
+    club_rating: r.rating,
+    imported: true,
+    ...books[i],
+  }));
+  const after = start + n;
+  // Upcoming meetings must come after every past one.
+  if (upcoming.length && placed.length && upcoming[0].date <= placed[placed.length - 1].date)
+    return { ok: false, error: "Something went wrong. Please reload." };
+  await placeHistory(v.chapter.id, {
+    remove: old.map((m) => m.number),
+    rows,
+    move: upcoming.map((m, i) => ({ from: m.number, to: after + i })),
+  });
+  return refreshed(a);
+}
 
 // ---------- Members (organizer side) ----------
 
