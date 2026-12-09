@@ -40,7 +40,6 @@ type L = { id: string; name: string; by: string; audience: string; url?: string 
 
 const START_LABEL = "Start a book club with your community";
 const FIRST_CLUB = CLUBS[0];
-const YEARS_READING = new Date().getFullYear() - Number(FIRST_CLUB.founded.slice(-4));
 
 const SOURCE_ORDER: SourceKey[] = ["essay", "atus", "naep", "larb"];
 const ref = (k: SourceKey) => SOURCE_ORDER.indexOf(k) + 1;
@@ -63,10 +62,10 @@ const STAT_ICON = {
   kid: IconExample,
 };
 
-const WHY_CLUB: [typeof IconMonthly, string][] = [
-  [IconMonthly, "One time per month"],
-  [IconFriends, "Friends who hold you to it"],
-  [IconExample, "Kids who see a reader at home"],
+const WHY_CLUB: [typeof IconMonthly, string, string][] = [
+  [IconMonthly, "One time per month", "Often enough to keep you reading, light enough to fit around family life."],
+  [IconFriends, "Friends who hold you to it", "A date on the calendar and a few people expecting you gets the book finished."],
+  [IconExample, "Kids who see a reader at home", "Kids copy what they see. Let them see you pick up a book instead of a phone."],
 ];
 
 function Tool({ n, icon, title, lead, children }: { n: number; icon: ReactNode; title: string; lead: string; children: ReactNode }) {
@@ -259,9 +258,9 @@ export default async function Home() {
       <section className="border-y border-line bg-surface/70" aria-label="Read Upstream clubs so far">
         <div className="mx-auto grid max-w-5xl gap-6 px-4 py-8 sm:grid-cols-3">
           <div>
-            <p className="serif text-headline leading-none">Since {FIRST_CLUB.founded.slice(-4)}</p>
+            <p className="serif text-headline leading-none">{CLUBS.length} clubs so far</p>
             <p className="mt-2 text-sm text-fg-muted">
-              {FIRST_CLUB.name} in {FIRST_CLUB.place} has been reading together for {YEARS_READING} years, since {FIRST_CLUB.founded}.
+              {CLUBS.map((c) => c.place).join(" and ")}. <a href="#clubs-map" className="underline underline-offset-2">See them on the map</a>.
             </p>
           </div>
           <div>
@@ -269,9 +268,9 @@ export default async function Home() {
             <p className="mt-2 text-sm text-fg-muted">read together and recorded by our clubs, with ratings.</p>
           </div>
           <div>
-            <p className="serif text-headline leading-none">{CLUBS.length} clubs</p>
+            <p className="serif text-headline leading-none">Since {FIRST_CLUB.founded.slice(-4)}</p>
             <p className="mt-2 text-sm text-fg-muted">
-              {CLUBS.map((c) => c.place).join(" and ")}. <a href="#clubs-map" className="underline underline-offset-2">See them on the map</a>.
+              The longest-standing book club on Read Upstream is {FIRST_CLUB.name} in {FIRST_CLUB.place}.
             </p>
           </div>
         </div>
@@ -357,11 +356,14 @@ export default async function Home() {
       <section className="bg-surface/70 py-14" aria-labelledby="why-club">
         <div className="mx-auto max-w-5xl px-4">
           <h2 id="why-club" className="text-headline">Why start a book club</h2>
-          <ul className="mt-10 grid gap-6 sm:grid-cols-3">
-            {WHY_CLUB.map(([I, label]) => (
-              <li key={label} className="flex items-center gap-5">
-                <I className="size-24 shrink-0" />
-                <span className="serif text-heading leading-tight sm:text-headline">{label}</span>
+          <ul className="mt-8 grid gap-8 sm:grid-cols-3">
+            {WHY_CLUB.map(([I, label, line]) => (
+              <li key={label} className="flex items-start gap-4 sm:flex-col sm:gap-3">
+                <I className="size-16 shrink-0" />
+                <div>
+                  <h3 className="text-subheading">{label}</h3>
+                  <p className="mt-1 text-sm text-fg-muted">{line}</p>
+                </div>
               </li>
             ))}
           </ul>
