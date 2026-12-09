@@ -7,7 +7,7 @@
 export type ClubRead = { t: string; a: string; club: string; year: number; rating?: number; cover?: string };
 
 export const CLUBS = [
-  { name: "Man Book Club", place: "Bentonville, AR", founded: "June 2018", key: "bentonville" },
+  { name: "Man Book Club", place: "Bentonville, AR", founded: "February 2018", key: "bentonville" },
   { name: "Dad Book Club", place: "Provo, UT", founded: "November 2026", key: "provo" },
 ] as const;
 
