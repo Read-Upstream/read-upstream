@@ -1,15 +1,13 @@
 /**
  * Club guides for book pages. Original writing, CC BY 4.0 like the rest of the site's content.
- * Drafted with AI and marked "draft" until a club organizer or Jordan reviews it (the First Rungs rule).
+ * Drafted with AI and checked against the listed sources. No review step (Jordan, 9 Dec): readers fix mistakes
+ * through "Suggest a change", and every fix is a new version in the changelog.
  * Never paste text from Wikipedia, publishers' guides or other sites here: link to them instead.
  * In-copyright books: facts only, and quote at most one short line.
  */
 
-export type GuideStatus = "draft" | "reviewed";
-
 export type BookGuide = {
   slug: string;
-  status: GuideStatus;
   version: string;
   updated: string; // YYYY-MM-DD
   /** Two or three sentences, no spoilers. */
@@ -29,12 +27,11 @@ export type BookGuide = {
   changelog: { version: string; date: string; note: string }[];
 };
 
-const DRAFT_CREDIT = "Drafted with AI for Read Upstream; awaiting review by a club organizer.";
+const DRAFT_CREDIT = "Drafted with AI for Read Upstream and checked against the sources listed.";
 
 export const GUIDES: BookGuide[] = [
   {
     slug: "anne-of-green-gables",
-    status: "draft",
     version: "0.2.0",
     updated: "2026-12-09",
     summary:
@@ -98,7 +95,6 @@ export const GUIDES: BookGuide[] = [
   },
   {
     slug: "the-great-gatsby",
-    status: "draft",
     version: "0.2.0",
     updated: "2026-12-09",
     summary:
@@ -163,7 +159,6 @@ export const GUIDES: BookGuide[] = [
   },
   {
     slug: "to-kill-a-mockingbird",
-    status: "draft",
     version: "0.2.0",
     updated: "2026-12-09",
     summary:

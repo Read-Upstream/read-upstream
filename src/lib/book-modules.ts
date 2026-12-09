@@ -6,17 +6,19 @@ import "server-only";
  */
 import { ANALYSES } from "@/data/book-analysis";
 import { guideFor } from "@/data/book-guides";
-import { BOOKS, type Book, isKidsBook, isPublicDomain, otherBooksByAuthor, similarBooks, titleKey } from "@/lib/books";
+import { enrichmentFor } from "@/lib/book-enrichment";
+import { BOOKS, type Book, isPublicDomain, readWithKids, otherBooksByAuthor, similarBooks, titleKey } from "@/lib/books";
 import { MARATHONS } from "@/lib/marathons";
 
-export type ModuleSection = "Identity" | "Should we read it?" | "Is it right for us?" | "How to run it" | "Inside the book" | "Clubs and copies";
-export const SECTIONS: ModuleSection[] = ["Identity", "Should we read it?", "Is it right for us?", "How to run it", "Inside the book", "Clubs and copies"];
+export type ModuleSection = "Identity" | "Should we read it?" | "Is it right for us?" | "How to run it" | "The book in its world" | "Inside the book" | "Clubs and copies";
+export const SECTIONS: ModuleSection[] = ["Identity", "Should we read it?", "Is it right for us?", "How to run it", "The book in its world", "Inside the book", "Clubs and copies"];
 
 export type BookModule = {
   id: string;
   name: string;
   section: ModuleSection;
-  status: "live" | "proposed";
+  /** live: on book pages. approved: Jordan chose it (9 Dec), being built. proposed: an idea not chosen yet. */
+  status: "live" | "approved" | "proposed";
   what: string;
   rule: string;
   data: string;
@@ -37,7 +39,7 @@ const hasMarathon = (b: Book) => MARATHONS.some((m) => titleKey(m.title) === tit
 
 export const MODULES: BookModule[] = [
   // Identity
-  { id: "M1", name: "Header", section: "Identity", status: "live", what: "Cover, title, author, year, status badges (Draft guide, Public domain, Kids), the summary when there is a guide, and the two actions: start a club, send to my club.", rule: "Every book. Summary only with a guide.", data: "Book lists, Open Library covers, guide", applies: () => true, example: "anne-of-green-gables" },
+  { id: "M1", name: "Header", section: "Identity", status: "live", what: "Cover, title, author, year, status badges (AI-drafted guide, Public domain, Kids), the summary when there is a guide, and the two actions: start a club, send to my club.", rule: "Every book. Summary only with a guide.", data: "Book lists, Open Library covers, guide", applies: () => true, example: "anne-of-green-gables" },
   { id: "M2", name: "At a glance", section: "Identity", status: "live", what: "Up to four cards: lists, reading time, reading level, kids’ ages. Each card appears only when we have its number.", rule: "Every book; reading time with text analysis or page facts; level with text analysis; ages with a guide.", data: "Lists, text analysis, guide", applies: () => true, example: "to-kill-a-mockingbird" },
 
   // Should we read it?
@@ -68,26 +70,26 @@ export const MODULES: BookModule[] = [
   { id: "M20", name: "About this page", section: "Clubs and copies", status: "live", what: "Status, the lists, sources, how we measured, credits, changelog, a citation, JSON download and a suggest-a-change link.", rule: "Every book.", data: "All of the above", applies: () => true, example: "the-great-gatsby" },
 
   // Proposed
-  { id: "P1", name: "Setting map", section: "Is it right for us?", status: "proposed", what: "A small map pin (or pins) for where the story takes place.", rule: "Books with a setting in Wikidata or a guide.", data: "Wikidata (narrative location), CC0", applies: null, effort: "Medium" },
-  { id: "P2", name: "When it was written", section: "Should we read it?", status: "proposed", what: "A timeline strip placing the book’s year among all 1,690 books, with the years the story covers when known.", rule: "Books with a year (1,630 of them).", data: "Lists; Wikidata for story years", applies: (b) => b.y !== null && b.y !== undefined, effort: "Small" },
+  { id: "P1", name: "Setting map", section: "The book in its world", status: "live", what: "A small map pin (or pins) for where the story takes place.", rule: "Books whose Wikidata entry names a setting with map coordinates.", data: "Wikidata (narrative location), CC0", applies: (b) => !!enrichmentFor(b.id)?.setting?.some((p) => p.lat !== undefined), example: "anne-of-green-gables", effort: "Medium" },
+  { id: "P2", name: "When it was written", section: "The book in its world", status: "live", what: "A timeline strip placing the book’s year among all 1,690 books, with the years the story covers when known.", rule: "Books with a year (1,630 of them).", data: "Lists; Wikidata for story years", applies: (b) => b.y !== null && b.y !== undefined, example: "the-great-gatsby", effort: "Small" },
   { id: "P3", name: "Page count and editions", section: "Is it right for us?", status: "proposed", what: "Page count of a common edition, and the reading-time cards that follow from it, for every book.", rule: "Books Open Library can match (most).", data: "Open Library", applies: null, effort: "Medium", note: "This is the P2 enrichment step: it gives the long tail a reading time." },
-  { id: "P4", name: "Awards and honors", section: "Should we read it?", status: "proposed", what: "Prizes the book won.", rule: "Books with awards in Wikidata.", data: "Wikidata (award received)", applies: null, effort: "Small" },
-  { id: "P5", name: "Adaptations", section: "Should we read it?", status: "proposed", what: "Films and series made from it, for a watch-after night.", rule: "Books with adaptations in Wikidata.", data: "Wikidata", applies: null, effort: "Small" },
+  { id: "P4", name: "Awards and honors", section: "The book in its world", status: "live", what: "Prizes the book won.", rule: "Books with awards in Wikidata, or listed in a guide.", data: "Wikidata (award received)", applies: (b) => !!(enrichmentFor(b.id)?.awards?.length || guideFor(b.slug)?.awards?.length), example: "to-kill-a-mockingbird", effort: "Small" },
+  { id: "P5", name: "Adaptations", section: "The book in its world", status: "live", what: "Films and series made from it, for a watch-after night.", rule: "Books with adaptations in Wikidata.", data: "Wikidata", applies: (b) => !!enrichmentFor(b.id)?.adaptations?.length, example: "the-great-gatsby", effort: "Small" },
   { id: "P6", name: "Chapter pace", section: "How to run it", status: "proposed", what: "Dialogue share and sentence length per chapter, so a club sees where the book slows down.", rule: "Analyzed public domain books.", data: "Text analysis", applies: (b) => !!analysis(b), effort: "Small" },
-  { id: "P7", name: "Sentence fingerprint", section: "Inside the book", status: "proposed", what: "The spread of sentence lengths, compared with another book (Hemingway-short vs. Dickens-long).", rule: "Analyzed public domain books.", data: "Text analysis", applies: (b) => !!analysis(b), effort: "Small" },
-  { id: "P8", name: "First lines", section: "Should we read it?", status: "proposed", what: "The opening sentence, to taste the voice before choosing.", rule: "Public domain books only (no quoting in-copyright books).", data: "Project Gutenberg text", applies: isPublicDomain, effort: "Small" },
+  { id: "P7", name: "Sentence fingerprint", section: "Is it right for us?", status: "live", what: "The spread of sentence lengths, against the analyzed book whose sentences differ most (Gatsby-short vs. Frankenstein-long).", rule: "Analyzed public domain books.", data: "Text analysis", applies: (b) => !!analysis(b), example: "the-great-gatsby", effort: "Small" },
+  { id: "P8", name: "First lines", section: "Is it right for us?", status: "live", what: "The opening sentence, to taste the voice before choosing.", rule: "Public domain books we have analyzed (no quoting in-copyright books).", data: "Project Gutenberg text", applies: (b) => !!analysis(b)?.first_line, example: "anne-of-green-gables", effort: "Small" },
   { id: "P9", name: "Word in context", section: "Inside the book", status: "proposed", what: "Type a word and see where it peaks across the book (“whale” in Moby-Dick), with short passages.", rule: "Public domain books only.", data: "Project Gutenberg text", applies: isPublicDomain, effort: "Large" },
   { id: "P10", name: "Printable club guide", section: "How to run it", status: "proposed", what: "A one-page print layout: summary, questions, kids notes.", rule: "Books with a club guide.", data: "Guide", applies: hasGuide, effort: "Small" },
-  { id: "P11", name: "Vocabulary sheet for kids", section: "How to run it", status: "proposed", what: "A printable list of words to know, with space for definitions.", rule: "Analyzed books flagged for kids or on kids’ lists.", data: "Text analysis", applies: (b) => !!analysis(b) && isKidsBook(b), effort: "Small" },
-  { id: "P12", name: "Questions clubs asked", section: "How to run it", status: "proposed", what: "Questions real clubs wrote on their meeting records for this book, alongside ours.", rule: "Books a club has recorded with questions.", data: "Club meeting records", applies: null, effort: "Small" },
+  { id: "P11", name: "Vocabulary sheet for kids", section: "How to run it", status: "live", what: "A printable sheet of words to know, with space to write what each means. Linked from M17 on kids books.", rule: "Analyzed books flagged for kids or on kids’ lists.", data: "Text analysis", applies: (b) => !!analysis(b) && readWithKids(b), example: "anne-of-green-gables", effort: "Small" },
+  { id: "P12", name: "Questions clubs asked", section: "How to run it", status: "live", what: "Questions real clubs wrote on their meeting records for this book, alongside ours.", rule: "Books a club has recorded with questions.", data: "Club meeting records", applies: null, effort: "Small" },
   { id: "P13", name: "Read next, from clubs", section: "Clubs and copies", status: "proposed", what: "What clubs that read this went on to read.", rule: "Books with club records followed by another meeting.", data: "Club meeting records", applies: null, effort: "Small" },
-  { id: "P14", name: "Help us choose", section: "Clubs and copies", status: "proposed", what: "Put two to four candidate books side by side and send members a link to vote.", rule: "Every book.", data: "Club voting (already built for clubs)", applies: () => true, effort: "Medium" },
+  { id: "P14", name: "Help us choose", section: "Clubs and copies", status: "approved", what: "Put two to four candidate books side by side and send members a link to vote.", rule: "Every book.", data: "Club voting (already built for clubs)", applies: () => true, effort: "Medium" },
   { id: "P15", name: "Compare two books", section: "Is it right for us?", status: "proposed", what: "Length, difficulty, lists and kids notes for two candidates in one view.", rule: "Every book; richest for analyzed ones.", data: "Everything above", applies: () => true, effort: "Medium" },
   { id: "P16", name: "Which translation?", section: "Clubs and copies", status: "proposed", what: "For translated classics: the free public domain translation we analyzed and the modern ones clubs usually buy.", rule: "Translated books (War and Peace, The Odyssey, Don Quixote…).", data: "Written per book", applies: null, effort: "Medium" },
   { id: "P17", name: "Audiobook length", section: "Is it right for us?", status: "proposed", what: "Running time of the free LibriVox recording, for clubs that listen.", rule: "Public domain books with a LibriVox recording.", data: "LibriVox API", applies: null, effort: "Small" },
-  { id: "P18", name: "Word stats for in-copyright books", section: "Is it right for us?", status: "proposed", what: "Length and vocabulary measures for in-copyright books, without the text.", rule: "In-copyright books in HathiTrust.", data: "HathiTrust Extracted Features (per-page word counts)", applies: null, effort: "Large" },
-  { id: "P19", name: "Themes shelf", section: "Should we read it?", status: "proposed", what: "Theme tags link to a browse page of every book sharing the theme.", rule: "Books with a guide; later Wikidata genres for the rest.", data: "Guides, Wikidata genres", applies: hasGuide, effort: "Medium" },
-  { id: "P20", name: "Where it sits on the map of books", section: "Should we read it?", status: "proposed", what: "An interactive map of all books linked by shared lists, centered on this one.", rule: "Every book.", data: "Lists", applies: () => true, effort: "Large" },
+  { id: "P18", name: "Word stats for in-copyright books", section: "Is it right for us?", status: "approved", what: "Length and vocabulary measures for in-copyright books, without the text.", rule: "In-copyright books in HathiTrust.", data: "HathiTrust Extracted Features (per-page word counts)", applies: null, effort: "Large" },
+  { id: "P19", name: "Themes shelf", section: "Should we read it?", status: "approved", what: "Theme tags link to a browse page of every book sharing the theme.", rule: "Books with a guide; later Wikidata genres for the rest.", data: "Guides, Wikidata genres", applies: hasGuide, effort: "Medium" },
+  { id: "P20", name: "Where it sits on the map of books", section: "Should we read it?", status: "approved", what: "An interactive map of all books linked by shared lists, centered on this one.", rule: "Every book.", data: "Lists", applies: () => true, effort: "Large" },
 ];
 
 /** How many books each module appears on (memoized per server instance). */

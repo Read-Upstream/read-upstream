@@ -4,10 +4,12 @@ import { BOOKS, bookBySlug, bookHref } from "@/lib/books";
 import { bookContext, type BookContext } from "@/lib/book-page";
 import { BOOK_KINDS, MODULES, moduleCoverage, SECTIONS, type BookModule } from "@/lib/book-modules";
 import {
-  AboutModule, AuthorShelfModule, CampsModule, CastModule, ClubsModule, ConsensusModule, CopiesModule, DifficultyModule,
-  FitModule, GlanceModule, HeaderModule, KidsNotesModule, MarathonModule, MoodArcModule, PresenceModule,
-  QuestionsModule, SimilarModule, WhyModule, WordsModule,
+  AboutModule, VocabSheetLink, AdaptationsModule, AuthorShelfModule, ClubQuestionsModule, AwardsModule, CampsModule, CastModule, ClubsModule, ConsensusModule,
+  CopiesModule, DifficultyModule, FirstLineModule, FitModule, GlanceModule, HeaderModule, KidsNotesModule, MarathonModule,
+  MoodArcModule, PresenceModule, QuestionsModule, SentenceModule, SettingMapModule, SimilarModule, TimelineModule,
+  WhyModule, WordsModule,
 } from "@/components/book/modules";
+import { FEATURED, RANK_DEFAULT, RANK_KIDS } from "@/components/book/layout";
 
 export const dynamic = "force-dynamic";
 
@@ -37,6 +39,14 @@ const RENDER: Record<string, (ctx: BookContext) => React.ReactNode> = {
   M18: (c) => <ClubsModule ctx={c} />,
   M19: (c) => <CopiesModule ctx={c} />,
   M20: (c) => <AboutModule ctx={c} />,
+  P1: (c) => <SettingMapModule ctx={c} />,
+  P2: (c) => <TimelineModule ctx={c} />,
+  P4: (c) => <AwardsModule ctx={c} />,
+  P5: (c) => <AdaptationsModule ctx={c} />,
+  P7: (c) => <SentenceModule ctx={c} />,
+  P8: (c) => <FirstLineModule ctx={c} />,
+  P11: (c) => <VocabSheetLink ctx={c} />,
+  P12: (c) => <ClubQuestionsModule ctx={c} />,
 };
 /** Modules without a pilot example borrow a book that has the data. */
 const EXAMPLE_FALLBACK: Record<string, string> = { M13: "a-christmas-carol" };
@@ -55,11 +65,11 @@ function CoverageLine({ m, n }: { m: BookModule; n: number }) {
 }
 
 const PROCESS: { title: string; body: string; status: string }[] = [
-  { title: "Every book, automatically", status: "Done", body: "M1, M2, M4–M8 and M18–M20 build themselves from the lists, so all 1,690 books already have a page." },
-  { title: "Enrichment run for every book", status: "Next", body: "A GitHub Action looks each book up in Open Library and Wikidata (both free to reuse) and opens a pull request with page counts, settings, awards, adaptations and missing covers, each with its source. Turns on P1, P3, P4, P5 and the reading-time cards for the long tail." },
+  { title: "Every book, automatically", status: "Done", body: "M1, M2, M4–M8, M18–M20 and P2 build themselves from the lists, so all 1,690 books already have a page." },
+  { title: "Enrichment run for every book", status: "Running (approved 9 Dec)", body: "A GitHub Action looks each book up in Wikidata (CC0) and Open Library, matching on title and author surname, and commits the facts: settings with coordinates, awards, adaptations, genres, page counts. Wrong matches are fixed by hand in data/enrichment/overrides.json. Turns on P1, P4 and P5 and fills page counts into M8." },
   { title: "Text analysis for public domain books", status: "Batches of 25", body: "291 books, most-listed first. For each batch I find the Project Gutenberg edition, set the chapter pattern and draft a cast list from the names the text uses most; the Action computes everything; I check chapter counts against the table of contents and screenshot a few pages. Turns on M10 and M14–M17." },
-  { title: "Club guides", status: "Batches of 10 to 25", body: "Order: books clubs here have read or proposed, then the 67 books on four or more lists, then the top of the kids’ lists. Each guide is original writing, spoiler-free summary, facts only for in-copyright books, and starts as a Draft. Turns on M3, M9 and M12." },
-  { title: "Review", status: "Ongoing", body: "A club organizer (or you) reads a guide, fixes what’s off and marks it Reviewed; the changelog records it. Review is what moves a page from Draft to trusted." },
+  { title: "Club guides", status: "Batches of 10 to 25", body: "Order: books clubs here have read or proposed, then the 67 books on four or more lists, then the top of the kids’ lists. Each guide is original writing, spoiler-free summary, facts only for in-copyright books, and is labeled AI-drafted. Turns on M3, M9 and M12." },
+  { title: "Corrections", status: "Ongoing", body: "No review step (your call, 9 Dec). Anyone can use Suggest a change on a page; each fix ships as a new guide version in the changelog." },
   { title: "Quality gates on every batch", status: "Each PR", body: "Lint and build pass, three pages screenshotted in light and dark, no quoted text from in-copyright books, no spoilers above the reveal, every fact traceable to a source in About this page." },
   { title: "Tracking", status: "Live", body: "The coverage bars on this page update by themselves as modules reach more books. The batch queue lives in ops/QUEUE.md." },
 ];
@@ -75,7 +85,8 @@ export default async function ModulesPage() {
     }),
   );
   const live = MODULES.filter((m) => m.status === "live");
-  const proposed = MODULES.filter((m) => m.status === "proposed");
+  const proposed = MODULES.filter((m) => m.status !== "live");
+  const name = (id: string) => MODULES.find((m) => m.id === id)?.name ?? id;
 
   return (
     <div className="mx-auto max-w-5xl px-4 py-10">
@@ -88,12 +99,39 @@ export default async function ModulesPage() {
       <p className="mt-2 max-w-2xl text-fg-muted">To give feedback, name the module by its number (for example, &ldquo;M12: add a question about the ending&rdquo;).</p>
 
       <nav aria-label="On this page" className="mt-6 flex flex-wrap gap-x-5 gap-y-2 text-sm">
+        <a className="link" href="#layout">Page layout</a>
         <a className="link" href="#kinds">Kinds of book</a>
         {SECTIONS.map((s) => <a key={s} className="link" href={`#${s.replace(/\W+/g, "-").toLowerCase()}`}>{s}</a>)}
         <a className="link" href="#proposed">Proposed modules</a>
         <a className="link" href="#process">Filling out every page</a>
-        <a className="link" href="#decisions">Open questions</a>
+        <a className="link" href="#decisions">Decisions</a>
       </nav>
+
+      <section id="layout" className="mt-12 scroll-mt-20" aria-labelledby="layout-h">
+        <h2 id="layout-h" className="text-headline">Page layout</h2>
+        <p className="mt-2 max-w-2xl text-fg-muted">
+          Target length: the header and at-a-glance cards, then the top {FEATURED} modules that apply to the book, then one closed
+          &ldquo;More about this book&rdquo; panel with every other module that applies, then Get a copy and About this page. Up-front modules
+          appear in reading order (by section), not rank order. A module that doesn&rsquo;t apply is skipped, so the next one moves up: an
+          in-copyright book without text analysis shows more of the lists, the map, awards and adaptations instead.
+        </p>
+        <div className="mt-5 grid gap-6 md:grid-cols-2">
+          {[["Most books", RANK_DEFAULT], ["Kids books", RANK_KIDS]].map(([label, rank]) => (
+            <div key={label as string} className="card p-5">
+              <h3 className="text-subheading">{label as string}</h3>
+              <ol className="mt-3 space-y-1 text-sm">
+                {(rank as string[]).map((id, i) => (
+                  <li key={id} className={i < FEATURED ? "" : "text-fg-muted"}>
+                    <span className="inline-block w-6 tabular-nums">{i + 1}</span><a href={`#${id}`} className="link">{id}</a> {name(id)}
+                    {i === FEATURED - 1 && <span className="mt-2 block border-t border-dashed border-line-strong pt-1 text-xs text-fg-muted">Below this line: in the closed panel, if the twelve above all apply</span>}
+                  </li>
+                ))}
+              </ol>
+            </div>
+          ))}
+        </div>
+        <p className="mt-3 text-sm text-fg-muted">M18 What clubs thought drops to the bottom of the ranking until a club has read the book. Header (M1), at a glance (M2), Get a copy (M19) and About (M20) are always shown and don&rsquo;t count.</p>
+      </section>
 
       <section id="kinds" className="mt-12 scroll-mt-20" aria-labelledby="kinds-h">
         <h2 id="kinds-h" className="text-headline">Kinds of book</h2>
@@ -174,13 +212,14 @@ export default async function ModulesPage() {
       })}
 
       <section id="proposed" className="mt-16 scroll-mt-20" aria-labelledby="proposed-h">
-        <h2 id="proposed-h" className="text-headline">Proposed modules</h2>
-        <p className="mt-2 max-w-2xl text-fg-muted">Ideas not built yet. Tell me which to build, cut or change. Effort is my estimate of the build.</p>
+        <h2 id="proposed-h" className="text-headline">Not built yet</h2>
+        <p className="mt-2 max-w-2xl text-fg-muted">Approved modules being built, then ideas you haven&rsquo;t chosen. Effort is my estimate of the build.</p>
         <ul className="mt-6 grid gap-4 md:grid-cols-2">
-          {proposed.map((m) => (
+          {[...proposed].sort((a, b) => (a.status === "approved" ? 0 : 1) - (b.status === "approved" ? 0 : 1)).map((m) => (
             <li key={m.id} id={m.id} className="card scroll-mt-20 p-5">
               <p className="flex flex-wrap items-center gap-2">
                 <span className="badge">{m.id}</span>
+                {m.status === "approved" && <span className="badge">Approved</span>}
                 <span className="text-xs text-fg-muted">{m.section} · {m.effort} build</span>
               </p>
               <h3 className="mt-2 text-subheading">{m.name}</h3>
@@ -212,11 +251,10 @@ export default async function ModulesPage() {
       </section>
 
       <section id="decisions" className="mt-16 scroll-mt-20" aria-labelledby="decisions-h">
-        <h2 id="decisions-h" className="text-headline">Open questions for Jordan</h2>
+        <h2 id="decisions-h" className="text-headline">Decisions</h2>
         <ol className="mt-5 list-decimal space-y-3 pl-5">
-          <li><span className="font-semibold">Who can mark a guide Reviewed?</span> Recommended: any club organizer on the site, as First Rungs does with reviewers. Alternative: only you.</li>
-          <li><span className="font-semibold">The buy link in M19.</span> Recommended: keep one plain link after the free and library options, labeled as earning us nothing. Alternative: no retail link at all.</li>
-          <li><span className="font-semibold">Go ahead with step 2, the enrichment run?</span> It touches no existing pages&rsquo; design; it fills in facts.</li>
+          <li><span className="font-semibold">Answered 9 Dec.</span> No review step: guides are labeled AI-drafted and fixed through Suggest a change. One plain buy link stays in M19. The enrichment run is going.</li>
+          <li><span className="font-semibold">Approved modules being built next:</span> P14, P18, P19, P20.</li>
         </ol>
       </section>
     </div>

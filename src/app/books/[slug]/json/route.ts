@@ -2,6 +2,7 @@ import { bookBySlug, LIST_BY_ID } from "@/lib/books";
 import { analysisFor, marathonFor } from "@/lib/book-page";
 import { guideFor } from "@/data/book-guides";
 import { SITE } from "@/lib/site";
+import { enrichmentFor } from "@/lib/book-enrichment";
 
 /** Everything on a book page as one file, reusable under CC BY 4.0. */
 export async function GET(_req: Request, { params }: RouteContext<"/books/[slug]/json">) {
@@ -17,6 +18,8 @@ export async function GET(_req: Request, { params }: RouteContext<"/books/[slug]
     lists: b.l.map((id) => LIST_BY_ID.get(id)),
     guide: guideFor(b.slug),
     text_analysis: analysisFor(b.slug),
+    facts: enrichmentFor(b.id), // Wikidata (CC0) and Open Library
+
     marathon: marathonFor(b)?.id ?? null,
   };
   return new Response(JSON.stringify(body, null, 2), {

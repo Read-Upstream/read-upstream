@@ -7,8 +7,10 @@ import Link from "next/link";
 import { Cover } from "@/components/Cover";
 import { Stars } from "@/components/Stars";
 import { CopyShare } from "@/components/CopyShare";
-import { CastNetwork, ConsensusChart, DifficultyDots, MoodArc } from "@/components/book/BookCharts";
-import { BOOKS, bookHref, coverFor, LIST_COUNT_HISTOGRAM, LIST_SHORT, LISTS, yearLabel } from "@/lib/books";
+import { CastNetwork, ConsensusChart, DifficultyDots, MoodArc, SentenceBands, SettingMap, YearStrip } from "@/components/book/BookCharts";
+import { ANALYSES } from "@/data/book-analysis";
+import { LAND_PATH } from "@/data/world-land";
+import { BOOKS, bookHref, readWithKids, coverFor, LIST_COUNT_HISTOGRAM, LIST_SHORT, LISTS, yearLabel } from "@/lib/books";
 import { difficultyRows, type BookContext } from "@/lib/book-page";
 import { SITE } from "@/lib/site";
 
@@ -24,7 +26,7 @@ function weeks(h: number) {
 
 export function statusLabel(ctx: BookContext) {
   const g = ctx.guide;
-  return g ? (g.status === "reviewed" ? "Reviewed guide" : "Draft guide") : "Data only";
+  return g ? "AI-drafted guide" : "Data only";
 }
 
 function wordsOf(ctx: BookContext) {
@@ -213,16 +215,19 @@ export function FitModule({ ctx }: ModuleProps) {
       ? `${an.words.toLocaleString()} words in ${an.chapters?.length ?? "?"} chapters`
       : g?.facts
         ? `${g.facts.pages} pages (${g.facts.edition}), ${g.facts.chapters} chapters${g.facts.parts ? `. ${g.facts.parts}` : ""}`
-        : null],
+        : ctx.enrich?.pages
+          ? `About ${ctx.enrich.pages.toLocaleString()} pages (typical of ${ctx.enrich.editions ? `${ctx.enrich.editions.toLocaleString()} editions` : "its editions"} in Open Library)`
+          : null],
     ["Reading time", readHours ? `${estimated ? "About " : ""}${hours(readHours)} at 250 words a minute, or ${weeks(readHours)} at 30 minutes a day` : null],
     ["Read aloud", an ? `${hours(an.hours_aloud)} at 150 words a minute` : null],
     ["Published", ctx.b.y !== null ? yearLabel(ctx.b.y) : null],
-    ["Setting", g ? `${g.setting.place}. ${g.setting.time}.` : null],
-    ["Awards", g?.awards?.join(" · ") ?? null],
+    ["Setting", g ? `${g.setting.place}. ${g.setting.time}.` : ctx.enrich?.setting?.length ? ctx.enrich.setting.map((p) => p.name).join(", ") : null],
     ["For kids", g ? `${g.kids.ages}. ${g.kids.mode}` : null],
   ];
   return (
-    <dl className="divide-y divide-line border-y border-line">
+    <div>
+    <Heading>The facts</Heading>
+    <dl className="mt-3 divide-y divide-line border-y border-line">
       {rows.filter(([, v]) => v).map(([k, v]) => (
         <div key={k} className="grid gap-1 py-3 sm:grid-cols-[9rem_1fr]">
           <dt className="font-semibold">{k}</dt>
@@ -230,6 +235,7 @@ export function FitModule({ ctx }: ModuleProps) {
         </div>
       ))}
     </dl>
+    </div>
   );
 }
 
@@ -263,6 +269,122 @@ export function DifficultyModule({ ctx }: ModuleProps) {
   );
 }
 
+/** P8: the opening sentence, public domain texts only. */
+export function FirstLineModule({ ctx }: ModuleProps) {
+  const line = ctx.analysis?.first_line;
+  if (!line || !ctx.publicDomain) return null;
+  return (
+    <figure className="max-w-2xl">
+      <Heading>How it opens</Heading>
+      <blockquote className="serif mt-3 border-l-2 border-accent pl-4 text-lg leading-relaxed">{line}</blockquote>
+      <figcaption className="mt-2 text-sm text-fg-muted">The first sentence, from the public domain text.</figcaption>
+    </figure>
+  );
+}
+
+/** The analyzed book whose sentence lengths differ most from this one, to compare against. */
+function sentenceFoil(slug: string, mine: number[]) {
+  let best: { label: string; hist: number[]; d: number } | null = null;
+  for (const a of Object.values(ANALYSES)) {
+    if (a.slug === slug || !a.sentence_hist) continue;
+    const d = a.sentence_hist.reduce((s, v, i) => s + Math.abs(v - mine[i]), 0);
+    if (!best || d > best.d) best = { label: a.label ?? a.source.title, hist: a.sentence_hist, d };
+  }
+  return best;
+}
+
+/** P7: the spread of sentence lengths against the most different analyzed book. */
+export function SentenceModule({ ctx }: ModuleProps) {
+  const an = ctx.analysis;
+  const mine = an?.sentence_hist;
+  if (!an || !mine) return null;
+  const foil = sentenceFoil(an.slug, mine);
+  if (!foil) return null;
+  const short = mine[0] + mine[1];
+  return (
+    <div>
+      <Heading sub={`${Math.round(short * 100)}% of its sentences are 10 words or fewer; half are ${an.difficulty.median_sentence ?? "?"} words or fewer.`}>Sentence fingerprint</Heading>
+      <div className="mt-4"><SentenceBands mine={mine} other={foil.hist} otherLabel={foil.label} /></div>
+    </div>
+  );
+}
+
+/* ---------- The book in its world ---------- */
+
+const YEARS = BOOKS.map((x) => x.y).filter((y): y is number => typeof y === "number");
+
+/** P2: when it was written, among all the books, and when the story is set (Wikidata) when known. */
+export function TimelineModule({ ctx }: ModuleProps) {
+  const y = ctx.b.y;
+  if (y === null || y === undefined) return null;
+  const older = YEARS.filter((x) => x < y).length;
+  const age = new Date().getUTCFullYear() - y;
+  const e = ctx.enrich;
+  return (
+    <div>
+      <Heading sub={`Written about ${age.toLocaleString()} years ago. ${Math.round((older / YEARS.length) * 100)}% of the books on our lists are older.${e?.storyPeriod && !e.storyYears ? ` Set in: ${e.storyPeriod}.` : ""}`}>
+        When it was written
+      </Heading>
+      <div className="mt-4"><YearStrip years={YEARS} mine={y} story={e?.storyYears} /></div>
+    </div>
+  );
+}
+
+/** P1: where the story takes place, from Wikidata's narrative locations. */
+export function SettingMapModule({ ctx }: ModuleProps) {
+  const places = (ctx.enrich?.setting ?? []).filter((p): p is typeof p & { lat: number; lon: number } => p.lat !== undefined && p.lon !== undefined);
+  if (!places.length) return null;
+  return (
+    <div>
+      <Heading sub={ctx.guide ? `${ctx.guide.setting.place}. ${ctx.guide.setting.time}.` : undefined}>Where it happens</Heading>
+      <div className="mt-4 max-w-2xl"><SettingMap places={places.slice(0, 6)} land={LAND_PATH} /></div>
+    </div>
+  );
+}
+
+const wd = (q: string) => `https://www.wikidata.org/wiki/${q}`;
+
+/** P4: prizes and honors (Wikidata), or the guide's list when Wikidata has none. */
+export function AwardsModule({ ctx }: ModuleProps) {
+  const awards = ctx.enrich?.awards ?? [];
+  const fallback = !awards.length ? ctx.guide?.awards ?? [] : [];
+  if (!awards.length && !fallback.length) return null;
+  return (
+    <div>
+      <Heading>Awards and honors</Heading>
+      <ul className="mt-3 divide-y divide-line border-y border-line">
+        {awards.map((a) => (
+          <li key={a.q} className="flex items-baseline justify-between gap-3 py-2">
+            <a href={wd(a.q)} className="link" rel="noopener">{a.name}</a>
+            {a.year && <span className="text-sm tabular-nums text-fg-muted">{a.year}</span>}
+          </li>
+        ))}
+        {fallback.map((a) => <li key={a} className="py-2">{a}</li>)}
+      </ul>
+    </div>
+  );
+}
+
+/** P5: films, series and stage versions, for a watch-after night. */
+export function AdaptationsModule({ ctx }: ModuleProps) {
+  const ads = ctx.enrich?.adaptations ?? [];
+  if (!ads.length) return null;
+  return (
+    <div>
+      <Heading sub="For a watch-after night. Compare notes on what the adaptation kept and what it cut.">On screen and stage</Heading>
+      <ul className="mt-3 grid gap-x-6 sm:grid-cols-2">
+        {ads.slice(0, 12).map((a) => (
+          <li key={a.q} className="flex items-baseline justify-between gap-3 border-b border-line py-2">
+            <a href={wd(a.q)} className="link" rel="noopener">{a.title}</a>
+            <span className="shrink-0 text-sm text-fg-muted">{a.kind}{a.year ? ` · ${a.year}` : ""}</span>
+          </li>
+        ))}
+      </ul>
+      {ads.length > 12 && <p className="mt-2 text-sm text-fg-muted">And {ads.length - 12} more on Wikidata.</p>}
+    </div>
+  );
+}
+
 /* ---------- How to run it ---------- */
 
 export function QuestionsModule({ ctx }: ModuleProps) {
@@ -281,6 +403,27 @@ export function QuestionsModule({ ctx }: ModuleProps) {
           </section>
         ))}
       </div>
+    </div>
+  );
+}
+
+/** P12: questions real clubs wrote on their meeting records for this book. */
+export function ClubQuestionsModule({ ctx }: ModuleProps) {
+  const withQs = ctx.clubs.filter((c) => c.questions.length);
+  if (!withQs.length) return null;
+  return (
+    <div>
+      <Heading sub="From the meeting records of clubs on Read Upstream that read it.">Questions clubs asked</Heading>
+      <ul className="mt-4 space-y-4">
+        {withQs.slice(0, 4).map((c, i) => (
+          <li key={i} className="card p-5">
+            <p className="text-sm text-fg-muted">
+              {c.href ? <Link href={c.href} className="link">{c.club}</Link> : c.club}{c.place ? ` · ${c.place}` : ""} · {c.year}
+            </p>
+            <ul className="mt-2 list-disc space-y-1 pl-5">{c.questions.slice(0, 6).map((q) => <li key={q}>{q}</li>)}</ul>
+          </li>
+        ))}
+      </ul>
     </div>
   );
 }
@@ -357,8 +500,17 @@ export function WordsModule({ ctx }: ModuleProps) {
       <div>
         <Heading sub="Less common words that come up several times. Handy for younger readers.">Words to know</Heading>
         <p className="mt-3 leading-relaxed">{an.vocabulary.words_to_know.slice(0, 18).map((w) => w.w).join(" · ")}</p>
+        <VocabSheetLink ctx={ctx} />
       </div>
     </div>
+  );
+}
+
+/** P11: link to the printable words-to-know sheet (kids books with text analysis). */
+export function VocabSheetLink({ ctx }: ModuleProps) {
+  if (!ctx.analysis || !readWithKids(ctx.b)) return null;
+  return (
+    <Link href={`${bookHref(ctx.b)}/vocabulary`} className="mt-4 btn-secondary btn-sm">Printable vocabulary sheet</Link>
   );
 }
 
@@ -479,8 +631,7 @@ export function AboutModule({ ctx }: ModuleProps) {
         <Heading>Status</Heading>
         <p className="mt-2">
           <span className="badge">{status}</span>{" "}
-          {g?.status === "draft" && "Written with AI and checked against the sources below, but not yet reviewed by a club organizer."}
-          {g?.status === "reviewed" && "Reviewed by a club organizer."}
+          {g && "Written with AI and checked against the sources below. Spot a mistake? Suggest a change and we’ll fix it."}
           {!g && "Built automatically from the lists. No club guide yet."}
         </p>
         {g && <p className="mt-2 text-sm text-fg-muted">Version {g.version} · updated {g.updated}</p>}

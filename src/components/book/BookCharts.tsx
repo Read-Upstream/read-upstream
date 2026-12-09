@@ -194,3 +194,122 @@ export function DifficultyDots({
     </figure>
   );
 }
+
+/** P2: how many list books were published in each decade since 1800 (one bar for everything older), this book's bar highlighted. */
+export function YearStrip({ years, mine, story }: { years: number[]; mine: number; story?: [number | null, number | null] }) {
+  const START = 1800;
+  const END = 2030;
+  const bins: number[] = new Array((END - START) / 10 + 1).fill(0); // [0] = before 1800
+  for (const y of years) bins[y < START ? 0 : Math.min(bins.length - 1, Math.floor((y - START) / 10) + 1)]++;
+  const myBin = mine < START ? 0 : Math.floor((mine - START) / 10) + 1;
+  const W = 640;
+  const H = 110;
+  const L = 44; // the "before 1800" bar sits left of the axis
+  const bw = (W - L) / (bins.length - 1);
+  const max = Math.max(...bins);
+  const x = (y: number) => L + ((Math.max(START, Math.min(END, y)) - START) / 10) * bw;
+  const h = (n: number) => (n ? Math.max(2, (n / max) * (H - 24)) : 0);
+  const bar = (bx: number, n: number, me: boolean, key: string, label: string) => {
+    const hh = h(n);
+    return (
+      <g key={key}>
+        <title>{label}</title>
+        {hh > 0 && <path d={`M${bx + 1},${H} V${H - hh + 3} q0,-3 3,-3 H${bx + bw - 4} q3,0 3,3 V${H} Z`} fill={me ? "var(--accent)" : "var(--line)"} />}
+      </g>
+    );
+  };
+  const [s0, s1] = story ?? [null, null];
+  const showStory = s0 !== null && s0 >= START - 50;
+  return (
+    <figure>
+      <svg viewBox={`0 -26 ${W} ${H + 48}`} className="w-full max-w-2xl" role="img" aria-label={`Books on the lists by decade published. This one: ${mine}.`}>
+        {bar(0, bins[0], myBin === 0, "old", `${bins[0]} books from before 1800`)}
+        {bins.slice(1).map((n, i) => bar(L + i * bw, n, myBin === i + 1, String(i), `${n} books from the ${START + i * 10}s`))}
+        {showStory && (
+          <g>
+            <rect x={x(s0!)} y={-14} width={Math.max(3, x(s1 ?? s0!) - x(s0!))} height={6} rx={3} fill="var(--fg)" />
+            <text x={x(s0!)} y={-18} fontSize="11" fill="var(--fg)">Story set {s1 && s1 !== s0 ? `${s0}–${s1}` : s0}</text>
+          </g>
+        )}
+        <line x1={0} x2={W} y1={H} y2={H} stroke="var(--line-strong)" />
+        <text x={bw / 2} y={H + 16} textAnchor="middle" fontSize="11" fill="var(--fg-muted)">Older</text>
+        {[1800, 1850, 1900, 1950, 2000].map((y) => (
+          <text key={y} x={x(y) + bw / 2} y={H + 16} textAnchor="middle" fontSize="11" fill="var(--fg-muted)">{y}</text>
+        ))}
+        <text x={x(mine) + bw / 2} y={H - h(bins[myBin]) - 6} textAnchor="middle" fontSize="12" fontWeight={700} fill="var(--fg)">{mine < 0 ? `${-mine} BC` : mine}</text>
+      </svg>
+      <figcaption className="text-xs text-fg-muted">Each bar: books on our lists published in that decade. Highlighted: this book.</figcaption>
+    </figure>
+  );
+}
+
+/** P7: share of sentences by length band, this book (solid) against a comparison book (outline). */
+export function SentenceBands({ mine, other, otherLabel }: { mine: number[]; other: number[]; otherLabel: string }) {
+  const bands = ["1–5", "6–10", "11–15", "16–20", "21–25", "26–30", "31–40", "41–50", "51+"];
+  const W = 600;
+  const H = 150;
+  const L = 34;
+  const gw = (W - L) / bands.length;
+  const max = Math.max(...mine, ...other, 0.01);
+  const y = (v: number) => H - (v / max) * (H - 10);
+  const bw = Math.min(18, gw / 2 - 4);
+  return (
+    <figure>
+      <svg viewBox={`0 0 ${W} ${H + 36}`} className="w-full max-w-2xl" role="img" aria-label={`Sentence lengths in this book compared with ${otherLabel}`}>
+        {[0.1, 0.2, 0.3].filter((t) => t <= max).map((t) => (
+          <g key={t}>
+            <line x1={L} x2={W} y1={y(t)} y2={y(t)} stroke="var(--line)" strokeDasharray="2 3" />
+            <text x={L - 6} y={y(t) + 4} textAnchor="end" fontSize="10" fill="var(--fg-muted)">{Math.round(t * 100)}%</text>
+          </g>
+        ))}
+        {bands.map((b, i) => {
+          const cx = L + i * gw + gw / 2;
+          return (
+            <g key={b}>
+              <title>{`${b} words: ${Math.round(mine[i] * 100)}% of sentences here, ${Math.round(other[i] * 100)}% in ${otherLabel}`}</title>
+              <rect x={cx - bw - 2} y={0} width={bw * 2 + 4} height={H} fill="transparent" />
+              <path d={`M${cx - bw - 1},${H} V${y(mine[i]) + 3} q0,-3 3,-3 H${cx - 4} q3,0 3,3 V${H} Z`} fill="var(--accent)" />
+              <rect x={cx + 2} y={y(other[i])} width={bw - 1} height={Math.max(0, H - y(other[i]))} rx={2} fill="none" stroke="var(--fg-muted)" strokeWidth={1.5} />
+              <text x={cx} y={H + 16} textAnchor="middle" fontSize="11" fill="var(--fg-muted)">{b}</text>
+            </g>
+          );
+        })}
+        <line x1={L} x2={W} y1={H} y2={H} stroke="var(--line-strong)" />
+        <text x={L} y={H + 32} fontSize="11" fill="var(--fg-muted)">Words per sentence →</text>
+      </svg>
+      <figcaption className="flex flex-wrap gap-4 text-xs text-fg-muted">
+        <span><span className="mr-1 inline-block h-2.5 w-2.5 rounded-sm bg-accent align-middle" />This book</span>
+        <span><span className="mr-1 inline-block h-2.5 w-2.5 rounded-sm border-[1.5px] border-fg-muted align-middle" />{otherLabel}</span>
+      </figcaption>
+    </figure>
+  );
+}
+
+/** P1: where the story happens, on a world map cropped to the places. Land: Natural Earth (public domain). */
+export function SettingMap({ places, land }: { places: { name: string; lat: number; lon: number }[]; land: string }) {
+  const xs = places.map((p) => p.lon + 180);
+  const ys = places.map((p) => 90 - p.lat);
+  const span = Math.max(36, (Math.max(...xs) - Math.min(...xs)) * 1.5, (Math.max(...ys) - Math.min(...ys)) * 2.4);
+  const w = span;
+  const h = span * 0.55;
+  const cx = (Math.max(...xs) + Math.min(...xs)) / 2;
+  const cy = (Math.max(...ys) + Math.min(...ys)) / 2;
+  const x0 = Math.max(0, Math.min(360 - w, cx - w / 2));
+  const y0 = Math.max(0, Math.min(180 - h, cy - h / 2));
+  const r = w / 110;
+  return (
+    <figure>
+      <svg viewBox={`${x0} ${y0} ${w} ${h}`} className="w-full rounded-md border border-line bg-surface" role="img" aria-label={`Map: ${places.map((p) => p.name).join(", ")}`}>
+        <path d={land} fill="var(--line)" stroke="var(--line-strong)" strokeWidth={0.6} vectorEffect="non-scaling-stroke" />
+        {places.map((p, i) => (
+          <g key={p.name + i}>
+            <title>{p.name}</title>
+            <circle cx={xs[i]} cy={ys[i]} r={r * 1.5} fill="var(--accent)" stroke="var(--surface)" strokeWidth={2} vectorEffect="non-scaling-stroke" />
+            <text x={xs[i] + r * 2.3} y={ys[i] + r * 1.2} fontSize={r * 3.4} fill="var(--fg)" fontWeight={600} paintOrder="stroke" stroke="var(--surface)" strokeWidth={r * 0.9}>{p.name}</text>
+          </g>
+        ))}
+      </svg>
+      <figcaption className="mt-1 text-xs text-fg-muted">Places from Wikidata (narrative location). Map: Natural Earth.</figcaption>
+    </figure>
+  );
+}

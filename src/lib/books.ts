@@ -120,6 +120,8 @@ export function yearLabel(y: number | null | undefined) {
 
 const KIDS_LISTS = new Set(LISTS.filter((l) => l.audience === "kids").map((l) => l.id));
 export const isKidsBook = (b: BookRow) => (b.k !== undefined ? b.k : b.l.every((id) => KIDS_LISTS.has(id)));
+/** Read with kids: a kids book, or on at least one kids' list (Anne of Green Gables, Treasure Island). */
+export const readWithKids = (b: BookRow) => isKidsBook(b) || b.l.some((id) => KIDS_LISTS.has(id));
 
 /** US public domain: published 1930 or earlier (as of 2026; 1931 books join on 1 January 2027). */
 export function publicDomainYear(now = new Date()) {
