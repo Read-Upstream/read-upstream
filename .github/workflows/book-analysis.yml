@@ -30,4 +30,5 @@ jobs:
           git add src/data/book-analysis
           if git diff --cached --quiet; then echo "No changes"; exit 0; fi
           git commit -m "Book analysis: regenerate src/data/book-analysis"
+          git pull --rebase
           git push

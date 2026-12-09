@@ -15,6 +15,8 @@ export type TextAnalysis = {
     long_sentence_share: number;
     syllables_per_word: number;
   };
+  /** Share of sentences by length in words: 1–5, 6–10, 11–15, 16–20, 21–25, 26–30, 31–40, 41–50, 51+. */
+  sentence_hist?: number[];
   dialogue_share: number;
   generated: string;
   vocabulary: {
@@ -25,7 +27,8 @@ export type TextAnalysis = {
     words_to_know: { w: string; n: number }[];
   };
   chapters?: { n: number; label: string; title: string | null; words: number; aloud_min: number; silent_min: number }[];
-  meeting_splits?: Record<string, number[]>;
+  /** Opening sentence (public domain texts only). */
+  first_line?: string;
   arc?: { points: number[]; chapter_marks: number[]; method: string };
   cast?: {
     nodes: { id: string; mentions: number; first_chapter: number | null; by_chapter: number[] }[];
