@@ -1,0 +1,63 @@
+{
+  "$comment": "Public domain texts to analyze. The GitHub Action 'book-analysis' downloads each from Project Gutenberg, computes statistics and writes src/data/book-analysis/<slug>.json. The text itself is never committed. role: 'page' = shown on a book page; 'anchor' = only used to place other books on the difficulty scale. cast: display name -> regex alternatives (case-sensitive, matched on word boundaries).",
+  "texts": [
+    {
+      "slug": "anne-of-green-gables",
+      "gutenberg": 45,
+      "role": "page",
+      "chapters": "^CHAPTER [IVXLC]+\\.?",
+      "cast": {
+        "Anne": ["Anne"],
+        "Marilla": ["Marilla"],
+        "Matthew": ["Matthew"],
+        "Diana": ["Diana"],
+        "Gilbert": ["Gilbert"],
+        "Mrs. Lynde": ["Mrs\\. Rachel", "Mrs\\. Lynde", "Rachel Lynde"],
+        "Mrs. Barry": ["Mrs\\. Barry"],
+        "Aunt Josephine": ["Miss Barry", "Aunt Josephine"],
+        "Miss Stacy": ["Miss Stacy"],
+        "Mrs. Allan": ["Mrs\\. Allan"],
+        "Mr. Phillips": ["Mr\\. Phillips"],
+        "Josie Pye": ["Josie"],
+        "Ruby Gillis": ["Ruby"],
+        "Jane Andrews": ["Jane"],
+        "Minnie May": ["Minnie May"],
+        "Mrs. Spencer": ["Mrs\\. Spencer"],
+        "Mrs. Blewett": ["Mrs\\. Blewett"]
+      }
+    },
+    {
+      "slug": "the-great-gatsby",
+      "gutenberg": 64317,
+      "role": "page",
+      "chapters": "^\\s*(I|II|III|IV|V|VI|VII|VIII|IX)\\s*$",
+      "cast": {
+        "Gatsby": ["Gatsby", "Jay", "James Gatz"],
+        "Nick": ["Nick", "Carraway"],
+        "Daisy": ["Daisy"],
+        "Tom": ["Tom"],
+        "Jordan": ["Jordan", "Miss Baker"],
+        "Myrtle": ["Myrtle", "Mrs\\. Wilson"],
+        "George Wilson": ["George", "(?<!Mrs\\. )Wilson"],
+        "Wolfshiem": ["Wolfshiem", "Wolfsheim"],
+        "Catherine": ["Catherine"],
+        "The McKees": ["McKee"],
+        "Klipspringer": ["Klipspringer"],
+        "Michaelis": ["Michaelis"],
+        "Dan Cody": ["Cody"],
+        "Henry Gatz": ["Mr\\. Gatz"],
+        "Owl Eyes": ["[Oo]wl-eyed", "Owl Eyes"]
+      }
+    },
+    { "slug": "alice-in-wonderland", "gutenberg": 11, "role": "anchor", "label": "Alice in Wonderland" },
+    { "slug": "peter-pan", "gutenberg": 16, "role": "anchor", "label": "Peter Pan" },
+    { "slug": "a-christmas-carol", "gutenberg": 46, "role": "anchor", "label": "A Christmas Carol" },
+    { "slug": "tom-sawyer", "gutenberg": 74, "role": "anchor", "label": "Tom Sawyer" },
+    { "slug": "huckleberry-finn", "gutenberg": 76, "role": "anchor", "label": "Huckleberry Finn" },
+    { "slug": "frankenstein", "gutenberg": 84, "role": "anchor", "label": "Frankenstein" },
+    { "slug": "the-secret-garden", "gutenberg": 113, "role": "anchor", "label": "The Secret Garden" },
+    { "slug": "treasure-island", "gutenberg": 120, "role": "anchor", "label": "Treasure Island" },
+    { "slug": "pride-and-prejudice", "gutenberg": 1342, "role": "anchor", "label": "Pride and Prejudice" },
+    { "slug": "moby-dick", "gutenberg": 2701, "role": "anchor", "label": "Moby-Dick" }
+  ]
+}
