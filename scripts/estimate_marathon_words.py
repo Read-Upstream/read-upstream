@@ -1,0 +1,50 @@
+"""Write estimated word counts for in-copyright books (no text is used or stored).
+
+Chapter lengths are rough estimates from each book's published length, split into
+~150-word parts so the role sheet can hand out turns. Pages say they're estimates;
+groups time their own pace on the marathon page.
+
+Usage: python scripts/estimate_marathon_words.py
+"""
+import json, math, os
+
+HERE = os.path.dirname(os.path.abspath(__file__))
+OUT = os.path.join(HERE, "..", "data", "marathons", "texts")
+
+BOOKS = {
+    "the-hobbit": {
+        "name": "The Hobbit (estimated word counts)",
+        "books": [("Chapter", [8700, 5400, 3200, 4600, 6300, 6700, 8600, 7600, 5100, 3900, 2700, 6300, 4800, 3000, 4300, 2800, 4800, 3800, 2400])],
+    },
+    "anxious-generation": {
+        "name": "The Anxious Generation (estimated word counts)",
+        "books": [
+            ("Introduction", [3500]),
+            ("Chapter", [6000, 6000, 7000, 6000, 8000, 7000, 7000, 6000, 4500, 5000, 5500, 7000]),
+            ("Conclusion", [2000]),
+        ],
+    },
+}
+
+
+def parts(n, size=150):
+    k = max(1, math.ceil(n / size))
+    base = [n // k] * k
+    for i in range(n % k):
+        base[i] += 1
+    return base
+
+
+for tid, b in BOOKS.items():
+    data = {
+        "id": tid,
+        "name": b["name"],
+        "source": "Estimated from the published book; no text is stored",
+        "unit": "part",
+        "estimated": True,
+        "books": [{"name": name, "chapters": [parts(n) for n in chs]} for name, chs in b["books"]],
+    }
+    with open(os.path.join(OUT, tid + ".json"), "w", encoding="utf-8") as f:
+        json.dump(data, f, separators=(",", ":"))
+        f.write("\n")
+    print(tid, sum(sum(chs) for _, chs in b["books"]))

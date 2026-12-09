@@ -1,6 +1,7 @@
 {
   "id": "four-gospels",
   "title": "The Four Gospels",
+  "shelf": "Scripture",
   "tradition": "Christian",
   "text": "kjv-new-testament",
   "books": [
