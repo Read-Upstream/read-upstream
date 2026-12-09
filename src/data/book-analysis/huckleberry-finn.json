@@ -1,0 +1,249 @@
+{
+ "slug": "huckleberry-finn",
+ "source": {
+  "name": "Project Gutenberg",
+  "id": 76,
+  "title": "Adventures of Huckleberry Finn",
+  "url": "https://www.gutenberg.org/ebooks/76"
+ },
+ "role": "anchor",
+ "label": "Huckleberry Finn",
+ "words": 113358,
+ "sentences": 5656,
+ "hours_silent": 7.6,
+ "hours_aloud": 12.6,
+ "difficulty": {
+  "fk_grade": 6.4,
+  "words_per_sentence": 20.0,
+  "median_sentence": 14.0,
+  "long_sentence_share": 0.114,
+  "syllables_per_word": 1.2
+ },
+ "dialogue_share": 0.356,
+ "generated": "2026-12-09",
+ "vocabulary": {
+  "unique_words": 6352,
+  "ttr_1000": 0.372,
+  "rare_share": 0.0288,
+  "distinctive": [
+   {
+    "w": "drownded",
+    "n": 18
+   },
+   {
+    "w": "nuther",
+    "n": 15
+   },
+   {
+    "w": "yaller",
+    "n": 11
+   },
+   {
+    "w": "knowed",
+    "n": 94
+   },
+   {
+    "w": "rapscallions",
+    "n": 10
+   },
+   {
+    "w": "whah",
+    "n": 10
+   },
+   {
+    "w": "afeard",
+    "n": 11
+   },
+   {
+    "w": "ruther",
+    "n": 10
+   },
+   {
+    "w": "heah",
+    "n": 14
+   },
+   {
+    "w": "somewheres",
+    "n": 11
+   },
+   {
+    "w": "roun",
+    "n": 9
+   },
+   {
+    "w": "catched",
+    "n": 19
+   },
+   {
+    "w": "chaw",
+    "n": 15
+   },
+   {
+    "w": "agin",
+    "n": 27
+   },
+   {
+    "w": "waked",
+    "n": 16
+   },
+   {
+    "w": "doan",
+    "n": 35
+   },
+   {
+    "w": "wigwam",
+    "n": 20
+   },
+   {
+    "w": "injun",
+    "n": 10
+   },
+   {
+    "w": "nigger",
+    "n": 159
+   },
+   {
+    "w": "throwed",
+    "n": 9
+   },
+   {
+    "w": "ornery",
+    "n": 13
+   },
+   {
+    "w": "jist",
+    "n": 11
+   },
+   {
+    "w": "kase",
+    "n": 9
+   },
+   {
+    "w": "grindstone",
+    "n": 13
+   }
+  ],
+  "words_to_know": [
+   {
+    "w": "knowed",
+    "n": 94
+   },
+   {
+    "w": "reckoned",
+    "n": 75
+   },
+   {
+    "w": "niggers",
+    "n": 49
+   },
+   {
+    "w": "steamboat",
+    "n": 31
+   },
+   {
+    "w": "yonder",
+    "n": 24
+   },
+   {
+    "w": "wigwam",
+    "n": 20
+   },
+   {
+    "w": "skiff",
+    "n": 19
+   },
+   {
+    "w": "catched",
+    "n": 19
+   },
+   {
+    "w": "frauds",
+    "n": 17
+   },
+   {
+    "w": "waked",
+    "n": 16
+   },
+   {
+    "w": "shucks",
+    "n": 16
+   },
+   {
+    "w": "lonesome",
+    "n": 15
+   },
+   {
+    "w": "wouldn",
+    "n": 14
+   },
+   {
+    "w": "cussing",
+    "n": 14
+   },
+   {
+    "w": "paddled",
+    "n": 13
+   },
+   {
+    "w": "ornery",
+    "n": 13
+   },
+   {
+    "w": "grindstone",
+    "n": 13
+   },
+   {
+    "w": "mumps",
+    "n": 12
+   },
+   {
+    "w": "whooping",
+    "n": 10
+   },
+   {
+    "w": "whoop",
+    "n": 10
+   },
+   {
+    "w": "tramp",
+    "n": 10
+   },
+   {
+    "w": "stead",
+    "n": 10
+   },
+   {
+    "w": "injun",
+    "n": 10
+   },
+   {
+    "w": "crawled",
+    "n": 10
+   },
+   {
+    "w": "cavern",
+    "n": 10
+   },
+   {
+    "w": "watchman",
+    "n": 9
+   },
+   {
+    "w": "tolerable",
+    "n": 9
+   },
+   {
+    "w": "throwed",
+    "n": 9
+   },
+   {
+    "w": "sawed",
+    "n": 9
+   },
+   {
+    "w": "orgies",
+    "n": 9
+   }
+  ]
+ }
+}

@@ -4,6 +4,10 @@ import { useEffect, useMemo, useRef, useState } from "react";
 import data from "@/data/books.json";
 import { Cover } from "@/components/Cover";
 import { coverFromId, coverFromIsbn } from "@/lib/covers";
+import Link from "next/link";
+import { BOOKS as BOOK_PAGES, LIST_SHORT } from "@/lib/books";
+
+const SLUG = new Map(BOOK_PAGES.map((b) => [b.id, b.slug]));
 
 type List = { id: string; name: string; by: string; url: string | null; audience: string; note?: string };
 type Book = {
@@ -14,34 +18,7 @@ type Book = {
 const LISTS = data.lists as List[];
 const BOOKS = data.books as Book[];
 const BY_ID = new Map(LISTS.map((l) => [l.id, l]));
-const SHORT: Record<string, string> = {
-  "21cpf": "Foundation",
-  bestsellers: "Wikipedia bestsellers",
-  "britannica-12": "Britannica 12",
-  "oedb-50": "OEDb 50",
-  bokklubben: "Bokklubben",
-  "tjed-children": "TJEd family",
-  "tjed-youth": "TJEd youth",
-  "tjed-adults": "TJEd adults",
-  "aom-100": "Art of Manliness 100",
-  peterson: "Peterson",
-  "bbc-11": "BBC 11",
-  "booktrust-100": "BookTrust 100",
-  "nypl-110": "NYPL 110",
-  "rd-25": "Reader\u2019s Digest 25",
-  "time-100": "TIME 100 kids",
-  "reedsy-125": "Reedsy 125",
-  "csm-50": "Common Sense 50",
-  "ml-novels": "Modern Library novels",
-  "ml-nonfiction": "Modern Library nonfiction",
-  "time-novels": "TIME novels",
-  "nyt-21st": "NYT 21st century",
-  "great-american-read": "Great American Read",
-  "bbc-big-read": "BBC Big Read",
-  newbery: "Newbery Medal",
-  caldecott: "Caldecott Medal",
-  "time-ya": "TIME YA",
-};
+const SHORT = LIST_SHORT;
 const KIDS_LISTS = new Set(LISTS.filter((l) => l.audience === "kids").map((l) => l.id));
 const isKids = (b: Book) => (b.k !== undefined ? b.k : b.l.every((id) => KIDS_LISTS.has(id)));
 
@@ -131,7 +108,7 @@ export function ListsClient() {
               <span className="w-7 shrink-0 pt-1 text-right text-sm font-semibold text-fg-muted">{i + 1}</span>
               <Cover src={coverFromId(b.c) ?? coverFromIsbn(b.isbn)} title={b.t} author={b.a} className="w-14 self-start text-[8px] sm:w-16" />
               <div className="min-w-0 flex-1">
-                <h3 className="text-lg leading-snug">{b.t}</h3>
+                <h3 className="text-lg leading-snug"><Link href={`/books/${SLUG.get(b.id)}`} className="hover:underline">{b.t}</Link></h3>
                 <p className="text-fg-muted">
                   {b.a}
                   {b.y ? `, ${year(b.y)}` : ""}

@@ -1,0 +1,249 @@
+{
+ "slug": "moby-dick",
+ "source": {
+  "name": "Project Gutenberg",
+  "id": 2701,
+  "title": "Moby Dick; Or, The Whale",
+  "url": "https://www.gutenberg.org/ebooks/2701"
+ },
+ "role": "anchor",
+ "label": "Moby-Dick",
+ "words": 216625,
+ "sentences": 9108,
+ "hours_silent": 14.4,
+ "hours_aloud": 24.1,
+ "difficulty": {
+  "fk_grade": 10.1,
+  "words_per_sentence": 23.8,
+  "median_sentence": 19.0,
+  "long_sentence_share": 0.175,
+  "syllables_per_word": 1.39
+ },
+ "dialogue_share": 0.189,
+ "generated": "2026-12-09",
+ "vocabulary": {
+  "unique_words": 17368,
+  "ttr_1000": 0.469,
+  "rare_share": 0.0615,
+  "distinctive": [
+   {
+    "w": "descried",
+    "n": 22
+   },
+   {
+    "w": "landsmen",
+    "n": 10
+   },
+   {
+    "w": "direful",
+    "n": 10
+   },
+   {
+    "w": "monomaniac",
+    "n": 11
+   },
+   {
+    "w": "taffrail",
+    "n": 8
+   },
+   {
+    "w": "counterpane",
+    "n": 8
+   },
+   {
+    "w": "spermaceti",
+    "n": 19
+   },
+   {
+    "w": "trowsers",
+    "n": 13
+   },
+   {
+    "w": "gunwale",
+    "n": 21
+   },
+   {
+    "w": "bulwarks",
+    "n": 38
+   },
+   {
+    "w": "doubloon",
+    "n": 21
+   },
+   {
+    "w": "binnacle",
+    "n": 16
+   },
+   {
+    "w": "headsman",
+    "n": 10
+   },
+   {
+    "w": "bethink",
+    "n": 9
+   },
+   {
+    "w": "oarsman",
+    "n": 13
+   },
+   {
+    "w": "measureless",
+    "n": 8
+   },
+   {
+    "w": "flukes",
+    "n": 37
+   },
+   {
+    "w": "windlass",
+    "n": 22
+   },
+   {
+    "w": "forecastle",
+    "n": 39
+   },
+   {
+    "w": "straightway",
+    "n": 13
+   },
+   {
+    "w": "hatchway",
+    "n": 8
+   },
+   {
+    "w": "leviathans",
+    "n": 17
+   },
+   {
+    "w": "oarsmen",
+    "n": 17
+   },
+   {
+    "w": "gunwales",
+    "n": 8
+   }
+  ],
+  "words_to_know": [
+   {
+    "w": "whaling",
+    "n": 133
+   },
+   {
+    "w": "harpoon",
+    "n": 76
+   },
+   {
+    "w": "fishery",
+    "n": 65
+   },
+   {
+    "w": "aloft",
+    "n": 63
+   },
+   {
+    "w": "spout",
+    "n": 61
+   },
+   {
+    "w": "seamen",
+    "n": 43
+   },
+   {
+    "w": "wondrous",
+    "n": 42
+   },
+   {
+    "w": "forecastle",
+    "n": 39
+   },
+   {
+    "w": "darted",
+    "n": 38
+   },
+   {
+    "w": "flukes",
+    "n": 37
+   },
+   {
+    "w": "blubber",
+    "n": 34
+   },
+   {
+    "w": "hammock",
+    "n": 33
+   },
+   {
+    "w": "harpoons",
+    "n": 32
+   },
+   {
+    "w": "planks",
+    "n": 31
+   },
+   {
+    "w": "hoisted",
+    "n": 30
+   },
+   {
+    "w": "leeward",
+    "n": 29
+   },
+   {
+    "w": "astern",
+    "n": 29
+   },
+   {
+    "w": "whiteness",
+    "n": 28
+   },
+   {
+    "w": "shipmates",
+    "n": 28
+   },
+   {
+    "w": "eyeing",
+    "n": 27
+   },
+   {
+    "w": "masts",
+    "n": 26
+   },
+   {
+    "w": "watery",
+    "n": 25
+   },
+   {
+    "w": "thyself",
+    "n": 24
+   },
+   {
+    "w": "scuttle",
+    "n": 24
+   },
+   {
+    "w": "perils",
+    "n": 24
+   },
+   {
+    "w": "lances",
+    "n": 23
+   },
+   {
+    "w": "gazing",
+    "n": 23
+   },
+   {
+    "w": "windward",
+    "n": 22
+   },
+   {
+    "w": "windlass",
+    "n": 22
+   },
+   {
+    "w": "dashed",
+    "n": 22
+   }
+  ]
+ }
+}
