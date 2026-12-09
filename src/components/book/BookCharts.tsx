@@ -312,7 +312,14 @@ export function SettingMap({ places: raw, land }: { places: { name: string; lat:
           <g key={p.name + i}>
             <title>{p.name}</title>
             <circle cx={xs[i]} cy={ys[i]} r={r * 1.5} fill="var(--accent)" stroke="var(--surface)" strokeWidth={2} vectorEffect="non-scaling-stroke" />
-            <text x={xs[i] + r * 2.3} y={ys[i] + r * 1.2} fontSize={r * 3.4} fill="var(--fg)" fontWeight={600} paintOrder="stroke" stroke="var(--surface)" strokeWidth={r * 0.9}>{p.name}</text>
+            {(() => {
+              const fs = r * 2.6;
+              const left = xs[i] + p.name.length * fs * 0.55 + r * 2.3 > x0 + w; // would run off the right edge
+              return (
+                <text x={left ? xs[i] - r * 2.3 : xs[i] + r * 2.3} y={ys[i] + fs * 0.35} textAnchor={left ? "end" : "start"} fontSize={fs}
+                  fill="var(--fg)" fontWeight={600} paintOrder="stroke" stroke="var(--surface)" strokeWidth={r * 0.8}>{p.name}</text>
+              );
+            })()}
           </g>
         ))}
       </svg>
