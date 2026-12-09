@@ -3,6 +3,8 @@ import type { Metadata } from "next";
 import { redirect } from "next/navigation";
 import { clubsOf, currentPerson, remindersOn } from "@/lib/members";
 import { RemindersToggle } from "./RemindersToggle";
+import { ClubEmailsToggle } from "./ClubEmailsToggle";
+import { clubEmailsOn } from "@/lib/club-email";
 import { AUDIENCE_LABEL } from "@/lib/clubs";
 import type { Audience } from "@/lib/types";
 import { AudienceIcon } from "@/components/ClubIcons";
@@ -22,7 +24,7 @@ export const metadata: Metadata = { title: "My book clubs", robots: { index: fal
 export default async function Me() {
   const me = await currentPerson();
   if (!me) redirect("/signin?next=/me");
-  const [clubs, reminders] = await Promise.all([clubsOf(me.id), remindersOn(me.id)]);
+  const [clubs, reminders, clubEmails] = await Promise.all([clubsOf(me.id), remindersOn(me.id), clubEmailsOn(me.id)]);
   const today = todayISO();
   const nexts = await Promise.all(
     clubs.map(async (club) => {
@@ -127,8 +129,9 @@ export default async function Me() {
       )}
 
       {clubs.length > 0 && (
-        <div className="card mt-10 p-5">
+        <div className="card mt-10 space-y-4 p-5">
           <RemindersToggle initial={reminders} />
+          <ClubEmailsToggle initial={clubEmails} />
         </div>
       )}
 

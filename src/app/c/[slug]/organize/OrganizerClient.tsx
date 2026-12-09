@@ -550,6 +550,16 @@ function Dashboard({ auth, view, setView }: { auth: Auth; view: OrganizerView; s
           <p className="mt-3 text-xs text-fg-muted">Anyone can see this page. To let people join and propose books, send the invite link under Members and invites.</p>
         </section>
         {recordable && <RecordCard auth={auth} view={view} m={recordable} tonight={Boolean(tonight)} />}
+        <section className="card p-5" aria-labelledby="emailclub">
+          <h2 id="emailclub" className="text-subheading">Email the club</h2>
+          <p className="mt-2 text-sm">
+            Write once and every member gets their own copy. Replies come to your inbox, not to everyone.
+          </p>
+          <Link href={`/c/${c.slug}/email`} className="btn-secondary mt-4">
+            Write an email
+          </Link>
+          {!view.me && <p className="mt-2 text-xs text-fg-muted">You&rsquo;ll sign in first, so replies know where to go.</p>}
+        </section>
         {view.next && (
           <section className="card p-5 sm:col-span-2" aria-labelledby="nextm">
             <h2 id="nextm" className="text-subheading">Next meeting: No. {view.next.number}</h2>

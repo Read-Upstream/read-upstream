@@ -173,9 +173,10 @@ type LocalDB = {
   ratings: RatingRow[];
   interest: (InterestInput & { id: string; created_at: string })[];
   // Member accounts (see members.ts). Optional so older local files still load.
-  people?: { id: string; email: string; name: string; password_hash: string; created_at: string; email_reminders?: boolean }[];
+  people?: { id: string; email: string; name: string; password_hash: string; created_at: string; email_reminders?: boolean; club_emails?: boolean }[];
   password_resets?: { token_hash: string; person_id: string; expires_at: string; used_at: string | null; created_at: string }[];
   reminder_log?: { meeting_id: string; person_id: string; kind: "two_days"; sent_at: string }[];
+  club_emails?: { id: string; chapter_id: string; sender_id: string | null; subject: string; body: string; recipients: number; sent_at: string }[];
   sessions?: { token_hash: string; person_id: string; expires_at: string }[];
   memberships?: { chapter_id: string; person_id: string; role: "organizer" | "member"; joined_at: string }[];
   proposals?: {
