@@ -27,10 +27,6 @@
   "rare_share": 0.0477,
   "distinctive": [
    {
-    "w": "humbug",
-    "n": 9
-   },
-   {
     "w": "exclaimed",
     "n": 13
    },
@@ -121,6 +117,10 @@
    {
     "w": "knees",
     "n": 8
+   },
+   {
+    "w": "pointed",
+    "n": 15
    }
   ],
   "words_to_know": [

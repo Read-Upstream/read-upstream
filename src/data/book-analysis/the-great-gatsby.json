@@ -31,10 +31,6 @@
     "n": 26
    },
    {
-    "w": "mckee",
-    "n": 15
-   },
-   {
     "w": "murmur",
     "n": 9
    },
@@ -121,16 +117,16 @@
    {
     "w": "unfamiliar",
     "n": 9
+   },
+   {
+    "w": "cried",
+    "n": 31
    }
   ],
   "words_to_know": [
    {
     "w": "inquired",
     "n": 26
-   },
-   {
-    "w": "mckee",
-    "n": 15
    },
    {
     "w": "glanced",
@@ -242,6 +238,10 @@
    },
    {
     "w": "lighted",
+    "n": 4
+   },
+   {
+    "w": "lawns",
     "n": 4
    }
   ]
