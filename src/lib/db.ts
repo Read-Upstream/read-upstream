@@ -23,6 +23,8 @@ type ChapterRow = Row<Chapter> & {
   invite_code?: string | null;
   who_can_invite?: "organizers" | "members" | null;
   book_picking?: "organizer" | "vote" | null;
+  mix?: import("./genres").Mix | null;
+  proposal_cap?: number | null;
   existing_club?: boolean | null;
   listed?: boolean | null;
   created_at?: string;
@@ -30,7 +32,7 @@ type ChapterRow = Row<Chapter> & {
 export type ChapterPatch = Partial<
   Pick<
     ChapterRow,
-    "name" | "place" | "schedule" | "meeting_time" | "criteria" | "format" | "ages" | "about" | "town" | "setup_done" | "invite_code" | "who_can_invite" | "founded" | "listed" | "book_picking"
+    "name" | "place" | "schedule" | "meeting_time" | "criteria" | "format" | "ages" | "about" | "town" | "setup_done" | "invite_code" | "who_can_invite" | "founded" | "listed" | "book_picking" | "mix" | "proposal_cap"
   >
 >;
 type MeetingExtras = "date_precision" | "club_rating" | "imported";
@@ -583,6 +585,9 @@ export type OrganizerView = {
   inviteCode: string;
   whoCanInvite: "organizers" | "members";
   bookPicking: "organizer" | "vote";
+  mix: import("./genres").Mix | null;
+  /** Max open proposals per member; null = no limit. */
+  proposalCap: number | null;
 };
 
 /** Private chapter fields for the members area (never sent to the public page). */
@@ -595,6 +600,9 @@ export async function chapterPrivate(slug: string) {
     inviteCode: c.invite_code ?? "",
     whoCanInvite: (c.who_can_invite ?? "organizers") as "organizers" | "members",
     bookPicking: (c.book_picking ?? "organizer") as "organizer" | "vote",
+    mix: c.mix ?? null,
+    proposalCap: c.proposal_cap === undefined ? 5 : c.proposal_cap,
+    listed: c.listed !== false,
     email: c.organizer_email ?? null,
     setupDone: c.setup_done !== false,
   };
@@ -618,6 +626,8 @@ export async function organizerViewFor(slug: string): Promise<OrganizerView | nu
     inviteCode: c.invite_code ?? "",
     whoCanInvite: c.who_can_invite ?? "organizers",
     bookPicking: c.book_picking ?? "organizer",
+    mix: c.mix ?? null,
+    proposalCap: c.proposal_cap === undefined ? 5 : c.proposal_cap,
   };
 }
 
