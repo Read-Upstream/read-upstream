@@ -33,7 +33,12 @@ export function Footer() {
           <p className="serif text-lg text-on-band">Read Upstream</p>
           <p>{SITE.mission}</p>
           <p>
-            A program of the {SITE.foundation}. No cost. Completely free. No ads, no affiliate links.{" "}
+            A free program of the {SITE.foundation}. Founded by{" "}
+            <Link href="/about#founder" className="text-on-band underline">{SITE.founder.name}</Link>. Supported by{" "}
+            <a href={SITE.supporters[0].url} className="text-on-band underline">{SITE.supporters[0].name}</a>.
+          </p>
+          <p>
+            No ads, no affiliate links.{" "}
             <a href={SITE.repo} className="text-on-band underline">Open source</a>: code under Apache-2.0, content under CC BY 4.0.
           </p>
           <p className="flex flex-wrap gap-x-4 gap-y-1">
