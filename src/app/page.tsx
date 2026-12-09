@@ -23,6 +23,8 @@ import { BookCarousel } from "@/components/BookCarousel";
 import { Cover } from "@/components/Cover";
 import { RecordDemo } from "@/components/RecordDemo";
 import { getChapters } from "@/lib/db";
+import type { ChapterWithMeetings } from "@/lib/types";
+import { todayISO } from "@/lib/dates";
 import { coverFromId, coverFromIsbn, cachedCover } from "@/lib/covers";
 import { UsMap, PIN_XY } from "@/components/UsMap";
 import { CLUBS, CENTRE, CLUB_READS, type ClubRead } from "@/data/club-reads";
@@ -39,7 +41,6 @@ type L = { id: string; name: string; by: string; audience: string; url?: string 
 const START_LABEL = "Start a book club with your community";
 const FIRST_CLUB = CLUBS[0];
 const YEARS_READING = new Date().getFullYear() - Number(FIRST_CLUB.founded.slice(-4));
-const CLUB_BOOK_COUNT = CLUB_READS.length + CENTRE.length;
 
 const SOURCE_ORDER: SourceKey[] = ["essay", "atus", "naep", "larb"];
 const ref = (k: SourceKey) => SOURCE_ORDER.indexOf(k) + 1;
@@ -202,9 +203,22 @@ function BookRow({ label, by, books, center, note }: { label: string; by?: strin
   );
 }
 
+/**
+ * Every book any club has read together and recorded: past meetings with a book, across all clubs,
+ * so the number grows with each club that joins. Until Man Book Club's history is on the site,
+ * its known record (src/data/club-reads.ts) stands in for it.
+ */
+function booksReadTogether(chapters: ChapterWithMeetings[]) {
+  const today = todayISO();
+  const recorded = chapters.reduce((n, c) => n + c.meetings.filter((m) => m.date < today && m.book_title).length, 0);
+  const mbcOnSite = chapters.some((c) => c.name.trim().toLowerCase() === CLUBS[0].name.toLowerCase());
+  return recorded + (mbcOnSite ? 0 : CLUB_READS.length);
+}
+
 export default async function Home() {
   const chapters = await getChapters().catch(() => []);
   const provo = chapters.find((c) => c.slug === "provo-dads") ?? null;
+  const bookCount = booksReadTogether(chapters);
   const lists = booksData.lists as L[];
   const books = booksData.books as B[];
   const aud = new Map(lists.map((l) => [l.id, l.audience]));
@@ -251,7 +265,7 @@ export default async function Home() {
             </p>
           </div>
           <div>
-            <p className="serif text-headline leading-none">{CLUB_BOOK_COUNT} books</p>
+            <p className="serif text-headline leading-none">{bookCount} books</p>
             <p className="mt-2 text-sm text-fg-muted">read together and recorded by our clubs, with ratings.</p>
           </div>
           <div>

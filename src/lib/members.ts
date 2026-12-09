@@ -271,7 +271,7 @@ async function openProposalsOnly(chapterId: string): Promise<Omit<Proposal, "vot
     const data = must(
       await db
         .from("proposals")
-        .select("id, title, author, cover_url, note, person_id, created_at, people(name)")
+        .select("id, title, author, cover_url, note, person_id, created_at, people!proposals_person_id_fkey(name)")
         .eq("chapter_id", chapterId)
         .eq("status", "open")
         .order("created_at", { ascending: false }),

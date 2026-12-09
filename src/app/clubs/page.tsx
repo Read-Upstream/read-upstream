@@ -72,7 +72,7 @@ export default async function ClubsPage() {
         raised are open to the others, so your next pick is never a guess.
       </p>
       <p className="mt-2 text-fg-muted">
-        {clubs.length} {clubs.length === 1 ? "club" : "clubs"} · {reads.length} books read together
+        {clubs.length} {clubs.length === 1 ? "club" : "clubs"} · {reads.length} {reads.length === 1 ? "book" : "books"} read together
       </p>
 
       <section className="mt-10" aria-labelledby="clubs">
