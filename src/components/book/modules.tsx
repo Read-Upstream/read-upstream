@@ -425,6 +425,19 @@ export function QuestionsModule({ ctx }: ModuleProps) {
   );
 }
 
+/** P14: shortlist this book against others and send the club a vote link. */
+export function ChooseModule({ ctx }: ModuleProps) {
+  return (
+    <div className="card flex flex-col gap-4 p-5 sm:flex-row sm:items-center sm:justify-between">
+      <div>
+        <h3 className="text-subheading">Help us choose</h3>
+        <p className="mt-1 text-fg-muted">Weighing this against other books? Put up to four side by side and send your club one link to vote.</p>
+      </div>
+      <Link href={`/books/choose?b=${ctx.b.slug}`} className="btn-secondary shrink-0">Compare and vote</Link>
+    </div>
+  );
+}
+
 /** P12: questions real clubs wrote on their meeting records for this book. */
 export function ClubQuestionsModule({ ctx }: ModuleProps) {
   const withQs = ctx.clubs.filter((c) => c.questions.length);

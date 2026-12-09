@@ -9,7 +9,7 @@
 import type { BookContext } from "@/lib/book-page";
 import type { ModuleSection } from "@/lib/book-modules";
 import {
-  AdaptationsModule, AuthorShelfModule, BookMapModule, ClubQuestionsModule, AwardsModule, CampsModule, CastModule, ClubsModule, ConsensusModule,
+  AdaptationsModule, AuthorShelfModule, BookMapModule, ChooseModule, ClubQuestionsModule, AwardsModule, CampsModule, CastModule, ClubsModule, ConsensusModule,
   DifficultyModule, FirstLineModule, FitModule, KidsNotesModule, MarathonModule, MoodArcModule, PresenceModule,
   QuestionsModule, SentenceModule, SettingMapModule, SimilarModule, TimelineModule, WhyModule, WordsModule,
   type ModuleProps,
@@ -64,6 +64,7 @@ export const SLOTS: Slot[] = [
   { id: "M16", section: "Inside the book", applies: (c) => (c.analysis?.cast?.nodes.length ?? 0) >= 3 && !!c.analysis?.chapters, Render: PresenceModule },
   { id: "M17", section: "Inside the book", applies: (c) => !!c.analysis, Render: WordsModule },
   { id: "M18", section: "What clubs thought", applies: () => true, Render: ClubsModule },
+  { id: "P14", section: "What clubs thought", applies: () => true, Render: ChooseModule },
 ];
 
 /** Default ranking, most useful to a club deciding first. */
@@ -84,10 +85,13 @@ export function rankingFor(ctx: BookContext) {
   return base;
 }
 
+/** Always up front, after the ranked twelve: the vote link is the page's call to action. */
+const ALWAYS = new Set(["P14"]);
+
 export function planPage(ctx: BookContext) {
   const byId = new Map(SLOTS.map((s) => [s.id, s]));
-  const applicable = rankingFor(ctx).map((id) => byId.get(id)!).filter((s) => s && s.applies(ctx));
-  const featured = new Set(applicable.slice(0, FEATURED).map((s) => s.id));
+  const applicable = [...rankingFor(ctx), ...ALWAYS].map((id) => byId.get(id)!).filter((s) => s && s.applies(ctx));
+  const featured = new Set([...applicable.filter((s) => !ALWAYS.has(s.id)).slice(0, FEATURED).map((s) => s.id), ...ALWAYS]);
   const inOrder = SLOTS.filter((s) => applicable.includes(s));
   return {
     featured: inOrder.filter((s) => featured.has(s.id)),
