@@ -125,8 +125,8 @@ export function CampsModule({ ctx }: ModuleProps) {
               <span className="text-sm">{c.on.length} of {c.lists.length}</span>
             </div>
             <div className="mt-1 flex gap-0.5" aria-hidden="true">
-              {c.lists.map((id) => (
-                <span key={id} className={`h-2 flex-1 rounded-sm ${c.on.includes(id) ? "bg-accent" : "bg-line"}`} />
+              {c.lists.map((id, i) => (
+                <span key={id} className={`h-2 flex-1 rounded-sm ${i < c.on.length ? "bg-accent" : "bg-line"}`} />
               ))}
             </div>
             {c.on.length > 0 && <p className="mt-1 text-sm text-fg-muted">{c.on.map((id) => LIST_SHORT[id] ?? id).join(" · ")}</p>}
