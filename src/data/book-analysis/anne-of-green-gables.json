@@ -19,6 +19,17 @@
   "long_sentence_share": 0.041,
   "syllables_per_word": 1.33
  },
+ "sentence_hist": [
+  0.1056,
+  0.2954,
+  0.2158,
+  0.1488,
+  0.0938,
+  0.0534,
+  0.0498,
+  0.0236,
+  0.0138
+ ],
  "dialogue_share": 0.47,
  "generated": "2026-12-09",
  "vocabulary": {
@@ -552,27 +563,7 @@
    "silent_min": 12
   }
  ],
- "meeting_splits": {
-  "2": [
-   18
-  ],
-  "3": [
-   13,
-   24
-  ],
-  "4": [
-   9,
-   18,
-   27
-  ],
-  "6": [
-   6,
-   13,
-   18,
-   24,
-   30
-  ]
- },
+ "first_line": "MRS.",
  "arc": {
   "points": [
    -0.5,
