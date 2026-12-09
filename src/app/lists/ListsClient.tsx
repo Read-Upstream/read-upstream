@@ -1,6 +1,6 @@
 "use client";
 
-import { useMemo, useState } from "react";
+import { useEffect, useMemo, useRef, useState } from "react";
 import data from "@/data/books.json";
 import { Cover } from "@/components/Cover";
 import { coverFromId, coverFromIsbn } from "@/lib/covers";
@@ -63,6 +63,7 @@ export function ListsClient() {
   const [who, setWho] = useState<"all" | "adults" | "kids">("all");
   const [q, setQ] = useState("");
   const [shown, setShown] = useState(PAGE);
+  const [open, setOpen] = useState<string | null>(null);
 
   const ranked = useMemo(() => {
     const query = q.trim().toLowerCase();
@@ -93,44 +94,9 @@ export function ListsClient() {
 
   return (
     <div className="mt-8">
-      <section aria-labelledby="choose" className="space-y-5">
+      <section aria-labelledby="choose">
         <h2 id="choose" className="sr-only">Choose lists</h2>
-        {GROUPS.map((g) => (
-          <div key={g.title}>
-            <div className="mb-2 flex items-baseline justify-between gap-3">
-              <h3 className="eyebrow">{g.title}</h3>
-              {g.ids.length > 1 && (
-                <span className="flex gap-3 text-sm">
-                  <button type="button" className="min-h-8 font-semibold underline" onClick={() => setGroup(g.ids, true)}>All on</button>
-                  <button type="button" className="min-h-8 font-semibold underline" onClick={() => setGroup(g.ids, false)}>All off</button>
-                </span>
-              )}
-            </div>
-            <div className="flex flex-wrap gap-2">
-              {g.ids.map((id) => {
-                const l = BY_ID.get(id)!;
-                const active = on.has(id);
-                return (
-                  <button
-                    key={id}
-                    type="button"
-                    aria-pressed={active}
-                    onClick={() => toggle(id)}
-                    className={`min-h-10 rounded-full border-[1.5px] px-3 py-1.5 text-left text-sm leading-tight ${
-                      active ? "border-ink bg-ink text-paper" : "border-stream bg-card text-ink"
-                    }`}
-                  >
-                    <span className="font-semibold">{l.name}</span>
-                    <span className={`hidden sm:inline ${active ? "text-paper" : "text-muted"}`}> · {l.by}</span>
-                  </button>
-                );
-              })}
-            </div>
-            {g.title === "Foundation" && BY_ID.get("21cpf")?.note && (
-              <p className="mt-2 max-w-3xl text-sm text-muted">{BY_ID.get("21cpf")!.note}</p>
-            )}
-          </div>
-        ))}
+        <ListPicker on={on} open={open} setOpen={setOpen} toggle={toggle} setGroup={setGroup} />
       </section>
 
       <div className="sticky top-0 z-10 -mx-4 mt-6 border-y border-rule bg-paper/95 px-4 py-3 backdrop-blur">
@@ -206,6 +172,104 @@ export function ListsClient() {
           ))}
         </ul>
       </section>
+    </div>
+  );
+}
+
+type PickerProps = {
+  on: Set<string>;
+  open: string | null;
+  setOpen: (v: string | null) => void;
+  toggle: (id: string) => void;
+  setGroup: (ids: string[], value: boolean) => void;
+};
+
+function ListPicker({ on, open, setOpen, toggle, setGroup }: PickerProps) {
+  const ref = useRef<HTMLDivElement>(null);
+
+  useEffect(() => {
+    if (!open) return;
+    const onDown = (e: PointerEvent) => {
+      if (ref.current && !ref.current.contains(e.target as Node)) setOpen(null);
+    };
+    const onKey = (e: KeyboardEvent) => {
+      if (e.key === "Escape") setOpen(null);
+    };
+    document.addEventListener("pointerdown", onDown);
+    document.addEventListener("keydown", onKey);
+    return () => {
+      document.removeEventListener("pointerdown", onDown);
+      document.removeEventListener("keydown", onKey);
+    };
+  }, [open, setOpen]);
+
+  return (
+    <div ref={ref} className="relative flex flex-wrap gap-2">
+      {GROUPS.map((g) => {
+        const count = g.ids.filter((id) => on.has(id)).length;
+        const isOpen = open === g.title;
+        const panelId = `lists-${g.title.replace(/\s+/g, "-").toLowerCase()}`;
+        const summary = count === g.ids.length ? (g.ids.length === 1 ? "on" : "all on") : count === 0 ? "off" : `${count} of ${g.ids.length}`;
+        return (
+          <div key={g.title} className="flex-auto sm:relative sm:flex-none">
+            <button
+              type="button"
+              aria-expanded={isOpen}
+              aria-controls={panelId}
+              onClick={() => setOpen(isOpen ? null : g.title)}
+              className={`flex min-h-11 w-full items-center gap-2 rounded-md border-[1.5px] px-3 text-sm ${
+                isOpen ? "border-ink bg-ink text-paper" : count > 0 ? "border-ink bg-card text-ink" : "border-stream bg-card text-muted"
+              }`}
+            >
+              <span className="font-semibold">{g.title}</span>
+              <span className={isOpen ? "text-paper" : "text-muted"}>{summary}</span>
+              <svg aria-hidden="true" viewBox="0 0 12 12" className={`ml-auto h-3 w-3 shrink-0 transition-transform ${isOpen ? "rotate-180" : ""}`}>
+                <path d="M2 4.5 6 8.5 10 4.5" fill="none" stroke="currentColor" strokeWidth="1.75" strokeLinecap="round" strokeLinejoin="round" />
+              </svg>
+            </button>
+            {isOpen && (
+              <div
+                id={panelId}
+                className="absolute left-0 right-0 z-30 mt-2 max-h-[70vh] overflow-y-auto rounded-lg border-[1.5px] border-ink bg-card shadow-lg sm:right-auto sm:w-[28rem]"
+              >
+                {g.ids.length > 1 && (
+                  <div className="sticky top-0 flex items-center justify-between gap-3 border-b border-rule bg-card px-4 py-2">
+                    <span className="eyebrow">{g.title}</span>
+                    <span className="flex gap-4 text-sm">
+                      <button type="button" className="min-h-9 font-semibold underline" onClick={() => setGroup(g.ids, true)}>All on</button>
+                      <button type="button" className="min-h-9 font-semibold underline" onClick={() => setGroup(g.ids, false)}>All off</button>
+                    </span>
+                  </div>
+                )}
+                <ul className="py-1">
+                  {g.ids.map((id) => {
+                    const l = BY_ID.get(id)!;
+                    return (
+                      <li key={id}>
+                        <label className="flex min-h-11 cursor-pointer items-start gap-3 px-4 py-2 hover:bg-paper">
+                          <input
+                            type="checkbox"
+                            checked={on.has(id)}
+                            onChange={() => toggle(id)}
+                            className="mt-0.5 h-5 w-5 shrink-0 accent-ink"
+                          />
+                          <span className="text-sm leading-snug">
+                            <span className="font-semibold">{l.name}</span>
+                            <span className="text-muted"> · {l.by}</span>
+                          </span>
+                        </label>
+                      </li>
+                    );
+                  })}
+                </ul>
+                {g.title === "Foundation" && BY_ID.get("21cpf")?.note && (
+                  <p className="border-t border-rule px-4 py-3 text-sm text-muted">{BY_ID.get("21cpf")!.note}</p>
+                )}
+              </div>
+            )}
+          </div>
+        );
+      })}
     </div>
   );
 }
