@@ -1,45 +1,46 @@
 /** Server-rendered SVG charts for book pages. Colours come from design tokens, so they follow dark mode and print. */
 
-/** How many books sit on each number of lists, with this book's column highlighted. */
+/** How many books sit on each number of lists (one row per list count, most lists at the top), with this book's row highlighted. */
 export function ConsensusChart({ histogram, mine }: { histogram: number[]; mine: number }) {
-  const cols = histogram.slice(1); // index 0 is empty
+  const rows = histogram.map((n, k) => ({ k, n })).slice(1).reverse(); // index 0 is empty
   const W = 440;
-  const H = 110;
-  const gap = 6;
-  const bw = (W - gap * (cols.length - 1)) / cols.length;
-  const max = Math.sqrt(Math.max(...cols));
+  const L = 64; // room for the y-axis labels
+  const R = 48; // room for the count after each bar
+  const rowH = 22;
+  const H = rows.length * rowH;
+  const max = Math.sqrt(Math.max(...rows.map((r) => r.n)));
+  const len = (n: number) => (n ? Math.max(3, (Math.sqrt(n) / max) * (W - L - R)) : 0);
   return (
     <figure>
-      <svg viewBox={`0 0 ${W} ${H + 40}`} className="w-full max-w-md" role="img" aria-label={`Books by number of lists. This book is on ${mine}.`}>
-        <line x1="0" x2={W} y1={H + 14} y2={H + 14} stroke="var(--line)" />
-        {cols.map((n, i) => {
-          const k = i + 1;
-          const h = n ? Math.max(3, (Math.sqrt(n) / max) * (H - 4)) : 0;
-          const x = i * (bw + gap);
-          const me = k === mine;
+      <svg viewBox={`0 0 ${W} ${H + 30}`} className="w-full max-w-md" role="img" aria-label={`Books by number of lists. This book is on ${mine}.`}>
+        <line x1={L} x2={L} y1={0} y2={H} stroke="var(--line-strong)" />
+        {rows.map((r, i) => {
+          const y = i * rowH;
+          const me = r.k === mine;
+          const w = len(r.n);
           return (
-            <g key={k}>
-              <title>{`${n.toLocaleString()} ${n === 1 ? "book is" : "books are"} on ${k} ${k === 1 ? "list" : "lists"}`}</title>
-              <rect x={x} y={0} width={bw} height={H + 14} fill="transparent" />
-              {h > 0 && (
+            <g key={r.k}>
+              <title>{`${r.n.toLocaleString()} ${r.n === 1 ? "book is" : "books are"} on ${r.k} ${r.k === 1 ? "list" : "lists"}`}</title>
+              <rect x={0} y={y} width={W} height={rowH} fill="transparent" />
+              <text x={L - 10} y={y + rowH / 2 + 4} textAnchor="end" fontSize="12" fill={me ? "var(--fg)" : "var(--fg-muted)"} fontWeight={me ? 700 : 400}>
+                {r.k}
+              </text>
+              {w > 0 && (
                 <path
-                  d={`M${x},${H + 14} V${H + 14 - h + 3} q0,-3 3,-3 H${x + bw - 3} q3,0 3,3 V${H + 14} Z`}
+                  d={`M${L},${y + 4} H${L + w - 3} q3,0 3,3 V${y + rowH - 7} q0,3 -3,3 H${L} Z`}
                   fill={me ? "var(--accent)" : "var(--line)"}
                 />
               )}
-              <text x={x + bw / 2} y={H + 30} textAnchor="middle" fontSize="12" fill={me ? "var(--fg)" : "var(--fg-muted)"} fontWeight={me ? 700 : 400}>
-                {k}
+              <text x={L + w + 6} y={y + rowH / 2 + 4} fontSize="11" fill={me ? "var(--fg)" : "var(--fg-muted)"} fontWeight={me ? 700 : 400}>
+                {r.n.toLocaleString()}
               </text>
-              {(me || k === 1) && (
-                <text x={x + bw / 2} y={H + 14 - h - 6} textAnchor="middle" fontSize="11" fill="var(--fg-muted)">
-                  {n.toLocaleString()}
-                </text>
-              )}
             </g>
           );
         })}
+        <text x={L - 10} y={H + 22} textAnchor="end" fontSize="11" fill="var(--fg-muted)">Lists</text>
+        <text x={L} y={H + 22} fontSize="11" fill="var(--fg-muted)">Number of books →</text>
       </svg>
-      <figcaption className="text-xs text-fg-muted">Number of books on 1, 2, 3 … of the 26 lists (square-root scale). Hover a column for its count.</figcaption>
+      <figcaption className="text-xs text-fg-muted">Each row: how many books are on that many of the 26 lists. Bar length uses a square-root scale so the small rows stay visible.</figcaption>
     </figure>
   );
 }

@@ -7,7 +7,6 @@ import Link from "next/link";
 import { Cover } from "@/components/Cover";
 import { Stars } from "@/components/Stars";
 import { CopyShare } from "@/components/CopyShare";
-import { ChapterPlan } from "@/components/book/ChapterPlan";
 import { CastNetwork, ConsensusChart, DifficultyDots, MoodArc } from "@/components/book/BookCharts";
 import { BOOKS, bookHref, coverFor, LIST_COUNT_HISTOGRAM, LIST_SHORT, LISTS, yearLabel } from "@/lib/books";
 import { difficultyRows, type BookContext } from "@/lib/book-page";
@@ -125,8 +124,8 @@ export function CampsModule({ ctx }: ModuleProps) {
               <span className="text-sm">{c.on.length} of {c.lists.length}</span>
             </div>
             <div className="mt-1 flex gap-0.5" aria-hidden="true">
-              {c.lists.map((id) => (
-                <span key={id} className={`h-2 flex-1 rounded-sm ${c.on.includes(id) ? "bg-accent" : "bg-line"}`} />
+              {c.lists.map((id, i) => (
+                <span key={id} className={`h-2 flex-1 rounded-sm ${i < c.on.length ? "bg-accent" : "bg-line"}`} />
               ))}
             </div>
             {c.on.length > 0 && <p className="mt-1 text-sm text-fg-muted">{c.on.map((id) => LIST_SHORT[id] ?? id).join(" · ")}</p>}
@@ -266,29 +265,22 @@ export function DifficultyModule({ ctx }: ModuleProps) {
 
 /* ---------- How to run it ---------- */
 
-export function MeetingPlanModule({ ctx }: ModuleProps) {
-  const an = ctx.analysis;
-  if (!an?.chapters || !an.meeting_splits) return null;
-  return <ChapterPlan chapters={an.chapters} splits={an.meeting_splits} initial={ctx.guide?.meetings.length ?? 3} />;
-}
-
 export function QuestionsModule({ ctx }: ModuleProps) {
   const g = ctx.guide;
   if (!g) return null;
   return (
     <div>
-      <Heading sub={`Grouped for a ${g.meetings.length}-meeting plan. Later questions give away the story.`}>Discussion questions</Heading>
-      <ol className="mt-4 grid gap-4 md:grid-cols-2">
-        {g.meetings.map((m, i) => (
-          <li key={m.chapters} className="card p-5">
-            <p className="eyebrow">Meeting {i + 1} · {m.chapters}</p>
-            <h4 className="mt-1 serif text-subheading">{m.title}</h4>
+      <Heading sub="For one meeting on the finished book. They talk about the whole story, ending included.">Discussion questions</Heading>
+      <div className="mt-4 grid items-start gap-4 md:grid-cols-2">
+        {g.discussion.map((grp) => (
+          <section key={grp.title} className="card p-5">
+            <h4 className="serif text-subheading">{grp.title}</h4>
             <ul className="mt-3 list-disc space-y-2 pl-5">
-              {m.questions.map((q) => <li key={q}>{q}</li>)}
+              {grp.questions.map((q) => <li key={q}>{q}</li>)}
             </ul>
-          </li>
+          </section>
         ))}
-      </ol>
+      </div>
     </div>
   );
 }
@@ -406,7 +398,7 @@ export function PresenceModule({ ctx }: ModuleProps) {
             </g>
           ))}
           {chapters.map((ch, c) =>
-            c === 0 || (c + 1) % 5 === 0 ? (
+            chapters.length <= 12 || c === 0 || (c + 1) % 5 === 0 ? (
               <text key={ch.n} x={L + c * cell + cell / 2} y={H - 4} textAnchor="middle" fontSize="11" fill="var(--fg-muted)">{ch.n}</text>
             ) : null,
           )}
@@ -543,7 +535,7 @@ export function AboutModule({ ctx }: ModuleProps) {
             <ul className="mt-2 space-y-1 text-sm">{g.credits.map((c) => <li key={c}>{c}</li>)}</ul>
             <h3 className="mt-6 text-subheading">Changelog</h3>
             <ul className="mt-2 space-y-1 text-sm">
-              {g.changelog.map((c) => <li key={c.version}><span className="font-semibold">{c.version}</span> · {c.date} · {c.note}</li>)}
+              {[...g.changelog].reverse().map((c) => <li key={c.version}><span className="font-semibold">{c.version}</span> · {c.date} · {c.note}</li>)}
             </ul>
           </>
         )}

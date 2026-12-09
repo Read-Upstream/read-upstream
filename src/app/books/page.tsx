@@ -7,7 +7,7 @@ import { BookSearch } from "./BookSearch";
 
 export const metadata: Metadata = {
   title: "Books for book clubs",
-  description: "A page for every book on the best-book lists: how many lists name it, how long and hard it is, a meeting plan, discussion questions and what other clubs thought.",
+  description: "A page for every book on the best-book lists: how many lists name it, how long and hard it is, discussion questions and what other clubs thought.",
 };
 
 export default function BooksPage() {
@@ -19,7 +19,7 @@ export default function BooksPage() {
       <h1 className="text-title">Books for book clubs</h1>
       <p className="mt-3 max-w-2xl text-lg">
         A page for each of the {BOOKS.length.toLocaleString()} books on the {LISTS.length} lists we track: who recommends it, how long and
-        how hard it is, how to split it across meetings, and what other clubs thought.
+        how hard it is, questions for your meeting, and what other clubs thought.
       </p>
 
       <div className="mt-8 max-w-xl">
@@ -28,7 +28,7 @@ export default function BooksPage() {
 
       <section className="mt-12" aria-labelledby="guided-h">
         <h2 id="guided-h" className="text-headline">With a club guide</h2>
-        <p className="mt-2 max-w-2xl text-fg-muted">Summary, kids notes, a meeting plan and discussion questions. Drafts until a club organizer reviews them.</p>
+        <p className="mt-2 max-w-2xl text-fg-muted">Summary, kids notes and discussion questions. Drafts until a club organizer reviews them.</p>
         <ul className="mt-5 grid grid-cols-2 gap-5 sm:grid-cols-3 lg:grid-cols-6">
           {guided.map((b) => (
             <li key={b!.id}>
