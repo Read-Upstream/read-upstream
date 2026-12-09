@@ -286,7 +286,14 @@ export function SentenceBands({ mine, other, otherLabel }: { mine: number[]; oth
 }
 
 /** P1: where the story happens, on a world map cropped to the places. Land: Natural Earth (public domain). */
-export function SettingMap({ places, land }: { places: { name: string; lat: number; lon: number }[]; land: string }) {
+export function SettingMap({ places: raw, land }: { places: { name: string; lat: number; lon: number }[]; land: string }) {
+  // Places within about two degrees of one already shown share its pin: "Prince Edward Island · Green Gables".
+  const places: { name: string; lat: number; lon: number }[] = [];
+  for (const p of raw) {
+    const near = places.find((q) => Math.hypot(q.lat - p.lat, q.lon - p.lon) < 2);
+    if (near) near.name = `${near.name} · ${p.name}`;
+    else places.push({ ...p });
+  }
   const xs = places.map((p) => p.lon + 180);
   const ys = places.map((p) => 90 - p.lat);
   const span = Math.max(36, (Math.max(...xs) - Math.min(...xs)) * 1.5, (Math.max(...ys) - Math.min(...ys)) * 2.4);
