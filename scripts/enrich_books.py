@@ -175,6 +175,26 @@ def wd_match_by_search(books: list[dict]) -> dict[int, str]:
     return found
 
 
+def resolve_editions(ids: list[str]) -> dict[str, str | None]:
+    """Editions and translations ("1984", Italian edition) map to their work via P629 "edition or translation of".
+    Returns {edition id: work id, or None when the edition names no work}."""
+    out: dict[str, str | None] = {}
+    for i in range(0, len(ids), 80):
+        values = " ".join("wd:" + x for x in ids[i : i + 80])
+        rows = sparql(f"""
+        SELECT ?item ?work WHERE {{
+          VALUES ?item {{ {values} }}
+          {{ ?item wdt:P31 wd:Q3331189 }} UNION {{ ?item wdt:P629 ?w0 }}
+          OPTIONAL {{ ?item wdt:P629 ?work }}
+        }}""")
+        for r in rows:
+            x = qid(r["item"])
+            w = qid(r["work"]) if r.get("work") else None
+            if x not in out or (w and not out[x]):
+                out[x] = w
+    return out
+
+
 # ---------- Wikidata facts ----------
 
 def wd_facts(ids: list[str]) -> dict[str, dict]:
@@ -222,6 +242,9 @@ def year_of(s: str | None) -> int | None:
     return int(m.group(1)) if m else None
 
 
+LISTLIKE = re.compile(r"\b(\d{2,3}|greatest|hits|century|all[- ]time|list|books of|best books|best novels|must read)\b", re.I)
+
+
 def tidy_wd(raw: dict) -> dict:
     out: dict = {}
     seen = set()
@@ -242,7 +265,8 @@ def tidy_wd(raw: dict) -> dict:
     awards = {}
     for r in raw.get("awards", []):
         name = r.get("awardLabel", "")
-        if not name or re.fullmatch(r"Q\d+", name):
+        # Skip list memberships recorded as awards ("Le Monde's 100 Books of the Century"): our lists cover those.
+        if not name or re.fullmatch(r"Q\d+", name) or LISTLIKE.search(name):
             continue
         awards.setdefault(name, {"name": name, "q": qid(r["award"]), "year": year_of(r.get("when"))})
     if awards:
@@ -377,6 +401,16 @@ def main(argv: list[str]) -> None:
     wd.update(wd_match_by_search(rest))
     for b in todo:
         cache[str(b["id"])] = wd.get(b["id"])
+    MATCHES.write_text(json.dumps({k: cache[k] for k in sorted(cache, key=int)}, indent=0) + "\n")
+    eds = resolve_editions(sorted(set(wd.values())))
+    for bid, q in list(wd.items()):
+        if q in eds:
+            if eds[q]:
+                wd[bid] = eds[q]
+            else:
+                wd.pop(bid)
+            cache[str(bid)] = wd.get(bid)
+    print(f"Editions resolved to works: {sum(1 for v in eds.values() if v)}; dropped: {sum(1 for v in eds.values() if not v)}", flush=True)
     MATCHES.write_text(json.dumps({k: cache[k] for k in sorted(cache, key=int)}, indent=0) + "\n")
     for k, v in overrides.items():
         if "wd" in v:
