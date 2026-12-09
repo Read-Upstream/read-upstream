@@ -8,6 +8,8 @@ Ordered list of what's next. Top item is next. Move items to `LOG.md` when done.
 4. Turn on branch protection on main (Jordan: see `FOR-JORDAN.md`).
 
 ## After launch
+- Bring Man Book Club in as a real club through /bring (paste the full history from Micah's sheet), then hand the organizer link to Micah via Jordan.
+- A public "send us your list" channel needs an email address in Jordan's name; until then Jordan collects lists personally and Claude imports them.
 - Marathons follow-ups: email organizers their link and families the final details (needs the email service); no-account "suggest a better split" form; get non-LDS ways to finish reviewed; New Testament pilot with a Salt Lake City church.
 - Email service in Jordan's name (e.g. Resend): password reset, meeting reminders, organizer link recovery.
 - Google and Apple sign-in.
