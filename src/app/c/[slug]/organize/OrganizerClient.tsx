@@ -528,6 +528,21 @@ function Dashboard({ auth, view, setView }: { auth: Auth; view: OrganizerView; s
           <p className="mt-3 text-xs text-fg-muted">Anyone can see this page. To let people join and propose books, send the invite link under Members and invites.</p>
         </section>
         {recordable && <RecordCard auth={auth} view={view} m={recordable} tonight={Boolean(tonight)} />}
+        {view.next && (
+          <section className="card p-5 sm:col-span-2" aria-labelledby="nextm">
+            <h2 id="nextm" className="text-subheading">Next meeting: No. {view.next.number}</h2>
+            <p className="mt-2">
+              {view.next.yes === 0 ? "No RSVPs yet." : `${view.next.yes} coming${view.next.people > view.next.yes ? ` (${view.next.people} people in all)` : ""}`}
+              {view.next.maybe > 0 ? ` · ${view.next.maybe} maybe` : ""}
+              {view.next.host ? ` · hosted by ${view.next.host}` : ""}
+            </p>
+            {view.next.missing.length > 0 && <p className="mt-1 text-sm font-semibold">Still needs {view.next.missing.join(", ")}.</p>}
+            <Link href={`/c/${c.slug}/m/${view.next.number}`} className="btn-secondary mt-4">
+              {view.me ? "RSVPs, host and questions" : "Open the meeting page"}
+            </Link>
+            {!view.me && <p className="mt-2 text-xs text-fg-muted">Sign in to set the host and see who&rsquo;s coming.</p>}
+          </section>
+        )}
       </div>
 
       <Meetings auth={auth} view={view} setView={setView} />

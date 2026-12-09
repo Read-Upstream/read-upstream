@@ -1,6 +1,7 @@
 import { getChapter } from "@/lib/db";
 import { parseTime } from "@/lib/clubs";
 import { SITE } from "@/lib/site";
+import { detailsFor } from "@/lib/meetings";
 
 export const dynamic = "force-dynamic";
 
@@ -13,8 +14,10 @@ export async function GET(_req: Request, ctx: RouteContext<"/c/[slug]/m/[number]
   const m = c?.meetings.find((x) => x.number === Number(number));
   if (!c || !m) return new Response("Not found", { status: 404 });
 
+  const d = (await detailsFor([m.id]))[m.id];
+  const place = d.place ?? c.place;
   const ymd = m.date.replace(/-/g, "");
-  const t = parseTime(c.meeting_time);
+  const t = parseTime(d.start_time ?? c.meeting_time);
   // Floating local time (no time zone): the meeting happens wherever the club is.
   let start: string, end: string;
   if (t) {
@@ -28,7 +31,7 @@ export async function GET(_req: Request, ctx: RouteContext<"/c/[slug]/m/[number]
     start = `DTSTART;VALUE=DATE:${ymd}`;
     end = `DTEND;VALUE=DATE:${next.toISOString().slice(0, 10).replace(/-/g, "")}`;
   }
-  const url = `${SITE.url}/c/${c.slug}`;
+  const url = `${SITE.url}/c/${c.slug}/m/${m.number}`;
   const summary = `${c.name}${m.book_title ? `: ${m.book_title}` : ""}`;
   const desc = [m.book_title ? `Reading ${m.book_title}${m.book_author ? ` by ${m.book_author}` : ""}.` : "Book to be chosen.", url].join("\n");
   const stamp = new Date().toISOString().replace(/[-:]/g, "").replace(/\.\d+/, "");
@@ -46,7 +49,7 @@ export async function GET(_req: Request, ctx: RouteContext<"/c/[slug]/m/[number]
     end,
     `SUMMARY:${esc(summary)}`,
     `DESCRIPTION:${esc(desc)}`,
-    c.place ? `LOCATION:${esc(c.place)}` : "",
+    place ? `LOCATION:${esc(place)}` : "",
     `URL:${url}`,
     "END:VEVENT",
     "END:VCALENDAR",

@@ -13,6 +13,8 @@ import { CopyShare } from "@/components/CopyShare";
 import { AudienceIcon, CalendarIcon, PinIcon, ShelfIcon } from "@/components/ClubIcons";
 import { AUDIENCE_LABEL, cityOf } from "@/lib/clubs";
 import { SITE } from "@/lib/site";
+import { detailsFor, headCount, myRsvps, rsvpsFor } from "@/lib/meetings";
+import Link from "next/link";
 import { meetingDateLabel, monthLabel } from "@/lib/history";
 
 export const dynamic = "force-dynamic";
@@ -47,6 +49,11 @@ export default async function ChapterPage({ params, searchParams }: PageProps<"/
   // Only offer the record once a meeting has happened (or is tonight).
   // Not for books pasted in from a club's old list.
   const recordable = tonight ?? (past[0] && !past[0].imported ? past[0] : null);
+  const nextDetails = next ? (await detailsFor([next.id]))[next.id] : null;
+  const nextRsvp =
+    next && me && member
+      ? await Promise.all([myRsvps(me.id, [next.id]), rsvpsFor(next.id)]).then(([mine, all]) => ({ mine: mine[next.id] ?? null, count: headCount(all) }))
+      : null;
   const city = c.town ? cityOf(c.town) : null;
   const where = [c.place, city && c.place?.includes(city) ? null : c.town].filter(Boolean).join(", ");
 
@@ -87,8 +94,23 @@ export default async function ChapterPage({ params, searchParams }: PageProps<"/
           <h2 id="next" className="mb-4 text-sm font-semibold">
             {tonight ? "Today" : "Next meeting"}
           </h2>
-          <MeetingHeader m={next} time={c.meeting_time} big />
+          <MeetingHeader m={next} time={nextDetails?.start_time ?? c.meeting_time} big />
+          {nextDetails?.place && nextDetails.place !== c.place && (
+            <p className="mt-3 flex items-center gap-2">
+              <PinIcon size={20} />
+              <span>{nextDetails.place}</span>
+            </p>
+          )}
+          {nextRsvp && (
+            <p className="mt-3 text-sm">
+              {nextRsvp.mine === "yes" ? "You're coming." : nextRsvp.mine === "maybe" ? "You said maybe." : nextRsvp.mine === "no" ? "You can't make it." : "You haven't answered yet."}
+              {nextRsvp.count.yes > 0 && <span className="text-fg-muted"> · {nextRsvp.count.yes} coming</span>}
+            </p>
+          )}
           <div className="mt-4 flex flex-wrap gap-2">
+            <Link href={`/c/${c.slug}/m/${next.number}`} className={member ? "btn-primary" : "btn-secondary"}>
+              {member ? "RSVP and questions" : "Meeting details"}
+            </Link>
             <a href={`/c/${c.slug}/m/${next.number}/calendar`} className="btn-secondary gap-2">
               <CalendarIcon size={20} />
               Add to calendar
@@ -207,7 +229,9 @@ export default async function ChapterPage({ params, searchParams }: PageProps<"/
               </li>
             ) : (
               <li key={m.id} id={`m${m.number}`} className="card scroll-mt-4 p-5">
-                <MeetingHeader m={m} />
+                <Link href={`/c/${c.slug}/m/${m.number}`} className="block no-underline text-fg hover:opacity-80">
+                  <MeetingHeader m={m} />
+                </Link>
                 <div className="mt-4 border-t border-line pt-4">
                   <MeetingRecord m={m} />
                 </div>
