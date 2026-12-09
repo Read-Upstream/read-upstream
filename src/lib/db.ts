@@ -25,6 +25,8 @@ type ChapterRow = Row<Chapter> & {
   book_picking?: "organizer" | "vote" | null;
   mix?: import("./genres").Mix | null;
   proposal_cap?: number | null;
+  auto_emails?: { announce?: boolean; recap?: boolean; welcome?: boolean } | null;
+  auto_sender_id?: string | null;
   existing_club?: boolean | null;
   listed?: boolean | null;
   created_at?: string;
@@ -32,7 +34,7 @@ type ChapterRow = Row<Chapter> & {
 export type ChapterPatch = Partial<
   Pick<
     ChapterRow,
-    "name" | "place" | "schedule" | "meeting_time" | "criteria" | "format" | "ages" | "about" | "town" | "setup_done" | "invite_code" | "who_can_invite" | "founded" | "listed" | "book_picking" | "mix" | "proposal_cap"
+    "name" | "place" | "schedule" | "meeting_time" | "criteria" | "format" | "ages" | "about" | "town" | "setup_done" | "invite_code" | "who_can_invite" | "founded" | "listed" | "book_picking" | "mix" | "proposal_cap" | "auto_emails" | "auto_sender_id"
   >
 >;
 type MeetingExtras = "date_precision" | "club_rating" | "imported";
@@ -176,7 +178,7 @@ type LocalDB = {
   people?: { id: string; email: string; name: string; password_hash: string; created_at: string; email_reminders?: boolean; club_emails?: boolean }[];
   password_resets?: { token_hash: string; person_id: string; expires_at: string; used_at: string | null; created_at: string }[];
   reminder_log?: { meeting_id: string; person_id: string; kind: "two_days"; sent_at: string }[];
-  club_emails?: { id: string; chapter_id: string; sender_id: string | null; subject: string; body: string; recipients: number; sent_at: string }[];
+  club_emails?: { id: string; chapter_id: string; sender_id: string | null; subject: string; body: string; recipients: number; sent_at: string; kind?: string; meeting_id?: string | null; to_person?: string | null }[];
   sessions?: { token_hash: string; person_id: string; expires_at: string }[];
   memberships?: { chapter_id: string; person_id: string; role: "organizer" | "member"; joined_at: string }[];
   proposals?: {

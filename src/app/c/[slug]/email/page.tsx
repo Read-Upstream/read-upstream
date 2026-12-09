@@ -3,10 +3,13 @@ import { notFound } from "next/navigation";
 import type { Metadata } from "next";
 import { getChapter } from "@/lib/db";
 import { currentPerson } from "@/lib/members";
-import { DAILY_CAP, canEmailClub, recentEmails, recipientsFor, sentToday } from "@/lib/club-email";
+import { DAILY_CAP, autoSettings, canEmailClub, recentEmails, recipientsFor, sentToday, templateData } from "@/lib/club-email";
+import { buildTemplate, pickerTemplates } from "@/lib/email-templates";
+import { membersOf, roleIn } from "@/lib/members";
 import { emailOn } from "@/lib/email";
 import { formatDate } from "@/lib/dates";
 import { EmailForm } from "./EmailForm";
+import { AutoEmails } from "./AutoEmails";
 
 export const dynamic = "force-dynamic";
 export const metadata: Metadata = { title: "Email the club", robots: { index: false } };
@@ -45,7 +48,22 @@ export default async function EmailClubPage({ params }: PageProps<"/c/[slug]/ema
     );
   }
 
-  const [{ on, off }, today, recent] = await Promise.all([recipientsFor(c.id, me.id), sentToday(c.id), recentEmails(c.id, 5)]);
+  const [{ on, off }, today, recent, data, role, auto, members] = await Promise.all([
+    recipientsFor(c.id, me.id),
+    sentToday(c.id),
+    recentEmails(c.id, 5),
+    templateData(c, me),
+    roleIn(c.id, me.id),
+    autoSettings(c.slug),
+    membersOf(c.id),
+  ]);
+  const templates = pickerTemplates(data);
+  const autoFrom = members.find((m) => m.id === auto.senderId && m.role === "organizer")?.name ?? null;
+  const previews = {
+    announce: buildTemplate(data.voting ? "picked" : "announce", data),
+    recap: buildTemplate("recap", data),
+    welcome: buildTemplate("welcome", { ...data, member: "Sam" }),
+  };
   return (
     <div className="mx-auto max-w-2xl px-4 py-10">
       {back}
@@ -63,6 +81,18 @@ export default async function EmailClubPage({ params }: PageProps<"/c/[slug]/ema
           off={off}
           left={Math.max(0, DAILY_CAP - today)}
           cap={DAILY_CAP}
+          templates={templates}
+        />
+      )}
+      {role === "organizer" && (
+        <AutoEmails
+          slug={c.slug}
+          initial={auto.auto}
+          from={autoFrom}
+          me={me.name}
+          voting={data.voting}
+          previews={previews}
+          on={emailOn()}
         />
       )}
       {recent.length > 0 && (

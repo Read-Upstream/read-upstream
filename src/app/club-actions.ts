@@ -1,5 +1,8 @@
 "use server";
 
+import { after } from "next/server";
+import { autoAnnounce } from "@/lib/club-email";
+
 import { headers } from "next/headers";
 import { createHash } from "crypto";
 import { randomBytes } from "crypto";
@@ -213,6 +216,7 @@ export async function saveMeetingAction(a: Auth, input: MeetingInput): Promise<R
       ? { book_title: existing.book_title, book_author: author ?? existing.book_author, book_cover_url: existing.book_cover_url }
       : await resolveBook(title, author);
   await saveMeeting(v.chapter.id, { number, date: input.date, ...book });
+  if (book.book_title && book.book_title !== existing?.book_title) after(() => autoAnnounce(v.chapter.slug).catch((e) => console.error("autoAnnounce", e)));
   return refreshed(a);
 }
 
@@ -408,6 +412,7 @@ export async function pickProposal(a: Auth, proposalId: string, newDate?: string
     });
   }
   await setProposalStatus(p.id, "picked");
+  after(() => autoAnnounce(v.chapter.slug).catch((e) => console.error("autoAnnounce", e)));
   return refreshed(a);
 }
 
