@@ -16,7 +16,7 @@ export async function generateMetadata({ params }: PageProps<"/marathons/[id]">)
   if (!m) return {};
   return {
     title: `${m.title}: read-aloud marathon`,
-    description: `Read ${m.title} aloud together, cover to cover. Chunks with done-by times, a pacing calculator, a printable wall chart and a role sheet. Free.`,
+    description: `Read ${m.title} aloud together, cover to cover. Chunks with done-by times, a pacing calculator and a printable wall chart. Free.`,
   };
 }
 
@@ -55,7 +55,6 @@ export default async function MarathonPage({ params }: PageProps<"/marathons/[id
 
       <div className="mt-6 flex flex-wrap gap-3 print:hidden">
         <Link href={`/marathons/invite?book=${m.id}`} className="btn-primary">Invite people</Link>
-        <Link href={`/marathons/${m.id}/roles`} className="btn-secondary">Make a role sheet</Link>
         <Link href="/marathons#playbook" className="btn-secondary">Read the playbook</Link>
       </div>
 
@@ -83,9 +82,6 @@ export default async function MarathonPage({ params }: PageProps<"/marathons/[id
         <h2 id="finish-h" className="text-heading">Finishing together</h2>
         <p className="mt-2">
           <strong>{m.finish.passage}.</strong> {m.finish.note}
-        </p>
-        <p className="mt-2">
-          <Link href="/marathons#finish" className="link">More ways to finish</Link>
         </p>
       </section>
 

@@ -5,13 +5,6 @@ import { useState, useTransition } from "react";
 import { replyToMarathon, type ReplyState } from "@/app/marathon-actions";
 import { HELPS, dateLabel } from "@/lib/marathon-event-types";
 
-const STRENGTH = [
-  [1, "Just starting"],
-  [2, "Getting there"],
-  [3, "Steady"],
-  [4, "Strong"],
-  [5, "Very strong"],
-] as const;
 
 export function ReplyForm({ slug, dates, days, final, host }: { slug: string; dates: string[]; days: number; final: boolean; host: string }) {
   const [state, setState] = useState<ReplyState>({ status: "idle", message: "" });
@@ -79,18 +72,11 @@ export function ReplyForm({ slug, dates, days, final, host }: { slug: string; da
 
       <fieldset>
         <legend className="label">Kids coming</legend>
-        <p className="mb-2 text-sm text-fg-muted">
-          First names only. How strong a reader each one is helps {host} give the hardest passages to confident readers, so nobody gets stuck.
-        </p>
+        <p className="mb-2 text-sm text-fg-muted">First names only.</p>
         <ul className="space-y-2">
           {Array.from({ length: kids }, (_, i) => (
-            <li key={i} className="grid grid-cols-[1fr_9rem] gap-2">
-              <input name="kidName" aria-label={`Kid ${i + 1} first name`} placeholder={`First name`} className="field" />
-              <select name="kidStrength" aria-label={`Kid ${i + 1} reading`} defaultValue={3} className="field">
-                {STRENGTH.map(([v, l]) => (
-                  <option key={v} value={v}>{l}</option>
-                ))}
-              </select>
+            <li key={i}>
+              <input name="kidName" aria-label={`Kid ${i + 1} first name`} placeholder="First name" className="field" />
             </li>
           ))}
         </ul>

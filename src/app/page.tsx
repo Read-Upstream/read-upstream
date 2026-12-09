@@ -500,8 +500,7 @@ export default async function Home() {
             <h2 id="marathons-h" className="mt-1 text-headline">Read a whole book aloud, together</h2>
             <p className="mt-2 max-w-2xl">
               The lists help you choose what to read. A read-aloud marathon is how you read one thing all the way through: a group, one
-              voice at a time, cover to cover in a day or a weekend. Plans with done-by times, a pacing calculator and role sheets,
-              starting with scripture.
+              voice at a time, cover to cover in a day or a weekend. Plans with done-by times, a pacing calculator and invites.
             </p>
           </div>
           <Link href="/marathons" className="btn-secondary justify-self-start sm:justify-self-end">See the marathons</Link>
