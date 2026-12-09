@@ -26,6 +26,10 @@ export default function MarathonsPage() {
         The <Link href="/lists" className="font-semibold text-ink underline">book lists</Link> help you choose what to read next. A
         marathon is how you read one thing all the way through, together. Families, youth groups, book clubs and Scout troops can all run one.
       </p>
+      <div className="mt-6 flex flex-wrap gap-3">
+        <Link href="/marathons/invite" className="btn-primary">Plan one and invite people</Link>
+        <a href="#playbook" className="btn-secondary">Read the playbook</a>
+      </div>
 
       {SHELVES.map((s) => (
         <section key={s.title} className="mt-10" aria-labelledby={`shelf-${s.title}`}>
@@ -74,10 +78,11 @@ export default function MarathonsPage() {
 
       <section className="mt-14" aria-labelledby="tools-h">
         <h2 id="tools-h" className="text-3xl">The free tools</h2>
-        <ul className="mt-4 grid gap-4 sm:grid-cols-3">
+        <ul className="mt-4 grid gap-4 sm:grid-cols-2">
           {[
             ["Done-by wall chart", "Every book comes cut into chunks sized for the text: slow for dense poetry, fast for battle stories. Each gets a done-by time you can print for the wall."],
             ["Pacing calculator", "Enter your start, end and breaks and the chart stretches or squeezes to fit. Behind on the day? Re-plan from the chunk you're on."],
+            ["Invite and headcount", "Make an invite page with date options, place, overnight plans and chaperones. Families reply in a minute; you see who can come and pick the date."],
             ["Role sheet", "Type in your readers and how strong each one is. It hands out turns one voice at a time and gives the hard sections to your strongest readers. Names stay on your device."],
           ].map(([t, d]) => (
             <li key={t} className="card p-5">

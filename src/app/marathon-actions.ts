@@ -1,0 +1,154 @@
+"use server";
+
+import { headers } from "next/headers";
+import { createHash } from "crypto";
+import { slugify } from "@/lib/clubs";
+import { getMarathon } from "@/lib/marathons";
+import { isValidISODate } from "@/lib/dates";
+import {
+  addResponse,
+  createEvent,
+  organizerEvent,
+  removeResponse,
+  updateEvent,
+  type OrganizerEvent,
+} from "@/lib/marathon-events";
+import { HELPS, type Answer, type EventDetails, type EventPrivate, type Help } from "@/lib/marathon-event-types";
+
+const clean = (v: unknown, len: number) => String(v ?? "").trim().replace(/\s+/g, " ").slice(0, len);
+const cleanBlock = (v: unknown, len: number) => String(v ?? "").replace(/\r/g, "").trim().slice(0, len);
+const lines = (v: unknown, max: number, len: number) =>
+  String(v ?? "")
+    .split("\n")
+    .map((x) => clean(x, len))
+    .filter(Boolean)
+    .slice(0, max);
+const TIME = /^([01]\d|2[0-4]):[0-5]\d$/;
+const EMAIL = /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/;
+
+async function ipHash() {
+  const h = await headers();
+  const ip = (h.get("x-forwarded-for") ?? "").split(",")[0].trim() || "local";
+  return createHash("sha256").update(ip + "read-upstream").digest("hex").slice(0, 32);
+}
+
+export type EventFormState = { status: "idle" | "error"; message: string; field?: string } | { status: "ok"; slug: string; key: string };
+
+function parseEvent(form: FormData): { details: EventDetails; priv: EventPrivate } | { field: string; message: string } {
+  const m = getMarathon(String(form.get("marathonId") ?? ""));
+  if (!m) return { field: "marathonId", message: "Choose a book." };
+  const preset = m.presets.find((p) => p.id === form.get("presetId")) ?? m.presets[0];
+  const group = clean(form.get("group"), 80);
+  const host = clean(form.get("host"), 40);
+  const dates = Array.from(new Set(form.getAll("date").map((d) => String(d)).filter((d) => isValidISODate(d)))).sort().slice(0, 4);
+  const days = preset.days.map((d, i) => ({
+    label: clean(form.get(`day${i}label`), 20) || d.label,
+    start: TIME.test(String(form.get(`day${i}start`))) ? String(form.get(`day${i}start`)) : d.start,
+    end: TIME.test(String(form.get(`day${i}end`))) ? String(form.get(`day${i}end`)) : d.end,
+  }));
+  const formsUrl = clean(form.get("formsUrl"), 300);
+  const email = clean(form.get("email"), 254).toLowerCase();
+  const replyBy = String(form.get("replyBy") ?? "");
+
+  if (group.length < 2) return { field: "group", message: "Add your group's name, like “Maple Grove Youth Group”." };
+  if (host.length < 1) return { field: "host", message: "Add your first name so families know who's organizing." };
+  if (dates.length === 0) return { field: "dates", message: "Add at least one date option." };
+  if (clean(form.get("town"), 80).length < 2) return { field: "town", message: "Add the town, like “Provo, Utah”." };
+  if (formsUrl && !/^https:\/\/\S+$/.test(formsUrl)) return { field: "formsUrl", message: "The forms link should start with https://" };
+  if (email && !EMAIL.test(email)) return { field: "email", message: "Please check your email address." };
+
+  return {
+    details: {
+      marathonId: m.id,
+      presetId: preset.id,
+      group,
+      host,
+      audience: clean(form.get("audience"), 120),
+      dates,
+      days,
+      placeName: clean(form.get("placeName"), 100),
+      town: clean(form.get("town"), 80),
+      overnight: form.get("overnight") === "yes",
+      sleeping: cleanBlock(form.get("sleeping"), 500),
+      chaperones: lines(form.get("chaperones"), 12, 60),
+      food: cleanBlock(form.get("food"), 400),
+      cost: clean(form.get("cost"), 120),
+      bring: cleanBlock(form.get("bring"), 400),
+      rules: cleanBlock(form.get("rules"), 500),
+      formsUrl,
+      replyBy: isValidISODate(replyBy) ? replyBy : "",
+      note: cleanBlock(form.get("note"), 800),
+    },
+    priv: { address: clean(form.get("address"), 200), email },
+  };
+}
+
+export async function createMarathonEvent(_prev: EventFormState, form: FormData): Promise<EventFormState> {
+  if (clean(form.get("website"), 100)) return { status: "error", message: "Something went wrong. Please try again." };
+  const p = parseEvent(form);
+  if ("field" in p) return { status: "error", ...p };
+  const base = `${slugify(p.details.group).slice(0, 40) || "group"}-${p.details.marathonId}`.replace(/-+$/g, "");
+  const r = await createEvent({ baseSlug: base, details: p.details, priv: p.priv, ipHash: await ipHash() });
+  if (r === "rate_limited") return { status: "error", message: "That's a lot of new marathons from here today. Please try again tomorrow." };
+  return { status: "ok", slug: r.slug, key: r.key };
+}
+
+export async function saveMarathonEvent(slug: string, key: string, form: FormData): Promise<EventFormState> {
+  const p = parseEvent(form);
+  if ("field" in p) return { status: "error", ...p };
+  const ok = await updateEvent(slug, key, { details: p.details, priv: p.priv });
+  return ok ? { status: "ok", slug, key } : { status: "error", message: "That organizer link didn't work." };
+}
+
+export async function getOrganizerEvent(slug: string, key: string): Promise<OrganizerEvent | null> {
+  return organizerEvent(slug, key);
+}
+
+export async function setFinalDate(slug: string, key: string, date: string | null): Promise<OrganizerEvent | null> {
+  const ev = await organizerEvent(slug, key);
+  if (!ev) return null;
+  if (date !== null && !ev.details.dates.includes(date)) return ev;
+  await updateEvent(slug, key, { finalDate: date });
+  return organizerEvent(slug, key);
+}
+
+export async function deleteReply(slug: string, key: string, id: string): Promise<OrganizerEvent | null> {
+  await removeResponse(slug, key, id);
+  return organizerEvent(slug, key);
+}
+
+export type ReplyState = { status: "idle" | "error"; message: string; field?: string } | { status: "ok"; name: string };
+
+export async function replyToMarathon(_prev: ReplyState, form: FormData): Promise<ReplyState> {
+  if (clean(form.get("website"), 100)) return { status: "error", message: "Something went wrong. Please try again." };
+  const slug = String(form.get("slug") ?? "");
+  const name = clean(form.get("name"), 80);
+  const contact = clean(form.get("contact"), 254);
+  const adults = Math.max(0, Math.min(20, Number(form.get("adults")) || 0));
+  const kids = form
+    .getAll("kidName")
+    .map((n, i) => ({ name: clean(n, 40), strength: Math.max(1, Math.min(5, Number(form.getAll("kidStrength")[i]) || 3)) }))
+    .filter((k) => k.name)
+    .slice(0, 12);
+  const dates: Record<string, Answer> = {};
+  for (const [k, v] of form.entries()) {
+    if (k.startsWith("ans:") && isValidISODate(k.slice(4)) && (v === "yes" || v === "maybe" || v === "no")) dates[k.slice(4)] = v;
+  }
+  const allowed = new Set<string>(HELPS.map(([h]) => h));
+  const helps = form.getAll("help").map(String).filter((h): h is Help => allowed.has(h));
+
+  if (name.length < 1) return { status: "error", field: "name", message: "Add your name." };
+  if (contact.length < 3) return { status: "error", field: "contact", message: "Add an email or phone number so the organizer can send final details." };
+  if (form.get("adult") !== "yes")
+    return { status: "error", field: "adult", message: "Replies come from a parent or another adult. Tick the box to confirm that's you." };
+  if (adults + kids.length === 0) return { status: "error", field: "kids", message: "Add at least one person who's coming." };
+
+  const r = await addResponse(
+    slug,
+    { name, contact, adults, kids, dates, helps, foodNeeds: clean(form.get("foodNeeds"), 200) || null, note: cleanBlock(form.get("note"), 500) || null },
+    await ipHash(),
+  );
+  if (r === "missing") return { status: "error", message: "This marathon isn't open any more." };
+  if (r === "rate_limited") return { status: "error", message: "That's a lot of replies from here. Please try again later." };
+  return { status: "ok", name };
+}

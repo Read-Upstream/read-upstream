@@ -53,7 +53,8 @@ export default async function MarathonPage({ params }: PageProps<"/marathons/[id
       </dl>
 
       <div className="mt-6 flex flex-wrap gap-3 print:hidden">
-        <Link href={`/marathons/${m.id}/roles`} className="btn-primary">Make a role sheet</Link>
+        <Link href={`/marathons/invite?book=${m.id}`} className="btn-primary">Invite people</Link>
+        <Link href={`/marathons/${m.id}/roles`} className="btn-secondary">Make a role sheet</Link>
         <Link href="/marathons#playbook" className="btn-secondary">Read the playbook</Link>
       </div>
 

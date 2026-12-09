@@ -1,0 +1,226 @@
+import "server-only";
+import { promises as fs } from "fs";
+import path from "path";
+import { randomBytes, randomUUID } from "crypto";
+import { hashKey, keyMatches, serviceClient } from "./db";
+import type { Answer, EventDetails, EventPrivate, Help, PublicEvent, Response } from "./marathon-event-types";
+
+/**
+ * Marathon invites. Supabase on Vercel (tables from migration 0005); locally, with
+ * no Supabase keys, a JSON file in .data/ so the site runs with zero setup.
+ */
+
+type EventRow = {
+  id: string;
+  slug: string;
+  marathon_id: string;
+  details: EventDetails;
+  private: EventPrivate;
+  final_date: string | null;
+  organizer_key_hash: string;
+  creator_ip_hash: string | null;
+  created_at: string;
+};
+type ResponseRow = {
+  id: string;
+  event_id: string;
+  name: string;
+  contact: string;
+  adults: number;
+  kids: { name: string; strength: number }[];
+  dates: Record<string, Answer>;
+  helps: Help[];
+  food_needs: string | null;
+  note: string | null;
+  ip_hash: string | null;
+  created_at: string;
+};
+type Local = { events: EventRow[]; responses: ResponseRow[] };
+
+const LOCAL_PATH = path.join(process.cwd(), ".data", "marathon-events.json");
+async function loadLocal(): Promise<Local> {
+  try {
+    return JSON.parse(await fs.readFile(LOCAL_PATH, "utf8"));
+  } catch {
+    return { events: [], responses: [] };
+  }
+}
+let chain: Promise<unknown> = Promise.resolve();
+function mutateLocal<T>(fn: (l: Local) => T): Promise<T> {
+  const next = chain.then(async () => {
+    const l = await loadLocal();
+    const r = fn(l);
+    await fs.mkdir(path.dirname(LOCAL_PATH), { recursive: true });
+    await fs.writeFile(LOCAL_PATH, JSON.stringify(l, null, 2));
+    return r;
+  });
+  chain = next.catch(() => {});
+  return next;
+}
+
+function must<T>(res: { data: T | null; error: { message: string } | null }): T {
+  if (res.error) throw new Error(res.error.message);
+  return res.data as T;
+}
+
+async function eventBySlug(slug: string): Promise<EventRow | null> {
+  const db = serviceClient();
+  if (db) return must(await db.from("marathon_events").select("*").eq("slug", slug).maybeSingle());
+  return (await loadLocal()).events.find((e) => e.slug === slug) ?? null;
+}
+
+function toPublic(e: EventRow): PublicEvent {
+  return {
+    slug: e.slug,
+    details: e.details,
+    finalDate: e.final_date,
+    address: e.final_date ? e.private.address || null : null,
+    createdAt: e.created_at,
+  };
+}
+
+function toResponse(r: ResponseRow): Response {
+  return {
+    id: r.id,
+    name: r.name,
+    contact: r.contact,
+    adults: r.adults,
+    kids: r.kids ?? [],
+    dates: r.dates ?? {},
+    helps: r.helps ?? [],
+    foodNeeds: r.food_needs,
+    note: r.note,
+    createdAt: r.created_at,
+  };
+}
+
+export async function getEvent(slug: string): Promise<PublicEvent | null> {
+  const e = await eventBySlug(slug);
+  return e ? toPublic(e) : null;
+}
+
+export const MAX_EVENTS_PER_DAY = 5;
+
+export async function createEvent(input: {
+  baseSlug: string;
+  details: EventDetails;
+  priv: EventPrivate;
+  ipHash: string;
+}): Promise<{ slug: string; key: string } | "rate_limited"> {
+  const db = serviceClient();
+  const since = new Date(Date.now() - 24 * 3600 * 1000).toISOString();
+  if (db) {
+    const { count } = await db
+      .from("marathon_events")
+      .select("id", { count: "exact", head: true })
+      .eq("creator_ip_hash", input.ipHash)
+      .gte("created_at", since);
+    if ((count ?? 0) >= MAX_EVENTS_PER_DAY) return "rate_limited";
+  }
+  const key = randomBytes(12).toString("base64url");
+  for (let i = 1; i <= 50; i++) {
+    const slug = i === 1 ? input.baseSlug : `${input.baseSlug}-${i}`;
+    const row = {
+      slug,
+      marathon_id: input.details.marathonId,
+      details: input.details,
+      private: input.priv,
+      final_date: null,
+      organizer_key_hash: hashKey(key),
+      creator_ip_hash: input.ipHash,
+    };
+    if (db) {
+      const { error } = await db.from("marathon_events").insert(row);
+      if (error?.code === "23505") continue;
+      if (error) throw new Error(error.message);
+      return { slug, key };
+    }
+    const ok = await mutateLocal((l) => {
+      if (l.events.some((e) => e.slug === slug)) return false;
+      l.events.push({ ...row, id: randomUUID(), created_at: new Date().toISOString() });
+      return true;
+    });
+    if (ok) return { slug, key };
+  }
+  throw new Error("Could not find a free address for this marathon.");
+}
+
+export type OrganizerEvent = PublicEvent & { priv: EventPrivate; responses: Response[] };
+
+/** The event with its private parts and replies, if the organizer key is right. */
+export async function organizerEvent(slug: string, key: string): Promise<OrganizerEvent | null> {
+  const e = await eventBySlug(slug);
+  if (!e || !keyMatches(e, key)) return null;
+  const db = serviceClient();
+  const rows: ResponseRow[] = db
+    ? must(await db.from("marathon_responses").select("*").eq("event_id", e.id).order("created_at"))
+    : (await loadLocal()).responses.filter((r) => r.event_id === e.id);
+  return { ...toPublic(e), address: e.private.address || null, priv: e.private, responses: rows.map(toResponse) };
+}
+
+export async function updateEvent(
+  slug: string,
+  key: string,
+  patch: { details?: EventDetails; priv?: EventPrivate; finalDate?: string | null },
+): Promise<boolean> {
+  const e = await eventBySlug(slug);
+  if (!e || !keyMatches(e, key)) return false;
+  const row: Partial<EventRow> & { updated_at?: string } = {};
+  if (patch.details) row.details = patch.details;
+  if (patch.priv) row.private = patch.priv;
+  if (patch.finalDate !== undefined) row.final_date = patch.finalDate;
+  const db = serviceClient();
+  if (db) {
+    must(await db.from("marathon_events").update({ ...row, updated_at: new Date().toISOString() }).eq("id", e.id));
+  } else {
+    await mutateLocal((l) => {
+      const x = l.events.find((y) => y.id === e.id);
+      if (x) Object.assign(x, row);
+    });
+  }
+  return true;
+}
+
+export type NewResponse = Omit<Response, "id" | "createdAt">;
+
+export async function addResponse(slug: string, r: NewResponse, ipHash: string): Promise<"ok" | "missing" | "rate_limited"> {
+  const e = await eventBySlug(slug);
+  if (!e) return "missing";
+  const row = {
+    event_id: e.id,
+    name: r.name,
+    contact: r.contact,
+    adults: r.adults,
+    kids: r.kids,
+    dates: r.dates,
+    helps: r.helps,
+    food_needs: r.foodNeeds,
+    note: r.note,
+    ip_hash: ipHash,
+  };
+  const db = serviceClient();
+  if (db) {
+    const since = new Date(Date.now() - 3600 * 1000).toISOString();
+    const { count } = await db
+      .from("marathon_responses")
+      .select("id", { count: "exact", head: true })
+      .eq("ip_hash", ipHash)
+      .gte("created_at", since);
+    if ((count ?? 0) >= 20) return "rate_limited";
+    must(await db.from("marathon_responses").insert(row));
+    return "ok";
+  }
+  await mutateLocal((l) => {
+    l.responses.push({ ...row, id: randomUUID(), created_at: new Date().toISOString() });
+  });
+  return "ok";
+}
+
+export async function removeResponse(slug: string, key: string, id: string): Promise<boolean> {
+  const e = await eventBySlug(slug);
+  if (!e || !keyMatches(e, key)) return false;
+  const db = serviceClient();
+  if (db) must(await db.from("marathon_responses").delete().eq("id", id).eq("event_id", e.id));
+  else await mutateLocal((l) => void (l.responses = l.responses.filter((r) => !(r.id === id && r.event_id === e.id))));
+  return true;
+}
