@@ -8,7 +8,6 @@ end at a unit break.
 Download these into one folder first (all public domain):
   en_kjv.json                github.com/thiagobodruk/bible (json/en_kjv.json)
   book-of-mormon.json        github.com/bcbooks/scriptures-json
-  doctrine-and-covenants.json github.com/bcbooks/scriptures-json
   46.txt                     Project Gutenberg 46, A Christmas Carol (via GITenberg)
   120.txt                    Project Gutenberg 120, Treasure Island (via GITenberg)
   1728.txt                   Project Gutenberg 1728, The Odyssey, Butcher & Lang (via GITenberg)
@@ -69,10 +68,6 @@ def main(d):
     bom = json.load(open(os.path.join(d, "book-of-mormon.json"), encoding="utf-8"))
     write({"id": "book-of-mormon", "name": "The Book of Mormon", "source": "https://github.com/bcbooks/scriptures-json", "unit": "verse",
            "books": [{"name": b["book"], "chapters": [[words(v["text"]) for v in c["verses"]] for c in b["chapters"]]} for b in bom["books"]]})
-
-    dc = json.load(open(os.path.join(d, "doctrine-and-covenants.json"), encoding="utf-8"))
-    write({"id": "doctrine-and-covenants", "name": "The Doctrine and Covenants", "source": "https://github.com/bcbooks/scriptures-json", "unit": "verse",
-           "books": [{"name": "D&C", "chapters": [[words(v["text"]) for v in s["verses"]] for s in dc["sections"]]}]})
 
     write({"id": "christmas-carol", "name": "A Christmas Carol (Project Gutenberg 46)", "source": "https://www.gutenberg.org/ebooks/46", "unit": "paragraph",
            "books": prose(lines_of(os.path.join(d, "46.txt")), r"STAVE [IV]+:\s+.*", r"End of the Project Gutenberg", "Stave")})

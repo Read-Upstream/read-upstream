@@ -40,7 +40,7 @@ export default function MarathonsPage() {
             {MARATHONS.filter((m) => m.shelf === shelf).map((m) => (
               <li key={m.id}>
                 <Link href={`/marathons/${m.id}`} className="card block h-full p-5 no-underline transition-colors hover:border-fg">
-                  <p className="eyebrow">{m.tradition}</p>
+                  {m.shelf !== "Scripture" && <p className="eyebrow">{m.tradition}</p>}
                   <p className="serif mt-1 text-heading leading-tight">{m.title}</p>
                   <p className="mt-2 text-sm text-fg-muted">
                     {m.estimated ? "About " : ""}
