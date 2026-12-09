@@ -1,0 +1,249 @@
+{
+ "slug": "pride-and-prejudice",
+ "source": {
+  "name": "Project Gutenberg",
+  "id": 1342,
+  "title": "Pride and Prejudice",
+  "url": "https://www.gutenberg.org/ebooks/1342"
+ },
+ "role": "anchor",
+ "label": "Pride and Prejudice",
+ "words": 127864,
+ "sentences": 5821,
+ "hours_silent": 8.5,
+ "hours_aloud": 14.2,
+ "difficulty": {
+  "fk_grade": 10.0,
+  "words_per_sentence": 22.0,
+  "median_sentence": 17,
+  "long_sentence_share": 0.137,
+  "syllables_per_word": 1.44
+ },
+ "dialogue_share": 0.395,
+ "generated": "2026-12-09",
+ "vocabulary": {
+  "unique_words": 6821,
+  "ttr_1000": 0.418,
+  "rare_share": 0.0323,
+  "distinctive": [
+   {
+    "w": "gentlemanlike",
+    "n": 8
+   },
+   {
+    "w": "tolerably",
+    "n": 14
+   },
+   {
+    "w": "imprudence",
+    "n": 10
+   },
+   {
+    "w": "vexation",
+    "n": 10
+   },
+   {
+    "w": "recollected",
+    "n": 13
+   },
+   {
+    "w": "solicitude",
+    "n": 8
+   },
+   {
+    "w": "quitted",
+    "n": 9
+   },
+   {
+    "w": "partiality",
+    "n": 13
+   },
+   {
+    "w": "elopement",
+    "n": 11
+   },
+   {
+    "w": "amiable",
+    "n": 36
+   },
+   {
+    "w": "imprudent",
+    "n": 11
+   },
+   {
+    "w": "impertinence",
+    "n": 8
+   },
+   {
+    "w": "astonishment",
+    "n": 30
+   },
+   {
+    "w": "civility",
+    "n": 44
+   },
+   {
+    "w": "countenance",
+    "n": 30
+   },
+   {
+    "w": "gratified",
+    "n": 14
+   },
+   {
+    "w": "endeavoured",
+    "n": 10
+   },
+   {
+    "w": "attentions",
+    "n": 27
+   },
+   {
+    "w": "agreeable",
+    "n": 49
+   },
+   {
+    "w": "thither",
+    "n": 10
+   },
+   {
+    "w": "disagreeable",
+    "n": 15
+   },
+   {
+    "w": "chaise",
+    "n": 11
+   },
+   {
+    "w": "grieved",
+    "n": 12
+   },
+   {
+    "w": "uncommonly",
+    "n": 9
+   }
+  ],
+  "words_to_know": [
+   {
+    "w": "agreeable",
+    "n": 49
+   },
+   {
+    "w": "civility",
+    "n": 44
+   },
+   {
+    "w": "amiable",
+    "n": 36
+   },
+   {
+    "w": "countenance",
+    "n": 30
+   },
+   {
+    "w": "astonishment",
+    "n": 30
+   },
+   {
+    "w": "attentions",
+    "n": 27
+   },
+   {
+    "w": "particulars",
+    "n": 20
+   },
+   {
+    "w": "tolerable",
+    "n": 17
+   },
+   {
+    "w": "politeness",
+    "n": 17
+   },
+   {
+    "w": "composure",
+    "n": 16
+   },
+   {
+    "w": "supposing",
+    "n": 15
+   },
+   {
+    "w": "housekeeper",
+    "n": 15
+   },
+   {
+    "w": "disagreeable",
+    "n": 15
+   },
+   {
+    "w": "tolerably",
+    "n": 14
+   },
+   {
+    "w": "gratified",
+    "n": 14
+   },
+   {
+    "w": "astonished",
+    "n": 14
+   },
+   {
+    "w": "recollected",
+    "n": 13
+   },
+   {
+    "w": "partiality",
+    "n": 13
+   },
+   {
+    "w": "recollection",
+    "n": 12
+   },
+   {
+    "w": "nieces",
+    "n": 12
+   },
+   {
+    "w": "grieved",
+    "n": 12
+   },
+   {
+    "w": "delicacy",
+    "n": 12
+   },
+   {
+    "w": "apprehension",
+    "n": 12
+   },
+   {
+    "w": "parlour",
+    "n": 11
+   },
+   {
+    "w": "natured",
+    "n": 11
+   },
+   {
+    "w": "imprudent",
+    "n": 11
+   },
+   {
+    "w": "flatter",
+    "n": 11
+   },
+   {
+    "w": "elopement",
+    "n": 11
+   },
+   {
+    "w": "earnestly",
+    "n": 11
+   },
+   {
+    "w": "chaise",
+    "n": 11
+   }
+  ]
+ }
+}
