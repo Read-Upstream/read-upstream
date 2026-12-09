@@ -171,6 +171,10 @@ type LocalDB = {
     status: "open" | "picked" | "removed";
     created_at: string;
   }[];
+  // Per-meeting page (see meetings.ts).
+  meeting_details?: { meeting_id: string; place: string | null; start_time: string | null; host_id: string | null }[];
+  rsvps?: { meeting_id: string; person_id: string; answer: "yes" | "maybe" | "no"; guests: number; updated_at: string }[];
+  meeting_questions?: { id: string; meeting_id: string; person_id: string | null; body: string; hidden: boolean; created_at: string }[];
 };
 export type { LocalDB };
 

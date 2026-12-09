@@ -1,0 +1,189 @@
+import "server-only";
+import { randomUUID } from "crypto";
+import { loadLocal, mutate, serviceClient } from "./db";
+
+/**
+ * The per-meeting page: place, start time and host for one meeting, RSVPs, and
+ * questions members add before the meeting. Only the server reads these, and only
+ * club members see them.
+ */
+
+export type Answer = "yes" | "maybe" | "no";
+export type MeetingDetails = { place: string | null; start_time: string | null; host_id: string | null };
+export type Rsvp = { person_id: string; name: string; answer: Answer; guests: number };
+export type Question = { id: string; body: string; by: string | null; by_id: string | null; hidden: boolean; created_at: string };
+
+const EMPTY: MeetingDetails = { place: null, start_time: null, host_id: null };
+
+function must<T>(res: { data: T | null; error: { message: string } | null }): T {
+  if (res.error) throw new Error(res.error.message);
+  return res.data as T;
+}
+
+// ---------- Details ----------
+
+export async function detailsFor(meetingIds: string[]): Promise<Record<string, MeetingDetails>> {
+  if (!meetingIds.length) return {};
+  const db = serviceClient();
+  const out: Record<string, MeetingDetails> = {};
+  if (db) {
+    const rows = must(
+      await db.from("meetings").select("id, place, start_time, host_id").in("id", meetingIds),
+    ) as (MeetingDetails & { id: string })[];
+    for (const r of rows) out[r.id] = { place: r.place ?? null, start_time: r.start_time ?? null, host_id: r.host_id ?? null };
+  } else {
+    const l = await loadLocal();
+    for (const r of l.meeting_details ?? []) if (meetingIds.includes(r.meeting_id)) out[r.meeting_id] = { place: r.place, start_time: r.start_time, host_id: r.host_id };
+  }
+  for (const id of meetingIds) out[id] ??= { ...EMPTY };
+  return out;
+}
+
+export async function setDetails(meetingId: string, patch: Partial<MeetingDetails>) {
+  const db = serviceClient();
+  if (db) {
+    must(await db.from("meetings").update(patch).eq("id", meetingId));
+    return;
+  }
+  await mutate((l) => {
+    l.meeting_details ??= [];
+    let d = l.meeting_details.find((x) => x.meeting_id === meetingId);
+    if (!d) {
+      d = { meeting_id: meetingId, ...EMPTY };
+      l.meeting_details.push(d);
+    }
+    Object.assign(d, patch);
+  });
+}
+
+// ---------- RSVPs ----------
+
+export async function rsvpsFor(meetingId: string): Promise<Rsvp[]> {
+  const db = serviceClient();
+  let rows: Rsvp[];
+  if (db) {
+    const data = must(
+      await db.from("rsvps").select("person_id, answer, guests, updated_at, people(name)").eq("meeting_id", meetingId).order("updated_at"),
+    ) as unknown as { person_id: string; answer: Answer; guests: number; people: { name: string } | null }[];
+    rows = data.map((r) => ({ person_id: r.person_id, answer: r.answer, guests: r.guests ?? 0, name: r.people?.name ?? "Member" }));
+  } else {
+    const l = await loadLocal();
+    rows = (l.rsvps ?? [])
+      .filter((r) => r.meeting_id === meetingId)
+      .sort((a, b) => a.updated_at.localeCompare(b.updated_at))
+      .map((r) => ({ person_id: r.person_id, answer: r.answer, guests: r.guests, name: l.people?.find((p) => p.id === r.person_id)?.name ?? "Member" }));
+  }
+  return rows;
+}
+
+/** My answers for several meetings at once (for the My clubs page). */
+export async function myRsvps(personId: string, meetingIds: string[]): Promise<Record<string, Answer>> {
+  if (!meetingIds.length) return {};
+  const db = serviceClient();
+  const out: Record<string, Answer> = {};
+  if (db) {
+    const rows = must(
+      await db.from("rsvps").select("meeting_id, answer").eq("person_id", personId).in("meeting_id", meetingIds),
+    ) as { meeting_id: string; answer: Answer }[];
+    for (const r of rows) out[r.meeting_id] = r.answer;
+  } else {
+    for (const r of (await loadLocal()).rsvps ?? []) if (r.person_id === personId && meetingIds.includes(r.meeting_id)) out[r.meeting_id] = r.answer;
+  }
+  return out;
+}
+
+export async function setRsvp(meetingId: string, personId: string, answer: Answer, guests: number) {
+  const row = { meeting_id: meetingId, person_id: personId, answer, guests, updated_at: new Date().toISOString() };
+  const db = serviceClient();
+  if (db) {
+    must(await db.from("rsvps").upsert(row, { onConflict: "meeting_id,person_id" }));
+    return;
+  }
+  await mutate((l) => {
+    l.rsvps ??= [];
+    const r = l.rsvps.find((x) => x.meeting_id === meetingId && x.person_id === personId);
+    if (r) Object.assign(r, row);
+    else l.rsvps.push(row);
+  });
+}
+
+export function headCount(rsvps: Rsvp[]) {
+  const yes = rsvps.filter((r) => r.answer === "yes");
+  return {
+    yes: yes.length,
+    people: yes.reduce((n, r) => n + 1 + r.guests, 0),
+    maybe: rsvps.filter((r) => r.answer === "maybe").length,
+    no: rsvps.filter((r) => r.answer === "no").length,
+  };
+}
+
+// ---------- Questions ----------
+
+export async function questionsFor(meetingId: string): Promise<Question[]> {
+  const db = serviceClient();
+  if (db) {
+    const data = must(
+      await db
+        .from("meeting_questions")
+        .select("id, body, person_id, hidden, created_at, people(name)")
+        .eq("meeting_id", meetingId)
+        .order("created_at"),
+    ) as unknown as { id: string; body: string; person_id: string | null; hidden: boolean; created_at: string; people: { name: string } | null }[];
+    return data.map((q) => ({ id: q.id, body: q.body, by: q.people?.name ?? null, by_id: q.person_id, hidden: q.hidden, created_at: q.created_at }));
+  }
+  const l = await loadLocal();
+  return (l.meeting_questions ?? [])
+    .filter((q) => q.meeting_id === meetingId)
+    .sort((a, b) => a.created_at.localeCompare(b.created_at))
+    .map((q) => ({ id: q.id, body: q.body, by: l.people?.find((p) => p.id === q.person_id)?.name ?? null, by_id: q.person_id, hidden: q.hidden, created_at: q.created_at }));
+}
+
+export async function addQuestion(meetingId: string, personId: string, body: string) {
+  const row = { meeting_id: meetingId, person_id: personId, body, hidden: false };
+  const db = serviceClient();
+  if (db) {
+    must(await db.from("meeting_questions").insert(row));
+    return;
+  }
+  await mutate((l) => {
+    (l.meeting_questions ??= []).push({ ...row, id: randomUUID(), created_at: new Date().toISOString() });
+  });
+}
+
+export async function getQuestion(id: string): Promise<{ meeting_id: string; person_id: string | null } | null> {
+  const db = serviceClient();
+  if (db) return must(await db.from("meeting_questions").select("meeting_id, person_id").eq("id", id).maybeSingle());
+  return (await loadLocal()).meeting_questions?.find((q) => q.id === id) ?? null;
+}
+
+export async function setQuestionHidden(id: string, hidden: boolean) {
+  const db = serviceClient();
+  if (db) {
+    must(await db.from("meeting_questions").update({ hidden }).eq("id", id));
+    return;
+  }
+  await mutate((l) => {
+    const q = l.meeting_questions?.find((x) => x.id === id);
+    if (q) q.hidden = hidden;
+  });
+}
+
+export async function deleteQuestion(id: string) {
+  const db = serviceClient();
+  if (db) {
+    must(await db.from("meeting_questions").delete().eq("id", id));
+    return;
+  }
+  await mutate((l) => {
+    l.meeting_questions = (l.meeting_questions ?? []).filter((q) => q.id !== id);
+  });
+}
+
+/** Prompts that fit almost any book, offered when a meeting has no questions yet. */
+export const STARTER_QUESTIONS = [
+  "Which character would you most want to have dinner with, and why?",
+  "Was there a passage you read twice? Read it to us.",
+  "What did the book get right about people, and what did it get wrong?",
+  "Did the ending earn its place?",
+  "Who should read this next, and who should skip it?",
+];
