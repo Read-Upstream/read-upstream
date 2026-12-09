@@ -27,6 +27,7 @@ ROOT = Path(__file__).resolve().parent.parent
 BOOKS = ROOT / "src" / "data" / "books.json"
 OVERRIDES = ROOT / "data" / "enrichment" / "overrides.json"
 OUT = ROOT / "src" / "data" / "book-enrichment.json"
+MATCHES = ROOT / "data" / "enrichment" / "wd-matches.json"  # cache: book id -> Wikidata id (null = searched, none found)
 UA = "ReadUpstream-book-pages/1.0 (https://readupstream.org; open source book club tools)"
 SPARQL = "https://query.wikidata.org/sparql"
 WD_API = "https://www.wikidata.org/w/api.php"
@@ -270,9 +271,9 @@ def tidy_wd(raw: dict) -> dict:
             out[key] = vals[:10]
 
     misc = raw.get("misc", [])
-    years = [year_of(r.get("date")) for r in misc if r.get("date")]
+    years = [y for y in (year_of(r.get("date")) for r in misc if r.get("date")) if y is not None]
     if years:
-        out["published"] = min(y for y in years if y is not None)
+        out["published"] = min(years)
     for r in misc:
         if r.get("start") or r.get("end"):
             out["storyYears"] = [year_of(r.get("start")), year_of(r.get("end"))]
@@ -357,6 +358,7 @@ def tidy_ol(d: dict) -> dict:
 def main(argv: list[str]) -> None:
     data = json.loads(BOOKS.read_text())
     books = data["books"]
+    argv = [a for a in argv if not a.startswith("--")]
     if argv:
         want = {int(x) for x in argv}
         books = [b for b in books if b["id"] in want]
@@ -364,11 +366,18 @@ def main(argv: list[str]) -> None:
     print(f"Enriching {len(books)} books", flush=True)
 
     wd: dict[int, str] = {}
-    todo = [b for b in books if str(b["id"]) not in overrides or "wd" not in overrides[str(b["id"])]]
+    cache = {} if "--rematch" in sys.argv else (json.loads(MATCHES.read_text()) if MATCHES.exists() else {})
+    for k, v in cache.items():
+        if v:
+            wd[int(k)] = v
+    todo = [b for b in books if str(b["id"]) not in cache and (str(b["id"]) not in overrides or "wd" not in overrides[str(b["id"])])]
     wd.update(wd_match_by_label(todo))
     rest = [b for b in todo if b["id"] not in wd]
     print(f"Wikidata label matches: {len(wd)}; searching {len(rest)} more", flush=True)
     wd.update(wd_match_by_search(rest))
+    for b in todo:
+        cache[str(b["id"])] = wd.get(b["id"])
+    MATCHES.write_text(json.dumps({k: cache[k] for k in sorted(cache, key=int)}, indent=0) + "\n")
     for k, v in overrides.items():
         if "wd" in v:
             if v["wd"]:
@@ -378,7 +387,12 @@ def main(argv: list[str]) -> None:
     print(f"Wikidata matches: {len(wd)} of {len(books)}", flush=True)
 
     facts = wd_facts(sorted(set(wd.values())))
-    tidy = {x: tidy_wd(f) for x, f in facts.items()}
+    tidy = {}
+    for x, f in facts.items():
+        try:
+            tidy[x] = tidy_wd(f)
+        except Exception as e:  # noqa: BLE001  one odd item must not sink the run
+            print(f"  could not tidy {x}: {e}", flush=True)
 
     out = json.loads(OUT.read_text()) if (argv and OUT.exists()) else {}
     ol_hits = 0

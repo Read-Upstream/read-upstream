@@ -27,7 +27,7 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add src/data/book-enrichment.json
+          git add src/data/book-enrichment.json data/enrichment/wd-matches.json
           if git diff --cached --quiet; then echo "No changes"; exit 0; fi
           git commit -m "Book enrichment: regenerate src/data/book-enrichment.json"
           git pull --rebase
