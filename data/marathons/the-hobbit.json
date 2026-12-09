@@ -1,0 +1,150 @@
+{
+  "id": "the-hobbit",
+  "title": "The Hobbit",
+  "shelf": "Classics",
+  "tradition": "J. R. R. Tolkien",
+  "text": "the-hobbit",
+  "edition": "Still in copyright, so word counts are estimates from the published book. Bring your own copies; time your group on this page to tune the plan.",
+  "about": "Bilbo, thirteen dwarves, a wizard and a dragon. About ten hours aloud: one long day or a Friday night and Saturday.",
+  "finish": {
+    "passage": "The last lines of the book",
+    "note": "Gandalf reminds Bilbo he's “only quite a little fellow in a wide world after all.” Then go around: what's your Lonely Mountain?"
+  },
+  "contributors": [],
+  "chunks": [
+    {
+      "from": "Chapter 1",
+      "to": "Chapter 1",
+      "difficulty": 2,
+      "label": "Chapter 1",
+      "setup": "An Unexpected Party is the longest chapter. Let the dwarves' song be sung or read with gusto."
+    },
+    {
+      "from": "Chapter 2",
+      "to": "Chapter 3",
+      "difficulty": 2,
+      "label": "Chapters 2–3"
+    },
+    {
+      "from": "Chapter 4",
+      "to": "Chapter 5",
+      "difficulty": 2,
+      "label": "Chapters 4–5"
+    },
+    {
+      "from": "Chapter 6",
+      "to": "Chapter 6",
+      "difficulty": 2,
+      "label": "Chapter 6"
+    },
+    {
+      "from": "Chapter 7",
+      "to": "Chapter 7",
+      "difficulty": 2,
+      "label": "Chapter 7"
+    },
+    {
+      "from": "Chapter 8",
+      "to": "Chapter 8",
+      "difficulty": 2,
+      "label": "Chapter 8",
+      "setup": "Flies and Spiders: the scariest stretch for young kids. A good one for a steady older reader."
+    },
+    {
+      "from": "Chapter 9",
+      "to": "Chapter 10",
+      "difficulty": 2,
+      "label": "Chapters 9–10"
+    },
+    {
+      "from": "Chapter 11",
+      "to": "Chapter 12",
+      "difficulty": 2,
+      "label": "Chapters 11–12"
+    },
+    {
+      "from": "Chapter 13",
+      "to": "Chapter 14",
+      "difficulty": 2,
+      "label": "Chapters 13–14"
+    },
+    {
+      "from": "Chapter 15",
+      "to": "Chapter 16",
+      "difficulty": 2,
+      "label": "Chapters 15–16"
+    },
+    {
+      "from": "Chapter 17",
+      "to": "Chapter 19",
+      "difficulty": 2,
+      "label": "Chapters 17–19",
+      "setup": "The Battle of Five Armies, then home. Save energy for the last chapter."
+    }
+  ],
+  "presets": [
+    {
+      "id": "day",
+      "name": "One long day",
+      "days": [
+        {
+          "label": "Saturday",
+          "start": "08:00",
+          "end": "20:30"
+        }
+      ],
+      "breaks": [
+        {
+          "after": 3,
+          "label": "Activity",
+          "minutes": 20
+        },
+        {
+          "after": 5,
+          "label": "Lunch",
+          "minutes": 45
+        },
+        {
+          "after": 8,
+          "label": "Activity",
+          "minutes": 20
+        },
+        {
+          "after": 10,
+          "label": "Dinner",
+          "minutes": 40
+        }
+      ],
+      "finishMinutes": 20
+    },
+    {
+      "id": "weekend",
+      "name": "Friday night and Saturday",
+      "days": [
+        {
+          "label": "Friday",
+          "start": "18:00",
+          "end": "21:30"
+        },
+        {
+          "label": "Saturday",
+          "start": "09:00",
+          "end": "17:00"
+        }
+      ],
+      "breaks": [
+        {
+          "after": 6,
+          "label": "Activity",
+          "minutes": 20
+        },
+        {
+          "after": 8,
+          "label": "Lunch",
+          "minutes": 45
+        }
+      ],
+      "finishMinutes": 20
+    }
+  ]
+}

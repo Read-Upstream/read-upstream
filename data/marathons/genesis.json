@@ -1,0 +1,93 @@
+{
+  "id": "genesis",
+  "title": "Genesis",
+  "shelf": "Scripture",
+  "tradition": "Jewish and Christian",
+  "text": "kjv-old-testament",
+  "books": [
+    "Genesis"
+  ],
+  "edition": "Word counts from the King James Version. Any translation works.",
+  "about": "Creation, Noah, Abraham, Jacob and Joseph: the Bible's great family saga, mostly story. About four hours aloud, so it fits one day, even with young kids.",
+  "finish": {
+    "passage": "Genesis 50:19–21",
+    "note": "Joseph forgives his brothers: “ye thought evil against me; but God meant it unto good.” Read it slowly, then go around: which story will you tell someone this week?"
+  },
+  "contributors": [],
+  "chunks": [
+    {
+      "from": "Genesis 1",
+      "to": "Genesis 5",
+      "difficulty": 2,
+      "setup": "Two creation accounts, then Eden and Cain and Abel. Chapter 5 is a genealogy: read the names steadily, it goes fast."
+    },
+    {
+      "from": "Genesis 6",
+      "to": "Genesis 11",
+      "difficulty": 2
+    },
+    {
+      "from": "Genesis 12",
+      "to": "Genesis 20",
+      "difficulty": 3
+    },
+    {
+      "from": "Genesis 21",
+      "to": "Genesis 25",
+      "difficulty": 2
+    },
+    {
+      "from": "Genesis 26",
+      "to": "Genesis 31",
+      "difficulty": 2
+    },
+    {
+      "from": "Genesis 32",
+      "to": "Genesis 36",
+      "difficulty": 3,
+      "setup": "Jacob wrestles the angel and meets Esau. Chapter 36 is a long list of Esau's descendants: steady readers."
+    },
+    {
+      "from": "Genesis 37",
+      "to": "Genesis 41",
+      "difficulty": 1,
+      "setup": "Joseph's story starts here and runs to the end. Fast and gripping: good turns for younger readers."
+    },
+    {
+      "from": "Genesis 42",
+      "to": "Genesis 45",
+      "difficulty": 1
+    },
+    {
+      "from": "Genesis 46",
+      "to": "Genesis 50",
+      "difficulty": 2
+    }
+  ],
+  "presets": [
+    {
+      "id": "day",
+      "name": "One day",
+      "days": [
+        {
+          "label": "Saturday",
+          "start": "09:30",
+          "end": "15:30"
+        }
+      ],
+      "breaks": [
+        {
+          "after": 3,
+          "label": "Activity",
+          "minutes": 20
+        },
+        {
+          "after": 5,
+          "label": "Lunch",
+          "minutes": 45
+        }
+      ],
+      "finishMinutes": 20
+    }
+  ]
+}

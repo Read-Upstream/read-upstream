@@ -20,7 +20,7 @@ const TURNS = [
 
 const blank = (): Reader => ({ name: "", strength: 3 });
 
-export function RoleSheet({ id, title }: { id: string; title: string }) {
+export function RoleSheet({ id, title, unit }: { id: string; title: string; unit: "verse" | "paragraph" | "part" }) {
   const [chunks, setChunks] = useState<PublicChunk[] | null>(null);
   const [failed, setFailed] = useState(false);
   const [readers, setReaders] = useState<Reader[]>(() => [blank(), blank(), blank(), blank()]);
@@ -60,8 +60,8 @@ export function RoleSheet({ id, title }: { id: string; title: string }) {
 
   const named = readers.filter((r) => r.name.trim());
   const sheet = useMemo(
-    () => (made && chunks ? assignRoles(chunks, readers, turnWords) : []),
-    [made, chunks, readers, turnWords],
+    () => (made && chunks ? assignRoles(chunks, readers, turnWords, unit) : []),
+    [made, chunks, readers, turnWords, unit],
   );
 
   const totals = useMemo(() => {
@@ -130,7 +130,7 @@ export function RoleSheet({ id, title }: { id: string; title: string }) {
               <option key={v} value={v}>{l}</option>
             ))}
           </select>
-          <p className="mt-1 text-sm text-muted">Turns end at a verse break and never cross into a new chapter.</p>
+          <p className="mt-1 text-sm text-muted">{unit === "part" ? "Turns are rough lengths; pass the book on at the nearest paragraph." : `Turns end at a ${unit} break and never cross into a new chapter.`}</p>
         </div>
 
         {named.length > 0 && strong < 2 && (

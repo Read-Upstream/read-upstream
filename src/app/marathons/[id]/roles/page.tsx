@@ -32,7 +32,7 @@ export default async function RolesPage({ params }: PageProps<"/marathons/[id]/r
         strongest readers, and makes sure nobody reads twice in a row.
       </p>
       <div className="mt-8">
-        <RoleSheet id={m.id} title={m.title} />
+        <RoleSheet id={m.id} title={m.title} unit={m.unit} />
       </div>
     </div>
   );
