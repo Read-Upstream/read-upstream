@@ -30,7 +30,8 @@ export default async function MarathonPage({ params }: PageProps<"/marathons/[id
   return (
     <div className="mx-auto max-w-5xl px-4 py-10">
       <p className="eyebrow print:hidden">
-        <Link href="/marathons" className="hover:underline">Read-aloud marathons</Link> · {m.tradition}
+        <Link href="/marathons" className="hover:underline">Read-aloud marathons</Link>
+        {m.shelf !== "Scripture" && <> · {m.tradition}</>}
       </p>
       <h1 className="mt-2 text-title print:hidden">{m.title}</h1>
       <p className="mt-3 max-w-2xl text-lg print:hidden">{m.about}</p>
