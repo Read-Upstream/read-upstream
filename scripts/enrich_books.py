@@ -409,8 +409,11 @@ def main(argv: list[str]) -> None:
         else:
             d = ol_lookup(b, work)
         if d:
-            ol_hits += 1
-            rec.update(tidy_ol(d))
+            try:
+                rec.update(tidy_ol(d))
+                ol_hits += 1
+            except Exception as e:  # noqa: BLE001
+                print(f"  could not tidy Open Library record for {b['id']}: {e}", flush=True)
         if rec:
             out[str(b["id"])] = rec
         else:
