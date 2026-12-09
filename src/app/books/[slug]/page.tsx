@@ -5,7 +5,7 @@ import { bookBySlug, LISTS } from "@/lib/books";
 import { bookContext } from "@/lib/book-page";
 import {
   AboutModule, AuthorShelfModule, CampsModule, CastModule, ClubsModule, ConsensusModule, consensusIntro, CopiesModule,
-  DifficultyModule, FitModule, GlanceModule, HeaderModule, KidsNotesModule, MarathonModule, MeetingPlanModule,
+  DifficultyModule, FitModule, GlanceModule, HeaderModule, KidsNotesModule, MarathonModule,
   MoodArcModule, PresenceModule, QuestionsModule, SimilarModule, WhyModule, WordsModule,
 } from "@/components/book/modules";
 
@@ -17,7 +17,7 @@ export async function generateMetadata({ params }: PageProps<"/books/[slug]">): 
   if (!b) return {};
   return {
     title: `${b.t} by ${b.a}: for book clubs`,
-    description: `Is ${b.t} right for your book club? On ${b.l.length} of ${LISTS.length} best-book lists. Length, difficulty, a meeting plan, discussion questions and what other clubs thought. Free.`,
+    description: `Is ${b.t} right for your book club? On ${b.l.length} of ${LISTS.length} best-book lists. Length, difficulty, discussion questions and what other clubs thought. Free.`,
   };
 }
 
@@ -37,7 +37,7 @@ export default async function BookPage({ params }: PageProps<"/books/[slug]">) {
   if (!b) notFound();
   const ctx = await bookContext(b);
   const { analysis: an, guide: g } = ctx;
-  const runIt = !!(an?.chapters || g || ctx.marathon);
+  const runIt = !!(g || ctx.marathon);
 
   return (
     <div className="mx-auto max-w-5xl px-4 py-10">
@@ -83,14 +83,9 @@ export default async function BookPage({ params }: PageProps<"/books/[slug]">) {
       </Section>
 
       {runIt && (
-        <Section
-          id="run"
-          title="How to run it"
-          intro={an?.chapters ? "Pick how many meetings you want. We split at the chapter breaks that give each meeting about the same amount of reading." : undefined}
-        >
-          <MeetingPlanModule ctx={ctx} />
-          {g && <div className={an?.chapters ? "mt-10" : ""}><QuestionsModule ctx={ctx} /></div>}
-          {ctx.marathon && <div className="mt-6"><MarathonModule ctx={ctx} /></div>}
+        <Section id="run" title="How to run it">
+          {g && <QuestionsModule ctx={ctx} />}
+          {ctx.marathon && <div className={g ? "mt-6" : ""}><MarathonModule ctx={ctx} /></div>}
         </Section>
       )}
 
