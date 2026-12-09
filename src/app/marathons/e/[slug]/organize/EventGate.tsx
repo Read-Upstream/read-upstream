@@ -21,11 +21,11 @@ export function EventGate({ slug, tried }: { slug: string; tried: boolean }) {
     if (!tried && saved) router.replace(`/marathons/e/${slug}/organize?k=${encodeURIComponent(saved)}`);
   }, [slug, tried, saved, router]);
 
-  if (checking) return <p className="mx-auto max-w-xl px-4 py-12 text-muted">Opening organizer tools…</p>;
+  if (checking) return <p className="mx-auto max-w-xl px-4 py-12 text-fg-muted">Opening organizer tools…</p>;
 
   return (
     <div className="mx-auto max-w-xl px-4 py-12">
-      <h1 className="text-3xl">Marathon organizer</h1>
+      <h1 className="text-title">Marathon organizer</h1>
       <p className="mt-3">Paste the private organizer link you saved when you made the invite. On the phone you made it from, this page opens by itself.</p>
       <form
         className="mt-6 space-y-3"
@@ -43,8 +43,8 @@ export function EventGate({ slug, tried }: { slug: string; tried: boolean }) {
         {error && <p role="alert" className="font-semibold">{error}</p>}
         <button className="btn-primary w-full sm:w-auto">Open organizer tools</button>
       </form>
-      <p className="mt-6 text-sm text-muted">
-        <Link href={`/marathons/e/${slug}`} className="text-ink underline">Back to the invite</Link>
+      <p className="mt-6 text-sm text-fg-muted">
+        <Link href={`/marathons/e/${slug}`} className="text-fg underline">Back to the invite</Link>
       </p>
     </div>
   );

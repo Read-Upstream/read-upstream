@@ -99,16 +99,16 @@ export function ListsClient() {
         <ListPicker on={on} open={open} setOpen={setOpen} toggle={toggle} setGroup={setGroup} />
       </section>
 
-      <div className="sticky top-0 z-10 -mx-4 mt-6 border-y border-rule bg-paper/95 px-4 py-3 backdrop-blur">
+      <div className="sticky top-0 z-10 -mx-4 mt-6 border-y border-line bg-page/95 px-4 py-3 backdrop-blur">
         <div className="flex flex-col gap-3 sm:flex-row sm:items-center">
-          <div className="grid grid-cols-3 gap-1 rounded-md border-[1.5px] border-ink p-1 sm:w-80" role="group" aria-label="Who the books are for">
+          <div className="segmented grid grid-cols-3 sm:w-80" role="group" aria-label="Who the books are for">
             {(["all", "adults", "kids"] as const).map((w) => (
               <button
                 key={w}
                 type="button"
                 aria-pressed={who === w}
                 onClick={() => { setWho(w); setShown(PAGE); }}
-                className={`min-h-10 rounded text-sm font-semibold capitalize ${who === w ? "bg-ink text-paper" : "text-ink"}`}
+                className="segment px-0 capitalize"
               >
                 {w === "all" ? "All books" : w}
               </button>
@@ -116,7 +116,7 @@ export function ListsClient() {
           </div>
           <label className="sr-only" htmlFor="q">Search titles and authors</label>
           <input id="q" value={q} onChange={(e) => { setQ(e.target.value); setShown(PAGE); }} placeholder="Search titles and authors" className="field sm:max-w-xs" />
-          <p className="text-sm text-muted sm:ml-auto" aria-live="polite">
+          <p className="text-sm text-fg-muted sm:ml-auto" aria-live="polite">
             {ranked.length.toLocaleString()} books on {on.size} of {LISTS.length} lists
           </p>
         </div>
@@ -125,21 +125,21 @@ export function ListsClient() {
       {on.size === 0 ? (
         <p className="mt-8">Turn on at least one list to see books.</p>
       ) : (
-        <ol className="mt-4 divide-y divide-rule">
+        <ol className="mt-4 divide-y divide-line">
           {ranked.slice(0, shown).map(({ b, hits }, i) => (
             <li key={b.id} className="flex gap-4 py-4">
-              <span className="w-7 shrink-0 pt-1 text-right text-sm font-semibold text-muted">{i + 1}</span>
+              <span className="w-7 shrink-0 pt-1 text-right text-sm font-semibold text-fg-muted">{i + 1}</span>
               <Cover src={coverFromId(b.c) ?? coverFromIsbn(b.isbn)} title={b.t} author={b.a} className="w-14 self-start text-[8px] sm:w-16" />
               <div className="min-w-0 flex-1">
                 <h3 className="text-lg leading-snug">{b.t}</h3>
-                <p className="text-muted">
+                <p className="text-fg-muted">
                   {b.a}
                   {b.y ? `, ${year(b.y)}` : ""}
                   {b.hrs ? ` · ${b.hrs} hours on Audible` : ""}
                 </p>
                 <p className="mt-1 text-sm">
                   <strong>On {hits.length} of your {on.size} lists:</strong>{" "}
-                  <span className="text-muted">{hits.map((id) => SHORT[id] ?? BY_ID.get(id)?.name).join(" · ")}</span>
+                  <span className="text-fg-muted">{hits.map((id) => SHORT[id] ?? BY_ID.get(id)?.name).join(" · ")}</span>
                 </p>
                 {(b.aud || b.amz) && (
                   <p className="mt-1 flex gap-4 text-sm font-semibold">
@@ -159,15 +159,15 @@ export function ListsClient() {
       )}
 
       <section className="mt-14" aria-labelledby="sources">
-        <h2 id="sources" className="text-2xl">Where the lists come from</h2>
-        <p className="mt-2 max-w-2xl text-muted">
+        <h2 id="sources" className="text-heading">Where the lists come from</h2>
+        <p className="mt-2 max-w-2xl text-fg-muted">
           We link to each list rather than copy it. Amazon links carry no affiliate tags; we earn nothing from them.
         </p>
         <ul className="mt-4 grid gap-2 sm:grid-cols-2">
           {LISTS.map((l) => (
             <li key={l.id} className="text-sm">
-              {l.url ? <a href={l.url} className="font-semibold underline" rel="noopener">{l.name}</a> : <span className="font-semibold">{l.name}</span>}
-              <span className="text-muted">, {l.by}</span>
+              {l.url ? <a href={l.url} className="link" rel="noopener">{l.name}</a> : <span className="font-semibold">{l.name}</span>}
+              <span className="text-fg-muted">, {l.by}</span>
             </li>
           ))}
         </ul>
@@ -217,12 +217,10 @@ function ListPicker({ on, open, setOpen, toggle, setGroup }: PickerProps) {
               aria-expanded={isOpen}
               aria-controls={panelId}
               onClick={() => setOpen(isOpen ? null : g.title)}
-              className={`flex min-h-11 w-full items-center gap-2 rounded-md border-[1.5px] px-3 text-sm ${
-                isOpen ? "border-ink bg-ink text-paper" : count > 0 ? "border-ink bg-card text-ink" : "border-stream bg-card text-muted"
-              }`}
+              className={`chip w-full justify-start px-3 text-sm font-normal ${count > 0 ? "border-fg" : "text-fg-muted"}`}
             >
               <span className="font-semibold">{g.title}</span>
-              <span className={isOpen ? "text-paper" : "text-muted"}>{summary}</span>
+              <span className={isOpen ? undefined : "text-fg-muted"}>{summary}</span>
               <svg aria-hidden="true" viewBox="0 0 12 12" className={`ml-auto h-3 w-3 shrink-0 transition-transform ${isOpen ? "rotate-180" : ""}`}>
                 <path d="M2 4.5 6 8.5 10 4.5" fill="none" stroke="currentColor" strokeWidth="1.75" strokeLinecap="round" strokeLinejoin="round" />
               </svg>
@@ -230,14 +228,14 @@ function ListPicker({ on, open, setOpen, toggle, setGroup }: PickerProps) {
             {isOpen && (
               <div
                 id={panelId}
-                className="absolute left-0 right-0 z-30 mt-2 max-h-[70vh] overflow-y-auto rounded-lg border-[1.5px] border-ink bg-card shadow-lg sm:right-auto sm:w-[28rem]"
+                className="absolute left-0 right-0 z-30 mt-2 max-h-[70vh] overflow-y-auto rounded-lg border-[1.5px] border-fg bg-surface shadow-lg sm:right-auto sm:w-[28rem]"
               >
                 {g.ids.length > 1 && (
-                  <div className="sticky top-0 flex items-center justify-between gap-3 border-b border-rule bg-card px-4 py-2">
+                  <div className="sticky top-0 flex items-center justify-between gap-3 border-b border-line bg-surface px-4 py-2">
                     <span className="eyebrow">{g.title}</span>
                     <span className="flex gap-4 text-sm">
-                      <button type="button" className="min-h-9 font-semibold underline" onClick={() => setGroup(g.ids, true)}>All on</button>
-                      <button type="button" className="min-h-9 font-semibold underline" onClick={() => setGroup(g.ids, false)}>All off</button>
+                      <button type="button" className="link min-h-9" onClick={() => setGroup(g.ids, true)}>All on</button>
+                      <button type="button" className="link min-h-9" onClick={() => setGroup(g.ids, false)}>All off</button>
                     </span>
                   </div>
                 )}
@@ -246,16 +244,16 @@ function ListPicker({ on, open, setOpen, toggle, setGroup }: PickerProps) {
                     const l = BY_ID.get(id)!;
                     return (
                       <li key={id}>
-                        <label className="flex min-h-11 cursor-pointer items-start gap-3 px-4 py-2 hover:bg-paper">
+                        <label className="flex min-h-11 cursor-pointer items-start gap-3 px-4 py-2 hover:bg-page">
                           <input
                             type="checkbox"
                             checked={on.has(id)}
                             onChange={() => toggle(id)}
-                            className="mt-0.5 h-5 w-5 shrink-0 accent-ink"
+                            className="check mt-0.5"
                           />
                           <span className="text-sm leading-snug">
                             <span className="font-semibold">{l.name}</span>
-                            <span className="text-muted"> · {l.by}</span>
+                            <span className="text-fg-muted"> · {l.by}</span>
                           </span>
                         </label>
                       </li>
@@ -263,7 +261,7 @@ function ListPicker({ on, open, setOpen, toggle, setGroup }: PickerProps) {
                   })}
                 </ul>
                 {g.title === "Foundation" && BY_ID.get("21cpf")?.note && (
-                  <p className="border-t border-rule px-4 py-3 text-sm text-muted">{BY_ID.get("21cpf")!.note}</p>
+                  <p className="border-t border-line px-4 py-3 text-sm text-fg-muted">{BY_ID.get("21cpf")!.note}</p>
                 )}
               </div>
             )}

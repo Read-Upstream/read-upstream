@@ -3,6 +3,8 @@ import { Inter, Newsreader } from "next/font/google";
 import "./globals.css";
 import { Header, Footer } from "@/components/Chrome";
 import { SITE } from "@/lib/site";
+import { THEME_SCRIPT } from "@/design/theme";
+import { BRAND } from "@/design/brand";
 
 const inter = Inter({ variable: "--font-inter", subsets: ["latin"] });
 const newsreader = Newsreader({ variable: "--font-newsreader", subsets: ["latin"], weight: ["400", "500", "600"] });
@@ -17,16 +19,22 @@ export const metadata: Metadata = {
 };
 
 export const viewport: Viewport = {
-  themeColor: "#1E2E3A",
+  themeColor: [
+    { media: "(prefers-color-scheme: light)", color: BRAND.ink },
+    { media: "(prefers-color-scheme: dark)", color: BRAND.nightPage },
+  ],
   width: "device-width",
   initialScale: 1,
 };
 
 export default function RootLayout({ children }: LayoutProps<"/">) {
   return (
-    <html lang="en" className={`${inter.variable} ${newsreader.variable} h-full antialiased`}>
+    <html lang="en" className={`${inter.variable} ${newsreader.variable} h-full antialiased`} suppressHydrationWarning>
+      <head>
+        <script dangerouslySetInnerHTML={{ __html: THEME_SCRIPT }} />
+      </head>
       <body className="flex min-h-full flex-col">
-        <a href="#main" className="sr-only focus:not-sr-only focus:absolute focus:left-2 focus:top-2 focus:z-50 focus:bg-card focus:p-2">
+        <a href="#main" className="sr-only focus:not-sr-only focus:absolute focus:left-2 focus:top-2 focus:z-50 focus:bg-surface focus:p-2">
           Skip to content
         </a>
         <Header />

@@ -12,6 +12,7 @@ import { Cover } from "@/components/Cover";
 import { CopyShare } from "@/components/CopyShare";
 import { ListIcon, ShareIcon } from "@/components/ClubIcons";
 import { HomeScreenSteps } from "@/components/HomeScreenSteps";
+import { QR_COLORS } from "@/design/brand";
 
 const noop = () => () => {};
 const useOrigin = () => useSyncExternalStore(noop, () => window.location.origin, () => SITE.url);
@@ -24,7 +25,7 @@ export function InvitePanel({ slug, code, clubName }: { slug: string; code: stri
   const [qr, setQr] = useState<string | null>(null);
   useEffect(() => {
     if (!show) return;
-    QRCode.toDataURL(url, { margin: 1, width: 320, color: { dark: "#1E2E3A", light: "#FFFDF8" } })
+    QRCode.toDataURL(url, { margin: 1, width: 320, color: QR_COLORS })
       .then(setQr)
       .catch(() => setQr(null));
   }, [show, url]);
@@ -53,7 +54,7 @@ export function ProposalList({
   onRemove: (p: Proposal) => void;
   extra?: (p: Proposal) => React.ReactNode;
 }) {
-  if (!proposals.length) return <p className="text-muted">No books proposed yet.</p>;
+  if (!proposals.length) return <p className="text-fg-muted">No books proposed yet.</p>;
   return (
     <ul className="space-y-3">
       {proposals.map((p) => (
@@ -61,13 +62,13 @@ export function ProposalList({
           <Cover src={p.cover_url} title={p.title} author={p.author} className="w-12 text-[6px]" />
           <div className="min-w-0 flex-1">
             <p className="serif text-lg leading-tight">{p.title}</p>
-            {p.author && <p className="text-sm text-muted">{p.author}</p>}
+            {p.author && <p className="text-sm text-fg-muted">{p.author}</p>}
             {p.note && <p className="mt-1 text-sm">&ldquo;{p.note}&rdquo;</p>}
-            <p className="mt-0.5 text-xs text-muted">Proposed by {p.by ?? "a former member"}</p>
+            <p className="mt-0.5 text-xs text-fg-muted">Proposed by {p.by ?? "a former member"}</p>
             <div className="mt-1 flex flex-wrap items-center gap-3">
               {extra?.(p)}
               {canRemove(p) && (
-                <button type="button" onClick={() => onRemove(p)} className="text-sm font-semibold underline">
+                <button type="button" onClick={() => onRemove(p)} className="link text-sm">
                   Withdraw
                 </button>
               )}
@@ -123,20 +124,20 @@ export function MemberArea({
   return (
     <section className="mt-10 space-y-6" aria-labelledby="members-area">
       {joined && (
-        <div className="card border-salmon p-5" role="status">
-          <p className="serif text-2xl">Welcome to {clubName}.</p>
+        <div className="card border-accent p-5" role="status">
+          <p className="serif text-heading">Welcome to {clubName}.</p>
           <p className="mt-1">You&rsquo;re in. Add the next meeting to your calendar, and propose a book whenever one comes to mind.</p>
         </div>
       )}
 
       <div className="flex flex-wrap items-baseline justify-between gap-2">
-        <h2 id="members-area" className="text-2xl">For members</h2>
-        <p className="text-sm text-muted">
+        <h2 id="members-area" className="text-heading">For members</h2>
+        <p className="text-sm text-fg-muted">
           {memberCount} {memberCount === 1 ? "member" : "members"} · you&rsquo;re {isOrganizer ? "an organizer" : "a member"}
           {isOrganizer && (
             <>
               {" · "}
-              <Link href={`/c/${slug}/organize`} className="font-semibold text-ink underline">Organizer tools</Link>
+              <Link href={`/c/${slug}/organize`} className="link">Organizer tools</Link>
             </>
           )}
         </p>
@@ -145,9 +146,9 @@ export function MemberArea({
       <div className="card p-5">
         <div className="flex items-center gap-2">
           <ListIcon size={26} />
-          <h3 className="text-xl">Proposed books</h3>
+          <h3 className="text-subheading">Proposed books</h3>
         </div>
-        <p className="mt-1 text-sm text-muted">
+        <p className="mt-1 text-sm text-fg-muted">
           Ideas for what to read next. {isOrganizer ? "Make one the next book from your organizer tools." : "The club picks together at a meeting."}
         </p>
         <div className="mt-4">
@@ -163,10 +164,10 @@ export function MemberArea({
           />
         </div>
         {adding ? (
-          <div className="mt-5 space-y-4 border-t border-rule pt-5">
+          <div className="mt-5 space-y-4 border-t border-line pt-5">
             <BookPicker forKids={forKids} value={book} onPick={setBook} />
             <div>
-              <label htmlFor="pnote" className="label">Why this one? <span className="font-normal text-muted">(optional)</span></label>
+              <label htmlFor="pnote" className="label">Why this one? <span className="font-normal text-fg-muted">(optional)</span></label>
               <input id="pnote" value={note} onChange={(e) => setNote(e.target.value)} maxLength={280} className="field" />
             </div>
             {error && <p role="alert" className="font-semibold">{error}</p>}
@@ -186,7 +187,7 @@ export function MemberArea({
         <div className="card p-5">
           <div className="flex items-center gap-2">
             <ShareIcon size={26} />
-            <h3 className="text-xl">Invite someone</h3>
+            <h3 className="text-subheading">Invite someone</h3>
           </div>
           <div className="mt-2">
             <InvitePanel slug={slug} code={inviteCode} clubName={clubName} />
