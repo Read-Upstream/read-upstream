@@ -5,7 +5,7 @@ import { bookContext, type BookContext } from "@/lib/book-page";
 import { BOOK_KINDS, MODULES, moduleCoverage, SECTIONS, type BookModule } from "@/lib/book-modules";
 import {
   AboutModule, AuthorShelfModule, CampsModule, CastModule, ClubsModule, ConsensusModule, CopiesModule, DifficultyModule,
-  FitModule, GlanceModule, HeaderModule, KidsNotesModule, MarathonModule, MeetingPlanModule, MoodArcModule, PresenceModule,
+  FitModule, GlanceModule, HeaderModule, KidsNotesModule, MarathonModule, MoodArcModule, PresenceModule,
   QuestionsModule, SimilarModule, WhyModule, WordsModule,
 } from "@/components/book/modules";
 
@@ -28,7 +28,6 @@ const RENDER: Record<string, (ctx: BookContext) => React.ReactNode> = {
   M8: (c) => <FitModule ctx={c} />,
   M9: (c) => <KidsNotesModule ctx={c} />,
   M10: (c) => <DifficultyModule ctx={c} />,
-  M11: (c) => <MeetingPlanModule ctx={c} />,
   M12: (c) => <QuestionsModule ctx={c} />,
   M13: (c) => <MarathonModule ctx={c} />,
   M14: (c) => <MoodArcModule ctx={c} open />,
@@ -58,7 +57,7 @@ function CoverageLine({ m, n }: { m: BookModule; n: number }) {
 const PROCESS: { title: string; body: string; status: string }[] = [
   { title: "Every book, automatically", status: "Done", body: "M1, M2, M4–M8 and M18–M20 build themselves from the lists, so all 1,690 books already have a page." },
   { title: "Enrichment run for every book", status: "Next", body: "A GitHub Action looks each book up in Open Library and Wikidata (both free to reuse) and opens a pull request with page counts, settings, awards, adaptations and missing covers, each with its source. Turns on P1, P3, P4, P5 and the reading-time cards for the long tail." },
-  { title: "Text analysis for public domain books", status: "Batches of 25", body: "291 books, most-listed first. For each batch I find the Project Gutenberg edition, set the chapter pattern and draft a cast list from the names the text uses most; the Action computes everything; I check chapter counts against the table of contents and screenshot a few pages. Turns on M10, M11 and M14–M17." },
+  { title: "Text analysis for public domain books", status: "Batches of 25", body: "291 books, most-listed first. For each batch I find the Project Gutenberg edition, set the chapter pattern and draft a cast list from the names the text uses most; the Action computes everything; I check chapter counts against the table of contents and screenshot a few pages. Turns on M10 and M14–M17." },
   { title: "Club guides", status: "Batches of 10 to 25", body: "Order: books clubs here have read or proposed, then the 67 books on four or more lists, then the top of the kids’ lists. Each guide is original writing, spoiler-free summary, facts only for in-copyright books, and starts as a Draft. Turns on M3, M9 and M12." },
   { title: "Review", status: "Ongoing", body: "A club organizer (or you) reads a guide, fixes what’s off and marks it Reviewed; the changelog records it. Review is what moves a page from Draft to trusted." },
   { title: "Quality gates on every batch", status: "Each PR", body: "Lint and build pass, three pages screenshotted in light and dark, no quoted text from in-copyright books, no spoilers above the reveal, every fact traceable to a source in About this page." },
@@ -86,7 +85,7 @@ export default async function ModulesPage() {
         Every book page is built from these modules. Each one has a rule for when it appears, so feedback on a module changes every page that uses it.
         {" "}{live.length} are live; {proposed.length} more are proposed.
       </p>
-      <p className="mt-2 max-w-2xl text-fg-muted">To give feedback, name the module by its number (for example, &ldquo;M11: default to 4 meetings&rdquo;).</p>
+      <p className="mt-2 max-w-2xl text-fg-muted">To give feedback, name the module by its number (for example, &ldquo;M12: add a question about the ending&rdquo;).</p>
 
       <nav aria-label="On this page" className="mt-6 flex flex-wrap gap-x-5 gap-y-2 text-sm">
         <a className="link" href="#kinds">Kinds of book</a>

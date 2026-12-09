@@ -16,7 +16,7 @@ export default function ListsPage() {
         showing up across very different lists come first.
       </p>
       <p className="mt-2 max-w-2xl text-fg-muted">
-        Tap a title for its page: length, difficulty, a meeting plan and what other clubs thought.{" "}
+        Tap a title for its page: length, difficulty, discussion questions and what other clubs thought.{" "}
         <Link href="/books" className="link">Browse all books</Link>.
       </p>
       <p className="mt-2 max-w-2xl text-fg-muted">
