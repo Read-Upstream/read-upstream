@@ -352,12 +352,10 @@ export default async function Home() {
 
       <section className="mx-auto max-w-5xl px-4 pb-4 pt-14">
         <p className="eyebrow">Our mission</p>
-        <p className="serif mt-2 max-w-3xl text-3xl leading-tight sm:text-5xl">Everything a book club needs, free forever.</p>
+        <h2 id="tools" className="serif mt-2 max-w-3xl text-3xl leading-tight sm:text-5xl">Every tool a book club needs, free and open forever.</h2>
       </section>
 
       <section className="mx-auto max-w-5xl px-4" aria-labelledby="tools">
-        <h2 id="tools" className="text-3xl sm:text-4xl">Free tools to start and run a club</h2>
-        <p className="mt-2 max-w-2xl text-muted">No sign-up, no subscription, no ads. Use as much or as little as your club needs.</p>
         <ol className="mt-4">
           <Tool
             n={1}
