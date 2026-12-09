@@ -27,7 +27,8 @@ import { coverFromId, coverFromIsbn, cachedCover } from "@/lib/covers";
 import { UsMap, PIN_XY } from "@/components/UsMap";
 import { CLUBS, CENTRE, CLUB_READS, type ClubRead } from "@/data/club-reads";
 import { STEPS, FORMAT } from "@/lib/content";
-import { BOOK, SOURCES, LEAD_QUOTE, STATS, BOOK_QUOTE, type SourceKey } from "@/data/new-dark-ages";
+import { BOOK, SOURCES, LEAD_QUOTE, STATS, BOOK_QUOTE, COGNITION_QUOTE, type SourceKey } from "@/data/new-dark-ages";
+import { QuoteCarousel } from "@/components/QuoteCarousel";
 import booksData from "@/data/books.json";
 
 export const dynamic = "force-dynamic";
@@ -36,6 +37,9 @@ type B = { t: string; a: string; c?: number; isbn?: string; l: string[]; k?: boo
 type L = { id: string; name: string; by: string; audience: string; url?: string | null };
 
 const START_LABEL = "Start a book club with your community";
+const FIRST_CLUB = CLUBS[0];
+const YEARS_READING = new Date().getFullYear() - Number(FIRST_CLUB.founded.slice(-4));
+const CLUB_BOOK_COUNT = CLUB_READS.length + CENTRE.length;
 
 const SOURCE_ORDER: SourceKey[] = ["essay", "atus", "naep", "larb"];
 const ref = (k: SourceKey) => SOURCE_ORDER.indexOf(k) + 1;
@@ -234,6 +238,27 @@ export default async function Home() {
         </div>
       </section>
 
+      <section className="border-y border-rule bg-card/70" aria-label="Read Upstream clubs so far">
+        <div className="mx-auto grid max-w-5xl gap-6 px-4 py-8 sm:grid-cols-3">
+          <div>
+            <p className="serif text-4xl leading-none">Since {FIRST_CLUB.founded.slice(-4)}</p>
+            <p className="mt-2 text-sm text-muted">
+              {FIRST_CLUB.name} in {FIRST_CLUB.place} has been reading together for {YEARS_READING} years, since {FIRST_CLUB.founded}.
+            </p>
+          </div>
+          <div>
+            <p className="serif text-4xl leading-none">{CLUB_BOOK_COUNT} books</p>
+            <p className="mt-2 text-sm text-muted">read together and recorded by our clubs, with ratings.</p>
+          </div>
+          <div>
+            <p className="serif text-4xl leading-none">{CLUBS.length} clubs</p>
+            <p className="mt-2 text-sm text-muted">
+              {CLUBS.map((c) => c.place).join(" and ")}. <a href="#clubs-map" className="underline underline-offset-2">See them on the map</a>.
+            </p>
+          </div>
+        </div>
+      </section>
+
       <section className="mx-auto max-w-5xl px-4 pb-12 pt-10" aria-labelledby="why">
         <p className="eyebrow">Why it matters</p>
         <h2 id="why" className="mt-2 max-w-3xl text-3xl leading-tight sm:text-5xl">
@@ -265,35 +290,49 @@ export default async function Home() {
         </ul>
 
         <div className="mt-14">
-          <h3 className="text-2xl sm:text-3xl">
-            <span className="italic">{BOOK.title}</span>: {BOOK.subtitle}
-          </h3>
-          <figure className="mt-6 border-l-4 border-salmon pl-5">
-            <blockquote className="serif text-2xl leading-snug sm:text-3xl">
-              &ldquo;{LEAD_QUOTE.before}
-              <span className="text-muted">{LEAD_QUOTE.insert}</span>
-              {LEAD_QUOTE.after}&rdquo;
-            </blockquote>
-            <figcaption className="mt-3 text-sm text-muted">
-              {BOOK.author}
-              <Ref k={LEAD_QUOTE.source} />
-            </figcaption>
-          </figure>
-          <div className="mt-10 flex flex-col gap-6 sm:flex-row sm:items-center sm:gap-8">
-            <a href={BOOK.url} className="shrink-0 self-start sm:self-center" aria-label={`${BOOK.title} by ${BOOK.author}`}>
-              <Cover src={BOOK.cover} title={BOOK.title} author={BOOK.author} className="w-32 text-[13px] shadow-md sm:w-40" />
-            </a>
-            <figure className="border-l-4 border-salmon pl-5">
-              <blockquote className="serif text-xl leading-snug sm:text-2xl">&ldquo;{BOOK_QUOTE.text}&rdquo;</blockquote>
-              <figcaption className="mt-3 text-sm text-muted">
-                {BOOK.author},{" "}
-                <a href={BOOK.url} className="italic text-muted underline">
-                  {BOOK.title}
-                </a>
-                <Ref k={BOOK_QUOTE.source} />
-              </figcaption>
-            </figure>
-          </div>
+          <QuoteCarousel
+            label={`Quotes from ${BOOK.title}`}
+            cover={
+              <a href={BOOK.url} aria-label={`${BOOK.title} by ${BOOK.author}`}>
+                <Cover src={BOOK.cover} title={BOOK.title} author={BOOK.author} className="w-28 text-[12px] shadow-md sm:w-36" />
+              </a>
+            }
+            slides={[
+              {
+                quote: (
+                  <>
+                    &ldquo;{LEAD_QUOTE.before}
+                    <span className="text-muted">{LEAD_QUOTE.insert}</span>
+                    {LEAD_QUOTE.after}&rdquo;
+                  </>
+                ),
+                caption: (
+                  <>
+                    {BOOK.author}
+                    <Ref k={LEAD_QUOTE.source} />
+                  </>
+                ),
+              },
+              {
+                quote: <>&ldquo;{BOOK_QUOTE.text}&rdquo;</>,
+                caption: (
+                  <>
+                    {BOOK.author}, <span className="italic">{BOOK.title}</span>
+                    <Ref k={BOOK_QUOTE.source} />
+                  </>
+                ),
+              },
+              {
+                quote: <>&ldquo;{COGNITION_QUOTE.text}&rdquo;</>,
+                caption: (
+                  <>
+                    {BOOK.author}
+                    <Ref k={COGNITION_QUOTE.source} />
+                  </>
+                ),
+              },
+            ]}
+          />
         </div>
       </section>
 
@@ -364,7 +403,7 @@ export default async function Home() {
             </div>
             <Link href="/lists" className="btn-secondary mt-5">Choose your lists</Link>
 
-            <div className="mt-14 grid items-center gap-8 md:grid-cols-[3fr_2fr]">
+            <div id="clubs-map" className="mt-14 scroll-mt-20 grid items-center gap-8 md:grid-cols-[3fr_2fr]">
               <UsMap
                 className="w-full"
                 pins={[
