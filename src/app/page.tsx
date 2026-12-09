@@ -215,7 +215,9 @@ export default async function Home() {
       .sort((x, y) => on(y, a) - on(x, a) || y.l.length - x.l.length)
       .slice(0, 31);
   const cpf = lists.find((l) => l.id === "21cpf");
-  const cpfBooks = books.filter((b) => b.l.includes("21cpf"));
+  // "Cheap Sex" stays on /lists but not on the homepage, where a cover can land mid-screen (Jordan, 9 Dec).
+  const HOME_SKIP = new Set(["Cheap Sex"]);
+  const cpfBooks = books.filter((b) => b.l.includes("21cpf") && !HOME_SKIP.has(b.t));
   // Lead with screens, then one topic after another, in the order the list gives them
   const trends = mixTopics(cpfBooks, "10 to 25");
   const noteworthy = ["oedb-50", "bestsellers", "britannica-12", "aom-100"]

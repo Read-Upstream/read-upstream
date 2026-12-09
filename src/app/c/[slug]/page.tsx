@@ -157,7 +157,7 @@ export default async function ChapterPage({ params, searchParams }: PageProps<"/
             <span className="text-fg-muted">· {past.length} {past.length === 1 ? "book" : "books"}</span>
           </div>
           <ol className="mt-4 flex gap-4 overflow-x-auto border-b-4 border-fg/80 pb-3">
-            {[...past].reverse().map((m) => (
+            {past.map((m) => (
               <li key={m.id} className="w-24 shrink-0">
                 <a href={`#m${m.number}`} className="block no-underline">
                   <Cover src={m.book_cover_url} title={m.book_title ?? "Untitled"} author={m.book_author} className="w-full text-[8px]" />
