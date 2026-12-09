@@ -30,3 +30,12 @@ Newest first. One line per change that visitors can see, plus setup milestones.
 ## 2026-12-09 Homepage round 8 (traction + quote carousel)
 - Traction strip under hero: Man Book Club (Bentonville, AR) reading together since June 2018; 43 books recorded (CLUB_READS + CENTRE); 2 clubs, linking to the map (#clubs-map).
 - New Dark Ages block replaced by QuoteCarousel (cover left, quote right, dots/arrows, auto-advance until touched). Third quote verbatim from Marriott's essay: "The collapse of reading is driving declines in various measures of cognitive ability."
+
+## 2026-12-09 Design system and dark mode
+- New page /design-system (linked in the footer): principles, brand and semantic colours in light and dark, live WCAG contrast table, type scale, space, radius, shadow, motion, every component shown in both themes, imagery rules, voice, retired class names.
+- Tokens: src/design/tokens.json is the single source. `npm run tokens` generates src/app/tokens.css (CSS variables + Tailwind theme). Tailwind's default palette and type sizes are switched off.
+- Components in globals.css: btn-primary/secondary/quiet/sm, icon-btn, field (selects get a chevron and right padding), label, help, check, chip, segmented/segment, card, panel, band, eyebrow, badge, link.
+- Whole site moved to semantic tokens (bg-page, text-fg, text-fg-muted, border-line, bg-accent, band, text-title...). Illustrations, map and stars draw with CSS variables so they follow the theme; the mark and QR codes keep fixed brand colours (src/design/brand.ts).
+- Dark mode: moon/sun button in the header. Follows the system setting until a visitor picks; the choice is saved on the device and applied before first paint. Print always uses light.
+- Guardrail: `npm run lint` (and CI) now fails on raw hex/rgb colours, retired class names, Tailwind palette colours or default type sizes in src/. `node scripts/tokens-codemod.mjs` rewrites old class names in branches made before this.
+- Button hover is now a lighter salmon (ink text keeps 6:1); salmon text uses accent-text (#9C4A33 light) so it passes AA.

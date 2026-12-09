@@ -61,7 +61,7 @@ function RsvpCard({ slug, number, myId, rsvps, count, forFamilies }: Props) {
 
   return (
     <section className="card p-5" aria-labelledby="rsvp">
-      <h2 id="rsvp" className="text-xl">Are you coming?</h2>
+      <h2 id="rsvp" className="text-subheading">Are you coming?</h2>
       <div className="mt-3 flex flex-wrap gap-2" role="group" aria-label="Your answer">
         {(["yes", "maybe", "no"] as Answer[]).map((a) => (
           <button
@@ -97,20 +97,20 @@ function RsvpCard({ slug, number, myId, rsvps, count, forFamilies }: Props) {
       )}
       {error && <p role="alert" className="mt-2 font-semibold">{error}</p>}
 
-      <div className="mt-5 border-t border-rule pt-4">
+      <div className="mt-5 border-t border-line pt-4">
         <p className="font-semibold">
           {count.yes === 0
             ? "No one has said yes yet."
             : `${count.yes} coming${count.people > count.yes ? ` (${count.people} people in all)` : ""}`}
-          {count.maybe > 0 && <span className="font-normal text-muted"> · {count.maybe} maybe</span>}
+          {count.maybe > 0 && <span className="font-normal text-fg-muted"> · {count.maybe} maybe</span>}
         </p>
         {going.length > 0 && (
           <p className="mt-1 text-sm">
             {going.map((r) => (r.guests ? `${r.name} +${r.guests}` : r.name)).join(", ")}
           </p>
         )}
-        {maybe.length > 0 && <p className="mt-1 text-sm text-muted">Maybe: {maybe.map((r) => r.name).join(", ")}</p>}
-        {no.length > 0 && <p className="mt-1 text-sm text-muted">Can&rsquo;t make it: {no.map((r) => r.name).join(", ")}</p>}
+        {maybe.length > 0 && <p className="mt-1 text-sm text-fg-muted">Maybe: {maybe.map((r) => r.name).join(", ")}</p>}
+        {no.length > 0 && <p className="mt-1 text-sm text-fg-muted">Can&rsquo;t make it: {no.map((r) => r.name).join(", ")}</p>}
       </div>
     </section>
   );
@@ -124,8 +124,8 @@ function QuestionsCard({ slug, number, past, myId, canRun, questions, starters }
 
   return (
     <section className="card p-5" aria-labelledby="questions">
-      <h2 id="questions" className="text-xl">Questions for the discussion</h2>
-      <p className="mt-1 text-sm text-muted">
+      <h2 id="questions" className="text-subheading">Questions for the discussion</h2>
+      <p className="mt-1 text-sm text-fg-muted">
         {past ? "What the club asked before this meeting." : "Add a question while you read. The group sees them before you meet."}
       </p>
       {visible.length > 0 ? (
@@ -135,10 +135,10 @@ function QuestionsCard({ slug, number, past, myId, canRun, questions, starters }
           ))}
         </ol>
       ) : (
-        <p className="mt-4 text-muted">No questions yet.</p>
+        <p className="mt-4 text-fg-muted">No questions yet.</p>
       )}
       {canRun && hidden.length > 0 && (
-        <div className="mt-4 border-t border-rule pt-3">
+        <div className="mt-4 border-t border-line pt-3">
           <p className="text-sm font-semibold">Hidden from members</p>
           <ul className="mt-2 space-y-2">
             {hidden.map((q) => (
@@ -149,7 +149,7 @@ function QuestionsCard({ slug, number, past, myId, canRun, questions, starters }
       )}
       {!past && (
         <form
-          className="mt-5 space-y-2 border-t border-rule pt-4"
+          className="mt-5 space-y-2 border-t border-line pt-4"
           onSubmit={(e) => {
             e.preventDefault();
             run(() => addQuestion(slug, number, text), () => setText(""));
@@ -163,7 +163,7 @@ function QuestionsCard({ slug, number, past, myId, canRun, questions, starters }
           </button>
           {visible.length === 0 && (
             <div className="pt-3">
-              <p className="text-sm text-muted">Stuck? Start with one of these:</p>
+              <p className="text-sm text-fg-muted">Stuck? Start with one of these:</p>
               <ul className="mt-2 space-y-1">
                 {starters.map((s) => (
                   <li key={s}>
@@ -185,15 +185,15 @@ function QuestionItem({ q, mine, canRun, onChange }: { q: Question; mine: boolea
   return (
     <li>
       <p className="serif text-lg leading-snug">{q.body}</p>
-      <p className="mt-0.5 flex flex-wrap gap-3 text-xs text-muted">
+      <p className="mt-0.5 flex flex-wrap gap-3 text-xs text-fg-muted">
         <span>{mine ? "You" : q.by ?? "A former member"}</span>
         {canRun && (
-          <button type="button" onClick={() => onChange(q.hidden ? "show" : "hide")} className="font-semibold underline">
+          <button type="button" onClick={() => onChange(q.hidden ? "show" : "hide")} className="link">
             {q.hidden ? "Show" : "Hide"}
           </button>
         )}
         {(mine || canRun) && (
-          <button type="button" onClick={() => onChange("delete")} className="font-semibold underline">
+          <button type="button" onClick={() => onChange("delete")} className="link">
             Delete
           </button>
         )}
@@ -211,8 +211,8 @@ function DetailsCard({ slug, number, isOrganizer, members, details, defaults }: 
 
   return (
     <section className="card p-5" aria-labelledby="details">
-      <h2 id="details" className="text-xl">Meeting details</h2>
-      <p className="mt-1 text-sm text-muted">Only for this meeting. Leave blank to use the club&rsquo;s usual place and time.</p>
+      <h2 id="details" className="text-subheading">Meeting details</h2>
+      <p className="mt-1 text-sm text-fg-muted">Only for this meeting. Leave blank to use the club&rsquo;s usual place and time.</p>
       <form
         className="mt-4 space-y-4"
         onSubmit={(e) => {
@@ -241,7 +241,7 @@ function DetailsCard({ slug, number, isOrganizer, members, details, defaults }: 
                 <option key={m.id} value={m.id}>{m.name}</option>
               ))}
             </select>
-            <p className="mt-1 text-sm text-muted">The host can change this meeting&rsquo;s place, time and questions.</p>
+            <p className="mt-1 text-sm text-fg-muted">The host can change this meeting&rsquo;s place, time and questions.</p>
           </div>
         )}
         {error && <p role="alert" className="font-semibold">{error}</p>}

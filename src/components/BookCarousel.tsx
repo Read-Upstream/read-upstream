@@ -60,7 +60,7 @@ export function BookCarousel({ books, center, label }: { books: CarouselBook[]; 
         role="region"
         aria-label={label}
         tabIndex={0}
-        className={`overflow-x-auto pb-3 [scrollbar-width:none] focus-visible:outline-2 focus-visible:outline-salmon ${ready ? "opacity-100" : "opacity-0"} transition-opacity duration-300`}
+        className={`overflow-x-auto pb-3 [scrollbar-width:none] focus-visible:outline-2 focus-visible:outline-accent ${ready ? "opacity-100" : "opacity-0"} transition-opacity duration-300`}
       >
         <ol className="flex w-max gap-4 px-2">
           {[0, 1, 2].flatMap((c) =>
@@ -75,9 +75,9 @@ export function BookCarousel({ books, center, label }: { books: CarouselBook[]; 
                 <Cover src={b.src} title={b.t} author={b.a} className="w-full text-[10px]" />
                 <p className="mt-2 line-clamp-2 min-h-[2.5em] leading-tight" title={b.a ? `${b.t}, ${b.a}` : b.t}>
                   <span className="font-semibold">{b.t}</span>
-                  {b.a && <span className="text-muted"> {b.a}</span>}
+                  {b.a && <span className="text-fg-muted"> {b.a}</span>}
                 </p>
-                <p className="mt-1 line-clamp-1 text-xs text-muted">{b.note}</p>
+                <p className="mt-1 line-clamp-1 text-xs text-fg-muted">{b.note}</p>
               </li>
             )),
           )}
@@ -89,7 +89,7 @@ export function BookCarousel({ books, center, label }: { books: CarouselBook[]; 
           type="button"
           onClick={() => nudge(d)}
           aria-label={d < 0 ? "Scroll left" : "Scroll right"}
-          className={`absolute top-[38%] hidden size-11 -translate-y-1/2 items-center justify-center rounded-full border border-rule bg-card/95 text-ink shadow-md hover:bg-paper sm:flex ${d < 0 ? "left-3" : "right-3"}`}
+          className={`absolute top-[38%] hidden size-11 -translate-y-1/2 items-center justify-center rounded-full border border-line bg-surface/95 text-fg shadow-md hover:bg-page sm:flex ${d < 0 ? "left-3" : "right-3"}`}
         >
           <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
             <path d={d < 0 ? "M15 5l-7 7 7 7" : "M9 5l7 7-7 7"} />

@@ -15,8 +15,8 @@ function Star({ on }: { on: boolean }) {
     <svg width="34" height="34" viewBox="0 0 24 24" aria-hidden="true">
       <path
         d="M12 2.8l2.8 5.9 6.4.8-4.7 4.4 1.2 6.4L12 17.2l-5.7 3.1 1.2-6.4-4.7-4.4 6.4-.8z"
-        fill={on ? "#D9826A" : "none"}
-        stroke={on ? "#C46F57" : "#7A8A92"}
+        fill={on ? "var(--accent)" : "none"}
+        stroke={on ? "var(--accent-deep)" : "var(--line-strong)"}
         strokeWidth="1.5"
         strokeLinejoin="round"
       />
@@ -41,19 +41,19 @@ export function RecordDemo() {
 
   return (
     <div className="flex flex-col items-start gap-8 lg:flex-row">
-      <div className="w-full max-w-[22rem] shrink-0 overflow-hidden rounded-[2.6rem] border-[10px] border-ink bg-ink shadow-lg">
-        <div className="relative h-[37rem] overflow-y-auto rounded-[2rem] bg-paper [scrollbar-width:none]">
-          <div className="sticky top-0 z-10 flex justify-center bg-paper pt-2 pb-1" aria-hidden="true">
-            <span className="h-5 w-24 rounded-full bg-ink" />
+      <div className="w-full max-w-[22rem] shrink-0 overflow-hidden rounded-device border-[10px] border-fg bg-band shadow-lg">
+        <div className="relative h-[37rem] overflow-y-auto rounded-screen bg-page [scrollbar-width:none]">
+          <div className="sticky top-0 z-10 flex justify-center bg-page pt-2 pb-1" aria-hidden="true">
+            <span className="h-5 w-24 rounded-full bg-band" />
           </div>
           <div className="px-4 pb-8 pt-2 text-[0.95rem]">
             <p className="eyebrow text-[0.7rem]">Provo Book Club · Meeting record</p>
-            <p className="serif mt-2 text-2xl leading-tight">Man&rsquo;s Search for Meaning</p>
-            <p className="text-sm text-muted">Viktor Frankl · Meeting 4</p>
+            <p className="serif mt-2 text-heading leading-tight">Man&rsquo;s Search for Meaning</p>
+            <p className="text-sm text-fg-muted">Viktor Frankl · Meeting 4</p>
 
             <section className="card mt-4 p-4" aria-label="Your rating (demo)">
-              <p className="serif text-xl">Your rating</p>
-              <p className="mt-0.5 text-xs text-muted">Just you, on this phone. Never tied to your name.</p>
+              <p className="serif text-subheading">Your rating</p>
+              <p className="mt-0.5 text-xs text-fg-muted">Just you, on this phone. Never tied to your name.</p>
               <p className="label mt-3">Did you finish it?</p>
               <div className="grid grid-cols-2 gap-2">
                 {([
@@ -68,7 +68,7 @@ export function RecordDemo() {
                       setFinished(v);
                       if (!v) setStars(null);
                     }}
-                    className={`min-h-11 rounded-md border-[1.5px] font-semibold ${finished === v ? "border-ink bg-ink text-paper" : "border-stream bg-card text-ink"}`}
+                    className="chip px-2"
                   >
                     {l}
                   </button>
@@ -86,7 +86,7 @@ export function RecordDemo() {
                         aria-checked={stars === n}
                         aria-label={`${n} star${n > 1 ? "s" : ""}`}
                         onClick={() => setStars(n)}
-                        className="flex size-11 items-center justify-center rounded-md hover:bg-paper"
+                        className="flex size-11 items-center justify-center rounded-md hover:bg-page"
                       >
                         <Star on={!!stars && n <= stars} />
                       </button>
@@ -94,20 +94,20 @@ export function RecordDemo() {
                   </div>
                 </>
               )}
-              <div className="mt-3 rounded-md bg-paper p-3" aria-live="polite">
+              <div className="mt-3 rounded-md bg-page p-3" aria-live="polite">
                 <p className="text-sm font-semibold">
                   So far: {done} of {rated} finished
                 </p>
                 <p className="mt-1 flex items-center gap-2">
-                  <Stars value={Math.round(avg * 10) / 10} /> <span className="text-xs text-muted">{avg.toFixed(1)} average among those who finished</span>
+                  <Stars value={Math.round(avg * 10) / 10} /> <span className="text-xs text-fg-muted">{avg.toFixed(1)} average among those who finished</span>
                 </p>
               </div>
             </section>
 
             <section className="card mt-4 space-y-4 p-4" aria-label="Together (demo)">
               <div>
-                <p className="serif text-xl">Together</p>
-                <p className="mt-0.5 text-xs text-muted">Anyone can fill these in. Changes show on everyone&rsquo;s phone.</p>
+                <p className="serif text-subheading">Together</p>
+                <p className="mt-0.5 text-xs text-fg-muted">Anyone can fill these in. Changes show on everyone&rsquo;s phone.</p>
               </div>
               <div>
                 <p className="label">Questions the book raised (2 to 5)</p>
@@ -138,10 +138,10 @@ export function RecordDemo() {
                 <p className="label">Books mentioned</p>
                 <p className="text-sm">The Gulag Archipelago · Meditations</p>
               </div>
-              <div className="border-t border-rule pt-3">
+              <div className="border-t border-line pt-3">
                 <p className="label">Next book and date</p>
                 <p className="serif text-lg leading-tight">The Old Man and the Sea</p>
-                <p className="text-sm text-muted">Ernest Hemingway · Thursday, 14 January</p>
+                <p className="text-sm text-fg-muted">Ernest Hemingway · Thursday, 14 January</p>
               </div>
             </section>
           </div>
@@ -149,8 +149,8 @@ export function RecordDemo() {
       </div>
 
       <div className="max-w-md">
-        <p className="serif text-2xl leading-tight">Try it. Tap a rating, edit a question.</p>
-        <p className="mt-2 text-muted">
+        <p className="serif text-heading leading-tight">Try it. Tap a rating, edit a question.</p>
+        <p className="mt-2 text-fg-muted">
           This is the real record form with sample answers. Nothing here is saved. In your club, everyone opens the same link on
           their own phone and it all lands in one place.
         </p>
@@ -158,7 +158,7 @@ export function RecordDemo() {
         <ul className="mt-2 space-y-2">
           {RECORD_FIELDS.map((f) => (
             <li key={f} className="flex gap-2">
-              <span className="mt-2.5 size-1.5 shrink-0 rounded-full bg-salmon" aria-hidden="true" />
+              <span className="mt-2.5 size-1.5 shrink-0 rounded-full bg-accent" aria-hidden="true" />
               <span>{f}</span>
             </li>
           ))}

@@ -21,20 +21,20 @@ export function QuoteCarousel({ cover, slides, label }: { cover: ReactNode; slid
     <div className="flex flex-col gap-6 sm:flex-row sm:items-center sm:gap-10" role="region" aria-roledescription="carousel" aria-label={label}>
       <div className="shrink-0 self-start sm:self-center">{cover}</div>
       <div className="min-w-0 flex-1">
-        <div className="grid border-l-4 border-salmon pl-5">
+        <div className="grid border-l-4 border-accent pl-5">
           {slides.map((s, n) => (
             <figure
               key={n}
               aria-hidden={n !== i}
               className={`col-start-1 row-start-1 transition-opacity duration-500 ${n === i ? "opacity-100" : "pointer-events-none opacity-0"}`}
             >
-              <blockquote className="serif text-xl leading-snug sm:text-2xl">{s.quote}</blockquote>
-              <figcaption className="mt-3 text-sm text-muted">{s.caption}</figcaption>
+              <blockquote className="serif text-subheading leading-snug sm:text-heading">{s.quote}</blockquote>
+              <figcaption className="mt-3 text-sm text-fg-muted">{s.caption}</figcaption>
             </figure>
           ))}
         </div>
         <div className="mt-5 flex items-center gap-3 pl-5">
-          <button type="button" onClick={() => go(i - 1)} aria-label="Previous quote" className="flex size-11 items-center justify-center rounded-full border border-rule bg-card hover:bg-paper">
+          <button type="button" onClick={() => go(i - 1)} aria-label="Previous quote" className="flex size-11 items-center justify-center rounded-full border border-line bg-surface hover:bg-page">
             <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true"><path d="M15 5l-7 7 7 7" /></svg>
           </button>
           <div className="flex gap-2">
@@ -47,11 +47,11 @@ export function QuoteCarousel({ cover, slides, label }: { cover: ReactNode; slid
                 aria-current={n === i}
                 className="flex size-6 items-center justify-center"
               >
-                <span className={`block size-2.5 rounded-full ${n === i ? "bg-salmon-deep" : "bg-rule"}`} />
+                <span className={`block size-2.5 rounded-full ${n === i ? "bg-accent-hover" : "bg-line"}`} />
               </button>
             ))}
           </div>
-          <button type="button" onClick={() => go(i + 1)} aria-label="Next quote" className="flex size-11 items-center justify-center rounded-full border border-rule bg-card hover:bg-paper">
+          <button type="button" onClick={() => go(i + 1)} aria-label="Next quote" className="flex size-11 items-center justify-center rounded-full border border-line bg-surface hover:bg-page">
             <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true"><path d="M9 5l7 7-7 7" /></svg>
           </button>
         </div>

@@ -16,7 +16,7 @@ function Field({ id, label, hint, err, children }: { id: string; label: string; 
     <div>
       <label htmlFor={id} className="label">{label}</label>
       {children}
-      {hint && <p className="mt-1 text-sm text-muted">{hint}</p>}
+      {hint && <p className="mt-1 text-sm text-fg-muted">{hint}</p>}
       {err && <p role="alert" className="mt-1 font-semibold">{err}</p>}
     </div>
   );
@@ -74,7 +74,7 @@ export function EventForm({
       <input type="text" name="website" tabIndex={-1} autoComplete="off" className="hidden" aria-hidden />
 
       <fieldset className="space-y-4">
-        <legend className="serif text-2xl">The reading</legend>
+        <legend className="serif text-heading">The reading</legend>
         <Field id="f-marathonId" label="Book">
           <select id="f-marathonId" name="marathonId" className="field" value={book} onChange={(x) => chooseBook(x.target.value)}>
             {MARATHONS.map((x) => (
@@ -91,7 +91,7 @@ export function EventForm({
         </Field>
         <div className="grid gap-4 sm:grid-cols-2" key={`${m.id}-${preset.id}`}>
           {days.map((day, i) => (
-            <fieldset key={i} className="rounded-md border border-rule p-3">
+            <fieldset key={i} className="rounded-md border border-line p-3">
               <legend className="px-1 text-sm font-semibold">{days.length > 1 ? `Day ${i + 1}` : "The day"}</legend>
               <input type="hidden" name={`day${i}label`} defaultValue={day.label} />
               <div className="grid grid-cols-2 gap-2">
@@ -107,11 +107,11 @@ export function EventForm({
             </fieldset>
           ))}
         </div>
-        <p className="text-sm text-muted">You can fine-tune breaks and print the wall chart from the book&rsquo;s page once you&rsquo;ve set a date.</p>
+        <p className="text-sm text-fg-muted">You can fine-tune breaks and print the wall chart from the book&rsquo;s page once you&rsquo;ve set a date.</p>
       </fieldset>
 
       <fieldset className="space-y-4">
-        <legend className="serif text-2xl">Who and when</legend>
+        <legend className="serif text-heading">Who and when</legend>
         <Field id="f-group" label="Your group" hint="A ward, parish, youth group, troop, homeschool co-op or family." err={e("group")}>
           <input id="f-group" name="group" className="field" defaultValue={d?.group} placeholder="Maple Grove Youth Group" required />
         </Field>
@@ -123,7 +123,7 @@ export function EventForm({
         </Field>
         <div id="f-dates">
           <p className="label">Date options</p>
-          <p className="mb-2 text-sm text-muted">
+          <p className="mb-2 text-sm text-fg-muted">
             {days.length > 1 ? "Pick the first day of each option; it runs into the next day." : "Families say which dates work, and you pick the winner."}
           </p>
           <div className="grid gap-2 sm:grid-cols-3">
@@ -147,7 +147,7 @@ export function EventForm({
       </fieldset>
 
       <fieldset className="space-y-4">
-        <legend className="serif text-2xl">Where</legend>
+        <legend className="serif text-heading">Where</legend>
         <Field id="f-placeName" label="Place">
           <input id="f-placeName" name="placeName" className="field" defaultValue={d?.placeName} placeholder="The church building, a home, a cabin" />
         </Field>
@@ -160,7 +160,7 @@ export function EventForm({
       </fieldset>
 
       <fieldset className="space-y-4">
-        <legend className="serif text-2xl">Overnight</legend>
+        <legend className="serif text-heading">Overnight</legend>
         <label className="flex min-h-11 items-center gap-2 font-semibold">
           <input type="checkbox" name="overnight" value="yes" checked={overnight} onChange={(x) => setOvernight(x.target.checked)} />
           Kids sleep over at the venue
@@ -176,7 +176,7 @@ export function EventForm({
       </fieldset>
 
       <fieldset className="space-y-4">
-        <legend className="serif text-2xl">Food, cost and what to bring</legend>
+        <legend className="serif text-heading">Food, cost and what to bring</legend>
         <Field id="f-food" label="Food">
           <textarea id="f-food" name="food" rows={2} className="field" defaultValue={d?.food ?? "Meals and a snack table provided. Tell us about allergies when you reply."} />
         </Field>
@@ -189,7 +189,7 @@ export function EventForm({
       </fieldset>
 
       <fieldset className="space-y-4">
-        <legend className="serif text-2xl">Rules and forms</legend>
+        <legend className="serif text-heading">Rules and forms</legend>
         <Field id="f-rules" label="House rules" hint="Mention any activity that needs a parent's OK, like a cold plunge or a hike.">
           <textarea id="f-rules" name="rules" rows={3} className="field" defaultValue={d?.rules ?? DEFAULT_RULES} />
         </Field>
@@ -202,7 +202,7 @@ export function EventForm({
       </fieldset>
 
       <fieldset className="space-y-4">
-        <legend className="serif text-2xl">Your private organizer link</legend>
+        <legend className="serif text-heading">Your private organizer link</legend>
         <Field id="f-email" label="Email (optional, private)" hint="So you can find your organizer link again. Never shown on the invite." err={e("email")}>
           <input id="f-email" name="email" type="email" className="field" defaultValue={edit?.priv.email} autoComplete="email" />
         </Field>

@@ -61,8 +61,8 @@ export function BookPicker({
       <div className="flex items-center gap-4">
         <Cover src={known ? coverFromId(known.c) ?? coverFromIsbn(known.isbn) : null} title={value.title} author={value.author} className="w-16 text-[8px]" />
         <div className="min-w-0">
-          <p className="serif text-xl leading-tight">{value.title}</p>
-          {value.author && <p className="text-muted">{value.author}</p>}
+          <p className="serif text-subheading leading-tight">{value.title}</p>
+          {value.author && <p className="text-fg-muted">{value.author}</p>}
           <button type="button" onClick={() => onPick(null)} className="mt-1 text-sm font-semibold underline">
             Choose a different book
           </button>
@@ -86,18 +86,18 @@ export function BookPicker({
       />
 
       {q.trim().length >= 2 ? (
-        <ul className="mt-3 divide-y divide-rule rounded-lg border border-rule bg-card">
+        <ul className="mt-3 divide-y divide-line rounded-lg border border-line bg-surface">
           {results.map((b) => (
             <li key={b.t + b.a}>
               <button
                 type="button"
                 onClick={() => onPick({ title: b.t, author: b.a })}
-                className="flex w-full items-center gap-3 px-3 py-2 text-left hover:bg-paper"
+                className="flex w-full items-center gap-3 px-3 py-2 text-left hover:bg-page"
               >
                 <Cover src={coverFromId(b.c, "S") ?? coverFromIsbn(b.isbn, "S")} title={b.t} author={b.a} className="w-9 text-[5px]" />
                 <span className="min-w-0 flex-1">
                   <span className="block font-semibold leading-tight">{b.t}</span>
-                  <span className="block text-sm text-muted">
+                  <span className="block text-sm text-fg-muted">
                     {b.a}
                     {b.y ? `, ${b.y}` : ""} · on {b.l.length} {b.l.length === 1 ? "list" : "lists"}
                   </span>
@@ -134,7 +134,7 @@ export function BookPicker({
                 <button type="button" onClick={() => onPick({ title: b.t, author: b.a })} className="block w-full text-left">
                   <Cover src={coverFromId(b.c) ?? coverFromIsbn(b.isbn)} title={b.t} author={b.a} className="w-full text-[8px]" />
                   <span className="mt-1 line-clamp-2 block text-sm leading-tight font-semibold">{b.t}</span>
-                  <span className="block text-xs text-muted">On {b.l.length} lists</span>
+                  <span className="block text-xs text-fg-muted">On {b.l.length} lists</span>
                 </button>
               </li>
             ))}

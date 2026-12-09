@@ -22,20 +22,20 @@ export function UsMap({ pins, className = "" }: { pins: MapPin[]; className?: st
       <defs>
         <clipPath id="us-land"><path d={LAND} /></clipPath>
       </defs>
-      <path d={LAND} fill="#FFFDF8" />
-      <g clipPath="url(#us-land)" fill="none" stroke="#7A8A92" strokeLinecap="round">
+      <path d={LAND} fill="var(--surface)" />
+      <g clipPath="url(#us-land)" fill="none" stroke="var(--illustration)" strokeLinecap="round">
         <g transform="rotate(-28 480 300)">{waves}</g>
       </g>
-      <path d={BORDERS} fill="none" stroke="#7A8A92" strokeWidth="0.8" strokeDasharray="3 3" opacity="0.7" />
-      <path d={LAND} fill="none" stroke="#1E2E3A" strokeWidth="2" strokeLinejoin="round" />
+      <path d={BORDERS} fill="none" stroke="var(--illustration)" strokeWidth="0.8" strokeDasharray="3 3" opacity="0.7" />
+      <path d={LAND} fill="none" stroke="var(--fg)" strokeWidth="2" strokeLinejoin="round" />
       {pins.map((p) => (
         <g key={p.label} transform={`translate(${p.x} ${p.y})`}>
           <g transform="scale(1.7)">
-            <ellipse cx="0" cy="0" rx="7" ry="2.5" fill="#1E2E3A" opacity="0.2" />
-            <path d="M0 0 c-1.8 -6.5 -11 -12 -11 -21 a11 11 0 0 1 22 0 c0 9 -9.2 14.5 -11 21 Z" fill="#D9826A" stroke="#1E2E3A" strokeWidth="1.4" strokeLinejoin="round" />
-            <circle cx="0" cy="-21" r="4" fill="#FFFDF8" stroke="#1E2E3A" strokeWidth="1.2" />
+            <ellipse cx="0" cy="0" rx="7" ry="2.5" fill="var(--fg)" opacity="0.2" />
+            <path d="M0 0 c-1.8 -6.5 -11 -12 -11 -21 a11 11 0 0 1 22 0 c0 9 -9.2 14.5 -11 21 Z" fill="var(--accent)" stroke="var(--fg)" strokeWidth="1.4" strokeLinejoin="round" />
+            <circle cx="0" cy="-21" r="4" fill="var(--surface)" stroke="var(--fg)" strokeWidth="1.2" />
           </g>
-          <text x={p.dx ?? 28} y={-26} textAnchor={p.anchor ?? "start"} className="serif" fontSize="36" fill="#1E2E3A" stroke="#F6F1E7" strokeWidth="7" paintOrder="stroke">
+          <text x={p.dx ?? 28} y={-26} textAnchor={p.anchor ?? "start"} className="serif" fontSize="36" fill="var(--fg)" stroke="var(--page)" strokeWidth="7" paintOrder="stroke">
             {p.label}
           </text>
         </g>

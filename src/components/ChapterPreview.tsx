@@ -37,19 +37,19 @@ export function ChapterPreview({ chapter }: { chapter?: ChapterWithMeetings | nu
     <div className="grid items-start gap-10 md:grid-cols-[320px_1fr] md:gap-14">
       {/* The phone */}
       <div className="mx-auto w-[300px] sm:w-[320px]" aria-hidden="true">
-        <div className="rounded-[2.6rem] border-[10px] border-ink bg-ink shadow-[0_24px_60px_-20px_rgba(30,46,58,0.45)]">
-          <div className="relative overflow-hidden rounded-[2rem] bg-paper">
-            <div className="mx-auto mt-2 h-5 w-24 rounded-full bg-ink" />
+        <div className="rounded-device border-[10px] border-fg bg-band shadow-lg">
+          <div className="relative overflow-hidden rounded-screen bg-page">
+            <div className="mx-auto mt-2 h-5 w-24 rounded-full bg-band" />
             <div className="h-[560px] overflow-hidden px-4 pb-6 pt-4 text-[13px] leading-snug">
               <div className="flex items-center gap-2">
                 <AudienceIcon audience={audience} size={28} />
-                <span className="text-[9px] font-semibold tracking-[0.14em] text-muted uppercase">
+                <span className="text-[9px] font-semibold tracking-[0.14em] text-fg-muted uppercase">
                   Book club · {AUDIENCE_LABEL[audience]}
                 </span>
               </div>
               <p className="serif mt-1.5 text-[22px] leading-tight">{name}</p>
               <p className="mt-2 flex items-center gap-1.5"><PinIcon size={15} /> {place}</p>
-              <p className="mt-0.5 flex items-center gap-1.5 text-muted"><CalendarIcon size={15} /> {schedule}</p>
+              <p className="mt-0.5 flex items-center gap-1.5 text-fg-muted"><CalendarIcon size={15} /> {schedule}</p>
 
               <div className="card mt-3 p-3">
                 <p className="text-[11px] font-semibold">Next meeting</p>
@@ -61,32 +61,32 @@ export function ChapterPreview({ chapter }: { chapter?: ChapterWithMeetings | nu
                     className="w-14 text-[6px]"
                   />
                   <div className="min-w-0">
-                    <p className="text-[9px] font-semibold tracking-[0.12em] text-muted uppercase">
+                    <p className="text-[9px] font-semibold tracking-[0.12em] text-fg-muted uppercase">
                       No. {next?.number ?? 2} · {formatDate(next?.date ?? "2026-12-12")}
                     </p>
                     <p className="serif mt-0.5 text-[16px] leading-tight">{next?.book_title ?? "How the West Won"}</p>
-                    <p className="text-muted">{next?.book_author ?? "Rodney Stark"}</p>
+                    <p className="text-fg-muted">{next?.book_author ?? "Rodney Stark"}</p>
                   </div>
                 </div>
                 <div className="mt-3 grid grid-cols-2 gap-1.5 text-[11px] font-semibold">
-                  <span className="flex min-h-8 items-center justify-center gap-1 rounded-md border-[1.5px] border-ink">
+                  <span className="flex min-h-8 items-center justify-center gap-1 rounded-md border-[1.5px] border-fg">
                     <CalendarIcon size={13} /> Add to calendar
                   </span>
-                  <span className="flex min-h-8 items-center justify-center gap-1 rounded-md bg-salmon">
+                  <span className="flex min-h-8 items-center justify-center gap-1 rounded-md bg-accent">
                     <ShareIcon size={13} onSalmon /> Invite a friend
                   </span>
                 </div>
               </div>
 
               <p className="mt-4 flex items-center gap-1.5 font-semibold"><ShelfIcon size={16} /> Our shelf</p>
-              <div className="mt-2 flex gap-2 border-b-[3px] border-ink/80 pb-2">
+              <div className="mt-2 flex gap-2 border-b-[3px] border-fg/80 pb-2">
                 {shelf.map((m) => (
                   <div key={m.id} className="w-[60px] shrink-0">
                     <Cover src={m.book_cover_url} title={m.book_title ?? ""} author={m.book_author} className="w-full text-[5px]" />
                   </div>
                 ))}
                 {Array.from({ length: Math.max(0, 4 - shelf.length) }, (_, i) => (
-                  <div key={i} className="aspect-[2/3] w-[60px] shrink-0 rounded-sm border-[1.5px] border-dashed border-stream/60" />
+                  <div key={i} className="aspect-[2/3] w-[60px] shrink-0 rounded-sm border-[1.5px] border-dashed border-line-strong/60" />
                 ))}
               </div>
 
@@ -96,7 +96,7 @@ export function ChapterPreview({ chapter }: { chapter?: ChapterWithMeetings | nu
                   <>
                     <p className="mt-2 flex items-center gap-2">
                       {recorded.results.avg_stars ? <Stars value={recorded.results.avg_stars} size={13} /> : null}
-                      <span className="text-[11px] text-muted">
+                      <span className="text-[11px] text-fg-muted">
                         {recorded.results.finished_count} of {recorded.results.members_rated} finished
                       </span>
                     </p>
@@ -106,12 +106,12 @@ export function ChapterPreview({ chapter }: { chapter?: ChapterWithMeetings | nu
                   </>
                 ) : (
                   <div className="mt-2 space-y-1.5">
-                    <p className="flex gap-0.5 text-[13px] text-rule">★★★★★</p>
-                    <p className="text-[9px] font-semibold tracking-[0.12em] text-muted uppercase">Questions it raised</p>
-                    <span className="block h-2 w-11/12 rounded bg-rule" />
-                    <span className="block h-2 w-3/4 rounded bg-rule" />
-                    <p className="text-[9px] font-semibold tracking-[0.12em] text-muted uppercase">Who should read it</p>
-                    <span className="block h-2 w-2/3 rounded bg-rule" />
+                    <p className="flex gap-0.5 text-[13px] text-line">★★★★★</p>
+                    <p className="text-[9px] font-semibold tracking-[0.12em] text-fg-muted uppercase">Questions it raised</p>
+                    <span className="block h-2 w-11/12 rounded-sm bg-line" />
+                    <span className="block h-2 w-3/4 rounded-sm bg-line" />
+                    <p className="text-[9px] font-semibold tracking-[0.12em] text-fg-muted uppercase">Who should read it</p>
+                    <span className="block h-2 w-2/3 rounded-sm bg-line" />
                   </div>
                 )}
               </div>
@@ -125,7 +125,7 @@ export function ChapterPreview({ chapter }: { chapter?: ChapterWithMeetings | nu
         <ol className="space-y-6">
           {CALLOUTS.map(({ icon: Icon, title, body }) => (
             <li key={title} className="flex gap-4">
-              <span className="flex size-12 shrink-0 items-center justify-center rounded-full border border-rule bg-card">
+              <span className="flex size-12 shrink-0 items-center justify-center rounded-full border border-line bg-surface">
                 <Icon size={28} />
               </span>
               <div>

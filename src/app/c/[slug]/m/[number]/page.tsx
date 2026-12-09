@@ -55,7 +55,7 @@ export default async function MeetingPage({ params }: PageProps<"/c/[slug]/m/[nu
 
   return (
     <div className="mx-auto max-w-3xl px-4 py-10">
-      <Link href={`/c/${c.slug}`} className="text-sm font-semibold text-ink underline">
+      <Link href={`/c/${c.slug}`} className="text-sm font-semibold text-fg underline">
         ‹ {c.name}
       </Link>
       <p className="eyebrow mt-4">{past ? "Past meeting" : isToday ? "Today" : "Upcoming meeting"}</p>
@@ -69,7 +69,7 @@ export default async function MeetingPage({ params }: PageProps<"/c/[slug]/m/[nu
               <span>{place}</span>
             </li>
           )}
-          {host && <li className="text-sm text-muted">Hosted by {host.name}</li>}
+          {host && <li className="text-sm text-fg-muted">Hosted by {host.name}</li>}
         </ul>}
         {!past && (
           <a href={`/c/${c.slug}/m/${m.number}/calendar`} className="btn-secondary mt-4 gap-2">
@@ -102,7 +102,7 @@ export default async function MeetingPage({ params }: PageProps<"/c/[slug]/m/[nu
           {me ? (
             <>Ask a member for an invite link to join.</>
           ) : (
-            <Link href={`/signin?next=/c/${c.slug}/m/${m.number}`} className="font-semibold text-ink underline">
+            <Link href={`/signin?next=/c/${c.slug}/m/${m.number}`} className="link">
               Sign in
             </Link>
           )}
@@ -111,7 +111,7 @@ export default async function MeetingPage({ params }: PageProps<"/c/[slug]/m/[nu
 
       {(past || isToday) && (
         <section className="mt-8" aria-labelledby="record">
-          <h2 id="record" className="text-2xl">The record</h2>
+          <h2 id="record" className="text-heading">The record</h2>
           <div className="card mt-3 p-5">
             <MeetingRecord m={m} />
           </div>
@@ -119,16 +119,16 @@ export default async function MeetingPage({ params }: PageProps<"/c/[slug]/m/[nu
         </section>
       )}
 
-      <nav className="mt-10 flex justify-between gap-4 border-t border-rule pt-4 text-sm" aria-label="Other meetings">
+      <nav className="mt-10 flex justify-between gap-4 border-t border-line pt-4 text-sm" aria-label="Other meetings">
         {prev ? (
-          <Link href={`/c/${c.slug}/m/${prev.number}`} className="font-semibold text-ink underline">
+          <Link href={`/c/${c.slug}/m/${prev.number}`} className="link">
             ‹ No. {prev.number}
           </Link>
         ) : (
           <span />
         )}
         {next && (
-          <Link href={`/c/${c.slug}/m/${next.number}`} className="font-semibold text-ink underline">
+          <Link href={`/c/${c.slug}/m/${next.number}`} className="link">
             No. {next.number} ›
           </Link>
         )}

@@ -18,7 +18,7 @@ export function SignOutButton() {
           router.refresh();
         })
       }
-      className="font-semibold underline"
+      className="link"
     >
       {pending ? "Signing out…" : "Sign out"}
     </button>

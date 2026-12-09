@@ -36,27 +36,27 @@ export default async function Me() {
   return (
     <div className="mx-auto max-w-2xl px-4 py-10">
       <p className="eyebrow">Signed in as {me.name}</p>
-      <h1 className="mt-1 text-4xl">My book clubs</h1>
+      <h1 className="mt-1 text-title">My book clubs</h1>
 
       {upcoming.length > 0 && (
         <section className="mt-6" aria-labelledby="coming-up">
-          <h2 id="coming-up" className="text-2xl">Coming up</h2>
+          <h2 id="coming-up" className="text-heading">Coming up</h2>
           <ul className="mt-3 space-y-3">
             {upcoming.map(({ club, c, m }) => {
               const d = details[m!.id];
               const a = answers[m!.id];
               return (
                 <li key={club.slug}>
-                  <Link href={`/c/${club.slug}/m/${m!.number}`} className="card flex gap-4 p-4 no-underline hover:border-ink">
+                  <Link href={`/c/${club.slug}/m/${m!.number}`} className="card flex gap-4 p-4 no-underline hover:border-fg">
                     <Cover src={m!.book_cover_url} title={m!.book_title ?? "Book to be chosen"} author={m!.book_author} className="w-14 shrink-0 text-[7px]" />
                     <span className="min-w-0 flex-1">
                       <span className="eyebrow block">
                         {formatDate(m!.date)}
                         {(d?.start_time ?? c?.meeting_time) ? `, ${d?.start_time ?? c?.meeting_time}` : ""}
                       </span>
-                      <span className="serif block text-xl leading-tight text-ink">{m!.book_title ?? "Book to be chosen"}</span>
-                      <span className="block text-sm text-muted">{club.name}{(d?.place ?? c?.place) ? ` · ${d?.place ?? c?.place}` : ""}</span>
-                      <span className={`mt-1 block text-sm ${a ? "text-ink" : "font-semibold text-ink"}`}>{a ? ANSWER[a] : "RSVP now"}</span>
+                      <span className="serif block text-subheading leading-tight text-fg">{m!.book_title ?? "Book to be chosen"}</span>
+                      <span className="block text-sm text-fg-muted">{club.name}{(d?.place ?? c?.place) ? ` · ${d?.place ?? c?.place}` : ""}</span>
+                      <span className={`mt-1 block text-sm ${a ? "text-fg" : "font-semibold text-fg"}`}>{a ? ANSWER[a] : "RSVP now"}</span>
                     </span>
                   </Link>
                 </li>
@@ -66,25 +66,25 @@ export default async function Me() {
         </section>
       )}
 
-      {clubs.length > 0 && <h2 className="mt-8 text-2xl">Clubs</h2>}
+      {clubs.length > 0 && <h2 className="mt-8 text-heading">Clubs</h2>}
       {clubs.length === 0 ? (
         <div className="card mt-6 p-5">
-          <p className="serif text-xl">You&rsquo;re not in a book club yet.</p>
-          <p className="mt-1 text-muted">Open an invite link from a friend, or start one yourself.</p>
+          <p className="serif text-subheading">You&rsquo;re not in a book club yet.</p>
+          <p className="mt-1 text-fg-muted">Open an invite link from a friend, or start one yourself.</p>
         </div>
       ) : (
         <ul className="mt-3 space-y-3">
           {clubs.map((c) => (
             <li key={c.slug}>
-              <Link href={`/c/${c.slug}`} className="card flex items-center gap-4 p-4 no-underline hover:border-ink">
+              <Link href={`/c/${c.slug}`} className="card flex items-center gap-4 p-4 no-underline hover:border-fg">
                 <AudienceIcon audience={c.audience as Audience} size={44} />
                 <span className="min-w-0 flex-1">
-                  <span className="serif block text-xl leading-tight text-ink">{c.name}</span>
-                  <span className="text-sm text-muted">
+                  <span className="serif block text-subheading leading-tight text-fg">{c.name}</span>
+                  <span className="text-sm text-fg-muted">
                     {AUDIENCE_LABEL[c.audience as Audience] ?? "Book club"} · {c.role === "organizer" ? "Organizer" : "Member"}
                   </span>
                 </span>
-                <span aria-hidden="true" className="text-2xl text-ink">›</span>
+                <span aria-hidden="true" className="text-heading text-fg">›</span>
               </Link>
             </li>
           ))}
@@ -97,7 +97,7 @@ export default async function Me() {
         <HomeScreenSteps />
       </div>
 
-      <div className="mt-10 border-t border-rule pt-6">
+      <div className="mt-10 border-t border-line pt-6">
         <SignOutButton />
       </div>
     </div>
