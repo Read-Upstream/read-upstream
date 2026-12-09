@@ -3,7 +3,7 @@ import { notFound } from "next/navigation";
 import type { Metadata } from "next";
 import { getChapter } from "@/lib/db";
 import { currentPerson, membersOf, roleIn } from "@/lib/members";
-import { STARTER_QUESTIONS, detailsFor, headCount, questionsFor, rsvpsFor } from "@/lib/meetings";
+import { STARTER_QUESTIONS, attendanceFor, detailsFor, headCount, questionsFor, reviewsFor, rsvpsFor } from "@/lib/meetings";
 import { isKidsClub } from "@/lib/clubs";
 import { todayISO } from "@/lib/dates";
 import { MeetingHeader, MeetingRecord } from "@/components/MeetingCard";
@@ -38,12 +38,20 @@ export default async function MeetingPage({ params }: PageProps<"/c/[slug]/m/[nu
   const member =
     me && role
       ? await (async () => {
-          const [rsvps, questions, members] = await Promise.all([rsvpsFor(m.id), questionsFor(m.id), membersOf(c.id)]);
+          const [rsvps, questions, members, attended, reviews] = await Promise.all([
+            rsvpsFor(m.id),
+            questionsFor(m.id),
+            membersOf(c.id),
+            attendanceFor(m.id),
+            reviewsFor(m.id),
+          ]);
           const canRun = role === "organizer" || details.host_id === me.id;
           return {
             rsvps,
             questions: canRun ? questions : questions.filter((q) => !q.hidden || q.by_id === me.id),
             members: members.map((x) => ({ id: x.id, name: x.name })),
+            attended,
+            reviews,
             canRun,
           };
         })()
@@ -86,6 +94,9 @@ export default async function MeetingPage({ params }: PageProps<"/c/[slug]/m/[nu
           slug={c.slug}
           number={m.number}
           past={past}
+          started={past || isToday}
+          attended={member.attended}
+          reviews={member.reviews}
           myId={me.id}
           canRun={member.canRun}
           isOrganizer={role === "organizer"}

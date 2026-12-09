@@ -15,6 +15,7 @@ import {
   getProposal,
   roleIn,
   setProposalStatus,
+  setVote,
   startSession,
 } from "@/lib/members";
 import booksData from "@/data/books.json";
@@ -145,5 +146,18 @@ export async function withdrawProposal(slug: string, id: string): Promise<{ ok: 
   const role = await roleIn(c.id, me.id);
   if (p.person_id !== me.id && role !== "organizer") return { ok: false };
   await setProposalStatus(id, "removed");
+  return { ok: true };
+}
+
+/** Vote for a proposed book (clubs that vote), or take the vote back. */
+export async function voteProposal(slug: string, id: string, on: boolean): Promise<{ ok: true } | { ok: false; error: string }> {
+  const me = await currentPerson();
+  if (!me) return { ok: false, error: "Please sign in first." };
+  const c = await rawChapter(slug);
+  const p = await getProposal(id);
+  if (!c || !p || p.chapter_id !== c.id || p.status !== "open") return { ok: false, error: "That book isn't on the list anymore." };
+  if (c.book_picking !== "vote") return { ok: false, error: "This club's organizer picks the books." };
+  if (!(await roleIn(c.id, me.id))) return { ok: false, error: "Only members can vote." };
+  await setVote(id, me.id, Boolean(on));
   return { ok: true };
 }

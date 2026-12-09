@@ -14,6 +14,7 @@ import {
   saveMeetingAction,
   setRole,
   setWhoCanInvite,
+  setBookPicking,
   type DetailsInput,
 } from "@/app/club-actions";
 import { InvitePanel, ProposalList } from "../MemberArea";
@@ -948,6 +949,29 @@ function Members({ auth, view, setView }: { auth: Auth; view: OrganizerView; set
 
       <div className="card mt-4 p-5">
         <h3 className="text-subheading">Proposed books</h3>
+        <fieldset className="mt-3">
+          <legend className="label">How the next book is picked</legend>
+          <div className="grid gap-2 sm:grid-cols-2">
+            {([
+              ["organizer", "Organizer picks"],
+              ["vote", "Members vote, organizer confirms"],
+            ] as const).map(([v, l]) => (
+              <label
+                key={v}
+                className="flex min-h-12 cursor-pointer items-center gap-2 rounded-md border-[1.5px] border-line-strong bg-surface px-3 has-[:checked]:border-fg has-[:checked]:bg-page"
+              >
+                <input
+                  type="radio"
+                  name="picking"
+                  checked={view.bookPicking === v}
+                  onChange={() => act.run(() => setBookPicking(auth, v))}
+                  className="size-4 accent-fg"
+                />
+                <span>{l}</span>
+              </label>
+            ))}
+          </div>
+        </fieldset>
         <p className="mt-1 text-sm text-fg-muted">
           {openMeeting
             ? `“Make it the next book” sets the book for No. ${openMeeting.number} on ${formatDate(openMeeting.date)}.`
@@ -955,7 +979,7 @@ function Members({ auth, view, setView }: { auth: Auth; view: OrganizerView; set
         </p>
         <div className="mt-4">
           <ProposalList
-            proposals={view.proposals}
+            proposals={view.bookPicking === "vote" ? [...view.proposals].sort((a, b) => b.voter_ids.length - a.voter_ids.length) : view.proposals}
             canRemove={() => false}
             onRemove={() => {}}
             extra={(p) =>
@@ -975,6 +999,11 @@ function Members({ auth, view, setView }: { auth: Auth; view: OrganizerView; set
                 </span>
               ) : (
                 <>
+                  {view.bookPicking === "vote" && (
+                    <span className="text-sm font-semibold">
+                      {p.voter_ids.length} {p.voter_ids.length === 1 ? "vote" : "votes"}
+                    </span>
+                  )}
                   <button
                     type="button"
                     disabled={act.pending}

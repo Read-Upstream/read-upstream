@@ -22,6 +22,7 @@ type ChapterRow = Row<Chapter> & {
   setup_done?: boolean | null;
   invite_code?: string | null;
   who_can_invite?: "organizers" | "members" | null;
+  book_picking?: "organizer" | "vote" | null;
   existing_club?: boolean | null;
   listed?: boolean | null;
   created_at?: string;
@@ -29,7 +30,7 @@ type ChapterRow = Row<Chapter> & {
 export type ChapterPatch = Partial<
   Pick<
     ChapterRow,
-    "name" | "place" | "schedule" | "meeting_time" | "criteria" | "format" | "ages" | "about" | "town" | "setup_done" | "invite_code" | "who_can_invite" | "founded" | "listed"
+    "name" | "place" | "schedule" | "meeting_time" | "criteria" | "format" | "ages" | "about" | "town" | "setup_done" | "invite_code" | "who_can_invite" | "founded" | "listed" | "book_picking"
   >
 >;
 type MeetingExtras = "date_precision" | "club_rating" | "imported";
@@ -187,6 +188,9 @@ type LocalDB = {
   // Per-meeting page (see meetings.ts).
   meeting_details?: { meeting_id: string; place: string | null; start_time: string | null; host_id: string | null }[];
   rsvps?: { meeting_id: string; person_id: string; answer: "yes" | "maybe" | "no"; guests: number; updated_at: string }[];
+  proposal_votes?: { proposal_id: string; person_id: string; created_at: string }[];
+  attendance?: { meeting_id: string; person_id: string; marked_at: string }[];
+  member_reviews?: { meeting_id: string; person_id: string; finished: boolean; stars: number | null; review: string | null; updated_at: string }[];
   meeting_questions?: { id: string; meeting_id: string; person_id: string | null; body: string; hidden: boolean; created_at: string }[];
 };
 export type { LocalDB };
@@ -397,11 +401,27 @@ function strip(c: ChapterRow): Chapter {
   };
 }
 
+/** Members' own reviews count toward a book's results the same way as anonymous ratings. */
+async function reviewRatingsFor(ids: string[]): Promise<{ meeting_id: string; finished: boolean; stars: number | null }[]> {
+  if (!ids.length) return [];
+  const client = serviceClient();
+  if (client) {
+    const { data, error } = await client.from("member_reviews").select("meeting_id, finished, stars").in("meeting_id", ids);
+    if (error) {
+      // Before migration 0008 has run, the table doesn't exist yet.
+      console.error("member_reviews", error.message);
+      return [];
+    }
+    return data ?? [];
+  }
+  return ((await loadLocal()).member_reviews ?? []).filter((r) => ids.includes(r.meeting_id));
+}
+
 async function assemble(chapter: ChapterRow): Promise<ChapterWithMeetings> {
   const s = store();
   const meetings = await s.meetings(chapter.id);
   const ids = meetings.map((m) => m.id);
-  const [notes, ratings] = await Promise.all([s.notesFor(ids), s.ratingsFor(ids)]);
+  const [notes, ratings, reviews] = await Promise.all([s.notesFor(ids), s.ratingsFor(ids), reviewRatingsFor(ids)]);
   return {
     ...strip(chapter),
     meetings: meetings.map((m) => {
@@ -421,7 +441,8 @@ async function assemble(chapter: ChapterRow): Promise<ChapterWithMeetings> {
               updated_at: n.updated_at,
             }
           : null,
-        results: summarize(ratings.filter((r) => r.meeting_id === m.id)),
+        // Anonymous ratings from the shared record plus signed-in members' reviews.
+        results: summarize([...ratings, ...reviews].filter((r) => r.meeting_id === m.id)),
       };
     }),
   };
@@ -559,6 +580,7 @@ export type OrganizerView = {
   setupDone: boolean;
   inviteCode: string;
   whoCanInvite: "organizers" | "members";
+  bookPicking: "organizer" | "vote";
 };
 
 /** Private chapter fields for the members area (never sent to the public page). */
@@ -570,6 +592,7 @@ export async function chapterPrivate(slug: string) {
     recordKey: c.record_key,
     inviteCode: c.invite_code ?? "",
     whoCanInvite: (c.who_can_invite ?? "organizers") as "organizers" | "members",
+    bookPicking: (c.book_picking ?? "organizer") as "organizer" | "vote",
     email: c.organizer_email ?? null,
     setupDone: c.setup_done !== false,
   };
@@ -592,6 +615,7 @@ export async function organizerViewFor(slug: string): Promise<OrganizerView | nu
     setupDone: c.setup_done !== false,
     inviteCode: c.invite_code ?? "",
     whoCanInvite: c.who_can_invite ?? "organizers",
+    bookPicking: c.book_picking ?? "organizer",
   };
 }
 

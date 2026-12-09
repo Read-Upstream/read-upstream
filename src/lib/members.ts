@@ -21,6 +21,8 @@ export type Proposal = {
   by: string | null; // proposer's name
   by_id: string | null;
   created_at: string;
+  /** Members who voted for it (clubs that vote). */
+  voter_ids: string[];
 };
 
 const COOKIE = "ru_session";
@@ -230,6 +232,40 @@ export async function clubsOf(personId: string): Promise<MyClub[]> {
 type ProposalRow = NonNullable<LocalDB["proposals"]>[number];
 
 export async function openProposals(chapterId: string): Promise<Proposal[]> {
+  const list = await openProposalsOnly(chapterId);
+  const votes = await votesFor(list.map((p) => p.id));
+  return list.map((p) => ({ ...p, voter_ids: votes.filter((v) => v.proposal_id === p.id).map((v) => v.person_id) }));
+}
+
+async function votesFor(ids: string[]): Promise<{ proposal_id: string; person_id: string }[]> {
+  if (!ids.length) return [];
+  const db = serviceClient();
+  if (db) {
+    const { data, error } = await db.from("proposal_votes").select("proposal_id, person_id").in("proposal_id", ids);
+    if (error) {
+      console.error("proposal_votes", error.message); // before migration 0008
+      return [];
+    }
+    return data ?? [];
+  }
+  return ((await loadLocal()).proposal_votes ?? []).filter((v) => ids.includes(v.proposal_id));
+}
+
+/** Vote for a proposal, or take the vote back. */
+export async function setVote(proposalId: string, personId: string, on: boolean) {
+  const db = serviceClient();
+  if (db) {
+    if (on) must(await db.from("proposal_votes").upsert({ proposal_id: proposalId, person_id: personId }, { onConflict: "proposal_id,person_id" }));
+    else must(await db.from("proposal_votes").delete().eq("proposal_id", proposalId).eq("person_id", personId));
+    return;
+  }
+  await mutate((l) => {
+    l.proposal_votes = (l.proposal_votes ?? []).filter((v) => !(v.proposal_id === proposalId && v.person_id === personId));
+    if (on) l.proposal_votes.push({ proposal_id: proposalId, person_id: personId, created_at: new Date().toISOString() });
+  });
+}
+
+async function openProposalsOnly(chapterId: string): Promise<Omit<Proposal, "voter_ids">[]> {
   const db = serviceClient();
   if (db) {
     const data = must(
