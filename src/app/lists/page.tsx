@@ -1,3 +1,4 @@
+import Link from "next/link";
 import type { Metadata } from "next";
 import { ListsClient } from "./ListsClient";
 
@@ -13,6 +14,10 @@ export default function ListsPage() {
       <p className="mt-3 max-w-2xl text-lg">
         Pick the lists you trust. Books rise by how many of your chosen lists include them, so the books that keep
         showing up across very different lists come first.
+      </p>
+      <p className="mt-2 max-w-2xl text-muted">
+        Want to read one book all the way through, together?{" "}
+        <Link href="/marathons" className="font-semibold text-ink underline">Try a read-aloud marathon</Link>.
       </p>
       <ListsClient />
     </div>

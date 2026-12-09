@@ -1,0 +1,287 @@
+{
+  "id": "new-testament",
+  "title": "The New Testament",
+  "tradition": "Christian",
+  "text": "kjv-new-testament",
+  "edition": "Word counts from the King James Version. Any translation works; counts differ by a few percent.",
+  "about": "All twenty-seven books, from Matthew to Revelation: four Gospels, the story of the first churches, twenty-one letters and a closing vision. About nineteen hours of reading, so it's a weekend lock-in.",
+  "finish": {
+    "passage": "Revelation 22:20–21",
+    "note": "The New Testament ends with a two-verse blessing. Read it together, then let each person share the book or line from the weekend they'll carry home."
+  },
+  "contributors": [],
+  "chunks": [
+    {
+      "from": "Matthew 1",
+      "to": "Matthew 4",
+      "difficulty": 2
+    },
+    {
+      "from": "Matthew 5",
+      "to": "Matthew 7",
+      "difficulty": 4,
+      "setup": "The Sermon on the Mount. Familiar lines come thick and fast; give it to steady readers and ask listeners to keep one sentence."
+    },
+    {
+      "from": "Matthew 8",
+      "to": "Matthew 12",
+      "difficulty": 2
+    },
+    {
+      "from": "Matthew 13",
+      "to": "Matthew 17",
+      "difficulty": 2
+    },
+    {
+      "from": "Matthew 18",
+      "to": "Matthew 23",
+      "difficulty": 3
+    },
+    {
+      "from": "Matthew 24",
+      "to": "Matthew 25",
+      "difficulty": 4,
+      "setup": "Jesus speaks about the end of the age on the Mount of Olives, then three parables: the ten virgins, the talents, the sheep and the goats."
+    },
+    {
+      "from": "Matthew 26",
+      "to": "Matthew 28",
+      "difficulty": 2
+    },
+    {
+      "from": "Mark 1",
+      "to": "Mark 4",
+      "difficulty": 1,
+      "setup": "Mark is the shortest and fastest Gospel. A good place for newer readers to take longer turns."
+    },
+    {
+      "from": "Mark 5",
+      "to": "Mark 8",
+      "difficulty": 1
+    },
+    {
+      "from": "Mark 9",
+      "to": "Mark 12",
+      "difficulty": 2
+    },
+    {
+      "from": "Mark 13",
+      "to": "Mark 16",
+      "difficulty": 2
+    },
+    {
+      "from": "Luke 1",
+      "to": "Luke 2",
+      "difficulty": 2
+    },
+    {
+      "from": "Luke 3",
+      "to": "Luke 6",
+      "difficulty": 3,
+      "setup": "Chapter 3 includes a long genealogy. Read the names steadily without stopping; it goes faster than it looks."
+    },
+    {
+      "from": "Luke 7",
+      "to": "Luke 9",
+      "difficulty": 2
+    },
+    {
+      "from": "Luke 10",
+      "to": "Luke 14",
+      "difficulty": 2
+    },
+    {
+      "from": "Luke 15",
+      "to": "Luke 19",
+      "difficulty": 2
+    },
+    {
+      "from": "Luke 20",
+      "to": "Luke 24",
+      "difficulty": 2
+    },
+    {
+      "from": "John 1",
+      "to": "John 4",
+      "difficulty": 4,
+      "setup": "John opens with a poem about the Word. It is slower and more reflective than the other three Gospels; let it breathe."
+    },
+    {
+      "from": "John 5",
+      "to": "John 8",
+      "difficulty": 3
+    },
+    {
+      "from": "John 9",
+      "to": "John 12",
+      "difficulty": 2
+    },
+    {
+      "from": "John 13",
+      "to": "John 17",
+      "difficulty": 4,
+      "setup": "The Last Supper and Jesus' long farewell to his disciples, ending with his prayer in chapter 17. Give it to readers who can keep a quiet, even pace."
+    },
+    {
+      "from": "John 18",
+      "to": "John 21",
+      "difficulty": 2
+    },
+    {
+      "from": "Acts 1",
+      "to": "Acts 7",
+      "difficulty": 2,
+      "setup": "Acts picks up where Luke ends, written by the same author. Chapter 7 is Stephen's long speech retelling Israel's story."
+    },
+    {
+      "from": "Acts 8",
+      "to": "Acts 14",
+      "difficulty": 2
+    },
+    {
+      "from": "Acts 15",
+      "to": "Acts 21",
+      "difficulty": 2
+    },
+    {
+      "from": "Acts 22",
+      "to": "Acts 28",
+      "difficulty": 2,
+      "setup": "Paul's trials and the shipwreck on the way to Rome. Fast and dramatic."
+    },
+    {
+      "from": "Romans 1",
+      "to": "Romans 8",
+      "difficulty": 5,
+      "setup": "Paul's most closely argued letter. Tell listeners it's one long argument, written to a church he hadn't met yet, building to chapter 8. Strong readers, steady pace."
+    },
+    {
+      "from": "Romans 9",
+      "to": "Romans 16",
+      "difficulty": 4
+    },
+    {
+      "from": "1 Corinthians 1",
+      "to": "1 Corinthians 9",
+      "difficulty": 3,
+      "setup": "From here on these are letters, and each one answers a real church's problems. Before each letter, say in a sentence who it was written to."
+    },
+    {
+      "from": "1 Corinthians 10",
+      "to": "1 Corinthians 16",
+      "difficulty": 3,
+      "setup": "Chapter 13 (love) and chapter 15 (resurrection) are two of the most read-aloud chapters in the Bible."
+    },
+    {
+      "from": "2 Corinthians 1",
+      "to": "2 Corinthians 13",
+      "difficulty": 4
+    },
+    {
+      "from": "Galatians 1",
+      "to": "Ephesians 6",
+      "label": "Galatians and Ephesians",
+      "difficulty": 4
+    },
+    {
+      "from": "Philippians 1",
+      "to": "2 Thessalonians 3",
+      "label": "Philippians, Colossians, 1 and 2 Thessalonians",
+      "difficulty": 3
+    },
+    {
+      "from": "1 Timothy 1",
+      "to": "Philemon 1",
+      "label": "1 and 2 Timothy, Titus and Philemon",
+      "difficulty": 3,
+      "setup": "Personal letters from an older man to younger leaders. 2 Timothy is Paul's last letter, written from prison."
+    },
+    {
+      "from": "Hebrews 1",
+      "to": "Hebrews 13",
+      "difficulty": 5,
+      "setup": "A long sermon in letter form, full of references to the temple and the Old Testament. Chapter 11 is the roll call of faith, a good chapter to hand to a strong reader."
+    },
+    {
+      "from": "James 1",
+      "to": "2 Peter 3",
+      "label": "James, 1 and 2 Peter",
+      "difficulty": 3
+    },
+    {
+      "from": "1 John 1",
+      "to": "Jude 1",
+      "label": "1, 2 and 3 John, and Jude",
+      "difficulty": 2
+    },
+    {
+      "from": "Revelation 1",
+      "to": "Revelation 11",
+      "difficulty": 4,
+      "setup": "John's vision, full of symbols: lampstands, seals, trumpets. Don't stop to decode; read it like a vivid dream and let the pictures land."
+    },
+    {
+      "from": "Revelation 12",
+      "to": "Revelation 22",
+      "difficulty": 4,
+      "setup": "The last stretch of the weekend. It ends with a new heaven and a new earth; save energy for a strong final reader."
+    }
+  ],
+  "presets": [
+    {
+      "id": "weekend",
+      "name": "Weekend lock-in",
+      "days": [
+        {
+          "label": "Friday",
+          "start": "16:00",
+          "end": "24:00"
+        },
+        {
+          "label": "Saturday",
+          "start": "07:00",
+          "end": "21:00"
+        }
+      ],
+      "nightAfter": 17,
+      "breaks": [
+        {
+          "after": 4,
+          "label": "Dinner",
+          "minutes": 45
+        },
+        {
+          "after": 11,
+          "label": "Stretch",
+          "minutes": 15
+        },
+        {
+          "after": 17,
+          "label": "Wind down",
+          "minutes": 15
+        },
+        {
+          "after": 24,
+          "label": "Speed hike",
+          "minutes": 30
+        },
+        {
+          "after": 28,
+          "label": "Lunch",
+          "minutes": 45
+        },
+        {
+          "after": 33,
+          "label": "Activity",
+          "minutes": 30
+        },
+        {
+          "after": 36,
+          "label": "Dinner",
+          "minutes": 40
+        }
+      ],
+      "finishMinutes": 30
+    }
+  ]
+}
