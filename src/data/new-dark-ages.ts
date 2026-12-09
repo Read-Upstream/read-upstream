@@ -76,3 +76,9 @@ export const BOOK_QUOTE = {
   text: "[C]omplex and elaborate forms of knowledge like history, philosophy and science are not inevitable parts of human culture. Rather, they depend on literacy.",
   source: "larb" as SourceKey,
 };
+
+/** A third point, on a different aspect: what losing reading does to how well we think. Verbatim from the essay. */
+export const COGNITION_QUOTE = {
+  text: "The collapse of reading is driving declines in various measures of cognitive ability.",
+  source: "essay" as SourceKey,
+};
