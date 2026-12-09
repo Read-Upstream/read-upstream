@@ -1,0 +1,22 @@
+const { chromium } = require('playwright');
+const fs = require('fs');
+(async () => {
+  const tm = JSON.parse(fs.readFileSync('/home/user/scratch/v5/timing.json'));
+  let html = fs.readFileSync('/home/user/read-upstream/scripts/how-a-club-works-video.html', 'utf8');
+  const css = fs.readFileSync('/tmp/css.txt','utf8').trim();
+  html = html.replace(/href="\/_next\/static\/chunks\/[^"]+\.css"/, `href="${css}"`);
+  fs.rmSync('/home/user/scratch/v5/rec', { recursive: true, force: true });
+  const b = await chromium.launch();
+  const ctx = await b.newContext({ viewport: { width: 1280, height: 720 }, recordVideo: { dir: '/home/user/scratch/v5/rec', size: { width: 1280, height: 720 } } });
+  await ctx.route('http://localhost:3123/__video', r => r.fulfill({ body: html, contentType: 'text/html; charset=utf-8' }));
+  const p = await ctx.newPage();
+  const t0 = Date.now();
+  await p.goto('http://localhost:3123/__video', { waitUntil: 'networkidle' });
+  await p.evaluate(() => document.fonts.ready);
+  await p.waitForTimeout(500);
+  const start = (Date.now() - t0) / 1000;
+  await p.evaluate(([T, L]) => { window.SCENES = T; window.LATE = L; window.play(); }, [tm.T, tm.late]);
+  await p.waitForTimeout(tm.total * 1000 + 500);
+  await ctx.close(); await b.close();
+  fs.writeFileSync('/home/user/scratch/v5/start.txt', String(start));
+})();

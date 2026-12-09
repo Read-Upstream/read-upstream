@@ -23,6 +23,8 @@ import { ChapterPreview } from "@/components/ChapterPreview";
 import { BookCarousel } from "@/components/BookCarousel";
 import { Cover } from "@/components/Cover";
 import { RecordDemo } from "@/components/RecordDemo";
+import { FeatureCallouts, type Callout } from "@/components/FeatureCallouts";
+import { PinIcon, RecordIcon, ShelfIcon } from "@/components/ClubIcons";
 import { getChapters } from "@/lib/db";
 import type { ChapterWithMeetings } from "@/lib/types";
 import { todayISO } from "@/lib/dates";
@@ -62,6 +64,28 @@ const STAT_ICON = {
   book: IconOpenBook,
   kid: IconExample,
 };
+
+const REFLECT: Callout[] = [
+  {
+    icon: RecordIcon,
+    title: "A record of every meeting",
+    body: "Your club's whole history in one place, including books you read before joining Read Upstream: stars, the questions each book raised, and who should read it. Filled in on your phones in two minutes. No names, ever.",
+  },
+  {
+    icon: ShelfIcon,
+    title: "A deep look at every listed book",
+    body: "Each book on our lists has its own page: which trusted lists recommend it, what clubs thought, reading time and level, and discussion questions where we have them.",
+    href: "/books",
+    cta: "Browse the books",
+  },
+  {
+    icon: PinIcon,
+    title: "Inspiration from other clubs",
+    body: "See what other clubs are reading and how they rated it, so your next pick comes from people like you.",
+    href: "/clubs",
+    cta: "See what clubs are reading",
+  },
+];
 
 const WHY_CLUB: [typeof IconMonthly, string][] = [
   [IconMonthly, "One routine time"],
@@ -466,10 +490,16 @@ export default async function Home() {
               playsInline
               preload="metadata"
             />
-            <div className="mt-8 space-y-8">
-              <StepCards label="Starting a book club" items={STEPS} icons={STEP_ICONS} />
-              <StepCards label="How a meeting runs" items={FORMAT} icons={FORMAT_ICONS} />
-            </div>
+            <details className="group mt-6 max-w-3xl rounded-lg border border-line bg-surface">
+              <summary className="flex min-h-12 cursor-pointer list-none items-center justify-between gap-3 px-4 font-semibold [&::-webkit-details-marker]:hidden">
+                Read the steps instead
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true" className="transition-transform group-open:rotate-180"><path d="M6 9l6 6 6-6" /></svg>
+              </summary>
+              <div className="space-y-8 border-t border-line px-4 py-6">
+                <StepCards label="Starting a book club" items={STEPS} icons={STEP_ICONS} />
+                <StepCards label="How a meeting runs" items={FORMAT} icons={FORMAT_ICONS} />
+              </div>
+            </details>
           </Tool>
 
           <Tool
@@ -484,10 +514,19 @@ export default async function Home() {
           <Tool
             n={4}
             icon={<IconRecord className="size-14" />}
-            title="A record of every meeting"
-            lead="Two minutes on your phones before you leave. No names, ever."
+            title="Reflection and inspiration"
+            lead="A lasting record of everything your club has read, and plenty of ideas for what to read next."
           >
-            <RecordDemo />
+            <RecordDemo
+              aside={
+                <div className="max-w-md">
+                  <FeatureCallouts items={REFLECT} />
+                  <p className="mt-6 text-sm text-fg-muted">
+                    The phone is the real meeting record form with sample answers. Tap a rating or edit a question. Nothing here is saved.
+                  </p>
+                </div>
+              }
+            />
           </Tool>
         </ol>
       </section>
