@@ -87,7 +87,7 @@ export default async function MeetingPage({ params }: PageProps<"/c/[slug]/m/[nu
           myId={me.id}
           canRun={member.canRun}
           isOrganizer={role === "organizer"}
-          forFamilies={isKidsClub(c.audience) || c.audience === "family"}
+          forFamilies={isKidsClub(c.audience)}
           rsvps={member.rsvps}
           count={headCount(member.rsvps)}
           questions={member.questions}

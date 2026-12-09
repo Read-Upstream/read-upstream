@@ -70,7 +70,7 @@ function RsvpCard({ slug, number, myId, rsvps, count, forFamilies }: Props) {
             disabled={pending}
             aria-pressed={mine?.answer === a}
             onClick={() => run(() => rsvp(slug, number, a, guests))}
-            className={mine?.answer === a ? "btn-primary" : "btn-secondary"}
+            className="chip"
           >
             {LABEL[a]}
           </button>
