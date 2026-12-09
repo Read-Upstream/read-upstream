@@ -6,6 +6,7 @@ import { useRouter } from "next/navigation";
 import QRCode from "qrcode";
 import { proposeBook, voteProposal, withdrawProposal } from "@/app/member-actions";
 import type { Proposal } from "@/lib/members";
+import type { Pick } from "@/lib/switchups";
 import { SITE } from "@/lib/site";
 import { BookPicker, type PickedBook } from "@/components/BookPicker";
 import { Cover } from "@/components/Cover";
@@ -91,6 +92,8 @@ export function MemberArea({
   memberCount,
   joined,
   voting = false,
+  picks = [],
+  cap = null,
 }: {
   slug: string;
   clubName: string;
@@ -103,6 +106,9 @@ export function MemberArea({
   joined: boolean;
   /** The club votes on proposed books. */
   voting?: boolean;
+  picks?: Pick[];
+  /** Max open proposals per member; null = no limit. */
+  cap?: number | null;
 }) {
   const router = useRouter();
   const [pending, start] = useTransition();
@@ -110,6 +116,7 @@ export function MemberArea({
   const [book, setBook] = useState<PickedBook | null>(null);
   const [note, setNote] = useState("");
   const [error, setError] = useState("");
+  const [pickError, setPickError] = useState("");
 
   function submit() {
     if (!book) return setError("Choose a book first.");
@@ -157,6 +164,7 @@ export function MemberArea({
             : isOrganizer
               ? "Make one the next book from your organizer tools."
               : "The organizer picks the next book."}
+          {cap != null ? ` You can have up to ${cap} proposed at a time.` : ""}
         </p>
         <div className="mt-4">
           <ProposalList
@@ -213,6 +221,43 @@ export function MemberArea({
           <button type="button" onClick={() => setAdding(true)} className="btn-primary mt-5">Propose a book</button>
         )}
       </div>
+
+      {picks.length > 0 && (
+        <div className="card p-5">
+          <h3 className="text-subheading">This week&rsquo;s switch-up picks</h3>
+          <p className="mt-1 text-sm text-fg-muted">Six books for the kinds your club has read least of lately. New ones every Monday.</p>
+          <ul className="mt-3 divide-y divide-line">
+            {picks.map((p) => {
+              const already = proposals.some((x) => x.title === p.title);
+              return (
+                <li key={p.id} className="flex flex-wrap items-center gap-x-3 gap-y-1 py-3">
+                  <span className="min-w-0 flex-1">
+                    <span className="serif block text-lg leading-tight">{p.title}</span>
+                    <span className="block text-sm text-fg-muted">{p.author}</span>
+                    <span className="block text-xs text-fg-muted">{p.reason}</span>
+                  </span>
+                  <button
+                    type="button"
+                    disabled={pending || already}
+                    onClick={() =>
+                      start(async () => {
+                        const r = await proposeBook(slug, { title: p.title, author: p.author, note: "From this week's switch-up picks" });
+                        if (!r.ok) setPickError(r.error);
+                        else setPickError("");
+                        router.refresh();
+                      })
+                    }
+                    className="btn-secondary min-h-10 px-3 text-sm"
+                  >
+                    {already ? "Proposed" : "Propose"}
+                  </button>
+                </li>
+              );
+            })}
+          </ul>
+          {pickError && <p role="alert" className="mt-2 font-semibold">{pickError}</p>}
+        </div>
+      )}
 
       {inviteCode && (
         <div className="card p-5">

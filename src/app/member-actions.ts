@@ -128,8 +128,12 @@ export async function proposeBook(
   if (!c || !(await roleIn(c.id, me.id))) return { ok: false, error: "Only members can propose books." };
   const title = clean(input.title, 200);
   if (!title) return { ok: false, error: "Choose a book." };
-  if ((await countOpenProposalsBy(c.id, me.id)) >= 5)
-    return { ok: false, error: "You have 5 books proposed already. Withdraw one to add another." };
+  const cap = c.proposal_cap === undefined ? 5 : c.proposal_cap;
+  if (cap != null && (await countOpenProposalsBy(c.id, me.id)) >= cap)
+    return {
+      ok: false,
+      error: cap === 1 ? "You have a book proposed already. Withdraw it to add another." : `You have ${cap} books proposed already. Withdraw one to add another.`,
+    };
   let author = clean(input.author, 120) || null;
   let cover_url: string | null = null;
   const known = byTitle.get(title.toLowerCase());

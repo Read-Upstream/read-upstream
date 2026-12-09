@@ -13,6 +13,7 @@ import { CopyShare } from "@/components/CopyShare";
 import { AudienceIcon, CalendarIcon, PinIcon, ShelfIcon } from "@/components/ClubIcons";
 import { AUDIENCE_LABEL, cityOf } from "@/lib/clubs";
 import { SITE } from "@/lib/site";
+import { weeklyPicks } from "@/lib/switchups";
 import { detailsFor, headCount, myRsvps, rsvpsFor } from "@/lib/meetings";
 import Link from "next/link";
 import { meetingDateLabel, monthLabel } from "@/lib/history";
@@ -36,7 +37,15 @@ export default async function ChapterPage({ params, searchParams }: PageProps<"/
       ? await (async () => {
           const [priv, proposals, members] = await Promise.all([chapterPrivate(slug), openProposals(c.id), membersOf(c.id)]);
           const canInvite = role === "organizer" || priv?.whoCanInvite === "members";
-          return { proposals, count: members.length, inviteCode: canInvite ? priv?.inviteCode ?? null : null, voting: priv?.bookPicking === "vote" };
+          const picks = priv?.mix && priv.listed ? weeklyPicks(c, priv.mix) : [];
+          return {
+            proposals,
+            count: members.length,
+            inviteCode: canInvite ? priv?.inviteCode ?? null : null,
+            voting: priv?.bookPicking === "vote",
+            picks,
+            cap: priv?.proposalCap ?? null,
+          };
         })()
       : null;
 
@@ -186,6 +195,8 @@ export default async function ChapterPage({ params, searchParams }: PageProps<"/
           memberCount={member.count}
           joined={joined === "1"}
           voting={member.voting}
+          picks={member.picks}
+          cap={member.cap}
         />
       )}
 

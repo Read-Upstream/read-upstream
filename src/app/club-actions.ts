@@ -6,7 +6,8 @@ import { randomBytes } from "crypto";
 import { createClub, placeHistory, rawChapter, removeMeeting, saveMeeting, updateClub, type ChapterPatch, type NewMeeting } from "@/lib/db";
 import { MAX_HISTORY_ROWS, parseHistory, placeDates } from "@/lib/history";
 import { organizerAccess, withExtras, type OrganizerData } from "@/lib/organizer";
-import { addMember, currentPerson, getProposal, removeMember, setProposalStatus } from "@/lib/members";
+import { cleanMix } from "@/lib/genres";
+import { addMember, addProposal, currentPerson, getProposal, removeMember, setProposalStatus } from "@/lib/members";
 import {
   CRITERIA_SUGGESTIONS,
   FORMAT_DEFAULTS,
@@ -314,6 +315,34 @@ export async function setBookPicking(a: Auth, mode: "organizer" | "vote"): Promi
   const v = await organizerAccess(a.slug, a.key);
   if (!v) return NO_ACCESS;
   await updateClub(v.chapter.id, { book_picking: mode === "vote" ? "vote" : "organizer" });
+  return refreshed(a);
+}
+
+export async function setMix(a: Auth, mix: unknown): Promise<Result> {
+  const v = await organizerAccess(a.slug, a.key);
+  if (!v) return NO_ACCESS;
+  const m = cleanMix(mix);
+  if (typeof m === "string") return { ok: false, error: m };
+  await updateClub(v.chapter.id, { mix: m });
+  return refreshed(a);
+}
+
+export async function setProposalCap(a: Auth, cap: number | null): Promise<Result> {
+  const v = await organizerAccess(a.slug, a.key);
+  if (!v) return NO_ACCESS;
+  const n = cap == null ? null : Math.max(1, Math.min(50, Math.round(Number(cap)) || 5));
+  await updateClub(v.chapter.id, { proposal_cap: n });
+  return refreshed(a);
+}
+
+/** Organizer adds one of this week's picks to the proposed books. */
+export async function proposePick(a: Auth, title: string, author: string): Promise<Result> {
+  const base = await organizerAccess(a.slug, a.key);
+  if (!base) return NO_ACCESS;
+  const v = await withExtras(base);
+  const pick = v.picks.find((p) => p.title === title && p.author === author);
+  if (!pick) return { ok: false, error: "That pick isn't on this week's list anymore." };
+  await addProposal({ chapter_id: v.chapter.id, person_id: v.me?.id ?? null, title: pick.title, author: pick.author, cover_url: null, note: "From this week's switch-up picks" });
   return refreshed(a);
 }
 
