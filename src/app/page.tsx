@@ -11,6 +11,7 @@ import {
   IconInvite,
   IconLists,
   IconMonthly,
+  IconGrowth,
   IconOpenBook,
   IconPhone,
   IconPickNext,
@@ -62,10 +63,11 @@ const STAT_ICON = {
   kid: IconExample,
 };
 
-const WHY_CLUB: [typeof IconMonthly, string, string][] = [
-  [IconMonthly, "One time per month", "Often enough to keep you reading, light enough to fit around family life."],
-  [IconFriends, "Friends who hold you to it", "A date on the calendar and a few people expecting you gets the book finished."],
-  [IconExample, "Kids who see a reader at home", "Kids copy what they see. Let them see you pick up a book instead of a phone."],
+const WHY_CLUB: [typeof IconMonthly, string][] = [
+  [IconMonthly, "One routine time"],
+  [IconFriends, "Friends who hold you to it"],
+  [IconGrowth, "Tremendous personal growth over time"],
+  [IconExample, "Greater positive influence on your kids"],
 ];
 
 function Tool({ n, icon, title, lead, children }: { n: number; icon: ReactNode; title: string; lead: string; children: ReactNode }) {
@@ -356,14 +358,11 @@ export default async function Home() {
       <section className="bg-surface/70 py-14" aria-labelledby="why-club">
         <div className="mx-auto max-w-5xl px-4">
           <h2 id="why-club" className="text-headline">Why start a book club</h2>
-          <ul className="mt-8 grid gap-8 sm:grid-cols-3">
-            {WHY_CLUB.map(([I, label, line]) => (
-              <li key={label} className="flex items-start gap-4 sm:flex-col sm:gap-3">
+          <ul className="mt-8 grid gap-8 sm:grid-cols-2 lg:grid-cols-4">
+            {WHY_CLUB.map(([I, label]) => (
+              <li key={label} className="flex items-center gap-4 lg:flex-col lg:items-start lg:gap-3">
                 <I className="size-16 shrink-0" />
-                <div>
-                  <h3 className="text-subheading">{label}</h3>
-                  <p className="mt-1 text-sm text-fg-muted">{line}</p>
-                </div>
+                <h3 className="text-subheading">{label}</h3>
               </li>
             ))}
           </ul>

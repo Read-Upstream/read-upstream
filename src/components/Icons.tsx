@@ -117,6 +117,21 @@ export function IconFriends(p: P) {
   );
 }
 
+/** Books stacked into rising steps, the tallest marked in salmon: growth over time. */
+export function IconGrowth(p: P) {
+  return (
+    <Svg {...p}>
+      <rect x="7" y="29" width="9" height="11" rx="1" />
+      <rect x="19.5" y="21" width="9" height="19" rx="1" />
+      <rect x="32" y="11" width="9" height="29" rx="1" />
+      <path d="M7 33 h9 M19.5 25 h9 M19.5 36 h9" />
+      <path d="M32 15 h9 M32 36 h9" />
+      <path d="M32 19 h9 v3 h-9 Z" fill={SALMON} stroke={SALMON} strokeWidth="1" />
+      <Ripples y={44} />
+    </Svg>
+  );
+}
+
 /** A parent and a kid reading. */
 export function IconExample(p: P) {
   return (
