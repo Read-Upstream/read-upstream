@@ -24,7 +24,7 @@ export default async function Start({ searchParams }: PageProps<"/start">) {
       <p className="eyebrow">No cost. Completely free.</p>
       {bring ? (
         <>
-          <h1 className="mt-2 text-4xl leading-tight sm:text-5xl">Bring your book club</h1>
+          <h1 className="mt-2 text-title">Bring your book club</h1>
           <p className="mt-3 max-w-2xl text-lg">
             Keep your name, your people and your schedule. Answer a few questions, then paste in the books you&rsquo;ve
             already read and invite your members. About five minutes.
@@ -32,7 +32,7 @@ export default async function Start({ searchParams }: PageProps<"/start">) {
         </>
       ) : (
         <>
-          <h1 className="mt-2 text-4xl leading-tight sm:text-5xl">Start a book club with your community</h1>
+          <h1 className="mt-2 text-title">Start a book club with your community</h1>
           <p className="mt-3 max-w-2xl text-lg">
             Three people and a book is enough. Answer two questions and your club&rsquo;s page is ready. Then take two minutes
             to set the place, the time and the first book. Already meeting? Choose &ldquo;A club that already meets&rdquo;.
@@ -44,22 +44,22 @@ export default async function Start({ searchParams }: PageProps<"/start">) {
         <StartForm key={bring ? "existing" : "new"} initialKind={bring ? "existing" : "new"} />
       </div>
 
-      <section className="mt-16 border-t border-rule pt-10" aria-labelledby="get">
-        <h2 id="get" className="text-2xl sm:text-3xl">What your club gets</h2>
+      <section className="mt-16 border-t border-line pt-10" aria-labelledby="get">
+        <h2 id="get" className="text-headline">What your club gets</h2>
         <ul className="mt-6 grid gap-6 sm:grid-cols-2">
           {GET.map(({ icon: Icon, title, body }) => (
             <li key={title} className="flex gap-4">
               <span className="mt-0.5 shrink-0"><Icon size={36} /></span>
               <div>
                 <p className="font-semibold">{title}</p>
-                <p className="mt-0.5 text-muted">{body}</p>
+                <p className="mt-0.5 text-fg-muted">{body}</p>
               </div>
             </li>
           ))}
         </ul>
-        <p className="mt-8 text-muted">
+        <p className="mt-8 text-fg-muted">
           No accounts, no ads, no affiliate links. See a club in action:{" "}
-          <Link href="/c/provo-dads" className="font-semibold text-ink underline">Dad Book Club, Provo</Link>.
+          <Link href="/c/provo-dads" className="link">Dad Book Club, Provo</Link>.
         </p>
       </section>
     </div>

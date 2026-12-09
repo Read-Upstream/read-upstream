@@ -61,8 +61,8 @@ export default function BringPage() {
   return (
     <div className="mx-auto max-w-5xl px-4 py-10 sm:py-14">
       <p className="eyebrow">For book clubs that already meet</p>
-      <h1 className="mt-2 max-w-3xl text-4xl leading-tight sm:text-6xl">Your club isn&rsquo;t the only one reading upstream.</h1>
-      <p className="serif mt-4 max-w-2xl text-xl leading-snug sm:text-2xl">
+      <h1 className="mt-2 max-w-3xl text-title leading-tight sm:text-display">Your club isn&rsquo;t the only one reading upstream.</h1>
+      <p className="serif mt-4 max-w-2xl text-subheading leading-snug sm:text-heading">
         Join a network of book clubs, led by parents, keeping their families reading in a post-literate age. See what other clubs
         read, how they rated it, and the questions it raised. Bring your club&rsquo;s history with you. Free forever, no ads.
       </p>
@@ -71,47 +71,47 @@ export default function BringPage() {
         <Link href="/clubs" className="btn-secondary">See what clubs are reading</Link>
       </div>
       {flagship && (
-        <p className="mt-4 text-muted">
+        <p className="mt-4 text-fg-muted">
           {flagship.name} has met in {flagship.place.split(",")[0]} since {flagship.founded}. About five minutes to set up.
         </p>
       )}
 
       <section className="mt-14 grid gap-6 md:grid-cols-3" aria-label="Why clubs join">
         {REASONS.map((r, i) => (
-          <div key={r.title} className="border-t-4 border-salmon pt-4">
+          <div key={r.title} className="border-t-4 border-accent pt-4">
             <p className="eyebrow">{i + 1}</p>
-            <h2 className="mt-1 text-2xl leading-tight">{r.title}</h2>
+            <h2 className="mt-1 text-heading leading-tight">{r.title}</h2>
             <p className="mt-2">{r.body}</p>
           </div>
         ))}
       </section>
 
       <section className="mt-16" aria-labelledby="tools">
-        <h2 id="tools" className="text-3xl sm:text-4xl">Tools to run your club</h2>
-        <p className="mt-2 max-w-2xl text-muted">Everything an organizer does, on a phone, in a few minutes a month.</p>
+        <h2 id="tools" className="text-headline">Tools to run your club</h2>
+        <p className="mt-2 max-w-2xl text-fg-muted">Everything an organizer does, on a phone, in a few minutes a month.</p>
         <ul className="mt-6 grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
           {CLUB_TOOLS.map(({ icon: Icon, title, body }) => (
             <li key={title} className="card p-5">
               <Icon size={36} />
               <p className="mt-3 text-lg font-semibold">{title}</p>
-              <p className="mt-1 text-muted">{body}</p>
+              <p className="mt-1 text-fg-muted">{body}</p>
             </li>
           ))}
         </ul>
       </section>
 
-      <section className="mt-16 rounded-lg bg-ink p-6 text-paper sm:p-10" aria-labelledby="marathons">
-        <p className="eyebrow text-paper/80">Read-aloud marathons</p>
-        <h2 id="marathons" className="mt-1 max-w-2xl text-3xl text-paper sm:text-4xl">Read a whole book aloud, together, in one go</h2>
+      <section className="mt-16 rounded-lg bg-band p-6 text-on-band sm:p-10" aria-labelledby="marathons">
+        <p className="eyebrow text-on-band/80">Read-aloud marathons</p>
+        <h2 id="marathons" className="mt-1 max-w-2xl text-headline text-on-band sm:text-headline">Read a whole book aloud, together, in one go</h2>
         <p className="mt-3 max-w-2xl">
           Once a year, try something your club will talk about for years: a whole book, cover to cover, one voice at a time. We give
           you the plan and the paperwork.
         </p>
         <ul className="mt-6 grid gap-5 sm:grid-cols-2">
           {MARATHON_TOOLS.map((t) => (
-            <li key={t.title} className="border-l-2 border-salmon pl-4">
-              <p className="font-semibold text-paper">{t.title}</p>
-              <p className="mt-1 text-paper/85">{t.body}</p>
+            <li key={t.title} className="border-l-2 border-accent pl-4">
+              <p className="font-semibold text-on-band">{t.title}</p>
+              <p className="mt-1 text-on-band/85">{t.body}</p>
             </li>
           ))}
         </ul>
@@ -119,13 +119,13 @@ export default function BringPage() {
       </section>
 
       <section className="mt-16" aria-labelledby="how">
-        <h2 id="how" className="text-3xl sm:text-4xl">How bringing your club works</h2>
+        <h2 id="how" className="text-headline">How bringing your club works</h2>
         <ol className="mt-6 grid gap-4 sm:grid-cols-5">
           {STEPS.map(([title, body], i) => (
             <li key={title} className="card p-4">
-              <p className="serif text-3xl text-salmon">{i + 1}</p>
+              <p className="serif text-headline text-accent">{i + 1}</p>
               <p className="mt-1 font-semibold">{title}</p>
-              <p className="mt-1 text-sm text-muted">{body}</p>
+              <p className="mt-1 text-sm text-fg-muted">{body}</p>
             </li>
           ))}
         </ol>
@@ -133,12 +133,12 @@ export default function BringPage() {
       </section>
 
       <section className="mt-16 max-w-3xl" aria-labelledby="faq">
-        <h2 id="faq" className="text-3xl">Questions organizers ask</h2>
-        <dl className="mt-4 divide-y divide-rule border-y border-rule">
+        <h2 id="faq" className="text-headline">Questions organizers ask</h2>
+        <dl className="mt-4 divide-y divide-line border-y border-line">
           {FAQ.map(([q, a]) => (
             <div key={q} className="py-4">
               <dt className="font-semibold">{q}</dt>
-              <dd className="mt-1 text-muted">{a}</dd>
+              <dd className="mt-1 text-fg-muted">{a}</dd>
             </div>
           ))}
         </dl>

@@ -1,0 +1,49 @@
+{
+  "$comment": "Old class names and the tokens that replaced them. Shown on /design-system; scripts/tokens-codemod.mjs applies them.",
+  "retired": [
+    [
+      "text-ink, border-ink",
+      "text-fg, border-fg"
+    ],
+    [
+      "bg-ink text-paper (selected)",
+      "chip / segment with aria-pressed (or bg-fg text-page)"
+    ],
+    [
+      "bg-ink text-paper (section)",
+      "band"
+    ],
+    [
+      "bg-paper / bg-card",
+      "bg-page / bg-surface"
+    ],
+    [
+      "text-muted",
+      "text-fg-muted"
+    ],
+    [
+      "border-rule / border-stream",
+      "border-line / border-line-strong"
+    ],
+    [
+      "bg-salmon / hover:bg-salmon-deep",
+      "bg-accent / hover:bg-accent-hover"
+    ],
+    [
+      "text-salmon-deep",
+      "text-accent-text"
+    ],
+    [
+      "text-4xl sm:text-5xl",
+      "text-title"
+    ],
+    [
+      "text-3xl sm:text-4xl",
+      "text-headline"
+    ],
+    [
+      "text-2xl / text-xl",
+      "text-heading / text-subheading"
+    ]
+  ]
+}

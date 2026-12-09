@@ -31,8 +31,8 @@ export default async function Join({ params, searchParams }: PageProps<"/c/[slug
       <div className="mt-2 flex items-center gap-3">
         <AudienceIcon audience={c.audience} size={48} />
         <div>
-          <h1 className="text-3xl leading-tight sm:text-4xl">{c.name}</h1>
-          <p className="text-muted">
+          <h1 className="text-title">{c.name}</h1>
+          <p className="text-fg-muted">
             {AUDIENCE_LABEL[c.audience]}
             {c.schedule ? ` · ${c.schedule}` : ""}
           </p>
@@ -46,7 +46,7 @@ export default async function Join({ params, searchParams }: PageProps<"/c/[slug
 
       {!valid ? (
         <div className="card mt-6 p-5">
-          <p className="serif text-xl">This invite link has expired.</p>
+          <p className="serif text-subheading">This invite link has expired.</p>
           <p className="mt-1">Ask whoever sent it for a new one. You can still see the club&rsquo;s page.</p>
           <Link href={`/c/${slug}`} className="btn-secondary mt-4">See the club page</Link>
         </div>

@@ -1,28 +1,28 @@
 @import "tailwindcss";
+@import "./tokens.css";
 
-@theme {
-  --color-ink: #1e2e3a;
-  --color-paper: #f6f1e7;
-  --color-salmon: #d9826a;
-  --color-salmon-deep: #c46f57;
-  --color-stream: #7a8a92;
-  --color-muted: #4a5a64;
-  --color-card: #fffdf8;
-  --color-rule: #d8cfbd;
-  --font-serif: var(--font-newsreader), Georgia, serif;
-  --font-sans: var(--font-inter), system-ui, sans-serif;
-}
+/* Read Upstream design system. Tokens live in src/design/tokens.json and are
+   generated into tokens.css. This file holds base styles and the shared
+   component classes. Every page uses these; see /design-system for the
+   living reference. `npm run lint` fails on raw colours or retired classes. */
+
+/* Classes the /design-system page builds from token names. */
+@source inline("text-{display,title,headline,heading,subheading,lg,base,sm,xs} shadow-{sm,md,lg}");
+
+@custom-variant dark (&:where([data-theme="dark"], [data-theme="dark"] *));
+
+/* ---------- Base ---------- */
 
 html {
-  background: var(--color-paper);
-  color: var(--color-ink);
+  background: var(--page);
+  color: var(--fg);
   -webkit-text-size-adjust: 100%;
 }
 
 body {
   font-family: var(--font-sans);
-  background: var(--color-paper);
-  color: var(--color-ink);
+  background: var(--page);
+  color: var(--fg);
   /* full-bleed rows use 100vw, which counts the scrollbar */
   overflow-x: clip;
 }
@@ -36,7 +36,7 @@ h1, h2, h3, .serif {
 a { text-underline-offset: 3px; }
 
 :focus-visible {
-  outline: 3px solid var(--color-ink);
+  outline: 3px solid var(--focus);
   outline-offset: 2px;
 }
 
@@ -44,23 +44,96 @@ input, textarea, select {
   font-size: 16px; /* stops iOS zoom */
 }
 
+/* A .field on a <select> gets the brand chevron and room for it. */
+select.field {
+  appearance: none;
+  padding-right: 2.75rem;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 12 12'%3E%3Cpath d='M2 4.5 6 8.5 10 4.5' fill='none' stroke='%237A8A92' stroke-width='1.75' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E"); /* token-exempt: data URLs can't read CSS variables; stream gray reads in both themes */
+  background-repeat: no-repeat;
+  background-position: right 1rem center;
+  background-size: 0.75rem;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
+
+/* ---------- Components ---------- */
+
+/* Buttons. Use on <button> or <a>. One primary per view. */
+@utility btn {
+  @apply inline-flex min-h-12 items-center justify-center gap-2 rounded-md px-5 font-semibold no-underline transition-colors disabled:cursor-not-allowed disabled:opacity-60;
+}
 @utility btn-primary {
-  @apply inline-flex min-h-12 items-center justify-center rounded-md bg-salmon px-5 font-semibold text-ink transition-colors hover:bg-salmon-deep disabled:opacity-60;
+  @apply btn bg-accent text-on-accent hover:bg-accent-hover;
 }
 @utility btn-secondary {
-  @apply inline-flex min-h-12 items-center justify-center rounded-md border-[1.5px] border-ink px-5 font-semibold text-ink transition-colors hover:bg-ink hover:text-paper;
+  @apply btn border-[1.5px] border-fg text-fg hover:bg-fg hover:text-page;
 }
+@utility btn-quiet {
+  @apply btn px-3 text-fg underline-offset-4 hover:underline;
+}
+@utility btn-sm {
+  @apply min-h-10 px-4 text-sm;
+}
+@utility icon-btn {
+  @apply inline-flex size-10 items-center justify-center rounded-full text-fg transition-colors hover:bg-line;
+}
+
+/* Form fields. Pair every field with a .label. */
 @utility field {
-  @apply block min-h-12 w-full rounded-md border-[1.5px] border-stream bg-card px-3 py-2 text-ink placeholder:text-muted focus:border-ink focus:outline-none;
+  @apply block min-h-12 w-full rounded-md border-[1.5px] border-line-strong bg-surface px-3 py-2 text-fg placeholder:text-fg-muted focus:border-fg focus:outline-none;
 }
 @utility label {
-  @apply mb-1 block text-sm font-semibold text-ink;
+  @apply mb-1 block text-sm font-semibold text-fg;
 }
+@utility help {
+  @apply mt-1 text-sm text-fg-muted;
+}
+@utility check {
+  @apply size-5 shrink-0 accent-fg;
+}
+
+/* Chips: a choice among a few options. Selected state comes from
+   aria-pressed / aria-selected on a button, or a checked input inside a label. */
+@utility chip {
+  @apply inline-flex min-h-11 cursor-pointer items-center justify-center gap-2 rounded-md border-[1.5px] border-line-strong bg-surface px-4 font-semibold text-fg transition-colors hover:border-fg aria-pressed:border-fg aria-pressed:bg-fg aria-pressed:text-page aria-selected:border-fg aria-selected:bg-fg aria-selected:text-page aria-expanded:border-fg aria-expanded:bg-fg aria-expanded:text-page has-[:checked]:border-fg has-[:checked]:bg-fg has-[:checked]:text-page has-[:focus-visible]:outline-3 has-[:focus-visible]:outline-focus;
+}
+
+/* Segmented control: a framed row of mutually exclusive buttons (.segment). */
+@utility segmented {
+  @apply inline-flex gap-1 rounded-md border-[1.5px] border-fg p-1;
+}
+@utility segment {
+  @apply min-h-10 rounded-sm px-4 text-sm font-semibold text-fg transition-colors aria-pressed:bg-fg aria-pressed:text-page aria-selected:bg-fg aria-selected:text-page;
+}
+
+/* Surfaces */
 @utility card {
-  @apply rounded-lg border border-rule bg-card;
+  @apply rounded-lg border border-line bg-surface;
 }
+@utility panel {
+  @apply rounded-lg border-[1.5px] border-fg bg-surface shadow-md;
+}
+@utility band {
+  @apply bg-band text-on-band;
+}
+
+/* Small type */
 @utility eyebrow {
-  @apply font-sans text-xs font-semibold tracking-[0.14em] text-muted uppercase;
+  @apply font-sans text-xs font-semibold tracking-[0.14em] uppercase;
+  color: var(--fg-muted);
+}
+@utility badge {
+  @apply inline-flex items-center rounded-sm bg-accent/30 px-1.5 py-0.5 font-sans text-xs font-semibold text-fg no-underline;
+}
+@utility link {
+  @apply font-semibold underline decoration-current/45 underline-offset-[3px] transition-colors hover:decoration-current;
 }
 
 /* Native selects: our own chevron with room on the right, so text and arrow never touch. */

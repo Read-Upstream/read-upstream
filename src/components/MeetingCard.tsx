@@ -10,14 +10,14 @@ export function ResultsLine({ m }: { m: Meeting }) {
     return m.club_rating ? (
       <p className="flex flex-wrap items-center gap-x-3 gap-y-1">
         <Stars value={m.club_rating} label={`The club rated it ${m.club_rating} out of 5 stars`} />
-        <span className="text-sm text-muted">Club rating, {m.club_rating}</span>
+        <span className="text-sm text-fg-muted">Club rating, {m.club_rating}</span>
       </p>
     ) : null;
   }
   return (
     <p className="flex flex-wrap items-center gap-x-3 gap-y-1">
       {r.avg_stars ? <Stars value={r.avg_stars} label={`Rated ${r.avg_stars} out of 5 stars by those who finished`} /> : null}
-      <span className="text-sm text-muted">
+      <span className="text-sm text-fg-muted">
         {r.finished_count} of {r.members_rated} finished
       </span>
     </p>
@@ -29,7 +29,7 @@ export function MeetingRecord({ m }: { m: Meeting }) {
   const has = n && (n.questions.length || n.who_should_read || n.books_mentioned.length);
   if (!has && !m.results.members_rated) {
     if (m.club_rating) return <ResultsLine m={m} />;
-    return m.imported ? null : <p className="text-sm text-muted">No record yet.</p>;
+    return m.imported ? null : <p className="text-sm text-fg-muted">No record yet.</p>;
   }
   return (
     <div className="space-y-3">
@@ -75,10 +75,10 @@ export function MeetingHeader({ m, time, big = false }: { m: Meeting; time?: str
           {meetingDateLabel(m) ? ` · ${meetingDateLabel(m)}` : ""}
           {time && m.date_precision === "day" ? `, ${time}` : ""}
         </p>
-        <h3 className={`${big ? "text-2xl" : "text-xl"} mt-1 leading-snug`}>
+        <h3 className={`${big ? "text-heading" : "text-subheading"} mt-1 leading-snug`}>
           {m.book_title ? <em className="not-italic">{m.book_title}</em> : "Book to be chosen"}
         </h3>
-        {m.book_author && <p className="text-muted">{m.book_author}</p>}
+        {m.book_author && <p className="text-fg-muted">{m.book_author}</p>}
       </div>
     </div>
   );

@@ -23,12 +23,12 @@ export function OrganizerGate({ slug, tried, signedIn }: { slug: string; tried: 
     if (!tried && saved) router.replace(`/c/${slug}/organize?k=${encodeURIComponent(saved)}`);
   }, [slug, tried, saved, router]);
 
-  if (checking) return <p className="mx-auto max-w-xl px-4 py-12 text-muted">Opening organizer tools…</p>;
+  if (checking) return <p className="mx-auto max-w-xl px-4 py-12 text-fg-muted">Opening organizer tools…</p>;
 
   return (
     <div className="mx-auto max-w-xl px-4 py-12">
       <KeyIcon size={48} />
-      <h1 className="mt-3 text-3xl">Organizer tools</h1>
+      <h1 className="mt-3 text-title">Organizer tools</h1>
       <p className="mt-3">
         Paste the private organizer link you saved when you started the club. On the phone you started it from, this page
         opens by itself.
@@ -57,15 +57,15 @@ export function OrganizerGate({ slug, tried, signedIn }: { slug: string; tried: 
         {error && <p role="alert" className="font-semibold">{error}</p>}
         <button className="btn-primary w-full sm:w-auto">Open organizer tools</button>
       </form>
-      <p className="mt-6 text-sm text-muted">
+      <p className="mt-6 text-sm text-fg-muted">
         {!signedIn && (
           <>
             Organizers with an account can{" "}
-            <Link href={`/signin?next=/c/${slug}/organize`} className="text-ink underline">sign in</Link> instead.{" "}
+            <Link href={`/signin?next=/c/${slug}/organize`} className="text-fg underline">sign in</Link> instead.{" "}
           </>
         )}
         Lost it? Look for the email you sent yourself from the setup page, or the browser on the phone you started the club
-        from. <Link href={`/c/${slug}`} className="text-ink underline">Back to the club page</Link>
+        from. <Link href={`/c/${slug}`} className="text-fg underline">Back to the club page</Link>
       </p>
     </div>
   );

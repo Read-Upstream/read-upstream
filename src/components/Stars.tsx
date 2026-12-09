@@ -15,13 +15,13 @@ export function Stars({ value, size = 18, label }: { value: number; size?: numbe
                 <clipPath id="ru-star-half">
                   <rect x="0" y="0" width="12" height="24" />
                 </clipPath>
-                <path d={STAR} fill="#D9826A" clipPath="url(#ru-star-half)" />
+                <path d={STAR} fill="var(--accent)" clipPath="url(#ru-star-half)" />
               </>
             )}
             <path
               d={STAR}
-              fill={full ? "#D9826A" : "none"}
-              stroke={full || half ? "#C46F57" : "#7A8A92"}
+              fill={full ? "var(--accent)" : "none"}
+              stroke={full || half ? "var(--accent-deep)" : "var(--line-strong)"}
               strokeWidth="1.5"
               strokeLinejoin="round"
             />

@@ -66,30 +66,30 @@ export default async function ClubsPage() {
   return (
     <div className="mx-auto max-w-5xl px-4 py-10 sm:py-14">
       <p className="eyebrow">The network</p>
-      <h1 className="mt-2 max-w-3xl text-4xl leading-tight sm:text-5xl">What clubs are reading</h1>
+      <h1 className="mt-2 max-w-3xl text-title">What clubs are reading</h1>
       <p className="mt-3 max-w-2xl text-lg">
         Book clubs led by parents, keeping their families reading. Every club&rsquo;s shelf, ratings and the questions its books
         raised are open to the others, so your next pick is never a guess.
       </p>
-      <p className="mt-2 text-muted">
+      <p className="mt-2 text-fg-muted">
         {clubs.length} {clubs.length === 1 ? "club" : "clubs"} · {reads.length} books read together
       </p>
 
       <section className="mt-10" aria-labelledby="clubs">
-        <h2 id="clubs" className="text-3xl">The clubs</h2>
+        <h2 id="clubs" className="text-headline">The clubs</h2>
         <ul className="mt-4 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
           {clubs.map((c) => {
             const past = c.meetings.filter((m) => m.date < today && m.book_title);
             const shelf = past.slice(-4).reverse();
             return (
               <li key={c.id}>
-                <Link href={`/c/${c.slug}`} className="card flex h-full flex-col p-5 no-underline transition-colors hover:border-ink">
+                <Link href={`/c/${c.slug}`} className="card flex h-full flex-col p-5 no-underline transition-colors hover:border-fg">
                   <div className="flex items-center gap-3">
                     <AudienceIcon audience={c.audience} size={36} />
                     <p className="eyebrow">{AUDIENCE_LABEL[c.audience]}{c.ages ? ` · ${c.ages}` : ""}</p>
                   </div>
-                  <p className="serif mt-2 text-2xl leading-tight text-ink">{c.name}</p>
-                  <p className="text-sm text-muted">
+                  <p className="serif mt-2 text-heading leading-tight text-fg">{c.name}</p>
+                  <p className="text-sm text-fg-muted">
                     {[c.town ? cityOf(c.town) : null, c.founded ? `since ${monthLabel(c.founded)}` : null, `${past.length} ${past.length === 1 ? "book" : "books"}`]
                       .filter(Boolean)
                       .join(" · ")}
@@ -110,7 +110,7 @@ export default async function ClubsPage() {
 
       {recent.length > 0 && (
         <section className="mt-14" aria-labelledby="recent">
-          <h2 id="recent" className="text-3xl">Just read</h2>
+          <h2 id="recent" className="text-headline">Just read</h2>
           <ul className="mt-4 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
             {recent.map((r) => <ReadCard key={r.m.id} r={r} />)}
           </ul>
@@ -119,16 +119,16 @@ export default async function ClubsPage() {
 
       {top.length > 0 && (
         <section className="mt-14" aria-labelledby="top">
-          <h2 id="top" className="text-3xl">Clubs loved these</h2>
-          <p className="mt-1 text-muted">Rated 4 stars or more by the club that read it.</p>
+          <h2 id="top" className="text-headline">Clubs loved these</h2>
+          <p className="mt-1 text-fg-muted">Rated 4 stars or more by the club that read it.</p>
           <ul className="mt-4 flex gap-4 overflow-x-auto pb-3">
             {top.map((r) => (
               <li key={r.m.id} className="w-28 shrink-0">
                 <Link href={`/c/${r.club.slug}#m${r.m.number}`} className="block no-underline">
                   <Cover src={r.m.book_cover_url} title={r.m.book_title!} author={r.m.book_author} className="w-full text-[8px]" />
-                  <p className="mt-1 line-clamp-2 text-sm leading-tight font-semibold text-ink">{r.m.book_title}</p>
+                  <p className="mt-1 line-clamp-2 text-sm leading-tight font-semibold text-fg">{r.m.book_title}</p>
                   <Stars value={r.rating!} size={14} />
-                  <p className="text-xs text-muted">{r.club.name}</p>
+                  <p className="text-xs text-fg-muted">{r.club.name}</p>
                 </Link>
               </li>
             ))}
@@ -138,8 +138,8 @@ export default async function ClubsPage() {
 
       {shared.length > 0 && (
         <section className="mt-14" aria-labelledby="shared">
-          <h2 id="shared" className="text-3xl">Read by more than one club</h2>
-          <ul className="mt-4 divide-y divide-rule border-y border-rule">
+          <h2 id="shared" className="text-headline">Read by more than one club</h2>
+          <ul className="mt-4 divide-y divide-line border-y border-line">
             {shared.map((rs) => {
               const first = rs[0].m;
               const rated = rs.map((r) => r.rating).filter((x): x is number => x !== null);
@@ -149,7 +149,7 @@ export default async function ClubsPage() {
                   <Cover src={first.book_cover_url} title={first.book_title!} author={first.book_author} className="w-10 text-[5px]" />
                   <div className="min-w-0 flex-1">
                     <p className="serif text-lg leading-tight">{first.book_title}</p>
-                    <p className="text-sm text-muted">{[...new Set(rs.map((r) => r.club.name))].join(", ")}</p>
+                    <p className="text-sm text-fg-muted">{[...new Set(rs.map((r) => r.club.name))].join(", ")}</p>
                   </div>
                   {avg ? <Stars value={avg} size={16} /> : null}
                 </li>
@@ -161,12 +161,12 @@ export default async function ClubsPage() {
 
       {withQuestions.length > 0 && (
         <section className="mt-14" aria-labelledby="questions">
-          <h2 id="questions" className="text-3xl">Questions clubs are asking</h2>
+          <h2 id="questions" className="text-headline">Questions clubs are asking</h2>
           <ul className="mt-4 grid gap-4 md:grid-cols-2">
             {withQuestions.map((r) => (
               <li key={r.m.id} className="card p-5">
                 <p className="eyebrow">{r.club.name}</p>
-                <p className="serif mt-1 text-xl leading-tight">{r.m.book_title}</p>
+                <p className="serif mt-1 text-subheading leading-tight">{r.m.book_title}</p>
                 <ol className="mt-3 list-decimal space-y-1 pl-5">
                   {r.m.notes!.questions.slice(0, 3).map((q, i) => <li key={i}>{q}</li>)}
                 </ol>
@@ -176,8 +176,8 @@ export default async function ClubsPage() {
         </section>
       )}
 
-      <section className="mt-16 border-t border-rule pt-10" aria-labelledby="join">
-        <h2 id="join" className="text-3xl">Your club isn&rsquo;t the only one reading upstream</h2>
+      <section className="mt-16 border-t border-line pt-10" aria-labelledby="join">
+        <h2 id="join" className="text-headline">Your club isn&rsquo;t the only one reading upstream</h2>
         <p className="mt-3 max-w-2xl text-lg">
           Already in a book club? Bring it here, with its name, schedule and every book you&rsquo;ve read. Starting fresh? Three
           people and a book is enough.
@@ -195,12 +195,12 @@ function ReadCard({ r }: { r: Read }) {
   const label = meetingDateLabel(r.m, { weekday: false });
   return (
     <li>
-      <Link href={`/c/${r.club.slug}#m${r.m.number}`} className="card flex h-full gap-4 p-4 no-underline transition-colors hover:border-ink">
+      <Link href={`/c/${r.club.slug}#m${r.m.number}`} className="card flex h-full gap-4 p-4 no-underline transition-colors hover:border-fg">
         <Cover src={r.m.book_cover_url} title={r.m.book_title!} author={r.m.book_author} className="w-16 text-[8px]" />
         <div className="min-w-0">
-          <p className="text-sm text-muted">{r.club.name}{label ? ` · ${label}` : ""}</p>
-          <p className="serif text-lg leading-tight text-ink">{r.m.book_title}</p>
-          {r.m.book_author && <p className="text-sm text-muted">{r.m.book_author}</p>}
+          <p className="text-sm text-fg-muted">{r.club.name}{label ? ` · ${label}` : ""}</p>
+          <p className="serif text-lg leading-tight text-fg">{r.m.book_title}</p>
+          {r.m.book_author && <p className="text-sm text-fg-muted">{r.m.book_author}</p>}
           {r.rating ? <div className="mt-1"><Stars value={r.rating} size={14} /></div> : null}
           {r.m.notes?.questions[0] ? <p className="mt-2 text-sm">&ldquo;{r.m.notes.questions[0]}&rdquo;</p> : null}
         </div>

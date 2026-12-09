@@ -22,11 +22,11 @@ export function ReplyForm({ slug, dates, days, final, host }: { slug: string; da
   if (state.status === "ok")
     return (
       <div aria-live="polite">
-        <p className="serif text-2xl">Thanks, {state.name}. {host} has your reply.</p>
+        <p className="serif text-heading">Thanks, {state.name}. {host} has your reply.</p>
         <p className="mt-2">Final details will come from {host} directly. Need to change something? Reply again and mention it in the note.</p>
         <p className="mt-4">
-          While you&rsquo;re here: <Link href="/marathons" className="font-semibold underline">how a marathon works</Link>, or{" "}
-          <Link href="/start" className="font-semibold underline">start a book club</Link> of your own.
+          While you&rsquo;re here: <Link href="/marathons" className="link">how a marathon works</Link>, or{" "}
+          <Link href="/start" className="link">start a book club</Link> of your own.
         </p>
       </div>
     );
@@ -46,13 +46,13 @@ export function ReplyForm({ slug, dates, days, final, host }: { slug: string; da
         <legend className="label">{final ? "Can you make it?" : "Which dates work?"}</legend>
         <div className="mt-1 space-y-2">
           {dates.map((d) => (
-            <div key={d} className="rounded-md border border-rule p-3">
+            <div key={d} className="rounded-md border border-line p-3">
               <p className="font-semibold">{dateLabel(d, days)}</p>
               <div className="mt-2 flex flex-wrap gap-2">
                 {(["yes", "maybe", "no"] as const).map((a) => (
                   <label
                     key={a}
-                    className="flex min-h-11 cursor-pointer items-center rounded-md border-[1.5px] border-stream bg-card px-4 font-semibold capitalize has-[:checked]:border-ink has-[:checked]:bg-ink has-[:checked]:text-paper has-[:focus-visible]:outline-3 has-[:focus-visible]:outline-ink"
+                    className="chip capitalize"
                   >
                     <input type="radio" name={`ans:${d}`} value={a} className="sr-only" defaultChecked={a === "yes" && final} />
                     {a === "yes" ? "Yes" : a === "maybe" ? "Maybe" : "No"}
@@ -79,7 +79,7 @@ export function ReplyForm({ slug, dates, days, final, host }: { slug: string; da
 
       <fieldset>
         <legend className="label">Kids coming</legend>
-        <p className="mb-2 text-sm text-muted">
+        <p className="mb-2 text-sm text-fg-muted">
           First names only. How strong a reader each one is helps {host} give the hardest passages to confident readers, so nobody gets stuck.
         </p>
         <ul className="space-y-2">
@@ -95,11 +95,11 @@ export function ReplyForm({ slug, dates, days, final, host }: { slug: string; da
           ))}
         </ul>
         <div className="mt-2 flex gap-4">
-          <button type="button" className="text-sm font-semibold underline" onClick={() => setKids((k) => Math.min(12, k + 1))}>
+          <button type="button" className="link text-sm" onClick={() => setKids((k) => Math.min(12, k + 1))}>
             Add another kid
           </button>
           {kids > 1 && (
-            <button type="button" className="text-sm font-semibold underline" onClick={() => setKids((k) => k - 1)}>
+            <button type="button" className="link text-sm" onClick={() => setKids((k) => k - 1)}>
               Remove one
             </button>
           )}
