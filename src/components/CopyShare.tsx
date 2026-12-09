@@ -10,6 +10,7 @@ export function CopyShare({
   title,
   shareLabel = "Share",
   copyLabel = "Copy link",
+  copyText,
   className = "",
   secondary = false,
 }: {
@@ -18,6 +19,8 @@ export function CopyShare({
   title?: string;
   shareLabel?: string;
   copyLabel?: string;
+  /** What the copy button copies, if not the link (e.g. a whole message). */
+  copyText?: string;
   className?: string;
   /** Use secondary buttons only, for pages whose primary action is something else. */
   secondary?: boolean;
@@ -27,11 +30,11 @@ export function CopyShare({
 
   async function copy() {
     try {
-      await navigator.clipboard.writeText(url);
+      await navigator.clipboard.writeText(copyText ?? url);
       setCopied(true);
       setTimeout(() => setCopied(false), 2000);
     } catch {
-      window.prompt("Copy this link", url);
+      window.prompt("Copy this", copyText ?? url);
     }
   }
 

@@ -22,15 +22,21 @@ type ChapterRow = Row<Chapter> & {
   setup_done?: boolean | null;
   invite_code?: string | null;
   who_can_invite?: "organizers" | "members" | null;
+  book_picking?: "organizer" | "vote" | null;
+  existing_club?: boolean | null;
+  listed?: boolean | null;
   created_at?: string;
 };
 export type ChapterPatch = Partial<
   Pick<
     ChapterRow,
-    "name" | "place" | "schedule" | "meeting_time" | "criteria" | "format" | "ages" | "about" | "town" | "setup_done" | "invite_code" | "who_can_invite"
+    "name" | "place" | "schedule" | "meeting_time" | "criteria" | "format" | "ages" | "about" | "town" | "setup_done" | "invite_code" | "who_can_invite" | "founded" | "listed" | "book_picking"
   >
 >;
-type MeetingRow = Omit<Meeting, "notes" | "results">;
+type MeetingExtras = "date_precision" | "club_rating" | "imported";
+// The newer columns are optional so older local files (and the seed) still load.
+type MeetingRow = Omit<Meeting, "notes" | "results" | MeetingExtras> & Partial<Pick<Meeting, MeetingExtras>>;
+export type NewMeeting = Omit<MeetingRow, "id" | "chapter_id">;
 type RatingRow = { id: string; meeting_id: string; device_id: string; finished: boolean; stars: number | null };
 type NotesRow = Notes & { meeting_id: string };
 export type InterestInput = { zip: string; email: string; wants: string; intent: string; ip_hash: string };
@@ -57,6 +63,8 @@ interface Store {
   createChapter(c: Omit<ChapterRow, "id">): Promise<"ok" | "taken">;
   updateChapter(id: string, patch: ChapterPatch): Promise<void>;
   deleteMeeting(chapterId: string, number: number): Promise<void>;
+  insertMeetings(rows: Omit<MeetingRow, "id">[]): Promise<void>;
+  renumberMeeting(chapterId: string, from: number, to: number): Promise<void>;
   recentChaptersFrom(ipHash: string): Promise<number>;
 }
 
@@ -78,7 +86,7 @@ function supabaseStore(client: SupabaseClient): Store {
       return must(
         await client
           .from("meetings")
-          .select("id, chapter_id, number, date, book_title, book_author, book_cover_url")
+          .select("id, chapter_id, number, date, book_title, book_author, book_cover_url, date_precision, club_rating, imported")
           .eq("chapter_id", chapterId)
           .order("number"),
       );
@@ -136,6 +144,12 @@ function supabaseStore(client: SupabaseClient): Store {
     async deleteMeeting(chapterId, number) {
       must(await client.from("meetings").delete().eq("chapter_id", chapterId).eq("number", number));
     },
+    async insertMeetings(rows) {
+      for (let i = 0; i < rows.length; i += 200) must(await client.from("meetings").insert(rows.slice(i, i + 200)));
+    },
+    async renumberMeeting(chapterId, from, to) {
+      must(await client.from("meetings").update({ number: to }).eq("chapter_id", chapterId).eq("number", from));
+    },
     async recentChaptersFrom(ipHash) {
       const since = new Date(Date.now() - 24 * 60 * 60 * 1000).toISOString();
       const { count } = await client
@@ -171,6 +185,13 @@ type LocalDB = {
     status: "open" | "picked" | "removed";
     created_at: string;
   }[];
+  // Per-meeting page (see meetings.ts).
+  meeting_details?: { meeting_id: string; place: string | null; start_time: string | null; host_id: string | null }[];
+  rsvps?: { meeting_id: string; person_id: string; answer: "yes" | "maybe" | "no"; guests: number; updated_at: string }[];
+  proposal_votes?: { proposal_id: string; person_id: string; created_at: string }[];
+  attendance?: { meeting_id: string; person_id: string; marked_at: string }[];
+  member_reviews?: { meeting_id: string; person_id: string; finished: boolean; stars: number | null; review: string | null; updated_at: string }[];
+  meeting_questions?: { id: string; meeting_id: string; person_id: string | null; body: string; hidden: boolean; created_at: string }[];
 };
 export type { LocalDB };
 
@@ -284,6 +305,20 @@ const localStore: Store = {
       db.ratings = db.ratings.filter((r) => r.meeting_id !== m.id);
     });
   },
+  async insertMeetings(rows) {
+    await mutate((db) => {
+      for (const r of rows) {
+        if (db.meetings.some((x) => x.chapter_id === r.chapter_id && x.number === r.number)) throw new Error("duplicate meeting number");
+        db.meetings.push({ ...r, id: randomUUID() });
+      }
+    });
+  },
+  async renumberMeeting(chapterId, from, to) {
+    await mutate((db) => {
+      const m = db.meetings.find((x) => x.chapter_id === chapterId && x.number === from);
+      if (m) m.number = to;
+    });
+  },
   async recentChaptersFrom(ipHash) {
     const dayAgo = Date.now() - 24 * 60 * 60 * 1000;
     return (await loadLocal()).chapters.filter(
@@ -362,20 +397,40 @@ function strip(c: ChapterRow): Chapter {
     meeting_time,
     criteria: criteria ?? [],
     format: format ?? [],
+    founded: c.founded ?? null,
   };
+}
+
+/** Members' own reviews count toward a book's results the same way as anonymous ratings. */
+async function reviewRatingsFor(ids: string[]): Promise<{ meeting_id: string; finished: boolean; stars: number | null }[]> {
+  if (!ids.length) return [];
+  const client = serviceClient();
+  if (client) {
+    const { data, error } = await client.from("member_reviews").select("meeting_id, finished, stars").in("meeting_id", ids);
+    if (error) {
+      // Before migration 0008 has run, the table doesn't exist yet.
+      console.error("member_reviews", error.message);
+      return [];
+    }
+    return data ?? [];
+  }
+  return ((await loadLocal()).member_reviews ?? []).filter((r) => ids.includes(r.meeting_id));
 }
 
 async function assemble(chapter: ChapterRow): Promise<ChapterWithMeetings> {
   const s = store();
   const meetings = await s.meetings(chapter.id);
   const ids = meetings.map((m) => m.id);
-  const [notes, ratings] = await Promise.all([s.notesFor(ids), s.ratingsFor(ids)]);
+  const [notes, ratings, reviews] = await Promise.all([s.notesFor(ids), s.ratingsFor(ids), reviewRatingsFor(ids)]);
   return {
     ...strip(chapter),
     meetings: meetings.map((m) => {
       const n = notes.find((x) => x.meeting_id === m.id);
       return {
         ...m,
+        date_precision: m.date_precision ?? "day",
+        club_rating: m.club_rating == null ? null : Number(m.club_rating),
+        imported: Boolean(m.imported),
         notes: n
           ? {
               questions: n.questions ?? [],
@@ -386,7 +441,8 @@ async function assemble(chapter: ChapterRow): Promise<ChapterWithMeetings> {
               updated_at: n.updated_at,
             }
           : null,
-        results: summarize(ratings.filter((r) => r.meeting_id === m.id)),
+        // Anonymous ratings from the shared record plus signed-in members' reviews.
+        results: summarize([...ratings, ...reviews].filter((r) => r.meeting_id === m.id)),
       };
     }),
   };
@@ -395,6 +451,12 @@ async function assemble(chapter: ChapterRow): Promise<ChapterWithMeetings> {
 export async function getChapters(): Promise<ChapterWithMeetings[]> {
   const chapters = await store().chapters();
   return Promise.all(chapters.map(assemble));
+}
+
+/** Clubs on "What clubs are reading": set up, listed, with at least one meeting. */
+export async function getListedChapters(): Promise<ChapterWithMeetings[]> {
+  const rows = (await store().chapters()).filter((c) => c.listed !== false && c.setup_done !== false);
+  return (await Promise.all(rows.map(assemble))).filter((c) => c.meetings.length > 0);
 }
 
 export async function getChapter(slug: string): Promise<ChapterWithMeetings | null> {
@@ -462,7 +524,8 @@ function newKey(bytes: number) {
   return randomBytes(bytes).toString("base64url");
 }
 
-export type NewClub = Pick<Chapter, "name" | "audience" | "town" | "ages" | "criteria" | "format"> & {
+export type NewClub = Pick<Chapter, "name" | "audience" | "town" | "ages" | "criteria" | "format" | "founded"> & {
+  existing: boolean;
   baseSlug: string;
   zip: string | null;
   email: string | null;
@@ -484,6 +547,8 @@ export async function createClub(c: NewClub): Promise<{ slug: string; key: strin
       audience: c.audience,
       town: c.town,
       ages: c.ages,
+      founded: c.founded,
+      existing_club: c.existing,
       about: null,
       place: null,
       schedule: null,
@@ -506,11 +571,16 @@ export async function createClub(c: NewClub): Promise<{ slug: string; key: strin
 
 export type OrganizerView = {
   chapter: ChapterWithMeetings;
+  /** Started from "Bring your club" (a club that already meets). */
+  existing: boolean;
+  /** Shown on "What clubs are reading". */
+  listed: boolean;
   recordKey: string;
   email: string | null;
   setupDone: boolean;
   inviteCode: string;
   whoCanInvite: "organizers" | "members";
+  bookPicking: "organizer" | "vote";
 };
 
 /** Private chapter fields for the members area (never sent to the public page). */
@@ -522,6 +592,7 @@ export async function chapterPrivate(slug: string) {
     recordKey: c.record_key,
     inviteCode: c.invite_code ?? "",
     whoCanInvite: (c.who_can_invite ?? "organizers") as "organizers" | "members",
+    bookPicking: (c.book_picking ?? "organizer") as "organizer" | "vote",
     email: c.organizer_email ?? null,
     setupDone: c.setup_done !== false,
   };
@@ -537,11 +608,14 @@ export async function organizerViewFor(slug: string): Promise<OrganizerView | nu
   if (!c) return null;
   return {
     chapter: await assemble(c),
+    existing: Boolean(c.existing_club),
+    listed: c.listed !== false,
     recordKey: c.record_key,
     email: c.organizer_email ?? null,
     setupDone: c.setup_done !== false,
     inviteCode: c.invite_code ?? "",
     whoCanInvite: c.who_can_invite ?? "organizers",
+    bookPicking: c.book_picking ?? "organizer",
   };
 }
 
@@ -565,6 +639,24 @@ export async function saveMeeting(
   m: { number: number; date: string; book_title: string | null; book_author: string | null; book_cover_url: string | null },
 ) {
   await store().upsertMeeting({ chapter_id: chapterId, ...m });
+}
+
+/**
+ * Puts a club's pasted-in past books in place: removes the given earlier imports,
+ * inserts the new rows (already numbered), and moves the given upcoming meetings
+ * to follow them. Upcoming meetings move through temporary numbers so the
+ * (chapter, number) unique key never clashes.
+ */
+export async function placeHistory(
+  chapterId: string,
+  o: { remove: number[]; rows: NewMeeting[]; move: { from: number; to: number }[] },
+) {
+  const s = store();
+  for (const n of o.remove) await s.deleteMeeting(chapterId, n);
+  const TEMP = 100000;
+  for (const m of o.move) await s.renumberMeeting(chapterId, m.from, m.from + TEMP);
+  await s.insertMeetings(o.rows.map((r) => ({ chapter_id: chapterId, ...r })));
+  for (const m of o.move) await s.renumberMeeting(chapterId, m.from + TEMP, m.to);
 }
 
 export async function removeMeeting(chapterId: string, number: number) {

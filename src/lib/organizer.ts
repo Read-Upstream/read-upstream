@@ -1,5 +1,7 @@
 import "server-only";
 import { authorizeOrganizer, organizerViewFor, rawChapter, type OrganizerView } from "./db";
+import { detailsFor, headCount, rsvpsFor } from "./meetings";
+import { todayISO } from "./dates";
 import { currentPerson, membersOf, openProposals, roleIn, type Member, type Proposal } from "./members";
 
 export type OrganizerData = OrganizerView & {
@@ -7,6 +9,8 @@ export type OrganizerData = OrganizerView & {
   proposals: Proposal[];
   /** The signed-in person, if any. */
   me: { id: string; name: string } | null;
+  /** The next meeting at a glance: head count and what's still missing. */
+  next: { number: number; yes: number; people: number; maybe: number; host: string | null; missing: string[] } | null;
 };
 
 /** Organizer access: the private organizer link, or being signed in as one of the club's organizers. */
@@ -23,5 +27,18 @@ export async function organizerAccess(slug: string, key: string): Promise<Organi
 export async function withExtras(v: OrganizerView): Promise<OrganizerData> {
   const me = await currentPerson();
   const [members, proposals] = await Promise.all([membersOf(v.chapter.id), openProposals(v.chapter.id)]);
-  return { ...v, members, proposals, me: me ? { id: me.id, name: me.name } : null };
+  const m = v.chapter.meetings.find((x) => x.date >= todayISO());
+  let next: OrganizerData["next"] = null;
+  if (m) {
+    const [details, rsvps] = await Promise.all([detailsFor([m.id]).then((d) => d[m.id]), rsvpsFor(m.id)]);
+    const count = headCount(rsvps);
+    const host = members.find((x) => x.id === details.host_id)?.name ?? null;
+    const missing = [
+      !m.book_title && "a book",
+      !(details.place ?? v.chapter.place) && "a place",
+      !(details.start_time ?? v.chapter.meeting_time) && "a start time",
+    ].filter(Boolean) as string[];
+    next = { number: m.number, yes: count.yes, people: count.people, maybe: count.maybe, host, missing };
+  }
+  return { ...v, members, proposals, me: me ? { id: me.id, name: me.name } : null, next };
 }

@@ -1,0 +1,128 @@
+"use server";
+
+import { getChapter } from "@/lib/db";
+import { currentPerson, membersOf, roleIn } from "@/lib/members";
+import {
+  addQuestion as addQ,
+  deleteQuestion,
+  detailsFor,
+  getQuestion,
+  questionsFor,
+  setDetails,
+  setQuestionHidden,
+  setRsvp,
+  setAttendance,
+  setReview,
+  type Answer,
+} from "@/lib/meetings";
+import { todayISO } from "@/lib/dates";
+import { parseTime } from "@/lib/clubs";
+
+type Result = { ok: true } | { ok: false; error: string };
+const fail = (error: string): Result => ({ ok: false, error });
+
+/** The signed-in member, their role, and the meeting, or an error message. */
+async function access(slug: string, number: number) {
+  const me = await currentPerson();
+  if (!me) return { error: "Please sign in first." } as const;
+  const c = await getChapter(slug);
+  const m = c?.meetings.find((x) => x.number === number);
+  if (!c || !m) return { error: "That meeting doesn't exist anymore." } as const;
+  const role = await roleIn(c.id, me.id);
+  if (!role) return { error: "Only members of this club can do that." } as const;
+  const details = (await detailsFor([m.id]))[m.id];
+  const canRun = role === "organizer" || details.host_id === me.id;
+  return { me, c, m, role, details, canRun } as const;
+}
+
+export async function rsvp(slug: string, number: number, answer: Answer, guests: number): Promise<Result> {
+  if (!["yes", "maybe", "no"].includes(answer)) return fail("Choose yes, maybe or no.");
+  const a = await access(slug, number);
+  if ("error" in a) return fail(a.error!);
+  const g = answer === "no" ? 0 : Math.max(0, Math.min(10, Math.floor(Number(guests) || 0)));
+  try {
+    await setRsvp(a.m.id, a.me.id, answer, g);
+  } catch (e) {
+    console.error("rsvp", e);
+    return fail("We couldn't save that just now. Please try again.");
+  }
+  return { ok: true };
+}
+
+export async function addQuestion(slug: string, number: number, body: string): Promise<Result> {
+  const text = String(body ?? "").trim().replace(/\s+/g, " ").slice(0, 300);
+  if (text.length < 3) return fail("Write a question first.");
+  const a = await access(slug, number);
+  if ("error" in a) return fail(a.error!);
+  const existing = await questionsFor(a.m.id);
+  if (existing.length >= 40) return fail("This meeting already has plenty of questions.");
+  if (existing.some((q) => q.body.toLowerCase() === text.toLowerCase())) return fail("That question is already on the list.");
+  await addQ(a.m.id, a.me.id, text);
+  return { ok: true };
+}
+
+/** Hide, show or delete a question. Authors can delete their own; organizers and the host can do all three. */
+export async function changeQuestion(slug: string, number: number, id: string, change: "hide" | "show" | "delete"): Promise<Result> {
+  const a = await access(slug, number);
+  if ("error" in a) return fail(a.error!);
+  const q = await getQuestion(id);
+  if (!q || q.meeting_id !== a.m.id) return fail("That question is gone.");
+  const mine = q.person_id === a.me.id;
+  if (change === "delete" && (mine || a.canRun)) await deleteQuestion(id);
+  else if (change !== "delete" && a.canRun) await setQuestionHidden(id, change === "hide");
+  else return fail("Only the organizer or host can do that.");
+  return { ok: true };
+}
+
+/** Place and start time: organizer or host. Host: organizer only. */
+export async function saveMeetingDetails(
+  slug: string,
+  number: number,
+  input: { place?: string; start_time?: string; host_id?: string | null },
+): Promise<Result> {
+  const a = await access(slug, number);
+  if ("error" in a) return fail(a.error!);
+  if (!a.canRun) return fail("Only the organizer or this meeting's host can change that.");
+  const patch: { place?: string | null; start_time?: string | null; host_id?: string | null } = {};
+  if (input.place !== undefined) patch.place = input.place.trim().slice(0, 160) || null;
+  if (input.start_time !== undefined) {
+    const t = input.start_time.trim();
+    if (t && !parseTime(t)) return fail("Write the time like 7 PM or 10:30 AM.");
+    patch.start_time = t ? t.toUpperCase().replace(/\s+/g, " ") : null;
+  }
+  if (input.host_id !== undefined) {
+    if (a.role !== "organizer") return fail("Only an organizer can choose the host.");
+    if (input.host_id && !(await membersOf(a.c.id)).some((x) => x.id === input.host_id)) return fail("The host has to be a member.");
+    patch.host_id = input.host_id || null;
+  }
+  await setDetails(a.m.id, patch);
+  return { ok: true };
+}
+
+/** Who came: organizer or host, on or after the meeting date. */
+export async function saveAttendance(slug: string, number: number, personIds: string[]): Promise<Result> {
+  const a = await access(slug, number);
+  if ("error" in a) return fail(a.error!);
+  if (!a.canRun) return fail("Only the organizer or this meeting's host can mark who came.");
+  if (a.m.date > todayISO()) return fail("You can mark who came on the day of the meeting.");
+  const ids = new Set((await membersOf(a.c.id)).map((x) => x.id));
+  await setAttendance(a.m.id, Array.from(new Set(personIds)).filter((id) => ids.has(id)));
+  return { ok: true };
+}
+
+/** A member's own stars and short review, on or after the meeting date. */
+export async function saveReview(
+  slug: string,
+  number: number,
+  input: { finished: boolean; stars: number | null; review: string },
+): Promise<Result> {
+  const a = await access(slug, number);
+  if ("error" in a) return fail(a.error!);
+  if (a.m.date > todayISO()) return fail("Reviews open on the day of the meeting.");
+  const finished = Boolean(input.finished);
+  const stars = finished && input.stars ? Math.max(1, Math.min(5, Math.round(Number(input.stars)))) : null;
+  if (finished && !stars) return fail("Choose 1 to 5 stars.");
+  const review = String(input.review ?? "").trim().slice(0, 600) || null;
+  await setReview(a.m.id, a.me.id, { finished, stars, review });
+  return { ok: true };
+}

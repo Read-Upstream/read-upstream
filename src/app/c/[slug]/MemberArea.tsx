@@ -4,7 +4,7 @@ import { useEffect, useState, useSyncExternalStore, useTransition } from "react"
 import Link from "next/link";
 import { useRouter } from "next/navigation";
 import QRCode from "qrcode";
-import { proposeBook, withdrawProposal } from "@/app/member-actions";
+import { proposeBook, voteProposal, withdrawProposal } from "@/app/member-actions";
 import type { Proposal } from "@/lib/members";
 import { SITE } from "@/lib/site";
 import { BookPicker, type PickedBook } from "@/components/BookPicker";
@@ -90,6 +90,7 @@ export function MemberArea({
   forKids,
   memberCount,
   joined,
+  voting = false,
 }: {
   slug: string;
   clubName: string;
@@ -100,6 +101,8 @@ export function MemberArea({
   forKids: boolean;
   memberCount: number;
   joined: boolean;
+  /** The club votes on proposed books. */
+  voting?: boolean;
 }) {
   const router = useRouter();
   const [pending, start] = useTransition();
@@ -149,11 +152,39 @@ export function MemberArea({
           <h3 className="text-subheading">Proposed books</h3>
         </div>
         <p className="mt-1 text-sm text-fg-muted">
-          Ideas for what to read next. {isOrganizer ? "Make one the next book from your organizer tools." : "The club picks together at a meeting."}
+          Ideas for what to read next. {voting
+            ? "Vote for the ones you want to read. You can vote for as many as you like; the organizer makes the pick."
+            : isOrganizer
+              ? "Make one the next book from your organizer tools."
+              : "The organizer picks the next book."}
         </p>
         <div className="mt-4">
           <ProposalList
-            proposals={proposals}
+            proposals={voting ? [...proposals].sort((a, b) => b.voter_ids.length - a.voter_ids.length) : proposals}
+            extra={
+              voting
+                ? (p) => {
+                    const mine = p.voter_ids.includes(myId);
+                    return (
+                      <button
+                        type="button"
+                        className="chip min-h-10 px-3 text-sm"
+                        aria-pressed={mine}
+                        disabled={pending}
+                        onClick={() =>
+                          start(async () => {
+                            const r = await voteProposal(slug, p.id, !mine);
+                            if (!r.ok) setError(r.error);
+                            router.refresh();
+                          })
+                        }
+                      >
+                        {mine ? "Voted" : "Vote"} · {p.voter_ids.length}
+                      </button>
+                    );
+                  }
+                : undefined
+            }
             canRemove={(p) => p.by_id === myId || isOrganizer}
             onRemove={(p) =>
               start(async () => {

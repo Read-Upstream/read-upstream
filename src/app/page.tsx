@@ -232,9 +232,11 @@ export default async function Home() {
           <p className="serif mt-4 max-w-xl text-heading leading-snug sm:text-headline">
             Start a book club that swims against it, with a few people who want the same. No cost. Completely free.
           </p>
-          <div className="mt-8">
+          <div className="mt-8 flex flex-wrap items-center gap-3">
             <Link href="/start" className="btn-primary">{START_LABEL}</Link>
+            <Link href="/bring" className="btn-secondary">Bring your club</Link>
           </div>
+          <p className="mt-3 text-fg-muted">Already in a book club? Bring it here.</p>
         </div>
       </section>
 
@@ -352,12 +354,10 @@ export default async function Home() {
 
       <section className="mx-auto max-w-5xl px-4 pb-4 pt-14">
         <p className="eyebrow">Our mission</p>
-        <p className="serif mt-2 max-w-3xl text-title">Everything a book club needs, free forever.</p>
+        <h2 id="tools" className="serif mt-2 max-w-3xl text-title">Every tool a book club needs, free and open forever.</h2>
       </section>
 
       <section className="mx-auto max-w-5xl px-4" aria-labelledby="tools">
-        <h2 id="tools" className="text-headline">Free tools to start and run a club</h2>
-        <p className="mt-2 max-w-2xl text-fg-muted">No sign-up, no subscription, no ads. Use as much or as little as your club needs.</p>
         <ol className="mt-4">
           <Tool
             n={1}
@@ -426,6 +426,10 @@ export default async function Home() {
                 <Link href="/start" className="btn-primary mt-6">
                   {START_LABEL}
                 </Link>
+                <p className="mt-3 text-fg-muted">
+                  Already in a book club? <Link href="/bring" className="link">Bring it here</Link>, with
+                  every book you&rsquo;ve read. <Link href="/clubs" className="link">See what clubs are reading</Link>.
+                </p>
               </div>
             </div>
           </Tool>
