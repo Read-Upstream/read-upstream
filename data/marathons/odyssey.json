@@ -1,0 +1,132 @@
+{
+  "id": "odyssey",
+  "title": "The Odyssey",
+  "shelf": "Classics",
+  "tradition": "Homer",
+  "text": "odyssey",
+  "edition": "Word counts from the Butcher and Lang prose translation (Project Gutenberg). Any translation works; Fagles, Lattimore and Wilson run longer or shorter.",
+  "about": "The first great adventure story: a man trying to get home, a son looking for him, a wife holding out. About fourteen hours aloud: a weekend lock-in.",
+  "finish": {
+    "passage": "The last paragraph of Book XXIV",
+    "note": "Athena makes peace in Ithaca. Then go around: which island would you have stayed on, and why did Odysseus keep going?"
+  },
+  "contributors": [],
+  "chunks": [
+    {
+      "from": "Book 1",
+      "to": "Book 2",
+      "difficulty": 3,
+      "label": "Books 1–2 · Telemachus looks for his father",
+      "setup": "The story starts at home, years after Troy, with Odysseus missing. Homer names everyone by their father (“son of Laertes”): it's a title, not a new person."
+    },
+    {
+      "from": "Book 3",
+      "to": "Book 4",
+      "difficulty": 3,
+      "label": "Books 3–4 · Pylos and Sparta"
+    },
+    {
+      "from": "Book 5",
+      "to": "Book 6",
+      "difficulty": 2,
+      "label": "Books 5–6 · Calypso and Nausicaa"
+    },
+    {
+      "from": "Book 7",
+      "to": "Book 8",
+      "difficulty": 3,
+      "label": "Books 7–8 · Among the Phaeacians"
+    },
+    {
+      "from": "Book 9",
+      "to": "Book 10",
+      "difficulty": 1,
+      "label": "Books 9–10 · The Cyclops and Circe",
+      "setup": "Odysseus tells his own adventures: the Cyclops, the winds, Circe. The most famous stretch; let newer readers have big turns."
+    },
+    {
+      "from": "Book 11",
+      "to": "Book 12",
+      "difficulty": 2,
+      "label": "Books 11–12 · The dead, the Sirens, Scylla"
+    },
+    {
+      "from": "Book 13",
+      "to": "Book 14",
+      "difficulty": 3,
+      "label": "Books 13–14 · Home to Ithaca, in disguise"
+    },
+    {
+      "from": "Book 15",
+      "to": "Book 16",
+      "difficulty": 2,
+      "label": "Books 15–16 · Father and son"
+    },
+    {
+      "from": "Book 17",
+      "to": "Book 18",
+      "difficulty": 2,
+      "label": "Books 17–18 · The beggar in his own hall"
+    },
+    {
+      "from": "Book 19",
+      "to": "Book 20",
+      "difficulty": 3,
+      "label": "Books 19–20 · Penelope and the scar"
+    },
+    {
+      "from": "Book 21",
+      "to": "Book 22",
+      "difficulty": 1,
+      "label": "Books 21–22 · The bow",
+      "setup": "The contest of the bow and the battle in the hall. Fast and loud."
+    },
+    {
+      "from": "Book 23",
+      "to": "Book 24",
+      "difficulty": 3,
+      "label": "Books 23–24 · Reunion"
+    }
+  ],
+  "presets": [
+    {
+      "id": "weekend",
+      "name": "Weekend lock-in",
+      "days": [
+        {
+          "label": "Friday",
+          "start": "17:00",
+          "end": "22:00"
+        },
+        {
+          "label": "Saturday",
+          "start": "07:30",
+          "end": "19:30"
+        }
+      ],
+      "breaks": [
+        {
+          "after": 2,
+          "label": "Dinner",
+          "minutes": 30
+        },
+        {
+          "after": 6,
+          "label": "Speed hike",
+          "minutes": 30
+        },
+        {
+          "after": 8,
+          "label": "Lunch",
+          "minutes": 45
+        },
+        {
+          "after": 10,
+          "label": "Activity",
+          "minutes": 30
+        }
+      ],
+      "finishMinutes": 30
+    }
+  ]
+}

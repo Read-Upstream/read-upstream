@@ -26,7 +26,12 @@ export type Preset = {
 export type Marathon = {
   id: string;
   title: string;
+  shelf: "Scripture" | "Classics" | "Kids today";
+  /** Tradition for scripture, author for other books. */
   tradition: string;
+  /** What a role-sheet turn ends on: a verse, a paragraph, or (estimated books) a rough part. */
+  unit: "verse" | "paragraph" | "part";
+  estimated: boolean;
   about: string;
   edition: string;
   finish: { passage: string; note: string };
@@ -230,23 +235,31 @@ export function paceVerdict(wpm: number) {
 
 /* ---------- Role sheet ---------- */
 
-export type PublicChunk = Chunk & { chapters: { book: string; chapter: number; words: number[] }[] };
+export type PublicChunk = Chunk & { chapters: { book: string; chapter: number; words: number[]; single?: boolean }[] };
 export type Reader = { name: string; strength: number };
 export type Turn = { reader: number; ref: string; words: number };
 export type ChunkTurns = { chunk: Chunk; hard: boolean; turns: Turn[] };
 
-function refFor(book: string, ch: number, v1: number, v2: number, prevBook: string | null) {
-  const head = book === prevBook ? "" : `${book} `;
-  return v1 === v2 ? `${head}${ch}:${v1}` : `${head}${ch}:${v1}–${v2}`;
+function refFor(
+  ch: { book: string; chapter: number; single?: boolean },
+  v1: number,
+  v2: number,
+  prevBook: string | null,
+  unit: Marathon["unit"],
+) {
+  const span = v1 === v2 ? `${v1}` : `${v1}\u2013${v2}`;
+  if (unit === "verse") return `${ch.book === prevBook ? "" : `${ch.book} `}${ch.chapter}:${span}`;
+  const name = ch.single ? ch.book : `${ch.book} ${ch.chapter}`;
+  return unit === "paragraph" ? `${name}, \u00b6${span}` : `${name}, part ${span}`;
 }
 
 /**
- * Cut each chunk into turns of about `turnWords` words at verse breaks (never across
+ * Cut each chunk into turns of about `turnWords` words at verse (or paragraph) breaks (never across
  * chapters), then hand turns out one voice at a time. Hard chunks go only to strong
  * readers (strength 4 or 5, or the two strongest if fewer). Stronger readers carry a
  * little more of the load. Nobody reads two turns in a row.
  */
-export function assignRoles(chunks: PublicChunk[], readers: Reader[], turnWords: number): ChunkTurns[] {
+export function assignRoles(chunks: PublicChunk[], readers: Reader[], turnWords: number, unit: Marathon["unit"] = "verse"): ChunkTurns[] {
   const people = readers.map((r, i) => ({ ...r, i, load: 0 })).filter((r) => r.name.trim());
   if (people.length === 0) return [];
   const weight = (s: number) => 0.4 + 0.2 * s;
@@ -274,7 +287,7 @@ export function assignRoles(chunks: PublicChunk[], readers: Reader[], turnWords:
         const who = choices.reduce((best, p) => (p.load / weight(p.strength) < best.load / weight(best.strength) ? p : best));
         who.load += w;
         prev = who.i;
-        turns.push({ reader: who.i, ref: refFor(ch.book, ch.chapter, startV + 1, v, lastBook), words: w });
+        turns.push({ reader: who.i, ref: refFor(ch, startV + 1, v, lastBook, unit), words: w });
         lastBook = ch.book;
       }
     }
