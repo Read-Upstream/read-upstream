@@ -11,7 +11,7 @@ export function AccountLink() {
     () => false,
   );
   return (
-    <Link href={signedIn ? "/me" : "/signin"} className="text-ink hover:underline">
+    <Link href={signedIn ? "/me" : "/signin"} className="text-fg hover:underline">
       {signedIn ? "My clubs" : "Sign in"}
     </Link>
   );

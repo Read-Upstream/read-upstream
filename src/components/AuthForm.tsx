@@ -35,7 +35,7 @@ export function AuthForm({ mode, next, kidsNote = false }: { mode: "signin" | "s
         <div>
           <label htmlFor="name" className="label">Your name</label>
           <input id="name" name="name" autoComplete="name" maxLength={80} className="field" />
-          <p className="mt-1 text-sm text-muted">Members of your clubs see this. First name is fine.</p>
+          <p className="mt-1 text-sm text-fg-muted">Members of your clubs see this. First name is fine.</p>
           {err?.field === "name" && <p role="alert" className="mt-1 font-semibold">{err.message}</p>}
         </div>
       )}
@@ -54,16 +54,16 @@ export function AuthForm({ mode, next, kidsNote = false }: { mode: "signin" | "s
           minLength={8}
           className="field"
         />
-        {mode === "signup" && <p className="mt-1 text-sm text-muted">At least 8 characters.</p>}
+        {mode === "signup" && <p className="mt-1 text-sm text-fg-muted">At least 8 characters.</p>}
         {err?.field === "password" && <p role="alert" className="mt-1 font-semibold">{err.message}</p>}
       </div>
       {mode === "signup" && (
         <div>
           <label className="flex cursor-pointer items-start gap-3">
-            <input type="checkbox" name="adult" value="yes" className="mt-1 size-5 shrink-0 accent-ink" />
+            <input type="checkbox" name="adult" value="yes" className="check mt-1" />
             <span>
               I&rsquo;m 18 or older.
-              {kidsNote && <span className="text-muted"> In kids&rsquo; clubs, parents join for their family.</span>}
+              {kidsNote && <span className="text-fg-muted"> In kids&rsquo; clubs, parents join for their family.</span>}
             </span>
           </label>
           {err?.field === "adult" && <p role="alert" className="mt-1 font-semibold">{err.message}</p>}
@@ -79,7 +79,7 @@ export function AuthForm({ mode, next, kidsNote = false }: { mode: "signin" | "s
       </button>
       <p className="text-center text-sm">
         {mode === "signup" ? "Already have an account? " : "New here? "}
-        <Link href={`${other}?next=${encodeURIComponent(next)}`} className="font-semibold text-ink underline">
+        <Link href={`${other}?next=${encodeURIComponent(next)}`} className="link">
           {mode === "signup" ? "Sign in" : "Create an account"}
         </Link>
       </p>

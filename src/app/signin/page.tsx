@@ -12,14 +12,14 @@ export default async function Page({ searchParams }: PageProps<"/signin">) {
   if (await currentPerson()) redirect(to);
   return (
     <div className="mx-auto max-w-md px-4 py-12">
-      <h1 className="text-3xl sm:text-4xl">Sign in</h1>
-      <p className="mt-2 text-muted">
+      <h1 className="text-title">Sign in</h1>
+      <p className="mt-2 text-fg-muted">
         Your book clubs, proposals and invites, on any phone or computer.
       </p>
       <div className="card mt-6 p-5">
         <AuthForm mode="signin" next={to} />
       </div>
-      <p className="mt-4 text-sm text-muted">
+      <p className="mt-4 text-sm text-fg-muted">
         Forgot your password? Password reset by email is coming soon. Until then, create a new account and ask your organizer to
         add you again.
       </p>

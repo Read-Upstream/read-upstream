@@ -8,6 +8,7 @@ import { Stars } from "@/components/Stars";
 import { MeetingHeader } from "@/components/MeetingCard";
 import { addDays, formatDate } from "@/lib/dates";
 import booksData from "@/data/books.json";
+import { QR_COLORS } from "@/design/brand";
 
 type Ref = { slug: string; number: number; key: string };
 type Field = "questions" | "who_should_read" | "books_mentioned" | "next_book";
@@ -109,7 +110,7 @@ export function RecordClient({
   }, [refInfo.slug, refInfo.number, refInfo.key, applySnapshot]);
 
   useEffect(() => {
-    QRCode.toDataURL(window.location.href, { margin: 1, width: 280, color: { dark: "#1E2E3A", light: "#FFFDF8" } })
+    QRCode.toDataURL(window.location.href, { margin: 1, width: 280, color: QR_COLORS })
       .then(setQr)
       .catch(() => setQr(null));
   }, []);
@@ -172,8 +173,8 @@ export function RecordClient({
 
       {/* 1. Each phone rates, anonymously */}
       <section className="card mt-6 p-5" aria-labelledby="yours">
-        <h2 id="yours" className="text-2xl">Your rating</h2>
-        <p className="mt-1 text-sm text-muted">Just you, on this phone. Never tied to your name.</p>
+        <h2 id="yours" className="text-heading">Your rating</h2>
+        <p className="mt-1 text-sm text-fg-muted">Just you, on this phone. Never tied to your name.</p>
         <fieldset className="mt-4">
           <legend className="label">Did you finish it?</legend>
           <div className="grid grid-cols-2 gap-2">
@@ -186,7 +187,7 @@ export function RecordClient({
                 type="button"
                 aria-pressed={finished === v}
                 onClick={() => rate(v as boolean, v ? stars : null)}
-                className={`min-h-12 rounded-md border-[1.5px] font-semibold ${finished === v ? "border-ink bg-ink text-paper" : "border-stream bg-card text-ink"}`}
+                className="chip min-h-12"
               >
                 {l as string}
               </button>
@@ -205,13 +206,13 @@ export function RecordClient({
                   aria-checked={stars === n}
                   aria-label={`${n} star${n > 1 ? "s" : ""}`}
                   onClick={() => rate(true, n)}
-                  className="flex size-14 items-center justify-center rounded-md hover:bg-paper"
+                  className="flex size-14 items-center justify-center rounded-md hover:bg-page"
                 >
                   <svg width="40" height="40" viewBox="0 0 24 24" aria-hidden="true">
                     <path
                       d="M12 2.8l2.8 5.9 6.4.8-4.7 4.4 1.2 6.4L12 17.2l-5.7 3.1 1.2-6.4-4.7-4.4 6.4-.8z"
-                      fill={stars && n <= stars ? "#D9826A" : "none"}
-                      stroke={stars && n <= stars ? "#C46F57" : "#7A8A92"}
+                      fill={stars && n <= stars ? "var(--accent)" : "none"}
+                      stroke={stars && n <= stars ? "var(--accent-deep)" : "var(--line-strong)"}
                       strokeWidth="1.5"
                       strokeLinejoin="round"
                     />
@@ -226,16 +227,16 @@ export function RecordClient({
           {ratingState === "saved" && "Saved. Tap again to change it."}
           {ratingState === "error" && <strong>Couldn&rsquo;t save. Try again.</strong>}
         </p>
-        <div className="mt-2 rounded-md bg-paper p-3" aria-live="polite">
+        <div className="mt-2 rounded-md bg-page p-3" aria-live="polite">
           <p className="font-semibold">
             So far: {r.finished_count} of {r.members_rated} finished
           </p>
           {r.avg_stars ? (
             <p className="mt-1 flex items-center gap-2">
-              <Stars value={r.avg_stars} /> <span className="text-sm text-muted">average among those who finished</span>
+              <Stars value={r.avg_stars} /> <span className="text-sm text-fg-muted">average among those who finished</span>
             </p>
           ) : (
-            <p className="mt-1 text-sm text-muted">The average shows once at least 3 people have finished.</p>
+            <p className="mt-1 text-sm text-fg-muted">The average shows once at least 3 people have finished.</p>
           )}
         </div>
       </section>
@@ -243,8 +244,8 @@ export function RecordClient({
       {/* 2. Shared fields, anyone can edit */}
       <section className="card mt-6 space-y-6 p-5" aria-labelledby="together">
         <div>
-          <h2 id="together" className="text-2xl">Together</h2>
-          <p className="mt-1 text-sm text-muted">Anyone can fill these in. Changes save as you type and show on everyone&rsquo;s phone.</p>
+          <h2 id="together" className="text-heading">Together</h2>
+          <p className="mt-1 text-sm text-fg-muted">Anyone can fill these in. Changes save as you type and show on everyone&rsquo;s phone.</p>
         </div>
 
         <fieldset>
@@ -311,9 +312,9 @@ export function RecordClient({
           <SaveNote s={saveStates.books_mentioned} />
         </div>
 
-        <fieldset className="space-y-3 border-t border-rule pt-5">
+        <fieldset className="space-y-3 border-t border-line pt-5">
           <legend className="sr-only">Next meeting</legend>
-          <h3 className="text-xl">Next book and date</h3>
+          <h3 className="text-subheading">Next book and date</h3>
           <div>
             <label htmlFor="nextTitle" className="label">Next book</label>
             <input
@@ -358,7 +359,7 @@ export function RecordClient({
             {saveStates.next_book === "saving" ? "Saving…" : "Save the next meeting"}
           </button>
           {snap.next && (
-            <p className="text-sm text-muted" aria-live="polite">
+            <p className="text-sm text-fg-muted" aria-live="polite">
               On the club page: No. {snap.next.number}, {formatDate(snap.next.date)}
               {snap.next.book_title ? `, ${snap.next.book_title}` : ", book to be chosen"}.
             </p>
@@ -369,8 +370,8 @@ export function RecordClient({
       </section>
 
       <section className="card mt-6 p-5" aria-labelledby="share">
-        <h2 id="share" className="text-xl">Everyone on the same record</h2>
-        <p className="mt-1 text-sm text-muted">Have everyone scan this, or share the link.</p>
+        <h2 id="share" className="text-subheading">Everyone on the same record</h2>
+        <p className="mt-1 text-sm text-fg-muted">Have everyone scan this, or share the link.</p>
         {qr && <img src={qr} alt="QR code for this record" className="mx-auto mt-4 size-56 rounded-md" />}
         <button
           type="button"
@@ -394,7 +395,7 @@ export function RecordClient({
 
 function SaveNote({ s }: { s: SaveState }) {
   return (
-    <p className="mt-1 min-h-5 text-xs text-muted" aria-live="polite">
+    <p className="mt-1 min-h-5 text-xs text-fg-muted" aria-live="polite">
       {s === "saving" ? "Saving…" : s === "saved" ? "Saved" : s === "error" ? "Not saved" : ""}
     </p>
   );

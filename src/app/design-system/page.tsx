@@ -1,0 +1,532 @@
+import Link from "next/link";
+import type { Metadata } from "next";
+import type { ReactNode } from "react";
+import tokens from "@/design/tokens.json";
+import retired from "@/design/retired.json";
+import { contrast } from "@/design/contrast";
+import { Mark } from "@/components/Mark";
+import { Stars } from "@/components/Stars";
+import { Cover } from "@/components/Cover";
+import { IconLists, IconGoRound, IconChapter, IconRecord, IconInvite, IconRate, CurrentDivider } from "@/components/Icons";
+import { CalendarIcon, ShareIcon, PinIcon, KeyIcon, FishBullet } from "@/components/ClubIcons";
+import { SITE } from "@/lib/site";
+
+export const metadata: Metadata = {
+  title: "Design system",
+  description: "The Read Upstream design system: tokens, type, colour in light and dark, and every component the site uses. Open source.",
+};
+
+type ColorName = keyof typeof tokens.color;
+const COLORS = Object.entries(tokens.color).filter(([k]) => k !== "shadow") as [ColorName, { light: string; dark: string; usage: string }][];
+
+const SECTIONS = [
+  ["principles", "Principles"],
+  ["architecture", "How it's built"],
+  ["color", "Colour"],
+  ["contrast", "Contrast"],
+  ["type", "Type"],
+  ["space", "Space and layout"],
+  ["shape", "Radius, shadow, motion"],
+  ["components", "Components"],
+  ["imagery", "Marks, icons, covers"],
+  ["voice", "Voice"],
+  ["map", "Retired names"],
+] as const;
+
+function Section({ id, title, intro, children }: { id: string; title: string; intro?: ReactNode; children: ReactNode }) {
+  return (
+    <section id={id} aria-labelledby={`${id}-h`} className="scroll-mt-6 border-t border-line pt-10">
+      <h2 id={`${id}-h`} className="text-headline">{title}</h2>
+      {intro && <div className="mt-3 max-w-2xl text-fg-muted">{intro}</div>}
+      <div className="mt-6">{children}</div>
+    </section>
+  );
+}
+
+/** A specimen shown in both themes side by side, using the real tokens. */
+function BothThemes({ children, className = "" }: { children: ReactNode; className?: string }) {
+  return (
+    <div className="grid gap-3 md:grid-cols-2">
+      {(["light", "dark"] as const).map((t) => (
+        <div key={t} data-theme={t} className={`rounded-lg border border-line bg-page p-5 text-fg ${className}`}>
+          <p className="eyebrow mb-4">{t === "light" ? "Light" : "Dark"}</p>
+          {children}
+        </div>
+      ))}
+    </div>
+  );
+}
+
+function Code({ children }: { children: ReactNode }) {
+  return <code className="rounded-sm bg-line/60 px-1 py-0.5 font-mono text-[0.85em]">{children}</code>;
+}
+
+function Ratio({ v, min }: { v: number; min: number }) {
+  const ok = v >= min;
+  return (
+    <span className="whitespace-nowrap">
+      <span className="font-semibold tabular-nums">{v.toFixed(2)}:1</span>{" "}
+      <span className={ok ? "text-fg-muted" : "font-semibold text-accent-text"}>{ok ? (v >= 7 && min >= 4.5 ? "AAA" : "AA") : "fails"}</span>
+    </span>
+  );
+}
+
+export default function DesignSystem() {
+  return (
+    <div className="mx-auto max-w-5xl px-4 py-10">
+      <p className="eyebrow">Read Upstream</p>
+      <h1 className="mt-2 text-title">Design system</h1>
+      <p className="mt-4 max-w-2xl text-lg">
+        Every colour, size and component on readupstream.org comes from this system. It is open source like the rest of the site, so
+        anyone starting a club, or building on our code, can use it.
+      </p>
+      <p className="mt-3 max-w-2xl text-fg-muted">
+        Use the moon or sun button in the header to see the whole site, including this page, in dark mode.
+      </p>
+
+      <nav aria-label="On this page" className="mt-8">
+        <ul className="flex flex-wrap gap-2">
+          {SECTIONS.map(([id, label]) => (
+            <li key={id}>
+              <a href={`#${id}`} className="chip min-h-10 text-sm font-normal">{label}</a>
+            </li>
+          ))}
+        </ul>
+      </nav>
+
+      <div className="mt-12 space-y-14">
+        <Section id="principles" title="Principles" intro="The brand personality, turned into rules a page can follow.">
+          <ul className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
+            {[
+              ["Steady", "One accent, one primary button per view, generous space. Nothing blinks or competes."],
+              ["Literate", "Newsreader for headlines and book titles; book covers are the main imagery. Text is set to be read, not scanned past."],
+              ["Resolute", "Headlines are solid ink and high contrast. Every text pairing meets WCAG AA in both themes."],
+              ["Warm", "Paper, not white. Salmon, not red. Dark mode is ink-blue night, not black."],
+              ["Unpretentious", "Plain words, plain controls, no stock photos of people, no tricks. Free means free."],
+              ["Consistent", "Tokens, not one-off values. If a page needs something new, it's added here first."],
+            ].map(([h, b]) => (
+              <li key={h} className="card p-5">
+                <h3 className="text-subheading">{h}</h3>
+                <p className="mt-2 text-sm text-fg-muted">{b}</p>
+              </li>
+            ))}
+          </ul>
+        </Section>
+
+        <Section
+          id="architecture"
+          title="How it's built"
+          intro="Three layers. Change a value once and it changes everywhere, in both themes."
+        >
+          <ol className="grid gap-4 md:grid-cols-3">
+            <li className="card p-5">
+              <p className="eyebrow">1 · Brand</p>
+              <p className="mt-2">Four fixed colours and two typefaces. They never change with the theme.</p>
+              <p className="help">
+                <Code>tokens.json → brand</Code>
+              </p>
+            </li>
+            <li className="card p-5">
+              <p className="eyebrow">2 · Semantic tokens</p>
+              <p className="mt-2">Roles like <Code>page</Code>, <Code>fg</Code>, <Code>accent</Code>, each with a light and a dark value, plus type, radius, shadow, space and motion.</p>
+              <p className="help">
+                <Code>bg-page</Code> <Code>text-fg</Code> <Code>text-title</Code> <Code>rounded-md</Code>
+              </p>
+            </li>
+            <li className="card p-5">
+              <p className="eyebrow">3 · Components</p>
+              <p className="mt-2">Shared classes built only from tokens: buttons, fields, chips, cards, bands, badges.</p>
+              <p className="help">
+                <Code>btn-primary</Code> <Code>field</Code> <Code>chip</Code> <Code>card</Code>
+              </p>
+            </li>
+          </ol>
+          <div className="mt-6 max-w-3xl space-y-2 text-sm text-fg-muted">
+            <p>
+              The source of truth is <a className="link" href={`${SITE.repo}/blob/main/src/design/tokens.json`}>src/design/tokens.json</a>.{" "}
+              <Code>npm run tokens</Code> writes it into CSS variables and Tailwind theme values (<Code>src/app/tokens.css</Code>); this page reads the same file.
+              Shared components live in <Code>src/app/globals.css</Code>.
+            </p>
+            <p>
+              Tailwind&rsquo;s default colours and type sizes are switched off, and <Code>npm run lint</Code> fails on any raw colour or retired class
+              name, so nothing off-system can ship.
+            </p>
+          </div>
+        </Section>
+
+        <Section id="color" title="Colour" intro="Brand colours are fixed. Pages use semantic roles, which switch between light and dark.">
+          <h3 className="text-heading">Brand</h3>
+          <ul className="mt-4 grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
+            {Object.entries(tokens.brand).map(([k, c]) => (
+              <li key={k} className="card overflow-hidden">
+                <div className="h-20 border-b border-line" style={{ background: c.value }} />
+                <div className="p-4">
+                  <p className="font-semibold">{c.name}</p>
+                  <p className="font-mono text-sm text-fg-muted">{c.value}</p>
+                  <p className="mt-2 text-sm">{c.usage}</p>
+                </div>
+              </li>
+            ))}
+          </ul>
+
+          <h3 className="mt-10 text-heading">Semantic roles</h3>
+          <div className="mt-4 overflow-x-auto">
+            <table className="w-full min-w-[40rem] text-left text-sm">
+              <thead>
+                <tr className="border-b border-fg">
+                  <th className="py-2 pr-4 font-semibold">Token</th>
+                  <th className="py-2 pr-4 font-semibold">Light</th>
+                  <th className="py-2 pr-4 font-semibold">Dark</th>
+                  <th className="py-2 font-semibold">Use for</th>
+                </tr>
+              </thead>
+              <tbody>
+                {COLORS.map(([k, c]) => (
+                  <tr key={k} className="border-b border-line align-top">
+                    <td className="py-3 pr-4">
+                      <Code>{k}</Code>
+                    </td>
+                    {(["light", "dark"] as const).map((m) => (
+                      <td key={m} className="py-3 pr-4">
+                        <span className="flex items-center gap-2">
+                          <span className="size-6 shrink-0 rounded-sm border border-line-strong/50" style={{ background: c[m] }} />
+                          <span className="font-mono">{c[m]}</span>
+                        </span>
+                      </td>
+                    ))}
+                    <td className="py-3 text-fg-muted">{c.usage}</td>
+                  </tr>
+                ))}
+              </tbody>
+            </table>
+          </div>
+          <p className="help">
+            In code: <Code>bg-page</Code>, <Code>text-fg-muted</Code>, <Code>border-line</Code>, or <Code>var(--accent)</Code> inside SVG.
+          </p>
+        </Section>
+
+        <Section
+          id="contrast"
+          title="Contrast"
+          intro="Checked against WCAG 2.2 from the token values every time this page builds. Body text needs 4.5:1; large text and control borders need 3:1."
+        >
+          <div className="overflow-x-auto">
+            <table className="w-full min-w-[34rem] text-left text-sm">
+              <thead>
+                <tr className="border-b border-fg">
+                  <th className="py-2 pr-4 font-semibold">Text or mark</th>
+                  <th className="py-2 pr-4 font-semibold">On</th>
+                  <th className="py-2 pr-4 font-semibold">Needs</th>
+                  <th className="py-2 pr-4 font-semibold">Light</th>
+                  <th className="py-2 font-semibold">Dark</th>
+                </tr>
+              </thead>
+              <tbody>
+                {(tokens.contrastPairs as [ColorName, ColorName, number][]).map(([a, b, min]) => (
+                  <tr key={a + b} className="border-b border-line">
+                    <td className="py-2 pr-4"><Code>{a}</Code></td>
+                    <td className="py-2 pr-4"><Code>{b}</Code></td>
+                    <td className="py-2 pr-4">{min}:1</td>
+                    <td className="py-2 pr-4"><Ratio v={contrast(tokens.color[a].light, tokens.color[b].light)} min={min} /></td>
+                    <td className="py-2"><Ratio v={contrast(tokens.color[a].dark, tokens.color[b].dark)} min={min} /></td>
+                  </tr>
+                ))}
+              </tbody>
+            </table>
+          </div>
+          <p className="help">
+            Salmon is never used for small text on paper. When salmon-family text is needed it uses <Code>accent-text</Code>. Buttons put ink on salmon.
+          </p>
+        </Section>
+
+        <Section id="type" title="Type" intro="Newsreader (weight 500) for headlines, book titles and numerals. Inter for everything else. Headline sizes are fluid: one token covers phone to desktop.">
+          <div className="grid gap-4 sm:grid-cols-2">
+            {Object.entries(tokens.font).map(([k, f]) => (
+              <div key={k} className="card p-5">
+                <p className={`${k === "serif" ? "serif" : "font-sans"} text-headline`}>{f.name}</p>
+                <p className="mt-2 text-sm text-fg-muted">{f.usage}</p>
+                <p className="help"><Code>{k === "serif" ? ".serif / h1–h3" : "font-sans (default)"}</Code></p>
+              </div>
+            ))}
+          </div>
+          <ul className="mt-8 divide-y divide-line border-y border-line">
+            {Object.entries(tokens.text).map(([k, t]) => (
+              <li key={k} className="grid gap-2 py-5 md:grid-cols-[12rem_1fr] md:items-baseline">
+                <div className="text-sm">
+                  <Code>text-{k}</Code>
+                  <p className="mt-1 text-fg-muted">{t.usage}</p>
+                </div>
+                <p className={`text-${k} ${t.family === "serif" ? "serif" : ""}`}>
+                  {t.family === "serif" ? "Put the phone down and pick up a book" : "Everything a book club needs, free forever: good books, a simple format, and a record of what you read together."}
+                </p>
+              </li>
+            ))}
+          </ul>
+          <div className="mt-6 grid gap-4 sm:grid-cols-2">
+            <div className="card p-5">
+              <p className="eyebrow">Eyebrow</p>
+              <p className="help"><Code>eyebrow</Code>: a small label above a headline.</p>
+            </div>
+            <div className="card p-5">
+              <p>
+                Inline <a href="#type" className="link">text link</a> inside body copy.
+              </p>
+              <p className="help"><Code>link</Code>: always underlined, so it never relies on colour alone.</p>
+            </div>
+          </div>
+        </Section>
+
+        <Section id="space" title="Space and layout" intro="A 4px step. Use the scale, never one-off pixel values.">
+          <ul className="space-y-2">
+            {[1, 2, 3, 4, 6, 8, 10, 12, 16].map((n) => (
+              <li key={n} className="flex items-center gap-4 text-sm">
+                <span className="w-24 font-mono text-fg-muted">{n} · {n * 4}px</span>
+                <span className="h-3 rounded-sm bg-accent" style={{ width: `calc(var(--spacing) * ${n})` }} />
+              </li>
+            ))}
+          </ul>
+          <div className="mt-8 grid gap-4 sm:grid-cols-3">
+            {Object.entries({ ...tokens.layout, ...Object.fromEntries(Object.entries(tokens.space).filter(([k]) => k !== "base")) }).map(([k, v]) => (
+              <div key={k} className="card p-5">
+                <p className="font-semibold capitalize">{k.replace("-", " ")}</p>
+                <p className="font-mono text-sm text-fg-muted">{v.value}</p>
+                <p className="mt-2 text-sm">{v.usage}</p>
+              </div>
+            ))}
+          </div>
+        </Section>
+
+        <Section id="shape" title="Radius, shadow, motion">
+          <div className="grid gap-4 sm:grid-cols-3 lg:grid-cols-6">
+            {Object.entries(tokens.radius).map(([k, r]) => (
+              <div key={k} className="text-sm">
+                <div className="h-20 border-[1.5px] border-fg bg-surface" style={{ borderRadius: r.value }} />
+                <p className="mt-2"><Code>rounded-{k}</Code></p>
+                <p className="mt-1 text-fg-muted">{r.usage}</p>
+              </div>
+            ))}
+          </div>
+          <div className="mt-10 grid gap-6 sm:grid-cols-3">
+            {Object.entries(tokens.shadow).map(([k, s]) => (
+              <div key={k} className="text-sm">
+                <div className={`h-20 rounded-lg bg-surface shadow-${k}`} />
+                <p className="mt-3"><Code>shadow-{k}</Code></p>
+                <p className="mt-1 text-fg-muted">{s.usage}</p>
+              </div>
+            ))}
+          </div>
+          <ul className="mt-10 grid gap-4 sm:grid-cols-3">
+            {Object.entries(tokens.motion).map(([k, m]) => (
+              <li key={k} className="card p-5 text-sm">
+                <p className="font-semibold capitalize">{k}</p>
+                <p className="font-mono text-fg-muted">{m.value}</p>
+                <p className="mt-2">{m.usage}</p>
+              </li>
+            ))}
+          </ul>
+        </Section>
+
+        <Section id="components" title="Components" intro="Shown in both themes. These classes are the only way the site draws these things.">
+          <div className="space-y-10">
+            <div>
+              <h3 className="text-heading">Buttons</h3>
+              <p className="help">
+                <Code>btn-primary</Code> once per view for the main action, <Code>btn-secondary</Code> for the alternative, <Code>btn-quiet</Code> for
+                low-stakes actions. Add <Code>btn-sm</Code> in tight spots. Minimum height 48px.
+              </p>
+              <div className="mt-4">
+                <BothThemes>
+                  <div className="flex flex-wrap gap-3">
+                    <button type="button" className="btn-primary">Start a book club</button>
+                    <button type="button" className="btn-secondary">See the lists</button>
+                    <button type="button" className="btn-quiet">Not now</button>
+                  </div>
+                  <div className="mt-3 flex flex-wrap gap-3">
+                    <button type="button" className="btn-primary btn-sm">Save</button>
+                    <button type="button" className="btn-secondary btn-sm">Share</button>
+                    <button type="button" className="btn-primary" disabled>Disabled</button>
+                  </div>
+                </BothThemes>
+              </div>
+            </div>
+
+            <div>
+              <h3 className="text-heading">Fields</h3>
+              <p className="help">
+                <Code>label</Code> + <Code>field</Code> for inputs, selects and textareas (selects get the chevron automatically). <Code>help</Code> under a
+                field. <Code>check</Code> on checkboxes and radios. Text is 16px so phones don&rsquo;t zoom.
+              </p>
+              <div className="mt-4">
+                <BothThemes>
+                  <div className="space-y-4">
+                    <div>
+                      <label className="label">
+                        Town
+                        <input className="field mt-1 font-normal" placeholder="Provo, Utah" />
+                      </label>
+                      <p className="help">Where you&rsquo;ll meet. You can change it later.</p>
+                    </div>
+                    <div>
+                      <label className="label">
+                        How often
+                        <select className="field mt-1 font-normal" defaultValue="monthly">
+                          <option value="monthly">Monthly</option>
+                          <option value="six">Every six weeks</option>
+                        </select>
+                      </label>
+                    </div>
+                    <div>
+                      <label className="label">
+                        Notes
+                        <textarea className="field mt-1 font-normal" rows={2} defaultValue="Bring a question for the group." />
+                      </label>
+                    </div>
+                    <div className="flex flex-wrap gap-5">
+                      <label className="flex items-center gap-2"><input type="checkbox" className="check" defaultChecked /> I&rsquo;m a parent</label>
+                      <label className="flex items-center gap-2"><input type="radio" name="ds-example" className="check" defaultChecked /> Either</label>
+                    </div>
+                  </div>
+                </BothThemes>
+              </div>
+            </div>
+
+            <div>
+              <h3 className="text-heading">Chips and segmented controls</h3>
+              <p className="help">
+                <Code>chip</Code> for picking among a few options (selected via <Code>aria-pressed</Code>, <Code>aria-expanded</Code> or a checked input inside).
+                <Code>segmented</Code> + <Code>segment</Code> for a switch between views.
+              </p>
+              <div className="mt-4">
+                <BothThemes>
+                  <div className="flex flex-wrap gap-2">
+                    <button type="button" className="chip" aria-pressed="true">One day</button>
+                    <button type="button" className="chip" aria-pressed="false">Weekend</button>
+                    <button type="button" className="chip" aria-pressed="false">Custom</button>
+                  </div>
+                  <div className="segmented mt-4" role="group" aria-label="Who the books are for (example)">
+                    <button type="button" className="segment" aria-pressed="true">All books</button>
+                    <button type="button" className="segment" aria-pressed="false">Adults</button>
+                    <button type="button" className="segment" aria-pressed="false">Kids</button>
+                  </div>
+                </BothThemes>
+              </div>
+            </div>
+
+            <div>
+              <h3 className="text-heading">Surfaces</h3>
+              <p className="help">
+                <Code>card</Code> for grouped content, <Code>panel</Code> for menus that float, <Code>band</Code> for full-width dark sections (footer,
+                closing call to action). Bands stay ink in both themes. Use <Code>badge</Code> for a short tag.
+              </p>
+              <div className="mt-4">
+                <BothThemes>
+                  <div className="card p-4">
+                    <p className="eyebrow">Next meeting</p>
+                    <p className="serif mt-1 text-subheading">The Count of Monte Cristo</p>
+                    <p className="mt-1 text-sm text-fg-muted">Alexandre Dumas · Thursday, 7 January</p>
+                    <p className="mt-2"><span className="badge">Strong readers</span></p>
+                  </div>
+                  <div className="panel mt-3 p-4 text-sm">A panel floats above the page, like an open menu.</div>
+                  <div className="band mt-3 rounded-lg p-4">
+                    <p className="serif text-subheading">Start a book club</p>
+                    <p className="mt-1 text-sm opacity-80">Bands carry closing calls to action.</p>
+                    <button type="button" className="btn-primary btn-sm mt-3">Start one</button>
+                  </div>
+                </BothThemes>
+              </div>
+            </div>
+
+            <div>
+              <h3 className="text-heading">Ratings</h3>
+              <div className="mt-4">
+                <BothThemes>
+                  <Stars value={4} size={22} />
+                </BothThemes>
+              </div>
+            </div>
+          </div>
+        </Section>
+
+        <Section
+          id="imagery"
+          title="Marks, icons, covers"
+          intro="The mark is always ink, paper and salmon. Line icons draw in the theme's text colour with one salmon accent, like a woodcut."
+        >
+          <BothThemes>
+            <div className="flex flex-wrap items-end gap-6">
+              <Mark size={64} />
+              <IconLists className="size-12" />
+              <IconGoRound className="size-12" />
+              <IconChapter className="size-12" />
+              <IconRecord className="size-12" />
+              <IconInvite className="size-12" />
+              <IconRate className="size-12" />
+            </div>
+            <div className="mt-4 flex flex-wrap items-center gap-4 text-fg">
+              <CalendarIcon />
+              <ShareIcon />
+              <PinIcon />
+              <KeyIcon />
+              <FishBullet />
+            </div>
+            <CurrentDivider className="mt-4" />
+            <div className="mt-4 flex gap-3">
+              <Cover title="The Count of Monte Cristo" author="Alexandre Dumas" className="w-20 text-[10px]" />
+              <Cover title="Gilead" author="Marilynne Robinson" className="w-20 text-[10px]" />
+            </div>
+          </BothThemes>
+          <ul className="mt-6 max-w-2xl list-disc space-y-1 pl-5 text-sm text-fg-muted">
+            <li>Book covers are the main imagery. No stock photos of people.</li>
+            <li>When a cover is missing, the typographic cover (title on an ink band) stands in.</li>
+            <li>QR codes and the mark keep fixed brand colours in both themes, from <Code>BRAND</Code> in <Code>src/design/brand.ts</Code>.</li>
+          </ul>
+        </Section>
+
+        <Section id="voice" title="Voice" intro="How the words should sound, so copy is as consistent as the pixels.">
+          <ul className="grid gap-4 sm:grid-cols-2">
+            {[
+              ["Say less, mean it", "Short sentences, concrete nouns. One idea per paragraph."],
+              ["Write “kids”", "Not “children”. Call it a “book club”, never a “chapter”."],
+              ["Don't assume", "Clubs meet whenever suits them, so never say “tonight” or “evening”."],
+              ["No selling", "Free forever, no ads, no affiliate links. Plain Amazon links with no tags."],
+            ].map(([h, b]) => (
+              <li key={h} className="card p-5">
+                <h3 className="text-subheading">{h}</h3>
+                <p className="mt-2 text-sm text-fg-muted">{b}</p>
+              </li>
+            ))}
+          </ul>
+        </Section>
+
+        <Section id="map" title="Retired names" intro="Older code used brand names directly. They no longer exist; use the role instead.">
+          <div className="overflow-x-auto">
+            <table className="w-full min-w-[28rem] text-left text-sm">
+              <thead>
+                <tr className="border-b border-fg">
+                  <th className="py-2 pr-4 font-semibold">Was</th>
+                  <th className="py-2 font-semibold">Now</th>
+                </tr>
+              </thead>
+              <tbody>
+                {retired.retired.map(([a, b]) => (
+                  <tr key={a} className="border-b border-line">
+                    <td className="py-2 pr-4"><Code>{a}</Code></td>
+                    <td className="py-2"><Code>{b}</Code></td>
+                  </tr>
+                ))}
+              </tbody>
+            </table>
+          </div>
+          <p className="help">
+            <Code>node scripts/tokens-codemod.mjs</Code> rewrites old names automatically.
+          </p>
+        </Section>
+      </div>
+
+      <p className="mt-14 text-sm text-fg-muted">
+        Questions or ideas? The design system is part of the <a className="link" href={SITE.repo}>open-source repo</a>.{" "}
+        <Link className="link" href="/about">About Read Upstream</Link>.
+      </p>
+    </div>
+  );
+}

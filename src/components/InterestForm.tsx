@@ -12,8 +12,8 @@ export function InterestForm({ defaultIntent = "join" }: { defaultIntent?: "join
   if (state.status === "ok") {
     return (
       <div role="status" className="card p-5">
-        <p className="serif text-xl">You&rsquo;re on the list.</p>
-        <p className="mt-1 text-muted">{state.message}</p>
+        <p className="serif text-subheading">You&rsquo;re on the list.</p>
+        <p className="mt-1 text-fg-muted">{state.message}</p>
       </div>
     );
   }
@@ -27,8 +27,8 @@ export function InterestForm({ defaultIntent = "join" }: { defaultIntent?: "join
             ["join", "Join a club"],
             ["start", "Start one"],
           ].map(([v, l]) => (
-            <label key={v} className="flex min-h-12 cursor-pointer items-center gap-2 rounded-md border-[1.5px] border-stream bg-card px-3 has-[:checked]:border-ink has-[:checked]:bg-paper">
-              <input type="radio" name="intent" value={v} defaultChecked={v === defaultIntent} className="size-4 accent-ink" />
+            <label key={v} className="flex min-h-12 cursor-pointer items-center gap-2 rounded-md border-[1.5px] border-line-strong bg-surface px-3 has-[:checked]:border-fg has-[:checked]:bg-page">
+              <input type="radio" name="intent" value={v} defaultChecked={v === defaultIntent} className="size-4 accent-fg" />
               <span>{l}</span>
             </label>
           ))}
@@ -42,8 +42,8 @@ export function InterestForm({ defaultIntent = "join" }: { defaultIntent?: "join
             ["kids", "Kids & family"],
             ["either", "Either"],
           ].map(([v, l]) => (
-            <label key={v} className="flex min-h-12 cursor-pointer items-center gap-2 rounded-md border-[1.5px] border-stream bg-card px-3 text-sm has-[:checked]:border-ink has-[:checked]:bg-paper">
-              <input type="radio" name="wants" value={v} defaultChecked={v === "either"} className="size-4 accent-ink" />
+            <label key={v} className="flex min-h-12 cursor-pointer items-center gap-2 rounded-md border-[1.5px] border-line-strong bg-surface px-3 text-sm has-[:checked]:border-fg has-[:checked]:bg-page">
+              <input type="radio" name="wants" value={v} defaultChecked={v === "either"} className="size-4 accent-fg" />
               <span>{l}</span>
             </label>
           ))}
@@ -64,14 +64,14 @@ export function InterestForm({ defaultIntent = "join" }: { defaultIntent?: "join
         <input id="website" name="website" tabIndex={-1} autoComplete="off" />
       </div>
       {state.status === "error" && (
-        <p role="alert" className="font-semibold text-ink">
+        <p role="alert" className="font-semibold text-fg">
           {state.message}
         </p>
       )}
       <button type="submit" disabled={pending} className="btn-primary w-full sm:w-auto">
         {pending ? "Saving…" : "Count me in"}
       </button>
-      <p className="text-sm text-muted">
+      <p className="text-sm text-fg-muted">
         We pool sign-ups by area and email you when there are enough people near you. Your email is never shown or shared.
       </p>
     </form>

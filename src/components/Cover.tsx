@@ -29,16 +29,16 @@ export function Cover({
           // Open Library returns a 1x1 image when it has no cover
           if ((e.target as HTMLImageElement).naturalWidth < 5) setFailed(true);
         }}
-        className={`${className} ${natural ? "w-auto max-w-none" : "aspect-[2/3] h-auto object-cover"} shrink-0 self-start rounded-sm bg-rule shadow-sm`}
+        className={`${className} ${natural ? "w-auto max-w-none" : "aspect-[2/3] h-auto object-cover"} shrink-0 self-start rounded-sm bg-line shadow-sm`}
       />
     );
   }
   return (
     <div
       aria-hidden="true"
-      className={`${className} flex aspect-[2/3] shrink-0 self-start flex-col justify-between overflow-hidden rounded-sm bg-ink p-[0.6em] text-paper shadow-sm`}
+      className={`${className} flex aspect-[2/3] shrink-0 self-start flex-col justify-between overflow-hidden rounded-sm bg-band p-[0.6em] text-on-band shadow-sm`}
     >
-      <span className="serif line-clamp-5 block w-full text-[1.15em] leading-tight break-words text-paper">{title}</span>
+      <span className="serif line-clamp-5 block w-full text-[1.15em] leading-tight break-words text-on-band">{title}</span>
       <span className="line-clamp-2 block w-full text-[0.85em] leading-tight">{author}</span>
     </div>
   );

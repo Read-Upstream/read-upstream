@@ -32,7 +32,7 @@ export default async function MarathonPage({ params }: PageProps<"/marathons/[id
       <p className="eyebrow print:hidden">
         <Link href="/marathons" className="hover:underline">Read-aloud marathons</Link> · {m.tradition}
       </p>
-      <h1 className="mt-2 text-4xl sm:text-5xl print:hidden">{m.title}</h1>
+      <h1 className="mt-2 text-title print:hidden">{m.title}</h1>
       <p className="mt-3 max-w-2xl text-lg print:hidden">{m.about}</p>
 
       <dl className="mt-6 grid max-w-3xl grid-cols-2 gap-3 sm:grid-cols-4 print:hidden">
@@ -45,8 +45,8 @@ export default async function MarathonPage({ params }: PageProps<"/marathons/[id
           <div key={k} className="card p-3">
             <dt className="sr-only">{k}</dt>
             <dd>
-              <span className="serif block text-2xl">{v}</span>
-              <span className="text-sm text-muted">{k}</span>
+              <span className="serif block text-heading">{v}</span>
+              <span className="text-sm text-fg-muted">{k}</span>
             </dd>
           </div>
         ))}
@@ -63,14 +63,14 @@ export default async function MarathonPage({ params }: PageProps<"/marathons/[id
       </div>
 
       <section className="mt-12 print:hidden" aria-labelledby="setup-h">
-        <h2 id="setup-h" className="text-2xl">Setup notes</h2>
-        <p className="mt-1 max-w-2xl text-muted">A minute from an adult before each of these. {hard.length} chunks are for strong readers.</p>
-        <ul className="mt-4 divide-y divide-rule border-y border-rule">
+        <h2 id="setup-h" className="text-heading">Setup notes</h2>
+        <p className="mt-1 max-w-2xl text-fg-muted">A minute from an adult before each of these. {hard.length} chunks are for strong readers.</p>
+        <ul className="mt-4 divide-y divide-line border-y border-line">
           {notes.map((c) => (
             <li key={c.n} className="py-4">
-              <p className="serif text-xl">
+              <p className="serif text-subheading">
                 {c.label}
-                {c.difficulty >= HARD && <span className="ml-2 rounded bg-salmon/30 px-1.5 py-0.5 font-sans text-xs font-semibold">Strong readers</span>}
+                {c.difficulty >= HARD && <span className="ml-2 badge">Strong readers</span>}
               </p>
               <p className="mt-1 max-w-3xl">{c.setup}</p>
             </li>
@@ -79,29 +79,29 @@ export default async function MarathonPage({ params }: PageProps<"/marathons/[id
       </section>
 
       <section className="mt-12 max-w-3xl print:hidden" aria-labelledby="finish-h">
-        <h2 id="finish-h" className="text-2xl">Finishing together</h2>
+        <h2 id="finish-h" className="text-heading">Finishing together</h2>
         <p className="mt-2">
           <strong>{m.finish.passage}.</strong> {m.finish.note}
         </p>
         <p className="mt-2">
-          <Link href="/marathons#finish" className="font-semibold underline">More ways to finish</Link>
+          <Link href="/marathons#finish" className="link">More ways to finish</Link>
         </p>
       </section>
 
       <section className="mt-12 max-w-3xl print:hidden" aria-labelledby="data-h">
-        <h2 id="data-h" className="text-2xl">Improve this split</h2>
+        <h2 id="data-h" className="text-heading">Improve this split</h2>
         <p className="mt-2">
           {m.edition} The chunks are open data (CC BY 4.0).
         </p>
         <ul className="mt-3 list-disc space-y-1 pl-5">
           <li>
-            <a href={suggestUrl(m.title)} className="font-semibold underline">Suggest a better split</a> (on GitHub)
+            <a href={suggestUrl(m.title)} className="link">Suggest a better split</a> (on GitHub)
           </li>
           <li>
-            <a href={`/marathons/${m.id}.json`} className="font-semibold underline">Download the data</a> for your own tracker or app
+            <a href={`/marathons/${m.id}.json`} className="link">Download the data</a> for your own tracker or app
           </li>
         </ul>
-        {m.contributors.length > 0 && <p className="mt-3 text-sm text-muted">With thanks to {m.contributors.join(", ")}.</p>}
+        {m.contributors.length > 0 && <p className="mt-3 text-sm text-fg-muted">With thanks to {m.contributors.join(", ")}.</p>}
       </section>
     </div>
   );

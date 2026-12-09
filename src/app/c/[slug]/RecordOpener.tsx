@@ -39,7 +39,7 @@ export function RecordOpener({ slug, number, label }: { slug: string; number: nu
       <input id="rk" value={key} onChange={(e) => setKey(e.target.value)} autoCapitalize="none" autoCorrect="off" autoComplete="off" className="field" />
       {error && <p role="alert" className="font-semibold">{error}</p>}
       <button disabled={busy || !key.trim()} className="btn-primary w-full">{busy ? "Checking…" : "Open the record"}</button>
-      <p className="text-sm text-muted">Your host has the code. Or scan the QR code on their phone.</p>
+      <p className="text-sm text-fg-muted">Your host has the code. Or scan the QR code on their phone.</p>
     </form>
   );
 }

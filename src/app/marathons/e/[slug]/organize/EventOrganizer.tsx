@@ -9,6 +9,7 @@ import { deleteReply, getOrganizerEvent, setFinalDate } from "@/app/marathon-act
 import { EventForm } from "@/app/marathons/invite/EventForm";
 import type { OrganizerEvent } from "@/lib/marathon-events";
 import { HELPS, dateLabel, rosterKey, type Response } from "@/lib/marathon-event-types";
+import { QR_COLORS } from "@/design/brand";
 
 function going(r: Response, date: string | null) {
   if (!date) return true;
@@ -47,7 +48,7 @@ export function EventOrganizer({
   } Reply here: ${inviteUrl}`;
 
   useEffect(() => {
-    QRCode.toDataURL(inviteUrl, { margin: 1, width: 320, color: { dark: "#1E2E3A", light: "#FFFDF8" } }).then(setQr, () => {});
+    QRCode.toDataURL(inviteUrl, { margin: 1, width: 320, color: QR_COLORS }).then(setQr, () => {});
   }, [inviteUrl]);
 
   const tally = useMemo(
@@ -88,8 +89,8 @@ export function EventOrganizer({
   if (editing)
     return (
       <div className="mx-auto max-w-2xl px-4 py-10">
-        <button type="button" className="text-sm font-semibold underline" onClick={() => setEditing(false)}>Back to organizer tools</button>
-        <h1 className="mt-3 text-4xl">Edit the invite</h1>
+        <button type="button" className="link text-sm" onClick={() => setEditing(false)}>Back to organizer tools</button>
+        <h1 className="mt-3 text-title">Edit the invite</h1>
         <div className="mt-6">
           <EventForm
             edit={{ slug, orgKey, details: d, priv: ev.priv }}
@@ -105,16 +106,16 @@ export function EventOrganizer({
   return (
     <div className="mx-auto max-w-4xl px-4 py-10">
       <p className="eyebrow">Marathon organizer · private</p>
-      <h1 className="mt-2 text-4xl sm:text-5xl">{d.group}: {bookTitle}</h1>
+      <h1 className="mt-2 text-title">{d.group}: {bookTitle}</h1>
 
       {isNew && (
-        <section className="mt-6 border-l-4 border-salmon bg-card p-5" aria-labelledby="save-h">
-          <h2 id="save-h" className="text-2xl">Save your private organizer link</h2>
+        <section className="mt-6 border-l-4 border-accent bg-surface p-5" aria-labelledby="save-h">
+          <h2 id="save-h" className="text-heading">Save your private organizer link</h2>
           <p className="mt-1">
             This link is the only way back to these tools (this phone remembers it too). Don&rsquo;t share it: anyone with it can see replies
             and contact details.
           </p>
-          <p className="mt-3 break-all rounded bg-paper p-2 font-mono text-sm">{orgUrl}</p>
+          <p className="mt-3 break-all rounded-sm bg-page p-2 font-mono text-sm">{orgUrl}</p>
           <div className="mt-3 flex flex-wrap gap-3">
             <CopyShare url={orgUrl} copyLabel="Copy organizer link" shareLabel="Save it" title="My marathon organizer link" />
             <a
@@ -129,26 +130,26 @@ export function EventOrganizer({
 
       <section className="card mt-8 grid gap-6 p-5 sm:grid-cols-[1fr_auto]" aria-labelledby="share-h">
         <div>
-          <h2 id="share-h" className="text-2xl">Share the invite</h2>
-          <p className="mt-1 text-muted">Send this to families: in your group email, a text thread, or on a screen with the QR code.</p>
+          <h2 id="share-h" className="text-heading">Share the invite</h2>
+          <p className="mt-1 text-fg-muted">Send this to families: in your group email, a text thread, or on a screen with the QR code.</p>
           <p className="mt-3 break-all font-semibold">
             <Link href={`/marathons/e/${slug}`} className="underline">{inviteUrl}</Link>
           </p>
           <CopyShare url={inviteUrl} text={message} title={`${bookTitle} marathon`} className="mt-3" />
           <p className="label mt-5">A message you can paste</p>
-          <p className="rounded-md border border-rule bg-paper p-3 text-sm">{message}</p>
+          <p className="rounded-md border border-line bg-page p-3 text-sm">{message}</p>
           <div className="mt-4 flex flex-wrap gap-4 text-sm font-semibold">
             <button type="button" className="underline" onClick={() => setEditing(true)}>Edit the invite</button>
             <Link href={`/marathons/${d.marathonId}`} className="underline">Reading plan and wall chart</Link>
           </div>
         </div>
-        {qr && <img src={qr} alt="QR code for the invite" width={160} height={160} className="rounded border border-rule" />}
+        {qr && <img src={qr} alt="QR code for the invite" width={160} height={160} className="rounded-sm border border-line" />}
       </section>
 
       <section className="mt-10" aria-labelledby="dates-h">
         <div className="flex flex-wrap items-baseline justify-between gap-3">
-          <h2 id="dates-h" className="text-2xl">{ev.finalDate ? "The date" : "Which date works"}</h2>
-          <button type="button" className="text-sm font-semibold underline" onClick={refresh} disabled={pending}>
+          <h2 id="dates-h" className="text-heading">{ev.finalDate ? "The date" : "Which date works"}</h2>
+          <button type="button" className="link text-sm" onClick={refresh} disabled={pending}>
             {pending ? "Checking…" : "Check for new replies"}
           </button>
         </div>
@@ -156,12 +157,12 @@ export function EventOrganizer({
           {tally.map((t) => {
             const isFinal = ev.finalDate === t.date;
             return (
-              <li key={t.date} className={`card p-4 ${isFinal ? "border-ink ring-2 ring-ink" : ""}`}>
-                <p className="serif text-xl leading-tight">{dateLabel(t.date, d.days.length)}</p>
+              <li key={t.date} className={`card p-4 ${isFinal ? "border-fg ring-2 ring-fg" : ""}`}>
+                <p className="serif text-subheading leading-tight">{dateLabel(t.date, d.days.length)}</p>
                 <p className="mt-2">
                   <strong>{t.yes}</strong> yes · {t.maybe} maybe · {t.no} no
                 </p>
-                <p className="text-sm text-muted">From the yeses: {t.kids} kids, {t.adults} adults</p>
+                <p className="text-sm text-fg-muted">From the yeses: {t.kids} kids, {t.adults} adults</p>
                 {isFinal ? (
                   <p className="mt-3 font-semibold">
                     The date is set.{" "}
@@ -179,12 +180,12 @@ export function EventOrganizer({
           })}
         </ul>
         {!ev.finalDate && (
-          <p className="mt-2 text-sm text-muted">Setting the date changes the invite to &ldquo;It&rsquo;s on&rdquo; and shows the street address, if you added one.</p>
+          <p className="mt-2 text-sm text-fg-muted">Setting the date changes the invite to &ldquo;It&rsquo;s on&rdquo; and shows the street address, if you added one.</p>
         )}
       </section>
 
       <section className="mt-10" aria-labelledby="who-h">
-        <h2 id="who-h" className="text-2xl">Who&rsquo;s coming</h2>
+        <h2 id="who-h" className="text-heading">Who&rsquo;s coming</h2>
         <p className="mt-1">
           {ev.responses.length} {ev.responses.length === 1 ? "family has" : "families have"} replied.{" "}
           {ev.finalDate ? "Coming on the date" : "In total"}: <strong>{kidsCount} kids</strong> and <strong>{adultsCount} adults</strong>.
@@ -193,9 +194,9 @@ export function EventOrganizer({
           {HELPS.map(([id, label]) => {
             const names = coming.filter((r) => r.helps.includes(id)).map((r) => r.name);
             return (
-              <div key={id} className="rounded-md border border-rule p-3">
+              <div key={id} className="rounded-md border border-line p-3">
                 <p className="font-semibold">{label}</p>
-                <p className="text-sm text-muted">{names.length ? names.join(", ") : "No one yet"}</p>
+                <p className="text-sm text-fg-muted">{names.length ? names.join(", ") : "No one yet"}</p>
               </div>
             );
           })}
@@ -203,22 +204,22 @@ export function EventOrganizer({
         <button type="button" className="btn-primary mt-5" onClick={toRoleSheet} disabled={kidsCount + coming.length === 0}>
           Make a role sheet from these replies
         </button>
-        <p className="mt-1 text-sm text-muted">
+        <p className="mt-1 text-sm text-fg-muted">
           Brings in each kid with their reading strength, plus one adult per family. You can change anything before making the sheet.
         </p>
       </section>
 
       <section className="mt-10" aria-labelledby="replies-h">
-        <h2 id="replies-h" className="text-2xl">Replies</h2>
-        {ev.responses.length === 0 && <p className="mt-2 text-muted">No replies yet. Share the invite to get started.</p>}
-        <ul className="mt-3 divide-y divide-rule border-y border-rule">
+        <h2 id="replies-h" className="text-heading">Replies</h2>
+        {ev.responses.length === 0 && <p className="mt-2 text-fg-muted">No replies yet. Share the invite to get started.</p>}
+        <ul className="mt-3 divide-y divide-line border-y border-line">
           {ev.responses.map((r) => (
             <li key={r.id} className="py-4">
               <div className="flex flex-wrap items-baseline justify-between gap-2">
-                <p className="serif text-xl">{r.name}</p>
+                <p className="serif text-subheading">{r.name}</p>
                 <a
                   href={r.contact.includes("@") ? `mailto:${r.contact}` : `tel:${r.contact.replace(/[^\d+]/g, "")}`}
-                  className="font-semibold underline"
+                  className="link"
                 >
                   {r.contact}
                 </a>
@@ -240,7 +241,7 @@ export function EventOrganizer({
                   Remove {r.name}&rsquo;s reply?{" "}
                   <button
                     type="button"
-                    className="font-semibold underline"
+                    className="link"
                     onClick={() => startTransition(async () => setEv((await deleteReply(slug, orgKey, r.id)) ?? ev))}
                   >
                     Yes, remove
@@ -248,7 +249,7 @@ export function EventOrganizer({
                   <button type="button" className="underline" onClick={() => setRemoving(null)}>Keep it</button>
                 </p>
               ) : (
-                <button type="button" className="mt-2 text-sm text-muted underline" onClick={() => setRemoving(r.id)}>
+                <button type="button" className="mt-2 text-sm text-fg-muted underline" onClick={() => setRemoving(r.id)}>
                   Remove this reply
                 </button>
               )}
