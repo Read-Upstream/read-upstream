@@ -81,15 +81,15 @@ export function RoleSheet({ id, title }: { id: string; title: string }) {
   return (
     <div>
       <section className="card p-5 print:hidden" aria-labelledby="readers-h">
-        <h2 id="readers-h" className="text-2xl">Your readers</h2>
-        <p className="mt-1 text-muted">
+        <h2 id="readers-h" className="text-heading">Your readers</h2>
+        <p className="mt-1 text-fg-muted">
           Add everyone who will read, and rate how strong a reader each one is. First names are enough. Nothing you type leaves this
           device.
         </p>
         {invited.length > 0 && (
-          <p className="mt-3 rounded-md bg-paper p-3">
+          <p className="mt-3 rounded-md bg-page p-3">
             {invited.length} readers from your invite replies are ready.{" "}
-            <button type="button" className="font-semibold underline" onClick={() => { setReaders(invited.map((r) => ({ ...r }))); setMade(false); }}>
+            <button type="button" className="link" onClick={() => { setReaders(invited.map((r) => ({ ...r }))); setMade(false); }}>
               Use them
             </button>
           </p>
@@ -130,11 +130,11 @@ export function RoleSheet({ id, title }: { id: string; title: string }) {
               <option key={v} value={v}>{l}</option>
             ))}
           </select>
-          <p className="mt-1 text-sm text-muted">Turns end at a verse break and never cross into a new chapter.</p>
+          <p className="mt-1 text-sm text-fg-muted">Turns end at a verse break and never cross into a new chapter.</p>
         </div>
 
         {named.length > 0 && strong < 2 && (
-          <p className="mt-4 border-l-4 border-salmon pl-3">
+          <p className="mt-4 border-l-4 border-accent pl-3">
             Rate at least two readers 4 or 5. The hard sections go only to strong readers; until then they go to your two highest-rated.
           </p>
         )}
@@ -149,17 +149,17 @@ export function RoleSheet({ id, title }: { id: string; title: string }) {
             </button>
           )}
         </div>
-        {failed && <p className="mt-3 text-salmon-deep">Couldn&rsquo;t load the reading plan. Check your connection and reload.</p>}
+        {failed && <p className="mt-3 text-accent-text">Couldn&rsquo;t load the reading plan. Check your connection and reload.</p>}
       </section>
 
       {made && sheet.length > 0 && (
         <div className="mt-8">
-          <p className="hidden print:block serif text-3xl">{title}: role sheet</p>
+          <p className="hidden print:block serif text-headline">{title}: role sheet</p>
           <section aria-labelledby="who-h">
-            <h2 id="who-h" className="text-2xl">Who reads how much</h2>
+            <h2 id="who-h" className="text-heading">Who reads how much</h2>
             <table className="mt-3 w-full max-w-2xl text-left">
               <thead>
-                <tr className="border-b border-ink text-sm">
+                <tr className="border-b border-fg text-sm">
                   <th className="py-2">Reader</th>
                   <th className="py-2">Turns</th>
                   <th className="py-2">Hard-section turns</th>
@@ -169,7 +169,7 @@ export function RoleSheet({ id, title }: { id: string; title: string }) {
               <tbody>
                 {readers.map((r, i) =>
                   r.name.trim() ? (
-                    <tr key={i} className="border-b border-rule">
+                    <tr key={i} className="border-b border-line">
                       <td className="py-2 font-semibold">{r.name}</td>
                       <td className="py-2 tabular-nums">{totals[i].turns}</td>
                       <td className="py-2 tabular-nums">{totals[i].hard}</td>
@@ -182,18 +182,18 @@ export function RoleSheet({ id, title }: { id: string; title: string }) {
           </section>
 
           <section className="mt-8" aria-labelledby="turns-h">
-            <h2 id="turns-h" className="text-2xl">Turn by turn</h2>
-            <p className="mt-1 text-muted print:hidden">If someone arrives late or leaves early, change the list above and update the sheet.</p>
+            <h2 id="turns-h" className="text-heading">Turn by turn</h2>
+            <p className="mt-1 text-fg-muted print:hidden">If someone arrives late or leaves early, change the list above and update the sheet.</p>
             <div className="mt-4 space-y-5">
               {sheet.map((c) => (
-                <div key={c.chunk.n} className="card overflow-hidden print:break-inside-avoid print:border-ink">
-                  <p className="flex flex-wrap items-baseline justify-between gap-2 bg-ink px-4 py-2 text-paper">
+                <div key={c.chunk.n} className="card overflow-hidden print:break-inside-avoid print:border-fg">
+                  <p className="flex flex-wrap items-baseline justify-between gap-2 bg-band px-4 py-2 text-on-band">
                     <span className="serif text-lg">{c.chunk.label}</span>
                     {c.chunk.difficulty >= HARD && <span className="text-xs font-semibold">Strong readers</span>}
                   </p>
                   <ol className="grid gap-x-6 px-4 py-3 text-sm sm:grid-cols-2 lg:grid-cols-3">
                     {c.turns.map((t, j) => (
-                      <li key={j} className="flex justify-between gap-3 border-b border-rule/60 py-1">
+                      <li key={j} className="flex justify-between gap-3 border-b border-line/60 py-1">
                         <span className="tabular-nums">{t.ref}</span>
                         <span className="font-semibold">{readers[t.reader].name}</span>
                       </li>

@@ -44,7 +44,7 @@ function Ref({ k, onInk = false }: { k: SourceKey; onInk?: boolean }) {
   return (
     <a
       href={`#src-${k}`}
-      className={`ml-0.5 align-super text-xs font-semibold no-underline hover:underline ${onInk ? "text-paper/80" : "text-muted"}`}
+      className={`ml-0.5 align-super text-xs font-semibold no-underline hover:underline ${onInk ? "text-on-band/80" : "text-fg-muted"}`}
     >
       [{ref(k)}]
     </a>
@@ -66,19 +66,19 @@ const WHY_CLUB: [typeof IconMonthly, string][] = [
 
 function Tool({ n, icon, title, lead, children }: { n: number; icon: ReactNode; title: string; lead: string; children: ReactNode }) {
   return (
-    <li className="border-t border-rule py-10 first:border-t-0">
+    <li className="border-t border-line py-10 first:border-t-0">
       <div className="flex items-start gap-4">
         <div className="relative shrink-0">
           {icon}
           <span
-            className="serif absolute -right-2 -top-2 flex size-6 items-center justify-center rounded-full bg-salmon text-sm text-ink"
+            className="serif absolute -right-2 -top-2 flex size-6 items-center justify-center rounded-full bg-accent text-sm text-fg"
             aria-hidden="true"
           >
             {n}
           </span>
         </div>
         <div>
-          <h3 className="text-2xl sm:text-3xl">{title}</h3>
+          <h3 className="text-headline">{title}</h3>
           <p className="mt-1 max-w-2xl text-lg">{lead}</p>
         </div>
       </div>
@@ -101,9 +101,9 @@ function StepCards({ label, items, icons }: { label: string; items: { title: str
             <li key={it.title} className="card flex flex-col p-5">
               <div className="flex items-center justify-between">
                 <I className="size-16" />
-                <span className="serif text-3xl leading-none text-salmon-deep" aria-hidden="true">{i + 1}</span>
+                <span className="serif text-headline leading-none text-accent-text" aria-hidden="true">{i + 1}</span>
               </div>
-              <p className="serif mt-3 text-xl leading-tight">{it.title}</p>
+              <p className="serif mt-3 text-subheading leading-tight">{it.title}</p>
               <p className="mt-1.5 text-[0.95rem]">{it.body}</p>
             </li>
           );
@@ -185,7 +185,7 @@ function BookRow({ label, by, books, center, note }: { label: string; by?: strin
     <div>
       <p className="label">
         {label}
-        {by && <span className="font-normal normal-case tracking-normal text-muted"> · {by}</span>}
+        {by && <span className="font-normal normal-case tracking-normal text-fg-muted"> · {by}</span>}
       </p>
       <div className="mt-2">
         <BookCarousel
@@ -224,8 +224,8 @@ export default async function Home() {
       <section className="relative">
         <HeroCurrent />
         <div className="relative z-10 mx-auto max-w-5xl px-4 pb-44 pt-12 sm:pb-24 sm:pt-20">
-          <h1 className="max-w-2xl text-[2.6rem] leading-[1.05] sm:text-6xl">Screen addiction is a powerful current.</h1>
-          <p className="serif mt-4 max-w-xl text-2xl leading-snug sm:text-3xl">
+          <h1 className="max-w-2xl text-display">Screen addiction is a powerful current.</h1>
+          <p className="serif mt-4 max-w-xl text-heading leading-snug sm:text-headline">
             Start a book club that swims against it, with a few people who want the same. No cost. Completely free.
           </p>
           <div className="mt-8">
@@ -236,10 +236,10 @@ export default async function Home() {
 
       <section className="mx-auto max-w-5xl px-4 pb-12 pt-10" aria-labelledby="why">
         <p className="eyebrow">Why it matters</p>
-        <h2 id="why" className="mt-2 max-w-3xl text-3xl leading-tight sm:text-5xl">
+        <h2 id="why" className="mt-2 max-w-3xl text-title">
           Reading is losing to the feed, and kids are losing the most.
         </h2>
-        <p className="serif mt-4 max-w-2xl text-2xl leading-snug">The decline of reading is the biggest cultural shift of our time.</p>
+        <p className="serif mt-4 max-w-2xl text-heading leading-snug">The decline of reading is the biggest cultural shift of our time.</p>
 
         <ul className="mt-10 grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
           {STATS.map((s) => {
@@ -247,12 +247,12 @@ export default async function Home() {
             return (
               <li
                 key={s.figure}
-                className={`flex flex-col rounded-lg border p-5 ${s.highlight ? "border-ink bg-ink text-paper" : "border-rule bg-card"}`}
+                className={`flex flex-col rounded-lg border p-5 ${s.highlight ? "border-band bg-band text-on-band" : "border-line bg-surface"}`}
               >
-                <div className={`self-start ${s.highlight ? "rounded-md bg-paper p-1" : ""}`}>
+                <div className={`self-start ${s.highlight ? "rounded-md bg-page p-1" : ""}`}>
                   <Icon className="size-10" />
                 </div>
-                <p className={`serif mt-4 text-4xl leading-none whitespace-nowrap ${s.highlight ? "text-salmon" : "text-ink"}`}>
+                <p className={`serif mt-4 text-headline leading-none whitespace-nowrap ${s.highlight ? "text-accent" : "text-fg"}`}>
                   {s.figure}
                 </p>
                 <p className="mt-3">
@@ -265,16 +265,16 @@ export default async function Home() {
         </ul>
 
         <div className="mt-14">
-          <h3 className="text-2xl sm:text-3xl">
+          <h3 className="text-headline">
             <span className="italic">{BOOK.title}</span>: {BOOK.subtitle}
           </h3>
-          <figure className="mt-6 border-l-4 border-salmon pl-5">
-            <blockquote className="serif text-2xl leading-snug sm:text-3xl">
+          <figure className="mt-6 border-l-4 border-accent pl-5">
+            <blockquote className="serif text-heading leading-snug sm:text-headline">
               &ldquo;{LEAD_QUOTE.before}
-              <span className="text-muted">{LEAD_QUOTE.insert}</span>
+              <span className="text-fg-muted">{LEAD_QUOTE.insert}</span>
               {LEAD_QUOTE.after}&rdquo;
             </blockquote>
-            <figcaption className="mt-3 text-sm text-muted">
+            <figcaption className="mt-3 text-sm text-fg-muted">
               {BOOK.author}
               <Ref k={LEAD_QUOTE.source} />
             </figcaption>
@@ -283,11 +283,11 @@ export default async function Home() {
             <a href={BOOK.url} className="shrink-0 self-start sm:self-center" aria-label={`${BOOK.title} by ${BOOK.author}`}>
               <Cover src={BOOK.cover} title={BOOK.title} author={BOOK.author} className="w-32 text-[13px] shadow-md sm:w-40" />
             </a>
-            <figure className="border-l-4 border-salmon pl-5">
-              <blockquote className="serif text-xl leading-snug sm:text-2xl">&ldquo;{BOOK_QUOTE.text}&rdquo;</blockquote>
-              <figcaption className="mt-3 text-sm text-muted">
+            <figure className="border-l-4 border-accent pl-5">
+              <blockquote className="serif text-subheading leading-snug sm:text-heading">&ldquo;{BOOK_QUOTE.text}&rdquo;</blockquote>
+              <figcaption className="mt-3 text-sm text-fg-muted">
                 {BOOK.author},{" "}
-                <a href={BOOK.url} className="italic text-muted underline">
+                <a href={BOOK.url} className="italic text-fg-muted underline">
                   {BOOK.title}
                 </a>
                 <Ref k={BOOK_QUOTE.source} />
@@ -297,14 +297,14 @@ export default async function Home() {
         </div>
       </section>
 
-      <section className="bg-card/70 py-14" aria-labelledby="why-club">
+      <section className="bg-surface/70 py-14" aria-labelledby="why-club">
         <div className="mx-auto max-w-5xl px-4">
-          <h2 id="why-club" className="text-3xl sm:text-4xl">Why start a book club</h2>
+          <h2 id="why-club" className="text-headline">Why start a book club</h2>
           <ul className="mt-10 grid gap-6 sm:grid-cols-3">
             {WHY_CLUB.map(([I, label]) => (
               <li key={label} className="flex items-center gap-5">
                 <I className="size-24 shrink-0" />
-                <span className="serif text-2xl leading-tight sm:text-3xl">{label}</span>
+                <span className="serif text-heading leading-tight sm:text-headline">{label}</span>
               </li>
             ))}
           </ul>
@@ -313,12 +313,12 @@ export default async function Home() {
 
       <section className="mx-auto max-w-5xl px-4 pb-4 pt-14">
         <p className="eyebrow">Our mission</p>
-        <p className="serif mt-2 max-w-3xl text-3xl leading-tight sm:text-5xl">Everything a book club needs, free forever.</p>
+        <p className="serif mt-2 max-w-3xl text-title">Everything a book club needs, free forever.</p>
       </section>
 
       <section className="mx-auto max-w-5xl px-4" aria-labelledby="tools">
-        <h2 id="tools" className="text-3xl sm:text-4xl">Free tools to start and run a club</h2>
-        <p className="mt-2 max-w-2xl text-muted">No sign-up, no subscription, no ads. Use as much or as little as your club needs.</p>
+        <h2 id="tools" className="text-headline">Free tools to start and run a club</h2>
+        <p className="mt-2 max-w-2xl text-fg-muted">No sign-up, no subscription, no ads. Use as much or as little as your club needs.</p>
         <ol className="mt-4">
           <Tool
             n={1}
@@ -342,17 +342,17 @@ export default async function Home() {
             </div>
             <div className="mt-8 max-w-3xl">
               <p className="label">Some of the {lists.length} lists so far</p>
-              <ul className="mt-2 divide-y divide-rule border-y border-rule">
+              <ul className="mt-2 divide-y divide-line border-y border-line">
                 {noteworthy.map((l) => (
                   <li key={l.id} className="flex flex-col gap-0.5 py-3 sm:flex-row sm:items-baseline sm:justify-between sm:gap-6">
                     {l.url ? (
-                      <a href={l.url} className="serif text-lg leading-snug underline decoration-rule underline-offset-4 hover:decoration-ink">
+                      <a href={l.url} className="serif text-lg leading-snug underline decoration-line underline-offset-4 hover:decoration-fg">
                         {l.name}
                       </a>
                     ) : (
                       <span className="serif text-lg leading-snug">{l.name}</span>
                     )}
-                    <span className="shrink-0 text-sm text-muted">{l.by}</span>
+                    <span className="shrink-0 text-sm text-fg-muted">{l.by}</span>
                   </li>
                 ))}
                 <li className="py-3">
@@ -374,11 +374,11 @@ export default async function Home() {
               />
               <div>
                 <p className="label">Read Upstream book clubs</p>
-                <ul className="mt-2 divide-y divide-rule border-y border-rule">
+                <ul className="mt-2 divide-y divide-line border-y border-line">
                   {CLUBS.map((c) => (
                     <li key={c.key} className="py-3">
-                      <p className="serif text-2xl leading-tight">{c.name}</p>
-                      <p className="text-muted">
+                      <p className="serif text-heading leading-tight">{c.name}</p>
+                      <p className="text-fg-muted">
                         {c.place} · Since {c.founded}
                       </p>
                     </li>
@@ -398,7 +398,7 @@ export default async function Home() {
             lead="Four steps to get going, and one simple way to run every meeting after that."
           >
             <video
-              className="aspect-video w-full max-w-3xl rounded-lg border border-rule bg-paper"
+              className="aspect-video w-full max-w-3xl rounded-lg border border-line bg-page"
               src="/video/how-a-club-works.mp4"
               poster="/video/how-a-club-works.jpg"
               controls
@@ -436,7 +436,7 @@ export default async function Home() {
         <div className="card grid gap-4 p-6 sm:grid-cols-[2fr_1fr] sm:items-center">
           <div>
             <p className="eyebrow">Also free</p>
-            <h2 id="marathons-h" className="mt-1 text-3xl">Read a whole book aloud, together</h2>
+            <h2 id="marathons-h" className="mt-1 text-headline">Read a whole book aloud, together</h2>
             <p className="mt-2 max-w-2xl">
               The lists help you choose what to read. A read-aloud marathon is how you read one thing all the way through: a group, one
               voice at a time, cover to cover in a day or a weekend. Plans with done-by times, a pacing calculator and role sheets,
@@ -447,9 +447,9 @@ export default async function Home() {
         </div>
       </section>
 
-      <section className="relative mt-6 overflow-hidden bg-ink py-16 text-paper" aria-labelledby="start-h">
+      <section className="relative mt-6 overflow-hidden bg-band py-16 text-on-band" aria-labelledby="start-h">
         <div className="relative z-10 mx-auto max-w-5xl px-4">
-          <h2 id="start-h" className="max-w-2xl text-3xl text-paper sm:text-5xl">{START_LABEL}</h2>
+          <h2 id="start-h" className="max-w-2xl text-title text-on-band">{START_LABEL}</h2>
           <p className="mt-4 max-w-xl text-lg">
             Three people and a book is enough. We&rsquo;ll set up your book club&rsquo;s page and meeting record. No cost. Completely
             free.
@@ -457,7 +457,7 @@ export default async function Home() {
           <Link href="/start" className="btn-primary mt-8">Start a book club</Link>
         </div>
         <svg viewBox="0 0 400 200" className="absolute -bottom-6 right-0 h-48 w-auto opacity-40 sm:h-64" aria-hidden="true">
-          <g fill="none" stroke="#7A8A92" strokeWidth="1.4" strokeLinecap="round" transform="rotate(-20 200 100)">
+          <g fill="none" stroke="var(--illustration)" strokeWidth="1.4" strokeLinecap="round" transform="rotate(-20 200 100)">
             {[0, 1, 2, 3, 4, 5, 6].map((i) => (
               <path key={i} d={`M-40 ${40 + i * 22} q 30 -7 60 0 t 60 0 t 60 0 t 60 0 t 60 0 t 60 0 t 60 0 t 60 0`} />
             ))}
@@ -467,10 +467,10 @@ export default async function Home() {
 
       <section className="mx-auto max-w-5xl px-4 pt-10" aria-labelledby="sources-h">
         <h2 id="sources-h" className="text-lg">Sources</h2>
-        <ol className="mt-2 space-y-1 text-sm text-muted">
+        <ol className="mt-2 space-y-1 text-sm text-fg-muted">
           {SOURCE_ORDER.map((k, i) => (
             <li key={k} id={`src-${k}`} className="scroll-mt-4">
-              [{i + 1}] <a href={SOURCES[k].url} className="text-muted underline">{SOURCES[k].label}</a>
+              [{i + 1}] <a href={SOURCES[k].url} className="text-fg-muted underline">{SOURCES[k].label}</a>
             </li>
           ))}
         </ol>

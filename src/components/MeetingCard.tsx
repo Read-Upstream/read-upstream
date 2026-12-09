@@ -9,7 +9,7 @@ export function ResultsLine({ m }: { m: Meeting }) {
   return (
     <p className="flex flex-wrap items-center gap-x-3 gap-y-1">
       {r.avg_stars ? <Stars value={r.avg_stars} label={`Rated ${r.avg_stars} out of 5 stars by those who finished`} /> : null}
-      <span className="text-sm text-muted">
+      <span className="text-sm text-fg-muted">
         {r.finished_count} of {r.members_rated} finished
       </span>
     </p>
@@ -19,7 +19,7 @@ export function ResultsLine({ m }: { m: Meeting }) {
 export function MeetingRecord({ m }: { m: Meeting }) {
   const n = m.notes;
   const has = n && (n.questions.length || n.who_should_read || n.books_mentioned.length);
-  if (!has && !m.results.members_rated) return <p className="text-sm text-muted">No record yet.</p>;
+  if (!has && !m.results.members_rated) return <p className="text-sm text-fg-muted">No record yet.</p>;
   return (
     <div className="space-y-3">
       <ResultsLine m={m} />
@@ -63,10 +63,10 @@ export function MeetingHeader({ m, time, big = false }: { m: Meeting; time?: str
           No. {m.number} · {formatDate(m.date)}
           {time ? `, ${time}` : ""}
         </p>
-        <h3 className={`${big ? "text-2xl" : "text-xl"} mt-1 leading-snug`}>
+        <h3 className={`${big ? "text-heading" : "text-subheading"} mt-1 leading-snug`}>
           {m.book_title ? <em className="not-italic">{m.book_title}</em> : "Book to be chosen"}
         </h3>
-        {m.book_author && <p className="text-muted">{m.book_author}</p>}
+        {m.book_author && <p className="text-fg-muted">{m.book_author}</p>}
       </div>
     </div>
   );

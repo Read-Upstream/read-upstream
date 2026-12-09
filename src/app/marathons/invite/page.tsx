@@ -14,7 +14,7 @@ export default async function InvitePage({ searchParams }: PageProps<"/marathons
       <p className="eyebrow">
         <Link href="/marathons" className="hover:underline">Read-aloud marathons</Link>
       </p>
-      <h1 className="mt-2 text-4xl sm:text-5xl">Invite people to a marathon</h1>
+      <h1 className="mt-2 text-title">Invite people to a marathon</h1>
       <p className="mt-3 text-lg">
         Fill this in once and you get an invite page to share. Families say which dates work, who&rsquo;s coming and how they can help.
         You see the headcount, pick the date, and turn the replies into a role sheet. Free, no account.

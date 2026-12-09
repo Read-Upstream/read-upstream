@@ -4,9 +4,9 @@
  */
 import type { ReactNode } from "react";
 
-const INK = "#1E2E3A";
-const SALMON = "#D9826A";
-const STREAM = "#7A8A92";
+const INK = "var(--fg)";
+const SALMON = "var(--accent)";
+const STREAM = "var(--illustration)";
 
 type P = { className?: string; label?: string };
 
@@ -110,7 +110,7 @@ export function IconFriends(p: P) {
       <circle cx="24" cy="11" r="4.5" />
       <circle cx="36" cy="15" r="4.5" />
       <path d="M5 30 c0 -5 3 -8 7 -8 c2 0 3.5 .6 4.6 1.6 M43 30 c0 -5 -3 -8 -7 -8 c-2 0 -3.5 .6 -4.6 1.6 M16 26 c0 -5 3.5 -8 8 -8 s8 3 8 8" />
-      <path d="M24 33 C20 30.5 15 30 11 31.5 V40 C15 38.5 20 39 24 41 C28 39 33 38.5 37 40 V31.5 C33 30 28 30.5 24 33 Z" fill="#F6F1E7" />
+      <path d="M24 33 C20 30.5 15 30 11 31.5 V40 C15 38.5 20 39 24 41 C28 39 33 38.5 37 40 V31.5 C33 30 28 30.5 24 33 Z" fill="var(--page)" />
       <path d="M24 33 V41" />
       <path d="M24 33 v8" stroke={SALMON} strokeWidth="1.6" />
     </Svg>
@@ -169,7 +169,7 @@ export function IconRecord(p: P) {
 }
 
 /** An open book facing up (spine dipping toward the reader), centred on cx, top at y. */
-function UpBook({ cx, y, w = 7, fill = "#F6F1E7", stroke = INK }: { cx: number; y: number; w?: number; fill?: string; stroke?: string }) {
+function UpBook({ cx, y, w = 7, fill = "var(--page)", stroke = INK }: { cx: number; y: number; w?: number; fill?: string; stroke?: string }) {
   const h = w * 0.85;
   const d = `M${cx} ${y + w * 0.22} C${cx - w * 0.3} ${y} ${cx - w * 0.7} ${y - w * 0.05} ${cx - w} ${y + w * 0.08} V${y + h} C${cx - w * 0.7} ${y + h - w * 0.12} ${cx - w * 0.3} ${y + h - w * 0.07} ${cx} ${y + h + w * 0.14} C${cx + w * 0.3} ${y + h - w * 0.07} ${cx + w * 0.7} ${y + h - w * 0.12} ${cx + w} ${y + h} V${y + w * 0.08} C${cx + w * 0.7} ${y - w * 0.05} ${cx + w * 0.3} ${y} ${cx} ${y + w * 0.22} Z`;
   return (
@@ -187,7 +187,7 @@ function UpBook({ cx, y, w = 7, fill = "#F6F1E7", stroke = INK }: { cx: number; 
 function Circle({ n = 5, r = 15, cx = 24, cy = 25, lit = -1 }: { n?: number; r?: number; cx?: number; cy?: number; lit?: number }) {
   return (
     <g>
-      <circle cx={cx} cy={cy} r={r - 5.5} fill="#FFFDF8" stroke={STREAM} strokeWidth="1.1" />
+      <circle cx={cx} cy={cy} r={r - 5.5} fill="var(--surface)" stroke={STREAM} strokeWidth="1.1" />
       {Array.from({ length: n }, (_, i) => {
         const a = -Math.PI / 2 + (i * 2 * Math.PI) / n;
         const hx = cx + r * Math.cos(a), hy = cy + r * Math.sin(a);
@@ -198,7 +198,7 @@ function Circle({ n = 5, r = 15, cx = 24, cy = 25, lit = -1 }: { n?: number; r?:
         return (
           <g key={i}>
             <path d={`M${x1.toFixed(2)} ${y1.toFixed(2)} A${sr} ${sr} 0 0 1 ${x2.toFixed(2)} ${y2.toFixed(2)}`} strokeWidth="2.2" stroke={on ? SALMON : INK} />
-            <circle cx={hx.toFixed(2)} cy={hy.toFixed(2)} r="2.6" fill={on ? SALMON : "#F6F1E7"} stroke={on ? SALMON : INK} />
+            <circle cx={hx.toFixed(2)} cy={hy.toFixed(2)} r="2.6" fill={on ? SALMON : "var(--page)"} stroke={on ? SALMON : INK} />
           </g>
         );
       })}
@@ -212,7 +212,7 @@ export function IconMonthly(p: P) {
     <Svg {...p}>
       <Circle n={5} r={13} cx={21} cy={27} />
       <UpBook cx={21} y={23.5} w={5.5} />
-      <rect x="35" y="3" width="11" height="11" rx="1.5" fill="#F6F1E7" />
+      <rect x="35" y="3" width="11" height="11" rx="1.5" fill="var(--page)" />
       <path d="M35 6.8 h11" />
       <text x="40.5" y="12.6" fontSize="5.5" textAnchor="middle" fill={SALMON} stroke="none" fontWeight="700">1</text>
     </Svg>
@@ -269,7 +269,7 @@ export function IconPlaceTime(p: P) {
         <circle key={`${x}-${y}`} cx={x} cy={y} r=".9" fill={STREAM} stroke="none" />
       ))}
       <circle cx="40" cy="16.5" r="1.9" fill={SALMON} stroke="none" />
-      <circle cx="35.5" cy="34" r="8.5" fill="#F6F1E7" />
+      <circle cx="35.5" cy="34" r="8.5" fill="var(--page)" />
       <path d="M35.5 29.5 V34 L38.6 36" />
     </Svg>
   );
@@ -299,7 +299,7 @@ export function IconInvite(p: P) {
       <circle cx="31" cy="17" r="4" />
       <path d="M27.5 24.5 c1 -.4 2.2 -.6 3.5 -.6 c4.5 0 8 3.4 8 9.1" />
       <circle cx="38" cy="38" r="6" fill={SALMON} stroke="none" />
-      <path d="M38 35 v6 M35 38 h6" stroke="#F6F1E7" strokeWidth="1.8" />
+      <path d="M38 35 v6 M35 38 h6" stroke="var(--page)" strokeWidth="1.8" />
     </Svg>
   );
 }

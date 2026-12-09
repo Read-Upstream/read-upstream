@@ -5,8 +5,8 @@ import type { Audience } from "@/lib/types";
  * to match the woodcut current and the book-and-fish mark. Decorative only.
  */
 
-const INK = "#1E2E3A";
-const SALMON = "#D9826A";
+const INK = "var(--fg)";
+const SALMON = "var(--accent)";
 
 function Svg({ size = 40, children, className = "" }: { size?: number; children: React.ReactNode; className?: string }) {
   return (
@@ -52,7 +52,7 @@ function Kid({ x }: { x: number }) {
 function Book() {
   return (
     <g>
-      <path d="M24 36 C19 33.5 13 33 8 34.5 V43 C13 41.5 19 42 24 44.5 C29 42 35 41.5 40 43 V34.5 C35 33 29 33.5 24 36 Z" fill="#FFFDF8" />
+      <path d="M24 36 C19 33.5 13 33 8 34.5 V43 C13 41.5 19 42 24 44.5 C29 42 35 41.5 40 43 V34.5 C35 33 29 33.5 24 36 Z" fill="var(--surface)" />
       <path d="M24 36 V44" />
       <path d="M12 38 C15 37.2 18 37.6 20.5 38.6" stroke={SALMON} />
       <path d="M27.5 38.6 C30 37.6 33 37.2 36 38" stroke={SALMON} />
@@ -177,7 +177,7 @@ export function FishBullet({ size = 18, className = "" }: { size?: number; class
   return (
     <svg viewBox="0 0 24 12" width={size} height={size / 2} aria-hidden="true" className={className}>
       <path d="M1 6 C2.5 3 6 1.8 10 1.8 C13.5 1.8 16.5 3 18.5 4.6 L23 1.5 L21.8 6 L23 10.5 L18.5 7.4 C16.5 9 13.5 10.2 10 10.2 C6 10.2 2.5 9 1 6 Z" fill={SALMON} />
-      <circle cx={4.6} cy={5.4} r={0.9} fill="#F6F1E7" />
+      <circle cx={4.6} cy={5.4} r={0.9} fill="var(--page)" />
     </svg>
   );
 }

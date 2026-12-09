@@ -26,7 +26,7 @@ export default async function RolesPage({ params }: PageProps<"/marathons/[id]/r
         <Link href="/marathons" className="hover:underline">Read-aloud marathons</Link> ·{" "}
         <Link href={`/marathons/${m.id}`} className="hover:underline">{m.title}</Link>
       </p>
-      <h1 className="mt-2 text-4xl sm:text-5xl print:hidden">Role sheet</h1>
+      <h1 className="mt-2 text-title print:hidden">Role sheet</h1>
       <p className="mt-3 max-w-2xl text-lg print:hidden">
         One voice at a time, and everyone reads. The role sheet hands out turns across all of {m.title}, gives the hard sections to your
         strongest readers, and makes sure nobody reads twice in a row.
