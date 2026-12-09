@@ -1,3 +1,4 @@
+import type React from "react";
 /**
  * Lower-48 map in the engraved style: paper land, faint current lines, salmon pins.
  * Outline from us-atlas (states-10m, Albers projection, simplified); regenerate with any d3-geo script if clubs move off-map.
@@ -14,7 +15,7 @@ export function UsMap({ pins, className = "" }: { pins: MapPin[]; className?: st
     const y = -260 + i * 34;
     const a = 5 + (i % 3) * 2;
     let d = `M-400 ${y} c 40 ${-a} 80 ${a} 120 0`;
-    for (let s = 0; s < 14; s++) d += ` s 80 ${s % 2 ? a : -a} 120 0`;
+    for (let s = 0; s < 18; s++) d += ` s 80 ${s % 2 ? a : -a} 120 0`;
     return <path key={i} d={d} strokeWidth={i % 4 === 1 ? 1.6 : 1} opacity={0.18 + (i % 4) * 0.07} />;
   });
   return (
@@ -24,7 +25,7 @@ export function UsMap({ pins, className = "" }: { pins: MapPin[]; className?: st
       </defs>
       <path d={LAND} fill="var(--surface)" />
       <g clipPath="url(#us-land)" fill="none" stroke="var(--illustration)" strokeLinecap="round">
-        <g transform="rotate(-28 480 300)">{waves}</g>
+        <g transform="rotate(-28 480 300)"><g className="flow" style={{ "--wave": 240, "--flow-time": "20s" } as React.CSSProperties}>{waves}</g></g>
       </g>
       <path d={BORDERS} fill="none" stroke="var(--illustration)" strokeWidth="0.8" strokeDasharray="3 3" opacity="0.7" />
       <path d={LAND} fill="none" stroke="var(--fg)" strokeWidth="2" strokeLinejoin="round" />

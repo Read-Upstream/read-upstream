@@ -1,3 +1,4 @@
+import type React from "react";
 import { BRAND } from "@/design/brand";
 /** The Read Upstream mark: a salmon heading upstream across an open book, over a current line. */
 export function Mark({ size = 40, onInk = false, className = "" }: { size?: number; onInk?: boolean; className?: string }) {
@@ -60,15 +61,17 @@ export function HeroCurrent() {
         className="absolute inset-0 h-full w-full [mask-image:linear-gradient(to_bottom,transparent_62%,black_80%)] sm:[mask-image:linear-gradient(to_right,transparent_56%,black_74%)]"
       >
         <g transform="rotate(-28 760 300)" fill="none" stroke={BRAND.stream} strokeLinecap="round">
+          <g className="flow" style={{ "--wave": 210, "--flow-time": "18s" } as React.CSSProperties}>
           {rows.map((i) => {
             const y = -60 + i * 32;
             const a = 5 + (i % 3) * 2;
             const off = (i * 53) % 140;
             let d = `M${-300 - off} ${y} c 35 ${-a} 70 ${a} 105 0`;
-            for (let s = 0; s < 22; s++) d += ` s 70 ${s % 2 ? a : -a} 105 0`;
+            for (let s = 0; s < 26; s++) d += ` s 70 ${s % 2 ? a : -a} 105 0`;
             return <path key={i} d={d} strokeWidth={i % 4 === 1 ? 1.6 : 1.1} opacity={0.25 + (i % 4) * 0.12} />;
           })}
-</g>
+          </g>
+        </g>
       </svg>
       <svg
         viewBox="4 0 50 24"

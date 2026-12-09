@@ -1,5 +1,5 @@
 import Link from "next/link";
-import { Suspense, type ReactNode } from "react";
+import { Suspense, type CSSProperties, type ReactNode } from "react";
 import { HeroCurrent } from "@/components/Mark";
 import {
   IconChapter,
@@ -517,11 +517,13 @@ export default async function Home() {
           </p>
           <Link href="/start" className="btn-primary mt-8">Start a book club</Link>
         </div>
-        <svg viewBox="0 0 400 200" className="absolute -bottom-6 right-0 h-48 w-auto opacity-40 sm:h-64" aria-hidden="true">
+        <svg viewBox="0 0 400 200" className="absolute -bottom-6 right-0 h-48 w-auto opacity-40 [mask-image:linear-gradient(to_right,transparent,black_35%)] sm:h-64" aria-hidden="true">
           <g fill="none" stroke="var(--illustration)" strokeWidth="1.4" strokeLinecap="round" transform="rotate(-20 200 100)">
-            {[0, 1, 2, 3, 4, 5, 6].map((i) => (
-              <path key={i} d={`M-40 ${40 + i * 22} q 30 -7 60 0 t 60 0 t 60 0 t 60 0 t 60 0 t 60 0 t 60 0 t 60 0`} />
-            ))}
+            <g className="flow" style={{ "--wave": 120, "--flow-time": "12s" } as CSSProperties}>
+              {[0, 1, 2, 3, 4, 5, 6].map((i) => (
+                <path key={i} d={`M-160 ${40 + i * 22} q 30 -7 60 0${" t 60 0".repeat(13)}`} />
+              ))}
+            </g>
           </g>
         </svg>
       </section>

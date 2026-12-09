@@ -54,6 +54,20 @@ select.field {
   background-size: 0.75rem;
 }
 
+/* Current lines that flow. Put .flow on an SVG <g> of wave paths and set --wave to one wavelength
+   (in the SVG's user units) and the paths slide by exactly that much, so the loop is seamless.
+   Transform-only, so it costs almost nothing; off for reduced motion. */
+@keyframes flow {
+  to { transform: translateX(calc(var(--wave) * -1px)); }
+}
+.flow {
+  animation: flow var(--flow-time, 16s) linear infinite;
+  will-change: transform;
+}
+@media (prefers-reduced-motion: reduce) {
+  .flow { animation: none; }
+}
+
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after {
     animation-duration: 0.01ms !important;
