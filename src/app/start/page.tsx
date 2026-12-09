@@ -16,18 +16,32 @@ const GET = [
   { icon: RecordIcon, title: "A record of every meeting", body: "Two minutes on your phones: stars, the questions it raised, the next book." },
 ];
 
-export default function Start() {
+export default async function Start({ searchParams }: PageProps<"/start">) {
+  const { existing } = await searchParams;
+  const bring = existing === "1";
   return (
     <div className="mx-auto max-w-4xl px-4 py-10 sm:py-14">
       <p className="eyebrow">No cost. Completely free.</p>
-      <h1 className="mt-2 text-title">Start a book club with your community</h1>
-      <p className="mt-3 max-w-2xl text-lg">
-        Three people and a book is enough. Answer two questions and your club&rsquo;s page is ready. Then take two minutes to
-        set the place, the time and the first book.
-      </p>
+      {bring ? (
+        <>
+          <h1 className="mt-2 text-title">Bring your book club</h1>
+          <p className="mt-3 max-w-2xl text-lg">
+            Keep your name, your people and your schedule. Answer a few questions, then paste in the books you&rsquo;ve
+            already read and invite your members. About five minutes.
+          </p>
+        </>
+      ) : (
+        <>
+          <h1 className="mt-2 text-title">Start a book club with your community</h1>
+          <p className="mt-3 max-w-2xl text-lg">
+            Three people and a book is enough. Answer two questions and your club&rsquo;s page is ready. Then take two minutes
+            to set the place, the time and the first book. Already meeting? Choose &ldquo;A club that already meets&rdquo;.
+          </p>
+        </>
+      )}
 
       <div className="mt-10">
-        <StartForm />
+        <StartForm key={bring ? "existing" : "new"} initialKind={bring ? "existing" : "new"} />
       </div>
 
       <section className="mt-16 border-t border-line pt-10" aria-labelledby="get">
@@ -44,7 +58,7 @@ export default function Start() {
           ))}
         </ul>
         <p className="mt-8 text-fg-muted">
-          No accounts, no ads, no affiliate links. See a club in action:{" "}
+          No ads, no affiliate links. Organizers don&rsquo;t need an account. See a club in action:{" "}
           <Link href="/c/provo-dads" className="link">Dad Book Club, Provo</Link>.
         </p>
       </section>

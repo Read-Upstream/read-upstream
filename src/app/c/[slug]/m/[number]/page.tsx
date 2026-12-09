@@ -79,7 +79,9 @@ export default async function MeetingPage({ params }: PageProps<"/c/[slug]/m/[nu
         )}
       </section>
 
-      {member && me ? (
+      {m.imported ? (
+        <p className="card mt-6 p-5 text-fg-muted">From the club&rsquo;s reading list before it moved to Read Upstream.</p>
+      ) : member && me ? (
         <MeetingClient
           slug={c.slug}
           number={m.number}
@@ -109,7 +111,7 @@ export default async function MeetingPage({ params }: PageProps<"/c/[slug]/m/[nu
         </p>
       )}
 
-      {(past || isToday) && (
+      {(past || isToday) && !m.imported && (
         <section className="mt-8" aria-labelledby="record">
           <h2 id="record" className="text-heading">The record</h2>
           <div className="card mt-3 p-5">

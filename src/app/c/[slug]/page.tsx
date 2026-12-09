@@ -15,6 +15,7 @@ import { AUDIENCE_LABEL, cityOf } from "@/lib/clubs";
 import { SITE } from "@/lib/site";
 import { detailsFor, headCount, myRsvps, rsvpsFor } from "@/lib/meetings";
 import Link from "next/link";
+import { meetingDateLabel, monthLabel } from "@/lib/history";
 
 export const dynamic = "force-dynamic";
 
@@ -46,7 +47,8 @@ export default async function ChapterPage({ params, searchParams }: PageProps<"/
   const past = c.meetings.filter((m) => m.date < today).reverse();
   const tonight = next && next.date === today ? next : null;
   // Only offer the record once a meeting has happened (or is tonight).
-  const recordable = tonight ?? past[0] ?? null;
+  // Not for books pasted in from a club's old list.
+  const recordable = tonight ?? (past[0] && !past[0].imported ? past[0] : null);
   const nextDetails = next ? (await detailsFor([next.id]))[next.id] : null;
   const nextRsvp =
     next && me && member
@@ -77,6 +79,12 @@ export default async function ChapterPage({ params, searchParams }: PageProps<"/
           <li className="flex items-center gap-2">
             <CalendarIcon size={22} />
             <span>{c.schedule}</span>
+          </li>
+        )}
+        {c.founded && (
+          <li className="flex items-center gap-2">
+            <ShelfIcon size={22} />
+            <span>Meeting since {monthLabel(c.founded)}</span>
           </li>
         )}
       </ul>
@@ -154,8 +162,8 @@ export default async function ChapterPage({ params, searchParams }: PageProps<"/
                 <a href={`#m${m.number}`} className="block no-underline">
                   <Cover src={m.book_cover_url} title={m.book_title ?? "Untitled"} author={m.book_author} className="w-full text-[8px]" />
                   <p className="mt-1 line-clamp-2 text-sm leading-tight font-semibold text-fg">{m.book_title}</p>
-                  {m.results.avg_stars ? (
-                    <Stars value={m.results.avg_stars} label={`${m.results.avg_stars} out of 5 stars`} />
+                  {m.results.avg_stars || m.club_rating ? (
+                    <Stars value={(m.results.avg_stars || m.club_rating) as number} label={`${m.results.avg_stars || m.club_rating} out of 5 stars`} />
                   ) : (
                     <p className="text-xs text-fg-muted">No. {m.number}</p>
                   )}
@@ -204,18 +212,40 @@ export default async function ChapterPage({ params, searchParams }: PageProps<"/
         <h2 id="past" className="text-heading">What we&rsquo;ve read</h2>
         {past.length === 0 && <p className="mt-3 text-fg-muted">Our first meeting is coming up.</p>}
         <ol className="mt-4 space-y-4">
-          {past.map((m) => (
-            <li key={m.id} id={`m${m.number}`} className="card scroll-mt-4 p-5">
-              <Link href={`/c/${c.slug}/m/${m.number}`} className="block no-underline text-fg hover:opacity-80">
-                <MeetingHeader m={m} />
-              </Link>
-              <div className="mt-4 border-t border-line pt-4">
-                <MeetingRecord m={m} />
-              </div>
-            </li>
-          ))}
+          {past.map((m) =>
+            m.imported && !m.notes && !m.results.members_rated ? (
+              // From the club's old list: one compact line.
+              <li key={m.id} id={`m${m.number}`} className="flex scroll-mt-4 items-center gap-4 border-b border-line pb-4">
+                <Cover src={m.book_cover_url} title={m.book_title ?? "Untitled"} author={m.book_author} className="w-12 shrink-0 text-[6px]" />
+                <div className="min-w-0 flex-1">
+                  <p className="text-sm text-fg-muted">
+                    No. {m.number}
+                    {meetingDateLabel(m, { weekday: false }) ? ` · ${meetingDateLabel(m, { weekday: false })}` : ""}
+                  </p>
+                  <p className="serif text-lg leading-tight">{m.book_title}</p>
+                  {m.book_author && <p className="text-sm text-fg-muted">{m.book_author}</p>}
+                </div>
+                {m.club_rating ? <Stars value={m.club_rating} size={16} label={`The club rated it ${m.club_rating} out of 5 stars`} /> : null}
+              </li>
+            ) : (
+              <li key={m.id} id={`m${m.number}`} className="card scroll-mt-4 p-5">
+                <Link href={`/c/${c.slug}/m/${m.number}`} className="block no-underline text-fg hover:opacity-80">
+                  <MeetingHeader m={m} />
+                </Link>
+                <div className="mt-4 border-t border-line pt-4">
+                  <MeetingRecord m={m} />
+                </div>
+              </li>
+            ),
+          )}
         </ol>
       </section>
+      {past.length > 0 && (
+        <p className="mt-8 text-sm text-fg-muted">
+          <a href={`/c/${c.slug}/download`} className="link">Download our record</a> (a spreadsheet file
+          of every meeting) · <a href="/clubs" className="link">What other clubs are reading</a>
+        </p>
+      )}
       {!member && (
         <p className="mt-12 border-t border-line pt-4 text-sm text-fg-muted">
           {me ? (

@@ -6,6 +6,7 @@ import QRCode from "qrcode";
 import {
   deleteMeetingAction,
   dismissProposal,
+  importHistoryAction,
   pickProposal,
   removeMemberAction,
   resetInviteLink,
@@ -27,6 +28,7 @@ import {
   parseTime,
 } from "@/lib/clubs";
 import { addDays, formatDate, todayISO } from "@/lib/dates";
+import { meetingDateLabel, parseHistory, placeDates } from "@/lib/history";
 import { organizerUrl, rememberKey } from "@/lib/organizer-key";
 import { SITE } from "@/lib/site";
 import { BookPicker, type PickedBook } from "@/components/BookPicker";
@@ -111,7 +113,8 @@ export function OrganizerClient({ slug, orgKey, initial, startInSetup }: Props) 
 // Setup: the follow-up step right after someone starts a club.
 // ---------------------------------------------------------------------------
 
-const STEPS = ["Name and place", "When you meet", "How you choose books", "First book", "Share"];
+const NEW_STEPS = ["Name and place", "When you meet", "How you choose books", "First book", "Share"];
+const EXISTING_STEPS = ["Your club", "When you meet", "What you’ve read", "Next meeting", "Bring your members"];
 
 function Setup({
   auth,
@@ -126,8 +129,16 @@ function Setup({
 }) {
   const c = view.chapter;
   const kids = isKidsClub(c.audience);
+  const existing = view.existing;
+  const STEPS = existing ? EXISTING_STEPS : NEW_STEPS;
   const [step, setStep] = useState(0);
   const act = useAction(auth, setView);
+  const [founded, setFounded] = useState(c.founded?.slice(0, 7) ?? "");
+  // Existing clubs: the pasted list, and the next meeting (the first upcoming one, or a new one after the last).
+  const [history, setHistory] = useState<HistoryDraft>({ text: "", newestFirst: false, total: "" });
+  const today = todayISO();
+  const nextUp = c.meetings.find((m) => m.date >= today);
+  const nextNumber = nextUp?.number ?? Math.max(0, ...c.meetings.map((m) => m.number)) + 1;
 
   // Step 1
   const [name, setName] = useState(c.name);
@@ -139,7 +150,7 @@ function Setup({
   const [weekday, setWeekday] = useState(c.schedule ? sched.weekday : kids ? 6 : 4);
   const [time, setTime] = useState(c.schedule ? sched.time : kids ? "10:00" : "19:30");
   const [freq, setFreq] = useState<string>(sched.freq);
-  const first = c.meetings.find((m) => m.number === 1);
+  const first = existing ? nextUp : c.meetings.find((m) => m.number === 1);
   const [date, setDate] = useState(first?.date ?? nextOn(weekday, 21));
   const [dateTouched, setDateTouched] = useState(Boolean(first));
   // Step 3
@@ -154,6 +165,24 @@ function Setup({
   const next = () => setStep((s) => Math.min(s + 1, STEPS.length - 1));
 
   function save() {
+    if (existing) {
+      if (step === 0) act.run(() => saveDetails(auth, { name, place, about, ages, founded }), next);
+      if (step === 1) act.run(() => saveDetails(auth, { weekday, time, freq }), next);
+      if (step === 2) {
+        if (!history.text.trim()) return next();
+        act.run(
+          () => importHistoryAction(auth, { text: history.text, newestFirst: history.newestFirst, total: history.total ? Number(history.total) : null }),
+          next,
+        );
+      }
+      if (step === 3)
+        act.run(async () => {
+          const r = await saveMeetingAction(auth, { number: nextNumber, date, title: book?.title ?? "", author: book?.author ?? "" });
+          if (!r.ok) return r;
+          return saveDetails(auth, { setup_done: true });
+        }, next);
+      return;
+    }
     if (step === 0) act.run(() => saveDetails(auth, { name, place, about, ages }), next);
     if (step === 1)
       act.run(async () => {
@@ -177,7 +206,7 @@ function Setup({
       <div className="flex items-center gap-3">
         <AudienceIcon audience={c.audience} size={44} />
         <div>
-          <p className="eyebrow">Your club is ready · {AUDIENCE_LABEL[c.audience]}</p>
+          <p className="eyebrow">{existing ? "Welcome" : "Your club is ready"} · {AUDIENCE_LABEL[c.audience]}</p>
           <p className="serif text-subheading leading-tight">{view.chapter.name}</p>
         </div>
       </div>
@@ -205,8 +234,17 @@ function Setup({
             <div>
               <label htmlFor="name" className="label">Club name</label>
               <input id="name" value={name} onChange={(e) => setName(e.target.value)} maxLength={80} className="field" />
-              <p className="mt-1 text-sm text-fg-muted">We suggested one. Make it yours, or keep it plain.</p>
+              <p className="mt-1 text-sm text-fg-muted">
+                {existing ? "Just as you call it." : "We suggested one. Make it yours, or keep it plain."}
+              </p>
             </div>
+            {existing && (
+              <div>
+                <label htmlFor="founded" className="label">Meeting since <span className="font-normal text-fg-muted">(optional)</span></label>
+                <input id="founded" type="month" value={founded} max={today.slice(0, 7)} onChange={(e) => setFounded(e.target.value)} className="field sm:max-w-xs" />
+                <p className="mt-1 text-sm text-fg-muted">Shows on your page as &ldquo;Meeting since&rdquo; the month you started.</p>
+              </div>
+            )}
             <div>
               <label htmlFor="place" className="label">Where you meet</label>
               <input id="place" value={place} onChange={(e) => setPlace(e.target.value)} placeholder={placeHint} maxLength={120} className="field" />
@@ -271,7 +309,7 @@ function Setup({
                 </select>
               </div>
             </div>
-            <div>
+            {!existing && <div>
               <label htmlFor="date" className="label">First meeting</label>
               <input
                 id="date"
@@ -289,11 +327,29 @@ function Setup({
                   ? `Heads up: that's a ${WEEKDAYS[weekdayOf(date)].slice(0, -1)}.`
                   : "Three to four weeks out gives everyone time to read."}
               </p>
-            </div>
+            </div>}
           </>
         )}
 
-        {step === 2 && (
+        {existing && step === 2 && <HistoryStep view={view} draft={history} setDraft={setHistory} />}
+
+        {existing && step === 3 && (
+          <>
+            <p>No. {nextNumber}: when you meet next, and the book, if you&rsquo;ve chosen it.</p>
+            <div>
+              <label htmlFor="ndate" className="label">Date</label>
+              <input id="ndate" type="date" value={date} min={today} onChange={(e) => setDate(e.target.value)} className="field sm:max-w-xs" />
+              {date && weekdayOf(date) !== weekday && (
+                <p className="mt-1 text-sm text-fg-muted">Heads up: that&rsquo;s a {WEEKDAYS[weekdayOf(date)].slice(0, -1)}.</p>
+              )}
+            </div>
+            <BookPicker forKids={kids} value={book} onPick={setBook} />
+          </>
+        )}
+
+        {existing && step === 4 && <BringMembersStep auth={auth} view={view} />}
+
+        {!existing && step === 2 && (
           <>
             <p>
               A few plain rules make choosing easy and tell newcomers what you read. Tick the ones that fit, or write your
@@ -332,7 +388,7 @@ function Setup({
           </>
         )}
 
-        {step === 3 && (
+        {!existing && step === 3 && (
           <>
             <p>
               For No. 1 on {formatDate(date)}. Books that many trusted lists agree on are a safe first pick.
@@ -341,7 +397,7 @@ function Setup({
           </>
         )}
 
-        {step === 4 && <ShareStep auth={auth} view={view} />}
+        {!existing && step === 4 && <ShareStep auth={auth} view={view} />}
       </div>
 
       {act.error && <p role="alert" className="mt-4 font-semibold">{act.error}</p>}
@@ -350,7 +406,17 @@ function Setup({
         {step < 4 ? (
           <>
             <button type="button" onClick={save} disabled={act.pending} className="btn-primary px-8">
-              {act.pending ? "Saving…" : step === 3 && !book ? "We’ll choose at the first meeting" : "Save and continue"}
+              {act.pending
+                ? step === 2 && existing
+                  ? "Saving your books and finding covers…"
+                  : "Saving…"
+                : step === 3 && !book
+                  ? existing
+                    ? "We haven’t chosen yet"
+                    : "We’ll choose at the first meeting"
+                  : existing && step === 2 && !history.text.trim()
+                    ? "Skip for now"
+                    : "Save and continue"}
             </button>
             {step > 0 && (
               <button type="button" onClick={() => setStep((s) => s - 1)} className="link">
@@ -480,6 +546,11 @@ function Dashboard({ auth, view, setView }: { auth: Auth; view: OrganizerView; s
       </div>
 
       <Meetings auth={auth} view={view} setView={setView} />
+      <PastBooks auth={auth} view={view} setView={setView} />
+      <p className="mt-4 text-sm text-fg-muted">
+        <a href={`/c/${c.slug}/download`} className="link">Download your club&rsquo;s record</a>: every
+        meeting, rating and question, as a spreadsheet file. It&rsquo;s yours to keep.
+      </p>
       <Members auth={auth} view={view} setView={setView} />
       <Details auth={auth} view={view} setView={setView} />
 
@@ -569,7 +640,8 @@ function Meetings({ auth, view, setView }: { auth: Auth; view: OrganizerView; se
                 <Cover src={m.book_cover_url} title={m.book_title ?? "To be chosen"} author={m.book_author} className="w-12 text-[6px]" />
                 <div className="min-w-0 flex-1">
                   <p className="text-sm text-fg-muted">
-                    No. {m.number} · {formatDate(m.date)}
+                    No. {m.number}
+                    {meetingDateLabel(m) ? ` · ${meetingDateLabel(m)}` : ""}
                     {m.date < todayISO() ? " · past" : ""}
                   </p>
                   <p className="serif text-lg leading-tight">{m.book_title ?? "Book to be chosen"}</p>
@@ -684,7 +756,9 @@ function Details({ auth, view, setView }: { auth: Auth; view: OrganizerView; set
     freq: sched.freq as string,
     criteria: c.criteria.join("\n"),
     format: c.format.join("\n"),
+    founded: c.founded?.slice(0, 7) ?? "",
   });
+  const [listed, setListed] = useState(view.listed);
   const set = (k: keyof typeof f) => (e: React.ChangeEvent<HTMLInputElement | HTMLTextAreaElement | HTMLSelectElement>) =>
     setF((x) => ({ ...x, [k]: k === "weekday" ? Number(e.target.value) : e.target.value }));
   const act = useAction(auth, setView);
@@ -703,6 +777,7 @@ function Details({ auth, view, setView }: { auth: Auth; view: OrganizerView; set
             ...f,
             criteria: f.criteria.split("\n"),
             format: f.format.split("\n"),
+            listed,
           };
           act.run(() => saveDetails(auth, input));
         }}
@@ -721,12 +796,18 @@ function Details({ auth, view, setView }: { auth: Auth; view: OrganizerView; set
             <input id="t" value={f.town} onChange={set("town")} maxLength={80} className="field" />
           </div>
         </div>
-        {kids && (
+        <div className="grid gap-5 sm:grid-cols-2">
+          {kids && (
+            <div>
+              <label htmlFor="ag" className="label">Kids&rsquo; ages</label>
+              <input id="ag" value={f.ages} onChange={set("ages")} maxLength={40} className="field" />
+            </div>
+          )}
           <div>
-            <label htmlFor="ag" className="label">Kids&rsquo; ages</label>
-            <input id="ag" value={f.ages} onChange={set("ages")} maxLength={40} className="field sm:max-w-xs" />
+            <label htmlFor="fd" className="label">Meeting since <span className="font-normal text-fg-muted">(optional)</span></label>
+            <input id="fd" type="month" value={f.founded} onChange={set("founded")} max={todayISO().slice(0, 7)} className="field" />
           </div>
-        )}
+        </div>
         <div>
           <label htmlFor="ab" className="label">One line about the club</label>
           <input id="ab" value={f.about} onChange={set("about")} maxLength={280} className="field" />
@@ -757,6 +838,15 @@ function Details({ auth, view, setView }: { auth: Auth; view: OrganizerView; set
           <label htmlFor="fm" className="label">How a meeting runs <span className="font-normal text-fg-muted">(one step per line)</span></label>
           <textarea id="fm" value={f.format} onChange={set("format")} rows={5} className="field" />
         </div>
+        <label className="flex cursor-pointer items-start gap-3">
+          <input type="checkbox" checked={listed} onChange={(e) => setListed(e.target.checked)} className="check mt-1" />
+          <span>
+            <span className="font-semibold">Show our club on <Link href="/clubs" className="underline">What clubs are reading</Link></span>
+            <span className="block text-sm text-fg-muted">
+              Other clubs see your books, ratings and the questions they raised, and you see theirs. Your page stays public either way.
+            </span>
+          </span>
+        </label>
         {act.error && <p role="alert" className="font-semibold">{act.error}</p>}
         <div className="flex items-center gap-3">
           <button disabled={act.pending} className="btn-primary">{act.pending ? "Saving…" : "Save changes"}</button>
@@ -904,5 +994,210 @@ function Members({ auth, view, setView }: { auth: Auth; view: OrganizerView; set
       </div>
       {act.error && <p role="alert" className="mt-3 font-semibold">{act.error}</p>}
     </section>
+  );
+}
+
+// ---------------------------------------------------------------------------
+// Clubs that already meet: paste in past books, bring members over.
+// ---------------------------------------------------------------------------
+
+type HistoryDraft = { text: string; newestFirst: boolean; total: string };
+
+const HISTORY_EXAMPLE = `Endurance by Alfred Lansing, June 2018
+Unbroken by Laura Hillenbrand, July 2018 (4.5)
+East of Eden - John Steinbeck - 9/15/2018`;
+
+function HistoryStep({
+  view,
+  draft,
+  setDraft,
+}: {
+  view: OrganizerView;
+  draft: HistoryDraft;
+  setDraft: (d: HistoryDraft) => void;
+}) {
+  const c = view.chapter;
+  const today = todayISO();
+  const parsed = useMemo(() => parseHistory(draft.text, { newestFirst: draft.newestFirst }), [draft.text, draft.newestFirst]);
+  const placed = useMemo(() => placeDates(parsed.rows, c.founded, addDays(today, -1)), [parsed.rows, c.founded, today]);
+  const n = parsed.rows.length;
+  const total = Number(draft.total);
+  const start = draft.total && total >= n ? total - n + 1 : 1;
+  const anyDates = parsed.rows.some((r) => r.date);
+  const already = c.meetings.filter((m) => m.imported).length;
+
+  return (
+    <>
+      <p>
+        Paste the books you&rsquo;ve read together, one per line. Copy the rows straight out of a spreadsheet, or type them
+        like the example. Dates, authors and your own ratings are optional; we find the covers.
+      </p>
+      {already > 0 && (
+        <p className="card border-accent p-3 text-sm">
+          You already brought in {already} {already === 1 ? "book" : "books"}. Saving a new list replaces them.
+        </p>
+      )}
+      <div>
+        <label htmlFor="hist" className="label">Your books</label>
+        <textarea
+          id="hist"
+          value={draft.text}
+          onChange={(e) => setDraft({ ...draft, text: e.target.value })}
+          rows={8}
+          placeholder={HISTORY_EXAMPLE}
+          className="field font-mono text-sm"
+          spellCheck={false}
+        />
+      </div>
+      <div className="grid gap-4 sm:grid-cols-2">
+        <div>
+          <label htmlFor="total" className="label">
+            Meetings so far <span className="font-normal text-fg-muted">(optional)</span>
+          </label>
+          <input
+            id="total"
+            type="number"
+            inputMode="numeric"
+            min={n || 1}
+            max={5000}
+            value={draft.total}
+            onChange={(e) => setDraft({ ...draft, total: e.target.value })}
+            placeholder={n ? String(n) : "74"}
+            className="field sm:max-w-40"
+          />
+          <p className="mt-1 text-sm text-fg-muted">If your list is missing early books, we&rsquo;ll number from your real count.</p>
+        </div>
+        {n > 1 && !anyDates && (
+          <label className="flex cursor-pointer items-start gap-3 self-center">
+            <input
+              type="checkbox"
+              checked={draft.newestFirst}
+              onChange={(e) => setDraft({ ...draft, newestFirst: e.target.checked })}
+              className="check mt-1"
+            />
+            <span>My list starts with the most recent book</span>
+          </label>
+        )}
+      </div>
+
+      {n > 0 && (
+        <section className="card p-4" aria-labelledby="hist-preview">
+          <h2 id="hist-preview" className="text-lg">
+            {n} {n === 1 ? "book" : "books"}, No. {start} to No. {start + n - 1}
+          </h2>
+          <p className="text-sm text-fg-muted">
+            Oldest first{parsed.reversed ? " (we flipped your list)" : ""}.
+            {parsed.skipped ? ` ${parsed.skipped} ${parsed.skipped === 1 ? "line" : "lines"} skipped.` : ""} Check a few, then save.
+          </p>
+          <ol className="mt-3 max-h-80 divide-y divide-line overflow-y-auto">
+            {parsed.rows.map((r, i) => {
+              const label = meetingDateLabel({ date: placed[i].date, date_precision: placed[i].precision }, { weekday: false });
+              const future = r.date !== null && r.date >= today;
+              return (
+                <li key={i} className="flex items-baseline gap-3 py-2 text-sm">
+                  <span className="w-12 shrink-0 text-fg-muted">No. {start + i}</span>
+                  <span className="min-w-0 flex-1">
+                    <span className="serif text-base">{r.title}</span>
+                    {r.author ? <span className="text-fg-muted"> · {r.author}</span> : null}
+                    {future ? <span className="block font-semibold">Date hasn&rsquo;t happened yet. Add it as your next meeting instead.</span> : null}
+                  </span>
+                  <span className="shrink-0 text-fg-muted">{label || "No date"}</span>
+                  {r.rating ? <span className="w-10 shrink-0 text-right font-semibold">{r.rating}★</span> : <span className="w-10 shrink-0" />}
+                </li>
+              );
+            })}
+          </ol>
+        </section>
+      )}
+      <p className="text-sm text-fg-muted">
+        No list handy? Skip this. You can paste it later from your organizer tools, or add meetings one at a time.
+      </p>
+    </>
+  );
+}
+
+function PastBooks({ auth, view, setView }: { auth: Auth; view: OrganizerView; setView: (v: OrganizerView) => void }) {
+  const [open, setOpen] = useState(false);
+  const [draft, setDraft] = useState<HistoryDraft>({ text: "", newestFirst: false, total: "" });
+  const act = useAction(auth, setView);
+  const today = todayISO();
+  const c = view.chapter;
+  // Only while every past meeting came from a paste (or there are none yet).
+  if (c.meetings.some((m) => m.date < today && !m.imported)) return null;
+  if (c.meetings.some((m) => m.imported && (m.results.members_rated > 0 || m.notes))) return null;
+  return (
+    <section className="mt-10" aria-labelledby="pastbooks">
+      <div className="flex items-center gap-2">
+        <ShelfIcon size={28} />
+        <h2 id="pastbooks" className="text-heading">Books you read before you came here</h2>
+      </div>
+      {open ? (
+        <div className="card mt-4 space-y-5 p-5">
+          <HistoryStep view={view} draft={draft} setDraft={setDraft} />
+          {act.error && <p role="alert" className="font-semibold">{act.error}</p>}
+          <div className="flex flex-wrap gap-2">
+            <button
+              type="button"
+              disabled={act.pending || !draft.text.trim()}
+              onClick={() =>
+                act.run(
+                  () => importHistoryAction(auth, { text: draft.text, newestFirst: draft.newestFirst, total: draft.total ? Number(draft.total) : null }),
+                  () => setOpen(false),
+                )
+              }
+              className="btn-primary"
+            >
+              {act.pending ? "Saving and finding covers…" : "Save these books"}
+            </button>
+            <button type="button" onClick={() => setOpen(false)} className="btn-secondary">Cancel</button>
+          </div>
+        </div>
+      ) : (
+        <div className="mt-3">
+          <p className="text-fg-muted">Paste your old list from a spreadsheet or notes, and your page shows everything you&rsquo;ve read together.</p>
+          <button type="button" onClick={() => setOpen(true)} className="btn-secondary mt-3">Paste in past books</button>
+          {act.saved && <p role="status" className="mt-2 text-fg-muted">Saved.</p>}
+        </div>
+      )}
+    </section>
+  );
+}
+
+function groupText(view: OrganizerView, inviteUrl: string) {
+  const c = view.chapter;
+  const past = c.meetings.filter((m) => m.date < todayISO()).length;
+  return (
+    `Our book club has a home now: ${c.name} on Read Upstream. ` +
+    (past ? `All ${past} books we've read are on one page. ` : "") +
+    `It's free, with no ads. Join here so you can see what's next, add meetings to your calendar, propose books and rate each one: ${inviteUrl}`
+  );
+}
+
+function BringMembersStep({ auth, view }: { auth: Auth; view: OrganizerView }) {
+  const origin = useOrigin();
+  const inviteUrl = `${origin}/c/${view.chapter.slug}/join?i=${encodeURIComponent(view.inviteCode)}`;
+  const text = groupText(view, inviteUrl);
+  return (
+    <>
+      <p className="text-lg">
+        Your club&rsquo;s page is live. Paste this into your group text or email, or show the QR code at your next meeting.
+      </p>
+      <div className="card p-5">
+        <p className="label">Ready to paste</p>
+        <p className="mt-1 rounded-md bg-page px-3 py-2 text-sm">{text}</p>
+        <CopyShare url={inviteUrl} text={text} title={view.chapter.name} shareLabel="Send to members" copyLabel="Copy message" copyText={text} className="mt-4" />
+      </div>
+      <div className="card p-5">
+        <InvitePanel slug={auth.slug} code={view.inviteCode} clubName={view.chapter.name} />
+      </div>
+      {auth.key ? <OrganizerLinkCard auth={auth} view={view} /> : null}
+      {!view.me && (
+        <p className="text-sm">
+          Want to sign in from anywhere instead?{" "}
+          <Link href={`/signup?next=/c/${auth.slug}/organize`} className="link">Create an account</Link> and this
+          club is tied to it.
+        </p>
+      )}
+    </>
   );
 }

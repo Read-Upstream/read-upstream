@@ -9,6 +9,7 @@ export const PROVO = {
   town: "Provo, Utah",
   ages: null as string | null,
   about: null as string | null,
+  founded: null as string | null,
   place: "Startup Building, Provo, Utah",
   schedule: "Saturdays at 8 PM, about once a month",
   meeting_time: "8 PM",
