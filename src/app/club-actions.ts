@@ -6,9 +6,10 @@ import { autoAnnounce } from "@/lib/club-email";
 import { headers } from "next/headers";
 import { createHash } from "crypto";
 import { randomBytes } from "crypto";
-import { createClub, placeHistory, rawChapter, removeMeeting, saveMeeting, updateClub, type ChapterPatch, type NewMeeting } from "@/lib/db";
+import { chapterByShortName, createClub, placeHistory, rawChapter, removeMeeting, saveMeeting, updateClub, type ChapterPatch, type NewMeeting } from "@/lib/db";
 import { MAX_HISTORY_ROWS, parseHistory, placeDates } from "@/lib/history";
 import { organizerAccess, withExtras, type OrganizerData } from "@/lib/organizer";
+import { normalizeShortName, shortNameProblem } from "@/lib/short-names";
 import { cleanMix } from "@/lib/genres";
 import { addMember, addProposal, currentPerson, getProposal, removeMember, setProposalStatus } from "@/lib/members";
 import {
@@ -421,5 +422,27 @@ export async function dismissProposal(a: Auth, proposalId: string): Promise<Resu
   if (!v) return NO_ACCESS;
   const p = await getProposal(proposalId);
   if (p && p.chapter_id === v.chapter.id) await setProposalStatus(p.id, "removed");
+  return refreshed(a);
+}
+
+/** Pick (or clear, with "") the club's short address, readupstream.org/<name>. */
+export async function setShortName(a: Auth, input: string): Promise<Result> {
+  const v = await organizerAccess(a.slug, a.key);
+  if (!v) return NO_ACCESS;
+  const name = normalizeShortName(input);
+  if (!name) {
+    await updateClub(v.chapter.id, { short_name: null });
+    return refreshed(a);
+  }
+  const problem = shortNameProblem(name);
+  if (problem) return { ok: false, error: problem };
+  const taken = await chapterByShortName(name);
+  if (taken && taken.id !== v.chapter.id) return { ok: false, error: "Another club has that one. Try another." };
+  try {
+    await updateClub(v.chapter.id, { short_name: name });
+  } catch (e) {
+    console.error("setShortName", e);
+    return { ok: false, error: "Another club has that one. Try another." };
+  }
   return refreshed(a);
 }

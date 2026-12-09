@@ -6,7 +6,7 @@ export default function manifest(): MetadataRoute.Manifest {
     name: "Read Upstream",
     short_name: "Read Upstream",
     description: "Everything a book club needs, free forever.",
-    start_url: "/",
+    start_url: "/me",
     display: "standalone",
     theme_color: BRAND.ink,
     background_color: BRAND.paper,
