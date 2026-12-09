@@ -1,5 +1,5 @@
 "use client";
-import { useState } from "react";
+import { useState, type ReactNode } from "react";
 import { Stars } from "@/components/Stars";
 import { RECORD_FIELDS } from "@/lib/content";
 
@@ -24,7 +24,7 @@ function Star({ on }: { on: boolean }) {
   );
 }
 
-export function RecordDemo() {
+export function RecordDemo({ aside }: { aside?: ReactNode } = {}) {
   const [finished, setFinished] = useState<boolean | null>(null);
   const [stars, setStars] = useState<number | null>(null);
   const [questions, setQuestions] = useState([
@@ -148,6 +148,7 @@ export function RecordDemo() {
         </div>
       </div>
 
+      {aside ?? (
       <div className="max-w-md">
         <p className="serif text-heading leading-tight">Try it. Tap a rating, edit a question.</p>
         <p className="mt-2 text-fg-muted">
@@ -164,6 +165,7 @@ export function RecordDemo() {
           ))}
         </ul>
       </div>
+      )}
     </div>
   );
 }
