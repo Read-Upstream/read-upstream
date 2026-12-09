@@ -58,7 +58,7 @@ export default async function Start({ searchParams }: PageProps<"/start">) {
           ))}
         </ul>
         <p className="mt-8 text-fg-muted">
-          No accounts, no ads, no affiliate links. See a club in action:{" "}
+          No ads, no affiliate links. Organizers don&rsquo;t need an account. See a club in action:{" "}
           <Link href="/c/provo-dads" className="link">Dad Book Club, Provo</Link>.
         </p>
       </section>
