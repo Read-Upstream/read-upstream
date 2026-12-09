@@ -11,6 +11,7 @@ import {
   isKidsBook,
   isPublicDomain,
   LIST_BY_ID,
+  otherBooksByAuthor,
   similarBooks,
   titleKey,
 } from "@/lib/books";
@@ -90,9 +91,19 @@ export function bookPageData(b: Book) {
     camps: campsFor(b),
     percentile: consensusPercentile(b),
     similar: similarBooks(b),
+    byAuthor: otherBooksByAuthor(b),
     lists: b.l.map((id) => LIST_BY_ID.get(id)).filter((l) => !!l),
     kids: isKidsBook(b),
     publicDomain: isPublicDomain(b),
     marathon: marathonFor(b),
   };
 }
+
+/** Everything a book page module needs, built once per page. */
+export async function bookContext(b: Book) {
+  const d = bookPageData(b);
+  const clubs = await clubRecordsFor(b);
+  const copies = copiesFor(b, d.analysis?.source.url);
+  return { b, ...d, clubs, copies };
+}
+export type BookContext = Awaited<ReturnType<typeof bookContext>>;

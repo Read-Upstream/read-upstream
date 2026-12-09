@@ -166,3 +166,21 @@ export function similarBooks(b: Book, n = 6) {
   scored.sort((x, y) => y.score - x.score);
   return scored.slice(0, n);
 }
+
+/** Author key that ignores spacing and punctuation ("C.S. Lewis" = "C. S. Lewis"). First-named author only. */
+export function authorKey(a: string) {
+  return a.split(/,| and | with | & /)[0].toLowerCase().replace(/[^a-z]/g, "");
+}
+const BY_AUTHOR = new Map<string, Book[]>();
+for (const b of BOOKS) {
+  const k = authorKey(b.a);
+  if (!k) continue;
+  BY_AUTHOR.set(k, [...(BY_AUTHOR.get(k) ?? []), b]);
+}
+/** Other books by the same author on the lists, most-listed first. */
+export function otherBooksByAuthor(b: Book, n = 6) {
+  return (BY_AUTHOR.get(authorKey(b.a)) ?? [])
+    .filter((o) => o.id !== b.id && titleKey(o.t) !== titleKey(b.t))
+    .sort((x, y) => y.l.length - x.l.length || (x.y ?? 0) - (y.y ?? 0))
+    .slice(0, n);
+}
