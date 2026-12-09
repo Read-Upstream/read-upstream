@@ -1,0 +1,85 @@
+import Link from "next/link";
+import { notFound } from "next/navigation";
+import type { Metadata } from "next";
+import { getChapter } from "@/lib/db";
+import { currentPerson } from "@/lib/members";
+import { DAILY_CAP, canEmailClub, recentEmails, recipientsFor, sentToday } from "@/lib/club-email";
+import { emailOn } from "@/lib/email";
+import { formatDate } from "@/lib/dates";
+import { EmailForm } from "./EmailForm";
+
+export const dynamic = "force-dynamic";
+export const metadata: Metadata = { title: "Email the club", robots: { index: false } };
+
+export default async function EmailClubPage({ params }: PageProps<"/c/[slug]/email">) {
+  const { slug } = await params;
+  const [c, me] = await Promise.all([getChapter(slug), currentPerson()]);
+  if (!c) notFound();
+
+  const back = (
+    <Link href={`/c/${c.slug}`} className="text-sm font-semibold text-fg underline">
+      ‹ {c.name}
+    </Link>
+  );
+  if (!me) {
+    return (
+      <div className="mx-auto max-w-2xl px-4 py-10">
+        {back}
+        <h1 className="text-heading mt-4">Email the club</h1>
+        <p className="mt-3">
+          Sign in with your own account so members&rsquo; replies come to your inbox.{" "}
+          <Link href={`/signin?next=/c/${c.slug}/email`} className="link">
+            Sign in
+          </Link>
+        </p>
+      </div>
+    );
+  }
+  if (!(await canEmailClub(c, me))) {
+    return (
+      <div className="mx-auto max-w-2xl px-4 py-10">
+        {back}
+        <h1 className="text-heading mt-4">Email the club</h1>
+        <p className="mt-3">Organizers, and the host of the next meeting, can email the club from here.</p>
+      </div>
+    );
+  }
+
+  const [{ on, off }, today, recent] = await Promise.all([recipientsFor(c.id, me.id), sentToday(c.id), recentEmails(c.id, 5)]);
+  return (
+    <div className="mx-auto max-w-2xl px-4 py-10">
+      {back}
+      <h1 className="text-heading mt-4">Email the club</h1>
+      <p className="mt-2 text-fg-muted">
+        Each member gets their own copy from &ldquo;{me.name} via {c.name}&rdquo;. When they reply, it goes straight to your inbox at{" "}
+        <span className="font-semibold text-fg">{me.email}</span>, not to everyone.
+      </p>
+      {!emailOn() ? (
+        <p className="card mt-6 p-5">Club emails aren&rsquo;t switched on for Read Upstream yet. They will be soon.</p>
+      ) : (
+        <EmailForm
+          slug={c.slug}
+          count={on.length}
+          off={off}
+          left={Math.max(0, DAILY_CAP - today)}
+          cap={DAILY_CAP}
+        />
+      )}
+      {recent.length > 0 && (
+        <section className="mt-10" aria-labelledby="sent">
+          <h2 id="sent" className="text-subheading">Sent lately</h2>
+          <ul className="mt-2 divide-y divide-line">
+            {recent.map((e) => (
+              <li key={e.id} className="py-2 text-sm">
+                <span className="font-semibold">{e.subject}</span>
+                <span className="block text-fg-muted">
+                  {e.sender ?? "Someone"} · {formatDate(e.sent_at.slice(0, 10))} · {e.recipients} {e.recipients === 1 ? "member" : "members"}
+                </span>
+              </li>
+            ))}
+          </ul>
+        </section>
+      )}
+    </div>
+  );
+}
