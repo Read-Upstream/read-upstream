@@ -1,0 +1,249 @@
+{
+ "slug": "treasure-island",
+ "source": {
+  "name": "Project Gutenberg",
+  "id": 120,
+  "title": "Treasure Island",
+  "url": "https://www.gutenberg.org/ebooks/120"
+ },
+ "role": "anchor",
+ "label": "Treasure Island",
+ "words": 69089,
+ "sentences": 3598,
+ "hours_silent": 4.6,
+ "hours_aloud": 7.7,
+ "difficulty": {
+  "fk_grade": 6.7,
+  "words_per_sentence": 19.2,
+  "median_sentence": 15.0,
+  "long_sentence_share": 0.094,
+  "syllables_per_word": 1.26
+ },
+ "dialogue_share": 0.3,
+ "generated": "2026-12-09",
+ "vocabulary": {
+  "unique_words": 6043,
+  "ttr_1000": 0.423,
+  "rare_share": 0.0334,
+  "distinctive": [
+   {
+    "w": "dooty",
+    "n": 13
+   },
+   {
+    "w": "coracle",
+    "n": 26
+   },
+   {
+    "w": "stockade",
+    "n": 41
+   },
+   {
+    "w": "mutineers",
+    "n": 23
+   },
+   {
+    "w": "coxswain",
+    "n": 11
+   },
+   {
+    "w": "shipmate",
+    "n": 8
+   },
+   {
+    "w": "forecastle",
+    "n": 11
+   },
+   {
+    "w": "buccaneer",
+    "n": 14
+   },
+   {
+    "w": "squire",
+    "n": 95
+   },
+   {
+    "w": "shipmates",
+    "n": 8
+   },
+   {
+    "w": "cutlass",
+    "n": 15
+   },
+   {
+    "w": "palisade",
+    "n": 10
+   },
+   {
+    "w": "crutch",
+    "n": 24
+   },
+   {
+    "w": "seafaring",
+    "n": 12
+   },
+   {
+    "w": "schooner",
+    "n": 28
+   },
+   {
+    "w": "beheld",
+    "n": 8
+   },
+   {
+    "w": "buccaneers",
+    "n": 17
+   },
+   {
+    "w": "muskets",
+    "n": 10
+   },
+   {
+    "w": "musket",
+    "n": 13
+   },
+   {
+    "w": "leaped",
+    "n": 9
+   },
+   {
+    "w": "seamen",
+    "n": 13
+   },
+   {
+    "w": "roared",
+    "n": 12
+   },
+   {
+    "w": "ashore",
+    "n": 37
+   },
+   {
+    "w": "anchorage",
+    "n": 29
+   }
+  ],
+  "words_to_know": [
+   {
+    "w": "squire",
+    "n": 95
+   },
+   {
+    "w": "stockade",
+    "n": 41
+   },
+   {
+    "w": "schooner",
+    "n": 28
+   },
+   {
+    "w": "crutch",
+    "n": 24
+   },
+   {
+    "w": "mutineers",
+    "n": 23
+   },
+   {
+    "w": "seaman",
+    "n": 17
+   },
+   {
+    "w": "buccaneers",
+    "n": 17
+   },
+   {
+    "w": "cutlass",
+    "n": 15
+   },
+   {
+    "w": "buccaneer",
+    "n": 14
+   },
+   {
+    "w": "seamen",
+    "n": 13
+   },
+   {
+    "w": "parlour",
+    "n": 13
+   },
+   {
+    "w": "musket",
+    "n": 13
+   },
+   {
+    "w": "seafaring",
+    "n": 12
+   },
+   {
+    "w": "roared",
+    "n": 12
+   },
+   {
+    "w": "forecastle",
+    "n": 11
+   },
+   {
+    "w": "coxswain",
+    "n": 11
+   },
+   {
+    "w": "beggar",
+    "n": 11
+   },
+   {
+    "w": "palisade",
+    "n": 10
+   },
+   {
+    "w": "muskets",
+    "n": 10
+   },
+   {
+    "w": "loophole",
+    "n": 10
+   },
+   {
+    "w": "shiver",
+    "n": 9
+   },
+   {
+    "w": "leaped",
+    "n": 9
+   },
+   {
+    "w": "tumbling",
+    "n": 8
+   },
+   {
+    "w": "timbers",
+    "n": 8
+   },
+   {
+    "w": "sprang",
+    "n": 8
+   },
+   {
+    "w": "shipmates",
+    "n": 8
+   },
+   {
+    "w": "shipmate",
+    "n": 8
+   },
+   {
+    "w": "beheld",
+    "n": 8
+   },
+   {
+    "w": "whistled",
+    "n": 7
+   },
+   {
+    "w": "thicket",
+    "n": 7
+   }
+  ]
+ }
+}
