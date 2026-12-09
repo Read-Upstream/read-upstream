@@ -9,6 +9,8 @@ import { Stars } from "@/components/Stars";
 import { CopyShare } from "@/components/CopyShare";
 import { CastNetwork, ConsensusChart, DifficultyDots, MoodArc, SentenceBands, SettingMap, YearStrip } from "@/components/book/BookCharts";
 import { ANALYSES } from "@/data/book-analysis";
+import { BookMapSvg } from "@/components/book/BookMap";
+import { bookMap } from "@/lib/book-map";
 import { LAND_PATH } from "@/data/world-land";
 import { BOOKS, bookHref, readWithKids, coverFor, LIST_COUNT_HISTOGRAM, LIST_SHORT, LISTS, yearLabel } from "@/lib/books";
 import { difficultyRows, type BookContext } from "@/lib/book-page";
@@ -201,6 +203,22 @@ export function AuthorShelfModule({ ctx }: ModuleProps) {
           </li>
         ))}
       </ul>
+    </div>
+  );
+}
+
+/** P20: where the book sits on the map of all books linked by shared lists. */
+export function BookMapModule({ ctx }: ModuleProps) {
+  if (ctx.b.l.length < 2) return null;
+  const g = bookMap();
+  if (!g.byId.has(ctx.b.id)) return null;
+  return (
+    <div>
+      <Heading sub="Every dot is a book on two or more of our lists. Lines join books that are often listed together. Click any dot to visit it.">
+        Where it sits on the map of books
+      </Heading>
+      <div className="mt-4"><BookMapSvg g={g} focus={ctx.b.id} /></div>
+      <Link href="/books/map" className="mt-3 inline-block link text-sm">See the whole map</Link>
     </div>
   );
 }

@@ -89,7 +89,7 @@ export const MODULES: BookModule[] = [
   { id: "P17", name: "Audiobook length", section: "Is it right for us?", status: "proposed", what: "Running time of the free LibriVox recording, for clubs that listen.", rule: "Public domain books with a LibriVox recording.", data: "LibriVox API", applies: null, effort: "Small" },
   { id: "P18", name: "Word stats for in-copyright books", section: "Is it right for us?", status: "approved", what: "Length and vocabulary measures for in-copyright books, without the text.", rule: "In-copyright books in HathiTrust.", data: "HathiTrust Extracted Features (per-page word counts)", applies: null, effort: "Large" },
   { id: "P19", name: "Themes shelf", section: "Should we read it?", status: "approved", what: "Theme tags link to a browse page of every book sharing the theme.", rule: "Books with a guide; later Wikidata genres for the rest.", data: "Guides, Wikidata genres", applies: hasGuide, effort: "Medium" },
-  { id: "P20", name: "Where it sits on the map of books", section: "Should we read it?", status: "approved", what: "An interactive map of all books linked by shared lists, centered on this one.", rule: "Every book.", data: "Lists", applies: () => true, effort: "Large" },
+  { id: "P20", name: "Where it sits on the map of books", section: "Should we read it?", status: "live", what: "An interactive map of all books linked by shared lists, centered on this one.", rule: "Books on two or more lists (the whole map is at /books/map).", data: "Lists", applies: (b) => b.l.length >= 2, example: "the-great-gatsby", effort: "Large" },
 ];
 
 /** How many books each module appears on (memoized per server instance). */

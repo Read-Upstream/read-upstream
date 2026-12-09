@@ -9,7 +9,7 @@
 import type { BookContext } from "@/lib/book-page";
 import type { ModuleSection } from "@/lib/book-modules";
 import {
-  AdaptationsModule, AuthorShelfModule, ClubQuestionsModule, AwardsModule, CampsModule, CastModule, ClubsModule, ConsensusModule,
+  AdaptationsModule, AuthorShelfModule, BookMapModule, ClubQuestionsModule, AwardsModule, CampsModule, CastModule, ClubsModule, ConsensusModule,
   DifficultyModule, FirstLineModule, FitModule, KidsNotesModule, MarathonModule, MoodArcModule, PresenceModule,
   QuestionsModule, SentenceModule, SettingMapModule, SimilarModule, TimelineModule, WhyModule, WordsModule,
   type ModuleProps,
@@ -46,6 +46,7 @@ export const SLOTS: Slot[] = [
   { id: "M5", section: "Should we read it?", half: true, applies: () => true, Render: ConsensusModule },
   { id: "M6", section: "Should we read it?", applies: (c) => c.similar.length > 0, Render: SimilarModule },
   { id: "M7", section: "Should we read it?", applies: (c) => c.byAuthor.length > 0, Render: AuthorShelfModule },
+  { id: "P20", section: "Should we read it?", applies: (c) => c.b.l.length >= 2, Render: BookMapModule },
   { id: "P8", section: "Is it right for us?", applies: (c) => !!c.analysis?.first_line && c.publicDomain, Render: FirstLineModule },
   { id: "M8", section: "Is it right for us?", half: true, applies: () => true, Render: FitModule },
   { id: "M9", section: "Is it right for us?", half: true, applies: (c) => !!c.guide?.kids.notes.length, Render: KidsNotesModule },
@@ -68,12 +69,12 @@ export const SLOTS: Slot[] = [
 /** Default ranking, most useful to a club deciding first. */
 export const RANK_DEFAULT = [
   "M3", "M4", "M8", "M12", "P12", "M18", "P8", "M10", "M6", "M9", "P1", "M14", "P5",
-  "P4", "M15", "P2", "M5", "P7", "M7", "M16", "M17", "M13",
+  "P4", "M15", "P2", "P20", "M5", "P7", "M7", "M16", "M17", "M13",
 ];
 /** Kids books: the kids notes, words to know and read-aloud marathon move up; the mood arc and cast move down. */
 export const RANK_KIDS = [
   "M3", "M9", "M4", "M8", "M12", "P12", "M18", "P8", "M17", "M13", "M10", "M6", "P5",
-  "P1", "P4", "M15", "P2", "M14", "M5", "P7", "M7", "M16",
+  "P1", "P4", "M15", "P2", "P20", "M14", "M5", "P7", "M7", "M16",
 ];
 
 export function rankingFor(ctx: BookContext) {
