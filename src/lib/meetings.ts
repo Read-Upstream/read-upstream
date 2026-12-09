@@ -187,3 +187,85 @@ export const STARTER_QUESTIONS = [
   "Did the ending earn its place?",
   "Who should read this next, and who should skip it?",
 ];
+
+// ---------- Attendance ----------
+
+export async function attendanceFor(meetingId: string): Promise<string[]> {
+  const db = serviceClient();
+  if (db) {
+    const rows = must(await db.from("attendance").select("person_id").eq("meeting_id", meetingId)) as { person_id: string }[];
+    return rows.map((r) => r.person_id);
+  }
+  return ((await loadLocal()).attendance ?? []).filter((a) => a.meeting_id === meetingId).map((a) => a.person_id);
+}
+
+/** Replace who came to a meeting. */
+export async function setAttendance(meetingId: string, personIds: string[]) {
+  const db = serviceClient();
+  if (db) {
+    must(await db.from("attendance").delete().eq("meeting_id", meetingId));
+    if (personIds.length) must(await db.from("attendance").insert(personIds.map((person_id) => ({ meeting_id: meetingId, person_id }))));
+    return;
+  }
+  await mutate((l) => {
+    const now = new Date().toISOString();
+    l.attendance = (l.attendance ?? []).filter((a) => a.meeting_id !== meetingId);
+    l.attendance.push(...personIds.map((person_id) => ({ meeting_id: meetingId, person_id, marked_at: now })));
+  });
+}
+
+// ---------- Member reviews ----------
+
+export type Review = { person_id: string; name: string; finished: boolean; stars: number | null; review: string | null; updated_at: string };
+
+export async function reviewsFor(meetingId: string): Promise<Review[]> {
+  const db = serviceClient();
+  if (db) {
+    const data = must(
+      await db.from("member_reviews").select("person_id, finished, stars, review, updated_at, people(name)").eq("meeting_id", meetingId).order("updated_at"),
+    ) as unknown as (Omit<Review, "name"> & { people: { name: string } | null })[];
+    return data.map((r) => ({ person_id: r.person_id, finished: r.finished, stars: r.stars, review: r.review, updated_at: r.updated_at, name: r.people?.name ?? "Member" }));
+  }
+  const l = await loadLocal();
+  return (l.member_reviews ?? [])
+    .filter((r) => r.meeting_id === meetingId)
+    .map((r) => ({ ...r, name: l.people?.find((p) => p.id === r.person_id)?.name ?? "Member" }));
+}
+
+export async function setReview(meetingId: string, personId: string, r: { finished: boolean; stars: number | null; review: string | null }) {
+  const row = { meeting_id: meetingId, person_id: personId, ...r, updated_at: new Date().toISOString() };
+  const db = serviceClient();
+  if (db) {
+    must(await db.from("member_reviews").upsert(row, { onConflict: "meeting_id,person_id" }));
+    return;
+  }
+  await mutate((l) => {
+    l.member_reviews = (l.member_reviews ?? []).filter((x) => !(x.meeting_id === meetingId && x.person_id === personId));
+    l.member_reviews.push(row);
+  });
+}
+
+// ---------- A member's history ----------
+
+export type HistoryEntry = { meeting_id: string; attended: boolean; finished: boolean | null; stars: number | null };
+
+/** Meetings a person came to or reviewed, keyed by meeting id. */
+export async function historyOf(personId: string): Promise<Record<string, HistoryEntry>> {
+  const db = serviceClient();
+  let att: { meeting_id: string }[] = [];
+  let rev: { meeting_id: string; finished: boolean; stars: number | null }[] = [];
+  if (db) {
+    [att, rev] = await Promise.all([
+      db.from("attendance").select("meeting_id").eq("person_id", personId).then((r) => (r.data ?? []) as { meeting_id: string }[]),
+      db.from("member_reviews").select("meeting_id, finished, stars").eq("person_id", personId).then((r) => (r.data ?? []) as typeof rev),
+    ]);
+  } else {
+    const l = await loadLocal();
+    att = (l.attendance ?? []).filter((a) => a.person_id === personId);
+    rev = (l.member_reviews ?? []).filter((r) => r.person_id === personId);
+  }
+  const out: Record<string, HistoryEntry> = {};
+  for (const a of att) out[a.meeting_id] = { meeting_id: a.meeting_id, attended: true, finished: null, stars: null };
+  for (const r of rev) out[r.meeting_id] = { meeting_id: r.meeting_id, attended: out[r.meeting_id]?.attended ?? false, finished: r.finished, stars: r.stars };
+  return out;
+}

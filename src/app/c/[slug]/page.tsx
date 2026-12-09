@@ -36,7 +36,7 @@ export default async function ChapterPage({ params, searchParams }: PageProps<"/
       ? await (async () => {
           const [priv, proposals, members] = await Promise.all([chapterPrivate(slug), openProposals(c.id), membersOf(c.id)]);
           const canInvite = role === "organizer" || priv?.whoCanInvite === "members";
-          return { proposals, count: members.length, inviteCode: canInvite ? priv?.inviteCode ?? null : null };
+          return { proposals, count: members.length, inviteCode: canInvite ? priv?.inviteCode ?? null : null, voting: priv?.bookPicking === "vote" };
         })()
       : null;
 
@@ -185,6 +185,7 @@ export default async function ChapterPage({ params, searchParams }: PageProps<"/
           forKids={isKidsClub(c.audience)}
           memberCount={member.count}
           joined={joined === "1"}
+          voting={member.voting}
         />
       )}
 

@@ -11,8 +11,11 @@ import {
   setDetails,
   setQuestionHidden,
   setRsvp,
+  setAttendance,
+  setReview,
   type Answer,
 } from "@/lib/meetings";
+import { todayISO } from "@/lib/dates";
 import { parseTime } from "@/lib/clubs";
 
 type Result = { ok: true } | { ok: false; error: string };
@@ -93,5 +96,33 @@ export async function saveMeetingDetails(
     patch.host_id = input.host_id || null;
   }
   await setDetails(a.m.id, patch);
+  return { ok: true };
+}
+
+/** Who came: organizer or host, on or after the meeting date. */
+export async function saveAttendance(slug: string, number: number, personIds: string[]): Promise<Result> {
+  const a = await access(slug, number);
+  if ("error" in a) return fail(a.error!);
+  if (!a.canRun) return fail("Only the organizer or this meeting's host can mark who came.");
+  if (a.m.date > todayISO()) return fail("You can mark who came on the day of the meeting.");
+  const ids = new Set((await membersOf(a.c.id)).map((x) => x.id));
+  await setAttendance(a.m.id, Array.from(new Set(personIds)).filter((id) => ids.has(id)));
+  return { ok: true };
+}
+
+/** A member's own stars and short review, on or after the meeting date. */
+export async function saveReview(
+  slug: string,
+  number: number,
+  input: { finished: boolean; stars: number | null; review: string },
+): Promise<Result> {
+  const a = await access(slug, number);
+  if ("error" in a) return fail(a.error!);
+  if (a.m.date > todayISO()) return fail("Reviews open on the day of the meeting.");
+  const finished = Boolean(input.finished);
+  const stars = finished && input.stars ? Math.max(1, Math.min(5, Math.round(Number(input.stars)))) : null;
+  if (finished && !stars) return fail("Choose 1 to 5 stars.");
+  const review = String(input.review ?? "").trim().slice(0, 600) || null;
+  await setReview(a.m.id, a.me.id, { finished, stars, review });
   return { ok: true };
 }

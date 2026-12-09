@@ -2,14 +2,19 @@
 
 import { useState, useTransition } from "react";
 import { useRouter } from "next/navigation";
-import { addQuestion, changeQuestion, rsvp, saveMeetingDetails } from "@/app/meeting-actions";
-import type { Answer, Question, Rsvp } from "@/lib/meetings";
+import { addQuestion, changeQuestion, rsvp, saveAttendance, saveMeetingDetails, saveReview } from "@/app/meeting-actions";
+import { Stars } from "@/components/Stars";
+import type { Answer, Question, Review, Rsvp } from "@/lib/meetings";
 
 type Count = { yes: number; people: number; maybe: number; no: number };
 type Props = {
   slug: string;
   number: number;
   past: boolean;
+  /** The meeting day has come: reviews and attendance open. */
+  started: boolean;
+  attended: string[];
+  reviews: Review[];
   myId: string;
   canRun: boolean;
   isOrganizer: boolean;
@@ -29,7 +34,9 @@ export function MeetingClient(p: Props) {
   return (
     <div className="mt-6 space-y-6">
       {!p.past && <RsvpCard {...p} />}
-      <QuestionsCard {...p} />
+      {p.started && <ReviewCard {...p} />}
+      {p.started && <AttendanceCard {...p} />}
+      {!(p.past && p.questions.length === 0) && <QuestionsCard {...p} />}
       {p.canRun && !p.past && <DetailsCard {...p} />}
     </div>
   );
@@ -250,6 +257,117 @@ function DetailsCard({ slug, number, isOrganizer, members, details, defaults }: 
           {saved && !pending && <span role="status" className="text-sm">Saved.</span>}
         </div>
       </form>
+    </section>
+  );
+}
+
+function ReviewCard({ slug, number, myId, reviews }: Props) {
+  const mine = reviews.find((r) => r.person_id === myId);
+  const [finished, setFinished] = useState<boolean | null>(mine ? mine.finished : null);
+  const [stars, setStars] = useState<number | null>(mine?.stars ?? null);
+  const [text, setText] = useState(mine?.review ?? "");
+  const [saved, setSaved] = useState(false);
+  const { pending, error, run } = useRun();
+  const others = reviews.filter((r) => r.person_id !== myId && (r.stars || r.review));
+
+  return (
+    <section className="card p-5" aria-labelledby="review">
+      <h2 id="review" className="text-subheading">Your take on the book</h2>
+      <p className="mt-1 text-sm text-fg-muted">Members see your name with your review. The club&rsquo;s average shows once three people have finished.</p>
+      <form
+        className="mt-4 space-y-4"
+        onSubmit={(e) => {
+          e.preventDefault();
+          if (finished === null) return;
+          setSaved(false);
+          run(() => saveReview(slug, number, { finished, stars, review: text }), () => setSaved(true));
+        }}
+      >
+        <div className="flex flex-wrap gap-2" role="group" aria-label="Did you finish it?">
+          <button type="button" className="chip" aria-pressed={finished === true} onClick={() => setFinished(true)}>I finished it</button>
+          <button type="button" className="chip" aria-pressed={finished === false} onClick={() => { setFinished(false); setStars(null); }}>Didn&rsquo;t finish</button>
+        </div>
+        {finished && (
+          <div className="flex flex-wrap gap-1" role="group" aria-label="Stars">
+            {[1, 2, 3, 4, 5].map((n) => (
+              <button key={n} type="button" className="chip min-w-11 px-3" aria-pressed={stars === n} aria-label={`${n} ${n === 1 ? "star" : "stars"}`} onClick={() => setStars(n)}>
+                {n}★
+              </button>
+            ))}
+          </div>
+        )}
+        {finished !== null && (
+          <div>
+            <label htmlFor="rtext" className="label">A sentence or two <span className="font-normal text-fg-muted">(optional)</span></label>
+            <textarea id="rtext" value={text} onChange={(e) => setText(e.target.value)} maxLength={600} rows={3} className="field" />
+          </div>
+        )}
+        {error && <p role="alert" className="font-semibold">{error}</p>}
+        {finished !== null && (
+          <div className="flex items-center gap-3">
+            <button type="submit" disabled={pending || (finished && !stars)} className="btn-primary">{pending ? "Saving…" : mine ? "Update" : "Save"}</button>
+            {saved && !pending && <span role="status" className="text-sm">Saved.</span>}
+          </div>
+        )}
+      </form>
+      {others.length > 0 && (
+        <ul className="mt-5 space-y-4 border-t border-line pt-4">
+          {others.map((r) => (
+            <li key={r.person_id}>
+              <p className="flex flex-wrap items-center gap-2 text-sm font-semibold">
+                {r.name}
+                {r.stars ? <Stars value={r.stars} size={14} /> : <span className="font-normal text-fg-muted">didn&rsquo;t finish</span>}
+              </p>
+              {r.review && <p className="serif mt-1 text-lg leading-snug">{r.review}</p>}
+            </li>
+          ))}
+        </ul>
+      )}
+    </section>
+  );
+}
+
+function AttendanceCard({ slug, number, canRun, members, attended, rsvps }: Props) {
+  const marked = attended.length > 0;
+  const [picked, setPicked] = useState<string[]>(marked ? attended : rsvps.filter((r) => r.answer === "yes").map((r) => r.person_id));
+  const [saved, setSaved] = useState(false);
+  const { pending, error, run } = useRun();
+  const names = members.filter((m) => attended.includes(m.id)).map((m) => m.name);
+
+  if (!canRun) {
+    return names.length ? (
+      <section className="card p-5" aria-labelledby="came">
+        <h2 id="came" className="text-subheading">Who came</h2>
+        <p className="mt-2">{names.join(", ")}</p>
+      </section>
+    ) : null;
+  }
+  return (
+    <section className="card p-5" aria-labelledby="came">
+      <h2 id="came" className="text-subheading">Who came</h2>
+      <p className="mt-1 text-sm text-fg-muted">{marked ? "Saved. Change it any time." : "Ticked from the RSVPs. Fix it to match who was there."}</p>
+      <ul className="mt-3 grid gap-2 sm:grid-cols-2">
+        {members.map((m) => (
+          <li key={m.id}>
+            <label className="flex min-h-11 cursor-pointer items-center gap-2">
+              <input
+                type="checkbox"
+                className="check"
+                checked={picked.includes(m.id)}
+                onChange={(e) => setPicked((p) => (e.target.checked ? [...p, m.id] : p.filter((x) => x !== m.id)))}
+              />
+              <span>{m.name}</span>
+            </label>
+          </li>
+        ))}
+      </ul>
+      {error && <p role="alert" className="mt-2 font-semibold">{error}</p>}
+      <div className="mt-4 flex items-center gap-3">
+        <button type="button" disabled={pending} onClick={() => { setSaved(false); run(() => saveAttendance(slug, number, picked), () => setSaved(true)); }} className="btn-primary">
+          {pending ? "Saving…" : `Save (${picked.length} came)`}
+        </button>
+        {saved && !pending && <span role="status" className="text-sm">Saved.</span>}
+      </div>
     </section>
   );
 }
