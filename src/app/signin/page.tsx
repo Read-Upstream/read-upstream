@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import Link from "next/link";
 import { redirect } from "next/navigation";
 import { AuthForm } from "@/components/AuthForm";
 import { currentPerson } from "@/lib/members";
@@ -20,8 +21,7 @@ export default async function Page({ searchParams }: PageProps<"/signin">) {
         <AuthForm mode="signin" next={to} />
       </div>
       <p className="mt-4 text-sm text-fg-muted">
-        Forgot your password? Password reset by email is coming soon. Until then, create a new account and ask your organizer to
-        add you again.
+        <Link href="/forgot" className="link">Forgot your password?</Link>
       </p>
     </div>
   );

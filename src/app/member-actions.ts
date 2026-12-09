@@ -17,7 +17,14 @@ import {
   setProposalStatus,
   setVote,
   startSession,
+  personByEmail,
+  recentResets,
+  createReset,
+  redeemReset,
+  setRemindersOn,
 } from "@/lib/members";
+import { emailOn, sendEmail, simpleHtml } from "@/lib/email";
+import { SITE } from "@/lib/site";
 import booksData from "@/data/books.json";
 
 const clean = (v: unknown, len: number) => String(v ?? "").trim().replace(/\s+/g, " ").slice(0, len);
@@ -159,5 +166,57 @@ export async function voteProposal(slug: string, id: string, on: boolean): Promi
   if (c.book_picking !== "vote") return { ok: false, error: "This club's organizer picks the books." };
   if (!(await roleIn(c.id, me.id))) return { ok: false, error: "Only members can vote." };
   await setVote(id, me.id, Boolean(on));
+  return { ok: true };
+}
+
+// ---------- Password reset ----------
+
+export async function requestReset(email: string): Promise<{ ok: true; message: string } | { ok: false; error: string }> {
+  const e = clean(email, 254).toLowerCase();
+  if (!EMAIL.test(e)) return { ok: false, error: "Please check your email address." };
+  if (!emailOn()) return { ok: false, error: "Password reset by email isn't switched on yet. Please try again soon." };
+  const sent = { ok: true as const, message: "If there's an account with that email, a reset link is on its way. It works for an hour." };
+  const t = await throttled("reset:" + e);
+  if (t.blocked) return sent;
+  fail(t.k);
+  try {
+    const p = await personByEmail(e);
+    if (!p || (await recentResets(p.id)) >= 3) return sent; // same answer either way
+    const token = await createReset(p.id);
+    const url = `${SITE.url}/reset?t=${encodeURIComponent(token)}`;
+    await sendEmail({
+      to: p.email,
+      subject: "Reset your Read Upstream password",
+      text: `Hi ${p.name},\n\nUse this link to choose a new password. It works for an hour, once:\n${url}\n\nIf you didn't ask for this, you can ignore this email.`,
+      html: simpleHtml(
+        [`Hi ${p.name},`, "Use the button to choose a new password. It works for an hour, once."],
+        { label: "Choose a new password", url },
+        "If you didn't ask for this, you can ignore this email. Your password stays the same.",
+      ),
+    });
+  } catch (err) {
+    console.error("requestReset", err);
+  }
+  return sent;
+}
+
+export async function resetPassword(token: string, password: string): Promise<{ ok: true } | { ok: false; error: string }> {
+  if (password.length < 8) return { ok: false, error: "Use at least 8 characters." };
+  if (password.length > 200) return { ok: false, error: "That password is too long." };
+  try {
+    const p = await redeemReset(String(token ?? ""), password);
+    if (!p) return { ok: false, error: "This link has expired or was already used. Ask for a new one." };
+    await startSession(p.id);
+  } catch (e) {
+    console.error("resetPassword", e);
+    return { ok: false, error: "We couldn't change your password just now. Please try again." };
+  }
+  return { ok: true };
+}
+
+export async function setReminders(on: boolean): Promise<{ ok: boolean }> {
+  const me = await currentPerson();
+  if (!me) return { ok: false };
+  await setRemindersOn(me.id, Boolean(on));
   return { ok: true };
 }

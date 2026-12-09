@@ -336,3 +336,97 @@ export async function setProposalStatus(id: string, status: "picked" | "removed"
 export async function countOpenProposalsBy(chapterId: string, personId: string) {
   return (await openProposals(chapterId)).filter((p) => p.by_id === personId).length;
 }
+
+// ---------- Password reset ----------
+
+const RESET_MINUTES = 60;
+
+export async function personByEmail(email: string): Promise<Person | null> {
+  const db = serviceClient();
+  if (db) return must(await db.from("people").select("id, email, name").eq("email", email).maybeSingle()) as Person | null;
+  const p = (await loadLocal()).people?.find((x) => x.email === email);
+  return p ? { id: p.id, email: p.email, name: p.name } : null;
+}
+
+/** Recent reset requests for a person (to stop a flood of emails). */
+export async function recentResets(personId: string): Promise<number> {
+  const since = new Date(Date.now() - 60 * 60 * 1000).toISOString();
+  const db = serviceClient();
+  if (db) {
+    const { count } = await db.from("password_resets").select("token_hash", { count: "exact", head: true }).eq("person_id", personId).gte("created_at", since);
+    return count ?? 0;
+  }
+  return ((await loadLocal()).password_resets ?? []).filter((r) => r.person_id === personId && r.created_at >= since).length;
+}
+
+/** A one-time reset token, valid for an hour. Only its hash is stored. */
+export async function createReset(personId: string): Promise<string> {
+  const token = randomBytes(24).toString("base64url");
+  const row = { token_hash: sha(token), person_id: personId, expires_at: new Date(Date.now() + RESET_MINUTES * 60e3).toISOString() };
+  const db = serviceClient();
+  if (db) must(await db.from("password_resets").insert(row));
+  else
+    await mutate((l) => {
+      (l.password_resets ??= []).push({ ...row, used_at: null, created_at: new Date().toISOString() });
+    });
+  return token;
+}
+
+/** Sets a new password if the token is valid and unused. Returns the person, or null. */
+export async function redeemReset(token: string, password: string): Promise<Person | null> {
+  if (!token || token.length > 100) return null;
+  const h = sha(token);
+  const now = new Date().toISOString();
+  const db = serviceClient();
+  if (db) {
+    const r = must(await db.from("password_resets").select("person_id, expires_at, used_at").eq("token_hash", h).maybeSingle()) as {
+      person_id: string;
+      expires_at: string;
+      used_at: string | null;
+    } | null;
+    if (!r || r.used_at || r.expires_at < now) return null;
+    // Mark used first, so the same link can't be raced twice.
+    const { data: claimed } = await db.from("password_resets").update({ used_at: now }).eq("token_hash", h).is("used_at", null).select("token_hash");
+    if (!claimed?.length) return null;
+    const { error } = await freshAuthClient()!.auth.admin.updateUserById(r.person_id, { password });
+    if (error) throw new Error(error.message);
+    await db.from("sessions").delete().eq("person_id", r.person_id); // sign out everywhere else
+    return must(await db.from("people").select("id, email, name").eq("id", r.person_id).maybeSingle()) as Person | null;
+  }
+  const id = await mutate((l) => {
+    const r = l.password_resets?.find((x) => x.token_hash === h);
+    if (!r || r.used_at || r.expires_at < now) return;
+    r.used_at = now;
+    const p = l.people?.find((x) => x.id === r.person_id);
+    if (!p) return;
+    p.password_hash = hashPassword(password);
+    l.sessions = (l.sessions ?? []).filter((s) => s.person_id !== p.id);
+    return p.id;
+  });
+  if (!id) return null;
+  const p = (await loadLocal()).people?.find((x) => x.id === id);
+  return p ? { id: p.id, email: p.email, name: p.name } : null;
+}
+
+// ---------- Email preferences ----------
+
+export async function remindersOn(personId: string): Promise<boolean> {
+  const db = serviceClient();
+  if (db) {
+    const { data } = await db.from("people").select("email_reminders").eq("id", personId).maybeSingle();
+    return (data as { email_reminders?: boolean } | null)?.email_reminders !== false;
+  }
+  return (await loadLocal()).people?.find((p) => p.id === personId)?.email_reminders !== false;
+}
+
+export async function setRemindersOn(personId: string, on: boolean) {
+  const db = serviceClient();
+  if (db) {
+    must(await db.from("people").update({ email_reminders: on }).eq("id", personId));
+    return;
+  }
+  await mutate((l) => {
+    const p = l.people?.find((x) => x.id === personId);
+    if (p) p.email_reminders = on;
+  });
+}
