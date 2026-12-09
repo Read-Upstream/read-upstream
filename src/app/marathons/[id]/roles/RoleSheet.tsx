@@ -1,6 +1,7 @@
 "use client";
 
-import { useEffect, useMemo, useState } from "react";
+import { useEffect, useMemo, useState, useSyncExternalStore } from "react";
+import { rosterKey } from "@/lib/marathon-event-types";
 import { type PublicChunk, type Reader, HARD, STEADY_WPM, assignRoles, fmtDuration } from "@/lib/marathons";
 
 const STRENGTH = [
@@ -37,6 +38,26 @@ export function RoleSheet({ id, title }: { id: string; title: string }) {
     };
   }, [id]);
 
+  // Readers sent over from a marathon invite's replies, saved on this device.
+  const fromInvite = useSyncExternalStore(
+    () => () => {},
+    () => {
+      try {
+        return localStorage.getItem(rosterKey(id));
+      } catch {
+        return null;
+      }
+    },
+    () => null,
+  );
+  const invited: Reader[] = useMemo(() => {
+    try {
+      return fromInvite ? (JSON.parse(fromInvite) as Reader[]) : [];
+    } catch {
+      return [];
+    }
+  }, [fromInvite]);
+
   const named = readers.filter((r) => r.name.trim());
   const sheet = useMemo(
     () => (made && chunks ? assignRoles(chunks, readers, turnWords) : []),
@@ -65,6 +86,14 @@ export function RoleSheet({ id, title }: { id: string; title: string }) {
           Add everyone who will read, and rate how strong a reader each one is. First names are enough. Nothing you type leaves this
           device.
         </p>
+        {invited.length > 0 && (
+          <p className="mt-3 rounded-md bg-paper p-3">
+            {invited.length} readers from your invite replies are ready.{" "}
+            <button type="button" className="font-semibold underline" onClick={() => { setReaders(invited.map((r) => ({ ...r }))); setMade(false); }}>
+              Use them
+            </button>
+          </p>
+        )}
         <ul className="mt-4 space-y-2">
           {readers.map((r, i) => (
             <li key={i} className="grid grid-cols-[1fr_9.5rem_auto] gap-2">
