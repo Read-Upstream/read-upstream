@@ -127,7 +127,7 @@ export async function replyToMarathon(_prev: ReplyState, form: FormData): Promis
   const adults = Math.max(0, Math.min(20, Number(form.get("adults")) || 0));
   const kids = form
     .getAll("kidName")
-    .map((n, i) => ({ name: clean(n, 40), strength: Math.max(1, Math.min(5, Number(form.getAll("kidStrength")[i]) || 3)) }))
+    .map((n) => ({ name: clean(n, 40), strength: 3 }))
     .filter((k) => k.name)
     .slice(0, 12);
   const dates: Record<string, Answer> = {};
