@@ -26,3 +26,7 @@ Newest first. One line per change that visitors can see, plus setup milestones.
 - Third book row "Books existing Read Upstream book clubs have read": The New Dark Ages and How the West Won (Provo) centred, then 41 Man Book Club (Bentonville) reads from 2023 to 2026, best-rated nearest the middle (src/data/club-reads.ts, from Micah's "Man Book Club" sheet). Covers looked up on Open Library at request time, cached for 30 days, streamed in with Suspense.
 - Illustrated lower-48 map (src/components/UsMap.tsx, us-atlas outline, engraved current lines, salmon pins) with the club list (Man Book Club first) and a start button at the bottom of tool 1.
 - Bentonville content needs Micah Roberts's approval before merge (ops/COMMON.md rule).
+
+## 2026-12-09 Homepage round 8 (traction + quote carousel)
+- Traction strip under hero: Man Book Club (Bentonville, AR) reading together since June 2018; 43 books recorded (CLUB_READS + CENTRE); 2 clubs, linking to the map (#clubs-map).
+- New Dark Ages block replaced by QuoteCarousel (cover left, quote right, dots/arrows, auto-advance until touched). Third quote verbatim from Marriott's essay: "The collapse of reading is driving declines in various measures of cognitive ability."

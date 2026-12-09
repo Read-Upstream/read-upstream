@@ -48,7 +48,7 @@ export function Planner({ m }: { m: Marathon }) {
       <section className="card p-5 print:hidden" aria-labelledby="plan-h">
         <h2 id="plan-h" className="text-heading">Plan your marathon</h2>
         <p className="mt-1 text-fg-muted">
-          Set your times and breaks. The &ldquo;done by&rdquo; times below stretch or squeeze to fit, ready to print for the wall.
+          Set your times and breaks. The done-by times stretch to fit.
         </p>
 
         {m.presets.length > 1 && (
@@ -115,7 +115,7 @@ export function Planner({ m }: { m: Marathon }) {
 
         <div className="mt-5">
           <p className="label">Breaks</p>
-          <p className="mb-2 text-sm text-fg-muted">Meals and activity breaks, placed after a chunk. Snacks don&rsquo;t need a break: keep a snack table open.</p>
+          <p className="mb-2 text-sm text-fg-muted">Meals and activities. Snacks stay out all day.</p>
           <ul className="space-y-2">
             {plan.breaks.map((b, i) => (
               <li key={i} className="grid grid-cols-[1fr_auto] gap-2 border-b border-line pb-2 sm:grid-cols-[10rem_1fr_6rem_auto] sm:border-0 sm:pb-0">
@@ -136,7 +136,7 @@ export function Planner({ m }: { m: Marathon }) {
                 />
                 <button
                   type="button"
-                  className="min-h-12 px-2 text-sm font-semibold underline"
+                  className="link min-h-12 px-2 text-sm"
                   onClick={() => set({ breaks: plan.breaks.filter((_, j) => j !== i) })}
                 >
                   Remove
@@ -225,11 +225,10 @@ export function Planner({ m }: { m: Marathon }) {
                 )}
                 {plan.mode === "fit" && v === "fast" && (
                   <>
-                    {" "}That&rsquo;s faster than most groups read aloud (about {TYPICAL_LOW} to {TYPICAL_HIGH}). Add time, trim breaks
-                    {two ? ", or move the overnight stop" : ""}, or time your readers to check.
+                    {" "}Faster than most groups read aloud ({TYPICAL_LOW} to {TYPICAL_HIGH}). Add time or trim breaks.
                   </>
                 )}
-                {plan.mode === "fit" && v === "slow" && <> That&rsquo;s an unhurried pace: you have room for a later start or longer breaks.</>}
+                {plan.mode === "fit" && v === "slow" && <> Unhurried: room for longer breaks.</>}
               </p>
             );
           })}
@@ -258,7 +257,7 @@ export function Planner({ m }: { m: Marathon }) {
                         <td className="py-2 pr-4 print:text-lg">
                           <span className="serif text-lg print:text-subheading">{r.chunk.label}</span>
                           {r.chunk.difficulty >= HARD && (
-                            <span className="badge ml-2">Strong readers</span>
+                            <span className="ml-2 badge">Strong readers</span>
                           )}
                         </td>
                       </tr>
@@ -309,8 +308,7 @@ function PaceTimer({ m, onUse }: { m: Marathon; onUse: (wpm: number) => void }) 
     <details className="mt-3 rounded-md border border-line p-3">
       <summary className="cursor-pointer font-semibold">Not sure of your pace? Time a chunk</summary>
       <p className="mt-2 text-sm text-fg-muted">
-        Read one chunk aloud with a few readers taking turns, at a practice night or the start of the event. Use a stopwatch here, or type
-        how long it took. Most groups read aloud at {TYPICAL_LOW} to {TYPICAL_HIGH} words a minute.
+        Read one chunk aloud with a few readers taking turns. Most groups manage {TYPICAL_LOW} to {TYPICAL_HIGH} words a minute.
       </p>
       <div className="mt-3 grid gap-3 sm:grid-cols-[1fr_auto] sm:items-end">
         <div>
@@ -358,7 +356,7 @@ function Replan({ m, plan, onChange }: { m: Marathon; plan: Plan; onChange: (r: 
     <details className="mt-5 rounded-md border border-line p-3" open={plan.replan !== null}>
       <summary className="cursor-pointer font-semibold">On the day: behind or ahead? Re-plan from here</summary>
       <p className="mt-2 text-sm text-fg-muted">
-        Tell it which chunk you&rsquo;re starting and when. It re-times the rest of the day from there and shows the pace you need.
+        Pick the chunk you&rsquo;re starting and the time. The rest of the day re-times from there.
       </p>
       <div className="mt-3 grid gap-3 sm:grid-cols-[1fr_9rem_auto_auto] sm:items-end">
         <div>
@@ -385,7 +383,7 @@ function Replan({ m, plan, onChange }: { m: Marathon; plan: Plan; onChange: (r: 
           Re-plan
         </button>
         {plan.replan && (
-          <button type="button" className="min-h-12 text-sm font-semibold underline" onClick={() => onChange(null)}>
+          <button type="button" className="link min-h-12 text-sm" onClick={() => onChange(null)}>
             Clear
           </button>
         )}

@@ -1,0 +1,64 @@
+{
+  "id": "christmas-carol",
+  "title": "A Christmas Carol",
+  "shelf": "Classics",
+  "tradition": "Charles Dickens",
+  "text": "christmas-carol",
+  "edition": "Word counts from the Project Gutenberg text. Any edition works.",
+  "about": "Five staves, four ghosts, one changed man. About three hours aloud: one December evening with cocoa.",
+  "finish": {
+    "passage": "The last paragraph of Stave V",
+    "note": "“God bless Us, Every One!” Let the youngest reader say the last line, then go around: who would you send a turkey to?"
+  },
+  "contributors": [],
+  "chunks": [
+    {
+      "from": "Stave 1",
+      "to": "Stave 1",
+      "difficulty": 3,
+      "setup": "Marley's ghost. Dickens's sentences are long; tell readers to take a breath at the commas and enjoy the jokes."
+    },
+    {
+      "from": "Stave 2",
+      "to": "Stave 2",
+      "difficulty": 2
+    },
+    {
+      "from": "Stave 3",
+      "to": "Stave 3",
+      "difficulty": 2,
+      "setup": "The longest stave: the Cratchits' Christmas dinner and Tiny Tim. Give it to a warm, expressive reader."
+    },
+    {
+      "from": "Stave 4",
+      "to": "Stave 4",
+      "difficulty": 3
+    },
+    {
+      "from": "Stave 5",
+      "to": "Stave 5",
+      "difficulty": 1
+    }
+  ],
+  "presets": [
+    {
+      "id": "evening",
+      "name": "One evening",
+      "days": [
+        {
+          "label": "Evening",
+          "start": "18:00",
+          "end": "21:30"
+        }
+      ],
+      "breaks": [
+        {
+          "after": 2,
+          "label": "Hot cocoa",
+          "minutes": 15
+        }
+      ],
+      "finishMinutes": 15
+    }
+  ]
+}

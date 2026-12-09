@@ -20,7 +20,7 @@ const TURNS = [
 
 const blank = (): Reader => ({ name: "", strength: 3 });
 
-export function RoleSheet({ id, title }: { id: string; title: string }) {
+export function RoleSheet({ id, title, unit }: { id: string; title: string; unit: "verse" | "paragraph" | "part" }) {
   const [chunks, setChunks] = useState<PublicChunk[] | null>(null);
   const [failed, setFailed] = useState(false);
   const [readers, setReaders] = useState<Reader[]>(() => [blank(), blank(), blank(), blank()]);
@@ -60,8 +60,8 @@ export function RoleSheet({ id, title }: { id: string; title: string }) {
 
   const named = readers.filter((r) => r.name.trim());
   const sheet = useMemo(
-    () => (made && chunks ? assignRoles(chunks, readers, turnWords) : []),
-    [made, chunks, readers, turnWords],
+    () => (made && chunks ? assignRoles(chunks, readers, turnWords, unit) : []),
+    [made, chunks, readers, turnWords, unit],
   );
 
   const totals = useMemo(() => {
@@ -111,7 +111,7 @@ export function RoleSheet({ id, title }: { id: string; title: string }) {
               </select>
               <button
                 type="button"
-                className="min-h-12 px-1 text-sm font-semibold underline"
+                className="link min-h-12 px-1 text-sm"
                 onClick={() => setReaders((xs) => (xs.length > 1 ? xs.filter((_, j) => j !== i) : [blank()]))}
               >
                 Remove
@@ -119,7 +119,7 @@ export function RoleSheet({ id, title }: { id: string; title: string }) {
             </li>
           ))}
         </ul>
-        <button type="button" className="mt-2 text-sm font-semibold underline" onClick={() => setReaders((xs) => [...xs, blank()])}>
+        <button type="button" className="link mt-2 text-sm" onClick={() => setReaders((xs) => [...xs, blank()])}>
           Add a reader
         </button>
 
@@ -130,7 +130,7 @@ export function RoleSheet({ id, title }: { id: string; title: string }) {
               <option key={v} value={v}>{l}</option>
             ))}
           </select>
-          <p className="mt-1 text-sm text-fg-muted">Turns end at a verse break and never cross into a new chapter.</p>
+          <p className="mt-1 text-sm text-fg-muted">{unit === "part" ? "Turns are rough lengths; pass the book on at the nearest paragraph." : `Turns end at a ${unit} break and never cross into a new chapter.`}</p>
         </div>
 
         {named.length > 0 && strong < 2 && (

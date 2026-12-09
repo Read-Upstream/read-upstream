@@ -12,7 +12,7 @@ const files = [];
     else if (/\.(tsx?|css)$/.test(f) && !p.endsWith("tokens.css")) files.push(p);
   }
 })("src");
-const SKIP = /src\/(lib|data)\//;
+const SKIP = /src\/(lib|data|design)\/|design-system/;
 
 const B = `(^|[\\s"'\`{:(])`; // class boundary (variants end in ":")
 const E = `(?=[\\s"'\`}/)]|$)`;
@@ -51,15 +51,21 @@ const rules = [
   [/text-xl sm:text-2xl/g, "text-heading"],
   cls("text-6xl", "text-display"),
   cls("text-5xl", "text-title"),
-  cls("text-4xl", "text-title"),
+  cls("text-4xl", "text-headline"),
   cls("text-3xl", "text-headline"),
   cls("text-2xl", "text-heading"),
   cls("text-xl", "text-subheading"),
+  // shared component classes
+  [/className="(?:text-fg )?font-semibold (?:text-fg )?underline"/g, 'className="link"'],
+  [/className="(text-sm|min-h-9|min-h-12|mt-3|mt-2 text-sm|min-h-12 text-sm|min-h-12 px-2 text-sm|min-h-12 px-1 text-sm) font-semibold underline(?: underline-offset-4)?"/g, 'className="link $1"'],
+  [/className="(mt-1 |mt-0\.5 )?(?:size-5|h-5 w-5) shrink-0 accent-fg"/g, (m, mt) => `className="check${mt ? " " + mt.trim() : ""}"`],
+  [/rounded-sm bg-accent\/30 px-1\.5 py-0\.5 (?:font-sans )?text-xs font-semibold(?: no-underline)?/g, "badge"],
   // radius and shadow
-  cls("rounded", "rounded-sm"),
+  // bare names only inside a class list (a neighbour class on one side), never a lone string or identifier
+  [/(?<=\s)rounded(?=[\s"'`])(?!\s*[=(:,;])|(?<=["'`])rounded(?=\s)/g, "rounded-sm"],
   cls("rounded-\\[2\\.6rem\\]", "rounded-device"),
   cls("rounded-\\[2rem\\]", "rounded-screen"),
-  cls("shadow", "shadow-md"),
+  [/(?<=\s)shadow(?=[\s"'`])(?!\s*[=(:,;])|(?<=["'`])shadow(?=\s)/g, "shadow-md"],
   [/shadow-\[0_24px_60px_-20px_rgba\(30,46,58,0\.45\)\]/g, "shadow-lg"],
 ];
 

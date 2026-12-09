@@ -1,0 +1,116 @@
+{
+  "id": "anxious-generation",
+  "title": "The Anxious Generation",
+  "shelf": "Kids today",
+  "tradition": "Jonathan Haidt",
+  "text": "anxious-generation",
+  "edition": "Still in copyright, so word counts are estimates from the published book. Bring your own copies; time your group on this page to tune the plan.",
+  "about": "Why phones and social media rewired childhood, and what families can do about it. A Friday night and Saturday for parents and teens, reading it together.",
+  "finish": {
+    "passage": "Your own words",
+    "note": "Go around twice: one thing that surprised you, then one change your family will make this month. Write the changes down and put them on the fridge."
+  },
+  "contributors": [],
+  "chunks": [
+    {
+      "from": "Introduction 1",
+      "to": "Chapter 1",
+      "difficulty": 2,
+      "label": "Introduction and Chapter 1",
+      "setup": "Start by asking everyone, teens included, how many hours a day they think they spend on a screen. Come back to the guesses at the end."
+    },
+    {
+      "from": "Chapter 2",
+      "to": "Chapter 2",
+      "difficulty": 3,
+      "label": "Chapter 2"
+    },
+    {
+      "from": "Chapter 3",
+      "to": "Chapter 3",
+      "difficulty": 2,
+      "label": "Chapter 3"
+    },
+    {
+      "from": "Chapter 4",
+      "to": "Chapter 4",
+      "difficulty": 3,
+      "label": "Chapter 4"
+    },
+    {
+      "from": "Chapter 5",
+      "to": "Chapter 5",
+      "difficulty": 4,
+      "label": "Chapter 5",
+      "setup": "The book's core argument about the harms of phone-based childhood. Lots of studies and numbers; strong readers."
+    },
+    {
+      "from": "Chapter 6",
+      "to": "Chapter 6",
+      "difficulty": 3,
+      "label": "Chapter 6"
+    },
+    {
+      "from": "Chapter 7",
+      "to": "Chapter 7",
+      "difficulty": 3,
+      "label": "Chapter 7"
+    },
+    {
+      "from": "Chapter 8",
+      "to": "Chapter 8",
+      "difficulty": 3,
+      "label": "Chapter 8"
+    },
+    {
+      "from": "Chapter 9",
+      "to": "Chapter 10",
+      "difficulty": 3,
+      "label": "Chapters 9–10"
+    },
+    {
+      "from": "Chapter 11",
+      "to": "Chapter 11",
+      "difficulty": 2,
+      "label": "Chapter 11"
+    },
+    {
+      "from": "Chapter 12",
+      "to": "Conclusion 1",
+      "difficulty": 2,
+      "label": "Chapter 12 and Conclusion",
+      "setup": "What parents can do now. Let a teen and a parent alternate turns."
+    }
+  ],
+  "presets": [
+    {
+      "id": "weekend",
+      "name": "Friday night and Saturday",
+      "days": [
+        {
+          "label": "Friday",
+          "start": "19:00",
+          "end": "21:30"
+        },
+        {
+          "label": "Saturday",
+          "start": "09:00",
+          "end": "16:30"
+        }
+      ],
+      "breaks": [
+        {
+          "after": 6,
+          "label": "Activity",
+          "minutes": 20
+        },
+        {
+          "after": 8,
+          "label": "Lunch",
+          "minutes": 45
+        }
+      ],
+      "finishMinutes": 30
+    }
+  ]
+}

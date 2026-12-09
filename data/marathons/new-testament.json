@@ -1,6 +1,7 @@
 {
   "id": "new-testament",
   "title": "The New Testament",
+  "shelf": "Scripture",
   "tradition": "Christian",
   "text": "kjv-new-testament",
   "edition": "Word counts from the King James Version. Any translation works; counts differ by a few percent.",

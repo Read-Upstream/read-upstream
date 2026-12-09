@@ -46,6 +46,7 @@ def build_one(mid):
     order = [(b["name"], i + 1) for b in books for i in range(len(b["chapters"]))]
     verses = {(b["name"], i + 1): ch for b in text["books"] for i, ch in enumerate(b["chapters"])}
     index = {k: n for n, k in enumerate(order)}
+    nchap = {b["name"]: len(b["chapters"]) for b in books}
     pos = 0
     chunks, public_chunks = [], []
     for n, c in enumerate(spec["chunks"], 1):
@@ -72,14 +73,16 @@ def build_one(mid):
         if c.get("setup"):
             out["setup"] = c["setup"]
         chunks.append(out)
-        public_chunks.append({**out, "chapters": [{"book": k[0], "chapter": k[1], "words": verses[k]} for k in chs]})
+        public_chunks.append({**out, "chapters": [{"book": k[0], "chapter": k[1], "words": verses[k], **({"single": True} if nchap[k[0]] == 1 else {})} for k in chs]})
     if pos != len(order):
         sys.exit(f"{mid}: chunks stop at {order[pos - 1][0]} {order[pos - 1][1]}; the text continues to {order[-1][0]} {order[-1][1]}. A marathon reads every chapter.")
     for p in spec.get("presets", []):
         for br in p.get("breaks", []):
             if not 1 <= br["after"] <= len(chunks):
                 sys.exit(f"{mid}: preset {p['id']}: break after chunk {br['after']} doesn't exist")
-    meta = {k: spec[k] for k in ("id", "title", "tradition", "about", "edition", "finish", "contributors", "presets") if k in spec}
+    meta = {k: spec[k] for k in ("id", "title", "shelf", "tradition", "about", "edition", "finish", "contributors", "presets") if k in spec}
+    meta["unit"] = text.get("unit", "verse")
+    meta["estimated"] = bool(text.get("estimated"))
     meta["textName"] = text["name"]
     meta["textSource"] = text["source"]
     meta["words"] = sum(c["words"] for c in chunks)

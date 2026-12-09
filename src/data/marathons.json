@@ -3,8 +3,9 @@
   {
    "id": "book-of-mormon",
    "title": "The Book of Mormon",
+   "shelf": "Scripture",
    "tradition": "Latter-day Saint",
-   "about": "Fifteen books, from Lehi's family leaving Jerusalem to Moroni's farewell. Long, varied and very finishable as a weekend lock-in: fast war chapters in Alma, slow poetry in the Isaiah chapters of 2 Nephi.",
+   "about": "Fifteen books, from Lehi leaving Jerusalem to Moroni's farewell: fast war chapters, slow Isaiah poetry. A weekend lock-in.",
    "edition": "Word counts from the 1981 text. Any edition works; counts differ by a few percent.",
    "finish": {
     "passage": "Moroni 10:3–5",
@@ -68,6 +69,8 @@
      "finishMinutes": 30
     }
    ],
+   "unit": "verse",
+   "estimated": false,
    "textName": "The Book of Mormon",
    "textSource": "https://github.com/bcbooks/scriptures-json",
    "words": 266938,
@@ -90,7 +93,7 @@
      "words": 15335,
      "verses": 353,
      "difficulty": 3,
-     "setup": "Chapters 20 and 21 quote Isaiah 48 and 49. Tell listeners Nephi is reading his favorite prophet to his brothers: the poems are about a scattered family being gathered home."
+     "setup": "Chapters 20 and 21 quote Isaiah: poems about a scattered family gathered home."
     },
     {
      "n": 3,
@@ -100,7 +103,7 @@
      "words": 12418,
      "verses": 297,
      "difficulty": 3,
-     "setup": "Lehi's last words to his sons (chapters 1 to 4), then Jacob's sermon, which quotes Isaiah 50 and 51. Ask listeners to catch one line about choice in chapter 2."
+     "setup": "Lehi's last words to his sons, then Jacob's sermon. Listen for one line about choice in chapter 2."
     },
     {
      "n": 4,
@@ -110,7 +113,7 @@
      "words": 7532,
      "verses": 275,
      "difficulty": 5,
-     "setup": "Thirteen chapters of Isaiah, quoted whole. It's Hebrew poetry: images of a proud world brought low and a remnant restored. Listen for pictures rather than every sentence; chapter 22 is a short song of thanks."
+     "setup": "Thirteen chapters of Isaiah: Hebrew poetry. Listen for pictures, not every sentence."
     },
     {
      "n": 5,
@@ -120,7 +123,7 @@
      "words": 9441,
      "verses": 207,
      "difficulty": 3,
-     "setup": "Nephi explains Isaiah in plain words, then gives his own closing testimony. A good moment to tell the group the hardest stretch of the first night is behind them."
+     "setup": "Nephi explains Isaiah plainly. Tell the group the hardest stretch of the night is behind them."
     },
     {
      "n": 6,
@@ -139,7 +142,7 @@
      "words": 5508,
      "verses": 117,
      "difficulty": 5,
-     "setup": "Jacob 5 is one long allegory: a master and his servant tend an olive vineyard over generations, grafting wild branches into tame trees. Keep track of the tame tree, the wild branches, and how often the master says it grieves him to lose the tree."
+     "setup": "One long allegory of an olive vineyard tended over generations. Track the tame tree and the wild branches."
     },
     {
      "n": 8,
@@ -158,7 +161,7 @@
      "words": 11133,
      "verses": 233,
      "difficulty": 4,
-     "setup": "King Benjamin's address (chapters 2 to 5): an old king speaks from a tower to his whole people, who pitch their tents facing him. Ask listeners to notice what he asks of them and how they answer."
+     "setup": "King Benjamin speaks from a tower to his whole people (chapters 2 to 5). Notice what he asks and how they answer."
     },
     {
      "n": 10,
@@ -168,7 +171,7 @@
      "words": 9597,
      "verses": 269,
      "difficulty": 3,
-     "setup": "Abinadi before King Noah. Chapter 14 quotes Isaiah 53, the suffering servant: slow down there."
+     "setup": "Abinadi before King Noah. Slow down for chapter 14, Isaiah's suffering servant."
     },
     {
      "n": 11,
@@ -214,7 +217,7 @@
      "words": 14188,
      "verses": 344,
      "difficulty": 4,
-     "setup": "Alma's sermons and his counsel to his three sons: faith as a seed (32), his own conversion (36) and justice and mercy (40 to 42). Dense, but personal; these are a father's words to his boys."
+     "setup": "Alma's sermons and his counsel to his three sons: dense, but a father talking to his boys."
     },
     {
      "n": 16,
@@ -224,7 +227,7 @@
      "words": 15311,
      "verses": 351,
      "difficulty": 1,
-     "setup": "The war chapters start here. Fast, vivid and a good stretch for newer readers."
+     "setup": "The war chapters: fast and vivid. Good turns for newer readers."
     },
     {
      "n": 17,
@@ -243,7 +246,7 @@
      "words": 20379,
      "verses": 497,
      "difficulty": 3,
-     "setup": "Samuel the Lamanite preaches from the city wall in chapters 13 to 15. Long, but the sixteen chapters move quickly."
+     "setup": "Samuel the Lamanite preaches from the city wall in chapters 13 to 15."
     },
     {
      "n": 19,
@@ -262,7 +265,7 @@
      "words": 10810,
      "verses": 340,
      "difficulty": 4,
-     "setup": "Christ's visit and his sermon at the temple, which parallels the Sermon on the Mount (Matthew 5 to 7). Many groups slow down and let the strongest readers carry chapters 11 to 18."
+     "setup": "Christ's visit and temple sermon, which parallels the Sermon on the Mount. Strongest readers."
     },
     {
      "n": 21,
@@ -272,7 +275,7 @@
      "words": 8872,
      "verses": 238,
      "difficulty": 3,
-     "setup": "Chapter 22 quotes Isaiah 54 and chapters 24 and 25 quote Malachi. 4 Nephi is one short chapter covering two hundred peaceful years."
+     "setup": "Isaiah 54 and Malachi are quoted. 4 Nephi covers two hundred peaceful years in one chapter."
     },
     {
      "n": 22,
@@ -306,6 +309,7 @@
   {
    "id": "four-gospels",
    "title": "The Four Gospels",
+   "shelf": "Scripture",
    "tradition": "Christian",
    "about": "Matthew, Mark, Luke and John, read straight through: the life of Jesus told four times by four witnesses. About nine hours of reading, so it fits one long day.",
    "edition": "Word counts from the King James Version. Any translation works; counts differ by a few percent.",
@@ -380,6 +384,8 @@
      "finishMinutes": 30
     }
    ],
+   "unit": "verse",
+   "estimated": false,
    "textName": "New Testament (King James Version)",
    "textSource": "https://github.com/thiagobodruk/bible",
    "words": 84180,
@@ -594,6 +600,7 @@
   {
    "id": "new-testament",
    "title": "The New Testament",
+   "shelf": "Scripture",
    "tradition": "Christian",
    "about": "All twenty-seven books, from Matthew to Revelation: four Gospels, the story of the first churches, twenty-one letters and a closing vision. About nineteen hours of reading, so it's a weekend lock-in.",
    "edition": "Word counts from the King James Version. Any translation works; counts differ by a few percent.",
@@ -659,6 +666,8 @@
      "finishMinutes": 30
     }
    ],
+   "unit": "verse",
+   "estimated": false,
    "textName": "New Testament (King James Version)",
    "textSource": "https://github.com/thiagobodruk/bible",
    "words": 180965,
@@ -1029,6 +1038,1113 @@
      "verses": 210,
      "difficulty": 4,
      "setup": "The last stretch of the weekend. It ends with a new heaven and a new earth; save energy for a strong final reader."
+    }
+   ]
+  },
+  {
+   "id": "genesis",
+   "title": "Genesis",
+   "shelf": "Scripture",
+   "tradition": "Jewish and Christian",
+   "about": "Creation, Noah, Abraham, Jacob and Joseph: the Bible's great family saga, mostly story. About four hours aloud, so it fits one day, even with young kids.",
+   "edition": "Word counts from the King James Version. Any translation works.",
+   "finish": {
+    "passage": "Genesis 50:19–21",
+    "note": "Joseph forgives his brothers: “ye thought evil against me; but God meant it unto good.” Read it slowly, then go around: which story will you tell someone this week?"
+   },
+   "contributors": [],
+   "presets": [
+    {
+     "id": "day",
+     "name": "One day",
+     "days": [
+      {
+       "label": "Saturday",
+       "start": "09:30",
+       "end": "15:30"
+      }
+     ],
+     "breaks": [
+      {
+       "after": 3,
+       "label": "Activity",
+       "minutes": 20
+      },
+      {
+       "after": 5,
+       "label": "Lunch",
+       "minutes": 45
+      }
+     ],
+     "finishMinutes": 20
+    }
+   ],
+   "unit": "verse",
+   "estimated": false,
+   "textName": "Old Testament (King James Version)",
+   "textSource": "https://github.com/thiagobodruk/bible",
+   "words": 38373,
+   "chapters": 50,
+   "chunks": [
+    {
+     "n": 1,
+     "label": "Genesis 1–5",
+     "from": "Genesis 1",
+     "to": "Genesis 5",
+     "words": 3267,
+     "verses": 138,
+     "difficulty": 2,
+     "setup": "Two creation accounts, then Eden and Cain and Abel. Chapter 5 is a genealogy: read the names steadily, it goes fast."
+    },
+    {
+     "n": 2,
+     "label": "Genesis 6–11",
+     "from": "Genesis 6",
+     "to": "Genesis 11",
+     "words": 3516,
+     "verses": 161,
+     "difficulty": 2
+    },
+    {
+     "n": 3,
+     "label": "Genesis 12–20",
+     "from": "Genesis 12",
+     "to": "Genesis 20",
+     "words": 5660,
+     "verses": 215,
+     "difficulty": 3
+    },
+    {
+     "n": 4,
+     "label": "Genesis 21–25",
+     "from": "Genesis 21",
+     "to": "Genesis 25",
+     "words": 4486,
+     "verses": 179,
+     "difficulty": 2
+    },
+    {
+     "n": 5,
+     "label": "Genesis 26–31",
+     "from": "Genesis 26",
+     "to": "Genesis 31",
+     "words": 6054,
+     "verses": 236,
+     "difficulty": 2
+    },
+    {
+     "n": 6,
+     "label": "Genesis 32–36",
+     "from": "Genesis 32",
+     "to": "Genesis 36",
+     "words": 3607,
+     "verses": 155,
+     "difficulty": 3,
+     "setup": "Jacob wrestles the angel and meets Esau. Chapter 36 is a long list of Esau's descendants: steady readers."
+    },
+    {
+     "n": 7,
+     "label": "Genesis 37–41",
+     "from": "Genesis 37",
+     "to": "Genesis 41",
+     "words": 4429,
+     "verses": 169,
+     "difficulty": 1,
+     "setup": "Joseph's story starts here and runs to the end. Fast and gripping: good turns for younger readers."
+    },
+    {
+     "n": 8,
+     "label": "Genesis 42–45",
+     "from": "Genesis 42",
+     "to": "Genesis 45",
+     "words": 3526,
+     "verses": 134,
+     "difficulty": 1
+    },
+    {
+     "n": 9,
+     "label": "Genesis 46–50",
+     "from": "Genesis 46",
+     "to": "Genesis 50",
+     "words": 3828,
+     "verses": 146,
+     "difficulty": 2
+    }
+   ]
+  },
+  {
+   "id": "doctrine-and-covenants",
+   "title": "The Doctrine and Covenants",
+   "shelf": "Scripture",
+   "tradition": "Latter-day Saint",
+   "about": "The revelations of the Restoration, in roughly the order they came. Shorter than the Book of Mormon: a Friday night and a Saturday.",
+   "edition": "Word counts from sections 1 to 138. The Official Declarations are short; add them at the end if you like.",
+   "finish": {
+    "passage": "D&C 76:22–24",
+    "note": "Read Joseph Smith and Sidney Rigdon's testimony of the Savior together, then invite favorite verses and brief testimonies."
+   },
+   "contributors": [],
+   "presets": [
+    {
+     "id": "weekend",
+     "name": "Friday night and Saturday",
+     "days": [
+      {
+       "label": "Friday",
+       "start": "18:00",
+       "end": "22:00"
+      },
+      {
+       "label": "Saturday",
+       "start": "08:00",
+       "end": "18:00"
+      }
+     ],
+     "breaks": [
+      {
+       "after": 3,
+       "label": "Stretch",
+       "minutes": 15
+      },
+      {
+       "after": 8,
+       "label": "Activity",
+       "minutes": 30
+      },
+      {
+       "after": 11,
+       "label": "Lunch",
+       "minutes": 45
+      },
+      {
+       "after": 14,
+       "label": "Activity",
+       "minutes": 30
+      }
+     ],
+     "finishMinutes": 30
+    }
+   ],
+   "unit": "verse",
+   "estimated": false,
+   "textName": "The Doctrine and Covenants",
+   "textSource": "https://github.com/bcbooks/scriptures-json",
+   "words": 111930,
+   "chapters": 138,
+   "chunks": [
+    {
+     "n": 1,
+     "label": "D&C 1–10",
+     "from": "D&C 1",
+     "to": "D&C 10",
+     "words": 7095,
+     "verses": 245,
+     "difficulty": 3
+    },
+    {
+     "n": 2,
+     "label": "D&C 11–20",
+     "from": "D&C 11",
+     "to": "D&C 20",
+     "words": 6479,
+     "verses": 244,
+     "difficulty": 3
+    },
+    {
+     "n": 3,
+     "label": "D&C 21–32",
+     "from": "D&C 21",
+     "to": "D&C 32",
+     "words": 5582,
+     "verses": 173,
+     "difficulty": 3
+    },
+    {
+     "n": 4,
+     "label": "D&C 33–42",
+     "from": "D&C 33",
+     "to": "D&C 42",
+     "words": 7005,
+     "verses": 243,
+     "difficulty": 3
+    },
+    {
+     "n": 5,
+     "label": "D&C 43–50",
+     "from": "D&C 43",
+     "to": "D&C 50",
+     "words": 6644,
+     "verses": 233,
+     "difficulty": 3
+    },
+    {
+     "n": 6,
+     "label": "D&C 51–59",
+     "from": "D&C 51",
+     "to": "D&C 59",
+     "words": 5967,
+     "verses": 212,
+     "difficulty": 3
+    },
+    {
+     "n": 7,
+     "label": "D&C 60–66",
+     "from": "D&C 60",
+     "to": "D&C 66",
+     "words": 5529,
+     "verses": 193,
+     "difficulty": 3
+    },
+    {
+     "n": 8,
+     "label": "D&C 67–75",
+     "from": "D&C 67",
+     "to": "D&C 75",
+     "words": 4453,
+     "verses": 161,
+     "difficulty": 3
+    },
+    {
+     "n": 9,
+     "label": "D&C 76–84",
+     "from": "D&C 76",
+     "to": "D&C 84",
+     "words": 9103,
+     "verses": 322,
+     "difficulty": 4,
+     "setup": "The Vision (section 76): three degrees of glory. Long and visionary; give it to strong, steady readers."
+    },
+    {
+     "n": 10,
+     "label": "D&C 85–88",
+     "from": "D&C 85",
+     "to": "D&C 88",
+     "words": 5528,
+     "verses": 172,
+     "difficulty": 4,
+     "setup": "Section 88, the “olive leaf”, is one of the longest and densest sections. Strong readers."
+    },
+    {
+     "n": 11,
+     "label": "D&C 89–98",
+     "from": "D&C 89",
+     "to": "D&C 98",
+     "words": 6632,
+     "verses": 238,
+     "difficulty": 3,
+     "setup": "Section 89 is the Word of Wisdom, a good turn for a younger reader."
+    },
+    {
+     "n": 12,
+     "label": "D&C 99–103",
+     "from": "D&C 99",
+     "to": "D&C 103",
+     "words": 5806,
+     "verses": 200,
+     "difficulty": 3
+    },
+    {
+     "n": 13,
+     "label": "D&C 104–107",
+     "from": "D&C 104",
+     "to": "D&C 107",
+     "words": 6967,
+     "verses": 235,
+     "difficulty": 3
+    },
+    {
+     "n": 14,
+     "label": "D&C 108–115",
+     "from": "D&C 108",
+     "to": "D&C 115",
+     "words": 5519,
+     "verses": 180,
+     "difficulty": 3
+    },
+    {
+     "n": 15,
+     "label": "D&C 116–121",
+     "from": "D&C 116",
+     "to": "D&C 121",
+     "words": 2372,
+     "verses": 77,
+     "difficulty": 3,
+     "setup": "Sections 121 to 123 were written from Liberty Jail. Slow down for 121."
+    },
+    {
+     "n": 16,
+     "label": "D&C 122–132",
+     "from": "D&C 122",
+     "to": "D&C 132",
+     "words": 14239,
+     "verses": 321,
+     "difficulty": 3
+    },
+    {
+     "n": 17,
+     "label": "D&C 133–138",
+     "from": "D&C 133",
+     "to": "D&C 138",
+     "words": 7010,
+     "verses": 205,
+     "difficulty": 3,
+     "setup": "Ends with section 138, Joseph F. Smith's vision of the redemption of the dead. Save a strong reader for it."
+    }
+   ]
+  },
+  {
+   "id": "christmas-carol",
+   "title": "A Christmas Carol",
+   "shelf": "Classics",
+   "tradition": "Charles Dickens",
+   "about": "Five staves, four ghosts, one changed man. About three hours aloud: one December evening with cocoa.",
+   "edition": "Word counts from the Project Gutenberg text. Any edition works.",
+   "finish": {
+    "passage": "The last paragraph of Stave V",
+    "note": "“God bless Us, Every One!” Let the youngest reader say the last line, then go around: who would you send a turkey to?"
+   },
+   "contributors": [],
+   "presets": [
+    {
+     "id": "evening",
+     "name": "One evening",
+     "days": [
+      {
+       "label": "Evening",
+       "start": "18:00",
+       "end": "21:30"
+      }
+     ],
+     "breaks": [
+      {
+       "after": 2,
+       "label": "Hot cocoa",
+       "minutes": 15
+      }
+     ],
+     "finishMinutes": 15
+    }
+   ],
+   "unit": "paragraph",
+   "estimated": false,
+   "textName": "A Christmas Carol (Project Gutenberg 46)",
+   "textSource": "https://www.gutenberg.org/ebooks/46",
+   "words": 28402,
+   "chapters": 5,
+   "chunks": [
+    {
+     "n": 1,
+     "label": "Stave 1",
+     "from": "Stave 1",
+     "to": "Stave 1",
+     "words": 6414,
+     "verses": 173,
+     "difficulty": 3,
+     "setup": "Marley's ghost. Dickens's sentences are long; tell readers to take a breath at the commas and enjoy the jokes."
+    },
+    {
+     "n": 2,
+     "label": "Stave 2",
+     "from": "Stave 2",
+     "to": "Stave 2",
+     "words": 6149,
+     "verses": 151,
+     "difficulty": 2
+    },
+    {
+     "n": 3,
+     "label": "Stave 3",
+     "from": "Stave 3",
+     "to": "Stave 3",
+     "words": 8199,
+     "verses": 148,
+     "difficulty": 2,
+     "setup": "The longest stave: the Cratchits' Christmas dinner and Tiny Tim. Give it to a warm, expressive reader."
+    },
+    {
+     "n": 4,
+     "label": "Stave 4",
+     "from": "Stave 4",
+     "to": "Stave 4",
+     "words": 5348,
+     "verses": 166,
+     "difficulty": 3
+    },
+    {
+     "n": 5,
+     "label": "Stave 5",
+     "from": "Stave 5",
+     "to": "Stave 5",
+     "words": 2292,
+     "verses": 71,
+     "difficulty": 1
+    }
+   ]
+  },
+  {
+   "id": "treasure-island",
+   "title": "Treasure Island",
+   "shelf": "Classics",
+   "tradition": "Robert Louis Stevenson",
+   "about": "Pirates, a map and Long John Silver, told by a boy. About seven hours aloud: one great Saturday.",
+   "edition": "Word counts from the Project Gutenberg text. Any edition works.",
+   "finish": {
+    "passage": "The last two paragraphs",
+    "note": "Jim's last words about the island and “Pieces of eight!” Then go around: was Long John Silver a villain?"
+   },
+   "contributors": [],
+   "presets": [
+    {
+     "id": "day",
+     "name": "One day",
+     "days": [
+      {
+       "label": "Saturday",
+       "start": "08:30",
+       "end": "17:30"
+      }
+     ],
+     "breaks": [
+      {
+       "after": 3,
+       "label": "Activity",
+       "minutes": 20
+      },
+      {
+       "after": 6,
+       "label": "Lunch",
+       "minutes": 45
+      },
+      {
+       "after": 9,
+       "label": "Activity",
+       "minutes": 20
+      }
+     ],
+     "finishMinutes": 20
+    }
+   ],
+   "unit": "paragraph",
+   "estimated": false,
+   "textName": "Treasure Island (Project Gutenberg 120)",
+   "textSource": "https://www.gutenberg.org/ebooks/120",
+   "words": 67838,
+   "chapters": 34,
+   "chunks": [
+    {
+     "n": 1,
+     "label": "Chapters 1–3 · The Old Buccaneer",
+     "from": "Chapter 1",
+     "to": "Chapter 3",
+     "words": 6612,
+     "verses": 113,
+     "difficulty": 2
+    },
+    {
+     "n": 2,
+     "label": "Chapters 4–6 · The Old Buccaneer",
+     "from": "Chapter 4",
+     "to": "Chapter 6",
+     "words": 5946,
+     "verses": 128,
+     "difficulty": 2
+    },
+    {
+     "n": 3,
+     "label": "Chapters 7–9 · The Sea-Cook",
+     "from": "Chapter 7",
+     "to": "Chapter 9",
+     "words": 5304,
+     "verses": 142,
+     "difficulty": 2
+    },
+    {
+     "n": 4,
+     "label": "Chapters 10–12 · The Sea-Cook",
+     "from": "Chapter 10",
+     "to": "Chapter 12",
+     "words": 5845,
+     "verses": 121,
+     "difficulty": 2
+    },
+    {
+     "n": 5,
+     "label": "Chapters 13–15 · My Shore Adventure",
+     "from": "Chapter 13",
+     "to": "Chapter 15",
+     "words": 5935,
+     "verses": 121,
+     "difficulty": 2
+    },
+    {
+     "n": 6,
+     "label": "Chapters 16–18 · The Stockade",
+     "from": "Chapter 16",
+     "to": "Chapter 18",
+     "words": 4603,
+     "verses": 123,
+     "difficulty": 3,
+     "setup": "Chapters 16 to 18 are told by Dr. Livesey, not Jim. Tell listeners the narrator changes."
+    },
+    {
+     "n": 7,
+     "label": "Chapters 19–21 · The Stockade",
+     "from": "Chapter 19",
+     "to": "Chapter 21",
+     "words": 5904,
+     "verses": 145,
+     "difficulty": 2
+    },
+    {
+     "n": 8,
+     "label": "Chapters 22–24 · My Sea Adventure",
+     "from": "Chapter 22",
+     "to": "Chapter 24",
+     "words": 5638,
+     "verses": 90,
+     "difficulty": 2
+    },
+    {
+     "n": 9,
+     "label": "Chapters 25–27 · My Sea Adventure",
+     "from": "Chapter 25",
+     "to": "Chapter 27",
+     "words": 6805,
+     "verses": 117,
+     "difficulty": 2
+    },
+    {
+     "n": 10,
+     "label": "Chapters 28–30 · Captain Silver",
+     "from": "Chapter 28",
+     "to": "Chapter 30",
+     "words": 7149,
+     "verses": 154,
+     "difficulty": 2
+    },
+    {
+     "n": 11,
+     "label": "Chapters 31–34 · Captain Silver",
+     "from": "Chapter 31",
+     "to": "Chapter 34",
+     "words": 8097,
+     "verses": 161,
+     "difficulty": 2
+    }
+   ]
+  },
+  {
+   "id": "the-hobbit",
+   "title": "The Hobbit",
+   "shelf": "Classics",
+   "tradition": "J. R. R. Tolkien",
+   "about": "Bilbo, thirteen dwarves, a wizard and a dragon. About ten hours aloud: one long day or a Friday night and Saturday.",
+   "edition": "Still in copyright, so word counts are estimates from the published book. Bring your own copies; time your group on this page to tune the plan.",
+   "finish": {
+    "passage": "The last lines of the book",
+    "note": "Gandalf reminds Bilbo he's “only quite a little fellow in a wide world after all.” Then go around: what's your Lonely Mountain?"
+   },
+   "contributors": [],
+   "presets": [
+    {
+     "id": "day",
+     "name": "One long day",
+     "days": [
+      {
+       "label": "Saturday",
+       "start": "08:00",
+       "end": "20:30"
+      }
+     ],
+     "breaks": [
+      {
+       "after": 3,
+       "label": "Activity",
+       "minutes": 20
+      },
+      {
+       "after": 5,
+       "label": "Lunch",
+       "minutes": 45
+      },
+      {
+       "after": 8,
+       "label": "Activity",
+       "minutes": 20
+      },
+      {
+       "after": 10,
+       "label": "Dinner",
+       "minutes": 40
+      }
+     ],
+     "finishMinutes": 20
+    },
+    {
+     "id": "weekend",
+     "name": "Friday night and Saturday",
+     "days": [
+      {
+       "label": "Friday",
+       "start": "18:00",
+       "end": "21:30"
+      },
+      {
+       "label": "Saturday",
+       "start": "09:00",
+       "end": "17:00"
+      }
+     ],
+     "breaks": [
+      {
+       "after": 6,
+       "label": "Activity",
+       "minutes": 20
+      },
+      {
+       "after": 8,
+       "label": "Lunch",
+       "minutes": 45
+      }
+     ],
+     "finishMinutes": 20
+    }
+   ],
+   "unit": "part",
+   "estimated": true,
+   "textName": "The Hobbit (estimated word counts)",
+   "textSource": "Estimated from the published book; no text is stored",
+   "words": 95000,
+   "chapters": 19,
+   "chunks": [
+    {
+     "n": 1,
+     "label": "Chapter 1",
+     "from": "Chapter 1",
+     "to": "Chapter 1",
+     "words": 8700,
+     "verses": 58,
+     "difficulty": 2,
+     "setup": "An Unexpected Party is the longest chapter. Let the dwarves' song be sung or read with gusto."
+    },
+    {
+     "n": 2,
+     "label": "Chapters 2–3",
+     "from": "Chapter 2",
+     "to": "Chapter 3",
+     "words": 8600,
+     "verses": 58,
+     "difficulty": 2
+    },
+    {
+     "n": 3,
+     "label": "Chapters 4–5",
+     "from": "Chapter 4",
+     "to": "Chapter 5",
+     "words": 10900,
+     "verses": 73,
+     "difficulty": 2
+    },
+    {
+     "n": 4,
+     "label": "Chapter 6",
+     "from": "Chapter 6",
+     "to": "Chapter 6",
+     "words": 6700,
+     "verses": 45,
+     "difficulty": 2
+    },
+    {
+     "n": 5,
+     "label": "Chapter 7",
+     "from": "Chapter 7",
+     "to": "Chapter 7",
+     "words": 8600,
+     "verses": 58,
+     "difficulty": 2
+    },
+    {
+     "n": 6,
+     "label": "Chapter 8",
+     "from": "Chapter 8",
+     "to": "Chapter 8",
+     "words": 7600,
+     "verses": 51,
+     "difficulty": 2,
+     "setup": "Flies and Spiders: the scariest stretch for young kids. A good one for a steady older reader."
+    },
+    {
+     "n": 7,
+     "label": "Chapters 9–10",
+     "from": "Chapter 9",
+     "to": "Chapter 10",
+     "words": 9000,
+     "verses": 60,
+     "difficulty": 2
+    },
+    {
+     "n": 8,
+     "label": "Chapters 11–12",
+     "from": "Chapter 11",
+     "to": "Chapter 12",
+     "words": 9000,
+     "verses": 60,
+     "difficulty": 2
+    },
+    {
+     "n": 9,
+     "label": "Chapters 13–14",
+     "from": "Chapter 13",
+     "to": "Chapter 14",
+     "words": 7800,
+     "verses": 52,
+     "difficulty": 2
+    },
+    {
+     "n": 10,
+     "label": "Chapters 15–16",
+     "from": "Chapter 15",
+     "to": "Chapter 16",
+     "words": 7100,
+     "verses": 48,
+     "difficulty": 2
+    },
+    {
+     "n": 11,
+     "label": "Chapters 17–19",
+     "from": "Chapter 17",
+     "to": "Chapter 19",
+     "words": 11000,
+     "verses": 74,
+     "difficulty": 2,
+     "setup": "The Battle of Five Armies, then home. Save energy for the last chapter."
+    }
+   ]
+  },
+  {
+   "id": "odyssey",
+   "title": "The Odyssey",
+   "shelf": "Classics",
+   "tradition": "Homer",
+   "about": "The first great adventure story: a man trying to get home, a son looking for him, a wife holding out. About fourteen hours aloud: a weekend lock-in.",
+   "edition": "Word counts from the Butcher and Lang prose translation (Project Gutenberg). Any translation works; Fagles, Lattimore and Wilson run longer or shorter.",
+   "finish": {
+    "passage": "The last paragraph of Book XXIV",
+    "note": "Athena makes peace in Ithaca. Then go around: which island would you have stayed on, and why did Odysseus keep going?"
+   },
+   "contributors": [],
+   "presets": [
+    {
+     "id": "weekend",
+     "name": "Weekend lock-in",
+     "days": [
+      {
+       "label": "Friday",
+       "start": "17:00",
+       "end": "22:00"
+      },
+      {
+       "label": "Saturday",
+       "start": "07:30",
+       "end": "19:30"
+      }
+     ],
+     "breaks": [
+      {
+       "after": 2,
+       "label": "Dinner",
+       "minutes": 30
+      },
+      {
+       "after": 6,
+       "label": "Speed hike",
+       "minutes": 30
+      },
+      {
+       "after": 8,
+       "label": "Lunch",
+       "minutes": 45
+      },
+      {
+       "after": 10,
+       "label": "Activity",
+       "minutes": 30
+      }
+     ],
+     "finishMinutes": 30
+    }
+   ],
+   "unit": "paragraph",
+   "estimated": false,
+   "textName": "The Odyssey, Butcher and Lang translation (Project Gutenberg 1728)",
+   "textSource": "https://www.gutenberg.org/ebooks/1728",
+   "words": 136273,
+   "chapters": 24,
+   "chunks": [
+    {
+     "n": 1,
+     "label": "Books 1–2 · Telemachus looks for his father",
+     "from": "Book 1",
+     "to": "Book 2",
+     "words": 9974,
+     "verses": 80,
+     "difficulty": 3,
+     "setup": "The story starts at home, years after Troy, with Odysseus missing. Homer names everyone by their father (“son of Laertes”): it's a title, not a new person."
+    },
+    {
+     "n": 2,
+     "label": "Books 3–4 · Pylos and Sparta",
+     "from": "Book 3",
+     "to": "Book 4",
+     "words": 15138,
+     "verses": 130,
+     "difficulty": 3
+    },
+    {
+     "n": 3,
+     "label": "Books 5–6 · Calypso and Nausicaa",
+     "from": "Book 5",
+     "to": "Book 6",
+     "words": 9372,
+     "verses": 66,
+     "difficulty": 2
+    },
+    {
+     "n": 4,
+     "label": "Books 7–8 · Among the Phaeacians",
+     "from": "Book 7",
+     "to": "Book 8",
+     "words": 10279,
+     "verses": 90,
+     "difficulty": 3
+    },
+    {
+     "n": 5,
+     "label": "Books 9–10 · The Cyclops and Circe",
+     "from": "Book 9",
+     "to": "Book 10",
+     "words": 13063,
+     "verses": 117,
+     "difficulty": 1,
+     "setup": "Odysseus tells his own adventures: the Cyclops, the winds, Circe. The most famous stretch; let newer readers have big turns."
+    },
+    {
+     "n": 6,
+     "label": "Books 11–12 · The dead, the Sirens, Scylla",
+     "from": "Book 11",
+     "to": "Book 12",
+     "words": 12120,
+     "verses": 110,
+     "difficulty": 2
+    },
+    {
+     "n": 7,
+     "label": "Books 13–14 · Home to Ithaca, in disguise",
+     "from": "Book 13",
+     "to": "Book 14",
+     "words": 11075,
+     "verses": 82,
+     "difficulty": 3
+    },
+    {
+     "n": 8,
+     "label": "Books 15–16 · Father and son",
+     "from": "Book 15",
+     "to": "Book 16",
+     "words": 11570,
+     "verses": 126,
+     "difficulty": 2
+    },
+    {
+     "n": 9,
+     "label": "Books 17–18 · The beggar in his own hall",
+     "from": "Book 17",
+     "to": "Book 18",
+     "words": 11575,
+     "verses": 152,
+     "difficulty": 2
+    },
+    {
+     "n": 10,
+     "label": "Books 19–20 · Penelope and the scar",
+     "from": "Book 19",
+     "to": "Book 20",
+     "words": 11260,
+     "verses": 121,
+     "difficulty": 3
+    },
+    {
+     "n": 11,
+     "label": "Books 21–22 · The bow",
+     "from": "Book 21",
+     "to": "Book 22",
+     "words": 10452,
+     "verses": 123,
+     "difficulty": 1,
+     "setup": "The contest of the bow and the battle in the hall. Fast and loud."
+    },
+    {
+     "n": 12,
+     "label": "Books 23–24 · Reunion",
+     "from": "Book 23",
+     "to": "Book 24",
+     "words": 10395,
+     "verses": 101,
+     "difficulty": 3
+    }
+   ]
+  },
+  {
+   "id": "anxious-generation",
+   "title": "The Anxious Generation",
+   "shelf": "Kids today",
+   "tradition": "Jonathan Haidt",
+   "about": "Why phones and social media rewired childhood, and what families can do about it. A Friday night and Saturday for parents and teens, reading it together.",
+   "edition": "Still in copyright, so word counts are estimates from the published book. Bring your own copies; time your group on this page to tune the plan.",
+   "finish": {
+    "passage": "Your own words",
+    "note": "Go around twice: one thing that surprised you, then one change your family will make this month. Write the changes down and put them on the fridge."
+   },
+   "contributors": [],
+   "presets": [
+    {
+     "id": "weekend",
+     "name": "Friday night and Saturday",
+     "days": [
+      {
+       "label": "Friday",
+       "start": "19:00",
+       "end": "21:30"
+      },
+      {
+       "label": "Saturday",
+       "start": "09:00",
+       "end": "16:30"
+      }
+     ],
+     "breaks": [
+      {
+       "after": 6,
+       "label": "Activity",
+       "minutes": 20
+      },
+      {
+       "after": 8,
+       "label": "Lunch",
+       "minutes": 45
+      }
+     ],
+     "finishMinutes": 30
+    }
+   ],
+   "unit": "part",
+   "estimated": true,
+   "textName": "The Anxious Generation (estimated word counts)",
+   "textSource": "Estimated from the published book; no text is stored",
+   "words": 80500,
+   "chapters": 14,
+   "chunks": [
+    {
+     "n": 1,
+     "label": "Introduction and Chapter 1",
+     "from": "Introduction 1",
+     "to": "Chapter 1",
+     "words": 9500,
+     "verses": 64,
+     "difficulty": 2,
+     "setup": "Start by asking everyone, teens included, how many hours a day they think they spend on a screen. Come back to the guesses at the end."
+    },
+    {
+     "n": 2,
+     "label": "Chapter 2",
+     "from": "Chapter 2",
+     "to": "Chapter 2",
+     "words": 6000,
+     "verses": 40,
+     "difficulty": 3
+    },
+    {
+     "n": 3,
+     "label": "Chapter 3",
+     "from": "Chapter 3",
+     "to": "Chapter 3",
+     "words": 7000,
+     "verses": 47,
+     "difficulty": 2
+    },
+    {
+     "n": 4,
+     "label": "Chapter 4",
+     "from": "Chapter 4",
+     "to": "Chapter 4",
+     "words": 6000,
+     "verses": 40,
+     "difficulty": 3
+    },
+    {
+     "n": 5,
+     "label": "Chapter 5",
+     "from": "Chapter 5",
+     "to": "Chapter 5",
+     "words": 8000,
+     "verses": 54,
+     "difficulty": 4,
+     "setup": "The book's core argument about the harms of phone-based childhood. Lots of studies and numbers; strong readers."
+    },
+    {
+     "n": 6,
+     "label": "Chapter 6",
+     "from": "Chapter 6",
+     "to": "Chapter 6",
+     "words": 7000,
+     "verses": 47,
+     "difficulty": 3
+    },
+    {
+     "n": 7,
+     "label": "Chapter 7",
+     "from": "Chapter 7",
+     "to": "Chapter 7",
+     "words": 7000,
+     "verses": 47,
+     "difficulty": 3
+    },
+    {
+     "n": 8,
+     "label": "Chapter 8",
+     "from": "Chapter 8",
+     "to": "Chapter 8",
+     "words": 6000,
+     "verses": 40,
+     "difficulty": 3
+    },
+    {
+     "n": 9,
+     "label": "Chapters 9–10",
+     "from": "Chapter 9",
+     "to": "Chapter 10",
+     "words": 9500,
+     "verses": 64,
+     "difficulty": 3
+    },
+    {
+     "n": 10,
+     "label": "Chapter 11",
+     "from": "Chapter 11",
+     "to": "Chapter 11",
+     "words": 5500,
+     "verses": 37,
+     "difficulty": 2
+    },
+    {
+     "n": 11,
+     "label": "Chapter 12 and Conclusion",
+     "from": "Chapter 12",
+     "to": "Conclusion 1",
+     "words": 9000,
+     "verses": 61,
+     "difficulty": 2,
+     "setup": "What parents can do now. Let a teen and a parent alternate turns."
     }
    ]
   }

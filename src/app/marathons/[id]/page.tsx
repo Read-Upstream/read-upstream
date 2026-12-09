@@ -40,7 +40,7 @@ export default async function MarathonPage({ params }: PageProps<"/marathons/[id
           [m.words.toLocaleString(), "words"],
           [String(m.chapters), "chapters"],
           [String(m.chunks.length), "chunks"],
-          [`${fmtHours(readingHours(m.words))} h`, `of reading at ${STEADY_WPM} words a minute`],
+          [`${m.estimated ? "~" : ""}${fmtHours(readingHours(m.words))} h`, `aloud at ${STEADY_WPM} words a minute`],
         ].map(([v, k]) => (
           <div key={k} className="card p-3">
             <dt className="sr-only">{k}</dt>
@@ -63,17 +63,14 @@ export default async function MarathonPage({ params }: PageProps<"/marathons/[id
       </div>
 
       <section className="mt-12 print:hidden" aria-labelledby="setup-h">
-        <h2 id="setup-h" className="text-heading">Setup notes for the hard sections</h2>
-        <p className="mt-1 max-w-2xl text-fg-muted">
-          Before each of these, an adult takes a minute or less to say who is speaking and what to listen for. The{" "}
-          {hard.length} chunks marked &ldquo;Strong readers&rdquo; go to your strongest readers on the role sheet.
-        </p>
+        <h2 id="setup-h" className="text-heading">Setup notes</h2>
+        <p className="mt-1 max-w-2xl text-fg-muted">A minute from an adult before each of these. {hard.length} chunks are for strong readers.</p>
         <ul className="mt-4 divide-y divide-line border-y border-line">
           {notes.map((c) => (
             <li key={c.n} className="py-4">
               <p className="serif text-subheading">
                 {c.label}
-                {c.difficulty >= HARD && <span className="badge ml-2">Strong readers</span>}
+                {c.difficulty >= HARD && <span className="ml-2 badge">Strong readers</span>}
               </p>
               <p className="mt-1 max-w-3xl">{c.setup}</p>
             </li>
@@ -87,14 +84,14 @@ export default async function MarathonPage({ params }: PageProps<"/marathons/[id
           <strong>{m.finish.passage}.</strong> {m.finish.note}
         </p>
         <p className="mt-2">
-          <Link href="/marathons#finish" className="link">More ways to finish</Link>, for different traditions and for none.
+          <Link href="/marathons#finish" className="link">More ways to finish</Link>
         </p>
       </section>
 
       <section className="mt-12 max-w-3xl print:hidden" aria-labelledby="data-h">
         <h2 id="data-h" className="text-heading">Improve this split</h2>
         <p className="mt-2">
-          The chunks are open data that anyone can copy or improve (CC BY 4.0). {m.edition}
+          {m.edition} The chunks are open data (CC BY 4.0).
         </p>
         <ul className="mt-3 list-disc space-y-1 pl-5">
           <li>
