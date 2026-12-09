@@ -553,7 +553,7 @@ function Dashboard({ auth, view, setView }: { auth: Auth; view: OrganizerView; s
         <section className="card p-5" aria-labelledby="emailclub">
           <h2 id="emailclub" className="text-subheading">Email the club</h2>
           <p className="mt-2 text-sm">
-            Write once and every member gets their own copy. Replies come to your inbox, not to everyone.
+            Write once, or start from a ready-made email, and every member gets their own copy. Replies come to your inbox. You can also have some emails send themselves.
           </p>
           <Link href={`/c/${c.slug}/email`} className="btn-secondary mt-4">
             Write an email

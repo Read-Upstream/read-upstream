@@ -2,10 +2,12 @@
 
 import { useState, useTransition } from "react";
 import { emailClub } from "@/app/club-email-actions";
+import type { Template } from "@/lib/email-templates";
 
-type Props = { slug: string; count: number; off: number; left: number; cap: number };
+type Props = { slug: string; count: number; off: number; left: number; cap: number; templates: Template[] };
 
-export function EmailForm({ slug, count, off, left, cap }: Props) {
+export function EmailForm({ slug, count, off, left, cap, templates }: Props) {
+  const [picked, setPicked] = useState<Template | null>(null);
   const [subject, setSubject] = useState("");
   const [body, setBody] = useState("");
   const [error, setError] = useState<string | null>(null);
@@ -30,12 +32,45 @@ export function EmailForm({ slug, count, off, left, cap }: Props) {
         e.preventDefault();
         setError(null);
         start(async () => {
-          const r = await emailClub(slug, subject, body);
+          const r = await emailClub(slug, subject, body, picked ? { kind: picked.kind, meetingId: picked.meetingId } : undefined);
           if (r.ok) setSent(r.sent);
           else setError(r.error);
         });
       }}
     >
+      <fieldset>
+        <legend className="label">Start from a template</legend>
+        <div className="mt-1 flex flex-wrap gap-2">
+          <button
+            type="button"
+            className="chip"
+            aria-pressed={picked === null}
+            onClick={() => {
+              setPicked(null);
+              setSubject("");
+              setBody("");
+            }}
+          >
+            Blank
+          </button>
+          {templates.map((t) => (
+            <button
+              key={t.kind}
+              type="button"
+              className="chip"
+              aria-pressed={picked?.kind === t.kind}
+              onClick={() => {
+                setPicked(t);
+                setSubject(t.subject);
+                setBody(t.body);
+              }}
+            >
+              {t.label}
+            </button>
+          ))}
+        </div>
+        <p className="help">Filled in from your club&rsquo;s details. Change anything before you send. Replace anything in [brackets].</p>
+      </fieldset>
       <div>
         <label htmlFor="subject" className="label">Subject</label>
         <input id="subject" className="field" maxLength={150} value={subject} onChange={(e) => setSubject(e.target.value)} required />

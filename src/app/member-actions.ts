@@ -1,5 +1,8 @@
 "use server";
 
+import { after } from "next/server";
+import { autoWelcome } from "@/lib/club-email";
+
 import { headers } from "next/headers";
 import { createHash } from "crypto";
 import { rawChapter } from "@/lib/db";
@@ -109,7 +112,9 @@ export async function joinClub(slug: string, code: string): Promise<{ ok: true }
   const c = await rawChapter(slug);
   if (!c || !c.invite_code || c.invite_code !== String(code).trim())
     return { ok: false, error: "This invite link has expired. Ask for a new one." };
+  const wasMember = await roleIn(c.id, me.id);
   await addMember(c.id, me.id, "member");
+  if (!wasMember) after(() => autoWelcome(c.slug, me.id).catch((e) => console.error("autoWelcome", e)));
   return { ok: true };
 }
 

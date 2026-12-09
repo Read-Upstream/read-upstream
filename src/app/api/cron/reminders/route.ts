@@ -1,4 +1,5 @@
 import { sendDueReminders } from "@/lib/reminders";
+import { sendDueAutoEmails } from "@/lib/club-email";
 
 export const dynamic = "force-dynamic";
 export const maxDuration = 60;
@@ -12,7 +13,9 @@ export async function GET(req: Request) {
   const secret = process.env.CRON_SECRET;
   if (secret && req.headers.get("authorization") !== `Bearer ${secret}`) return new Response("Unauthorized", { status: 401 });
   try {
-    return Response.json(await sendDueReminders());
+    const reminders = await sendDueReminders();
+    const auto = await sendDueAutoEmails();
+    return Response.json({ ...reminders, auto });
   } catch (e) {
     console.error("reminders", e);
     return Response.json({ status: "error" }, { status: 500 });
