@@ -4,7 +4,7 @@ import { BOOKS, bookBySlug, bookHref } from "@/lib/books";
 import { bookContext, type BookContext } from "@/lib/book-page";
 import { BOOK_KINDS, MODULES, moduleCoverage, SECTIONS, type BookModule } from "@/lib/book-modules";
 import {
-  AboutModule, BookMapModule, ChooseModule, VocabSheetLink, AdaptationsModule, AuthorShelfModule, ClubQuestionsModule, AwardsModule, CampsModule, CastModule, ClubsModule, ConsensusModule,
+  AboutModule, BookMapModule, ChooseModule, ShelvesModule, VocabSheetLink, AdaptationsModule, AuthorShelfModule, ClubQuestionsModule, AwardsModule, CampsModule, CastModule, ClubsModule, ConsensusModule,
   CopiesModule, DifficultyModule, FirstLineModule, FitModule, GlanceModule, HeaderModule, KidsNotesModule, MarathonModule,
   MoodArcModule, PresenceModule, QuestionsModule, SentenceModule, SettingMapModule, SimilarModule, TimelineModule,
   WhyModule, WordsModule,
@@ -49,6 +49,7 @@ const RENDER: Record<string, (ctx: BookContext) => React.ReactNode> = {
   P12: (c) => <ClubQuestionsModule ctx={c} />,
   P20: (c) => <BookMapModule ctx={c} />,
   P14: (c) => <ChooseModule ctx={c} />,
+  P19: (c) => <ShelvesModule ctx={c} />,
 };
 /** Modules without a pilot example borrow a book that has the data. */
 const EXAMPLE_FALLBACK: Record<string, string> = { M13: "a-christmas-carol" };
@@ -256,7 +257,7 @@ export default async function ModulesPage() {
         <h2 id="decisions-h" className="text-headline">Decisions</h2>
         <ol className="mt-5 list-decimal space-y-3 pl-5">
           <li><span className="font-semibold">Answered 9 Dec.</span> No review step: guides are labeled AI-drafted and fixed through Suggest a change. One plain buy link stays in M19. The enrichment run is going.</li>
-          <li><span className="font-semibold">Approved modules being built next:</span> P18 and P19.</li>
+          <li><span className="font-semibold">Approved modules being built next:</span> P18 (HathiTrust word stats for in-copyright books).</li>
         </ol>
       </section>
     </div>

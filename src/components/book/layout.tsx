@@ -9,12 +9,13 @@
 import type { BookContext } from "@/lib/book-page";
 import type { ModuleSection } from "@/lib/book-modules";
 import {
-  AdaptationsModule, AuthorShelfModule, BookMapModule, ChooseModule, ClubQuestionsModule, AwardsModule, CampsModule, CastModule, ClubsModule, ConsensusModule,
+  AdaptationsModule, AuthorShelfModule, BookMapModule, ChooseModule, ShelvesModule, ClubQuestionsModule, AwardsModule, CampsModule, CastModule, ClubsModule, ConsensusModule,
   DifficultyModule, FirstLineModule, FitModule, KidsNotesModule, MarathonModule, MoodArcModule, PresenceModule,
   QuestionsModule, SentenceModule, SettingMapModule, SimilarModule, TimelineModule, WhyModule, WordsModule,
   type ModuleProps,
 } from "@/components/book/modules";
 import { ANALYSES } from "@/data/book-analysis";
+import { shelvesFor } from "@/lib/themes";
 
 export const FEATURED = 12;
 
@@ -42,6 +43,7 @@ const hasFoil = (ctx: BookContext) =>
 
 export const SLOTS: Slot[] = [
   { id: "M3", section: "Should we read it?", applies: (c) => !!c.guide, Render: WhyModule },
+  { id: "P19", section: "Should we read it?", applies: (c) => !c.guide && shelvesFor(c.b).length > 0, Render: ShelvesModule },
   { id: "M4", section: "Should we read it?", half: true, applies: () => true, Render: CampsModule },
   { id: "M5", section: "Should we read it?", half: true, applies: () => true, Render: ConsensusModule },
   { id: "M6", section: "Should we read it?", applies: (c) => c.similar.length > 0, Render: SimilarModule },
@@ -69,12 +71,12 @@ export const SLOTS: Slot[] = [
 
 /** Default ranking, most useful to a club deciding first. */
 export const RANK_DEFAULT = [
-  "M3", "M4", "M8", "M12", "P12", "M18", "P8", "M10", "M6", "M9", "P1", "M14", "P5",
+  "M3", "P19", "M4", "M8", "M12", "P12", "M18", "P8", "M10", "M6", "M9", "P1", "M14", "P5",
   "P4", "M15", "P2", "P20", "M5", "P7", "M7", "M16", "M17", "M13",
 ];
 /** Kids books: the kids notes, words to know and read-aloud marathon move up; the mood arc and cast move down. */
 export const RANK_KIDS = [
-  "M3", "M9", "M4", "M8", "M12", "P12", "M18", "P8", "M17", "M13", "M10", "M6", "P5",
+  "M3", "P19", "M9", "M4", "M8", "M12", "P12", "M18", "P8", "M17", "M13", "M10", "M6", "P5",
   "P1", "P4", "M15", "P2", "P20", "M14", "M5", "P7", "M7", "M16",
 ];
 
@@ -85,7 +87,8 @@ export function rankingFor(ctx: BookContext) {
   return base;
 }
 
-/** Always up front, after the ranked twelve: the vote link is the page's call to action. */
+/** Always up front, after the ranked twelve: the vote link is the page's call to action.
+ * P19 rides inside M3 when there is a guide, so it only takes its own slot on books without one. */
 const ALWAYS = new Set(["P14"]);
 
 export function planPage(ctx: BookContext) {

@@ -11,6 +11,7 @@ import { CastNetwork, ConsensusChart, DifficultyDots, MoodArc, SentenceBands, Se
 import { ANALYSES } from "@/data/book-analysis";
 import { BookMapSvg } from "@/components/book/BookMap";
 import { bookMap } from "@/lib/book-map";
+import { shelvesFor } from "@/lib/themes";
 import { LAND_PATH } from "@/data/world-land";
 import { BOOKS, bookHref, readWithKids, coverFor, LIST_COUNT_HISTOGRAM, LIST_SHORT, LISTS, yearLabel } from "@/lib/books";
 import { difficultyRows, type BookContext } from "@/lib/book-page";
@@ -106,12 +107,38 @@ export function WhyModule({ ctx }: ModuleProps) {
   return (
     <>
       <p className="max-w-2xl text-lg">{g.whyNow}</p>
-      <ul className="mt-5 flex flex-wrap gap-2" aria-label="Themes">
-        {g.themes.map((t) => (
-          <li key={t} className="rounded-md border border-line px-3 py-1 text-sm">{t}</li>
-        ))}
-      </ul>
+      <ShelvesModule ctx={ctx} />
     </>
+  );
+}
+
+/** P19: theme (guide) and genre (Wikidata) chips; each links to a shelf of books sharing it once there are three. */
+export function ShelvesModule({ ctx }: ModuleProps) {
+  const shelves = shelvesFor(ctx.b);
+  if (!shelves.length) return null;
+  const themes = shelves.filter((s) => s.kind === "theme");
+  const genres = shelves.filter((s) => s.kind === "genre");
+  return (
+    <div className="mt-5 space-y-3">
+      {[["Themes", themes], ["Genres", genres]].map(([label, list]) =>
+        (list as typeof shelves).length ? (
+          <ul key={label as string} className="flex flex-wrap items-center gap-2" aria-label={label as string}>
+            {!ctx.guide || label === "Genres" ? <li className="mr-1 text-sm text-fg-muted">{label as string}:</li> : null}
+            {(list as typeof shelves).map((s) => (
+              <li key={s.slug}>
+                {s.hasPage ? (
+                  <Link href={`/books/themes/${s.slug}`} className="inline-block rounded-md border border-line px-3 py-1 text-sm hover:border-line-strong">
+                    {s.name} <span className="text-fg-muted">{s.books.length}</span>
+                  </Link>
+                ) : (
+                  <span className="inline-block rounded-md border border-line px-3 py-1 text-sm">{s.name}</span>
+                )}
+              </li>
+            ))}
+          </ul>
+        ) : null,
+      )}
+    </div>
   );
 }
 
