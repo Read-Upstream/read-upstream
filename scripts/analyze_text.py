@@ -35,6 +35,7 @@ ARC_POINTS = 100
 
 WORD = re.compile(r"[A-Za-z]+(?:['’][A-Za-z]+)*")
 SENT_SPLIT = re.compile(r"(?<=[.!?])[\"'”’)\]]*\s+(?=[\"'“‘(\[]*[A-Z])")
+ABBREV_I = re.compile(r"\b(MR|MRS|DR|ST)\.")
 ABBREV = re.compile(r"\b(Mr|Mrs|Ms|Dr|St|Jr|Sr|Mt|Rev|Capt|Col|Gen|Lt|Prof)\.")
 
 STOP = set(
@@ -260,8 +261,11 @@ def first_line(text: str) -> str | None:
         flat = re.sub(r"\s+", " ", p)
         if len(words(flat)) < 8 or flat.isupper() or flat.startswith(("[", "_", "*")):
             continue
-        s = sentences(flat)[0] if sentences(flat) else flat
+        parts = sentences(ABBREV_I.sub(lambda m: m.group(1).capitalize() + ".", flat))
+        s = parts[0] if parts else flat
         ws = s.replace("\u2024", ".").split()
+        if ws and len(ws[0]) > 1 and ws[0].rstrip(".,").isupper():  # small-caps opening word: "MRS." -> "Mrs."
+            ws[0] = ws[0][0] + ws[0][1:].lower()
         return " ".join(ws[:70]) + ("…" if len(ws) > 70 else "")
     return None
 
