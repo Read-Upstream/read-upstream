@@ -9,16 +9,18 @@ import { ClubEmailsToggle } from "./ClubEmailsToggle";
 import { clubEmailsOn } from "@/lib/club-email";
 import { emailOn } from "@/lib/email";
 import { AUDIENCE_LABEL, publicClub } from "@/lib/clubs";
-import { OPEN_CLUBS } from "@/lib/site";
+import { INTEGRATED_APPS, OPEN_CLUBS } from "@/lib/site";
 import { getMarathon } from "@/lib/marathons";
 import { meetingDateLabel } from "@/lib/history";
 import type { Audience } from "@/lib/types";
 import { AudienceIcon } from "@/components/ClubIcons";
+import { EventRow } from "./EventRow";
+import { ShareReview } from "./ShareReview";
 import { HomeScreenSteps } from "@/components/HomeScreenSteps";
 import { getChapter } from "@/lib/db";
 import { detailsFor, historyOf, myRsvps, type Answer } from "@/lib/meetings";
 import { Stars } from "@/components/Stars";
-import { todayISO } from "@/lib/dates";
+import { addDays, todayISO } from "@/lib/dates";
 import { Cover } from "@/components/Cover";
 import { marathonCover, marathonsOrganizedBy } from "@/lib/marathon-events";
 import { dateLabel } from "@/lib/marathon-event-types";
@@ -78,45 +80,86 @@ export default async function Me() {
     .filter((x) => !(x.invited && answers[x.m!.id] === "no"))
     .sort((a, b) => a.m!.date.localeCompare(b.m!.date));
 
+  const roles = new Map(clubs.map((c) => [c.slug, c.role]));
+  // Club meetings and read-a-thons share one "Coming up" list, soonest first, in one row format.
+  const meetingRows = upcoming.map(({ club, c, m, invited }) => {
+    const d = invited ? undefined : details[m!.id];
+    const a = answers[m!.id];
+    // A time only when the day is set: a tentative date shows just its month.
+    const time = m!.date_precision === "day" ? d?.start_time ?? c?.meeting_time ?? null : null;
+    const organizer = roles.get(club.slug) === "organizer";
+    return {
+      key: `m-${m!.id}`,
+      when: m!.date,
+      row: (
+        <EventRow
+          href={`/c/${club.slug}/m/${m!.number}`}
+          art={<Cover src={m!.book_cover_url} title={m!.book_title ?? "Book to be chosen"} author={m!.book_author} className="w-14 text-[7px]" />}
+          eyebrow={
+            <>
+              {invited ? "You're invited · " : ""}
+              {meetingDateLabel(m!)}
+              {time ? `, ${time}` : ""}
+              {c?.virtual && c.time_zone && time ? ` ${zoneShort(c.time_zone)}` : ""}
+              {c?.virtual && c.time_zone && time ? <YourTime date={m!.date} time={time} tz={c.time_zone} className="normal-case" /> : null}
+            </>
+          }
+          title={m!.book_title ?? "Book to be chosen"}
+          sub={`${club.name}${c?.virtual ? " · Online" : (d?.place ?? c?.place) ? ` · ${d?.place ?? c?.place}` : c?.town ? ` · ${c.town}` : ""}`}
+          status={a ? ANSWER[a] : "RSVP now"}
+          statusStrong={!a}
+          manage={organizer ? { href: `/c/${club.slug}/dashboard` } : undefined}
+        />
+      ),
+    };
+  });
+  const marathonRows = marathons.map((m, i) => {
+    const first = m.finalDate ?? [...m.dates].sort()[0] ?? null;
+    const last = m.finalDate ? addDays(m.finalDate, m.days - 1) : [...m.dates].sort().at(-1) ?? null;
+    const past = Boolean(last && last < today);
+    return {
+      key: `r-${m.slug}`,
+      when: first ?? "9999",
+      past,
+      row: (
+        <EventRow
+          href={`/read-a-thons/e/${m.slug}`}
+          art={<Cover src={covers[i]} title={m.title} author={getMarathon(m.marathonId)?.tradition ?? null} className="w-14 text-[7px]" />}
+          eyebrow={`Read-a-thon · ${
+            m.finalDate
+              ? dateLabel(m.finalDate, m.days, m.monthOnly)
+              : m.dates.length
+                ? `Choosing between ${m.dates.length} ${m.dates.length === 1 ? "date" : "dates"}`
+                : "No date yet"
+          }`}
+          title={m.title}
+          sub={[m.group, m.town].filter(Boolean).join(" · ")}
+          status={past ? "You organized it" : "You're organizing"}
+          manage={{ href: `/read-a-thons/e/${m.slug}/organize` }}
+        />
+      ),
+    };
+  });
+  const coming = [...meetingRows, ...marathonRows.filter((r) => !r.past)].sort((a, b) => a.when.localeCompare(b.when));
+  const pastMarathons = marathonRows.filter((r) => r.past).sort((a, b) => b.when.localeCompare(a.when));
+
   return (
     <div className="page py-10">
       <p className="eyebrow">Signed in as {me.name}</p>
       <h1 className="mt-1 text-title">My Events</h1>
 
-      {upcoming.length > 0 && (
+      {coming.length > 0 && (
         <section className="mt-6" aria-labelledby="coming-up">
           <h2 id="coming-up" className="text-heading">Coming up</h2>
           <ul className="mt-3 space-y-3">
-            {upcoming.map(({ club, c, m, invited }) => {
-              const d = invited ? undefined : details[m!.id];
-              const a = answers[m!.id];
-              // A time only when the day is set: a tentative date shows just its month.
-              const time = m!.date_precision === "day" ? d?.start_time ?? c?.meeting_time ?? null : null;
-              return (
-                <li key={club.slug}>
-                  <Link href={`/c/${club.slug}/m/${m!.number}`} className="card flex gap-4 p-4 no-underline hover:border-fg">
-                    <Cover src={m!.book_cover_url} title={m!.book_title ?? "Book to be chosen"} author={m!.book_author} className="w-14 shrink-0 text-[7px]" />
-                    <span className="min-w-0 flex-1">
-                      <span className="eyebrow block">
-                        {invited ? "You're invited · " : ""}
-                        {meetingDateLabel(m!)}
-                        {time ? `, ${time}` : ""}
-                        {c?.virtual && c.time_zone && time ? ` ${zoneShort(c.time_zone)}` : ""}
-                        {c?.virtual && c.time_zone && time ? <YourTime date={m!.date} time={time} tz={c.time_zone} className="normal-case" /> : null}
-                      </span>
-                      <span className="serif block text-subheading leading-tight text-fg">{m!.book_title ?? "Book to be chosen"}</span>
-                      <span className="block text-sm text-fg-muted">{club.name}{c?.virtual ? " · Online" : (d?.place ?? c?.place) ? ` · ${d?.place ?? c?.place}` : c?.town ? ` · ${c.town}` : ""}</span>
-                      <span className={`mt-1 block text-sm ${a ? "text-fg" : "font-semibold text-fg"}`}>{a ? ANSWER[a] : "RSVP now"}</span>
-                    </span>
-                  </Link>
-                </li>
-              );
-            })}
+            {coming.map((x) => (
+              <li key={x.key}>{x.row}</li>
+            ))}
           </ul>
         </section>
       )}
 
-      {clubs.length > 0 && <h2 className="mt-8 text-heading">Book clubs</h2>}
+      {clubs.length > 0 && <h2 className="mt-10 text-heading">Book clubs</h2>}
       {clubs.length === 0 ? (
         <div className="card mt-6 p-5">
           <p className="serif text-subheading">You&rsquo;re not in a book club yet.</p>
@@ -126,56 +169,24 @@ export default async function Me() {
         <ul className="mt-3 space-y-3">
           {[...clubs].sort((a, b) => (a.role === b.role ? 0 : a.role === "organizer" ? -1 : 1)).map((c) => (
             <li key={c.slug}>
-              <Link href={c.role === "organizer" ? `/c/${c.slug}/dashboard` : `/c/${c.slug}`} className="card flex items-center gap-4 p-4 no-underline hover:border-fg">
-                <AudienceIcon audience={c.audience as Audience} size={44} />
-                <span className="min-w-0 flex-1">
-                  <span className="serif block text-subheading leading-tight text-fg">{c.name}</span>
-                  <span className="text-sm text-fg-muted">
-                    {AUDIENCE_LABEL[c.audience as Audience] ?? "Book club"} · {c.role === "organizer" ? "Organizer" : "Member"}
-                  </span>
-                </span>
-                {c.role === "organizer" ? (
-                  <span className="btn-primary btn-sm shrink-0">Dashboard</span>
-                ) : (
-                  <span aria-hidden="true" className="text-heading text-fg">›</span>
-                )}
-              </Link>
-              {c.role === "organizer" && (
-                <span className="mt-2 ml-1 flex flex-wrap gap-x-5 gap-y-1 text-sm">
-                  <Link href={`/c/${c.slug}/organize`} className="link">Organizer tools</Link>
-                  <Link href={`/c/${c.slug}`} className="link">Club page</Link>
-                </span>
-              )}
+              <EventRow
+                href={`/c/${c.slug}`}
+                art={<AudienceIcon audience={c.audience as Audience} size={44} />}
+                title={c.name}
+                sub={`${AUDIENCE_LABEL[c.audience as Audience] ?? "Book club"} · ${c.role === "organizer" ? "Organizer" : "Member"}`}
+                manage={c.role === "organizer" ? { href: `/c/${c.slug}/dashboard` } : undefined}
+              />
             </li>
           ))}
         </ul>
       )}
 
-      {marathons.length > 0 && (
-        <section className="mt-10" aria-labelledby="my-marathons">
-          <h2 id="my-marathons" className="text-heading">Read-a-thons you organize</h2>
+      {pastMarathons.length > 0 && (
+        <section className="mt-10" aria-labelledby="past-marathons">
+          <h2 id="past-marathons" className="text-heading">Read-a-thons you ran</h2>
           <ul className="mt-3 space-y-3">
-            {marathons.map((m, i) => (
-              <li key={m.slug} className="card flex gap-4 p-4">
-                <Cover src={covers[i]} title={m.title} author={getMarathon(m.marathonId)?.tradition ?? null} className="w-14 shrink-0 self-start text-[7px]" />
-                <div className="min-w-0 flex-1">
-                <p className="eyebrow">
-                  {m.finalDate
-                    ? dateLabel(m.finalDate, m.days, m.monthOnly)
-                    : m.dates.length
-                      ? `Choosing between ${m.dates.length} ${m.dates.length === 1 ? "date" : "dates"}`
-                      : "No date yet"}
-                  {m.town ? ` · ${m.town}` : ""}
-                </p>
-                <p className="serif mt-1 text-subheading leading-tight">{m.title}</p>
-                <p className="text-sm text-fg-muted">{m.group}</p>
-                <span className="mt-2 flex flex-wrap gap-x-5 gap-y-1 text-sm">
-                  <Link href={`/read-a-thons/e/${m.slug}/organize?edit=1`} className="link">Edit</Link>
-                  <Link href={`/read-a-thons/e/${m.slug}/organize`} className="link">Replies and headcount</Link>
-                  <Link href={`/read-a-thons/e/${m.slug}`} className="link">Invite page</Link>
-                </span>
-                </div>
-              </li>
+            {pastMarathons.map((x) => (
+              <li key={x.key}>{x.row}</li>
             ))}
           </ul>
         </section>
@@ -194,8 +205,8 @@ export default async function Me() {
           </p>
           <ul className="mt-4 divide-y divide-line">
             {read.map(({ club, m, h }) => (
-              <li key={m.id}>
-                <Link href={`/c/${club.slug}/m/${m.number}`} className="flex items-center gap-4 py-3 no-underline">
+              <li key={m.id} className="py-3">
+                <Link href={`/c/${club.slug}/m/${m.number}`} className="flex items-center gap-4 no-underline">
                   <Cover src={m.book_cover_url} title={m.book_title ?? "Untitled"} author={m.book_author} className="w-10 shrink-0 text-[5px]" />
                   <span className="min-w-0 flex-1">
                     <span className="serif block text-lg leading-tight text-fg">{m.book_title ?? `No. ${m.number}`}</span>
@@ -207,6 +218,12 @@ export default async function Me() {
                   </span>
                   {h.stars ? <Stars value={h.stars} size={14} /> : h.finished === false ? <span className="text-xs text-fg-muted">Didn&rsquo;t finish</span> : null}
                 </Link>
+                {(h.review || h.stars) && m.book_title && (
+                  <div className="mt-2 space-y-1 pl-14">
+                    {h.review && <p className="max-w-reading text-fg">&ldquo;{h.review}&rdquo;</p>}
+                    <ShareReview title={m.book_title} author={m.book_author} review={h.review} stars={h.stars} />
+                  </div>
+                )}
               </li>
             ))}
           </ul>
@@ -225,18 +242,42 @@ export default async function Me() {
         </div>
       )}
 
-      <Link href="/me/connections" className="card mt-10 block p-5 no-underline hover:border-fg">
-        <span className="eyebrow block">Connected apps</span>
-        <span className="mt-1 block text-fg">
-          {app && linked?.status === "active"
-            ? `Your reading is sent to ${app.name}.`
-            : app && linked
-              ? `${app.name} needs reconnecting.`
-              : app
-                ? `Send your clubs, books and meetings to ${app.name}, or see apps you've connected.`
-                : "Apps you've let see your reading."}
-        </span>
-      </Link>
+      <section className="card mt-10 p-5" aria-labelledby="connected-apps">
+        <div className="flex flex-wrap items-baseline justify-between gap-2">
+          <h2 id="connected-apps" className="eyebrow font-sans">Connected apps</h2>
+          <Link href="/me/connections" className="link text-sm">Apps you&rsquo;ve connected</Link>
+        </div>
+        <ul className="mt-3 divide-y divide-line">
+          {INTEGRATED_APPS.map((x) => {
+            const live = app && (app.id === x.id || app.name === x.name) ? app : null;
+            const conn = live ? linked : null;
+            return (
+              <li key={x.id} className="flex flex-wrap items-center gap-x-4 gap-y-2 py-3 first:pt-0 last:pb-0">
+                <span className="min-w-0 flex-1">
+                  <a href={x.url} target="_blank" rel="noopener noreferrer" className="serif block text-subheading leading-tight text-fg no-underline hover:underline">{x.name}</a>
+                  <span className="block text-sm text-fg-muted">
+                    {x.blurb}{" "}
+                    {conn?.status === "active"
+                      ? `Gets ${x.sees}.`
+                      : conn
+                        ? "Needs reconnecting."
+                        : live
+                          ? `Connect it and it gets ${x.sees}. Nothing else.`
+                          : "Connecting is coming soon."}
+                  </span>
+                </span>
+                {conn?.status === "active" ? (
+                  <Link href="/me/connections" className="btn-secondary btn-sm shrink-0">Connected · Manage</Link>
+                ) : live ? (
+                  <a href={`/connect/${live.id}`} className="btn-primary btn-sm shrink-0">{conn ? "Reconnect" : "Connect"}</a>
+                ) : (
+                  <span className="shrink-0 text-sm text-fg-muted">Coming soon</span>
+                )}
+              </li>
+            );
+          })}
+        </ul>
+      </section>
 
       <div className="mt-10">
         <HomeScreenSteps />

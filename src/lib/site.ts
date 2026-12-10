@@ -26,3 +26,17 @@ export const SITE = {
  * everyone's My Events, and answering "I'm coming" or "Maybe" joins the club.
  */
 export const OPEN_CLUBS: readonly string[] = ["read-upstream-parents"];
+
+/**
+ * Apps that integrate with Read Upstream, listed on My Events (Jordan, 10 Dec). `id` matches
+ * CONNECTED_APP_ID when the app's one-way sync is switched on; until then it shows as coming soon.
+ */
+export const INTEGRATED_APPS = [
+  {
+    id: "patrol-family",
+    name: "Patrol Family",
+    url: "https://patrolfamily.com",
+    blurb: "A free parenting system for raising high-agency kids.",
+    sees: "your clubs, the books you finish, and the meetings you go to or host",
+  },
+] as const;

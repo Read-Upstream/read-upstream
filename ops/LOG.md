@@ -118,3 +118,9 @@ Newest first. One line per change that visitors can see, plus setup milestones.
 ## 2026-12-10 Homepage section 1 columns line up
 - "Read Upstream book clubs" and "Upcoming read-a-thons" use text-subheading, not label.
 - On md+ every club and read-a-thon row is 7.5rem tall, so the columns line up row for row. "Plan a read-a-thon" sits 2.5rem below its divider, the same as Sign up in its row.
+## 2026-12-10 My Events: one list, one row format, reviews to share
+- "Coming up" holds club meetings and read-a-thons together, soonest first; read-a-thons that are over move to "Read-a-thons you ran".
+- One row format for meetings, read-a-thons and clubs: the row opens the public page, and whoever runs it gets one Manage button on the right. The rows of links under clubs and read-a-thons are gone.
+- Organizer tools is now "Edit club", opened from an Edit button at the top right of the club dashboard (same address, so organizer links still work).
+- What I've read shows your review under each book, with "Share on:" Goodreads, Amazon, StoryGraph and LibraryThing, and a Copy my review button.
+- Connected apps lists the apps that integrate with Read Upstream (INTEGRATED_APPS): Patrol Family, with Connect, Reconnect or Manage, and "Coming soon" until its sync is switched on.

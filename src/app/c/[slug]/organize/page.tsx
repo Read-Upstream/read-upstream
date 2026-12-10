@@ -7,7 +7,7 @@ import { OrganizerClient } from "./OrganizerClient";
 
 export const dynamic = "force-dynamic";
 export const metadata: Metadata = {
-  title: "Organizer tools",
+  title: "Edit club",
   robots: { index: false, follow: false },
   referrer: "no-referrer",
 };
