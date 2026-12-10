@@ -11,7 +11,8 @@ export const metadata: Metadata = {
   description: "Turn trusted best-book lists on and off, and filter by genre, era, country, length and more. Books rank by how many of your chosen lists include them.",
 };
 
-export const dynamic = "force-dynamic";
+/** Served from cache, refreshed at most once a minute; the catalog only grows when clubs add books. */
+export const revalidate = 60;
 
 const FACTS: Record<number, Facts> = Object.fromEntries(BOOKS.map((b) => [b.id, factsFor(b)]));
 

@@ -38,7 +38,8 @@ import { BOOK, SOURCES, LEAD_QUOTE, STATS, BOOK_QUOTE, COGNITION_QUOTE, type Sou
 import { QuoteCarousel } from "@/components/QuoteCarousel";
 import booksData from "@/data/books.json";
 
-export const dynamic = "force-dynamic";
+/** Built ahead and served from Vercel's cache, refreshed at most once a minute, so a click lands at once. Club edits call revalidatePath("/"). */
+export const revalidate = 60;
 
 type B = { t: string; a: string; c?: number; isbn?: string; l: string[]; k?: boolean; topic?: string };
 type L = { id: string; name: string; by: string; audience: string; url?: string | null };
