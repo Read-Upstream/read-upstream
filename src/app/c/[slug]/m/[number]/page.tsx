@@ -10,6 +10,19 @@ import { MeetingHeader, MeetingRecord } from "@/components/MeetingCard";
 import { CalendarIcon, PinIcon } from "@/components/ClubIcons";
 import { RecordOpener } from "../../RecordOpener";
 import { MeetingClient } from "./MeetingClient";
+import { bookByTitle, slugify } from "@/lib/books";
+import { guideFor } from "@/data/book-guides";
+
+/** Question starters: the book's own guide questions when it has a guide, otherwise general ones. */
+function startersFor(title: string | null): string[] {
+  if (!title) return STARTER_QUESTIONS;
+  const g = guideFor(bookByTitle(title)?.slug ?? slugify(title));
+  if (!g) return STARTER_QUESTIONS;
+  const big = g.discussion.find((d) => d.title === "The big questions")?.questions ?? [];
+  const home = g.discussion.find((d) => d.title === "Closer to home")?.questions ?? [];
+  const picked = [...big.slice(0, 3), ...home.slice(0, 2)];
+  return picked.length ? picked : STARTER_QUESTIONS;
+}
 
 export const dynamic = "force-dynamic";
 
@@ -109,7 +122,7 @@ export default async function MeetingPage({ params }: PageProps<"/c/[slug]/m/[nu
           rsvps={member.rsvps}
           count={headCount(member.rsvps)}
           questions={member.questions}
-          starters={STARTER_QUESTIONS}
+          starters={startersFor(m.book_title)}
           members={member.members}
           details={{ place: details.place ?? "", start_time: details.start_time ?? "", host_id: details.host_id }}
           defaults={{ place: c.place ?? "", time: c.meeting_time ?? "" }}
