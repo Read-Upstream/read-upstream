@@ -10,11 +10,9 @@ import {
   TYPICAL_LOW,
   autoNight,
   fmtDuration,
-  fmtHours,
   fmtTime,
   paceVerdict,
   planFromPreset,
-  readingHours,
   schedule,
   toInputTime,
 } from "@/lib/marathons";
@@ -45,7 +43,7 @@ export function Planner({ m }: { m: Marathon }) {
     });
 
   return (
-    <div>
+    <div className="@container">
       <section className="card p-5 print:hidden" aria-labelledby="plan-h">
         <h2 id="plan-h" className="text-heading">Plan your read-a-thon</h2>
         <p className="mt-1 text-fg-muted">
@@ -71,7 +69,7 @@ export function Planner({ m }: { m: Marathon }) {
           </div>
         )}
 
-        <div className="mt-5 grid gap-4 sm:grid-cols-2">
+        <div className="mt-5 grid gap-4 @xl:grid-cols-2">
           {plan.days.map((d, i) => (
             <fieldset key={i} className="rounded-md border border-line p-3">
               <legend className="px-1 text-sm font-semibold">{two ? `Day ${i + 1}` : "The day"}</legend>
@@ -119,9 +117,9 @@ export function Planner({ m }: { m: Marathon }) {
           <p className="mb-2 text-sm text-fg-muted">Meals and activities. Snacks stay out all day.</p>
           <ul className="space-y-2">
             {plan.breaks.map((b, i) => (
-              <li key={i} className="grid grid-cols-[1fr_auto] gap-2 border-b border-line pb-2 sm:grid-cols-[10rem_1fr_6rem_auto] sm:border-0 sm:pb-0">
-                <input aria-label="Break name" className="field col-span-2 sm:col-span-1" value={b.label} onChange={(e) => setBreak(i, "label", e.target.value)} />
-                <select aria-label="After chunk" className="field col-span-2 sm:col-span-1" value={b.after} onChange={(e) => setBreak(i, "after", e.target.value)}>
+              <li key={i} className="grid grid-cols-[1fr_auto] gap-2 border-b border-line pb-2 @xl:grid-cols-[10rem_1fr_6rem_auto] @xl:border-0 @xl:pb-0">
+                <input aria-label="Break name" className="field col-span-2 @xl:col-span-1" value={b.label} onChange={(e) => setBreak(i, "label", e.target.value)} />
+                <select aria-label="After chunk" className="field col-span-2 @xl:col-span-1" value={b.after} onChange={(e) => setBreak(i, "after", e.target.value)}>
                   {m.chunks.map((c) => (
                     <option key={c.n} value={c.n}>after {c.label}</option>
                   ))}
@@ -205,7 +203,6 @@ export function Planner({ m }: { m: Marathon }) {
             />
             words a minute
           </label>
-          <PaceTimer m={m} onUse={(wpm) => set({ mode: "pace", wpm })} />
         </fieldset>
 
         <Replan m={m} plan={plan} onChange={(replan) => set({ replan })} />
@@ -249,7 +246,7 @@ export function Planner({ m }: { m: Marathon }) {
           })}
         </div>
 
-        <div className={`mt-4 grid gap-6 ${two ? "lg:grid-cols-2" : ""} print:block`}>
+        <div className={`mt-4 grid gap-6 ${two ? "@4xl:grid-cols-2" : ""} print:block`}>
           {days.map((d, i) => (
             <div key={i} className="card overflow-hidden print:mb-6 print:break-inside-avoid print:border-fg">
               <p className="bg-band px-4 py-2 font-semibold text-on-band print:text-lg">
@@ -300,69 +297,6 @@ export function Planner({ m }: { m: Marathon }) {
   );
 }
 
-function PaceTimer({ m, onUse }: { m: Marathon; onUse: (wpm: number) => void }) {
-  const [n, setN] = useState(1);
-  const [startedAt, setStartedAt] = useState<number | null>(null);
-  const [result, setResult] = useState<number | null>(null);
-  const [minutes, setMinutes] = useState("");
-  const c = m.chunks[n - 1];
-
-  const stop = () => {
-    if (startedAt === null) return;
-    const mins = (Date.now() - startedAt) / 60000;
-    setStartedAt(null);
-    if (mins > 0.2) setResult(Math.round(c.words / mins));
-  };
-
-  const fromMinutes = () => {
-    const mins = Number(minutes);
-    if (mins > 0) setResult(Math.round(c.words / mins));
-  };
-
-  return (
-    <details className="mt-3 rounded-md border border-line p-3">
-      <summary className="cursor-pointer font-semibold">Not sure of your pace? Time a chunk</summary>
-      <p className="mt-2 text-sm text-fg-muted">
-        Read one chunk aloud with a few readers taking turns. Most groups manage {TYPICAL_LOW} to {TYPICAL_HIGH} words a minute.
-      </p>
-      <div className="mt-3 grid gap-3 sm:grid-cols-[1fr_auto] sm:items-end">
-        <div>
-          <label className="label" htmlFor="timer-chunk">Chunk</label>
-          <select id="timer-chunk" className="field" value={n} onChange={(e) => { setN(Number(e.target.value)); setResult(null); }}>
-            {m.chunks.map((x) => (
-              <option key={x.n} value={x.n}>{x.label} ({x.words.toLocaleString()} words)</option>
-            ))}
-          </select>
-        </div>
-        {startedAt === null ? (
-          <button type="button" className="btn-secondary" onClick={() => { setResult(null); setStartedAt(Date.now()); }}>
-            Start stopwatch
-          </button>
-        ) : (
-          <button type="button" className="btn-primary" onClick={stop}>
-            Stop: we finished
-          </button>
-        )}
-      </div>
-      <div className="mt-3 flex flex-wrap items-center gap-2 text-sm">
-        <label htmlFor="timer-min" className="font-semibold">Or it took</label>
-        <input id="timer-min" type="number" min={1} className="field w-24" value={minutes} onChange={(e) => setMinutes(e.target.value)} />
-        <span>minutes</span>
-        <button type="button" className="link" onClick={fromMinutes}>Work out our pace</button>
-      </div>
-      {result !== null && (
-        <p className="mt-3">
-          Your group read at about <strong>{result} words a minute</strong>. At that pace the whole book takes about{" "}
-          {fmtHours(readingHours(m.words, result))} hours of reading.{" "}
-          <button type="button" className="link" onClick={() => onUse(result)}>
-            Plan with this pace
-          </button>
-        </p>
-      )}
-    </details>
-  );
-}
-
 function Replan({ m, plan, onChange }: { m: Marathon; plan: Plan; onChange: (r: Plan["replan"]) => void }) {
   const [chunk, setChunk] = useState(plan.replan?.chunk ?? 2);
   const [time, setTime] = useState(plan.replan?.time ?? "");
@@ -373,7 +307,7 @@ function Replan({ m, plan, onChange }: { m: Marathon; plan: Plan; onChange: (r: 
       <p className="mt-2 text-sm text-fg-muted">
         Pick the chunk you&rsquo;re starting and the time. The rest of the day re-times from there.
       </p>
-      <div className="mt-3 grid gap-3 sm:grid-cols-[1fr_9rem_auto_auto] sm:items-end">
+      <div className="mt-3 grid gap-3 @xl:grid-cols-[1fr_9rem_auto_auto] @xl:items-end">
         <div>
           <label className="label" htmlFor="rp-chunk">We&rsquo;re starting</label>
           <select id="rp-chunk" className="field" value={chunk} onChange={(e) => setChunk(Number(e.target.value))}>
