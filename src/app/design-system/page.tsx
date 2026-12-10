@@ -9,6 +9,10 @@ import { Stars } from "@/components/Stars";
 import { Cover } from "@/components/Cover";
 import { bookById, coverFor } from "@/lib/books";
 import type { CoverShape } from "@/lib/covers";
+import { BookCarousel } from "@/components/BookCarousel";
+import { IconLists, IconGoRound, IconChapter, IconRecord, IconInvite, IconRate, CurrentDivider } from "@/components/Icons";
+import { CalendarIcon, ShareIcon, PinIcon, KeyIcon, FishBullet } from "@/components/ClubIcons";
+import { SITE } from "@/lib/site";
 
 /** One real book for each cover frame (ids from src/data/books.json). */
 const COVER_SHAPES: [string, number, CoverShape][] = [
@@ -16,9 +20,6 @@ const COVER_SHAPES: [string, number, CoverShape][] = [
   ["Square", 79, "square"],
   ["Wide (4:3)", 26, "landscape"],
 ];
-import { IconLists, IconGoRound, IconChapter, IconRecord, IconInvite, IconRate, CurrentDivider } from "@/components/Icons";
-import { CalendarIcon, ShareIcon, PinIcon, KeyIcon, FishBullet } from "@/components/ClubIcons";
-import { SITE } from "@/lib/site";
 
 export const metadata: Metadata = {
   title: "Design system",
@@ -451,6 +452,29 @@ export default function DesignSystem() {
                 <BothThemes>
                   <Stars value={4} size={22} />
                 </BothThemes>
+              </div>
+            </div>
+
+            <div>
+              <h3 className="text-heading">Book row</h3>
+              <p className="help">
+                <Code>{"<BookCarousel>"}</Code> for every horizontal list of book covers: the homepage rows and &ldquo;Clubs loved these&rdquo;. It runs
+                edge to edge, opens on the middle book (or <Code>center</Code>), loops when scrolled, and has arrow buttons on wider screens. Each book
+                can carry a link, stars and a short note; give <Code>noteTitle</Code> the full detail behind the note (&ldquo;3 clubs&rdquo; lists every
+                club on hover). Pass <Code>bleed={"{false}"}</Code> to keep it inside a box.
+              </p>
+              <div className="mt-4">
+                <BookCarousel
+                  bleed={false}
+                  label="Example book row"
+                  books={[
+                    { t: "With the Old Breed", a: "E. B. Sledge", src: null, rating: 5, note: "Man Book Club" },
+                    { t: "The Anxious Generation", a: "Jonathan Haidt", src: null, rating: 4, note: "2 clubs", noteTitle: "Man Book Club, 21st Century Parenting Book Club" },
+                    { t: "The Screwtape Letters", a: "C. S. Lewis", src: null, rating: 5, note: "Man Book Club" },
+                    { t: "Endurance", a: "Alfred Lansing", src: null, rating: 5, note: "Man Book Club" },
+                    { t: "The New Dark Ages", a: "James Marriott", src: null, rating: 4.5, note: "Dad Book Club, Provo" },
+                  ]}
+                />
               </div>
             </div>
           </div>

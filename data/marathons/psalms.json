@@ -1,0 +1,69 @@
+{
+  "id": "psalms",
+  "title": "Psalms",
+  "shelf": "Scripture",
+  "tradition": "Bible",
+  "text": "kjv-old-testament",
+  "edition": "Word counts from the King James Version. Any translation works; counts differ by a few percent.",
+  "about": "All 150 Psalms: praise, lament and the songs of ascent. About four and a half hours aloud: one afternoon.",
+  "finish": {
+    "passage": "Psalm 150",
+    "note": "“Let every thing that hath breath praise the Lord.” Read it together, all at once."
+  },
+  "contributors": [],
+  "chunks": [
+    {
+      "from": "Psalms 1",
+      "to": "Psalms 20",
+      "difficulty": 3,
+      "label": "Psalms 1–20"
+    },
+    {
+      "from": "Psalms 21",
+      "to": "Psalms 41",
+      "difficulty": 3,
+      "label": "Psalms 21–41"
+    },
+    {
+      "from": "Psalms 42",
+      "to": "Psalms 72",
+      "difficulty": 3,
+      "label": "Psalms 42–72"
+    },
+    {
+      "from": "Psalms 73",
+      "to": "Psalms 89",
+      "difficulty": 3,
+      "label": "Psalms 73–89"
+    },
+    {
+      "from": "Psalms 90",
+      "to": "Psalms 106",
+      "difficulty": 3,
+      "label": "Psalms 90–106"
+    },
+    {
+      "from": "Psalms 107",
+      "to": "Psalms 118",
+      "difficulty": 3,
+      "label": "Psalms 107–118"
+    },
+    {
+      "from": "Psalms 119",
+      "to": "Psalms 119",
+      "difficulty": 4,
+      "label": "Psalm 119",
+      "setup": "The longest chapter in the Bible: 22 stanzas. Pass it round, one stanza each."
+    },
+    {
+      "from": "Psalms 120",
+      "to": "Psalms 150",
+      "difficulty": 2,
+      "label": "Psalms 120–150"
+    }
+  ],
+  "presets": [],
+  "books": [
+    "Psalms"
+  ]
+}

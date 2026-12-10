@@ -27,6 +27,10 @@ export type EventDetails = {
 
 export type TimeFormat = "12h" | "24h";
 
+/** Who can find a read-a-thon: on the Read-a-thons page and map, an anonymous "Private group" dot, or nowhere public. */
+export type Visibility = "listed" | "private" | "hidden";
+export type Where = { visibility: Visibility; lat: number | null; lng: number | null };
+
 export type EventPrivate = { address: string; email: string };
 
 export type PublicEvent = {

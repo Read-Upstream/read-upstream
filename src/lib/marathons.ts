@@ -27,7 +27,7 @@ export type Marathon = {
   id: string;
   title: string;
   shelf: "Seasonal" | "Scripture" | "Classics" | "Kids today";
-  /** Seasonal shelf only: "Christmas", "Spring", "Summer", "Halloween". */
+  /** The season or holiday it suits ("Christmas", "Easter"…). Puts it on the Seasonal shelf too. */
   season?: string;
   /** Tradition for scripture, author for other books. */
   tradition: string;

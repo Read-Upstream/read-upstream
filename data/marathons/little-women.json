@@ -1,0 +1,91 @@
+{
+  "id": "little-women",
+  "title": "Little Women",
+  "shelf": "Seasonal",
+  "season": "Thanksgiving",
+  "tradition": "Louisa May Alcott",
+  "text": "little-women",
+  "edition": "Word counts are estimates from the book's length for now. Any edition works; it's free on Project Gutenberg. Time your group on this page to tune the plan.",
+  "about": "Meg, Jo, Beth and Amy grow up through war, poverty and holidays. About nineteen hours aloud: the long Thanksgiving weekend.",
+  "finish": {
+    "passage": "The last chapter, “Harvest Time”",
+    "note": "Marmee's family gathered at Plumfield. Then go around: what are you thankful for this year?"
+  },
+  "contributors": [],
+  "chunks": [
+    {
+      "from": "Chapter 1",
+      "to": "Chapter 4",
+      "difficulty": 2,
+      "label": "Chapters 1–4",
+      "setup": "“Christmas won't be Christmas without any presents.” A cozy start: blankets and pie."
+    },
+    {
+      "from": "Chapter 5",
+      "to": "Chapter 8",
+      "difficulty": 2,
+      "label": "Chapters 5–8"
+    },
+    {
+      "from": "Chapter 9",
+      "to": "Chapter 12",
+      "difficulty": 2,
+      "label": "Chapters 9–12"
+    },
+    {
+      "from": "Chapter 13",
+      "to": "Chapter 16",
+      "difficulty": 2,
+      "label": "Chapters 13–16"
+    },
+    {
+      "from": "Chapter 17",
+      "to": "Chapter 20",
+      "difficulty": 2,
+      "label": "Chapters 17–20"
+    },
+    {
+      "from": "Chapter 21",
+      "to": "Chapter 24",
+      "difficulty": 2,
+      "label": "Chapters 21–24"
+    },
+    {
+      "from": "Chapter 25",
+      "to": "Chapter 28",
+      "difficulty": 2,
+      "label": "Chapters 25–28"
+    },
+    {
+      "from": "Chapter 29",
+      "to": "Chapter 32",
+      "difficulty": 2,
+      "label": "Chapters 29–32"
+    },
+    {
+      "from": "Chapter 33",
+      "to": "Chapter 36",
+      "difficulty": 2,
+      "label": "Chapters 33–36"
+    },
+    {
+      "from": "Chapter 37",
+      "to": "Chapter 40",
+      "difficulty": 2,
+      "label": "Chapters 37–40"
+    },
+    {
+      "from": "Chapter 41",
+      "to": "Chapter 44",
+      "difficulty": 2,
+      "label": "Chapters 41–44"
+    },
+    {
+      "from": "Chapter 45",
+      "to": "Chapter 47",
+      "difficulty": 2,
+      "label": "Chapters 45–47"
+    }
+  ],
+  "presets": []
+}

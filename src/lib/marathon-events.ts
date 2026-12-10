@@ -5,7 +5,7 @@ import { randomBytes, randomUUID } from "crypto";
 import { hashKey, keyMatches, serviceClient } from "./db";
 import { currentPerson } from "./members";
 import { MARATHONS } from "./marathons";
-import type { Answer, EventDetails, EventPrivate, Help, PublicEvent, Response } from "./marathon-event-types";
+import type { Answer, EventDetails, Visibility, Where, EventPrivate, Help, PublicEvent, Response } from "./marathon-event-types";
 
 /**
  * Read-a-thon invites. Supabase on Vercel (tables from migration 0005); locally, with
@@ -24,6 +24,11 @@ type EventRow = {
   created_at: string;
   /** The signed-in account that organizes it (migration 0028). */
   organizer_id?: string | null;
+  /** Migration 0027: shown on the Read-a-thons page and map; private ones only by town. */
+  listed?: boolean;
+  is_private?: boolean;
+  lat?: number | null;
+  lng?: number | null;
 };
 type ResponseRow = {
   id: string;
@@ -117,6 +122,7 @@ export async function createEvent(input: {
   details: EventDetails;
   priv: EventPrivate;
   ipHash: string;
+  where: Where;
 }): Promise<{ slug: string; key: string } | "rate_limited"> {
   const db = serviceClient();
   const since = new Date(Date.now() - 24 * 3600 * 1000).toISOString();
@@ -141,6 +147,7 @@ export async function createEvent(input: {
       organizer_key_hash: hashKey(key),
       creator_ip_hash: input.ipHash,
       ...(me ? { organizer_id: me.id } : {}),
+      ...whereRow(input.where),
     };
     if (db) {
       const { error } = await db.from("marathon_events").insert(row);
@@ -158,7 +165,15 @@ export async function createEvent(input: {
   throw new Error("Could not find a free address for this read-a-thon.");
 }
 
-export type OrganizerEvent = PublicEvent & { priv: EventPrivate; responses: Response[] };
+export type OrganizerEvent = PublicEvent & { priv: EventPrivate; responses: Response[]; visibility: Visibility };
+
+function visibilityOf(e: EventRow): Visibility {
+  return !e.listed ? "hidden" : e.is_private ? "private" : "listed";
+}
+
+function whereRow(w: Where) {
+  return { listed: w.visibility !== "hidden", is_private: w.visibility === "private", lat: w.lat, lng: w.lng };
+}
 
 /** The event with its private parts and replies, if the organizer key is right. */
 export async function organizerEvent(slug: string, key: string): Promise<OrganizerEvent | null> {
@@ -168,13 +183,13 @@ export async function organizerEvent(slug: string, key: string): Promise<Organiz
   const rows: ResponseRow[] = db
     ? must(await db.from("marathon_responses").select("*").eq("event_id", e.id).order("created_at"))
     : (await loadLocal()).responses.filter((r) => r.event_id === e.id);
-  return { ...toPublic(e), address: e.private.address || null, priv: e.private, responses: rows.map(toResponse) };
+  return { ...toPublic(e), address: e.private.address || null, priv: e.private, responses: rows.map(toResponse), visibility: visibilityOf(e) };
 }
 
 export async function updateEvent(
   slug: string,
   key: string,
-  patch: { details?: EventDetails; priv?: EventPrivate; finalDate?: string | null },
+  patch: { details?: EventDetails; priv?: EventPrivate; finalDate?: string | null; where?: Where },
 ): Promise<boolean> {
   const e = await eventBySlug(slug);
   if (!e || !(await canOrganize(e, key))) return false;
@@ -182,6 +197,11 @@ export async function updateEvent(
   if (patch.details) row.details = patch.details;
   if (patch.priv) row.private = patch.priv;
   if (patch.finalDate !== undefined) row.final_date = patch.finalDate;
+  if (patch.where) {
+    // Keep the old map point if the town lookup found nothing this time.
+    const w = { ...patch.where, lat: patch.where.lat ?? e.lat ?? null, lng: patch.where.lng ?? e.lng ?? null };
+    Object.assign(row, whereRow(w));
+  }
   const db = serviceClient();
   if (db) {
     must(await db.from("marathon_events").update({ ...row, updated_at: new Date().toISOString() }).eq("id", e.id));
@@ -248,13 +268,16 @@ export type ListedMarathonEvent = {
   town: string;
   lat: number | null;
   lng: number | null;
-  /** YYYY-MM-DD */
+  /** YYYY-MM-DD: the set date, or the earliest date option while the date is pending. */
   startDate: string;
+  /** Every date option while the group is still picking; just the set date once it's chosen. */
+  dateOptions: string[];
+  datePending: boolean;
   days: number;
   isPrivate: boolean;
 };
 
-type ListedRow = EventRow & { listed?: boolean; is_private?: boolean; lat?: number | null; lng?: number | null };
+type ListedRow = EventRow;
 
 function addDays(iso: string, n: number) {
   const [y, m, d] = iso.split("-").map(Number);
@@ -262,9 +285,10 @@ function addDays(iso: string, n: number) {
 }
 
 /**
- * Upcoming marathons the organizer chose to list (homepage map, /marathons).
- * Only events with a set date. Private ones keep their town but lose their name
- * and link. Returns [] if the listing columns (migration 0027) aren't there yet.
+ * Upcoming read-a-thons from the invites organizers made, for the homepage map and
+ * /read-a-thons. Includes ones whose date is still being picked. Private ones keep
+ * their town but lose their name and link. Returns [] if the listing columns
+ * (migration 0027) aren't there yet.
  */
 export async function listedMarathonEvents(): Promise<ListedMarathonEvent[]> {
   let rows: ListedRow[] = [];
@@ -274,12 +298,11 @@ export async function listedMarathonEvents(): Promise<ListedMarathonEvent[]> {
       const { data, error } = await db
         .from("marathon_events")
         .select("slug, marathon_id, details, final_date, is_private, lat, lng")
-        .eq("listed", true)
-        .not("final_date", "is", null);
+        .eq("listed", true);
       if (error) return [];
       rows = (data ?? []) as ListedRow[];
     } else {
-      rows = ((await loadLocal()).events as ListedRow[]).filter((e) => e.listed && e.final_date);
+      rows = (await loadLocal()).events.filter((e) => e.listed);
     }
   } catch {
     return [];
@@ -287,10 +310,14 @@ export async function listedMarathonEvents(): Promise<ListedMarathonEvent[]> {
   const today = new Date().toISOString().slice(0, 10);
   const titles = new Map(MARATHONS.map((m) => [m.id, m.title]));
   return rows
-    .map((e): ListedMarathonEvent => {
+    .flatMap((e): ListedMarathonEvent[] => {
       const isPrivate = Boolean(e.is_private);
       const days = Math.max(1, e.details.days?.length ?? 1);
-      return {
+      const options = e.final_date ? [e.final_date] : [...(e.details.dates ?? [])].sort();
+      // Drop options that are already over; a pending event with none left is gone.
+      const live = options.filter((d) => addDays(d, days - 1) >= addDays(today, -1));
+      if (!live.length) return [];
+      return [{
         slug: isPrivate ? null : e.slug,
         marathonId: e.marathon_id,
         title: titles.get(e.marathon_id) ?? e.marathon_id,
@@ -298,13 +325,26 @@ export async function listedMarathonEvents(): Promise<ListedMarathonEvent[]> {
         town: e.details.town,
         lat: typeof e.lat === "number" ? e.lat : null,
         lng: typeof e.lng === "number" ? e.lng : null,
-        startDate: e.final_date as string,
+        startDate: live[0],
+        dateOptions: live,
+        datePending: !e.final_date,
         days,
         isPrivate,
-      };
+      }];
     })
-    .filter((e) => addDays(e.startDate, e.days - 1) >= addDays(today, -1))
     .sort((a, b) => a.startDate.localeCompare(b.startDate));
+}
+
+/** "Date pending: Fri, Jan 1 or Fri, Jan 15" style label pieces, shared by the homepage and /read-a-thons. */
+export function pendingLabel(options: string[], days = 1) {
+  const md = (iso: string) => new Date(`${iso}T12:00:00Z`).toLocaleDateString("en-US", { month: "short", day: "numeric", timeZone: "UTC" });
+  const d = (iso: string) => {
+    if (days < 2) return md(iso);
+    const end = addDays(iso, days - 1);
+    return end.slice(0, 7) === iso.slice(0, 7) ? `${md(iso)}–${Number(end.slice(8))}` : `${md(iso)}–${md(end)}`;
+  };
+  const xs = options.map(d);
+  return `Date pending: ${xs.length < 3 ? xs.join(" or ") : `${xs.slice(0, -1).join(", ")} or ${xs[xs.length - 1]}`}`;
 }
 
 /** Opening a valid organizer link while signed in ties the marathon to that account, if nobody has it yet. */

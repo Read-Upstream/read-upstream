@@ -1,15 +1,35 @@
 "use client";
 import { useEffect, useRef, useState } from "react";
+import Link from "next/link";
 import { Cover } from "@/components/Cover";
-
-export type CarouselBook = { t: string; a: string; src: string | null; note: string };
+import { Stars } from "@/components/Stars";
 
 /**
+ * One book in the row. note: a short line under the title (a club, a list, "3 clubs").
+ * noteTitle: the full detail behind the note, shown on hover (e.g. every club's name). href: where the book links.
+ * rating: stars, 1 to 5 in half steps.
+ */
+export type CarouselBook = { t: string; a: string; src: string | null; note: string; noteTitle?: string; href?: string; rating?: number | null };
+
+/**
+ * The design system's book row: use it for every horizontal list of book covers.
  * A full-width row of books that opens centred on `center` (the best book; x.5 centres between two) and loops:
  * scroll far enough either way and you come back round to where you started.
  * The list is drawn three times; when you settle in the outer copies we jump, unseen, to the same spot in the middle one.
  */
-export function BookCarousel({ books, center, label }: { books: CarouselBook[]; center: number; label: string }) {
+export function BookCarousel({
+  books,
+  center = (books.length - 1) / 2,
+  label,
+  bleed = true,
+}: {
+  books: CarouselBook[];
+  /** Index to open on; defaults to the middle. */
+  center?: number;
+  label: string;
+  /** Run edge to edge of the window (the default), or stay inside its container. */
+  bleed?: boolean;
+}) {
   const ref = useRef<HTMLDivElement>(null);
   const [ready, setReady] = useState(false);
 
@@ -54,7 +74,7 @@ export function BookCarousel({ books, center, label }: { books: CarouselBook[]; 
   };
 
   return (
-    <div className="relative mx-[calc(50%-50vw)]">
+    <div className={`relative ${bleed ? "mx-[calc(50%-50vw)]" : ""}`}>
       <div
         ref={ref}
         role="region"
@@ -72,12 +92,7 @@ export function BookCarousel({ books, center, label }: { books: CarouselBook[]; 
                 aria-hidden={c !== 1 || undefined}
                 className="w-32 shrink-0 text-sm sm:w-36"
               >
-                <Cover src={b.src} title={b.t} author={b.a} className="w-full text-[10px]" />
-                <p className="mt-2 line-clamp-2 min-h-[2.5em] leading-tight" title={b.a ? `${b.t}, ${b.a}` : b.t}>
-                  <span className="font-semibold">{b.t}</span>
-                  {b.a && <span className="text-fg-muted"> {b.a}</span>}
-                </p>
-                <p className="mt-1 line-clamp-1 text-xs text-fg-muted">{b.note}</p>
+                <BookBody b={b} />
               </li>
             )),
           )}
@@ -98,4 +113,22 @@ export function BookCarousel({ books, center, label }: { books: CarouselBook[]; 
       ))}
     </div>
   );
+}
+
+function BookBody({ b }: { b: CarouselBook }) {
+  const body = (
+    <>
+      <Cover src={b.src} title={b.t} author={b.a} className="w-full text-[10px]" />
+      <p className="mt-2 line-clamp-2 min-h-[2.5em] leading-tight text-fg" title={b.a ? `${b.t}, ${b.a}` : b.t}>
+        <span className="font-semibold">{b.t}</span>
+        {b.a && <span className="text-fg-muted"> {b.a}</span>}
+      </p>
+      {b.rating ? <div className="mt-1"><Stars value={b.rating} size={14} /></div> : null}
+      <p className="mt-1 line-clamp-1 text-xs text-fg-muted" title={b.noteTitle}>
+        {b.noteTitle ? <span className="cursor-help underline decoration-dotted underline-offset-2">{b.note}</span> : b.note}
+        {b.noteTitle && <span className="sr-only">: {b.noteTitle}</span>}
+      </p>
+    </>
+  );
+  return b.href ? <Link href={b.href} className="block no-underline">{body}</Link> : body;
 }

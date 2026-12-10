@@ -126,3 +126,19 @@ export async function placeDetails(placeId: string, session = ""): Promise<Addre
     return null;
   }
 }
+
+/** A rough map point for a town like "Sundance, Utah" (for read-a-thon dots). Null if not found or too slow. */
+export async function townPoint(town: string): Promise<{ lat: number; lng: number } | null> {
+  if (town.trim().length < 2) return null;
+  try {
+    const url = `https://photon.komoot.io/api/?q=${encodeURIComponent(town)}&limit=5&lang=en&layer=city&layer=locality&layer=district&lat=39.5&lon=-98.35`;
+    const res = await fetch(url, { headers: { "User-Agent": UA }, signal: AbortSignal.timeout(3000) });
+    if (!res.ok) return null;
+    const data = (await res.json()) as { features?: PhotonFeature[] };
+    const f = (data.features ?? []).find((x) => !x.properties?.countrycode || x.properties.countrycode === "US");
+    const [lng, lat] = f?.geometry?.coordinates ?? [];
+    return typeof lat === "number" && typeof lng === "number" ? { lat, lng } : null;
+  } catch {
+    return null;
+  }
+}

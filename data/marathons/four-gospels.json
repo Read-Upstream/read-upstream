@@ -2,6 +2,7 @@
   "id": "four-gospels",
   "title": "The Four Gospels",
   "shelf": "Scripture",
+  "season": "Easter",
   "tradition": "Christian",
   "text": "kjv-new-testament",
   "books": [

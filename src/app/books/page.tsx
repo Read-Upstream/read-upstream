@@ -6,7 +6,8 @@ import { BOOKS, bookBySlug, bookHref, coverFor, LISTS } from "@/lib/books";
 import { BookSearch } from "./BookSearch";
 import { clubCatalog } from "@/lib/club-books";
 
-export const dynamic = "force-dynamic";
+/** Served from cache, refreshed at most once a minute. */
+export const revalidate = 60;
 
 export const metadata: Metadata = {
   title: "Books for book clubs",

@@ -54,6 +54,12 @@ select.field {
   background-size: 0.75rem;
 }
 
+/* The thin bar along the top of the page while the next page loads (src/app/loading.tsx). */
+@keyframes ru-load {
+  0% { transform: translateX(-100%); }
+  100% { transform: translateX(300%); }
+}
+
 /* Current lines that flow. Put .flow on an SVG <g> of wave paths and set --wave to one wavelength
    (in the SVG's user units) and the paths slide by exactly that much, so the loop is seamless.
    Transform-only, so it costs almost nothing; off for reduced motion. */

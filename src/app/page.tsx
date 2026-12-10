@@ -30,7 +30,7 @@ import { todayISO } from "@/lib/dates";
 import { catalogCover, cachedCover } from "@/lib/covers";
 import { bookCover } from "@/lib/books";
 import { UsMap, projectUS, type MapDot, type MapPin } from "@/components/UsMap";
-import { listedMarathonEvents } from "@/lib/marathon-events";
+import { listedMarathonEvents, pendingLabel } from "@/lib/marathon-events";
 import { AUDIENCE_LABEL, cityOf } from "@/lib/clubs";
 import { topTags } from "@/lib/tags";
 import { monthLabel } from "@/lib/history";
@@ -39,7 +39,8 @@ import { BOOK, SOURCES, LEAD_QUOTE, STATS, BOOK_QUOTE, COGNITION_QUOTE, type Sou
 import { QuoteCarousel } from "@/components/QuoteCarousel";
 import booksData from "@/data/books.json";
 
-export const dynamic = "force-dynamic";
+/** Built ahead and served from Vercel's cache, refreshed at most once a minute, so a click lands at once. Club edits call revalidatePath("/"). */
+export const revalidate = 60;
 
 type B = { id: number; t: string; a: string; c?: number; isbn?: string; l: string[]; k?: boolean; topic?: string };
 type L = { id: string; name: string; by: string; audience: string; url?: string | null };
@@ -49,10 +50,33 @@ const START_LABEL = "Start a book club with your community";
 const SOURCE_ORDER: SourceKey[] = ["essay", "atus", "naep", "larb"];
 const ref = (k: SourceKey) => SOURCE_ORDER.indexOf(k) + 1;
 
+/** The current running off the right edge of a band, from its top corner to its bottom one. */
+function StreamEdge() {
+  return (
+    <svg
+      viewBox="0 0 400 300"
+      preserveAspectRatio="xMaxYMid slice"
+      className="pointer-events-none absolute inset-y-0 right-0 h-full w-2/3 opacity-40 [mask-image:linear-gradient(to_right,transparent,black_45%)] sm:w-1/2"
+      aria-hidden="true"
+    >
+      <g fill="none" stroke="var(--illustration)" strokeWidth="1.4" strokeLinecap="round" transform="rotate(-20 200 150)">
+        <g className="flow" style={{ "--wave": 120, "--flow-time": "12s" } as CSSProperties}>
+          {Array.from({ length: 16 }, (_, i) => (
+            <path key={i} d={`M-220 ${-40 + i * 26} q 30 -7 60 0${" t 60 0".repeat(16)}`} />
+          ))}
+        </g>
+      </g>
+    </svg>
+  );
+}
+
 function Ref({ k, onInk = false }: { k: SourceKey; onInk?: boolean }) {
   return (
     <a
-      href={`#src-${k}`}
+      href={SOURCES[k].url}
+      title={SOURCES[k].label}
+      target="_blank"
+      rel="noopener noreferrer"
       className={`ml-0.5 align-super text-xs font-semibold no-underline hover:underline ${onInk ? "text-on-band/80" : "text-fg-muted"}`}
     >
       [{ref(k)}]
@@ -299,6 +323,9 @@ export default async function Home() {
   });
   const provo = clubs.find((c) => c.slug === "provo-dads") ?? null;
   const stats = clubStats(clubs);
+  // Up to 5 clubs, longest-standing first; past that, /clubs lists them all. As many read-a-thons as clubs.
+  const shownClubs = stats.all.slice(0, 5);
+  const shownMarathons = marathons.slice(0, Math.max(shownClubs.length, 1));
   const pins: MapPin[] = stats.started.flatMap(({ c }) => {
     const xy = c.pin ? projectUS(c.pin.lat, c.pin.lng) : null;
     if (!xy) return [];
@@ -471,6 +498,96 @@ export default async function Home() {
         <ol className="mt-4">
           <Tool
             n={1}
+            icon={<IconFriends className="size-14" />}
+            title="Tried and true solutions and tools"
+            lead="Book clubs and read-a-thons already running on Read Upstream, using the same free tools you get."
+          >
+            <div id="clubs-map" className="scroll-mt-20">
+              <UsMap
+                className="mx-auto w-full max-w-4xl"
+                pins={pins}
+                online={stats.all.filter((x) => x.c.online).map((x) => x.c.name)}
+                dots={marathonDots}
+              />
+              {marathons.length > 0 && (
+                <p className="mt-2 flex items-center justify-center gap-2 text-sm text-fg-muted">
+                  <svg width="14" height="14" viewBox="-10 -10 20 20" aria-hidden="true"><circle r="8" fill="var(--surface)" stroke="var(--fg)" strokeWidth="2" /><circle r="4" fill="var(--accent)" /></svg>
+                  Read-a-thon
+                </p>
+              )}
+
+              <div className="mt-8 grid gap-10 md:grid-cols-[2fr_1fr]">
+                <div>
+                  <h3 className="label">Read Upstream book clubs</h3>
+                  <ul className="mt-2 divide-y divide-line border-y border-line">
+                    {shownClubs.map(({ c, start }) => {
+                      const upcoming = stats.upcoming.some((u) => u.c === c);
+                      const focus = topTags([...c.meetings].reverse().map((m) => m.book_title)).map((t) => t.label);
+                      const where = c.online ? "Online" : stats.placeOf(c) || "Somewhere new";
+                      const when = upcoming ? `Starting ${monthLabel(start!)}` : `Since ${monthLabel(start!)}`;
+                      return (
+                        <li key={c.slug} className="flex min-h-[5.5rem] items-center gap-3 py-3">
+                          <AudienceIcon audience={c.audience} size={32} />
+                          <div className="min-w-0 flex-1">
+                            <Link href={`/c/${c.slug}`} className="serif text-lg leading-tight hover:underline">{c.name}</Link>
+                            <p className="text-sm text-fg-muted">{AUDIENCE_LABEL[c.audience]} · {where} · {when}</p>
+                            {focus.length > 0 && <p className="text-sm text-fg-muted">Mostly reads {focus.join(", ")}</p>}
+                          </div>
+                          {upcoming && c.open_signup && (
+                            <Link href={`/c/${c.slug}`} className="btn-secondary min-h-10 shrink-0 whitespace-nowrap px-3 text-sm">Sign up</Link>
+                          )}
+                        </li>
+                      );
+                    })}
+                  </ul>
+                  {stats.all.length > shownClubs.length && (
+                    <p className="mt-3 text-sm">
+                      <Link href="/clubs" className="link">See all {stats.all.length} book clubs</Link>
+                    </p>
+                  )}
+                </div>
+
+                <div>
+                  <h3 className="label">Upcoming read-a-thons</h3>
+                  {shownMarathons.length > 0 ? (
+                    <ul className="mt-2 divide-y divide-line border-y border-line">
+                      {shownMarathons.map((m, i) => (
+                        <li key={m.slug ?? `${m.marathonId}-${i}`} className="flex min-h-[5.5rem] flex-col justify-center py-3">
+                          {m.slug ? (
+                            <Link href={`/read-a-thons/e/${m.slug}`} className="serif text-lg leading-tight hover:underline">{m.title}</Link>
+                          ) : (
+                            <span className="serif text-lg leading-tight">{m.title}</span>
+                          )}
+                          <p className="text-sm text-fg-muted">{m.group} · {m.town}</p>
+                          <p className="text-sm text-fg-muted">{marathonDates(m.startDate, m.days)}</p>
+                        </li>
+                      ))}
+                    </ul>
+                  ) : (
+                    <p className="mt-2 border-y border-line py-3 text-sm text-fg-muted">None scheduled yet.</p>
+                  )}
+                  <p className="mt-3 text-sm">
+                    <Link href="/read-a-thons" className="link">
+                      {marathons.length > shownMarathons.length ? `See all ${marathons.length} read-a-thons` : "Plan a read-a-thon"}
+                    </Link>
+                  </p>
+                </div>
+              </div>
+
+              <div className="mt-8 flex flex-wrap items-center gap-x-6 gap-y-3">
+                <Link href="/start" className="btn-primary">
+                  {START_LABEL}
+                </Link>
+                <p className="text-fg-muted">
+                  Already in a book club? <Link href="/bring" className="link">Bring it here</Link>.{" "}
+                  <Link href="/clubs" className="link">See what clubs are reading</Link>.
+                </p>
+              </div>
+            </div>
+          </Tool>
+
+          <Tool
+            n={2}
             icon={<IconLists className="size-14" />}
             title="Book lists you can trust"
             lead="Turn trusted best-book lists on and off. Books rise by how many of your chosen lists agree, so the next pick is never a guess."
@@ -513,108 +630,10 @@ export default async function Home() {
             </div>
             <Link href="/lists" className="btn-secondary mt-5">Choose your lists</Link>
 
-            <div id="clubs-map" className="mt-14 scroll-mt-20">
-              <UsMap
-                className="mx-auto w-full max-w-4xl"
-                pins={pins}
-                online={stats.all.filter((x) => x.c.online).map((x) => x.c.name)}
-                dots={marathonDots}
-              />
-              {marathons.length > 0 && (
-                <p className="mt-2 flex items-center justify-center gap-2 text-sm text-fg-muted">
-                  <svg width="14" height="14" viewBox="-10 -10 20 20" aria-hidden="true"><circle r="8" fill="var(--surface)" stroke="var(--fg)" strokeWidth="2" /><circle r="4" fill="var(--accent)" /></svg>
-                  Read-a-thon
-                </p>
-              )}
-
-              <p className="label mt-8">Read Upstream book clubs</p>
-              <table className="mt-2 w-full border-y border-line text-left">
-                <thead className="sr-only sm:not-sr-only">
-                  <tr className="border-b border-line text-sm text-fg-muted">
-                    <th scope="col" className="py-2 pr-4 font-semibold">Club</th>
-                    <th scope="col" className="hidden py-2 pr-4 font-semibold sm:table-cell">Where</th>
-                    <th scope="col" className="hidden py-2 pr-4 font-semibold md:table-cell">Mostly reads</th>
-                    <th scope="col" className="py-2"><span className="sr-only">Join</span></th>
-                  </tr>
-                </thead>
-                <tbody className="divide-y divide-line">
-                  {stats.all.map(({ c, start }) => {
-                    const upcoming = stats.upcoming.some((u) => u.c === c);
-                    const focus = topTags([...c.meetings].reverse().map((m) => m.book_title)).map((t) => t.label);
-                    const where = c.online ? "Online" : stats.placeOf(c) || "Somewhere new";
-                    const when = upcoming ? `Starting ${monthLabel(start!)}` : `Since ${monthLabel(start!)}`;
-                    return (
-                      <tr key={c.slug} className="align-middle">
-                        <td className="py-3 pr-4">
-                          <div className="flex items-center gap-3">
-                            <AudienceIcon audience={c.audience} size={32} />
-                            <div className="min-w-0">
-                              <Link href={`/c/${c.slug}`} className="serif text-lg leading-tight hover:underline">{c.name}</Link>
-                              <p className="text-sm text-fg-muted">
-                                {AUDIENCE_LABEL[c.audience]}
-                                <span className="sm:hidden"> · {where} · {when}</span>
-                              </p>
-                              {focus.length > 0 && <p className="text-sm text-fg-muted md:hidden">{focus.join(", ")}</p>}
-                            </div>
-                          </div>
-                        </td>
-                        <td className="hidden py-3 pr-4 text-sm sm:table-cell">
-                          {where}
-                          <span className="block text-fg-muted">{when}</span>
-                        </td>
-                        <td className="hidden py-3 pr-4 text-sm text-fg-muted md:table-cell">{focus.join(", ")}</td>
-                        <td className="py-3 text-right">
-                          {upcoming && c.open_signup && (
-                            <Link href={`/c/${c.slug}`} className="btn-secondary min-h-10 whitespace-nowrap px-3 text-sm">Sign up</Link>
-                          )}
-                        </td>
-                      </tr>
-                    );
-                  })}
-                </tbody>
-              </table>
-
-              {marathons.length > 0 && (
-                <details className="group mt-6 rounded-lg border border-line bg-surface">
-                  <summary className="flex min-h-12 cursor-pointer list-none items-center justify-between gap-3 px-4 font-semibold [&::-webkit-details-marker]:hidden">
-                    Read-a-thons ({marathons.length})
-                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true" className="transition-transform group-open:rotate-180"><path d="M6 9l6 6 6-6" /></svg>
-                  </summary>
-                  <ul className="divide-y divide-line border-t border-line px-4">
-                    {marathons.map((m, i) => (
-                      <li key={m.slug ?? `${m.marathonId}-${i}`} className="flex flex-wrap items-baseline justify-between gap-x-4 gap-y-1 py-3">
-                        <div className="min-w-0">
-                          {m.slug ? (
-                            <Link href={`/read-a-thons/e/${m.slug}`} className="serif text-lg hover:underline">{m.title}</Link>
-                          ) : (
-                            <span className="serif text-lg">{m.title}</span>
-                          )}
-                          <p className="text-sm text-fg-muted">{m.group} · {m.town}</p>
-                        </div>
-                        <span className="text-sm">{marathonDates(m.startDate, m.days)}</span>
-                      </li>
-                    ))}
-                  </ul>
-                  <p className="border-t border-line px-4 py-3 text-sm">
-                    <Link href="/read-a-thons" className="link">Plan a read-a-thon</Link>
-                  </p>
-                </details>
-              )}
-
-              <div className="mt-8 flex flex-wrap items-center gap-x-6 gap-y-3">
-                <Link href="/start" className="btn-primary">
-                  {START_LABEL}
-                </Link>
-                <p className="text-fg-muted">
-                  Already in a book club? <Link href="/bring" className="link">Bring it here</Link>.{" "}
-                  <Link href="/clubs" className="link">See what clubs are reading</Link>.
-                </p>
-              </div>
-            </div>
           </Tool>
 
           <Tool
-            n={2}
+            n={3}
             icon={<IconGoRound className="size-14" />}
             title="A format that works"
             lead="Four steps to get going, and one simple way to run every meeting after that."
@@ -641,7 +660,7 @@ export default async function Home() {
           </Tool>
 
           <Tool
-            n={3}
+            n={4}
             icon={<IconChapter className="size-14" />}
             title="A page for your book club"
             lead="One link for everything your club needs to know, so nobody has to dig through a group chat."
@@ -650,7 +669,7 @@ export default async function Home() {
           </Tool>
 
           <Tool
-            n={4}
+            n={5}
             icon={<IconRecord className="size-14" />}
             title="Reflection and inspiration"
             lead="A lasting record of everything your club has read, and plenty of ideas for what to read next."
@@ -669,21 +688,20 @@ export default async function Home() {
         </ol>
       </section>
 
-      <section className="mx-auto max-w-5xl px-4 pt-6 pb-8" aria-labelledby="marathons-h">
-        <div className="card grid gap-4 p-6 sm:grid-cols-[2fr_1fr] sm:items-center">
-          <div>
-            <p className="eyebrow">Also free</p>
-            <h2 id="marathons-h" className="mt-1 text-headline">Read a whole book aloud, together</h2>
-            <p className="mt-2 max-w-2xl">
-              The lists help you choose what to read. A read-a-thon is how you read one thing all the way through: a group, one
-              voice at a time, cover to cover in a day or a weekend. Plans with done-by times, a pacing calculator and invites.
-            </p>
-          </div>
-          <Link href="/read-a-thons" className="btn-secondary justify-self-start sm:justify-self-end">See the read-a-thons</Link>
+      <section className="relative mt-6 overflow-hidden border-y border-line bg-surface py-16" aria-labelledby="marathons-h">
+        <div className="relative z-10 mx-auto max-w-5xl px-4">
+          <p className="eyebrow">Also free</p>
+          <h2 id="marathons-h" className="mt-2 max-w-2xl text-title">Read a whole book aloud, together</h2>
+          <p className="mt-4 max-w-xl text-lg">
+            The lists help you choose what to read. A read-a-thon is how you read one thing all the way through: a group, one voice
+            at a time, cover to cover in a day or a weekend. Plans with done-by times, a pacing calculator and invites.
+          </p>
+          <Link href="/read-a-thons" className="btn-secondary mt-8">See the read-a-thons</Link>
         </div>
+        <StreamEdge />
       </section>
 
-      <section className="relative mt-6 overflow-hidden bg-band py-16 text-on-band" aria-labelledby="start-h">
+      <section className="relative overflow-hidden bg-band py-16 text-on-band" aria-labelledby="start-h">
         <div className="relative z-10 mx-auto max-w-5xl px-4">
           <h2 id="start-h" className="max-w-2xl text-title text-on-band">{START_LABEL}</h2>
           <p className="mt-4 max-w-xl text-lg">
@@ -692,27 +710,9 @@ export default async function Home() {
           </p>
           <Link href="/start" className="btn-primary mt-8">Start a book club</Link>
         </div>
-        <svg viewBox="0 0 400 200" className="absolute -bottom-6 right-0 h-48 w-auto opacity-40 [mask-image:linear-gradient(to_right,transparent,black_35%)] sm:h-64" aria-hidden="true">
-          <g fill="none" stroke="var(--illustration)" strokeWidth="1.4" strokeLinecap="round" transform="rotate(-20 200 100)">
-            <g className="flow" style={{ "--wave": 120, "--flow-time": "12s" } as CSSProperties}>
-              {[0, 1, 2, 3, 4, 5, 6].map((i) => (
-                <path key={i} d={`M-160 ${40 + i * 22} q 30 -7 60 0${" t 60 0".repeat(13)}`} />
-              ))}
-            </g>
-          </g>
-        </svg>
+        <StreamEdge />
       </section>
 
-      <section className="mx-auto max-w-5xl px-4 pt-10" aria-labelledby="sources-h">
-        <h2 id="sources-h" className="text-lg">Sources</h2>
-        <ol className="mt-2 space-y-1 text-sm text-fg-muted">
-          {SOURCE_ORDER.map((k, i) => (
-            <li key={k} id={`src-${k}`} className="scroll-mt-4">
-              [{i + 1}] <a href={SOURCES[k].url} className="text-fg-muted underline">{SOURCES[k].label}</a>
-            </li>
-          ))}
-        </ol>
-      </section>
     </>
   );
 }

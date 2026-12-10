@@ -1,0 +1,78 @@
+{
+  "id": "ten-to-twenty-five",
+  "title": "10 to 25",
+  "shelf": "Kids today",
+  "tradition": "David Yeager",
+  "text": "ten-to-twenty-five",
+  "edition": "Still in copyright, so word counts are estimates and the plan cuts it into equal sections by length: mark where each section starts in your copy. Bring your own copies; time your group on this page to tune the plan.",
+  "about": "How to motivate young people by respecting them: the mentor mindset. About eleven and a half hours aloud: a Friday night and Saturday for parents, coaches and teachers.",
+  "finish": {
+    "passage": "The last chapter",
+    "note": "Then go around: one thing you'll stop doing, and one you'll start."
+  },
+  "contributors": [],
+  "chunks": [
+    {
+      "from": "Section 1",
+      "to": "Section 1",
+      "difficulty": 3,
+      "label": "Section 1 of 10",
+      "setup": "Start with the introduction. Ask every adult to think of one young person they lead."
+    },
+    {
+      "from": "Section 2",
+      "to": "Section 2",
+      "difficulty": 3,
+      "label": "Section 2 of 10"
+    },
+    {
+      "from": "Section 3",
+      "to": "Section 3",
+      "difficulty": 3,
+      "label": "Section 3 of 10"
+    },
+    {
+      "from": "Section 4",
+      "to": "Section 4",
+      "difficulty": 3,
+      "label": "Section 4 of 10"
+    },
+    {
+      "from": "Section 5",
+      "to": "Section 5",
+      "difficulty": 3,
+      "label": "Section 5 of 10"
+    },
+    {
+      "from": "Section 6",
+      "to": "Section 6",
+      "difficulty": 3,
+      "label": "Section 6 of 10"
+    },
+    {
+      "from": "Section 7",
+      "to": "Section 7",
+      "difficulty": 3,
+      "label": "Section 7 of 10"
+    },
+    {
+      "from": "Section 8",
+      "to": "Section 8",
+      "difficulty": 3,
+      "label": "Section 8 of 10"
+    },
+    {
+      "from": "Section 9",
+      "to": "Section 9",
+      "difficulty": 3,
+      "label": "Section 9 of 10"
+    },
+    {
+      "from": "Section 10",
+      "to": "Section 10",
+      "difficulty": 3,
+      "label": "Section 10 of 10"
+    }
+  ],
+  "presets": []
+}

@@ -1,0 +1,67 @@
+{
+  "id": "red-badge-of-courage",
+  "title": "The Red Badge of Courage",
+  "shelf": "Seasonal",
+  "season": "Veterans Day",
+  "tradition": "Stephen Crane",
+  "text": "red-badge-of-courage",
+  "edition": "Word counts are estimates from the book's length for now. Any edition works; it's free on Project Gutenberg. Time your group on this page to tune the plan.",
+  "about": "A young Union soldier's first battle, from the inside. About five hours aloud: Veterans Day, with a veteran invited to finish it.",
+  "finish": {
+    "passage": "The last chapter",
+    "note": "Henry walks away from the battle changed. Then ask your veteran guest what Crane got right."
+  },
+  "contributors": [],
+  "chunks": [
+    {
+      "from": "Chapter 1",
+      "to": "Chapter 3",
+      "difficulty": 3,
+      "label": "Chapters 1–3",
+      "setup": "Crane writes soldiers' dialect. Read it plainly."
+    },
+    {
+      "from": "Chapter 4",
+      "to": "Chapter 6",
+      "difficulty": 3,
+      "label": "Chapters 4–6"
+    },
+    {
+      "from": "Chapter 7",
+      "to": "Chapter 9",
+      "difficulty": 3,
+      "label": "Chapters 7–9"
+    },
+    {
+      "from": "Chapter 10",
+      "to": "Chapter 12",
+      "difficulty": 3,
+      "label": "Chapters 10–12"
+    },
+    {
+      "from": "Chapter 13",
+      "to": "Chapter 15",
+      "difficulty": 3,
+      "label": "Chapters 13–15"
+    },
+    {
+      "from": "Chapter 16",
+      "to": "Chapter 18",
+      "difficulty": 3,
+      "label": "Chapters 16–18"
+    },
+    {
+      "from": "Chapter 19",
+      "to": "Chapter 21",
+      "difficulty": 3,
+      "label": "Chapters 19–21"
+    },
+    {
+      "from": "Chapter 22",
+      "to": "Chapter 24",
+      "difficulty": 3,
+      "label": "Chapters 22–24"
+    }
+  ],
+  "presets": []
+}

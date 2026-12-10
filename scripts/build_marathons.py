@@ -44,6 +44,8 @@ def label_for(c, a, b):
 # stretches the pace to fit. A format fits if the group reads 130 to 215 words a minute.
 FORMATS = [
     ("evening", "One evening", [("Evening", "18:00", "21:30")], [("Hot cocoa", "19:45", 15)]),
+    ("morning", "One morning", [("Morning", "08:30", "11:30")], [("Snack", "10:00", 15)]),
+    ("afternoon", "One afternoon", [("Afternoon", "12:30", "17:30")], [("Snack", "15:00", 15)]),
     ("day", "One day", [("Saturday", "08:30", "18:00")], [("Activity", "10:45", 20), ("Lunch", "12:30", 45), ("Activity", "15:30", 20)]),
     ("long-day", "One long day", [("Saturday", "07:30", "21:30")], [("Activity", "10:15", 20), ("Lunch", "12:30", 45), ("Activity", "15:30", 20), ("Dinner", "18:00", 45)]),
     ("fri-sat", "Friday night and Saturday", [("Friday", "18:00", "21:30"), ("Saturday", "08:30", "18:00")], [("Lunch", "12:30", 45), ("Activity", "15:30", 20)]),

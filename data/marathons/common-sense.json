@@ -1,0 +1,49 @@
+{
+  "id": "common-sense",
+  "title": "Common Sense",
+  "shelf": "Seasonal",
+  "season": "Fourth of July",
+  "tradition": "Thomas Paine",
+  "text": "common-sense",
+  "edition": "Word counts are estimates from the book's length for now. Any edition works; it's free on Project Gutenberg. Time your group on this page to tune the plan.",
+  "about": "The pamphlet that argued the colonies into independence. About two and a quarter hours aloud: a Fourth of July morning before the parade.",
+  "finish": {
+    "passage": "The last paragraph of the Appendix",
+    "note": "Then read the Declaration's second paragraph together, and go around: what would you argue for?"
+  },
+  "contributors": [],
+  "chunks": [
+    {
+      "from": "Introduction 1",
+      "to": "Section 1",
+      "difficulty": 3,
+      "label": "Introduction and Section 1"
+    },
+    {
+      "from": "Section 2",
+      "to": "Section 2",
+      "difficulty": 4,
+      "label": "Section 2: Monarchy"
+    },
+    {
+      "from": "Section 3",
+      "to": "Section 3",
+      "difficulty": 4,
+      "label": "Section 3: The present state of America",
+      "setup": "The longest section. Hand it over halfway."
+    },
+    {
+      "from": "Section 4",
+      "to": "Section 4",
+      "difficulty": 4,
+      "label": "Section 4: America's ability"
+    },
+    {
+      "from": "Appendix 1",
+      "to": "Appendix 1",
+      "difficulty": 3,
+      "label": "Appendix"
+    }
+  ],
+  "presets": []
+}
