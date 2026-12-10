@@ -5,6 +5,7 @@ import { clubsOf, currentPerson, remindersOn } from "@/lib/members";
 import { RemindersToggle } from "./RemindersToggle";
 import { ClubEmailsToggle } from "./ClubEmailsToggle";
 import { clubEmailsOn } from "@/lib/club-email";
+import { emailOn } from "@/lib/email";
 import { AUDIENCE_LABEL } from "@/lib/clubs";
 import type { Audience } from "@/lib/types";
 import { AudienceIcon } from "@/components/ClubIcons";
@@ -128,7 +129,12 @@ export default async function Me() {
         </section>
       )}
 
-      {clubs.length > 0 && (
+      {clubs.length > 0 && !emailOn() && (
+        <p className="card mt-10 p-5 text-fg-muted">
+          Meeting reminders and club emails are coming soon. Until then, tap Add to calendar on each meeting.
+        </p>
+      )}
+      {clubs.length > 0 && emailOn() && (
         <div className="card mt-10 space-y-4 p-5">
           <RemindersToggle initial={reminders} />
           <ClubEmailsToggle initial={clubEmails} />

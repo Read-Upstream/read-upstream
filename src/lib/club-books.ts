@@ -12,6 +12,7 @@ import { BOOKS, bookByTitle, slugify, titleKey, type Book } from "@/lib/books";
 import { CLUB_READS } from "@/data/club-reads";
 import { getChapters, loadLocal, serviceClient } from "@/lib/db";
 import { clubFacts, genreFromSubjects, type Facts } from "@/lib/catalog-facts";
+import { CLUB_BOOK_GENRES } from "@/data/club-book-guides";
 
 export type ClubBook = {
   key: string;
@@ -129,7 +130,7 @@ export const clubCatalog = cache(async (): Promise<{ listed: Set<number>; added:
       y: ok?.year ?? null,
       pages: ok?.pages ?? null,
       cover: g.find((s) => s.cover)?.cover ?? (ok?.cover_id ? `https://covers.openlibrary.org/b/id/${ok.cover_id}-M.jpg` : null),
-      genre: genreFromSubjects(subjects),
+      genre: CLUB_BOOK_GENRES[slug] ?? genreFromSubjects(subjects),
       subjects,
       olWork: ok?.ol_work ?? null,
       clubs: new Set(g.map((s) => s.club)).size,

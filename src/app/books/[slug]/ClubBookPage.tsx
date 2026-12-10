@@ -1,6 +1,7 @@
 import Link from "next/link";
 import { Cover } from "@/components/Cover";
-import { ClubsModule, CopiesModule } from "@/components/book/modules";
+import { ClubsModule, CopiesModule, QuestionsModule } from "@/components/book/modules";
+import { guideFor } from "@/data/book-guides";
 import { clubRecordsFor, copiesFor, type BookContext } from "@/lib/book-page";
 import { clubBookRow, type ClubBook } from "@/lib/club-books";
 import { isPublicDomain, yearLabel } from "@/lib/books";
@@ -11,7 +12,8 @@ export async function ClubBookPage({ c }: { c: ClubBook }) {
   const b = clubBookRow(c, 0);
   const clubs = await clubRecordsFor(b);
   const publicDomain = isPublicDomain(b);
-  const ctx = { b, clubs, copies: copiesFor(b), publicDomain } as unknown as BookContext;
+  const guide = guideFor(c.slug);
+  const ctx = { b, clubs, copies: copiesFor(b), publicDomain, guide } as unknown as BookContext;
   const facts = [
     c.y ? `First published ${yearLabel(c.y)}` : null,
     c.pages ? `About ${c.pages.toLocaleString()} pages` : null,
@@ -27,6 +29,7 @@ export async function ClubBookPage({ c }: { c: ClubBook }) {
         <div className="min-w-0">
           <div className="flex flex-wrap gap-2">
             <span className="badge">New to the catalog</span>
+            {guide && <span className="badge">AI-drafted guide</span>}
             {publicDomain && <span className="badge">Public domain</span>}
           </div>
           <h1 className="mt-3 text-title">{c.t}</h1>
@@ -38,6 +41,19 @@ export async function ClubBookPage({ c }: { c: ClubBook }) {
           </p>
         </div>
       </div>
+
+      {guide && (
+        <section className="mt-14" aria-labelledby="guide-h">
+          <h2 id="guide-h" className="text-headline">About the book</h2>
+          <p className="serif mt-4 max-w-2xl text-subheading leading-snug">{guide.summary}</p>
+          <p className="mt-4 max-w-2xl">{guide.whyNow}</p>
+          <p className="mt-4 text-sm text-fg-muted">
+            {guide.setting.place} · {guide.setting.time} · Themes: {guide.themes.join(", ")}
+          </p>
+          <div className="mt-10"><QuestionsModule ctx={ctx} /></div>
+          <p className="mt-4 text-sm text-fg-muted">{guide.credits.join(" ")}</p>
+        </section>
+      )}
 
       <section className="mt-14" aria-labelledby="clubs-h">
         <h2 id="clubs-h" className="text-headline">What clubs thought</h2>
