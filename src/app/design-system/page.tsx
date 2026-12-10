@@ -7,6 +7,15 @@ import { contrast } from "@/design/contrast";
 import { Mark } from "@/components/Mark";
 import { Stars } from "@/components/Stars";
 import { Cover } from "@/components/Cover";
+import { bookById, coverFor } from "@/lib/books";
+import type { CoverShape } from "@/lib/covers";
+
+/** One real book for each cover frame (ids from src/data/books.json). */
+const COVER_SHAPES: [string, number, CoverShape][] = [
+  ["Portrait (2:3)", 8, "portrait"],
+  ["Square", 79, "square"],
+  ["Wide (4:3)", 26, "landscape"],
+];
 import { IconLists, IconGoRound, IconChapter, IconRecord, IconInvite, IconRate, CurrentDivider } from "@/components/Icons";
 import { CalendarIcon, ShareIcon, PinIcon, KeyIcon, FishBullet } from "@/components/ClubIcons";
 import { SITE } from "@/lib/site";
@@ -470,13 +479,30 @@ export default function DesignSystem() {
               <FishBullet />
             </div>
             <CurrentDivider className="mt-4" />
-            <div className="mt-4 flex gap-3">
-              <Cover title="The Count of Monte Cristo" author="Alexandre Dumas" className="w-20 text-[10px]" />
-              <Cover title="Gilead" author="Marilynne Robinson" className="w-20 text-[10px]" />
+            <div className="mt-4 flex flex-wrap items-start gap-4">
+              {COVER_SHAPES.map(([label, id, shape]) => {
+                const b = bookById(id);
+                return b ? (
+                  <figure key={label} className="w-24">
+                    <Cover src={coverFor(b)} title={b.t} author={b.a} shape={shape} className="w-24 text-[10px]" />
+                    <figcaption className="mt-1 text-xs text-fg-muted">{label}</figcaption>
+                  </figure>
+                ) : null;
+              })}
+              <figure className="w-24">
+                <Cover title="Gilead" author="Marilynne Robinson" className="w-24 text-[10px]" />
+                <figcaption className="mt-1 text-xs text-fg-muted">No cover found</figcaption>
+              </figure>
             </div>
           </BothThemes>
           <ul className="mt-6 max-w-2xl list-disc space-y-1 pl-5 text-sm text-fg-muted">
             <li>Book covers are the main imagery. No stock photos of people.</li>
+            <li>
+              <Code>&lt;Cover&gt;</Code> has three frames: <strong>portrait</strong> (2:3, most books), <strong>square</strong> (many picture
+              books) and <strong>wide</strong> (4:3, The Very Hungry Caterpillar). Pass <Code>shape</Code> when known
+              (<Code>coverShape(id)</Code>, measured by the <Code>book-covers</Code> run); otherwise the frame is read from the picture as it loads.
+            </li>
+            <li>Covers come from one place, <Code>coverFor(book)</Code>: the newest edition&rsquo;s cover from Open Library or Google Books, then Internet Archive, Wikidata, Library of Congress and a theme picture.</li>
             <li>When a cover is missing, the typographic cover (title on an ink band) stands in.</li>
             <li>QR codes and the mark keep fixed brand colours in both themes, from <Code>BRAND</Code> in <Code>src/design/brand.ts</Code>.</li>
           </ul>

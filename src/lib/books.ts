@@ -122,7 +122,7 @@ export function coverFor(b: Pick<BookRow, "id" | "c" | "isbn">, size: "S" | "M" 
 export function bookCover(title: string | null | undefined, stored?: string | null) {
   const b = bookByTitle(title);
   const found = b ? foundCover(b.id) : null;
-  return (b && coverFromId(b.c)) ?? found?.u ?? stored ?? (b ? coverFromIsbn(b.isbn) : null) ?? null;
+  return found?.u ?? (b && coverFromId(b.c)) ?? stored ?? (b ? coverFromIsbn(b.isbn) : null) ?? null;
 }
 
 export function yearLabel(y: number | null | undefined) {

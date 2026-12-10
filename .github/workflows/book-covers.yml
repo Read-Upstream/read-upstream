@@ -25,23 +25,30 @@ concurrency:
 jobs:
   covers:
     runs-on: ubuntu-latest
-    timeout-minutes: 90
+    timeout-minutes: 350
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
       - run: pip install pillow
-      - run: python scripts/find_covers.py ${{ inputs.all && '--all' || '' }}
+      - name: Find covers, committing after every 250 books
+        timeout-minutes: 340
         env:
           # Optional: a free Google Books key raises the daily limit (Settings > Secrets and variables > Actions).
           GOOGLE_BOOKS_API_KEY: ${{ secrets.GOOGLE_BOOKS_API_KEY }}
-      - name: Commit results
+          ALL: ${{ inputs.all && '--all' || '' }}
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add src/data/book-covers.json data/covers/tried.json
-          if git diff --cached --quiet; then echo "No changes"; exit 0; fi
-          git commit -m "Book covers: regenerate src/data/book-covers.json"
-          git pull --rebase
-          git push
+          while :; do
+            python scripts/find_covers.py --limit=250 $ALL
+            git add src/data/book-covers.json data/covers/tried.json
+            if ! git diff --cached --quiet; then
+              git commit -q -m "Book covers: regenerate src/data/book-covers.json"
+              git pull --rebase -q && git push -q
+            fi
+            left=$(cat "$RUNNER_TEMP/covers-remaining")
+            echo "Books still due: $left"
+            [ "$left" -gt 0 ] || break
+          done

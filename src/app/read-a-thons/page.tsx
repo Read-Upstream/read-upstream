@@ -6,7 +6,7 @@ import { SITE } from "@/lib/site";
 import { listedMarathonEvents } from "@/lib/marathon-events";
 import { dateLabel } from "@/lib/marathon-event-types";
 import { bookByTitle, coverFor } from "@/lib/books";
-import { cachedCover, foundCover } from "@/lib/covers";
+import { cachedCover, coverShape, foundCover } from "@/lib/covers";
 import { Cover } from "@/components/Cover";
 
 export const revalidate = 600;
@@ -28,14 +28,21 @@ function daysUntil(season: string | undefined, now: Date) {
   return (t >= today ? t - today : t + 365 * 864e5 - today) / 864e5;
 }
 
-/** A cover from the book catalog, else the one the `book-covers` run found, else Open Library then Google Books (cached a month). */
+/** The read-a-thon's own found cover, else the catalog book's (newest edition), else Open Library then Google Books (cached a month). */
 async function coverOf(m: Marathon) {
-  const b = bookByTitle(m.title);
-  if (b?.c) return coverFor(b);
   const found = foundCover(`m:${m.id}`);
   if (found) return found.u;
+  const b = bookByTitle(m.title);
+  const known = b ? coverFor(b) : null;
+  if (known) return known;
   if (m.shelf === "Scripture") return null;
   return cachedCover(m.title, m.tradition);
+}
+
+/** Shape of the cover coverOf() picks, when measured. */
+function shapeOfCover(m: Marathon) {
+  const b = bookByTitle(m.title);
+  return coverShape(`m:${m.id}`) ?? (b ? coverShape(b.id) : undefined);
 }
 
 function shelfOf(shelf: Marathon["shelf"], now: Date) {
@@ -103,6 +110,7 @@ export default async function MarathonsPage() {
                   <Cover
                     src={covers.get(m.id)}
                     credit={foundCover(`m:${m.id}`)?.cr}
+                    shape={shapeOfCover(m)}
                     title={m.title}
                     author={m.shelf === "Scripture" ? null : m.tradition}
                     className="w-full text-[10px] transition-opacity group-hover:opacity-90"

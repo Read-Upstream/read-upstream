@@ -2,10 +2,20 @@ import found from "@/data/book-covers.json";
 
 /**
  * A cover found by scripts/find_covers.py (GitHub Action `book-covers`) for a book the catalog has none for.
- * Keyed by catalog book id, or "m:<id>" for a read-a-thon. Source order: Open Library, Google Books, Internet
- * Archive, Wikidata/Commons, Library of Congress, then a theme picture. `cr` is the credit a Commons licence needs.
+ * Keyed by catalog book id, or "m:<id>" for a read-a-thon. The newest edition's cover from Open Library or Google
+ * Books; failing those Internet Archive, Wikidata/Commons, Library of Congress, then a theme picture.
+ * `cr` is the credit a Commons licence needs.
  */
-export type FoundCover = { u: string; s: string; p?: string; cr?: string };
+export type FoundCover = {
+  u: string;
+  s: string;
+  /** Edition year, when known (the newest edition wins). */
+  y?: number;
+  /** Shape: width / height, measured from the picture. */
+  r?: number;
+  p?: string;
+  cr?: string;
+};
 const FOUND = found as Record<string, FoundCover>;
 
 export function foundCover(key: string | number): FoundCover | null {
@@ -22,10 +32,21 @@ export function sized(url: string, size: "S" | "M" | "L" = "M") {
   return url.startsWith("https://covers.openlibrary.org/") ? url.replace(/-[SML]\.jpg/, `-${size}.jpg`) : url;
 }
 
-/** A catalog book's cover: its own Open Library cover, else one the `book-covers` run found, else by ISBN. */
+/** A catalog book's cover: the newest edition's the `book-covers` run found, else the catalog's own, else by ISBN. */
 export function catalogCover(b: { id: number; c?: number | null; isbn?: string | null }, size: "S" | "M" | "L" = "M") {
   const f = foundCover(b.id);
-  return coverFromId(b.c, size) ?? (f ? sized(f.u, size) : null) ?? coverFromIsbn(b.isbn, size);
+  return (f ? sized(f.u, size) : null) ?? coverFromId(b.c, size) ?? coverFromIsbn(b.isbn, size);
+}
+
+export type CoverShape = "portrait" | "square" | "landscape";
+/** The frame a cover picture fits: most books are 2:3, board and picture books are often square or wide. */
+export function shapeOf(ratio: number | null | undefined): CoverShape | undefined {
+  if (!ratio) return undefined;
+  return ratio >= 1.15 ? "landscape" : ratio >= 0.85 ? "square" : "portrait";
+}
+/** The measured shape of a catalog book's (or "m:<id>" read-a-thon's) found cover. */
+export function coverShape(key: string | number) {
+  return shapeOf(foundCover(key)?.r);
 }
 
 export function coverFromId(id?: number | null, size: "S" | "M" | "L" = "M") {

@@ -17,7 +17,7 @@ import { LAND_PATH } from "@/data/world-land";
 import { BOOKS, bookHref, readWithKids, coverFor, LIST_COUNT_HISTOGRAM, LIST_SHORT, LISTS, yearLabel } from "@/lib/books";
 import { difficultyRows, type BookContext } from "@/lib/book-page";
 import { SITE } from "@/lib/site";
-import { foundCover } from "@/lib/covers";
+import { coverShape, foundCover } from "@/lib/covers";
 
 export type ModuleProps = { ctx: BookContext };
 
@@ -57,7 +57,7 @@ export function HeaderModule({ ctx, titleAs = "h1" }: ModuleProps & { titleAs?: 
   const url = `${SITE.url}${bookHref(b)}`;
   return (
     <div className="flex flex-col gap-6 sm:flex-row sm:items-start">
-      <Cover src={coverFor(b, "L")} title={b.t} author={b.a} credit={foundCover(b.id)?.cr} className="w-36 shrink-0 text-xs sm:w-44" />
+      <Cover src={coverFor(b, "L")} title={b.t} author={b.a} credit={foundCover(b.id)?.cr} shape={coverShape(b.id)} className="w-36 shrink-0 text-xs sm:w-44" />
       <div className="min-w-0">
         <div className="flex flex-wrap gap-2">
           <span className="badge">{statusLabel(ctx)}</span>
