@@ -371,7 +371,7 @@ export default function DesignSystem() {
                         How often
                         <select className="field mt-1 font-normal" defaultValue="monthly">
                           <option value="monthly">Monthly</option>
-                          <option value="six">Every six weeks</option>
+                          <option value="two">Every two weeks</option>
                         </select>
                       </label>
                     </div>
