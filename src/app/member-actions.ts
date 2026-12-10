@@ -10,6 +10,7 @@ import { lookupBook } from "@/lib/covers";
 import {
   addMember,
   addProposal,
+  clubsOf,
   checkCredentials,
   countOpenProposalsBy,
   createAccount,
@@ -152,6 +153,13 @@ export async function proposeBook(
   }
   await addProposal({ chapter_id: c.id, person_id: me.id, title, author, cover_url, note: clean(input.note, 280) || null });
   return { ok: true };
+}
+
+/** The clubs the signed-in reader belongs to, for the "Propose this" button on book pages. Empty when signed out. */
+export async function myClubsForProposing(): Promise<{ slug: string; name: string }[]> {
+  const me = await currentPerson();
+  if (!me) return [];
+  return (await clubsOf(me.id)).map((c) => ({ slug: c.slug, name: c.name })).sort((a, b) => a.name.localeCompare(b.name));
 }
 
 export async function withdrawProposal(slug: string, id: string): Promise<{ ok: boolean }> {
