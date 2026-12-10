@@ -20,6 +20,8 @@ Ordered list of what's next. Top item is next. Move items to `LOG.md` when done.
 - Hand Provo to the co-host for 25 Jan to late April 2027.
 
 ## Book pages (catalog at /books/modules)
+Every proposed or added book is queued in the GitHub issue "Book pages to prepare" (label `book-queue`) and prepared by the daily "Prepare book pages" task with `ops/BOOK_PAGE_CHECKLIST.md`.
+
 1. Jordan reviews the module catalog (M1–M20 live, P1–P20 proposed) and the three open questions at the bottom of /books/modules.
 2. Enrichment run: GitHub Action pulls Open Library + Wikidata for every book (page counts, setting, awards, adaptations, missing covers), opens a PR.
 3. Text analysis batches of 25 public domain books, most-listed first (add to data/book-analysis/texts.json; the book-analysis Action does the rest).
