@@ -3,203 +3,253 @@ import type { BookGuide } from "@/data/book-guides";
 import g0 from "./1984.json";
 import g1 from "./a-bear-called-paddington.json";
 import g2 from "./a-passage-to-india.json";
-import g3 from "./a-wrinkle-in-time.json";
-import g4 from "./adventures-of-huckleberry-finn.json";
-import g5 from "./alexander-and-the-terrible-horrible-no-good-very-bad-day.json";
-import g6 from "./alices-adventures-in-wonderland.json";
-import g7 from "./animal-farm.json";
-import g8 from "./anna-karenina.json";
-import g9 from "./are-you-there-god-its-me-margaret.json";
-import g10 from "./beezus-and-ramona.json";
-import g11 from "./beloved.json";
-import g12 from "./black-beauty.json";
-import g13 from "./brave-new-world.json";
-import g14 from "./brideshead-revisited.json";
-import g15 from "./bridge-to-terabithia.json";
-import g16 from "./catch-22.json";
-import g17 from "./charlie-and-the-chocolate-factory.json";
-import g18 from "./charlottes-web.json";
-import g19 from "./chicka-chicka-boom-boom.json";
-import g20 from "./corduroy.json";
-import g21 from "./crime-and-punishment.json";
-import g22 from "./don-quixote.json";
-import g23 from "./dont-let-the-pigeon-drive-the-bus.json";
-import g24 from "./dune.json";
-import g25 from "./faust.json";
-import g26 from "./frankenstein.json";
-import g27 from "./gone-with-the-wind.json";
-import g28 from "./goodnight-moon.json";
-import g29 from "./great-expectations.json";
-import g30 from "./green-eggs-and-ham.json";
-import g31 from "./gullivers-travels.json";
-import g32 from "./hamlet.json";
-import g33 from "./harold-and-the-purple-crayon.json";
-import g34 from "./harry-potter-and-the-sorcerers-stone.json";
-import g35 from "./heart-of-darkness.json";
-import g36 from "./holes.json";
-import g37 from "./i-claudius.json";
-import g38 from "./i-want-my-hat-back.json";
-import g39 from "./if-you-give-a-mouse-a-cookie.json";
-import g40 from "./invisible-man.json";
-import g41 from "./jane-eyre.json";
-import g42 from "./little-women.json";
-import g43 from "./lolita.json";
-import g44 from "./lord-of-the-flies.json";
-import g45 from "./love-you-forever.json";
-import g46 from "./madeline.json";
-import g47 from "./make-way-for-ducklings.json";
-import g48 from "./mans-search-for-meaning.json";
-import g49 from "./matilda.json";
-import g50 from "./midnights-children.json";
-import g51 from "./moby-dick.json";
-import g52 from "./mrs-dalloway.json";
-import g53 from "./native-son.json";
-import g54 from "./on-the-road.json";
-import g55 from "./one-hundred-years-of-solitude.json";
-import g56 from "./pippi-longstocking.json";
-import g57 from "./pride-and-prejudice.json";
-import g58 from "./the-7-habits-of-highly-effective-people.json";
-import g59 from "./the-alchemist-o-alquimista.json";
-import g60 from "./the-bible.json";
-import g61 from "./the-book-thief.json";
-import g62 from "./the-brothers-karamazov.json";
-import g63 from "./the-call-of-the-wild.json";
-import g64 from "./the-cat-in-the-hat.json";
-import g65 from "./the-catcher-in-the-rye.json";
-import g66 from "./the-count-of-monte-cristo.json";
-import g67 from "./the-crossover.json";
-import g68 from "./the-diary-of-anne-frank-het-achterhuis.json";
-import g69 from "./the-divine-comedy-la-divina-commedia.json";
-import g70 from "./the-giver.json";
-import g71 from "./the-giving-tree.json";
-import g72 from "./the-godfather.json";
-import g73 from "./the-grapes-of-wrath.json";
-import g74 from "./the-gruffalo.json";
-import g75 from "./the-hitchhikers-guide-to-the-galaxy.json";
-import g76 from "./the-hobbit.json";
-import g77 from "./the-hunger-games.json";
-import g78 from "./the-iliad-and-the-odyssey.json";
-import g79 from "./the-lion-the-witch-and-the-wardrobe.json";
-import g80 from "./the-little-engine-that-could.json";
-import g81 from "./the-little-prince.json";
-import g82 from "./the-lord-of-the-rings.json";
-import g83 from "./the-maltese-falcon.json";
-import g84 from "./the-old-man-and-the-sea.json";
-import g85 from "./the-outsiders.json";
-import g86 from "./the-pillars-of-the-earth.json";
-import g87 from "./the-snowy-day.json";
-import g88 from "./the-stranger.json";
-import g89 from "./the-sun-also-rises.json";
-import g90 from "./the-tale-of-peter-rabbit.json";
-import g91 from "./the-very-hungry-caterpillar.json";
-import g92 from "./things-fall-apart.json";
-import g93 from "./treasure-island.json";
-import g94 from "./ulysses.json";
-import g95 from "./war-and-peace.json";
-import g96 from "./where-the-sidewalk-ends.json";
-import g97 from "./where-the-wild-things-are.json";
-import g98 from "./winnie-the-pooh.json";
-import g99 from "./wuthering-heights.json";
+import g3 from "./a-sick-day-for-amos-mcgee.json";
+import g4 from "./a-tale-of-two-cities.json";
+import g5 from "./a-wizard-of-earthsea.json";
+import g6 from "./a-wrinkle-in-time.json";
+import g7 from "./adventures-of-huckleberry-finn.json";
+import g8 from "./alexander-and-the-terrible-horrible-no-good-very-bad-day.json";
+import g9 from "./alices-adventures-in-wonderland.json";
+import g10 from "./all-quiet-on-the-western-front.json";
+import g11 from "./all-the-kings-men.json";
+import g12 from "./amelia-bedelia.json";
+import g13 from "./americanah.json";
+import g14 from "./an-american-tragedy.json";
+import g15 from "./andersens-fairy-tales.json";
+import g16 from "./animal-farm.json";
+import g17 from "./anna-karenina.json";
+import g18 from "./are-you-there-god-its-me-margaret.json";
+import g19 from "./beezus-and-ramona.json";
+import g20 from "./beloved.json";
+import g21 from "./black-beauty.json";
+import g22 from "./brave-new-world.json";
+import g23 from "./brideshead-revisited.json";
+import g24 from "./bridge-to-terabithia.json";
+import g25 from "./catch-22.json";
+import g26 from "./charlie-and-the-chocolate-factory.json";
+import g27 from "./charlottes-web.json";
+import g28 from "./chicka-chicka-boom-boom.json";
+import g29 from "./corduroy.json";
+import g30 from "./crime-and-punishment.json";
+import g31 from "./don-quixote.json";
+import g32 from "./dont-let-the-pigeon-drive-the-bus.json";
+import g33 from "./dune.json";
+import g34 from "./faust.json";
+import g35 from "./frankenstein.json";
+import g36 from "./gone-with-the-wind.json";
+import g37 from "./goodnight-moon.json";
+import g38 from "./great-expectations.json";
+import g39 from "./green-eggs-and-ham.json";
+import g40 from "./gullivers-travels.json";
+import g41 from "./hamlet.json";
+import g42 from "./harold-and-the-purple-crayon.json";
+import g43 from "./harry-potter-and-the-sorcerers-stone.json";
+import g44 from "./heart-of-darkness.json";
+import g45 from "./holes.json";
+import g46 from "./i-claudius.json";
+import g47 from "./i-want-my-hat-back.json";
+import g48 from "./if-you-give-a-mouse-a-cookie.json";
+import g49 from "./invisible-man.json";
+import g50 from "./jane-eyre.json";
+import g51 from "./little-women.json";
+import g52 from "./lolita.json";
+import g53 from "./lord-of-the-flies.json";
+import g54 from "./love-you-forever.json";
+import g55 from "./madeline.json";
+import g56 from "./make-way-for-ducklings.json";
+import g57 from "./mans-search-for-meaning.json";
+import g58 from "./matilda.json";
+import g59 from "./midnights-children.json";
+import g60 from "./moby-dick.json";
+import g61 from "./mrs-dalloway.json";
+import g62 from "./native-son.json";
+import g63 from "./on-the-road.json";
+import g64 from "./one-hundred-years-of-solitude.json";
+import g65 from "./pippi-longstocking.json";
+import g66 from "./pride-and-prejudice.json";
+import g67 from "./rebecca.json";
+import g68 from "./robinson-crusoe.json";
+import g69 from "./roll-of-thunder-hear-my-cry.json";
+import g70 from "./slaughterhouse-five.json";
+import g71 from "./stuart-little.json";
+import g72 from "./the-7-habits-of-highly-effective-people.json";
+import g73 from "./the-adventures-of-augie-march.json";
+import g74 from "./the-adventures-of-pinocchio-le-avventure-di-pinocchio.json";
+import g75 from "./the-alchemist-o-alquimista.json";
+import g76 from "./the-bible.json";
+import g77 from "./the-book-thief.json";
+import g78 from "./the-brothers-karamazov.json";
+import g79 from "./the-call-of-the-wild.json";
+import g80 from "./the-cat-in-the-hat.json";
+import g81 from "./the-catcher-in-the-rye.json";
+import g82 from "./the-count-of-monte-cristo.json";
+import g83 from "./the-crossover.json";
+import g84 from "./the-diary-of-anne-frank-het-achterhuis.json";
+import g85 from "./the-divine-comedy-la-divina-commedia.json";
+import g86 from "./the-giver.json";
+import g87 from "./the-giving-tree.json";
+import g88 from "./the-godfather.json";
+import g89 from "./the-grapes-of-wrath.json";
+import g90 from "./the-gruffalo.json";
+import g91 from "./the-hitchhikers-guide-to-the-galaxy.json";
+import g92 from "./the-hobbit.json";
+import g93 from "./the-hunger-games.json";
+import g94 from "./the-iliad-and-the-odyssey.json";
+import g95 from "./the-lion-the-witch-and-the-wardrobe.json";
+import g96 from "./the-little-engine-that-could.json";
+import g97 from "./the-little-prince.json";
+import g98 from "./the-lord-of-the-rings.json";
+import g99 from "./the-maltese-falcon.json";
+import g100 from "./the-old-man-and-the-sea.json";
+import g101 from "./the-outsiders.json";
+import g102 from "./the-pillars-of-the-earth.json";
+import g103 from "./the-prince.json";
+import g104 from "./the-secret-garden.json";
+import g105 from "./the-snowy-day.json";
+import g106 from "./the-sound-and-the-fury.json";
+import g107 from "./the-story-of-ferdinand.json";
+import g108 from "./the-stranger.json";
+import g109 from "./the-sun-also-rises.json";
+import g110 from "./the-tale-of-peter-rabbit.json";
+import g111 from "./the-very-hungry-caterpillar.json";
+import g112 from "./the-wealth-of-nations.json";
+import g113 from "./the-wind-in-the-willows.json";
+import g114 from "./things-fall-apart.json";
+import g115 from "./to-the-lighthouse.json";
+import g116 from "./treasure-island.json";
+import g117 from "./ulysses.json";
+import g118 from "./walden.json";
+import g119 from "./war-and-peace.json";
+import g120 from "./where-the-sidewalk-ends.json";
+import g121 from "./where-the-wild-things-are.json";
+import g122 from "./white-teeth.json";
+import g123 from "./winnie-the-pooh.json";
+import g124 from "./wuthering-heights.json";
 
 export const JSON_GUIDES: Record<string, BookGuide> = {
   "1984": g0 as BookGuide,
   "a-bear-called-paddington": g1 as BookGuide,
   "a-passage-to-india": g2 as BookGuide,
-  "a-wrinkle-in-time": g3 as BookGuide,
-  "adventures-of-huckleberry-finn": g4 as BookGuide,
-  "alexander-and-the-terrible-horrible-no-good-very-bad-day": g5 as BookGuide,
-  "alices-adventures-in-wonderland": g6 as BookGuide,
-  "animal-farm": g7 as BookGuide,
-  "anna-karenina": g8 as BookGuide,
-  "are-you-there-god-its-me-margaret": g9 as BookGuide,
-  "beezus-and-ramona": g10 as BookGuide,
-  "beloved": g11 as BookGuide,
-  "black-beauty": g12 as BookGuide,
-  "brave-new-world": g13 as BookGuide,
-  "brideshead-revisited": g14 as BookGuide,
-  "bridge-to-terabithia": g15 as BookGuide,
-  "catch-22": g16 as BookGuide,
-  "charlie-and-the-chocolate-factory": g17 as BookGuide,
-  "charlottes-web": g18 as BookGuide,
-  "chicka-chicka-boom-boom": g19 as BookGuide,
-  "corduroy": g20 as BookGuide,
-  "crime-and-punishment": g21 as BookGuide,
-  "don-quixote": g22 as BookGuide,
-  "dont-let-the-pigeon-drive-the-bus": g23 as BookGuide,
-  "dune": g24 as BookGuide,
-  "faust": g25 as BookGuide,
-  "frankenstein": g26 as BookGuide,
-  "gone-with-the-wind": g27 as BookGuide,
-  "goodnight-moon": g28 as BookGuide,
-  "great-expectations": g29 as BookGuide,
-  "green-eggs-and-ham": g30 as BookGuide,
-  "gullivers-travels": g31 as BookGuide,
-  "hamlet": g32 as BookGuide,
-  "harold-and-the-purple-crayon": g33 as BookGuide,
-  "harry-potter-and-the-sorcerers-stone": g34 as BookGuide,
-  "heart-of-darkness": g35 as BookGuide,
-  "holes": g36 as BookGuide,
-  "i-claudius": g37 as BookGuide,
-  "i-want-my-hat-back": g38 as BookGuide,
-  "if-you-give-a-mouse-a-cookie": g39 as BookGuide,
-  "invisible-man": g40 as BookGuide,
-  "jane-eyre": g41 as BookGuide,
-  "little-women": g42 as BookGuide,
-  "lolita": g43 as BookGuide,
-  "lord-of-the-flies": g44 as BookGuide,
-  "love-you-forever": g45 as BookGuide,
-  "madeline": g46 as BookGuide,
-  "make-way-for-ducklings": g47 as BookGuide,
-  "mans-search-for-meaning": g48 as BookGuide,
-  "matilda": g49 as BookGuide,
-  "midnights-children": g50 as BookGuide,
-  "moby-dick": g51 as BookGuide,
-  "mrs-dalloway": g52 as BookGuide,
-  "native-son": g53 as BookGuide,
-  "on-the-road": g54 as BookGuide,
-  "one-hundred-years-of-solitude": g55 as BookGuide,
-  "pippi-longstocking": g56 as BookGuide,
-  "pride-and-prejudice": g57 as BookGuide,
-  "the-7-habits-of-highly-effective-people": g58 as BookGuide,
-  "the-alchemist-o-alquimista": g59 as BookGuide,
-  "the-bible": g60 as BookGuide,
-  "the-book-thief": g61 as BookGuide,
-  "the-brothers-karamazov": g62 as BookGuide,
-  "the-call-of-the-wild": g63 as BookGuide,
-  "the-cat-in-the-hat": g64 as BookGuide,
-  "the-catcher-in-the-rye": g65 as BookGuide,
-  "the-count-of-monte-cristo": g66 as BookGuide,
-  "the-crossover": g67 as BookGuide,
-  "the-diary-of-anne-frank-het-achterhuis": g68 as BookGuide,
-  "the-divine-comedy-la-divina-commedia": g69 as BookGuide,
-  "the-giver": g70 as BookGuide,
-  "the-giving-tree": g71 as BookGuide,
-  "the-godfather": g72 as BookGuide,
-  "the-grapes-of-wrath": g73 as BookGuide,
-  "the-gruffalo": g74 as BookGuide,
-  "the-hitchhikers-guide-to-the-galaxy": g75 as BookGuide,
-  "the-hobbit": g76 as BookGuide,
-  "the-hunger-games": g77 as BookGuide,
-  "the-iliad-and-the-odyssey": g78 as BookGuide,
-  "the-lion-the-witch-and-the-wardrobe": g79 as BookGuide,
-  "the-little-engine-that-could": g80 as BookGuide,
-  "the-little-prince": g81 as BookGuide,
-  "the-lord-of-the-rings": g82 as BookGuide,
-  "the-maltese-falcon": g83 as BookGuide,
-  "the-old-man-and-the-sea": g84 as BookGuide,
-  "the-outsiders": g85 as BookGuide,
-  "the-pillars-of-the-earth": g86 as BookGuide,
-  "the-snowy-day": g87 as BookGuide,
-  "the-stranger": g88 as BookGuide,
-  "the-sun-also-rises": g89 as BookGuide,
-  "the-tale-of-peter-rabbit": g90 as BookGuide,
-  "the-very-hungry-caterpillar": g91 as BookGuide,
-  "things-fall-apart": g92 as BookGuide,
-  "treasure-island": g93 as BookGuide,
-  "ulysses": g94 as BookGuide,
-  "war-and-peace": g95 as BookGuide,
-  "where-the-sidewalk-ends": g96 as BookGuide,
-  "where-the-wild-things-are": g97 as BookGuide,
-  "winnie-the-pooh": g98 as BookGuide,
-  "wuthering-heights": g99 as BookGuide,
+  "a-sick-day-for-amos-mcgee": g3 as BookGuide,
+  "a-tale-of-two-cities": g4 as BookGuide,
+  "a-wizard-of-earthsea": g5 as BookGuide,
+  "a-wrinkle-in-time": g6 as BookGuide,
+  "adventures-of-huckleberry-finn": g7 as BookGuide,
+  "alexander-and-the-terrible-horrible-no-good-very-bad-day": g8 as BookGuide,
+  "alices-adventures-in-wonderland": g9 as BookGuide,
+  "all-quiet-on-the-western-front": g10 as BookGuide,
+  "all-the-kings-men": g11 as BookGuide,
+  "amelia-bedelia": g12 as BookGuide,
+  "americanah": g13 as BookGuide,
+  "an-american-tragedy": g14 as BookGuide,
+  "andersens-fairy-tales": g15 as BookGuide,
+  "animal-farm": g16 as BookGuide,
+  "anna-karenina": g17 as BookGuide,
+  "are-you-there-god-its-me-margaret": g18 as BookGuide,
+  "beezus-and-ramona": g19 as BookGuide,
+  "beloved": g20 as BookGuide,
+  "black-beauty": g21 as BookGuide,
+  "brave-new-world": g22 as BookGuide,
+  "brideshead-revisited": g23 as BookGuide,
+  "bridge-to-terabithia": g24 as BookGuide,
+  "catch-22": g25 as BookGuide,
+  "charlie-and-the-chocolate-factory": g26 as BookGuide,
+  "charlottes-web": g27 as BookGuide,
+  "chicka-chicka-boom-boom": g28 as BookGuide,
+  "corduroy": g29 as BookGuide,
+  "crime-and-punishment": g30 as BookGuide,
+  "don-quixote": g31 as BookGuide,
+  "dont-let-the-pigeon-drive-the-bus": g32 as BookGuide,
+  "dune": g33 as BookGuide,
+  "faust": g34 as BookGuide,
+  "frankenstein": g35 as BookGuide,
+  "gone-with-the-wind": g36 as BookGuide,
+  "goodnight-moon": g37 as BookGuide,
+  "great-expectations": g38 as BookGuide,
+  "green-eggs-and-ham": g39 as BookGuide,
+  "gullivers-travels": g40 as BookGuide,
+  "hamlet": g41 as BookGuide,
+  "harold-and-the-purple-crayon": g42 as BookGuide,
+  "harry-potter-and-the-sorcerers-stone": g43 as BookGuide,
+  "heart-of-darkness": g44 as BookGuide,
+  "holes": g45 as BookGuide,
+  "i-claudius": g46 as BookGuide,
+  "i-want-my-hat-back": g47 as BookGuide,
+  "if-you-give-a-mouse-a-cookie": g48 as BookGuide,
+  "invisible-man": g49 as BookGuide,
+  "jane-eyre": g50 as BookGuide,
+  "little-women": g51 as BookGuide,
+  "lolita": g52 as BookGuide,
+  "lord-of-the-flies": g53 as BookGuide,
+  "love-you-forever": g54 as BookGuide,
+  "madeline": g55 as BookGuide,
+  "make-way-for-ducklings": g56 as BookGuide,
+  "mans-search-for-meaning": g57 as BookGuide,
+  "matilda": g58 as BookGuide,
+  "midnights-children": g59 as BookGuide,
+  "moby-dick": g60 as BookGuide,
+  "mrs-dalloway": g61 as BookGuide,
+  "native-son": g62 as BookGuide,
+  "on-the-road": g63 as BookGuide,
+  "one-hundred-years-of-solitude": g64 as BookGuide,
+  "pippi-longstocking": g65 as BookGuide,
+  "pride-and-prejudice": g66 as BookGuide,
+  "rebecca": g67 as BookGuide,
+  "robinson-crusoe": g68 as BookGuide,
+  "roll-of-thunder-hear-my-cry": g69 as BookGuide,
+  "slaughterhouse-five": g70 as BookGuide,
+  "stuart-little": g71 as BookGuide,
+  "the-7-habits-of-highly-effective-people": g72 as BookGuide,
+  "the-adventures-of-augie-march": g73 as BookGuide,
+  "the-adventures-of-pinocchio-le-avventure-di-pinocchio": g74 as BookGuide,
+  "the-alchemist-o-alquimista": g75 as BookGuide,
+  "the-bible": g76 as BookGuide,
+  "the-book-thief": g77 as BookGuide,
+  "the-brothers-karamazov": g78 as BookGuide,
+  "the-call-of-the-wild": g79 as BookGuide,
+  "the-cat-in-the-hat": g80 as BookGuide,
+  "the-catcher-in-the-rye": g81 as BookGuide,
+  "the-count-of-monte-cristo": g82 as BookGuide,
+  "the-crossover": g83 as BookGuide,
+  "the-diary-of-anne-frank-het-achterhuis": g84 as BookGuide,
+  "the-divine-comedy-la-divina-commedia": g85 as BookGuide,
+  "the-giver": g86 as BookGuide,
+  "the-giving-tree": g87 as BookGuide,
+  "the-godfather": g88 as BookGuide,
+  "the-grapes-of-wrath": g89 as BookGuide,
+  "the-gruffalo": g90 as BookGuide,
+  "the-hitchhikers-guide-to-the-galaxy": g91 as BookGuide,
+  "the-hobbit": g92 as BookGuide,
+  "the-hunger-games": g93 as BookGuide,
+  "the-iliad-and-the-odyssey": g94 as BookGuide,
+  "the-lion-the-witch-and-the-wardrobe": g95 as BookGuide,
+  "the-little-engine-that-could": g96 as BookGuide,
+  "the-little-prince": g97 as BookGuide,
+  "the-lord-of-the-rings": g98 as BookGuide,
+  "the-maltese-falcon": g99 as BookGuide,
+  "the-old-man-and-the-sea": g100 as BookGuide,
+  "the-outsiders": g101 as BookGuide,
+  "the-pillars-of-the-earth": g102 as BookGuide,
+  "the-prince": g103 as BookGuide,
+  "the-secret-garden": g104 as BookGuide,
+  "the-snowy-day": g105 as BookGuide,
+  "the-sound-and-the-fury": g106 as BookGuide,
+  "the-story-of-ferdinand": g107 as BookGuide,
+  "the-stranger": g108 as BookGuide,
+  "the-sun-also-rises": g109 as BookGuide,
+  "the-tale-of-peter-rabbit": g110 as BookGuide,
+  "the-very-hungry-caterpillar": g111 as BookGuide,
+  "the-wealth-of-nations": g112 as BookGuide,
+  "the-wind-in-the-willows": g113 as BookGuide,
+  "things-fall-apart": g114 as BookGuide,
+  "to-the-lighthouse": g115 as BookGuide,
+  "treasure-island": g116 as BookGuide,
+  "ulysses": g117 as BookGuide,
+  "walden": g118 as BookGuide,
+  "war-and-peace": g119 as BookGuide,
+  "where-the-sidewalk-ends": g120 as BookGuide,
+  "where-the-wild-things-are": g121 as BookGuide,
+  "white-teeth": g122 as BookGuide,
+  "winnie-the-pooh": g123 as BookGuide,
+  "wuthering-heights": g124 as BookGuide,
 };

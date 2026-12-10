@@ -1,0 +1,89 @@
+{
+ "slug": "all-quiet-on-the-western-front",
+ "version": "0.1.0",
+ "updated": "2026-12-10",
+ "summary": "Paul Bäumer and his classmates are urged by their teacher to enlist in the German army in the First World War. In the trenches of the Western Front they discover the reality of gas, shelling, rats, hunger and death, and Paul, home on leave, finds he can no longer talk to anyone who was not there. One by one, his friends are killed.",
+ "whyNow": "It is the most famous war novel ever written, a quiet, unforgettable account of a lost generation. It was burned by the Nazis, and it still makes readers of every age think about what we ask of the young.",
+ "setting": {
+  "place": "The Western Front in France and Paul's hometown in Germany",
+  "time": "1916 to 1918"
+ },
+ "themes": [
+  "War",
+  "Lost youth",
+  "Comradeship",
+  "Trauma",
+  "Propaganda",
+  "Humanity of the enemy"
+ ],
+ "kids": {
+  "ages": "Alone from 14",
+  "short": "14 and up",
+  "mode": "Great for a parent and teen to read separately and discuss.",
+  "notes": [
+   "Graphic deaths and injuries in combat.",
+   "Paul stabs a French soldier and stays with him as he dies."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "What scene stayed with you?",
+    "Did you know it was written by a German veteran?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "Why does Paul feel he cannot go home again?",
+    "What does the scene with the dying French soldier change for Paul?",
+    "What does the book say about the teachers and elders who sent the boys to war?",
+    "Why is it told so plainly?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "Who in your family served, and what did they say about it?",
+    "What would you say to a teenager who wanted to enlist?",
+    "What does your generation's 'lost generation' look like?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Why did the Nazis burn this book?"
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "All Quiet on the Western Front (editions)",
+   "url": "https://openlibrary.org/works/OL1209288W",
+   "by": "Open Library"
+  },
+  {
+   "label": "All Quiet on the Western Front (facts)",
+   "url": "https://www.wikidata.org/wiki/Q207332",
+   "by": "Wikidata"
+  }
+ ],
+ "sources": [
+  {
+   "label": "All quiet on the Western Front, ebook #75011",
+   "url": "https://www.gutenberg.org/ebooks/75011",
+   "by": "Project Gutenberg"
+  }
+ ],
+ "credits": [
+  "Drafted with AI for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-10",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}

@@ -1,0 +1,90 @@
+{
+ "slug": "the-adventures-of-augie-march",
+ "version": "0.1.0",
+ "updated": "2026-12-10",
+ "summary": "Augie March grows up poor in Chicago in the 1920s with a mentally disabled brother, an ambitious older brother and a half-blind mother. He drifts through odd jobs, mentors, love affairs, a scheme to train an eagle to hunt iguanas in Mexico, and a shipwreck in the war, always refusing to let anyone decide what he will be.",
+ "whyNow": "It is Bellow's breakout novel, a sprawling, exuberant picaresque in a new American voice, and one of the great novels of Chicago and of the immigrant experience. Its hero's refusal to settle is still inspiring and maddening.",
+ "setting": {
+  "place": "Chicago, Mexico and Europe",
+  "time": "The 1920s to the late 1940s"
+ },
+ "themes": [
+  "Freedom and identity",
+  "American ambition",
+  "Family",
+  "Immigrant life",
+  "Love"
+ ],
+ "kids": {
+  "ages": "Alone from 17",
+  "short": "17 and up",
+  "mode": "For adults.",
+  "notes": [
+   "Some sexual content and period attitudes."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "Did you love Augie's voice?",
+    "Which episode was your favorite?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "Why does Augie resist every plan others make for him?",
+    "Is Augie a hero, or a man who never commits?",
+    "What does Chicago give the book?",
+    "Why does Bellow include so many mentors and fixers?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "Who tried to shape your life, and did you let them?",
+    "What did growing up with little money teach you?",
+    "How do you balance freedom and commitment?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Did the length work for this kind of story?"
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "The Adventures of Augie March (editions)",
+   "url": "https://openlibrary.org/works/OL506116W",
+   "by": "Open Library"
+  },
+  {
+   "label": "The Adventures of Augie March (facts)",
+   "url": "https://www.wikidata.org/wiki/Q1771746",
+   "by": "Wikidata"
+  }
+ ],
+ "sources": [
+  {
+   "label": "The adventures of Augie March : a novel /",
+   "url": "https://babel.hathitrust.org/cgi/pt?id=mdp.39015002214032",
+   "by": "HathiTrust"
+  }
+ ],
+ "credits": [
+  "Drafted with AI for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-10",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ],
+ "awards": [
+  "National Book Award for Fiction, 1954"
+ ]
+}

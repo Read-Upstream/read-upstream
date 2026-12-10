@@ -1,0 +1,75 @@
+{
+ "slug": "the-story-of-ferdinand",
+ "version": "0.1.0",
+ "updated": "2026-12-10",
+ "summary": "In Spain, a young bull named Ferdinand would rather sit under a cork tree and smell the flowers than butt heads with the other bulls. One day he sits on a bee, goes wild, and is taken to the bullfights in Madrid by men who think he is the fiercest bull of all. In the ring, he just sits and smells the flowers.",
+ "whyNow": "It is a gentle classic about being yourself, with wonderful black-and-white drawings. It was banned in some countries in the 1930s as a pacifist book, which makes it a great conversation starter for adults too.",
+ "setting": {
+  "place": "The Spanish countryside and a bullring in Madrid",
+  "time": "Ferdinand's childhood and youth"
+ },
+ "themes": [
+  "Being yourself",
+  "Peace and gentleness",
+  "Mothers' love",
+  "Courage"
+ ],
+ "kids": {
+  "ages": "Read aloud from 2",
+  "short": "2 and up",
+  "mode": "A read-aloud.",
+  "notes": [
+   "Bullfighting is shown, though Ferdinand is never hurt."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "Did your child relate to Ferdinand?",
+    "Which picture was the funniest?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "Ferdinand's mother lets him be himself. Why does that matter?",
+    "Why might this book have been banned in 1930s Spain and Germany?",
+    "Is Ferdinand brave?",
+    "What does the book say about people who mistake gentleness for weakness?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "Which child in your family is your Ferdinand?",
+    "How do you let kids be different from what's expected?",
+    "Where is your cork tree?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "What other books celebrate quiet children?"
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "The Story of Ferdinand (editions)",
+   "url": "https://openlibrary.org/works/OL4649312W",
+   "by": "Open Library"
+  }
+ ],
+ "sources": [],
+ "credits": [
+  "Drafted with AI for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-10",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}

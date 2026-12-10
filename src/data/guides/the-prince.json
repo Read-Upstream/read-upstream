@@ -1,0 +1,87 @@
+{
+ "slug": "the-prince",
+ "version": "0.1.0",
+ "updated": "2026-12-10",
+ "summary": "Niccolò Machiavelli, a Florentine diplomat out of office, wrote this short handbook for a ruler: how to win a state, how to hold it, and when to be loved, feared, generous, cruel or deceptive. He draws his lessons from ancient Rome and from the bloody politics of Renaissance Italy, above all Cesare Borgia.",
+ "whyNow": "It is the most famous book on power ever written, and its name became an adjective. It is short, blunt and surprisingly lively, and it makes a club argue about whether politics can ever be moral.",
+ "setting": {
+  "place": "The Italian city-states, especially Florence",
+  "time": "Written in 1513"
+ },
+ "themes": [
+  "Power",
+  "Politics and morality",
+  "Fortune and skill",
+  "Leadership",
+  "Fear and love"
+ ],
+ "kids": {
+  "ages": "Alone from 15",
+  "short": "15 and up",
+  "mode": "Short enough for a parent and teen to read together.",
+  "notes": [
+   "Approving accounts of political murder and cruelty."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "Did Machiavelli shock you, or did he sound like common sense?",
+    "Which leader, past or present, did you think of while reading?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "Is it better for a ruler to be feared than loved?",
+    "Is Machiavelli describing how politics works, or recommending it?",
+    "What does he mean by fortune, and how much can skill master it?",
+    "Some readers think the book is secretly a satire or a warning. What do you think?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "Where have you seen Machiavellian tactics at work or school?",
+    "Have you ever had to choose between being liked and being effective?",
+    "Should we teach kids that the ends sometimes justify the means?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Was Machiavelli a villain or a realist?"
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "The Prince (editions)",
+   "url": "https://openlibrary.org/works/OL1089297W",
+   "by": "Open Library"
+  },
+  {
+   "label": "The Prince (facts)",
+   "url": "https://www.wikidata.org/wiki/Q131719",
+   "by": "Wikidata"
+  }
+ ],
+ "sources": [
+  {
+   "label": "The Prince, ebook #1232",
+   "url": "https://www.gutenberg.org/ebooks/1232",
+   "by": "Project Gutenberg"
+  }
+ ],
+ "credits": [
+  "Drafted with AI for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-10",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}
