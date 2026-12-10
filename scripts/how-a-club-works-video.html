@@ -163,7 +163,7 @@ let T=[0,4.5,9,13.5,18,22.5,29,34,40]; // scene start seconds (overridden by win
 window.play=()=>{ if(window.SCENES) T=window.SCENES;
   if(window.LATE) setTimeout(()=>document.getElementById('ex1').classList.add('show'),window.LATE*1000);
   T.forEach((t,i)=>setTimeout(()=>{document.querySelectorAll('.scene').forEach(s=>s.classList.remove('on'));document.getElementById('s'+i).classList.add('on');},t*1000));
-  for(let i=0;i<N;i++){setTimeout(()=>{document.querySelectorAll('.person').forEach(s=>s.classList.remove('lit'));document.getElementById('seat'+i).classList.add('lit');document.getElementById('st'+i).style.opacity=1;},(T[5]+2+i*1.5)*1000);}
-  setTimeout(()=>document.querySelectorAll('.person').forEach(s=>s.classList.remove('lit')),(T[5]+2+N*1.5)*1000);
+  for(let i=0;i<N;i++){setTimeout(()=>{document.querySelectorAll('.person').forEach(s=>s.classList.remove('lit'));document.getElementById('seat'+i).classList.add('lit');document.getElementById('st'+i).style.opacity=1;},(T[5]+1+i*0.8)*1000);}
+  setTimeout(()=>document.querySelectorAll('.person').forEach(s=>s.classList.remove('lit')),(T[5]+1+N*0.8)*1000);
 };
 </script></body></html>

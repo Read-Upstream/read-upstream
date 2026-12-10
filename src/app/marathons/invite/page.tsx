@@ -17,7 +17,7 @@ export default async function InvitePage({ searchParams }: PageProps<"/marathons
       <h1 className="mt-2 text-title">Invite people to a marathon</h1>
       <p className="mt-3 text-lg">
         Fill this in once and you get an invite page to share. Families say which dates work, who&rsquo;s coming and how they can help.
-        You see the headcount, pick the date, and turn the replies into a role sheet. Free, no account.
+        You see the headcount and pick the date. Free, no account.
       </p>
       <div className="mt-8">
         <EventForm initialBook={typeof book === "string" ? book : undefined} />

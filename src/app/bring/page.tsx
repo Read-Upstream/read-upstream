@@ -36,8 +36,8 @@ const CLUB_TOOLS = [
 const MARATHON_TOOLS = [
   { title: "Plans with done-by times", body: "Read a whole book aloud in a day or a weekend, split into chunks with a time each one should be done by." },
   { title: "Pacing calculator", body: "Time your own group’s reading speed and see when you’ll finish." },
-  { title: "Wall chart and role sheets", body: "Print every chunk and its done-by time for the wall, and a role sheet that hands out reading turns so everyone reads and nobody reads twice in a row." },
-  { title: "Invites with date voting", body: "Offer a few dates. Families say which work, you pick the winner, and their replies land on your role sheet." },
+  { title: "Wall chart", body: "Print every chunk and its done-by time for the wall." },
+  { title: "Invites with date voting", body: "Offer a few dates. Families say which work and who’s coming; you pick the winner." },
 ];
 
 const STEPS = [

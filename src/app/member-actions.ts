@@ -1,5 +1,8 @@
 "use server";
 
+import { after } from "next/server";
+import { autoWelcome } from "@/lib/club-email";
+
 import { headers } from "next/headers";
 import { createHash } from "crypto";
 import { rawChapter } from "@/lib/db";
@@ -109,7 +112,9 @@ export async function joinClub(slug: string, code: string): Promise<{ ok: true }
   const c = await rawChapter(slug);
   if (!c || !c.invite_code || c.invite_code !== String(code).trim())
     return { ok: false, error: "This invite link has expired. Ask for a new one." };
+  const wasMember = await roleIn(c.id, me.id);
   await addMember(c.id, me.id, "member");
+  if (!wasMember) after(() => autoWelcome(c.slug, me.id).catch((e) => console.error("autoWelcome", e)));
   return { ok: true };
 }
 
@@ -128,8 +133,12 @@ export async function proposeBook(
   if (!c || !(await roleIn(c.id, me.id))) return { ok: false, error: "Only members can propose books." };
   const title = clean(input.title, 200);
   if (!title) return { ok: false, error: "Choose a book." };
-  if ((await countOpenProposalsBy(c.id, me.id)) >= 5)
-    return { ok: false, error: "You have 5 books proposed already. Withdraw one to add another." };
+  const cap = c.proposal_cap === undefined ? 5 : c.proposal_cap;
+  if (cap != null && (await countOpenProposalsBy(c.id, me.id)) >= cap)
+    return {
+      ok: false,
+      error: cap === 1 ? "You have a book proposed already. Withdraw it to add another." : `You have ${cap} books proposed already. Withdraw one to add another.`,
+    };
   let author = clean(input.author, 120) || null;
   let cover_url: string | null = null;
   const known = byTitle.get(title.toLowerCase());

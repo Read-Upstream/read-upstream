@@ -23,6 +23,10 @@ type ChapterRow = Row<Chapter> & {
   invite_code?: string | null;
   who_can_invite?: "organizers" | "members" | null;
   book_picking?: "organizer" | "vote" | null;
+  mix?: import("./genres").Mix | null;
+  proposal_cap?: number | null;
+  auto_emails?: { announce?: boolean; recap?: boolean; welcome?: boolean } | null;
+  auto_sender_id?: string | null;
   existing_club?: boolean | null;
   listed?: boolean | null;
   created_at?: string;
@@ -30,7 +34,7 @@ type ChapterRow = Row<Chapter> & {
 export type ChapterPatch = Partial<
   Pick<
     ChapterRow,
-    "name" | "place" | "schedule" | "meeting_time" | "criteria" | "format" | "ages" | "about" | "town" | "setup_done" | "invite_code" | "who_can_invite" | "founded" | "listed" | "book_picking"
+    "name" | "place" | "schedule" | "meeting_time" | "criteria" | "format" | "ages" | "about" | "town" | "setup_done" | "invite_code" | "who_can_invite" | "founded" | "listed" | "book_picking" | "mix" | "proposal_cap" | "auto_emails" | "auto_sender_id"
   >
 >;
 type MeetingExtras = "date_precision" | "club_rating" | "imported";
@@ -171,9 +175,10 @@ type LocalDB = {
   ratings: RatingRow[];
   interest: (InterestInput & { id: string; created_at: string })[];
   // Member accounts (see members.ts). Optional so older local files still load.
-  people?: { id: string; email: string; name: string; password_hash: string; created_at: string; email_reminders?: boolean }[];
+  people?: { id: string; email: string; name: string; password_hash: string; created_at: string; email_reminders?: boolean; club_emails?: boolean }[];
   password_resets?: { token_hash: string; person_id: string; expires_at: string; used_at: string | null; created_at: string }[];
   reminder_log?: { meeting_id: string; person_id: string; kind: "two_days"; sent_at: string }[];
+  club_emails?: { id: string; chapter_id: string; sender_id: string | null; subject: string; body: string; recipients: number; sent_at: string; kind?: string; meeting_id?: string | null; to_person?: string | null }[];
   sessions?: { token_hash: string; person_id: string; expires_at: string }[];
   memberships?: { chapter_id: string; person_id: string; role: "organizer" | "member"; joined_at: string }[];
   proposals?: {
@@ -583,6 +588,9 @@ export type OrganizerView = {
   inviteCode: string;
   whoCanInvite: "organizers" | "members";
   bookPicking: "organizer" | "vote";
+  mix: import("./genres").Mix | null;
+  /** Max open proposals per member; null = no limit. */
+  proposalCap: number | null;
 };
 
 /** Private chapter fields for the members area (never sent to the public page). */
@@ -595,6 +603,9 @@ export async function chapterPrivate(slug: string) {
     inviteCode: c.invite_code ?? "",
     whoCanInvite: (c.who_can_invite ?? "organizers") as "organizers" | "members",
     bookPicking: (c.book_picking ?? "organizer") as "organizer" | "vote",
+    mix: c.mix ?? null,
+    proposalCap: c.proposal_cap === undefined ? 5 : c.proposal_cap,
+    listed: c.listed !== false,
     email: c.organizer_email ?? null,
     setupDone: c.setup_done !== false,
   };
@@ -618,6 +629,8 @@ export async function organizerViewFor(slug: string): Promise<OrganizerView | nu
     inviteCode: c.invite_code ?? "",
     whoCanInvite: c.who_can_invite ?? "organizers",
     bookPicking: c.book_picking ?? "organizer",
+    mix: c.mix ?? null,
+    proposalCap: c.proposal_cap === undefined ? 5 : c.proposal_cap,
   };
 }
 

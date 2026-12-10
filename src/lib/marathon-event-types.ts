@@ -74,7 +74,3 @@ export function dateLabel(iso: string, days: number) {
   if (days < 2) return fmtDate(iso, { weekday: "long", month: "long", day: "numeric", year: "numeric" });
   return `${fmtDate(iso)} and ${fmtDate(nextDay(iso), { weekday: "long", month: "long", day: "numeric", year: "numeric" })}`;
 }
-
-export function rosterKey(marathonId: string) {
-  return `ru-roster:${marathonId}`;
-}

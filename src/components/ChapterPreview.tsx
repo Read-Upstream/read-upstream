@@ -1,7 +1,8 @@
 import Link from "next/link";
 import { Cover } from "./Cover";
 import { Stars } from "./Stars";
-import { AudienceIcon, CalendarIcon, PinIcon, RecordIcon, ShareIcon, ShelfIcon } from "./ClubIcons";
+import { AudienceIcon, CalendarIcon, ListIcon, PinIcon, RecordIcon, ShareIcon, ShelfIcon } from "./ClubIcons";
+import { FeatureCallouts, type Callout } from "./FeatureCallouts";
 import { AUDIENCE_LABEL } from "@/lib/clubs";
 import { formatDate, todayISO } from "@/lib/dates";
 import type { ChapterWithMeetings } from "@/lib/types";
@@ -13,12 +14,32 @@ import type { ChapterWithMeetings } from "@/lib/types";
  * show as empty outlines, never made-up data.
  */
 
-const CALLOUTS = [
-  { icon: PinIcon, title: "Where and when", body: "Your place, your time and how often you meet. Nobody has to ask in the group chat." },
-  { icon: CalendarIcon, title: "The next book and date", body: "With its cover. Members add it to their calendar in one tap." },
-  { icon: ShareIcon, title: "One link to invite people", body: "Send it to a friend. Everything they need to know is on it." },
-  { icon: ShelfIcon, title: "Your shelf", body: "Every book you’ve read together, its stars and the questions it raised." },
-  { icon: RecordIcon, title: "The record, filled in on your phones", body: "Two minutes at the end of each meeting. No names, ever." },
+const TOP: Callout[] = [
+  {
+    icon: ListIcon,
+    title: "Members propose the next book",
+    body: "Anyone in the club can suggest a book and everyone votes. Weekly switch-up picks from your club's reading mix keep good options coming.",
+  },
+  {
+    icon: CalendarIcon,
+    title: "Every meeting on one page",
+    body: "The next book, date and place, with RSVPs and add to calendar in one tap. Nobody has to dig through a group chat.",
+  },
+  {
+    icon: ShareIcon,
+    title: "Invite anyone with one link",
+    body: "A short address and a QR code. A friend sees everything they need and joins in a minute.",
+  },
+];
+
+const OTHER = [
+  "Club emails and ready-made templates",
+  "Reminders two days before each meeting",
+  "Your shelf: every book, its stars and questions",
+  "Bring your past books from before",
+  "Download your club's record any time",
+  "Organizer settings for invites and proposals",
+  "Add it to your phone's home screen",
 ];
 
 export function ChapterPreview({ chapter }: { chapter?: ChapterWithMeetings | null }) {
@@ -122,19 +143,7 @@ export function ChapterPreview({ chapter }: { chapter?: ChapterWithMeetings | nu
 
       {/* What each part does */}
       <div>
-        <ol className="space-y-6">
-          {CALLOUTS.map(({ icon: Icon, title, body }) => (
-            <li key={title} className="flex gap-4">
-              <span className="flex size-12 shrink-0 items-center justify-center rounded-full border border-line bg-surface">
-                <Icon size={28} />
-              </span>
-              <div>
-                <p className="text-lg font-semibold">{title}</p>
-                <p className="mt-0.5">{body}</p>
-              </div>
-            </li>
-          ))}
-        </ol>
+        <FeatureCallouts items={TOP} more={OTHER} />
         <div className="mt-8 flex flex-wrap gap-3">
           <Link href="/start" className="btn-primary">Start a book club with your community</Link>
           <Link href="/c/provo-dads" className="btn-secondary">See a real one</Link>

@@ -2,13 +2,12 @@
 
 import Link from "next/link";
 import { useEffect, useMemo, useState, useSyncExternalStore, useTransition } from "react";
-import { useRouter } from "next/navigation";
 import QRCode from "qrcode";
 import { CopyShare } from "@/components/CopyShare";
 import { deleteReply, getOrganizerEvent, setFinalDate } from "@/app/marathon-actions";
 import { EventForm } from "@/app/marathons/invite/EventForm";
 import type { OrganizerEvent } from "@/lib/marathon-events";
-import { HELPS, dateLabel, rosterKey, type Response } from "@/lib/marathon-event-types";
+import { HELPS, dateLabel, type Response } from "@/lib/marathon-event-types";
 import { QR_COLORS } from "@/design/brand";
 
 function going(r: Response, date: string | null) {
@@ -33,7 +32,6 @@ export function EventOrganizer({
   const [editing, setEditing] = useState(false);
   const [qr, setQr] = useState("");
   const [pending, startTransition] = useTransition();
-  const router = useRouter();
   const d = ev.details;
   const origin = useSyncExternalStore(
     () => () => {},
@@ -74,17 +72,6 @@ export function EventOrganizer({
 
   const refresh = () => startTransition(async () => setEv((await getOrganizerEvent(slug, orgKey)) ?? ev));
   const pick = (date: string | null) => startTransition(async () => setEv((await setFinalDate(slug, orgKey, date)) ?? ev));
-
-  function toRoleSheet() {
-    const readers = coming.flatMap((r) => [
-      ...r.kids.map((k) => ({ name: k.name, strength: k.strength })),
-      ...(r.adults > 0 ? [{ name: r.name.split(" ")[0], strength: 4 }] : []),
-    ]);
-    try {
-      localStorage.setItem(rosterKey(d.marathonId), JSON.stringify(readers));
-    } catch {}
-    router.push(`/marathons/${d.marathonId}/roles?from=invite`);
-  }
 
   if (editing)
     return (
@@ -201,12 +188,6 @@ export function EventOrganizer({
             );
           })}
         </div>
-        <button type="button" className="btn-primary mt-5" onClick={toRoleSheet} disabled={kidsCount + coming.length === 0}>
-          Make a role sheet from these replies
-        </button>
-        <p className="mt-1 text-sm text-fg-muted">
-          Brings in each kid with their reading strength, plus one adult per family. You can change anything before making the sheet.
-        </p>
       </section>
 
       <section className="mt-10" aria-labelledby="replies-h">
@@ -225,7 +206,7 @@ export function EventOrganizer({
                 </a>
               </div>
               <p className="mt-1 text-sm">
-                {r.kids.length > 0 ? `Kids: ${r.kids.map((k) => `${k.name} (${k.strength})`).join(", ")}. ` : ""}
+                {r.kids.length > 0 ? `Kids: ${r.kids.map((k) => k.name).join(", ")}. ` : ""}
                 Adults: {r.adults}.
               </p>
               <p className="text-sm">

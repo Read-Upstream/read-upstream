@@ -85,6 +85,11 @@ export default async function MeetingPage({ params }: PageProps<"/c/[slug]/m/[nu
             Add to calendar
           </a>
         )}
+        {!past && member?.canRun && !m.imported && (
+          <Link href={`/c/${c.slug}/email`} className="btn-secondary ml-2 mt-4">
+            Email the club
+          </Link>
+        )}
       </section>
 
       {m.imported ? (

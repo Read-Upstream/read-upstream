@@ -11,6 +11,7 @@ import {
   IconInvite,
   IconLists,
   IconMonthly,
+  IconGrowth,
   IconOpenBook,
   IconPhone,
   IconPickNext,
@@ -22,6 +23,8 @@ import { ChapterPreview } from "@/components/ChapterPreview";
 import { BookCarousel } from "@/components/BookCarousel";
 import { Cover } from "@/components/Cover";
 import { RecordDemo } from "@/components/RecordDemo";
+import { FeatureCallouts, type Callout } from "@/components/FeatureCallouts";
+import { PinIcon, RecordIcon, ShelfIcon } from "@/components/ClubIcons";
 import { getChapters } from "@/lib/db";
 import type { ChapterWithMeetings } from "@/lib/types";
 import { todayISO } from "@/lib/dates";
@@ -62,10 +65,33 @@ const STAT_ICON = {
   kid: IconExample,
 };
 
-const WHY_CLUB: [typeof IconMonthly, string, string][] = [
-  [IconMonthly, "One time per month", "Often enough to keep you reading, light enough to fit around family life."],
-  [IconFriends, "Friends who hold you to it", "A date on the calendar and a few people expecting you gets the book finished."],
-  [IconExample, "Kids who see a reader at home", "Kids copy what they see. Let them see you pick up a book instead of a phone."],
+const REFLECT: Callout[] = [
+  {
+    icon: RecordIcon,
+    title: "A record of every meeting",
+    body: "Your club's whole history in one place, including books you read before joining Read Upstream: stars, the questions each book raised, and who should read it. Filled in on your phones in two minutes. No names, ever.",
+  },
+  {
+    icon: ShelfIcon,
+    title: "A deep look at every listed book",
+    body: "Each book on our lists has its own page: which trusted lists recommend it, what clubs thought, reading time and level, and discussion questions where we have them.",
+    href: "/books",
+    cta: "Browse the books",
+  },
+  {
+    icon: PinIcon,
+    title: "Inspiration from other clubs",
+    body: "See what other clubs are reading and how they rated it, so your next pick comes from people like you.",
+    href: "/clubs",
+    cta: "See what clubs are reading",
+  },
+];
+
+const WHY_CLUB: [typeof IconMonthly, string][] = [
+  [IconMonthly, "One routine time"],
+  [IconFriends, "Friends who hold you to it"],
+  [IconGrowth, "Tremendous personal growth over time"],
+  [IconExample, "Greater positive influence on your kids"],
 ];
 
 function Tool({ n, icon, title, lead, children }: { n: number; icon: ReactNode; title: string; lead: string; children: ReactNode }) {
@@ -356,14 +382,11 @@ export default async function Home() {
       <section className="bg-surface/70 py-14" aria-labelledby="why-club">
         <div className="mx-auto max-w-5xl px-4">
           <h2 id="why-club" className="text-headline">Why start a book club</h2>
-          <ul className="mt-8 grid gap-8 sm:grid-cols-3">
-            {WHY_CLUB.map(([I, label, line]) => (
-              <li key={label} className="flex items-start gap-4 sm:flex-col sm:gap-3">
+          <ul className="mt-8 grid gap-8 sm:grid-cols-2 lg:grid-cols-4">
+            {WHY_CLUB.map(([I, label]) => (
+              <li key={label} className="flex items-center gap-4 lg:flex-col lg:items-start lg:gap-3">
                 <I className="size-16 shrink-0" />
-                <div>
-                  <h3 className="text-subheading">{label}</h3>
-                  <p className="mt-1 text-sm text-fg-muted">{line}</p>
-                </div>
+                <h3 className="text-subheading">{label}</h3>
               </li>
             ))}
           </ul>
@@ -467,10 +490,16 @@ export default async function Home() {
               playsInline
               preload="metadata"
             />
-            <div className="mt-8 space-y-8">
-              <StepCards label="Starting a book club" items={STEPS} icons={STEP_ICONS} />
-              <StepCards label="How a meeting runs" items={FORMAT} icons={FORMAT_ICONS} />
-            </div>
+            <details className="group mt-6 max-w-3xl rounded-lg border border-line bg-surface">
+              <summary className="flex min-h-12 cursor-pointer list-none items-center justify-between gap-3 px-4 font-semibold [&::-webkit-details-marker]:hidden">
+                Read the steps instead
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true" className="transition-transform group-open:rotate-180"><path d="M6 9l6 6 6-6" /></svg>
+              </summary>
+              <div className="space-y-8 border-t border-line px-4 py-6">
+                <StepCards label="Starting a book club" items={STEPS} icons={STEP_ICONS} />
+                <StepCards label="How a meeting runs" items={FORMAT} icons={FORMAT_ICONS} />
+              </div>
+            </details>
           </Tool>
 
           <Tool
@@ -485,10 +514,19 @@ export default async function Home() {
           <Tool
             n={4}
             icon={<IconRecord className="size-14" />}
-            title="A record of every meeting"
-            lead="Two minutes on your phones before you leave. No names, ever."
+            title="Reflection and inspiration"
+            lead="A lasting record of everything your club has read, and plenty of ideas for what to read next."
           >
-            <RecordDemo />
+            <RecordDemo
+              aside={
+                <div className="max-w-md">
+                  <FeatureCallouts items={REFLECT} />
+                  <p className="mt-6 text-sm text-fg-muted">
+                    The phone is the real meeting record form with sample answers. Tap a rating or edit a question. Nothing here is saved.
+                  </p>
+                </div>
+              }
+            />
           </Tool>
         </ol>
       </section>
@@ -500,8 +538,7 @@ export default async function Home() {
             <h2 id="marathons-h" className="mt-1 text-headline">Read a whole book aloud, together</h2>
             <p className="mt-2 max-w-2xl">
               The lists help you choose what to read. A read-aloud marathon is how you read one thing all the way through: a group, one
-              voice at a time, cover to cover in a day or a weekend. Plans with done-by times, a pacing calculator and role sheets,
-              starting with scripture.
+              voice at a time, cover to cover in a day or a weekend. Plans with done-by times, a pacing calculator and invites.
             </p>
           </div>
           <Link href="/marathons" className="btn-secondary justify-self-start sm:justify-self-end">See the marathons</Link>

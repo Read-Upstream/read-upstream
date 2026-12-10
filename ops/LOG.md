@@ -41,3 +41,9 @@ Newest first. One line per change that visitors can see, plus setup milestones.
 - Dark mode: moon/sun button in the header. Follows the system setting until a visitor picks; the choice is saved on the device and applied before first paint. Print always uses light.
 - Guardrail: `npm run lint` (and CI) now fails on raw hex/rgb colours, retired class names, Tailwind palette colours or default type sizes in src/. `node scripts/tokens-codemod.mjs` rewrites old class names in branches made before this.
 - Button hover is now a lighter salmon (ink text keeps 6:1); salmon text uses accent-text (#9C4A33 light) so it passes AA.
+
+## 2026-12-09 Homepage round 11 (format video, tools copy)
+- Video re-cut with 3s pauses after each point (scripts/video/make.py PAUSE=3; star round 0.8s per seat): 98.5s down to 67.6s, same ElevenLabs clips.
+- Step cards hidden in a closed "Read the steps instead" accordion.
+- "A page for your book club": top three (member proposals and votes with switch-up picks; meeting page with RSVPs and calendar; one link, short address and QR), then a concise Other features list (FeatureCallouts component).
+- Section 4 retitled "Reflection and inspiration": record of every meeting (including imported history), a page on every listed book (/books), other clubs (/clubs), beside the record demo.

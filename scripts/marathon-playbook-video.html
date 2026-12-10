@@ -1,0 +1,69 @@
+<!-- Source for public/video/marathon-playbook.mp4. Recorded with Playwright at 1280x720 (scripts/record_marathon_video.js) from a running "next start", so the site fonts load: the recorder swaps in the current CSS chunk href. window.SCENES (seconds per scene) comes from the voiceover clip lengths plus reading pauses, then window.play(). Voiceover: ElevenLabs voice Brian (nPczCjzI2devNBz1zQrb, eleven_multilingual_v2), clips in scripts/voice/marathon/m0..m8.mp3; only titles are spoken. Steps mirror PLAYBOOK_STEPS in src/data/marathon-content.ts. -->
+<link rel="stylesheet" href="CSS_HREF">
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{width:1280px;height:720px;overflow:hidden;background:#F6F1E7;color:#1E2E3A;font-family:Inter,sans-serif}
+.scene{position:absolute;inset:0;opacity:0;transition:opacity .6s ease}
+.scene.on{opacity:1}
+.wrap{position:absolute;left:110px;top:0;bottom:0;width:700px;display:flex;flex-direction:column;justify-content:center}
+.num{font-family:Newsreader,serif;color:#C46F57;font-size:72px;line-height:1}
+h1{font-family:Newsreader,serif;font-weight:500;font-size:66px;line-height:1.05;letter-spacing:-.01em}
+h2{font-family:Newsreader,serif;font-weight:500;font-size:58px;line-height:1.08;margin-top:10px;letter-spacing:-.01em}
+p.sub{font-size:28px;line-height:1.4;margin-top:24px;max-width:600px}
+.eyebrow{font:600 18px Inter,sans-serif;letter-spacing:.14em;text-transform:uppercase;color:#4A5A64}
+.pop{opacity:0;transform:translateY(14px);transition:all .55s cubic-bezier(.2,.8,.2,1)}
+.on .pop{opacity:1;transform:none}
+.d1{transition-delay:.4s}.d2{transition-delay:.9s}
+.bg{position:absolute;inset:0}
+.line{stroke:#7A8A92;fill:none;stroke-linecap:round}
+@keyframes flow{from{transform:translateX(0)}to{transform:translateX(-210px)}}
+.flowing{animation:flow 6s linear infinite}
+.dots{position:absolute;left:110px;bottom:60px;display:flex;gap:10px}
+.dots i{width:10px;height:10px;border-radius:99px;background:#D8CFBD}
+.dots i.on{background:#D9826A}
+</style></head><body>
+<svg width="0" height="0" style="position:absolute"><defs>
+<g id="fish"><path d="M22 9.2 L27.5 3 L32.5 9.6 Z"/><path d="M9 14 C11 10.5 15.5 8.6 21.5 8.2 C28.5 7.8 36 9.3 41.5 12.5 L50 7.5 L48 14 L50 20 L41.5 16.5 C36 19.5 28.5 20.6 21.5 20.1 C15.5 19.7 11 17.6 9 14 Z"/></g>
+</defs></svg>
+<div id="root"></div>
+<script>
+const STEPS = [
+  ["Read every word, aloud", "Cover to cover. No skipping, no silent reading."],
+  ["One voice at a time", "Pass the book around. Everyone reads some of it."],
+  ["Strong readers on the hard parts", "An adult takes a minute before each one to say what to listen for."],
+  ["Post the done-by times", "Print the wall chart so the group can pace itself."],
+  ["Snacks out, phones in a bin", "A snack table open all day. Real meals are real breaks."],
+  ["Break where energy dips", "A brisk walk, a cold plunge, a quick game. Not on the clock."],
+  ["Finish together", "Save the last half hour. Read the ending slowly, then share."],
+];
+function current(id) {
+  let s = "";
+  for (let i = 0; i < 14; i++) {
+    const y = 40 + i * 52, w = 18 + (i % 3) * 6;
+    s += `<path class="line" stroke-width="${1.6 + (i % 2)}" d="M-200 ${y} q 105 -${w} 210 0 t 210 0 t 210 0 t 210 0 t 210 0 t 210 0 t 210 0 t 210 0"/>`;
+  }
+  return `<svg class="bg" viewBox="0 0 1280 720" style="opacity:${id === "end" || id === "title" ? 0.55 : 0.22}">
+    <g transform="translate(560 0)"><g transform="rotate(-28 360 360)"><g class="flowing">${s}</g></g></g>
+    <g transform="translate(930 300)"><g transform="rotate(-28) scale(-1 1)"><use href="#fish" transform="scale(4.2)" fill="#D9826A" stroke="#F6F1E7" stroke-width=".5"/></g></g>
+  </svg>`;
+}
+const dots = (k) => `<div class="dots">${STEPS.map((_, i) => `<i class="${i <= k ? "on" : ""}"></i>`).join("")}</div>`;
+let html = `<section class="scene" id="s0">${current("title")}<div class="wrap"><p class="eyebrow pop">Read Upstream</p><h1 class="pop d1" style="margin-top:14px">How to run a read-aloud marathon</h1></div></section>`;
+STEPS.forEach(([t, sub], i) => {
+  html += `<section class="scene" id="s${i + 1}">${current(i)}<div class="wrap"><div class="num pop">${i + 1}</div><h2 class="pop d1">${t}</h2><p class="sub pop d2">${sub}</p></div>${dots(i)}</section>`;
+});
+html += `<section class="scene" id="s8">${current("end")}<div class="wrap"><p class="eyebrow pop">Read Upstream</p><h1 class="pop d1" style="margin-top:14px">Read a whole book aloud, together</h1><p class="sub pop d2">readupstream.org/marathons</p></div></section>`;
+document.getElementById("root").innerHTML = html;
+window.SCENES = window.SCENES || [3, 5.5, 5.5, 6, 5.5, 5.5, 5.5, 5.5, 4];
+window.show = (k) => document.querySelectorAll(".scene").forEach((s, i) => s.classList.toggle("on", i === k));
+window.play = () =>
+  new Promise((done) => {
+    let k = 0;
+    const next = () => {
+      show(k);
+      if (k >= window.SCENES.length) return done();
+      setTimeout(() => { k++; k < window.SCENES.length ? next() : done(); }, window.SCENES[k] * 1000);
+    };
+    next();
+  });
+</script>
