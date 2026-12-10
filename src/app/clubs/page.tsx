@@ -92,7 +92,7 @@ export default async function ClubsPage() {
   return (
     <div className="page py-10 sm:py-14">
       <p className="eyebrow">The network</p>
-      <h1 className="mt-2 max-w-3xl text-title">What clubs are reading</h1>
+      <h1 className="mt-2 max-w-reading text-title">What clubs are reading</h1>
       <p className="mt-3 max-w-2xl text-lg">
         Book clubs led by parents, keeping their families reading. Every club&rsquo;s shelf, ratings and the questions its books
         raised are open to the others, so your next pick is never a guess.

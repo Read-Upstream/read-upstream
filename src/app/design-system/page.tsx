@@ -236,7 +236,7 @@ export default function DesignSystem() {
               </p>
             </li>
           </ol>
-          <div className="mt-6 max-w-3xl space-y-2 text-sm text-fg-muted">
+          <div className="mt-6 max-w-reading space-y-2 text-sm text-fg-muted">
             <p>
               The source of truth is <a className="link" href={`${SITE.repo}/blob/main/src/design/tokens.json`}>src/design/tokens.json</a>.{" "}
               <Code>npm run tokens</Code> writes it into CSS variables and Tailwind theme values (<Code>src/app/tokens.css</Code>); this page reads the same file.

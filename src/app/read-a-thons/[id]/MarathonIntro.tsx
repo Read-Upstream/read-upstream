@@ -12,7 +12,7 @@ export function MarathonIntro({ m }: { m: Marathon }) {
         <h1 className="mt-2 text-title print:hidden">{m.title}</h1>
         <p className="mt-3 max-w-2xl text-lg print:hidden">{m.about}</p>
 
-        <dl className="mt-6 grid max-w-3xl grid-cols-2 gap-3 @xl:grid-cols-4 print:hidden">
+        <dl className="mt-6 grid max-w-reading grid-cols-2 gap-3 @xl:grid-cols-4 print:hidden">
           {[
             [m.words.toLocaleString(), "words"],
             [String(m.chapters), "chapters"],

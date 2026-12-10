@@ -428,7 +428,7 @@ export default async function Home() {
 
       <section className="page pb-12 pt-10" aria-labelledby="why">
         <p className="eyebrow">Why it matters</p>
-        <h2 id="why" className="mt-2 max-w-3xl text-title">
+        <h2 id="why" className="mt-2 max-w-reading text-title">
           Reading is losing to the feed, and kids are losing the most.
         </h2>
         <p className="serif mt-4 max-w-2xl text-heading leading-snug">The decline of reading is the biggest cultural shift of our time.</p>
@@ -519,7 +519,7 @@ export default async function Home() {
 
       <section className="page pb-4 pt-14">
         <p className="eyebrow">Our mission</p>
-        <h2 id="tools" className="serif mt-2 max-w-3xl text-title">Every tool a book club needs, free and open forever.</h2>
+        <h2 id="tools" className="serif mt-2 max-w-reading text-title">Every tool a book club needs, free and open forever.</h2>
         <p className="mt-4 max-w-2xl text-lg">
           Read Upstream is open source: anyone can read its code and use its book data, and{" "}
           <Link href="/developers" className="link">developers can build on it</Link>.
@@ -645,7 +645,7 @@ export default async function Home() {
                 </div>
               </div>
             </div>
-            <div className="mt-8 max-w-3xl">
+            <div className="mt-8 max-w-reading">
               <p className="label">Some of the {lists.length} lists so far</p>
               <ul className="mt-2 divide-y divide-line border-y border-line">
                 {noteworthy.map((l) => (
@@ -687,7 +687,7 @@ export default async function Home() {
             lead="Four steps to get going, and one simple way to run every meeting after that."
           >
             <video
-              className="aspect-video w-full max-w-3xl rounded-lg border border-line bg-page"
+              className="aspect-video w-full max-w-reading rounded-lg border border-line bg-page"
               src="/video/how-a-club-works.mp4"
               poster="/video/how-a-club-works.jpg"
               controls
@@ -695,7 +695,7 @@ export default async function Home() {
               playsInline
               preload="metadata"
             />
-            <details className="disclosure mt-6 max-w-3xl">
+            <details className="disclosure mt-6 max-w-reading">
               <summary>Read the steps instead</summary>
               <div className="space-y-8 border-t border-line pt-6">
                 <StepCards label="Starting a book club" items={STEPS} icons={STEP_ICONS} />

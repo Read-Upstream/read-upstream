@@ -54,7 +54,7 @@ export default async function MarathonsPage() {
   return (
     <div className="page py-10">
       <p className="eyebrow">Read-a-thons</p>
-      <h1 className="mt-2 max-w-3xl text-title">Read a whole book aloud, together</h1>
+      <h1 className="mt-2 max-w-reading text-title">Read a whole book aloud, together</h1>
       <p className="mt-4 max-w-2xl text-lg">
         One book, cover to cover, in a day or a weekend. One voice at a time, and everyone reads. The{" "}
         <Link href="/lists" className="link">book lists</Link> help you choose; a read-a-thon is how you read one together.
@@ -95,7 +95,7 @@ export default async function MarathonsPage() {
         <div className="mt-8">
           <ReadathonJourney m={shelfOf("Seasonal", now)[0]} now={now} />
         </div>
-        <div className="mt-12 max-w-3xl border-t border-line pt-5">
+        <div className="mt-12 max-w-reading border-t border-line pt-5">
           <p className="label">Also included</p>
           <ul className="mt-2 grid gap-x-6 gap-y-1.5 sm:grid-cols-2">
             {OTHER.map((x) => (
@@ -139,7 +139,7 @@ export default async function MarathonsPage() {
       <section id="playbook" className="mt-14 scroll-mt-6" aria-labelledby="playbook-h">
         <h2 id="playbook-h" className="text-headline">How to run one</h2>
         <video
-          className="mt-4 aspect-video w-full max-w-3xl rounded-lg border border-line bg-page"
+          className="mt-4 aspect-video w-full max-w-reading rounded-lg border border-line bg-page"
           src="/video/marathon-playbook.mp4"
           poster="/video/marathon-playbook.jpg"
           controls
@@ -147,10 +147,10 @@ export default async function MarathonsPage() {
           playsInline
           preload="metadata"
         />
-        <p className="mt-3 max-w-3xl text-sm text-fg-muted">{PLAYBOOK_LINE}</p>
+        <p className="mt-3 max-w-reading text-sm text-fg-muted">{PLAYBOOK_LINE}</p>
       </section>
 
-      <p className="mt-14 max-w-3xl">
+      <p className="mt-14 max-w-reading">
         <strong>Add a book.</strong> Each read-a-thon is a small open data file (CC BY 4.0). Ran one we don&rsquo;t have? Share it on{" "}
         <a href={SITE.repo} className="link">GitHub</a>.
       </p>
