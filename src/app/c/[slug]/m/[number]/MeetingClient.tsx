@@ -4,7 +4,9 @@ import { useState, useTransition } from "react";
 import { useRouter } from "next/navigation";
 import { addQuestion, changeQuestion, rsvp, saveAttendance, saveMeetingDetails, saveReview } from "@/app/meeting-actions";
 import { Stars } from "@/components/Stars";
-import type { Answer, Question, Review, Rsvp } from "@/lib/meetings";
+import type { Answer, Question, Review, Rsvp, Shown } from "@/lib/meetings";
+import { ReviewQuote } from "@/components/ReviewQuote";
+import { AddressInput, type AddressValue } from "@/components/AddressInput";
 
 type Count = { yes: number; people: number; maybe: number; no: number };
 type Props = {
@@ -16,16 +18,17 @@ type Props = {
   attended: string[];
   reviews: Review[];
   myId: string;
+  myName: string;
+  clubName: string;
   canRun: boolean;
   isOrganizer: boolean;
   forFamilies: boolean;
   rsvps: Rsvp[];
   count: Count;
   questions: Question[];
-  starters: string[];
   members: { id: string; name: string }[];
-  details: { place: string; start_time: string; host_id: string | null };
-  defaults: { place: string; time: string };
+  details: { place: string; start_time: string; host_id: string | null; address: string };
+  defaults: { place: string; time: string; address: string; virtual: boolean };
 };
 
 const LABEL: Record<Answer, string> = { yes: "I'm coming", maybe: "Maybe", no: "Can't make it" };
@@ -123,7 +126,7 @@ function RsvpCard({ slug, number, myId, rsvps, count, forFamilies }: Props) {
   );
 }
 
-function QuestionsCard({ slug, number, past, myId, canRun, questions, starters }: Props) {
+function QuestionsCard({ slug, number, past, myId, canRun, questions }: Props) {
   const [text, setText] = useState("");
   const { pending, error, run } = useRun();
   const visible = questions.filter((q) => !q.hidden);
@@ -168,20 +171,6 @@ function QuestionsCard({ slug, number, past, myId, canRun, questions, starters }
           <button type="submit" disabled={pending || text.trim().length < 3} className="btn-primary">
             {pending ? "Adding…" : "Add question"}
           </button>
-          {visible.length === 0 && (
-            <div className="pt-3">
-              <p className="text-sm text-fg-muted">Stuck? Start with one of these:</p>
-              <ul className="mt-2 space-y-1">
-                {starters.map((s) => (
-                  <li key={s}>
-                    <button type="button" onClick={() => setText(s)} className="text-left text-sm underline">
-                      {s}
-                    </button>
-                  </li>
-                ))}
-              </ul>
-            </div>
-          )}
         </form>
       )}
     </section>
@@ -211,6 +200,7 @@ function QuestionItem({ q, mine, canRun, onChange }: { q: Question; mine: boolea
 
 function DetailsCard({ slug, number, isOrganizer, members, details, defaults }: Props) {
   const [place, setPlace] = useState(details.place);
+  const [address, setAddress] = useState<AddressValue>({ address: details.address, lat: null, lng: null });
   const [time, setTime] = useState(details.start_time);
   const [host, setHost] = useState(details.host_id ?? "");
   const [saved, setSaved] = useState(false);
@@ -226,15 +216,22 @@ function DetailsCard({ slug, number, isOrganizer, members, details, defaults }: 
           e.preventDefault();
           setSaved(false);
           run(
-            () => saveMeetingDetails(slug, number, { place, start_time: time, ...(isOrganizer ? { host_id: host || null } : {}) }),
+            () => saveMeetingDetails(slug, number, { place, start_time: time, ...(defaults.virtual ? {} : { address }), ...(isOrganizer ? { host_id: host || null } : {}) }),
             () => setSaved(true),
           );
         }}
       >
         <div>
-          <label htmlFor="mplace" className="label">Place</label>
+          <label htmlFor="mplace" className="label">Name of location <span className="font-normal text-fg-muted">(optional)</span></label>
           <input id="mplace" value={place} onChange={(e) => setPlace(e.target.value)} placeholder={defaults.place} maxLength={160} className="field" />
         </div>
+        {!defaults.virtual && (
+          <div>
+            <label htmlFor="maddr" className="label">Address</label>
+            <AddressInput id="maddr" value={address} onChange={setAddress} placeholder={defaults.address || "Start typing the street address"} />
+            <p className="mt-1 text-sm text-fg-muted">Only members see it. Leave blank for the club&rsquo;s usual address.</p>
+          </div>
+        )}
         <div>
           <label htmlFor="mtime" className="label">Start time</label>
           <input id="mtime" value={time} onChange={(e) => setTime(e.target.value)} placeholder={defaults.time || "10 AM"} maxLength={20} className="field w-40" />
@@ -261,55 +258,109 @@ function DetailsCard({ slug, number, isOrganizer, members, details, defaults }: 
   );
 }
 
-function ReviewCard({ slug, number, myId, reviews }: Props) {
+const SHOWN: [Shown, string][] = [
+  ["name", "Everyone, with my name"],
+  ["anonymous", "Everyone, without my name"],
+  ["members", "Only my club"],
+];
+
+function ReviewCard({ slug, number, myId, myName, clubName, reviews }: Props) {
   const mine = reviews.find((r) => r.person_id === myId);
   const [finished, setFinished] = useState<boolean | null>(mine ? mine.finished : null);
   const [stars, setStars] = useState<number | null>(mine?.stars ?? null);
   const [text, setText] = useState(mine?.review ?? "");
+  const [shown, setShown] = useState<Shown>(mine?.shown ?? "anonymous");
+  const [editing, setEditing] = useState(!mine);
   const [saved, setSaved] = useState(false);
   const { pending, error, run } = useRun();
   const others = reviews.filter((r) => r.person_id !== myId && (r.stars || r.review));
+  const save = (to: Shown, after?: () => void) => {
+    if (finished === null) return;
+    setSaved(false);
+    run(() => saveReview(slug, number, { finished, stars, review: text, shown: to }), () => {
+      setSaved(true);
+      after?.();
+    });
+  };
 
   return (
     <section className="card p-5" aria-labelledby="review">
       <h2 id="review" className="text-subheading">Your take on the book</h2>
-      <p className="mt-1 text-sm text-fg-muted">Members see your name with your review. The club&rsquo;s average shows once three people have finished.</p>
-      <form
-        className="mt-4 space-y-4"
-        onSubmit={(e) => {
-          e.preventDefault();
-          if (finished === null) return;
-          setSaved(false);
-          run(() => saveReview(slug, number, { finished, stars, review: text }), () => setSaved(true));
-        }}
-      >
-        <div className="flex flex-wrap gap-2" role="group" aria-label="Did you finish it?">
-          <button type="button" className="chip" aria-pressed={finished === true} onClick={() => setFinished(true)}>I finished it</button>
-          <button type="button" className="chip" aria-pressed={finished === false} onClick={() => { setFinished(false); setStars(null); }}>Didn&rsquo;t finish</button>
-        </div>
-        {finished && (
-          <div className="flex flex-wrap gap-1" role="group" aria-label="Stars">
-            {[1, 2, 3, 4, 5].map((n) => (
-              <button key={n} type="button" className="chip min-w-11 px-3" aria-pressed={stars === n} aria-label={`${n} ${n === 1 ? "star" : "stars"}`} onClick={() => setStars(n)}>
-                {n}★
-              </button>
-            ))}
-          </div>
-        )}
-        {finished !== null && (
-          <div>
-            <label htmlFor="rtext" className="label">A sentence or two <span className="font-normal text-fg-muted">(optional)</span></label>
-            <textarea id="rtext" value={text} onChange={(e) => setText(e.target.value)} maxLength={600} rows={3} className="field" />
-          </div>
-        )}
-        {error && <p role="alert" className="font-semibold">{error}</p>}
-        {finished !== null && (
-          <div className="flex items-center gap-3">
-            <button type="submit" disabled={pending || (finished && !stars)} className="btn-primary">{pending ? "Saving…" : mine ? "Update" : "Save"}</button>
+      {!editing && finished !== null ? (
+        <div className="mt-4">
+          {text.trim() ? (
+            <>
+              <p className="label">{shown === "members" ? "How your club sees it" : "How visitors see it"}</p>
+              <div className="mt-2 rounded-lg border border-line bg-page p-4">
+                <ReviewQuote r={{ text: text.trim(), by: shown === "anonymous" ? null : myName, club: clubName, stars }} />
+              </div>
+              <fieldset className="mt-4">
+                <legend className="label">Who sees it</legend>
+                <div className="mt-2 flex flex-wrap gap-2">
+                  {SHOWN.map(([v, label]) => (
+                    <button key={v} type="button" className="chip" aria-pressed={shown === v} disabled={pending} onClick={() => { setShown(v); save(v); }}>
+                      {label}
+                    </button>
+                  ))}
+                </div>
+                <p className="mt-2 text-sm text-fg-muted">
+                  {shown === "members"
+                    ? "Only members of your club see it, with your name."
+                    : "It shows on this meeting's page and the book's page on Read Upstream. Members always see your name."}
+                </p>
+              </fieldset>
+            </>
+          ) : (
+            <p className="flex items-center gap-2">
+              {stars ? <Stars value={stars} size={16} label={`${stars} out of 5`} /> : <span className="text-fg-muted">Didn&rsquo;t finish</span>}
+              <span className="text-sm text-fg-muted">Add a sentence or two to share it with other clubs.</span>
+            </p>
+          )}
+          {error && <p role="alert" className="mt-2 font-semibold">{error}</p>}
+          <div className="mt-4 flex items-center gap-3">
+            <button type="button" className="btn-secondary" onClick={() => setEditing(true)}>Edit my take</button>
             {saved && !pending && <span role="status" className="text-sm">Saved.</span>}
           </div>
-        )}
-      </form>
+        </div>
+      ) : (
+        <>
+          <p className="mt-1 text-sm text-fg-muted">Members see your name with your review. The club&rsquo;s average shows once three people have finished.</p>
+          <form
+            className="mt-4 space-y-4"
+            onSubmit={(e) => {
+              e.preventDefault();
+              save(shown, () => setEditing(false));
+            }}
+          >
+            <div className="flex flex-wrap gap-2" role="group" aria-label="Did you finish it?">
+              <button type="button" className="chip" aria-pressed={finished === true} onClick={() => setFinished(true)}>I finished it</button>
+              <button type="button" className="chip" aria-pressed={finished === false} onClick={() => { setFinished(false); setStars(null); }}>Didn&rsquo;t finish</button>
+            </div>
+            {finished && (
+              <div className="flex flex-wrap gap-1" role="group" aria-label="Stars">
+                {[1, 2, 3, 4, 5].map((n) => (
+                  <button key={n} type="button" className="chip min-w-11 px-3" aria-pressed={stars === n} aria-label={`${n} ${n === 1 ? "star" : "stars"}`} onClick={() => setStars(n)}>
+                    {n}★
+                  </button>
+                ))}
+              </div>
+            )}
+            {finished !== null && (
+              <div>
+                <label htmlFor="rtext" className="label">A sentence or two <span className="font-normal text-fg-muted">(optional)</span></label>
+                <textarea id="rtext" value={text} onChange={(e) => setText(e.target.value)} maxLength={600} rows={3} className="field" />
+              </div>
+            )}
+            {error && <p role="alert" className="font-semibold">{error}</p>}
+            {finished !== null && (
+              <div className="flex items-center gap-3">
+                <button type="submit" disabled={pending || (finished && !stars)} className="btn-primary">{pending ? "Saving…" : mine ? "Update" : "Save"}</button>
+                {mine && <button type="button" className="btn-secondary" onClick={() => setEditing(false)}>Cancel</button>}
+              </div>
+            )}
+          </form>
+        </>
+      )}
       {others.length > 0 && (
         <ul className="mt-5 space-y-4 border-t border-line pt-4">
           {others.map((r) => (

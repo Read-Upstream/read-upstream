@@ -13,8 +13,12 @@ import {
   setRsvp,
   setAttendance,
   setReview,
+  setMeetingAddress,
   type Answer,
+  type MeetingAddress,
+  type Shown,
 } from "@/lib/meetings";
+import { revalidatePath } from "next/cache";
 import { todayISO } from "@/lib/dates";
 import { parseTime } from "@/lib/clubs";
 
@@ -78,7 +82,7 @@ export async function changeQuestion(slug: string, number: number, id: string, c
 export async function saveMeetingDetails(
   slug: string,
   number: number,
-  input: { place?: string; start_time?: string; host_id?: string | null },
+  input: { place?: string; start_time?: string; host_id?: string | null; address?: MeetingAddress | null },
 ): Promise<Result> {
   const a = await access(slug, number);
   if ("error" in a) return fail(a.error!);
@@ -96,6 +100,11 @@ export async function saveMeetingDetails(
     patch.host_id = input.host_id || null;
   }
   await setDetails(a.m.id, patch);
+  if (input.address !== undefined) {
+    const text = String(input.address?.address ?? "").trim().replace(/\s+/g, " ").slice(0, 300);
+    const n = (v: unknown) => (typeof v === "number" && Number.isFinite(v) ? v : null);
+    await setMeetingAddress(a.m.id, text ? { address: text, lat: n(input.address?.lat), lng: n(input.address?.lng) } : null);
+  }
   return { ok: true };
 }
 
@@ -114,7 +123,7 @@ export async function saveAttendance(slug: string, number: number, personIds: st
 export async function saveReview(
   slug: string,
   number: number,
-  input: { finished: boolean; stars: number | null; review: string },
+  input: { finished: boolean; stars: number | null; review: string; shown?: Shown },
 ): Promise<Result> {
   const a = await access(slug, number);
   if ("error" in a) return fail(a.error!);
@@ -123,6 +132,8 @@ export async function saveReview(
   const stars = finished && input.stars ? Math.max(1, Math.min(5, Math.round(Number(input.stars)))) : null;
   if (finished && !stars) return fail("Choose 1 to 5 stars.");
   const review = String(input.review ?? "").trim().slice(0, 600) || null;
-  await setReview(a.m.id, a.me.id, { finished, stars, review });
+  const shown: Shown = input.shown === "name" || input.shown === "anonymous" ? input.shown : "members";
+  await setReview(a.m.id, a.me.id, { finished, stars, review, shown });
+  revalidatePath(`/c/${slug}/m/${number}`);
   return { ok: true };
 }

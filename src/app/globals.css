@@ -68,12 +68,12 @@ select.field {
    Origins are relative to each shape's own box (transform-box: fill-box): the tail turns at its root,
    the body at its middle. */
 @keyframes swim-tail {
-  0%, 100% { transform: rotate(-16deg); }
-  50% { transform: rotate(16deg); }
+  0%, 100% { transform: rotate(-7deg); }
+  50% { transform: rotate(7deg); }
 }
 @keyframes swim-body {
-  0%, 100% { transform: rotate(3deg) translateY(0); }
-  50% { transform: rotate(-3deg) translateY(0.6px); }
+  0%, 100% { transform: rotate(2deg) translateY(0); }
+  50% { transform: rotate(-2deg) translateY(0.6px); }
 }
 /* A slow surge forward and back, so the whole fish reads as swimming against the current. */
 @keyframes swim-drift {

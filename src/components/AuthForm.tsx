@@ -24,7 +24,10 @@ export function AuthForm({ mode, next, kidsNote = false }: { mode: "signin" | "s
           const r = await (mode === "signup" ? signUp : signIn)(state, data);
           setState(r);
           if (r.status === "ok") {
-            router.push(r.next ?? "/me");
+            const to = r.next ?? "/me";
+            // "Add to calendar" is a redirect to Google, not a page: load it for real.
+            if (/\/calendar(\?|$)/.test(to)) return window.location.assign(to);
+            router.push(to);
             router.refresh();
           }
         });

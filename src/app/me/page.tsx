@@ -131,7 +131,7 @@ export default async function Me() {
 
       {clubs.length > 0 && !emailOn() && (
         <p className="card mt-10 p-5 text-fg-muted">
-          Meeting reminders and club emails are coming soon. Until then, tap Add to calendar on each meeting.
+          Meeting reminders and club emails are coming soon. Until then, tap Add to Google Calendar on each meeting.
         </p>
       )}
       {clubs.length > 0 && emailOn() && (
