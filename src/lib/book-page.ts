@@ -3,6 +3,7 @@ import { ANALYSES } from "@/data/book-analysis";
 import { guideFor } from "@/data/book-guides";
 import { CLUB_READS, CLUBS } from "@/data/club-reads";
 import { MARATHONS } from "@/lib/marathons";
+import { publicReviewsFor } from "@/lib/meetings";
 import { getChapters } from "@/lib/db";
 import { enrichmentFor } from "@/lib/book-enrichment";
 import {
@@ -17,7 +18,18 @@ import {
   titleKey,
 } from "@/lib/books";
 
-export type ClubRecord = { club: string; place?: string; href?: string; year: number; rating: number | null; ratedBy?: number; questions: string[] };
+export type ClubRecord = {
+  club: string;
+  place?: string;
+  href?: string;
+  year: number;
+  rating: number | null;
+  ratedBy?: number;
+  questions: string[];
+  /** Members' takes they chose to show to everyone. */
+  quotes?: { text: string; by: string | null; stars: number | null }[];
+  meetingId?: string;
+};
 
 /** Clubs on Read Upstream that have read this book: live meeting records plus imported club histories. */
 export async function clubRecordsFor(b: Book): Promise<ClubRecord[]> {
@@ -36,6 +48,7 @@ export async function clubRecordsFor(b: Book): Promise<ClubRecord[]> {
         ratedBy: m.results.finished_count,
         // P12: only the questions on the public meeting record. Questions members add before a meeting stay members-only.
         questions: m.notes?.questions ?? [],
+        meetingId: m.id,
       });
     }
   }
@@ -45,6 +58,8 @@ export async function clubRecordsFor(b: Book): Promise<ClubRecord[]> {
     const club = CLUBS.find((c) => c.name === r.club);
     out.push({ club: r.club, place: club?.place, year: r.year, rating: r.rating ?? null, questions: [] });
   }
+  const quotes = await publicReviewsFor(out.flatMap((o) => (o.meetingId ? [o.meetingId] : []))).catch(() => ({}) as Record<string, never>);
+  for (const o of out) if (o.meetingId) o.quotes = quotes[o.meetingId] ?? [];
   return out.sort((a, b) => b.year - a.year);
 }
 

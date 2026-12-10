@@ -1,17 +1,26 @@
 "use client";
 
 import { useState } from "react";
+import Link from "next/link";
 import { useRouter } from "next/navigation";
 import { checkKey } from "@/app/actions";
 
 /** "Fill in today's record": asks for the club's record code, then opens the record form. */
-export function RecordOpener({ slug, number, label }: { slug: string; number: number; label: string }) {
+export function RecordOpener({ slug, number, label, member = false }: { slug: string; number: number; label: string; member?: boolean }) {
   const [open, setOpen] = useState(false);
   const [key, setKey] = useState("");
   const [error, setError] = useState("");
   const [busy, setBusy] = useState(false);
   const router = useRouter();
 
+  // Signed-in members and organizers go straight in; only guests need the code.
+  if (member) {
+    return (
+      <Link href={`/c/${slug}/m/${number}/record`} className="btn-primary mt-4 w-full">
+        {label}
+      </Link>
+    );
+  }
   if (!open) {
     return (
       <button type="button" onClick={() => setOpen(true)} className="btn-primary mt-4 w-full">

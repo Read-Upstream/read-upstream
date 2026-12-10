@@ -3,8 +3,9 @@
 import { headers } from "next/headers";
 import { revalidatePath } from "next/cache";
 import { createHash } from "crypto";
-import { addInterest, authorize, myRating, setRating, updateNotes, type NoteUpdate } from "@/lib/db";
+import { addInterest, authorize, myRating, rawChapter, setRating, updateNotes, type NoteUpdate } from "@/lib/db";
 import { lookupBook } from "@/lib/covers";
+import { currentPerson, roleIn } from "@/lib/members";
 import { isValidISODate } from "@/lib/dates";
 import type { Meeting } from "@/lib/types";
 import booksData from "@/data/books.json";
@@ -53,6 +54,18 @@ export async function joinInterest(_prev: InterestState, form: FormData): Promis
 
 type Ref = { slug: string; number: number; key: string };
 
+/** Signed-in members and organizers of the club don't need the record code. */
+async function isClubMember(slug: string) {
+  const me = await currentPerson();
+  if (!me) return false;
+  const c = await rawChapter(slug);
+  return Boolean(c && (await roleIn(c.id, me.id)));
+}
+
+async function access(ref: Ref) {
+  return (await authorize(ref.slug, ref.number, ref.key)) ?? ((await isClubMember(ref.slug)) ? authorize(ref.slug, ref.number, "", true) : null);
+}
+
 function cleanList(v: unknown, max: number, len: number): string[] {
   if (!Array.isArray(v)) return [];
   return v.map((x) => String(x).trim().slice(0, len)).filter(Boolean).slice(0, max);
@@ -65,7 +78,7 @@ export type RecordSnapshot = {
 };
 
 export async function getRecord(ref: Ref, deviceId: string): Promise<RecordSnapshot | null> {
-  const auth = await authorize(ref.slug, ref.number, ref.key);
+  const auth = await access(ref);
   if (!auth) return null;
   return {
     meeting: auth.meeting,
@@ -75,7 +88,7 @@ export async function getRecord(ref: Ref, deviceId: string): Promise<RecordSnaps
 }
 
 export async function saveRating(ref: Ref, deviceId: string, finished: boolean, stars: number | null) {
-  const auth = await authorize(ref.slug, ref.number, ref.key);
+  const auth = await access(ref);
   if (!auth) return { ok: false as const, error: "That record code didn't work." };
   if (!deviceId || deviceId.length > 64) return { ok: false as const, error: "Bad device." };
   const s = finished && stars ? Math.max(1, Math.min(5, Math.round(stars))) : null;
@@ -95,7 +108,7 @@ const titles = new Map(
 );
 
 export async function saveNote(ref: Ref, input: NoteInput) {
-  const auth = await authorize(ref.slug, ref.number, ref.key);
+  const auth = await access(ref);
   if (!auth) return { ok: false as const, error: "That record code didn't work." };
   let u: NoteUpdate;
   switch (input.field) {

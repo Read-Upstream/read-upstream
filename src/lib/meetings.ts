@@ -63,6 +63,44 @@ export async function setDetails(meetingId: string, patch: Partial<MeetingDetail
   });
 }
 
+// ---------- Address (members only) ----------
+
+export type MeetingAddress = { address: string; lat: number | null; lng: number | null };
+
+/** This meeting's own address, when it isn't at the club's usual one. */
+export async function meetingAddress(meetingId: string): Promise<MeetingAddress | null> {
+  const db = serviceClient();
+  if (db) {
+    const { data, error } = await db.from("meeting_addresses").select("address, lat, lng").eq("meeting_id", meetingId).maybeSingle();
+    if (error) {
+      // Before migration 0017 has run.
+      console.error("meeting_addresses", error.message);
+      return null;
+    }
+    return (data as MeetingAddress | null) ?? null;
+  }
+  const r = ((await loadLocal()).meeting_addresses ?? []).find((x) => x.meeting_id === meetingId);
+  return r ? { address: r.address, lat: r.lat, lng: r.lng } : null;
+}
+
+export async function setMeetingAddress(meetingId: string, a: MeetingAddress | null) {
+  const db = serviceClient();
+  if (db) {
+    if (!a) must(await db.from("meeting_addresses").delete().eq("meeting_id", meetingId));
+    else must(await db.from("meeting_addresses").upsert({ meeting_id: meetingId, ...a, updated_at: new Date().toISOString() }));
+    return;
+  }
+  await mutate((l) => {
+    l.meeting_addresses = (l.meeting_addresses ?? []).filter((x) => x.meeting_id !== meetingId);
+    if (a) l.meeting_addresses.push({ meeting_id: meetingId, ...a, updated_at: new Date().toISOString() });
+  });
+}
+
+/** A maps link for an address; opens the Maps app on phones. */
+export function mapsUrl(address: string) {
+  return `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(address)}`;
+}
+
 // ---------- RSVPs ----------
 
 export async function rsvpsFor(meetingId: string): Promise<Rsvp[]> {
@@ -187,14 +225,6 @@ export async function deleteQuestion(id: string) {
 }
 
 /** Prompts that fit almost any book, offered when a meeting has no questions yet. */
-export const STARTER_QUESTIONS = [
-  "Which character would you most want to have dinner with, and why?",
-  "Was there a passage you read twice? Read it to us.",
-  "What did the book get right about people, and what did it get wrong?",
-  "Did the ending earn its place?",
-  "Who should read this next, and who should skip it?",
-];
-
 // ---------- Attendance ----------
 
 export async function attendanceFor(meetingId: string): Promise<string[]> {
@@ -223,23 +253,58 @@ export async function setAttendance(meetingId: string, personIds: string[]) {
 
 // ---------- Member reviews ----------
 
-export type Review = { person_id: string; name: string; finished: boolean; stars: number | null; review: string | null; updated_at: string };
+/** Who sees a member's take: their club only, everyone with their name, or everyone without it. */
+export type Shown = "members" | "name" | "anonymous";
+export type Review = { person_id: string; name: string; finished: boolean; stars: number | null; review: string | null; shown: Shown; updated_at: string };
 
 export async function reviewsFor(meetingId: string): Promise<Review[]> {
   const db = serviceClient();
   if (db) {
     const data = must(
-      await db.from("member_reviews").select("person_id, finished, stars, review, updated_at, people(name)").eq("meeting_id", meetingId).order("updated_at"),
+      await db.from("member_reviews").select("person_id, finished, stars, review, shown, updated_at, people(name)").eq("meeting_id", meetingId).order("updated_at"),
     ) as unknown as (Omit<Review, "name"> & { people: { name: string } | null })[];
-    return data.map((r) => ({ person_id: r.person_id, finished: r.finished, stars: r.stars, review: r.review, updated_at: r.updated_at, name: r.people?.name ?? "Member" }));
+    return data.map((r) => ({ person_id: r.person_id, finished: r.finished, stars: r.stars, review: r.review, shown: r.shown ?? "members", updated_at: r.updated_at, name: r.people?.name ?? "Member" }));
   }
   const l = await loadLocal();
   return (l.member_reviews ?? [])
     .filter((r) => r.meeting_id === meetingId)
-    .map((r) => ({ ...r, name: l.people?.find((p) => p.id === r.person_id)?.name ?? "Member" }));
+    .map((r) => ({ ...r, shown: r.shown ?? "members", name: l.people?.find((p) => p.id === r.person_id)?.name ?? "Member" }));
 }
 
-export async function setReview(meetingId: string, personId: string, r: { finished: boolean; stars: number | null; review: string | null }) {
+/** Reviews members chose to show to everyone, by meeting. The name only when they chose it. */
+export async function publicReviewsFor(meetingIds: string[]): Promise<Record<string, { text: string; by: string | null; stars: number | null }[]>> {
+  const out: Record<string, { text: string; by: string | null; stars: number | null }[]> = {};
+  if (!meetingIds.length) return out;
+  type R = { meeting_id: string; review: string | null; stars: number | null; shown: Shown | null; name: string | null };
+  let rows: R[] = [];
+  const db = serviceClient();
+  if (db) {
+    const { data, error } = await db
+      .from("member_reviews")
+      .select("meeting_id, review, stars, shown, updated_at, people(name)")
+      .in("meeting_id", meetingIds)
+      .in("shown", ["name", "anonymous"])
+      .order("updated_at");
+    if (error) {
+      // Before migration 0017 has run.
+      console.error("public reviews", error.message);
+      return out;
+    }
+    rows = (data as unknown as (Omit<R, "name"> & { people: { name: string } | null })[]).map((r) => ({ ...r, name: r.people?.name ?? null }));
+  } else {
+    const l = await loadLocal();
+    rows = (l.member_reviews ?? [])
+      .filter((r) => meetingIds.includes(r.meeting_id) && (r.shown === "name" || r.shown === "anonymous"))
+      .map((r) => ({ ...r, shown: r.shown ?? null, name: l.people?.find((p) => p.id === r.person_id)?.name ?? null }));
+  }
+  for (const r of rows) {
+    if (!r.review) continue;
+    (out[r.meeting_id] ??= []).push({ text: r.review, by: r.shown === "name" ? r.name : null, stars: r.stars });
+  }
+  return out;
+}
+
+export async function setReview(meetingId: string, personId: string, r: { finished: boolean; stars: number | null; review: string | null; shown: Shown }) {
   const row = { meeting_id: meetingId, person_id: personId, ...r, updated_at: new Date().toISOString() };
   const db = serviceClient();
   if (db) {

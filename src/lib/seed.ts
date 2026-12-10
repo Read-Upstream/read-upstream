@@ -35,6 +35,9 @@ export const PROVO = {
   // sha256("dev-provo-organizer"): open /c/provo-dads/organize?k=dev-provo-organizer locally.
   organizer_key_hash: "b0a4703f6b4aed92cc93d1cc8e72fabdff752eee531c3b4151e93fda17909f1a",
   setup_done: true,
+  // Town-level pin for the homepage map (migration 0017 sets the same in production).
+  lat: 40.2338,
+  lng: -111.6585,
   invite_code: "devprovo",
   who_can_invite: "organizers" as const,
 };

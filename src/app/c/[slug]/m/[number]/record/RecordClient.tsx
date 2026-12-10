@@ -112,10 +112,16 @@ export function RecordClient({
   }, [refInfo.slug, refInfo.number, refInfo.key, applySnapshot]);
 
   useEffect(() => {
-    QRCode.toDataURL(window.location.href, { margin: 1, width: 280, color: QR_COLORS })
+    const url = `${window.location.origin}/c/${refInfo.slug}/m/${refInfo.number}/record?k=${encodeURIComponent(refInfo.key)}`;
+    QRCode.toDataURL(url, { margin: 1, width: 280, color: QR_COLORS })
       .then(setQr)
       .catch(() => setQr(null));
-  }, []);
+  }, [refInfo.slug, refInfo.number, refInfo.key]);
+
+  // Guests scanning the QR code need the club's record code in the link, even when a member opened it without one.
+  function shareUrl() {
+    return `${window.location.origin}/c/${refInfo.slug}/m/${refInfo.number}/record?k=${encodeURIComponent(refInfo.key)}`;
+  }
 
   async function rate(f: boolean, s: number | null) {
     setFinished(f);
@@ -379,7 +385,7 @@ export function RecordClient({
         <button
           type="button"
           onClick={async () => {
-            const url = window.location.href;
+            const url = shareUrl();
             if (navigator.share) await navigator.share({ title: "Meeting record", url }).catch(() => {});
             else await navigator.clipboard?.writeText(url);
           }}

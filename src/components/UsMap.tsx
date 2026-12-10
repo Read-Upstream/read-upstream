@@ -10,6 +10,25 @@ export type MapPin = { x: number; y: number; label: string; dx?: number; anchor?
 
 export const PIN_XY = { provo: [228.4,239.6], bentonville: [521.7,347.4] } as const;
 
+/**
+ * Latitude and longitude to this map's coordinates (lower 48 only): the same Albers equal-area conic as the outline,
+ * fitted to its scale. Returns null off the lower 48 (Alaska, Hawaii, abroad).
+ */
+export function projectUS(lat: number, lng: number): [number, number] | null {
+  if (lat < 24 || lat > 50 || lng < -125 || lng > -66) return null;
+  const r = Math.PI / 180;
+  const p1 = 29.5 * r;
+  const p2 = 45.5 * r;
+  const n = (Math.sin(p1) + Math.sin(p2)) / 2;
+  const C = Math.cos(p1) ** 2 + 2 * n * Math.sin(p1);
+  const r0 = Math.sqrt(C) / n;
+  const rho = Math.sqrt(C - 2 * n * Math.sin(lat * r)) / n;
+  const a = (lng + 96) * r * n;
+  const x = rho * Math.sin(a);
+  const y = -(r0 - rho * Math.cos(a));
+  return [Math.round((490.01 + 1271.1 * x) * 10) / 10, Math.round((1116.73 + 1271.1 * y) * 10) / 10];
+}
+
 export function UsMap({ pins, className = "" }: { pins: MapPin[]; className?: string }) {
   const waves = Array.from({ length: 34 }, (_, i) => {
     const y = -260 + i * 34;

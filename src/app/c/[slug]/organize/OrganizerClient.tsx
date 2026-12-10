@@ -36,6 +36,7 @@ import { meetingDateLabel, parseHistory, placeDates } from "@/lib/history";
 import { organizerUrl, rememberKey } from "@/lib/organizer-key";
 import { SITE } from "@/lib/site";
 import { BookPicker, type PickedBook } from "@/components/BookPicker";
+import { AddressInput, type AddressValue } from "@/components/AddressInput";
 import { Cover } from "@/components/Cover";
 import { CopyShare } from "@/components/CopyShare";
 import { AudienceIcon, CalendarIcon, KeyIcon, ListIcon, RecordIcon, ShareIcon, ShelfIcon } from "@/components/ClubIcons";
@@ -217,6 +218,7 @@ function Setup({
   const [name, setName] = useState(c.name);
   const [place, setPlace] = useState(c.place ?? "");
   const [meets, setMeets] = useState<Meets>({ virtual: c.virtual, video: view.videoUrl ?? "", tz: c.time_zone ?? "" });
+  const [address, setAddress] = useState<AddressValue>({ address: view.address ?? "", lat: view.lat, lng: view.lng });
   const [about, setAbout] = useState(c.about ?? "");
   const [ages, setAges] = useState(c.ages ?? "");
   // Step 2
@@ -241,7 +243,7 @@ function Setup({
 
   function save() {
     if (existing) {
-      if (step === 0) act.run(() => saveDetails(auth, { name, place, about, ages, founded, ...meetsInput(meets) }), next);
+      if (step === 0) act.run(() => saveDetails(auth, { name, place, about, ages, founded, ...meetsInput(meets), ...(meets.virtual ? {} : { address }) }), next);
       if (step === 1) act.run(() => saveDetails(auth, noTime ? { freq, noTime } : { weekday, time, freq }), next);
       if (step === 2) {
         if (!history.text.trim()) return next();
@@ -258,7 +260,7 @@ function Setup({
         }, next);
       return;
     }
-    if (step === 0) act.run(() => saveDetails(auth, { name, place, about, ages, ...meetsInput(meets) }), next);
+    if (step === 0) act.run(() => saveDetails(auth, { name, place, about, ages, ...meetsInput(meets), ...(meets.virtual ? {} : { address }) }), next);
     if (step === 1)
       act.run(async () => {
         const r = await saveDetails(auth, { weekday, time, freq });
@@ -322,14 +324,18 @@ function Setup({
             )}
             <HowYouMeet value={meets} onChange={setMeets} />
             {!meets.virtual && (
+            <>
             <div>
-              <label htmlFor="place" className="label">Where you meet</label>
+              <label htmlFor="place" className="label">Name of location <span className="font-normal text-fg-muted">(optional)</span></label>
               <input id="place" value={place} onChange={(e) => setPlace(e.target.value)} placeholder={placeHint} maxLength={120} className="field" />
-              <p className="mt-1 text-sm text-fg-muted">
-                This shows on your public page. If you meet at home, don&rsquo;t put the street address here; share it with
-                members directly.
-              </p>
+              <p className="mt-1 text-sm text-fg-muted">This shows on your public page.</p>
             </div>
+              <div>
+                <label htmlFor="address" className="label">Address</label>
+                <AddressInput id="address" value={address} onChange={setAddress} auth={auth} />
+                <p className="mt-1 text-sm text-fg-muted">Only members see the address. Pick it from the list so it lands right on the map.</p>
+              </div>
+            </>
             )}
             {kids && (
               <div>
@@ -881,6 +887,7 @@ function Details({ auth, view, setView }: { auth: Auth; view: OrganizerView; set
     format: c.format.join("\n"),
     founded: c.founded?.slice(0, 7) ?? "",
   });
+  const [address, setAddress] = useState<AddressValue>({ address: view.address ?? "", lat: view.lat, lng: view.lng });
   const [noTime, setNoTime] = useState(Boolean(c.schedule) && !c.meeting_time);
   const [listed, setListed] = useState(view.listed);
   const [meets, setMeets] = useState<Meets>({ virtual: c.virtual, video: view.videoUrl ?? "", tz: c.time_zone ?? "" });
@@ -907,6 +914,7 @@ function Details({ auth, view, setView }: { auth: Auth; view: OrganizerView; set
             open_signup: openSignup,
             ...meetsInput(meets),
             ...(meets.virtual ? { place: undefined } : {}),
+            ...(meets.virtual ? {} : { address }),
             ...(noTime ? { noTime: true, weekday: undefined, time: undefined } : {}),
           };
           act.run(() => saveDetails(auth, input));
@@ -920,7 +928,7 @@ function Details({ auth, view, setView }: { auth: Auth; view: OrganizerView; set
         <div className="grid gap-5 sm:grid-cols-2">
           {!meets.virtual && (
           <div>
-            <label htmlFor="p" className="label">Where you meet</label>
+            <label htmlFor="p" className="label">Name of location <span className="font-normal text-fg-muted">(optional)</span></label>
             <input id="p" value={f.place} onChange={set("place")} maxLength={120} className="field" />
           </div>
           )}
@@ -929,6 +937,13 @@ function Details({ auth, view, setView }: { auth: Auth; view: OrganizerView; set
             <input id="t" value={f.town} onChange={set("town")} maxLength={80} className="field" />
           </div>
         </div>
+        {!meets.virtual && (
+          <div>
+            <label htmlFor="addr" className="label">Address</label>
+            <AddressInput id="addr" value={address} onChange={setAddress} auth={auth} />
+            <p className="mt-1 text-sm text-fg-muted">Only members see the address.</p>
+          </div>
+        )}
         <div className="grid gap-5 sm:grid-cols-2">
           {kids && (
             <div>

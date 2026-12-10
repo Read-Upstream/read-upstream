@@ -4,26 +4,15 @@ import type { Metadata } from "next";
 import { chapterPrivate, getChapter } from "@/lib/db";
 import { videoLabel } from "@/lib/where";
 import { currentPerson, membersOf, roleIn } from "@/lib/members";
-import { STARTER_QUESTIONS, attendanceFor, detailsFor, headCount, questionsFor, reviewsFor, rsvpsFor } from "@/lib/meetings";
+import { attendanceFor, detailsFor, headCount, mapsUrl, meetingAddress, publicReviewsFor, questionsFor, reviewsFor, rsvpsFor } from "@/lib/meetings";
 import { isKidsClub } from "@/lib/clubs";
 import { isUndated, todayISO } from "@/lib/dates";
 import { MeetingHeader, MeetingRecord } from "@/components/MeetingCard";
-import { CalendarIcon, PinIcon, VideoIcon } from "@/components/ClubIcons";
+import { PinIcon, VideoIcon } from "@/components/ClubIcons";
+import { CalendarButtons } from "@/components/CalendarButtons";
+import { ReviewQuote } from "@/components/ReviewQuote";
 import { RecordOpener } from "../../RecordOpener";
 import { MeetingClient } from "./MeetingClient";
-import { bookByTitle, slugify } from "@/lib/books";
-import { guideFor } from "@/data/book-guides";
-
-/** Question starters: the book's own guide questions when it has a guide, otherwise general ones. */
-function startersFor(title: string | null): string[] {
-  if (!title) return STARTER_QUESTIONS;
-  const g = guideFor(bookByTitle(title)?.slug ?? slugify(title));
-  if (!g) return STARTER_QUESTIONS;
-  const big = g.discussion.find((d) => d.title === "The big questions")?.questions ?? [];
-  const home = g.discussion.find((d) => d.title === "Closer to home")?.questions ?? [];
-  const picked = [...big.slice(0, 3), ...home.slice(0, 2)];
-  return picked.length ? picked : STARTER_QUESTIONS;
-}
 
 export const dynamic = "force-dynamic";
 
@@ -48,18 +37,18 @@ export default async function MeetingPage({ params }: PageProps<"/c/[slug]/m/[nu
   const role = me ? await roleIn(c.id, me.id) : null;
   const place = c.virtual ? null : details.place ?? c.place;
   const time = details.start_time ?? c.meeting_time;
-  // Online clubs: the call link is for members only.
-  const video = c.virtual && role ? details.video_url ?? (await chapterPrivate(slug))?.videoUrl ?? null : null;
 
   const member =
     me && role
       ? await (async () => {
-          const [rsvps, questions, members, attended, reviews] = await Promise.all([
+          const [rsvps, questions, members, attended, reviews, priv, own] = await Promise.all([
             rsvpsFor(m.id),
             questionsFor(m.id),
             membersOf(c.id),
             attendanceFor(m.id),
             reviewsFor(m.id),
+            chapterPrivate(slug),
+            meetingAddress(m.id),
           ]);
           const canRun = role === "organizer" || details.host_id === me.id;
           return {
@@ -69,10 +58,18 @@ export default async function MeetingPage({ params }: PageProps<"/c/[slug]/m/[nu
             attended,
             reviews,
             canRun,
+            clubAddress: priv?.address ?? "",
+            ownAddress: own?.address ?? "",
+            virtual: Boolean(priv?.virtual),
+            videoUrl: priv?.videoUrl ?? "",
           };
         })()
       : null;
+  const publicReviews = member ? [] : (await publicReviewsFor([m.id]))[m.id] ?? [];
   const host = member?.members.find((x) => x.id === details.host_id) ?? null;
+  const address = member && !c.virtual ? member.ownAddress || member.clubAddress : "";
+  // Online clubs: the call link is for members only.
+  const video = c.virtual && member ? details.video_url ?? (member.videoUrl || null) : null;
   const index = c.meetings.findIndex((x) => x.id === m.id);
   const prev = c.meetings[index - 1];
   const next = c.meetings[index + 1];
@@ -86,11 +83,17 @@ export default async function MeetingPage({ params }: PageProps<"/c/[slug]/m/[nu
 
       <section className="card mt-2 p-5">
         <MeetingHeader m={m} time={time} tz={c.virtual ? c.time_zone : null} big />
-        {(place || host || c.virtual) && <ul className="mt-4 space-y-1.5">
+        {(place || host || address || c.virtual) && <ul className="mt-4 space-y-1.5">
           {place && (
             <li className="flex items-center gap-2">
               <PinIcon size={22} />
               <span>{place}</span>
+            </li>
+          )}
+          {address && (
+            <li className="flex items-center gap-2">
+              <PinIcon size={22} />
+              <a href={mapsUrl(address)} target="_blank" rel="noopener" className="link">{address}</a>
             </li>
           )}
           {c.virtual && (
@@ -114,10 +117,7 @@ export default async function MeetingPage({ params }: PageProps<"/c/[slug]/m/[nu
           <p className="mt-4 text-sm text-fg-muted">The video link isn&rsquo;t set yet. Ask the organizer to add it.</p>
         )}
         {!past && !isUndated(m.date) && (
-          <a href={`/c/${c.slug}/m/${m.number}/calendar`} className="btn-secondary mt-4 gap-2">
-            <CalendarIcon size={20} />
-            Add to calendar
-          </a>
+          <CalendarButtons slug={c.slug} number={m.number} signedIn={Boolean(me)} className="mt-4" />
         )}
         {!past && member?.canRun && !m.imported && (
           <Link href={`/c/${c.slug}/email`} className="btn-secondary ml-2 mt-4">
@@ -137,17 +137,17 @@ export default async function MeetingPage({ params }: PageProps<"/c/[slug]/m/[nu
           attended={member.attended}
           reviews={member.reviews}
           myId={me.id}
+          myName={me.name}
+          clubName={c.name}
           canRun={member.canRun}
           isOrganizer={role === "organizer"}
           forFamilies={isKidsClub(c.audience)}
           rsvps={member.rsvps}
           count={headCount(member.rsvps)}
           questions={member.questions}
-          starters={startersFor(m.book_title)}
           members={member.members}
-          details={{ place: details.place ?? "", start_time: details.start_time ?? "", host_id: details.host_id, video_url: details.video_url ?? "" }}
-          defaults={{ place: c.place ?? "", time: c.meeting_time ?? "", video_url: c.virtual ? (await chapterPrivate(slug))?.videoUrl ?? "" : "" }}
-          virtual={c.virtual}
+          details={{ place: details.place ?? "", start_time: details.start_time ?? "", host_id: details.host_id, address: member.ownAddress, video_url: details.video_url ?? "" }}
+          defaults={{ place: c.place ?? "", time: c.meeting_time ?? "", address: member.clubAddress, virtual: c.virtual, video_url: member.videoUrl }}
         />
       ) : (
         <p className="card mt-6 p-5">
@@ -168,7 +168,20 @@ export default async function MeetingPage({ params }: PageProps<"/c/[slug]/m/[nu
           <div className="card mt-3 p-5">
             <MeetingRecord m={m} />
           </div>
-          <RecordOpener slug={c.slug} number={m.number} label={isToday ? "Fill in today’s record" : "Fill in the record"} />
+          <RecordOpener member={Boolean(role)} slug={c.slug} number={m.number} label={isToday ? "Fill in today’s record" : "Fill in the record"} />
+        </section>
+      )}
+
+      {!member && publicReviews.length > 0 && (
+        <section className="mt-8" aria-labelledby="said">
+          <h2 id="said" className="text-heading">What members said</h2>
+          <ul className="card mt-3 space-y-5 p-5">
+            {publicReviews.map((r, i) => (
+              <li key={i}>
+                <ReviewQuote r={{ ...r, club: c.name }} />
+              </li>
+            ))}
+          </ul>
         </section>
       )}
 

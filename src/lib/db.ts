@@ -32,12 +32,16 @@ type ChapterRow = Row<Chapter> & {
   listed?: boolean | null;
   /** Members-only video call link (online clubs). */
   video_url?: string | null;
+  /** Street address, members only (0017). */
+  address?: string | null;
+  lat?: number | null;
+  lng?: number | null;
   created_at?: string;
 };
 export type ChapterPatch = Partial<
   Pick<
     ChapterRow,
-    "name" | "place" | "schedule" | "meeting_time" | "criteria" | "format" | "ages" | "about" | "town" | "setup_done" | "invite_code" | "who_can_invite" | "founded" | "listed" | "book_picking" | "mix" | "proposal_cap" | "auto_emails" | "auto_sender_id" | "virtual" | "video_url" | "time_zone" | "open_signup"
+    "name" | "place" | "schedule" | "meeting_time" | "criteria" | "format" | "ages" | "about" | "town" | "setup_done" | "invite_code" | "who_can_invite" | "founded" | "listed" | "book_picking" | "mix" | "proposal_cap" | "auto_emails" | "auto_sender_id" | "virtual" | "video_url" | "time_zone" | "open_signup" | "address" | "lat" | "lng"
   >
 >;
 type MeetingExtras = "date_precision" | "club_rating" | "imported";
@@ -198,10 +202,11 @@ type LocalDB = {
   }[];
   // Per-meeting page (see meetings.ts).
   meeting_details?: { meeting_id: string; place: string | null; start_time: string | null; host_id: string | null; video_url?: string | null }[];
+  meeting_addresses?: { meeting_id: string; address: string; lat: number | null; lng: number | null; updated_at: string }[];
   rsvps?: { meeting_id: string; person_id: string; answer: "yes" | "maybe" | "no"; guests: number; updated_at: string }[];
   proposal_votes?: { proposal_id: string; person_id: string; created_at: string }[];
   attendance?: { meeting_id: string; person_id: string; marked_at: string }[];
-  member_reviews?: { meeting_id: string; person_id: string; finished: boolean; stars: number | null; review: string | null; updated_at: string }[];
+  member_reviews?: { meeting_id: string; person_id: string; finished: boolean; stars: number | null; review: string | null; shown?: "members" | "name" | "anonymous"; updated_at: string }[];
   meeting_questions?: { id: string; meeting_id: string; person_id: string | null; body: string; hidden: boolean; created_at: string }[];
 };
 export type { LocalDB };
@@ -484,10 +489,12 @@ function safeEqual(a: string, b: string) {
   return ab.length === bb.length && timingSafeEqual(ab, bb);
 }
 
-/** Returns the chapter and meeting if the record key is right, otherwise null. */
-export async function authorize(slug: string, number: number, key: string) {
+/** Returns the chapter and meeting if the record key is right, otherwise null.
+ *  Pass `trusted` only after checking some other way (a signed-in member of this club). */
+export async function authorize(slug: string, number: number, key: string, trusted = false) {
   const c = await store().chapterBySlug(slug);
-  if (!c || !key || !safeEqual(c.record_key, key.trim())) return null;
+  if (!c) return null;
+  if (!trusted && (!key || !safeEqual(c.record_key, key.trim()))) return null;
   const full = await assemble(c);
   const meeting = full.meetings.find((m) => m.number === number);
   if (!meeting) return null;
@@ -606,6 +613,11 @@ export type OrganizerView = {
   proposalCap: number | null;
   /** Online clubs: the members-only video call link. */
   videoUrl: string | null;
+  /** Street address (members only). */
+  address: string | null;
+  lat: number | null;
+  lng: number | null;
+  virtual: boolean;
 };
 
 /** Private chapter fields for the members area (never sent to the public page). */
@@ -624,6 +636,8 @@ export async function chapterPrivate(slug: string) {
     email: c.organizer_email ?? null,
     setupDone: c.setup_done !== false,
     videoUrl: c.virtual ? c.video_url ?? null : null,
+    address: c.address ?? null,
+    virtual: Boolean(c.virtual),
   };
 }
 
@@ -648,7 +662,24 @@ export async function organizerViewFor(slug: string): Promise<OrganizerView | nu
     mix: c.mix ?? null,
     proposalCap: c.proposal_cap === undefined ? 5 : c.proposal_cap,
     videoUrl: c.video_url ?? null,
+    address: c.address ?? null,
+    lat: c.lat ?? null,
+    lng: c.lng ?? null,
+    virtual: Boolean(c.virtual),
   };
+}
+
+/** For the homepage: listed clubs with their meetings, and a town-level pin (rounded, so no street address leaks). */
+export async function homepageClubs(): Promise<(ChapterWithMeetings & { pin: { lat: number; lng: number } | null; online: boolean })[]> {
+  const rows = (await store().chapters()).filter((c) => c.listed !== false && c.setup_done !== false);
+  const round = (n: number) => Math.round(n * 10) / 10;
+  return Promise.all(
+    rows.map(async (c) => ({
+      ...(await assemble(c)),
+      online: Boolean(c.virtual),
+      pin: !c.virtual && c.lat != null && c.lng != null ? { lat: round(c.lat), lng: round(c.lng) } : null,
+    })),
+  );
 }
 
 export async function rawChapter(slug: string) {
