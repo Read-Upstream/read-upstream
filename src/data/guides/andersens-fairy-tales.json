@@ -1,0 +1,84 @@
+{
+ "slug": "andersens-fairy-tales",
+ "version": "0.1.0",
+ "updated": "2026-12-10",
+ "summary": "Hans Christian Andersen, the Danish storyteller, wrote more than 150 fairy tales between 1835 and 1872, including The Little Mermaid, The Ugly Duckling, The Emperor's New Clothes, The Snow Queen, The Little Match Girl, Thumbelina and The Princess and the Pea. Unlike the Grimms, he invented most of them himself.",
+ "whyNow": "They are among the most translated works in the world, and they are stranger, sadder and more spiritual than their cartoon versions. Reading a few aloud and comparing them to the films makes a lovely family club meeting.",
+ "setting": {
+  "place": "Denmark and fairy-tale lands",
+  "time": "Written 1835 to 1872"
+ },
+ "themes": [
+  "Belonging and transformation",
+  "Vanity",
+  "Love and sacrifice",
+  "Poverty",
+  "Faith",
+  "Honesty"
+ ],
+ "kids": {
+  "ages": "Read aloud from 4",
+  "short": "4 and up",
+  "mode": "Pick a few tales to read aloud; preview the sad ones first.",
+  "notes": [
+   "Several tales end in death, including The Little Match Girl and The Little Mermaid.",
+   "The Red Shoes includes a girl's feet being cut off."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "Which tales did your family read?",
+    "Which was most different from the version you knew?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "Why do so many of Andersen's stories end sadly?",
+    "The Ugly Duckling is often read as Andersen's own story. What does it say about him?",
+    "What does The Emperor's New Clothes say about grown-ups?",
+    "How did Disney change The Little Mermaid, and why?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "When have you felt like the ugly duckling?",
+    "Should we read children sad stories?",
+    "Who in your life would say the emperor has no clothes?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Which tale should we read next time?"
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "Andersen's Fairy Tales (editions)",
+   "url": "https://openlibrary.org/works/OL29884845W",
+   "by": "Open Library"
+  }
+ ],
+ "sources": [
+  {
+   "label": "Andersen's fairy tales /",
+   "url": "https://babel.hathitrust.org/cgi/pt?id=pst.000050929269",
+   "by": "HathiTrust"
+  }
+ ],
+ "credits": [
+  "Drafted with AI for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-10",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}

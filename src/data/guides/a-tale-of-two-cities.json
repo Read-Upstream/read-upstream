@@ -1,0 +1,89 @@
+{
+ "slug": "a-tale-of-two-cities",
+ "version": "0.1.0",
+ "updated": "2026-12-10",
+ "summary": "Doctor Manette is released after eighteen years in the Bastille and reunited with his daughter Lucie in London. Lucie marries Charles Darnay, a French aristocrat who has renounced his family, and is loved hopelessly by Sydney Carton, a brilliant, dissolute lawyer who looks just like Darnay. When the French Revolution breaks out, Darnay returns to Paris and is condemned, and Carton makes a choice.",
+ "whyNow": "It is one of the best-selling novels ever, with Dickens's most famous opening and closing lines. It is a thrilling story of revolution and sacrifice that asks when justice turns into vengeance.",
+ "setting": {
+  "place": "London and Paris",
+  "time": "1775 to 1793"
+ },
+ "themes": [
+  "Revolution",
+  "Sacrifice",
+  "Resurrection",
+  "Justice and vengeance",
+  "Love",
+  "Doubles"
+ ],
+ "kids": {
+  "ages": "Alone from 13",
+  "short": "13 and up",
+  "mode": "Great for a parent and teen to read separately and discuss.",
+  "notes": [
+   "Mob violence and executions by guillotine.",
+   "A child is killed by an aristocrat's carriage."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "Which famous line did you already know?",
+    "Did you cry at the end?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "Why does Carton do what he does?",
+    "Is Madame Defarge a villain or a victim?",
+    "Does Dickens sympathize with the Revolution?",
+    "Where does the theme of being 'recalled to life' show up?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "When have you seen justice turn into revenge?",
+    "Who would you give your life for?",
+    "What about our own times is 'the best of times, the worst of times'?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Is Carton the hero?"
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "A Tale of Two Cities (editions)",
+   "url": "https://openlibrary.org/works/OL8193465W",
+   "by": "Open Library"
+  },
+  {
+   "label": "A Tale of Two Cities (facts)",
+   "url": "https://www.wikidata.org/wiki/Q308918",
+   "by": "Wikidata"
+  }
+ ],
+ "sources": [
+  {
+   "label": "A Tale of Two Cities, ebook #98",
+   "url": "https://www.gutenberg.org/ebooks/98",
+   "by": "Project Gutenberg"
+  }
+ ],
+ "credits": [
+  "Drafted with AI for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-10",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}

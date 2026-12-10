@@ -1,0 +1,89 @@
+{
+ "slug": "slaughterhouse-five",
+ "version": "0.1.0",
+ "updated": "2026-12-10",
+ "summary": "Billy Pilgrim, an American chaplain's assistant captured in the Battle of the Bulge, survives the Allied firebombing of Dresden in a meat locker beneath a slaughterhouse. He has also come loose in time, jumping back and forth through his life, and claims he was kidnapped by aliens, the Tralfamadorians, who see all moments at once.",
+ "whyNow": "It is the great American anti-war novel, darkly funny and devastating, and it comes from Vonnegut's own experience as a prisoner in Dresden. Its mix of science fiction and memoir makes it unlike anything else, and it is short.",
+ "setting": {
+  "place": "Dresden, Germany; Ilium, New York; and the planet Tralfamadore",
+  "time": "1944 to 1968"
+ },
+ "themes": [
+  "War",
+  "Trauma",
+  "Time and free will",
+  "Death",
+  "Absurdity",
+  "Memory"
+ ],
+ "kids": {
+  "ages": "Alone from 15",
+  "short": "15 and up",
+  "mode": "Great for a parent and older teen to read separately and discuss.",
+  "notes": [
+   "War deaths and the aftermath of the bombing.",
+   "Some sexual content and crude language."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "Did the time jumps confuse you or make sense?",
+    "What did you make of the repeated 'So it goes'?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "Is Billy really traveling in time, or is it trauma?",
+    "What does Tralfamadorian acceptance offer Billy, and what does it cost?",
+    "Why does Vonnegut put himself in the book?",
+    "Is it possible to write an anti-war book, as the novel's first chapter wonders?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "What memory do you keep falling back into?",
+    "How did veterans in your family talk, or not talk, about war?",
+    "Would you want to see all moments of your life at once?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Why is this book so often banned?"
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "Slaughterhouse-Five (editions)",
+   "url": "https://openlibrary.org/works/OL98459W",
+   "by": "Open Library"
+  },
+  {
+   "label": "Slaughterhouse-Five (facts)",
+   "url": "https://www.wikidata.org/wiki/Q265954",
+   "by": "Wikidata"
+  }
+ ],
+ "sources": [
+  {
+   "label": "Slaughterhouse-five; or, The children's crusade : a duty-dance with death.",
+   "url": "https://babel.hathitrust.org/cgi/pt?id=pst.000027734902",
+   "by": "HathiTrust"
+  }
+ ],
+ "credits": [
+  "Drafted with AI for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-10",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}

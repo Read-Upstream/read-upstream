@@ -1,0 +1,88 @@
+{
+ "slug": "robinson-crusoe",
+ "version": "0.1.0",
+ "updated": "2026-12-10",
+ "summary": "Robinson Crusoe, a restless young Englishman, ignores his father's advice and goes to sea. After years of adventure and a stint as a plantation owner in Brazil, he is shipwrecked on an island off South America, where he lives alone for twenty-eight years, building, farming, praying, and finally rescuing a man he names Friday.",
+ "whyNow": "It is often called the first English novel, and it created the desert-island story. Its practical detail is still absorbing, and its view of Friday and of empire gives a club a lot to discuss.",
+ "setting": {
+  "place": "England, Brazil and an island near the mouth of the Orinoco",
+  "time": "1651 to 1687"
+ },
+ "themes": [
+  "Survival",
+  "Self-reliance",
+  "Faith and providence",
+  "Colonialism",
+  "Solitude"
+ ],
+ "kids": {
+  "ages": "Read aloud from 9 (abridged), alone from 13",
+  "short": "13 and up",
+  "mode": "Children enjoy abridged versions; teens and adults can take the original.",
+  "notes": [
+   "Cannibalism and killing in battle.",
+   "Crusoe's treatment of Friday as a servant reflects slavery and colonial attitudes."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "What survival detail impressed you most?",
+    "Did you expect it to be so religious?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "Is Crusoe's island a punishment, a test, or a gift?",
+    "Why does Crusoe teach Friday to call him 'Master'? What does that tell us?",
+    "How does keeping a journal and a calendar help Crusoe stay sane?",
+    "Crusoe was himself a slave trader. How does that change how you see him?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "What would you most miss alone on an island?",
+    "What skills do you wish you had to look after yourself?",
+    "When has solitude helped you, and when has it hurt?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Which desert-island story did this remind you of?"
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "Robinson Crusoe (editions)",
+   "url": "https://openlibrary.org/works/OL17706876W",
+   "by": "Open Library"
+  },
+  {
+   "label": "Robinson Crusoe (facts)",
+   "url": "https://www.wikidata.org/wiki/Q483034",
+   "by": "Wikidata"
+  }
+ ],
+ "sources": [
+  {
+   "label": "The Life and Adventures of Robinson Crusoe (1808), ebook #12623",
+   "url": "https://www.gutenberg.org/ebooks/12623",
+   "by": "Project Gutenberg"
+  }
+ ],
+ "credits": [
+  "Drafted with AI for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-10",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}

@@ -1,0 +1,88 @@
+{
+ "slug": "an-american-tragedy",
+ "version": "0.1.0",
+ "updated": "2026-12-10",
+ "summary": "Clyde Griffiths, the son of poor street preachers in Kansas City, wants money, status and beautiful things. Working in his rich uncle's collar factory in upstate New York, he seduces a factory girl, Roberta, then falls for a wealthy young woman. When Roberta becomes pregnant, he takes her out on a lake, and the book follows what happens to him in court.",
+ "whyNow": "It is Dreiser's masterpiece, based on a real 1906 murder case, and a massive indictment of the American dream of wealth. It is long, but it builds to one of the great courtroom sequences in fiction.",
+ "setting": {
+  "place": "Kansas City, Chicago, and Lycurgus and the Adirondack lakes, New York",
+  "time": "The early twentieth century"
+ },
+ "themes": [
+  "The American dream",
+  "Ambition and desire",
+  "Class",
+  "Guilt and responsibility",
+  "Justice"
+ ],
+ "kids": {
+  "ages": "Alone from 16",
+  "short": "16 and up",
+  "mode": "For adults; a club might spend two meetings.",
+  "notes": [
+   "A drowning, a death sentence and an execution.",
+   "An unwanted pregnancy and attempts to end it."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "Did you feel any sympathy for Clyde?",
+    "Did the length feel necessary?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "Is Clyde guilty of murder?",
+    "How much is Clyde's fate due to society rather than himself?",
+    "Why does Dreiser show us so much of the trial and the newspapers?",
+    "What does the mother's faith offer, and fail to offer, Clyde?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "What did you want badly when you were young?",
+    "When has wanting more led you astray?",
+    "How fair is our justice system to poor defendants?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Is it still an American tragedy?"
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "An American Tragedy (editions)",
+   "url": "https://openlibrary.org/works/OL100239W",
+   "by": "Open Library"
+  },
+  {
+   "label": "An American Tragedy (facts)",
+   "url": "https://www.wikidata.org/wiki/Q604418",
+   "by": "Wikidata"
+  }
+ ],
+ "sources": [
+  {
+   "label": "An American tragedy, v. 1, ebook #75181",
+   "url": "https://www.gutenberg.org/ebooks/75181",
+   "by": "Project Gutenberg"
+  }
+ ],
+ "credits": [
+  "Drafted with AI for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-10",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}

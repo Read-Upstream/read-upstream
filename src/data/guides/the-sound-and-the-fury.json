@@ -1,0 +1,89 @@
+{
+ "slug": "the-sound-and-the-fury",
+ "version": "0.1.0",
+ "updated": "2026-12-10",
+ "summary": "The decline of the Compson family, once great in Mississippi, is told in four parts: by Benjy, a mentally disabled man for whom past and present are the same; by his brother Quentin on the day he dies at Harvard; by the bitter brother Jason; and finally by an outside narrator centered on Dilsey, the Black servant who holds the household together. At the heart of it all is their sister Caddy.",
+ "whyNow": "It is Faulkner's masterpiece and one of the most daring novels of the twentieth century. It is hard at first, but readers who push through Benjy's section find a heartbreaking family story, and clubs find it far easier to unlock together.",
+ "setting": {
+  "place": "Jefferson, Mississippi, and Cambridge, Massachusetts",
+  "time": "1898 to 1928, centered on Easter 1928 and June 1910"
+ },
+ "themes": [
+  "Family decline",
+  "Time and memory",
+  "Loss",
+  "The South",
+  "Race",
+  "Innocence"
+ ],
+ "kids": {
+  "ages": "Alone from 17",
+  "short": "17 and up",
+  "mode": "For adults; read the first section twice, or with a guide.",
+  "notes": [
+   "A suicide.",
+   "Racial slurs and the casual racism of the period."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "How long did it take you to find your feet in Benjy's section?",
+    "Which brother's voice stayed with you?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "Why does Caddy, the center of the story, never get her own section?",
+    "Why tell the same story four times?",
+    "What is Quentin's obsession with time and honor?",
+    "Why does Dilsey say she has 'seed de first en de last'? What has she seen?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "Who in your family is your Caddy, remembered by everyone differently?",
+    "How does your family tell its own decline or rise?",
+    "Who quietly holds your family together?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Was the difficulty worth it?"
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "The Sound and the Fury (editions)",
+   "url": "https://openlibrary.org/works/OL82870W",
+   "by": "Open Library"
+  },
+  {
+   "label": "The Sound and the Fury (facts)",
+   "url": "https://www.wikidata.org/wiki/Q135515",
+   "by": "Wikidata"
+  }
+ ],
+ "sources": [
+  {
+   "label": "The sound and the fury, ebook #75170",
+   "url": "https://www.gutenberg.org/ebooks/75170",
+   "by": "Project Gutenberg"
+  }
+ ],
+ "credits": [
+  "Drafted with AI for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-10",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}

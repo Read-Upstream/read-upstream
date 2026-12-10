@@ -1,0 +1,91 @@
+{
+ "slug": "all-the-kings-men",
+ "version": "0.1.0",
+ "updated": "2026-12-10",
+ "summary": "Jack Burden, a cynical former history student and journalist, works as the fixer for Willie Stark, a country lawyer who becomes the populist governor of a Southern state. Willie builds roads and hospitals and crushes his enemies with blackmail, and when he sends Jack to dig up dirt on a respected judge from Jack's own childhood, the truth Jack finds destroys them all.",
+ "whyNow": "It is the great American novel of politics, loosely inspired by Louisiana's Huey Long, and a meditation on whether good ends can come from dirty means. Its questions about populism and power feel very current.",
+ "setting": {
+  "place": "A Southern state modeled on Louisiana",
+  "time": "The 1920s and 1930s"
+ },
+ "themes": [
+  "Power and corruption",
+  "Truth and history",
+  "Responsibility",
+  "Populism",
+  "Fathers and sons"
+ ],
+ "kids": {
+  "ages": "Alone from 16",
+  "short": "16 and up",
+  "mode": "For adults and older teens.",
+  "notes": [
+   "A suicide and an assassination.",
+   "Racial slurs typical of the period."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "Did you admire Willie Stark?",
+    "What did you think of Jack as narrator?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "Can Willie do good while being corrupt?",
+    "What does Jack mean by the 'Great Twitch', and why does he give it up?",
+    "Why does the Cass Mastern story sit in the middle of the book?",
+    "Who is responsible for the tragedy at the end?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "Have you ever done the wrong thing for a good reason?",
+    "Which politicians today remind you of Willie?",
+    "What family secret would you rather not know?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Is the book about politics or about Jack?"
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "All the King’s Men (editions)",
+   "url": "https://openlibrary.org/works/OL14858283W",
+   "by": "Open Library"
+  },
+  {
+   "label": "All the King’s Men (facts)",
+   "url": "https://www.wikidata.org/wiki/Q1978467",
+   "by": "Wikidata"
+  }
+ ],
+ "sources": [
+  {
+   "label": "All the king's men /",
+   "url": "https://babel.hathitrust.org/cgi/pt?id=mdp.39015008621032",
+   "by": "HathiTrust"
+  }
+ ],
+ "credits": [
+  "Drafted with AI for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-10",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ],
+ "awards": [
+  "Pulitzer Prize for Fiction, 1947"
+ ]
+}

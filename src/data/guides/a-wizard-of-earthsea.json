@@ -1,0 +1,88 @@
+{
+ "slug": "a-wizard-of-earthsea",
+ "version": "0.1.0",
+ "updated": "2026-12-10",
+ "summary": "On the island world of Earthsea, a goatherd's son named Ged shows a gift for magic and goes to the school for wizards on Roke. Proud and impatient, he tries a forbidden spell that releases a shadow creature into the world, and he must hunt it across the seas, and learn its name, to set things right.",
+ "whyNow": "It is one of the founding works of modern fantasy, and one of the wisest: a coming-of-age story about pride, fear and accepting your own darker side. Its hero has dark skin, which was rare for fantasy in 1968.",
+ "setting": {
+  "place": "The archipelago of Earthsea, including Gont, Roke and the open sea",
+  "time": "An imagined past"
+ },
+ "themes": [
+  "Coming of age",
+  "Pride",
+  "Balance",
+  "The power of names",
+  "Self-knowledge",
+  "Friendship"
+ ],
+ "kids": {
+  "ages": "Read aloud from 9, alone from 11",
+  "short": "11 and up",
+  "mode": "Great for a parent and child to read together.",
+  "notes": [
+   "The shadow is frightening, and a dragon attack."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "How did it compare to other wizard-school stories?",
+    "Which scene stayed with you?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "What is the shadow, and why does Ged have to name it?",
+    "Why does magic in Earthsea have to keep things in balance?",
+    "What does Vetch's friendship give Ged?",
+    "Le Guin made most of her characters brown-skinned. Why does that matter?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "What part of yourself have you had to face rather than run from?",
+    "When has your pride caused trouble?",
+    "What's your 'true name', the thing only close friends know?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Would you read on to The Tombs of Atuan?"
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "A Wizard of Earthsea (editions)",
+   "url": "https://openlibrary.org/works/OL59852W",
+   "by": "Open Library"
+  },
+  {
+   "label": "A Wizard of Earthsea (facts)",
+   "url": "https://www.wikidata.org/wiki/Q1771810",
+   "by": "Wikidata"
+  }
+ ],
+ "sources": [
+  {
+   "label": "A wizard of earthsea /",
+   "url": "https://babel.hathitrust.org/cgi/pt?id=mdp.39015008439567",
+   "by": "HathiTrust"
+  }
+ ],
+ "credits": [
+  "Drafted with AI for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-10",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}

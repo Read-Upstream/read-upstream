@@ -1,0 +1,87 @@
+{
+ "slug": "the-wealth-of-nations",
+ "version": "0.1.0",
+ "updated": "2026-12-10",
+ "summary": "Adam Smith, a Scottish moral philosopher, explains how nations grow rich: through the division of labor, free exchange in markets, and the self-interest of people that, guided as if by an invisible hand, benefits everyone. He attacks the mercantile system of tariffs and monopolies and considers wages, money, taxes, education and the duties of government.",
+ "whyNow": "It is the founding book of modern economics, and both admirers and critics of markets quote it. Most clubs read selections, which reveal a Smith much more concerned about workers, monopolies and fairness than his reputation suggests.",
+ "setting": {
+  "place": "Great Britain, Europe and the American colonies",
+  "time": "Published in 1776"
+ },
+ "themes": [
+  "Markets and trade",
+  "Division of labor",
+  "Self-interest",
+  "Government",
+  "Wealth and poverty"
+ ],
+ "kids": {
+  "ages": "Alone from 16 (selections)",
+  "short": "16 and up",
+  "mode": "For adults; most clubs read Book I and selected chapters.",
+  "notes": [
+   "Nothing to worry about, though it is long."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "Which parts did you read?",
+    "What surprised you about Smith's views?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "What does the pin factory teach us about work?",
+    "Is self-interest enough to make a good society?",
+    "Smith worried that dull repetitive work could make workers stupid. Was he right?",
+    "Where does Smith say government should step in?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "How has the division of labor shaped your job?",
+    "What do you think the 'invisible hand' gets wrong?",
+    "What would you teach your kids about money?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Is Smith on the left or the right?"
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "The Wealth of Nations (editions)",
+   "url": "https://openlibrary.org/works/OL76827W",
+   "by": "Open Library"
+  },
+  {
+   "label": "The Wealth of Nations (facts)",
+   "url": "https://www.wikidata.org/wiki/Q233562",
+   "by": "Wikidata"
+  }
+ ],
+ "sources": [
+  {
+   "label": "The wealth of nations /",
+   "url": "https://babel.hathitrust.org/cgi/pt?id=inu.39000005711531",
+   "by": "HathiTrust"
+  }
+ ],
+ "credits": [
+  "Drafted with AI for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-10",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}

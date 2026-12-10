@@ -1,0 +1,91 @@
+{
+ "slug": "roll-of-thunder-hear-my-cry",
+ "version": "0.1.0",
+ "updated": "2026-12-10",
+ "summary": "Cassie Logan, nine years old, lives with her family on their own land in Mississippi during the Great Depression. Over one school year she discovers the full force of racism around her, from secondhand schoolbooks and the white children's bus to night riders and a near lynching, and sees how her family fights to keep their land and their dignity.",
+ "whyNow": "It is one of the great children's novels about the Jim Crow South, honest about violence and injustice while full of family warmth. It is a powerful book for parents and children to read and talk about together.",
+ "setting": {
+  "place": "Spokane County, Mississippi",
+  "time": "1933"
+ },
+ "themes": [
+  "Racism and injustice",
+  "Family",
+  "Land and independence",
+  "Dignity",
+  "Courage"
+ ],
+ "kids": {
+  "ages": "Read aloud from 10, alone from 11",
+  "short": "11 and up",
+  "mode": "Best read by parent and child together, with time to talk.",
+  "notes": [
+   "Racial slurs, and a man is burned and others threatened by a mob.",
+   "Scenes of humiliation and violence against Black children and adults."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "What scene made you angriest?",
+    "What did your child ask while reading?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "Why does the land matter so much to the Logans?",
+    "Cassie's mother teaches her history the school leaves out. What does that cost her?",
+    "Why does Papa set his own cotton on fire at the end?",
+    "What do T.J.'s choices show about how injustice traps people?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "What did your family teach you about standing up for yourself?",
+    "How do you talk with your kids about racism, past and present?",
+    "What do you own, or hope to own, that feels like freedom?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Would you read the rest of the Logan family saga?"
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "Roll of Thunder, Hear My Cry (editions)",
+   "url": "https://openlibrary.org/works/OL40867W",
+   "by": "Open Library"
+  },
+  {
+   "label": "Roll of Thunder, Hear My Cry (facts)",
+   "url": "https://www.wikidata.org/wiki/Q7360913",
+   "by": "Wikidata"
+  }
+ ],
+ "sources": [
+  {
+   "label": "Roll of thunder, hear my cry /",
+   "url": "https://babel.hathitrust.org/cgi/pt?id=uva.x000652535",
+   "by": "HathiTrust"
+  }
+ ],
+ "credits": [
+  "Drafted with AI for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-10",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ],
+ "awards": [
+  "Newbery Medal, 1977"
+ ]
+}
