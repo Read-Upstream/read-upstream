@@ -1,0 +1,100 @@
+import Link from "next/link";
+import type { Metadata } from "next";
+import { SITE } from "@/lib/site";
+import { FishBullet } from "@/components/ClubIcons";
+
+export const metadata: Metadata = {
+  title: "Privacy",
+  description: "What Read Upstream collects, why, and how to have it deleted. Never sold, no ads.",
+};
+
+/** Plain-language privacy page (Jordan, 10 Dec). Update UPDATED whenever what we collect changes. */
+const UPDATED = "10 December 2026";
+
+function Bullets({ items }: { items: React.ReactNode[] }) {
+  return (
+    <ul className="mt-3 space-y-2">
+      {items.map((x, i) => (
+        <li key={i} className="flex gap-3">
+          <FishBullet size={18} className="mt-2 shrink-0" />
+          <span>{x}</span>
+        </li>
+      ))}
+    </ul>
+  );
+}
+
+export default function Privacy() {
+  const mail = `mailto:${SITE.privacyEmail}`;
+  return (
+    <div className="page page-reading py-12">
+      <p className="eyebrow">Privacy</p>
+      <h1 className="mt-2 text-title">What we collect, and why</h1>
+      <p className="serif mt-4 text-heading leading-snug">
+        We collect only what it takes to run your book club. We never sell it, there are no ads, and we don&rsquo;t track you
+        around the web.
+      </p>
+      <p className="mt-3 text-sm text-fg-muted">Last updated {UPDATED}.</p>
+
+      <h2 className="mt-10 text-heading">If you start or bring a club</h2>
+      <Bullets
+        items={[
+          <><strong>Your email.</strong> Your club lives on a private organizer link, and your email is how you get it back if you lose it, and how we reach you about your club. It is never shown on your club&rsquo;s page.</>,
+          <><strong>Your club&rsquo;s details:</strong> its name, city, who it&rsquo;s for, and when and where it meets. These are on your club&rsquo;s page for anyone to see, like a sign on the door. If you meet at home, the street address is never on the public page.</>,
+          <><strong>Your zip code</strong>, if you give it, so we can point people near you toward your club. It is never shown.</>,
+        ]}
+      />
+
+      <h2 className="mt-10 text-heading">If you make an account or join a club</h2>
+      <Bullets
+        items={[
+          <><strong>Your name, email and password.</strong> Your password is stored scrambled; nobody at Read Upstream can read it.</>,
+          <><strong>Your clubs and meetings:</strong> which clubs you&rsquo;re in, whether you&rsquo;re coming, and the books you propose.</>,
+          <><strong>Meeting records:</strong> the stars, the questions a book raised, and who should read it. These are kept without names.</>,
+          <><strong>Your email settings.</strong> Every email we send has a link to stop them, and you can switch them off on <Link href="/me" className="link">My Events</Link>.</>,
+        ]}
+      />
+
+      <h2 className="mt-10 text-heading">Everyone else</h2>
+      <Bullets
+        items={[
+          <>If you leave your email on a club&rsquo;s page or suggest an edit to a book page, we keep what you wrote so the right person can reply.</>,
+          <>To stop spam, we keep a one-way scrambled code made from your internet address. We can&rsquo;t turn it back into the address.</>,
+          <>Your browser keeps your light or dark setting, your sign-in, and any organizer links you use, so you don&rsquo;t have to find them again. No advertising or tracking cookies.</>,
+        ]}
+      />
+
+      <h2 className="mt-10 text-heading">Kids</h2>
+      <p className="mt-2">
+        Kids&rsquo; clubs are always run by a parent. We don&rsquo;t ask children for an email or an account; kids take part through a
+        parent.
+      </p>
+
+      <h2 className="mt-10 text-heading">Who else sees it</h2>
+      <p className="mt-2">
+        Nobody buys it, and no advertiser sees it. A few services run the site for us and handle data only to do that job: Supabase
+        (our database and sign-in), Vercel (hosting) and Resend (sending email).
+      </p>
+      <p className="mt-3">
+        If you choose to connect another app to your account, such as {SITE.supporters[0].name}, it sees only what that connection
+        says it will, and you can disconnect it any time from <Link href="/me/connections" className="link">your connections</Link>.
+      </p>
+      <p className="mt-3">
+        The site is open source, so anyone can check exactly what it stores in the{" "}
+        <a href={SITE.repo} className="link">code on GitHub</a>.
+      </p>
+
+      <h2 className="mt-10 text-heading">Getting a copy, or deleting it</h2>
+      <p className="mt-2">
+        Organizers can download their club&rsquo;s whole record any time. To delete your account, your club, or your email from
+        anything here, write to <a href={mail} className="link">{SITE.privacyEmail}</a> and we&rsquo;ll do it within 30 days. You
+        can also ask us what we hold about you.
+      </p>
+
+      <h2 className="mt-10 text-heading">Changes</h2>
+      <p className="mt-2">
+        If what we collect changes, we&rsquo;ll update this page and its date first.
+      </p>
+    </div>
+  );
+}

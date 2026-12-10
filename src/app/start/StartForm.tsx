@@ -6,6 +6,8 @@ import { startClub, type StartState } from "@/app/club-actions";
 import { AUDIENCES, isKidsClub, suggestName } from "@/lib/clubs";
 import { AudienceIcon } from "@/components/ClubIcons";
 import { rememberKey } from "@/lib/organizer-key";
+import { ClubBenefits } from "@/components/ClubBenefits";
+import Link from "next/link";
 import type { Audience } from "@/lib/types";
 
 export function StartForm({ initialKind = "new" }: { initialKind?: "new" | "existing" }) {
@@ -37,6 +39,7 @@ export function StartForm({ initialKind = "new" }: { initialKind?: "new" | "exis
   const err = state.status === "error" ? state : null;
 
   return (
+    <>
     <form onSubmit={submit} className="space-y-8" noValidate>
       <fieldset>
         <legend className="serif text-heading">Is your club new?</legend>
@@ -151,12 +154,12 @@ export function StartForm({ initialKind = "new" }: { initialKind?: "new" | "exis
         <div className="grid gap-4 sm:grid-cols-[1fr_10rem]">
           <div>
             <label htmlFor="town" className="label">
-              {online ? <>Where most of you live <span className="font-normal text-fg-muted">(optional)</span></> : "Town"}
+              {online ? <>Where most of you live <span className="font-normal text-fg-muted">(optional)</span></> : "City"}
             </label>
             <input
               id="town"
               name="town"
-              placeholder="Provo, Utah"
+              placeholder="New York City, NY"
               autoComplete="address-level2"
               maxLength={80}
               value={town}
@@ -180,11 +183,23 @@ export function StartForm({ initialKind = "new" }: { initialKind?: "new" | "exis
       </fieldset>
 
       <div>
-        <label htmlFor="email" className="label">Your email <span className="font-normal text-fg-muted">(optional)</span></label>
-        <input id="email" name="email" type="email" autoComplete="email" maxLength={254} className="field sm:max-w-md" />
+        <label htmlFor="email" className="label">Your email</label>
+        <input
+          id="email"
+          name="email"
+          type="email"
+          autoComplete="email"
+          maxLength={254}
+          required
+          aria-describedby="email-help"
+          aria-invalid={err?.field === "email" || undefined}
+          className="field sm:max-w-md"
+        />
         {err?.field === "email" && <p role="alert" className="mt-1 font-semibold">{err.message}</p>}
-        <p className="mt-1 text-sm text-fg-muted">
-          So we can send your private organizer link if you lose it. Never shown or shared.
+        <p id="email-help" className="mt-1 text-sm text-fg-muted">
+          Your club lives on a private organizer link. Your email is how you get it back if you lose it, and how we reach you
+          about your club. Never shown on your page, never shared or sold.{" "}
+          <Link href="/privacy" className="link">Privacy</Link>
         </p>
       </div>
 
@@ -207,5 +222,7 @@ export function StartForm({ initialKind = "new" }: { initialKind?: "new" | "exis
         )}
       </div>
     </form>
+    <ClubBenefits kind={kind} />
+    </>
   );
 }

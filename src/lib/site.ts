@@ -8,6 +8,8 @@ export const SITE = {
   vision:
     "Screen addiction is a powerful current, and it’s carrying a whole generation away from reading. Kids who read deeply learn to think for themselves, and no one shapes a kid’s reading more than their parents. So put the phone down and pick up a book, alongside families who want the same. Read upstream.",
   timeZone: "America/Denver",
+  /** Where privacy questions and delete requests go (the /privacy page). The mailbox must exist before this is linked. */
+  privacyEmail: "privacy@readupstream.org",
   /** The organizers of this club are the site's editors: book page suggestions are emailed to them. */
   editorsClub: "read-upstream-parents",
   supporters: [

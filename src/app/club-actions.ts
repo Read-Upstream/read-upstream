@@ -74,9 +74,11 @@ export async function startClub(_prev: StartState, form: FormData): Promise<Star
   if (!isAudience(audience)) return { status: "error", field: "audience", message: "Choose who the club is for." };
   if (existing && name.length < 3) return { status: "error", field: "name", message: "Add your club's name, as you call it." };
   // Online clubs can be from anywhere; the town is optional.
-  if (!virtual && town.length < 2) return { status: "error", field: "town", message: "Add your town, like “Provo, Utah”." };
+  if (!virtual && town.length < 2) return { status: "error", field: "town", message: "Add your city, like “New York City, NY”." };
   if (zip && !/^\d{5}$/.test(zip)) return { status: "error", field: "zip", message: "Zip code should be 5 digits." };
-  if (email && !/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(email))
+  // Required (Jordan, 10 Dec): the email is the only way an organizer can recover the club's private link, and where reminders go.
+  if (!email) return { status: "error", field: "email", message: "Add your email so you can always get back to your club." };
+  if (!/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(email))
     return { status: "error", field: "email", message: "Please check your email address." };
   if (isKidsClub(audience) && !parent)
     return {
@@ -100,7 +102,7 @@ export async function startClub(_prev: StartState, form: FormData): Promise<Star
       existing,
       baseSlug: baseSlug(audience, town, virtual),
       zip: zip || null,
-      email: email || null,
+      email,
       ip_hash: await ipHash(),
     });
     if (r === "rate_limited")

@@ -47,6 +47,7 @@ export function Footer() {
             <Link href="/read-a-thons" className="text-on-band underline">Read-a-thons</Link>
             <Link href="/about" className="text-on-band underline">About</Link>
             <Link href="/developers" className="text-on-band underline">Developers</Link>
+            <Link href="/privacy" className="text-on-band underline">Privacy</Link>
           </p>
         </div>
       </div>

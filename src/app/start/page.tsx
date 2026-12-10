@@ -1,20 +1,11 @@
-import Link from "next/link";
 import type { Metadata } from "next";
 import { StartForm } from "./StartForm";
-import { CalendarIcon, ListIcon, RecordIcon, ShareIcon } from "@/components/ClubIcons";
 
 export const metadata: Metadata = {
   title: "Start a book club",
   description:
     "Start a book club with your community. A page for your club, book lists, a simple format and a record of every meeting. No cost. Completely free.",
 };
-
-const GET = [
-  { icon: ShareIcon, title: "A page for your club", body: "One link with where and when you meet, the next book and everything you’ve read." },
-  { icon: ListIcon, title: "Books worth reading", body: "Pick from books that many trusted best-book lists agree on." },
-  { icon: CalendarIcon, title: "Dates that stick", body: "Members add each meeting to their calendar in one tap." },
-  { icon: RecordIcon, title: "A record of every meeting", body: "Two minutes on your phones: stars, the questions it raised, the next book." },
-];
 
 export default async function Start({ searchParams }: PageProps<"/start">) {
   const { existing } = await searchParams;
@@ -44,24 +35,6 @@ export default async function Start({ searchParams }: PageProps<"/start">) {
         <StartForm key={bring ? "existing" : "new"} initialKind={bring ? "existing" : "new"} />
       </div>
 
-      <section className="mt-16 border-t border-line pt-10" aria-labelledby="get">
-        <h2 id="get" className="text-headline">What your club gets</h2>
-        <ul className="mt-6 grid gap-6 sm:grid-cols-2">
-          {GET.map(({ icon: Icon, title, body }) => (
-            <li key={title} className="flex gap-4">
-              <span className="mt-0.5 shrink-0"><Icon size={36} /></span>
-              <div>
-                <p className="font-semibold">{title}</p>
-                <p className="mt-0.5 text-fg-muted">{body}</p>
-              </div>
-            </li>
-          ))}
-        </ul>
-        <p className="mt-8 text-fg-muted">
-          No ads, no affiliate links. Organizers don&rsquo;t need an account. See a club in action:{" "}
-          <Link href="/c/provo-dads" className="link">Dad Book Club</Link> in Provo.
-        </p>
-      </section>
     </div>
   );
 }
