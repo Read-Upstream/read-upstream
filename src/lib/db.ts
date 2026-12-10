@@ -5,7 +5,7 @@ import path from "path";
 import { createHash, randomBytes, randomUUID, timingSafeEqual } from "crypto";
 import type { Chapter, ChapterWithMeetings, Meeting, Notes, Results } from "./types";
 import { SEED_CHAPTERS, SEED_MEETINGS } from "./seed";
-import { UNDATED } from "./dates";
+import { UNDATED, todayISO } from "./dates";
 
 /**
  * Data access. On Vercel this talks to Supabase with the service role key, which
@@ -30,6 +30,8 @@ type ChapterRow = Row<Chapter> & {
   auto_sender_id?: string | null;
   existing_club?: boolean | null;
   listed?: boolean | null;
+  /** Whether the shared pages may show this club (0034). Missing = from before the rule, so approved. */
+  shared_status?: SharedStatus | null;
   /** Members-only video call link (online clubs). */
   video_url?: string | null;
   /** Gets a site-wide banner before each session (0022). */
@@ -43,9 +45,10 @@ type ChapterRow = Row<Chapter> & {
 export type ChapterPatch = Partial<
   Pick<
     ChapterRow,
-    "name" | "place" | "schedule" | "meeting_time" | "criteria" | "format" | "ages" | "about" | "town" | "setup_done" | "invite_code" | "who_can_invite" | "founded" | "listed" | "book_picking" | "mix" | "proposal_cap" | "auto_emails" | "auto_sender_id" | "virtual" | "video_url" | "time_zone" | "open_signup" | "time_format" | "address" | "lat" | "lng"
+    "name" | "place" | "schedule" | "meeting_time" | "criteria" | "format" | "ages" | "about" | "town" | "setup_done" | "invite_code" | "who_can_invite" | "founded" | "listed" | "book_picking" | "mix" | "proposal_cap" | "auto_emails" | "auto_sender_id" | "virtual" | "video_url" | "time_zone" | "open_signup" | "time_format" | "address" | "lat" | "lng" | "shared_status"
   >
 >;
+export type SharedStatus = "auto" | "approved";
 type MeetingExtras = "date_precision" | "club_rating" | "imported";
 // The newer columns are optional so older local files (and the seed) still load.
 type MeetingRow = Omit<Meeting, "notes" | "results" | MeetingExtras> & Partial<Pick<Meeting, MeetingExtras>>;
@@ -485,10 +488,46 @@ export async function getChapters(): Promise<ChapterWithMeetings[]> {
   return Promise.all(chapters.map(assemble));
 }
 
-/** Clubs on "What clubs are reading": set up, listed, with at least one meeting. */
+/** Clubs on "What clubs are reading": set up, listed, trusted on the shared pages, with at least one meeting. */
 export async function getListedChapters(): Promise<ChapterWithMeetings[]> {
   const rows = (await store().chapters()).filter((c) => c.listed !== false && c.setup_done !== false);
-  return (await Promise.all(rows.map(assemble))).filter((c) => c.meetings.length > 0);
+  return (await withTrust(rows)).map((x) => x.chapter).filter((c) => c.meetings.length > 0);
+}
+
+// ---------- Shared pages (0034) ----------
+//
+// A club's own page shows whatever the club chooses. The shared pages (What clubs are reading, the homepage,
+// the club books in the catalog, the public API) only borrow from clubs that have shown they are real: a new
+// club earns its place by holding a meeting here that 3 or more people finished and rated. So a troll can't
+// start a club, paste in 400 titles and have them on readupstream.org a minute later (Jordan, 10 Dec). Clubs
+// from before the rule are "approved" and stay as they were.
+
+/** People who finished the book and rated it, at one meeting held here, for a new club to earn its place. */
+export const SHARED_RATERS = 3;
+
+const statusOf = (c: ChapterRow): SharedStatus => c.shared_status ?? "approved";
+
+/** Whether a new club has earned its place on the shared pages. Ratings only count from people who finished. */
+export function earnedSharedSpot(meetings: ChapterWithMeetings["meetings"], today = todayISO()) {
+  return meetings.some((m) => !m.imported && m.date < today && m.results.finished_count >= SHARED_RATERS);
+}
+
+/** The rows the shared pages may use, assembled, and whether each is from before the rule. */
+async function withTrust(rows: ChapterRow[]): Promise<{ chapter: ChapterWithMeetings; approved: boolean }[]> {
+  const today = todayISO();
+  const out = await Promise.all(
+    rows.map(async (r) => {
+      const chapter = await assemble(r);
+      if (statusOf(r) === "approved") return { chapter, approved: true };
+      return earnedSharedSpot(chapter.meetings, today) ? { chapter, approved: false } : null;
+    }),
+  );
+  return out.filter((x): x is { chapter: ChapterWithMeetings; approved: boolean } => x !== null);
+}
+
+/** Every club the catalog may take books from (listed or not), and whether it's from before the rule. */
+export async function trustedChapters() {
+  return withTrust(await store().chapters());
 }
 
 export async function getChapter(slug: string): Promise<ChapterWithMeetings | null> {
@@ -604,6 +643,7 @@ export async function createClub(c: NewClub): Promise<{ slug: string; key: strin
       zip: c.zip,
       creator_ip_hash: c.ip_hash,
       setup_done: false,
+      shared_status: "auto",
     });
     if (r === "ok") return { slug, key };
   }
@@ -616,6 +656,8 @@ export type OrganizerView = {
   existing: boolean;
   /** Shown on "What clubs are reading". */
   listed: boolean;
+  /** Whether the shared pages may show the club yet (0034): a new club needs a meeting here that 3+ people finished and rated. */
+  shared: boolean;
   recordKey: string;
   email: string | null;
   setupDone: boolean;
@@ -663,10 +705,12 @@ export function keyMatches(c: { organizer_key_hash?: string | null }, key: strin
 export async function organizerViewFor(slug: string): Promise<OrganizerView | null> {
   const c = await store().chapterBySlug(slug);
   if (!c) return null;
+  const chapter = await assemble(c);
   return {
-    chapter: await assemble(c),
+    chapter,
     existing: Boolean(c.existing_club),
     listed: c.listed !== false,
+    shared: statusOf(c) === "approved" || earnedSharedSpot(chapter.meetings),
     recordKey: c.record_key,
     email: c.organizer_email ?? null,
     setupDone: c.setup_done !== false,
@@ -687,13 +731,15 @@ export async function organizerViewFor(slug: string): Promise<OrganizerView | nu
 export async function homepageClubs(): Promise<(ChapterWithMeetings & { pin: { lat: number; lng: number } | null; online: boolean })[]> {
   const rows = (await store().chapters()).filter((c) => c.listed !== false && c.setup_done !== false);
   const round = (n: number) => Math.round(n * 10) / 10;
-  return Promise.all(
-    rows.map(async (c) => ({
-      ...(await assemble(c)),
+  const byId = new Map(rows.map((r) => [r.id, r]));
+  return (await withTrust(rows)).map(({ chapter }) => {
+    const c = byId.get(chapter.id)!;
+    return {
+      ...chapter,
       online: Boolean(c.virtual),
       pin: !c.virtual && c.lat != null && c.lng != null ? { lat: round(c.lat), lng: round(c.lng) } : null,
-    })),
-  );
+    };
+  });
 }
 
 export async function rawChapter(slug: string) {
