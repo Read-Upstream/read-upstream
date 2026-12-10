@@ -63,29 +63,30 @@ function Book() {
 export function AudienceIcon({ audience, size = 44 }: { audience: Audience; size?: number }) {
   return (
     <Svg size={size}>
+      {/* Grown-ups' clubs show only grown-ups (Jordan, 10 Dec): a group, a couple, two dads, two moms. */}
       {audience === "adults" && (
         <>
-          <Grown x={15} hair="short" />
-          <Grown x={33} hair="long" />
+          <Grown x={12} hair="short" />
+          <Grown x={24} hair="long" />
+          <Grown x={36} hair="short" />
         </>
       )}
       {audience === "parents" && (
         <>
-          <Grown x={12} hair="short" />
-          <Grown x={27} hair="long" />
-          <Kid x={39} />
+          <Grown x={16} hair="short" />
+          <Grown x={32} hair="long" />
         </>
       )}
       {audience === "dads" && (
         <>
-          <Grown x={18} hair="short" />
-          <Kid x={34} />
+          <Grown x={16} hair="short" />
+          <Grown x={32} hair="short" />
         </>
       )}
       {audience === "moms" && (
         <>
-          <Grown x={18} hair="long" />
-          <Kid x={34} />
+          <Grown x={16} hair="long" />
+          <Grown x={32} hair="long" />
         </>
       )}
       {audience === "kids" && (
