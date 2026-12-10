@@ -2,6 +2,7 @@
 
 Newest first. One line per change that visitors can see, plus setup milestones.
 
+- 2026-12-10: Homepage phones: both demo phones (club page, meeting record) are now one design-system component (DemoPhone), the same size, showing the real club page and the real record form inside, so they keep up with the app. Their contents can be scrolled but not tapped or typed in.
 - 2026-12-10: Faster clicks. The homepage, /clubs, /lists and /books are built ahead and served from Vercel's cache (refreshed at most once a minute) instead of being rebuilt on every visit, and every click now shows a loading bar and page outline at once while the next page arrives.
 - 2026-12-10: Homepage: read-a-thons get a full-width band like "Start a book club", both with the current running to the top-right corner; the Sources list is gone (each [n] now opens its source); no Provo link in the footer.
 - 2026-12-10: /clubs: each club lists its planned books and a planned count (21st Century Parenting shows its March and April books); "Clubs loved these" is the full-width book row, with ratings averaged across clubs and "N clubs" listing every club on hover. The book row is now a documented design-system component. "Design system" is gone from the footer.
@@ -82,3 +83,8 @@ Newest first. One line per change that visitors can see, plus setup milestones.
 - New homepage section 1, "Tried and true solutions and tools": the map with book clubs and upcoming read-a-thons. Book lists is now 2, and the rest move down one.
 - "See a real one" is now "See real ones" and goes to /clubs.
 - /read-a-thons "Free tools" uses the same top-three-plus-other-features list as the homepage book club section, with new wall chart and clock icons.
+
+## 2026-12-10 Homepage polish: club column, legend, drifting book rows, section order
+- Section 1: "Start a book club" and "Already in a book club?" sit inside the 2/3 club column. "Plan a read-a-thon" is a small outline button like "Sign up". The map legend shows a book club pin, then the read-a-thon dot.
+- BookCarousel takes `drift`: a slow rightward scroll (18px/s) that stops on hover, focus, touch, wheel or the arrow buttons, and never runs with reduced motion. The three section 2 rows use it, and every book links to its /books page (club-added books included).
+- "A page for your book club" is now section 3 and "A format that works" is 4.

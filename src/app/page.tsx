@@ -28,7 +28,8 @@ import { AudienceIcon, PinIcon, RecordIcon, ShelfIcon } from "@/components/ClubI
 import { homepageClubs } from "@/lib/db";
 import { todayISO } from "@/lib/dates";
 import { catalogCover, cachedCover } from "@/lib/covers";
-import { bookCover } from "@/lib/books";
+import { bookByTitle, bookCover, bookHref, titleKey } from "@/lib/books";
+import { clubCatalog, type ClubBook } from "@/lib/club-books";
 import { UsMap, projectUS, type MapDot, type MapPin } from "@/components/UsMap";
 import { listedMarathonEvents, pendingLabel } from "@/lib/marathon-events";
 import { AUDIENCE_LABEL, cityOf } from "@/lib/clubs";
@@ -233,15 +234,28 @@ function clubReads(clubs: HomeClub[]) {
   return centreOut<ClubRead>([recent.reverse(), ...rest.map((b) => [b])]);
 }
 
+/** A club read's book page: the catalog book with that title, or the page a club's addition got (keyed by titleKey). */
+function clubReadHref(t: string, added?: Map<string, string>) {
+  const hit = bookByTitle(t);
+  if (hit) return bookHref(hit);
+  const slug = added?.get(titleKey(t.replace(/\s+/g, " ").trim()));
+  return slug ? `/books/${slug}` : undefined;
+}
+
 /** Covers stream in: known ones first, the rest looked up. */
 async function ClubRow({ clubs }: { clubs: HomeClub[] }) {
   const { items, center } = clubReads(clubs);
-  const covers = await Promise.all(items.map((b) => (b.cover ? Promise.resolve(b.cover) : cachedCover(b.t, b.a))));
+  const [covers, catalog] = await Promise.all([
+    Promise.all(items.map((b) => (b.cover ? Promise.resolve(b.cover) : cachedCover(b.t, b.a)))),
+    clubCatalog().catch(() => ({ added: [] as ClubBook[] })),
+  ]);
+  const added = new Map(catalog.added.map((c) => [c.key, c.slug]));
   return (
     <BookCarousel
       label="Books existing Read Upstream book clubs have read"
       center={center + 0.5}
-      books={items.map((b, i) => ({ t: b.t, a: b.a, src: covers[i], note: b.note }))}
+      drift
+      books={items.map((b, i) => ({ t: b.t, a: b.a, src: covers[i], note: b.note, href: clubReadHref(b.t, added) }))}
     />
   );
 }
@@ -252,7 +266,8 @@ function ClubRowFallback({ clubs }: { clubs: HomeClub[] }) {
     <BookCarousel
       label="Books existing Read Upstream book clubs have read"
       center={center + 0.5}
-      books={items.map((b) => ({ t: b.t, a: b.a, src: b.cover, note: b.note }))}
+      drift
+      books={items.map((b) => ({ t: b.t, a: b.a, src: b.cover, note: b.note, href: clubReadHref(b.t) }))}
     />
   );
 }
@@ -269,7 +284,11 @@ function BookRow({ label, by, books, center, note }: { label: string; by?: strin
         <BookCarousel
           label={name}
           center={center}
-          books={books.map((b) => ({ t: b.t, a: b.a, src: catalogCover(b), note: note(b) }))}
+          drift
+          books={books.map((b) => {
+            const hit = bookByTitle(b.t);
+            return { t: b.t, a: b.a, src: catalogCover(b), note: note(b), href: hit ? bookHref(hit) : undefined };
+          })}
         />
       </div>
     </div>
@@ -509,12 +528,21 @@ export default async function Home() {
                 online={stats.all.filter((x) => x.c.online).map((x) => x.c.name)}
                 dots={marathonDots}
               />
-              {marathons.length > 0 && (
-                <p className="mt-2 flex items-center justify-center gap-2 text-sm text-fg-muted">
-                  <svg width="14" height="14" viewBox="-10 -10 20 20" aria-hidden="true"><circle r="8" fill="var(--surface)" stroke="var(--fg)" strokeWidth="2" /><circle r="4" fill="var(--accent)" /></svg>
-                  Read-a-thon
-                </p>
-              )}
+              <p className="mt-2 flex flex-wrap items-center justify-center gap-x-5 gap-y-1 text-sm text-fg-muted">
+                <span className="flex items-center gap-2">
+                  <svg width="14" height="18" viewBox="-12 -34 24 36" aria-hidden="true">
+                    <path d="M0 0 c-1.8 -6.5 -11 -12 -11 -21 a11 11 0 0 1 22 0 c0 9 -9.2 14.5 -11 21 Z" fill="var(--accent)" stroke="var(--fg)" strokeWidth="2" strokeLinejoin="round" />
+                    <circle cx="0" cy="-21" r="4" fill="var(--surface)" stroke="var(--fg)" strokeWidth="1.6" />
+                  </svg>
+                  Book club
+                </span>
+                {marathons.length > 0 && (
+                  <span className="flex items-center gap-2">
+                    <svg width="14" height="14" viewBox="-10 -10 20 20" aria-hidden="true"><circle r="8" fill="var(--surface)" stroke="var(--fg)" strokeWidth="2" /><circle r="4" fill="var(--accent)" /></svg>
+                    Read-a-thon
+                  </span>
+                )}
+              </p>
 
               <div className="mt-8 grid gap-10 md:grid-cols-[2fr_1fr]">
                 <div>
@@ -545,6 +573,15 @@ export default async function Home() {
                       <Link href="/clubs" className="link">See all {stats.all.length} book clubs</Link>
                     </p>
                   )}
+                  <div className="mt-8 flex flex-wrap items-center gap-x-6 gap-y-3">
+                    <Link href="/start" className="btn-primary">
+                      {START_LABEL}
+                    </Link>
+                    <p className="text-fg-muted">
+                      Already in a book club? <Link href="/bring" className="link">Bring it here</Link>.{" "}
+                      <Link href="/clubs" className="link">See what clubs are reading</Link>.
+                    </p>
+                  </div>
                 </div>
 
                 <div>
@@ -566,23 +603,12 @@ export default async function Home() {
                   ) : (
                     <p className="mt-2 border-y border-line py-3 text-sm text-fg-muted">None scheduled yet.</p>
                   )}
-                  <p className="mt-3 text-sm">
-                    <Link href="/read-a-thons" className="link">
-                      {marathons.length > shownMarathons.length ? `See all ${marathons.length} read-a-thons` : "Plan a read-a-thon"}
-                    </Link>
-                  </p>
+                  <Link href="/read-a-thons" className="btn-secondary mt-4 min-h-10 whitespace-nowrap px-3 text-sm">
+                    {marathons.length > shownMarathons.length ? `See all ${marathons.length} read-a-thons` : "Plan a read-a-thon"}
+                  </Link>
                 </div>
               </div>
 
-              <div className="mt-8 flex flex-wrap items-center gap-x-6 gap-y-3">
-                <Link href="/start" className="btn-primary">
-                  {START_LABEL}
-                </Link>
-                <p className="text-fg-muted">
-                  Already in a book club? <Link href="/bring" className="link">Bring it here</Link>.{" "}
-                  <Link href="/clubs" className="link">See what clubs are reading</Link>.
-                </p>
-              </div>
             </div>
           </Tool>
 
@@ -634,6 +660,15 @@ export default async function Home() {
 
           <Tool
             n={3}
+            icon={<IconChapter className="size-14" />}
+            title="A page for your book club"
+            lead="One link for everything your club needs to know, so nobody has to dig through a group chat."
+          >
+            <ChapterPreview chapter={provo} />
+          </Tool>
+
+          <Tool
+            n={4}
             icon={<IconGoRound className="size-14" />}
             title="A format that works"
             lead="Four steps to get going, and one simple way to run every meeting after that."
@@ -660,26 +695,18 @@ export default async function Home() {
           </Tool>
 
           <Tool
-            n={4}
-            icon={<IconChapter className="size-14" />}
-            title="A page for your book club"
-            lead="One link for everything your club needs to know, so nobody has to dig through a group chat."
-          >
-            <ChapterPreview chapter={provo} />
-          </Tool>
-
-          <Tool
             n={5}
             icon={<IconRecord className="size-14" />}
             title="Reflection and inspiration"
             lead="A lasting record of everything your club has read, and plenty of ideas for what to read next."
           >
             <RecordDemo
+              chapter={provo}
               aside={
                 <div className="max-w-md">
                   <FeatureCallouts items={REFLECT} />
                   <p className="mt-6 text-sm text-fg-muted">
-                    The phone is the real meeting record form with sample answers. Tap a rating or edit a question. Nothing here is saved.
+                    The phone shows the real meeting record form that members fill in after each meeting. Scroll it to see the whole record.
                   </p>
                 </div>
               }

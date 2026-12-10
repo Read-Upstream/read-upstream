@@ -7,14 +7,11 @@ import { getRecord, saveNote, saveRating, type RecordSnapshot } from "@/app/acti
 import { Stars } from "@/components/Stars";
 import { MeetingHeader } from "@/components/MeetingCard";
 import { addDays, formatDate, isUndated } from "@/lib/dates";
-import booksData from "@/data/books.json";
 import { QR_COLORS } from "@/design/brand";
 
 type Ref = { slug: string; number: number; key: string };
 type Field = "questions" | "who_should_read" | "books_mentioned" | "next_book";
 type SaveState = "idle" | "saving" | "saved" | "error";
-
-const TITLES = Array.from(new Set((booksData.books as { t: string }[]).map((b) => b.t))).sort();
 
 function deviceId() {
   try {
@@ -40,11 +37,17 @@ export function RecordClient({
   chapterName,
   meetingTime,
   initial,
+  demo = false,
+  titles = [],
 }: {
   refInfo: Ref;
   chapterName: string;
   meetingTime: string | null;
   initial: RecordSnapshot;
+  /** The homepage's demo phone: shows `initial` as it is, never polls the server or saves. */
+  demo?: boolean;
+  /** Suggestions for the next book. Passed in so the 190 KB book list stays on the server. */
+  titles?: string[];
 }) {
   const [snap, setSnap] = useState(initial);
   const device = useRef("");
@@ -88,6 +91,7 @@ export function RecordClient({
   }, [defaultDate]);
 
   useEffect(() => {
+    if (demo) return;
     const id = deviceId();
     device.current = id;
     let alive = true;
@@ -109,14 +113,17 @@ export function RecordClient({
       clearInterval(t);
     };
     // eslint-disable-next-line react-hooks/exhaustive-deps
-  }, [refInfo.slug, refInfo.number, refInfo.key, applySnapshot]);
+  }, [refInfo.slug, refInfo.number, refInfo.key, applySnapshot, demo]);
 
   useEffect(() => {
-    const url = `${window.location.origin}/c/${refInfo.slug}/m/${refInfo.number}/record?k=${encodeURIComponent(refInfo.key)}`;
+    // The demo has no record code, so its QR code opens the club page instead.
+    const url = demo
+      ? `${window.location.origin}/c/${refInfo.slug}`
+      : `${window.location.origin}/c/${refInfo.slug}/m/${refInfo.number}/record?k=${encodeURIComponent(refInfo.key)}`;
     QRCode.toDataURL(url, { margin: 1, width: 280, color: QR_COLORS })
       .then(setQr)
       .catch(() => setQr(null));
-  }, [refInfo.slug, refInfo.number, refInfo.key]);
+  }, [refInfo.slug, refInfo.number, refInfo.key, demo]);
 
   // Guests scanning the QR code need the club's record code in the link, even when a member opened it without one.
   function shareUrl() {
@@ -127,6 +134,7 @@ export function RecordClient({
     setFinished(f);
     setStars(s);
     if (f && !s) return; // wait for a star
+    if (demo) return;
     setRatingState("saving");
     const r = await saveRating(refInfo, device.current || deviceId(), f, s).catch(() => null);
     if (r?.ok && r.snapshot) {
@@ -138,6 +146,7 @@ export function RecordClient({
   }
 
   async function persist(field: Field, value: unknown) {
+    if (demo) return;
     const version = versions.current[field];
     setSaveStates((s) => ({ ...s, [field]: "saving" }));
     // eslint-disable-next-line @typescript-eslint/no-explicit-any
@@ -339,7 +348,7 @@ export function RecordClient({
               autoComplete="off"
             />
             <datalist id="titles">
-              {TITLES.map((t) => <option key={t} value={t} />)}
+              {titles.map((t) => <option key={t} value={t} />)}
             </datalist>
           </div>
           <div>

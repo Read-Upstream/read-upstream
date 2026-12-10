@@ -22,6 +22,7 @@ export function BookCarousel({
   center = (books.length - 1) / 2,
   label,
   bleed = true,
+  drift = false,
 }: {
   books: CarouselBook[];
   /** Index to open on; defaults to the middle. */
@@ -29,9 +30,15 @@ export function BookCarousel({
   label: string;
   /** Run edge to edge of the window (the default), or stay inside its container. */
   bleed?: boolean;
+  /** Drift slowly to the right on its own. It stops while someone hovers, touches, scrolls or tabs into it, and for anyone who asks for less motion. */
+  drift?: boolean;
 }) {
   const ref = useRef<HTMLDivElement>(null);
   const [ready, setReady] = useState(false);
+  /** Drift waits until this time (performance.now()) after someone scrolls it themselves. */
+  const restUntil = useRef(0);
+  /** Set while drifting: holds the drift off for a few seconds (the arrow buttons sit outside the scroller). */
+  const pauseDrift = useRef<() => void>(() => {});
 
   useEffect(() => {
     const el = ref.current;
@@ -68,8 +75,54 @@ export function BookCarousel({
     };
   }, [center]);
 
+  useEffect(() => {
+    const el = ref.current;
+    if (!el || !drift || !ready) return;
+    if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
+    const SPEED = 18; // pixels a second: slow enough to read the titles going by
+    let pos = el.scrollLeft;
+    let last = 0;
+    let held = false;
+    let raf = 0;
+    const tick = (now: number) => {
+      const dt = last ? Math.min(now - last, 100) / 1000 : 0;
+      last = now;
+      if (held || now < restUntil.current) {
+        pos = el.scrollLeft;
+      } else {
+        pos += SPEED * dt;
+        const w = el.scrollWidth / 3;
+        if (pos > w * 1.5) pos -= w;
+        el.scrollLeft = pos;
+      }
+      raf = requestAnimationFrame(tick);
+    };
+    const hold = () => { held = true; };
+    const release = () => { held = false; restUntil.current = performance.now() + 2500; };
+    const pause = () => { restUntil.current = performance.now() + 4000; };
+    pauseDrift.current = pause;
+    el.addEventListener("pointerenter", hold);
+    el.addEventListener("pointerleave", release);
+    el.addEventListener("focusin", hold);
+    el.addEventListener("focusout", release);
+    el.addEventListener("touchstart", pause, { passive: true });
+    el.addEventListener("wheel", pause, { passive: true });
+    raf = requestAnimationFrame(tick);
+    return () => {
+      cancelAnimationFrame(raf);
+      pauseDrift.current = () => {};
+      el.removeEventListener("pointerenter", hold);
+      el.removeEventListener("pointerleave", release);
+      el.removeEventListener("focusin", hold);
+      el.removeEventListener("focusout", release);
+      el.removeEventListener("touchstart", pause);
+      el.removeEventListener("wheel", pause);
+    };
+  }, [drift, ready]);
+
   const nudge = (dir: 1 | -1) => {
     const el = ref.current;
+    pauseDrift.current();
     if (el) el.scrollBy({ left: dir * el.clientWidth * 0.7, behavior: "smooth" });
   };
 

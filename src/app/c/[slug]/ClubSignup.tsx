@@ -21,7 +21,7 @@ export function ClubSignup({ slug, clubName, starts }: { slug: string; clubName:
             Leave your email and the organizer will send you the details and an invite to join. Your email is only shared with
             the organizer.
           </p>
-          <div className="grid gap-4 sm:grid-cols-[1fr_1.4fr]">
+          <div className="grid gap-4 @xl:grid-cols-[1fr_1.4fr]">
             <div>
               <label htmlFor="su-name" className="label">Name <span className="font-normal text-fg-muted">(optional)</span></label>
               <input id="su-name" name="name" autoComplete="name" maxLength={80} className="field" />
