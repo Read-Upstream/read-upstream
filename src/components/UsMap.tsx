@@ -66,7 +66,7 @@ export function UsMap({ pins, dots = [], online = [], className = "" }: { pins: 
       </defs>
       <path d={LAND} fill="var(--surface)" />
       <g clipPath="url(#us-land)" fill="none" stroke="var(--illustration)" strokeLinecap="round">
-        <g transform="rotate(-28 480 300)"><g className="flow" style={{ "--wave": 240, "--flow-time": "20s" } as React.CSSProperties}>{waves}</g></g>
+        <g transform="rotate(-28 480 300)"><g className="flow" style={{ "--wave": 240, "--flow-time": "6s" } as React.CSSProperties}>{waves}</g></g>
       </g>
       <path d={BORDERS} fill="none" stroke="var(--illustration)" strokeWidth="0.8" strokeDasharray="3 3" opacity="0.7" />
       <path d={LAND} fill="none" stroke="var(--fg)" strokeWidth="2" strokeLinejoin="round" />

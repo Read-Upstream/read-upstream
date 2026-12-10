@@ -88,3 +88,8 @@ Newest first. One line per change that visitors can see, plus setup milestones.
 - Section 1: "Start a book club" and "Already in a book club?" sit inside the 2/3 club column. "Plan a read-a-thon" is a small outline button like "Sign up". The map legend shows a book club pin, then the read-a-thon dot.
 - BookCarousel takes `drift`: a slow rightward scroll (18px/s) that stops on hover, focus, touch, wheel or the arrow buttons, and never runs with reduced motion. The three section 2 rows use it, and every book links to its /books page (club-added books included).
 - "A page for your book club" is now section 3 and "A format that works" is 4.
+
+## 2026-12-10 Homepage bottom bands
+- Read-a-thons band is navy and the "Start a book club" band is white, and one current runs through both with no break at the seam.
+- The cream strip between the last band and the footer is gone (the homepage cancels the footer's top margin).
+- Map current now moves at the same on-screen speed as the hero and band currents (about 28px a second; was about 8). The map itself stays still.
