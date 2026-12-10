@@ -2,6 +2,8 @@
 
 Newest first. One line per change that visitors can see, plus setup milestones.
 
+- 2026-12-10: Homepage: read-a-thons get a full-width band like "Start a book club", both with the current running to the top-right corner; the Sources list is gone (each [n] now opens its source); no Provo link in the footer.
+- 2026-12-10: /clubs: each club lists its planned books and a planned count (21st Century Parenting shows its March and April books); "Clubs loved these" is the full-width book row, with ratings averaged across clubs and "N clubs" listing every club on hover. The book row is now a documented design-system component. "Design system" is gone from the footer.
 - 2026-12-10: Homepage clubs section simplified: the map on top (online clubs as a pin on a computer beside it, reading marathons as dots), then a table of clubs (who it is for, where, since when, what it mostly reads), a collapsed Reading marathons list, and Sign up only for clubs with open sign-up.
 - 2026-12-10: Category tags. All 1,690 catalog books carry 1 to 3 of 43 specific tags (Military history, Picture books, Parenting and so on), plus the books clubs have read. The homepage clubs list shows each club's audience icon and tag (Dads for Bentonville and Provo, Parents for 21st Century Parenting) and its top 3 tags from its lineup. The stats ribbon now counts scheduled clubs that haven't started yet. Migration 0025.
 - 2026-12-10: Book catalog (/lists) filters: genre, fiction or not, era, where it is from (country of origin from Wikidata), length (pages), and "Free to read" (US public domain), each with live counts and a Clear filters link. The catalog now grows on its own: every book a club records, pastes into its history or proposes joins a new "Read Upstream clubs" list; books not on any best-book list get their own page (/books/[slug]) with club ratings and copies, and Open Library facts (year, pages, cover, genre guess) are filled in the background (migration 0014, daily cron).
@@ -70,3 +72,7 @@ Newest first. One line per change that visitors can see, plus setup milestones.
 - Sign in with Read Upstream: /oauth/authorize approval screen (OAuth 2.0 code + PKCE, scopes reading:read, reviews:read, reading:write); token and revoke at /api/v1/oauth/*.
 - /api/v1: public clubs, club records, books, lists, marathons with no key (30/min per visitor); member endpoints /me, /me/clubs, /me/meetings, /me/reading, POST rsvp and review (60/min per token).
 - Webhooks reuse the connected-apps outbox (one at a time per member, signed with the app's secret). My clubs → Connected apps lists approved apps with Disconnect. Footer links Developers. Migration 0031. Reference: docs/api.md.
+
+## 2026-12-10 Homepage: clubs and read-a-thons side by side
+- Under the map, book clubs take 2/3 of the width and upcoming read-a-thons the other 1/3, listing as many read-a-thons as clubs.
+- Past 5 clubs, the homepage lists the 5 longest-standing and links "See all N book clubs" to /clubs.
