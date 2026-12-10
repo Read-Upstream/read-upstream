@@ -1,0 +1,49 @@
+{
+  "id": "hamlet",
+  "title": "Hamlet",
+  "shelf": "Classics",
+  "tradition": "William Shakespeare",
+  "text": "hamlet",
+  "edition": "Word counts are estimates from the book's length for now. Any edition works; it's free on Project Gutenberg. Time your group on this page to tune the plan.",
+  "about": "Shakespeare's longest play, read in parts. About three and a quarter hours aloud: one evening, a reader for each role.",
+  "finish": {
+    "passage": "The last scene of Act 5",
+    "note": "Fortinbras orders the soldiers to shoot. Then go around: was Hamlet mad?"
+  },
+  "contributors": [],
+  "chunks": [
+    {
+      "from": "Act 1",
+      "to": "Act 1",
+      "difficulty": 4,
+      "label": "Act 1",
+      "setup": "Hand out parts. The ghost scene: lights low."
+    },
+    {
+      "from": "Act 2",
+      "to": "Act 2",
+      "difficulty": 4,
+      "label": "Act 2"
+    },
+    {
+      "from": "Act 3",
+      "to": "Act 3",
+      "difficulty": 4,
+      "label": "Act 3",
+      "setup": "“To be, or not to be.” Let Hamlet's reader take their time."
+    },
+    {
+      "from": "Act 4",
+      "to": "Act 4",
+      "difficulty": 4,
+      "label": "Act 4"
+    },
+    {
+      "from": "Act 5",
+      "to": "Act 5",
+      "difficulty": 4,
+      "label": "Act 5"
+    }
+  ],
+  "presets": []
+}

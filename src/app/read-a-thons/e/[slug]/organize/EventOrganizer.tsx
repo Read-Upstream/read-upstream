@@ -83,7 +83,7 @@ export function EventOrganizer({
         <h1 className="mt-3 text-title">Edit the invite</h1>
         <div className="mt-6">
           <EventForm
-            edit={{ slug, orgKey, details: d, priv: ev.priv }}
+            edit={{ slug, orgKey, details: d, priv: ev.priv, visibility: ev.visibility }}
             onSaved={() => {
               setEditing(false);
               refresh();

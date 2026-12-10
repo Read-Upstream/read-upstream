@@ -1,0 +1,91 @@
+{
+  "id": "paradise-lost",
+  "title": "Paradise Lost",
+  "shelf": "Classics",
+  "tradition": "John Milton",
+  "text": "paradise-lost",
+  "edition": "Word counts are estimates from the book's length for now. Any edition works; it's free on Project Gutenberg. Time your group on this page to tune the plan.",
+  "about": "Milton's epic of the Fall, in blank verse made to be heard. About eight hours aloud: one long day, as colleges do it.",
+  "finish": {
+    "passage": "The last lines of Book XII",
+    "note": "Adam and Eve walk out “hand in hand with wandering steps and slow.” Read the last four lines together."
+  },
+  "contributors": [],
+  "chunks": [
+    {
+      "from": "Book 1",
+      "to": "Book 1",
+      "difficulty": 5,
+      "label": "Book I",
+      "setup": "Satan's speeches. Give them to your boldest reader."
+    },
+    {
+      "from": "Book 2",
+      "to": "Book 2",
+      "difficulty": 5,
+      "label": "Book II"
+    },
+    {
+      "from": "Book 3",
+      "to": "Book 3",
+      "difficulty": 4,
+      "label": "Book III"
+    },
+    {
+      "from": "Book 4",
+      "to": "Book 4",
+      "difficulty": 4,
+      "label": "Book IV"
+    },
+    {
+      "from": "Book 5",
+      "to": "Book 5",
+      "difficulty": 4,
+      "label": "Book V"
+    },
+    {
+      "from": "Book 6",
+      "to": "Book 6",
+      "difficulty": 4,
+      "label": "Book VI"
+    },
+    {
+      "from": "Book 7",
+      "to": "Book 7",
+      "difficulty": 4,
+      "label": "Book VII"
+    },
+    {
+      "from": "Book 8",
+      "to": "Book 8",
+      "difficulty": 4,
+      "label": "Book VIII"
+    },
+    {
+      "from": "Book 9",
+      "to": "Book 9",
+      "difficulty": 5,
+      "label": "Book IX",
+      "setup": "The temptation. The heart of the poem."
+    },
+    {
+      "from": "Book 10",
+      "to": "Book 10",
+      "difficulty": 4,
+      "label": "Book X"
+    },
+    {
+      "from": "Book 11",
+      "to": "Book 11",
+      "difficulty": 4,
+      "label": "Book XI"
+    },
+    {
+      "from": "Book 12",
+      "to": "Book 12",
+      "difficulty": 4,
+      "label": "Book XII"
+    }
+  ],
+  "presets": []
+}

@@ -1,0 +1,65 @@
+{
+  "id": "girls-on-the-edge",
+  "title": "Girls on the Edge",
+  "shelf": "Kids today",
+  "tradition": "Leonard Sax",
+  "text": "girls-on-the-edge",
+  "edition": "Still in copyright, so word counts are estimates and the plan cuts it into equal sections by length: mark where each section starts in your copy. Bring your own copies; time your group on this page to tune the plan.",
+  "about": "Four factors behind the crisis among girls, and how parents can help. About seven and a half hours aloud: a Friday night and Saturday for parents of daughters.",
+  "finish": {
+    "passage": "The last chapter",
+    "note": "Then go around: one change for the girls in your life."
+  },
+  "contributors": [],
+  "chunks": [
+    {
+      "from": "Section 1",
+      "to": "Section 1",
+      "difficulty": 3,
+      "label": "Section 1 of 8"
+    },
+    {
+      "from": "Section 2",
+      "to": "Section 2",
+      "difficulty": 3,
+      "label": "Section 2 of 8"
+    },
+    {
+      "from": "Section 3",
+      "to": "Section 3",
+      "difficulty": 3,
+      "label": "Section 3 of 8"
+    },
+    {
+      "from": "Section 4",
+      "to": "Section 4",
+      "difficulty": 3,
+      "label": "Section 4 of 8"
+    },
+    {
+      "from": "Section 5",
+      "to": "Section 5",
+      "difficulty": 3,
+      "label": "Section 5 of 8"
+    },
+    {
+      "from": "Section 6",
+      "to": "Section 6",
+      "difficulty": 3,
+      "label": "Section 6 of 8"
+    },
+    {
+      "from": "Section 7",
+      "to": "Section 7",
+      "difficulty": 3,
+      "label": "Section 7 of 8"
+    },
+    {
+      "from": "Section 8",
+      "to": "Section 8",
+      "difficulty": 3,
+      "label": "Section 8 of 8"
+    }
+  ],
+  "presets": []
+}

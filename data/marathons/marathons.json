@@ -1,16 +1,32 @@
 {
   "marathons": [
-    "book-of-mormon",
     "four-gospels",
     "new-testament",
+    "gospel-of-mark",
+    "psalms",
     "genesis",
-    "christmas-carol",
-    "treasure-island",
-    "the-hobbit",
+    "book-of-mormon",
+    "moby-dick",
     "odyssey",
+    "paradise-lost",
+    "hamlet",
+    "the-hobbit",
+    "treasure-island",
     "anxious-generation",
+    "ten-to-twenty-five",
+    "new-dark-ages",
+    "boys-adrift",
+    "girls-on-the-edge",
+    "amusing-ourselves-to-death",
+    "christmas-carol",
     "secret-garden",
     "tom-sawyer",
-    "frankenstein"
+    "frankenstein",
+    "the-chimes",
+    "pride-and-prejudice",
+    "frederick-douglass",
+    "common-sense",
+    "red-badge-of-courage",
+    "little-women"
   ]
 }

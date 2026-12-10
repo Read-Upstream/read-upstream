@@ -1,0 +1,80 @@
+{
+  "id": "gospel-of-mark",
+  "title": "The Gospel of Mark",
+  "shelf": "Scripture",
+  "tradition": "Bible",
+  "text": "kjv-new-testament",
+  "edition": "Word counts from the King James Version. Any translation works; counts differ by a few percent.",
+  "about": "The shortest Gospel, told at a run. About an hour and a half aloud: one evening, start to finish.",
+  "finish": {
+    "passage": "Mark 16",
+    "note": "The women run from the empty tomb. Sit in silence for a minute, then go around: what surprised you?"
+  },
+  "contributors": [],
+  "chunks": [
+    {
+      "from": "Mark 1",
+      "to": "Mark 2",
+      "difficulty": 3
+    },
+    {
+      "from": "Mark 3",
+      "to": "Mark 4",
+      "difficulty": 3
+    },
+    {
+      "from": "Mark 5",
+      "to": "Mark 6",
+      "difficulty": 3
+    },
+    {
+      "from": "Mark 7",
+      "to": "Mark 8",
+      "difficulty": 3
+    },
+    {
+      "from": "Mark 9",
+      "to": "Mark 10",
+      "difficulty": 3
+    },
+    {
+      "from": "Mark 11",
+      "to": "Mark 12",
+      "difficulty": 3
+    },
+    {
+      "from": "Mark 13",
+      "to": "Mark 13",
+      "difficulty": 4
+    },
+    {
+      "from": "Mark 14",
+      "to": "Mark 14",
+      "difficulty": 3,
+      "setup": "The Last Supper and Gethsemane. Slow down."
+    },
+    {
+      "from": "Mark 15",
+      "to": "Mark 16",
+      "difficulty": 3
+    }
+  ],
+  "presets": [
+    {
+      "id": "evening",
+      "name": "One evening",
+      "days": [
+        {
+          "label": "Evening",
+          "start": "19:00",
+          "end": "21:00"
+        }
+      ],
+      "breaks": [],
+      "finishMinutes": 10
+    }
+  ],
+  "books": [
+    "Mark"
+  ]
+}

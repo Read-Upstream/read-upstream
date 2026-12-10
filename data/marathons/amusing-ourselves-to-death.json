@@ -1,0 +1,48 @@
+{
+  "id": "amusing-ourselves-to-death",
+  "title": "Amusing Ourselves to Death",
+  "shelf": "Kids today",
+  "tradition": "Neil Postman",
+  "text": "amusing-ourselves-to-death",
+  "edition": "Still in copyright, so word counts are estimates. Bring your own copies; time your group on this page to tune the plan.",
+  "about": "Postman's 1985 warning that a culture of entertainment crowds out serious thought. About five hours aloud: one afternoon.",
+  "finish": {
+    "passage": "The last chapter",
+    "note": "Then go around: where does entertainment crowd out thinking in your house?"
+  },
+  "contributors": [],
+  "chunks": [
+    {
+      "from": "Foreword 1",
+      "to": "Chapter 2",
+      "difficulty": 3,
+      "label": "Foreword and Chapters 1–2",
+      "setup": "Orwell versus Huxley. Read the foreword slowly."
+    },
+    {
+      "from": "Chapter 3",
+      "to": "Chapter 4",
+      "difficulty": 3,
+      "label": "Chapters 3–4"
+    },
+    {
+      "from": "Chapter 5",
+      "to": "Chapter 6",
+      "difficulty": 3,
+      "label": "Chapters 5–6"
+    },
+    {
+      "from": "Chapter 7",
+      "to": "Chapter 8",
+      "difficulty": 3,
+      "label": "Chapters 7–8"
+    },
+    {
+      "from": "Chapter 9",
+      "to": "Chapter 11",
+      "difficulty": 3,
+      "label": "Chapters 9–11"
+    }
+  ],
+  "presets": []
+}

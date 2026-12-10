@@ -4,12 +4,18 @@ import { useState, useTransition } from "react";
 import { useRouter } from "next/navigation";
 import { createMarathonEvent, saveMarathonEvent, type EventFormState } from "@/app/marathon-actions";
 import { MARATHONS } from "@/lib/marathons";
-import { DEFAULT_RULES, type EventDetails, type EventPrivate } from "@/lib/marathon-event-types";
+import { DEFAULT_RULES, type EventDetails, type EventPrivate, type Visibility } from "@/lib/marathon-event-types";
 import { rememberKey } from "@/lib/organizer-key";
 
 const SLEEPING_DEFAULT =
   "Chaperoned sleepover at the venue. Bring a sleeping bag, pillow and toothbrush. Separate rooms for boys and girls, with adults in each.";
 const BRING_DEFAULT = "Your own copy of the book if you have one (we'll have spares), a water bottle, warm clothes for an outdoor break.";
+
+const VISIBILITY: [Visibility, string, string][] = [
+  ["listed", "Anyone", "Listed under Coming up on the Read-a-thons page and as a dot on the map. Families can reply."],
+  ["private", "Private group", "The map shows a dot in your town marked \u201cPrivate group\u201d, with no name or link. Only people you send the link to can see it."],
+  ["hidden", "Only people with the link", "Not listed anywhere on the site."],
+];
 
 function Field({ id, label, hint, err, children }: { id: string; label: string; hint?: string; err?: string; children: React.ReactNode }) {
   return (
@@ -28,7 +34,7 @@ export function EventForm({
   onSaved,
 }: {
   initialBook?: string;
-  edit?: { slug: string; orgKey: string; details: EventDetails; priv: EventPrivate };
+  edit?: { slug: string; orgKey: string; details: EventDetails; priv: EventPrivate; visibility?: Visibility };
   onSaved?: () => void;
 }) {
   const d = edit?.details;
@@ -170,6 +176,20 @@ export function EventForm({
         <Field id="f-address" label="Street address (optional)" hint="Kept private until you set the final date. Then it shows on the invite.">
           <input id="f-address" name="address" className="field" defaultValue={edit?.priv.address} autoComplete="street-address" />
         </Field>
+        <fieldset>
+          <legend className="label">Who can find it</legend>
+          <div className="mt-1 space-y-2">
+            {VISIBILITY.map(([v, label, hint]) => (
+              <label key={v} className="flex cursor-pointer items-start gap-2">
+                <input type="radio" name="visibility" value={v} defaultChecked={(edit?.visibility ?? "listed") === v} className="mt-1 size-4 accent-fg" />
+                <span>
+                  <span className="font-semibold">{label}</span>
+                  <span className="block text-sm text-fg-muted">{hint}</span>
+                </span>
+              </label>
+            ))}
+          </div>
+        </fieldset>
       </fieldset>
 
       <fieldset className="space-y-4">

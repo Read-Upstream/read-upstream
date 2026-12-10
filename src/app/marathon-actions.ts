@@ -14,7 +14,8 @@ import {
   type OrganizerEvent,
 } from "@/lib/marathon-events";
 import { trackMarathonReply } from "@/lib/connections";
-import { HELPS, type Answer, type EventDetails, type EventPrivate, type Help } from "@/lib/marathon-event-types";
+import { HELPS, type Answer, type EventDetails, type EventPrivate, type Help, type Where } from "@/lib/marathon-event-types";
+import { townPoint } from "@/lib/address";
 
 const clean = (v: unknown, len: number) => String(v ?? "").trim().replace(/\s+/g, " ").slice(0, len);
 const cleanBlock = (v: unknown, len: number) => String(v ?? "").replace(/\r/g, "").trim().slice(0, len);
@@ -85,12 +86,20 @@ function parseEvent(form: FormData): { details: EventDetails; priv: EventPrivate
   };
 }
 
+/** Who can find it, plus a map point for the town (best effort). */
+async function whereOf(form: FormData, town: string): Promise<Where> {
+  const v = String(form.get("visibility") ?? "listed");
+  const visibility = v === "private" || v === "hidden" ? v : "listed";
+  const pt = visibility === "hidden" ? null : await townPoint(town);
+  return { visibility, lat: pt?.lat ?? null, lng: pt?.lng ?? null };
+}
+
 export async function createMarathonEvent(_prev: EventFormState, form: FormData): Promise<EventFormState> {
   if (clean(form.get("website"), 100)) return { status: "error", message: "Something went wrong. Please try again." };
   const p = parseEvent(form);
   if ("field" in p) return { status: "error", ...p };
   const base = `${slugify(p.details.group).slice(0, 40) || "group"}-${p.details.marathonId}`.replace(/-+$/g, "");
-  const r = await createEvent({ baseSlug: base, details: p.details, priv: p.priv, ipHash: await ipHash() });
+  const r = await createEvent({ baseSlug: base, details: p.details, priv: p.priv, ipHash: await ipHash(), where: await whereOf(form, p.details.town) });
   if (r === "rate_limited") return { status: "error", message: "That's a lot of new read-a-thons from here today. Please try again tomorrow." };
   return { status: "ok", slug: r.slug, key: r.key };
 }
@@ -98,7 +107,7 @@ export async function createMarathonEvent(_prev: EventFormState, form: FormData)
 export async function saveMarathonEvent(slug: string, key: string, form: FormData): Promise<EventFormState> {
   const p = parseEvent(form);
   if ("field" in p) return { status: "error", ...p };
-  const ok = await updateEvent(slug, key, { details: p.details, priv: p.priv });
+  const ok = await updateEvent(slug, key, { details: p.details, priv: p.priv, where: await whereOf(form, p.details.town) });
   return ok ? { status: "ok", slug, key } : { status: "error", message: "That organizer link didn't work." };
 }
 

@@ -1,0 +1,80 @@
+{
+  "id": "pride-and-prejudice",
+  "title": "Pride and Prejudice",
+  "shelf": "Seasonal",
+  "season": "Valentine's Day",
+  "tradition": "Jane Austen",
+  "text": "pride-and-prejudice",
+  "edition": "Word counts are estimates from the book's length for now. Any edition works; it's free on Project Gutenberg. Time your group on this page to tune the plan.",
+  "about": "Elizabeth Bennet, Mr. Darcy and the most famous first line in English. About twelve and a half hours aloud: a February weekend.",
+  "finish": {
+    "passage": "The last chapter",
+    "note": "Darcy and Elizabeth at Pemberley. Then go around: first impressions you got wrong."
+  },
+  "contributors": [],
+  "chunks": [
+    {
+      "from": "Chapter 1",
+      "to": "Chapter 6",
+      "difficulty": 3,
+      "label": "Chapters 1–6",
+      "setup": "“It is a truth universally acknowledged…” Give the first line to your best reader."
+    },
+    {
+      "from": "Chapter 7",
+      "to": "Chapter 12",
+      "difficulty": 3,
+      "label": "Chapters 7–12"
+    },
+    {
+      "from": "Chapter 13",
+      "to": "Chapter 18",
+      "difficulty": 3,
+      "label": "Chapters 13–18"
+    },
+    {
+      "from": "Chapter 19",
+      "to": "Chapter 24",
+      "difficulty": 3,
+      "label": "Chapters 19–24"
+    },
+    {
+      "from": "Chapter 25",
+      "to": "Chapter 30",
+      "difficulty": 3,
+      "label": "Chapters 25–30"
+    },
+    {
+      "from": "Chapter 31",
+      "to": "Chapter 36",
+      "difficulty": 3,
+      "label": "Chapters 31–36",
+      "setup": "Darcy's first proposal is in Chapter 34. Two readers, one each."
+    },
+    {
+      "from": "Chapter 37",
+      "to": "Chapter 42",
+      "difficulty": 3,
+      "label": "Chapters 37–42"
+    },
+    {
+      "from": "Chapter 43",
+      "to": "Chapter 48",
+      "difficulty": 3,
+      "label": "Chapters 43–48"
+    },
+    {
+      "from": "Chapter 49",
+      "to": "Chapter 54",
+      "difficulty": 3,
+      "label": "Chapters 49–54"
+    },
+    {
+      "from": "Chapter 55",
+      "to": "Chapter 61",
+      "difficulty": 3,
+      "label": "Chapters 55–61"
+    }
+  ],
+  "presets": []
+}
