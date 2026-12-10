@@ -1,0 +1,42 @@
+name: store-links
+# Finds each catalog book's own page on Goodreads, Amazon, StoryGraph and LibraryThing from open data
+# (Wikidata and Open Library, scripts/find_store_links.py) and commits src/data/store-links.json.
+# Runs when the script, the hand fixes or the catalog change on a branch, or by hand
+# (Actions > store-links > Run workflow; tick "all" to look every book up again).
+on:
+  workflow_dispatch:
+    inputs:
+      all:
+        description: Look every book up again
+        type: boolean
+        default: false
+  push:
+    branches-ignore: [main]
+    paths:
+      - data/store-links/**
+      - scripts/find_store_links.py
+      - src/data/books.json
+permissions:
+  contents: write
+concurrency:
+  group: store-links-${{ github.ref }}
+  cancel-in-progress: true
+jobs:
+  links:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: python scripts/find_store_links.py ${{ inputs.all && '--all' || '' }}
+      - name: Commit results
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add src/data/store-links.json
+          if git diff --cached --quiet; then echo "No changes"; exit 0; fi
+          git commit -m "Store links: regenerate src/data/store-links.json"
+          git pull --rebase
+          git push

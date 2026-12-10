@@ -3,6 +3,7 @@ import { cookies } from "next/headers";
 import { createHash, randomBytes, randomUUID, scryptSync, timingSafeEqual } from "crypto";
 import { freshAuthClient, loadLocal, mutate, serviceClient, type LocalDB } from "./db";
 import { trackMembership } from "./connections";
+import { claimGuestSpots } from "./meetings";
 
 /**
  * Member accounts. Passwords are checked by Supabase Auth in production (a local
@@ -178,6 +179,18 @@ export async function addMember(chapterId: string, personId: string, role: Role)
     });
   }
   await trackMembership(personId, chapterId, { role });
+  // Meetings an organizer marked them at before they joined now count as attended.
+  const email = await emailOf(personId);
+  if (email) await claimGuestSpots(chapterId, personId, email).catch((e) => console.error("claimGuestSpots", e));
+}
+
+async function emailOf(personId: string): Promise<string | null> {
+  const db = serviceClient();
+  if (db) {
+    const p = must(await db.from("people").select("email").eq("id", personId).maybeSingle()) as { email: string } | null;
+    return p?.email ?? null;
+  }
+  return (await loadLocal()).people?.find((p) => p.id === personId)?.email ?? null;
 }
 
 export async function removeMember(chapterId: string, personId: string) {

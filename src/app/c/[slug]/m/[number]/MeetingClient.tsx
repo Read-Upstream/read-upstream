@@ -5,7 +5,7 @@ import { EditActions, Fact, SavedFacts } from "@/components/Saved";
 import { useRouter } from "next/navigation";
 import { addQuestion, changeQuestion, rsvp, saveAttendance, saveMeetingDetails, saveReview } from "@/app/meeting-actions";
 import { Stars } from "@/components/Stars";
-import type { Answer, Question, Review, Rsvp, Shown } from "@/lib/meetings";
+import type { Answer, Guest, Question, Review, Rsvp, Shown } from "@/lib/meetings";
 import { ReviewQuote } from "@/components/ReviewQuote";
 import { AddressInput, type AddressValue } from "@/components/AddressInput";
 
@@ -17,6 +17,8 @@ type Props = {
   /** The meeting day has come: reviews and attendance open. */
   started: boolean;
   attended: string[];
+  /** People who came but haven't joined yet (organizer or host sees their emails). */
+  guests: Guest[];
   reviews: Review[];
   myId: string;
   myName: string;
@@ -422,12 +424,15 @@ function ReviewCard({ slug, number, myId, myName, clubName, reviews }: Props) {
   );
 }
 
-function AttendanceCard({ slug, number, canRun, members, attended, rsvps }: Props) {
-  const marked = attended.length > 0;
+function AttendanceCard({ slug, number, canRun, members, attended, guests, rsvps }: Props) {
+  const marked = attended.length > 0 || guests.length > 0;
   const [picked, setPicked] = useState<string[]>(marked ? attended : rsvps.filter((r) => r.answer === "yes").map((r) => r.person_id));
+  const [extra, setExtra] = useState<{ name: string; email: string }[]>(guests.map((g) => ({ name: g.name, email: g.email ?? "" })));
   const [editing, setEditing] = useState(!marked);
   const { pending, error, run } = useRun();
-  const names = members.filter((m) => attended.includes(m.id)).map((m) => m.name);
+  const names = [...members.filter((m) => attended.includes(m.id)).map((m) => m.name), ...guests.map((g) => g.name)];
+  const filled = extra.filter((g) => g.name.trim() || g.email.trim());
+  const count = picked.length + filled.length;
 
   if (!canRun) {
     return names.length ? (
@@ -441,12 +446,25 @@ function AttendanceCard({ slug, number, canRun, members, attended, rsvps }: Prop
     return (
       <section className="card p-5" aria-labelledby="came">
         <h2 id="came" className="text-subheading">Who came</h2>
-        <SavedFacts className="mt-3" onEdit={() => { setPicked(attended); setEditing(true); }}>
+        <SavedFacts
+          className="mt-3"
+          onEdit={() => {
+            setPicked(attended);
+            setExtra(guests.map((g) => ({ name: g.name, email: g.email ?? "" })));
+            setEditing(true);
+          }}
+        >
           <Fact label={`${names.length} came`} wide>{names.join(", ")}</Fact>
+          {guests.length > 0 && (
+            <Fact label="Not in the club here yet" wide>
+              {guests.map((g) => (g.email ? `${g.name} (${g.email})` : g.name)).join(", ")}
+            </Fact>
+          )}
         </SavedFacts>
       </section>
     );
   }
+  const setRow = (i: number, patch: Partial<{ name: string; email: string }>) => setExtra((xs) => xs.map((x, j) => (j === i ? { ...x, ...patch } : x)));
   return (
     <section className="card p-5" aria-labelledby="came">
       <h2 id="came" className="text-subheading">Who came</h2>
@@ -466,10 +484,43 @@ function AttendanceCard({ slug, number, canRun, members, attended, rsvps }: Prop
           </li>
         ))}
       </ul>
+      <div className="mt-5">
+        <p className="font-semibold">Someone who came isn&rsquo;t a member yet?</p>
+        <p className="help">Add their name. With their email, this meeting counts for them as soon as they join the club.</p>
+        {extra.length > 0 && (
+          <ul className="mt-3 space-y-3">
+            {extra.map((g, i) => (
+              <li key={i} className="grid gap-2 sm:grid-cols-[1fr_1fr_auto] sm:items-end">
+                <div>
+                  <label htmlFor={`gn${i}`} className="label">Name</label>
+                  <input id={`gn${i}`} value={g.name} onChange={(e) => setRow(i, { name: e.target.value })} className="field" maxLength={80} autoComplete="off" />
+                </div>
+                <div>
+                  <label htmlFor={`ge${i}`} className="label">
+                    Email <span className="font-normal text-fg-muted">(optional)</span>
+                  </label>
+                  <input id={`ge${i}`} type="email" value={g.email} onChange={(e) => setRow(i, { email: e.target.value })} className="field" maxLength={254} autoComplete="off" />
+                </div>
+                <button type="button" onClick={() => setExtra((xs) => xs.filter((_, j) => j !== i))} className="btn-quiet min-h-11">
+                  Remove
+                </button>
+              </li>
+            ))}
+          </ul>
+        )}
+        <button type="button" onClick={() => setExtra((xs) => [...xs, { name: "", email: "" }])} className="btn-secondary mt-3">
+          Add someone
+        </button>
+      </div>
       {error && <p role="alert" className="mt-2 font-semibold">{error}</p>}
       <div className="mt-4 flex flex-wrap items-center gap-3">
-        <button type="button" disabled={pending} onClick={() => run(() => saveAttendance(slug, number, picked), () => setEditing(false))} className="btn-primary">
-          {pending ? "Saving…" : `Save (${picked.length} came)`}
+        <button
+          type="button"
+          disabled={pending}
+          onClick={() => run(() => saveAttendance(slug, number, picked, filled.map((g) => ({ name: g.name, email: g.email || null }))), () => setEditing(false))}
+          className="btn-primary"
+        >
+          {pending ? "Saving…" : `Save (${count} came)`}
         </button>
         {marked && <button type="button" disabled={pending} onClick={() => setEditing(false)} className="btn-secondary">Cancel</button>}
       </div>

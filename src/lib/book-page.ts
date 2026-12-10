@@ -6,6 +6,7 @@ import { MARATHONS } from "@/lib/marathons";
 import { publicReviewsFor } from "@/lib/meetings";
 import { getChapters } from "@/lib/db";
 import { enrichmentFor } from "@/lib/book-enrichment";
+import { amazonPage } from "@/lib/store-links";
 import {
   type Book,
   campsFor,
@@ -95,7 +96,8 @@ export function copiesFor(b: Book, gutenbergUrl?: string) {
     free.push({ label: "LibriVox", href: `https://librivox.org/search?q=${encodeURIComponent(b.t)}&search_form=advanced`, note: "Free audiobook read by volunteers" });
   }
   const library = { label: "Find it in a library", href: `https://search.worldcat.org/search?q=${q}`, note: "WorldCat shows libraries near you" };
-  const buy = b.amz ? { label: "Buy a copy", href: b.amz, note: "Plain link, no affiliate code" } : null;
+  const amazon = amazonPage(b) ?? b.amz ?? null;
+  const buy = amazon ? { label: "Buy a copy", href: amazon, note: "Plain link, no affiliate code" } : null;
   return { free, library, buy };
 }
 

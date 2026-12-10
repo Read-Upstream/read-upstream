@@ -4,7 +4,7 @@ import type { Metadata } from "next";
 import { chapterPrivate, getChapter } from "@/lib/db";
 import { videoLabel } from "@/lib/where";
 import { currentPerson, membersOf, roleIn } from "@/lib/members";
-import { attendanceFor, detailsFor, headCount, mapsUrl, meetingAddress, myRsvps, publicReviewsFor, questionsFor, reviewsFor, rsvpsFor } from "@/lib/meetings";
+import { attendanceFor, detailsFor, guestsFor, headCount, mapsUrl, meetingAddress, myRsvps, publicReviewsFor, questionsFor, reviewsFor, rsvpsFor } from "@/lib/meetings";
 import { isKidsClub, publicClub } from "@/lib/clubs";
 import { isUndated, todayISO } from "@/lib/dates";
 import { MeetingRecord, MeetingWhen } from "@/components/MeetingCard";
@@ -48,7 +48,7 @@ export default async function MeetingPage({ params }: PageProps<"/c/[slug]/m/[nu
   const member =
     me && role
       ? await (async () => {
-          const [rsvps, questions, members, attended, reviews, priv, own] = await Promise.all([
+          const [rsvps, questions, members, attended, reviews, priv, own, guests] = await Promise.all([
             rsvpsFor(m.id),
             questionsFor(m.id),
             membersOf(c.id),
@@ -56,6 +56,7 @@ export default async function MeetingPage({ params }: PageProps<"/c/[slug]/m/[nu
             reviewsFor(m.id),
             chapterPrivate(slug),
             meetingAddress(m.id),
+            guestsFor(m.id),
           ]);
           const canRun = role === "organizer" || details.host_id === me.id;
           return {
@@ -63,6 +64,8 @@ export default async function MeetingPage({ params }: PageProps<"/c/[slug]/m/[nu
             questions: canRun ? questions : questions.filter((q) => !q.hidden || q.by_id === me.id),
             members: members.map((x) => ({ id: x.id, name: x.name })),
             attended,
+            // Emails are for whoever runs the meeting; members see names only.
+            guests: canRun ? guests : guests.map((g) => ({ name: g.name, email: null })),
             reviews,
             canRun,
             clubAddress: priv?.address ?? "",
@@ -152,6 +155,7 @@ export default async function MeetingPage({ params }: PageProps<"/c/[slug]/m/[nu
           past={past}
           started={past || isToday}
           attended={member.attended}
+          guests={member.guests}
           reviews={member.reviews}
           myId={me.id}
           myName={me.name}

@@ -251,6 +251,69 @@ export async function setAttendance(meetingId: string, personIds: string[]) {
   });
 }
 
+// ---------- People who came but aren't members yet ----------
+
+/** Someone who came to a meeting before they joined the club (0039). The email lets it count for them once they join. */
+export type Guest = { name: string; email: string | null };
+
+export async function guestsFor(meetingId: string): Promise<Guest[]> {
+  const db = serviceClient();
+  if (db) {
+    const rows = must(await db.from("meeting_guests").select("name, email").eq("meeting_id", meetingId).order("created_at")) as Guest[];
+    return rows.map((r) => ({ name: r.name, email: r.email ?? null }));
+  }
+  return ((await loadLocal()).meeting_guests ?? []).filter((g) => g.meeting_id === meetingId).map((g) => ({ name: g.name, email: g.email }));
+}
+
+/** Replace the not-yet-members who came to a meeting. */
+export async function setGuests(meetingId: string, guests: Guest[]) {
+  const db = serviceClient();
+  if (db) {
+    must(await db.from("meeting_guests").delete().eq("meeting_id", meetingId));
+    if (guests.length) must(await db.from("meeting_guests").insert(guests.map((g) => ({ meeting_id: meetingId, name: g.name, email: g.email }))));
+    return;
+  }
+  await mutate((l) => {
+    const now = new Date().toISOString();
+    l.meeting_guests = (l.meeting_guests ?? []).filter((g) => g.meeting_id !== meetingId);
+    l.meeting_guests.push(...guests.map((g) => ({ id: randomUUID(), meeting_id: meetingId, name: g.name, email: g.email, created_at: now })));
+  });
+}
+
+/**
+ * When someone joins a club, any of its meetings they were marked at as a guest (by their email) become
+ * attended meetings of theirs. Returns the meeting ids claimed.
+ */
+export async function claimGuestSpots(chapterId: string, personId: string, email: string): Promise<string[]> {
+  const e = email.trim().toLowerCase();
+  if (!e) return [];
+  const db = serviceClient();
+  if (db) {
+    const meetings = must(await db.from("meetings").select("id").eq("chapter_id", chapterId)) as { id: string }[];
+    if (!meetings.length) return [];
+    const rows = must(
+      await db.from("meeting_guests").select("id, meeting_id").in("meeting_id", meetings.map((m) => m.id)).ilike("email", e),
+    ) as { id: string; meeting_id: string }[];
+    if (!rows.length) return [];
+    const ids = Array.from(new Set(rows.map((r) => r.meeting_id)));
+    must(await db.from("attendance").upsert(ids.map((meeting_id) => ({ meeting_id, person_id: personId })), { onConflict: "meeting_id,person_id" }));
+    must(await db.from("meeting_guests").delete().in("id", rows.map((r) => r.id)));
+    return ids;
+  }
+  let ids: string[] = [];
+  await mutate((l) => {
+    const mine = new Set(l.meetings.filter((m) => m.chapter_id === chapterId).map((m) => m.id));
+    const hits = (l.meeting_guests ?? []).filter((g) => mine.has(g.meeting_id) && g.email?.toLowerCase() === e);
+    ids = Array.from(new Set(hits.map((g) => g.meeting_id)));
+    l.meeting_guests = (l.meeting_guests ?? []).filter((g) => !hits.includes(g));
+    l.attendance ??= [];
+    const now = new Date().toISOString();
+    for (const id of ids)
+      if (!l.attendance.some((a) => a.meeting_id === id && a.person_id === personId)) l.attendance.push({ meeting_id: id, person_id: personId, marked_at: now });
+  });
+  return ids;
+}
+
 // ---------- Member reviews ----------
 
 /** Who sees a member's take: their club only, everyone with their name, or everyone without it. */

@@ -16,6 +16,7 @@ import type { Audience } from "@/lib/types";
 import { AudienceIcon } from "@/components/ClubIcons";
 import { EventRow } from "./EventRow";
 import { ShareReview } from "./ShareReview";
+import { storeLinksForTitle } from "@/lib/store-links";
 import { HomeScreenSteps } from "@/components/HomeScreenSteps";
 import { getChapter } from "@/lib/db";
 import { detailsFor, historyOf, myRsvps, type Answer } from "@/lib/meetings";
@@ -218,10 +219,16 @@ export default async function Me() {
                   </span>
                   {h.stars ? <Stars value={h.stars} size={14} /> : h.finished === false ? <span className="text-xs text-fg-muted">Didn&rsquo;t finish</span> : null}
                 </Link>
+                {!h.attended && roles.get(club.slug) === "organizer" && (
+                  <p className="mt-1 pl-14 text-sm text-fg-muted">
+                    Were you there?{" "}
+                    <Link href={`/c/${club.slug}/m/${m.number}#came`} className="link">Mark who came</Link> and it counts as a meeting attended.
+                  </p>
+                )}
                 {(h.review || h.stars) && m.book_title && (
                   <div className="mt-2 space-y-1 pl-14">
                     {h.review && <p className="max-w-reading text-fg">&ldquo;{h.review}&rdquo;</p>}
-                    <ShareReview title={m.book_title} author={m.book_author} review={h.review} stars={h.stars} />
+                    <ShareReview links={storeLinksForTitle(m.book_title, m.book_author)} review={h.review} stars={h.stars} />
                   </div>
                 )}
               </li>
