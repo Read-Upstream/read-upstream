@@ -27,8 +27,8 @@ import { FeatureCallouts, type Callout } from "@/components/FeatureCallouts";
 import { AudienceIcon, PinIcon, RecordIcon, ShelfIcon } from "@/components/ClubIcons";
 import { homepageClubs } from "@/lib/db";
 import { todayISO } from "@/lib/dates";
-import { coverFromId, coverFromIsbn, cachedCover } from "@/lib/covers";
-import { bookByTitle, bookHref, titleKey } from "@/lib/books";
+import { catalogCover, cachedCover } from "@/lib/covers";
+import { bookByTitle, bookCover, bookHref, titleKey } from "@/lib/books";
 import { clubCatalog, type ClubBook } from "@/lib/club-books";
 import { UsMap, projectUS, type MapDot, type MapPin } from "@/components/UsMap";
 import { listedMarathonEvents, pendingLabel } from "@/lib/marathon-events";
@@ -45,7 +45,7 @@ import booksData from "@/data/books.json";
 /** Built ahead and served from Vercel's cache, refreshed at most once a minute, so a click lands at once. Club edits call revalidatePath("/"). */
 export const revalidate = 60;
 
-type B = { t: string; a: string; c?: number; isbn?: string; l: string[]; k?: boolean; topic?: string };
+type B = { id: number; t: string; a: string; c?: number; isbn?: string; l: string[]; k?: boolean; topic?: string };
 type L = { id: string; name: string; by: string; audience: string; url?: string | null };
 
 const START_LABEL = "Start a book club with your community";
@@ -289,7 +289,7 @@ function BookRow({ label, by, books, center, note }: { label: string; by?: strin
           drift
           books={books.map((b) => {
             const hit = bookByTitle(b.t);
-            return { t: b.t, a: b.a, src: coverFromId(b.c) ?? coverFromIsbn(b.isbn), note: note(b), href: hit ? bookHref(hit) : undefined };
+            return { t: b.t, a: b.a, src: catalogCover(b), note: note(b), href: hit ? bookHref(hit) : undefined };
           })}
         />
       </div>
@@ -454,7 +454,7 @@ export default async function Home() {
             label={`Quotes from ${BOOK.title}`}
             cover={
               <a href={BOOK.url} aria-label={`${BOOK.title} by ${BOOK.author}`}>
-                <Cover src={BOOK.cover} title={BOOK.title} author={BOOK.author} className="w-28 text-[12px] shadow-md sm:w-36" />
+                <Cover src={bookCover(BOOK.title, BOOK.cover)} title={BOOK.title} author={BOOK.author} className="w-28 text-[12px] shadow-md sm:w-36" />
               </a>
             }
             slides={[

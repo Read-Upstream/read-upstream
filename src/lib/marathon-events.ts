@@ -6,7 +6,7 @@ import { hashKey, keyMatches, serviceClient } from "./db";
 import { currentPerson } from "./members";
 import { MARATHONS, type Marathon } from "./marathons";
 import { bookByTitle, coverFor } from "./books";
-import { cachedCover } from "./covers";
+import { cachedCover, foundCover } from "./covers";
 import type { Answer, EventDetails, Visibility, Where, EventPrivate, Help, PublicEvent, Response } from "./marathon-event-types";
 
 /**
@@ -410,10 +410,14 @@ export async function marathonsOrganizedBy(personId: string): Promise<MyMarathon
     .sort((a, b) => (a.finalDate ?? [...a.dates].sort()[0] ?? "9999").localeCompare(b.finalDate ?? [...b.dates].sort()[0] ?? "9999"));
 }
 
-/** A read-a-thon book's cover: the book catalog, else Open Library (cached a month); scripture gets a typographic cover (null). */
-export async function marathonCover(m: Pick<Marathon, "title" | "tradition" | "shelf">) {
+/** A read-a-thon book's cover: its own found cover (scripture art included), else the catalog book's
+ *  (newest edition), else Open Library then Google Books (cached a month). */
+export async function marathonCover(m: Pick<Marathon, "id" | "title" | "tradition" | "shelf">) {
+  const found = foundCover(`m:${m.id}`);
+  if (found) return found.u;
   const b = bookByTitle(m.title);
-  if (b?.c) return coverFor(b);
+  const known = b ? coverFor(b) : null;
+  if (known) return known;
   if (m.shelf === "Scripture") return null;
   return cachedCover(m.title, m.tradition);
 }

@@ -2,11 +2,11 @@
 
 import { useEffect, useMemo, useState } from "react";
 import { Cover } from "./Cover";
-import { coverFromId, coverFromIsbn } from "@/lib/covers";
+import { catalogCover } from "@/lib/covers";
 import booksData from "@/data/books.json";
 import { fold, matchScore, sameBookKey, type FoundBook } from "@/lib/book-search";
 
-type B = { t: string; a: string; y?: number; c?: number; isbn?: string; l: string[]; k?: boolean };
+type B = { id: number; t: string; a: string; y?: number; c?: number; isbn?: string; l: string[]; k?: boolean };
 type L = { id: string; audience: string };
 /** `cover` is only for showing the choice here; the server finds the cover it keeps. */
 export type PickedBook = { title: string; author: string; cover?: string };
@@ -18,7 +18,7 @@ const kidsCount = (b: B) => b.l.filter((id) => aud.get(id) === "kids").length;
 const adultCount = (b: B) => b.l.filter((id) => aud.get(id) === "adult").length;
 const isKidsBook = (b: B) => b.k === true || (b.k !== false && kidsCount(b) > adultCount(b));
 const catalogKeys = new Set(books.map((b) => sameBookKey(b.t, b.a)));
-const coverOf = (b: B, size: "S" | "M" = "M") => coverFromId(b.c, size) ?? coverFromIsbn(b.isbn, size);
+const coverOf = (b: B, size: "S" | "M" = "M") => catalogCover(b, size);
 
 /** Books beyond the catalog for a query, after a pause in typing; [] while waiting or if the search fails. */
 function useBeyondCatalog(q: string) {

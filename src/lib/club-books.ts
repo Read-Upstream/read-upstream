@@ -12,7 +12,7 @@ import "server-only";
  * title never becomes a page (Jordan, 10 Dec).
  */
 import { cache } from "react";
-import { BOOKS, bookByTitle, slugify, titleKey, type Book } from "@/lib/books";
+import { BOOKS, bookByTitle, bookCover, slugify, titleKey, type Book } from "@/lib/books";
 import { CLUB_READS } from "@/data/club-reads";
 import { loadLocal, serviceClient, trustedChapters } from "@/lib/db";
 import { clubFacts, genreFromSubjects, type Facts } from "@/lib/catalog-facts";
@@ -89,7 +89,7 @@ export const clubCatalog = cache(async (): Promise<{ listed: Set<number>; added:
   for (const { chapter: c, approved } of chapters)
     for (const m of c.meetings)
       if (m.book_title) seen.push({ t: m.book_title, a: m.book_author ?? "", cover: m.book_cover_url, club: c.id, date: m.date, vouched: approved });
-  for (const r of CLUB_READS) seen.push({ t: r.t, a: r.a, cover: r.cover ?? null, club: r.club, date: `${r.year}-01-01`, vouched: true });
+  for (const r of CLUB_READS) seen.push({ t: r.t, a: r.a, cover: bookCover(r.t, r.cover), club: r.club, date: `${r.year}-01-01`, vouched: true });
   for (const p of await proposalTitles().catch(() => [])) if (vouched.has(p.club)) seen.push({ ...p, vouched: vouched.get(p.club) });
 
   const listed = new Set<number>();

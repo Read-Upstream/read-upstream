@@ -3,7 +3,7 @@
  * Everything here is computed from src/data/books.json, so every book on any list gets a page.
  */
 import data from "@/data/books.json";
-import { coverFromId, coverFromIsbn } from "@/lib/covers";
+import { catalogCover, coverFromId, coverFromIsbn, foundCover } from "@/lib/covers";
 
 export type BookList = { id: string; name: string; by: string; url: string | null; audience: string; note?: string };
 export type BookRow = {
@@ -109,8 +109,20 @@ export function bookHref(b: Pick<Book, "slug">) {
   return `/books/${b.slug}`;
 }
 
-export function coverFor(b: BookRow, size: "S" | "M" | "L" = "M") {
-  return coverFromId(b.c, size) ?? coverFromIsbn(b.isbn, size);
+/** The catalog's cover, else one the `book-covers` run found (Open Library, Google Books, ... a theme picture), else by ISBN. */
+export function coverFor(b: Pick<BookRow, "id" | "c" | "isbn">, size: "S" | "M" | "L" = "M") {
+  return catalogCover(b, size);
+}
+
+/**
+ * The one cover for a book wherever it shows: a club meeting, a proposal, a list or its page. If the title is in the
+ * catalog, its catalog cover wins over a cover stored with the meeting, so the same book never shows two different
+ * covers (or a cover in one place and none in another). Then the stored cover, then the catalog's ISBN cover.
+ */
+export function bookCover(title: string | null | undefined, stored?: string | null) {
+  const b = bookByTitle(title);
+  const found = b ? foundCover(b.id) : null;
+  return found?.u ?? (b && coverFromId(b.c)) ?? stored ?? (b ? coverFromIsbn(b.isbn) : null) ?? null;
 }
 
 export function yearLabel(y: number | null | undefined) {
