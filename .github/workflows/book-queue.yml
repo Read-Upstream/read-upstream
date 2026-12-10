@@ -1,0 +1,48 @@
+name: book-queue
+# Keeps the "Book pages to prepare" issue up to date from readupstream.org/api/book-queue: every book a club here
+# proposed, scheduled or read, then the rest of the catalog, with what each page still needs
+# (ops/BOOK_PAGE_CHECKLIST.md). Runs every morning, and by hand (Actions > book-queue > Run workflow).
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: "17 12 * * *" # 5:17 AM Mountain
+permissions:
+  issues: write
+concurrency:
+  group: book-queue
+  cancel-in-progress: true
+jobs:
+  queue:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/github-script@v7
+        with:
+          script: |
+            const res = await fetch("https://readupstream.org/api/book-queue?limit=100");
+            if (!res.ok) throw new Error(`book-queue ${res.status}`);
+            const q = await res.json();
+            const short = { summary: "summary", guide: "guide", cover: "cover", facts: "facts", store: "store link", source: "source" };
+            const count = (b) => (b.clubs ? `added by ${b.clubs} club${b.clubs > 1 ? "s" : ""}` : `on ${b.lists} list${b.lists === 1 ? "" : "s"}`);
+            const row = (b) => `- [ ] [${b.title}](${b.url})${b.author ? ` by ${b.author}` : ""} (${count(b)}): needs ${b.missing.map((m) => short[m] ?? m).join(", ")}`;
+            const mt = new Date(q.generated).toLocaleString("en-US", { timeZone: "America/Denver", dateStyle: "medium", timeStyle: "short" });
+            const body = [
+              `Every book proposed or added on Read Upstream, with what its page still needs. Prepared with [the book page checklist](https://github.com/${context.repo.owner}/${context.repo.repo}/blob/main/ops/BOOK_PAGE_CHECKLIST.md). This list rewrites itself every morning, so a book drops off once its page is complete.`,
+              "",
+              `Updated ${mt} Mountain. ${q.done} pages complete, ${q.total.clubs} club books and ${q.total.catalog} catalog books still to prepare.`,
+              "",
+              `## Books clubs proposed or read (${q.total.clubs})`,
+              "",
+              ...(q.clubs.length ? q.clubs.map(row) : ["Nothing waiting."]),
+              "",
+              `## The rest of the catalog, most-listed first (top ${q.catalog.length} of ${q.total.catalog})`,
+              "",
+              ...q.catalog.map((b) => row(b)),
+            ].join("\n").slice(0, 65000);
+            const title = "Book pages to prepare";
+            const { data: found } = await github.rest.issues.listForRepo({ ...context.repo, state: "open", labels: "book-queue", per_page: 5 });
+            if (found.length) await github.rest.issues.update({ ...context.repo, issue_number: found[0].number, title, body });
+            else {
+              await github.rest.issues.createLabel({ ...context.repo, name: "book-queue", color: "2f6f4f", description: "Book pages waiting to be prepared" }).catch(() => {});
+              await github.rest.issues.create({ ...context.repo, title, body, labels: ["book-queue"] });
+            }
