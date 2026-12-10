@@ -1,6 +1,7 @@
 import { sendDueReminders } from "@/lib/reminders";
 import { sendDueAutoEmails } from "@/lib/club-email";
 import { refreshClubBookLookups } from "@/lib/club-books";
+import { dailyConnections } from "@/lib/connections";
 
 export const dynamic = "force-dynamic";
 export const maxDuration = 60;
@@ -21,7 +22,12 @@ export async function GET(req: Request) {
       console.error("book lookups", e);
       return { looked: 0 };
     });
-    return Response.json({ ...reminders, auto, books });
+    // Connected apps: upcoming meetings, then retries of anything that didn't go through.
+    const connections = await dailyConnections().catch((e) => {
+      console.error("connections", e);
+      return { status: "error" };
+    });
+    return Response.json({ ...reminders, auto, books, connections });
   } catch (e) {
     console.error("reminders", e);
     return Response.json({ status: "error" }, { status: 500 });

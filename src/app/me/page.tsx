@@ -20,6 +20,7 @@ import { formatDate, todayISO } from "@/lib/dates";
 import { Cover } from "@/components/Cover";
 import { marathonsOrganizedBy } from "@/lib/marathon-events";
 import { dateLabel } from "@/lib/marathon-event-types";
+import { appConfig, getConnection } from "@/lib/connections";
 
 const ANSWER: Record<Answer, string> = { yes: "You're coming", maybe: "You said maybe", no: "You can't make it" };
 
@@ -50,6 +51,8 @@ export default async function Me() {
     .sort((a, b) => b.m.date.localeCompare(a.m.date));
   const cameCount = read.filter((x) => x.h.attended).length;
   const finishedCount = read.filter((x) => x.h.finished).length;
+  const app = appConfig();
+  const linked = app ? await getConnection(me.id, app.id) : null;
   const upcoming = nexts.filter((x) => x.m).sort((a, b) => a.m!.date.localeCompare(b.m!.date));
 
   return (
@@ -186,6 +189,20 @@ export default async function Me() {
           <RemindersToggle initial={reminders} />
           <ClubEmailsToggle initial={clubEmails} />
         </div>
+      )}
+
+      {app && (
+        <Link href="/me/connections" className="card mt-10 block p-5 no-underline hover:border-fg">
+          <span className="eyebrow block">Connected apps</span>
+          <span className="serif mt-1 block text-subheading leading-tight text-fg">{app.name}</span>
+          <span className="mt-1 block text-sm text-fg-muted">
+            {linked?.status === "active"
+              ? `Connected. Your reading is sent to ${app.name}.`
+              : linked
+                ? "Needs reconnecting."
+                : `Send your clubs, books and meetings to ${app.name}.`}
+          </span>
+        </Link>
       )}
 
       <div className="mt-10">

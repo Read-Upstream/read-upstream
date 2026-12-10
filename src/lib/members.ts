@@ -2,6 +2,7 @@ import "server-only";
 import { cookies } from "next/headers";
 import { createHash, randomBytes, randomUUID, scryptSync, timingSafeEqual } from "crypto";
 import { freshAuthClient, loadLocal, mutate, serviceClient, type LocalDB } from "./db";
+import { trackMembership } from "./connections";
 
 /**
  * Member accounts. Passwords are checked by Supabase Auth in production (a local
@@ -168,25 +169,27 @@ export async function addMember(chapterId: string, personId: string, role: Role)
   const db = serviceClient();
   if (db) {
     must(await db.from("memberships").upsert({ chapter_id: chapterId, person_id: personId, role }, { onConflict: "chapter_id,person_id" }));
-    return;
+  } else {
+    await mutate((l) => {
+      l.memberships ??= [];
+      const m = l.memberships.find((x) => x.chapter_id === chapterId && x.person_id === personId);
+      if (m) m.role = role;
+      else l.memberships.push({ chapter_id: chapterId, person_id: personId, role, joined_at: new Date().toISOString() });
+    });
   }
-  await mutate((l) => {
-    l.memberships ??= [];
-    const m = l.memberships.find((x) => x.chapter_id === chapterId && x.person_id === personId);
-    if (m) m.role = role;
-    else l.memberships.push({ chapter_id: chapterId, person_id: personId, role, joined_at: new Date().toISOString() });
-  });
+  await trackMembership(personId, chapterId, { role });
 }
 
 export async function removeMember(chapterId: string, personId: string) {
   const db = serviceClient();
   if (db) {
     must(await db.from("memberships").delete().eq("chapter_id", chapterId).eq("person_id", personId));
-    return;
+  } else {
+    await mutate((l) => {
+      l.memberships = (l.memberships ?? []).filter((m) => !(m.chapter_id === chapterId && m.person_id === personId));
+    });
   }
-  await mutate((l) => {
-    l.memberships = (l.memberships ?? []).filter((m) => !(m.chapter_id === chapterId && m.person_id === personId));
-  });
+  await trackMembership(personId, chapterId, "left");
 }
 
 export async function membersOf(chapterId: string): Promise<Member[]> {
