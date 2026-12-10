@@ -15,7 +15,6 @@ export function Header() {
         <nav className="flex items-center gap-4 text-sm font-semibold whitespace-nowrap">
           <Link href="/lists" className="text-fg hover:underline">Book lists</Link>
           <Link href="/marathons" className="hidden text-fg hover:underline sm:inline">Marathons</Link>
-          <Link href="/about" className="hidden text-fg hover:underline sm:inline">About</Link>
           <AccountLink />
           <ThemeToggle />
         </nav>

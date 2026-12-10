@@ -82,8 +82,8 @@ export async function sendDueReminders(): Promise<{ status: "off" | "ok"; meetin
         const r = await sendEmail({
           to: p.email,
           subject: `${c.name}: ${m.book_title ?? "next meeting"}, ${formatDate(m.date, { year: false })}`,
-          text: `${lines.join("\n\n")}\n\nRSVP and add questions: ${url}\n\nTurn off reminder emails on My clubs: ${SITE.url}/me`,
-          html: simpleHtml(lines, { label: "RSVP and add questions", url }, `You get this because you're in ${c.name} on Read Upstream. Turn off reminder emails on My clubs: ${SITE.url}/me`),
+          text: `${lines.join("\n\n")}\n\nRSVP and add questions: ${url}\n\nTurn off reminder emails on My Events: ${SITE.url}/me`,
+          html: simpleHtml(lines, { label: "RSVP and add questions", url }, `You get this because you're in ${c.name} on Read Upstream. Turn off reminder emails on My Events: ${SITE.url}/me`),
         });
         if (r === "sent") {
           sent++;

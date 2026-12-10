@@ -55,3 +55,8 @@ Newest first. One line per change that visitors can see, plus setup milestones.
 - /c/[slug]/dashboard (organizers only: signed-in organizer or organizer link): next meeting with RSVPs and who hasn't answered, 5 key numbers, attendance chart with 6-meeting average, books per year, reading by type against the club's target mix (from category tags), highest rated and fewest finished, members table (last 12, streak, reviews, drifting members), book picking, growth and email sign-ups. Code: src/lib/dashboard.ts.
 - Linked from My book clubs (organizer rows) and the organizer tools header.
 - New clubs (fewer than 4 past meetings) get a getting-started dashboard instead: 8-step checklist linking to where each step is done, who's in with the invite link and latest sign-ups, a first-meetings table, and early signs (RSVPs, people coming back, attendance, book picked ahead) with tips.
+
+## 2026-12-10 My Events and header
+- Header: About moved to footer only; signed out shows Sign up (sm+) and Sign in, signed in shows My Events and Sign out (sm+).
+- /me is now "My Events": book clubs (organizers get Dashboard and Organizer tools links) and reading marathons you organize (Edit, Replies and headcount, Invite page).
+- Migration 0028: marathon_events.organizer_id. Set when a signed-in person creates a marathon or opens its organizer link; that account can then open the organizer page without the key.
