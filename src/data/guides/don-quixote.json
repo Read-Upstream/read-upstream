@@ -1,0 +1,88 @@
+{
+ "slug": "don-quixote",
+ "version": "0.1.0",
+ "updated": "2026-12-10",
+ "summary": "A country gentleman in La Mancha reads so many chivalry romances that he decides to become a knight-errant, renames himself Don Quixote, takes a farmer named Sancho Panza as his squire and rides out to right wrongs, attacking windmills he believes are giants. Part Two, published ten years later, finds them famous from Part One.",
+ "whyNow": "Often called the first modern novel, it is funnier than people expect and kinder too. It asks what happens when someone insists on living by ideals the world finds ridiculous, and whether he or the world is mad. A club can read Part One alone and still have plenty to talk about.",
+ "setting": {
+  "place": "La Mancha and the roads of Spain",
+  "time": "Early 1600s"
+ },
+ "themes": [
+  "Idealism",
+  "Madness and sanity",
+  "Friendship",
+  "Fiction and reality",
+  "Honor"
+ ],
+ "kids": {
+  "ages": "Alone from 15",
+  "short": "15 and up",
+  "mode": "For adults and keen teens; the first half works as a club read on its own.",
+  "notes": [
+   "Lots of slapstick violence; the knight and squire are beaten often.",
+   "In Part Two, a duke and duchess play cruel practical jokes on them."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "Which adventure made you laugh hardest?",
+    "Did you end up on Don Quixote's side or the world's?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "Is Don Quixote mad, or the only person who takes goodness seriously?",
+    "How does Sancho change by living with him, and how does Don Quixote change by living with Sancho?",
+    "In Part Two the characters have read Part One. What is Cervantes doing with that?",
+    "Why does Don Quixote give up his dream at the end, and is it a victory or a defeat?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "What ideal do you hold that other people find a little ridiculous?",
+    "Who is the Sancho in your life, keeping your feet on the ground?",
+    "What books shaped how you saw the world when you were young?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Why has this book lasted four hundred years?"
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "Don Quixote (editions)",
+   "url": "https://openlibrary.org/works/OL503666W",
+   "by": "Open Library"
+  },
+  {
+   "label": "Don Quixote (facts)",
+   "url": "https://www.wikidata.org/wiki/Q480",
+   "by": "Wikidata"
+  }
+ ],
+ "sources": [
+  {
+   "label": "Don Quixote, ebook #996",
+   "url": "https://www.gutenberg.org/ebooks/996",
+   "by": "Project Gutenberg"
+  }
+ ],
+ "credits": [
+  "Drafted with AI for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-10",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}

@@ -1,0 +1,90 @@
+{
+ "slug": "the-catcher-in-the-rye",
+ "version": "0.1.0",
+ "updated": "2026-12-10",
+ "summary": "Sixteen-year-old Holden Caulfield has been expelled from another prep school. Instead of going home, he spends three days wandering New York City before Christmas, calling everyone a phony and trying to connect with someone, anyone, while grief over his dead brother sits underneath everything.",
+ "whyNow": "Teenagers either love Holden or can't stand him, and the same is true of their parents, which makes it an ideal book for both to read and argue about. Under the attitude is one of the truest portraits of adolescent grief and loneliness.",
+ "setting": {
+  "place": "Pencey Prep in Pennsylvania and New York City",
+  "time": "A few days before Christmas, late 1940s"
+ },
+ "themes": [
+  "Adolescence",
+  "Grief",
+  "Loneliness",
+  "Authenticity",
+  "Innocence"
+ ],
+ "kids": {
+  "ages": "Alone from 14",
+  "short": "14 and up",
+  "mode": "Good for a parent and teen to read separately and compare notes.",
+  "notes": [
+   "Holden hires a prostitute (nothing happens) and is beaten by her pimp.",
+   "Heavy swearing, drinking and smoking.",
+   "An adult teacher touches Holden's head while he sleeps, which frightens him.",
+   "Holden's mental health is fragile; he narrates from a place where he is being treated."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "Did you like Holden? Did that change by the end?",
+    "Who is the one person Holden is never cynical about?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "Holden wants to be the catcher in the rye, saving kids before they fall. What does he want to save them from?",
+    "Everyone is a phony to Holden. Is he one too?",
+    "How does Allie's death explain Holden?",
+    "Why is the carousel scene with Phoebe so moving?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "What did you think of adults when you were sixteen? What do your teens think of you?",
+    "How do you know when a teen's mood is more than a mood?",
+    "Who was your Phoebe, the person who could reach you when nobody else could?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Would you give this book to your sixteen-year-old?"
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "The Catcher in the Rye (editions)",
+   "url": "https://openlibrary.org/works/OL3335245W",
+   "by": "Open Library"
+  },
+  {
+   "label": "The Catcher in the Rye (facts)",
+   "url": "https://www.wikidata.org/wiki/Q183883",
+   "by": "Wikidata"
+  }
+ ],
+ "sources": [
+  {
+   "label": "The catcher in the rye /",
+   "url": "https://babel.hathitrust.org/cgi/pt?id=mdp.39015066049530",
+   "by": "HathiTrust"
+  }
+ ],
+ "credits": [
+  "Drafted with AI for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-10",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}

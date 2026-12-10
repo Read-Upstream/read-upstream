@@ -1,0 +1,92 @@
+{
+ "slug": "charlottes-web",
+ "version": "0.1.0",
+ "updated": "2026-12-10",
+ "summary": "Wilbur, a runt pig saved from the axe by a farm girl named Fern, is sold to her uncle's barn and learns he is being fattened for Christmas. A gray spider named Charlotte decides to save him the only way she can: by writing words about him in her web.",
+ "whyNow": "It is the best book there is for talking with children about friendship and death in the same breath. It is also short, funny and beautifully written, and adults who loved it once usually find it hits harder now.",
+ "setting": {
+  "place": "The Zuckerman farm and the county fair, rural Maine (unnamed)",
+  "time": "One year, from spring to the following spring, about 1950"
+ },
+ "themes": [
+  "Friendship",
+  "Death and grief",
+  "Loyalty",
+  "Growing up",
+  "Words",
+  "Rural life"
+ ],
+ "kids": {
+  "ages": "Read aloud from 5, alone from 8",
+  "short": "5 and up",
+  "mode": "A family read-aloud, one chapter a night.",
+  "notes": [
+   "Charlotte dies near the end. Many children cry; worth knowing before you read it aloud.",
+   "The book is plain about pigs being raised for meat."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "Who was your favorite animal in the barn?",
+    "When did you first realize what was going to happen to Charlotte?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "Why does Charlotte help Wilbur? What does she get from the friendship?",
+    "The words in the web work because people believe what they read. What is the book saying about the humans who see a miracle in the pig and not the spider?",
+    "Fern starts out in the barn and ends at the fair looking for Henry Fussy. Is her growing up a loss, a gain, or both?",
+    "How does the book make Charlotte's death bearable?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "How do you talk with your kids about death? Did this book help or would it?",
+    "Who has been a Charlotte for you, and who have you been one for?",
+    "What words would you want written about you in a web?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Is this a sad book or a happy one?"
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "Charlotte’s Web (editions)",
+   "url": "https://openlibrary.org/works/OL483391W",
+   "by": "Open Library"
+  },
+  {
+   "label": "Charlotte’s Web (facts)",
+   "url": "https://www.wikidata.org/wiki/Q45735",
+   "by": "Wikidata"
+  }
+ ],
+ "sources": [
+  {
+   "label": "Charlotte's web /",
+   "url": "https://babel.hathitrust.org/cgi/pt?id=mdp.39015005106094",
+   "by": "HathiTrust"
+  }
+ ],
+ "credits": [
+  "Drafted with AI for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-10",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ],
+ "awards": [
+  "Newbery Honor, 1953"
+ ]
+}

@@ -1,0 +1,93 @@
+{
+ "slug": "the-grapes-of-wrath",
+ "version": "0.1.0",
+ "updated": "2026-12-10",
+ "summary": "Tom Joad comes home from prison to find his family's Oklahoma farm taken by the bank and the land blowing away in the Dust Bowl. The Joads pack everything onto a truck and drive Route 66 to California, where they have been promised work, and find instead camps, hunger and men who want their labor cheap.",
+ "whyNow": "It is the great American novel about what happens to families when the economy decides they are surplus. Steinbeck alternates their story with short chapters about the whole migration, and both still read as if written about now.",
+ "setting": {
+  "place": "Oklahoma, Route 66 and California's farm valleys",
+  "time": "The Dust Bowl years, about 1936 to 1938"
+ },
+ "themes": [
+  "Family",
+  "Poverty",
+  "Dignity",
+  "Solidarity",
+  "Work",
+  "Injustice"
+ ],
+ "kids": {
+  "ages": "Alone from 15",
+  "short": "15 and up",
+  "mode": "Best read by teens and adults separately, then discussed.",
+  "notes": [
+   "There is violence, including a killing, and the family loses members along the way.",
+   "Rough language throughout.",
+   "The last scene is startling: a young mother who has lost her baby breastfeeds a starving man."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "Which member of the Joad family would you want with you on the road?",
+    "What did you make of the final scene?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "Why does Steinbeck interrupt the Joads' story with chapters about the migration as a whole? What do they add?",
+    "Ma Joad holds the family together. How does her role change as the men lose their place?",
+    "Tom's last speech says he'll be wherever there's a fight so hungry people can eat. Is he right that one person's soul is part of a bigger one?",
+    "Who is to blame for what happens to the Joads? The book offers several answers."
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "Has your own family ever had to pack up and start over? What did you carry?",
+    "What do you owe strangers who are worse off than you?",
+    "How do you talk about money and work with your kids?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Is this book still angry about the right things?"
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "The Grapes of Wrath (editions)",
+   "url": "https://openlibrary.org/works/OL23205W",
+   "by": "Open Library"
+  },
+  {
+   "label": "The Grapes of Wrath (facts)",
+   "url": "https://www.wikidata.org/wiki/Q215983",
+   "by": "Wikidata"
+  }
+ ],
+ "sources": [
+  {
+   "label": "The grapes of wrath /",
+   "url": "https://babel.hathitrust.org/cgi/pt?id=mdp.39015000579329",
+   "by": "HathiTrust"
+  }
+ ],
+ "credits": [
+  "Drafted with AI for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-10",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ],
+ "awards": [
+  "Pulitzer Prize for the Novel, 1940"
+ ]
+}

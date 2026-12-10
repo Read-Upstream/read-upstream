@@ -1,0 +1,90 @@
+{
+ "slug": "1984",
+ "version": "0.1.0",
+ "updated": "2026-12-10",
+ "summary": "Winston Smith rewrites old newspapers at the Ministry of Truth so the Party's past always matches its present. In a London of telescreens, ration gin and endless war, he starts a secret diary and a forbidden love affair, and goes looking for a resistance that may not exist.",
+ "whyNow": "Every few years a new technology or a new government makes this book feel current again. It gave us Big Brother, doublethink and the memory hole, and it asks the question every family now faces in some form: who controls what we remember, and what happens to a mind that is always being watched?",
+ "setting": {
+  "place": "London, capital of Airstrip One, a province of the superstate Oceania",
+  "time": "April 1984, as far as anyone can tell"
+ },
+ "themes": [
+  "Surveillance",
+  "Truth and memory",
+  "Language and thought",
+  "Power",
+  "Love as rebellion",
+  "Totalitarianism"
+ ],
+ "kids": {
+  "ages": "Alone from 15",
+  "short": "15 and up",
+  "mode": "A book for teens and adults to read separately and then discuss. The third part is hard going.",
+  "notes": [
+   "Torture is described in detail in Part Three, including the scene in Room 101.",
+   "There is frank but not graphic sex; the affair is the center of Part Two.",
+   "The ending is bleak and gives no comfort. Worth talking through with a teen afterward."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "What detail of Winston's world stayed with you most, and why that one?",
+    "Did you finish the book hopeful or hopeless?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "The Party says whoever controls the past controls the future. Where do you see that idea at work outside the book?",
+    "Newspeak removes words so that certain thoughts become impossible. Is that really possible?",
+    "Why is Winston and Julia's love affair a political act, and what do their different reasons for rebelling say about them?",
+    "O'Brien says power is not a means but an end. Is he right about what the Party wants, and about power in general?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "Which small habits of watching and being watched have become normal in your own family?",
+    "What would you want your kids to keep as their own 'few cubic centimeters inside the skull'?",
+    "Where do you go for facts you can trust, and how would you know if they changed?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Is this book a warning that worked, or one we stopped hearing?"
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "1984 (editions)",
+   "url": "https://openlibrary.org/works/OL1168083W",
+   "by": "Open Library"
+  },
+  {
+   "label": "1984 (facts)",
+   "url": "https://www.wikidata.org/wiki/Q208460",
+   "by": "Wikidata"
+  }
+ ],
+ "sources": [
+  {
+   "label": "1984 : a novel  /",
+   "url": "https://babel.hathitrust.org/cgi/pt?id=uva.x006063309",
+   "by": "HathiTrust"
+  }
+ ],
+ "credits": [
+  "Drafted with AI for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-10",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}

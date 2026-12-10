@@ -1,0 +1,80 @@
+{
+ "slug": "the-very-hungry-caterpillar",
+ "version": "0.1.0",
+ "updated": "2026-12-10",
+ "summary": "A tiny caterpillar hatches on a Sunday morning and eats through one apple, two pears, three plums and on through the week, including a very large Saturday feast, until he has a stomachache, eats one green leaf, builds a cocoon and comes out a beautiful butterfly.",
+ "whyNow": "It teaches counting, days of the week and a little biology, and toddlers love poking fingers through the holes. For adults, it is a lesson in how a simple idea, beautifully made, can become a first book for millions of children.",
+ "setting": {
+  "place": "A leaf, then a week of food",
+  "time": "One week, then two weeks in a cocoon"
+ },
+ "themes": [
+  "Growth",
+  "Change",
+  "Counting",
+  "Nature"
+ ],
+ "kids": {
+  "ages": "Read aloud from 1",
+  "short": "1 and up",
+  "mode": "A lap book for babies and toddlers; let them turn the pages.",
+  "notes": [
+   "Nothing to worry about. (Real caterpillars build a chrysalis, not a cocoon; Carle said he chose the friendlier word.)"
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "Did your kids have a favorite food page?",
+    "Do you remember reading this as a child?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "Why do holes in the pages delight children so much?",
+    "The caterpillar overeats junk food and gets sick. Is that a lesson, or just a joke?",
+    "How does Carle's collage art make a simple story beautiful?",
+    "Why do so many first books for babies count?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "Which books did your kids want again and again, and why?",
+    "How do you talk with small kids about changing and growing up?",
+    "What's your family's Saturday feast?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "What makes a book a child's first favorite?"
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "The Very Hungry Caterpillar (editions)",
+   "url": "https://openlibrary.org/works/OL53033W",
+   "by": "Open Library"
+  },
+  {
+   "label": "The Very Hungry Caterpillar (facts)",
+   "url": "https://www.wikidata.org/wiki/Q491657",
+   "by": "Wikidata"
+  }
+ ],
+ "sources": [],
+ "credits": [
+  "Drafted with AI for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-10",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}

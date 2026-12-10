@@ -1,0 +1,90 @@
+{
+ "slug": "harry-potter-and-the-sorcerers-stone",
+ "version": "0.1.0",
+ "updated": "2026-12-10",
+ "summary": "Harry Potter has grown up unwanted in a cupboard under the stairs. On his eleventh birthday he learns he is a wizard, famous in a world he never knew existed for surviving the attack that killed his parents, and he goes off to Hogwarts School of Witchcraft and Wizardry, where someone is after a hidden stone that grants eternal life.",
+ "whyNow": "Whatever you think of the series now, this is the book that turned a generation into readers, and many parents read it before their kids did. It is a school story, a mystery and a fairy tale about an orphan finding his people, and it is quick to read.",
+ "setting": {
+  "place": "Privet Drive in Surrey, and Hogwarts School in Scotland",
+  "time": "Harry's first school year, early 1990s"
+ },
+ "themes": [
+  "Belonging",
+  "Friendship",
+  "Courage",
+  "Good and evil",
+  "Love and sacrifice",
+  "Growing up"
+ ],
+ "kids": {
+  "ages": "Read aloud from 7, alone from 9",
+  "short": "7 and up",
+  "mode": "Works as a family read-aloud or for confident readers alone.",
+  "notes": [
+   "Harry's parents were murdered; the book is matter-of-fact about it.",
+   "The climax has a frightening confrontation and a death.",
+   "The Dursleys' treatment of Harry is cruel, played partly for comedy."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "What would your Hogwarts house be, and why?",
+    "Which moment made you want to keep reading?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "Dumbledore says it takes great courage to stand up to your enemies, but more to stand up to your friends. Who in the book does that?",
+    "Harry is famous before he has done anything. How does he handle it, compared with Draco?",
+    "The Mirror of Erised shows your deepest desire. Why does Dumbledore warn Harry away from it?",
+    "Harry is protected by his mother's love. What role does love play as an actual force in the story?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "What would your kids see in the Mirror of Erised? What would you?",
+    "Who were your Ron and Hermione at eleven?",
+    "Has your family read the whole series together? What happened to your reading as the books got darker?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Does this first book hold up for adults?"
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "Harry Potter and the Sorcerer’s Stone (editions)",
+   "url": "https://openlibrary.org/works/OL82563W",
+   "by": "Open Library"
+  },
+  {
+   "label": "Harry Potter and the Sorcerer’s Stone (facts)",
+   "url": "https://www.wikidata.org/wiki/Q43361",
+   "by": "Wikidata"
+  }
+ ],
+ "sources": [
+  {
+   "label": "Harry Potter and the sorcerer's stone /",
+   "url": "https://babel.hathitrust.org/cgi/pt?id=ucbk.ark:/28722/h2qb9vm0x",
+   "by": "HathiTrust"
+  }
+ ],
+ "credits": [
+  "Drafted with AI for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-10",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}

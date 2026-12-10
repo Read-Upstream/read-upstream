@@ -1,0 +1,83 @@
+{
+ "slug": "the-snowy-day",
+ "version": "0.1.0",
+ "updated": "2026-12-10",
+ "summary": "Peter, a little boy in a red snowsuit, wakes to find the city covered in snow. He makes tracks, knocks snow from a tree, makes a snow angel, climbs a mountain of snow and saves a snowball in his pocket for tomorrow.",
+ "whyNow": "It is one of the most beautiful picture books ever made and a landmark: in 1962, it was one of the first full-color picture books with a Black child as its hero, drawn simply as a child enjoying the snow. Its quiet joy works on toddlers and on the adults reading to them.",
+ "setting": {
+  "place": "A city neighborhood",
+  "time": "One snowy winter day"
+ },
+ "themes": [
+  "Wonder",
+  "Childhood",
+  "Seasons",
+  "Independence"
+ ],
+ "kids": {
+  "ages": "Read aloud from 1",
+  "short": "1 and up",
+  "mode": "A read-aloud for the youngest listeners; let them point at Peter's tracks.",
+  "notes": [
+   "Nothing to worry about. The melted snowball is the only sorrow, and the snow is back in the morning."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "What is your best memory of a snow day?",
+    "Which picture would you frame?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "The book has almost no plot. Why does it work so well?",
+    "Keats made the pictures from cut paper, patterned fabric and paint. How does the collage change the feeling?",
+    "Why did it matter in 1962 that Peter was Black, and why does the book never mention it?",
+    "Peter puts a snowball in his pocket to save it. What is the book saying about joy?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "When did your kids last have a whole day to explore on their own?",
+    "What do your kids want to save in their pocket for tomorrow?",
+    "Which children did you see yourself in, in the books of your childhood?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "What makes a picture book last sixty years?"
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "The Snowy Day (editions)",
+   "url": "https://openlibrary.org/works/OL831023W",
+   "by": "Open Library"
+  },
+  {
+   "label": "The Snowy Day (facts)",
+   "url": "https://www.wikidata.org/wiki/Q7765051",
+   "by": "Wikidata"
+  }
+ ],
+ "sources": [],
+ "credits": [
+  "Drafted with AI for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-10",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ],
+ "awards": [
+  "Caldecott Medal, 1963"
+ ]
+}
