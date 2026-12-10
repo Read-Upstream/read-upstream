@@ -70,7 +70,7 @@ export function ClubPageView({ c: club, signedIn, role, member, nextDetails: det
           </p>
           <span className="flex flex-wrap gap-2">
             <Link href={`/c/${c.slug}/dashboard`} className="btn-primary btn-sm">Dashboard</Link>
-            <Link href={`/c/${c.slug}/organize`} className="btn-secondary btn-sm">Organizer tools</Link>
+            <Link href={`/c/${c.slug}/organize`} className="btn-secondary btn-sm">Edit club</Link>
           </span>
         </div>
       )}
@@ -283,7 +283,7 @@ export function ClubPageView({ c: club, signedIn, role, member, nextDetails: det
               Member? <a href={`/signin?next=/c/${c.slug}`} className="link">Sign in</a>
             </>
           )}{" "}
-          · Running this club? <a href={`/c/${c.slug}/organize`} className="link">Organizer tools</a>
+          · Running this club? <a href={`/c/${c.slug}/organize`} className="link">Edit club</a>
         </p>
       )}
     </div>

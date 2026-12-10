@@ -23,12 +23,12 @@ export function OrganizerGate({ slug, tried, signedIn }: { slug: string; tried: 
     if (!tried && saved) router.replace(`/c/${slug}/organize?k=${encodeURIComponent(saved)}`);
   }, [slug, tried, saved, router]);
 
-  if (checking) return <p className="page py-12 text-fg-muted">Opening organizer tools…</p>;
+  if (checking) return <p className="page py-12 text-fg-muted">Opening…</p>;
 
   return (
     <div className="page py-12">
       <KeyIcon size={48} />
-      <h1 className="mt-3 text-title">Organizer tools</h1>
+      <h1 className="mt-3 text-title">Edit club</h1>
       <p className="mt-3">
         Paste the private organizer link you saved when you started the club. On the phone you started it from, this page
         opens by itself.
@@ -55,7 +55,7 @@ export function OrganizerGate({ slug, tried, signedIn }: { slug: string; tried: 
           className="field"
         />
         {error && <p role="alert" className="font-semibold">{error}</p>}
-        <button className="btn-primary w-full sm:w-auto">Open organizer tools</button>
+        <button className="btn-primary w-full sm:w-auto">Open</button>
       </form>
       <p className="mt-6 text-sm text-fg-muted">
         {!signedIn && (

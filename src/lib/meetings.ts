@@ -319,17 +319,17 @@ export async function setReview(meetingId: string, personId: string, r: { finish
 
 // ---------- A member's history ----------
 
-export type HistoryEntry = { meeting_id: string; attended: boolean; finished: boolean | null; stars: number | null };
+export type HistoryEntry = { meeting_id: string; attended: boolean; finished: boolean | null; stars: number | null; review: string | null };
 
 /** Meetings a person came to or reviewed, keyed by meeting id. */
 export async function historyOf(personId: string): Promise<Record<string, HistoryEntry>> {
   const db = serviceClient();
   let att: { meeting_id: string }[] = [];
-  let rev: { meeting_id: string; finished: boolean; stars: number | null }[] = [];
+  let rev: { meeting_id: string; finished: boolean; stars: number | null; review: string | null }[] = [];
   if (db) {
     [att, rev] = await Promise.all([
       db.from("attendance").select("meeting_id").eq("person_id", personId).then((r) => (r.data ?? []) as { meeting_id: string }[]),
-      db.from("member_reviews").select("meeting_id, finished, stars").eq("person_id", personId).then((r) => (r.data ?? []) as typeof rev),
+      db.from("member_reviews").select("meeting_id, finished, stars, review").eq("person_id", personId).then((r) => (r.data ?? []) as typeof rev),
     ]);
   } else {
     const l = await loadLocal();
@@ -337,7 +337,7 @@ export async function historyOf(personId: string): Promise<Record<string, Histor
     rev = (l.member_reviews ?? []).filter((r) => r.person_id === personId);
   }
   const out: Record<string, HistoryEntry> = {};
-  for (const a of att) out[a.meeting_id] = { meeting_id: a.meeting_id, attended: true, finished: null, stars: null };
-  for (const r of rev) out[r.meeting_id] = { meeting_id: r.meeting_id, attended: out[r.meeting_id]?.attended ?? false, finished: r.finished, stars: r.stars };
+  for (const a of att) out[a.meeting_id] = { meeting_id: a.meeting_id, attended: true, finished: null, stars: null, review: null };
+  for (const r of rev) out[r.meeting_id] = { meeting_id: r.meeting_id, attended: out[r.meeting_id]?.attended ?? false, finished: r.finished, stars: r.stars, review: r.review?.trim() || null };
   return out;
 }
