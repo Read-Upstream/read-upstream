@@ -88,7 +88,7 @@ This is everything a new Claude needs to pick up Read Upstream with no access to
 ## 8. Live features and routes (main, 9 Dec)
 
 **Public site**
-- `/` homepage: current-and-salmon hero, traction strip, "Why start a book club" (four points: One routine time; Friends who hold you to it; Tremendous personal growth over time; Greater positive influence on your kids), the four tools, "How a club works" voiced video, looping book carousels (top books; 21CPF "Books on the trends facing our kids"; books existing clubs have read), US clubs map, New Dark Ages quote carousel.
+- `/` homepage: current-and-salmon hero, traction strip, "Why start a book club" (four points: One routine time; Friends who hold you to it; Become a more interesting person; Positive influence on your kids), the four tools, "How a club works" voiced video, looping book carousels (top books; 21CPF "Books on the trends facing our kids"; books existing clubs have read), US clubs map, New Dark Ages quote carousel.
 - `/lists`: 26 noteworthy lists (17 original incl. the 21CPF list, plus 9 added 8 Dec), toggled with checkbox dropdowns; books rank by how many selected lists include them.
 - `/books`, `/books/[slug]`, `/books/[slug]/json`, `/books/modules`: per-book reference pages (pilot: Anne of Green Gables, The Great Gatsby, To Kill a Mockingbird) and the module catalog (M1 to M20 live, P1 to P20 proposed).
 - `/clubs`: "What clubs are reading" network page (per-club opt-out, `chapters.listed`).

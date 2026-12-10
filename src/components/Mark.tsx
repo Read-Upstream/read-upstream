@@ -61,14 +61,14 @@ export function HeroCurrent() {
         className="absolute inset-0 h-full w-full [mask-image:linear-gradient(to_bottom,transparent_62%,black_80%)] sm:[mask-image:linear-gradient(to_right,transparent_56%,black_74%)]"
       >
         <g transform="rotate(-28 760 300)" fill="none" stroke={BRAND.stream} strokeLinecap="round">
-          <g className="flow" style={{ "--wave": 210, "--flow-time": "18s" } as React.CSSProperties}>
+          <g className="flow" style={{ "--wave": 210, "--flow-time": "9s" } as React.CSSProperties}>
           {rows.map((i) => {
             const y = -60 + i * 32;
             const a = 5 + (i % 3) * 2;
             const off = (i * 53) % 140;
             let d = `M${-300 - off} ${y} c 35 ${-a} 70 ${a} 105 0`;
             for (let s = 0; s < 26; s++) d += ` s 70 ${s % 2 ? a : -a} 105 0`;
-            return <path key={i} d={d} strokeWidth={i % 4 === 1 ? 1.6 : 1.1} opacity={0.25 + (i % 4) * 0.12} />;
+            return <path key={i} d={d} strokeWidth={i % 4 === 1 ? 1.9 : 1.3} opacity={0.35 + (i % 4) * 0.13} />;
           })}
           </g>
         </g>
@@ -77,11 +77,20 @@ export function HeroCurrent() {
         viewBox="4 0 50 24"
         className="absolute bottom-[16%] right-[10%] w-28 -rotate-[28deg] -scale-x-100 sm:bottom-auto sm:right-[6%] sm:top-[38%] sm:w-40 lg:right-[4%] lg:w-56"
       >
-        <g fill={BRAND.salmon} stroke={BRAND.paper} strokeWidth="1.4" paintOrder="stroke" strokeLinejoin="round">
-          <path d="M22 9.2 L27.5 3 L32.5 9.6 Z" />
-          <path d="M9 14 C11 10.5 15.5 8.6 21.5 8.2 C28.5 7.8 36 9.3 41.5 12.5 L50 7.5 L48 14 L50 20 L41.5 16.5 C36 19.5 28.5 20.6 21.5 20.1 C15.5 19.7 11 17.6 9 14 Z" />
+        {/* Swimming: the body sways gently and the tail beats around the tail root (see .swim-* in globals.css). */}
+        <g className="swim-drift">
+        <g className="swim-body">
+          {/* Paper outline first, salmon fill on top, so the moving tail never shows a seam at the body. */}
+          {[{ fill: BRAND.paper, stroke: BRAND.paper, strokeWidth: 1.4 }, { fill: BRAND.salmon }].map((paint, i) => (
+            <g key={i} {...paint} strokeLinejoin="round">
+              <path className="swim-tail" d="M39.5 13 L50 7.5 L48 14 L50 20 L39.5 15.3 Z" />
+              <path d="M22 9.2 L27.5 3 L32.5 9.6 Z" />
+              <path d="M9 14 C11 10.5 15.5 8.6 21.5 8.2 C28.5 7.8 36 9.3 41.5 12.5 L42.6 14 L41.5 16.5 C36 19.5 28.5 20.6 21.5 20.1 C15.5 19.7 11 17.6 9 14 Z" />
+            </g>
+          ))}
+          <circle cx="14.5" cy="13.4" r="1.2" fill={BRAND.paper} />
         </g>
-        <circle cx="14.5" cy="13.4" r="1.2" fill={BRAND.paper} />
+        </g>
       </svg>
     </div>
   );
