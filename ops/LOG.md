@@ -49,3 +49,7 @@ Newest first. One line per change that visitors can see, plus setup milestones.
 - Step cards hidden in a closed "Read the steps instead" accordion.
 - "A page for your book club": top three (member proposals and votes with switch-up picks; meeting page with RSVPs and calendar; one link, short address and QR), then a concise Other features list (FeatureCallouts component).
 - Section 4 retitled "Reflection and inspiration": record of every meeting (including imported history), a page on every listed book (/books), other clubs (/clubs), beside the record demo.
+
+## 2026-12-10 Organizer dashboard
+- /c/[slug]/dashboard (organizers only: signed-in organizer or organizer link): next meeting with RSVPs and who hasn't answered, 5 key numbers, attendance chart with 6-meeting average, books per year, reading by type against the club's target mix (from category tags), highest rated and fewest finished, members table (last 12, streak, reviews, drifting members), book picking, growth and email sign-ups. Code: src/lib/dashboard.ts.
+- Linked from My book clubs (organizer rows) and the organizer tools header.

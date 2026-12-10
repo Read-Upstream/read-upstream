@@ -616,7 +616,10 @@ function Dashboard({ auth, view, setView }: { auth: Auth; view: OrganizerView; s
       <p className="eyebrow">Organizer tools</p>
       <div className="mt-1 flex flex-wrap items-end justify-between gap-3">
         <h1 className="text-title">{c.name}</h1>
-        <Link href={`/c/${c.slug}`} className="link">View club page</Link>
+        <span className="flex flex-wrap gap-4">
+          <Link href={`/c/${c.slug}/dashboard${auth.key ? `?k=${encodeURIComponent(auth.key)}` : ""}`} className="link">Club dashboard</Link>
+          <Link href={`/c/${c.slug}`} className="link">View club page</Link>
+        </span>
       </div>
 
       <div className="mt-8 grid gap-4 sm:grid-cols-2">

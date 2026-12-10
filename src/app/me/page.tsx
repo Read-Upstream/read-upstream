@@ -100,6 +100,11 @@ export default async function Me() {
                 </span>
                 <span aria-hidden="true" className="text-heading text-fg">›</span>
               </Link>
+              {c.role === "organizer" && (
+                <Link href={`/c/${c.slug}/dashboard`} className="link mt-2 ml-1 inline-block text-sm">
+                  Organizer dashboard: reading, attendance and members
+                </Link>
+              )}
             </li>
           ))}
         </ul>
