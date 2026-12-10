@@ -5,6 +5,8 @@ import { PLAYBOOK_LINE } from "@/data/marathon-content";
 import { SITE } from "@/lib/site";
 import { listedMarathonEvents, marathonCover, pendingLabel } from "@/lib/marathon-events";
 import { dateLabel } from "@/lib/marathon-event-types";
+import { bookByTitle } from "@/lib/books";
+import { coverShape, foundCover } from "@/lib/covers";
 import { Cover } from "@/components/Cover";
 import { FishBullet } from "@/components/ClubIcons";
 import { ReadathonJourney } from "@/components/ReadathonJourney";
@@ -41,6 +43,12 @@ function daysUntil(season: string | undefined, now: Date) {
 }
 
 const coverOf = (m: Marathon) => marathonCover(m);
+
+/** Shape of the cover coverOf() picks, when measured. */
+function shapeOfCover(m: Marathon) {
+  const b = bookByTitle(m.title);
+  return coverShape(`m:${m.id}`) ?? (b ? coverShape(b.id) : undefined);
+}
 
 function shelfOf(shelf: Marathon["shelf"], now: Date) {
   // Seasonal gathers every book tied to a season or holiday, including scripture (the Gospels at Easter).
@@ -132,6 +140,8 @@ export default async function MarathonsPage() {
                 <Link href={`/read-a-thons/${m.id}`} className="group block flex-1 no-underline">
                   <Cover
                     src={covers.get(m.id)}
+                    credit={foundCover(`m:${m.id}`)?.cr}
+                    shape={shapeOfCover(m)}
                     title={m.title}
                     author={m.shelf === "Scripture" ? null : m.tradition}
                     className="w-full text-[10px] transition-opacity group-hover:opacity-90"
