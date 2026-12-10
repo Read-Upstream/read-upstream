@@ -1,5 +1,6 @@
 import { sendDueReminders } from "@/lib/reminders";
 import { sendDueAutoEmails } from "@/lib/club-email";
+import { refreshClubBookLookups } from "@/lib/club-books";
 
 export const dynamic = "force-dynamic";
 export const maxDuration = 60;
@@ -15,7 +16,12 @@ export async function GET(req: Request) {
   try {
     const reminders = await sendDueReminders();
     const auto = await sendDueAutoEmails();
-    return Response.json({ ...reminders, auto });
+    // Open Library facts for books clubs added that the catalog hasn't looked up yet.
+    const books = await refreshClubBookLookups(30).catch((e) => {
+      console.error("book lookups", e);
+      return { looked: 0 };
+    });
+    return Response.json({ ...reminders, auto, books });
   } catch (e) {
     console.error("reminders", e);
     return Response.json({ status: "error" }, { status: 500 });

@@ -27,13 +27,13 @@ export function BookSearch({ books }: { books: Row[] }) {
             <li key={b.slug}>
               <Link href={`/books/${b.slug}`} className="flex items-baseline justify-between gap-3 px-3 py-2 hover:bg-page">
                 <span><span className="font-semibold">{b.t}</span> <span className="text-sm text-fg-muted">{b.a}</span></span>
-                <span className="shrink-0 text-xs text-fg-muted">{b.n} {b.n === 1 ? "list" : "lists"}</span>
+                <span className="shrink-0 text-xs text-fg-muted">{b.n === 0 ? "added by a club" : `${b.n} ${b.n === 1 ? "list" : "lists"}`}</span>
               </Link>
             </li>
           ))}
         </ul>
       )}
-      {q.trim().length >= 2 && hits.length === 0 && <p className="help">No book on our lists matches that.</p>}
+      {q.trim().length >= 2 && hits.length === 0 && <p className="help">No book in the catalog matches that.</p>}
     </div>
   );
 }
