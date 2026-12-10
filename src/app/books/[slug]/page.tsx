@@ -5,13 +5,19 @@ import { bookBySlug, LISTS } from "@/lib/books";
 import { bookContext } from "@/lib/book-page";
 import { AboutModule, consensusIntro, CopiesModule, GlanceModule, HeaderModule } from "@/components/book/modules";
 import { ModuleRun, PAGE_SECTIONS, planPage } from "@/components/book/layout";
+import { after } from "next/server";
+import { clubBookBySlug, refreshClubBookLookups } from "@/lib/club-books";
+import { ClubBookPage } from "./ClubBookPage";
 
 export const dynamic = "force-dynamic";
 
 export async function generateMetadata({ params }: PageProps<"/books/[slug]">): Promise<Metadata> {
   const { slug } = await params;
   const b = bookBySlug(slug);
-  if (!b) return {};
+  if (!b) {
+    const c = await clubBookBySlug(slug).catch(() => null);
+    return c ? { title: `${c.t}${c.a ? ` by ${c.a}` : ""}: for book clubs`, description: `${c.t}, added to the Read Upstream catalog by a book club. What clubs thought and where to get a copy.` } : {};
+  }
   return {
     title: `${b.t} by ${b.a}: for book clubs`,
     description: `Is ${b.t} right for your book club? On ${b.l.length} of ${LISTS.length} best-book lists. Length, difficulty, discussion questions and what other clubs thought. Free.`,
@@ -31,7 +37,12 @@ function Section({ id, title, intro, children }: { id: string; title: string; in
 export default async function BookPage({ params }: PageProps<"/books/[slug]">) {
   const { slug } = await params;
   const b = bookBySlug(slug);
-  if (!b) notFound();
+  if (!b) {
+    const c = await clubBookBySlug(slug).catch(() => null);
+    if (!c) notFound();
+    if (!c.olWork) after(() => refreshClubBookLookups().catch((e) => console.error("book lookups", e)));
+    return <ClubBookPage c={c} />;
+  }
   const ctx = await bookContext(b);
   const { featured, more } = planPage(ctx);
   const sections = PAGE_SECTIONS.map((s) => ({

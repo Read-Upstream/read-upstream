@@ -1,0 +1,66 @@
+import Link from "next/link";
+import { Cover } from "@/components/Cover";
+import { ClubsModule, CopiesModule } from "@/components/book/modules";
+import { clubRecordsFor, copiesFor, type BookContext } from "@/lib/book-page";
+import { clubBookRow, type ClubBook } from "@/lib/club-books";
+import { isPublicDomain, yearLabel } from "@/lib/books";
+import { genreLabel } from "@/lib/genres";
+
+/** The page for a book a club added that isn't on any best-book list yet. */
+export async function ClubBookPage({ c }: { c: ClubBook }) {
+  const b = clubBookRow(c, 0);
+  const clubs = await clubRecordsFor(b);
+  const publicDomain = isPublicDomain(b);
+  const ctx = { b, clubs, copies: copiesFor(b), publicDomain } as unknown as BookContext;
+  const facts = [
+    c.y ? `First published ${yearLabel(c.y)}` : null,
+    c.pages ? `About ${c.pages.toLocaleString()} pages` : null,
+    c.genre ? genreLabel(c.genre) : null,
+  ].filter(Boolean);
+  return (
+    <div className="mx-auto max-w-5xl px-4 py-10">
+      <p className="eyebrow">
+        <Link href="/books" className="hover:underline">Books</Link> · Added by a club
+      </p>
+      <div className="mt-4 flex flex-col gap-6 sm:flex-row sm:items-start">
+        <Cover src={c.cover?.replace("-M.jpg", "-L.jpg")} title={c.t} author={c.a} className="w-36 shrink-0 text-xs sm:w-44" />
+        <div className="min-w-0">
+          <div className="flex flex-wrap gap-2">
+            <span className="badge">New to the catalog</span>
+            {publicDomain && <span className="badge">Public domain</span>}
+          </div>
+          <h1 className="mt-3 text-title">{c.t}</h1>
+          {c.a && <p className="mt-1 text-lg text-fg-muted">{c.a}</p>}
+          {facts.length > 0 && <p className="mt-3">{facts.join(" · ")}</p>}
+          <p className="mt-3 max-w-2xl text-fg-muted">
+            {c.clubs === 1 ? "A club" : `${c.clubs} clubs`} on Read Upstream added this book, so it joined the catalog. It isn&rsquo;t on any of
+            the best-book lists we track yet. As more clubs read it, their ratings and questions collect here.
+          </p>
+        </div>
+      </div>
+
+      <section className="mt-14" aria-labelledby="clubs-h">
+        <h2 id="clubs-h" className="text-headline">What clubs thought</h2>
+        <div className="mt-5"><ClubsModule ctx={ctx} /></div>
+      </section>
+
+      <section className="mt-14" aria-labelledby="copy-h">
+        <h2 id="copy-h" className="text-headline">Get a copy</h2>
+        <div className="mt-5"><CopiesModule ctx={ctx} /></div>
+      </section>
+
+      <section className="mt-14" aria-labelledby="about-h">
+        <h2 id="about-h" className="text-headline">About this page</h2>
+        <p className="mt-2 max-w-2xl text-fg-muted">
+          Built automatically from club records.{" "}
+          {c.olWork ? (
+            <>Facts from <a className="link" href={`https://openlibrary.org/works/${c.olWork}`} rel="noopener">Open Library</a>, which may have matched the wrong edition.</>
+          ) : (
+            "We haven't found it on Open Library yet; we look again in the background."
+          )}{" "}
+          <Link href="/lists" className="link">See it in the catalog</Link>.
+        </p>
+      </section>
+    </div>
+  );
+}

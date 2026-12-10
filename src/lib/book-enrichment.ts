@@ -12,6 +12,9 @@ export type Enrichment = {
   adaptations?: { title: string; q: string; kind: string; year: number | null }[];
   genres?: string[];
   subjects?: string[];
+  /** Wikidata country of origin (P495), and the first author's citizenship (P27). Raw labels; see countryOf(). */
+  origin?: string[];
+  authorCountry?: string[];
   published?: number;
   storyYears?: [number | null, number | null];
   storyPeriod?: string;
