@@ -72,3 +72,7 @@ Newest first. One line per change that visitors can see, plus setup milestones.
 - Sign in with Read Upstream: /oauth/authorize approval screen (OAuth 2.0 code + PKCE, scopes reading:read, reviews:read, reading:write); token and revoke at /api/v1/oauth/*.
 - /api/v1: public clubs, club records, books, lists, marathons with no key (30/min per visitor); member endpoints /me, /me/clubs, /me/meetings, /me/reading, POST rsvp and review (60/min per token).
 - Webhooks reuse the connected-apps outbox (one at a time per member, signed with the app's secret). My clubs → Connected apps lists approved apps with Disconnect. Footer links Developers. Migration 0031. Reference: docs/api.md.
+
+## 2026-12-10 Homepage: clubs and read-a-thons side by side
+- Under the map, book clubs take 2/3 of the width and upcoming read-a-thons the other 1/3, listing as many read-a-thons as clubs.
+- Past 5 clubs, the homepage lists the 5 longest-standing and links "See all N book clubs" to /clubs.
