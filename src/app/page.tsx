@@ -24,12 +24,13 @@ import { BookCarousel } from "@/components/BookCarousel";
 import { Cover } from "@/components/Cover";
 import { RecordDemo } from "@/components/RecordDemo";
 import { FeatureCallouts, type Callout } from "@/components/FeatureCallouts";
-import { PinIcon, RecordIcon, ShelfIcon } from "@/components/ClubIcons";
+import { AudienceIcon, PinIcon, RecordIcon, ShelfIcon } from "@/components/ClubIcons";
 import { homepageClubs } from "@/lib/db";
 import { todayISO } from "@/lib/dates";
 import { coverFromId, coverFromIsbn, cachedCover } from "@/lib/covers";
 import { UsMap, projectUS, type MapPin } from "@/components/UsMap";
-import { cityOf } from "@/lib/clubs";
+import { AUDIENCE_LABEL, cityOf } from "@/lib/clubs";
+import { topTags } from "@/lib/tags";
 import { monthLabel } from "@/lib/history";
 import { STEPS, FORMAT } from "@/lib/content";
 import { BOOK, SOURCES, LEAD_QUOTE, STATS, BOOK_QUOTE, COGNITION_QUOTE, type SourceKey } from "@/data/new-dark-ages";
@@ -249,6 +250,10 @@ function BookRow({ label, by, books, center, note }: { label: string; by?: strin
   );
 }
 
+const countWord = (n: number) => ["no", "one", "two", "three", "four", "five", "six", "seven", "eight", "nine"][n] ?? String(n);
+
+const listAnd = (xs: string[]) => (xs.length < 3 ? xs.join(" and ") : `${xs.slice(0, -1).join(", ")} and ${xs[xs.length - 1]}`);
+
 /** When a club started: the month it says it began meeting, or its first meeting. */
 function startOf(c: HomeClub) {
   return c.founded ?? c.meetings[0]?.date ?? null;
@@ -256,7 +261,8 @@ function startOf(c: HomeClub) {
 
 /**
  * The homepage's club numbers, straight from the clubs themselves, so they grow as clubs meet and new ones join.
- * A club whose first meeting is still ahead shows as "Starting …" and isn't counted yet.
+ * A club whose first meeting is still ahead shows as "Starting …" in the list, and counts in the ribbon too
+ * (Jordan, 10 Dec: count scheduled clubs that haven't begun yet).
  */
 function clubStats(clubs: HomeClub[]) {
   const today = todayISO();
@@ -265,11 +271,13 @@ function clubStats(clubs: HomeClub[]) {
   const upcoming = withStart.filter((x) => !started.includes(x)).sort((x, y) => x.start!.localeCompare(y.start!));
   const books = clubs.reduce((n, c) => n + c.meetings.filter((m) => m.date < today && m.book_title).length, 0);
   const placeOf = (c: HomeClub) => (c.online ? "Online" : c.town ?? "");
-  const places = [...new Set(started.map((x) => placeOf(x.c)).filter(Boolean))];
-  return { started, upcoming, books, places, first: started[0] ?? null, placeOf };
+  const all = [...started, ...upcoming];
+  const towns = [...new Set(all.filter((x) => !x.c.online).map((x) => x.c.town ?? "").filter(Boolean))];
+  const online = all.filter((x) => x.c.online).length;
+  const where = online ? (towns.length ? `${listAnd(towns)}, plus ${countWord(online)} online` : `${countWord(online)} online`) : listAnd(towns);
+  return { started, upcoming, all, books, where, first: started[0] ?? null, placeOf };
 }
 
-const listAnd = (xs: string[]) => (xs.length < 3 ? xs.join(" and ") : `${xs.slice(0, -1).join(", ")} and ${xs[xs.length - 1]}`);
 
 export default async function Home() {
   const clubs = await homepageClubs().catch(() => []);
@@ -322,10 +330,15 @@ export default async function Home() {
         <div className="mx-auto grid max-w-5xl gap-6 px-4 py-8 sm:grid-cols-3">
           <div>
             <p className="serif text-headline leading-none">
-              {stats.started.length} {stats.started.length === 1 ? "club" : "clubs"} so far
+              {stats.all.length} {stats.all.length === 1 ? "club" : "clubs"} so far
             </p>
             <p className="mt-2 text-sm text-fg-muted">
-              {listAnd(stats.places)}. <a href="#clubs-map" className="underline underline-offset-2">See them on the map</a>.
+              {stats.where.replace(/^./, (x) => x.toUpperCase())}.{" "}
+              {stats.upcoming.length > 0 &&
+                (stats.upcoming.length === 1
+                  ? `One starts in ${monthLabel(stats.upcoming[0].start!)}. `
+                  : `${countWord(stats.upcoming.length).replace(/^./, (x) => x.toUpperCase())} start soon. `)}
+              <a href="#clubs-map" className="underline underline-offset-2">See them on the map</a>.
             </p>
           </div>
           <div>
@@ -492,25 +505,30 @@ export default async function Home() {
               <div>
                 <p className="label">Read Upstream book clubs</p>
                 <ul className="mt-2 divide-y divide-line border-y border-line">
-                  {stats.started.map(({ c, start }) => (
-                    <li key={c.slug} className="py-3">
-                      <Link href={`/c/${c.slug}`} className="serif text-heading leading-tight hover:underline">{c.name}</Link>
-                      <p className="text-fg-muted">
-                        {stats.placeOf(c) || "Somewhere new"} · Since {monthLabel(start!)}
-                      </p>
-                    </li>
-                  ))}
-                  {stats.upcoming.map(({ c, start }) => (
-                    <li key={c.slug} className="flex items-center justify-between gap-4 py-3">
-                      <div className="min-w-0">
-                        <Link href={`/c/${c.slug}`} className="serif text-heading leading-tight hover:underline">{c.name}</Link>
-                        <p className="text-fg-muted">
-                          {c.online ? "Virtual" : stats.placeOf(c)} · Starting {monthLabel(start!)}
-                        </p>
-                      </div>
-                      <Link href={`/c/${c.slug}`} className="btn-secondary shrink-0">Sign up</Link>
-                    </li>
-                  ))}
+                  {[...stats.started, ...stats.upcoming].map(({ c, start }) => {
+                    const upcoming = stats.upcoming.some((u) => u.c === c);
+                    const focus = topTags([...c.meetings].reverse().map((m) => m.book_title));
+                    return (
+                      <li key={c.slug} className="flex items-start gap-3 py-4 sm:gap-4">
+                        <span className="shrink-0 pt-1"><AudienceIcon audience={c.audience} size={40} /></span>
+                        <div className="min-w-0 flex-1">
+                          <Link href={`/c/${c.slug}`} className="serif text-heading leading-tight hover:underline">{c.name}</Link>
+                          <p className="text-fg-muted">
+                            {upcoming
+                              ? `${c.online ? "Virtual" : stats.placeOf(c)} · Starting ${monthLabel(start!)}`
+                              : `${stats.placeOf(c) || "Somewhere new"} · Since ${monthLabel(start!)}`}
+                          </p>
+                          <ul className="mt-2 flex flex-wrap gap-1.5" aria-label="Who it's for and what it mostly reads">
+                            <li className="rounded-full border border-fg bg-fg px-2.5 py-0.5 text-sm font-semibold text-page">{AUDIENCE_LABEL[c.audience]}</li>
+                            {focus.map((t) => (
+                              <li key={t.id} className="rounded-full border border-line bg-surface px-2.5 py-0.5 text-sm">{t.label}</li>
+                            ))}
+                          </ul>
+                        </div>
+                        {upcoming && <Link href={`/c/${c.slug}`} className="btn-secondary shrink-0 self-center">Sign up</Link>}
+                      </li>
+                    );
+                  })}
                 </ul>
                 <Link href="/start" className="btn-primary mt-6">
                   {START_LABEL}
