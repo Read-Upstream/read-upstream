@@ -114,3 +114,7 @@ Newest first. One line per change that visitors can see, plus setup milestones.
 - Homepage mission band says Read Upstream is open source and links to /developers.
 - /developers "Full reference" button has the GitHub mark.
 - Club audience icons for adults, parents, dads and moms show grown-ups only (no child figures).
+
+## 2026-12-10 Homepage section 1 columns line up
+- "Read Upstream book clubs" and "Upcoming read-a-thons" use text-subheading, not label.
+- On md+ every club and read-a-thon row is 7.5rem tall, so the columns line up row for row. "Plan a read-a-thon" sits 2.5rem below its divider, the same as Sign up in its row.

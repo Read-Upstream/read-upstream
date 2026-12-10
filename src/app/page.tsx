@@ -48,6 +48,14 @@ export const revalidate = 60;
 type B = { id: number; t: string; a: string; c?: number; isbn?: string; l: string[]; k?: boolean; topic?: string };
 type L = { id: string; name: string; by: string; audience: string; url?: string | null };
 
+/**
+ * Section 1's club and read-a-thon rows share one height on wide screens, so the two columns line up row for row.
+ * Sign up sits centred in its row, so BTN_GAP puts "Plan a read-a-thon" the same distance below its divider:
+ * (row height 7.5rem - button height 2.5rem) / 2 = 2.5rem.
+ */
+const ROW_H = "md:h-[7.5rem] min-h-[5.5rem]";
+const BTN_GAP = "mt-4 md:mt-10";
+
 const START_LABEL = "Start a book club with your community";
 
 const SOURCE_ORDER: SourceKey[] = ["essay", "atus", "naep", "larb"];
@@ -552,7 +560,7 @@ export default async function Home() {
 
               <div className="mt-8 grid gap-10 md:grid-cols-[2fr_1fr]">
                 <div>
-                  <h3 className="label">Read Upstream book clubs</h3>
+                  <h3 className="serif text-subheading">Read Upstream book clubs</h3>
                   <ul className="mt-2 divide-y divide-line border-y border-line">
                     {shownClubs.map(({ c, start }) => {
                       const upcoming = stats.upcoming.some((u) => u.c === c);
@@ -560,7 +568,7 @@ export default async function Home() {
                       const where = c.online ? "Online" : stats.placeOf(c) || "Somewhere new";
                       const when = upcoming ? `Starting ${monthLabel(start!)}` : `Since ${monthLabel(start!)}`;
                       return (
-                        <li key={c.slug} className="flex min-h-[5.5rem] items-center gap-3 py-3">
+                        <li key={c.slug} className={`flex items-center gap-3 py-3 ${ROW_H}`}>
                           <AudienceIcon audience={c.audience} size={32} />
                           <div className="min-w-0 flex-1">
                             <Link href={`/c/${c.slug}`} className="serif text-lg leading-tight hover:underline">{c.name}</Link>
@@ -591,11 +599,11 @@ export default async function Home() {
                 </div>
 
                 <div>
-                  <h3 className="label">Upcoming read-a-thons</h3>
+                  <h3 className="serif text-subheading">Upcoming read-a-thons</h3>
                   {shownMarathons.length > 0 ? (
                     <ul className="mt-2 divide-y divide-line border-y border-line">
                       {shownMarathons.map((m, i) => (
-                        <li key={m.slug ?? `${m.marathonId}-${i}`} className="flex min-h-[5.5rem] flex-col justify-center py-3">
+                        <li key={m.slug ?? `${m.marathonId}-${i}`} className={`flex flex-col justify-center py-3 ${ROW_H}`}>
                           {m.slug ? (
                             <Link href={`/read-a-thons/e/${m.slug}`} className="serif text-lg leading-tight hover:underline">{m.title}</Link>
                           ) : (
@@ -607,9 +615,9 @@ export default async function Home() {
                       ))}
                     </ul>
                   ) : (
-                    <p className="mt-2 border-y border-line py-3 text-sm text-fg-muted">None scheduled yet.</p>
+                    <p className={`mt-2 flex items-center border-y border-line py-3 text-sm text-fg-muted ${ROW_H}`}>None scheduled yet.</p>
                   )}
-                  <Link href="/read-a-thons" className="btn-secondary mt-4 min-h-10 whitespace-nowrap px-3 text-sm">
+                  <Link href="/read-a-thons" className={`btn-secondary min-h-10 whitespace-nowrap px-3 text-sm ${BTN_GAP}`}>
                     {marathons.length > shownMarathons.length ? `See all ${marathons.length} read-a-thons` : "Plan a read-a-thon"}
                   </Link>
                 </div>
