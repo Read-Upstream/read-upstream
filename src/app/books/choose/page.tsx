@@ -18,7 +18,7 @@ export default async function ChoosePage({ searchParams }: PageProps<"/books/cho
   const index = BOOKS.map((b) => ({ slug: b.slug, t: b.t, a: b.a, n: b.l.length }));
   const without = (s: string) => `/books/choose?b=${slugs.filter((x) => x !== s).join(",")}`;
   return (
-    <div className="mx-auto max-w-5xl px-4 py-10">
+    <div className="page py-10">
       <p className="eyebrow"><Link href="/books" className="hover:underline">Books</Link> · Help us choose</p>
       <h1 className="mt-2 serif text-title">Help us choose</h1>
       <p className="mt-3 max-w-2xl text-lg">Put two to four candidate books side by side, then send your club one link to vote.</p>

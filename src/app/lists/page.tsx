@@ -30,7 +30,7 @@ export default async function ListsPage() {
     facts: clubBookFacts(c),
   }));
   return (
-    <div className="mx-auto max-w-5xl px-4 py-10">
+    <div className="page py-10">
       <h1 className="text-title">Book lists</h1>
       <p className="mt-3 max-w-2xl text-lg">
         Pick the lists you trust. Books rise by how many of your chosen lists include them, so the books that keep

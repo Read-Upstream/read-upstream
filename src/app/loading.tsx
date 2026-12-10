@@ -5,7 +5,7 @@
  */
 export default function Loading() {
   return (
-    <div role="status" aria-live="polite" className="mx-auto max-w-5xl px-4 py-10">
+    <div role="status" aria-live="polite" className="page py-10">
       <span className="sr-only">Loading…</span>
       <div aria-hidden="true" className="fixed inset-x-0 top-0 z-50 h-0.5 overflow-hidden bg-line/60">
         <div className="h-full w-1/3 animate-[ru-load_1.1s_ease-in-out_infinite] bg-accent" />

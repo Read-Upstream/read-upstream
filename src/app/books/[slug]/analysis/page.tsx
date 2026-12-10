@@ -53,7 +53,7 @@ export default async function AnalysisPage({ params }: PageProps<"/books/[slug]/
   const pagesKnown = ctx.guide?.facts?.pages ?? ctx.enrich?.pages ?? null;
 
   return (
-    <div className="mx-auto max-w-5xl px-4 py-10">
+    <div className="page py-10">
       <p className="eyebrow">
         <Link href="/books" className="hover:underline">Books</Link> · <Link href={bookHref(b)} className="hover:underline">{b.t}</Link> · In-depth analysis
       </p>

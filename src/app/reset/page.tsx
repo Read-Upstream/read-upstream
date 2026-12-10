@@ -9,7 +9,7 @@ export default async function Page({ searchParams }: PageProps<"/reset">) {
   const { t } = await searchParams;
   const token = typeof t === "string" ? t : "";
   return (
-    <div className="mx-auto max-w-md px-4 py-12">
+    <div className="page page-form py-12">
       <h1 className="text-title">Choose a new password</h1>
       {token ? (
         <div className="card mt-6 p-5">

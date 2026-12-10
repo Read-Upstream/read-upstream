@@ -18,3 +18,9 @@ export const SITE = {
     },
   ],
 };
+
+/**
+ * Clubs every Read Upstream account is invited to (Jordan, 10 Dec): their next meeting shows on
+ * everyone's My Events, and answering "I'm coming" or "Maybe" joins the club.
+ */
+export const OPEN_CLUBS: readonly string[] = ["read-upstream-parents"];

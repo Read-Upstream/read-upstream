@@ -41,7 +41,8 @@ import { Cover } from "@/components/Cover";
 import { CopyShare } from "@/components/CopyShare";
 import { AudienceIcon, CalendarIcon, KeyIcon, ListIcon, RecordIcon, ShareIcon, ShelfIcon } from "@/components/ClubIcons";
 import { QR_COLORS } from "@/design/brand";
-import { GENRES, defaultMix, type GenreCode } from "@/lib/genres";
+import { GENRES, defaultMix } from "@/lib/genres";
+import { TAGS, mixLabel } from "@/lib/tag-list";
 import { TIME_ZONES, isTimeZone } from "@/lib/where";
 
 type Props = { slug: string; orgKey: string; initial: OrganizerView; startInSetup: boolean };
@@ -279,7 +280,7 @@ function Setup({
   const placeHint = kids ? "Our living room, or the library story room" : "Our living room, or the library’s meeting room";
 
   return (
-    <div className="mx-auto max-w-2xl px-4 py-8 sm:py-12">
+    <div className="page py-8 sm:py-12">
       <div className="flex items-center gap-3">
         <AudienceIcon audience={c.audience} size={44} />
         <div>
@@ -612,7 +613,7 @@ function Dashboard({ auth, view, setView }: { auth: Auth; view: OrganizerView; s
   const recordable = tonight ?? past[0] ?? upcoming[0] ?? null;
 
   return (
-    <div className="mx-auto max-w-3xl px-4 py-8 sm:py-12">
+    <div className="page py-8 sm:py-12">
       <p className="eyebrow">Organizer tools</p>
       <div className="mt-1 flex flex-wrap items-end justify-between gap-3">
         <h1 className="text-title">{c.name}</h1>
@@ -1477,9 +1478,42 @@ function MixSection({ auth, view, setView }: { auth: Auth; view: OrganizerView; 
   const act = useAction(auth, setView);
   const initial = view.mix ?? defaultMix(isKidsClub(view.chapter.audience));
   const [editing, setEditing] = useState(!view.mix);
-  const [shares, setShares] = useState<Partial<Record<GenreCode, number>>>(initial.targets);
+  const [shares, setShares] = useState<Record<string, number>>(initial.targets);
   const sum = Object.values(shares).reduce<number>((a, b) => a + (b ?? 0), 0);
   const rep = view.report;
+  const toggle = (key: string, on: boolean) =>
+    setShares((s) => {
+      const n = { ...s };
+      if (on) n[key] = 10;
+      else delete n[key];
+      return n;
+    });
+  const row = (key: string, label: string, whole = false) => {
+    const v = shares[key];
+    const on = v != null;
+    return (
+      <li key={key} className="flex min-h-11 items-center gap-2">
+        <input id={`mix-${key}`} type="checkbox" className="check" checked={on} onChange={(e) => toggle(key, e.target.checked)} />
+        <label htmlFor={`mix-${key}`} className={`flex-1 ${whole ? "font-semibold" : ""}`}>{label}</label>
+        {on && (
+          <span className="flex items-center gap-1">
+            <input
+              type="number"
+              inputMode="numeric"
+              min={5}
+              max={100}
+              step={5}
+              value={v}
+              aria-label={`${label} share`}
+              onChange={(e) => setShares((s) => ({ ...s, [key]: Number(e.target.value) }))}
+              className="field w-20 py-1"
+            />
+            <span aria-hidden="true">%</span>
+          </span>
+        )}
+      </li>
+    );
+  };
 
   return (
     <section className="mt-10" aria-labelledby="mix">
@@ -1488,53 +1522,34 @@ function MixSection({ auth, view, setView }: { auth: Auth; view: OrganizerView; 
         <h2 id="mix" className="text-heading">Switch it up</h2>
       </div>
       <p className="mt-1 text-fg-muted">
-        Choose the kinds of books your club wants and the share of each over time. Every Monday you get six picks for whatever you&rsquo;ve read least of.
+        Choose the kinds of books your club wants and the share of each over time. Pick a whole type, or open it and pick
+        the same category tags the rest of the site uses. Every Monday members get up to 20 picks for whatever you&rsquo;ve read least of.
       </p>
 
       <div className="card mt-4 p-5">
         {editing ? (
           <>
-            <ul className="grid gap-2 sm:grid-cols-2">
+            <div className="divide-y divide-line">
               {GENRES.map((g) => {
-                const v = shares[g.code];
-                const on = v != null;
+                const tags = TAGS.filter((t) => t.genre === g.code);
+                const chosen = [g.code, ...tags.map((t) => t.id)].filter((k) => shares[k] != null).length;
                 return (
-                  <li key={g.code} className="flex min-h-11 items-center gap-2">
-                    <input
-                      id={`g-${g.code}`}
-                      type="checkbox"
-                      className="check"
-                      checked={on}
-                      onChange={(e) =>
-                        setShares((s) => {
-                          const n = { ...s };
-                          if (e.target.checked) n[g.code] = 10;
-                          else delete n[g.code];
-                          return n;
-                        })
-                      }
-                    />
-                    <label htmlFor={`g-${g.code}`} className="flex-1">{g.label}</label>
-                    {on && (
-                      <span className="flex items-center gap-1">
-                        <input
-                          type="number"
-                          inputMode="numeric"
-                          min={5}
-                          max={100}
-                          step={5}
-                          value={v}
-                          aria-label={`${g.label} share`}
-                          onChange={(e) => setShares((s) => ({ ...s, [g.code]: Number(e.target.value) }))}
-                          className="field w-20 py-1"
-                        />
-                        <span aria-hidden="true">%</span>
+                  <details key={g.code} className="group py-1" open={chosen > 0 || undefined}>
+                    <summary className="flex min-h-11 cursor-pointer list-none items-center justify-between gap-3 font-semibold">
+                      <span>
+                        {g.label}
+                        {chosen > 0 && <span className="ml-2 text-sm font-normal text-fg-muted">{chosen} chosen</span>}
                       </span>
-                    )}
-                  </li>
+                      <span aria-hidden="true" className="text-fg-muted transition-transform group-open:rotate-90">›</span>
+                    </summary>
+                    <ul className="mb-2 grid gap-x-6 pl-1 sm:grid-cols-2">
+                      {row(g.code, `All ${g.label.toLowerCase()}`, true)}
+                      {tags.map((t) => row(t.id, t.label))}
+                    </ul>
+                  </details>
                 );
               })}
-            </ul>
+            </div>
             <p className={`mt-3 text-sm ${sum === 100 ? "text-fg-muted" : "font-semibold"}`}>
               Total: {sum}%{sum === 100 ? "" : " (needs to be 100%)"}
             </p>
@@ -1556,9 +1571,9 @@ function MixSection({ auth, view, setView }: { auth: Auth; view: OrganizerView; 
         ) : (
           <>
             <ul className="space-y-1">
-              {(Object.entries(view.mix?.targets ?? {}) as [GenreCode, number][]).map(([code, t]) => (
+              {Object.entries(view.mix?.targets ?? {}).map(([code, t]) => (
                 <li key={code} className="flex justify-between gap-3">
-                  <span>{GENRES.find((g) => g.code === code)?.label}</span>
+                  <span>{mixLabel(code)}</span>
                   <span className="text-fg-muted">
                     {t}% target{rep.window ? ` · ${rep.counts[code] ?? 0} of last ${rep.window}` : ""}
                   </span>
@@ -1567,7 +1582,7 @@ function MixSection({ auth, view, setView }: { auth: Auth; view: OrganizerView; 
             </ul>
             {rep.unknown > 0 && (
               <p className="mt-2 text-xs text-fg-muted">
-                {rep.unknown} recent {rep.unknown === 1 ? "book isn't" : "books aren't"} in our catalog, so {rep.unknown === 1 ? "it isn't" : "they aren't"} counted.
+                {rep.unknown} recent {rep.unknown === 1 ? "book isn't" : "books aren't"} tagged yet, so {rep.unknown === 1 ? "it isn't" : "they aren't"} counted.
               </p>
             )}
             <button type="button" onClick={() => setEditing(true)} className="link mt-3 text-sm">Change the mix</button>

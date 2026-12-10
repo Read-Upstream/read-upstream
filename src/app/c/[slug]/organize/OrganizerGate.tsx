@@ -23,10 +23,10 @@ export function OrganizerGate({ slug, tried, signedIn }: { slug: string; tried: 
     if (!tried && saved) router.replace(`/c/${slug}/organize?k=${encodeURIComponent(saved)}`);
   }, [slug, tried, saved, router]);
 
-  if (checking) return <p className="mx-auto max-w-xl px-4 py-12 text-fg-muted">Opening organizer tools…</p>;
+  if (checking) return <p className="page py-12 text-fg-muted">Opening organizer tools…</p>;
 
   return (
-    <div className="mx-auto max-w-xl px-4 py-12">
+    <div className="page py-12">
       <KeyIcon size={48} />
       <h1 className="mt-3 text-title">Organizer tools</h1>
       <p className="mt-3">

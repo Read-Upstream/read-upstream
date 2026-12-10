@@ -64,8 +64,20 @@ export function MeetingRecord({ m }: { m: Meeting }) {
 }
 
 /** `tz`: online clubs only. The time is in the club's zone, and readers elsewhere also see their own time. */
-export function MeetingHeader({ m, time, tz, big = false }: { m: Meeting; time?: string | null; tz?: string | null; big?: boolean }) {
+/** The eyebrow over a meeting: "No. 2 · Sat, Dec 12, 2026, 8 PM", or just the month when that's all that's known or shown. */
+export function MeetingWhen({ m, time, tz, prefix, className = "eyebrow" }: { m: Meeting; time?: string | null; tz?: string | null; prefix?: string; className?: string }) {
   const timed = Boolean(time && m.date_precision === "day" && !isUndated(m.date));
+  return (
+    <p className={className}>
+      {prefix ? `${prefix} · ` : ""}No. {m.number}
+      {meetingDateLabel(m) ? ` · ${meetingDateLabel(m)}` : ""}
+      {timed ? `, ${time}${tz ? ` ${zoneShort(tz)}` : ""}` : ""}
+      {timed && tz ? <YourTime date={m.date} time={time ?? null} tz={tz} className="normal-case" /> : null}
+    </p>
+  );
+}
+
+export function MeetingHeader({ m, time, tz, big = false }: { m: Meeting; time?: string | null; tz?: string | null; big?: boolean }) {
   return (
     <div className="flex gap-4">
       <Cover
@@ -75,12 +87,7 @@ export function MeetingHeader({ m, time, tz, big = false }: { m: Meeting; time?:
         className={big ? "w-24 text-[11px] sm:w-28" : "w-16 text-[9px]"}
       />
       <div className="min-w-0">
-        <p className="eyebrow">
-          No. {m.number}
-          {meetingDateLabel(m) ? ` · ${meetingDateLabel(m)}` : ""}
-          {timed ? `, ${time}${tz ? ` ${zoneShort(tz)}` : ""}` : ""}
-          {timed && tz ? <YourTime date={m.date} time={time ?? null} tz={tz} className="normal-case" /> : null}
-        </p>
+        <MeetingWhen m={m} time={time} tz={tz} />
         <h3 className={`${big ? "text-heading" : "text-subheading"} mt-1 leading-snug`}>
           {m.book_title ? <em className="not-italic">{m.book_title}</em> : "Book to be chosen"}
         </h3>

@@ -8,17 +8,19 @@ import { RemindersToggle } from "./RemindersToggle";
 import { ClubEmailsToggle } from "./ClubEmailsToggle";
 import { clubEmailsOn } from "@/lib/club-email";
 import { emailOn } from "@/lib/email";
-import { AUDIENCE_LABEL } from "@/lib/clubs";
+import { AUDIENCE_LABEL, publicClub } from "@/lib/clubs";
+import { OPEN_CLUBS } from "@/lib/site";
+import { getMarathon } from "@/lib/marathons";
+import { meetingDateLabel } from "@/lib/history";
 import type { Audience } from "@/lib/types";
 import { AudienceIcon } from "@/components/ClubIcons";
 import { HomeScreenSteps } from "@/components/HomeScreenSteps";
-import { SignOutButton } from "./SignOutButton";
 import { getChapter } from "@/lib/db";
 import { detailsFor, historyOf, myRsvps, type Answer } from "@/lib/meetings";
 import { Stars } from "@/components/Stars";
-import { formatDate, todayISO } from "@/lib/dates";
+import { todayISO } from "@/lib/dates";
 import { Cover } from "@/components/Cover";
-import { marathonsOrganizedBy } from "@/lib/marathon-events";
+import { marathonCover, marathonsOrganizedBy } from "@/lib/marathon-events";
 import { dateLabel } from "@/lib/marathon-event-types";
 import { appConfig, getConnection } from "@/lib/connections";
 
@@ -44,7 +46,26 @@ export default async function Me() {
       return { club, c, m };
     }),
   );
-  const ids = nexts.flatMap((x) => (x.m ? [x.m.id] : []));
+  // Clubs open to every account (OPEN_CLUBS): their next meeting shows here as an invitation,
+  // with only what visitors see (the month), until the person answers yes or maybe and joins.
+  const invites = (
+    await Promise.all(
+      OPEN_CLUBS.filter((slug) => !clubs.some((c) => c.slug === slug)).map(async (slug) => {
+        const full = await getChapter(slug).catch(() => null);
+        if (!full) return null;
+        const c = publicClub(full);
+        const m = c.meetings.find((x) => x.date >= today) ?? null;
+        return m ? { club: { slug, name: c.name }, c, m, invited: true } : null;
+      }),
+    )
+  ).filter((x) => x !== null);
+  const covers = await Promise.all(
+    marathons.map((m) => {
+      const book = getMarathon(m.marathonId);
+      return book ? marathonCover(book).catch(() => null) : Promise.resolve(null);
+    }),
+  );
+  const ids = [...nexts, ...invites].flatMap((x) => (x.m ? [x.m.id] : []));
   const [details, answers, history] = await Promise.all([detailsFor(ids), myRsvps(me.id, ids), historyOf(me.id)]);
   const read = nexts
     .flatMap(({ club, c }) => (c?.meetings ?? []).filter((m) => m.date <= today && history[m.id]).map((m) => ({ club, m, h: history[m.id] })))
@@ -53,10 +74,12 @@ export default async function Me() {
   const finishedCount = read.filter((x) => x.h.finished).length;
   const app = appConfig();
   const linked = app ? await getConnection(me.id, app.id) : null;
-  const upcoming = nexts.filter((x) => x.m).sort((a, b) => a.m!.date.localeCompare(b.m!.date));
+  const upcoming = [...nexts.filter((x) => x.m).map((x) => ({ ...x, invited: false })), ...invites]
+    .filter((x) => !(x.invited && answers[x.m!.id] === "no"))
+    .sort((a, b) => a.m!.date.localeCompare(b.m!.date));
 
   return (
-    <div className="mx-auto max-w-2xl px-4 py-10">
+    <div className="page py-10">
       <p className="eyebrow">Signed in as {me.name}</p>
       <h1 className="mt-1 text-title">My Events</h1>
 
@@ -64,22 +87,25 @@ export default async function Me() {
         <section className="mt-6" aria-labelledby="coming-up">
           <h2 id="coming-up" className="text-heading">Coming up</h2>
           <ul className="mt-3 space-y-3">
-            {upcoming.map(({ club, c, m }) => {
-              const d = details[m!.id];
+            {upcoming.map(({ club, c, m, invited }) => {
+              const d = invited ? undefined : details[m!.id];
               const a = answers[m!.id];
+              // A time only when the day is set: a tentative date shows just its month.
+              const time = m!.date_precision === "day" ? d?.start_time ?? c?.meeting_time ?? null : null;
               return (
                 <li key={club.slug}>
                   <Link href={`/c/${club.slug}/m/${m!.number}`} className="card flex gap-4 p-4 no-underline hover:border-fg">
                     <Cover src={m!.book_cover_url} title={m!.book_title ?? "Book to be chosen"} author={m!.book_author} className="w-14 shrink-0 text-[7px]" />
                     <span className="min-w-0 flex-1">
                       <span className="eyebrow block">
-                        {formatDate(m!.date)}
-                        {(d?.start_time ?? c?.meeting_time) ? `, ${d?.start_time ?? c?.meeting_time}` : ""}
-                        {c?.virtual && c.time_zone && (d?.start_time ?? c.meeting_time) ? ` ${zoneShort(c.time_zone)}` : ""}
-                        {c?.virtual && c.time_zone ? <YourTime date={m!.date} time={d?.start_time ?? c.meeting_time} tz={c.time_zone} className="normal-case" /> : null}
+                        {invited ? "You're invited · " : ""}
+                        {meetingDateLabel(m!)}
+                        {time ? `, ${time}` : ""}
+                        {c?.virtual && c.time_zone && time ? ` ${zoneShort(c.time_zone)}` : ""}
+                        {c?.virtual && c.time_zone && time ? <YourTime date={m!.date} time={time} tz={c.time_zone} className="normal-case" /> : null}
                       </span>
                       <span className="serif block text-subheading leading-tight text-fg">{m!.book_title ?? "Book to be chosen"}</span>
-                      <span className="block text-sm text-fg-muted">{club.name}{c?.virtual ? " · Online" : (d?.place ?? c?.place) ? ` · ${d?.place ?? c?.place}` : ""}</span>
+                      <span className="block text-sm text-fg-muted">{club.name}{c?.virtual ? " · Online" : (d?.place ?? c?.place) ? ` · ${d?.place ?? c?.place}` : c?.town ? ` · ${c.town}` : ""}</span>
                       <span className={`mt-1 block text-sm ${a ? "text-fg" : "font-semibold text-fg"}`}>{a ? ANSWER[a] : "RSVP now"}</span>
                     </span>
                   </Link>
@@ -129,11 +155,13 @@ export default async function Me() {
         <section className="mt-10" aria-labelledby="my-marathons">
           <h2 id="my-marathons" className="text-heading">Read-a-thons you organize</h2>
           <ul className="mt-3 space-y-3">
-            {marathons.map((m) => (
-              <li key={m.slug} className="card p-4">
+            {marathons.map((m, i) => (
+              <li key={m.slug} className="card flex gap-4 p-4">
+                <Cover src={covers[i]} title={m.title} author={getMarathon(m.marathonId)?.tradition ?? null} className="w-14 shrink-0 self-start text-[7px]" />
+                <div className="min-w-0 flex-1">
                 <p className="eyebrow">
                   {m.finalDate
-                    ? dateLabel(m.finalDate, m.days)
+                    ? dateLabel(m.finalDate, m.days, m.monthOnly)
                     : m.dates.length
                       ? `Choosing between ${m.dates.length} ${m.dates.length === 1 ? "date" : "dates"}`
                       : "No date yet"}
@@ -146,6 +174,7 @@ export default async function Me() {
                   <Link href={`/read-a-thons/e/${m.slug}/organize`} className="link">Replies and headcount</Link>
                   <Link href={`/read-a-thons/e/${m.slug}`} className="link">Invite page</Link>
                 </span>
+                </div>
               </li>
             ))}
           </ul>
@@ -171,7 +200,8 @@ export default async function Me() {
                   <span className="min-w-0 flex-1">
                     <span className="serif block text-lg leading-tight text-fg">{m.book_title ?? `No. ${m.number}`}</span>
                     <span className="block text-sm text-fg-muted">
-                      {club.name} · {formatDate(m.date, { weekday: false })}
+                      {club.name}
+                      {meetingDateLabel(m, { weekday: false }) ? ` · ${meetingDateLabel(m, { weekday: false })}` : ""}
                       {h.attended ? " · came" : ""}
                     </span>
                   </span>
@@ -210,10 +240,6 @@ export default async function Me() {
 
       <div className="mt-10">
         <HomeScreenSteps />
-      </div>
-
-      <div className="mt-10 border-t border-line pt-6">
-        <SignOutButton />
       </div>
     </div>
   );

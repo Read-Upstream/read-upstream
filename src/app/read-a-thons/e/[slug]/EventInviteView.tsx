@@ -31,7 +31,7 @@ export function EventInviteView({ ev, m, top }: { ev: PublicEvent; m: Marathon; 
   );
 
   return (
-    <div className="@container mx-auto max-w-3xl px-4 py-10">
+    <div className="@container page py-10">
       {top}
       <div className="card overflow-hidden">
         <div className="bg-band px-6 py-8 text-on-band">
@@ -43,14 +43,14 @@ export function EventInviteView({ ev, m, top }: { ev: PublicEvent; m: Marathon; 
           {ev.finalDate ? (
             <div>
               <p className="eyebrow">It&rsquo;s on</p>
-              <p className="serif mt-1 text-headline leading-tight">{dateLabel(ev.finalDate, d.days.length)}</p>
+              <p className="serif mt-1 text-headline leading-tight">{dateLabel(ev.finalDate, d.days.length, d.monthOnly)}</p>
             </div>
           ) : (
             <div>
               <p className="eyebrow">Help pick the date</p>
               <ul className="mt-2 space-y-1">
                 {d.dates.map((x) => (
-                  <li key={x} className="serif text-heading leading-tight">{dateLabel(x, d.days.length)}</li>
+                  <li key={x} className="serif text-heading leading-tight">{dateLabel(x, d.days.length, d.monthOnly)}</li>
                 ))}
               </ul>
               {d.replyBy && <p className="mt-3 font-semibold">Please reply by {fmtDate(d.replyBy)}.</p>}

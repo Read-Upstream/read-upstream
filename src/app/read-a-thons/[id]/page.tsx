@@ -28,7 +28,7 @@ export default async function MarathonPage({ params }: PageProps<"/read-a-thons/
   const notes = m.chunks.filter((c) => c.setup);
 
   return (
-    <div className="mx-auto max-w-5xl px-4 py-10">
+    <div className="page py-10">
       <p className="eyebrow print:hidden">
         <Link href="/read-a-thons" className="hover:underline">Read-a-thons</Link>
         {m.shelf !== "Scripture" && <> · {m.tradition}</>}

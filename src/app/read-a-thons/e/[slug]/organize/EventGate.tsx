@@ -21,10 +21,10 @@ export function EventGate({ slug, tried }: { slug: string; tried: boolean }) {
     if (!tried && saved) router.replace(`/read-a-thons/e/${slug}/organize?k=${encodeURIComponent(saved)}`);
   }, [slug, tried, saved, router]);
 
-  if (checking) return <p className="mx-auto max-w-xl px-4 py-12 text-fg-muted">Opening organizer tools…</p>;
+  if (checking) return <p className="page py-12 text-fg-muted">Opening organizer tools…</p>;
 
   return (
-    <div className="mx-auto max-w-xl px-4 py-12">
+    <div className="page py-12">
       <h1 className="text-title">Read-a-thon organizer</h1>
       <p className="mt-3">Paste the private organizer link you saved when you made the invite. On the phone you made it from, this page opens by itself.</p>
       <form

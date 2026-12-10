@@ -9,6 +9,7 @@ export const dynamic = "force-dynamic";
 /**
  * "Add to calendar". Signed in: opens Google Calendar with the meeting filled in
  * (?as=outlook: Outlook on the web; ?as=ics: an .ics file for Apple Calendar and desktop Outlook). Signed out: asks you to sign in first.
+ * Members only: anyone else goes back to the meeting page, which shows them just the month.
  */
 export async function GET(req: Request, ctx: RouteContext<"/c/[slug]/m/[number]/calendar">) {
   const { slug, number } = await ctx.params;
@@ -22,6 +23,8 @@ export async function GET(req: Request, ctx: RouteContext<"/c/[slug]/m/[number]/
   if (!c || !m || m.date === UNDATED) return new Response("Not found", { status: 404 });
 
   const [d, role] = await Promise.all([detailsFor([m.id]).then((x) => x[m.id]), roleIn(c.id, me.id)]);
+  // Where and when a club meets is for its members (Jordan, 10 Dec).
+  if (!role) return Response.redirect(new URL(`/c/${slug}/m/${number}`, u), 303);
   // Only members get the street address in their calendar.
   const priv = role ? await chapterPrivate(slug) : null;
   const address = role && !c.virtual ? (await meetingAddress(m.id))?.address ?? priv?.address ?? null : null;

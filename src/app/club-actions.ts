@@ -9,7 +9,7 @@ import { randomBytes } from "crypto";
 import { createClub, placeHistory, rawChapter, removeMeeting, saveMeeting, updateClub, type ChapterPatch, type NewMeeting } from "@/lib/db";
 import { MAX_HISTORY_ROWS, parseHistory, placeDates } from "@/lib/history";
 import { organizerAccess, withExtras, type OrganizerData } from "@/lib/organizer";
-import { cleanMix } from "@/lib/genres";
+import { cleanMix } from "@/lib/tag-list";
 import { addMember, addProposal, currentPerson, getProposal, removeMember, setProposalStatus } from "@/lib/members";
 import {
   CRITERIA_SUGGESTIONS,

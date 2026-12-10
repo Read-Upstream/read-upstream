@@ -75,7 +75,7 @@ function Ratio({ v, min }: { v: number; min: number }) {
 
 export default function DesignSystem() {
   return (
-    <div className="mx-auto max-w-5xl px-4 py-10">
+    <div className="page py-10">
       <p className="eyebrow">Read Upstream</p>
       <h1 className="mt-2 text-title">Design system</h1>
       <p className="mt-4 max-w-2xl text-lg">
@@ -464,7 +464,7 @@ export default function DesignSystem() {
                     { t: "The Anxious Generation", a: "Jonathan Haidt", src: null, rating: 4, note: "2 clubs", noteTitle: "Man Book Club, 21st Century Parenting Book Club" },
                     { t: "The Screwtape Letters", a: "C. S. Lewis", src: null, rating: 5, note: "Man Book Club" },
                     { t: "Endurance", a: "Alfred Lansing", src: null, rating: 5, note: "Man Book Club" },
-                    { t: "The New Dark Ages", a: "James Marriott", src: null, rating: 4.5, note: "Dad Book Club, Provo" },
+                    { t: "The New Dark Ages", a: "James Marriott", src: null, rating: 4.5, note: "Dad Book Club" },
                   ]}
                 />
               </div>

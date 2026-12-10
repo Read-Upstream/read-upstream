@@ -182,7 +182,7 @@ export function RecordClient({
   const m = snap.meeting;
 
   return (
-    <div className="mx-auto max-w-xl px-4 pb-16 pt-6">
+    <div className="page page-form pb-16 pt-6">
       <p className="eyebrow">{chapterName} · Meeting record</p>
       <div className="mt-3">
         <MeetingHeader m={m} time={meetingTime} />

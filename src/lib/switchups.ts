@@ -1,18 +1,32 @@
 import "server-only";
 import booksData from "@/data/books.json";
 import genresData from "@/data/book-genres.json";
-import { GENRES, genreLabel, type GenreCode, type Mix } from "./genres";
+import { GENRES, type GenreCode, type Mix } from "./genres";
+import { mixLabel, tagsForId, tagsForTitle } from "./tags";
 import { todayISO } from "./dates";
+import { bookById, bookHref, coverFor, isKidsBook, readWithKids } from "./books";
+import { isKidsClub } from "./clubs";
 import type { ChapterWithMeetings } from "./types";
 
 /**
- * Weekly "switch it up" picks: six catalog books chosen for what would diversify a
- * club's reading most, given its target mix. Same six all week; new ones each Monday.
+ * Weekly "switch it up" picks: catalog books chosen for what would diversify a club's
+ * reading most, given its target mix. Six for organizer tools; up to 20 for the club page's
+ * book row. Same picks all week; new ones each Monday.
  */
 
-type Book = { id: number; t: string; a: string; y: number | null; c?: number };
-export type Pick = { id: number; title: string; author: string; year: number | null; genre: string; reason: string };
-export type MixReport = { window: number; counts: Partial<Record<GenreCode, number>>; unknown: number };
+type Book = { id: number; t: string; a: string; y: number | null; c?: number; l?: string[] };
+export type Pick = {
+  id: number;
+  title: string;
+  author: string;
+  year: number | null;
+  genre: string;
+  reason: string;
+  cover: string | null;
+  href: string | null;
+};
+/** How many of the club's recent books fall under each mix key (a category tag or a whole genre). */
+export type MixReport = { window: number; counts: Record<string, number>; unknown: number };
 
 const BOOKS = (booksData as { books: Book[] }).books;
 const GENRE = genresData as Record<string, GenreCode>;
@@ -47,38 +61,55 @@ function seeded(seed: string) {
   };
 }
 
-/** What the club's recent reading looks like by type. */
+/** The mix keys a book counts toward: each of its category tags, and the genre each sits under. */
+function keysOf(tagIds: string[], genres: string[]) {
+  return new Set([...tagIds, ...genres]);
+}
+function keysForTitle(title: string): Set<string> | null {
+  const tags = tagsForTitle(title);
+  const b = BY_TITLE.get(norm(title));
+  const g = b ? GENRE[String(b.id)] : undefined;
+  if (!tags.length && !g) return null;
+  return keysOf(tags.map((t) => t.id), [...tags.map((t) => t.genre), ...(g ? [g] : [])]);
+}
+function keysForBook(b: Book) {
+  const tags = tagsForId(b.id);
+  const g = GENRE[String(b.id)];
+  return keysOf(tags.map((t) => t.id), [...tags.map((t) => t.genre), ...(g ? [g] : [])]);
+}
+
+/** What the club's recent reading looks like, by every tag and genre it touches. */
 export function mixReport(c: ChapterWithMeetings, today = todayISO()): MixReport & { eras: Record<string, number> } {
   const past = c.meetings.filter((m) => m.date < today && m.book_title).slice(-WINDOW);
-  const counts: Partial<Record<GenreCode, number>> = {};
+  const counts: Record<string, number> = {};
   const eras: Record<string, number> = { old: 0, mid: 0, new: 0 };
   let unknown = 0;
   for (const m of past) {
-    const b = BY_TITLE.get(norm(m.book_title!));
-    if (!b) {
+    const keys = keysForTitle(m.book_title!);
+    if (!keys) {
       unknown++;
       continue;
     }
-    const g = GENRE[String(b.id)];
-    counts[g] = (counts[g] ?? 0) + 1;
-    eras[era(b.y)]++;
+    for (const k of keys) counts[k] = (counts[k] ?? 0) + 1;
+    const b = BY_TITLE.get(norm(m.book_title!));
+    eras[era(b?.y ?? null)]++;
   }
   return { window: past.length - unknown, counts, unknown, eras };
 }
 
-export function weeklyPicks(c: ChapterWithMeetings, mix: Mix, exclude: string[] = [], week = weekOf()): Pick[] {
-  const targets = Object.entries(mix.targets) as [GenreCode, number][];
+export function weeklyPicks(c: ChapterWithMeetings, mix: Mix, exclude: string[] = [], week = weekOf(), count = COUNT): Pick[] {
+  const targets = Object.entries(mix.targets);
   if (!targets.length) return [];
   const rep = mixReport(c);
   const n = rep.window;
-  // How far below target each type is; if the club is right on target, follow the targets.
+  // How far below target each kind is; if the club is right on target, follow the targets.
   let weights = targets.map(([g, t]) => [g, Math.max(0, t / 100 - (n ? (rep.counts[g] ?? 0) / n : 0))] as const);
   if (weights.every(([, w]) => w === 0)) weights = targets.map(([g, t]) => [g, t / 100] as const);
   const total = weights.reduce((s, [, w]) => s + w, 0);
-  // Largest-remainder split of the six slots.
-  const raw = weights.map(([g, w]) => ({ g, exact: (w / total) * COUNT }));
+  // Largest-remainder split of the slots.
+  const raw = weights.map(([g, w]) => ({ g, exact: (w / total) * count }));
   const slots = new Map(raw.map((r) => [r.g, Math.floor(r.exact)]));
-  let left = COUNT - [...slots.values()].reduce((a, b) => a + b, 0);
+  let left = count - [...slots.values()].reduce((a, b) => a + b, 0);
   for (const r of [...raw].sort((a, b) => (b.exact % 1) - (a.exact % 1))) {
     if (left <= 0) break;
     slots.set(r.g, (slots.get(r.g) ?? 0) + 1);
@@ -88,32 +119,49 @@ export function weeklyPicks(c: ChapterWithMeetings, mix: Mix, exclude: string[] 
   const seen = new Set([...c.meetings.map((m) => m.book_title ?? ""), ...exclude].filter(Boolean).map(norm));
   const rand = seeded(`${c.id}:${week}`);
   const eraOrder = (["old", "mid", "new"] as const).slice().sort((a, b) => rep.eras[a] - rep.eras[b]);
+  // Grown-ups' clubs don't get picture books; kids' clubs get books to read with kids.
+  const kidsClub = isKidsClub(c.audience);
+  const fitsAudience = (b: Book) => {
+    const full = bookById(b.id);
+    if (!full) return !kidsClub;
+    return kidsClub ? readWithKids(full) : !isKidsBook(full);
+  };
   const picks: Pick[] = [];
   for (const [g, k] of slots) {
     if (!k) continue;
-    const pool = BOOKS.filter((b) => GENRE[String(b.id)] === g && !seen.has(norm(b.t)))
-      .sort((a, b) => (b.c ?? 0) - (a.c ?? 0))
+    const pool = BOOKS.filter((b) => keysForBook(b).has(g) && !seen.has(norm(b.t)) && fitsAudience(b))
+      // The most widely recommended first: how many book lists a book is on.
+      .sort((a, b) => (b.l?.length ?? 0) - (a.l?.length ?? 0))
       .slice(0, 60)
       .map((b) => ({ b, r: rand() }))
       .sort((a, b) => a.r - b.r)
-      // Within a type, lean toward the era the club reads least.
+      // Within a kind, lean toward the era the club reads least.
       .sort((a, b) => eraOrder.indexOf(era(a.b.y)) - eraOrder.indexOf(era(b.b.y)))
       .slice(0, k);
     const t = mix.targets[g] ?? 0;
     const have = rep.counts[g] ?? 0;
+    const label = mixLabel(g);
     for (const { b } of pool) {
       seen.add(norm(b.t));
+      const full = bookById(b.id);
       picks.push({
+        cover: full ? coverFor(full) : null,
+        href: full ? bookHref(full) : null,
         id: b.id,
         title: b.t,
         author: b.a,
         year: b.y,
-        genre: genreLabel(g),
-        reason: n ? `${genreLabel(g)}: ${have} of your last ${n}, target ${t}%` : `${genreLabel(g)}: target ${t}%`,
+        genre: label,
+        reason: n ? `${label}: ${have} of your last ${n}, target ${t}%` : `${label}: target ${t}%`,
       });
     }
   }
-  return picks;
+  // Deal the kinds out in turn, so a long row doesn't show five of one kind together.
+  const byType = new Map<string, Pick[]>();
+  for (const p of picks) byType.set(p.genre, [...(byType.get(p.genre) ?? []), p]);
+  const dealt: Pick[] = [];
+  for (let i = 0; dealt.length < picks.length; i++) for (const list of byType.values()) if (list[i]) dealt.push(list[i]);
+  return dealt;
 }
 
 export { GENRES };

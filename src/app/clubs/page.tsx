@@ -3,7 +3,7 @@ import type { Metadata } from "next";
 import { getListedChapters } from "@/lib/db";
 import { todayISO } from "@/lib/dates";
 import { AUDIENCE_LABEL, cityOf } from "@/lib/clubs";
-import { meetingDateLabel, monthLabel } from "@/lib/history";
+import { publicDateLabel, monthLabel } from "@/lib/history";
 import { AudienceIcon } from "@/components/ClubIcons";
 import { Cover } from "@/components/Cover";
 import { Stars } from "@/components/Stars";
@@ -90,7 +90,7 @@ export default async function ClubsPage() {
     .slice(0, 6);
 
   return (
-    <div className="mx-auto max-w-5xl px-4 py-10 sm:py-14">
+    <div className="page py-10 sm:py-14">
       <p className="eyebrow">The network</p>
       <h1 className="mt-2 max-w-3xl text-title">What clubs are reading</h1>
       <p className="mt-3 max-w-2xl text-lg">
@@ -143,7 +143,7 @@ export default async function ClubsPage() {
                             <Cover src={m.book_cover_url} title={m.book_title!} author={m.book_author} className="w-9 shrink-0 text-[5px]" />
                             <div className="min-w-0 text-sm leading-tight">
                               <p className="font-semibold text-fg">{m.book_title}</p>
-                              <p className="text-fg-muted">{[m.book_author, meetingDateLabel(m, { weekday: false })].filter(Boolean).join(" · ")}</p>
+                              <p className="text-fg-muted">{[m.book_author, publicDateLabel(m)].filter(Boolean).join(" · ")}</p>
                             </div>
                           </li>
                         ))}
@@ -232,7 +232,7 @@ export default async function ClubsPage() {
 }
 
 function ReadCard({ r }: { r: Read }) {
-  const label = meetingDateLabel(r.m, { weekday: false });
+  const label = publicDateLabel(r.m);
   return (
     <li>
       <Link href={`/c/${r.club.slug}#m${r.m.number}`} className="card flex h-full gap-4 p-4 no-underline transition-colors hover:border-fg">

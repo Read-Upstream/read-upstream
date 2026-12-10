@@ -92,7 +92,7 @@ export default async function ModulesPage() {
   const name = (id: string) => MODULES.find((m) => m.id === id)?.name ?? id;
 
   return (
-    <div className="mx-auto max-w-5xl px-4 py-10">
+    <div className="page py-10">
       <p className="eyebrow"><Link href="/books" className="hover:underline">Books</Link> · For reviewers</p>
       <h1 className="mt-2 text-title">Book page modules</h1>
       <p className="mt-3 max-w-2xl text-lg">

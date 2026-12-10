@@ -20,6 +20,7 @@ const theme = [
   "  --shadow-*: initial;",
   ...Object.entries(t.shadow).map(([k, v]) => `  --shadow-${k}: ${v.value};`),
   `  --spacing: ${t.space.base.value};`,
+  ...Object.entries(t.layout).map(([k, v]) => `  --container-${k}: ${v.value};`),
   `  --ease-standard: ${t.motion.ease.value};`,
   `  --default-transition-duration: ${t.motion.fast.value};`,
   `  --default-transition-timing-function: ${t.motion.ease.value};`,

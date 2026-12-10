@@ -48,7 +48,7 @@ export function EventOrganizer({
   const inviteUrl = `${origin}/read-a-thons/e/${slug}`;
   const orgUrl = `${origin}/read-a-thons/e/${slug}/organize?k=${encodeURIComponent(orgKey)}`;
   const message = `You're invited: ${bookTitle}, read aloud, cover to cover, with ${d.group}. ${
-    ev.finalDate ? `It's on ${dateLabel(ev.finalDate, d.days.length)}.` : "Which date works for your family?"
+    ev.finalDate ? `It's on ${dateLabel(ev.finalDate, d.days.length, d.monthOnly)}.` : "Which date works for your family?"
   } Reply here: ${inviteUrl}`;
 
   useEffect(() => {
@@ -81,7 +81,7 @@ export function EventOrganizer({
 
   if (editing)
     return (
-      <div className="mx-auto max-w-2xl px-4 py-10">
+      <div className="page py-10">
         <button type="button" className="link text-sm" onClick={() => setEditing(false)}>Back to organizer tools</button>
         <h1 className="mt-3 text-title">Edit the invite</h1>
         <div className="mt-6">
@@ -97,7 +97,7 @@ export function EventOrganizer({
     );
 
   return (
-    <div className="@container mx-auto max-w-4xl px-4 py-10">
+    <div className="@container page py-10">
       <p className="eyebrow">Read-a-thon organizer · private</p>
       <h1 className="mt-2 text-title">{d.group}: {bookTitle}</h1>
       <div className="mt-4 flex flex-wrap gap-3">

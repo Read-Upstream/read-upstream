@@ -163,6 +163,10 @@ export function EventForm({
             ))}
           </div>
           {e("dates") && <p role="alert" className="mt-1 font-semibold">{e("dates")}</p>}
+          <label className="mt-3 flex cursor-pointer items-center gap-2">
+            <input type="checkbox" name="monthOnly" value="yes" defaultChecked={d?.monthOnly} className="check" />
+            The day isn&rsquo;t settled yet. Show only the month.
+          </label>
         </div>
         <Field id="f-replyBy" label="Reply by (optional)">
           <input id="f-replyBy" name="replyBy" type="date" className="field @xl:w-60" defaultValue={d?.replyBy} />
