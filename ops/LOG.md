@@ -109,3 +109,8 @@ Newest first. One line per change that visitors can see, plus setup milestones.
 - Read-a-thons can be marked "the day isn't settled yet" (month only); the Book of Mormon read-a-thon is (migration 0035).
 - Switch it up uses the site's category tags (or whole types); picks favour books on the most lists and match the club's audience.
 - "Outside the feed" removed from suggestions, examples and every club's criteria (migration 0036).
+## 2026-12-10 Home screen steps on the homepage, open source line
+- "Put Read Upstream on your home screen" steps now sit beside "Start a book club" at the bottom of the homepage; the /home-screen page and its footer link are gone (/home-screen redirects to /#home-screen).
+- Homepage mission band says Read Upstream is open source and links to /developers.
+- /developers "Full reference" button has the GitHub mark.
+- Club audience icons for adults, parents, dads and moms show grown-ups only (no child figures).
