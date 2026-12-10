@@ -4,7 +4,9 @@ import path from "path";
 import { randomBytes, randomUUID } from "crypto";
 import { hashKey, keyMatches, serviceClient } from "./db";
 import { currentPerson } from "./members";
-import { MARATHONS } from "./marathons";
+import { MARATHONS, type Marathon } from "./marathons";
+import { bookByTitle, coverFor } from "./books";
+import { cachedCover, foundCover } from "./covers";
 import type { Answer, EventDetails, Visibility, Where, EventPrivate, Help, PublicEvent, Response } from "./marathon-event-types";
 
 /**
@@ -275,6 +277,8 @@ export type ListedMarathonEvent = {
   datePending: boolean;
   days: number;
   isPrivate: boolean;
+  /** Only the month is settled. */
+  monthOnly: boolean;
 };
 
 type ListedRow = EventRow;
@@ -330,6 +334,7 @@ export async function listedMarathonEvents(): Promise<ListedMarathonEvent[]> {
         datePending: !e.final_date,
         days,
         isPrivate,
+        monthOnly: Boolean(e.details.monthOnly),
       }];
     })
     .sort((a, b) => a.startDate.localeCompare(b.startDate));
@@ -363,7 +368,17 @@ export async function claimEvent(slug: string, key: string, personId: string) {
   });
 }
 
-export type MyMarathon = { slug: string; marathonId: string; title: string; group: string; town: string; dates: string[]; finalDate: string | null; days: number };
+export type MyMarathon = {
+  slug: string;
+  marathonId: string;
+  title: string;
+  group: string;
+  town: string;
+  dates: string[];
+  finalDate: string | null;
+  days: number;
+  monthOnly: boolean;
+};
 
 /** Marathons a person organizes, soonest first, for My Events. */
 export async function marathonsOrganizedBy(personId: string): Promise<MyMarathon[]> {
@@ -390,6 +405,19 @@ export async function marathonsOrganizedBy(personId: string): Promise<MyMarathon
       dates: e.details.dates ?? [],
       finalDate: e.final_date,
       days: Math.max(1, e.details.days?.length ?? 1),
+      monthOnly: Boolean(e.details.monthOnly),
     }))
     .sort((a, b) => (a.finalDate ?? [...a.dates].sort()[0] ?? "9999").localeCompare(b.finalDate ?? [...b.dates].sort()[0] ?? "9999"));
+}
+
+/** A read-a-thon book's cover: its own found cover (scripture art included), else the catalog book's
+ *  (newest edition), else Open Library then Google Books (cached a month). */
+export async function marathonCover(m: Pick<Marathon, "id" | "title" | "tradition" | "shelf">) {
+  const found = foundCover(`m:${m.id}`);
+  if (found) return found.u;
+  const b = bookByTitle(m.title);
+  const known = b ? coverFor(b) : null;
+  if (known) return known;
+  if (m.shelf === "Scripture") return null;
+  return cachedCover(m.title, m.tradition);
 }

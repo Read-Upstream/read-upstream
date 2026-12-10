@@ -23,6 +23,8 @@ export type EventDetails = {
   note: string;
   /** How times show on the invite: "5:00 PM" (12h, default) or "17:00" (24h). */
   timeFormat?: TimeFormat;
+  /** The day isn't settled yet: everywhere shows only the month ("January 2027"). */
+  monthOnly?: boolean;
 };
 
 export type TimeFormat = "12h" | "24h";
@@ -77,8 +79,9 @@ export function nextDay(iso: string) {
   return new Date(Date.UTC(y, m - 1, d + 1)).toISOString().slice(0, 10);
 }
 
-/** "Friday, January 1, and Saturday, January 2" for a two-day format. */
-export function dateLabel(iso: string, days: number) {
+/** "Friday, January 1, and Saturday, January 2" for a two-day format; "January 2027" when only the month is settled. */
+export function dateLabel(iso: string, days: number, monthOnly = false) {
+  if (monthOnly) return fmtDate(iso, { month: "long", year: "numeric" });
   if (days < 2) return fmtDate(iso, { weekday: "long", month: "long", day: "numeric", year: "numeric" });
   return `${fmtDate(iso)} and ${fmtDate(nextDay(iso), { weekday: "long", month: "long", day: "numeric", year: "numeric" })}`;
 }

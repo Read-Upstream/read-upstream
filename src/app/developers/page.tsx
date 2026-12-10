@@ -44,7 +44,7 @@ function Table({ rows }: { rows: string[][] }) {
 
 export default function Developers() {
   return (
-    <div className="mx-auto max-w-2xl px-4 py-10">
+    <div className="page page-reading py-10">
       <p className="eyebrow">Developers</p>
       <h1 className="mt-1 text-title">Build on Read Upstream</h1>
       <p className="mt-4 text-lg">

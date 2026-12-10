@@ -18,7 +18,7 @@ export default function CoverCreditsPage() {
     return { key, c, title: m?.title ?? b?.t ?? key, href: m ? `/read-a-thons/${m.id}` : b ? bookHref(b) : null };
   });
   return (
-    <div className="mx-auto max-w-3xl px-4 py-10">
+    <div className="page page-reading py-10">
       <p className="eyebrow"><Link href="/books" className="hover:underline">Books</Link></p>
       <h1 className="mt-2 serif text-title">Cover picture credits</h1>
       <p className="mt-3 text-lg">

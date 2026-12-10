@@ -12,7 +12,7 @@ export const metadata: Metadata = {
 export default function BookMapPage() {
   const g = bookMap();
   return (
-    <div className="mx-auto max-w-6xl px-4 py-10">
+    <div className="page py-10">
       <p className="eyebrow"><Link href="/books" className="hover:underline">Books</Link> · Map</p>
       <h1 className="mt-2 serif text-title">The map of books</h1>
       <p className="mt-3 max-w-2xl text-lg">

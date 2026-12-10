@@ -4,15 +4,18 @@ import type { Metadata } from "next";
 import { chapterPrivate, getChapter } from "@/lib/db";
 import { videoLabel } from "@/lib/where";
 import { currentPerson, membersOf, roleIn } from "@/lib/members";
-import { attendanceFor, detailsFor, headCount, mapsUrl, meetingAddress, publicReviewsFor, questionsFor, reviewsFor, rsvpsFor } from "@/lib/meetings";
-import { isKidsClub } from "@/lib/clubs";
+import { attendanceFor, detailsFor, headCount, mapsUrl, meetingAddress, myRsvps, publicReviewsFor, questionsFor, reviewsFor, rsvpsFor } from "@/lib/meetings";
+import { isKidsClub, publicClub } from "@/lib/clubs";
 import { isUndated, todayISO } from "@/lib/dates";
-import { MeetingHeader, MeetingRecord } from "@/components/MeetingCard";
+import { MeetingRecord, MeetingWhen } from "@/components/MeetingCard";
+import { Cover } from "@/components/Cover";
 import { PinIcon, VideoIcon } from "@/components/ClubIcons";
 import { CalendarButtons } from "@/components/CalendarButtons";
 import { ReviewQuote } from "@/components/ReviewQuote";
 import { RecordOpener } from "../../RecordOpener";
 import { MeetingClient } from "./MeetingClient";
+import { OpenRsvp } from "./OpenRsvp";
+import { OPEN_CLUBS } from "@/lib/site";
 
 export const dynamic = "force-dynamic";
 
@@ -26,17 +29,21 @@ export async function generateMetadata({ params }: PageProps<"/c/[slug]/m/[numbe
 export default async function MeetingPage({ params }: PageProps<"/c/[slug]/m/[number]">) {
   const { slug, number } = await params;
   const n = Number(number);
-  const [c, me] = await Promise.all([getChapter(slug), currentPerson()]);
-  const m = c?.meetings.find((x) => x.number === n);
-  if (!c || !m) notFound();
+  const [club, me] = await Promise.all([getChapter(slug), currentPerson()]);
+  if (!club || !club.meetings.some((x) => x.number === n)) notFound();
+  const role = me ? await roleIn(club.id, me.id) : null;
+  // Visitors see the month and the city; the venue and time are for members.
+  const c = role ? club : publicClub(club);
+  const m = c.meetings.find((x) => x.number === n)!;
 
   const today = todayISO();
   const past = m.date < today;
-  const isToday = m.date === today;
+  const meetsToday = m.date === today;
+  // "Today" is for members; visitors see only the month.
+  const isToday = meetsToday && Boolean(role);
   const details = (await detailsFor([m.id]))[m.id];
-  const role = me ? await roleIn(c.id, me.id) : null;
-  const place = c.virtual ? null : details.place ?? c.place;
-  const time = details.start_time ?? c.meeting_time;
+  const place = c.virtual || !role ? null : details.place ?? c.place;
+  const time = role ? details.start_time ?? c.meeting_time : null;
 
   const member =
     me && role
@@ -65,6 +72,8 @@ export default async function MeetingPage({ params }: PageProps<"/c/[slug]/m/[nu
           };
         })()
       : null;
+  // A club open to every account: anyone signed in can answer, and yes or maybe joins them.
+  const open = !role && OPEN_CLUBS.includes(c.slug) ? { mine: me ? (await myRsvps(me.id, [m.id]))[m.id] ?? null : null } : null;
   const publicReviews = member ? [] : (await publicReviewsFor([m.id]))[m.id] ?? [];
   const host = member?.members.find((x) => x.id === details.host_id) ?? null;
   const address = member && !c.virtual ? member.ownAddress || member.clubAddress : "";
@@ -75,56 +84,64 @@ export default async function MeetingPage({ params }: PageProps<"/c/[slug]/m/[nu
   const next = c.meetings[index + 1];
 
   return (
-    <div className="mx-auto max-w-3xl px-4 py-10">
+    <div className="page py-10">
       <Link href={`/c/${c.slug}`} className="text-sm font-semibold text-fg underline">
         ‹ {c.name}
       </Link>
-      <p className="eyebrow mt-4">{past ? "Past meeting" : isToday ? "Today" : "Upcoming meeting"}</p>
-
-      <section className="card mt-2 p-5">
-        <MeetingHeader m={m} time={time} tz={c.virtual ? c.time_zone : null} big />
-        {(place || host || address || c.virtual) && <ul className="mt-4 space-y-1.5">
-          {place && (
-            <li className="flex items-center gap-2">
-              <PinIcon size={22} />
-              <span>{place}</span>
-            </li>
+      <header className="mt-6 flex gap-5 sm:gap-8">
+        <Cover
+          src={m.book_cover_url}
+          title={m.book_title ?? "Book to be chosen"}
+          author={m.book_author}
+          className="w-24 shrink-0 self-start text-[11px] sm:w-36 sm:text-[14px]"
+        />
+        <div className="min-w-0">
+          <MeetingWhen m={m} time={time} tz={c.virtual ? c.time_zone : null} prefix={isToday ? "Today" : undefined} />
+          <h1 className="mt-1 text-title">{m.book_title ?? "Book to be chosen"}</h1>
+          {m.book_author && <p className="serif mt-1 text-subheading text-fg-muted">{m.book_author}</p>}
+          {(place || host || address || c.virtual) && <ul className="mt-4 space-y-1.5">
+            {place && (
+              <li className="flex items-center gap-2">
+                <PinIcon size={22} />
+                <span>{place}</span>
+              </li>
+            )}
+            {address && (
+              <li className="flex items-center gap-2">
+                <PinIcon size={22} />
+                <a href={mapsUrl(address)} target="_blank" rel="noopener" className="link">{address}</a>
+              </li>
+            )}
+            {c.virtual && (
+              <li className="flex items-center gap-2">
+                <VideoIcon size={22} />
+                <span>
+                  Online, by video call
+                  {!role && !past && <span className="text-fg-muted"> · Members get the link</span>}
+                </span>
+              </li>
+            )}
+            {host && <li className="text-sm text-fg-muted">Hosted by {host.name}</li>}
+          </ul>}
+          {video && !past && (
+            <a href={video} target="_blank" rel="noopener noreferrer" className={`${isToday ? "btn-primary" : "btn-secondary"} mt-4 mr-2 gap-2`}>
+              <VideoIcon size={20} />
+              {videoLabel(video)}
+            </a>
           )}
-          {address && (
-            <li className="flex items-center gap-2">
-              <PinIcon size={22} />
-              <a href={mapsUrl(address)} target="_blank" rel="noopener" className="link">{address}</a>
-            </li>
+          {c.virtual && role && !video && !past && (
+            <p className="mt-4 text-sm text-fg-muted">The video link isn&rsquo;t set yet. Ask the organizer to add it.</p>
           )}
-          {c.virtual && (
-            <li className="flex items-center gap-2">
-              <VideoIcon size={22} />
-              <span>
-                Online, by video call
-                {!role && !past && <span className="text-fg-muted"> · Members get the link</span>}
-              </span>
-            </li>
+          {role && !past && !isUndated(m.date) && (
+            <CalendarButtons slug={c.slug} number={m.number} signedIn={Boolean(me)} dated={m.date_precision === "day"} className="mt-4" />
           )}
-          {host && <li className="text-sm text-fg-muted">Hosted by {host.name}</li>}
-        </ul>}
-        {video && !past && (
-          <a href={video} target="_blank" rel="noopener noreferrer" className={`${isToday ? "btn-primary" : "btn-secondary"} mt-4 mr-2 gap-2`}>
-            <VideoIcon size={20} />
-            {videoLabel(video)}
-          </a>
-        )}
-        {c.virtual && role && !video && !past && (
-          <p className="mt-4 text-sm text-fg-muted">The video link isn&rsquo;t set yet. Ask the organizer to add it.</p>
-        )}
-        {!past && !isUndated(m.date) && (
-          <CalendarButtons slug={c.slug} number={m.number} signedIn={Boolean(me)} dated={m.date_precision === "day"} className="mt-4" />
-        )}
-        {!past && member?.canRun && !m.imported && (
-          <Link href={`/c/${c.slug}/email`} className="btn-secondary ml-2 mt-4">
-            Email the club
-          </Link>
-        )}
-      </section>
+          {!past && member?.canRun && !m.imported && (
+            <Link href={`/c/${c.slug}/email`} className="btn-secondary ml-2 mt-4">
+              Email the club
+            </Link>
+          )}
+        </div>
+      </header>
 
       {m.imported ? (
         <p className="card mt-6 p-5 text-fg-muted">From the club&rsquo;s reading list before it moved to Read Upstream.</p>
@@ -149,6 +166,15 @@ export default async function MeetingPage({ params }: PageProps<"/c/[slug]/m/[nu
           details={{ place: details.place ?? "", start_time: details.start_time ?? "", host_id: details.host_id, address: member.ownAddress, video_url: details.video_url ?? "" }}
           defaults={{ place: c.place ?? "", time: c.meeting_time ?? "", address: member.clubAddress, virtual: c.virtual, video_url: member.videoUrl }}
         />
+      ) : open && !past ? (
+        me ? (
+          <OpenRsvp slug={c.slug} number={m.number} clubName={c.name} mine={open.mine} />
+        ) : (
+          <p className="card mt-6 p-5">
+            Everyone on Read Upstream is welcome at this one.{" "}
+            <Link href={`/signin?next=/c/${c.slug}/m/${m.number}`} className="link">Sign in to RSVP</Link>
+          </p>
+        )
       ) : (
         <p className="card mt-6 p-5">
           Members RSVP and add discussion questions here.{" "}
@@ -162,7 +188,7 @@ export default async function MeetingPage({ params }: PageProps<"/c/[slug]/m/[nu
         </p>
       )}
 
-      {(past || isToday) && !m.imported && (
+      {(past || meetsToday) && !m.imported && (
         <section className="mt-8" aria-labelledby="record">
           <h2 id="record" className="text-heading">The record</h2>
           <div className="card mt-3 p-5">

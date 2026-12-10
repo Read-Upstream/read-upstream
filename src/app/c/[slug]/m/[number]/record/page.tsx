@@ -19,7 +19,7 @@ export default async function RecordPage({ params, searchParams }: PageProps<"/c
 
   if (!snap) {
     return (
-      <div className="mx-auto max-w-xl px-4 py-12">
+      <div className="page page-form py-12">
         <h1 className="text-title">This record link isn&rsquo;t right</h1>
         <p className="mt-3">Ask your host to share the link again, or open it from the club page with the record code.</p>
         <Link href={`/c/${slug}`} className="btn-secondary mt-6">Back to the club page</Link>

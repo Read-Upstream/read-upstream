@@ -26,7 +26,7 @@ export default async function EmailClubPage({ params }: PageProps<"/c/[slug]/ema
   );
   if (!me) {
     return (
-      <div className="mx-auto max-w-2xl px-4 py-10">
+      <div className="page py-10">
         {back}
         <h1 className="text-heading mt-4">Email the club</h1>
         <p className="mt-3">
@@ -40,7 +40,7 @@ export default async function EmailClubPage({ params }: PageProps<"/c/[slug]/ema
   }
   if (!(await canEmailClub(c, me))) {
     return (
-      <div className="mx-auto max-w-2xl px-4 py-10">
+      <div className="page py-10">
         {back}
         <h1 className="text-heading mt-4">Email the club</h1>
         <p className="mt-3">Organizers, and the host of the next meeting, can email the club from here.</p>
@@ -65,7 +65,7 @@ export default async function EmailClubPage({ params }: PageProps<"/c/[slug]/ema
     welcome: buildTemplate("welcome", { ...data, member: "Sam" }),
   };
   return (
-    <div className="mx-auto max-w-2xl px-4 py-10">
+    <div className="page py-10">
       {back}
       <h1 className="text-heading mt-4">Email the club</h1>
       <p className="mt-2 text-fg-muted">

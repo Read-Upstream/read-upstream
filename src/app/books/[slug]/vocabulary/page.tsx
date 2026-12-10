@@ -19,7 +19,7 @@ export default async function VocabularySheet({ params }: PageProps<"/books/[slu
   if (!b || !an || !readWithKids(b)) notFound();
   const words = [...an.vocabulary.words_to_know].slice(0, 24).sort((x, y) => x.w.localeCompare(y.w));
   return (
-    <div className="mx-auto max-w-3xl px-4 py-10 print:max-w-none print:p-0">
+    <div className="page py-10 print:max-w-none print:p-0">
       <p className="eyebrow print:hidden"><Link href={bookHref(b)} className="hover:underline">{b.t}</Link> · Words to know</p>
       <div className="mt-2 flex flex-wrap items-end justify-between gap-4">
         <div>

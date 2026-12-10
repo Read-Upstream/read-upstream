@@ -9,7 +9,7 @@ export default async function UnsubscribePage({ searchParams }: PageProps<"/unsu
   const p = typeof sp.p === "string" ? sp.p : "";
   const t = typeof sp.t === "string" ? sp.t : "";
   return (
-    <div className="mx-auto max-w-lg px-5 py-16">
+    <div className="page page-form py-16">
       <h1 className="text-heading">Stop club emails</h1>
       <p className="mt-3 text-fg-muted">
         You won&rsquo;t get emails that organizers send to your clubs. Meeting reminders are separate, and you can change both on{" "}

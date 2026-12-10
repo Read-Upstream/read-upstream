@@ -7,7 +7,7 @@ export const metadata: Metadata = { title: "About", description: SITE.mission };
 
 export default function About() {
   return (
-    <div className="mx-auto max-w-2xl px-4 py-12">
+    <div className="page page-reading py-12">
       <Mark size={64} />
       <h1 className="mt-4 text-title">About Read Upstream</h1>
       <p className="serif mt-6 text-heading leading-snug">{SITE.vision}</p>

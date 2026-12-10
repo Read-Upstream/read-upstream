@@ -11,7 +11,7 @@ export default async function Page({ searchParams }: PageProps<"/signup">) {
   const to = typeof next === "string" && next.startsWith("/") && !next.startsWith("//") ? next : "/me";
   if (await currentPerson()) redirect(to);
   return (
-    <div className="mx-auto max-w-md px-4 py-12">
+    <div className="page page-form py-12">
       <h1 className="text-title">Create your account</h1>
       <p className="mt-2 text-fg-muted">
         One account for every book club you&rsquo;re in. No cost, no ads.

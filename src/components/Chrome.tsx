@@ -7,7 +7,7 @@ import { SITE } from "@/lib/site";
 export function Header() {
   return (
     <header className="border-b border-line print:hidden">
-      <div className="mx-auto flex max-w-5xl items-center justify-between gap-4 px-4 py-3">
+      <div className="page flex items-center justify-between gap-4 py-3">
         <Link href="/" className="flex items-center gap-2 no-underline" aria-label="Read Upstream, home">
           <Mark size={36} />
           <span className="serif text-subheading whitespace-nowrap text-fg">Read Upstream</span>
@@ -26,7 +26,7 @@ export function Header() {
 export function Footer() {
   return (
     <footer className="band mt-12 print:hidden">
-      <div className="mx-auto grid max-w-5xl gap-6 px-4 py-10 sm:grid-cols-[auto_1fr] sm:items-start">
+      <div className="page grid gap-6 py-10 sm:grid-cols-[auto_1fr] sm:items-start">
         <Mark size={48} onInk />
         <div className="space-y-2 text-sm leading-relaxed">
           <p className="serif text-lg text-on-band">Read Upstream</p>

@@ -7,7 +7,7 @@ export const STEPS = [
   },
   {
     title: "Set your book criteria",
-    body: "A few plain rules make choosing easy. The Provo dads read books on Audible that run 5 to 18 hours, outside the feed, that tie back to fatherhood. Yours can be anything that fits your people.",
+    body: "A few plain rules make choosing easy. The Provo dads read books on Audible that run 5 to 18 hours and tie back to fatherhood. Yours can be anything that fits your people.",
   },
   {
     title: "Choose the first book",

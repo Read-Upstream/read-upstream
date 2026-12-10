@@ -55,7 +55,7 @@ export const CLUB_BOOK_GUIDES: BookGuide[] = [
     further: [{ label: "Find it in a library (WorldCat)", url: "https://search.worldcat.org/search?q=How+the+West+Won+Rodney+Stark", by: "OCLC" }],
     sources: [{ label: "Open Library record", url: "https://openlibrary.org/search?q=How+the+West+Won+Rodney+Stark", by: "Internet Archive" }],
     credits: [CREDIT],
-    changelog: [{ version: "0.1.0", date: "2026-12-10", note: "First draft, for Dad Book Club, Provo’s meeting on 12 Dec 2026." }],
+    changelog: [{ version: "0.1.0", date: "2026-12-10", note: "First draft, for Dad Book Club’s meeting in Provo on 12 Dec 2026." }],
   },
   {
     slug: "the-new-dark-ages",
@@ -100,7 +100,7 @@ export const CLUB_BOOK_GUIDES: BookGuide[] = [
     ],
     sources: [{ label: "Publisher’s page", url: "https://www.penguinrandomhouse.com/books/829140/the-new-dark-ages-by-james-marriott/", by: "Penguin Random House" }],
     credits: [CREDIT],
-    changelog: [{ version: "0.1.0", date: "2026-12-10", note: "First draft, for Dad Book Club, Provo’s record of its first meeting." }],
+    changelog: [{ version: "0.1.0", date: "2026-12-10", note: "First draft, for Dad Book Club’s record of its first meeting in Provo." }],
   },
   {
     slug: "the-anxious-generation",

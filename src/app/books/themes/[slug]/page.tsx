@@ -16,7 +16,7 @@ export default async function ShelfPage({ params }: PageProps<"/books/themes/[sl
   const s = shelfBySlug(slug);
   if (!s) notFound();
   return (
-    <div className="mx-auto max-w-5xl px-4 py-10">
+    <div className="page py-10">
       <p className="eyebrow"><Link href="/books" className="hover:underline">Books</Link> · <Link href="/books/themes" className="hover:underline">Themes</Link></p>
       <h1 className="mt-2 serif text-title">{s.name}</h1>
       <p className="mt-3 text-lg">{s.books.length} books on our lists, most-listed first.{s.kind === "genre" ? " Genre from Wikidata." : ""}</p>

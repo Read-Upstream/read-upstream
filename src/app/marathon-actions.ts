@@ -81,6 +81,7 @@ function parseEvent(form: FormData): { details: EventDetails; priv: EventPrivate
       replyBy: isValidISODate(replyBy) ? replyBy : "",
       note: cleanBlock(form.get("note"), 800),
       timeFormat: form.get("timeFormat") === "24h" ? "24h" : "12h",
+      monthOnly: form.get("monthOnly") === "yes",
     },
     priv: { address: clean(form.get("address"), 200), email },
   };

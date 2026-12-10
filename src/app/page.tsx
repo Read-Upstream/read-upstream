@@ -32,6 +32,7 @@ import { bookByTitle, bookCover, bookHref, titleKey } from "@/lib/books";
 import { clubCatalog, type ClubBook } from "@/lib/club-books";
 import { UsMap, projectUS, type MapDot, type MapPin } from "@/components/UsMap";
 import { listedMarathonEvents, pendingLabel } from "@/lib/marathon-events";
+import { dateLabel } from "@/lib/marathon-event-types";
 import { AUDIENCE_LABEL, cityOf } from "@/lib/clubs";
 import { topTags } from "@/lib/tags";
 import { monthLabel } from "@/lib/history";
@@ -375,7 +376,7 @@ export default async function Home() {
     <>
       <section className="relative">
         <HeroCurrent />
-        <div className="relative z-10 mx-auto max-w-5xl px-4 pb-44 pt-12 sm:pb-24 sm:pt-20">
+        <div className="page relative z-10 pb-44 pt-12 sm:pb-24 sm:pt-20">
           <h1 className="max-w-2xl text-display">Screen addiction is a powerful current.</h1>
           <p className="serif mt-4 max-w-xl text-heading leading-snug sm:text-headline">
             Start a book club that swims against it, with a few people who want the same. No cost. Completely free.
@@ -389,7 +390,7 @@ export default async function Home() {
       </section>
 
       {stats.first && <section className="border-y border-line bg-surface/70" aria-label="Read Upstream clubs so far">
-        <div className="mx-auto grid max-w-5xl gap-6 px-4 py-8 sm:grid-cols-3">
+        <div className="page grid gap-6 py-8 sm:grid-cols-3">
           <div>
             <p className="serif text-headline leading-none">
               {stats.all.length} {stats.all.length === 1 ? "club" : "clubs"} so far
@@ -417,7 +418,7 @@ export default async function Home() {
         </div>
       </section>}
 
-      <section className="mx-auto max-w-5xl px-4 pb-12 pt-10" aria-labelledby="why">
+      <section className="page pb-12 pt-10" aria-labelledby="why">
         <p className="eyebrow">Why it matters</p>
         <h2 id="why" className="mt-2 max-w-3xl text-title">
           Reading is losing to the feed, and kids are losing the most.
@@ -495,7 +496,7 @@ export default async function Home() {
       </section>
 
       <section className="bg-surface/70 py-14" aria-labelledby="why-club">
-        <div className="mx-auto max-w-5xl px-4">
+        <div className="page">
           <h2 id="why-club" className="text-headline">Why start a book club</h2>
           <ul className="mt-8 grid gap-8 sm:grid-cols-2 lg:grid-cols-4">
             {WHY_CLUB.map(([I, label]) => (
@@ -508,12 +509,12 @@ export default async function Home() {
         </div>
       </section>
 
-      <section className="mx-auto max-w-5xl px-4 pb-4 pt-14">
+      <section className="page pb-4 pt-14">
         <p className="eyebrow">Our mission</p>
         <h2 id="tools" className="serif mt-2 max-w-3xl text-title">Every tool a book club needs, free and open forever.</h2>
       </section>
 
-      <section className="mx-auto max-w-5xl px-4" aria-labelledby="tools">
+      <section className="page" aria-labelledby="tools">
         <ol className="mt-4">
           <Tool
             n={1}
@@ -596,7 +597,7 @@ export default async function Home() {
                             <span className="serif text-lg leading-tight">{m.title}</span>
                           )}
                           <p className="text-sm text-fg-muted">{m.group} · {m.town}</p>
-                          <p className="text-sm text-fg-muted">{marathonDates(m.startDate, m.days)}</p>
+                          <p className="text-sm text-fg-muted">{m.monthOnly ? dateLabel(m.startDate, 1, true) : marathonDates(m.startDate, m.days)}</p>
                         </li>
                       ))}
                     </ul>
@@ -719,7 +720,7 @@ export default async function Home() {
           -mb-12 cancels the footer's top margin here, so the white band meets the footer with no gap. */}
       <div className="relative mt-6 -mb-12 overflow-hidden">
         <section className="bg-band py-16 text-on-band" aria-labelledby="marathons-h">
-          <div className="relative z-10 mx-auto max-w-5xl px-4">
+          <div className="page relative z-10">
             <p className="eyebrow !text-on-band/70">Also free</p>
             <h2 id="marathons-h" className="mt-2 max-w-2xl text-title text-on-band">Read a whole book aloud, together</h2>
             <p className="mt-4 max-w-xl text-lg">
@@ -733,7 +734,7 @@ export default async function Home() {
         </section>
 
         <section className="border-t border-line bg-surface py-16" aria-labelledby="start-h">
-          <div className="relative z-10 mx-auto max-w-5xl px-4">
+          <div className="page relative z-10">
             <h2 id="start-h" className="max-w-2xl text-title">{START_LABEL}</h2>
             <p className="mt-4 max-w-xl text-lg">
               Three people and a book is enough. We&rsquo;ll set up your book club&rsquo;s page and meeting record. No cost. Completely
