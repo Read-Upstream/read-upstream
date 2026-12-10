@@ -62,8 +62,8 @@ function StreamEdge() {
     >
       <g fill="none" stroke="var(--illustration)" strokeWidth="1.4" strokeLinecap="round" transform="rotate(-20 200 150)">
         <g className="flow" style={{ "--wave": 120, "--flow-time": "12s" } as CSSProperties}>
-          {Array.from({ length: 16 }, (_, i) => (
-            <path key={i} d={`M-220 ${-40 + i * 26} q 30 -7 60 0${" t 60 0".repeat(16)}`} />
+          {Array.from({ length: 24 }, (_, i) => (
+            <path key={i} d={`M-220 ${-140 + i * 26} q 30 -7 60 0${" t 60 0".repeat(16)}`} />
           ))}
         </g>
       </g>
@@ -715,31 +715,35 @@ export default async function Home() {
         </ol>
       </section>
 
-      <section className="relative mt-6 overflow-hidden border-y border-line bg-surface py-16" aria-labelledby="marathons-h">
-        <div className="relative z-10 mx-auto max-w-5xl px-4">
-          <p className="eyebrow">Also free</p>
-          <h2 id="marathons-h" className="mt-2 max-w-2xl text-title">Read a whole book aloud, together</h2>
-          <p className="mt-4 max-w-xl text-lg">
-            The lists help you choose what to read. A read-a-thon is how you read one thing all the way through: a group, one voice
-            at a time, cover to cover in a day or a weekend. Plans with done-by times, a pacing calculator and invites.
-          </p>
-          <Link href="/read-a-thons" className="btn-secondary mt-8">See the read-a-thons</Link>
-        </div>
-        <StreamEdge />
-      </section>
+      {/* The last two bands share one current, so it runs unbroken from the top of the first to the bottom of the second.
+          -mb-12 cancels the footer's top margin here, so the white band meets the footer with no gap. */}
+      <div className="relative mt-6 -mb-12 overflow-hidden">
+        <section className="bg-band py-16 text-on-band" aria-labelledby="marathons-h">
+          <div className="relative z-10 mx-auto max-w-5xl px-4">
+            <p className="eyebrow !text-on-band/70">Also free</p>
+            <h2 id="marathons-h" className="mt-2 max-w-2xl text-title text-on-band">Read a whole book aloud, together</h2>
+            <p className="mt-4 max-w-xl text-lg">
+              The lists help you choose what to read. A read-a-thon is how you read one thing all the way through: a group, one voice
+              at a time, cover to cover in a day or a weekend. Plans with done-by times, a pacing calculator and invites.
+            </p>
+            <Link href="/read-a-thons" className="btn mt-8 border-[1.5px] border-on-band text-on-band hover:bg-on-band hover:text-band">
+              See the read-a-thons
+            </Link>
+          </div>
+        </section>
 
-      <section className="relative overflow-hidden bg-band py-16 text-on-band" aria-labelledby="start-h">
-        <div className="relative z-10 mx-auto max-w-5xl px-4">
-          <h2 id="start-h" className="max-w-2xl text-title text-on-band">{START_LABEL}</h2>
-          <p className="mt-4 max-w-xl text-lg">
-            Three people and a book is enough. We&rsquo;ll set up your book club&rsquo;s page and meeting record. No cost. Completely
-            free.
-          </p>
-          <Link href="/start" className="btn-primary mt-8">Start a book club</Link>
-        </div>
+        <section className="border-t border-line bg-surface py-16" aria-labelledby="start-h">
+          <div className="relative z-10 mx-auto max-w-5xl px-4">
+            <h2 id="start-h" className="max-w-2xl text-title">{START_LABEL}</h2>
+            <p className="mt-4 max-w-xl text-lg">
+              Three people and a book is enough. We&rsquo;ll set up your book club&rsquo;s page and meeting record. No cost. Completely
+              free.
+            </p>
+            <Link href="/start" className="btn-primary mt-8">Start a book club</Link>
+          </div>
+        </section>
         <StreamEdge />
-      </section>
-
+      </div>
     </>
   );
 }

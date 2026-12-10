@@ -8,8 +8,8 @@ import { dateLabel } from "@/lib/marathon-event-types";
 import { bookByTitle, coverFor } from "@/lib/books";
 import { cachedCover, coverShape, foundCover } from "@/lib/covers";
 import { Cover } from "@/components/Cover";
-import { FeatureCallouts, type Callout } from "@/components/FeatureCallouts";
-import { ClockIcon, ShareIcon, WallChartIcon } from "@/components/ClubIcons";
+import { FishBullet } from "@/components/ClubIcons";
+import { ReadathonJourney } from "@/components/ReadathonJourney";
 
 export const revalidate = 600;
 
@@ -65,28 +65,9 @@ function shelfOf(shelf: Marathon["shelf"], now: Date) {
   return shelf === "Seasonal" ? ms.sort((a, b) => daysUntil(a.season, now) - daysUntil(b.season, now)) : ms;
 }
 
-const TOP: Callout[] = [
-  {
-    icon: WallChartIcon,
-    title: "A wall chart with a done-by time for every chunk",
-    body: "Every book is cut into reading chunks. Print it and hang it up, so everyone can see where you are and when you'll finish.",
-  },
-  {
-    icon: ClockIcon,
-    title: "Pacing that stretches to fit",
-    body: "Set your hours and breaks and the times adjust. Fall behind and re-plan from wherever you are.",
-  },
-  {
-    icon: ShareIcon,
-    title: "One invite collects every reply",
-    body: "Offer a few dates and share one link. Families vote on a date and say who's coming, and you get the headcount.",
-  },
-];
-
 const OTHER = [
   "Overnight and chaperone details on the invite",
   "A message to paste and a QR code to share",
-  "Time a reader to work out your pace",
   "Setup notes and a plan for finishing together",
   "List it on the map or keep it private",
   "A private organizer link to manage replies",
@@ -137,6 +118,28 @@ export default async function MarathonsPage() {
         </section>
       )}
 
+      <section id="how" className="mt-14 scroll-mt-6" aria-labelledby="how-h">
+        <h2 id="how-h" className="text-headline">How it works</h2>
+        <p className="mt-2 max-w-2xl text-lg">
+          From picking a book to a full room, in four steps. Each phone is the real app with example answers: scroll it to see the
+          whole page.
+        </p>
+        <div className="mt-8">
+          <ReadathonJourney m={shelfOf("Seasonal", now)[0]} now={now} />
+        </div>
+        <div className="mx-auto mt-12 max-w-3xl border-t border-line pt-5">
+          <p className="label">Also included</p>
+          <ul className="mt-2 grid gap-x-6 gap-y-1.5 sm:grid-cols-2">
+            {OTHER.map((x) => (
+              <li key={x} className="flex gap-2 text-sm">
+                <FishBullet size={16} className="mt-0.5 shrink-0" />
+                <span>{x}</span>
+              </li>
+            ))}
+          </ul>
+        </div>
+      </section>
+
       {SHELVES.map((shelf) => (
         <section key={shelf} className="mt-10" aria-labelledby={`shelf-${shelf}`}>
           <h2 id={`shelf-${shelf}`} className="text-headline">{shelf}</h2>
@@ -165,13 +168,6 @@ export default async function MarathonsPage() {
           </ul>
         </section>
       ))}
-
-      <section className="mt-14" aria-labelledby="tools-h">
-        <h2 id="tools-h" className="text-headline">Free tools</h2>
-        <div className="mt-6 max-w-3xl">
-          <FeatureCallouts items={TOP} more={OTHER} />
-        </div>
-      </section>
 
       <section id="playbook" className="mt-14 scroll-mt-6" aria-labelledby="playbook-h">
         <h2 id="playbook-h" className="text-headline">How to run one</h2>

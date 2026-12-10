@@ -2,6 +2,7 @@
 
 Newest first. One line per change that visitors can see, plus setup milestones.
 
+- 2026-12-10: Read-a-thons page: a "How it works" section shows an organizer's four steps (plan the day, make the invite, share one link, get the headcount and set the date), each in a demo phone running the real app with example answers. The "time a chunk" pace stopwatch is gone.
 - 2026-12-10: Homepage phones: both demo phones (club page, meeting record) are now one design-system component (DemoPhone), the same size, showing the real club page and the real record form inside, so they keep up with the app. Their contents can be scrolled but not tapped or typed in.
 - 2026-12-10: Faster clicks. The homepage, /clubs, /lists and /books are built ahead and served from Vercel's cache (refreshed at most once a minute) instead of being rebuilt on every visit, and every click now shows a loading bar and page outline at once while the next page arrives.
 - 2026-12-10: Homepage: read-a-thons get a full-width band like "Start a book club", both with the current running to the top-right corner; the Sources list is gone (each [n] now opens its source); no Provo link in the footer.
@@ -88,3 +89,12 @@ Newest first. One line per change that visitors can see, plus setup milestones.
 - Section 1: "Start a book club" and "Already in a book club?" sit inside the 2/3 club column. "Plan a read-a-thon" is a small outline button like "Sign up". The map legend shows a book club pin, then the read-a-thon dot.
 - BookCarousel takes `drift`: a slow rightward scroll (18px/s) that stops on hover, focus, touch, wheel or the arrow buttons, and never runs with reduced motion. The three section 2 rows use it, and every book links to its /books page (club-added books included).
 - "A page for your book club" is now section 3 and "A format that works" is 4.
+
+## 2026-12-10 Make the organizer dashboard easy to find
+- My Events: an organizer's club card opens the dashboard and shows a Dashboard button; organizer clubs are listed first.
+- Club page: organizers see a "You organize this club" bar with Dashboard and Organizer tools buttons.
+- Migration 0033 links Jordan's account as organizer of provo-dads and read-upstream-parents, and of the two Sundance read-a-thons.
+## 2026-12-10 Homepage bottom bands
+- Read-a-thons band is navy and the "Start a book club" band is white, and one current runs through both with no break at the seam.
+- The cream strip between the last band and the footer is gone (the homepage cancels the footer's top margin).
+- Map current now moves at the same on-screen speed as the hero and band currents (about 28px a second; was about 8). The map itself stays still.

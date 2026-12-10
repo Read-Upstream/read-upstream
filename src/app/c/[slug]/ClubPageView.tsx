@@ -57,6 +57,18 @@ export function ClubPageView({ c, signedIn, role, member, nextDetails, nextAddre
 
   return (
     <div className="@container mx-auto max-w-3xl px-4 py-10">
+      {role === "organizer" && (
+        <div className="card mb-6 flex flex-wrap items-center justify-between gap-3 p-4">
+          <p className="text-sm">
+            <span className="font-semibold">You organize this club.</span>{" "}
+            <span className="text-fg-muted">Reading stats, attendance, members and what&rsquo;s next.</span>
+          </p>
+          <span className="flex flex-wrap gap-2">
+            <Link href={`/c/${c.slug}/dashboard`} className="btn-primary btn-sm">Dashboard</Link>
+            <Link href={`/c/${c.slug}/organize`} className="btn-secondary btn-sm">Organizer tools</Link>
+          </span>
+        </div>
+      )}
       <div className="flex items-center gap-3">
         <AudienceIcon audience={c.audience} size={44} />
         <p className="eyebrow">

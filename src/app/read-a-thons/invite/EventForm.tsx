@@ -31,13 +31,17 @@ function Field({ id, label, hint, err, children }: { id: string; label: string; 
 export function EventForm({
   initialBook,
   edit,
+  sample,
   onSaved,
 }: {
   initialBook?: string;
   edit?: { slug: string; orgKey: string; details: EventDetails; priv: EventPrivate; visibility?: Visibility };
+  /** Filled-in example answers for a new invite (the demo phone on /read-a-thons). Not saved anywhere. */
+  sample?: { details: EventDetails; priv: EventPrivate; visibility?: Visibility };
   onSaved?: () => void;
 }) {
-  const d = edit?.details;
+  const filled = edit ?? sample;
+  const d = filled?.details;
   const [book, setBook] = useState(d?.marathonId ?? (MARATHONS.some((m) => m.id === initialBook) ? initialBook! : MARATHONS[0].id));
   const m = MARATHONS.find((x) => x.id === book)!;
   const [presetId, setPresetId] = useState(d?.presetId ?? m.presets[0].id);
@@ -75,7 +79,7 @@ export function EventForm({
   }
 
   return (
-    <form onSubmit={submit} className="space-y-10" noValidate>
+    <form onSubmit={submit} className="@container space-y-10" noValidate>
       <span id="f-top" />
       <input type="text" name="website" tabIndex={-1} autoComplete="off" className="hidden" aria-hidden />
 
@@ -95,7 +99,7 @@ export function EventForm({
             ))}
           </select>
         </Field>
-        <div className="grid gap-4 sm:grid-cols-2" key={`${m.id}-${preset.id}`}>
+        <div className="grid gap-4 @xl:grid-cols-2" key={`${m.id}-${preset.id}`}>
           {days.map((day, i) => (
             <fieldset key={i} className="rounded-md border border-line p-3">
               <legend className="px-1 text-sm font-semibold">{days.length > 1 ? `Day ${i + 1}` : "The day"}</legend>
@@ -145,7 +149,7 @@ export function EventForm({
           <p className="mb-2 text-sm text-fg-muted">
             {days.length > 1 ? "Pick the first day of each option; it runs into the next day." : "Families say which dates work, and you pick the winner."}
           </p>
-          <div className="grid gap-2 sm:grid-cols-3">
+          <div className="grid gap-2 @xl:grid-cols-3">
             {dates.map((x, i) => (
               <input
                 key={i}
@@ -161,7 +165,7 @@ export function EventForm({
           {e("dates") && <p role="alert" className="mt-1 font-semibold">{e("dates")}</p>}
         </div>
         <Field id="f-replyBy" label="Reply by (optional)">
-          <input id="f-replyBy" name="replyBy" type="date" className="field sm:w-60" defaultValue={d?.replyBy} />
+          <input id="f-replyBy" name="replyBy" type="date" className="field @xl:w-60" defaultValue={d?.replyBy} />
         </Field>
       </fieldset>
 
@@ -174,14 +178,14 @@ export function EventForm({
           <input id="f-town" name="town" className="field" defaultValue={d?.town} placeholder="Provo, Utah" required />
         </Field>
         <Field id="f-address" label="Street address (optional)" hint="Kept private until you set the final date. Then it shows on the invite.">
-          <input id="f-address" name="address" className="field" defaultValue={edit?.priv.address} autoComplete="street-address" />
+          <input id="f-address" name="address" className="field" defaultValue={filled?.priv.address} autoComplete="street-address" />
         </Field>
         <fieldset>
           <legend className="label">Who can find it</legend>
           <div className="mt-1 space-y-2">
             {VISIBILITY.map(([v, label, hint]) => (
               <label key={v} className="flex cursor-pointer items-start gap-2">
-                <input type="radio" name="visibility" value={v} defaultChecked={(edit?.visibility ?? "listed") === v} className="mt-1 size-4 accent-fg" />
+                <input type="radio" name="visibility" value={v} defaultChecked={(filled?.visibility ?? "listed") === v} className="mt-1 size-4 accent-fg" />
                 <span>
                   <span className="font-semibold">{label}</span>
                   <span className="block text-sm text-fg-muted">{hint}</span>
@@ -237,12 +241,12 @@ export function EventForm({
       <fieldset className="space-y-4">
         <legend className="serif text-heading">Your private organizer link</legend>
         <Field id="f-email" label="Email (optional, private)" hint="So you can find your organizer link again. Never shown on the invite." err={e("email")}>
-          <input id="f-email" name="email" type="email" className="field" defaultValue={edit?.priv.email} autoComplete="email" />
+          <input id="f-email" name="email" type="email" className="field" defaultValue={filled?.priv.email} autoComplete="email" />
         </Field>
       </fieldset>
 
       {err && !err.field && <p role="alert" className="font-semibold">{err.message}</p>}
-      <button className="btn-primary w-full sm:w-auto" disabled={pending}>
+      <button className="btn-primary w-full @xl:w-auto" disabled={pending}>
         {pending ? "Saving…" : edit ? "Save changes" : "Make the invite"}
       </button>
     </form>

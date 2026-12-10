@@ -98,9 +98,9 @@ export default async function Me() {
         </div>
       ) : (
         <ul className="mt-3 space-y-3">
-          {clubs.map((c) => (
+          {[...clubs].sort((a, b) => (a.role === b.role ? 0 : a.role === "organizer" ? -1 : 1)).map((c) => (
             <li key={c.slug}>
-              <Link href={`/c/${c.slug}`} className="card flex items-center gap-4 p-4 no-underline hover:border-fg">
+              <Link href={c.role === "organizer" ? `/c/${c.slug}/dashboard` : `/c/${c.slug}`} className="card flex items-center gap-4 p-4 no-underline hover:border-fg">
                 <AudienceIcon audience={c.audience as Audience} size={44} />
                 <span className="min-w-0 flex-1">
                   <span className="serif block text-subheading leading-tight text-fg">{c.name}</span>
@@ -108,12 +108,16 @@ export default async function Me() {
                     {AUDIENCE_LABEL[c.audience as Audience] ?? "Book club"} · {c.role === "organizer" ? "Organizer" : "Member"}
                   </span>
                 </span>
-                <span aria-hidden="true" className="text-heading text-fg">›</span>
+                {c.role === "organizer" ? (
+                  <span className="btn-primary btn-sm shrink-0">Dashboard</span>
+                ) : (
+                  <span aria-hidden="true" className="text-heading text-fg">›</span>
+                )}
               </Link>
               {c.role === "organizer" && (
                 <span className="mt-2 ml-1 flex flex-wrap gap-x-5 gap-y-1 text-sm">
-                  <Link href={`/c/${c.slug}/dashboard`} className="link">Dashboard</Link>
                   <Link href={`/c/${c.slug}/organize`} className="link">Organizer tools</Link>
+                  <Link href={`/c/${c.slug}`} className="link">Club page</Link>
                 </span>
               )}
             </li>
