@@ -32,6 +32,8 @@ type ChapterRow = Row<Chapter> & {
   listed?: boolean | null;
   /** Members-only video call link (online clubs). */
   video_url?: string | null;
+  /** Gets a site-wide banner before each session (0022). */
+  featured?: boolean | null;
   /** Street address, members only (0017). */
   address?: string | null;
   lat?: number | null;
