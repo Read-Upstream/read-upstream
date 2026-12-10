@@ -14,7 +14,7 @@ import { getMarathon } from "@/lib/marathons";
 import { meetingDateLabel } from "@/lib/history";
 import type { Audience } from "@/lib/types";
 import { AudienceIcon } from "@/components/ClubIcons";
-import { EventRow } from "./EventRow";
+import { EventRow } from "@/components/EventRow";
 import { ShareReview } from "./ShareReview";
 import { HomeScreenSteps } from "@/components/HomeScreenSteps";
 import { getChapter } from "@/lib/db";
@@ -94,7 +94,7 @@ export default async function Me() {
       row: (
         <EventRow
           href={`/c/${club.slug}/m/${m!.number}`}
-          art={<Cover src={m!.book_cover_url} title={m!.book_title ?? "Book to be chosen"} author={m!.book_author} className="w-14 text-[7px]" />}
+          art={<Cover src={m!.book_cover_url} title={m!.book_title ?? "Book to be chosen"} author={m!.book_author} className="w-14" />}
           eyebrow={
             <>
               {invited ? "You're invited · " : ""}
@@ -124,7 +124,7 @@ export default async function Me() {
       row: (
         <EventRow
           href={`/read-a-thons/e/${m.slug}`}
-          art={<Cover src={covers[i]} title={m.title} author={getMarathon(m.marathonId)?.tradition ?? null} className="w-14 text-[7px]" />}
+          art={<Cover src={covers[i]} title={m.title} author={getMarathon(m.marathonId)?.tradition ?? null} className="w-14" />}
           eyebrow={`Read-a-thon · ${
             m.finalDate
               ? dateLabel(m.finalDate, m.days, m.monthOnly)
@@ -207,7 +207,7 @@ export default async function Me() {
             {read.map(({ club, m, h }) => (
               <li key={m.id} className="py-3">
                 <Link href={`/c/${club.slug}/m/${m.number}`} className="flex items-center gap-4 no-underline">
-                  <Cover src={m.book_cover_url} title={m.book_title ?? "Untitled"} author={m.book_author} className="w-10 shrink-0 text-[5px]" />
+                  <Cover src={m.book_cover_url} title={m.book_title ?? "Untitled"} author={m.book_author} className="w-10 shrink-0" />
                   <span className="min-w-0 flex-1">
                     <span className="serif block text-lg leading-tight text-fg">{m.book_title ?? `No. ${m.number}`}</span>
                     <span className="block text-sm text-fg-muted">

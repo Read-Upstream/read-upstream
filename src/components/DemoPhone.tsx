@@ -10,6 +10,9 @@ import type { ReactNode } from "react";
  * Look, don't touch: the contents are `inert`, so buttons, links and fields can't be clicked,
  * focused or typed in, and screen readers skip them. The screen itself still scrolls with a
  * wheel, a finger or the arrow keys (it takes focus), and `label` tells screen readers what it shows.
+ *
+ * The screen sets --device-w, so anything that runs "edge to edge of the device" (the book row)
+ * runs edge to edge of the phone's screen here, and of the window everywhere else.
  */
 export const DEMO_PHONE = {
   /** Width of the outer frame, borders included. */
@@ -40,7 +43,7 @@ export function DemoPhone({ label, children, className = "" }: { label: string; 
           tabIndex={0}
           className="h-full overflow-y-auto overscroll-contain [scrollbar-width:none] focus-visible:outline-2 focus-visible:-outline-offset-4 focus-visible:outline-accent [&::-webkit-scrollbar]:hidden"
         >
-          <div inert className="@container pt-8 text-left" style={{ width: DEMO_PHONE.viewport, zoom: SCALE }}>
+          <div inert className="@container pt-8 text-left" style={{ width: DEMO_PHONE.viewport, zoom: SCALE, ["--device-w" as string]: `${DEMO_PHONE.viewport}px` }}>
             {children}
           </div>
         </div>

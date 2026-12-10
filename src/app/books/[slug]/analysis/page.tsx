@@ -13,7 +13,13 @@ import {
 import { SITE } from "@/lib/site";
 
 /** In-depth analysis: every measurement we have for one book, on one page (all books; P18 for in-copyright ones). */
-export const dynamic = "force-dynamic";
+// The same for every visitor: cached, and refreshed at most once a minute.
+export const revalidate = 60;
+
+// No book pages at build time: each one renders on its first visit, then comes from the cache.
+export async function generateStaticParams() {
+  return [];
+}
 
 export async function generateMetadata({ params }: PageProps<"/books/[slug]/analysis">): Promise<Metadata> {
   const { slug } = await params;
@@ -59,7 +65,7 @@ export default async function AnalysisPage({ params }: PageProps<"/books/[slug]/
       </p>
 
       <div className="mt-4 flex flex-col gap-6 sm:flex-row sm:items-start">
-        <Cover src={coverFor(b, "M")} title={b.t} author={b.a} className="w-28 shrink-0 text-[10px]" />
+        <Cover src={coverFor(b, "M")} title={b.t} author={b.a} className="w-28 shrink-0" />
         <div className="min-w-0">
           <h1 className="serif text-title">In-depth analysis</h1>
           <p className="mt-1 text-lg">

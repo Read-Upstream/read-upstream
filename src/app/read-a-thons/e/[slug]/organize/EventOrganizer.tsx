@@ -137,7 +137,7 @@ export function EventOrganizer({
           </p>
           <CopyShare url={inviteUrl} text={message} title={`${bookTitle} read-a-thon`} className="mt-3" />
           <p className="label mt-5">A message you can paste</p>
-          <p className="rounded-md border border-line bg-page p-3 text-sm">{message}</p>
+          <p className="inset text-sm">{message}</p>
           <div className="mt-4 flex flex-wrap gap-4 text-sm font-semibold">
             <Link href={`/read-a-thons/${d.marathonId}`} className="underline">Reading plan and wall chart</Link>
           </div>
@@ -193,7 +193,7 @@ export function EventOrganizer({
           {HELPS.map(([id, label]) => {
             const names = coming.filter((r) => r.helps.includes(id)).map((r) => r.name);
             return (
-              <div key={id} className="rounded-md border border-line p-3">
+              <div key={id} className="inset">
                 <p className="font-semibold">{label}</p>
                 <p className="text-sm text-fg-muted">{names.length ? names.join(", ") : "No one yet"}</p>
               </div>

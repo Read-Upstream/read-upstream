@@ -757,7 +757,7 @@ function Meetings({ auth, view, setView }: { auth: Auth; view: OrganizerView; se
               />
             ) : (
               <div className="flex items-center gap-4">
-                <Cover src={m.book_cover_url} title={m.book_title ?? "To be chosen"} author={m.book_author} className="w-12 text-[6px]" />
+                <Cover src={m.book_cover_url} title={m.book_title ?? "To be chosen"} author={m.book_author} className="w-12" />
                 <div className="min-w-0 flex-1">
                   <p className="text-sm text-fg-muted">
                     No. {m.number}
@@ -767,7 +767,7 @@ function Meetings({ auth, view, setView }: { auth: Auth; view: OrganizerView; se
                   <p className="serif text-lg leading-tight">{m.book_title ?? "Book to be chosen"}</p>
                   {m.book_author && <p className="text-sm text-fg-muted">{m.book_author}</p>}
                 </div>
-                <button type="button" onClick={() => setEditing(m.number)} className="btn-secondary min-h-10 px-3 text-sm">
+                <button type="button" onClick={() => setEditing(m.number)} className="btn-secondary btn-sm">
                   Edit
                 </button>
               </div>
@@ -1237,7 +1237,7 @@ function Members({ auth, view, setView }: { auth: Auth; view: OrganizerView; set
                   <button type="button" disabled={act.pending} onClick={() => act.run(() => pickProposal(auth, p.id, date), () => setPicking(null))} className="btn-primary min-h-10 px-3 text-sm">
                     Add meeting
                   </button>
-                  <button type="button" disabled={act.pending} onClick={() => act.run(() => pickProposal(auth, p.id, ""), () => setPicking(null))} className="btn-secondary min-h-10 px-3 text-sm">
+                  <button type="button" disabled={act.pending} onClick={() => act.run(() => pickProposal(auth, p.id, ""), () => setPicking(null))} className="btn-secondary btn-sm">
                     No date yet
                   </button>
                   <button type="button" onClick={() => setPicking(null)} className="link text-sm">Cancel</button>
@@ -1621,7 +1621,7 @@ function MixSection({ auth, view, setView }: { auth: Auth; view: OrganizerView; 
                     type="button"
                     disabled={act.pending}
                     onClick={() => act.run(() => proposePick(auth, p.title, p.author))}
-                    className="btn-secondary min-h-10 px-3 text-sm"
+                    className="btn-secondary btn-sm"
                   >
                     Propose
                   </button>

@@ -20,7 +20,7 @@ export function Picker({ books, current }: { books: Row[]; current: string[] }) 
       <label htmlFor="pick-q" className="label">Add a book</label>
       <input id="pick-q" className="field" type="search" placeholder="Title or author" value={q} onChange={(e) => setQ(e.target.value)} autoComplete="off" />
       {hits.length > 0 && (
-        <ul className="mt-2 divide-y divide-line rounded-md border border-line bg-surface">
+        <ul className="result-list mt-2">
           {hits.map((b) => (
             <li key={b.slug}>
               <button

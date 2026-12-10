@@ -9,7 +9,13 @@ import { after } from "next/server";
 import { clubBookBySlug, refreshClubBookLookups } from "@/lib/club-books";
 import { ClubBookPage } from "./ClubBookPage";
 
-export const dynamic = "force-dynamic";
+// The same for every visitor: cached, and refreshed at most once a minute.
+export const revalidate = 60;
+
+// No book pages at build time: each one renders on its first visit, then comes from the cache.
+export async function generateStaticParams() {
+  return [];
+}
 
 export async function generateMetadata({ params }: PageProps<"/books/[slug]">): Promise<Metadata> {
   const { slug } = await params;
@@ -83,12 +89,14 @@ export default async function BookPage({ params }: PageProps<"/books/[slug]">) {
       ))}
 
       {more.length > 0 && (
-        <details id="more" className="mt-14 scroll-mt-20 rounded-lg border border-line">
-          <summary className="cursor-pointer px-5 py-4">
-            <span className="text-heading">More about this book</span>
-            <span className="ml-2 text-fg-muted">{more.length} more {more.length === 1 ? "section" : "sections"}</span>
+        <details id="more" className="disclosure mt-14 scroll-mt-20">
+          <summary>
+            <span>
+              <span className="text-heading font-normal">More about this book</span>
+              <span className="ml-2 font-normal text-fg-muted">{more.length} more {more.length === 1 ? "section" : "sections"}</span>
+            </span>
           </summary>
-          <div className="border-t border-line px-5 pb-6">
+          <div className="border-t border-line">
             {hidden.map((s) => (
               <section key={s.id} className="mt-8" aria-label={s.title}>
                 <h2 className="eyebrow">{s.title}</h2>

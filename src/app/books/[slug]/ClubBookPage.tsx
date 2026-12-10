@@ -25,7 +25,7 @@ export async function ClubBookPage({ c }: { c: ClubBook }) {
         <Link href="/books" className="hover:underline">Books</Link> · Added by a club
       </p>
       <div className="mt-4 flex flex-col gap-6 sm:flex-row sm:items-start">
-        <Cover src={c.cover?.replace("-M.jpg", "-L.jpg")} title={c.t} author={c.a} className="w-36 shrink-0 text-xs sm:w-44" />
+        <Cover src={c.cover?.replace("-M.jpg", "-L.jpg")} title={c.t} author={c.a} className="w-36 shrink-0 sm:w-44" />
         <div className="min-w-0">
           <div className="flex flex-wrap gap-2">
             <span className="badge">New to the catalog</span>

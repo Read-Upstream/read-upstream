@@ -7,7 +7,9 @@ import { listedMarathonEvents, marathonCover, pendingLabel } from "@/lib/maratho
 import { dateLabel } from "@/lib/marathon-event-types";
 import { bookByTitle } from "@/lib/books";
 import { coverShape, foundCover } from "@/lib/covers";
+import { BookGrid, BookTile } from "@/components/BookTile";
 import { Cover } from "@/components/Cover";
+import { EventRow } from "@/components/EventRow";
 import { FishBullet } from "@/components/ClubIcons";
 import { ReadathonJourney } from "@/components/ReadathonJourney";
 import { daysUntil } from "@/lib/seasons";
@@ -65,23 +67,18 @@ export default async function MarathonsPage() {
       {upcoming.length > 0 && (
         <section className="mt-10" aria-labelledby="upcoming-h">
           <h2 id="upcoming-h" className="text-headline">Coming up</h2>
-          <ul className="mt-4 divide-y divide-line border-y border-line">
+          <ul className="mt-4 space-y-3">
             {upcoming.map((e, i) => {
-              const inner = (
-                <>
-                  <span className="serif text-subheading leading-tight">{e.title}</span>
-                  <span className="block text-sm text-fg-muted">
-                    {e.datePending ? pendingLabel(e.dateOptions, e.days) : dateLabel(e.startDate, e.days, e.monthOnly)} · {e.group} · {e.town}
-                  </span>
-                </>
-              );
+              const m = MARATHONS.find((x) => x.id === e.marathonId);
               return (
-                <li key={e.slug ?? `private-${i}`} className="py-3">
-                  {e.slug ? (
-                    <Link href={`/read-a-thons/e/${e.slug}`} className="block no-underline hover:underline">{inner}</Link>
-                  ) : (
-                    inner
-                  )}
+                <li key={e.slug ?? `private-${i}`}>
+                  <EventRow
+                    href={e.slug ? `/read-a-thons/e/${e.slug}` : undefined}
+                    art={<Cover src={covers.get(e.marathonId)} title={e.title} author={m && m.shelf !== "Scripture" ? m.tradition : null} className="w-14" />}
+                    eyebrow={`Read-a-thon · ${e.datePending ? pendingLabel(e.dateOptions, e.days) : dateLabel(e.startDate, e.days, e.monthOnly)}`}
+                    title={e.title}
+                    sub={[e.group, e.town].filter(Boolean).join(" · ")}
+                  />
                 </li>
               );
             })}
@@ -98,7 +95,7 @@ export default async function MarathonsPage() {
         <div className="mt-8">
           <ReadathonJourney m={shelfOf("Seasonal", now)[0]} now={now} />
         </div>
-        <div className="mx-auto mt-12 max-w-3xl border-t border-line pt-5">
+        <div className="mt-12 max-w-3xl border-t border-line pt-5">
           <p className="label">Also included</p>
           <ul className="mt-2 grid gap-x-6 gap-y-1.5 sm:grid-cols-2">
             {OTHER.map((x) => (
@@ -114,29 +111,28 @@ export default async function MarathonsPage() {
       {SHELVES.map((shelf) => (
         <section key={shelf} className="mt-10" aria-labelledby={`shelf-${shelf}`}>
           <h2 id={`shelf-${shelf}`} className="text-headline">{shelf}</h2>
-          <ul className="mt-4 grid grid-cols-2 gap-x-4 gap-y-8 sm:grid-cols-4 lg:grid-cols-6">
+          <BookGrid className="mt-4">
             {shelfOf(shelf, now).map((m) => (
-              <li key={m.id} className="flex flex-col text-sm">
-                <Link href={`/read-a-thons/${m.id}`} className="group block flex-1 no-underline">
+              <BookTile
+                key={m.id}
+                href={`/read-a-thons/${m.id}`}
+                eyebrow={m.season}
+                title={m.title}
+                lines={[`${m.estimated ? "About " : ""}${fmtHours(readingHours(m.words))} hours · ${m.presets[0].name}`]}
+                action={<Link href={`/read-a-thons/invite?book=${m.id}`} className="btn-secondary btn-sm">Organize it</Link>}
+                cover={
                   <Cover
                     src={covers.get(m.id)}
                     credit={foundCover(`m:${m.id}`)?.cr}
                     shape={shapeOfCover(m)}
                     title={m.title}
                     author={m.shelf === "Scripture" ? null : m.tradition}
-                    className="w-full text-[10px] transition-opacity group-hover:opacity-90"
+                    className="w-full"
                   />
-                  {m.season && <p className="eyebrow mt-2">{m.season}</p>}
-                  <p className={`${m.season ? "mt-0.5" : "mt-2"} line-clamp-2 leading-tight font-semibold group-hover:underline`}>{m.title}</p>
-                  <p className="mt-1 text-xs text-fg-muted">
-                    {m.estimated ? "About " : ""}
-                    {fmtHours(readingHours(m.words))} hours · {m.presets[0].name}
-                  </p>
-                </Link>
-                <Link href={`/read-a-thons/invite?book=${m.id}`} className="btn-secondary btn-sm mt-3 self-start">Organize it</Link>
-              </li>
+                }
+              />
             ))}
-          </ul>
+          </BookGrid>
         </section>
       ))}
 

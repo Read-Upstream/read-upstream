@@ -101,7 +101,7 @@ export function EventForm({
         </Field>
         <div className="grid gap-4 @xl:grid-cols-2" key={`${m.id}-${preset.id}`}>
           {days.map((day, i) => (
-            <fieldset key={i} className="rounded-md border border-line p-3">
+            <fieldset key={i} className="inset">
               <legend className="px-1 text-sm font-semibold">{days.length > 1 ? `Day ${i + 1}` : "The day"}</legend>
               <input type="hidden" name={`day${i}label`} defaultValue={day.label} />
               <div className="grid grid-cols-2 gap-2">

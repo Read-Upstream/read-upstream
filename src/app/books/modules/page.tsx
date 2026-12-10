@@ -11,7 +11,8 @@ import {
 } from "@/components/book/modules";
 import { FEATURED, RANK_DEFAULT, RANK_KIDS } from "@/components/book/layout";
 
-export const dynamic = "force-dynamic";
+// The same for every visitor: cached, and refreshed at most once a minute.
+export const revalidate = 60;
 
 export const metadata: Metadata = {
   title: "Book page modules",
