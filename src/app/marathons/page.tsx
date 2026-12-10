@@ -3,6 +3,10 @@ import type { Metadata } from "next";
 import { MARATHONS, fmtHours, readingHours, type Marathon } from "@/lib/marathons";
 import { PLAYBOOK_LINE } from "@/data/marathon-content";
 import { SITE } from "@/lib/site";
+import { listedMarathonEvents } from "@/lib/marathon-events";
+import { dateLabel } from "@/lib/marathon-event-types";
+
+export const revalidate = 600;
 
 export const metadata: Metadata = {
   title: "Read-aloud marathons",
@@ -18,7 +22,8 @@ const TOOLS = [
   ["Invites", "Date options, place, overnight and chaperones. Families reply; you get the headcount."],
 ];
 
-export default function MarathonsPage() {
+export default async function MarathonsPage() {
+  const upcoming = await listedMarathonEvents();
   return (
     <div className="mx-auto max-w-5xl px-4 py-10">
       <p className="eyebrow">Read-aloud marathons</p>
@@ -31,6 +36,33 @@ export default function MarathonsPage() {
         <Link href="/marathons/invite" className="btn-primary">Plan one and invite people</Link>
         <a href="#playbook" className="btn-secondary">How to run one</a>
       </div>
+
+      {upcoming.length > 0 && (
+        <section className="mt-10" aria-labelledby="upcoming-h">
+          <h2 id="upcoming-h" className="text-headline">Coming up</h2>
+          <ul className="mt-4 divide-y divide-line border-y border-line">
+            {upcoming.map((e, i) => {
+              const inner = (
+                <>
+                  <span className="serif text-subheading leading-tight">{e.title}</span>
+                  <span className="block text-sm text-fg-muted">
+                    {dateLabel(e.startDate, e.days)} · {e.group} · {e.town}
+                  </span>
+                </>
+              );
+              return (
+                <li key={e.slug ?? `private-${i}`} className="py-3">
+                  {e.slug ? (
+                    <Link href={`/marathons/e/${e.slug}`} className="block no-underline hover:underline">{inner}</Link>
+                  ) : (
+                    inner
+                  )}
+                </li>
+              );
+            })}
+          </ul>
+        </section>
+      )}
 
       {SHELVES.map((shelf) => (
         <section key={shelf} className="mt-10" aria-labelledby={`shelf-${shelf}`}>
