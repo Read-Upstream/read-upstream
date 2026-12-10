@@ -88,3 +88,8 @@ Newest first. One line per change that visitors can see, plus setup milestones.
 - Section 1: "Start a book club" and "Already in a book club?" sit inside the 2/3 club column. "Plan a read-a-thon" is a small outline button like "Sign up". The map legend shows a book club pin, then the read-a-thon dot.
 - BookCarousel takes `drift`: a slow rightward scroll (18px/s) that stops on hover, focus, touch, wheel or the arrow buttons, and never runs with reduced motion. The three section 2 rows use it, and every book links to its /books page (club-added books included).
 - "A page for your book club" is now section 3 and "A format that works" is 4.
+
+## 2026-12-10 Make the organizer dashboard easy to find
+- My Events: an organizer's club card opens the dashboard and shows a Dashboard button; organizer clubs are listed first.
+- Club page: organizers see a "You organize this club" bar with Dashboard and Organizer tools buttons.
+- Migration 0033 links Jordan's account as organizer of provo-dads and read-upstream-parents, and of the two Sundance read-a-thons.
