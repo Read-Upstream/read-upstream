@@ -29,7 +29,7 @@ import { homepageClubs } from "@/lib/db";
 import { todayISO } from "@/lib/dates";
 import { coverFromId, coverFromIsbn, cachedCover } from "@/lib/covers";
 import { UsMap, projectUS, type MapDot, type MapPin } from "@/components/UsMap";
-import { listedMarathonEvents } from "@/lib/marathon-events";
+import { listedMarathonEvents, pendingLabel } from "@/lib/marathon-events";
 import { AUDIENCE_LABEL, cityOf } from "@/lib/clubs";
 import { topTags } from "@/lib/tags";
 import { monthLabel } from "@/lib/history";
@@ -590,7 +590,7 @@ export default async function Home() {
                           )}
                           <p className="text-sm text-fg-muted">{m.group} · {m.town}</p>
                         </div>
-                        <span className="text-sm">{marathonDates(m.startDate, m.days)}</span>
+                        <span className="text-sm">{m.datePending ? pendingLabel(m.dateOptions, m.days) : marathonDates(m.startDate, m.days)}</span>
                       </li>
                     ))}
                   </ul>

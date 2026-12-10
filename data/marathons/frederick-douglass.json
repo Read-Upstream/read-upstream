@@ -1,0 +1,51 @@
+{
+  "id": "frederick-douglass",
+  "title": "Narrative of the Life of Frederick Douglass",
+  "shelf": "Seasonal",
+  "season": "Black History Month",
+  "tradition": "Frederick Douglass",
+  "text": "frederick-douglass",
+  "edition": "Word counts are estimates from the book's length for now. Any edition works; it's free on Project Gutenberg. Time your group on this page to tune the plan.",
+  "about": "Douglass's own account of slavery, learning to read in secret, and his escape. About four hours aloud: one February afternoon.",
+  "finish": {
+    "passage": "The Appendix",
+    "note": "Douglass signs his name. Then go around: what did reading cost him, and what did it give him?"
+  },
+  "contributors": [],
+  "chunks": [
+    {
+      "from": "Preface 1",
+      "to": "Chapter 2",
+      "difficulty": 3,
+      "label": "Prefaces and Chapters 1–2",
+      "setup": "The prefaces are by two abolitionists. Douglass's own voice starts at Chapter 1."
+    },
+    {
+      "from": "Chapter 3",
+      "to": "Chapter 6",
+      "difficulty": 3,
+      "label": "Chapters 3–6"
+    },
+    {
+      "from": "Chapter 7",
+      "to": "Chapter 9",
+      "difficulty": 3,
+      "label": "Chapters 7–9",
+      "setup": "Chapter 7: how he learned to read. Give it to a strong reader."
+    },
+    {
+      "from": "Chapter 10",
+      "to": "Chapter 10",
+      "difficulty": 4,
+      "label": "Chapter 10",
+      "setup": "The longest chapter, and the fight with Covey. Split it between two readers."
+    },
+    {
+      "from": "Chapter 11",
+      "to": "Appendix 1",
+      "difficulty": 3,
+      "label": "Chapter 11 and Appendix"
+    }
+  ],
+  "presets": []
+}

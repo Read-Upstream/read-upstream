@@ -1,0 +1,64 @@
+{
+  "id": "the-chimes",
+  "title": "The Chimes",
+  "shelf": "Seasonal",
+  "season": "New Year's Eve",
+  "tradition": "Charles Dickens",
+  "text": "the-chimes",
+  "edition": "Word counts are estimates from the book's length for now. Any edition works; it's free on Project Gutenberg. Time your group on this page to tune the plan.",
+  "about": "Dickens's New Year story: a poor porter, the bells of the old church and a vision of the year to come. About three and a quarter hours aloud: finish as the year turns.",
+  "finish": {
+    "passage": "The end of the Fourth Quarter",
+    "note": "Trotty wakes to the New Year bells. Time the last page for midnight, then go around: what will you ring in?"
+  },
+  "contributors": [],
+  "chunks": [
+    {
+      "from": "Quarter 1",
+      "to": "Quarter 1",
+      "difficulty": 3,
+      "label": "First Quarter",
+      "setup": "Dickens's long sentences again. Breathe at the commas."
+    },
+    {
+      "from": "Quarter 2",
+      "to": "Quarter 2",
+      "difficulty": 3,
+      "label": "Second Quarter"
+    },
+    {
+      "from": "Quarter 3",
+      "to": "Quarter 3",
+      "difficulty": 3,
+      "label": "Third Quarter",
+      "setup": "The goblins of the bells. Lights low."
+    },
+    {
+      "from": "Quarter 4",
+      "to": "Quarter 4",
+      "difficulty": 2,
+      "label": "Fourth Quarter"
+    }
+  ],
+  "presets": [
+    {
+      "id": "new-years-eve",
+      "name": "New Year's Eve",
+      "days": [
+        {
+          "label": "New Year's Eve",
+          "start": "20:15",
+          "end": "24:00"
+        }
+      ],
+      "breaks": [
+        {
+          "after": 2,
+          "label": "Snacks",
+          "minutes": 15
+        }
+      ],
+      "finishMinutes": 10
+    }
+  ]
+}
