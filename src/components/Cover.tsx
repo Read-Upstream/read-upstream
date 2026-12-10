@@ -8,6 +8,7 @@ export function Cover({
   author,
   className = "w-16 text-[9px]",
   natural = false,
+  credit,
 }: {
   src?: string | null;
   title: string;
@@ -15,6 +16,8 @@ export function Cover({
   className?: string;
   /** Keep the image's own shape (e.g. wide picture books) instead of cropping to 2:3. Size it by height. */
   natural?: boolean;
+  /** Licence credit for an openly licensed picture (Wikimedia Commons), shown on hover; all are listed on /books/cover-credits. */
+  credit?: string | null;
 }) {
   const [failed, setFailed] = useState(false);
   if (src && !failed) {
@@ -22,6 +25,7 @@ export function Cover({
       <img
         src={src}
         alt=""
+        title={credit ?? undefined}
         loading="lazy"
         decoding="async"
         onError={() => setFailed(true)}

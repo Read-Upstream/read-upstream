@@ -3,7 +3,7 @@
  * Everything here is computed from src/data/books.json, so every book on any list gets a page.
  */
 import data from "@/data/books.json";
-import { coverFromId, coverFromIsbn } from "@/lib/covers";
+import { catalogCover } from "@/lib/covers";
 
 export type BookList = { id: string; name: string; by: string; url: string | null; audience: string; note?: string };
 export type BookRow = {
@@ -109,8 +109,9 @@ export function bookHref(b: Pick<Book, "slug">) {
   return `/books/${b.slug}`;
 }
 
-export function coverFor(b: BookRow, size: "S" | "M" | "L" = "M") {
-  return coverFromId(b.c, size) ?? coverFromIsbn(b.isbn, size);
+/** The catalog's cover, else one the `book-covers` run found (Open Library, Google Books, ... a theme picture), else by ISBN. */
+export function coverFor(b: Pick<BookRow, "id" | "c" | "isbn">, size: "S" | "M" | "L" = "M") {
+  return catalogCover(b, size);
 }
 
 export function yearLabel(y: number | null | undefined) {

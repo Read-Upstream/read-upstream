@@ -1,0 +1,47 @@
+name: book-covers
+# Finds a cover for every book the catalog has none for (scripts/find_covers.py): Open Library, Google Books,
+# Internet Archive, Wikidata/Commons, Library of Congress, then a theme picture. Commits the results to
+# src/data/book-covers.json. Runs when the script, the hints or the catalog change on a branch, or by hand
+# (Actions > book-covers > Run workflow; tick "all" to look again at books tried in the last 30 days).
+on:
+  workflow_dispatch:
+    inputs:
+      all:
+        description: Look again at every book with no cover, however recently tried
+        type: boolean
+        default: false
+  push:
+    branches-ignore: [main]
+    paths:
+      - data/covers/hints.json
+      - scripts/find_covers.py
+      - src/data/books.json
+      - src/data/marathons.json
+permissions:
+  contents: write
+concurrency:
+  group: book-covers-${{ github.ref }}
+  cancel-in-progress: true
+jobs:
+  covers:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install pillow
+      - run: python scripts/find_covers.py ${{ inputs.all && '--all' || '' }}
+        env:
+          # Optional: a free Google Books key raises the daily limit (Settings > Secrets and variables > Actions).
+          GOOGLE_BOOKS_API_KEY: ${{ secrets.GOOGLE_BOOKS_API_KEY }}
+      - name: Commit results
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add src/data/book-covers.json data/covers/tried.json
+          if git diff --cached --quiet; then echo "No changes"; exit 0; fi
+          git commit -m "Book covers: regenerate src/data/book-covers.json"
+          git pull --rebase
+          git push

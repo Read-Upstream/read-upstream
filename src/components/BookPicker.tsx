@@ -2,10 +2,10 @@
 
 import { useMemo, useState } from "react";
 import { Cover } from "./Cover";
-import { coverFromId, coverFromIsbn } from "@/lib/covers";
+import { catalogCover } from "@/lib/covers";
 import booksData from "@/data/books.json";
 
-type B = { t: string; a: string; y?: number; c?: number; isbn?: string; l: string[]; k?: boolean };
+type B = { id: number; t: string; a: string; y?: number; c?: number; isbn?: string; l: string[]; k?: boolean };
 type L = { id: string; audience: string };
 export type PickedBook = { title: string; author: string };
 
@@ -59,7 +59,7 @@ export function BookPicker({
     const known = books.find((b) => b.t === value.title);
     return (
       <div className="flex items-center gap-4">
-        <Cover src={known ? coverFromId(known.c) ?? coverFromIsbn(known.isbn) : null} title={value.title} author={value.author} className="w-16 text-[8px]" />
+        <Cover src={known ? catalogCover(known) : null} title={value.title} author={value.author} className="w-16 text-[8px]" />
         <div className="min-w-0">
           <p className="serif text-subheading leading-tight">{value.title}</p>
           {value.author && <p className="text-fg-muted">{value.author}</p>}
@@ -94,7 +94,7 @@ export function BookPicker({
                 onClick={() => onPick({ title: b.t, author: b.a })}
                 className="flex w-full items-center gap-3 px-3 py-2 text-left hover:bg-page"
               >
-                <Cover src={coverFromId(b.c, "S") ?? coverFromIsbn(b.isbn, "S")} title={b.t} author={b.a} className="w-9 text-[5px]" />
+                <Cover src={catalogCover(b, "S")} title={b.t} author={b.a} className="w-9 text-[5px]" />
                 <span className="min-w-0 flex-1">
                   <span className="block font-semibold leading-tight">{b.t}</span>
                   <span className="block text-sm text-fg-muted">
@@ -132,7 +132,7 @@ export function BookPicker({
             {top.map((b) => (
               <li key={b.t} className="w-24 shrink-0">
                 <button type="button" onClick={() => onPick({ title: b.t, author: b.a })} className="block w-full text-left">
-                  <Cover src={coverFromId(b.c) ?? coverFromIsbn(b.isbn)} title={b.t} author={b.a} className="w-full text-[8px]" />
+                  <Cover src={catalogCover(b)} title={b.t} author={b.a} className="w-full text-[8px]" />
                   <span className="mt-1 line-clamp-2 block text-sm leading-tight font-semibold">{b.t}</span>
                   <span className="block text-xs text-fg-muted">On {b.l.length} lists</span>
                 </button>

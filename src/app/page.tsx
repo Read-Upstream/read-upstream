@@ -27,7 +27,7 @@ import { FeatureCallouts, type Callout } from "@/components/FeatureCallouts";
 import { AudienceIcon, PinIcon, RecordIcon, ShelfIcon } from "@/components/ClubIcons";
 import { homepageClubs } from "@/lib/db";
 import { todayISO } from "@/lib/dates";
-import { coverFromId, coverFromIsbn, cachedCover } from "@/lib/covers";
+import { catalogCover, cachedCover } from "@/lib/covers";
 import { UsMap, projectUS, type MapDot, type MapPin } from "@/components/UsMap";
 import { listedMarathonEvents } from "@/lib/marathon-events";
 import { AUDIENCE_LABEL, cityOf } from "@/lib/clubs";
@@ -40,7 +40,7 @@ import booksData from "@/data/books.json";
 
 export const dynamic = "force-dynamic";
 
-type B = { t: string; a: string; c?: number; isbn?: string; l: string[]; k?: boolean; topic?: string };
+type B = { id: number; t: string; a: string; c?: number; isbn?: string; l: string[]; k?: boolean; topic?: string };
 type L = { id: string; name: string; by: string; audience: string; url?: string | null };
 
 const START_LABEL = "Start a book club with your community";
@@ -244,7 +244,7 @@ function BookRow({ label, by, books, center, note }: { label: string; by?: strin
         <BookCarousel
           label={name}
           center={center}
-          books={books.map((b) => ({ t: b.t, a: b.a, src: coverFromId(b.c) ?? coverFromIsbn(b.isbn), note: note(b) }))}
+          books={books.map((b) => ({ t: b.t, a: b.a, src: catalogCover(b), note: note(b) }))}
         />
       </div>
     </div>

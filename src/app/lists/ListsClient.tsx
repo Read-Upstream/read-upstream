@@ -3,7 +3,7 @@
 import { useEffect, useMemo, useRef, useState } from "react";
 import data from "@/data/books.json";
 import { Cover } from "@/components/Cover";
-import { coverFromId, coverFromIsbn } from "@/lib/covers";
+import { catalogCover } from "@/lib/covers";
 import Link from "next/link";
 import { BOOKS as BOOK_PAGES, LIST_SHORT } from "@/lib/books";
 import { ERAS, GENRE_OPTIONS, KINDS, LENGTHS, REGIONS, type Facts, type Option } from "@/lib/catalog-facts";
@@ -219,7 +219,7 @@ export function ListsClient({ facts, clubListed, clubBooks }: Props) {
           {ranked.slice(0, shown).map(({ b, hits }, i) => (
             <li key={b.id} className="flex gap-4 py-4">
               <span className="w-7 shrink-0 pt-1 text-right text-sm font-semibold text-fg-muted">{i + 1}</span>
-              <Cover src={b.slug ? b.cover : coverFromId(b.c) ?? coverFromIsbn(b.isbn)} title={b.t} author={b.a} className="w-14 self-start text-[8px] sm:w-16" />
+              <Cover src={b.slug ? b.cover : catalogCover(b)} title={b.t} author={b.a} className="w-14 self-start text-[8px] sm:w-16" />
               <div className="min-w-0 flex-1">
                 <h3 className="text-lg leading-snug"><Link href={`/books/${b.slug ?? SLUG.get(b.id)}`} className="hover:underline">{b.t}</Link></h3>
                 <p className="text-fg-muted">

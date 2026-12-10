@@ -1,0 +1,6 @@
+{
+"m:book-of-mormon": {"q": "The Book of Mormon", "theme": "Book of Mormon 1830 first edition title page"},
+"m:four-gospels": {"q": "The Four Gospels", "theme": "Book of Kells four evangelists"},
+"m:new-testament": {"q": "The New Testament", "theme": "Codex Sinaiticus"},
+"m:genesis": {"q": "Genesis", "sources": ["theme"], "theme": "Rembrandt Moses with the Ten Commandments"}
+}
