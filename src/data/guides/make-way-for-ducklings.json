@@ -1,0 +1,84 @@
+{
+ "slug": "make-way-for-ducklings",
+ "version": "0.1.0",
+ "updated": "2026-12-10",
+ "summary": "Mr. and Mrs. Mallard look all over Boston for a safe place to raise a family and settle on a little island in the Charles River. When the eight ducklings hatch, Mrs. Mallard leads them through the busy streets to meet Mr. Mallard in the Public Garden, and a friendly policeman named Michael stops traffic to let them pass.",
+ "whyNow": "It is a classic of American picture books, with soft brown drawings of real Boston streets that are still recognizable today. A statue of the ducklings stands in the Public Garden, and it is a gentle book about family, safety and community.",
+ "setting": {
+  "place": "Boston: the Charles River, Beacon Hill and the Public Garden",
+  "time": "Around 1940"
+ },
+ "themes": [
+  "Family",
+  "Home",
+  "Safety",
+  "Community",
+  "Nature in the city"
+ ],
+ "kids": {
+  "ages": "Read aloud from 2",
+  "short": "2 and up",
+  "mode": "A read-aloud; let children count the ducklings and say their names.",
+  "notes": [
+   "Nothing to worry about."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "Can you say all eight ducklings' names?",
+    "Have you visited the statue in the Boston Public Garden?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "Why do the Mallards reject so many places before choosing?",
+    "What does Michael the policeman show about how a city can take care of its smallest members?",
+    "How do the pictures make the city feel safe?",
+    "What did children in 1941 get from this book, and what do children get now?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "How did you decide where to raise your family?",
+    "Who in your neighborhood stops traffic for others?",
+    "What city animals do your kids notice?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "What other picture books feel like a real place you could visit?"
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "Make Way for Ducklings (editions)",
+   "url": "https://openlibrary.org/works/OL4638367W",
+   "by": "Open Library"
+  },
+  {
+   "label": "Make Way for Ducklings (facts)",
+   "url": "https://www.wikidata.org/wiki/Q1886318",
+   "by": "Wikidata"
+  }
+ ],
+ "sources": [],
+ "credits": [
+  "Drafted with AI for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-10",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ],
+ "awards": [
+  "Caldecott Medal, 1942"
+ ]
+}

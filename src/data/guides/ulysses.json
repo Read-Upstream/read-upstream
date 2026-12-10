@@ -1,0 +1,89 @@
+{
+ "slug": "ulysses",
+ "version": "0.1.0",
+ "updated": "2026-12-10",
+ "summary": "On a single day in Dublin, 16 June 1904, an advertising canvasser named Leopold Bloom wanders the city, attends a funeral, eats lunch, visits a newspaper office, a library, a pub, a beach and a brothel, and crosses paths with the young teacher Stephen Dedalus, while his wife Molly prepares to meet a lover. Each of its eighteen episodes echoes part of Homer's Odyssey and is written in a different style.",
+ "whyNow": "It is the most famous difficult novel in English, and it is far funnier, warmer and more human than its reputation. A club that reads it together, with a guide, gets the satisfaction of a shared climb and a book that rewards every page.",
+ "setting": {
+  "place": "Dublin, Ireland",
+  "time": "16 June 1904"
+ },
+ "themes": [
+  "Everyday life",
+  "Fathers and sons",
+  "Marriage and desire",
+  "Irish identity",
+  "Language",
+  "Exile"
+ ],
+ "kids": {
+  "ages": "Alone from 18",
+  "short": "Adults",
+  "mode": "For adults; most clubs read it over several meetings with a companion guide.",
+  "notes": [
+   "Frank sexual content, which got the book banned in the United States until 1933.",
+   "Bodily detail and crude humor."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "Which episode did you love, and which one nearly beat you?",
+    "Did you use a guide or go in cold?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "Why match an ordinary day to Homer's epic? Is Bloom a hero?",
+    "How does each change of style change what you notice?",
+    "Bloom and Stephen meet at last. What do they give each other?",
+    "Molly's final monologue ends with 'yes'. What is she saying yes to?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "What would your own ordinary day look like written as an epic?",
+    "Who in your life is a Bloom: kind, curious and a little lonely?",
+    "Have you ever finished something hard because others were doing it with you?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Was it worth it?"
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "Ulysses (editions)",
+   "url": "https://openlibrary.org/works/OL86318W",
+   "by": "Open Library"
+  },
+  {
+   "label": "Ulysses (facts)",
+   "url": "https://www.wikidata.org/wiki/Q6511",
+   "by": "Wikidata"
+  }
+ ],
+ "sources": [
+  {
+   "label": "Ulysses, ebook #4300",
+   "url": "https://www.gutenberg.org/ebooks/4300",
+   "by": "Project Gutenberg"
+  }
+ ],
+ "credits": [
+  "Drafted with AI for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-10",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}

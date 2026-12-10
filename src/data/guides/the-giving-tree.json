@@ -1,0 +1,81 @@
+{
+ "slug": "the-giving-tree",
+ "version": "0.1.0",
+ "updated": "2026-12-10",
+ "summary": "A tree loves a little boy, who climbs her, eats her apples and swings from her branches. As he grows up he asks for more: her apples to sell, her branches to build a house, her trunk to make a boat. At last, an old man, he comes back to sit on her stump, and the tree is happy.",
+ "whyNow": "It is one of the most loved and most argued-about picture books ever written. Some readers see a portrait of unconditional love, others of a one-sided relationship, and that disagreement makes it a perfect book for adults to discuss.",
+ "setting": {
+  "place": "Under a tree",
+  "time": "A whole lifetime"
+ },
+ "themes": [
+  "Love and giving",
+  "Selfishness",
+  "Growing up",
+  "Parenthood",
+  "Sacrifice"
+ ],
+ "kids": {
+  "ages": "Read aloud from 3",
+  "short": "3 and up",
+  "mode": "A quiet read-aloud; save the discussion for the grown-ups.",
+  "notes": [
+   "Some children are upset when the tree is cut down."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "Did you love this book as a child? How does it read now?",
+    "Was the ending happy or sad?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "Is the tree a model of love, or a warning?",
+    "The boy never says thank you. Does that matter to the story?",
+    "Is this a book about parents, about nature, or about something else?",
+    "Why does the book end with the tree happy?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "Who has been a giving tree in your life?",
+    "When have you given too much?",
+    "What do you want your kids to take from this book?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Would you give this book to a new parent?"
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "The Giving Tree (editions)",
+   "url": "https://openlibrary.org/works/OL3368231W",
+   "by": "Open Library"
+  },
+  {
+   "label": "The Giving Tree (facts)",
+   "url": "https://www.wikidata.org/wiki/Q2915384",
+   "by": "Wikidata"
+  }
+ ],
+ "sources": [],
+ "credits": [
+  "Drafted with AI for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-10",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}

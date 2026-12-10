@@ -1,0 +1,88 @@
+{
+ "slug": "the-maltese-falcon",
+ "version": "0.1.0",
+ "updated": "2026-12-10",
+ "summary": "San Francisco detective Sam Spade takes a case from a beautiful, lying client, and within a day his partner is shot dead. Spade is soon caught between a crew of crooks, the elegant Joel Cairo, the fat man Kasper Gutman and the gunman Wilmer, all hunting a jewel-encrusted statuette of a falcon that has been missing for centuries.",
+ "whyNow": "It is the novel that defined the hard-boiled detective, told almost entirely through action and dialogue. Spade's private code, which makes him neither good nor bad, is still fascinating to argue about.",
+ "setting": {
+  "place": "San Francisco",
+  "time": "December 1928, over a few days"
+ },
+ "themes": [
+  "Greed",
+  "Honor and codes",
+  "Deception",
+  "Love and betrayal",
+  "Moral ambiguity"
+ ],
+ "kids": {
+  "ages": "Alone from 14",
+  "short": "14 and up",
+  "mode": "For adults and teens who like mysteries; pair it with the 1941 film.",
+  "notes": [
+   "Several shootings.",
+   "Period slurs and attitudes."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "Did you picture Humphrey Bogart as Spade?",
+    "Was the falcon worth all that?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "Is Sam Spade a good man?",
+    "Why does Spade turn in Brigid even though he may love her?",
+    "Hammett never tells us what Spade is thinking. What does that do to the book?",
+    "What does the falcon stand for in each character's life?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "What's your own unbreakable code, even when it costs you?",
+    "When has something you chased turned out to be fake?",
+    "Why do we love antiheroes?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "How does it compare to today's crime novels?"
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "The Maltese Falcon (editions)",
+   "url": "https://openlibrary.org/works/OL47289W",
+   "by": "Open Library"
+  },
+  {
+   "label": "The Maltese Falcon (facts)",
+   "url": "https://www.wikidata.org/wiki/Q870551",
+   "by": "Wikidata"
+  }
+ ],
+ "sources": [
+  {
+   "label": "The Maltese falcon, ebook #77600",
+   "url": "https://www.gutenberg.org/ebooks/77600",
+   "by": "Project Gutenberg"
+  }
+ ],
+ "credits": [
+  "Drafted with AI for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-10",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}

@@ -1,0 +1,84 @@
+{
+ "slug": "dont-let-the-pigeon-drive-the-bus",
+ "version": "0.1.0",
+ "updated": "2026-12-10",
+ "summary": "A bus driver has to step away for a minute and asks the reader one thing: don't let the pigeon drive the bus. The pigeon then tries every trick to get permission, pleading, bargaining, flattering and finally throwing a tantrum, and the reader keeps saying no.",
+ "whyNow": "It is one of the most fun read-alouds ever made, because children get to be the grown-up who says no. The simple drawings and direct address make even toddlers shout back at the page.",
+ "setting": {
+  "place": "A bus stop",
+  "time": "A few minutes"
+ },
+ "themes": [
+  "Wanting things",
+  "Saying no",
+  "Persuasion",
+  "Tantrums",
+  "Humor"
+ ],
+ "kids": {
+  "ages": "Read aloud from 2",
+  "short": "2 and up",
+  "mode": "A loud, interactive read-aloud; let the kids answer the pigeon.",
+  "notes": [
+   "Nothing to worry about."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "Did your kids yell 'No!' at the pigeon?",
+    "Which of the pigeon's tricks was the funniest?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "Why is it so satisfying for a child to be the one who says no?",
+    "Which of the pigeon's tactics have you heard from your own kids?",
+    "How do such simple drawings show so much feeling?",
+    "What does the pigeon want by the end, and is that a happy ending?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "What's your child's version of 'Can I drive the bus?'",
+    "How do you hold firm through a tantrum?",
+    "What did you beg for as a child?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "What other books get kids talking back to the page?"
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "Don't Let the Pigeon Drive the Bus! (editions)",
+   "url": "https://openlibrary.org/works/OL5760013W",
+   "by": "Open Library"
+  },
+  {
+   "label": "Don't Let the Pigeon Drive the Bus! (facts)",
+   "url": "https://www.wikidata.org/wiki/Q5291749",
+   "by": "Wikidata"
+  }
+ ],
+ "sources": [],
+ "credits": [
+  "Drafted with AI for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-10",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ],
+ "awards": [
+  "Caldecott Honor, 2004"
+ ]
+}

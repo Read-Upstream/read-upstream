@@ -1,0 +1,89 @@
+{
+ "slug": "frankenstein",
+ "version": "0.1.0",
+ "updated": "2026-12-10",
+ "summary": "Victor Frankenstein, a young Swiss scientist, discovers how to give life to dead matter and builds a creature, then flees in horror from what he has made. Abandoned and rejected by everyone it meets, the creature educates itself, demands a companion, and when refused takes revenge on Victor's family. The story is told through letters from an Arctic explorer who rescues the dying Victor.",
+ "whyNow": "Written by a nineteen-year-old, it invented science fiction and is still the story we reach for when we argue about creating life, artificial intelligence or responsibility for what we make. It is much sadder and more thoughtful than its film versions.",
+ "setting": {
+  "place": "Geneva, Ingolstadt, the Alps, Scotland and the Arctic",
+  "time": "The 1790s"
+ },
+ "themes": [
+  "Creation and responsibility",
+  "Ambition",
+  "Loneliness",
+  "Nature and nurture",
+  "Prejudice",
+  "Revenge"
+ ],
+ "kids": {
+  "ages": "Alone from 13",
+  "short": "13 and up",
+  "mode": "Great for a parent and teen to read separately and discuss.",
+  "notes": [
+   "Several murders, including of a child.",
+   "Grim scenes of grave robbing and death."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "Was the creature what you expected?",
+    "Did the letters-within-a-story structure work for you?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "Who is the real monster, Victor or his creation?",
+    "The creature learns language and reads Paradise Lost. How does that shape him?",
+    "Was Victor right to destroy the companion he had begun?",
+    "What does Walton, the explorer, learn from Victor's story?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "What do parents owe the children they bring into the world?",
+    "What technology today feels like Victor's experiment?",
+    "When have you seen someone become what others expected of them?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Does the book feel two hundred years old?"
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "Frankenstein (editions)",
+   "url": "https://openlibrary.org/works/OL450063W",
+   "by": "Open Library"
+  },
+  {
+   "label": "Frankenstein (facts)",
+   "url": "https://www.wikidata.org/wiki/Q150827",
+   "by": "Wikidata"
+  }
+ ],
+ "sources": [
+  {
+   "label": "Frankenstein; or, The modern Prometheus, ebook #84",
+   "url": "https://www.gutenberg.org/ebooks/84",
+   "by": "Project Gutenberg"
+  }
+ ],
+ "credits": [
+  "Drafted with AI for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-10",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}

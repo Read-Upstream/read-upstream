@@ -1,0 +1,72 @@
+{
+ "slug": "the-bible",
+ "version": "0.1.0",
+ "updated": "2026-12-10",
+ "summary": "The Bible is a library rather than a single book: the Hebrew scriptures (the Christian Old Testament), with law, history, poetry, prophecy and wisdom writing, and, for Christians, the New Testament, with four Gospels about Jesus, the letters of the early church, and the visionary Revelation. Its stories run from the creation of the world through Abraham, Moses, David and the prophets to the life, death and resurrection of Jesus.",
+ "whyNow": "Whatever a reader believes, it is the most influential text in Western history, and its stories, phrases and characters run through centuries of literature, art, law and politics. A club can read it as scripture, as literature, or both, and choosing one or two books (Genesis, Ruth, Job, a Gospel) makes it manageable.",
+ "setting": {
+  "place": "Ancient Israel, Egypt, Babylon and the Roman eastern Mediterranean",
+  "time": "Written and gathered over roughly a thousand years, to about AD 100"
+ },
+ "themes": [
+  "Faith",
+  "Covenant",
+  "Justice and mercy",
+  "Exile and return",
+  "Suffering",
+  "Love and sacrifice"
+ ],
+ "kids": {
+  "ages": "Story Bibles from 3, alone from 12",
+  "short": "12 and up",
+  "mode": "Families often read children's story Bibles together; adults may pick one book per meeting.",
+  "notes": [
+   "Many stories include war, violence and sexual content.",
+   "Groups with mixed beliefs should agree up front whether they are reading it as faith, literature or history."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "Which part did your group read, and why that one?",
+    "What story did you remember from childhood, and how did it read now?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "Job asks why the innocent suffer. Does the book answer him?",
+    "Genesis has two creation stories side by side. What does each say about people?",
+    "The prophets speak for the poor against kings. How political is the Bible?",
+    "How do the four Gospels differ in how they tell the same life?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "Which Bible phrases do you use without thinking about where they came from?",
+    "What role did this book play in your family growing up?",
+    "Which story would you most want your kids to know, and why?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "What part should the club read next?"
+   ]
+  }
+ ],
+ "further": [],
+ "sources": [],
+ "credits": [
+  "Drafted with AI for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-10",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}

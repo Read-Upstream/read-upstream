@@ -1,0 +1,89 @@
+{
+ "slug": "gullivers-travels",
+ "version": "0.1.0",
+ "updated": "2026-12-10",
+ "summary": "Lemuel Gulliver, a ship's surgeon, keeps getting shipwrecked: among the tiny Lilliputians, the giant Brobdingnagians, the absent-minded scientists of the flying island Laputa, and finally the Houyhnhnms, rational horses who rule over the brutish human-like Yahoos. He comes home unable to bear the company of people.",
+ "whyNow": "It is the most famous satire in English, and its targets, from petty politics and pointless wars to useless experts and human pride, are as recognizable now as in 1726. Kids enjoy the first two voyages as adventures; adults get the sting.",
+ "setting": {
+  "place": "Lilliput, Brobdingnag, Laputa, Balnibarbi and the land of the Houyhnhnms",
+  "time": "1699 to 1715"
+ },
+ "themes": [
+  "Satire",
+  "Politics",
+  "Human nature",
+  "Pride",
+  "Reason",
+  "Perspective"
+ ],
+ "kids": {
+  "ages": "Read aloud from 8 (abridged), alone from 14",
+  "short": "14 and up",
+  "mode": "Children love abridged versions; teens and adults can take the original.",
+  "notes": [
+   "Crude bodily humor, especially in Lilliput and Brobdingnag.",
+   "The final voyage is bitterly misanthropic."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "Which voyage did you like best?",
+    "Did you know there were four journeys, not just Lilliput?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "The Lilliputians go to war over which end to crack an egg. What modern quarrels sound like that?",
+    "Why does the king of Brobdingnag call humans 'odious vermin'? Is he right?",
+    "What is Swift mocking in the scientists of Laputa?",
+    "Is Gulliver's hatred of people at the end Swift's view, or is Gulliver being mocked too?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "When has your perspective on yourself suddenly shifted, as Gulliver's does?",
+    "What would visitors from elsewhere find absurd about us?",
+    "Which leaders today would Swift satirize?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Is satire still effective, or do we just laugh and move on?"
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "Gulliver's Travels (editions)",
+   "url": "https://openlibrary.org/works/OL20600W",
+   "by": "Open Library"
+  },
+  {
+   "label": "Gulliver's Travels (facts)",
+   "url": "https://www.wikidata.org/wiki/Q181488",
+   "by": "Wikidata"
+  }
+ ],
+ "sources": [
+  {
+   "label": "Gulliver's Travels into Several Remote Nations of the World, ebook #829",
+   "url": "https://www.gutenberg.org/ebooks/829",
+   "by": "Project Gutenberg"
+  }
+ ],
+ "credits": [
+  "Drafted with AI for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-10",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}

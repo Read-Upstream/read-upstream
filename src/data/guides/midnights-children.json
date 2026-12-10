@@ -1,0 +1,89 @@
+{
+ "slug": "midnights-children",
+ "version": "0.1.0",
+ "updated": "2026-12-10",
+ "summary": "Saleem Sinai is born at the stroke of midnight on 15 August 1947, the moment India becomes independent, and discovers that he and the 1,000 other children born in that first hour have magical powers. Telling his life to a woman named Padma, he braids his family's fortunes with the history of India and Pakistan up to the Emergency of the 1970s.",
+ "whyNow": "It is the great comic and tragic epic of modern India, crowded, digressive and full of invention, and it changed what novels in English could sound like. Readers come out knowing far more about partition, wars and the Emergency than they expected.",
+ "setting": {
+  "place": "Kashmir, Amritsar, Agra, Bombay, Karachi, Dhaka and Delhi",
+  "time": "1915 to 1977"
+ },
+ "themes": [
+  "History and the individual",
+  "Nationhood",
+  "Memory",
+  "Family",
+  "Magic and storytelling",
+  "Identity"
+ ],
+ "kids": {
+  "ages": "Alone from 17",
+  "short": "17 and up",
+  "mode": "For adults and strong older teens.",
+  "notes": [
+   "War violence, including scenes from the 1971 Bangladesh war.",
+   "Some sexual content, and a forced sterilization campaign."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "Did you enjoy Saleem as a narrator, or find him exhausting?",
+    "What did you learn about India's history?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "Saleem claims to be 'handcuffed to history'. Is a nation's story the same as a person's?",
+    "Why does he keep telling us he might be getting facts wrong?",
+    "What do the Midnight's Children represent, and why do they fail to stay together?",
+    "How does the novel portray Indira Gandhi's Emergency, and why did that matter?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "What historical event is your family's story tied to?",
+    "Which family stories have you heard that are probably not quite true?",
+    "What would your 'chutney' (preserved memory) be?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Did the magic help you understand the history?"
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "Midnight's Children (editions)",
+   "url": "https://openlibrary.org/works/OL457179W",
+   "by": "Open Library"
+  }
+ ],
+ "sources": [
+  {
+   "label": "Midnight's children : a novel /",
+   "url": "https://babel.hathitrust.org/cgi/pt?id=mdp.39015020732668",
+   "by": "HathiTrust"
+  }
+ ],
+ "credits": [
+  "Drafted with AI for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-10",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ],
+ "awards": [
+  "Booker Prize, 1981",
+  "Booker of Bookers, 1993",
+  "Best of the Booker, 2008"
+ ]
+}
