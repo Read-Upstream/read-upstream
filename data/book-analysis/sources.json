@@ -139,20 +139,39 @@
   "alternates": []
  },
  "a-handful-of-dust": {
-  "htid": "mdp.39015008335583",
+  "htid": "uc1.c049754273",
   "how": "title",
-  "matched": "A handful of dust.",
-  "year": 1948,
+  "matched": "A handful of dust, by Evelyn Waugh.",
+  "year": 1934,
   "alternates": [
-   "mdp.39015000555063",
-   "pst.000044182908",
-   "uc1.b3865722"
+   "mdp.39015002184151",
+   "mdp.39015005905305",
+   "mdp.39015008335583"
+  ]
+ },
+ "a-hero-aint-nothin-but-a-sandwich": {
+  "htid": "mdp.39015034652878",
+  "how": "title",
+  "matched": "A hero ain't nothin' but a sandwich / by Alice Childress.",
+  "year": 1973,
+  "alternates": [
+   "mdp.39015004165299"
   ]
  },
  "a-high-wind-in-jamaica": {
   "gutenberg": 75530,
   "how": "title",
   "matched": "A high wind in Jamaica"
+ },
+ "a-history-of-religious-ideas-vol-1-vol-2-vol-3": {
+  "htid": "uva.x001013266",
+  "how": "title",
+  "matched": "A history of religious ideas / Mircea Eliade ; translated from the French by Willard R. Trask.",
+  "year": 1985,
+  "alternates": [
+   "uva.x006095619",
+   "uva.x000001593"
+  ]
  },
  "a-history-of-warfare": {
   "htid": "mdp.39015054082246",
@@ -172,6 +191,17 @@
    "txu.059173017242483",
    "uc1.31822000141770",
    "inu.30000111061085"
+  ]
+ },
+ "a-mathematicians-apology": {
+  "htid": "uva.x001445931",
+  "how": "title",
+  "matched": "A mathematician's apology,",
+  "year": 1940,
+  "alternates": [
+   "uc1.31210000632255",
+   "mdp.39015021307163",
+   "uc1.31210000867174"
   ]
  },
  "a-mercy": {
@@ -243,14 +273,14 @@
   ]
  },
  "a-study-of-history": {
-  "htid": "uc1.31822006379192",
+  "htid": "coo.31924014085009",
   "how": "title",
-  "matched": "A study of history",
-  "year": 1954,
+  "matched": "A study of history. Abridgement of vols. 1-6, by D.C. Somervell.",
+  "year": 1946,
   "alternates": [
-   "mdp.39015013981793",
-   "uva.x030349796",
-   "uva.x030238077"
+   "uva.x000597831",
+   "mdp.39015008173133",
+   "uc1.31822006379192"
   ]
  },
  "a-suitable-boy": {
@@ -276,17 +306,28 @@
   ]
  },
  "a-town-like-alice": {
-  "htid": "pst.000001408348",
+  "htid": "uc1.32106014579582",
   "how": "title",
-  "matched": "A town like Alice / by Nevil Shute [pseud.].",
-  "year": 1953,
-  "alternates": []
+  "matched": "A town like Alice, by Nevil Shute pseud.",
+  "year": 1950,
+  "alternates": [
+   "pst.000001408348"
+  ]
  },
  "a-tree-grows-in-brooklyn": {
   "htid": "mdp.39015000613409",
   "how": "title",
   "matched": "A tree grows in Brooklyn : a novel / by Betty Smith.",
   "year": 1943,
+  "alternates": [
+   "mdp.39015003510131"
+  ]
+ },
+ "a-tree-is-nice": {
+  "htid": "uva.x000918535",
+  "how": "title",
+  "matched": "A tree is nice. Pictures by Marc Simont.",
+  "year": 1956,
   "alternates": []
  },
  "a-vindication-of-the-rights-of-woman": {
@@ -358,8 +399,8 @@
   "year": 1952,
   "alternates": [
    "uc1.32106006419136",
-   "mdp.39015007025862",
-   "mdp.39015032550298"
+   "mdp.39015027628505",
+   "mdp.39015007025862"
   ]
  },
  "aesops-fables": {
@@ -378,11 +419,12 @@
   ]
  },
  "aion": {
-  "htid": "mdp.39015006958527",
+  "htid": "mdp.39015027778599",
   "how": "title",
-  "matched": "Aion : Beiträge zur Symbolik des Selbst / C. G. Jung.",
-  "year": 1976,
+  "matched": "Aion. Untersuchungen zur Symbolgeschichte / mit einem Beitrag von Marie-Louise von Franz. Mit 2 farbigen und 5 schwarzen",
+  "year": 1951,
   "alternates": [
+   "mdp.39015006958527",
    "uva.x000877438"
   ]
  },
@@ -412,12 +454,32 @@
   "how": "title",
   "matched": "All quiet on the Western Front"
  },
+ "all-the-kings-men": {
+  "htid": "mdp.39015008621032",
+  "how": "title",
+  "matched": "All the king's men / by Robert Penn Warren.",
+  "year": 1946,
+  "alternates": [
+   "uc1.32106002152723",
+   "uc1.32106010568753",
+   "uc1.32106009254316"
+  ]
+ },
  "alligator-pie": {
   "htid": "mdp.39015009188627",
   "how": "title",
   "matched": "Alligator pie / the poems were written by Dennis Lee ; the pictures were drawn by Frank Newfeld.",
   "year": 1975,
   "alternates": []
+ },
+ "almagest": {
+  "htid": "umn.31951000482454o",
+  "how": "title",
+  "matched": "The almagest, by Ptolemy. [Translated by R. Catesby Taliaferro] On the revolutions of the heavenly spheres, by Nicolaus ",
+  "year": 1955,
+  "alternates": [
+   "uva.x001384990"
+  ]
  },
  "amelia-bedelia": {
   "htid": "pst.000006593049",
@@ -445,11 +507,13 @@
   ]
  },
  "amos-fortune-free-man": {
-  "htid": "uva.x000025938",
+  "htid": "uc1.b3372490",
   "how": "title",
-  "matched": "Amos Fortune, free man / by Elizabeth Yates. Illustrated by Nora S. Unwin.",
-  "year": 1953,
-  "alternates": []
+  "matched": "Amos Fortune, free man. Illustrated by Nora S. Unwin.",
+  "year": 1950,
+  "alternates": [
+   "uva.x000025938"
+  ]
  },
  "an-american-dilemma": {
   "htid": "mdp.39015000685217",
@@ -463,15 +527,9 @@
   ]
  },
  "an-american-tragedy": {
-  "htid": "mdp.39015031232666",
+  "gutenberg": 75181,
   "how": "title",
-  "matched": "An American tragedy / by Theodore Dreiser ...",
-  "year": 1926,
-  "alternates": [
-   "umn.31951d001342781",
-   "uc1.31822025940685",
-   "mdp.39015031232658"
-  ]
+  "matched": "An American tragedy, v. 1"
  },
  "an-anthropologist-on-mars": {
   "htid": "ien.35556027351246",
@@ -490,6 +548,13 @@
   "alternates": [
    "mdp.39015006320470"
   ]
+ },
+ "an-outline-of-psychoanalysis": {
+  "htid": "umn.31951000133268v",
+  "how": "title",
+  "matched": "An outline of psychoanalysis. Authorized translation by James Strachey.",
+  "year": 1949,
+  "alternates": []
  },
  "and-now-miguel": {
   "htid": "mdp.39015024086715",
@@ -519,7 +584,7 @@
   "alternates": [
    "pst.000050929269",
    "mdp.39015008280904",
-   "pst.000011482550"
+   "uva.x000303631"
   ]
  },
  "angels-demons": {
@@ -596,17 +661,20 @@
   "how": "title",
   "matched": "Answer to Job;",
   "year": 1954,
-  "alternates": []
+  "alternates": [
+   "inu.32000007505003",
+   "uiug.30112001786471"
+  ]
  },
  "appointment-in-samarra": {
-  "htid": "mdp.39015002146614",
+  "htid": "uc1.$b401291",
   "how": "title",
-  "matched": "Appointment in Samarra / with a new foreword by the author.",
-  "year": 1953,
+  "matched": "Appointment in Samarra, BUtterfield 8, Hope of Heaven / John O'Hara",
+  "year": 1934,
   "alternates": [
-   "inu.39000003771180",
-   "uc1.b4089227",
-   "uva.x000152507"
+   "inu.30000011927401",
+   "mdp.39015002146614",
+   "inu.39000003771180"
   ]
  },
  "are-you-my-mother": {
@@ -663,8 +731,8 @@
   "year": 1930,
   "alternates": [
    "uva.x030185256",
-   "uc1.32106002105341",
-   "uc1.32106016127091"
+   "pur1.32754060994419",
+   "uc1.32106002105341"
   ]
  },
  "ashanti-to-zulu-african-traditions": {
@@ -734,14 +802,14 @@
   ]
  },
  "autobiography-of-a-yogi": {
-  "htid": "pst.000029677412",
+  "htid": "uc1.32106000156668",
   "how": "title",
-  "matched": "Autobiography of a yogi / with a pref. by W. Y. Evans-Wentz.",
+  "matched": "Autobiography of a yogi. With a pref. by W. Y. Evans-Wentz.",
   "year": 1946,
   "alternates": [
+   "pst.000029677412",
    "pur1.32754073480422",
-   "mdp.39015003969907",
-   "mdp.49015001327098"
+   "mdp.39015003969907"
   ]
  },
  "awakenings": {
@@ -752,6 +820,16 @@
   "alternates": [
    "uc1.31158001872992",
    "pst.000020651626"
+  ]
+ },
+ "baboushka-and-the-three-kings": {
+  "htid": "uc1.b4099085",
+  "how": "title",
+  "matched": "Baboushka and the three kings. Illustrated by Nicolas Sidjakov. Adapted from a Russian folk tale.",
+  "year": 1960,
+  "alternates": [
+   "mdp.39015013120335",
+   "mdp.39015013537868"
   ]
  },
  "ballet-shoes": {
@@ -860,13 +938,14 @@
   "how": "wikidata"
  },
  "black-boy": {
-  "htid": "mdp.39015000353675",
+  "htid": "mdp.39015066060453",
   "how": "title",
-  "matched": "Black boy; a record of childhood and youth.",
+  "matched": "Black boy, a record of childhood and youth / by Richard Wright.",
   "year": 1945,
   "alternates": [
-   "mdp.39015002851791",
-   "mdp.39015002851809"
+   "mdp.39015005857266",
+   "mdp.39015000353675",
+   "mdp.39015002851791"
   ]
  },
  "black-lamb-and-grey-falcon": {
@@ -909,6 +988,15 @@
   "year": 1948,
   "alternates": [
    "mdp.39015054072908"
+  ]
+ },
+ "book-of-job": {
+  "htid": "rul.39030006364238",
+  "how": "title",
+  "matched": "The Book of Job",
+  "year": null,
+  "alternates": [
+   "rul.39030010467753"
   ]
  },
  "bostan": {
@@ -974,15 +1062,9 @@
   ]
  },
  "buddenbrooks": {
-  "htid": "mdp.39076006301159",
+  "gutenberg": 72961,
   "how": "title",
-  "matched": "Buddenbrooks; translated by H.T. Lowe-Porter.",
-  "year": 1930,
-  "alternates": [
-   "uva.x000210728",
-   "uva.x000090345",
-   "mdp.39015004319953"
-  ]
+  "matched": "Buddenbrooks, volume 1 of 2"
  },
  "caddie-woodlawn": {
   "htid": "uva.x000778605",
@@ -1019,7 +1101,8 @@
   "matched": "Call it sleep / by Henry Roth.",
   "year": 1935,
   "alternates": [
-   "coo.31924071662617"
+   "coo.31924071662617",
+   "uc1.32106002142047"
   ]
  },
  "cancer-ward": {
@@ -1055,6 +1138,13 @@
   "year": 2019,
   "alternates": []
  },
+ "captain-corellis-mandolin": {
+  "htid": "mdp.39015055116191",
+  "how": "title",
+  "matched": "Captain Corelli's mandolin / Louis de Bernières.",
+  "year": 1995,
+  "alternates": []
+ },
  "carry-on-mr-bowditch": {
   "htid": "pst.000044243555",
   "how": "title",
@@ -1080,6 +1170,7 @@
   "matched": "Catch-22.",
   "year": 1970,
   "alternates": [
+   "mdp.39015054082139",
    "mdp.39076002736721"
   ]
  },
@@ -1093,6 +1184,13 @@
    "mdp.49015000896655",
    "pst.000031453288"
   ]
+ },
+ "charlottes-web": {
+  "htid": "mdp.39015005106094",
+  "how": "title",
+  "matched": "Charlotte's web / Pictures by Garth Williams.",
+  "year": 1952,
+  "alternates": []
  },
  "children-of-crisis": {
   "htid": "mdp.39015000685878",
@@ -1148,11 +1246,12 @@
   "alternates": []
  },
  "cold-comfort-farm": {
-  "htid": "mdp.39015066054233",
+  "htid": "uiug.30112002609532",
   "how": "title",
-  "matched": "Cold Comfort Farm / Illustrated by Charles Saxon.",
-  "year": 1964,
+  "matched": "Cold Comfort farm, by Stella Gibbons.",
+  "year": 1957,
   "alternates": [
+   "mdp.39015066054233",
    "uva.x000415066",
    "uc1.32106010994819"
   ]
@@ -1168,8 +1267,8 @@
   "year": 1961,
   "alternates": [
    "uc1.32106008548429",
-   "uc1.c005628452",
-   "uga1.32108036554270"
+   "inu.30000007127289",
+   "inu.30000053308452"
   ]
  },
  "confessions-of-zeno": {
@@ -1312,6 +1411,13 @@
    "mdp.39015058714166"
   ]
  },
+ "diceys-song": {
+  "htid": "pst.000026566450",
+  "how": "title",
+  "matched": "Dicey's song / Cynthia Voigt.",
+  "year": 1982,
+  "alternates": []
+ },
  "dinosaurs-and-all-that-rubbish": {
   "htid": "pst.000019798110",
   "how": "title",
@@ -1344,15 +1450,20 @@
   "year": 1974,
   "alternates": []
  },
- "dona-barbara": {
-  "htid": "ufl.31262070585392",
+ "don-quixote": {
+  "gutenberg": 996,
   "how": "title",
-  "matched": "Doña Barbara,.",
-  "year": 1948,
+  "matched": "Don Quixote"
+ },
+ "dona-barbara": {
+  "htid": "uc1.b4278910",
+  "how": "title",
+  "matched": "Doña Barbara, by Romulo Gallegos, translated by Robert Malloy.",
+  "year": 1931,
   "alternates": [
+   "ufl.31262070585392",
    "txu.059172131641364",
-   "nc01.ark:/13960/s27450sjmw7",
-   "pur1.32754060021619"
+   "txu.059173024444660"
   ]
  },
  "dont-let-the-pigeon-drive-the-bus": {
@@ -1400,7 +1511,8 @@
   "year": 1988,
   "alternates": [
    "uc1.31822038217386",
-   "mdp.39015058013270"
+   "mdp.39015058013270",
+   "osu.32435017369950"
   ]
  },
  "eight-cousins": {
@@ -1408,11 +1520,12 @@
   "how": "wikidata"
  },
  "elements": {
-  "htid": "pst.000026148519",
+  "htid": "uva.x000232336",
   "how": "title",
-  "matched": "Elements : books I-VI, XI and XII / Euclid ; edited by Isaac Todhunter ; introd. by Sir T. L. Heath.",
-  "year": 1979,
+  "matched": "Elements. Edited by Isaac Todhunter.  Introduction by Sir T. L. Heath.",
+  "year": 1955,
   "alternates": [
+   "pst.000026148519",
    "mdp.39015040388236",
    "mdp.39015017283477"
   ]
@@ -1423,8 +1536,9 @@
   "matched": "Elements of chemistry / by Antoine Laurent Lavoisier. [Translated by Robert Kerr] Analytical theory of heat, by Jean Bap",
   "year": 1952,
   "alternates": [
+   "uc1.31210003833017",
    "iau.31858047291384",
-   "mdp.39076000822465"
+   "wu.89038445771"
   ]
  },
  "ella-enchanted": {
@@ -1553,11 +1667,13 @@
   "how": "wikidata"
  },
  "fear-and-loathing-in-las-vegas": {
-  "htid": "mdp.39015050695496",
+  "htid": "mdp.39015040604053",
   "how": "title",
-  "matched": "Fear and loathing in Las Vegas : a savage journey to the heart of the American dream / by Hunter S. Thompson ; illustrat",
-  "year": 1998,
-  "alternates": []
+  "matched": "Fear and loathing in Las Vegas, and other American stories / Hunter S. Thompson ; illustrated by Ralph Steadman.",
+  "year": 1996,
+  "alternates": [
+   "mdp.39015050695496"
+  ]
  },
  "fear-and-trembling": {
   "htid": "pst.000019732954",
@@ -1566,7 +1682,8 @@
   "year": 1939,
   "alternates": [
    "uc1.32106000162021",
-   "hvd.32044047150875"
+   "mdp.39015003802405",
+   "dul1.ark:/13960/t2p60qx9r"
   ]
  },
  "fear-of-flying": {
@@ -1609,7 +1726,9 @@
   "how": "title",
   "matched": "Finn family Moomintroll / written and illustrated by Tove Jansson. Translated by Elizabeth Portch.",
   "year": 1958,
-  "alternates": []
+  "alternates": [
+   "uc1.31158007353427"
+  ]
  },
  "finnegans-wake": {
   "htid": "uva.x000090304",
@@ -1627,14 +1746,14 @@
   "how": "wikidata"
  },
  "florence-nightingale": {
-  "htid": "uc2.ark:/13960/t8z89jc0d",
+  "htid": "mdp.39015002332784",
   "how": "title",
-  "matched": "Florence Nightingale : 1820-1910 / Cecil Woodham-Smith",
-  "year": 1951,
+  "matched": "Florence Nightingale, 1820-1910 / Cecil Woodham-Smith.",
+  "year": 1950,
   "alternates": [
+   "uc2.ark:/13960/t8z89jc0d",
    "mdp.39015003230458",
-   "coo.31924014523140",
-   "mdp.39015001651069"
+   "coo.31924014523140"
   ]
  },
  "flour-babies": {
@@ -1659,6 +1778,16 @@
   "matched": "Flowers in the attic / V.C. Andrews.",
   "year": 1979,
   "alternates": []
+ },
+ "follow-your-heart-va-dove-ti-porta-il-cuore": {
+  "htid": "ucbk.ark:/28722/h23n21272",
+  "how": "title",
+  "matched": "Follow your heart / Susanna Tamaro ; translated, from the Italian, by John Cullen.",
+  "year": 1994,
+  "alternates": [
+   "mdp.39015034543366",
+   "uc1.32106011607998"
+  ]
  },
  "for-whom-the-bell-tolls": {
   "htid": "dul1.ark:/13960/t2p60rm6p",
@@ -1691,6 +1820,13 @@
  "frankenstein": {
   "gutenberg": 84,
   "how": "hand"
+ },
+ "freedom-1783": {
+  "htid": "mdp.39015008905542",
+  "how": "title",
+  "matched": "Freedom, peace and progress for the Americas.",
+  "year": 1963,
+  "alternates": []
  },
  "frog-went-a-courtin": {
   "htid": "mdp.39015018656275",
@@ -1726,14 +1862,14 @@
   ]
  },
  "gargantua-and-pantagruel": {
-  "htid": "mdp.49015000475344",
+  "htid": "pst.000003048894",
   "how": "title",
-  "matched": "Gargantua and Pantagruel / Translated by Sir Thomas Urquhart and Peter Motteux.",
-  "year": 1952,
+  "matched": "Gargantua and Pantagruel, Books I-II.",
+  "year": 1949,
   "alternates": [
-   "mdp.49015000731860",
-   "mdp.39015008025960",
-   "mdp.39015016918685"
+   "mdp.49015000475344",
+   "ucbk.ark:/28722/h29s1m62b",
+   "mdp.49015000731860"
   ]
  },
  "gates-of-fire": {
@@ -1851,23 +1987,38 @@
   "alternates": []
  },
  "gormenghast": {
-  "htid": "mdp.39015064876348",
+  "htid": "uva.x000003047",
   "how": "title",
-  "matched": "Gormenghast / Mervyn Peake ; adapted for the stage by John Constable.",
-  "year": 2006,
-  "alternates": []
+  "matched": "Gormenghast, by Mervyn Peake.",
+  "year": 1968,
+  "alternates": [
+   "mdp.39015064876348"
+  ]
+ },
+ "gravitys-rainbow": {
+  "htid": "mdp.39015066065254",
+  "how": "title",
+  "matched": "Gravity's rainbow.",
+  "year": 1973,
+  "alternates": [
+   "uc1.32106008680123",
+   "uc1.31210024451989",
+   "pst.000022631671"
+  ]
  },
  "great-expectations": {
   "gutenberg": 1400,
   "how": "wikidata"
  },
  "grimms-fairy-tales": {
-  "htid": "coo1.ark:/13960/t6h13mb9v",
+  "htid": "pst.000027672358",
   "how": "title",
-  "matched": "Grimms' fairy tales.",
-  "year": 1979,
+  "matched": "Grimm's fairy tales / Illustrated with line drawings and 8 colour plates by Charles Folkard.",
+  "year": 1949,
   "alternates": [
-   "uc1.32106012332232"
+   "wu.89073532996",
+   "pst.000006637286",
+   "uva.x000196695"
   ]
  },
  "guess-how-much-i-love-you": {
@@ -1948,6 +2099,13 @@
   "how": "title",
   "matched": "Harry Potter and the Half-Blood Prince / J.K. Rowling ; illustrations by Mary GrandPré.",
   "year": 2005,
+  "alternates": []
+ },
+ "harry-potter-and-the-sorcerers-stone": {
+  "htid": "ucbk.ark:/28722/h2qb9vm0x",
+  "how": "title",
+  "matched": "Harry Potter and the sorcerer's stone / by J.K. Rowling ; illustrations by Mary Grandpré.",
+  "year": 1997,
   "alternates": []
  },
  "harry-the-dirty-dog": {
@@ -2033,7 +2191,8 @@
   "matched": "Hitty, her first hundred years / by Rachel Field, with illustrations by Dorothy P. Lathrop.",
   "year": 1929,
   "alternates": [
-   "pst.000031817639"
+   "pst.000031817639",
+   "uc1.b3117331"
   ]
  },
  "holes": {
@@ -2129,14 +2288,14 @@
   ]
  },
  "ideas-and-opinions": {
-  "htid": "mdp.49015002786490",
+  "htid": "uva.x006027661",
   "how": "title",
-  "matched": "Ideas and opinions : based on Mein Weltbild / by Albert Einstein ;edited by Carl Seelig, and other sources ; new transla",
+  "matched": "Ideas and opinions. Based on Mein Weltbild, edited by Carl Seelig, and other sources. New translations and revisions by ",
   "year": 1954,
   "alternates": [
-   "ien.35556015844491",
-   "uc1.31822028719490",
-   "uva.x006047981"
+   "uva.x000305613",
+   "mdp.49015002786490",
+   "ien.35556015844491"
   ]
  },
  "if-you-come-softly": {
@@ -2148,12 +2307,24 @@
    "uc1.32106011346696"
   ]
  },
+ "ill-get-there-it-better-be-worth-the-trip": {
+  "htid": "mdp.39015000576002",
+  "how": "title",
+  "matched": "I'll get there, it better be worth the trip; a novel.",
+  "year": 1969,
+  "alternates": []
+ },
  "in-cold-blood": {
   "htid": "pst.000059704157",
   "how": "title",
   "matched": "In cold blood : a true account of a multiple murder and its consequences / Truman Capote.",
   "year": 1965,
   "alternates": []
+ },
+ "in-flanders-fields": {
+  "gutenberg": 353,
+  "how": "title",
+  "matched": "In Flanders Fields, and Other Poems"
  },
  "in-search-of-lost-time": {
   "htid": "mdp.39015053182070",
@@ -2167,11 +2338,15 @@
   ]
  },
  "in-the-american-grain": {
-  "htid": "mdp.39015054098994",
+  "htid": "uc1.$b60208",
   "how": "title",
-  "matched": "In the American grain; essays / Introd. by Horace Gregory.",
-  "year": 1966,
-  "alternates": []
+  "matched": "In the American grain, by William Carlos Williams.",
+  "year": 1925,
+  "alternates": [
+   "mdp.39015012190180",
+   "inu.30000080781903",
+   "uc1.32106015188623"
+  ]
  },
  "in-the-night-kitchen": {
   "htid": "pst.000019670355",
@@ -2181,11 +2356,15 @@
   "alternates": []
  },
  "independent-people": {
-  "htid": "uva.x000131464",
+  "htid": "uc1.32106002251830",
   "how": "title",
-  "matched": "Independent people : an epic / by Halldór Laxness ; translated from the Icelandic by J. A. Thompson.",
-  "year": 1976,
-  "alternates": []
+  "matched": "Independent people, an epic",
+  "year": 1946,
+  "alternates": [
+   "uc1.32106009945178",
+   "mdp.39015005607372",
+   "uva.x000131464"
+  ]
  },
  "interpreter-of-maladies": {
   "htid": "hvd.32044121217780",
@@ -2228,11 +2407,13 @@
   ]
  },
  "island": {
-  "htid": "coo.31924001398258",
+  "htid": "coo.31924014497618",
   "how": "title",
-  "matched": "Island / Aldous Huxley.",
-  "year": 1972,
-  "alternates": []
+  "matched": "Island, a novel.",
+  "year": 1962,
+  "alternates": [
+   "coo.31924001398258"
+  ]
  },
  "island-of-the-blue-dolphins": {
   "htid": "mdp.39015002196643",
@@ -2249,6 +2430,15 @@
   "matched": "It's complicated : the social lives of networked teens / Danah Boyd.",
   "year": 2014,
   "alternates": []
+ },
+ "its-like-this-cat": {
+  "htid": "uva.x000685477",
+  "how": "title",
+  "matched": "It's like this, Cat, by Emily Neville. Pictures by Emil Weiss.",
+  "year": 1963,
+  "alternates": [
+   "pst.000044244842"
+  ]
  },
  "ivanhoe": {
   "gutenberg": 82,
@@ -2315,6 +2505,24 @@
    "uc1.32106006327743",
    "uc1.32106006476201",
    "uc1.32106005751067"
+  ]
+ },
+ "johnny-tremain": {
+  "htid": "uc1.b3687690",
+  "how": "title",
+  "matched": "Johnny Tremain. Illustrated by Lynd Ward. Suggestions for reading and discussion by Ruth M. Stauffer.",
+  "year": 1945,
+  "alternates": [
+   "uva.x000613531"
+  ]
+ },
+ "jonathan-livingston-seagull": {
+  "htid": "uva.x000461275",
+  "how": "title",
+  "matched": "Jonathan Livingston Seagull. Photos. by Russell Munson.",
+  "year": 1970,
+  "alternates": [
+   "mdp.39015047597573"
   ]
  },
  "jos-boys": {
@@ -2566,13 +2774,14 @@
   "how": "wikidata"
  },
  "lives": {
-  "htid": "hvd.hn5zz2",
+  "htid": "hvd.hn3jb8",
   "how": "title",
-  "matched": "Lives [select] translated from the Greek; with notes. By John and William Langhorne. With introductory note by B.J. Snel",
-  "year": 1886,
+  "matched": "Lives. Clough's translation. Abridged and annotated for schools by Edwin Ginn. With historical introductions by W.F. All",
+  "year": 1904,
   "alternates": [
-   "njp.32101074942739",
-   "uga1.32108000953219"
+   "ufl.31262041097451",
+   "hvd.hn5zz2",
+   "hvd.hnasmq"
   ]
  },
  "lolita": {
@@ -2585,20 +2794,6 @@
    "pst.000020607814",
    "mdp.39015027241655"
   ]
- },
- "lon-po-po": {
-  "htid": "mdp.39015016940390",
-  "how": "title",
-  "matched": "Lon Po Po : a Red-Riding Hood story from China / translated and illustrated by Ed Young.",
-  "year": 1989,
-  "alternates": []
- },
- "lon-po-po-a-red-riding-hood-story-from-china": {
-  "htid": "mdp.39015016940390",
-  "how": "title",
-  "matched": "Lon Po Po : a Red-Riding Hood story from China / translated and illustrated by Ed Young.",
-  "year": 1989,
-  "alternates": []
  },
  "loneliness": {
   "htid": "hvd.32044072338916",
@@ -2619,13 +2814,14 @@
   "how": "wikidata"
  },
  "lord-of-the-flies": {
-  "htid": "uc1.31210022029373",
+  "htid": "osu.32435008927717",
   "how": "title",
-  "matched": "Lord of the flies : a novel / by William Golding ; with a biographical and critical note by E.L. Epstein.",
-  "year": 1955,
+  "matched": "Lord of the flies, a novel.",
+  "year": 1954,
   "alternates": [
-   "osu.32435004376968",
-   "uc1.32106010755293"
+   "mdp.39015002189283",
+   "uc1.31210022029373",
+   "osu.32435004376968"
   ]
  },
  "love-in-the-time-of-cholera": {
@@ -2663,7 +2859,7 @@
   "alternates": [
    "mdp.39015062111573",
    "uc1.b4097760",
-   "inu.39000002740525"
+   "mdp.39015015186334"
   ]
  },
  "lucky-jim": {
@@ -2672,9 +2868,9 @@
   "matched": "Lucky Jim : a novel / by Kingsley Amis.",
   "year": 1954,
   "alternates": [
+   "mdp.39015004909001",
    "inu.30000007088887",
-   "uc1.32106008144260",
-   "mdp.49015000901174"
+   "uc1.32106008144260"
   ]
  },
  "lust-for-life": {
@@ -2709,7 +2905,19 @@
   "year": 1939,
   "alternates": [
    "uva.x000577761",
+   "pst.000046369482",
    "pst.000021118487"
+  ]
+ },
+ "madelines-rescue": {
+  "htid": "mdp.39015005257236",
+  "how": "title",
+  "matched": "Madeline's rescue / story and pictures by Ludwig Bemelmans.",
+  "year": 1953,
+  "alternates": [
+   "mdp.39015005538205",
+   "mdp.39015011533356",
+   "mdp.39015014300993"
   ]
  },
  "magnificent-obsession": {
@@ -2719,7 +2927,8 @@
   "year": 1929,
   "alternates": [
    "uva.x000273237",
-   "uva.x001872808"
+   "uva.x001872808",
+   "uc1.b4451786"
   ]
  },
  "mahabharata": {
@@ -2735,11 +2944,12 @@
   "matched": "Main Street"
  },
  "make-way-for-ducklings": {
-  "htid": "mdp.39015010859992",
+  "htid": "uva.x004604410",
   "how": "title",
-  "matched": "Make way for ducklings / by Robert McCloskey.",
-  "year": 1969,
+  "matched": "Make way for ducklings, by Robert McCloskey.",
+  "year": 1959,
   "alternates": [
+   "mdp.39015010859992",
    "pst.000026703046"
   ]
  },
@@ -2764,28 +2974,6 @@
    "mdp.39076002209307"
   ]
  },
- "march-book-one": {
-  "htid": "mdp.39015098747523",
-  "how": "title",
-  "matched": "March / John Lewis, Andrew Aydin, Nate Powell.",
-  "year": null,
-  "alternates": [
-   "ucbk.ark:/28722/h2v40k206",
-   "mdp.39015097918927",
-   "mdp.39015098689907"
-  ]
- },
- "march-book-two": {
-  "htid": "mdp.39015098747523",
-  "how": "title",
-  "matched": "March / John Lewis, Andrew Aydin, Nate Powell.",
-  "year": null,
-  "alternates": [
-   "ucbk.ark:/28722/h2v40k206",
-   "mdp.39015097918927",
-   "mdp.39015098689907"
-  ]
- },
  "marriage-a-history": {
   "htid": "uc1.32106018638442",
   "how": "title",
@@ -2800,8 +2988,17 @@
   "year": 1976,
   "alternates": [
    "uc1.b3182533",
-   "nnc1.cu59032600",
-   "uc1.l0071210637"
+   "mdp.39015070734788",
+   "nnc1.cu59032600"
+  ]
+ },
+ "mathematicians-are-people-too-2-volumes": {
+  "htid": "pst.000032800135",
+  "how": "title",
+  "matched": "Mathematicians are people, too :  stories from the lives of great mathematicians / Luetta Reimer, Wilbert Reimer.",
+  "year": null,
+  "alternates": [
+   "pst.000032800128"
   ]
  },
  "matilda": {
@@ -2870,11 +3067,15 @@
   ]
  },
  "memoirs-of-hadrian": {
-  "htid": "uc1.31822043032432",
+  "htid": "uva.x006113839",
   "how": "title",
-  "matched": "Memoirs of Hadrian / by Marquerite Yourcenar ; tr. from the French by Grace Frick in collaboration with the author",
+  "matched": "Memoirs of Hadrian. Translated from the French by Grace Frick in collaboration with the author.",
   "year": 1954,
-  "alternates": []
+  "alternates": [
+   "uc1.31822043032432",
+   "uc1.32106001785325",
+   "mdp.39015002380429"
+  ]
  },
  "mephistopheles-the-devil-in-the-modern-world": {
   "htid": "mdp.39015011674853",
@@ -2996,11 +3197,12 @@
   "how": "hand"
  },
  "modern-man-in-search-of-a-soul": {
-  "htid": "inu.30000007559226",
+  "htid": "uga1.32108049182739",
   "how": "title",
-  "matched": "Modern man in search of a soul / by C.G. Jung.",
-  "year": 1939,
+  "matched": "Modern man in search of a soul, by C. G. Jung.",
+  "year": 1933,
   "alternates": [
+   "inu.30000007559226",
    "pur1.32754060111683"
   ]
  },
@@ -3044,12 +3246,35 @@
    "pst.000043799336"
   ]
  },
- "myth-and-reality": {
-  "htid": "uc1.32106018266343",
+ "my-fathers-dragon": {
+  "htid": "pst.000021974618",
   "how": "title",
-  "matched": "Myth and reality / Mircea Eliade ; translated from the French by Willard R. Trask",
+  "matched": "My father's dragon / story by Ruth Stiles Gannett ; illustrations by Ruth Chrisman Gannett.",
+  "year": 1948,
+  "alternates": [
+   "pst.000058961797"
+  ]
+ },
+ "mysterium-coniunctionis-difficult-read-the-last-half": {
+  "htid": "ien.35556001143783",
+  "how": "title",
+  "matched": "Mysterium coniunctionis; Untersuchungen über die Trennung und Zusammensetzung der seelischen Gegensätze in der Alchemi",
+  "year": 1971,
+  "alternates": [
+   "inu.30000001729841",
+   "mdp.39015031074381",
+   "mdp.39015031074373"
+  ]
+ },
+ "myth-and-reality": {
+  "htid": "uva.x030039655",
+  "how": "title",
+  "matched": "Myth and reality. Translated from the French by Willard R. Trask.",
   "year": 1963,
-  "alternates": []
+  "alternates": [
+   "inu.30000042767073",
+   "uc1.32106018266343"
+  ]
  },
  "mythology": {
   "htid": "mdp.39015046429794",
@@ -3082,6 +3307,13 @@
   "how": "title",
   "matched": "Narrative of the Life of Frederick Douglass, an American Slave"
  },
+ "national-velvet": {
+  "htid": "uiug.30112070630246",
+  "how": "title",
+  "matched": "\"National Velvet\". Front. by Walter Seaton. Illus. by Earle B. Winslow.",
+  "year": 1958,
+  "alternates": []
+ },
  "native-son": {
   "htid": "dul1.ark:/13960/t8vb3f54w",
   "how": "title",
@@ -3089,7 +3321,8 @@
   "year": 1940,
   "alternates": [
    "yul.11167899_000_00",
-   "mdp.49015000052705"
+   "mdp.49015000052705",
+   "mdp.39015066409924"
   ]
  },
  "neuromancer": {
@@ -3109,14 +3342,25 @@
   "alternates": []
  },
  "nicomachean-ethics": {
-  "htid": "uc1.32106005496390",
+  "htid": "uva.x000499477",
   "how": "title",
-  "matched": "The Nicomachean ethics; with an English translation by H. Rackham.",
-  "year": 1962,
+  "matched": "Nicomachean ethics, book 1 : Politics, book 1 / Aristotle.",
+  "year": 1948,
   "alternates": [
-   "mdp.39015002964131",
-   "uva.x006004017",
-   "mdp.49015000323429"
+   "uc1.32106007392985",
+   "uc1.32106005496390",
+   "mdp.39015002964131"
+  ]
+ },
+ "night-un-di-velt-hot-geshvign": {
+  "htid": "dul1.ark:/13960/t08w9qq74",
+  "how": "title",
+  "matched": "Night. Foreword by François Mauriac. Translated from the French by Stella Rodway.",
+  "year": 1960,
+  "alternates": [
+   "mdp.39015000222284",
+   "mdp.39015003305888",
+   "mdp.39015010589516"
   ]
  },
  "night-watch": {
@@ -3127,11 +3371,14 @@
   "alternates": []
  },
  "nine-days-to-christmas": {
-  "htid": "pst.000026640914",
+  "htid": "uva.x006114314",
   "how": "title",
-  "matched": "Nine days to Christmas / by Marie Hall Ets and Aurora Labastida ; illustrated by Marie Hall Ets.",
-  "year": 1987,
-  "alternates": []
+  "matched": "Nine days to Christmas, by Marie Hall Ets and Aurora Labastida. Illustrated by Marie Hall Ets.",
+  "year": 1959,
+  "alternates": [
+   "txu.059173002901000",
+   "pst.000026640914"
+  ]
  },
  "no-longer-human": {
   "htid": "mdp.39015008923040",
@@ -3140,6 +3387,15 @@
   "year": 1958,
   "alternates": [
    "uc1.32106001624656"
+  ]
+ },
+ "noahs-ark": {
+  "htid": "mdp.49015002639210",
+  "how": "title",
+  "matched": "Noah's ark / illustrated by Peter Spier.",
+  "year": 1977,
+  "alternates": [
+   "mdp.39015012088137"
   ]
  },
  "norwegian-wood": {
@@ -3154,14 +3410,14 @@
   "how": "openlibrary"
  },
  "notes-from-underground": {
-  "htid": "pst.000019826813",
+  "htid": "uc1.32106009591162",
   "how": "title",
-  "matched": "Notes from underground / by Fyodor Dostoevsky ; translated by Mirra Ginsburg ; with an introduction by Donald Fanger.",
-  "year": 1974,
+  "matched": "Notes from underground, and The grand inquisitor. With relevant works by Chernyshevsky, Shchedrin, and Dostoevsky. Selec",
+  "year": 1960,
   "alternates": [
-   "uc1.32106009106003",
-   "mdp.39015009011340",
-   "mdp.39015053131044"
+   "mdp.39015052202358",
+   "dul1.ark:/13960/t10p68f2b",
+   "pst.000019826813"
   ]
  },
  "notes-of-a-native-son": {
@@ -3193,9 +3449,9 @@
   "matched": "Oedipus the king ; Antigone / Sophocles.",
   "year": 1949,
   "alternates": [
+   "uc1.$b62388",
    "pst.000012625949",
-   "mdp.49015000514688",
-   "mdp.49015000514696"
+   "iau.31858024928263"
   ]
  },
  "of-human-bondage": {
@@ -3251,11 +3507,12 @@
   "matched": "On Liberty"
  },
  "on-the-genealogy-of-morals": {
-  "htid": "hvd.32044008293268",
+  "htid": "mdp.39076005295923",
   "how": "title",
-  "matched": "On the genealogy of morals / translated by Walter Kaufmann and R.J. Hollingdale. Ecce homo / translated by Walter Kaufma",
-  "year": 1989,
+  "matched": "On the genealogy of morals. Translated by Walter Kaufmann and R. J. Hollingdale. Ecce homo. Translated by Walter Kaufman",
+  "year": 1967,
   "alternates": [
+   "hvd.32044008293268",
    "mdp.39015040734397"
   ]
  },
@@ -3266,8 +3523,8 @@
   "year": 1871,
   "alternates": [
    "hvd.hw228m",
-   "pst.000055166232",
-   "mdp.39015080888848"
+   "hvd.hw2q92",
+   "hvd.hn6ktw"
   ]
  },
  "on-the-road": {
@@ -3303,6 +3560,17 @@
    "mdp.39076000852405"
   ]
  },
+ "one-flew-over-the-cuckoos-nest": {
+  "htid": "mdp.39015031589412",
+  "how": "title",
+  "matched": "One flew over the cuckoo's nest / by Ken Kesey.",
+  "year": 1962,
+  "alternates": [
+   "uc1.32106010927215",
+   "pst.000029904969",
+   "pst.000043323302"
+  ]
+ },
  "one-hundred-years-of-solitude": {
   "htid": "txu.059173017233256",
   "how": "title",
@@ -3312,6 +3580,13 @@
    "hvd.32044037127495",
    "ucbk.ark:/28722/h2rj4992q"
   ]
+ },
+ "onion-john": {
+  "htid": "uva.x000442706",
+  "how": "title",
+  "matched": "Onion John. Illustrated by Symeon Shimin.",
+  "year": 1959,
+  "alternates": []
  },
  "operating-instructions": {
   "htid": "ucbk.ark:/28722/h2rv0d78j",
@@ -3417,6 +3692,17 @@
    "ien.35556035041144"
   ]
  },
+ "parades-end": {
+  "htid": "mdp.39015002366725",
+  "how": "title",
+  "matched": "Parade's end.",
+  "year": 1950,
+  "alternates": [
+   "uc1.$b389744",
+   "uc1.b4410175",
+   "ien.35556018082701"
+  ]
+ },
  "paradise-lost": {
   "gutenberg": 20,
   "how": "title",
@@ -3447,11 +3733,15 @@
   "how": "wikidata"
  },
  "paul-reveres-ride": {
-  "htid": "pst.000045139710",
-  "how": "isbn",
-  "matched": "Paul Revere's ride / Henry Wadsworth Longfellow ; illustrated by Ted Rand.",
-  "year": 1996,
-  "alternates": []
+  "htid": "loc.ark:/13960/t0ms4ws6s",
+  "how": "title",
+  "matched": "Paul Revere's ride, and other poems, by Henry Wadsworth Longfellow; with explanatory notes.",
+  "year": 1894,
+  "alternates": [
+   "osu.32435004631974",
+   "pst.000015489432",
+   "mdp.39076002202153"
+  ]
  },
  "pedro-paramo": {
   "htid": "mdp.39015049704359",
@@ -3462,6 +3752,15 @@
    "txu.059173026859350",
    "txu.059173026859349",
    "mdp.39015004996792"
+  ]
+ },
+ "perfume-das-parfum": {
+  "htid": "mdp.39015062454726",
+  "how": "title",
+  "matched": "Perfume : the story of a murderer / Patrick Süskind ; translated from the German by John E. Woods.",
+  "year": 1986,
+  "alternates": [
+   "mdp.39015066088611"
   ]
  },
  "persepolis": {
@@ -3500,7 +3799,8 @@
   "year": 1931,
   "alternates": [
    "uc1.32106000039047",
-   "uva.x000122830"
+   "uc1.$b365822",
+   "uc1.b3459939"
   ]
  },
  "pilgrim-at-tinker-creek": {
@@ -3552,19 +3852,30 @@
   ]
  },
  "politics": {
-  "htid": "mdp.39015000058308",
+  "htid": "uva.x000492926",
   "how": "title",
-  "matched": "Politics; or, A treatise on government / translated by William Ellis. [Introd. by A.D. Lindsay]",
-  "year": 1952,
+  "matched": "Politics, books III-V ; On interpretation, chapters 1-10 / Tr. by Edward Walford.  Translation based on that of Octavius",
+  "year": 1949,
   "alternates": [
-   "inu.30000042730592",
-   "mdp.39015019179392",
-   "mdp.39015038891274"
+   "mdp.39015000058308",
+   "pst.000045147159",
+   "inu.30000042730592"
   ]
  },
  "pollyanna": {
   "gutenberg": 1450,
   "how": "wikidata"
+ },
+ "portnoys-complaint": {
+  "htid": "mdp.39015002138405",
+  "how": "title",
+  "matched": "Portnoy's complaint.",
+  "year": 1969,
+  "alternates": [
+   "mdp.39015004712967",
+   "mdp.39015006592839",
+   "rul.39030020355352"
+  ]
  },
  "possession": {
   "htid": "mdp.39015066051494",
@@ -3615,15 +3926,9 @@
   "matched": "Principia Ethica"
  },
  "principia-mathematica": {
-  "htid": "mux.39005061209387",
+  "gutenberg": 78050,
   "how": "title",
-  "matched": "Principia mathematica / by Alfred North Whitehead ... and Bertrand Russell.",
-  "year": null,
-  "alternates": [
-   "mux.39005061209379",
-   "pst.000029491858",
-   "pst.000029491865"
-  ]
+  "matched": "Principia mathematica, vol. 1 (of 3)"
  },
  "psychology-and-alchemy": {
   "htid": "uc1.31822023192875",
@@ -3639,6 +3944,7 @@
   "year": 1907,
   "alternates": [
    "mdp.39015020488469",
+   "mdp.39015004996958",
    "pst.000063394528"
   ]
  },
@@ -3679,14 +3985,14 @@
   "alternates": []
  },
  "ramayana": {
-  "htid": "mdp.39015001602351",
+  "htid": "mdp.39015005349652",
   "how": "title",
-  "matched": "Ramayana / [translated by] Shudha Mazumdar ; foreword by Dr. S. Radhakrishnan.",
-  "year": 1958,
+  "matched": "The Ramayana, epic of Rama, prince of India.",
+  "year": 1944,
   "alternates": [
+   "mdp.39015001602351",
    "uc1.b4051931",
-   "uc1.b4216281",
-   "hvd.32044044507077"
+   "uc1.b4216281"
   ]
  },
  "rapunzel-zelinsky": {
@@ -3741,7 +4047,7 @@
   "alternates": [
    "uc1.32106006480633",
    "pst.000030626522",
-   "mdp.39015012125277"
+   "ufl.31262032589383"
   ]
  },
  "rifles-for-watie": {
@@ -3759,11 +4065,13 @@
   "how": "wikidata"
  },
  "road-to-wigan-pier": {
-  "htid": "osu.32435014449367",
+  "htid": "dul1.ark:/13960/t6j159n78",
   "how": "title",
-  "matched": "The road to Wigan Pier / by George Orwell ; with a foreword by Victor Gollancz.",
-  "year": 1958,
+  "matched": "The road to Wigan Pier, by George Orwell.",
+  "year": 1937,
   "alternates": [
+   "pst.000000205405",
+   "osu.32435014449367",
    "mdp.39015016286026"
   ]
  },
@@ -3872,7 +4180,8 @@
   "matched": "Scoop / [by] Evelyn Waugh.",
   "year": 1938,
   "alternates": [
-   "uva.x000242149"
+   "uva.x000242149",
+   "mdp.39015002692823"
   ]
  },
  "season-of-migration-to-the-north": {
@@ -3913,11 +4222,9 @@
   ]
  },
  "self-control-its-kingship-and-majesty": {
-  "htid": "hvd.32044112673991",
+  "gutenberg": 51469,
   "how": "title",
-  "matched": "Self-control : its kingship and majesty / by William George Jordan.",
-  "year": 1905,
-  "alternates": []
+  "matched": "Self-Control, Its Kingship and Majesty"
  },
  "sense-and-sensibility": {
   "gutenberg": 161,
@@ -3957,15 +4264,20 @@
    "pst.000026636634"
   ]
  },
- "shakuntala": {
-  "htid": "hvd.32044092180108",
+ "shakespeares-sonnets": {
+  "gutenberg": 1041,
   "how": "title",
-  "matched": "Shakuntala; an acting version in three acts, by Garnet Holme and Arthur W. Ryder.",
-  "year": 1914,
+  "matched": "Shakespeare's Sonnets"
+ },
+ "shakuntala": {
+  "htid": "uc1.32106010311790",
+  "how": "title",
+  "matched": "Shakuntala, and other writings.",
+  "year": 1959,
   "alternates": [
+   "hvd.32044092180108",
    "hvd.32044092180116",
-   "mdp.39015047658151",
-   "rul.39030006750782"
+   "mdp.39015066557227"
   ]
  },
  "shamanism-archaic-techniques-of-ecstasy": {
@@ -4081,7 +4393,8 @@
   "year": 1964,
   "alternates": [
    "pst.000027233542",
-   "mdp.39015025382345"
+   "dul1.ark:/13960/t3nw4qf3z",
+   "mdp.39015002137712"
   ]
  },
  "song-and-dance-man": {
@@ -4104,6 +4417,15 @@
  "sons-and-lovers": {
   "gutenberg": 217,
   "how": "wikidata"
+ },
+ "sophies-choice": {
+  "htid": "uc1.32106006152380",
+  "how": "title",
+  "matched": "Sophie's choice / William Styron.",
+  "year": 1979,
+  "alternates": [
+   "mdp.49015002795327"
+  ]
  },
  "sounder": {
   "htid": "mdp.39015010839044",
@@ -4263,14 +4585,14 @@
   ]
  },
  "tales": {
-  "htid": "pst.000003068625",
+  "htid": "mdp.39015028095803",
   "how": "title",
-  "matched": "Tales : and, The raven and other poems. / Introd. by Jay B. Hubbell.",
-  "year": 1969,
+  "matched": "Tales. With 16 full-page illus. of the author, his family, and environment, and reproductions from previous editions, to",
+  "year": 1952,
   "alternates": [
+   "pst.000003068625",
    "inu.30000001715634",
-   "uva.x000178888",
-   "mdp.39015047607182"
+   "uva.x000178888"
   ]
  },
  "tales-from-silver-lands": {
@@ -4357,6 +4679,13 @@
    "mdp.39015012305085"
   ]
  },
+ "the-alchemist-o-alquimista": {
+  "htid": "txu.059173022569187",
+  "how": "title",
+  "matched": "The alchemist / Paulo Coelho ; translated by Alan R. Clarke.",
+  "year": 1998,
+  "alternates": []
+ },
  "the-alexandria-quartet": {
   "htid": "umn.31951002116234t",
   "how": "title",
@@ -4394,6 +4723,13 @@
    "mdp.39015054060606",
    "uc1.b4380055"
   ]
+ },
+ "the-american-tradition": {
+  "htid": "uc1.b4390905",
+  "how": "title",
+  "matched": "The American tradition, by Clarence B. Carson.",
+  "year": 1964,
+  "alternates": []
  },
  "the-analects": {
   "htid": "hvd.32044005942230",
@@ -4457,17 +4793,6 @@
  "the-autobiography-of-benjamin-franklin": {
   "gutenberg": 22016,
   "how": "wikidata"
- },
- "the-autobiography-of-malcolm-x": {
-  "htid": "mdp.39015063175338",
-  "how": "title",
-  "matched": "The autobiography of Malcolm X. / With the assistance of Alex Haley. Introd. by M. S. Handler. Epilogue by Alex Haley.",
-  "year": 1965,
-  "alternates": [
-   "uc1.32106019547709",
-   "mdp.39015038925932",
-   "ucbk.ark:/28722/h2pn8xv9n"
-  ]
  },
  "the-autobiography-of-mark-twain": {
   "htid": "pst.000026281636",
@@ -4589,19 +4914,19 @@
   "year": 1949,
   "alternates": [
    "mdp.39015047538635",
-   "mdp.39015046385137",
-   "mdp.39015008521596"
+   "mdp.39076000795554",
+   "uva.x000598815"
   ]
  },
  "the-castle": {
-  "htid": "dul1.ark:/13960/t0103hg2p",
+  "htid": "uiug.30112049691188",
   "how": "title",
-  "matched": "The castle / Franz Kafka ; with an introductiion by Thomas Mann ; translated from the German by Edwin and Willa Muir.",
-  "year": 1945,
+  "matched": "The castle, a novel.",
+  "year": 1930,
   "alternates": [
-   "uc1.c004621927",
-   "inu.30000005495555",
-   "uc1.32106013927949"
+   "inu.30000005026392",
+   "dul1.ark:/13960/t0103hg2p",
+   "uc1.c004621927"
   ]
  },
  "the-cat-in-the-hat": {
@@ -4645,6 +4970,17 @@
   "year": 1961,
   "alternates": [
    "mdp.39015058855779"
+  ]
+ },
+ "the-civil-war": {
+  "htid": "mdp.39015052308940",
+  "how": "title",
+  "matched": "The Civil War, a narrative / by Shelby Foote.",
+  "year": 1958,
+  "alternates": [
+   "uc1.32106005426009",
+   "uc1.32106006440306",
+   "uc1.32106005426124"
   ]
  },
  "the-clan-of-the-cave-bear": {
@@ -4792,14 +5128,14 @@
   "alternates": []
  },
  "the-death-of-the-heart": {
-  "htid": "mdp.39015020711589",
+  "htid": "uc1.31822025348996",
   "how": "title",
-  "matched": "The death of the heart / [by] Elizabeth Bowen.",
-  "year": 1939,
+  "matched": "The death of the heart, by Elizabeth Bowen.",
+  "year": 1938,
   "alternates": [
-   "mdp.39015005345627",
-   "mdp.39015005735108",
-   "uc1.b4097416"
+   "inu.32000006208294",
+   "mdp.39015020711589",
+   "mdp.39015005345627"
   ]
  },
  "the-decameron": {
@@ -4850,7 +5186,8 @@
   "matched": "The devils",
   "year": 1953,
   "alternates": [
-   "uc1.32106009294080"
+   "uc1.32106009294080",
+   "mdp.39015026876634"
   ]
  },
  "the-dharma-bums": {
@@ -4870,6 +5207,16 @@
   "alternates": [
    "mdp.39015000523178",
    "mdp.39015066057053"
+  ]
+ },
+ "the-diary-of-anne-frank-het-achterhuis": {
+  "htid": "mdp.39015013945616",
+  "how": "title",
+  "matched": "The diary of Anne Frank ; the critical edition / prepared by the Netherlands State Institute for War Documentation ; int",
+  "year": 1989,
+  "alternates": [
+   "mdp.39015017734388",
+   "umn.31951002468985v"
   ]
  },
  "the-discovery-of-the-unconscious": {
@@ -4926,14 +5273,14 @@
   ]
  },
  "the-elements-of-style": {
-  "htid": "mdp.39015048649209",
+  "htid": "uc1.32106007211821",
   "how": "title",
-  "matched": "The elements of style / With revisions, an introd., and a chapter on writing by E. B. White.",
-  "year": 1972,
+  "matched": "The elements of style. With revisions, an introd., and a new chapter on writing by E. B. White.",
+  "year": 1959,
   "alternates": [
-   "mdp.39015029396077",
-   "mdp.39015050401416",
-   "mdp.39015046818442"
+   "uc1.31822014088082",
+   "uc1.b4208472",
+   "wu.89039115209"
   ]
  },
  "the-emotional-brain": {
@@ -4942,6 +5289,17 @@
   "matched": "The emotional brain : the mysterious underpinnings of emotional life / Joseph LeDoux.",
   "year": 1996,
   "alternates": []
+ },
+ "the-emperors-new-clothes": {
+  "htid": "mdp.39015005174837",
+  "how": "title",
+  "matched": "The emperor's new clothes / designed & illus. by Virginia Lee Burton.",
+  "year": 1949,
+  "alternates": [
+   "mdp.39015003661132",
+   "mdp.39015008604806",
+   "pst.000031212557"
+  ]
  },
  "the-exorcist": {
   "htid": "pst.000016057043",
@@ -4998,12 +5356,31 @@
   "year": 1968,
   "alternates": []
  },
+ "the-forge-and-the-crucible": {
+  "htid": "uc1.32106014703299",
+  "how": "title",
+  "matched": "The forge and the crucible. Translated from the French by Stephen Corrin",
+  "year": 1962,
+  "alternates": [
+   "inu.32000000634537",
+   "inu.30000050314552"
+  ]
+ },
  "the-fratricides": {
   "htid": "uc1.32106001540316",
   "how": "title",
   "matched": "The fratricides [by] Nikos Kazantzakis. Translated from the Greek by Athena Gianakas Dallas.",
   "year": 1964,
   "alternates": []
+ },
+ "the-french-lieutenants-woman": {
+  "htid": "mdp.39015002344912",
+  "how": "title",
+  "matched": "The French lieutenant's woman.",
+  "year": 1969,
+  "alternates": [
+   "inu.30000011354887"
+  ]
  },
  "the-front-runner": {
   "htid": "mdp.49015000622127",
@@ -5059,9 +5436,9 @@
   "matched": "The ginger man : a novel / by J.P. Donleavy ; with an introduction by Arland Ussher.",
   "year": 1958,
   "alternates": [
-   "mdp.39015002978057",
-   "mdp.39015012175512",
-   "uc1.$b232531"
+   "mdp.39015002645391",
+   "nyp.33433039169705",
+   "uc1.32106002100656"
   ]
  },
  "the-girl-who-loved-wild-horses": {
@@ -5213,6 +5590,17 @@
    "mdp.39015073941075"
   ]
  },
+ "the-gulag-archipelago-vol-1-vol-2-vol-3": {
+  "htid": "inu.30000011761990",
+  "how": "title",
+  "matched": "The Gulag Archipelago, 1918-1956 : an experiment in literary investigation / translated from the Russian by Thomas P. Wh",
+  "year": 1986,
+  "alternates": [
+   "uc1.32106016859032",
+   "uc1.32106005486649",
+   "uc1.32106013491094"
+  ]
+ },
  "the-guns-of-august": {
   "htid": "mdp.39015000027584",
   "how": "title",
@@ -5222,6 +5610,16 @@
    "mdp.39015005055259",
    "mdp.39015000525934",
    "mdp.39015036903246"
+  ]
+ },
+ "the-handmaids-tale": {
+  "htid": "pst.000013408435",
+  "how": "title",
+  "matched": "The handmaid's tale / Margaret Atwood.",
+  "year": 1986,
+  "alternates": [
+   "mdp.39015060663583",
+   "pst.000064238685"
   ]
  },
  "the-hate-u-give": {
@@ -5300,9 +5698,14 @@
   "year": 1972,
   "alternates": [
    "mdp.39076000953252",
-   "mdp.39076001720825",
-   "ucbk.ark:/28722/h25h7c86j"
+   "uiuo.ark:/13960/t18m2fw4g",
+   "mdp.39076001720825"
   ]
+ },
+ "the-history-of-freedom": {
+  "gutenberg": 31278,
+  "how": "title",
+  "matched": "The History of Freedom, and Other Essays"
  },
  "the-hitchhikers-guide-to-the-galaxy": {
   "htid": "pst.000009255135",
@@ -5331,7 +5734,8 @@
   "year": 1966,
   "alternates": [
    "inu.39000004624495",
-   "mdp.39076001859789"
+   "mdp.39076001859789",
+   "inu.39000004593617"
   ]
  },
  "the-horse-whisperer": {
@@ -5342,14 +5746,14 @@
   "alternates": []
  },
  "the-horses-mouth": {
-  "htid": "inu.32000001864190",
+  "htid": "mdp.49015000927336",
   "how": "title",
-  "matched": "The horse's mouth / Joyce Cary.",
+  "matched": "The horse's mouth, a novel / by Joyce Cary.",
   "year": 1944,
   "alternates": [
-   "uc1.b4096952",
-   "uc1.$b794544",
-   "uc1.31822041509019"
+   "mdp.39015025355176",
+   "inu.32000001864190",
+   "uc1.b4096952"
   ]
  },
  "the-house-of-god": {
@@ -5567,8 +5971,8 @@
   "year": 1943,
   "alternates": [
    "mdp.39015000593189",
-   "mdp.49015002400712",
-   "mdp.39015015176012"
+   "uva.x000207360",
+   "uva.x000307060"
   ]
  },
  "the-lives-of-a-cell": {
@@ -5687,15 +6091,9 @@
   ]
  },
  "the-man-with-the-hoe": {
-  "htid": "uc2.ark:/13960/t96689t54",
+  "gutenberg": 67012,
   "how": "title",
-  "matched": "The man with the hoe [by] Edwin Markham, with illustrations by Porter Garnett.",
-  "year": 1899,
-  "alternates": [
-   "nyp.33433075809008",
-   "gri.ark:/13960/t9k42nv36",
-   "nyp.33433069348476"
-  ]
+  "matched": "The man with the hoe, and other poems"
  },
  "the-man-without-qualities": {
   "htid": "mdp.39015020639244",
@@ -5829,6 +6227,13 @@
   "year": 2001,
   "alternates": []
  },
+ "the-name-of-the-rose-il-nome-della-rosa": {
+  "htid": "wu.89085145860",
+  "how": "title",
+  "matched": "The name of the rose / Umberto Eco ; [translated from the Italian by William Weaver]",
+  "year": 1984,
+  "alternates": []
+ },
  "the-nature-and-destiny-of-man": {
   "htid": "mdp.39015001649444",
   "how": "title",
@@ -5838,6 +6243,15 @@
    "mdp.49015001251900",
    "uva.x030237616",
    "mdp.39015037388959"
+  ]
+ },
+ "the-neverending-story-die-unendliche-geschichte": {
+  "htid": "mdp.39015040128517",
+  "how": "title",
+  "matched": "The neverending story / Michael Ende ; translated by Ralph Manheim ; illustrated by Roswitha Quadflieg.",
+  "year": 1983,
+  "alternates": [
+   "uc1.b3440800"
   ]
  },
  "the-new-jim-crow": {
@@ -5863,14 +6277,14 @@
   "how": "wikidata"
  },
  "the-open-society-and-its-enemies": {
-  "htid": "uc1.32106000017357",
+  "htid": "uva.x000299296",
   "how": "title",
-  "matched": "The open society and its enemies.",
-  "year": 1950,
+  "matched": "The open society and its enemies, by K.R. Popper ...",
+  "year": 1949,
   "alternates": [
+   "uc1.32106000017357",
    "mdp.39015003330415",
-   "mdp.39015054021434",
-   "mdp.39015003330431"
+   "mdp.39015054021434"
   ]
  },
  "the-origins-and-history-of-consciousness": {
@@ -5927,11 +6341,12 @@
   "alternates": []
  },
  "the-peloponnesian-war": {
-  "htid": "uc1.32106007218966",
+  "htid": "umn.319510023724876",
   "how": "title",
-  "matched": "The Peloponnesian War / Thucydides ; the Crawley translation revised, with an introduction, by T.E. Wick.",
-  "year": 1982,
+  "matched": "The Peloponnesian War. Translated with an introd. by Rex Warner.",
+  "year": 1962,
   "alternates": [
+   "uc1.32106007218966",
    "hvd.32044133772319",
    "hvd.32044050124148"
   ]
@@ -5967,6 +6382,17 @@
    "pst.000064184616"
   ]
  },
+ "the-plague-la-peste": {
+  "htid": "mdp.39015008098132",
+  "how": "title",
+  "matched": "The plague / tr. from the French by Stuart Gilbert.",
+  "year": 1948,
+  "alternates": [
+   "uva.x006095398",
+   "uc1.32106019547600",
+   "dul1.ark:/13960/t9091g100"
+  ]
+ },
  "the-plot-against-america": {
   "htid": "mdp.39015060095216",
   "how": "title",
@@ -5975,14 +6401,14 @@
   "alternates": []
  },
  "the-postman-always-rings-twice": {
-  "htid": "uc1.31210001505377",
+  "htid": "inu.30000007045739",
   "how": "title",
-  "matched": "The postman always rings twice / by James M. Cain.",
-  "year": 1942,
+  "matched": "The postman always rings twice, by James M. Cain.",
+  "year": 1934,
   "alternates": [
-   "mdp.39015000207665",
-   "uva.x000011126",
-   "mdp.39015060024182"
+   "uc1.32106006269150",
+   "uva.x000192469",
+   "uc1.31210001505377"
   ]
  },
  "the-power-and-the-glory": {
@@ -6089,6 +6515,15 @@
   "how": "title",
   "matched": "The Real Mother Goose"
  },
+ "the-recognitions": {
+  "htid": "mdp.39015003682476",
+  "how": "title",
+  "matched": "The recognitions, a novel.",
+  "year": 1955,
+  "alternates": [
+   "mdp.39015003682443"
+  ]
+ },
  "the-red-and-the-black": {
   "gutenberg": 798,
   "how": "wikidata"
@@ -6126,7 +6561,7 @@
   "alternates": [
    "ia.ark:/13960/t7qn68v6g",
    "ia.ark:/13960/t2v40w49c",
-   "hvd.32044009604539"
+   "hvd.hxg18c"
   ]
  },
  "the-rise-and-fall-of-the-third-reich": {
@@ -6190,14 +6625,14 @@
   ]
  },
  "the-screwtape-letters": {
-  "htid": "mdp.39015054084283",
+  "htid": "uga1.32108022074838",
   "how": "title",
-  "matched": "The Screwtape letters / by C.S. Lewis.",
-  "year": 1954,
+  "matched": "The Screwtape letters, by C.S. Lewis ...",
+  "year": 1944,
   "alternates": [
-   "pst.000045296482",
-   "inu.30000057573457",
-   "uc1.32106012424989"
+   "mdp.39015054084283",
+   "mdp.39015046450071",
+   "uva.x000117374"
   ]
  },
  "the-second-sex": {
@@ -6226,9 +6661,9 @@
   "matched": "The Second World War.",
   "year": 1948,
   "alternates": [
+   "uiug.30112013446882",
    "pst.000014286117",
-   "uc1.b3884250",
-   "mdp.49015000203498"
+   "uc1.b3884250"
   ]
  },
  "the-secret": {
@@ -6374,11 +6809,12 @@
   ]
  },
  "the-spy-who-came-in-from-the-cold": {
-  "htid": "mdp.39015064740114",
+  "htid": "uc1.32106011199525",
   "how": "title",
-  "matched": "The spy who came in from the cold / [by] John le Carré [pseudonym]",
-  "year": 1964,
+  "matched": "The spy who came in from the cold, by John Le Carre, pseud.",
+  "year": 1963,
   "alternates": [
+   "mdp.39015064740114",
    "pst.000047101791"
   ]
  },
@@ -6413,6 +6849,17 @@
    "pst.000044129804"
   ]
  },
+ "the-story-of-babar": {
+  "htid": "mdp.39015005112464",
+  "how": "title",
+  "matched": "The story of Babar, the little elephant / Jean de Brunhoff ; translated from the French by Merle S. Haas.",
+  "year": 1933,
+  "alternates": [
+   "mdp.39015079786375",
+   "mdp.39015008248729",
+   "mdp.39015034644891"
+  ]
+ },
  "the-story-of-ferdinand": {
   "htid": "mdp.39015014551090",
   "how": "title",
@@ -6420,6 +6867,7 @@
   "year": 1936,
   "alternates": [
    "uc1.b4101814",
+   "uva.x000592171",
    "mdp.39076002848708"
   ]
  },
@@ -6613,15 +7061,22 @@
   "how": "title",
   "matched": "The trumpeter of Krakow"
  },
+ "the-twenty-one-balloons": {
+  "htid": "uva.x000875143",
+  "how": "title",
+  "matched": "The twenty-one balloons, written and illustrated by William Pène Du Bois.",
+  "year": 1950,
+  "alternates": []
+ },
  "the-ugly-duckling": {
   "htid": "hvd.hn6y4s",
   "how": "title",
   "matched": "The ugly duckling / by Hans Andersen ; with forty pictures by Harrison Weir.",
   "year": 1859,
   "alternates": [
+   "hvd.hn6h1h",
    "mdp.39015004948124",
-   "pst.000049292329",
-   "mdp.39015013314813"
+   "nyp.33333080939503"
   ]
  },
  "the-varieties-of-religious-experience": {
@@ -6650,9 +7105,9 @@
   "matched": "The Wapshot chronicle / John Cheever.",
   "year": 1957,
   "alternates": [
+   "mdp.39076006260736",
    "mdp.49015000570789",
-   "mdp.39015008936562",
-   "pst.000043293919"
+   "mdp.39015008936562"
   ]
  },
  "the-war-against-boys": {
@@ -6672,9 +7127,9 @@
   "matched": "The wealth of nations / by Adam Smith ; introd. by Edwin R. A. Seligman.",
   "year": 1910,
   "alternates": [
+   "mdp.39015000201759",
    "uc1.32106010288881",
-   "inu.30000103146290",
-   "njp.32101075729655"
+   "inu.30000103146290"
   ]
  },
  "the-weight-of-glory": {
@@ -6684,7 +7139,8 @@
   "year": 1949,
   "alternates": [
    "uc1.32106000164217",
-   "rul.39030016386759"
+   "rul.39030016386759",
+   "uva.x000442870"
   ]
  },
  "the-weirdest-people-in-the-world": {
@@ -6740,15 +7196,9 @@
   "how": "wikidata"
  },
  "the-wings-of-the-dove": {
-  "htid": "inu.30000097257897",
+  "gutenberg": 29452,
   "how": "title",
-  "matched": "The wings of the dove / Henry James.",
-  "year": 1909,
-  "alternates": [
-   "mdp.39015011911420",
-   "uc1.32106014380379",
-   "uc1.32106010438031"
-  ]
+  "matched": "The Wings of the Dove, Volume 1 of 2"
  },
  "the-witch-of-blackbird-pond": {
   "htid": "mdp.39015001507808",
@@ -6815,18 +7265,21 @@
   "alternates": []
  },
  "they-were-strong-and-good": {
-  "htid": "pst.000029362554",
+  "htid": "uc1.b4101813",
   "how": "title",
-  "matched": "They were strong and good / written and illustrated by Robert Lawson.",
-  "year": 1968,
-  "alternates": []
+  "matched": "They were strong and good, written and illustrated by Robert Lawson.",
+  "year": 1940,
+  "alternates": [
+   "pst.000029362554"
+  ]
  },
  "thimble-summer": {
-  "htid": "pst.000063969290",
+  "htid": "uva.x000824937",
   "how": "title",
-  "matched": "Thimble summer / written and illustrated by Elizabeth Enright.",
-  "year": 1966,
+  "matched": "Thimble summer, written and illustrated by Elizabeth Enright.",
+  "year": 1938,
   "alternates": [
+   "pst.000063969290",
    "pst.000026705231"
   ]
  },
@@ -6912,7 +7365,7 @@
   "alternates": [
    "uc1.31822042948885",
    "nyp.33433115699476",
-   "uc1.32106014725250"
+   "uc1.b4091245"
   ]
  },
  "tobacco-road": {
@@ -6924,6 +7377,15 @@
    "mdp.39015002777715",
    "uc1.b4373960",
    "uc1.b4411012"
+  ]
+ },
+ "tolstoy": {
+  "htid": "uc1.32106005850356",
+  "how": "title",
+  "matched": "Tolstoy. Translated from the French by Nancy Amphoux.",
+  "year": 1967,
+  "alternates": [
+   "mdp.39015005681633"
   ]
  },
  "tom-sawyer": {
@@ -6999,24 +7461,34 @@
   "how": "wikidata"
  },
  "two-essays-on-analytical-psychology": {
-  "htid": "mdp.39015019805079",
+  "htid": "uc1.c029240630",
   "how": "title",
-  "matched": "Two essays on analytical psychology / Translated by R. F. C. Hull.",
-  "year": 1953,
+  "matched": "Two essays on analytical psychology. Translated by R. F. C. Hull.",
+  "year": 1969,
   "alternates": [
-   "uc1.31822005039615",
-   "uc1.32106000094745"
+   "uc1.c029322220",
+   "mdp.39015019805079",
+   "uc1.31822005039615"
+  ]
+ },
+ "two-new-sciences": {
+  "htid": "mdp.39015072631263",
+  "how": "title",
+  "matched": "Two new sciences, including centers of gravity & force of percussion / Translated with introd. and notes by Stillman Dra",
+  "year": 1974,
+  "alternates": [
+   "uc1.31822007814205"
   ]
  },
  "u-s-a": {
-  "htid": "mdp.39015004661875",
+  "htid": "uva.x000265261",
   "how": "title",
-  "matched": "U.S.A. / Illustrated by Reginald Marsh.",
-  "year": 1960,
+  "matched": "U. S. A. I. The 42nd parallel. II. Nineteen nineteen. III. The big money.",
+  "year": 1939,
   "alternates": [
+   "mdp.39015004661875",
    "pst.000008813718",
-   "pst.000065315040",
-   "uva.x002757152"
+   "pst.000065315040"
   ]
  },
  "ubik": {
@@ -7035,14 +7507,14 @@
   "how": "openlibrary"
  },
  "under-the-net": {
-  "htid": "mdp.49015001326868",
+  "htid": "uc1.$b104423",
   "how": "title",
-  "matched": "Under the net / Iris Murdoch.",
+  "matched": "Under the net, a novel.",
   "year": 1954,
   "alternates": [
-   "inu.32000002613497",
-   "cub.p107372601021",
-   "uc1.$b104424"
+   "mdp.39015005567709",
+   "mdp.49015001326868",
+   "inu.32000002613497"
   ]
  },
  "under-the-volcano": {
@@ -7077,11 +7549,13 @@
   "matched": "Utopia"
  },
  "valley-of-the-dolls": {
-  "htid": "mdp.39015005782340",
+  "htid": "uc1.32106006283888",
   "how": "title",
-  "matched": "Valley of the dolls : a novel / by Jacqueline Susann.",
-  "year": 1981,
-  "alternates": []
+  "matched": "Valley of the dolls, a novel.",
+  "year": 1966,
+  "alternates": [
+   "mdp.39015005782340"
+  ]
  },
  "vanity-fair": {
   "gutenberg": 599,
@@ -7123,15 +7597,9 @@
   ]
  },
  "walden": {
-  "htid": "uc1.c040585795",
+  "gutenberg": 205,
   "how": "title",
-  "matched": "Walden / by Henry D. Thoreau.",
-  "year": 1878,
-  "alternates": [
-   "uc2.ark:/13960/t8kd1r67z",
-   "loc.ark:/13960/t9v12mp30",
-   "uva.x000763002"
-  ]
+  "matched": "Walden, and On The Duty Of Civil Disobedience"
  },
  "walk-two-moons": {
   "htid": "pst.000059016359",
@@ -7164,11 +7632,12 @@
   ]
  },
  "waterless-mountain": {
-  "htid": "pst.000044244729",
+  "htid": "uc1.b4087990",
   "how": "title",
-  "matched": "Waterless mountain / by Laura Adams Armer ; illustrated by Sidney Armer and Laura Adams Armer.",
+  "matched": "Waterless mountain, by Laura Adams Armer, illustrated by Sidney Armer and Laura Adams Armer.",
   "year": 1931,
   "alternates": [
+   "pst.000044244729",
    "pst.000063968903",
    "mdp.39076006969351"
   ]
@@ -7311,6 +7780,26 @@
   "year": 1998,
   "alternates": [
    "mdp.39015054280113"
+  ]
+ },
+ "why-mosquitoes-buzz-in-peoples-ears": {
+  "htid": "mdp.49015002796184",
+  "how": "title",
+  "matched": "Why mosquitoes buzz in people's ears : a West African tale / retold by Verna Aardema ; pictures by Leo and Diane Dillon.",
+  "year": 1975,
+  "alternates": [
+   "mdp.39015005174811",
+   "mdp.39076001764039",
+   "pst.000049631289"
+  ]
+ },
+ "why-we-cant-wait": {
+  "htid": "mdp.39015050141731",
+  "how": "title",
+  "matched": "Why we can't wait / Martin Luther King, Jr.",
+  "year": 1964,
+  "alternates": [
+   "pst.000015231567"
   ]
  },
  "wide-sargasso-sea": {
