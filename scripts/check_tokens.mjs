@@ -28,6 +28,7 @@ const checks = [
   [/btn-secondary min-h-10|btn-secondary[^"]*\bpx-3 text-sm/, "small ghost button: use `btn-secondary btn-sm`"],
   [/className="btn [^"]*border-on-band/, "ghost button on a band: `btn-secondary` already outlines in the band's colour"],
   [/className=["{`][^"]*(?:\bbg-band\b[^"]*\btext-on-band\b|\btext-on-band\b[^"]*\bbg-band\b)/, "dark section: use `band` (it also turns ghost buttons inside it the band's colour)"],
+  [/className="label">Town\b|<Fact label="Town"/, "say City, not Town (Jordan, 10 Dec)"],
   [/\bmax-w-3xl\b/, "reading width: use `max-w-reading` (the same 48rem, from the layout token)"],
   [/className="card\b[^"]*hover:border/, "clickable card: use `card-link`"],
   [/className="card\b[^"]*has-\[:checked\]:ring/, "card you choose: use `option-card`"],

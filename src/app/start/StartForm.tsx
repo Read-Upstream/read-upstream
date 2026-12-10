@@ -65,7 +65,7 @@ export function StartForm({ initialKind = "new" }: { initialKind?: "new" | "exis
               <input
                 id="name"
                 name="name"
-                placeholder="e.g. Man Book Club"
+                placeholder="e.g. Tuesday Night Book Club"
                 maxLength={80}
                 className="field"
                 aria-invalid={err?.field === "name" || undefined}

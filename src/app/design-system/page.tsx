@@ -529,7 +529,7 @@ export default function DesignSystem() {
                 <BothThemes>
                   <SavedFacts preview>
                     <Fact label="Club name">Dad Book Club</Fact>
-                    <Fact label="Town">Provo, Utah</Fact>
+                    <Fact label="City">Springfield, Illinois</Fact>
                     <Fact label="When">Saturdays at 8 PM, about once a month</Fact>
                     <Fact label="Meeting since">November 2026</Fact>
                   </SavedFacts>
