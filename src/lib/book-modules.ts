@@ -56,7 +56,7 @@ export const MODULES: BookModule[] = [
 
   // How to run it
   { id: "M12", name: "Discussion questions", section: "How to run it", status: "live", what: "Original questions for one meeting on the finished book: openers, the big questions, questions that bring it home to your own family and life, and a last word.", rule: "Books with a club guide.", data: "Guide (written)", applies: hasGuide, example: "the-great-gatsby" },
-  { id: "M13", name: "Read-aloud marathon", section: "How to run it", status: "live", what: "A link to plan a one-sitting read-aloud, when we have a marathon for the book.", rule: "Books with a marathon.", data: "Marathons", applies: hasMarathon, note: "None of the three pilots has one; A Christmas Carol and Treasure Island do." },
+  { id: "M13", name: "Read-a-thon", section: "How to run it", status: "live", what: "A link to plan a one-sitting read-aloud, when we have a read-a-thon for the book.", rule: "Books with a read-a-thon.", data: "Read-a-thons", applies: hasMarathon, note: "None of the three pilots has one; A Christmas Carol and Treasure Island do." },
 
   // Inside the book
   { id: "M14", name: "Mood of the story", section: "Inside the book", status: "live", what: "The story’s emotional shape from first page to last, behind a spoiler reveal.", rule: "Books we have analyzed.", data: "Text analysis (VADER sentiment)", applies: (b) => !!analysis(b)?.arc, example: "the-great-gatsby" },

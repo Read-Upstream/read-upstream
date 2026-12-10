@@ -78,6 +78,7 @@ function parseEvent(form: FormData): { details: EventDetails; priv: EventPrivate
       formsUrl,
       replyBy: isValidISODate(replyBy) ? replyBy : "",
       note: cleanBlock(form.get("note"), 800),
+      timeFormat: form.get("timeFormat") === "24h" ? "24h" : "12h",
     },
     priv: { address: clean(form.get("address"), 200), email },
   };
@@ -89,7 +90,7 @@ export async function createMarathonEvent(_prev: EventFormState, form: FormData)
   if ("field" in p) return { status: "error", ...p };
   const base = `${slugify(p.details.group).slice(0, 40) || "group"}-${p.details.marathonId}`.replace(/-+$/g, "");
   const r = await createEvent({ baseSlug: base, details: p.details, priv: p.priv, ipHash: await ipHash() });
-  if (r === "rate_limited") return { status: "error", message: "That's a lot of new marathons from here today. Please try again tomorrow." };
+  if (r === "rate_limited") return { status: "error", message: "That's a lot of new read-a-thons from here today. Please try again tomorrow." };
   return { status: "ok", slug: r.slug, key: r.key };
 }
 
@@ -148,7 +149,7 @@ export async function replyToMarathon(_prev: ReplyState, form: FormData): Promis
     { name, contact, adults, kids, dates, helps, foodNeeds: clean(form.get("foodNeeds"), 200) || null, note: cleanBlock(form.get("note"), 500) || null },
     await ipHash(),
   );
-  if (r === "missing") return { status: "error", message: "This marathon isn't open any more." };
+  if (r === "missing") return { status: "error", message: "This read-a-thon isn't open any more." };
   if (r === "rate_limited") return { status: "error", message: "That's a lot of replies from here. Please try again later." };
   return { status: "ok", name };
 }

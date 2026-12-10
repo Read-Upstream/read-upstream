@@ -5,7 +5,7 @@ import { useEffect, useMemo, useState, useSyncExternalStore, useTransition } fro
 import QRCode from "qrcode";
 import { CopyShare } from "@/components/CopyShare";
 import { deleteReply, getOrganizerEvent, setFinalDate } from "@/app/marathon-actions";
-import { EventForm } from "@/app/marathons/invite/EventForm";
+import { EventForm } from "@/app/read-a-thons/invite/EventForm";
 import type { OrganizerEvent } from "@/lib/marathon-events";
 import { HELPS, dateLabel, type Response } from "@/lib/marathon-event-types";
 import { QR_COLORS } from "@/design/brand";
@@ -21,15 +21,18 @@ export function EventOrganizer({
   initial,
   bookTitle,
   isNew,
+  startEditing = false,
 }: {
   slug: string;
   orgKey: string;
   initial: OrganizerEvent;
   bookTitle: string;
   isNew: boolean;
+  /** Open straight into the edit form (?edit=1, e.g. from My Events or the invite page). */
+  startEditing?: boolean;
 }) {
   const [ev, setEv] = useState(initial);
-  const [editing, setEditing] = useState(false);
+  const [editing, setEditing] = useState(startEditing);
   const [qr, setQr] = useState("");
   const [pending, startTransition] = useTransition();
   const d = ev.details;
@@ -39,8 +42,8 @@ export function EventOrganizer({
     () => "https://readupstream.org",
   );
   const [removing, setRemoving] = useState<string | null>(null);
-  const inviteUrl = `${origin}/marathons/e/${slug}`;
-  const orgUrl = `${origin}/marathons/e/${slug}/organize?k=${encodeURIComponent(orgKey)}`;
+  const inviteUrl = `${origin}/read-a-thons/e/${slug}`;
+  const orgUrl = `${origin}/read-a-thons/e/${slug}/organize?k=${encodeURIComponent(orgKey)}`;
   const message = `You're invited: ${bookTitle}, read aloud, cover to cover, with ${d.group}. ${
     ev.finalDate ? `It's on ${dateLabel(ev.finalDate, d.days.length)}.` : "Which date works for your family?"
   } Reply here: ${inviteUrl}`;
@@ -92,8 +95,15 @@ export function EventOrganizer({
 
   return (
     <div className="mx-auto max-w-4xl px-4 py-10">
-      <p className="eyebrow">Marathon organizer · private</p>
+      <p className="eyebrow">Read-a-thon organizer · private</p>
       <h1 className="mt-2 text-title">{d.group}: {bookTitle}</h1>
+      <div className="mt-4 flex flex-wrap gap-3">
+        <button type="button" className="btn-secondary" onClick={() => setEditing(true)}>Edit the invite</button>
+        <Link href={`/read-a-thons/e/${slug}`} className="btn-quiet">See the invite as families will</Link>
+      </div>
+      {isNew && (
+        <p className="mt-3 text-fg-muted">Check the invite page, and edit anything, before you share it. Changes show up right away.</p>
+      )}
 
       {isNew && (
         <section className="mt-6 border-l-4 border-accent bg-surface p-5" aria-labelledby="save-h">
@@ -104,10 +114,10 @@ export function EventOrganizer({
           </p>
           <p className="mt-3 break-all rounded-sm bg-page p-2 font-mono text-sm">{orgUrl}</p>
           <div className="mt-3 flex flex-wrap gap-3">
-            <CopyShare url={orgUrl} copyLabel="Copy organizer link" shareLabel="Save it" title="My marathon organizer link" />
+            <CopyShare url={orgUrl} copyLabel="Copy organizer link" shareLabel="Save it" title="My read-a-thon organizer link" />
             <a
               className="btn-secondary"
-              href={`mailto:${encodeURIComponent(ev.priv.email)}?subject=${encodeURIComponent(`Organizer link: ${d.group} ${bookTitle} marathon`)}&body=${encodeURIComponent(orgUrl)}`}
+              href={`mailto:${encodeURIComponent(ev.priv.email)}?subject=${encodeURIComponent(`Organizer link: ${d.group} ${bookTitle} read-a-thon`)}&body=${encodeURIComponent(orgUrl)}`}
             >
               Email it to myself
             </a>
@@ -120,14 +130,13 @@ export function EventOrganizer({
           <h2 id="share-h" className="text-heading">Share the invite</h2>
           <p className="mt-1 text-fg-muted">Send this to families: in your group email, a text thread, or on a screen with the QR code.</p>
           <p className="mt-3 break-all font-semibold">
-            <Link href={`/marathons/e/${slug}`} className="underline">{inviteUrl}</Link>
+            <Link href={`/read-a-thons/e/${slug}`} className="underline">{inviteUrl}</Link>
           </p>
-          <CopyShare url={inviteUrl} text={message} title={`${bookTitle} marathon`} className="mt-3" />
+          <CopyShare url={inviteUrl} text={message} title={`${bookTitle} read-a-thon`} className="mt-3" />
           <p className="label mt-5">A message you can paste</p>
           <p className="rounded-md border border-line bg-page p-3 text-sm">{message}</p>
           <div className="mt-4 flex flex-wrap gap-4 text-sm font-semibold">
-            <button type="button" className="underline" onClick={() => setEditing(true)}>Edit the invite</button>
-            <Link href={`/marathons/${d.marathonId}`} className="underline">Reading plan and wall chart</Link>
+            <Link href={`/read-a-thons/${d.marathonId}`} className="underline">Reading plan and wall chart</Link>
           </div>
         </div>
         {qr && <img src={qr} alt="QR code for the invite" width={160} height={160} className="rounded-sm border border-line" />}

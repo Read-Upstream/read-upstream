@@ -54,7 +54,7 @@ export function getMarathon(id: string) {
 
 export function suggestUrl(title: string) {
   const body = "Which chunks would you change, and why? (For example: split a long chunk at a natural break.)\n\n";
-  return `${SITE.repo}/issues/new?title=${encodeURIComponent(`Marathon split: ${title}`)}&body=${encodeURIComponent(body)}`;
+  return `${SITE.repo}/issues/new?title=${encodeURIComponent(`Read-a-thon split: ${title}`)}&body=${encodeURIComponent(body)}`;
 }
 
 /** Groups reading aloud with handoffs between readers usually land here. */
@@ -88,10 +88,12 @@ export function parseTime(s: string) {
   return (h || 0) * 60 + (m || 0);
 }
 
-export function fmtTime(min: number) {
+/** "5:00 PM", or "17:00" with the 24-hour clock. */
+export function fmtTime(min: number, format: "12h" | "24h" = "12h") {
   const m = ((Math.round(min) % 1440) + 1440) % 1440;
   const h = Math.floor(m / 60);
   const mm = String(m % 60).padStart(2, "0");
+  if (format === "24h") return `${String(h).padStart(2, "0")}:${mm}`;
   const ampm = h < 12 ? "AM" : "PM";
   const h12 = h % 12 === 0 ? 12 : h % 12;
   return `${h12}:${mm} ${ampm}`;

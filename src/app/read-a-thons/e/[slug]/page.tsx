@@ -6,16 +6,17 @@ import { getMarathon, fmtHours, readingHours, fmtTime, parseTime } from "@/lib/m
 import { dateLabel, fmtDate } from "@/lib/marathon-event-types";
 import { Mark } from "@/components/Mark";
 import { ReplyForm } from "./ReplyForm";
+import { OrganizerBar } from "./OrganizerBar";
 
 export const dynamic = "force-dynamic";
 
-export async function generateMetadata({ params }: PageProps<"/marathons/e/[slug]">): Promise<Metadata> {
+export async function generateMetadata({ params }: PageProps<"/read-a-thons/e/[slug]">): Promise<Metadata> {
   const { slug } = await params;
   const ev = await getEvent(slug);
   const m = ev && getMarathon(ev.details.marathonId);
-  if (!ev || !m) return { title: "Marathon invite" };
+  if (!ev || !m) return { title: "Read-a-thon invite" };
   return {
-    title: `${ev.details.group}: ${m.title} read-aloud marathon`,
+    title: `${ev.details.group}: ${m.title} read-a-thon`,
     description: `You're invited to read ${m.title} aloud together, cover to cover. Say which dates work and who's coming.`,
     robots: { index: false, follow: true },
   };
@@ -30,7 +31,7 @@ function Item({ label, children }: { label: string; children: React.ReactNode })
   );
 }
 
-export default async function EventPage({ params }: PageProps<"/marathons/e/[slug]">) {
+export default async function EventPage({ params }: PageProps<"/read-a-thons/e/[slug]">) {
   const { slug } = await params;
   const ev = await getEvent(slug);
   const m = ev && getMarathon(ev.details.marathonId);
@@ -48,6 +49,7 @@ export default async function EventPage({ params }: PageProps<"/marathons/e/[slu
 
   return (
     <div className="mx-auto max-w-3xl px-4 py-10">
+      <OrganizerBar slug={ev.slug} />
       <div className="card overflow-hidden">
         <div className="bg-band px-6 py-8 text-on-band">
           <p className="eyebrow text-on-band/80!">You&rsquo;re invited · {d.group}</p>
@@ -91,7 +93,7 @@ export default async function EventPage({ params }: PageProps<"/marathons/e/[slu
           {d.days.map((day, i) => (
             <span key={i} className="block">
               {two ? `${day.label}: ` : ""}
-              {fmtTime(parseTime(day.start))} to {fmtTime(parseTime(day.end))}
+              {fmtTime(parseTime(day.start), d.timeFormat)} to {fmtTime(parseTime(day.end), d.timeFormat)}
             </span>
           ))}
         </Item>
@@ -112,7 +114,7 @@ export default async function EventPage({ params }: PageProps<"/marathons/e/[slu
         )}
         <Item label="The plan">
           {m.chunks.length} chunks, each with a done-by time, starting with {m.chunks[0].label} and finishing with {m.chunks[m.chunks.length - 1].label}.{" "}
-          <Link href={`/marathons/${m.id}`} className="link">See the reading plan</Link>
+          <Link href={`/read-a-thons/${m.id}`} className="link">See the reading plan</Link>
         </Item>
       </dl>
 
@@ -127,18 +129,18 @@ export default async function EventPage({ params }: PageProps<"/marathons/e/[slu
       <section className="mt-10 grid gap-5 sm:grid-cols-[auto_1fr] sm:items-start" aria-labelledby="own-h">
         <Mark size={48} />
         <div>
-          <h2 id="own-h" className="text-heading">What&rsquo;s a read-aloud marathon?</h2>
+          <h2 id="own-h" className="text-heading">What&rsquo;s a read-a-thon?</h2>
           <p className="mt-2">
             A group reads a whole book aloud in one go: no skipping, one voice at a time, and everyone reads some of it. Most people have
             never heard a whole book read through. {m.title} takes about {fmtHours(readingHours(m.words))} hours of reading.
           </p>
           <p className="mt-4 font-semibold">Run your own, free:</p>
           <div className="mt-2 flex flex-wrap gap-3">
-            <Link href={`/marathons/invite?book=${m.id}`} className="btn-secondary">Plan a marathon</Link>
+            <Link href={`/read-a-thons/invite?book=${m.id}`} className="btn-secondary">Plan a read-a-thon</Link>
             <Link href="/start" className="btn-secondary">Start a book club</Link>
           </div>
           <p className="mt-3 text-sm text-fg-muted">
-            Made with <Link href="/" className="underline">Read Upstream</Link>: free tools for book clubs and read-aloud marathons. No ads, nothing to sell.
+            Made with <Link href="/" className="underline">Read Upstream</Link>: free tools for book clubs and read-a-thons. No ads, nothing to sell.
           </p>
         </div>
       </section>

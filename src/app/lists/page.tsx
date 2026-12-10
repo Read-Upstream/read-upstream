@@ -44,7 +44,7 @@ export default async function ListsPage() {
       </p>
       <p className="mt-2 max-w-2xl text-fg-muted">
         Want to read one book all the way through, together?{" "}
-        <Link href="/marathons" className="link">Try a read-aloud marathon</Link>.
+        <Link href="/read-a-thons" className="link">Try a read-a-thon</Link>.
       </p>
       <ListsClient facts={FACTS} clubListed={[...club.listed]} clubBooks={clubRows} />
     </div>

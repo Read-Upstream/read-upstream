@@ -495,7 +495,7 @@ export function MarathonModule({ ctx }: ModuleProps) {
   return (
     <p>
       Want to read it aloud in one sitting?{" "}
-      <Link href={`/marathons/${ctx.marathon.id}`} className="link">Plan a read-aloud marathon</Link>.
+      <Link href={`/read-a-thons/${ctx.marathon.id}`} className="link">Plan a read-a-thon</Link>.
     </p>
   );
 }

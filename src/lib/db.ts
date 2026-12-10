@@ -43,7 +43,7 @@ type ChapterRow = Row<Chapter> & {
 export type ChapterPatch = Partial<
   Pick<
     ChapterRow,
-    "name" | "place" | "schedule" | "meeting_time" | "criteria" | "format" | "ages" | "about" | "town" | "setup_done" | "invite_code" | "who_can_invite" | "founded" | "listed" | "book_picking" | "mix" | "proposal_cap" | "auto_emails" | "auto_sender_id" | "virtual" | "video_url" | "time_zone" | "open_signup" | "address" | "lat" | "lng"
+    "name" | "place" | "schedule" | "meeting_time" | "criteria" | "format" | "ages" | "about" | "town" | "setup_done" | "invite_code" | "who_can_invite" | "founded" | "listed" | "book_picking" | "mix" | "proposal_cap" | "auto_emails" | "auto_sender_id" | "virtual" | "video_url" | "time_zone" | "open_signup" | "time_format" | "address" | "lat" | "lng"
   >
 >;
 type MeetingExtras = "date_precision" | "club_rating" | "imported";
@@ -419,6 +419,7 @@ function strip(c: ChapterRow): Chapter {
     virtual: Boolean(c.virtual),
     time_zone: c.time_zone ?? null,
     open_signup: Boolean(c.open_signup),
+    time_format: c.time_format === "24h" ? "24h" : "12h",
   };
 }
 
@@ -578,6 +579,7 @@ export async function createClub(c: NewClub): Promise<{ slug: string; key: strin
       time_zone: c.time_zone,
       video_url: null,
       open_signup: false,
+      time_format: "12h",
       about: null,
       place: null,
       schedule: null,

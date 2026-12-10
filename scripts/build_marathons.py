@@ -8,8 +8,8 @@ then adds word and verse counts from data/marathons/texts/.
 
 Writes:
   src/data/marathons.json        what the pages need (no per-verse counts)
-  public/marathons/<id>.json     the same plus per-verse word counts, served at
-                                 readupstream.org/marathons/<id>.json as open data
+  public/read-a-thons/<id>.json     the same plus per-verse word counts, served at
+                                 readupstream.org/read-a-thons/<id>.json as open data
                                  (CC BY 4.0) and used by the role sheet
 
 Usage: python scripts/build_marathons.py
@@ -20,7 +20,7 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 ROOT = os.path.join(HERE, "..")
 SRC = os.path.join(ROOT, "data", "marathons")
 OUT_SITE = os.path.join(ROOT, "src", "data", "marathons.json")
-OUT_PUBLIC = os.path.join(ROOT, "public", "marathons")
+OUT_PUBLIC = os.path.join(ROOT, "public", "read-a-thons")
 
 
 def parse_ref(ref):
@@ -37,6 +37,84 @@ def label_for(c, a, b):
     if ba == bb:
         return f"{ba} {ca}" if ca == cb else f"{ba} {ca}–{cb}"
     return f"{ba} {ca} – {bb} {cb}"
+
+
+# Standard formats offered for every book whose length fits, after the book's own
+# presets. Breaks land at the chunk boundary nearest each meal time; the planner
+# stretches the pace to fit. A format fits if the group reads 130 to 215 words a minute.
+FORMATS = [
+    ("evening", "One evening", [("Evening", "18:00", "21:30")], [("Hot cocoa", "19:45", 15)]),
+    ("day", "One day", [("Saturday", "08:30", "18:00")], [("Activity", "10:45", 20), ("Lunch", "12:30", 45), ("Activity", "15:30", 20)]),
+    ("long-day", "One long day", [("Saturday", "07:30", "21:30")], [("Activity", "10:15", 20), ("Lunch", "12:30", 45), ("Activity", "15:30", 20), ("Dinner", "18:00", 45)]),
+    ("fri-sat", "Friday night and Saturday", [("Friday", "18:00", "21:30"), ("Saturday", "08:30", "18:00")], [("Lunch", "12:30", 45), ("Activity", "15:30", 20)]),
+    ("weekend", "Weekend read-a-thon", [("Friday", "17:00", "24:00"), ("Saturday", "07:00", "20:00")], [("Dinner", "18:45", 45), ("Lunch", "12:30", 45), ("Activity", "15:30", 20)]),
+    ("two-evenings", "Two evenings", [("Evening 1", "18:00", "21:30"), ("Evening 2", "18:00", "21:30")], [("Snack", "19:45", 15), ("Snack", "19:45", 15)]),
+    ("two-long-days", "Two long days", [("Day 1", "07:00", "22:30"), ("Day 2", "07:00", "22:30")], [("Lunch", "12:30", 45), ("Dinner", "18:00", 45), ("Lunch", "12:30", 45), ("Dinner", "18:00", 45)]),
+    ("two-days", "Two full days", [("Day 1", "08:00", "20:00"), ("Day 2", "08:00", "20:00")], [("Lunch", "12:30", 45), ("Dinner", "17:30", 45), ("Lunch", "12:30", 45), ("Dinner", "17:30", 45)]),
+]
+WPM_LOW, WPM_HIGH, WPM_STEADY = 130, 215, 160
+
+
+def mins(t):
+    h, m = t.split(":")
+    return int(h) * 60 + int(m)
+
+
+def standard_formats(chunks, own):
+    """Formats from FORMATS that fit this book and aren't already among its own presets."""
+    words = sum(c["words"] for c in chunks)
+    names = {p["name"] for p in own}
+    ids = {p["id"] for p in own}
+    out = []
+    for fid, name, days, meals in FORMATS:
+        if name in names:
+            continue
+        span = sum((mins(e) if mins(e) > mins(s) else mins(e) + 1440) - mins(s) for _, s, e in days)
+        finish = 15 if len(days) == 1 and span < 300 else 20
+        avail = span - sum(m for *_, m in meals) - finish
+        wpm = words / max(1, avail)
+        if not WPM_LOW <= wpm <= WPM_HIGH:
+            continue
+        # Walk the chunks at this pace, splitting days by share of words, and put each
+        # break after the chunk that ends nearest its time on its day.
+        day_words = [((mins(e) if mins(e) > mins(s) else mins(e) + 1440) - mins(s)) for _, s, e in days]
+        total = sum(day_words)
+        breaks, n, used = [], 0, 0
+        meal_iter = list(meals)
+        for di, (_, s, e) in enumerate(days):
+            share = words * day_words[di] / total if di < len(days) - 1 else words - used
+            t, w, day_chunks = mins(s), 0, []
+            while n < len(chunks) and (w < share * 0.98 or di == len(days) - 1):
+                w += chunks[n]["words"]
+                t += chunks[n]["words"] / wpm
+                day_chunks.append((chunks[n]["n"], t))
+                n += 1
+            used += w
+            end = mins(e) if mins(e) > mins(s) else mins(e) + 1440
+            for label, at, length in list(meal_iter):
+                target = mins(at)
+                if not mins(s) < target < end:
+                    continue
+                meal_iter.remove((label, at, length))
+                cands = [(abs(ct - target), cn) for cn, ct in day_chunks if cn < len(chunks)]
+                if cands:
+                    after = min(cands)[1]
+                    if all(b["after"] != after for b in breaks):
+                        breaks.append({"after": after, "label": label, "minutes": length})
+        fid2 = fid if fid not in ids else f"{fid}-std"
+        out.append({
+            "id": fid2, "name": name,
+            "days": [{"label": l, "start": s, "end": e} for l, s, e in days],
+            "breaks": sorted(breaks, key=lambda b: b["after"]),
+            "finishMinutes": finish,
+        })
+    # Always offer your own times, one day or two; the planner fits the pace.
+    for fid, name, days, mid in (("own-1", "Your own times: one day", [("The day", "09:00", "17:00")], 0.5),
+                                 ("own-2", "Your own times: two days", [("Day 1", "09:00", "17:00"), ("Day 2", "09:00", "17:00")], 0.25)):
+        k = max(1, min(len(chunks) - 1, round(len(chunks) * mid)))
+        out.append({"id": fid, "name": name, "days": [{"label": l, "start": a, "end": b} for l, a, b in days],
+                    "breaks": [{"after": k, "label": "Lunch", "minutes": 45}] if len(chunks) > 1 else [], "finishMinutes": 20})
+    return out
 
 
 def build_one(mid):
@@ -80,6 +158,7 @@ def build_one(mid):
         for br in p.get("breaks", []):
             if not 1 <= br["after"] <= len(chunks):
                 sys.exit(f"{mid}: preset {p['id']}: break after chunk {br['after']} doesn't exist")
+    spec["presets"] = spec.get("presets", []) + standard_formats(chunks, spec.get("presets", []))
     meta = {k: spec[k] for k in ("id", "title", "shelf", "season", "tradition", "about", "edition", "finish", "contributors", "presets") if k in spec}
     meta["unit"] = text.get("unit", "verse")
     meta["estimated"] = bool(text.get("estimated"))

@@ -7,7 +7,7 @@ import { MARATHONS } from "./marathons";
 import type { Answer, EventDetails, EventPrivate, Help, PublicEvent, Response } from "./marathon-event-types";
 
 /**
- * Marathon invites. Supabase on Vercel (tables from migration 0005); locally, with
+ * Read-a-thon invites. Supabase on Vercel (tables from migration 0005); locally, with
  * no Supabase keys, a JSON file in .data/ so the site runs with zero setup.
  */
 
@@ -143,7 +143,7 @@ export async function createEvent(input: {
     });
     if (ok) return { slug, key };
   }
-  throw new Error("Could not find a free address for this marathon.");
+  throw new Error("Could not find a free address for this read-a-thon.");
 }
 
 export type OrganizerEvent = PublicEvent & { priv: EventPrivate; responses: Response[] };

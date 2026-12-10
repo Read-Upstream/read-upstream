@@ -18,14 +18,14 @@ export function EventGate({ slug, tried }: { slug: string; tried: boolean }) {
   const checking = !tried && saved !== null;
 
   useEffect(() => {
-    if (!tried && saved) router.replace(`/marathons/e/${slug}/organize?k=${encodeURIComponent(saved)}`);
+    if (!tried && saved) router.replace(`/read-a-thons/e/${slug}/organize?k=${encodeURIComponent(saved)}`);
   }, [slug, tried, saved, router]);
 
   if (checking) return <p className="mx-auto max-w-xl px-4 py-12 text-fg-muted">Opening organizer tools…</p>;
 
   return (
     <div className="mx-auto max-w-xl px-4 py-12">
-      <h1 className="text-title">Marathon organizer</h1>
+      <h1 className="text-title">Read-a-thon organizer</h1>
       <p className="mt-3">Paste the private organizer link you saved when you made the invite. On the phone you made it from, this page opens by itself.</p>
       <form
         className="mt-6 space-y-3"
@@ -35,7 +35,7 @@ export function EventGate({ slug, tried }: { slug: string; tried: boolean }) {
           const key = m ? decodeURIComponent(m[1]) : link.trim();
           if (!key) return setError("Paste the whole link.");
           setError("");
-          router.push(`/marathons/e/${slug}/organize?k=${encodeURIComponent(key)}`);
+          router.push(`/read-a-thons/e/${slug}/organize?k=${encodeURIComponent(key)}`);
         }}
       >
         <label htmlFor="org-link" className="label">Organizer link</label>
@@ -44,7 +44,7 @@ export function EventGate({ slug, tried }: { slug: string; tried: boolean }) {
         <button className="btn-primary w-full sm:w-auto">Open organizer tools</button>
       </form>
       <p className="mt-6 text-sm text-fg-muted">
-        <Link href={`/marathons/e/${slug}`} className="text-fg underline">Back to the invite</Link>
+        <Link href={`/read-a-thons/e/${slug}`} className="text-fg underline">Back to the invite</Link>
       </p>
     </div>
   );

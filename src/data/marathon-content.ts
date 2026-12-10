@@ -1,4 +1,4 @@
-// Read-aloud marathon playbook, in one line. The full version is the video on /marathons
+// Read-a-thon playbook, in one line. The full version is the video on /read-a-thons
 // (public/video/marathon-playbook.mp4, source in scripts/marathon-playbook-video.html).
 export const PLAYBOOK_LINE =
   "In short: read every word aloud, one voice at a time. Put strong readers on the hard parts and post the done-by times on the wall. Keep snacks out and phones in a bin, take breaks where energy dips, and save time to finish together.";

@@ -12,7 +12,7 @@ import { Cover } from "@/components/Cover";
 export const revalidate = 600;
 
 export const metadata: Metadata = {
-  title: "Read-aloud marathons",
+  title: "Read-a-thons",
   description:
     "Read a whole book aloud together in a day or a weekend. Free plans with done-by times, a pacing calculator and invites.",
 };
@@ -53,14 +53,14 @@ export default async function MarathonsPage() {
   const now = new Date();
   return (
     <div className="mx-auto max-w-5xl px-4 py-10">
-      <p className="eyebrow">Read-aloud marathons</p>
+      <p className="eyebrow">Read-a-thons</p>
       <h1 className="mt-2 max-w-3xl text-title">Read a whole book aloud, together</h1>
       <p className="mt-4 max-w-2xl text-lg">
         One book, cover to cover, in a day or a weekend. One voice at a time, and everyone reads. The{" "}
-        <Link href="/lists" className="link">book lists</Link> help you choose; a marathon is how you read one together.
+        <Link href="/lists" className="link">book lists</Link> help you choose; a read-a-thon is how you read one together.
       </p>
       <div className="mt-6 flex flex-wrap gap-3">
-        <Link href="/marathons/invite" className="btn-primary">Plan one and invite people</Link>
+        <Link href="/read-a-thons/invite" className="btn-primary">Plan one and invite people</Link>
         <a href="#playbook" className="btn-secondary">How to run one</a>
       </div>
 
@@ -80,7 +80,7 @@ export default async function MarathonsPage() {
               return (
                 <li key={e.slug ?? `private-${i}`} className="py-3">
                   {e.slug ? (
-                    <Link href={`/marathons/e/${e.slug}`} className="block no-underline hover:underline">{inner}</Link>
+                    <Link href={`/read-a-thons/e/${e.slug}`} className="block no-underline hover:underline">{inner}</Link>
                   ) : (
                     inner
                   )}
@@ -97,7 +97,7 @@ export default async function MarathonsPage() {
           <ul className="mt-4 grid grid-cols-2 gap-x-4 gap-y-8 sm:grid-cols-4 lg:grid-cols-6">
             {shelfOf(shelf, now).map((m) => (
               <li key={m.id} className="flex flex-col text-sm">
-                <Link href={`/marathons/${m.id}`} className="group block flex-1 no-underline">
+                <Link href={`/read-a-thons/${m.id}`} className="group block flex-1 no-underline">
                   <Cover
                     src={covers.get(m.id)}
                     title={m.title}
@@ -111,7 +111,7 @@ export default async function MarathonsPage() {
                     {fmtHours(readingHours(m.words))} hours · {m.presets[0].name}
                   </p>
                 </Link>
-                <Link href={`/marathons/invite?book=${m.id}`} className="btn-secondary btn-sm mt-3 self-start">Organize it</Link>
+                <Link href={`/read-a-thons/invite?book=${m.id}`} className="btn-secondary btn-sm mt-3 self-start">Organize it</Link>
               </li>
             ))}
           </ul>
@@ -145,7 +145,7 @@ export default async function MarathonsPage() {
       </section>
 
       <p className="mt-14 max-w-3xl">
-        <strong>Add a book.</strong> Each marathon is a small open data file (CC BY 4.0). Ran one we don&rsquo;t have? Share it on{" "}
+        <strong>Add a book.</strong> Each read-a-thon is a small open data file (CC BY 4.0). Ran one we don&rsquo;t have? Share it on{" "}
         <a href={SITE.repo} className="link">GitHub</a>.
       </p>
     </div>
