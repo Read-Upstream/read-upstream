@@ -28,7 +28,8 @@ import { AudienceIcon, PinIcon, RecordIcon, ShelfIcon } from "@/components/ClubI
 import { homepageClubs } from "@/lib/db";
 import { todayISO } from "@/lib/dates";
 import { coverFromId, coverFromIsbn, cachedCover } from "@/lib/covers";
-import { UsMap, projectUS, type MapPin } from "@/components/UsMap";
+import { UsMap, projectUS, type MapDot, type MapPin } from "@/components/UsMap";
+import { listedMarathonEvents } from "@/lib/marathon-events";
 import { AUDIENCE_LABEL, cityOf } from "@/lib/clubs";
 import { topTags } from "@/lib/tags";
 import { monthLabel } from "@/lib/history";
@@ -254,6 +255,16 @@ const countWord = (n: number) => ["no", "one", "two", "three", "four", "five", "
 
 const listAnd = (xs: string[]) => (xs.length < 3 ? xs.join(" and ") : `${xs.slice(0, -1).join(", ")} and ${xs[xs.length - 1]}`);
 
+/** "Fri, Jan 1 to Sat, Jan 2, 2027" or "Sun, Dec 20, 2026". */
+function marathonDates(start: string, days: number) {
+  const at = (iso: string) => new Date(`${iso}T12:00:00Z`);
+  const end = at(start);
+  end.setUTCDate(end.getUTCDate() + Math.max(1, days) - 1);
+  const day = (d: Date) => d.toLocaleDateString("en-US", { weekday: "short", month: "short", day: "numeric", timeZone: "UTC" });
+  const year = end.getUTCFullYear();
+  return days > 1 ? `${day(at(start))} to ${day(end)}, ${year}` : `${day(at(start))}, ${year}`;
+}
+
 /** When a club started: the month it says it began meeting, or its first meeting. */
 function startOf(c: HomeClub) {
   return c.founded ?? c.meetings[0]?.date ?? null;
@@ -280,7 +291,11 @@ function clubStats(clubs: HomeClub[]) {
 
 
 export default async function Home() {
-  const clubs = await homepageClubs().catch(() => []);
+  const [clubs, marathons] = await Promise.all([homepageClubs().catch(() => []), listedMarathonEvents().catch(() => [])]);
+  const marathonDots: MapDot[] = marathons.flatMap((m) => {
+    const xy = m.lat != null && m.lng != null ? projectUS(m.lat, m.lng) : null;
+    return xy ? [{ x: xy[0], y: xy[1], label: m.town }] : [];
+  });
   const provo = clubs.find((c) => c.slug === "provo-dads") ?? null;
   const stats = clubStats(clubs);
   const pins: MapPin[] = stats.started.flatMap(({ c }) => {
@@ -497,45 +512,101 @@ export default async function Home() {
             </div>
             <Link href="/lists" className="btn-secondary mt-5">Choose your lists</Link>
 
-            <div id="clubs-map" className="mt-14 scroll-mt-20 grid items-center gap-8 md:grid-cols-[3fr_2fr]">
+            <div id="clubs-map" className="mt-14 scroll-mt-20">
               <UsMap
-                className="w-full"
+                className="mx-auto w-full max-w-4xl"
                 pins={pins}
+                online={stats.all.filter((x) => x.c.online).map((x) => x.c.name)}
+                dots={marathonDots}
               />
-              <div>
-                <p className="label">Read Upstream book clubs</p>
-                <ul className="mt-2 divide-y divide-line border-y border-line">
-                  {[...stats.started, ...stats.upcoming].map(({ c, start }) => {
+              {marathons.length > 0 && (
+                <p className="mt-2 flex items-center justify-center gap-2 text-sm text-fg-muted">
+                  <svg width="14" height="14" viewBox="-10 -10 20 20" aria-hidden="true"><circle r="8" fill="var(--surface)" stroke="var(--fg)" strokeWidth="2" /><circle r="4" fill="var(--accent)" /></svg>
+                  Reading marathon
+                </p>
+              )}
+
+              <p className="label mt-8">Read Upstream book clubs</p>
+              <table className="mt-2 w-full border-y border-line text-left">
+                <thead className="sr-only sm:not-sr-only">
+                  <tr className="border-b border-line text-sm text-fg-muted">
+                    <th scope="col" className="py-2 pr-4 font-semibold">Club</th>
+                    <th scope="col" className="hidden py-2 pr-4 font-semibold sm:table-cell">Where</th>
+                    <th scope="col" className="hidden py-2 pr-4 font-semibold md:table-cell">Mostly reads</th>
+                    <th scope="col" className="py-2"><span className="sr-only">Join</span></th>
+                  </tr>
+                </thead>
+                <tbody className="divide-y divide-line">
+                  {stats.all.map(({ c, start }) => {
                     const upcoming = stats.upcoming.some((u) => u.c === c);
-                    const focus = topTags([...c.meetings].reverse().map((m) => m.book_title));
+                    const focus = topTags([...c.meetings].reverse().map((m) => m.book_title)).map((t) => t.label);
+                    const where = c.online ? "Online" : stats.placeOf(c) || "Somewhere new";
+                    const when = upcoming ? `Starting ${monthLabel(start!)}` : `Since ${monthLabel(start!)}`;
                     return (
-                      <li key={c.slug} className="flex items-start gap-3 py-4 sm:gap-4">
-                        <span className="shrink-0 pt-1"><AudienceIcon audience={c.audience} size={40} /></span>
-                        <div className="min-w-0 flex-1">
-                          <Link href={`/c/${c.slug}`} className="serif text-heading leading-tight hover:underline">{c.name}</Link>
-                          <p className="text-fg-muted">
-                            {upcoming
-                              ? `${c.online ? "Virtual" : stats.placeOf(c)} · Starting ${monthLabel(start!)}`
-                              : `${stats.placeOf(c) || "Somewhere new"} · Since ${monthLabel(start!)}`}
-                          </p>
-                          <ul className="mt-2 flex flex-wrap gap-1.5" aria-label="Who it's for and what it mostly reads">
-                            <li className="rounded-full border border-fg bg-fg px-2.5 py-0.5 text-sm font-semibold text-page">{AUDIENCE_LABEL[c.audience]}</li>
-                            {focus.map((t) => (
-                              <li key={t.id} className="rounded-full border border-line bg-surface px-2.5 py-0.5 text-sm">{t.label}</li>
-                            ))}
-                          </ul>
-                        </div>
-                        {upcoming && <Link href={`/c/${c.slug}`} className="btn-secondary shrink-0 self-center">Sign up</Link>}
-                      </li>
+                      <tr key={c.slug} className="align-middle">
+                        <td className="py-3 pr-4">
+                          <div className="flex items-center gap-3">
+                            <AudienceIcon audience={c.audience} size={32} />
+                            <div className="min-w-0">
+                              <Link href={`/c/${c.slug}`} className="serif text-lg leading-tight hover:underline">{c.name}</Link>
+                              <p className="text-sm text-fg-muted">
+                                {AUDIENCE_LABEL[c.audience]}
+                                <span className="sm:hidden"> · {where} · {when}</span>
+                              </p>
+                              {focus.length > 0 && <p className="text-sm text-fg-muted md:hidden">{focus.join(", ")}</p>}
+                            </div>
+                          </div>
+                        </td>
+                        <td className="hidden py-3 pr-4 text-sm sm:table-cell">
+                          {where}
+                          <span className="block text-fg-muted">{when}</span>
+                        </td>
+                        <td className="hidden py-3 pr-4 text-sm text-fg-muted md:table-cell">{focus.join(", ")}</td>
+                        <td className="py-3 text-right">
+                          {upcoming && c.open_signup && (
+                            <Link href={`/c/${c.slug}`} className="btn-secondary min-h-10 whitespace-nowrap px-3 text-sm">Sign up</Link>
+                          )}
+                        </td>
+                      </tr>
                     );
                   })}
-                </ul>
-                <Link href="/start" className="btn-primary mt-6">
+                </tbody>
+              </table>
+
+              {marathons.length > 0 && (
+                <details className="group mt-6 rounded-lg border border-line bg-surface">
+                  <summary className="flex min-h-12 cursor-pointer list-none items-center justify-between gap-3 px-4 font-semibold [&::-webkit-details-marker]:hidden">
+                    Reading marathons ({marathons.length})
+                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true" className="transition-transform group-open:rotate-180"><path d="M6 9l6 6 6-6" /></svg>
+                  </summary>
+                  <ul className="divide-y divide-line border-t border-line px-4">
+                    {marathons.map((m, i) => (
+                      <li key={m.slug ?? `${m.marathonId}-${i}`} className="flex flex-wrap items-baseline justify-between gap-x-4 gap-y-1 py-3">
+                        <div className="min-w-0">
+                          {m.slug ? (
+                            <Link href={`/marathons/e/${m.slug}`} className="serif text-lg hover:underline">{m.title}</Link>
+                          ) : (
+                            <span className="serif text-lg">{m.title}</span>
+                          )}
+                          <p className="text-sm text-fg-muted">{m.group} · {m.town}</p>
+                        </div>
+                        <span className="text-sm">{marathonDates(m.startDate, m.days)}</span>
+                      </li>
+                    ))}
+                  </ul>
+                  <p className="border-t border-line px-4 py-3 text-sm">
+                    <Link href="/marathons" className="link">Plan a reading marathon</Link>
+                  </p>
+                </details>
+              )}
+
+              <div className="mt-8 flex flex-wrap items-center gap-x-6 gap-y-3">
+                <Link href="/start" className="btn-primary">
                   {START_LABEL}
                 </Link>
-                <p className="mt-3 text-fg-muted">
-                  Already in a book club? <Link href="/bring" className="link">Bring it here</Link>, with
-                  every book you&rsquo;ve read. <Link href="/clubs" className="link">See what clubs are reading</Link>.
+                <p className="text-fg-muted">
+                  Already in a book club? <Link href="/bring" className="link">Bring it here</Link>.{" "}
+                  <Link href="/clubs" className="link">See what clubs are reading</Link>.
                 </p>
               </div>
             </div>
