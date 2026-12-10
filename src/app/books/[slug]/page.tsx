@@ -54,6 +54,7 @@ export default async function BookPage({ params }: PageProps<"/books/[slug]">) {
 
       <nav aria-label="On this page" className="mt-6 flex flex-wrap gap-x-5 gap-y-2 text-sm">
         {shown.map((s) => <a key={s.id} className="link" href={`#${s.id}`}>{s.title.replace("?", "")}</a>)}
+        <Link className="link font-semibold" href={`/books/${b.slug}/analysis`}>In-depth analysis</Link>
         {more.length > 0 && <a className="link" href="#more">More about this book</a>}
         <a className="link" href="#copy">Get a copy</a>
         <a className="link" href="#about">About this page</a>
@@ -62,6 +63,11 @@ export default async function BookPage({ params }: PageProps<"/books/[slug]">) {
       {shown.map((s) => (
         <Section key={s.id} id={s.id} title={s.title} intro={s.intro}>
           <ModuleRun slots={s.featured} ctx={ctx} />
+          {s.id === "inside" && (
+            <p className="mt-8">
+              <Link href={`/books/${b.slug}/analysis`} className="btn-secondary">See the in-depth analysis</Link>
+            </p>
+          )}
         </Section>
       ))}
 
