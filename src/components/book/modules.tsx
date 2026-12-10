@@ -508,7 +508,7 @@ export function MoodArcModule({ ctx, open = false }: ModuleProps & { open?: bool
     <details className="card p-5" open={open}>
       <summary className="cursor-pointer font-semibold">The mood of the story, first page to last (spoilers)</summary>
       <div className="mt-4">
-        <MoodArc points={arc.points} marks={arc.chapter_marks} />
+        <MoodArc points={arc.points} marks={arc.chapter_marks} byPage={ctx.analysis?.method === "word-counts"} />
       </div>
     </details>
   );
@@ -525,7 +525,7 @@ export function CastModule({ ctx }: ModuleProps) {
     <div>
       <Heading>Who&rsquo;s who</Heading>
       <div className="mt-4 grid gap-8 lg:grid-cols-[3fr_2fr]">
-        <CastNetwork nodes={cast.nodes} edges={cast.edges} />
+        <CastNetwork nodes={cast.nodes} edges={cast.edges} unit={cast.slices ? "pages" : "paragraphs"} />
         <table className="w-full self-start text-sm">
           <caption className="sr-only">Characters by how often they are named</caption>
           <thead>

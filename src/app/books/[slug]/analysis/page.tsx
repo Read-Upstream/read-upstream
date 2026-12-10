@@ -135,7 +135,7 @@ export default async function AnalysisPage({ params }: PageProps<"/books/[slug]/
 
           {an.arc && (
             <Section id="mood" title="The mood of the story" intro="Spoilers: the emotional shape of the book from first page to last. Up is warmer, down is darker, compared with the book’s own average.">
-              <MoodArc points={an.arc.points} marks={an.arc.chapter_marks} />
+              <MoodArc points={an.arc.points} marks={an.arc.chapter_marks} byPage={!full} />
             </Section>
           )}
 

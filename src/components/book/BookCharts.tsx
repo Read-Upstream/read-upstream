@@ -46,7 +46,7 @@ export function ConsensusChart({ histogram, mine }: { histogram: number[]; mine:
 }
 
 /** The story's mood from first page to last: smoothed sentence sentiment, z-scored. */
-export function MoodArc({ points, marks }: { points: number[]; marks: number[] }) {
+export function MoodArc({ points, marks, byPage = false }: { points: number[]; marks: number[]; byPage?: boolean }) {
   const W = 720;
   const H = 180;
   const pad = 8;
@@ -70,7 +70,9 @@ export function MoodArc({ points, marks }: { points: number[]; marks: number[] }
         <text x={W} y={H + 16} textAnchor="end" fontSize="12" fill="var(--fg-muted)">Last page</text>
       </svg>
       <figcaption className="mt-1 text-xs text-fg-muted">
-        Each sentence scored for positive or negative words (VADER), averaged across 100 equal slices of the book and smoothed. Thin lines are chapter breaks.
+        {byPage
+          ? "Each page scored for positive or negative words (VADER), averaged across 100 equal slices of the book and smoothed."
+          : "Each sentence scored for positive or negative words (VADER), averaged across 100 equal slices of the book and smoothed. Thin lines are chapter breaks."}
       </figcaption>
     </figure>
   );
@@ -80,7 +82,7 @@ type CastNode = { id: string; mentions: number; first_chapter: number | null };
 type CastEdge = { a: string; b: string; w: number };
 
 /** Who appears with whom: characters on a circle, sized by mentions, linked when named in the same paragraph. */
-export function CastNetwork({ nodes, edges, max = 14 }: { nodes: CastNode[]; edges: CastEdge[]; max?: number }) {
+export function CastNetwork({ nodes, edges, max = 14, unit = "paragraphs" }: { nodes: CastNode[]; edges: CastEdge[]; max?: number; unit?: string }) {
   const shown = nodes.slice(0, max);
   const ids = new Set(shown.map((n) => n.id));
   const inShown = edges.filter((e) => ids.has(e.a) && ids.has(e.b));
@@ -144,7 +146,7 @@ export function CastNetwork({ nodes, edges, max = 14 }: { nodes: CastNode[]; edg
         })}
       </svg>
       <figcaption className="text-xs text-fg-muted">
-        Circle size: how often each character is named. Line weight: how many paragraphs name both. Hover for counts.
+        Circle size: how often each character is named. Line weight: how many {unit} name both. Hover for counts.
       </figcaption>
     </figure>
   );
