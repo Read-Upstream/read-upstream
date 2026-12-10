@@ -82,3 +82,8 @@ Newest first. One line per change that visitors can see, plus setup milestones.
 - New homepage section 1, "Tried and true solutions and tools": the map with book clubs and upcoming read-a-thons. Book lists is now 2, and the rest move down one.
 - "See a real one" is now "See real ones" and goes to /clubs.
 - /read-a-thons "Free tools" uses the same top-three-plus-other-features list as the homepage book club section, with new wall chart and clock icons.
+
+## 2026-12-10 Homepage polish: club column, legend, drifting book rows, section order
+- Section 1: "Start a book club" and "Already in a book club?" sit inside the 2/3 club column. "Plan a read-a-thon" is a small outline button like "Sign up". The map legend shows a book club pin, then the read-a-thon dot.
+- BookCarousel takes `drift`: a slow rightward scroll (18px/s) that stops on hover, focus, touch, wheel or the arrow buttons, and never runs with reduced motion. The three section 2 rows use it, and every book links to its /books page (club-added books included).
+- "A page for your book club" is now section 3 and "A format that works" is 4.
