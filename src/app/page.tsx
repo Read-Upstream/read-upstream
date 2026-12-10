@@ -90,8 +90,8 @@ const REFLECT: Callout[] = [
 const WHY_CLUB: [typeof IconMonthly, string][] = [
   [IconMonthly, "One routine time"],
   [IconFriends, "Friends who hold you to it"],
-  [IconGrowth, "Tremendous personal growth over time"],
-  [IconExample, "Greater positive influence on your kids"],
+  [IconGrowth, "Become a more interesting person"],
+  [IconExample, "Positive influence on your kids"],
 ];
 
 function Tool({ n, icon, title, lead, children }: { n: number; icon: ReactNode; title: string; lead: string; children: ReactNode }) {
