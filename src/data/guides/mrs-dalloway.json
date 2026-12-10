@@ -1,0 +1,89 @@
+{
+ "slug": "mrs-dalloway",
+ "version": "0.1.0",
+ "updated": "2026-12-10",
+ "summary": "On a June day in London after the First World War, Clarissa Dalloway, a politician's wife, buys flowers and prepares for a party she is giving that evening. Her thoughts drift to her youth and the man she didn't marry, Peter Walsh, who has just returned from India. Across the city, Septimus Warren Smith, a shell-shocked veteran, is moving toward a crisis.",
+ "whyNow": "It is the most approachable of Woolf's great novels, a single day told from inside many minds, and it is about how ordinary life and private despair sit side by side. It is short and beautiful, and it rewards a slow read.",
+ "setting": {
+  "place": "Westminster, London",
+  "time": "One day in June 1923"
+ },
+ "themes": [
+  "Time and memory",
+  "Mental illness",
+  "War and trauma",
+  "Choices and regret",
+  "Life and death",
+  "Social class"
+ ],
+ "kids": {
+  "ages": "Alone from 16",
+  "short": "16 and up",
+  "mode": "For adults and older teens.",
+  "notes": [
+   "A character dies by suicide.",
+   "The cruelty of doctors toward a man with shell shock."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "Did you settle into the drifting style, or fight it?",
+    "Who was your favorite mind to be inside?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "Clarissa and Septimus never meet. Why put their stories in the same book?",
+    "Did Clarissa make the right choice in marrying Richard rather than Peter?",
+    "What do the chimes of Big Ben do for the novel?",
+    "Why does Clarissa's party matter, to her and to the book?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "Which path not taken do you think about?",
+    "How do you show others you're fine when you aren't?",
+    "What does a single day of your life hold?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Did you want to read more Woolf afterward?"
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "Mrs Dalloway (editions)",
+   "url": "https://openlibrary.org/works/OL39349W",
+   "by": "Open Library"
+  },
+  {
+   "label": "Mrs Dalloway (facts)",
+   "url": "https://www.wikidata.org/wiki/Q752584",
+   "by": "Wikidata"
+  }
+ ],
+ "sources": [
+  {
+   "label": "Mrs. Dalloway, ebook #71865",
+   "url": "https://www.gutenberg.org/ebooks/71865",
+   "by": "Project Gutenberg"
+  }
+ ],
+ "credits": [
+  "Drafted with AI for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-10",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}

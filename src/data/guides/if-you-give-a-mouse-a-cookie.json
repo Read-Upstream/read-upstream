@@ -1,0 +1,80 @@
+{
+ "slug": "if-you-give-a-mouse-a-cookie",
+ "version": "0.1.0",
+ "updated": "2026-12-10",
+ "summary": "If you give a mouse a cookie, he'll want a glass of milk. Then a straw, a napkin, a mirror, scissors to trim his hair, a broom to sweep up, and a nap, and on and on, until he is thirsty again and wants a cookie to go with it.",
+ "whyNow": "It is a perfect circular story for small children, who love predicting what comes next, and it is very funny for any parent who has been run ragged by a small, polite, endlessly demanding person.",
+ "setting": {
+  "place": "A boy's house",
+  "time": "One busy afternoon"
+ },
+ "themes": [
+  "Cause and effect",
+  "Imagination",
+  "Hospitality",
+  "Childhood energy"
+ ],
+ "kids": {
+  "ages": "Read aloud from 2",
+  "short": "2 and up",
+  "mode": "A read-aloud; let children guess what the mouse wants next.",
+  "notes": [
+   "Nothing to worry about."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "Did your kids guess what came next?",
+    "Which of the mouse's requests made you laugh?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "Why do children love circular stories?",
+    "Who is the mouse really like?",
+    "The boy is exhausted at the end. Is this a book for kids or for parents?",
+    "What does the book teach about one thing leading to another?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "What's your household's version of 'give a mouse a cookie'?",
+    "How do you keep up with a child's chain of wants?",
+    "What would your kids' 'If you give a...' book be?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "What should we make up next: if you give a ... a ...?"
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "If You Give a Mouse a Cookie (editions)",
+   "url": "https://openlibrary.org/works/OL61432W",
+   "by": "Open Library"
+  },
+  {
+   "label": "If You Give a Mouse a Cookie (facts)",
+   "url": "https://www.wikidata.org/wiki/Q16996587",
+   "by": "Wikidata"
+  }
+ ],
+ "sources": [],
+ "credits": [
+  "Drafted with AI for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-10",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}

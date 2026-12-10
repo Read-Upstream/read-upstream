@@ -1,0 +1,88 @@
+{
+ "slug": "lolita",
+ "version": "0.1.0",
+ "updated": "2026-12-10",
+ "summary": "Humbert Humbert, a European scholar in America, narrates his obsession with twelve-year-old Dolores Haze, whom he calls Lolita. He marries her mother to stay near her, and after the mother's death takes the girl on a long road trip across the United States, abusing her while trying to charm the reader into sympathy.",
+ "whyNow": "It is one of the most brilliantly written and most disturbing novels of the twentieth century. Its real subject is how a gifted, self-justifying voice can disguise abuse, and reading it now, with clearer eyes about who the victim is, makes for an unusually serious discussion.",
+ "setting": {
+  "place": "New England, a road trip across the United States, and Beardsley College town",
+  "time": "1947 to 1952"
+ },
+ "themes": [
+  "Abuse and power",
+  "Unreliable narration",
+  "Beauty and language",
+  "America",
+  "Memory and guilt"
+ ],
+ "kids": {
+  "ages": "Adults only",
+  "short": "Adults",
+  "mode": "For adults; not a book for teens or a family club.",
+  "notes": [
+   "The narrator sexually abuses a child throughout the novel, though without explicit description.",
+   "A murder."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "How did it feel to be inside Humbert's head?",
+    "Did the beauty of the writing make the book harder or easier to read?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "Humbert asks us to see him as a lover. Where does the novel let us see through him?",
+    "Who is Dolores when Humbert isn't describing her? What glimpses do we get?",
+    "Is it possible to admire a book's style and be repelled by its narrator? Should we?",
+    "What does the road trip show about postwar America?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "How do you recognize a charming person who is not to be trusted?",
+    "How has the popular image of 'Lolita' distorted what the book is about?",
+    "What do we owe to children whose stories are told by others?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Should this book be on a club's list, and why?"
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "Lolita (editions)",
+   "url": "https://openlibrary.org/works/OL626989W",
+   "by": "Open Library"
+  },
+  {
+   "label": "Lolita (facts)",
+   "url": "https://www.wikidata.org/wiki/Q127149",
+   "by": "Wikidata"
+  }
+ ],
+ "sources": [
+  {
+   "label": "Lolita : a screenplay /",
+   "url": "https://babel.hathitrust.org/cgi/pt?id=mdp.39015027241655",
+   "by": "HathiTrust"
+  }
+ ],
+ "credits": [
+  "Drafted with AI for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-10",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}

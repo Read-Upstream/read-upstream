@@ -1,0 +1,89 @@
+{
+ "slug": "hamlet",
+ "version": "0.1.0",
+ "updated": "2026-12-10",
+ "summary": "Prince Hamlet of Denmark is visited by the ghost of his father, who says he was murdered by his brother Claudius, now king and married to Hamlet's mother. Hamlet pretends to be mad while he tests the story and hesitates over revenge, and his delay costs the lives of almost everyone around him.",
+ "whyNow": "It is the most famous play in the world and the one that most seems to have a mind behind it. Reading it aloud together, or reading it alongside a filmed production, makes it a lively club meeting.",
+ "setting": {
+  "place": "Elsinore Castle, Denmark",
+  "time": "An unspecified past"
+ },
+ "themes": [
+  "Revenge",
+  "Madness",
+  "Death",
+  "Indecision",
+  "Corruption",
+  "Family"
+ ],
+ "kids": {
+  "ages": "Alone from 14",
+  "short": "14 and up",
+  "mode": "Read it aloud together or watch a production after reading.",
+  "notes": [
+   "Many deaths, including a drowning and a poisoning.",
+   "Hamlet considers suicide."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "Did you read it, watch it, or both?",
+    "Which line did you recognize before you knew it was from Hamlet?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "Why does Hamlet delay?",
+    "Is Hamlet ever truly mad?",
+    "How does the play treat Ophelia, and how should we?",
+    "'To be or not to be' is about more than suicide. What is Hamlet weighing?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "When have you known what to do and not done it?",
+    "What do you owe a dead parent's wishes?",
+    "How did your family handle grief?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Which character would you cast yourself as?"
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "Hamlet (editions)",
+   "url": "https://openlibrary.org/works/OL21112707W",
+   "by": "Open Library"
+  },
+  {
+   "label": "Hamlet (facts)",
+   "url": "https://www.wikidata.org/wiki/Q41567",
+   "by": "Wikidata"
+  }
+ ],
+ "sources": [
+  {
+   "label": "Hamlet, ebook #1122",
+   "url": "https://www.gutenberg.org/ebooks/1122",
+   "by": "Project Gutenberg"
+  }
+ ],
+ "credits": [
+  "Drafted with AI for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-10",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}

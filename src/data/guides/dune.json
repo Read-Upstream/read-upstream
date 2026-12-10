@@ -1,0 +1,93 @@
+{
+ "slug": "dune",
+ "version": "0.1.0",
+ "updated": "2026-12-10",
+ "summary": "On the desert planet Arrakis, the only source of the spice that makes space travel possible, the young nobleman Paul Atreides sees his family betrayed by the rival House Harkonnen. Fleeing into the deep desert with his mother, he joins the Fremen, the planet's people, and rises as a prophesied leader, while foreseeing a holy war in his name.",
+ "whyNow": "It is the best-selling science fiction novel of all time and a cornerstone of modern fantasy and film, but it is also a warning about charismatic leaders, empire and oil-like resources. It holds up as an adventure and as a book of ideas.",
+ "setting": {
+  "place": "The planets Caladan and Arrakis",
+  "time": "About 20,000 years in the future"
+ },
+ "themes": [
+  "Power and politics",
+  "Ecology",
+  "Religion and prophecy",
+  "Colonialism",
+  "Coming of age",
+  "Destiny"
+ ],
+ "kids": {
+  "ages": "Alone from 13",
+  "short": "13 and up",
+  "mode": "Great for a parent and teen to read separately and discuss.",
+  "notes": [
+   "Battle violence, assassinations and a duel to the death.",
+   "A cruel villain whose depravity is implied."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "Did the glossary and the invented words pull you in or slow you down?",
+    "Had you seen a film first? How did the book compare?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "Paul becomes a messiah but fears what that will unleash. Is he a hero?",
+    "Herbert said he wanted to warn against trusting charismatic leaders. Does the book do that?",
+    "What does the spice stand for in our world?",
+    "How does the desert shape Fremen culture, and what do outsiders miss about it?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "Who did you look up to as a teen without questioning?",
+    "What does the 'litany against fear' mean to you?",
+    "What resource does our world depend on as much as the Imperium needs spice?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Would you read the sequels?"
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "Dune (editions)",
+   "url": "https://openlibrary.org/works/OL893415W",
+   "by": "Open Library"
+  },
+  {
+   "label": "Dune (facts)",
+   "url": "https://www.wikidata.org/wiki/Q190192",
+   "by": "Wikidata"
+  }
+ ],
+ "sources": [
+  {
+   "label": "Dune /",
+   "url": "https://babel.hathitrust.org/cgi/pt?id=mdp.49015003071447",
+   "by": "HathiTrust"
+  }
+ ],
+ "credits": [
+  "Drafted with AI for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-10",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ],
+ "awards": [
+  "Nebula Award for Best Novel, 1965",
+  "Hugo Award for Best Novel, 1966 (shared)"
+ ]
+}

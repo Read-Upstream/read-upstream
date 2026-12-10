@@ -1,0 +1,88 @@
+{
+ "slug": "the-pillars-of-the-earth",
+ "version": "0.1.0",
+ "updated": "2026-12-10",
+ "summary": "In twelfth-century England, during the civil war between King Stephen and Empress Maud, the stonemason Tom Builder dreams of building a cathedral. With the shrewd Prior Philip of Kingsbridge, the young builder Jack, and the brave Aliena, he spends decades fighting famine, fire, war and the ambitions of the brutal nobleman William Hamleigh to raise it.",
+ "whyNow": "It is a vast, page-turning historical saga that has hooked millions of readers on cathedrals and medieval life. It is great for clubs that like a long, immersive read with heroes and villains.",
+ "setting": {
+  "place": "Kingsbridge, a fictional English town, and Shiring, Winchester, Lincoln and Spain",
+  "time": "1123 to 1174"
+ },
+ "themes": [
+  "Ambition and craft",
+  "Faith and the Church",
+  "Power and cruelty",
+  "Perseverance",
+  "Love"
+ ],
+ "kids": {
+  "ages": "Alone from 17",
+  "short": "17 and up",
+  "mode": "For adults; a club might spend two or three meetings.",
+  "notes": [
+   "Graphic violence, including rape and torture.",
+   "Explicit sex."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "Did the length fly by or drag?",
+    "Who was your favorite character?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "Why does building a cathedral matter so much to these characters?",
+    "Prior Philip is good but compromises. Where did you agree or disagree with him?",
+    "Is William Hamleigh too evil to be believable?",
+    "What did you learn about how medieval buildings were made?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "What would you spend your life building?",
+    "When has a long project taught you patience?",
+    "How do you face enemies who just won't go away?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Would you read the sequel, World Without End?"
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "The Pillars of the Earth (editions)",
+   "url": "https://openlibrary.org/works/OL1914022W",
+   "by": "Open Library"
+  },
+  {
+   "label": "The Pillars of the Earth (facts)",
+   "url": "https://www.wikidata.org/wiki/Q1163227",
+   "by": "Wikidata"
+  }
+ ],
+ "sources": [
+  {
+   "label": "The pillars of the earth /",
+   "url": "https://babel.hathitrust.org/cgi/pt?id=pst.000051406523",
+   "by": "HathiTrust"
+  }
+ ],
+ "credits": [
+  "Drafted with AI for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-10",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}
