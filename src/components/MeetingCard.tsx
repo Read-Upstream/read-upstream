@@ -2,6 +2,7 @@ import { Cover } from "./Cover";
 import { Stars } from "./Stars";
 import { meetingDateLabel } from "@/lib/history";
 import type { Meeting } from "@/lib/types";
+import { isUndated } from "@/lib/dates";
 
 export function ResultsLine({ m }: { m: Meeting }) {
   const r = m.results;
@@ -73,7 +74,7 @@ export function MeetingHeader({ m, time, big = false }: { m: Meeting; time?: str
         <p className="eyebrow">
           No. {m.number}
           {meetingDateLabel(m) ? ` · ${meetingDateLabel(m)}` : ""}
-          {time && m.date_precision === "day" ? `, ${time}` : ""}
+          {time && m.date_precision === "day" && !isUndated(m.date) ? `, ${time}` : ""}
         </p>
         <h3 className={`${big ? "text-heading" : "text-subheading"} mt-1 leading-snug`}>
           {m.book_title ? <em className="not-italic">{m.book_title}</em> : "Book to be chosen"}

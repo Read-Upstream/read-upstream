@@ -4,7 +4,7 @@ import { chapterPrivate, getChapter } from "@/lib/db";
 import { currentPerson, membersOf, openProposals, roleIn } from "@/lib/members";
 import { isKidsClub } from "@/lib/clubs";
 import { MemberArea } from "./MemberArea";
-import { todayISO } from "@/lib/dates";
+import { isUndated, todayISO } from "@/lib/dates";
 import { MeetingHeader, MeetingRecord } from "@/components/MeetingCard";
 import { RecordOpener } from "./RecordOpener";
 import { Cover } from "@/components/Cover";
@@ -43,6 +43,7 @@ export default async function ChapterPage({ params, searchParams }: PageProps<"/
             count: members.length,
             inviteCode: canInvite ? priv?.inviteCode ?? null : null,
             voting: priv?.bookPicking === "vote",
+            together: priv?.bookPicking === "group",
             picks,
             cap: priv?.proposalCap ?? null,
           };
@@ -120,10 +121,12 @@ export default async function ChapterPage({ params, searchParams }: PageProps<"/
             <Link href={`/c/${c.slug}/m/${next.number}`} className={member ? "btn-primary" : "btn-secondary"}>
               {member ? "RSVP and questions" : "Meeting details"}
             </Link>
-            <a href={`/c/${c.slug}/m/${next.number}/calendar`} className="btn-secondary gap-2">
-              <CalendarIcon size={20} />
-              Add to calendar
-            </a>
+            {!isUndated(next.date) && (
+              <a href={`/c/${c.slug}/m/${next.number}/calendar`} className="btn-secondary gap-2">
+                <CalendarIcon size={20} />
+                Add to calendar
+              </a>
+            )}
             <CopyShare
               url={`${SITE.url}/c/${c.slug}`}
               title={c.name}
@@ -195,6 +198,7 @@ export default async function ChapterPage({ params, searchParams }: PageProps<"/
           memberCount={member.count}
           joined={joined === "1"}
           voting={member.voting}
+          together={member.together}
           picks={member.picks}
           cap={member.cap}
         />

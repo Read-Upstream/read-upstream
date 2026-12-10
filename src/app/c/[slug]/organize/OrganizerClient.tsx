@@ -31,7 +31,7 @@ import {
   isKidsClub,
   parseTime,
 } from "@/lib/clubs";
-import { addDays, formatDate, todayISO } from "@/lib/dates";
+import { addDays, formatDate, isUndated, todayISO } from "@/lib/dates";
 import { meetingDateLabel, parseHistory, placeDates } from "@/lib/history";
 import { organizerUrl, rememberKey } from "@/lib/organizer-key";
 import { SITE } from "@/lib/site";
@@ -487,7 +487,7 @@ function OrganizerLinkCard({ auth, view }: { auth: Auth; view: OrganizerView }) 
 function inviteText(view: OrganizerView, url: string) {
   const c = view.chapter;
   const next = c.meetings.find((m) => m.date >= todayISO());
-  const when = next ? ` Next up: ${next.book_title ? `${next.book_title}, ` : ""}${formatDate(next.date)}${c.meeting_time ? ` at ${c.meeting_time}` : ""}.` : "";
+  const when = next ? ` Next up: ${next.book_title ? `${next.book_title}, ` : ""}${isUndated(next.date) ? "date to be decided" : `${formatDate(next.date)}${c.meeting_time ? ` at ${c.meeting_time}` : ""}`}.` : "";
   return `Join our book club, ${c.name}.${when} Everything's here: ${url}`;
 }
 
@@ -647,6 +647,7 @@ function Meetings({ auth, view, setView }: { auth: Auth; view: OrganizerView; se
   const weeks = FREQUENCIES.find((f) => f.id === sched.freq)?.weeks ?? 4;
   const newNumber = (last?.number ?? 0) + 1;
   const newDate = last && last.date >= todayISO() ? addDays(last.date, weeks * 7) : nextOn(sched.weekday, 14);
+  const lastUndated = isUndated(last?.date);
 
   return (
     <section className="mt-10" aria-labelledby="meetings">
@@ -664,6 +665,7 @@ function Meetings({ auth, view, setView }: { auth: Auth; view: OrganizerView; se
                 setView={setView}
                 number={m.number}
                 date={m.date}
+                canWait={m.number === last?.number}
                 book={m.book_title ? { title: m.book_title, author: m.book_author ?? "" } : null}
                 canDelete={m.number === last?.number && m.date >= todayISO() && !m.notes && !m.results.members_rated}
                 onClose={() => setEditing(null)}
@@ -696,12 +698,15 @@ function Meetings({ auth, view, setView }: { auth: Auth; view: OrganizerView; se
             setView={setView}
             number={newNumber}
             date={newDate}
+            canWait
             book={null}
             canDelete={false}
             onClose={() => setEditing(null)}
             isNew
           />
         </div>
+      ) : lastUndated ? (
+        <p className="mt-3 text-sm text-fg-muted">Set a date for No. {last.number} before adding No. {newNumber}.</p>
       ) : (
         <button type="button" onClick={() => setEditing(newNumber)} className="btn-secondary mt-3">
           Add meeting No. {newNumber}
@@ -719,6 +724,7 @@ function MeetingEditor({
   date: date0,
   book: book0,
   canDelete,
+  canWait = false,
   onClose,
   isNew = false,
 }: {
@@ -729,10 +735,13 @@ function MeetingEditor({
   date: string;
   book: PickedBook | null;
   canDelete: boolean;
+  /** The last meeting can wait for a date, for clubs that pick it at the meeting before. */
+  canWait?: boolean;
   onClose: () => void;
   isNew?: boolean;
 }) {
-  const [date, setDate] = useState(date0);
+  const [date, setDate] = useState(isUndated(date0) ? "" : date0);
+  const [later, setLater] = useState(isUndated(date0));
   const [book, setBook] = useState<PickedBook | null>(book0);
   const act = useAction(auth, setView);
   return (
@@ -740,7 +749,13 @@ function MeetingEditor({
       <p className="font-semibold">{isNew ? `New meeting, No. ${number}` : `No. ${number}`}</p>
       <div>
         <label htmlFor={`d${number}`} className="label">Date</label>
-        <input id={`d${number}`} type="date" value={date} onChange={(e) => setDate(e.target.value)} className="field sm:max-w-xs" />
+        {!later && <input id={`d${number}`} type="date" value={date} onChange={(e) => setDate(e.target.value)} className="field sm:max-w-xs" />}
+        {canWait && (
+          <label className="mt-2 flex cursor-pointer items-start gap-3">
+            <input type="checkbox" checked={later} onChange={(e) => setLater(e.target.checked)} className="check mt-1" />
+            <span>We&rsquo;ll decide the date together at the meeting before</span>
+          </label>
+        )}
       </div>
       <div>
         <p className="label">Book</p>
@@ -753,7 +768,7 @@ function MeetingEditor({
           disabled={act.pending}
           className="btn-primary"
           onClick={() =>
-            act.run(() => saveMeetingAction(auth, { number, date, title: book?.title ?? "", author: book?.author ?? "" }), onClose)
+            act.run(() => saveMeetingAction(auth, { number, date: later ? "" : date, title: book?.title ?? "", author: book?.author ?? "" }), onClose)
           }
         >
           {act.pending ? "Saving…" : "Save"}
@@ -993,6 +1008,7 @@ function Members({ auth, view, setView }: { auth: Auth; view: OrganizerView; set
             {([
               ["organizer", "Organizer picks"],
               ["vote", "Members vote, organizer confirms"],
+              ["group", "We discuss and decide as a group"],
             ] as const).map(([v, l]) => (
               <label
                 key={v}
@@ -1020,13 +1036,13 @@ function Members({ auth, view, setView }: { auth: Auth; view: OrganizerView; set
           >
             <option value="none">No limit</option>
             {[1, 2, 3, 5, 10].map((n) => (
-              <option key={n} value={n}>Up to {n}</option>
+              <option key={n} value={n}>{n === 1 ? "One only" : `Up to ${n}`}</option>
             ))}
           </select>
         </div>
         <p className="mt-1 text-sm text-fg-muted">
           {openMeeting
-            ? `“Make it the next book” sets the book for No. ${openMeeting.number} on ${formatDate(openMeeting.date)}.`
+            ? `“Make it the next book” sets the book for No. ${openMeeting.number}${isUndated(openMeeting.date) ? " (date to be decided)" : ` on ${formatDate(openMeeting.date)}`}.`
             : "Every meeting on the list has a book, so “Make it the next book” adds a new meeting."}
         </p>
         <div className="mt-4">
@@ -1046,6 +1062,9 @@ function Members({ auth, view, setView }: { auth: Auth; view: OrganizerView; set
                   />
                   <button type="button" disabled={act.pending} onClick={() => act.run(() => pickProposal(auth, p.id, date), () => setPicking(null))} className="btn-primary min-h-10 px-3 text-sm">
                     Add meeting
+                  </button>
+                  <button type="button" disabled={act.pending} onClick={() => act.run(() => pickProposal(auth, p.id, ""), () => setPicking(null))} className="btn-secondary min-h-10 px-3 text-sm">
+                    No date yet
                   </button>
                   <button type="button" onClick={() => setPicking(null)} className="link text-sm">Cancel</button>
                 </span>
