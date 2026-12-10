@@ -8,7 +8,8 @@ How a cover is chosen (Jordan, 10 Dec: "prioritize the most recent book edition 
   1. Gather dated candidates from the two big catalogs:
        Open Library: every edition of the work that has a cover (English or unmarked),
        Google Books: title + author matches with a cover (English).
-     The NEWEST edition wins, whichever source it comes from. Study guides, summaries and the like are skipped.
+     The NEWEST edition wins, whichever source it comes from. Study guides, summaries, commentaries and the like
+     are skipped, and so are print-on-demand reprints (plain stock covers), which would otherwise always be newest.
   2. Only if neither has a cover, fall through, first hit wins:
        Internet Archive (a scanned copy), Wikidata (a picture of the work or an edition, from Wikimedia Commons),
        Library of Congress (a digitized copy), then a theme picture from Commons for books given a theme in
@@ -64,13 +65,23 @@ REMAINING = Path(os.environ.get("RUNNER_TEMP", "/tmp")) / "covers-remaining"  # 
 TRIED = ROOT / "data" / "covers" / "tried.json"  # key -> date of the last search that found nothing
 UA = "ReadUpstream-covers/1.0 (https://readupstream.org; open source book club tools)"
 GKEY = os.environ.get("GOOGLE_BOOKS_API_KEY", "").strip()
+RULES = 2  # bump when the choosing rules change: every book is looked at again on the next run
 REFRESH_DAYS = 180
 RETRY_DAYS = 30
 THIS_YEAR = dt.date.today().year
 OK_LICENCE = re.compile(r"^(public domain|pd|cc0|cc[- ]by(-sa)?( \d\.\d)?|cc by(-sa)? \d\.\d)", re.I)
 NOT_THE_BOOK = re.compile(r"\b(study guide|summary|sparknotes|cliffs ?notes|coles notes|york notes|analysis of|workbook|"
                           r"coloring|colouring|teacher|lesson plan|quiz|trivia|companion to|unofficial|insights|"
-                          r"by instaread|key takeaways|bookrags|novel units|literature guide)\b", re.I)
+                          r"by instaread|key takeaways|bookrags|novel units|literature guide|commentary|introduction|"
+                          r"reader's guide|handbook)\b", re.I)
+# Print-on-demand reprint houses: their "new" editions of old books have plain stock covers (a title on a
+# coloured board), so they never count as the newest edition.
+REPRINT_HOUSE = re.compile(r"(legare street|creative media partners|franklin classics|wentworth|hansebooks|andesite|"
+                           r"palala|forgotten books|kessinger|bibliolife|biblio ?bazaar|nabu|arkose|sagwan|scholar'?s choice|"
+                           r"fb ?& ?c|gale ecco|trieste|independently published|createspace|lulu|blurb|alpha editions|"
+                           r"outlook verlag|literary licensing|hard ?press|general books|read books|pinnacle press|"
+                           r"wallachia|bibliotech|ulan press|leopold classic|book on demand|books on demand|"
+                           r"generic|dalcassian|myers press|athena press|repressed publishing|hutchinson's? classics)", re.I)
 
 COUNTS: dict[str, int] = {}
 GOOGLE = {"on": True, "fails": 0}
@@ -96,7 +107,8 @@ def surname(a: str) -> str:
 
 def title_ok(want: str, got: str) -> bool:
     """The first two words of the title (after an article) match, and it isn't a study guide."""
-    if NOT_THE_BOOK.search(got or ""):
+    bad = NOT_THE_BOOK.search(got or "")
+    if bad and bad.group(0).lower() not in (want or "").lower():
         return False
     strip = lambda s: re.sub(r"^(the|a|an) ", "", norm(short_title(s)))
     w, g = strip(want).split()[:2], strip(got).split()[:2]
@@ -193,7 +205,9 @@ def open_library(c: dict) -> list[dict]:
         for e in entries:
             covers = [x for x in e.get("covers") or [] if isinstance(x, int) and x > 0]
             langs = [x.get("key", "") for x in e.get("languages") or []]
-            if not covers or (langs and "/languages/eng" not in langs) or NOT_THE_BOOK.search(e.get("title", "")):
+            if not covers or (langs and "/languages/eng" not in langs) or not title_ok(c["q"], e.get("title", "") or c["q"]):
+                continue
+            if REPRINT_HOUSE.search(" ".join(e.get("publishers") or [])):
                 continue
             out.append({"u": ol_url(covers[0]), "s": "Open Library", "y": year_of(e.get("publish_date")),
                         "p": f"https://openlibrary.org{e.get('key', '')}"})
@@ -209,7 +223,7 @@ def google_books(c: dict) -> list[dict]:
         raise RuntimeError("google off")
     q = f'intitle:"{short_title(c["q"])}"' + (f" inauthor:{surname(c['a'])}" if surname(c["a"]) else "")
     params = {"q": q, "maxResults": 20, "printType": "books", "langRestrict": "en", "orderBy": "newest",
-              "fields": "items(id,volumeInfo(title,authors,publishedDate,imageLinks))"}
+              "fields": "items(id,volumeInfo(title,authors,publisher,publishedDate,imageLinks))"}
     if GKEY:
         params["key"] = GKEY
     try:
@@ -226,6 +240,8 @@ def google_books(c: dict) -> list[dict]:
     out = []
     for it in (res or {}).get("items", []):
         v = it.get("volumeInfo", {})
+        if REPRINT_HOUSE.search(v.get("publisher") or ""):
+            continue
         if (v.get("imageLinks") or {}).get("thumbnail") and title_ok(c["q"], v.get("title", "")) and author_ok(c["a"], v.get("authors")):
             url = f"https://books.google.com/books/content?id={it['id']}&printsec=frontcover&img=1&zoom=1&source=gbs_api"
             out.append({"u": url, "s": "Google Books", "y": year_of(v.get("publishedDate")), "p": f"https://books.google.com/books?id={it['id']}"})
@@ -407,6 +423,8 @@ def due(c: dict, covers: dict, tried: dict, today: dt.date) -> bool:
     if c["url"] or c["none"]:
         return (got or {}).get("u") != c["url"]
     if got:
+        if got.get("v") != RULES:
+            return True
         if got.get("g") == 0 and got.get("at") != today.isoformat():
             return True  # Google Books was skipped on an earlier day: ask it now
         at = got.get("at")
@@ -425,7 +443,7 @@ def main(argv: list[str]) -> None:
     if only:
         todo = [c for c in allc if c["key"] in only]
     else:
-        fresh = lambda c: (covers.get(c["key"]) or {}).get("at") == today.isoformat() or tried.get(c["key"]) == today.isoformat()
+        fresh = lambda c: ((covers.get(c["key"]) or {}).get("at") == today.isoformat() and (covers.get(c["key"]) or {}).get("v") == RULES) or tried.get(c["key"]) == today.isoformat()
         todo = [c for c in allc if not fresh(c)] if every else [c for c in allc if due(c, covers, tried, today)]
     due_count = len(todo)
     limit = next((int(a.split("=")[1]) for a in argv if a.startswith("--limit=")), None)
@@ -435,8 +453,8 @@ def main(argv: list[str]) -> None:
         for i, (c, hit) in enumerate(zip(todo, pool.map(find, todo))):
             k = c["key"]
             if hit:
-                hit["at"] = today.isoformat()
-                covers[k] = {x: hit[x] for x in ("u", "s", "y", "r", "p", "cr", "g", "at") if hit.get(x) is not None}
+                hit["at"], hit["v"] = today.isoformat(), RULES
+                covers[k] = {x: hit[x] for x in ("u", "s", "y", "r", "p", "cr", "g", "at", "v") if hit.get(x) is not None}
                 tried.pop(k, None)
                 COUNTS[hit["s"]] = COUNTS.get(hit["s"], 0) + 1
                 print(f"  [{i + 1}/{len(todo)}] {k} {c['q'][:50]}: {hit['s']} {hit.get('y') or ''}", flush=True)
