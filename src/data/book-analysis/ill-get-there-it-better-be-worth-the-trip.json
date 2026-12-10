@@ -1,0 +1,766 @@
+{
+ "slug": "ill-get-there-it-better-be-worth-the-trip",
+ "source": {
+  "name": "HathiTrust",
+  "id": "mdp.39015000576002",
+  "title": "I'll get there, it better be worth the trip; a novel.",
+  "url": "https://babel.hathitrust.org/cgi/pt?id=mdp.39015000576002",
+  "edition": "1969"
+ },
+ "method": "word-counts",
+ "auto": true,
+ "role": "page",
+ "label": null,
+ "words": 51178,
+ "sentences": 4529,
+ "pages": 208,
+ "hours_silent": 3.4,
+ "hours_aloud": 5.7,
+ "difficulty": {
+  "fk_grade": 3.6,
+  "words_per_sentence": 11.3,
+  "median_sentence": null,
+  "long_sentence_share": null,
+  "syllables_per_word": 1.25
+ },
+ "dialogue_share": null,
+ "generated": "2026-12-10",
+ "vocabulary": {
+  "unique_words": 3604,
+  "ttr_1000": 0.344,
+  "rare_share": 0.0157,
+  "distinctive": [
+   {
+    "w": "doggie",
+    "n": 15
+   },
+   {
+    "w": "licks",
+    "n": 14
+   },
+   {
+    "w": "coyote",
+    "n": 18
+   },
+   {
+    "w": "barks",
+    "n": 8
+   },
+   {
+    "w": "yells",
+    "n": 19
+   },
+   {
+    "w": "leash",
+    "n": 17
+   },
+   {
+    "w": "jumps",
+    "n": 30
+   },
+   {
+    "w": "bends",
+    "n": 8
+   },
+   {
+    "w": "sweetheart",
+    "n": 16
+   },
+   {
+    "w": "supper",
+    "n": 15
+   },
+   {
+    "w": "barking",
+    "n": 8
+   },
+   {
+    "w": "marvelous",
+    "n": 8
+   },
+   {
+    "w": "kisses",
+    "n": 11
+   },
+   {
+    "w": "laughs",
+    "n": 23
+   },
+   {
+    "w": "sidewalk",
+    "n": 9
+   },
+   {
+    "w": "bastard",
+    "n": 14
+   },
+   {
+    "w": "asks",
+    "n": 48
+   },
+   {
+    "w": "darling",
+    "n": 19
+   },
+   {
+    "w": "stuffed",
+    "n": 13
+   },
+   {
+    "w": "yell",
+    "n": 9
+   },
+   {
+    "w": "lion",
+    "n": 22
+   },
+   {
+    "w": "toss",
+    "n": 9
+   },
+   {
+    "w": "tells",
+    "n": 65
+   },
+   {
+    "w": "father",
+    "n": 171
+   }
+  ],
+  "words_to_know": [
+   {
+    "w": "doggie",
+    "n": 15
+   },
+   {
+    "w": "licks",
+    "n": 14
+   },
+   {
+    "w": "barks",
+    "n": 8
+   },
+   {
+    "w": "sniffing",
+    "n": 6
+   },
+   {
+    "w": "doorbell",
+    "n": 6
+   },
+   {
+    "w": "dopey",
+    "n": 5
+   },
+   {
+    "w": "whine",
+    "n": 4
+   },
+   {
+    "w": "taxicab",
+    "n": 4
+   },
+   {
+    "w": "swallows",
+    "n": 4
+   },
+   {
+    "w": "squirts",
+    "n": 4
+   },
+   {
+    "w": "sniffs",
+    "n": 4
+   },
+   {
+    "w": "sloshed",
+    "n": 4
+   },
+   {
+    "w": "ordinarily",
+    "n": 4
+   },
+   {
+    "w": "nutty",
+    "n": 4
+   },
+   {
+    "w": "mutter",
+    "n": 4
+   },
+   {
+    "w": "licked",
+    "n": 4
+   },
+   {
+    "w": "anyplace",
+    "n": 4
+   },
+   {
+    "w": "wagging",
+    "n": 3
+   },
+   {
+    "w": "unfriendly",
+    "n": 3
+   },
+   {
+    "w": "stinging",
+    "n": 3
+   },
+   {
+    "w": "smelly",
+    "n": 3
+   },
+   {
+    "w": "shrugs",
+    "n": 3
+   },
+   {
+    "w": "pours",
+    "n": 3
+   },
+   {
+    "w": "plops",
+    "n": 3
+   },
+   {
+    "w": "paneling",
+    "n": 3
+   },
+   {
+    "w": "hippies",
+    "n": 3
+   },
+   {
+    "w": "growls",
+    "n": 3
+   },
+   {
+    "w": "enameled",
+    "n": 3
+   },
+   {
+    "w": "dolled",
+    "n": 3
+   },
+   {
+    "w": "delectable",
+    "n": 3
+   }
+  ]
+ },
+ "arc": {
+  "points": [
+   -0.725,
+   -0.717,
+   -0.73,
+   -0.697,
+   -0.592,
+   -0.401,
+   -0.315,
+   -0.229,
+   -0.179,
+   -0.099,
+   0.017,
+   0.153,
+   0.262,
+   0.306,
+   0.322,
+   0.411,
+   0.556,
+   0.696,
+   0.834,
+   0.948,
+   1.052,
+   1.172,
+   1.258,
+   1.335,
+   1.368,
+   1.355,
+   1.434,
+   1.517,
+   1.598,
+   1.664,
+   1.676,
+   1.722,
+   1.778,
+   1.807,
+   1.79,
+   1.663,
+   1.47,
+   1.278,
+   1.077,
+   0.861,
+   0.6,
+   0.319,
+   0.054,
+   -0.146,
+   -0.283,
+   -0.363,
+   -0.456,
+   -0.478,
+   -0.42,
+   -0.342,
+   -0.177,
+   0.039,
+   0.192,
+   0.297,
+   0.372,
+   0.428,
+   0.436,
+   0.427,
+   0.457,
+   0.38,
+   0.209,
+   0.091,
+   0.008,
+   -0.069,
+   -0.14,
+   -0.192,
+   -0.249,
+   -0.37,
+   -0.409,
+   -0.39,
+   -0.361,
+   -0.344,
+   -0.32,
+   -0.221,
+   -0.125,
+   -0.084,
+   0.012,
+   0.011,
+   0.037,
+   -0.043,
+   -0.18,
+   -0.362,
+   -0.626,
+   -0.951,
+   -1.249,
+   -1.584,
+   -1.852,
+   -2.203,
+   -2.391,
+   -2.404,
+   -2.354,
+   -2.2,
+   -1.98,
+   -1.726,
+   -1.439,
+   -1.146,
+   -0.888,
+   -0.657,
+   -0.525,
+   -0.365
+  ],
+  "chapter_marks": [],
+  "method": "VADER word sentiment on each page's word counts (no text), 100 equal slices, smoothed, z-scored"
+ },
+ "cast": {
+  "nodes": [
+   {
+    "id": "Fred",
+    "mentions": 523,
+    "first_chapter": 1,
+    "by_chapter": [
+     68,
+     49,
+     83,
+     14,
+     38,
+     76,
+     45,
+     46,
+     75,
+     29
+    ]
+   },
+   {
+    "id": "Altschuler",
+    "mentions": 305,
+    "first_chapter": 1,
+    "by_chapter": [
+     4,
+     0,
+     0,
+     23,
+     47,
+     48,
+     33,
+     56,
+     33,
+     61
+    ]
+   },
+   {
+    "id": "Davy",
+    "mentions": 100,
+    "first_chapter": 1,
+    "by_chapter": [
+     8,
+     1,
+     15,
+     11,
+     2,
+     14,
+     12,
+     9,
+     19,
+     9
+    ]
+   },
+   {
+    "id": "Stephanie",
+    "mentions": 87,
+    "first_chapter": 4,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     20,
+     1,
+     21,
+     12,
+     18,
+     2,
+     13
+    ]
+   },
+   {
+    "id": "York",
+    "mentions": 69,
+    "first_chapter": 1,
+    "by_chapter": [
+     8,
+     14,
+     7,
+     10,
+     4,
+     6,
+     4,
+     5,
+     6,
+     5
+    ]
+   },
+   {
+    "id": "Menlo",
+    "mentions": 42,
+    "first_chapter": 5,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     0,
+     18,
+     13,
+     0,
+     9,
+     0,
+     2
+    ]
+   },
+   {
+    "id": "Louise",
+    "mentions": 38,
+    "first_chapter": 1,
+    "by_chapter": [
+     7,
+     22,
+     8,
+     0,
+     0,
+     0,
+     1,
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "id": "Jess",
+    "mentions": 31,
+    "first_chapter": 1,
+    "by_chapter": [
+     10,
+     20,
+     0,
+     0,
+     0,
+     0,
+     0,
+     1,
+     0,
+     0
+    ]
+   },
+   {
+    "id": "Caesar",
+    "mentions": 29,
+    "first_chapter": 4,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     8,
+     8,
+     11,
+     0,
+     2,
+     0,
+     0
+    ]
+   },
+   {
+    "id": "Malcolm",
+    "mentions": 27,
+    "first_chapter": 4,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     14,
+     6,
+     1,
+     0,
+     6,
+     0,
+     0
+    ]
+   },
+   {
+    "id": "Frankie",
+    "mentions": 21,
+    "first_chapter": 5,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     0,
+     15,
+     2,
+     0,
+     2,
+     0,
+     2
+    ]
+   },
+   {
+    "id": "Ross",
+    "mentions": 19,
+    "first_chapter": 1,
+    "by_chapter": [
+     3,
+     0,
+     0,
+     3,
+     3,
+     7,
+     1,
+     0,
+     0,
+     2
+    ]
+   }
+  ],
+  "edges": [
+   {
+    "a": "Altschuler",
+    "b": "Fred",
+    "w": 40
+   },
+   {
+    "a": "Davy",
+    "b": "Fred",
+    "w": 38
+   },
+   {
+    "a": "Fred",
+    "b": "York",
+    "w": 34
+   },
+   {
+    "a": "Altschuler",
+    "b": "York",
+    "w": 20
+   },
+   {
+    "a": "Fred",
+    "b": "Stephanie",
+    "w": 19
+   },
+   {
+    "a": "Davy",
+    "b": "Stephanie",
+    "w": 18
+   },
+   {
+    "a": "Fred",
+    "b": "Louise",
+    "w": 16
+   },
+   {
+    "a": "Altschuler",
+    "b": "Davy",
+    "w": 14
+   },
+   {
+    "a": "Altschuler",
+    "b": "Menlo",
+    "w": 13
+   },
+   {
+    "a": "Altschuler",
+    "b": "Ross",
+    "w": 12
+   },
+   {
+    "a": "Frankie",
+    "b": "Menlo",
+    "w": 12
+   },
+   {
+    "a": "Davy",
+    "b": "York",
+    "w": 11
+   },
+   {
+    "a": "Louise",
+    "b": "York",
+    "w": 11
+   },
+   {
+    "a": "Stephanie",
+    "b": "York",
+    "w": 11
+   },
+   {
+    "a": "Altschuler",
+    "b": "Caesar",
+    "w": 11
+   },
+   {
+    "a": "Altschuler",
+    "b": "Frankie",
+    "w": 11
+   },
+   {
+    "a": "Altschuler",
+    "b": "Malcolm",
+    "w": 9
+   },
+   {
+    "a": "Davy",
+    "b": "Ross",
+    "w": 8
+   },
+   {
+    "a": "Fred",
+    "b": "Jess",
+    "w": 7
+   },
+   {
+    "a": "Altschuler",
+    "b": "Stephanie",
+    "w": 7
+   },
+   {
+    "a": "Davy",
+    "b": "Louise",
+    "w": 6
+   },
+   {
+    "a": "Jess",
+    "b": "Louise",
+    "w": 6
+   },
+   {
+    "a": "Menlo",
+    "b": "Ross",
+    "w": 5
+   },
+   {
+    "a": "Fred",
+    "b": "Ross",
+    "w": 4
+   },
+   {
+    "a": "Caesar",
+    "b": "Malcolm",
+    "w": 4
+   },
+   {
+    "a": "Frankie",
+    "b": "Ross",
+    "w": 4
+   },
+   {
+    "a": "Caesar",
+    "b": "Menlo",
+    "w": 4
+   },
+   {
+    "a": "Caesar",
+    "b": "Frankie",
+    "w": 4
+   },
+   {
+    "a": "Menlo",
+    "b": "York",
+    "w": 4
+   },
+   {
+    "a": "Ross",
+    "b": "York",
+    "w": 3
+   },
+   {
+    "a": "Jess",
+    "b": "York",
+    "w": 3
+   },
+   {
+    "a": "Davy",
+    "b": "Jess",
+    "w": 3
+   },
+   {
+    "a": "Malcolm",
+    "b": "Ross",
+    "w": 3
+   },
+   {
+    "a": "Caesar",
+    "b": "York",
+    "w": 3
+   },
+   {
+    "a": "Caesar",
+    "b": "Ross",
+    "w": 3
+   },
+   {
+    "a": "Caesar",
+    "b": "Fred",
+    "w": 3
+   },
+   {
+    "a": "Davy",
+    "b": "Menlo",
+    "w": 3
+   },
+   {
+    "a": "Davy",
+    "b": "Frankie",
+    "w": 3
+   },
+   {
+    "a": "Fred",
+    "b": "Menlo",
+    "w": 3
+   }
+  ],
+  "slices": 10,
+  "method": "The most-named proper nouns in HathiTrust's per-page word counts (can include places). Two are linked when named on the same page 3+ times. Columns are tenths of the book."
+ }
+}

@@ -1,0 +1,831 @@
+{
+ "slug": "sophies-choice",
+ "source": {
+  "name": "HathiTrust",
+  "id": "uc1.32106006152380",
+  "title": "Sophie's choice /",
+  "url": "https://babel.hathitrust.org/cgi/pt?id=uc1.32106006152380",
+  "edition": "1979"
+ },
+ "method": "word-counts",
+ "auto": true,
+ "role": "page",
+ "label": null,
+ "words": 247206,
+ "sentences": 12719,
+ "pages": 527,
+ "hours_silent": 16.5,
+ "hours_aloud": 27.5,
+ "difficulty": {
+  "fk_grade": 8.9,
+  "words_per_sentence": 19.4,
+  "median_sentence": null,
+  "long_sentence_share": null,
+  "syllables_per_word": 1.43
+ },
+ "dialogue_share": null,
+ "generated": "2026-12-10",
+ "vocabulary": {
+  "unique_words": 20196,
+  "ttr_1000": 0.473,
+  "rare_share": 0.0505,
+  "distinctive": [
+   {
+    "w": "crematoriums",
+    "n": 12
+   },
+   {
+    "w": "drowsily",
+    "n": 8
+   },
+   {
+    "w": "unstrung",
+    "n": 9
+   },
+   {
+    "w": "brooded",
+    "n": 8
+   },
+   {
+    "w": "murmured",
+    "n": 32
+   },
+   {
+    "w": "boxcars",
+    "n": 12
+   },
+   {
+    "w": "freighted",
+    "n": 9
+   },
+   {
+    "w": "phonograph",
+    "n": 35
+   },
+   {
+    "w": "forefinger",
+    "n": 12
+   },
+   {
+    "w": "gazed",
+    "n": 33
+   },
+   {
+    "w": "mingled",
+    "n": 25
+   },
+   {
+    "w": "beheld",
+    "n": 10
+   },
+   {
+    "w": "interminable",
+    "n": 11
+   },
+   {
+    "w": "blurted",
+    "n": 12
+   },
+   {
+    "w": "paused",
+    "n": 69
+   },
+   {
+    "w": "doubtless",
+    "n": 34
+   },
+   {
+    "w": "clutched",
+    "n": 14
+   },
+   {
+    "w": "hoarse",
+    "n": 11
+   },
+   {
+    "w": "disheveled",
+    "n": 8
+   },
+   {
+    "w": "golem",
+    "n": 14
+   },
+   {
+    "w": "feverish",
+    "n": 15
+   },
+   {
+    "w": "dwelt",
+    "n": 10
+   },
+   {
+    "w": "gazing",
+    "n": 36
+   },
+   {
+    "w": "detested",
+    "n": 8
+   }
+  ],
+  "words_to_know": [
+   {
+    "w": "gazing",
+    "n": 36
+   },
+   {
+    "w": "phonograph",
+    "n": 35
+   },
+   {
+    "w": "doubtless",
+    "n": 34
+   },
+   {
+    "w": "gazed",
+    "n": 33
+   },
+   {
+    "w": "murmured",
+    "n": 32
+   },
+   {
+    "w": "uttered",
+    "n": 26
+   },
+   {
+    "w": "mingled",
+    "n": 25
+   },
+   {
+    "w": "groan",
+    "n": 22
+   },
+   {
+    "w": "tormented",
+    "n": 20
+   },
+   {
+    "w": "hesitated",
+    "n": 19
+   },
+   {
+    "w": "extermination",
+    "n": 19
+   },
+   {
+    "w": "ghastly",
+    "n": 18
+   },
+   {
+    "w": "unspeakable",
+    "n": 17
+   },
+   {
+    "w": "trembling",
+    "n": 17
+   },
+   {
+    "w": "faintly",
+    "n": 17
+   },
+   {
+    "w": "serene",
+    "n": 16
+   },
+   {
+    "w": "fingertips",
+    "n": 16
+   },
+   {
+    "w": "momentarily",
+    "n": 15
+   },
+   {
+    "w": "feverish",
+    "n": 15
+   },
+   {
+    "w": "feeble",
+    "n": 15
+   },
+   {
+    "w": "apprehension",
+    "n": 15
+   },
+   {
+    "w": "muffled",
+    "n": 14
+   },
+   {
+    "w": "golem",
+    "n": 14
+   },
+   {
+    "w": "clutched",
+    "n": 14
+   },
+   {
+    "w": "chagrin",
+    "n": 14
+   },
+   {
+    "w": "spasm",
+    "n": 13
+   },
+   {
+    "w": "shiver",
+    "n": 13
+   },
+   {
+    "w": "intolerable",
+    "n": 13
+   },
+   {
+    "w": "distraught",
+    "n": 13
+   },
+   {
+    "w": "composure",
+    "n": 13
+   }
+  ]
+ },
+ "arc": {
+  "points": [
+   0.981,
+   0.916,
+   0.855,
+   0.835,
+   0.821,
+   0.726,
+   0.732,
+   0.695,
+   0.669,
+   0.699,
+   0.777,
+   0.857,
+   0.902,
+   0.967,
+   1.155,
+   1.221,
+   1.326,
+   1.452,
+   1.636,
+   1.688,
+   1.712,
+   1.761,
+   1.754,
+   1.654,
+   1.657,
+   1.58,
+   1.485,
+   1.307,
+   1.25,
+   1.301,
+   1.246,
+   1.168,
+   1.047,
+   0.768,
+   0.624,
+   0.411,
+   0.21,
+   -0.055,
+   -0.433,
+   -0.671,
+   -0.831,
+   -0.898,
+   -0.842,
+   -0.938,
+   -0.959,
+   -1.003,
+   -1.002,
+   -0.976,
+   -1.031,
+   -1.089,
+   -1.177,
+   -1.273,
+   -1.25,
+   -1.259,
+   -1.153,
+   -1.07,
+   -0.953,
+   -0.804,
+   -0.692,
+   -0.614,
+   -0.574,
+   -0.579,
+   -0.599,
+   -0.765,
+   -0.917,
+   -1.073,
+   -1.115,
+   -1.137,
+   -1.165,
+   -1.149,
+   -1.133,
+   -1.059,
+   -0.867,
+   -0.62,
+   -0.351,
+   -0.211,
+   -0.098,
+   0.106,
+   0.302,
+   0.508,
+   0.694,
+   0.839,
+   0.838,
+   0.732,
+   0.555,
+   0.399,
+   0.185,
+   -0.036,
+   -0.251,
+   -0.498,
+   -0.833,
+   -1.052,
+   -1.175,
+   -1.159,
+   -1.106,
+   -1.099,
+   -1.111,
+   -1.141,
+   -1.143,
+   -1.013
+  ],
+  "chapter_marks": [],
+  "method": "VADER word sentiment on each page's word counts (no text), 100 equal slices, smoothed, z-scored"
+ },
+ "cast": {
+  "nodes": [
+   {
+    "id": "Sophie",
+    "mentions": 1112,
+    "first_chapter": 1,
+    "by_chapter": [
+     25,
+     113,
+     75,
+     71,
+     161,
+     110,
+     102,
+     175,
+     147,
+     133
+    ]
+   },
+   {
+    "id": "Nathan",
+    "mentions": 746,
+    "first_chapter": 1,
+    "by_chapter": [
+     34,
+     115,
+     100,
+     106,
+     23,
+     40,
+     145,
+     4,
+     124,
+     55
+    ]
+   },
+   {
+    "id": "Stingo",
+    "mentions": 220,
+    "first_chapter": 1,
+    "by_chapter": [
+     15,
+     28,
+     14,
+     26,
+     11,
+     18,
+     41,
+     12,
+     38,
+     17
+    ]
+   },
+   {
+    "id": "Leslie",
+    "mentions": 127,
+    "first_chapter": 2,
+    "by_chapter": [
+     0,
+     1,
+     32,
+     77,
+     1,
+     5,
+     2,
+     0,
+     5,
+     4
+    ]
+   },
+   {
+    "id": "Wanda",
+    "mentions": 122,
+    "first_chapter": 7,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     8,
+     60,
+     1,
+     53
+    ]
+   },
+   {
+    "id": "Auschwitz",
+    "mentions": 117,
+    "first_chapter": 1,
+    "by_chapter": [
+     1,
+     0,
+     25,
+     2,
+     28,
+     11,
+     6,
+     21,
+     2,
+     21
+    ]
+   },
+   {
+    "id": "Brooklyn",
+    "mentions": 92,
+    "first_chapter": 1,
+    "by_chapter": [
+     11,
+     17,
+     15,
+     4,
+     3,
+     14,
+     8,
+     4,
+     9,
+     7
+    ]
+   },
+   {
+    "id": "Poland",
+    "mentions": 80,
+    "first_chapter": 1,
+    "by_chapter": [
+     1,
+     18,
+     4,
+     1,
+     22,
+     2,
+     13,
+     12,
+     1,
+     6
+    ]
+   },
+   {
+    "id": "Jan",
+    "mentions": 75,
+    "first_chapter": 6,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     9,
+     2,
+     42,
+     3,
+     19
+    ]
+   },
+   {
+    "id": "Warsaw",
+    "mentions": 73,
+    "first_chapter": 1,
+    "by_chapter": [
+     1,
+     8,
+     6,
+     0,
+     3,
+     9,
+     10,
+     26,
+     2,
+     8
+    ]
+   },
+   {
+    "id": "Cracow",
+    "mentions": 73,
+    "first_chapter": 1,
+    "by_chapter": [
+     2,
+     19,
+     8,
+     4,
+     10,
+     4,
+     8,
+     11,
+     3,
+     4
+    ]
+   },
+   {
+    "id": "Larry",
+    "mentions": 70,
+    "first_chapter": 3,
+    "by_chapter": [
+     0,
+     0,
+     10,
+     1,
+     0,
+     1,
+     8,
+     0,
+     27,
+     23
+    ]
+   }
+  ],
+  "edges": [
+   {
+    "a": "Nathan",
+    "b": "Sophie",
+    "w": 193
+   },
+   {
+    "a": "Sophie",
+    "b": "Stingo",
+    "w": 96
+   },
+   {
+    "a": "Nathan",
+    "b": "Stingo",
+    "w": 72
+   },
+   {
+    "a": "Brooklyn",
+    "b": "Sophie",
+    "w": 63
+   },
+   {
+    "a": "Brooklyn",
+    "b": "Nathan",
+    "w": 57
+   },
+   {
+    "a": "Auschwitz",
+    "b": "Sophie",
+    "w": 55
+   },
+   {
+    "a": "Jan",
+    "b": "Sophie",
+    "w": 41
+   },
+   {
+    "a": "Sophie",
+    "b": "Warsaw",
+    "w": 40
+   },
+   {
+    "a": "Poland",
+    "b": "Sophie",
+    "w": 38
+   },
+   {
+    "a": "Cracow",
+    "b": "Sophie",
+    "w": 38
+   },
+   {
+    "a": "Larry",
+    "b": "Nathan",
+    "w": 32
+   },
+   {
+    "a": "Sophie",
+    "b": "Wanda",
+    "w": 27
+   },
+   {
+    "a": "Larry",
+    "b": "Sophie",
+    "w": 26
+   },
+   {
+    "a": "Leslie",
+    "b": "Sophie",
+    "w": 25
+   },
+   {
+    "a": "Brooklyn",
+    "b": "Stingo",
+    "w": 24
+   },
+   {
+    "a": "Cracow",
+    "b": "Nathan",
+    "w": 23
+   },
+   {
+    "a": "Leslie",
+    "b": "Nathan",
+    "w": 23
+   },
+   {
+    "a": "Jan",
+    "b": "Wanda",
+    "w": 21
+   },
+   {
+    "a": "Nathan",
+    "b": "Poland",
+    "w": 20
+   },
+   {
+    "a": "Auschwitz",
+    "b": "Nathan",
+    "w": 20
+   },
+   {
+    "a": "Wanda",
+    "b": "Warsaw",
+    "w": 18
+   },
+   {
+    "a": "Jan",
+    "b": "Stingo",
+    "w": 17
+   },
+   {
+    "a": "Cracow",
+    "b": "Poland",
+    "w": 15
+   },
+   {
+    "a": "Auschwitz",
+    "b": "Stingo",
+    "w": 15
+   },
+   {
+    "a": "Auschwitz",
+    "b": "Jan",
+    "w": 15
+   },
+   {
+    "a": "Poland",
+    "b": "Stingo",
+    "w": 14
+   },
+   {
+    "a": "Cracow",
+    "b": "Stingo",
+    "w": 14
+   },
+   {
+    "a": "Auschwitz",
+    "b": "Warsaw",
+    "w": 13
+   },
+   {
+    "a": "Brooklyn",
+    "b": "Leslie",
+    "w": 13
+   },
+   {
+    "a": "Leslie",
+    "b": "Stingo",
+    "w": 13
+   },
+   {
+    "a": "Brooklyn",
+    "b": "Larry",
+    "w": 13
+   },
+   {
+    "a": "Jan",
+    "b": "Warsaw",
+    "w": 12
+   },
+   {
+    "a": "Cracow",
+    "b": "Warsaw",
+    "w": 11
+   },
+   {
+    "a": "Auschwitz",
+    "b": "Cracow",
+    "w": 11
+   },
+   {
+    "a": "Brooklyn",
+    "b": "Poland",
+    "w": 10
+   },
+   {
+    "a": "Stingo",
+    "b": "Warsaw",
+    "w": 10
+   },
+   {
+    "a": "Nathan",
+    "b": "Warsaw",
+    "w": 10
+   },
+   {
+    "a": "Auschwitz",
+    "b": "Poland",
+    "w": 10
+   },
+   {
+    "a": "Auschwitz",
+    "b": "Wanda",
+    "w": 10
+   },
+   {
+    "a": "Auschwitz",
+    "b": "Brooklyn",
+    "w": 8
+   },
+   {
+    "a": "Larry",
+    "b": "Stingo",
+    "w": 8
+   },
+   {
+    "a": "Stingo",
+    "b": "Wanda",
+    "w": 8
+   },
+   {
+    "a": "Poland",
+    "b": "Wanda",
+    "w": 8
+   },
+   {
+    "a": "Brooklyn",
+    "b": "Cracow",
+    "w": 7
+   },
+   {
+    "a": "Poland",
+    "b": "Warsaw",
+    "w": 7
+   },
+   {
+    "a": "Jan",
+    "b": "Nathan",
+    "w": 7
+   },
+   {
+    "a": "Cracow",
+    "b": "Jan",
+    "w": 7
+   },
+   {
+    "a": "Brooklyn",
+    "b": "Warsaw",
+    "w": 6
+   },
+   {
+    "a": "Jan",
+    "b": "Poland",
+    "w": 5
+   },
+   {
+    "a": "Brooklyn",
+    "b": "Jan",
+    "w": 4
+   },
+   {
+    "a": "Nathan",
+    "b": "Wanda",
+    "w": 4
+   },
+   {
+    "a": "Cracow",
+    "b": "Wanda",
+    "w": 3
+   }
+  ],
+  "slices": 10,
+  "method": "The most-named proper nouns in HathiTrust's per-page word counts (can include places). Two are linked when named on the same page 3+ times. Columns are tenths of the book."
+ }
+}

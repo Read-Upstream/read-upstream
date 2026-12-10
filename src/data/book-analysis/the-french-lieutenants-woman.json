@@ -1,0 +1,901 @@
+{
+ "slug": "the-french-lieutenants-woman",
+ "source": {
+  "name": "HathiTrust",
+  "id": "inu.30000011354887",
+  "title": "The French lieutenant's woman.",
+  "url": "https://babel.hathitrust.org/cgi/pt?id=inu.30000011354887",
+  "edition": "1969"
+ },
+ "method": "word-counts",
+ "auto": true,
+ "role": "page",
+ "label": null,
+ "words": 147376,
+ "sentences": 9966,
+ "pages": 441,
+ "hours_silent": 9.8,
+ "hours_aloud": 16.4,
+ "difficulty": {
+  "fk_grade": 6.6,
+  "words_per_sentence": 14.8,
+  "median_sentence": null,
+  "long_sentence_share": null,
+  "syllables_per_word": 1.39
+ },
+ "dialogue_share": null,
+ "generated": "2026-12-10",
+ "vocabulary": {
+  "unique_words": 12711,
+  "ttr_1000": 0.452,
+  "rare_share": 0.038,
+  "distinctive": [
+   {
+    "w": "dairyman",
+    "n": 9
+   },
+   {
+    "w": "divined",
+    "n": 8
+   },
+   {
+    "w": "hansom",
+    "n": 13
+   },
+   {
+    "w": "murmured",
+    "n": 22
+   },
+   {
+    "w": "palaeontology",
+    "n": 8
+   },
+   {
+    "w": "melancholia",
+    "n": 8
+   },
+   {
+    "w": "hesitated",
+    "n": 40
+   },
+   {
+    "w": "stared",
+    "n": 116
+   },
+   {
+    "w": "chanced",
+    "n": 8
+   },
+   {
+    "w": "footman",
+    "n": 9
+   },
+   {
+    "w": "governess",
+    "n": 17
+   },
+   {
+    "w": "nightgown",
+    "n": 8
+   },
+   {
+    "w": "glimpsed",
+    "n": 11
+   },
+   {
+    "w": "sombre",
+    "n": 15
+   },
+   {
+    "w": "bowed",
+    "n": 43
+   },
+   {
+    "w": "glanced",
+    "n": 29
+   },
+   {
+    "w": "strode",
+    "n": 13
+   },
+   {
+    "w": "faintest",
+    "n": 9
+   },
+   {
+    "w": "knelt",
+    "n": 10
+   },
+   {
+    "w": "faintly",
+    "n": 16
+   },
+   {
+    "w": "vicar",
+    "n": 34
+   },
+   {
+    "w": "winked",
+    "n": 8
+   },
+   {
+    "w": "dimly",
+    "n": 8
+   },
+   {
+    "w": "patted",
+    "n": 8
+   }
+  ],
+  "words_to_know": [
+   {
+    "w": "hesitated",
+    "n": 40
+   },
+   {
+    "w": "glanced",
+    "n": 29
+   },
+   {
+    "w": "murmured",
+    "n": 22
+   },
+   {
+    "w": "governess",
+    "n": 17
+   },
+   {
+    "w": "faintly",
+    "n": 16
+   },
+   {
+    "w": "sombre",
+    "n": 15
+   },
+   {
+    "w": "strode",
+    "n": 13
+   },
+   {
+    "w": "shrewd",
+    "n": 13
+   },
+   {
+    "w": "hansom",
+    "n": 13
+   },
+   {
+    "w": "intolerable",
+    "n": 11
+   },
+   {
+    "w": "housekeeper",
+    "n": 11
+   },
+   {
+    "w": "gravely",
+    "n": 11
+   },
+   {
+    "w": "glimpsed",
+    "n": 11
+   },
+   {
+    "w": "timid",
+    "n": 10
+   },
+   {
+    "w": "sprang",
+    "n": 10
+   },
+   {
+    "w": "knelt",
+    "n": 10
+   },
+   {
+    "w": "horrid",
+    "n": 10
+   },
+   {
+    "w": "spoilt",
+    "n": 9
+   },
+   {
+    "w": "shawl",
+    "n": 9
+   },
+   {
+    "w": "plump",
+    "n": 9
+   },
+   {
+    "w": "footman",
+    "n": 9
+   },
+   {
+    "w": "faintest",
+    "n": 9
+   },
+   {
+    "w": "disapproval",
+    "n": 9
+   },
+   {
+    "w": "bosom",
+    "n": 9
+   },
+   {
+    "w": "winked",
+    "n": 8
+   },
+   {
+    "w": "trembling",
+    "n": 8
+   },
+   {
+    "w": "suitably",
+    "n": 8
+   },
+   {
+    "w": "shillings",
+    "n": 8
+   },
+   {
+    "w": "patted",
+    "n": 8
+   },
+   {
+    "w": "palaeontology",
+    "n": 8
+   }
+  ]
+ },
+ "arc": {
+  "points": [
+   0.787,
+   0.801,
+   0.856,
+   0.866,
+   0.833,
+   0.723,
+   0.625,
+   0.608,
+   0.519,
+   0.433,
+   0.263,
+   0.007,
+   -0.196,
+   -0.292,
+   -0.302,
+   -0.158,
+   -0.049,
+   0.06,
+   0.138,
+   0.35,
+   0.686,
+   1.015,
+   1.17,
+   1.259,
+   1.289,
+   1.25,
+   1.222,
+   1.209,
+   1.13,
+   0.88,
+   0.551,
+   0.403,
+   0.319,
+   0.162,
+   0.235,
+   0.277,
+   0.25,
+   0.337,
+   0.587,
+   0.92,
+   1.118,
+   1.183,
+   1.16,
+   0.805,
+   0.476,
+   0.244,
+   -0.175,
+   -0.705,
+   -1.243,
+   -1.65,
+   -1.891,
+   -1.959,
+   -1.763,
+   -1.423,
+   -1.082,
+   -0.622,
+   -0.058,
+   0.559,
+   1.043,
+   1.443,
+   1.747,
+   1.866,
+   1.777,
+   1.597,
+   1.406,
+   1.154,
+   0.713,
+   0.354,
+   -0.072,
+   -0.395,
+   -0.653,
+   -0.813,
+   -0.893,
+   -1.002,
+   -1.194,
+   -1.24,
+   -1.316,
+   -1.29,
+   -1.364,
+   -1.447,
+   -1.6,
+   -1.671,
+   -1.681,
+   -1.494,
+   -1.262,
+   -1.006,
+   -0.788,
+   -0.556,
+   -0.253,
+   0.082,
+   0.254,
+   0.273,
+   0.121,
+   -0.173,
+   -0.486,
+   -0.792,
+   -0.94,
+   -1.183,
+   -1.479,
+   -1.785
+  ],
+  "chapter_marks": [],
+  "method": "VADER word sentiment on each page's word counts (no text), 100 equal slices, smoothed, z-scored"
+ },
+ "cast": {
+  "nodes": [
+   {
+    "id": "Charles",
+    "mentions": 1005,
+    "first_chapter": 1,
+    "by_chapter": [
+     78,
+     61,
+     105,
+     88,
+     167,
+     74,
+     111,
+     128,
+     129,
+     64
+    ]
+   },
+   {
+    "id": "Sarah",
+    "mentions": 276,
+    "first_chapter": 1,
+    "by_chapter": [
+     9,
+     67,
+     33,
+     28,
+     17,
+     37,
+     5,
+     35,
+     16,
+     29
+    ]
+   },
+   {
+    "id": "Sam",
+    "mentions": 270,
+    "first_chapter": 1,
+    "by_chapter": [
+     31,
+     5,
+     31,
+     1,
+     47,
+     18,
+     14,
+     73,
+     36,
+     14
+    ]
+   },
+   {
+    "id": "Ernestina",
+    "mentions": 219,
+    "first_chapter": 1,
+    "by_chapter": [
+     21,
+     39,
+     43,
+     13,
+     39,
+     15,
+     11,
+     13,
+     23,
+     2
+    ]
+   },
+   {
+    "id": "Poulteney",
+    "mentions": 187,
+    "first_chapter": 1,
+    "by_chapter": [
+     45,
+     76,
+     32,
+     9,
+     4,
+     13,
+     0,
+     8,
+     0,
+     0
+    ]
+   },
+   {
+    "id": "Tranter",
+    "mentions": 128,
+    "first_chapter": 1,
+    "by_chapter": [
+     14,
+     13,
+     34,
+     10,
+     26,
+     10,
+     0,
+     5,
+     16,
+     0
+    ]
+   },
+   {
+    "id": "Lyme",
+    "mentions": 117,
+    "first_chapter": 1,
+    "by_chapter": [
+     24,
+     19,
+     13,
+     10,
+     11,
+     7,
+     9,
+     10,
+     12,
+     2
+    ]
+   },
+   {
+    "id": "Mary",
+    "mentions": 112,
+    "first_chapter": 1,
+    "by_chapter": [
+     1,
+     20,
+     15,
+     2,
+     12,
+     19,
+     1,
+     6,
+     30,
+     6
+    ]
+   },
+   {
+    "id": "London",
+    "mentions": 84,
+    "first_chapter": 1,
+    "by_chapter": [
+     10,
+     9,
+     9,
+     4,
+     6,
+     9,
+     5,
+     4,
+     20,
+     8
+    ]
+   },
+   {
+    "id": "Freeman",
+    "mentions": 83,
+    "first_chapter": 3,
+    "by_chapter": [
+     0,
+     0,
+     3,
+     1,
+     2,
+     0,
+     33,
+     5,
+     30,
+     9
+    ]
+   },
+   {
+    "id": "Grogan",
+    "mentions": 68,
+    "first_chapter": 2,
+    "by_chapter": [
+     0,
+     1,
+     0,
+     17,
+     15,
+     11,
+     3,
+     3,
+     18,
+     0
+    ]
+   },
+   {
+    "id": "Woodruff",
+    "mentions": 58,
+    "first_chapter": 1,
+    "by_chapter": [
+     11,
+     5,
+     12,
+     12,
+     3,
+     4,
+     0,
+     2,
+     7,
+     2
+    ]
+   }
+  ],
+  "edges": [
+   {
+    "a": "Charles",
+    "b": "Ernestina",
+    "w": 115
+   },
+   {
+    "a": "Charles",
+    "b": "Sarah",
+    "w": 103
+   },
+   {
+    "a": "Charles",
+    "b": "Sam",
+    "w": 73
+   },
+   {
+    "a": "Charles",
+    "b": "Lyme",
+    "w": 70
+   },
+   {
+    "a": "Charles",
+    "b": "Tranter",
+    "w": 68
+   },
+   {
+    "a": "Charles",
+    "b": "London",
+    "w": 58
+   },
+   {
+    "a": "Ernestina",
+    "b": "Tranter",
+    "w": 46
+   },
+   {
+    "a": "Charles",
+    "b": "Mary",
+    "w": 45
+   },
+   {
+    "a": "Charles",
+    "b": "Woodruff",
+    "w": 40
+   },
+   {
+    "a": "Charles",
+    "b": "Freeman",
+    "w": 39
+   },
+   {
+    "a": "Charles",
+    "b": "Grogan",
+    "w": 39
+   },
+   {
+    "a": "Poulteney",
+    "b": "Sarah",
+    "w": 38
+   },
+   {
+    "a": "Mary",
+    "b": "Sam",
+    "w": 35
+   },
+   {
+    "a": "Charles",
+    "b": "Poulteney",
+    "w": 34
+   },
+   {
+    "a": "Ernestina",
+    "b": "Sarah",
+    "w": 34
+   },
+   {
+    "a": "Ernestina",
+    "b": "Lyme",
+    "w": 31
+   },
+   {
+    "a": "Lyme",
+    "b": "Poulteney",
+    "w": 31
+   },
+   {
+    "a": "Lyme",
+    "b": "Sarah",
+    "w": 31
+   },
+   {
+    "a": "Lyme",
+    "b": "Tranter",
+    "w": 29
+   },
+   {
+    "a": "Ernestina",
+    "b": "Sam",
+    "w": 29
+   },
+   {
+    "a": "Sarah",
+    "b": "Woodruff",
+    "w": 27
+   },
+   {
+    "a": "Sam",
+    "b": "Tranter",
+    "w": 26
+   },
+   {
+    "a": "Ernestina",
+    "b": "Mary",
+    "w": 25
+   },
+   {
+    "a": "Mary",
+    "b": "Tranter",
+    "w": 24
+   },
+   {
+    "a": "Ernestina",
+    "b": "London",
+    "w": 23
+   },
+   {
+    "a": "London",
+    "b": "Sam",
+    "w": 23
+   },
+   {
+    "a": "Ernestina",
+    "b": "Poulteney",
+    "w": 22
+   },
+   {
+    "a": "Sam",
+    "b": "Sarah",
+    "w": 21
+   },
+   {
+    "a": "Poulteney",
+    "b": "Tranter",
+    "w": 20
+   },
+   {
+    "a": "Poulteney",
+    "b": "Woodruff",
+    "w": 19
+   },
+   {
+    "a": "London",
+    "b": "Lyme",
+    "w": 18
+   },
+   {
+    "a": "Lyme",
+    "b": "Woodruff",
+    "w": 18
+   },
+   {
+    "a": "London",
+    "b": "Sarah",
+    "w": 18
+   },
+   {
+    "a": "Lyme",
+    "b": "Sam",
+    "w": 17
+   },
+   {
+    "a": "Sarah",
+    "b": "Tranter",
+    "w": 16
+   },
+   {
+    "a": "London",
+    "b": "Tranter",
+    "w": 15
+   },
+   {
+    "a": "Grogan",
+    "b": "Sarah",
+    "w": 15
+   },
+   {
+    "a": "Ernestina",
+    "b": "Freeman",
+    "w": 15
+   },
+   {
+    "a": "Ernestina",
+    "b": "Grogan",
+    "w": 14
+   },
+   {
+    "a": "Grogan",
+    "b": "Lyme",
+    "w": 14
+   },
+   {
+    "a": "London",
+    "b": "Mary",
+    "w": 13
+   },
+   {
+    "a": "Mary",
+    "b": "Sarah",
+    "w": 13
+   },
+   {
+    "a": "Ernestina",
+    "b": "Woodruff",
+    "w": 12
+   },
+   {
+    "a": "Freeman",
+    "b": "Sam",
+    "w": 12
+   },
+   {
+    "a": "Freeman",
+    "b": "Sarah",
+    "w": 11
+   },
+   {
+    "a": "Lyme",
+    "b": "Mary",
+    "w": 10
+   },
+   {
+    "a": "Tranter",
+    "b": "Woodruff",
+    "w": 10
+   },
+   {
+    "a": "Freeman",
+    "b": "Lyme",
+    "w": 10
+   },
+   {
+    "a": "Grogan",
+    "b": "Tranter",
+    "w": 10
+   },
+   {
+    "a": "Grogan",
+    "b": "Woodruff",
+    "w": 10
+   },
+   {
+    "a": "London",
+    "b": "Poulteney",
+    "w": 8
+   },
+   {
+    "a": "Poulteney",
+    "b": "Sam",
+    "w": 8
+   },
+   {
+    "a": "Mary",
+    "b": "Poulteney",
+    "w": 8
+   },
+   {
+    "a": "London",
+    "b": "Woodruff",
+    "w": 8
+   },
+   {
+    "a": "Freeman",
+    "b": "London",
+    "w": 8
+   },
+   {
+    "a": "Grogan",
+    "b": "Sam",
+    "w": 8
+   },
+   {
+    "a": "Grogan",
+    "b": "Poulteney",
+    "w": 7
+   },
+   {
+    "a": "Freeman",
+    "b": "Tranter",
+    "w": 7
+   },
+   {
+    "a": "Freeman",
+    "b": "Woodruff",
+    "w": 7
+   },
+   {
+    "a": "Grogan",
+    "b": "Mary",
+    "w": 7
+   },
+   {
+    "a": "Freeman",
+    "b": "Grogan",
+    "w": 6
+   },
+   {
+    "a": "Grogan",
+    "b": "London",
+    "w": 5
+   },
+   {
+    "a": "Sam",
+    "b": "Woodruff",
+    "w": 4
+   },
+   {
+    "a": "Freeman",
+    "b": "Poulteney",
+    "w": 3
+   },
+   {
+    "a": "Mary",
+    "b": "Woodruff",
+    "w": 3
+   },
+   {
+    "a": "Freeman",
+    "b": "Mary",
+    "w": 3
+   }
+  ],
+  "slices": 10,
+  "method": "The most-named proper nouns in HathiTrust's per-page word counts (can include places). Two are linked when named on the same page 3+ times. Columns are tenths of the book."
+ }
+}

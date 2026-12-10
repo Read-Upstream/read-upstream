@@ -2,33 +2,33 @@
  "slug": "the-death-of-the-heart",
  "source": {
   "name": "HathiTrust",
-  "id": "mdp.39015020711589",
-  "title": "The death of the heart /",
-  "url": "https://babel.hathitrust.org/cgi/pt?id=mdp.39015020711589",
-  "edition": "1939"
+  "id": "uc1.31822025348996",
+  "title": "The death of the heart,",
+  "url": "https://babel.hathitrust.org/cgi/pt?id=uc1.31822025348996",
+  "edition": "1938"
  },
  "method": "word-counts",
  "auto": true,
  "role": "page",
  "label": null,
- "words": 119259,
- "sentences": 9092,
- "pages": 425,
+ "words": 119813,
+ "sentences": 9189,
+ "pages": 456,
  "hours_silent": 8.0,
  "hours_aloud": 13.3,
  "difficulty": {
   "fk_grade": 4.8,
-  "words_per_sentence": 13.1,
+  "words_per_sentence": 13.0,
   "median_sentence": null,
   "long_sentence_share": null,
-  "syllables_per_word": 1.29
+  "syllables_per_word": 1.3
  },
  "dialogue_share": null,
  "generated": "2026-12-10",
  "vocabulary": {
-  "unique_words": 8217,
+  "unique_words": 8320,
   "ttr_1000": 0.4,
-  "rare_share": 0.0336,
+  "rare_share": 0.034,
   "distinctive": [
    {
     "w": "diningroom",
@@ -79,20 +79,16 @@
     "n": 14
    },
    {
+    "w": "handkerchief",
+    "n": 14
+   },
+   {
     "w": "tulips",
     "n": 8
    },
    {
-    "w": "handkerchief",
-    "n": 13
-   },
-   {
     "w": "shingle",
     "n": 8
-   },
-   {
-    "w": "armchair",
-    "n": 12
    },
    {
     "w": "anxiously",
@@ -103,8 +99,12 @@
     "n": 10
    },
    {
+    "w": "armchair",
+    "n": 11
+   },
+   {
     "w": "dusk",
-    "n": 19
+    "n": 18
    },
    {
     "w": "crept",
@@ -141,12 +141,12 @@
     "n": 15
    },
    {
-    "w": "glanced",
+    "w": "handkerchief",
     "n": 14
    },
    {
-    "w": "handkerchief",
-    "n": 13
+    "w": "glanced",
+    "n": 14
    },
    {
     "w": "mantelpiece",
@@ -157,11 +157,11 @@
     "n": 12
    },
    {
-    "w": "armchair",
-    "n": 12
+    "w": "gramophone",
+    "n": 11
    },
    {
-    "w": "gramophone",
+    "w": "armchair",
     "n": 11
    },
    {
@@ -252,106 +252,106 @@
  },
  "arc": {
   "points": [
-   -1.622,
-   -1.54,
-   -1.409,
-   -1.298,
-   -1.215,
-   -1.022,
-   -0.856,
-   -0.681,
-   -0.562,
-   -0.429,
-   -0.314,
-   -0.265,
-   -0.184,
-   -0.1,
-   -0.023,
-   0.008,
-   0.048,
-   0.186,
-   0.289,
-   0.406,
-   0.537,
-   0.6,
-   0.642,
-   0.618,
-   0.649,
-   0.656,
-   0.603,
-   0.588,
-   0.588,
-   0.587,
-   0.616,
-   0.711,
-   0.862,
-   1.032,
-   1.163,
-   1.242,
-   1.305,
-   1.268,
-   1.193,
-   1.179,
-   1.15,
-   1.137,
-   1.077,
-   1.069,
-   1.075,
-   1.107,
-   1.246,
-   1.496,
-   1.584,
-   1.582,
-   1.549,
-   1.517,
-   1.413,
-   1.369,
-   1.241,
-   1.03,
-   0.642,
-   0.404,
-   0.142,
-   -0.104,
-   -0.353,
+   -1.553,
+   -1.557,
+   -1.438,
+   -1.339,
+   -1.271,
+   -1.127,
+   -1.004,
+   -0.847,
+   -0.751,
+   -0.662,
    -0.496,
-   -0.646,
-   -0.76,
-   -0.844,
-   -0.728,
-   -0.622,
-   -0.366,
-   -0.169,
-   0.018,
-   0.146,
-   0.224,
-   0.325,
-   0.455,
-   0.472,
-   0.416,
-   0.248,
-   0.15,
-   0.065,
-   0.007,
-   -0.054,
-   -0.13,
-   -0.314,
-   -0.568,
-   -0.806,
-   -0.998,
-   -1.216,
-   -1.417,
-   -1.663,
-   -1.845,
-   -2.029,
-   -2.04,
-   -1.915,
-   -1.817,
-   -1.684,
-   -1.565,
-   -1.503,
-   -1.385,
-   -1.274,
-   -1.105
+   -0.463,
+   -0.349,
+   -0.258,
+   -0.14,
+   -0.085,
+   -0.04,
+   0.084,
+   0.275,
+   0.408,
+   0.583,
+   0.615,
+   0.699,
+   0.678,
+   0.732,
+   0.754,
+   0.751,
+   0.647,
+   0.611,
+   0.586,
+   0.604,
+   0.656,
+   0.8,
+   0.938,
+   1.071,
+   1.146,
+   1.256,
+   1.249,
+   1.174,
+   1.182,
+   1.174,
+   1.158,
+   1.109,
+   1.079,
+   1.065,
+   1.102,
+   1.25,
+   1.538,
+   1.649,
+   1.651,
+   1.623,
+   1.608,
+   1.537,
+   1.51,
+   1.359,
+   1.119,
+   0.711,
+   0.458,
+   0.209,
+   -0.034,
+   -0.293,
+   -0.451,
+   -0.599,
+   -0.693,
+   -0.761,
+   -0.66,
+   -0.57,
+   -0.356,
+   -0.185,
+   -0.004,
+   0.12,
+   0.168,
+   0.26,
+   0.378,
+   0.39,
+   0.338,
+   0.182,
+   0.105,
+   0.024,
+   -0.033,
+   -0.076,
+   -0.166,
+   -0.339,
+   -0.581,
+   -0.81,
+   -0.967,
+   -1.181,
+   -1.36,
+   -1.593,
+   -1.777,
+   -1.929,
+   -1.932,
+   -1.806,
+   -1.705,
+   -1.606,
+   -1.489,
+   -1.44,
+   -1.328,
+   -1.209,
+   -1.06
   ],
   "chapter_marks": [],
   "method": "VADER word sentiment on each page's word counts (no text), 100 equal slices, smoothed, z-scored"
@@ -360,63 +360,63 @@
   "nodes": [
    {
     "id": "Portia",
-    "mentions": 621,
+    "mentions": 614,
     "first_chapter": 1,
     "by_chapter": [
-     57,
-     85,
+     56,
+     84,
      50,
-     41,
-     85,
-     74,
+     40,
+     79,
+     77,
      63,
-     74,
-     48,
-     44
+     73,
+     47,
+     45
     ]
    },
    {
     "id": "Anna",
-    "mentions": 554,
+    "mentions": 551,
     "first_chapter": 1,
     "by_chapter": [
-     76,
-     96,
+     74,
+     98,
      44,
      103,
      52,
      13,
      7,
-     67,
-     36,
-     60
+     66,
+     32,
+     62
     ]
    },
    {
     "id": "Eddie",
-    "mentions": 440,
+    "mentions": 436,
     "first_chapter": 1,
     "by_chapter": [
      2,
-     61,
-     45,
+     57,
+     48,
      56,
-     9,
-     62,
-     94,
-     36,
-     52,
+     8,
+     61,
+     92,
+     38,
+     51,
      23
     ]
    },
    {
     "id": "Thomas",
-    "mentions": 419,
+    "mentions": 418,
     "first_chapter": 1,
     "by_chapter": [
-     74,
-     53,
-     100,
+     73,
+     54,
+     99,
      37,
      20,
      6,
@@ -435,8 +435,8 @@
      0,
      0,
      4,
-     89,
-     78,
+     84,
+     83,
      55,
      4,
      0,
@@ -445,14 +445,14 @@
    },
    {
     "id": "Matchett",
-    "mentions": 209,
+    "mentions": 210,
     "first_chapter": 1,
     "by_chapter": [
-     23,
+     24,
      23,
      52,
-     31,
-     9,
+     32,
+     8,
      1,
      1,
      29,
@@ -462,16 +462,16 @@
    },
    {
     "id": "Heccomb",
-    "mentions": 202,
+    "mentions": 203,
     "first_chapter": 4,
     "by_chapter": [
      0,
      0,
      0,
-     35,
-     93,
+     34,
+     94,
      36,
-     19,
+     20,
      17,
      1,
      1
@@ -486,37 +486,20 @@
      0,
      0,
      3,
-     39,
-     41,
-     50,
-     17,
+     35,
+     45,
+     49,
+     18,
      0,
      0
     ]
    },
    {
-    "id": "Brutt",
-    "mentions": 134,
-    "first_chapter": 2,
-    "by_chapter": [
-     0,
-     28,
-     36,
-     7,
-     4,
-     2,
-     2,
-     9,
-     22,
-     24
-    ]
-   },
-   {
     "id": "Quentin",
-    "mentions": 131,
+    "mentions": 133,
     "first_chapter": 1,
     "by_chapter": [
-     54,
+     55,
      3,
      1,
      1,
@@ -525,20 +508,37 @@
      0,
      21,
      5,
-     45
+     46
+    ]
+   },
+   {
+    "id": "Brutt",
+    "mentions": 132,
+    "first_chapter": 2,
+    "by_chapter": [
+     0,
+     27,
+     36,
+     7,
+     3,
+     2,
+     2,
+     9,
+     22,
+     24
     ]
    },
    {
     "id": "Quayne",
-    "mentions": 103,
+    "mentions": 102,
     "first_chapter": 1,
     "by_chapter": [
      43,
-     16,
+     15,
      27,
      1,
-     2,
-     2,
+     1,
+     3,
      0,
      3,
      4,
@@ -554,8 +554,8 @@
      0,
      0,
      0,
-     14,
-     44,
+     7,
+     51,
      28,
      8,
      0,
@@ -570,79 +570,79 @@
     "w": 143
    },
    {
-    "a": "Eddie",
-    "b": "Portia",
-    "w": 121
-   },
-   {
     "a": "Anna",
     "b": "Thomas",
-    "w": 116
+    "w": 120
+   },
+   {
+    "a": "Eddie",
+    "b": "Portia",
+    "w": 119
    },
    {
     "a": "Portia",
     "b": "Thomas",
-    "w": 98
+    "w": 101
    },
    {
     "a": "Anna",
     "b": "Eddie",
-    "w": 94
-   },
-   {
-    "a": "Daphne",
-    "b": "Portia",
-    "w": 67
+    "w": 93
    },
    {
     "a": "Heccomb",
     "b": "Portia",
-    "w": 66
+    "w": 71
+   },
+   {
+    "a": "Daphne",
+    "b": "Portia",
+    "w": 65
    },
    {
     "a": "Matchett",
     "b": "Portia",
-    "w": 62
-   },
-   {
-    "a": "Matchett",
-    "b": "Thomas",
-    "w": 56
+    "w": 60
    },
    {
     "a": "Anna",
     "b": "Quentin",
-    "w": 55
+    "w": 56
    },
    {
     "a": "Daphne",
     "b": "Dickie",
-    "w": 53
+    "w": 55
    },
    {
-    "a": "Dickie",
-    "b": "Portia",
-    "w": 52
+    "a": "Matchett",
+    "b": "Thomas",
+    "w": 53
    },
    {
     "a": "Anna",
     "b": "Matchett",
-    "w": 49
+    "w": 52
    },
    {
     "a": "Brutt",
     "b": "Portia",
-    "w": 49
-   },
-   {
-    "a": "Anna",
-    "b": "Brutt",
-    "w": 49
+    "w": 52
    },
    {
     "a": "Eddie",
     "b": "Thomas",
-    "w": 48
+    "w": 51
+   },
+   {
+    "a": "Dickie",
+    "b": "Portia",
+    "w": 50
+   },
+   {
+    "a": "Anna",
+    "b": "Brutt",
+    "w": 47
    },
    {
     "a": "Daphne",
@@ -652,67 +652,67 @@
    {
     "a": "Brutt",
     "b": "Thomas",
-    "w": 43
+    "w": 45
    },
    {
     "a": "Portia",
     "b": "Quentin",
-    "w": 40
+    "w": 43
    },
    {
     "a": "Dickie",
     "b": "Heccomb",
-    "w": 40
-   },
-   {
-    "a": "Daphne",
-    "b": "Eddie",
-    "w": 40
-   },
-   {
-    "a": "Dickie",
-    "b": "Eddie",
     "w": 40
    },
    {
     "a": "Quentin",
     "b": "Thomas",
-    "w": 38
+    "w": 39
+   },
+   {
+    "a": "Daphne",
+    "b": "Eddie",
+    "w": 39
    },
    {
     "a": "Quayne",
     "b": "Thomas",
-    "w": 37
+    "w": 38
    },
    {
     "a": "Anna",
     "b": "Heccomb",
-    "w": 35
+    "w": 38
    },
    {
-    "a": "Eddie",
-    "b": "Heccomb",
-    "w": 33
+    "a": "Dickie",
+    "b": "Eddie",
+    "w": 38
    },
    {
     "a": "Eddie",
     "b": "Matchett",
-    "w": 32
+    "w": 31
+   },
+   {
+    "a": "Eddie",
+    "b": "Heccomb",
+    "w": 31
+   },
+   {
+    "a": "Cecil",
+    "b": "Daphne",
+    "w": 28
    },
    {
     "a": "Portia",
     "b": "Quayne",
-    "w": 28
-   },
-   {
-    "a": "Brutt",
-    "b": "Eddie",
-    "w": 25
+    "w": 27
    },
    {
     "a": "Cecil",
     "b": "Portia",
-    "w": 25
+    "w": 26
    },
    {
     "a": "Cecil",
@@ -720,54 +720,54 @@
     "w": 25
    },
    {
-    "a": "Anna",
-    "b": "Quayne",
+    "a": "Brutt",
+    "b": "Eddie",
     "w": 24
    },
    {
-    "a": "Cecil",
-    "b": "Daphne",
-    "w": 23
-   },
-   {
     "a": "Anna",
-    "b": "Daphne",
-    "w": 21
-   },
-   {
-    "a": "Matchett",
     "b": "Quayne",
-    "w": 18
-   },
-   {
-    "a": "Brutt",
-    "b": "Matchett",
-    "w": 18
+    "w": 23
    },
    {
     "a": "Eddie",
     "b": "Quentin",
-    "w": 16
+    "w": 18
+   },
+   {
+    "a": "Anna",
+    "b": "Daphne",
+    "w": 18
    },
    {
     "a": "Anna",
     "b": "Dickie",
-    "w": 16
-   },
-   {
-    "a": "Cecil",
-    "b": "Eddie",
-    "w": 16
+    "w": 18
    },
    {
     "a": "Heccomb",
     "b": "Thomas",
+    "w": 17
+   },
+   {
+    "a": "Cecil",
+    "b": "Eddie",
+    "w": 17
+   },
+   {
+    "a": "Matchett",
+    "b": "Quayne",
+    "w": 16
+   },
+   {
+    "a": "Brutt",
+    "b": "Matchett",
     "w": 15
    },
    {
     "a": "Cecil",
     "b": "Heccomb",
-    "w": 15
+    "w": 14
    },
    {
     "a": "Matchett",
@@ -775,19 +775,19 @@
     "w": 13
    },
    {
-    "a": "Quayne",
-    "b": "Quentin",
-    "w": 11
-   },
-   {
     "a": "Eddie",
     "b": "Quayne",
-    "w": 11
+    "w": 12
+   },
+   {
+    "a": "Quayne",
+    "b": "Quentin",
+    "w": 10
    },
    {
     "a": "Heccomb",
     "b": "Matchett",
-    "w": 11
+    "w": 10
    },
    {
     "a": "Daphne",
@@ -795,13 +795,13 @@
     "w": 9
    },
    {
-    "a": "Brutt",
-    "b": "Heccomb",
-    "w": 8
-   },
-   {
     "a": "Dickie",
     "b": "Thomas",
+    "w": 9
+   },
+   {
+    "a": "Brutt",
+    "b": "Heccomb",
     "w": 8
    },
    {
@@ -815,6 +815,11 @@
     "w": 6
    },
    {
+    "a": "Anna",
+    "b": "Cecil",
+    "w": 6
+   },
+   {
     "a": "Brutt",
     "b": "Quayne",
     "w": 5
@@ -825,9 +830,9 @@
     "w": 5
    },
    {
-    "a": "Anna",
-    "b": "Cecil",
-    "w": 5
+    "a": "Heccomb",
+    "b": "Quentin",
+    "w": 3
    },
    {
     "a": "Brutt",

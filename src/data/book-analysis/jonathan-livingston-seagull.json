@@ -1,0 +1,352 @@
+{
+ "slug": "jonathan-livingston-seagull",
+ "source": {
+  "name": "HathiTrust",
+  "id": "uva.x000461275",
+  "title": "Jonathan Livingston Seagull.",
+  "url": "https://babel.hathitrust.org/cgi/pt?id=uva.x000461275",
+  "edition": "1970"
+ },
+ "method": "word-counts",
+ "auto": true,
+ "role": "page",
+ "label": null,
+ "words": 9149,
+ "sentences": 708,
+ "pages": 94,
+ "hours_silent": 0.6,
+ "hours_aloud": 1.0,
+ "difficulty": {
+  "fk_grade": 4.7,
+  "words_per_sentence": 12.9,
+  "median_sentence": null,
+  "long_sentence_share": null,
+  "syllables_per_word": 1.3
+ },
+ "dialogue_share": null,
+ "generated": "2026-12-10",
+ "vocabulary": {
+  "unique_words": 1551,
+  "ttr_1000": 0.396,
+  "rare_share": 0.0167,
+  "distinctive": [
+   {
+    "w": "gull",
+    "n": 52
+   },
+   {
+    "w": "gulls",
+    "n": 35
+   },
+   {
+    "w": "feathers",
+    "n": 11
+   },
+   {
+    "w": "wings",
+    "n": 29
+   },
+   {
+    "w": "instructor",
+    "n": 11
+   },
+   {
+    "w": "flew",
+    "n": 15
+   },
+   {
+    "w": "dive",
+    "n": 11
+   },
+   {
+    "w": "thousand",
+    "n": 27
+   },
+   {
+    "w": "curve",
+    "n": 8
+   },
+   {
+    "w": "flying",
+    "n": 25
+   },
+   {
+    "w": "heaven",
+    "n": 16
+   },
+   {
+    "w": "hundred",
+    "n": 21
+   },
+   {
+    "w": "sand",
+    "n": 10
+   },
+   {
+    "w": "wing",
+    "n": 12
+   },
+   {
+    "w": "flight",
+    "n": 20
+   },
+   {
+    "w": "speed",
+    "n": 27
+   },
+   {
+    "w": "feet",
+    "n": 26
+   },
+   {
+    "w": "bird",
+    "n": 11
+   },
+   {
+    "w": "learned",
+    "n": 18
+   },
+   {
+    "w": "wind",
+    "n": 16
+   },
+   {
+    "w": "birds",
+    "n": 9
+   },
+   {
+    "w": "miles",
+    "n": 22
+   },
+   {
+    "w": "stood",
+    "n": 8
+   },
+   {
+    "w": "toward",
+    "n": 9
+   }
+  ],
+  "words_to_know": [
+   {
+    "w": "gulls",
+    "n": 35
+   },
+   {
+    "w": "wingtips",
+    "n": 7
+   },
+   {
+    "w": "wingtip",
+    "n": 7
+   },
+   {
+    "w": "seagulls",
+    "n": 7
+   },
+   {
+    "w": "sighed",
+    "n": 4
+   },
+   {
+    "w": "streamlined",
+    "n": 3
+   },
+   {
+    "w": "irresponsibility",
+    "n": 3
+   },
+   {
+    "w": "glowed",
+    "n": 3
+   },
+   {
+    "w": "flocked",
+    "n": 3
+   },
+   {
+    "w": "flapping",
+    "n": 3
+   },
+   {
+    "w": "aerobatics",
+    "n": 3
+   }
+  ]
+ },
+ "arc": {
+  "points": [
+   -1.533,
+   -1.515,
+   -1.519,
+   -1.44,
+   -1.4,
+   -1.317,
+   -1.247,
+   -1.228,
+   -1.282,
+   -1.339,
+   -1.315,
+   -1.265,
+   -1.276,
+   -1.242,
+   -1.207,
+   -1.124,
+   -0.963,
+   -0.773,
+   -0.583,
+   -0.508,
+   -0.445,
+   -0.404,
+   -0.406,
+   -0.408,
+   -0.407,
+   -0.446,
+   -0.365,
+   -0.285,
+   -0.014,
+   0.253,
+   0.527,
+   0.841,
+   1.155,
+   1.429,
+   1.702,
+   1.743,
+   1.87,
+   1.733,
+   1.598,
+   1.579,
+   1.54,
+   1.502,
+   1.39,
+   1.278,
+   1.355,
+   1.259,
+   1.294,
+   1.405,
+   1.295,
+   1.259,
+   1.224,
+   1.208,
+   1.265,
+   1.175,
+   1.224,
+   1.274,
+   1.173,
+   1.201,
+   1.079,
+   0.964,
+   0.893,
+   0.647,
+   0.475,
+   0.267,
+   0.059,
+   -0.043,
+   -0.186,
+   -0.254,
+   -0.351,
+   -0.448,
+   -0.414,
+   -0.349,
+   -0.37,
+   -0.334,
+   -0.359,
+   -0.364,
+   -0.295,
+   -0.188,
+   -0.087,
+   -0.015,
+   -0.006,
+   0.024,
+   -0.059,
+   -0.145,
+   -0.231,
+   -0.465,
+   -0.697,
+   -0.919,
+   -1.131,
+   -1.312,
+   -1.309,
+   -1.249,
+   -1.109,
+   -0.951,
+   -0.695,
+   -0.451,
+   -0.304,
+   -0.125,
+   0.113,
+   0.201
+  ],
+  "chapter_marks": [],
+  "method": "VADER word sentiment on each page's word counts (no text), 100 equal slices, smoothed, z-scored"
+ },
+ "cast": {
+  "nodes": [
+   {
+    "id": "Jonathan",
+    "mentions": 98,
+    "first_chapter": 1,
+    "by_chapter": [
+     8,
+     6,
+     9,
+     10,
+     10,
+     17,
+     9,
+     10,
+     11,
+     8
+    ]
+   },
+   {
+    "id": "Fletcher",
+    "mentions": 33,
+    "first_chapter": 7,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     8,
+     6,
+     6,
+     13
+    ]
+   },
+   {
+    "id": "Chiang",
+    "mentions": 15,
+    "first_chapter": 5,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     0,
+     3,
+     10,
+     2,
+     0,
+     0,
+     0
+    ]
+   }
+  ],
+  "edges": [
+   {
+    "a": "Fletcher",
+    "b": "Jonathan",
+    "w": 12
+   },
+   {
+    "a": "Chiang",
+    "b": "Jonathan",
+    "w": 6
+   }
+  ],
+  "slices": 10,
+  "method": "The most-named proper nouns in HathiTrust's per-page word counts (can include places). Two are linked when named on the same page 3+ times. Columns are tenths of the book."
+ }
+}

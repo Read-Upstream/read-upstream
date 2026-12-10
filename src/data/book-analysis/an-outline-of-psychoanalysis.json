@@ -1,0 +1,359 @@
+{
+ "slug": "an-outline-of-psychoanalysis",
+ "source": {
+  "name": "HathiTrust",
+  "id": "umn.31951000133268v",
+  "title": "An outline of psychoanalysis.",
+  "url": "https://babel.hathitrust.org/cgi/pt?id=umn.31951000133268v",
+  "edition": "1949"
+ },
+ "method": "word-counts",
+ "auto": true,
+ "role": "page",
+ "label": null,
+ "words": 24914,
+ "sentences": 911,
+ "pages": 121,
+ "hours_silent": 1.7,
+ "hours_aloud": 2.8,
+ "difficulty": {
+  "fk_grade": 13.9,
+  "words_per_sentence": 27.3,
+  "median_sentence": null,
+  "long_sentence_share": null,
+  "syllables_per_word": 1.6
+ },
+ "dialogue_share": null,
+ "generated": "2026-12-10",
+ "vocabulary": {
+  "unique_words": 3407,
+  "ttr_1000": 0.414,
+  "rare_share": 0.0299,
+  "distinctive": [
+   {
+    "w": "preconscious",
+    "n": 33
+   },
+   {
+    "w": "superego",
+    "n": 41
+   },
+   {
+    "w": "libidinal",
+    "n": 8
+   },
+   {
+    "w": "neuroses",
+    "n": 28
+   },
+   {
+    "w": "psychoses",
+    "n": 8
+   },
+   {
+    "w": "instinctual",
+    "n": 23
+   },
+   {
+    "w": "psychical",
+    "n": 13
+   },
+   {
+    "w": "transference",
+    "n": 20
+   },
+   {
+    "w": "castration",
+    "n": 19
+   },
+   {
+    "w": "resistances",
+    "n": 11
+   },
+   {
+    "w": "libido",
+    "n": 25
+   },
+   {
+    "w": "psychoanalysis",
+    "n": 25
+   },
+   {
+    "w": "infantile",
+    "n": 13
+   },
+   {
+    "w": "somatic",
+    "n": 8
+   },
+   {
+    "w": "genitals",
+    "n": 15
+   },
+   {
+    "w": "neurotic",
+    "n": 11
+   },
+   {
+    "w": "unconscious",
+    "n": 73
+   },
+   {
+    "w": "instincts",
+    "n": 31
+   },
+   {
+    "w": "impulses",
+    "n": 13
+   },
+   {
+    "w": "instinct",
+    "n": 37
+   },
+   {
+    "w": "analytic",
+    "n": 9
+   },
+   {
+    "w": "repressed",
+    "n": 8
+   },
+   {
+    "w": "dreamer",
+    "n": 8
+   },
+   {
+    "w": "apparatus",
+    "n": 22
+   }
+  ],
+  "words_to_know": [
+   {
+    "w": "superego",
+    "n": 41
+   },
+   {
+    "w": "neuroses",
+    "n": 28
+   },
+   {
+    "w": "psychoanalysis",
+    "n": 25
+   },
+   {
+    "w": "libido",
+    "n": 25
+   },
+   {
+    "w": "instinctual",
+    "n": 23
+   },
+   {
+    "w": "transference",
+    "n": 20
+   },
+   {
+    "w": "castration",
+    "n": 19
+   },
+   {
+    "w": "genitals",
+    "n": 15
+   },
+   {
+    "w": "psychical",
+    "n": 13
+   },
+   {
+    "w": "infantile",
+    "n": 13
+   },
+   {
+    "w": "impulses",
+    "n": 13
+   },
+   {
+    "w": "resistances",
+    "n": 11
+   },
+   {
+    "w": "neurotic",
+    "n": 11
+   },
+   {
+    "w": "somatic",
+    "n": 8
+   },
+   {
+    "w": "repressed",
+    "n": 8
+   },
+   {
+    "w": "dreamer",
+    "n": 8
+   },
+   {
+    "w": "repressions",
+    "n": 7
+   },
+   {
+    "w": "psychosis",
+    "n": 7
+   },
+   {
+    "w": "phylogenetic",
+    "n": 7
+   },
+   {
+    "w": "phallic",
+    "n": 7
+   },
+   {
+    "w": "latent",
+    "n": 6
+   },
+   {
+    "w": "intelligible",
+    "n": 6
+   },
+   {
+    "w": "hitherto",
+    "n": 6
+   },
+   {
+    "w": "excitations",
+    "n": 6
+   },
+   {
+    "w": "excitation",
+    "n": 6
+   },
+   {
+    "w": "etiology",
+    "n": 6
+   },
+   {
+    "w": "precondition",
+    "n": 5
+   },
+   {
+    "w": "undergoes",
+    "n": 4
+   },
+   {
+    "w": "sensations",
+    "n": 4
+   },
+   {
+    "w": "residues",
+    "n": 4
+   }
+  ]
+ },
+ "arc": {
+  "points": [
+   0.974,
+   0.654,
+   0.53,
+   0.446,
+   0.348,
+   0.125,
+   -0.086,
+   -0.253,
+   -0.348,
+   -0.245,
+   0.001,
+   0.107,
+   0.123,
+   0.185,
+   0.261,
+   0.371,
+   0.5,
+   0.626,
+   0.683,
+   0.643,
+   0.694,
+   0.863,
+   1.018,
+   1.171,
+   1.269,
+   1.375,
+   1.486,
+   1.584,
+   1.735,
+   1.845,
+   1.938,
+   2.027,
+   2.074,
+   2.102,
+   2.028,
+   1.9,
+   1.747,
+   1.583,
+   1.409,
+   1.208,
+   0.966,
+   0.734,
+   0.541,
+   0.439,
+   0.375,
+   0.352,
+   0.254,
+   0.145,
+   0.01,
+   -0.034,
+   -0.138,
+   -0.264,
+   -0.412,
+   -0.608,
+   -0.934,
+   -1.132,
+   -1.263,
+   -1.348,
+   -1.467,
+   -1.465,
+   -1.366,
+   -1.24,
+   -1.09,
+   -0.779,
+   -0.588,
+   -0.47,
+   -0.371,
+   -0.344,
+   -0.355,
+   -0.463,
+   -0.602,
+   -0.657,
+   -0.771,
+   -0.804,
+   -0.766,
+   -0.675,
+   -0.463,
+   -0.327,
+   -0.241,
+   -0.175,
+   -0.153,
+   -0.132,
+   -0.161,
+   -0.253,
+   -0.444,
+   -0.77,
+   -0.979,
+   -1.073,
+   -1.106,
+   -1.192,
+   -1.299,
+   -1.377,
+   -1.404,
+   -1.38,
+   -1.242,
+   -1.185,
+   -1.176,
+   -1.211,
+   -1.209,
+   -1.162
+  ],
+  "chapter_marks": [],
+  "method": "VADER word sentiment on each page's word counts (no text), 100 equal slices, smoothed, z-scored"
+ }
+}

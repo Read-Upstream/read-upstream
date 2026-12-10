@@ -1,0 +1,871 @@
+{
+ "slug": "captain-corellis-mandolin",
+ "source": {
+  "name": "HathiTrust",
+  "id": "mdp.39015055116191",
+  "title": "Captain Corelli's mandolin /",
+  "url": "https://babel.hathitrust.org/cgi/pt?id=mdp.39015055116191",
+  "edition": "1995"
+ },
+ "method": "word-counts",
+ "auto": true,
+ "role": "page",
+ "label": null,
+ "words": 188717,
+ "sentences": 10603,
+ "pages": 464,
+ "hours_silent": 12.6,
+ "hours_aloud": 21.0,
+ "difficulty": {
+  "fk_grade": 8.0,
+  "words_per_sentence": 17.8,
+  "median_sentence": null,
+  "long_sentence_share": null,
+  "syllables_per_word": 1.41
+ },
+ "dialogue_share": null,
+ "generated": "2026-12-10",
+ "vocabulary": {
+  "unique_words": 15347,
+  "ttr_1000": 0.447,
+  "rare_share": 0.0474,
+  "distinctive": [
+   {
+    "w": "puttana",
+    "n": 11
+   },
+   {
+    "w": "puttees",
+    "n": 8
+   },
+   {
+    "w": "mandolin",
+    "n": 86
+   },
+   {
+    "w": "whitebait",
+    "n": 8
+   },
+   {
+    "w": "taverna",
+    "n": 14
+   },
+   {
+    "w": "derringer",
+    "n": 10
+   },
+   {
+    "w": "perspiring",
+    "n": 9
+   },
+   {
+    "w": "forefinger",
+    "n": 14
+   },
+   {
+    "w": "reproached",
+    "n": 8
+   },
+   {
+    "w": "tremolo",
+    "n": 11
+   },
+   {
+    "w": "marten",
+    "n": 19
+   },
+   {
+    "w": "clambered",
+    "n": 9
+   },
+   {
+    "w": "winced",
+    "n": 9
+   },
+   {
+    "w": "beheld",
+    "n": 12
+   },
+   {
+    "w": "exclaimed",
+    "n": 39
+   },
+   {
+    "w": "maquis",
+    "n": 9
+   },
+   {
+    "w": "waistcoat",
+    "n": 14
+   },
+   {
+    "w": "shuddered",
+    "n": 9
+   },
+   {
+    "w": "enquired",
+    "n": 8
+   },
+   {
+    "w": "peered",
+    "n": 12
+   },
+   {
+    "w": "snails",
+    "n": 47
+   },
+   {
+    "w": "glared",
+    "n": 9
+   },
+   {
+    "w": "clutched",
+    "n": 12
+   },
+   {
+    "w": "astonishment",
+    "n": 15
+   }
+  ],
+  "words_to_know": [
+   {
+    "w": "mandolin",
+    "n": 86
+   },
+   {
+    "w": "snails",
+    "n": 47
+   },
+   {
+    "w": "exclaimed",
+    "n": 39
+   },
+   {
+    "w": "sighed",
+    "n": 22
+   },
+   {
+    "w": "leapt",
+    "n": 20
+   },
+   {
+    "w": "marten",
+    "n": 19
+   },
+   {
+    "w": "backside",
+    "n": 18
+   },
+   {
+    "w": "astonishment",
+    "n": 15
+   },
+   {
+    "w": "waistcoat",
+    "n": 14
+   },
+   {
+    "w": "taverna",
+    "n": 14
+   },
+   {
+    "w": "stroked",
+    "n": 14
+   },
+   {
+    "w": "straightened",
+    "n": 14
+   },
+   {
+    "w": "moustache",
+    "n": 14
+   },
+   {
+    "w": "groin",
+    "n": 14
+   },
+   {
+    "w": "forefinger",
+    "n": 14
+   },
+   {
+    "w": "perplexed",
+    "n": 13
+   },
+   {
+    "w": "knelt",
+    "n": 13
+   },
+   {
+    "w": "crickets",
+    "n": 13
+   },
+   {
+    "w": "brothel",
+    "n": 13
+   },
+   {
+    "w": "trembling",
+    "n": 12
+   },
+   {
+    "w": "quartermaster",
+    "n": 12
+   },
+   {
+    "w": "peered",
+    "n": 12
+   },
+   {
+    "w": "clutched",
+    "n": 12
+   },
+   {
+    "w": "beheld",
+    "n": 12
+   },
+   {
+    "w": "amazement",
+    "n": 12
+   },
+   {
+    "w": "tremolo",
+    "n": 11
+   },
+   {
+    "w": "partisans",
+    "n": 11
+   },
+   {
+    "w": "flushed",
+    "n": 11
+   },
+   {
+    "w": "dowry",
+    "n": 11
+   },
+   {
+    "w": "clutching",
+    "n": 11
+   }
+  ]
+ },
+ "arc": {
+  "points": [
+   1.816,
+   1.756,
+   1.685,
+   1.599,
+   1.551,
+   1.419,
+   1.314,
+   1.153,
+   1.034,
+   0.972,
+   0.91,
+   0.882,
+   0.894,
+   0.803,
+   0.737,
+   0.682,
+   0.63,
+   0.572,
+   0.389,
+   0.183,
+   -0.093,
+   -0.431,
+   -0.683,
+   -0.963,
+   -1.197,
+   -1.408,
+   -1.639,
+   -1.729,
+   -1.767,
+   -1.679,
+   -1.494,
+   -1.276,
+   -0.97,
+   -0.683,
+   -0.319,
+   0.032,
+   0.32,
+   0.604,
+   0.797,
+   0.913,
+   1.024,
+   1.029,
+   0.941,
+   0.7,
+   0.433,
+   0.207,
+   -0.098,
+   -0.387,
+   -0.604,
+   -0.871,
+   -1.018,
+   -1.087,
+   -1.038,
+   -0.874,
+   -0.77,
+   -0.591,
+   -0.377,
+   -0.172,
+   0.041,
+   0.191,
+   0.301,
+   0.334,
+   0.297,
+   0.316,
+   0.337,
+   0.302,
+   0.183,
+   0.016,
+   -0.235,
+   -0.424,
+   -0.567,
+   -0.661,
+   -0.768,
+   -0.918,
+   -1.081,
+   -1.209,
+   -1.244,
+   -1.188,
+   -1.136,
+   -1.125,
+   -1.171,
+   -1.258,
+   -1.323,
+   -1.256,
+   -1.128,
+   -0.954,
+   -0.743,
+   -0.567,
+   -0.286,
+   0.003,
+   0.372,
+   0.795,
+   1.096,
+   1.35,
+   1.466,
+   1.496,
+   1.593,
+   1.627,
+   1.683,
+   1.679
+  ],
+  "chapter_marks": [],
+  "method": "VADER word sentiment on each page's word counts (no text), 100 equal slices, smoothed, z-scored"
+ },
+ "cast": {
+  "nodes": [
+   {
+    "id": "Pelagia",
+    "mentions": 665,
+    "first_chapter": 1,
+    "by_chapter": [
+     19,
+     57,
+     30,
+     111,
+     94,
+     60,
+     63,
+     68,
+     91,
+     72
+    ]
+   },
+   {
+    "id": "Corelli",
+    "mentions": 232,
+    "first_chapter": 1,
+    "by_chapter": [
+     2,
+     0,
+     1,
+     23,
+     36,
+     26,
+     51,
+     38,
+     32,
+     23
+    ]
+   },
+   {
+    "id": "Mandras",
+    "mentions": 208,
+    "first_chapter": 1,
+    "by_chapter": [
+     5,
+     57,
+     26,
+     48,
+     42,
+     8,
+     4,
+     0,
+     16,
+     2
+    ]
+   },
+   {
+    "id": "Carlo",
+    "mentions": 146,
+    "first_chapter": 1,
+    "by_chapter": [
+     4,
+     1,
+     3,
+     11,
+     17,
+     17,
+     29,
+     44,
+     10,
+     10
+    ]
+   },
+   {
+    "id": "Iannis",
+    "mentions": 132,
+    "first_chapter": 1,
+    "by_chapter": [
+     17,
+     15,
+     4,
+     7,
+     4,
+     0,
+     13,
+     7,
+     8,
+     57
+    ]
+   },
+   {
+    "id": "Drosoula",
+    "mentions": 109,
+    "first_chapter": 4,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     44,
+     2,
+     5,
+     1,
+     0,
+     29,
+     28
+    ]
+   },
+   {
+    "id": "Greece",
+    "mentions": 99,
+    "first_chapter": 1,
+    "by_chapter": [
+     26,
+     5,
+     22,
+     7,
+     1,
+     12,
+     7,
+     4,
+     10,
+     5
+    ]
+   },
+   {
+    "id": "Antonia",
+    "mentions": 89,
+    "first_chapter": 1,
+    "by_chapter": [
+     2,
+     0,
+     0,
+     3,
+     3,
+     6,
+     2,
+     4,
+     24,
+     45
+    ]
+   },
+   {
+    "id": "Francesco",
+    "mentions": 87,
+    "first_chapter": 1,
+    "by_chapter": [
+     3,
+     29,
+     41,
+     3,
+     3,
+     0,
+     3,
+     4,
+     1,
+     0
+    ]
+   },
+   {
+    "id": "Lemoni",
+    "mentions": 85,
+    "first_chapter": 1,
+    "by_chapter": [
+     5,
+     28,
+     8,
+     0,
+     6,
+     19,
+     8,
+     4,
+     3,
+     4
+    ]
+   },
+   {
+    "id": "Antonio",
+    "mentions": 83,
+    "first_chapter": 3,
+    "by_chapter": [
+     0,
+     0,
+     1,
+     9,
+     3,
+     3,
+     7,
+     24,
+     19,
+     17
+    ]
+   },
+   {
+    "id": "Kokolios",
+    "mentions": 75,
+    "first_chapter": 1,
+    "by_chapter": [
+     2,
+     28,
+     4,
+     6,
+     1,
+     3,
+     19,
+     5,
+     5,
+     2
+    ]
+   }
+  ],
+  "edges": [
+   {
+    "a": "Corelli",
+    "b": "Pelagia",
+    "w": 85
+   },
+   {
+    "a": "Mandras",
+    "b": "Pelagia",
+    "w": 70
+   },
+   {
+    "a": "Iannis",
+    "b": "Pelagia",
+    "w": 59
+   },
+   {
+    "a": "Carlo",
+    "b": "Pelagia",
+    "w": 57
+   },
+   {
+    "a": "Drosoula",
+    "b": "Pelagia",
+    "w": 50
+   },
+   {
+    "a": "Antonio",
+    "b": "Pelagia",
+    "w": 49
+   },
+   {
+    "a": "Antonia",
+    "b": "Pelagia",
+    "w": 45
+   },
+   {
+    "a": "Antonio",
+    "b": "Corelli",
+    "w": 45
+   },
+   {
+    "a": "Carlo",
+    "b": "Corelli",
+    "w": 43
+   },
+   {
+    "a": "Lemoni",
+    "b": "Pelagia",
+    "w": 31
+   },
+   {
+    "a": "Kokolios",
+    "b": "Pelagia",
+    "w": 31
+   },
+   {
+    "a": "Greece",
+    "b": "Pelagia",
+    "w": 29
+   },
+   {
+    "a": "Antonio",
+    "b": "Carlo",
+    "w": 29
+   },
+   {
+    "a": "Drosoula",
+    "b": "Mandras",
+    "w": 23
+   },
+   {
+    "a": "Antonia",
+    "b": "Drosoula",
+    "w": 20
+   },
+   {
+    "a": "Iannis",
+    "b": "Mandras",
+    "w": 15
+   },
+   {
+    "a": "Antonia",
+    "b": "Iannis",
+    "w": 15
+   },
+   {
+    "a": "Corelli",
+    "b": "Iannis",
+    "w": 14
+   },
+   {
+    "a": "Antonia",
+    "b": "Corelli",
+    "w": 13
+   },
+   {
+    "a": "Corelli",
+    "b": "Lemoni",
+    "w": 13
+   },
+   {
+    "a": "Iannis",
+    "b": "Kokolios",
+    "w": 12
+   },
+   {
+    "a": "Carlo",
+    "b": "Iannis",
+    "w": 11
+   },
+   {
+    "a": "Carlo",
+    "b": "Francesco",
+    "w": 11
+   },
+   {
+    "a": "Francesco",
+    "b": "Pelagia",
+    "w": 11
+   },
+   {
+    "a": "Greece",
+    "b": "Mandras",
+    "w": 11
+   },
+   {
+    "a": "Antonio",
+    "b": "Iannis",
+    "w": 11
+   },
+   {
+    "a": "Antonia",
+    "b": "Carlo",
+    "w": 10
+   },
+   {
+    "a": "Francesco",
+    "b": "Greece",
+    "w": 10
+   },
+   {
+    "a": "Lemoni",
+    "b": "Mandras",
+    "w": 10
+   },
+   {
+    "a": "Drosoula",
+    "b": "Iannis",
+    "w": 10
+   },
+   {
+    "a": "Corelli",
+    "b": "Kokolios",
+    "w": 10
+   },
+   {
+    "a": "Antonia",
+    "b": "Antonio",
+    "w": 10
+   },
+   {
+    "a": "Kokolios",
+    "b": "Mandras",
+    "w": 9
+   },
+   {
+    "a": "Antonio",
+    "b": "Drosoula",
+    "w": 9
+   },
+   {
+    "a": "Carlo",
+    "b": "Greece",
+    "w": 8
+   },
+   {
+    "a": "Iannis",
+    "b": "Lemoni",
+    "w": 8
+   },
+   {
+    "a": "Kokolios",
+    "b": "Lemoni",
+    "w": 8
+   },
+   {
+    "a": "Corelli",
+    "b": "Greece",
+    "w": 8
+   },
+   {
+    "a": "Corelli",
+    "b": "Francesco",
+    "w": 7
+   },
+   {
+    "a": "Antonio",
+    "b": "Francesco",
+    "w": 7
+   },
+   {
+    "a": "Corelli",
+    "b": "Mandras",
+    "w": 7
+   },
+   {
+    "a": "Greece",
+    "b": "Iannis",
+    "w": 6
+   },
+   {
+    "a": "Antonio",
+    "b": "Kokolios",
+    "w": 6
+   },
+   {
+    "a": "Carlo",
+    "b": "Kokolios",
+    "w": 6
+   },
+   {
+    "a": "Drosoula",
+    "b": "Greece",
+    "w": 6
+   },
+   {
+    "a": "Carlo",
+    "b": "Lemoni",
+    "w": 6
+   },
+   {
+    "a": "Carlo",
+    "b": "Mandras",
+    "w": 5
+   },
+   {
+    "a": "Carlo",
+    "b": "Drosoula",
+    "w": 5
+   },
+   {
+    "a": "Antonio",
+    "b": "Mandras",
+    "w": 5
+   },
+   {
+    "a": "Antonia",
+    "b": "Lemoni",
+    "w": 5
+   },
+   {
+    "a": "Antonia",
+    "b": "Greece",
+    "w": 5
+   },
+   {
+    "a": "Corelli",
+    "b": "Drosoula",
+    "w": 5
+   },
+   {
+    "a": "Antonio",
+    "b": "Lemoni",
+    "w": 4
+   },
+   {
+    "a": "Antonio",
+    "b": "Greece",
+    "w": 4
+   },
+   {
+    "a": "Antonia",
+    "b": "Mandras",
+    "w": 4
+   },
+   {
+    "a": "Greece",
+    "b": "Kokolios",
+    "w": 3
+   },
+   {
+    "a": "Francesco",
+    "b": "Mandras",
+    "w": 3
+   },
+   {
+    "a": "Drosoula",
+    "b": "Kokolios",
+    "w": 3
+   },
+   {
+    "a": "Antonia",
+    "b": "Kokolios",
+    "w": 3
+   },
+   {
+    "a": "Drosoula",
+    "b": "Lemoni",
+    "w": 3
+   }
+  ],
+  "slices": 10,
+  "method": "The most-named proper nouns in HathiTrust's per-page word counts (can include places). Two are linked when named on the same page 3+ times. Columns are tenths of the book."
+ }
+}

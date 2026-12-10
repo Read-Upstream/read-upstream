@@ -1,0 +1,335 @@
+{
+ "slug": "a-mathematicians-apology",
+ "source": {
+  "name": "HathiTrust",
+  "id": "uva.x001445931",
+  "title": "A mathematician's apology,",
+  "url": "https://babel.hathitrust.org/cgi/pt?id=uva.x001445931",
+  "edition": "1940"
+ },
+ "method": "word-counts",
+ "auto": true,
+ "role": "page",
+ "label": null,
+ "words": 16488,
+ "sentences": 750,
+ "pages": 95,
+ "hours_silent": 1.1,
+ "hours_aloud": 1.8,
+ "difficulty": {
+  "fk_grade": 11.5,
+  "words_per_sentence": 22.0,
+  "median_sentence": null,
+  "long_sentence_share": null,
+  "syllables_per_word": 1.57
+ },
+ "dialogue_share": null,
+ "generated": "2026-12-10",
+ "vocabulary": {
+  "unique_words": 2585,
+  "ttr_1000": 0.391,
+  "rare_share": 0.0286,
+  "distinctive": [
+   {
+    "w": "theorems",
+    "n": 32
+   },
+   {
+    "w": "mathematician",
+    "n": 60
+   },
+   {
+    "w": "mathematicians",
+    "n": 42
+   },
+   {
+    "w": "generality",
+    "n": 9
+   },
+   {
+    "w": "primes",
+    "n": 14
+   },
+   {
+    "w": "mathematics",
+    "n": 176
+   },
+   {
+    "w": "theorem",
+    "n": 49
+   },
+   {
+    "w": "integers",
+    "n": 9
+   },
+   {
+    "w": "mathematical",
+    "n": 65
+   },
+   {
+    "w": "arithmetic",
+    "n": 11
+   },
+   {
+    "w": "physicists",
+    "n": 8
+   },
+   {
+    "w": "physicist",
+    "n": 8
+   },
+   {
+    "w": "geometry",
+    "n": 22
+   },
+   {
+    "w": "chess",
+    "n": 22
+   },
+   {
+    "w": "physiology",
+    "n": 10
+   },
+   {
+    "w": "seriousness",
+    "n": 8
+   },
+   {
+    "w": "trivial",
+    "n": 10
+   },
+   {
+    "w": "ambition",
+    "n": 9
+   },
+   {
+    "w": "aesthetic",
+    "n": 11
+   },
+   {
+    "w": "dull",
+    "n": 8
+   },
+   {
+    "w": "pure",
+    "n": 28
+   },
+   {
+    "w": "lecture",
+    "n": 8
+   },
+   {
+    "w": "useful",
+    "n": 28
+   },
+   {
+    "w": "suppose",
+    "n": 19
+   }
+  ],
+  "words_to_know": [
+   {
+    "w": "mathematician",
+    "n": 60
+   },
+   {
+    "w": "mathematicians",
+    "n": 42
+   },
+   {
+    "w": "theorems",
+    "n": 32
+   },
+   {
+    "w": "primes",
+    "n": 14
+   },
+   {
+    "w": "integers",
+    "n": 9
+   },
+   {
+    "w": "generality",
+    "n": 9
+   },
+   {
+    "w": "paradoxical",
+    "n": 4
+   },
+   {
+    "w": "logicians",
+    "n": 4
+   },
+   {
+    "w": "geometries",
+    "n": 4
+   },
+   {
+    "w": "generalization",
+    "n": 4
+   },
+   {
+    "w": "eclipses",
+    "n": 4
+   },
+   {
+    "w": "divisible",
+    "n": 4
+   },
+   {
+    "w": "uselessness",
+    "n": 3
+   },
+   {
+    "w": "supposing",
+    "n": 3
+   },
+   {
+    "w": "superstition",
+    "n": 3
+   },
+   {
+    "w": "stratum",
+    "n": 3
+   },
+   {
+    "w": "reductio",
+    "n": 3
+   },
+   {
+    "w": "physiologists",
+    "n": 3
+   },
+   {
+    "w": "multiples",
+    "n": 3
+   },
+   {
+    "w": "misconception",
+    "n": 3
+   },
+   {
+    "w": "intelligible",
+    "n": 3
+   },
+   {
+    "w": "humbler",
+    "n": 3
+   },
+   {
+    "w": "exaggerate",
+    "n": 3
+   },
+   {
+    "w": "absurdum",
+    "n": 3
+   }
+  ]
+ },
+ "arc": {
+  "points": [
+   -2.516,
+   -2.418,
+   -2.176,
+   -1.98,
+   -1.742,
+   -1.419,
+   -1.059,
+   -0.688,
+   -0.294,
+   0.014,
+   0.269,
+   0.433,
+   0.648,
+   0.758,
+   0.901,
+   0.937,
+   1.031,
+   1.101,
+   1.243,
+   1.454,
+   1.573,
+   1.531,
+   1.459,
+   1.291,
+   1.239,
+   1.088,
+   1.029,
+   0.939,
+   0.695,
+   0.469,
+   0.285,
+   0.138,
+   0.076,
+   -0.063,
+   -0.2,
+   -0.461,
+   -0.651,
+   -0.677,
+   -0.628,
+   -0.489,
+   -0.342,
+   -0.291,
+   -0.224,
+   -0.115,
+   -0.043,
+   -0.107,
+   -0.218,
+   -0.458,
+   -0.7,
+   -0.888,
+   -0.938,
+   -0.965,
+   -0.96,
+   -0.775,
+   -0.536,
+   -0.373,
+   -0.042,
+   0.239,
+   0.414,
+   0.52,
+   0.618,
+   0.602,
+   0.512,
+   0.415,
+   0.416,
+   0.284,
+   0.273,
+   0.45,
+   0.542,
+   0.663,
+   0.907,
+   1.091,
+   1.314,
+   1.471,
+   1.676,
+   1.663,
+   1.365,
+   1.086,
+   0.66,
+   0.111,
+   -0.435,
+   -0.913,
+   -1.375,
+   -1.804,
+   -2.054,
+   -2.086,
+   -1.959,
+   -1.626,
+   -1.225,
+   -0.71,
+   -0.436,
+   -0.12,
+   0.182,
+   0.35,
+   0.457,
+   0.419,
+   0.371,
+   0.31,
+   0.105,
+   0.096
+  ],
+  "chapter_marks": [],
+  "method": "VADER word sentiment on each page's word counts (no text), 100 equal slices, smoothed, z-scored"
+ }
+}

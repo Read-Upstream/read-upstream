@@ -2,231 +2,207 @@
  "slug": "the-decameron",
  "source": {
   "name": "HathiTrust",
-  "id": "mdp.39015002333014",
-  "title": "The Decameron /",
-  "url": "https://babel.hathitrust.org/cgi/pt?id=mdp.39015002333014",
-  "edition": "1948"
+  "id": "uc1.31822030126577",
+  "title": "The Decameron;",
+  "url": "https://babel.hathitrust.org/cgi/pt?id=uc1.31822030126577",
+  "edition": "1947"
  },
  "method": "word-counts",
  "auto": true,
  "role": "page",
  "label": null,
- "words": 307363,
- "sentences": 7635,
- "pages": 845,
- "hours_silent": 20.5,
- "hours_aloud": 34.2,
+ "words": 274045,
+ "sentences": 6409,
+ "pages": 540,
+ "hours_silent": 18.3,
+ "hours_aloud": 30.4,
  "difficulty": {
-  "fk_grade": 16.2,
-  "words_per_sentence": 40.3,
+  "fk_grade": 17.1,
+  "words_per_sentence": 42.8,
   "median_sentence": null,
   "long_sentence_share": null,
-  "syllables_per_word": 1.37
+  "syllables_per_word": 1.36
  },
  "dialogue_share": null,
  "generated": "2026-12-10",
  "vocabulary": {
-  "unique_words": 13404,
-  "ttr_1000": 0.412,
-  "rare_share": 0.0619,
+  "unique_words": 10853,
+  "ttr_1000": 0.403,
+  "rare_share": 0.06,
   "distinctive": [
    {
     "w": "whenas",
-    "n": 266
+    "n": 249
    },
    {
     "w": "betook",
-    "n": 155
+    "n": 149
    },
    {
     "w": "bethought",
-    "n": 92
+    "n": 91
    },
    {
     "w": "aforetime",
-    "n": 55
+    "n": 56
    },
    {
     "w": "pleaseth",
-    "n": 63
+    "n": 56
    },
    {
     "w": "kinsfolk",
-    "n": 79
+    "n": 73
    },
    {
     "w": "nowise",
-    "n": 42
-   },
-   {
-    "w": "lovesome",
-    "n": 33
+    "n": 41
    },
    {
     "w": "privily",
-    "n": 46
+    "n": 45
+   },
+   {
+    "w": "lovesome",
+    "n": 26
    },
    {
     "w": "amain",
-    "n": 43
+    "n": 37
    },
    {
     "w": "otherwhere",
-    "n": 18
+    "n": 16
    },
    {
     "w": "belike",
-    "n": 88
-   },
-   {
-    "w": "mayst",
-    "n": 65
+    "n": 81
    },
    {
     "w": "whereat",
     "n": 57
    },
    {
-    "w": "seignory",
+    "w": "mayst",
+    "n": 59
+   },
+   {
+    "w": "whereto",
+    "n": 76
+   },
+   {
+    "w": "besought",
+    "n": 56
+   },
+   {
+    "w": "sendeth",
     "n": 16
    },
    {
     "w": "betake",
-    "n": 35
-   },
-   {
-    "w": "discoursed",
-    "n": 32
-   },
-   {
-    "w": "sendeth",
-    "n": 18
-   },
-   {
-    "w": "whereto",
-    "n": 80
-   },
-   {
-    "w": "besought",
-    "n": 54
+    "n": 29
    },
    {
     "w": "seemeth",
-    "n": 28
-   },
-   {
-    "w": "appeareth",
-    "n": 18
+    "n": 25
    },
    {
     "w": "thinkest",
     "n": 22
    },
    {
-    "w": "leaveth",
-    "n": 11
+    "w": "seignory",
+    "n": 10
+   },
+   {
+    "w": "wherefore",
+    "n": 549
+   },
+   {
+    "w": "avouch",
+    "n": 14
+   },
+   {
+    "w": "behove",
+    "n": 20
    }
   ],
   "words_to_know": [
    {
     "w": "wherefore",
-    "n": 583
+    "n": 549
    },
    {
     "w": "whereupon",
-    "n": 334
+    "n": 315
    },
    {
     "w": "thither",
-    "n": 241
+    "n": 228
    },
    {
     "w": "aught",
-    "n": 217
+    "n": 197
    },
    {
     "w": "whereof",
-    "n": 183
+    "n": 168
    },
    {
     "w": "abode",
-    "n": 170
+    "n": 164
    },
    {
     "w": "goodly",
-    "n": 135
-   },
-   {
-    "w": "chanced",
-    "n": 119
-   },
-   {
-    "w": "hither",
     "n": 115
    },
    {
-    "w": "damsel",
-    "n": 103
+    "w": "chanced",
+    "n": 115
    },
    {
-    "w": "nought",
-    "n": 94
+    "w": "hither",
+    "n": 110
+   },
+   {
+    "w": "damsel",
+    "n": 99
    },
    {
     "w": "thyself",
-    "n": 93
-   },
-   {
-    "w": "enamoured",
     "n": 92
    },
    {
-    "w": "friar",
-    "n": 85
+    "w": "enamored",
+    "n": 86
    },
    {
-    "w": "thence",
+    "w": "nought",
+    "n": 83
+   },
+   {
+    "w": "friar",
     "n": 83
    },
    {
     "w": "yonder",
-    "n": 79
+    "n": 77
    },
    {
-    "w": "whither",
-    "n": 74
+    "w": "thence",
+    "n": 73
    },
    {
     "w": "befell",
-    "n": 74
-   },
-   {
-    "w": "whoso",
-    "n": 69
-   },
-   {
-    "w": "whiles",
-    "n": 68
+    "n": 72
    },
    {
     "w": "wouldst",
     "n": 67
    },
    {
-    "w": "whence",
+    "w": "whither",
     "n": 67
-   },
-   {
-    "w": "therefor",
-    "n": 67
-   },
-   {
-    "w": "sundry",
-    "n": 67
-   },
-   {
-    "w": "grievous",
-    "n": 64
    },
    {
     "w": "marvelled",
@@ -234,124 +210,148 @@
    },
    {
     "w": "incontinent",
-    "n": 61
+    "n": 63
    },
    {
-    "w": "aforesaid",
+    "w": "therefor",
     "n": 60
    },
    {
-    "w": "thereto",
-    "n": 59
+    "w": "whiles",
+    "n": 58
+   },
+   {
+    "w": "whoso",
+    "n": 57
+   },
+   {
+    "w": "grievous",
+    "n": 56
    },
    {
     "w": "fashions",
-    "n": 59
+    "n": 56
+   },
+   {
+    "w": "sundry",
+    "n": 55
+   },
+   {
+    "w": "whence",
+    "n": 54
+   },
+   {
+    "w": "thereto",
+    "n": 53
+   },
+   {
+    "w": "knowest",
+    "n": 53
    }
   ]
  },
  "arc": {
   "points": [
-   -2.343,
-   -2.161,
-   -1.921,
-   -1.656,
-   -1.347,
-   -0.919,
-   -0.436,
-   -0.075,
-   0.189,
-   0.4,
-   0.57,
-   0.577,
-   0.525,
-   0.326,
-   0.11,
-   -0.213,
-   -0.316,
-   -0.305,
-   -0.346,
-   -0.369,
-   -0.345,
-   -0.274,
-   -0.105,
-   0.061,
-   0.237,
-   0.294,
-   0.234,
-   0.264,
+   0.214,
+   0.325,
+   0.475,
+   0.517,
+   0.434,
+   0.423,
+   0.343,
+   0.25,
+   0.182,
+   0.068,
+   -0.142,
+   -0.441,
+   -0.607,
+   -0.568,
+   -0.536,
+   -0.522,
+   -0.478,
+   -0.486,
+   -0.39,
+   -0.207,
+   -0.0,
+   0.072,
+   0.066,
+   0.066,
+   0.102,
+   0.162,
    0.244,
-   0.293,
-   0.223,
-   0.04,
-   -0.075,
-   -0.119,
-   -0.229,
-   -0.311,
-   -0.492,
-   -0.619,
-   -0.843,
-   -1.006,
-   -1.118,
-   -1.259,
-   -1.424,
-   -1.434,
-   -1.395,
-   -1.339,
-   -1.226,
-   -1.053,
-   -0.893,
-   -0.696,
-   -0.476,
-   -0.28,
-   -0.173,
-   -0.097,
-   0.09,
-   0.143,
-   0.188,
-   0.276,
-   0.261,
-   0.204,
-   0.108,
-   -0.026,
-   -0.108,
-   -0.308,
-   -0.415,
-   -0.461,
-   -0.548,
-   -0.552,
-   -0.667,
-   -0.667,
-   -0.596,
+   0.164,
+   -0.027,
+   -0.198,
+   -0.219,
+   -0.314,
+   -0.455,
+   -0.582,
+   -0.846,
+   -1.102,
+   -1.219,
+   -1.267,
+   -1.321,
+   -1.493,
+   -1.508,
+   -1.442,
+   -1.404,
+   -1.257,
+   -0.973,
+   -0.849,
+   -0.75,
    -0.626,
-   -0.528,
-   -0.426,
-   -0.387,
-   -0.434,
-   -0.428,
-   -0.181,
-   -0.043,
+   -0.445,
+   -0.371,
+   -0.294,
+   -0.182,
+   -0.05,
+   -0.114,
+   -0.038,
    0.092,
-   0.319,
-   0.4,
-   0.462,
-   0.613,
-   0.959,
-   1.257,
-   1.399,
-   1.624,
-   1.749,
-   1.877,
-   2.084,
-   2.248,
-   2.279,
-   2.19,
-   2.042,
-   2.03,
-   1.964,
-   1.964,
-   1.899,
-   1.781
+   0.126,
+   0.128,
+   0.076,
+   -0.086,
+   -0.236,
+   -0.457,
+   -0.544,
+   -0.692,
+   -0.861,
+   -0.918,
+   -1.045,
+   -1.155,
+   -1.122,
+   -1.132,
+   -1.057,
+   -0.992,
+   -0.855,
+   -0.791,
+   -0.817,
+   -0.666,
+   -0.385,
+   -0.213,
+   -0.012,
+   0.173,
+   0.263,
+   0.339,
+   0.528,
+   0.877,
+   1.128,
+   1.349,
+   1.605,
+   1.785,
+   1.903,
+   2.102,
+   2.29,
+   2.394,
+   2.342,
+   2.272,
+   2.123,
+   2.02,
+   1.988,
+   1.99,
+   1.938,
+   1.827
   ],
   "chapter_marks": [],
   "method": "VADER word sentiment on each page's word counts (no text), 100 equal slices, smoothed, z-scored"
@@ -360,24 +360,24 @@
   "nodes": [
    {
     "id": "Messer",
-    "mentions": 303,
+    "mentions": 304,
     "first_chapter": 1,
     "by_chapter": [
-     32,
-     14,
+     22,
+     12,
+     22,
+     0,
      19,
-     2,
-     5,
-     69,
-     17,
+     59,
+     18,
      4,
-     32,
-     109
+     45,
+     103
     ]
    },
    {
     "id": "Calandrino",
-    "mentions": 153,
+    "mentions": 157,
     "first_chapter": 1,
     "by_chapter": [
      5,
@@ -386,15 +386,15 @@
      0,
      0,
      0,
-     0,
-     81,
-     67,
+     39,
+     45,
+     68,
      0
     ]
    },
    {
     "id": "Bruno",
-    "mentions": 112,
+    "mentions": 115,
     "first_chapter": 1,
     "by_chapter": [
      5,
@@ -403,52 +403,52 @@
      0,
      0,
      0,
-     0,
-     71,
-     36,
+     15,
+     58,
+     37,
      0
     ]
    },
    {
-    "id": "Florence",
-    "mentions": 86,
-    "first_chapter": 1,
-    "by_chapter": [
-     8,
-     9,
-     0,
-     12,
-     2,
-     15,
-     9,
-     17,
-     11,
-     3
-    ]
-   },
-   {
     "id": "Pietro",
-    "mentions": 85,
+    "mentions": 87,
     "first_chapter": 1,
     "by_chapter": [
-     7,
      3,
+     2,
      0,
      0,
-     13,
-     43,
+     23,
+     38,
      0,
-     0,
-     17,
+     1,
+     18,
      2
     ]
    },
    {
-    "id": "Torello",
-    "mentions": 76,
+    "id": "Florence",
+    "mentions": 81,
     "first_chapter": 1,
     "by_chapter": [
+     14,
+     0,
+     5,
+     5,
      2,
+     20,
+     7,
+     13,
+     12,
+     3
+    ]
+   },
+   {
+    "id": "Torello",
+    "mentions": 77,
+    "first_chapter": 1,
+    "by_chapter": [
+     1,
      0,
      0,
      0,
@@ -457,21 +457,21 @@
      0,
      0,
      0,
-     74
+     76
     ]
    },
    {
     "id": "Fra",
-    "mentions": 75,
+    "mentions": 77,
     "first_chapter": 1,
     "by_chapter": [
      4,
      0,
-     24,
-     4,
-     13,
-     7,
-     23,
+     25,
+     18,
+     0,
+     14,
+     16,
      0,
      0,
      0
@@ -479,15 +479,15 @@
    },
    {
     "id": "Ricciardo",
-    "mentions": 72,
+    "mentions": 75,
     "first_chapter": 1,
     "by_chapter": [
-     6,
+     4,
      0,
-     18,
-     26,
-     1,
-     21,
+     49,
+     0,
+     22,
+     0,
      0,
      0,
      0,
@@ -495,48 +495,48 @@
     ]
    },
    {
-    "id": "Gisippus",
-    "mentions": 69,
-    "first_chapter": 1,
-    "by_chapter": [
-     3,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     66
-    ]
-   },
-   {
     "id": "Buffalmacco",
-    "mentions": 68,
+    "mentions": 74,
     "first_chapter": 1,
     "by_chapter": [
-     5,
+     4,
      0,
      0,
      0,
      0,
      0,
-     0,
-     50,
+     13,
+     44,
      13,
      0
     ]
    },
    {
+    "id": "Gisippus",
+    "mentions": 72,
+    "first_chapter": 10,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     72
+    ]
+   },
+   {
     "id": "Tedaldo",
-    "mentions": 61,
+    "mentions": 59,
     "first_chapter": 1,
     "by_chapter": [
-     1,
-     3,
+     4,
      0,
-     57,
+     13,
+     42,
      0,
      0,
      0,
@@ -546,19 +546,19 @@
     ]
    },
    {
-    "id": "Boccaccio",
+    "id": "Currado",
     "mentions": 55,
-    "first_chapter": 1,
+    "first_chapter": 2,
     "by_chapter": [
-     17,
-     3,
-     6,
-     10,
-     4,
-     4,
-     2,
-     5,
-     4,
+     0,
+     41,
+     0,
+     0,
+     0,
+     14,
+     0,
+     0,
+     0,
      0
     ]
    }
@@ -567,77 +567,62 @@
    {
     "a": "Bruno",
     "b": "Buffalmacco",
-    "w": 32
+    "w": 28
    },
    {
     "a": "Bruno",
     "b": "Calandrino",
-    "w": 29
+    "w": 23
    },
    {
     "a": "Buffalmacco",
     "b": "Calandrino",
-    "w": 25
+    "w": 20
    },
    {
     "a": "Messer",
     "b": "Torello",
-    "w": 21
-   },
-   {
-    "a": "Messer",
-    "b": "Ricciardo",
-    "w": 15
-   },
-   {
-    "a": "Calandrino",
-    "b": "Florence",
-    "w": 13
+    "w": 14
    },
    {
     "a": "Bruno",
     "b": "Florence",
-    "w": 13
+    "w": 12
+   },
+   {
+    "a": "Messer",
+    "b": "Ricciardo",
+    "w": 12
    },
    {
     "a": "Florence",
     "b": "Messer",
+    "w": 12
+   },
+   {
+    "a": "Calandrino",
+    "b": "Florence",
     "w": 11
    },
    {
     "a": "Buffalmacco",
     "b": "Florence",
-    "w": 11
+    "w": 10
+   },
+   {
+    "a": "Currado",
+    "b": "Messer",
+    "w": 10
    },
    {
     "a": "Messer",
     "b": "Pietro",
-    "w": 9
-   },
-   {
-    "a": "Boccaccio",
-    "b": "Messer",
-    "w": 4
-   },
-   {
-    "a": "Fra",
-    "b": "Messer",
-    "w": 3
-   },
-   {
-    "a": "Florence",
-    "b": "Fra",
-    "w": 3
+    "w": 8
    },
    {
     "a": "Florence",
     "b": "Tedaldo",
-    "w": 3
-   },
-   {
-    "a": "Boccaccio",
-    "b": "Fra",
-    "w": 3
+    "w": 4
    }
   ],
   "slices": 10,

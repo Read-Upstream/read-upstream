@@ -2,45 +2,45 @@
  "slug": "on-the-genealogy-of-morals",
  "source": {
   "name": "HathiTrust",
-  "id": "hvd.32044008293268",
-  "title": "On the genealogy of morals /",
-  "url": "https://babel.hathitrust.org/cgi/pt?id=hvd.32044008293268",
-  "edition": "1989"
+  "id": "mdp.39076005295923",
+  "title": "On the genealogy of morals.",
+  "url": "https://babel.hathitrust.org/cgi/pt?id=mdp.39076005295923",
+  "edition": "1967"
  },
  "method": "word-counts",
  "auto": true,
  "role": "page",
  "label": null,
- "words": 123161,
- "sentences": 4523,
- "pages": 366,
+ "words": 122374,
+ "sentences": 4598,
+ "pages": 370,
  "hours_silent": 8.2,
- "hours_aloud": 13.7,
+ "hours_aloud": 13.6,
  "difficulty": {
-  "fk_grade": 13.1,
-  "words_per_sentence": 27.2,
+  "fk_grade": 12.9,
+  "words_per_sentence": 26.6,
   "median_sentence": null,
   "long_sentence_share": null,
-  "syllables_per_word": 1.53
+  "syllables_per_word": 1.54
  },
  "dialogue_share": null,
  "generated": "2026-12-10",
  "vocabulary": {
-  "unique_words": 11534,
-  "ttr_1000": 0.448,
-  "rare_share": 0.0481,
+  "unique_words": 11183,
+  "ttr_1000": 0.446,
+  "rare_share": 0.0476,
   "distinctive": [
    {
     "w": "ressentiment",
-    "n": 53
+    "n": 64
    },
    {
     "w": "immoralist",
-    "n": 9
+    "n": 13
    },
    {
     "w": "vengefulness",
-    "n": 13
+    "n": 17
    },
    {
     "w": "dithyramb",
@@ -48,15 +48,15 @@
    },
    {
     "w": "uncleanliness",
-    "n": 10
+    "n": 11
    },
    {
     "w": "ascetic",
-    "n": 120
+    "n": 119
    },
    {
     "w": "fati",
-    "n": 10
+    "n": 13
    },
    {
     "w": "presupposition",
@@ -75,12 +75,16 @@
     "n": 9
    },
    {
-    "w": "aphorisms",
-    "n": 16
-   },
-   {
     "w": "egoistic",
     "n": 10
+   },
+   {
+    "w": "aphorisms",
+    "n": 15
+   },
+   {
+    "w": "nobler",
+    "n": 12
    },
    {
     "w": "asceticism",
@@ -88,10 +92,6 @@
    },
    {
     "w": "fatalism",
-    "n": 11
-   },
-   {
-    "w": "nobler",
     "n": 11
    },
    {
@@ -112,25 +112,25 @@
    },
    {
     "w": "mores",
-    "n": 25
+    "n": 23
    },
    {
     "w": "pathos",
-    "n": 25
+    "n": 23
+   },
+   {
+    "w": "forgetfulness",
+    "n": 12
    },
    {
     "w": "presupposes",
     "n": 9
-   },
-   {
-    "w": "decadence",
-    "n": 22
    }
   ],
   "words_to_know": [
    {
     "w": "ascetic",
-    "n": 120
+    "n": 119
    },
    {
     "w": "hitherto",
@@ -142,7 +142,7 @@
    },
    {
     "w": "antithesis",
-    "n": 26
+    "n": 27
    },
    {
     "w": "revaluation",
@@ -150,23 +150,15 @@
    },
    {
     "w": "pathos",
-    "n": 25
+    "n": 23
    },
    {
     "w": "mores",
-    "n": 25
+    "n": 23
    },
    {
     "w": "idealism",
     "n": 22
-   },
-   {
-    "w": "decadence",
-    "n": 22
-   },
-   {
-    "w": "priestly",
-    "n": 21
    },
    {
     "w": "nothingness",
@@ -175,6 +167,14 @@
    {
     "w": "millennia",
     "n": 21
+   },
+   {
+    "w": "decadence",
+    "n": 21
+   },
+   {
+    "w": "priestly",
+    "n": 20
    },
    {
     "w": "mistrust",
@@ -197,19 +197,19 @@
     "n": 16
    },
    {
-    "w": "footnote",
-    "n": 16
-   },
-   {
     "w": "decadent",
     "n": 16
    },
    {
-    "w": "aphorisms",
-    "n": 16
+    "w": "footnote",
+    "n": 15
    },
    {
     "w": "debtor",
+    "n": 15
+   },
+   {
+    "w": "aphorisms",
     "n": 15
    },
    {
@@ -241,117 +241,117 @@
     "n": 12
    },
    {
-    "w": "nihilism",
+    "w": "nobler",
     "n": 12
    },
    {
-    "w": "chastity",
+    "w": "nihilism",
     "n": 12
    }
   ]
  },
  "arc": {
   "points": [
-   0.692,
-   0.679,
-   0.624,
-   0.577,
-   0.489,
-   0.491,
-   0.443,
-   0.372,
-   0.271,
-   0.192,
-   0.122,
-   0.033,
-   -0.026,
-   -0.03,
-   -0.193,
-   -0.387,
-   -0.718,
-   -1.121,
-   -1.531,
-   -1.942,
-   -2.187,
-   -2.425,
-   -2.619,
-   -2.583,
-   -2.385,
-   -2.045,
-   -1.579,
-   -1.112,
-   -0.611,
-   -0.328,
-   -0.127,
-   0.003,
-   -0.03,
-   -0.285,
-   -0.569,
-   -0.835,
-   -1.005,
-   -1.128,
-   -1.072,
-   -0.894,
-   -0.771,
-   -0.6,
+   0.863,
+   0.86,
+   0.816,
+   0.774,
+   0.696,
+   0.724,
+   0.632,
+   0.51,
+   0.359,
+   0.229,
+   0.1,
+   -0.037,
+   -0.142,
+   -0.195,
+   -0.393,
+   -0.563,
+   -0.836,
+   -1.176,
+   -1.519,
+   -1.856,
+   -2.057,
+   -2.271,
+   -2.438,
+   -2.389,
+   -2.215,
+   -1.93,
+   -1.513,
+   -1.096,
+   -0.651,
+   -0.402,
    -0.219,
-   0.193,
-   0.425,
-   0.495,
-   0.454,
-   0.336,
-   0.132,
-   0.013,
-   -0.133,
-   -0.406,
-   -0.692,
-   -0.786,
-   -0.757,
-   -0.665,
-   -0.616,
-   -0.578,
-   -0.523,
-   -0.419,
-   -0.22,
-   0.003,
-   0.159,
-   0.241,
-   0.284,
-   0.485,
-   0.744,
-   1.008,
-   1.212,
-   1.323,
-   1.371,
-   1.42,
-   1.487,
-   1.59,
-   1.592,
-   1.562,
-   1.479,
-   1.452,
-   1.46,
-   1.478,
-   1.432,
-   1.453,
-   1.46,
-   1.376,
-   1.23,
-   1.128,
-   0.94,
-   0.752,
-   0.495,
-   0.328,
-   0.143,
-   -0.054,
-   -0.159,
-   -0.188,
-   -0.233,
-   -0.154,
-   -0.161,
-   -0.065,
-   0.009,
-   0.039
+   -0.119,
+   -0.173,
+   -0.428,
+   -0.684,
+   -0.968,
+   -1.156,
+   -1.296,
+   -1.263,
+   -1.112,
+   -0.957,
+   -0.792,
+   -0.434,
+   -0.048,
+   0.21,
+   0.301,
+   0.283,
+   0.18,
+   0.023,
+   -0.127,
+   -0.243,
+   -0.475,
+   -0.743,
+   -0.833,
+   -0.802,
+   -0.671,
+   -0.562,
+   -0.494,
+   -0.404,
+   -0.293,
+   -0.079,
+   0.138,
+   0.316,
+   0.445,
+   0.436,
+   0.548,
+   0.746,
+   0.999,
+   1.187,
+   1.25,
+   1.305,
+   1.313,
+   1.32,
+   1.433,
+   1.471,
+   1.474,
+   1.382,
+   1.356,
+   1.423,
+   1.471,
+   1.464,
+   1.528,
+   1.569,
+   1.512,
+   1.381,
+   1.27,
+   1.096,
+   0.861,
+   0.647,
+   0.489,
+   0.256,
+   0.035,
+   -0.067,
+   -0.132,
+   -0.147,
+   -0.106,
+   -0.089,
+   -0.073,
+   -0.042,
+   0.029
   ],
   "chapter_marks": [],
   "method": "VADER word sentiment on each page's word counts (no text), 100 equal slices, smoothed, z-scored"
@@ -360,7 +360,7 @@
   "nodes": [
    {
     "id": "Nietzsche",
-    "mentions": 559,
+    "mentions": 549,
     "first_chapter": 1,
     "by_chapter": [
      91,
@@ -368,16 +368,16 @@
      14,
      15,
      44,
-     89,
-     78,
-     62,
-     60,
-     78
+     81,
+     71,
+     77,
+     58,
+     70
     ]
    },
    {
     "id": "Wagner",
-    "mentions": 157,
+    "mentions": 153,
     "first_chapter": 1,
     "by_chapter": [
      3,
@@ -385,62 +385,62 @@
      15,
      2,
      1,
-     12,
-     37,
-     40,
-     22,
-     25
+     9,
+     32,
+     39,
+     30,
+     22
     ]
    },
    {
     "id": "Zarathustra",
-    "mentions": 144,
+    "mentions": 146,
     "first_chapter": 1,
     "by_chapter": [
      4,
-     1,
+     2,
      4,
      2,
      0,
-     5,
+     6,
      25,
-     16,
-     49,
-     38
+     18,
+     48,
+     37
     ]
    },
    {
     "id": "Ecce",
-    "mentions": 80,
+    "mentions": 78,
     "first_chapter": 1,
     "by_chapter": [
-     7,
+     8,
      0,
      1,
      0,
      1,
-     29,
-     14,
+     26,
+     17,
      7,
      6,
-     15
+     12
     ]
    },
    {
     "id": "Homo",
-    "mentions": 75,
+    "mentions": 73,
     "first_chapter": 1,
     "by_chapter": [
-     7,
+     8,
      0,
      1,
      0,
      1,
-     28,
-     11,
+     26,
+     13,
      7,
      6,
-     14
+     11
     ]
    },
    {
@@ -450,14 +450,14 @@
     "by_chapter": [
      2,
      0,
-     8,
-     15,
+     6,
+     17,
      6,
      2,
-     2,
-     16,
-     2,
-     4
+     1,
+     17,
+     1,
+     5
     ]
    },
    {
@@ -490,25 +490,8 @@
      4,
      3,
      5,
-     11,
-     13
-    ]
-   },
-   {
-    "id": "Germany",
-    "mentions": 36,
-    "first_chapter": 1,
-    "by_chapter": [
-     2,
-     0,
-     1,
-     2,
-     4,
-     2,
-     7,
-     4,
-     8,
-     6
+     12,
+     12
     ]
    },
    {
@@ -524,42 +507,59 @@
      1,
      2,
      1,
-     6,
-     4
+     2,
+     8
     ]
    },
    {
-    "id": "Kaufmann",
-    "mentions": 31,
-    "first_chapter": 1,
-    "by_chapter": [
-     3,
-     2,
-     4,
-     2,
-     3,
-     1,
-     5,
-     4,
-     3,
-     4
-    ]
-   },
-   {
-    "id": "Goethe",
-    "mentions": 31,
+    "id": "Germany",
+    "mentions": 34,
     "first_chapter": 1,
     "by_chapter": [
      2,
      0,
-     5,
-     3,
+     1,
      2,
-     5,
      4,
+     2,
+     7,
+     4,
+     7,
+     5
+    ]
+   },
+   {
+    "id": "Podach",
+    "mentions": 34,
+    "first_chapter": 4,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     1,
+     0,
+     4,
+     9,
+     3,
+     8,
+     9
+    ]
+   },
+   {
+    "id": "Kant",
+    "mentions": 31,
+    "first_chapter": 1,
+    "by_chapter": [
      1,
      4,
-     5
+     0,
+     11,
+     5,
+     0,
+     0,
+     1,
+     2,
+     7
     ]
    }
   ],
@@ -567,27 +567,27 @@
    {
     "a": "Nietzsche",
     "b": "Wagner",
-    "w": 50
+    "w": 49
    },
    {
     "a": "Nietzsche",
     "b": "Zarathustra",
-    "w": 44
-   },
-   {
-    "a": "Ecce",
-    "b": "Nietzsche",
-    "w": 41
-   },
-   {
-    "a": "Homo",
-    "b": "Nietzsche",
-    "w": 41
+    "w": 46
    },
    {
     "a": "Ecce",
     "b": "Homo",
-    "w": 41
+    "w": 40
+   },
+   {
+    "a": "Ecce",
+    "b": "Nietzsche",
+    "w": 39
+   },
+   {
+    "a": "Homo",
+    "b": "Nietzsche",
+    "w": 39
    },
    {
     "a": "Friedrich",
@@ -595,19 +595,19 @@
     "w": 27
    },
    {
-    "a": "Kaufmann",
-    "b": "Nietzsche",
-    "w": 26
-   },
-   {
     "a": "Ecce",
     "b": "Wagner",
-    "w": 22
+    "w": 21
    },
    {
     "a": "Homo",
     "b": "Wagner",
-    "w": 22
+    "w": 21
+   },
+   {
+    "a": "Nietzsche",
+    "b": "Podach",
+    "w": 19
    },
    {
     "a": "Wagner",
@@ -620,19 +620,14 @@
     "w": 18
    },
    {
-    "a": "Goethe",
-    "b": "Nietzsche",
-    "w": 18
-   },
-   {
     "a": "Germany",
     "b": "Nietzsche",
-    "w": 18
+    "w": 17
    },
    {
     "a": "Germany",
     "b": "Wagner",
-    "w": 14
+    "w": 13
    },
    {
     "a": "Nietzsche",
@@ -645,29 +640,44 @@
     "w": 12
    },
    {
+    "a": "Homo",
+    "b": "Zarathustra",
+    "w": 12
+   },
+   {
+    "a": "Kant",
+    "b": "Nietzsche",
+    "w": 12
+   },
+   {
     "a": "Schopenhauer",
     "b": "Wagner",
     "w": 12
    },
    {
     "a": "Friedrich",
-    "b": "Wagner",
+    "b": "Podach",
     "w": 12
    },
    {
-    "a": "Homo",
-    "b": "Zarathustra",
+    "a": "Friedrich",
+    "b": "Wagner",
     "w": 11
    },
    {
-    "a": "Friedrich",
-    "b": "Zarathustra",
-    "w": 9
+    "a": "Ecce",
+    "b": "Podach",
+    "w": 10
    },
    {
-    "a": "Kaufmann",
-    "b": "Zarathustra",
-    "w": 8
+    "a": "Homo",
+    "b": "Podach",
+    "w": 10
+   },
+   {
+    "a": "Podach",
+    "b": "Wagner",
+    "w": 9
    },
    {
     "a": "Europe",
@@ -675,38 +685,38 @@
     "w": 8
    },
    {
+    "a": "Podach",
+    "b": "Zarathustra",
+    "w": 8
+   },
+   {
+    "a": "Friedrich",
+    "b": "Zarathustra",
+    "w": 8
+   },
+   {
     "a": "Europe",
     "b": "Germany",
     "w": 7
    },
    {
-    "a": "Ecce",
-    "b": "Friedrich",
-    "w": 7
-   },
-   {
-    "a": "Friedrich",
-    "b": "Homo",
-    "w": 7
-   },
-   {
     "a": "Friedrich",
     "b": "Germany",
     "w": 7
    },
    {
+    "a": "Kant",
+    "b": "Schopenhauer",
+    "w": 6
+   },
+   {
+    "a": "Ecce",
+    "b": "Friedrich",
+    "w": 6
+   },
+   {
     "a": "Friedrich",
-    "b": "Goethe",
-    "w": 6
-   },
-   {
-    "a": "Goethe",
-    "b": "Wagner",
-    "w": 6
-   },
-   {
-    "a": "Germany",
-    "b": "Goethe",
+    "b": "Homo",
     "w": 6
    },
    {
@@ -730,58 +740,13 @@
     "w": 5
    },
    {
-    "a": "Ecce",
-    "b": "Kaufmann",
-    "w": 5
-   },
-   {
-    "a": "Homo",
-    "b": "Kaufmann",
-    "w": 5
-   },
-   {
-    "a": "Goethe",
-    "b": "Zarathustra",
-    "w": 4
-   },
-   {
-    "a": "Goethe",
-    "b": "Kaufmann",
-    "w": 4
-   },
-   {
     "a": "Christianity",
-    "b": "Wagner",
-    "w": 4
-   },
-   {
-    "a": "Kaufmann",
     "b": "Wagner",
     "w": 4
    },
    {
     "a": "Christianity",
     "b": "Europe",
-    "w": 4
-   },
-   {
-    "a": "Ecce",
-    "b": "Germany",
-    "w": 4
-   },
-   {
-    "a": "Germany",
-    "b": "Homo",
-    "w": 4
-   },
-   {
-    "a": "Ecce",
-    "b": "Goethe",
-    "w": 4
-   },
-   {
-    "a": "Goethe",
-    "b": "Homo",
     "w": 4
    },
    {
@@ -800,18 +765,43 @@
     "w": 3
    },
    {
+    "a": "Ecce",
+    "b": "Germany",
+    "w": 3
+   },
+   {
+    "a": "Germany",
+    "b": "Homo",
+    "w": 3
+   },
+   {
     "a": "Christianity",
     "b": "Zarathustra",
     "w": 3
    },
    {
-    "a": "Friedrich",
-    "b": "Kaufmann",
+    "a": "Germany",
+    "b": "Podach",
     "w": 3
    },
    {
     "a": "Christianity",
     "b": "Friedrich",
+    "w": 3
+   },
+   {
+    "a": "Friedrich",
+    "b": "Kant",
+    "w": 3
+   },
+   {
+    "a": "Christianity",
+    "b": "Kant",
+    "w": 3
+   },
+   {
+    "a": "Christianity",
+    "b": "Podach",
     "w": 3
    }
   ],

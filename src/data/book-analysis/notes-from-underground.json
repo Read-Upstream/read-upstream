@@ -2,178 +2,218 @@
  "slug": "notes-from-underground",
  "source": {
   "name": "HathiTrust",
-  "id": "pst.000019826813",
-  "title": "Notes from underground /",
-  "url": "https://babel.hathitrust.org/cgi/pt?id=pst.000019826813",
-  "edition": "1974"
+  "id": "uc1.32106009591162",
+  "title": "Notes from underground, and The grand inquisitor.",
+  "url": "https://babel.hathitrust.org/cgi/pt?id=uc1.32106009591162",
+  "edition": "1960"
  },
  "method": "word-counts",
  "auto": true,
  "role": "page",
  "label": null,
- "words": 55239,
- "sentences": 3495,
- "pages": 196,
- "hours_silent": 3.7,
- "hours_aloud": 6.1,
+ "words": 86249,
+ "sentences": 5410,
+ "pages": 263,
+ "hours_silent": 5.7,
+ "hours_aloud": 9.6,
  "difficulty": {
-  "fk_grade": 7.6,
-  "words_per_sentence": 15.8,
+  "fk_grade": 7.3,
+  "words_per_sentence": 15.9,
   "median_sentence": null,
   "long_sentence_share": null,
-  "syllables_per_word": 1.44
+  "syllables_per_word": 1.41
  },
  "dialogue_share": null,
  "generated": "2026-12-10",
  "vocabulary": {
-  "unique_words": 6471,
-  "ttr_1000": 0.418,
-  "rare_share": 0.0337,
+  "unique_words": 7710,
+  "ttr_1000": 0.385,
+  "rare_share": 0.0296,
   "distinctive": [
    {
-    "w": "scoundrel",
-    "n": 14
+    "w": "anthill",
+    "n": 15
    },
    {
-    "w": "loathsome",
-    "n": 10
-   },
-   {
-    "w": "rubles",
-    "n": 16
-   },
-   {
-    "w": "muttered",
-    "n": 8
-   },
-   {
-    "w": "edifice",
-    "n": 8
-   },
-   {
-    "w": "lofty",
-    "n": 19
-   },
-   {
-    "w": "longed",
+    "w": "torturer",
     "n": 9
    },
    {
-    "w": "tormented",
-    "n": 11
+    "w": "roubles",
+    "n": 18
    },
    {
-    "w": "moans",
-    "n": 9
-   },
-   {
-    "w": "loathing",
-    "n": 9
-   },
-   {
-    "w": "advantageous",
-    "n": 10
-   },
-   {
-    "w": "underground",
-    "n": 97
-   },
-   {
-    "w": "mockery",
-    "n": 8
-   },
-   {
-    "w": "filth",
-    "n": 10
-   },
-   {
-    "w": "gentlemen",
-    "n": 52
-   },
-   {
-    "w": "wretched",
-    "n": 9
-   },
-   {
-    "w": "insulted",
+    "w": "merriment",
     "n": 12
    },
    {
-    "w": "duel",
-    "n": 13
+    "w": "spiteful",
+    "n": 24
    },
    {
-    "w": "tavern",
+    "w": "loathsome",
+    "n": 14
+   },
+   {
+    "w": "scoundrel",
+    "n": 12
+   },
+   {
+    "w": "swallows",
+    "n": 28
+   },
+   {
+    "w": "romantics",
+    "n": 8
+   },
+   {
+    "w": "toothache",
+    "n": 8
+   },
+   {
+    "w": "muttered",
+    "n": 9
+   },
+   {
+    "w": "individuality",
+    "n": 19
+   },
+   {
+    "w": "edifice",
+    "n": 9
+   },
+   {
+    "w": "mutt",
+    "n": 8
+   },
+   {
+    "w": "longed",
     "n": 10
    },
    {
-    "w": "evidently",
-    "n": 11
+    "w": "amazement",
+    "n": 8
    },
    {
-    "w": "precisely",
-    "n": 43
-   },
-   {
-    "w": "vile",
-    "n": 11
+    "w": "purposely",
+    "n": 21
    },
    {
     "w": "narrator",
+    "n": 49
+   },
+   {
+    "w": "advantageous",
     "n": 16
    },
    {
-    "w": "consciousness",
-    "n": 32
+    "w": "tormented",
+    "n": 10
+   },
+   {
+    "w": "emit",
+    "n": 12
+   },
+   {
+    "w": "sublime",
+    "n": 19
+   },
+   {
+    "w": "insulted",
+    "n": 20
+   },
+   {
+    "w": "moans",
+    "n": 8
    }
   ],
   "words_to_know": [
    {
-    "w": "rubles",
-    "n": 16
+    "w": "swallows",
+    "n": 28
    },
    {
-    "w": "scoundrel",
-    "n": 14
+    "w": "spiteful",
+    "n": 24
    },
    {
-    "w": "tormented",
-    "n": 11
+    "w": "individuality",
+    "n": 19
+   },
+   {
+    "w": "roubles",
+    "n": 18
+   },
+   {
+    "w": "anthill",
+    "n": 15
    },
    {
     "w": "loathsome",
+    "n": 14
+   },
+   {
+    "w": "scoundrel",
+    "n": 12
+   },
+   {
+    "w": "merriment",
+    "n": 12
+   },
+   {
+    "w": "tormented",
     "n": 10
    },
    {
-    "w": "moans",
-    "n": 9
-   },
-   {
     "w": "longed",
-    "n": 9
+    "n": 10
    },
    {
-    "w": "loathing",
+    "w": "torturer",
     "n": 9
    },
    {
     "w": "muttered",
-    "n": 8
-   },
-   {
-    "w": "mockery",
-    "n": 8
+    "n": 9
    },
    {
     "w": "edifice",
+    "n": 9
+   },
+   {
+    "w": "toothache",
     "n": 8
    },
    {
-    "w": "trembling",
+    "w": "romantics",
+    "n": 8
+   },
+   {
+    "w": "moans",
+    "n": 8
+   },
+   {
+    "w": "amazement",
+    "n": 8
+   },
+   {
+    "w": "sufferings",
     "n": 7
    },
    {
-    "w": "spiteful",
+    "w": "sledge",
+    "n": 7
+   },
+   {
+    "w": "pitiful",
+    "n": 7
+   },
+   {
+    "w": "merciless",
+    "n": 7
+   },
+   {
+    "w": "loathing",
     "n": 7
    },
    {
@@ -181,177 +221,137 @@
     "n": 7
    },
    {
-    "w": "dreamer",
+    "w": "heretics",
     "n": 7
    },
    {
-    "w": "dissipation",
+    "w": "censure",
     "n": 7
    },
    {
-    "w": "depravity",
-    "n": 7
-   },
-   {
-    "w": "toothache",
+    "w": "wretch",
     "n": 6
    },
    {
-    "w": "solemnly",
+    "w": "taint",
+    "n": 6
+   },
+   {
+    "w": "spectacles",
+    "n": 6
+   },
+   {
+    "w": "roared",
     "n": 6
    },
    {
     "w": "revolting",
     "n": 6
-   },
-   {
-    "w": "hangman",
-    "n": 6
-   },
-   {
-    "w": "debauchery",
-    "n": 6
-   },
-   {
-    "w": "convulsions",
-    "n": 6
-   },
-   {
-    "w": "coachman",
-    "n": 6
-   },
-   {
-    "w": "vilest",
-    "n": 5
-   },
-   {
-    "w": "unaccustomed",
-    "n": 5
-   },
-   {
-    "w": "shabby",
-    "n": 5
-   },
-   {
-    "w": "sensations",
-    "n": 5
-   },
-   {
-    "w": "schoolmates",
-    "n": 5
-   },
-   {
-    "w": "romantics",
-    "n": 5
-   },
-   {
-    "w": "personage",
-    "n": 5
    }
   ]
  },
  "arc": {
   "points": [
-   -0.568,
-   -0.434,
-   -0.38,
-   -0.327,
-   -0.289,
-   -0.256,
-   -0.231,
-   -0.195,
-   -0.223,
-   -0.285,
-   -0.473,
-   -0.611,
-   -0.74,
-   -0.856,
-   -0.91,
-   -0.952,
-   -0.979,
-   -0.932,
-   -0.833,
-   -0.67,
-   -0.445,
-   -0.223,
-   0.034,
-   0.289,
-   0.572,
-   0.806,
-   1.031,
-   1.245,
-   1.454,
-   1.543,
-   1.6,
-   1.572,
-   1.506,
-   1.427,
-   1.34,
-   1.191,
-   1.03,
-   0.918,
-   0.782,
-   0.644,
-   0.561,
-   0.517,
-   0.44,
-   0.457,
-   0.603,
-   0.759,
-   0.803,
-   0.984,
-   1.177,
-   1.301,
-   1.363,
-   1.424,
-   1.365,
-   1.179,
-   0.948,
-   0.756,
-   0.477,
-   0.146,
-   -0.136,
-   -0.353,
-   -0.566,
-   -0.732,
-   -0.875,
-   -1.048,
-   -1.189,
-   -1.306,
-   -1.274,
-   -1.119,
-   -0.98,
-   -0.768,
+   0.097,
+   0.053,
+   -0.031,
+   -0.124,
+   -0.217,
+   -0.386,
    -0.517,
-   -0.251,
-   0.138,
-   0.57,
-   0.986,
-   1.221,
-   1.249,
-   1.266,
-   1.151,
-   1.0,
-   0.836,
-   0.571,
-   0.137,
-   -0.35,
-   -0.736,
-   -1.047,
-   -1.396,
-   -1.639,
-   -1.913,
-   -2.111,
-   -2.194,
-   -2.062,
-   -1.835,
-   -1.584,
-   -1.31,
-   -0.924,
-   -0.746,
+   -0.601,
+   -0.659,
+   -0.694,
+   -0.709,
+   -0.645,
+   -0.537,
+   -0.377,
+   -0.159,
+   -0.044,
+   -0.007,
+   0.045,
+   0.039,
+   0.026,
+   -0.013,
+   -0.057,
+   -0.143,
+   -0.252,
+   -0.26,
+   -0.247,
+   -0.283,
+   -0.267,
+   -0.262,
+   -0.281,
+   -0.373,
    -0.469,
-   -0.191,
-   0.065
+   -0.593,
+   -0.754,
+   -0.919,
+   -1.044,
+   -1.133,
+   -1.192,
+   -1.239,
+   -1.207,
+   -1.13,
+   -0.995,
+   -0.869,
+   -0.66,
+   -0.5,
+   -0.459,
+   -0.511,
+   -0.583,
+   -0.681,
+   -0.835,
+   -1.049,
+   -1.217,
+   -1.445,
+   -1.609,
+   -1.651,
+   -1.562,
+   -1.426,
+   -1.249,
+   -1.016,
+   -0.733,
+   -0.477,
+   -0.222,
+   0.023,
+   0.224,
+   0.387,
+   0.503,
+   0.605,
+   0.716,
+   0.831,
+   0.957,
+   1.135,
+   1.3,
+   1.476,
+   1.655,
+   1.889,
+   2.112,
+   2.258,
+   2.365,
+   2.456,
+   2.443,
+   2.366,
+   2.216,
+   2.023,
+   1.744,
+   1.414,
+   1.121,
+   0.843,
+   0.542,
+   0.307,
+   0.132,
+   0.046,
+   -0.02,
+   -0.027,
+   0.034,
+   0.091,
+   0.127,
+   0.179,
+   0.231,
+   0.29,
+   0.316
   ],
   "chapter_marks": [],
   "method": "VADER word sentiment on each page's word counts (no text), 100 equal slices, smoothed, z-scored"
@@ -360,84 +360,101 @@
   "nodes": [
    {
     "id": "Dostoevsky",
-    "mentions": 82,
+    "mentions": 75,
     "first_chapter": 1,
     "by_chapter": [
-     55,
-     18,
+     61,
+     1,
      0,
      0,
      0,
      0,
      0,
-     0,
-     0,
-     9
+     4,
+     3,
+     6
     ]
    },
    {
     "id": "Zverkov",
-    "mentions": 53,
-    "first_chapter": 6,
+    "mentions": 58,
+    "first_chapter": 1,
+    "by_chapter": [
+     1,
+     0,
+     0,
+     54,
+     3,
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "id": "Simonov",
+    "mentions": 44,
+    "first_chapter": 4,
     "by_chapter": [
      0,
      0,
      0,
-     0,
-     0,
-     14,
-     37,
-     0,
+     36,
+     6,
      2,
+     0,
+     0,
+     0,
      0
     ]
    },
    {
     "id": "Liza",
-    "mentions": 45,
+    "mentions": 42,
     "first_chapter": 1,
     "by_chapter": [
-     1,
-     7,
+     6,
      0,
      0,
      0,
+     13,
+     23,
      0,
      0,
-     9,
-     20,
-     8
+     0,
+     0
     ]
    },
    {
-    "id": "Simonov",
-    "mentions": 42,
-    "first_chapter": 6,
+    "id": "Vera",
+    "mentions": 28,
+    "first_chapter": 8,
     "by_chapter": [
      0,
      0,
      0,
      0,
      0,
-     19,
-     16,
      0,
-     7,
+     0,
+     26,
+     2,
      0
     ]
    },
    {
     "id": "Ferfichkin",
     "mentions": 28,
-    "first_chapter": 6,
+    "first_chapter": 4,
     "by_chapter": [
      0,
      0,
      0,
+     28,
      0,
      0,
-     7,
-     21,
+     0,
      0,
      0,
      0
@@ -446,16 +463,50 @@
    {
     "id": "Trudolyubov",
     "mentions": 26,
-    "first_chapter": 6,
+    "first_chapter": 4,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     26,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "id": "Marya",
+    "mentions": 21,
+    "first_chapter": 8,
     "by_chapter": [
      0,
      0,
      0,
      0,
      0,
-     8,
-     18,
      0,
+     0,
+     21,
+     0,
+     0
+    ]
+   },
+   {
+    "id": "Alexeevna",
+    "mentions": 21,
+    "first_chapter": 8,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     21,
      0,
      0
     ]
@@ -465,50 +516,50 @@
     "mentions": 18,
     "first_chapter": 1,
     "by_chapter": [
-     10,
-     4,
-     2,
+     12,
      0,
      0,
      1,
      0,
      0,
      0,
-     1
+     1,
+     2,
+     2
     ]
    },
    {
-    "id": "Apollon",
+    "id": "Ivan",
     "mentions": 18,
-    "first_chapter": 6,
+    "first_chapter": 1,
     "by_chapter": [
-     0,
+     2,
      0,
      0,
      0,
      0,
      3,
-     1,
+     11,
      0,
-     13,
-     1
+     2,
+     0
     ]
    },
    {
-    "id": "Bantam",
-    "mentions": 16,
-    "first_chapter": 1,
+    "id": "Apollon",
+    "mentions": 18,
+    "first_chapter": 4,
     "by_chapter": [
-     11,
      0,
      0,
      0,
+     3,
+     0,
+     15,
      0,
      0,
      0,
-     0,
-     0,
-     5
+     0
     ]
    }
   ],
@@ -516,56 +567,61 @@
    {
     "a": "Simonov",
     "b": "Zverkov",
-    "w": 16
+    "w": 14
    },
    {
     "a": "Trudolyubov",
     "b": "Zverkov",
-    "w": 13
-   },
-   {
-    "a": "Ferfichkin",
-    "b": "Zverkov",
-    "w": 12
+    "w": 11
    },
    {
     "a": "Simonov",
     "b": "Trudolyubov",
-    "w": 12
+    "w": 11
+   },
+   {
+    "a": "Ferfichkin",
+    "b": "Zverkov",
+    "w": 10
    },
    {
     "a": "Ferfichkin",
     "b": "Trudolyubov",
-    "w": 12
+    "w": 10
    },
    {
     "a": "Ferfichkin",
     "b": "Simonov",
-    "w": 10
+    "w": 9
+   },
+   {
+    "a": "Apollon",
+    "b": "Liza",
+    "w": 6
+   },
+   {
+    "a": "Alexeevna",
+    "b": "Marya",
+    "w": 6
    },
    {
     "a": "Dostoevsky",
     "b": "Petersburg",
-    "w": 7
-   },
-   {
-    "a": "Apollon",
-    "b": "Liza",
-    "w": 5
-   },
-   {
-    "a": "Apollon",
-    "b": "Simonov",
-    "w": 4
-   },
-   {
-    "a": "Dostoevsky",
-    "b": "Liza",
     "w": 3
    },
    {
     "a": "Apollon",
-    "b": "Zverkov",
+    "b": "Simonov",
+    "w": 3
+   },
+   {
+    "a": "Marya",
+    "b": "Vera",
+    "w": 3
+   },
+   {
+    "a": "Alexeevna",
+    "b": "Vera",
     "w": 3
    }
   ],

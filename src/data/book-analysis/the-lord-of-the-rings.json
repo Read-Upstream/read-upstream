@@ -2,356 +2,356 @@
  "slug": "the-lord-of-the-rings",
  "source": {
   "name": "HathiTrust",
-  "id": "mdp.39015005607919",
+  "id": "pst.000045256417",
   "title": "The lord of the rings /",
-  "url": "https://babel.hathitrust.org/cgi/pt?id=mdp.39015005607919",
-  "edition": "1955"
+  "url": "https://babel.hathitrust.org/cgi/pt?id=pst.000045256417",
+  "edition": "2001"
  },
  "method": "word-counts",
  "auto": true,
  "role": "page",
  "label": null,
- "words": 155087,
- "sentences": 12632,
- "pages": 347,
- "hours_silent": 10.3,
- "hours_aloud": 17.2,
+ "words": 536433,
+ "sentences": 38815,
+ "pages": 1171,
+ "hours_silent": 35.8,
+ "hours_aloud": 59.6,
  "difficulty": {
-  "fk_grade": 3.9,
-  "words_per_sentence": 12.3,
+  "fk_grade": 4.7,
+  "words_per_sentence": 13.8,
   "median_sentence": null,
   "long_sentence_share": null,
-  "syllables_per_word": 1.25
+  "syllables_per_word": 1.27
  },
  "dialogue_share": null,
  "generated": "2026-12-10",
  "vocabulary": {
-  "unique_words": 7706,
-  "ttr_1000": 0.405,
-  "rare_share": 0.0501,
+  "unique_words": 14430,
+  "ttr_1000": 0.402,
+  "rare_share": 0.0503,
   "distinctive": [
    {
-    "w": "hoom",
-    "n": 23
+    "w": "coomb",
+    "n": 27
    },
    {
-    "w": "lembas",
-    "n": 14
+    "w": "hoom",
+    "n": 30
+   },
+   {
+    "w": "galad",
+    "n": 30
    },
    {
     "w": "hobbits",
-    "n": 205
+    "n": 623
    },
    {
-    "w": "glinted",
-    "n": 9
-   },
-   {
-    "w": "gleamed",
-    "n": 14
-   },
-   {
-    "w": "elvish",
-    "n": 26
-   },
-   {
-    "w": "hissed",
-    "n": 24
-   },
-   {
-    "w": "cloven",
-    "n": 11
-   },
-   {
-    "w": "taters",
-    "n": 8
-   },
-   {
-    "w": "steeds",
-    "n": 8
-   },
-   {
-    "w": "elven",
-    "n": 24
-   },
-   {
-    "w": "cowered",
-    "n": 9
-   },
-   {
-    "w": "stooping",
-    "n": 16
-   },
-   {
-    "w": "glimmering",
-    "n": 9
-   },
-   {
-    "w": "boughs",
-    "n": 12
-   },
-   {
-    "w": "kindled",
-    "n": 14
-   },
-   {
-    "w": "roused",
-    "n": 20
-   },
-   {
-    "w": "wearily",
-    "n": 10
-   },
-   {
-    "w": "smote",
-    "n": 9
-   },
-   {
-    "w": "weariness",
-    "n": 19
-   },
-   {
-    "w": "meads",
-    "n": 9
-   },
-   {
-    "w": "leaped",
+    "w": "lembas",
     "n": 23
    },
    {
-    "w": "flickered",
-    "n": 10
+    "w": "flet",
+    "n": 14
    },
    {
-    "w": "hewn",
+    "w": "unlooked",
+    "n": 16
+   },
+   {
+    "w": "westering",
+    "n": 11
+   },
+   {
+    "w": "wains",
+    "n": 13
+   },
+   {
+    "w": "turves",
+    "n": 8
+   },
+   {
+    "w": "glinted",
+    "n": 22
+   },
+   {
+    "w": "passim",
+    "n": 38
+   },
+   {
+    "w": "hauberk",
+    "n": 8
+   },
+   {
+    "w": "gleamed",
+    "n": 42
+   },
+   {
+    "w": "glimmered",
+    "n": 12
+   },
+   {
+    "w": "elven",
+    "n": 151
+   },
+   {
+    "w": "uruks",
+    "n": 8
+   },
+   {
+    "w": "carven",
     "n": 18
+   },
+   {
+    "w": "phial",
+    "n": 23
+   },
+   {
+    "w": "mithril",
+    "n": 26
+   },
+   {
+    "w": "battlement",
+    "n": 15
+   },
+   {
+    "w": "devilry",
+    "n": 12
+   },
+   {
+    "w": "hewed",
+    "n": 18
+   },
+   {
+    "w": "ruffians",
+    "n": 48
    }
   ],
   "words_to_know": [
    {
     "w": "hobbits",
-    "n": 205
-   },
-   {
-    "w": "sprang",
-    "n": 48
-   },
-   {
-    "w": "stair",
-    "n": 44
-   },
-   {
-    "w": "errand",
-    "n": 28
-   },
-   {
-    "w": "eastward",
-    "n": 28
-   },
-   {
-    "w": "crawled",
-    "n": 28
-   },
-   {
-    "w": "gazed",
-    "n": 26
-   },
-   {
-    "w": "elvish",
-    "n": 26
-   },
-   {
-    "w": "hissed",
-    "n": 24
+    "n": 623
    },
    {
     "w": "elven",
-    "n": 24
+    "n": 151
    },
    {
-    "w": "leaped",
-    "n": 23
+    "w": "sprang",
+    "n": 136
    },
    {
-    "w": "crept",
-    "n": 23
+    "w": "eastward",
+    "n": 103
    },
    {
-    "w": "muttered",
-    "n": 22
+    "w": "dwelt",
+    "n": 92
    },
    {
-    "w": "southward",
-    "n": 20
-   },
-   {
-    "w": "roused",
-    "n": 20
-   },
-   {
-    "w": "mists",
-    "n": 20
-   },
-   {
-    "w": "weariness",
-    "n": 19
+    "w": "stair",
+    "n": 83
    },
    {
     "w": "tidings",
-    "n": 19
+    "n": 77
    },
    {
-    "w": "loomed",
-    "n": 19
+    "w": "shone",
+    "n": 72
    },
    {
-    "w": "horsemen",
-    "n": 19
+    "w": "errand",
+    "n": 71
    },
    {
-    "w": "hasty",
-    "n": 19
+    "w": "muttered",
+    "n": 66
    },
    {
-    "w": "perilous",
-    "n": 17
+    "w": "crept",
+    "n": 64
    },
    {
-    "w": "northward",
-    "n": 17
-   },
-   {
-    "w": "stooping",
-    "n": 16
+    "w": "leaped",
+    "n": 63
    },
    {
     "w": "sighed",
-    "n": 16
+    "n": 59
    },
    {
-    "w": "eaves",
-    "n": 16
+    "w": "gazed",
+    "n": 59
    },
    {
-    "w": "cleft",
-    "n": 16
+    "w": "reckoning",
+    "n": 56
    },
    {
-    "w": "knelt",
-    "n": 15
+    "w": "northward",
+    "n": 55
    },
    {
-    "w": "hissing",
-    "n": 15
+    "w": "weariness",
+    "n": 50
    },
    {
-    "w": "growled",
-    "n": 15
+    "w": "horsemen",
+    "n": 50
+   },
+   {
+    "w": "southwards",
+    "n": 49
+   },
+   {
+    "w": "ponies",
+    "n": 49
+   },
+   {
+    "w": "ruffians",
+    "n": 48
+   },
+   {
+    "w": "gleam",
+    "n": 47
+   },
+   {
+    "w": "southward",
+    "n": 46
+   },
+   {
+    "w": "crawled",
+    "n": 46
+   },
+   {
+    "w": "hither",
+    "n": 44
+   },
+   {
+    "w": "loomed",
+    "n": 43
+   },
+   {
+    "w": "perilous",
+    "n": 42
+   },
+   {
+    "w": "mists",
+    "n": 42
+   },
+   {
+    "w": "gleamed",
+    "n": 42
+   },
+   {
+    "w": "stooped",
+    "n": 39
    }
   ]
  },
  "arc": {
   "points": [
-   -0.573,
-   -0.507,
-   -0.44,
-   -0.406,
-   -0.382,
-   -0.302,
-   -0.294,
-   -0.228,
-   -0.073,
-   0.133,
-   0.321,
-   0.538,
-   0.853,
-   1.236,
-   1.652,
-   2.044,
-   2.315,
-   2.497,
-   2.526,
-   2.473,
-   2.393,
-   2.167,
-   1.824,
-   1.471,
-   1.158,
-   0.934,
-   0.716,
-   0.611,
-   0.639,
-   0.564,
-   0.525,
-   0.506,
-   0.469,
-   0.373,
-   0.224,
-   0.089,
-   0.001,
-   -0.14,
-   -0.149,
-   -0.104,
-   -0.026,
-   0.098,
-   0.284,
-   0.493,
-   0.693,
-   0.797,
-   0.846,
-   0.839,
-   0.777,
-   0.678,
-   0.494,
-   0.314,
-   0.133,
-   -0.095,
-   -0.315,
-   -0.478,
-   -0.643,
-   -0.794,
-   -0.869,
-   -0.884,
-   -0.925,
-   -0.992,
-   -0.985,
-   -0.989,
-   -0.995,
-   -0.945,
-   -0.832,
-   -0.778,
-   -0.761,
-   -0.791,
-   -0.734,
-   -0.666,
-   -0.535,
-   -0.381,
-   -0.277,
-   -0.237,
-   -0.183,
-   -0.048,
-   0.128,
-   0.171,
-   0.148,
-   0.076,
-   -0.029,
-   -0.117,
-   -0.194,
-   -0.258,
+   1.726,
+   1.771,
+   1.801,
+   1.819,
+   1.813,
+   1.808,
+   1.894,
+   1.951,
+   1.954,
+   1.944,
+   1.831,
+   1.718,
+   1.607,
+   1.464,
+   1.249,
+   0.984,
+   0.757,
+   0.54,
+   0.363,
+   0.252,
+   0.062,
+   -0.156,
+   -0.268,
+   -0.33,
+   -0.337,
+   -0.376,
+   -0.364,
+   -0.366,
+   -0.373,
+   -0.242,
+   -0.121,
+   -0.058,
+   0.027,
+   0.073,
+   0.159,
+   0.206,
+   0.304,
+   0.419,
+   0.447,
+   0.527,
+   0.62,
+   0.659,
+   0.651,
+   0.595,
+   0.569,
+   0.46,
+   0.286,
+   0.16,
+   0.037,
+   -0.145,
+   -0.303,
+   -0.409,
+   -0.51,
+   -0.601,
+   -0.662,
+   -0.695,
+   -0.73,
+   -0.74,
+   -0.654,
+   -0.59,
+   -0.567,
+   -0.475,
+   -0.442,
+   -0.433,
+   -0.387,
+   -0.413,
+   -0.542,
+   -0.731,
+   -0.912,
+   -1.084,
+   -1.356,
+   -1.595,
+   -1.783,
+   -2.015,
+   -2.139,
+   -2.162,
+   -2.123,
+   -2.006,
+   -1.809,
+   -1.518,
+   -1.227,
+   -0.867,
    -0.437,
-   -0.606,
-   -0.714,
-   -0.774,
-   -0.83,
-   -0.951,
-   -1.13,
-   -1.317,
-   -1.544,
-   -1.697,
-   -1.782,
-   -1.875,
-   -2.018,
-   -2.194
+   -0.089,
+   0.23,
+   0.44,
+   0.526,
+   0.483,
+   0.414,
+   0.43,
+   0.296,
+   0.11,
+   -0.027,
+   -0.215,
+   -0.325,
+   -0.356,
+   -0.321,
+   -0.292,
+   -0.375,
+   -0.384
   ],
   "chapter_marks": [],
   "method": "VADER word sentiment on each page's word counts (no text), 100 equal slices, smoothed, z-scored"
@@ -360,206 +360,206 @@
   "nodes": [
    {
     "id": "Frodo",
-    "mentions": 502,
+    "mentions": 2042,
     "first_chapter": 1,
     "by_chapter": [
-     21,
-     5,
-     2,
-     0,
-     1,
-     45,
-     115,
-     88,
-     129,
-     96
+     354,
+     330,
+     227,
+     211,
+     3,
+     313,
+     169,
+     111,
+     272,
+     52
     ]
    },
    {
     "id": "Sam",
-    "mentions": 420,
+    "mentions": 1300,
     "first_chapter": 1,
     "by_chapter": [
-     8,
-     1,
-     2,
-     0,
-     1,
-     41,
      112,
-     84,
-     54,
-     117
+     111,
+     89,
+     104,
+     4,
+     253,
+     157,
+     151,
+     307,
+     12
     ]
    },
    {
     "id": "Gandalf",
-    "mentions": 354,
+    "mentions": 1195,
     "first_chapter": 1,
     "by_chapter": [
-     20,
-     11,
-     63,
-     78,
-     71,
-     91,
-     7,
-     5,
-     7,
-     1
+     140,
+     72,
+     231,
+     42,
+     221,
+     107,
+     86,
+     135,
+     88,
+     73
     ]
    },
    {
     "id": "Aragorn",
-    "mentions": 292,
+    "mentions": 813,
     "first_chapter": 1,
     "by_chapter": [
-     120,
-     0,
-     52,
-     65,
-     24,
-     16,
-     5,
-     8,
      2,
-     0
-    ]
-   },
-   {
-    "id": "Gimli",
-    "mentions": 194,
-    "first_chapter": 1,
-    "by_chapter": [
-     73,
-     0,
-     47,
-     27,
-     37,
-     9,
-     0,
-     1,
-     0,
-     0
+     8,
+     115,
+     200,
+     141,
+     30,
+     80,
+     95,
+     52,
+     90
     ]
    },
    {
     "id": "Pippin",
-    "mentions": 192,
+    "mentions": 692,
     "first_chapter": 1,
     "by_chapter": [
-     4,
-     79,
-     23,
-     0,
-     31,
-     55,
-     0,
-     0,
-     0,
-     0
+     83,
+     71,
+     40,
+     84,
+     71,
+     54,
+     132,
+     98,
+     52,
+     7
     ]
    },
    {
-    "id": "Saruman",
-    "mentions": 189,
+    "id": "Gondor",
+    "mentions": 468,
     "first_chapter": 1,
     "by_chapter": [
-     15,
+     11,
+     0,
+     26,
+     22,
+     12,
+     42,
+     56,
+     65,
+     40,
+     194
+    ]
+   },
+   {
+    "id": "Shire",
+    "mentions": 422,
+    "first_chapter": 1,
+    "by_chapter": [
+     129,
+     53,
+     33,
+     12,
+     6,
+     9,
+     19,
+     7,
+     58,
+     96
+    ]
+   },
+   {
+    "id": "Gimli",
+    "mentions": 404,
+    "first_chapter": 3,
+    "by_chapter": [
+     0,
+     0,
+     78,
+     114,
+     111,
+     10,
+     39,
      20,
-     23,
-     18,
-     50,
-     61,
+     19,
+     13
+    ]
+   },
+   {
+    "id": "Bilbo",
+    "mentions": 389,
+    "first_chapter": 1,
+    "by_chapter": [
+     213,
+     22,
+     85,
+     8,
+     0,
+     3,
+     3,
      2,
-     0,
-     0,
-     0
+     32,
+     21
     ]
    },
    {
     "id": "Legolas",
-    "mentions": 179,
-    "first_chapter": 1,
+    "mentions": 350,
+    "first_chapter": 3,
     "by_chapter": [
-     65,
      0,
-     45,
-     30,
-     33,
+     0,
+     58,
+     101,
+     108,
      6,
-     0,
-     0,
-     0,
-     0
-    ]
-   },
-   {
-    "id": "Treebeard",
-    "mentions": 136,
-    "first_chapter": 1,
-    "by_chapter": [
-     1,
-     36,
-     42,
-     0,
-     45,
-     12,
-     0,
-     0,
-     0,
-     0
+     33,
+     25,
+     9,
+     10
     ]
    },
    {
     "id": "Faramir",
-    "mentions": 133,
-    "first_chapter": 8,
-    "by_chapter": [
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     60,
-     69,
-     4
-    ]
-   },
-   {
-    "id": "Isengard",
-    "mentions": 115,
+    "mentions": 318,
     "first_chapter": 1,
     "by_chapter": [
-     10,
-     11,
-     25,
-     19,
-     36,
-     13,
      1,
      0,
      0,
-     0
+     0,
+     0,
+     114,
+     28,
+     106,
+     48,
+     21
     ]
    },
    {
-    "id": "Boromir",
-    "mentions": 100,
+    "id": "Saruman",
+    "mentions": 315,
     "first_chapter": 1,
     "by_chapter": [
-     35,
-     5,
+     6,
+     0,
+     46,
+     21,
+     104,
+     63,
+     3,
      4,
-     1,
-     2,
-     0,
-     0,
-     45,
-     8,
-     0
+     35,
+     33
     ]
    }
   ],
@@ -567,297 +567,327 @@
    {
     "a": "Frodo",
     "b": "Sam",
-    "w": 114
+    "w": 358
    },
    {
-    "a": "Gimli",
-    "b": "Legolas",
-    "w": 64
-   },
-   {
-    "a": "Aragorn",
-    "b": "Gimli",
-    "w": 63
-   },
-   {
-    "a": "Aragorn",
-    "b": "Legolas",
-    "w": 63
-   },
-   {
-    "a": "Gandalf",
-    "b": "Saruman",
-    "w": 58
+    "a": "Frodo",
+    "b": "Gandalf",
+    "w": 213
    },
    {
     "a": "Aragorn",
     "b": "Gandalf",
-    "w": 52
+    "w": 163
    },
    {
-    "a": "Isengard",
-    "b": "Saruman",
-    "w": 50
+    "a": "Frodo",
+    "b": "Shire",
+    "w": 156
+   },
+   {
+    "a": "Gandalf",
+    "b": "Pippin",
+    "w": 151
+   },
+   {
+    "a": "Frodo",
+    "b": "Pippin",
+    "w": 147
+   },
+   {
+    "a": "Aragorn",
+    "b": "Gimli",
+    "w": 138
+   },
+   {
+    "a": "Gimli",
+    "b": "Legolas",
+    "w": 136
+   },
+   {
+    "a": "Aragorn",
+    "b": "Legolas",
+    "w": 134
+   },
+   {
+    "a": "Bilbo",
+    "b": "Frodo",
+    "w": 127
+   },
+   {
+    "a": "Pippin",
+    "b": "Sam",
+    "w": 118
+   },
+   {
+    "a": "Gandalf",
+    "b": "Sam",
+    "w": 117
+   },
+   {
+    "a": "Aragorn",
+    "b": "Frodo",
+    "w": 113
+   },
+   {
+    "a": "Gandalf",
+    "b": "Shire",
+    "w": 103
    },
    {
     "a": "Gandalf",
     "b": "Gimli",
-    "w": 43
+    "w": 98
+   },
+   {
+    "a": "Sam",
+    "b": "Shire",
+    "w": 97
+   },
+   {
+    "a": "Gandalf",
+    "b": "Saruman",
+    "w": 97
+   },
+   {
+    "a": "Gandalf",
+    "b": "Gondor",
+    "w": 94
+   },
+   {
+    "a": "Aragorn",
+    "b": "Gondor",
+    "w": 93
+   },
+   {
+    "a": "Bilbo",
+    "b": "Gandalf",
+    "w": 85
    },
    {
     "a": "Gandalf",
     "b": "Legolas",
-    "w": 41
+    "w": 84
    },
    {
-    "a": "Gandalf",
-    "b": "Isengard",
-    "w": 41
+    "a": "Bilbo",
+    "b": "Shire",
+    "w": 77
+   },
+   {
+    "a": "Aragorn",
+    "b": "Pippin",
+    "w": 77
+   },
+   {
+    "a": "Aragorn",
+    "b": "Sam",
+    "w": 70
+   },
+   {
+    "a": "Bilbo",
+    "b": "Sam",
+    "w": 68
+   },
+   {
+    "a": "Pippin",
+    "b": "Shire",
+    "w": 68
+   },
+   {
+    "a": "Frodo",
+    "b": "Gimli",
+    "w": 66
    },
    {
     "a": "Aragorn",
     "b": "Saruman",
-    "w": 39
+    "w": 61
+   },
+   {
+    "a": "Frodo",
+    "b": "Gondor",
+    "w": 60
+   },
+   {
+    "a": "Faramir",
+    "b": "Gondor",
+    "w": 56
+   },
+   {
+    "a": "Frodo",
+    "b": "Legolas",
+    "w": 55
    },
    {
     "a": "Faramir",
     "b": "Frodo",
+    "w": 54
+   },
+   {
+    "a": "Gimli",
+    "b": "Pippin",
+    "w": 54
+   },
+   {
+    "a": "Faramir",
+    "b": "Gandalf",
+    "w": 54
+   },
+   {
+    "a": "Legolas",
+    "b": "Pippin",
+    "w": 47
+   },
+   {
+    "a": "Gondor",
+    "b": "Pippin",
+    "w": 47
+   },
+   {
+    "a": "Aragorn",
+    "b": "Shire",
+    "w": 44
+   },
+   {
+    "a": "Gimli",
+    "b": "Sam",
+    "w": 44
+   },
+   {
+    "a": "Pippin",
+    "b": "Saruman",
+    "w": 44
+   },
+   {
+    "a": "Gondor",
+    "b": "Shire",
+    "w": 41
+   },
+   {
+    "a": "Bilbo",
+    "b": "Pippin",
     "w": 38
    },
    {
-    "a": "Gandalf",
-    "b": "Pippin",
-    "w": 35
+    "a": "Legolas",
+    "b": "Sam",
+    "w": 38
+   },
+   {
+    "a": "Gondor",
+    "b": "Legolas",
+    "w": 36
+   },
+   {
+    "a": "Gondor",
+    "b": "Saruman",
+    "w": 33
    },
    {
     "a": "Gimli",
-    "b": "Saruman",
+    "b": "Gondor",
     "w": 33
    },
    {
-    "a": "Pippin",
-    "b": "Saruman",
-    "w": 33
-   },
-   {
-    "a": "Pippin",
-    "b": "Treebeard",
+    "a": "Gondor",
+    "b": "Sam",
     "w": 33
    },
    {
     "a": "Faramir",
     "b": "Sam",
+    "w": 33
+   },
+   {
+    "a": "Aragorn",
+    "b": "Faramir",
     "w": 32
    },
    {
-    "a": "Aragorn",
-    "b": "Isengard",
+    "a": "Gimli",
+    "b": "Saruman",
+    "w": 32
+   },
+   {
+    "a": "Legolas",
+    "b": "Saruman",
     "w": 31
    },
    {
-    "a": "Legolas",
-    "b": "Saruman",
-    "w": 30
-   },
-   {
-    "a": "Saruman",
-    "b": "Treebeard",
+    "a": "Faramir",
+    "b": "Pippin",
     "w": 29
    },
    {
-    "a": "Isengard",
-    "b": "Pippin",
-    "w": 25
+    "a": "Aragorn",
+    "b": "Bilbo",
+    "w": 27
    },
    {
-    "a": "Isengard",
-    "b": "Treebeard",
+    "a": "Saruman",
+    "b": "Shire",
     "w": 24
    },
    {
-    "a": "Aragorn",
-    "b": "Boromir",
+    "a": "Frodo",
+    "b": "Saruman",
     "w": 23
    },
    {
-    "a": "Boromir",
-    "b": "Frodo",
-    "w": 22
-   },
-   {
-    "a": "Aragorn",
-    "b": "Pippin",
-    "w": 22
-   },
-   {
-    "a": "Gimli",
-    "b": "Pippin",
-    "w": 21
-   },
-   {
-    "a": "Gimli",
-    "b": "Isengard",
-    "w": 21
-   },
-   {
-    "a": "Gandalf",
-    "b": "Treebeard",
-    "w": 20
-   },
-   {
-    "a": "Isengard",
-    "b": "Legolas",
+    "a": "Bilbo",
+    "b": "Gondor",
     "w": 19
    },
    {
-    "a": "Frodo",
-    "b": "Gandalf",
-    "w": 18
-   },
-   {
-    "a": "Aragorn",
-    "b": "Frodo",
-    "w": 17
+    "a": "Bilbo",
+    "b": "Gimli",
+    "w": 16
    },
    {
     "a": "Legolas",
-    "b": "Pippin",
-    "w": 16
-   },
-   {
-    "a": "Boromir",
-    "b": "Faramir",
-    "w": 16
-   },
-   {
-    "a": "Boromir",
-    "b": "Gimli",
+    "b": "Shire",
     "w": 14
-   },
-   {
-    "a": "Boromir",
-    "b": "Legolas",
-    "w": 14
-   },
-   {
-    "a": "Aragorn",
-    "b": "Treebeard",
-    "w": 14
-   },
-   {
-    "a": "Boromir",
-    "b": "Gandalf",
-    "w": 13
-   },
-   {
-    "a": "Boromir",
-    "b": "Sam",
-    "w": 13
    },
    {
     "a": "Gimli",
-    "b": "Treebeard",
-    "w": 13
-   },
-   {
-    "a": "Gandalf",
-    "b": "Sam",
-    "w": 12
-   },
-   {
-    "a": "Legolas",
-    "b": "Treebeard",
-    "w": 12
-   },
-   {
-    "a": "Aragorn",
-    "b": "Sam",
-    "w": 11
-   },
-   {
-    "a": "Frodo",
-    "b": "Gimli",
-    "w": 9
-   },
-   {
-    "a": "Frodo",
-    "b": "Legolas",
-    "w": 8
-   },
-   {
-    "a": "Boromir",
-    "b": "Saruman",
-    "w": 7
-   },
-   {
-    "a": "Boromir",
-    "b": "Isengard",
-    "w": 7
-   },
-   {
-    "a": "Aragorn",
-    "b": "Faramir",
-    "w": 7
+    "b": "Shire",
+    "w": 14
    },
    {
     "a": "Faramir",
-    "b": "Gandalf",
-    "w": 7
+    "b": "Shire",
+    "w": 12
    },
    {
-    "a": "Frodo",
-    "b": "Pippin",
-    "w": 6
-   },
-   {
-    "a": "Gimli",
-    "b": "Sam",
-    "w": 5
-   },
-   {
-    "a": "Boromir",
-    "b": "Pippin",
-    "w": 4
-   },
-   {
-    "a": "Legolas",
-    "b": "Sam",
-    "w": 4
-   },
-   {
-    "a": "Frodo",
-    "b": "Isengard",
-    "w": 4
-   },
-   {
-    "a": "Boromir",
-    "b": "Treebeard",
-    "w": 3
-   },
-   {
-    "a": "Pippin",
-    "b": "Sam",
-    "w": 3
+    "a": "Bilbo",
+    "b": "Saruman",
+    "w": 10
    },
    {
     "a": "Sam",
     "b": "Saruman",
-    "w": 3
+    "w": 10
    },
    {
-    "a": "Sam",
-    "b": "Treebeard",
-    "w": 3
+    "a": "Bilbo",
+    "b": "Legolas",
+    "w": 10
    },
    {
-    "a": "Isengard",
-    "b": "Sam",
-    "w": 3
+    "a": "Bilbo",
+    "b": "Faramir",
+    "w": 9
    },
    {
-    "a": "Frodo",
+    "a": "Faramir",
+    "b": "Gimli",
+    "w": 4
+   },
+   {
+    "a": "Faramir",
     "b": "Saruman",
-    "w": 3
+    "w": 4
    }
   ],
   "slices": 10,

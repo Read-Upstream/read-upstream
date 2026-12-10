@@ -1,0 +1,315 @@
+{
+ "slug": "my-fathers-dragon",
+ "source": {
+  "name": "HathiTrust",
+  "id": "pst.000021974618",
+  "title": "My father's dragon /",
+  "url": "https://babel.hathitrust.org/cgi/pt?id=pst.000021974618",
+  "edition": "1948"
+ },
+ "method": "word-counts",
+ "auto": true,
+ "role": "page",
+ "label": null,
+ "words": 8421,
+ "sentences": 562,
+ "pages": 94,
+ "hours_silent": 0.6,
+ "hours_aloud": 0.9,
+ "difficulty": {
+  "fk_grade": 5.8,
+  "words_per_sentence": 15.0,
+  "median_sentence": null,
+  "long_sentence_share": null,
+  "syllables_per_word": 1.32
+ },
+ "dialogue_share": null,
+ "generated": "2026-12-10",
+ "vocabulary": {
+  "unique_words": 1348,
+  "ttr_1000": 0.358,
+  "rare_share": 0.0251,
+  "distinctive": [
+   {
+    "w": "tangerines",
+    "n": 9
+   },
+   {
+    "w": "knapsack",
+    "n": 8
+   },
+   {
+    "w": "rhinoceros",
+    "n": 19
+   },
+   {
+    "w": "lollipops",
+    "n": 10
+   },
+   {
+    "w": "boars",
+    "n": 10
+   },
+   {
+    "w": "peels",
+    "n": 10
+   },
+   {
+    "w": "tangerine",
+    "n": 11
+   },
+   {
+    "w": "tusk",
+    "n": 10
+   },
+   {
+    "w": "crocodiles",
+    "n": 12
+   },
+   {
+    "w": "boar",
+    "n": 13
+   },
+   {
+    "w": "lollipop",
+    "n": 8
+   },
+   {
+    "w": "gorilla",
+    "n": 18
+   },
+   {
+    "w": "crocodile",
+    "n": 13
+   },
+   {
+    "w": "chewing",
+    "n": 14
+   },
+   {
+    "w": "dragon",
+    "n": 53
+   },
+   {
+    "w": "monkeys",
+    "n": 9
+   },
+   {
+    "w": "jungle",
+    "n": 15
+   },
+   {
+    "w": "tigers",
+    "n": 16
+   },
+   {
+    "w": "rope",
+    "n": 13
+   },
+   {
+    "w": "father",
+    "n": 175
+   },
+   {
+    "w": "clearing",
+    "n": 10
+   },
+   {
+    "w": "lion",
+    "n": 16
+   },
+   {
+    "w": "rocks",
+    "n": 20
+   },
+   {
+    "w": "wheat",
+    "n": 8
+   }
+  ],
+  "words_to_know": [
+   {
+    "w": "rhinoceros",
+    "n": 19
+   },
+   {
+    "w": "crocodiles",
+    "n": 12
+   },
+   {
+    "w": "tangerine",
+    "n": 11
+   },
+   {
+    "w": "peels",
+    "n": 10
+   },
+   {
+    "w": "lollipops",
+    "n": 10
+   },
+   {
+    "w": "boars",
+    "n": 10
+   },
+   {
+    "w": "tangerines",
+    "n": 9
+   },
+   {
+    "w": "lollipop",
+    "n": 8
+   },
+   {
+    "w": "knapsack",
+    "n": 8
+   },
+   {
+    "w": "saucer",
+    "n": 5
+   },
+   {
+    "w": "wahoo",
+    "n": 4
+   },
+   {
+    "w": "tortoises",
+    "n": 4
+   },
+   {
+    "w": "hurried",
+    "n": 4
+   },
+   {
+    "w": "fleas",
+    "n": 4
+   },
+   {
+    "w": "clump",
+    "n": 4
+   },
+   {
+    "w": "snoring",
+    "n": 3
+   },
+   {
+    "w": "screeching",
+    "n": 3
+   },
+   {
+    "w": "magnifying",
+    "n": 3
+   },
+   {
+    "w": "crawled",
+    "n": 3
+   }
+  ]
+ },
+ "arc": {
+  "points": [
+   -0.686,
+   -0.66,
+   -0.66,
+   -0.66,
+   -0.652,
+   -0.736,
+   -0.823,
+   -0.922,
+   -0.728,
+   -0.562,
+   -0.534,
+   -0.459,
+   -0.384,
+   -0.225,
+   -0.002,
+   0.252,
+   0.437,
+   0.477,
+   0.524,
+   0.701,
+   0.787,
+   0.841,
+   0.806,
+   0.838,
+   0.848,
+   0.879,
+   0.807,
+   0.735,
+   0.601,
+   0.525,
+   0.499,
+   0.471,
+   0.342,
+   0.176,
+   0.076,
+   0.12,
+   0.169,
+   0.161,
+   0.17,
+   0.211,
+   0.317,
+   0.456,
+   0.657,
+   0.806,
+   0.871,
+   0.985,
+   1.157,
+   1.235,
+   1.225,
+   0.982,
+   0.744,
+   0.397,
+   0.064,
+   -0.215,
+   -0.661,
+   -1.23,
+   -1.721,
+   -2.175,
+   -2.398,
+   -2.62,
+   -2.642,
+   -2.658,
+   -2.69,
+   -2.551,
+   -2.195,
+   -1.738,
+   -1.248,
+   -0.783,
+   -0.336,
+   -0.122,
+   0.059,
+   0.246,
+   0.341,
+   0.37,
+   0.236,
+   0.164,
+   0.14,
+   0.149,
+   0.306,
+   0.512,
+   0.581,
+   0.843,
+   1.1,
+   1.439,
+   1.532,
+   1.452,
+   1.391,
+   1.247,
+   1.043,
+   1.07,
+   0.819,
+   0.519,
+   0.197,
+   0.052,
+   -0.007,
+   -0.166,
+   -0.216,
+   -0.23,
+   -0.412,
+   -0.448
+  ],
+  "chapter_marks": [],
+  "method": "VADER word sentiment on each page's word counts (no text), 100 equal slices, smoothed, z-scored"
+ }
+}

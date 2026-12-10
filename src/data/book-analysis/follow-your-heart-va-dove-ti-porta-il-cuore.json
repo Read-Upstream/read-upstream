@@ -1,0 +1,450 @@
+{
+ "slug": "follow-your-heart-va-dove-ti-porta-il-cuore",
+ "source": {
+  "name": "HathiTrust",
+  "id": "mdp.39015034543366",
+  "title": "Follow your heart /",
+  "url": "https://babel.hathitrust.org/cgi/pt?id=mdp.39015034543366",
+  "edition": "1995"
+ },
+ "method": "word-counts",
+ "auto": true,
+ "role": "page",
+ "label": null,
+ "words": 46909,
+ "sentences": 2663,
+ "pages": 166,
+ "hours_silent": 3.1,
+ "hours_aloud": 5.2,
+ "difficulty": {
+  "fk_grade": 7.4,
+  "words_per_sentence": 17.6,
+  "median_sentence": null,
+  "long_sentence_share": null,
+  "syllables_per_word": 1.37
+ },
+ "dialogue_share": null,
+ "generated": "2026-12-10",
+ "vocabulary": {
+  "unique_words": 5568,
+  "ttr_1000": 0.43,
+  "rare_share": 0.0223,
+  "distinctive": [
+   {
+    "w": "blackbird",
+    "n": 11
+   },
+   {
+    "w": "adolescence",
+    "n": 8
+   },
+   {
+    "w": "supper",
+    "n": 8
+   },
+   {
+    "w": "shouted",
+    "n": 8
+   },
+   {
+    "w": "replied",
+    "n": 23
+   },
+   {
+    "w": "repeating",
+    "n": 8
+   },
+   {
+    "w": "beside",
+    "n": 14
+   },
+   {
+    "w": "lawn",
+    "n": 8
+   },
+   {
+    "w": "insects",
+    "n": 8
+   },
+   {
+    "w": "unhappy",
+    "n": 8
+   },
+   {
+    "w": "garden",
+    "n": 36
+   },
+   {
+    "w": "mother",
+    "n": 101
+   },
+   {
+    "w": "impression",
+    "n": 13
+   },
+   {
+    "w": "burst",
+    "n": 8
+   },
+   {
+    "w": "silence",
+    "n": 16
+   },
+   {
+    "w": "tears",
+    "n": 16
+   },
+   {
+    "w": "realized",
+    "n": 21
+   },
+   {
+    "w": "naturally",
+    "n": 16
+   },
+   {
+    "w": "sudden",
+    "n": 13
+   },
+   {
+    "w": "wondered",
+    "n": 8
+   },
+   {
+    "w": "childhood",
+    "n": 16
+   },
+   {
+    "w": "kitchen",
+    "n": 22
+   },
+   {
+    "w": "strange",
+    "n": 21
+   },
+   {
+    "w": "darkness",
+    "n": 9
+   }
+  ],
+  "words_to_know": [
+   {
+    "w": "blackbird",
+    "n": 11
+   },
+   {
+    "w": "stroked",
+    "n": 6
+   },
+   {
+    "w": "unhappiness",
+    "n": 5
+   },
+   {
+    "w": "perplexed",
+    "n": 5
+   },
+   {
+    "w": "emptiness",
+    "n": 5
+   },
+   {
+    "w": "banal",
+    "n": 5
+   },
+   {
+    "w": "minuscule",
+    "n": 4
+   },
+   {
+    "w": "conjured",
+    "n": 4
+   },
+   {
+    "w": "armchair",
+    "n": 4
+   },
+   {
+    "w": "antelope",
+    "n": 4
+   },
+   {
+    "w": "afternoons",
+    "n": 4
+   },
+   {
+    "w": "uttered",
+    "n": 3
+   },
+   {
+    "w": "unsatisfied",
+    "n": 3
+   },
+   {
+    "w": "umpteenth",
+    "n": 3
+   },
+   {
+    "w": "stroking",
+    "n": 3
+   },
+   {
+    "w": "sighing",
+    "n": 3
+   },
+   {
+    "w": "shutters",
+    "n": 3
+   },
+   {
+    "w": "revolved",
+    "n": 3
+   },
+   {
+    "w": "revolting",
+    "n": 3
+   },
+   {
+    "w": "phoned",
+    "n": 3
+   },
+   {
+    "w": "mysticism",
+    "n": 3
+   },
+   {
+    "w": "motionless",
+    "n": 3
+   },
+   {
+    "w": "misgivings",
+    "n": 3
+   },
+   {
+    "w": "leaping",
+    "n": 3
+   },
+   {
+    "w": "leant",
+    "n": 3
+   },
+   {
+    "w": "knelt",
+    "n": 3
+   },
+   {
+    "w": "kennels",
+    "n": 3
+   },
+   {
+    "w": "innumerable",
+    "n": 3
+   },
+   {
+    "w": "indignation",
+    "n": 3
+   },
+   {
+    "w": "imbued",
+    "n": 3
+   }
+  ]
+ },
+ "arc": {
+  "points": [
+   -0.629,
+   -0.633,
+   -0.644,
+   -0.609,
+   -0.638,
+   -0.579,
+   -0.558,
+   -0.621,
+   -0.703,
+   -0.879,
+   -0.994,
+   -1.091,
+   -1.289,
+   -1.383,
+   -1.559,
+   -1.654,
+   -1.665,
+   -1.67,
+   -1.591,
+   -1.544,
+   -1.421,
+   -1.173,
+   -0.915,
+   -0.563,
+   -0.312,
+   -0.01,
+   0.374,
+   0.694,
+   1.071,
+   1.28,
+   1.381,
+   1.369,
+   1.306,
+   1.249,
+   1.058,
+   0.806,
+   0.641,
+   0.414,
+   0.246,
+   0.156,
+   0.068,
+   -0.059,
+   -0.028,
+   0.009,
+   0.027,
+   -0.006,
+   -0.09,
+   -0.095,
+   -0.106,
+   0.014,
+   0.155,
+   0.135,
+   0.215,
+   0.36,
+   0.467,
+   0.691,
+   0.873,
+   0.967,
+   0.913,
+   0.78,
+   0.603,
+   0.312,
+   -0.082,
+   -0.339,
+   -0.545,
+   -0.755,
+   -0.817,
+   -0.754,
+   -0.444,
+   0.002,
+   0.546,
+   1.197,
+   1.714,
+   2.068,
+   2.354,
+   2.396,
+   2.389,
+   2.169,
+   1.859,
+   1.48,
+   0.965,
+   0.345,
+   -0.226,
+   -0.746,
+   -0.957,
+   -1.11,
+   -1.25,
+   -1.335,
+   -1.408,
+   -1.364,
+   -1.05,
+   -0.693,
+   -0.276,
+   -0.085,
+   -0.037,
+   0.116,
+   0.228,
+   0.394,
+   0.561,
+   0.566
+  ],
+  "chapter_marks": [],
+  "method": "VADER word sentiment on each page's word counts (no text), 100 equal slices, smoothed, z-scored"
+ },
+ "cast": {
+  "nodes": [
+   {
+    "id": "Augusto",
+    "mentions": 55,
+    "first_chapter": 3,
+    "by_chapter": [
+     0,
+     0,
+     1,
+     0,
+     1,
+     5,
+     18,
+     15,
+     12,
+     3
+    ]
+   },
+   {
+    "id": "Ernesto",
+    "mentions": 42,
+    "first_chapter": 8,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     23,
+     14,
+     5
+    ]
+   },
+   {
+    "id": "Ilaria",
+    "mentions": 33,
+    "first_chapter": 3,
+    "by_chapter": [
+     0,
+     0,
+     4,
+     2,
+     12,
+     4,
+     0,
+     0,
+     8,
+     3
+    ]
+   },
+   {
+    "id": "Buck",
+    "mentions": 21,
+    "first_chapter": 1,
+    "by_chapter": [
+     11,
+     0,
+     4,
+     0,
+     1,
+     0,
+     1,
+     0,
+     1,
+     3
+    ]
+   }
+  ],
+  "edges": [
+   {
+    "a": "Augusto",
+    "b": "Ernesto",
+    "w": 16
+   },
+   {
+    "a": "Augusto",
+    "b": "Ilaria",
+    "w": 9
+   },
+   {
+    "a": "Ernesto",
+    "b": "Ilaria",
+    "w": 6
+   }
+  ],
+  "slices": 10,
+  "method": "The most-named proper nouns in HathiTrust's per-page word counts (can include places). Two are linked when named on the same page 3+ times. Columns are tenths of the book."
+ }
+}

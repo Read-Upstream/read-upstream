@@ -1,0 +1,711 @@
+{
+ "slug": "the-forge-and-the-crucible",
+ "source": {
+  "name": "HathiTrust",
+  "id": "uc1.32106014703299",
+  "title": "The forge and the crucible.",
+  "url": "https://babel.hathitrust.org/cgi/pt?id=uc1.32106014703299",
+  "edition": "1962"
+ },
+ "method": "word-counts",
+ "auto": true,
+ "role": "page",
+ "label": null,
+ "words": 55930,
+ "sentences": 2578,
+ "pages": 203,
+ "hours_silent": 3.7,
+ "hours_aloud": 6.2,
+ "difficulty": {
+  "fk_grade": 12.2,
+  "words_per_sentence": 21.7,
+  "median_sentence": null,
+  "long_sentence_share": null,
+  "syllables_per_word": 1.64
+ },
+ "dialogue_share": null,
+ "generated": "2026-12-10",
+ "vocabulary": {
+  "unique_words": 7840,
+  "ttr_1000": 0.457,
+  "rare_share": 0.0684,
+  "distinctive": [
+   {
+    "w": "prakrti",
+    "n": 12
+   },
+   {
+    "w": "tantrism",
+    "n": 11
+   },
+   {
+    "w": "symbolisms",
+    "n": 15
+   },
+   {
+    "w": "cosmogonic",
+    "n": 9
+   },
+   {
+    "w": "initiatory",
+    "n": 27
+   },
+   {
+    "w": "alchemical",
+    "n": 98
+   },
+   {
+    "w": "magico",
+    "n": 13
+   },
+   {
+    "w": "alchemists",
+    "n": 64
+   },
+   {
+    "w": "cosmogony",
+    "n": 11
+   },
+   {
+    "w": "civilizing",
+    "n": 19
+   },
+   {
+    "w": "bonga",
+    "n": 9
+   },
+   {
+    "w": "transmuting",
+    "n": 8
+   },
+   {
+    "w": "metallurgists",
+    "n": 8
+   },
+   {
+    "w": "alchemy",
+    "n": 195
+   },
+   {
+    "w": "transmutation",
+    "n": 44
+   },
+   {
+    "w": "cinnabar",
+    "n": 19
+   },
+   {
+    "w": "passim",
+    "n": 10
+   },
+   {
+    "w": "initiations",
+    "n": 13
+   },
+   {
+    "w": "sacredness",
+    "n": 13
+   },
+   {
+    "w": "alchemist",
+    "n": 88
+   },
+   {
+    "w": "metallurgy",
+    "n": 61
+   },
+   {
+    "w": "metallurgical",
+    "n": 43
+   },
+   {
+    "w": "ores",
+    "n": 54
+   },
+   {
+    "w": "smiths",
+    "n": 88
+   }
+  ],
+  "words_to_know": [
+   {
+    "w": "alchemy",
+    "n": 195
+   },
+   {
+    "w": "alchemical",
+    "n": 98
+   },
+   {
+    "w": "smiths",
+    "n": 88
+   },
+   {
+    "w": "alchemist",
+    "n": 88
+   },
+   {
+    "w": "alchemists",
+    "n": 64
+   },
+   {
+    "w": "metallurgy",
+    "n": 61
+   },
+   {
+    "w": "transmutation",
+    "n": 44
+   },
+   {
+    "w": "metallurgical",
+    "n": 43
+   },
+   {
+    "w": "shaman",
+    "n": 35
+   },
+   {
+    "w": "smelting",
+    "n": 33
+   },
+   {
+    "w": "furnaces",
+    "n": 32
+   },
+   {
+    "w": "primordial",
+    "n": 27
+   },
+   {
+    "w": "shamans",
+    "n": 24
+   },
+   {
+    "w": "tantric",
+    "n": 22
+   },
+   {
+    "w": "sulphur",
+    "n": 22
+   },
+   {
+    "w": "materia",
+    "n": 19
+   },
+   {
+    "w": "embryos",
+    "n": 19
+   },
+   {
+    "w": "civilizing",
+    "n": 19
+   },
+   {
+    "w": "cinnabar",
+    "n": 19
+   },
+   {
+    "w": "thunderbolt",
+    "n": 17
+   },
+   {
+    "w": "cosmological",
+    "n": 17
+   },
+   {
+    "w": "sacredness",
+    "n": 13
+   },
+   {
+    "w": "initiations",
+    "n": 13
+   },
+   {
+    "w": "blacksmith",
+    "n": 13
+   },
+   {
+    "w": "foetus",
+    "n": 12
+   },
+   {
+    "w": "shamanic",
+    "n": 11
+   },
+   {
+    "w": "mythologies",
+    "n": 11
+   },
+   {
+    "w": "meteorites",
+    "n": 11
+   },
+   {
+    "w": "conceptions",
+    "n": 11
+   },
+   {
+    "w": "attested",
+    "n": 11
+   }
+  ]
+ },
+ "arc": {
+  "points": [
+   0.854,
+   0.846,
+   0.822,
+   0.858,
+   0.869,
+   0.832,
+   0.863,
+   0.975,
+   1.034,
+   1.134,
+   1.283,
+   1.445,
+   1.562,
+   1.688,
+   1.821,
+   1.901,
+   1.961,
+   2.006,
+   1.943,
+   1.783,
+   1.646,
+   1.437,
+   1.121,
+   0.824,
+   0.443,
+   0.002,
+   -0.388,
+   -0.657,
+   -0.921,
+   -1.224,
+   -1.436,
+   -1.397,
+   -1.323,
+   -1.172,
+   -1.021,
+   -0.863,
+   -0.751,
+   -0.534,
+   -0.292,
+   -0.053,
+   0.049,
+   0.025,
+   -0.052,
+   -0.046,
+   -0.005,
+   0.037,
+   -0.01,
+   -0.066,
+   -0.139,
+   -0.224,
+   -0.154,
+   0.054,
+   0.264,
+   0.399,
+   0.523,
+   0.739,
+   0.923,
+   1.044,
+   1.153,
+   1.195,
+   1.109,
+   0.935,
+   0.811,
+   0.661,
+   0.317,
+   -0.015,
+   -0.283,
+   -0.489,
+   -0.76,
+   -0.976,
+   -1.097,
+   -1.363,
+   -1.584,
+   -1.6,
+   -1.529,
+   -1.418,
+   -1.362,
+   -1.142,
+   -0.932,
+   -0.764,
+   -0.456,
+   -0.202,
+   -0.099,
+   -0.117,
+   -0.216,
+   -0.283,
+   -0.414,
+   -0.662,
+   -0.934,
+   -1.147,
+   -1.271,
+   -1.292,
+   -1.218,
+   -1.059,
+   -0.959,
+   -1.019,
+   -0.904,
+   -0.729,
+   -0.617,
+   -0.549
+  ],
+  "chapter_marks": [],
+  "method": "VADER word sentiment on each page's word counts (no text), 100 equal slices, smoothed, z-scored"
+ },
+ "cast": {
+  "nodes": [
+   {
+    "id": "Jung",
+    "mentions": 57,
+    "first_chapter": 1,
+    "by_chapter": [
+     3,
+     0,
+     2,
+     0,
+     0,
+     0,
+     1,
+     22,
+     5,
+     24
+    ]
+   },
+   {
+    "id": "Paris",
+    "mentions": 55,
+    "first_chapter": 1,
+    "by_chapter": [
+     3,
+     5,
+     2,
+     1,
+     10,
+     1,
+     0,
+     0,
+     6,
+     27
+    ]
+   },
+   {
+    "id": "Eliade",
+    "mentions": 40,
+    "first_chapter": 1,
+    "by_chapter": [
+     1,
+     8,
+     0,
+     6,
+     0,
+     5,
+     9,
+     4,
+     2,
+     5
+    ]
+   },
+   {
+    "id": "Ray",
+    "mentions": 32,
+    "first_chapter": 1,
+    "by_chapter": [
+     1,
+     0,
+     0,
+     0,
+     0,
+     0,
+     29,
+     0,
+     0,
+     2
+    ]
+   },
+   {
+    "id": "China",
+    "mentions": 32,
+    "first_chapter": 1,
+    "by_chapter": [
+     1,
+     2,
+     3,
+     0,
+     0,
+     3,
+     3,
+     1,
+     0,
+     19
+    ]
+   },
+   {
+    "id": "Cline",
+    "mentions": 27,
+    "first_chapter": 2,
+    "by_chapter": [
+     0,
+     5,
+     7,
+     4,
+     11,
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "id": "London",
+    "mentions": 26,
+    "first_chapter": 1,
+    "by_chapter": [
+     1,
+     2,
+     2,
+     2,
+     0,
+     0,
+     0,
+     1,
+     8,
+     10
+    ]
+   },
+   {
+    "id": "India",
+    "mentions": 25,
+    "first_chapter": 1,
+    "by_chapter": [
+     2,
+     3,
+     2,
+     2,
+     1,
+     0,
+     6,
+     1,
+     0,
+     8
+    ]
+   },
+   {
+    "id": "Alchemie",
+    "mentions": 24,
+    "first_chapter": 2,
+    "by_chapter": [
+     0,
+     2,
+     0,
+     0,
+     0,
+     0,
+     0,
+     8,
+     1,
+     13
+    ]
+   },
+   {
+    "id": "Eisler",
+    "mentions": 23,
+    "first_chapter": 1,
+    "by_chapter": [
+     1,
+     3,
+     0,
+     9,
+     1,
+     0,
+     0,
+     0,
+     1,
+     8
+    ]
+   },
+   {
+    "id": "Forbes",
+    "mentions": 22,
+    "first_chapter": 1,
+    "by_chapter": [
+     7,
+     1,
+     0,
+     1,
+     4,
+     0,
+     0,
+     0,
+     7,
+     2
+    ]
+   },
+   {
+    "id": "Africa",
+    "mentions": 18,
+    "first_chapter": 1,
+    "by_chapter": [
+     1,
+     3,
+     5,
+     2,
+     6,
+     0,
+     0,
+     0,
+     0,
+     1
+    ]
+   }
+  ],
+  "edges": [
+   {
+    "a": "London",
+    "b": "Paris",
+    "w": 11
+   },
+   {
+    "a": "Alchemie",
+    "b": "Jung",
+    "w": 10
+   },
+   {
+    "a": "Alchemie",
+    "b": "Paris",
+    "w": 9
+   },
+   {
+    "a": "Forbes",
+    "b": "Paris",
+    "w": 8
+   },
+   {
+    "a": "Africa",
+    "b": "Cline",
+    "w": 8
+   },
+   {
+    "a": "Eliade",
+    "b": "India",
+    "w": 7
+   },
+   {
+    "a": "Alchemie",
+    "b": "London",
+    "w": 6
+   },
+   {
+    "a": "Eisler",
+    "b": "India",
+    "w": 4
+   },
+   {
+    "a": "Eliade",
+    "b": "London",
+    "w": 4
+   },
+   {
+    "a": "Eisler",
+    "b": "Paris",
+    "w": 4
+   },
+   {
+    "a": "Alchemie",
+    "b": "Eisler",
+    "w": 4
+   },
+   {
+    "a": "India",
+    "b": "Paris",
+    "w": 4
+   },
+   {
+    "a": "China",
+    "b": "India",
+    "w": 4
+   },
+   {
+    "a": "China",
+    "b": "Eliade",
+    "w": 4
+   },
+   {
+    "a": "Eliade",
+    "b": "Ray",
+    "w": 4
+   },
+   {
+    "a": "Jung",
+    "b": "Paris",
+    "w": 3
+   },
+   {
+    "a": "India",
+    "b": "London",
+    "w": 3
+   },
+   {
+    "a": "Cline",
+    "b": "Forbes",
+    "w": 3
+   },
+   {
+    "a": "Africa",
+    "b": "Forbes",
+    "w": 3
+   },
+   {
+    "a": "China",
+    "b": "Paris",
+    "w": 3
+   },
+   {
+    "a": "China",
+    "b": "London",
+    "w": 3
+   },
+   {
+    "a": "Alchemie",
+    "b": "China",
+    "w": 3
+   },
+   {
+    "a": "Africa",
+    "b": "China",
+    "w": 3
+   },
+   {
+    "a": "India",
+    "b": "Ray",
+    "w": 3
+   },
+   {
+    "a": "Eliade",
+    "b": "Jung",
+    "w": 3
+   },
+   {
+    "a": "Alchemie",
+    "b": "Eliade",
+    "w": 3
+   },
+   {
+    "a": "Forbes",
+    "b": "London",
+    "w": 3
+   },
+   {
+    "a": "Alchemie",
+    "b": "Forbes",
+    "w": 3
+   }
+  ],
+  "slices": 10,
+  "method": "The most-named proper nouns in HathiTrust's per-page word counts (can include places). Two are linked when named on the same page 3+ times. Columns are tenths of the book."
+ }
+}

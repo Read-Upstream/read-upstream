@@ -2,356 +2,356 @@
  "slug": "gargantua-and-pantagruel",
  "source": {
   "name": "HathiTrust",
-  "id": "mdp.49015000475344",
-  "title": "Gargantua and Pantagruel /",
-  "url": "https://babel.hathitrust.org/cgi/pt?id=mdp.49015000475344",
-  "edition": "1952"
+  "id": "ucbk.ark:/28722/h29s1m62b",
+  "title": "Gargantua and Pantagruel,",
+  "url": "https://babel.hathitrust.org/cgi/pt?id=ucbk.ark:/28722/h29s1m62b",
+  "edition": "1945"
  },
  "method": "word-counts",
  "auto": true,
  "role": "page",
  "label": null,
- "words": 260491,
- "sentences": 10574,
- "pages": 342,
- "hours_silent": 17.4,
- "hours_aloud": 28.9,
+ "words": 89102,
+ "sentences": 2231,
+ "pages": 305,
+ "hours_silent": 5.9,
+ "hours_aloud": 9.9,
  "difficulty": {
-  "fk_grade": 10.6,
-  "words_per_sentence": 24.6,
+  "fk_grade": 16.4,
+  "words_per_sentence": 39.9,
   "median_sentence": null,
   "long_sentence_share": null,
-  "syllables_per_word": 1.4
+  "syllables_per_word": 1.39
  },
  "dialogue_share": null,
  "generated": "2026-12-10",
  "vocabulary": {
-  "unique_words": 22915,
-  "ttr_1000": 0.464,
-  "rare_share": 0.0697,
+  "unique_words": 12618,
+  "ttr_1000": 0.462,
+  "rare_share": 0.0722,
   "distinctive": [
    {
-    "w": "bous",
-    "n": 40
+    "w": "whilest",
+    "n": 36
    },
    {
-    "w": "quoth",
-    "n": 232
+    "w": "countrey",
+    "n": 51
    },
    {
-    "w": "decretals",
-    "n": 41
+    "w": "foure",
+    "n": 31
    },
    {
-    "w": "physeter",
+    "w": "yeare",
+    "n": 18
+   },
+   {
+    "w": "otherways",
+    "n": 12
+   },
+   {
+    "w": "farre",
+    "n": 17
+   },
+   {
+    "w": "yeares",
+    "n": 12
+   },
+   {
+    "w": "eate",
+    "n": 14
+   },
+   {
+    "w": "souldiers",
+    "n": 9
+   },
+   {
+    "w": "houres",
+    "n": 16
+   },
+   {
+    "w": "meanes",
+    "n": 9
+   },
+   {
+    "w": "sattin",
+    "n": 10
+   },
+   {
+    "w": "flie",
+    "n": 8
+   },
+   {
+    "w": "finde",
+    "n": 22
+   },
+   {
+    "w": "lesse",
+    "n": 13
+   },
+   {
+    "w": "kinde",
     "n": 13
    },
    {
     "w": "tripes",
-    "n": 18
-   },
-   {
-    "w": "followeth",
-    "n": 22
-   },
-   {
-    "w": "codpieces",
-    "n": 9
-   },
-   {
-    "w": "codpiece",
-    "n": 43
-   },
-   {
-    "w": "incontinently",
     "n": 12
    },
    {
-    "w": "appeareth",
-    "n": 9
+    "w": "quoth",
+    "n": 59
    },
    {
-    "w": "catchpole",
-    "n": 39
-   },
-   {
-    "w": "helve",
+    "w": "newes",
     "n": 8
    },
    {
-    "w": "affrighted",
+    "w": "feare",
     "n": 10
    },
    {
-    "w": "cuckoldry",
-    "n": 13
+    "w": "vertue",
+    "n": 28
    },
    {
-    "w": "whereof",
-    "n": 129
+    "w": "dayes",
+    "n": 16
    },
    {
-    "w": "whereat",
-    "n": 17
+    "w": "followeth",
+    "n": 12
    },
    {
-    "w": "soever",
-    "n": 23
-   },
-   {
-    "w": "flagons",
-    "n": 15
-   },
-   {
-    "w": "pleaseth",
-    "n": 8
-   },
-   {
-    "w": "athwart",
-    "n": 19
-   },
-   {
-    "w": "leathern",
-    "n": 8
-   },
-   {
-    "w": "choler",
-    "n": 10
-   },
-   {
-    "w": "swingeing",
-    "n": 9
-   },
-   {
-    "w": "threescore",
-    "n": 17
+    "w": "winde",
+    "n": 12
    }
   ],
   "words_to_know": [
    {
-    "w": "quoth",
-    "n": 232
-   },
-   {
-    "w": "whereof",
-    "n": 129
-   },
-   {
-    "w": "wherewith",
+    "w": "faire",
     "n": 68
    },
    {
-    "w": "begat",
-    "n": 63
+    "w": "quoth",
+    "n": 59
    },
    {
-    "w": "betwixt",
-    "n": 56
+    "w": "whereof",
+    "n": 53
    },
    {
-    "w": "thence",
-    "n": 50
-   },
-   {
-    "w": "hatchet",
-    "n": 48
-   },
-   {
-    "w": "cuckold",
-    "n": 46
-   },
-   {
-    "w": "whence",
-    "n": 45
-   },
-   {
-    "w": "saith",
-    "n": 45
-   },
-   {
-    "w": "breeches",
-    "n": 45
-   },
-   {
-    "w": "thither",
-    "n": 43
-   },
-   {
-    "w": "beseech",
-    "n": 43
-   },
-   {
-    "w": "withal",
-    "n": 38
-   },
-   {
-    "w": "hither",
-    "n": 38
-   },
-   {
-    "w": "forthwith",
-    "n": 32
-   },
-   {
-    "w": "therewith",
-    "n": 31
-   },
-   {
-    "w": "heartily",
+    "w": "whereupon",
     "n": 30
    },
    {
-    "w": "worships",
-    "n": 29
+    "w": "betwixt",
+    "n": 30
    },
    {
-    "w": "thereupon",
-    "n": 29
-   },
-   {
-    "w": "thereto",
-    "n": 29
-   },
-   {
-    "w": "merrily",
-    "n": 29
-   },
-   {
-    "w": "goodly",
+    "w": "wherewith",
     "n": 28
    },
    {
-    "w": "victuals",
-    "n": 27
+    "w": "passe",
+    "n": 23
    },
    {
-    "w": "countenance",
-    "n": 26
+    "w": "breeches",
+    "n": 23
+   },
+   {
+    "w": "begat",
+    "n": 22
+   },
+   {
+    "w": "thence",
+    "n": 21
+   },
+   {
+    "w": "hither",
+    "n": 20
+   },
+   {
+    "w": "childe",
+    "n": 17
+   },
+   {
+    "w": "armes",
+    "n": 17
+   },
+   {
+    "w": "whence",
+    "n": 16
+   },
+   {
+    "w": "crosse",
+    "n": 16
+   },
+   {
+    "w": "withal",
+    "n": 15
+   },
+   {
+    "w": "therewith",
+    "n": 15
+   },
+   {
+    "w": "saith",
+    "n": 14
+   },
+   {
+    "w": "forthwith",
+    "n": 14
+   },
+   {
+    "w": "wherefore",
+    "n": 13
    },
    {
     "w": "gallant",
-    "n": 25
+    "n": 13
    },
    {
-    "w": "maketh",
-    "n": 24
+    "w": "beseech",
+    "n": 13
    },
    {
-    "w": "virtuous",
-    "n": 23
+    "w": "sonne",
+    "n": 12
    },
    {
-    "w": "jovial",
-    "n": 23
+    "w": "victuals",
+    "n": 11
    },
    {
-    "w": "heretofore",
-    "n": 23
+    "w": "thither",
+    "n": 11
+   },
+   {
+    "w": "thereto",
+    "n": 11
+   },
+   {
+    "w": "shepherds",
+    "n": 11
+   },
+   {
+    "w": "payed",
+    "n": 11
+   },
+   {
+    "w": "ordinarily",
+    "n": 11
+   },
+   {
+    "w": "heartily",
+    "n": 11
    }
   ]
  },
  "arc": {
   "points": [
-   1.843,
-   1.845,
-   1.902,
-   1.855,
-   1.789,
-   1.646,
+   0.468,
+   0.482,
+   0.502,
+   0.559,
+   0.616,
+   0.669,
+   0.744,
+   0.808,
+   0.901,
+   1.022,
+   1.098,
+   1.21,
+   1.265,
+   1.321,
+   1.406,
+   1.489,
    1.497,
-   1.279,
-   1.007,
-   0.693,
-   0.31,
-   -0.18,
-   -0.534,
-   -0.788,
-   -0.931,
-   -0.978,
-   -0.895,
-   -0.758,
-   -0.486,
-   -0.105,
-   0.374,
-   0.802,
-   1.085,
-   1.275,
-   1.401,
-   1.464,
-   1.555,
-   1.523,
-   1.439,
-   1.29,
-   1.068,
-   0.899,
-   0.788,
-   0.685,
-   0.567,
-   0.386,
-   0.202,
-   0.049,
-   -0.081,
-   -0.117,
-   -0.105,
-   -0.128,
-   -0.187,
-   -0.232,
-   -0.265,
-   -0.276,
-   -0.323,
-   -0.41,
-   -0.543,
-   -0.704,
-   -0.879,
-   -1.01,
-   -1.112,
-   -1.19,
-   -1.209,
-   -1.237,
-   -1.152,
-   -0.987,
-   -0.783,
-   -0.524,
-   -0.253,
-   -0.026,
-   0.131,
-   0.263,
-   0.464,
-   0.597,
-   0.648,
-   0.658,
-   0.653,
-   0.699,
-   0.743,
-   0.923,
-   1.026,
-   1.021,
-   0.949,
-   0.847,
-   0.71,
-   0.518,
-   0.257,
-   -0.039,
-   -0.463,
-   -0.794,
-   -1.086,
-   -1.298,
-   -1.374,
-   -1.388,
+   1.421,
+   1.315,
+   1.226,
+   1.053,
+   0.854,
+   0.552,
+   0.145,
+   -0.308,
+   -0.671,
+   -0.923,
+   -1.168,
+   -1.409,
+   -1.593,
+   -1.746,
+   -1.797,
+   -1.784,
+   -1.698,
+   -1.639,
+   -1.592,
+   -1.541,
+   -1.519,
+   -1.517,
+   -1.451,
    -1.357,
-   -1.397,
-   -1.386,
-   -1.338,
-   -1.348,
-   -1.258,
-   -1.13,
-   -1.15,
-   -1.221,
-   -1.297,
-   -1.285,
-   -1.269,
-   -1.226,
-   -1.13
+   -1.178,
+   -0.983,
+   -0.704,
+   -0.464,
+   -0.153,
+   0.221,
+   0.565,
+   0.857,
+   1.118,
+   1.305,
+   1.445,
+   1.468,
+   1.452,
+   1.365,
+   1.255,
+   1.199,
+   1.168,
+   1.098,
+   0.983,
+   0.858,
+   0.757,
+   0.679,
+   0.611,
+   0.509,
+   0.367,
+   0.19,
+   0.03,
+   -0.061,
+   -0.174,
+   -0.278,
+   -0.367,
+   -0.495,
+   -0.605,
+   -0.7,
+   -0.783,
+   -0.874,
+   -0.946,
+   -0.992,
+   -1.031,
+   -1.055,
+   -1.072,
+   -1.067,
+   -1.057,
+   -1.035,
+   -0.936,
+   -0.88,
+   -0.787,
+   -0.665,
+   -0.521,
+   -0.332,
+   -0.171,
+   -0.005,
+   0.13,
+   0.207,
+   0.267,
+   0.325,
+   0.358,
+   0.354,
+   0.317
   ],
   "chapter_marks": [],
   "method": "VADER word sentiment on each page's word counts (no text), 100 equal slices, smoothed, z-scored"
@@ -359,118 +359,67 @@
  "cast": {
   "nodes": [
    {
-    "id": "Pantagruel",
-    "mentions": 634,
-    "first_chapter": 1,
-    "by_chapter": [
-     84,
-     0,
-     72,
-     123,
-     81,
-     32,
-     45,
-     51,
-     80,
-     66
-    ]
-   },
-   {
-    "id": "Panurge",
-    "mentions": 511,
-    "first_chapter": 1,
-    "by_chapter": [
-     52,
-     0,
-     8,
-     114,
-     59,
-     91,
-     59,
-     43,
-     46,
-     39
-    ]
-   },
-   {
     "id": "Gargantua",
-    "mentions": 234,
+    "mentions": 171,
     "first_chapter": 1,
     "by_chapter": [
-     103,
-     77,
-     22,
-     1,
-     2,
-     0,
-     12,
-     14,
-     2,
-     1
-    ]
-   },
-   {
-    "id": "John",
-    "mentions": 230,
-    "first_chapter": 1,
-    "by_chapter": [
-     13,
-     25,
-     2,
-     6,
-     2,
-     33,
-     16,
-     24,
-     65,
-     44
-    ]
-   },
-   {
-    "id": "Epistemon",
-    "mentions": 108,
-    "first_chapter": 1,
-    "by_chapter": [
-     2,
-     0,
-     6,
-     23,
-     1,
-     30,
-     7,
-     10,
-     15,
-     14
-    ]
-   },
-   {
-    "id": "Paris",
-    "mentions": 89,
-    "first_chapter": 1,
-    "by_chapter": [
-     20,
-     6,
-     12,
-     23,
-     2,
-     0,
-     5,
+     39,
+     39,
      9,
-     8,
+     39,
+     34,
+     2,
+     0,
+     1,
+     4,
      4
     ]
    },
    {
-    "id": "Grangousier",
-    "mentions": 86,
+    "id": "Pantagruel",
+    "mentions": 124,
     "first_chapter": 1,
     "by_chapter": [
-     30,
-     53,
-     3,
+     15,
      0,
      0,
      0,
+     0,
+     29,
+     17,
+     32,
+     14,
+     17
+    ]
+   },
+   {
+    "id": "Panurge",
+    "mentions": 102,
+    "first_chapter": 1,
+    "by_chapter": [
+     12,
+     0,
+     0,
+     0,
+     0,
+     8,
+     14,
+     39,
+     27,
+     2
+    ]
+   },
+   {
+    "id": "Grangousier",
+    "mentions": 66,
+    "first_chapter": 1,
+    "by_chapter": [
+     8,
+     18,
+     10,
+     6,
+     23,
+     1,
      0,
      0,
      0,
@@ -479,14 +428,14 @@
    },
    {
     "id": "Picrochole",
-    "mentions": 70,
+    "mentions": 49,
     "first_chapter": 1,
     "by_chapter": [
-     11,
-     57,
-     2,
+     8,
      0,
-     0,
+     22,
+     4,
+     15,
      0,
      0,
      0,
@@ -495,71 +444,122 @@
     ]
    },
    {
-    "id": "Jupiter",
-    "mentions": 54,
+    "id": "Pan",
+    "mentions": 37,
+    "first_chapter": 9,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     6,
+     31
+    ]
+   },
+   {
+    "id": "Paris",
+    "mentions": 36,
     "first_chapter": 1,
     "by_chapter": [
-     3,
-     0,
-     1,
-     0,
-     10,
+     6,
      8,
-     5,
-     23,
-     2,
-     2
-    ]
-   },
-   {
-    "id": "Rome",
-    "mentions": 48,
-    "first_chapter": 1,
-    "by_chapter": [
-     8,
-     1,
-     2,
-     2,
      3,
-     4,
-     3,
-     4,
-     5,
-     16
-    ]
-   },
-   {
-    "id": "Homenas",
-    "mentions": 44,
-    "first_chapter": 1,
-    "by_chapter": [
      3,
      0,
      0,
+     6,
+     9,
      0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     41
+     1
     ]
    },
    {
-    "id": "Carpalim",
-    "mentions": 41,
-    "first_chapter": 1,
+    "id": "Trouil",
+    "mentions": 35,
+    "first_chapter": 9,
     "by_chapter": [
-     2,
      0,
-     2,
-     14,
-     1,
-     5,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
      7,
+     28
+    ]
+   },
+   {
+    "id": "Gymnast",
+    "mentions": 33,
+    "first_chapter": 1,
+    "by_chapter": [
+     2,
+     0,
      4,
+     21,
+     6,
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "id": "Jhon",
+    "mentions": 29,
+    "first_chapter": 3,
+    "by_chapter": [
+     0,
+     0,
+     8,
+     13,
+     4,
+     0,
+     0,
+     0,
+     3,
+     1
+    ]
+   },
+   {
+    "id": "Court",
+    "mentions": 28,
+    "first_chapter": 5,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     0,
+     2,
+     7,
+     9,
+     5,
      1,
-     5
+     4
+    ]
+   },
+   {
+    "id": "Herb",
+    "mentions": 27,
+    "first_chapter": 1,
+    "by_chapter": [
+     1,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     26
     ]
    }
   ],
@@ -567,101 +567,21 @@
    {
     "a": "Pantagruel",
     "b": "Panurge",
-    "w": 112
-   },
-   {
-    "a": "John",
-    "b": "Panurge",
-    "w": 70
-   },
-   {
-    "a": "John",
-    "b": "Pantagruel",
-    "w": 66
-   },
-   {
-    "a": "Epistemon",
-    "b": "Panurge",
-    "w": 55
-   },
-   {
-    "a": "Epistemon",
-    "b": "Pantagruel",
-    "w": 51
-   },
-   {
-    "a": "Epistemon",
-    "b": "John",
-    "w": 40
-   },
-   {
-    "a": "Pantagruel",
-    "b": "Paris",
-    "w": 27
-   },
-   {
-    "a": "Pantagruel",
-    "b": "Rome",
-    "w": 26
+    "w": 29
    },
    {
     "a": "Gargantua",
     "b": "Grangousier",
-    "w": 25
+    "w": 27
    },
    {
-    "a": "Carpalim",
-    "b": "Pantagruel",
-    "w": 25
-   },
-   {
-    "a": "Carpalim",
-    "b": "Panurge",
-    "w": 25
-   },
-   {
-    "a": "Gargantua",
-    "b": "Pantagruel",
-    "w": 24
-   },
-   {
-    "a": "Panurge",
-    "b": "Paris",
-    "w": 24
-   },
-   {
-    "a": "Carpalim",
-    "b": "Epistemon",
-    "w": 18
-   },
-   {
-    "a": "Panurge",
-    "b": "Rome",
-    "w": 18
-   },
-   {
-    "a": "John",
-    "b": "Paris",
-    "w": 17
-   },
-   {
-    "a": "Gargantua",
-    "b": "John",
-    "w": 16
-   },
-   {
-    "a": "John",
-    "b": "Rome",
-    "w": 16
-   },
-   {
-    "a": "Jupiter",
-    "b": "Panurge",
+    "a": "Grangousier",
+    "b": "Picrochole",
     "w": 16
    },
    {
     "a": "Gargantua",
-    "b": "Paris",
+    "b": "Gymnast",
     "w": 15
    },
    {
@@ -670,133 +590,93 @@
     "w": 14
    },
    {
-    "a": "Jupiter",
-    "b": "Pantagruel",
-    "w": 14
-   },
-   {
-    "a": "Grangousier",
-    "b": "Picrochole",
-    "w": 13
+    "a": "Gargantua",
+    "b": "Paris",
+    "w": 11
    },
    {
     "a": "Gargantua",
-    "b": "Panurge",
-    "w": 12
-   },
-   {
-    "a": "Carpalim",
-    "b": "John",
-    "w": 12
-   },
-   {
-    "a": "Epistemon",
-    "b": "Paris",
-    "w": 10
-   },
-   {
-    "a": "Paris",
-    "b": "Rome",
-    "w": 9
-   },
-   {
-    "a": "Homenas",
-    "b": "John",
-    "w": 9
-   },
-   {
-    "a": "Grangousier",
-    "b": "Paris",
-    "w": 8
-   },
-   {
-    "a": "Epistemon",
-    "b": "Gargantua",
-    "w": 8
-   },
-   {
-    "a": "Homenas",
     "b": "Pantagruel",
-    "w": 8
-   },
-   {
-    "a": "Homenas",
-    "b": "Panurge",
-    "w": 8
+    "w": 9
    },
    {
     "a": "Grangousier",
-    "b": "John",
-    "w": 8
-   },
-   {
-    "a": "John",
-    "b": "Picrochole",
+    "b": "Paris",
     "w": 7
    },
    {
-    "a": "John",
-    "b": "Jupiter",
+    "a": "Grangousier",
+    "b": "Gymnast",
     "w": 7
    },
    {
-    "a": "Epistemon",
-    "b": "Jupiter",
+    "a": "Panurge",
+    "b": "Paris",
+    "w": 7
+   },
+   {
+    "a": "Herb",
+    "b": "Pantagruel",
+    "w": 7
+   },
+   {
+    "a": "Gargantua",
+    "b": "Jhon",
+    "w": 7
+   },
+   {
+    "a": "Pantagruel",
+    "b": "Paris",
     "w": 6
    },
    {
-    "a": "Epistemon",
-    "b": "Rome",
+    "a": "Gymnast",
+    "b": "Jhon",
     "w": 6
    },
    {
-    "a": "Epistemon",
-    "b": "Homenas",
+    "a": "Court",
+    "b": "Pantagruel",
     "w": 6
    },
    {
-    "a": "Homenas",
-    "b": "Rome",
+    "a": "Pan",
+    "b": "Trouil",
     "w": 5
    },
    {
-    "a": "Paris",
+    "a": "Gymnast",
     "b": "Picrochole",
     "w": 4
    },
    {
-    "a": "Carpalim",
-    "b": "Paris",
+    "a": "Grangousier",
+    "b": "Jhon",
     "w": 4
+   },
+   {
+    "a": "Court",
+    "b": "Gargantua",
+    "w": 4
+   },
+   {
+    "a": "Paris",
+    "b": "Picrochole",
+    "w": 3
+   },
+   {
+    "a": "Jhon",
+    "b": "Picrochole",
+    "w": 3
+   },
+   {
+    "a": "Court",
+    "b": "Panurge",
+    "w": 3
    },
    {
     "a": "Gargantua",
-    "b": "Jupiter",
-    "w": 4
-   },
-   {
-    "a": "Jupiter",
-    "b": "Paris",
-    "w": 4
-   },
-   {
-    "a": "Grangousier",
-    "b": "Pantagruel",
-    "w": 3
-   },
-   {
-    "a": "Carpalim",
-    "b": "Gargantua",
-    "w": 3
-   },
-   {
-    "a": "Jupiter",
-    "b": "Rome",
-    "w": 3
-   },
-   {
-    "a": "Carpalim",
-    "b": "Rome",
+    "b": "Panurge",
     "w": 3
    }
   ],

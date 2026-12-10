@@ -1,0 +1,742 @@
+{
+ "slug": "charlottes-web",
+ "source": {
+  "name": "HathiTrust",
+  "id": "mdp.39015005106094",
+  "title": "Charlotte's web /",
+  "url": "https://babel.hathitrust.org/cgi/pt?id=mdp.39015005106094",
+  "edition": "1952"
+ },
+ "method": "word-counts",
+ "auto": true,
+ "role": "page",
+ "label": null,
+ "words": 32206,
+ "sentences": 3588,
+ "pages": 188,
+ "hours_silent": 2.1,
+ "hours_aloud": 3.6,
+ "difficulty": {
+  "fk_grade": 3.3,
+  "words_per_sentence": 9.0,
+  "median_sentence": null,
+  "long_sentence_share": null,
+  "syllables_per_word": 1.3
+ },
+ "dialogue_share": null,
+ "generated": "2026-12-10",
+ "vocabulary": {
+  "unique_words": 3584,
+  "ttr_1000": 0.401,
+  "rare_share": 0.0313,
+  "distinctive": [
+   {
+    "w": "pigpen",
+    "n": 27
+   },
+   {
+    "w": "goslings",
+    "n": 19
+   },
+   {
+    "w": "slops",
+    "n": 13
+   },
+   {
+    "w": "pail",
+    "n": 21
+   },
+   {
+    "w": "gander",
+    "n": 16
+   },
+   {
+    "w": "buttermilk",
+    "n": 15
+   },
+   {
+    "w": "crate",
+    "n": 41
+   },
+   {
+    "w": "trough",
+    "n": 31
+   },
+   {
+    "w": "manure",
+    "n": 17
+   },
+   {
+    "w": "goose",
+    "n": 67
+   },
+   {
+    "w": "geese",
+    "n": 21
+   },
+   {
+    "w": "barn",
+    "n": 86
+   },
+   {
+    "w": "crept",
+    "n": 11
+   },
+   {
+    "w": "crickets",
+    "n": 12
+   },
+   {
+    "w": "lambs",
+    "n": 11
+   },
+   {
+    "w": "radiant",
+    "n": 19
+   },
+   {
+    "w": "cellar",
+    "n": 21
+   },
+   {
+    "w": "crawled",
+    "n": 10
+   },
+   {
+    "w": "stared",
+    "n": 18
+   },
+   {
+    "w": "whispered",
+    "n": 12
+   },
+   {
+    "w": "doorway",
+    "n": 14
+   },
+   {
+    "w": "cheered",
+    "n": 10
+   },
+   {
+    "w": "spiders",
+    "n": 23
+   },
+   {
+    "w": "sheep",
+    "n": 62
+   }
+  ],
+  "words_to_know": [
+   {
+    "w": "manure",
+    "n": 17
+   },
+   {
+    "w": "gander",
+    "n": 16
+   },
+   {
+    "w": "buttermilk",
+    "n": 15
+   },
+   {
+    "w": "crickets",
+    "n": 12
+   },
+   {
+    "w": "lambs",
+    "n": 11
+   },
+   {
+    "w": "crept",
+    "n": 11
+   },
+   {
+    "w": "crawled",
+    "n": 10
+   },
+   {
+    "w": "snout",
+    "n": 7
+   },
+   {
+    "w": "thrashing",
+    "n": 6
+   },
+   {
+    "w": "sniffed",
+    "n": 6
+   },
+   {
+    "w": "sighed",
+    "n": 6
+   },
+   {
+    "w": "poked",
+    "n": 6
+   },
+   {
+    "w": "grinned",
+    "n": 6
+   },
+   {
+    "w": "grandstand",
+    "n": 6
+   },
+   {
+    "w": "barnyard",
+    "n": 6
+   },
+   {
+    "w": "whiskers",
+    "n": 5
+   },
+   {
+    "w": "swallows",
+    "n": 5
+   },
+   {
+    "w": "grunted",
+    "n": 5
+   },
+   {
+    "w": "chuckled",
+    "n": 5
+   },
+   {
+    "w": "carton",
+    "n": 5
+   },
+   {
+    "w": "blushed",
+    "n": 5
+   },
+   {
+    "w": "trembling",
+    "n": 4
+   },
+   {
+    "w": "springtime",
+    "n": 4
+   },
+   {
+    "w": "spaniel",
+    "n": 4
+   },
+   {
+    "w": "muttered",
+    "n": 4
+   },
+   {
+    "w": "hatched",
+    "n": 4
+   },
+   {
+    "w": "gosling",
+    "n": 4
+   },
+   {
+    "w": "fainted",
+    "n": 4
+   },
+   {
+    "w": "doughnut",
+    "n": 4
+   },
+   {
+    "w": "crouched",
+    "n": 4
+   }
+  ]
+ },
+ "arc": {
+  "points": [
+   -1.198,
+   -1.057,
+   -0.877,
+   -0.75,
+   -0.658,
+   -0.407,
+   -0.296,
+   -0.285,
+   -0.316,
+   -0.348,
+   -0.401,
+   -0.502,
+   -0.542,
+   -0.602,
+   -0.657,
+   -0.572,
+   -0.438,
+   -0.236,
+   -0.021,
+   0.049,
+   0.055,
+   0.012,
+   -0.013,
+   -0.036,
+   -0.215,
+   -0.418,
+   -0.587,
+   -0.778,
+   -0.788,
+   -0.788,
+   -0.907,
+   -1.082,
+   -1.345,
+   -1.522,
+   -1.69,
+   -1.964,
+   -2.182,
+   -2.464,
+   -2.607,
+   -2.53,
+   -2.333,
+   -1.978,
+   -1.583,
+   -1.147,
+   -0.721,
+   -0.337,
+   0.049,
+   0.307,
+   0.498,
+   0.669,
+   0.719,
+   0.718,
+   0.64,
+   0.716,
+   0.8,
+   0.874,
+   0.976,
+   1.048,
+   1.018,
+   1.008,
+   0.96,
+   0.939,
+   0.836,
+   0.753,
+   0.633,
+   0.555,
+   0.404,
+   0.383,
+   0.389,
+   0.505,
+   0.58,
+   0.626,
+   0.624,
+   0.715,
+   0.732,
+   0.828,
+   0.916,
+   1.015,
+   1.059,
+   1.212,
+   1.338,
+   1.407,
+   1.322,
+   1.243,
+   1.162,
+   0.962,
+   0.712,
+   0.429,
+   0.096,
+   -0.185,
+   -0.271,
+   -0.17,
+   0.011,
+   0.21,
+   0.478,
+   0.826,
+   1.032,
+   1.287,
+   1.611,
+   1.858
+  ],
+  "chapter_marks": [],
+  "method": "VADER word sentiment on each page's word counts (no text), 100 equal slices, smoothed, z-scored"
+ },
+ "cast": {
+  "nodes": [
+   {
+    "id": "Wilbur",
+    "mentions": 472,
+    "first_chapter": 1,
+    "by_chapter": [
+     42,
+     74,
+     40,
+     56,
+     35,
+     32,
+     52,
+     44,
+     45,
+     52
+    ]
+   },
+   {
+    "id": "Charlotte",
+    "mentions": 243,
+    "first_chapter": 3,
+    "by_chapter": [
+     0,
+     0,
+     34,
+     41,
+     36,
+     34,
+     20,
+     39,
+     22,
+     17
+    ]
+   },
+   {
+    "id": "Fern",
+    "mentions": 171,
+    "first_chapter": 1,
+    "by_chapter": [
+     49,
+     4,
+     24,
+     22,
+     2,
+     26,
+     16,
+     8,
+     15,
+     5
+    ]
+   },
+   {
+    "id": "Zuckerman",
+    "mentions": 164,
+    "first_chapter": 1,
+    "by_chapter": [
+     6,
+     17,
+     5,
+     9,
+     28,
+     13,
+     24,
+     12,
+     43,
+     7
+    ]
+   },
+   {
+    "id": "Templeton",
+    "mentions": 104,
+    "first_chapter": 2,
+    "by_chapter": [
+     0,
+     13,
+     9,
+     8,
+     13,
+     7,
+     9,
+     11,
+     9,
+     25
+    ]
+   },
+   {
+    "id": "Arable",
+    "mentions": 102,
+    "first_chapter": 1,
+    "by_chapter": [
+     20,
+     0,
+     17,
+     1,
+     2,
+     18,
+     14,
+     11,
+     16,
+     3
+    ]
+   },
+   {
+    "id": "Avery",
+    "mentions": 93,
+    "first_chapter": 1,
+    "by_chapter": [
+     8,
+     0,
+     5,
+     20,
+     3,
+     3,
+     23,
+     6,
+     21,
+     4
+    ]
+   },
+   {
+    "id": "Lurvy",
+    "mentions": 81,
+    "first_chapter": 1,
+    "by_chapter": [
+     3,
+     16,
+     2,
+     1,
+     19,
+     6,
+     12,
+     5,
+     14,
+     3
+    ]
+   },
+   {
+    "id": "Homer",
+    "mentions": 18,
+    "first_chapter": 1,
+    "by_chapter": [
+     6,
+     0,
+     2,
+     0,
+     1,
+     4,
+     2,
+     0,
+     3,
+     0
+    ]
+   },
+   {
+    "id": "Edith",
+    "mentions": 15,
+    "first_chapter": 1,
+    "by_chapter": [
+     2,
+     0,
+     0,
+     1,
+     8,
+     1,
+     1,
+     0,
+     2,
+     0
+    ]
+   }
+  ],
+  "edges": [
+   {
+    "a": "Charlotte",
+    "b": "Wilbur",
+    "w": 90
+   },
+   {
+    "a": "Wilbur",
+    "b": "Zuckerman",
+    "w": 61
+   },
+   {
+    "a": "Fern",
+    "b": "Wilbur",
+    "w": 51
+   },
+   {
+    "a": "Templeton",
+    "b": "Wilbur",
+    "w": 47
+   },
+   {
+    "a": "Lurvy",
+    "b": "Wilbur",
+    "w": 44
+   },
+   {
+    "a": "Lurvy",
+    "b": "Zuckerman",
+    "w": 39
+   },
+   {
+    "a": "Arable",
+    "b": "Fern",
+    "w": 38
+   },
+   {
+    "a": "Avery",
+    "b": "Fern",
+    "w": 38
+   },
+   {
+    "a": "Charlotte",
+    "b": "Templeton",
+    "w": 37
+   },
+   {
+    "a": "Charlotte",
+    "b": "Zuckerman",
+    "w": 33
+   },
+   {
+    "a": "Charlotte",
+    "b": "Fern",
+    "w": 33
+   },
+   {
+    "a": "Arable",
+    "b": "Wilbur",
+    "w": 32
+   },
+   {
+    "a": "Avery",
+    "b": "Wilbur",
+    "w": 31
+   },
+   {
+    "a": "Fern",
+    "b": "Zuckerman",
+    "w": 31
+   },
+   {
+    "a": "Arable",
+    "b": "Avery",
+    "w": 28
+   },
+   {
+    "a": "Avery",
+    "b": "Zuckerman",
+    "w": 28
+   },
+   {
+    "a": "Arable",
+    "b": "Zuckerman",
+    "w": 26
+   },
+   {
+    "a": "Fern",
+    "b": "Lurvy",
+    "w": 23
+   },
+   {
+    "a": "Templeton",
+    "b": "Zuckerman",
+    "w": 21
+   },
+   {
+    "a": "Charlotte",
+    "b": "Lurvy",
+    "w": 21
+   },
+   {
+    "a": "Arable",
+    "b": "Charlotte",
+    "w": 21
+   },
+   {
+    "a": "Avery",
+    "b": "Lurvy",
+    "w": 21
+   },
+   {
+    "a": "Arable",
+    "b": "Lurvy",
+    "w": 20
+   },
+   {
+    "a": "Fern",
+    "b": "Templeton",
+    "w": 19
+   },
+   {
+    "a": "Avery",
+    "b": "Charlotte",
+    "w": 15
+   },
+   {
+    "a": "Lurvy",
+    "b": "Templeton",
+    "w": 14
+   },
+   {
+    "a": "Avery",
+    "b": "Templeton",
+    "w": 13
+   },
+   {
+    "a": "Arable",
+    "b": "Templeton",
+    "w": 11
+   },
+   {
+    "a": "Homer",
+    "b": "Wilbur",
+    "w": 10
+   },
+   {
+    "a": "Homer",
+    "b": "Zuckerman",
+    "w": 10
+   },
+   {
+    "a": "Edith",
+    "b": "Zuckerman",
+    "w": 10
+   },
+   {
+    "a": "Arable",
+    "b": "Homer",
+    "w": 10
+   },
+   {
+    "a": "Fern",
+    "b": "Homer",
+    "w": 9
+   },
+   {
+    "a": "Edith",
+    "b": "Wilbur",
+    "w": 8
+   },
+   {
+    "a": "Edith",
+    "b": "Lurvy",
+    "w": 8
+   },
+   {
+    "a": "Avery",
+    "b": "Homer",
+    "w": 7
+   },
+   {
+    "a": "Homer",
+    "b": "Lurvy",
+    "w": 5
+   },
+   {
+    "a": "Edith",
+    "b": "Fern",
+    "w": 4
+   },
+   {
+    "a": "Edith",
+    "b": "Homer",
+    "w": 3
+   },
+   {
+    "a": "Avery",
+    "b": "Edith",
+    "w": 3
+   },
+   {
+    "a": "Charlotte",
+    "b": "Edith",
+    "w": 3
+   }
+  ],
+  "slices": 10,
+  "method": "The most-named proper nouns in HathiTrust's per-page word counts (can include places). Two are linked when named on the same page 3+ times. Columns are tenths of the book."
+ }
+}

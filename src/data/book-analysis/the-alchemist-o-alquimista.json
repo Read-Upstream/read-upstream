@@ -1,0 +1,553 @@
+{
+ "slug": "the-alchemist-o-alquimista",
+ "source": {
+  "name": "HathiTrust",
+  "id": "txu.059173022569187",
+  "title": "The alchemist /",
+  "url": "https://babel.hathitrust.org/cgi/pt?id=txu.059173022569187",
+  "edition": "1998"
+ },
+ "method": "word-counts",
+ "auto": true,
+ "role": "page",
+ "label": null,
+ "words": 43388,
+ "sentences": 3101,
+ "pages": 195,
+ "hours_silent": 2.9,
+ "hours_aloud": 4.8,
+ "difficulty": {
+  "fk_grade": 5.5,
+  "words_per_sentence": 14.0,
+  "median_sentence": null,
+  "long_sentence_share": null,
+  "syllables_per_word": 1.33
+ },
+ "dialogue_share": null,
+ "generated": "2026-12-10",
+ "vocabulary": {
+  "unique_words": 3792,
+  "ttr_1000": 0.368,
+  "rare_share": 0.014,
+  "distinctive": [
+   {
+    "w": "alchemist",
+    "n": 193
+   },
+   {
+    "w": "omens",
+    "n": 45
+   },
+   {
+    "w": "chieftains",
+    "n": 12
+   },
+   {
+    "w": "alchemists",
+    "n": 9
+   },
+   {
+    "w": "tribesmen",
+    "n": 14
+   },
+   {
+    "w": "oasis",
+    "n": 55
+   },
+   {
+    "w": "alchemy",
+    "n": 23
+   },
+   {
+    "w": "omen",
+    "n": 14
+   },
+   {
+    "w": "shepherds",
+    "n": 16
+   },
+   {
+    "w": "camel",
+    "n": 38
+   },
+   {
+    "w": "caravan",
+    "n": 33
+   },
+   {
+    "w": "desert",
+    "n": 185
+   },
+   {
+    "w": "pouch",
+    "n": 18
+   },
+   {
+    "w": "sheep",
+    "n": 98
+   },
+   {
+    "w": "treasure",
+    "n": 93
+   },
+   {
+    "w": "wept",
+    "n": 10
+   },
+   {
+    "w": "merchant",
+    "n": 69
+   },
+   {
+    "w": "shepherd",
+    "n": 45
+   },
+   {
+    "w": "awoke",
+    "n": 8
+   },
+   {
+    "w": "flock",
+    "n": 23
+   },
+   {
+    "w": "camels",
+    "n": 9
+   },
+   {
+    "w": "dunes",
+    "n": 10
+   },
+   {
+    "w": "emerald",
+    "n": 14
+   },
+   {
+    "w": "falcon",
+    "n": 19
+   }
+  ],
+  "words_to_know": [
+   {
+    "w": "alchemist",
+    "n": 193
+   },
+   {
+    "w": "omens",
+    "n": 45
+   },
+   {
+    "w": "alchemy",
+    "n": 23
+   },
+   {
+    "w": "shepherds",
+    "n": 16
+   },
+   {
+    "w": "tribesmen",
+    "n": 14
+   },
+   {
+    "w": "chieftains",
+    "n": 12
+   },
+   {
+    "w": "alchemists",
+    "n": 9
+   },
+   {
+    "w": "awoke",
+    "n": 8
+   },
+   {
+    "w": "sycamore",
+    "n": 6
+   },
+   {
+    "w": "horsemen",
+    "n": 6
+   },
+   {
+    "w": "conspires",
+    "n": 6
+   },
+   {
+    "w": "caravans",
+    "n": 6
+   },
+   {
+    "w": "breastplate",
+    "n": 6
+   },
+   {
+    "w": "oases",
+    "n": 5
+   },
+   {
+    "w": "marvels",
+    "n": 5
+   },
+   {
+    "w": "horseman",
+    "n": 5
+   },
+   {
+    "w": "recurrent",
+    "n": 4
+   },
+   {
+    "w": "pastures",
+    "n": 4
+   },
+   {
+    "w": "lighted",
+    "n": 4
+   },
+   {
+    "w": "knelt",
+    "n": 4
+   },
+   {
+    "w": "hookah",
+    "n": 4
+   },
+   {
+    "w": "encampment",
+    "n": 4
+   },
+   {
+    "w": "dismounted",
+    "n": 4
+   },
+   {
+    "w": "bakers",
+    "n": 4
+   },
+   {
+    "w": "adventurer",
+    "n": 4
+   },
+   {
+    "w": "wisest",
+    "n": 3
+   },
+   {
+    "w": "unfriendly",
+    "n": 3
+   },
+   {
+    "w": "twigs",
+    "n": 3
+   },
+   {
+    "w": "tribesman",
+    "n": 3
+   },
+   {
+    "w": "sheared",
+    "n": 3
+   }
+  ]
+ },
+ "arc": {
+  "points": [
+   1.835,
+   1.632,
+   1.299,
+   1.074,
+   0.927,
+   0.514,
+   0.304,
+   0.18,
+   0.065,
+   -0.087,
+   -0.175,
+   -0.194,
+   -0.186,
+   -0.158,
+   -0.002,
+   -0.003,
+   -0.095,
+   -0.171,
+   -0.291,
+   -0.378,
+   -0.301,
+   -0.361,
+   -0.524,
+   -0.84,
+   -0.953,
+   -0.999,
+   -1.057,
+   -0.917,
+   -0.759,
+   -0.679,
+   -0.441,
+   -0.115,
+   0.361,
+   0.72,
+   1.06,
+   1.356,
+   1.477,
+   1.393,
+   1.238,
+   1.032,
+   0.722,
+   0.132,
+   -0.398,
+   -0.859,
+   -1.257,
+   -1.579,
+   -1.549,
+   -1.403,
+   -1.426,
+   -1.352,
+   -0.85,
+   -0.394,
+   -0.046,
+   0.338,
+   0.68,
+   0.653,
+   0.51,
+   0.59,
+   0.386,
+   -0.127,
+   -0.733,
+   -1.263,
+   -1.824,
+   -2.264,
+   -2.41,
+   -2.461,
+   -2.488,
+   -1.997,
+   -1.435,
+   -0.723,
+   -0.111,
+   0.379,
+   0.661,
+   0.741,
+   0.73,
+   0.631,
+   0.302,
+   -0.062,
+   -0.39,
+   -0.544,
+   -0.542,
+   -0.428,
+   -0.074,
+   0.4,
+   0.865,
+   1.109,
+   1.334,
+   1.424,
+   1.434,
+   1.331,
+   1.327,
+   1.105,
+   0.866,
+   0.523,
+   0.562,
+   0.775,
+   0.833,
+   0.869,
+   0.997,
+   1.0
+  ],
+  "chapter_marks": [],
+  "method": "VADER word sentiment on each page's word counts (no text), 100 equal slices, smoothed, z-scored"
+ },
+ "cast": {
+  "nodes": [
+   {
+    "id": "Englishman",
+    "mentions": 77,
+    "first_chapter": 4,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     1,
+     39,
+     22,
+     2,
+     3,
+     1,
+     9
+    ]
+   },
+   {
+    "id": "Santiago",
+    "mentions": 37,
+    "first_chapter": 1,
+    "by_chapter": [
+     7,
+     0,
+     1,
+     0,
+     0,
+     0,
+     1,
+     0,
+     0,
+     28
+    ]
+   },
+   {
+    "id": "Fatima",
+    "mentions": 34,
+    "first_chapter": 6,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     11,
+     11,
+     9,
+     0,
+     3
+    ]
+   },
+   {
+    "id": "Coelho",
+    "mentions": 21,
+    "first_chapter": 1,
+    "by_chapter": [
+     12,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     9
+    ]
+   },
+   {
+    "id": "Egypt",
+    "mentions": 21,
+    "first_chapter": 2,
+    "by_chapter": [
+     0,
+     4,
+     2,
+     4,
+     2,
+     0,
+     4,
+     0,
+     1,
+     4
+    ]
+   },
+   {
+    "id": "Paulo",
+    "mentions": 19,
+    "first_chapter": 1,
+    "by_chapter": [
+     10,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     9
+    ]
+   },
+   {
+    "id": "Thummim",
+    "mentions": 15,
+    "first_chapter": 3,
+    "by_chapter": [
+     0,
+     0,
+     3,
+     5,
+     5,
+     0,
+     0,
+     0,
+     0,
+     2
+    ]
+   },
+   {
+    "id": "Urim",
+    "mentions": 15,
+    "first_chapter": 3,
+    "by_chapter": [
+     0,
+     0,
+     3,
+     5,
+     5,
+     0,
+     0,
+     0,
+     0,
+     2
+    ]
+   }
+  ],
+  "edges": [
+   {
+    "a": "Thummim",
+    "b": "Urim",
+    "w": 12
+   },
+   {
+    "a": "Coelho",
+    "b": "Paulo",
+    "w": 10
+   },
+   {
+    "a": "Englishman",
+    "b": "Fatima",
+    "w": 7
+   },
+   {
+    "a": "Coelho",
+    "b": "Santiago",
+    "w": 4
+   },
+   {
+    "a": "Paulo",
+    "b": "Santiago",
+    "w": 4
+   },
+   {
+    "a": "Egypt",
+    "b": "Thummim",
+    "w": 3
+   },
+   {
+    "a": "Egypt",
+    "b": "Urim",
+    "w": 3
+   },
+   {
+    "a": "Englishman",
+    "b": "Thummim",
+    "w": 3
+   },
+   {
+    "a": "Englishman",
+    "b": "Urim",
+    "w": 3
+   },
+   {
+    "a": "Egypt",
+    "b": "Englishman",
+    "w": 3
+   }
+  ],
+  "slices": 10,
+  "method": "The most-named proper nouns in HathiTrust's per-page word counts (can include places). Two are linked when named on the same page 3+ times. Columns are tenths of the book."
+ }
+}

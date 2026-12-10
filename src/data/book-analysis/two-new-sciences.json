@@ -1,0 +1,856 @@
+{
+ "slug": "two-new-sciences",
+ "source": {
+  "name": "HathiTrust",
+  "id": "mdp.39015072631263",
+  "title": "Two new sciences, including centers of gravity & force of percussion /",
+  "url": "https://babel.hathitrust.org/cgi/pt?id=mdp.39015072631263",
+  "edition": "1974"
+ },
+ "method": "word-counts",
+ "auto": true,
+ "role": "page",
+ "label": null,
+ "words": 147787,
+ "sentences": 5323,
+ "pages": 359,
+ "hours_silent": 9.9,
+ "hours_aloud": 16.4,
+ "difficulty": {
+  "fk_grade": 12.3,
+  "words_per_sentence": 27.8,
+  "median_sentence": null,
+  "long_sentence_share": null,
+  "syllables_per_word": 1.45
+ },
+ "dialogue_share": null,
+ "generated": "2026-12-10",
+ "vocabulary": {
+  "unique_words": 7356,
+  "ttr_1000": 0.335,
+  "rare_share": 0.037,
+  "distinctive": [
+   {
+    "w": "conoid",
+    "n": 53
+   },
+   {
+    "w": "equable",
+    "n": 96
+   },
+   {
+    "w": "indivisibles",
+    "n": 32
+   },
+   {
+    "w": "equidistance",
+    "n": 28
+   },
+   {
+    "w": "equably",
+    "n": 13
+   },
+   {
+    "w": "braccio",
+    "n": 23
+   },
+   {
+    "w": "consonances",
+    "n": 9
+   },
+   {
+    "w": "isoperimetric",
+    "n": 15
+   },
+   {
+    "w": "rarefaction",
+    "n": 18
+   },
+   {
+    "w": "sublimity",
+    "n": 43
+   },
+   {
+    "w": "frustum",
+    "n": 17
+   },
+   {
+    "w": "moveable",
+    "n": 209
+   },
+   {
+    "w": "resistent",
+    "n": 13
+   },
+   {
+    "w": "steelyard",
+    "n": 11
+   },
+   {
+    "w": "infinites",
+    "n": 10
+   },
+   {
+    "w": "parabolas",
+    "n": 15
+   },
+   {
+    "w": "heaviness",
+    "n": 112
+   },
+   {
+    "w": "circumferences",
+    "n": 11
+   },
+   {
+    "w": "momenta",
+    "n": 33
+   },
+   {
+    "w": "parabola",
+    "n": 64
+   },
+   {
+    "w": "unquantifiable",
+    "n": 18
+   },
+   {
+    "w": "repugnance",
+    "n": 12
+   },
+   {
+    "w": "interposition",
+    "n": 12
+   },
+   {
+    "w": "circumscribed",
+    "n": 61
+   }
+  ],
+  "words_to_know": [
+   {
+    "w": "moveable",
+    "n": 209
+   },
+   {
+    "w": "impetus",
+    "n": 207
+   },
+   {
+    "w": "rectangle",
+    "n": 121
+   },
+   {
+    "w": "heaviness",
+    "n": 112
+   },
+   {
+    "w": "traversed",
+    "n": 86
+   },
+   {
+    "w": "whence",
+    "n": 77
+   },
+   {
+    "w": "parabola",
+    "n": 64
+   },
+   {
+    "w": "circumscribed",
+    "n": 61
+   },
+   {
+    "w": "magnitudes",
+    "n": 59
+   },
+   {
+    "w": "circumference",
+    "n": 59
+   },
+   {
+    "w": "propositions",
+    "n": 53
+   },
+   {
+    "w": "parabolic",
+    "n": 50
+   },
+   {
+    "w": "tangent",
+    "n": 49
+   },
+   {
+    "w": "resistances",
+    "n": 45
+   },
+   {
+    "w": "polygon",
+    "n": 45
+   },
+   {
+    "w": "amplitude",
+    "n": 43
+   },
+   {
+    "w": "quantified",
+    "n": 38
+   },
+   {
+    "w": "perpendicular",
+    "n": 35
+   },
+   {
+    "w": "momenta",
+    "n": 33
+   },
+   {
+    "w": "incline",
+    "n": 31
+   },
+   {
+    "w": "projectiles",
+    "n": 29
+   },
+   {
+    "w": "projectile",
+    "n": 29
+   },
+   {
+    "w": "lemma",
+    "n": 29
+   },
+   {
+    "w": "xxvii",
+    "n": 28
+   },
+   {
+    "w": "voids",
+    "n": 25
+   },
+   {
+    "w": "octave",
+    "n": 24
+   },
+   {
+    "w": "descends",
+    "n": 24
+   },
+   {
+    "w": "uniformly",
+    "n": 23
+   },
+   {
+    "w": "rectangles",
+    "n": 23
+   },
+   {
+    "w": "flask",
+    "n": 23
+   }
+  ]
+ },
+ "arc": {
+  "points": [
+   -0.713,
+   -0.54,
+   -0.398,
+   -0.285,
+   -0.199,
+   -0.023,
+   0.109,
+   0.261,
+   0.48,
+   0.401,
+   0.337,
+   0.281,
+   0.206,
+   0.167,
+   0.136,
+   0.132,
+   0.17,
+   0.115,
+   0.191,
+   0.251,
+   0.256,
+   0.301,
+   0.275,
+   0.247,
+   0.24,
+   0.076,
+   -0.029,
+   -0.09,
+   -0.179,
+   -0.269,
+   -0.397,
+   -0.545,
+   -0.712,
+   -0.931,
+   -1.03,
+   -1.061,
+   -1.095,
+   -1.057,
+   -0.959,
+   -0.866,
+   -0.589,
+   -0.295,
+   0.033,
+   0.387,
+   0.643,
+   0.842,
+   0.931,
+   0.995,
+   1.113,
+   1.086,
+   1.02,
+   0.914,
+   0.759,
+   0.532,
+   0.355,
+   0.138,
+   -0.078,
+   -0.326,
+   -0.658,
+   -0.961,
+   -1.239,
+   -1.519,
+   -1.594,
+   -1.715,
+   -1.61,
+   -1.505,
+   -1.486,
+   -1.231,
+   -0.955,
+   -0.586,
+   -0.308,
+   -0.098,
+   0.121,
+   0.233,
+   0.396,
+   0.732,
+   0.839,
+   0.986,
+   1.016,
+   1.247,
+   1.463,
+   1.749,
+   1.995,
+   2.071,
+   2.02,
+   2.079,
+   2.053,
+   1.972,
+   1.69,
+   1.263,
+   0.774,
+   0.234,
+   -0.146,
+   -0.521,
+   -0.956,
+   -1.491,
+   -1.757,
+   -1.978,
+   -2.097,
+   -2.239
+  ],
+  "chapter_marks": [],
+  "method": "VADER word sentiment on each page's word counts (no text), 100 equal slices, smoothed, z-scored"
+ },
+ "cast": {
+  "nodes": [
+   {
+    "id": "Galileo",
+    "mentions": 408,
+    "first_chapter": 1,
+    "by_chapter": [
+     210,
+     18,
+     21,
+     20,
+     25,
+     27,
+     11,
+     14,
+     8,
+     54
+    ]
+   },
+   {
+    "id": "Salv",
+    "mentions": 197,
+    "first_chapter": 1,
+    "by_chapter": [
+     3,
+     38,
+     37,
+     29,
+     30,
+     18,
+     2,
+     16,
+     9,
+     15
+    ]
+   },
+   {
+    "id": "Sagr",
+    "mentions": 131,
+    "first_chapter": 1,
+    "by_chapter": [
+     2,
+     22,
+     19,
+     21,
+     19,
+     16,
+     0,
+     10,
+     10,
+     12
+    ]
+   },
+   {
+    "id": "Simp",
+    "mentions": 92,
+    "first_chapter": 2,
+    "by_chapter": [
+     0,
+     19,
+     23,
+     15,
+     17,
+     7,
+     1,
+     7,
+     3,
+     0
+    ]
+   },
+   {
+    "id": "Simplicio",
+    "mentions": 90,
+    "first_chapter": 1,
+    "by_chapter": [
+     12,
+     16,
+     23,
+     15,
+     8,
+     5,
+     2,
+     5,
+     3,
+     1
+    ]
+   },
+   {
+    "id": "Aristotle",
+    "mentions": 81,
+    "first_chapter": 1,
+    "by_chapter": [
+     23,
+     11,
+     22,
+     9,
+     4,
+     0,
+     0,
+     0,
+     1,
+     11
+    ]
+   },
+   {
+    "id": "Opere",
+    "mentions": 55,
+    "first_chapter": 1,
+    "by_chapter": [
+     3,
+     7,
+     6,
+     7,
+     3,
+     8,
+     2,
+     4,
+     3,
+     12
+    ]
+   },
+   {
+    "id": "Salviati",
+    "mentions": 43,
+    "first_chapter": 1,
+    "by_chapter": [
+     11,
+     2,
+     5,
+     5,
+     7,
+     0,
+     1,
+     4,
+     4,
+     4
+    ]
+   },
+   {
+    "id": "Sagredo",
+    "mentions": 40,
+    "first_chapter": 1,
+    "by_chapter": [
+     10,
+     8,
+     0,
+     2,
+     3,
+     6,
+     2,
+     3,
+     2,
+     4
+    ]
+   },
+   {
+    "id": "Euclid",
+    "mentions": 36,
+    "first_chapter": 1,
+    "by_chapter": [
+     21,
+     0,
+     0,
+     0,
+     0,
+     1,
+     0,
+     8,
+     3,
+     3
+    ]
+   },
+   {
+    "id": "Archimedes",
+    "mentions": 35,
+    "first_chapter": 1,
+    "by_chapter": [
+     4,
+     1,
+     4,
+     7,
+     11,
+     2,
+     0,
+     3,
+     0,
+     3
+    ]
+   },
+   {
+    "id": "Academician",
+    "mentions": 28,
+    "first_chapter": 1,
+    "by_chapter": [
+     3,
+     3,
+     1,
+     1,
+     2,
+     3,
+     0,
+     3,
+     3,
+     9
+    ]
+   }
+  ],
+  "edges": [
+   {
+    "a": "Sagr",
+    "b": "Salv",
+    "w": 89
+   },
+   {
+    "a": "Galileo",
+    "b": "Salv",
+    "w": 61
+   },
+   {
+    "a": "Salv",
+    "b": "Simp",
+    "w": 59
+   },
+   {
+    "a": "Salv",
+    "b": "Simplicio",
+    "w": 50
+   },
+   {
+    "a": "Galileo",
+    "b": "Sagr",
+    "w": 49
+   },
+   {
+    "a": "Galileo",
+    "b": "Opere",
+    "w": 39
+   },
+   {
+    "a": "Simp",
+    "b": "Simplicio",
+    "w": 38
+   },
+   {
+    "a": "Galileo",
+    "b": "Simplicio",
+    "w": 34
+   },
+   {
+    "a": "Sagr",
+    "b": "Simplicio",
+    "w": 31
+   },
+   {
+    "a": "Aristotle",
+    "b": "Galileo",
+    "w": 30
+   },
+   {
+    "a": "Galileo",
+    "b": "Simp",
+    "w": 30
+   },
+   {
+    "a": "Sagr",
+    "b": "Simp",
+    "w": 28
+   },
+   {
+    "a": "Opere",
+    "b": "Salv",
+    "w": 24
+   },
+   {
+    "a": "Salv",
+    "b": "Salviati",
+    "w": 22
+   },
+   {
+    "a": "Sagredo",
+    "b": "Salv",
+    "w": 22
+   },
+   {
+    "a": "Aristotle",
+    "b": "Salv",
+    "w": 20
+   },
+   {
+    "a": "Academician",
+    "b": "Galileo",
+    "w": 19
+   },
+   {
+    "a": "Salviati",
+    "b": "Simplicio",
+    "w": 19
+   },
+   {
+    "a": "Galileo",
+    "b": "Sagredo",
+    "w": 17
+   },
+   {
+    "a": "Sagr",
+    "b": "Salviati",
+    "w": 17
+   },
+   {
+    "a": "Opere",
+    "b": "Sagr",
+    "w": 17
+   },
+   {
+    "a": "Galileo",
+    "b": "Salviati",
+    "w": 16
+   },
+   {
+    "a": "Aristotle",
+    "b": "Simp",
+    "w": 16
+   },
+   {
+    "a": "Academician",
+    "b": "Salv",
+    "w": 15
+   },
+   {
+    "a": "Aristotle",
+    "b": "Sagr",
+    "w": 15
+   },
+   {
+    "a": "Sagr",
+    "b": "Sagredo",
+    "w": 14
+   },
+   {
+    "a": "Euclid",
+    "b": "Galileo",
+    "w": 13
+   },
+   {
+    "a": "Aristotle",
+    "b": "Simplicio",
+    "w": 13
+   },
+   {
+    "a": "Academician",
+    "b": "Sagr",
+    "w": 12
+   },
+   {
+    "a": "Opere",
+    "b": "Simp",
+    "w": 12
+   },
+   {
+    "a": "Salviati",
+    "b": "Simp",
+    "w": 12
+   },
+   {
+    "a": "Sagredo",
+    "b": "Simplicio",
+    "w": 11
+   },
+   {
+    "a": "Archimedes",
+    "b": "Galileo",
+    "w": 11
+   },
+   {
+    "a": "Opere",
+    "b": "Simplicio",
+    "w": 11
+   },
+   {
+    "a": "Sagredo",
+    "b": "Salviati",
+    "w": 9
+   },
+   {
+    "a": "Sagredo",
+    "b": "Simp",
+    "w": 8
+   },
+   {
+    "a": "Aristotle",
+    "b": "Salviati",
+    "w": 7
+   },
+   {
+    "a": "Archimedes",
+    "b": "Salv",
+    "w": 7
+   },
+   {
+    "a": "Archimedes",
+    "b": "Sagr",
+    "w": 7
+   },
+   {
+    "a": "Academician",
+    "b": "Salviati",
+    "w": 6
+   },
+   {
+    "a": "Aristotle",
+    "b": "Opere",
+    "w": 6
+   },
+   {
+    "a": "Opere",
+    "b": "Salviati",
+    "w": 6
+   },
+   {
+    "a": "Opere",
+    "b": "Sagredo",
+    "w": 6
+   },
+   {
+    "a": "Academician",
+    "b": "Simplicio",
+    "w": 5
+   },
+   {
+    "a": "Academician",
+    "b": "Sagredo",
+    "w": 5
+   },
+   {
+    "a": "Archimedes",
+    "b": "Euclid",
+    "w": 5
+   },
+   {
+    "a": "Academician",
+    "b": "Opere",
+    "w": 5
+   },
+   {
+    "a": "Euclid",
+    "b": "Salv",
+    "w": 5
+   },
+   {
+    "a": "Aristotle",
+    "b": "Sagredo",
+    "w": 4
+   },
+   {
+    "a": "Archimedes",
+    "b": "Aristotle",
+    "w": 4
+   },
+   {
+    "a": "Academician",
+    "b": "Aristotle",
+    "w": 4
+   },
+   {
+    "a": "Academician",
+    "b": "Simp",
+    "w": 4
+   },
+   {
+    "a": "Euclid",
+    "b": "Opere",
+    "w": 3
+   },
+   {
+    "a": "Aristotle",
+    "b": "Euclid",
+    "w": 3
+   },
+   {
+    "a": "Archimedes",
+    "b": "Salviati",
+    "w": 3
+   },
+   {
+    "a": "Euclid",
+    "b": "Sagr",
+    "w": 3
+   },
+   {
+    "a": "Academician",
+    "b": "Archimedes",
+    "w": 3
+   }
+  ],
+  "slices": 10,
+  "method": "The most-named proper nouns in HathiTrust's per-page word counts (can include places). Two are linked when named on the same page 3+ times. Columns are tenths of the book."
+ }
+}

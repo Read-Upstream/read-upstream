@@ -1,0 +1,781 @@
+{
+ "slug": "the-american-tradition",
+ "source": {
+  "name": "HathiTrust",
+  "id": "uc1.b4390905",
+  "title": "The American tradition,",
+  "url": "https://babel.hathitrust.org/cgi/pt?id=uc1.b4390905",
+  "edition": "1964"
+ },
+ "method": "word-counts",
+ "auto": true,
+ "role": "page",
+ "label": null,
+ "words": 79682,
+ "sentences": 4170,
+ "pages": 319,
+ "hours_silent": 5.3,
+ "hours_aloud": 8.9,
+ "difficulty": {
+  "fk_grade": 11.3,
+  "words_per_sentence": 19.1,
+  "median_sentence": null,
+  "long_sentence_share": null,
+  "syllables_per_word": 1.65
+ },
+ "dialogue_share": null,
+ "generated": "2026-12-10",
+ "vocabulary": {
+  "unique_words": 7647,
+  "ttr_1000": 0.428,
+  "rare_share": 0.0273,
+  "distinctive": [
+   {
+    "w": "voluntarism",
+    "n": 37
+   },
+   {
+    "w": "civilizing",
+    "n": 24
+   },
+   {
+    "w": "collectivists",
+    "n": 8
+   },
+   {
+    "w": "constitutionalism",
+    "n": 29
+   },
+   {
+    "w": "collectivism",
+    "n": 35
+   },
+   {
+    "w": "internationalism",
+    "n": 22
+   },
+   {
+    "w": "mercantilism",
+    "n": 11
+   },
+   {
+    "w": "unalienable",
+    "n": 9
+   },
+   {
+    "w": "collectivist",
+    "n": 15
+   },
+   {
+    "w": "individualism",
+    "n": 38
+   },
+   {
+    "w": "prerogatives",
+    "n": 9
+   },
+   {
+    "w": "frugality",
+    "n": 11
+   },
+   {
+    "w": "ideologues",
+    "n": 11
+   },
+   {
+    "w": "outmoded",
+    "n": 9
+   },
+   {
+    "w": "reformers",
+    "n": 29
+   },
+   {
+    "w": "federalism",
+    "n": 20
+   },
+   {
+    "w": "compulsion",
+    "n": 26
+   },
+   {
+    "w": "undertakings",
+    "n": 14
+   },
+   {
+    "w": "constitutions",
+    "n": 18
+   },
+   {
+    "w": "enumerated",
+    "n": 10
+   },
+   {
+    "w": "precedents",
+    "n": 13
+   },
+   {
+    "w": "expedient",
+    "n": 9
+   },
+   {
+    "w": "citizenry",
+    "n": 11
+   },
+   {
+    "w": "tradition",
+    "n": 403
+   }
+  ],
+  "words_to_know": [
+   {
+    "w": "individualism",
+    "n": 38
+   },
+   {
+    "w": "collectivism",
+    "n": 35
+   },
+   {
+    "w": "reformers",
+    "n": 29
+   },
+   {
+    "w": "constitutionalism",
+    "n": 29
+   },
+   {
+    "w": "compulsion",
+    "n": 26
+   },
+   {
+    "w": "civilizing",
+    "n": 24
+   },
+   {
+    "w": "internationalism",
+    "n": 22
+   },
+   {
+    "w": "federalism",
+    "n": 20
+   },
+   {
+    "w": "constitutions",
+    "n": 18
+   },
+   {
+    "w": "collectivist",
+    "n": 15
+   },
+   {
+    "w": "undertakings",
+    "n": 14
+   },
+   {
+    "w": "precedents",
+    "n": 13
+   },
+   {
+    "w": "restraints",
+    "n": 12
+   },
+   {
+    "w": "monarchs",
+    "n": 12
+   },
+   {
+    "w": "coercion",
+    "n": 12
+   },
+   {
+    "w": "mercantilism",
+    "n": 11
+   },
+   {
+    "w": "ideologues",
+    "n": 11
+   },
+   {
+    "w": "frugality",
+    "n": 11
+   },
+   {
+    "w": "departures",
+    "n": 11
+   },
+   {
+    "w": "citizenry",
+    "n": 11
+   },
+   {
+    "w": "charters",
+    "n": 11
+   },
+   {
+    "w": "sects",
+    "n": 10
+   },
+   {
+    "w": "monopolies",
+    "n": 10
+   },
+   {
+    "w": "enumerated",
+    "n": 10
+   },
+   {
+    "w": "unalienable",
+    "n": 9
+   },
+   {
+    "w": "redistribution",
+    "n": 9
+   },
+   {
+    "w": "prerogatives",
+    "n": 9
+   },
+   {
+    "w": "outmoded",
+    "n": 9
+   },
+   {
+    "w": "guilds",
+    "n": 9
+   },
+   {
+    "w": "expedient",
+    "n": 9
+   }
+  ]
+ },
+ "arc": {
+  "points": [
+   -0.313,
+   -0.359,
+   -0.386,
+   -0.351,
+   -0.295,
+   -0.269,
+   -0.21,
+   -0.022,
+   0.11,
+   0.222,
+   0.4,
+   0.49,
+   0.533,
+   0.583,
+   0.689,
+   0.762,
+   0.74,
+   0.668,
+   0.626,
+   0.607,
+   0.757,
+   0.85,
+   0.931,
+   0.889,
+   0.812,
+   0.809,
+   0.866,
+   0.948,
+   0.985,
+   0.913,
+   0.854,
+   0.763,
+   0.79,
+   0.854,
+   0.77,
+   0.766,
+   0.658,
+   0.581,
+   0.513,
+   0.543,
+   0.539,
+   0.521,
+   0.452,
+   0.548,
+   0.482,
+   0.485,
+   0.302,
+   0.096,
+   -0.261,
+   -0.628,
+   -1.052,
+   -1.432,
+   -1.882,
+   -2.225,
+   -2.575,
+   -2.683,
+   -2.644,
+   -2.391,
+   -1.985,
+   -1.493,
+   -0.975,
+   -0.419,
+   0.083,
+   0.587,
+   1.043,
+   1.328,
+   1.423,
+   1.403,
+   1.29,
+   1.202,
+   1.105,
+   1.019,
+   0.863,
+   0.653,
+   0.511,
+   0.496,
+   0.423,
+   0.378,
+   0.22,
+   -0.063,
+   -0.39,
+   -0.641,
+   -0.876,
+   -1.116,
+   -1.42,
+   -1.615,
+   -1.745,
+   -1.738,
+   -1.584,
+   -1.357,
+   -1.126,
+   -0.874,
+   -0.618,
+   -0.352,
+   -0.123,
+   0.03,
+   0.117,
+   0.167,
+   0.204,
+   0.237
+  ],
+  "chapter_marks": [],
+  "method": "VADER word sentiment on each page's word counts (no text), 100 equal slices, smoothed, z-scored"
+ },
+ "cast": {
+  "nodes": [
+   {
+    "id": "America",
+    "mentions": 154,
+    "first_chapter": 1,
+    "by_chapter": [
+     36,
+     12,
+     13,
+     13,
+     10,
+     19,
+     17,
+     10,
+     10,
+     14
+    ]
+   },
+   {
+    "id": "United",
+    "mentions": 109,
+    "first_chapter": 1,
+    "by_chapter": [
+     11,
+     14,
+     20,
+     4,
+     2,
+     4,
+     16,
+     29,
+     4,
+     5
+    ]
+   },
+   {
+    "id": "York",
+    "mentions": 51,
+    "first_chapter": 1,
+    "by_chapter": [
+     1,
+     8,
+     5,
+     10,
+     2,
+     11,
+     7,
+     6,
+     0,
+     1
+    ]
+   },
+   {
+    "id": "England",
+    "mentions": 47,
+    "first_chapter": 1,
+    "by_chapter": [
+     1,
+     7,
+     12,
+     8,
+     0,
+     5,
+     8,
+     3,
+     1,
+     2
+    ]
+   },
+   {
+    "id": "John",
+    "mentions": 44,
+    "first_chapter": 1,
+    "by_chapter": [
+     2,
+     6,
+     6,
+     3,
+     6,
+     5,
+     2,
+     2,
+     0,
+     12
+    ]
+   },
+   {
+    "id": "Congress",
+    "mentions": 42,
+    "first_chapter": 1,
+    "by_chapter": [
+     6,
+     4,
+     5,
+     4,
+     2,
+     1,
+     7,
+     1,
+     2,
+     10
+    ]
+   },
+   {
+    "id": "Jefferson",
+    "mentions": 32,
+    "first_chapter": 1,
+    "by_chapter": [
+     2,
+     5,
+     0,
+     11,
+     5,
+     0,
+     3,
+     5,
+     0,
+     1
+    ]
+   },
+   {
+    "id": "James",
+    "mentions": 29,
+    "first_chapter": 1,
+    "by_chapter": [
+     5,
+     3,
+     6,
+     2,
+     0,
+     3,
+     1,
+     2,
+     1,
+     6
+    ]
+   },
+   {
+    "id": "Virginia",
+    "mentions": 25,
+    "first_chapter": 2,
+    "by_chapter": [
+     0,
+     1,
+     11,
+     4,
+     1,
+     1,
+     6,
+     0,
+     0,
+     1
+    ]
+   },
+   {
+    "id": "Thomas",
+    "mentions": 22,
+    "first_chapter": 1,
+    "by_chapter": [
+     4,
+     3,
+     0,
+     8,
+     1,
+     0,
+     3,
+     0,
+     0,
+     3
+    ]
+   },
+   {
+    "id": "Henry",
+    "mentions": 22,
+    "first_chapter": 1,
+    "by_chapter": [
+     3,
+     2,
+     2,
+     4,
+     0,
+     1,
+     1,
+     4,
+     0,
+     5
+    ]
+   },
+   {
+    "id": "Europe",
+    "mentions": 21,
+    "first_chapter": 1,
+    "by_chapter": [
+     3,
+     1,
+     1,
+     1,
+     0,
+     5,
+     3,
+     6,
+     0,
+     1
+    ]
+   }
+  ],
+  "edges": [
+   {
+    "a": "America",
+    "b": "United",
+    "w": 23
+   },
+   {
+    "a": "Congress",
+    "b": "United",
+    "w": 15
+   },
+   {
+    "a": "America",
+    "b": "England",
+    "w": 15
+   },
+   {
+    "a": "United",
+    "b": "York",
+    "w": 13
+   },
+   {
+    "a": "America",
+    "b": "York",
+    "w": 13
+   },
+   {
+    "a": "America",
+    "b": "Europe",
+    "w": 12
+   },
+   {
+    "a": "Europe",
+    "b": "United",
+    "w": 11
+   },
+   {
+    "a": "John",
+    "b": "United",
+    "w": 10
+   },
+   {
+    "a": "James",
+    "b": "John",
+    "w": 10
+   },
+   {
+    "a": "Jefferson",
+    "b": "Thomas",
+    "w": 10
+   },
+   {
+    "a": "England",
+    "b": "York",
+    "w": 10
+   },
+   {
+    "a": "John",
+    "b": "York",
+    "w": 10
+   },
+   {
+    "a": "James",
+    "b": "United",
+    "w": 9
+   },
+   {
+    "a": "Henry",
+    "b": "United",
+    "w": 7
+   },
+   {
+    "a": "James",
+    "b": "York",
+    "w": 7
+   },
+   {
+    "a": "Henry",
+    "b": "York",
+    "w": 7
+   },
+   {
+    "a": "John",
+    "b": "Thomas",
+    "w": 7
+   },
+   {
+    "a": "Jefferson",
+    "b": "York",
+    "w": 7
+   },
+   {
+    "a": "Thomas",
+    "b": "York",
+    "w": 7
+   },
+   {
+    "a": "Virginia",
+    "b": "York",
+    "w": 7
+   },
+   {
+    "a": "England",
+    "b": "Virginia",
+    "w": 7
+   },
+   {
+    "a": "England",
+    "b": "John",
+    "w": 6
+   },
+   {
+    "a": "England",
+    "b": "United",
+    "w": 6
+   },
+   {
+    "a": "Henry",
+    "b": "James",
+    "w": 5
+   },
+   {
+    "a": "America",
+    "b": "Jefferson",
+    "w": 5
+   },
+   {
+    "a": "Henry",
+    "b": "Thomas",
+    "w": 5
+   },
+   {
+    "a": "Henry",
+    "b": "John",
+    "w": 5
+   },
+   {
+    "a": "America",
+    "b": "Virginia",
+    "w": 5
+   },
+   {
+    "a": "America",
+    "b": "Congress",
+    "w": 5
+   },
+   {
+    "a": "Jefferson",
+    "b": "John",
+    "w": 5
+   },
+   {
+    "a": "James",
+    "b": "Thomas",
+    "w": 4
+   },
+   {
+    "a": "Henry",
+    "b": "Jefferson",
+    "w": 4
+   },
+   {
+    "a": "America",
+    "b": "John",
+    "w": 4
+   },
+   {
+    "a": "Jefferson",
+    "b": "United",
+    "w": 4
+   },
+   {
+    "a": "Congress",
+    "b": "James",
+    "w": 3
+   },
+   {
+    "a": "Congress",
+    "b": "John",
+    "w": 3
+   },
+   {
+    "a": "Europe",
+    "b": "John",
+    "w": 3
+   },
+   {
+    "a": "America",
+    "b": "James",
+    "w": 3
+   },
+   {
+    "a": "James",
+    "b": "Jefferson",
+    "w": 3
+   },
+   {
+    "a": "United",
+    "b": "Virginia",
+    "w": 3
+   },
+   {
+    "a": "John",
+    "b": "Virginia",
+    "w": 3
+   },
+   {
+    "a": "Europe",
+    "b": "York",
+    "w": 3
+   }
+  ],
+  "slices": 10,
+  "method": "The most-named proper nouns in HathiTrust's per-page word counts (can include places). Two are linked when named on the same page 3+ times. Columns are tenths of the book."
+ }
+}

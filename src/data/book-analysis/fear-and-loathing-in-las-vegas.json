@@ -2,129 +2,129 @@
  "slug": "fear-and-loathing-in-las-vegas",
  "source": {
   "name": "HathiTrust",
-  "id": "mdp.39015050695496",
-  "title": "Fear and loathing in Las Vegas : a savage journey to the heart of the American dream /",
-  "url": "https://babel.hathitrust.org/cgi/pt?id=mdp.39015050695496",
-  "edition": "1998"
+  "id": "mdp.39015040604053",
+  "title": "Fear and loathing in Las Vegas, and other American stories /",
+  "url": "https://babel.hathitrust.org/cgi/pt?id=mdp.39015040604053",
+  "edition": "1996"
  },
  "method": "word-counts",
  "auto": true,
  "role": "page",
  "label": null,
- "words": 53815,
- "sentences": 4795,
- "pages": 223,
- "hours_silent": 3.6,
- "hours_aloud": 6.0,
+ "words": 80760,
+ "sentences": 6424,
+ "pages": 301,
+ "hours_silent": 5.4,
+ "hours_aloud": 9.0,
  "difficulty": {
-  "fk_grade": 4.6,
-  "words_per_sentence": 11.2,
+  "fk_grade": 5.4,
+  "words_per_sentence": 12.6,
   "median_sentence": null,
   "long_sentence_share": null,
-  "syllables_per_word": 1.34
+  "syllables_per_word": 1.37
  },
  "dialogue_share": null,
  "generated": "2026-12-10",
  "vocabulary": {
-  "unique_words": 6251,
-  "ttr_1000": 0.443,
-  "rare_share": 0.0246,
+  "unique_words": 8102,
+  "ttr_1000": 0.447,
+  "rare_share": 0.0259,
   "distinctive": [
    {
     "w": "mescaline",
     "n": 23
    },
    {
-    "w": "blotter",
-    "n": 8
+    "w": "locos",
+    "n": 12
+   },
+   {
+    "w": "muttered",
+    "n": 22
+   },
+   {
+    "w": "barrio",
+    "n": 23
    },
    {
     "w": "hitchhiker",
     "n": 9
    },
    {
-    "w": "muttered",
-    "n": 17
+    "w": "gringo",
+    "n": 9
+   },
+   {
+    "w": "nodded",
+    "n": 52
    },
    {
     "w": "goddamnit",
     "n": 9
    },
    {
-    "w": "nodded",
-    "n": 44
+    "w": "shrugged",
+    "n": 35
    },
    {
     "w": "groaned",
     "n": 8
    },
    {
-    "w": "shrugged",
-    "n": 23
+    "w": "grinned",
+    "n": 10
    },
    {
     "w": "gibberish",
-    "n": 10
+    "n": 12
+   },
+   {
+    "w": "inquest",
+    "n": 17
    },
    {
     "w": "satchel",
     "n": 8
    },
    {
+    "w": "goddamn",
+    "n": 91
+   },
+   {
     "w": "ether",
-    "n": 25
+    "n": 22
+   },
+   {
+    "w": "hurried",
+    "n": 11
+   },
+   {
+    "w": "quart",
+    "n": 8
+   },
+   {
+    "w": "nervously",
+    "n": 14
    },
    {
     "w": "slumped",
     "n": 8
    },
    {
-    "w": "goddamn",
-    "n": 71
-   },
-   {
-    "w": "hurried",
-    "n": 10
-   },
-   {
     "w": "grapefruit",
-    "n": 10
-   },
-   {
-    "w": "convertible",
-    "n": 21
-   },
-   {
-    "w": "nervously",
     "n": 11
    },
    {
-    "w": "shouted",
-    "n": 35
-   },
-   {
-    "w": "glanced",
+    "w": "stinking",
     "n": 8
    },
    {
-    "w": "tacos",
-    "n": 13
+    "w": "clubhouse",
+    "n": 18
    },
    {
-    "w": "stared",
-    "n": 19
-   },
-   {
-    "w": "bastard",
-    "n": 34
-   },
-   {
-    "w": "attorney",
-    "n": 206
-   },
-   {
-    "w": "bartender",
-    "n": 13
+    "w": "convertible",
+    "n": 24
    }
   ],
   "words_to_know": [
@@ -133,23 +133,43 @@
     "n": 23
    },
    {
+    "w": "barrio",
+    "n": 23
+   },
+   {
     "w": "muttered",
+    "n": 22
+   },
+   {
+    "w": "inquest",
     "n": 17
    },
    {
     "w": "nervously",
-    "n": 11
+    "n": 14
    },
    {
-    "w": "hurried",
-    "n": 10
-   },
-   {
-    "w": "grapefruit",
-    "n": 10
+    "w": "locos",
+    "n": 12
    },
    {
     "w": "gibberish",
+    "n": 12
+   },
+   {
+    "w": "hurried",
+    "n": 11
+   },
+   {
+    "w": "grapefruit",
+    "n": 11
+   },
+   {
+    "w": "junkie",
+    "n": 10
+   },
+   {
+    "w": "grinned",
     "n": 10
    },
    {
@@ -157,8 +177,16 @@
     "n": 9
    },
    {
+    "w": "gringo",
+    "n": 9
+   },
+   {
     "w": "goddamnit",
     "n": 9
+   },
+   {
+    "w": "stinking",
+    "n": 8
    },
    {
     "w": "slumped",
@@ -166,6 +194,14 @@
    },
    {
     "w": "satchel",
+    "n": 8
+   },
+   {
+    "w": "quart",
+    "n": 8
+   },
+   {
+    "w": "humming",
     "n": 8
    },
    {
@@ -177,31 +213,23 @@
     "n": 8
    },
    {
+    "w": "shotguns",
+    "n": 7
+   },
+   {
     "w": "blotter",
-    "n": 8
-   },
-   {
-    "w": "stinking",
     "n": 7
    },
    {
-    "w": "quart",
-    "n": 7
-   },
-   {
-    "w": "humming",
-    "n": 7
-   },
-   {
-    "w": "grinned",
-    "n": 7
-   },
-   {
-    "w": "snarled",
+    "w": "trembling",
     "n": 6
    },
    {
-    "w": "pellets",
+    "w": "stomped",
+    "n": 6
+   },
+   {
+    "w": "snarled",
     "n": 6
    },
    {
@@ -213,145 +241,117 @@
     "n": 6
    },
    {
-    "w": "downers",
+    "w": "hunkered",
     "n": 6
    },
    {
-    "w": "buggies",
+    "w": "exclaimed",
     "n": 6
-   },
-   {
-    "w": "vagrancy",
-    "n": 5
-   },
-   {
-    "w": "uppers",
-    "n": 5
-   },
-   {
-    "w": "trembling",
-    "n": 5
-   },
-   {
-    "w": "stoplight",
-    "n": 5
-   },
-   {
-    "w": "stomped",
-    "n": 5
-   },
-   {
-    "w": "sagged",
-    "n": 5
-   },
-   {
-    "w": "lizards",
-    "n": 5
    }
   ]
  },
  "arc": {
   "points": [
-   0.999,
-   0.853,
-   0.752,
-   0.572,
-   0.405,
-   0.028,
-   -0.238,
-   -0.414,
-   -0.62,
-   -0.803,
-   -0.78,
-   -0.772,
-   -0.644,
-   -0.47,
-   -0.151,
-   0.124,
-   0.224,
-   0.415,
-   0.521,
-   0.406,
-   0.265,
-   0.115,
-   -0.059,
-   -0.279,
-   -0.465,
-   -0.51,
-   -0.725,
-   -0.819,
-   -0.808,
-   -0.781,
-   -0.813,
-   -0.909,
-   -1.126,
-   -1.304,
-   -1.462,
-   -1.413,
-   -1.46,
-   -1.547,
-   -1.611,
-   -1.671,
-   -1.553,
-   -1.215,
-   -0.933,
-   -0.689,
-   -0.517,
-   -0.246,
-   -0.002,
-   0.256,
-   0.743,
-   1.04,
-   1.182,
-   1.334,
-   1.409,
-   1.358,
-   1.232,
-   1.185,
-   1.131,
-   0.763,
-   0.555,
-   0.322,
-   0.09,
-   -0.091,
-   -0.124,
-   -0.201,
-   -0.341,
-   -0.451,
-   -0.393,
-   -0.46,
-   -0.497,
-   -0.478,
-   -0.326,
-   -0.142,
-   0.303,
-   0.796,
-   1.235,
-   1.586,
-   1.969,
-   2.379,
-   2.66,
-   2.724,
-   2.597,
-   2.133,
-   1.619,
-   1.115,
-   0.622,
-   0.182,
-   -0.273,
-   -0.644,
-   -0.879,
-   -1.024,
-   -1.019,
-   -0.936,
-   -0.846,
-   -0.693,
-   -0.642,
-   -0.511,
-   -0.444,
-   -0.406,
-   -0.329,
-   -0.24
+   0.802,
+   0.726,
+   0.651,
+   0.589,
+   0.506,
+   0.409,
+   0.365,
+   0.325,
+   0.33,
+   0.321,
+   0.345,
+   0.423,
+   0.489,
+   0.607,
+   0.615,
+   0.582,
+   0.484,
+   0.396,
+   0.364,
+   0.248,
+   0.054,
+   -0.104,
+   -0.339,
+   -0.475,
+   -0.598,
+   -0.589,
+   -0.636,
+   -0.663,
+   -0.543,
+   -0.371,
+   -0.254,
+   -0.019,
+   0.161,
+   0.357,
+   0.433,
+   0.548,
+   0.574,
+   0.532,
+   0.485,
+   0.484,
+   0.41,
+   0.294,
+   0.215,
+   0.226,
+   0.21,
+   0.302,
+   0.427,
+   0.579,
+   0.735,
+   0.903,
+   1.141,
+   1.293,
+   1.384,
+   1.494,
+   1.473,
+   1.34,
+   1.14,
+   0.927,
+   0.698,
+   0.515,
+   0.416,
+   0.346,
+   0.307,
+   0.366,
+   0.449,
+   0.577,
+   0.759,
+   1.004,
+   1.123,
+   1.136,
+   1.098,
+   0.941,
+   0.672,
+   0.401,
+   0.108,
+   -0.35,
+   -0.897,
+   -1.399,
+   -1.832,
+   -2.215,
+   -2.483,
+   -2.606,
+   -2.7,
+   -2.743,
+   -2.643,
+   -2.459,
+   -2.151,
+   -1.814,
+   -1.522,
+   -1.216,
+   -1.006,
+   -0.747,
+   -0.541,
+   -0.364,
+   -0.268,
+   -0.375,
+   -0.401,
+   -0.392,
+   -0.44,
+   -0.455
   ],
   "chapter_marks": [],
   "method": "VADER word sentiment on each page's word counts (no text), 100 equal slices, smoothed, z-scored"
@@ -360,75 +360,58 @@
   "nodes": [
    {
     "id": "Vegas",
-    "mentions": 121,
+    "mentions": 141,
     "first_chapter": 1,
     "by_chapter": [
+     27,
+     15,
      17,
-     14,
+     23,
      5,
-     16,
-     16,
-     8,
-     4,
+     26,
      21,
+     7,
+     0,
+     0
+    ]
+   },
+   {
+    "id": "Salazar",
+    "mentions": 86,
+    "first_chapter": 7,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
      6,
-     14
+     26,
+     51,
+     3
     ]
    },
    {
     "id": "Las",
-    "mentions": 63,
+    "mentions": 75,
     "first_chapter": 1,
     "by_chapter": [
+     24,
+     9,
      15,
-     8,
-     4,
-     14,
-     6,
-     2,
+     7,
      1,
-     4,
-     2,
-     7
+     6,
+     7,
+     6,
+     0,
+     0
     ]
    },
    {
     "id": "Att'y",
     "mentions": 60,
-    "first_chapter": 8,
-    "by_chapter": [
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     51,
-     9,
-     0
-    ]
-   },
-   {
-    "id": "Duke",
-    "mentions": 50,
-    "first_chapter": 1,
-    "by_chapter": [
-     1,
-     1,
-     0,
-     2,
-     3,
-     7,
-     1,
-     27,
-     6,
-     2
-    ]
-   },
-   {
-    "id": "Lucy",
-    "mentions": 35,
     "first_chapter": 6,
     "by_chapter": [
      0,
@@ -436,17 +419,17 @@
      0,
      0,
      0,
-     29,
-     6,
+     60,
+     0,
      0,
      0,
      0
     ]
    },
    {
-    "id": "Lou",
-    "mentions": 30,
-    "first_chapter": 8,
+    "id": "Chicano",
+    "mentions": 53,
+    "first_chapter": 7,
     "by_chapter": [
      0,
      0,
@@ -454,76 +437,127 @@
      0,
      0,
      0,
-     0,
+     1,
      23,
-     7,
+     22,
+     7
+    ]
+   },
+   {
+    "id": "Duke",
+    "mentions": 52,
+    "first_chapter": 1,
+    "by_chapter": [
+     3,
+     0,
+     2,
+     8,
+     3,
+     33,
+     2,
+     1,
+     0,
      0
     ]
    },
    {
-    "id": "Mint",
-    "mentions": 28,
-    "first_chapter": 1,
-    "by_chapter": [
-     5,
-     11,
-     5,
-     3,
-     2,
-     2,
-     0,
-     0,
-     0,
-     0
-    ]
-   },
-   {
-    "id": "Whale",
-    "mentions": 21,
-    "first_chapter": 5,
+    "id": "Ruben",
+    "mentions": 43,
+    "first_chapter": 7,
     "by_chapter": [
      0,
      0,
      0,
      0,
+     0,
+     0,
      1,
-     3,
-     1,
-     6,
-     5,
-     5
-    ]
-   },
-   {
-    "id": "Dream",
-    "mentions": 20,
-    "first_chapter": 1,
-    "by_chapter": [
-     5,
-     0,
-     2,
-     0,
-     0,
-     0,
-     0,
-     11,
-     1,
+     14,
+     27,
      1
     ]
    },
    {
-    "id": "Flamingo",
-    "mentions": 20,
+    "id": "Los",
+    "mentions": 37,
     "first_chapter": 1,
     "by_chapter": [
+     2,
+     0,
+     2,
+     1,
+     1,
+     1,
+     2,
+     9,
+     17,
+     2
+    ]
+   },
+   {
+    "id": "Angeles",
+    "mentions": 36,
+    "first_chapter": 1,
+    "by_chapter": [
+     2,
+     0,
+     1,
+     1,
+     1,
+     1,
+     2,
+     9,
+     17,
+     2
+    ]
+   },
+   {
+    "id": "Lucy",
+    "mentions": 35,
+    "first_chapter": 4,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     27,
+     8,
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "id": "Derby",
+    "mentions": 31,
+    "first_chapter": 1,
+    "by_chapter": [
+     2,
+     2,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     27
+    ]
+   },
+   {
+    "id": "Oscar",
+    "mentions": 30,
+    "first_chapter": 4,
+    "by_chapter": [
+     0,
+     0,
+     0,
      1,
      0,
      0,
-     0,
-     5,
-     4,
-     0,
-     4,
+     6,
+     17,
      5,
      1
     ]
@@ -533,32 +567,72 @@
    {
     "a": "Las",
     "b": "Vegas",
-    "w": 51
+    "w": 57
    },
    {
-    "a": "Mint",
+    "a": "Angeles",
+    "b": "Los",
+    "w": 30
+   },
+   {
+    "a": "Ruben",
+    "b": "Salazar",
+    "w": 20
+   },
+   {
+    "a": "Chicano",
+    "b": "Salazar",
+    "w": 19
+   },
+   {
+    "a": "Los",
+    "b": "Salazar",
+    "w": 16
+   },
+   {
+    "a": "Angeles",
+    "b": "Salazar",
+    "w": 16
+   },
+   {
+    "a": "Chicano",
+    "b": "Los",
+    "w": 16
+   },
+   {
+    "a": "Angeles",
+    "b": "Chicano",
+    "w": 16
+   },
+   {
+    "a": "Chicano",
+    "b": "Ruben",
+    "w": 15
+   },
+   {
+    "a": "Los",
+    "b": "Ruben",
+    "w": 14
+   },
+   {
+    "a": "Angeles",
+    "b": "Ruben",
+    "w": 14
+   },
+   {
+    "a": "Duke",
     "b": "Vegas",
-    "w": 12
+    "w": 10
    },
    {
-    "a": "Las",
-    "b": "Mint",
+    "a": "Chicano",
+    "b": "Oscar",
     "w": 10
    },
    {
     "a": "Duke",
-    "b": "Vegas",
-    "w": 9
-   },
-   {
-    "a": "Flamingo",
-    "b": "Vegas",
-    "w": 9
-   },
-   {
-    "a": "Duke",
     "b": "Las",
-    "w": 8
+    "w": 9
    },
    {
     "a": "Att'y",
@@ -566,24 +640,24 @@
     "w": 8
    },
    {
-    "a": "Dream",
-    "b": "Vegas",
-    "w": 7
-   },
-   {
-    "a": "Vegas",
-    "b": "Whale",
-    "w": 7
-   },
-   {
-    "a": "Dream",
-    "b": "Las",
+    "a": "Oscar",
+    "b": "Salazar",
     "w": 6
    },
    {
-    "a": "Flamingo",
-    "b": "Whale",
-    "w": 5
+    "a": "Oscar",
+    "b": "Ruben",
+    "w": 6
+   },
+   {
+    "a": "Los",
+    "b": "Oscar",
+    "w": 6
+   },
+   {
+    "a": "Angeles",
+    "b": "Oscar",
+    "w": 6
    },
    {
     "a": "Lucy",
@@ -591,58 +665,33 @@
     "w": 5
    },
    {
-    "a": "Att'y",
-    "b": "Lou",
-    "w": 5
-   },
-   {
-    "a": "Duke",
-    "b": "Lou",
-    "w": 5
-   },
-   {
-    "a": "Flamingo",
-    "b": "Las",
+    "a": "Los",
+    "b": "Vegas",
     "w": 4
    },
    {
-    "a": "Flamingo",
-    "b": "Lucy",
+    "a": "Angeles",
+    "b": "Vegas",
     "w": 4
    },
    {
     "a": "Duke",
     "b": "Lucy",
     "w": 4
-   },
-   {
-    "a": "Att'y",
-    "b": "Dream",
-    "w": 4
-   },
-   {
-    "a": "Dream",
-    "b": "Duke",
-    "w": 4
-   },
-   {
-    "a": "Dream",
-    "b": "Mint",
-    "w": 3
    },
    {
     "a": "Las",
-    "b": "Whale",
+    "b": "Los",
     "w": 3
    },
    {
-    "a": "Duke",
-    "b": "Flamingo",
+    "a": "Angeles",
+    "b": "Las",
     "w": 3
    },
    {
-    "a": "Dream",
-    "b": "Lou",
+    "a": "Salazar",
+    "b": "Vegas",
     "w": 3
    }
   ],

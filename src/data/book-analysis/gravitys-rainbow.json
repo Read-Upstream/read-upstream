@@ -1,0 +1,716 @@
+{
+ "slug": "gravitys-rainbow",
+ "source": {
+  "name": "HathiTrust",
+  "id": "mdp.39015066065254",
+  "title": "Gravity's rainbow.",
+  "url": "https://babel.hathitrust.org/cgi/pt?id=mdp.39015066065254",
+  "edition": "1973"
+ },
+ "method": "word-counts",
+ "auto": true,
+ "role": "page",
+ "label": null,
+ "words": 332109,
+ "sentences": 20023,
+ "pages": 761,
+ "hours_silent": 22.1,
+ "hours_aloud": 36.9,
+ "difficulty": {
+  "fk_grade": 7.5,
+  "words_per_sentence": 16.6,
+  "median_sentence": null,
+  "long_sentence_share": null,
+  "syllables_per_word": 1.41
+ },
+ "dialogue_share": null,
+ "generated": "2026-12-10",
+ "vocabulary": {
+  "unique_words": 25537,
+  "ttr_1000": 0.508,
+  "rare_share": 0.0515,
+  "distinctive": [
+   {
+    "w": "hardon",
+    "n": 25
+   },
+   {
+    "w": "doper",
+    "n": 20
+   },
+   {
+    "w": "kazoos",
+    "n": 11
+   },
+   {
+    "w": "preterite",
+    "n": 19
+   },
+   {
+    "w": "klar",
+    "n": 13
+   },
+   {
+    "w": "hollers",
+    "n": 18
+   },
+   {
+    "w": "godawful",
+    "n": 8
+   },
+   {
+    "w": "roofless",
+    "n": 8
+   },
+   {
+    "w": "zoot",
+    "n": 17
+   },
+   {
+    "w": "gaucho",
+    "n": 13
+   },
+   {
+    "w": "kazoo",
+    "n": 14
+   },
+   {
+    "w": "lemming",
+    "n": 13
+   },
+   {
+    "w": "parabola",
+    "n": 14
+   },
+   {
+    "w": "nubile",
+    "n": 9
+   },
+   {
+    "w": "jingling",
+    "n": 8
+   },
+   {
+    "w": "searchlights",
+    "n": 9
+   },
+   {
+    "w": "oxidizer",
+    "n": 8
+   },
+   {
+    "w": "graying",
+    "n": 8
+   },
+   {
+    "w": "prewar",
+    "n": 19
+   },
+   {
+    "w": "pallid",
+    "n": 10
+   },
+   {
+    "w": "snarls",
+    "n": 9
+   },
+   {
+    "w": "ooooo",
+    "n": 8
+   },
+   {
+    "w": "hashish",
+    "n": 16
+   },
+   {
+    "w": "hollering",
+    "n": 19
+   }
+  ],
+  "words_to_know": [
+   {
+    "w": "shivering",
+    "n": 42
+   },
+   {
+    "w": "someplace",
+    "n": 38
+   },
+   {
+    "w": "gathers",
+    "n": 23
+   },
+   {
+    "w": "frock",
+    "n": 23
+   },
+   {
+    "w": "clutching",
+    "n": 23
+   },
+   {
+    "w": "buttocks",
+    "n": 23
+   },
+   {
+    "w": "rattling",
+    "n": 21
+   },
+   {
+    "w": "leans",
+    "n": 20
+   },
+   {
+    "w": "prewar",
+    "n": 19
+   },
+   {
+    "w": "humming",
+    "n": 19
+   },
+   {
+    "w": "hollering",
+    "n": 19
+   },
+   {
+    "w": "darkening",
+    "n": 19
+   },
+   {
+    "w": "reflexes",
+    "n": 18
+   },
+   {
+    "w": "hollers",
+    "n": 18
+   },
+   {
+    "w": "trembling",
+    "n": 17
+   },
+   {
+    "w": "luminous",
+    "n": 17
+   },
+   {
+    "w": "lorry",
+    "n": 17
+   },
+   {
+    "w": "giggling",
+    "n": 17
+   },
+   {
+    "w": "blackness",
+    "n": 17
+   },
+   {
+    "w": "hashish",
+    "n": 16
+   },
+   {
+    "w": "silences",
+    "n": 15
+   },
+   {
+    "w": "sentry",
+    "n": 15
+   },
+   {
+    "w": "peacetime",
+    "n": 15
+   },
+   {
+    "w": "magenta",
+    "n": 15
+   },
+   {
+    "w": "dangling",
+    "n": 15
+   },
+   {
+    "w": "wrinkled",
+    "n": 14
+   },
+   {
+    "w": "rippling",
+    "n": 14
+   },
+   {
+    "w": "parabola",
+    "n": 14
+   },
+   {
+    "w": "maniac",
+    "n": 14
+   },
+   {
+    "w": "lotta",
+    "n": 14
+   }
+  ]
+ },
+ "arc": {
+  "points": [
+   -0.435,
+   -0.614,
+   -0.657,
+   -0.747,
+   -0.855,
+   -1.276,
+   -1.466,
+   -1.524,
+   -1.598,
+   -1.666,
+   -1.7,
+   -1.842,
+   -1.923,
+   -1.966,
+   -1.876,
+   -1.756,
+   -1.673,
+   -1.476,
+   -1.184,
+   -0.837,
+   -0.391,
+   0.06,
+   0.493,
+   0.942,
+   1.359,
+   1.717,
+   1.896,
+   1.959,
+   1.899,
+   1.782,
+   1.644,
+   1.587,
+   1.41,
+   1.046,
+   0.607,
+   0.332,
+   0.148,
+   0.073,
+   -0.039,
+   -0.111,
+   -0.219,
+   -0.226,
+   0.032,
+   0.422,
+   0.665,
+   0.864,
+   1.074,
+   1.266,
+   1.293,
+   1.321,
+   1.297,
+   1.066,
+   0.83,
+   0.723,
+   0.53,
+   0.261,
+   0.083,
+   0.162,
+   0.216,
+   0.225,
+   0.358,
+   0.41,
+   0.399,
+   0.462,
+   0.595,
+   0.682,
+   0.605,
+   0.478,
+   0.479,
+   0.505,
+   0.624,
+   0.663,
+   0.712,
+   0.634,
+   0.589,
+   0.579,
+   0.638,
+   0.538,
+   0.293,
+   -0.067,
+   -0.226,
+   -0.315,
+   -0.31,
+   -0.313,
+   -0.376,
+   -0.475,
+   -0.461,
+   -0.441,
+   -0.268,
+   -0.323,
+   -0.496,
+   -0.638,
+   -0.842,
+   -0.921,
+   -1.017,
+   -1.097,
+   -1.12,
+   -1.256,
+   -1.275,
+   -1.227
+  ],
+  "chapter_marks": [],
+  "method": "VADER word sentiment on each page's word counts (no text), 100 equal slices, smoothed, z-scored"
+ },
+ "cast": {
+  "nodes": [
+   {
+    "id": "Slothrop",
+    "mentions": 1119,
+    "first_chapter": 1,
+    "by_chapter": [
+     92,
+     37,
+     184,
+     195,
+     158,
+     78,
+     175,
+     121,
+     50,
+     29
+    ]
+   },
+   {
+    "id": "Roger",
+    "mentions": 208,
+    "first_chapter": 1,
+    "by_chapter": [
+     79,
+     39,
+     9,
+     5,
+     0,
+     0,
+     0,
+     0,
+     47,
+     29
+    ]
+   },
+   {
+    "id": "Tchitcherine",
+    "mentions": 189,
+    "first_chapter": 4,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     17,
+     86,
+     16,
+     17,
+     17,
+     5,
+     31
+    ]
+   },
+   {
+    "id": "Pointsman",
+    "mentions": 177,
+    "first_chapter": 1,
+    "by_chapter": [
+     42,
+     38,
+     29,
+     27,
+     0,
+     0,
+     5,
+     4,
+     30,
+     2
+    ]
+   },
+   {
+    "id": "Katje",
+    "mentions": 114,
+    "first_chapter": 2,
+    "by_chapter": [
+     0,
+     23,
+     43,
+     20,
+     1,
+     1,
+     5,
+     8,
+     12,
+     1
+    ]
+   },
+   {
+    "id": "Bodine",
+    "mentions": 96,
+    "first_chapter": 5,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     0,
+     15,
+     1,
+     1,
+     44,
+     7,
+     28
+    ]
+   },
+   {
+    "id": "Blicero",
+    "mentions": 93,
+    "first_chapter": 1,
+    "by_chapter": [
+     2,
+     21,
+     0,
+     2,
+     1,
+     0,
+     13,
+     2,
+     27,
+     25
+    ]
+   },
+   {
+    "id": "Springer",
+    "mentions": 92,
+    "first_chapter": 5,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     0,
+     2,
+     7,
+     70,
+     9,
+     2,
+     2
+    ]
+   },
+   {
+    "id": "Tantivy",
+    "mentions": 88,
+    "first_chapter": 1,
+    "by_chapter": [
+     26,
+     0,
+     50,
+     5,
+     0,
+     0,
+     0,
+     7,
+     0,
+     0
+    ]
+   },
+   {
+    "id": "Jessica",
+    "mentions": 85,
+    "first_chapter": 1,
+    "by_chapter": [
+     34,
+     24,
+     6,
+     4,
+     0,
+     0,
+     0,
+     0,
+     10,
+     7
+    ]
+   },
+   {
+    "id": "Mexico",
+    "mentions": 84,
+    "first_chapter": 1,
+    "by_chapter": [
+     38,
+     18,
+     4,
+     12,
+     0,
+     0,
+     1,
+     0,
+     7,
+     4
+    ]
+   },
+   {
+    "id": "Weissmann",
+    "mentions": 84,
+    "first_chapter": 3,
+    "by_chapter": [
+     0,
+     0,
+     1,
+     0,
+     10,
+     54,
+     1,
+     2,
+     8,
+     8
+    ]
+   }
+  ],
+  "edges": [
+   {
+    "a": "Jessica",
+    "b": "Roger",
+    "w": 50
+   },
+   {
+    "a": "Katje",
+    "b": "Slothrop",
+    "w": 38
+   },
+   {
+    "a": "Mexico",
+    "b": "Roger",
+    "w": 34
+   },
+   {
+    "a": "Slothrop",
+    "b": "Springer",
+    "w": 34
+   },
+   {
+    "a": "Slothrop",
+    "b": "Tantivy",
+    "w": 33
+   },
+   {
+    "a": "Pointsman",
+    "b": "Roger",
+    "w": 33
+   },
+   {
+    "a": "Slothrop",
+    "b": "Tchitcherine",
+    "w": 32
+   },
+   {
+    "a": "Mexico",
+    "b": "Pointsman",
+    "w": 26
+   },
+   {
+    "a": "Pointsman",
+    "b": "Slothrop",
+    "w": 26
+   },
+   {
+    "a": "Jessica",
+    "b": "Mexico",
+    "w": 20
+   },
+   {
+    "a": "Jessica",
+    "b": "Pointsman",
+    "w": 20
+   },
+   {
+    "a": "Bodine",
+    "b": "Slothrop",
+    "w": 19
+   },
+   {
+    "a": "Mexico",
+    "b": "Slothrop",
+    "w": 14
+   },
+   {
+    "a": "Roger",
+    "b": "Slothrop",
+    "w": 14
+   },
+   {
+    "a": "Blicero",
+    "b": "Katje",
+    "w": 12
+   },
+   {
+    "a": "Katje",
+    "b": "Pointsman",
+    "w": 10
+   },
+   {
+    "a": "Jessica",
+    "b": "Slothrop",
+    "w": 9
+   },
+   {
+    "a": "Springer",
+    "b": "Tchitcherine",
+    "w": 9
+   },
+   {
+    "a": "Bodine",
+    "b": "Roger",
+    "w": 9
+   },
+   {
+    "a": "Katje",
+    "b": "Tantivy",
+    "w": 7
+   },
+   {
+    "a": "Blicero",
+    "b": "Slothrop",
+    "w": 6
+   },
+   {
+    "a": "Bodine",
+    "b": "Springer",
+    "w": 6
+   },
+   {
+    "a": "Slothrop",
+    "b": "Weissmann",
+    "w": 6
+   },
+   {
+    "a": "Jessica",
+    "b": "Katje",
+    "w": 5
+   },
+   {
+    "a": "Katje",
+    "b": "Mexico",
+    "w": 4
+   },
+   {
+    "a": "Katje",
+    "b": "Roger",
+    "w": 4
+   },
+   {
+    "a": "Blicero",
+    "b": "Weissmann",
+    "w": 4
+   },
+   {
+    "a": "Tchitcherine",
+    "b": "Weissmann",
+    "w": 4
+   },
+   {
+    "a": "Bodine",
+    "b": "Jessica",
+    "w": 3
+   }
+  ],
+  "slices": 10,
+  "method": "The most-named proper nouns in HathiTrust's per-page word counts (can include places). Two are linked when named on the same page 3+ times. Columns are tenths of the book."
+ }
+}

@@ -1,0 +1,856 @@
+{
+ "slug": "gormenghast",
+ "source": {
+  "name": "HathiTrust",
+  "id": "uva.x000003047",
+  "title": "Gormenghast,",
+  "url": "https://babel.hathitrust.org/cgi/pt?id=uva.x000003047",
+  "edition": "1968"
+ },
+ "method": "word-counts",
+ "auto": true,
+ "role": "page",
+ "label": null,
+ "words": 192474,
+ "sentences": 11891,
+ "pages": 578,
+ "hours_silent": 12.8,
+ "hours_aloud": 21.4,
+ "difficulty": {
+  "fk_grade": 6.5,
+  "words_per_sentence": 16.2,
+  "median_sentence": null,
+  "long_sentence_share": null,
+  "syllables_per_word": 1.34
+ },
+ "dialogue_share": null,
+ "generated": "2026-12-10",
+ "vocabulary": {
+  "unique_words": 12346,
+  "ttr_1000": 0.42,
+  "rare_share": 0.0418,
+  "distinctive": [
+   {
+    "w": "mortarboard",
+    "n": 10
+   },
+   {
+    "w": "moldering",
+    "n": 9
+   },
+   {
+    "w": "smoldered",
+    "n": 9
+   },
+   {
+    "w": "banisters",
+    "n": 15
+   },
+   {
+    "w": "swiveled",
+    "n": 9
+   },
+   {
+    "w": "brooded",
+    "n": 10
+   },
+   {
+    "w": "sunbeams",
+    "n": 12
+   },
+   {
+    "w": "quadrangle",
+    "n": 54
+   },
+   {
+    "w": "protruded",
+    "n": 10
+   },
+   {
+    "w": "lintel",
+    "n": 15
+   },
+   {
+    "w": "swathed",
+    "n": 11
+   },
+   {
+    "w": "schoolroom",
+    "n": 13
+   },
+   {
+    "w": "peered",
+    "n": 29
+   },
+   {
+    "w": "trembled",
+    "n": 22
+   },
+   {
+    "w": "boughs",
+    "n": 14
+   },
+   {
+    "w": "slanting",
+    "n": 10
+   },
+   {
+    "w": "yawned",
+    "n": 12
+   },
+   {
+    "w": "freckled",
+    "n": 12
+   },
+   {
+    "w": "inky",
+    "n": 20
+   },
+   {
+    "w": "clasped",
+    "n": 19
+   },
+   {
+    "w": "merest",
+    "n": 8
+   },
+   {
+    "w": "leaped",
+    "n": 29
+   },
+   {
+    "w": "cloisters",
+    "n": 14
+   },
+   {
+    "w": "clasping",
+    "n": 8
+   }
+  ],
+  "words_to_know": [
+   {
+    "w": "quadrangle",
+    "n": 54
+   },
+   {
+    "w": "shone",
+    "n": 52
+   },
+   {
+    "w": "motionless",
+    "n": 37
+   },
+   {
+    "w": "ferns",
+    "n": 32
+   },
+   {
+    "w": "crutch",
+    "n": 32
+   },
+   {
+    "w": "carvings",
+    "n": 32
+   },
+   {
+    "w": "peered",
+    "n": 29
+   },
+   {
+    "w": "leaped",
+    "n": 29
+   },
+   {
+    "w": "ragged",
+    "n": 24
+   },
+   {
+    "w": "trembled",
+    "n": 22
+   },
+   {
+    "w": "gowns",
+    "n": 22
+   },
+   {
+    "w": "gazed",
+    "n": 21
+   },
+   {
+    "w": "marbles",
+    "n": 20
+   },
+   {
+    "w": "gripped",
+    "n": 20
+   },
+   {
+    "w": "glanced",
+    "n": 20
+   },
+   {
+    "w": "gaunt",
+    "n": 20
+   },
+   {
+    "w": "muttered",
+    "n": 19
+   },
+   {
+    "w": "ghastly",
+    "n": 19
+   },
+   {
+    "w": "clasped",
+    "n": 19
+   },
+   {
+    "w": "stillness",
+    "n": 18
+   },
+   {
+    "w": "leaping",
+    "n": 18
+   },
+   {
+    "w": "darkened",
+    "n": 18
+   },
+   {
+    "w": "peering",
+    "n": 17
+   },
+   {
+    "w": "crouched",
+    "n": 16
+   },
+   {
+    "w": "clenched",
+    "n": 16
+   },
+   {
+    "w": "bosom",
+    "n": 16
+   },
+   {
+    "w": "shrill",
+    "n": 15
+   },
+   {
+    "w": "longed",
+    "n": 15
+   },
+   {
+    "w": "lintel",
+    "n": 15
+   },
+   {
+    "w": "wrinkled",
+    "n": 14
+   }
+  ]
+ },
+ "arc": {
+  "points": [
+   0.562,
+   0.605,
+   0.634,
+   0.611,
+   0.579,
+   0.574,
+   0.441,
+   0.318,
+   0.305,
+   0.288,
+   0.27,
+   0.256,
+   0.253,
+   0.296,
+   0.437,
+   0.699,
+   0.894,
+   0.943,
+   0.983,
+   1.006,
+   1.073,
+   1.245,
+   1.365,
+   1.337,
+   1.188,
+   1.057,
+   1.005,
+   0.972,
+   0.909,
+   0.764,
+   0.556,
+   0.382,
+   0.32,
+   0.382,
+   0.519,
+   0.685,
+   0.843,
+   1.06,
+   1.346,
+   1.612,
+   1.869,
+   2.064,
+   2.097,
+   1.998,
+   1.789,
+   1.504,
+   1.128,
+   0.659,
+   0.139,
+   -0.446,
+   -1.001,
+   -1.398,
+   -1.641,
+   -1.72,
+   -1.656,
+   -1.495,
+   -1.259,
+   -0.937,
+   -0.543,
+   -0.141,
+   0.189,
+   0.391,
+   0.425,
+   0.337,
+   0.168,
+   -0.051,
+   -0.315,
+   -0.586,
+   -0.86,
+   -1.087,
+   -1.247,
+   -1.309,
+   -1.294,
+   -1.244,
+   -1.166,
+   -1.059,
+   -0.932,
+   -0.828,
+   -0.823,
+   -0.805,
+   -0.783,
+   -0.848,
+   -0.906,
+   -0.944,
+   -0.998,
+   -1.095,
+   -1.157,
+   -1.148,
+   -1.175,
+   -1.249,
+   -1.219,
+   -1.136,
+   -1.051,
+   -0.965,
+   -0.853,
+   -0.751,
+   -0.704,
+   -0.629,
+   -0.493,
+   -0.385
+  ],
+  "chapter_marks": [],
+  "method": "VADER word sentiment on each page's word counts (no text), 100 equal slices, smoothed, z-scored"
+ },
+ "cast": {
+  "nodes": [
+   {
+    "id": "Titus",
+    "mentions": 566,
+    "first_chapter": 1,
+    "by_chapter": [
+     38,
+     42,
+     94,
+     46,
+     0,
+     41,
+     90,
+     78,
+     81,
+     56
+    ]
+   },
+   {
+    "id": "Steerpike",
+    "mentions": 347,
+    "first_chapter": 1,
+    "by_chapter": [
+     34,
+     1,
+     1,
+     33,
+     17,
+     57,
+     48,
+     70,
+     22,
+     64
+    ]
+   },
+   {
+    "id": "Bellgrove",
+    "mentions": 263,
+    "first_chapter": 1,
+    "by_chapter": [
+     11,
+     41,
+     53,
+     26,
+     90,
+     15,
+     9,
+     11,
+     7,
+     0
+    ]
+   },
+   {
+    "id": "Irma",
+    "mentions": 245,
+    "first_chapter": 1,
+    "by_chapter": [
+     19,
+     33,
+     3,
+     45,
+     100,
+     13,
+     8,
+     19,
+     4,
+     1
+    ]
+   },
+   {
+    "id": "Fuchsia",
+    "mentions": 237,
+    "first_chapter": 1,
+    "by_chapter": [
+     29,
+     6,
+     11,
+     37,
+     0,
+     22,
+     83,
+     8,
+     32,
+     9
+    ]
+   },
+   {
+    "id": "Gormenghast",
+    "mentions": 212,
+    "first_chapter": 1,
+    "by_chapter": [
+     23,
+     26,
+     16,
+     12,
+     8,
+     32,
+     21,
+     23,
+     26,
+     25
+    ]
+   },
+   {
+    "id": "Flay",
+    "mentions": 194,
+    "first_chapter": 1,
+    "by_chapter": [
+     6,
+     0,
+     36,
+     7,
+     0,
+     46,
+     19,
+     72,
+     6,
+     2
+    ]
+   },
+   {
+    "id": "Barquentine",
+    "mentions": 129,
+    "first_chapter": 1,
+    "by_chapter": [
+     9,
+     6,
+     10,
+     53,
+     0,
+     42,
+     5,
+     1,
+     1,
+     2
+    ]
+   },
+   {
+    "id": "Countess",
+    "mentions": 128,
+    "first_chapter": 1,
+    "by_chapter": [
+     27,
+     0,
+     3,
+     18,
+     0,
+     4,
+     23,
+     7,
+     25,
+     21
+    ]
+   },
+   {
+    "id": "Prunesquallor",
+    "mentions": 84,
+    "first_chapter": 1,
+    "by_chapter": [
+     26,
+     6,
+     7,
+     12,
+     11,
+     7,
+     4,
+     9,
+     2,
+     0
+    ]
+   },
+   {
+    "id": "Alfred",
+    "mentions": 77,
+    "first_chapter": 1,
+    "by_chapter": [
+     9,
+     28,
+     0,
+     26,
+     5,
+     8,
+     1,
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "id": "Earl",
+    "mentions": 68,
+    "first_chapter": 1,
+    "by_chapter": [
+     9,
+     7,
+     6,
+     6,
+     0,
+     7,
+     11,
+     7,
+     7,
+     8
+    ]
+   }
+  ],
+  "edges": [
+   {
+    "a": "Gormenghast",
+    "b": "Titus",
+    "w": 84
+   },
+   {
+    "a": "Steerpike",
+    "b": "Titus",
+    "w": 81
+   },
+   {
+    "a": "Fuchsia",
+    "b": "Titus",
+    "w": 62
+   },
+   {
+    "a": "Flay",
+    "b": "Titus",
+    "w": 57
+   },
+   {
+    "a": "Bellgrove",
+    "b": "Irma",
+    "w": 55
+   },
+   {
+    "a": "Gormenghast",
+    "b": "Steerpike",
+    "w": 50
+   },
+   {
+    "a": "Countess",
+    "b": "Titus",
+    "w": 43
+   },
+   {
+    "a": "Fuchsia",
+    "b": "Steerpike",
+    "w": 42
+   },
+   {
+    "a": "Earl",
+    "b": "Titus",
+    "w": 41
+   },
+   {
+    "a": "Flay",
+    "b": "Steerpike",
+    "w": 39
+   },
+   {
+    "a": "Countess",
+    "b": "Steerpike",
+    "w": 37
+   },
+   {
+    "a": "Irma",
+    "b": "Prunesquallor",
+    "w": 35
+   },
+   {
+    "a": "Barquentine",
+    "b": "Steerpike",
+    "w": 33
+   },
+   {
+    "a": "Fuchsia",
+    "b": "Gormenghast",
+    "w": 30
+   },
+   {
+    "a": "Earl",
+    "b": "Gormenghast",
+    "w": 29
+   },
+   {
+    "a": "Earl",
+    "b": "Steerpike",
+    "w": 28
+   },
+   {
+    "a": "Countess",
+    "b": "Gormenghast",
+    "w": 27
+   },
+   {
+    "a": "Bellgrove",
+    "b": "Titus",
+    "w": 27
+   },
+   {
+    "a": "Barquentine",
+    "b": "Titus",
+    "w": 25
+   },
+   {
+    "a": "Alfred",
+    "b": "Irma",
+    "w": 25
+   },
+   {
+    "a": "Flay",
+    "b": "Gormenghast",
+    "w": 24
+   },
+   {
+    "a": "Countess",
+    "b": "Fuchsia",
+    "w": 24
+   },
+   {
+    "a": "Flay",
+    "b": "Fuchsia",
+    "w": 22
+   },
+   {
+    "a": "Barquentine",
+    "b": "Fuchsia",
+    "w": 19
+   },
+   {
+    "a": "Barquentine",
+    "b": "Gormenghast",
+    "w": 18
+   },
+   {
+    "a": "Bellgrove",
+    "b": "Gormenghast",
+    "w": 18
+   },
+   {
+    "a": "Bellgrove",
+    "b": "Prunesquallor",
+    "w": 18
+   },
+   {
+    "a": "Gormenghast",
+    "b": "Irma",
+    "w": 16
+   },
+   {
+    "a": "Prunesquallor",
+    "b": "Titus",
+    "w": 16
+   },
+   {
+    "a": "Barquentine",
+    "b": "Countess",
+    "w": 15
+   },
+   {
+    "a": "Alfred",
+    "b": "Prunesquallor",
+    "w": 15
+   },
+   {
+    "a": "Countess",
+    "b": "Earl",
+    "w": 14
+   },
+   {
+    "a": "Earl",
+    "b": "Flay",
+    "w": 13
+   },
+   {
+    "a": "Earl",
+    "b": "Fuchsia",
+    "w": 13
+   },
+   {
+    "a": "Countess",
+    "b": "Prunesquallor",
+    "w": 13
+   },
+   {
+    "a": "Barquentine",
+    "b": "Earl",
+    "w": 11
+   },
+   {
+    "a": "Fuchsia",
+    "b": "Prunesquallor",
+    "w": 11
+   },
+   {
+    "a": "Irma",
+    "b": "Steerpike",
+    "w": 10
+   },
+   {
+    "a": "Prunesquallor",
+    "b": "Steerpike",
+    "w": 10
+   },
+   {
+    "a": "Bellgrove",
+    "b": "Steerpike",
+    "w": 9
+   },
+   {
+    "a": "Countess",
+    "b": "Flay",
+    "w": 9
+   },
+   {
+    "a": "Barquentine",
+    "b": "Bellgrove",
+    "w": 8
+   },
+   {
+    "a": "Irma",
+    "b": "Titus",
+    "w": 7
+   },
+   {
+    "a": "Barquentine",
+    "b": "Flay",
+    "w": 7
+   },
+   {
+    "a": "Bellgrove",
+    "b": "Earl",
+    "w": 7
+   },
+   {
+    "a": "Gormenghast",
+    "b": "Prunesquallor",
+    "w": 6
+   },
+   {
+    "a": "Fuchsia",
+    "b": "Irma",
+    "w": 6
+   },
+   {
+    "a": "Bellgrove",
+    "b": "Fuchsia",
+    "w": 5
+   },
+   {
+    "a": "Countess",
+    "b": "Irma",
+    "w": 4
+   },
+   {
+    "a": "Alfred",
+    "b": "Fuchsia",
+    "w": 4
+   },
+   {
+    "a": "Flay",
+    "b": "Prunesquallor",
+    "w": 4
+   },
+   {
+    "a": "Barquentine",
+    "b": "Irma",
+    "w": 3
+   },
+   {
+    "a": "Alfred",
+    "b": "Bellgrove",
+    "w": 3
+   },
+   {
+    "a": "Alfred",
+    "b": "Gormenghast",
+    "w": 3
+   },
+   {
+    "a": "Bellgrove",
+    "b": "Countess",
+    "w": 3
+   },
+   {
+    "a": "Barquentine",
+    "b": "Prunesquallor",
+    "w": 3
+   },
+   {
+    "a": "Bellgrove",
+    "b": "Flay",
+    "w": 3
+   }
+  ],
+  "slices": 10,
+  "method": "The most-named proper nouns in HathiTrust's per-page word counts (can include places). Two are linked when named on the same page 3+ times. Columns are tenths of the book."
+ }
+}

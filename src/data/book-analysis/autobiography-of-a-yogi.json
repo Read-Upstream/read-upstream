@@ -2,69 +2,77 @@
  "slug": "autobiography-of-a-yogi",
  "source": {
   "name": "HathiTrust",
-  "id": "pst.000029677412",
-  "title": "Autobiography of a yogi /",
-  "url": "https://babel.hathitrust.org/cgi/pt?id=pst.000029677412",
+  "id": "uc1.32106000156668",
+  "title": "Autobiography of a yogi.",
+  "url": "https://babel.hathitrust.org/cgi/pt?id=uc1.32106000156668",
   "edition": "1946"
  },
  "method": "word-counts",
  "auto": true,
  "role": "page",
  "label": null,
- "words": 172834,
- "sentences": 11248,
- "pages": 557,
- "hours_silent": 11.5,
- "hours_aloud": 19.2,
+ "words": 173809,
+ "sentences": 11329,
+ "pages": 561,
+ "hours_silent": 11.6,
+ "hours_aloud": 19.3,
  "difficulty": {
-  "fk_grade": 8.8,
-  "words_per_sentence": 15.4,
+  "fk_grade": 8.9,
+  "words_per_sentence": 15.3,
   "median_sentence": null,
   "long_sentence_share": null,
-  "syllables_per_word": 1.56
+  "syllables_per_word": 1.57
  },
  "dialogue_share": null,
  "generated": "2026-12-10",
  "vocabulary": {
-  "unique_words": 15276,
-  "ttr_1000": 0.498,
-  "rare_share": 0.0607,
+  "unique_words": 14913,
+  "ttr_1000": 0.497,
+  "rare_share": 0.0627,
   "distinctive": [
-   {
-    "w": "superconscious",
-    "n": 15
-   },
    {
     "w": "chelas",
     "n": 16
    },
    {
+    "w": "superconscious",
+    "n": 13
+   },
+   {
+    "w": "parama",
+    "n": 12
+   },
+   {
     "w": "renunciate",
-    "n": 10
+    "n": 8
    },
    {
     "w": "astrally",
     "n": 8
    },
    {
-    "w": "rishis",
-    "n": 32
+    "w": "illumined",
+    "n": 20
    },
    {
     "w": "swamis",
-    "n": 10
+    "n": 11
    },
    {
-    "w": "illumined",
-    "n": 16
+    "w": "rishis",
+    "n": 30
+   },
+   {
+    "w": "supernal",
+    "n": 8
    },
    {
     "w": "yogic",
-    "n": 38
+    "n": 42
    },
    {
     "w": "yogis",
-    "n": 36
+    "n": 40
    },
    {
     "w": "chela",
@@ -75,20 +83,24 @@
     "n": 10
    },
    {
-    "w": "sadhu",
-    "n": 25
+    "w": "samadhi",
+    "n": 45
    },
    {
-    "w": "astral",
-    "n": 201
+    "w": "sadhu",
+    "n": 27
    },
    {
     "w": "sadhus",
-    "n": 11
+    "n": 12
+   },
+   {
+    "w": "astral",
+    "n": 203
    },
    {
     "w": "hermitage",
-    "n": 117
+    "n": 118
    },
    {
     "w": "omnipresence",
@@ -99,93 +111,85 @@
     "n": 10
    },
    {
-    "w": "samadhi",
-    "n": 34
+    "w": "deathless",
+    "n": 21
    },
    {
-    "w": "deathless",
-    "n": 20
+    "w": "boardinghouse",
+    "n": 11
    },
    {
     "w": "entrained",
     "n": 13
    },
    {
-    "w": "vibratory",
-    "n": 25
-   },
-   {
-    "w": "millenniums",
-    "n": 9
-   },
-   {
     "w": "yogi",
-    "n": 157
-   },
-   {
-    "w": "boardinghouse",
-    "n": 10
+    "n": 166
    }
   ],
   "words_to_know": [
    {
     "w": "astral",
-    "n": 201
+    "n": 203
    },
    {
     "w": "hermitage",
-    "n": 117
+    "n": 118
    },
    {
     "w": "ashram",
-    "n": 74
+    "n": 83
    },
    {
     "w": "devotee",
-    "n": 53
-   },
-   {
-    "w": "yogic",
-    "n": 38
-   },
-   {
-    "w": "yogis",
-    "n": 36
+    "n": 55
    },
    {
     "w": "devotees",
-    "n": 35
+    "n": 46
    },
    {
     "w": "samadhi",
-    "n": 34
+    "n": 45
+   },
+   {
+    "w": "yogic",
+    "n": 42
+   },
+   {
+    "w": "yogis",
+    "n": 40
    },
    {
     "w": "gazed",
     "n": 29
    },
    {
-    "w": "scriptural",
-    "n": 26
-   },
-   {
-    "w": "vibratory",
-    "n": 25
-   },
-   {
     "w": "sadhu",
-    "n": 25
-   },
-   {
-    "w": "karmic",
-    "n": 23
-   },
-   {
-    "w": "humbly",
-    "n": 23
+    "n": 27
    },
    {
     "w": "omnipresent",
+    "n": 25
+   },
+   {
+    "w": "vibratory",
+    "n": 24
+   },
+   {
+    "w": "scriptural",
+    "n": 22
+   },
+   {
+    "w": "karmic",
+    "n": 22
+   },
+   {
+    "w": "humbly",
+    "n": 22
+   },
+   {
+    "w": "deathless",
     "n": 21
    },
    {
@@ -193,11 +197,7 @@
     "n": 20
    },
    {
-    "w": "inquired",
-    "n": 20
-   },
-   {
-    "w": "deathless",
+    "w": "monastic",
     "n": 20
    },
    {
@@ -205,11 +205,35 @@
     "n": 19
    },
    {
-    "w": "glanced",
+    "w": "uttered",
     "n": 19
    },
    {
+    "w": "nonviolence",
+    "n": 19
+   },
+   {
+    "w": "householder",
+    "n": 19
+   },
+   {
+    "w": "amulet",
+    "n": 19
+   },
+   {
+    "w": "resurrected",
+    "n": 18
+   },
+   {
     "w": "pundit",
+    "n": 18
+   },
+   {
+    "w": "inquired",
+    "n": 18
+   },
+   {
+    "w": "glanced",
     "n": 18
    },
    {
@@ -217,141 +241,117 @@
     "n": 18
    },
    {
-    "w": "amulet",
-    "n": 18
-   },
-   {
-    "w": "saintly",
-    "n": 17
-   },
-   {
-    "w": "resurrected",
-    "n": 17
-   },
-   {
     "w": "omnipresence",
     "n": 17
    },
    {
-    "w": "monastic",
-    "n": 17
-   },
-   {
     "w": "meditate",
-    "n": 17
-   },
-   {
-    "w": "materialized",
-    "n": 17
-   },
-   {
-    "w": "materialize",
     "n": 17
    }
   ]
  },
  "arc": {
   "points": [
-   -0.088,
-   -0.134,
-   -0.171,
-   -0.269,
-   -0.363,
-   -0.441,
-   -0.526,
-   -0.603,
-   -0.613,
-   -0.656,
-   -0.656,
-   -0.647,
-   -0.494,
-   -0.265,
-   -0.164,
-   -0.091,
-   -0.016,
-   -0.022,
-   -0.087,
-   -0.172,
-   -0.291,
-   -0.515,
-   -0.816,
-   -0.957,
-   -1.019,
-   -1.127,
-   -1.182,
-   -1.156,
-   -1.117,
-   -1.063,
-   -1.006,
+   0.17,
+   0.078,
+   0.021,
+   -0.09,
+   -0.22,
+   -0.371,
+   -0.496,
+   -0.615,
+   -0.645,
+   -0.691,
+   -0.712,
+   -0.724,
+   -0.617,
+   -0.398,
+   -0.299,
+   -0.261,
+   -0.178,
+   -0.169,
+   -0.214,
+   -0.226,
+   -0.316,
+   -0.486,
+   -0.738,
+   -0.873,
+   -0.9,
+   -1.007,
+   -1.085,
+   -1.095,
+   -1.11,
+   -1.055,
+   -1.004,
    -0.959,
-   -0.993,
-   -1.113,
-   -1.143,
-   -1.234,
-   -1.295,
-   -1.282,
-   -1.216,
-   -1.089,
-   -0.971,
-   -0.831,
-   -0.588,
-   -0.457,
-   -0.188,
-   -0.009,
-   0.022,
-   -0.042,
-   -0.207,
-   -0.307,
-   -0.449,
-   -0.672,
-   -0.757,
-   -0.919,
-   -0.999,
-   -0.93,
-   -0.729,
-   -0.438,
+   -0.962,
+   -1.071,
+   -1.102,
+   -1.174,
+   -1.204,
+   -1.184,
+   -1.133,
+   -1.021,
+   -0.893,
+   -0.761,
+   -0.525,
+   -0.364,
+   -0.092,
+   0.065,
+   0.111,
+   0.065,
    -0.078,
-   0.356,
-   0.746,
-   1.128,
-   1.469,
-   1.735,
-   1.909,
-   2.038,
-   2.185,
-   2.084,
-   1.863,
-   1.748,
-   1.53,
-   1.289,
+   -0.201,
+   -0.371,
+   -0.613,
+   -0.726,
+   -0.945,
+   -1.031,
+   -1.033,
+   -0.909,
+   -0.686,
+   -0.443,
+   -0.042,
+   0.35,
+   0.667,
+   1.071,
+   1.335,
+   1.539,
+   1.733,
+   1.895,
+   1.955,
+   1.838,
+   1.746,
+   1.659,
+   1.433,
+   1.282,
+   1.171,
+   0.852,
+   0.488,
+   0.222,
+   0.059,
+   -0.115,
+   -0.37,
+   -0.554,
+   -0.702,
+   -0.872,
+   -0.833,
+   -0.651,
+   -0.444,
+   -0.255,
+   -0.053,
+   0.315,
+   0.726,
    1.093,
-   0.898,
-   0.605,
-   0.181,
-   0.006,
-   -0.063,
-   -0.199,
-   -0.385,
-   -0.493,
-   -0.607,
-   -0.679,
-   -0.676,
-   -0.463,
-   -0.326,
-   -0.172,
-   0.075,
-   0.438,
-   0.794,
-   1.137,
-   1.411,
-   1.706,
-   1.806,
-   1.877,
-   1.811,
-   1.801,
-   1.753,
-   1.655,
-   1.533
+   1.435,
+   1.752,
+   1.901,
+   1.957,
+   1.973,
+   2.062,
+   2.054,
+   1.992,
+   1.903
   ],
   "chapter_marks": [],
   "method": "VADER word sentiment on each page's word counts (no text), 100 equal slices, smoothed, z-scored"
@@ -360,206 +360,206 @@
   "nodes": [
    {
     "id": "Sri",
-    "mentions": 330,
+    "mentions": 368,
     "first_chapter": 1,
     "by_chapter": [
-     12,
-     5,
-     80,
-     70,
-     32,
      16,
-     24,
-     37,
-     18,
-     36
-    ]
-   },
-   {
-    "id": "Yukteswar",
-    "mentions": 301,
-    "first_chapter": 1,
-    "by_chapter": [
-     12,
-     2,
-     83,
-     66,
-     30,
-     14,
-     23,
-     24,
-     17,
-     30
-    ]
-   },
-   {
-    "id": "India",
-    "mentions": 297,
-    "first_chapter": 1,
-    "by_chapter": [
+     5,
+     84,
+     74,
+     36,
+     16,
+     33,
      35,
-     28,
-     8,
-     12,
-     21,
-     13,
-     24,
-     54,
-     27,
-     75
+     26,
+     43
     ]
    },
    {
     "id": "Mahasaya",
-    "mentions": 294,
+    "mentions": 329,
     "first_chapter": 1,
     "by_chapter": [
-     48,
-     30,
-     21,
+     56,
+     28,
+     25,
      0,
+     5,
+     58,
+     98,
+     8,
      4,
-     61,
-     83,
-     10,
-     3,
-     34
+     47
+    ]
+   },
+   {
+    "id": "Yukteswar",
+    "mentions": 324,
+    "first_chapter": 1,
+    "by_chapter": [
+     15,
+     2,
+     84,
+     71,
+     29,
+     15,
+     24,
+     25,
+     20,
+     39
+    ]
+   },
+   {
+    "id": "India",
+    "mentions": 319,
+    "first_chapter": 1,
+    "by_chapter": [
+     34,
+     29,
+     11,
+     15,
+     24,
+     15,
+     24,
+     56,
+     34,
+     77
     ]
    },
    {
     "id": "Lahiri",
-    "mentions": 286,
+    "mentions": 318,
     "first_chapter": 1,
     "by_chapter": [
-     44,
-     2,
-     21,
+     53,
+     1,
+     24,
      0,
+     6,
+     65,
+     111,
+     9,
      4,
-     69,
-     99,
-     12,
-     3,
-     32
+     45
     ]
    },
    {
     "id": "Babaji",
-    "mentions": 149,
+    "mentions": 175,
     "first_chapter": 1,
     "by_chapter": [
-     4,
+     5,
      0,
      2,
      0,
-     3,
-     25,
-     87,
      6,
+     12,
+     113,
+     7,
      3,
-     19
+     27
     ]
    },
    {
     "id": "Kriya",
-    "mentions": 137,
+    "mentions": 153,
     "first_chapter": 1,
     "by_chapter": [
-     8,
-     0,
      9,
-     4,
-     39,
+     1,
+     9,
+     5,
+     42,
      10,
      38,
      3,
-     3,
-     23
+     5,
+     31
     ]
    },
    {
     "id": "Calcutta",
-    "mentions": 127,
+    "mentions": 122,
     "first_chapter": 1,
     "by_chapter": [
+     16,
+     14,
+     7,
+     20,
+     15,
+     10,
+     4,
      19,
-     13,
      8,
+     9
+    ]
+   },
+   {
+    "id": "Yogananda",
+    "mentions": 111,
+    "first_chapter": 1,
+    "by_chapter": [
+     33,
+     2,
+     1,
+     3,
+     9,
+     6,
+     7,
      20,
      16,
-     10,
-     5,
-     21,
-     5,
-     10
+     14
     ]
    },
    {
     "id": "Benares",
-    "mentions": 95,
+    "mentions": 102,
     "first_chapter": 1,
     "by_chapter": [
-     16,
-     11,
-     7,
+     18,
+     10,
+     8,
      2,
      0,
-     20,
-     23,
-     3,
-     0,
-     13
+     21,
+     24,
+     2,
+     1,
+     16
     ]
    },
    {
     "id": "Gandhi",
-    "mentions": 90,
+    "mentions": 97,
     "first_chapter": 1,
     "by_chapter": [
      4,
      1,
      0,
      0,
-     0,
-     2,
      1,
-     4,
-     65,
-     13
+     2,
+     0,
+     3,
+     68,
+     18
     ]
    },
    {
     "id": "Serampore",
-    "mentions": 79,
+    "mentions": 87,
     "first_chapter": 1,
     "by_chapter": [
-     3,
      4,
-     11,
+     4,
+     12,
      23,
-     10,
-     1,
-     3,
      9,
-     3,
-     12
-    ]
-   },
-   {
-    "id": "Ranchi",
-    "mentions": 77,
-    "first_chapter": 1,
-    "by_chapter": [
-     2,
-     0,
      1,
-     0,
-     8,
-     15,
-     6,
-     20,
-     7,
-     18
+     4,
+     10,
+     4,
+     16
     ]
    }
   ],
@@ -567,122 +567,167 @@
    {
     "a": "Sri",
     "b": "Yukteswar",
-    "w": 168
+    "w": 179
    },
    {
     "a": "Lahiri",
     "b": "Mahasaya",
-    "w": 122
+    "w": 127
    },
    {
     "a": "India",
     "b": "Sri",
-    "w": 55
+    "w": 67
+   },
+   {
+    "a": "India",
+    "b": "Yukteswar",
+    "w": 60
    },
    {
     "a": "Mahasaya",
+    "b": "Sri",
+    "w": 58
+   },
+   {
+    "a": "Lahiri",
+    "b": "Sri",
+    "w": 56
+   },
+   {
+    "a": "India",
+    "b": "Mahasaya",
+    "w": 52
+   },
+   {
+    "a": "Serampore",
+    "b": "Yukteswar",
+    "w": 52
+   },
+   {
+    "a": "Serampore",
     "b": "Sri",
     "w": 52
    },
    {
-    "a": "India",
+    "a": "Mahasaya",
     "b": "Yukteswar",
-    "w": 49
+    "w": 51
    },
    {
     "a": "Lahiri",
-    "b": "Sri",
-    "w": 49
-   },
-   {
-    "a": "Serampore",
     "b": "Yukteswar",
-    "w": 47
+    "w": 51
    },
    {
-    "a": "Serampore",
-    "b": "Sri",
-    "w": 47
-   },
-   {
-    "a": "Mahasaya",
-    "b": "Yukteswar",
-    "w": 46
+    "a": "India",
+    "b": "Lahiri",
+    "w": 50
    },
    {
     "a": "Babaji",
     "b": "Lahiri",
+    "w": 50
+   },
+   {
+    "a": "Benares",
+    "b": "Lahiri",
     "w": 46
    },
    {
-    "a": "Lahiri",
-    "b": "Yukteswar",
+    "a": "Babaji",
+    "b": "Mahasaya",
     "w": 45
    },
    {
     "a": "Benares",
     "b": "Mahasaya",
-    "w": 43
-   },
-   {
-    "a": "Benares",
-    "b": "Lahiri",
-    "w": 43
-   },
-   {
-    "a": "Babaji",
-    "b": "Mahasaya",
-    "w": 41
+    "w": 45
    },
    {
     "a": "Calcutta",
     "b": "Sri",
-    "w": 41
-   },
-   {
-    "a": "India",
-    "b": "Mahasaya",
-    "w": 39
+    "w": 43
    },
    {
     "a": "Kriya",
     "b": "Lahiri",
-    "w": 39
+    "w": 41
    },
    {
     "a": "Calcutta",
     "b": "Yukteswar",
-    "w": 39
-   },
-   {
-    "a": "India",
-    "b": "Lahiri",
-    "w": 37
+    "w": 41
    },
    {
     "a": "Kriya",
     "b": "Mahasaya",
-    "w": 37
+    "w": 39
    },
    {
     "a": "Calcutta",
     "b": "India",
-    "w": 37
+    "w": 38
    },
    {
     "a": "Gandhi",
     "b": "India",
-    "w": 29
+    "w": 33
+   },
+   {
+    "a": "India",
+    "b": "Kriya",
+    "w": 32
    },
    {
     "a": "Babaji",
+    "b": "Yukteswar",
+    "w": 32
+   },
+   {
+    "a": "Babaji",
+    "b": "Sri",
+    "w": 32
+   },
+   {
+    "a": "India",
+    "b": "Yogananda",
+    "w": 31
+   },
+   {
+    "a": "Babaji",
+    "b": "India",
+    "w": 30
+   },
+   {
+    "a": "Sri",
+    "b": "Yogananda",
+    "w": 30
+   },
+   {
+    "a": "Yogananda",
+    "b": "Yukteswar",
+    "w": 29
+   },
+   {
+    "a": "Kriya",
+    "b": "Sri",
+    "w": 29
+   },
+   {
+    "a": "Benares",
+    "b": "India",
+    "w": 28
+   },
+   {
+    "a": "Kriya",
     "b": "Yukteswar",
     "w": 27
    },
    {
     "a": "Babaji",
-    "b": "Sri",
-    "w": 27
+    "b": "Kriya",
+    "w": 26
    },
    {
     "a": "Calcutta",
@@ -690,59 +735,29 @@
     "w": 26
    },
    {
-    "a": "Babaji",
-    "b": "India",
-    "w": 25
+    "a": "Benares",
+    "b": "Sri",
+    "w": 26
    },
    {
     "a": "India",
-    "b": "Kriya",
+    "b": "Serampore",
     "w": 25
    },
    {
-    "a": "Kriya",
-    "b": "Sri",
+    "a": "Benares",
+    "b": "Yukteswar",
     "w": 23
    },
    {
     "a": "Calcutta",
     "b": "Mahasaya",
-    "w": 23
-   },
-   {
-    "a": "India",
-    "b": "Ranchi",
-    "w": 23
-   },
-   {
-    "a": "Kriya",
-    "b": "Yukteswar",
-    "w": 22
-   },
-   {
-    "a": "Benares",
-    "b": "Sri",
     "w": 22
    },
    {
     "a": "Calcutta",
     "b": "Lahiri",
-    "w": 22
-   },
-   {
-    "a": "India",
-    "b": "Serampore",
     "w": 21
-   },
-   {
-    "a": "Babaji",
-    "b": "Kriya",
-    "w": 20
-   },
-   {
-    "a": "Benares",
-    "b": "Yukteswar",
-    "w": 20
    },
    {
     "a": "Benares",
@@ -750,99 +765,79 @@
     "w": 20
    },
    {
-    "a": "Ranchi",
-    "b": "Sri",
+    "a": "Mahasaya",
+    "b": "Serampore",
     "w": 19
    },
    {
-    "a": "Benares",
-    "b": "India",
-    "w": 18
-   },
-   {
-    "a": "Lahiri",
-    "b": "Ranchi",
-    "w": 18
-   },
-   {
-    "a": "Ranchi",
-    "b": "Yukteswar",
-    "w": 17
-   },
-   {
-    "a": "Calcutta",
-    "b": "Ranchi",
-    "w": 17
-   },
-   {
-    "a": "Mahasaya",
-    "b": "Serampore",
-    "w": 17
-   },
-   {
-    "a": "Mahasaya",
-    "b": "Ranchi",
-    "w": 17
-   },
-   {
     "a": "Lahiri",
     "b": "Serampore",
-    "w": 17
-   },
-   {
-    "a": "Ranchi",
-    "b": "Serampore",
-    "w": 15
+    "w": 19
    },
    {
     "a": "Babaji",
     "b": "Benares",
+    "w": 18
+   },
+   {
+    "a": "Lahiri",
+    "b": "Yogananda",
     "w": 15
    },
    {
-    "a": "Gandhi",
-    "b": "Mahasaya",
-    "w": 11
+    "a": "Benares",
+    "b": "Kriya",
+    "w": 15
+   },
+   {
+    "a": "Mahasaya",
+    "b": "Yogananda",
+    "w": 14
    },
    {
     "a": "Gandhi",
     "b": "Sri",
-    "w": 11
-   },
-   {
-    "a": "Calcutta",
-    "b": "Gandhi",
-    "w": 11
-   },
-   {
-    "a": "Benares",
-    "b": "Serampore",
-    "w": 11
-   },
-   {
-    "a": "Benares",
-    "b": "Kriya",
-    "w": 11
+    "w": 14
    },
    {
     "a": "Gandhi",
-    "b": "Yukteswar",
-    "w": 10
+    "b": "Mahasaya",
+    "w": 13
    },
    {
     "a": "Gandhi",
     "b": "Lahiri",
-    "w": 10
+    "w": 13
    },
    {
     "a": "Gandhi",
-    "b": "Ranchi",
-    "w": 10
+    "b": "Yukteswar",
+    "w": 13
+   },
+   {
+    "a": "Babaji",
+    "b": "Yogananda",
+    "w": 12
    },
    {
     "a": "Calcutta",
-    "b": "Kriya",
-    "w": 9
+    "b": "Yogananda",
+    "w": 12
+   },
+   {
+    "a": "Benares",
+    "b": "Serampore",
+    "w": 12
+   },
+   {
+    "a": "Kriya",
+    "b": "Serampore",
+    "w": 11
+   },
+   {
+    "a": "Kriya",
+    "b": "Yogananda",
+    "w": 10
    },
    {
     "a": "Babaji",
@@ -852,47 +847,52 @@
    {
     "a": "Babaji",
     "b": "Serampore",
-    "w": 8
+    "w": 9
    },
    {
-    "a": "Kriya",
-    "b": "Ranchi",
-    "w": 7
-   },
-   {
-    "a": "Kriya",
-    "b": "Serampore",
-    "w": 7
-   },
-   {
-    "a": "Benares",
-    "b": "Gandhi",
-    "w": 7
-   },
-   {
-    "a": "Babaji",
-    "b": "Ranchi",
-    "w": 7
-   },
-   {
-    "a": "Benares",
-    "b": "Ranchi",
-    "w": 7
-   },
-   {
-    "a": "Babaji",
-    "b": "Gandhi",
-    "w": 6
+    "a": "Serampore",
+    "b": "Yogananda",
+    "w": 9
    },
    {
     "a": "Gandhi",
     "b": "Serampore",
-    "w": 6
+    "w": 9
    },
    {
     "a": "Gandhi",
     "b": "Kriya",
-    "w": 5
+    "w": 9
+   },
+   {
+    "a": "Calcutta",
+    "b": "Kriya",
+    "w": 8
+   },
+   {
+    "a": "Babaji",
+    "b": "Gandhi",
+    "w": 8
+   },
+   {
+    "a": "Calcutta",
+    "b": "Gandhi",
+    "w": 8
+   },
+   {
+    "a": "Benares",
+    "b": "Gandhi",
+    "w": 7
+   },
+   {
+    "a": "Gandhi",
+    "b": "Yogananda",
+    "w": 6
+   },
+   {
+    "a": "Benares",
+    "b": "Yogananda",
+    "w": 3
    }
   ],
   "slices": 10,

@@ -2,45 +2,37 @@
  "slug": "the-castle",
  "source": {
   "name": "HathiTrust",
-  "id": "dul1.ark:/13960/t0103hg2p",
-  "title": "The castle /",
-  "url": "https://babel.hathitrust.org/cgi/pt?id=dul1.ark:/13960/t0103hg2p",
-  "edition": "1945"
+  "id": "inu.30000005026392",
+  "title": "The castle,",
+  "url": "https://babel.hathitrust.org/cgi/pt?id=inu.30000005026392",
+  "edition": "1941"
  },
  "method": "word-counts",
  "auto": true,
  "role": "page",
  "label": null,
- "words": 106522,
+ "words": 105461,
  "sentences": 4655,
- "pages": 364,
- "hours_silent": 7.1,
- "hours_aloud": 11.8,
+ "pages": 362,
+ "hours_silent": 7.0,
+ "hours_aloud": 11.7,
  "difficulty": {
   "fk_grade": 9.5,
-  "words_per_sentence": 22.9,
+  "words_per_sentence": 22.7,
   "median_sentence": null,
   "long_sentence_share": null,
-  "syllables_per_word": 1.37
+  "syllables_per_word": 1.38
  },
  "dialogue_share": null,
  "generated": "2026-12-10",
  "vocabulary": {
-  "unique_words": 7809,
-  "ttr_1000": 0.397,
-  "rare_share": 0.0352,
+  "unique_words": 7155,
+  "ttr_1000": 0.391,
+  "rare_share": 0.0311,
   "distinctive": [
    {
-    "w": "intendent",
-    "n": 9
-   },
-   {
-    "w": "lowed",
-    "n": 8
-   },
-   {
     "w": "landlady",
-    "n": 140
+    "n": 146
    },
    {
     "w": "taproom",
@@ -56,27 +48,19 @@
    },
    {
     "w": "coachman",
-    "n": 15
-   },
-   {
-    "w": "tion",
-    "n": 24
+    "n": 18
    },
    {
     "w": "assistants",
-    "n": 139
+    "n": 152
    },
    {
     "w": "sledge",
     "n": 34
    },
    {
-    "w": "plied",
-    "n": 8
-   },
-   {
-    "w": "comprehensible",
-    "n": 8
+    "w": "incomprehensible",
+    "n": 22
    },
    {
     "w": "janitor",
@@ -87,16 +71,8 @@
     "n": 10
    },
    {
-    "w": "incomprehensible",
-    "n": 15
-   },
-   {
-    "w": "ment",
-    "n": 12
-   },
-   {
     "w": "landlord",
-    "n": 64
+    "n": 69
    },
    {
     "w": "maids",
@@ -108,33 +84,61 @@
    },
    {
     "w": "reverence",
-    "n": 11
+    "n": 12
    },
    {
     "w": "nodded",
     "n": 16
    },
    {
+    "w": "gazing",
+    "n": 10
+   },
+   {
+    "w": "messenger",
+    "n": 53
+   },
+   {
+    "w": "peasants",
+    "n": 27
+   },
+   {
+    "w": "unimportant",
+    "n": 10
+   },
+   {
     "w": "nearer",
     "n": 14
    },
    {
-    "w": "messenger",
-    "n": 51
-   },
-   {
     "w": "scarcely",
     "n": 12
+   },
+   {
+    "w": "flung",
+    "n": 11
+   },
+   {
+    "w": "trembling",
+    "n": 9
+   },
+   {
+    "w": "wretched",
+    "n": 11
    }
   ],
   "words_to_know": [
    {
     "w": "landlady",
-    "n": 140
+    "n": 146
    },
    {
     "w": "sledge",
     "n": 34
+   },
+   {
+    "w": "incomprehensible",
+    "n": 22
    },
    {
     "w": "janitor",
@@ -145,12 +149,8 @@
     "n": 19
    },
    {
-    "w": "incomprehensible",
-    "n": 15
-   },
-   {
     "w": "coachman",
-    "n": 15
+    "n": 18
    },
    {
     "w": "maids",
@@ -158,11 +158,15 @@
    },
    {
     "w": "reverence",
-    "n": 11
+    "n": 12
    },
    {
     "w": "castellan",
     "n": 11
+   },
+   {
+    "w": "unimportant",
+    "n": 10
    },
    {
     "w": "reproach",
@@ -173,28 +177,16 @@
     "n": 10
    },
    {
-    "w": "unimportant",
-    "n": 9
+    "w": "gazing",
+    "n": 10
    },
    {
     "w": "trembling",
     "n": 9
    },
    {
-    "w": "gazing",
-    "n": 9
-   },
-   {
     "w": "bureaux",
     "n": 9
-   },
-   {
-    "w": "plied",
-    "n": 8
-   },
-   {
-    "w": "comprehensible",
-    "n": 8
    },
    {
     "w": "trifling",
@@ -221,15 +213,19 @@
     "n": 7
    },
    {
-    "w": "fiancee",
-    "n": 7
-   },
-   {
     "w": "bosom",
     "n": 7
    },
    {
-    "w": "tions",
+    "w": "weariness",
+    "n": 6
+   },
+   {
+    "w": "lanterns",
+    "n": 6
+   },
+   {
+    "w": "involuntarily",
     "n": 6
    },
    {
@@ -245,6 +241,10 @@
     "n": 6
    },
    {
+    "w": "disappointments",
+    "n": 6
+   },
+   {
     "w": "breathed",
     "n": 6
    }
@@ -252,106 +252,106 @@
  },
  "arc": {
   "points": [
-   1.417,
-   1.243,
-   1.0,
-   0.786,
-   0.606,
-   0.205,
-   -0.017,
-   -0.131,
-   -0.214,
-   -0.347,
-   -0.339,
-   -0.213,
-   -0.047,
-   0.165,
-   0.379,
-   0.517,
-   0.564,
-   0.498,
-   0.481,
-   0.427,
-   0.357,
-   0.256,
-   0.094,
-   -0.037,
-   -0.114,
-   -0.129,
+   1.369,
+   1.128,
+   0.849,
+   0.62,
+   0.432,
+   0.013,
+   -0.232,
+   -0.396,
+   -0.509,
+   -0.655,
+   -0.586,
+   -0.424,
+   -0.241,
    -0.011,
-   0.113,
-   0.205,
-   0.299,
-   0.398,
-   0.619,
-   0.882,
-   1.022,
-   1.147,
-   1.233,
-   1.346,
-   1.367,
-   1.385,
-   1.505,
-   1.446,
-   1.208,
-   1.036,
-   0.802,
-   0.497,
-   0.13,
-   -0.098,
-   -0.404,
-   -0.806,
-   -1.099,
-   -1.192,
-   -1.277,
-   -1.228,
-   -1.15,
-   -1.031,
-   -0.974,
-   -0.878,
-   -0.847,
-   -0.841,
-   -0.902,
-   -0.911,
-   -1.016,
-   -1.06,
-   -1.178,
-   -1.375,
+   0.221,
+   0.404,
+   0.519,
+   0.495,
+   0.522,
+   0.477,
+   0.438,
+   0.375,
+   0.254,
+   0.153,
+   0.059,
+   0.009,
+   0.138,
+   0.237,
+   0.301,
+   0.339,
+   0.412,
+   0.588,
+   0.792,
+   0.939,
+   1.089,
+   1.193,
+   1.331,
+   1.387,
+   1.485,
+   1.613,
+   1.571,
+   1.373,
+   1.213,
+   0.984,
+   0.663,
+   0.291,
+   0.048,
+   -0.302,
+   -0.711,
+   -1.006,
+   -1.115,
+   -1.224,
+   -1.236,
+   -1.204,
+   -1.137,
+   -1.122,
+   -1.039,
+   -1.004,
+   -0.995,
+   -1.049,
+   -1.057,
+   -1.104,
+   -1.1,
+   -1.156,
+   -1.297,
+   -1.352,
+   -1.321,
+   -1.307,
+   -1.278,
+   -1.321,
+   -1.387,
    -1.447,
-   -1.407,
-   -1.386,
-   -1.361,
-   -1.409,
-   -1.478,
-   -1.537,
-   -1.447,
-   -1.195,
-   -1.119,
-   -1.093,
-   -0.994,
-   -0.933,
-   -0.811,
-   -0.63,
-   -0.522,
-   -0.496,
-   -0.55,
-   -0.47,
-   -0.387,
-   -0.37,
-   -0.246,
-   -0.17,
-   -0.048,
-   0.124,
-   0.331,
-   0.63,
-   0.885,
-   1.187,
-   1.544,
-   1.838,
-   2.03,
-   2.198,
-   2.389,
-   2.583
+   -1.369,
+   -1.13,
+   -1.051,
+   -1.004,
+   -0.89,
+   -0.827,
+   -0.686,
+   -0.526,
+   -0.431,
+   -0.426,
+   -0.499,
+   -0.444,
+   -0.382,
+   -0.379,
+   -0.265,
+   -0.202,
+   -0.083,
+   0.077,
+   0.293,
+   0.604,
+   0.872,
+   1.175,
+   1.536,
+   1.833,
+   2.022,
+   2.194,
+   2.397,
+   2.593
   ],
   "chapter_marks": [],
   "method": "VADER word sentiment on each page's word counts (no text), 100 equal slices, smoothed, z-scored"
@@ -360,16 +360,16 @@
   "nodes": [
    {
     "id": "Frieda",
-    "mentions": 388,
+    "mentions": 389,
     "first_chapter": 2,
     "by_chapter": [
      0,
      77,
-     40,
+     39,
      57,
-     36,
-     55,
-     20,
+     38,
+     52,
+     23,
      38,
      25,
      40
@@ -382,11 +382,11 @@
     "by_chapter": [
      0,
      35,
-     35,
-     57,
+     34,
+     58,
      76,
-     46,
-     48,
+     40,
+     54,
      12,
      8,
      7
@@ -394,24 +394,24 @@
    },
    {
     "id": "Barnabas",
-    "mentions": 247,
-    "first_chapter": 1,
+    "mentions": 269,
+    "first_chapter": 2,
     "by_chapter": [
-     2,
-     58,
-     6,
      0,
-     32,
-     9,
-     85,
+     63,
+     7,
+     0,
+     33,
+     7,
+     99,
      12,
-     40,
-     3
+     44,
+     4
     ]
    },
    {
     "id": "Amalia",
-    "mentions": 140,
+    "mentions": 139,
     "first_chapter": 2,
     "by_chapter": [
      0,
@@ -420,7 +420,7 @@
      0,
      2,
      0,
-     43,
+     42,
      80,
      13,
      0
@@ -428,7 +428,7 @@
    },
    {
     "id": "Olga",
-    "mentions": 121,
+    "mentions": 120,
     "first_chapter": 2,
     "by_chapter": [
      0,
@@ -439,24 +439,24 @@
      1,
      49,
      21,
-     19,
+     18,
      2
     ]
    },
    {
     "id": "Surveyor",
-    "mentions": 96,
+    "mentions": 99,
     "first_chapter": 1,
     "by_chapter": [
      19,
-     8,
+     9,
      31,
-     8,
+     9,
      9,
      4,
      0,
      2,
-     8,
+     9,
      7
     ]
    },
@@ -470,8 +470,8 @@
      0,
      19,
      0,
-     64,
-     0,
+     63,
+     1,
      0,
      0,
      1
@@ -479,7 +479,7 @@
    },
    {
     "id": "Sortini",
-    "mentions": 59,
+    "mentions": 60,
     "first_chapter": 7,
     "by_chapter": [
      0,
@@ -488,7 +488,7 @@
      0,
      0,
      0,
-     5,
+     6,
      44,
      8,
      2
@@ -496,7 +496,7 @@
    },
    {
     "id": "Herrenhof",
-    "mentions": 51,
+    "mentions": 52,
     "first_chapter": 2,
     "by_chapter": [
      0,
@@ -507,16 +507,16 @@
      5,
      4,
      11,
-     18,
+     19,
      1
     ]
    },
    {
     "id": "Kafka",
-    "mentions": 43,
+    "mentions": 46,
     "first_chapter": 1,
     "by_chapter": [
-     14,
+     17,
      0,
      0,
      0,
@@ -530,7 +530,7 @@
    },
    {
     "id": "Jeremiah",
-    "mentions": 39,
+    "mentions": 40,
     "first_chapter": 1,
     "by_chapter": [
      4,
@@ -541,7 +541,7 @@
      0,
      0,
      0,
-     21,
+     22,
      14
     ]
    },
@@ -570,29 +570,29 @@
     "w": 52
    },
    {
-    "a": "Amalia",
-    "b": "Olga",
-    "w": 33
-   },
-   {
     "a": "Barnabas",
     "b": "Klamm",
-    "w": 30
+    "w": 31
    },
    {
     "a": "Amalia",
-    "b": "Barnabas",
-    "w": 29
-   },
-   {
-    "a": "Barnabas",
     "b": "Olga",
-    "w": 28
+    "w": 31
    },
    {
     "a": "Barnabas",
     "b": "Frieda",
-    "w": 28
+    "w": 31
+   },
+   {
+    "a": "Barnabas",
+    "b": "Olga",
+    "w": 29
+   },
+   {
+    "a": "Amalia",
+    "b": "Barnabas",
+    "w": 27
    },
    {
     "a": "Frieda",
@@ -602,7 +602,7 @@
    {
     "a": "Frieda",
     "b": "Surveyor",
-    "w": 21
+    "w": 22
    },
    {
     "a": "Klamm",
@@ -612,7 +612,7 @@
    {
     "a": "Amalia",
     "b": "Sortini",
-    "w": 17
+    "w": 16
    },
    {
     "a": "Frieda",
@@ -667,17 +667,17 @@
    {
     "a": "Olga",
     "b": "Sortini",
-    "w": 10
+    "w": 9
+   },
+   {
+    "a": "Barnabas",
+    "b": "Surveyor",
+    "w": 8
    },
    {
     "a": "Amalia",
     "b": "Klamm",
     "w": 8
-   },
-   {
-    "a": "Barnabas",
-    "b": "Surveyor",
-    "w": 7
    },
    {
     "a": "Hans",
@@ -715,6 +715,11 @@
     "w": 5
    },
    {
+    "a": "Barnabas",
+    "b": "Jeremiah",
+    "w": 5
+   },
+   {
     "a": "Amalia",
     "b": "Surveyor",
     "w": 4
@@ -742,11 +747,6 @@
    {
     "a": "Hans",
     "b": "Surveyor",
-    "w": 3
-   },
-   {
-    "a": "Barnabas",
-    "b": "Jeremiah",
     "w": 3
    }
   ],

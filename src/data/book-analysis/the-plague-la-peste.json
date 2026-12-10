@@ -1,0 +1,781 @@
+{
+ "slug": "the-plague-la-peste",
+ "source": {
+  "name": "HathiTrust",
+  "id": "mdp.39015008098132",
+  "title": "The plague /",
+  "url": "https://babel.hathitrust.org/cgi/pt?id=mdp.39015008098132",
+  "edition": "1948"
+ },
+ "method": "word-counts",
+ "auto": true,
+ "role": "page",
+ "label": null,
+ "words": 91769,
+ "sentences": 5544,
+ "pages": 281,
+ "hours_silent": 6.1,
+ "hours_aloud": 10.2,
+ "difficulty": {
+  "fk_grade": 7.3,
+  "words_per_sentence": 16.6,
+  "median_sentence": null,
+  "long_sentence_share": null,
+  "syllables_per_word": 1.39
+ },
+ "dialogue_share": null,
+ "generated": "2026-12-10",
+ "vocabulary": {
+  "unique_words": 8739,
+  "ttr_1000": 0.448,
+  "rare_share": 0.0379,
+  "distinctive": [
+   {
+    "w": "buboes",
+    "n": 12
+   },
+   {
+    "w": "pestilences",
+    "n": 10
+   },
+   {
+    "w": "townsfolk",
+    "n": 25
+   },
+   {
+    "w": "pneumonic",
+    "n": 8
+   },
+   {
+    "w": "gazed",
+    "n": 31
+   },
+   {
+    "w": "plague",
+    "n": 304
+   },
+   {
+    "w": "streetcars",
+    "n": 11
+   },
+   {
+    "w": "pestilence",
+    "n": 16
+   },
+   {
+    "w": "sentries",
+    "n": 14
+   },
+   {
+    "w": "ganglia",
+    "n": 10
+   },
+   {
+    "w": "murmured",
+    "n": 8
+   },
+   {
+    "w": "prophylactic",
+    "n": 8
+   },
+   {
+    "w": "anyhow",
+    "n": 57
+   },
+   {
+    "w": "gazing",
+    "n": 27
+   },
+   {
+    "w": "townspeople",
+    "n": 12
+   },
+   {
+    "w": "concierge",
+    "n": 16
+   },
+   {
+    "w": "epidemic",
+    "n": 74
+   },
+   {
+    "w": "sanitary",
+    "n": 25
+   },
+   {
+    "w": "hitherto",
+    "n": 14
+   },
+   {
+    "w": "groans",
+    "n": 8
+   },
+   {
+    "w": "exclaimed",
+    "n": 10
+   },
+   {
+    "w": "nightfall",
+    "n": 11
+   },
+   {
+    "w": "ambulances",
+    "n": 8
+   },
+   {
+    "w": "calamity",
+    "n": 11
+   }
+  ],
+  "words_to_know": [
+   {
+    "w": "gazed",
+    "n": 31
+   },
+   {
+    "w": "gazing",
+    "n": 27
+   },
+   {
+    "w": "townsfolk",
+    "n": 25
+   },
+   {
+    "w": "pestilence",
+    "n": 16
+   },
+   {
+    "w": "concierge",
+    "n": 16
+   },
+   {
+    "w": "sentries",
+    "n": 14
+   },
+   {
+    "w": "hitherto",
+    "n": 14
+   },
+   {
+    "w": "townspeople",
+    "n": 12
+   },
+   {
+    "w": "streetcars",
+    "n": 11
+   },
+   {
+    "w": "nightfall",
+    "n": 11
+   },
+   {
+    "w": "calamity",
+    "n": 11
+   },
+   {
+    "w": "ganglia",
+    "n": 10
+   },
+   {
+    "w": "exclaimed",
+    "n": 10
+   },
+   {
+    "w": "shutters",
+    "n": 8
+   },
+   {
+    "w": "prophylactic",
+    "n": 8
+   },
+   {
+    "w": "pneumonic",
+    "n": 8
+   },
+   {
+    "w": "murmured",
+    "n": 8
+   },
+   {
+    "w": "groans",
+    "n": 8
+   },
+   {
+    "w": "ambulances",
+    "n": 8
+   },
+   {
+    "w": "whistling",
+    "n": 7
+   },
+   {
+    "w": "shrill",
+    "n": 7
+   },
+   {
+    "w": "hesitated",
+    "n": 7
+   },
+   {
+    "w": "daybreak",
+    "n": 7
+   },
+   {
+    "w": "contagion",
+    "n": 7
+   },
+   {
+    "w": "burials",
+    "n": 7
+   },
+   {
+    "w": "weariness",
+    "n": 6
+   },
+   {
+    "w": "tranquil",
+    "n": 6
+   },
+   {
+    "w": "terraces",
+    "n": 6
+   },
+   {
+    "w": "strewn",
+    "n": 6
+   },
+   {
+    "w": "streetcar",
+    "n": 6
+   }
+  ]
+ },
+ "arc": {
+  "points": [
+   -0.83,
+   -0.913,
+   -0.902,
+   -1.04,
+   -1.215,
+   -1.296,
+   -1.304,
+   -1.247,
+   -1.211,
+   -1.102,
+   -0.9,
+   -0.796,
+   -0.487,
+   -0.064,
+   0.034,
+   0.014,
+   -0.0,
+   0.05,
+   0.041,
+   -0.031,
+   -0.109,
+   -0.212,
+   -0.307,
+   -0.119,
+   0.186,
+   0.539,
+   0.754,
+   0.938,
+   1.066,
+   1.326,
+   1.493,
+   1.564,
+   1.522,
+   1.325,
+   1.056,
+   0.924,
+   0.884,
+   0.967,
+   0.98,
+   1.088,
+   1.267,
+   1.453,
+   1.736,
+   1.937,
+   2.031,
+   1.895,
+   1.672,
+   1.38,
+   0.893,
+   0.318,
+   -0.253,
+   -0.814,
+   -1.25,
+   -1.681,
+   -1.863,
+   -1.978,
+   -1.944,
+   -1.65,
+   -1.25,
+   -0.912,
+   -0.742,
+   -0.602,
+   -0.31,
+   -0.129,
+   -0.03,
+   -0.134,
+   -0.409,
+   -0.789,
+   -1.03,
+   -0.991,
+   -0.887,
+   -0.944,
+   -1.054,
+   -1.158,
+   -1.118,
+   -0.971,
+   -0.689,
+   -0.489,
+   -0.435,
+   -0.512,
+   -0.594,
+   -0.475,
+   -0.228,
+   -0.045,
+   0.102,
+   0.149,
+   0.214,
+   0.352,
+   0.524,
+   0.799,
+   0.865,
+   0.85,
+   0.907,
+   0.917,
+   0.95,
+   0.957,
+   0.927,
+   0.916,
+   0.83,
+   0.86
+  ],
+  "chapter_marks": [],
+  "method": "VADER word sentiment on each page's word counts (no text), 100 equal slices, smoothed, z-scored"
+ },
+ "cast": {
+  "nodes": [
+   {
+    "id": "Rieux",
+    "mentions": 537,
+    "first_chapter": 1,
+    "by_chapter": [
+     50,
+     77,
+     38,
+     38,
+     61,
+     34,
+     71,
+     26,
+     58,
+     84
+    ]
+   },
+   {
+    "id": "Tarrou",
+    "mentions": 321,
+    "first_chapter": 1,
+    "by_chapter": [
+     15,
+     0,
+     4,
+     27,
+     60,
+     26,
+     56,
+     25,
+     51,
+     57
+    ]
+   },
+   {
+    "id": "Rambert",
+    "mentions": 205,
+    "first_chapter": 1,
+    "by_chapter": [
+     6,
+     0,
+     20,
+     15,
+     69,
+     28,
+     49,
+     8,
+     4,
+     6
+    ]
+   },
+   {
+    "id": "Cottard",
+    "mentions": 167,
+    "first_chapter": 1,
+    "by_chapter": [
+     10,
+     45,
+     6,
+     0,
+     31,
+     19,
+     21,
+     1,
+     19,
+     15
+    ]
+   },
+   {
+    "id": "Grand",
+    "mentions": 160,
+    "first_chapter": 1,
+    "by_chapter": [
+     15,
+     53,
+     12,
+     21,
+     15,
+     2,
+     6,
+     0,
+     24,
+     12
+    ]
+   },
+   {
+    "id": "Paneloux",
+    "mentions": 71,
+    "first_chapter": 1,
+    "by_chapter": [
+     3,
+     0,
+     4,
+     9,
+     6,
+     1,
+     19,
+     29,
+     0,
+     0
+    ]
+   },
+   {
+    "id": "Oran",
+    "mentions": 35,
+    "first_chapter": 1,
+    "by_chapter": [
+     11,
+     2,
+     9,
+     1,
+     5,
+     2,
+     3,
+     2,
+     0,
+     0
+    ]
+   },
+   {
+    "id": "Castel",
+    "mentions": 33,
+    "first_chapter": 2,
+    "by_chapter": [
+     0,
+     13,
+     2,
+     0,
+     2,
+     0,
+     13,
+     2,
+     1,
+     0
+    ]
+   },
+   {
+    "id": "Othon",
+    "mentions": 30,
+    "first_chapter": 1,
+    "by_chapter": [
+     3,
+     0,
+     1,
+     5,
+     2,
+     0,
+     9,
+     4,
+     6,
+     0
+    ]
+   },
+   {
+    "id": "Gonzales",
+    "mentions": 30,
+    "first_chapter": 5,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     0,
+     9,
+     7,
+     6,
+     8,
+     0,
+     0
+    ]
+   },
+   {
+    "id": "Mme",
+    "mentions": 29,
+    "first_chapter": 1,
+    "by_chapter": [
+     2,
+     0,
+     4,
+     3,
+     2,
+     0,
+     5,
+     0,
+     1,
+     12
+    ]
+   },
+   {
+    "id": "Richard",
+    "mentions": 23,
+    "first_chapter": 1,
+    "by_chapter": [
+     8,
+     13,
+     0,
+     0,
+     0,
+     0,
+     0,
+     2,
+     0,
+     0
+    ]
+   }
+  ],
+  "edges": [
+   {
+    "a": "Rieux",
+    "b": "Tarrou",
+    "w": 76
+   },
+   {
+    "a": "Rambert",
+    "b": "Rieux",
+    "w": 48
+   },
+   {
+    "a": "Grand",
+    "b": "Rieux",
+    "w": 45
+   },
+   {
+    "a": "Cottard",
+    "b": "Rieux",
+    "w": 33
+   },
+   {
+    "a": "Rambert",
+    "b": "Tarrou",
+    "w": 32
+   },
+   {
+    "a": "Cottard",
+    "b": "Tarrou",
+    "w": 26
+   },
+   {
+    "a": "Paneloux",
+    "b": "Rieux",
+    "w": 24
+   },
+   {
+    "a": "Cottard",
+    "b": "Grand",
+    "w": 22
+   },
+   {
+    "a": "Mme",
+    "b": "Rieux",
+    "w": 18
+   },
+   {
+    "a": "Castel",
+    "b": "Rieux",
+    "w": 16
+   },
+   {
+    "a": "Grand",
+    "b": "Tarrou",
+    "w": 15
+   },
+   {
+    "a": "Mme",
+    "b": "Tarrou",
+    "w": 15
+   },
+   {
+    "a": "Cottard",
+    "b": "Rambert",
+    "w": 14
+   },
+   {
+    "a": "Othon",
+    "b": "Rieux",
+    "w": 13
+   },
+   {
+    "a": "Gonzales",
+    "b": "Rambert",
+    "w": 12
+   },
+   {
+    "a": "Paneloux",
+    "b": "Tarrou",
+    "w": 11
+   },
+   {
+    "a": "Othon",
+    "b": "Tarrou",
+    "w": 10
+   },
+   {
+    "a": "Castel",
+    "b": "Tarrou",
+    "w": 10
+   },
+   {
+    "a": "Richard",
+    "b": "Rieux",
+    "w": 9
+   },
+   {
+    "a": "Oran",
+    "b": "Tarrou",
+    "w": 8
+   },
+   {
+    "a": "Grand",
+    "b": "Rambert",
+    "w": 8
+   },
+   {
+    "a": "Othon",
+    "b": "Rambert",
+    "w": 8
+   },
+   {
+    "a": "Gonzales",
+    "b": "Rieux",
+    "w": 8
+   },
+   {
+    "a": "Gonzales",
+    "b": "Tarrou",
+    "w": 8
+   },
+   {
+    "a": "Paneloux",
+    "b": "Rambert",
+    "w": 7
+   },
+   {
+    "a": "Castel",
+    "b": "Richard",
+    "w": 6
+   },
+   {
+    "a": "Oran",
+    "b": "Rieux",
+    "w": 6
+   },
+   {
+    "a": "Oran",
+    "b": "Rambert",
+    "w": 6
+   },
+   {
+    "a": "Castel",
+    "b": "Grand",
+    "w": 5
+   },
+   {
+    "a": "Mme",
+    "b": "Othon",
+    "w": 5
+   },
+   {
+    "a": "Castel",
+    "b": "Rambert",
+    "w": 5
+   },
+   {
+    "a": "Grand",
+    "b": "Oran",
+    "w": 4
+   },
+   {
+    "a": "Castel",
+    "b": "Othon",
+    "w": 4
+   },
+   {
+    "a": "Castel",
+    "b": "Paneloux",
+    "w": 4
+   },
+   {
+    "a": "Cottard",
+    "b": "Oran",
+    "w": 3
+   },
+   {
+    "a": "Castel",
+    "b": "Cottard",
+    "w": 3
+   },
+   {
+    "a": "Cottard",
+    "b": "Othon",
+    "w": 3
+   },
+   {
+    "a": "Grand",
+    "b": "Othon",
+    "w": 3
+   },
+   {
+    "a": "Castel",
+    "b": "Mme",
+    "w": 3
+   },
+   {
+    "a": "Cottard",
+    "b": "Mme",
+    "w": 3
+   },
+   {
+    "a": "Grand",
+    "b": "Mme",
+    "w": 3
+   },
+   {
+    "a": "Cottard",
+    "b": "Gonzales",
+    "w": 3
+   }
+  ],
+  "slices": 10,
+  "method": "The most-named proper nouns in HathiTrust's per-page word counts (can include places). Two are linked when named on the same page 3+ times. Columns are tenths of the book."
+ }
+}

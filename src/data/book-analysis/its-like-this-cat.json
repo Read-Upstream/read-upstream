@@ -1,0 +1,585 @@
+{
+ "slug": "its-like-this-cat",
+ "source": {
+  "name": "HathiTrust",
+  "id": "uva.x000685477",
+  "title": "It's like this, Cat,",
+  "url": "https://babel.hathitrust.org/cgi/pt?id=uva.x000685477",
+  "edition": "1963"
+ },
+ "method": "word-counts",
+ "auto": true,
+ "role": "page",
+ "label": null,
+ "words": 34399,
+ "sentences": 3039,
+ "pages": 191,
+ "hours_silent": 2.3,
+ "hours_aloud": 3.8,
+ "difficulty": {
+  "fk_grade": 3.5,
+  "words_per_sentence": 11.3,
+  "median_sentence": null,
+  "long_sentence_share": null,
+  "syllables_per_word": 1.24
+ },
+ "dialogue_share": null,
+ "generated": "2026-12-10",
+ "vocabulary": {
+  "unique_words": 3575,
+  "ttr_1000": 0.392,
+  "rare_share": 0.0169,
+  "distinctive": [
+   {
+    "w": "cokes",
+    "n": 12
+   },
+   {
+    "w": "hisses",
+    "n": 8
+   },
+   {
+    "w": "parkway",
+    "n": 16
+   },
+   {
+    "w": "kittens",
+    "n": 21
+   },
+   {
+    "w": "cellar",
+    "n": 24
+   },
+   {
+    "w": "redhead",
+    "n": 10
+   },
+   {
+    "w": "stoop",
+    "n": 8
+   },
+   {
+    "w": "burglar",
+    "n": 9
+   },
+   {
+    "w": "stray",
+    "n": 19
+   },
+   {
+    "w": "subway",
+    "n": 31
+   },
+   {
+    "w": "dime",
+    "n": 11
+   },
+   {
+    "w": "kitten",
+    "n": 9
+   },
+   {
+    "w": "sidewalk",
+    "n": 9
+   },
+   {
+    "w": "asthma",
+    "n": 10
+   },
+   {
+    "w": "shakes",
+    "n": 8
+   },
+   {
+    "w": "snaps",
+    "n": 8
+   },
+   {
+    "w": "cats",
+    "n": 44
+   },
+   {
+    "w": "sore",
+    "n": 14
+   },
+   {
+    "w": "sofa",
+    "n": 9
+   },
+   {
+    "w": "sweater",
+    "n": 8
+   },
+   {
+    "w": "bikes",
+    "n": 10
+   },
+   {
+    "w": "blonde",
+    "n": 13
+   },
+   {
+    "w": "ferry",
+    "n": 12
+   },
+   {
+    "w": "sits",
+    "n": 17
+   }
+  ],
+  "words_to_know": [
+   {
+    "w": "cokes",
+    "n": 12
+   },
+   {
+    "w": "redhead",
+    "n": 10
+   },
+   {
+    "w": "stoop",
+    "n": 8
+   },
+   {
+    "w": "hisses",
+    "n": 8
+   },
+   {
+    "w": "lunchbox",
+    "n": 6
+   },
+   {
+    "w": "tomcat",
+    "n": 5
+   },
+   {
+    "w": "stroking",
+    "n": 5
+   },
+   {
+    "w": "lizards",
+    "n": 5
+   },
+   {
+    "w": "icebox",
+    "n": 5
+   },
+   {
+    "w": "squints",
+    "n": 4
+   },
+   {
+    "w": "roars",
+    "n": 4
+   },
+   {
+    "w": "padlock",
+    "n": 4
+   },
+   {
+    "w": "hamper",
+    "n": 4
+   },
+   {
+    "w": "grins",
+    "n": 4
+   },
+   {
+    "w": "boardwalk",
+    "n": 4
+   },
+   {
+    "w": "wicker",
+    "n": 3
+   },
+   {
+    "w": "whisker",
+    "n": 3
+   },
+   {
+    "w": "wastebasket",
+    "n": 3
+   },
+   {
+    "w": "twitching",
+    "n": 3
+   },
+   {
+    "w": "stinks",
+    "n": 3
+   },
+   {
+    "w": "snorts",
+    "n": 3
+   },
+   {
+    "w": "sniffs",
+    "n": 3
+   },
+   {
+    "w": "snicker",
+    "n": 3
+   },
+   {
+    "w": "shrugs",
+    "n": 3
+   },
+   {
+    "w": "salamander",
+    "n": 3
+   },
+   {
+    "w": "pastrami",
+    "n": 3
+   },
+   {
+    "w": "muttering",
+    "n": 3
+   },
+   {
+    "w": "meows",
+    "n": 3
+   },
+   {
+    "w": "lasagna",
+    "n": 3
+   },
+   {
+    "w": "janitor",
+    "n": 3
+   }
+  ]
+ },
+ "arc": {
+  "points": [
+   -1.628,
+   -1.437,
+   -1.159,
+   -0.978,
+   -0.756,
+   -0.369,
+   -0.129,
+   -0.097,
+   -0.132,
+   -0.205,
+   -0.383,
+   -0.621,
+   -0.795,
+   -1.063,
+   -1.311,
+   -1.599,
+   -1.572,
+   -1.473,
+   -1.3,
+   -1.065,
+   -0.914,
+   -0.767,
+   -0.612,
+   -0.48,
+   -0.11,
+   0.165,
+   0.345,
+   0.51,
+   0.679,
+   0.856,
+   0.875,
+   0.915,
+   0.97,
+   0.822,
+   0.671,
+   0.666,
+   0.594,
+   0.438,
+   0.279,
+   0.334,
+   0.366,
+   0.376,
+   0.472,
+   0.52,
+   0.421,
+   0.366,
+   0.317,
+   0.367,
+   0.374,
+   0.446,
+   0.588,
+   0.725,
+   0.856,
+   1.092,
+   1.3,
+   1.554,
+   1.685,
+   1.618,
+   1.448,
+   1.141,
+   0.764,
+   0.354,
+   -0.159,
+   -0.64,
+   -1.067,
+   -1.339,
+   -1.344,
+   -1.285,
+   -1.058,
+   -0.74,
+   -0.325,
+   0.222,
+   0.79,
+   1.327,
+   1.67,
+   1.835,
+   1.965,
+   1.997,
+   1.956,
+   1.756,
+   1.386,
+   0.971,
+   0.434,
+   -0.009,
+   -0.38,
+   -0.768,
+   -1.143,
+   -1.418,
+   -1.549,
+   -1.566,
+   -1.569,
+   -1.373,
+   -1.185,
+   -0.991,
+   -0.744,
+   -0.455,
+   -0.324,
+   -0.209,
+   -0.082,
+   0.097
+  ],
+  "chapter_marks": [],
+  "method": "VADER word sentiment on each page's word counts (no text), 100 equal slices, smoothed, z-scored"
+ },
+ "cast": {
+  "nodes": [
+   {
+    "id": "Tom",
+    "mentions": 116,
+    "first_chapter": 2,
+    "by_chapter": [
+     0,
+     7,
+     26,
+     30,
+     15,
+     16,
+     0,
+     1,
+     7,
+     14
+    ]
+   },
+   {
+    "id": "Kate",
+    "mentions": 88,
+    "first_chapter": 1,
+    "by_chapter": [
+     21,
+     0,
+     0,
+     6,
+     1,
+     3,
+     0,
+     2,
+     53,
+     2
+    ]
+   },
+   {
+    "id": "Nick",
+    "mentions": 69,
+    "first_chapter": 2,
+    "by_chapter": [
+     0,
+     34,
+     31,
+     0,
+     1,
+     1,
+     2,
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "id": "Mary",
+    "mentions": 62,
+    "first_chapter": 2,
+    "by_chapter": [
+     0,
+     2,
+     0,
+     0,
+     11,
+     0,
+     0,
+     33,
+     0,
+     16
+    ]
+   },
+   {
+    "id": "Ben",
+    "mentions": 59,
+    "first_chapter": 6,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     16,
+     43,
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "id": "Coney",
+    "mentions": 25,
+    "first_chapter": 1,
+    "by_chapter": [
+     2,
+     4,
+     3,
+     2,
+     5,
+     0,
+     2,
+     5,
+     0,
+     2
+    ]
+   },
+   {
+    "id": "Hilda",
+    "mentions": 24,
+    "first_chapter": 4,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     12,
+     1,
+     0,
+     0,
+     0,
+     2,
+     9
+    ]
+   },
+   {
+    "id": "Brooklyn",
+    "mentions": 19,
+    "first_chapter": 1,
+    "by_chapter": [
+     1,
+     0,
+     6,
+     5,
+     0,
+     1,
+     0,
+     6,
+     0,
+     0
+    ]
+   },
+   {
+    "id": "York",
+    "mentions": 15,
+    "first_chapter": 1,
+    "by_chapter": [
+     2,
+     2,
+     2,
+     0,
+     0,
+     1,
+     2,
+     3,
+     1,
+     2
+    ]
+   }
+  ],
+  "edges": [
+   {
+    "a": "Hilda",
+    "b": "Tom",
+    "w": 13
+   },
+   {
+    "a": "Brooklyn",
+    "b": "Tom",
+    "w": 8
+   },
+   {
+    "a": "Coney",
+    "b": "Nick",
+    "w": 7
+   },
+   {
+    "a": "Coney",
+    "b": "Mary",
+    "w": 7
+   },
+   {
+    "a": "Kate",
+    "b": "Tom",
+    "w": 6
+   },
+   {
+    "a": "Tom",
+    "b": "York",
+    "w": 4
+   },
+   {
+    "a": "Nick",
+    "b": "Tom",
+    "w": 4
+   },
+   {
+    "a": "Coney",
+    "b": "Kate",
+    "w": 3
+   },
+   {
+    "a": "Brooklyn",
+    "b": "Coney",
+    "w": 3
+   },
+   {
+    "a": "Mary",
+    "b": "Nick",
+    "w": 3
+   },
+   {
+    "a": "Ben",
+    "b": "York",
+    "w": 3
+   },
+   {
+    "a": "Mary",
+    "b": "York",
+    "w": 3
+   },
+   {
+    "a": "Brooklyn",
+    "b": "Mary",
+    "w": 3
+   }
+  ],
+  "slices": 10,
+  "method": "The most-named proper nouns in HathiTrust's per-page word counts (can include places). Two are linked when named on the same page 3+ times. Columns are tenths of the book."
+ }
+}
