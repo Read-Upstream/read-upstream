@@ -1,4 +1,7 @@
-"""Write estimated word counts for in-copyright books (no text is used or stored).
+"""Write estimated word counts for books whose text we haven't counted (no text is used or stored).
+
+In-copyright books stay estimated. The public-domain seasonal books (Frankenstein,
+The Secret Garden, Tom Sawyer) can move to exact counts in count_marathon_words.py.
 
 Chapter lengths are rough estimates from each book's published length, split into
 ~150-word parts so the role sheet can hand out turns. Pages say they're estimates;
@@ -23,6 +26,18 @@ BOOKS = {
             ("Chapter", [6000, 6000, 7000, 6000, 8000, 7000, 7000, 6000, 4500, 5000, 5500, 7000]),
             ("Conclusion", [2000]),
         ],
+    },
+    "frankenstein": {
+        "name": "Frankenstein, 1818 text (estimated word counts)",
+        "books": [("Letter", [1500, 1300, 300, 2300]), ("Chapter", [2900] * 24)],
+    },
+    "secret-garden": {
+        "name": "The Secret Garden (estimated word counts)",
+        "books": [("Chapter", [2980] * 27)],
+    },
+    "tom-sawyer": {
+        "name": "The Adventures of Tom Sawyer (estimated word counts)",
+        "books": [("Chapter", [2010] * 35), ("Conclusion", [250])],
     },
 }
 

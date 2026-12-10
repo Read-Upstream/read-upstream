@@ -1,0 +1,111 @@
+{
+  "id": "tom-sawyer",
+  "title": "Tom Sawyer",
+  "shelf": "Seasonal",
+  "season": "Summer",
+  "tradition": "Mark Twain",
+  "text": "tom-sawyer",
+  "edition": "Word counts are estimates from the book's length for now. Any edition works; it's free on Project Gutenberg. Time your group on this page to tune the plan.",
+  "about": "A whitewashed fence, a cave and buried treasure on the Mississippi. About seven and a half hours aloud: one long summer day.",
+  "finish": {
+    "passage": "The Conclusion",
+    "note": "Twain stops “where he best can.” Then go around: what would your band of robbers be called?"
+  },
+  "contributors": [],
+  "chunks": [
+    {
+      "from": "Chapter 1",
+      "to": "Chapter 4",
+      "difficulty": 2,
+      "label": "Chapters 1–4",
+      "setup": "Chapter 2 is the fence. Pick a reader who can sell it."
+    },
+    {
+      "from": "Chapter 5",
+      "to": "Chapter 8",
+      "difficulty": 2,
+      "label": "Chapters 5–8"
+    },
+    {
+      "from": "Chapter 9",
+      "to": "Chapter 11",
+      "difficulty": 3,
+      "label": "Chapters 9–11",
+      "setup": "The graveyard at midnight. Twain writes dialect; read it plainly."
+    },
+    {
+      "from": "Chapter 12",
+      "to": "Chapter 15",
+      "difficulty": 2,
+      "label": "Chapters 12–15"
+    },
+    {
+      "from": "Chapter 16",
+      "to": "Chapter 18",
+      "difficulty": 2,
+      "label": "Chapters 16–18"
+    },
+    {
+      "from": "Chapter 19",
+      "to": "Chapter 22",
+      "difficulty": 2,
+      "label": "Chapters 19–22"
+    },
+    {
+      "from": "Chapter 23",
+      "to": "Chapter 26",
+      "difficulty": 3,
+      "label": "Chapters 23–26"
+    },
+    {
+      "from": "Chapter 27",
+      "to": "Chapter 30",
+      "difficulty": 3,
+      "label": "Chapters 27–30"
+    },
+    {
+      "from": "Chapter 31",
+      "to": "Chapter 33",
+      "difficulty": 3,
+      "label": "Chapters 31–33",
+      "setup": "Lost in the cave. Keep the lights low."
+    },
+    {
+      "from": "Chapter 34",
+      "to": "Conclusion 1",
+      "difficulty": 2,
+      "label": "Chapters 34–35 and Conclusion"
+    }
+  ],
+  "presets": [
+    {
+      "id": "day",
+      "name": "One day",
+      "days": [
+        {
+          "label": "Saturday",
+          "start": "08:30",
+          "end": "18:00"
+        }
+      ],
+      "breaks": [
+        {
+          "after": 3,
+          "label": "Swim or play outside",
+          "minutes": 30
+        },
+        {
+          "after": 6,
+          "label": "Lunch",
+          "minutes": 45
+        },
+        {
+          "after": 8,
+          "label": "Activity",
+          "minutes": 20
+        }
+      ],
+      "finishMinutes": 20
+    }
+  ]
+}

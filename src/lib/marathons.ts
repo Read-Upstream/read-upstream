@@ -26,7 +26,9 @@ export type Preset = {
 export type Marathon = {
   id: string;
   title: string;
-  shelf: "Scripture" | "Classics" | "Kids today";
+  shelf: "Seasonal" | "Scripture" | "Classics" | "Kids today";
+  /** Seasonal shelf only: "Christmas", "Spring", "Summer", "Halloween". */
+  season?: string;
   /** Tradition for scripture, author for other books. */
   tradition: string;
   /** What a role-sheet turn ends on: a verse, a paragraph, or (estimated books) a rough part. */
