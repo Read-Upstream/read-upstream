@@ -49,3 +49,12 @@ def load_books() -> list[dict]:
 def public_domain_year() -> int:
     """Same as publicDomainYear() in src/lib/books.ts: 1930 in 2026, 1931 from 1 Jan 2027."""
     return time.gmtime().tm_year - 96
+
+
+def is_kids(b: dict) -> bool:
+    """Same as isKidsBook in src/lib/books.ts."""
+    if "k" in b:
+        return bool(b["k"])
+    lists = json.loads(BOOKS_JSON.read_text())["lists"]
+    kids = {l["id"] for l in lists if l.get("audience") == "kids"}
+    return all(i in kids for i in b["l"])

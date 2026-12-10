@@ -30,7 +30,7 @@ from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 from analyze_text import ALOUD_WPM, ARC_POINTS, NOT_NAMES, OUT, SILENT_WPM, WORD, smooth, syllables, vocabulary, write_index  # noqa: E402
-from book_slugs import load_books  # noqa: E402
+from book_slugs import is_kids, load_books  # noqa: E402
 
 ROOT = Path(__file__).resolve().parent.parent
 SOURCES = ROOT / "data" / "book-analysis" / "sources.json"
@@ -211,14 +211,15 @@ def names(body: list[dict], total: int, limit: int = 12) -> dict | None:
 def plausible(res: dict, book: dict, enrich: dict) -> bool:
     """Catch the wrong volume: a scan bound with other works, a different book with the same title, an anthology."""
     words = res["words"]
-    if words < (300 if book.get("k") else 3000):
+    e = enrich.get(str(book["id"])) or {}
+    pages = e.get("pages") or e.get("wdPages")
+    kids = is_kids(book)
+    if words < (100 if kids or (pages and pages <= 64) else 3000):
         return False
-    if book.get("k") and words > 120_000:
+    if kids and words > 120_000:
         return False
     if res.get("pages") and words / res["pages"] > 650:
         return False
-    e = enrich.get(str(book["id"])) or {}
-    pages = e.get("pages") or e.get("wdPages")
     if pages:
         if not (0.25 <= words / (pages * 275) <= 1.8):
             return False
@@ -252,6 +253,15 @@ def main() -> None:
     sources = json.loads(SOURCES.read_text())
     enrich = json.loads(ENRICH.read_text()) if ENRICH.exists() else {}
     books = {b["slug"]: b for b in load_books()}
+    for f in OUT.glob("*.json"):
+        src = sources.get(f.stem, {})
+        if "htid" not in src:
+            try:
+                if json.loads(f.read_text()).get("method") == "word-counts":
+                    f.unlink()
+                    print(f"  {f.stem}: no longer matched, removed", flush=True)
+            except ValueError:
+                pass
     todo = []
     for slug, src in sources.items():
         if "htid" not in src or slug not in books:
