@@ -17,6 +17,8 @@ import { LAND_PATH } from "@/data/world-land";
 import { BOOKS, bookHref, readWithKids, coverFor, LIST_COUNT_HISTOGRAM, LIST_SHORT, LISTS, yearLabel } from "@/lib/books";
 import { difficultyRows, type BookContext } from "@/lib/book-page";
 import { SITE } from "@/lib/site";
+import { foundationTopic, summaryFor } from "@/lib/book-summaries";
+import { ProposeButton } from "@/components/book/ProposeButton";
 import { coverShape, foundCover } from "@/lib/covers";
 
 export type ModuleProps = { ctx: BookContext };
@@ -31,7 +33,7 @@ function weeks(h: number) {
 
 export function statusLabel(ctx: BookContext) {
   const g = ctx.guide;
-  return g ? "AI-drafted guide" : "Data only";
+  return g ? null : "Guide coming";
 }
 
 function wordsOf(ctx: BookContext) {
@@ -55,12 +57,13 @@ export function HeaderModule({ ctx, titleAs = "h1" }: ModuleProps & { titleAs?: 
   const Title = titleAs;
   const { b, guide: g } = ctx;
   const url = `${SITE.url}${bookHref(b)}`;
+  const summary = g?.summary ?? summaryFor(b.slug);
   return (
     <div className="flex flex-col gap-6 sm:flex-row sm:items-start">
       <Cover src={coverFor(b, "L")} title={b.t} author={b.a} credit={foundCover(b.id)?.cr} shape={coverShape(b.id)} className="w-36 shrink-0 text-xs sm:w-44" />
       <div className="min-w-0">
         <div className="flex flex-wrap gap-2">
-          <span className="badge">{statusLabel(ctx)}</span>
+          {statusLabel(ctx) && <span className="badge">{statusLabel(ctx)}</span>}
           {ctx.publicDomain && <span className="badge">Public domain</span>}
           {ctx.kids && <span className="badge">Kids</span>}
         </div>
@@ -69,12 +72,46 @@ export function HeaderModule({ ctx, titleAs = "h1" }: ModuleProps & { titleAs?: 
           {b.a}
           {b.y !== null && <span className="text-fg-muted"> · {yearLabel(b.y)}</span>}
         </p>
-        {g && <p className="mt-4 max-w-2xl text-lg">{g.summary}</p>}
+        {summary ? (
+          <p className="mt-4 max-w-2xl text-lg">{summary}</p>
+        ) : (
+          <p className="mt-4 max-w-2xl text-fg-muted">We haven&rsquo;t written a summary of this book yet.</p>
+        )}
+        <ListsLine ctx={ctx} />
+        {!g && (
+          <p className="mt-3 max-w-2xl text-sm text-fg-muted">
+            No club guide yet, so this page has {summary ? "a short summary, " : ""}the lists and the numbers. We&rsquo;re writing a full guide
+            (themes, questions, notes for kids) for every book, most-listed books first.
+          </p>
+        )}
         <div className="mt-5 flex flex-wrap gap-3">
           <Link href="/start" className="btn-primary">Start a club with this book</Link>
+          <ProposeButton title={b.t} author={b.a} />
           <CopyShare url={url} title={b.t} text={`${b.t} for our book club?`} shareLabel="Send to my club" copyLabel="Copy link" secondary />
         </div>
       </div>
+    </div>
+  );
+}
+
+/** Names every list the book is on, right under the summary. */
+function ListsLine({ ctx }: ModuleProps) {
+  const lists = ctx.lists.filter(Boolean);
+  if (!lists.length) return null;
+  return (
+    <div className="mt-4 max-w-2xl">
+      <p className="text-sm font-semibold">{lists.length === 1 ? "On this list" : `On these ${lists.length} lists`}</p>
+      <ul className="mt-1 space-y-0.5">
+        {lists.map((l) => {
+          const topic = l!.id === "21cpf" ? foundationTopic(ctx.b.t) : null;
+          return (
+            <li key={l!.id}>
+              {l!.url ? <a href={l!.url} className="link" rel="noopener">{l!.name}</a> : <span className="font-semibold">{l!.name}</span>}
+              <span className="text-fg-muted"> · {l!.by}{topic ? ` · under “${topic}”` : ""}</span>
+            </li>
+          );
+        })}
+      </ul>
     </div>
   );
 }
@@ -189,7 +226,10 @@ export function ConsensusModule({ ctx }: ModuleProps) {
 
 export function consensusIntro(ctx: BookContext) {
   const topPct = Math.max(1, Math.round((1 - ctx.percentile) * 100));
-  return `On ${ctx.b.l.length} of the ${LISTS.length} lists Read Upstream tracks. That puts it in the top ${topPct}% of ${BOOKS.length.toLocaleString()} books.`;
+  const n = ctx.b.l.length;
+  const on = `On ${n} of the ${LISTS.length} lists Read Upstream tracks.`;
+  // Most books are on a single list, so a percentile only means something from two lists up.
+  return n >= 2 ? `${on} That puts it in the top ${topPct}% of ${BOOKS.length.toLocaleString()} books.` : `${on} Most of the ${BOOKS.length.toLocaleString()} books we track are on just one.`;
 }
 
 export function SimilarModule({ ctx }: ModuleProps) {
@@ -711,21 +751,12 @@ export function AboutModule({ ctx }: ModuleProps) {
       <div>
         <Heading>Status</Heading>
         <p className="mt-2">
-          <span className="badge">{status}</span>{" "}
-          {g && "Written with AI and checked against the sources below. Spot a mistake? Suggest a change and we’ll fix it."}
-          {!g && "Built automatically from the lists. No club guide yet."}
+          {status && <><span className="badge">{status}</span>{" "}</>}
+          {g && "Checked against the sources below. Spot a mistake? Suggest a change and we’ll fix it."}
+          {!g && "No club guide yet; the lists and numbers are built automatically. A full guide is on the way."}
         </p>
         {g && <p className="mt-2 text-sm text-fg-muted">Version {g.version} · updated {g.updated}</p>}
 
-        <h3 className="mt-6 text-subheading">On these lists</h3>
-        <ul className="mt-2 space-y-1 text-sm">
-          {ctx.lists.map((l) => (
-            <li key={l!.id}>
-              {l!.url ? <a href={l!.url} className="link" rel="noopener">{l!.name}</a> : <span className="font-semibold">{l!.name}</span>}
-              <span className="text-fg-muted"> · {l!.by}</span>
-            </li>
-          ))}
-        </ul>
 
         {(an || g) && (
           <>

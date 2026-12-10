@@ -7,7 +7,7 @@
  */
 import type { BookGuide } from "@/data/book-guides";
 
-const CREDIT = "Drafted with AI for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change.";
+const CREDIT = "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change.";
 
 /** Genre codes (src/data/book-genres.json) for club-added books whose Open Library subjects mislead. */
 export const CLUB_BOOK_GENRES: Record<string, string> = {

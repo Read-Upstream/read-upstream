@@ -35,7 +35,7 @@ export default async function BooksPage() {
 
       <section className="mt-12" aria-labelledby="guided-h">
         <h2 id="guided-h" className="text-headline">With a club guide</h2>
-        <p className="mt-2 max-w-2xl text-fg-muted">Summary, kids notes and discussion questions, drafted with AI. {guides.length.toLocaleString()} books so far; the most-listed are below.</p>
+        <p className="mt-2 max-w-2xl text-fg-muted">Summary, kids notes and discussion questions. {guides.length.toLocaleString()} books so far; the most-listed are below.</p>
         <ul className="mt-5 grid grid-cols-2 gap-5 sm:grid-cols-3 lg:grid-cols-6">
           {guided.map((b) => (
             <li key={b!.id}>

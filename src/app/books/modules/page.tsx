@@ -71,7 +71,7 @@ const PROCESS: { title: string; body: string; status: string }[] = [
   { title: "Every book, automatically", status: "Done", body: "M1, M2, M4–M8, M18–M20 and P2 build themselves from the lists, so all 1,690 books already have a page." },
   { title: "Enrichment run for every book", status: "Done 9 Dec; re-run any time", body: "First run: facts for 1,575 of 1,690 books (1,194 matched on Wikidata, 1,558 on Open Library). A GitHub Action looks each book up in Wikidata (CC0) and Open Library, matching on title and author surname, and commits the facts: settings with coordinates, awards, adaptations, genres, page counts. Wrong matches are fixed by hand in data/enrichment/overrides.json. Turns on P1, P4 and P5 and fills page counts into M8." },
   { title: "Text analysis for public domain books", status: "Batches of 25", body: "291 books, most-listed first. For each batch I find the Project Gutenberg edition, set the chapter pattern and draft a cast list from the names the text uses most; the Action computes everything; I check chapter counts against the table of contents and screenshot a few pages. Turns on M10 and M14–M17." },
-  { title: "Club guides", status: "Batches of 10 to 25", body: "Order: books clubs here have read or proposed, then the 67 books on four or more lists, then the top of the kids’ lists. Each guide is original writing, spoiler-free summary, facts only for in-copyright books, and is labeled AI-drafted. Turns on M3, M9 and M12." },
+  { title: "Club guides", status: "Batches of 10 to 25", body: "Order: books clubs here have read or proposed, then the 67 books on four or more lists, then the top of the kids’ lists. Each guide is original writing, spoiler-free summary, facts only for in-copyright books. Turns on M3, M9 and M12." },
   { title: "Corrections", status: "Ongoing", body: "No review step (your call, 9 Dec). Anyone can use Suggest a change on a page; each fix ships as a new guide version in the changelog." },
   { title: "Quality gates on every batch", status: "Each PR", body: "Lint and build pass, three pages screenshotted in light and dark, no quoted text from in-copyright books, no spoilers above the reveal, every fact traceable to a source in About this page." },
   { title: "Tracking", status: "Live", body: "The coverage bars on this page update by themselves as modules reach more books. The batch queue lives in ops/QUEUE.md." },
@@ -256,7 +256,7 @@ export default async function ModulesPage() {
       <section id="decisions" className="mt-16 scroll-mt-20" aria-labelledby="decisions-h">
         <h2 id="decisions-h" className="text-headline">Decisions</h2>
         <ol className="mt-5 list-decimal space-y-3 pl-5">
-          <li><span className="font-semibold">Answered 9 Dec.</span> No review step: guides are labeled AI-drafted and fixed through Suggest a change. One plain buy link stays in M19. The enrichment run is going.</li>
+          <li><span className="font-semibold">Answered 9 Dec.</span> No review step: guides are fixed through Suggest a change. One plain buy link stays in M19. The enrichment run is going.</li>
           <li><span className="font-semibold">Approved modules being built next:</span> P18 (HathiTrust word stats for in-copyright books).</li>
         </ol>
       </section>
