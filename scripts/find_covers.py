@@ -407,8 +407,8 @@ def due(c: dict, covers: dict, tried: dict, today: dt.date) -> bool:
     if c["url"] or c["none"]:
         return (got or {}).get("u") != c["url"]
     if got:
-        if got.get("g") == 0:
-            return True
+        if got.get("g") == 0 and got.get("at") != today.isoformat():
+            return True  # Google Books was skipped on an earlier day: ask it now
         at = got.get("at")
         return not at or (today - dt.date.fromisoformat(at)).days >= REFRESH_DAYS
     last = tried.get(k)
