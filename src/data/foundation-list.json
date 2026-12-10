@@ -3,7 +3,7 @@
  "name": "Books on the trends facing our kids",
  "by": "21st Century Parenting Foundation",
  "url": null,
- "note": "For each trend working against kids today, the strongest books, from more than one camp, including the strongest dissent. Every pick rates 4.5 stars or more with readers.",
+ "note": "For each trend working against kids today, the strongest books, from more than one camp, including the strongest dissent. Picks rate 4.5 stars or more with readers, give or take a tenth.",
  "books": [
   {
    "t": "Career and Family",
@@ -27,6 +27,13 @@
    "hours": 6.5
   },
   {
+   "t": "Cheap Sex",
+   "a": "Mark Regnerus",
+   "y": 2017,
+   "topic": "Culture, women and kids",
+   "hours": 10.0
+  },
+  {
    "t": "The Second Shift",
    "a": "Arlie Hochschild",
    "y": 1989,
@@ -48,6 +55,13 @@
    "hours": 6.5
   },
   {
+   "t": "Empty Planet",
+   "a": "Darrell Bricker & John Ibbitson",
+   "y": 2019,
+   "topic": "The birth rate",
+   "hours": 8.7
+  },
+  {
    "t": "The Two-Parent Privilege",
    "a": "Melissa Kearney",
    "y": 2023,
@@ -60,6 +74,13 @@
    "y": 2024,
    "topic": "Fatherlessness and marriage",
    "hours": 9.3
+  },
+  {
+   "t": "Coming Apart",
+   "a": "Charles Murray",
+   "y": 2012,
+   "topic": "Fatherlessness and marriage",
+   "hours": 12.4
   },
   {
    "t": "Marriage, a History",
@@ -138,6 +159,20 @@
    "hours": 4.7
   },
   {
+   "t": "The Technology Trap",
+   "a": "Carl Benedikt Frey",
+   "y": 2019,
+   "topic": "AI and the entry-level rungs",
+   "hours": 15.5
+  },
+  {
+   "t": "AI Snake Oil",
+   "a": "Arvind Narayanan & Sayash Kapoor",
+   "y": 2024,
+   "topic": "AI and the entry-level rungs",
+   "hours": 10.5
+  },
+  {
    "t": "The Anxious Generation",
    "a": "Jonathan Haidt",
    "y": 2024,
@@ -171,6 +206,13 @@
    "y": 2019,
    "topic": "Reading and attention",
    "hours": 7.9
+  },
+  {
+   "t": "The New Dark Ages",
+   "a": "James Marriott",
+   "y": 2026,
+   "topic": "Screens and the phone-based childhood",
+   "hours": 4.4
   },
   {
    "t": "Dopamine Nation",
@@ -242,6 +284,20 @@
    "hours": 12.7
   },
   {
+   "t": "Arbitrary Lines",
+   "a": "M. Nolan Gray",
+   "y": 2022,
+   "topic": "Housing costs",
+   "hours": 7.1
+  },
+  {
+   "t": "Triumph of the City",
+   "a": "Edward Glaeser",
+   "y": 2011,
+   "topic": "Housing costs",
+   "hours": 12.5
+  },
+  {
    "t": "The Land Trap",
    "a": "Mike Bird",
    "y": 2025,
@@ -254,6 +310,13 @@
    "y": 2020,
    "topic": "Housing costs",
    "hours": 8.3
+  },
+  {
+   "t": "Bowling Alone",
+   "a": "Robert Putnam",
+   "y": 2000,
+   "topic": "Thinning institutions and trust",
+   "hours": 18.9
   },
   {
    "t": "A Time to Build",
