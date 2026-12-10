@@ -22,7 +22,7 @@ export function BookSearch({ books }: { books: Row[] }) {
       <label htmlFor="book-q" className="label">Find a book</label>
       <input id="book-q" className="field" type="search" placeholder="Title or author" value={q} onChange={(e) => setQ(e.target.value)} autoComplete="off" />
       {hits.length > 0 && (
-        <ul className="mt-2 divide-y divide-line rounded-md border border-line bg-surface">
+        <ul className="result-list mt-2">
           {hits.map((b) => (
             <li key={b.slug}>
               <Link href={`/books/${b.slug}`} className="flex items-baseline justify-between gap-3 px-3 py-2 hover:bg-page">

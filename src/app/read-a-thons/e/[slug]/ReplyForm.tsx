@@ -39,7 +39,7 @@ export function ReplyForm({ slug, dates, days, final, host }: { slug: string; da
         <legend className="label">{final ? "Can you make it?" : "Which dates work?"}</legend>
         <div className="mt-1 space-y-2">
           {dates.map((d) => (
-            <div key={d} className="rounded-md border border-line p-3">
+            <div key={d} className="inset">
               <p className="font-semibold">{dateLabel(d, days)}</p>
               <div className="mt-2 flex flex-wrap gap-2">
                 {(["yes", "maybe", "no"] as const).map((a) => (

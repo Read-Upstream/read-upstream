@@ -18,12 +18,15 @@ function shapeFrom(w: number, h: number): CoverShape {
  * A book cover, falling back to a typographic cover (title and author on ink). The frame follows the book's
  * shape: pass `shape` when it is known (src/data/book-covers.json measures it), otherwise it is read from the
  * picture once it loads, so a wide book like The Very Hungry Caterpillar is never cropped into a tall frame.
+ *
+ * Size a cover by width only (`className="w-14"`): the fallback's words scale with it, so never pass a text size.
+ * In a row or grid of books, put covers in <CoverBox> so every cover sits on the same line and the text under it is level.
  */
 export function Cover({
   src,
   title,
   author,
-  className = "w-16 text-[9px]",
+  className = "w-16",
   natural = false,
   credit,
   shape,
@@ -61,13 +64,13 @@ export function Cover({
       />
     );
   }
+  // The typographic cover scales its words with its own width (cqw), so a cover is sized by width alone.
   return (
-    <div
-      aria-hidden="true"
-      className={`${className} flex aspect-[2/3] shrink-0 self-start flex-col justify-between overflow-hidden rounded-sm bg-band p-[0.6em] text-on-band shadow-sm`}
-    >
-      <span className="serif line-clamp-5 block w-full text-[1.15em] leading-tight break-words text-on-band">{title}</span>
-      <span className="line-clamp-2 block w-full text-[0.85em] leading-tight">{author}</span>
+    <div aria-hidden="true" className={`${className} @container aspect-[2/3] shrink-0 self-start overflow-hidden band rounded-sm shadow-sm`}>
+      <div className="flex size-full flex-col justify-between p-[8cqw]">
+        <span className="serif line-clamp-5 block w-full text-[12cqw] leading-tight break-words text-on-band">{title}</span>
+        <span className="line-clamp-2 block w-full text-[8.5cqw] leading-tight">{author}</span>
+      </div>
     </div>
   );
 }

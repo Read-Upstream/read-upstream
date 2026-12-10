@@ -129,13 +129,14 @@ select.field {
 
 /* Buttons. Use on <button> or <a>. One primary per view. */
 @utility btn {
-  @apply inline-flex min-h-12 items-center justify-center gap-2 rounded-md px-5 font-semibold no-underline transition-colors disabled:cursor-not-allowed disabled:opacity-60;
+  @apply inline-flex min-h-12 items-center justify-center gap-2 rounded-md px-5 font-semibold no-underline transition-colors disabled:cursor-not-allowed disabled:opacity-60 aria-disabled:pointer-events-none aria-disabled:opacity-40;
 }
 @utility btn-primary {
   @apply btn bg-accent text-on-accent hover:bg-accent-hover;
 }
+/* The ghost button: an outline, no fill. Every secondary action uses it. On a band it outlines in the band's text colour. */
 @utility btn-secondary {
-  @apply btn border-[1.5px] border-fg text-fg hover:bg-fg hover:text-page;
+  @apply btn border-[1.5px] border-fg text-fg hover:bg-fg hover:text-page in-[.band]:border-on-band in-[.band]:text-on-band in-[.band]:hover:bg-on-band in-[.band]:hover:text-band;
 }
 @utility btn-quiet {
   @apply btn px-3 text-fg underline-offset-4 hover:underline;
@@ -221,6 +222,44 @@ select.field {
 }
 @utility link {
   @apply font-semibold underline decoration-current/45 underline-offset-[3px] transition-colors hover:decoration-current;
+}
+
+/* ---------- Shared patterns (one way to draw each; see "Standards" on /design-system) ---------- */
+
+/* A card you click: the whole card is the link and its border darkens on hover. */
+@utility card-link {
+  @apply card block text-fg no-underline transition-colors hover:border-fg;
+}
+/* A card you choose, wrapping a radio or checkbox: its border and ring mark the choice. */
+@utility option-card {
+  @apply card cursor-pointer transition-colors hover:border-fg has-[:checked]:border-fg has-[:checked]:ring-2 has-[:checked]:ring-fg has-[:focus-visible]:outline-3 has-[:focus-visible]:outline-focus;
+}
+/* A small box inside a card or form: one date option, one reply, a message to copy. */
+@utility inset {
+  @apply rounded-md border border-line bg-page p-3;
+}
+/* Search results and type-ahead suggestions under a field. */
+@utility result-list {
+  @apply divide-y divide-line overflow-hidden rounded-md border border-line bg-surface;
+}
+/* A plain tag that links to more (a theme, a genre). Not a choice: that's a chip. */
+@utility tag {
+  @apply inline-flex min-h-8 items-center rounded-md border border-line px-3 text-sm text-fg no-underline transition-colors hover:border-fg;
+}
+/* Show more: a <details> in a card, with a chevron that turns when open. Put the label in <summary>. */
+@utility disclosure {
+  @apply card;
+  & > summary {
+    @apply flex min-h-12 cursor-pointer list-none items-center justify-between gap-3 px-5 py-3 font-semibold;
+  }
+  & > summary::-webkit-details-marker { display: none; }
+  & > summary::after {
+    content: "";
+    @apply size-2.5 shrink-0 rotate-45 border-r-2 border-b-2 border-current transition-transform;
+  }
+  &[open] > summary::after { @apply -rotate-135; }
+  & > :not(summary) { @apply px-5; }
+  & > :last-child:not(summary) { @apply pb-5; }
 }
 
 /* Native selects: our own chevron with room on the right, so text and arrow never touch. */

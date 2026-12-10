@@ -93,7 +93,7 @@ export default async function MeetingPage({ params }: PageProps<"/c/[slug]/m/[nu
           src={m.book_cover_url}
           title={m.book_title ?? "Book to be chosen"}
           author={m.book_author}
-          className="w-24 shrink-0 self-start text-[11px] sm:w-36 sm:text-[14px]"
+          className="w-24 shrink-0 self-start sm:w-36"
         />
         <div className="min-w-0">
           <MeetingWhen m={m} time={time} tz={c.virtual ? c.time_zone : null} prefix={isToday ? "Today" : undefined} />

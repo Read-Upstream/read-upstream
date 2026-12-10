@@ -37,7 +37,7 @@ export function CompareTable({ books, actions }: { books: Book[]; actions?: (b: 
             {books.map((b) => (
               <th key={b.id} className="px-2 pb-3 text-left align-bottom font-normal">
                 <Link href={bookHref(b)} className="group block">
-                  <Cover src={coverFor(b)} title={b.t} author={b.a} className="w-20 text-[8px]" />
+                  <Cover src={coverFor(b)} title={b.t} author={b.a} className="w-20" />
                   <span className="mt-2 block font-semibold group-hover:underline">{b.t}</span>
                   <span className="block text-xs text-fg-muted">{b.a}</span>
                 </Link>

@@ -199,7 +199,6 @@ export function ClubPageView({ c: club, signedIn, role, member, nextDetails: det
           <div className="mt-4">
             <BookCarousel
               label="Our shelf"
-              drift
               center={0}
               books={past.map((m) => ({
                 t: m.book_title ?? "Untitled",
@@ -241,7 +240,7 @@ export function ClubPageView({ c: club, signedIn, role, member, nextDetails: det
             m.imported && !m.notes && !m.results.members_rated ? (
               // From the club's old list: one compact line.
               <li key={m.id} id={`m${m.number}`} className="flex scroll-mt-4 items-center gap-4 border-b border-line pb-4">
-                <Cover src={m.book_cover_url} title={m.book_title ?? "Untitled"} author={m.book_author} className="w-12 shrink-0 text-[6px]" />
+                <Cover src={m.book_cover_url} title={m.book_title ?? "Untitled"} author={m.book_author} className="w-12 shrink-0" />
                 <div className="min-w-0 flex-1">
                   <p className="text-sm text-fg-muted">
                     No. {m.number}

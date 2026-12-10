@@ -50,7 +50,7 @@ export function StartForm({ initialKind = "new" }: { initialKind?: "new" | "exis
           ] as const).map(([id, label, blurb]) => (
             <label
               key={id}
-              className="card flex cursor-pointer flex-col gap-1 px-4 py-4 transition-colors hover:border-fg has-[:checked]:border-fg has-[:checked]:ring-2 has-[:checked]:ring-fg has-[:focus-visible]:outline-3 has-[:focus-visible]:outline-fg"
+              className="option-card flex flex-col gap-1 px-4 py-4"
             >
               <input type="radio" name="kind" value={id} className="sr-only" checked={kind === id} onChange={() => setKind(id)} />
               <span className="font-semibold">{label}</span>
@@ -90,7 +90,7 @@ export function StartForm({ initialKind = "new" }: { initialKind?: "new" | "exis
           {AUDIENCES.map((a) => (
             <label
               key={a.id}
-              className="card flex cursor-pointer flex-col items-center gap-1 px-2 py-4 text-center transition-colors hover:border-fg has-[:checked]:border-fg has-[:checked]:bg-page has-[:checked]:ring-2 has-[:checked]:ring-fg has-[:focus-visible]:outline-3 has-[:focus-visible]:outline-fg"
+              className="option-card flex flex-col items-center gap-1 px-2 py-4 text-center has-[:checked]:bg-page"
             >
               <input
                 type="radio"
@@ -143,7 +143,7 @@ export function StartForm({ initialKind = "new" }: { initialKind?: "new" | "exis
           ] as const).map(([id, label, blurb]) => (
             <label
               key={id}
-              className="card flex cursor-pointer flex-col gap-1 px-4 py-4 transition-colors hover:border-fg has-[:checked]:border-fg has-[:checked]:ring-2 has-[:checked]:ring-fg has-[:focus-visible]:outline-3 has-[:focus-visible]:outline-fg"
+              className="option-card flex flex-col gap-1 px-4 py-4"
             >
               <input type="radio" name="meets" value={id} className="sr-only" checked={online === (id === "online")} onChange={() => setOnline(id === "online")} />
               <span className="font-semibold">{label}</span>

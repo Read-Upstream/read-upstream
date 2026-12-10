@@ -264,7 +264,6 @@ async function ClubRow({ clubs }: { clubs: HomeClub[] }) {
     <BookCarousel
       label="Books existing Read Upstream book clubs have read"
       center={center + 0.5}
-      drift
       books={items.map((b, i) => ({ t: b.t, a: b.a, src: covers[i], note: b.note, href: clubReadHref(b.t, added) }))}
     />
   );
@@ -276,7 +275,6 @@ function ClubRowFallback({ clubs }: { clubs: HomeClub[] }) {
     <BookCarousel
       label="Books existing Read Upstream book clubs have read"
       center={center + 0.5}
-      drift
       books={items.map((b) => ({ t: b.t, a: b.a, src: b.cover, note: b.note, href: clubReadHref(b.t) }))}
     />
   );
@@ -294,7 +292,6 @@ function BookRow({ label, by, books, center, note }: { label: string; by?: strin
         <BookCarousel
           label={name}
           center={center}
-          drift
           books={books.map((b) => {
             const hit = bookByTitle(b.t);
             return { t: b.t, a: b.a, src: catalogCover(b), note: note(b), href: hit ? bookHref(hit) : undefined };
@@ -431,7 +428,7 @@ export default async function Home() {
 
       <section className="page pb-12 pt-10" aria-labelledby="why">
         <p className="eyebrow">Why it matters</p>
-        <h2 id="why" className="mt-2 max-w-3xl text-title">
+        <h2 id="why" className="mt-2 max-w-reading text-title">
           Reading is losing to the feed, and kids are losing the most.
         </h2>
         <p className="serif mt-4 max-w-2xl text-heading leading-snug">The decline of reading is the biggest cultural shift of our time.</p>
@@ -442,7 +439,7 @@ export default async function Home() {
             return (
               <li
                 key={s.figure}
-                className={`flex flex-col rounded-lg border p-5 ${s.highlight ? "border-band bg-band text-on-band" : "border-line bg-surface"}`}
+                className={`flex flex-col rounded-lg border p-5 ${s.highlight ? "band border-band" : "border-line bg-surface"}`}
               >
                 <div className={`self-start ${s.highlight ? "rounded-md bg-page p-1" : ""}`}>
                   <Icon className="size-10" />
@@ -464,7 +461,7 @@ export default async function Home() {
             label={`Quotes from ${BOOK.title}`}
             cover={
               <a href={BOOK.url} aria-label={`${BOOK.title} by ${BOOK.author}`}>
-                <Cover src={bookCover(BOOK.title, BOOK.cover)} title={BOOK.title} author={BOOK.author} className="w-28 text-[12px] shadow-md sm:w-36" />
+                <Cover src={bookCover(BOOK.title, BOOK.cover)} title={BOOK.title} author={BOOK.author} className="w-28 shadow-md sm:w-36" />
               </a>
             }
             slides={[
@@ -522,7 +519,7 @@ export default async function Home() {
 
       <section className="page pb-4 pt-14">
         <p className="eyebrow">Our mission</p>
-        <h2 id="tools" className="serif mt-2 max-w-3xl text-title">Every tool a book club needs, free and open forever.</h2>
+        <h2 id="tools" className="serif mt-2 max-w-reading text-title">Every tool a book club needs, free and open forever.</h2>
         <p className="mt-4 max-w-2xl text-lg">
           Read Upstream is open source: anyone can read its code and use its book data, and{" "}
           <Link href="/developers" className="link">developers can build on it</Link>.
@@ -578,7 +575,7 @@ export default async function Home() {
                             {focus.length > 0 && <p className="text-sm text-fg-muted">Mostly reads {focus.join(", ")}</p>}
                           </div>
                           {upcoming && c.open_signup && (
-                            <Link href={`/c/${c.slug}`} className="btn-secondary min-h-10 shrink-0 whitespace-nowrap px-3 text-sm">Sign up</Link>
+                            <Link href={`/c/${c.slug}`} className="btn-secondary btn-sm shrink-0 whitespace-nowrap">Sign up</Link>
                           )}
                         </li>
                       );
@@ -619,7 +616,7 @@ export default async function Home() {
                   ) : (
                     <p className={`mt-2 flex items-center border-y border-line py-3 text-sm text-fg-muted ${ROW_H}`}>None scheduled yet.</p>
                   )}
-                  <Link href="/read-a-thons" className={`btn-secondary min-h-10 whitespace-nowrap px-3 text-sm ${BTN_GAP}`}>
+                  <Link href="/read-a-thons" className={`btn-secondary btn-sm whitespace-nowrap ${BTN_GAP}`}>
                     {marathons.length > shownMarathons.length ? `See all ${marathons.length} read-a-thons` : "Plan a read-a-thon"}
                   </Link>
                 </div>
@@ -648,7 +645,7 @@ export default async function Home() {
                 </div>
               </div>
             </div>
-            <div className="mt-8 max-w-3xl">
+            <div className="mt-8 max-w-reading">
               <p className="label">Some of the {lists.length} lists so far</p>
               <ul className="mt-2 divide-y divide-line border-y border-line">
                 {noteworthy.map((l) => (
@@ -690,7 +687,7 @@ export default async function Home() {
             lead="Four steps to get going, and one simple way to run every meeting after that."
           >
             <video
-              className="aspect-video w-full max-w-3xl rounded-lg border border-line bg-page"
+              className="aspect-video w-full max-w-reading rounded-lg border border-line bg-page"
               src="/video/how-a-club-works.mp4"
               poster="/video/how-a-club-works.jpg"
               controls
@@ -698,12 +695,9 @@ export default async function Home() {
               playsInline
               preload="metadata"
             />
-            <details className="group mt-6 max-w-3xl rounded-lg border border-line bg-surface">
-              <summary className="flex min-h-12 cursor-pointer list-none items-center justify-between gap-3 px-4 font-semibold [&::-webkit-details-marker]:hidden">
-                Read the steps instead
-                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true" className="transition-transform group-open:rotate-180"><path d="M6 9l6 6 6-6" /></svg>
-              </summary>
-              <div className="space-y-8 border-t border-line px-4 py-6">
+            <details className="disclosure mt-6 max-w-reading">
+              <summary>Read the steps instead</summary>
+              <div className="space-y-8 border-t border-line pt-6">
                 <StepCards label="Starting a book club" items={STEPS} icons={STEP_ICONS} />
                 <StepCards label="How a meeting runs" items={FORMAT} icons={FORMAT_ICONS} />
               </div>
@@ -734,7 +728,7 @@ export default async function Home() {
       {/* The last two bands share one current, so it runs unbroken from the top of the first to the bottom of the second.
           -mb-12 cancels the footer's top margin here, so the white band meets the footer with no gap. */}
       <div className="relative mt-6 -mb-12 overflow-hidden">
-        <section className="bg-band py-16 text-on-band" aria-labelledby="marathons-h">
+        <section className="band py-16" aria-labelledby="marathons-h">
           <div className="page relative z-10">
             <p className="eyebrow !text-on-band/70">Also free</p>
             <h2 id="marathons-h" className="mt-2 max-w-2xl text-title text-on-band">Read a whole book aloud, together</h2>
@@ -742,7 +736,7 @@ export default async function Home() {
               The lists help you choose what to read. A read-a-thon is how you read one thing all the way through: a group, one voice
               at a time, cover to cover in a day or a weekend. Plans with done-by times, a pacing calculator and invites.
             </p>
-            <Link href="/read-a-thons" className="btn mt-8 border-[1.5px] border-on-band text-on-band hover:bg-on-band hover:text-band">
+            <Link href="/read-a-thons" className="btn-secondary mt-8">
               See the read-a-thons
             </Link>
           </div>

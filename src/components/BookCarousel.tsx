@@ -2,6 +2,7 @@
 import { useEffect, useRef, useState, type ReactNode } from "react";
 import Link from "next/link";
 import { Cover } from "@/components/Cover";
+import { CoverBox } from "@/components/BookTile";
 import { Stars } from "@/components/Stars";
 
 /**
@@ -21,27 +22,24 @@ export type CarouselBook = {
 };
 
 /**
- * The design system's book row: use it for every horizontal list of book covers.
- * A full-width row of books that opens centred on `center` (the best book; x.5 centres between two) and loops:
+ * The design system's book row: use it for every horizontal list of book covers. There is one way a book row
+ * behaves, so it has no switches: it always runs the full width of the device (the window, or the screen of a
+ * <DemoPhone>), and it always drifts slowly left on its own, like a current carrying the books past.
+ * It opens centred on `center` (the best book; x.5 centres between two) and loops:
  * scroll far enough either way and you come back round to where you started.
+ * The drift stops while someone hovers, touches, scrolls or tabs into it, and for anyone who asks for less motion.
  * The list is drawn three times; when you settle in the outer copies we jump, unseen, to the same spot in the middle one.
- * When every book fits on screen at once there's nothing to scroll: the books just sit in a row, from the left.
+ * When every book fits on screen at once there's nothing to scroll: the books sit still in a row, lined up with the page text.
  */
 export function BookCarousel({
   books,
   center = (books.length - 1) / 2,
   label,
-  bleed = true,
-  drift = false,
 }: {
   books: CarouselBook[];
   /** Index to open on; defaults to the middle. */
   center?: number;
   label: string;
-  /** Run edge to edge of the window (the default), or stay inside its container. */
-  bleed?: boolean;
-  /** Drift slowly to the right on its own. It stops while someone hovers, touches, scrolls or tabs into it, and for anyone who asks for less motion. */
-  drift?: boolean;
 }) {
   const ref = useRef<HTMLDivElement>(null);
   const [ready, setReady] = useState(false);
@@ -108,7 +106,7 @@ export function BookCarousel({
 
   useEffect(() => {
     const el = ref.current;
-    if (!el || !drift || !ready || fits) return;
+    if (!el || !ready || fits) return;
     if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
     const SPEED = 18; // pixels a second: slow enough to read the titles going by
     let pos = el.scrollLeft;
@@ -149,7 +147,7 @@ export function BookCarousel({
       el.removeEventListener("touchstart", pause);
       el.removeEventListener("wheel", pause);
     };
-  }, [drift, ready, fits]);
+  }, [ready, fits]);
 
   const nudge = (dir: 1 | -1) => {
     const el = ref.current;
@@ -158,7 +156,8 @@ export function BookCarousel({
   };
 
   return (
-    <div className={`relative ${bleed ? "mx-[calc(50%-50vw)]" : ""}`}>
+    // Edge to edge of the device: --device-w is the window (100vw) on the site and the phone's screen inside <DemoPhone>.
+    <div className="relative mx-[calc(50%-var(--device-w,100vw)/2)]">
       <div
         ref={ref}
         role="region"
@@ -167,7 +166,7 @@ export function BookCarousel({
         className={`overflow-x-auto pb-3 [scrollbar-width:none] focus-visible:outline-2 focus-visible:outline-accent ${ready ? "opacity-100" : "opacity-0"} transition-opacity duration-300`}
       >
         {/* Edge to edge but only a few books: start them where the page's text starts, not at the window's edge. */}
-        <ol className={`flex w-max gap-4 ${fits && bleed ? "pr-2 pl-[max(1rem,calc((100vw_-_var(--container-page))_/_2_+_1rem))]" : "px-2"}`}>
+        <ol className={`flex w-max gap-4 ${fits ? "pr-2 pl-[max(1rem,calc((var(--device-w,100vw)_-_var(--container-page))_/_2_+_1rem))]" : "px-2"}`}>
           {(fits ? [1] : [0, 1, 2]).flatMap((c) =>
             books.map((b, i) => (
               <li
@@ -205,9 +204,9 @@ function BookBody({ b }: { b: CarouselBook }) {
     <>
       {/* Every cover sits on one baseline, the bottom of a 2:3 box, so the text under square and wide
           covers lines up with the rest of the row. */}
-      <div className="flex aspect-[2/3] w-full flex-col justify-end">
-        <Cover src={b.src} title={b.t} author={b.a} className="w-full text-[10px]" />
-      </div>
+      <CoverBox className="w-full">
+        <Cover src={b.src} title={b.t} author={b.a} className="w-full" />
+      </CoverBox>
       <p className="mt-2 line-clamp-2 min-h-[2.5em] leading-tight text-fg" title={b.a ? `${b.t}, ${b.a}` : b.t}>
         <span className="font-semibold">{b.t}</span>
         {b.a && <span className="text-fg-muted"> {b.a}</span>}

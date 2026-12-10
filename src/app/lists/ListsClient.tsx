@@ -219,7 +219,7 @@ export function ListsClient({ facts, clubListed, clubBooks }: Props) {
           {ranked.slice(0, shown).map(({ b, hits }, i) => (
             <li key={b.id} className="flex gap-4 py-4">
               <span className="w-7 shrink-0 pt-1 text-right text-sm font-semibold text-fg-muted">{i + 1}</span>
-              <Cover src={b.slug ? b.cover : catalogCover(b)} title={b.t} author={b.a} className="w-14 self-start text-[8px] sm:w-16" />
+              <Cover src={b.slug ? b.cover : catalogCover(b)} title={b.t} author={b.a} className="w-14 self-start sm:w-16" />
               <div className="min-w-0 flex-1">
                 <h3 className="text-lg leading-snug"><Link href={`/books/${b.slug ?? SLUG.get(b.id)}`} className="hover:underline">{b.t}</Link></h3>
                 <p className="text-fg-muted">

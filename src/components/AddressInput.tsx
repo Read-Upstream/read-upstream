@@ -115,7 +115,7 @@ export function AddressInput({
         className="field"
       />
       {open && items.length > 0 && (
-        <ul id={listId} role="listbox" className="absolute inset-x-0 z-20 mt-1 divide-y divide-line overflow-hidden rounded-lg border border-line bg-surface shadow-lg">
+        <ul id={listId} role="listbox" className="absolute inset-x-0 z-20 mt-1 result-list shadow-lg">
           {items.map((s, i) => (
             <li
               key={s.id}

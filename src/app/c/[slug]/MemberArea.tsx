@@ -61,7 +61,7 @@ export function ProposalList({
     <ul className="space-y-3">
       {proposals.map((p) => (
         <li key={p.id} className="flex gap-3">
-          <Cover src={p.cover_url} title={p.title} author={p.author} className="w-12 text-[6px]" />
+          <Cover src={p.cover_url} title={p.title} author={p.author} className="w-12" />
           <div className="min-w-0 flex-1">
             <p className="serif text-lg leading-tight">{p.title}</p>
             {p.author && <p className="text-sm text-fg-muted">{p.author}</p>}
@@ -197,7 +197,6 @@ export function MemberArea({
           {groups.length ? (
             <BookCarousel
               label="Proposed books"
-              drift
               center={0}
               books={groups.map((g) => {
                 const first = g.items[0];
@@ -289,7 +288,6 @@ export function MemberArea({
           <div className="mt-4">
             <BookCarousel
               label="This week's switch-up picks"
-              drift
               books={picks.map((p) => {
                 const already = proposals.some((x) => x.title.toLowerCase() === p.title.toLowerCase());
                 return {

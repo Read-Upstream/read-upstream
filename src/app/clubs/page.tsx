@@ -92,7 +92,7 @@ export default async function ClubsPage() {
   return (
     <div className="page py-10 sm:py-14">
       <p className="eyebrow">The network</p>
-      <h1 className="mt-2 max-w-3xl text-title">What clubs are reading</h1>
+      <h1 className="mt-2 max-w-reading text-title">What clubs are reading</h1>
       <p className="mt-3 max-w-2xl text-lg">
         Book clubs led by parents, keeping their families reading. Every club&rsquo;s shelf, ratings and the questions its books
         raised are open to the others, so your next pick is never a guess.
@@ -111,7 +111,7 @@ export default async function ClubsPage() {
             const shelf = past.slice(-4).reverse();
             return (
               <li key={c.id}>
-                <Link href={`/c/${c.slug}`} className="card flex h-full flex-col p-5 no-underline transition-colors hover:border-fg">
+                <Link href={`/c/${c.slug}`} className="card-link flex h-full flex-col p-5">
                   <div className="flex items-center gap-3">
                     <AudienceIcon audience={c.audience} size={36} />
                     <p className="eyebrow">{AUDIENCE_LABEL[c.audience]}{c.ages ? ` · ${c.ages}` : ""}</p>
@@ -130,7 +130,7 @@ export default async function ClubsPage() {
                   {shelf.length > 0 && (
                     <div className="mt-4 flex gap-2">
                       {shelf.map((m) => (
-                        <Cover key={m.id} src={m.book_cover_url} title={m.book_title!} author={m.book_author} className="w-12 text-[6px]" />
+                        <Cover key={m.id} src={m.book_cover_url} title={m.book_title!} author={m.book_author} className="w-12" />
                       ))}
                     </div>
                   )}
@@ -140,7 +140,7 @@ export default async function ClubsPage() {
                       <ul className="mt-2 space-y-2">
                         {ahead.map((m) => (
                           <li key={m.id} className="flex items-center gap-3">
-                            <Cover src={m.book_cover_url} title={m.book_title!} author={m.book_author} className="w-9 shrink-0 text-[5px]" />
+                            <Cover src={m.book_cover_url} title={m.book_title!} author={m.book_author} className="w-9 shrink-0" />
                             <div className="min-w-0 text-sm leading-tight">
                               <p className="font-semibold text-fg">{m.book_title}</p>
                               <p className="text-fg-muted">{[m.book_author, publicDateLabel(m)].filter(Boolean).join(" · ")}</p>
@@ -186,7 +186,7 @@ export default async function ClubsPage() {
               const avg = rated.length ? Math.round((rated.reduce((a, b) => a + b, 0) / rated.length) * 2) / 2 : null;
               return (
                 <li key={first.id} className="flex items-center gap-4 py-3">
-                  <Cover src={first.book_cover_url} title={first.book_title!} author={first.book_author} className="w-10 text-[5px]" />
+                  <Cover src={first.book_cover_url} title={first.book_title!} author={first.book_author} className="w-10" />
                   <div className="min-w-0 flex-1">
                     <p className="serif text-lg leading-tight">{first.book_title}</p>
                     <p className="text-sm text-fg-muted">{[...new Set(rs.map((r) => r.club.name))].join(", ")}</p>
@@ -235,8 +235,8 @@ function ReadCard({ r }: { r: Read }) {
   const label = publicDateLabel(r.m);
   return (
     <li>
-      <Link href={`/c/${r.club.slug}#m${r.m.number}`} className="card flex h-full gap-4 p-4 no-underline transition-colors hover:border-fg">
-        <Cover src={r.m.book_cover_url} title={r.m.book_title!} author={r.m.book_author} className="w-16 text-[8px]" />
+      <Link href={`/c/${r.club.slug}#m${r.m.number}`} className="card-link flex h-full gap-4 p-4">
+        <Cover src={r.m.book_cover_url} title={r.m.book_title!} author={r.m.book_author} className="w-16" />
         <div className="min-w-0">
           <p className="text-sm text-fg-muted">{r.club.name}{label ? ` · ${label}` : ""}</p>
           <p className="serif text-lg leading-tight text-fg">{r.m.book_title}</p>

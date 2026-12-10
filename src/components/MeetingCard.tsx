@@ -84,7 +84,7 @@ export function MeetingHeader({ m, time, tz, big = false }: { m: Meeting; time?:
         src={m.book_cover_url}
         title={m.book_title ?? "Book to be chosen"}
         author={m.book_author}
-        className={big ? "w-24 text-[11px] sm:w-28" : "w-16 text-[9px]"}
+        className={big ? "w-24 sm:w-28" : "w-16"}
       />
       <div className="min-w-0">
         <MeetingWhen m={m} time={time} tz={tz} />

@@ -1,5 +1,5 @@
-import Link from "next/link";
 import type { Metadata } from "next";
+import { BookGrid, BookTile } from "@/components/BookTile";
 import { Cover } from "@/components/Cover";
 import { allGuides } from "@/data/book-guides";
 import { BOOKS, bookBySlug, bookHref, coverFor, LISTS } from "@/lib/books";
@@ -36,33 +36,21 @@ export default async function BooksPage() {
       <section className="mt-12" aria-labelledby="guided-h">
         <h2 id="guided-h" className="text-headline">With a club guide</h2>
         <p className="mt-2 max-w-2xl text-fg-muted">Summary, kids notes and discussion questions. {guides.length.toLocaleString()} books so far; the most-listed are below.</p>
-        <ul className="mt-5 grid grid-cols-2 gap-5 sm:grid-cols-3 lg:grid-cols-6">
+        <BookGrid className="mt-5">
           {guided.map((b) => (
-            <li key={b!.id}>
-              <Link href={bookHref(b!)} className="group block">
-                <Cover src={coverFor(b!)} title={b!.t} author={b!.a} className="w-full text-[9px]" />
-                <span className="mt-2 block text-sm font-semibold group-hover:underline">{b!.t}</span>
-                <span className="block text-xs text-fg-muted">{b!.a}</span>
-              </Link>
-            </li>
+            <BookTile key={b!.id} href={bookHref(b!)} cover={<Cover src={coverFor(b!)} title={b!.t} author={b!.a} className="w-full" />} title={b!.t} lines={[b!.a]} />
           ))}
-        </ul>
+        </BookGrid>
       </section>
 
       <section className="mt-12" aria-labelledby="top-h">
         <h2 id="top-h" className="text-headline">On the most lists</h2>
         <p className="mt-2 max-w-2xl text-fg-muted">The {top.length} books named by five or more lists.</p>
-        <ul className="mt-5 grid grid-cols-3 gap-5 sm:grid-cols-4 lg:grid-cols-8">
+        <BookGrid className="mt-5">
           {top.map((b) => (
-            <li key={b.id}>
-              <Link href={bookHref(b)} className="group block">
-                <Cover src={coverFor(b)} title={b.t} author={b.a} className="w-full text-[8px]" />
-                <span className="mt-2 block text-xs font-semibold group-hover:underline">{b.t}</span>
-                <span className="block text-xs text-fg-muted">{b.l.length} lists</span>
-              </Link>
-            </li>
+            <BookTile key={b.id} href={bookHref(b)} cover={<Cover src={coverFor(b)} title={b.t} author={b.a} className="w-full" />} title={b.t} lines={[`${b.l.length} lists`]} />
           ))}
-        </ul>
+        </BookGrid>
       </section>
     </div>
   );
