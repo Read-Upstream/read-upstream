@@ -1,0 +1,506 @@
+{
+ "slug": "gullivers-travels",
+ "source": {
+  "name": "Project Gutenberg",
+  "id": 829,
+  "title": "Gulliver's Travels into Several Remote Nations of the World",
+  "url": "https://www.gutenberg.org/ebooks/829"
+ },
+ "method": "full-text",
+ "auto": true,
+ "role": "page",
+ "label": null,
+ "words": 103335,
+ "sentences": 2786,
+ "hours_silent": 6.9,
+ "hours_aloud": 11.5,
+ "difficulty": {
+  "fk_grade": 15.4,
+  "words_per_sentence": 37.1,
+  "median_sentence": 31.0,
+  "long_sentence_share": 0.369,
+  "syllables_per_word": 1.4
+ },
+ "sentence_hist": [
+  0.0352,
+  0.0524,
+  0.0729,
+  0.103,
+  0.112,
+  0.1131,
+  0.1615,
+  0.1317,
+  0.2182
+ ],
+ "dialogue_share": 0.208,
+ "generated": "2026-12-10",
+ "vocabulary": {
+  "unique_words": 8086,
+  "ttr_1000": 0.436,
+  "rare_share": 0.0319,
+  "distinctive": [
+   {
+    "w": "loadstone",
+    "n": 9
+   },
+   {
+    "w": "lenity",
+    "n": 8
+   },
+   {
+    "w": "awaked",
+    "n": 10
+   },
+   {
+    "w": "countenances",
+    "n": 8
+   },
+   {
+    "w": "forbear",
+    "n": 21
+   },
+   {
+    "w": "bigness",
+    "n": 17
+   },
+   {
+    "w": "whereof",
+    "n": 51
+   },
+   {
+    "w": "entreated",
+    "n": 13
+   },
+   {
+    "w": "infallibly",
+    "n": 12
+   },
+   {
+    "w": "victuals",
+    "n": 9
+   },
+   {
+    "w": "employments",
+    "n": 8
+   },
+   {
+    "w": "beheld",
+    "n": 20
+   },
+   {
+    "w": "contrive",
+    "n": 9
+   },
+   {
+    "w": "corruptions",
+    "n": 9
+   },
+   {
+    "w": "domestics",
+    "n": 8
+   },
+   {
+    "w": "sorrel",
+    "n": 17
+   },
+   {
+    "w": "contrivance",
+    "n": 8
+   },
+   {
+    "w": "durst",
+    "n": 19
+   },
+   {
+    "w": "dominions",
+    "n": 20
+   },
+   {
+    "w": "endeavoured",
+    "n": 10
+   },
+   {
+    "w": "brutes",
+    "n": 13
+   },
+   {
+    "w": "conjectured",
+    "n": 10
+   },
+   {
+    "w": "whereupon",
+    "n": 31
+   },
+   {
+    "w": "fastened",
+    "n": 29
+   }
+  ],
+  "words_to_know": [
+   {
+    "w": "whereof",
+    "n": 51
+   },
+   {
+    "w": "whence",
+    "n": 32
+   },
+   {
+    "w": "whereupon",
+    "n": 31
+   },
+   {
+    "w": "fastened",
+    "n": 29
+   },
+   {
+    "w": "prodigious",
+    "n": 22
+   },
+   {
+    "w": "forbear",
+    "n": 21
+   },
+   {
+    "w": "countenance",
+    "n": 21
+   },
+   {
+    "w": "dominions",
+    "n": 20
+   },
+   {
+    "w": "beheld",
+    "n": 20
+   },
+   {
+    "w": "durst",
+    "n": 19
+   },
+   {
+    "w": "sorrel",
+    "n": 17
+   },
+   {
+    "w": "seamen",
+    "n": 17
+   },
+   {
+    "w": "particulars",
+    "n": 17
+   },
+   {
+    "w": "contrived",
+    "n": 16
+   },
+   {
+    "w": "handkerchief",
+    "n": 15
+   },
+   {
+    "w": "ventured",
+    "n": 14
+   },
+   {
+    "w": "humbly",
+    "n": 14
+   },
+   {
+    "w": "heartily",
+    "n": 14
+   },
+   {
+    "w": "vices",
+    "n": 13
+   },
+   {
+    "w": "odious",
+    "n": 13
+   },
+   {
+    "w": "brutes",
+    "n": 13
+   },
+   {
+    "w": "astonishment",
+    "n": 13
+   },
+   {
+    "w": "reckoned",
+    "n": 11
+   },
+   {
+    "w": "mortals",
+    "n": 11
+   },
+   {
+    "w": "hanger",
+    "n": 11
+   },
+   {
+    "w": "countrymen",
+    "n": 11
+   },
+   {
+    "w": "voyages",
+    "n": 10
+   },
+   {
+    "w": "signify",
+    "n": 10
+   },
+   {
+    "w": "endeavoured",
+    "n": 10
+   },
+   {
+    "w": "disagreeable",
+    "n": 10
+   }
+  ]
+ },
+ "chapters": [
+  {
+   "n": 1,
+   "label": "PART IV.",
+   "title": null,
+   "words": 28854,
+   "aloud_min": 192,
+   "silent_min": 115
+  },
+  {
+   "n": 2,
+   "label": "PART I.",
+   "title": null,
+   "words": 23858,
+   "aloud_min": 159,
+   "silent_min": 95
+  },
+  {
+   "n": 3,
+   "label": "PART II.",
+   "title": null,
+   "words": 27069,
+   "aloud_min": 180,
+   "silent_min": 108
+  },
+  {
+   "n": 4,
+   "label": "PART III.",
+   "title": "A VOYAGE TO LAPUTA, BALNIBARBI, GLUBBDUBDRIB, LUGGNAGG AND",
+   "words": 23554,
+   "aloud_min": 157,
+   "silent_min": 94
+  }
+ ],
+ "first_line": "The author sets out as captain of a ship.",
+ "arc": {
+  "points": [
+   -0.993,
+   -1.12,
+   -1.214,
+   -1.332,
+   -1.392,
+   -1.437,
+   -1.526,
+   -1.653,
+   -1.817,
+   -1.86,
+   -1.745,
+   -1.62,
+   -1.371,
+   -1.19,
+   -1.066,
+   -0.902,
+   -0.69,
+   -0.396,
+   -0.195,
+   -0.09,
+   0.016,
+   0.014,
+   0.123,
+   0.204,
+   0.301,
+   0.38,
+   0.439,
+   0.469,
+   0.58,
+   0.769,
+   1.007,
+   1.102,
+   1.223,
+   1.346,
+   1.455,
+   1.584,
+   1.741,
+   1.797,
+   1.674,
+   1.492,
+   1.38,
+   1.338,
+   1.258,
+   1.166,
+   0.911,
+   0.652,
+   0.372,
+   0.167,
+   -0.021,
+   -0.215,
+   -0.402,
+   -0.607,
+   -0.779,
+   -0.799,
+   -0.816,
+   -0.778,
+   -0.676,
+   -0.57,
+   -0.445,
+   -0.417,
+   -0.315,
+   -0.256,
+   -0.203,
+   -0.157,
+   -0.11,
+   -0.155,
+   -0.166,
+   -0.198,
+   -0.193,
+   -0.318,
+   -0.399,
+   -0.547,
+   -0.66,
+   -0.808,
+   -0.849,
+   -0.93,
+   -0.974,
+   -1.024,
+   -0.982,
+   -0.952,
+   -0.824,
+   -0.69,
+   -0.42,
+   -0.245,
+   0.002,
+   0.221,
+   0.423,
+   0.675,
+   1.014,
+   1.242,
+   1.395,
+   1.4,
+   1.455,
+   1.444,
+   1.426,
+   1.493,
+   1.486,
+   1.362,
+   1.275,
+   1.236
+  ],
+  "chapter_marks": [
+   0.0,
+   27.92,
+   51.01,
+   77.21
+  ],
+  "method": "VADER sentence sentiment, 100 equal slices, smoothed, z-scored"
+ },
+ "cast": {
+  "nodes": [
+   {
+    "id": "Glumdalclitch",
+    "mentions": 49,
+    "first_chapter": 3,
+    "by_chapter": [
+     0,
+     0,
+     49,
+     0
+    ]
+   },
+   {
+    "id": "England",
+    "mentions": 44,
+    "first_chapter": 1,
+    "by_chapter": [
+     12,
+     7,
+     21,
+     4
+    ]
+   },
+   {
+    "id": "Europe",
+    "mentions": 44,
+    "first_chapter": 1,
+    "by_chapter": [
+     11,
+     6,
+     16,
+     11
+    ]
+   },
+   {
+    "id": "Blefuscu",
+    "mentions": 33,
+    "first_chapter": 2,
+    "by_chapter": [
+     0,
+     33,
+     0,
+     0
+    ]
+   },
+   {
+    "id": "Lilliput",
+    "mentions": 17,
+    "first_chapter": 2,
+    "by_chapter": [
+     0,
+     13,
+     4,
+     0
+    ]
+   },
+   {
+    "id": "Luggnagg",
+    "mentions": 17,
+    "first_chapter": 4,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     17
+    ]
+   }
+  ],
+  "edges": [
+   {
+    "a": "England",
+    "b": "Glumdalclitch",
+    "w": 8
+   },
+   {
+    "a": "England",
+    "b": "Europe",
+    "w": 6
+   },
+   {
+    "a": "Europe",
+    "b": "Glumdalclitch",
+    "w": 5
+   },
+   {
+    "a": "Blefuscu",
+    "b": "Lilliput",
+    "w": 4
+   },
+   {
+    "a": "Europe",
+    "b": "Luggnagg",
+    "w": 2
+   }
+  ],
+  "method": "Name mentions; two characters are linked when named in the same paragraph (2+ times). Names found automatically: the most-named capitalised words, which can include places."
+ }
+}

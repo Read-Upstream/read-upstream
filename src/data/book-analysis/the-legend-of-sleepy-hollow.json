@@ -1,0 +1,409 @@
+{
+ "slug": "the-legend-of-sleepy-hollow",
+ "source": {
+  "name": "Project Gutenberg",
+  "id": 41,
+  "title": "The Legend of Sleepy Hollow",
+  "url": "https://www.gutenberg.org/ebooks/41"
+ },
+ "method": "full-text",
+ "auto": true,
+ "role": "page",
+ "label": null,
+ "words": 12343,
+ "sentences": 348,
+ "hours_silent": 0.8,
+ "hours_aloud": 1.4,
+ "difficulty": {
+  "fk_grade": 14.9,
+  "words_per_sentence": 35.5,
+  "median_sentence": 33.0,
+  "long_sentence_share": 0.351,
+  "syllables_per_word": 1.41
+ },
+ "sentence_hist": [
+  0.0316,
+  0.0431,
+  0.0805,
+  0.0977,
+  0.0718,
+  0.1178,
+  0.2328,
+  0.1408,
+  0.1839
+ ],
+ "dialogue_share": 0.013,
+ "generated": "2026-12-10",
+ "vocabulary": {
+  "unique_words": 3218,
+  "ttr_1000": 0.492,
+  "rare_share": 0.0708,
+  "distinctive": [
+   {
+    "w": "schoolmaster",
+    "n": 8
+   },
+   {
+    "w": "steed",
+    "n": 11
+   },
+   {
+    "w": "schoolhouse",
+    "n": 10
+   },
+   {
+    "w": "goblin",
+    "n": 8
+   },
+   {
+    "w": "brook",
+    "n": 14
+   },
+   {
+    "w": "saddle",
+    "n": 9
+   },
+   {
+    "w": "haunted",
+    "n": 9
+   },
+   {
+    "w": "cakes",
+    "n": 8
+   },
+   {
+    "w": "tales",
+    "n": 8
+   },
+   {
+    "w": "forth",
+    "n": 11
+   },
+   {
+    "w": "neighborhood",
+    "n": 13
+   },
+   {
+    "w": "trees",
+    "n": 15
+   },
+   {
+    "w": "bridge",
+    "n": 16
+   },
+   {
+    "w": "broad",
+    "n": 8
+   },
+   {
+    "w": "horse",
+    "n": 12
+   },
+   {
+    "w": "tree",
+    "n": 14
+   },
+   {
+    "w": "carried",
+    "n": 8
+   },
+   {
+    "w": "foot",
+    "n": 9
+   },
+   {
+    "w": "evening",
+    "n": 8
+   },
+   {
+    "w": "church",
+    "n": 14
+   },
+   {
+    "w": "scene",
+    "n": 9
+   },
+   {
+    "w": "favorite",
+    "n": 9
+   },
+   {
+    "w": "passed",
+    "n": 8
+   },
+   {
+    "w": "master",
+    "n": 8
+   }
+  ],
+  "words_to_know": [
+   {
+    "w": "steed",
+    "n": 11
+   },
+   {
+    "w": "schoolhouse",
+    "n": 10
+   },
+   {
+    "w": "schoolmaster",
+    "n": 8
+   },
+   {
+    "w": "spectre",
+    "n": 6
+   },
+   {
+    "w": "pedagogue",
+    "n": 6
+   },
+   {
+    "w": "beheld",
+    "n": 6
+   },
+   {
+    "w": "drowsy",
+    "n": 5
+   },
+   {
+    "w": "churchyard",
+    "n": 5
+   },
+   {
+    "w": "beset",
+    "n": 5
+   },
+   {
+    "w": "witching",
+    "n": 4
+   },
+   {
+    "w": "piazza",
+    "n": 4
+   },
+   {
+    "w": "heiress",
+    "n": 4
+   },
+   {
+    "w": "fluttered",
+    "n": 4
+   },
+   {
+    "w": "dismal",
+    "n": 4
+   },
+   {
+    "w": "bosom",
+    "n": 4
+   },
+   {
+    "w": "trampled",
+    "n": 3
+   },
+   {
+    "w": "stripling",
+    "n": 3
+   },
+   {
+    "w": "repose",
+    "n": 3
+   },
+   {
+    "w": "pommel",
+    "n": 3
+   },
+   {
+    "w": "mingled",
+    "n": 3
+   },
+   {
+    "w": "itinerant",
+    "n": 3
+   },
+   {
+    "w": "haunts",
+    "n": 3
+   },
+   {
+    "w": "goblins",
+    "n": 3
+   },
+   {
+    "w": "frolic",
+    "n": 3
+   },
+   {
+    "w": "fancied",
+    "n": 3
+   },
+   {
+    "w": "excepting",
+    "n": 3
+   },
+   {
+    "w": "errant",
+    "n": 3
+   },
+   {
+    "w": "endeavored",
+    "n": 3
+   },
+   {
+    "w": "dashed",
+    "n": 3
+   },
+   {
+    "w": "dames",
+    "n": 3
+   }
+  ]
+ },
+ "chapters": [
+  {
+   "n": 1,
+   "label": "Whole book",
+   "title": null,
+   "words": 12343,
+   "aloud_min": 82,
+   "silent_min": 49
+  }
+ ],
+ "first_line": "A pleasing land of drowsy head it was, Of dreams that wave before the half-shut eye; And of gay castles in the clouds that pass, Forever flushing round a summer sky.",
+ "arc": {
+  "points": [
+   -0.98,
+   -0.9,
+   -0.882,
+   -0.822,
+   -0.746,
+   -0.64,
+   -0.416,
+   -0.187,
+   -0.053,
+   0.077,
+   0.232,
+   0.429,
+   0.538,
+   0.533,
+   0.425,
+   0.253,
+   -0.032,
+   -0.286,
+   -0.544,
+   -0.834,
+   -1.128,
+   -1.288,
+   -1.269,
+   -1.094,
+   -0.853,
+   -0.475,
+   -0.061,
+   0.367,
+   0.79,
+   1.217,
+   1.529,
+   1.706,
+   1.761,
+   1.802,
+   1.811,
+   1.744,
+   1.647,
+   1.51,
+   1.32,
+   1.154,
+   1.05,
+   1.019,
+   0.922,
+   0.745,
+   0.613,
+   0.458,
+   0.41,
+   0.461,
+   0.52,
+   0.541,
+   0.52,
+   0.544,
+   0.66,
+   0.796,
+   0.972,
+   1.049,
+   1.06,
+   1.059,
+   1.111,
+   1.165,
+   1.187,
+   1.137,
+   0.995,
+   0.838,
+   0.701,
+   0.552,
+   0.414,
+   0.198,
+   -0.054,
+   -0.282,
+   -0.479,
+   -0.58,
+   -0.716,
+   -0.85,
+   -0.978,
+   -1.143,
+   -1.28,
+   -1.363,
+   -1.431,
+   -1.514,
+   -1.619,
+   -1.65,
+   -1.687,
+   -1.718,
+   -1.686,
+   -1.657,
+   -1.574,
+   -1.477,
+   -1.338,
+   -1.211,
+   -1.086,
+   -0.902,
+   -0.685,
+   -0.488,
+   -0.213,
+   -0.068,
+   0.02,
+   0.102,
+   0.221,
+   0.333
+  ],
+  "chapter_marks": [
+   0.0
+  ],
+  "method": "VADER sentence sentiment, 100 equal slices, smoothed, z-scored"
+ },
+ "cast": {
+  "nodes": [
+   {
+    "id": "Ichabod",
+    "mentions": 47,
+    "first_chapter": 1,
+    "by_chapter": [
+     47
+    ]
+   },
+   {
+    "id": "Van",
+    "mentions": 25,
+    "first_chapter": 1,
+    "by_chapter": [
+     25
+    ]
+   }
+  ],
+  "edges": [
+   {
+    "a": "Ichabod",
+    "b": "Van",
+    "w": 14
+   }
+  ],
+  "method": "Name mentions; two characters are linked when named in the same paragraph (2+ times). Names found automatically: the most-named capitalised words, which can include places."
+ }
+}

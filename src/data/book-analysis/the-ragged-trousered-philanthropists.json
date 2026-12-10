@@ -1,0 +1,2079 @@
+{
+ "slug": "the-ragged-trousered-philanthropists",
+ "source": {
+  "name": "Project Gutenberg",
+  "id": 3608,
+  "title": "The Ragged Trousered Philanthropists",
+  "url": "https://www.gutenberg.org/ebooks/3608"
+ },
+ "method": "full-text",
+ "auto": true,
+ "role": "page",
+ "label": null,
+ "words": 251785,
+ "sentences": 10804,
+ "hours_silent": 16.8,
+ "hours_aloud": 28.0,
+ "difficulty": {
+  "fk_grade": 9.5,
+  "words_per_sentence": 23.3,
+  "median_sentence": 20.0,
+  "long_sentence_share": 0.146,
+  "syllables_per_word": 1.36
+ },
+ "sentence_hist": [
+  0.0935,
+  0.1444,
+  0.1471,
+  0.1368,
+  0.1154,
+  0.0955,
+  0.1308,
+  0.0672,
+  0.0693
+ ],
+ "dialogue_share": 0.316,
+ "generated": "2026-12-10",
+ "vocabulary": {
+  "unique_words": 11912,
+  "ttr_1000": 0.411,
+  "rare_share": 0.0338,
+  "distinctive": [
+   {
+    "w": "idear",
+    "n": 14
+   },
+   {
+    "w": "necessaries",
+    "n": 60
+   },
+   {
+    "w": "eard",
+    "n": 10
+   },
+   {
+    "w": "fourpence",
+    "n": 12
+   },
+   {
+    "w": "oilcloth",
+    "n": 13
+   },
+   {
+    "w": "twopence",
+    "n": 10
+   },
+   {
+    "w": "homewards",
+    "n": 8
+   },
+   {
+    "w": "threepence",
+    "n": 12
+   },
+   {
+    "w": "turps",
+    "n": 11
+   },
+   {
+    "w": "handcart",
+    "n": 17
+   },
+   {
+    "w": "scullery",
+    "n": 27
+   },
+   {
+    "w": "affably",
+    "n": 8
+   },
+   {
+    "w": "gloomily",
+    "n": 11
+   },
+   {
+    "w": "shabbily",
+    "n": 12
+   },
+   {
+    "w": "idlers",
+    "n": 12
+   },
+   {
+    "w": "bedclothes",
+    "n": 10
+   },
+   {
+    "w": "meself",
+    "n": 17
+   },
+   {
+    "w": "gorn",
+    "n": 12
+   },
+   {
+    "w": "theirselves",
+    "n": 9
+   },
+   {
+    "w": "foremen",
+    "n": 14
+   },
+   {
+    "w": "ouse",
+    "n": 32
+   },
+   {
+    "w": "pails",
+    "n": 14
+   },
+   {
+    "w": "scornfully",
+    "n": 8
+   },
+   {
+    "w": "wretches",
+    "n": 18
+   }
+  ],
+  "words_to_know": [
+   {
+    "w": "shillings",
+    "n": 111
+   },
+   {
+    "w": "workmen",
+    "n": 76
+   },
+   {
+    "w": "necessaries",
+    "n": 60
+   },
+   {
+    "w": "shilling",
+    "n": 44
+   },
+   {
+    "w": "workin",
+    "n": 35
+   },
+   {
+    "w": "sixpence",
+    "n": 35
+   },
+   {
+    "w": "inquired",
+    "n": 32
+   },
+   {
+    "w": "chaps",
+    "n": 30
+   },
+   {
+    "w": "exclaimed",
+    "n": 28
+   },
+   {
+    "w": "scullery",
+    "n": 27
+   },
+   {
+    "w": "ragged",
+    "n": 26
+   },
+   {
+    "w": "whitewash",
+    "n": 24
+   },
+   {
+    "w": "halfpenny",
+    "n": 22
+   },
+   {
+    "w": "workman",
+    "n": 20
+   },
+   {
+    "w": "ladders",
+    "n": 20
+   },
+   {
+    "w": "bitterly",
+    "n": 20
+   },
+   {
+    "w": "woodwork",
+    "n": 19
+   },
+   {
+    "w": "trembling",
+    "n": 19
+   },
+   {
+    "w": "wretches",
+    "n": 18
+   },
+   {
+    "w": "overcoat",
+    "n": 18
+   },
+   {
+    "w": "sneered",
+    "n": 17
+   },
+   {
+    "w": "meself",
+    "n": 17
+   },
+   {
+    "w": "indignation",
+    "n": 17
+   },
+   {
+    "w": "imbecile",
+    "n": 17
+   },
+   {
+    "w": "waistcoat",
+    "n": 16
+   },
+   {
+    "w": "grate",
+    "n": 16
+   },
+   {
+    "w": "loafers",
+    "n": 15
+   },
+   {
+    "w": "hurried",
+    "n": 15
+   },
+   {
+    "w": "bearers",
+    "n": 15
+   },
+   {
+    "w": "supposing",
+    "n": 14
+   }
+  ]
+ },
+ "chapters": [
+  {
+   "n": 1,
+   "label": "Chapter 1",
+   "title": "An Imperial Banquet. A Philosophical Discussion. The Mysterious",
+   "words": 7266,
+   "aloud_min": 48,
+   "silent_min": 29
+  },
+  {
+   "n": 2,
+   "label": "Chapter 2",
+   "title": "Nimrod: a Mighty Hunter before the Lord",
+   "words": 7173,
+   "aloud_min": 48,
+   "silent_min": 29
+  },
+  {
+   "n": 3,
+   "label": "Chapter 3",
+   "title": "The Financiers",
+   "words": 7213,
+   "aloud_min": 48,
+   "silent_min": 29
+  },
+  {
+   "n": 4,
+   "label": "Chapter 4",
+   "title": "The Placard",
+   "words": 1797,
+   "aloud_min": 12,
+   "silent_min": 7
+  },
+  {
+   "n": 5,
+   "label": "Chapter 5",
+   "title": "The Clock-case",
+   "words": 2554,
+   "aloud_min": 17,
+   "silent_min": 10
+  },
+  {
+   "n": 6,
+   "label": "Chapter 6",
+   "title": "It is not My Crime",
+   "words": 7185,
+   "aloud_min": 48,
+   "silent_min": 29
+  },
+  {
+   "n": 7,
+   "label": "Chapter 7",
+   "title": "The Exterminating Machines",
+   "words": 4916,
+   "aloud_min": 33,
+   "silent_min": 20
+  },
+  {
+   "n": 8,
+   "label": "Chapter 8",
+   "title": "The Cap on the Stairs",
+   "words": 2440,
+   "aloud_min": 16,
+   "silent_min": 10
+  },
+  {
+   "n": 9,
+   "label": "Chapter 9",
+   "title": "Who is to Pay?",
+   "words": 917,
+   "aloud_min": 6,
+   "silent_min": 4
+  },
+  {
+   "n": 10,
+   "label": "Chapter 10",
+   "title": "The Long Hill",
+   "words": 2692,
+   "aloud_min": 18,
+   "silent_min": 11
+  },
+  {
+   "n": 11,
+   "label": "Chapter 11",
+   "title": "Hands and Brains",
+   "words": 2263,
+   "aloud_min": 15,
+   "silent_min": 9
+  },
+  {
+   "n": 12,
+   "label": "Chapter 12",
+   "title": "The Letting of the Room",
+   "words": 1035,
+   "aloud_min": 7,
+   "silent_min": 4
+  },
+  {
+   "n": 13,
+   "label": "Chapter 13",
+   "title": "Penal Servitude and Death",
+   "words": 2986,
+   "aloud_min": 20,
+   "silent_min": 12
+  },
+  {
+   "n": 14,
+   "label": "Chapter 14",
+   "title": "Three Children. The Wages of Intelligence",
+   "words": 1876,
+   "aloud_min": 13,
+   "silent_min": 8
+  },
+  {
+   "n": 15,
+   "label": "Chapter 15",
+   "title": "The Undeserving Persons and the Upper and Nether Millstones",
+   "words": 7931,
+   "aloud_min": 53,
+   "silent_min": 32
+  },
+  {
+   "n": 16,
+   "label": "Chapter 16",
+   "title": "True Freedom",
+   "words": 3508,
+   "aloud_min": 23,
+   "silent_min": 14
+  },
+  {
+   "n": 17,
+   "label": "Chapter 17",
+   "title": "The Rev. John Starr",
+   "words": 5241,
+   "aloud_min": 35,
+   "silent_min": 21
+  },
+  {
+   "n": 18,
+   "label": "Chapter 18",
+   "title": "The Lodger",
+   "words": 1999,
+   "aloud_min": 13,
+   "silent_min": 8
+  },
+  {
+   "n": 19,
+   "label": "Chapter 19",
+   "title": "The Filling of the Tank",
+   "words": 5092,
+   "aloud_min": 34,
+   "silent_min": 20
+  },
+  {
+   "n": 20,
+   "label": "Chapter 20",
+   "title": "The Forty Thieves. The Battle: Brigands versus Bandits",
+   "words": 3546,
+   "aloud_min": 24,
+   "silent_min": 14
+  },
+  {
+   "n": 21,
+   "label": "Chapter 21",
+   "title": "The Reign of Terror. The Great Money Trick",
+   "words": 6321,
+   "aloud_min": 42,
+   "silent_min": 25
+  },
+  {
+   "n": 22,
+   "label": "Chapter 22",
+   "title": "The Phrenologist",
+   "words": 4270,
+   "aloud_min": 28,
+   "silent_min": 17
+  },
+  {
+   "n": 23,
+   "label": "Chapter 23",
+   "title": "The “Open-air”",
+   "words": 4056,
+   "aloud_min": 27,
+   "silent_min": 16
+  },
+  {
+   "n": 24,
+   "label": "Chapter 24",
+   "title": "Ruth",
+   "words": 6881,
+   "aloud_min": 46,
+   "silent_min": 28
+  },
+  {
+   "n": 25,
+   "label": "Chapter 25",
+   "title": "The Oblong",
+   "words": 13388,
+   "aloud_min": 89,
+   "silent_min": 54
+  },
+  {
+   "n": 26,
+   "label": "Chapter 26",
+   "title": "The Slaughter",
+   "words": 2844,
+   "aloud_min": 19,
+   "silent_min": 11
+  },
+  {
+   "n": 27,
+   "label": "Chapter 27",
+   "title": "The March of the Imperialists",
+   "words": 1604,
+   "aloud_min": 11,
+   "silent_min": 6
+  },
+  {
+   "n": 28,
+   "label": "Chapter 28",
+   "title": "The Week before Christmas",
+   "words": 3740,
+   "aloud_min": 25,
+   "silent_min": 15
+  },
+  {
+   "n": 29,
+   "label": "Chapter 29",
+   "title": "The Pandorama",
+   "words": 3288,
+   "aloud_min": 22,
+   "silent_min": 13
+  },
+  {
+   "n": 30,
+   "label": "Chapter 30",
+   "title": "The Brigands hold a Council of War",
+   "words": 2270,
+   "aloud_min": 15,
+   "silent_min": 9
+  },
+  {
+   "n": 31,
+   "label": "Chapter 31",
+   "title": "The Deserter",
+   "words": 646,
+   "aloud_min": 4,
+   "silent_min": 3
+  },
+  {
+   "n": 32,
+   "label": "Chapter 32",
+   "title": "The Veteran",
+   "words": 716,
+   "aloud_min": 5,
+   "silent_min": 3
+  },
+  {
+   "n": 33,
+   "label": "Chapter 33",
+   "title": "The Soldier’s Children",
+   "words": 2857,
+   "aloud_min": 19,
+   "silent_min": 11
+  },
+  {
+   "n": 34,
+   "label": "Chapter 34",
+   "title": "The Beginning of the End",
+   "words": 5544,
+   "aloud_min": 37,
+   "silent_min": 22
+  },
+  {
+   "n": 35,
+   "label": "Chapter 35",
+   "title": "Facing the “Problem”",
+   "words": 2297,
+   "aloud_min": 15,
+   "silent_min": 9
+  },
+  {
+   "n": 36,
+   "label": "Chapter 36",
+   "title": null,
+   "words": 1909,
+   "aloud_min": 13,
+   "silent_min": 8
+  },
+  {
+   "n": 37,
+   "label": "Chapter 37",
+   "title": "A Brilliant Epigram",
+   "words": 3911,
+   "aloud_min": 26,
+   "silent_min": 16
+  },
+  {
+   "n": 38,
+   "label": "Chapter 38",
+   "title": "The Brigands’ Cave",
+   "words": 1814,
+   "aloud_min": 12,
+   "silent_min": 7
+  },
+  {
+   "n": 39,
+   "label": "Chapter 39",
+   "title": "The Brigands at Work",
+   "words": 3094,
+   "aloud_min": 21,
+   "silent_min": 12
+  },
+  {
+   "n": 40,
+   "label": "Chapter 40",
+   "title": "Vive la System!",
+   "words": 4169,
+   "aloud_min": 28,
+   "silent_min": 17
+  },
+  {
+   "n": 41,
+   "label": "Chapter 41",
+   "title": "The Easter Offering. The Beano Meeting",
+   "words": 3956,
+   "aloud_min": 26,
+   "silent_min": 16
+  },
+  {
+   "n": 42,
+   "label": "Chapter 42",
+   "title": "June",
+   "words": 3077,
+   "aloud_min": 21,
+   "silent_min": 12
+  },
+  {
+   "n": 43,
+   "label": "Chapter 43",
+   "title": "The Good Old Summer-time",
+   "words": 20449,
+   "aloud_min": 136,
+   "silent_min": 82
+  },
+  {
+   "n": 44,
+   "label": "Chapter 44",
+   "title": "The Beano",
+   "words": 12754,
+   "aloud_min": 85,
+   "silent_min": 51
+  },
+  {
+   "n": 45,
+   "label": "Chapter 45",
+   "title": "The Great Oration",
+   "words": 19272,
+   "aloud_min": 128,
+   "silent_min": 77
+  },
+  {
+   "n": 46,
+   "label": "Chapter 46",
+   "title": "The “Sixty-five”",
+   "words": 3328,
+   "aloud_min": 22,
+   "silent_min": 13
+  },
+  {
+   "n": 47,
+   "label": "Chapter 47",
+   "title": "The Ghouls",
+   "words": 6818,
+   "aloud_min": 45,
+   "silent_min": 27
+  },
+  {
+   "n": 48,
+   "label": "Chapter 48",
+   "title": "The Wise men of the East",
+   "words": 10352,
+   "aloud_min": 69,
+   "silent_min": 41
+  },
+  {
+   "n": 49,
+   "label": "Chapter 49",
+   "title": "The Undesired",
+   "words": 1383,
+   "aloud_min": 9,
+   "silent_min": 6
+  },
+  {
+   "n": 50,
+   "label": "Chapter 50",
+   "title": "Sundered",
+   "words": 2952,
+   "aloud_min": 20,
+   "silent_min": 12
+  },
+  {
+   "n": 51,
+   "label": "Chapter 51",
+   "title": "The Widow’s Son",
+   "words": 3062,
+   "aloud_min": 20,
+   "silent_min": 12
+  },
+  {
+   "n": 52,
+   "label": "Chapter 52",
+   "title": null,
+   "words": 2013,
+   "aloud_min": 13,
+   "silent_min": 8
+  },
+  {
+   "n": 53,
+   "label": "Chapter 53",
+   "title": "Barrington Finds a Situation",
+   "words": 1923,
+   "aloud_min": 13,
+   "silent_min": 8
+  },
+  {
+   "n": 54,
+   "label": "Chapter 54",
+   "title": "The End",
+   "words": 5197,
+   "aloud_min": 35,
+   "silent_min": 21
+  }
+ ],
+ "first_line": "An Imperial Banquet.",
+ "arc": {
+  "points": [
+   -2.13,
+   -2.035,
+   -1.962,
+   -1.857,
+   -1.793,
+   -1.586,
+   -1.37,
+   -1.208,
+   -1.067,
+   -0.893,
+   -0.688,
+   -0.464,
+   -0.245,
+   0.003,
+   0.046,
+   0.071,
+   0.101,
+   0.144,
+   0.246,
+   0.297,
+   0.377,
+   0.367,
+   0.366,
+   0.564,
+   0.785,
+   1.03,
+   1.263,
+   1.259,
+   1.186,
+   0.988,
+   0.859,
+   0.703,
+   0.46,
+   0.202,
+   -0.101,
+   -0.386,
+   -0.473,
+   -0.512,
+   -0.429,
+   -0.344,
+   -0.239,
+   -0.003,
+   0.283,
+   0.57,
+   0.73,
+   0.695,
+   0.623,
+   0.531,
+   0.444,
+   0.387,
+   0.202,
+   0.005,
+   -0.084,
+   0.084,
+   0.471,
+   1.023,
+   1.476,
+   1.735,
+   1.814,
+   1.804,
+   1.665,
+   1.388,
+   0.788,
+   0.038,
+   -0.856,
+   -1.591,
+   -1.898,
+   -1.932,
+   -1.972,
+   -1.919,
+   -1.74,
+   -1.242,
+   -0.644,
+   0.038,
+   0.602,
+   0.823,
+   0.891,
+   1.18,
+   1.437,
+   1.516,
+   1.351,
+   1.169,
+   0.911,
+   0.65,
+   0.435,
+   0.126,
+   -0.321,
+   -0.682,
+   -0.891,
+   -0.891,
+   -0.915,
+   -0.864,
+   -0.782,
+   -0.711,
+   -0.449,
+   -0.102,
+   0.077,
+   0.25,
+   0.319,
+   0.42
+  ],
+  "chapter_marks": [
+   0.0,
+   2.89,
+   5.73,
+   8.6,
+   9.31,
+   10.33,
+   13.18,
+   15.13,
+   16.1,
+   16.47,
+   17.54,
+   18.43,
+   18.85,
+   20.03,
+   20.78,
+   23.93,
+   25.32,
+   27.4,
+   28.2,
+   30.22,
+   31.63,
+   34.14,
+   35.83,
+   37.44,
+   40.18,
+   45.49,
+   46.62,
+   47.26,
+   48.75,
+   50.05,
+   50.95,
+   51.21,
+   51.49,
+   52.63,
+   54.83,
+   55.74,
+   56.5,
+   58.05,
+   58.77,
+   60.0,
+   61.66,
+   63.23,
+   64.45,
+   72.57,
+   77.64,
+   85.29,
+   86.62,
+   89.32,
+   93.43,
+   93.98,
+   95.16,
+   96.37,
+   97.17,
+   97.94
+  ],
+  "method": "VADER sentence sentiment, 100 equal slices, smoothed, z-scored"
+ },
+ "cast": {
+  "nodes": [
+   {
+    "id": "Crass",
+    "mentions": 627,
+    "first_chapter": 1,
+    "by_chapter": [
+     35,
+     15,
+     9,
+     0,
+     0,
+     0,
+     45,
+     22,
+     0,
+     5,
+     0,
+     0,
+     8,
+     0,
+     35,
+     13,
+     0,
+     13,
+     28,
+     0,
+     22,
+     13,
+     0,
+     51,
+     47,
+     25,
+     10,
+     4,
+     0,
+     0,
+     0,
+     0,
+     0,
+     25,
+     0,
+     0,
+     7,
+     0,
+     0,
+     4,
+     13,
+     2,
+     35,
+     33,
+     31,
+     13,
+     56,
+     0,
+     1,
+     1,
+     0,
+     6,
+     0,
+     0
+    ]
+   },
+   {
+    "id": "Owen",
+    "mentions": 601,
+    "first_chapter": 1,
+    "by_chapter": [
+     27,
+     21,
+     1,
+     16,
+     26,
+     35,
+     18,
+     4,
+     4,
+     9,
+     25,
+     1,
+     23,
+     12,
+     40,
+     14,
+     0,
+     9,
+     0,
+     0,
+     21,
+     4,
+     16,
+     1,
+     52,
+     3,
+     8,
+     27,
+     3,
+     0,
+     1,
+     3,
+     0,
+     30,
+     0,
+     0,
+     4,
+     0,
+     0,
+     19,
+     2,
+     6,
+     13,
+     7,
+     9,
+     0,
+     7,
+     11,
+     2,
+     19,
+     25,
+     2,
+     2,
+     19
+    ]
+   },
+   {
+    "id": "Rushton",
+    "mentions": 375,
+    "first_chapter": 1,
+    "by_chapter": [
+     4,
+     15,
+     1,
+     1,
+     4,
+     0,
+     5,
+     2,
+     14,
+     7,
+     24,
+     1,
+     2,
+     10,
+     1,
+     13,
+     3,
+     0,
+     0,
+     5,
+     9,
+     3,
+     0,
+     15,
+     11,
+     3,
+     1,
+     3,
+     0,
+     11,
+     0,
+     0,
+     0,
+     11,
+     2,
+     5,
+     2,
+     6,
+     10,
+     4,
+     4,
+     3,
+     60,
+     31,
+     4,
+     7,
+     8,
+     14,
+     4,
+     2,
+     12,
+     7,
+     0,
+     11
+    ]
+   },
+   {
+    "id": "Easton",
+    "mentions": 372,
+    "first_chapter": 1,
+    "by_chapter": [
+     9,
+     4,
+     62,
+     0,
+     0,
+     0,
+     19,
+     4,
+     3,
+     3,
+     0,
+     14,
+     17,
+     0,
+     10,
+     4,
+     1,
+     17,
+     19,
+     0,
+     7,
+     24,
+     0,
+     28,
+     18,
+     2,
+     0,
+     0,
+     0,
+     0,
+     7,
+     0,
+     0,
+     11,
+     0,
+     0,
+     2,
+     0,
+     0,
+     2,
+     8,
+     12,
+     4,
+     5,
+     8,
+     1,
+     0,
+     6,
+     9,
+     26,
+     0,
+     1,
+     1,
+     4
+    ]
+   },
+   {
+    "id": "Philpot",
+    "mentions": 330,
+    "first_chapter": 1,
+    "by_chapter": [
+     8,
+     20,
+     0,
+     0,
+     0,
+     0,
+     7,
+     16,
+     0,
+     10,
+     0,
+     0,
+     7,
+     0,
+     16,
+     10,
+     0,
+     11,
+     31,
+     0,
+     27,
+     1,
+     0,
+     1,
+     43,
+     5,
+     0,
+     15,
+     8,
+     0,
+     0,
+     1,
+     0,
+     0,
+     0,
+     0,
+     2,
+     0,
+     0,
+     0,
+     9,
+     5,
+     4,
+     6,
+     27,
+     22,
+     18,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "id": "Harlow",
+    "mentions": 290,
+    "first_chapter": 1,
+    "by_chapter": [
+     20,
+     3,
+     0,
+     0,
+     0,
+     0,
+     10,
+     10,
+     0,
+     2,
+     0,
+     0,
+     11,
+     0,
+     30,
+     11,
+     0,
+     13,
+     0,
+     0,
+     26,
+     20,
+     0,
+     0,
+     40,
+     3,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     1,
+     0,
+     0,
+     2,
+     0,
+     0,
+     2,
+     10,
+     6,
+     23,
+     6,
+     19,
+     11,
+     1,
+     9,
+     0,
+     0,
+     0,
+     0,
+     0,
+     1
+    ]
+   },
+   {
+    "id": "Hunter",
+    "mentions": 254,
+    "first_chapter": 2,
+    "by_chapter": [
+     0,
+     59,
+     3,
+     0,
+     4,
+     1,
+     2,
+     1,
+     8,
+     5,
+     3,
+     0,
+     9,
+     1,
+     3,
+     10,
+     11,
+     1,
+     0,
+     0,
+     8,
+     5,
+     3,
+     1,
+     2,
+     6,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     6,
+     0,
+     0,
+     0,
+     0,
+     0,
+     1,
+     2,
+     1,
+     20,
+     7,
+     1,
+     4,
+     49,
+     0,
+     1,
+     0,
+     6,
+     10,
+     0,
+     0
+    ]
+   },
+   {
+    "id": "Slyme",
+    "mentions": 220,
+    "first_chapter": 1,
+    "by_chapter": [
+     8,
+     1,
+     0,
+     0,
+     0,
+     0,
+     6,
+     0,
+     0,
+     2,
+     0,
+     9,
+     3,
+     0,
+     11,
+     2,
+     0,
+     15,
+     1,
+     0,
+     14,
+     27,
+     1,
+     31,
+     17,
+     8,
+     5,
+     3,
+     0,
+     0,
+     9,
+     0,
+     0,
+     8,
+     0,
+     0,
+     0,
+     0,
+     0,
+     10,
+     1,
+     1,
+     4,
+     4,
+     10,
+     0,
+     1,
+     0,
+     1,
+     4,
+     0,
+     0,
+     0,
+     3
+    ]
+   },
+   {
+    "id": "Sweater",
+    "mentions": 209,
+    "first_chapter": 1,
+    "by_chapter": [
+     3,
+     0,
+     0,
+     0,
+     3,
+     1,
+     0,
+     14,
+     10,
+     3,
+     4,
+     0,
+     0,
+     4,
+     0,
+     5,
+     3,
+     0,
+     0,
+     17,
+     4,
+     2,
+     0,
+     5,
+     4,
+     21,
+     0,
+     1,
+     0,
+     16,
+     0,
+     0,
+     2,
+     1,
+     0,
+     2,
+     5,
+     6,
+     10,
+     0,
+     0,
+     0,
+     0,
+     2,
+     0,
+     0,
+     0,
+     52,
+     0,
+     1,
+     1,
+     0,
+     0,
+     7
+    ]
+   },
+   {
+    "id": "Ruth",
+    "mentions": 169,
+    "first_chapter": 3,
+    "by_chapter": [
+     0,
+     0,
+     38,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     13,
+     1,
+     0,
+     0,
+     0,
+     1,
+     11,
+     5,
+     0,
+     0,
+     19,
+     0,
+     26,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     4,
+     0,
+     0,
+     3,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     12,
+     0,
+     0,
+     2,
+     0,
+     0,
+     0,
+     7,
+     24,
+     0,
+     0,
+     0,
+     3
+    ]
+   },
+   {
+    "id": "Frankie",
+    "mentions": 136,
+    "first_chapter": 6,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     38,
+     0,
+     0,
+     0,
+     0,
+     1,
+     0,
+     0,
+     7,
+     0,
+     0,
+     18,
+     0,
+     0,
+     0,
+     0,
+     0,
+     12,
+     0,
+     0,
+     0,
+     0,
+     14,
+     2,
+     0,
+     1,
+     1,
+     0,
+     6,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     2,
+     7,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     3,
+     3,
+     0,
+     8,
+     13
+    ]
+   },
+   {
+    "id": "Sawkins",
+    "mentions": 122,
+    "first_chapter": 1,
+    "by_chapter": [
+     11,
+     4,
+     0,
+     0,
+     1,
+     0,
+     5,
+     1,
+     0,
+     1,
+     0,
+     0,
+     7,
+     0,
+     3,
+     2,
+     0,
+     0,
+     0,
+     0,
+     1,
+     1,
+     0,
+     1,
+     2,
+     8,
+     5,
+     3,
+     0,
+     0,
+     0,
+     0,
+     0,
+     16,
+     0,
+     0,
+     0,
+     0,
+     0,
+     1,
+     5,
+     0,
+     2,
+     1,
+     1,
+     11,
+     22,
+     0,
+     1,
+     0,
+     6,
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "id": "Linden",
+    "mentions": 119,
+    "first_chapter": 1,
+    "by_chapter": [
+     14,
+     20,
+     3,
+     5,
+     18,
+     2,
+     2,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     1,
+     0,
+     0,
+     1,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     1,
+     0,
+     0,
+     0,
+     1,
+     4,
+     0,
+     0,
+     3,
+     12,
+     7,
+     0,
+     0,
+     0,
+     1,
+     0,
+     0,
+     0,
+     7,
+     0,
+     1,
+     2,
+     0,
+     1,
+     0,
+     2,
+     7,
+     0,
+     0,
+     3,
+     1
+    ]
+   },
+   {
+    "id": "Grinder",
+    "mentions": 108,
+    "first_chapter": 1,
+    "by_chapter": [
+     4,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     4,
+     1,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     19,
+     0,
+     0,
+     0,
+     1,
+     1,
+     6,
+     4,
+     10,
+     16,
+     1,
+     0,
+     0,
+     0,
+     29,
+     0,
+     3,
+     0,
+     0,
+     0,
+     0,
+     0,
+     5,
+     0,
+     4
+    ]
+   }
+  ],
+  "edges": [
+   {
+    "a": "Easton",
+    "b": "Ruth",
+    "w": 63
+   },
+   {
+    "a": "Crass",
+    "b": "Owen",
+    "w": 60
+   },
+   {
+    "a": "Easton",
+    "b": "Owen",
+    "w": 57
+   },
+   {
+    "a": "Crass",
+    "b": "Slyme",
+    "w": 57
+   },
+   {
+    "a": "Hunter",
+    "b": "Rushton",
+    "w": 55
+   },
+   {
+    "a": "Crass",
+    "b": "Hunter",
+    "w": 55
+   },
+   {
+    "a": "Crass",
+    "b": "Easton",
+    "w": 51
+   },
+   {
+    "a": "Harlow",
+    "b": "Philpot",
+    "w": 48
+   },
+   {
+    "a": "Rushton",
+    "b": "Sweater",
+    "w": 48
+   },
+   {
+    "a": "Crass",
+    "b": "Philpot",
+    "w": 47
+   },
+   {
+    "a": "Crass",
+    "b": "Rushton",
+    "w": 45
+   },
+   {
+    "a": "Crass",
+    "b": "Sawkins",
+    "w": 44
+   },
+   {
+    "a": "Owen",
+    "b": "Philpot",
+    "w": 43
+   },
+   {
+    "a": "Owen",
+    "b": "Rushton",
+    "w": 43
+   },
+   {
+    "a": "Easton",
+    "b": "Harlow",
+    "w": 37
+   },
+   {
+    "a": "Frankie",
+    "b": "Owen",
+    "w": 37
+   },
+   {
+    "a": "Crass",
+    "b": "Harlow",
+    "w": 31
+   },
+   {
+    "a": "Ruth",
+    "b": "Slyme",
+    "w": 31
+   },
+   {
+    "a": "Harlow",
+    "b": "Owen",
+    "w": 30
+   },
+   {
+    "a": "Hunter",
+    "b": "Owen",
+    "w": 30
+   },
+   {
+    "a": "Easton",
+    "b": "Philpot",
+    "w": 29
+   },
+   {
+    "a": "Owen",
+    "b": "Slyme",
+    "w": 27
+   },
+   {
+    "a": "Easton",
+    "b": "Slyme",
+    "w": 27
+   },
+   {
+    "a": "Grinder",
+    "b": "Rushton",
+    "w": 27
+   },
+   {
+    "a": "Linden",
+    "b": "Owen",
+    "w": 21
+   },
+   {
+    "a": "Sawkins",
+    "b": "Slyme",
+    "w": 19
+   },
+   {
+    "a": "Owen",
+    "b": "Ruth",
+    "w": 19
+   },
+   {
+    "a": "Grinder",
+    "b": "Sweater",
+    "w": 18
+   },
+   {
+    "a": "Rushton",
+    "b": "Slyme",
+    "w": 17
+   },
+   {
+    "a": "Philpot",
+    "b": "Slyme",
+    "w": 16
+   },
+   {
+    "a": "Owen",
+    "b": "Sawkins",
+    "w": 16
+   },
+   {
+    "a": "Crass",
+    "b": "Ruth",
+    "w": 16
+   },
+   {
+    "a": "Easton",
+    "b": "Linden",
+    "w": 15
+   },
+   {
+    "a": "Harlow",
+    "b": "Slyme",
+    "w": 15
+   },
+   {
+    "a": "Hunter",
+    "b": "Philpot",
+    "w": 14
+   },
+   {
+    "a": "Hunter",
+    "b": "Sawkins",
+    "w": 13
+   },
+   {
+    "a": "Easton",
+    "b": "Rushton",
+    "w": 13
+   },
+   {
+    "a": "Harlow",
+    "b": "Sawkins",
+    "w": 13
+   },
+   {
+    "a": "Rushton",
+    "b": "Sawkins",
+    "w": 12
+   },
+   {
+    "a": "Philpot",
+    "b": "Sawkins",
+    "w": 12
+   },
+   {
+    "a": "Philpot",
+    "b": "Rushton",
+    "w": 12
+   },
+   {
+    "a": "Linden",
+    "b": "Ruth",
+    "w": 12
+   },
+   {
+    "a": "Crass",
+    "b": "Sweater",
+    "w": 11
+   },
+   {
+    "a": "Easton",
+    "b": "Hunter",
+    "w": 10
+   },
+   {
+    "a": "Harlow",
+    "b": "Hunter",
+    "w": 10
+   },
+   {
+    "a": "Harlow",
+    "b": "Rushton",
+    "w": 10
+   },
+   {
+    "a": "Hunter",
+    "b": "Linden",
+    "w": 9
+   },
+   {
+    "a": "Linden",
+    "b": "Philpot",
+    "w": 8
+   },
+   {
+    "a": "Hunter",
+    "b": "Slyme",
+    "w": 8
+   },
+   {
+    "a": "Linden",
+    "b": "Rushton",
+    "w": 7
+   },
+   {
+    "a": "Philpot",
+    "b": "Sweater",
+    "w": 7
+   },
+   {
+    "a": "Hunter",
+    "b": "Sweater",
+    "w": 7
+   },
+   {
+    "a": "Easton",
+    "b": "Sawkins",
+    "w": 6
+   },
+   {
+    "a": "Linden",
+    "b": "Sweater",
+    "w": 6
+   },
+   {
+    "a": "Crass",
+    "b": "Linden",
+    "w": 6
+   },
+   {
+    "a": "Owen",
+    "b": "Sweater",
+    "w": 6
+   },
+   {
+    "a": "Harlow",
+    "b": "Sweater",
+    "w": 6
+   },
+   {
+    "a": "Slyme",
+    "b": "Sweater",
+    "w": 6
+   },
+   {
+    "a": "Easton",
+    "b": "Frankie",
+    "w": 6
+   },
+   {
+    "a": "Easton",
+    "b": "Sweater",
+    "w": 5
+   },
+   {
+    "a": "Rushton",
+    "b": "Ruth",
+    "w": 4
+   },
+   {
+    "a": "Frankie",
+    "b": "Ruth",
+    "w": 4
+   },
+   {
+    "a": "Frankie",
+    "b": "Linden",
+    "w": 4
+   },
+   {
+    "a": "Crass",
+    "b": "Grinder",
+    "w": 4
+   },
+   {
+    "a": "Sawkins",
+    "b": "Sweater",
+    "w": 3
+   },
+   {
+    "a": "Harlow",
+    "b": "Ruth",
+    "w": 3
+   },
+   {
+    "a": "Hunter",
+    "b": "Ruth",
+    "w": 3
+   },
+   {
+    "a": "Ruth",
+    "b": "Sweater",
+    "w": 2
+   },
+   {
+    "a": "Frankie",
+    "b": "Hunter",
+    "w": 2
+   },
+   {
+    "a": "Frankie",
+    "b": "Sweater",
+    "w": 2
+   },
+   {
+    "a": "Linden",
+    "b": "Slyme",
+    "w": 2
+   },
+   {
+    "a": "Grinder",
+    "b": "Owen",
+    "w": 2
+   }
+  ],
+  "method": "Name mentions; two characters are linked when named in the same paragraph (2+ times). Names found automatically: the most-named capitalised words, which can include places."
+ }
+}

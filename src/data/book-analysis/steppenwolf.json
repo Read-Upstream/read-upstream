@@ -1,0 +1,585 @@
+{
+ "slug": "steppenwolf",
+ "source": {
+  "name": "Project Gutenberg",
+  "id": 75756,
+  "title": "Steppenwolf",
+  "url": "https://www.gutenberg.org/ebooks/75756"
+ },
+ "method": "full-text",
+ "auto": true,
+ "role": "page",
+ "label": null,
+ "words": 75298,
+ "sentences": 4132,
+ "hours_silent": 5.0,
+ "hours_aloud": 8.4,
+ "difficulty": {
+  "fk_grade": 7.5,
+  "words_per_sentence": 18.2,
+  "median_sentence": 14.0,
+  "long_sentence_share": 0.087,
+  "syllables_per_word": 1.36
+ },
+ "sentence_hist": [
+  0.1469,
+  0.2311,
+  0.1718,
+  0.1275,
+  0.0912,
+  0.0651,
+  0.0866,
+  0.0402,
+  0.0394
+ ],
+ "dialogue_share": 0.206,
+ "generated": "2026-12-10",
+ "vocabulary": {
+  "unique_words": 7546,
+  "ttr_1000": 0.418,
+  "rare_share": 0.0319,
+  "distinctive": [
+   {
+    "w": "araucaria",
+    "n": 13
+   },
+   {
+    "w": "frightful",
+    "n": 19
+   },
+   {
+    "w": "immortals",
+    "n": 19
+   },
+   {
+    "w": "madmen",
+    "n": 9
+   },
+   {
+    "w": "sufferings",
+    "n": 14
+   },
+   {
+    "w": "bourgeois",
+    "n": 37
+   },
+   {
+    "w": "bourgeoisie",
+    "n": 12
+   },
+   {
+    "w": "trot",
+    "n": 16
+   },
+   {
+    "w": "scarcely",
+    "n": 21
+   },
+   {
+    "w": "clung",
+    "n": 8
+   },
+   {
+    "w": "yearning",
+    "n": 11
+   },
+   {
+    "w": "longing",
+    "n": 20
+   },
+   {
+    "w": "intolerable",
+    "n": 9
+   },
+   {
+    "w": "morrow",
+    "n": 16
+   },
+   {
+    "w": "enchanting",
+    "n": 8
+   },
+   {
+    "w": "dread",
+    "n": 24
+   },
+   {
+    "w": "suicides",
+    "n": 14
+   },
+   {
+    "w": "despair",
+    "n": 32
+   },
+   {
+    "w": "fleeting",
+    "n": 10
+   },
+   {
+    "w": "danced",
+    "n": 22
+   },
+   {
+    "w": "treatise",
+    "n": 10
+   },
+   {
+    "w": "humour",
+    "n": 28
+   },
+   {
+    "w": "melancholy",
+    "n": 10
+   },
+   {
+    "w": "wolf",
+    "n": 89
+   }
+  ],
+  "words_to_know": [
+   {
+    "w": "immortals",
+    "n": 19
+   },
+   {
+    "w": "frightful",
+    "n": 19
+   },
+   {
+    "w": "sufferings",
+    "n": 14
+   },
+   {
+    "w": "bourgeoisie",
+    "n": 12
+   },
+   {
+    "w": "yearning",
+    "n": 11
+   },
+   {
+    "w": "madmen",
+    "n": 9
+   },
+   {
+    "w": "intolerable",
+    "n": 9
+   },
+   {
+    "w": "enchanting",
+    "n": 8
+   },
+   {
+    "w": "clung",
+    "n": 8
+   },
+   {
+    "w": "wretchedness",
+    "n": 7
+   },
+   {
+    "w": "withered",
+    "n": 7
+   },
+   {
+    "w": "unhappiness",
+    "n": 7
+   },
+   {
+    "w": "shone",
+    "n": 7
+   },
+   {
+    "w": "saxophone",
+    "n": 7
+   },
+   {
+    "w": "mockery",
+    "n": 7
+   },
+   {
+    "w": "gramophone",
+    "n": 7
+   },
+   {
+    "w": "contentment",
+    "n": 7
+   },
+   {
+    "w": "childlike",
+    "n": 7
+   },
+   {
+    "w": "weariness",
+    "n": 6
+   },
+   {
+    "w": "wearily",
+    "n": 6
+   },
+   {
+    "w": "smelt",
+    "n": 6
+   },
+   {
+    "w": "shudder",
+    "n": 6
+   },
+   {
+    "w": "sentimentality",
+    "n": 6
+   },
+   {
+    "w": "scorn",
+    "n": 6
+   },
+   {
+    "w": "longed",
+    "n": 6
+   },
+   {
+    "w": "landlady",
+    "n": 6
+   },
+   {
+    "w": "kindled",
+    "n": 6
+   },
+   {
+    "w": "intoxication",
+    "n": 6
+   },
+   {
+    "w": "hermit",
+    "n": 6
+   },
+   {
+    "w": "exalted",
+    "n": 6
+   }
+  ]
+ },
+ "chapters": [
+  {
+   "n": 1,
+   "label": "Whole book",
+   "title": null,
+   "words": 75298,
+   "aloud_min": 502,
+   "silent_min": 301
+  }
+ ],
+ "first_line": "This book contains the records left us by a man whom, according to the expression he often used himself, we called the Steppenwolf.",
+ "arc": {
+  "points": [
+   0.254,
+   0.168,
+   0.042,
+   -0.063,
+   -0.124,
+   -0.16,
+   -0.313,
+   -0.45,
+   -0.527,
+   -0.571,
+   -0.568,
+   -0.486,
+   -0.425,
+   -0.415,
+   -0.451,
+   -0.433,
+   -0.446,
+   -0.488,
+   -0.579,
+   -0.68,
+   -0.819,
+   -0.936,
+   -1.014,
+   -1.112,
+   -1.293,
+   -1.431,
+   -1.58,
+   -1.667,
+   -1.741,
+   -1.844,
+   -1.901,
+   -1.962,
+   -1.969,
+   -1.851,
+   -1.714,
+   -1.532,
+   -1.368,
+   -1.222,
+   -0.954,
+   -0.726,
+   -0.476,
+   -0.217,
+   0.007,
+   0.159,
+   0.239,
+   0.27,
+   0.306,
+   0.256,
+   0.274,
+   0.246,
+   0.185,
+   0.109,
+   0.112,
+   0.2,
+   0.378,
+   0.612,
+   0.864,
+   1.014,
+   1.2,
+   1.405,
+   1.611,
+   1.757,
+   1.891,
+   1.98,
+   1.935,
+   1.856,
+   1.798,
+   1.689,
+   1.59,
+   1.497,
+   1.418,
+   1.298,
+   1.14,
+   1.098,
+   1.066,
+   1.054,
+   1.079,
+   1.04,
+   0.948,
+   0.86,
+   0.745,
+   0.648,
+   0.466,
+   0.308,
+   0.176,
+   0.046,
+   -0.031,
+   -0.075,
+   -0.111,
+   -0.111,
+   -0.086,
+   -0.036,
+   -0.03,
+   -0.109,
+   -0.198,
+   -0.295,
+   -0.328,
+   -0.377,
+   -0.443,
+   -0.553
+  ],
+  "chapter_marks": [
+   0.0
+  ],
+  "method": "VADER sentence sentiment, 100 equal slices, smoothed, z-scored"
+ },
+ "cast": {
+  "nodes": [
+   {
+    "id": "Hermine",
+    "mentions": 114,
+    "first_chapter": 1,
+    "by_chapter": [
+     114
+    ]
+   },
+   {
+    "id": "Harry",
+    "mentions": 91,
+    "first_chapter": 1,
+    "by_chapter": [
+     91
+    ]
+   },
+   {
+    "id": "Steppenwolf",
+    "mentions": 90,
+    "first_chapter": 1,
+    "by_chapter": [
+     90
+    ]
+   },
+   {
+    "id": "Maria",
+    "mentions": 59,
+    "first_chapter": 1,
+    "by_chapter": [
+     59
+    ]
+   },
+   {
+    "id": "Pablo",
+    "mentions": 55,
+    "first_chapter": 1,
+    "by_chapter": [
+     55
+    ]
+   },
+   {
+    "id": "Mozart",
+    "mentions": 51,
+    "first_chapter": 1,
+    "by_chapter": [
+     51
+    ]
+   },
+   {
+    "id": "Goethe",
+    "mentions": 47,
+    "first_chapter": 1,
+    "by_chapter": [
+     47
+    ]
+   },
+   {
+    "id": "Haller",
+    "mentions": 42,
+    "first_chapter": 1,
+    "by_chapter": [
+     42
+    ]
+   },
+   {
+    "id": "Gustav",
+    "mentions": 22,
+    "first_chapter": 1,
+    "by_chapter": [
+     22
+    ]
+   }
+  ],
+  "edges": [
+   {
+    "a": "Harry",
+    "b": "Steppenwolf",
+    "w": 20
+   },
+   {
+    "a": "Hermine",
+    "b": "Maria",
+    "w": 18
+   },
+   {
+    "a": "Hermine",
+    "b": "Pablo",
+    "w": 10
+   },
+   {
+    "a": "Harry",
+    "b": "Hermine",
+    "w": 9
+   },
+   {
+    "a": "Goethe",
+    "b": "Mozart",
+    "w": 8
+   },
+   {
+    "a": "Haller",
+    "b": "Harry",
+    "w": 7
+   },
+   {
+    "a": "Hermine",
+    "b": "Steppenwolf",
+    "w": 6
+   },
+   {
+    "a": "Hermine",
+    "b": "Mozart",
+    "w": 6
+   },
+   {
+    "a": "Maria",
+    "b": "Pablo",
+    "w": 6
+   },
+   {
+    "a": "Mozart",
+    "b": "Pablo",
+    "w": 6
+   },
+   {
+    "a": "Haller",
+    "b": "Steppenwolf",
+    "w": 5
+   },
+   {
+    "a": "Harry",
+    "b": "Mozart",
+    "w": 5
+   },
+   {
+    "a": "Goethe",
+    "b": "Harry",
+    "w": 5
+   },
+   {
+    "a": "Pablo",
+    "b": "Steppenwolf",
+    "w": 5
+   },
+   {
+    "a": "Mozart",
+    "b": "Steppenwolf",
+    "w": 4
+   },
+   {
+    "a": "Goethe",
+    "b": "Steppenwolf",
+    "w": 4
+   },
+   {
+    "a": "Goethe",
+    "b": "Hermine",
+    "w": 4
+   },
+   {
+    "a": "Maria",
+    "b": "Mozart",
+    "w": 3
+   },
+   {
+    "a": "Harry",
+    "b": "Maria",
+    "w": 3
+   },
+   {
+    "a": "Harry",
+    "b": "Pablo",
+    "w": 3
+   },
+   {
+    "a": "Goethe",
+    "b": "Haller",
+    "w": 2
+   },
+   {
+    "a": "Haller",
+    "b": "Hermine",
+    "w": 2
+   },
+   {
+    "a": "Maria",
+    "b": "Steppenwolf",
+    "w": 2
+   },
+   {
+    "a": "Goethe",
+    "b": "Pablo",
+    "w": 2
+   },
+   {
+    "a": "Goethe",
+    "b": "Maria",
+    "w": 2
+   }
+  ],
+  "method": "Name mentions; two characters are linked when named in the same paragraph (2+ times). Names found automatically: the most-named capitalised words, which can include places."
+ }
+}

@@ -1,0 +1,381 @@
+{
+ "slug": "tristram-shandy",
+ "source": {
+  "name": "Project Gutenberg",
+  "id": 1079,
+  "title": "The life and opinions of Tristram Shandy, gentleman",
+  "url": "https://www.gutenberg.org/ebooks/1079"
+ },
+ "method": "full-text",
+ "auto": true,
+ "role": "page",
+ "label": null,
+ "words": 190032,
+ "sentences": 2445,
+ "hours_silent": 12.7,
+ "hours_aloud": 21.1,
+ "difficulty": {
+  "fk_grade": 30.9,
+  "words_per_sentence": 77.7,
+  "median_sentence": 56,
+  "long_sentence_share": 0.611,
+  "syllables_per_word": 1.37
+ },
+ "sentence_hist": [
+  0.1636,
+  0.038,
+  0.0311,
+  0.0299,
+  0.0344,
+  0.0319,
+  0.0683,
+  0.0703,
+  0.5325
+ ],
+ "dialogue_share": 0.043,
+ "generated": "2026-12-10",
+ "vocabulary": {
+  "unique_words": 14166,
+  "ttr_1000": 0.425,
+  "rare_share": 0.0483,
+  "distinctive": [
+   {
+    "w": "quoth",
+    "n": 323
+   },
+   {
+    "w": "reverences",
+    "n": 32
+   },
+   {
+    "w": "sattin",
+    "n": 12
+   },
+   {
+    "w": "counterscarp",
+    "n": 11
+   },
+   {
+    "w": "muleteer",
+    "n": 9
+   },
+   {
+    "w": "ravelin",
+    "n": 11
+   },
+   {
+    "w": "chuse",
+    "n": 12
+   },
+   {
+    "w": "centinel",
+    "n": 14
+   },
+   {
+    "w": "expence",
+    "n": 13
+   },
+   {
+    "w": "shews",
+    "n": 11
+   },
+   {
+    "w": "twould",
+    "n": 17
+   },
+   {
+    "w": "betwixt",
+    "n": 95
+   },
+   {
+    "w": "soever",
+    "n": 13
+   },
+   {
+    "w": "peregrinus",
+    "n": 11
+   },
+   {
+    "w": "chesnut",
+    "n": 17
+   },
+   {
+    "w": "illum",
+    "n": 15
+   },
+   {
+    "w": "shewing",
+    "n": 8
+   },
+   {
+    "w": "glacis",
+    "n": 10
+   },
+   {
+    "w": "humours",
+    "n": 18
+   },
+   {
+    "w": "insensibly",
+    "n": 11
+   },
+   {
+    "w": "hadst",
+    "n": 9
+   },
+   {
+    "w": "amours",
+    "n": 15
+   },
+   {
+    "w": "twas",
+    "n": 124
+   },
+   {
+    "w": "abbess",
+    "n": 38
+   }
+  ],
+  "words_to_know": [
+   {
+    "w": "quoth",
+    "n": 323
+   },
+   {
+    "w": "betwixt",
+    "n": 95
+   },
+   {
+    "w": "breeches",
+    "n": 55
+   },
+   {
+    "w": "abbess",
+    "n": 38
+   },
+   {
+    "w": "worships",
+    "n": 35
+   },
+   {
+    "w": "parlour",
+    "n": 34
+   },
+   {
+    "w": "chaise",
+    "n": 29
+   },
+   {
+    "w": "sentry",
+    "n": 26
+   },
+   {
+    "w": "midwife",
+    "n": 26
+   },
+   {
+    "w": "whiskers",
+    "n": 25
+   },
+   {
+    "w": "twill",
+    "n": 24
+   },
+   {
+    "w": "groin",
+    "n": 23
+   },
+   {
+    "w": "modesty",
+    "n": 21
+   },
+   {
+    "w": "hereafter",
+    "n": 20
+   },
+   {
+    "w": "diddle",
+    "n": 19
+   },
+   {
+    "w": "humours",
+    "n": 18
+   },
+   {
+    "w": "heartily",
+    "n": 18
+   },
+   {
+    "w": "eloquence",
+    "n": 18
+   },
+   {
+    "w": "interrupting",
+    "n": 17
+   },
+   {
+    "w": "inasmuch",
+    "n": 17
+   },
+   {
+    "w": "handkerchief",
+    "n": 17
+   },
+   {
+    "w": "parson",
+    "n": 15
+   },
+   {
+    "w": "fortifications",
+    "n": 15
+   },
+   {
+    "w": "commissary",
+    "n": 15
+   },
+   {
+    "w": "amours",
+    "n": 15
+   },
+   {
+    "w": "whence",
+    "n": 14
+   },
+   {
+    "w": "imaginable",
+    "n": 14
+   },
+   {
+    "w": "confounded",
+    "n": 14
+   },
+   {
+    "w": "aught",
+    "n": 14
+   },
+   {
+    "w": "whistling",
+    "n": 13
+   }
+  ]
+ },
+ "chapters": [
+  {
+   "n": 1,
+   "label": "Whole book",
+   "title": null,
+   "words": 190032,
+   "aloud_min": 1267,
+   "silent_min": 760
+  }
+ ],
+ "first_line": "Volume I.",
+ "arc": {
+  "points": [
+   0.378,
+   0.292,
+   0.289,
+   0.178,
+   0.102,
+   -0.107,
+   -0.234,
+   -0.053,
+   0.031,
+   0.113,
+   0.245,
+   0.277,
+   0.39,
+   0.502,
+   0.624,
+   0.602,
+   0.499,
+   0.519,
+   0.477,
+   0.297,
+   0.112,
+   -0.096,
+   -0.262,
+   -0.435,
+   -0.485,
+   -0.63,
+   -0.902,
+   -0.984,
+   -0.866,
+   -0.635,
+   -0.24,
+   0.033,
+   0.289,
+   0.425,
+   0.58,
+   0.812,
+   0.863,
+   0.717,
+   0.543,
+   0.103,
+   -0.328,
+   -0.766,
+   -1.014,
+   -1.183,
+   -1.292,
+   -1.459,
+   -1.566,
+   -1.763,
+   -1.757,
+   -1.619,
+   -1.494,
+   -1.542,
+   -1.602,
+   -1.787,
+   -1.764,
+   -1.683,
+   -1.444,
+   -1.195,
+   -1.015,
+   -0.722,
+   -0.386,
+   -0.13,
+   0.18,
+   0.344,
+   0.537,
+   0.571,
+   0.476,
+   0.377,
+   0.155,
+   -0.025,
+   -0.235,
+   -0.373,
+   -0.382,
+   -0.538,
+   -0.645,
+   -0.742,
+   -0.779,
+   -0.767,
+   -0.747,
+   -0.476,
+   -0.328,
+   -0.249,
+   -0.021,
+   0.306,
+   0.661,
+   0.977,
+   1.327,
+   1.646,
+   1.707,
+   1.859,
+   1.954,
+   2.007,
+   1.938,
+   1.939,
+   1.9,
+   1.798,
+   1.72,
+   1.723,
+   1.669,
+   1.679
+  ],
+  "chapter_marks": [
+   0.0
+  ],
+  "method": "VADER sentence sentiment, 100 equal slices, smoothed, z-scored"
+ }
+}

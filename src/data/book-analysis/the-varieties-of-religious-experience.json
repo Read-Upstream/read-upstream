@@ -1,0 +1,555 @@
+{
+ "slug": "the-varieties-of-religious-experience",
+ "source": {
+  "name": "Project Gutenberg",
+  "id": 621,
+  "title": "The Varieties of Religious Experience: A Study in Human Nature",
+  "url": "https://www.gutenberg.org/ebooks/621"
+ },
+ "method": "full-text",
+ "auto": true,
+ "role": "page",
+ "label": null,
+ "words": 185923,
+ "sentences": 7106,
+ "hours_silent": 12.4,
+ "hours_aloud": 20.7,
+ "difficulty": {
+  "fk_grade": 12.4,
+  "words_per_sentence": 26.2,
+  "median_sentence": 22.0,
+  "long_sentence_share": 0.193,
+  "syllables_per_word": 1.51
+ },
+ "sentence_hist": [
+  0.1081,
+  0.0961,
+  0.1286,
+  0.1355,
+  0.1176,
+  0.0958,
+  0.1355,
+  0.0795,
+  0.1032
+ ],
+ "dialogue_share": 0.308,
+ "generated": "2026-12-10",
+ "vocabulary": {
+  "unique_words": 13587,
+  "ttr_1000": 0.448,
+  "rare_share": 0.0365,
+  "distinctive": [
+   {
+    "w": "curers",
+    "n": 12
+   },
+   {
+    "w": "saintliness",
+    "n": 29
+   },
+   {
+    "w": "profounder",
+    "n": 8
+   },
+   {
+    "w": "ller",
+    "n": 11
+   },
+   {
+    "w": "supernaturalism",
+    "n": 10
+   },
+   {
+    "w": "monistic",
+    "n": 12
+   },
+   {
+    "w": "orison",
+    "n": 12
+   },
+   {
+    "w": "passim",
+    "n": 15
+   },
+   {
+    "w": "pantheistic",
+    "n": 8
+   },
+   {
+    "w": "asceticism",
+    "n": 24
+   },
+   {
+    "w": "philosophic",
+    "n": 26
+   },
+   {
+    "w": "propensities",
+    "n": 8
+   },
+   {
+    "w": "mortification",
+    "n": 16
+   },
+   {
+    "w": "theologies",
+    "n": 10
+   },
+   {
+    "w": "abridged",
+    "n": 58
+   },
+   {
+    "w": "clearness",
+    "n": 9
+   },
+   {
+    "w": "mindedness",
+    "n": 40
+   },
+   {
+    "w": "unreality",
+    "n": 9
+   },
+   {
+    "w": "saintly",
+    "n": 25
+   },
+   {
+    "w": "subliminal",
+    "n": 33
+   },
+   {
+    "w": "mysticism",
+    "n": 54
+   },
+   {
+    "w": "prayerful",
+    "n": 9
+   },
+   {
+    "w": "equanimity",
+    "n": 9
+   },
+   {
+    "w": "ascetic",
+    "n": 23
+   }
+  ],
+  "words_to_know": [
+   {
+    "w": "abridged",
+    "n": 58
+   },
+   {
+    "w": "mysticism",
+    "n": 54
+   },
+   {
+    "w": "mindedness",
+    "n": 40
+   },
+   {
+    "w": "subliminal",
+    "n": 33
+   },
+   {
+    "w": "impulses",
+    "n": 32
+   },
+   {
+    "w": "philosophic",
+    "n": 26
+   },
+   {
+    "w": "deliverance",
+    "n": 26
+   },
+   {
+    "w": "affections",
+    "n": 26
+   },
+   {
+    "w": "saintly",
+    "n": 25
+   },
+   {
+    "w": "morbid",
+    "n": 25
+   },
+   {
+    "w": "metaphysical",
+    "n": 24
+   },
+   {
+    "w": "asceticism",
+    "n": 24
+   },
+   {
+    "w": "ascetic",
+    "n": 23
+   },
+   {
+    "w": "piety",
+    "n": 21
+   },
+   {
+    "w": "dogmatic",
+    "n": 20
+   },
+   {
+    "w": "conceptions",
+    "n": 20
+   },
+   {
+    "w": "mystics",
+    "n": 19
+   },
+   {
+    "w": "inhibitions",
+    "n": 18
+   },
+   {
+    "w": "tenderness",
+    "n": 16
+   },
+   {
+    "w": "sensations",
+    "n": 16
+   },
+   {
+    "w": "mortification",
+    "n": 16
+   },
+   {
+    "w": "sects",
+    "n": 15
+   },
+   {
+    "w": "repentance",
+    "n": 15
+   },
+   {
+    "w": "psychopathic",
+    "n": 15
+   },
+   {
+    "w": "pessimistic",
+    "n": 15
+   },
+   {
+    "w": "manifestations",
+    "n": 15
+   },
+   {
+    "w": "instantaneous",
+    "n": 15
+   },
+   {
+    "w": "fullness",
+    "n": 15
+   },
+   {
+    "w": "habitual",
+    "n": 14
+   },
+   {
+    "w": "carnal",
+    "n": 14
+   }
+  ]
+ },
+ "chapters": [
+  {
+   "n": 1,
+   "label": "Whole book",
+   "title": null,
+   "words": 185923,
+   "aloud_min": 1239,
+   "silent_min": 744
+  }
+ ],
+ "first_line": "Being the Gifford Lectures on Natural Religion Delivered at Edinburgh in 1901‐1902",
+ "arc": {
+  "points": [
+   0.252,
+   0.31,
+   0.391,
+   0.469,
+   0.528,
+   0.674,
+   0.761,
+   0.79,
+   0.802,
+   0.776,
+   0.693,
+   0.612,
+   0.512,
+   0.376,
+   0.127,
+   -0.115,
+   -0.388,
+   -0.636,
+   -0.878,
+   -1.122,
+   -1.505,
+   -1.929,
+   -2.289,
+   -2.506,
+   -2.654,
+   -2.679,
+   -2.669,
+   -2.588,
+   -2.413,
+   -2.072,
+   -1.656,
+   -1.247,
+   -0.857,
+   -0.524,
+   -0.213,
+   0.054,
+   0.258,
+   0.441,
+   0.571,
+   0.654,
+   0.68,
+   0.64,
+   0.579,
+   0.419,
+   0.308,
+   0.255,
+   0.149,
+   0.031,
+   -0.072,
+   -0.043,
+   0.044,
+   0.166,
+   0.361,
+   0.473,
+   0.521,
+   0.566,
+   0.612,
+   0.685,
+   0.621,
+   0.578,
+   0.525,
+   0.482,
+   0.504,
+   0.555,
+   0.649,
+   0.755,
+   0.824,
+   0.942,
+   1.004,
+   1.101,
+   1.186,
+   1.231,
+   1.265,
+   1.293,
+   1.328,
+   1.345,
+   1.324,
+   1.233,
+   1.07,
+   0.843,
+   0.619,
+   0.39,
+   0.133,
+   -0.169,
+   -0.424,
+   -0.651,
+   -0.764,
+   -0.872,
+   -0.863,
+   -0.813,
+   -0.74,
+   -0.656,
+   -0.542,
+   -0.442,
+   -0.284,
+   -0.16,
+   -0.05,
+   0.009,
+   0.052,
+   0.083
+  ],
+  "chapter_marks": [
+   0.0
+  ],
+  "method": "VADER sentence sentiment, 100 equal slices, smoothed, z-scored"
+ },
+ "cast": {
+  "nodes": [
+   {
+    "id": "Starbuck",
+    "mentions": 44,
+    "first_chapter": 1,
+    "by_chapter": [
+     44
+    ]
+   },
+   {
+    "id": "London",
+    "mentions": 43,
+    "first_chapter": 1,
+    "by_chapter": [
+     43
+    ]
+   },
+   {
+    "id": "Catholic",
+    "mentions": 34,
+    "first_chapter": 1,
+    "by_chapter": [
+     34
+    ]
+   },
+   {
+    "id": "John",
+    "mentions": 30,
+    "first_chapter": 1,
+    "by_chapter": [
+     30
+    ]
+   },
+   {
+    "id": "Tolstoy",
+    "mentions": 29,
+    "first_chapter": 1,
+    "by_chapter": [
+     29
+    ]
+   },
+   {
+    "id": "York",
+    "mentions": 28,
+    "first_chapter": 1,
+    "by_chapter": [
+     28
+    ]
+   },
+   {
+    "id": "Paris",
+    "mentions": 27,
+    "first_chapter": 1,
+    "by_chapter": [
+     27
+    ]
+   },
+   {
+    "id": "Christians",
+    "mentions": 24,
+    "first_chapter": 1,
+    "by_chapter": [
+     24
+    ]
+   },
+   {
+    "id": "Christianity",
+    "mentions": 24,
+    "first_chapter": 1,
+    "by_chapter": [
+     24
+    ]
+   },
+   {
+    "id": "Boston",
+    "mentions": 22,
+    "first_chapter": 1,
+    "by_chapter": [
+     22
+    ]
+   },
+   {
+    "id": "Journal",
+    "mentions": 21,
+    "first_chapter": 1,
+    "by_chapter": [
+     21
+    ]
+   },
+   {
+    "id": "Teresa",
+    "mentions": 18,
+    "first_chapter": 1,
+    "by_chapter": [
+     18
+    ]
+   },
+   {
+    "id": "Bible",
+    "mentions": 18,
+    "first_chapter": 1,
+    "by_chapter": [
+     18
+    ]
+   },
+   {
+    "id": "Kant",
+    "mentions": 17,
+    "first_chapter": 1,
+    "by_chapter": [
+     17
+    ]
+   }
+  ],
+  "edges": [
+   {
+    "a": "London",
+    "b": "York",
+    "w": 7
+   },
+   {
+    "a": "Boston",
+    "b": "London",
+    "w": 6
+   },
+   {
+    "a": "Boston",
+    "b": "York",
+    "w": 4
+   },
+   {
+    "a": "John",
+    "b": "London",
+    "w": 3
+   },
+   {
+    "a": "Journal",
+    "b": "London",
+    "w": 3
+   },
+   {
+    "a": "Christianity",
+    "b": "Starbuck",
+    "w": 2
+   },
+   {
+    "a": "Bible",
+    "b": "Christianity",
+    "w": 2
+   },
+   {
+    "a": "John",
+    "b": "Tolstoy",
+    "w": 2
+   },
+   {
+    "a": "Christianity",
+    "b": "Paris",
+    "w": 2
+   },
+   {
+    "a": "John",
+    "b": "Journal",
+    "w": 2
+   },
+   {
+    "a": "John",
+    "b": "York",
+    "w": 2
+   }
+  ],
+  "method": "Name mentions; two characters are linked when named in the same paragraph (2+ times). Names found automatically: the most-named capitalised words, which can include places."
+ }
+}

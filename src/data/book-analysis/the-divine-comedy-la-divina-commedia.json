@@ -1,0 +1,689 @@
+{
+ "slug": "the-divine-comedy-la-divina-commedia",
+ "source": {
+  "name": "Project Gutenberg",
+  "id": 57303,
+  "title": "La Divina Comedia",
+  "url": "https://www.gutenberg.org/ebooks/57303"
+ },
+ "method": "full-text",
+ "auto": true,
+ "role": "page",
+ "label": null,
+ "words": 129539,
+ "sentences": 3328,
+ "hours_silent": 8.6,
+ "hours_aloud": 14.4,
+ "difficulty": {
+  "fk_grade": 19.0,
+  "words_per_sentence": 38.9,
+  "median_sentence": 29.0,
+  "long_sentence_share": 0.363,
+  "syllables_per_word": 1.64
+ },
+ "sentence_hist": [
+  0.0045,
+  0.03,
+  0.03,
+  0.0844,
+  0.2052,
+  0.1866,
+  0.0998,
+  0.1115,
+  0.2479
+ ],
+ "dialogue_share": 0.03,
+ "generated": "2026-12-10",
+ "vocabulary": {
+  "unique_words": 13134,
+  "ttr_1000": 0.468,
+  "rare_share": 0.2743,
+  "distinctive": [
+   {
+    "w": "aquella",
+    "n": 186
+   },
+   {
+    "w": "aquel",
+    "n": 352
+   },
+   {
+    "w": "hacia",
+    "n": 387
+   },
+   {
+    "w": "dijo",
+    "n": 209
+   },
+   {
+    "w": "cual",
+    "n": 275
+   },
+   {
+    "w": "deseo",
+    "n": 116
+   },
+   {
+    "w": "entonces",
+    "n": 157
+   },
+   {
+    "w": "aquellos",
+    "n": 69
+   },
+   {
+    "w": "cuanto",
+    "n": 120
+   },
+   {
+    "w": "tambi",
+    "n": 99
+   },
+   {
+    "w": "pues",
+    "n": 266
+   },
+   {
+    "w": "fueron",
+    "n": 61
+   },
+   {
+    "w": "dije",
+    "n": 84
+   },
+   {
+    "w": "hizo",
+    "n": 124
+   },
+   {
+    "w": "estaba",
+    "n": 128
+   },
+   {
+    "w": "alguna",
+    "n": 60
+   },
+   {
+    "w": "rayos",
+    "n": 45
+   },
+   {
+    "w": "decir",
+    "n": 120
+   },
+   {
+    "w": "pecho",
+    "n": 39
+   },
+   {
+    "w": "voluntad",
+    "n": 70
+   },
+   {
+    "w": "pueda",
+    "n": 35
+   },
+   {
+    "w": "inteligencia",
+    "n": 41
+   },
+   {
+    "w": "cuando",
+    "n": 462
+   },
+   {
+    "w": "detr",
+    "n": 42
+   }
+  ],
+  "words_to_know": [
+   {
+    "w": "cuando",
+    "n": 462
+   },
+   {
+    "w": "donde",
+    "n": 333
+   },
+   {
+    "w": "porque",
+    "n": 239
+   },
+   {
+    "w": "entre",
+    "n": 224
+   },
+   {
+    "w": "sobre",
+    "n": 214
+   },
+   {
+    "w": "hasta",
+    "n": 210
+   },
+   {
+    "w": "antes",
+    "n": 208
+   },
+   {
+    "w": "mundo",
+    "n": 207
+   },
+   {
+    "w": "cielo",
+    "n": 203
+   },
+   {
+    "w": "tanto",
+    "n": 198
+   },
+   {
+    "w": "quien",
+    "n": 179
+   },
+   {
+    "w": "todos",
+    "n": 171
+   },
+   {
+    "w": "tiempo",
+    "n": 167
+   },
+   {
+    "w": "desde",
+    "n": 167
+   },
+   {
+    "w": "ahora",
+    "n": 159
+   },
+   {
+    "w": "tierra",
+    "n": 142
+   },
+   {
+    "w": "todas",
+    "n": 140
+   },
+   {
+    "w": "camino",
+    "n": 119
+   },
+   {
+    "w": "almas",
+    "n": 117
+   },
+   {
+    "w": "parte",
+    "n": 115
+   },
+   {
+    "w": "hombre",
+    "n": 115
+   },
+   {
+    "w": "puede",
+    "n": 109
+   },
+   {
+    "w": "causa",
+    "n": 105
+   },
+   {
+    "w": "verdad",
+    "n": 98
+   },
+   {
+    "w": "nuestra",
+    "n": 98
+   },
+   {
+    "w": "cabeza",
+    "n": 95
+   },
+   {
+    "w": "cosas",
+    "n": 93
+   },
+   {
+    "w": "arriba",
+    "n": 91
+   },
+   {
+    "w": "medio",
+    "n": 85
+   },
+   {
+    "w": "menos",
+    "n": 84
+   }
+  ]
+ },
+ "chapters": [
+  {
+   "n": 1,
+   "label": "Whole book",
+   "title": null,
+   "words": 129539,
+   "aloud_min": 864,
+   "silent_min": 518
+  }
+ ],
+ "first_line": "Produced by Carlos Colón, The University of Toronto and the Online Distributed Proofreading Team at http://www.pgdp.net (This file was produced from images generously made available by The Internet Archive)",
+ "arc": {
+  "points": [
+   0.37,
+   0.408,
+   0.387,
+   0.409,
+   0.428,
+   0.387,
+   0.451,
+   0.494,
+   0.441,
+   0.36,
+   0.259,
+   0.237,
+   0.177,
+   0.084,
+   0.012,
+   -0.079,
+   -0.17,
+   -0.253,
+   -0.307,
+   -0.399,
+   -0.582,
+   -0.781,
+   -0.966,
+   -1.169,
+   -1.424,
+   -1.663,
+   -1.851,
+   -2.041,
+   -2.121,
+   -2.119,
+   -2.102,
+   -2.055,
+   -1.993,
+   -1.861,
+   -1.713,
+   -1.557,
+   -1.415,
+   -1.312,
+   -1.253,
+   -1.186,
+   -1.138,
+   -1.013,
+   -0.935,
+   -0.775,
+   -0.605,
+   -0.402,
+   -0.249,
+   -0.086,
+   0.086,
+   0.323,
+   0.436,
+   0.583,
+   0.556,
+   0.461,
+   0.312,
+   0.209,
+   0.104,
+   0.007,
+   -0.195,
+   -0.286,
+   -0.379,
+   -0.387,
+   -0.351,
+   -0.282,
+   -0.195,
+   -0.086,
+   0.01,
+   0.135,
+   0.202,
+   0.275,
+   0.362,
+   0.474,
+   0.575,
+   0.624,
+   0.668,
+   0.701,
+   0.815,
+   0.878,
+   0.893,
+   0.87,
+   0.773,
+   0.705,
+   0.665,
+   0.647,
+   0.694,
+   0.655,
+   0.763,
+   0.838,
+   0.963,
+   1.156,
+   1.35,
+   1.545,
+   1.688,
+   1.714,
+   1.75,
+   1.662,
+   1.702,
+   1.714,
+   1.684,
+   1.608
+  ],
+  "chapter_marks": [
+   0.0
+  ],
+  "method": "VADER sentence sentiment, 100 equal slices, smoothed, z-scored"
+ },
+ "cast": {
+  "nodes": [
+   {
+    "id": "Dios",
+    "mentions": 172,
+    "first_chapter": 1,
+    "by_chapter": [
+     172
+    ]
+   },
+   {
+    "id": "Beatriz",
+    "mentions": 76,
+    "first_chapter": 1,
+    "by_chapter": [
+     76
+    ]
+   },
+   {
+    "id": "San",
+    "mentions": 52,
+    "first_chapter": 1,
+    "by_chapter": [
+     52
+    ]
+   },
+   {
+    "id": "Pedro",
+    "mentions": 43,
+    "first_chapter": 1,
+    "by_chapter": [
+     43
+    ]
+   },
+   {
+    "id": "Virgilio",
+    "mentions": 40,
+    "first_chapter": 1,
+    "by_chapter": [
+     40
+    ]
+   },
+   {
+    "id": "Dante",
+    "mentions": 39,
+    "first_chapter": 1,
+    "by_chapter": [
+     39
+    ]
+   },
+   {
+    "id": "Cristo",
+    "mentions": 36,
+    "first_chapter": 1,
+    "by_chapter": [
+     36
+    ]
+   },
+   {
+    "id": "Florencia",
+    "mentions": 27,
+    "first_chapter": 1,
+    "by_chapter": [
+     27
+    ]
+   },
+   {
+    "id": "Roma",
+    "mentions": 23,
+    "first_chapter": 1,
+    "by_chapter": [
+     23
+    ]
+   },
+   {
+    "id": "Carlos",
+    "mentions": 19,
+    "first_chapter": 1,
+    "by_chapter": [
+     19
+    ]
+   },
+   {
+    "id": "Guido",
+    "mentions": 18,
+    "first_chapter": 1,
+    "by_chapter": [
+     18
+    ]
+   },
+   {
+    "id": "Italia",
+    "mentions": 17,
+    "first_chapter": 1,
+    "by_chapter": [
+     17
+    ]
+   }
+  ],
+  "edges": [
+   {
+    "a": "Pedro",
+    "b": "San",
+    "w": 14
+   },
+   {
+    "a": "Beatriz",
+    "b": "Dios",
+    "w": 11
+   },
+   {
+    "a": "Dios",
+    "b": "Pedro",
+    "w": 9
+   },
+   {
+    "a": "Cristo",
+    "b": "Dios",
+    "w": 8
+   },
+   {
+    "a": "Dante",
+    "b": "Dios",
+    "w": 7
+   },
+   {
+    "a": "Dios",
+    "b": "Virgilio",
+    "w": 7
+   },
+   {
+    "a": "Dante",
+    "b": "Florencia",
+    "w": 7
+   },
+   {
+    "a": "Dios",
+    "b": "San",
+    "w": 6
+   },
+   {
+    "a": "Dante",
+    "b": "San",
+    "w": 5
+   },
+   {
+    "a": "Cristo",
+    "b": "Pedro",
+    "w": 5
+   },
+   {
+    "a": "Dios",
+    "b": "Italia",
+    "w": 4
+   },
+   {
+    "a": "Dios",
+    "b": "Guido",
+    "w": 4
+   },
+   {
+    "a": "Dante",
+    "b": "Pedro",
+    "w": 3
+   },
+   {
+    "a": "Florencia",
+    "b": "Roma",
+    "w": 3
+   },
+   {
+    "a": "Carlos",
+    "b": "Florencia",
+    "w": 3
+   },
+   {
+    "a": "Pedro",
+    "b": "Roma",
+    "w": 3
+   },
+   {
+    "a": "Dios",
+    "b": "Roma",
+    "w": 3
+   },
+   {
+    "a": "Cristo",
+    "b": "Florencia",
+    "w": 3
+   },
+   {
+    "a": "Carlos",
+    "b": "Cristo",
+    "w": 3
+   },
+   {
+    "a": "Cristo",
+    "b": "Roma",
+    "w": 3
+   },
+   {
+    "a": "Dios",
+    "b": "Florencia",
+    "w": 3
+   },
+   {
+    "a": "Beatriz",
+    "b": "San",
+    "w": 2
+   },
+   {
+    "a": "Beatriz",
+    "b": "Pedro",
+    "w": 2
+   },
+   {
+    "a": "Beatriz",
+    "b": "Dante",
+    "w": 2
+   },
+   {
+    "a": "Beatriz",
+    "b": "Virgilio",
+    "w": 2
+   },
+   {
+    "a": "Dante",
+    "b": "Virgilio",
+    "w": 2
+   },
+   {
+    "a": "Dante",
+    "b": "Roma",
+    "w": 2
+   },
+   {
+    "a": "Carlos",
+    "b": "Dante",
+    "w": 2
+   },
+   {
+    "a": "Dante",
+    "b": "Italia",
+    "w": 2
+   },
+   {
+    "a": "Florencia",
+    "b": "Italia",
+    "w": 2
+   },
+   {
+    "a": "Italia",
+    "b": "Roma",
+    "w": 2
+   },
+   {
+    "a": "Carlos",
+    "b": "Italia",
+    "w": 2
+   },
+   {
+    "a": "Roma",
+    "b": "San",
+    "w": 2
+   },
+   {
+    "a": "Florencia",
+    "b": "San",
+    "w": 2
+   },
+   {
+    "a": "Guido",
+    "b": "Pedro",
+    "w": 2
+   },
+   {
+    "a": "Beatriz",
+    "b": "Italia",
+    "w": 2
+   },
+   {
+    "a": "Italia",
+    "b": "Pedro",
+    "w": 2
+   },
+   {
+    "a": "Cristo",
+    "b": "Italia",
+    "w": 2
+   },
+   {
+    "a": "Carlos",
+    "b": "Dios",
+    "w": 2
+   },
+   {
+    "a": "Cristo",
+    "b": "San",
+    "w": 2
+   },
+   {
+    "a": "Beatriz",
+    "b": "Roma",
+    "w": 2
+   }
+  ],
+  "method": "Name mentions; two characters are linked when named in the same paragraph (2+ times). Names found automatically: the most-named capitalised words, which can include places."
+ }
+}

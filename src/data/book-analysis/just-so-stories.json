@@ -1,0 +1,610 @@
+{
+ "slug": "just-so-stories",
+ "source": {
+  "name": "Project Gutenberg",
+  "id": 2781,
+  "title": "Just so stories",
+  "url": "https://www.gutenberg.org/ebooks/2781"
+ },
+ "method": "full-text",
+ "auto": true,
+ "role": "page",
+ "label": null,
+ "words": 29838,
+ "sentences": 1549,
+ "hours_silent": 2.0,
+ "hours_aloud": 3.3,
+ "difficulty": {
+  "fk_grade": 6.8,
+  "words_per_sentence": 19.3,
+  "median_sentence": 14,
+  "long_sentence_share": 0.112,
+  "syllables_per_word": 1.26
+ },
+ "sentence_hist": [
+  0.1846,
+  0.2021,
+  0.1427,
+  0.1188,
+  0.0923,
+  0.0678,
+  0.0865,
+  0.0542,
+  0.051
+ ],
+ "dialogue_share": 0.001,
+ "generated": "2026-12-10",
+ "vocabulary": {
+  "unique_words": 2949,
+  "ttr_1000": 0.336,
+  "rare_share": 0.0386,
+  "distinctive": [
+   {
+    "w": "prickles",
+    "n": 11
+   },
+   {
+    "w": "turbid",
+    "n": 16
+   },
+   {
+    "w": "camphor",
+    "n": 11
+   },
+   {
+    "w": "spanked",
+    "n": 25
+   },
+   {
+    "w": "suspenders",
+    "n": 9
+   },
+   {
+    "w": "carp",
+    "n": 24
+   },
+   {
+    "w": "hump",
+    "n": 17
+   },
+   {
+    "w": "beavers",
+    "n": 8
+   },
+   {
+    "w": "spear",
+    "n": 34
+   },
+   {
+    "w": "hopped",
+    "n": 13
+   },
+   {
+    "w": "horrid",
+    "n": 8
+   },
+   {
+    "w": "beaver",
+    "n": 17
+   },
+   {
+    "w": "swam",
+    "n": 8
+   },
+   {
+    "w": "canoe",
+    "n": 11
+   },
+   {
+    "w": "greasy",
+    "n": 8
+   },
+   {
+    "w": "politely",
+    "n": 8
+   },
+   {
+    "w": "rubbed",
+    "n": 10
+   },
+   {
+    "w": "scratched",
+    "n": 8
+   },
+   {
+    "w": "birch",
+    "n": 8
+   },
+   {
+    "w": "waving",
+    "n": 14
+   },
+   {
+    "w": "stamped",
+    "n": 9
+   },
+   {
+    "w": "scissors",
+    "n": 9
+   },
+   {
+    "w": "scoop",
+    "n": 11
+   },
+   {
+    "w": "bark",
+    "n": 15
+   }
+  ],
+  "words_to_know": [
+   {
+    "w": "spanked",
+    "n": 25
+   },
+   {
+    "w": "turbid",
+    "n": 16
+   },
+   {
+    "w": "camphor",
+    "n": 11
+   },
+   {
+    "w": "suspenders",
+    "n": 9
+   },
+   {
+    "w": "horrid",
+    "n": 8
+   },
+   {
+    "w": "beavers",
+    "n": 8
+   },
+   {
+    "w": "yellowish",
+    "n": 7
+   },
+   {
+    "w": "mutton",
+    "n": 6
+   },
+   {
+    "w": "greyish",
+    "n": 6
+   },
+   {
+    "w": "graciously",
+    "n": 6
+   },
+   {
+    "w": "stripy",
+    "n": 5
+   },
+   {
+    "w": "smelt",
+    "n": 5
+   },
+   {
+    "w": "sagacity",
+    "n": 5
+   },
+   {
+    "w": "quarrelling",
+    "n": 5
+   },
+   {
+    "w": "quarrelled",
+    "n": 5
+   },
+   {
+    "w": "obedient",
+    "n": 5
+   },
+   {
+    "w": "melons",
+    "n": 5
+   },
+   {
+    "w": "grating",
+    "n": 5
+   },
+   {
+    "w": "brownish",
+    "n": 5
+   },
+   {
+    "w": "breathed",
+    "n": 5
+   },
+   {
+    "w": "winked",
+    "n": 4
+   },
+   {
+    "w": "tickled",
+    "n": 4
+   },
+   {
+    "w": "stamping",
+    "n": 4
+   },
+   {
+    "w": "mousy",
+    "n": 4
+   },
+   {
+    "w": "lilies",
+    "n": 4
+   },
+   {
+    "w": "hungrier",
+    "n": 4
+   },
+   {
+    "w": "hissy",
+    "n": 4
+   },
+   {
+    "w": "dived",
+    "n": 4
+   },
+   {
+    "w": "breeches",
+    "n": 4
+   },
+   {
+    "w": "astonished",
+    "n": 4
+   }
+  ]
+ },
+ "chapters": [
+  {
+   "n": 1,
+   "label": "Whole book",
+   "title": null,
+   "words": 29838,
+   "aloud_min": 199,
+   "silent_min": 119
+  }
+ ],
+ "first_line": "In the sea, once upon a time, O my Best Beloved, there was a Whale, and he ate fishes.",
+ "arc": {
+  "points": [
+   -1.417,
+   -1.464,
+   -1.564,
+   -1.582,
+   -1.527,
+   -1.468,
+   -1.396,
+   -1.289,
+   -1.196,
+   -1.031,
+   -0.851,
+   -0.556,
+   -0.325,
+   -0.147,
+   0.006,
+   0.175,
+   0.344,
+   0.5,
+   0.579,
+   0.746,
+   0.791,
+   0.863,
+   0.941,
+   1.055,
+   1.123,
+   1.166,
+   1.213,
+   1.25,
+   1.177,
+   1.182,
+   1.108,
+   1.058,
+   0.904,
+   0.772,
+   0.649,
+   0.573,
+   0.533,
+   0.533,
+   0.437,
+   0.45,
+   0.285,
+   0.177,
+   0.107,
+   0.047,
+   -0.122,
+   -0.337,
+   -0.611,
+   -0.783,
+   -1.024,
+   -1.094,
+   -1.197,
+   -1.344,
+   -1.485,
+   -1.574,
+   -1.534,
+   -1.298,
+   -1.05,
+   -0.768,
+   -0.482,
+   -0.127,
+   0.296,
+   0.638,
+   1.026,
+   1.235,
+   1.16,
+   1.021,
+   0.875,
+   0.706,
+   0.467,
+   0.116,
+   -0.152,
+   -0.455,
+   -0.672,
+   -0.716,
+   -0.73,
+   -0.784,
+   -0.892,
+   -0.964,
+   -1.026,
+   -1.09,
+   -1.103,
+   -1.109,
+   -1.091,
+   -1.001,
+   -0.843,
+   -0.602,
+   -0.332,
+   -0.019,
+   0.317,
+   0.558,
+   0.849,
+   1.118,
+   1.289,
+   1.453,
+   1.538,
+   1.646,
+   1.708,
+   1.737,
+   1.844,
+   1.882
+  ],
+  "chapter_marks": [
+   0.0
+  ],
+  "method": "VADER sentence sentiment, 100 equal slices, smoothed, z-scored"
+ },
+ "cast": {
+  "nodes": [
+   {
+    "id": "Taffy",
+    "mentions": 94,
+    "first_chapter": 1,
+    "by_chapter": [
+     94
+    ]
+   },
+   {
+    "id": "Cat",
+    "mentions": 74,
+    "first_chapter": 1,
+    "by_chapter": [
+     74
+    ]
+   },
+   {
+    "id": "Tegumai",
+    "mentions": 71,
+    "first_chapter": 1,
+    "by_chapter": [
+     71
+    ]
+   },
+   {
+    "id": "Daddy",
+    "mentions": 63,
+    "first_chapter": 1,
+    "by_chapter": [
+     63
+    ]
+   },
+   {
+    "id": "Daoud",
+    "mentions": 48,
+    "first_chapter": 1,
+    "by_chapter": [
+     48
+    ]
+   },
+   {
+    "id": "Elephant",
+    "mentions": 48,
+    "first_chapter": 1,
+    "by_chapter": [
+     48
+    ]
+   },
+   {
+    "id": "Suleiman",
+    "mentions": 48,
+    "first_chapter": 1,
+    "by_chapter": [
+     48
+    ]
+   },
+   {
+    "id": "Beloved",
+    "mentions": 46,
+    "first_chapter": 1,
+    "by_chapter": [
+     46
+    ]
+   },
+   {
+    "id": "Pau",
+    "mentions": 39,
+    "first_chapter": 1,
+    "by_chapter": [
+     39
+    ]
+   },
+   {
+    "id": "Amma",
+    "mentions": 38,
+    "first_chapter": 1,
+    "by_chapter": [
+     38
+    ]
+   },
+   {
+    "id": "Eldest",
+    "mentions": 38,
+    "first_chapter": 1,
+    "by_chapter": [
+     38
+    ]
+   },
+   {
+    "id": "Jaguar",
+    "mentions": 36,
+    "first_chapter": 1,
+    "by_chapter": [
+     36
+    ]
+   },
+   {
+    "id": "Leopard",
+    "mentions": 35,
+    "first_chapter": 1,
+    "by_chapter": [
+     35
+    ]
+   },
+   {
+    "id": "Ethiopian",
+    "mentions": 29,
+    "first_chapter": 1,
+    "by_chapter": [
+     29
+    ]
+   }
+  ],
+  "edges": [
+   {
+    "a": "Daoud",
+    "b": "Suleiman",
+    "w": 33
+   },
+   {
+    "a": "Daddy",
+    "b": "Taffy",
+    "w": 30
+   },
+   {
+    "a": "Amma",
+    "b": "Pau",
+    "w": 28
+   },
+   {
+    "a": "Taffy",
+    "b": "Tegumai",
+    "w": 23
+   },
+   {
+    "a": "Amma",
+    "b": "Eldest",
+    "w": 16
+   },
+   {
+    "a": "Eldest",
+    "b": "Pau",
+    "w": 16
+   },
+   {
+    "a": "Ethiopian",
+    "b": "Leopard",
+    "w": 8
+   },
+   {
+    "a": "Beloved",
+    "b": "Elephant",
+    "w": 8
+   },
+   {
+    "a": "Daddy",
+    "b": "Tegumai",
+    "w": 7
+   },
+   {
+    "a": "Beloved",
+    "b": "Cat",
+    "w": 6
+   },
+   {
+    "a": "Beloved",
+    "b": "Leopard",
+    "w": 3
+   },
+   {
+    "a": "Beloved",
+    "b": "Ethiopian",
+    "w": 3
+   },
+   {
+    "a": "Beloved",
+    "b": "Taffy",
+    "w": 3
+   },
+   {
+    "a": "Beloved",
+    "b": "Daoud",
+    "w": 3
+   },
+   {
+    "a": "Beloved",
+    "b": "Suleiman",
+    "w": 3
+   },
+   {
+    "a": "Beloved",
+    "b": "Jaguar",
+    "w": 2
+   },
+   {
+    "a": "Beloved",
+    "b": "Tegumai",
+    "w": 2
+   },
+   {
+    "a": "Beloved",
+    "b": "Daddy",
+    "w": 2
+   },
+   {
+    "a": "Eldest",
+    "b": "Elephant",
+    "w": 2
+   },
+   {
+    "a": "Beloved",
+    "b": "Eldest",
+    "w": 2
+   },
+   {
+    "a": "Amma",
+    "b": "Beloved",
+    "w": 2
+   },
+   {
+    "a": "Beloved",
+    "b": "Pau",
+    "w": 2
+   }
+  ],
+  "method": "Name mentions; two characters are linked when named in the same paragraph (2+ times). Names found automatically: the most-named capitalised words, which can include places."
+ }
+}

@@ -1,0 +1,2186 @@
+{
+ "slug": "far-from-the-madding-crowd",
+ "source": {
+  "name": "Project Gutenberg",
+  "id": 107,
+  "title": "Far from the Madding Crowd",
+  "url": "https://www.gutenberg.org/ebooks/107"
+ },
+ "method": "full-text",
+ "auto": true,
+ "role": "page",
+ "label": null,
+ "words": 139037,
+ "sentences": 7770,
+ "hours_silent": 9.3,
+ "hours_aloud": 15.4,
+ "difficulty": {
+  "fk_grade": 7.5,
+  "words_per_sentence": 17.9,
+  "median_sentence": 14.0,
+  "long_sentence_share": 0.08,
+  "syllables_per_word": 1.37
+ },
+ "sentence_hist": [
+  0.1582,
+  0.2185,
+  0.1613,
+  0.1304,
+  0.1017,
+  0.07,
+  0.086,
+  0.0411,
+  0.0329
+ ],
+ "dialogue_share": 0.343,
+ "generated": "2026-12-10",
+ "vocabulary": {
+  "unique_words": 11435,
+  "ttr_1000": 0.454,
+  "rare_share": 0.048,
+  "distinctive": [
+   {
+    "w": "maltster",
+    "n": 27
+   },
+   {
+    "w": "waggon",
+    "n": 44
+   },
+   {
+    "w": "malter",
+    "n": 9
+   },
+   {
+    "w": "twould",
+    "n": 11
+   },
+   {
+    "w": "shearers",
+    "n": 12
+   },
+   {
+    "w": "murmured",
+    "n": 35
+   },
+   {
+    "w": "knowed",
+    "n": 13
+   },
+   {
+    "w": "victuals",
+    "n": 8
+   },
+   {
+    "w": "baily",
+    "n": 15
+   },
+   {
+    "w": "afore",
+    "n": 14
+   },
+   {
+    "w": "ewes",
+    "n": 16
+   },
+   {
+    "w": "boughs",
+    "n": 12
+   },
+   {
+    "w": "glided",
+    "n": 12
+   },
+   {
+    "w": "lambing",
+    "n": 8
+   },
+   {
+    "w": "beheld",
+    "n": 12
+   },
+   {
+    "w": "twas",
+    "n": 36
+   },
+   {
+    "w": "smock",
+    "n": 13
+   },
+   {
+    "w": "exclaimed",
+    "n": 36
+   },
+   {
+    "w": "ricks",
+    "n": 11
+   },
+   {
+    "w": "twill",
+    "n": 11
+   },
+   {
+    "w": "inquired",
+    "n": 21
+   },
+   {
+    "w": "hastened",
+    "n": 12
+   },
+   {
+    "w": "countenance",
+    "n": 17
+   },
+   {
+    "w": "blushed",
+    "n": 9
+   }
+  ],
+  "words_to_know": [
+   {
+    "w": "waggon",
+    "n": 44
+   },
+   {
+    "w": "exclaimed",
+    "n": 36
+   },
+   {
+    "w": "murmured",
+    "n": 35
+   },
+   {
+    "w": "lighted",
+    "n": 23
+   },
+   {
+    "w": "inquired",
+    "n": 21
+   },
+   {
+    "w": "bailiff",
+    "n": 20
+   },
+   {
+    "w": "shone",
+    "n": 19
+   },
+   {
+    "w": "countenance",
+    "n": 17
+   },
+   {
+    "w": "shears",
+    "n": 16
+   },
+   {
+    "w": "baily",
+    "n": 15
+   },
+   {
+    "w": "flocks",
+    "n": 14
+   },
+   {
+    "w": "churchyard",
+    "n": 14
+   },
+   {
+    "w": "afore",
+    "n": 14
+   },
+   {
+    "w": "smock",
+    "n": 13
+   },
+   {
+    "w": "knowed",
+    "n": 13
+   },
+   {
+    "w": "bosom",
+    "n": 13
+   },
+   {
+    "w": "shearers",
+    "n": 12
+   },
+   {
+    "w": "parson",
+    "n": 12
+   },
+   {
+    "w": "parlour",
+    "n": 12
+   },
+   {
+    "w": "hastened",
+    "n": 12
+   },
+   {
+    "w": "glided",
+    "n": 12
+   },
+   {
+    "w": "frock",
+    "n": 12
+   },
+   {
+    "w": "fancied",
+    "n": 12
+   },
+   {
+    "w": "boughs",
+    "n": 12
+   },
+   {
+    "w": "beheld",
+    "n": 12
+   },
+   {
+    "w": "twill",
+    "n": 11
+   },
+   {
+    "w": "turnpike",
+    "n": 11
+   },
+   {
+    "w": "thereon",
+    "n": 11
+   },
+   {
+    "w": "ricks",
+    "n": 11
+   },
+   {
+    "w": "lambs",
+    "n": 11
+   }
+  ]
+ },
+ "chapters": [
+  {
+   "n": 1,
+   "label": "Chapter LVII.",
+   "title": "A Foggy Night and Morning—Conclusion",
+   "words": 744,
+   "aloud_min": 5,
+   "silent_min": 3
+  },
+  {
+   "n": 2,
+   "label": "CHAPTER I",
+   "title": "Description of Farmer Oak—An Incident",
+   "words": 2011,
+   "aloud_min": 13,
+   "silent_min": 8
+  },
+  {
+   "n": 3,
+   "label": "CHAPTER II",
+   "title": "NIGHT—THE FLOCK—AN INTERIOR—ANOTHER INTERIOR",
+   "words": 2858,
+   "aloud_min": 19,
+   "silent_min": 11
+  },
+  {
+   "n": 4,
+   "label": "CHAPTER III",
+   "title": "A GIRL ON HORSEBACK—CONVERSATION",
+   "words": 2862,
+   "aloud_min": 19,
+   "silent_min": 11
+  },
+  {
+   "n": 5,
+   "label": "CHAPTER IV",
+   "title": "GABRIEL’S RESOLVE—THE VISIT—THE MISTAKE",
+   "words": 3272,
+   "aloud_min": 22,
+   "silent_min": 13
+  },
+  {
+   "n": 6,
+   "label": "CHAPTER V",
+   "title": "DEPARTURE OF BATHSHEBA—A PASTORAL TRAGEDY",
+   "words": 1821,
+   "aloud_min": 12,
+   "silent_min": 7
+  },
+  {
+   "n": 7,
+   "label": "CHAPTER VI",
+   "title": "THE FAIR—THE JOURNEY—THE FIRE",
+   "words": 3538,
+   "aloud_min": 24,
+   "silent_min": 14
+  },
+  {
+   "n": 8,
+   "label": "CHAPTER VII",
+   "title": "RECOGNITION—A TIMID GIRL",
+   "words": 1164,
+   "aloud_min": 8,
+   "silent_min": 5
+  },
+  {
+   "n": 9,
+   "label": "CHAPTER VIII",
+   "title": "THE MALTHOUSE—THE CHAT—NEWS",
+   "words": 6494,
+   "aloud_min": 43,
+   "silent_min": 26
+  },
+  {
+   "n": 10,
+   "label": "CHAPTER IX",
+   "title": "THE HOMESTEAD—A VISITOR—HALF-CONFIDENCES",
+   "words": 1922,
+   "aloud_min": 13,
+   "silent_min": 8
+  },
+  {
+   "n": 11,
+   "label": "CHAPTER X",
+   "title": "MISTRESS AND MEN",
+   "words": 2033,
+   "aloud_min": 14,
+   "silent_min": 8
+  },
+  {
+   "n": 12,
+   "label": "CHAPTER XI",
+   "title": "OUTSIDE THE BARRACKS—SNOW—A MEETING",
+   "words": 1607,
+   "aloud_min": 11,
+   "silent_min": 6
+  },
+  {
+   "n": 13,
+   "label": "CHAPTER XII",
+   "title": "FARMERS—A RULE—AN EXCEPTION",
+   "words": 1662,
+   "aloud_min": 11,
+   "silent_min": 7
+  },
+  {
+   "n": 14,
+   "label": "CHAPTER XIII",
+   "title": "SORTES SANCTORUM—THE VALENTINE",
+   "words": 1291,
+   "aloud_min": 9,
+   "silent_min": 5
+  },
+  {
+   "n": 15,
+   "label": "CHAPTER XIV",
+   "title": "EFFECT OF THE LETTER—SUNRISE",
+   "words": 1389,
+   "aloud_min": 9,
+   "silent_min": 6
+  },
+  {
+   "n": 16,
+   "label": "CHAPTER XV",
+   "title": "A MORNING MEETING—THE LETTER AGAIN",
+   "words": 3654,
+   "aloud_min": 24,
+   "silent_min": 15
+  },
+  {
+   "n": 17,
+   "label": "CHAPTER XVI",
+   "title": "ALL SAINTS’ AND ALL SOULS’",
+   "words": 941,
+   "aloud_min": 6,
+   "silent_min": 4
+  },
+  {
+   "n": 18,
+   "label": "CHAPTER XVII",
+   "title": "IN THE MARKET-PLACE",
+   "words": 839,
+   "aloud_min": 6,
+   "silent_min": 3
+  },
+  {
+   "n": 19,
+   "label": "CHAPTER XVIII",
+   "title": "Boldwood in Meditation—Regret",
+   "words": 1639,
+   "aloud_min": 11,
+   "silent_min": 7
+  },
+  {
+   "n": 20,
+   "label": "CHAPTER XIX",
+   "title": "THE SHEEP-WASHING—THE OFFER",
+   "words": 2073,
+   "aloud_min": 14,
+   "silent_min": 8
+  },
+  {
+   "n": 21,
+   "label": "CHAPTER XX",
+   "title": "PERPLEXITY—GRINDING THE SHEARS—A QUARREL",
+   "words": 2044,
+   "aloud_min": 14,
+   "silent_min": 8
+  },
+  {
+   "n": 22,
+   "label": "CHAPTER XXI",
+   "title": "TROUBLES IN THE FOLD—A MESSAGE",
+   "words": 2168,
+   "aloud_min": 14,
+   "silent_min": 9
+  },
+  {
+   "n": 23,
+   "label": "CHAPTER XXII",
+   "title": "THE GREAT BARN AND THE SHEEP-SHEARERS",
+   "words": 3756,
+   "aloud_min": 25,
+   "silent_min": 15
+  },
+  {
+   "n": 24,
+   "label": "CHAPTER XXIII",
+   "title": "EVENTIDE—A SECOND DECLARATION",
+   "words": 2217,
+   "aloud_min": 15,
+   "silent_min": 9
+  },
+  {
+   "n": 25,
+   "label": "CHAPTER XXIV",
+   "title": "THE SAME NIGHT—THE FIR PLANTATION",
+   "words": 2212,
+   "aloud_min": 15,
+   "silent_min": 9
+  },
+  {
+   "n": 26,
+   "label": "CHAPTER XXV",
+   "title": "THE NEW ACQUAINTANCE DESCRIBED",
+   "words": 1154,
+   "aloud_min": 8,
+   "silent_min": 5
+  },
+  {
+   "n": 27,
+   "label": "CHAPTER XXVI",
+   "title": "SCENE ON THE VERGE OF THE HAY-MEAD",
+   "words": 3176,
+   "aloud_min": 21,
+   "silent_min": 13
+  },
+  {
+   "n": 28,
+   "label": "CHAPTER XXVII",
+   "title": "HIVING THE BEES",
+   "words": 1077,
+   "aloud_min": 7,
+   "silent_min": 4
+  },
+  {
+   "n": 29,
+   "label": "CHAPTER XXVIII",
+   "title": "THE HOLLOW AMID THE FERNS",
+   "words": 1845,
+   "aloud_min": 12,
+   "silent_min": 7
+  },
+  {
+   "n": 30,
+   "label": "CHAPTER XXIX",
+   "title": "PARTICULARS OF A TWILIGHT WALK",
+   "words": 2621,
+   "aloud_min": 17,
+   "silent_min": 10
+  },
+  {
+   "n": 31,
+   "label": "CHAPTER XXX",
+   "title": "HOT CHEEKS AND TEARFUL EYES",
+   "words": 1695,
+   "aloud_min": 11,
+   "silent_min": 7
+  },
+  {
+   "n": 32,
+   "label": "CHAPTER XXXI",
+   "title": "BLAME—FURY",
+   "words": 3233,
+   "aloud_min": 22,
+   "silent_min": 13
+  },
+  {
+   "n": 33,
+   "label": "CHAPTER XXXII",
+   "title": "NIGHT—HORSES TRAMPING",
+   "words": 2867,
+   "aloud_min": 19,
+   "silent_min": 11
+  },
+  {
+   "n": 34,
+   "label": "CHAPTER XXXIII",
+   "title": "IN THE SUN—A HARBINGER",
+   "words": 2731,
+   "aloud_min": 18,
+   "silent_min": 11
+  },
+  {
+   "n": 35,
+   "label": "CHAPTER XXXIV",
+   "title": "HOME AGAIN—A TRICKSTER",
+   "words": 3329,
+   "aloud_min": 22,
+   "silent_min": 13
+  },
+  {
+   "n": 36,
+   "label": "CHAPTER XXXV",
+   "title": "AT AN UPPER WINDOW",
+   "words": 1352,
+   "aloud_min": 9,
+   "silent_min": 5
+  },
+  {
+   "n": 37,
+   "label": "CHAPTER XXXVI",
+   "title": "WEALTH IN JEOPARDY—THE REVEL",
+   "words": 2961,
+   "aloud_min": 20,
+   "silent_min": 12
+  },
+  {
+   "n": 38,
+   "label": "CHAPTER XXXVII",
+   "title": "THE STORM—THE TWO TOGETHER",
+   "words": 2448,
+   "aloud_min": 16,
+   "silent_min": 10
+  },
+  {
+   "n": 39,
+   "label": "CHAPTER XXXVIII",
+   "title": "RAIN—ONE SOLITARY MEETS ANOTHER",
+   "words": 1228,
+   "aloud_min": 8,
+   "silent_min": 5
+  },
+  {
+   "n": 40,
+   "label": "CHAPTER XXXIX",
+   "title": "COMING HOME—A CRY",
+   "words": 1412,
+   "aloud_min": 9,
+   "silent_min": 6
+  },
+  {
+   "n": 41,
+   "label": "CHAPTER XL",
+   "title": "ON CASTERBRIDGE HIGHWAY",
+   "words": 2364,
+   "aloud_min": 16,
+   "silent_min": 9
+  },
+  {
+   "n": 42,
+   "label": "CHAPTER XLI",
+   "title": "SUSPICION—FANNY IS SENT FOR",
+   "words": 3669,
+   "aloud_min": 24,
+   "silent_min": 15
+  },
+  {
+   "n": 43,
+   "label": "CHAPTER XLII",
+   "title": "JOSEPH AND HIS BURDEN—BUCK’S HEAD",
+   "words": 4116,
+   "aloud_min": 27,
+   "silent_min": 16
+  },
+  {
+   "n": 44,
+   "label": "CHAPTER XLIII",
+   "title": "FANNY’S REVENGE",
+   "words": 3631,
+   "aloud_min": 24,
+   "silent_min": 15
+  },
+  {
+   "n": 45,
+   "label": "CHAPTER XLIV",
+   "title": "UNDER A TREE—REACTION",
+   "words": 2474,
+   "aloud_min": 16,
+   "silent_min": 10
+  },
+  {
+   "n": 46,
+   "label": "CHAPTER XLV",
+   "title": "TROY’S ROMANTICISM",
+   "words": 1634,
+   "aloud_min": 11,
+   "silent_min": 7
+  },
+  {
+   "n": 47,
+   "label": "CHAPTER XLVI",
+   "title": "THE GURGOYLE: ITS DOINGS",
+   "words": 2872,
+   "aloud_min": 19,
+   "silent_min": 11
+  },
+  {
+   "n": 48,
+   "label": "CHAPTER XLVII",
+   "title": "ADVENTURES BY THE SHORE",
+   "words": 1053,
+   "aloud_min": 7,
+   "silent_min": 4
+  },
+  {
+   "n": 49,
+   "label": "CHAPTER XLVIII",
+   "title": "DOUBTS ARISE—DOUBTS LINGER",
+   "words": 1824,
+   "aloud_min": 12,
+   "silent_min": 7
+  },
+  {
+   "n": 50,
+   "label": "CHAPTER XLIX",
+   "title": "OAK’S ADVANCEMENT—A GREAT HOPE",
+   "words": 1906,
+   "aloud_min": 13,
+   "silent_min": 8
+  },
+  {
+   "n": 51,
+   "label": "CHAPTER L",
+   "title": "THE SHEEP FAIR—TROY TOUCHES HIS WIFE’S HAND",
+   "words": 5342,
+   "aloud_min": 36,
+   "silent_min": 21
+  },
+  {
+   "n": 52,
+   "label": "CHAPTER LI",
+   "title": "BATHSHEBA TALKS WITH HER OUTRIDER",
+   "words": 2942,
+   "aloud_min": 20,
+   "silent_min": 12
+  },
+  {
+   "n": 53,
+   "label": "CHAPTER LII",
+   "title": "CONVERGING COURSES",
+   "words": 3785,
+   "aloud_min": 25,
+   "silent_min": 15
+  },
+  {
+   "n": 54,
+   "label": "CHAPTER LIII",
+   "title": "CONCURRITUR—HORÆ MOMENTO",
+   "words": 3915,
+   "aloud_min": 26,
+   "silent_min": 16
+  },
+  {
+   "n": 55,
+   "label": "CHAPTER LIV",
+   "title": "AFTER THE SHOCK",
+   "words": 1525,
+   "aloud_min": 10,
+   "silent_min": 6
+  },
+  {
+   "n": 56,
+   "label": "CHAPTER LV",
+   "title": "THE MARCH FOLLOWING—“BATHSHEBA BOLDWOOD”",
+   "words": 1565,
+   "aloud_min": 10,
+   "silent_min": 6
+  },
+  {
+   "n": 57,
+   "label": "CHAPTER LVI",
+   "title": "BEAUTY IN LONELINESS—AFTER ALL",
+   "words": 3134,
+   "aloud_min": 21,
+   "silent_min": 13
+  },
+  {
+   "n": 58,
+   "label": "CHAPTER LVII",
+   "title": "A FOGGY NIGHT AND MORNING—CONCLUSION",
+   "words": 1946,
+   "aloud_min": 13,
+   "silent_min": 8
+  }
+ ],
+ "first_line": "In reprinting this story for a new edition I am reminded that it was in the chapters of “Far from the Madding Crowd,” as they appeared month by month in a popular magazine, that I first ventured to adopt the word “Wessex” from the pages of early English history, and give it a fictitious significance as the existing name of the district once included in that extinct kingdom.",
+ "arc": {
+  "points": [
+   2.282,
+   2.119,
+   2.004,
+   1.861,
+   1.702,
+   1.42,
+   1.216,
+   1.088,
+   0.934,
+   0.795,
+   0.721,
+   0.636,
+   0.621,
+   0.644,
+   0.679,
+   0.691,
+   0.561,
+   0.427,
+   0.336,
+   0.249,
+   0.181,
+   0.086,
+   0.056,
+   0.047,
+   0.049,
+   0.102,
+   0.186,
+   0.216,
+   0.26,
+   0.301,
+   0.445,
+   0.496,
+   0.55,
+   0.634,
+   0.805,
+   0.994,
+   1.177,
+   1.362,
+   1.519,
+   1.492,
+   1.502,
+   1.427,
+   1.272,
+   1.003,
+   0.684,
+   0.385,
+   0.097,
+   -0.192,
+   -0.382,
+   -0.561,
+   -0.685,
+   -0.743,
+   -0.714,
+   -0.659,
+   -0.595,
+   -0.613,
+   -0.607,
+   -0.648,
+   -0.705,
+   -0.752,
+   -0.815,
+   -0.896,
+   -0.956,
+   -1.075,
+   -1.124,
+   -1.187,
+   -1.215,
+   -1.272,
+   -1.353,
+   -1.411,
+   -1.54,
+   -1.712,
+   -1.8,
+   -1.857,
+   -1.796,
+   -1.71,
+   -1.511,
+   -1.24,
+   -0.993,
+   -0.648,
+   -0.28,
+   0.105,
+   0.449,
+   0.612,
+   0.75,
+   0.771,
+   0.653,
+   0.515,
+   0.321,
+   0.085,
+   -0.187,
+   -0.434,
+   -0.607,
+   -0.819,
+   -1.002,
+   -1.024,
+   -1.062,
+   -1.088,
+   -1.062,
+   -1.048
+  ],
+  "chapter_marks": [
+   0.0,
+   0.54,
+   1.98,
+   4.04,
+   6.1,
+   8.45,
+   9.76,
+   12.3,
+   13.14,
+   17.81,
+   19.19,
+   20.66,
+   21.81,
+   23.01,
+   23.94,
+   24.93,
+   27.56,
+   28.24,
+   28.84,
+   30.02,
+   31.51,
+   32.98,
+   34.54,
+   37.24,
+   38.84,
+   40.43,
+   41.26,
+   43.54,
+   44.32,
+   45.64,
+   47.53,
+   48.75,
+   51.07,
+   53.14,
+   55.1,
+   57.49,
+   58.47,
+   60.6,
+   62.36,
+   63.24,
+   64.26,
+   65.96,
+   68.6,
+   71.56,
+   74.17,
+   75.95,
+   77.12,
+   79.19,
+   79.94,
+   81.26,
+   82.63,
+   86.47,
+   88.59,
+   91.31,
+   94.12,
+   95.22,
+   96.35,
+   98.6
+  ],
+  "method": "VADER sentence sentiment, 100 equal slices, smoothed, z-scored"
+ },
+ "cast": {
+  "nodes": [
+   {
+    "id": "Bathsheba",
+    "mentions": 579,
+    "first_chapter": 5,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     0,
+     18,
+     4,
+     5,
+     5,
+     7,
+     15,
+     15,
+     0,
+     11,
+     18,
+     1,
+     2,
+     0,
+     6,
+     8,
+     9,
+     17,
+     18,
+     15,
+     10,
+     17,
+     2,
+     10,
+     8,
+     11,
+     11,
+     13,
+     18,
+     9,
+     2,
+     21,
+     1,
+     8,
+     12,
+     1,
+     12,
+     0,
+     22,
+     7,
+     33,
+     24,
+     3,
+     13,
+     1,
+     18,
+     11,
+     21,
+     8,
+     8,
+     21,
+     7,
+     4,
+     21,
+     17
+    ]
+   },
+   {
+    "id": "Gabriel",
+    "mentions": 375,
+    "first_chapter": 2,
+    "by_chapter": [
+     0,
+     9,
+     8,
+     20,
+     15,
+     9,
+     25,
+     16,
+     22,
+     1,
+     5,
+     0,
+     0,
+     0,
+     3,
+     13,
+     0,
+     0,
+     3,
+     1,
+     18,
+     14,
+     15,
+     7,
+     1,
+     0,
+     0,
+     0,
+     0,
+     6,
+     0,
+     1,
+     20,
+     18,
+     5,
+     12,
+     14,
+     22,
+     5,
+     0,
+     0,
+     5,
+     15,
+     6,
+     0,
+     0,
+     2,
+     0,
+     0,
+     4,
+     1,
+     8,
+     3,
+     0,
+     1,
+     4,
+     13,
+     5
+    ]
+   },
+   {
+    "id": "Boldwood",
+    "mentions": 349,
+    "first_chapter": 10,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     2,
+     2,
+     0,
+     2,
+     8,
+     17,
+     8,
+     0,
+     9,
+     17,
+     15,
+     7,
+     2,
+     12,
+     11,
+     1,
+     1,
+     0,
+     0,
+     0,
+     7,
+     2,
+     19,
+     10,
+     0,
+     50,
+     5,
+     0,
+     0,
+     10,
+     0,
+     0,
+     11,
+     1,
+     2,
+     0,
+     0,
+     0,
+     0,
+     4,
+     14,
+     10,
+     14,
+     22,
+     33,
+     10,
+     8,
+     3,
+     0
+    ]
+   },
+   {
+    "id": "Troy",
+    "mentions": 310,
+    "first_chapter": 12,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     1,
+     0,
+     0,
+     0,
+     2,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     2,
+     7,
+     8,
+     11,
+     16,
+     11,
+     4,
+     6,
+     5,
+     2,
+     46,
+     9,
+     10,
+     1,
+     1,
+     9,
+     0,
+     17,
+     5,
+     13,
+     1,
+     14,
+     14,
+     9,
+     6,
+     5,
+     33,
+     2,
+     10,
+     18,
+     6,
+     0,
+     6,
+     0
+    ]
+   },
+   {
+    "id": "Liddy",
+    "mentions": 177,
+    "first_chapter": 9,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     1,
+     12,
+     4,
+     0,
+     7,
+     19,
+     0,
+     1,
+     0,
+     1,
+     0,
+     0,
+     0,
+     0,
+     0,
+     1,
+     3,
+     0,
+     1,
+     4,
+     0,
+     1,
+     25,
+     1,
+     5,
+     0,
+     7,
+     1,
+     0,
+     1,
+     0,
+     0,
+     0,
+     3,
+     0,
+     11,
+     23,
+     0,
+     6,
+     0,
+     6,
+     6,
+     0,
+     0,
+     8,
+     2,
+     5,
+     2,
+     1,
+     9
+    ]
+   },
+   {
+    "id": "Coggan",
+    "mentions": 143,
+    "first_chapter": 7,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     2,
+     0,
+     21,
+     7,
+     0,
+     0,
+     0,
+     1,
+     0,
+     0,
+     0,
+     0,
+     0,
+     2,
+     0,
+     0,
+     5,
+     11,
+     0,
+     1,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     24,
+     11,
+     1,
+     11,
+     3,
+     0,
+     0,
+     0,
+     0,
+     0,
+     10,
+     1,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     10,
+     0,
+     0,
+     0,
+     0,
+     6,
+     0,
+     16
+    ]
+   },
+   {
+    "id": "Joseph",
+    "mentions": 131,
+    "first_chapter": 9,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     29,
+     0,
+     2,
+     0,
+     0,
+     0,
+     0,
+     16,
+     0,
+     0,
+     0,
+     1,
+     0,
+     13,
+     3,
+     9,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     12,
+     0,
+     0,
+     1,
+     0,
+     0,
+     0,
+     0,
+     13,
+     23,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     4,
+     1,
+     0,
+     0,
+     0,
+     3,
+     0,
+     1
+    ]
+   },
+   {
+    "id": "Weatherbury",
+    "mentions": 99,
+    "first_chapter": 1,
+    "by_chapter": [
+     1,
+     0,
+     0,
+     0,
+     1,
+     1,
+     10,
+     2,
+     5,
+     2,
+     0,
+     2,
+     1,
+     1,
+     2,
+     3,
+     0,
+     0,
+     1,
+     0,
+     0,
+     1,
+     4,
+     0,
+     0,
+     1,
+     0,
+     2,
+     0,
+     1,
+     0,
+     1,
+     10,
+     1,
+     5,
+     0,
+     3,
+     0,
+     0,
+     1,
+     0,
+     1,
+     4,
+     1,
+     0,
+     4,
+     2,
+     1,
+     1,
+     1,
+     10,
+     1,
+     3,
+     1,
+     1,
+     4,
+     1,
+     1
+    ]
+   },
+   {
+    "id": "Fanny",
+    "mentions": 91,
+    "first_chapter": 9,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     2,
+     2,
+     4,
+     2,
+     0,
+     0,
+     0,
+     5,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     16,
+     0,
+     0,
+     0,
+     0,
+     1,
+     0,
+     9,
+     5,
+     23,
+     3,
+     6,
+     7,
+     1,
+     2,
+     0,
+     1,
+     0,
+     0,
+     0,
+     0,
+     0,
+     2,
+     0
+    ]
+   },
+   {
+    "id": "Everdene",
+    "mentions": 85,
+    "first_chapter": 5,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     0,
+     7,
+     1,
+     1,
+     0,
+     10,
+     4,
+     1,
+     0,
+     1,
+     0,
+     1,
+     5,
+     0,
+     1,
+     1,
+     5,
+     4,
+     0,
+     3,
+     4,
+     0,
+     0,
+     13,
+     1,
+     0,
+     3,
+     1,
+     2,
+     1,
+     4,
+     9,
+     0,
+     0,
+     0,
+     1,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     1,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "id": "Poorgrass",
+    "mentions": 82,
+    "first_chapter": 7,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     1,
+     0,
+     18,
+     0,
+     3,
+     0,
+     0,
+     0,
+     0,
+     8,
+     0,
+     0,
+     0,
+     1,
+     0,
+     5,
+     3,
+     5,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     10,
+     0,
+     0,
+     1,
+     0,
+     0,
+     0,
+     0,
+     1,
+     14,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     8,
+     1,
+     0,
+     0,
+     0,
+     2,
+     0,
+     1
+    ]
+   },
+   {
+    "id": "Casterbridge",
+    "mentions": 65,
+    "first_chapter": 7,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     3,
+     0,
+     5,
+     1,
+     3,
+     1,
+     2,
+     2,
+     1,
+     1,
+     0,
+     1,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     2,
+     0,
+     1,
+     1,
+     0,
+     0,
+     1,
+     0,
+     1,
+     0,
+     1,
+     0,
+     0,
+     0,
+     0,
+     4,
+     7,
+     3,
+     2,
+     0,
+     1,
+     4,
+     0,
+     0,
+     1,
+     0,
+     0,
+     2,
+     2,
+     2,
+     4,
+     5,
+     0,
+     1
+    ]
+   },
+   {
+    "id": "Jan",
+    "mentions": 45,
+    "first_chapter": 7,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     2,
+     0,
+     13,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     1,
+     0,
+     0,
+     2,
+     0,
+     0,
+     1,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     6,
+     3,
+     0,
+     1,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     5,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     8,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     3
+    ]
+   },
+   {
+    "id": "Henery",
+    "mentions": 42,
+    "first_chapter": 9,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     12,
+     0,
+     9,
+     0,
+     0,
+     0,
+     0,
+     8,
+     0,
+     0,
+     0,
+     0,
+     0,
+     3,
+     9,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     1,
+     0,
+     0,
+     0,
+     0
+    ]
+   }
+  ],
+  "edges": [
+   {
+    "a": "Bathsheba",
+    "b": "Boldwood",
+    "w": 81
+   },
+   {
+    "a": "Bathsheba",
+    "b": "Troy",
+    "w": 66
+   },
+   {
+    "a": "Bathsheba",
+    "b": "Liddy",
+    "w": 64
+   },
+   {
+    "a": "Bathsheba",
+    "b": "Gabriel",
+    "w": 62
+   },
+   {
+    "a": "Joseph",
+    "b": "Poorgrass",
+    "w": 61
+   },
+   {
+    "a": "Boldwood",
+    "b": "Troy",
+    "w": 39
+   },
+   {
+    "a": "Boldwood",
+    "b": "Gabriel",
+    "w": 35
+   },
+   {
+    "a": "Bathsheba",
+    "b": "Fanny",
+    "w": 28
+   },
+   {
+    "a": "Coggan",
+    "b": "Jan",
+    "w": 24
+   },
+   {
+    "a": "Coggan",
+    "b": "Gabriel",
+    "w": 23
+   },
+   {
+    "a": "Fanny",
+    "b": "Troy",
+    "w": 21
+   },
+   {
+    "a": "Bathsheba",
+    "b": "Everdene",
+    "w": 20
+   },
+   {
+    "a": "Bathsheba",
+    "b": "Weatherbury",
+    "w": 20
+   },
+   {
+    "a": "Everdene",
+    "b": "Gabriel",
+    "w": 18
+   },
+   {
+    "a": "Coggan",
+    "b": "Joseph",
+    "w": 18
+   },
+   {
+    "a": "Coggan",
+    "b": "Poorgrass",
+    "w": 17
+   },
+   {
+    "a": "Boldwood",
+    "b": "Liddy",
+    "w": 17
+   },
+   {
+    "a": "Troy",
+    "b": "Weatherbury",
+    "w": 17
+   },
+   {
+    "a": "Gabriel",
+    "b": "Troy",
+    "w": 14
+   },
+   {
+    "a": "Boldwood",
+    "b": "Casterbridge",
+    "w": 14
+   },
+   {
+    "a": "Bathsheba",
+    "b": "Casterbridge",
+    "w": 13
+   },
+   {
+    "a": "Boldwood",
+    "b": "Weatherbury",
+    "w": 13
+   },
+   {
+    "a": "Jan",
+    "b": "Poorgrass",
+    "w": 12
+   },
+   {
+    "a": "Bathsheba",
+    "b": "Coggan",
+    "w": 12
+   },
+   {
+    "a": "Casterbridge",
+    "b": "Troy",
+    "w": 12
+   },
+   {
+    "a": "Gabriel",
+    "b": "Weatherbury",
+    "w": 10
+   },
+   {
+    "a": "Gabriel",
+    "b": "Joseph",
+    "w": 10
+   },
+   {
+    "a": "Jan",
+    "b": "Joseph",
+    "w": 10
+   },
+   {
+    "a": "Boldwood",
+    "b": "Everdene",
+    "w": 10
+   },
+   {
+    "a": "Bathsheba",
+    "b": "Joseph",
+    "w": 9
+   },
+   {
+    "a": "Casterbridge",
+    "b": "Gabriel",
+    "w": 8
+   },
+   {
+    "a": "Gabriel",
+    "b": "Poorgrass",
+    "w": 8
+   },
+   {
+    "a": "Boldwood",
+    "b": "Coggan",
+    "w": 8
+   },
+   {
+    "a": "Casterbridge",
+    "b": "Weatherbury",
+    "w": 8
+   },
+   {
+    "a": "Boldwood",
+    "b": "Fanny",
+    "w": 8
+   },
+   {
+    "a": "Coggan",
+    "b": "Weatherbury",
+    "w": 7
+   },
+   {
+    "a": "Joseph",
+    "b": "Weatherbury",
+    "w": 7
+   },
+   {
+    "a": "Poorgrass",
+    "b": "Weatherbury",
+    "w": 7
+   },
+   {
+    "a": "Bathsheba",
+    "b": "Poorgrass",
+    "w": 7
+   },
+   {
+    "a": "Fanny",
+    "b": "Gabriel",
+    "w": 7
+   },
+   {
+    "a": "Casterbridge",
+    "b": "Fanny",
+    "w": 7
+   },
+   {
+    "a": "Liddy",
+    "b": "Troy",
+    "w": 7
+   },
+   {
+    "a": "Henery",
+    "b": "Joseph",
+    "w": 6
+   },
+   {
+    "a": "Boldwood",
+    "b": "Joseph",
+    "w": 6
+   },
+   {
+    "a": "Liddy",
+    "b": "Weatherbury",
+    "w": 5
+   },
+   {
+    "a": "Everdene",
+    "b": "Troy",
+    "w": 5
+   },
+   {
+    "a": "Fanny",
+    "b": "Weatherbury",
+    "w": 5
+   },
+   {
+    "a": "Gabriel",
+    "b": "Jan",
+    "w": 4
+   },
+   {
+    "a": "Jan",
+    "b": "Weatherbury",
+    "w": 4
+   },
+   {
+    "a": "Gabriel",
+    "b": "Henery",
+    "w": 4
+   },
+   {
+    "a": "Henery",
+    "b": "Poorgrass",
+    "w": 4
+   },
+   {
+    "a": "Everdene",
+    "b": "Fanny",
+    "w": 4
+   },
+   {
+    "a": "Boldwood",
+    "b": "Poorgrass",
+    "w": 4
+   },
+   {
+    "a": "Gabriel",
+    "b": "Liddy",
+    "w": 4
+   },
+   {
+    "a": "Everdene",
+    "b": "Liddy",
+    "w": 4
+   },
+   {
+    "a": "Fanny",
+    "b": "Liddy",
+    "w": 4
+   },
+   {
+    "a": "Coggan",
+    "b": "Henery",
+    "w": 3
+   },
+   {
+    "a": "Henery",
+    "b": "Jan",
+    "w": 3
+   },
+   {
+    "a": "Coggan",
+    "b": "Everdene",
+    "w": 3
+   },
+   {
+    "a": "Bathsheba",
+    "b": "Henery",
+    "w": 3
+   },
+   {
+    "a": "Coggan",
+    "b": "Troy",
+    "w": 3
+   },
+   {
+    "a": "Fanny",
+    "b": "Joseph",
+    "w": 3
+   },
+   {
+    "a": "Henery",
+    "b": "Weatherbury",
+    "w": 2
+   },
+   {
+    "a": "Casterbridge",
+    "b": "Henery",
+    "w": 2
+   },
+   {
+    "a": "Everdene",
+    "b": "Weatherbury",
+    "w": 2
+   },
+   {
+    "a": "Everdene",
+    "b": "Joseph",
+    "w": 2
+   },
+   {
+    "a": "Everdene",
+    "b": "Poorgrass",
+    "w": 2
+   },
+   {
+    "a": "Bathsheba",
+    "b": "Jan",
+    "w": 2
+   },
+   {
+    "a": "Boldwood",
+    "b": "Jan",
+    "w": 2
+   },
+   {
+    "a": "Casterbridge",
+    "b": "Everdene",
+    "w": 2
+   },
+   {
+    "a": "Joseph",
+    "b": "Troy",
+    "w": 2
+   },
+   {
+    "a": "Poorgrass",
+    "b": "Troy",
+    "w": 2
+   },
+   {
+    "a": "Casterbridge",
+    "b": "Joseph",
+    "w": 2
+   },
+   {
+    "a": "Casterbridge",
+    "b": "Poorgrass",
+    "w": 2
+   },
+   {
+    "a": "Casterbridge",
+    "b": "Coggan",
+    "w": 2
+   }
+  ],
+  "method": "Name mentions; two characters are linked when named in the same paragraph (2+ times). Names found automatically: the most-named capitalised words, which can include places."
+ }
+}

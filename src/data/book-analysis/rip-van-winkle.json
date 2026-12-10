@@ -1,0 +1,440 @@
+{
+ "slug": "rip-van-winkle",
+ "source": {
+  "name": "Project Gutenberg",
+  "id": 60976,
+  "title": "Rip Van Winkle",
+  "url": "https://www.gutenberg.org/ebooks/60976"
+ },
+ "method": "full-text",
+ "auto": true,
+ "role": "page",
+ "label": null,
+ "words": 8481,
+ "sentences": 302,
+ "hours_silent": 0.6,
+ "hours_aloud": 0.9,
+ "difficulty": {
+  "fk_grade": 11.8,
+  "words_per_sentence": 28.1,
+  "median_sentence": 24.0,
+  "long_sentence_share": 0.212,
+  "syllables_per_word": 1.4
+ },
+ "sentence_hist": [
+  0.0596,
+  0.1093,
+  0.1192,
+  0.1258,
+  0.1325,
+  0.096,
+  0.1589,
+  0.0894,
+  0.1093
+ ],
+ "dialogue_share": 0.166,
+ "generated": "2026-12-10",
+ "vocabulary": {
+  "unique_words": 2125,
+  "ttr_1000": 0.456,
+  "rare_share": 0.0579,
+  "distinctive": [
+   {
+    "w": "flagon",
+    "n": 10
+   },
+   {
+    "w": "stared",
+    "n": 8
+   },
+   {
+    "w": "mountains",
+    "n": 21
+   },
+   {
+    "w": "clouds",
+    "n": 8
+   },
+   {
+    "w": "strange",
+    "n": 15
+   },
+   {
+    "w": "village",
+    "n": 22
+   },
+   {
+    "w": "mountain",
+    "n": 15
+   },
+   {
+    "w": "whenever",
+    "n": 8
+   },
+   {
+    "w": "wild",
+    "n": 9
+   },
+   {
+    "w": "seemed",
+    "n": 8
+   },
+   {
+    "w": "tree",
+    "n": 8
+   },
+   {
+    "w": "weather",
+    "n": 8
+   },
+   {
+    "w": "foot",
+    "n": 8
+   },
+   {
+    "w": "poor",
+    "n": 13
+   },
+   {
+    "w": "among",
+    "n": 17
+   },
+   {
+    "w": "looked",
+    "n": 10
+   },
+   {
+    "w": "gone",
+    "n": 10
+   },
+   {
+    "w": "eyes",
+    "n": 8
+   },
+   {
+    "w": "heard",
+    "n": 9
+   },
+   {
+    "w": "head",
+    "n": 14
+   },
+   {
+    "w": "however",
+    "n": 15
+   },
+   {
+    "w": "name",
+    "n": 15
+   },
+   {
+    "w": "found",
+    "n": 16
+   },
+   {
+    "w": "kind",
+    "n": 9
+   }
+  ],
+  "words_to_know": [
+   {
+    "w": "flagon",
+    "n": 10
+   },
+   {
+    "w": "ragged",
+    "n": 6
+   },
+   {
+    "w": "cocked",
+    "n": 6
+   },
+   {
+    "w": "ravine",
+    "n": 4
+   },
+   {
+    "w": "personages",
+    "n": 4
+   },
+   {
+    "w": "pecked",
+    "n": 4
+   },
+   {
+    "w": "astray",
+    "n": 4
+   },
+   {
+    "w": "whistled",
+    "n": 3
+   },
+   {
+    "w": "ventured",
+    "n": 3
+   },
+   {
+    "w": "stroked",
+    "n": 3
+   },
+   {
+    "w": "squaw",
+    "n": 3
+   },
+   {
+    "w": "smote",
+    "n": 3
+   },
+   {
+    "w": "sighed",
+    "n": 3
+   },
+   {
+    "w": "schoolmaster",
+    "n": 3
+   },
+   {
+    "w": "sages",
+    "n": 3
+   },
+   {
+    "w": "recollected",
+    "n": 3
+   },
+   {
+    "w": "precipice",
+    "n": 3
+   },
+   {
+    "w": "kites",
+    "n": 3
+   },
+   {
+    "w": "inquired",
+    "n": 3
+   },
+   {
+    "w": "inhabitant",
+    "n": 3
+   },
+   {
+    "w": "idleness",
+    "n": 3
+   },
+   {
+    "w": "hooting",
+    "n": 3
+   },
+   {
+    "w": "gravest",
+    "n": 3
+   },
+   {
+    "w": "frequenting",
+    "n": 3
+   },
+   {
+    "w": "fable",
+    "n": 3
+   },
+   {
+    "w": "eyeing",
+    "n": 3
+   },
+   {
+    "w": "exclaimed",
+    "n": 3
+   },
+   {
+    "w": "chins",
+    "n": 3
+   },
+   {
+    "w": "cabbages",
+    "n": 3
+   },
+   {
+    "w": "betide",
+    "n": 3
+   }
+  ]
+ },
+ "chapters": [
+  {
+   "n": 1,
+   "label": "Whole book",
+   "title": null,
+   "words": 8481,
+   "aloud_min": 57,
+   "silent_min": 34
+  }
+ ],
+ "first_line": "A CHRISTMAS CAROL By CHARLES DICKENS 6s. net",
+ "arc": {
+  "points": [
+   0.934,
+   0.939,
+   0.929,
+   0.875,
+   0.823,
+   0.611,
+   0.48,
+   0.65,
+   0.813,
+   0.993,
+   1.14,
+   1.366,
+   1.674,
+   2.003,
+   2.311,
+   2.529,
+   2.455,
+   2.356,
+   2.166,
+   1.893,
+   1.522,
+   1.051,
+   0.617,
+   0.222,
+   -0.092,
+   -0.254,
+   -0.361,
+   -0.377,
+   -0.276,
+   -0.165,
+   0.011,
+   0.035,
+   0.119,
+   0.117,
+   0.101,
+   -0.027,
+   -0.251,
+   -0.453,
+   -0.641,
+   -0.817,
+   -0.8,
+   -0.792,
+   -0.687,
+   -0.603,
+   -0.429,
+   -0.291,
+   -0.28,
+   -0.24,
+   -0.234,
+   -0.378,
+   -0.544,
+   -0.718,
+   -0.885,
+   -1.088,
+   -1.162,
+   -1.183,
+   -1.27,
+   -1.278,
+   -1.172,
+   -1.037,
+   -0.909,
+   -0.826,
+   -0.715,
+   -0.594,
+   -0.452,
+   -0.28,
+   -0.247,
+   -0.327,
+   -0.477,
+   -0.709,
+   -0.859,
+   -0.986,
+   -1.195,
+   -1.341,
+   -1.425,
+   -1.391,
+   -1.225,
+   -0.963,
+   -0.646,
+   -0.313,
+   0.005,
+   0.391,
+   0.713,
+   0.933,
+   1.144,
+   1.251,
+   1.281,
+   1.257,
+   1.058,
+   0.797,
+   0.498,
+   0.218,
+   -0.0,
+   -0.314,
+   -0.614,
+   -0.934,
+   -1.112,
+   -1.184,
+   -1.211,
+   -1.248
+  ],
+  "chapter_marks": [
+   0.0
+  ],
+  "method": "VADER sentence sentiment, 100 equal slices, smoothed, z-scored"
+ },
+ "cast": {
+  "nodes": [
+   {
+    "id": "Rip",
+    "mentions": 68,
+    "first_chapter": 1,
+    "by_chapter": [
+     68
+    ]
+   },
+   {
+    "id": "Illustration",
+    "mentions": 45,
+    "first_chapter": 1,
+    "by_chapter": [
+     45
+    ]
+   },
+   {
+    "id": "Van",
+    "mentions": 37,
+    "first_chapter": 1,
+    "by_chapter": [
+     37
+    ]
+   },
+   {
+    "id": "Winkle",
+    "mentions": 32,
+    "first_chapter": 1,
+    "by_chapter": [
+     32
+    ]
+   }
+  ],
+  "edges": [
+   {
+    "a": "Van",
+    "b": "Winkle",
+    "w": 23
+   },
+   {
+    "a": "Rip",
+    "b": "Van",
+    "w": 20
+   },
+   {
+    "a": "Rip",
+    "b": "Winkle",
+    "w": 19
+   },
+   {
+    "a": "Illustration",
+    "b": "Rip",
+    "w": 2
+   }
+  ],
+  "method": "Name mentions; two characters are linked when named in the same paragraph (2+ times). Names found automatically: the most-named capitalised words, which can include places."
+ }
+}

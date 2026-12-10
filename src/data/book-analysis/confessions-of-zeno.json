@@ -1,0 +1,745 @@
+{
+ "slug": "confessions-of-zeno",
+ "source": {
+  "name": "Project Gutenberg",
+  "id": 79453,
+  "title": "Confessions of Zeno",
+  "url": "https://www.gutenberg.org/ebooks/79453"
+ },
+ "method": "full-text",
+ "auto": true,
+ "role": "page",
+ "label": null,
+ "words": 171199,
+ "sentences": 8750,
+ "hours_silent": 11.4,
+ "hours_aloud": 19.0,
+ "difficulty": {
+  "fk_grade": 8.1,
+  "words_per_sentence": 19.6,
+  "median_sentence": 18.0,
+  "long_sentence_share": 0.062,
+  "syllables_per_word": 1.36
+ },
+ "sentence_hist": [
+  0.0592,
+  0.1658,
+  0.1928,
+  0.1824,
+  0.1464,
+  0.1008,
+  0.0954,
+  0.0394,
+  0.0177
+ ],
+ "dialogue_share": 0.078,
+ "generated": "2026-12-10",
+ "vocabulary": {
+  "unique_words": 8858,
+  "ttr_1000": 0.404,
+  "rare_share": 0.0211,
+  "distinctive": [
+   {
+    "w": "veronal",
+    "n": 13
+   },
+   {
+    "w": "imaginaire",
+    "n": 9
+   },
+   {
+    "w": "malade",
+    "n": 8
+   },
+   {
+    "w": "kronen",
+    "n": 9
+   },
+   {
+    "w": "murmured",
+    "n": 30
+   },
+   {
+    "w": "laughingly",
+    "n": 10
+   },
+   {
+    "w": "reproached",
+    "n": 9
+   },
+   {
+    "w": "sulphate",
+    "n": 20
+   },
+   {
+    "w": "blushed",
+    "n": 17
+   },
+   {
+    "w": "sufficed",
+    "n": 10
+   },
+   {
+    "w": "malady",
+    "n": 10
+   },
+   {
+    "w": "reproach",
+    "n": 24
+   },
+   {
+    "w": "exclaimed",
+    "n": 26
+   },
+   {
+    "w": "muttered",
+    "n": 14
+   },
+   {
+    "w": "coldly",
+    "n": 10
+   },
+   {
+    "w": "supposing",
+    "n": 19
+   },
+   {
+    "w": "unfaithful",
+    "n": 23
+   },
+   {
+    "w": "mirth",
+    "n": 8
+   },
+   {
+    "w": "hurried",
+    "n": 25
+   },
+   {
+    "w": "envied",
+    "n": 9
+   },
+   {
+    "w": "obliged",
+    "n": 91
+   },
+   {
+    "w": "caressing",
+    "n": 8
+   },
+   {
+    "w": "astonishment",
+    "n": 11
+   },
+   {
+    "w": "heartily",
+    "n": 12
+   }
+  ],
+  "words_to_know": [
+   {
+    "w": "murmured",
+    "n": 30
+   },
+   {
+    "w": "exclaimed",
+    "n": 26
+   },
+   {
+    "w": "hurried",
+    "n": 25
+   },
+   {
+    "w": "reproach",
+    "n": 24
+   },
+   {
+    "w": "unfaithful",
+    "n": 23
+   },
+   {
+    "w": "sulphate",
+    "n": 20
+   },
+   {
+    "w": "supposing",
+    "n": 19
+   },
+   {
+    "w": "hesitated",
+    "n": 17
+   },
+   {
+    "w": "blushed",
+    "n": 17
+   },
+   {
+    "w": "gazing",
+    "n": 16
+   },
+   {
+    "w": "muttered",
+    "n": 14
+   },
+   {
+    "w": "impatience",
+    "n": 13
+   },
+   {
+    "w": "foreseen",
+    "n": 13
+   },
+   {
+    "w": "spectacles",
+    "n": 12
+   },
+   {
+    "w": "heartily",
+    "n": 12
+   },
+   {
+    "w": "warmly",
+    "n": 11
+   },
+   {
+    "w": "consented",
+    "n": 11
+   },
+   {
+    "w": "calmer",
+    "n": 11
+   },
+   {
+    "w": "astonishment",
+    "n": 11
+   },
+   {
+    "w": "anxiously",
+    "n": 11
+   },
+   {
+    "w": "agitation",
+    "n": 11
+   },
+   {
+    "w": "affectionately",
+    "n": 11
+   },
+   {
+    "w": "tiresome",
+    "n": 10
+   },
+   {
+    "w": "sufficed",
+    "n": 10
+   },
+   {
+    "w": "obeyed",
+    "n": 10
+   },
+   {
+    "w": "malady",
+    "n": 10
+   },
+   {
+    "w": "laughingly",
+    "n": 10
+   },
+   {
+    "w": "fables",
+    "n": 10
+   },
+   {
+    "w": "fable",
+    "n": 10
+   },
+   {
+    "w": "coldly",
+    "n": 10
+   }
+  ]
+ },
+ "chapters": [
+  {
+   "n": 1,
+   "label": "Whole book",
+   "title": null,
+   "words": 171199,
+   "aloud_min": 1141,
+   "silent_min": 685
+  }
+ ],
+ "first_line": "I am the doctor who is sometimes spoken of in rather unflattering terms in this novel.",
+ "arc": {
+  "points": [
+   1.046,
+   0.751,
+   0.482,
+   0.185,
+   -0.078,
+   -0.495,
+   -0.95,
+   -1.276,
+   -1.602,
+   -1.756,
+   -1.735,
+   -1.67,
+   -1.462,
+   -1.115,
+   -0.695,
+   -0.227,
+   0.077,
+   0.357,
+   0.453,
+   0.54,
+   0.58,
+   0.618,
+   0.522,
+   0.386,
+   0.186,
+   0.051,
+   -0.015,
+   0.035,
+   0.027,
+   0.076,
+   0.081,
+   0.088,
+   0.095,
+   0.259,
+   0.54,
+   0.717,
+   0.844,
+   0.998,
+   1.18,
+   1.283,
+   1.417,
+   1.541,
+   1.451,
+   1.132,
+   0.891,
+   0.579,
+   0.327,
+   -0.017,
+   -0.224,
+   -0.426,
+   -0.67,
+   -0.741,
+   -0.608,
+   -0.524,
+   -0.297,
+   -0.153,
+   0.105,
+   0.308,
+   0.544,
+   0.827,
+   1.021,
+   1.087,
+   1.205,
+   1.242,
+   1.301,
+   1.334,
+   1.278,
+   1.154,
+   1.032,
+   0.913,
+   0.931,
+   0.879,
+   0.853,
+   0.809,
+   0.692,
+   0.616,
+   0.512,
+   0.429,
+   0.374,
+   0.194,
+   -0.03,
+   -0.351,
+   -0.74,
+   -1.143,
+   -1.438,
+   -1.678,
+   -1.997,
+   -2.271,
+   -2.412,
+   -2.389,
+   -2.279,
+   -1.995,
+   -1.595,
+   -1.306,
+   -0.953,
+   -0.477,
+   -0.218,
+   0.002,
+   0.173,
+   0.404
+  ],
+  "chapter_marks": [
+   0.0
+  ],
+  "method": "VADER sentence sentiment, 100 equal slices, smoothed, z-scored"
+ },
+ "cast": {
+  "nodes": [
+   {
+    "id": "Guido",
+    "mentions": 575,
+    "first_chapter": 1,
+    "by_chapter": [
+     575
+    ]
+   },
+   {
+    "id": "Ada",
+    "mentions": 517,
+    "first_chapter": 1,
+    "by_chapter": [
+     517
+    ]
+   },
+   {
+    "id": "Augusta",
+    "mentions": 392,
+    "first_chapter": 1,
+    "by_chapter": [
+     392
+    ]
+   },
+   {
+    "id": "Carla",
+    "mentions": 281,
+    "first_chapter": 1,
+    "by_chapter": [
+     281
+    ]
+   },
+   {
+    "id": "Copler",
+    "mentions": 101,
+    "first_chapter": 1,
+    "by_chapter": [
+     101
+    ]
+   },
+   {
+    "id": "Olivi",
+    "mentions": 91,
+    "first_chapter": 1,
+    "by_chapter": [
+     91
+    ]
+   },
+   {
+    "id": "Malfenti",
+    "mentions": 79,
+    "first_chapter": 1,
+    "by_chapter": [
+     79
+    ]
+   },
+   {
+    "id": "Carmen",
+    "mentions": 79,
+    "first_chapter": 1,
+    "by_chapter": [
+     79
+    ]
+   },
+   {
+    "id": "Giovanni",
+    "mentions": 74,
+    "first_chapter": 1,
+    "by_chapter": [
+     74
+    ]
+   },
+   {
+    "id": "Signora",
+    "mentions": 70,
+    "first_chapter": 1,
+    "by_chapter": [
+     70
+    ]
+   },
+   {
+    "id": "Svevo",
+    "mentions": 57,
+    "first_chapter": 1,
+    "by_chapter": [
+     57
+    ]
+   },
+   {
+    "id": "Trieste",
+    "mentions": 53,
+    "first_chapter": 1,
+    "by_chapter": [
+     53
+    ]
+   },
+   {
+    "id": "Alberta",
+    "mentions": 46,
+    "first_chapter": 1,
+    "by_chapter": [
+     46
+    ]
+   },
+   {
+    "id": "Italian",
+    "mentions": 41,
+    "first_chapter": 1,
+    "by_chapter": [
+     41
+    ]
+   }
+  ],
+  "edges": [
+   {
+    "a": "Ada",
+    "b": "Guido",
+    "w": 131
+   },
+   {
+    "a": "Ada",
+    "b": "Augusta",
+    "w": 107
+   },
+   {
+    "a": "Augusta",
+    "b": "Guido",
+    "w": 68
+   },
+   {
+    "a": "Malfenti",
+    "b": "Signora",
+    "w": 56
+   },
+   {
+    "a": "Augusta",
+    "b": "Carla",
+    "w": 50
+   },
+   {
+    "a": "Carmen",
+    "b": "Guido",
+    "w": 40
+   },
+   {
+    "a": "Ada",
+    "b": "Malfenti",
+    "w": 39
+   },
+   {
+    "a": "Ada",
+    "b": "Signora",
+    "w": 31
+   },
+   {
+    "a": "Carla",
+    "b": "Copler",
+    "w": 27
+   },
+   {
+    "a": "Ada",
+    "b": "Alberta",
+    "w": 24
+   },
+   {
+    "a": "Guido",
+    "b": "Olivi",
+    "w": 23
+   },
+   {
+    "a": "Augusta",
+    "b": "Malfenti",
+    "w": 20
+   },
+   {
+    "a": "Alberta",
+    "b": "Augusta",
+    "w": 19
+   },
+   {
+    "a": "Guido",
+    "b": "Malfenti",
+    "w": 18
+   },
+   {
+    "a": "Ada",
+    "b": "Giovanni",
+    "w": 17
+   },
+   {
+    "a": "Guido",
+    "b": "Signora",
+    "w": 17
+   },
+   {
+    "a": "Ada",
+    "b": "Carmen",
+    "w": 16
+   },
+   {
+    "a": "Augusta",
+    "b": "Signora",
+    "w": 15
+   },
+   {
+    "a": "Guido",
+    "b": "Trieste",
+    "w": 12
+   },
+   {
+    "a": "Ada",
+    "b": "Carla",
+    "w": 12
+   },
+   {
+    "a": "Carla",
+    "b": "Guido",
+    "w": 12
+   },
+   {
+    "a": "Augusta",
+    "b": "Giovanni",
+    "w": 11
+   },
+   {
+    "a": "Augusta",
+    "b": "Copler",
+    "w": 11
+   },
+   {
+    "a": "Giovanni",
+    "b": "Guido",
+    "w": 10
+   },
+   {
+    "a": "Augusta",
+    "b": "Carmen",
+    "w": 9
+   },
+   {
+    "a": "Italian",
+    "b": "Svevo",
+    "w": 8
+   },
+   {
+    "a": "Giovanni",
+    "b": "Malfenti",
+    "w": 8
+   },
+   {
+    "a": "Italian",
+    "b": "Trieste",
+    "w": 7
+   },
+   {
+    "a": "Alberta",
+    "b": "Malfenti",
+    "w": 7
+   },
+   {
+    "a": "Carla",
+    "b": "Carmen",
+    "w": 7
+   },
+   {
+    "a": "Svevo",
+    "b": "Trieste",
+    "w": 5
+   },
+   {
+    "a": "Giovanni",
+    "b": "Signora",
+    "w": 5
+   },
+   {
+    "a": "Ada",
+    "b": "Olivi",
+    "w": 5
+   },
+   {
+    "a": "Ada",
+    "b": "Trieste",
+    "w": 5
+   },
+   {
+    "a": "Alberta",
+    "b": "Giovanni",
+    "w": 4
+   },
+   {
+    "a": "Alberta",
+    "b": "Signora",
+    "w": 4
+   },
+   {
+    "a": "Augusta",
+    "b": "Olivi",
+    "w": 4
+   },
+   {
+    "a": "Copler",
+    "b": "Giovanni",
+    "w": 4
+   },
+   {
+    "a": "Ada",
+    "b": "Italian",
+    "w": 3
+   },
+   {
+    "a": "Alberta",
+    "b": "Guido",
+    "w": 3
+   },
+   {
+    "a": "Carla",
+    "b": "Trieste",
+    "w": 3
+   },
+   {
+    "a": "Carmen",
+    "b": "Trieste",
+    "w": 3
+   },
+   {
+    "a": "Carmen",
+    "b": "Olivi",
+    "w": 3
+   },
+   {
+    "a": "Augusta",
+    "b": "Trieste",
+    "w": 2
+   },
+   {
+    "a": "Copler",
+    "b": "Trieste",
+    "w": 2
+   },
+   {
+    "a": "Carla",
+    "b": "Italian",
+    "w": 2
+   },
+   {
+    "a": "Copler",
+    "b": "Italian",
+    "w": 2
+   },
+   {
+    "a": "Olivi",
+    "b": "Trieste",
+    "w": 2
+   },
+   {
+    "a": "Guido",
+    "b": "Italian",
+    "w": 2
+   }
+  ],
+  "method": "Name mentions; two characters are linked when named in the same paragraph (2+ times). Names found automatically: the most-named capitalised words, which can include places."
+ }
+}

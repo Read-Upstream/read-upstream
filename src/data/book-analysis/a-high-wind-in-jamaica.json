@@ -1,0 +1,719 @@
+{
+ "slug": "a-high-wind-in-jamaica",
+ "source": {
+  "name": "Project Gutenberg",
+  "id": 75530,
+  "title": "A high wind in Jamaica",
+  "url": "https://www.gutenberg.org/ebooks/75530"
+ },
+ "method": "full-text",
+ "auto": true,
+ "role": "page",
+ "label": null,
+ "words": 60943,
+ "sentences": 3464,
+ "hours_silent": 4.1,
+ "hours_aloud": 6.8,
+ "difficulty": {
+  "fk_grade": 7.4,
+  "words_per_sentence": 17.6,
+  "median_sentence": 14.0,
+  "long_sentence_share": 0.07,
+  "syllables_per_word": 1.37
+ },
+ "sentence_hist": [
+  0.1412,
+  0.2122,
+  0.1824,
+  0.149,
+  0.1091,
+  0.0699,
+  0.0719,
+  0.0393,
+  0.0251
+ ],
+ "dialogue_share": 0.0,
+ "generated": "2026-12-10",
+ "vocabulary": {
+  "unique_words": 7315,
+  "ttr_1000": 0.448,
+  "rare_share": 0.0384,
+  "distinctive": [
+   {
+    "w": "gabble",
+    "n": 11
+   },
+   {
+    "w": "schooner",
+    "n": 53
+   },
+   {
+    "w": "steamer",
+    "n": 38
+   },
+   {
+    "w": "negroes",
+    "n": 17
+   },
+   {
+    "w": "windward",
+    "n": 9
+   },
+   {
+    "w": "astonishment",
+    "n": 9
+   },
+   {
+    "w": "tumbled",
+    "n": 8
+   },
+   {
+    "w": "hatches",
+    "n": 8
+   },
+   {
+    "w": "presently",
+    "n": 40
+   },
+   {
+    "w": "sailors",
+    "n": 36
+   },
+   {
+    "w": "bunk",
+    "n": 17
+   },
+   {
+    "w": "ponies",
+    "n": 11
+   },
+   {
+    "w": "flung",
+    "n": 12
+   },
+   {
+    "w": "rigging",
+    "n": 14
+   },
+   {
+    "w": "stared",
+    "n": 21
+   },
+   {
+    "w": "alligator",
+    "n": 11
+   },
+   {
+    "w": "piracy",
+    "n": 15
+   },
+   {
+    "w": "fore",
+    "n": 15
+   },
+   {
+    "w": "pirates",
+    "n": 39
+   },
+   {
+    "w": "negro",
+    "n": 21
+   },
+   {
+    "w": "deck",
+    "n": 94
+   },
+   {
+    "w": "plainly",
+    "n": 8
+   },
+   {
+    "w": "cabin",
+    "n": 44
+   },
+   {
+    "w": "overboard",
+    "n": 8
+   }
+  ],
+  "words_to_know": [
+   {
+    "w": "schooner",
+    "n": 53
+   },
+   {
+    "w": "negroes",
+    "n": 17
+   },
+   {
+    "w": "ponies",
+    "n": 11
+   },
+   {
+    "w": "windward",
+    "n": 9
+   },
+   {
+    "w": "astonishment",
+    "n": 9
+   },
+   {
+    "w": "tumbled",
+    "n": 8
+   },
+   {
+    "w": "hatches",
+    "n": 8
+   },
+   {
+    "w": "skylight",
+    "n": 7
+   },
+   {
+    "w": "leeward",
+    "n": 7
+   },
+   {
+    "w": "horrid",
+    "n": 7
+   },
+   {
+    "w": "handkerchief",
+    "n": 7
+   },
+   {
+    "w": "barque",
+    "n": 7
+   },
+   {
+    "w": "stewardess",
+    "n": 6
+   },
+   {
+    "w": "shriek",
+    "n": 6
+   },
+   {
+    "w": "muttered",
+    "n": 6
+   },
+   {
+    "w": "humming",
+    "n": 6
+   },
+   {
+    "w": "groaned",
+    "n": 6
+   },
+   {
+    "w": "galley",
+    "n": 6
+   },
+   {
+    "w": "dashed",
+    "n": 6
+   },
+   {
+    "w": "squall",
+    "n": 5
+   },
+   {
+    "w": "scuttle",
+    "n": 5
+   },
+   {
+    "w": "momentarily",
+    "n": 5
+   },
+   {
+    "w": "inkling",
+    "n": 5
+   },
+   {
+    "w": "frock",
+    "n": 5
+   },
+   {
+    "w": "expressionless",
+    "n": 5
+   },
+   {
+    "w": "exclaimed",
+    "n": 5
+   },
+   {
+    "w": "chattering",
+    "n": 5
+   },
+   {
+    "w": "astonished",
+    "n": 5
+   },
+   {
+    "w": "windlass",
+    "n": 4
+   },
+   {
+    "w": "uttered",
+    "n": 4
+   }
+  ]
+ },
+ "chapters": [
+  {
+   "n": 1,
+   "label": "Whole book",
+   "title": null,
+   "words": 60943,
+   "aloud_min": 406,
+   "silent_min": 244
+  }
+ ],
+ "arc": {
+  "points": [
+   0.288,
+   0.277,
+   0.284,
+   0.253,
+   0.21,
+   0.159,
+   0.023,
+   -0.139,
+   -0.275,
+   -0.372,
+   -0.352,
+   -0.31,
+   -0.07,
+   0.15,
+   0.343,
+   0.634,
+   1.02,
+   1.353,
+   1.627,
+   1.67,
+   1.537,
+   1.07,
+   0.748,
+   0.474,
+   0.076,
+   -0.341,
+   -0.549,
+   -0.768,
+   -0.832,
+   -0.631,
+   -0.206,
+   0.061,
+   0.366,
+   0.776,
+   1.057,
+   1.053,
+   1.041,
+   0.952,
+   0.724,
+   0.449,
+   0.362,
+   0.188,
+   -0.148,
+   -0.33,
+   -0.303,
+   -0.21,
+   0.013,
+   0.159,
+   0.405,
+   0.5,
+   0.654,
+   0.938,
+   1.161,
+   1.185,
+   1.081,
+   0.783,
+   0.592,
+   0.11,
+   -0.466,
+   -0.931,
+   -1.339,
+   -1.746,
+   -2.018,
+   -2.107,
+   -2.155,
+   -2.157,
+   -1.926,
+   -1.587,
+   -1.464,
+   -1.465,
+   -1.499,
+   -1.488,
+   -1.558,
+   -1.507,
+   -1.478,
+   -1.423,
+   -1.26,
+   -0.991,
+   -0.53,
+   0.006,
+   0.462,
+   0.914,
+   1.32,
+   1.624,
+   1.806,
+   1.801,
+   1.733,
+   1.437,
+   1.066,
+   0.774,
+   0.486,
+   0.162,
+   -0.1,
+   -0.364,
+   -0.532,
+   -0.525,
+   -0.513,
+   -0.458,
+   -0.474,
+   -0.504
+  ],
+  "chapter_marks": [
+   0.0
+  ],
+  "method": "VADER sentence sentiment, 100 equal slices, smoothed, z-scored"
+ },
+ "cast": {
+  "nodes": [
+   {
+    "id": "Emily",
+    "mentions": 292,
+    "first_chapter": 1,
+    "by_chapter": [
+     292
+    ]
+   },
+   {
+    "id": "Jonsen",
+    "mentions": 149,
+    "first_chapter": 1,
+    "by_chapter": [
+     149
+    ]
+   },
+   {
+    "id": "Thornton",
+    "mentions": 95,
+    "first_chapter": 1,
+    "by_chapter": [
+     95
+    ]
+   },
+   {
+    "id": "Edward",
+    "mentions": 88,
+    "first_chapter": 1,
+    "by_chapter": [
+     88
+    ]
+   },
+   {
+    "id": "John",
+    "mentions": 87,
+    "first_chapter": 1,
+    "by_chapter": [
+     87
+    ]
+   },
+   {
+    "id": "Margaret",
+    "mentions": 79,
+    "first_chapter": 1,
+    "by_chapter": [
+     79
+    ]
+   },
+   {
+    "id": "Rachel",
+    "mentions": 73,
+    "first_chapter": 1,
+    "by_chapter": [
+     73
+    ]
+   },
+   {
+    "id": "Otto",
+    "mentions": 69,
+    "first_chapter": 1,
+    "by_chapter": [
+     69
+    ]
+   },
+   {
+    "id": "Laura",
+    "mentions": 62,
+    "first_chapter": 1,
+    "by_chapter": [
+     62
+    ]
+   },
+   {
+    "id": "Marpole",
+    "mentions": 45,
+    "first_chapter": 1,
+    "by_chapter": [
+     45
+    ]
+   },
+   {
+    "id": "Harry",
+    "mentions": 31,
+    "first_chapter": 1,
+    "by_chapter": [
+     31
+    ]
+   },
+   {
+    "id": "England",
+    "mentions": 27,
+    "first_chapter": 1,
+    "by_chapter": [
+     27
+    ]
+   },
+   {
+    "id": "Dawson",
+    "mentions": 25,
+    "first_chapter": 1,
+    "by_chapter": [
+     25
+    ]
+   },
+   {
+    "id": "Tabby",
+    "mentions": 22,
+    "first_chapter": 1,
+    "by_chapter": [
+     22
+    ]
+   }
+  ],
+  "edges": [
+   {
+    "a": "Emily",
+    "b": "John",
+    "w": 38
+   },
+   {
+    "a": "Jonsen",
+    "b": "Otto",
+    "w": 32
+   },
+   {
+    "a": "Emily",
+    "b": "Thornton",
+    "w": 18
+   },
+   {
+    "a": "Emily",
+    "b": "Jonsen",
+    "w": 17
+   },
+   {
+    "a": "Edward",
+    "b": "Emily",
+    "w": 16
+   },
+   {
+    "a": "Emily",
+    "b": "Laura",
+    "w": 16
+   },
+   {
+    "a": "Laura",
+    "b": "Rachel",
+    "w": 16
+   },
+   {
+    "a": "Emily",
+    "b": "Rachel",
+    "w": 15
+   },
+   {
+    "a": "Emily",
+    "b": "Margaret",
+    "w": 14
+   },
+   {
+    "a": "Edward",
+    "b": "Rachel",
+    "w": 13
+   },
+   {
+    "a": "Edward",
+    "b": "Laura",
+    "w": 12
+   },
+   {
+    "a": "John",
+    "b": "Thornton",
+    "w": 11
+   },
+   {
+    "a": "Dawson",
+    "b": "Emily",
+    "w": 10
+   },
+   {
+    "a": "Edward",
+    "b": "Jonsen",
+    "w": 9
+   },
+   {
+    "a": "John",
+    "b": "Laura",
+    "w": 8
+   },
+   {
+    "a": "Emily",
+    "b": "Harry",
+    "w": 8
+   },
+   {
+    "a": "Emily",
+    "b": "Tabby",
+    "w": 7
+   },
+   {
+    "a": "Edward",
+    "b": "John",
+    "w": 7
+   },
+   {
+    "a": "Edward",
+    "b": "Margaret",
+    "w": 7
+   },
+   {
+    "a": "Edward",
+    "b": "Harry",
+    "w": 7
+   },
+   {
+    "a": "John",
+    "b": "Tabby",
+    "w": 6
+   },
+   {
+    "a": "John",
+    "b": "Rachel",
+    "w": 6
+   },
+   {
+    "a": "Emily",
+    "b": "England",
+    "w": 6
+   },
+   {
+    "a": "Jonsen",
+    "b": "Marpole",
+    "w": 6
+   },
+   {
+    "a": "Tabby",
+    "b": "Thornton",
+    "w": 5
+   },
+   {
+    "a": "Margaret",
+    "b": "Rachel",
+    "w": 5
+   },
+   {
+    "a": "England",
+    "b": "Thornton",
+    "w": 4
+   },
+   {
+    "a": "John",
+    "b": "Margaret",
+    "w": 4
+   },
+   {
+    "a": "Edward",
+    "b": "Thornton",
+    "w": 4
+   },
+   {
+    "a": "Margaret",
+    "b": "Thornton",
+    "w": 4
+   },
+   {
+    "a": "Emily",
+    "b": "Otto",
+    "w": 4
+   },
+   {
+    "a": "Harry",
+    "b": "Laura",
+    "w": 4
+   },
+   {
+    "a": "Jonsen",
+    "b": "Laura",
+    "w": 4
+   },
+   {
+    "a": "Laura",
+    "b": "Thornton",
+    "w": 3
+   },
+   {
+    "a": "Edward",
+    "b": "England",
+    "w": 3
+   },
+   {
+    "a": "England",
+    "b": "John",
+    "w": 3
+   },
+   {
+    "a": "Jonsen",
+    "b": "Margaret",
+    "w": 3
+   },
+   {
+    "a": "Harry",
+    "b": "Rachel",
+    "w": 3
+   },
+   {
+    "a": "Rachel",
+    "b": "Thornton",
+    "w": 2
+   },
+   {
+    "a": "Harry",
+    "b": "Margaret",
+    "w": 2
+   },
+   {
+    "a": "England",
+    "b": "Rachel",
+    "w": 2
+   },
+   {
+    "a": "Jonsen",
+    "b": "Thornton",
+    "w": 2
+   },
+   {
+    "a": "John",
+    "b": "Jonsen",
+    "w": 2
+   },
+   {
+    "a": "Jonsen",
+    "b": "Rachel",
+    "w": 2
+   }
+  ],
+  "method": "Name mentions; two characters are linked when named in the same paragraph (2+ times). Names found automatically: the most-named capitalised words, which can include places."
+ }
+}

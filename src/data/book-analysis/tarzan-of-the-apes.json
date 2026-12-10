@@ -1,0 +1,1311 @@
+{
+ "slug": "tarzan-of-the-apes",
+ "source": {
+  "name": "Project Gutenberg",
+  "id": 78,
+  "title": "Tarzan of the Apes",
+  "url": "https://www.gutenberg.org/ebooks/78"
+ },
+ "method": "full-text",
+ "auto": true,
+ "role": "page",
+ "label": null,
+ "words": 86261,
+ "sentences": 4189,
+ "hours_silent": 5.8,
+ "hours_aloud": 9.6,
+ "difficulty": {
+  "fk_grade": 8.5,
+  "words_per_sentence": 20.6,
+  "median_sentence": 18,
+  "long_sentence_share": 0.108,
+  "syllables_per_word": 1.36
+ },
+ "sentence_hist": [
+  0.1055,
+  0.1778,
+  0.159,
+  0.1406,
+  0.1048,
+  0.0929,
+  0.1213,
+  0.0618,
+  0.0363
+ ],
+ "dialogue_share": 0.17,
+ "generated": "2026-12-10",
+ "vocabulary": {
+  "unique_words": 7373,
+  "ttr_1000": 0.433,
+  "rare_share": 0.0396,
+  "distinctive": [
+   {
+    "w": "anthropoids",
+    "n": 11
+   },
+   {
+    "w": "noiselessly",
+    "n": 9
+   },
+   {
+    "w": "anthropoid",
+    "n": 10
+   },
+   {
+    "w": "underbrush",
+    "n": 11
+   },
+   {
+    "w": "lioness",
+    "n": 36
+   },
+   {
+    "w": "mutineers",
+    "n": 14
+   },
+   {
+    "w": "primeval",
+    "n": 21
+   },
+   {
+    "w": "shrieked",
+    "n": 8
+   },
+   {
+    "w": "palisade",
+    "n": 10
+   },
+   {
+    "w": "murmured",
+    "n": 10
+   },
+   {
+    "w": "fangs",
+    "n": 30
+   },
+   {
+    "w": "lithe",
+    "n": 8
+   },
+   {
+    "w": "locket",
+    "n": 20
+   },
+   {
+    "w": "crouched",
+    "n": 15
+   },
+   {
+    "w": "leaped",
+    "n": 15
+   },
+   {
+    "w": "hastened",
+    "n": 13
+   },
+   {
+    "w": "undergrowth",
+    "n": 11
+   },
+   {
+    "w": "exclaimed",
+    "n": 24
+   },
+   {
+    "w": "revolvers",
+    "n": 12
+   },
+   {
+    "w": "sprang",
+    "n": 26
+   },
+   {
+    "w": "grasped",
+    "n": 18
+   },
+   {
+    "w": "jungle",
+    "n": 225
+   },
+   {
+    "w": "quiver",
+    "n": 11
+   },
+   {
+    "w": "amphitheater",
+    "n": 9
+   }
+  ],
+  "words_to_know": [
+   {
+    "w": "lioness",
+    "n": 36
+   },
+   {
+    "w": "fangs",
+    "n": 30
+   },
+   {
+    "w": "sprang",
+    "n": 26
+   },
+   {
+    "w": "exclaimed",
+    "n": 24
+   },
+   {
+    "w": "primeval",
+    "n": 21
+   },
+   {
+    "w": "locket",
+    "n": 20
+   },
+   {
+    "w": "grasped",
+    "n": 18
+   },
+   {
+    "w": "grasses",
+    "n": 17
+   },
+   {
+    "w": "wondrous",
+    "n": 15
+   },
+   {
+    "w": "leaped",
+    "n": 15
+   },
+   {
+    "w": "crouched",
+    "n": 15
+   },
+   {
+    "w": "mutineers",
+    "n": 14
+   },
+   {
+    "w": "noose",
+    "n": 13
+   },
+   {
+    "w": "hastened",
+    "n": 13
+   },
+   {
+    "w": "revolvers",
+    "n": 12
+   },
+   {
+    "w": "carcass",
+    "n": 12
+   },
+   {
+    "w": "undergrowth",
+    "n": 11
+   },
+   {
+    "w": "underbrush",
+    "n": 11
+   },
+   {
+    "w": "securely",
+    "n": 11
+   },
+   {
+    "w": "quiver",
+    "n": 11
+   },
+   {
+    "w": "volley",
+    "n": 10
+   },
+   {
+    "w": "shrieking",
+    "n": 10
+   },
+   {
+    "w": "palisade",
+    "n": 10
+   },
+   {
+    "w": "mutiny",
+    "n": 10
+   },
+   {
+    "w": "murmured",
+    "n": 10
+   },
+   {
+    "w": "hurled",
+    "n": 10
+   },
+   {
+    "w": "horrid",
+    "n": 10
+   },
+   {
+    "w": "anthropoid",
+    "n": 10
+   },
+   {
+    "w": "mingled",
+    "n": 9
+   },
+   {
+    "w": "hurried",
+    "n": 9
+   }
+  ]
+ },
+ "chapters": [
+  {
+   "n": 1,
+   "label": "CHAPTER I.",
+   "title": "Out to Sea",
+   "words": 3562,
+   "aloud_min": 24,
+   "silent_min": 14
+  },
+  {
+   "n": 2,
+   "label": "CHAPTER II.",
+   "title": "The Savage Home",
+   "words": 3177,
+   "aloud_min": 21,
+   "silent_min": 13
+  },
+  {
+   "n": 3,
+   "label": "CHAPTER III.",
+   "title": "Life and Death",
+   "words": 2284,
+   "aloud_min": 15,
+   "silent_min": 9
+  },
+  {
+   "n": 4,
+   "label": "CHAPTER IV.",
+   "title": "The Apes",
+   "words": 2516,
+   "aloud_min": 17,
+   "silent_min": 10
+  },
+  {
+   "n": 5,
+   "label": "CHAPTER V.",
+   "title": "The White Ape",
+   "words": 2619,
+   "aloud_min": 17,
+   "silent_min": 10
+  },
+  {
+   "n": 6,
+   "label": "CHAPTER VI.",
+   "title": "Jungle Battles",
+   "words": 2341,
+   "aloud_min": 16,
+   "silent_min": 9
+  },
+  {
+   "n": 7,
+   "label": "CHAPTER VII.",
+   "title": "The Light of Knowledge",
+   "words": 3943,
+   "aloud_min": 26,
+   "silent_min": 16
+  },
+  {
+   "n": 8,
+   "label": "CHAPTER VIII.",
+   "title": "The Tree-top Hunter",
+   "words": 1881,
+   "aloud_min": 13,
+   "silent_min": 8
+  },
+  {
+   "n": 9,
+   "label": "CHAPTER IX.",
+   "title": "Man and Man",
+   "words": 3604,
+   "aloud_min": 24,
+   "silent_min": 14
+  },
+  {
+   "n": 10,
+   "label": "CHAPTER X.",
+   "title": "The Fear-Phantom",
+   "words": 1780,
+   "aloud_min": 12,
+   "silent_min": 7
+  },
+  {
+   "n": 11,
+   "label": "CHAPTER XI.",
+   "title": "“King of the Apes”",
+   "words": 3526,
+   "aloud_min": 24,
+   "silent_min": 14
+  },
+  {
+   "n": 12,
+   "label": "CHAPTER XII.",
+   "title": "Man’s Reason",
+   "words": 2761,
+   "aloud_min": 18,
+   "silent_min": 11
+  },
+  {
+   "n": 13,
+   "label": "CHAPTER XIII.",
+   "title": "His Own Kind",
+   "words": 4731,
+   "aloud_min": 32,
+   "silent_min": 19
+  },
+  {
+   "n": 14,
+   "label": "CHAPTER XIV.",
+   "title": "At the Mercy of the Jungle",
+   "words": 3300,
+   "aloud_min": 22,
+   "silent_min": 13
+  },
+  {
+   "n": 15,
+   "label": "CHAPTER XV.",
+   "title": "The Forest God",
+   "words": 1831,
+   "aloud_min": 12,
+   "silent_min": 7
+  },
+  {
+   "n": 16,
+   "label": "CHAPTER XVI.",
+   "title": "“Most Remarkable”",
+   "words": 2997,
+   "aloud_min": 20,
+   "silent_min": 12
+  },
+  {
+   "n": 17,
+   "label": "CHAPTER XVII.",
+   "title": "Burials",
+   "words": 3485,
+   "aloud_min": 23,
+   "silent_min": 14
+  },
+  {
+   "n": 18,
+   "label": "CHAPTER XVIII.",
+   "title": "The Jungle Toll",
+   "words": 3603,
+   "aloud_min": 24,
+   "silent_min": 14
+  },
+  {
+   "n": 19,
+   "label": "CHAPTER XIX.",
+   "title": "The Call of the Primitive",
+   "words": 3598,
+   "aloud_min": 24,
+   "silent_min": 14
+  },
+  {
+   "n": 20,
+   "label": "CHAPTER XX.",
+   "title": "Heredity",
+   "words": 4130,
+   "aloud_min": 28,
+   "silent_min": 17
+  },
+  {
+   "n": 21,
+   "label": "CHAPTER XXI.",
+   "title": "The Village of Torture",
+   "words": 2107,
+   "aloud_min": 14,
+   "silent_min": 8
+  },
+  {
+   "n": 22,
+   "label": "CHAPTER XXII.",
+   "title": "The Search Party",
+   "words": 3364,
+   "aloud_min": 22,
+   "silent_min": 13
+  },
+  {
+   "n": 23,
+   "label": "CHAPTER XXIII.",
+   "title": null,
+   "words": 2819,
+   "aloud_min": 19,
+   "silent_min": 11
+  },
+  {
+   "n": 24,
+   "label": "CHAPTER XXIV.",
+   "title": "Lost Treasure",
+   "words": 2593,
+   "aloud_min": 17,
+   "silent_min": 10
+  },
+  {
+   "n": 25,
+   "label": "CHAPTER XXV.",
+   "title": "The Outpost of the World",
+   "words": 3380,
+   "aloud_min": 23,
+   "silent_min": 14
+  },
+  {
+   "n": 26,
+   "label": "CHAPTER XXVI.",
+   "title": "The Height of Civilization",
+   "words": 3355,
+   "aloud_min": 22,
+   "silent_min": 13
+  },
+  {
+   "n": 27,
+   "label": "CHAPTER XXVII.",
+   "title": "The Giant Again",
+   "words": 4044,
+   "aloud_min": 27,
+   "silent_min": 16
+  },
+  {
+   "n": 28,
+   "label": "CHAPTER XXVIII.",
+   "title": "Conclusion",
+   "words": 2930,
+   "aloud_min": 20,
+   "silent_min": 12
+  }
+ ],
+ "first_line": "I had this story from one who had no business to tell it to me, or to any other.",
+ "arc": {
+  "points": [
+   -0.431,
+   -0.364,
+   -0.308,
+   -0.266,
+   -0.213,
+   0.016,
+   0.2,
+   0.296,
+   0.229,
+   0.035,
+   -0.157,
+   -0.313,
+   -0.352,
+   -0.47,
+   -0.657,
+   -0.886,
+   -0.968,
+   -0.964,
+   -0.916,
+   -0.73,
+   -0.561,
+   -0.628,
+   -0.638,
+   -0.641,
+   -0.561,
+   -0.596,
+   -0.638,
+   -0.684,
+   -0.797,
+   -0.948,
+   -1.01,
+   -1.048,
+   -1.105,
+   -1.234,
+   -1.296,
+   -1.416,
+   -1.524,
+   -1.607,
+   -1.687,
+   -1.701,
+   -1.731,
+   -1.598,
+   -1.469,
+   -1.36,
+   -1.145,
+   -0.87,
+   -0.604,
+   -0.286,
+   -0.014,
+   0.247,
+   0.328,
+   0.461,
+   0.574,
+   0.607,
+   0.546,
+   0.528,
+   0.488,
+   0.435,
+   0.363,
+   0.304,
+   0.327,
+   0.413,
+   0.567,
+   0.789,
+   0.81,
+   0.745,
+   0.77,
+   0.831,
+   0.821,
+   0.6,
+   0.267,
+   -0.151,
+   -0.552,
+   -0.686,
+   -0.69,
+   -0.814,
+   -0.88,
+   -0.751,
+   -0.453,
+   -0.103,
+   0.318,
+   0.673,
+   0.924,
+   1.11,
+   1.408,
+   1.609,
+   1.679,
+   1.665,
+   1.663,
+   1.607,
+   1.626,
+   1.66,
+   1.691,
+   1.636,
+   1.615,
+   1.696,
+   1.735,
+   1.776,
+   1.87,
+   1.912
+  ],
+  "chapter_marks": [
+   0.0,
+   4.13,
+   7.81,
+   10.46,
+   13.38,
+   16.41,
+   19.13,
+   23.7,
+   25.88,
+   30.06,
+   32.12,
+   36.21,
+   39.41,
+   44.89,
+   48.72,
+   50.84,
+   54.32,
+   58.36,
+   62.53,
+   66.7,
+   71.49,
+   73.93,
+   77.83,
+   81.1,
+   84.11,
+   88.03,
+   91.92,
+   96.6
+  ],
+  "method": "VADER sentence sentiment, 100 equal slices, smoothed, z-scored"
+ },
+ "cast": {
+  "nodes": [
+   {
+    "id": "Tarzan",
+    "mentions": 616,
+    "first_chapter": 5,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     0,
+     21,
+     14,
+     23,
+     23,
+     36,
+     12,
+     44,
+     51,
+     30,
+     16,
+     16,
+     10,
+     24,
+     14,
+     20,
+     43,
+     9,
+     1,
+     40,
+     2,
+     57,
+     57,
+     9,
+     44
+    ]
+   },
+   {
+    "id": "Clayton",
+    "mentions": 291,
+    "first_chapter": 1,
+    "by_chapter": [
+     31,
+     22,
+     22,
+     5,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     1,
+     0,
+     12,
+     27,
+     26,
+     1,
+     10,
+     26,
+     13,
+     0,
+     1,
+     26,
+     2,
+     13,
+     5,
+     3,
+     25,
+     20
+    ]
+   },
+   {
+    "id": "Arnot",
+    "mentions": 194,
+    "first_chapter": 19,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     1,
+     0,
+     20,
+     11,
+     53,
+     9,
+     57,
+     36,
+     2,
+     5
+    ]
+   },
+   {
+    "id": "Jane",
+    "mentions": 172,
+    "first_chapter": 13,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     5,
+     7,
+     8,
+     3,
+     7,
+     9,
+     12,
+     25,
+     3,
+     12,
+     7,
+     12,
+     3,
+     0,
+     39,
+     20
+    ]
+   },
+   {
+    "id": "Porter",
+    "mentions": 149,
+    "first_chapter": 13,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     13,
+     4,
+     6,
+     27,
+     12,
+     13,
+     6,
+     1,
+     6,
+     11,
+     3,
+     12,
+     3,
+     0,
+     18,
+     14
+    ]
+   },
+   {
+    "id": "Esmeralda",
+    "mentions": 74,
+    "first_chapter": 13,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     6,
+     11,
+     2,
+     2,
+     1,
+     17,
+     6,
+     7,
+     1,
+     6,
+     0,
+     5,
+     0,
+     0,
+     8,
+     2
+    ]
+   },
+   {
+    "id": "Kerchak",
+    "mentions": 62,
+    "first_chapter": 4,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     23,
+     4,
+     3,
+     10,
+     1,
+     1,
+     0,
+     15,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     1,
+     0,
+     4,
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "id": "Kala",
+    "mentions": 59,
+    "first_chapter": 4,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     11,
+     13,
+     8,
+     4,
+     1,
+     13,
+     1,
+     0,
+     1,
+     0,
+     0,
+     0,
+     0,
+     1,
+     0,
+     0,
+     1,
+     0,
+     0,
+     0,
+     0,
+     4,
+     1,
+     0,
+     0
+    ]
+   },
+   {
+    "id": "Canler",
+    "mentions": 59,
+    "first_chapter": 18,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     2,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     36,
+     21
+    ]
+   },
+   {
+    "id": "Sabor",
+    "mentions": 57,
+    "first_chapter": 5,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     0,
+     10,
+     2,
+     1,
+     13,
+     3,
+     0,
+     10,
+     0,
+     2,
+     2,
+     8,
+     0,
+     1,
+     0,
+     0,
+     1,
+     0,
+     0,
+     2,
+     0,
+     1,
+     0,
+     0,
+     1
+    ]
+   },
+   {
+    "id": "Greystoke",
+    "mentions": 46,
+    "first_chapter": 1,
+    "by_chapter": [
+     8,
+     2,
+     2,
+     2,
+     1,
+     1,
+     3,
+     0,
+     3,
+     0,
+     4,
+     2,
+     2,
+     2,
+     0,
+     0,
+     6,
+     1,
+     0,
+     2,
+     0,
+     0,
+     0,
+     0,
+     3,
+     0,
+     1,
+     1
+    ]
+   },
+   {
+    "id": "Terkoz",
+    "mentions": 45,
+    "first_chapter": 12,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     23,
+     3,
+     0,
+     2,
+     0,
+     0,
+     0,
+     9,
+     3,
+     0,
+     0,
+     2,
+     0,
+     1,
+     0,
+     1,
+     1
+    ]
+   },
+   {
+    "id": "Alice",
+    "mentions": 39,
+    "first_chapter": 1,
+    "by_chapter": [
+     11,
+     10,
+     10,
+     2,
+     0,
+     0,
+     0,
+     0,
+     1,
+     0,
+     0,
+     0,
+     1,
+     0,
+     0,
+     0,
+     1,
+     0,
+     0,
+     1,
+     0,
+     0,
+     0,
+     0,
+     2,
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "id": "John",
+    "mentions": 36,
+    "first_chapter": 1,
+    "by_chapter": [
+     13,
+     9,
+     2,
+     3,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     1,
+     0,
+     0,
+     1,
+     0,
+     0,
+     1,
+     0,
+     0,
+     0,
+     0,
+     0,
+     1,
+     0,
+     3,
+     2,
+     0,
+     0
+    ]
+   }
+  ],
+  "edges": [
+   {
+    "a": "Arnot",
+    "b": "Tarzan",
+    "w": 55
+   },
+   {
+    "a": "Jane",
+    "b": "Porter",
+    "w": 39
+   },
+   {
+    "a": "Jane",
+    "b": "Tarzan",
+    "w": 30
+   },
+   {
+    "a": "Clayton",
+    "b": "Jane",
+    "w": 27
+   },
+   {
+    "a": "Tarzan",
+    "b": "Terkoz",
+    "w": 26
+   },
+   {
+    "a": "Sabor",
+    "b": "Tarzan",
+    "w": 23
+   },
+   {
+    "a": "Clayton",
+    "b": "Porter",
+    "w": 23
+   },
+   {
+    "a": "Clayton",
+    "b": "Tarzan",
+    "w": 21
+   },
+   {
+    "a": "Clayton",
+    "b": "John",
+    "w": 18
+   },
+   {
+    "a": "Kala",
+    "b": "Tarzan",
+    "w": 18
+   },
+   {
+    "a": "Clayton",
+    "b": "Esmeralda",
+    "w": 18
+   },
+   {
+    "a": "Clayton",
+    "b": "Greystoke",
+    "w": 17
+   },
+   {
+    "a": "Alice",
+    "b": "Clayton",
+    "w": 17
+   },
+   {
+    "a": "Esmeralda",
+    "b": "Jane",
+    "w": 15
+   },
+   {
+    "a": "Canler",
+    "b": "Jane",
+    "w": 14
+   },
+   {
+    "a": "Kerchak",
+    "b": "Tarzan",
+    "w": 12
+   },
+   {
+    "a": "Greystoke",
+    "b": "John",
+    "w": 10
+   },
+   {
+    "a": "Porter",
+    "b": "Tarzan",
+    "w": 10
+   },
+   {
+    "a": "Canler",
+    "b": "Tarzan",
+    "w": 10
+   },
+   {
+    "a": "Arnot",
+    "b": "Clayton",
+    "w": 9
+   },
+   {
+    "a": "Kala",
+    "b": "Kerchak",
+    "w": 8
+   },
+   {
+    "a": "Esmeralda",
+    "b": "Porter",
+    "w": 8
+   },
+   {
+    "a": "Arnot",
+    "b": "Porter",
+    "w": 8
+   },
+   {
+    "a": "Arnot",
+    "b": "Jane",
+    "w": 7
+   },
+   {
+    "a": "Alice",
+    "b": "John",
+    "w": 6
+   },
+   {
+    "a": "Canler",
+    "b": "Porter",
+    "w": 6
+   },
+   {
+    "a": "Greystoke",
+    "b": "Tarzan",
+    "w": 5
+   },
+   {
+    "a": "Canler",
+    "b": "Clayton",
+    "w": 5
+   },
+   {
+    "a": "Alice",
+    "b": "Greystoke",
+    "w": 4
+   },
+   {
+    "a": "Clayton",
+    "b": "Kerchak",
+    "w": 4
+   },
+   {
+    "a": "Greystoke",
+    "b": "Kala",
+    "w": 4
+   },
+   {
+    "a": "Greystoke",
+    "b": "Kerchak",
+    "w": 3
+   },
+   {
+    "a": "John",
+    "b": "Kerchak",
+    "w": 2
+   },
+   {
+    "a": "Kala",
+    "b": "Sabor",
+    "w": 2
+   },
+   {
+    "a": "Clayton",
+    "b": "Sabor",
+    "w": 2
+   },
+   {
+    "a": "Esmeralda",
+    "b": "Tarzan",
+    "w": 2
+   },
+   {
+    "a": "John",
+    "b": "Tarzan",
+    "w": 2
+   },
+   {
+    "a": "Arnot",
+    "b": "Sabor",
+    "w": 2
+   }
+  ],
+  "method": "Name mentions; two characters are linked when named in the same paragraph (2+ times). Names found automatically: the most-named capitalised words, which can include places."
+ }
+}

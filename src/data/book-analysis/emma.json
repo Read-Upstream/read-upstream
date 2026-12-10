@@ -1,0 +1,925 @@
+{
+ "slug": "emma",
+ "source": {
+  "name": "Project Gutenberg",
+  "id": 158,
+  "title": "Emma",
+  "url": "https://www.gutenberg.org/ebooks/158"
+ },
+ "method": "full-text",
+ "auto": true,
+ "role": "page",
+ "label": null,
+ "words": 161120,
+ "sentences": 6960,
+ "hours_silent": 10.7,
+ "hours_aloud": 17.9,
+ "difficulty": {
+  "fk_grade": 9.8,
+  "words_per_sentence": 23.1,
+  "median_sentence": 16.0,
+  "long_sentence_share": 0.156,
+  "syllables_per_word": 1.38
+ },
+ "sentence_hist": [
+  0.103,
+  0.2079,
+  0.171,
+  0.12,
+  0.0878,
+  0.0677,
+  0.0953,
+  0.0552,
+  0.0922
+ ],
+ "dialogue_share": 0.433,
+ "generated": "2026-12-10",
+ "vocabulary": {
+  "unique_words": 7202,
+  "ttr_1000": 0.398,
+  "rare_share": 0.0298,
+  "distinctive": [
+   {
+    "w": "chuse",
+    "n": 24
+   },
+   {
+    "w": "plaister",
+    "n": 9
+   },
+   {
+    "w": "surprized",
+    "n": 32
+   },
+   {
+    "w": "surprize",
+    "n": 37
+   },
+   {
+    "w": "civilities",
+    "n": 9
+   },
+   {
+    "w": "stopt",
+    "n": 9
+   },
+   {
+    "w": "shewn",
+    "n": 10
+   },
+   {
+    "w": "shewed",
+    "n": 17
+   },
+   {
+    "w": "shewing",
+    "n": 9
+   },
+   {
+    "w": "solicitude",
+    "n": 13
+   },
+   {
+    "w": "tolerably",
+    "n": 16
+   },
+   {
+    "w": "scruple",
+    "n": 11
+   },
+   {
+    "w": "connexions",
+    "n": 10
+   },
+   {
+    "w": "grandmama",
+    "n": 11
+   },
+   {
+    "w": "approbation",
+    "n": 23
+   },
+   {
+    "w": "fancying",
+    "n": 13
+   },
+   {
+    "w": "shew",
+    "n": 28
+   },
+   {
+    "w": "pianoforte",
+    "n": 22
+   },
+   {
+    "w": "obliging",
+    "n": 34
+   },
+   {
+    "w": "quitted",
+    "n": 9
+   },
+   {
+    "w": "connexion",
+    "n": 20
+   },
+   {
+    "w": "mortification",
+    "n": 11
+   },
+   {
+    "w": "entreat",
+    "n": 11
+   },
+   {
+    "w": "amiable",
+    "n": 36
+   }
+  ],
+  "words_to_know": [
+   {
+    "w": "agreeable",
+    "n": 50
+   },
+   {
+    "w": "amiable",
+    "n": 36
+   },
+   {
+    "w": "obliging",
+    "n": 34
+   },
+   {
+    "w": "attentions",
+    "n": 29
+   },
+   {
+    "w": "approbation",
+    "n": 23
+   },
+   {
+    "w": "pianoforte",
+    "n": 22
+   },
+   {
+    "w": "charade",
+    "n": 21
+   },
+   {
+    "w": "disagreeable",
+    "n": 20
+   },
+   {
+    "w": "connexion",
+    "n": 20
+   },
+   {
+    "w": "recollect",
+    "n": 19
+   },
+   {
+    "w": "warmly",
+    "n": 17
+   },
+   {
+    "w": "countenance",
+    "n": 17
+   },
+   {
+    "w": "tolerably",
+    "n": 16
+   },
+   {
+    "w": "delicacy",
+    "n": 16
+   },
+   {
+    "w": "agitation",
+    "n": 16
+   },
+   {
+    "w": "gratified",
+    "n": 15
+   },
+   {
+    "w": "sensations",
+    "n": 13
+   },
+   {
+    "w": "particulars",
+    "n": 13
+   },
+   {
+    "w": "fancying",
+    "n": 13
+   },
+   {
+    "w": "excepting",
+    "n": 13
+   },
+   {
+    "w": "parlour",
+    "n": 12
+   },
+   {
+    "w": "intelligible",
+    "n": 12
+   },
+   {
+    "w": "gallantry",
+    "n": 12
+   },
+   {
+    "w": "exclaimed",
+    "n": 12
+   },
+   {
+    "w": "earnestly",
+    "n": 12
+   },
+   {
+    "w": "complexion",
+    "n": 12
+   },
+   {
+    "w": "affections",
+    "n": 12
+   },
+   {
+    "w": "peculiarly",
+    "n": 11
+   },
+   {
+    "w": "mortification",
+    "n": 11
+   },
+   {
+    "w": "gallant",
+    "n": 11
+   }
+  ]
+ },
+ "chapters": [
+  {
+   "n": 1,
+   "label": "Whole book",
+   "title": null,
+   "words": 161120,
+   "aloud_min": 1074,
+   "silent_min": 644
+  }
+ ],
+ "first_line": "Emma Woodhouse, handsome, clever, and rich, with a comfortable home and happy disposition, seemed to unite some of the best blessings of existence; and had lived nearly twenty-one years in the world with very little to distress or vex her.",
+ "arc": {
+  "points": [
+   2.012,
+   2.053,
+   2.093,
+   2.01,
+   1.875,
+   1.653,
+   1.475,
+   1.381,
+   1.25,
+   1.078,
+   0.874,
+   0.642,
+   0.521,
+   0.521,
+   0.584,
+   0.645,
+   0.62,
+   0.582,
+   0.564,
+   0.481,
+   0.437,
+   0.344,
+   0.135,
+   -0.084,
+   -0.345,
+   -0.479,
+   -0.538,
+   -0.566,
+   -0.472,
+   -0.437,
+   -0.225,
+   0.146,
+   0.44,
+   0.792,
+   0.976,
+   1.127,
+   1.317,
+   1.387,
+   1.494,
+   1.334,
+   1.046,
+   0.795,
+   0.459,
+   0.195,
+   -0.129,
+   -0.502,
+   -0.759,
+   -0.934,
+   -0.946,
+   -0.939,
+   -0.898,
+   -0.758,
+   -0.525,
+   -0.239,
+   -0.002,
+   0.115,
+   0.1,
+   0.021,
+   -0.01,
+   -0.035,
+   -0.103,
+   -0.273,
+   -0.432,
+   -0.586,
+   -0.654,
+   -0.549,
+   -0.454,
+   -0.432,
+   -0.453,
+   -0.487,
+   -0.507,
+   -0.557,
+   -0.588,
+   -0.68,
+   -1.051,
+   -1.36,
+   -1.629,
+   -1.776,
+   -1.929,
+   -2.101,
+   -2.238,
+   -2.252,
+   -2.181,
+   -1.905,
+   -1.619,
+   -1.217,
+   -1.014,
+   -0.73,
+   -0.381,
+   -0.042,
+   0.161,
+   0.336,
+   0.47,
+   0.582,
+   0.467,
+   0.506,
+   0.52,
+   0.493,
+   0.448,
+   0.444
+  ],
+  "chapter_marks": [
+   0.0
+  ],
+  "method": "VADER sentence sentiment, 100 equal slices, smoothed, z-scored"
+ },
+ "cast": {
+  "nodes": [
+   {
+    "id": "Emma",
+    "mentions": 865,
+    "first_chapter": 1,
+    "by_chapter": [
+     865
+    ]
+   },
+   {
+    "id": "Harriet",
+    "mentions": 506,
+    "first_chapter": 1,
+    "by_chapter": [
+     506
+    ]
+   },
+   {
+    "id": "Knightley",
+    "mentions": 389,
+    "first_chapter": 1,
+    "by_chapter": [
+     389
+    ]
+   },
+   {
+    "id": "Woodhouse",
+    "mentions": 314,
+    "first_chapter": 1,
+    "by_chapter": [
+     314
+    ]
+   },
+   {
+    "id": "Jane",
+    "mentions": 301,
+    "first_chapter": 1,
+    "by_chapter": [
+     301
+    ]
+   },
+   {
+    "id": "Fairfax",
+    "mentions": 241,
+    "first_chapter": 1,
+    "by_chapter": [
+     241
+    ]
+   },
+   {
+    "id": "Churchill",
+    "mentions": 223,
+    "first_chapter": 1,
+    "by_chapter": [
+     223
+    ]
+   },
+   {
+    "id": "Frank",
+    "mentions": 208,
+    "first_chapter": 1,
+    "by_chapter": [
+     208
+    ]
+   },
+   {
+    "id": "Hartfield",
+    "mentions": 160,
+    "first_chapter": 1,
+    "by_chapter": [
+     160
+    ]
+   },
+   {
+    "id": "Bates",
+    "mentions": 148,
+    "first_chapter": 1,
+    "by_chapter": [
+     148
+    ]
+   },
+   {
+    "id": "Highbury",
+    "mentions": 125,
+    "first_chapter": 1,
+    "by_chapter": [
+     125
+    ]
+   },
+   {
+    "id": "Randalls",
+    "mentions": 90,
+    "first_chapter": 1,
+    "by_chapter": [
+     90
+    ]
+   },
+   {
+    "id": "Smith",
+    "mentions": 89,
+    "first_chapter": 1,
+    "by_chapter": [
+     89
+    ]
+   },
+   {
+    "id": "Taylor",
+    "mentions": 48,
+    "first_chapter": 1,
+    "by_chapter": [
+     48
+    ]
+   }
+  ],
+  "edges": [
+   {
+    "a": "Emma",
+    "b": "Harriet",
+    "w": 170
+   },
+   {
+    "a": "Emma",
+    "b": "Knightley",
+    "w": 136
+   },
+   {
+    "a": "Churchill",
+    "b": "Frank",
+    "w": 133
+   },
+   {
+    "a": "Fairfax",
+    "b": "Jane",
+    "w": 101
+   },
+   {
+    "a": "Emma",
+    "b": "Woodhouse",
+    "w": 87
+   },
+   {
+    "a": "Emma",
+    "b": "Fairfax",
+    "w": 85
+   },
+   {
+    "a": "Emma",
+    "b": "Jane",
+    "w": 74
+   },
+   {
+    "a": "Emma",
+    "b": "Hartfield",
+    "w": 72
+   },
+   {
+    "a": "Emma",
+    "b": "Frank",
+    "w": 72
+   },
+   {
+    "a": "Churchill",
+    "b": "Emma",
+    "w": 69
+   },
+   {
+    "a": "Harriet",
+    "b": "Knightley",
+    "w": 58
+   },
+   {
+    "a": "Knightley",
+    "b": "Woodhouse",
+    "w": 50
+   },
+   {
+    "a": "Bates",
+    "b": "Emma",
+    "w": 47
+   },
+   {
+    "a": "Jane",
+    "b": "Knightley",
+    "w": 47
+   },
+   {
+    "a": "Emma",
+    "b": "Highbury",
+    "w": 41
+   },
+   {
+    "a": "Fairfax",
+    "b": "Knightley",
+    "w": 41
+   },
+   {
+    "a": "Harriet",
+    "b": "Hartfield",
+    "w": 37
+   },
+   {
+    "a": "Jane",
+    "b": "Woodhouse",
+    "w": 37
+   },
+   {
+    "a": "Hartfield",
+    "b": "Woodhouse",
+    "w": 36
+   },
+   {
+    "a": "Hartfield",
+    "b": "Knightley",
+    "w": 36
+   },
+   {
+    "a": "Emma",
+    "b": "Randalls",
+    "w": 36
+   },
+   {
+    "a": "Churchill",
+    "b": "Jane",
+    "w": 35
+   },
+   {
+    "a": "Harriet",
+    "b": "Smith",
+    "w": 34
+   },
+   {
+    "a": "Bates",
+    "b": "Jane",
+    "w": 34
+   },
+   {
+    "a": "Churchill",
+    "b": "Fairfax",
+    "w": 34
+   },
+   {
+    "a": "Bates",
+    "b": "Fairfax",
+    "w": 33
+   },
+   {
+    "a": "Harriet",
+    "b": "Woodhouse",
+    "w": 32
+   },
+   {
+    "a": "Fairfax",
+    "b": "Frank",
+    "w": 32
+   },
+   {
+    "a": "Churchill",
+    "b": "Knightley",
+    "w": 31
+   },
+   {
+    "a": "Frank",
+    "b": "Knightley",
+    "w": 31
+   },
+   {
+    "a": "Frank",
+    "b": "Jane",
+    "w": 31
+   },
+   {
+    "a": "Emma",
+    "b": "Smith",
+    "w": 26
+   },
+   {
+    "a": "Churchill",
+    "b": "Harriet",
+    "w": 26
+   },
+   {
+    "a": "Frank",
+    "b": "Harriet",
+    "w": 26
+   },
+   {
+    "a": "Churchill",
+    "b": "Woodhouse",
+    "w": 23
+   },
+   {
+    "a": "Frank",
+    "b": "Woodhouse",
+    "w": 22
+   },
+   {
+    "a": "Highbury",
+    "b": "Knightley",
+    "w": 21
+   },
+   {
+    "a": "Harriet",
+    "b": "Highbury",
+    "w": 21
+   },
+   {
+    "a": "Churchill",
+    "b": "Randalls",
+    "w": 21
+   },
+   {
+    "a": "Bates",
+    "b": "Woodhouse",
+    "w": 20
+   },
+   {
+    "a": "Fairfax",
+    "b": "Woodhouse",
+    "w": 20
+   },
+   {
+    "a": "Fairfax",
+    "b": "Highbury",
+    "w": 19
+   },
+   {
+    "a": "Hartfield",
+    "b": "Highbury",
+    "w": 18
+   },
+   {
+    "a": "Highbury",
+    "b": "Jane",
+    "w": 18
+   },
+   {
+    "a": "Bates",
+    "b": "Knightley",
+    "w": 18
+   },
+   {
+    "a": "Highbury",
+    "b": "Woodhouse",
+    "w": 17
+   },
+   {
+    "a": "Randalls",
+    "b": "Woodhouse",
+    "w": 17
+   },
+   {
+    "a": "Frank",
+    "b": "Randalls",
+    "w": 17
+   },
+   {
+    "a": "Churchill",
+    "b": "Highbury",
+    "w": 16
+   },
+   {
+    "a": "Hartfield",
+    "b": "Randalls",
+    "w": 16
+   },
+   {
+    "a": "Knightley",
+    "b": "Smith",
+    "w": 16
+   },
+   {
+    "a": "Fairfax",
+    "b": "Harriet",
+    "w": 16
+   },
+   {
+    "a": "Frank",
+    "b": "Highbury",
+    "w": 15
+   },
+   {
+    "a": "Bates",
+    "b": "Frank",
+    "w": 15
+   },
+   {
+    "a": "Harriet",
+    "b": "Jane",
+    "w": 15
+   },
+   {
+    "a": "Emma",
+    "b": "Taylor",
+    "w": 14
+   },
+   {
+    "a": "Harriet",
+    "b": "Randalls",
+    "w": 14
+   },
+   {
+    "a": "Bates",
+    "b": "Highbury",
+    "w": 13
+   },
+   {
+    "a": "Smith",
+    "b": "Woodhouse",
+    "w": 13
+   },
+   {
+    "a": "Frank",
+    "b": "Hartfield",
+    "w": 13
+   },
+   {
+    "a": "Bates",
+    "b": "Churchill",
+    "w": 12
+   },
+   {
+    "a": "Highbury",
+    "b": "Randalls",
+    "w": 11
+   },
+   {
+    "a": "Churchill",
+    "b": "Hartfield",
+    "w": 11
+   },
+   {
+    "a": "Knightley",
+    "b": "Randalls",
+    "w": 10
+   },
+   {
+    "a": "Highbury",
+    "b": "Smith",
+    "w": 9
+   },
+   {
+    "a": "Bates",
+    "b": "Harriet",
+    "w": 9
+   },
+   {
+    "a": "Knightley",
+    "b": "Taylor",
+    "w": 8
+   },
+   {
+    "a": "Bates",
+    "b": "Hartfield",
+    "w": 8
+   },
+   {
+    "a": "Churchill",
+    "b": "Smith",
+    "w": 7
+   },
+   {
+    "a": "Frank",
+    "b": "Smith",
+    "w": 7
+   },
+   {
+    "a": "Hartfield",
+    "b": "Jane",
+    "w": 7
+   },
+   {
+    "a": "Hartfield",
+    "b": "Smith",
+    "w": 6
+   },
+   {
+    "a": "Jane",
+    "b": "Randalls",
+    "w": 6
+   },
+   {
+    "a": "Taylor",
+    "b": "Woodhouse",
+    "w": 5
+   },
+   {
+    "a": "Bates",
+    "b": "Smith",
+    "w": 5
+   },
+   {
+    "a": "Fairfax",
+    "b": "Hartfield",
+    "w": 5
+   },
+   {
+    "a": "Fairfax",
+    "b": "Randalls",
+    "w": 5
+   },
+   {
+    "a": "Bates",
+    "b": "Randalls",
+    "w": 5
+   },
+   {
+    "a": "Hartfield",
+    "b": "Taylor",
+    "w": 4
+   },
+   {
+    "a": "Randalls",
+    "b": "Taylor",
+    "w": 4
+   },
+   {
+    "a": "Jane",
+    "b": "Smith",
+    "w": 4
+   },
+   {
+    "a": "Fairfax",
+    "b": "Smith",
+    "w": 4
+   },
+   {
+    "a": "Highbury",
+    "b": "Taylor",
+    "w": 2
+   },
+   {
+    "a": "Randalls",
+    "b": "Smith",
+    "w": 2
+   },
+   {
+    "a": "Churchill",
+    "b": "Taylor",
+    "w": 2
+   }
+  ],
+  "method": "Name mentions; two characters are linked when named in the same paragraph (2+ times). Names found automatically: the most-named capitalised words, which can include places."
+ }
+}

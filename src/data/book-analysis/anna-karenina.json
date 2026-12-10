@@ -1,0 +1,950 @@
+{
+ "slug": "anna-karenina",
+ "source": {
+  "name": "Project Gutenberg",
+  "id": 1399,
+  "title": "Anna Karenina",
+  "url": "https://www.gutenberg.org/ebooks/1399"
+ },
+ "method": "full-text",
+ "auto": true,
+ "role": "page",
+ "label": null,
+ "words": 351935,
+ "sentences": 19831,
+ "hours_silent": 23.5,
+ "hours_aloud": 39.1,
+ "difficulty": {
+  "fk_grade": 7.7,
+  "words_per_sentence": 17.7,
+  "median_sentence": 14,
+  "long_sentence_share": 0.078,
+  "syllables_per_word": 1.39
+ },
+ "sentence_hist": [
+  0.1547,
+  0.2251,
+  0.1732,
+  0.1292,
+  0.0953,
+  0.068,
+  0.0829,
+  0.0371,
+  0.0346
+ ],
+ "dialogue_share": 0.313,
+ "generated": "2026-12-10",
+ "vocabulary": {
+  "unique_words": 13081,
+  "ttr_1000": 0.404,
+  "rare_share": 0.0373,
+  "distinctive": [
+   {
+    "w": "inquiringly",
+    "n": 16
+   },
+   {
+    "w": "scarlatina",
+    "n": 8
+   },
+   {
+    "w": "capitally",
+    "n": 8
+   },
+   {
+    "w": "gloomily",
+    "n": 23
+   },
+   {
+    "w": "humored",
+    "n": 43
+   },
+   {
+    "w": "mazurka",
+    "n": 14
+   },
+   {
+    "w": "highroad",
+    "n": 9
+   },
+   {
+    "w": "coachman",
+    "n": 57
+   },
+   {
+    "w": "recollecting",
+    "n": 12
+   },
+   {
+    "w": "contemptuously",
+    "n": 21
+   },
+   {
+    "w": "vexation",
+    "n": 14
+   },
+   {
+    "w": "waked",
+    "n": 18
+   },
+   {
+    "w": "samovar",
+    "n": 11
+   },
+   {
+    "w": "quivered",
+    "n": 13
+   },
+   {
+    "w": "footman",
+    "n": 44
+   },
+   {
+    "w": "gaily",
+    "n": 21
+   },
+   {
+    "w": "reddening",
+    "n": 12
+   },
+   {
+    "w": "ironical",
+    "n": 14
+   },
+   {
+    "w": "assented",
+    "n": 14
+   },
+   {
+    "w": "roubles",
+    "n": 44
+   },
+   {
+    "w": "quadrille",
+    "n": 10
+   },
+   {
+    "w": "scowling",
+    "n": 17
+   },
+   {
+    "w": "recollected",
+    "n": 10
+   },
+   {
+    "w": "copse",
+    "n": 17
+   }
+  ],
+  "words_to_know": [
+   {
+    "w": "glanced",
+    "n": 78
+   },
+   {
+    "w": "coachman",
+    "n": 57
+   },
+   {
+    "w": "glancing",
+    "n": 53
+   },
+   {
+    "w": "fancied",
+    "n": 52
+   },
+   {
+    "w": "gazed",
+    "n": 45
+   },
+   {
+    "w": "unconsciously",
+    "n": 44
+   },
+   {
+    "w": "tenderness",
+    "n": 44
+   },
+   {
+    "w": "roubles",
+    "n": 44
+   },
+   {
+    "w": "hurriedly",
+    "n": 44
+   },
+   {
+    "w": "footman",
+    "n": 44
+   },
+   {
+    "w": "humored",
+    "n": 43
+   },
+   {
+    "w": "longed",
+    "n": 42
+   },
+   {
+    "w": "lighted",
+    "n": 41
+   },
+   {
+    "w": "disagreeable",
+    "n": 38
+   },
+   {
+    "w": "snipe",
+    "n": 37
+   },
+   {
+    "w": "mowing",
+    "n": 37
+   },
+   {
+    "w": "gazing",
+    "n": 37
+   },
+   {
+    "w": "laborers",
+    "n": 36
+   },
+   {
+    "w": "bailiff",
+    "n": 34
+   },
+   {
+    "w": "governess",
+    "n": 33
+   },
+   {
+    "w": "unmistakably",
+    "n": 32
+   },
+   {
+    "w": "uttered",
+    "n": 31
+   },
+   {
+    "w": "blushing",
+    "n": 31
+   },
+   {
+    "w": "scythe",
+    "n": 30
+   },
+   {
+    "w": "frowning",
+    "n": 30
+   },
+   {
+    "w": "flushed",
+    "n": 29
+   },
+   {
+    "w": "sighed",
+    "n": 28
+   },
+   {
+    "w": "landowner",
+    "n": 28
+   },
+   {
+    "w": "natured",
+    "n": 27
+   },
+   {
+    "w": "intently",
+    "n": 27
+   }
+  ]
+ },
+ "chapters": [
+  {
+   "n": 1,
+   "label": "Whole book",
+   "title": null,
+   "words": 351935,
+   "aloud_min": 2346,
+   "silent_min": 1408
+  }
+ ],
+ "first_line": "Happy families are all alike; every unhappy family is unhappy in its own way.",
+ "arc": {
+  "points": [
+   1.209,
+   1.388,
+   1.48,
+   1.531,
+   1.537,
+   1.627,
+   1.653,
+   1.609,
+   1.534,
+   1.411,
+   1.091,
+   0.89,
+   0.691,
+   0.511,
+   0.316,
+   0.187,
+   -0.012,
+   -0.246,
+   -0.423,
+   -0.404,
+   -0.523,
+   -0.637,
+   -0.737,
+   -0.8,
+   -0.827,
+   -0.708,
+   -0.578,
+   -0.507,
+   -0.536,
+   -0.478,
+   -0.344,
+   -0.256,
+   -0.169,
+   -0.199,
+   -0.262,
+   -0.283,
+   -0.298,
+   -0.3,
+   -0.392,
+   -0.544,
+   -0.627,
+   -0.683,
+   -0.686,
+   -0.75,
+   -0.797,
+   -0.756,
+   -0.639,
+   -0.444,
+   -0.264,
+   -0.044,
+   0.099,
+   0.308,
+   0.485,
+   0.606,
+   0.602,
+   0.562,
+   0.482,
+   0.329,
+   0.089,
+   -0.169,
+   -0.478,
+   -0.571,
+   -0.553,
+   -0.476,
+   -0.492,
+   -0.529,
+   -0.522,
+   -0.428,
+   -0.189,
+   0.028,
+   0.052,
+   0.035,
+   0.083,
+   0.228,
+   0.44,
+   0.82,
+   1.107,
+   1.3,
+   1.473,
+   1.685,
+   1.792,
+   1.862,
+   1.863,
+   1.786,
+   1.466,
+   1.071,
+   0.605,
+   0.136,
+   -0.33,
+   -0.708,
+   -1.151,
+   -1.521,
+   -1.85,
+   -2.045,
+   -2.065,
+   -2.03,
+   -2.01,
+   -1.975,
+   -1.958,
+   -1.855
+  ],
+  "chapter_marks": [
+   0.0
+  ],
+  "method": "VADER sentence sentiment, 100 equal slices, smoothed, z-scored"
+ },
+ "cast": {
+  "nodes": [
+   {
+    "id": "Levin",
+    "mentions": 1616,
+    "first_chapter": 1,
+    "by_chapter": [
+     1616
+    ]
+   },
+   {
+    "id": "Vronsky",
+    "mentions": 862,
+    "first_chapter": 1,
+    "by_chapter": [
+     862
+    ]
+   },
+   {
+    "id": "Anna",
+    "mentions": 822,
+    "first_chapter": 1,
+    "by_chapter": [
+     822
+    ]
+   },
+   {
+    "id": "Kitty",
+    "mentions": 672,
+    "first_chapter": 1,
+    "by_chapter": [
+     672
+    ]
+   },
+   {
+    "id": "Alexey",
+    "mentions": 632,
+    "first_chapter": 1,
+    "by_chapter": [
+     632
+    ]
+   },
+   {
+    "id": "Alexandrovitch",
+    "mentions": 571,
+    "first_chapter": 1,
+    "by_chapter": [
+     571
+    ]
+   },
+   {
+    "id": "Stepan",
+    "mentions": 549,
+    "first_chapter": 1,
+    "by_chapter": [
+     549
+    ]
+   },
+   {
+    "id": "Arkadyevitch",
+    "mentions": 548,
+    "first_chapter": 1,
+    "by_chapter": [
+     548
+    ]
+   },
+   {
+    "id": "Dolly",
+    "mentions": 307,
+    "first_chapter": 1,
+    "by_chapter": [
+     307
+    ]
+   },
+   {
+    "id": "Ivanovitch",
+    "mentions": 302,
+    "first_chapter": 1,
+    "by_chapter": [
+     302
+    ]
+   },
+   {
+    "id": "Sergey",
+    "mentions": 301,
+    "first_chapter": 1,
+    "by_chapter": [
+     301
+    ]
+   },
+   {
+    "id": "Alexandrovna",
+    "mentions": 215,
+    "first_chapter": 1,
+    "by_chapter": [
+     215
+    ]
+   },
+   {
+    "id": "Darya",
+    "mentions": 209,
+    "first_chapter": 1,
+    "by_chapter": [
+     209
+    ]
+   },
+   {
+    "id": "Moscow",
+    "mentions": 173,
+    "first_chapter": 1,
+    "by_chapter": [
+     173
+    ]
+   }
+  ],
+  "edges": [
+   {
+    "a": "Arkadyevitch",
+    "b": "Stepan",
+    "w": 462
+   },
+   {
+    "a": "Alexandrovitch",
+    "b": "Alexey",
+    "w": 426
+   },
+   {
+    "a": "Ivanovitch",
+    "b": "Sergey",
+    "w": 246
+   },
+   {
+    "a": "Alexandrovna",
+    "b": "Darya",
+    "w": 170
+   },
+   {
+    "a": "Anna",
+    "b": "Vronsky",
+    "w": 152
+   },
+   {
+    "a": "Kitty",
+    "b": "Levin",
+    "w": 143
+   },
+   {
+    "a": "Arkadyevitch",
+    "b": "Levin",
+    "w": 121
+   },
+   {
+    "a": "Levin",
+    "b": "Stepan",
+    "w": 121
+   },
+   {
+    "a": "Alexey",
+    "b": "Anna",
+    "w": 96
+   },
+   {
+    "a": "Anna",
+    "b": "Dolly",
+    "w": 81
+   },
+   {
+    "a": "Alexandrovitch",
+    "b": "Anna",
+    "w": 80
+   },
+   {
+    "a": "Levin",
+    "b": "Sergey",
+    "w": 62
+   },
+   {
+    "a": "Ivanovitch",
+    "b": "Levin",
+    "w": 61
+   },
+   {
+    "a": "Alexey",
+    "b": "Vronsky",
+    "w": 59
+   },
+   {
+    "a": "Levin",
+    "b": "Vronsky",
+    "w": 57
+   },
+   {
+    "a": "Levin",
+    "b": "Moscow",
+    "w": 47
+   },
+   {
+    "a": "Alexandrovitch",
+    "b": "Vronsky",
+    "w": 47
+   },
+   {
+    "a": "Anna",
+    "b": "Kitty",
+    "w": 43
+   },
+   {
+    "a": "Kitty",
+    "b": "Vronsky",
+    "w": 42
+   },
+   {
+    "a": "Dolly",
+    "b": "Kitty",
+    "w": 39
+   },
+   {
+    "a": "Anna",
+    "b": "Darya",
+    "w": 37
+   },
+   {
+    "a": "Dolly",
+    "b": "Levin",
+    "w": 36
+   },
+   {
+    "a": "Alexandrovna",
+    "b": "Anna",
+    "w": 36
+   },
+   {
+    "a": "Alexandrovna",
+    "b": "Levin",
+    "w": 32
+   },
+   {
+    "a": "Alexey",
+    "b": "Arkadyevitch",
+    "w": 31
+   },
+   {
+    "a": "Arkadyevitch",
+    "b": "Moscow",
+    "w": 31
+   },
+   {
+    "a": "Alexey",
+    "b": "Stepan",
+    "w": 31
+   },
+   {
+    "a": "Moscow",
+    "b": "Stepan",
+    "w": 31
+   },
+   {
+    "a": "Kitty",
+    "b": "Moscow",
+    "w": 31
+   },
+   {
+    "a": "Alexandrovitch",
+    "b": "Arkadyevitch",
+    "w": 30
+   },
+   {
+    "a": "Alexandrovitch",
+    "b": "Stepan",
+    "w": 30
+   },
+   {
+    "a": "Arkadyevitch",
+    "b": "Kitty",
+    "w": 28
+   },
+   {
+    "a": "Kitty",
+    "b": "Stepan",
+    "w": 28
+   },
+   {
+    "a": "Darya",
+    "b": "Levin",
+    "w": 28
+   },
+   {
+    "a": "Anna",
+    "b": "Moscow",
+    "w": 27
+   },
+   {
+    "a": "Arkadyevitch",
+    "b": "Vronsky",
+    "w": 25
+   },
+   {
+    "a": "Stepan",
+    "b": "Vronsky",
+    "w": 25
+   },
+   {
+    "a": "Moscow",
+    "b": "Vronsky",
+    "w": 24
+   },
+   {
+    "a": "Anna",
+    "b": "Arkadyevitch",
+    "w": 23
+   },
+   {
+    "a": "Anna",
+    "b": "Stepan",
+    "w": 23
+   },
+   {
+    "a": "Arkadyevitch",
+    "b": "Dolly",
+    "w": 23
+   },
+   {
+    "a": "Dolly",
+    "b": "Stepan",
+    "w": 23
+   },
+   {
+    "a": "Ivanovitch",
+    "b": "Kitty",
+    "w": 20
+   },
+   {
+    "a": "Kitty",
+    "b": "Sergey",
+    "w": 20
+   },
+   {
+    "a": "Dolly",
+    "b": "Vronsky",
+    "w": 20
+   },
+   {
+    "a": "Arkadyevitch",
+    "b": "Sergey",
+    "w": 20
+   },
+   {
+    "a": "Sergey",
+    "b": "Stepan",
+    "w": 20
+   },
+   {
+    "a": "Anna",
+    "b": "Levin",
+    "w": 18
+   },
+   {
+    "a": "Alexey",
+    "b": "Moscow",
+    "w": 17
+   },
+   {
+    "a": "Arkadyevitch",
+    "b": "Ivanovitch",
+    "w": 17
+   },
+   {
+    "a": "Ivanovitch",
+    "b": "Stepan",
+    "w": 17
+   },
+   {
+    "a": "Alexandrovna",
+    "b": "Vronsky",
+    "w": 16
+   },
+   {
+    "a": "Darya",
+    "b": "Vronsky",
+    "w": 16
+   },
+   {
+    "a": "Alexandrovna",
+    "b": "Arkadyevitch",
+    "w": 15
+   },
+   {
+    "a": "Arkadyevitch",
+    "b": "Darya",
+    "w": 15
+   },
+   {
+    "a": "Alexandrovna",
+    "b": "Stepan",
+    "w": 15
+   },
+   {
+    "a": "Darya",
+    "b": "Stepan",
+    "w": 15
+   },
+   {
+    "a": "Alexandrovitch",
+    "b": "Moscow",
+    "w": 15
+   },
+   {
+    "a": "Moscow",
+    "b": "Sergey",
+    "w": 14
+   },
+   {
+    "a": "Ivanovitch",
+    "b": "Vronsky",
+    "w": 14
+   },
+   {
+    "a": "Ivanovitch",
+    "b": "Moscow",
+    "w": 13
+   },
+   {
+    "a": "Darya",
+    "b": "Kitty",
+    "w": 13
+   },
+   {
+    "a": "Alexey",
+    "b": "Dolly",
+    "w": 13
+   },
+   {
+    "a": "Dolly",
+    "b": "Moscow",
+    "w": 12
+   },
+   {
+    "a": "Sergey",
+    "b": "Vronsky",
+    "w": 12
+   },
+   {
+    "a": "Alexandrovna",
+    "b": "Kitty",
+    "w": 12
+   },
+   {
+    "a": "Alexandrovna",
+    "b": "Dolly",
+    "w": 11
+   },
+   {
+    "a": "Darya",
+    "b": "Dolly",
+    "w": 11
+   },
+   {
+    "a": "Alexandrovitch",
+    "b": "Dolly",
+    "w": 10
+   },
+   {
+    "a": "Alexandrovna",
+    "b": "Alexey",
+    "w": 9
+   },
+   {
+    "a": "Alexey",
+    "b": "Darya",
+    "w": 9
+   },
+   {
+    "a": "Alexandrovna",
+    "b": "Moscow",
+    "w": 8
+   },
+   {
+    "a": "Darya",
+    "b": "Moscow",
+    "w": 8
+   },
+   {
+    "a": "Alexey",
+    "b": "Levin",
+    "w": 7
+   },
+   {
+    "a": "Alexandrovitch",
+    "b": "Alexandrovna",
+    "w": 7
+   },
+   {
+    "a": "Alexandrovitch",
+    "b": "Darya",
+    "w": 7
+   },
+   {
+    "a": "Darya",
+    "b": "Ivanovitch",
+    "w": 6
+   },
+   {
+    "a": "Darya",
+    "b": "Sergey",
+    "w": 6
+   },
+   {
+    "a": "Alexandrovitch",
+    "b": "Kitty",
+    "w": 5
+   },
+   {
+    "a": "Alexey",
+    "b": "Kitty",
+    "w": 5
+   },
+   {
+    "a": "Alexandrovna",
+    "b": "Ivanovitch",
+    "w": 5
+   },
+   {
+    "a": "Alexandrovna",
+    "b": "Sergey",
+    "w": 5
+   },
+   {
+    "a": "Alexandrovitch",
+    "b": "Levin",
+    "w": 4
+   },
+   {
+    "a": "Alexandrovitch",
+    "b": "Sergey",
+    "w": 4
+   },
+   {
+    "a": "Alexey",
+    "b": "Sergey",
+    "w": 4
+   },
+   {
+    "a": "Dolly",
+    "b": "Ivanovitch",
+    "w": 4
+   },
+   {
+    "a": "Dolly",
+    "b": "Sergey",
+    "w": 4
+   },
+   {
+    "a": "Alexandrovitch",
+    "b": "Ivanovitch",
+    "w": 3
+   },
+   {
+    "a": "Alexey",
+    "b": "Ivanovitch",
+    "w": 3
+   },
+   {
+    "a": "Anna",
+    "b": "Sergey",
+    "w": 2
+   }
+  ],
+  "method": "Name mentions; two characters are linked when named in the same paragraph (2+ times). Names found automatically: the most-named capitalised words, which can include places."
+ }
+}

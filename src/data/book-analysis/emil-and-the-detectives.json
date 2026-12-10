@@ -1,0 +1,626 @@
+{
+ "slug": "emil-and-the-detectives",
+ "source": {
+  "name": "Project Gutenberg",
+  "id": 79102,
+  "title": "Emil and the detectives",
+  "url": "https://www.gutenberg.org/ebooks/79102"
+ },
+ "method": "full-text",
+ "auto": true,
+ "role": "page",
+ "label": null,
+ "words": 30163,
+ "sentences": 2778,
+ "hours_silent": 2.0,
+ "hours_aloud": 3.4,
+ "difficulty": {
+  "fk_grade": 4.1,
+  "words_per_sentence": 10.9,
+  "median_sentence": 9.0,
+  "long_sentence_share": 0.008,
+  "syllables_per_word": 1.31
+ },
+ "sentence_hist": [
+  0.2513,
+  0.3542,
+  0.1911,
+  0.1033,
+  0.0536,
+  0.0202,
+  0.0194,
+  0.0036,
+  0.0032
+ ],
+ "dialogue_share": 0.424,
+ "generated": "2026-12-10",
+ "vocabulary": {
+  "unique_words": 3381,
+  "ttr_1000": 0.407,
+  "rare_share": 0.0268,
+  "distinctive": [
+   {
+    "w": "tchen",
+    "n": 33
+   },
+   {
+    "w": "ller",
+    "n": 9
+   },
+   {
+    "w": "inquired",
+    "n": 8
+   },
+   {
+    "w": "thief",
+    "n": 53
+   },
+   {
+    "w": "nodded",
+    "n": 11
+   },
+   {
+    "w": "morrow",
+    "n": 11
+   },
+   {
+    "w": "nearer",
+    "n": 10
+   },
+   {
+    "w": "grandmother",
+    "n": 57
+   },
+   {
+    "w": "cashier",
+    "n": 11
+   },
+   {
+    "w": "stiff",
+    "n": 23
+   },
+   {
+    "w": "shouted",
+    "n": 17
+   },
+   {
+    "w": "suitcase",
+    "n": 10
+   },
+   {
+    "w": "detectives",
+    "n": 12
+   },
+   {
+    "w": "policeman",
+    "n": 14
+   },
+   {
+    "w": "courtyard",
+    "n": 11
+   },
+   {
+    "w": "waved",
+    "n": 8
+   },
+   {
+    "w": "compartment",
+    "n": 10
+   },
+   {
+    "w": "cried",
+    "n": 35
+   },
+   {
+    "w": "climbed",
+    "n": 13
+   },
+   {
+    "w": "answered",
+    "n": 31
+   },
+   {
+    "w": "conductor",
+    "n": 9
+   },
+   {
+    "w": "marks",
+    "n": 44
+   },
+   {
+    "w": "shook",
+    "n": 15
+   },
+   {
+    "w": "horn",
+    "n": 18
+   }
+  ],
+  "words_to_know": [
+   {
+    "w": "inquired",
+    "n": 8
+   },
+   {
+    "w": "rascal",
+    "n": 7
+   },
+   {
+    "w": "honked",
+    "n": 7
+   },
+   {
+    "w": "growled",
+    "n": 7
+   },
+   {
+    "w": "pinched",
+    "n": 6
+   },
+   {
+    "w": "murmured",
+    "n": 6
+   },
+   {
+    "w": "frightfully",
+    "n": 6
+   },
+   {
+    "w": "sprang",
+    "n": 5
+   },
+   {
+    "w": "solemnly",
+    "n": 5
+   },
+   {
+    "w": "macaroni",
+    "n": 5
+   },
+   {
+    "w": "handkerchief",
+    "n": 5
+   },
+   {
+    "w": "chauffeur",
+    "n": 5
+   },
+   {
+    "w": "snored",
+    "n": 4
+   },
+   {
+    "w": "schoolboys",
+    "n": 4
+   },
+   {
+    "w": "schoolboy",
+    "n": 4
+   },
+   {
+    "w": "puffed",
+    "n": 4
+   },
+   {
+    "w": "poked",
+    "n": 4
+   },
+   {
+    "w": "handlebars",
+    "n": 4
+   },
+   {
+    "w": "hairdresser",
+    "n": 4
+   },
+   {
+    "w": "grumbled",
+    "n": 4
+   },
+   {
+    "w": "busily",
+    "n": 4
+   },
+   {
+    "w": "youngster",
+    "n": 3
+   },
+   {
+    "w": "windmill",
+    "n": 3
+   },
+   {
+    "w": "trembled",
+    "n": 3
+   },
+   {
+    "w": "strode",
+    "n": 3
+   },
+   {
+    "w": "stammered",
+    "n": 3
+   },
+   {
+    "w": "spectacles",
+    "n": 3
+   },
+   {
+    "w": "patted",
+    "n": 3
+   },
+   {
+    "w": "hurried",
+    "n": 3
+   },
+   {
+    "w": "fastened",
+    "n": 3
+   }
+  ]
+ },
+ "chapters": [
+  {
+   "n": 1,
+   "label": "Whole book",
+   "title": null,
+   "words": 30163,
+   "aloud_min": 201,
+   "silent_min": 121
+  }
+ ],
+ "first_line": "Misspelled words have been corrected.",
+ "arc": {
+  "points": [
+   3.262,
+   3.147,
+   3.015,
+   2.799,
+   2.626,
+   2.326,
+   2.057,
+   1.847,
+   1.655,
+   1.406,
+   1.177,
+   0.954,
+   0.822,
+   0.649,
+   0.462,
+   0.305,
+   0.168,
+   0.008,
+   -0.101,
+   -0.195,
+   -0.29,
+   -0.391,
+   -0.445,
+   -0.511,
+   -0.621,
+   -0.793,
+   -0.908,
+   -1.026,
+   -1.159,
+   -1.222,
+   -1.255,
+   -1.292,
+   -1.316,
+   -1.31,
+   -1.224,
+   -1.149,
+   -1.039,
+   -0.933,
+   -0.868,
+   -0.796,
+   -0.692,
+   -0.58,
+   -0.437,
+   -0.383,
+   -0.364,
+   -0.379,
+   -0.336,
+   -0.287,
+   -0.261,
+   -0.287,
+   -0.313,
+   -0.374,
+   -0.344,
+   -0.254,
+   -0.156,
+   -0.125,
+   -0.095,
+   -0.078,
+   -0.025,
+   0.02,
+   0.08,
+   0.087,
+   0.037,
+   -0.016,
+   -0.048,
+   -0.1,
+   -0.126,
+   -0.197,
+   -0.284,
+   -0.403,
+   -0.522,
+   -0.647,
+   -0.806,
+   -0.934,
+   -1.021,
+   -1.112,
+   -1.124,
+   -1.083,
+   -0.972,
+   -0.835,
+   -0.627,
+   -0.347,
+   -0.129,
+   0.064,
+   0.267,
+   0.397,
+   0.488,
+   0.526,
+   0.568,
+   0.561,
+   0.496,
+   0.463,
+   0.43,
+   0.387,
+   0.392,
+   0.408,
+   0.413,
+   0.398,
+   0.383,
+   0.396
+  ],
+  "chapter_marks": [
+   0.0
+  ],
+  "method": "VADER sentence sentiment, 100 equal slices, smoothed, z-scored"
+ },
+ "cast": {
+  "nodes": [
+   {
+    "id": "Emil",
+    "mentions": 394,
+    "first_chapter": 1,
+    "by_chapter": [
+     394
+    ]
+   },
+   {
+    "id": "Pony",
+    "mentions": 71,
+    "first_chapter": 1,
+    "by_chapter": [
+     71
+    ]
+   },
+   {
+    "id": "Gustav",
+    "mentions": 70,
+    "first_chapter": 1,
+    "by_chapter": [
+     70
+    ]
+   },
+   {
+    "id": "Berlin",
+    "mentions": 52,
+    "first_chapter": 1,
+    "by_chapter": [
+     52
+    ]
+   },
+   {
+    "id": "Tischbein",
+    "mentions": 47,
+    "first_chapter": 1,
+    "by_chapter": [
+     47
+    ]
+   },
+   {
+    "id": "Dienstag",
+    "mentions": 31,
+    "first_chapter": 1,
+    "by_chapter": [
+     31
+    ]
+   },
+   {
+    "id": "Grundeis",
+    "mentions": 31,
+    "first_chapter": 1,
+    "by_chapter": [
+     31
+    ]
+   },
+   {
+    "id": "Neustadt",
+    "mentions": 31,
+    "first_chapter": 1,
+    "by_chapter": [
+     31
+    ]
+   },
+   {
+    "id": "Martha",
+    "mentions": 20,
+    "first_chapter": 1,
+    "by_chapter": [
+     20
+    ]
+   },
+   {
+    "id": "Illustration",
+    "mentions": 19,
+    "first_chapter": 1,
+    "by_chapter": [
+     19
+    ]
+   },
+   {
+    "id": "Friedrich",
+    "mentions": 17,
+    "first_chapter": 1,
+    "by_chapter": [
+     17
+    ]
+   }
+  ],
+  "edges": [
+   {
+    "a": "Emil",
+    "b": "Tischbein",
+    "w": 29
+   },
+   {
+    "a": "Berlin",
+    "b": "Emil",
+    "w": 26
+   },
+   {
+    "a": "Emil",
+    "b": "Gustav",
+    "w": 26
+   },
+   {
+    "a": "Emil",
+    "b": "Pony",
+    "w": 25
+   },
+   {
+    "a": "Emil",
+    "b": "Neustadt",
+    "w": 16
+   },
+   {
+    "a": "Emil",
+    "b": "Grundeis",
+    "w": 12
+   },
+   {
+    "a": "Dienstag",
+    "b": "Emil",
+    "w": 9
+   },
+   {
+    "a": "Berlin",
+    "b": "Neustadt",
+    "w": 9
+   },
+   {
+    "a": "Berlin",
+    "b": "Tischbein",
+    "w": 8
+   },
+   {
+    "a": "Emil",
+    "b": "Illustration",
+    "w": 7
+   },
+   {
+    "a": "Berlin",
+    "b": "Friedrich",
+    "w": 7
+   },
+   {
+    "a": "Martha",
+    "b": "Pony",
+    "w": 7
+   },
+   {
+    "a": "Emil",
+    "b": "Martha",
+    "w": 6
+   },
+   {
+    "a": "Emil",
+    "b": "Friedrich",
+    "w": 6
+   },
+   {
+    "a": "Dienstag",
+    "b": "Gustav",
+    "w": 5
+   },
+   {
+    "a": "Neustadt",
+    "b": "Tischbein",
+    "w": 5
+   },
+   {
+    "a": "Grundeis",
+    "b": "Gustav",
+    "w": 4
+   },
+   {
+    "a": "Pony",
+    "b": "Tischbein",
+    "w": 4
+   },
+   {
+    "a": "Berlin",
+    "b": "Illustration",
+    "w": 4
+   },
+   {
+    "a": "Berlin",
+    "b": "Grundeis",
+    "w": 3
+   },
+   {
+    "a": "Illustration",
+    "b": "Tischbein",
+    "w": 3
+   },
+   {
+    "a": "Grundeis",
+    "b": "Tischbein",
+    "w": 2
+   },
+   {
+    "a": "Gustav",
+    "b": "Pony",
+    "w": 2
+   },
+   {
+    "a": "Dienstag",
+    "b": "Pony",
+    "w": 2
+   },
+   {
+    "a": "Grundeis",
+    "b": "Pony",
+    "w": 2
+   },
+   {
+    "a": "Berlin",
+    "b": "Pony",
+    "w": 2
+   },
+   {
+    "a": "Illustration",
+    "b": "Pony",
+    "w": 2
+   },
+   {
+    "a": "Gustav",
+    "b": "Illustration",
+    "w": 2
+   },
+   {
+    "a": "Friedrich",
+    "b": "Neustadt",
+    "w": 2
+   },
+   {
+    "a": "Neustadt",
+    "b": "Pony",
+    "w": 2
+   }
+  ],
+  "method": "Name mentions; two characters are linked when named in the same paragraph (2+ times). Names found automatically: the most-named capitalised words, which can include places."
+ }
+}

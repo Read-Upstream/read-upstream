@@ -1,0 +1,1609 @@
+{
+ "slug": "a-connecticut-yankee-in-king-arthurs-court",
+ "source": {
+  "name": "Project Gutenberg",
+  "id": 86,
+  "title": "A Connecticut Yankee in King Arthur's Court",
+  "url": "https://www.gutenberg.org/ebooks/86"
+ },
+ "method": "full-text",
+ "auto": true,
+ "role": "page",
+ "label": null,
+ "words": 116294,
+ "sentences": 5565,
+ "hours_silent": 7.8,
+ "hours_aloud": 12.9,
+ "difficulty": {
+  "fk_grade": 8.1,
+  "words_per_sentence": 20.9,
+  "median_sentence": 15,
+  "long_sentence_share": 0.124,
+  "syllables_per_word": 1.32
+ },
+ "sentence_hist": [
+  0.1518,
+  0.1966,
+  0.1594,
+  0.1235,
+  0.0945,
+  0.0649,
+  0.0924,
+  0.0447,
+  0.0722
+ ],
+ "dialogue_share": 0.302,
+ "generated": "2026-12-10",
+ "vocabulary": {
+  "unique_words": 10112,
+  "ttr_1000": 0.431,
+  "rare_share": 0.0323,
+  "distinctive": [
+   {
+    "w": "errantry",
+    "n": 12
+   },
+   {
+    "w": "peradventure",
+    "n": 13
+   },
+   {
+    "w": "straightway",
+    "n": 12
+   },
+   {
+    "w": "smote",
+    "n": 19
+   },
+   {
+    "w": "enchantments",
+    "n": 13
+   },
+   {
+    "w": "raiment",
+    "n": 8
+   },
+   {
+    "w": "pillory",
+    "n": 8
+   },
+   {
+    "w": "wheelwright",
+    "n": 10
+   },
+   {
+    "w": "freemen",
+    "n": 13
+   },
+   {
+    "w": "damsels",
+    "n": 9
+   },
+   {
+    "w": "wherefore",
+    "n": 19
+   },
+   {
+    "w": "tarry",
+    "n": 8
+   },
+   {
+    "w": "reverent",
+    "n": 8
+   },
+   {
+    "w": "hermits",
+    "n": 8
+   },
+   {
+    "w": "yonder",
+    "n": 25
+   },
+   {
+    "w": "damsel",
+    "n": 16
+   },
+   {
+    "w": "enchantment",
+    "n": 16
+   },
+   {
+    "w": "prodigious",
+    "n": 11
+   },
+   {
+    "w": "doth",
+    "n": 18
+   },
+   {
+    "w": "trifle",
+    "n": 11
+   },
+   {
+    "w": "stillness",
+    "n": 12
+   },
+   {
+    "w": "astonishment",
+    "n": 9
+   },
+   {
+    "w": "naught",
+    "n": 11
+   },
+   {
+    "w": "commoner",
+    "n": 8
+   }
+  ],
+  "words_to_know": [
+   {
+    "w": "yonder",
+    "n": 25
+   },
+   {
+    "w": "wherefore",
+    "n": 19
+   },
+   {
+    "w": "smote",
+    "n": 19
+   },
+   {
+    "w": "hermit",
+    "n": 18
+   },
+   {
+    "w": "enchantment",
+    "n": 16
+   },
+   {
+    "w": "damsel",
+    "n": 16
+   },
+   {
+    "w": "clothed",
+    "n": 15
+   },
+   {
+    "w": "calamity",
+    "n": 14
+   },
+   {
+    "w": "reverence",
+    "n": 13
+   },
+   {
+    "w": "freemen",
+    "n": 13
+   },
+   {
+    "w": "enchantments",
+    "n": 13
+   },
+   {
+    "w": "stillness",
+    "n": 12
+   },
+   {
+    "w": "trifle",
+    "n": 11
+   },
+   {
+    "w": "prodigious",
+    "n": 11
+   },
+   {
+    "w": "naught",
+    "n": 11
+   },
+   {
+    "w": "wheelwright",
+    "n": 10
+   },
+   {
+    "w": "petrified",
+    "n": 10
+   },
+   {
+    "w": "chivalry",
+    "n": 10
+   },
+   {
+    "w": "astonished",
+    "n": 10
+   },
+   {
+    "w": "stately",
+    "n": 9
+   },
+   {
+    "w": "liege",
+    "n": 9
+   },
+   {
+    "w": "damsels",
+    "n": 9
+   },
+   {
+    "w": "blacksmith",
+    "n": 9
+   },
+   {
+    "w": "astonishment",
+    "n": 9
+   },
+   {
+    "w": "torches",
+    "n": 8
+   },
+   {
+    "w": "tarry",
+    "n": 8
+   },
+   {
+    "w": "sprang",
+    "n": 8
+   },
+   {
+    "w": "reverent",
+    "n": 8
+   },
+   {
+    "w": "raiment",
+    "n": 8
+   },
+   {
+    "w": "pitiful",
+    "n": 8
+   }
+  ]
+ },
+ "chapters": [
+  {
+   "n": 1,
+   "label": "CHAPTER I.",
+   "title": "CAMELOT",
+   "words": 809,
+   "aloud_min": 5,
+   "silent_min": 3
+  },
+  {
+   "n": 2,
+   "label": "CHAPTER II",
+   "title": "KING ARTHUR'S COURT",
+   "words": 2048,
+   "aloud_min": 14,
+   "silent_min": 8
+  },
+  {
+   "n": 3,
+   "label": "CHAPTER III",
+   "title": "KNIGHTS OF THE TABLE ROUND",
+   "words": 2140,
+   "aloud_min": 14,
+   "silent_min": 9
+  },
+  {
+   "n": 4,
+   "label": "CHAPTER IV",
+   "title": "SIR DINADAN THE HUMORIST",
+   "words": 1171,
+   "aloud_min": 8,
+   "silent_min": 5
+  },
+  {
+   "n": 5,
+   "label": "CHAPTER V",
+   "title": "AN INSPIRATION",
+   "words": 1962,
+   "aloud_min": 13,
+   "silent_min": 8
+  },
+  {
+   "n": 6,
+   "label": "CHAPTER VI",
+   "title": "THE ECLIPSE",
+   "words": 2372,
+   "aloud_min": 16,
+   "silent_min": 9
+  },
+  {
+   "n": 7,
+   "label": "CHAPTER VII",
+   "title": "MERLIN'S TOWER",
+   "words": 2432,
+   "aloud_min": 16,
+   "silent_min": 10
+  },
+  {
+   "n": 8,
+   "label": "CHAPTER VIII",
+   "title": "THE BOSS",
+   "words": 2243,
+   "aloud_min": 15,
+   "silent_min": 9
+  },
+  {
+   "n": 9,
+   "label": "CHAPTER IX",
+   "title": "THE TOURNAMENT",
+   "words": 2291,
+   "aloud_min": 15,
+   "silent_min": 9
+  },
+  {
+   "n": 10,
+   "label": "CHAPTER X",
+   "title": "BEGINNINGS OF CIVILIZATION",
+   "words": 1630,
+   "aloud_min": 11,
+   "silent_min": 7
+  },
+  {
+   "n": 11,
+   "label": "CHAPTER XI",
+   "title": "THE YANKEE IN SEARCH OF ADVENTURES",
+   "words": 2964,
+   "aloud_min": 20,
+   "silent_min": 12
+  },
+  {
+   "n": 12,
+   "label": "CHAPTER XII",
+   "title": "SLOW TORTURE",
+   "words": 1749,
+   "aloud_min": 12,
+   "silent_min": 7
+  },
+  {
+   "n": 13,
+   "label": "CHAPTER XIII",
+   "title": "FREEMEN",
+   "words": 3111,
+   "aloud_min": 21,
+   "silent_min": 12
+  },
+  {
+   "n": 14,
+   "label": "CHAPTER XIV",
+   "title": "“DEFEND THEE, LORD”",
+   "words": 1443,
+   "aloud_min": 10,
+   "silent_min": 6
+  },
+  {
+   "n": 15,
+   "label": "CHAPTER XV",
+   "title": "SANDY'S TALE",
+   "words": 2949,
+   "aloud_min": 20,
+   "silent_min": 12
+  },
+  {
+   "n": 16,
+   "label": "CHAPTER XVI",
+   "title": "MORGAN LE FAY",
+   "words": 2363,
+   "aloud_min": 16,
+   "silent_min": 9
+  },
+  {
+   "n": 17,
+   "label": "CHAPTER XVII",
+   "title": "A ROYAL BANQUET",
+   "words": 3165,
+   "aloud_min": 21,
+   "silent_min": 13
+  },
+  {
+   "n": 18,
+   "label": "CHAPTER XVIII",
+   "title": "IN THE QUEEN'S DUNGEONS",
+   "words": 4037,
+   "aloud_min": 27,
+   "silent_min": 16
+  },
+  {
+   "n": 19,
+   "label": "CHAPTER XIX",
+   "title": "KNIGHT-ERRANTRY AS A TRADE",
+   "words": 1200,
+   "aloud_min": 8,
+   "silent_min": 5
+  },
+  {
+   "n": 20,
+   "label": "CHAPTER XX",
+   "title": "THE OGRE'S CASTLE",
+   "words": 2634,
+   "aloud_min": 18,
+   "silent_min": 11
+  },
+  {
+   "n": 21,
+   "label": "CHAPTER XXI",
+   "title": "THE PILGRIMS",
+   "words": 4458,
+   "aloud_min": 30,
+   "silent_min": 18
+  },
+  {
+   "n": 22,
+   "label": "CHAPTER XXII",
+   "title": "THE HOLY FOUNTAIN",
+   "words": 3904,
+   "aloud_min": 26,
+   "silent_min": 16
+  },
+  {
+   "n": 23,
+   "label": "CHAPTER XXIII",
+   "title": "RESTORATION OF THE FOUNTAIN",
+   "words": 2791,
+   "aloud_min": 19,
+   "silent_min": 11
+  },
+  {
+   "n": 24,
+   "label": "CHAPTER XXIV",
+   "title": "A RIVAL MAGICIAN",
+   "words": 3782,
+   "aloud_min": 25,
+   "silent_min": 15
+  },
+  {
+   "n": 25,
+   "label": "CHAPTER XXV",
+   "title": "A COMPETITIVE EXAMINATION",
+   "words": 4297,
+   "aloud_min": 29,
+   "silent_min": 17
+  },
+  {
+   "n": 26,
+   "label": "CHAPTER XXVI",
+   "title": "THE FIRST NEWSPAPER",
+   "words": 3316,
+   "aloud_min": 22,
+   "silent_min": 13
+  },
+  {
+   "n": 27,
+   "label": "CHAPTER XXVII",
+   "title": "THE YANKEE AND THE KING TRAVEL INCOGNITO",
+   "words": 2972,
+   "aloud_min": 20,
+   "silent_min": 12
+  },
+  {
+   "n": 28,
+   "label": "CHAPTER XXVIII",
+   "title": "DRILLING THE KING",
+   "words": 1496,
+   "aloud_min": 10,
+   "silent_min": 6
+  },
+  {
+   "n": 29,
+   "label": "CHAPTER XXIX",
+   "title": "THE SMALLPOX HUT",
+   "words": 2350,
+   "aloud_min": 16,
+   "silent_min": 9
+  },
+  {
+   "n": 30,
+   "label": "CHAPTER XXX",
+   "title": "THE TRAGEDY OF THE MANOR-HOUSE",
+   "words": 3603,
+   "aloud_min": 24,
+   "silent_min": 14
+  },
+  {
+   "n": 31,
+   "label": "CHAPTER XXXI",
+   "title": "MARCO",
+   "words": 2659,
+   "aloud_min": 18,
+   "silent_min": 11
+  },
+  {
+   "n": 32,
+   "label": "CHAPTER XXXII",
+   "title": "DOWLEY'S HUMILIATION",
+   "words": 2266,
+   "aloud_min": 15,
+   "silent_min": 9
+  },
+  {
+   "n": 33,
+   "label": "CHAPTER XXXIII",
+   "title": "SIXTH CENTURY POLITICAL ECONOMY",
+   "words": 4063,
+   "aloud_min": 27,
+   "silent_min": 16
+  },
+  {
+   "n": 34,
+   "label": "CHAPTER XXXIV",
+   "title": "THE YANKEE AND THE KING SOLD AS SLAVES",
+   "words": 4049,
+   "aloud_min": 27,
+   "silent_min": 16
+  },
+  {
+   "n": 35,
+   "label": "CHAPTER XXXV",
+   "title": "A PITIFUL INCIDENT",
+   "words": 2803,
+   "aloud_min": 19,
+   "silent_min": 11
+  },
+  {
+   "n": 36,
+   "label": "CHAPTER XXXVI",
+   "title": "AN ENCOUNTER IN THE DARK",
+   "words": 1446,
+   "aloud_min": 10,
+   "silent_min": 6
+  },
+  {
+   "n": 37,
+   "label": "CHAPTER XXXVII",
+   "title": "AN AWFUL PREDICAMENT",
+   "words": 2596,
+   "aloud_min": 17,
+   "silent_min": 10
+  },
+  {
+   "n": 38,
+   "label": "CHAPTER XXXVIII",
+   "title": "SIR LAUNCELOT AND KNIGHTS TO THE RESCUE",
+   "words": 876,
+   "aloud_min": 6,
+   "silent_min": 4
+  },
+  {
+   "n": 39,
+   "label": "CHAPTER XXXIX",
+   "title": "THE YANKEE'S FIGHT WITH THE KNIGHTS",
+   "words": 3620,
+   "aloud_min": 24,
+   "silent_min": 14
+  },
+  {
+   "n": 40,
+   "label": "CHAPTER XL",
+   "title": "THREE YEARS LATER",
+   "words": 2792,
+   "aloud_min": 19,
+   "silent_min": 11
+  },
+  {
+   "n": 41,
+   "label": "CHAPTER XLI",
+   "title": "THE INTERDICT",
+   "words": 1485,
+   "aloud_min": 10,
+   "silent_min": 6
+  },
+  {
+   "n": 42,
+   "label": "CHAPTER XLII",
+   "title": "WAR!",
+   "words": 3912,
+   "aloud_min": 26,
+   "silent_min": 16
+  },
+  {
+   "n": 43,
+   "label": "CHAPTER XLIII",
+   "title": "THE BATTLE OF THE SAND BELT",
+   "words": 4749,
+   "aloud_min": 32,
+   "silent_min": 19
+  },
+  {
+   "n": 44,
+   "label": "CHAPTER XLIV",
+   "title": "A POSTSCRIPT BY CLARENCE",
+   "words": 1296,
+   "aloud_min": 9,
+   "silent_min": 5
+  }
+ ],
+ "first_line": "“Camelot--Camelot,” said I to myself.",
+ "arc": {
+  "points": [
+   1.352,
+   1.235,
+   1.109,
+   1.014,
+   0.969,
+   0.859,
+   0.851,
+   0.971,
+   1.126,
+   1.319,
+   1.524,
+   1.711,
+   1.853,
+   1.858,
+   1.728,
+   1.538,
+   1.197,
+   0.804,
+   0.406,
+   -0.002,
+   -0.33,
+   -0.622,
+   -0.787,
+   -0.848,
+   -0.948,
+   -1.036,
+   -1.125,
+   -1.284,
+   -1.378,
+   -1.48,
+   -1.58,
+   -1.613,
+   -1.686,
+   -1.679,
+   -1.589,
+   -1.424,
+   -1.206,
+   -1.005,
+   -0.848,
+   -0.683,
+   -0.619,
+   -0.473,
+   -0.334,
+   -0.196,
+   -0.119,
+   -0.065,
+   0.022,
+   0.181,
+   0.372,
+   0.625,
+   0.791,
+   0.955,
+   1.116,
+   1.265,
+   1.469,
+   1.545,
+   1.474,
+   1.309,
+   1.014,
+   0.812,
+   0.6,
+   0.398,
+   0.273,
+   0.099,
+   0.019,
+   0.084,
+   0.245,
+   0.502,
+   0.611,
+   0.66,
+   0.595,
+   0.401,
+   0.196,
+   -0.049,
+   -0.368,
+   -0.71,
+   -1.057,
+   -1.285,
+   -1.425,
+   -1.468,
+   -1.349,
+   -1.174,
+   -0.901,
+   -0.576,
+   -0.309,
+   -0.058,
+   0.134,
+   0.303,
+   0.433,
+   0.454,
+   0.329,
+   0.079,
+   -0.201,
+   -0.403,
+   -0.616,
+   -0.843,
+   -1.004,
+   -1.184,
+   -1.383,
+   -1.461
+  ],
+  "chapter_marks": [
+   0.0,
+   0.7,
+   2.46,
+   4.3,
+   5.3,
+   6.99,
+   9.03,
+   11.12,
+   13.05,
+   15.02,
+   16.42,
+   18.97,
+   20.47,
+   23.15,
+   24.39,
+   26.93,
+   28.96,
+   31.68,
+   35.15,
+   36.18,
+   38.45,
+   42.28,
+   45.64,
+   48.04,
+   51.29,
+   54.99,
+   57.84,
+   60.39,
+   61.68,
+   63.7,
+   66.8,
+   69.08,
+   71.03,
+   74.53,
+   78.01,
+   80.42,
+   81.66,
+   83.89,
+   84.65,
+   87.76,
+   90.16,
+   91.44,
+   94.8,
+   98.89
+  ],
+  "method": "VADER sentence sentiment, 100 equal slices, smoothed, z-scored"
+ },
+ "cast": {
+  "nodes": [
+   {
+    "id": "Sandy",
+    "mentions": 83,
+    "first_chapter": 12,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     2,
+     2,
+     7,
+     7,
+     6,
+     1,
+     0,
+     9,
+     11,
+     16,
+     1,
+     0,
+     1,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     1,
+     0,
+     0,
+     0,
+     6,
+     3,
+     0,
+     2,
+     8
+    ]
+   },
+   {
+    "id": "Merlin",
+    "mentions": 73,
+    "first_chapter": 3,
+    "by_chapter": [
+     0,
+     0,
+     12,
+     1,
+     8,
+     3,
+     8,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     1,
+     0,
+     0,
+     0,
+     0,
+     1,
+     10,
+     8,
+     0,
+     0,
+     0,
+     6,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     8,
+     0,
+     0,
+     4,
+     1,
+     2
+    ]
+   },
+   {
+    "id": "Arthur",
+    "mentions": 72,
+    "first_chapter": 2,
+    "by_chapter": [
+     0,
+     1,
+     17,
+     2,
+     1,
+     1,
+     1,
+     4,
+     1,
+     0,
+     0,
+     0,
+     0,
+     2,
+     1,
+     2,
+     3,
+     1,
+     4,
+     0,
+     0,
+     0,
+     1,
+     2,
+     3,
+     2,
+     0,
+     0,
+     0,
+     1,
+     1,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     1,
+     1,
+     3,
+     0,
+     16,
+     0,
+     0
+    ]
+   },
+   {
+    "id": "Clarence",
+    "mentions": 60,
+    "first_chapter": 2,
+    "by_chapter": [
+     0,
+     3,
+     1,
+     0,
+     7,
+     2,
+     4,
+     0,
+     0,
+     1,
+     3,
+     0,
+     2,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     1,
+     0,
+     0,
+     2,
+     0,
+     1,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     1,
+     7,
+     1,
+     2,
+     2,
+     0,
+     6,
+     12,
+     2
+    ]
+   },
+   {
+    "id": "Launcelot",
+    "mentions": 48,
+    "first_chapter": 3,
+    "by_chapter": [
+     0,
+     0,
+     7,
+     0,
+     0,
+     0,
+     0,
+     0,
+     6,
+     0,
+     0,
+     0,
+     0,
+     1,
+     0,
+     1,
+     0,
+     0,
+     0,
+     1,
+     0,
+     0,
+     0,
+     0,
+     0,
+     4,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     1,
+     2,
+     4,
+     5,
+     0,
+     16,
+     0,
+     0
+    ]
+   },
+   {
+    "id": "Marhaus",
+    "mentions": 31,
+    "first_chapter": 15,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     17,
+     1,
+     0,
+     0,
+     13,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "id": "England",
+    "mentions": 30,
+    "first_chapter": 4,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     1,
+     0,
+     0,
+     0,
+     1,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     1,
+     0,
+     0,
+     0,
+     1,
+     1,
+     0,
+     0,
+     2,
+     1,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     1,
+     2,
+     1,
+     0,
+     1,
+     0,
+     1,
+     1,
+     2,
+     1,
+     10,
+     2
+    ]
+   },
+   {
+    "id": "Camelot",
+    "mentions": 29,
+    "first_chapter": 1,
+    "by_chapter": [
+     2,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     1,
+     0,
+     0,
+     0,
+     1,
+     1,
+     1,
+     0,
+     0,
+     1,
+     0,
+     0,
+     2,
+     1,
+     0,
+     5,
+     0,
+     3,
+     0,
+     0,
+     1,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     1,
+     3,
+     1,
+     2,
+     1,
+     2,
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "id": "Sagramor",
+    "mentions": 25,
+    "first_chapter": 9,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     3,
+     4,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     1,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     17,
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "id": "Gawaine",
+    "mentions": 25,
+    "first_chapter": 15,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     16,
+     1,
+     0,
+     0,
+     1,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     7,
+     0,
+     0
+    ]
+   },
+   {
+    "id": "Marco",
+    "mentions": 24,
+    "first_chapter": 31,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     14,
+     4,
+     2,
+     4,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "id": "Dowley",
+    "mentions": 21,
+    "first_chapter": 31,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     3,
+     5,
+     13,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "id": "Gareth",
+    "mentions": 19,
+    "first_chapter": 9,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     15,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     4,
+     0,
+     0
+    ]
+   },
+   {
+    "id": "Kay",
+    "mentions": 16,
+    "first_chapter": 2,
+    "by_chapter": [
+     0,
+     3,
+     8,
+     2,
+     1,
+     0,
+     0,
+     0,
+     1,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     1,
+     0,
+     0
+    ]
+   }
+  ],
+  "edges": [
+   {
+    "a": "Gawaine",
+    "b": "Marhaus",
+    "w": 9
+   },
+   {
+    "a": "Clarence",
+    "b": "Merlin",
+    "w": 7
+   },
+   {
+    "a": "Arthur",
+    "b": "Launcelot",
+    "w": 5
+   },
+   {
+    "a": "Arthur",
+    "b": "Gawaine",
+    "w": 5
+   },
+   {
+    "a": "Arthur",
+    "b": "Kay",
+    "w": 4
+   },
+   {
+    "a": "Gareth",
+    "b": "Launcelot",
+    "w": 4
+   },
+   {
+    "a": "Kay",
+    "b": "Launcelot",
+    "w": 3
+   },
+   {
+    "a": "Arthur",
+    "b": "England",
+    "w": 3
+   },
+   {
+    "a": "Arthur",
+    "b": "Gareth",
+    "w": 3
+   },
+   {
+    "a": "Arthur",
+    "b": "Sandy",
+    "w": 3
+   },
+   {
+    "a": "Dowley",
+    "b": "Marco",
+    "w": 3
+   },
+   {
+    "a": "Arthur",
+    "b": "Clarence",
+    "w": 2
+   },
+   {
+    "a": "Clarence",
+    "b": "Kay",
+    "w": 2
+   },
+   {
+    "a": "Arthur",
+    "b": "Merlin",
+    "w": 2
+   },
+   {
+    "a": "Camelot",
+    "b": "Clarence",
+    "w": 2
+   },
+   {
+    "a": "Arthur",
+    "b": "Camelot",
+    "w": 2
+   },
+   {
+    "a": "Marhaus",
+    "b": "Sandy",
+    "w": 2
+   },
+   {
+    "a": "Gawaine",
+    "b": "Sandy",
+    "w": 2
+   },
+   {
+    "a": "Arthur",
+    "b": "Marhaus",
+    "w": 2
+   },
+   {
+    "a": "Clarence",
+    "b": "Sandy",
+    "w": 2
+   },
+   {
+    "a": "Merlin",
+    "b": "Sagramor",
+    "w": 2
+   },
+   {
+    "a": "Launcelot",
+    "b": "Sandy",
+    "w": 2
+   },
+   {
+    "a": "Gawaine",
+    "b": "Launcelot",
+    "w": 2
+   },
+   {
+    "a": "Gareth",
+    "b": "Gawaine",
+    "w": 2
+   }
+  ],
+  "method": "Name mentions; two characters are linked when named in the same paragraph (2+ times). Names found automatically: the most-named capitalised words, which can include places."
+ }
+}

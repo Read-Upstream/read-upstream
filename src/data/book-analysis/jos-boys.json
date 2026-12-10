@@ -1,0 +1,1428 @@
+{
+ "slug": "jos-boys",
+ "source": {
+  "name": "Project Gutenberg",
+  "id": 3499,
+  "title": "Jo's Boys",
+  "url": "https://www.gutenberg.org/ebooks/3499"
+ },
+ "method": "full-text",
+ "auto": true,
+ "role": "page",
+ "label": null,
+ "words": 101160,
+ "sentences": 4101,
+ "hours_silent": 6.7,
+ "hours_aloud": 11.2,
+ "difficulty": {
+  "fk_grade": 9.5,
+  "words_per_sentence": 24.7,
+  "median_sentence": 22,
+  "long_sentence_share": 0.174,
+  "syllables_per_word": 1.31
+ },
+ "sentence_hist": [
+  0.1022,
+  0.1188,
+  0.1241,
+  0.1202,
+  0.1146,
+  0.1056,
+  0.1524,
+  0.0844,
+  0.0778
+ ],
+ "dialogue_share": 0.007,
+ "generated": "2026-12-10",
+ "vocabulary": {
+  "unique_words": 8587,
+  "ttr_1000": 0.47,
+  "rare_share": 0.0321,
+  "distinctive": [
+   {
+    "w": "soberly",
+    "n": 9
+   },
+   {
+    "w": "girlish",
+    "n": 9
+   },
+   {
+    "w": "larks",
+    "n": 8
+   },
+   {
+    "w": "rejoiced",
+    "n": 11
+   },
+   {
+    "w": "heartily",
+    "n": 20
+   },
+   {
+    "w": "whither",
+    "n": 8
+   },
+   {
+    "w": "gratefully",
+    "n": 10
+   },
+   {
+    "w": "boyish",
+    "n": 12
+   },
+   {
+    "w": "motherly",
+    "n": 10
+   },
+   {
+    "w": "exclaiming",
+    "n": 9
+   },
+   {
+    "w": "bide",
+    "n": 8
+   },
+   {
+    "w": "sundry",
+    "n": 9
+   },
+   {
+    "w": "hastened",
+    "n": 8
+   },
+   {
+    "w": "cheerfully",
+    "n": 14
+   },
+   {
+    "w": "lingered",
+    "n": 10
+   },
+   {
+    "w": "shone",
+    "n": 19
+   },
+   {
+    "w": "mingled",
+    "n": 8
+   },
+   {
+    "w": "exclaimed",
+    "n": 12
+   },
+   {
+    "w": "parlour",
+    "n": 14
+   },
+   {
+    "w": "bosom",
+    "n": 11
+   },
+   {
+    "w": "longed",
+    "n": 11
+   },
+   {
+    "w": "beaming",
+    "n": 10
+   },
+   {
+    "w": "bravely",
+    "n": 17
+   },
+   {
+    "w": "cheery",
+    "n": 9
+   }
+  ],
+  "words_to_know": [
+   {
+    "w": "heartily",
+    "n": 20
+   },
+   {
+    "w": "shone",
+    "n": 19
+   },
+   {
+    "w": "bravely",
+    "n": 17
+   },
+   {
+    "w": "parlour",
+    "n": 14
+   },
+   {
+    "w": "cheerfully",
+    "n": 14
+   },
+   {
+    "w": "piazza",
+    "n": 13
+   },
+   {
+    "w": "exclaimed",
+    "n": 12
+   },
+   {
+    "w": "boyish",
+    "n": 12
+   },
+   {
+    "w": "spoilt",
+    "n": 11
+   },
+   {
+    "w": "rejoiced",
+    "n": 11
+   },
+   {
+    "w": "longed",
+    "n": 11
+   },
+   {
+    "w": "dismay",
+    "n": 11
+   },
+   {
+    "w": "bosom",
+    "n": 11
+   },
+   {
+    "w": "motherly",
+    "n": 10
+   },
+   {
+    "w": "lingered",
+    "n": 10
+   },
+   {
+    "w": "gratefully",
+    "n": 10
+   },
+   {
+    "w": "eloquent",
+    "n": 10
+   },
+   {
+    "w": "beaming",
+    "n": 10
+   },
+   {
+    "w": "temptations",
+    "n": 9
+   },
+   {
+    "w": "sundry",
+    "n": 9
+   },
+   {
+    "w": "stately",
+    "n": 9
+   },
+   {
+    "w": "soberly",
+    "n": 9
+   },
+   {
+    "w": "maids",
+    "n": 9
+   },
+   {
+    "w": "handkerchief",
+    "n": 9
+   },
+   {
+    "w": "girlish",
+    "n": 9
+   },
+   {
+    "w": "exclaiming",
+    "n": 9
+   },
+   {
+    "w": "comforted",
+    "n": 9
+   },
+   {
+    "w": "cheery",
+    "n": 9
+   },
+   {
+    "w": "afflicted",
+    "n": 9
+   },
+   {
+    "w": "whither",
+    "n": 8
+   }
+  ]
+ },
+ "chapters": [
+  {
+   "n": 1,
+   "label": "Chapter 1.",
+   "title": "TEN YEARS LATER",
+   "words": 5133,
+   "aloud_min": 34,
+   "silent_min": 21
+  },
+  {
+   "n": 2,
+   "label": "Chapter 2.",
+   "title": "PARNASSUS",
+   "words": 5490,
+   "aloud_min": 37,
+   "silent_min": 22
+  },
+  {
+   "n": 3,
+   "label": "Chapter 3.",
+   "title": "JO'S LAST SCRAPE",
+   "words": 5912,
+   "aloud_min": 39,
+   "silent_min": 24
+  },
+  {
+   "n": 4,
+   "label": "Chapter 4.",
+   "title": "DAN",
+   "words": 5761,
+   "aloud_min": 38,
+   "silent_min": 23
+  },
+  {
+   "n": 5,
+   "label": "Chapter 5.",
+   "title": "VACATION",
+   "words": 7430,
+   "aloud_min": 50,
+   "silent_min": 30
+  },
+  {
+   "n": 6,
+   "label": "Chapter 6.",
+   "title": "LAST WORDS",
+   "words": 5978,
+   "aloud_min": 40,
+   "silent_min": 24
+  },
+  {
+   "n": 7,
+   "label": "Chapter 7.",
+   "title": "THE LION AND THE LAMB",
+   "words": 5318,
+   "aloud_min": 35,
+   "silent_min": 21
+  },
+  {
+   "n": 8,
+   "label": "Chapter 8.",
+   "title": "JOSIE PLAYS MERMAID",
+   "words": 5023,
+   "aloud_min": 33,
+   "silent_min": 20
+  },
+  {
+   "n": 9,
+   "label": "Chapter 9.",
+   "title": "THE WORM TURNS",
+   "words": 4727,
+   "aloud_min": 32,
+   "silent_min": 19
+  },
+  {
+   "n": 10,
+   "label": "Chapter 10.",
+   "title": "DEMI SETTLES",
+   "words": 3880,
+   "aloud_min": 26,
+   "silent_min": 16
+  },
+  {
+   "n": 11,
+   "label": "Chapter 11.",
+   "title": "EMIL'S THANKSGIVING",
+   "words": 2726,
+   "aloud_min": 18,
+   "silent_min": 11
+  },
+  {
+   "n": 12,
+   "label": "Chapter 12.",
+   "title": "DAN'S CHRISTMAS",
+   "words": 3734,
+   "aloud_min": 25,
+   "silent_min": 15
+  },
+  {
+   "n": 13,
+   "label": "Chapter 13.",
+   "title": "NAT'S NEW YEAR",
+   "words": 3946,
+   "aloud_min": 26,
+   "silent_min": 16
+  },
+  {
+   "n": 14,
+   "label": "Chapter 14.",
+   "title": "PLAYS AT PLUMFIELD",
+   "words": 5136,
+   "aloud_min": 34,
+   "silent_min": 21
+  },
+  {
+   "n": 15,
+   "label": "Chapter 15.",
+   "title": "WAITING",
+   "words": 2631,
+   "aloud_min": 18,
+   "silent_min": 11
+  },
+  {
+   "n": 16,
+   "label": "Chapter 16.",
+   "title": "IN THE TENNIS-COURT",
+   "words": 4689,
+   "aloud_min": 31,
+   "silent_min": 19
+  },
+  {
+   "n": 17,
+   "label": "Chapter 17.",
+   "title": "AMONG THE MAIDS",
+   "words": 3961,
+   "aloud_min": 26,
+   "silent_min": 16
+  },
+  {
+   "n": 18,
+   "label": "Chapter 18.",
+   "title": "CLASS DAY",
+   "words": 3771,
+   "aloud_min": 25,
+   "silent_min": 15
+  },
+  {
+   "n": 19,
+   "label": "Chapter 19.",
+   "title": "WHITE ROSES",
+   "words": 3866,
+   "aloud_min": 26,
+   "silent_min": 15
+  },
+  {
+   "n": 20,
+   "label": "Chapter 20.",
+   "title": "LIFE FOR LIFE",
+   "words": 4793,
+   "aloud_min": 32,
+   "silent_min": 19
+  },
+  {
+   "n": 21,
+   "label": "Chapter 21.",
+   "title": "ASLAUGA'S KNIGHT",
+   "words": 4234,
+   "aloud_min": 28,
+   "silent_min": 17
+  },
+  {
+   "n": 22,
+   "label": "Chapter 22.",
+   "title": "POSITIVELY LAST APPEARANCE",
+   "words": 3021,
+   "aloud_min": 20,
+   "silent_min": 12
+  }
+ ],
+ "first_line": "'If anyone had told me what wonderful changes were to take place here in ten years, I wouldn't have believed it,' said Mrs Jo to Mrs Meg, as they sat on the piazza at Plumfield one summer day, looking about them with faces full of pride and pleasure.",
+ "arc": {
+  "points": [
+   1.004,
+   1.045,
+   1.074,
+   1.166,
+   1.226,
+   1.342,
+   1.364,
+   1.332,
+   1.2,
+   1.007,
+   0.874,
+   0.729,
+   0.464,
+   0.213,
+   0.004,
+   -0.081,
+   -0.083,
+   -0.037,
+   -0.01,
+   -0.009,
+   -0.021,
+   0.05,
+   0.166,
+   0.295,
+   0.293,
+   0.186,
+   0.096,
+   0.013,
+   -0.146,
+   -0.327,
+   -0.56,
+   -0.884,
+   -1.227,
+   -1.541,
+   -1.753,
+   -1.982,
+   -2.083,
+   -2.024,
+   -1.868,
+   -1.681,
+   -1.422,
+   -1.127,
+   -0.763,
+   -0.409,
+   -0.055,
+   0.152,
+   0.271,
+   0.275,
+   0.27,
+   0.127,
+   -0.168,
+   -0.573,
+   -1.015,
+   -1.415,
+   -1.691,
+   -1.959,
+   -2.006,
+   -2.053,
+   -1.869,
+   -1.516,
+   -1.002,
+   -0.48,
+   0.005,
+   0.448,
+   0.901,
+   1.123,
+   1.34,
+   1.366,
+   1.368,
+   1.246,
+   1.106,
+   0.906,
+   0.709,
+   0.525,
+   0.443,
+   0.378,
+   0.459,
+   0.486,
+   0.579,
+   0.676,
+   0.934,
+   1.108,
+   1.217,
+   1.25,
+   1.258,
+   1.173,
+   1.111,
+   0.929,
+   0.782,
+   0.427,
+   0.095,
+   -0.127,
+   -0.27,
+   -0.391,
+   -0.502,
+   -0.643,
+   -0.691,
+   -0.778,
+   -0.737,
+   -0.609
+  ],
+  "chapter_marks": [
+   0.0,
+   5.07,
+   10.5,
+   16.35,
+   22.04,
+   29.39,
+   35.29,
+   40.55,
+   45.52,
+   50.19,
+   54.03,
+   56.72,
+   60.41,
+   64.31,
+   69.39,
+   71.99,
+   76.63,
+   80.54,
+   84.27,
+   88.09,
+   92.83,
+   97.01
+  ],
+  "method": "VADER sentence sentiment, 100 equal slices, smoothed, z-scored"
+ },
+ "cast": {
+  "nodes": [
+   {
+    "id": "Dan",
+    "mentions": 274,
+    "first_chapter": 1,
+    "by_chapter": [
+     6,
+     0,
+     1,
+     58,
+     34,
+     29,
+     5,
+     0,
+     0,
+     0,
+     0,
+     41,
+     3,
+     1,
+     3,
+     0,
+     0,
+     0,
+     0,
+     34,
+     36,
+     23
+    ]
+   },
+   {
+    "id": "Josie",
+    "mentions": 161,
+    "first_chapter": 1,
+    "by_chapter": [
+     10,
+     11,
+     5,
+     12,
+     6,
+     0,
+     0,
+     43,
+     1,
+     15,
+     0,
+     0,
+     0,
+     8,
+     5,
+     18,
+     3,
+     3,
+     9,
+     1,
+     8,
+     3
+    ]
+   },
+   {
+    "id": "Ted",
+    "mentions": 156,
+    "first_chapter": 1,
+    "by_chapter": [
+     15,
+     10,
+     7,
+     11,
+     10,
+     1,
+     57,
+     0,
+     2,
+     1,
+     0,
+     0,
+     1,
+     1,
+     1,
+     1,
+     0,
+     7,
+     1,
+     19,
+     0,
+     11
+    ]
+   },
+   {
+    "id": "Nan",
+    "mentions": 123,
+    "first_chapter": 1,
+    "by_chapter": [
+     26,
+     1,
+     1,
+     14,
+     18,
+     0,
+     30,
+     0,
+     24,
+     0,
+     0,
+     0,
+     0,
+     3,
+     1,
+     0,
+     3,
+     0,
+     0,
+     0,
+     1,
+     1
+    ]
+   },
+   {
+    "id": "Nat",
+    "mentions": 115,
+    "first_chapter": 1,
+    "by_chapter": [
+     3,
+     14,
+     0,
+     5,
+     13,
+     19,
+     0,
+     0,
+     1,
+     3,
+     0,
+     0,
+     35,
+     0,
+     4,
+     0,
+     0,
+     6,
+     3,
+     2,
+     0,
+     7
+    ]
+   },
+   {
+    "id": "Tom",
+    "mentions": 115,
+    "first_chapter": 1,
+    "by_chapter": [
+     28,
+     0,
+     0,
+     13,
+     16,
+     0,
+     3,
+     0,
+     47,
+     0,
+     0,
+     0,
+     0,
+     2,
+     1,
+     0,
+     0,
+     0,
+     3,
+     2,
+     0,
+     0
+    ]
+   },
+   {
+    "id": "Demi",
+    "mentions": 108,
+    "first_chapter": 1,
+    "by_chapter": [
+     9,
+     1,
+     0,
+     4,
+     13,
+     3,
+     2,
+     0,
+     18,
+     23,
+     0,
+     0,
+     0,
+     8,
+     1,
+     0,
+     0,
+     0,
+     19,
+     4,
+     1,
+     2
+    ]
+   },
+   {
+    "id": "Bess",
+    "mentions": 99,
+    "first_chapter": 1,
+    "by_chapter": [
+     1,
+     17,
+     0,
+     11,
+     9,
+     1,
+     0,
+     16,
+     0,
+     0,
+     0,
+     0,
+     0,
+     1,
+     1,
+     12,
+     2,
+     0,
+     0,
+     0,
+     20,
+     8
+    ]
+   },
+   {
+    "id": "Emil",
+    "mentions": 93,
+    "first_chapter": 1,
+    "by_chapter": [
+     1,
+     13,
+     2,
+     7,
+     10,
+     11,
+     0,
+     0,
+     0,
+     0,
+     21,
+     0,
+     1,
+     0,
+     12,
+     0,
+     0,
+     13,
+     0,
+     2,
+     0,
+     0
+    ]
+   },
+   {
+    "id": "Daisy",
+    "mentions": 87,
+    "first_chapter": 1,
+    "by_chapter": [
+     12,
+     8,
+     0,
+     4,
+     7,
+     10,
+     6,
+     0,
+     2,
+     10,
+     0,
+     0,
+     5,
+     0,
+     1,
+     0,
+     1,
+     5,
+     9,
+     4,
+     1,
+     2
+    ]
+   },
+   {
+    "id": "Laurie",
+    "mentions": 84,
+    "first_chapter": 1,
+    "by_chapter": [
+     3,
+     20,
+     1,
+     9,
+     7,
+     2,
+     0,
+     5,
+     1,
+     1,
+     0,
+     1,
+     4,
+     7,
+     0,
+     0,
+     0,
+     4,
+     0,
+     12,
+     3,
+     4
+    ]
+   },
+   {
+    "id": "Rob",
+    "mentions": 82,
+    "first_chapter": 1,
+    "by_chapter": [
+     3,
+     4,
+     6,
+     0,
+     3,
+     0,
+     55,
+     0,
+     0,
+     1,
+     0,
+     0,
+     1,
+     0,
+     2,
+     0,
+     0,
+     2,
+     0,
+     4,
+     0,
+     1
+    ]
+   },
+   {
+    "id": "Bhaer",
+    "mentions": 81,
+    "first_chapter": 1,
+    "by_chapter": [
+     2,
+     3,
+     16,
+     4,
+     5,
+     4,
+     4,
+     0,
+     3,
+     0,
+     0,
+     1,
+     11,
+     2,
+     9,
+     1,
+     5,
+     5,
+     1,
+     2,
+     2,
+     1
+    ]
+   },
+   {
+    "id": "Meg",
+    "mentions": 77,
+    "first_chapter": 1,
+    "by_chapter": [
+     13,
+     9,
+     0,
+     3,
+     6,
+     5,
+     4,
+     0,
+     1,
+     10,
+     0,
+     0,
+     0,
+     8,
+     1,
+     0,
+     6,
+     6,
+     2,
+     1,
+     1,
+     1
+    ]
+   }
+  ],
+  "edges": [
+   {
+    "a": "Nan",
+    "b": "Tom",
+    "w": 37
+   },
+   {
+    "a": "Rob",
+    "b": "Ted",
+    "w": 35
+   },
+   {
+    "a": "Bess",
+    "b": "Josie",
+    "w": 35
+   },
+   {
+    "a": "Dan",
+    "b": "Ted",
+    "w": 28
+   },
+   {
+    "a": "Bess",
+    "b": "Dan",
+    "w": 28
+   },
+   {
+    "a": "Daisy",
+    "b": "Nat",
+    "w": 27
+   },
+   {
+    "a": "Nan",
+    "b": "Ted",
+    "w": 20
+   },
+   {
+    "a": "Daisy",
+    "b": "Meg",
+    "w": 20
+   },
+   {
+    "a": "Demi",
+    "b": "Josie",
+    "w": 19
+   },
+   {
+    "a": "Nan",
+    "b": "Rob",
+    "w": 18
+   },
+   {
+    "a": "Dan",
+    "b": "Nat",
+    "w": 16
+   },
+   {
+    "a": "Demi",
+    "b": "Meg",
+    "w": 15
+   },
+   {
+    "a": "Daisy",
+    "b": "Josie",
+    "w": 15
+   },
+   {
+    "a": "Demi",
+    "b": "Tom",
+    "w": 15
+   },
+   {
+    "a": "Dan",
+    "b": "Josie",
+    "w": 15
+   },
+   {
+    "a": "Dan",
+    "b": "Nan",
+    "w": 15
+   },
+   {
+    "a": "Emil",
+    "b": "Nat",
+    "w": 14
+   },
+   {
+    "a": "Josie",
+    "b": "Ted",
+    "w": 14
+   },
+   {
+    "a": "Dan",
+    "b": "Laurie",
+    "w": 14
+   },
+   {
+    "a": "Dan",
+    "b": "Tom",
+    "w": 13
+   },
+   {
+    "a": "Daisy",
+    "b": "Nan",
+    "w": 13
+   },
+   {
+    "a": "Laurie",
+    "b": "Ted",
+    "w": 13
+   },
+   {
+    "a": "Daisy",
+    "b": "Demi",
+    "w": 13
+   },
+   {
+    "a": "Dan",
+    "b": "Emil",
+    "w": 12
+   },
+   {
+    "a": "Demi",
+    "b": "Nan",
+    "w": 12
+   },
+   {
+    "a": "Bhaer",
+    "b": "Nat",
+    "w": 12
+   },
+   {
+    "a": "Josie",
+    "b": "Nan",
+    "w": 11
+   },
+   {
+    "a": "Ted",
+    "b": "Tom",
+    "w": 11
+   },
+   {
+    "a": "Josie",
+    "b": "Meg",
+    "w": 11
+   },
+   {
+    "a": "Laurie",
+    "b": "Meg",
+    "w": 10
+   },
+   {
+    "a": "Emil",
+    "b": "Tom",
+    "w": 10
+   },
+   {
+    "a": "Bess",
+    "b": "Laurie",
+    "w": 10
+   },
+   {
+    "a": "Demi",
+    "b": "Nat",
+    "w": 10
+   },
+   {
+    "a": "Dan",
+    "b": "Demi",
+    "w": 10
+   },
+   {
+    "a": "Nat",
+    "b": "Tom",
+    "w": 9
+   },
+   {
+    "a": "Daisy",
+    "b": "Laurie",
+    "w": 9
+   },
+   {
+    "a": "Josie",
+    "b": "Laurie",
+    "w": 9
+   },
+   {
+    "a": "Meg",
+    "b": "Nat",
+    "w": 9
+   },
+   {
+    "a": "Bhaer",
+    "b": "Dan",
+    "w": 9
+   },
+   {
+    "a": "Bess",
+    "b": "Daisy",
+    "w": 8
+   },
+   {
+    "a": "Meg",
+    "b": "Nan",
+    "w": 8
+   },
+   {
+    "a": "Laurie",
+    "b": "Nat",
+    "w": 8
+   },
+   {
+    "a": "Bhaer",
+    "b": "Laurie",
+    "w": 8
+   },
+   {
+    "a": "Bess",
+    "b": "Nan",
+    "w": 7
+   },
+   {
+    "a": "Josie",
+    "b": "Tom",
+    "w": 7
+   },
+   {
+    "a": "Daisy",
+    "b": "Ted",
+    "w": 7
+   },
+   {
+    "a": "Josie",
+    "b": "Nat",
+    "w": 7
+   },
+   {
+    "a": "Emil",
+    "b": "Josie",
+    "w": 7
+   },
+   {
+    "a": "Emil",
+    "b": "Nan",
+    "w": 7
+   },
+   {
+    "a": "Bhaer",
+    "b": "Demi",
+    "w": 6
+   },
+   {
+    "a": "Josie",
+    "b": "Rob",
+    "w": 6
+   },
+   {
+    "a": "Demi",
+    "b": "Rob",
+    "w": 6
+   },
+   {
+    "a": "Emil",
+    "b": "Ted",
+    "w": 6
+   },
+   {
+    "a": "Demi",
+    "b": "Emil",
+    "w": 6
+   },
+   {
+    "a": "Dan",
+    "b": "Rob",
+    "w": 6
+   },
+   {
+    "a": "Meg",
+    "b": "Tom",
+    "w": 5
+   },
+   {
+    "a": "Daisy",
+    "b": "Tom",
+    "w": 5
+   },
+   {
+    "a": "Meg",
+    "b": "Ted",
+    "w": 5
+   },
+   {
+    "a": "Daisy",
+    "b": "Rob",
+    "w": 5
+   },
+   {
+    "a": "Emil",
+    "b": "Meg",
+    "w": 5
+   },
+   {
+    "a": "Bess",
+    "b": "Ted",
+    "w": 5
+   },
+   {
+    "a": "Demi",
+    "b": "Ted",
+    "w": 5
+   },
+   {
+    "a": "Bhaer",
+    "b": "Josie",
+    "w": 5
+   },
+   {
+    "a": "Bhaer",
+    "b": "Nan",
+    "w": 5
+   },
+   {
+    "a": "Bhaer",
+    "b": "Meg",
+    "w": 4
+   },
+   {
+    "a": "Nan",
+    "b": "Nat",
+    "w": 4
+   },
+   {
+    "a": "Rob",
+    "b": "Tom",
+    "w": 4
+   },
+   {
+    "a": "Meg",
+    "b": "Rob",
+    "w": 4
+   },
+   {
+    "a": "Bess",
+    "b": "Meg",
+    "w": 4
+   },
+   {
+    "a": "Daisy",
+    "b": "Emil",
+    "w": 4
+   },
+   {
+    "a": "Bhaer",
+    "b": "Tom",
+    "w": 4
+   },
+   {
+    "a": "Bess",
+    "b": "Demi",
+    "w": 4
+   },
+   {
+    "a": "Daisy",
+    "b": "Dan",
+    "w": 4
+   },
+   {
+    "a": "Bhaer",
+    "b": "Daisy",
+    "w": 4
+   },
+   {
+    "a": "Bhaer",
+    "b": "Ted",
+    "w": 4
+   },
+   {
+    "a": "Laurie",
+    "b": "Nan",
+    "w": 3
+   },
+   {
+    "a": "Bess",
+    "b": "Nat",
+    "w": 3
+   },
+   {
+    "a": "Bess",
+    "b": "Rob",
+    "w": 3
+   },
+   {
+    "a": "Nat",
+    "b": "Ted",
+    "w": 3
+   },
+   {
+    "a": "Bhaer",
+    "b": "Rob",
+    "w": 3
+   },
+   {
+    "a": "Bess",
+    "b": "Emil",
+    "w": 3
+   },
+   {
+    "a": "Emil",
+    "b": "Rob",
+    "w": 3
+   },
+   {
+    "a": "Bhaer",
+    "b": "Emil",
+    "w": 3
+   },
+   {
+    "a": "Dan",
+    "b": "Meg",
+    "w": 2
+   },
+   {
+    "a": "Laurie",
+    "b": "Tom",
+    "w": 2
+   },
+   {
+    "a": "Laurie",
+    "b": "Rob",
+    "w": 2
+   },
+   {
+    "a": "Emil",
+    "b": "Laurie",
+    "w": 2
+   },
+   {
+    "a": "Nat",
+    "b": "Rob",
+    "w": 2
+   },
+   {
+    "a": "Bess",
+    "b": "Tom",
+    "w": 2
+   }
+  ],
+  "method": "Name mentions; two characters are linked when named in the same paragraph (2+ times). Names found automatically: the most-named capitalised words, which can include places."
+ }
+}

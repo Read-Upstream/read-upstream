@@ -1,0 +1,693 @@
+{
+ "slug": "white-fang",
+ "source": {
+  "name": "Project Gutenberg",
+  "id": 910,
+  "title": "White Fang",
+  "url": "https://www.gutenberg.org/ebooks/910"
+ },
+ "method": "full-text",
+ "auto": true,
+ "role": "page",
+ "label": null,
+ "words": 72910,
+ "sentences": 4708,
+ "hours_silent": 4.9,
+ "hours_aloud": 8.1,
+ "difficulty": {
+  "fk_grade": 6.0,
+  "words_per_sentence": 15.5,
+  "median_sentence": 13.0,
+  "long_sentence_share": 0.028,
+  "syllables_per_word": 1.32
+ },
+ "sentence_hist": [
+  0.123,
+  0.2468,
+  0.219,
+  0.1646,
+  0.1047,
+  0.0607,
+  0.0565,
+  0.0166,
+  0.0081
+ ],
+ "dialogue_share": 0.067,
+ "generated": "2026-12-10",
+ "vocabulary": {
+  "unique_words": 6660,
+  "ttr_1000": 0.406,
+  "rare_share": 0.0409,
+  "distinctive": [
+   {
+    "w": "puppyhood",
+    "n": 9
+   },
+   {
+    "w": "musher",
+    "n": 25
+   },
+   {
+    "w": "tepees",
+    "n": 9
+   },
+   {
+    "w": "ptarmigan",
+    "n": 24
+   },
+   {
+    "w": "wistfulness",
+    "n": 9
+   },
+   {
+    "w": "tepee",
+    "n": 14
+   },
+   {
+    "w": "snarl",
+    "n": 46
+   },
+   {
+    "w": "snarled",
+    "n": 36
+   },
+   {
+    "w": "bristled",
+    "n": 23
+   },
+   {
+    "w": "bristling",
+    "n": 27
+   },
+   {
+    "w": "haunches",
+    "n": 10
+   },
+   {
+    "w": "snarling",
+    "n": 37
+   },
+   {
+    "w": "growled",
+    "n": 22
+   },
+   {
+    "w": "leaped",
+    "n": 27
+   },
+   {
+    "w": "whimpering",
+    "n": 14
+   },
+   {
+    "w": "fangs",
+    "n": 40
+   },
+   {
+    "w": "sled",
+    "n": 62
+   },
+   {
+    "w": "trotted",
+    "n": 17
+   },
+   {
+    "w": "crouched",
+    "n": 19
+   },
+   {
+    "w": "swiftness",
+    "n": 8
+   },
+   {
+    "w": "sprang",
+    "n": 40
+   },
+   {
+    "w": "savagely",
+    "n": 16
+   },
+   {
+    "w": "sapling",
+    "n": 8
+   },
+   {
+    "w": "quills",
+    "n": 8
+   }
+  ],
+  "words_to_know": [
+   {
+    "w": "snarl",
+    "n": 46
+   },
+   {
+    "w": "sprang",
+    "n": 40
+   },
+   {
+    "w": "fangs",
+    "n": 40
+   },
+   {
+    "w": "snarling",
+    "n": 37
+   },
+   {
+    "w": "snarled",
+    "n": 36
+   },
+   {
+    "w": "growl",
+    "n": 33
+   },
+   {
+    "w": "leaped",
+    "n": 27
+   },
+   {
+    "w": "bristling",
+    "n": 27
+   },
+   {
+    "w": "ptarmigan",
+    "n": 24
+   },
+   {
+    "w": "bristled",
+    "n": 23
+   },
+   {
+    "w": "growled",
+    "n": 22
+   },
+   {
+    "w": "ferocious",
+    "n": 21
+   },
+   {
+    "w": "growling",
+    "n": 19
+   },
+   {
+    "w": "crouched",
+    "n": 19
+   },
+   {
+    "w": "crawled",
+    "n": 19
+   },
+   {
+    "w": "porcupine",
+    "n": 18
+   },
+   {
+    "w": "trotted",
+    "n": 17
+   },
+   {
+    "w": "weasel",
+    "n": 16
+   },
+   {
+    "w": "savagely",
+    "n": 16
+   },
+   {
+    "w": "slashed",
+    "n": 15
+   },
+   {
+    "w": "whimpering",
+    "n": 14
+   },
+   {
+    "w": "thong",
+    "n": 14
+   },
+   {
+    "w": "tepee",
+    "n": 14
+   },
+   {
+    "w": "licked",
+    "n": 14
+   },
+   {
+    "w": "crouching",
+    "n": 14
+   },
+   {
+    "w": "obeyed",
+    "n": 12
+   },
+   {
+    "w": "moulded",
+    "n": 11
+   },
+   {
+    "w": "menacing",
+    "n": 11
+   },
+   {
+    "w": "clung",
+    "n": 11
+   },
+   {
+    "w": "haunches",
+    "n": 10
+   }
+  ]
+ },
+ "chapters": [
+  {
+   "n": 1,
+   "label": "PART I",
+   "title": null,
+   "words": 9701,
+   "aloud_min": 65,
+   "silent_min": 39
+  },
+  {
+   "n": 2,
+   "label": "PART II",
+   "title": null,
+   "words": 14638,
+   "aloud_min": 98,
+   "silent_min": 59
+  },
+  {
+   "n": 3,
+   "label": "PART III",
+   "title": null,
+   "words": 16902,
+   "aloud_min": 113,
+   "silent_min": 68
+  },
+  {
+   "n": 4,
+   "label": "PART IV",
+   "title": null,
+   "words": 18912,
+   "aloud_min": 126,
+   "silent_min": 76
+  },
+  {
+   "n": 5,
+   "label": "PART V",
+   "title": null,
+   "words": 12757,
+   "aloud_min": 85,
+   "silent_min": 51
+  }
+ ],
+ "first_line": "Dark spruce forest frowned on either side the frozen waterway.",
+ "arc": {
+  "points": [
+   -0.263,
+   -0.393,
+   -0.302,
+   -0.115,
+   -0.022,
+   0.02,
+   0.065,
+   0.035,
+   -0.087,
+   -0.3,
+   -0.163,
+   -0.276,
+   -0.47,
+   -0.604,
+   -0.553,
+   -0.368,
+   -0.252,
+   -0.085,
+   0.126,
+   0.104,
+   0.108,
+   -0.016,
+   -0.135,
+   -0.357,
+   -0.807,
+   -1.143,
+   -1.286,
+   -1.402,
+   -1.451,
+   -1.321,
+   -1.055,
+   -0.72,
+   -0.387,
+   0.139,
+   0.585,
+   0.702,
+   0.729,
+   0.698,
+   0.479,
+   0.291,
+   -0.05,
+   -0.423,
+   -0.902,
+   -1.456,
+   -1.604,
+   -1.608,
+   -1.655,
+   -1.572,
+   -1.622,
+   -1.677,
+   -1.622,
+   -1.357,
+   -0.956,
+   -0.883,
+   -0.858,
+   -0.56,
+   -0.199,
+   0.206,
+   0.836,
+   1.296,
+   1.367,
+   1.435,
+   1.547,
+   1.566,
+   1.234,
+   0.781,
+   0.336,
+   -0.222,
+   -0.42,
+   -0.239,
+   0.056,
+   0.411,
+   0.869,
+   1.445,
+   1.868,
+   2.316,
+   2.694,
+   2.738,
+   2.488,
+   1.965,
+   1.345,
+   0.758,
+   0.286,
+   0.079,
+   -0.052,
+   -0.096,
+   -0.09,
+   0.094,
+   0.366,
+   0.657,
+   0.78,
+   0.801,
+   0.727,
+   0.509,
+   0.114,
+   -0.256,
+   -0.491,
+   -0.737,
+   -0.975,
+   -1.139
+  ],
+  "chapter_marks": [
+   0.0,
+   13.31,
+   33.38,
+   56.56,
+   82.5
+  ],
+  "method": "VADER sentence sentiment, 100 equal slices, smoothed, z-scored"
+ },
+ "cast": {
+  "nodes": [
+   {
+    "id": "Fang",
+    "mentions": 600,
+    "first_chapter": 3,
+    "by_chapter": [
+     0,
+     0,
+     176,
+     258,
+     166
+    ]
+   },
+   {
+    "id": "Beaver",
+    "mentions": 119,
+    "first_chapter": 3,
+    "by_chapter": [
+     0,
+     0,
+     72,
+     40,
+     7
+    ]
+   },
+   {
+    "id": "Scott",
+    "mentions": 114,
+    "first_chapter": 4,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     60,
+     54
+    ]
+   },
+   {
+    "id": "Henry",
+    "mentions": 98,
+    "first_chapter": 1,
+    "by_chapter": [
+     98,
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "id": "Beauty",
+    "mentions": 85,
+    "first_chapter": 4,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     81,
+     4
+    ]
+   },
+   {
+    "id": "Smith",
+    "mentions": 83,
+    "first_chapter": 4,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     79,
+     4
+    ]
+   },
+   {
+    "id": "Bill",
+    "mentions": 83,
+    "first_chapter": 1,
+    "by_chapter": [
+     83,
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "id": "Matt",
+    "mentions": 81,
+    "first_chapter": 4,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     59,
+     22
+    ]
+   },
+   {
+    "id": "Weedon",
+    "mentions": 51,
+    "first_chapter": 4,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     23,
+     28
+    ]
+   },
+   {
+    "id": "Kiche",
+    "mentions": 42,
+    "first_chapter": 3,
+    "by_chapter": [
+     0,
+     0,
+     40,
+     0,
+     2
+    ]
+   },
+   {
+    "id": "Cherokee",
+    "mentions": 32,
+    "first_chapter": 4,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     32,
+     0
+    ]
+   },
+   {
+    "id": "Mit",
+    "mentions": 26,
+    "first_chapter": 3,
+    "by_chapter": [
+     0,
+     0,
+     19,
+     5,
+     2
+    ]
+   }
+  ],
+  "edges": [
+   {
+    "a": "Beauty",
+    "b": "Smith",
+    "w": 56
+   },
+   {
+    "a": "Beaver",
+    "b": "Fang",
+    "w": 55
+   },
+   {
+    "a": "Fang",
+    "b": "Scott",
+    "w": 41
+   },
+   {
+    "a": "Scott",
+    "b": "Weedon",
+    "w": 41
+   },
+   {
+    "a": "Fang",
+    "b": "Smith",
+    "w": 31
+   },
+   {
+    "a": "Beauty",
+    "b": "Fang",
+    "w": 31
+   },
+   {
+    "a": "Bill",
+    "b": "Henry",
+    "w": 29
+   },
+   {
+    "a": "Fang",
+    "b": "Kiche",
+    "w": 27
+   },
+   {
+    "a": "Fang",
+    "b": "Matt",
+    "w": 26
+   },
+   {
+    "a": "Fang",
+    "b": "Weedon",
+    "w": 25
+   },
+   {
+    "a": "Beaver",
+    "b": "Smith",
+    "w": 17
+   },
+   {
+    "a": "Beauty",
+    "b": "Beaver",
+    "w": 17
+   },
+   {
+    "a": "Matt",
+    "b": "Scott",
+    "w": 17
+   },
+   {
+    "a": "Cherokee",
+    "b": "Fang",
+    "w": 15
+   },
+   {
+    "a": "Fang",
+    "b": "Mit",
+    "w": 11
+   },
+   {
+    "a": "Beaver",
+    "b": "Kiche",
+    "w": 9
+   },
+   {
+    "a": "Beaver",
+    "b": "Mit",
+    "w": 9
+   },
+   {
+    "a": "Matt",
+    "b": "Weedon",
+    "w": 7
+   },
+   {
+    "a": "Scott",
+    "b": "Smith",
+    "w": 5
+   },
+   {
+    "a": "Beauty",
+    "b": "Scott",
+    "w": 5
+   },
+   {
+    "a": "Matt",
+    "b": "Smith",
+    "w": 4
+   },
+   {
+    "a": "Beauty",
+    "b": "Matt",
+    "w": 4
+   },
+   {
+    "a": "Cherokee",
+    "b": "Scott",
+    "w": 2
+   },
+   {
+    "a": "Smith",
+    "b": "Weedon",
+    "w": 2
+   },
+   {
+    "a": "Beauty",
+    "b": "Weedon",
+    "w": 2
+   }
+  ],
+  "method": "Name mentions; two characters are linked when named in the same paragraph (2+ times). Names found automatically: the most-named capitalised words, which can include places."
+ }
+}

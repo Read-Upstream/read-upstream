@@ -1,0 +1,1704 @@
+{
+ "slug": "wuthering-heights",
+ "source": {
+  "name": "Project Gutenberg",
+  "id": 768,
+  "title": "Wuthering Heights",
+  "url": "https://www.gutenberg.org/ebooks/768"
+ },
+ "method": "full-text",
+ "auto": true,
+ "role": "page",
+ "label": null,
+ "words": 117006,
+ "sentences": 6170,
+ "hours_silent": 7.8,
+ "hours_aloud": 13.0,
+ "difficulty": {
+  "fk_grade": 7.8,
+  "words_per_sentence": 19.0,
+  "median_sentence": 15.0,
+  "long_sentence_share": 0.091,
+  "syllables_per_word": 1.35
+ },
+ "sentence_hist": [
+  0.1314,
+  0.2071,
+  0.177,
+  0.1326,
+  0.1016,
+  0.0724,
+  0.0927,
+  0.0452,
+  0.0399
+ ],
+ "dialogue_share": 0.448,
+ "generated": "2026-12-10",
+ "vocabulary": {
+  "unique_words": 9323,
+  "ttr_1000": 0.482,
+  "rare_share": 0.0485,
+  "distinctive": [
+   {
+    "w": "maister",
+    "n": 21
+   },
+   {
+    "w": "peevish",
+    "n": 10
+   },
+   {
+    "w": "quitted",
+    "n": 12
+   },
+   {
+    "w": "tolerably",
+    "n": 10
+   },
+   {
+    "w": "leant",
+    "n": 18
+   },
+   {
+    "w": "exclaimed",
+    "n": 75
+   },
+   {
+    "w": "recommenced",
+    "n": 8
+   },
+   {
+    "w": "nowt",
+    "n": 12
+   },
+   {
+    "w": "muttered",
+    "n": 32
+   },
+   {
+    "w": "countenance",
+    "n": 38
+   },
+   {
+    "w": "beheld",
+    "n": 14
+   },
+   {
+    "w": "murmured",
+    "n": 15
+   },
+   {
+    "w": "begone",
+    "n": 11
+   },
+   {
+    "w": "daresay",
+    "n": 11
+   },
+   {
+    "w": "inquired",
+    "n": 28
+   },
+   {
+    "w": "trembled",
+    "n": 10
+   },
+   {
+    "w": "hastened",
+    "n": 14
+   },
+   {
+    "w": "grieved",
+    "n": 12
+   },
+   {
+    "w": "recollect",
+    "n": 12
+   },
+   {
+    "w": "retorted",
+    "n": 11
+   },
+   {
+    "w": "hearth",
+    "n": 30
+   },
+   {
+    "w": "sobbed",
+    "n": 15
+   },
+   {
+    "w": "fain",
+    "n": 8
+   },
+   {
+    "w": "perceiving",
+    "n": 15
+   }
+  ],
+  "words_to_know": [
+   {
+    "w": "exclaimed",
+    "n": 75
+   },
+   {
+    "w": "countenance",
+    "n": 38
+   },
+   {
+    "w": "muttered",
+    "n": 32
+   },
+   {
+    "w": "hearth",
+    "n": 30
+   },
+   {
+    "w": "inquired",
+    "n": 28
+   },
+   {
+    "w": "uttered",
+    "n": 23
+   },
+   {
+    "w": "parlour",
+    "n": 23
+   },
+   {
+    "w": "moors",
+    "n": 22
+   },
+   {
+    "w": "leant",
+    "n": 18
+   },
+   {
+    "w": "housekeeper",
+    "n": 18
+   },
+   {
+    "w": "sprang",
+    "n": 15
+   },
+   {
+    "w": "sobbed",
+    "n": 15
+   },
+   {
+    "w": "perceiving",
+    "n": 15
+   },
+   {
+    "w": "murmured",
+    "n": 15
+   },
+   {
+    "w": "obeyed",
+    "n": 14
+   },
+   {
+    "w": "hastened",
+    "n": 14
+   },
+   {
+    "w": "bonny",
+    "n": 14
+   },
+   {
+    "w": "beheld",
+    "n": 14
+   },
+   {
+    "w": "aversion",
+    "n": 14
+   },
+   {
+    "w": "gazed",
+    "n": 13
+   },
+   {
+    "w": "fiend",
+    "n": 13
+   },
+   {
+    "w": "dreary",
+    "n": 13
+   },
+   {
+    "w": "dismal",
+    "n": 13
+   },
+   {
+    "w": "vexed",
+    "n": 12
+   },
+   {
+    "w": "recollect",
+    "n": 12
+   },
+   {
+    "w": "quitted",
+    "n": 12
+   },
+   {
+    "w": "hereafter",
+    "n": 12
+   },
+   {
+    "w": "grieved",
+    "n": 12
+   },
+   {
+    "w": "fastened",
+    "n": 12
+   },
+   {
+    "w": "curate",
+    "n": 12
+   }
+  ]
+ },
+ "chapters": [
+  {
+   "n": 1,
+   "label": "CHAPTER I",
+   "title": null,
+   "words": 1948,
+   "aloud_min": 13,
+   "silent_min": 8
+  },
+  {
+   "n": 2,
+   "label": "CHAPTER II",
+   "title": null,
+   "words": 3378,
+   "aloud_min": 23,
+   "silent_min": 14
+  },
+  {
+   "n": 3,
+   "label": "CHAPTER III",
+   "title": null,
+   "words": 4864,
+   "aloud_min": 32,
+   "silent_min": 19
+  },
+  {
+   "n": 4,
+   "label": "CHAPTER IV",
+   "title": null,
+   "words": 2715,
+   "aloud_min": 18,
+   "silent_min": 11
+  },
+  {
+   "n": 5,
+   "label": "CHAPTER V",
+   "title": null,
+   "words": 1422,
+   "aloud_min": 9,
+   "silent_min": 6
+  },
+  {
+   "n": 6,
+   "label": "CHAPTER VI",
+   "title": null,
+   "words": 2614,
+   "aloud_min": 17,
+   "silent_min": 10
+  },
+  {
+   "n": 7,
+   "label": "CHAPTER VII",
+   "title": null,
+   "words": 4036,
+   "aloud_min": 27,
+   "silent_min": 16
+  },
+  {
+   "n": 8,
+   "label": "CHAPTER VIII",
+   "title": null,
+   "words": 3419,
+   "aloud_min": 23,
+   "silent_min": 14
+  },
+  {
+   "n": 9,
+   "label": "CHAPTER IX",
+   "title": null,
+   "words": 6123,
+   "aloud_min": 41,
+   "silent_min": 24
+  },
+  {
+   "n": 10,
+   "label": "CHAPTER X",
+   "title": null,
+   "words": 6351,
+   "aloud_min": 42,
+   "silent_min": 25
+  },
+  {
+   "n": 11,
+   "label": "CHAPTER XI",
+   "title": null,
+   "words": 4110,
+   "aloud_min": 27,
+   "silent_min": 16
+  },
+  {
+   "n": 12,
+   "label": "CHAPTER XII",
+   "title": null,
+   "words": 4968,
+   "aloud_min": 33,
+   "silent_min": 20
+  },
+  {
+   "n": 13,
+   "label": "CHAPTER XIII",
+   "title": null,
+   "words": 4309,
+   "aloud_min": 29,
+   "silent_min": 17
+  },
+  {
+   "n": 14,
+   "label": "CHAPTER XIV",
+   "title": null,
+   "words": 3375,
+   "aloud_min": 22,
+   "silent_min": 14
+  },
+  {
+   "n": 15,
+   "label": "CHAPTER XV",
+   "title": null,
+   "words": 3166,
+   "aloud_min": 21,
+   "silent_min": 13
+  },
+  {
+   "n": 16,
+   "label": "CHAPTER XVI",
+   "title": null,
+   "words": 1780,
+   "aloud_min": 12,
+   "silent_min": 7
+  },
+  {
+   "n": 17,
+   "label": "CHAPTER XVII",
+   "title": null,
+   "words": 6852,
+   "aloud_min": 46,
+   "silent_min": 27
+  },
+  {
+   "n": 18,
+   "label": "CHAPTER XVIII",
+   "title": "The twelve years, continued Mrs. Dean, following that dismal period",
+   "words": 3607,
+   "aloud_min": 24,
+   "silent_min": 14
+  },
+  {
+   "n": 19,
+   "label": "CHAPTER XIX",
+   "title": null,
+   "words": 1611,
+   "aloud_min": 11,
+   "silent_min": 6
+  },
+  {
+   "n": 20,
+   "label": "CHAPTER XX",
+   "title": null,
+   "words": 2181,
+   "aloud_min": 15,
+   "silent_min": 9
+  },
+  {
+   "n": 21,
+   "label": "CHAPTER XXI",
+   "title": null,
+   "words": 6389,
+   "aloud_min": 43,
+   "silent_min": 26
+  },
+  {
+   "n": 22,
+   "label": "CHAPTER XXII",
+   "title": null,
+   "words": 2355,
+   "aloud_min": 16,
+   "silent_min": 9
+  },
+  {
+   "n": 23,
+   "label": "CHAPTER XXIII",
+   "title": null,
+   "words": 2905,
+   "aloud_min": 19,
+   "silent_min": 12
+  },
+  {
+   "n": 24,
+   "label": "CHAPTER XXIV",
+   "title": null,
+   "words": 3921,
+   "aloud_min": 26,
+   "silent_min": 16
+  },
+  {
+   "n": 25,
+   "label": "CHAPTER XXV",
+   "title": null,
+   "words": 1432,
+   "aloud_min": 10,
+   "silent_min": 6
+  },
+  {
+   "n": 26,
+   "label": "CHAPTER XXVI",
+   "title": null,
+   "words": 1496,
+   "aloud_min": 10,
+   "silent_min": 6
+  },
+  {
+   "n": 27,
+   "label": "CHAPTER XXVII",
+   "title": null,
+   "words": 4549,
+   "aloud_min": 30,
+   "silent_min": 18
+  },
+  {
+   "n": 28,
+   "label": "CHAPTER XXVIII",
+   "title": "On the fifth morning, or rather afternoon, a different step",
+   "words": 2650,
+   "aloud_min": 18,
+   "silent_min": 11
+  },
+  {
+   "n": 29,
+   "label": "CHAPTER XXIX",
+   "title": null,
+   "words": 2301,
+   "aloud_min": 15,
+   "silent_min": 9
+  },
+  {
+   "n": 30,
+   "label": "CHAPTER XXX",
+   "title": null,
+   "words": 2397,
+   "aloud_min": 16,
+   "silent_min": 10
+  },
+  {
+   "n": 31,
+   "label": "CHAPTER XXXI",
+   "title": null,
+   "words": 2103,
+   "aloud_min": 14,
+   "silent_min": 8
+  },
+  {
+   "n": 32,
+   "label": "CHAPTER XXXII",
+   "title": null,
+   "words": 4107,
+   "aloud_min": 27,
+   "silent_min": 16
+  },
+  {
+   "n": 33,
+   "label": "CHAPTER XXXIII",
+   "title": null,
+   "words": 3159,
+   "aloud_min": 21,
+   "silent_min": 13
+  },
+  {
+   "n": 34,
+   "label": "CHAPTER XXXIV",
+   "title": null,
+   "words": 4413,
+   "aloud_min": 29,
+   "silent_min": 18
+  }
+ ],
+ "first_line": "1801—i have just returned from a visit to my landlord—the solitary neighbour that I shall be troubled with.",
+ "arc": {
+  "points": [
+   -0.522,
+   -0.659,
+   -0.829,
+   -1.019,
+   -1.096,
+   -1.421,
+   -1.386,
+   -1.105,
+   -0.651,
+   -0.277,
+   0.154,
+   0.677,
+   1.168,
+   1.593,
+   2.128,
+   2.269,
+   2.249,
+   1.965,
+   1.697,
+   1.385,
+   1.126,
+   1.108,
+   1.141,
+   0.94,
+   0.914,
+   0.904,
+   1.019,
+   0.976,
+   0.857,
+   0.526,
+   -0.108,
+   -0.753,
+   -1.153,
+   -1.604,
+   -1.927,
+   -2.106,
+   -1.919,
+   -1.513,
+   -0.926,
+   -0.161,
+   0.503,
+   0.889,
+   1.282,
+   1.516,
+   1.565,
+   1.15,
+   0.603,
+   -0.027,
+   -0.476,
+   -0.944,
+   -1.306,
+   -1.528,
+   -1.523,
+   -1.397,
+   -0.92,
+   -0.373,
+   0.191,
+   0.335,
+   0.565,
+   0.988,
+   1.233,
+   1.146,
+   0.934,
+   0.608,
+   0.158,
+   -0.137,
+   -0.312,
+   -0.466,
+   -0.734,
+   -0.878,
+   -0.914,
+   -0.794,
+   -0.741,
+   -0.605,
+   -0.765,
+   -0.652,
+   -0.578,
+   -0.554,
+   -0.685,
+   -0.612,
+   -0.649,
+   -0.639,
+   -0.524,
+   -0.265,
+   -0.274,
+   -0.221,
+   -0.176,
+   0.05,
+   0.191,
+   0.317,
+   0.499,
+   0.399,
+   0.314,
+   0.372,
+   0.313,
+   0.357,
+   0.325,
+   0.209,
+   0.101,
+   -0.102
+  ],
+  "chapter_marks": [
+   0.0,
+   1.66,
+   4.55,
+   8.71,
+   11.03,
+   12.24,
+   14.48,
+   17.93,
+   20.85,
+   26.08,
+   31.51,
+   35.02,
+   39.27,
+   42.95,
+   45.84,
+   48.54,
+   50.06,
+   55.92,
+   59.0,
+   60.38,
+   62.24,
+   67.7,
+   69.72,
+   72.2,
+   75.55,
+   76.77,
+   78.05,
+   81.94,
+   84.21,
+   86.17,
+   88.22,
+   90.02,
+   93.53,
+   96.23
+  ],
+  "method": "VADER sentence sentiment, 100 equal slices, smoothed, z-scored"
+ },
+ "cast": {
+  "nodes": [
+   {
+    "id": "Heathcliff",
+    "mentions": 475,
+    "first_chapter": 1,
+    "by_chapter": [
+     8,
+     24,
+     20,
+     14,
+     6,
+     9,
+     19,
+     12,
+     27,
+     43,
+     25,
+     12,
+     12,
+     13,
+     17,
+     5,
+     29,
+     10,
+     2,
+     11,
+     23,
+     5,
+     9,
+     6,
+     6,
+     4,
+     18,
+     11,
+     8,
+     13,
+     11,
+     10,
+     16,
+     17
+    ]
+   },
+   {
+    "id": "Linton",
+    "mentions": 404,
+    "first_chapter": 3,
+    "by_chapter": [
+     0,
+     0,
+     5,
+     5,
+     0,
+     11,
+     9,
+     11,
+     16,
+     31,
+     25,
+     28,
+     6,
+     15,
+     11,
+     6,
+     10,
+     7,
+     14,
+     14,
+     39,
+     11,
+     19,
+     27,
+     6,
+     13,
+     35,
+     9,
+     10,
+     8,
+     1,
+     1,
+     0,
+     1
+    ]
+   },
+   {
+    "id": "Catherine",
+    "mentions": 379,
+    "first_chapter": 3,
+    "by_chapter": [
+     0,
+     0,
+     10,
+     4,
+     3,
+     10,
+     12,
+     18,
+     21,
+     23,
+     12,
+     11,
+     8,
+     14,
+     15,
+     6,
+     16,
+     8,
+     3,
+     1,
+     23,
+     7,
+     16,
+     15,
+     7,
+     10,
+     35,
+     13,
+     8,
+     9,
+     11,
+     12,
+     13,
+     5
+    ]
+   },
+   {
+    "id": "Hareton",
+    "mentions": 179,
+    "first_chapter": 1,
+    "by_chapter": [
+     1,
+     5,
+     1,
+     4,
+     0,
+     0,
+     0,
+     4,
+     16,
+     0,
+     4,
+     0,
+     7,
+     0,
+     0,
+     0,
+     9,
+     13,
+     1,
+     6,
+     16,
+     2,
+     4,
+     7,
+     0,
+     0,
+     4,
+     3,
+     3,
+     10,
+     8,
+     22,
+     19,
+     10
+    ]
+   },
+   {
+    "id": "Joseph",
+    "mentions": 140,
+    "first_chapter": 1,
+    "by_chapter": [
+     4,
+     8,
+     10,
+     1,
+     6,
+     4,
+     4,
+     4,
+     12,
+     3,
+     0,
+     2,
+     8,
+     0,
+     0,
+     0,
+     11,
+     4,
+     6,
+     7,
+     3,
+     1,
+     4,
+     4,
+     0,
+     0,
+     1,
+     0,
+     2,
+     7,
+     3,
+     6,
+     5,
+     10
+    ]
+   },
+   {
+    "id": "Earnshaw",
+    "mentions": 129,
+    "first_chapter": 1,
+    "by_chapter": [
+     1,
+     4,
+     4,
+     13,
+     6,
+     8,
+     8,
+     9,
+     4,
+     6,
+     0,
+     0,
+     6,
+     1,
+     1,
+     2,
+     18,
+     2,
+     0,
+     1,
+     3,
+     0,
+     0,
+     6,
+     0,
+     0,
+     0,
+     1,
+     1,
+     5,
+     3,
+     7,
+     7,
+     2
+    ]
+   },
+   {
+    "id": "Cathy",
+    "mentions": 124,
+    "first_chapter": 3,
+    "by_chapter": [
+     0,
+     0,
+     2,
+     10,
+     4,
+     7,
+     8,
+     6,
+     5,
+     3,
+     2,
+     0,
+     2,
+     0,
+     3,
+     0,
+     1,
+     10,
+     4,
+     2,
+     19,
+     8,
+     8,
+     1,
+     3,
+     7,
+     3,
+     0,
+     1,
+     1,
+     0,
+     2,
+     1,
+     1
+    ]
+   },
+   {
+    "id": "Edgar",
+    "mentions": 116,
+    "first_chapter": 6,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     6,
+     6,
+     9,
+     12,
+     14,
+     12,
+     8,
+     8,
+     7,
+     4,
+     2,
+     7,
+     2,
+     3,
+     2,
+     3,
+     1,
+     0,
+     1,
+     2,
+     1,
+     2,
+     3,
+     0,
+     0,
+     0,
+     0,
+     0,
+     1
+    ]
+   },
+   {
+    "id": "Ellen",
+    "mentions": 98,
+    "first_chapter": 7,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     1,
+     3,
+     4,
+     4,
+     2,
+     4,
+     3,
+     4,
+     0,
+     0,
+     5,
+     7,
+     5,
+     0,
+     15,
+     7,
+     3,
+     12,
+     2,
+     3,
+     4,
+     2,
+     2,
+     0,
+     1,
+     4,
+     1,
+     0
+    ]
+   },
+   {
+    "id": "Heights",
+    "mentions": 97,
+    "first_chapter": 1,
+    "by_chapter": [
+     2,
+     2,
+     1,
+     3,
+     0,
+     1,
+     2,
+     3,
+     3,
+     8,
+     2,
+     3,
+     4,
+     3,
+     3,
+     1,
+     6,
+     6,
+     2,
+     2,
+     5,
+     1,
+     2,
+     6,
+     2,
+     2,
+     3,
+     4,
+     4,
+     3,
+     1,
+     5,
+     1,
+     1
+    ]
+   },
+   {
+    "id": "Nelly",
+    "mentions": 89,
+    "first_chapter": 6,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     5,
+     2,
+     3,
+     14,
+     9,
+     8,
+     10,
+     0,
+     5,
+     3,
+     0,
+     1,
+     0,
+     0,
+     4,
+     4,
+     1,
+     0,
+     0,
+     0,
+     0,
+     3,
+     2,
+     1,
+     0,
+     0,
+     3,
+     6,
+     5
+    ]
+   },
+   {
+    "id": "Grange",
+    "mentions": 87,
+    "first_chapter": 1,
+    "by_chapter": [
+     2,
+     2,
+     1,
+     2,
+     0,
+     4,
+     2,
+     0,
+     1,
+     5,
+     2,
+     5,
+     4,
+     3,
+     1,
+     1,
+     7,
+     3,
+     0,
+     3,
+     5,
+     0,
+     2,
+     2,
+     3,
+     2,
+     4,
+     5,
+     2,
+     1,
+     3,
+     6,
+     1,
+     3
+    ]
+   },
+   {
+    "id": "Isabella",
+    "mentions": 62,
+    "first_chapter": 6,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     3,
+     6,
+     2,
+     0,
+     18,
+     7,
+     5,
+     2,
+     6,
+     0,
+     1,
+     4,
+     0,
+     3,
+     0,
+     2,
+     2,
+     1,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "id": "Wuthering",
+    "mentions": 61,
+    "first_chapter": 1,
+    "by_chapter": [
+     3,
+     2,
+     1,
+     3,
+     0,
+     0,
+     2,
+     2,
+     2,
+     6,
+     0,
+     2,
+     2,
+     2,
+     2,
+     1,
+     5,
+     3,
+     2,
+     1,
+     3,
+     1,
+     1,
+     5,
+     0,
+     0,
+     2,
+     2,
+     1,
+     1,
+     0,
+     3,
+     1,
+     0
+    ]
+   }
+  ],
+  "edges": [
+   {
+    "a": "Catherine",
+    "b": "Heathcliff",
+    "w": 120
+   },
+   {
+    "a": "Heathcliff",
+    "b": "Linton",
+    "w": 108
+   },
+   {
+    "a": "Catherine",
+    "b": "Linton",
+    "w": 106
+   },
+   {
+    "a": "Heights",
+    "b": "Wuthering",
+    "w": 59
+   },
+   {
+    "a": "Edgar",
+    "b": "Linton",
+    "w": 53
+   },
+   {
+    "a": "Catherine",
+    "b": "Edgar",
+    "w": 44
+   },
+   {
+    "a": "Hareton",
+    "b": "Heathcliff",
+    "w": 39
+   },
+   {
+    "a": "Edgar",
+    "b": "Heathcliff",
+    "w": 38
+   },
+   {
+    "a": "Catherine",
+    "b": "Hareton",
+    "w": 38
+   },
+   {
+    "a": "Heathcliff",
+    "b": "Joseph",
+    "w": 37
+   },
+   {
+    "a": "Earnshaw",
+    "b": "Heathcliff",
+    "w": 37
+   },
+   {
+    "a": "Heights",
+    "b": "Linton",
+    "w": 37
+   },
+   {
+    "a": "Heathcliff",
+    "b": "Heights",
+    "w": 36
+   },
+   {
+    "a": "Cathy",
+    "b": "Heathcliff",
+    "w": 34
+   },
+   {
+    "a": "Catherine",
+    "b": "Heights",
+    "w": 34
+   },
+   {
+    "a": "Hareton",
+    "b": "Joseph",
+    "w": 32
+   },
+   {
+    "a": "Cathy",
+    "b": "Linton",
+    "w": 32
+   },
+   {
+    "a": "Earnshaw",
+    "b": "Hareton",
+    "w": 30
+   },
+   {
+    "a": "Grange",
+    "b": "Heathcliff",
+    "w": 30
+   },
+   {
+    "a": "Catherine",
+    "b": "Earnshaw",
+    "w": 30
+   },
+   {
+    "a": "Isabella",
+    "b": "Linton",
+    "w": 30
+   },
+   {
+    "a": "Catherine",
+    "b": "Grange",
+    "w": 29
+   },
+   {
+    "a": "Earnshaw",
+    "b": "Joseph",
+    "w": 28
+   },
+   {
+    "a": "Grange",
+    "b": "Linton",
+    "w": 27
+   },
+   {
+    "a": "Hareton",
+    "b": "Linton",
+    "w": 27
+   },
+   {
+    "a": "Heathcliff",
+    "b": "Isabella",
+    "w": 26
+   },
+   {
+    "a": "Heathcliff",
+    "b": "Nelly",
+    "w": 25
+   },
+   {
+    "a": "Heathcliff",
+    "b": "Wuthering",
+    "w": 24
+   },
+   {
+    "a": "Linton",
+    "b": "Wuthering",
+    "w": 24
+   },
+   {
+    "a": "Earnshaw",
+    "b": "Linton",
+    "w": 23
+   },
+   {
+    "a": "Catherine",
+    "b": "Isabella",
+    "w": 23
+   },
+   {
+    "a": "Joseph",
+    "b": "Linton",
+    "w": 23
+   },
+   {
+    "a": "Catherine",
+    "b": "Joseph",
+    "w": 22
+   },
+   {
+    "a": "Linton",
+    "b": "Nelly",
+    "w": 22
+   },
+   {
+    "a": "Ellen",
+    "b": "Linton",
+    "w": 21
+   },
+   {
+    "a": "Catherine",
+    "b": "Wuthering",
+    "w": 21
+   },
+   {
+    "a": "Catherine",
+    "b": "Cathy",
+    "w": 20
+   },
+   {
+    "a": "Grange",
+    "b": "Heights",
+    "w": 20
+   },
+   {
+    "a": "Catherine",
+    "b": "Nelly",
+    "w": 19
+   },
+   {
+    "a": "Earnshaw",
+    "b": "Heights",
+    "w": 17
+   },
+   {
+    "a": "Cathy",
+    "b": "Earnshaw",
+    "w": 17
+   },
+   {
+    "a": "Edgar",
+    "b": "Isabella",
+    "w": 17
+   },
+   {
+    "a": "Catherine",
+    "b": "Ellen",
+    "w": 17
+   },
+   {
+    "a": "Hareton",
+    "b": "Heights",
+    "w": 15
+   },
+   {
+    "a": "Edgar",
+    "b": "Nelly",
+    "w": 15
+   },
+   {
+    "a": "Ellen",
+    "b": "Heathcliff",
+    "w": 15
+   },
+   {
+    "a": "Heights",
+    "b": "Joseph",
+    "w": 14
+   },
+   {
+    "a": "Cathy",
+    "b": "Edgar",
+    "w": 13
+   },
+   {
+    "a": "Cathy",
+    "b": "Joseph",
+    "w": 12
+   },
+   {
+    "a": "Edgar",
+    "b": "Grange",
+    "w": 12
+   },
+   {
+    "a": "Isabella",
+    "b": "Nelly",
+    "w": 12
+   },
+   {
+    "a": "Cathy",
+    "b": "Hareton",
+    "w": 11
+   },
+   {
+    "a": "Hareton",
+    "b": "Wuthering",
+    "w": 11
+   },
+   {
+    "a": "Edgar",
+    "b": "Heights",
+    "w": 11
+   },
+   {
+    "a": "Grange",
+    "b": "Nelly",
+    "w": 11
+   },
+   {
+    "a": "Grange",
+    "b": "Wuthering",
+    "w": 10
+   },
+   {
+    "a": "Earnshaw",
+    "b": "Wuthering",
+    "w": 10
+   },
+   {
+    "a": "Earnshaw",
+    "b": "Grange",
+    "w": 10
+   },
+   {
+    "a": "Grange",
+    "b": "Hareton",
+    "w": 10
+   },
+   {
+    "a": "Cathy",
+    "b": "Heights",
+    "w": 9
+   },
+   {
+    "a": "Grange",
+    "b": "Joseph",
+    "w": 9
+   },
+   {
+    "a": "Cathy",
+    "b": "Isabella",
+    "w": 9
+   },
+   {
+    "a": "Hareton",
+    "b": "Nelly",
+    "w": 9
+   },
+   {
+    "a": "Joseph",
+    "b": "Wuthering",
+    "w": 7
+   },
+   {
+    "a": "Joseph",
+    "b": "Nelly",
+    "w": 7
+   },
+   {
+    "a": "Ellen",
+    "b": "Isabella",
+    "w": 7
+   },
+   {
+    "a": "Edgar",
+    "b": "Wuthering",
+    "w": 7
+   },
+   {
+    "a": "Edgar",
+    "b": "Ellen",
+    "w": 7
+   },
+   {
+    "a": "Ellen",
+    "b": "Heights",
+    "w": 7
+   },
+   {
+    "a": "Ellen",
+    "b": "Wuthering",
+    "w": 7
+   },
+   {
+    "a": "Cathy",
+    "b": "Grange",
+    "w": 6
+   },
+   {
+    "a": "Earnshaw",
+    "b": "Edgar",
+    "w": 6
+   },
+   {
+    "a": "Earnshaw",
+    "b": "Nelly",
+    "w": 6
+   },
+   {
+    "a": "Cathy",
+    "b": "Ellen",
+    "w": 6
+   },
+   {
+    "a": "Cathy",
+    "b": "Nelly",
+    "w": 5
+   },
+   {
+    "a": "Grange",
+    "b": "Isabella",
+    "w": 5
+   },
+   {
+    "a": "Ellen",
+    "b": "Hareton",
+    "w": 5
+   },
+   {
+    "a": "Heights",
+    "b": "Nelly",
+    "w": 4
+   },
+   {
+    "a": "Earnshaw",
+    "b": "Isabella",
+    "w": 4
+   },
+   {
+    "a": "Earnshaw",
+    "b": "Ellen",
+    "w": 4
+   },
+   {
+    "a": "Cathy",
+    "b": "Wuthering",
+    "w": 3
+   },
+   {
+    "a": "Edgar",
+    "b": "Joseph",
+    "w": 3
+   },
+   {
+    "a": "Heights",
+    "b": "Isabella",
+    "w": 3
+   },
+   {
+    "a": "Ellen",
+    "b": "Grange",
+    "w": 3
+   },
+   {
+    "a": "Isabella",
+    "b": "Joseph",
+    "w": 2
+   },
+   {
+    "a": "Edgar",
+    "b": "Hareton",
+    "w": 2
+   },
+   {
+    "a": "Nelly",
+    "b": "Wuthering",
+    "w": 2
+   },
+   {
+    "a": "Ellen",
+    "b": "Nelly",
+    "w": 2
+   },
+   {
+    "a": "Isabella",
+    "b": "Wuthering",
+    "w": 2
+   }
+  ],
+  "method": "Name mentions; two characters are linked when named in the same paragraph (2+ times). Names found automatically: the most-named capitalised words, which can include places."
+ }
+}

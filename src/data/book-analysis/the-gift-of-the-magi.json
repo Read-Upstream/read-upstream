@@ -1,0 +1,213 @@
+{
+ "slug": "the-gift-of-the-magi",
+ "source": {
+  "name": "Project Gutenberg",
+  "id": 7256,
+  "title": "The Gift of the Magi",
+  "url": "https://www.gutenberg.org/ebooks/7256"
+ },
+ "method": "full-text",
+ "auto": true,
+ "role": "page",
+ "label": null,
+ "words": 2079,
+ "sentences": 155,
+ "hours_silent": 0.1,
+ "hours_aloud": 0.2,
+ "difficulty": {
+  "fk_grade": 5.2,
+  "words_per_sentence": 13.4,
+  "median_sentence": 11,
+  "long_sentence_share": 0.0,
+  "syllables_per_word": 1.32
+ },
+ "sentence_hist": [
+  0.1548,
+  0.2903,
+  0.2194,
+  0.129,
+  0.1032,
+  0.0645,
+  0.0387,
+  0.0,
+  0.0
+ ],
+ "dialogue_share": 0.185,
+ "generated": "2026-12-10",
+ "vocabulary": {
+  "unique_words": 756,
+  "ttr_1000": 0.443,
+  "rare_share": 0.0366,
+  "distinctive": [
+   {
+    "w": "hair",
+    "n": 14
+   },
+   {
+    "w": "look",
+    "n": 8
+   },
+   {
+    "w": "like",
+    "n": 8
+   }
+  ],
+  "words_to_know": [
+   {
+    "w": "combs",
+    "n": 5
+   },
+   {
+    "w": "wisest",
+    "n": 3
+   }
+  ]
+ },
+ "chapters": [
+  {
+   "n": 1,
+   "label": "Whole book",
+   "title": null,
+   "words": 2079,
+   "aloud_min": 14,
+   "silent_min": 8
+  }
+ ],
+ "first_line": "One dollar and eighty-seven cents.",
+ "arc": {
+  "points": [
+   -0.949,
+   -1.004,
+   -1.044,
+   -1.117,
+   -1.106,
+   -1.107,
+   -1.103,
+   -1.098,
+   -1.192,
+   -1.164,
+   -1.044,
+   -0.925,
+   -0.748,
+   -0.707,
+   -0.684,
+   -0.622,
+   -0.526,
+   -0.382,
+   -0.263,
+   -0.299,
+   -0.317,
+   -0.275,
+   -0.168,
+   -0.09,
+   -0.028,
+   0.043,
+   0.109,
+   0.091,
+   0.15,
+   0.199,
+   0.087,
+   -0.001,
+   -0.082,
+   -0.117,
+   -0.25,
+   -0.359,
+   -0.447,
+   -0.489,
+   -0.552,
+   -0.445,
+   -0.332,
+   -0.07,
+   0.101,
+   0.256,
+   0.381,
+   0.574,
+   0.725,
+   0.88,
+   0.93,
+   0.902,
+   0.6,
+   0.311,
+   0.083,
+   -0.087,
+   -0.311,
+   -0.626,
+   -0.955,
+   -1.318,
+   -1.536,
+   -1.559,
+   -1.528,
+   -1.424,
+   -1.412,
+   -1.336,
+   -1.133,
+   -0.882,
+   -0.595,
+   -0.499,
+   -0.421,
+   -0.391,
+   -0.422,
+   -0.407,
+   -0.444,
+   -0.519,
+   -0.56,
+   -0.509,
+   -0.296,
+   -0.11,
+   0.172,
+   0.479,
+   0.846,
+   1.146,
+   1.448,
+   1.69,
+   1.795,
+   1.784,
+   1.846,
+   1.799,
+   1.701,
+   1.526,
+   1.502,
+   1.504,
+   1.494,
+   1.562,
+   1.745,
+   1.806,
+   1.859,
+   1.958,
+   2.116,
+   2.182
+  ],
+  "chapter_marks": [
+   0.0
+  ],
+  "method": "VADER sentence sentiment, 100 equal slices, smoothed, z-scored"
+ },
+ "cast": {
+  "nodes": [
+   {
+    "id": "Jim",
+    "mentions": 26,
+    "first_chapter": 1,
+    "by_chapter": [
+     26
+    ]
+   },
+   {
+    "id": "Della",
+    "mentions": 20,
+    "first_chapter": 1,
+    "by_chapter": [
+     20
+    ]
+   }
+  ],
+  "edges": [
+   {
+    "a": "Della",
+    "b": "Jim",
+    "w": 7
+   }
+  ],
+  "method": "Name mentions; two characters are linked when named in the same paragraph (2+ times). Names found automatically: the most-named capitalised words, which can include places."
+ }
+}

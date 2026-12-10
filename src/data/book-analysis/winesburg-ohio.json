@@ -1,0 +1,760 @@
+{
+ "slug": "winesburg-ohio",
+ "source": {
+  "name": "Project Gutenberg",
+  "id": 416,
+  "title": "Winesburg, Ohio: A Group of Tales of Ohio Small Town Life",
+  "url": "https://www.gutenberg.org/ebooks/416"
+ },
+ "method": "full-text",
+ "auto": true,
+ "role": "page",
+ "label": null,
+ "words": 74314,
+ "sentences": 4337,
+ "hours_silent": 5.0,
+ "hours_aloud": 8.3,
+ "difficulty": {
+  "fk_grade": 6.6,
+  "words_per_sentence": 17.1,
+  "median_sentence": 15,
+  "long_sentence_share": 0.043,
+  "syllables_per_word": 1.31
+ },
+ "sentence_hist": [
+  0.1021,
+  0.2163,
+  0.1974,
+  0.1775,
+  0.1217,
+  0.0742,
+  0.074,
+  0.0261,
+  0.0106
+ ],
+ "dialogue_share": 0.195,
+ "generated": "2026-12-10",
+ "vocabulary": {
+  "unique_words": 5796,
+  "ttr_1000": 0.399,
+  "rare_share": 0.0233,
+  "distinctive": [
+   {
+    "w": "printshop",
+    "n": 10
+   },
+   {
+    "w": "grotesques",
+    "n": 16
+   },
+   {
+    "w": "trembled",
+    "n": 16
+   },
+   {
+    "w": "muttered",
+    "n": 24
+   },
+   {
+    "w": "alleyway",
+    "n": 19
+   },
+   {
+    "w": "earnestness",
+    "n": 8
+   },
+   {
+    "w": "overcoat",
+    "n": 9
+   },
+   {
+    "w": "stairway",
+    "n": 18
+   },
+   {
+    "w": "lighted",
+    "n": 18
+   },
+   {
+    "w": "crept",
+    "n": 17
+   },
+   {
+    "w": "hurried",
+    "n": 16
+   },
+   {
+    "w": "earnestly",
+    "n": 8
+   },
+   {
+    "w": "sprang",
+    "n": 14
+   },
+   {
+    "w": "whispered",
+    "n": 27
+   },
+   {
+    "w": "tremble",
+    "n": 9
+   },
+   {
+    "w": "trembling",
+    "n": 14
+   },
+   {
+    "w": "awoke",
+    "n": 10
+   },
+   {
+    "w": "arose",
+    "n": 36
+   },
+   {
+    "w": "nervously",
+    "n": 12
+   },
+   {
+    "w": "grotesque",
+    "n": 11
+   },
+   {
+    "w": "saloon",
+    "n": 15
+   },
+   {
+    "w": "buggy",
+    "n": 11
+   },
+   {
+    "w": "leaned",
+    "n": 13
+   },
+   {
+    "w": "rained",
+    "n": 10
+   }
+  ],
+  "words_to_know": [
+   {
+    "w": "muttered",
+    "n": 24
+   },
+   {
+    "w": "alleyway",
+    "n": 19
+   },
+   {
+    "w": "stairway",
+    "n": 18
+   },
+   {
+    "w": "lighted",
+    "n": 18
+   },
+   {
+    "w": "crept",
+    "n": 17
+   },
+   {
+    "w": "trembled",
+    "n": 16
+   },
+   {
+    "w": "hurried",
+    "n": 16
+   },
+   {
+    "w": "trembling",
+    "n": 14
+   },
+   {
+    "w": "sprang",
+    "n": 14
+   },
+   {
+    "w": "nervously",
+    "n": 12
+   },
+   {
+    "w": "grotesque",
+    "n": 11
+   },
+   {
+    "w": "awoke",
+    "n": 10
+   },
+   {
+    "w": "tremble",
+    "n": 9
+   },
+   {
+    "w": "overcoat",
+    "n": 9
+   },
+   {
+    "w": "earnestness",
+    "n": 8
+   },
+   {
+    "w": "earnestly",
+    "n": 8
+   },
+   {
+    "w": "afternoons",
+    "n": 8
+   },
+   {
+    "w": "witted",
+    "n": 7
+   },
+   {
+    "w": "puzzled",
+    "n": 7
+   },
+   {
+    "w": "perplexed",
+    "n": 7
+   },
+   {
+    "w": "manhood",
+    "n": 7
+   },
+   {
+    "w": "ironed",
+    "n": 7
+   },
+   {
+    "w": "girlhood",
+    "n": 7
+   },
+   {
+    "w": "boyish",
+    "n": 7
+   },
+   {
+    "w": "bitterly",
+    "n": 7
+   },
+   {
+    "w": "awkwardly",
+    "n": 7
+   },
+   {
+    "w": "womanhood",
+    "n": 6
+   },
+   {
+    "w": "scolded",
+    "n": 6
+   },
+   {
+    "w": "pickers",
+    "n": 6
+   },
+   {
+    "w": "knelt",
+    "n": 6
+   }
+  ]
+ },
+ "chapters": [
+  {
+   "n": 1,
+   "label": "Whole book",
+   "title": null,
+   "words": 74314,
+   "aloud_min": 495,
+   "silent_min": 297
+  }
+ ],
+ "first_line": "The TALES AND THE PERSONS THE BOOK OF THE GROTESQUE HANDS, concerning Wing Biddlebaum PAPER PILLS, concerning Doctor Reefy MOTHER, concerning Elizabeth Willard THE PHILOSOPHER, concerning Doctor Parcival NOBODY KNOWS, concerning Louise Trunnion GODLINESS (Parts I), concerning Jesse Bentley GODLINESS (Parts II), concerning Jesse Bentley SURRENDER (Part III), concerning Louise Bentley TERROR (Part IV), concerning David Hardy A MAN OF IDEAS, concerning Joe Welling ADVENTURE, concerning Alice Hindman RESPECTABILITY, concerning…",
+ "arc": {
+  "points": [
+   1.107,
+   1.055,
+   0.895,
+   0.798,
+   0.697,
+   0.678,
+   0.316,
+   0.07,
+   -0.226,
+   -0.4,
+   -0.734,
+   -1.019,
+   -1.247,
+   -1.517,
+   -1.731,
+   -1.735,
+   -1.819,
+   -1.877,
+   -1.94,
+   -1.72,
+   -1.46,
+   -1.195,
+   -0.798,
+   -0.436,
+   -0.247,
+   0.05,
+   0.497,
+   0.948,
+   1.201,
+   1.471,
+   1.531,
+   1.604,
+   1.635,
+   1.775,
+   1.82,
+   1.726,
+   1.617,
+   1.521,
+   1.381,
+   1.271,
+   1.091,
+   0.861,
+   0.628,
+   0.371,
+   0.083,
+   -0.171,
+   -0.281,
+   -0.309,
+   -0.129,
+   0.083,
+   0.38,
+   0.606,
+   0.772,
+   0.961,
+   1.089,
+   1.032,
+   0.978,
+   0.819,
+   0.61,
+   0.408,
+   0.318,
+   0.376,
+   0.388,
+   0.413,
+   0.506,
+   0.558,
+   0.568,
+   0.553,
+   0.476,
+   0.251,
+   -0.002,
+   -0.171,
+   -0.337,
+   -0.543,
+   -0.865,
+   -1.119,
+   -1.326,
+   -1.486,
+   -1.48,
+   -1.533,
+   -1.614,
+   -1.546,
+   -1.39,
+   -1.094,
+   -0.914,
+   -0.785,
+   -0.697,
+   -0.689,
+   -0.601,
+   -0.451,
+   -0.516,
+   -0.558,
+   -0.658,
+   -0.561,
+   -0.33,
+   0.016,
+   0.152,
+   0.276,
+   0.36,
+   0.609
+  ],
+  "chapter_marks": [
+   0.0
+  ],
+  "method": "VADER sentence sentiment, 100 equal slices, smoothed, z-scored"
+ },
+ "cast": {
+  "nodes": [
+   {
+    "id": "Willard",
+    "mentions": 213,
+    "first_chapter": 1,
+    "by_chapter": [
+     213
+    ]
+   },
+   {
+    "id": "Winesburg",
+    "mentions": 209,
+    "first_chapter": 1,
+    "by_chapter": [
+     209
+    ]
+   },
+   {
+    "id": "George",
+    "mentions": 204,
+    "first_chapter": 1,
+    "by_chapter": [
+     204
+    ]
+   },
+   {
+    "id": "Tom",
+    "mentions": 105,
+    "first_chapter": 1,
+    "by_chapter": [
+     105
+    ]
+   },
+   {
+    "id": "Jesse",
+    "mentions": 72,
+    "first_chapter": 1,
+    "by_chapter": [
+     72
+    ]
+   },
+   {
+    "id": "Seth",
+    "mentions": 55,
+    "first_chapter": 1,
+    "by_chapter": [
+     55
+    ]
+   },
+   {
+    "id": "Louise",
+    "mentions": 52,
+    "first_chapter": 1,
+    "by_chapter": [
+     52
+    ]
+   },
+   {
+    "id": "Bentley",
+    "mentions": 51,
+    "first_chapter": 1,
+    "by_chapter": [
+     51
+    ]
+   },
+   {
+    "id": "Helen",
+    "mentions": 51,
+    "first_chapter": 1,
+    "by_chapter": [
+     51
+    ]
+   },
+   {
+    "id": "David",
+    "mentions": 49,
+    "first_chapter": 1,
+    "by_chapter": [
+     49
+    ]
+   },
+   {
+    "id": "Anderson",
+    "mentions": 47,
+    "first_chapter": 1,
+    "by_chapter": [
+     47
+    ]
+   },
+   {
+    "id": "Ohio",
+    "mentions": 47,
+    "first_chapter": 1,
+    "by_chapter": [
+     47
+    ]
+   },
+   {
+    "id": "Hardy",
+    "mentions": 46,
+    "first_chapter": 1,
+    "by_chapter": [
+     46
+    ]
+   },
+   {
+    "id": "Enoch",
+    "mentions": 41,
+    "first_chapter": 1,
+    "by_chapter": [
+     41
+    ]
+   }
+  ],
+  "edges": [
+   {
+    "a": "George",
+    "b": "Willard",
+    "w": 133
+   },
+   {
+    "a": "Willard",
+    "b": "Winesburg",
+    "w": 42
+   },
+   {
+    "a": "George",
+    "b": "Winesburg",
+    "w": 38
+   },
+   {
+    "a": "Tom",
+    "b": "Willard",
+    "w": 29
+   },
+   {
+    "a": "Bentley",
+    "b": "Jesse",
+    "w": 29
+   },
+   {
+    "a": "Ohio",
+    "b": "Winesburg",
+    "w": 24
+   },
+   {
+    "a": "Tom",
+    "b": "Winesburg",
+    "w": 24
+   },
+   {
+    "a": "Hardy",
+    "b": "Louise",
+    "w": 23
+   },
+   {
+    "a": "David",
+    "b": "Jesse",
+    "w": 20
+   },
+   {
+    "a": "George",
+    "b": "Helen",
+    "w": 19
+   },
+   {
+    "a": "George",
+    "b": "Tom",
+    "w": 17
+   },
+   {
+    "a": "Bentley",
+    "b": "David",
+    "w": 16
+   },
+   {
+    "a": "Helen",
+    "b": "Seth",
+    "w": 15
+   },
+   {
+    "a": "Hardy",
+    "b": "Winesburg",
+    "w": 15
+   },
+   {
+    "a": "Seth",
+    "b": "Willard",
+    "w": 14
+   },
+   {
+    "a": "George",
+    "b": "Seth",
+    "w": 14
+   },
+   {
+    "a": "Helen",
+    "b": "Willard",
+    "w": 13
+   },
+   {
+    "a": "Anderson",
+    "b": "Winesburg",
+    "w": 13
+   },
+   {
+    "a": "Anderson",
+    "b": "Ohio",
+    "w": 12
+   },
+   {
+    "a": "Bentley",
+    "b": "Winesburg",
+    "w": 12
+   },
+   {
+    "a": "Enoch",
+    "b": "Winesburg",
+    "w": 12
+   },
+   {
+    "a": "Enoch",
+    "b": "Willard",
+    "w": 10
+   },
+   {
+    "a": "Enoch",
+    "b": "George",
+    "w": 10
+   },
+   {
+    "a": "Louise",
+    "b": "Winesburg",
+    "w": 10
+   },
+   {
+    "a": "Bentley",
+    "b": "Hardy",
+    "w": 9
+   },
+   {
+    "a": "Bentley",
+    "b": "Louise",
+    "w": 9
+   },
+   {
+    "a": "David",
+    "b": "Hardy",
+    "w": 9
+   },
+   {
+    "a": "Helen",
+    "b": "Tom",
+    "w": 8
+   },
+   {
+    "a": "David",
+    "b": "Winesburg",
+    "w": 8
+   },
+   {
+    "a": "Jesse",
+    "b": "Ohio",
+    "w": 6
+   },
+   {
+    "a": "Jesse",
+    "b": "Winesburg",
+    "w": 6
+   },
+   {
+    "a": "Seth",
+    "b": "Winesburg",
+    "w": 6
+   },
+   {
+    "a": "David",
+    "b": "Louise",
+    "w": 5
+   },
+   {
+    "a": "Bentley",
+    "b": "Ohio",
+    "w": 5
+   },
+   {
+    "a": "George",
+    "b": "Louise",
+    "w": 4
+   },
+   {
+    "a": "Jesse",
+    "b": "Tom",
+    "w": 4
+   },
+   {
+    "a": "Bentley",
+    "b": "Tom",
+    "w": 4
+   },
+   {
+    "a": "Seth",
+    "b": "Tom",
+    "w": 4
+   },
+   {
+    "a": "Hardy",
+    "b": "Jesse",
+    "w": 4
+   },
+   {
+    "a": "Jesse",
+    "b": "Louise",
+    "w": 4
+   },
+   {
+    "a": "Bentley",
+    "b": "Enoch",
+    "w": 4
+   },
+   {
+    "a": "Helen",
+    "b": "Winesburg",
+    "w": 4
+   },
+   {
+    "a": "Louise",
+    "b": "Willard",
+    "w": 3
+   },
+   {
+    "a": "Enoch",
+    "b": "Tom",
+    "w": 3
+   },
+   {
+    "a": "Enoch",
+    "b": "Jesse",
+    "w": 3
+   },
+   {
+    "a": "David",
+    "b": "Ohio",
+    "w": 3
+   },
+   {
+    "a": "Ohio",
+    "b": "Willard",
+    "w": 3
+   },
+   {
+    "a": "George",
+    "b": "Ohio",
+    "w": 3
+   },
+   {
+    "a": "Enoch",
+    "b": "Louise",
+    "w": 2
+   },
+   {
+    "a": "Hardy",
+    "b": "Ohio",
+    "w": 2
+   },
+   {
+    "a": "Ohio",
+    "b": "Seth",
+    "w": 2
+   },
+   {
+    "a": "Enoch",
+    "b": "Ohio",
+    "w": 2
+   }
+  ],
+  "method": "Name mentions; two characters are linked when named in the same paragraph (2+ times). Names found automatically: the most-named capitalised words, which can include places."
+ }
+}

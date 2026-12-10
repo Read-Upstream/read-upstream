@@ -1,0 +1,641 @@
+{
+ "slug": "black-beauty",
+ "source": {
+  "name": "Project Gutenberg",
+  "id": 271,
+  "title": "Black Beauty",
+  "url": "https://www.gutenberg.org/ebooks/271"
+ },
+ "method": "full-text",
+ "auto": true,
+ "role": "page",
+ "label": null,
+ "words": 60015,
+ "sentences": 2333,
+ "hours_silent": 4.0,
+ "hours_aloud": 6.7,
+ "difficulty": {
+  "fk_grade": 8.7,
+  "words_per_sentence": 25.7,
+  "median_sentence": 21,
+  "long_sentence_share": 0.184,
+  "syllables_per_word": 1.21
+ },
+ "sentence_hist": [
+  0.0583,
+  0.1226,
+  0.1483,
+  0.1565,
+  0.123,
+  0.1003,
+  0.1179,
+  0.0767,
+  0.0964
+ ],
+ "dialogue_share": 0.45,
+ "generated": "2026-12-10",
+ "vocabulary": {
+  "unique_words": 3988,
+  "ttr_1000": 0.375,
+  "rare_share": 0.0169,
+  "distinctive": [
+   {
+    "w": "hostler",
+    "n": 18
+   },
+   {
+    "w": "farrier",
+    "n": 9
+   },
+   {
+    "w": "blinkers",
+    "n": 10
+   },
+   {
+    "w": "coachman",
+    "n": 12
+   },
+   {
+    "w": "bridle",
+    "n": 18
+   },
+   {
+    "w": "rein",
+    "n": 63
+   },
+   {
+    "w": "gallop",
+    "n": 25
+   },
+   {
+    "w": "patted",
+    "n": 11
+   },
+   {
+    "w": "patting",
+    "n": 14
+   },
+   {
+    "w": "trotted",
+    "n": 8
+   },
+   {
+    "w": "halter",
+    "n": 9
+   },
+   {
+    "w": "grooms",
+    "n": 8
+   },
+   {
+    "w": "stroked",
+    "n": 8
+   },
+   {
+    "w": "oats",
+    "n": 26
+   },
+   {
+    "w": "cabs",
+    "n": 16
+   },
+   {
+    "w": "shillings",
+    "n": 14
+   },
+   {
+    "w": "paces",
+    "n": 14
+   },
+   {
+    "w": "trot",
+    "n": 15
+   },
+   {
+    "w": "stables",
+    "n": 23
+   },
+   {
+    "w": "reins",
+    "n": 17
+   },
+   {
+    "w": "horses",
+    "n": 188
+   },
+   {
+    "w": "bran",
+    "n": 12
+   },
+   {
+    "w": "groom",
+    "n": 25
+   },
+   {
+    "w": "carriage",
+    "n": 41
+   }
+  ],
+  "words_to_know": [
+   {
+    "w": "gallop",
+    "n": 25
+   },
+   {
+    "w": "bridle",
+    "n": 18
+   },
+   {
+    "w": "shillings",
+    "n": 14
+   },
+   {
+    "w": "patting",
+    "n": 14
+   },
+   {
+    "w": "paces",
+    "n": 14
+   },
+   {
+    "w": "coachman",
+    "n": 12
+   },
+   {
+    "w": "patted",
+    "n": 11
+   },
+   {
+    "w": "blinkers",
+    "n": 10
+   },
+   {
+    "w": "halter",
+    "n": 9
+   },
+   {
+    "w": "farrier",
+    "n": 9
+   },
+   {
+    "w": "trotted",
+    "n": 8
+   },
+   {
+    "w": "stroked",
+    "n": 8
+   },
+   {
+    "w": "grooms",
+    "n": 8
+   },
+   {
+    "w": "galloping",
+    "n": 7
+   },
+   {
+    "w": "chaise",
+    "n": 7
+   },
+   {
+    "w": "trotting",
+    "n": 6
+   },
+   {
+    "w": "paddock",
+    "n": 6
+   },
+   {
+    "w": "dashing",
+    "n": 6
+   },
+   {
+    "w": "sixpence",
+    "n": 5
+   },
+   {
+    "w": "flogging",
+    "n": 5
+   },
+   {
+    "w": "cruelly",
+    "n": 5
+   },
+   {
+    "w": "cheery",
+    "n": 5
+   },
+   {
+    "w": "whistled",
+    "n": 4
+   },
+   {
+    "w": "trembled",
+    "n": 4
+   },
+   {
+    "w": "tolling",
+    "n": 4
+   },
+   {
+    "w": "timid",
+    "n": 4
+   },
+   {
+    "w": "thrashing",
+    "n": 4
+   },
+   {
+    "w": "stroking",
+    "n": 4
+   },
+   {
+    "w": "shilling",
+    "n": 4
+   },
+   {
+    "w": "puffing",
+    "n": 4
+   }
+  ]
+ },
+ "chapters": [
+  {
+   "n": 1,
+   "label": "Part I",
+   "title": null,
+   "words": 23658,
+   "aloud_min": 158,
+   "silent_min": 95
+  },
+  {
+   "n": 2,
+   "label": "Part II",
+   "title": null,
+   "words": 12821,
+   "aloud_min": 85,
+   "silent_min": 51
+  },
+  {
+   "n": 3,
+   "label": "Part III",
+   "title": null,
+   "words": 18540,
+   "aloud_min": 124,
+   "silent_min": 74
+  },
+  {
+   "n": 4,
+   "label": "Part IV",
+   "title": null,
+   "words": 4996,
+   "aloud_min": 33,
+   "silent_min": 20
+  }
+ ],
+ "first_line": "The first place that I can well remember was a large pleasant meadow with a pond of clear water in it.",
+ "arc": {
+  "points": [
+   -0.079,
+   0.136,
+   0.384,
+   0.569,
+   0.705,
+   1.047,
+   1.18,
+   1.287,
+   1.371,
+   1.301,
+   1.039,
+   0.629,
+   0.304,
+   0.037,
+   -0.145,
+   -0.324,
+   -0.545,
+   -0.853,
+   -0.998,
+   -0.923,
+   -0.81,
+   -0.81,
+   -0.911,
+   -0.966,
+   -0.884,
+   -0.678,
+   -0.432,
+   -0.297,
+   -0.259,
+   -0.117,
+   0.086,
+   0.354,
+   0.455,
+   0.379,
+   0.177,
+   -0.002,
+   -0.155,
+   -0.222,
+   -0.346,
+   -0.437,
+   -0.617,
+   -0.772,
+   -0.864,
+   -0.848,
+   -0.903,
+   -0.965,
+   -1.068,
+   -1.247,
+   -1.576,
+   -1.727,
+   -1.757,
+   -1.733,
+   -1.815,
+   -1.789,
+   -1.638,
+   -1.455,
+   -1.062,
+   -0.537,
+   -0.149,
+   0.079,
+   0.296,
+   0.709,
+   1.122,
+   1.421,
+   1.655,
+   1.706,
+   1.7,
+   1.734,
+   1.965,
+   2.18,
+   2.134,
+   1.921,
+   1.583,
+   1.22,
+   0.899,
+   0.575,
+   0.231,
+   -0.221,
+   -0.748,
+   -1.111,
+   -1.24,
+   -1.179,
+   -0.957,
+   -0.742,
+   -0.519,
+   -0.376,
+   -0.302,
+   -0.098,
+   0.056,
+   0.138,
+   0.236,
+   0.256,
+   0.233,
+   0.213,
+   0.428,
+   0.756,
+   0.871,
+   1.023,
+   1.174,
+   1.257
+  ],
+  "chapter_marks": [
+   0.0,
+   39.42,
+   60.78,
+   91.68
+  ],
+  "method": "VADER sentence sentiment, 100 equal slices, smoothed, z-scored"
+ },
+ "cast": {
+  "nodes": [
+   {
+    "id": "John",
+    "mentions": 139,
+    "first_chapter": 1,
+    "by_chapter": [
+     123,
+     11,
+     3,
+     2
+    ]
+   },
+   {
+    "id": "Jerry",
+    "mentions": 123,
+    "first_chapter": 3,
+    "by_chapter": [
+     0,
+     0,
+     121,
+     2
+    ]
+   },
+   {
+    "id": "James",
+    "mentions": 69,
+    "first_chapter": 1,
+    "by_chapter": [
+     69,
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "id": "Ginger",
+    "mentions": 68,
+    "first_chapter": 1,
+    "by_chapter": [
+     37,
+     25,
+     4,
+     2
+    ]
+   },
+   {
+    "id": "Joe",
+    "mentions": 44,
+    "first_chapter": 1,
+    "by_chapter": [
+     37,
+     2,
+     0,
+     5
+    ]
+   },
+   {
+    "id": "Polly",
+    "mentions": 36,
+    "first_chapter": 3,
+    "by_chapter": [
+     0,
+     0,
+     36,
+     0
+    ]
+   },
+   {
+    "id": "Merrylegs",
+    "mentions": 32,
+    "first_chapter": 1,
+    "by_chapter": [
+     27,
+     2,
+     3,
+     0
+    ]
+   },
+   {
+    "id": "York",
+    "mentions": 31,
+    "first_chapter": 2,
+    "by_chapter": [
+     0,
+     31,
+     0,
+     0
+    ]
+   },
+   {
+    "id": "Harry",
+    "mentions": 28,
+    "first_chapter": 3,
+    "by_chapter": [
+     0,
+     0,
+     28,
+     0
+    ]
+   },
+   {
+    "id": "London",
+    "mentions": 22,
+    "first_chapter": 1,
+    "by_chapter": [
+     5,
+     4,
+     12,
+     1
+    ]
+   },
+   {
+    "id": "Dolly",
+    "mentions": 21,
+    "first_chapter": 3,
+    "by_chapter": [
+     0,
+     0,
+     21,
+     0
+    ]
+   }
+  ],
+  "edges": [
+   {
+    "a": "James",
+    "b": "John",
+    "w": 19
+   },
+   {
+    "a": "Jerry",
+    "b": "Polly",
+    "w": 18
+   },
+   {
+    "a": "Joe",
+    "b": "John",
+    "w": 17
+   },
+   {
+    "a": "Ginger",
+    "b": "James",
+    "w": 10
+   },
+   {
+    "a": "Ginger",
+    "b": "John",
+    "w": 9
+   },
+   {
+    "a": "John",
+    "b": "Merrylegs",
+    "w": 9
+   },
+   {
+    "a": "Ginger",
+    "b": "Merrylegs",
+    "w": 8
+   },
+   {
+    "a": "James",
+    "b": "Merrylegs",
+    "w": 7
+   },
+   {
+    "a": "Ginger",
+    "b": "York",
+    "w": 7
+   },
+   {
+    "a": "Dolly",
+    "b": "Jerry",
+    "w": 7
+   },
+   {
+    "a": "Dolly",
+    "b": "Harry",
+    "w": 7
+   },
+   {
+    "a": "Dolly",
+    "b": "Polly",
+    "w": 6
+   },
+   {
+    "a": "Ginger",
+    "b": "London",
+    "w": 5
+   },
+   {
+    "a": "Harry",
+    "b": "Polly",
+    "w": 5
+   },
+   {
+    "a": "Harry",
+    "b": "Jerry",
+    "w": 5
+   },
+   {
+    "a": "Ginger",
+    "b": "Joe",
+    "w": 4
+   },
+   {
+    "a": "John",
+    "b": "York",
+    "w": 4
+   },
+   {
+    "a": "Jerry",
+    "b": "London",
+    "w": 4
+   },
+   {
+    "a": "Joe",
+    "b": "Merrylegs",
+    "w": 3
+   },
+   {
+    "a": "London",
+    "b": "York",
+    "w": 2
+   },
+   {
+    "a": "Ginger",
+    "b": "Jerry",
+    "w": 2
+   }
+  ],
+  "method": "Name mentions; two characters are linked when named in the same paragraph (2+ times). Names found automatically: the most-named capitalised words, which can include places."
+ }
+}

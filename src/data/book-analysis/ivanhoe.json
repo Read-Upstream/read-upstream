@@ -1,0 +1,1917 @@
+{
+ "slug": "ivanhoe",
+ "source": {
+  "name": "Project Gutenberg",
+  "id": 82,
+  "title": "Ivanhoe: A Romance",
+  "url": "https://www.gutenberg.org/ebooks/82"
+ },
+ "method": "full-text",
+ "auto": true,
+ "role": "page",
+ "label": null,
+ "words": 194977,
+ "sentences": 6006,
+ "hours_silent": 13.0,
+ "hours_aloud": 21.7,
+ "difficulty": {
+  "fk_grade": 13.6,
+  "words_per_sentence": 32.5,
+  "median_sentence": 28.0,
+  "long_sentence_share": 0.282,
+  "syllables_per_word": 1.4
+ },
+ "sentence_hist": [
+  0.0233,
+  0.0699,
+  0.1072,
+  0.1159,
+  0.123,
+  0.1131,
+  0.179,
+  0.1119,
+  0.1567
+ ],
+ "dialogue_share": 0.471,
+ "generated": "2026-12-10",
+ "vocabulary": {
+  "unique_words": 13475,
+  "ttr_1000": 0.458,
+  "rare_share": 0.0588,
+  "distinctive": [
+   {
+    "w": "thinkest",
+    "n": 15
+   },
+   {
+    "w": "poniard",
+    "n": 9
+   },
+   {
+    "w": "vobiscum",
+    "n": 14
+   },
+   {
+    "w": "swineherd",
+    "n": 22
+   },
+   {
+    "w": "banditti",
+    "n": 10
+   },
+   {
+    "w": "unwonted",
+    "n": 8
+   },
+   {
+    "w": "mayst",
+    "n": 21
+   },
+   {
+    "w": "speakest",
+    "n": 11
+   },
+   {
+    "w": "bethink",
+    "n": 15
+   },
+   {
+    "w": "churl",
+    "n": 14
+   },
+   {
+    "w": "postern",
+    "n": 25
+   },
+   {
+    "w": "darest",
+    "n": 8
+   },
+   {
+    "w": "baldric",
+    "n": 12
+   },
+   {
+    "w": "acclamations",
+    "n": 11
+   },
+   {
+    "w": "seest",
+    "n": 21
+   },
+   {
+    "w": "couldst",
+    "n": 12
+   },
+   {
+    "w": "stopt",
+    "n": 8
+   },
+   {
+    "w": "knowest",
+    "n": 39
+   },
+   {
+    "w": "shouldst",
+    "n": 14
+   },
+   {
+    "w": "roundelay",
+    "n": 8
+   },
+   {
+    "w": "yeomen",
+    "n": 47
+   },
+   {
+    "w": "canst",
+    "n": 47
+   },
+   {
+    "w": "cupbearer",
+    "n": 11
+   },
+   {
+    "w": "requite",
+    "n": 10
+   }
+  ],
+  "words_to_know": [
+   {
+    "w": "hermit",
+    "n": 74
+   },
+   {
+    "w": "exclaimed",
+    "n": 69
+   },
+   {
+    "w": "yeoman",
+    "n": 62
+   },
+   {
+    "w": "yeomen",
+    "n": 47
+   },
+   {
+    "w": "canst",
+    "n": 47
+   },
+   {
+    "w": "thyself",
+    "n": 46
+   },
+   {
+    "w": "yonder",
+    "n": 43
+   },
+   {
+    "w": "gallant",
+    "n": 42
+   },
+   {
+    "w": "betwixt",
+    "n": 42
+   },
+   {
+    "w": "valour",
+    "n": 41
+   },
+   {
+    "w": "countenance",
+    "n": 40
+   },
+   {
+    "w": "outlaws",
+    "n": 39
+   },
+   {
+    "w": "knowest",
+    "n": 39
+   },
+   {
+    "w": "chivalry",
+    "n": 38
+   },
+   {
+    "w": "knave",
+    "n": 33
+   },
+   {
+    "w": "steed",
+    "n": 32
+   },
+   {
+    "w": "hither",
+    "n": 32
+   },
+   {
+    "w": "damsel",
+    "n": 32
+   },
+   {
+    "w": "extremity",
+    "n": 30
+   },
+   {
+    "w": "bosom",
+    "n": 28
+   },
+   {
+    "w": "aught",
+    "n": 28
+   },
+   {
+    "w": "squire",
+    "n": 27
+   },
+   {
+    "w": "hitherto",
+    "n": 25
+   },
+   {
+    "w": "accursed",
+    "n": 25
+   },
+   {
+    "w": "battlements",
+    "n": 24
+   },
+   {
+    "w": "thither",
+    "n": 23
+   },
+   {
+    "w": "lances",
+    "n": 23
+   },
+   {
+    "w": "heralds",
+    "n": 23
+   },
+   {
+    "w": "hasty",
+    "n": 23
+   },
+   {
+    "w": "didst",
+    "n": 23
+   }
+  ]
+ },
+ "chapters": [
+  {
+   "n": 1,
+   "label": "CHAPTER XLIV.",
+   "title": null,
+   "words": 8037,
+   "aloud_min": 54,
+   "silent_min": 32
+  },
+  {
+   "n": 2,
+   "label": "CHAPTER I",
+   "title": null,
+   "words": 3567,
+   "aloud_min": 24,
+   "silent_min": 14
+  },
+  {
+   "n": 3,
+   "label": "CHAPTER II",
+   "title": null,
+   "words": 4965,
+   "aloud_min": 33,
+   "silent_min": 20
+  },
+  {
+   "n": 4,
+   "label": "CHAPTER III",
+   "title": "Then (sad relief!) from the bleak coast that hears",
+   "words": 3081,
+   "aloud_min": 21,
+   "silent_min": 12
+  },
+  {
+   "n": 5,
+   "label": "CHAPTER IV",
+   "title": null,
+   "words": 2944,
+   "aloud_min": 20,
+   "silent_min": 12
+  },
+  {
+   "n": 6,
+   "label": "CHAPTER V",
+   "title": null,
+   "words": 3424,
+   "aloud_min": 23,
+   "silent_min": 14
+  },
+  {
+   "n": 7,
+   "label": "CHAPTER VI",
+   "title": "To buy his favour I extend this friendship:",
+   "words": 5361,
+   "aloud_min": 36,
+   "silent_min": 21
+  },
+  {
+   "n": 8,
+   "label": "CHAPTER VII",
+   "title": null,
+   "words": 4966,
+   "aloud_min": 33,
+   "silent_min": 20
+  },
+  {
+   "n": 9,
+   "label": "CHAPTER VIII",
+   "title": "At this the challenger with fierce defy",
+   "words": 4381,
+   "aloud_min": 29,
+   "silent_min": 18
+  },
+  {
+   "n": 10,
+   "label": "CHAPTER IX",
+   "title": "——In the midst was seen",
+   "words": 3744,
+   "aloud_min": 25,
+   "silent_min": 15
+  },
+  {
+   "n": 11,
+   "label": "CHAPTER X",
+   "title": "Thus, like the sad presaging raven, that tolls",
+   "words": 3921,
+   "aloud_min": 26,
+   "silent_min": 16
+  },
+  {
+   "n": 12,
+   "label": "CHAPTER XI",
+   "title": null,
+   "words": 2966,
+   "aloud_min": 20,
+   "silent_min": 12
+  },
+  {
+   "n": 13,
+   "label": "CHAPTER XII",
+   "title": null,
+   "words": 4587,
+   "aloud_min": 31,
+   "silent_min": 18
+  },
+  {
+   "n": 14,
+   "label": "CHAPTER XIII",
+   "title": null,
+   "words": 3625,
+   "aloud_min": 24,
+   "silent_min": 14
+  },
+  {
+   "n": 15,
+   "label": "CHAPTER XIV",
+   "title": null,
+   "words": 3440,
+   "aloud_min": 23,
+   "silent_min": 14
+  },
+  {
+   "n": 16,
+   "label": "CHAPTER XV",
+   "title": "And yet he thinks,—ha, ha, ha, ha,—he thinks",
+   "words": 2220,
+   "aloud_min": 15,
+   "silent_min": 9
+  },
+  {
+   "n": 17,
+   "label": "CHAPTER XVI",
+   "title": null,
+   "words": 4798,
+   "aloud_min": 32,
+   "silent_min": 19
+  },
+  {
+   "n": 18,
+   "label": "CHAPTER XVII",
+   "title": null,
+   "words": 1615,
+   "aloud_min": 11,
+   "silent_min": 6
+  },
+  {
+   "n": 19,
+   "label": "CHAPTER XVIII",
+   "title": null,
+   "words": 3190,
+   "aloud_min": 21,
+   "silent_min": 13
+  },
+  {
+   "n": 20,
+   "label": "CHAPTER XIX",
+   "title": "A train of armed men, some noble dame",
+   "words": 2884,
+   "aloud_min": 19,
+   "silent_min": 12
+  },
+  {
+   "n": 21,
+   "label": "CHAPTER XX",
+   "title": null,
+   "words": 2685,
+   "aloud_min": 18,
+   "silent_min": 11
+  },
+  {
+   "n": 22,
+   "label": "CHAPTER XXI",
+   "title": null,
+   "words": 3411,
+   "aloud_min": 23,
+   "silent_min": 14
+  },
+  {
+   "n": 23,
+   "label": "CHAPTER XXII",
+   "title": "My daughter—O my ducats—O my daughter!",
+   "words": 3637,
+   "aloud_min": 24,
+   "silent_min": 15
+  },
+  {
+   "n": 24,
+   "label": "CHAPTER XXIII",
+   "title": "Nay, if the gentle spirit of moving words",
+   "words": 3146,
+   "aloud_min": 21,
+   "silent_min": 13
+  },
+  {
+   "n": 25,
+   "label": "CHAPTER XXIV",
+   "title": null,
+   "words": 4556,
+   "aloud_min": 30,
+   "silent_min": 18
+  },
+  {
+   "n": 26,
+   "label": "CHAPTER XXV",
+   "title": null,
+   "words": 3148,
+   "aloud_min": 21,
+   "silent_min": 13
+  },
+  {
+   "n": 27,
+   "label": "CHAPTER XXVI",
+   "title": null,
+   "words": 2580,
+   "aloud_min": 17,
+   "silent_min": 10
+  },
+  {
+   "n": 28,
+   "label": "CHAPTER XXVII",
+   "title": null,
+   "words": 6967,
+   "aloud_min": 46,
+   "silent_min": 28
+  },
+  {
+   "n": 29,
+   "label": "CHAPTER XXVIII",
+   "title": null,
+   "words": 5211,
+   "aloud_min": 35,
+   "silent_min": 21
+  },
+  {
+   "n": 30,
+   "label": "CHAPTER XXIX",
+   "title": null,
+   "words": 4328,
+   "aloud_min": 29,
+   "silent_min": 17
+  },
+  {
+   "n": 31,
+   "label": "CHAPTER XXX",
+   "title": null,
+   "words": 3597,
+   "aloud_min": 24,
+   "silent_min": 14
+  },
+  {
+   "n": 32,
+   "label": "CHAPTER XXXI",
+   "title": null,
+   "words": 5359,
+   "aloud_min": 36,
+   "silent_min": 21
+  },
+  {
+   "n": 33,
+   "label": "CHAPTER XXXII.",
+   "title": "Trust me each state must have its policies:",
+   "words": 5445,
+   "aloud_min": 36,
+   "silent_min": 22
+  },
+  {
+   "n": 34,
+   "label": "CHAPTER XXXIII",
+   "title": null,
+   "words": 5138,
+   "aloud_min": 34,
+   "silent_min": 21
+  },
+  {
+   "n": 35,
+   "label": "CHAPTER XXXIV",
+   "title": null,
+   "words": 3300,
+   "aloud_min": 22,
+   "silent_min": 13
+  },
+  {
+   "n": 36,
+   "label": "CHAPTER XXXV",
+   "title": null,
+   "words": 4969,
+   "aloud_min": 33,
+   "silent_min": 20
+  },
+  {
+   "n": 37,
+   "label": "CHAPTER XXXVI",
+   "title": null,
+   "words": 3188,
+   "aloud_min": 21,
+   "silent_min": 13
+  },
+  {
+   "n": 38,
+   "label": "CHAPTER XXXVII",
+   "title": "Stern was the law which bade its vot’ries leave",
+   "words": 5183,
+   "aloud_min": 35,
+   "silent_min": 21
+  },
+  {
+   "n": 39,
+   "label": "CHAPTER XXXVIII",
+   "title": null,
+   "words": 3551,
+   "aloud_min": 24,
+   "silent_min": 14
+  },
+  {
+   "n": 40,
+   "label": "CHAPTER XXXIX",
+   "title": null,
+   "words": 4901,
+   "aloud_min": 33,
+   "silent_min": 20
+  },
+  {
+   "n": 41,
+   "label": "CHAPTER XL",
+   "title": null,
+   "words": 6806,
+   "aloud_min": 45,
+   "silent_min": 27
+  },
+  {
+   "n": 42,
+   "label": "CHAPTER XLI",
+   "title": null,
+   "words": 3525,
+   "aloud_min": 24,
+   "silent_min": 14
+  },
+  {
+   "n": 43,
+   "label": "CHAPTER XLII",
+   "title": null,
+   "words": 5211,
+   "aloud_min": 35,
+   "silent_min": 21
+  },
+  {
+   "n": 44,
+   "label": "CHAPTER XLIII",
+   "title": null,
+   "words": 4645,
+   "aloud_min": 31,
+   "silent_min": 19
+  },
+  {
+   "n": 45,
+   "label": "CHAPTER XLIV",
+   "title": null,
+   "words": 12774,
+   "aloud_min": 85,
+   "silent_min": 51
+  }
+ ],
+ "first_line": "Now fitted the halter, now traversed the cart, And often took leave,—but seemed loath to depart! 1 —Prior.",
+ "arc": {
+  "points": [
+   2.13,
+   1.964,
+   1.782,
+   1.602,
+   1.433,
+   1.235,
+   1.091,
+   0.816,
+   0.574,
+   0.44,
+   0.404,
+   0.487,
+   0.599,
+   0.778,
+   0.88,
+   1.011,
+   1.246,
+   1.427,
+   1.509,
+   1.617,
+   1.624,
+   1.648,
+   1.594,
+   1.558,
+   1.465,
+   1.354,
+   1.294,
+   1.27,
+   1.163,
+   1.061,
+   0.937,
+   0.82,
+   0.674,
+   0.576,
+   0.433,
+   0.197,
+   -0.074,
+   -0.288,
+   -0.525,
+   -0.737,
+   -0.916,
+   -1.063,
+   -1.246,
+   -1.377,
+   -1.454,
+   -1.5,
+   -1.601,
+   -1.587,
+   -1.518,
+   -1.416,
+   -1.365,
+   -1.245,
+   -1.153,
+   -1.051,
+   -0.948,
+   -0.843,
+   -0.856,
+   -0.938,
+   -1.095,
+   -1.197,
+   -1.347,
+   -1.421,
+   -1.367,
+   -1.306,
+   -1.187,
+   -0.975,
+   -0.811,
+   -0.593,
+   -0.335,
+   -0.066,
+   0.09,
+   0.165,
+   0.193,
+   0.167,
+   0.054,
+   0.014,
+   0.027,
+   -0.072,
+   -0.2,
+   -0.205,
+   -0.267,
+   -0.25,
+   -0.171,
+   -0.044,
+   0.032,
+   -0.028,
+   -0.0,
+   0.083,
+   0.021,
+   -0.052,
+   -0.139,
+   -0.283,
+   -0.405,
+   -0.5,
+   -0.489,
+   -0.544,
+   -0.63,
+   -0.647,
+   -0.609,
+   -0.603
+  ],
+  "chapter_marks": [
+   0.0,
+   4.12,
+   5.95,
+   8.5,
+   10.08,
+   11.59,
+   13.34,
+   16.09,
+   18.64,
+   20.89,
+   22.81,
+   24.82,
+   26.34,
+   28.69,
+   30.55,
+   32.32,
+   33.45,
+   35.92,
+   36.74,
+   38.38,
+   39.86,
+   41.24,
+   42.99,
+   44.85,
+   46.46,
+   48.8,
+   50.42,
+   51.74,
+   55.31,
+   57.98,
+   60.2,
+   62.05,
+   64.8,
+   67.59,
+   70.23,
+   71.92,
+   74.47,
+   76.1,
+   78.76,
+   80.58,
+   83.09,
+   86.59,
+   88.39,
+   91.07,
+   93.45
+  ],
+  "method": "VADER sentence sentiment, 100 equal slices, smoothed, z-scored"
+ },
+ "cast": {
+  "nodes": [
+   {
+    "id": "Cedric",
+    "mentions": 339,
+    "first_chapter": 2,
+    "by_chapter": [
+     0,
+     4,
+     15,
+     15,
+     15,
+     19,
+     2,
+     5,
+     5,
+     4,
+     0,
+     0,
+     4,
+     0,
+     17,
+     0,
+     0,
+     0,
+     25,
+     10,
+     3,
+     18,
+     0,
+     4,
+     0,
+     7,
+     26,
+     44,
+     11,
+     2,
+     0,
+     19,
+     16,
+     0,
+     2,
+     0,
+     0,
+     0,
+     3,
+     0,
+     4,
+     0,
+     31,
+     0,
+     9
+    ]
+   },
+   {
+    "id": "Rebecca",
+    "mentions": 300,
+    "first_chapter": 1,
+    "by_chapter": [
+     2,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     4,
+     2,
+     3,
+     12,
+     2,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     5,
+     0,
+     1,
+     1,
+     0,
+     42,
+     0,
+     2,
+     1,
+     33,
+     39,
+     0,
+     11,
+     0,
+     4,
+     0,
+     3,
+     13,
+     22,
+     22,
+     42,
+     0,
+     0,
+     0,
+     19,
+     15
+    ]
+   },
+   {
+    "id": "Saxon",
+    "mentions": 293,
+    "first_chapter": 1,
+    "by_chapter": [
+     4,
+     12,
+     10,
+     18,
+     7,
+     13,
+     7,
+     7,
+     7,
+     5,
+     4,
+     4,
+     5,
+     4,
+     18,
+     6,
+     2,
+     2,
+     14,
+     6,
+     1,
+     9,
+     2,
+     3,
+     4,
+     6,
+     5,
+     34,
+     7,
+     0,
+     6,
+     10,
+     6,
+     0,
+     2,
+     0,
+     0,
+     2,
+     0,
+     0,
+     4,
+     8,
+     10,
+     3,
+     16
+    ]
+   },
+   {
+    "id": "Jew",
+    "mentions": 237,
+    "first_chapter": 1,
+    "by_chapter": [
+     1,
+     0,
+     0,
+     0,
+     0,
+     17,
+     43,
+     14,
+     2,
+     1,
+     17,
+     4,
+     0,
+     1,
+     0,
+     0,
+     0,
+     0,
+     0,
+     4,
+     0,
+     2,
+     27,
+     1,
+     1,
+     5,
+     0,
+     3,
+     9,
+     1,
+     1,
+     1,
+     17,
+     31,
+     1,
+     22,
+     0,
+     1,
+     2,
+     1,
+     1,
+     0,
+     4,
+     1,
+     1
+    ]
+   },
+   {
+    "id": "Bracy",
+    "mentions": 210,
+    "first_chapter": 8,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     2,
+     3,
+     5,
+     0,
+     0,
+     1,
+     6,
+     5,
+     18,
+     0,
+     0,
+     0,
+     0,
+     0,
+     12,
+     0,
+     21,
+     0,
+     16,
+     1,
+     17,
+     6,
+     1,
+     14,
+     29,
+     12,
+     0,
+     39,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     2
+    ]
+   },
+   {
+    "id": "John",
+    "mentions": 203,
+    "first_chapter": 1,
+    "by_chapter": [
+     2,
+     0,
+     0,
+     1,
+     0,
+     3,
+     1,
+     30,
+     10,
+     24,
+     2,
+     0,
+     14,
+     24,
+     28,
+     9,
+     0,
+     0,
+     1,
+     0,
+     0,
+     0,
+     0,
+     1,
+     0,
+     0,
+     2,
+     2,
+     4,
+     1,
+     3,
+     0,
+     0,
+     0,
+     27,
+     0,
+     0,
+     0,
+     0,
+     1,
+     1,
+     2,
+     0,
+     0,
+     10
+    ]
+   },
+   {
+    "id": "Templar",
+    "mentions": 196,
+    "first_chapter": 1,
+    "by_chapter": [
+     1,
+     0,
+     10,
+     1,
+     7,
+     14,
+     2,
+     0,
+     6,
+     2,
+     0,
+     2,
+     6,
+     0,
+     2,
+     2,
+     0,
+     0,
+     0,
+     0,
+     0,
+     11,
+     1,
+     1,
+     19,
+     17,
+     2,
+     6,
+     2,
+     3,
+     16,
+     18,
+     0,
+     4,
+     3,
+     2,
+     0,
+     1,
+     1,
+     20,
+     0,
+     0,
+     2,
+     8,
+     4
+    ]
+   },
+   {
+    "id": "Gurth",
+    "mentions": 181,
+    "first_chapter": 2,
+    "by_chapter": [
+     0,
+     11,
+     5,
+     4,
+     6,
+     1,
+     16,
+     0,
+     0,
+     0,
+     34,
+     37,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     12,
+     16,
+     4,
+     0,
+     0,
+     0,
+     0,
+     8,
+     1,
+     0,
+     4,
+     0,
+     0,
+     3,
+     7,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     6,
+     4,
+     1,
+     0,
+     1
+    ]
+   },
+   {
+    "id": "Isaac",
+    "mentions": 179,
+    "first_chapter": 6,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     6,
+     11,
+     11,
+     0,
+     2,
+     20,
+     3,
+     0,
+     1,
+     0,
+     0,
+     0,
+     0,
+     0,
+     3,
+     0,
+     0,
+     22,
+     0,
+     1,
+     2,
+     0,
+     3,
+     17,
+     0,
+     0,
+     0,
+     3,
+     31,
+     1,
+     19,
+     1,
+     2,
+     14,
+     1,
+     1,
+     0,
+     0,
+     1,
+     3
+    ]
+   },
+   {
+    "id": "Ivanhoe",
+    "mentions": 176,
+    "first_chapter": 1,
+    "by_chapter": [
+     5,
+     0,
+     0,
+     0,
+     0,
+     6,
+     6,
+     0,
+     0,
+     0,
+     0,
+     0,
+     1,
+     6,
+     4,
+     1,
+     0,
+     0,
+     5,
+     0,
+     0,
+     0,
+     0,
+     3,
+     0,
+     0,
+     1,
+     0,
+     28,
+     30,
+     0,
+     7,
+     1,
+     0,
+     0,
+     0,
+     0,
+     1,
+     2,
+     2,
+     13,
+     14,
+     13,
+     10,
+     17
+    ]
+   },
+   {
+    "id": "Guilbert",
+    "mentions": 174,
+    "first_chapter": 4,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     5,
+     3,
+     5,
+     0,
+     1,
+     12,
+     1,
+     3,
+     2,
+     7,
+     0,
+     1,
+     2,
+     0,
+     0,
+     0,
+     0,
+     0,
+     1,
+     2,
+     0,
+     7,
+     1,
+     0,
+     3,
+     1,
+     1,
+     4,
+     7,
+     0,
+     6,
+     2,
+     8,
+     23,
+     22,
+     5,
+     22,
+     0,
+     0,
+     0,
+     15,
+     2
+    ]
+   },
+   {
+    "id": "Bois",
+    "mentions": 174,
+    "first_chapter": 4,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     5,
+     3,
+     5,
+     0,
+     1,
+     12,
+     1,
+     3,
+     2,
+     7,
+     0,
+     1,
+     2,
+     0,
+     0,
+     0,
+     0,
+     0,
+     1,
+     2,
+     0,
+     7,
+     1,
+     0,
+     3,
+     1,
+     1,
+     4,
+     7,
+     0,
+     6,
+     2,
+     8,
+     23,
+     22,
+     5,
+     22,
+     0,
+     0,
+     0,
+     15,
+     2
+    ]
+   },
+   {
+    "id": "Wamba",
+    "mentions": 170,
+    "first_chapter": 2,
+    "by_chapter": [
+     0,
+     11,
+     8,
+     3,
+     6,
+     7,
+     7,
+     4,
+     2,
+     0,
+     1,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     5,
+     15,
+     6,
+     0,
+     0,
+     0,
+     0,
+     9,
+     13,
+     10,
+     1,
+     0,
+     0,
+     5,
+     8,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     40,
+     4,
+     3,
+     0,
+     2
+    ]
+   },
+   {
+    "id": "Athelstane",
+    "mentions": 169,
+    "first_chapter": 5,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     0,
+     1,
+     0,
+     1,
+     5,
+     5,
+     3,
+     0,
+     0,
+     8,
+     0,
+     7,
+     0,
+     0,
+     0,
+     16,
+     11,
+     1,
+     17,
+     0,
+     0,
+     0,
+     2,
+     14,
+     10,
+     2,
+     0,
+     0,
+     6,
+     7,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     3,
+     2,
+     33,
+     6,
+     9
+    ]
+   }
+  ],
+  "edges": [
+   {
+    "a": "Bois",
+    "b": "Guilbert",
+    "w": 152
+   },
+   {
+    "a": "Cedric",
+    "b": "Saxon",
+    "w": 99
+   },
+   {
+    "a": "Athelstane",
+    "b": "Cedric",
+    "w": 70
+   },
+   {
+    "a": "Isaac",
+    "b": "Jew",
+    "w": 47
+   },
+   {
+    "a": "Athelstane",
+    "b": "Saxon",
+    "w": 46
+   },
+   {
+    "a": "Gurth",
+    "b": "Wamba",
+    "w": 40
+   },
+   {
+    "a": "Guilbert",
+    "b": "Rebecca",
+    "w": 40
+   },
+   {
+    "a": "Bois",
+    "b": "Rebecca",
+    "w": 40
+   },
+   {
+    "a": "Cedric",
+    "b": "Wamba",
+    "w": 31
+   },
+   {
+    "a": "Ivanhoe",
+    "b": "Rebecca",
+    "w": 30
+   },
+   {
+    "a": "Cedric",
+    "b": "Gurth",
+    "w": 28
+   },
+   {
+    "a": "Isaac",
+    "b": "Rebecca",
+    "w": 28
+   },
+   {
+    "a": "Bracy",
+    "b": "Templar",
+    "w": 27
+   },
+   {
+    "a": "Rebecca",
+    "b": "Templar",
+    "w": 25
+   },
+   {
+    "a": "John",
+    "b": "Saxon",
+    "w": 23
+   },
+   {
+    "a": "Gurth",
+    "b": "Saxon",
+    "w": 22
+   },
+   {
+    "a": "Guilbert",
+    "b": "Templar",
+    "w": 21
+   },
+   {
+    "a": "Bois",
+    "b": "Templar",
+    "w": 21
+   },
+   {
+    "a": "Cedric",
+    "b": "Ivanhoe",
+    "w": 21
+   },
+   {
+    "a": "Bracy",
+    "b": "Saxon",
+    "w": 21
+   },
+   {
+    "a": "Bracy",
+    "b": "John",
+    "w": 20
+   },
+   {
+    "a": "Saxon",
+    "b": "Wamba",
+    "w": 19
+   },
+   {
+    "a": "Saxon",
+    "b": "Templar",
+    "w": 18
+   },
+   {
+    "a": "Gurth",
+    "b": "Jew",
+    "w": 18
+   },
+   {
+    "a": "Jew",
+    "b": "Templar",
+    "w": 17
+   },
+   {
+    "a": "Cedric",
+    "b": "Templar",
+    "w": 16
+   },
+   {
+    "a": "Jew",
+    "b": "Saxon",
+    "w": 16
+   },
+   {
+    "a": "Athelstane",
+    "b": "Wamba",
+    "w": 16
+   },
+   {
+    "a": "Bracy",
+    "b": "Cedric",
+    "w": 14
+   },
+   {
+    "a": "Jew",
+    "b": "Rebecca",
+    "w": 14
+   },
+   {
+    "a": "Athelstane",
+    "b": "Templar",
+    "w": 14
+   },
+   {
+    "a": "Cedric",
+    "b": "John",
+    "w": 13
+   },
+   {
+    "a": "Guilbert",
+    "b": "Jew",
+    "w": 12
+   },
+   {
+    "a": "Bois",
+    "b": "Jew",
+    "w": 12
+   },
+   {
+    "a": "Ivanhoe",
+    "b": "Saxon",
+    "w": 12
+   },
+   {
+    "a": "Rebecca",
+    "b": "Saxon",
+    "w": 11
+   },
+   {
+    "a": "Bracy",
+    "b": "Guilbert",
+    "w": 11
+   },
+   {
+    "a": "Bois",
+    "b": "Bracy",
+    "w": 11
+   },
+   {
+    "a": "Guilbert",
+    "b": "Isaac",
+    "w": 11
+   },
+   {
+    "a": "Bois",
+    "b": "Isaac",
+    "w": 11
+   },
+   {
+    "a": "Athelstane",
+    "b": "John",
+    "w": 10
+   },
+   {
+    "a": "Gurth",
+    "b": "Ivanhoe",
+    "w": 10
+   },
+   {
+    "a": "Ivanhoe",
+    "b": "John",
+    "w": 9
+   },
+   {
+    "a": "Cedric",
+    "b": "Jew",
+    "w": 9
+   },
+   {
+    "a": "Isaac",
+    "b": "Saxon",
+    "w": 9
+   },
+   {
+    "a": "Guilbert",
+    "b": "John",
+    "w": 9
+   },
+   {
+    "a": "Bois",
+    "b": "John",
+    "w": 9
+   },
+   {
+    "a": "Guilbert",
+    "b": "Ivanhoe",
+    "w": 9
+   },
+   {
+    "a": "Bois",
+    "b": "Ivanhoe",
+    "w": 9
+   },
+   {
+    "a": "Athelstane",
+    "b": "Ivanhoe",
+    "w": 9
+   },
+   {
+    "a": "John",
+    "b": "Rebecca",
+    "w": 9
+   },
+   {
+    "a": "Isaac",
+    "b": "John",
+    "w": 9
+   },
+   {
+    "a": "Ivanhoe",
+    "b": "Jew",
+    "w": 8
+   },
+   {
+    "a": "Gurth",
+    "b": "Isaac",
+    "w": 8
+   },
+   {
+    "a": "Cedric",
+    "b": "Isaac",
+    "w": 7
+   },
+   {
+    "a": "Ivanhoe",
+    "b": "Templar",
+    "w": 7
+   },
+   {
+    "a": "Isaac",
+    "b": "Templar",
+    "w": 7
+   },
+   {
+    "a": "Ivanhoe",
+    "b": "Wamba",
+    "w": 7
+   },
+   {
+    "a": "Jew",
+    "b": "John",
+    "w": 7
+   },
+   {
+    "a": "Guilbert",
+    "b": "Saxon",
+    "w": 6
+   },
+   {
+    "a": "Bois",
+    "b": "Saxon",
+    "w": 6
+   },
+   {
+    "a": "Bracy",
+    "b": "Ivanhoe",
+    "w": 6
+   },
+   {
+    "a": "Cedric",
+    "b": "Rebecca",
+    "w": 6
+   },
+   {
+    "a": "Jew",
+    "b": "Wamba",
+    "w": 5
+   },
+   {
+    "a": "Athelstane",
+    "b": "Bracy",
+    "w": 5
+   },
+   {
+    "a": "Gurth",
+    "b": "Rebecca",
+    "w": 5
+   },
+   {
+    "a": "Athelstane",
+    "b": "Guilbert",
+    "w": 5
+   },
+   {
+    "a": "Athelstane",
+    "b": "Bois",
+    "w": 5
+   },
+   {
+    "a": "John",
+    "b": "Templar",
+    "w": 5
+   },
+   {
+    "a": "Bracy",
+    "b": "Jew",
+    "w": 5
+   },
+   {
+    "a": "Templar",
+    "b": "Wamba",
+    "w": 5
+   },
+   {
+    "a": "Isaac",
+    "b": "Ivanhoe",
+    "w": 5
+   },
+   {
+    "a": "Cedric",
+    "b": "Guilbert",
+    "w": 4
+   },
+   {
+    "a": "Bois",
+    "b": "Cedric",
+    "w": 4
+   },
+   {
+    "a": "Athelstane",
+    "b": "Isaac",
+    "w": 4
+   },
+   {
+    "a": "Gurth",
+    "b": "Templar",
+    "w": 4
+   },
+   {
+    "a": "Athelstane",
+    "b": "Rebecca",
+    "w": 3
+   },
+   {
+    "a": "Athelstane",
+    "b": "Gurth",
+    "w": 3
+   },
+   {
+    "a": "Athelstane",
+    "b": "Jew",
+    "w": 3
+   },
+   {
+    "a": "Bracy",
+    "b": "Isaac",
+    "w": 3
+   },
+   {
+    "a": "Isaac",
+    "b": "Wamba",
+    "w": 2
+   }
+  ],
+  "method": "Name mentions; two characters are linked when named in the same paragraph (2+ times). Names found automatically: the most-named capitalised words, which can include places."
+ }
+}

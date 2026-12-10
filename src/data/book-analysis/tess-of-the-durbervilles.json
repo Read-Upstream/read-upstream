@@ -1,0 +1,2119 @@
+{
+ "slug": "tess-of-the-durbervilles",
+ "source": {
+  "name": "Project Gutenberg",
+  "id": 110,
+  "title": "Tess of the d'Urbervilles: A Pure Woman",
+  "url": "https://www.gutenberg.org/ebooks/110"
+ },
+ "method": "full-text",
+ "auto": true,
+ "role": "page",
+ "label": null,
+ "words": 151045,
+ "sentences": 7651,
+ "hours_silent": 10.1,
+ "hours_aloud": 16.8,
+ "difficulty": {
+  "fk_grade": 8.1,
+  "words_per_sentence": 19.7,
+  "median_sentence": 16,
+  "long_sentence_share": 0.106,
+  "syllables_per_word": 1.35
+ },
+ "sentence_hist": [
+  0.1317,
+  0.1988,
+  0.1571,
+  0.1314,
+  0.1005,
+  0.0788,
+  0.1038,
+  0.0538,
+  0.044
+ ],
+ "dialogue_share": 0.297,
+ "generated": "2026-12-10",
+ "vocabulary": {
+  "unique_words": 12056,
+  "ttr_1000": 0.454,
+  "rare_share": 0.0419,
+  "distinctive": [
+   {
+    "w": "dairyman",
+    "n": 68
+   },
+   {
+    "w": "milkmaids",
+    "n": 15
+   },
+   {
+    "w": "waggon",
+    "n": 24
+   },
+   {
+    "w": "milkers",
+    "n": 9
+   },
+   {
+    "w": "bedstead",
+    "n": 10
+   },
+   {
+    "w": "murmured",
+    "n": 52
+   },
+   {
+    "w": "milkmaid",
+    "n": 9
+   },
+   {
+    "w": "meads",
+    "n": 16
+   },
+   {
+    "w": "beheld",
+    "n": 20
+   },
+   {
+    "w": "knowed",
+    "n": 8
+   },
+   {
+    "w": "fowls",
+    "n": 8
+   },
+   {
+    "w": "sheaves",
+    "n": 14
+   },
+   {
+    "w": "boughs",
+    "n": 10
+   },
+   {
+    "w": "parson",
+    "n": 26
+   },
+   {
+    "w": "thither",
+    "n": 13
+   },
+   {
+    "w": "afore",
+    "n": 9
+   },
+   {
+    "w": "thereupon",
+    "n": 11
+   },
+   {
+    "w": "sheaf",
+    "n": 12
+   },
+   {
+    "w": "dears",
+    "n": 8
+   },
+   {
+    "w": "milking",
+    "n": 39
+   },
+   {
+    "w": "clasped",
+    "n": 9
+   },
+   {
+    "w": "aforesaid",
+    "n": 9
+   },
+   {
+    "w": "reverie",
+    "n": 9
+   },
+   {
+    "w": "bide",
+    "n": 9
+   }
+  ],
+  "words_to_know": [
+   {
+    "w": "murmured",
+    "n": 52
+   },
+   {
+    "w": "milking",
+    "n": 39
+   },
+   {
+    "w": "parson",
+    "n": 26
+   },
+   {
+    "w": "waggon",
+    "n": 24
+   },
+   {
+    "w": "beheld",
+    "n": 20
+   },
+   {
+    "w": "crept",
+    "n": 19
+   },
+   {
+    "w": "upland",
+    "n": 18
+   },
+   {
+    "w": "maids",
+    "n": 18
+   },
+   {
+    "w": "shone",
+    "n": 17
+   },
+   {
+    "w": "exclaimed",
+    "n": 17
+   },
+   {
+    "w": "meads",
+    "n": 16
+   },
+   {
+    "w": "flushed",
+    "n": 16
+   },
+   {
+    "w": "sheaves",
+    "n": 14
+   },
+   {
+    "w": "reproach",
+    "n": 14
+   },
+   {
+    "w": "momentary",
+    "n": 14
+   },
+   {
+    "w": "thither",
+    "n": 13
+   },
+   {
+    "w": "labourers",
+    "n": 13
+   },
+   {
+    "w": "inquired",
+    "n": 13
+   },
+   {
+    "w": "hedges",
+    "n": 13
+   },
+   {
+    "w": "fancied",
+    "n": 13
+   },
+   {
+    "w": "churn",
+    "n": 13
+   },
+   {
+    "w": "sheaf",
+    "n": 12
+   },
+   {
+    "w": "lodgings",
+    "n": 12
+   },
+   {
+    "w": "churchyard",
+    "n": 12
+   },
+   {
+    "w": "awoke",
+    "n": 12
+   },
+   {
+    "w": "thereupon",
+    "n": 11
+   },
+   {
+    "w": "frock",
+    "n": 11
+   },
+   {
+    "w": "particulars",
+    "n": 10
+   },
+   {
+    "w": "hitherto",
+    "n": 10
+   },
+   {
+    "w": "glanced",
+    "n": 10
+   }
+  ]
+ },
+ "chapters": [
+  {
+   "n": 1,
+   "label": "I",
+   "title": null,
+   "words": 1749,
+   "aloud_min": 12,
+   "silent_min": 7
+  },
+  {
+   "n": 2,
+   "label": "II",
+   "title": null,
+   "words": 2704,
+   "aloud_min": 18,
+   "silent_min": 11
+  },
+  {
+   "n": 3,
+   "label": "III",
+   "title": null,
+   "words": 2452,
+   "aloud_min": 16,
+   "silent_min": 10
+  },
+  {
+   "n": 4,
+   "label": "IV",
+   "title": null,
+   "words": 3942,
+   "aloud_min": 26,
+   "silent_min": 16
+  },
+  {
+   "n": 5,
+   "label": "V",
+   "title": null,
+   "words": 3457,
+   "aloud_min": 23,
+   "silent_min": 14
+  },
+  {
+   "n": 6,
+   "label": "VI",
+   "title": null,
+   "words": 1687,
+   "aloud_min": 11,
+   "silent_min": 7
+  },
+  {
+   "n": 7,
+   "label": "VII",
+   "title": null,
+   "words": 1683,
+   "aloud_min": 11,
+   "silent_min": 7
+  },
+  {
+   "n": 8,
+   "label": "VIII",
+   "title": "Having mounted beside her, Alec d’Urberville drove rapidly along the",
+   "words": 1667,
+   "aloud_min": 11,
+   "silent_min": 7
+  },
+  {
+   "n": 9,
+   "label": "IX",
+   "title": null,
+   "words": 2096,
+   "aloud_min": 14,
+   "silent_min": 8
+  },
+  {
+   "n": 10,
+   "label": "X",
+   "title": "Every village has its idiosyncrasy, its constitution, often its own",
+   "words": 3291,
+   "aloud_min": 22,
+   "silent_min": 13
+  },
+  {
+   "n": 11,
+   "label": "XI",
+   "title": null,
+   "words": 2101,
+   "aloud_min": 14,
+   "silent_min": 8
+  },
+  {
+   "n": 12,
+   "label": "XII",
+   "title": null,
+   "words": 3129,
+   "aloud_min": 21,
+   "silent_min": 13
+  },
+  {
+   "n": 13,
+   "label": "XIII",
+   "title": null,
+   "words": 1291,
+   "aloud_min": 9,
+   "silent_min": 5
+  },
+  {
+   "n": 14,
+   "label": "XIV",
+   "title": null,
+   "words": 4717,
+   "aloud_min": 31,
+   "silent_min": 19
+  },
+  {
+   "n": 15,
+   "label": "XV",
+   "title": null,
+   "words": 1060,
+   "aloud_min": 7,
+   "silent_min": 4
+  },
+  {
+   "n": 16,
+   "label": "XVI",
+   "title": null,
+   "words": 2075,
+   "aloud_min": 14,
+   "silent_min": 8
+  },
+  {
+   "n": 17,
+   "label": "XVII",
+   "title": null,
+   "words": 2922,
+   "aloud_min": 19,
+   "silent_min": 12
+  },
+  {
+   "n": 18,
+   "label": "XVIII",
+   "title": null,
+   "words": 2797,
+   "aloud_min": 19,
+   "silent_min": 11
+  },
+  {
+   "n": 19,
+   "label": "XIX",
+   "title": null,
+   "words": 2816,
+   "aloud_min": 19,
+   "silent_min": 11
+  },
+  {
+   "n": 20,
+   "label": "XX",
+   "title": null,
+   "words": 1461,
+   "aloud_min": 10,
+   "silent_min": 6
+  },
+  {
+   "n": 21,
+   "label": "XXI",
+   "title": null,
+   "words": 2180,
+   "aloud_min": 15,
+   "silent_min": 9
+  },
+  {
+   "n": 22,
+   "label": "XXII",
+   "title": "They came downstairs yawning next morning; but skimming and milking",
+   "words": 1033,
+   "aloud_min": 7,
+   "silent_min": 4
+  },
+  {
+   "n": 23,
+   "label": "XXIII",
+   "title": null,
+   "words": 2575,
+   "aloud_min": 17,
+   "silent_min": 10
+  },
+  {
+   "n": 24,
+   "label": "XXIV",
+   "title": null,
+   "words": 1504,
+   "aloud_min": 10,
+   "silent_min": 6
+  },
+  {
+   "n": 25,
+   "label": "XXV",
+   "title": null,
+   "words": 3451,
+   "aloud_min": 23,
+   "silent_min": 14
+  },
+  {
+   "n": 26,
+   "label": "XXVI",
+   "title": null,
+   "words": 2411,
+   "aloud_min": 16,
+   "silent_min": 10
+  },
+  {
+   "n": 27,
+   "label": "XXVII",
+   "title": null,
+   "words": 2289,
+   "aloud_min": 15,
+   "silent_min": 9
+  },
+  {
+   "n": 28,
+   "label": "XXVIII",
+   "title": "Her refusal, though unexpected, did not permanently daunt Clare. His",
+   "words": 1847,
+   "aloud_min": 12,
+   "silent_min": 7
+  },
+  {
+   "n": 29,
+   "label": "XXIX",
+   "title": null,
+   "words": 2106,
+   "aloud_min": 14,
+   "silent_min": 8
+  },
+  {
+   "n": 30,
+   "label": "XXX",
+   "title": null,
+   "words": 2475,
+   "aloud_min": 16,
+   "silent_min": 10
+  },
+  {
+   "n": 31,
+   "label": "XXXI",
+   "title": null,
+   "words": 3477,
+   "aloud_min": 23,
+   "silent_min": 14
+  },
+  {
+   "n": 32,
+   "label": "XXXII",
+   "title": null,
+   "words": 2527,
+   "aloud_min": 17,
+   "silent_min": 10
+  },
+  {
+   "n": 33,
+   "label": "XXXIII",
+   "title": null,
+   "words": 3813,
+   "aloud_min": 25,
+   "silent_min": 15
+  },
+  {
+   "n": 34,
+   "label": "XXXIV",
+   "title": null,
+   "words": 3807,
+   "aloud_min": 25,
+   "silent_min": 15
+  },
+  {
+   "n": 35,
+   "label": "XXXV",
+   "title": null,
+   "words": 3335,
+   "aloud_min": 22,
+   "silent_min": 13
+  },
+  {
+   "n": 36,
+   "label": "XXXVI",
+   "title": null,
+   "words": 3985,
+   "aloud_min": 27,
+   "silent_min": 16
+  },
+  {
+   "n": 37,
+   "label": "XXXVII",
+   "title": null,
+   "words": 3347,
+   "aloud_min": 22,
+   "silent_min": 13
+  },
+  {
+   "n": 38,
+   "label": "XXXVIII",
+   "title": null,
+   "words": 1870,
+   "aloud_min": 12,
+   "silent_min": 7
+  },
+  {
+   "n": 39,
+   "label": "XXXIX",
+   "title": null,
+   "words": 2416,
+   "aloud_min": 16,
+   "silent_min": 10
+  },
+  {
+   "n": 40,
+   "label": "XL",
+   "title": null,
+   "words": 2391,
+   "aloud_min": 16,
+   "silent_min": 10
+  },
+  {
+   "n": 41,
+   "label": "XLI",
+   "title": null,
+   "words": 2842,
+   "aloud_min": 19,
+   "silent_min": 11
+  },
+  {
+   "n": 42,
+   "label": "XLII",
+   "title": null,
+   "words": 1937,
+   "aloud_min": 13,
+   "silent_min": 8
+  },
+  {
+   "n": 43,
+   "label": "XLIII",
+   "title": null,
+   "words": 4115,
+   "aloud_min": 27,
+   "silent_min": 16
+  },
+  {
+   "n": 44,
+   "label": "XLIV",
+   "title": null,
+   "words": 3726,
+   "aloud_min": 25,
+   "silent_min": 15
+  },
+  {
+   "n": 45,
+   "label": "XLV",
+   "title": null,
+   "words": 3392,
+   "aloud_min": 23,
+   "silent_min": 14
+  },
+  {
+   "n": 46,
+   "label": "XLVI",
+   "title": null,
+   "words": 4171,
+   "aloud_min": 28,
+   "silent_min": 17
+  },
+  {
+   "n": 47,
+   "label": "XLVII",
+   "title": null,
+   "words": 3351,
+   "aloud_min": 22,
+   "silent_min": 13
+  },
+  {
+   "n": 48,
+   "label": "XLVIII",
+   "title": null,
+   "words": 2361,
+   "aloud_min": 16,
+   "silent_min": 9
+  },
+  {
+   "n": 49,
+   "label": "XLIX",
+   "title": null,
+   "words": 2764,
+   "aloud_min": 18,
+   "silent_min": 11
+  },
+  {
+   "n": 50,
+   "label": "L",
+   "title": null,
+   "words": 2659,
+   "aloud_min": 18,
+   "silent_min": 11
+  },
+  {
+   "n": 51,
+   "label": "LI",
+   "title": null,
+   "words": 2713,
+   "aloud_min": 18,
+   "silent_min": 11
+  },
+  {
+   "n": 52,
+   "label": "LII",
+   "title": null,
+   "words": 2753,
+   "aloud_min": 18,
+   "silent_min": 11
+  },
+  {
+   "n": 53,
+   "label": "LIII",
+   "title": null,
+   "words": 1756,
+   "aloud_min": 12,
+   "silent_min": 7
+  },
+  {
+   "n": 54,
+   "label": "LIV",
+   "title": null,
+   "words": 1587,
+   "aloud_min": 11,
+   "silent_min": 6
+  },
+  {
+   "n": 55,
+   "label": "LV",
+   "title": null,
+   "words": 1561,
+   "aloud_min": 10,
+   "silent_min": 6
+  },
+  {
+   "n": 56,
+   "label": "LVI",
+   "title": null,
+   "words": 1535,
+   "aloud_min": 10,
+   "silent_min": 6
+  },
+  {
+   "n": 57,
+   "label": "LVII",
+   "title": null,
+   "words": 2339,
+   "aloud_min": 16,
+   "silent_min": 9
+  },
+  {
+   "n": 58,
+   "label": "LVIII",
+   "title": null,
+   "words": 2802,
+   "aloud_min": 19,
+   "silent_min": 11
+  },
+  {
+   "n": 59,
+   "label": "LIX",
+   "title": null,
+   "words": 745,
+   "aloud_min": 5,
+   "silent_min": 3
+  }
+ ],
+ "first_line": "On an evening in the latter part of May a middle-aged man was walking homeward from Shaston to the village of Marlott, in the adjoining Vale of Blakemore, or Blackmoor.",
+ "arc": {
+  "points": [
+   1.153,
+   1.103,
+   1.066,
+   1.044,
+   1.004,
+   0.886,
+   0.762,
+   0.69,
+   0.636,
+   0.554,
+   0.508,
+   0.425,
+   0.352,
+   0.29,
+   0.241,
+   0.155,
+   0.021,
+   -0.046,
+   -0.06,
+   -0.106,
+   -0.092,
+   -0.078,
+   -0.063,
+   0.026,
+   0.17,
+   0.35,
+   0.405,
+   0.406,
+   0.427,
+   0.439,
+   0.456,
+   0.574,
+   0.68,
+   0.787,
+   0.868,
+   1.014,
+   1.177,
+   1.307,
+   1.435,
+   1.596,
+   1.649,
+   1.66,
+   1.662,
+   1.69,
+   1.713,
+   1.723,
+   1.772,
+   1.776,
+   1.615,
+   1.375,
+   1.106,
+   0.788,
+   0.459,
+   0.113,
+   -0.165,
+   -0.514,
+   -0.808,
+   -0.964,
+   -0.973,
+   -0.919,
+   -0.801,
+   -0.71,
+   -0.585,
+   -0.518,
+   -0.361,
+   -0.234,
+   -0.18,
+   -0.17,
+   -0.187,
+   -0.237,
+   -0.246,
+   -0.288,
+   -0.322,
+   -0.402,
+   -0.498,
+   -0.535,
+   -0.594,
+   -0.677,
+   -0.756,
+   -0.85,
+   -0.941,
+   -1.066,
+   -1.167,
+   -1.235,
+   -1.32,
+   -1.385,
+   -1.387,
+   -1.412,
+   -1.459,
+   -1.51,
+   -1.504,
+   -1.494,
+   -1.498,
+   -1.488,
+   -1.495,
+   -1.566,
+   -1.584,
+   -1.576,
+   -1.544,
+   -1.536
+  ],
+  "chapter_marks": [
+   0.0,
+   1.16,
+   2.95,
+   4.57,
+   7.18,
+   9.47,
+   10.59,
+   11.7,
+   12.8,
+   14.19,
+   16.37,
+   17.76,
+   19.83,
+   20.69,
+   23.81,
+   24.51,
+   25.89,
+   27.82,
+   29.67,
+   31.54,
+   32.5,
+   33.95,
+   34.63,
+   36.34,
+   37.33,
+   39.62,
+   41.21,
+   42.73,
+   43.95,
+   45.35,
+   46.98,
+   49.29,
+   50.96,
+   53.48,
+   56.0,
+   58.21,
+   60.85,
+   63.07,
+   64.3,
+   65.9,
+   67.49,
+   69.37,
+   70.65,
+   73.38,
+   75.84,
+   78.09,
+   80.85,
+   83.07,
+   84.63,
+   86.46,
+   88.22,
+   90.02,
+   91.84,
+   93.0,
+   94.05,
+   95.09,
+   96.1,
+   97.65,
+   99.51
+  ],
+  "method": "VADER sentence sentiment, 100 equal slices, smoothed, z-scored"
+ },
+ "cast": {
+  "nodes": [
+   {
+    "id": "Tess",
+    "mentions": 897,
+    "first_chapter": 2,
+    "by_chapter": [
+     0,
+     9,
+     21,
+     33,
+     28,
+     23,
+     22,
+     18,
+     18,
+     19,
+     12,
+     18,
+     8,
+     25,
+     7,
+     12,
+     17,
+     5,
+     16,
+     11,
+     7,
+     10,
+     14,
+     9,
+     5,
+     4,
+     11,
+     10,
+     13,
+     15,
+     28,
+     16,
+     18,
+     20,
+     14,
+     16,
+     25,
+     20,
+     6,
+     8,
+     13,
+     14,
+     31,
+     22,
+     18,
+     30,
+     27,
+     13,
+     18,
+     17,
+     24,
+     24,
+     8,
+     14,
+     9,
+     5,
+     9,
+     8,
+     2
+    ]
+   },
+   {
+    "id": "Clare",
+    "mentions": 343,
+    "first_chapter": 12,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     1,
+     0,
+     0,
+     0,
+     0,
+     4,
+     16,
+     12,
+     6,
+     10,
+     7,
+     8,
+     6,
+     13,
+     10,
+     10,
+     3,
+     12,
+     3,
+     12,
+     7,
+     19,
+     13,
+     9,
+     11,
+     14,
+     3,
+     16,
+     17,
+     6,
+     4,
+     8,
+     6,
+     4,
+     5,
+     2,
+     0,
+     8,
+     2,
+     1,
+     4,
+     7,
+     13,
+     8,
+     2,
+     10,
+     9,
+     2
+    ]
+   },
+   {
+    "id": "Angel",
+    "mentions": 232,
+    "first_chapter": 2,
+    "by_chapter": [
+     0,
+     1,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     1,
+     16,
+     2,
+     2,
+     1,
+     2,
+     9,
+     2,
+     18,
+     19,
+     2,
+     2,
+     6,
+     2,
+     4,
+     5,
+     10,
+     6,
+     14,
+     9,
+     2,
+     1,
+     11,
+     5,
+     5,
+     2,
+     4,
+     6,
+     0,
+     4,
+     2,
+     7,
+     13,
+     1,
+     2,
+     2,
+     7,
+     0,
+     7,
+     1,
+     5,
+     11,
+     1
+    ]
+   },
+   {
+    "id": "Urberville",
+    "mentions": 179,
+    "first_chapter": 1,
+    "by_chapter": [
+     4,
+     1,
+     1,
+     1,
+     16,
+     9,
+     1,
+     11,
+     14,
+     5,
+     7,
+     7,
+     1,
+     1,
+     3,
+     0,
+     0,
+     0,
+     3,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     2,
+     1,
+     0,
+     0,
+     5,
+     1,
+     1,
+     4,
+     4,
+     1,
+     0,
+     1,
+     1,
+     1,
+     0,
+     1,
+     0,
+     0,
+     1,
+     9,
+     18,
+     5,
+     5,
+     1,
+     4,
+     8,
+     10,
+     0,
+     3,
+     3,
+     2,
+     1,
+     0,
+     1
+    ]
+   },
+   {
+    "id": "Durbeyfield",
+    "mentions": 141,
+    "first_chapter": 1,
+    "by_chapter": [
+     14,
+     7,
+     15,
+     17,
+     10,
+     6,
+     11,
+     1,
+     1,
+     0,
+     0,
+     2,
+     1,
+     2,
+     2,
+     3,
+     1,
+     0,
+     0,
+     0,
+     1,
+     0,
+     0,
+     1,
+     0,
+     0,
+     0,
+     1,
+     1,
+     2,
+     3,
+     2,
+     0,
+     0,
+     0,
+     0,
+     0,
+     10,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     2,
+     3,
+     8,
+     4,
+     6,
+     4,
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "id": "Marian",
+    "mentions": 114,
+    "first_chapter": 21,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     10,
+     1,
+     14,
+     0,
+     1,
+     0,
+     0,
+     1,
+     2,
+     1,
+     8,
+     0,
+     1,
+     3,
+     0,
+     0,
+     3,
+     0,
+     0,
+     3,
+     2,
+     14,
+     29,
+     1,
+     0,
+     0,
+     9,
+     3,
+     1,
+     0,
+     0,
+     6,
+     1,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "id": "Izz",
+    "mentions": 101,
+    "first_chapter": 21,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     10,
+     1,
+     10,
+     0,
+     1,
+     0,
+     0,
+     0,
+     1,
+     0,
+     4,
+     3,
+     1,
+     2,
+     0,
+     0,
+     0,
+     0,
+     0,
+     25,
+     1,
+     0,
+     18,
+     5,
+     2,
+     1,
+     5,
+     2,
+     4,
+     0,
+     0,
+     4,
+     1,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "id": "Crick",
+    "mentions": 57,
+    "first_chapter": 17,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     6,
+     1,
+     1,
+     3,
+     7,
+     4,
+     0,
+     2,
+     5,
+     0,
+     2,
+     1,
+     5,
+     0,
+     4,
+     8,
+     4,
+     0,
+     0,
+     0,
+     4,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "id": "Retty",
+    "mentions": 44,
+    "first_chapter": 19,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     1,
+     0,
+     12,
+     3,
+     8,
+     0,
+     1,
+     0,
+     1,
+     0,
+     2,
+     1,
+     3,
+     0,
+     1,
+     5,
+     1,
+     0,
+     2,
+     0,
+     0,
+     2,
+     0,
+     0,
+     1,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "id": "Trantridge",
+    "mentions": 43,
+    "first_chapter": 4,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     2,
+     3,
+     1,
+     1,
+     3,
+     0,
+     6,
+     5,
+     4,
+     1,
+     0,
+     1,
+     2,
+     0,
+     0,
+     1,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     1,
+     1,
+     0,
+     0,
+     0,
+     0,
+     0,
+     2,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     1,
+     0,
+     2,
+     0,
+     2,
+     2,
+     0,
+     1,
+     0,
+     0,
+     1,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "id": "Marlott",
+    "mentions": 42,
+    "first_chapter": 1,
+    "by_chapter": [
+     3,
+     3,
+     1,
+     2,
+     2,
+     2,
+     0,
+     0,
+     0,
+     1,
+     0,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     2,
+     0,
+     0,
+     1,
+     0,
+     0,
+     0,
+     0,
+     2,
+     0,
+     0,
+     1,
+     2,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     2,
+     2,
+     0,
+     3,
+     5,
+     0,
+     0,
+     0,
+     1,
+     0
+    ]
+   },
+   {
+    "id": "Joan",
+    "mentions": 38,
+    "first_chapter": 3,
+    "by_chapter": [
+     0,
+     0,
+     4,
+     2,
+     2,
+     2,
+     5,
+     0,
+     0,
+     0,
+     0,
+     1,
+     1,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     1,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     3,
+     0,
+     0,
+     1,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     4,
+     5,
+     2,
+     5,
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "id": "Talbothays",
+    "mentions": 35,
+    "first_chapter": 15,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     1,
+     0,
+     0,
+     2,
+     0,
+     0,
+     1,
+     0,
+     2,
+     1,
+     3,
+     1,
+     4,
+     2,
+     0,
+     1,
+     0,
+     1,
+     0,
+     2,
+     1,
+     0,
+     1,
+     0,
+     1,
+     1,
+     3,
+     0,
+     4,
+     0,
+     1,
+     0,
+     0,
+     0,
+     1,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     1,
+     0
+    ]
+   },
+   {
+    "id": "Huett",
+    "mentions": 29,
+    "first_chapter": 21,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     6,
+     2,
+     2,
+     0,
+     1,
+     0,
+     0,
+     0,
+     0,
+     0,
+     2,
+     1,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     3,
+     1,
+     0,
+     2,
+     1,
+     1,
+     0,
+     3,
+     1,
+     1,
+     0,
+     0,
+     1,
+     1,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   }
+  ],
+  "edges": [
+   {
+    "a": "Clare",
+    "b": "Tess",
+    "w": 115
+   },
+   {
+    "a": "Angel",
+    "b": "Clare",
+    "w": 73
+   },
+   {
+    "a": "Tess",
+    "b": "Urberville",
+    "w": 67
+   },
+   {
+    "a": "Durbeyfield",
+    "b": "Tess",
+    "w": 63
+   },
+   {
+    "a": "Angel",
+    "b": "Tess",
+    "w": 45
+   },
+   {
+    "a": "Marian",
+    "b": "Tess",
+    "w": 39
+   },
+   {
+    "a": "Izz",
+    "b": "Marian",
+    "w": 31
+   },
+   {
+    "a": "Izz",
+    "b": "Tess",
+    "w": 28
+   },
+   {
+    "a": "Huett",
+    "b": "Izz",
+    "w": 28
+   },
+   {
+    "a": "Clare",
+    "b": "Izz",
+    "w": 19
+   },
+   {
+    "a": "Marlott",
+    "b": "Tess",
+    "w": 18
+   },
+   {
+    "a": "Joan",
+    "b": "Tess",
+    "w": 17
+   },
+   {
+    "a": "Durbeyfield",
+    "b": "Urberville",
+    "w": 16
+   },
+   {
+    "a": "Tess",
+    "b": "Trantridge",
+    "w": 16
+   },
+   {
+    "a": "Durbeyfield",
+    "b": "Joan",
+    "w": 15
+   },
+   {
+    "a": "Crick",
+    "b": "Tess",
+    "w": 15
+   },
+   {
+    "a": "Huett",
+    "b": "Tess",
+    "w": 15
+   },
+   {
+    "a": "Marian",
+    "b": "Retty",
+    "w": 15
+   },
+   {
+    "a": "Clare",
+    "b": "Crick",
+    "w": 14
+   },
+   {
+    "a": "Clare",
+    "b": "Urberville",
+    "w": 14
+   },
+   {
+    "a": "Trantridge",
+    "b": "Urberville",
+    "w": 12
+   },
+   {
+    "a": "Clare",
+    "b": "Marian",
+    "w": 12
+   },
+   {
+    "a": "Clare",
+    "b": "Talbothays",
+    "w": 11
+   },
+   {
+    "a": "Huett",
+    "b": "Marian",
+    "w": 11
+   },
+   {
+    "a": "Talbothays",
+    "b": "Tess",
+    "w": 11
+   },
+   {
+    "a": "Retty",
+    "b": "Tess",
+    "w": 10
+   },
+   {
+    "a": "Angel",
+    "b": "Izz",
+    "w": 10
+   },
+   {
+    "a": "Izz",
+    "b": "Retty",
+    "w": 9
+   },
+   {
+    "a": "Durbeyfield",
+    "b": "Marlott",
+    "w": 8
+   },
+   {
+    "a": "Angel",
+    "b": "Talbothays",
+    "w": 7
+   },
+   {
+    "a": "Angel",
+    "b": "Crick",
+    "w": 7
+   },
+   {
+    "a": "Clare",
+    "b": "Retty",
+    "w": 7
+   },
+   {
+    "a": "Clare",
+    "b": "Marlott",
+    "w": 6
+   },
+   {
+    "a": "Angel",
+    "b": "Marian",
+    "w": 6
+   },
+   {
+    "a": "Clare",
+    "b": "Durbeyfield",
+    "w": 6
+   },
+   {
+    "a": "Durbeyfield",
+    "b": "Trantridge",
+    "w": 5
+   },
+   {
+    "a": "Marlott",
+    "b": "Urberville",
+    "w": 4
+   },
+   {
+    "a": "Angel",
+    "b": "Marlott",
+    "w": 4
+   },
+   {
+    "a": "Clare",
+    "b": "Huett",
+    "w": 4
+   },
+   {
+    "a": "Crick",
+    "b": "Retty",
+    "w": 4
+   },
+   {
+    "a": "Huett",
+    "b": "Retty",
+    "w": 4
+   },
+   {
+    "a": "Izz",
+    "b": "Talbothays",
+    "w": 4
+   },
+   {
+    "a": "Marian",
+    "b": "Talbothays",
+    "w": 4
+   },
+   {
+    "a": "Retty",
+    "b": "Talbothays",
+    "w": 3
+   },
+   {
+    "a": "Angel",
+    "b": "Urberville",
+    "w": 3
+   },
+   {
+    "a": "Joan",
+    "b": "Urberville",
+    "w": 2
+   },
+   {
+    "a": "Talbothays",
+    "b": "Urberville",
+    "w": 2
+   },
+   {
+    "a": "Crick",
+    "b": "Marian",
+    "w": 2
+   },
+   {
+    "a": "Crick",
+    "b": "Izz",
+    "w": 2
+   },
+   {
+    "a": "Durbeyfield",
+    "b": "Marian",
+    "w": 2
+   },
+   {
+    "a": "Angel",
+    "b": "Retty",
+    "w": 2
+   },
+   {
+    "a": "Crick",
+    "b": "Talbothays",
+    "w": 2
+   },
+   {
+    "a": "Angel",
+    "b": "Huett",
+    "w": 2
+   },
+   {
+    "a": "Angel",
+    "b": "Durbeyfield",
+    "w": 2
+   },
+   {
+    "a": "Marian",
+    "b": "Trantridge",
+    "w": 2
+   },
+   {
+    "a": "Izz",
+    "b": "Trantridge",
+    "w": 2
+   },
+   {
+    "a": "Joan",
+    "b": "Marlott",
+    "w": 2
+   }
+  ],
+  "method": "Name mentions; two characters are linked when named in the same paragraph (2+ times). Names found automatically: the most-named capitalised words, which can include places."
+ }
+}

@@ -1,0 +1,443 @@
+{
+ "slug": "a-dolls-house",
+ "source": {
+  "name": "Project Gutenberg",
+  "id": 15492,
+  "title": "A Doll's House",
+  "url": "https://www.gutenberg.org/ebooks/15492"
+ },
+ "method": "full-text",
+ "auto": true,
+ "role": "page",
+ "label": null,
+ "words": 26908,
+ "sentences": 2613,
+ "hours_silent": 1.8,
+ "hours_aloud": 3.0,
+ "difficulty": {
+  "fk_grade": 3.6,
+  "words_per_sentence": 10.3,
+  "median_sentence": 8,
+  "long_sentence_share": 0.011,
+  "syllables_per_word": 1.29
+ },
+ "sentence_hist": [
+  0.3203,
+  0.3085,
+  0.176,
+  0.0896,
+  0.0448,
+  0.0276,
+  0.0241,
+  0.0065,
+  0.0027
+ ],
+ "dialogue_share": 0.001,
+ "generated": "2026-12-10",
+ "vocabulary": {
+  "unique_words": 2462,
+  "ttr_1000": 0.347,
+  "rare_share": 0.0437,
+  "distinctive": [
+   {
+    "w": "skylark",
+    "n": 8
+   },
+   {
+    "w": "shuts",
+    "n": 17
+   },
+   {
+    "w": "shawl",
+    "n": 8
+   },
+   {
+    "w": "doorway",
+    "n": 10
+   },
+   {
+    "w": "morrow",
+    "n": 8
+   },
+   {
+    "w": "stove",
+    "n": 13
+   },
+   {
+    "w": "cloak",
+    "n": 9
+   },
+   {
+    "w": "sofa",
+    "n": 10
+   },
+   {
+    "w": "papa",
+    "n": 12
+   },
+   {
+    "w": "darling",
+    "n": 10
+   },
+   {
+    "w": "dear",
+    "n": 47
+   },
+   {
+    "w": "assure",
+    "n": 9
+   },
+   {
+    "w": "suppose",
+    "n": 28
+   },
+   {
+    "w": "ought",
+    "n": 17
+   },
+   {
+    "w": "sits",
+    "n": 11
+   },
+   {
+    "w": "altogether",
+    "n": 8
+   },
+   {
+    "w": "sake",
+    "n": 17
+   },
+   {
+    "w": "door",
+    "n": 79
+   },
+   {
+    "w": "smiling",
+    "n": 9
+   },
+   {
+    "w": "nonsense",
+    "n": 8
+   },
+   {
+    "w": "opens",
+    "n": 13
+   },
+   {
+    "w": "fancy",
+    "n": 10
+   },
+   {
+    "w": "hall",
+    "n": 33
+   },
+   {
+    "w": "courage",
+    "n": 9
+   }
+  ],
+  "words_to_know": [
+   {
+    "w": "skylark",
+    "n": 8
+   },
+   {
+    "w": "shawl",
+    "n": 8
+   },
+   {
+    "w": "dreadfully",
+    "n": 6
+   },
+   {
+    "w": "humming",
+    "n": 5
+   },
+   {
+    "w": "horrid",
+    "n": 5
+   },
+   {
+    "w": "wreckage",
+    "n": 4
+   },
+   {
+    "w": "thoughtless",
+    "n": 4
+   },
+   {
+    "w": "tambourine",
+    "n": 4
+   },
+   {
+    "w": "shipwrecked",
+    "n": 4
+   },
+   {
+    "w": "macaroons",
+    "n": 4
+   },
+   {
+    "w": "frighten",
+    "n": 4
+   },
+   {
+    "w": "discrepancy",
+    "n": 4
+   },
+   {
+    "w": "tosses",
+    "n": 3
+   },
+   {
+    "w": "tiresome",
+    "n": 3
+   },
+   {
+    "w": "spendthrift",
+    "n": 3
+   },
+   {
+    "w": "obstinate",
+    "n": 3
+   },
+   {
+    "w": "maids",
+    "n": 3
+   },
+   {
+    "w": "macaroon",
+    "n": 3
+   },
+   {
+    "w": "imprudent",
+    "n": 3
+   },
+   {
+    "w": "housekeeping",
+    "n": 3
+   },
+   {
+    "w": "doubly",
+    "n": 3
+   },
+   {
+    "w": "domino",
+    "n": 3
+   },
+   {
+    "w": "disagreeable",
+    "n": 3
+   },
+   {
+    "w": "darlings",
+    "n": 3
+   },
+   {
+    "w": "admirer",
+    "n": 3
+   }
+  ]
+ },
+ "chapters": [
+  {
+   "n": 1,
+   "label": "Whole book",
+   "title": null,
+   "words": 26908,
+   "aloud_min": 179,
+   "silent_min": 108
+  }
+ ],
+ "first_line": "E-text prepared by Ted Garvin, David Garcia, and the Project Gutenberg Online Distributed Proofreading Team",
+ "arc": {
+  "points": [
+   1.046,
+   1.199,
+   1.239,
+   1.316,
+   1.315,
+   1.446,
+   1.544,
+   1.384,
+   1.172,
+   1.062,
+   0.834,
+   0.766,
+   0.6,
+   0.515,
+   0.415,
+   0.343,
+   0.453,
+   0.719,
+   0.9,
+   1.079,
+   1.084,
+   1.207,
+   1.256,
+   1.258,
+   1.122,
+   0.9,
+   0.514,
+   0.198,
+   -0.102,
+   -0.324,
+   -0.72,
+   -1.107,
+   -1.446,
+   -1.624,
+   -1.733,
+   -1.757,
+   -1.844,
+   -1.942,
+   -2.001,
+   -1.841,
+   -1.552,
+   -1.319,
+   -1.07,
+   -0.889,
+   -0.777,
+   -0.655,
+   -0.518,
+   -0.43,
+   -0.478,
+   -0.494,
+   -0.46,
+   -0.494,
+   -0.556,
+   -0.506,
+   -0.433,
+   -0.369,
+   -0.385,
+   -0.402,
+   -0.587,
+   -0.729,
+   -0.845,
+   -0.87,
+   -0.985,
+   -1.096,
+   -1.155,
+   -1.103,
+   -1.006,
+   -0.871,
+   -0.771,
+   -0.703,
+   -0.557,
+   -0.32,
+   -0.016,
+   0.343,
+   0.629,
+   0.908,
+   1.193,
+   1.386,
+   1.588,
+   1.638,
+   1.597,
+   1.576,
+   1.332,
+   1.184,
+   1.013,
+   0.789,
+   0.639,
+   0.515,
+   0.444,
+   0.391,
+   0.098,
+   -0.035,
+   -0.243,
+   -0.443,
+   -0.506,
+   -0.459,
+   -0.534,
+   -0.642,
+   -0.766,
+   -0.678
+  ],
+  "chapter_marks": [
+   0.0
+  ],
+  "method": "VADER sentence sentiment, 100 equal slices, smoothed, z-scored"
+ },
+ "cast": {
+  "nodes": [
+   {
+    "id": "Torvald",
+    "mentions": 126,
+    "first_chapter": 1,
+    "by_chapter": [
+     126
+    ]
+   },
+   {
+    "id": "Nora",
+    "mentions": 124,
+    "first_chapter": 1,
+    "by_chapter": [
+     124
+    ]
+   },
+   {
+    "id": "Christine",
+    "mentions": 51,
+    "first_chapter": 1,
+    "by_chapter": [
+     51
+    ]
+   },
+   {
+    "id": "Rank",
+    "mentions": 45,
+    "first_chapter": 1,
+    "by_chapter": [
+     45
+    ]
+   },
+   {
+    "id": "Krogstad",
+    "mentions": 31,
+    "first_chapter": 1,
+    "by_chapter": [
+     31
+    ]
+   }
+  ],
+  "edges": [
+   {
+    "a": "Christine",
+    "b": "Torvald",
+    "w": 13
+   },
+   {
+    "a": "Rank",
+    "b": "Torvald",
+    "w": 11
+   },
+   {
+    "a": "Christine",
+    "b": "Rank",
+    "w": 4
+   },
+   {
+    "a": "Nora",
+    "b": "Rank",
+    "w": 3
+   },
+   {
+    "a": "Krogstad",
+    "b": "Nora",
+    "w": 3
+   },
+   {
+    "a": "Nora",
+    "b": "Torvald",
+    "w": 2
+   },
+   {
+    "a": "Krogstad",
+    "b": "Torvald",
+    "w": 2
+   }
+  ],
+  "method": "Name mentions; two characters are linked when named in the same paragraph (2+ times). Names found automatically: the most-named capitalised words, which can include places."
+ }
+}

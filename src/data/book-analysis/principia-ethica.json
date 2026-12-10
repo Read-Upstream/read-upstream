@@ -1,0 +1,644 @@
+{
+ "slug": "principia-ethica",
+ "source": {
+  "name": "Project Gutenberg",
+  "id": 53430,
+  "title": "Principia Ethica",
+  "url": "https://www.gutenberg.org/ebooks/53430"
+ },
+ "method": "full-text",
+ "auto": true,
+ "role": "page",
+ "label": null,
+ "words": 91416,
+ "sentences": 2532,
+ "hours_silent": 6.1,
+ "hours_aloud": 10.2,
+ "difficulty": {
+  "fk_grade": 16.2,
+  "words_per_sentence": 36.1,
+  "median_sentence": 32.0,
+  "long_sentence_share": 0.336,
+  "syllables_per_word": 1.5
+ },
+ "sentence_hist": [
+  0.0186,
+  0.0434,
+  0.0679,
+  0.1023,
+  0.1193,
+  0.1216,
+  0.2085,
+  0.1291,
+  0.1892
+ ],
+ "dialogue_share": 0.008,
+ "generated": "2026-12-10",
+ "vocabulary": {
+  "unique_words": 3714,
+  "ttr_1000": 0.311,
+  "rare_share": 0.0179,
+  "distinctive": [
+   {
+    "w": "supersensible",
+    "n": 28
+   },
+   {
+    "w": "shewn",
+    "n": 24
+   },
+   {
+    "w": "shews",
+    "n": 11
+   },
+   {
+    "w": "wholes",
+    "n": 44
+   },
+   {
+    "w": "shewing",
+    "n": 15
+   },
+   {
+    "w": "shew",
+    "n": 70
+   },
+   {
+    "w": "unities",
+    "n": 9
+   },
+   {
+    "w": "metaphysicians",
+    "n": 11
+   },
+   {
+    "w": "indefinable",
+    "n": 28
+   },
+   {
+    "w": "naturalistic",
+    "n": 92
+   },
+   {
+    "w": "rightness",
+    "n": 18
+   },
+   {
+    "w": "moralists",
+    "n": 9
+   },
+   {
+    "w": "unmixed",
+    "n": 9
+   },
+   {
+    "w": "fallacy",
+    "n": 103
+   },
+   {
+    "w": "supposition",
+    "n": 26
+   },
+   {
+    "w": "intrinsic",
+    "n": 130
+   },
+   {
+    "w": "plausibility",
+    "n": 14
+   },
+   {
+    "w": "hedonistic",
+    "n": 15
+   },
+   {
+    "w": "predicate",
+    "n": 27
+   },
+   {
+    "w": "metaphysical",
+    "n": 62
+   },
+   {
+    "w": "cognition",
+    "n": 76
+   },
+   {
+    "w": "fallacious",
+    "n": 14
+   },
+   {
+    "w": "propositions",
+    "n": 37
+   },
+   {
+    "w": "volition",
+    "n": 21
+   }
+  ],
+  "words_to_know": [
+   {
+    "w": "fallacy",
+    "n": 103
+   },
+   {
+    "w": "naturalistic",
+    "n": 92
+   },
+   {
+    "w": "metaphysical",
+    "n": 62
+   },
+   {
+    "w": "wholes",
+    "n": 44
+   },
+   {
+    "w": "contemplation",
+    "n": 38
+   },
+   {
+    "w": "propositions",
+    "n": 37
+   },
+   {
+    "w": "indefinable",
+    "n": 28
+   },
+   {
+    "w": "willed",
+    "n": 27
+   },
+   {
+    "w": "predicate",
+    "n": 27
+   },
+   {
+    "w": "supposition",
+    "n": 26
+   },
+   {
+    "w": "supposing",
+    "n": 26
+   },
+   {
+    "w": "intrinsically",
+    "n": 26
+   },
+   {
+    "w": "denote",
+    "n": 25
+   },
+   {
+    "w": "volition",
+    "n": 21
+   },
+   {
+    "w": "attainment",
+    "n": 19
+   },
+   {
+    "w": "rightness",
+    "n": 18
+   },
+   {
+    "w": "observance",
+    "n": 17
+   },
+   {
+    "w": "hedonistic",
+    "n": 15
+   },
+   {
+    "w": "expedient",
+    "n": 15
+   },
+   {
+    "w": "conducive",
+    "n": 15
+   },
+   {
+    "w": "plausibility",
+    "n": 14
+   },
+   {
+    "w": "fallacious",
+    "n": 14
+   },
+   {
+    "w": "dispositions",
+    "n": 14
+   },
+   {
+    "w": "virtuous",
+    "n": 12
+   },
+   {
+    "w": "utilitarian",
+    "n": 12
+   },
+   {
+    "w": "infer",
+    "n": 12
+   },
+   {
+    "w": "attainable",
+    "n": 12
+   },
+   {
+    "w": "inference",
+    "n": 11
+   },
+   {
+    "w": "expediency",
+    "n": 11
+   },
+   {
+    "w": "eternally",
+    "n": 11
+   }
+  ]
+ },
+ "chapters": [
+  {
+   "n": 1,
+   "label": "CHAPTER I.",
+   "title": null,
+   "words": 14996,
+   "aloud_min": 100,
+   "silent_min": 60
+  },
+  {
+   "n": 2,
+   "label": "CHAPTER II.",
+   "title": null,
+   "words": 8798,
+   "aloud_min": 59,
+   "silent_min": 35
+  },
+  {
+   "n": 3,
+   "label": "CHAPTER III.",
+   "title": null,
+   "words": 20389,
+   "aloud_min": 136,
+   "silent_min": 82
+  },
+  {
+   "n": 4,
+   "label": "CHAPTER IV.",
+   "title": null,
+   "words": 12108,
+   "aloud_min": 81,
+   "silent_min": 48
+  },
+  {
+   "n": 5,
+   "label": "CHAPTER V.",
+   "title": null,
+   "words": 16234,
+   "aloud_min": 108,
+   "silent_min": 65
+  },
+  {
+   "n": 6,
+   "label": "CHAPTER VI.",
+   "title": null,
+   "words": 18049,
+   "aloud_min": 120,
+   "silent_min": 72
+  },
+  {
+   "n": 7,
+   "label": "Chapter I.",
+   "title": ", his conclusions would not be ethical. On the other hand,",
+   "words": 842,
+   "aloud_min": 6,
+   "silent_min": 3
+  }
+ ],
+ "first_line": "=1.= It is very easy to point out some among our every-day judgments, with the truth of which Ethics is undoubtedly concerned.",
+ "arc": {
+  "points": [
+   -0.885,
+   -0.786,
+   -0.649,
+   -0.512,
+   -0.387,
+   -0.167,
+   -0.026,
+   0.069,
+   0.118,
+   0.121,
+   0.092,
+   -0.032,
+   -0.237,
+   -0.507,
+   -0.767,
+   -0.909,
+   -0.991,
+   -1.054,
+   -1.089,
+   -1.107,
+   -1.096,
+   -1.002,
+   -0.83,
+   -0.687,
+   -0.614,
+   -0.593,
+   -0.534,
+   -0.488,
+   -0.433,
+   -0.362,
+   -0.283,
+   -0.224,
+   -0.139,
+   -0.052,
+   0.106,
+   0.216,
+   0.345,
+   0.459,
+   0.583,
+   0.662,
+   0.712,
+   0.745,
+   0.749,
+   0.688,
+   0.628,
+   0.536,
+   0.419,
+   0.297,
+   0.136,
+   0.013,
+   -0.112,
+   -0.18,
+   -0.191,
+   -0.185,
+   -0.195,
+   -0.175,
+   -0.151,
+   -0.056,
+   -0.027,
+   -0.023,
+   -0.083,
+   -0.236,
+   -0.405,
+   -0.528,
+   -0.599,
+   -0.694,
+   -0.809,
+   -0.826,
+   -0.755,
+   -0.615,
+   -0.386,
+   -0.101,
+   0.229,
+   0.467,
+   0.768,
+   1.098,
+   1.366,
+   1.561,
+   1.776,
+   2.003,
+   2.216,
+   2.354,
+   2.521,
+   2.553,
+   2.476,
+   2.344,
+   2.152,
+   1.772,
+   1.272,
+   0.701,
+   0.137,
+   -0.412,
+   -0.861,
+   -1.225,
+   -1.515,
+   -1.674,
+   -1.766,
+   -1.787,
+   -1.754,
+   -1.692
+  ],
+  "chapter_marks": [
+   0.0,
+   16.4,
+   26.03,
+   48.33,
+   61.58,
+   79.34,
+   99.08
+  ],
+  "method": "VADER sentence sentiment, 100 equal slices, smoothed, z-scored"
+ },
+ "cast": {
+  "nodes": [
+   {
+    "id": "Ethics",
+    "mentions": 239,
+    "first_chapter": 1,
+    "by_chapter": [
+     57,
+     48,
+     17,
+     51,
+     43,
+     18,
+     5
+    ]
+   },
+   {
+    "id": "Hedonism",
+    "mentions": 85,
+    "first_chapter": 1,
+    "by_chapter": [
+     2,
+     5,
+     61,
+     1,
+     5,
+     11,
+     0
+    ]
+   },
+   {
+    "id": "Mill",
+    "mentions": 85,
+    "first_chapter": 1,
+    "by_chapter": [
+     1,
+     1,
+     80,
+     1,
+     1,
+     1,
+     0
+    ]
+   },
+   {
+    "id": "Sidgwick",
+    "mentions": 63,
+    "first_chapter": 1,
+    "by_chapter": [
+     9,
+     0,
+     48,
+     0,
+     1,
+     5,
+     0
+    ]
+   },
+   {
+    "id": "Spencer",
+    "mentions": 60,
+    "first_chapter": 1,
+    "by_chapter": [
+     1,
+     56,
+     1,
+     0,
+     0,
+     1,
+     1
+    ]
+   },
+   {
+    "id": "Prof",
+    "mentions": 47,
+    "first_chapter": 1,
+    "by_chapter": [
+     7,
+     0,
+     35,
+     3,
+     0,
+     2,
+     0
+    ]
+   },
+   {
+    "id": "Egoism",
+    "mentions": 47,
+    "first_chapter": 3,
+    "by_chapter": [
+     0,
+     0,
+     42,
+     0,
+     1,
+     4,
+     0
+    ]
+   },
+   {
+    "id": "Kant",
+    "mentions": 22,
+    "first_chapter": 4,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     10,
+     9,
+     2,
+     1
+    ]
+   }
+  ],
+  "edges": [
+   {
+    "a": "Prof",
+    "b": "Sidgwick",
+    "w": 21
+   },
+   {
+    "a": "Hedonism",
+    "b": "Mill",
+    "w": 20
+   },
+   {
+    "a": "Hedonism",
+    "b": "Sidgwick",
+    "w": 13
+   },
+   {
+    "a": "Ethics",
+    "b": "Hedonism",
+    "w": 13
+   },
+   {
+    "a": "Mill",
+    "b": "Sidgwick",
+    "w": 10
+   },
+   {
+    "a": "Ethics",
+    "b": "Spencer",
+    "w": 9
+   },
+   {
+    "a": "Egoism",
+    "b": "Hedonism",
+    "w": 8
+   },
+   {
+    "a": "Egoism",
+    "b": "Sidgwick",
+    "w": 8
+   },
+   {
+    "a": "Ethics",
+    "b": "Sidgwick",
+    "w": 7
+   },
+   {
+    "a": "Ethics",
+    "b": "Prof",
+    "w": 6
+   },
+   {
+    "a": "Egoism",
+    "b": "Ethics",
+    "w": 6
+   },
+   {
+    "a": "Ethics",
+    "b": "Kant",
+    "w": 6
+   },
+   {
+    "a": "Hedonism",
+    "b": "Prof",
+    "w": 5
+   },
+   {
+    "a": "Ethics",
+    "b": "Mill",
+    "w": 5
+   },
+   {
+    "a": "Egoism",
+    "b": "Prof",
+    "w": 5
+   },
+   {
+    "a": "Mill",
+    "b": "Prof",
+    "w": 3
+   },
+   {
+    "a": "Hedonism",
+    "b": "Spencer",
+    "w": 2
+   },
+   {
+    "a": "Egoism",
+    "b": "Mill",
+    "w": 2
+   }
+  ],
+  "method": "Name mentions; two characters are linked when named in the same paragraph (2+ times). Names found automatically: the most-named capitalised words, which can include places."
+ }
+}

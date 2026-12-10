@@ -1,0 +1,1019 @@
+{
+ "slug": "the-idiot",
+ "source": {
+  "name": "Project Gutenberg",
+  "id": 2638,
+  "title": "The Idiot",
+  "url": "https://www.gutenberg.org/ebooks/2638"
+ },
+ "method": "full-text",
+ "auto": true,
+ "role": "page",
+ "label": null,
+ "words": 244607,
+ "sentences": 14940,
+ "hours_silent": 16.3,
+ "hours_aloud": 27.2,
+ "difficulty": {
+  "fk_grade": 7.1,
+  "words_per_sentence": 16.4,
+  "median_sentence": 13.0,
+  "long_sentence_share": 0.055,
+  "syllables_per_word": 1.38
+ },
+ "sentence_hist": [
+  0.1473,
+  0.2404,
+  0.1944,
+  0.1413,
+  0.0948,
+  0.0644,
+  0.0683,
+  0.0283,
+  0.0208
+ ],
+ "dialogue_share": 0.468,
+ "generated": "2026-12-10",
+ "vocabulary": {
+  "unique_words": 10069,
+  "ttr_1000": 0.403,
+  "rare_share": 0.0293,
+  "distinctive": [
+   {
+    "w": "inquiringly",
+    "n": 8
+   },
+   {
+    "w": "disagreeably",
+    "n": 8
+   },
+   {
+    "w": "roubles",
+    "n": 119
+   },
+   {
+    "w": "presentiment",
+    "n": 10
+   },
+   {
+    "w": "haughtily",
+    "n": 12
+   },
+   {
+    "w": "irritably",
+    "n": 10
+   },
+   {
+    "w": "murmured",
+    "n": 38
+   },
+   {
+    "w": "dignitary",
+    "n": 22
+   },
+   {
+    "w": "revoir",
+    "n": 18
+   },
+   {
+    "w": "drily",
+    "n": 9
+   },
+   {
+    "w": "absently",
+    "n": 8
+   },
+   {
+    "w": "recollected",
+    "n": 12
+   },
+   {
+    "w": "trembled",
+    "n": 31
+   },
+   {
+    "w": "blackguard",
+    "n": 9
+   },
+   {
+    "w": "gazed",
+    "n": 53
+   },
+   {
+    "w": "quarrelled",
+    "n": 13
+   },
+   {
+    "w": "stammered",
+    "n": 11
+   },
+   {
+    "w": "gaiters",
+    "n": 8
+   },
+   {
+    "w": "rouble",
+    "n": 10
+   },
+   {
+    "w": "exclamations",
+    "n": 10
+   },
+   {
+    "w": "dreadfully",
+    "n": 32
+   },
+   {
+    "w": "timidly",
+    "n": 13
+   },
+   {
+    "w": "muttered",
+    "n": 39
+   },
+   {
+    "w": "verandah",
+    "n": 23
+   }
+  ],
+  "words_to_know": [
+   {
+    "w": "roubles",
+    "n": 119
+   },
+   {
+    "w": "gazed",
+    "n": 53
+   },
+   {
+    "w": "trembling",
+    "n": 46
+   },
+   {
+    "w": "muttered",
+    "n": 39
+   },
+   {
+    "w": "murmured",
+    "n": 38
+   },
+   {
+    "w": "agitation",
+    "n": 37
+   },
+   {
+    "w": "astonished",
+    "n": 35
+   },
+   {
+    "w": "gazing",
+    "n": 34
+   },
+   {
+    "w": "dreadfully",
+    "n": 32
+   },
+   {
+    "w": "trembled",
+    "n": 31
+   },
+   {
+    "w": "glanced",
+    "n": 31
+   },
+   {
+    "w": "amazement",
+    "n": 29
+   },
+   {
+    "w": "intently",
+    "n": 27
+   },
+   {
+    "w": "hurriedly",
+    "n": 27
+   },
+   {
+    "w": "hedgehog",
+    "n": 24
+   },
+   {
+    "w": "verandah",
+    "n": 23
+   },
+   {
+    "w": "indignation",
+    "n": 23
+   },
+   {
+    "w": "impatiently",
+    "n": 23
+   },
+   {
+    "w": "blushed",
+    "n": 23
+   },
+   {
+    "w": "reproach",
+    "n": 22
+   },
+   {
+    "w": "dignitary",
+    "n": 22
+   },
+   {
+    "w": "exclaimed",
+    "n": 21
+   },
+   {
+    "w": "blushing",
+    "n": 21
+   },
+   {
+    "w": "doubtless",
+    "n": 20
+   },
+   {
+    "w": "astonishment",
+    "n": 20
+   },
+   {
+    "w": "revoir",
+    "n": 18
+   },
+   {
+    "w": "frowned",
+    "n": 18
+   },
+   {
+    "w": "impatience",
+    "n": 17
+   },
+   {
+    "w": "flushed",
+    "n": 17
+   },
+   {
+    "w": "excepting",
+    "n": 17
+   }
+  ]
+ },
+ "chapters": [
+  {
+   "n": 1,
+   "label": "PART I",
+   "title": null,
+   "words": 68115,
+   "aloud_min": 454,
+   "silent_min": 272
+  },
+  {
+   "n": 2,
+   "label": "PART II",
+   "title": null,
+   "words": 56727,
+   "aloud_min": 378,
+   "silent_min": 227
+  },
+  {
+   "n": 3,
+   "label": "PART III",
+   "title": null,
+   "words": 56080,
+   "aloud_min": 374,
+   "silent_min": 224
+  },
+  {
+   "n": 4,
+   "label": "PART IV",
+   "title": null,
+   "words": 63685,
+   "aloud_min": 425,
+   "silent_min": 255
+  }
+ ],
+ "first_line": "Towards the end of November, during a thaw, at nine o’clock one morning, a train on the Warsaw and Petersburg railway was approaching the latter city at full speed.",
+ "arc": {
+  "points": [
+   2.864,
+   2.903,
+   2.805,
+   2.705,
+   2.656,
+   2.657,
+   2.448,
+   2.144,
+   1.672,
+   1.168,
+   0.669,
+   0.322,
+   -0.015,
+   -0.377,
+   -0.635,
+   -0.801,
+   -0.902,
+   -0.815,
+   -0.653,
+   -0.478,
+   -0.363,
+   -0.213,
+   -0.101,
+   -0.09,
+   -0.085,
+   -0.082,
+   -0.135,
+   -0.24,
+   -0.339,
+   -0.44,
+   -0.561,
+   -0.603,
+   -0.574,
+   -0.524,
+   -0.429,
+   -0.353,
+   -0.283,
+   -0.19,
+   -0.093,
+   -0.029,
+   -0.031,
+   -0.06,
+   -0.089,
+   -0.197,
+   -0.293,
+   -0.328,
+   -0.325,
+   -0.353,
+   -0.328,
+   -0.287,
+   -0.205,
+   -0.097,
+   0.081,
+   0.236,
+   0.324,
+   0.239,
+   0.227,
+   0.124,
+   -0.009,
+   -0.249,
+   -0.55,
+   -0.905,
+   -1.221,
+   -1.461,
+   -1.548,
+   -1.698,
+   -1.665,
+   -1.577,
+   -1.445,
+   -1.303,
+   -1.113,
+   -0.914,
+   -0.77,
+   -0.704,
+   -0.596,
+   -0.637,
+   -0.694,
+   -0.692,
+   -0.516,
+   -0.355,
+   -0.226,
+   -0.048,
+   0.211,
+   0.412,
+   0.651,
+   0.913,
+   1.148,
+   1.108,
+   1.042,
+   0.974,
+   0.822,
+   0.602,
+   0.45,
+   0.302,
+   0.103,
+   -0.101,
+   -0.165,
+   -0.227,
+   -0.296,
+   -0.301
+  ],
+  "chapter_marks": [
+   0.0,
+   27.85,
+   51.04,
+   73.96
+  ],
+  "method": "VADER sentence sentiment, 100 equal slices, smoothed, z-scored"
+ },
+ "cast": {
+  "nodes": [
+   {
+    "id": "Aglaya",
+    "mentions": 486,
+    "first_chapter": 1,
+    "by_chapter": [
+     70,
+     70,
+     123,
+     223
+    ]
+   },
+   {
+    "id": "Nastasia",
+    "mentions": 417,
+    "first_chapter": 1,
+    "by_chapter": [
+     256,
+     26,
+     11,
+     124
+    ]
+   },
+   {
+    "id": "Rogojin",
+    "mentions": 396,
+    "first_chapter": 1,
+    "by_chapter": [
+     108,
+     96,
+     65,
+     127
+    ]
+   },
+   {
+    "id": "Gania",
+    "mentions": 378,
+    "first_chapter": 1,
+    "by_chapter": [
+     229,
+     37,
+     13,
+     99
+    ]
+   },
+   {
+    "id": "Lebedeff",
+    "mentions": 377,
+    "first_chapter": 1,
+    "by_chapter": [
+     26,
+     149,
+     90,
+     112
+    ]
+   },
+   {
+    "id": "Philipovna",
+    "mentions": 251,
+    "first_chapter": 1,
+    "by_chapter": [
+     167,
+     18,
+     5,
+     61
+    ]
+   },
+   {
+    "id": "Colia",
+    "mentions": 237,
+    "first_chapter": 1,
+    "by_chapter": [
+     45,
+     69,
+     48,
+     75
+    ]
+   },
+   {
+    "id": "Evgenie",
+    "mentions": 227,
+    "first_chapter": 2,
+    "by_chapter": [
+     0,
+     65,
+     103,
+     59
+    ]
+   },
+   {
+    "id": "Hippolyte",
+    "mentions": 213,
+    "first_chapter": 1,
+    "by_chapter": [
+     9,
+     50,
+     79,
+     75
+    ]
+   },
+   {
+    "id": "Epanchin",
+    "mentions": 206,
+    "first_chapter": 1,
+    "by_chapter": [
+     73,
+     83,
+     20,
+     30
+    ]
+   },
+   {
+    "id": "Lizabetha",
+    "mentions": 185,
+    "first_chapter": 1,
+    "by_chapter": [
+     2,
+     75,
+     40,
+     68
+    ]
+   },
+   {
+    "id": "Prokofievna",
+    "mentions": 179,
+    "first_chapter": 1,
+    "by_chapter": [
+     7,
+     75,
+     36,
+     61
+    ]
+   },
+   {
+    "id": "Pavlovitch",
+    "mentions": 159,
+    "first_chapter": 2,
+    "by_chapter": [
+     0,
+     50,
+     73,
+     36
+    ]
+   },
+   {
+    "id": "Muishkin",
+    "mentions": 132,
+    "first_chapter": 1,
+    "by_chapter": [
+     36,
+     51,
+     13,
+     32
+    ]
+   }
+  ],
+  "edges": [
+   {
+    "a": "Nastasia",
+    "b": "Philipovna",
+    "w": 223
+   },
+   {
+    "a": "Lizabetha",
+    "b": "Prokofievna",
+    "w": 163
+   },
+   {
+    "a": "Evgenie",
+    "b": "Pavlovitch",
+    "w": 148
+   },
+   {
+    "a": "Nastasia",
+    "b": "Rogojin",
+    "w": 57
+   },
+   {
+    "a": "Gania",
+    "b": "Nastasia",
+    "w": 51
+   },
+   {
+    "a": "Philipovna",
+    "b": "Rogojin",
+    "w": 38
+   },
+   {
+    "a": "Aglaya",
+    "b": "Evgenie",
+    "w": 36
+   },
+   {
+    "a": "Gania",
+    "b": "Philipovna",
+    "w": 35
+   },
+   {
+    "a": "Aglaya",
+    "b": "Nastasia",
+    "w": 33
+   },
+   {
+    "a": "Aglaya",
+    "b": "Pavlovitch",
+    "w": 30
+   },
+   {
+    "a": "Aglaya",
+    "b": "Lizabetha",
+    "w": 29
+   },
+   {
+    "a": "Colia",
+    "b": "Lebedeff",
+    "w": 29
+   },
+   {
+    "a": "Aglaya",
+    "b": "Prokofievna",
+    "w": 28
+   },
+   {
+    "a": "Aglaya",
+    "b": "Epanchin",
+    "w": 26
+   },
+   {
+    "a": "Lebedeff",
+    "b": "Rogojin",
+    "w": 23
+   },
+   {
+    "a": "Gania",
+    "b": "Rogojin",
+    "w": 23
+   },
+   {
+    "a": "Evgenie",
+    "b": "Lizabetha",
+    "w": 23
+   },
+   {
+    "a": "Colia",
+    "b": "Hippolyte",
+    "w": 22
+   },
+   {
+    "a": "Epanchin",
+    "b": "Nastasia",
+    "w": 21
+   },
+   {
+    "a": "Evgenie",
+    "b": "Prokofievna",
+    "w": 21
+   },
+   {
+    "a": "Epanchin",
+    "b": "Gania",
+    "w": 20
+   },
+   {
+    "a": "Aglaya",
+    "b": "Philipovna",
+    "w": 20
+   },
+   {
+    "a": "Aglaya",
+    "b": "Gania",
+    "w": 20
+   },
+   {
+    "a": "Colia",
+    "b": "Gania",
+    "w": 20
+   },
+   {
+    "a": "Aglaya",
+    "b": "Rogojin",
+    "w": 19
+   },
+   {
+    "a": "Hippolyte",
+    "b": "Lebedeff",
+    "w": 19
+   },
+   {
+    "a": "Lebedeff",
+    "b": "Nastasia",
+    "w": 17
+   },
+   {
+    "a": "Epanchin",
+    "b": "Prokofievna",
+    "w": 17
+   },
+   {
+    "a": "Gania",
+    "b": "Hippolyte",
+    "w": 17
+   },
+   {
+    "a": "Lizabetha",
+    "b": "Pavlovitch",
+    "w": 17
+   },
+   {
+    "a": "Lebedeff",
+    "b": "Philipovna",
+    "w": 16
+   },
+   {
+    "a": "Epanchin",
+    "b": "Philipovna",
+    "w": 16
+   },
+   {
+    "a": "Lebedeff",
+    "b": "Muishkin",
+    "w": 16
+   },
+   {
+    "a": "Pavlovitch",
+    "b": "Prokofievna",
+    "w": 16
+   },
+   {
+    "a": "Epanchin",
+    "b": "Lizabetha",
+    "w": 15
+   },
+   {
+    "a": "Evgenie",
+    "b": "Hippolyte",
+    "w": 15
+   },
+   {
+    "a": "Epanchin",
+    "b": "Evgenie",
+    "w": 14
+   },
+   {
+    "a": "Colia",
+    "b": "Evgenie",
+    "w": 14
+   },
+   {
+    "a": "Colia",
+    "b": "Pavlovitch",
+    "w": 14
+   },
+   {
+    "a": "Epanchin",
+    "b": "Muishkin",
+    "w": 13
+   },
+   {
+    "a": "Hippolyte",
+    "b": "Rogojin",
+    "w": 13
+   },
+   {
+    "a": "Muishkin",
+    "b": "Rogojin",
+    "w": 12
+   },
+   {
+    "a": "Epanchin",
+    "b": "Pavlovitch",
+    "w": 12
+   },
+   {
+    "a": "Aglaya",
+    "b": "Colia",
+    "w": 11
+   },
+   {
+    "a": "Gania",
+    "b": "Lebedeff",
+    "w": 11
+   },
+   {
+    "a": "Hippolyte",
+    "b": "Pavlovitch",
+    "w": 11
+   },
+   {
+    "a": "Evgenie",
+    "b": "Lebedeff",
+    "w": 11
+   },
+   {
+    "a": "Lebedeff",
+    "b": "Pavlovitch",
+    "w": 11
+   },
+   {
+    "a": "Evgenie",
+    "b": "Nastasia",
+    "w": 11
+   },
+   {
+    "a": "Colia",
+    "b": "Epanchin",
+    "w": 10
+   },
+   {
+    "a": "Muishkin",
+    "b": "Nastasia",
+    "w": 10
+   },
+   {
+    "a": "Colia",
+    "b": "Prokofievna",
+    "w": 10
+   },
+   {
+    "a": "Colia",
+    "b": "Lizabetha",
+    "w": 10
+   },
+   {
+    "a": "Aglaya",
+    "b": "Lebedeff",
+    "w": 10
+   },
+   {
+    "a": "Nastasia",
+    "b": "Pavlovitch",
+    "w": 10
+   },
+   {
+    "a": "Epanchin",
+    "b": "Lebedeff",
+    "w": 9
+   },
+   {
+    "a": "Lebedeff",
+    "b": "Prokofievna",
+    "w": 9
+   },
+   {
+    "a": "Lebedeff",
+    "b": "Lizabetha",
+    "w": 9
+   },
+   {
+    "a": "Evgenie",
+    "b": "Muishkin",
+    "w": 9
+   },
+   {
+    "a": "Evgenie",
+    "b": "Rogojin",
+    "w": 9
+   },
+   {
+    "a": "Pavlovitch",
+    "b": "Rogojin",
+    "w": 9
+   },
+   {
+    "a": "Evgenie",
+    "b": "Philipovna",
+    "w": 9
+   },
+   {
+    "a": "Pavlovitch",
+    "b": "Philipovna",
+    "w": 8
+   },
+   {
+    "a": "Colia",
+    "b": "Muishkin",
+    "w": 7
+   },
+   {
+    "a": "Aglaya",
+    "b": "Muishkin",
+    "w": 7
+   },
+   {
+    "a": "Hippolyte",
+    "b": "Muishkin",
+    "w": 7
+   },
+   {
+    "a": "Muishkin",
+    "b": "Pavlovitch",
+    "w": 7
+   },
+   {
+    "a": "Hippolyte",
+    "b": "Prokofievna",
+    "w": 6
+   },
+   {
+    "a": "Hippolyte",
+    "b": "Lizabetha",
+    "w": 6
+   },
+   {
+    "a": "Aglaya",
+    "b": "Hippolyte",
+    "w": 6
+   },
+   {
+    "a": "Evgenie",
+    "b": "Gania",
+    "w": 6
+   },
+   {
+    "a": "Gania",
+    "b": "Pavlovitch",
+    "w": 6
+   },
+   {
+    "a": "Gania",
+    "b": "Prokofievna",
+    "w": 5
+   },
+   {
+    "a": "Gania",
+    "b": "Muishkin",
+    "w": 5
+   },
+   {
+    "a": "Colia",
+    "b": "Rogojin",
+    "w": 5
+   },
+   {
+    "a": "Muishkin",
+    "b": "Philipovna",
+    "w": 5
+   },
+   {
+    "a": "Colia",
+    "b": "Nastasia",
+    "w": 5
+   },
+   {
+    "a": "Colia",
+    "b": "Philipovna",
+    "w": 5
+   },
+   {
+    "a": "Nastasia",
+    "b": "Prokofievna",
+    "w": 5
+   },
+   {
+    "a": "Lizabetha",
+    "b": "Nastasia",
+    "w": 5
+   },
+   {
+    "a": "Gania",
+    "b": "Lizabetha",
+    "w": 4
+   },
+   {
+    "a": "Philipovna",
+    "b": "Prokofievna",
+    "w": 4
+   },
+   {
+    "a": "Lizabetha",
+    "b": "Philipovna",
+    "w": 4
+   },
+   {
+    "a": "Muishkin",
+    "b": "Prokofievna",
+    "w": 3
+   },
+   {
+    "a": "Lizabetha",
+    "b": "Muishkin",
+    "w": 3
+   },
+   {
+    "a": "Hippolyte",
+    "b": "Nastasia",
+    "w": 3
+   },
+   {
+    "a": "Epanchin",
+    "b": "Rogojin",
+    "w": 2
+   },
+   {
+    "a": "Epanchin",
+    "b": "Hippolyte",
+    "w": 2
+   },
+   {
+    "a": "Prokofievna",
+    "b": "Rogojin",
+    "w": 2
+   },
+   {
+    "a": "Lizabetha",
+    "b": "Rogojin",
+    "w": 2
+   }
+  ],
+  "method": "Name mentions; two characters are linked when named in the same paragraph (2+ times). Names found automatically: the most-named capitalised words, which can include places."
+ }
+}

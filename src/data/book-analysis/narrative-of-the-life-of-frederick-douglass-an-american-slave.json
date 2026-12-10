@@ -1,0 +1,626 @@
+{
+ "slug": "narrative-of-the-life-of-frederick-douglass-an-american-slave",
+ "source": {
+  "name": "Project Gutenberg",
+  "id": 23,
+  "title": "Narrative of the Life of Frederick Douglass, an American Slave",
+  "url": "https://www.gutenberg.org/ebooks/23"
+ },
+ "method": "full-text",
+ "auto": true,
+ "role": "page",
+ "label": null,
+ "words": 36517,
+ "sentences": 1752,
+ "hours_silent": 2.4,
+ "hours_aloud": 4.1,
+ "difficulty": {
+  "fk_grade": 8.6,
+  "words_per_sentence": 20.8,
+  "median_sentence": 17.0,
+  "long_sentence_share": 0.091,
+  "syllables_per_word": 1.36
+ },
+ "sentence_hist": [
+  0.0491,
+  0.1832,
+  0.2118,
+  0.1667,
+  0.1147,
+  0.0845,
+  0.105,
+  0.0428,
+  0.0422
+ ],
+ "dialogue_share": 0.055,
+ "generated": "2026-12-10",
+ "vocabulary": {
+  "unique_words": 4574,
+  "ttr_1000": 0.41,
+  "rare_share": 0.0298,
+  "distinctive": [
+   {
+    "w": "cowskin",
+    "n": 10
+   },
+   {
+    "w": "slaveholder",
+    "n": 21
+   },
+   {
+    "w": "slaveholders",
+    "n": 29
+   },
+   {
+    "w": "slaveholding",
+    "n": 10
+   },
+   {
+    "w": "overseers",
+    "n": 8
+   },
+   {
+    "w": "overseer",
+    "n": 14
+   },
+   {
+    "w": "sloop",
+    "n": 8
+   },
+   {
+    "w": "oxen",
+    "n": 9
+   },
+   {
+    "w": "whipping",
+    "n": 20
+   },
+   {
+    "w": "slaves",
+    "n": 125
+   },
+   {
+    "w": "carpenters",
+    "n": 9
+   },
+   {
+    "w": "horrid",
+    "n": 13
+   },
+   {
+    "w": "plantation",
+    "n": 35
+   },
+   {
+    "w": "slave",
+    "n": 122
+   },
+   {
+    "w": "lash",
+    "n": 12
+   },
+   {
+    "w": "seldom",
+    "n": 19
+   },
+   {
+    "w": "pious",
+    "n": 9
+   },
+   {
+    "w": "whipped",
+    "n": 22
+   },
+   {
+    "w": "slavery",
+    "n": 69
+   },
+   {
+    "w": "nigger",
+    "n": 8
+   },
+   {
+    "w": "wretched",
+    "n": 8
+   },
+   {
+    "w": "coarse",
+    "n": 8
+   },
+   {
+    "w": "whip",
+    "n": 29
+   },
+   {
+    "w": "heavenly",
+    "n": 15
+   }
+  ],
+  "words_to_know": [
+   {
+    "w": "slaveholders",
+    "n": 29
+   },
+   {
+    "w": "overseer",
+    "n": 14
+   },
+   {
+    "w": "horrid",
+    "n": 13
+   },
+   {
+    "w": "carpenters",
+    "n": 9
+   },
+   {
+    "w": "sloop",
+    "n": 8
+   },
+   {
+    "w": "overseers",
+    "n": 8
+   },
+   {
+    "w": "inquired",
+    "n": 7
+   },
+   {
+    "w": "infernal",
+    "n": 6
+   },
+   {
+    "w": "frightful",
+    "n": 6
+   },
+   {
+    "w": "barbarity",
+    "n": 6
+   },
+   {
+    "w": "scribes",
+    "n": 5
+   },
+   {
+    "w": "grossest",
+    "n": 5
+   },
+   {
+    "w": "firmness",
+    "n": 5
+   },
+   {
+    "w": "unmanageable",
+    "n": 4
+   },
+   {
+    "w": "revivals",
+    "n": 4
+   },
+   {
+    "w": "pulpit",
+    "n": 4
+   },
+   {
+    "w": "meanness",
+    "n": 4
+   },
+   {
+    "w": "meanest",
+    "n": 4
+   },
+   {
+    "w": "hypocrites",
+    "n": 4
+   },
+   {
+    "w": "gratification",
+    "n": 4
+   },
+   {
+    "w": "frauds",
+    "n": 4
+   },
+   {
+    "w": "forthwith",
+    "n": 4
+   },
+   {
+    "w": "esteemed",
+    "n": 4
+   },
+   {
+    "w": "enslavement",
+    "n": 4
+   },
+   {
+    "w": "contentment",
+    "n": 4
+   },
+   {
+    "w": "contending",
+    "n": 4
+   },
+   {
+    "w": "ascertain",
+    "n": 4
+   },
+   {
+    "w": "wharves",
+    "n": 3
+   },
+   {
+    "w": "uttering",
+    "n": 3
+   },
+   {
+    "w": "trembling",
+    "n": 3
+   }
+  ]
+ },
+ "chapters": [
+  {
+   "n": 1,
+   "label": "CHAPTER XI",
+   "title": null,
+   "words": 7227,
+   "aloud_min": 48,
+   "silent_min": 29
+  },
+  {
+   "n": 2,
+   "label": "CHAPTER I",
+   "title": null,
+   "words": 2062,
+   "aloud_min": 14,
+   "silent_min": 8
+  },
+  {
+   "n": 3,
+   "label": "CHAPTER II",
+   "title": null,
+   "words": 2025,
+   "aloud_min": 14,
+   "silent_min": 8
+  },
+  {
+   "n": 4,
+   "label": "CHAPTER III",
+   "title": null,
+   "words": 1465,
+   "aloud_min": 10,
+   "silent_min": 6
+  },
+  {
+   "n": 5,
+   "label": "CHAPTER IV",
+   "title": null,
+   "words": 1580,
+   "aloud_min": 11,
+   "silent_min": 6
+  },
+  {
+   "n": 6,
+   "label": "CHAPTER V",
+   "title": null,
+   "words": 1663,
+   "aloud_min": 11,
+   "silent_min": 7
+  },
+  {
+   "n": 7,
+   "label": "CHAPTER VI",
+   "title": null,
+   "words": 1286,
+   "aloud_min": 9,
+   "silent_min": 5
+  },
+  {
+   "n": 8,
+   "label": "CHAPTER VII",
+   "title": null,
+   "words": 2476,
+   "aloud_min": 17,
+   "silent_min": 10
+  },
+  {
+   "n": 9,
+   "label": "CHAPTER VIII",
+   "title": null,
+   "words": 1814,
+   "aloud_min": 12,
+   "silent_min": 7
+  },
+  {
+   "n": 10,
+   "label": "CHAPTER IX",
+   "title": null,
+   "words": 2047,
+   "aloud_min": 14,
+   "silent_min": 8
+  },
+  {
+   "n": 11,
+   "label": "CHAPTER X",
+   "title": null,
+   "words": 12872,
+   "aloud_min": 86,
+   "silent_min": 51
+  }
+ ],
+ "first_line": "I now come to that part of my life during which I planned, and finally succeeded in making, my escape from slavery.",
+ "arc": {
+  "points": [
+   1.687,
+   1.672,
+   1.646,
+   1.661,
+   1.662,
+   1.593,
+   1.606,
+   1.567,
+   1.653,
+   1.672,
+   1.604,
+   1.627,
+   1.549,
+   1.435,
+   1.264,
+   0.953,
+   0.8,
+   0.513,
+   0.274,
+   0.061,
+   -0.324,
+   -0.614,
+   -0.867,
+   -0.937,
+   -0.909,
+   -0.94,
+   -0.834,
+   -0.752,
+   -0.635,
+   -0.44,
+   -0.394,
+   -0.336,
+   -0.388,
+   -0.344,
+   -0.285,
+   -0.289,
+   -0.293,
+   -0.224,
+   -0.121,
+   0.193,
+   0.525,
+   0.878,
+   1.007,
+   1.014,
+   0.954,
+   0.923,
+   0.822,
+   0.655,
+   0.404,
+   0.034,
+   -0.451,
+   -0.761,
+   -0.993,
+   -1.237,
+   -1.496,
+   -1.761,
+   -1.892,
+   -2.053,
+   -2.043,
+   -1.908,
+   -1.865,
+   -1.791,
+   -1.59,
+   -1.397,
+   -1.142,
+   -1.008,
+   -0.866,
+   -0.717,
+   -0.581,
+   -0.386,
+   -0.176,
+   -0.094,
+   -0.047,
+   -0.045,
+   -0.031,
+   0.078,
+   0.095,
+   0.127,
+   0.167,
+   0.133,
+   0.16,
+   0.306,
+   0.458,
+   0.671,
+   0.766,
+   0.859,
+   0.825,
+   0.726,
+   0.629,
+   0.581,
+   0.365,
+   0.158,
+   -0.09,
+   -0.299,
+   -0.53,
+   -0.653,
+   -0.712,
+   -0.749,
+   -0.864,
+   -0.863
+  ],
+  "chapter_marks": [
+   0.0,
+   19.79,
+   25.44,
+   30.98,
+   34.99,
+   39.32,
+   43.88,
+   47.4,
+   54.18,
+   59.15,
+   64.75
+  ],
+  "method": "VADER sentence sentiment, 100 equal slices, smoothed, z-scored"
+ },
+ "cast": {
+  "nodes": [
+   {
+    "id": "Covey",
+    "mentions": 69,
+    "first_chapter": 10,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     5,
+     64
+    ]
+   },
+   {
+    "id": "Baltimore",
+    "mentions": 41,
+    "first_chapter": 1,
+    "by_chapter": [
+     7,
+     0,
+     3,
+     1,
+     0,
+     13,
+     1,
+     0,
+     8,
+     1,
+     7
+    ]
+   },
+   {
+    "id": "Lloyd",
+    "mentions": 41,
+    "first_chapter": 2,
+    "by_chapter": [
+     0,
+     3,
+     8,
+     13,
+     9,
+     5,
+     0,
+     0,
+     1,
+     2,
+     0
+    ]
+   },
+   {
+    "id": "Thomas",
+    "mentions": 23,
+    "first_chapter": 1,
+    "by_chapter": [
+     2,
+     0,
+     1,
+     0,
+     1,
+     4,
+     1,
+     3,
+     2,
+     5,
+     4
+    ]
+   },
+   {
+    "id": "Hugh",
+    "mentions": 21,
+    "first_chapter": 1,
+    "by_chapter": [
+     6,
+     0,
+     0,
+     0,
+     0,
+     1,
+     0,
+     2,
+     3,
+     1,
+     8
+    ]
+   },
+   {
+    "id": "Bedford",
+    "mentions": 17,
+    "first_chapter": 1,
+    "by_chapter": [
+     17,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   }
+  ],
+  "edges": [
+   {
+    "a": "Baltimore",
+    "b": "Thomas",
+    "w": 8
+   },
+   {
+    "a": "Baltimore",
+    "b": "Hugh",
+    "w": 8
+   },
+   {
+    "a": "Baltimore",
+    "b": "Lloyd",
+    "w": 8
+   },
+   {
+    "a": "Hugh",
+    "b": "Thomas",
+    "w": 5
+   },
+   {
+    "a": "Covey",
+    "b": "Thomas",
+    "w": 4
+   },
+   {
+    "a": "Baltimore",
+    "b": "Bedford",
+    "w": 3
+   },
+   {
+    "a": "Lloyd",
+    "b": "Thomas",
+    "w": 3
+   },
+   {
+    "a": "Hugh",
+    "b": "Lloyd",
+    "w": 2
+   }
+  ],
+  "method": "Name mentions; two characters are linked when named in the same paragraph (2+ times). Names found automatically: the most-named capitalised words, which can include places."
+ }
+}

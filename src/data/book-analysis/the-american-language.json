@@ -1,0 +1,1049 @@
+{
+ "slug": "the-american-language",
+ "source": {
+  "name": "Project Gutenberg",
+  "id": 43376,
+  "title": "The American Language",
+  "url": "https://www.gutenberg.org/ebooks/43376"
+ },
+ "method": "full-text",
+ "auto": true,
+ "role": "page",
+ "label": null,
+ "words": 108694,
+ "sentences": 5256,
+ "hours_silent": 7.2,
+ "hours_aloud": 12.1,
+ "difficulty": {
+  "fk_grade": 10.8,
+  "words_per_sentence": 20.7,
+  "median_sentence": 16.0,
+  "long_sentence_share": 0.135,
+  "syllables_per_word": 1.56
+ },
+ "sentence_hist": [
+  0.2462,
+  0.1237,
+  0.1273,
+  0.1119,
+  0.094,
+  0.0734,
+  0.0965,
+  0.0531,
+  0.074
+ ],
+ "dialogue_share": 0.08,
+ "generated": "2026-12-10",
+ "vocabulary": {
+  "unique_words": 13251,
+  "ttr_1000": 0.483,
+  "rare_share": 0.0676,
+  "distinctive": [
+   {
+    "w": "locutions",
+    "n": 17
+   },
+   {
+    "w": "substantives",
+    "n": 8
+   },
+   {
+    "w": "boughten",
+    "n": 8
+   },
+   {
+    "w": "preterite",
+    "n": 42
+   },
+   {
+    "w": "locution",
+    "n": 8
+   },
+   {
+    "w": "coinages",
+    "n": 12
+   },
+   {
+    "w": "grammarians",
+    "n": 26
+   },
+   {
+    "w": "conjoint",
+    "n": 12
+   },
+   {
+    "w": "inflections",
+    "n": 26
+   },
+   {
+    "w": "philologists",
+    "n": 8
+   },
+   {
+    "w": "waggon",
+    "n": 11
+   },
+   {
+    "w": "nominative",
+    "n": 32
+   },
+   {
+    "w": "vulgate",
+    "n": 15
+   },
+   {
+    "w": "knowed",
+    "n": 8
+   },
+   {
+    "w": "adverb",
+    "n": 18
+   },
+   {
+    "w": "surnames",
+    "n": 39
+   },
+   {
+    "w": "orthography",
+    "n": 18
+   },
+   {
+    "w": "spellings",
+    "n": 29
+   },
+   {
+    "w": "affectation",
+    "n": 9
+   },
+   {
+    "w": "purists",
+    "n": 21
+   },
+   {
+    "w": "adverbs",
+    "n": 18
+   },
+   {
+    "w": "loafer",
+    "n": 11
+   },
+   {
+    "w": "pref",
+    "n": 9
+   },
+   {
+    "w": "debased",
+    "n": 9
+   }
+  ],
+  "words_to_know": [
+   {
+    "w": "surnames",
+    "n": 39
+   },
+   {
+    "w": "pronoun",
+    "n": 38
+   },
+   {
+    "w": "adjectives",
+    "n": 35
+   },
+   {
+    "w": "nominative",
+    "n": 32
+   },
+   {
+    "w": "dialects",
+    "n": 31
+   },
+   {
+    "w": "spellings",
+    "n": 29
+   },
+   {
+    "w": "nouns",
+    "n": 26
+   },
+   {
+    "w": "inflections",
+    "n": 26
+   },
+   {
+    "w": "grammarians",
+    "n": 26
+   },
+   {
+    "w": "purists",
+    "n": 21
+   },
+   {
+    "w": "inflection",
+    "n": 20
+   },
+   {
+    "w": "orthography",
+    "n": 18
+   },
+   {
+    "w": "footnote",
+    "n": 18
+   },
+   {
+    "w": "consonants",
+    "n": 18
+   },
+   {
+    "w": "colloquial",
+    "n": 18
+   },
+   {
+    "w": "adverbs",
+    "n": 18
+   },
+   {
+    "w": "adverb",
+    "n": 18
+   },
+   {
+    "w": "vowels",
+    "n": 17
+   },
+   {
+    "w": "dictionaries",
+    "n": 17
+   },
+   {
+    "w": "nomenclature",
+    "n": 16
+   },
+   {
+    "w": "vulgate",
+    "n": 15
+   },
+   {
+    "w": "grotesque",
+    "n": 15
+   },
+   {
+    "w": "syllables",
+    "n": 13
+   },
+   {
+    "w": "participle",
+    "n": 13
+   },
+   {
+    "w": "naturalized",
+    "n": 13
+   },
+   {
+    "w": "idiom",
+    "n": 13
+   },
+   {
+    "w": "boldly",
+    "n": 13
+   },
+   {
+    "w": "waggon",
+    "n": 11
+   },
+   {
+    "w": "suffix",
+    "n": 11
+   },
+   {
+    "w": "subjunctive",
+    "n": 11
+   }
+  ]
+ },
+ "chapters": [
+  {
+   "n": 1,
+   "label": "15.",
+   "title": null,
+   "words": 40924,
+   "aloud_min": 273,
+   "silent_min": 164
+  },
+  {
+   "n": 2,
+   "label": "991.",
+   "title": null,
+   "words": 1728,
+   "aloud_min": 12,
+   "silent_min": 7
+  },
+  {
+   "n": 3,
+   "label": "487.",
+   "title": "[86] Robert Bridges: A Tract on the Present State of English",
+   "words": 23350,
+   "aloud_min": 156,
+   "silent_min": 93
+  },
+  {
+   "n": 4,
+   "label": "661.",
+   "title": "[76] The King's English, /op. cit./",
+   "words": 8466,
+   "aloud_min": 56,
+   "silent_min": 34
+  },
+  {
+   "n": 5,
+   "label": "12.",
+   "title": null,
+   "words": 20567,
+   "aloud_min": 137,
+   "silent_min": 82
+  },
+  {
+   "n": 6,
+   "label": "519.",
+   "title": null,
+   "words": 514,
+   "aloud_min": 3,
+   "silent_min": 2
+  },
+  {
+   "n": 7,
+   "label": "344.",
+   "title": null,
+   "words": 2397,
+   "aloud_min": 16,
+   "silent_min": 10
+  },
+  {
+   "n": 8,
+   "label": "129.",
+   "title": "Thornton, Richard H.: An American Glossary ..., 2 vols.; Phila. and",
+   "words": 6470,
+   "aloud_min": 43,
+   "silent_min": 26
+  },
+  {
+   "n": 9,
+   "label": "280.",
+   "title": null,
+   "words": 2547,
+   "aloud_min": 17,
+   "silent_min": 10
+  },
+  {
+   "n": 10,
+   "label": "301.",
+   "title": null,
+   "words": 782,
+   "aloud_min": 5,
+   "silent_min": 3
+  },
+  {
+   "n": 11,
+   "label": "307.",
+   "title": null,
+   "words": 949,
+   "aloud_min": 6,
+   "silent_min": 4
+  }
+ ],
+ "arc": {
+  "points": [
+   -1.625,
+   -1.386,
+   -1.181,
+   -0.999,
+   -0.849,
+   -0.57,
+   -0.326,
+   -0.112,
+   0.117,
+   0.34,
+   0.438,
+   0.578,
+   0.564,
+   0.484,
+   0.426,
+   0.378,
+   0.311,
+   0.174,
+   -0.007,
+   -0.255,
+   -0.592,
+   -0.676,
+   -0.66,
+   -0.72,
+   -0.796,
+   -0.814,
+   -0.736,
+   -0.541,
+   -0.299,
+   -0.08,
+   -0.025,
+   0.045,
+   0.159,
+   0.241,
+   0.335,
+   0.313,
+   0.136,
+   0.119,
+   0.104,
+   0.219,
+   0.281,
+   0.346,
+   0.529,
+   0.677,
+   0.937,
+   1.323,
+   1.485,
+   1.712,
+   1.789,
+   1.807,
+   1.87,
+   1.82,
+   1.731,
+   1.54,
+   1.334,
+   1.163,
+   0.972,
+   0.879,
+   0.843,
+   0.718,
+   0.634,
+   0.576,
+   0.526,
+   0.321,
+   0.213,
+   0.157,
+   0.015,
+   -0.123,
+   -0.191,
+   -0.239,
+   -0.271,
+   -0.18,
+   0.086,
+   0.287,
+   0.447,
+   0.614,
+   0.831,
+   0.944,
+   1.037,
+   1.073,
+   0.944,
+   0.723,
+   0.506,
+   0.184,
+   -0.125,
+   -0.512,
+   -0.822,
+   -1.153,
+   -1.427,
+   -1.617,
+   -1.783,
+   -1.935,
+   -1.98,
+   -1.962,
+   -1.972,
+   -1.982,
+   -1.967,
+   -1.963,
+   -1.962,
+   -1.941
+  ],
+  "chapter_marks": [
+   0.0,
+   37.65,
+   39.24,
+   60.72,
+   68.51,
+   87.43,
+   87.91,
+   90.11,
+   96.06,
+   98.41,
+   99.13
+  ],
+  "method": "VADER sentence sentiment, 100 equal slices, smoothed, z-scored"
+ },
+ "cast": {
+  "nodes": [
+   {
+    "id": "York",
+    "mentions": 214,
+    "first_chapter": 1,
+    "by_chapter": [
+     52,
+     11,
+     7,
+     10,
+     62,
+     7,
+     45,
+     12,
+     0,
+     8,
+     0
+    ]
+   },
+   {
+    "id": "England",
+    "mentions": 162,
+    "first_chapter": 1,
+    "by_chapter": [
+     108,
+     0,
+     8,
+     15,
+     26,
+     1,
+     3,
+     0,
+     0,
+     1,
+     0
+    ]
+   },
+   {
+    "id": "America",
+    "mentions": 148,
+    "first_chapter": 1,
+    "by_chapter": [
+     76,
+     4,
+     13,
+     16,
+     28,
+     2,
+     8,
+     1,
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "id": "London",
+    "mentions": 134,
+    "first_chapter": 1,
+    "by_chapter": [
+     37,
+     3,
+     2,
+     8,
+     16,
+     11,
+     37,
+     15,
+     0,
+     5,
+     0
+    ]
+   },
+   {
+    "id": "John",
+    "mentions": 95,
+    "first_chapter": 1,
+    "by_chapter": [
+     27,
+     1,
+     12,
+     5,
+     10,
+     3,
+     3,
+     3,
+     12,
+     10,
+     9
+    ]
+   },
+   {
+    "id": "Englishman",
+    "mentions": 76,
+    "first_chapter": 1,
+    "by_chapter": [
+     70,
+     0,
+     2,
+     1,
+     2,
+     0,
+     0,
+     0,
+     0,
+     0,
+     1
+    ]
+   },
+   {
+    "id": "Americanisms",
+    "mentions": 76,
+    "first_chapter": 1,
+    "by_chapter": [
+     30,
+     1,
+     1,
+     3,
+     16,
+     3,
+     17,
+     5,
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "id": "Irish",
+    "mentions": 62,
+    "first_chapter": 1,
+    "by_chapter": [
+     26,
+     4,
+     7,
+     1,
+     19,
+     1,
+     2,
+     0,
+     0,
+     2,
+     0
+    ]
+   },
+   {
+    "id": "Webster",
+    "mentions": 59,
+    "first_chapter": 1,
+    "by_chapter": [
+     13,
+     0,
+     4,
+     33,
+     2,
+     0,
+     0,
+     1,
+     0,
+     0,
+     6
+    ]
+   },
+   {
+    "id": "George",
+    "mentions": 45,
+    "first_chapter": 1,
+    "by_chapter": [
+     10,
+     0,
+     3,
+     2,
+     13,
+     1,
+     6,
+     0,
+     5,
+     3,
+     2
+    ]
+   },
+   {
+    "id": "William",
+    "mentions": 39,
+    "first_chapter": 1,
+    "by_chapter": [
+     8,
+     1,
+     2,
+     0,
+     15,
+     0,
+     5,
+     2,
+     2,
+     3,
+     1
+    ]
+   },
+   {
+    "id": "Oxford",
+    "mentions": 37,
+    "first_chapter": 1,
+    "by_chapter": [
+     12,
+     0,
+     1,
+     5,
+     6,
+     3,
+     8,
+     1,
+     0,
+     1,
+     0
+    ]
+   },
+   {
+    "id": "Boston",
+    "mentions": 37,
+    "first_chapter": 1,
+    "by_chapter": [
+     12,
+     0,
+     2,
+     3,
+     7,
+     0,
+     5,
+     7,
+     1,
+     0,
+     0
+    ]
+   },
+   {
+    "id": "Chicago",
+    "mentions": 34,
+    "first_chapter": 1,
+    "by_chapter": [
+     2,
+     0,
+     3,
+     2,
+     15,
+     2,
+     7,
+     0,
+     3,
+     0,
+     0
+    ]
+   }
+  ],
+  "edges": [
+   {
+    "a": "America",
+    "b": "England",
+    "w": 44
+   },
+   {
+    "a": "England",
+    "b": "Englishman",
+    "w": 21
+   },
+   {
+    "a": "America",
+    "b": "Englishman",
+    "w": 20
+   },
+   {
+    "a": "England",
+    "b": "London",
+    "w": 17
+   },
+   {
+    "a": "America",
+    "b": "Americanisms",
+    "w": 16
+   },
+   {
+    "a": "Americanisms",
+    "b": "England",
+    "w": 15
+   },
+   {
+    "a": "England",
+    "b": "York",
+    "w": 15
+   },
+   {
+    "a": "England",
+    "b": "John",
+    "w": 15
+   },
+   {
+    "a": "America",
+    "b": "London",
+    "w": 14
+   },
+   {
+    "a": "Americanisms",
+    "b": "York",
+    "w": 13
+   },
+   {
+    "a": "George",
+    "b": "York",
+    "w": 12
+   },
+   {
+    "a": "Boston",
+    "b": "York",
+    "w": 12
+   },
+   {
+    "a": "America",
+    "b": "York",
+    "w": 12
+   },
+   {
+    "a": "London",
+    "b": "York",
+    "w": 11
+   },
+   {
+    "a": "England",
+    "b": "Webster",
+    "w": 11
+   },
+   {
+    "a": "America",
+    "b": "John",
+    "w": 11
+   },
+   {
+    "a": "Americanisms",
+    "b": "London",
+    "w": 11
+   },
+   {
+    "a": "London",
+    "b": "Oxford",
+    "w": 10
+   },
+   {
+    "a": "William",
+    "b": "York",
+    "w": 10
+   },
+   {
+    "a": "John",
+    "b": "York",
+    "w": 9
+   },
+   {
+    "a": "John",
+    "b": "London",
+    "w": 8
+   },
+   {
+    "a": "America",
+    "b": "Webster",
+    "w": 7
+   },
+   {
+    "a": "America",
+    "b": "Irish",
+    "w": 7
+   },
+   {
+    "a": "America",
+    "b": "Oxford",
+    "w": 7
+   },
+   {
+    "a": "Chicago",
+    "b": "York",
+    "w": 7
+   },
+   {
+    "a": "John",
+    "b": "Webster",
+    "w": 6
+   },
+   {
+    "a": "Americanisms",
+    "b": "Englishman",
+    "w": 6
+   },
+   {
+    "a": "Irish",
+    "b": "York",
+    "w": 6
+   },
+   {
+    "a": "Englishman",
+    "b": "London",
+    "w": 6
+   },
+   {
+    "a": "England",
+    "b": "Oxford",
+    "w": 6
+   },
+   {
+    "a": "Webster",
+    "b": "York",
+    "w": 5
+   },
+   {
+    "a": "Boston",
+    "b": "England",
+    "w": 5
+   },
+   {
+    "a": "America",
+    "b": "Boston",
+    "w": 5
+   },
+   {
+    "a": "Englishman",
+    "b": "York",
+    "w": 5
+   },
+   {
+    "a": "Americanisms",
+    "b": "John",
+    "w": 5
+   },
+   {
+    "a": "England",
+    "b": "Irish",
+    "w": 5
+   },
+   {
+    "a": "England",
+    "b": "William",
+    "w": 5
+   },
+   {
+    "a": "John",
+    "b": "William",
+    "w": 5
+   },
+   {
+    "a": "Americanisms",
+    "b": "Oxford",
+    "w": 5
+   },
+   {
+    "a": "Chicago",
+    "b": "England",
+    "w": 5
+   },
+   {
+    "a": "George",
+    "b": "John",
+    "w": 4
+   },
+   {
+    "a": "Boston",
+    "b": "John",
+    "w": 4
+   },
+   {
+    "a": "Boston",
+    "b": "Webster",
+    "w": 4
+   },
+   {
+    "a": "Englishman",
+    "b": "John",
+    "w": 4
+   },
+   {
+    "a": "Americanisms",
+    "b": "Irish",
+    "w": 4
+   },
+   {
+    "a": "America",
+    "b": "George",
+    "w": 4
+   },
+   {
+    "a": "Englishman",
+    "b": "George",
+    "w": 4
+   },
+   {
+    "a": "Irish",
+    "b": "John",
+    "w": 4
+   },
+   {
+    "a": "George",
+    "b": "London",
+    "w": 3
+   },
+   {
+    "a": "Boston",
+    "b": "London",
+    "w": 3
+   },
+   {
+    "a": "America",
+    "b": "William",
+    "w": 3
+   },
+   {
+    "a": "America",
+    "b": "Chicago",
+    "w": 3
+   },
+   {
+    "a": "George",
+    "b": "William",
+    "w": 3
+   },
+   {
+    "a": "Boston",
+    "b": "George",
+    "w": 2
+   },
+   {
+    "a": "London",
+    "b": "Webster",
+    "w": 2
+   },
+   {
+    "a": "Boston",
+    "b": "William",
+    "w": 2
+   },
+   {
+    "a": "London",
+    "b": "William",
+    "w": 2
+   },
+   {
+    "a": "Englishman",
+    "b": "Oxford",
+    "w": 2
+   },
+   {
+    "a": "Oxford",
+    "b": "William",
+    "w": 2
+   },
+   {
+    "a": "Americanisms",
+    "b": "Boston",
+    "w": 2
+   },
+   {
+    "a": "Boston",
+    "b": "Oxford",
+    "w": 2
+   },
+   {
+    "a": "Boston",
+    "b": "Irish",
+    "w": 2
+   },
+   {
+    "a": "Boston",
+    "b": "Chicago",
+    "w": 2
+   },
+   {
+    "a": "Irish",
+    "b": "William",
+    "w": 2
+   }
+  ],
+  "method": "Name mentions; two characters are linked when named in the same paragraph (2+ times). Names found automatically: the most-named capitalised words, which can include places."
+ }
+}

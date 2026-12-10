@@ -1,0 +1,1717 @@
+{
+ "slug": "the-education-of-henry-adams",
+ "source": {
+  "name": "Project Gutenberg",
+  "id": 2044,
+  "title": "The Education of Henry Adams",
+  "url": "https://www.gutenberg.org/ebooks/2044"
+ },
+ "method": "full-text",
+ "auto": true,
+ "role": "page",
+ "label": null,
+ "words": 175908,
+ "sentences": 6835,
+ "hours_silent": 11.7,
+ "hours_aloud": 19.5,
+ "difficulty": {
+  "fk_grade": 12.0,
+  "words_per_sentence": 25.7,
+  "median_sentence": 21,
+  "long_sentence_share": 0.185,
+  "syllables_per_word": 1.49
+ },
+ "sentence_hist": [
+  0.0511,
+  0.1402,
+  0.1494,
+  0.1369,
+  0.1179,
+  0.0974,
+  0.1304,
+  0.0832,
+  0.0935
+ ],
+ "dialogue_share": 0.023,
+ "generated": "2026-12-10",
+ "vocabulary": {
+  "unique_words": 12249,
+  "ttr_1000": 0.446,
+  "rare_share": 0.0325,
+  "distinctive": [
+   {
+    "w": "ganoid",
+    "n": 8
+   },
+   {
+    "w": "statesmanship",
+    "n": 8
+   },
+   {
+    "w": "singularly",
+    "n": 24
+   },
+   {
+    "w": "inertia",
+    "n": 60
+   },
+   {
+    "w": "eccentricity",
+    "n": 25
+   },
+   {
+    "w": "multiplicity",
+    "n": 19
+   },
+   {
+    "w": "mediaeval",
+    "n": 18
+   },
+   {
+    "w": "eccentricities",
+    "n": 8
+   },
+   {
+    "w": "gravitation",
+    "n": 12
+   },
+   {
+    "w": "genial",
+    "n": 13
+   },
+   {
+    "w": "roused",
+    "n": 10
+   },
+   {
+    "w": "statesmen",
+    "n": 18
+   },
+   {
+    "w": "fretted",
+    "n": 9
+   },
+   {
+    "w": "capitalistic",
+    "n": 8
+   },
+   {
+    "w": "eighteenth",
+    "n": 58
+   },
+   {
+    "w": "scarcely",
+    "n": 41
+   },
+   {
+    "w": "radium",
+    "n": 12
+   },
+   {
+    "w": "astonishment",
+    "n": 12
+   },
+   {
+    "w": "repose",
+    "n": 8
+   },
+   {
+    "w": "uniformity",
+    "n": 15
+   },
+   {
+    "w": "orator",
+    "n": 11
+   },
+   {
+    "w": "helplessness",
+    "n": 11
+   },
+   {
+    "w": "dynamo",
+    "n": 18
+   },
+   {
+    "w": "chiefly",
+    "n": 32
+   }
+  ],
+  "words_to_know": [
+   {
+    "w": "inertia",
+    "n": 60
+   },
+   {
+    "w": "eccentricity",
+    "n": 25
+   },
+   {
+    "w": "singularly",
+    "n": 24
+   },
+   {
+    "w": "multiplicity",
+    "n": 19
+   },
+   {
+    "w": "statesmen",
+    "n": 18
+   },
+   {
+    "w": "mediaeval",
+    "n": 18
+   },
+   {
+    "w": "dynamo",
+    "n": 18
+   },
+   {
+    "w": "uniformity",
+    "n": 15
+   },
+   {
+    "w": "contradictions",
+    "n": 15
+   },
+   {
+    "w": "amuse",
+    "n": 15
+   },
+   {
+    "w": "astonished",
+    "n": 14
+   },
+   {
+    "w": "occult",
+    "n": 13
+   },
+   {
+    "w": "genial",
+    "n": 13
+   },
+   {
+    "w": "flattered",
+    "n": 13
+   },
+   {
+    "w": "radium",
+    "n": 12
+   },
+   {
+    "w": "puzzled",
+    "n": 12
+   },
+   {
+    "w": "gravitation",
+    "n": 12
+   },
+   {
+    "w": "astonishment",
+    "n": 12
+   },
+   {
+    "w": "agreeable",
+    "n": 12
+   },
+   {
+    "w": "orator",
+    "n": 11
+   },
+   {
+    "w": "helplessness",
+    "n": 11
+   },
+   {
+    "w": "supposing",
+    "n": 10
+   },
+   {
+    "w": "roused",
+    "n": 10
+   },
+   {
+    "w": "professed",
+    "n": 10
+   },
+   {
+    "w": "complexities",
+    "n": 10
+   },
+   {
+    "w": "shillings",
+    "n": 9
+   },
+   {
+    "w": "schoolboy",
+    "n": 9
+   },
+   {
+    "w": "perplexing",
+    "n": 9
+   },
+   {
+    "w": "mathematician",
+    "n": 9
+   },
+   {
+    "w": "fretted",
+    "n": 9
+   }
+  ]
+ },
+ "chapters": [
+  {
+   "n": 1,
+   "label": "CHAPTER I",
+   "title": "QUINCY (1838-1848)",
+   "words": 7193,
+   "aloud_min": 48,
+   "silent_min": 29
+  },
+  {
+   "n": 2,
+   "label": "CHAPTER II",
+   "title": "BOSTON (1848-1854)",
+   "words": 5898,
+   "aloud_min": 39,
+   "silent_min": 24
+  },
+  {
+   "n": 3,
+   "label": "CHAPTER III",
+   "title": "WASHINGTON (1850-1854)",
+   "words": 5037,
+   "aloud_min": 34,
+   "silent_min": 20
+  },
+  {
+   "n": 4,
+   "label": "CHAPTER IV",
+   "title": "HARVARD COLLEGE (1854-1858)",
+   "words": 5673,
+   "aloud_min": 38,
+   "silent_min": 23
+  },
+  {
+   "n": 5,
+   "label": "CHAPTER V",
+   "title": "BERLIN (1858-1859)",
+   "words": 4362,
+   "aloud_min": 29,
+   "silent_min": 17
+  },
+  {
+   "n": 6,
+   "label": "CHAPTER VI",
+   "title": "ROME (1859-1860)",
+   "words": 5509,
+   "aloud_min": 37,
+   "silent_min": 22
+  },
+  {
+   "n": 7,
+   "label": "CHAPTER VII",
+   "title": "TREASON (1860-1861)",
+   "words": 4148,
+   "aloud_min": 28,
+   "silent_min": 17
+  },
+  {
+   "n": 8,
+   "label": "CHAPTER VIII",
+   "title": "DIPLOMACY (1861)",
+   "words": 6442,
+   "aloud_min": 43,
+   "silent_min": 26
+  },
+  {
+   "n": 9,
+   "label": "CHAPTER IX",
+   "title": "FOES OR FRIENDS (1862)",
+   "words": 5972,
+   "aloud_min": 40,
+   "silent_min": 24
+  },
+  {
+   "n": 10,
+   "label": "CHAPTER X",
+   "title": "POLITICAL MORALITY (1862)",
+   "words": 7742,
+   "aloud_min": 52,
+   "silent_min": 31
+  },
+  {
+   "n": 11,
+   "label": "CHAPTER XI",
+   "title": "THE BATTLE OF THE RAMS (1863)",
+   "words": 4386,
+   "aloud_min": 29,
+   "silent_min": 18
+  },
+  {
+   "n": 12,
+   "label": "CHAPTER XII",
+   "title": "ECCENTRICITY (1863)",
+   "words": 4888,
+   "aloud_min": 33,
+   "silent_min": 20
+  },
+  {
+   "n": 13,
+   "label": "CHAPTER XIII",
+   "title": "THE PERFECTION OF HUMAN SOCIETY (1864)",
+   "words": 4922,
+   "aloud_min": 33,
+   "silent_min": 20
+  },
+  {
+   "n": 14,
+   "label": "CHAPTER XIV",
+   "title": "DILETTANTISM (1865-1866)",
+   "words": 5581,
+   "aloud_min": 37,
+   "silent_min": 22
+  },
+  {
+   "n": 15,
+   "label": "CHAPTER XV",
+   "title": "DARWINISM (1867-1868)",
+   "words": 4702,
+   "aloud_min": 31,
+   "silent_min": 19
+  },
+  {
+   "n": 16,
+   "label": "CHAPTER XVI",
+   "title": "THE PRESS (1868)",
+   "words": 6354,
+   "aloud_min": 42,
+   "silent_min": 25
+  },
+  {
+   "n": 17,
+   "label": "CHAPTER XVII",
+   "title": "PRESIDENT GRANT (1869)",
+   "words": 4675,
+   "aloud_min": 31,
+   "silent_min": 19
+  },
+  {
+   "n": 18,
+   "label": "CHAPTER XVIII",
+   "title": "FREE FIGHT (1869-1870)",
+   "words": 5486,
+   "aloud_min": 37,
+   "silent_min": 22
+  },
+  {
+   "n": 19,
+   "label": "CHAPTER XIX",
+   "title": "CHAOS (1870)",
+   "words": 5294,
+   "aloud_min": 35,
+   "silent_min": 21
+  },
+  {
+   "n": 20,
+   "label": "CHAPTER XX",
+   "title": "FAILURE (1871)",
+   "words": 5533,
+   "aloud_min": 37,
+   "silent_min": 22
+  },
+  {
+   "n": 21,
+   "label": "CHAPTER XXI",
+   "title": "TWENTY YEARS AFTER (1892)",
+   "words": 6307,
+   "aloud_min": 42,
+   "silent_min": 25
+  },
+  {
+   "n": 22,
+   "label": "CHAPTER XXII",
+   "title": "CHICAGO (1893)",
+   "words": 5199,
+   "aloud_min": 35,
+   "silent_min": 21
+  },
+  {
+   "n": 23,
+   "label": "CHAPTER XXIII",
+   "title": "SILENCE (1894-1898)",
+   "words": 5442,
+   "aloud_min": 36,
+   "silent_min": 22
+  },
+  {
+   "n": 24,
+   "label": "CHAPTER XXIV",
+   "title": "INDIAN SUMMER (1898-1899)",
+   "words": 5887,
+   "aloud_min": 39,
+   "silent_min": 24
+  },
+  {
+   "n": 25,
+   "label": "CHAPTER XXV",
+   "title": "THE DYNAMO AND THE VIRGIN (1900)",
+   "words": 4017,
+   "aloud_min": 27,
+   "silent_min": 16
+  },
+  {
+   "n": 26,
+   "label": "CHAPTER XXVI",
+   "title": "TWILIGHT (1901)",
+   "words": 4190,
+   "aloud_min": 28,
+   "silent_min": 17
+  },
+  {
+   "n": 27,
+   "label": "CHAPTER XXVII",
+   "title": "TEUFELSDROCKH (1901)",
+   "words": 4565,
+   "aloud_min": 30,
+   "silent_min": 18
+  },
+  {
+   "n": 28,
+   "label": "CHAPTER XXVIII",
+   "title": "THE HEIGHT OF KNOWLEDGE (1902)",
+   "words": 3340,
+   "aloud_min": 22,
+   "silent_min": 13
+  },
+  {
+   "n": 29,
+   "label": "CHAPTER XXIX",
+   "title": "THE ABYSS OF IGNORANCE (1902)",
+   "words": 3435,
+   "aloud_min": 23,
+   "silent_min": 14
+  },
+  {
+   "n": 30,
+   "label": "CHAPTER XXX",
+   "title": "VIS INERTIAE (1903)",
+   "words": 4557,
+   "aloud_min": 30,
+   "silent_min": 18
+  },
+  {
+   "n": 31,
+   "label": "CHAPTER XXXI",
+   "title": "THE GRAMMAR OF SCIENCE (1903)",
+   "words": 4313,
+   "aloud_min": 29,
+   "silent_min": 17
+  },
+  {
+   "n": 32,
+   "label": "CHAPTER XXXII",
+   "title": "VIS NOVA (1903-1904)",
+   "words": 4035,
+   "aloud_min": 27,
+   "silent_min": 16
+  },
+  {
+   "n": 33,
+   "label": "CHAPTER XXXIII",
+   "title": "A DYNAMIC THEORY OF HISTORY (1904)",
+   "words": 5129,
+   "aloud_min": 34,
+   "silent_min": 21
+  },
+  {
+   "n": 34,
+   "label": "CHAPTER XXXIV",
+   "title": "A LAW OF ACCELERATION (1904)",
+   "words": 3344,
+   "aloud_min": 22,
+   "silent_min": 13
+  },
+  {
+   "n": 35,
+   "label": "CHAPTER XXXV",
+   "title": "NUNC AGE (1905)",
+   "words": 2351,
+   "aloud_min": 16,
+   "silent_min": 9
+  }
+ ],
+ "first_line": "Under the shadow of Boston State House, turning its back on the house of John Hancock, the little passage called Hancock Avenue runs, or ran, from Beacon Street, skirting the State House grounds, to Mount Vernon Street, on the summit of Beacon Hill; and there, in the third house below Mount Vernon Place, February 16, 1838, a child was born, and christened later by his uncle, the minister of the…",
+ "arc": {
+  "points": [
+   0.797,
+   0.73,
+   0.814,
+   0.734,
+   0.731,
+   0.837,
+   0.887,
+   0.73,
+   0.667,
+   0.568,
+   0.523,
+   0.287,
+   0.25,
+   0.072,
+   -0.261,
+   -0.543,
+   -0.672,
+   -0.873,
+   -1.032,
+   -1.194,
+   -1.242,
+   -1.374,
+   -1.366,
+   -1.277,
+   -1.189,
+   -1.178,
+   -1.109,
+   -1.106,
+   -1.057,
+   -1.05,
+   -1.075,
+   -1.105,
+   -1.072,
+   -1.002,
+   -0.913,
+   -0.784,
+   -0.538,
+   -0.395,
+   -0.211,
+   0.073,
+   0.298,
+   0.438,
+   0.564,
+   0.738,
+   0.931,
+   0.998,
+   1.12,
+   1.228,
+   1.273,
+   1.252,
+   1.262,
+   1.184,
+   1.061,
+   0.848,
+   0.772,
+   0.673,
+   0.579,
+   0.555,
+   0.696,
+   0.826,
+   1.061,
+   1.334,
+   1.572,
+   1.691,
+   1.907,
+   2.011,
+   1.942,
+   1.688,
+   1.422,
+   1.097,
+   0.604,
+   0.234,
+   -0.074,
+   -0.524,
+   -0.906,
+   -1.092,
+   -1.181,
+   -1.311,
+   -1.421,
+   -1.326,
+   -1.297,
+   -1.408,
+   -1.466,
+   -1.391,
+   -1.392,
+   -1.366,
+   -1.225,
+   -1.075,
+   -0.966,
+   -0.852,
+   -0.563,
+   -0.234,
+   -0.009,
+   0.166,
+   0.283,
+   0.261,
+   0.317,
+   0.352,
+   0.397,
+   0.361
+  ],
+  "chapter_marks": [
+   0.0,
+   4.09,
+   7.44,
+   10.31,
+   13.53,
+   16.01,
+   19.14,
+   21.5,
+   25.16,
+   28.56,
+   32.96,
+   35.45,
+   38.23,
+   41.03,
+   44.2,
+   46.87,
+   50.49,
+   53.14,
+   56.26,
+   59.27,
+   62.42,
+   66.0,
+   68.96,
+   72.05,
+   75.4,
+   77.68,
+   80.06,
+   82.66,
+   84.56,
+   86.51,
+   89.1,
+   91.55,
+   93.85,
+   96.76,
+   98.66
+  ],
+  "method": "VADER sentence sentiment, 100 equal slices, smoothed, z-scored"
+ },
+ "cast": {
+  "nodes": [
+   {
+    "id": "Adams",
+    "mentions": 864,
+    "first_chapter": 1,
+    "by_chapter": [
+     21,
+     34,
+     11,
+     30,
+     14,
+     24,
+     27,
+     39,
+     44,
+     30,
+     26,
+     10,
+     26,
+     47,
+     27,
+     43,
+     33,
+     55,
+     31,
+     44,
+     44,
+     30,
+     28,
+     36,
+     24,
+     13,
+     12,
+     12,
+     7,
+     9,
+     7,
+     13,
+     3,
+     0,
+     10
+    ]
+   },
+   {
+    "id": "Henry",
+    "mentions": 174,
+    "first_chapter": 1,
+    "by_chapter": [
+     10,
+     11,
+     13,
+     12,
+     2,
+     3,
+     13,
+     12,
+     12,
+     6,
+     5,
+     3,
+     8,
+     8,
+     5,
+     8,
+     6,
+     6,
+     6,
+     5,
+     8,
+     2,
+     2,
+     3,
+     0,
+     0,
+     0,
+     0,
+     1,
+     0,
+     0,
+     2,
+     0,
+     0,
+     2
+    ]
+   },
+   {
+    "id": "Russell",
+    "mentions": 172,
+    "first_chapter": 2,
+    "by_chapter": [
+     0,
+     1,
+     0,
+     4,
+     0,
+     0,
+     0,
+     8,
+     14,
+     88,
+     42,
+     8,
+     0,
+     2,
+     1,
+     0,
+     0,
+     0,
+     1,
+     2,
+     0,
+     0,
+     0,
+     1,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "id": "Washington",
+    "mentions": 171,
+    "first_chapter": 1,
+    "by_chapter": [
+     6,
+     0,
+     18,
+     0,
+     0,
+     0,
+     12,
+     3,
+     2,
+     5,
+     3,
+     3,
+     0,
+     0,
+     0,
+     11,
+     19,
+     17,
+     18,
+     4,
+     13,
+     7,
+     4,
+     5,
+     0,
+     4,
+     0,
+     2,
+     0,
+     9,
+     1,
+     3,
+     0,
+     0,
+     2
+    ]
+   },
+   {
+    "id": "Hay",
+    "mentions": 167,
+    "first_chapter": 4,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     1,
+     0,
+     0,
+     3,
+     0,
+     0,
+     1,
+     0,
+     0,
+     0,
+     1,
+     1,
+     0,
+     1,
+     0,
+     0,
+     0,
+     32,
+     3,
+     11,
+     37,
+     0,
+     20,
+     4,
+     17,
+     0,
+     18,
+     0,
+     7,
+     0,
+     0,
+     10
+    ]
+   },
+   {
+    "id": "England",
+    "mentions": 162,
+    "first_chapter": 1,
+    "by_chapter": [
+     13,
+     10,
+     1,
+     5,
+     3,
+     2,
+     3,
+     12,
+     3,
+     14,
+     5,
+     12,
+     12,
+     14,
+     9,
+     0,
+     2,
+     5,
+     4,
+     0,
+     2,
+     3,
+     1,
+     10,
+     0,
+     1,
+     2,
+     7,
+     1,
+     2,
+     1,
+     1,
+     2,
+     0,
+     0
+    ]
+   },
+   {
+    "id": "President",
+    "mentions": 151,
+    "first_chapter": 1,
+    "by_chapter": [
+     33,
+     5,
+     9,
+     3,
+     0,
+     0,
+     8,
+     4,
+     1,
+     1,
+     1,
+     1,
+     1,
+     4,
+     0,
+     5,
+     8,
+     8,
+     7,
+     8,
+     12,
+     4,
+     5,
+     5,
+     0,
+     1,
+     4,
+     2,
+     0,
+     4,
+     0,
+     6,
+     0,
+     0,
+     1
+    ]
+   },
+   {
+    "id": "Boston",
+    "mentions": 144,
+    "first_chapter": 1,
+    "by_chapter": [
+     26,
+     27,
+     24,
+     5,
+     5,
+     5,
+     2,
+     5,
+     3,
+     0,
+     1,
+     3,
+     0,
+     1,
+     1,
+     11,
+     0,
+     7,
+     2,
+     3,
+     2,
+     6,
+     0,
+     1,
+     2,
+     0,
+     0,
+     2,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "id": "Minister",
+    "mentions": 141,
+    "first_chapter": 1,
+    "by_chapter": [
+     4,
+     1,
+     0,
+     0,
+     0,
+     1,
+     0,
+     32,
+     20,
+     35,
+     27,
+     5,
+     5,
+     8,
+     0,
+     0,
+     1,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     2,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "id": "London",
+    "mentions": 138,
+    "first_chapter": 1,
+    "by_chapter": [
+     7,
+     1,
+     0,
+     0,
+     7,
+     0,
+     0,
+     22,
+     10,
+     3,
+     4,
+     8,
+     21,
+     15,
+     4,
+     3,
+     5,
+     4,
+     5,
+     2,
+     6,
+     1,
+     4,
+     3,
+     0,
+     1,
+     0,
+     0,
+     0,
+     0,
+     0,
+     1,
+     0,
+     0,
+     1
+    ]
+   },
+   {
+    "id": "Palmerston",
+    "mentions": 108,
+    "first_chapter": 6,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     1,
+     0,
+     6,
+     35,
+     44,
+     11,
+     6,
+     1,
+     1,
+     1,
+     0,
+     0,
+     0,
+     1,
+     0,
+     0,
+     0,
+     0,
+     1,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "id": "America",
+    "mentions": 100,
+    "first_chapter": 1,
+    "by_chapter": [
+     1,
+     2,
+     2,
+     3,
+     2,
+     5,
+     1,
+     2,
+     0,
+     14,
+     3,
+     1,
+     1,
+     6,
+     2,
+     4,
+     4,
+     2,
+     6,
+     4,
+     5,
+     2,
+     2,
+     3,
+     3,
+     2,
+     7,
+     1,
+     0,
+     6,
+     0,
+     2,
+     1,
+     0,
+     1
+    ]
+   },
+   {
+    "id": "John",
+    "mentions": 98,
+    "first_chapter": 1,
+    "by_chapter": [
+     8,
+     10,
+     3,
+     2,
+     1,
+     1,
+     4,
+     10,
+     4,
+     2,
+     1,
+     5,
+     0,
+     4,
+     1,
+     1,
+     1,
+     0,
+     1,
+     4,
+     8,
+     4,
+     8,
+     6,
+     1,
+     2,
+     1,
+     1,
+     0,
+     0,
+     0,
+     2,
+     0,
+     1,
+     1
+    ]
+   },
+   {
+    "id": "Europe",
+    "mentions": 92,
+    "first_chapter": 1,
+    "by_chapter": [
+     2,
+     2,
+     1,
+     4,
+     7,
+     5,
+     2,
+     2,
+     1,
+     2,
+     1,
+     3,
+     0,
+     2,
+     1,
+     4,
+     1,
+     0,
+     9,
+     0,
+     4,
+     0,
+     3,
+     4,
+     0,
+     4,
+     5,
+     0,
+     0,
+     5,
+     1,
+     4,
+     11,
+     1,
+     1
+    ]
+   }
+  ],
+  "edges": [
+   {
+    "a": "Adams",
+    "b": "Henry",
+    "w": 129
+   },
+   {
+    "a": "Adams",
+    "b": "Washington",
+    "w": 82
+   },
+   {
+    "a": "Adams",
+    "b": "President",
+    "w": 72
+   },
+   {
+    "a": "Adams",
+    "b": "England",
+    "w": 69
+   },
+   {
+    "a": "Adams",
+    "b": "Boston",
+    "w": 64
+   },
+   {
+    "a": "Adams",
+    "b": "London",
+    "w": 62
+   },
+   {
+    "a": "Adams",
+    "b": "Minister",
+    "w": 58
+   },
+   {
+    "a": "Adams",
+    "b": "John",
+    "w": 55
+   },
+   {
+    "a": "Adams",
+    "b": "Hay",
+    "w": 53
+   },
+   {
+    "a": "Adams",
+    "b": "America",
+    "w": 51
+   },
+   {
+    "a": "Adams",
+    "b": "Russell",
+    "w": 45
+   },
+   {
+    "a": "Palmerston",
+    "b": "Russell",
+    "w": 41
+   },
+   {
+    "a": "Adams",
+    "b": "Europe",
+    "w": 40
+   },
+   {
+    "a": "Minister",
+    "b": "Russell",
+    "w": 36
+   },
+   {
+    "a": "America",
+    "b": "England",
+    "w": 28
+   },
+   {
+    "a": "Adams",
+    "b": "Palmerston",
+    "w": 28
+   },
+   {
+    "a": "Boston",
+    "b": "Henry",
+    "w": 27
+   },
+   {
+    "a": "Henry",
+    "b": "London",
+    "w": 27
+   },
+   {
+    "a": "President",
+    "b": "Washington",
+    "w": 26
+   },
+   {
+    "a": "England",
+    "b": "London",
+    "w": 26
+   },
+   {
+    "a": "London",
+    "b": "Minister",
+    "w": 25
+   },
+   {
+    "a": "Hay",
+    "b": "John",
+    "w": 24
+   },
+   {
+    "a": "Minister",
+    "b": "Palmerston",
+    "w": 22
+   },
+   {
+    "a": "Boston",
+    "b": "John",
+    "w": 21
+   },
+   {
+    "a": "Henry",
+    "b": "Washington",
+    "w": 21
+   },
+   {
+    "a": "Henry",
+    "b": "President",
+    "w": 21
+   },
+   {
+    "a": "Boston",
+    "b": "Washington",
+    "w": 20
+   },
+   {
+    "a": "England",
+    "b": "Henry",
+    "w": 20
+   },
+   {
+    "a": "John",
+    "b": "London",
+    "w": 20
+   },
+   {
+    "a": "America",
+    "b": "Europe",
+    "w": 20
+   },
+   {
+    "a": "England",
+    "b": "Russell",
+    "w": 20
+   },
+   {
+    "a": "England",
+    "b": "Minister",
+    "w": 19
+   },
+   {
+    "a": "Henry",
+    "b": "Minister",
+    "w": 19
+   },
+   {
+    "a": "Henry",
+    "b": "John",
+    "w": 18
+   },
+   {
+    "a": "Boston",
+    "b": "England",
+    "w": 18
+   },
+   {
+    "a": "Boston",
+    "b": "President",
+    "w": 18
+   },
+   {
+    "a": "John",
+    "b": "Washington",
+    "w": 18
+   },
+   {
+    "a": "Europe",
+    "b": "Washington",
+    "w": 17
+   },
+   {
+    "a": "Hay",
+    "b": "Washington",
+    "w": 17
+   },
+   {
+    "a": "England",
+    "b": "Palmerston",
+    "w": 17
+   },
+   {
+    "a": "Hay",
+    "b": "President",
+    "w": 17
+   },
+   {
+    "a": "John",
+    "b": "President",
+    "w": 16
+   },
+   {
+    "a": "England",
+    "b": "Washington",
+    "w": 16
+   },
+   {
+    "a": "America",
+    "b": "Russell",
+    "w": 16
+   },
+   {
+    "a": "England",
+    "b": "Europe",
+    "w": 15
+   },
+   {
+    "a": "America",
+    "b": "Henry",
+    "w": 15
+   },
+   {
+    "a": "London",
+    "b": "Russell",
+    "w": 15
+   },
+   {
+    "a": "England",
+    "b": "President",
+    "w": 14
+   },
+   {
+    "a": "London",
+    "b": "Washington",
+    "w": 14
+   },
+   {
+    "a": "America",
+    "b": "London",
+    "w": 14
+   },
+   {
+    "a": "England",
+    "b": "John",
+    "w": 13
+   },
+   {
+    "a": "Henry",
+    "b": "Russell",
+    "w": 13
+   },
+   {
+    "a": "John",
+    "b": "Russell",
+    "w": 13
+   },
+   {
+    "a": "America",
+    "b": "Palmerston",
+    "w": 13
+   },
+   {
+    "a": "John",
+    "b": "Minister",
+    "w": 12
+   },
+   {
+    "a": "America",
+    "b": "Washington",
+    "w": 12
+   },
+   {
+    "a": "London",
+    "b": "Palmerston",
+    "w": 12
+   },
+   {
+    "a": "London",
+    "b": "President",
+    "w": 11
+   },
+   {
+    "a": "Boston",
+    "b": "London",
+    "w": 11
+   },
+   {
+    "a": "America",
+    "b": "President",
+    "w": 11
+   },
+   {
+    "a": "America",
+    "b": "Boston",
+    "w": 11
+   },
+   {
+    "a": "America",
+    "b": "Minister",
+    "w": 11
+   },
+   {
+    "a": "Minister",
+    "b": "President",
+    "w": 10
+   },
+   {
+    "a": "America",
+    "b": "John",
+    "w": 10
+   },
+   {
+    "a": "Henry",
+    "b": "Palmerston",
+    "w": 10
+   },
+   {
+    "a": "England",
+    "b": "Hay",
+    "w": 10
+   },
+   {
+    "a": "Boston",
+    "b": "Europe",
+    "w": 9
+   },
+   {
+    "a": "Minister",
+    "b": "Washington",
+    "w": 8
+   },
+   {
+    "a": "Boston",
+    "b": "Minister",
+    "w": 8
+   },
+   {
+    "a": "Europe",
+    "b": "London",
+    "w": 8
+   },
+   {
+    "a": "Europe",
+    "b": "Henry",
+    "w": 8
+   },
+   {
+    "a": "John",
+    "b": "Palmerston",
+    "w": 8
+   },
+   {
+    "a": "Europe",
+    "b": "Palmerston",
+    "w": 8
+   },
+   {
+    "a": "Hay",
+    "b": "London",
+    "w": 8
+   },
+   {
+    "a": "Europe",
+    "b": "President",
+    "w": 7
+   },
+   {
+    "a": "Europe",
+    "b": "Russell",
+    "w": 7
+   },
+   {
+    "a": "Europe",
+    "b": "Minister",
+    "w": 6
+   },
+   {
+    "a": "Europe",
+    "b": "John",
+    "w": 6
+   },
+   {
+    "a": "Hay",
+    "b": "Henry",
+    "w": 6
+   },
+   {
+    "a": "Russell",
+    "b": "Washington",
+    "w": 6
+   },
+   {
+    "a": "Palmerston",
+    "b": "Washington",
+    "w": 6
+   },
+   {
+    "a": "America",
+    "b": "Hay",
+    "w": 6
+   },
+   {
+    "a": "Europe",
+    "b": "Hay",
+    "w": 6
+   },
+   {
+    "a": "Boston",
+    "b": "Russell",
+    "w": 5
+   },
+   {
+    "a": "Boston",
+    "b": "Hay",
+    "w": 4
+   },
+   {
+    "a": "President",
+    "b": "Russell",
+    "w": 4
+   },
+   {
+    "a": "Palmerston",
+    "b": "President",
+    "w": 3
+   }
+  ],
+  "method": "Name mentions; two characters are linked when named in the same paragraph (2+ times). Names found automatically: the most-named capitalised words, which can include places."
+ }
+}

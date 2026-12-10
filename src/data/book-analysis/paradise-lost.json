@@ -1,0 +1,1117 @@
+{
+ "slug": "paradise-lost",
+ "source": {
+  "name": "Project Gutenberg",
+  "id": 20,
+  "title": "Paradise Lost",
+  "url": "https://www.gutenberg.org/ebooks/20"
+ },
+ "method": "full-text",
+ "auto": true,
+ "role": "page",
+ "label": null,
+ "words": 80136,
+ "sentences": 1433,
+ "hours_silent": 5.3,
+ "hours_aloud": 8.9,
+ "difficulty": {
+  "fk_grade": 22.0,
+  "words_per_sentence": 55.9,
+  "median_sentence": 44,
+  "long_sentence_share": 0.547,
+  "syllables_per_word": 1.33
+ },
+ "sentence_hist": [
+  0.0195,
+  0.0782,
+  0.0537,
+  0.0537,
+  0.0649,
+  0.0614,
+  0.1347,
+  0.0907,
+  0.4431
+ ],
+ "dialogue_share": 0.0,
+ "generated": "2026-12-10",
+ "vocabulary": {
+  "unique_words": 10079,
+  "ttr_1000": 0.517,
+  "rare_share": 0.0815,
+  "distinctive": [
+   {
+    "w": "thir",
+    "n": 540
+   },
+   {
+    "w": "seemd",
+    "n": 39
+   },
+   {
+    "w": "turnd",
+    "n": 24
+   },
+   {
+    "w": "onely",
+    "n": 63
+   },
+   {
+    "w": "happie",
+    "n": 43
+   },
+   {
+    "w": "eate",
+    "n": 16
+   },
+   {
+    "w": "answerd",
+    "n": 11
+   },
+   {
+    "w": "flie",
+    "n": 10
+   },
+   {
+    "w": "sovran",
+    "n": 17
+   },
+   {
+    "w": "fixt",
+    "n": 18
+   },
+   {
+    "w": "dayes",
+    "n": 26
+   },
+   {
+    "w": "returne",
+    "n": 8
+   },
+   {
+    "w": "foule",
+    "n": 10
+   },
+   {
+    "w": "mixt",
+    "n": 19
+   },
+   {
+    "w": "easie",
+    "n": 17
+   },
+   {
+    "w": "cleer",
+    "n": 11
+   },
+   {
+    "w": "yeild",
+    "n": 11
+   },
+   {
+    "w": "milde",
+    "n": 11
+   },
+   {
+    "w": "vertue",
+    "n": 31
+   },
+   {
+    "w": "enemie",
+    "n": 12
+   },
+   {
+    "w": "finde",
+    "n": 15
+   },
+   {
+    "w": "kinde",
+    "n": 9
+   },
+   {
+    "w": "spred",
+    "n": 10
+   },
+   {
+    "w": "feare",
+    "n": 8
+   }
+  ],
+  "words_to_know": [
+   {
+    "w": "spake",
+    "n": 62
+   },
+   {
+    "w": "thence",
+    "n": 53
+   },
+   {
+    "w": "whence",
+    "n": 41
+   },
+   {
+    "w": "thither",
+    "n": 31
+   },
+   {
+    "w": "beheld",
+    "n": 23
+   },
+   {
+    "w": "didst",
+    "n": 22
+   },
+   {
+    "w": "aught",
+    "n": 21
+   },
+   {
+    "w": "infernal",
+    "n": 20
+   },
+   {
+    "w": "faire",
+    "n": 20
+   },
+   {
+    "w": "innumerable",
+    "n": 18
+   },
+   {
+    "w": "horrid",
+    "n": 18
+   },
+   {
+    "w": "wondrous",
+    "n": 17
+   },
+   {
+    "w": "blest",
+    "n": 17
+   },
+   {
+    "w": "ascend",
+    "n": 17
+   },
+   {
+    "w": "hither",
+    "n": 16
+   },
+   {
+    "w": "bruise",
+    "n": 16
+   },
+   {
+    "w": "scorn",
+    "n": 15
+   },
+   {
+    "w": "whereof",
+    "n": 14
+   },
+   {
+    "w": "paine",
+    "n": 14
+   },
+   {
+    "w": "fairest",
+    "n": 13
+   },
+   {
+    "w": "guile",
+    "n": 12
+   },
+   {
+    "w": "canst",
+    "n": 12
+   },
+   {
+    "w": "brest",
+    "n": 12
+   },
+   {
+    "w": "thrice",
+    "n": 11
+   },
+   {
+    "w": "foretold",
+    "n": 11
+   },
+   {
+    "w": "durst",
+    "n": 11
+   },
+   {
+    "w": "yonder",
+    "n": 10
+   },
+   {
+    "w": "justly",
+    "n": 10
+   },
+   {
+    "w": "dismal",
+    "n": 10
+   },
+   {
+    "w": "aerie",
+    "n": 10
+   }
+  ]
+ },
+ "chapters": [
+  {
+   "n": 1,
+   "label": "BOOK I.",
+   "title": "Of Mans First Disobedience, and the Fruit",
+   "words": 6023,
+   "aloud_min": 40,
+   "silent_min": 24
+  },
+  {
+   "n": 2,
+   "label": "BOOK II.",
+   "title": "High on a Throne of Royal State, which far",
+   "words": 7983,
+   "aloud_min": 53,
+   "silent_min": 32
+  },
+  {
+   "n": 3,
+   "label": "BOOK III.",
+   "title": null,
+   "words": 5628,
+   "aloud_min": 38,
+   "silent_min": 23
+  },
+  {
+   "n": 4,
+   "label": "BOOK IV.",
+   "title": "O For that warning voice, which he who saw",
+   "words": 7822,
+   "aloud_min": 52,
+   "silent_min": 31
+  },
+  {
+   "n": 5,
+   "label": "BOOK V.",
+   "title": "Now Morn her rosie steps in th’ Eastern Clime",
+   "words": 6842,
+   "aloud_min": 46,
+   "silent_min": 27
+  },
+  {
+   "n": 6,
+   "label": "BOOK VI.",
+   "title": "All night the dreadless Angel unpursu’d",
+   "words": 6815,
+   "aloud_min": 45,
+   "silent_min": 27
+  },
+  {
+   "n": 7,
+   "label": "BOOK VII.",
+   "title": "Descend from Heav’n _Urania_, by that name",
+   "words": 9724,
+   "aloud_min": 65,
+   "silent_min": 39
+  },
+  {
+   "n": 8,
+   "label": "BOOK VIII.",
+   "title": "No more of talk where God or Angel Guest",
+   "words": 9086,
+   "aloud_min": 61,
+   "silent_min": 36
+  },
+  {
+   "n": 9,
+   "label": "BOOK IX.",
+   "title": "Meanwhile the hainous and despightfull act",
+   "words": 8395,
+   "aloud_min": 56,
+   "silent_min": 34
+  },
+  {
+   "n": 10,
+   "label": "BOOK X.",
+   "title": "Thus they in lowliest plight repentant stood",
+   "words": 11818,
+   "aloud_min": 79,
+   "silent_min": 47
+  }
+ ],
+ "first_line": "Of Mans First Disobedience, and the Fruit Of that Forbidden Tree, whose mortal tast Brought Death into the World, and all our woe, With loss of _Eden_, till one greater Man Restore us, and regain the blissful Seat, Sing Heav’nly Muse, that on the secret top Of _Oreb_, or of _Sinai_, didst inspire That Shepherd, who first taught the chosen Seed, In the Beginning how the Heav’ns and Earth Rose…",
+ "arc": {
+  "points": [
+   -1.139,
+   -1.166,
+   -1.179,
+   -1.17,
+   -1.164,
+   -1.19,
+   -1.235,
+   -1.352,
+   -1.55,
+   -1.665,
+   -1.73,
+   -1.788,
+   -1.841,
+   -1.86,
+   -1.77,
+   -1.6,
+   -1.342,
+   -0.994,
+   -0.666,
+   -0.356,
+   -0.042,
+   0.242,
+   0.495,
+   0.702,
+   0.8,
+   0.839,
+   0.86,
+   0.872,
+   0.858,
+   0.857,
+   0.889,
+   0.918,
+   0.934,
+   1.02,
+   1.123,
+   1.21,
+   1.262,
+   1.274,
+   1.19,
+   1.03,
+   0.852,
+   0.631,
+   0.36,
+   0.09,
+   -0.18,
+   -0.395,
+   -0.503,
+   -0.498,
+   -0.382,
+   -0.221,
+   0.0,
+   0.278,
+   0.568,
+   0.869,
+   1.151,
+   1.338,
+   1.457,
+   1.507,
+   1.493,
+   1.453,
+   1.39,
+   1.297,
+   1.155,
+   0.983,
+   0.84,
+   0.725,
+   0.589,
+   0.484,
+   0.362,
+   0.203,
+   0.037,
+   -0.08,
+   -0.222,
+   -0.371,
+   -0.566,
+   -0.738,
+   -0.934,
+   -1.085,
+   -1.179,
+   -1.244,
+   -1.293,
+   -1.294,
+   -1.272,
+   -1.18,
+   -1.063,
+   -0.864,
+   -0.693,
+   -0.523,
+   -0.332,
+   -0.204,
+   -0.024,
+   0.161,
+   0.333,
+   0.514,
+   0.658,
+   0.828,
+   0.906,
+   0.967,
+   1.098,
+   1.182
+  ],
+  "chapter_marks": [
+   0.0,
+   7.52,
+   17.48,
+   24.5,
+   34.26,
+   42.8,
+   51.3,
+   63.44,
+   74.78,
+   85.25
+  ],
+  "method": "VADER sentence sentiment, 100 equal slices, smoothed, z-scored"
+ },
+ "cast": {
+  "nodes": [
+   {
+    "id": "Son",
+    "mentions": 86,
+    "first_chapter": 1,
+    "by_chapter": [
+     3,
+     6,
+     17,
+     4,
+     12,
+     9,
+     6,
+     3,
+     10,
+     16
+    ]
+   },
+   {
+    "id": "Gods",
+    "mentions": 70,
+    "first_chapter": 1,
+    "by_chapter": [
+     17,
+     4,
+     3,
+     4,
+     7,
+     6,
+     3,
+     15,
+     2,
+     9
+    ]
+   },
+   {
+    "id": "Sun",
+    "mentions": 63,
+    "first_chapter": 1,
+    "by_chapter": [
+     3,
+     1,
+     8,
+     11,
+     10,
+     1,
+     12,
+     4,
+     9,
+     4
+    ]
+   },
+   {
+    "id": "Angel",
+    "mentions": 61,
+    "first_chapter": 1,
+    "by_chapter": [
+     5,
+     2,
+     5,
+     6,
+     8,
+     8,
+     7,
+     4,
+     2,
+     14
+    ]
+   },
+   {
+    "id": "Sea",
+    "mentions": 59,
+    "first_chapter": 1,
+    "by_chapter": [
+     7,
+     8,
+     6,
+     2,
+     2,
+     0,
+     11,
+     2,
+     6,
+     15
+    ]
+   },
+   {
+    "id": "Paradise",
+    "mentions": 52,
+    "first_chapter": 3,
+    "by_chapter": [
+     0,
+     0,
+     5,
+     11,
+     4,
+     0,
+     3,
+     5,
+     9,
+     15
+    ]
+   },
+   {
+    "id": "Angels",
+    "mentions": 47,
+    "first_chapter": 1,
+    "by_chapter": [
+     5,
+     3,
+     7,
+     1,
+     7,
+     10,
+     2,
+     5,
+     4,
+     3
+    ]
+   },
+   {
+    "id": "Throne",
+    "mentions": 45,
+    "first_chapter": 1,
+    "by_chapter": [
+     2,
+     10,
+     5,
+     3,
+     6,
+     8,
+     3,
+     0,
+     3,
+     5
+    ]
+   },
+   {
+    "id": "Serpent",
+    "mentions": 38,
+    "first_chapter": 1,
+    "by_chapter": [
+     1,
+     1,
+     0,
+     1,
+     0,
+     0,
+     3,
+     16,
+     12,
+     4
+    ]
+   },
+   {
+    "id": "Garden",
+    "mentions": 26,
+    "first_chapter": 3,
+    "by_chapter": [
+     0,
+     0,
+     1,
+     7,
+     2,
+     0,
+     4,
+     5,
+     3,
+     4
+    ]
+   },
+   {
+    "id": "Thunder",
+    "mentions": 24,
+    "first_chapter": 1,
+    "by_chapter": [
+     4,
+     5,
+     1,
+     1,
+     1,
+     6,
+     0,
+     1,
+     3,
+     2
+    ]
+   },
+   {
+    "id": "Starrs",
+    "mentions": 24,
+    "first_chapter": 3,
+    "by_chapter": [
+     0,
+     0,
+     3,
+     2,
+     4,
+     1,
+     12,
+     0,
+     1,
+     1
+    ]
+   },
+   {
+    "id": "Moon",
+    "mentions": 22,
+    "first_chapter": 1,
+    "by_chapter": [
+     4,
+     2,
+     2,
+     4,
+     5,
+     0,
+     4,
+     0,
+     0,
+     1
+    ]
+   },
+   {
+    "id": "Empire",
+    "mentions": 19,
+    "first_chapter": 1,
+    "by_chapter": [
+     1,
+     4,
+     0,
+     3,
+     1,
+     1,
+     3,
+     0,
+     2,
+     4
+    ]
+   }
+  ],
+  "edges": [
+   {
+    "a": "Angels",
+    "b": "Son",
+    "w": 15
+   },
+   {
+    "a": "Son",
+    "b": "Throne",
+    "w": 14
+   },
+   {
+    "a": "Angels",
+    "b": "Throne",
+    "w": 13
+   },
+   {
+    "a": "Angels",
+    "b": "Gods",
+    "w": 13
+   },
+   {
+    "a": "Sea",
+    "b": "Sun",
+    "w": 13
+   },
+   {
+    "a": "Paradise",
+    "b": "Sun",
+    "w": 13
+   },
+   {
+    "a": "Angel",
+    "b": "Son",
+    "w": 12
+   },
+   {
+    "a": "Angel",
+    "b": "Sun",
+    "w": 12
+   },
+   {
+    "a": "Moon",
+    "b": "Sun",
+    "w": 12
+   },
+   {
+    "a": "Sea",
+    "b": "Son",
+    "w": 11
+   },
+   {
+    "a": "Paradise",
+    "b": "Sea",
+    "w": 11
+   },
+   {
+    "a": "Paradise",
+    "b": "Son",
+    "w": 11
+   },
+   {
+    "a": "Serpent",
+    "b": "Son",
+    "w": 10
+   },
+   {
+    "a": "Angel",
+    "b": "Throne",
+    "w": 10
+   },
+   {
+    "a": "Angel",
+    "b": "Sea",
+    "w": 9
+   },
+   {
+    "a": "Son",
+    "b": "Thunder",
+    "w": 9
+   },
+   {
+    "a": "Gods",
+    "b": "Sun",
+    "w": 9
+   },
+   {
+    "a": "Throne",
+    "b": "Thunder",
+    "w": 9
+   },
+   {
+    "a": "Starrs",
+    "b": "Sun",
+    "w": 9
+   },
+   {
+    "a": "Angel",
+    "b": "Paradise",
+    "w": 9
+   },
+   {
+    "a": "Paradise",
+    "b": "Serpent",
+    "w": 9
+   },
+   {
+    "a": "Gods",
+    "b": "Son",
+    "w": 8
+   },
+   {
+    "a": "Angel",
+    "b": "Gods",
+    "w": 8
+   },
+   {
+    "a": "Gods",
+    "b": "Serpent",
+    "w": 8
+   },
+   {
+    "a": "Angel",
+    "b": "Moon",
+    "w": 7
+   },
+   {
+    "a": "Moon",
+    "b": "Sea",
+    "w": 7
+   },
+   {
+    "a": "Son",
+    "b": "Sun",
+    "w": 7
+   },
+   {
+    "a": "Angels",
+    "b": "Sun",
+    "w": 7
+   },
+   {
+    "a": "Angels",
+    "b": "Sea",
+    "w": 7
+   },
+   {
+    "a": "Angels",
+    "b": "Moon",
+    "w": 7
+   },
+   {
+    "a": "Gods",
+    "b": "Throne",
+    "w": 7
+   },
+   {
+    "a": "Sun",
+    "b": "Throne",
+    "w": 7
+   },
+   {
+    "a": "Angels",
+    "b": "Paradise",
+    "w": 7
+   },
+   {
+    "a": "Gods",
+    "b": "Paradise",
+    "w": 7
+   },
+   {
+    "a": "Angel",
+    "b": "Starrs",
+    "w": 7
+   },
+   {
+    "a": "Starrs",
+    "b": "Throne",
+    "w": 7
+   },
+   {
+    "a": "Garden",
+    "b": "Sun",
+    "w": 7
+   },
+   {
+    "a": "Garden",
+    "b": "Paradise",
+    "w": 7
+   },
+   {
+    "a": "Angels",
+    "b": "Serpent",
+    "w": 6
+   },
+   {
+    "a": "Gods",
+    "b": "Sea",
+    "w": 6
+   },
+   {
+    "a": "Angel",
+    "b": "Angels",
+    "w": 6
+   },
+   {
+    "a": "Angels",
+    "b": "Thunder",
+    "w": 6
+   },
+   {
+    "a": "Angel",
+    "b": "Thunder",
+    "w": 5
+   },
+   {
+    "a": "Gods",
+    "b": "Moon",
+    "w": 5
+   },
+   {
+    "a": "Sea",
+    "b": "Thunder",
+    "w": 5
+   },
+   {
+    "a": "Empire",
+    "b": "Sea",
+    "w": 5
+   },
+   {
+    "a": "Empire",
+    "b": "Throne",
+    "w": 5
+   },
+   {
+    "a": "Sea",
+    "b": "Serpent",
+    "w": 5
+   },
+   {
+    "a": "Garden",
+    "b": "Son",
+    "w": 5
+   },
+   {
+    "a": "Son",
+    "b": "Starrs",
+    "w": 5
+   },
+   {
+    "a": "Paradise",
+    "b": "Throne",
+    "w": 5
+   },
+   {
+    "a": "Angels",
+    "b": "Starrs",
+    "w": 5
+   },
+   {
+    "a": "Moon",
+    "b": "Starrs",
+    "w": 5
+   },
+   {
+    "a": "Empire",
+    "b": "Paradise",
+    "w": 5
+   },
+   {
+    "a": "Serpent",
+    "b": "Sun",
+    "w": 5
+   },
+   {
+    "a": "Gods",
+    "b": "Thunder",
+    "w": 4
+   },
+   {
+    "a": "Empire",
+    "b": "Gods",
+    "w": 4
+   },
+   {
+    "a": "Sun",
+    "b": "Thunder",
+    "w": 4
+   },
+   {
+    "a": "Sea",
+    "b": "Throne",
+    "w": 4
+   },
+   {
+    "a": "Garden",
+    "b": "Starrs",
+    "w": 4
+   },
+   {
+    "a": "Sea",
+    "b": "Starrs",
+    "w": 4
+   },
+   {
+    "a": "Paradise",
+    "b": "Starrs",
+    "w": 4
+   },
+   {
+    "a": "Moon",
+    "b": "Paradise",
+    "w": 4
+   },
+   {
+    "a": "Garden",
+    "b": "Gods",
+    "w": 4
+   },
+   {
+    "a": "Angel",
+    "b": "Serpent",
+    "w": 4
+   },
+   {
+    "a": "Serpent",
+    "b": "Throne",
+    "w": 3
+   },
+   {
+    "a": "Moon",
+    "b": "Son",
+    "w": 3
+   },
+   {
+    "a": "Gods",
+    "b": "Starrs",
+    "w": 3
+   },
+   {
+    "a": "Moon",
+    "b": "Throne",
+    "w": 3
+   },
+   {
+    "a": "Empire",
+    "b": "Sun",
+    "w": 3
+   },
+   {
+    "a": "Angel",
+    "b": "Empire",
+    "w": 3
+   },
+   {
+    "a": "Empire",
+    "b": "Starrs",
+    "w": 3
+   },
+   {
+    "a": "Empire",
+    "b": "Son",
+    "w": 3
+   },
+   {
+    "a": "Garden",
+    "b": "Sea",
+    "w": 3
+   },
+   {
+    "a": "Angels",
+    "b": "Garden",
+    "w": 3
+   },
+   {
+    "a": "Empire",
+    "b": "Thunder",
+    "w": 2
+   },
+   {
+    "a": "Moon",
+    "b": "Thunder",
+    "w": 2
+   },
+   {
+    "a": "Moon",
+    "b": "Serpent",
+    "w": 2
+   },
+   {
+    "a": "Garden",
+    "b": "Serpent",
+    "w": 2
+   },
+   {
+    "a": "Angels",
+    "b": "Empire",
+    "w": 2
+   },
+   {
+    "a": "Paradise",
+    "b": "Thunder",
+    "w": 2
+   },
+   {
+    "a": "Serpent",
+    "b": "Thunder",
+    "w": 2
+   }
+  ],
+  "method": "Name mentions; two characters are linked when named in the same paragraph (2+ times). Names found automatically: the most-named capitalised words, which can include places."
+ }
+}

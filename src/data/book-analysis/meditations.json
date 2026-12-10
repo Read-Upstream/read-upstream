@@ -1,0 +1,490 @@
+{
+ "slug": "meditations",
+ "source": {
+  "name": "Project Gutenberg",
+  "id": 2680,
+  "title": "Meditations",
+  "url": "https://www.gutenberg.org/ebooks/2680"
+ },
+ "method": "full-text",
+ "auto": true,
+ "role": "page",
+ "label": null,
+ "words": 71887,
+ "sentences": 3133,
+ "hours_silent": 4.8,
+ "hours_aloud": 8.0,
+ "difficulty": {
+  "fk_grade": 10.0,
+  "words_per_sentence": 22.9,
+  "median_sentence": 19,
+  "long_sentence_share": 0.164,
+  "syllables_per_word": 1.41
+ },
+ "sentence_hist": [
+  0.2056,
+  0.1079,
+  0.1095,
+  0.121,
+  0.1021,
+  0.0836,
+  0.1139,
+  0.0658,
+  0.0906
+ ],
+ "dialogue_share": 0.006,
+ "generated": "2026-12-10",
+ "vocabulary": {
+  "unique_words": 6088,
+  "ttr_1000": 0.388,
+  "rare_share": 0.0445,
+  "distinctive": [
+   {
+    "w": "whensoever",
+    "n": 23
+   },
+   {
+    "w": "mayst",
+    "n": 25
+   },
+   {
+    "w": "mayest",
+    "n": 42
+   },
+   {
+    "w": "soever",
+    "n": 20
+   },
+   {
+    "w": "doest",
+    "n": 46
+   },
+   {
+    "w": "thyself",
+    "n": 197
+   },
+   {
+    "w": "shouldest",
+    "n": 8
+   },
+   {
+    "w": "seest",
+    "n": 13
+   },
+   {
+    "w": "doth",
+    "n": 253
+   },
+   {
+    "w": "lieth",
+    "n": 10
+   },
+   {
+    "w": "canst",
+    "n": 26
+   },
+   {
+    "w": "hadst",
+    "n": 8
+   },
+   {
+    "w": "ostentation",
+    "n": 11
+   },
+   {
+    "w": "dost",
+    "n": 65
+   },
+   {
+    "w": "wouldst",
+    "n": 12
+   },
+   {
+    "w": "whereof",
+    "n": 20
+   },
+   {
+    "w": "meekness",
+    "n": 11
+   },
+   {
+    "w": "hast",
+    "n": 92
+   },
+   {
+    "w": "thou",
+    "n": 821
+   },
+   {
+    "w": "perchance",
+    "n": 18
+   },
+   {
+    "w": "didst",
+    "n": 15
+   },
+   {
+    "w": "liveth",
+    "n": 9
+   },
+   {
+    "w": "shalt",
+    "n": 113
+   },
+   {
+    "w": "unto",
+    "n": 439
+   }
+  ],
+  "words_to_know": [
+   {
+    "w": "thyself",
+    "n": 197
+   },
+   {
+    "w": "doest",
+    "n": 46
+   },
+   {
+    "w": "canst",
+    "n": 26
+   },
+   {
+    "w": "conceit",
+    "n": 23
+   },
+   {
+    "w": "whereof",
+    "n": 20
+   },
+   {
+    "w": "saith",
+    "n": 18
+   },
+   {
+    "w": "perchance",
+    "n": 18
+   },
+   {
+    "w": "affections",
+    "n": 17
+   },
+   {
+    "w": "sociable",
+    "n": 16
+   },
+   {
+    "w": "esteemed",
+    "n": 16
+   },
+   {
+    "w": "didst",
+    "n": 15
+   },
+   {
+    "w": "contented",
+    "n": 15
+   },
+   {
+    "w": "wickedness",
+    "n": 14
+   },
+   {
+    "w": "imaginations",
+    "n": 14
+   },
+   {
+    "w": "apprehension",
+    "n": 14
+   },
+   {
+    "w": "whosoever",
+    "n": 13
+   },
+   {
+    "w": "wouldst",
+    "n": 12
+   },
+   {
+    "w": "justly",
+    "n": 12
+   },
+   {
+    "w": "grievous",
+    "n": 12
+   },
+   {
+    "w": "grieved",
+    "n": 12
+   },
+   {
+    "w": "fancies",
+    "n": 12
+   },
+   {
+    "w": "ostentation",
+    "n": 11
+   },
+   {
+    "w": "meekness",
+    "n": 11
+   },
+   {
+    "w": "hindered",
+    "n": 11
+   },
+   {
+    "w": "tranquillity",
+    "n": 10
+   },
+   {
+    "w": "subsist",
+    "n": 10
+   },
+   {
+    "w": "modesty",
+    "n": 10
+   },
+   {
+    "w": "hitherto",
+    "n": 10
+   },
+   {
+    "w": "expedient",
+    "n": 10
+   },
+   {
+    "w": "deliberation",
+    "n": 10
+   }
+  ]
+ },
+ "chapters": [
+  {
+   "n": 1,
+   "label": "Whole book",
+   "title": null,
+   "words": 71887,
+   "aloud_min": 479,
+   "silent_min": 288
+  }
+ ],
+ "arc": {
+  "points": [
+   0.485,
+   0.728,
+   1.097,
+   1.381,
+   1.524,
+   1.801,
+   1.941,
+   2.041,
+   2.097,
+   2.145,
+   2.009,
+   1.642,
+   1.266,
+   0.965,
+   0.706,
+   0.568,
+   0.494,
+   0.422,
+   0.201,
+   -0.018,
+   -0.16,
+   -0.289,
+   -0.3,
+   -0.256,
+   -0.246,
+   -0.245,
+   -0.186,
+   0.071,
+   0.444,
+   0.797,
+   1.09,
+   1.211,
+   1.245,
+   1.285,
+   1.3,
+   1.236,
+   1.103,
+   0.873,
+   0.63,
+   0.443,
+   0.296,
+   0.146,
+   -0.026,
+   -0.177,
+   -0.267,
+   -0.398,
+   -0.463,
+   -0.494,
+   -0.565,
+   -0.645,
+   -0.761,
+   -0.928,
+   -1.125,
+   -1.319,
+   -1.475,
+   -1.653,
+   -1.798,
+   -1.896,
+   -1.952,
+   -1.875,
+   -1.683,
+   -1.483,
+   -1.284,
+   -1.061,
+   -0.809,
+   -0.613,
+   -0.404,
+   -0.188,
+   -0.063,
+   0.009,
+   0.099,
+   0.103,
+   0.013,
+   -0.116,
+   -0.17,
+   -0.223,
+   -0.36,
+   -0.514,
+   -0.668,
+   -0.822,
+   -0.804,
+   -0.615,
+   -0.411,
+   -0.218,
+   -0.091,
+   0.141,
+   0.418,
+   0.628,
+   0.797,
+   0.791,
+   0.628,
+   0.439,
+   0.122,
+   -0.162,
+   -0.531,
+   -0.976,
+   -1.191,
+   -1.428,
+   -1.636,
+   -1.827
+  ],
+  "chapter_marks": [
+   0.0
+  ],
+  "method": "VADER sentence sentiment, 100 equal slices, smoothed, z-scored"
+ },
+ "cast": {
+  "nodes": [
+   {
+    "id": "Marcus",
+    "mentions": 62,
+    "first_chapter": 1,
+    "by_chapter": [
+     62
+    ]
+   },
+   {
+    "id": "Fronto",
+    "mentions": 37,
+    "first_chapter": 1,
+    "by_chapter": [
+     37
+    ]
+   },
+   {
+    "id": "Roman",
+    "mentions": 31,
+    "first_chapter": 1,
+    "by_chapter": [
+     31
+    ]
+   },
+   {
+    "id": "Stoic",
+    "mentions": 23,
+    "first_chapter": 1,
+    "by_chapter": [
+     23
+    ]
+   },
+   {
+    "id": "Greek",
+    "mentions": 19,
+    "first_chapter": 1,
+    "by_chapter": [
+     19
+    ]
+   },
+   {
+    "id": "Rome",
+    "mentions": 18,
+    "first_chapter": 1,
+    "by_chapter": [
+     18
+    ]
+   }
+  ],
+  "edges": [
+   {
+    "a": "Fronto",
+    "b": "Marcus",
+    "w": 10
+   },
+   {
+    "a": "Marcus",
+    "b": "Rome",
+    "w": 6
+   },
+   {
+    "a": "Roman",
+    "b": "Rome",
+    "w": 6
+   },
+   {
+    "a": "Marcus",
+    "b": "Roman",
+    "w": 5
+   },
+   {
+    "a": "Fronto",
+    "b": "Roman",
+    "w": 3
+   },
+   {
+    "a": "Fronto",
+    "b": "Rome",
+    "w": 3
+   },
+   {
+    "a": "Marcus",
+    "b": "Stoic",
+    "w": 2
+   },
+   {
+    "a": "Rome",
+    "b": "Stoic",
+    "w": 2
+   },
+   {
+    "a": "Greek",
+    "b": "Marcus",
+    "w": 2
+   },
+   {
+    "a": "Fronto",
+    "b": "Greek",
+    "w": 2
+   },
+   {
+    "a": "Greek",
+    "b": "Rome",
+    "w": 2
+   }
+  ],
+  "method": "Name mentions; two characters are linked when named in the same paragraph (2+ times). Names found automatically: the most-named capitalised words, which can include places."
+ }
+}

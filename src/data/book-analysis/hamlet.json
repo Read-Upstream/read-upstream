@@ -1,0 +1,611 @@
+{
+ "slug": "hamlet",
+ "source": {
+  "name": "Project Gutenberg",
+  "id": 1122,
+  "title": "Hamlet",
+  "url": "https://www.gutenberg.org/ebooks/1122"
+ },
+ "method": "full-text",
+ "auto": true,
+ "role": "page",
+ "label": null,
+ "words": 30314,
+ "sentences": 2341,
+ "hours_silent": 2.0,
+ "hours_aloud": 3.4,
+ "difficulty": {
+  "fk_grade": 4.6,
+  "words_per_sentence": 12.9,
+  "median_sentence": 7,
+  "long_sentence_share": 0.073,
+  "syllables_per_word": 1.29
+ },
+ "sentence_hist": [
+  0.4289,
+  0.2021,
+  0.0953,
+  0.0786,
+  0.0453,
+  0.0393,
+  0.0423,
+  0.0269,
+  0.0414
+ ],
+ "dialogue_share": 0.0,
+ "generated": "2026-12-10",
+ "vocabulary": {
+  "unique_words": 4938,
+  "ttr_1000": 0.435,
+  "rare_share": 0.1093,
+  "distinctive": [
+   {
+    "w": "haue",
+    "n": 175
+   },
+   {
+    "w": "thinke",
+    "n": 42
+   },
+   {
+    "w": "loue",
+    "n": 66
+   },
+   {
+    "w": "vpon",
+    "n": 50
+   },
+   {
+    "w": "againe",
+    "n": 34
+   },
+   {
+    "w": "seene",
+    "n": 20
+   },
+   {
+    "w": "selfe",
+    "n": 69
+   },
+   {
+    "w": "meanes",
+    "n": 19
+   },
+   {
+    "w": "keepe",
+    "n": 17
+   },
+   {
+    "w": "heare",
+    "n": 31
+   },
+   {
+    "w": "speake",
+    "n": 55
+   },
+   {
+    "w": "feare",
+    "n": 21
+   },
+   {
+    "w": "euer",
+    "n": 13
+   },
+   {
+    "w": "foule",
+    "n": 12
+   },
+   {
+    "w": "businesse",
+    "n": 10
+   },
+   {
+    "w": "farre",
+    "n": 12
+   },
+   {
+    "w": "owne",
+    "n": 31
+   },
+   {
+    "w": "looke",
+    "n": 31
+   },
+   {
+    "w": "breake",
+    "n": 9
+   },
+   {
+    "w": "seemes",
+    "n": 8
+   },
+   {
+    "w": "heere",
+    "n": 45
+   },
+   {
+    "w": "kinde",
+    "n": 11
+   },
+   {
+    "w": "blacke",
+    "n": 8
+   },
+   {
+    "w": "voyce",
+    "n": 10
+   }
+  ],
+  "words_to_know": [
+   {
+    "w": "downe",
+    "n": 28
+   },
+   {
+    "w": "neuer",
+    "n": 24
+   },
+   {
+    "w": "poore",
+    "n": 20
+   },
+   {
+    "w": "faire",
+    "n": 20
+   },
+   {
+    "w": "deere",
+    "n": 20
+   },
+   {
+    "w": "marke",
+    "n": 13
+   },
+   {
+    "w": "beene",
+    "n": 13
+   },
+   {
+    "w": "forme",
+    "n": 12
+   },
+   {
+    "w": "hither",
+    "n": 8
+   },
+   {
+    "w": "beseech",
+    "n": 7
+   },
+   {
+    "w": "visage",
+    "n": 5
+   },
+   {
+    "w": "slaine",
+    "n": 5
+   },
+   {
+    "w": "perchance",
+    "n": 5
+   },
+   {
+    "w": "passe",
+    "n": 5
+   },
+   {
+    "w": "gainst",
+    "n": 5
+   },
+   {
+    "w": "folio",
+    "n": 5
+   },
+   {
+    "w": "countenance",
+    "n": 5
+   },
+   {
+    "w": "weare",
+    "n": 4
+   },
+   {
+    "w": "warlike",
+    "n": 4
+   },
+   {
+    "w": "twill",
+    "n": 4
+   },
+   {
+    "w": "thrice",
+    "n": 4
+   },
+   {
+    "w": "thence",
+    "n": 4
+   },
+   {
+    "w": "incestuous",
+    "n": 4
+   },
+   {
+    "w": "impart",
+    "n": 4
+   },
+   {
+    "w": "humbly",
+    "n": 4
+   },
+   {
+    "w": "comming",
+    "n": 4
+   },
+   {
+    "w": "commend",
+    "n": 4
+   },
+   {
+    "w": "booke",
+    "n": 4
+   },
+   {
+    "w": "wretch",
+    "n": 3
+   },
+   {
+    "w": "wisest",
+    "n": 3
+   }
+  ]
+ },
+ "chapters": [
+  {
+   "n": 1,
+   "label": "Whole book",
+   "title": null,
+   "words": 30314,
+   "aloud_min": 202,
+   "silent_min": 121
+  }
+ ],
+ "first_line": "In addition to the notes below, and so you will *NOT* think all the spelling errors introduced by the printers of the time have been corrected, here are the first few lines of Hamlet, as they are presented herein:",
+ "arc": {
+  "points": [
+   0.015,
+   0.033,
+   0.095,
+   0.147,
+   0.223,
+   0.205,
+   0.331,
+   0.547,
+   0.806,
+   1.01,
+   1.14,
+   1.186,
+   1.203,
+   1.206,
+   1.336,
+   1.29,
+   1.118,
+   0.842,
+   0.593,
+   0.464,
+   0.459,
+   0.54,
+   0.624,
+   0.625,
+   0.675,
+   0.739,
+   0.855,
+   1.181,
+   1.405,
+   1.517,
+   1.583,
+   1.579,
+   1.607,
+   1.651,
+   1.686,
+   1.721,
+   1.462,
+   1.307,
+   1.17,
+   0.93,
+   0.797,
+   0.736,
+   0.647,
+   0.643,
+   0.603,
+   0.616,
+   0.478,
+   0.319,
+   0.294,
+   0.171,
+   -0.04,
+   -0.214,
+   -0.462,
+   -0.671,
+   -0.833,
+   -0.839,
+   -0.83,
+   -0.892,
+   -0.944,
+   -1.002,
+   -1.08,
+   -1.13,
+   -1.175,
+   -1.174,
+   -1.199,
+   -1.192,
+   -1.192,
+   -1.14,
+   -1.027,
+   -0.889,
+   -0.716,
+   -0.584,
+   -0.526,
+   -0.59,
+   -0.664,
+   -0.693,
+   -0.761,
+   -0.906,
+   -1.134,
+   -1.437,
+   -1.683,
+   -1.889,
+   -1.932,
+   -1.915,
+   -1.882,
+   -1.813,
+   -1.663,
+   -1.359,
+   -0.96,
+   -0.613,
+   -0.271,
+   -0.078,
+   0.047,
+   0.099,
+   0.104,
+   0.056,
+   0.015,
+   -0.107,
+   -0.231,
+   -0.406
+  ],
+  "chapter_marks": [
+   0.0
+  ],
+  "method": "VADER sentence sentiment, 100 equal slices, smoothed, z-scored"
+ },
+ "cast": {
+  "nodes": [
+   {
+    "id": "Hamlet",
+    "mentions": 100,
+    "first_chapter": 1,
+    "by_chapter": [
+     100
+    ]
+   },
+   {
+    "id": "Ile",
+    "mentions": 58,
+    "first_chapter": 1,
+    "by_chapter": [
+     58
+    ]
+   },
+   {
+    "id": "Horatio",
+    "mentions": 40,
+    "first_chapter": 1,
+    "by_chapter": [
+     40
+    ]
+   },
+   {
+    "id": "Queene",
+    "mentions": 39,
+    "first_chapter": 1,
+    "by_chapter": [
+     39
+    ]
+   },
+   {
+    "id": "Laertes",
+    "mentions": 35,
+    "first_chapter": 1,
+    "by_chapter": [
+     35
+    ]
+   },
+   {
+    "id": "Ophelia",
+    "mentions": 28,
+    "first_chapter": 1,
+    "by_chapter": [
+     28
+    ]
+   },
+   {
+    "id": "England",
+    "mentions": 21,
+    "first_chapter": 1,
+    "by_chapter": [
+     21
+    ]
+   },
+   {
+    "id": "Polonius",
+    "mentions": 20,
+    "first_chapter": 1,
+    "by_chapter": [
+     20
+    ]
+   },
+   {
+    "id": "Denmarke",
+    "mentions": 19,
+    "first_chapter": 1,
+    "by_chapter": [
+     19
+    ]
+   },
+   {
+    "id": "Players",
+    "mentions": 19,
+    "first_chapter": 1,
+    "by_chapter": [
+     19
+    ]
+   },
+   {
+    "id": "Guildensterne",
+    "mentions": 17,
+    "first_chapter": 1,
+    "by_chapter": [
+     17
+    ]
+   }
+  ],
+  "edges": [
+   {
+    "a": "Hamlet",
+    "b": "Queene",
+    "w": 9
+   },
+   {
+    "a": "England",
+    "b": "Hamlet",
+    "w": 7
+   },
+   {
+    "a": "Hamlet",
+    "b": "Ophelia",
+    "w": 6
+   },
+   {
+    "a": "Hamlet",
+    "b": "Horatio",
+    "w": 6
+   },
+   {
+    "a": "Hamlet",
+    "b": "Ile",
+    "w": 6
+   },
+   {
+    "a": "Hamlet",
+    "b": "Laertes",
+    "w": 5
+   },
+   {
+    "a": "Denmarke",
+    "b": "Hamlet",
+    "w": 5
+   },
+   {
+    "a": "Ophelia",
+    "b": "Queene",
+    "w": 5
+   },
+   {
+    "a": "Polonius",
+    "b": "Queene",
+    "w": 5
+   },
+   {
+    "a": "Guildensterne",
+    "b": "Hamlet",
+    "w": 5
+   },
+   {
+    "a": "Hamlet",
+    "b": "Polonius",
+    "w": 4
+   },
+   {
+    "a": "Ophelia",
+    "b": "Polonius",
+    "w": 4
+   },
+   {
+    "a": "Horatio",
+    "b": "Ile",
+    "w": 4
+   },
+   {
+    "a": "Laertes",
+    "b": "Queene",
+    "w": 3
+   },
+   {
+    "a": "Laertes",
+    "b": "Ophelia",
+    "w": 3
+   },
+   {
+    "a": "Ile",
+    "b": "Queene",
+    "w": 3
+   },
+   {
+    "a": "England",
+    "b": "Horatio",
+    "w": 3
+   },
+   {
+    "a": "Denmarke",
+    "b": "Queene",
+    "w": 2
+   },
+   {
+    "a": "Denmarke",
+    "b": "Laertes",
+    "w": 2
+   },
+   {
+    "a": "Denmarke",
+    "b": "Ophelia",
+    "w": 2
+   },
+   {
+    "a": "Guildensterne",
+    "b": "Queene",
+    "w": 2
+   },
+   {
+    "a": "Ile",
+    "b": "Players",
+    "w": 2
+   },
+   {
+    "a": "England",
+    "b": "Ile",
+    "w": 2
+   },
+   {
+    "a": "Guildensterne",
+    "b": "Polonius",
+    "w": 2
+   },
+   {
+    "a": "Horatio",
+    "b": "Queene",
+    "w": 2
+   },
+   {
+    "a": "England",
+    "b": "Guildensterne",
+    "w": 2
+   },
+   {
+    "a": "Ile",
+    "b": "Laertes",
+    "w": 2
+   }
+  ],
+  "method": "Name mentions; two characters are linked when named in the same paragraph (2+ times). Names found automatically: the most-named capitalised words, which can include places."
+ }
+}

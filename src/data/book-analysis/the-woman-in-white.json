@@ -1,0 +1,954 @@
+{
+ "slug": "the-woman-in-white",
+ "source": {
+  "name": "Project Gutenberg",
+  "id": 583,
+  "title": "The Woman in White",
+  "url": "https://www.gutenberg.org/ebooks/583"
+ },
+ "method": "full-text",
+ "auto": true,
+ "role": "page",
+ "label": null,
+ "words": 248345,
+ "sentences": 13005,
+ "hours_silent": 16.6,
+ "hours_aloud": 27.6,
+ "difficulty": {
+  "fk_grade": 8.1,
+  "words_per_sentence": 19.1,
+  "median_sentence": 16,
+  "long_sentence_share": 0.082,
+  "syllables_per_word": 1.37
+ },
+ "sentence_hist": [
+  0.1178,
+  0.1825,
+  0.1796,
+  0.1481,
+  0.1194,
+  0.082,
+  0.0957,
+  0.0436,
+  0.0313
+ ],
+ "dialogue_share": 0.28,
+ "generated": "2026-12-10",
+ "vocabulary": {
+  "unique_words": 10228,
+  "ttr_1000": 0.41,
+  "rare_share": 0.0308,
+  "distinctive": [
+   {
+    "w": "inexpressibly",
+    "n": 9
+   },
+   {
+    "w": "sorrowfully",
+    "n": 9
+   },
+   {
+    "w": "confusedly",
+    "n": 9
+   },
+   {
+    "w": "plainest",
+    "n": 8
+   },
+   {
+    "w": "interposed",
+    "n": 20
+   },
+   {
+    "w": "vestry",
+    "n": 63
+   },
+   {
+    "w": "entreated",
+    "n": 9
+   },
+   {
+    "w": "ladyship",
+    "n": 34
+   },
+   {
+    "w": "trembled",
+    "n": 31
+   },
+   {
+    "w": "attentively",
+    "n": 26
+   },
+   {
+    "w": "embarrassments",
+    "n": 9
+   },
+   {
+    "w": "obstinacy",
+    "n": 10
+   },
+   {
+    "w": "gaily",
+    "n": 9
+   },
+   {
+    "w": "prettily",
+    "n": 8
+   },
+   {
+    "w": "entreat",
+    "n": 10
+   },
+   {
+    "w": "ascertaining",
+    "n": 11
+   },
+   {
+    "w": "verandah",
+    "n": 18
+   },
+   {
+    "w": "uneasily",
+    "n": 9
+   },
+   {
+    "w": "churchyard",
+    "n": 34
+   },
+   {
+    "w": "roused",
+    "n": 17
+   },
+   {
+    "w": "trifles",
+    "n": 9
+   },
+   {
+    "w": "astonishment",
+    "n": 27
+   },
+   {
+    "w": "trifling",
+    "n": 18
+   },
+   {
+    "w": "wearily",
+    "n": 8
+   }
+  ],
+  "words_to_know": [
+   {
+    "w": "vestry",
+    "n": 63
+   },
+   {
+    "w": "housekeeper",
+    "n": 42
+   },
+   {
+    "w": "ladyship",
+    "n": 34
+   },
+   {
+    "w": "churchyard",
+    "n": 34
+   },
+   {
+    "w": "inquired",
+    "n": 32
+   },
+   {
+    "w": "trembled",
+    "n": 31
+   },
+   {
+    "w": "particulars",
+    "n": 30
+   },
+   {
+    "w": "astonishment",
+    "n": 27
+   },
+   {
+    "w": "attentively",
+    "n": 26
+   },
+   {
+    "w": "hesitated",
+    "n": 25
+   },
+   {
+    "w": "bosom",
+    "n": 25
+   },
+   {
+    "w": "hitherto",
+    "n": 24
+   },
+   {
+    "w": "tenderness",
+    "n": 23
+   },
+   {
+    "w": "shawl",
+    "n": 22
+   },
+   {
+    "w": "composure",
+    "n": 22
+   },
+   {
+    "w": "ventured",
+    "n": 21
+   },
+   {
+    "w": "agitation",
+    "n": 21
+   },
+   {
+    "w": "interposed",
+    "n": 20
+   },
+   {
+    "w": "earnestly",
+    "n": 20
+   },
+   {
+    "w": "clergyman",
+    "n": 20
+   },
+   {
+    "w": "lordship",
+    "n": 19
+   },
+   {
+    "w": "verandah",
+    "n": 18
+   },
+   {
+    "w": "trifling",
+    "n": 18
+   },
+   {
+    "w": "anxiously",
+    "n": 18
+   },
+   {
+    "w": "roused",
+    "n": 17
+   },
+   {
+    "w": "hurried",
+    "n": 17
+   },
+   {
+    "w": "errand",
+    "n": 17
+   },
+   {
+    "w": "trembling",
+    "n": 16
+   },
+   {
+    "w": "sighed",
+    "n": 16
+   },
+   {
+    "w": "propriety",
+    "n": 16
+   }
+  ]
+ },
+ "chapters": [
+  {
+   "n": 1,
+   "label": "Whole book",
+   "title": null,
+   "words": 248345,
+   "aloud_min": 1656,
+   "silent_min": 993
+  }
+ ],
+ "arc": {
+  "points": [
+   2.936,
+   2.888,
+   2.774,
+   2.675,
+   2.586,
+   2.416,
+   2.188,
+   1.894,
+   1.454,
+   1.079,
+   0.767,
+   0.526,
+   0.305,
+   0.122,
+   0.063,
+   0.065,
+   0.138,
+   0.328,
+   0.511,
+   0.63,
+   0.701,
+   0.784,
+   0.846,
+   0.841,
+   0.817,
+   0.785,
+   0.744,
+   0.636,
+   0.574,
+   0.558,
+   0.461,
+   0.381,
+   0.357,
+   0.293,
+   0.217,
+   0.071,
+   0.004,
+   -0.087,
+   -0.197,
+   -0.231,
+   -0.317,
+   -0.46,
+   -0.566,
+   -0.666,
+   -0.655,
+   -0.717,
+   -0.749,
+   -0.745,
+   -0.729,
+   -0.687,
+   -0.639,
+   -0.6,
+   -0.577,
+   -0.635,
+   -0.663,
+   -0.718,
+   -0.821,
+   -0.969,
+   -1.12,
+   -1.238,
+   -1.316,
+   -1.345,
+   -1.355,
+   -1.324,
+   -1.254,
+   -1.171,
+   -1.091,
+   -0.979,
+   -0.876,
+   -0.829,
+   -0.803,
+   -0.752,
+   -0.702,
+   -0.716,
+   -0.703,
+   -0.636,
+   -0.619,
+   -0.609,
+   -0.584,
+   -0.615,
+   -0.66,
+   -0.738,
+   -0.724,
+   -0.731,
+   -0.766,
+   -0.769,
+   -0.74,
+   -0.651,
+   -0.448,
+   -0.26,
+   -0.064,
+   0.042,
+   0.18,
+   0.321,
+   0.475,
+   0.598,
+   0.657,
+   0.642,
+   0.643,
+   0.641
+  ],
+  "chapter_marks": [
+   0.0
+  ],
+  "method": "VADER sentence sentiment, 100 equal slices, smoothed, z-scored"
+ },
+ "cast": {
+  "nodes": [
+   {
+    "id": "Percival",
+    "mentions": 749,
+    "first_chapter": 1,
+    "by_chapter": [
+     749
+    ]
+   },
+   {
+    "id": "Count",
+    "mentions": 473,
+    "first_chapter": 1,
+    "by_chapter": [
+     473
+    ]
+   },
+   {
+    "id": "Laura",
+    "mentions": 458,
+    "first_chapter": 1,
+    "by_chapter": [
+     458
+    ]
+   },
+   {
+    "id": "Fairlie",
+    "mentions": 438,
+    "first_chapter": 1,
+    "by_chapter": [
+     438
+    ]
+   },
+   {
+    "id": "Halcombe",
+    "mentions": 437,
+    "first_chapter": 1,
+    "by_chapter": [
+     437
+    ]
+   },
+   {
+    "id": "Glyde",
+    "mentions": 355,
+    "first_chapter": 1,
+    "by_chapter": [
+     355
+    ]
+   },
+   {
+    "id": "Catherick",
+    "mentions": 289,
+    "first_chapter": 1,
+    "by_chapter": [
+     289
+    ]
+   },
+   {
+    "id": "Marian",
+    "mentions": 279,
+    "first_chapter": 1,
+    "by_chapter": [
+     279
+    ]
+   },
+   {
+    "id": "Anne",
+    "mentions": 257,
+    "first_chapter": 1,
+    "by_chapter": [
+     257
+    ]
+   },
+   {
+    "id": "London",
+    "mentions": 244,
+    "first_chapter": 1,
+    "by_chapter": [
+     244
+    ]
+   },
+   {
+    "id": "Fosco",
+    "mentions": 237,
+    "first_chapter": 1,
+    "by_chapter": [
+     237
+    ]
+   },
+   {
+    "id": "Limmeridge",
+    "mentions": 177,
+    "first_chapter": 1,
+    "by_chapter": [
+     177
+    ]
+   },
+   {
+    "id": "Blackwater",
+    "mentions": 128,
+    "first_chapter": 1,
+    "by_chapter": [
+     128
+    ]
+   },
+   {
+    "id": "Park",
+    "mentions": 115,
+    "first_chapter": 1,
+    "by_chapter": [
+     115
+    ]
+   }
+  ],
+  "edges": [
+   {
+    "a": "Anne",
+    "b": "Catherick",
+    "w": 145
+   },
+   {
+    "a": "Glyde",
+    "b": "Percival",
+    "w": 142
+   },
+   {
+    "a": "Count",
+    "b": "Fosco",
+    "w": 129
+   },
+   {
+    "a": "Count",
+    "b": "Percival",
+    "w": 122
+   },
+   {
+    "a": "Laura",
+    "b": "Percival",
+    "w": 102
+   },
+   {
+    "a": "Blackwater",
+    "b": "Park",
+    "w": 99
+   },
+   {
+    "a": "Glyde",
+    "b": "Halcombe",
+    "w": 85
+   },
+   {
+    "a": "Halcombe",
+    "b": "Percival",
+    "w": 71
+   },
+   {
+    "a": "Catherick",
+    "b": "Percival",
+    "w": 70
+   },
+   {
+    "a": "Fairlie",
+    "b": "Halcombe",
+    "w": 69
+   },
+   {
+    "a": "Fosco",
+    "b": "Percival",
+    "w": 69
+   },
+   {
+    "a": "Fairlie",
+    "b": "Limmeridge",
+    "w": 67
+   },
+   {
+    "a": "Count",
+    "b": "Laura",
+    "w": 61
+   },
+   {
+    "a": "Fairlie",
+    "b": "Percival",
+    "w": 59
+   },
+   {
+    "a": "Laura",
+    "b": "Marian",
+    "w": 57
+   },
+   {
+    "a": "Anne",
+    "b": "Percival",
+    "w": 51
+   },
+   {
+    "a": "Fairlie",
+    "b": "Laura",
+    "w": 50
+   },
+   {
+    "a": "Count",
+    "b": "Glyde",
+    "w": 50
+   },
+   {
+    "a": "Blackwater",
+    "b": "Percival",
+    "w": 42
+   },
+   {
+    "a": "Anne",
+    "b": "Glyde",
+    "w": 41
+   },
+   {
+    "a": "Glyde",
+    "b": "London",
+    "w": 41
+   },
+   {
+    "a": "Marian",
+    "b": "Percival",
+    "w": 39
+   },
+   {
+    "a": "Count",
+    "b": "Halcombe",
+    "w": 39
+   },
+   {
+    "a": "Catherick",
+    "b": "Halcombe",
+    "w": 38
+   },
+   {
+    "a": "London",
+    "b": "Percival",
+    "w": 37
+   },
+   {
+    "a": "Park",
+    "b": "Percival",
+    "w": 37
+   },
+   {
+    "a": "Count",
+    "b": "London",
+    "w": 37
+   },
+   {
+    "a": "Fosco",
+    "b": "Glyde",
+    "w": 37
+   },
+   {
+    "a": "Fosco",
+    "b": "Laura",
+    "w": 36
+   },
+   {
+    "a": "Fairlie",
+    "b": "Glyde",
+    "w": 35
+   },
+   {
+    "a": "Halcombe",
+    "b": "Limmeridge",
+    "w": 34
+   },
+   {
+    "a": "Fosco",
+    "b": "Halcombe",
+    "w": 33
+   },
+   {
+    "a": "Catherick",
+    "b": "Glyde",
+    "w": 32
+   },
+   {
+    "a": "Blackwater",
+    "b": "Glyde",
+    "w": 32
+   },
+   {
+    "a": "Catherick",
+    "b": "Laura",
+    "w": 31
+   },
+   {
+    "a": "Anne",
+    "b": "Halcombe",
+    "w": 31
+   },
+   {
+    "a": "Halcombe",
+    "b": "London",
+    "w": 30
+   },
+   {
+    "a": "Anne",
+    "b": "Laura",
+    "w": 30
+   },
+   {
+    "a": "Laura",
+    "b": "Limmeridge",
+    "w": 30
+   },
+   {
+    "a": "Anne",
+    "b": "London",
+    "w": 30
+   },
+   {
+    "a": "Limmeridge",
+    "b": "Percival",
+    "w": 29
+   },
+   {
+    "a": "Laura",
+    "b": "London",
+    "w": 27
+   },
+   {
+    "a": "Catherick",
+    "b": "Fairlie",
+    "w": 27
+   },
+   {
+    "a": "Blackwater",
+    "b": "Count",
+    "w": 27
+   },
+   {
+    "a": "Blackwater",
+    "b": "London",
+    "w": 26
+   },
+   {
+    "a": "Glyde",
+    "b": "Park",
+    "w": 26
+   },
+   {
+    "a": "Anne",
+    "b": "Limmeridge",
+    "w": 25
+   },
+   {
+    "a": "Anne",
+    "b": "Fairlie",
+    "w": 25
+   },
+   {
+    "a": "Fosco",
+    "b": "London",
+    "w": 25
+   },
+   {
+    "a": "Halcombe",
+    "b": "Park",
+    "w": 25
+   },
+   {
+    "a": "Blackwater",
+    "b": "Halcombe",
+    "w": 25
+   },
+   {
+    "a": "Anne",
+    "b": "Count",
+    "w": 25
+   },
+   {
+    "a": "Count",
+    "b": "Marian",
+    "w": 25
+   },
+   {
+    "a": "Fairlie",
+    "b": "London",
+    "w": 24
+   },
+   {
+    "a": "Limmeridge",
+    "b": "Marian",
+    "w": 24
+   },
+   {
+    "a": "Count",
+    "b": "Park",
+    "w": 24
+   },
+   {
+    "a": "Catherick",
+    "b": "Count",
+    "w": 24
+   },
+   {
+    "a": "Limmeridge",
+    "b": "London",
+    "w": 22
+   },
+   {
+    "a": "Catherick",
+    "b": "Limmeridge",
+    "w": 21
+   },
+   {
+    "a": "Glyde",
+    "b": "Laura",
+    "w": 21
+   },
+   {
+    "a": "Glyde",
+    "b": "Marian",
+    "w": 20
+   },
+   {
+    "a": "Blackwater",
+    "b": "Laura",
+    "w": 20
+   },
+   {
+    "a": "Anne",
+    "b": "Fosco",
+    "w": 20
+   },
+   {
+    "a": "Fairlie",
+    "b": "Marian",
+    "w": 19
+   },
+   {
+    "a": "Glyde",
+    "b": "Limmeridge",
+    "w": 19
+   },
+   {
+    "a": "London",
+    "b": "Park",
+    "w": 18
+   },
+   {
+    "a": "Halcombe",
+    "b": "Marian",
+    "w": 18
+   },
+   {
+    "a": "London",
+    "b": "Marian",
+    "w": 18
+   },
+   {
+    "a": "Laura",
+    "b": "Park",
+    "w": 18
+   },
+   {
+    "a": "Catherick",
+    "b": "Fosco",
+    "w": 18
+   },
+   {
+    "a": "Catherick",
+    "b": "London",
+    "w": 17
+   },
+   {
+    "a": "Blackwater",
+    "b": "Fosco",
+    "w": 17
+   },
+   {
+    "a": "Anne",
+    "b": "Marian",
+    "w": 17
+   },
+   {
+    "a": "Catherick",
+    "b": "Marian",
+    "w": 17
+   },
+   {
+    "a": "Blackwater",
+    "b": "Marian",
+    "w": 16
+   },
+   {
+    "a": "Fosco",
+    "b": "Marian",
+    "w": 16
+   },
+   {
+    "a": "Count",
+    "b": "Fairlie",
+    "w": 15
+   },
+   {
+    "a": "Fosco",
+    "b": "Park",
+    "w": 15
+   },
+   {
+    "a": "Fairlie",
+    "b": "Fosco",
+    "w": 13
+   },
+   {
+    "a": "Marian",
+    "b": "Park",
+    "w": 13
+   },
+   {
+    "a": "Anne",
+    "b": "Blackwater",
+    "w": 13
+   },
+   {
+    "a": "Blackwater",
+    "b": "Catherick",
+    "w": 13
+   },
+   {
+    "a": "Blackwater",
+    "b": "Fairlie",
+    "w": 11
+   },
+   {
+    "a": "Blackwater",
+    "b": "Limmeridge",
+    "w": 10
+   },
+   {
+    "a": "Catherick",
+    "b": "Park",
+    "w": 10
+   },
+   {
+    "a": "Count",
+    "b": "Limmeridge",
+    "w": 10
+   },
+   {
+    "a": "Fosco",
+    "b": "Limmeridge",
+    "w": 10
+   },
+   {
+    "a": "Fairlie",
+    "b": "Park",
+    "w": 9
+   },
+   {
+    "a": "Halcombe",
+    "b": "Laura",
+    "w": 7
+   },
+   {
+    "a": "Limmeridge",
+    "b": "Park",
+    "w": 7
+   },
+   {
+    "a": "Anne",
+    "b": "Park",
+    "w": 7
+   }
+  ],
+  "method": "Name mentions; two characters are linked when named in the same paragraph (2+ times). Names found automatically: the most-named capitalised words, which can include places."
+ }
+}

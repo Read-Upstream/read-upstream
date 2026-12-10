@@ -1,0 +1,615 @@
+{
+ "slug": "jacques-the-fatalist",
+ "source": {
+  "name": "Project Gutenberg",
+  "id": 39976,
+  "title": "Jacques le fataliste et son maître",
+  "url": "https://www.gutenberg.org/ebooks/39976"
+ },
+ "method": "full-text",
+ "auto": true,
+ "role": "page",
+ "label": null,
+ "words": 99596,
+ "sentences": 5355,
+ "hours_silent": 6.6,
+ "hours_aloud": 11.1,
+ "difficulty": {
+  "fk_grade": 7.8,
+  "words_per_sentence": 18.6,
+  "median_sentence": 10,
+  "long_sentence_share": 0.127,
+  "syllables_per_word": 1.37
+ },
+ "sentence_hist": [
+  0.3675,
+  0.1348,
+  0.1077,
+  0.0837,
+  0.0723,
+  0.0467,
+  0.0674,
+  0.039,
+  0.0809
+ ],
+ "dialogue_share": 0.0,
+ "generated": "2026-12-10",
+ "vocabulary": {
+  "unique_words": 9130,
+  "ttr_1000": 0.422,
+  "rare_share": 0.2499,
+  "distinctive": [
+   {
+    "w": "voil",
+    "n": 191
+   },
+   {
+    "w": "avait",
+    "n": 293
+   },
+   {
+    "w": "aurait",
+    "n": 61
+   },
+   {
+    "w": "serait",
+    "n": 54
+   },
+   {
+    "w": "lorsque",
+    "n": 63
+   },
+   {
+    "w": "cela",
+    "n": 336
+   },
+   {
+    "w": "camarade",
+    "n": 35
+   },
+   {
+    "w": "teau",
+    "n": 36
+   },
+   {
+    "w": "arriv",
+    "n": 46
+   },
+   {
+    "w": "assez",
+    "n": 73
+   },
+   {
+    "w": "celui",
+    "n": 90
+   },
+   {
+    "w": "voyez",
+    "n": 36
+   },
+   {
+    "w": "crois",
+    "n": 88
+   },
+   {
+    "w": "donc",
+    "n": 128
+   },
+   {
+    "w": "prit",
+    "n": 31
+   },
+   {
+    "w": "lequel",
+    "n": 22
+   },
+   {
+    "w": "tirer",
+    "n": 21
+   },
+   {
+    "w": "puisque",
+    "n": 19
+   },
+   {
+    "w": "mieux",
+    "n": 107
+   },
+   {
+    "w": "conna",
+    "n": 19
+   },
+   {
+    "w": "quelque",
+    "n": 79
+   },
+   {
+    "w": "dirai",
+    "n": 17
+   },
+   {
+    "w": "semble",
+    "n": 20
+   },
+   {
+    "w": "rence",
+    "n": 19
+   }
+  ],
+  "words_to_know": [
+   {
+    "w": "comme",
+    "n": 278
+   },
+   {
+    "w": "cette",
+    "n": 246
+   },
+   {
+    "w": "votre",
+    "n": 238
+   },
+   {
+    "w": "femme",
+    "n": 200
+   },
+   {
+    "w": "faire",
+    "n": 165
+   },
+   {
+    "w": "homme",
+    "n": 159
+   },
+   {
+    "w": "chevalier",
+    "n": 115
+   },
+   {
+    "w": "fille",
+    "n": 107
+   },
+   {
+    "w": "jamais",
+    "n": 103
+   },
+   {
+    "w": "quand",
+    "n": 100
+   },
+   {
+    "w": "autre",
+    "n": 96
+   },
+   {
+    "w": "aussi",
+    "n": 96
+   },
+   {
+    "w": "cheval",
+    "n": 92
+   },
+   {
+    "w": "porte",
+    "n": 91
+   },
+   {
+    "w": "capitaine",
+    "n": 89
+   },
+   {
+    "w": "entre",
+    "n": 87
+   },
+   {
+    "w": "pourquoi",
+    "n": 83
+   },
+   {
+    "w": "toutes",
+    "n": 79
+   },
+   {
+    "w": "toute",
+    "n": 75
+   },
+   {
+    "w": "amours",
+    "n": 72
+   },
+   {
+    "w": "maison",
+    "n": 71
+   },
+   {
+    "w": "leurs",
+    "n": 71
+   },
+   {
+    "w": "autres",
+    "n": 67
+   },
+   {
+    "w": "petit",
+    "n": 66
+   },
+   {
+    "w": "avoir",
+    "n": 66
+   },
+   {
+    "w": "raison",
+    "n": 64
+   },
+   {
+    "w": "femmes",
+    "n": 61
+   },
+   {
+    "w": "toujours",
+    "n": 56
+   },
+   {
+    "w": "quelques",
+    "n": 56
+   },
+   {
+    "w": "celle",
+    "n": 56
+   }
+  ]
+ },
+ "chapters": [
+  {
+   "n": 1,
+   "label": "Whole book",
+   "title": null,
+   "words": 99596,
+   "aloud_min": 664,
+   "silent_min": 398
+  }
+ ],
+ "first_line": "Produced by Michael Roe, Jean-Adrien Brothier and the Online Distributed Proofreading Team at http://www.pgdp.net (This file was produced from images generously made available by the Bibliothèque nationale de France (BnF/Gallica) at http://gallica.bnf.fr)",
+ "arc": {
+  "points": [
+   -0.9,
+   -0.872,
+   -0.81,
+   -0.856,
+   -0.662,
+   -0.659,
+   -0.374,
+   -0.226,
+   -0.029,
+   0.211,
+   0.312,
+   0.351,
+   0.464,
+   0.19,
+   0.071,
+   -0.122,
+   -0.16,
+   -0.309,
+   -0.379,
+   -0.413,
+   -0.368,
+   -0.318,
+   -0.211,
+   -0.396,
+   -0.614,
+   -0.797,
+   -0.857,
+   -1.043,
+   -1.228,
+   -1.489,
+   -1.714,
+   -1.769,
+   -1.372,
+   -1.039,
+   -0.814,
+   -0.526,
+   -0.129,
+   0.307,
+   0.823,
+   1.336,
+   1.718,
+   1.717,
+   1.731,
+   1.811,
+   1.785,
+   1.609,
+   1.356,
+   1.171,
+   0.824,
+   0.452,
+   0.206,
+   0.072,
+   -0.108,
+   -0.365,
+   -0.58,
+   -0.692,
+   -1.018,
+   -1.148,
+   -1.051,
+   -0.956,
+   -0.876,
+   -0.723,
+   -0.482,
+   -0.133,
+   0.089,
+   0.378,
+   0.674,
+   0.763,
+   0.82,
+   0.732,
+   0.622,
+   0.524,
+   0.329,
+   0.29,
+   0.3,
+   0.195,
+   0.202,
+   0.303,
+   0.588,
+   0.871,
+   1.113,
+   1.341,
+   1.519,
+   1.613,
+   1.718,
+   1.748,
+   1.675,
+   1.44,
+   1.196,
+   0.893,
+   0.614,
+   0.126,
+   -0.304,
+   -0.707,
+   -1.093,
+   -1.449,
+   -1.63,
+   -1.888,
+   -2.122,
+   -2.413
+  ],
+  "chapter_marks": [
+   0.0
+  ],
+  "method": "VADER sentence sentiment, 100 equal slices, smoothed, z-scored"
+ },
+ "cast": {
+  "nodes": [
+   {
+    "id": "Jacques",
+    "mentions": 599,
+    "first_chapter": 1,
+    "by_chapter": [
+     599
+    ]
+   },
+   {
+    "id": "Mme",
+    "mentions": 93,
+    "first_chapter": 1,
+    "by_chapter": [
+     93
+    ]
+   },
+   {
+    "id": "Pommeraye",
+    "mentions": 90,
+    "first_chapter": 1,
+    "by_chapter": [
+     90
+    ]
+   },
+   {
+    "id": "Bigre",
+    "mentions": 64,
+    "first_chapter": 1,
+    "by_chapter": [
+     64
+    ]
+   },
+   {
+    "id": "Desglands",
+    "mentions": 50,
+    "first_chapter": 1,
+    "by_chapter": [
+     50
+    ]
+   },
+   {
+    "id": "Denise",
+    "mentions": 49,
+    "first_chapter": 1,
+    "by_chapter": [
+     49
+    ]
+   },
+   {
+    "id": "Hudson",
+    "mentions": 41,
+    "first_chapter": 1,
+    "by_chapter": [
+     41
+    ]
+   },
+   {
+    "id": "Agathe",
+    "mentions": 38,
+    "first_chapter": 1,
+    "by_chapter": [
+     38
+    ]
+   },
+   {
+    "id": "Paris",
+    "mentions": 37,
+    "first_chapter": 1,
+    "by_chapter": [
+     37
+    ]
+   },
+   {
+    "id": "Brun",
+    "mentions": 34,
+    "first_chapter": 1,
+    "by_chapter": [
+     34
+    ]
+   },
+   {
+    "id": "Jean",
+    "mentions": 29,
+    "first_chapter": 1,
+    "by_chapter": [
+     29
+    ]
+   },
+   {
+    "id": "Mlle",
+    "mentions": 28,
+    "first_chapter": 1,
+    "by_chapter": [
+     28
+    ]
+   },
+   {
+    "id": "Marguerite",
+    "mentions": 27,
+    "first_chapter": 1,
+    "by_chapter": [
+     27
+    ]
+   },
+   {
+    "id": "Fourgeot",
+    "mentions": 27,
+    "first_chapter": 1,
+    "by_chapter": [
+     27
+    ]
+   }
+  ],
+  "edges": [
+   {
+    "a": "Mme",
+    "b": "Pommeraye",
+    "w": 56
+   },
+   {
+    "a": "Brun",
+    "b": "Fourgeot",
+    "w": 12
+   },
+   {
+    "a": "Denise",
+    "b": "Jacques",
+    "w": 11
+   },
+   {
+    "a": "Agathe",
+    "b": "Mlle",
+    "w": 10
+   },
+   {
+    "a": "Jacques",
+    "b": "Pommeraye",
+    "w": 7
+   },
+   {
+    "a": "Jacques",
+    "b": "Jean",
+    "w": 7
+   },
+   {
+    "a": "Desglands",
+    "b": "Jacques",
+    "w": 7
+   },
+   {
+    "a": "Jacques",
+    "b": "Mme",
+    "w": 6
+   },
+   {
+    "a": "Jacques",
+    "b": "Paris",
+    "w": 6
+   },
+   {
+    "a": "Denise",
+    "b": "Desglands",
+    "w": 6
+   },
+   {
+    "a": "Jacques",
+    "b": "Mlle",
+    "w": 5
+   },
+   {
+    "a": "Mlle",
+    "b": "Mme",
+    "w": 4
+   },
+   {
+    "a": "Mlle",
+    "b": "Paris",
+    "w": 4
+   },
+   {
+    "a": "Mlle",
+    "b": "Pommeraye",
+    "w": 4
+   },
+   {
+    "a": "Paris",
+    "b": "Pommeraye",
+    "w": 3
+   },
+   {
+    "a": "Mme",
+    "b": "Paris",
+    "w": 3
+   },
+   {
+    "a": "Agathe",
+    "b": "Jacques",
+    "w": 3
+   },
+   {
+    "a": "Hudson",
+    "b": "Pommeraye",
+    "w": 2
+   },
+   {
+    "a": "Jean",
+    "b": "Paris",
+    "w": 2
+   },
+   {
+    "a": "Jean",
+    "b": "Mlle",
+    "w": 2
+   },
+   {
+    "a": "Hudson",
+    "b": "Paris",
+    "w": 2
+   },
+   {
+    "a": "Bigre",
+    "b": "Jacques",
+    "w": 2
+   },
+   {
+    "a": "Jacques",
+    "b": "Marguerite",
+    "w": 2
+   }
+  ],
+  "method": "Name mentions; two characters are linked when named in the same paragraph (2+ times). Names found automatically: the most-named capitalised words, which can include places."
+ }
+}

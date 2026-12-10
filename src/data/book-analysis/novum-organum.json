@@ -1,0 +1,1069 @@
+{
+ "slug": "novum-organum",
+ "source": {
+  "name": "Project Gutenberg",
+  "id": 45988,
+  "title": "Novum organum",
+  "url": "https://www.gutenberg.org/ebooks/45988"
+ },
+ "method": "full-text",
+ "auto": true,
+ "role": "page",
+ "label": null,
+ "words": 72685,
+ "sentences": 1757,
+ "hours_silent": 4.8,
+ "hours_aloud": 8.1,
+ "difficulty": {
+  "fk_grade": 18.6,
+  "words_per_sentence": 41.4,
+  "median_sentence": 35,
+  "long_sentence_share": 0.43,
+  "syllables_per_word": 1.53
+ },
+ "sentence_hist": [
+  0.0137,
+  0.045,
+  0.0683,
+  0.0911,
+  0.0905,
+  0.1127,
+  0.1662,
+  0.1315,
+  0.2812
+ ],
+ "dialogue_share": 0.005,
+ "generated": "2026-12-10",
+ "vocabulary": {
+  "unique_words": 6679,
+  "ttr_1000": 0.407,
+  "rare_share": 0.0336,
+  "distinctive": [
+   {
+    "w": "subtile",
+    "n": 8
+   },
+   {
+    "w": "inclosed",
+    "n": 8
+   },
+   {
+    "w": "putrefaction",
+    "n": 13
+   },
+   {
+    "w": "syllogism",
+    "n": 13
+   },
+   {
+    "w": "natures",
+    "n": 43
+   },
+   {
+    "w": "axioms",
+    "n": 29
+   },
+   {
+    "w": "predominance",
+    "n": 14
+   },
+   {
+    "w": "occasioned",
+    "n": 15
+   },
+   {
+    "w": "unanimity",
+    "n": 11
+   },
+   {
+    "w": "perceptible",
+    "n": 11
+   },
+   {
+    "w": "deductive",
+    "n": 13
+   },
+   {
+    "w": "prerogative",
+    "n": 29
+   },
+   {
+    "w": "quicksilver",
+    "n": 17
+   },
+   {
+    "w": "conformation",
+    "n": 16
+   },
+   {
+    "w": "instances",
+    "n": 254
+   },
+   {
+    "w": "corporeal",
+    "n": 9
+   },
+   {
+    "w": "diurnal",
+    "n": 10
+   },
+   {
+    "w": "ancients",
+    "n": 24
+   },
+   {
+    "w": "latent",
+    "n": 30
+   },
+   {
+    "w": "propositions",
+    "n": 18
+   },
+   {
+    "w": "whence",
+    "n": 19
+   },
+   {
+    "w": "continuance",
+    "n": 8
+   },
+   {
+    "w": "ascertained",
+    "n": 9
+   },
+   {
+    "w": "inductive",
+    "n": 11
+   }
+  ],
+  "words_to_know": [
+   {
+    "w": "natures",
+    "n": 43
+   },
+   {
+    "w": "latent",
+    "n": 30
+   },
+   {
+    "w": "prerogative",
+    "n": 29
+   },
+   {
+    "w": "axioms",
+    "n": 29
+   },
+   {
+    "w": "ancients",
+    "n": 24
+   },
+   {
+    "w": "homogeneous",
+    "n": 22
+   },
+   {
+    "w": "ignited",
+    "n": 20
+   },
+   {
+    "w": "whence",
+    "n": 19
+   },
+   {
+    "w": "propositions",
+    "n": 18
+   },
+   {
+    "w": "diligently",
+    "n": 18
+   },
+   {
+    "w": "quicksilver",
+    "n": 17
+   },
+   {
+    "w": "heterogeneous",
+    "n": 16
+   },
+   {
+    "w": "conformation",
+    "n": 16
+   },
+   {
+    "w": "sulphur",
+    "n": 15
+   },
+   {
+    "w": "occasioned",
+    "n": 15
+   },
+   {
+    "w": "predominance",
+    "n": 14
+   },
+   {
+    "w": "inanimate",
+    "n": 14
+   },
+   {
+    "w": "axiom",
+    "n": 14
+   },
+   {
+    "w": "thence",
+    "n": 13
+   },
+   {
+    "w": "syllogism",
+    "n": 13
+   },
+   {
+    "w": "putrefaction",
+    "n": 13
+   },
+   {
+    "w": "gunpowder",
+    "n": 13
+   },
+   {
+    "w": "deductive",
+    "n": 13
+   },
+   {
+    "w": "hitherto",
+    "n": 12
+   },
+   {
+    "w": "extinguished",
+    "n": 12
+   },
+   {
+    "w": "diligent",
+    "n": 12
+   },
+   {
+    "w": "condensation",
+    "n": 12
+   },
+   {
+    "w": "unanimity",
+    "n": 11
+   },
+   {
+    "w": "perceptible",
+    "n": 11
+   },
+   {
+    "w": "migrating",
+    "n": 11
+   }
+  ]
+ },
+ "chapters": [
+  {
+   "n": 1,
+   "label": "LX.",
+   "title": null,
+   "words": 417,
+   "aloud_min": 3,
+   "silent_min": 2
+  },
+  {
+   "n": 2,
+   "label": "LXII.",
+   "title": null,
+   "words": 333,
+   "aloud_min": 2,
+   "silent_min": 1
+  },
+  {
+   "n": 3,
+   "label": "LXIII.",
+   "title": "Aristotle affords the most eminent instance of the first; for",
+   "words": 308,
+   "aloud_min": 2,
+   "silent_min": 1
+  },
+  {
+   "n": 4,
+   "label": "LXVI.",
+   "title": "Having spoken of the vicious authority of the systems founded",
+   "words": 835,
+   "aloud_min": 6,
+   "silent_min": 3
+  },
+  {
+   "n": 5,
+   "label": "LXX.",
+   "title": "But experience is by far the best demonstration, provided it",
+   "words": 500,
+   "aloud_min": 3,
+   "silent_min": 2
+  },
+  {
+   "n": 6,
+   "label": "LXXI.",
+   "title": "The sciences we possess have been principally derived from",
+   "words": 432,
+   "aloud_min": 3,
+   "silent_min": 2
+  },
+  {
+   "n": 7,
+   "label": "LXXIII.",
+   "title": null,
+   "words": 324,
+   "aloud_min": 2,
+   "silent_min": 1
+  },
+  {
+   "n": 8,
+   "label": "LXXV.",
+   "title": null,
+   "words": 314,
+   "aloud_min": 2,
+   "silent_min": 1
+  },
+  {
+   "n": 9,
+   "label": "LXXVII.",
+   "title": "With regard to the supposition that there is a general",
+   "words": 385,
+   "aloud_min": 3,
+   "silent_min": 2
+  },
+  {
+   "n": 10,
+   "label": "LXXIX.",
+   "title": null,
+   "words": 329,
+   "aloud_min": 2,
+   "silent_min": 1
+  },
+  {
+   "n": 11,
+   "label": "LXXXII.",
+   "title": null,
+   "words": 484,
+   "aloud_min": 3,
+   "silent_min": 2
+  },
+  {
+   "n": 12,
+   "label": "LXXXIV.",
+   "title": "Again, the reverence for antiquity,[48] and the authority of",
+   "words": 373,
+   "aloud_min": 2,
+   "silent_min": 1
+  },
+  {
+   "n": 13,
+   "label": "LXXXV.",
+   "title": "Nor is it only the admiration of antiquity, authority, and",
+   "words": 812,
+   "aloud_min": 5,
+   "silent_min": 3
+  },
+  {
+   "n": 14,
+   "label": "LXXXVII.",
+   "title": "The ancient theories have received additional support and",
+   "words": 309,
+   "aloud_min": 2,
+   "silent_min": 1
+  },
+  {
+   "n": 15,
+   "label": "LXXXVIII.",
+   "title": null,
+   "words": 602,
+   "aloud_min": 4,
+   "silent_min": 2
+  },
+  {
+   "n": 16,
+   "label": "LXXXIX.",
+   "title": null,
+   "words": 626,
+   "aloud_min": 4,
+   "silent_min": 3
+  },
+  {
+   "n": 17,
+   "label": "XCII.",
+   "title": null,
+   "words": 489,
+   "aloud_min": 3,
+   "silent_min": 2
+  },
+  {
+   "n": 18,
+   "label": "XCVIII.",
+   "title": "The foundations of experience (our sole resource) have",
+   "words": 349,
+   "aloud_min": 2,
+   "silent_min": 1
+  },
+  {
+   "n": 19,
+   "label": "CIX.",
+   "title": null,
+   "words": 570,
+   "aloud_min": 4,
+   "silent_min": 2
+  },
+  {
+   "n": 20,
+   "label": "CXV.",
+   "title": null,
+   "words": 313,
+   "aloud_min": 2,
+   "silent_min": 1
+  },
+  {
+   "n": 21,
+   "label": "CXVII.",
+   "title": null,
+   "words": 338,
+   "aloud_min": 2,
+   "silent_min": 1
+  },
+  {
+   "n": 22,
+   "label": "CXXI.",
+   "title": null,
+   "words": 487,
+   "aloud_min": 3,
+   "silent_min": 2
+  },
+  {
+   "n": 23,
+   "label": "CXXII.",
+   "title": null,
+   "words": 541,
+   "aloud_min": 4,
+   "silent_min": 2
+  },
+  {
+   "n": 24,
+   "label": "CXXV.",
+   "title": null,
+   "words": 348,
+   "aloud_min": 2,
+   "silent_min": 1
+  },
+  {
+   "n": 25,
+   "label": "CXXIX.",
+   "title": null,
+   "words": 843,
+   "aloud_min": 6,
+   "silent_min": 3
+  },
+  {
+   "n": 26,
+   "label": "CXXX.",
+   "title": null,
+   "words": 6585,
+   "aloud_min": 44,
+   "silent_min": 26
+  },
+  {
+   "n": 27,
+   "label": "IV.",
+   "title": "Although there is a most intimate connection, and almost an",
+   "words": 529,
+   "aloud_min": 4,
+   "silent_min": 2
+  },
+  {
+   "n": 28,
+   "label": "V.",
+   "title": null,
+   "words": 707,
+   "aloud_min": 5,
+   "silent_min": 3
+  },
+  {
+   "n": 29,
+   "label": "VII.",
+   "title": "In like manner, the investigation and discovery of the latent",
+   "words": 629,
+   "aloud_min": 4,
+   "silent_min": 3
+  },
+  {
+   "n": 30,
+   "label": "VIII.",
+   "title": null,
+   "words": 306,
+   "aloud_min": 2,
+   "silent_min": 1
+  },
+  {
+   "n": 31,
+   "label": "XI.",
+   "title": null,
+   "words": 518,
+   "aloud_min": 3,
+   "silent_min": 2
+  },
+  {
+   "n": 32,
+   "label": "XII.",
+   "title": null,
+   "words": 3313,
+   "aloud_min": 22,
+   "silent_min": 13
+  },
+  {
+   "n": 33,
+   "label": "XIII.",
+   "title": null,
+   "words": 3025,
+   "aloud_min": 20,
+   "silent_min": 12
+  },
+  {
+   "n": 34,
+   "label": "XVII.",
+   "title": "The first and almost perpetual precaution and warning which",
+   "words": 479,
+   "aloud_min": 3,
+   "silent_min": 2
+  },
+  {
+   "n": 35,
+   "label": "XVIII.",
+   "title": null,
+   "words": 533,
+   "aloud_min": 4,
+   "silent_min": 2
+  },
+  {
+   "n": 36,
+   "label": "XX.",
+   "title": "Since, however, truth emerges more readily from error than",
+   "words": 631,
+   "aloud_min": 4,
+   "silent_min": 3
+  },
+  {
+   "n": 37,
+   "label": "I.",
+   "title": null,
+   "words": 352,
+   "aloud_min": 2,
+   "silent_min": 1
+  },
+  {
+   "n": 38,
+   "label": "III.",
+   "title": null,
+   "words": 322,
+   "aloud_min": 2,
+   "silent_min": 1
+  },
+  {
+   "n": 39,
+   "label": "XXIII.",
+   "title": "In the second rank of prerogative instances we will consider",
+   "words": 732,
+   "aloud_min": 5,
+   "silent_min": 3
+  },
+  {
+   "n": 40,
+   "label": "XXIV.",
+   "title": "In the third rank of prerogative instances we will class",
+   "words": 444,
+   "aloud_min": 3,
+   "silent_min": 2
+  },
+  {
+   "n": 41,
+   "label": "XXV.",
+   "title": "In the fourth rank of prerogative instances we will class",
+   "words": 783,
+   "aloud_min": 5,
+   "silent_min": 3
+  },
+  {
+   "n": 42,
+   "label": "XXVI.",
+   "title": "In the fifth rank of prerogative instances we will class",
+   "words": 1055,
+   "aloud_min": 7,
+   "silent_min": 4
+  },
+  {
+   "n": 43,
+   "label": "XXVII.",
+   "title": null,
+   "words": 1372,
+   "aloud_min": 9,
+   "silent_min": 5
+  },
+  {
+   "n": 44,
+   "label": "XXVIII.",
+   "title": "In the seventh rank of prerogative instances, we will place",
+   "words": 301,
+   "aloud_min": 2,
+   "silent_min": 1
+  },
+  {
+   "n": 45,
+   "label": "XXIX.",
+   "title": "In the eighth rank of prerogative instances, we will place",
+   "words": 389,
+   "aloud_min": 3,
+   "silent_min": 2
+  },
+  {
+   "n": 46,
+   "label": "XXXI.",
+   "title": null,
+   "words": 1042,
+   "aloud_min": 7,
+   "silent_min": 4
+  },
+  {
+   "n": 47,
+   "label": "XXXIII.",
+   "title": "In the eleventh rank of prerogative instances we will place",
+   "words": 557,
+   "aloud_min": 4,
+   "silent_min": 2
+  },
+  {
+   "n": 48,
+   "label": "XXXV.",
+   "title": "In the thirteenth rank of prerogative instances we will place",
+   "words": 1789,
+   "aloud_min": 12,
+   "silent_min": 7
+  },
+  {
+   "n": 49,
+   "label": "XXXVI.",
+   "title": "In the fourteenth rank of prerogative instances, we will place",
+   "words": 4357,
+   "aloud_min": 29,
+   "silent_min": 17
+  },
+  {
+   "n": 50,
+   "label": "XXXVII.",
+   "title": null,
+   "words": 620,
+   "aloud_min": 4,
+   "silent_min": 2
+  },
+  {
+   "n": 51,
+   "label": "XXXIX.",
+   "title": "In the sixteenth rank, then, of prerogative instances, we will",
+   "words": 729,
+   "aloud_min": 5,
+   "silent_min": 3
+  },
+  {
+   "n": 52,
+   "label": "XL.",
+   "title": "In the seventeenth rank of prerogative instances we will place",
+   "words": 2869,
+   "aloud_min": 19,
+   "silent_min": 11
+  },
+  {
+   "n": 53,
+   "label": "XLI.",
+   "title": null,
+   "words": 522,
+   "aloud_min": 3,
+   "silent_min": 2
+  },
+  {
+   "n": 54,
+   "label": "XLII.",
+   "title": "In the nineteenth rank of prerogative instances we will class",
+   "words": 673,
+   "aloud_min": 4,
+   "silent_min": 3
+  },
+  {
+   "n": 55,
+   "label": "XLIII.",
+   "title": "In the twentieth rank of prerogative instances we will place",
+   "words": 497,
+   "aloud_min": 3,
+   "silent_min": 2
+  },
+  {
+   "n": 56,
+   "label": "XLV.",
+   "title": null,
+   "words": 1452,
+   "aloud_min": 10,
+   "silent_min": 6
+  },
+  {
+   "n": 57,
+   "label": "XLVI.",
+   "title": "In the twenty-second rank of prerogative instances we will",
+   "words": 1400,
+   "aloud_min": 9,
+   "silent_min": 6
+  },
+  {
+   "n": 58,
+   "label": "XLVII.",
+   "title": null,
+   "words": 427,
+   "aloud_min": 3,
+   "silent_min": 2
+  },
+  {
+   "n": 59,
+   "label": "XLVIII.",
+   "title": "In the twenty-fourth rank of prerogative instances we will",
+   "words": 7579,
+   "aloud_min": 51,
+   "silent_min": 30
+  },
+  {
+   "n": 60,
+   "label": "L.",
+   "title": null,
+   "words": 5072,
+   "aloud_min": 34,
+   "silent_min": 20
+  },
+  {
+   "n": 61,
+   "label": "LII.",
+   "title": null,
+   "words": 8434,
+   "aloud_min": 56,
+   "silent_min": 34
+  }
+ ],
+ "first_line": "The idols imposed upon the understanding by words are of two kinds.",
+ "arc": {
+  "points": [
+   1.089,
+   1.199,
+   1.299,
+   1.424,
+   1.491,
+   1.637,
+   1.78,
+   1.955,
+   1.882,
+   1.862,
+   1.754,
+   1.543,
+   1.169,
+   0.784,
+   0.408,
+   0.078,
+   -0.464,
+   -0.806,
+   -1.114,
+   -1.285,
+   -1.326,
+   -1.145,
+   -0.924,
+   -0.69,
+   -0.604,
+   -0.312,
+   -0.148,
+   -0.084,
+   -0.169,
+   -0.285,
+   -0.591,
+   -0.884,
+   -1.221,
+   -1.471,
+   -1.771,
+   -1.971,
+   -2.096,
+   -2.106,
+   -2.082,
+   -1.871,
+   -1.613,
+   -1.316,
+   -1.044,
+   -0.773,
+   -0.549,
+   -0.357,
+   -0.176,
+   -0.066,
+   -0.09,
+   -0.28,
+   -0.403,
+   -0.301,
+   -0.231,
+   -0.143,
+   0.002,
+   0.035,
+   0.111,
+   0.214,
+   0.54,
+   0.817,
+   0.883,
+   1.006,
+   1.096,
+   1.098,
+   1.183,
+   1.238,
+   1.277,
+   1.093,
+   0.889,
+   0.699,
+   0.443,
+   0.218,
+   0.129,
+   0.074,
+   0.029,
+   -0.007,
+   0.108,
+   0.289,
+   0.38,
+   0.548,
+   0.712,
+   0.767,
+   0.757,
+   0.701,
+   0.693,
+   0.592,
+   0.336,
+   0.249,
+   0.105,
+   -0.057,
+   -0.261,
+   -0.467,
+   -0.598,
+   -0.78,
+   -0.863,
+   -0.846,
+   -0.915,
+   -0.988,
+   -1.063,
+   -1.058
+  ],
+  "chapter_marks": [
+   0.0,
+   0.57,
+   1.03,
+   1.46,
+   2.6,
+   3.29,
+   3.89,
+   4.33,
+   4.76,
+   5.29,
+   5.75,
+   6.41,
+   6.93,
+   8.04,
+   8.47,
+   9.3,
+   10.16,
+   10.83,
+   11.31,
+   12.09,
+   12.53,
+   12.99,
+   13.66,
+   14.4,
+   14.88,
+   16.04,
+   25.1,
+   25.83,
+   26.8,
+   27.67,
+   28.09,
+   28.8,
+   33.36,
+   37.52,
+   38.18,
+   38.91,
+   39.78,
+   40.27,
+   40.71,
+   41.72,
+   42.33,
+   43.41,
+   44.86,
+   46.74,
+   47.16,
+   47.69,
+   49.13,
+   49.89,
+   52.35,
+   58.35,
+   59.2,
+   60.2,
+   64.15,
+   64.87,
+   65.8,
+   66.48,
+   68.48,
+   70.4,
+   70.99,
+   81.42,
+   88.4
+  ],
+  "method": "VADER sentence sentiment, 100 equal slices, smoothed, z-scored"
+ },
+ "cast": {
+  "nodes": [
+   {
+    "id": "Bacon",
+    "mentions": 111,
+    "first_chapter": 26,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     57,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     54
+    ]
+   },
+   {
+    "id": "Aristotle",
+    "mentions": 27,
+    "first_chapter": 3,
+    "by_chapter": [
+     0,
+     0,
+     2,
+     0,
+     0,
+     1,
+     0,
+     0,
+     4,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     1,
+     0,
+     1,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     6,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     1,
+     0,
+     0,
+     0,
+     0,
+     2,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     9
+    ]
+   }
+  ],
+  "edges": [
+   {
+    "a": "Aristotle",
+    "b": "Bacon",
+    "w": 7
+   }
+  ],
+  "method": "Name mentions; two characters are linked when named in the same paragraph (2+ times). Names found automatically: the most-named capitalised words, which can include places."
+ }
+}

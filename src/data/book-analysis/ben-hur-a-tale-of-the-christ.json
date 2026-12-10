@@ -1,0 +1,1045 @@
+{
+ "slug": "ben-hur-a-tale-of-the-christ",
+ "source": {
+  "name": "Project Gutenberg",
+  "id": 2145,
+  "title": "Ben-Hur: A tale of the Christ",
+  "url": "https://www.gutenberg.org/ebooks/2145"
+ },
+ "method": "full-text",
+ "auto": true,
+ "role": "page",
+ "label": null,
+ "words": 199930,
+ "sentences": 10981,
+ "hours_silent": 13.3,
+ "hours_aloud": 22.2,
+ "difficulty": {
+  "fk_grade": 7.4,
+  "words_per_sentence": 18.2,
+  "median_sentence": 13,
+  "long_sentence_share": 0.091,
+  "syllables_per_word": 1.35
+ },
+ "sentence_hist": [
+  0.1722,
+  0.2265,
+  0.1608,
+  0.1238,
+  0.0846,
+  0.0642,
+  0.0821,
+  0.0388,
+  0.0471
+ ],
+ "dialogue_share": 0.334,
+ "generated": "2026-12-10",
+ "vocabulary": {
+  "unique_words": 12200,
+  "ttr_1000": 0.443,
+  "rare_share": 0.0461,
+  "distinctive": [
+   {
+    "w": "sestertii",
+    "n": 18
+   },
+   {
+    "w": "mayst",
+    "n": 10
+   },
+   {
+    "w": "bareheaded",
+    "n": 9
+   },
+   {
+    "w": "sayest",
+    "n": 14
+   },
+   {
+    "w": "seest",
+    "n": 12
+   },
+   {
+    "w": "chaplet",
+    "n": 11
+   },
+   {
+    "w": "beheld",
+    "n": 44
+   },
+   {
+    "w": "sheik",
+    "n": 162
+   },
+   {
+    "w": "knowest",
+    "n": 18
+   },
+   {
+    "w": "divan",
+    "n": 36
+   },
+   {
+    "w": "legionaries",
+    "n": 13
+   },
+   {
+    "w": "lawgiver",
+    "n": 8
+   },
+   {
+    "w": "swiftest",
+    "n": 9
+   },
+   {
+    "w": "wretchedness",
+    "n": 8
+   },
+   {
+    "w": "tremulous",
+    "n": 8
+   },
+   {
+    "w": "lepers",
+    "n": 27
+   },
+   {
+    "w": "steeds",
+    "n": 9
+   },
+   {
+    "w": "wert",
+    "n": 14
+   },
+   {
+    "w": "wouldst",
+    "n": 9
+   },
+   {
+    "w": "clasped",
+    "n": 21
+   },
+   {
+    "w": "insomuch",
+    "n": 8
+   },
+   {
+    "w": "thither",
+    "n": 17
+   },
+   {
+    "w": "salutation",
+    "n": 14
+   },
+   {
+    "w": "canst",
+    "n": 11
+   }
+  ],
+  "words_to_know": [
+   {
+    "w": "sheik",
+    "n": 162
+   },
+   {
+    "w": "chariot",
+    "n": 44
+   },
+   {
+    "w": "beheld",
+    "n": 44
+   },
+   {
+    "w": "galley",
+    "n": 40
+   },
+   {
+    "w": "yonder",
+    "n": 36
+   },
+   {
+    "w": "divan",
+    "n": 36
+   },
+   {
+    "w": "unclean",
+    "n": 33
+   },
+   {
+    "w": "countenance",
+    "n": 33
+   },
+   {
+    "w": "splendor",
+    "n": 29
+   },
+   {
+    "w": "lepers",
+    "n": 27
+   },
+   {
+    "w": "exclaimed",
+    "n": 26
+   },
+   {
+    "w": "gazed",
+    "n": 25
+   },
+   {
+    "w": "lighted",
+    "n": 23
+   },
+   {
+    "w": "galleys",
+    "n": 22
+   },
+   {
+    "w": "thence",
+    "n": 21
+   },
+   {
+    "w": "flocks",
+    "n": 21
+   },
+   {
+    "w": "clasped",
+    "n": 21
+   },
+   {
+    "w": "procurator",
+    "n": 20
+   },
+   {
+    "w": "rabbis",
+    "n": 19
+   },
+   {
+    "w": "knowest",
+    "n": 18
+   },
+   {
+    "w": "trembled",
+    "n": 17
+   },
+   {
+    "w": "thither",
+    "n": 17
+   },
+   {
+    "w": "girdle",
+    "n": 17
+   },
+   {
+    "w": "countrymen",
+    "n": 17
+   },
+   {
+    "w": "assemblage",
+    "n": 17
+   },
+   {
+    "w": "torches",
+    "n": 16
+   },
+   {
+    "w": "stooped",
+    "n": 16
+   },
+   {
+    "w": "shrewd",
+    "n": 16
+   },
+   {
+    "w": "hastened",
+    "n": 16
+   },
+   {
+    "w": "whence",
+    "n": 15
+   }
+  ]
+ },
+ "chapters": [
+  {
+   "n": 1,
+   "label": "X.",
+   "title": "The Crucifixion",
+   "words": 107969,
+   "aloud_min": 720,
+   "silent_min": 432
+  },
+  {
+   "n": 2,
+   "label": "II.",
+   "title": null,
+   "words": 605,
+   "aloud_min": 4,
+   "silent_min": 2
+  },
+  {
+   "n": 3,
+   "label": "IV.",
+   "title": null,
+   "words": 564,
+   "aloud_min": 4,
+   "silent_min": 2
+  },
+  {
+   "n": 4,
+   "label": "V.",
+   "title": null,
+   "words": 324,
+   "aloud_min": 2,
+   "silent_min": 1
+  },
+  {
+   "n": 5,
+   "label": "VII.",
+   "title": null,
+   "words": 32411,
+   "aloud_min": 216,
+   "silent_min": 130
+  },
+  {
+   "n": 6,
+   "label": "VI.",
+   "title": "was enclosed on its outer side by a wall of prodigious stones, in",
+   "words": 58057,
+   "aloud_min": 387,
+   "silent_min": 232
+  }
+ ],
+ "first_line": "The Jebel es Zubleh is a mountain fifty miles and more in length, and so narrow that its tracery on the map gives it a likeness to a caterpillar crawling from the south to the north.",
+ "arc": {
+  "points": [
+   0.619,
+   0.593,
+   0.541,
+   0.441,
+   0.339,
+   0.177,
+   0.057,
+   -0.044,
+   -0.097,
+   -0.148,
+   -0.165,
+   -0.134,
+   -0.056,
+   -0.01,
+   0.004,
+   -0.002,
+   0.002,
+   -0.049,
+   -0.113,
+   -0.287,
+   -0.552,
+   -0.784,
+   -0.9,
+   -0.912,
+   -0.946,
+   -1.014,
+   -1.032,
+   -1.006,
+   -0.845,
+   -0.55,
+   -0.235,
+   0.045,
+   0.276,
+   0.527,
+   0.812,
+   1.074,
+   1.273,
+   1.419,
+   1.471,
+   1.482,
+   1.444,
+   1.333,
+   1.248,
+   1.189,
+   1.177,
+   1.213,
+   1.215,
+   1.217,
+   1.183,
+   1.21,
+   1.319,
+   1.352,
+   1.299,
+   1.189,
+   1.013,
+   0.892,
+   0.823,
+   0.751,
+   0.606,
+   0.394,
+   0.214,
+   0.034,
+   -0.196,
+   -0.401,
+   -0.652,
+   -0.959,
+   -1.23,
+   -1.489,
+   -1.738,
+   -1.972,
+   -2.039,
+   -1.975,
+   -1.838,
+   -1.643,
+   -1.306,
+   -0.949,
+   -0.527,
+   -0.035,
+   0.468,
+   0.751,
+   0.963,
+   1.109,
+   1.171,
+   1.046,
+   0.924,
+   0.749,
+   0.492,
+   0.203,
+   0.05,
+   -0.127,
+   -0.337,
+   -0.551,
+   -0.721,
+   -0.973,
+   -1.233,
+   -1.443,
+   -1.538,
+   -1.706,
+   -1.884,
+   -2.05
+  ],
+  "chapter_marks": [
+   0.0,
+   54.0,
+   54.31,
+   54.59,
+   54.75,
+   70.96
+  ],
+  "method": "VADER sentence sentiment, 100 equal slices, smoothed, z-scored"
+ },
+ "cast": {
+  "nodes": [
+   {
+    "id": "Hur",
+    "mentions": 730,
+    "first_chapter": 1,
+    "by_chapter": [
+     252,
+     4,
+     0,
+     0,
+     198,
+     276
+    ]
+   },
+   {
+    "id": "Ben",
+    "mentions": 654,
+    "first_chapter": 1,
+    "by_chapter": [
+     229,
+     4,
+     0,
+     0,
+     184,
+     237
+    ]
+   },
+   {
+    "id": "Roman",
+    "mentions": 262,
+    "first_chapter": 1,
+    "by_chapter": [
+     158,
+     2,
+     0,
+     0,
+     53,
+     49
+    ]
+   },
+   {
+    "id": "Messala",
+    "mentions": 217,
+    "first_chapter": 1,
+    "by_chapter": [
+     100,
+     0,
+     0,
+     0,
+     105,
+     12
+    ]
+   },
+   {
+    "id": "Simonides",
+    "mentions": 209,
+    "first_chapter": 1,
+    "by_chapter": [
+     63,
+     0,
+     0,
+     0,
+     83,
+     63
+    ]
+   },
+   {
+    "id": "Esther",
+    "mentions": 193,
+    "first_chapter": 1,
+    "by_chapter": [
+     67,
+     0,
+     0,
+     0,
+     53,
+     73
+    ]
+   },
+   {
+    "id": "Ilderim",
+    "mentions": 167,
+    "first_chapter": 1,
+    "by_chapter": [
+     78,
+     0,
+     0,
+     0,
+     72,
+     17
+    ]
+   },
+   {
+    "id": "Rome",
+    "mentions": 161,
+    "first_chapter": 1,
+    "by_chapter": [
+     91,
+     1,
+     0,
+     0,
+     43,
+     26
+    ]
+   },
+   {
+    "id": "Malluch",
+    "mentions": 146,
+    "first_chapter": 1,
+    "by_chapter": [
+     97,
+     0,
+     0,
+     0,
+     35,
+     14
+    ]
+   },
+   {
+    "id": "Balthasar",
+    "mentions": 143,
+    "first_chapter": 1,
+    "by_chapter": [
+     64,
+     0,
+     0,
+     0,
+     10,
+     69
+    ]
+   },
+   {
+    "id": "Jew",
+    "mentions": 138,
+    "first_chapter": 1,
+    "by_chapter": [
+     84,
+     0,
+     0,
+     0,
+     32,
+     22
+    ]
+   },
+   {
+    "id": "Egyptian",
+    "mentions": 127,
+    "first_chapter": 1,
+    "by_chapter": [
+     61,
+     0,
+     0,
+     0,
+     14,
+     52
+    ]
+   },
+   {
+    "id": "Nazarene",
+    "mentions": 114,
+    "first_chapter": 1,
+    "by_chapter": [
+     11,
+     0,
+     0,
+     0,
+     0,
+     103
+    ]
+   },
+   {
+    "id": "Israel",
+    "mentions": 105,
+    "first_chapter": 1,
+    "by_chapter": [
+     55,
+     0,
+     0,
+     0,
+     18,
+     32
+    ]
+   }
+  ],
+  "edges": [
+   {
+    "a": "Ben",
+    "b": "Hur",
+    "w": 609
+   },
+   {
+    "a": "Hur",
+    "b": "Simonides",
+    "w": 60
+   },
+   {
+    "a": "Hur",
+    "b": "Roman",
+    "w": 59
+   },
+   {
+    "a": "Ben",
+    "b": "Roman",
+    "w": 52
+   },
+   {
+    "a": "Ben",
+    "b": "Simonides",
+    "w": 49
+   },
+   {
+    "a": "Hur",
+    "b": "Messala",
+    "w": 44
+   },
+   {
+    "a": "Ben",
+    "b": "Messala",
+    "w": 43
+   },
+   {
+    "a": "Hur",
+    "b": "Ilderim",
+    "w": 41
+   },
+   {
+    "a": "Messala",
+    "b": "Roman",
+    "w": 40
+   },
+   {
+    "a": "Esther",
+    "b": "Simonides",
+    "w": 38
+   },
+   {
+    "a": "Ben",
+    "b": "Ilderim",
+    "w": 38
+   },
+   {
+    "a": "Balthasar",
+    "b": "Hur",
+    "w": 37
+   },
+   {
+    "a": "Esther",
+    "b": "Hur",
+    "w": 35
+   },
+   {
+    "a": "Balthasar",
+    "b": "Ben",
+    "w": 34
+   },
+   {
+    "a": "Egyptian",
+    "b": "Hur",
+    "w": 34
+   },
+   {
+    "a": "Ben",
+    "b": "Egyptian",
+    "w": 32
+   },
+   {
+    "a": "Jew",
+    "b": "Roman",
+    "w": 31
+   },
+   {
+    "a": "Hur",
+    "b": "Rome",
+    "w": 30
+   },
+   {
+    "a": "Hur",
+    "b": "Malluch",
+    "w": 30
+   },
+   {
+    "a": "Ben",
+    "b": "Malluch",
+    "w": 30
+   },
+   {
+    "a": "Ben",
+    "b": "Esther",
+    "w": 29
+   },
+   {
+    "a": "Hur",
+    "b": "Nazarene",
+    "w": 29
+   },
+   {
+    "a": "Ben",
+    "b": "Nazarene",
+    "w": 28
+   },
+   {
+    "a": "Roman",
+    "b": "Rome",
+    "w": 27
+   },
+   {
+    "a": "Ilderim",
+    "b": "Simonides",
+    "w": 26
+   },
+   {
+    "a": "Hur",
+    "b": "Jew",
+    "w": 24
+   },
+   {
+    "a": "Ben",
+    "b": "Rome",
+    "w": 23
+   },
+   {
+    "a": "Messala",
+    "b": "Rome",
+    "w": 21
+   },
+   {
+    "a": "Jew",
+    "b": "Messala",
+    "w": 21
+   },
+   {
+    "a": "Ben",
+    "b": "Jew",
+    "w": 21
+   },
+   {
+    "a": "Ilderim",
+    "b": "Malluch",
+    "w": 18
+   },
+   {
+    "a": "Malluch",
+    "b": "Simonides",
+    "w": 17
+   },
+   {
+    "a": "Balthasar",
+    "b": "Simonides",
+    "w": 17
+   },
+   {
+    "a": "Israel",
+    "b": "Rome",
+    "w": 16
+   },
+   {
+    "a": "Malluch",
+    "b": "Roman",
+    "w": 16
+   },
+   {
+    "a": "Balthasar",
+    "b": "Egyptian",
+    "w": 15
+   },
+   {
+    "a": "Jew",
+    "b": "Rome",
+    "w": 15
+   },
+   {
+    "a": "Israel",
+    "b": "Roman",
+    "w": 15
+   },
+   {
+    "a": "Egyptian",
+    "b": "Simonides",
+    "w": 15
+   },
+   {
+    "a": "Egyptian",
+    "b": "Esther",
+    "w": 14
+   },
+   {
+    "a": "Rome",
+    "b": "Simonides",
+    "w": 13
+   },
+   {
+    "a": "Balthasar",
+    "b": "Ilderim",
+    "w": 13
+   },
+   {
+    "a": "Malluch",
+    "b": "Messala",
+    "w": 13
+   },
+   {
+    "a": "Esther",
+    "b": "Ilderim",
+    "w": 13
+   },
+   {
+    "a": "Ilderim",
+    "b": "Roman",
+    "w": 12
+   },
+   {
+    "a": "Messala",
+    "b": "Simonides",
+    "w": 12
+   },
+   {
+    "a": "Balthasar",
+    "b": "Esther",
+    "w": 12
+   },
+   {
+    "a": "Hur",
+    "b": "Israel",
+    "w": 11
+   },
+   {
+    "a": "Ben",
+    "b": "Israel",
+    "w": 10
+   },
+   {
+    "a": "Israel",
+    "b": "Simonides",
+    "w": 9
+   },
+   {
+    "a": "Balthasar",
+    "b": "Nazarene",
+    "w": 9
+   },
+   {
+    "a": "Nazarene",
+    "b": "Simonides",
+    "w": 9
+   },
+   {
+    "a": "Israel",
+    "b": "Nazarene",
+    "w": 8
+   },
+   {
+    "a": "Roman",
+    "b": "Simonides",
+    "w": 8
+   },
+   {
+    "a": "Esther",
+    "b": "Roman",
+    "w": 8
+   },
+   {
+    "a": "Egyptian",
+    "b": "Ilderim",
+    "w": 8
+   },
+   {
+    "a": "Ilderim",
+    "b": "Rome",
+    "w": 8
+   },
+   {
+    "a": "Balthasar",
+    "b": "Israel",
+    "w": 8
+   },
+   {
+    "a": "Ilderim",
+    "b": "Messala",
+    "w": 8
+   },
+   {
+    "a": "Balthasar",
+    "b": "Roman",
+    "w": 7
+   },
+   {
+    "a": "Egyptian",
+    "b": "Roman",
+    "w": 7
+   },
+   {
+    "a": "Esther",
+    "b": "Rome",
+    "w": 7
+   },
+   {
+    "a": "Malluch",
+    "b": "Rome",
+    "w": 7
+   },
+   {
+    "a": "Jew",
+    "b": "Malluch",
+    "w": 7
+   },
+   {
+    "a": "Egyptian",
+    "b": "Nazarene",
+    "w": 7
+   },
+   {
+    "a": "Nazarene",
+    "b": "Roman",
+    "w": 6
+   },
+   {
+    "a": "Israel",
+    "b": "Messala",
+    "w": 6
+   },
+   {
+    "a": "Jew",
+    "b": "Simonides",
+    "w": 6
+   },
+   {
+    "a": "Esther",
+    "b": "Israel",
+    "w": 6
+   },
+   {
+    "a": "Ilderim",
+    "b": "Jew",
+    "w": 6
+   },
+   {
+    "a": "Ilderim",
+    "b": "Israel",
+    "w": 6
+   },
+   {
+    "a": "Balthasar",
+    "b": "Rome",
+    "w": 5
+   },
+   {
+    "a": "Esther",
+    "b": "Messala",
+    "w": 5
+   },
+   {
+    "a": "Balthasar",
+    "b": "Jew",
+    "w": 4
+   },
+   {
+    "a": "Israel",
+    "b": "Jew",
+    "w": 4
+   },
+   {
+    "a": "Egyptian",
+    "b": "Messala",
+    "w": 4
+   },
+   {
+    "a": "Egyptian",
+    "b": "Rome",
+    "w": 4
+   },
+   {
+    "a": "Egyptian",
+    "b": "Israel",
+    "w": 4
+   },
+   {
+    "a": "Israel",
+    "b": "Malluch",
+    "w": 4
+   },
+   {
+    "a": "Egyptian",
+    "b": "Malluch",
+    "w": 4
+   },
+   {
+    "a": "Esther",
+    "b": "Malluch",
+    "w": 3
+   },
+   {
+    "a": "Balthasar",
+    "b": "Malluch",
+    "w": 3
+   },
+   {
+    "a": "Esther",
+    "b": "Jew",
+    "w": 3
+   },
+   {
+    "a": "Esther",
+    "b": "Nazarene",
+    "w": 2
+   },
+   {
+    "a": "Jew",
+    "b": "Nazarene",
+    "w": 2
+   },
+   {
+    "a": "Nazarene",
+    "b": "Rome",
+    "w": 2
+   }
+  ],
+  "method": "Name mentions; two characters are linked when named in the same paragraph (2+ times). Names found automatically: the most-named capitalised words, which can include places."
+ }
+}

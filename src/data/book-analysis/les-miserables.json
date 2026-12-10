@@ -1,0 +1,947 @@
+{
+ "slug": "les-miserables",
+ "source": {
+  "name": "Project Gutenberg",
+  "id": 135,
+  "title": "Les Misérables",
+  "url": "https://www.gutenberg.org/ebooks/135"
+ },
+ "method": "full-text",
+ "auto": true,
+ "role": "page",
+ "label": null,
+ "words": 552384,
+ "sentences": 32821,
+ "hours_silent": 36.8,
+ "hours_aloud": 61.4,
+ "difficulty": {
+  "fk_grade": 7.4,
+  "words_per_sentence": 16.8,
+  "median_sentence": 12,
+  "long_sentence_share": 0.077,
+  "syllables_per_word": 1.39
+ },
+ "sentence_hist": [
+  0.1912,
+  0.2565,
+  0.175,
+  0.1144,
+  0.0764,
+  0.053,
+  0.0613,
+  0.0303,
+  0.0418
+ ],
+ "dialogue_share": 0.196,
+ "generated": "2026-12-10",
+ "vocabulary": {
+  "unique_words": 22789,
+  "ttr_1000": 0.443,
+  "rare_share": 0.052,
+  "distinctive": [
+   {
+    "w": "gayety",
+    "n": 31
+   },
+   {
+    "w": "portress",
+    "n": 36
+   },
+   {
+    "w": "teau",
+    "n": 16
+   },
+   {
+    "w": "gamin",
+    "n": 62
+   },
+   {
+    "w": "phine",
+    "n": 18
+   },
+   {
+    "w": "postilion",
+    "n": 11
+   },
+   {
+    "w": "gayly",
+    "n": 12
+   },
+   {
+    "w": "cuirassiers",
+    "n": 33
+   },
+   {
+    "w": "millionnaire",
+    "n": 9
+   },
+   {
+    "w": "pital",
+    "n": 12
+   },
+   {
+    "w": "pinioned",
+    "n": 12
+   },
+   {
+    "w": "descried",
+    "n": 10
+   },
+   {
+    "w": "athwart",
+    "n": 28
+   },
+   {
+    "w": "tranquilly",
+    "n": 15
+   },
+   {
+    "w": "quitted",
+    "n": 59
+   },
+   {
+    "w": "prioress",
+    "n": 58
+   },
+   {
+    "w": "fiacre",
+    "n": 17
+   },
+   {
+    "w": "ingenuousness",
+    "n": 8
+   },
+   {
+    "w": "grisette",
+    "n": 8
+   },
+   {
+    "w": "vont",
+    "n": 13
+   },
+   {
+    "w": "espied",
+    "n": 11
+   },
+   {
+    "w": "beheld",
+    "n": 146
+   },
+   {
+    "w": "divined",
+    "n": 29
+   },
+   {
+    "w": "voluptuousness",
+    "n": 14
+   }
+  ],
+  "words_to_know": [
+   {
+    "w": "barricade",
+    "n": 292
+   },
+   {
+    "w": "exclaimed",
+    "n": 176
+   },
+   {
+    "w": "beheld",
+    "n": 146
+   },
+   {
+    "w": "gazed",
+    "n": 118
+   },
+   {
+    "w": "galleys",
+    "n": 114
+   },
+   {
+    "w": "lighted",
+    "n": 104
+   },
+   {
+    "w": "mingled",
+    "n": 98
+   },
+   {
+    "w": "epoch",
+    "n": 96
+   },
+   {
+    "w": "frightful",
+    "n": 87
+   },
+   {
+    "w": "uttered",
+    "n": 83
+   },
+   {
+    "w": "sombre",
+    "n": 77
+   },
+   {
+    "w": "whence",
+    "n": 74
+   },
+   {
+    "w": "motionless",
+    "n": 74
+   },
+   {
+    "w": "paces",
+    "n": 69
+   },
+   {
+    "w": "insurrection",
+    "n": 69
+   },
+   {
+    "w": "traversed",
+    "n": 68
+   },
+   {
+    "w": "reverie",
+    "n": 59
+   },
+   {
+    "w": "quitted",
+    "n": 59
+   },
+   {
+    "w": "prioress",
+    "n": 58
+   },
+   {
+    "w": "indescribable",
+    "n": 57
+   },
+   {
+    "w": "thither",
+    "n": 55
+   },
+   {
+    "w": "grating",
+    "n": 54
+   },
+   {
+    "w": "obscurity",
+    "n": 53
+   },
+   {
+    "w": "passers",
+    "n": 52
+   },
+   {
+    "w": "gazing",
+    "n": 52
+   },
+   {
+    "w": "trembling",
+    "n": 51
+   },
+   {
+    "w": "hovel",
+    "n": 49
+   },
+   {
+    "w": "ruffians",
+    "n": 46
+   },
+   {
+    "w": "wretch",
+    "n": 45
+   },
+   {
+    "w": "tolerably",
+    "n": 45
+   }
+  ]
+ },
+ "chapters": [
+  {
+   "n": 1,
+   "label": "XVII.",
+   "title": "to me. Let us come to an understanding. Shall we weep for all the",
+   "words": 304623,
+   "aloud_min": 2031,
+   "silent_min": 1218
+  },
+  {
+   "n": 2,
+   "label": "X.",
+   "title": "during the voyage from Cherbourg, causing a round table to be cut",
+   "words": 3592,
+   "aloud_min": 24,
+   "silent_min": 14
+  },
+  {
+   "n": 3,
+   "label": "XV.",
+   "title": "He was the companion of Dumouriez, he was the friend of Lafayette;",
+   "words": 84186,
+   "aloud_min": 561,
+   "silent_min": 337
+  },
+  {
+   "n": 4,
+   "label": "XIV.",
+   "title": "is insurrection; Hébert against Danton is revolt",
+   "words": 124366,
+   "aloud_min": 829,
+   "silent_min": 497
+  },
+  {
+   "n": 5,
+   "label": "IV.",
+   "title": "places sanctity somewhere between feasting and drunkenness",
+   "words": 35617,
+   "aloud_min": 237,
+   "silent_min": 142
+  }
+ ],
+ "first_line": "to me.",
+ "arc": {
+  "points": [
+   0.597,
+   0.69,
+   0.719,
+   0.729,
+   0.79,
+   0.929,
+   1.095,
+   1.043,
+   0.874,
+   0.642,
+   0.435,
+   0.228,
+   0.012,
+   -0.36,
+   -0.69,
+   -1.034,
+   -1.314,
+   -1.472,
+   -1.611,
+   -1.725,
+   -1.755,
+   -1.741,
+   -1.556,
+   -1.395,
+   -1.18,
+   -0.888,
+   -0.63,
+   -0.345,
+   -0.115,
+   0.045,
+   0.215,
+   0.368,
+   0.548,
+   0.661,
+   0.706,
+   0.769,
+   0.839,
+   0.965,
+   1.137,
+   1.279,
+   1.319,
+   1.304,
+   1.296,
+   1.299,
+   1.235,
+   1.12,
+   0.949,
+   0.776,
+   0.55,
+   0.402,
+   0.299,
+   0.269,
+   0.278,
+   0.323,
+   0.448,
+   0.642,
+   0.772,
+   0.925,
+   1.011,
+   1.083,
+   1.063,
+   0.988,
+   0.915,
+   0.726,
+   0.47,
+   0.251,
+   0.091,
+   -0.047,
+   -0.252,
+   -0.441,
+   -0.656,
+   -0.87,
+   -0.994,
+   -1.115,
+   -1.248,
+   -1.412,
+   -1.566,
+   -1.61,
+   -1.666,
+   -1.66,
+   -1.655,
+   -1.694,
+   -1.676,
+   -1.601,
+   -1.52,
+   -1.322,
+   -1.171,
+   -0.949,
+   -0.709,
+   -0.449,
+   -0.127,
+   0.206,
+   0.454,
+   0.712,
+   0.792,
+   0.883,
+   0.954,
+   1.007,
+   1.05,
+   1.043
+  ],
+  "chapter_marks": [
+   0.0,
+   55.15,
+   55.8,
+   71.04,
+   93.55
+  ],
+  "method": "VADER sentence sentiment, 100 equal slices, smoothed, z-scored"
+ },
+ "cast": {
+  "nodes": [
+   {
+    "id": "Marius",
+    "mentions": 1340,
+    "first_chapter": 1,
+    "by_chapter": [
+     529,
+     0,
+     256,
+     350,
+     205
+    ]
+   },
+   {
+    "id": "Jean",
+    "mentions": 1215,
+    "first_chapter": 1,
+    "by_chapter": [
+     531,
+     0,
+     139,
+     308,
+     237
+    ]
+   },
+   {
+    "id": "Valjean",
+    "mentions": 1106,
+    "first_chapter": 1,
+    "by_chapter": [
+     469,
+     0,
+     133,
+     288,
+     216
+    ]
+   },
+   {
+    "id": "Cosette",
+    "mentions": 1003,
+    "first_chapter": 1,
+    "by_chapter": [
+     323,
+     0,
+     282,
+     170,
+     228
+    ]
+   },
+   {
+    "id": "Rue",
+    "mentions": 652,
+    "first_chapter": 1,
+    "by_chapter": [
+     181,
+     1,
+     122,
+     305,
+     43
+    ]
+   },
+   {
+    "id": "Javert",
+    "mentions": 453,
+    "first_chapter": 1,
+    "by_chapter": [
+     275,
+     0,
+     14,
+     144,
+     20
+    ]
+   },
+   {
+    "id": "Paris",
+    "mentions": 394,
+    "first_chapter": 1,
+    "by_chapter": [
+     206,
+     1,
+     41,
+     136,
+     10
+    ]
+   },
+   {
+    "id": "Gavroche",
+    "mentions": 301,
+    "first_chapter": 1,
+    "by_chapter": [
+     3,
+     0,
+     155,
+     140,
+     3
+    ]
+   },
+   {
+    "id": "Fauchelevent",
+    "mentions": 288,
+    "first_chapter": 1,
+    "by_chapter": [
+     208,
+     0,
+     8,
+     48,
+     24
+    ]
+   },
+   {
+    "id": "Enjolras",
+    "mentions": 250,
+    "first_chapter": 1,
+    "by_chapter": [
+     40,
+     0,
+     16,
+     194,
+     0
+    ]
+   },
+   {
+    "id": "Fantine",
+    "mentions": 202,
+    "first_chapter": 1,
+    "by_chapter": [
+     193,
+     0,
+     6,
+     0,
+     3
+    ]
+   },
+   {
+    "id": "Courfeyrac",
+    "mentions": 183,
+    "first_chapter": 1,
+    "by_chapter": [
+     76,
+     0,
+     25,
+     82,
+     0
+    ]
+   },
+   {
+    "id": "France",
+    "mentions": 168,
+    "first_chapter": 1,
+    "by_chapter": [
+     97,
+     9,
+     21,
+     33,
+     8
+    ]
+   },
+   {
+    "id": "Jondrette",
+    "mentions": 161,
+    "first_chapter": 1,
+    "by_chapter": [
+     150,
+     0,
+     4,
+     1,
+     6
+    ]
+   }
+  ],
+  "edges": [
+   {
+    "a": "Jean",
+    "b": "Valjean",
+    "w": 871
+   },
+   {
+    "a": "Cosette",
+    "b": "Jean",
+    "w": 180
+   },
+   {
+    "a": "Cosette",
+    "b": "Valjean",
+    "w": 172
+   },
+   {
+    "a": "Cosette",
+    "b": "Marius",
+    "w": 147
+   },
+   {
+    "a": "Jean",
+    "b": "Marius",
+    "w": 103
+   },
+   {
+    "a": "Marius",
+    "b": "Valjean",
+    "w": 97
+   },
+   {
+    "a": "Javert",
+    "b": "Jean",
+    "w": 87
+   },
+   {
+    "a": "Javert",
+    "b": "Valjean",
+    "w": 86
+   },
+   {
+    "a": "Marius",
+    "b": "Rue",
+    "w": 61
+   },
+   {
+    "a": "Jean",
+    "b": "Rue",
+    "w": 58
+   },
+   {
+    "a": "Rue",
+    "b": "Valjean",
+    "w": 49
+   },
+   {
+    "a": "Cosette",
+    "b": "Rue",
+    "w": 47
+   },
+   {
+    "a": "Fauchelevent",
+    "b": "Jean",
+    "w": 46
+   },
+   {
+    "a": "Paris",
+    "b": "Rue",
+    "w": 45
+   },
+   {
+    "a": "Fauchelevent",
+    "b": "Valjean",
+    "w": 44
+   },
+   {
+    "a": "Courfeyrac",
+    "b": "Marius",
+    "w": 43
+   },
+   {
+    "a": "Jean",
+    "b": "Paris",
+    "w": 42
+   },
+   {
+    "a": "Paris",
+    "b": "Valjean",
+    "w": 34
+   },
+   {
+    "a": "Jondrette",
+    "b": "Marius",
+    "w": 34
+   },
+   {
+    "a": "Cosette",
+    "b": "Fauchelevent",
+    "w": 30
+   },
+   {
+    "a": "Courfeyrac",
+    "b": "Enjolras",
+    "w": 28
+   },
+   {
+    "a": "Fauchelevent",
+    "b": "Marius",
+    "w": 27
+   },
+   {
+    "a": "France",
+    "b": "Paris",
+    "w": 24
+   },
+   {
+    "a": "Enjolras",
+    "b": "Jean",
+    "w": 21
+   },
+   {
+    "a": "Enjolras",
+    "b": "Marius",
+    "w": 21
+   },
+   {
+    "a": "Courfeyrac",
+    "b": "Rue",
+    "w": 20
+   },
+   {
+    "a": "Gavroche",
+    "b": "Rue",
+    "w": 20
+   },
+   {
+    "a": "Cosette",
+    "b": "Paris",
+    "w": 19
+   },
+   {
+    "a": "Marius",
+    "b": "Paris",
+    "w": 17
+   },
+   {
+    "a": "Fauchelevent",
+    "b": "Rue",
+    "w": 16
+   },
+   {
+    "a": "Fantine",
+    "b": "Jean",
+    "w": 16
+   },
+   {
+    "a": "Enjolras",
+    "b": "Rue",
+    "w": 16
+   },
+   {
+    "a": "Fantine",
+    "b": "Javert",
+    "w": 15
+   },
+   {
+    "a": "Javert",
+    "b": "Rue",
+    "w": 15
+   },
+   {
+    "a": "Fantine",
+    "b": "Valjean",
+    "w": 15
+   },
+   {
+    "a": "Javert",
+    "b": "Marius",
+    "w": 15
+   },
+   {
+    "a": "Cosette",
+    "b": "Fantine",
+    "w": 13
+   },
+   {
+    "a": "Cosette",
+    "b": "Javert",
+    "w": 13
+   },
+   {
+    "a": "Courfeyrac",
+    "b": "Jean",
+    "w": 12
+   },
+   {
+    "a": "Enjolras",
+    "b": "Gavroche",
+    "w": 11
+   },
+   {
+    "a": "Courfeyrac",
+    "b": "Gavroche",
+    "w": 11
+   },
+   {
+    "a": "Gavroche",
+    "b": "Jean",
+    "w": 10
+   },
+   {
+    "a": "Gavroche",
+    "b": "Marius",
+    "w": 10
+   },
+   {
+    "a": "Javert",
+    "b": "Paris",
+    "w": 9
+   },
+   {
+    "a": "France",
+    "b": "Rue",
+    "w": 8
+   },
+   {
+    "a": "France",
+    "b": "Marius",
+    "w": 8
+   },
+   {
+    "a": "Enjolras",
+    "b": "Javert",
+    "w": 7
+   },
+   {
+    "a": "Fantine",
+    "b": "Paris",
+    "w": 6
+   },
+   {
+    "a": "France",
+    "b": "Jean",
+    "w": 6
+   },
+   {
+    "a": "Gavroche",
+    "b": "Valjean",
+    "w": 6
+   },
+   {
+    "a": "Enjolras",
+    "b": "Valjean",
+    "w": 6
+   },
+   {
+    "a": "Jondrette",
+    "b": "Rue",
+    "w": 5
+   },
+   {
+    "a": "Cosette",
+    "b": "Gavroche",
+    "w": 5
+   },
+   {
+    "a": "Cosette",
+    "b": "France",
+    "w": 4
+   },
+   {
+    "a": "Fauchelevent",
+    "b": "Javert",
+    "w": 3
+   },
+   {
+    "a": "Fauchelevent",
+    "b": "Paris",
+    "w": 3
+   },
+   {
+    "a": "Courfeyrac",
+    "b": "Jondrette",
+    "w": 3
+   },
+   {
+    "a": "Enjolras",
+    "b": "Paris",
+    "w": 3
+   },
+   {
+    "a": "Courfeyrac",
+    "b": "Javert",
+    "w": 3
+   },
+   {
+    "a": "Gavroche",
+    "b": "Javert",
+    "w": 3
+   },
+   {
+    "a": "Fauchelevent",
+    "b": "Gavroche",
+    "w": 3
+   },
+   {
+    "a": "Fantine",
+    "b": "Rue",
+    "w": 2
+   },
+   {
+    "a": "Jondrette",
+    "b": "Paris",
+    "w": 2
+   },
+   {
+    "a": "Courfeyrac",
+    "b": "France",
+    "w": 2
+   },
+   {
+    "a": "Enjolras",
+    "b": "France",
+    "w": 2
+   },
+   {
+    "a": "Jondrette",
+    "b": "Valjean",
+    "w": 2
+   },
+   {
+    "a": "Jean",
+    "b": "Jondrette",
+    "w": 2
+   },
+   {
+    "a": "Cosette",
+    "b": "Courfeyrac",
+    "w": 2
+   },
+   {
+    "a": "France",
+    "b": "Valjean",
+    "w": 2
+   },
+   {
+    "a": "Gavroche",
+    "b": "Paris",
+    "w": 2
+   },
+   {
+    "a": "Courfeyrac",
+    "b": "Valjean",
+    "w": 2
+   }
+  ],
+  "method": "Name mentions; two characters are linked when named in the same paragraph (2+ times). Names found automatically: the most-named capitalised words, which can include places."
+ }
+}

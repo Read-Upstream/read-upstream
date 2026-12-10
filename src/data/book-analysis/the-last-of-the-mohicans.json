@@ -1,0 +1,1676 @@
+{
+ "slug": "the-last-of-the-mohicans",
+ "source": {
+  "name": "Project Gutenberg",
+  "id": 940,
+  "title": "The Last of the Mohicans; A narrative of 1757",
+  "url": "https://www.gutenberg.org/ebooks/940"
+ },
+ "method": "full-text",
+ "auto": true,
+ "role": "page",
+ "label": null,
+ "words": 147505,
+ "sentences": 5389,
+ "hours_silent": 9.8,
+ "hours_aloud": 16.4,
+ "difficulty": {
+  "fk_grade": 11.8,
+  "words_per_sentence": 27.4,
+  "median_sentence": 25,
+  "long_sentence_share": 0.194,
+  "syllables_per_word": 1.42
+ },
+ "sentence_hist": [
+  0.0371,
+  0.0803,
+  0.1039,
+  0.1394,
+  0.1536,
+  0.1225,
+  0.1839,
+  0.105,
+  0.0742
+ ],
+ "dialogue_share": 0.331,
+ "generated": "2026-12-10",
+ "vocabulary": {
+  "unique_words": 9752,
+  "ttr_1000": 0.473,
+  "rare_share": 0.0481,
+  "distinctive": [
+   {
+    "w": "varlets",
+    "n": 14
+   },
+   {
+    "w": "killdeer",
+    "n": 23
+   },
+   {
+    "w": "lineaments",
+    "n": 17
+   },
+   {
+    "w": "countenances",
+    "n": 9
+   },
+   {
+    "w": "wigwams",
+    "n": 9
+   },
+   {
+    "w": "psalmody",
+    "n": 11
+   },
+   {
+    "w": "squaws",
+    "n": 12
+   },
+   {
+    "w": "knaves",
+    "n": 20
+   },
+   {
+    "w": "watchfulness",
+    "n": 10
+   },
+   {
+    "w": "arth",
+    "n": 11
+   },
+   {
+    "w": "countenance",
+    "n": 81
+   },
+   {
+    "w": "sagacity",
+    "n": 10
+   },
+   {
+    "w": "repast",
+    "n": 9
+   },
+   {
+    "w": "woodsman",
+    "n": 15
+   },
+   {
+    "w": "gleamed",
+    "n": 9
+   },
+   {
+    "w": "endeavoring",
+    "n": 15
+   },
+   {
+    "w": "tomahawks",
+    "n": 13
+   },
+   {
+    "w": "exclaimed",
+    "n": 79
+   },
+   {
+    "w": "natur",
+    "n": 17
+   },
+   {
+    "w": "swarthy",
+    "n": 10
+   },
+   {
+    "w": "blockhouse",
+    "n": 8
+   },
+   {
+    "w": "insensible",
+    "n": 8
+   },
+   {
+    "w": "scalps",
+    "n": 23
+   },
+   {
+    "w": "comprehended",
+    "n": 14
+   }
+  ],
+  "words_to_know": [
+   {
+    "w": "countenance",
+    "n": 81
+   },
+   {
+    "w": "exclaimed",
+    "n": 79
+   },
+   {
+    "w": "bosom",
+    "n": 48
+   },
+   {
+    "w": "cavern",
+    "n": 42
+   },
+   {
+    "w": "uttered",
+    "n": 38
+   },
+   {
+    "w": "tomahawk",
+    "n": 37
+   },
+   {
+    "w": "encampment",
+    "n": 36
+   },
+   {
+    "w": "glancing",
+    "n": 29
+   },
+   {
+    "w": "thicket",
+    "n": 28
+   },
+   {
+    "w": "riveted",
+    "n": 25
+   },
+   {
+    "w": "yonder",
+    "n": 23
+   },
+   {
+    "w": "scalps",
+    "n": 23
+   },
+   {
+    "w": "exclamation",
+    "n": 23
+   },
+   {
+    "w": "whence",
+    "n": 22
+   },
+   {
+    "w": "sullen",
+    "n": 21
+   },
+   {
+    "w": "lodges",
+    "n": 21
+   },
+   {
+    "w": "whoop",
+    "n": 20
+   },
+   {
+    "w": "muttered",
+    "n": 19
+   },
+   {
+    "w": "trembling",
+    "n": 18
+   },
+   {
+    "w": "recollection",
+    "n": 18
+   },
+   {
+    "w": "hesitated",
+    "n": 18
+   },
+   {
+    "w": "natur",
+    "n": 17
+   },
+   {
+    "w": "glided",
+    "n": 17
+   },
+   {
+    "w": "auditors",
+    "n": 17
+   },
+   {
+    "w": "sprang",
+    "n": 16
+   },
+   {
+    "w": "musing",
+    "n": 16
+   },
+   {
+    "w": "captives",
+    "n": 16
+   },
+   {
+    "w": "afore",
+    "n": 16
+   },
+   {
+    "w": "woodsman",
+    "n": 15
+   },
+   {
+    "w": "stillness",
+    "n": 15
+   }
+  ]
+ },
+ "chapters": [
+  {
+   "n": 1,
+   "label": "CHAPTER XXXIII.",
+   "title": null,
+   "words": 5233,
+   "aloud_min": 35,
+   "silent_min": 21
+  },
+  {
+   "n": 2,
+   "label": "CHAPTER I.",
+   "title": "“Mine ear is open, and my heart prepared:",
+   "words": 4066,
+   "aloud_min": 27,
+   "silent_min": 16
+  },
+  {
+   "n": 3,
+   "label": "CHAPTER II.",
+   "title": "“Sola, sola, wo ha, ho, sola!”",
+   "words": 3334,
+   "aloud_min": 22,
+   "silent_min": 13
+  },
+  {
+   "n": 4,
+   "label": "CHAPTER III.",
+   "title": null,
+   "words": 3601,
+   "aloud_min": 24,
+   "silent_min": 14
+  },
+  {
+   "n": 5,
+   "label": "CHAPTER IV.",
+   "title": "“Well go thy way: thou shalt not from this grove",
+   "words": 3400,
+   "aloud_min": 23,
+   "silent_min": 14
+  },
+  {
+   "n": 6,
+   "label": "CHAPTER V.",
+   "title": "...”In such a night",
+   "words": 3585,
+   "aloud_min": 24,
+   "silent_min": 14
+  },
+  {
+   "n": 7,
+   "label": "CHAPTER VI.",
+   "title": null,
+   "words": 4512,
+   "aloud_min": 30,
+   "silent_min": 18
+  },
+  {
+   "n": 8,
+   "label": "CHAPTER VII.",
+   "title": null,
+   "words": 4551,
+   "aloud_min": 30,
+   "silent_min": 18
+  },
+  {
+   "n": 9,
+   "label": "CHAPTER VIII.",
+   "title": null,
+   "words": 3925,
+   "aloud_min": 26,
+   "silent_min": 16
+  },
+  {
+   "n": 10,
+   "label": "CHAPTER IX.",
+   "title": null,
+   "words": 3378,
+   "aloud_min": 23,
+   "silent_min": 14
+  },
+  {
+   "n": 11,
+   "label": "CHAPTER X.",
+   "title": "“I fear we shall outsleep the coming morn",
+   "words": 4541,
+   "aloud_min": 30,
+   "silent_min": 18
+  },
+  {
+   "n": 12,
+   "label": "CHAPTER XI.",
+   "title": "“Cursed be my tribe If I forgive him.”",
+   "words": 4848,
+   "aloud_min": 32,
+   "silent_min": 19
+  },
+  {
+   "n": 13,
+   "label": "CHAPTER XII.",
+   "title": null,
+   "words": 5743,
+   "aloud_min": 38,
+   "silent_min": 23
+  },
+  {
+   "n": 14,
+   "label": "CHAPTER XIII.",
+   "title": "“I’ll seek a readier path.”",
+   "words": 4236,
+   "aloud_min": 28,
+   "silent_min": 17
+  },
+  {
+   "n": 15,
+   "label": "CHAPTER XIV.",
+   "title": "“Guard.—Qui est la?",
+   "words": 5387,
+   "aloud_min": 36,
+   "silent_min": 22
+  },
+  {
+   "n": 16,
+   "label": "CHAPTER XV.",
+   "title": null,
+   "words": 4403,
+   "aloud_min": 29,
+   "silent_min": 18
+  },
+  {
+   "n": 17,
+   "label": "CHAPTER XVI.",
+   "title": "“EDG.—Before you fight the battle ope this letter.”",
+   "words": 4372,
+   "aloud_min": 29,
+   "silent_min": 17
+  },
+  {
+   "n": 18,
+   "label": "CHAPTER XVII.",
+   "title": null,
+   "words": 5552,
+   "aloud_min": 37,
+   "silent_min": 22
+  },
+  {
+   "n": 19,
+   "label": "CHAPTER XVIII.",
+   "title": null,
+   "words": 4653,
+   "aloud_min": 31,
+   "silent_min": 19
+  },
+  {
+   "n": 20,
+   "label": "CHAPTER XIX.",
+   "title": null,
+   "words": 4929,
+   "aloud_min": 33,
+   "silent_min": 20
+  },
+  {
+   "n": 21,
+   "label": "CHAPTER XX.",
+   "title": "“Land of Albania! let me bend mine eyes",
+   "words": 4708,
+   "aloud_min": 31,
+   "silent_min": 19
+  },
+  {
+   "n": 22,
+   "label": "CHAPTER XXI.",
+   "title": null,
+   "words": 4185,
+   "aloud_min": 28,
+   "silent_min": 17
+  },
+  {
+   "n": 23,
+   "label": "CHAPTER XXII.",
+   "title": "“Bot.—Abibl we all met?",
+   "words": 4442,
+   "aloud_min": 30,
+   "silent_min": 18
+  },
+  {
+   "n": 24,
+   "label": "CHAPTER XXIII.",
+   "title": "“But though the beast of game",
+   "words": 5188,
+   "aloud_min": 35,
+   "silent_min": 21
+  },
+  {
+   "n": 25,
+   "label": "CHAPTER XXIV.",
+   "title": "“Thus spoke the sage: the kings without delay",
+   "words": 4766,
+   "aloud_min": 32,
+   "silent_min": 19
+  },
+  {
+   "n": 26,
+   "label": "CHAPTER XXV.",
+   "title": null,
+   "words": 5100,
+   "aloud_min": 34,
+   "silent_min": 20
+  },
+  {
+   "n": 27,
+   "label": "CHAPTER XXVI.",
+   "title": "“Bot.—Let me play the lion too.”",
+   "words": 4130,
+   "aloud_min": 28,
+   "silent_min": 17
+  },
+  {
+   "n": 28,
+   "label": "CHAPTER XXVII.",
+   "title": "“Ant. I shall remember: When C’sar says",
+   "words": 3908,
+   "aloud_min": 26,
+   "silent_min": 16
+  },
+  {
+   "n": 29,
+   "label": "CHAPTER XXVIII.",
+   "title": null,
+   "words": 3905,
+   "aloud_min": 26,
+   "silent_min": 16
+  },
+  {
+   "n": 30,
+   "label": "CHAPTER XXIX.",
+   "title": null,
+   "words": 5118,
+   "aloud_min": 34,
+   "silent_min": 20
+  },
+  {
+   "n": 31,
+   "label": "CHAPTER XXX.",
+   "title": "“If you deny me, fie upon your law!",
+   "words": 4498,
+   "aloud_min": 30,
+   "silent_min": 18
+  },
+  {
+   "n": 32,
+   "label": "CHAPTER XXXI.",
+   "title": "“Flue.—Kill the poys and the luggage! ’Tis expressly against",
+   "words": 3297,
+   "aloud_min": 22,
+   "silent_min": 13
+  },
+  {
+   "n": 33,
+   "label": "CHAPTER XXXII.",
+   "title": null,
+   "words": 6011,
+   "aloud_min": 40,
+   "silent_min": 24
+  }
+ ],
+ "first_line": "“They fought, like brave men, long and well, They piled that ground with Moslem slain, They conquered—but Bozzaris fell, Bleeding at every vein.",
+ "arc": {
+  "points": [
+   0.95,
+   1.128,
+   1.172,
+   1.169,
+   1.21,
+   1.311,
+   1.362,
+   1.362,
+   1.314,
+   1.29,
+   1.107,
+   1.007,
+   0.918,
+   0.69,
+   0.356,
+   0.082,
+   -0.051,
+   -0.253,
+   -0.612,
+   -0.884,
+   -1.23,
+   -1.535,
+   -1.618,
+   -1.508,
+   -1.404,
+   -1.531,
+   -1.528,
+   -1.296,
+   -0.954,
+   -0.514,
+   -0.004,
+   0.256,
+   0.392,
+   0.513,
+   0.806,
+   0.88,
+   0.816,
+   0.625,
+   0.452,
+   0.075,
+   -0.025,
+   -0.084,
+   -0.124,
+   -0.149,
+   -0.031,
+   -0.038,
+   -0.12,
+   -0.31,
+   -0.373,
+   -0.677,
+   -0.996,
+   -1.265,
+   -1.571,
+   -1.824,
+   -1.797,
+   -1.567,
+   -1.266,
+   -0.987,
+   -0.599,
+   -0.14,
+   0.263,
+   0.671,
+   1.021,
+   1.211,
+   1.205,
+   1.11,
+   1.013,
+   0.863,
+   0.599,
+   0.28,
+   -0.099,
+   -0.456,
+   -0.747,
+   -0.948,
+   -1.133,
+   -1.229,
+   -1.199,
+   -1.086,
+   -0.879,
+   -0.564,
+   -0.247,
+   0.07,
+   0.403,
+   0.876,
+   1.236,
+   1.425,
+   1.556,
+   1.676,
+   1.626,
+   1.534,
+   1.325,
+   1.032,
+   0.621,
+   0.203,
+   -0.165,
+   -0.59,
+   -0.867,
+   -1.093,
+   -1.345,
+   -1.553
+  ],
+  "chapter_marks": [
+   0.0,
+   3.55,
+   6.3,
+   8.56,
+   11.01,
+   13.31,
+   15.74,
+   18.8,
+   21.89,
+   24.55,
+   26.84,
+   29.91,
+   33.2,
+   37.1,
+   39.97,
+   43.62,
+   46.6,
+   49.57,
+   53.33,
+   56.49,
+   59.83,
+   63.02,
+   65.86,
+   68.87,
+   72.39,
+   75.62,
+   79.07,
+   81.87,
+   84.52,
+   87.17,
+   90.64,
+   93.69,
+   95.92
+  ],
+  "method": "VADER sentence sentiment, 100 equal slices, smoothed, z-scored"
+ },
+ "cast": {
+  "nodes": [
+   {
+    "id": "Heyward",
+    "mentions": 343,
+    "first_chapter": 1,
+    "by_chapter": [
+     4,
+     0,
+     17,
+     1,
+     20,
+     15,
+     14,
+     14,
+     3,
+     14,
+     18,
+     19,
+     12,
+     12,
+     23,
+     13,
+     19,
+     5,
+     14,
+     13,
+     14,
+     8,
+     8,
+     6,
+     11,
+     15,
+     1,
+     0,
+     0,
+     10,
+     3,
+     3,
+     14
+    ]
+   },
+   {
+    "id": "Duncan",
+    "mentions": 303,
+    "first_chapter": 3,
+    "by_chapter": [
+     0,
+     0,
+     2,
+     0,
+     0,
+     0,
+     6,
+     20,
+     10,
+     14,
+     14,
+     11,
+     8,
+     11,
+     7,
+     19,
+     36,
+     5,
+     2,
+     15,
+     10,
+     13,
+     15,
+     26,
+     13,
+     25,
+     0,
+     1,
+     0,
+     9,
+     5,
+     3,
+     3
+    ]
+   },
+   {
+    "id": "Uncas",
+    "mentions": 244,
+    "first_chapter": 1,
+    "by_chapter": [
+     8,
+     0,
+     0,
+     7,
+     1,
+     3,
+     7,
+     10,
+     16,
+     1,
+     1,
+     0,
+     19,
+     3,
+     3,
+     0,
+     0,
+     0,
+     12,
+     17,
+     12,
+     11,
+     2,
+     9,
+     14,
+     3,
+     22,
+     2,
+     0,
+     1,
+     24,
+     16,
+     20
+    ]
+   },
+   {
+    "id": "Hawkeye",
+    "mentions": 207,
+    "first_chapter": 1,
+    "by_chapter": [
+     3,
+     0,
+     0,
+     8,
+     0,
+     0,
+     8,
+     18,
+     14,
+     0,
+     0,
+     0,
+     16,
+     9,
+     12,
+     1,
+     0,
+     0,
+     3,
+     15,
+     12,
+     12,
+     5,
+     0,
+     1,
+     4,
+     18,
+     2,
+     0,
+     9,
+     9,
+     7,
+     21
+    ]
+   },
+   {
+    "id": "Magua",
+    "mentions": 192,
+    "first_chapter": 5,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     0,
+     7,
+     0,
+     0,
+     0,
+     0,
+     0,
+     25,
+     25,
+     3,
+     1,
+     0,
+     2,
+     0,
+     13,
+     2,
+     0,
+     0,
+     1,
+     3,
+     0,
+     14,
+     7,
+     1,
+     20,
+     18,
+     15,
+     17,
+     4,
+     14
+    ]
+   },
+   {
+    "id": "Cora",
+    "mentions": 162,
+    "first_chapter": 1,
+    "by_chapter": [
+     6,
+     0,
+     9,
+     0,
+     0,
+     1,
+     8,
+     9,
+     9,
+     8,
+     1,
+     27,
+     7,
+     2,
+     6,
+     6,
+     5,
+     20,
+     2,
+     0,
+     0,
+     1,
+     3,
+     0,
+     0,
+     2,
+     0,
+     1,
+     1,
+     10,
+     5,
+     3,
+     10
+    ]
+   },
+   {
+    "id": "Huron",
+    "mentions": 144,
+    "first_chapter": 5,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     0,
+     2,
+     0,
+     0,
+     0,
+     4,
+     0,
+     3,
+     16,
+     8,
+     2,
+     0,
+     0,
+     0,
+     6,
+     3,
+     3,
+     3,
+     5,
+     1,
+     11,
+     13,
+     7,
+     4,
+     5,
+     9,
+     13,
+     12,
+     3,
+     11
+    ]
+   },
+   {
+    "id": "Alice",
+    "mentions": 127,
+    "first_chapter": 1,
+    "by_chapter": [
+     1,
+     0,
+     8,
+     0,
+     1,
+     2,
+     16,
+     5,
+     2,
+     8,
+     1,
+     14,
+     3,
+     4,
+     2,
+     5,
+     7,
+     10,
+     4,
+     0,
+     0,
+     1,
+     3,
+     0,
+     1,
+     20,
+     0,
+     1,
+     0,
+     4,
+     2,
+     2,
+     0
+    ]
+   },
+   {
+    "id": "Hurons",
+    "mentions": 125,
+    "first_chapter": 1,
+    "by_chapter": [
+     1,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     3,
+     3,
+     10,
+     7,
+     11,
+     3,
+     0,
+     0,
+     0,
+     2,
+     2,
+     1,
+     9,
+     6,
+     6,
+     7,
+     5,
+     8,
+     7,
+     8,
+     4,
+     0,
+     0,
+     4,
+     18
+    ]
+   },
+   {
+    "id": "David",
+    "mentions": 123,
+    "first_chapter": 1,
+    "by_chapter": [
+     4,
+     0,
+     2,
+     0,
+     0,
+     0,
+     4,
+     5,
+     2,
+     9,
+     4,
+     2,
+     10,
+     1,
+     1,
+     0,
+     0,
+     8,
+     0,
+     0,
+     0,
+     1,
+     22,
+     2,
+     4,
+     2,
+     24,
+     5,
+     0,
+     0,
+     0,
+     3,
+     8
+    ]
+   },
+   {
+    "id": "Delawares",
+    "mentions": 103,
+    "first_chapter": 1,
+    "by_chapter": [
+     6,
+     0,
+     0,
+     0,
+     0,
+     3,
+     0,
+     0,
+     1,
+     0,
+     2,
+     0,
+     2,
+     5,
+     0,
+     0,
+     0,
+     0,
+     0,
+     2,
+     0,
+     0,
+     5,
+     1,
+     4,
+     3,
+     3,
+     5,
+     19,
+     14,
+     12,
+     6,
+     10
+    ]
+   },
+   {
+    "id": "Munro",
+    "mentions": 84,
+    "first_chapter": 1,
+    "by_chapter": [
+     7,
+     1,
+     0,
+     0,
+     2,
+     0,
+     0,
+     2,
+     2,
+     1,
+     1,
+     10,
+     0,
+     1,
+     0,
+     5,
+     24,
+     4,
+     7,
+     2,
+     7,
+     3,
+     3,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     2
+    ]
+   },
+   {
+    "id": "Delaware",
+    "mentions": 78,
+    "first_chapter": 1,
+    "by_chapter": [
+     3,
+     0,
+     0,
+     1,
+     3,
+     2,
+     2,
+     3,
+     3,
+     0,
+     2,
+     0,
+     2,
+     0,
+     2,
+     0,
+     0,
+     0,
+     2,
+     4,
+     1,
+     0,
+     1,
+     3,
+     2,
+     0,
+     2,
+     3,
+     7,
+     7,
+     14,
+     1,
+     8
+    ]
+   },
+   {
+    "id": "Montcalm",
+    "mentions": 70,
+    "first_chapter": 1,
+    "by_chapter": [
+     1,
+     2,
+     1,
+     1,
+     2,
+     2,
+     0,
+     1,
+     0,
+     0,
+     2,
+     0,
+     0,
+     1,
+     4,
+     15,
+     17,
+     7,
+     3,
+     4,
+     3,
+     1,
+     1,
+     0,
+     0,
+     0,
+     0,
+     0,
+     2,
+     0,
+     0,
+     0,
+     0
+    ]
+   }
+  ],
+  "edges": [
+   {
+    "a": "Duncan",
+    "b": "Heyward",
+    "w": 49
+   },
+   {
+    "a": "Alice",
+    "b": "Cora",
+    "w": 47
+   },
+   {
+    "a": "Alice",
+    "b": "Heyward",
+    "w": 46
+   },
+   {
+    "a": "Hawkeye",
+    "b": "Heyward",
+    "w": 44
+   },
+   {
+    "a": "Alice",
+    "b": "Duncan",
+    "w": 40
+   },
+   {
+    "a": "Cora",
+    "b": "Heyward",
+    "w": 38
+   },
+   {
+    "a": "Hawkeye",
+    "b": "Uncas",
+    "w": 38
+   },
+   {
+    "a": "Heyward",
+    "b": "Uncas",
+    "w": 37
+   },
+   {
+    "a": "Duncan",
+    "b": "Hawkeye",
+    "w": 34
+   },
+   {
+    "a": "Huron",
+    "b": "Magua",
+    "w": 32
+   },
+   {
+    "a": "Cora",
+    "b": "Duncan",
+    "w": 28
+   },
+   {
+    "a": "Heyward",
+    "b": "Magua",
+    "w": 27
+   },
+   {
+    "a": "David",
+    "b": "Hawkeye",
+    "w": 25
+   },
+   {
+    "a": "Hawkeye",
+    "b": "Hurons",
+    "w": 24
+   },
+   {
+    "a": "Heyward",
+    "b": "Munro",
+    "w": 23
+   },
+   {
+    "a": "David",
+    "b": "Heyward",
+    "w": 23
+   },
+   {
+    "a": "Duncan",
+    "b": "Uncas",
+    "w": 23
+   },
+   {
+    "a": "Huron",
+    "b": "Uncas",
+    "w": 21
+   },
+   {
+    "a": "Hurons",
+    "b": "Uncas",
+    "w": 21
+   },
+   {
+    "a": "David",
+    "b": "Duncan",
+    "w": 20
+   },
+   {
+    "a": "Duncan",
+    "b": "Munro",
+    "w": 20
+   },
+   {
+    "a": "Hawkeye",
+    "b": "Huron",
+    "w": 20
+   },
+   {
+    "a": "Heyward",
+    "b": "Hurons",
+    "w": 20
+   },
+   {
+    "a": "Duncan",
+    "b": "Huron",
+    "w": 20
+   },
+   {
+    "a": "Magua",
+    "b": "Uncas",
+    "w": 19
+   },
+   {
+    "a": "Delawares",
+    "b": "Hurons",
+    "w": 19
+   },
+   {
+    "a": "Heyward",
+    "b": "Huron",
+    "w": 19
+   },
+   {
+    "a": "Cora",
+    "b": "Magua",
+    "w": 19
+   },
+   {
+    "a": "Cora",
+    "b": "Uncas",
+    "w": 18
+   },
+   {
+    "a": "Delawares",
+    "b": "Magua",
+    "w": 18
+   },
+   {
+    "a": "Delaware",
+    "b": "Uncas",
+    "w": 17
+   },
+   {
+    "a": "Delawares",
+    "b": "Hawkeye",
+    "w": 16
+   },
+   {
+    "a": "Duncan",
+    "b": "Magua",
+    "w": 16
+   },
+   {
+    "a": "Hurons",
+    "b": "Magua",
+    "w": 16
+   },
+   {
+    "a": "Cora",
+    "b": "Huron",
+    "w": 15
+   },
+   {
+    "a": "Duncan",
+    "b": "Hurons",
+    "w": 14
+   },
+   {
+    "a": "David",
+    "b": "Hurons",
+    "w": 13
+   },
+   {
+    "a": "Hawkeye",
+    "b": "Magua",
+    "w": 13
+   },
+   {
+    "a": "Delawares",
+    "b": "Uncas",
+    "w": 12
+   },
+   {
+    "a": "Delaware",
+    "b": "Hawkeye",
+    "w": 12
+   },
+   {
+    "a": "Delawares",
+    "b": "Huron",
+    "w": 12
+   },
+   {
+    "a": "Duncan",
+    "b": "Montcalm",
+    "w": 12
+   },
+   {
+    "a": "Cora",
+    "b": "Munro",
+    "w": 11
+   },
+   {
+    "a": "Heyward",
+    "b": "Montcalm",
+    "w": 11
+   },
+   {
+    "a": "David",
+    "b": "Uncas",
+    "w": 11
+   },
+   {
+    "a": "David",
+    "b": "Huron",
+    "w": 11
+   },
+   {
+    "a": "Delawares",
+    "b": "Heyward",
+    "w": 10
+   },
+   {
+    "a": "Alice",
+    "b": "Magua",
+    "w": 10
+   },
+   {
+    "a": "Delaware",
+    "b": "Huron",
+    "w": 10
+   },
+   {
+    "a": "Montcalm",
+    "b": "Munro",
+    "w": 9
+   },
+   {
+    "a": "Alice",
+    "b": "Uncas",
+    "w": 9
+   },
+   {
+    "a": "Delaware",
+    "b": "Magua",
+    "w": 9
+   },
+   {
+    "a": "Delawares",
+    "b": "Duncan",
+    "w": 9
+   },
+   {
+    "a": "Munro",
+    "b": "Uncas",
+    "w": 8
+   },
+   {
+    "a": "Alice",
+    "b": "David",
+    "w": 8
+   },
+   {
+    "a": "Alice",
+    "b": "Munro",
+    "w": 8
+   },
+   {
+    "a": "David",
+    "b": "Magua",
+    "w": 8
+   },
+   {
+    "a": "Alice",
+    "b": "Huron",
+    "w": 8
+   },
+   {
+    "a": "Magua",
+    "b": "Munro",
+    "w": 7
+   },
+   {
+    "a": "Cora",
+    "b": "David",
+    "w": 7
+   },
+   {
+    "a": "Delaware",
+    "b": "Heyward",
+    "w": 6
+   },
+   {
+    "a": "Alice",
+    "b": "Hawkeye",
+    "w": 6
+   },
+   {
+    "a": "Hawkeye",
+    "b": "Munro",
+    "w": 6
+   },
+   {
+    "a": "Cora",
+    "b": "Hawkeye",
+    "w": 6
+   },
+   {
+    "a": "Cora",
+    "b": "Hurons",
+    "w": 6
+   },
+   {
+    "a": "Huron",
+    "b": "Montcalm",
+    "w": 6
+   },
+   {
+    "a": "Hawkeye",
+    "b": "Montcalm",
+    "w": 5
+   },
+   {
+    "a": "Hurons",
+    "b": "Munro",
+    "w": 5
+   },
+   {
+    "a": "Huron",
+    "b": "Hurons",
+    "w": 5
+   },
+   {
+    "a": "Huron",
+    "b": "Munro",
+    "w": 5
+   },
+   {
+    "a": "David",
+    "b": "Delawares",
+    "w": 4
+   },
+   {
+    "a": "Delaware",
+    "b": "Duncan",
+    "w": 4
+   },
+   {
+    "a": "Magua",
+    "b": "Montcalm",
+    "w": 4
+   },
+   {
+    "a": "Delaware",
+    "b": "Montcalm",
+    "w": 4
+   },
+   {
+    "a": "Delaware",
+    "b": "Hurons",
+    "w": 4
+   },
+   {
+    "a": "Cora",
+    "b": "Delaware",
+    "w": 3
+   },
+   {
+    "a": "Alice",
+    "b": "Delawares",
+    "w": 3
+   },
+   {
+    "a": "David",
+    "b": "Montcalm",
+    "w": 3
+   },
+   {
+    "a": "Delawares",
+    "b": "Munro",
+    "w": 3
+   },
+   {
+    "a": "Delawares",
+    "b": "Montcalm",
+    "w": 3
+   },
+   {
+    "a": "Alice",
+    "b": "Hurons",
+    "w": 3
+   },
+   {
+    "a": "Delaware",
+    "b": "Delawares",
+    "w": 3
+   },
+   {
+    "a": "Hurons",
+    "b": "Montcalm",
+    "w": 3
+   },
+   {
+    "a": "Cora",
+    "b": "Delawares",
+    "w": 3
+   },
+   {
+    "a": "Alice",
+    "b": "Montcalm",
+    "w": 2
+   },
+   {
+    "a": "David",
+    "b": "Munro",
+    "w": 2
+   },
+   {
+    "a": "Cora",
+    "b": "Montcalm",
+    "w": 2
+   },
+   {
+    "a": "David",
+    "b": "Delaware",
+    "w": 2
+   }
+  ],
+  "method": "Name mentions; two characters are linked when named in the same paragraph (2+ times). Names found automatically: the most-named capitalised words, which can include places."
+ }
+}

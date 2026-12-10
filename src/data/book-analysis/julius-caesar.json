@@ -1,0 +1,790 @@
+{
+ "slug": "julius-caesar",
+ "source": {
+  "name": "Project Gutenberg",
+  "id": 1120,
+  "title": "Julius Caesar",
+  "url": "https://www.gutenberg.org/ebooks/1120"
+ },
+ "method": "full-text",
+ "auto": true,
+ "role": "page",
+ "label": null,
+ "words": 21084,
+ "sentences": 1600,
+ "hours_silent": 1.4,
+ "hours_aloud": 2.3,
+ "difficulty": {
+  "fk_grade": 4.8,
+  "words_per_sentence": 13.2,
+  "median_sentence": 8.0,
+  "long_sentence_share": 0.059,
+  "syllables_per_word": 1.3
+ },
+ "sentence_hist": [
+  0.3937,
+  0.2025,
+  0.0931,
+  0.1025,
+  0.0544,
+  0.0481,
+  0.0525,
+  0.0225,
+  0.0306
+ ],
+ "dialogue_share": 0.0,
+ "generated": "2026-12-10",
+ "vocabulary": {
+  "unique_words": 3224,
+  "ttr_1000": 0.404,
+  "rare_share": 0.1236,
+  "distinctive": [
+   {
+    "w": "haue",
+    "n": 147
+   },
+   {
+    "w": "vpon",
+    "n": 47
+   },
+   {
+    "w": "thinke",
+    "n": 22
+   },
+   {
+    "w": "loue",
+    "n": 34
+   },
+   {
+    "w": "heare",
+    "n": 38
+   },
+   {
+    "w": "feare",
+    "n": 29
+   },
+   {
+    "w": "againe",
+    "n": 18
+   },
+   {
+    "w": "euer",
+    "n": 17
+   },
+   {
+    "w": "selfe",
+    "n": 41
+   },
+   {
+    "w": "keepe",
+    "n": 10
+   },
+   {
+    "w": "meanes",
+    "n": 9
+   },
+   {
+    "w": "speake",
+    "n": 35
+   },
+   {
+    "w": "seene",
+    "n": 8
+   },
+   {
+    "w": "heere",
+    "n": 56
+   },
+   {
+    "w": "flye",
+    "n": 11
+   },
+   {
+    "w": "vnto",
+    "n": 14
+   },
+   {
+    "w": "looke",
+    "n": 27
+   },
+   {
+    "w": "finde",
+    "n": 17
+   },
+   {
+    "w": "sayes",
+    "n": 9
+   },
+   {
+    "w": "beare",
+    "n": 23
+   },
+   {
+    "w": "onely",
+    "n": 9
+   },
+   {
+    "w": "generall",
+    "n": 10
+   },
+   {
+    "w": "backe",
+    "n": 12
+   },
+   {
+    "w": "owne",
+    "n": 11
+   }
+  ],
+  "words_to_know": [
+   {
+    "w": "downe",
+    "n": 23
+   },
+   {
+    "w": "neuer",
+    "n": 17
+   },
+   {
+    "w": "poore",
+    "n": 8
+   },
+   {
+    "w": "deere",
+    "n": 8
+   },
+   {
+    "w": "durst",
+    "n": 7
+   },
+   {
+    "w": "beene",
+    "n": 7
+   },
+   {
+    "w": "thrice",
+    "n": 6
+   },
+   {
+    "w": "reade",
+    "n": 6
+   },
+   {
+    "w": "passe",
+    "n": 6
+   },
+   {
+    "w": "hither",
+    "n": 6
+   },
+   {
+    "w": "wherefore",
+    "n": 5
+   },
+   {
+    "w": "presse",
+    "n": 5
+   },
+   {
+    "w": "pitty",
+    "n": 5
+   },
+   {
+    "w": "folio",
+    "n": 5
+   },
+   {
+    "w": "burne",
+    "n": 5
+   },
+   {
+    "w": "weare",
+    "n": 4
+   },
+   {
+    "w": "tempt",
+    "n": 4
+   },
+   {
+    "w": "signe",
+    "n": 4
+   },
+   {
+    "w": "feeble",
+    "n": 4
+   },
+   {
+    "w": "armes",
+    "n": 4
+   },
+   {
+    "w": "yonder",
+    "n": 3
+   },
+   {
+    "w": "spellings",
+    "n": 3
+   },
+   {
+    "w": "forme",
+    "n": 3
+   },
+   {
+    "w": "foote",
+    "n": 3
+   },
+   {
+    "w": "doest",
+    "n": 3
+   },
+   {
+    "w": "crosse",
+    "n": 3
+   },
+   {
+    "w": "construe",
+    "n": 3
+   },
+   {
+    "w": "comming",
+    "n": 3
+   },
+   {
+    "w": "commend",
+    "n": 3
+   },
+   {
+    "w": "cliche",
+    "n": 3
+   }
+  ]
+ },
+ "chapters": [
+  {
+   "n": 1,
+   "label": "Whole book",
+   "title": null,
+   "words": 21084,
+   "aloud_min": 141,
+   "silent_min": 84
+  }
+ ],
+ "first_line": "In addition to the notes below, and so you will *NOT* think all the spelling errors introduced by the printers of the time have been corrected, here are the first few lines of Hamlet, as they are presented herein:",
+ "arc": {
+  "points": [
+   0.491,
+   0.54,
+   0.499,
+   0.509,
+   0.53,
+   0.471,
+   0.46,
+   0.513,
+   0.51,
+   0.459,
+   0.407,
+   0.462,
+   0.423,
+   0.277,
+   0.171,
+   -0.022,
+   -0.234,
+   -0.449,
+   -0.666,
+   -0.954,
+   -1.295,
+   -1.535,
+   -1.617,
+   -1.712,
+   -1.649,
+   -1.593,
+   -1.478,
+   -1.3,
+   -1.0,
+   -0.676,
+   -0.409,
+   -0.357,
+   -0.323,
+   -0.268,
+   -0.216,
+   -0.172,
+   -0.12,
+   -0.18,
+   -0.265,
+   -0.323,
+   0.021,
+   0.446,
+   0.616,
+   0.888,
+   1.101,
+   1.318,
+   1.561,
+   1.813,
+   2.013,
+   1.849,
+   1.679,
+   1.631,
+   1.477,
+   1.456,
+   1.281,
+   1.086,
+   0.857,
+   0.682,
+   0.754,
+   0.761,
+   0.904,
+   0.958,
+   0.802,
+   0.903,
+   1.059,
+   1.246,
+   1.398,
+   1.312,
+   1.284,
+   1.094,
+   1.024,
+   0.976,
+   0.679,
+   0.336,
+   -0.007,
+   -0.29,
+   -0.497,
+   -0.777,
+   -0.973,
+   -1.218,
+   -1.321,
+   -1.289,
+   -1.222,
+   -1.174,
+   -1.157,
+   -1.134,
+   -1.077,
+   -1.09,
+   -1.064,
+   -1.115,
+   -1.162,
+   -1.168,
+   -1.135,
+   -1.128,
+   -1.086,
+   -0.982,
+   -0.917,
+   -0.848,
+   -0.73,
+   -0.614
+  ],
+  "chapter_marks": [
+   0.0
+  ],
+  "method": "VADER sentence sentiment, 100 equal slices, smoothed, z-scored"
+ },
+ "cast": {
+  "nodes": [
+   {
+    "id": "Caesar",
+    "mentions": 189,
+    "first_chapter": 1,
+    "by_chapter": [
+     189
+    ]
+   },
+   {
+    "id": "Brutus",
+    "mentions": 161,
+    "first_chapter": 1,
+    "by_chapter": [
+     161
+    ]
+   },
+   {
+    "id": "Cassius",
+    "mentions": 85,
+    "first_chapter": 1,
+    "by_chapter": [
+     85
+    ]
+   },
+   {
+    "id": "Antony",
+    "mentions": 75,
+    "first_chapter": 1,
+    "by_chapter": [
+     75
+    ]
+   },
+   {
+    "id": "Noble",
+    "mentions": 39,
+    "first_chapter": 1,
+    "by_chapter": [
+     39
+    ]
+   },
+   {
+    "id": "Rome",
+    "mentions": 38,
+    "first_chapter": 1,
+    "by_chapter": [
+     38
+    ]
+   },
+   {
+    "id": "Caesars",
+    "mentions": 38,
+    "first_chapter": 1,
+    "by_chapter": [
+     38
+    ]
+   },
+   {
+    "id": "Caska",
+    "mentions": 33,
+    "first_chapter": 1,
+    "by_chapter": [
+     33
+    ]
+   },
+   {
+    "id": "Lucius",
+    "mentions": 26,
+    "first_chapter": 1,
+    "by_chapter": [
+     26
+    ]
+   },
+   {
+    "id": "Gods",
+    "mentions": 25,
+    "first_chapter": 1,
+    "by_chapter": [
+     25
+    ]
+   },
+   {
+    "id": "Messala",
+    "mentions": 25,
+    "first_chapter": 1,
+    "by_chapter": [
+     25
+    ]
+   },
+   {
+    "id": "Titinius",
+    "mentions": 23,
+    "first_chapter": 1,
+    "by_chapter": [
+     23
+    ]
+   },
+   {
+    "id": "Octauius",
+    "mentions": 23,
+    "first_chapter": 1,
+    "by_chapter": [
+     23
+    ]
+   },
+   {
+    "id": "Capitoll",
+    "mentions": 17,
+    "first_chapter": 1,
+    "by_chapter": [
+     17
+    ]
+   }
+  ],
+  "edges": [
+   {
+    "a": "Brutus",
+    "b": "Cassius",
+    "w": 30
+   },
+   {
+    "a": "Brutus",
+    "b": "Caesar",
+    "w": 23
+   },
+   {
+    "a": "Caesar",
+    "b": "Cassius",
+    "w": 19
+   },
+   {
+    "a": "Antony",
+    "b": "Caesar",
+    "w": 18
+   },
+   {
+    "a": "Brutus",
+    "b": "Noble",
+    "w": 18
+   },
+   {
+    "a": "Caesar",
+    "b": "Caesars",
+    "w": 18
+   },
+   {
+    "a": "Antony",
+    "b": "Brutus",
+    "w": 13
+   },
+   {
+    "a": "Caesar",
+    "b": "Caska",
+    "w": 12
+   },
+   {
+    "a": "Caesar",
+    "b": "Noble",
+    "w": 12
+   },
+   {
+    "a": "Antony",
+    "b": "Octauius",
+    "w": 12
+   },
+   {
+    "a": "Brutus",
+    "b": "Rome",
+    "w": 11
+   },
+   {
+    "a": "Brutus",
+    "b": "Caska",
+    "w": 10
+   },
+   {
+    "a": "Antony",
+    "b": "Cassius",
+    "w": 10
+   },
+   {
+    "a": "Caesar",
+    "b": "Rome",
+    "w": 10
+   },
+   {
+    "a": "Brutus",
+    "b": "Gods",
+    "w": 10
+   },
+   {
+    "a": "Antony",
+    "b": "Noble",
+    "w": 10
+   },
+   {
+    "a": "Cassius",
+    "b": "Noble",
+    "w": 9
+   },
+   {
+    "a": "Brutus",
+    "b": "Caesars",
+    "w": 9
+   },
+   {
+    "a": "Caska",
+    "b": "Cassius",
+    "w": 8
+   },
+   {
+    "a": "Cassius",
+    "b": "Gods",
+    "w": 8
+   },
+   {
+    "a": "Caesar",
+    "b": "Gods",
+    "w": 8
+   },
+   {
+    "a": "Brutus",
+    "b": "Messala",
+    "w": 8
+   },
+   {
+    "a": "Brutus",
+    "b": "Titinius",
+    "w": 7
+   },
+   {
+    "a": "Cassius",
+    "b": "Titinius",
+    "w": 7
+   },
+   {
+    "a": "Antony",
+    "b": "Caesars",
+    "w": 7
+   },
+   {
+    "a": "Cassius",
+    "b": "Rome",
+    "w": 6
+   },
+   {
+    "a": "Noble",
+    "b": "Rome",
+    "w": 6
+   },
+   {
+    "a": "Caesars",
+    "b": "Cassius",
+    "w": 6
+   },
+   {
+    "a": "Caesar",
+    "b": "Capitoll",
+    "w": 6
+   },
+   {
+    "a": "Messala",
+    "b": "Titinius",
+    "w": 6
+   },
+   {
+    "a": "Gods",
+    "b": "Noble",
+    "w": 5
+   },
+   {
+    "a": "Brutus",
+    "b": "Octauius",
+    "w": 5
+   },
+   {
+    "a": "Noble",
+    "b": "Titinius",
+    "w": 5
+   },
+   {
+    "a": "Cassius",
+    "b": "Messala",
+    "w": 5
+   },
+   {
+    "a": "Antony",
+    "b": "Caska",
+    "w": 4
+   },
+   {
+    "a": "Caesars",
+    "b": "Rome",
+    "w": 4
+   },
+   {
+    "a": "Caesars",
+    "b": "Noble",
+    "w": 4
+   },
+   {
+    "a": "Brutus",
+    "b": "Lucius",
+    "w": 4
+   },
+   {
+    "a": "Antony",
+    "b": "Rome",
+    "w": 4
+   },
+   {
+    "a": "Cassius",
+    "b": "Octauius",
+    "w": 4
+   },
+   {
+    "a": "Gods",
+    "b": "Rome",
+    "w": 3
+   },
+   {
+    "a": "Caska",
+    "b": "Gods",
+    "w": 3
+   },
+   {
+    "a": "Caesar",
+    "b": "Lucius",
+    "w": 3
+   },
+   {
+    "a": "Lucius",
+    "b": "Titinius",
+    "w": 3
+   },
+   {
+    "a": "Gods",
+    "b": "Titinius",
+    "w": 2
+   },
+   {
+    "a": "Caesars",
+    "b": "Capitoll",
+    "w": 2
+   },
+   {
+    "a": "Cassius",
+    "b": "Lucius",
+    "w": 2
+   },
+   {
+    "a": "Antony",
+    "b": "Gods",
+    "w": 2
+   },
+   {
+    "a": "Caesars",
+    "b": "Gods",
+    "w": 2
+   },
+   {
+    "a": "Caska",
+    "b": "Noble",
+    "w": 2
+   },
+   {
+    "a": "Caesar",
+    "b": "Octauius",
+    "w": 2
+   },
+   {
+    "a": "Octauius",
+    "b": "Rome",
+    "w": 2
+   },
+   {
+    "a": "Caesars",
+    "b": "Caska",
+    "w": 2
+   },
+   {
+    "a": "Messala",
+    "b": "Noble",
+    "w": 2
+   },
+   {
+    "a": "Lucius",
+    "b": "Noble",
+    "w": 2
+   },
+   {
+    "a": "Lucius",
+    "b": "Messala",
+    "w": 2
+   },
+   {
+    "a": "Antony",
+    "b": "Messala",
+    "w": 2
+   },
+   {
+    "a": "Messala",
+    "b": "Octauius",
+    "w": 2
+   }
+  ],
+  "method": "Name mentions; two characters are linked when named in the same paragraph (2+ times). Names found automatically: the most-named capitalised words, which can include places."
+ }
+}

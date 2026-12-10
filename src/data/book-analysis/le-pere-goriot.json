@@ -1,0 +1,920 @@
+{
+ "slug": "le-pere-goriot",
+ "source": {
+  "name": "Project Gutenberg",
+  "id": 1237,
+  "title": "Father Goriot",
+  "url": "https://www.gutenberg.org/ebooks/1237"
+ },
+ "method": "full-text",
+ "auto": true,
+ "role": "page",
+ "label": null,
+ "words": 104737,
+ "sentences": 5886,
+ "hours_silent": 7.0,
+ "hours_aloud": 11.6,
+ "difficulty": {
+  "fk_grade": 7.2,
+  "words_per_sentence": 17.8,
+  "median_sentence": 14.0,
+  "long_sentence_share": 0.081,
+  "syllables_per_word": 1.34
+ },
+ "sentence_hist": [
+  0.1631,
+  0.2078,
+  0.1733,
+  0.1363,
+  0.0977,
+  0.0686,
+  0.0795,
+  0.0396,
+  0.0341
+ ],
+ "dialogue_share": 0.395,
+ "generated": "2026-12-10",
+ "vocabulary": {
+  "unique_words": 8844,
+  "ttr_1000": 0.432,
+  "rare_share": 0.0457,
+  "distinctive": [
+   {
+    "w": "lodgers",
+    "n": 40
+   },
+   {
+    "w": "vermicelli",
+    "n": 22
+   },
+   {
+    "w": "francs",
+    "n": 143
+   },
+   {
+    "w": "boarders",
+    "n": 28
+   },
+   {
+    "w": "toilette",
+    "n": 8
+   },
+   {
+    "w": "livres",
+    "n": 10
+   },
+   {
+    "w": "portly",
+    "n": 8
+   },
+   {
+    "w": "waistcoat",
+    "n": 10
+   },
+   {
+    "w": "scoundrel",
+    "n": 11
+   },
+   {
+    "w": "mademoiselle",
+    "n": 15
+   },
+   {
+    "w": "insolent",
+    "n": 8
+   },
+   {
+    "w": "morrow",
+    "n": 38
+   },
+   {
+    "w": "exclaimed",
+    "n": 16
+   },
+   {
+    "w": "natures",
+    "n": 12
+   },
+   {
+    "w": "gazed",
+    "n": 8
+   },
+   {
+    "w": "lodging",
+    "n": 30
+   },
+   {
+    "w": "doubtless",
+    "n": 13
+   },
+   {
+    "w": "glances",
+    "n": 11
+   },
+   {
+    "w": "inquired",
+    "n": 9
+   },
+   {
+    "w": "mamma",
+    "n": 19
+   },
+   {
+    "w": "amazement",
+    "n": 9
+   },
+   {
+    "w": "grasped",
+    "n": 9
+   },
+   {
+    "w": "yonder",
+    "n": 8
+   },
+   {
+    "w": "cried",
+    "n": 131
+   }
+  ],
+  "words_to_know": [
+   {
+    "w": "lodgers",
+    "n": 40
+   },
+   {
+    "w": "boarders",
+    "n": 28
+   },
+   {
+    "w": "vermicelli",
+    "n": 22
+   },
+   {
+    "w": "exclaimed",
+    "n": 16
+   },
+   {
+    "w": "mademoiselle",
+    "n": 15
+   },
+   {
+    "w": "doubtless",
+    "n": 13
+   },
+   {
+    "w": "natures",
+    "n": 12
+   },
+   {
+    "w": "scoundrel",
+    "n": 11
+   },
+   {
+    "w": "lighted",
+    "n": 11
+   },
+   {
+    "w": "glances",
+    "n": 11
+   },
+   {
+    "w": "waistcoat",
+    "n": 10
+   },
+   {
+    "w": "livres",
+    "n": 10
+   },
+   {
+    "w": "inquired",
+    "n": 9
+   },
+   {
+    "w": "hurried",
+    "n": 9
+   },
+   {
+    "w": "grasped",
+    "n": 9
+   },
+   {
+    "w": "franc",
+    "n": 9
+   },
+   {
+    "w": "amazement",
+    "n": 9
+   },
+   {
+    "w": "yonder",
+    "n": 8
+   },
+   {
+    "w": "toilette",
+    "n": 8
+   },
+   {
+    "w": "spoons",
+    "n": 8
+   },
+   {
+    "w": "shone",
+    "n": 8
+   },
+   {
+    "w": "portly",
+    "n": 8
+   },
+   {
+    "w": "insolent",
+    "n": 8
+   },
+   {
+    "w": "gazed",
+    "n": 8
+   },
+   {
+    "w": "wretch",
+    "n": 7
+   },
+   {
+    "w": "uttered",
+    "n": 7
+   },
+   {
+    "w": "trifle",
+    "n": 7
+   },
+   {
+    "w": "splendor",
+    "n": 7
+   },
+   {
+    "w": "scruples",
+    "n": 7
+   },
+   {
+    "w": "mingled",
+    "n": 7
+   }
+  ]
+ },
+ "chapters": [
+  {
+   "n": 1,
+   "label": "Whole book",
+   "title": null,
+   "words": 104737,
+   "aloud_min": 698,
+   "silent_min": 419
+  }
+ ],
+ "first_line": "To the great and illustrious Geoffroy Saint-Hilaire, a token of admiration for his works and genius.",
+ "arc": {
+  "points": [
+   -0.766,
+   -0.699,
+   -0.621,
+   -0.493,
+   -0.392,
+   -0.242,
+   -0.05,
+   0.042,
+   0.096,
+   0.146,
+   0.19,
+   0.213,
+   0.129,
+   0.015,
+   -0.061,
+   -0.137,
+   -0.164,
+   -0.172,
+   -0.141,
+   -0.087,
+   -0.051,
+   0.054,
+   0.266,
+   0.428,
+   0.584,
+   0.736,
+   0.882,
+   0.974,
+   1.018,
+   1.072,
+   1.102,
+   1.006,
+   0.938,
+   0.892,
+   0.852,
+   0.842,
+   0.87,
+   0.919,
+   1.018,
+   1.119,
+   1.296,
+   1.429,
+   1.495,
+   1.509,
+   1.491,
+   1.492,
+   1.487,
+   1.396,
+   1.283,
+   1.106,
+   0.973,
+   0.861,
+   0.817,
+   0.783,
+   0.662,
+   0.537,
+   0.47,
+   0.431,
+   0.409,
+   0.361,
+   0.327,
+   0.214,
+   0.074,
+   -0.031,
+   -0.126,
+   -0.233,
+   -0.332,
+   -0.422,
+   -0.412,
+   -0.396,
+   -0.293,
+   -0.175,
+   -0.052,
+   0.052,
+   0.088,
+   0.074,
+   0.084,
+   -0.068,
+   -0.245,
+   -0.427,
+   -0.581,
+   -0.715,
+   -0.841,
+   -0.894,
+   -0.89,
+   -0.916,
+   -0.894,
+   -0.88,
+   -0.928,
+   -1.048,
+   -1.205,
+   -1.399,
+   -1.612,
+   -1.881,
+   -2.16,
+   -2.41,
+   -2.561,
+   -2.71,
+   -2.834,
+   -2.959
+  ],
+  "chapter_marks": [
+   0.0
+  ],
+  "method": "VADER sentence sentiment, 100 equal slices, smoothed, z-scored"
+ },
+ "cast": {
+  "nodes": [
+   {
+    "id": "Eugene",
+    "mentions": 444,
+    "first_chapter": 1,
+    "by_chapter": [
+     444
+    ]
+   },
+   {
+    "id": "Mme",
+    "mentions": 411,
+    "first_chapter": 1,
+    "by_chapter": [
+     411
+    ]
+   },
+   {
+    "id": "Goriot",
+    "mentions": 293,
+    "first_chapter": 1,
+    "by_chapter": [
+     293
+    ]
+   },
+   {
+    "id": "Rastignac",
+    "mentions": 213,
+    "first_chapter": 1,
+    "by_chapter": [
+     213
+    ]
+   },
+   {
+    "id": "Vautrin",
+    "mentions": 197,
+    "first_chapter": 1,
+    "by_chapter": [
+     197
+    ]
+   },
+   {
+    "id": "Paris",
+    "mentions": 116,
+    "first_chapter": 1,
+    "by_chapter": [
+     116
+    ]
+   },
+   {
+    "id": "Nucingen",
+    "mentions": 115,
+    "first_chapter": 1,
+    "by_chapter": [
+     115
+    ]
+   },
+   {
+    "id": "Beauseant",
+    "mentions": 107,
+    "first_chapter": 1,
+    "by_chapter": [
+     107
+    ]
+   },
+   {
+    "id": "Delphine",
+    "mentions": 106,
+    "first_chapter": 1,
+    "by_chapter": [
+     106
+    ]
+   },
+   {
+    "id": "Mlle",
+    "mentions": 101,
+    "first_chapter": 1,
+    "by_chapter": [
+     101
+    ]
+   },
+   {
+    "id": "Restaud",
+    "mentions": 92,
+    "first_chapter": 1,
+    "by_chapter": [
+     92
+    ]
+   },
+   {
+    "id": "Poiret",
+    "mentions": 82,
+    "first_chapter": 1,
+    "by_chapter": [
+     82
+    ]
+   },
+   {
+    "id": "Sylvie",
+    "mentions": 82,
+    "first_chapter": 1,
+    "by_chapter": [
+     82
+    ]
+   },
+   {
+    "id": "Rue",
+    "mentions": 62,
+    "first_chapter": 1,
+    "by_chapter": [
+     62
+    ]
+   }
+  ],
+  "edges": [
+   {
+    "a": "Eugene",
+    "b": "Mme",
+    "w": 99
+   },
+   {
+    "a": "Mme",
+    "b": "Nucingen",
+    "w": 77
+   },
+   {
+    "a": "Beauseant",
+    "b": "Mme",
+    "w": 75
+   },
+   {
+    "a": "Eugene",
+    "b": "Goriot",
+    "w": 74
+   },
+   {
+    "a": "Eugene",
+    "b": "Rastignac",
+    "w": 64
+   },
+   {
+    "a": "Goriot",
+    "b": "Mme",
+    "w": 57
+   },
+   {
+    "a": "Mme",
+    "b": "Restaud",
+    "w": 51
+   },
+   {
+    "a": "Mme",
+    "b": "Rastignac",
+    "w": 50
+   },
+   {
+    "a": "Eugene",
+    "b": "Nucingen",
+    "w": 45
+   },
+   {
+    "a": "Beauseant",
+    "b": "Eugene",
+    "w": 43
+   },
+   {
+    "a": "Eugene",
+    "b": "Vautrin",
+    "w": 43
+   },
+   {
+    "a": "Mme",
+    "b": "Paris",
+    "w": 37
+   },
+   {
+    "a": "Goriot",
+    "b": "Rastignac",
+    "w": 37
+   },
+   {
+    "a": "Mlle",
+    "b": "Mme",
+    "w": 30
+   },
+   {
+    "a": "Eugene",
+    "b": "Paris",
+    "w": 30
+   },
+   {
+    "a": "Rastignac",
+    "b": "Vautrin",
+    "w": 30
+   },
+   {
+    "a": "Mme",
+    "b": "Vautrin",
+    "w": 29
+   },
+   {
+    "a": "Nucingen",
+    "b": "Rastignac",
+    "w": 29
+   },
+   {
+    "a": "Delphine",
+    "b": "Eugene",
+    "w": 27
+   },
+   {
+    "a": "Goriot",
+    "b": "Vautrin",
+    "w": 26
+   },
+   {
+    "a": "Mlle",
+    "b": "Vautrin",
+    "w": 26
+   },
+   {
+    "a": "Paris",
+    "b": "Rastignac",
+    "w": 25
+   },
+   {
+    "a": "Eugene",
+    "b": "Restaud",
+    "w": 25
+   },
+   {
+    "a": "Mme",
+    "b": "Sylvie",
+    "w": 23
+   },
+   {
+    "a": "Beauseant",
+    "b": "Paris",
+    "w": 22
+   },
+   {
+    "a": "Goriot",
+    "b": "Nucingen",
+    "w": 21
+   },
+   {
+    "a": "Mlle",
+    "b": "Poiret",
+    "w": 20
+   },
+   {
+    "a": "Delphine",
+    "b": "Goriot",
+    "w": 20
+   },
+   {
+    "a": "Goriot",
+    "b": "Restaud",
+    "w": 19
+   },
+   {
+    "a": "Delphine",
+    "b": "Mme",
+    "w": 19
+   },
+   {
+    "a": "Beauseant",
+    "b": "Rastignac",
+    "w": 18
+   },
+   {
+    "a": "Delphine",
+    "b": "Nucingen",
+    "w": 18
+   },
+   {
+    "a": "Eugene",
+    "b": "Mlle",
+    "w": 18
+   },
+   {
+    "a": "Goriot",
+    "b": "Rue",
+    "w": 17
+   },
+   {
+    "a": "Nucingen",
+    "b": "Paris",
+    "w": 17
+   },
+   {
+    "a": "Mme",
+    "b": "Rue",
+    "w": 15
+   },
+   {
+    "a": "Beauseant",
+    "b": "Nucingen",
+    "w": 15
+   },
+   {
+    "a": "Eugene",
+    "b": "Sylvie",
+    "w": 14
+   },
+   {
+    "a": "Nucingen",
+    "b": "Restaud",
+    "w": 14
+   },
+   {
+    "a": "Delphine",
+    "b": "Rastignac",
+    "w": 14
+   },
+   {
+    "a": "Paris",
+    "b": "Rue",
+    "w": 13
+   },
+   {
+    "a": "Goriot",
+    "b": "Mlle",
+    "w": 13
+   },
+   {
+    "a": "Rastignac",
+    "b": "Restaud",
+    "w": 12
+   },
+   {
+    "a": "Paris",
+    "b": "Restaud",
+    "w": 12
+   },
+   {
+    "a": "Beauseant",
+    "b": "Restaud",
+    "w": 12
+   },
+   {
+    "a": "Goriot",
+    "b": "Paris",
+    "w": 11
+   },
+   {
+    "a": "Mme",
+    "b": "Poiret",
+    "w": 11
+   },
+   {
+    "a": "Poiret",
+    "b": "Vautrin",
+    "w": 11
+   },
+   {
+    "a": "Rastignac",
+    "b": "Rue",
+    "w": 11
+   },
+   {
+    "a": "Sylvie",
+    "b": "Vautrin",
+    "w": 11
+   },
+   {
+    "a": "Delphine",
+    "b": "Paris",
+    "w": 11
+   },
+   {
+    "a": "Delphine",
+    "b": "Rue",
+    "w": 9
+   },
+   {
+    "a": "Mlle",
+    "b": "Rastignac",
+    "w": 9
+   },
+   {
+    "a": "Goriot",
+    "b": "Sylvie",
+    "w": 8
+   },
+   {
+    "a": "Beauseant",
+    "b": "Goriot",
+    "w": 8
+   },
+   {
+    "a": "Eugene",
+    "b": "Rue",
+    "w": 8
+   },
+   {
+    "a": "Paris",
+    "b": "Vautrin",
+    "w": 8
+   },
+   {
+    "a": "Rastignac",
+    "b": "Sylvie",
+    "w": 8
+   },
+   {
+    "a": "Goriot",
+    "b": "Poiret",
+    "w": 7
+   },
+   {
+    "a": "Restaud",
+    "b": "Rue",
+    "w": 7
+   },
+   {
+    "a": "Nucingen",
+    "b": "Rue",
+    "w": 7
+   },
+   {
+    "a": "Mlle",
+    "b": "Paris",
+    "w": 6
+   },
+   {
+    "a": "Nucingen",
+    "b": "Vautrin",
+    "w": 6
+   },
+   {
+    "a": "Beauseant",
+    "b": "Rue",
+    "w": 5
+   },
+   {
+    "a": "Mlle",
+    "b": "Sylvie",
+    "w": 5
+   },
+   {
+    "a": "Delphine",
+    "b": "Restaud",
+    "w": 5
+   },
+   {
+    "a": "Rue",
+    "b": "Vautrin",
+    "w": 4
+   },
+   {
+    "a": "Beauseant",
+    "b": "Mlle",
+    "w": 4
+   },
+   {
+    "a": "Mlle",
+    "b": "Nucingen",
+    "w": 4
+   },
+   {
+    "a": "Paris",
+    "b": "Sylvie",
+    "w": 3
+   },
+   {
+    "a": "Poiret",
+    "b": "Sylvie",
+    "w": 3
+   },
+   {
+    "a": "Restaud",
+    "b": "Vautrin",
+    "w": 3
+   },
+   {
+    "a": "Beauseant",
+    "b": "Delphine",
+    "w": 3
+   },
+   {
+    "a": "Delphine",
+    "b": "Vautrin",
+    "w": 3
+   },
+   {
+    "a": "Rue",
+    "b": "Sylvie",
+    "w": 3
+   },
+   {
+    "a": "Nucingen",
+    "b": "Sylvie",
+    "w": 3
+   },
+   {
+    "a": "Restaud",
+    "b": "Sylvie",
+    "w": 3
+   },
+   {
+    "a": "Mlle",
+    "b": "Rue",
+    "w": 2
+   },
+   {
+    "a": "Eugene",
+    "b": "Poiret",
+    "w": 2
+   },
+   {
+    "a": "Poiret",
+    "b": "Restaud",
+    "w": 2
+   },
+   {
+    "a": "Mlle",
+    "b": "Restaud",
+    "w": 2
+   },
+   {
+    "a": "Beauseant",
+    "b": "Vautrin",
+    "w": 2
+   },
+   {
+    "a": "Poiret",
+    "b": "Rastignac",
+    "w": 2
+   },
+   {
+    "a": "Poiret",
+    "b": "Rue",
+    "w": 2
+   }
+  ],
+  "method": "Name mentions; two characters are linked when named in the same paragraph (2+ times). Names found automatically: the most-named capitalised words, which can include places."
+ }
+}

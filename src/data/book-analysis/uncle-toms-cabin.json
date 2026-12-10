@@ -1,0 +1,1722 @@
+{
+ "slug": "uncle-toms-cabin",
+ "source": {
+  "name": "Project Gutenberg",
+  "id": 203,
+  "title": "Uncle Tom's Cabin",
+  "url": "https://www.gutenberg.org/ebooks/203"
+ },
+ "method": "full-text",
+ "auto": true,
+ "role": "page",
+ "label": null,
+ "words": 183216,
+ "sentences": 8874,
+ "hours_silent": 12.2,
+ "hours_aloud": 20.4,
+ "difficulty": {
+  "fk_grade": 8.1,
+  "words_per_sentence": 20.6,
+  "median_sentence": 17.0,
+  "long_sentence_share": 0.108,
+  "syllables_per_word": 1.33
+ },
+ "sentence_hist": [
+  0.0863,
+  0.2045,
+  0.1768,
+  0.143,
+  0.1124,
+  0.0819,
+  0.0952,
+  0.0461,
+  0.0538
+ ],
+ "dialogue_share": 0.458,
+ "generated": "2026-12-10",
+ "vocabulary": {
+  "unique_words": 11717,
+  "ttr_1000": 0.436,
+  "rare_share": 0.0413,
+  "distinctive": [
+   {
+    "w": "gwine",
+    "n": 27
+   },
+   {
+    "w": "telled",
+    "n": 17
+   },
+   {
+    "w": "spects",
+    "n": 9
+   },
+   {
+    "w": "sartin",
+    "n": 12
+   },
+   {
+    "w": "allers",
+    "n": 19
+   },
+   {
+    "w": "gayly",
+    "n": 8
+   },
+   {
+    "w": "cotch",
+    "n": 12
+   },
+   {
+    "w": "quadroon",
+    "n": 10
+   },
+   {
+    "w": "whar",
+    "n": 12
+   },
+   {
+    "w": "clar",
+    "n": 14
+   },
+   {
+    "w": "arter",
+    "n": 14
+   },
+   {
+    "w": "sullenly",
+    "n": 9
+   },
+   {
+    "w": "crape",
+    "n": 10
+   },
+   {
+    "w": "jist",
+    "n": 22
+   },
+   {
+    "w": "verandah",
+    "n": 47
+   },
+   {
+    "w": "doleful",
+    "n": 8
+   },
+   {
+    "w": "mournfully",
+    "n": 9
+   },
+   {
+    "w": "busied",
+    "n": 11
+   },
+   {
+    "w": "thar",
+    "n": 45
+   },
+   {
+    "w": "agin",
+    "n": 17
+   },
+   {
+    "w": "niggers",
+    "n": 67
+   },
+   {
+    "w": "mulatto",
+    "n": 23
+   },
+   {
+    "w": "glided",
+    "n": 18
+   },
+   {
+    "w": "earnestness",
+    "n": 14
+   }
+  ],
+  "words_to_know": [
+   {
+    "w": "niggers",
+    "n": 67
+   },
+   {
+    "w": "verandah",
+    "n": 47
+   },
+   {
+    "w": "bosom",
+    "n": 38
+   },
+   {
+    "w": "earnestly",
+    "n": 31
+   },
+   {
+    "w": "negroes",
+    "n": 27
+   },
+   {
+    "w": "garret",
+    "n": 25
+   },
+   {
+    "w": "handkerchief",
+    "n": 24
+   },
+   {
+    "w": "mulatto",
+    "n": 23
+   },
+   {
+    "w": "fugitives",
+    "n": 19
+   },
+   {
+    "w": "glided",
+    "n": 18
+   },
+   {
+    "w": "anxiously",
+    "n": 18
+   },
+   {
+    "w": "natured",
+    "n": 17
+   },
+   {
+    "w": "feller",
+    "n": 17
+   },
+   {
+    "w": "aunty",
+    "n": 17
+   },
+   {
+    "w": "thoughtfully",
+    "n": 15
+   },
+   {
+    "w": "groaning",
+    "n": 15
+   },
+   {
+    "w": "sobbed",
+    "n": 14
+   },
+   {
+    "w": "roused",
+    "n": 14
+   },
+   {
+    "w": "mingled",
+    "n": 14
+   },
+   {
+    "w": "horrid",
+    "n": 14
+   },
+   {
+    "w": "earnestness",
+    "n": 14
+   },
+   {
+    "w": "trembling",
+    "n": 13
+   },
+   {
+    "w": "pears",
+    "n": 13
+   },
+   {
+    "w": "despairing",
+    "n": 13
+   },
+   {
+    "w": "swamps",
+    "n": 12
+   },
+   {
+    "w": "natur",
+    "n": 12
+   },
+   {
+    "w": "indignation",
+    "n": 12
+   },
+   {
+    "w": "hurried",
+    "n": 12
+   },
+   {
+    "w": "heathen",
+    "n": 12
+   },
+   {
+    "w": "hearn",
+    "n": 12
+   }
+  ]
+ },
+ "chapters": [
+  {
+   "n": 1,
+   "label": "CHAPTER I",
+   "title": null,
+   "words": 4156,
+   "aloud_min": 28,
+   "silent_min": 17
+  },
+  {
+   "n": 2,
+   "label": "CHAPTER II",
+   "title": "The Mother",
+   "words": 1249,
+   "aloud_min": 8,
+   "silent_min": 5
+  },
+  {
+   "n": 3,
+   "label": "CHAPTER III",
+   "title": "The Husband and Father",
+   "words": 2138,
+   "aloud_min": 14,
+   "silent_min": 9
+  },
+  {
+   "n": 4,
+   "label": "CHAPTER IV",
+   "title": "An Evening in Uncle Tom’s Cabin",
+   "words": 4736,
+   "aloud_min": 32,
+   "silent_min": 19
+  },
+  {
+   "n": 5,
+   "label": "CHAPTER V",
+   "title": "Showing the Feelings of Living Property on Changing Owners",
+   "words": 3638,
+   "aloud_min": 24,
+   "silent_min": 15
+  },
+  {
+   "n": 6,
+   "label": "CHAPTER VI",
+   "title": "Discovery",
+   "words": 3661,
+   "aloud_min": 24,
+   "silent_min": 15
+  },
+  {
+   "n": 7,
+   "label": "CHAPTER VII",
+   "title": "The Mother’s Struggle",
+   "words": 5340,
+   "aloud_min": 36,
+   "silent_min": 21
+  },
+  {
+   "n": 8,
+   "label": "CHAPTER VIII",
+   "title": "Eliza’s Escape",
+   "words": 6526,
+   "aloud_min": 44,
+   "silent_min": 26
+  },
+  {
+   "n": 9,
+   "label": "CHAPTER IX",
+   "title": null,
+   "words": 6820,
+   "aloud_min": 45,
+   "silent_min": 27
+  },
+  {
+   "n": 10,
+   "label": "CHAPTER X",
+   "title": "The Property Is Carried Off",
+   "words": 4079,
+   "aloud_min": 27,
+   "silent_min": 16
+  },
+  {
+   "n": 11,
+   "label": "CHAPTER XI",
+   "title": "In Which Property Gets into an Improper State of Mind",
+   "words": 5732,
+   "aloud_min": 38,
+   "silent_min": 23
+  },
+  {
+   "n": 12,
+   "label": "CHAPTER XII",
+   "title": "Select Incident of Lawful Trade",
+   "words": 6866,
+   "aloud_min": 46,
+   "silent_min": 27
+  },
+  {
+   "n": 13,
+   "label": "CHAPTER XIII",
+   "title": "The Quaker Settlement",
+   "words": 3590,
+   "aloud_min": 24,
+   "silent_min": 14
+  },
+  {
+   "n": 14,
+   "label": "CHAPTER XIV",
+   "title": "Evangeline",
+   "words": 4181,
+   "aloud_min": 28,
+   "silent_min": 17
+  },
+  {
+   "n": 15,
+   "label": "CHAPTER XV",
+   "title": "Of Tom’s New Master, and Various Other Matters",
+   "words": 6561,
+   "aloud_min": 44,
+   "silent_min": 26
+  },
+  {
+   "n": 16,
+   "label": "CHAPTER XVI",
+   "title": "Tom’s Mistress and Her Opinions",
+   "words": 7567,
+   "aloud_min": 50,
+   "silent_min": 30
+  },
+  {
+   "n": 17,
+   "label": "CHAPTER XVII",
+   "title": "The Freeman’s Defence",
+   "words": 7038,
+   "aloud_min": 47,
+   "silent_min": 28
+  },
+  {
+   "n": 18,
+   "label": "CHAPTER XVIII",
+   "title": "Miss Ophelia’s Experiences and Opinions",
+   "words": 6460,
+   "aloud_min": 43,
+   "silent_min": 26
+  },
+  {
+   "n": 19,
+   "label": "CHAPTER XIX",
+   "title": "Miss Ophelia’s Experiences and Opinions Continued",
+   "words": 8346,
+   "aloud_min": 56,
+   "silent_min": 33
+  },
+  {
+   "n": 20,
+   "label": "CHAPTER XX",
+   "title": "Topsy",
+   "words": 5912,
+   "aloud_min": 39,
+   "silent_min": 24
+  },
+  {
+   "n": 21,
+   "label": "CHAPTER XXI",
+   "title": "Kentuck",
+   "words": 1864,
+   "aloud_min": 12,
+   "silent_min": 7
+  },
+  {
+   "n": 22,
+   "label": "CHAPTER XXII",
+   "title": "“The Grass Withereth—the Flower Fadeth”",
+   "words": 2792,
+   "aloud_min": 19,
+   "silent_min": 11
+  },
+  {
+   "n": 23,
+   "label": "CHAPTER XXIII",
+   "title": "Henrique",
+   "words": 2954,
+   "aloud_min": 20,
+   "silent_min": 12
+  },
+  {
+   "n": 24,
+   "label": "CHAPTER XXIV",
+   "title": "Foreshadowings",
+   "words": 2604,
+   "aloud_min": 17,
+   "silent_min": 10
+  },
+  {
+   "n": 25,
+   "label": "CHAPTER XXV",
+   "title": "The Little Evangelist",
+   "words": 1927,
+   "aloud_min": 13,
+   "silent_min": 8
+  },
+  {
+   "n": 26,
+   "label": "CHAPTER XXVI",
+   "title": "Death",
+   "words": 5207,
+   "aloud_min": 35,
+   "silent_min": 21
+  },
+  {
+   "n": 27,
+   "label": "CHAPTER XXVII",
+   "title": "“This Is the Last of Earth”[1]",
+   "words": 2997,
+   "aloud_min": 20,
+   "silent_min": 12
+  },
+  {
+   "n": 28,
+   "label": "CHAPTER XXVIII",
+   "title": "Reunion",
+   "words": 5792,
+   "aloud_min": 39,
+   "silent_min": 23
+  },
+  {
+   "n": 29,
+   "label": "CHAPTER XXIX",
+   "title": "The Unprotected",
+   "words": 3042,
+   "aloud_min": 20,
+   "silent_min": 12
+  },
+  {
+   "n": 30,
+   "label": "CHAPTER XXX",
+   "title": "The Slave Warehouse",
+   "words": 4044,
+   "aloud_min": 27,
+   "silent_min": 16
+  },
+  {
+   "n": 31,
+   "label": "CHAPTER XXXI",
+   "title": "The Middle Passage",
+   "words": 2442,
+   "aloud_min": 16,
+   "silent_min": 10
+  },
+  {
+   "n": 32,
+   "label": "CHAPTER XXXII",
+   "title": "Dark Places",
+   "words": 3358,
+   "aloud_min": 22,
+   "silent_min": 13
+  },
+  {
+   "n": 33,
+   "label": "CHAPTER XXXIII",
+   "title": "Cassy",
+   "words": 2908,
+   "aloud_min": 19,
+   "silent_min": 12
+  },
+  {
+   "n": 34,
+   "label": "CHAPTER XXXIV",
+   "title": "The Quadroon’s Story",
+   "words": 4792,
+   "aloud_min": 32,
+   "silent_min": 19
+  },
+  {
+   "n": 35,
+   "label": "CHAPTER XXXV",
+   "title": "The Tokens",
+   "words": 2510,
+   "aloud_min": 17,
+   "silent_min": 10
+  },
+  {
+   "n": 36,
+   "label": "CHAPTER XXXVI",
+   "title": "Emmeline and Cassy",
+   "words": 2602,
+   "aloud_min": 17,
+   "silent_min": 10
+  },
+  {
+   "n": 37,
+   "label": "CHAPTER XXXVII",
+   "title": "Liberty",
+   "words": 2533,
+   "aloud_min": 17,
+   "silent_min": 10
+  },
+  {
+   "n": 38,
+   "label": "CHAPTER XXXVIII",
+   "title": "The Victory",
+   "words": 4087,
+   "aloud_min": 27,
+   "silent_min": 16
+  },
+  {
+   "n": 39,
+   "label": "CHAPTER XXXIX",
+   "title": "The Stratagem",
+   "words": 3890,
+   "aloud_min": 26,
+   "silent_min": 16
+  },
+  {
+   "n": 40,
+   "label": "CHAPTER XL",
+   "title": "The Martyr",
+   "words": 2681,
+   "aloud_min": 18,
+   "silent_min": 11
+  },
+  {
+   "n": 41,
+   "label": "CHAPTER XLI",
+   "title": "The Young Master",
+   "words": 2498,
+   "aloud_min": 17,
+   "silent_min": 10
+  },
+  {
+   "n": 42,
+   "label": "CHAPTER XLII",
+   "title": "An Authentic Ghost Story",
+   "words": 2527,
+   "aloud_min": 17,
+   "silent_min": 10
+  },
+  {
+   "n": 43,
+   "label": "CHAPTER XLIII",
+   "title": "Results",
+   "words": 3289,
+   "aloud_min": 22,
+   "silent_min": 13
+  },
+  {
+   "n": 44,
+   "label": "CHAPTER XLIV",
+   "title": "The Liberator",
+   "words": 1444,
+   "aloud_min": 10,
+   "silent_min": 6
+  },
+  {
+   "n": 45,
+   "label": "CHAPTER XLV",
+   "title": "Concluding Remarks",
+   "words": 3836,
+   "aloud_min": 26,
+   "silent_min": 15
+  }
+ ],
+ "first_line": "In Which the Reader Is Introduced to a Man of Humanity",
+ "arc": {
+  "points": [
+   1.255,
+   1.175,
+   1.119,
+   1.044,
+   0.996,
+   0.915,
+   0.799,
+   0.65,
+   0.532,
+   0.442,
+   0.365,
+   0.311,
+   0.319,
+   0.293,
+   0.268,
+   0.308,
+   0.398,
+   0.478,
+   0.558,
+   0.652,
+   0.7,
+   0.682,
+   0.764,
+   0.893,
+   0.983,
+   1.041,
+   1.09,
+   1.131,
+   1.227,
+   1.354,
+   1.496,
+   1.501,
+   1.45,
+   1.359,
+   1.318,
+   1.256,
+   1.184,
+   1.024,
+   0.854,
+   0.728,
+   0.644,
+   0.537,
+   0.437,
+   0.274,
+   0.1,
+   -0.059,
+   -0.183,
+   -0.331,
+   -0.519,
+   -0.659,
+   -0.663,
+   -0.629,
+   -0.576,
+   -0.432,
+   -0.285,
+   -0.118,
+   0.087,
+   0.343,
+   0.556,
+   0.623,
+   0.696,
+   0.737,
+   0.682,
+   0.571,
+   0.424,
+   0.274,
+   0.059,
+   -0.139,
+   -0.298,
+   -0.535,
+   -0.733,
+   -0.908,
+   -1.051,
+   -1.14,
+   -1.282,
+   -1.458,
+   -1.67,
+   -1.845,
+   -1.894,
+   -1.922,
+   -1.929,
+   -1.901,
+   -1.944,
+   -1.939,
+   -1.843,
+   -1.703,
+   -1.609,
+   -1.569,
+   -1.537,
+   -1.457,
+   -1.358,
+   -1.201,
+   -1.03,
+   -0.841,
+   -0.626,
+   -0.333,
+   -0.185,
+   -0.017,
+   0.129,
+   0.264
+  ],
+  "chapter_marks": [
+   0.0,
+   2.27,
+   2.95,
+   4.12,
+   6.7,
+   8.69,
+   10.69,
+   13.6,
+   17.16,
+   20.88,
+   23.11,
+   26.24,
+   29.99,
+   31.95,
+   34.23,
+   37.81,
+   41.94,
+   45.78,
+   49.31,
+   53.86,
+   57.09,
+   58.11,
+   59.63,
+   61.24,
+   62.66,
+   63.72,
+   66.56,
+   68.19,
+   71.35,
+   73.01,
+   75.22,
+   76.55,
+   78.39,
+   79.98,
+   82.59,
+   83.96,
+   85.38,
+   86.76,
+   88.99,
+   91.12,
+   92.58,
+   93.94,
+   95.32,
+   97.12,
+   97.91
+  ],
+  "method": "VADER sentence sentiment, 100 equal slices, smoothed, z-scored"
+ },
+ "cast": {
+  "nodes": [
+   {
+    "id": "Tom",
+    "mentions": 769,
+    "first_chapter": 1,
+    "by_chapter": [
+     19,
+     0,
+     2,
+     23,
+     17,
+     3,
+     10,
+     40,
+     1,
+     44,
+     0,
+     28,
+     0,
+     37,
+     16,
+     17,
+     20,
+     44,
+     20,
+     0,
+     7,
+     27,
+     4,
+     5,
+     2,
+     28,
+     39,
+     45,
+     16,
+     21,
+     23,
+     20,
+     39,
+     27,
+     3,
+     20,
+     15,
+     44,
+     1,
+     25,
+     11,
+     3,
+     0,
+     1,
+     2
+    ]
+   },
+   {
+    "id": "George",
+    "mentions": 336,
+    "first_chapter": 2,
+    "by_chapter": [
+     0,
+     10,
+     18,
+     36,
+     0,
+     0,
+     1,
+     0,
+     0,
+     29,
+     55,
+     0,
+     9,
+     1,
+     0,
+     0,
+     59,
+     0,
+     2,
+     0,
+     7,
+     3,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     22,
+     0,
+     0,
+     0,
+     33,
+     22,
+     16,
+     13,
+     0
+    ]
+   },
+   {
+    "id": "Eva",
+    "mentions": 312,
+    "first_chapter": 14,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     11,
+     22,
+     35,
+     0,
+     3,
+     21,
+     16,
+     0,
+     38,
+     22,
+     29,
+     18,
+     57,
+     20,
+     13,
+     3,
+     0,
+     3,
+     1,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "id": "Ophelia",
+    "mentions": 306,
+    "first_chapter": 15,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     30,
+     36,
+     0,
+     24,
+     33,
+     65,
+     0,
+     4,
+     0,
+     3,
+     15,
+     16,
+     9,
+     40,
+     23,
+     1,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     1,
+     0,
+     0,
+     3,
+     0,
+     3,
+     0,
+     0
+    ]
+   },
+   {
+    "id": "Mas",
+    "mentions": 282,
+    "first_chapter": 3,
+    "by_chapter": [
+     0,
+     0,
+     6,
+     24,
+     3,
+     17,
+     23,
+     12,
+     1,
+     22,
+     6,
+     12,
+     0,
+     4,
+     4,
+     0,
+     0,
+     16,
+     2,
+     10,
+     6,
+     0,
+     3,
+     0,
+     1,
+     1,
+     21,
+     15,
+     2,
+     4,
+     3,
+     5,
+     14,
+     1,
+     1,
+     4,
+     0,
+     4,
+     1,
+     9,
+     13,
+     0,
+     0,
+     10,
+     2
+    ]
+   },
+   {
+    "id": "Legree",
+    "mentions": 213,
+    "first_chapter": 30,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     1,
+     7,
+     16,
+     21,
+     0,
+     34,
+     24,
+     0,
+     16,
+     48,
+     23,
+     14,
+     8,
+     0,
+     0,
+     1
+    ]
+   },
+   {
+    "id": "Haley",
+    "mentions": 190,
+    "first_chapter": 1,
+    "by_chapter": [
+     14,
+     0,
+     0,
+     2,
+     6,
+     30,
+     24,
+     46,
+     0,
+     18,
+     0,
+     44,
+     0,
+     6,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "id": "Cassy",
+    "mentions": 170,
+    "first_chapter": 33,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     5,
+     8,
+     10,
+     30,
+     0,
+     16,
+     60,
+     14,
+     1,
+     17,
+     8,
+     0,
+     1
+    ]
+   },
+   {
+    "id": "Eliza",
+    "mentions": 159,
+    "first_chapter": 1,
+    "by_chapter": [
+     11,
+     5,
+     19,
+     0,
+     18,
+     3,
+     16,
+     4,
+     4,
+     0,
+     0,
+     0,
+     20,
+     0,
+     0,
+     0,
+     29,
+     0,
+     0,
+     0,
+     0,
+     1,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     16,
+     0,
+     0,
+     0,
+     0,
+     0,
+     12,
+     0,
+     1
+    ]
+   },
+   {
+    "id": "Marie",
+    "mentions": 158,
+    "first_chapter": 15,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     10,
+     59,
+     0,
+     7,
+     5,
+     0,
+     0,
+     4,
+     0,
+     6,
+     10,
+     15,
+     7,
+     8,
+     26,
+     1,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "id": "Chloe",
+    "mentions": 143,
+    "first_chapter": 4,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     38,
+     5,
+     1,
+     11,
+     8,
+     0,
+     27,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     2,
+     1,
+     0,
+     32,
+     1,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     1,
+     0,
+     0,
+     16,
+     0
+    ]
+   },
+   {
+    "id": "Topsy",
+    "mentions": 133,
+    "first_chapter": 20,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     72,
+     0,
+     4,
+     0,
+     0,
+     18,
+     19,
+     7,
+     11,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     2,
+     0,
+     0
+    ]
+   },
+   {
+    "id": "Sam",
+    "mentions": 129,
+    "first_chapter": 6,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     50,
+     34,
+     39,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     1,
+     0,
+     0,
+     4,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     1,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "id": "Andy",
+    "mentions": 79,
+    "first_chapter": 6,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     38,
+     27,
+     14,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   }
+  ],
+  "edges": [
+   {
+    "a": "Mas",
+    "b": "Tom",
+    "w": 59
+   },
+   {
+    "a": "Eva",
+    "b": "Tom",
+    "w": 52
+   },
+   {
+    "a": "George",
+    "b": "Mas",
+    "w": 51
+   },
+   {
+    "a": "Legree",
+    "b": "Tom",
+    "w": 43
+   },
+   {
+    "a": "George",
+    "b": "Tom",
+    "w": 41
+   },
+   {
+    "a": "Andy",
+    "b": "Sam",
+    "w": 40
+   },
+   {
+    "a": "Ophelia",
+    "b": "Topsy",
+    "w": 36
+   },
+   {
+    "a": "Cassy",
+    "b": "Legree",
+    "w": 31
+   },
+   {
+    "a": "Eliza",
+    "b": "George",
+    "w": 29
+   },
+   {
+    "a": "Eva",
+    "b": "Ophelia",
+    "w": 29
+   },
+   {
+    "a": "Chloe",
+    "b": "George",
+    "w": 28
+   },
+   {
+    "a": "Haley",
+    "b": "Tom",
+    "w": 26
+   },
+   {
+    "a": "Haley",
+    "b": "Sam",
+    "w": 25
+   },
+   {
+    "a": "Eva",
+    "b": "Marie",
+    "w": 24
+   },
+   {
+    "a": "Marie",
+    "b": "Ophelia",
+    "w": 24
+   },
+   {
+    "a": "Chloe",
+    "b": "Tom",
+    "w": 23
+   },
+   {
+    "a": "Chloe",
+    "b": "Mas",
+    "w": 22
+   },
+   {
+    "a": "Mas",
+    "b": "Sam",
+    "w": 21
+   },
+   {
+    "a": "Ophelia",
+    "b": "Tom",
+    "w": 21
+   },
+   {
+    "a": "Eva",
+    "b": "Topsy",
+    "w": 18
+   },
+   {
+    "a": "Andy",
+    "b": "Haley",
+    "w": 16
+   },
+   {
+    "a": "Cassy",
+    "b": "Tom",
+    "w": 16
+   },
+   {
+    "a": "Eliza",
+    "b": "Tom",
+    "w": 15
+   },
+   {
+    "a": "Andy",
+    "b": "Mas",
+    "w": 15
+   },
+   {
+    "a": "Haley",
+    "b": "Mas",
+    "w": 13
+   },
+   {
+    "a": "Marie",
+    "b": "Tom",
+    "w": 9
+   },
+   {
+    "a": "Cassy",
+    "b": "George",
+    "w": 6
+   },
+   {
+    "a": "Eliza",
+    "b": "Haley",
+    "w": 5
+   },
+   {
+    "a": "Eliza",
+    "b": "Sam",
+    "w": 5
+   },
+   {
+    "a": "George",
+    "b": "Legree",
+    "w": 5
+   },
+   {
+    "a": "Andy",
+    "b": "Eliza",
+    "w": 4
+   },
+   {
+    "a": "Chloe",
+    "b": "Sam",
+    "w": 4
+   },
+   {
+    "a": "Eva",
+    "b": "Mas",
+    "w": 4
+   },
+   {
+    "a": "Cassy",
+    "b": "Eliza",
+    "w": 4
+   },
+   {
+    "a": "Mas",
+    "b": "Topsy",
+    "w": 3
+   },
+   {
+    "a": "Legree",
+    "b": "Mas",
+    "w": 3
+   },
+   {
+    "a": "George",
+    "b": "Ophelia",
+    "w": 3
+   },
+   {
+    "a": "Eliza",
+    "b": "Mas",
+    "w": 2
+   },
+   {
+    "a": "Chloe",
+    "b": "Haley",
+    "w": 2
+   },
+   {
+    "a": "Andy",
+    "b": "Chloe",
+    "w": 2
+   },
+   {
+    "a": "Eva",
+    "b": "George",
+    "w": 2
+   },
+   {
+    "a": "Tom",
+    "b": "Topsy",
+    "w": 2
+   }
+  ],
+  "method": "Name mentions; two characters are linked when named in the same paragraph (2+ times). Names found automatically: the most-named capitalised words, which can include places."
+ }
+}

@@ -1,0 +1,1657 @@
+{
+ "slug": "the-magnificent-ambersons",
+ "source": {
+  "name": "Project Gutenberg",
+  "id": 8867,
+  "title": "The Magnificent Ambersons",
+  "url": "https://www.gutenberg.org/ebooks/8867"
+ },
+ "method": "full-text",
+ "auto": true,
+ "role": "page",
+ "label": null,
+ "words": 101011,
+ "sentences": 6144,
+ "hours_silent": 6.7,
+ "hours_aloud": 11.2,
+ "difficulty": {
+  "fk_grade": 6.9,
+  "words_per_sentence": 16.4,
+  "median_sentence": 12.0,
+  "long_sentence_share": 0.076,
+  "syllables_per_word": 1.36
+ },
+ "sentence_hist": [
+  0.2282,
+  0.2218,
+  0.1431,
+  0.1123,
+  0.0827,
+  0.0651,
+  0.0755,
+  0.0392,
+  0.0321
+ ],
+ "dialogue_share": 0.463,
+ "generated": "2026-12-10",
+ "vocabulary": {
+  "unique_words": 8370,
+  "ttr_1000": 0.428,
+  "rare_share": 0.0332,
+  "distinctive": [
+   {
+    "w": "huskily",
+    "n": 10
+   },
+   {
+    "w": "riffraff",
+    "n": 21
+   },
+   {
+    "w": "horseless",
+    "n": 12
+   },
+   {
+    "w": "absently",
+    "n": 8
+   },
+   {
+    "w": "cotillion",
+    "n": 8
+   },
+   {
+    "w": "perplexity",
+    "n": 8
+   },
+   {
+    "w": "runabout",
+    "n": 9
+   },
+   {
+    "w": "hoss",
+    "n": 18
+   },
+   {
+    "w": "murmured",
+    "n": 14
+   },
+   {
+    "w": "nitroglycerin",
+    "n": 8
+   },
+   {
+    "w": "mantelpiece",
+    "n": 8
+   },
+   {
+    "w": "exclaimed",
+    "n": 21
+   },
+   {
+    "w": "thoughtfully",
+    "n": 14
+   },
+   {
+    "w": "gasped",
+    "n": 12
+   },
+   {
+    "w": "amiable",
+    "n": 9
+   },
+   {
+    "w": "hurriedly",
+    "n": 8
+   },
+   {
+    "w": "stairway",
+    "n": 18
+   },
+   {
+    "w": "muttered",
+    "n": 8
+   },
+   {
+    "w": "murmur",
+    "n": 9
+   },
+   {
+    "w": "cheerfully",
+    "n": 10
+   },
+   {
+    "w": "serenade",
+    "n": 9
+   },
+   {
+    "w": "veranda",
+    "n": 8
+   },
+   {
+    "w": "inquired",
+    "n": 9
+   },
+   {
+    "w": "paused",
+    "n": 23
+   }
+  ],
+  "words_to_know": [
+   {
+    "w": "exclaimed",
+    "n": 21
+   },
+   {
+    "w": "stairway",
+    "n": 18
+   },
+   {
+    "w": "thoughtfully",
+    "n": 14
+   },
+   {
+    "w": "murmured",
+    "n": 14
+   },
+   {
+    "w": "handkerchief",
+    "n": 14
+   },
+   {
+    "w": "gasped",
+    "n": 12
+   },
+   {
+    "w": "bitterly",
+    "n": 11
+   },
+   {
+    "w": "uttered",
+    "n": 10
+   },
+   {
+    "w": "flushed",
+    "n": 10
+   },
+   {
+    "w": "cheerfully",
+    "n": 10
+   },
+   {
+    "w": "agitation",
+    "n": 10
+   },
+   {
+    "w": "serenade",
+    "n": 9
+   },
+   {
+    "w": "runabout",
+    "n": 9
+   },
+   {
+    "w": "murmur",
+    "n": 9
+   },
+   {
+    "w": "inquired",
+    "n": 9
+   },
+   {
+    "w": "hesitated",
+    "n": 9
+   },
+   {
+    "w": "glanced",
+    "n": 9
+   },
+   {
+    "w": "faintly",
+    "n": 9
+   },
+   {
+    "w": "amiable",
+    "n": 9
+   },
+   {
+    "w": "veranda",
+    "n": 8
+   },
+   {
+    "w": "sighed",
+    "n": 8
+   },
+   {
+    "w": "perplexity",
+    "n": 8
+   },
+   {
+    "w": "parlour",
+    "n": 8
+   },
+   {
+    "w": "nitroglycerin",
+    "n": 8
+   },
+   {
+    "w": "muttered",
+    "n": 8
+   },
+   {
+    "w": "mantelpiece",
+    "n": 8
+   },
+   {
+    "w": "hurriedly",
+    "n": 8
+   },
+   {
+    "w": "cotillion",
+    "n": 8
+   },
+   {
+    "w": "cordial",
+    "n": 8
+   },
+   {
+    "w": "wistful",
+    "n": 7
+   }
+  ]
+ },
+ "chapters": [
+  {
+   "n": 1,
+   "label": "Chapter I",
+   "title": null,
+   "words": 4018,
+   "aloud_min": 27,
+   "silent_min": 16
+  },
+  {
+   "n": 2,
+   "label": "Chapter II",
+   "title": "Another citizen said an eloquent thing about Miss Isabel Amberson’s",
+   "words": 3298,
+   "aloud_min": 22,
+   "silent_min": 13
+  },
+  {
+   "n": 3,
+   "label": "Chapter III",
+   "title": null,
+   "words": 2257,
+   "aloud_min": 15,
+   "silent_min": 9
+  },
+  {
+   "n": 4,
+   "label": "Chapter IV",
+   "title": null,
+   "words": 3131,
+   "aloud_min": 21,
+   "silent_min": 13
+  },
+  {
+   "n": 5,
+   "label": "Chapter V",
+   "title": null,
+   "words": 2784,
+   "aloud_min": 19,
+   "silent_min": 11
+  },
+  {
+   "n": 6,
+   "label": "Chapter VI",
+   "title": null,
+   "words": 3238,
+   "aloud_min": 22,
+   "silent_min": 13
+  },
+  {
+   "n": 7,
+   "label": "Chapter VII",
+   "title": null,
+   "words": 3248,
+   "aloud_min": 22,
+   "silent_min": 13
+  },
+  {
+   "n": 8,
+   "label": "Chapter VIII",
+   "title": null,
+   "words": 2949,
+   "aloud_min": 20,
+   "silent_min": 12
+  },
+  {
+   "n": 9,
+   "label": "Chapter IX",
+   "title": null,
+   "words": 1823,
+   "aloud_min": 12,
+   "silent_min": 7
+  },
+  {
+   "n": 10,
+   "label": "Chapter X",
+   "title": null,
+   "words": 3145,
+   "aloud_min": 21,
+   "silent_min": 13
+  },
+  {
+   "n": 11,
+   "label": "Chapter XI",
+   "title": null,
+   "words": 1687,
+   "aloud_min": 11,
+   "silent_min": 7
+  },
+  {
+   "n": 12,
+   "label": "Chapter XII",
+   "title": "Isabel’s uneasiness about her husband’s health—sometimes reflected in",
+   "words": 2829,
+   "aloud_min": 19,
+   "silent_min": 11
+  },
+  {
+   "n": 13,
+   "label": "Chapter XIII",
+   "title": null,
+   "words": 4241,
+   "aloud_min": 28,
+   "silent_min": 17
+  },
+  {
+   "n": 14,
+   "label": "Chapter XIV",
+   "title": null,
+   "words": 2157,
+   "aloud_min": 14,
+   "silent_min": 9
+  },
+  {
+   "n": 15,
+   "label": "Chapter XV",
+   "title": null,
+   "words": 2027,
+   "aloud_min": 14,
+   "silent_min": 8
+  },
+  {
+   "n": 16,
+   "label": "Chapter XVI",
+   "title": null,
+   "words": 2191,
+   "aloud_min": 15,
+   "silent_min": 9
+  },
+  {
+   "n": 17,
+   "label": "Chapter XVII",
+   "title": "Young George paid his respects to his grandfather the following",
+   "words": 4073,
+   "aloud_min": 27,
+   "silent_min": 16
+  },
+  {
+   "n": 18,
+   "label": "Chapter XVIII",
+   "title": null,
+   "words": 2268,
+   "aloud_min": 15,
+   "silent_min": 9
+  },
+  {
+   "n": 19,
+   "label": "Chapter XIX",
+   "title": "George went driving the next afternoon alone, and, encountering",
+   "words": 1988,
+   "aloud_min": 13,
+   "silent_min": 8
+  },
+  {
+   "n": 20,
+   "label": "Chapter XX",
+   "title": null,
+   "words": 2912,
+   "aloud_min": 19,
+   "silent_min": 12
+  },
+  {
+   "n": 21,
+   "label": "Chapter XXI",
+   "title": null,
+   "words": 2967,
+   "aloud_min": 20,
+   "silent_min": 12
+  },
+  {
+   "n": 22,
+   "label": "Chapter XXII",
+   "title": null,
+   "words": 1673,
+   "aloud_min": 11,
+   "silent_min": 7
+  },
+  {
+   "n": 23,
+   "label": "Chapter XXIII",
+   "title": null,
+   "words": 2124,
+   "aloud_min": 14,
+   "silent_min": 8
+  },
+  {
+   "n": 24,
+   "label": "Chapter XXIV",
+   "title": null,
+   "words": 2059,
+   "aloud_min": 14,
+   "silent_min": 8
+  },
+  {
+   "n": 25,
+   "label": "Chapter XXV",
+   "title": null,
+   "words": 1973,
+   "aloud_min": 13,
+   "silent_min": 8
+  },
+  {
+   "n": 26,
+   "label": "Chapter XXVI",
+   "title": null,
+   "words": 3881,
+   "aloud_min": 26,
+   "silent_min": 16
+  },
+  {
+   "n": 27,
+   "label": "Chapter XXVII",
+   "title": "Having finished some errands downtown, the next afternoon, George",
+   "words": 2352,
+   "aloud_min": 16,
+   "silent_min": 9
+  },
+  {
+   "n": 28,
+   "label": "Chapter XXVIII",
+   "title": null,
+   "words": 4699,
+   "aloud_min": 31,
+   "silent_min": 19
+  },
+  {
+   "n": 29,
+   "label": "Chapter XXIX",
+   "title": null,
+   "words": 1532,
+   "aloud_min": 10,
+   "silent_min": 6
+  },
+  {
+   "n": 30,
+   "label": "Chapter XXX",
+   "title": null,
+   "words": 3881,
+   "aloud_min": 26,
+   "silent_min": 16
+  },
+  {
+   "n": 31,
+   "label": "Chapter XXXI",
+   "title": null,
+   "words": 4491,
+   "aloud_min": 30,
+   "silent_min": 18
+  },
+  {
+   "n": 32,
+   "label": "Chapter XXXII",
+   "title": null,
+   "words": 3095,
+   "aloud_min": 21,
+   "silent_min": 12
+  },
+  {
+   "n": 33,
+   "label": "Chapter XXXIII",
+   "title": null,
+   "words": 1697,
+   "aloud_min": 11,
+   "silent_min": 7
+  },
+  {
+   "n": 34,
+   "label": "Chapter XXXIV",
+   "title": null,
+   "words": 3662,
+   "aloud_min": 24,
+   "silent_min": 15
+  },
+  {
+   "n": 35,
+   "label": "Chapter XXXV",
+   "title": null,
+   "words": 4661,
+   "aloud_min": 31,
+   "silent_min": 19
+  }
+ ],
+ "first_line": "Major Amberson had “made a fortune” in 1873, when other people were losing fortunes, and the magnificence of the Ambersons began then.",
+ "arc": {
+  "points": [
+   0.945,
+   0.915,
+   0.957,
+   0.985,
+   1.029,
+   0.887,
+   1.013,
+   1.208,
+   1.456,
+   1.706,
+   1.879,
+   1.913,
+   1.907,
+   1.844,
+   1.772,
+   1.57,
+   1.323,
+   1.022,
+   0.769,
+   0.649,
+   0.641,
+   0.661,
+   0.727,
+   0.837,
+   1.004,
+   1.18,
+   1.388,
+   1.47,
+   1.36,
+   1.177,
+   0.988,
+   0.717,
+   0.455,
+   0.185,
+   -0.073,
+   -0.377,
+   -0.558,
+   -0.638,
+   -0.58,
+   -0.482,
+   -0.269,
+   -0.091,
+   0.024,
+   0.095,
+   0.248,
+   0.354,
+   0.454,
+   0.365,
+   0.244,
+   0.027,
+   -0.211,
+   -0.4,
+   -0.555,
+   -0.793,
+   -1.063,
+   -1.343,
+   -1.498,
+   -1.669,
+   -1.738,
+   -1.692,
+   -1.61,
+   -1.532,
+   -1.349,
+   -1.113,
+   -0.852,
+   -0.636,
+   -0.281,
+   0.017,
+   0.216,
+   0.344,
+   0.491,
+   0.498,
+   0.421,
+   0.326,
+   0.285,
+   0.062,
+   -0.193,
+   -0.461,
+   -0.749,
+   -1.061,
+   -1.25,
+   -1.317,
+   -1.381,
+   -1.472,
+   -1.486,
+   -1.421,
+   -1.324,
+   -1.151,
+   -0.949,
+   -0.796,
+   -0.747,
+   -0.692,
+   -0.64,
+   -0.598,
+   -0.605,
+   -0.608,
+   -0.621,
+   -0.662,
+   -0.713,
+   -0.711
+  ],
+  "chapter_marks": [
+   0.0,
+   3.98,
+   7.24,
+   9.48,
+   12.58,
+   15.33,
+   18.54,
+   21.75,
+   24.67,
+   26.48,
+   29.59,
+   31.26,
+   34.06,
+   38.26,
+   40.4,
+   42.4,
+   44.57,
+   48.6,
+   50.85,
+   52.82,
+   55.7,
+   58.64,
+   60.29,
+   62.4,
+   64.44,
+   66.39,
+   70.23,
+   72.56,
+   77.21,
+   78.73,
+   82.57,
+   87.02,
+   90.08,
+   91.76,
+   95.39
+  ],
+  "method": "VADER sentence sentiment, 100 equal slices, smoothed, z-scored"
+ },
+ "cast": {
+  "nodes": [
+   {
+    "id": "George",
+    "mentions": 847,
+    "first_chapter": 1,
+    "by_chapter": [
+     1,
+     7,
+     8,
+     33,
+     32,
+     29,
+     32,
+     39,
+     15,
+     27,
+     12,
+     37,
+     56,
+     29,
+     17,
+     27,
+     51,
+     20,
+     27,
+     35,
+     33,
+     16,
+     19,
+     20,
+     20,
+     22,
+     17,
+     12,
+     15,
+     22,
+     36,
+     28,
+     13,
+     24,
+     16
+    ]
+   },
+   {
+    "id": "Fanny",
+    "mentions": 327,
+    "first_chapter": 1,
+    "by_chapter": [
+     2,
+     0,
+     0,
+     4,
+     7,
+     6,
+     3,
+     14,
+     9,
+     5,
+     5,
+     8,
+     38,
+     7,
+     6,
+     15,
+     8,
+     15,
+     7,
+     7,
+     34,
+     2,
+     5,
+     2,
+     12,
+     2,
+     0,
+     20,
+     9,
+     17,
+     15,
+     18,
+     8,
+     13,
+     4
+    ]
+   },
+   {
+    "id": "Amberson",
+    "mentions": 246,
+    "first_chapter": 1,
+    "by_chapter": [
+     11,
+     22,
+     1,
+     14,
+     2,
+     12,
+     8,
+     8,
+     5,
+     8,
+     1,
+     2,
+     13,
+     4,
+     15,
+     6,
+     2,
+     0,
+     3,
+     3,
+     1,
+     5,
+     13,
+     1,
+     5,
+     4,
+     3,
+     18,
+     9,
+     11,
+     18,
+     2,
+     8,
+     3,
+     5
+    ]
+   },
+   {
+    "id": "Lucy",
+    "mentions": 213,
+    "first_chapter": 5,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     0,
+     5,
+     8,
+     11,
+     7,
+     7,
+     11,
+     11,
+     23,
+     6,
+     8,
+     12,
+     3,
+     18,
+     8,
+     5,
+     12,
+     2,
+     0,
+     0,
+     2,
+     0,
+     2,
+     16,
+     11,
+     1,
+     1,
+     1,
+     0,
+     0,
+     13,
+     9
+    ]
+   },
+   {
+    "id": "Isabel",
+    "mentions": 212,
+    "first_chapter": 1,
+    "by_chapter": [
+     2,
+     11,
+     0,
+     5,
+     0,
+     7,
+     2,
+     14,
+     6,
+     1,
+     8,
+     6,
+     17,
+     4,
+     11,
+     4,
+     10,
+     8,
+     7,
+     13,
+     3,
+     0,
+     2,
+     6,
+     6,
+     11,
+     0,
+     10,
+     6,
+     8,
+     8,
+     0,
+     0,
+     1,
+     15
+    ]
+   },
+   {
+    "id": "Eugene",
+    "mentions": 207,
+    "first_chapter": 6,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     6,
+     1,
+     6,
+     3,
+     4,
+     7,
+     6,
+     14,
+     1,
+     11,
+     1,
+     13,
+     4,
+     15,
+     10,
+     5,
+     0,
+     1,
+     11,
+     4,
+     9,
+     2,
+     14,
+     2,
+     0,
+     2,
+     0,
+     0,
+     13,
+     42
+    ]
+   },
+   {
+    "id": "Georgie",
+    "mentions": 153,
+    "first_chapter": 2,
+    "by_chapter": [
+     0,
+     37,
+     25,
+     1,
+     0,
+     14,
+     0,
+     8,
+     4,
+     0,
+     0,
+     4,
+     7,
+     1,
+     2,
+     0,
+     4,
+     1,
+     3,
+     2,
+     0,
+     1,
+     3,
+     3,
+     1,
+     1,
+     0,
+     0,
+     0,
+     0,
+     6,
+     1,
+     2,
+     5,
+     17
+    ]
+   },
+   {
+    "id": "Morgan",
+    "mentions": 128,
+    "first_chapter": 4,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     4,
+     14,
+     21,
+     4,
+     16,
+     5,
+     9,
+     4,
+     3,
+     8,
+     5,
+     0,
+     3,
+     0,
+     1,
+     2,
+     7,
+     4,
+     1,
+     0,
+     3,
+     1,
+     1,
+     0,
+     0,
+     0,
+     2,
+     0,
+     0,
+     0,
+     0,
+     10
+    ]
+   },
+   {
+    "id": "Minafer",
+    "mentions": 110,
+    "first_chapter": 1,
+    "by_chapter": [
+     1,
+     7,
+     2,
+     7,
+     6,
+     10,
+     7,
+     6,
+     2,
+     8,
+     0,
+     1,
+     5,
+     8,
+     1,
+     0,
+     0,
+     0,
+     3,
+     1,
+     1,
+     6,
+     0,
+     1,
+     3,
+     0,
+     2,
+     2,
+     1,
+     0,
+     3,
+     0,
+     2,
+     6,
+     8
+    ]
+   },
+   {
+    "id": "Kinney",
+    "mentions": 55,
+    "first_chapter": 3,
+    "by_chapter": [
+     0,
+     0,
+     7,
+     0,
+     0,
+     11,
+     0,
+     5,
+     3,
+     7,
+     0,
+     4,
+     1,
+     0,
+     0,
+     0,
+     0,
+     2,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     1,
+     0,
+     0,
+     1,
+     0,
+     0,
+     8,
+     5
+    ]
+   },
+   {
+    "id": "Amelia",
+    "mentions": 40,
+    "first_chapter": 4,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     4,
+     0,
+     0,
+     0,
+     0,
+     2,
+     0,
+     0,
+     0,
+     24,
+     1,
+     0,
+     1,
+     0,
+     0,
+     0,
+     0,
+     2,
+     1,
+     0,
+     0,
+     0,
+     0,
+     0,
+     2,
+     0,
+     0,
+     2,
+     1,
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "id": "Wilbur",
+    "mentions": 37,
+    "first_chapter": 2,
+    "by_chapter": [
+     0,
+     10,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     1,
+     5,
+     0,
+     0,
+     2,
+     5,
+     0,
+     0,
+     1,
+     0,
+     0,
+     6,
+     0,
+     0,
+     1,
+     3,
+     0,
+     0,
+     1,
+     0,
+     1,
+     0,
+     1,
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "id": "Fred",
+    "mentions": 37,
+    "first_chapter": 3,
+    "by_chapter": [
+     0,
+     0,
+     6,
+     0,
+     0,
+     8,
+     0,
+     1,
+     1,
+     3,
+     0,
+     5,
+     1,
+     0,
+     0,
+     0,
+     0,
+     1,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     2,
+     0,
+     0,
+     0,
+     0,
+     0,
+     9,
+     0
+    ]
+   },
+   {
+    "id": "Sydney",
+    "mentions": 36,
+    "first_chapter": 4,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     6,
+     0,
+     0,
+     1,
+     0,
+     2,
+     1,
+     0,
+     0,
+     21,
+     1,
+     0,
+     1,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     2,
+     0,
+     0,
+     1,
+     0,
+     0,
+     0,
+     0
+    ]
+   }
+  ],
+  "edges": [
+   {
+    "a": "Fanny",
+    "b": "George",
+    "w": 114
+   },
+   {
+    "a": "Amberson",
+    "b": "George",
+    "w": 88
+   },
+   {
+    "a": "George",
+    "b": "Isabel",
+    "w": 79
+   },
+   {
+    "a": "George",
+    "b": "Lucy",
+    "w": 75
+   },
+   {
+    "a": "George",
+    "b": "Morgan",
+    "w": 56
+   },
+   {
+    "a": "Eugene",
+    "b": "George",
+    "w": 51
+   },
+   {
+    "a": "Amberson",
+    "b": "Isabel",
+    "w": 47
+   },
+   {
+    "a": "Fanny",
+    "b": "Isabel",
+    "w": 44
+   },
+   {
+    "a": "George",
+    "b": "Minafer",
+    "w": 43
+   },
+   {
+    "a": "Eugene",
+    "b": "Isabel",
+    "w": 42
+   },
+   {
+    "a": "Amberson",
+    "b": "Fanny",
+    "w": 32
+   },
+   {
+    "a": "Eugene",
+    "b": "Fanny",
+    "w": 32
+   },
+   {
+    "a": "Fanny",
+    "b": "Minafer",
+    "w": 29
+   },
+   {
+    "a": "Fanny",
+    "b": "Lucy",
+    "w": 29
+   },
+   {
+    "a": "Amberson",
+    "b": "Minafer",
+    "w": 28
+   },
+   {
+    "a": "Eugene",
+    "b": "Morgan",
+    "w": 27
+   },
+   {
+    "a": "Amberson",
+    "b": "Eugene",
+    "w": 23
+   },
+   {
+    "a": "Amberson",
+    "b": "Lucy",
+    "w": 22
+   },
+   {
+    "a": "Eugene",
+    "b": "Lucy",
+    "w": 22
+   },
+   {
+    "a": "Fred",
+    "b": "Kinney",
+    "w": 21
+   },
+   {
+    "a": "George",
+    "b": "Georgie",
+    "w": 20
+   },
+   {
+    "a": "Georgie",
+    "b": "Minafer",
+    "w": 20
+   },
+   {
+    "a": "Amberson",
+    "b": "Georgie",
+    "w": 18
+   },
+   {
+    "a": "Amelia",
+    "b": "George",
+    "w": 18
+   },
+   {
+    "a": "Fanny",
+    "b": "Morgan",
+    "w": 18
+   },
+   {
+    "a": "Lucy",
+    "b": "Morgan",
+    "w": 17
+   },
+   {
+    "a": "Isabel",
+    "b": "Lucy",
+    "w": 16
+   },
+   {
+    "a": "Amberson",
+    "b": "Morgan",
+    "w": 15
+   },
+   {
+    "a": "Eugene",
+    "b": "Georgie",
+    "w": 15
+   },
+   {
+    "a": "Isabel",
+    "b": "Minafer",
+    "w": 14
+   },
+   {
+    "a": "Georgie",
+    "b": "Isabel",
+    "w": 14
+   },
+   {
+    "a": "George",
+    "b": "Sydney",
+    "w": 14
+   },
+   {
+    "a": "Amelia",
+    "b": "Sydney",
+    "w": 14
+   },
+   {
+    "a": "Georgie",
+    "b": "Kinney",
+    "w": 13
+   },
+   {
+    "a": "George",
+    "b": "Kinney",
+    "w": 13
+   },
+   {
+    "a": "Lucy",
+    "b": "Minafer",
+    "w": 13
+   },
+   {
+    "a": "Fanny",
+    "b": "Georgie",
+    "w": 12
+   },
+   {
+    "a": "Kinney",
+    "b": "Minafer",
+    "w": 11
+   },
+   {
+    "a": "Fanny",
+    "b": "Wilbur",
+    "w": 11
+   },
+   {
+    "a": "Fred",
+    "b": "George",
+    "w": 10
+   },
+   {
+    "a": "Isabel",
+    "b": "Morgan",
+    "w": 10
+   },
+   {
+    "a": "Amberson",
+    "b": "Wilbur",
+    "w": 9
+   },
+   {
+    "a": "Isabel",
+    "b": "Wilbur",
+    "w": 9
+   },
+   {
+    "a": "Amberson",
+    "b": "Amelia",
+    "w": 9
+   },
+   {
+    "a": "Eugene",
+    "b": "Minafer",
+    "w": 9
+   },
+   {
+    "a": "Fanny",
+    "b": "Kinney",
+    "w": 9
+   },
+   {
+    "a": "Kinney",
+    "b": "Lucy",
+    "w": 9
+   },
+   {
+    "a": "Amelia",
+    "b": "Isabel",
+    "w": 8
+   },
+   {
+    "a": "Isabel",
+    "b": "Sydney",
+    "w": 8
+   },
+   {
+    "a": "George",
+    "b": "Wilbur",
+    "w": 8
+   },
+   {
+    "a": "Minafer",
+    "b": "Wilbur",
+    "w": 7
+   },
+   {
+    "a": "Fred",
+    "b": "Georgie",
+    "w": 7
+   },
+   {
+    "a": "Fred",
+    "b": "Minafer",
+    "w": 7
+   },
+   {
+    "a": "Amberson",
+    "b": "Kinney",
+    "w": 7
+   },
+   {
+    "a": "Georgie",
+    "b": "Morgan",
+    "w": 7
+   },
+   {
+    "a": "Amelia",
+    "b": "Fanny",
+    "w": 7
+   },
+   {
+    "a": "Fred",
+    "b": "Lucy",
+    "w": 7
+   },
+   {
+    "a": "Amelia",
+    "b": "Morgan",
+    "w": 6
+   },
+   {
+    "a": "Minafer",
+    "b": "Morgan",
+    "w": 6
+   },
+   {
+    "a": "Kinney",
+    "b": "Morgan",
+    "w": 6
+   },
+   {
+    "a": "Fanny",
+    "b": "Fred",
+    "w": 6
+   },
+   {
+    "a": "Amberson",
+    "b": "Sydney",
+    "w": 5
+   },
+   {
+    "a": "Fred",
+    "b": "Morgan",
+    "w": 5
+   },
+   {
+    "a": "Amelia",
+    "b": "Eugene",
+    "w": 4
+   },
+   {
+    "a": "Eugene",
+    "b": "Wilbur",
+    "w": 4
+   },
+   {
+    "a": "Morgan",
+    "b": "Sydney",
+    "w": 3
+   },
+   {
+    "a": "Amberson",
+    "b": "Fred",
+    "w": 3
+   },
+   {
+    "a": "Fanny",
+    "b": "Sydney",
+    "w": 3
+   },
+   {
+    "a": "Amelia",
+    "b": "Georgie",
+    "w": 3
+   },
+   {
+    "a": "Eugene",
+    "b": "Kinney",
+    "w": 3
+   },
+   {
+    "a": "Isabel",
+    "b": "Kinney",
+    "w": 2
+   },
+   {
+    "a": "Eugene",
+    "b": "Sydney",
+    "w": 2
+   },
+   {
+    "a": "Georgie",
+    "b": "Sydney",
+    "w": 2
+   },
+   {
+    "a": "Georgie",
+    "b": "Lucy",
+    "w": 2
+   },
+   {
+    "a": "Amelia",
+    "b": "Minafer",
+    "w": 2
+   }
+  ],
+  "method": "Name mentions; two characters are linked when named in the same paragraph (2+ times). Names found automatically: the most-named capitalised words, which can include places."
+ }
+}

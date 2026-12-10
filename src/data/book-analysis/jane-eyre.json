@@ -1,0 +1,1546 @@
+{
+ "slug": "jane-eyre",
+ "source": {
+  "name": "Project Gutenberg",
+  "id": 1260,
+  "title": "Jane Eyre: An Autobiography",
+  "url": "https://www.gutenberg.org/ebooks/1260"
+ },
+ "method": "full-text",
+ "auto": true,
+ "role": "page",
+ "label": null,
+ "words": 187567,
+ "sentences": 9182,
+ "hours_silent": 12.5,
+ "hours_aloud": 20.8,
+ "difficulty": {
+  "fk_grade": 8.2,
+  "words_per_sentence": 20.4,
+  "median_sentence": 16.0,
+  "long_sentence_share": 0.121,
+  "syllables_per_word": 1.34
+ },
+ "sentence_hist": [
+  0.1549,
+  0.1872,
+  0.1484,
+  0.1239,
+  0.0965,
+  0.0772,
+  0.099,
+  0.0534,
+  0.0595
+ ],
+ "dialogue_share": 0.43,
+ "generated": "2026-12-10",
+ "vocabulary": {
+  "unique_words": 12632,
+  "ttr_1000": 0.451,
+  "rare_share": 0.0371,
+  "distinctive": [
+   {
+    "w": "lineaments",
+    "n": 11
+   },
+   {
+    "w": "benefactress",
+    "n": 8
+   },
+   {
+    "w": "schoolroom",
+    "n": 33
+   },
+   {
+    "w": "quitted",
+    "n": 13
+   },
+   {
+    "w": "entreated",
+    "n": 9
+   },
+   {
+    "w": "wakened",
+    "n": 8
+   },
+   {
+    "w": "governesses",
+    "n": 9
+   },
+   {
+    "w": "gleamed",
+    "n": 8
+   },
+   {
+    "w": "vivacity",
+    "n": 12
+   },
+   {
+    "w": "stile",
+    "n": 14
+   },
+   {
+    "w": "daresay",
+    "n": 17
+   },
+   {
+    "w": "murmured",
+    "n": 15
+   },
+   {
+    "w": "governess",
+    "n": 30
+   },
+   {
+    "w": "exclaimed",
+    "n": 44
+   },
+   {
+    "w": "countenance",
+    "n": 31
+   },
+   {
+    "w": "roused",
+    "n": 15
+   },
+   {
+    "w": "mantelpiece",
+    "n": 10
+   },
+   {
+    "w": "sufficed",
+    "n": 9
+   },
+   {
+    "w": "endeavoured",
+    "n": 10
+   },
+   {
+    "w": "gazed",
+    "n": 22
+   },
+   {
+    "w": "kindled",
+    "n": 9
+   },
+   {
+    "w": "frocks",
+    "n": 8
+   },
+   {
+    "w": "beheld",
+    "n": 10
+   },
+   {
+    "w": "hastened",
+    "n": 16
+   }
+  ],
+  "words_to_know": [
+   {
+    "w": "exclaimed",
+    "n": 44
+   },
+   {
+    "w": "schoolroom",
+    "n": 33
+   },
+   {
+    "w": "countenance",
+    "n": 31
+   },
+   {
+    "w": "governess",
+    "n": 30
+   },
+   {
+    "w": "hearth",
+    "n": 28
+   },
+   {
+    "w": "parlour",
+    "n": 27
+   },
+   {
+    "w": "inquired",
+    "n": 26
+   },
+   {
+    "w": "shone",
+    "n": 23
+   },
+   {
+    "w": "gazed",
+    "n": 22
+   },
+   {
+    "w": "uttered",
+    "n": 21
+   },
+   {
+    "w": "clergyman",
+    "n": 20
+   },
+   {
+    "w": "whence",
+    "n": 19
+   },
+   {
+    "w": "obeyed",
+    "n": 19
+   },
+   {
+    "w": "thence",
+    "n": 18
+   },
+   {
+    "w": "mademoiselle",
+    "n": 18
+   },
+   {
+    "w": "longed",
+    "n": 18
+   },
+   {
+    "w": "hitherto",
+    "n": 18
+   },
+   {
+    "w": "dreary",
+    "n": 18
+   },
+   {
+    "w": "yonder",
+    "n": 17
+   },
+   {
+    "w": "handkerchief",
+    "n": 17
+   },
+   {
+    "w": "doubtless",
+    "n": 17
+   },
+   {
+    "w": "daresay",
+    "n": 17
+   },
+   {
+    "w": "shawl",
+    "n": 16
+   },
+   {
+    "w": "hurried",
+    "n": 16
+   },
+   {
+    "w": "hastened",
+    "n": 16
+   },
+   {
+    "w": "fastened",
+    "n": 16
+   },
+   {
+    "w": "roused",
+    "n": 15
+   },
+   {
+    "w": "murmured",
+    "n": 15
+   },
+   {
+    "w": "feeble",
+    "n": 15
+   },
+   {
+    "w": "tranquil",
+    "n": 14
+   }
+  ]
+ },
+ "chapters": [
+  {
+   "n": 1,
+   "label": "CHAPTER I",
+   "title": null,
+   "words": 1952,
+   "aloud_min": 13,
+   "silent_min": 8
+  },
+  {
+   "n": 2,
+   "label": "CHAPTER II",
+   "title": null,
+   "words": 2769,
+   "aloud_min": 18,
+   "silent_min": 11
+  },
+  {
+   "n": 3,
+   "label": "CHAPTER III",
+   "title": null,
+   "words": 3228,
+   "aloud_min": 22,
+   "silent_min": 13
+  },
+  {
+   "n": 4,
+   "label": "CHAPTER IV",
+   "title": null,
+   "words": 5864,
+   "aloud_min": 39,
+   "silent_min": 23
+  },
+  {
+   "n": 5,
+   "label": "CHAPTER V",
+   "title": null,
+   "words": 5046,
+   "aloud_min": 34,
+   "silent_min": 20
+  },
+  {
+   "n": 6,
+   "label": "CHAPTER VI",
+   "title": null,
+   "words": 2921,
+   "aloud_min": 19,
+   "silent_min": 12
+  },
+  {
+   "n": 7,
+   "label": "CHAPTER VII",
+   "title": null,
+   "words": 3602,
+   "aloud_min": 24,
+   "silent_min": 14
+  },
+  {
+   "n": 8,
+   "label": "CHAPTER VIII",
+   "title": null,
+   "words": 3013,
+   "aloud_min": 20,
+   "silent_min": 12
+  },
+  {
+   "n": 9,
+   "label": "CHAPTER IX",
+   "title": null,
+   "words": 3274,
+   "aloud_min": 22,
+   "silent_min": 13
+  },
+  {
+   "n": 10,
+   "label": "CHAPTER X",
+   "title": null,
+   "words": 4404,
+   "aloud_min": 29,
+   "silent_min": 18
+  },
+  {
+   "n": 11,
+   "label": "CHAPTER XI",
+   "title": null,
+   "words": 6537,
+   "aloud_min": 44,
+   "silent_min": 26
+  },
+  {
+   "n": 12,
+   "label": "CHAPTER XII",
+   "title": null,
+   "words": 4237,
+   "aloud_min": 28,
+   "silent_min": 17
+  },
+  {
+   "n": 13,
+   "label": "CHAPTER XIII",
+   "title": null,
+   "words": 4077,
+   "aloud_min": 27,
+   "silent_min": 16
+  },
+  {
+   "n": 14,
+   "label": "CHAPTER XIV",
+   "title": null,
+   "words": 4999,
+   "aloud_min": 33,
+   "silent_min": 20
+  },
+  {
+   "n": 15,
+   "label": "CHAPTER XV",
+   "title": null,
+   "words": 5094,
+   "aloud_min": 34,
+   "silent_min": 20
+  },
+  {
+   "n": 16,
+   "label": "CHAPTER XVI",
+   "title": null,
+   "words": 3793,
+   "aloud_min": 25,
+   "silent_min": 15
+  },
+  {
+   "n": 17,
+   "label": "CHAPTER XVII",
+   "title": null,
+   "words": 8216,
+   "aloud_min": 55,
+   "silent_min": 33
+  },
+  {
+   "n": 18,
+   "label": "CHAPTER XVIII",
+   "title": null,
+   "words": 5947,
+   "aloud_min": 40,
+   "silent_min": 24
+  },
+  {
+   "n": 19,
+   "label": "CHAPTER XIX",
+   "title": null,
+   "words": 3819,
+   "aloud_min": 25,
+   "silent_min": 15
+  },
+  {
+   "n": 20,
+   "label": "CHAPTER XX",
+   "title": null,
+   "words": 5880,
+   "aloud_min": 39,
+   "silent_min": 24
+  },
+  {
+   "n": 21,
+   "label": "CHAPTER XXI",
+   "title": null,
+   "words": 8890,
+   "aloud_min": 59,
+   "silent_min": 36
+  },
+  {
+   "n": 22,
+   "label": "CHAPTER XXII",
+   "title": null,
+   "words": 2927,
+   "aloud_min": 20,
+   "silent_min": 12
+  },
+  {
+   "n": 23,
+   "label": "CHAPTER XXIII",
+   "title": null,
+   "words": 4005,
+   "aloud_min": 27,
+   "silent_min": 16
+  },
+  {
+   "n": 24,
+   "label": "CHAPTER XXIV",
+   "title": null,
+   "words": 7257,
+   "aloud_min": 48,
+   "silent_min": 29
+  },
+  {
+   "n": 25,
+   "label": "CHAPTER XXV",
+   "title": null,
+   "words": 5096,
+   "aloud_min": 34,
+   "silent_min": 20
+  },
+  {
+   "n": 26,
+   "label": "CHAPTER XXVI",
+   "title": null,
+   "words": 4317,
+   "aloud_min": 29,
+   "silent_min": 17
+  },
+  {
+   "n": 27,
+   "label": "CHAPTER XXVII",
+   "title": null,
+   "words": 11301,
+   "aloud_min": 75,
+   "silent_min": 45
+  },
+  {
+   "n": 28,
+   "label": "CHAPTER XXVIII",
+   "title": null,
+   "words": 6982,
+   "aloud_min": 47,
+   "silent_min": 28
+  },
+  {
+   "n": 29,
+   "label": "CHAPTER XXIX",
+   "title": null,
+   "words": 4584,
+   "aloud_min": 31,
+   "silent_min": 18
+  },
+  {
+   "n": 30,
+   "label": "CHAPTER XXX",
+   "title": null,
+   "words": 3768,
+   "aloud_min": 25,
+   "silent_min": 15
+  },
+  {
+   "n": 31,
+   "label": "CHAPTER XXXI",
+   "title": null,
+   "words": 3148,
+   "aloud_min": 21,
+   "silent_min": 13
+  },
+  {
+   "n": 32,
+   "label": "CHAPTER XXXII",
+   "title": null,
+   "words": 4642,
+   "aloud_min": 31,
+   "silent_min": 19
+  },
+  {
+   "n": 33,
+   "label": "CHAPTER XXXIII",
+   "title": null,
+   "words": 4864,
+   "aloud_min": 32,
+   "silent_min": 19
+  },
+  {
+   "n": 34,
+   "label": "CHAPTER XXXIV",
+   "title": null,
+   "words": 9372,
+   "aloud_min": 62,
+   "silent_min": 37
+  },
+  {
+   "n": 35,
+   "label": "CHAPTER XXXV",
+   "title": null,
+   "words": 4379,
+   "aloud_min": 29,
+   "silent_min": 18
+  },
+  {
+   "n": 36,
+   "label": "CHAPTER XXXVI",
+   "title": null,
+   "words": 3970,
+   "aloud_min": 26,
+   "silent_min": 16
+  },
+  {
+   "n": 37,
+   "label": "CHAPTER XXXVII",
+   "title": null,
+   "words": 7554,
+   "aloud_min": 50,
+   "silent_min": 30
+  },
+  {
+   "n": 38,
+   "label": "CHAPTER XXXVIII",
+   "title": "—CONCLUSION",
+   "words": 1839,
+   "aloud_min": 12,
+   "silent_min": 7
+  }
+ ],
+ "first_line": "There was no possibility of taking a walk that day.",
+ "arc": {
+  "points": [
+   -2.103,
+   -2.024,
+   -1.945,
+   -1.861,
+   -1.786,
+   -1.713,
+   -1.612,
+   -1.477,
+   -1.355,
+   -1.197,
+   -1.053,
+   -0.925,
+   -0.744,
+   -0.522,
+   -0.199,
+   0.098,
+   0.326,
+   0.558,
+   0.698,
+   0.802,
+   0.939,
+   0.953,
+   0.86,
+   0.677,
+   0.474,
+   0.333,
+   0.223,
+   0.183,
+   0.213,
+   0.238,
+   0.303,
+   0.47,
+   0.71,
+   0.969,
+   1.171,
+   1.3,
+   1.365,
+   1.3,
+   1.171,
+   1.034,
+   0.824,
+   0.505,
+   0.172,
+   -0.201,
+   -0.54,
+   -0.794,
+   -0.922,
+   -1.009,
+   -1.021,
+   -1.008,
+   -0.86,
+   -0.664,
+   -0.369,
+   -0.094,
+   0.107,
+   0.242,
+   0.328,
+   0.283,
+   0.221,
+   0.065,
+   -0.143,
+   -0.395,
+   -0.624,
+   -0.84,
+   -1.063,
+   -1.235,
+   -1.309,
+   -1.321,
+   -1.289,
+   -1.206,
+   -1.124,
+   -0.978,
+   -0.774,
+   -0.433,
+   -0.051,
+   0.299,
+   0.592,
+   0.9,
+   1.181,
+   1.513,
+   1.744,
+   1.923,
+   1.916,
+   1.819,
+   1.767,
+   1.708,
+   1.536,
+   1.284,
+   0.96,
+   0.663,
+   0.371,
+   0.224,
+   0.131,
+   -0.023,
+   -0.119,
+   -0.066,
+   -0.044,
+   0.019,
+   0.113,
+   0.255
+  ],
+  "chapter_marks": [
+   0.0,
+   1.04,
+   2.52,
+   4.24,
+   7.36,
+   10.05,
+   11.61,
+   13.53,
+   15.14,
+   16.88,
+   19.23,
+   22.72,
+   24.98,
+   27.15,
+   29.81,
+   32.53,
+   34.55,
+   38.93,
+   42.1,
+   44.14,
+   47.27,
+   52.01,
+   53.57,
+   55.71,
+   59.58,
+   62.3,
+   64.6,
+   70.62,
+   74.35,
+   76.79,
+   78.8,
+   80.48,
+   82.95,
+   85.54,
+   90.54,
+   92.88,
+   94.99,
+   99.02
+  ],
+  "method": "VADER sentence sentiment, 100 equal slices, smoothed, z-scored"
+ },
+ "cast": {
+  "nodes": [
+   {
+    "id": "Jane",
+    "mentions": 340,
+    "first_chapter": 1,
+    "by_chapter": [
+     1,
+     2,
+     7,
+     14,
+     3,
+     0,
+     1,
+     8,
+     7,
+     6,
+     1,
+     0,
+     0,
+     0,
+     3,
+     2,
+     0,
+     0,
+     9,
+     24,
+     21,
+     4,
+     24,
+     22,
+     21,
+     5,
+     55,
+     1,
+     1,
+     2,
+     0,
+     0,
+     7,
+     20,
+     12,
+     1,
+     54,
+     2
+    ]
+   },
+   {
+    "id": "John",
+    "mentions": 200,
+    "first_chapter": 1,
+    "by_chapter": [
+     10,
+     3,
+     3,
+     4,
+     0,
+     1,
+     0,
+     0,
+     0,
+     2,
+     2,
+     2,
+     0,
+     0,
+     2,
+     2,
+     3,
+     0,
+     0,
+     1,
+     11,
+     0,
+     0,
+     2,
+     1,
+     3,
+     0,
+     10,
+     20,
+     10,
+     7,
+     6,
+     13,
+     34,
+     20,
+     3,
+     16,
+     9
+    ]
+   },
+   {
+    "id": "Bessie",
+    "mentions": 131,
+    "first_chapter": 1,
+    "by_chapter": [
+     5,
+     17,
+     29,
+     26,
+     9,
+     0,
+     0,
+     0,
+     0,
+     16,
+     0,
+     2,
+     0,
+     0,
+     0,
+     2,
+     0,
+     0,
+     0,
+     0,
+     25,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "id": "Thornfield",
+    "mentions": 100,
+    "first_chapter": 10,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     3,
+     13,
+     7,
+     3,
+     0,
+     3,
+     2,
+     8,
+     1,
+     0,
+     3,
+     2,
+     7,
+     7,
+     3,
+     7,
+     5,
+     11,
+     0,
+     0,
+     0,
+     0,
+     0,
+     2,
+     0,
+     0,
+     10,
+     3,
+     0
+    ]
+   },
+   {
+    "id": "Mary",
+    "mentions": 96,
+    "first_chapter": 9,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     4,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     1,
+     10,
+     6,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     6,
+     9,
+     13,
+     1,
+     0,
+     11,
+     13,
+     2,
+     1,
+     10,
+     9
+    ]
+   },
+   {
+    "id": "Eyre",
+    "mentions": 95,
+    "first_chapter": 2,
+    "by_chapter": [
+     0,
+     4,
+     3,
+     5,
+     1,
+     0,
+     0,
+     2,
+     0,
+     1,
+     5,
+     0,
+     9,
+     14,
+     5,
+     2,
+     1,
+     0,
+     1,
+     0,
+     11,
+     2,
+     2,
+     6,
+     0,
+     5,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     9,
+     0,
+     0,
+     1,
+     6,
+     0
+    ]
+   },
+   {
+    "id": "Ingram",
+    "mentions": 90,
+    "first_chapter": 16,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     8,
+     21,
+     37,
+     2,
+     3,
+     5,
+     3,
+     5,
+     5,
+     0,
+     0,
+     1,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "id": "Diana",
+    "mentions": 76,
+    "first_chapter": 28,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     6,
+     14,
+     13,
+     2,
+     0,
+     10,
+     18,
+     7,
+     2,
+     0,
+     4
+    ]
+   },
+   {
+    "id": "Temple",
+    "mentions": 64,
+    "first_chapter": 4,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     2,
+     7,
+     6,
+     20,
+     16,
+     8,
+     3,
+     0,
+     0,
+     1,
+     0,
+     0,
+     0,
+     1,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "id": "Helen",
+    "mentions": 63,
+    "first_chapter": 6,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     11,
+     3,
+     26,
+     22,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     1,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "id": "Mason",
+    "mentions": 61,
+    "first_chapter": 18,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     2,
+     9,
+     21,
+     0,
+     0,
+     0,
+     0,
+     1,
+     22,
+     6,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "id": "Lowood",
+    "mentions": 54,
+    "first_chapter": 4,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     7,
+     3,
+     4,
+     2,
+     2,
+     6,
+     8,
+     5,
+     0,
+     7,
+     1,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     3,
+     1,
+     0,
+     1,
+     1,
+     0,
+     0,
+     0,
+     2,
+     0,
+     0,
+     0,
+     1,
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "id": "Gateshead",
+    "mentions": 43,
+    "first_chapter": 2,
+    "by_chapter": [
+     0,
+     3,
+     7,
+     4,
+     6,
+     0,
+     1,
+     1,
+     0,
+     5,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     11,
+     2,
+     0,
+     0,
+     0,
+     0,
+     1,
+     0,
+     0,
+     0,
+     0,
+     0,
+     2,
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "id": "England",
+    "mentions": 39,
+    "first_chapter": 3,
+    "by_chapter": [
+     0,
+     0,
+     1,
+     1,
+     0,
+     0,
+     0,
+     0,
+     0,
+     1,
+     2,
+     1,
+     1,
+     0,
+     0,
+     0,
+     0,
+     1,
+     0,
+     1,
+     0,
+     0,
+     3,
+     0,
+     1,
+     3,
+     3,
+     1,
+     1,
+     1,
+     1,
+     0,
+     3,
+     4,
+     2,
+     6,
+     0,
+     1
+    ]
+   }
+  ],
+  "edges": [
+   {
+    "a": "Diana",
+    "b": "Mary",
+    "w": 39
+   },
+   {
+    "a": "Eyre",
+    "b": "Jane",
+    "w": 36
+   },
+   {
+    "a": "John",
+    "b": "Mary",
+    "w": 23
+   },
+   {
+    "a": "Diana",
+    "b": "John",
+    "w": 22
+   },
+   {
+    "a": "Bessie",
+    "b": "Gateshead",
+    "w": 12
+   },
+   {
+    "a": "Jane",
+    "b": "John",
+    "w": 11
+   },
+   {
+    "a": "Helen",
+    "b": "Temple",
+    "w": 11
+   },
+   {
+    "a": "Ingram",
+    "b": "Mary",
+    "w": 9
+   },
+   {
+    "a": "Bessie",
+    "b": "Jane",
+    "w": 8
+   },
+   {
+    "a": "Jane",
+    "b": "Thornfield",
+    "w": 8
+   },
+   {
+    "a": "England",
+    "b": "Thornfield",
+    "w": 7
+   },
+   {
+    "a": "Jane",
+    "b": "Mason",
+    "w": 7
+   },
+   {
+    "a": "Gateshead",
+    "b": "Lowood",
+    "w": 6
+   },
+   {
+    "a": "Bessie",
+    "b": "Eyre",
+    "w": 5
+   },
+   {
+    "a": "Eyre",
+    "b": "John",
+    "w": 5
+   },
+   {
+    "a": "Eyre",
+    "b": "Thornfield",
+    "w": 5
+   },
+   {
+    "a": "England",
+    "b": "Mason",
+    "w": 5
+   },
+   {
+    "a": "Bessie",
+    "b": "John",
+    "w": 4
+   },
+   {
+    "a": "Gateshead",
+    "b": "John",
+    "w": 4
+   },
+   {
+    "a": "England",
+    "b": "Jane",
+    "w": 4
+   },
+   {
+    "a": "Lowood",
+    "b": "Temple",
+    "w": 4
+   },
+   {
+    "a": "Gateshead",
+    "b": "Jane",
+    "w": 3
+   },
+   {
+    "a": "Jane",
+    "b": "Lowood",
+    "w": 3
+   },
+   {
+    "a": "England",
+    "b": "Eyre",
+    "w": 3
+   },
+   {
+    "a": "Eyre",
+    "b": "Gateshead",
+    "w": 3
+   },
+   {
+    "a": "Lowood",
+    "b": "Thornfield",
+    "w": 3
+   },
+   {
+    "a": "Mason",
+    "b": "Thornfield",
+    "w": 3
+   },
+   {
+    "a": "England",
+    "b": "John",
+    "w": 3
+   },
+   {
+    "a": "Diana",
+    "b": "Jane",
+    "w": 3
+   },
+   {
+    "a": "Bessie",
+    "b": "England",
+    "w": 2
+   },
+   {
+    "a": "Bessie",
+    "b": "Lowood",
+    "w": 2
+   },
+   {
+    "a": "John",
+    "b": "Thornfield",
+    "w": 2
+   },
+   {
+    "a": "Eyre",
+    "b": "Lowood",
+    "w": 2
+   },
+   {
+    "a": "Ingram",
+    "b": "Mason",
+    "w": 2
+   },
+   {
+    "a": "Bessie",
+    "b": "Thornfield",
+    "w": 2
+   },
+   {
+    "a": "Ingram",
+    "b": "Thornfield",
+    "w": 2
+   },
+   {
+    "a": "Ingram",
+    "b": "Jane",
+    "w": 2
+   },
+   {
+    "a": "Diana",
+    "b": "England",
+    "w": 2
+   },
+   {
+    "a": "Jane",
+    "b": "Mary",
+    "w": 2
+   }
+  ],
+  "method": "Name mentions; two characters are linked when named in the same paragraph (2+ times). Names found automatically: the most-named capitalised words, which can include places."
+ }
+}

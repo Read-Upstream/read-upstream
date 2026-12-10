@@ -1,0 +1,1585 @@
+{
+ "slug": "a-farewell-to-arms",
+ "source": {
+  "name": "Project Gutenberg",
+  "id": 75201,
+  "title": "A farewell to arms",
+  "url": "https://www.gutenberg.org/ebooks/75201"
+ },
+ "method": "full-text",
+ "auto": true,
+ "role": "page",
+ "label": null,
+ "words": 89016,
+ "sentences": 10241,
+ "hours_silent": 5.9,
+ "hours_aloud": 9.9,
+ "difficulty": {
+  "fk_grade": 2.5,
+  "words_per_sentence": 8.7,
+  "median_sentence": 6,
+  "long_sentence_share": 0.009,
+  "syllables_per_word": 1.24
+ },
+ "sentence_hist": [
+  0.4005,
+  0.3511,
+  0.125,
+  0.056,
+  0.0313,
+  0.0145,
+  0.0132,
+  0.0048,
+  0.0035
+ ],
+ "dialogue_share": 0.397,
+ "generated": "2026-12-10",
+ "vocabulary": {
+  "unique_words": 5115,
+  "ttr_1000": 0.345,
+  "rare_share": 0.0217,
+  "distinctive": [
+   {
+    "w": "carabinieri",
+    "n": 16
+   },
+   {
+    "w": "grappa",
+    "n": 9
+   },
+   {
+    "w": "vermouth",
+    "n": 16
+   },
+   {
+    "w": "barman",
+    "n": 24
+   },
+   {
+    "w": "lire",
+    "n": 22
+   },
+   {
+    "w": "rowed",
+    "n": 17
+   },
+   {
+    "w": "jaundice",
+    "n": 13
+   },
+   {
+    "w": "cognac",
+    "n": 21
+   },
+   {
+    "w": "rucksack",
+    "n": 8
+   },
+   {
+    "w": "stretcher",
+    "n": 30
+   },
+   {
+    "w": "patted",
+    "n": 11
+   },
+   {
+    "w": "luge",
+    "n": 8
+   },
+   {
+    "w": "sergeants",
+    "n": 11
+   },
+   {
+    "w": "embankment",
+    "n": 18
+   },
+   {
+    "w": "oars",
+    "n": 13
+   },
+   {
+    "w": "darling",
+    "n": 147
+   },
+   {
+    "w": "awfully",
+    "n": 30
+   },
+   {
+    "w": "dugout",
+    "n": 10
+   },
+   {
+    "w": "orderly",
+    "n": 25
+   },
+   {
+    "w": "capri",
+    "n": 10
+   },
+   {
+    "w": "brandy",
+    "n": 26
+   },
+   {
+    "w": "morrow",
+    "n": 19
+   },
+   {
+    "w": "bearers",
+    "n": 9
+   },
+   {
+    "w": "holster",
+    "n": 8
+   }
+  ],
+  "words_to_know": [
+   {
+    "w": "stretcher",
+    "n": 30
+   },
+   {
+    "w": "barman",
+    "n": 24
+   },
+   {
+    "w": "cognac",
+    "n": 21
+   },
+   {
+    "w": "embankment",
+    "n": 18
+   },
+   {
+    "w": "rowed",
+    "n": 17
+   },
+   {
+    "w": "vermouth",
+    "n": 16
+   },
+   {
+    "w": "carabinieri",
+    "n": 16
+   },
+   {
+    "w": "jaundice",
+    "n": 13
+   },
+   {
+    "w": "sergeants",
+    "n": 11
+   },
+   {
+    "w": "patted",
+    "n": 11
+   },
+   {
+    "w": "dugout",
+    "n": 10
+   },
+   {
+    "w": "capri",
+    "n": 10
+   },
+   {
+    "w": "grappa",
+    "n": 9
+   },
+   {
+    "w": "bearers",
+    "n": 9
+   },
+   {
+    "w": "tunic",
+    "n": 8
+   },
+   {
+    "w": "shone",
+    "n": 8
+   },
+   {
+    "w": "rucksack",
+    "n": 8
+   },
+   {
+    "w": "holster",
+    "n": 8
+   },
+   {
+    "w": "ambulances",
+    "n": 8
+   },
+   {
+    "w": "nightgown",
+    "n": 7
+   },
+   {
+    "w": "galleria",
+    "n": 7
+   },
+   {
+    "w": "crutches",
+    "n": 7
+   },
+   {
+    "w": "breathed",
+    "n": 7
+   },
+   {
+    "w": "armoire",
+    "n": 7
+   },
+   {
+    "w": "toboggan",
+    "n": 6
+   },
+   {
+    "w": "straightened",
+    "n": 6
+   },
+   {
+    "w": "shelling",
+    "n": 6
+   },
+   {
+    "w": "saluted",
+    "n": 6
+   },
+   {
+    "w": "mustaches",
+    "n": 6
+   },
+   {
+    "w": "lighted",
+    "n": 6
+   }
+  ]
+ },
+ "chapters": [
+  {
+   "n": 1,
+   "label": "CHAPTER I",
+   "title": null,
+   "words": 603,
+   "aloud_min": 4,
+   "silent_min": 2
+  },
+  {
+   "n": 2,
+   "label": "CHAPTER II",
+   "title": null,
+   "words": 1466,
+   "aloud_min": 10,
+   "silent_min": 6
+  },
+  {
+   "n": 3,
+   "label": "CHAPTER III",
+   "title": null,
+   "words": 1442,
+   "aloud_min": 10,
+   "silent_min": 6
+  },
+  {
+   "n": 4,
+   "label": "CHAPTER IV",
+   "title": null,
+   "words": 1667,
+   "aloud_min": 11,
+   "silent_min": 7
+  },
+  {
+   "n": 5,
+   "label": "CHAPTER V",
+   "title": null,
+   "words": 1716,
+   "aloud_min": 11,
+   "silent_min": 7
+  },
+  {
+   "n": 6,
+   "label": "CHAPTER VI",
+   "title": null,
+   "words": 1344,
+   "aloud_min": 9,
+   "silent_min": 5
+  },
+  {
+   "n": 7,
+   "label": "CHAPTER VII",
+   "title": null,
+   "words": 2760,
+   "aloud_min": 18,
+   "silent_min": 11
+  },
+  {
+   "n": 8,
+   "label": "CHAPTER VIII",
+   "title": null,
+   "words": 1088,
+   "aloud_min": 7,
+   "silent_min": 4
+  },
+  {
+   "n": 9,
+   "label": "CHAPTER IX",
+   "title": null,
+   "words": 4932,
+   "aloud_min": 33,
+   "silent_min": 20
+  },
+  {
+   "n": 10,
+   "label": "CHAPTER X",
+   "title": null,
+   "words": 1542,
+   "aloud_min": 10,
+   "silent_min": 6
+  },
+  {
+   "n": 11,
+   "label": "CHAPTER XI",
+   "title": null,
+   "words": 1535,
+   "aloud_min": 10,
+   "silent_min": 6
+  },
+  {
+   "n": 12,
+   "label": "CHAPTER XII",
+   "title": null,
+   "words": 1526,
+   "aloud_min": 10,
+   "silent_min": 6
+  },
+  {
+   "n": 13,
+   "label": "CHAPTER XIII",
+   "title": null,
+   "words": 2212,
+   "aloud_min": 15,
+   "silent_min": 9
+  },
+  {
+   "n": 14,
+   "label": "CHAPTER XIV",
+   "title": null,
+   "words": 1152,
+   "aloud_min": 8,
+   "silent_min": 5
+  },
+  {
+   "n": 15,
+   "label": "CHAPTER XV",
+   "title": null,
+   "words": 1769,
+   "aloud_min": 12,
+   "silent_min": 7
+  },
+  {
+   "n": 16,
+   "label": "CHAPTER XVI",
+   "title": null,
+   "words": 1313,
+   "aloud_min": 9,
+   "silent_min": 5
+  },
+  {
+   "n": 17,
+   "label": "CHAPTER XVII",
+   "title": null,
+   "words": 958,
+   "aloud_min": 6,
+   "silent_min": 4
+  },
+  {
+   "n": 18,
+   "label": "CHAPTER XVIII",
+   "title": null,
+   "words": 1561,
+   "aloud_min": 10,
+   "silent_min": 6
+  },
+  {
+   "n": 19,
+   "label": "CHAPTER XIX",
+   "title": null,
+   "words": 2910,
+   "aloud_min": 19,
+   "silent_min": 12
+  },
+  {
+   "n": 20,
+   "label": "CHAPTER XX",
+   "title": null,
+   "words": 1647,
+   "aloud_min": 11,
+   "silent_min": 7
+  },
+  {
+   "n": 21,
+   "label": "CHAPTER XXI",
+   "title": null,
+   "words": 2362,
+   "aloud_min": 16,
+   "silent_min": 9
+  },
+  {
+   "n": 22,
+   "label": "CHAPTER XXII",
+   "title": null,
+   "words": 1028,
+   "aloud_min": 7,
+   "silent_min": 4
+  },
+  {
+   "n": 23,
+   "label": "CHAPTER XXIII",
+   "title": null,
+   "words": 2885,
+   "aloud_min": 19,
+   "silent_min": 12
+  },
+  {
+   "n": 24,
+   "label": "CHAPTER XXIV",
+   "title": null,
+   "words": 1124,
+   "aloud_min": 7,
+   "silent_min": 4
+  },
+  {
+   "n": 25,
+   "label": "CHAPTER XXV",
+   "title": null,
+   "words": 3783,
+   "aloud_min": 25,
+   "silent_min": 15
+  },
+  {
+   "n": 26,
+   "label": "CHAPTER XXVI",
+   "title": null,
+   "words": 781,
+   "aloud_min": 5,
+   "silent_min": 3
+  },
+  {
+   "n": 27,
+   "label": "CHAPTER XXVII",
+   "title": null,
+   "words": 4042,
+   "aloud_min": 27,
+   "silent_min": 16
+  },
+  {
+   "n": 28,
+   "label": "CHAPTER XXVIII",
+   "title": null,
+   "words": 2679,
+   "aloud_min": 18,
+   "silent_min": 11
+  },
+  {
+   "n": 29,
+   "label": "CHAPTER XXIX",
+   "title": null,
+   "words": 1666,
+   "aloud_min": 11,
+   "silent_min": 7
+  },
+  {
+   "n": 30,
+   "label": "CHAPTER XXX",
+   "title": null,
+   "words": 5449,
+   "aloud_min": 36,
+   "silent_min": 22
+  },
+  {
+   "n": 31,
+   "label": "CHAPTER XXXI",
+   "title": null,
+   "words": 1686,
+   "aloud_min": 11,
+   "silent_min": 7
+  },
+  {
+   "n": 32,
+   "label": "CHAPTER XXXII",
+   "title": null,
+   "words": 778,
+   "aloud_min": 5,
+   "silent_min": 3
+  },
+  {
+   "n": 33,
+   "label": "CHAPTER XXXIII",
+   "title": null,
+   "words": 1475,
+   "aloud_min": 10,
+   "silent_min": 6
+  },
+  {
+   "n": 34,
+   "label": "CHAPTER XXXIV",
+   "title": null,
+   "words": 2665,
+   "aloud_min": 18,
+   "silent_min": 11
+  },
+  {
+   "n": 35,
+   "label": "CHAPTER XXXV",
+   "title": null,
+   "words": 2864,
+   "aloud_min": 19,
+   "silent_min": 11
+  },
+  {
+   "n": 36,
+   "label": "CHAPTER XXXVI",
+   "title": null,
+   "words": 1470,
+   "aloud_min": 10,
+   "silent_min": 6
+  },
+  {
+   "n": 37,
+   "label": "CHAPTER XXXVII",
+   "title": null,
+   "words": 4581,
+   "aloud_min": 31,
+   "silent_min": 18
+  },
+  {
+   "n": 38,
+   "label": "CHAPTER XXXVIII",
+   "title": null,
+   "words": 3546,
+   "aloud_min": 24,
+   "silent_min": 14
+  },
+  {
+   "n": 39,
+   "label": "CHAPTER XXXIX",
+   "title": null,
+   "words": 855,
+   "aloud_min": 6,
+   "silent_min": 3
+  },
+  {
+   "n": 40,
+   "label": "CHAPTER XL",
+   "title": null,
+   "words": 1632,
+   "aloud_min": 11,
+   "silent_min": 7
+  },
+  {
+   "n": 41,
+   "label": "CHAPTER XLI",
+   "title": null,
+   "words": 6522,
+   "aloud_min": 43,
+   "silent_min": 26
+  }
+ ],
+ "first_line": "In the late summer of that year we lived in a house in a village that looked across the river and the plain to the mountains.",
+ "arc": {
+  "points": [
+   0.183,
+   0.236,
+   0.198,
+   0.147,
+   0.138,
+   0.152,
+   0.136,
+   0.116,
+   0.051,
+   -0.102,
+   -0.262,
+   -0.337,
+   -0.415,
+   -0.538,
+   -0.679,
+   -0.77,
+   -0.81,
+   -0.755,
+   -0.628,
+   -0.487,
+   -0.388,
+   -0.231,
+   -0.021,
+   0.167,
+   0.343,
+   0.589,
+   0.817,
+   1.048,
+   1.21,
+   1.401,
+   1.542,
+   1.602,
+   1.643,
+   1.674,
+   1.547,
+   1.336,
+   1.104,
+   0.963,
+   0.803,
+   0.613,
+   0.457,
+   0.31,
+   0.162,
+   0.072,
+   0.04,
+   -0.002,
+   -0.141,
+   -0.303,
+   -0.394,
+   -0.454,
+   -0.515,
+   -0.584,
+   -0.642,
+   -0.7,
+   -0.757,
+   -0.783,
+   -0.775,
+   -0.845,
+   -0.98,
+   -1.118,
+   -1.265,
+   -1.429,
+   -1.617,
+   -1.786,
+   -1.898,
+   -2.0,
+   -2.021,
+   -1.932,
+   -1.798,
+   -1.574,
+   -1.279,
+   -0.929,
+   -0.572,
+   -0.256,
+   0.041,
+   0.368,
+   0.625,
+   0.868,
+   0.999,
+   1.087,
+   1.156,
+   1.231,
+   1.338,
+   1.467,
+   1.52,
+   1.556,
+   1.565,
+   1.527,
+   1.449,
+   1.321,
+   1.114,
+   0.815,
+   0.479,
+   0.104,
+   -0.272,
+   -0.69,
+   -0.873,
+   -1.07,
+   -1.282,
+   -1.474
+  ],
+  "chapter_marks": [
+   0.0,
+   0.68,
+   2.32,
+   3.94,
+   5.82,
+   7.74,
+   9.25,
+   12.36,
+   13.58,
+   19.12,
+   20.85,
+   22.57,
+   24.29,
+   26.77,
+   28.07,
+   30.06,
+   31.53,
+   32.61,
+   34.36,
+   37.63,
+   39.48,
+   42.13,
+   43.29,
+   46.53,
+   47.79,
+   52.04,
+   52.92,
+   57.46,
+   60.47,
+   62.34,
+   68.46,
+   70.36,
+   71.23,
+   72.89,
+   75.88,
+   79.1,
+   80.75,
+   85.9,
+   89.88,
+   90.84,
+   92.67
+  ],
+  "method": "VADER sentence sentiment, 100 equal slices, smoothed, z-scored"
+ },
+ "cast": {
+  "nodes": [
+   {
+    "id": "Catherine",
+    "mentions": 292,
+    "first_chapter": 5,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     0,
+     1,
+     9,
+     7,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     3,
+     1,
+     4,
+     4,
+     7,
+     8,
+     12,
+     5,
+     0,
+     32,
+     5,
+     2,
+     0,
+     0,
+     4,
+     0,
+     0,
+     0,
+     3,
+     0,
+     23,
+     9,
+     11,
+     36,
+     23,
+     4,
+     14,
+     65
+    ]
+   },
+   {
+    "id": "Rinaldi",
+    "mentions": 98,
+    "first_chapter": 3,
+    "by_chapter": [
+     0,
+     0,
+     5,
+     12,
+     2,
+     2,
+     6,
+     0,
+     0,
+     5,
+     1,
+     9,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     1,
+     0,
+     0,
+     0,
+     46,
+     1,
+     5,
+     0,
+     0,
+     0,
+     0,
+     1,
+     0,
+     0,
+     0,
+     0,
+     0,
+     2,
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "id": "Piani",
+    "mentions": 80,
+    "first_chapter": 27,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     17,
+     17,
+     13,
+     32,
+     0,
+     1,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "id": "Bonello",
+    "mentions": 75,
+    "first_chapter": 27,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     16,
+     17,
+     17,
+     25,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "id": "Aymo",
+    "mentions": 59,
+    "first_chapter": 27,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     13,
+     16,
+     12,
+     17,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     1
+    ]
+   },
+   {
+    "id": "Italian",
+    "mentions": 57,
+    "first_chapter": 2,
+    "by_chapter": [
+     0,
+     2,
+     0,
+     3,
+     5,
+     0,
+     3,
+     0,
+     5,
+     1,
+     1,
+     0,
+     4,
+     2,
+     1,
+     1,
+     0,
+     1,
+     6,
+     0,
+     0,
+     1,
+     0,
+     0,
+     2,
+     0,
+     0,
+     2,
+     0,
+     4,
+     0,
+     0,
+     0,
+     7,
+     5,
+     0,
+     0,
+     0,
+     0,
+     1,
+     0
+    ]
+   },
+   {
+    "id": "Barkley",
+    "mentions": 43,
+    "first_chapter": 3,
+    "by_chapter": [
+     0,
+     0,
+     5,
+     6,
+     7,
+     5,
+     4,
+     1,
+     0,
+     2,
+     0,
+     0,
+     1,
+     2,
+     2,
+     0,
+     4,
+     1,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     2,
+     1,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "id": "Ferguson",
+    "mentions": 42,
+    "first_chapter": 4,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     6,
+     3,
+     0,
+     1,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     2,
+     2,
+     0,
+     1,
+     4,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     13,
+     9,
+     0,
+     1,
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "id": "Austrians",
+    "mentions": 34,
+    "first_chapter": 2,
+    "by_chapter": [
+     0,
+     2,
+     1,
+     0,
+     4,
+     0,
+     2,
+     1,
+     2,
+     0,
+     0,
+     0,
+     0,
+     0,
+     1,
+     0,
+     1,
+     0,
+     3,
+     0,
+     1,
+     0,
+     0,
+     0,
+     0,
+     3,
+     10,
+     2,
+     0,
+     1,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "id": "Italians",
+    "mentions": 30,
+    "first_chapter": 5,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     0,
+     5,
+     0,
+     0,
+     0,
+     1,
+     0,
+     0,
+     1,
+     2,
+     0,
+     0,
+     0,
+     0,
+     0,
+     1,
+     5,
+     4,
+     0,
+     1,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     6,
+     0,
+     0,
+     1,
+     1,
+     0,
+     0,
+     2,
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "id": "Milan",
+    "mentions": 30,
+    "first_chapter": 3,
+    "by_chapter": [
+     0,
+     0,
+     1,
+     0,
+     0,
+     0,
+     3,
+     0,
+     0,
+     0,
+     0,
+     7,
+     1,
+     1,
+     1,
+     0,
+     0,
+     0,
+     2,
+     1,
+     1,
+     1,
+     2,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     2,
+     0,
+     0,
+     1,
+     2,
+     1,
+     0,
+     1,
+     1,
+     0,
+     0,
+     1
+    ]
+   },
+   {
+    "id": "Ettore",
+    "mentions": 27,
+    "first_chapter": 19,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     26,
+     0,
+     1,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "id": "Germans",
+    "mentions": 25,
+    "first_chapter": 4,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     2,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     2,
+     0,
+     0,
+     0,
+     0,
+     0,
+     5,
+     0,
+     0,
+     15,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     1,
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "id": "Gage",
+    "mentions": 24,
+    "first_chapter": 13,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     4,
+     4,
+     4,
+     1,
+     5,
+     0,
+     0,
+     0,
+     0,
+     6,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   }
+  ],
+  "edges": [
+   {
+    "a": "Aymo",
+    "b": "Piani",
+    "w": 14
+   },
+   {
+    "a": "Bonello",
+    "b": "Piani",
+    "w": 14
+   },
+   {
+    "a": "Aymo",
+    "b": "Bonello",
+    "w": 13
+   },
+   {
+    "a": "Catherine",
+    "b": "Ferguson",
+    "w": 12
+   },
+   {
+    "a": "Barkley",
+    "b": "Catherine",
+    "w": 11
+   },
+   {
+    "a": "Barkley",
+    "b": "Rinaldi",
+    "w": 6
+   },
+   {
+    "a": "Barkley",
+    "b": "Ferguson",
+    "w": 5
+   },
+   {
+    "a": "Catherine",
+    "b": "Milan",
+    "w": 5
+   },
+   {
+    "a": "Milan",
+    "b": "Rinaldi",
+    "w": 5
+   },
+   {
+    "a": "Germans",
+    "b": "Italians",
+    "w": 5
+   },
+   {
+    "a": "Italian",
+    "b": "Italians",
+    "w": 4
+   },
+   {
+    "a": "Catherine",
+    "b": "Italians",
+    "w": 4
+   },
+   {
+    "a": "Ettore",
+    "b": "Italian",
+    "w": 4
+   },
+   {
+    "a": "Austrians",
+    "b": "Italians",
+    "w": 3
+   },
+   {
+    "a": "Catherine",
+    "b": "Rinaldi",
+    "w": 3
+   },
+   {
+    "a": "Austrians",
+    "b": "Catherine",
+    "w": 3
+   },
+   {
+    "a": "Italians",
+    "b": "Milan",
+    "w": 3
+   },
+   {
+    "a": "Catherine",
+    "b": "Italian",
+    "w": 3
+   },
+   {
+    "a": "Austrians",
+    "b": "Germans",
+    "w": 3
+   },
+   {
+    "a": "Aymo",
+    "b": "Italians",
+    "w": 3
+   },
+   {
+    "a": "Ferguson",
+    "b": "Rinaldi",
+    "w": 2
+   },
+   {
+    "a": "Austrians",
+    "b": "Barkley",
+    "w": 2
+   },
+   {
+    "a": "Austrians",
+    "b": "Milan",
+    "w": 2
+   },
+   {
+    "a": "Gage",
+    "b": "Milan",
+    "w": 2
+   },
+   {
+    "a": "Ferguson",
+    "b": "Italians",
+    "w": 2
+   },
+   {
+    "a": "Catherine",
+    "b": "Ettore",
+    "w": 2
+   },
+   {
+    "a": "Aymo",
+    "b": "Catherine",
+    "w": 2
+   },
+   {
+    "a": "Germans",
+    "b": "Piani",
+    "w": 2
+   },
+   {
+    "a": "Italians",
+    "b": "Piani",
+    "w": 2
+   },
+   {
+    "a": "Bonello",
+    "b": "Italians",
+    "w": 2
+   },
+   {
+    "a": "Bonello",
+    "b": "Germans",
+    "w": 2
+   },
+   {
+    "a": "Aymo",
+    "b": "Germans",
+    "w": 2
+   },
+   {
+    "a": "Ferguson",
+    "b": "Italian",
+    "w": 2
+   }
+  ],
+  "method": "Name mentions; two characters are linked when named in the same paragraph (2+ times). Names found automatically: the most-named capitalised words, which can include places."
+ }
+}

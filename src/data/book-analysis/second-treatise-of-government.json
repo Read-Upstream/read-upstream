@@ -1,0 +1,381 @@
+{
+ "slug": "second-treatise-of-government",
+ "source": {
+  "name": "Project Gutenberg",
+  "id": 7370,
+  "title": "Second Treatise of Government",
+  "url": "https://www.gutenberg.org/ebooks/7370"
+ },
+ "method": "full-text",
+ "auto": true,
+ "role": "page",
+ "label": null,
+ "words": 56266,
+ "sentences": 1265,
+ "hours_silent": 3.8,
+ "hours_aloud": 6.3,
+ "difficulty": {
+  "fk_grade": 18.8,
+  "words_per_sentence": 44.5,
+  "median_sentence": 31,
+  "long_sentence_share": 0.428,
+  "syllables_per_word": 1.44
+ },
+ "sentence_hist": [
+  0.2648,
+  0.0356,
+  0.0348,
+  0.0411,
+  0.0569,
+  0.0545,
+  0.0972,
+  0.0759,
+  0.3391
+ ],
+ "dialogue_share": 0.0,
+ "generated": "2026-12-10",
+ "vocabulary": {
+  "unique_words": 4471,
+  "ttr_1000": 0.356,
+  "rare_share": 0.0263,
+  "distinctive": [
+   {
+    "w": "chuse",
+    "n": 8
+   },
+   {
+    "w": "thereunto",
+    "n": 9
+   },
+   {
+    "w": "commonwealths",
+    "n": 20
+   },
+   {
+    "w": "shewed",
+    "n": 10
+   },
+   {
+    "w": "subjection",
+    "n": 29
+   },
+   {
+    "w": "shew",
+    "n": 18
+   },
+   {
+    "w": "quod",
+    "n": 11
+   },
+   {
+    "w": "usurpation",
+    "n": 9
+   },
+   {
+    "w": "betwixt",
+    "n": 10
+   },
+   {
+    "w": "whereof",
+    "n": 11
+   },
+   {
+    "w": "politic",
+    "n": 21
+   },
+   {
+    "w": "freemen",
+    "n": 10
+   },
+   {
+    "w": "prerogative",
+    "n": 33
+   },
+   {
+    "w": "subsist",
+    "n": 9
+   },
+   {
+    "w": "reparation",
+    "n": 11
+   },
+   {
+    "w": "hath",
+    "n": 102
+   },
+   {
+    "w": "conjugal",
+    "n": 8
+   },
+   {
+    "w": "supposing",
+    "n": 15
+   },
+   {
+    "w": "conqueror",
+    "n": 25
+   },
+   {
+    "w": "paternal",
+    "n": 28
+   },
+   {
+    "w": "pretence",
+    "n": 8
+   },
+   {
+    "w": "monarchies",
+    "n": 8
+   },
+   {
+    "w": "aggressor",
+    "n": 13
+   },
+   {
+    "w": "tacit",
+    "n": 10
+   }
+  ],
+  "words_to_know": [
+   {
+    "w": "prerogative",
+    "n": 33
+   },
+   {
+    "w": "subjection",
+    "n": 29
+   },
+   {
+    "w": "paternal",
+    "n": 28
+   },
+   {
+    "w": "conqueror",
+    "n": 25
+   },
+   {
+    "w": "politic",
+    "n": 21
+   },
+   {
+    "w": "commonwealths",
+    "n": 20
+   },
+   {
+    "w": "pleases",
+    "n": 17
+   },
+   {
+    "w": "supposing",
+    "n": 15
+   },
+   {
+    "w": "aggressor",
+    "n": 13
+   },
+   {
+    "w": "ceases",
+    "n": 12
+   },
+   {
+    "w": "whereof",
+    "n": 11
+   },
+   {
+    "w": "reparation",
+    "n": 11
+   },
+   {
+    "w": "consented",
+    "n": 11
+   },
+   {
+    "w": "tacit",
+    "n": 10
+   },
+   {
+    "w": "posterity",
+    "n": 10
+   },
+   {
+    "w": "freemen",
+    "n": 10
+   },
+   {
+    "w": "betwixt",
+    "n": 10
+   },
+   {
+    "w": "usurpation",
+    "n": 9
+   },
+   {
+    "w": "subsist",
+    "n": 9
+   },
+   {
+    "w": "reverence",
+    "n": 8
+   },
+   {
+    "w": "redress",
+    "n": 8
+   },
+   {
+    "w": "pretence",
+    "n": 8
+   },
+   {
+    "w": "monarchies",
+    "n": 8
+   },
+   {
+    "w": "conjugal",
+    "n": 8
+   },
+   {
+    "w": "restrain",
+    "n": 7
+   },
+   {
+    "w": "promulgated",
+    "n": 7
+   },
+   {
+    "w": "procreation",
+    "n": 7
+   },
+   {
+    "w": "forfeited",
+    "n": 7
+   },
+   {
+    "w": "whence",
+    "n": 6
+   },
+   {
+    "w": "prudence",
+    "n": 6
+   }
+  ]
+ },
+ "chapters": [
+  {
+   "n": 1,
+   "label": "Whole book",
+   "title": null,
+   "words": 56266,
+   "aloud_min": 375,
+   "silent_min": 225
+  }
+ ],
+ "first_line": "Digitized by Dave Gowan.",
+ "arc": {
+  "points": [
+   -1.556,
+   -1.649,
+   -1.711,
+   -1.729,
+   -1.779,
+   -1.863,
+   -1.767,
+   -1.665,
+   -1.61,
+   -1.491,
+   -1.241,
+   -0.964,
+   -0.717,
+   -0.427,
+   -0.199,
+   -0.045,
+   0.154,
+   0.434,
+   0.666,
+   0.807,
+   0.933,
+   1.08,
+   1.271,
+   1.472,
+   1.65,
+   1.778,
+   1.825,
+   1.803,
+   1.735,
+   1.614,
+   1.444,
+   1.215,
+   0.985,
+   0.764,
+   0.534,
+   0.364,
+   0.326,
+   0.335,
+   0.375,
+   0.468,
+   0.531,
+   0.589,
+   0.666,
+   0.759,
+   0.791,
+   0.746,
+   0.731,
+   0.726,
+   0.705,
+   0.724,
+   0.728,
+   0.695,
+   0.635,
+   0.618,
+   0.612,
+   0.575,
+   0.578,
+   0.566,
+   0.56,
+   0.607,
+   0.687,
+   0.79,
+   0.887,
+   0.963,
+   1.007,
+   0.972,
+   0.928,
+   0.773,
+   0.545,
+   0.292,
+   0.017,
+   -0.267,
+   -0.526,
+   -0.727,
+   -0.9,
+   -1.083,
+   -1.1,
+   -1.091,
+   -1.079,
+   -1.031,
+   -0.988,
+   -0.931,
+   -0.908,
+   -0.889,
+   -0.831,
+   -0.818,
+   -0.795,
+   -0.754,
+   -0.741,
+   -0.742,
+   -0.794,
+   -0.828,
+   -0.831,
+   -0.831,
+   -0.835,
+   -0.833,
+   -0.863,
+   -0.887,
+   -0.89,
+   -0.834
+  ],
+  "chapter_marks": [
+   0.0
+  ],
+  "method": "VADER sentence sentiment, 100 equal slices, smoothed, z-scored"
+ }
+}

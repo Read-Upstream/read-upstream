@@ -6,6 +6,8 @@
   "title": "Anne of Green Gables",
   "url": "https://www.gutenberg.org/ebooks/45"
  },
+ "method": "full-text",
+ "auto": false,
  "role": "page",
  "label": null,
  "words": 103189,
@@ -31,7 +33,7 @@
   0.0138
  ],
  "dialogue_share": 0.47,
- "generated": "2026-12-09",
+ "generated": "2026-12-10",
  "vocabulary": {
   "unique_words": 7524,
   "ttr_1000": 0.423,

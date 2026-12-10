@@ -1,0 +1,970 @@
+{
+ "slug": "dead-souls",
+ "source": {
+  "name": "Project Gutenberg",
+  "id": 1081,
+  "title": "Dead Souls",
+  "url": "https://www.gutenberg.org/ebooks/1081"
+ },
+ "method": "full-text",
+ "auto": true,
+ "role": "page",
+ "label": null,
+ "words": 110987,
+ "sentences": 4936,
+ "hours_silent": 7.4,
+ "hours_aloud": 12.3,
+ "difficulty": {
+  "fk_grade": 10.0,
+  "words_per_sentence": 22.5,
+  "median_sentence": 16.0,
+  "long_sentence_share": 0.153,
+  "syllables_per_word": 1.43
+ },
+ "sentence_hist": [
+  0.1108,
+  0.2073,
+  0.1586,
+  0.1155,
+  0.0906,
+  0.0744,
+  0.0985,
+  0.0563,
+  0.0881
+ ],
+ "dialogue_share": 0.394,
+ "generated": "2026-12-10",
+ "vocabulary": {
+  "unique_words": 10254,
+  "ttr_1000": 0.454,
+  "rare_share": 0.0396,
+  "distinctive": [
+   {
+    "w": "kopeck",
+    "n": 21
+   },
+   {
+    "w": "barin",
+    "n": 40
+   },
+   {
+    "w": "versts",
+    "n": 18
+   },
+   {
+    "w": "kopecks",
+    "n": 20
+   },
+   {
+    "w": "roubles",
+    "n": 81
+   },
+   {
+    "w": "rouble",
+    "n": 15
+   },
+   {
+    "w": "serf",
+    "n": 23
+   },
+   {
+    "w": "waggon",
+    "n": 11
+   },
+   {
+    "w": "wearisome",
+    "n": 8
+   },
+   {
+    "w": "wherefore",
+    "n": 36
+   },
+   {
+    "w": "coachman",
+    "n": 20
+   },
+   {
+    "w": "serfs",
+    "n": 27
+   },
+   {
+    "w": "contrive",
+    "n": 8
+   },
+   {
+    "w": "whither",
+    "n": 14
+   },
+   {
+    "w": "hastened",
+    "n": 18
+   },
+   {
+    "w": "exclaimed",
+    "n": 36
+   },
+   {
+    "w": "whist",
+    "n": 8
+   },
+   {
+    "w": "footman",
+    "n": 10
+   },
+   {
+    "w": "aught",
+    "n": 8
+   },
+   {
+    "w": "whereof",
+    "n": 8
+   },
+   {
+    "w": "inquired",
+    "n": 26
+   },
+   {
+    "w": "thither",
+    "n": 9
+   },
+   {
+    "w": "landowner",
+    "n": 35
+   },
+   {
+    "w": "verandah",
+    "n": 11
+   }
+  ],
+  "words_to_know": [
+   {
+    "w": "roubles",
+    "n": 81
+   },
+   {
+    "w": "wherefore",
+    "n": 36
+   },
+   {
+    "w": "exclaimed",
+    "n": 36
+   },
+   {
+    "w": "landowner",
+    "n": 35
+   },
+   {
+    "w": "serfs",
+    "n": 27
+   },
+   {
+    "w": "inquired",
+    "n": 26
+   },
+   {
+    "w": "coachman",
+    "n": 20
+   },
+   {
+    "w": "trifle",
+    "n": 18
+   },
+   {
+    "w": "hastened",
+    "n": 18
+   },
+   {
+    "w": "whereupon",
+    "n": 17
+   },
+   {
+    "w": "bailiff",
+    "n": 17
+   },
+   {
+    "w": "rascal",
+    "n": 16
+   },
+   {
+    "w": "rouble",
+    "n": 15
+   },
+   {
+    "w": "whither",
+    "n": 14
+   },
+   {
+    "w": "sundry",
+    "n": 14
+   },
+   {
+    "w": "rascals",
+    "n": 13
+   },
+   {
+    "w": "hitherto",
+    "n": 13
+   },
+   {
+    "w": "agreeable",
+    "n": 13
+   },
+   {
+    "w": "muttered",
+    "n": 12
+   },
+   {
+    "w": "housekeeper",
+    "n": 12
+   },
+   {
+    "w": "gazing",
+    "n": 12
+   },
+   {
+    "w": "gazed",
+    "n": 12
+   },
+   {
+    "w": "contrived",
+    "n": 12
+   },
+   {
+    "w": "whence",
+    "n": 11
+   },
+   {
+    "w": "waggon",
+    "n": 11
+   },
+   {
+    "w": "verandah",
+    "n": 11
+   },
+   {
+    "w": "thence",
+    "n": 11
+   },
+   {
+    "w": "retorted",
+    "n": 11
+   },
+   {
+    "w": "mutton",
+    "n": 11
+   },
+   {
+    "w": "thereto",
+    "n": 10
+   }
+  ]
+ },
+ "chapters": [
+  {
+   "n": 1,
+   "label": "CHAPTER I",
+   "title": null,
+   "words": 12472,
+   "aloud_min": 83,
+   "silent_min": 50
+  },
+  {
+   "n": 2,
+   "label": "CHAPTER II",
+   "title": null,
+   "words": 8901,
+   "aloud_min": 59,
+   "silent_min": 36
+  },
+  {
+   "n": 3,
+   "label": "CHAPTER III",
+   "title": null,
+   "words": 14870,
+   "aloud_min": 99,
+   "silent_min": 59
+  },
+  {
+   "n": 4,
+   "label": "CHAPTER IV",
+   "title": null,
+   "words": 22234,
+   "aloud_min": 148,
+   "silent_min": 89
+  },
+  {
+   "n": 5,
+   "label": "CHAPTER V",
+   "title": "Certainly Chichikov was a thorough coward, for, although the britchka",
+   "words": 8129,
+   "aloud_min": 54,
+   "silent_min": 33
+  },
+  {
+   "n": 6,
+   "label": "CHAPTER VI",
+   "title": "Chichikov’s amusement at the peasant’s outburst prevented him from",
+   "words": 5668,
+   "aloud_min": 38,
+   "silent_min": 23
+  },
+  {
+   "n": 7,
+   "label": "CHAPTER VII",
+   "title": null,
+   "words": 7689,
+   "aloud_min": 51,
+   "silent_min": 31
+  },
+  {
+   "n": 8,
+   "label": "CHAPTER VIII",
+   "title": null,
+   "words": 7310,
+   "aloud_min": 49,
+   "silent_min": 29
+  },
+  {
+   "n": 9,
+   "label": "CHAPTER IX",
+   "title": null,
+   "words": 3916,
+   "aloud_min": 26,
+   "silent_min": 16
+  },
+  {
+   "n": 10,
+   "label": "CHAPTER X",
+   "title": null,
+   "words": 5160,
+   "aloud_min": 34,
+   "silent_min": 21
+  },
+  {
+   "n": 11,
+   "label": "CHAPTER XI",
+   "title": null,
+   "words": 14638,
+   "aloud_min": 98,
+   "silent_min": 59
+  }
+ ],
+ "first_line": "Why do I so persistently paint the poverty, the imperfections of Russian life, and delve into the remotest depths, the most retired holes and corners, of our Empire for my subjects?",
+ "arc": {
+  "points": [
+   1.438,
+   1.269,
+   1.229,
+   1.279,
+   1.191,
+   0.987,
+   0.997,
+   1.149,
+   1.408,
+   1.54,
+   1.762,
+   1.836,
+   1.767,
+   1.832,
+   1.787,
+   1.6,
+   1.273,
+   0.937,
+   0.735,
+   0.44,
+   0.178,
+   0.015,
+   -0.101,
+   -0.148,
+   -0.144,
+   -0.133,
+   -0.19,
+   -0.327,
+   -0.41,
+   -0.359,
+   -0.325,
+   -0.366,
+   -0.458,
+   -0.571,
+   -0.557,
+   -0.509,
+   -0.469,
+   -0.409,
+   -0.443,
+   -0.468,
+   -0.523,
+   -0.558,
+   -0.562,
+   -0.697,
+   -0.829,
+   -0.885,
+   -0.924,
+   -0.969,
+   -1.07,
+   -1.083,
+   -1.077,
+   -1.11,
+   -1.152,
+   -1.159,
+   -1.173,
+   -1.334,
+   -1.453,
+   -1.493,
+   -1.613,
+   -1.692,
+   -1.778,
+   -1.729,
+   -1.698,
+   -1.599,
+   -1.245,
+   -0.948,
+   -0.635,
+   -0.18,
+   0.222,
+   0.645,
+   0.954,
+   1.222,
+   1.329,
+   1.184,
+   1.124,
+   0.929,
+   0.59,
+   0.227,
+   -0.134,
+   -0.455,
+   -0.738,
+   -0.883,
+   -0.849,
+   -0.889,
+   -0.828,
+   -0.698,
+   -0.496,
+   -0.169,
+   0.172,
+   0.524,
+   0.763,
+   0.847,
+   0.94,
+   0.97,
+   0.968,
+   0.932,
+   0.855,
+   0.738,
+   0.547,
+   0.366
+  ],
+  "chapter_marks": [
+   0.0,
+   11.24,
+   19.26,
+   32.66,
+   52.69,
+   60.01,
+   65.12,
+   72.05,
+   78.63,
+   82.16,
+   86.81
+  ],
+  "method": "VADER sentence sentiment, 100 equal slices, smoothed, z-scored"
+ },
+ "cast": {
+  "nodes": [
+   {
+    "id": "Chichikov",
+    "mentions": 656,
+    "first_chapter": 1,
+    "by_chapter": [
+     26,
+     59,
+     113,
+     128,
+     67,
+     40,
+     51,
+     45,
+     19,
+     34,
+     74
+    ]
+   },
+   {
+    "id": "Sobakevitch",
+    "mentions": 90,
+    "first_chapter": 2,
+    "by_chapter": [
+     0,
+     2,
+     0,
+     0,
+     58,
+     1,
+     28,
+     0,
+     1,
+     0,
+     0
+    ]
+   },
+   {
+    "id": "Manilov",
+    "mentions": 83,
+    "first_chapter": 2,
+    "by_chapter": [
+     0,
+     68,
+     0,
+     0,
+     0,
+     0,
+     13,
+     0,
+     1,
+     0,
+     1
+    ]
+   },
+   {
+    "id": "Tientietnikov",
+    "mentions": 78,
+    "first_chapter": 1,
+    "by_chapter": [
+     76,
+     0,
+     1,
+     1,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "id": "Governor",
+    "mentions": 71,
+    "first_chapter": 2,
+    "by_chapter": [
+     0,
+     3,
+     0,
+     15,
+     7,
+     0,
+     0,
+     15,
+     17,
+     12,
+     2
+    ]
+   },
+   {
+    "id": "Ivanovitch",
+    "mentions": 65,
+    "first_chapter": 1,
+    "by_chapter": [
+     9,
+     7,
+     5,
+     28,
+     2,
+     0,
+     6,
+     3,
+     1,
+     2,
+     2
+    ]
+   },
+   {
+    "id": "Platon",
+    "mentions": 63,
+    "first_chapter": 3,
+    "by_chapter": [
+     0,
+     0,
+     29,
+     34,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "id": "Russian",
+    "mentions": 62,
+    "first_chapter": 1,
+    "by_chapter": [
+     9,
+     5,
+     9,
+     18,
+     7,
+     1,
+     4,
+     3,
+     0,
+     1,
+     5
+    ]
+   },
+   {
+    "id": "Paul",
+    "mentions": 58,
+    "first_chapter": 1,
+    "by_chapter": [
+     3,
+     7,
+     5,
+     28,
+     2,
+     0,
+     6,
+     3,
+     1,
+     1,
+     2
+    ]
+   },
+   {
+    "id": "President",
+    "mentions": 55,
+    "first_chapter": 2,
+    "by_chapter": [
+     0,
+     2,
+     0,
+     0,
+     3,
+     2,
+     26,
+     4,
+     2,
+     16,
+     0
+    ]
+   },
+   {
+    "id": "Footnote",
+    "mentions": 52,
+    "first_chapter": 4,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     52,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "id": "Selifan",
+    "mentions": 52,
+    "first_chapter": 1,
+    "by_chapter": [
+     2,
+     4,
+     7,
+     2,
+     7,
+     2,
+     6,
+     0,
+     1,
+     3,
+     18
+    ]
+   },
+   {
+    "id": "Plushkin",
+    "mentions": 47,
+    "first_chapter": 5,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     0,
+     7,
+     32,
+     7,
+     0,
+     1,
+     0,
+     0
+    ]
+   },
+   {
+    "id": "Khlobuev",
+    "mentions": 46,
+    "first_chapter": 3,
+    "by_chapter": [
+     0,
+     0,
+     2,
+     44,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   }
+  ],
+  "edges": [
+   {
+    "a": "Ivanovitch",
+    "b": "Paul",
+    "w": 54
+   },
+   {
+    "a": "Chichikov",
+    "b": "Sobakevitch",
+    "w": 31
+   },
+   {
+    "a": "Chichikov",
+    "b": "Governor",
+    "w": 28
+   },
+   {
+    "a": "Chichikov",
+    "b": "Russian",
+    "w": 21
+   },
+   {
+    "a": "Chichikov",
+    "b": "Platon",
+    "w": 21
+   },
+   {
+    "a": "Chichikov",
+    "b": "Manilov",
+    "w": 20
+   },
+   {
+    "a": "Chichikov",
+    "b": "Plushkin",
+    "w": 18
+   },
+   {
+    "a": "Chichikov",
+    "b": "Ivanovitch",
+    "w": 17
+   },
+   {
+    "a": "Chichikov",
+    "b": "Selifan",
+    "w": 17
+   },
+   {
+    "a": "Chichikov",
+    "b": "President",
+    "w": 17
+   },
+   {
+    "a": "Chichikov",
+    "b": "Paul",
+    "w": 16
+   },
+   {
+    "a": "Chichikov",
+    "b": "Tientietnikov",
+    "w": 13
+   },
+   {
+    "a": "Footnote",
+    "b": "Russian",
+    "w": 10
+   },
+   {
+    "a": "Chichikov",
+    "b": "Khlobuev",
+    "w": 8
+   },
+   {
+    "a": "Ivanovitch",
+    "b": "President",
+    "w": 7
+   },
+   {
+    "a": "Ivanovitch",
+    "b": "Manilov",
+    "w": 6
+   },
+   {
+    "a": "Manilov",
+    "b": "Paul",
+    "w": 6
+   },
+   {
+    "a": "Russian",
+    "b": "Sobakevitch",
+    "w": 6
+   },
+   {
+    "a": "Plushkin",
+    "b": "Sobakevitch",
+    "w": 6
+   },
+   {
+    "a": "Paul",
+    "b": "President",
+    "w": 6
+   },
+   {
+    "a": "Ivanovitch",
+    "b": "Tientietnikov",
+    "w": 5
+   },
+   {
+    "a": "Russian",
+    "b": "Selifan",
+    "w": 5
+   },
+   {
+    "a": "Khlobuev",
+    "b": "Platon",
+    "w": 5
+   },
+   {
+    "a": "President",
+    "b": "Sobakevitch",
+    "w": 5
+   },
+   {
+    "a": "Governor",
+    "b": "President",
+    "w": 5
+   },
+   {
+    "a": "Manilov",
+    "b": "Sobakevitch",
+    "w": 4
+   },
+   {
+    "a": "Ivanovitch",
+    "b": "Sobakevitch",
+    "w": 4
+   },
+   {
+    "a": "Governor",
+    "b": "Sobakevitch",
+    "w": 4
+   },
+   {
+    "a": "Paul",
+    "b": "Sobakevitch",
+    "w": 4
+   },
+   {
+    "a": "Governor",
+    "b": "Ivanovitch",
+    "w": 4
+   },
+   {
+    "a": "Manilov",
+    "b": "Russian",
+    "w": 3
+   },
+   {
+    "a": "Ivanovitch",
+    "b": "Khlobuev",
+    "w": 3
+   },
+   {
+    "a": "Khlobuev",
+    "b": "Paul",
+    "w": 3
+   },
+   {
+    "a": "Ivanovitch",
+    "b": "Selifan",
+    "w": 3
+   },
+   {
+    "a": "Paul",
+    "b": "Selifan",
+    "w": 3
+   },
+   {
+    "a": "Governor",
+    "b": "Paul",
+    "w": 3
+   },
+   {
+    "a": "Manilov",
+    "b": "President",
+    "w": 3
+   },
+   {
+    "a": "Plushkin",
+    "b": "President",
+    "w": 3
+   },
+   {
+    "a": "Russian",
+    "b": "Tientietnikov",
+    "w": 2
+   },
+   {
+    "a": "Manilov",
+    "b": "Selifan",
+    "w": 2
+   },
+   {
+    "a": "Governor",
+    "b": "Manilov",
+    "w": 2
+   },
+   {
+    "a": "Ivanovitch",
+    "b": "Russian",
+    "w": 2
+   },
+   {
+    "a": "Paul",
+    "b": "Russian",
+    "w": 2
+   },
+   {
+    "a": "Ivanovitch",
+    "b": "Platon",
+    "w": 2
+   },
+   {
+    "a": "Paul",
+    "b": "Platon",
+    "w": 2
+   },
+   {
+    "a": "Selifan",
+    "b": "Sobakevitch",
+    "w": 2
+   },
+   {
+    "a": "Plushkin",
+    "b": "Selifan",
+    "w": 2
+   },
+   {
+    "a": "Plushkin",
+    "b": "Russian",
+    "w": 2
+   }
+  ],
+  "method": "Name mentions; two characters are linked when named in the same paragraph (2+ times). Names found automatically: the most-named capitalised words, which can include places."
+ }
+}

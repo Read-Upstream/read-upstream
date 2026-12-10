@@ -1,0 +1,610 @@
+{
+ "slug": "shen-of-the-sea",
+ "source": {
+  "name": "Project Gutenberg",
+  "id": 65206,
+  "title": "Shen of the Sea: A Book for Children",
+  "url": "https://www.gutenberg.org/ebooks/65206"
+ },
+ "method": "full-text",
+ "auto": true,
+ "role": "page",
+ "label": null,
+ "words": 39643,
+ "sentences": 3660,
+ "hours_silent": 2.6,
+ "hours_aloud": 4.4,
+ "difficulty": {
+  "fk_grade": 4.0,
+  "words_per_sentence": 10.8,
+  "median_sentence": 9.0,
+  "long_sentence_share": 0.006,
+  "syllables_per_word": 1.3
+ },
+ "sentence_hist": [
+  0.2049,
+  0.3664,
+  0.2317,
+  0.1115,
+  0.0541,
+  0.0158,
+  0.0101,
+  0.0033,
+  0.0022
+ ],
+ "dialogue_share": 0.238,
+ "generated": "2026-12-10",
+ "vocabulary": {
+  "unique_words": 5407,
+  "ttr_1000": 0.438,
+  "rare_share": 0.0473,
+  "distinctive": [
+   {
+    "w": "tieh",
+    "n": 8
+   },
+   {
+    "w": "loong",
+    "n": 26
+   },
+   {
+    "w": "beheld",
+    "n": 11
+   },
+   {
+    "w": "gazed",
+    "n": 16
+   },
+   {
+    "w": "cabbages",
+    "n": 9
+   },
+   {
+    "w": "hastened",
+    "n": 9
+   },
+   {
+    "w": "beggar",
+    "n": 16
+   },
+   {
+    "w": "pies",
+    "n": 29
+   },
+   {
+    "w": "donkey",
+    "n": 26
+   },
+   {
+    "w": "wept",
+    "n": 10
+   },
+   {
+    "w": "awoke",
+    "n": 8
+   },
+   {
+    "w": "plaques",
+    "n": 8
+   },
+   {
+    "w": "bamboo",
+    "n": 22
+   },
+   {
+    "w": "maiden",
+    "n": 32
+   },
+   {
+    "w": "traveler",
+    "n": 17
+   },
+   {
+    "w": "robbers",
+    "n": 11
+   },
+   {
+    "w": "dashed",
+    "n": 8
+   },
+   {
+    "w": "generals",
+    "n": 21
+   },
+   {
+    "w": "demons",
+    "n": 39
+   },
+   {
+    "w": "garments",
+    "n": 12
+   },
+   {
+    "w": "flung",
+    "n": 8
+   },
+   {
+    "w": "kang",
+    "n": 13
+   },
+   {
+    "w": "jade",
+    "n": 20
+   },
+   {
+    "w": "bushes",
+    "n": 12
+   }
+  ],
+  "words_to_know": [
+   {
+    "w": "loong",
+    "n": 26
+   },
+   {
+    "w": "gazed",
+    "n": 16
+   },
+   {
+    "w": "beggar",
+    "n": 16
+   },
+   {
+    "w": "beheld",
+    "n": 11
+   },
+   {
+    "w": "hastened",
+    "n": 9
+   },
+   {
+    "w": "cabbages",
+    "n": 9
+   },
+   {
+    "w": "plaques",
+    "n": 8
+   },
+   {
+    "w": "dashed",
+    "n": 8
+   },
+   {
+    "w": "awoke",
+    "n": 8
+   },
+   {
+    "w": "trifle",
+    "n": 7
+   },
+   {
+    "w": "roared",
+    "n": 7
+   },
+   {
+    "w": "mandarins",
+    "n": 7
+   },
+   {
+    "w": "crawled",
+    "n": 7
+   },
+   {
+    "w": "chanced",
+    "n": 7
+   },
+   {
+    "w": "slumber",
+    "n": 6
+   },
+   {
+    "w": "silks",
+    "n": 6
+   },
+   {
+    "w": "milking",
+    "n": 6
+   },
+   {
+    "w": "knelt",
+    "n": 6
+   },
+   {
+    "w": "hurled",
+    "n": 6
+   },
+   {
+    "w": "galloped",
+    "n": 6
+   },
+   {
+    "w": "astrologer",
+    "n": 6
+   },
+   {
+    "w": "weighty",
+    "n": 5
+   },
+   {
+    "w": "warlike",
+    "n": 5
+   },
+   {
+    "w": "twinkling",
+    "n": 5
+   },
+   {
+    "w": "tremble",
+    "n": 5
+   },
+   {
+    "w": "stammered",
+    "n": 5
+   },
+   {
+    "w": "sprang",
+    "n": 5
+   },
+   {
+    "w": "sewed",
+    "n": 5
+   },
+   {
+    "w": "rubies",
+    "n": 5
+   },
+   {
+    "w": "murmured",
+    "n": 5
+   }
+  ]
+ },
+ "chapters": [
+  {
+   "n": 1,
+   "label": "Whole book",
+   "title": null,
+   "words": 39643,
+   "aloud_min": 264,
+   "silent_min": 159
+  }
+ ],
+ "first_line": "Shen OF THE SEA _A Book for Children_ BY ARTHUR BOWIE CHRISMAN “_Author of The Wind That Wouldn’t Blow_”",
+ "arc": {
+  "points": [
+   0.503,
+   0.5,
+   0.461,
+   0.576,
+   0.641,
+   0.777,
+   0.972,
+   1.133,
+   1.272,
+   1.411,
+   1.476,
+   1.546,
+   1.379,
+   1.266,
+   1.121,
+   0.91,
+   0.795,
+   0.624,
+   0.496,
+   0.509,
+   0.535,
+   0.64,
+   0.594,
+   0.422,
+   0.294,
+   0.15,
+   0.087,
+   0.003,
+   -0.234,
+   -0.499,
+   -0.727,
+   -0.781,
+   -0.756,
+   -0.751,
+   -0.785,
+   -0.895,
+   -1.073,
+   -1.175,
+   -1.124,
+   -1.031,
+   -0.92,
+   -0.754,
+   -0.612,
+   -0.504,
+   -0.26,
+   0.133,
+   0.622,
+   0.992,
+   1.283,
+   1.468,
+   1.6,
+   1.739,
+   1.91,
+   1.932,
+   1.85,
+   1.702,
+   1.476,
+   1.24,
+   0.999,
+   0.682,
+   0.405,
+   0.1,
+   -0.128,
+   -0.369,
+   -0.683,
+   -0.914,
+   -1.081,
+   -1.17,
+   -1.094,
+   -1.073,
+   -1.041,
+   -1.073,
+   -1.143,
+   -1.165,
+   -1.159,
+   -1.176,
+   -1.249,
+   -1.461,
+   -1.562,
+   -1.54,
+   -1.41,
+   -1.188,
+   -0.895,
+   -0.64,
+   -0.387,
+   -0.104,
+   0.281,
+   0.551,
+   0.616,
+   0.577,
+   0.488,
+   0.27,
+   0.019,
+   -0.231,
+   -0.514,
+   -0.946,
+   -1.181,
+   -1.351,
+   -1.514,
+   -1.704
+  ],
+  "chapter_marks": [
+   0.0
+  ],
+  "method": "VADER sentence sentiment, 100 equal slices, smoothed, z-scored"
+ },
+ "cast": {
+  "nodes": [
+   {
+    "id": "Chang",
+    "mentions": 110,
+    "first_chapter": 1,
+    "by_chapter": [
+     110
+    ]
+   },
+   {
+    "id": "Hai",
+    "mentions": 87,
+    "first_chapter": 1,
+    "by_chapter": [
+     87
+    ]
+   },
+   {
+    "id": "Ching",
+    "mentions": 80,
+    "first_chapter": 1,
+    "by_chapter": [
+     80
+    ]
+   },
+   {
+    "id": "Illustration",
+    "mentions": 59,
+    "first_chapter": 1,
+    "by_chapter": [
+     59
+    ]
+   },
+   {
+    "id": "Meng",
+    "mentions": 57,
+    "first_chapter": 1,
+    "by_chapter": [
+     57
+    ]
+   },
+   {
+    "id": "Chi",
+    "mentions": 56,
+    "first_chapter": 1,
+    "by_chapter": [
+     56
+    ]
+   },
+   {
+    "id": "Chun",
+    "mentions": 50,
+    "first_chapter": 1,
+    "by_chapter": [
+     50
+    ]
+   },
+   {
+    "id": "Chung",
+    "mentions": 50,
+    "first_chapter": 1,
+    "by_chapter": [
+     50
+    ]
+   },
+   {
+    "id": "Chueh",
+    "mentions": 47,
+    "first_chapter": 1,
+    "by_chapter": [
+     47
+    ]
+   },
+   {
+    "id": "Cheng",
+    "mentions": 47,
+    "first_chapter": 1,
+    "by_chapter": [
+     47
+    ]
+   },
+   {
+    "id": "Shen",
+    "mentions": 45,
+    "first_chapter": 1,
+    "by_chapter": [
+     45
+    ]
+   },
+   {
+    "id": "Tcha",
+    "mentions": 41,
+    "first_chapter": 1,
+    "by_chapter": [
+     41
+    ]
+   },
+   {
+    "id": "Mee",
+    "mentions": 39,
+    "first_chapter": 1,
+    "by_chapter": [
+     39
+    ]
+   },
+   {
+    "id": "Ting",
+    "mentions": 37,
+    "first_chapter": 1,
+    "by_chapter": [
+     37
+    ]
+   }
+  ],
+  "edges": [
+   {
+    "a": "Chueh",
+    "b": "Chun",
+    "w": 29
+   },
+   {
+    "a": "Chi",
+    "b": "Ching",
+    "w": 29
+   },
+   {
+    "a": "Chang",
+    "b": "Cheng",
+    "w": 23
+   },
+   {
+    "a": "Ching",
+    "b": "Mee",
+    "w": 16
+   },
+   {
+    "a": "Chi",
+    "b": "Mee",
+    "w": 15
+   },
+   {
+    "a": "Chang",
+    "b": "Chung",
+    "w": 13
+   },
+   {
+    "a": "Ching",
+    "b": "Chung",
+    "w": 12
+   },
+   {
+    "a": "Cheng",
+    "b": "Chung",
+    "w": 10
+   },
+   {
+    "a": "Chang",
+    "b": "Ching",
+    "w": 9
+   },
+   {
+    "a": "Cheng",
+    "b": "Ching",
+    "w": 9
+   },
+   {
+    "a": "Chun",
+    "b": "Ting",
+    "w": 5
+   },
+   {
+    "a": "Chueh",
+    "b": "Ting",
+    "w": 5
+   },
+   {
+    "a": "Hai",
+    "b": "Shen",
+    "w": 4
+   },
+   {
+    "a": "Chung",
+    "b": "Shen",
+    "w": 4
+   },
+   {
+    "a": "Chang",
+    "b": "Ting",
+    "w": 4
+   },
+   {
+    "a": "Chi",
+    "b": "Ting",
+    "w": 4
+   },
+   {
+    "a": "Chung",
+    "b": "Hai",
+    "w": 3
+   },
+   {
+    "a": "Chang",
+    "b": "Meng",
+    "w": 2
+   },
+   {
+    "a": "Ching",
+    "b": "Ting",
+    "w": 2
+   },
+   {
+    "a": "Chung",
+    "b": "Ting",
+    "w": 2
+   },
+   {
+    "a": "Cheng",
+    "b": "Ting",
+    "w": 2
+   },
+   {
+    "a": "Chang",
+    "b": "Chi",
+    "w": 2
+   }
+  ],
+  "method": "Name mentions; two characters are linked when named in the same paragraph (2+ times). Names found automatically: the most-named capitalised words, which can include places."
+ }
+}

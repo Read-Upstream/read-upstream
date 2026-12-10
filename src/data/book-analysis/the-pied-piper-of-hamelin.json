@@ -1,0 +1,189 @@
+{
+ "slug": "the-pied-piper-of-hamelin",
+ "source": {
+  "name": "Project Gutenberg",
+  "id": 18343,
+  "title": "The Pied Piper of Hamelin",
+  "url": "https://www.gutenberg.org/ebooks/18343"
+ },
+ "method": "full-text",
+ "auto": true,
+ "role": "page",
+ "label": null,
+ "words": 2217,
+ "sentences": 87,
+ "hours_silent": 0.1,
+ "hours_aloud": 0.2,
+ "difficulty": {
+  "fk_grade": 9.6,
+  "words_per_sentence": 25.5,
+  "median_sentence": 16,
+  "long_sentence_share": 0.253,
+  "syllables_per_word": 1.29
+ },
+ "sentence_hist": [
+  0.2644,
+  0.1034,
+  0.1264,
+  0.069,
+  0.0575,
+  0.046,
+  0.092,
+  0.1264,
+  0.1149
+ ],
+ "dialogue_share": 0.373,
+ "generated": "2026-12-10",
+ "vocabulary": {
+  "unique_words": 958,
+  "ttr_1000": 0.521,
+  "rare_share": 0.0686,
+  "distinctive": [
+   {
+    "w": "rats",
+    "n": 14
+   },
+   {
+    "w": "pipe",
+    "n": 12
+   },
+   {
+    "w": "like",
+    "n": 8
+   }
+  ],
+  "words_to_know": [
+   {
+    "w": "guilders",
+    "n": 5
+   },
+   {
+    "w": "wondrous",
+    "n": 3
+   },
+   {
+    "w": "vermin",
+    "n": 3
+   }
+  ]
+ },
+ "chapters": [
+  {
+   "n": 1,
+   "label": "Whole book",
+   "title": null,
+   "words": 2217,
+   "aloud_min": 15,
+   "silent_min": 9
+  }
+ ],
+ "first_line": "Produced by Suzanne Shell, Christine D. and the Online Distributed Proofreading Team at http://www.pgdp.net",
+ "arc": {
+  "points": [
+   -2.749,
+   -2.787,
+   -2.761,
+   -2.715,
+   -2.589,
+   -2.524,
+   -2.351,
+   -2.179,
+   -2.007,
+   -1.719,
+   -1.418,
+   -1.199,
+   -0.95,
+   -0.784,
+   -0.619,
+   -0.343,
+   -0.041,
+   0.199,
+   0.343,
+   0.464,
+   0.58,
+   0.565,
+   0.603,
+   0.641,
+   0.603,
+   0.392,
+   0.318,
+   0.293,
+   0.281,
+   0.383,
+   0.563,
+   0.624,
+   0.686,
+   0.803,
+   1.027,
+   1.041,
+   1.03,
+   1.02,
+   1.027,
+   1.034,
+   1.013,
+   1.042,
+   0.878,
+   0.676,
+   0.557,
+   0.359,
+   0.16,
+   -0.137,
+   -0.458,
+   -0.62,
+   -0.796,
+   -0.861,
+   -0.824,
+   -0.831,
+   -0.721,
+   -0.611,
+   -0.481,
+   -0.301,
+   -0.11,
+   0.015,
+   0.146,
+   0.183,
+   0.375,
+   0.572,
+   0.872,
+   1.02,
+   1.185,
+   1.196,
+   1.073,
+   0.938,
+   0.925,
+   0.824,
+   0.68,
+   0.403,
+   0.3,
+   0.079,
+   0.024,
+   0.241,
+   0.465,
+   0.502,
+   0.539,
+   0.62,
+   0.656,
+   0.662,
+   0.839,
+   0.825,
+   0.702,
+   0.521,
+   0.434,
+   0.347,
+   0.272,
+   0.226,
+   0.187,
+   -0.018,
+   -0.128,
+   -0.239,
+   -0.248,
+   -0.259,
+   -0.274,
+   -0.396
+  ],
+  "chapter_marks": [
+   0.0
+  ],
+  "method": "VADER sentence sentiment, 100 equal slices, smoothed, z-scored"
+ }
+}

@@ -6,6 +6,8 @@
   "title": "Alice's Adventures in Wonderland",
   "url": "https://www.gutenberg.org/ebooks/11"
  },
+ "method": "full-text",
+ "auto": false,
  "role": "anchor",
  "label": "Alice in Wonderland",
  "words": 26776,
@@ -31,7 +33,7 @@
   0.0663
  ],
  "dialogue_share": 0.547,
- "generated": "2026-12-09",
+ "generated": "2026-12-10",
  "vocabulary": {
   "unique_words": 2635,
   "ttr_1000": 0.368,

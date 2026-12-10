@@ -1,0 +1,1439 @@
+{
+ "slug": "persuasion",
+ "source": {
+  "name": "Project Gutenberg",
+  "id": 105,
+  "title": "Persuasion",
+  "url": "https://www.gutenberg.org/ebooks/105"
+ },
+ "method": "full-text",
+ "auto": true,
+ "role": "page",
+ "label": null,
+ "words": 83588,
+ "sentences": 3494,
+ "hours_silent": 5.6,
+ "hours_aloud": 9.3,
+ "difficulty": {
+  "fk_grade": 10.3,
+  "words_per_sentence": 23.9,
+  "median_sentence": 17.0,
+  "long_sentence_share": 0.173,
+  "syllables_per_word": 1.41
+ },
+ "sentence_hist": [
+  0.0907,
+  0.2098,
+  0.1548,
+  0.1142,
+  0.097,
+  0.0684,
+  0.0987,
+  0.0615,
+  0.1048
+ ],
+ "dialogue_share": 0.327,
+ "generated": "2026-12-10",
+ "vocabulary": {
+  "unique_words": 5817,
+  "ttr_1000": 0.413,
+  "rare_share": 0.027,
+  "distinctive": [
+   {
+    "w": "shewn",
+    "n": 8
+   },
+   {
+    "w": "solicitude",
+    "n": 9
+   },
+   {
+    "w": "shewed",
+    "n": 8
+   },
+   {
+    "w": "connexion",
+    "n": 10
+   },
+   {
+    "w": "agreeable",
+    "n": 38
+   },
+   {
+    "w": "recollect",
+    "n": 12
+   },
+   {
+    "w": "roused",
+    "n": 8
+   },
+   {
+    "w": "countenance",
+    "n": 15
+   },
+   {
+    "w": "acquaintance",
+    "n": 61
+   },
+   {
+    "w": "baronet",
+    "n": 11
+   },
+   {
+    "w": "excepting",
+    "n": 10
+   },
+   {
+    "w": "lodgings",
+    "n": 11
+   },
+   {
+    "w": "astonishment",
+    "n": 10
+   },
+   {
+    "w": "attentions",
+    "n": 9
+   },
+   {
+    "w": "exertion",
+    "n": 8
+   },
+   {
+    "w": "agitation",
+    "n": 14
+   },
+   {
+    "w": "morrow",
+    "n": 23
+   },
+   {
+    "w": "acquainted",
+    "n": 27
+   },
+   {
+    "w": "civility",
+    "n": 8
+   },
+   {
+    "w": "fancied",
+    "n": 10
+   },
+   {
+    "w": "exclaimed",
+    "n": 8
+   },
+   {
+    "w": "indulgence",
+    "n": 11
+   },
+   {
+    "w": "tolerable",
+    "n": 8
+   },
+   {
+    "w": "tenderness",
+    "n": 10
+   }
+  ],
+  "words_to_know": [
+   {
+    "w": "agreeable",
+    "n": 38
+   },
+   {
+    "w": "countenance",
+    "n": 15
+   },
+   {
+    "w": "agitation",
+    "n": 14
+   },
+   {
+    "w": "recollect",
+    "n": 12
+   },
+   {
+    "w": "lodgings",
+    "n": 11
+   },
+   {
+    "w": "indulgence",
+    "n": 11
+   },
+   {
+    "w": "baronet",
+    "n": 11
+   },
+   {
+    "w": "tenderness",
+    "n": 10
+   },
+   {
+    "w": "fancied",
+    "n": 10
+   },
+   {
+    "w": "excepting",
+    "n": 10
+   },
+   {
+    "w": "connexion",
+    "n": 10
+   },
+   {
+    "w": "astonishment",
+    "n": 10
+   },
+   {
+    "w": "warmly",
+    "n": 9
+   },
+   {
+    "w": "sensations",
+    "n": 9
+   },
+   {
+    "w": "recollection",
+    "n": 9
+   },
+   {
+    "w": "excite",
+    "n": 9
+   },
+   {
+    "w": "attentions",
+    "n": 9
+   },
+   {
+    "w": "tolerable",
+    "n": 8
+   },
+   {
+    "w": "roused",
+    "n": 8
+   },
+   {
+    "w": "gratification",
+    "n": 8
+   },
+   {
+    "w": "exertion",
+    "n": 8
+   },
+   {
+    "w": "exclaimed",
+    "n": 8
+   },
+   {
+    "w": "civility",
+    "n": 8
+   },
+   {
+    "w": "astonished",
+    "n": 8
+   },
+   {
+    "w": "momentary",
+    "n": 7
+   },
+   {
+    "w": "curate",
+    "n": 7
+   },
+   {
+    "w": "amiable",
+    "n": 7
+   },
+   {
+    "w": "ventured",
+    "n": 6
+   },
+   {
+    "w": "unfeeling",
+    "n": 6
+   },
+   {
+    "w": "supposing",
+    "n": 6
+   }
+  ]
+ },
+ "chapters": [
+  {
+   "n": 1,
+   "label": "CHAPTER I.",
+   "title": null,
+   "words": 2610,
+   "aloud_min": 17,
+   "silent_min": 10
+  },
+  {
+   "n": 2,
+   "label": "CHAPTER II.",
+   "title": null,
+   "words": 1974,
+   "aloud_min": 13,
+   "silent_min": 8
+  },
+  {
+   "n": 3,
+   "label": "CHAPTER III.",
+   "title": null,
+   "words": 2836,
+   "aloud_min": 19,
+   "silent_min": 11
+  },
+  {
+   "n": 4,
+   "label": "CHAPTER IV.",
+   "title": null,
+   "words": 1804,
+   "aloud_min": 12,
+   "silent_min": 7
+  },
+  {
+   "n": 5,
+   "label": "CHAPTER V.",
+   "title": null,
+   "words": 3322,
+   "aloud_min": 22,
+   "silent_min": 13
+  },
+  {
+   "n": 6,
+   "label": "CHAPTER VI.",
+   "title": null,
+   "words": 3814,
+   "aloud_min": 25,
+   "silent_min": 15
+  },
+  {
+   "n": 7,
+   "label": "CHAPTER VII.",
+   "title": null,
+   "words": 3442,
+   "aloud_min": 23,
+   "silent_min": 14
+  },
+  {
+   "n": 8,
+   "label": "CHAPTER VIII.",
+   "title": null,
+   "words": 3350,
+   "aloud_min": 22,
+   "silent_min": 13
+  },
+  {
+   "n": 9,
+   "label": "CHAPTER IX.",
+   "title": null,
+   "words": 2870,
+   "aloud_min": 19,
+   "silent_min": 11
+  },
+  {
+   "n": 10,
+   "label": "CHAPTER X.",
+   "title": null,
+   "words": 3867,
+   "aloud_min": 26,
+   "silent_min": 15
+  },
+  {
+   "n": 11,
+   "label": "CHAPTER XI.",
+   "title": null,
+   "words": 3015,
+   "aloud_min": 20,
+   "silent_min": 12
+  },
+  {
+   "n": 12,
+   "label": "CHAPTER XII.",
+   "title": null,
+   "words": 5552,
+   "aloud_min": 37,
+   "silent_min": 22
+  },
+  {
+   "n": 13,
+   "label": "CHAPTER XIII.",
+   "title": "The remainder of Anne’s time at Uppercross, comprehending only two",
+   "words": 2752,
+   "aloud_min": 18,
+   "silent_min": 11
+  },
+  {
+   "n": 14,
+   "label": "CHAPTER XIV.",
+   "title": null,
+   "words": 2531,
+   "aloud_min": 17,
+   "silent_min": 10
+  },
+  {
+   "n": 15,
+   "label": "CHAPTER XV.",
+   "title": null,
+   "words": 2827,
+   "aloud_min": 19,
+   "silent_min": 11
+  },
+  {
+   "n": 16,
+   "label": "CHAPTER XVI.",
+   "title": null,
+   "words": 2408,
+   "aloud_min": 16,
+   "silent_min": 10
+  },
+  {
+   "n": 17,
+   "label": "CHAPTER XVII.",
+   "title": "While Sir Walter and Elizabeth were assiduously pushing their good",
+   "words": 3505,
+   "aloud_min": 23,
+   "silent_min": 14
+  },
+  {
+   "n": 18,
+   "label": "CHAPTER XVIII.",
+   "title": null,
+   "words": 4133,
+   "aloud_min": 28,
+   "silent_min": 17
+  },
+  {
+   "n": 19,
+   "label": "CHAPTER XIX.",
+   "title": null,
+   "words": 2397,
+   "aloud_min": 16,
+   "silent_min": 10
+  },
+  {
+   "n": 20,
+   "label": "CHAPTER XX.",
+   "title": null,
+   "words": 3500,
+   "aloud_min": 23,
+   "silent_min": 14
+  },
+  {
+   "n": 21,
+   "label": "CHAPTER XXI.",
+   "title": null,
+   "words": 7000,
+   "aloud_min": 47,
+   "silent_min": 28
+  },
+  {
+   "n": 22,
+   "label": "CHAPTER XXII.",
+   "title": null,
+   "words": 5904,
+   "aloud_min": 39,
+   "silent_min": 24
+  },
+  {
+   "n": 23,
+   "label": "CHAPTER XXIII.",
+   "title": null,
+   "words": 6590,
+   "aloud_min": 44,
+   "silent_min": 26
+  },
+  {
+   "n": 24,
+   "label": "CHAPTER XXIV.",
+   "title": null,
+   "words": 1585,
+   "aloud_min": 11,
+   "silent_min": 6
+  }
+ ],
+ "first_line": "Sir Walter Elliot, of Kellynch Hall, in Somersetshire, was a man who, for his own amusement, never took up any book but the Baronetage; there he found occupation for an idle hour, and consolation in a distressed one; there his faculties were roused into admiration and respect, by contemplating the limited remnant of the earliest patents; there any unwelcome sensations, arising from domestic affairs changed naturally into pity and contempt…",
+ "arc": {
+  "points": [
+   -0.448,
+   -0.562,
+   -0.531,
+   -0.334,
+   -0.172,
+   0.059,
+   0.198,
+   0.462,
+   0.665,
+   0.99,
+   1.431,
+   1.666,
+   1.648,
+   1.595,
+   1.567,
+   1.468,
+   1.11,
+   0.872,
+   0.432,
+   -0.032,
+   -0.384,
+   -0.561,
+   -0.762,
+   -1.004,
+   -1.129,
+   -1.092,
+   -1.067,
+   -0.922,
+   -0.763,
+   -0.547,
+   -0.312,
+   0.066,
+   0.493,
+   0.892,
+   1.25,
+   1.522,
+   1.708,
+   1.822,
+   1.875,
+   1.673,
+   1.321,
+   0.97,
+   0.614,
+   0.266,
+   0.051,
+   -0.043,
+   -0.147,
+   -0.235,
+   -0.14,
+   0.028,
+   0.164,
+   0.306,
+   0.458,
+   0.556,
+   0.583,
+   0.722,
+   0.853,
+   1.028,
+   1.155,
+   1.256,
+   1.287,
+   1.305,
+   1.189,
+   1.112,
+   0.994,
+   0.796,
+   0.401,
+   0.101,
+   -0.169,
+   -0.335,
+   -0.527,
+   -0.633,
+   -0.801,
+   -1.05,
+   -1.229,
+   -1.285,
+   -1.462,
+   -1.591,
+   -1.657,
+   -1.658,
+   -1.667,
+   -1.665,
+   -1.53,
+   -1.317,
+   -1.087,
+   -0.79,
+   -0.666,
+   -0.785,
+   -0.962,
+   -1.07,
+   -1.09,
+   -1.082,
+   -1.135,
+   -1.151,
+   -1.143,
+   -0.892,
+   -0.725,
+   -0.474,
+   -0.209,
+   0.041
+  ],
+  "chapter_marks": [
+   0.0,
+   3.12,
+   5.48,
+   8.88,
+   11.04,
+   15.01,
+   19.57,
+   23.69,
+   27.7,
+   31.13,
+   35.76,
+   39.36,
+   46.01,
+   49.3,
+   52.33,
+   55.71,
+   58.59,
+   62.78,
+   67.73,
+   70.6,
+   74.78,
+   83.16,
+   90.22,
+   98.1
+  ],
+  "method": "VADER sentence sentiment, 100 equal slices, smoothed, z-scored"
+ },
+ "cast": {
+  "nodes": [
+   {
+    "id": "Anne",
+    "mentions": 496,
+    "first_chapter": 1,
+    "by_chapter": [
+     7,
+     12,
+     5,
+     12,
+     29,
+     21,
+     21,
+     13,
+     8,
+     22,
+     11,
+     46,
+     21,
+     20,
+     12,
+     20,
+     33,
+     14,
+     20,
+     27,
+     41,
+     39,
+     28,
+     14
+    ]
+   },
+   {
+    "id": "Elliot",
+    "mentions": 287,
+    "first_chapter": 1,
+    "by_chapter": [
+     21,
+     3,
+     7,
+     3,
+     2,
+     0,
+     3,
+     2,
+     1,
+     6,
+     0,
+     15,
+     6,
+     8,
+     23,
+     15,
+     21,
+     4,
+     17,
+     17,
+     74,
+     26,
+     8,
+     5
+    ]
+   },
+   {
+    "id": "Wentworth",
+    "mentions": 218,
+    "first_chapter": 3,
+    "by_chapter": [
+     0,
+     0,
+     6,
+     5,
+     0,
+     7,
+     18,
+     16,
+     29,
+     14,
+     20,
+     22,
+     4,
+     3,
+     0,
+     0,
+     0,
+     8,
+     12,
+     15,
+     3,
+     11,
+     15,
+     10
+    ]
+   },
+   {
+    "id": "Charles",
+    "mentions": 166,
+    "first_chapter": 1,
+    "by_chapter": [
+     4,
+     0,
+     0,
+     1,
+     3,
+     10,
+     22,
+     3,
+     30,
+     17,
+     3,
+     14,
+     4,
+     14,
+     0,
+     0,
+     0,
+     8,
+     0,
+     0,
+     2,
+     23,
+     7,
+     1
+    ]
+   },
+   {
+    "id": "Russell",
+    "mentions": 148,
+    "first_chapter": 1,
+    "by_chapter": [
+     6,
+     16,
+     0,
+     10,
+     12,
+     2,
+     0,
+     0,
+     0,
+     2,
+     4,
+     2,
+     15,
+     21,
+     1,
+     10,
+     12,
+     2,
+     10,
+     5,
+     2,
+     6,
+     2,
+     8
+    ]
+   },
+   {
+    "id": "Walter",
+    "mentions": 141,
+    "first_chapter": 1,
+    "by_chapter": [
+     21,
+     19,
+     27,
+     2,
+     7,
+     1,
+     0,
+     0,
+     5,
+     0,
+     0,
+     1,
+     1,
+     0,
+     15,
+     5,
+     5,
+     6,
+     0,
+     4,
+     7,
+     8,
+     0,
+     7
+    ]
+   },
+   {
+    "id": "Mary",
+    "mentions": 137,
+    "first_chapter": 1,
+    "by_chapter": [
+     5,
+     1,
+     0,
+     2,
+     9,
+     17,
+     12,
+     1,
+     6,
+     18,
+     2,
+     12,
+     3,
+     17,
+     2,
+     0,
+     0,
+     6,
+     0,
+     0,
+     2,
+     19,
+     2,
+     1
+    ]
+   },
+   {
+    "id": "Musgrove",
+    "mentions": 130,
+    "first_chapter": 1,
+    "by_chapter": [
+     2,
+     0,
+     0,
+     1,
+     4,
+     13,
+     8,
+     16,
+     6,
+     5,
+     2,
+     12,
+     5,
+     7,
+     1,
+     0,
+     0,
+     18,
+     1,
+     2,
+     0,
+     14,
+     13,
+     0
+    ]
+   },
+   {
+    "id": "Louisa",
+    "mentions": 112,
+    "first_chapter": 5,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     0,
+     2,
+     1,
+     0,
+     2,
+     9,
+     19,
+     4,
+     21,
+     9,
+     7,
+     0,
+     0,
+     0,
+     21,
+     3,
+     4,
+     0,
+     4,
+     6,
+     0
+    ]
+   },
+   {
+    "id": "Bath",
+    "mentions": 99,
+    "first_chapter": 2,
+    "by_chapter": [
+     0,
+     8,
+     0,
+     1,
+     8,
+     3,
+     0,
+     0,
+     0,
+     0,
+     0,
+     3,
+     2,
+     4,
+     7,
+     8,
+     4,
+     15,
+     5,
+     4,
+     11,
+     12,
+     3,
+     1
+    ]
+   },
+   {
+    "id": "Uppercross",
+    "mentions": 77,
+    "first_chapter": 1,
+    "by_chapter": [
+     1,
+     0,
+     0,
+     0,
+     6,
+     5,
+     1,
+     2,
+     8,
+     4,
+     5,
+     13,
+     7,
+     10,
+     1,
+     0,
+     0,
+     7,
+     1,
+     1,
+     0,
+     3,
+     1,
+     1
+    ]
+   },
+   {
+    "id": "Harville",
+    "mentions": 75,
+    "first_chapter": 8,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     4,
+     0,
+     0,
+     16,
+     12,
+     3,
+     4,
+     0,
+     0,
+     0,
+     5,
+     0,
+     1,
+     0,
+     6,
+     24,
+     0
+    ]
+   },
+   {
+    "id": "Kellynch",
+    "mentions": 72,
+    "first_chapter": 1,
+    "by_chapter": [
+     7,
+     9,
+     7,
+     4,
+     6,
+     6,
+     1,
+     1,
+     1,
+     1,
+     1,
+     2,
+     5,
+     3,
+     3,
+     2,
+     4,
+     3,
+     0,
+     1,
+     3,
+     1,
+     1,
+     0
+    ]
+   },
+   {
+    "id": "Smith",
+    "mentions": 68,
+    "first_chapter": 17,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     17,
+     0,
+     3,
+     0,
+     41,
+     3,
+     1,
+     3
+    ]
+   }
+  ],
+  "edges": [
+   {
+    "a": "Anne",
+    "b": "Elliot",
+    "w": 107
+   },
+   {
+    "a": "Anne",
+    "b": "Wentworth",
+    "w": 91
+   },
+   {
+    "a": "Anne",
+    "b": "Russell",
+    "w": 63
+   },
+   {
+    "a": "Anne",
+    "b": "Mary",
+    "w": 62
+   },
+   {
+    "a": "Anne",
+    "b": "Charles",
+    "w": 61
+   },
+   {
+    "a": "Elliot",
+    "b": "Walter",
+    "w": 50
+   },
+   {
+    "a": "Charles",
+    "b": "Wentworth",
+    "w": 49
+   },
+   {
+    "a": "Charles",
+    "b": "Mary",
+    "w": 45
+   },
+   {
+    "a": "Anne",
+    "b": "Musgrove",
+    "w": 42
+   },
+   {
+    "a": "Anne",
+    "b": "Louisa",
+    "w": 41
+   },
+   {
+    "a": "Charles",
+    "b": "Musgrove",
+    "w": 39
+   },
+   {
+    "a": "Anne",
+    "b": "Bath",
+    "w": 38
+   },
+   {
+    "a": "Louisa",
+    "b": "Wentworth",
+    "w": 34
+   },
+   {
+    "a": "Anne",
+    "b": "Walter",
+    "w": 33
+   },
+   {
+    "a": "Bath",
+    "b": "Elliot",
+    "w": 32
+   },
+   {
+    "a": "Anne",
+    "b": "Kellynch",
+    "w": 31
+   },
+   {
+    "a": "Anne",
+    "b": "Uppercross",
+    "w": 31
+   },
+   {
+    "a": "Charles",
+    "b": "Louisa",
+    "w": 30
+   },
+   {
+    "a": "Anne",
+    "b": "Smith",
+    "w": 30
+   },
+   {
+    "a": "Musgrove",
+    "b": "Wentworth",
+    "w": 29
+   },
+   {
+    "a": "Louisa",
+    "b": "Musgrove",
+    "w": 29
+   },
+   {
+    "a": "Elliot",
+    "b": "Russell",
+    "w": 26
+   },
+   {
+    "a": "Mary",
+    "b": "Musgrove",
+    "w": 25
+   },
+   {
+    "a": "Kellynch",
+    "b": "Walter",
+    "w": 24
+   },
+   {
+    "a": "Elliot",
+    "b": "Mary",
+    "w": 24
+   },
+   {
+    "a": "Kellynch",
+    "b": "Russell",
+    "w": 24
+   },
+   {
+    "a": "Elliot",
+    "b": "Smith",
+    "w": 24
+   },
+   {
+    "a": "Charles",
+    "b": "Uppercross",
+    "w": 21
+   },
+   {
+    "a": "Bath",
+    "b": "Walter",
+    "w": 21
+   },
+   {
+    "a": "Louisa",
+    "b": "Mary",
+    "w": 21
+   },
+   {
+    "a": "Elliot",
+    "b": "Kellynch",
+    "w": 20
+   },
+   {
+    "a": "Musgrove",
+    "b": "Uppercross",
+    "w": 20
+   },
+   {
+    "a": "Uppercross",
+    "b": "Wentworth",
+    "w": 20
+   },
+   {
+    "a": "Mary",
+    "b": "Wentworth",
+    "w": 20
+   },
+   {
+    "a": "Elliot",
+    "b": "Wentworth",
+    "w": 19
+   },
+   {
+    "a": "Mary",
+    "b": "Uppercross",
+    "w": 18
+   },
+   {
+    "a": "Mary",
+    "b": "Russell",
+    "w": 18
+   },
+   {
+    "a": "Louisa",
+    "b": "Uppercross",
+    "w": 18
+   },
+   {
+    "a": "Russell",
+    "b": "Walter",
+    "w": 16
+   },
+   {
+    "a": "Bath",
+    "b": "Russell",
+    "w": 16
+   },
+   {
+    "a": "Bath",
+    "b": "Kellynch",
+    "w": 16
+   },
+   {
+    "a": "Russell",
+    "b": "Wentworth",
+    "w": 16
+   },
+   {
+    "a": "Harville",
+    "b": "Wentworth",
+    "w": 16
+   },
+   {
+    "a": "Bath",
+    "b": "Mary",
+    "w": 15
+   },
+   {
+    "a": "Anne",
+    "b": "Harville",
+    "w": 15
+   },
+   {
+    "a": "Harville",
+    "b": "Louisa",
+    "w": 13
+   },
+   {
+    "a": "Mary",
+    "b": "Walter",
+    "w": 11
+   },
+   {
+    "a": "Kellynch",
+    "b": "Mary",
+    "w": 11
+   },
+   {
+    "a": "Bath",
+    "b": "Musgrove",
+    "w": 11
+   },
+   {
+    "a": "Bath",
+    "b": "Uppercross",
+    "w": 11
+   },
+   {
+    "a": "Russell",
+    "b": "Uppercross",
+    "w": 11
+   },
+   {
+    "a": "Charles",
+    "b": "Elliot",
+    "w": 11
+   },
+   {
+    "a": "Harville",
+    "b": "Musgrove",
+    "w": 11
+   },
+   {
+    "a": "Charles",
+    "b": "Russell",
+    "w": 10
+   },
+   {
+    "a": "Harville",
+    "b": "Uppercross",
+    "w": 10
+   },
+   {
+    "a": "Charles",
+    "b": "Harville",
+    "w": 10
+   },
+   {
+    "a": "Charles",
+    "b": "Walter",
+    "w": 9
+   },
+   {
+    "a": "Walter",
+    "b": "Wentworth",
+    "w": 9
+   },
+   {
+    "a": "Elliot",
+    "b": "Uppercross",
+    "w": 9
+   },
+   {
+    "a": "Musgrove",
+    "b": "Russell",
+    "w": 8
+   },
+   {
+    "a": "Kellynch",
+    "b": "Wentworth",
+    "w": 8
+   },
+   {
+    "a": "Kellynch",
+    "b": "Uppercross",
+    "w": 8
+   },
+   {
+    "a": "Elliot",
+    "b": "Musgrove",
+    "w": 8
+   },
+   {
+    "a": "Bath",
+    "b": "Smith",
+    "w": 8
+   },
+   {
+    "a": "Musgrove",
+    "b": "Walter",
+    "w": 7
+   },
+   {
+    "a": "Elliot",
+    "b": "Louisa",
+    "w": 7
+   },
+   {
+    "a": "Charles",
+    "b": "Kellynch",
+    "w": 6
+   },
+   {
+    "a": "Kellynch",
+    "b": "Musgrove",
+    "w": 6
+   },
+   {
+    "a": "Bath",
+    "b": "Charles",
+    "w": 6
+   },
+   {
+    "a": "Louisa",
+    "b": "Russell",
+    "w": 6
+   },
+   {
+    "a": "Bath",
+    "b": "Louisa",
+    "w": 6
+   },
+   {
+    "a": "Bath",
+    "b": "Wentworth",
+    "w": 5
+   },
+   {
+    "a": "Harville",
+    "b": "Mary",
+    "w": 5
+   },
+   {
+    "a": "Russell",
+    "b": "Smith",
+    "w": 5
+   },
+   {
+    "a": "Smith",
+    "b": "Walter",
+    "w": 4
+   },
+   {
+    "a": "Elliot",
+    "b": "Harville",
+    "w": 4
+   },
+   {
+    "a": "Bath",
+    "b": "Harville",
+    "w": 4
+   },
+   {
+    "a": "Uppercross",
+    "b": "Walter",
+    "w": 3
+   },
+   {
+    "a": "Kellynch",
+    "b": "Louisa",
+    "w": 3
+   },
+   {
+    "a": "Smith",
+    "b": "Wentworth",
+    "w": 3
+   },
+   {
+    "a": "Harville",
+    "b": "Russell",
+    "w": 2
+   },
+   {
+    "a": "Louisa",
+    "b": "Walter",
+    "w": 2
+   }
+  ],
+  "method": "Name mentions; two characters are linked when named in the same paragraph (2+ times). Names found automatically: the most-named capitalised words, which can include places."
+ }
+}

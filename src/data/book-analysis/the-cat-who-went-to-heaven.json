@@ -1,0 +1,338 @@
+{
+ "slug": "the-cat-who-went-to-heaven",
+ "source": {
+  "name": "Project Gutenberg",
+  "id": 78393,
+  "title": "The cat who went to heaven",
+  "url": "https://www.gutenberg.org/ebooks/78393"
+ },
+ "method": "full-text",
+ "auto": true,
+ "role": "page",
+ "label": null,
+ "words": 11555,
+ "sentences": 629,
+ "hours_silent": 0.8,
+ "hours_aloud": 1.3,
+ "difficulty": {
+  "fk_grade": 7.0,
+  "words_per_sentence": 18.4,
+  "median_sentence": 15,
+  "long_sentence_share": 0.068,
+  "syllables_per_word": 1.3
+ },
+ "sentence_hist": [
+  0.0906,
+  0.2258,
+  0.2083,
+  0.1447,
+  0.1033,
+  0.1002,
+  0.062,
+  0.0429,
+  0.0223
+ ],
+ "dialogue_share": 0.19,
+ "generated": "2026-12-10",
+ "vocabulary": {
+  "unique_words": 2032,
+  "ttr_1000": 0.405,
+  "rare_share": 0.0208,
+  "distinctive": [
+   {
+    "w": "housekeeper",
+    "n": 46
+   },
+   {
+    "w": "bowed",
+    "n": 10
+   },
+   {
+    "w": "dipped",
+    "n": 9
+   },
+   {
+    "w": "deer",
+    "n": 26
+   },
+   {
+    "w": "artist",
+    "n": 109
+   },
+   {
+    "w": "imagined",
+    "n": 15
+   },
+   {
+    "w": "basket",
+    "n": 15
+   },
+   {
+    "w": "elephant",
+    "n": 15
+   },
+   {
+    "w": "buffalo",
+    "n": 11
+   },
+   {
+    "w": "temple",
+    "n": 20
+   },
+   {
+    "w": "priest",
+    "n": 15
+   },
+   {
+    "w": "brush",
+    "n": 11
+   },
+   {
+    "w": "cried",
+    "n": 10
+   },
+   {
+    "w": "silk",
+    "n": 8
+   },
+   {
+    "w": "drew",
+    "n": 17
+   },
+   {
+    "w": "remembered",
+    "n": 12
+   },
+   {
+    "w": "touched",
+    "n": 10
+   },
+   {
+    "w": "shadow",
+    "n": 11
+   },
+   {
+    "w": "master",
+    "n": 33
+   },
+   {
+    "w": "painted",
+    "n": 8
+   },
+   {
+    "w": "painting",
+    "n": 14
+   },
+   {
+    "w": "horse",
+    "n": 17
+   },
+   {
+    "w": "cats",
+    "n": 8
+   },
+   {
+    "w": "seemed",
+    "n": 18
+   }
+  ],
+  "words_to_know": [
+   {
+    "w": "housekeeper",
+    "n": 46
+   },
+   {
+    "w": "goblins",
+    "n": 6
+   },
+   {
+    "w": "whiskers",
+    "n": 5
+   },
+   {
+    "w": "shone",
+    "n": 4
+   },
+   {
+    "w": "scrubbing",
+    "n": 4
+   },
+   {
+    "w": "hydrangeas",
+    "n": 4
+   },
+   {
+    "w": "hydrangea",
+    "n": 4
+   },
+   {
+    "w": "hurried",
+    "n": 4
+   },
+   {
+    "w": "gazed",
+    "n": 4
+   },
+   {
+    "w": "sparrows",
+    "n": 3
+   },
+   {
+    "w": "snails",
+    "n": 3
+   },
+   {
+    "w": "narcissus",
+    "n": 3
+   },
+   {
+    "w": "meditated",
+    "n": 3
+   },
+   {
+    "w": "fierceness",
+    "n": 3
+   },
+   {
+    "w": "bowing",
+    "n": 3
+   },
+   {
+    "w": "anxiously",
+    "n": 3
+   }
+  ]
+ },
+ "chapters": [
+  {
+   "n": 1,
+   "label": "Whole book",
+   "title": null,
+   "words": 11555,
+   "aloud_min": 77,
+   "silent_min": 46
+  }
+ ],
+ "arc": {
+  "points": [
+   0.02,
+   -0.382,
+   -0.701,
+   -0.939,
+   -1.137,
+   -1.627,
+   -1.83,
+   -1.807,
+   -1.682,
+   -1.431,
+   -1.096,
+   -0.707,
+   -0.319,
+   0.078,
+   0.403,
+   0.638,
+   0.809,
+   0.92,
+   0.936,
+   0.981,
+   0.965,
+   0.999,
+   1.053,
+   1.1,
+   1.151,
+   1.101,
+   0.929,
+   0.715,
+   0.493,
+   0.348,
+   0.191,
+   0.017,
+   -0.125,
+   -0.279,
+   -0.396,
+   -0.258,
+   -0.151,
+   0.097,
+   0.267,
+   0.285,
+   0.383,
+   0.461,
+   0.479,
+   0.524,
+   0.434,
+   0.531,
+   0.441,
+   0.267,
+   0.261,
+   0.141,
+   0.026,
+   -0.027,
+   -0.049,
+   -0.121,
+   -0.342,
+   -0.483,
+   -0.376,
+   -0.38,
+   -0.319,
+   -0.255,
+   -0.207,
+   -0.249,
+   -0.274,
+   -0.253,
+   -0.173,
+   -0.231,
+   -0.236,
+   -0.319,
+   -0.482,
+   -0.6,
+   -0.619,
+   -0.567,
+   -0.543,
+   -0.642,
+   -0.774,
+   -0.974,
+   -1.221,
+   -1.264,
+   -1.288,
+   -1.339,
+   -1.433,
+   -1.509,
+   -1.474,
+   -1.343,
+   -1.113,
+   -0.692,
+   -0.457,
+   -0.264,
+   -0.083,
+   0.141,
+   0.539,
+   0.846,
+   1.09,
+   1.448,
+   1.763,
+   2.226,
+   2.444,
+   2.72,
+   3.032,
+   3.152
+  ],
+  "chapter_marks": [
+   0.0
+  ],
+  "method": "VADER sentence sentiment, 100 equal slices, smoothed, z-scored"
+ },
+ "cast": {
+  "nodes": [
+   {
+    "id": "Buddha",
+    "mentions": 55,
+    "first_chapter": 1,
+    "by_chapter": [
+     55
+    ]
+   }
+  ],
+  "edges": [],
+  "method": "Name mentions; two characters are linked when named in the same paragraph (2+ times). Names found automatically: the most-named capitalised words, which can include places."
+ }
+}

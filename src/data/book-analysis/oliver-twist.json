@@ -1,0 +1,910 @@
+{
+ "slug": "oliver-twist",
+ "source": {
+  "name": "Project Gutenberg",
+  "id": 56586,
+  "title": "Oliver Twist",
+  "url": "https://www.gutenberg.org/ebooks/56586"
+ },
+ "method": "full-text",
+ "auto": true,
+ "role": "page",
+ "label": null,
+ "words": 129735,
+ "sentences": 3092,
+ "hours_silent": 8.6,
+ "hours_aloud": 14.4,
+ "difficulty": {
+  "fk_grade": 17.8,
+  "words_per_sentence": 42.0,
+  "median_sentence": 31.0,
+  "long_sentence_share": 0.371,
+  "syllables_per_word": 1.45
+ },
+ "sentence_hist": [
+  0.0699,
+  0.0831,
+  0.0902,
+  0.0931,
+  0.086,
+  0.0754,
+  0.1426,
+  0.0873,
+  0.2723
+ ],
+ "dialogue_share": 0.001,
+ "generated": "2026-12-10",
+ "vocabulary": {
+  "unique_words": 13324,
+  "ttr_1000": 0.503,
+  "rare_share": 0.3438,
+  "distinctive": [
+   {
+    "w": "sagte",
+    "n": 541
+   },
+   {
+    "w": "hatte",
+    "n": 405
+   },
+   {
+    "w": "darauf",
+    "n": 99
+   },
+   {
+    "w": "konnte",
+    "n": 96
+   },
+   {
+    "w": "rief",
+    "n": 206
+   },
+   {
+    "w": "sonst",
+    "n": 62
+   },
+   {
+    "w": "sollte",
+    "n": 63
+   },
+   {
+    "w": "genug",
+    "n": 82
+   },
+   {
+    "w": "endlich",
+    "n": 128
+   },
+   {
+    "w": "allein",
+    "n": 166
+   },
+   {
+    "w": "getan",
+    "n": 41
+   },
+   {
+    "w": "seinem",
+    "n": 153
+   },
+   {
+    "w": "hinaus",
+    "n": 49
+   },
+   {
+    "w": "geworden",
+    "n": 59
+   },
+   {
+    "w": "vielleicht",
+    "n": 65
+   },
+   {
+    "w": "wurde",
+    "n": 204
+   },
+   {
+    "w": "dicht",
+    "n": 34
+   },
+   {
+    "w": "nner",
+    "n": 40
+   },
+   {
+    "w": "wollte",
+    "n": 66
+   },
+   {
+    "w": "halb",
+    "n": 36
+   },
+   {
+    "w": "beiden",
+    "n": 79
+   },
+   {
+    "w": "erhalten",
+    "n": 28
+   },
+   {
+    "w": "gekommen",
+    "n": 29
+   },
+   {
+    "w": "fuhr",
+    "n": 131
+   }
+  ],
+  "words_to_know": [
+   {
+    "w": "nicht",
+    "n": 1243
+   },
+   {
+    "w": "einen",
+    "n": 433
+   },
+   {
+    "w": "einem",
+    "n": 384
+   },
+   {
+    "w": "seine",
+    "n": 357
+   },
+   {
+    "w": "wieder",
+    "n": 312
+   },
+   {
+    "w": "haben",
+    "n": 291
+   },
+   {
+    "w": "durch",
+    "n": 268
+   },
+   {
+    "w": "werden",
+    "n": 246
+   },
+   {
+    "w": "einer",
+    "n": 246
+   },
+   {
+    "w": "seinen",
+    "n": 206
+   },
+   {
+    "w": "seiner",
+    "n": 185
+   },
+   {
+    "w": "schon",
+    "n": 170
+   },
+   {
+    "w": "unter",
+    "n": 147
+   },
+   {
+    "w": "alles",
+    "n": 133
+   },
+   {
+    "w": "gegen",
+    "n": 119
+   },
+   {
+    "w": "lassen",
+    "n": 118
+   },
+   {
+    "w": "keine",
+    "n": 116
+   },
+   {
+    "w": "meine",
+    "n": 114
+   },
+   {
+    "w": "eines",
+    "n": 111
+   },
+   {
+    "w": "immer",
+    "n": 104
+   },
+   {
+    "w": "alten",
+    "n": 104
+   },
+   {
+    "w": "junge",
+    "n": 84
+   },
+   {
+    "w": "diese",
+    "n": 79
+   },
+   {
+    "w": "machen",
+    "n": 75
+   },
+   {
+    "w": "recht",
+    "n": 74
+   },
+   {
+    "w": "lange",
+    "n": 70
+   },
+   {
+    "w": "andere",
+    "n": 67
+   },
+   {
+    "w": "worden",
+    "n": 61
+   },
+   {
+    "w": "kleine",
+    "n": 56
+   },
+   {
+    "w": "besser",
+    "n": 54
+   }
+  ]
+ },
+ "chapters": [
+  {
+   "n": 1,
+   "label": "Whole book",
+   "title": null,
+   "words": 129735,
+   "aloud_min": 865,
+   "silent_min": 519
+  }
+ ],
+ "first_line": "Produced by Heike Leichsenring, Peter Becker and the Online Distributed Proofreading Team at http://www.pgdp.net",
+ "arc": {
+  "points": [
+   -0.154,
+   -0.146,
+   -0.167,
+   -0.106,
+   -0.018,
+   0.13,
+   0.335,
+   0.44,
+   0.541,
+   0.701,
+   0.903,
+   1.192,
+   1.405,
+   1.584,
+   1.718,
+   1.779,
+   1.861,
+   1.896,
+   1.843,
+   1.727,
+   1.477,
+   1.258,
+   1.007,
+   0.792,
+   0.628,
+   0.497,
+   0.378,
+   0.33,
+   0.325,
+   0.432,
+   0.475,
+   0.565,
+   0.625,
+   0.631,
+   0.602,
+   0.527,
+   0.437,
+   0.344,
+   0.149,
+   -0.027,
+   -0.265,
+   -0.49,
+   -0.638,
+   -0.764,
+   -0.799,
+   -0.889,
+   -0.983,
+   -1.034,
+   -1.044,
+   -1.021,
+   -0.995,
+   -1.055,
+   -1.185,
+   -1.311,
+   -1.358,
+   -1.381,
+   -1.364,
+   -1.429,
+   -1.509,
+   -1.683,
+   -1.753,
+   -1.691,
+   -1.686,
+   -1.689,
+   -1.771,
+   -1.843,
+   -1.751,
+   -1.624,
+   -1.307,
+   -1.092,
+   -0.95,
+   -0.78,
+   -0.63,
+   -0.345,
+   -0.109,
+   -0.032,
+   0.074,
+   0.074,
+   0.142,
+   0.206,
+   0.26,
+   0.321,
+   0.27,
+   0.213,
+   0.234,
+   0.193,
+   0.207,
+   0.182,
+   0.164,
+   0.146,
+   0.187,
+   0.299,
+   0.466,
+   0.636,
+   0.84,
+   0.989,
+   1.092,
+   1.221,
+   1.394,
+   1.522
+  ],
+  "chapter_marks": [
+   0.0
+  ],
+  "method": "VADER sentence sentiment, 100 equal slices, smoothed, z-scored"
+ },
+ "cast": {
+  "nodes": [
+   {
+    "id": "Oliver",
+    "mentions": 651,
+    "first_chapter": 1,
+    "by_chapter": [
+     651
+    ]
+   },
+   {
+    "id": "Sikes",
+    "mentions": 279,
+    "first_chapter": 1,
+    "by_chapter": [
+     279
+    ]
+   },
+   {
+    "id": "Bumble",
+    "mentions": 268,
+    "first_chapter": 1,
+    "by_chapter": [
+     268
+    ]
+   },
+   {
+    "id": "Jude",
+    "mentions": 220,
+    "first_chapter": 1,
+    "by_chapter": [
+     220
+    ]
+   },
+   {
+    "id": "Fagin",
+    "mentions": 206,
+    "first_chapter": 1,
+    "by_chapter": [
+     206
+    ]
+   },
+   {
+    "id": "Zeit",
+    "mentions": 170,
+    "first_chapter": 1,
+    "by_chapter": [
+     170
+    ]
+   },
+   {
+    "id": "Rose",
+    "mentions": 165,
+    "first_chapter": 1,
+    "by_chapter": [
+     165
+    ]
+   },
+   {
+    "id": "Mann",
+    "mentions": 158,
+    "first_chapter": 1,
+    "by_chapter": [
+     158
+    ]
+   },
+   {
+    "id": "Hand",
+    "mentions": 152,
+    "first_chapter": 1,
+    "by_chapter": [
+     152
+    ]
+   },
+   {
+    "id": "Nancy",
+    "mentions": 152,
+    "first_chapter": 1,
+    "by_chapter": [
+     152
+    ]
+   },
+   {
+    "id": "Knaben",
+    "mentions": 146,
+    "first_chapter": 1,
+    "by_chapter": [
+     146
+    ]
+   },
+   {
+    "id": "Augen",
+    "mentions": 140,
+    "first_chapter": 1,
+    "by_chapter": [
+     140
+    ]
+   },
+   {
+    "id": "Monks",
+    "mentions": 128,
+    "first_chapter": 1,
+    "by_chapter": [
+     128
+    ]
+   },
+   {
+    "id": "Hause",
+    "mentions": 111,
+    "first_chapter": 1,
+    "by_chapter": [
+     111
+    ]
+   }
+  ],
+  "edges": [
+   {
+    "a": "Knaben",
+    "b": "Oliver",
+    "w": 42
+   },
+   {
+    "a": "Oliver",
+    "b": "Zeit",
+    "w": 39
+   },
+   {
+    "a": "Augen",
+    "b": "Oliver",
+    "w": 39
+   },
+   {
+    "a": "Oliver",
+    "b": "Sikes",
+    "w": 39
+   },
+   {
+    "a": "Jude",
+    "b": "Oliver",
+    "w": 38
+   },
+   {
+    "a": "Bumble",
+    "b": "Oliver",
+    "w": 34
+   },
+   {
+    "a": "Bumble",
+    "b": "Mann",
+    "w": 34
+   },
+   {
+    "a": "Nancy",
+    "b": "Sikes",
+    "w": 34
+   },
+   {
+    "a": "Hause",
+    "b": "Oliver",
+    "w": 33
+   },
+   {
+    "a": "Hand",
+    "b": "Oliver",
+    "w": 29
+   },
+   {
+    "a": "Fagin",
+    "b": "Oliver",
+    "w": 29
+   },
+   {
+    "a": "Fagin",
+    "b": "Sikes",
+    "w": 29
+   },
+   {
+    "a": "Sikes",
+    "b": "Zeit",
+    "w": 29
+   },
+   {
+    "a": "Mann",
+    "b": "Oliver",
+    "w": 28
+   },
+   {
+    "a": "Jude",
+    "b": "Sikes",
+    "w": 28
+   },
+   {
+    "a": "Hand",
+    "b": "Sikes",
+    "w": 23
+   },
+   {
+    "a": "Fagin",
+    "b": "Nancy",
+    "w": 23
+   },
+   {
+    "a": "Fagin",
+    "b": "Jude",
+    "w": 22
+   },
+   {
+    "a": "Jude",
+    "b": "Nancy",
+    "w": 22
+   },
+   {
+    "a": "Augen",
+    "b": "Bumble",
+    "w": 20
+   },
+   {
+    "a": "Nancy",
+    "b": "Oliver",
+    "w": 20
+   },
+   {
+    "a": "Jude",
+    "b": "Knaben",
+    "w": 18
+   },
+   {
+    "a": "Oliver",
+    "b": "Rose",
+    "w": 18
+   },
+   {
+    "a": "Nancy",
+    "b": "Zeit",
+    "w": 16
+   },
+   {
+    "a": "Augen",
+    "b": "Zeit",
+    "w": 15
+   },
+   {
+    "a": "Jude",
+    "b": "Zeit",
+    "w": 15
+   },
+   {
+    "a": "Hause",
+    "b": "Sikes",
+    "w": 15
+   },
+   {
+    "a": "Knaben",
+    "b": "Sikes",
+    "w": 15
+   },
+   {
+    "a": "Hause",
+    "b": "Zeit",
+    "w": 14
+   },
+   {
+    "a": "Hand",
+    "b": "Jude",
+    "w": 14
+   },
+   {
+    "a": "Fagin",
+    "b": "Zeit",
+    "w": 14
+   },
+   {
+    "a": "Augen",
+    "b": "Mann",
+    "w": 13
+   },
+   {
+    "a": "Mann",
+    "b": "Zeit",
+    "w": 13
+   },
+   {
+    "a": "Bumble",
+    "b": "Monks",
+    "w": 13
+   },
+   {
+    "a": "Bumble",
+    "b": "Knaben",
+    "w": 12
+   },
+   {
+    "a": "Augen",
+    "b": "Hand",
+    "w": 12
+   },
+   {
+    "a": "Augen",
+    "b": "Sikes",
+    "w": 12
+   },
+   {
+    "a": "Hause",
+    "b": "Jude",
+    "w": 12
+   },
+   {
+    "a": "Bumble",
+    "b": "Hand",
+    "w": 11
+   },
+   {
+    "a": "Jude",
+    "b": "Mann",
+    "w": 11
+   },
+   {
+    "a": "Fagin",
+    "b": "Hand",
+    "w": 11
+   },
+   {
+    "a": "Hand",
+    "b": "Mann",
+    "w": 10
+   },
+   {
+    "a": "Hause",
+    "b": "Knaben",
+    "w": 10
+   },
+   {
+    "a": "Fagin",
+    "b": "Knaben",
+    "w": 10
+   },
+   {
+    "a": "Hand",
+    "b": "Zeit",
+    "w": 10
+   },
+   {
+    "a": "Hand",
+    "b": "Hause",
+    "w": 10
+   },
+   {
+    "a": "Jude",
+    "b": "Monks",
+    "w": 9
+   },
+   {
+    "a": "Fagin",
+    "b": "Monks",
+    "w": 9
+   },
+   {
+    "a": "Knaben",
+    "b": "Rose",
+    "w": 9
+   },
+   {
+    "a": "Knaben",
+    "b": "Zeit",
+    "w": 8
+   },
+   {
+    "a": "Hause",
+    "b": "Mann",
+    "w": 8
+   },
+   {
+    "a": "Bumble",
+    "b": "Zeit",
+    "w": 8
+   },
+   {
+    "a": "Augen",
+    "b": "Knaben",
+    "w": 8
+   },
+   {
+    "a": "Augen",
+    "b": "Jude",
+    "w": 8
+   },
+   {
+    "a": "Augen",
+    "b": "Hause",
+    "w": 8
+   },
+   {
+    "a": "Mann",
+    "b": "Monks",
+    "w": 8
+   },
+   {
+    "a": "Bumble",
+    "b": "Hause",
+    "w": 7
+   },
+   {
+    "a": "Hand",
+    "b": "Knaben",
+    "w": 7
+   },
+   {
+    "a": "Fagin",
+    "b": "Hause",
+    "w": 7
+   },
+   {
+    "a": "Hause",
+    "b": "Nancy",
+    "w": 7
+   },
+   {
+    "a": "Augen",
+    "b": "Nancy",
+    "w": 7
+   },
+   {
+    "a": "Fagin",
+    "b": "Mann",
+    "w": 7
+   },
+   {
+    "a": "Rose",
+    "b": "Zeit",
+    "w": 7
+   },
+   {
+    "a": "Hause",
+    "b": "Rose",
+    "w": 7
+   },
+   {
+    "a": "Monks",
+    "b": "Oliver",
+    "w": 7
+   },
+   {
+    "a": "Hand",
+    "b": "Nancy",
+    "w": 6
+   },
+   {
+    "a": "Monks",
+    "b": "Zeit",
+    "w": 6
+   },
+   {
+    "a": "Knaben",
+    "b": "Monks",
+    "w": 6
+   },
+   {
+    "a": "Hand",
+    "b": "Monks",
+    "w": 6
+   },
+   {
+    "a": "Augen",
+    "b": "Rose",
+    "w": 6
+   },
+   {
+    "a": "Hand",
+    "b": "Rose",
+    "w": 6
+   },
+   {
+    "a": "Knaben",
+    "b": "Mann",
+    "w": 5
+   },
+   {
+    "a": "Augen",
+    "b": "Fagin",
+    "w": 5
+   },
+   {
+    "a": "Mann",
+    "b": "Rose",
+    "w": 5
+   },
+   {
+    "a": "Augen",
+    "b": "Monks",
+    "w": 5
+   },
+   {
+    "a": "Nancy",
+    "b": "Rose",
+    "w": 5
+   },
+   {
+    "a": "Mann",
+    "b": "Sikes",
+    "w": 4
+   },
+   {
+    "a": "Knaben",
+    "b": "Nancy",
+    "w": 4
+   },
+   {
+    "a": "Hause",
+    "b": "Monks",
+    "w": 4
+   },
+   {
+    "a": "Monks",
+    "b": "Rose",
+    "w": 4
+   },
+   {
+    "a": "Monks",
+    "b": "Nancy",
+    "w": 3
+   },
+   {
+    "a": "Mann",
+    "b": "Nancy",
+    "w": 2
+   }
+  ],
+  "method": "Name mentions; two characters are linked when named in the same paragraph (2+ times). Names found automatically: the most-named capitalised words, which can include places."
+ }
+}

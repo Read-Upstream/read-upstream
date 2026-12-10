@@ -1,0 +1,632 @@
+{
+ "slug": "the-wind-in-the-willows",
+ "source": {
+  "name": "Project Gutenberg",
+  "id": 27805,
+  "title": "The Wind in the Willows",
+  "url": "https://www.gutenberg.org/ebooks/27805"
+ },
+ "method": "full-text",
+ "auto": true,
+ "role": "page",
+ "label": null,
+ "words": 59723,
+ "sentences": 2879,
+ "hours_silent": 4.0,
+ "hours_aloud": 6.6,
+ "difficulty": {
+  "fk_grade": 8.0,
+  "words_per_sentence": 20.7,
+  "median_sentence": 16,
+  "long_sentence_share": 0.127,
+  "syllables_per_word": 1.32
+ },
+ "sentence_hist": [
+  0.1184,
+  0.2042,
+  0.1754,
+  0.1257,
+  0.0903,
+  0.0712,
+  0.0955,
+  0.0587,
+  0.0604
+ ],
+ "dialogue_share": 0.411,
+ "generated": "2026-12-10",
+ "vocabulary": {
+  "unique_words": 6510,
+  "ttr_1000": 0.442,
+  "rare_share": 0.038,
+  "distinctive": [
+   {
+    "w": "washerwoman",
+    "n": 19
+   },
+   {
+    "w": "stoats",
+    "n": 15
+   },
+   {
+    "w": "sculls",
+    "n": 8
+   },
+   {
+    "w": "weasels",
+    "n": 19
+   },
+   {
+    "w": "murmured",
+    "n": 16
+   },
+   {
+    "w": "gipsy",
+    "n": 16
+   },
+   {
+    "w": "busily",
+    "n": 8
+   },
+   {
+    "w": "cleverness",
+    "n": 9
+   },
+   {
+    "w": "conceited",
+    "n": 11
+   },
+   {
+    "w": "heartily",
+    "n": 9
+   },
+   {
+    "w": "cheerfully",
+    "n": 10
+   },
+   {
+    "w": "luncheon",
+    "n": 20
+   },
+   {
+    "w": "barge",
+    "n": 30
+   },
+   {
+    "w": "supposing",
+    "n": 9
+   },
+   {
+    "w": "parlour",
+    "n": 12
+   },
+   {
+    "w": "inquired",
+    "n": 8
+   },
+   {
+    "w": "contentment",
+    "n": 9
+   },
+   {
+    "w": "presently",
+    "n": 36
+   },
+   {
+    "w": "nearer",
+    "n": 16
+   },
+   {
+    "w": "flung",
+    "n": 14
+   },
+   {
+    "w": "paws",
+    "n": 16
+   },
+   {
+    "w": "hurried",
+    "n": 8
+   },
+   {
+    "w": "trembling",
+    "n": 10
+   },
+   {
+    "w": "supper",
+    "n": 26
+   }
+  ],
+  "words_to_know": [
+   {
+    "w": "weasels",
+    "n": 19
+   },
+   {
+    "w": "murmured",
+    "n": 16
+   },
+   {
+    "w": "gipsy",
+    "n": 16
+   },
+   {
+    "w": "parlour",
+    "n": 12
+   },
+   {
+    "w": "conceited",
+    "n": 11
+   },
+   {
+    "w": "trembling",
+    "n": 10
+   },
+   {
+    "w": "cheerfully",
+    "n": 10
+   },
+   {
+    "w": "supposing",
+    "n": 9
+   },
+   {
+    "w": "shabby",
+    "n": 9
+   },
+   {
+    "w": "heartily",
+    "n": 9
+   },
+   {
+    "w": "contentment",
+    "n": 9
+   },
+   {
+    "w": "cleverness",
+    "n": 9
+   },
+   {
+    "w": "sculls",
+    "n": 8
+   },
+   {
+    "w": "inquired",
+    "n": 8
+   },
+   {
+    "w": "hurried",
+    "n": 8
+   },
+   {
+    "w": "horrid",
+    "n": 8
+   },
+   {
+    "w": "busily",
+    "n": 8
+   },
+   {
+    "w": "shillings",
+    "n": 7
+   },
+   {
+    "w": "reeds",
+    "n": 7
+   },
+   {
+    "w": "natured",
+    "n": 7
+   },
+   {
+    "w": "murmur",
+    "n": 7
+   },
+   {
+    "w": "gravely",
+    "n": 7
+   },
+   {
+    "w": "backwater",
+    "n": 7
+   },
+   {
+    "w": "strode",
+    "n": 6
+   },
+   {
+    "w": "stamping",
+    "n": 6
+   },
+   {
+    "w": "sentries",
+    "n": 6
+   },
+   {
+    "w": "pantry",
+    "n": 6
+   },
+   {
+    "w": "hedges",
+    "n": 6
+   },
+   {
+    "w": "hedgehogs",
+    "n": 6
+   },
+   {
+    "w": "handkerchief",
+    "n": 6
+   }
+  ]
+ },
+ "chapters": [
+  {
+   "n": 1,
+   "label": "I",
+   "title": "THE RIVER BANK",
+   "words": 4421,
+   "aloud_min": 29,
+   "silent_min": 18
+  },
+  {
+   "n": 2,
+   "label": "II",
+   "title": "THE OPEN ROAD",
+   "words": 4359,
+   "aloud_min": 29,
+   "silent_min": 17
+  },
+  {
+   "n": 3,
+   "label": "III",
+   "title": "THE WILD WOOD",
+   "words": 4506,
+   "aloud_min": 30,
+   "silent_min": 18
+  },
+  {
+   "n": 4,
+   "label": "IV",
+   "title": "MR. BADGER",
+   "words": 4771,
+   "aloud_min": 32,
+   "silent_min": 19
+  },
+  {
+   "n": 5,
+   "label": "V",
+   "title": "DULCE DOMUM",
+   "words": 5351,
+   "aloud_min": 36,
+   "silent_min": 21
+  },
+  {
+   "n": 6,
+   "label": "VI",
+   "title": "MR. TOAD",
+   "words": 4531,
+   "aloud_min": 30,
+   "silent_min": 18
+  },
+  {
+   "n": 7,
+   "label": "VII",
+   "title": "THE PIPER AT THE GATES OF DAWN",
+   "words": 3815,
+   "aloud_min": 25,
+   "silent_min": 15
+  },
+  {
+   "n": 8,
+   "label": "VIII",
+   "title": "TOAD'S ADVENTURES",
+   "words": 4912,
+   "aloud_min": 33,
+   "silent_min": 20
+  },
+  {
+   "n": 9,
+   "label": "IX",
+   "title": "WAYFARERS ALL",
+   "words": 5981,
+   "aloud_min": 40,
+   "silent_min": 24
+  },
+  {
+   "n": 10,
+   "label": "X",
+   "title": "THE FURTHER ADVENTURES OF TOAD",
+   "words": 6014,
+   "aloud_min": 40,
+   "silent_min": 24
+  },
+  {
+   "n": 11,
+   "label": "XI",
+   "title": "\"LIKE SUMMER TEMPESTS CAME HIS TEARS\"",
+   "words": 6210,
+   "aloud_min": 41,
+   "silent_min": 25
+  },
+  {
+   "n": 12,
+   "label": "XII",
+   "title": "THE RETURN OF ULYSSES",
+   "words": 4852,
+   "aloud_min": 32,
+   "silent_min": 19
+  }
+ ],
+ "first_line": "The Mole had been working very hard all the morning, spring-cleaning his little home.",
+ "arc": {
+  "points": [
+   0.965,
+   0.954,
+   0.881,
+   0.817,
+   0.785,
+   0.701,
+   0.591,
+   0.605,
+   0.501,
+   0.323,
+   0.147,
+   -0.038,
+   -0.252,
+   -0.483,
+   -0.651,
+   -0.8,
+   -1.138,
+   -1.392,
+   -1.547,
+   -1.665,
+   -1.679,
+   -1.601,
+   -1.463,
+   -1.38,
+   -1.268,
+   -1.085,
+   -0.894,
+   -0.738,
+   -0.501,
+   -0.287,
+   -0.092,
+   0.012,
+   0.137,
+   0.219,
+   0.421,
+   0.53,
+   0.682,
+   0.583,
+   0.351,
+   0.049,
+   -0.2,
+   -0.337,
+   -0.446,
+   -0.639,
+   -0.727,
+   -0.907,
+   -0.791,
+   -0.467,
+   -0.104,
+   0.211,
+   0.325,
+   0.426,
+   0.437,
+   0.413,
+   0.447,
+   0.327,
+   0.135,
+   -0.027,
+   -0.137,
+   -0.084,
+   -0.019,
+   0.262,
+   0.531,
+   0.884,
+   1.227,
+   1.566,
+   1.819,
+   1.986,
+   2.088,
+   2.195,
+   2.079,
+   2.033,
+   1.768,
+   1.481,
+   1.113,
+   0.775,
+   0.4,
+   0.005,
+   -0.48,
+   -0.862,
+   -1.299,
+   -1.527,
+   -1.675,
+   -1.715,
+   -1.755,
+   -1.668,
+   -1.56,
+   -1.295,
+   -1.001,
+   -0.742,
+   -0.569,
+   -0.36,
+   -0.213,
+   0.023,
+   0.362,
+   0.747,
+   0.853,
+   0.941,
+   1.105,
+   1.342
+  ],
+  "chapter_marks": [
+   0.0,
+   7.4,
+   14.7,
+   22.25,
+   30.23,
+   39.19,
+   46.78,
+   53.17,
+   61.39,
+   71.41,
+   81.48,
+   91.88
+  ],
+  "method": "VADER sentence sentiment, 100 equal slices, smoothed, z-scored"
+ },
+ "cast": {
+  "nodes": [
+   {
+    "id": "Toad",
+    "mentions": 439,
+    "first_chapter": 1,
+    "by_chapter": [
+     5,
+     49,
+     3,
+     11,
+     1,
+     67,
+     0,
+     68,
+     0,
+     82,
+     88,
+     65
+    ]
+   },
+   {
+    "id": "Rat",
+    "mentions": 368,
+    "first_chapter": 1,
+    "by_chapter": [
+     51,
+     40,
+     43,
+     21,
+     43,
+     27,
+     31,
+     1,
+     42,
+     1,
+     47,
+     21
+    ]
+   },
+   {
+    "id": "Mole",
+    "mentions": 315,
+    "first_chapter": 1,
+    "by_chapter": [
+     50,
+     33,
+     38,
+     28,
+     52,
+     13,
+     32,
+     1,
+     13,
+     0,
+     32,
+     23
+    ]
+   },
+   {
+    "id": "Badger",
+    "mentions": 156,
+    "first_chapter": 1,
+    "by_chapter": [
+     5,
+     0,
+     7,
+     40,
+     1,
+     28,
+     0,
+     1,
+     0,
+     1,
+     32,
+     41
+    ]
+   },
+   {
+    "id": "Ratty",
+    "mentions": 44,
+    "first_chapter": 1,
+    "by_chapter": [
+     3,
+     7,
+     5,
+     4,
+     10,
+     5,
+     0,
+     0,
+     3,
+     0,
+     6,
+     1
+    ]
+   }
+  ],
+  "edges": [
+   {
+    "a": "Mole",
+    "b": "Rat",
+    "w": 131
+   },
+   {
+    "a": "Rat",
+    "b": "Toad",
+    "w": 78
+   },
+   {
+    "a": "Badger",
+    "b": "Toad",
+    "w": 55
+   },
+   {
+    "a": "Mole",
+    "b": "Toad",
+    "w": 46
+   },
+   {
+    "a": "Badger",
+    "b": "Rat",
+    "w": 44
+   },
+   {
+    "a": "Badger",
+    "b": "Mole",
+    "w": 44
+   },
+   {
+    "a": "Mole",
+    "b": "Ratty",
+    "w": 21
+   },
+   {
+    "a": "Ratty",
+    "b": "Toad",
+    "w": 12
+   },
+   {
+    "a": "Rat",
+    "b": "Ratty",
+    "w": 11
+   },
+   {
+    "a": "Badger",
+    "b": "Ratty",
+    "w": 7
+   }
+  ],
+  "method": "Name mentions; two characters are linked when named in the same paragraph (2+ times). Names found automatically: the most-named capitalised words, which can include places."
+ }
+}

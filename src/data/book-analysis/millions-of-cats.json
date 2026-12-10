@@ -1,0 +1,203 @@
+{
+ "slug": "millions-of-cats",
+ "source": {
+  "name": "Project Gutenberg",
+  "id": 74181,
+  "title": "Millions of cats",
+  "url": "https://www.gutenberg.org/ebooks/74181"
+ },
+ "method": "full-text",
+ "auto": true,
+ "role": "page",
+ "label": null,
+ "words": 1052,
+ "sentences": 77,
+ "hours_silent": 0.1,
+ "hours_aloud": 0.1,
+ "difficulty": {
+  "fk_grade": 5.3,
+  "words_per_sentence": 13.7,
+  "median_sentence": 13,
+  "long_sentence_share": 0.0,
+  "syllables_per_word": 1.32
+ },
+ "sentence_hist": [
+  0.2078,
+  0.1818,
+  0.2338,
+  0.1688,
+  0.0909,
+  0.0649,
+  0.0519,
+  0.0,
+  0.0
+ ],
+ "dialogue_share": 0.317,
+ "generated": "2026-12-10",
+ "vocabulary": {
+  "unique_words": 294,
+  "ttr_1000": 0.28,
+  "rare_share": 0.0067,
+  "distinctive": [
+   {
+    "w": "trillions",
+    "n": 8
+   },
+   {
+    "w": "cats",
+    "n": 28
+   },
+   {
+    "w": "billions",
+    "n": 8
+   },
+   {
+    "w": "woman",
+    "n": 13
+   }
+  ],
+  "words_to_know": [
+   {
+    "w": "trillions",
+    "n": 8
+   },
+   {
+    "w": "prettiest",
+    "n": 5
+   }
+  ]
+ },
+ "chapters": [
+  {
+   "n": 1,
+   "label": "Whole book",
+   "title": null,
+   "words": 1052,
+   "aloud_min": 7,
+   "silent_min": 4
+  }
+ ],
+ "first_line": "Published IN NEW YORK by COWARD-M^cCANN, INC.",
+ "arc": {
+  "points": [
+   -0.951,
+   -0.835,
+   -0.706,
+   -0.559,
+   -0.445,
+   -0.189,
+   0.111,
+   0.164,
+   0.227,
+   0.224,
+   0.221,
+   0.147,
+   0.138,
+   0.129,
+   0.215,
+   0.186,
+   0.261,
+   0.442,
+   0.659,
+   0.876,
+   1.215,
+   1.334,
+   1.552,
+   1.501,
+   1.508,
+   1.57,
+   1.422,
+   1.206,
+   0.99,
+   0.701,
+   0.522,
+   0.146,
+   0.147,
+   0.149,
+   0.115,
+   0.186,
+   0.394,
+   0.533,
+   0.559,
+   0.682,
+   0.903,
+   0.796,
+   0.688,
+   0.484,
+   0.28,
+   0.084,
+   -0.044,
+   -0.072,
+   -0.293,
+   -0.515,
+   -0.611,
+   -0.708,
+   -0.728,
+   -0.748,
+   -0.921,
+   -1.027,
+   -1.132,
+   -1.052,
+   -0.948,
+   -0.845,
+   -0.689,
+   -0.533,
+   -0.377,
+   -0.048,
+   0.213,
+   0.432,
+   0.474,
+   0.417,
+   0.36,
+   0.199,
+   -0.053,
+   -0.305,
+   -0.75,
+   -1.225,
+   -1.614,
+   -1.915,
+   -2.091,
+   -2.267,
+   -2.39,
+   -2.244,
+   -2.156,
+   -1.971,
+   -1.693,
+   -1.457,
+   -1.155,
+   -0.905,
+   -0.564,
+   -0.125,
+   0.047,
+   0.412,
+   0.777,
+   0.99,
+   1.237,
+   1.38,
+   1.569,
+   1.568,
+   1.544,
+   1.628,
+   1.537,
+   1.409
+  ],
+  "chapter_marks": [
+   0.0
+  ],
+  "method": "VADER sentence sentiment, 100 equal slices, smoothed, z-scored"
+ },
+ "cast": {
+  "nodes": [
+   {
+    "id": "Illustration",
+    "mentions": 32,
+    "first_chapter": 1,
+    "by_chapter": [
+     32
+    ]
+   }
+  ],
+  "edges": [],
+  "method": "Name mentions; two characters are linked when named in the same paragraph (2+ times). Names found automatically: the most-named capitalised words, which can include places."
+ }
+}

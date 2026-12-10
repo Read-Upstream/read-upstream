@@ -1,0 +1,635 @@
+{
+ "slug": "the-pilgrims-progress",
+ "source": {
+  "name": "Project Gutenberg",
+  "id": 131,
+  "title": "The Pilgrim's Progress from this world to that which is to come",
+  "url": "https://www.gutenberg.org/ebooks/131"
+ },
+ "method": "full-text",
+ "auto": true,
+ "role": "page",
+ "label": null,
+ "words": 57398,
+ "sentences": 2402,
+ "hours_silent": 3.8,
+ "hours_aloud": 6.4,
+ "difficulty": {
+  "fk_grade": 8.6,
+  "words_per_sentence": 23.9,
+  "median_sentence": 17.0,
+  "long_sentence_share": 0.197,
+  "syllables_per_word": 1.26
+ },
+ "sentence_hist": [
+  0.2265,
+  0.1307,
+  0.1137,
+  0.1032,
+  0.0733,
+  0.0674,
+  0.0945,
+  0.0704,
+  0.1203
+ ],
+ "dialogue_share": 0.039,
+ "generated": "2026-12-10",
+ "vocabulary": {
+  "unique_words": 4377,
+  "ttr_1000": 0.357,
+  "rare_share": 0.0366,
+  "distinctive": [
+   {
+    "w": "espied",
+    "n": 12
+   },
+   {
+    "w": "seest",
+    "n": 8
+   },
+   {
+    "w": "mayest",
+    "n": 10
+   },
+   {
+    "w": "withal",
+    "n": 13
+   },
+   {
+    "w": "whither",
+    "n": 29
+   },
+   {
+    "w": "betwixt",
+    "n": 13
+   },
+   {
+    "w": "wherefore",
+    "n": 31
+   },
+   {
+    "w": "thither",
+    "n": 15
+   },
+   {
+    "w": "stile",
+    "n": 10
+   },
+   {
+    "w": "aught",
+    "n": 8
+   },
+   {
+    "w": "lusts",
+    "n": 9
+   },
+   {
+    "w": "dwelt",
+    "n": 13
+   },
+   {
+    "w": "spake",
+    "n": 10
+   },
+   {
+    "w": "wast",
+    "n": 8
+   },
+   {
+    "w": "doth",
+    "n": 35
+   },
+   {
+    "w": "beheld",
+    "n": 8
+   },
+   {
+    "w": "hast",
+    "n": 31
+   },
+   {
+    "w": "thyself",
+    "n": 15
+   },
+   {
+    "w": "pilgrims",
+    "n": 59
+   },
+   {
+    "w": "hither",
+    "n": 12
+   },
+   {
+    "w": "hath",
+    "n": 78
+   },
+   {
+    "w": "abhor",
+    "n": 8
+   },
+   {
+    "w": "thou",
+    "n": 230
+   },
+   {
+    "w": "whence",
+    "n": 19
+   }
+  ],
+  "words_to_know": [
+   {
+    "w": "wherefore",
+    "n": 31
+   },
+   {
+    "w": "whither",
+    "n": 29
+   },
+   {
+    "w": "whence",
+    "n": 19
+   },
+   {
+    "w": "thyself",
+    "n": 15
+   },
+   {
+    "w": "thither",
+    "n": 15
+   },
+   {
+    "w": "withal",
+    "n": 13
+   },
+   {
+    "w": "dwelt",
+    "n": 13
+   },
+   {
+    "w": "betwixt",
+    "n": 13
+   },
+   {
+    "w": "yonder",
+    "n": 12
+   },
+   {
+    "w": "hither",
+    "n": 12
+   },
+   {
+    "w": "clothed",
+    "n": 12
+   },
+   {
+    "w": "bosom",
+    "n": 12
+   },
+   {
+    "w": "saith",
+    "n": 11
+   },
+   {
+    "w": "carnal",
+    "n": 11
+   },
+   {
+    "w": "thence",
+    "n": 10
+   },
+   {
+    "w": "stile",
+    "n": 10
+   },
+   {
+    "w": "spake",
+    "n": 10
+   },
+   {
+    "w": "overtook",
+    "n": 10
+   },
+   {
+    "w": "lusts",
+    "n": 9
+   },
+   {
+    "w": "cometh",
+    "n": 8
+   },
+   {
+    "w": "birthright",
+    "n": 8
+   },
+   {
+    "w": "beheld",
+    "n": 8
+   },
+   {
+    "w": "aught",
+    "n": 8
+   },
+   {
+    "w": "abhor",
+    "n": 8
+   },
+   {
+    "w": "verily",
+    "n": 7
+   },
+   {
+    "w": "thereto",
+    "n": 7
+   },
+   {
+    "w": "raiment",
+    "n": 7
+   },
+   {
+    "w": "countenance",
+    "n": 7
+   },
+   {
+    "w": "trembling",
+    "n": 6
+   },
+   {
+    "w": "therewith",
+    "n": 6
+   }
+  ]
+ },
+ "chapters": [
+  {
+   "n": 1,
+   "label": "Whole book",
+   "title": null,
+   "words": 57398,
+   "aloud_min": 383,
+   "silent_min": 230
+  }
+ ],
+ "first_line": "Sections are numbered for future reference.",
+ "arc": {
+  "points": [
+   0.083,
+   -0.047,
+   -0.169,
+   -0.351,
+   -0.571,
+   -0.82,
+   -1.076,
+   -1.384,
+   -1.622,
+   -1.74,
+   -1.755,
+   -1.748,
+   -1.678,
+   -1.456,
+   -1.25,
+   -1.032,
+   -0.789,
+   -0.656,
+   -0.654,
+   -0.7,
+   -0.736,
+   -0.697,
+   -0.748,
+   -0.733,
+   -0.645,
+   -0.57,
+   -0.394,
+   -0.172,
+   -0.034,
+   0.05,
+   -0.034,
+   -0.081,
+   -0.294,
+   -0.574,
+   -0.819,
+   -1.114,
+   -1.412,
+   -1.532,
+   -1.5,
+   -1.278,
+   -1.045,
+   -0.699,
+   -0.32,
+   0.019,
+   0.431,
+   0.896,
+   1.271,
+   1.421,
+   1.492,
+   1.465,
+   1.378,
+   1.223,
+   1.141,
+   0.968,
+   0.79,
+   0.553,
+   0.5,
+   0.45,
+   0.53,
+   0.68,
+   0.875,
+   0.897,
+   0.886,
+   0.753,
+   0.622,
+   0.478,
+   0.34,
+   0.099,
+   -0.249,
+   -0.596,
+   -0.73,
+   -0.767,
+   -0.756,
+   -0.694,
+   -0.726,
+   -0.723,
+   -0.697,
+   -0.558,
+   -0.422,
+   -0.338,
+   -0.252,
+   -0.059,
+   0.156,
+   0.381,
+   0.532,
+   0.694,
+   0.847,
+   0.948,
+   1.0,
+   1.058,
+   1.122,
+   1.136,
+   1.22,
+   1.367,
+   1.596,
+   1.755,
+   1.875,
+   2.042,
+   2.2,
+   2.279
+  ],
+  "chapter_marks": [
+   0.0
+  ],
+  "method": "VADER sentence sentiment, 100 equal slices, smoothed, z-scored"
+ },
+ "cast": {
+  "nodes": [
+   {
+    "id": "Hopeful",
+    "mentions": 47,
+    "first_chapter": 1,
+    "by_chapter": [
+     47
+    ]
+   },
+   {
+    "id": "Evangelist",
+    "mentions": 32,
+    "first_chapter": 1,
+    "by_chapter": [
+     32
+    ]
+   },
+   {
+    "id": "Interpreter",
+    "mentions": 27,
+    "first_chapter": 1,
+    "by_chapter": [
+     27
+    ]
+   },
+   {
+    "id": "Apollyon",
+    "mentions": 26,
+    "first_chapter": 1,
+    "by_chapter": [
+     26
+    ]
+   },
+   {
+    "id": "John",
+    "mentions": 25,
+    "first_chapter": 1,
+    "by_chapter": [
+     25
+    ]
+   },
+   {
+    "id": "Isa",
+    "mentions": 23,
+    "first_chapter": 1,
+    "by_chapter": [
+     23
+    ]
+   },
+   {
+    "id": "Cor",
+    "mentions": 22,
+    "first_chapter": 1,
+    "by_chapter": [
+     22
+    ]
+   },
+   {
+    "id": "Heb",
+    "mentions": 21,
+    "first_chapter": 1,
+    "by_chapter": [
+     21
+    ]
+   },
+   {
+    "id": "Giant",
+    "mentions": 21,
+    "first_chapter": 1,
+    "by_chapter": [
+     21
+    ]
+   },
+   {
+    "id": "Rev",
+    "mentions": 20,
+    "first_chapter": 1,
+    "by_chapter": [
+     20
+    ]
+   },
+   {
+    "id": "Matt",
+    "mentions": 19,
+    "first_chapter": 1,
+    "by_chapter": [
+     19
+    ]
+   },
+   {
+    "id": "Rom",
+    "mentions": 19,
+    "first_chapter": 1,
+    "by_chapter": [
+     19
+    ]
+   },
+   {
+    "id": "Prov",
+    "mentions": 17,
+    "first_chapter": 1,
+    "by_chapter": [
+     17
+    ]
+   },
+   {
+    "id": "Pliable",
+    "mentions": 17,
+    "first_chapter": 1,
+    "by_chapter": [
+     17
+    ]
+   }
+  ],
+  "edges": [
+   {
+    "a": "John",
+    "b": "Rev",
+    "w": 7
+   },
+   {
+    "a": "Isa",
+    "b": "Rev",
+    "w": 6
+   },
+   {
+    "a": "Cor",
+    "b": "John",
+    "w": 6
+   },
+   {
+    "a": "Cor",
+    "b": "Rev",
+    "w": 6
+   },
+   {
+    "a": "Isa",
+    "b": "John",
+    "w": 5
+   },
+   {
+    "a": "Cor",
+    "b": "Rom",
+    "w": 5
+   },
+   {
+    "a": "Giant",
+    "b": "Hopeful",
+    "w": 5
+   },
+   {
+    "a": "Evangelist",
+    "b": "Matt",
+    "w": 4
+   },
+   {
+    "a": "John",
+    "b": "Matt",
+    "w": 4
+   },
+   {
+    "a": "Cor",
+    "b": "Interpreter",
+    "w": 4
+   },
+   {
+    "a": "John",
+    "b": "Rom",
+    "w": 4
+   },
+   {
+    "a": "Cor",
+    "b": "Matt",
+    "w": 4
+   },
+   {
+    "a": "Matt",
+    "b": "Rom",
+    "w": 4
+   },
+   {
+    "a": "Matt",
+    "b": "Rev",
+    "w": 3
+   },
+   {
+    "a": "Cor",
+    "b": "Isa",
+    "w": 3
+   },
+   {
+    "a": "Heb",
+    "b": "John",
+    "w": 3
+   },
+   {
+    "a": "Rev",
+    "b": "Rom",
+    "w": 3
+   },
+   {
+    "a": "Hopeful",
+    "b": "Prov",
+    "w": 3
+   },
+   {
+    "a": "Cor",
+    "b": "Heb",
+    "w": 3
+   },
+   {
+    "a": "Evangelist",
+    "b": "John",
+    "w": 2
+   },
+   {
+    "a": "Heb",
+    "b": "Matt",
+    "w": 2
+   },
+   {
+    "a": "Interpreter",
+    "b": "Rom",
+    "w": 2
+   },
+   {
+    "a": "Heb",
+    "b": "Prov",
+    "w": 2
+   },
+   {
+    "a": "Cor",
+    "b": "Prov",
+    "w": 2
+   },
+   {
+    "a": "Prov",
+    "b": "Rom",
+    "w": 2
+   },
+   {
+    "a": "Heb",
+    "b": "Rom",
+    "w": 2
+   },
+   {
+    "a": "Heb",
+    "b": "Rev",
+    "w": 2
+   }
+  ],
+  "method": "Name mentions; two characters are linked when named in the same paragraph (2+ times). Names found automatically: the most-named capitalised words, which can include places."
+ }
+}

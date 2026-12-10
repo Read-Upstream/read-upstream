@@ -1,0 +1,960 @@
+{
+ "slug": "eminent-victorians",
+ "source": {
+  "name": "Project Gutenberg",
+  "id": 2447,
+  "title": "Eminent Victorians",
+  "url": "https://www.gutenberg.org/ebooks/2447"
+ },
+ "method": "full-text",
+ "auto": true,
+ "role": "page",
+ "label": null,
+ "words": 85711,
+ "sentences": 3920,
+ "hours_silent": 5.7,
+ "hours_aloud": 9.5,
+ "difficulty": {
+  "fk_grade": 10.6,
+  "words_per_sentence": 21.9,
+  "median_sentence": 19.0,
+  "long_sentence_share": 0.128,
+  "syllables_per_word": 1.5
+ },
+ "sentence_hist": [
+  0.1013,
+  0.1452,
+  0.152,
+  0.1536,
+  0.114,
+  0.0916,
+  0.1253,
+  0.0661,
+  0.051
+ ],
+ "dialogue_share": 0.01,
+ "generated": "2026-12-10",
+ "vocabulary": {
+  "unique_words": 9418,
+  "ttr_1000": 0.454,
+  "rare_share": 0.0424,
+  "distinctive": [
+   {
+    "w": "henceforward",
+    "n": 8
+   },
+   {
+    "w": "telegraphed",
+    "n": 10
+   },
+   {
+    "w": "telegrams",
+    "n": 8
+   },
+   {
+    "w": "labours",
+    "n": 8
+   },
+   {
+    "w": "exclaimed",
+    "n": 16
+   },
+   {
+    "w": "emissary",
+    "n": 8
+   },
+   {
+    "w": "vigour",
+    "n": 8
+   },
+   {
+    "w": "hurried",
+    "n": 11
+   },
+   {
+    "w": "sermons",
+    "n": 14
+   },
+   {
+    "w": "agitation",
+    "n": 9
+   },
+   {
+    "w": "hitherto",
+    "n": 8
+   },
+   {
+    "w": "headmaster",
+    "n": 9
+   },
+   {
+    "w": "eminence",
+    "n": 8
+   },
+   {
+    "w": "sanitary",
+    "n": 10
+   },
+   {
+    "w": "ecclesiastical",
+    "n": 13
+   },
+   {
+    "w": "vain",
+    "n": 23
+   },
+   {
+    "w": "agitated",
+    "n": 9
+   },
+   {
+    "w": "pamphlet",
+    "n": 8
+   },
+   {
+    "w": "solemn",
+    "n": 9
+   },
+   {
+    "w": "obliged",
+    "n": 20
+   },
+   {
+    "w": "baptism",
+    "n": 12
+   },
+   {
+    "w": "energies",
+    "n": 11
+   },
+   {
+    "w": "singular",
+    "n": 17
+   },
+   {
+    "w": "peculiar",
+    "n": 14
+   }
+  ],
+  "words_to_know": [
+   {
+    "w": "exclaimed",
+    "n": 16
+   },
+   {
+    "w": "hurried",
+    "n": 11
+   },
+   {
+    "w": "telegraphed",
+    "n": 10
+   },
+   {
+    "w": "headmaster",
+    "n": 9
+   },
+   {
+    "w": "agitation",
+    "n": 9
+   },
+   {
+    "w": "vigour",
+    "n": 8
+   },
+   {
+    "w": "telegrams",
+    "n": 8
+   },
+   {
+    "w": "labours",
+    "n": 8
+   },
+   {
+    "w": "hitherto",
+    "n": 8
+   },
+   {
+    "w": "emissary",
+    "n": 8
+   },
+   {
+    "w": "eminence",
+    "n": 8
+   },
+   {
+    "w": "ventured",
+    "n": 7
+   },
+   {
+    "w": "recesses",
+    "n": 7
+   },
+   {
+    "w": "laity",
+    "n": 7
+   },
+   {
+    "w": "chastisement",
+    "n": 7
+   },
+   {
+    "w": "anathema",
+    "n": 7
+   },
+   {
+    "w": "trembled",
+    "n": 6
+   },
+   {
+    "w": "speculations",
+    "n": 6
+   },
+   {
+    "w": "repentance",
+    "n": 6
+   },
+   {
+    "w": "overcast",
+    "n": 6
+   },
+   {
+    "w": "obscurity",
+    "n": 6
+   },
+   {
+    "w": "imperialist",
+    "n": 6
+   },
+   {
+    "w": "dispatches",
+    "n": 6
+   },
+   {
+    "w": "countrymen",
+    "n": 6
+   },
+   {
+    "w": "clothed",
+    "n": 6
+   },
+   {
+    "w": "civilised",
+    "n": 6
+   },
+   {
+    "w": "uneasiness",
+    "n": 5
+   },
+   {
+    "w": "treachery",
+    "n": 5
+   },
+   {
+    "w": "temptations",
+    "n": 5
+   },
+   {
+    "w": "steamers",
+    "n": 5
+   }
+  ]
+ },
+ "chapters": [
+  {
+   "n": 1,
+   "label": "I",
+   "title": null,
+   "words": 1624,
+   "aloud_min": 11,
+   "silent_min": 6
+  },
+  {
+   "n": 2,
+   "label": "II",
+   "title": null,
+   "words": 6539,
+   "aloud_min": 44,
+   "silent_min": 26
+  },
+  {
+   "n": 3,
+   "label": "III",
+   "title": null,
+   "words": 7261,
+   "aloud_min": 48,
+   "silent_min": 29
+  },
+  {
+   "n": 4,
+   "label": "IV",
+   "title": null,
+   "words": 4397,
+   "aloud_min": 29,
+   "silent_min": 18
+  },
+  {
+   "n": 5,
+   "label": "V.",
+   "title": null,
+   "words": 5009,
+   "aloud_min": 33,
+   "silent_min": 20
+  },
+  {
+   "n": 6,
+   "label": "VI",
+   "title": "MANNING'S appointment filled his opponents with alarm. Wrath and",
+   "words": 5130,
+   "aloud_min": 34,
+   "silent_min": 21
+  },
+  {
+   "n": 7,
+   "label": "VII",
+   "title": "MEANWHILE, a remarkable problem was absorbing the attention of the",
+   "words": 4880,
+   "aloud_min": 33,
+   "silent_min": 20
+  },
+  {
+   "n": 8,
+   "label": "VIII",
+   "title": null,
+   "words": 1783,
+   "aloud_min": 12,
+   "silent_min": 7
+  },
+  {
+   "n": 9,
+   "label": "IX",
+   "title": null,
+   "words": 1523,
+   "aloud_min": 10,
+   "silent_min": 6
+  },
+  {
+   "n": 10,
+   "label": "X",
+   "title": null,
+   "words": 4034,
+   "aloud_min": 27,
+   "silent_min": 16
+  },
+  {
+   "n": 11,
+   "label": "V",
+   "title": null,
+   "words": 43531,
+   "aloud_min": 290,
+   "silent_min": 174
+  }
+ ],
+ "first_line": "Undoubtedly, what is most obviously striking in the history of Manning's career is the persistent strength of his innate characteristics.",
+ "arc": {
+  "points": [
+   -1.114,
+   -1.036,
+   -1.014,
+   -0.915,
+   -0.698,
+   -0.429,
+   -0.121,
+   0.136,
+   0.334,
+   0.523,
+   0.682,
+   0.847,
+   0.896,
+   0.75,
+   0.582,
+   0.411,
+   0.245,
+   0.2,
+   0.195,
+   0.117,
+   0.09,
+   0.139,
+   0.242,
+   0.281,
+   0.275,
+   0.287,
+   0.165,
+   0.085,
+   0.104,
+   0.139,
+   0.141,
+   0.15,
+   0.3,
+   0.481,
+   0.679,
+   0.981,
+   1.22,
+   1.396,
+   1.474,
+   1.55,
+   1.628,
+   1.657,
+   1.678,
+   1.645,
+   1.612,
+   1.533,
+   1.488,
+   1.523,
+   1.518,
+   1.491,
+   1.442,
+   1.288,
+   1.128,
+   0.883,
+   0.697,
+   0.513,
+   0.26,
+   0.077,
+   -0.058,
+   -0.215,
+   -0.157,
+   -0.1,
+   -0.081,
+   -0.061,
+   -0.061,
+   -0.019,
+   -0.07,
+   -0.227,
+   -0.34,
+   -0.585,
+   -0.737,
+   -0.783,
+   -0.816,
+   -0.873,
+   -0.918,
+   -0.894,
+   -0.747,
+   -0.624,
+   -0.52,
+   -0.489,
+   -0.488,
+   -0.521,
+   -0.443,
+   -0.383,
+   -0.329,
+   -0.311,
+   -0.381,
+   -0.437,
+   -0.495,
+   -0.565,
+   -0.693,
+   -0.978,
+   -1.277,
+   -1.581,
+   -1.971,
+   -2.184,
+   -2.332,
+   -2.5,
+   -2.71,
+   -2.878
+  ],
+  "chapter_marks": [
+   0.0,
+   1.89,
+   9.52,
+   18.0,
+   23.13,
+   28.97,
+   34.95,
+   40.65,
+   42.73,
+   44.51,
+   49.21
+  ],
+  "method": "VADER sentence sentiment, 100 equal slices, smoothed, z-scored"
+ },
+ "cast": {
+  "nodes": [
+   {
+    "id": "Gordon",
+    "mentions": 262,
+    "first_chapter": 11,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     262
+    ]
+   },
+   {
+    "id": "Manning",
+    "mentions": 145,
+    "first_chapter": 1,
+    "by_chapter": [
+     12,
+     2,
+     0,
+     17,
+     42,
+     15,
+     20,
+     11,
+     17,
+     9,
+     0
+    ]
+   },
+   {
+    "id": "England",
+    "mentions": 108,
+    "first_chapter": 1,
+    "by_chapter": [
+     1,
+     10,
+     9,
+     17,
+     14,
+     13,
+     5,
+     1,
+     3,
+     1,
+     34
+    ]
+   },
+   {
+    "id": "Nightingale",
+    "mentions": 103,
+    "first_chapter": 2,
+    "by_chapter": [
+     0,
+     43,
+     44,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     10,
+     6
+    ]
+   },
+   {
+    "id": "Mahdi",
+    "mentions": 98,
+    "first_chapter": 11,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     98
+    ]
+   },
+   {
+    "id": "Khartoum",
+    "mentions": 95,
+    "first_chapter": 11,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     95
+    ]
+   },
+   {
+    "id": "Newman",
+    "mentions": 94,
+    "first_chapter": 4,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     5,
+     4,
+     56,
+     1,
+     1,
+     23,
+     3,
+     1
+    ]
+   },
+   {
+    "id": "Sudan",
+    "mentions": 81,
+    "first_chapter": 11,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     81
+    ]
+   },
+   {
+    "id": "Rome",
+    "mentions": 68,
+    "first_chapter": 4,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     5,
+     13,
+     21,
+     14,
+     3,
+     7,
+     3,
+     2
+    ]
+   },
+   {
+    "id": "Cardinal",
+    "mentions": 66,
+    "first_chapter": 1,
+    "by_chapter": [
+     3,
+     0,
+     0,
+     1,
+     19,
+     11,
+     5,
+     3,
+     10,
+     14,
+     0
+    ]
+   },
+   {
+    "id": "Baring",
+    "mentions": 58,
+    "first_chapter": 11,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     58
+    ]
+   },
+   {
+    "id": "Evelyn",
+    "mentions": 55,
+    "first_chapter": 11,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     55
+    ]
+   },
+   {
+    "id": "Catholic",
+    "mentions": 49,
+    "first_chapter": 2,
+    "by_chapter": [
+     0,
+     1,
+     0,
+     2,
+     14,
+     14,
+     13,
+     0,
+     1,
+     2,
+     2
+    ]
+   },
+   {
+    "id": "Pope",
+    "mentions": 46,
+    "first_chapter": 5,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     0,
+     11,
+     3,
+     24,
+     1,
+     7,
+     0,
+     0
+    ]
+   }
+  ],
+  "edges": [
+   {
+    "a": "Gordon",
+    "b": "Khartoum",
+    "w": 43
+   },
+   {
+    "a": "Gordon",
+    "b": "Sudan",
+    "w": 38
+   },
+   {
+    "a": "Baring",
+    "b": "Evelyn",
+    "w": 34
+   },
+   {
+    "a": "Baring",
+    "b": "Gordon",
+    "w": 31
+   },
+   {
+    "a": "Evelyn",
+    "b": "Gordon",
+    "w": 31
+   },
+   {
+    "a": "Khartoum",
+    "b": "Mahdi",
+    "w": 30
+   },
+   {
+    "a": "Khartoum",
+    "b": "Sudan",
+    "w": 29
+   },
+   {
+    "a": "Gordon",
+    "b": "Mahdi",
+    "w": 29
+   },
+   {
+    "a": "Cardinal",
+    "b": "Manning",
+    "w": 26
+   },
+   {
+    "a": "Manning",
+    "b": "Rome",
+    "w": 24
+   },
+   {
+    "a": "England",
+    "b": "Manning",
+    "w": 23
+   },
+   {
+    "a": "Baring",
+    "b": "Khartoum",
+    "w": 21
+   },
+   {
+    "a": "Evelyn",
+    "b": "Khartoum",
+    "w": 21
+   },
+   {
+    "a": "Mahdi",
+    "b": "Sudan",
+    "w": 21
+   },
+   {
+    "a": "Manning",
+    "b": "Newman",
+    "w": 20
+   },
+   {
+    "a": "Catholic",
+    "b": "Manning",
+    "w": 19
+   },
+   {
+    "a": "England",
+    "b": "Gordon",
+    "w": 19
+   },
+   {
+    "a": "Newman",
+    "b": "Rome",
+    "w": 18
+   },
+   {
+    "a": "Baring",
+    "b": "Sudan",
+    "w": 18
+   },
+   {
+    "a": "Evelyn",
+    "b": "Sudan",
+    "w": 18
+   },
+   {
+    "a": "England",
+    "b": "Newman",
+    "w": 17
+   },
+   {
+    "a": "Catholic",
+    "b": "Newman",
+    "w": 17
+   },
+   {
+    "a": "England",
+    "b": "Rome",
+    "w": 16
+   },
+   {
+    "a": "Catholic",
+    "b": "England",
+    "w": 16
+   },
+   {
+    "a": "Baring",
+    "b": "Mahdi",
+    "w": 16
+   },
+   {
+    "a": "Evelyn",
+    "b": "Mahdi",
+    "w": 16
+   },
+   {
+    "a": "Manning",
+    "b": "Pope",
+    "w": 15
+   },
+   {
+    "a": "England",
+    "b": "Nightingale",
+    "w": 14
+   },
+   {
+    "a": "Pope",
+    "b": "Rome",
+    "w": 14
+   },
+   {
+    "a": "Cardinal",
+    "b": "Rome",
+    "w": 14
+   },
+   {
+    "a": "Catholic",
+    "b": "Rome",
+    "w": 14
+   },
+   {
+    "a": "Cardinal",
+    "b": "Newman",
+    "w": 14
+   },
+   {
+    "a": "England",
+    "b": "Khartoum",
+    "w": 11
+   },
+   {
+    "a": "Cardinal",
+    "b": "England",
+    "w": 10
+   },
+   {
+    "a": "Cardinal",
+    "b": "Pope",
+    "w": 10
+   },
+   {
+    "a": "Cardinal",
+    "b": "Catholic",
+    "w": 8
+   },
+   {
+    "a": "Catholic",
+    "b": "Pope",
+    "w": 8
+   },
+   {
+    "a": "England",
+    "b": "Sudan",
+    "w": 8
+   },
+   {
+    "a": "Baring",
+    "b": "England",
+    "w": 8
+   },
+   {
+    "a": "England",
+    "b": "Evelyn",
+    "w": 8
+   },
+   {
+    "a": "England",
+    "b": "Mahdi",
+    "w": 7
+   },
+   {
+    "a": "England",
+    "b": "Pope",
+    "w": 6
+   },
+   {
+    "a": "Newman",
+    "b": "Pope",
+    "w": 5
+   },
+   {
+    "a": "Catholic",
+    "b": "Gordon",
+    "w": 2
+   },
+   {
+    "a": "Catholic",
+    "b": "Mahdi",
+    "w": 2
+   },
+   {
+    "a": "Catholic",
+    "b": "Khartoum",
+    "w": 2
+   }
+  ],
+  "method": "Name mentions; two characters are linked when named in the same paragraph (2+ times). Names found automatically: the most-named capitalised words, which can include places."
+ }
+}

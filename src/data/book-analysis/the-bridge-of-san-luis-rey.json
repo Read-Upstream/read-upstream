@@ -1,0 +1,829 @@
+{
+ "slug": "the-bridge-of-san-luis-rey",
+ "source": {
+  "name": "Project Gutenberg",
+  "id": 69768,
+  "title": "The bridge of San Luis Rey",
+  "url": "https://www.gutenberg.org/ebooks/69768"
+ },
+ "method": "full-text",
+ "auto": true,
+ "role": "page",
+ "label": null,
+ "words": 32645,
+ "sentences": 1926,
+ "hours_silent": 2.2,
+ "hours_aloud": 3.6,
+ "difficulty": {
+  "fk_grade": 7.4,
+  "words_per_sentence": 16.9,
+  "median_sentence": 14.0,
+  "long_sentence_share": 0.059,
+  "syllables_per_word": 1.39
+ },
+ "sentence_hist": [
+  0.1656,
+  0.2139,
+  0.1729,
+  0.1308,
+  0.1121,
+  0.0722,
+  0.0768,
+  0.0322,
+  0.0234
+ ],
+ "dialogue_share": 0.263,
+ "generated": "2026-12-10",
+ "vocabulary": {
+  "unique_words": 4800,
+  "ttr_1000": 0.437,
+  "rare_share": 0.0414,
+  "distinctive": [
+   {
+    "w": "longed",
+    "n": 9
+   },
+   {
+    "w": "gazing",
+    "n": 11
+   },
+   {
+    "w": "convent",
+    "n": 14
+   },
+   {
+    "w": "scarcely",
+    "n": 8
+   },
+   {
+    "w": "whispered",
+    "n": 10
+   },
+   {
+    "w": "leaned",
+    "n": 8
+   },
+   {
+    "w": "presently",
+    "n": 15
+   },
+   {
+    "w": "pause",
+    "n": 12
+   },
+   {
+    "w": "candle",
+    "n": 9
+   },
+   {
+    "w": "glance",
+    "n": 9
+   },
+   {
+    "w": "theatre",
+    "n": 31
+   },
+   {
+    "w": "stairs",
+    "n": 12
+   },
+   {
+    "w": "staring",
+    "n": 10
+   },
+   {
+    "w": "stood",
+    "n": 26
+   },
+   {
+    "w": "goodness",
+    "n": 9
+   },
+   {
+    "w": "merely",
+    "n": 13
+   },
+   {
+    "w": "waited",
+    "n": 10
+   },
+   {
+    "w": "letters",
+    "n": 24
+   },
+   {
+    "w": "cried",
+    "n": 8
+   },
+   {
+    "w": "forgive",
+    "n": 9
+   },
+   {
+    "w": "palace",
+    "n": 14
+   },
+   {
+    "w": "actress",
+    "n": 14
+   },
+   {
+    "w": "dawn",
+    "n": 9
+   },
+   {
+    "w": "persons",
+    "n": 13
+   }
+  ],
+  "words_to_know": [
+   {
+    "w": "gazing",
+    "n": 11
+   },
+   {
+    "w": "longed",
+    "n": 9
+   },
+   {
+    "w": "cloths",
+    "n": 6
+   },
+   {
+    "w": "astonished",
+    "n": 6
+   },
+   {
+    "w": "trembling",
+    "n": 5
+   },
+   {
+    "w": "murmured",
+    "n": 5
+   },
+   {
+    "w": "gazed",
+    "n": 5
+   },
+   {
+    "w": "ventured",
+    "n": 4
+   },
+   {
+    "w": "sombre",
+    "n": 4
+   },
+   {
+    "w": "sneers",
+    "n": 4
+   },
+   {
+    "w": "murmur",
+    "n": 4
+   },
+   {
+    "w": "masterpieces",
+    "n": 4
+   },
+   {
+    "w": "knelt",
+    "n": 4
+   },
+   {
+    "w": "astonishment",
+    "n": 4
+   },
+   {
+    "w": "whistling",
+    "n": 3
+   },
+   {
+    "w": "tiptoed",
+    "n": 3
+   },
+   {
+    "w": "suppers",
+    "n": 3
+   },
+   {
+    "w": "reread",
+    "n": 3
+   },
+   {
+    "w": "obstinate",
+    "n": 3
+   },
+   {
+    "w": "muttered",
+    "n": 3
+   },
+   {
+    "w": "mumbled",
+    "n": 3
+   },
+   {
+    "w": "maids",
+    "n": 3
+   },
+   {
+    "w": "innkeeper",
+    "n": 3
+   },
+   {
+    "w": "idealism",
+    "n": 3
+   },
+   {
+    "w": "hurried",
+    "n": 3
+   },
+   {
+    "w": "grotesque",
+    "n": 3
+   },
+   {
+    "w": "glancing",
+    "n": 3
+   },
+   {
+    "w": "furtive",
+    "n": 3
+   },
+   {
+    "w": "flattery",
+    "n": 3
+   },
+   {
+    "w": "expend",
+    "n": 3
+   }
+  ]
+ },
+ "chapters": [
+  {
+   "n": 1,
+   "label": "Whole book",
+   "title": null,
+   "words": 32645,
+   "aloud_min": 218,
+   "silent_min": 131
+  }
+ ],
+ "arc": {
+  "points": [
+   -0.264,
+   -0.198,
+   -0.166,
+   -0.055,
+   0.017,
+   0.109,
+   0.334,
+   0.577,
+   0.684,
+   0.765,
+   0.912,
+   1.06,
+   1.074,
+   1.108,
+   1.049,
+   0.864,
+   0.702,
+   0.587,
+   0.454,
+   0.257,
+   0.096,
+   -0.052,
+   -0.209,
+   -0.275,
+   -0.259,
+   -0.298,
+   -0.307,
+   -0.385,
+   -0.484,
+   -0.583,
+   -0.587,
+   -0.557,
+   -0.553,
+   -0.561,
+   -0.494,
+   -0.469,
+   -0.273,
+   -0.117,
+   -0.094,
+   -0.183,
+   -0.345,
+   -0.523,
+   -0.757,
+   -1.056,
+   -1.267,
+   -1.573,
+   -1.772,
+   -1.818,
+   -1.766,
+   -1.678,
+   -1.543,
+   -1.287,
+   -0.937,
+   -0.662,
+   -0.282,
+   0.07,
+   0.386,
+   0.697,
+   1.004,
+   1.28,
+   1.496,
+   1.611,
+   1.779,
+   1.86,
+   1.938,
+   1.945,
+   1.924,
+   1.962,
+   1.99,
+   1.93,
+   1.867,
+   1.715,
+   1.451,
+   1.146,
+   1.012,
+   0.81,
+   0.511,
+   0.248,
+   0.044,
+   -0.152,
+   -0.328,
+   -0.378,
+   -0.406,
+   -0.603,
+   -0.74,
+   -0.76,
+   -0.809,
+   -0.869,
+   -0.897,
+   -0.846,
+   -0.844,
+   -0.882,
+   -0.866,
+   -0.827,
+   -0.915,
+   -1.019,
+   -1.029,
+   -1.054,
+   -1.159,
+   -1.255
+  ],
+  "chapter_marks": [
+   0.0
+  ],
+  "method": "VADER sentence sentiment, 100 equal slices, smoothed, z-scored"
+ },
+ "cast": {
+  "nodes": [
+   {
+    "id": "Esteban",
+    "mentions": 110,
+    "first_chapter": 1,
+    "by_chapter": [
+     110
+    ]
+   },
+   {
+    "id": "Pio",
+    "mentions": 75,
+    "first_chapter": 1,
+    "by_chapter": [
+     75
+    ]
+   },
+   {
+    "id": "Camila",
+    "mentions": 71,
+    "first_chapter": 1,
+    "by_chapter": [
+     71
+    ]
+   },
+   {
+    "id": "Manuel",
+    "mentions": 61,
+    "first_chapter": 1,
+    "by_chapter": [
+     61
+    ]
+   },
+   {
+    "id": "Pepita",
+    "mentions": 58,
+    "first_chapter": 1,
+    "by_chapter": [
+     58
+    ]
+   },
+   {
+    "id": "Perichole",
+    "mentions": 53,
+    "first_chapter": 1,
+    "by_chapter": [
+     53
+    ]
+   },
+   {
+    "id": "Marquesa",
+    "mentions": 41,
+    "first_chapter": 1,
+    "by_chapter": [
+     41
+    ]
+   },
+   {
+    "id": "Lima",
+    "mentions": 40,
+    "first_chapter": 1,
+    "by_chapter": [
+     40
+    ]
+   },
+   {
+    "id": "Peru",
+    "mentions": 29,
+    "first_chapter": 1,
+    "by_chapter": [
+     29
+    ]
+   },
+   {
+    "id": "Abbess",
+    "mentions": 26,
+    "first_chapter": 1,
+    "by_chapter": [
+     26
+    ]
+   },
+   {
+    "id": "Spain",
+    "mentions": 25,
+    "first_chapter": 1,
+    "by_chapter": [
+     25
+    ]
+   },
+   {
+    "id": "Juniper",
+    "mentions": 22,
+    "first_chapter": 1,
+    "by_chapter": [
+     22
+    ]
+   },
+   {
+    "id": "Spanish",
+    "mentions": 22,
+    "first_chapter": 1,
+    "by_chapter": [
+     22
+    ]
+   },
+   {
+    "id": "Viceroy",
+    "mentions": 19,
+    "first_chapter": 1,
+    "by_chapter": [
+     19
+    ]
+   }
+  ],
+  "edges": [
+   {
+    "a": "Esteban",
+    "b": "Manuel",
+    "w": 21
+   },
+   {
+    "a": "Camila",
+    "b": "Pio",
+    "w": 19
+   },
+   {
+    "a": "Camila",
+    "b": "Perichole",
+    "w": 16
+   },
+   {
+    "a": "Perichole",
+    "b": "Pio",
+    "w": 11
+   },
+   {
+    "a": "Lima",
+    "b": "Peru",
+    "w": 10
+   },
+   {
+    "a": "Manuel",
+    "b": "Perichole",
+    "w": 10
+   },
+   {
+    "a": "Perichole",
+    "b": "Spanish",
+    "w": 9
+   },
+   {
+    "a": "Marquesa",
+    "b": "Pepita",
+    "w": 9
+   },
+   {
+    "a": "Esteban",
+    "b": "Perichole",
+    "w": 9
+   },
+   {
+    "a": "Lima",
+    "b": "Spain",
+    "w": 8
+   },
+   {
+    "a": "Peru",
+    "b": "Spain",
+    "w": 8
+   },
+   {
+    "a": "Pio",
+    "b": "Spanish",
+    "w": 8
+   },
+   {
+    "a": "Marquesa",
+    "b": "Spain",
+    "w": 7
+   },
+   {
+    "a": "Perichole",
+    "b": "Spain",
+    "w": 7
+   },
+   {
+    "a": "Camila",
+    "b": "Spanish",
+    "w": 7
+   },
+   {
+    "a": "Camila",
+    "b": "Viceroy",
+    "w": 7
+   },
+   {
+    "a": "Abbess",
+    "b": "Pepita",
+    "w": 7
+   },
+   {
+    "a": "Spain",
+    "b": "Spanish",
+    "w": 6
+   },
+   {
+    "a": "Camila",
+    "b": "Spain",
+    "w": 6
+   },
+   {
+    "a": "Perichole",
+    "b": "Viceroy",
+    "w": 6
+   },
+   {
+    "a": "Lima",
+    "b": "Pio",
+    "w": 6
+   },
+   {
+    "a": "Lima",
+    "b": "Marquesa",
+    "w": 5
+   },
+   {
+    "a": "Pepita",
+    "b": "Perichole",
+    "w": 5
+   },
+   {
+    "a": "Camila",
+    "b": "Marquesa",
+    "w": 5
+   },
+   {
+    "a": "Abbess",
+    "b": "Lima",
+    "w": 5
+   },
+   {
+    "a": "Abbess",
+    "b": "Esteban",
+    "w": 5
+   },
+   {
+    "a": "Lima",
+    "b": "Perichole",
+    "w": 5
+   },
+   {
+    "a": "Pio",
+    "b": "Spain",
+    "w": 5
+   },
+   {
+    "a": "Camila",
+    "b": "Lima",
+    "w": 5
+   },
+   {
+    "a": "Peru",
+    "b": "Pio",
+    "w": 5
+   },
+   {
+    "a": "Abbess",
+    "b": "Camila",
+    "w": 5
+   },
+   {
+    "a": "Lima",
+    "b": "Viceroy",
+    "w": 4
+   },
+   {
+    "a": "Marquesa",
+    "b": "Peru",
+    "w": 4
+   },
+   {
+    "a": "Lima",
+    "b": "Spanish",
+    "w": 4
+   },
+   {
+    "a": "Peru",
+    "b": "Spanish",
+    "w": 4
+   },
+   {
+    "a": "Spain",
+    "b": "Viceroy",
+    "w": 4
+   },
+   {
+    "a": "Pepita",
+    "b": "Pio",
+    "w": 4
+   },
+   {
+    "a": "Camila",
+    "b": "Pepita",
+    "w": 4
+   },
+   {
+    "a": "Marquesa",
+    "b": "Perichole",
+    "w": 4
+   },
+   {
+    "a": "Marquesa",
+    "b": "Viceroy",
+    "w": 4
+   },
+   {
+    "a": "Pepita",
+    "b": "Peru",
+    "w": 4
+   },
+   {
+    "a": "Abbess",
+    "b": "Peru",
+    "w": 4
+   },
+   {
+    "a": "Esteban",
+    "b": "Lima",
+    "w": 4
+   },
+   {
+    "a": "Lima",
+    "b": "Manuel",
+    "w": 4
+   },
+   {
+    "a": "Pio",
+    "b": "Viceroy",
+    "w": 4
+   },
+   {
+    "a": "Perichole",
+    "b": "Peru",
+    "w": 4
+   },
+   {
+    "a": "Camila",
+    "b": "Peru",
+    "w": 4
+   },
+   {
+    "a": "Peru",
+    "b": "Viceroy",
+    "w": 3
+   },
+   {
+    "a": "Esteban",
+    "b": "Pio",
+    "w": 3
+   },
+   {
+    "a": "Juniper",
+    "b": "Pio",
+    "w": 3
+   },
+   {
+    "a": "Juniper",
+    "b": "Marquesa",
+    "w": 3
+   },
+   {
+    "a": "Abbess",
+    "b": "Marquesa",
+    "w": 3
+   },
+   {
+    "a": "Lima",
+    "b": "Pepita",
+    "w": 3
+   },
+   {
+    "a": "Camila",
+    "b": "Esteban",
+    "w": 3
+   },
+   {
+    "a": "Esteban",
+    "b": "Pepita",
+    "w": 3
+   },
+   {
+    "a": "Juniper",
+    "b": "Peru",
+    "w": 2
+   },
+   {
+    "a": "Esteban",
+    "b": "Juniper",
+    "w": 2
+   },
+   {
+    "a": "Marquesa",
+    "b": "Spanish",
+    "w": 2
+   },
+   {
+    "a": "Pepita",
+    "b": "Spain",
+    "w": 2
+   },
+   {
+    "a": "Abbess",
+    "b": "Manuel",
+    "w": 2
+   },
+   {
+    "a": "Camila",
+    "b": "Manuel",
+    "w": 2
+   },
+   {
+    "a": "Esteban",
+    "b": "Spanish",
+    "w": 2
+   },
+   {
+    "a": "Manuel",
+    "b": "Spanish",
+    "w": 2
+   },
+   {
+    "a": "Marquesa",
+    "b": "Pio",
+    "w": 2
+   },
+   {
+    "a": "Abbess",
+    "b": "Pio",
+    "w": 2
+   },
+   {
+    "a": "Abbess",
+    "b": "Spain",
+    "w": 2
+   }
+  ],
+  "method": "Name mentions; two characters are linked when named in the same paragraph (2+ times). Names found automatically: the most-named capitalised words, which can include places."
+ }
+}

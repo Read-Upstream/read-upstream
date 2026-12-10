@@ -1,0 +1,809 @@
+{
+ "slug": "mrs-dalloway",
+ "source": {
+  "name": "Project Gutenberg",
+  "id": 71865,
+  "title": "Mrs. Dalloway",
+  "url": "https://www.gutenberg.org/ebooks/71865"
+ },
+ "method": "full-text",
+ "auto": true,
+ "role": "page",
+ "label": null,
+ "words": 64424,
+ "sentences": 3391,
+ "hours_silent": 4.3,
+ "hours_aloud": 7.2,
+ "difficulty": {
+  "fk_grade": 7.9,
+  "words_per_sentence": 19.0,
+  "median_sentence": 11,
+  "long_sentence_share": 0.119,
+  "syllables_per_word": 1.37
+ },
+ "sentence_hist": [
+  0.2109,
+  0.2831,
+  0.1454,
+  0.0823,
+  0.0566,
+  0.0475,
+  0.0602,
+  0.0333,
+  0.0808
+ ],
+ "dialogue_share": 0.034,
+ "generated": "2026-12-10",
+ "vocabulary": {
+  "unique_words": 7096,
+  "ttr_1000": 0.433,
+  "rare_share": 0.043,
+  "distinctive": [
+   {
+    "w": "murmured",
+    "n": 10
+   },
+   {
+    "w": "carnations",
+    "n": 11
+   },
+   {
+    "w": "aeroplane",
+    "n": 11
+   },
+   {
+    "w": "omnibus",
+    "n": 8
+   },
+   {
+    "w": "admirable",
+    "n": 16
+   },
+   {
+    "w": "anyhow",
+    "n": 15
+   },
+   {
+    "w": "blinds",
+    "n": 9
+   },
+   {
+    "w": "extraordinarily",
+    "n": 11
+   },
+   {
+    "w": "civilisation",
+    "n": 9
+   },
+   {
+    "w": "scarcely",
+    "n": 8
+   },
+   {
+    "w": "hostess",
+    "n": 8
+   },
+   {
+    "w": "solemn",
+    "n": 9
+   },
+   {
+    "w": "awfully",
+    "n": 9
+   },
+   {
+    "w": "pavement",
+    "n": 14
+   },
+   {
+    "w": "sofa",
+    "n": 22
+   },
+   {
+    "w": "queer",
+    "n": 19
+   },
+   {
+    "w": "exquisite",
+    "n": 13
+   },
+   {
+    "w": "roses",
+    "n": 32
+   },
+   {
+    "w": "aloud",
+    "n": 10
+   },
+   {
+    "w": "cried",
+    "n": 43
+   },
+   {
+    "w": "scissors",
+    "n": 10
+   },
+   {
+    "w": "barking",
+    "n": 8
+   },
+   {
+    "w": "sentimental",
+    "n": 8
+   },
+   {
+    "w": "admired",
+    "n": 11
+   }
+  ],
+  "words_to_know": [
+   {
+    "w": "carnations",
+    "n": 11
+   },
+   {
+    "w": "aeroplane",
+    "n": 11
+   },
+   {
+    "w": "murmured",
+    "n": 10
+   },
+   {
+    "w": "omnibus",
+    "n": 8
+   },
+   {
+    "w": "orchids",
+    "n": 7
+   },
+   {
+    "w": "muttered",
+    "n": 7
+   },
+   {
+    "w": "mackintosh",
+    "n": 7
+   },
+   {
+    "w": "intolerable",
+    "n": 7
+   },
+   {
+    "w": "implored",
+    "n": 7
+   },
+   {
+    "w": "uproar",
+    "n": 6
+   },
+   {
+    "w": "sideboard",
+    "n": 6
+   },
+   {
+    "w": "leant",
+    "n": 6
+   },
+   {
+    "w": "gramophone",
+    "n": 6
+   },
+   {
+    "w": "gazed",
+    "n": 6
+   },
+   {
+    "w": "exclaimed",
+    "n": 6
+   },
+   {
+    "w": "egotism",
+    "n": 6
+   },
+   {
+    "w": "whereupon",
+    "n": 5
+   },
+   {
+    "w": "vainly",
+    "n": 5
+   },
+   {
+    "w": "undoing",
+    "n": 5
+   },
+   {
+    "w": "shawl",
+    "n": 5
+   },
+   {
+    "w": "railings",
+    "n": 5
+   },
+   {
+    "w": "overcoat",
+    "n": 5
+   },
+   {
+    "w": "mantelpiece",
+    "n": 5
+   },
+   {
+    "w": "maids",
+    "n": 5
+   },
+   {
+    "w": "indomitable",
+    "n": 5
+   },
+   {
+    "w": "enchanting",
+    "n": 5
+   },
+   {
+    "w": "weakly",
+    "n": 4
+   },
+   {
+    "w": "waistcoat",
+    "n": 4
+   },
+   {
+    "w": "triumphs",
+    "n": 4
+   },
+   {
+    "w": "trembling",
+    "n": 4
+   }
+  ]
+ },
+ "chapters": [
+  {
+   "n": 1,
+   "label": "Whole book",
+   "title": null,
+   "words": 64424,
+   "aloud_min": 429,
+   "silent_min": 258
+  }
+ ],
+ "arc": {
+  "points": [
+   1.828,
+   1.754,
+   1.558,
+   1.313,
+   1.01,
+   0.692,
+   0.241,
+   -0.048,
+   -0.238,
+   -0.415,
+   -0.67,
+   -0.753,
+   -0.668,
+   -0.446,
+   -0.422,
+   -0.321,
+   -0.266,
+   -0.168,
+   -0.009,
+   0.249,
+   0.531,
+   0.721,
+   0.898,
+   1.165,
+   1.332,
+   1.447,
+   1.399,
+   1.203,
+   0.952,
+   0.528,
+   0.194,
+   -0.153,
+   -0.435,
+   -0.442,
+   -0.278,
+   0.013,
+   0.439,
+   0.72,
+   1.036,
+   1.127,
+   1.204,
+   1.171,
+   0.866,
+   0.351,
+   -0.168,
+   -0.71,
+   -1.0,
+   -1.226,
+   -1.19,
+   -1.128,
+   -0.939,
+   -0.653,
+   -0.226,
+   0.15,
+   0.488,
+   0.595,
+   0.681,
+   0.562,
+   0.407,
+   0.11,
+   -0.221,
+   -0.629,
+   -1.003,
+   -1.427,
+   -1.657,
+   -1.858,
+   -1.962,
+   -2.042,
+   -2.006,
+   -1.993,
+   -1.999,
+   -2.002,
+   -1.857,
+   -1.676,
+   -1.426,
+   -1.161,
+   -0.845,
+   -0.536,
+   -0.165,
+   0.327,
+   0.787,
+   1.181,
+   1.381,
+   1.413,
+   1.475,
+   1.416,
+   1.234,
+   1.014,
+   0.715,
+   0.46,
+   0.179,
+   -0.017,
+   -0.133,
+   -0.318,
+   -0.373,
+   -0.155,
+   -0.111,
+   -0.047,
+   -0.005,
+   0.076
+  ],
+  "chapter_marks": [
+   0.0
+  ],
+  "method": "VADER sentence sentiment, 100 equal slices, smoothed, z-scored"
+ },
+ "cast": {
+  "nodes": [
+   {
+    "id": "Clarissa",
+    "mentions": 263,
+    "first_chapter": 1,
+    "by_chapter": [
+     263
+    ]
+   },
+   {
+    "id": "Peter",
+    "mentions": 169,
+    "first_chapter": 1,
+    "by_chapter": [
+     169
+    ]
+   },
+   {
+    "id": "Richard",
+    "mentions": 104,
+    "first_chapter": 1,
+    "by_chapter": [
+     104
+    ]
+   },
+   {
+    "id": "Dalloway",
+    "mentions": 103,
+    "first_chapter": 1,
+    "by_chapter": [
+     103
+    ]
+   },
+   {
+    "id": "Sally",
+    "mentions": 95,
+    "first_chapter": 1,
+    "by_chapter": [
+     95
+    ]
+   },
+   {
+    "id": "Hugh",
+    "mentions": 77,
+    "first_chapter": 1,
+    "by_chapter": [
+     77
+    ]
+   },
+   {
+    "id": "Walsh",
+    "mentions": 76,
+    "first_chapter": 1,
+    "by_chapter": [
+     76
+    ]
+   },
+   {
+    "id": "Elizabeth",
+    "mentions": 75,
+    "first_chapter": 1,
+    "by_chapter": [
+     75
+    ]
+   },
+   {
+    "id": "Septimus",
+    "mentions": 72,
+    "first_chapter": 1,
+    "by_chapter": [
+     72
+    ]
+   },
+   {
+    "id": "Kilman",
+    "mentions": 68,
+    "first_chapter": 1,
+    "by_chapter": [
+     68
+    ]
+   },
+   {
+    "id": "Bruton",
+    "mentions": 64,
+    "first_chapter": 1,
+    "by_chapter": [
+     64
+    ]
+   },
+   {
+    "id": "William",
+    "mentions": 58,
+    "first_chapter": 1,
+    "by_chapter": [
+     58
+    ]
+   },
+   {
+    "id": "Rezia",
+    "mentions": 56,
+    "first_chapter": 1,
+    "by_chapter": [
+     56
+    ]
+   },
+   {
+    "id": "London",
+    "mentions": 43,
+    "first_chapter": 1,
+    "by_chapter": [
+     43
+    ]
+   }
+  ],
+  "edges": [
+   {
+    "a": "Peter",
+    "b": "Walsh",
+    "w": 60
+   },
+   {
+    "a": "Clarissa",
+    "b": "Peter",
+    "w": 47
+   },
+   {
+    "a": "Clarissa",
+    "b": "Dalloway",
+    "w": 40
+   },
+   {
+    "a": "Clarissa",
+    "b": "Sally",
+    "w": 30
+   },
+   {
+    "a": "Clarissa",
+    "b": "Richard",
+    "w": 29
+   },
+   {
+    "a": "Peter",
+    "b": "Sally",
+    "w": 28
+   },
+   {
+    "a": "Clarissa",
+    "b": "Walsh",
+    "w": 24
+   },
+   {
+    "a": "Dalloway",
+    "b": "Richard",
+    "w": 24
+   },
+   {
+    "a": "Elizabeth",
+    "b": "Kilman",
+    "w": 22
+   },
+   {
+    "a": "Bruton",
+    "b": "Richard",
+    "w": 21
+   },
+   {
+    "a": "Peter",
+    "b": "Richard",
+    "w": 19
+   },
+   {
+    "a": "Hugh",
+    "b": "Richard",
+    "w": 15
+   },
+   {
+    "a": "Clarissa",
+    "b": "Elizabeth",
+    "w": 15
+   },
+   {
+    "a": "Bruton",
+    "b": "Hugh",
+    "w": 14
+   },
+   {
+    "a": "Richard",
+    "b": "Sally",
+    "w": 13
+   },
+   {
+    "a": "Clarissa",
+    "b": "London",
+    "w": 12
+   },
+   {
+    "a": "Dalloway",
+    "b": "Peter",
+    "w": 12
+   },
+   {
+    "a": "Rezia",
+    "b": "Septimus",
+    "w": 12
+   },
+   {
+    "a": "Bruton",
+    "b": "Clarissa",
+    "w": 12
+   },
+   {
+    "a": "Dalloway",
+    "b": "Elizabeth",
+    "w": 12
+   },
+   {
+    "a": "Clarissa",
+    "b": "Hugh",
+    "w": 11
+   },
+   {
+    "a": "Clarissa",
+    "b": "Kilman",
+    "w": 11
+   },
+   {
+    "a": "Hugh",
+    "b": "Peter",
+    "w": 10
+   },
+   {
+    "a": "Bruton",
+    "b": "Dalloway",
+    "w": 10
+   },
+   {
+    "a": "Bruton",
+    "b": "Peter",
+    "w": 10
+   },
+   {
+    "a": "London",
+    "b": "Peter",
+    "w": 9
+   },
+   {
+    "a": "Elizabeth",
+    "b": "Peter",
+    "w": 9
+   },
+   {
+    "a": "Bruton",
+    "b": "Walsh",
+    "w": 9
+   },
+   {
+    "a": "Richard",
+    "b": "Walsh",
+    "w": 8
+   },
+   {
+    "a": "Dalloway",
+    "b": "Walsh",
+    "w": 8
+   },
+   {
+    "a": "Dalloway",
+    "b": "Hugh",
+    "w": 8
+   },
+   {
+    "a": "Dalloway",
+    "b": "Sally",
+    "w": 8
+   },
+   {
+    "a": "Hugh",
+    "b": "Walsh",
+    "w": 7
+   },
+   {
+    "a": "Elizabeth",
+    "b": "Richard",
+    "w": 7
+   },
+   {
+    "a": "London",
+    "b": "Walsh",
+    "w": 7
+   },
+   {
+    "a": "Rezia",
+    "b": "William",
+    "w": 7
+   },
+   {
+    "a": "Dalloway",
+    "b": "Kilman",
+    "w": 7
+   },
+   {
+    "a": "Elizabeth",
+    "b": "Sally",
+    "w": 6
+   },
+   {
+    "a": "London",
+    "b": "Richard",
+    "w": 5
+   },
+   {
+    "a": "Hugh",
+    "b": "Sally",
+    "w": 5
+   },
+   {
+    "a": "Kilman",
+    "b": "Peter",
+    "w": 5
+   },
+   {
+    "a": "Kilman",
+    "b": "Richard",
+    "w": 4
+   },
+   {
+    "a": "Sally",
+    "b": "Walsh",
+    "w": 4
+   },
+   {
+    "a": "London",
+    "b": "Rezia",
+    "w": 4
+   },
+   {
+    "a": "Clarissa",
+    "b": "William",
+    "w": 4
+   },
+   {
+    "a": "Dalloway",
+    "b": "London",
+    "w": 3
+   },
+   {
+    "a": "London",
+    "b": "Sally",
+    "w": 3
+   },
+   {
+    "a": "Elizabeth",
+    "b": "Walsh",
+    "w": 3
+   },
+   {
+    "a": "Elizabeth",
+    "b": "London",
+    "w": 3
+   },
+   {
+    "a": "Richard",
+    "b": "William",
+    "w": 3
+   },
+   {
+    "a": "Elizabeth",
+    "b": "Hugh",
+    "w": 2
+   },
+   {
+    "a": "Elizabeth",
+    "b": "William",
+    "w": 2
+   },
+   {
+    "a": "Sally",
+    "b": "William",
+    "w": 2
+   },
+   {
+    "a": "Septimus",
+    "b": "William",
+    "w": 2
+   },
+   {
+    "a": "Dalloway",
+    "b": "William",
+    "w": 2
+   },
+   {
+    "a": "London",
+    "b": "William",
+    "w": 2
+   },
+   {
+    "a": "Hugh",
+    "b": "London",
+    "w": 2
+   },
+   {
+    "a": "Bruton",
+    "b": "Elizabeth",
+    "w": 2
+   },
+   {
+    "a": "Bruton",
+    "b": "Kilman",
+    "w": 2
+   },
+   {
+    "a": "Kilman",
+    "b": "London",
+    "w": 2
+   },
+   {
+    "a": "Kilman",
+    "b": "Walsh",
+    "w": 2
+   },
+   {
+    "a": "Kilman",
+    "b": "Sally",
+    "w": 2
+   }
+  ],
+  "method": "Name mentions; two characters are linked when named in the same paragraph (2+ times). Names found automatically: the most-named capitalised words, which can include places."
+ }
+}

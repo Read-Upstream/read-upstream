@@ -1,0 +1,704 @@
+{
+ "slug": "alices-adventures-in-wonderland",
+ "source": {
+  "name": "Project Gutenberg",
+  "id": 11,
+  "title": "Alice's Adventures in Wonderland",
+  "url": "https://www.gutenberg.org/ebooks/11"
+ },
+ "method": "full-text",
+ "auto": true,
+ "role": "page",
+ "label": null,
+ "words": 26665,
+ "sentences": 1317,
+ "hours_silent": 1.8,
+ "hours_aloud": 3.0,
+ "difficulty": {
+  "fk_grade": 7.4,
+  "words_per_sentence": 20.2,
+  "median_sentence": 14,
+  "long_sentence_share": 0.12,
+  "syllables_per_word": 1.28
+ },
+ "sentence_hist": [
+  0.1124,
+  0.2437,
+  0.1701,
+  0.1147,
+  0.0995,
+  0.0569,
+  0.0904,
+  0.0448,
+  0.0676
+ ],
+ "dialogue_share": 0.549,
+ "generated": "2026-12-10",
+ "vocabulary": {
+  "unique_words": 2616,
+  "ttr_1000": 0.368,
+  "rare_share": 0.0248,
+  "distinctive": [
+   {
+    "w": "timidly",
+    "n": 9
+   },
+   {
+    "w": "croquet",
+    "n": 9
+   },
+   {
+    "w": "anxiously",
+    "n": 14
+   },
+   {
+    "w": "hastily",
+    "n": 16
+   },
+   {
+    "w": "hurried",
+    "n": 11
+   },
+   {
+    "w": "whiting",
+    "n": 8
+   },
+   {
+    "w": "twinkle",
+    "n": 8
+   },
+   {
+    "w": "puzzled",
+    "n": 9
+   },
+   {
+    "w": "gardeners",
+    "n": 8
+   },
+   {
+    "w": "angrily",
+    "n": 9
+   },
+   {
+    "w": "serpent",
+    "n": 9
+   },
+   {
+    "w": "eagerly",
+    "n": 8
+   },
+   {
+    "w": "remarked",
+    "n": 10
+   },
+   {
+    "w": "remark",
+    "n": 10
+   },
+   {
+    "w": "queer",
+    "n": 12
+   },
+   {
+    "w": "mushroom",
+    "n": 8
+   },
+   {
+    "w": "replied",
+    "n": 29
+   },
+   {
+    "w": "shouted",
+    "n": 9
+   },
+   {
+    "w": "tone",
+    "n": 40
+   },
+   {
+    "w": "cried",
+    "n": 20
+   },
+   {
+    "w": "interrupted",
+    "n": 9
+   },
+   {
+    "w": "offended",
+    "n": 10
+   },
+   {
+    "w": "gloves",
+    "n": 11
+   },
+   {
+    "w": "shook",
+    "n": 9
+   }
+  ],
+  "words_to_know": [
+   {
+    "w": "anxiously",
+    "n": 14
+   },
+   {
+    "w": "hurried",
+    "n": 11
+   },
+   {
+    "w": "timidly",
+    "n": 9
+   },
+   {
+    "w": "puzzled",
+    "n": 9
+   },
+   {
+    "w": "croquet",
+    "n": 9
+   },
+   {
+    "w": "whiting",
+    "n": 8
+   },
+   {
+    "w": "twinkle",
+    "n": 8
+   },
+   {
+    "w": "gardeners",
+    "n": 8
+   },
+   {
+    "w": "treacle",
+    "n": 7
+   },
+   {
+    "w": "tarts",
+    "n": 7
+   },
+   {
+    "w": "slates",
+    "n": 7
+   },
+   {
+    "w": "lobsters",
+    "n": 7
+   },
+   {
+    "w": "hedgehog",
+    "n": 7
+   },
+   {
+    "w": "trembling",
+    "n": 6
+   },
+   {
+    "w": "sneezing",
+    "n": 6
+   },
+   {
+    "w": "exclaimed",
+    "n": 6
+   },
+   {
+    "w": "dreadfully",
+    "n": 6
+   },
+   {
+    "w": "sighed",
+    "n": 5
+   },
+   {
+    "w": "shrill",
+    "n": 5
+   },
+   {
+    "w": "shriek",
+    "n": 5
+   },
+   {
+    "w": "impatiently",
+    "n": 5
+   },
+   {
+    "w": "hookah",
+    "n": 5
+   },
+   {
+    "w": "flamingo",
+    "n": 5
+   },
+   {
+    "w": "executioner",
+    "n": 5
+   },
+   {
+    "w": "ventured",
+    "n": 4
+   },
+   {
+    "w": "twinkling",
+    "n": 4
+   },
+   {
+    "w": "thoughtfully",
+    "n": 4
+   },
+   {
+    "w": "thimble",
+    "n": 4
+   },
+   {
+    "w": "solemnly",
+    "n": 4
+   },
+   {
+    "w": "puzzling",
+    "n": 4
+   }
+  ]
+ },
+ "chapters": [
+  {
+   "n": 1,
+   "label": "CHAPTER I.",
+   "title": "Down the Rabbit-Hole",
+   "words": 2166,
+   "aloud_min": 14,
+   "silent_min": 9
+  },
+  {
+   "n": 2,
+   "label": "CHAPTER II.",
+   "title": "The Pool of Tears",
+   "words": 2123,
+   "aloud_min": 14,
+   "silent_min": 8
+  },
+  {
+   "n": 3,
+   "label": "CHAPTER III.",
+   "title": "A Caucus-Race and a Long Tale",
+   "words": 1711,
+   "aloud_min": 11,
+   "silent_min": 7
+  },
+  {
+   "n": 4,
+   "label": "CHAPTER IV.",
+   "title": "The Rabbit Sends in a Little Bill",
+   "words": 2668,
+   "aloud_min": 18,
+   "silent_min": 11
+  },
+  {
+   "n": 5,
+   "label": "CHAPTER V.",
+   "title": "Advice from a Caterpillar",
+   "words": 2176,
+   "aloud_min": 15,
+   "silent_min": 9
+  },
+  {
+   "n": 6,
+   "label": "CHAPTER VI.",
+   "title": "Pig and Pepper",
+   "words": 2613,
+   "aloud_min": 17,
+   "silent_min": 10
+  },
+  {
+   "n": 7,
+   "label": "CHAPTER VII.",
+   "title": "A Mad Tea-Party",
+   "words": 2315,
+   "aloud_min": 15,
+   "silent_min": 9
+  },
+  {
+   "n": 8,
+   "label": "CHAPTER VIII.",
+   "title": "The Queen’s Croquet-Ground",
+   "words": 2500,
+   "aloud_min": 17,
+   "silent_min": 10
+  },
+  {
+   "n": 9,
+   "label": "CHAPTER IX.",
+   "title": "The Mock Turtle’s Story",
+   "words": 2298,
+   "aloud_min": 15,
+   "silent_min": 9
+  },
+  {
+   "n": 10,
+   "label": "CHAPTER X.",
+   "title": "The Lobster Quadrille",
+   "words": 2055,
+   "aloud_min": 14,
+   "silent_min": 8
+  },
+  {
+   "n": 11,
+   "label": "CHAPTER XI.",
+   "title": "Who Stole the Tarts?",
+   "words": 1903,
+   "aloud_min": 13,
+   "silent_min": 8
+  },
+  {
+   "n": 12,
+   "label": "CHAPTER XII.",
+   "title": "Alice’s Evidence",
+   "words": 2137,
+   "aloud_min": 14,
+   "silent_min": 9
+  }
+ ],
+ "first_line": "Alice was beginning to get very tired of sitting by her sister on the bank, and of having nothing to do: once or twice she had peeped into the book her sister was reading, but it had no pictures or conversations in it, “and what is the use of a book,” thought Alice “without pictures or conversations?”",
+ "arc": {
+  "points": [
+   2.049,
+   2.019,
+   2.005,
+   1.994,
+   1.815,
+   1.785,
+   1.46,
+   1.046,
+   0.768,
+   0.407,
+   0.197,
+   -0.033,
+   -0.351,
+   -0.375,
+   -0.396,
+   -0.211,
+   0.024,
+   0.165,
+   0.298,
+   0.29,
+   0.288,
+   0.45,
+   0.528,
+   0.677,
+   0.749,
+   0.752,
+   0.829,
+   1.008,
+   1.172,
+   1.319,
+   1.323,
+   1.269,
+   0.971,
+   0.672,
+   0.441,
+   0.222,
+   -0.043,
+   -0.252,
+   -0.454,
+   -0.505,
+   -0.575,
+   -0.476,
+   -0.366,
+   -0.214,
+   -0.149,
+   -0.092,
+   -0.025,
+   0.075,
+   0.086,
+   0.098,
+   0.049,
+   0.037,
+   0.026,
+   0.014,
+   0.04,
+   0.015,
+   0.044,
+   0.055,
+   0.211,
+   0.319,
+   0.403,
+   0.348,
+   0.37,
+   0.374,
+   0.388,
+   0.244,
+   0.034,
+   -0.383,
+   -0.689,
+   -1.118,
+   -1.487,
+   -1.863,
+   -2.246,
+   -2.531,
+   -2.715,
+   -2.74,
+   -2.589,
+   -2.279,
+   -1.794,
+   -1.218,
+   -0.729,
+   -0.33,
+   -0.001,
+   0.339,
+   0.496,
+   0.524,
+   0.202,
+   -0.11,
+   -0.507,
+   -0.859,
+   -0.917,
+   -0.997,
+   -1.108,
+   -0.934,
+   -0.667,
+   -0.183,
+   0.003,
+   0.271,
+   0.648,
+   0.805
+  ],
+  "chapter_marks": [
+   0.0,
+   8.12,
+   16.08,
+   22.5,
+   32.51,
+   40.67,
+   50.47,
+   59.15,
+   68.52,
+   77.14,
+   84.85,
+   91.99
+  ],
+  "method": "VADER sentence sentiment, 100 equal slices, smoothed, z-scored"
+ },
+ "cast": {
+  "nodes": [
+   {
+    "id": "Alice",
+    "mentions": 396,
+    "first_chapter": 1,
+    "by_chapter": [
+     28,
+     25,
+     23,
+     31,
+     35,
+     43,
+     51,
+     39,
+     52,
+     30,
+     16,
+     23
+    ]
+   },
+   {
+    "id": "Turtle",
+    "mentions": 58,
+    "first_chapter": 9,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     28,
+     28,
+     0,
+     2
+    ]
+   },
+   {
+    "id": "Mock",
+    "mentions": 56,
+    "first_chapter": 9,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     26,
+     28,
+     0,
+     2
+    ]
+   },
+   {
+    "id": "Hatter",
+    "mentions": 55,
+    "first_chapter": 6,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     2,
+     33,
+     0,
+     0,
+     0,
+     20,
+     0
+    ]
+   },
+   {
+    "id": "Gryphon",
+    "mentions": 55,
+    "first_chapter": 9,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     20,
+     31,
+     2,
+     2
+    ]
+   },
+   {
+    "id": "Duchess",
+    "mentions": 42,
+    "first_chapter": 2,
+    "by_chapter": [
+     0,
+     2,
+     0,
+     2,
+     0,
+     14,
+     0,
+     3,
+     19,
+     0,
+     1,
+     1
+    ]
+   },
+   {
+    "id": "Dormouse",
+    "mentions": 40,
+    "first_chapter": 7,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     27,
+     0,
+     0,
+     0,
+     13,
+     0
+    ]
+   },
+   {
+    "id": "Hare",
+    "mentions": 31,
+    "first_chapter": 6,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     4,
+     21,
+     0,
+     0,
+     0,
+     5,
+     1
+    ]
+   }
+  ],
+  "edges": [
+   {
+    "a": "Mock",
+    "b": "Turtle",
+    "w": 54
+   },
+   {
+    "a": "Gryphon",
+    "b": "Mock",
+    "w": 16
+   },
+   {
+    "a": "Gryphon",
+    "b": "Turtle",
+    "w": 16
+   },
+   {
+    "a": "Alice",
+    "b": "Duchess",
+    "w": 14
+   },
+   {
+    "a": "Alice",
+    "b": "Mock",
+    "w": 14
+   },
+   {
+    "a": "Alice",
+    "b": "Turtle",
+    "w": 14
+   },
+   {
+    "a": "Alice",
+    "b": "Gryphon",
+    "w": 13
+   },
+   {
+    "a": "Hare",
+    "b": "Hatter",
+    "w": 9
+   },
+   {
+    "a": "Alice",
+    "b": "Hatter",
+    "w": 8
+   },
+   {
+    "a": "Alice",
+    "b": "Dormouse",
+    "w": 8
+   },
+   {
+    "a": "Dormouse",
+    "b": "Hatter",
+    "w": 8
+   },
+   {
+    "a": "Alice",
+    "b": "Hare",
+    "w": 5
+   },
+   {
+    "a": "Dormouse",
+    "b": "Hare",
+    "w": 4
+   }
+  ],
+  "method": "Name mentions; two characters are linked when named in the same paragraph (2+ times). Names found automatically: the most-named capitalised words, which can include places."
+ }
+}

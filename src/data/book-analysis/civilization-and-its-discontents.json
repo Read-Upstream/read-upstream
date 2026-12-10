@@ -1,0 +1,465 @@
+{
+ "slug": "civilization-and-its-discontents",
+ "source": {
+  "name": "Project Gutenberg",
+  "id": 78221,
+  "title": "Civilization and its discontents",
+  "url": "https://www.gutenberg.org/ebooks/78221"
+ },
+ "method": "full-text",
+ "auto": true,
+ "role": "page",
+ "label": null,
+ "words": 31339,
+ "sentences": 979,
+ "hours_silent": 2.1,
+ "hours_aloud": 3.5,
+ "difficulty": {
+  "fk_grade": 15.4,
+  "words_per_sentence": 32.0,
+  "median_sentence": 29,
+  "long_sentence_share": 0.266,
+  "syllables_per_word": 1.57
+ },
+ "sentence_hist": [
+  0.0174,
+  0.0572,
+  0.0858,
+  0.1205,
+  0.1399,
+  0.1124,
+  0.2135,
+  0.1236,
+  0.1297
+ ],
+ "dialogue_share": 0.0,
+ "generated": "2026-12-10",
+ "vocabulary": {
+  "unique_words": 4329,
+  "ttr_1000": 0.432,
+  "rare_share": 0.0289,
+  "distinctive": [
+   {
+    "w": "erotism",
+    "n": 8
+   },
+   {
+    "w": "gratifications",
+    "n": 9
+   },
+   {
+    "w": "libidinal",
+    "n": 8
+   },
+   {
+    "w": "instinctual",
+    "n": 31
+   },
+   {
+    "w": "aggressions",
+    "n": 10
+   },
+   {
+    "w": "neuroses",
+    "n": 9
+   },
+   {
+    "w": "renunciation",
+    "n": 16
+   },
+   {
+    "w": "aggressiveness",
+    "n": 24
+   },
+   {
+    "w": "neurosis",
+    "n": 10
+   },
+   {
+    "w": "libido",
+    "n": 24
+   },
+   {
+    "w": "gratification",
+    "n": 19
+   },
+   {
+    "w": "instincts",
+    "n": 38
+   },
+   {
+    "w": "inhibited",
+    "n": 10
+   },
+   {
+    "w": "manifestations",
+    "n": 10
+   },
+   {
+    "w": "civilization",
+    "n": 60
+   },
+   {
+    "w": "cleanliness",
+    "n": 10
+   },
+   {
+    "w": "conscience",
+    "n": 49
+   },
+   {
+    "w": "instinct",
+    "n": 37
+   },
+   {
+    "w": "guilt",
+    "n": 66
+   },
+   {
+    "w": "sensations",
+    "n": 9
+   },
+   {
+    "w": "remorse",
+    "n": 14
+   },
+   {
+    "w": "civilized",
+    "n": 15
+   },
+   {
+    "w": "analytic",
+    "n": 9
+   },
+   {
+    "w": "dread",
+    "n": 19
+   }
+  ],
+  "words_to_know": [
+   {
+    "w": "instinctual",
+    "n": 31
+   },
+   {
+    "w": "libido",
+    "n": 24
+   },
+   {
+    "w": "aggressiveness",
+    "n": 24
+   },
+   {
+    "w": "gratification",
+    "n": 19
+   },
+   {
+    "w": "renunciation",
+    "n": 16
+   },
+   {
+    "w": "neurosis",
+    "n": 10
+   },
+   {
+    "w": "manifestations",
+    "n": 10
+   },
+   {
+    "w": "inhibited",
+    "n": 10
+   },
+   {
+    "w": "cleanliness",
+    "n": 10
+   },
+   {
+    "w": "aggressions",
+    "n": 10
+   },
+   {
+    "w": "sensations",
+    "n": 9
+   },
+   {
+    "w": "neuroses",
+    "n": 9
+   },
+   {
+    "w": "olfactory",
+    "n": 7
+   },
+   {
+    "w": "narcissistic",
+    "n": 7
+   },
+   {
+    "w": "impulses",
+    "n": 7
+   },
+   {
+    "w": "unhappiness",
+    "n": 6
+   },
+   {
+    "w": "sublimation",
+    "n": 6
+   },
+   {
+    "w": "fulfilment",
+    "n": 6
+   },
+   {
+    "w": "inwards",
+    "n": 5
+   },
+   {
+    "w": "intoxicating",
+    "n": 5
+   },
+   {
+    "w": "enmity",
+    "n": 5
+   },
+   {
+    "w": "derivation",
+    "n": 5
+   },
+   {
+    "w": "antagonism",
+    "n": 5
+   },
+   {
+    "w": "sadism",
+    "n": 4
+   },
+   {
+    "w": "rigour",
+    "n": 4
+   },
+   {
+    "w": "reproach",
+    "n": 4
+   },
+   {
+    "w": "privation",
+    "n": 4
+   },
+   {
+    "w": "pleasurable",
+    "n": 4
+   },
+   {
+    "w": "obtains",
+    "n": 4
+   },
+   {
+    "w": "narcissism",
+    "n": 4
+   }
+  ]
+ },
+ "chapters": [
+  {
+   "n": 1,
+   "label": "I",
+   "title": null,
+   "words": 3479,
+   "aloud_min": 23,
+   "silent_min": 14
+  },
+  {
+   "n": 2,
+   "label": "II",
+   "title": null,
+   "words": 4557,
+   "aloud_min": 30,
+   "silent_min": 18
+  },
+  {
+   "n": 3,
+   "label": "III",
+   "title": null,
+   "words": 4893,
+   "aloud_min": 33,
+   "silent_min": 20
+  },
+  {
+   "n": 4,
+   "label": "IV",
+   "title": null,
+   "words": 3603,
+   "aloud_min": 24,
+   "silent_min": 14
+  },
+  {
+   "n": 5,
+   "label": "V",
+   "title": null,
+   "words": 3478,
+   "aloud_min": 23,
+   "silent_min": 14
+  },
+  {
+   "n": 6,
+   "label": "VI",
+   "title": null,
+   "words": 2148,
+   "aloud_min": 14,
+   "silent_min": 9
+  },
+  {
+   "n": 7,
+   "label": "VII",
+   "title": null,
+   "words": 4285,
+   "aloud_min": 29,
+   "silent_min": 17
+  },
+  {
+   "n": 8,
+   "label": "VIII",
+   "title": null,
+   "words": 4896,
+   "aloud_min": 33,
+   "silent_min": 20
+  }
+ ],
+ "first_line": "The impression forces itself upon one that men measure by false standards, that everyone seeks power, success, riches for himself and admires others who attain them, while undervaluing the truly precious things in life.",
+ "arc": {
+  "points": [
+   0.343,
+   0.309,
+   0.285,
+   0.266,
+   0.279,
+   0.276,
+   0.264,
+   0.25,
+   0.187,
+   0.161,
+   0.164,
+   0.156,
+   0.176,
+   0.195,
+   0.24,
+   0.334,
+   0.46,
+   0.603,
+   0.705,
+   0.798,
+   0.927,
+   1.013,
+   1.021,
+   1.007,
+   0.948,
+   0.84,
+   0.747,
+   0.717,
+   0.719,
+   0.687,
+   0.693,
+   0.764,
+   0.86,
+   0.96,
+   1.129,
+   1.297,
+   1.422,
+   1.499,
+   1.58,
+   1.616,
+   1.635,
+   1.619,
+   1.599,
+   1.472,
+   1.296,
+   1.109,
+   0.949,
+   0.793,
+   0.667,
+   0.505,
+   0.328,
+   0.145,
+   0.073,
+   0.104,
+   0.08,
+   0.034,
+   -0.011,
+   -0.088,
+   -0.15,
+   -0.186,
+   -0.19,
+   -0.271,
+   -0.472,
+   -0.585,
+   -0.711,
+   -0.892,
+   -1.052,
+   -1.163,
+   -1.254,
+   -1.383,
+   -1.468,
+   -1.498,
+   -1.563,
+   -1.588,
+   -1.559,
+   -1.519,
+   -1.491,
+   -1.481,
+   -1.478,
+   -1.538,
+   -1.633,
+   -1.699,
+   -1.77,
+   -1.778,
+   -1.758,
+   -1.75,
+   -1.706,
+   -1.602,
+   -1.38,
+   -1.091,
+   -0.789,
+   -0.474,
+   -0.244,
+   -0.069,
+   0.106,
+   0.252,
+   0.363,
+   0.419,
+   0.448,
+   0.437
+  ],
+  "chapter_marks": [
+   0.0,
+   11.1,
+   25.64,
+   41.26,
+   52.75,
+   63.85,
+   70.7,
+   84.38
+  ],
+  "method": "VADER sentence sentiment, 100 equal slices, smoothed, z-scored"
+ },
+ "cast": {
+  "nodes": [
+   {
+    "id": "Eros",
+    "mentions": 20,
+    "first_chapter": 4,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     1,
+     1,
+     13,
+     1,
+     4
+    ]
+   }
+  ],
+  "edges": [],
+  "method": "Name mentions; two characters are linked when named in the same paragraph (2+ times). Names found automatically: the most-named capitalised words, which can include places."
+ }
+}

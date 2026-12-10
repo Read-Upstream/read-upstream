@@ -1,0 +1,938 @@
+{
+ "slug": "on-war",
+ "source": {
+  "name": "Project Gutenberg",
+  "id": 1946,
+  "title": "On War",
+  "url": "https://www.gutenberg.org/ebooks/1946"
+ },
+ "method": "full-text",
+ "auto": true,
+ "role": "page",
+ "label": null,
+ "words": 292859,
+ "sentences": 7530,
+ "hours_silent": 19.5,
+ "hours_aloud": 32.5,
+ "difficulty": {
+  "fk_grade": 17.4,
+  "words_per_sentence": 38.9,
+  "median_sentence": 34.0,
+  "long_sentence_share": 0.405,
+  "syllables_per_word": 1.51
+ },
+ "sentence_hist": [
+  0.0347,
+  0.0469,
+  0.0631,
+  0.0851,
+  0.1033,
+  0.0956,
+  0.1823,
+  0.1319,
+  0.2571
+ ],
+ "dialogue_share": 0.003,
+ "generated": "2026-12-10",
+ "vocabulary": {
+  "unique_words": 9548,
+  "ttr_1000": 0.39,
+  "rare_share": 0.0199,
+  "distinctive": [
+   {
+    "w": "cantonments",
+    "n": 71
+   },
+   {
+    "w": "fractioning",
+    "n": 9
+   },
+   {
+    "w": "circumvallation",
+    "n": 13
+   },
+   {
+    "w": "counterpoise",
+    "n": 16
+   },
+   {
+    "w": "condottieri",
+    "n": 8
+   },
+   {
+    "w": "disproportion",
+    "n": 20
+   },
+   {
+    "w": "combats",
+    "n": 95
+   },
+   {
+    "w": "entrenchments",
+    "n": 18
+   },
+   {
+    "w": "fortresses",
+    "n": 138
+   },
+   {
+    "w": "assailant",
+    "n": 239
+   },
+   {
+    "w": "signification",
+    "n": 22
+   },
+   {
+    "w": "distinctness",
+    "n": 9
+   },
+   {
+    "w": "disadvantageous",
+    "n": 31
+   },
+   {
+    "w": "effectual",
+    "n": 26
+   },
+   {
+    "w": "sagacity",
+    "n": 11
+   },
+   {
+    "w": "privations",
+    "n": 11
+   },
+   {
+    "w": "effectually",
+    "n": 10
+   },
+   {
+    "w": "gradations",
+    "n": 16
+   },
+   {
+    "w": "clearness",
+    "n": 14
+   },
+   {
+    "w": "subsisting",
+    "n": 14
+   },
+   {
+    "w": "defiles",
+    "n": 8
+   },
+   {
+    "w": "strategical",
+    "n": 10
+   },
+   {
+    "w": "impracticable",
+    "n": 12
+   },
+   {
+    "w": "diminution",
+    "n": 19
+   }
+  ],
+  "words_to_know": [
+   {
+    "w": "assailant",
+    "n": 239
+   },
+   {
+    "w": "fortresses",
+    "n": 138
+   },
+   {
+    "w": "combats",
+    "n": 95
+   },
+   {
+    "w": "subsistence",
+    "n": 85
+   },
+   {
+    "w": "adversary",
+    "n": 75
+   },
+   {
+    "w": "conqueror",
+    "n": 48
+   },
+   {
+    "w": "boldness",
+    "n": 47
+   },
+   {
+    "w": "aggressor",
+    "n": 43
+   },
+   {
+    "w": "geometrical",
+    "n": 41
+   },
+   {
+    "w": "hereafter",
+    "n": 39
+   },
+   {
+    "w": "outposts",
+    "n": 38
+   },
+   {
+    "w": "flanks",
+    "n": 36
+   },
+   {
+    "w": "preponderance",
+    "n": 34
+   },
+   {
+    "w": "conceptions",
+    "n": 32
+   },
+   {
+    "w": "disadvantageous",
+    "n": 31
+   },
+   {
+    "w": "requisite",
+    "n": 30
+   },
+   {
+    "w": "reciprocal",
+    "n": 29
+   },
+   {
+    "w": "conceivable",
+    "n": 29
+   },
+   {
+    "w": "hitherto",
+    "n": 28
+   },
+   {
+    "w": "detachments",
+    "n": 28
+   },
+   {
+    "w": "affords",
+    "n": 28
+   },
+   {
+    "w": "combatant",
+    "n": 27
+   },
+   {
+    "w": "trifling",
+    "n": 26
+   },
+   {
+    "w": "effectual",
+    "n": 26
+   },
+   {
+    "w": "exertion",
+    "n": 24
+   },
+   {
+    "w": "cordon",
+    "n": 24
+   },
+   {
+    "w": "unfavourable",
+    "n": 23
+   },
+   {
+    "w": "supposing",
+    "n": 23
+   },
+   {
+    "w": "garrisons",
+    "n": 23
+   },
+   {
+    "w": "compel",
+    "n": 23
+   }
+  ]
+ },
+ "chapters": [
+  {
+   "n": 1,
+   "label": "BOOK VIII.",
+   "title": "PLAN OF WAR",
+   "words": 8325,
+   "aloud_min": 56,
+   "silent_min": 33
+  },
+  {
+   "n": 2,
+   "label": "BOOK I.",
+   "title": "ON THE NATURE OF WAR",
+   "words": 26221,
+   "aloud_min": 175,
+   "silent_min": 105
+  },
+  {
+   "n": 3,
+   "label": "BOOK II.",
+   "title": "ON THE THEORY OF WAR",
+   "words": 25059,
+   "aloud_min": 167,
+   "silent_min": 100
+  },
+  {
+   "n": 4,
+   "label": "BOOK III.",
+   "title": "OF STRATEGY IN GENERAL",
+   "words": 22078,
+   "aloud_min": 147,
+   "silent_min": 88
+  },
+  {
+   "n": 5,
+   "label": "BOOK IV",
+   "title": "THE COMBAT",
+   "words": 25654,
+   "aloud_min": 171,
+   "silent_min": 103
+  },
+  {
+   "n": 6,
+   "label": "BOOK V",
+   "title": "MILITARY FORCES",
+   "words": 39919,
+   "aloud_min": 266,
+   "silent_min": 160
+  },
+  {
+   "n": 7,
+   "label": "BOOK VI",
+   "title": "DEFENCE",
+   "words": 145603,
+   "aloud_min": 971,
+   "silent_min": 582
+  }
+ ],
+ "first_line": "Plan OF WAR CHAPTER I.",
+ "arc": {
+  "points": [
+   -0.907,
+   -0.758,
+   -0.667,
+   -0.634,
+   -0.608,
+   -0.597,
+   -0.495,
+   -0.311,
+   -0.123,
+   -0.008,
+   -0.01,
+   -0.04,
+   0.023,
+   0.135,
+   0.345,
+   0.537,
+   0.697,
+   0.877,
+   1.044,
+   1.196,
+   1.366,
+   1.412,
+   1.361,
+   1.061,
+   0.697,
+   0.294,
+   -0.131,
+   -0.563,
+   -0.904,
+   -1.18,
+   -1.337,
+   -1.381,
+   -1.193,
+   -0.96,
+   -0.688,
+   -0.415,
+   -0.097,
+   0.215,
+   0.469,
+   0.646,
+   0.778,
+   0.844,
+   0.87,
+   0.873,
+   0.878,
+   0.905,
+   0.883,
+   0.847,
+   0.813,
+   0.749,
+   0.668,
+   0.659,
+   0.69,
+   0.715,
+   0.659,
+   0.656,
+   0.726,
+   0.855,
+   1.014,
+   1.195,
+   1.316,
+   1.36,
+   1.411,
+   1.533,
+   1.6,
+   1.559,
+   1.449,
+   1.26,
+   1.007,
+   0.768,
+   0.611,
+   0.454,
+   0.232,
+   -0.002,
+   -0.156,
+   -0.278,
+   -0.313,
+   -0.325,
+   -0.323,
+   -0.396,
+   -0.543,
+   -0.654,
+   -0.696,
+   -0.722,
+   -0.76,
+   -0.912,
+   -1.093,
+   -1.287,
+   -1.436,
+   -1.521,
+   -1.592,
+   -1.678,
+   -1.822,
+   -1.965,
+   -1.95,
+   -1.83,
+   -1.797,
+   -1.767,
+   -1.718,
+   -1.671
+  ],
+  "chapter_marks": [
+   0.0,
+   2.84,
+   11.8,
+   20.35,
+   27.89,
+   36.65,
+   50.28
+  ],
+  "method": "VADER sentence sentiment, 100 equal slices, smoothed, z-scored"
+ },
+ "cast": {
+  "nodes": [
+   {
+    "id": "Buonaparte",
+    "mentions": 168,
+    "first_chapter": 2,
+    "by_chapter": [
+     0,
+     1,
+     32,
+     17,
+     15,
+     19,
+     84
+    ]
+   },
+   {
+    "id": "Frederick",
+    "mentions": 116,
+    "first_chapter": 2,
+    "by_chapter": [
+     0,
+     1,
+     6,
+     18,
+     10,
+     17,
+     64
+    ]
+   },
+   {
+    "id": "Rhine",
+    "mentions": 57,
+    "first_chapter": 1,
+    "by_chapter": [
+     3,
+     0,
+     10,
+     0,
+     2,
+     2,
+     40
+    ]
+   },
+   {
+    "id": "Austrians",
+    "mentions": 57,
+    "first_chapter": 3,
+    "by_chapter": [
+     0,
+     0,
+     9,
+     4,
+     2,
+     2,
+     40
+    ]
+   },
+   {
+    "id": "France",
+    "mentions": 56,
+    "first_chapter": 1,
+    "by_chapter": [
+     4,
+     1,
+     0,
+     1,
+     1,
+     1,
+     48
+    ]
+   },
+   {
+    "id": "Moscow",
+    "mentions": 55,
+    "first_chapter": 3,
+    "by_chapter": [
+     0,
+     0,
+     5,
+     3,
+     4,
+     8,
+     35
+    ]
+   },
+   {
+    "id": "Russians",
+    "mentions": 49,
+    "first_chapter": 4,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     2,
+     3,
+     1,
+     43
+    ]
+   },
+   {
+    "id": "Prussian",
+    "mentions": 45,
+    "first_chapter": 1,
+    "by_chapter": [
+     7,
+     0,
+     1,
+     2,
+     0,
+     7,
+     28
+    ]
+   },
+   {
+    "id": "Europe",
+    "mentions": 43,
+    "first_chapter": 1,
+    "by_chapter": [
+     6,
+     2,
+     1,
+     3,
+     0,
+     1,
+     30
+    ]
+   },
+   {
+    "id": "Russian",
+    "mentions": 41,
+    "first_chapter": 1,
+    "by_chapter": [
+     4,
+     0,
+     0,
+     2,
+     5,
+     7,
+     23
+    ]
+   },
+   {
+    "id": "Russia",
+    "mentions": 40,
+    "first_chapter": 1,
+    "by_chapter": [
+     3,
+     0,
+     0,
+     4,
+     0,
+     6,
+     27
+    ]
+   },
+   {
+    "id": "Daun",
+    "mentions": 36,
+    "first_chapter": 3,
+    "by_chapter": [
+     0,
+     0,
+     1,
+     4,
+     2,
+     1,
+     28
+    ]
+   },
+   {
+    "id": "Prussia",
+    "mentions": 35,
+    "first_chapter": 1,
+    "by_chapter": [
+     3,
+     0,
+     0,
+     3,
+     1,
+     1,
+     27
+    ]
+   },
+   {
+    "id": "Silesia",
+    "mentions": 34,
+    "first_chapter": 4,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     6,
+     1,
+     5,
+     22
+    ]
+   }
+  ],
+  "edges": [
+   {
+    "a": "Austrians",
+    "b": "Frederick",
+    "w": 23
+   },
+   {
+    "a": "Buonaparte",
+    "b": "Frederick",
+    "w": 20
+   },
+   {
+    "a": "Frederick",
+    "b": "Silesia",
+    "w": 18
+   },
+   {
+    "a": "Buonaparte",
+    "b": "Moscow",
+    "w": 17
+   },
+   {
+    "a": "Moscow",
+    "b": "Russians",
+    "w": 14
+   },
+   {
+    "a": "Daun",
+    "b": "Frederick",
+    "w": 13
+   },
+   {
+    "a": "Moscow",
+    "b": "Russian",
+    "w": 13
+   },
+   {
+    "a": "Buonaparte",
+    "b": "Russians",
+    "w": 12
+   },
+   {
+    "a": "Buonaparte",
+    "b": "Russian",
+    "w": 11
+   },
+   {
+    "a": "France",
+    "b": "Prussia",
+    "w": 10
+   },
+   {
+    "a": "Buonaparte",
+    "b": "Rhine",
+    "w": 10
+   },
+   {
+    "a": "Russian",
+    "b": "Russians",
+    "w": 9
+   },
+   {
+    "a": "Austrians",
+    "b": "Silesia",
+    "w": 9
+   },
+   {
+    "a": "Europe",
+    "b": "France",
+    "w": 9
+   },
+   {
+    "a": "France",
+    "b": "Rhine",
+    "w": 8
+   },
+   {
+    "a": "France",
+    "b": "Russia",
+    "w": 8
+   },
+   {
+    "a": "Frederick",
+    "b": "Russians",
+    "w": 8
+   },
+   {
+    "a": "Buonaparte",
+    "b": "Russia",
+    "w": 8
+   },
+   {
+    "a": "Buonaparte",
+    "b": "Prussian",
+    "w": 8
+   },
+   {
+    "a": "Russia",
+    "b": "Russian",
+    "w": 8
+   },
+   {
+    "a": "Russia",
+    "b": "Russians",
+    "w": 8
+   },
+   {
+    "a": "Austrians",
+    "b": "Buonaparte",
+    "w": 7
+   },
+   {
+    "a": "Austrians",
+    "b": "Rhine",
+    "w": 7
+   },
+   {
+    "a": "Prussian",
+    "b": "Rhine",
+    "w": 6
+   },
+   {
+    "a": "Buonaparte",
+    "b": "Daun",
+    "w": 6
+   },
+   {
+    "a": "Prussia",
+    "b": "Russia",
+    "w": 6
+   },
+   {
+    "a": "Prussia",
+    "b": "Rhine",
+    "w": 5
+   },
+   {
+    "a": "Daun",
+    "b": "Silesia",
+    "w": 5
+   },
+   {
+    "a": "Austrians",
+    "b": "Russians",
+    "w": 5
+   },
+   {
+    "a": "Buonaparte",
+    "b": "Silesia",
+    "w": 5
+   },
+   {
+    "a": "Moscow",
+    "b": "Russia",
+    "w": 5
+   },
+   {
+    "a": "Europe",
+    "b": "Russia",
+    "w": 5
+   },
+   {
+    "a": "Prussian",
+    "b": "Russian",
+    "w": 4
+   },
+   {
+    "a": "Frederick",
+    "b": "Prussian",
+    "w": 4
+   },
+   {
+    "a": "Buonaparte",
+    "b": "France",
+    "w": 4
+   },
+   {
+    "a": "Frederick",
+    "b": "Russian",
+    "w": 4
+   },
+   {
+    "a": "Frederick",
+    "b": "Russia",
+    "w": 4
+   },
+   {
+    "a": "Frederick",
+    "b": "Moscow",
+    "w": 4
+   },
+   {
+    "a": "Daun",
+    "b": "Prussian",
+    "w": 4
+   },
+   {
+    "a": "Russians",
+    "b": "Silesia",
+    "w": 4
+   },
+   {
+    "a": "Prussia",
+    "b": "Prussian",
+    "w": 3
+   },
+   {
+    "a": "France",
+    "b": "Russian",
+    "w": 3
+   },
+   {
+    "a": "Austrians",
+    "b": "Moscow",
+    "w": 3
+   },
+   {
+    "a": "Buonaparte",
+    "b": "Prussia",
+    "w": 3
+   },
+   {
+    "a": "Frederick",
+    "b": "Prussia",
+    "w": 3
+   },
+   {
+    "a": "Europe",
+    "b": "Russians",
+    "w": 3
+   },
+   {
+    "a": "France",
+    "b": "Russians",
+    "w": 3
+   },
+   {
+    "a": "Europe",
+    "b": "Russian",
+    "w": 3
+   },
+   {
+    "a": "Austrians",
+    "b": "Prussia",
+    "w": 3
+   },
+   {
+    "a": "Buonaparte",
+    "b": "Europe",
+    "w": 3
+   },
+   {
+    "a": "France",
+    "b": "Prussian",
+    "w": 2
+   },
+   {
+    "a": "Prussia",
+    "b": "Russian",
+    "w": 2
+   },
+   {
+    "a": "France",
+    "b": "Frederick",
+    "w": 2
+   },
+   {
+    "a": "Rhine",
+    "b": "Silesia",
+    "w": 2
+   },
+   {
+    "a": "Frederick",
+    "b": "Rhine",
+    "w": 2
+   },
+   {
+    "a": "Europe",
+    "b": "Prussia",
+    "w": 2
+   },
+   {
+    "a": "Europe",
+    "b": "Frederick",
+    "w": 2
+   },
+   {
+    "a": "Austrians",
+    "b": "Prussian",
+    "w": 2
+   },
+   {
+    "a": "Prussian",
+    "b": "Silesia",
+    "w": 2
+   },
+   {
+    "a": "Austrians",
+    "b": "France",
+    "w": 2
+   }
+  ],
+  "method": "Name mentions; two characters are linked when named in the same paragraph (2+ times). Names found automatically: the most-named capitalised words, which can include places."
+ }
+}

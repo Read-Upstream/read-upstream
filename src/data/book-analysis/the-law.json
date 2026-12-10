@@ -1,0 +1,381 @@
+{
+ "slug": "the-law",
+ "source": {
+  "name": "Project Gutenberg",
+  "id": 44800,
+  "title": "The Law",
+  "url": "https://www.gutenberg.org/ebooks/44800"
+ },
+ "method": "full-text",
+ "auto": true,
+ "role": "page",
+ "label": null,
+ "words": 18340,
+ "sentences": 760,
+ "hours_silent": 1.2,
+ "hours_aloud": 2.0,
+ "difficulty": {
+  "fk_grade": 12.4,
+  "words_per_sentence": 24.1,
+  "median_sentence": 19.0,
+  "long_sentence_share": 0.158,
+  "syllables_per_word": 1.57
+ },
+ "sentence_hist": [
+  0.0816,
+  0.1461,
+  0.175,
+  0.1395,
+  0.1092,
+  0.0829,
+  0.1211,
+  0.0592,
+  0.0855
+ ],
+ "dialogue_share": 0.022,
+ "generated": "2026-12-10",
+ "vocabulary": {
+  "unique_words": 3124,
+  "ttr_1000": 0.417,
+  "rare_share": 0.032,
+  "distinctive": [
+   {
+    "w": "plunder",
+    "n": 73
+   },
+   {
+    "w": "legislator",
+    "n": 29
+   },
+   {
+    "w": "faculties",
+    "n": 17
+   },
+   {
+    "w": "suffrage",
+    "n": 15
+   },
+   {
+    "w": "mankind",
+    "n": 40
+   },
+   {
+    "w": "fraternity",
+    "n": 13
+   },
+   {
+    "w": "liberty",
+    "n": 68
+   },
+   {
+    "w": "morality",
+    "n": 21
+   },
+   {
+    "w": "socialism",
+    "n": 21
+   },
+   {
+    "w": "disposition",
+    "n": 8
+   },
+   {
+    "w": "tariffs",
+    "n": 11
+   },
+   {
+    "w": "impulse",
+    "n": 13
+   },
+   {
+    "w": "injustice",
+    "n": 15
+   },
+   {
+    "w": "legislators",
+    "n": 9
+   },
+   {
+    "w": "virtue",
+    "n": 11
+   },
+   {
+    "w": "taxation",
+    "n": 8
+   },
+   {
+    "w": "monopoly",
+    "n": 8
+   },
+   {
+    "w": "organize",
+    "n": 10
+   },
+   {
+    "w": "doctrine",
+    "n": 9
+   },
+   {
+    "w": "ought",
+    "n": 21
+   },
+   {
+    "w": "equality",
+    "n": 15
+   },
+   {
+    "w": "universal",
+    "n": 24
+   },
+   {
+    "w": "slavery",
+    "n": 12
+   },
+   {
+    "w": "observe",
+    "n": 8
+   }
+  ],
+  "words_to_know": [
+   {
+    "w": "plunder",
+    "n": 73
+   },
+   {
+    "w": "legislator",
+    "n": 29
+   },
+   {
+    "w": "philanthropic",
+    "n": 7
+   },
+   {
+    "w": "perversion",
+    "n": 7
+   },
+   {
+    "w": "despotism",
+    "n": 7
+   },
+   {
+    "w": "undertakes",
+    "n": 6
+   },
+   {
+    "w": "perverted",
+    "n": 6
+   },
+   {
+    "w": "incapacity",
+    "n": 6
+   },
+   {
+    "w": "omnipotence",
+    "n": 5
+   },
+   {
+    "w": "discernment",
+    "n": 5
+   },
+   {
+    "w": "whence",
+    "n": 4
+   },
+   {
+    "w": "vices",
+    "n": 4
+   },
+   {
+    "w": "universality",
+    "n": 4
+   },
+   {
+    "w": "recourse",
+    "n": 4
+   },
+   {
+    "w": "protectionism",
+    "n": 4
+   },
+   {
+    "w": "magistracy",
+    "n": 4
+   },
+   {
+    "w": "inert",
+    "n": 4
+   },
+   {
+    "w": "incline",
+    "n": 4
+   },
+   {
+    "w": "deprive",
+    "n": 4
+   },
+   {
+    "w": "avarice",
+    "n": 4
+   },
+   {
+    "w": "sufferings",
+    "n": 3
+   },
+   {
+    "w": "repress",
+    "n": 3
+   },
+   {
+    "w": "providential",
+    "n": 3
+   },
+   {
+    "w": "prevails",
+    "n": 3
+   },
+   {
+    "w": "prejudices",
+    "n": 3
+   },
+   {
+    "w": "plundering",
+    "n": 3
+   },
+   {
+    "w": "plundered",
+    "n": 3
+   },
+   {
+    "w": "perpetrated",
+    "n": 3
+   },
+   {
+    "w": "misconceived",
+    "n": 3
+   },
+   {
+    "w": "iniquity",
+    "n": 3
+   }
+  ]
+ },
+ "chapters": [
+  {
+   "n": 1,
+   "label": "Whole book",
+   "title": null,
+   "words": 18340,
+   "aloud_min": 122,
+   "silent_min": 73
+  }
+ ],
+ "first_line": "Cover: Prise de la Bastille (\"The Storming of the Bastille\"); 1789.",
+ "arc": {
+  "points": [
+   0.868,
+   0.794,
+   0.803,
+   0.735,
+   0.646,
+   0.517,
+   0.346,
+   0.222,
+   0.022,
+   -0.274,
+   -0.431,
+   -0.712,
+   -0.938,
+   -1.084,
+   -1.215,
+   -1.236,
+   -1.258,
+   -1.18,
+   -1.07,
+   -1.061,
+   -0.907,
+   -0.712,
+   -0.616,
+   -0.538,
+   -0.521,
+   -0.517,
+   -0.636,
+   -0.645,
+   -0.666,
+   -0.794,
+   -0.956,
+   -1.073,
+   -1.157,
+   -1.278,
+   -1.347,
+   -1.212,
+   -1.175,
+   -1.09,
+   -0.947,
+   -0.784,
+   -0.562,
+   -0.363,
+   -0.026,
+   0.34,
+   0.572,
+   0.847,
+   1.128,
+   1.396,
+   1.604,
+   1.739,
+   1.807,
+   1.681,
+   1.417,
+   1.196,
+   0.909,
+   0.599,
+   0.271,
+   0.022,
+   -0.187,
+   -0.317,
+   -0.348,
+   -0.281,
+   -0.266,
+   -0.197,
+   -0.144,
+   -0.079,
+   0.003,
+   0.046,
+   0.094,
+   0.122,
+   0.095,
+   0.142,
+   0.171,
+   0.154,
+   0.135,
+   -0.051,
+   -0.239,
+   -0.467,
+   -0.63,
+   -0.813,
+   -1.052,
+   -1.287,
+   -1.395,
+   -1.444,
+   -1.198,
+   -0.876,
+   -0.517,
+   -0.212,
+   0.199,
+   0.627,
+   1.144,
+   1.583,
+   1.939,
+   1.997,
+   1.996,
+   1.992,
+   2.055,
+   2.057,
+   2.054,
+   1.896
+  ],
+  "chapter_marks": [
+   0.0
+  ],
+  "method": "VADER sentence sentiment, 100 equal slices, smoothed, z-scored"
+ }
+}

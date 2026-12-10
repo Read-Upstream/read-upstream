@@ -1,0 +1,720 @@
+{
+ "slug": "twenty-thousand-leagues-under-the-sea",
+ "source": {
+  "name": "Project Gutenberg",
+  "id": 54873,
+  "title": "Vingt mille lieues sous les mers",
+  "url": "https://www.gutenberg.org/ebooks/54873"
+ },
+ "method": "full-text",
+ "auto": true,
+ "role": "page",
+ "label": null,
+ "words": 154411,
+ "sentences": 6942,
+ "hours_silent": 10.3,
+ "hours_aloud": 17.2,
+ "difficulty": {
+  "fk_grade": 10.6,
+  "words_per_sentence": 22.2,
+  "median_sentence": 17.0,
+  "long_sentence_share": 0.122,
+  "syllables_per_word": 1.48
+ },
+ "sentence_hist": [
+  0.0985,
+  0.1808,
+  0.1701,
+  0.1481,
+  0.1095,
+  0.0818,
+  0.0964,
+  0.0455,
+  0.0693
+ ],
+ "dialogue_share": 0.0,
+ "generated": "2026-12-10",
+ "vocabulary": {
+  "unique_words": 13810,
+  "ttr_1000": 0.485,
+  "rare_share": 0.2532,
+  "distinctive": [
+   {
+    "w": "flots",
+    "n": 125
+   },
+   {
+    "w": "avait",
+    "n": 236
+   },
+   {
+    "w": "compagnons",
+    "n": 76
+   },
+   {
+    "w": "navire",
+    "n": 85
+   },
+   {
+    "w": "lorsque",
+    "n": 73
+   },
+   {
+    "w": "suivant",
+    "n": 75
+   },
+   {
+    "w": "serait",
+    "n": 45
+   },
+   {
+    "w": "capitaine",
+    "n": 761
+   },
+   {
+    "w": "puisque",
+    "n": 45
+   },
+   {
+    "w": "aucun",
+    "n": 66
+   },
+   {
+    "w": "seulement",
+    "n": 92
+   },
+   {
+    "w": "aucune",
+    "n": 45
+   },
+   {
+    "w": "demanda",
+    "n": 65
+   },
+   {
+    "w": "baleine",
+    "n": 44
+   },
+   {
+    "w": "cette",
+    "n": 669
+   },
+   {
+    "w": "degr",
+    "n": 53
+   },
+   {
+    "w": "donc",
+    "n": 201
+   },
+   {
+    "w": "rable",
+    "n": 39
+   },
+   {
+    "w": "poissons",
+    "n": 120
+   },
+   {
+    "w": "voil",
+    "n": 43
+   },
+   {
+    "w": "rique",
+    "n": 39
+   },
+   {
+    "w": "aurait",
+    "n": 32
+   },
+   {
+    "w": "vivement",
+    "n": 32
+   },
+   {
+    "w": "troit",
+    "n": 51
+   }
+  ],
+  "words_to_know": [
+   {
+    "w": "capitaine",
+    "n": 761
+   },
+   {
+    "w": "cette",
+    "n": 669
+   },
+   {
+    "w": "comme",
+    "n": 369
+   },
+   {
+    "w": "quelques",
+    "n": 292
+   },
+   {
+    "w": "mille",
+    "n": 195
+   },
+   {
+    "w": "trois",
+    "n": 182
+   },
+   {
+    "w": "entre",
+    "n": 166
+   },
+   {
+    "w": "leurs",
+    "n": 152
+   },
+   {
+    "w": "quatre",
+    "n": 140
+   },
+   {
+    "w": "quand",
+    "n": 135
+   },
+   {
+    "w": "milieu",
+    "n": 132
+   },
+   {
+    "w": "forme",
+    "n": 130
+   },
+   {
+    "w": "terre",
+    "n": 128
+   },
+   {
+    "w": "jamais",
+    "n": 123
+   },
+   {
+    "w": "aussi",
+    "n": 121
+   },
+   {
+    "w": "toute",
+    "n": 119
+   },
+   {
+    "w": "avoir",
+    "n": 104
+   },
+   {
+    "w": "toujours",
+    "n": 102
+   },
+   {
+    "w": "tions",
+    "n": 100
+   },
+   {
+    "w": "toutes",
+    "n": 99
+   },
+   {
+    "w": "homme",
+    "n": 98
+   },
+   {
+    "w": "commandant",
+    "n": 94
+   },
+   {
+    "w": "votre",
+    "n": 91
+   },
+   {
+    "w": "depuis",
+    "n": 84
+   },
+   {
+    "w": "vitesse",
+    "n": 81
+   },
+   {
+    "w": "faire",
+    "n": 80
+   },
+   {
+    "w": "partie",
+    "n": 76
+   },
+   {
+    "w": "travers",
+    "n": 73
+   },
+   {
+    "w": "hommes",
+    "n": 73
+   },
+   {
+    "w": "elles",
+    "n": 72
+   }
+  ]
+ },
+ "chapters": [
+  {
+   "n": 1,
+   "label": "Whole book",
+   "title": null,
+   "words": 154411,
+   "aloud_min": 1029,
+   "silent_min": 618
+  }
+ ],
+ "first_line": "Ce livre électronique reproduit dans son intégralité la version originale.",
+ "arc": {
+  "points": [
+   -0.082,
+   -0.034,
+   -0.002,
+   -0.074,
+   -0.092,
+   -0.09,
+   -0.345,
+   -0.574,
+   -0.716,
+   -0.811,
+   -0.932,
+   -0.984,
+   -0.978,
+   -0.985,
+   -0.92,
+   -0.488,
+   0.033,
+   0.528,
+   0.922,
+   1.286,
+   1.536,
+   1.883,
+   2.198,
+   2.447,
+   2.349,
+   2.139,
+   1.907,
+   1.633,
+   1.361,
+   1.166,
+   0.903,
+   0.604,
+   0.302,
+   0.152,
+   0.011,
+   -0.148,
+   -0.163,
+   -0.181,
+   -0.23,
+   -0.3,
+   -0.241,
+   -0.039,
+   0.143,
+   0.38,
+   0.57,
+   0.657,
+   0.838,
+   1.036,
+   1.27,
+   1.341,
+   1.202,
+   1.033,
+   0.809,
+   0.883,
+   0.97,
+   0.921,
+   0.802,
+   0.636,
+   0.546,
+   0.556,
+   0.589,
+   0.597,
+   0.232,
+   -0.074,
+   -0.274,
+   -0.474,
+   -0.668,
+   -0.897,
+   -1.109,
+   -1.317,
+   -1.446,
+   -1.466,
+   -1.499,
+   -1.667,
+   -1.731,
+   -1.718,
+   -1.671,
+   -1.62,
+   -1.534,
+   -1.46,
+   -1.293,
+   -1.122,
+   -0.851,
+   -0.598,
+   -0.39,
+   -0.163,
+   0.025,
+   0.158,
+   0.212,
+   0.169,
+   0.066,
+   -0.01,
+   -0.146,
+   -0.322,
+   -0.508,
+   -0.73,
+   -0.858,
+   -0.949,
+   -1.008,
+   -1.022
+  ],
+  "chapter_marks": [
+   0.0
+  ],
+  "method": "VADER sentence sentiment, 100 equal slices, smoothed, z-scored"
+ },
+ "cast": {
+  "nodes": [
+   {
+    "id": "Nemo",
+    "mentions": 489,
+    "first_chapter": 1,
+    "by_chapter": [
+     489
+    ]
+   },
+   {
+    "id": "Conseil",
+    "mentions": 481,
+    "first_chapter": 1,
+    "by_chapter": [
+     481
+    ]
+   },
+   {
+    "id": "Ned",
+    "mentions": 460,
+    "first_chapter": 1,
+    "by_chapter": [
+     460
+    ]
+   },
+   {
+    "id": "Land",
+    "mentions": 317,
+    "first_chapter": 1,
+    "by_chapter": [
+     317
+    ]
+   },
+   {
+    "id": "Canadien",
+    "mentions": 231,
+    "first_chapter": 1,
+    "by_chapter": [
+     231
+    ]
+   },
+   {
+    "id": "Page",
+    "mentions": 161,
+    "first_chapter": 1,
+    "by_chapter": [
+     161
+    ]
+   },
+   {
+    "id": "Illustration",
+    "mentions": 113,
+    "first_chapter": 1,
+    "by_chapter": [
+     113
+    ]
+   },
+   {
+    "id": "Aronnax",
+    "mentions": 85,
+    "first_chapter": 1,
+    "by_chapter": [
+     85
+    ]
+   },
+   {
+    "id": "Farragut",
+    "mentions": 39,
+    "first_chapter": 1,
+    "by_chapter": [
+     39
+    ]
+   },
+   {
+    "id": "France",
+    "mentions": 30,
+    "first_chapter": 1,
+    "by_chapter": [
+     30
+    ]
+   },
+   {
+    "id": "Europe",
+    "mentions": 28,
+    "first_chapter": 1,
+    "by_chapter": [
+     28
+    ]
+   },
+   {
+    "id": "New",
+    "mentions": 22,
+    "first_chapter": 1,
+    "by_chapter": [
+     22
+    ]
+   },
+   {
+    "id": "Stream",
+    "mentions": 21,
+    "first_chapter": 1,
+    "by_chapter": [
+     21
+    ]
+   },
+   {
+    "id": "Urville",
+    "mentions": 21,
+    "first_chapter": 1,
+    "by_chapter": [
+     21
+    ]
+   }
+  ],
+  "edges": [
+   {
+    "a": "Land",
+    "b": "Ned",
+    "w": 272
+   },
+   {
+    "a": "Conseil",
+    "b": "Ned",
+    "w": 108
+   },
+   {
+    "a": "Illustration",
+    "b": "Page",
+    "w": 103
+   },
+   {
+    "a": "Conseil",
+    "b": "Land",
+    "w": 56
+   },
+   {
+    "a": "Ned",
+    "b": "Nemo",
+    "w": 49
+   },
+   {
+    "a": "Canadien",
+    "b": "Ned",
+    "w": 44
+   },
+   {
+    "a": "Canadien",
+    "b": "Conseil",
+    "w": 37
+   },
+   {
+    "a": "Conseil",
+    "b": "Nemo",
+    "w": 37
+   },
+   {
+    "a": "Canadien",
+    "b": "Land",
+    "w": 36
+   },
+   {
+    "a": "Land",
+    "b": "Nemo",
+    "w": 31
+   },
+   {
+    "a": "Canadien",
+    "b": "Nemo",
+    "w": 28
+   },
+   {
+    "a": "Aronnax",
+    "b": "Nemo",
+    "w": 14
+   },
+   {
+    "a": "Ned",
+    "b": "Page",
+    "w": 7
+   },
+   {
+    "a": "Illustration",
+    "b": "Nemo",
+    "w": 7
+   },
+   {
+    "a": "Nemo",
+    "b": "Page",
+    "w": 7
+   },
+   {
+    "a": "Illustration",
+    "b": "Ned",
+    "w": 6
+   },
+   {
+    "a": "Land",
+    "b": "Page",
+    "w": 6
+   },
+   {
+    "a": "Aronnax",
+    "b": "Ned",
+    "w": 6
+   },
+   {
+    "a": "Aronnax",
+    "b": "Land",
+    "w": 6
+   },
+   {
+    "a": "Illustration",
+    "b": "Land",
+    "w": 5
+   },
+   {
+    "a": "France",
+    "b": "Nemo",
+    "w": 5
+   },
+   {
+    "a": "Europe",
+    "b": "Nemo",
+    "w": 5
+   },
+   {
+    "a": "Nemo",
+    "b": "Urville",
+    "w": 4
+   },
+   {
+    "a": "Aronnax",
+    "b": "Canadien",
+    "w": 4
+   },
+   {
+    "a": "Europe",
+    "b": "Ned",
+    "w": 4
+   },
+   {
+    "a": "Europe",
+    "b": "Land",
+    "w": 4
+   },
+   {
+    "a": "Farragut",
+    "b": "Ned",
+    "w": 3
+   },
+   {
+    "a": "Aronnax",
+    "b": "Conseil",
+    "w": 3
+   },
+   {
+    "a": "Canadien",
+    "b": "Europe",
+    "w": 3
+   },
+   {
+    "a": "Nemo",
+    "b": "New",
+    "w": 3
+   },
+   {
+    "a": "France",
+    "b": "New",
+    "w": 2
+   },
+   {
+    "a": "Aronnax",
+    "b": "New",
+    "w": 2
+   },
+   {
+    "a": "Conseil",
+    "b": "France",
+    "w": 2
+   },
+   {
+    "a": "France",
+    "b": "Ned",
+    "w": 2
+   },
+   {
+    "a": "France",
+    "b": "Land",
+    "w": 2
+   },
+   {
+    "a": "Canadien",
+    "b": "France",
+    "w": 2
+   },
+   {
+    "a": "Farragut",
+    "b": "Land",
+    "w": 2
+   },
+   {
+    "a": "Canadien",
+    "b": "Farragut",
+    "w": 2
+   },
+   {
+    "a": "Conseil",
+    "b": "Illustration",
+    "w": 2
+   },
+   {
+    "a": "Conseil",
+    "b": "Page",
+    "w": 2
+   },
+   {
+    "a": "Conseil",
+    "b": "Europe",
+    "w": 2
+   },
+   {
+    "a": "Europe",
+    "b": "Stream",
+    "w": 2
+   },
+   {
+    "a": "Ned",
+    "b": "New",
+    "w": 2
+   },
+   {
+    "a": "Nemo",
+    "b": "Stream",
+    "w": 2
+   }
+  ],
+  "method": "Name mentions; two characters are linked when named in the same paragraph (2+ times). Names found automatically: the most-named capitalised words, which can include places."
+ }
+}

@@ -1,0 +1,810 @@
+{
+ "slug": "the-sound-and-the-fury",
+ "source": {
+  "name": "Project Gutenberg",
+  "id": 75170,
+  "title": "The sound and the fury",
+  "url": "https://www.gutenberg.org/ebooks/75170"
+ },
+ "method": "full-text",
+ "auto": true,
+ "role": "page",
+ "label": null,
+ "words": 96898,
+ "sentences": 9116,
+ "hours_silent": 6.5,
+ "hours_aloud": 10.8,
+ "difficulty": {
+  "fk_grade": 3.1,
+  "words_per_sentence": 10.6,
+  "median_sentence": 7.0,
+  "long_sentence_share": 0.026,
+  "syllables_per_word": 1.23
+ },
+ "sentence_hist": [
+  0.4138,
+  0.2995,
+  0.1272,
+  0.0587,
+  0.0354,
+  0.0206,
+  0.0201,
+  0.0104,
+  0.0143
+ ],
+ "dialogue_share": 0.337,
+ "generated": "2026-12-10",
+ "vocabulary": {
+  "unique_words": 6122,
+  "ttr_1000": 0.362,
+  "rare_share": 0.0346,
+  "distinctive": [
+   {
+    "w": "gwine",
+    "n": 58
+   },
+   {
+    "w": "diningroom",
+    "n": 13
+   },
+   {
+    "w": "twell",
+    "n": 11
+   },
+   {
+    "w": "whar",
+    "n": 17
+   },
+   {
+    "w": "postoffice",
+    "n": 8
+   },
+   {
+    "w": "oclock",
+    "n": 16
+   },
+   {
+    "w": "outen",
+    "n": 8
+   },
+   {
+    "w": "aint",
+    "n": 206
+   },
+   {
+    "w": "beller",
+    "n": 10
+   },
+   {
+    "w": "mammy",
+    "n": 33
+   },
+   {
+    "w": "blackguard",
+    "n": 8
+   },
+   {
+    "w": "slanting",
+    "n": 12
+   },
+   {
+    "w": "slobbering",
+    "n": 10
+   },
+   {
+    "w": "honeysuckle",
+    "n": 30
+   },
+   {
+    "w": "fixin",
+    "n": 9
+   },
+   {
+    "w": "bellowing",
+    "n": 16
+   },
+   {
+    "w": "hushed",
+    "n": 30
+   },
+   {
+    "w": "squatted",
+    "n": 11
+   },
+   {
+    "w": "camphor",
+    "n": 9
+   },
+   {
+    "w": "niggers",
+    "n": 27
+   },
+   {
+    "w": "whimpering",
+    "n": 9
+   },
+   {
+    "w": "nigger",
+    "n": 47
+   },
+   {
+    "w": "yonder",
+    "n": 16
+   },
+   {
+    "w": "motionless",
+    "n": 14
+   }
+  ],
+  "words_to_know": [
+   {
+    "w": "mammy",
+    "n": 33
+   },
+   {
+    "w": "hushed",
+    "n": 30
+   },
+   {
+    "w": "honeysuckle",
+    "n": 30
+   },
+   {
+    "w": "niggers",
+    "n": 27
+   },
+   {
+    "w": "yonder",
+    "n": 16
+   },
+   {
+    "w": "squire",
+    "n": 16
+   },
+   {
+    "w": "oclock",
+    "n": 16
+   },
+   {
+    "w": "bellowing",
+    "n": 16
+   },
+   {
+    "w": "motionless",
+    "n": 14
+   },
+   {
+    "w": "slanting",
+    "n": 12
+   },
+   {
+    "w": "squatted",
+    "n": 11
+   },
+   {
+    "w": "slipper",
+    "n": 11
+   },
+   {
+    "w": "slanted",
+    "n": 11
+   },
+   {
+    "w": "jerked",
+    "n": 11
+   },
+   {
+    "w": "slobbering",
+    "n": 10
+   },
+   {
+    "w": "handkerchief",
+    "n": 10
+   },
+   {
+    "w": "beller",
+    "n": 10
+   },
+   {
+    "w": "whimpering",
+    "n": 9
+   },
+   {
+    "w": "fixin",
+    "n": 9
+   },
+   {
+    "w": "clutching",
+    "n": 9
+   },
+   {
+    "w": "camphor",
+    "n": 9
+   },
+   {
+    "w": "shamed",
+    "n": 8
+   },
+   {
+    "w": "serene",
+    "n": 8
+   },
+   {
+    "w": "loony",
+    "n": 8
+   },
+   {
+    "w": "chimes",
+    "n": 8
+   },
+   {
+    "w": "blackguard",
+    "n": 8
+   },
+   {
+    "w": "knowed",
+    "n": 7
+   },
+   {
+    "w": "hadnt",
+    "n": 7
+   },
+   {
+    "w": "flapping",
+    "n": 7
+   },
+   {
+    "w": "crickets",
+    "n": 7
+   }
+  ]
+ },
+ "chapters": [
+  {
+   "n": 1,
+   "label": "Whole book",
+   "title": null,
+   "words": 96898,
+   "aloud_min": 646,
+   "silent_min": 388
+  }
+ ],
+ "first_line": "All rights reserved under International and Pan-American Copyright Conventions.",
+ "arc": {
+  "points": [
+   0.27,
+   0.232,
+   0.194,
+   0.151,
+   0.098,
+   -0.004,
+   -0.09,
+   -0.178,
+   -0.263,
+   -0.33,
+   -0.416,
+   -0.527,
+   -0.627,
+   -0.673,
+   -0.729,
+   -0.766,
+   -0.751,
+   -0.755,
+   -0.763,
+   -0.722,
+   -0.611,
+   -0.442,
+   -0.334,
+   -0.219,
+   0.067,
+   0.296,
+   0.552,
+   0.827,
+   1.061,
+   1.281,
+   1.402,
+   1.552,
+   1.738,
+   1.581,
+   1.463,
+   1.31,
+   1.139,
+   0.841,
+   1.061,
+   0.817,
+   0.629,
+   0.372,
+   0.276,
+   0.153,
+   0.043,
+   -0.153,
+   -0.098,
+   -1.172,
+   -1.253,
+   -1.471,
+   -1.617,
+   -1.786,
+   -1.903,
+   -1.925,
+   -1.781,
+   -1.722,
+   -1.025,
+   -0.778,
+   -0.42,
+   -0.095,
+   0.341,
+   0.731,
+   1.024,
+   1.245,
+   1.433,
+   1.537,
+   1.552,
+   1.519,
+   1.53,
+   1.386,
+   1.249,
+   1.088,
+   0.938,
+   0.814,
+   0.731,
+   0.724,
+   0.72,
+   0.642,
+   0.627,
+   0.592,
+   0.573,
+   0.479,
+   0.379,
+   0.266,
+   0.117,
+   -0.003,
+   -0.109,
+   -0.282,
+   -0.464,
+   -0.6,
+   -0.68,
+   -0.824,
+   -0.998,
+   -1.143,
+   -1.362,
+   -1.597,
+   -1.667,
+   -1.718,
+   -1.825,
+   -1.975
+  ],
+  "chapter_marks": [
+   0.0
+  ],
+  "method": "VADER sentence sentiment, 100 equal slices, smoothed, z-scored"
+ },
+ "cast": {
+  "nodes": [
+   {
+    "id": "Dilsey",
+    "mentions": 451,
+    "first_chapter": 1,
+    "by_chapter": [
+     451
+    ]
+   },
+   {
+    "id": "Jason",
+    "mentions": 337,
+    "first_chapter": 1,
+    "by_chapter": [
+     337
+    ]
+   },
+   {
+    "id": "Caddy",
+    "mentions": 332,
+    "first_chapter": 1,
+    "by_chapter": [
+     332
+    ]
+   },
+   {
+    "id": "Luster",
+    "mentions": 306,
+    "first_chapter": 1,
+    "by_chapter": [
+     306
+    ]
+   },
+   {
+    "id": "Quentin",
+    "mentions": 263,
+    "first_chapter": 1,
+    "by_chapter": [
+     263
+    ]
+   },
+   {
+    "id": "Versh",
+    "mentions": 132,
+    "first_chapter": 1,
+    "by_chapter": [
+     132
+    ]
+   },
+   {
+    "id": "Benjy",
+    "mentions": 111,
+    "first_chapter": 1,
+    "by_chapter": [
+     111
+    ]
+   },
+   {
+    "id": "Ben",
+    "mentions": 89,
+    "first_chapter": 1,
+    "by_chapter": [
+     89
+    ]
+   },
+   {
+    "id": "Compson",
+    "mentions": 75,
+    "first_chapter": 1,
+    "by_chapter": [
+     75
+    ]
+   },
+   {
+    "id": "Shreve",
+    "mentions": 71,
+    "first_chapter": 1,
+    "by_chapter": [
+     71
+    ]
+   },
+   {
+    "id": "Maury",
+    "mentions": 65,
+    "first_chapter": 1,
+    "by_chapter": [
+     65
+    ]
+   },
+   {
+    "id": "Frony",
+    "mentions": 60,
+    "first_chapter": 1,
+    "by_chapter": [
+     60
+    ]
+   },
+   {
+    "id": "Roskus",
+    "mentions": 45,
+    "first_chapter": 1,
+    "by_chapter": [
+     45
+    ]
+   },
+   {
+    "id": "Spoade",
+    "mentions": 38,
+    "first_chapter": 1,
+    "by_chapter": [
+     38
+    ]
+   }
+  ],
+  "edges": [
+   {
+    "a": "Dilsey",
+    "b": "Jason",
+    "w": 52
+   },
+   {
+    "a": "Dilsey",
+    "b": "Luster",
+    "w": 51
+   },
+   {
+    "a": "Ben",
+    "b": "Luster",
+    "w": 38
+   },
+   {
+    "a": "Dilsey",
+    "b": "Quentin",
+    "w": 35
+   },
+   {
+    "a": "Jason",
+    "b": "Quentin",
+    "w": 33
+   },
+   {
+    "a": "Benjy",
+    "b": "Caddy",
+    "w": 32
+   },
+   {
+    "a": "Compson",
+    "b": "Jason",
+    "w": 30
+   },
+   {
+    "a": "Ben",
+    "b": "Dilsey",
+    "w": 30
+   },
+   {
+    "a": "Caddy",
+    "b": "Versh",
+    "w": 28
+   },
+   {
+    "a": "Caddy",
+    "b": "Dilsey",
+    "w": 25
+   },
+   {
+    "a": "Caddy",
+    "b": "Jason",
+    "w": 23
+   },
+   {
+    "a": "Compson",
+    "b": "Dilsey",
+    "w": 23
+   },
+   {
+    "a": "Caddy",
+    "b": "Quentin",
+    "w": 20
+   },
+   {
+    "a": "Luster",
+    "b": "Quentin",
+    "w": 19
+   },
+   {
+    "a": "Benjy",
+    "b": "Dilsey",
+    "w": 18
+   },
+   {
+    "a": "Benjy",
+    "b": "Luster",
+    "w": 17
+   },
+   {
+    "a": "Jason",
+    "b": "Luster",
+    "w": 17
+   },
+   {
+    "a": "Quentin",
+    "b": "Versh",
+    "w": 15
+   },
+   {
+    "a": "Compson",
+    "b": "Quentin",
+    "w": 14
+   },
+   {
+    "a": "Dilsey",
+    "b": "Versh",
+    "w": 13
+   },
+   {
+    "a": "Benjy",
+    "b": "Quentin",
+    "w": 12
+   },
+   {
+    "a": "Caddy",
+    "b": "Maury",
+    "w": 11
+   },
+   {
+    "a": "Jason",
+    "b": "Versh",
+    "w": 11
+   },
+   {
+    "a": "Dilsey",
+    "b": "Roskus",
+    "w": 10
+   },
+   {
+    "a": "Dilsey",
+    "b": "Frony",
+    "w": 9
+   },
+   {
+    "a": "Frony",
+    "b": "Luster",
+    "w": 8
+   },
+   {
+    "a": "Shreve",
+    "b": "Spoade",
+    "w": 8
+   },
+   {
+    "a": "Ben",
+    "b": "Jason",
+    "w": 8
+   },
+   {
+    "a": "Jason",
+    "b": "Maury",
+    "w": 7
+   },
+   {
+    "a": "Maury",
+    "b": "Quentin",
+    "w": 7
+   },
+   {
+    "a": "Maury",
+    "b": "Versh",
+    "w": 6
+   },
+   {
+    "a": "Caddy",
+    "b": "Roskus",
+    "w": 6
+   },
+   {
+    "a": "Quentin",
+    "b": "Roskus",
+    "w": 6
+   },
+   {
+    "a": "Frony",
+    "b": "Quentin",
+    "w": 6
+   },
+   {
+    "a": "Quentin",
+    "b": "Shreve",
+    "w": 6
+   },
+   {
+    "a": "Quentin",
+    "b": "Spoade",
+    "w": 6
+   },
+   {
+    "a": "Roskus",
+    "b": "Versh",
+    "w": 5
+   },
+   {
+    "a": "Frony",
+    "b": "Versh",
+    "w": 5
+   },
+   {
+    "a": "Dilsey",
+    "b": "Maury",
+    "w": 5
+   },
+   {
+    "a": "Compson",
+    "b": "Maury",
+    "w": 5
+   },
+   {
+    "a": "Ben",
+    "b": "Quentin",
+    "w": 5
+   },
+   {
+    "a": "Frony",
+    "b": "Jason",
+    "w": 4
+   },
+   {
+    "a": "Benjy",
+    "b": "Frony",
+    "w": 4
+   },
+   {
+    "a": "Benjy",
+    "b": "Jason",
+    "w": 4
+   },
+   {
+    "a": "Compson",
+    "b": "Luster",
+    "w": 4
+   },
+   {
+    "a": "Ben",
+    "b": "Benjy",
+    "w": 4
+   },
+   {
+    "a": "Benjy",
+    "b": "Maury",
+    "w": 3
+   },
+   {
+    "a": "Luster",
+    "b": "Roskus",
+    "w": 3
+   },
+   {
+    "a": "Caddy",
+    "b": "Frony",
+    "w": 3
+   },
+   {
+    "a": "Jason",
+    "b": "Shreve",
+    "w": 3
+   },
+   {
+    "a": "Compson",
+    "b": "Shreve",
+    "w": 3
+   },
+   {
+    "a": "Ben",
+    "b": "Compson",
+    "w": 3
+   },
+   {
+    "a": "Benjy",
+    "b": "Versh",
+    "w": 2
+   },
+   {
+    "a": "Benjy",
+    "b": "Roskus",
+    "w": 2
+   },
+   {
+    "a": "Jason",
+    "b": "Roskus",
+    "w": 2
+   },
+   {
+    "a": "Caddy",
+    "b": "Luster",
+    "w": 2
+   },
+   {
+    "a": "Caddy",
+    "b": "Shreve",
+    "w": 2
+   },
+   {
+    "a": "Benjy",
+    "b": "Shreve",
+    "w": 2
+   },
+   {
+    "a": "Caddy",
+    "b": "Compson",
+    "w": 2
+   },
+   {
+    "a": "Ben",
+    "b": "Maury",
+    "w": 2
+   },
+   {
+    "a": "Ben",
+    "b": "Caddy",
+    "w": 2
+   },
+   {
+    "a": "Ben",
+    "b": "Frony",
+    "w": 2
+   }
+  ],
+  "method": "Name mentions; two characters are linked when named in the same paragraph (2+ times). Names found automatically: the most-named capitalised words, which can include places."
+ }
+}
