@@ -38,7 +38,8 @@ import { BOOK, SOURCES, LEAD_QUOTE, STATS, BOOK_QUOTE, COGNITION_QUOTE, type Sou
 import { QuoteCarousel } from "@/components/QuoteCarousel";
 import booksData from "@/data/books.json";
 
-export const dynamic = "force-dynamic";
+/** Built ahead and served from Vercel's cache, refreshed at most once a minute, so a click lands at once. Club edits call revalidatePath("/"). */
+export const revalidate = 60;
 
 type B = { t: string; a: string; c?: number; isbn?: string; l: string[]; k?: boolean; topic?: string };
 type L = { id: string; name: string; by: string; audience: string; url?: string | null };
@@ -496,49 +497,11 @@ export default async function Home() {
         <ol className="mt-4">
           <Tool
             n={1}
-            icon={<IconLists className="size-14" />}
-            title="Book lists you can trust"
-            lead="Turn trusted best-book lists on and off. Books rise by how many of your chosen lists agree, so the next pick is never a guess."
+            icon={<IconFriends className="size-14" />}
+            title="Tried and true solutions and tools"
+            lead="Book clubs and read-a-thons already running on Read Upstream, using the same free tools you get."
           >
-            <div className="space-y-6">
-              <BookRow label="On the most lists for grown-ups" books={adults.items} center={adults.center} note={(b) => `On ${b.l.length} lists`} />
-              {cpf && (
-                <BookRow label={cpf.name} by={cpf.by} books={trends.items} center={trends.center} note={(b) => b.topic ?? ""} />
-              )}
-              <div>
-                <p className="label">Books existing Read Upstream book clubs have read</p>
-                <div className="mt-2">
-                  <Suspense fallback={<ClubRowFallback clubs={clubs} />}>
-                    <ClubRow clubs={clubs} />
-                  </Suspense>
-                </div>
-              </div>
-            </div>
-            <div className="mt-8 max-w-3xl">
-              <p className="label">Some of the {lists.length} lists so far</p>
-              <ul className="mt-2 divide-y divide-line border-y border-line">
-                {noteworthy.map((l) => (
-                  <li key={l.id} className="flex flex-col gap-0.5 py-3 sm:flex-row sm:items-baseline sm:justify-between sm:gap-6">
-                    {l.url ? (
-                      <a href={l.url} className="serif text-lg leading-snug underline decoration-line underline-offset-4 hover:decoration-fg">
-                        {l.name}
-                      </a>
-                    ) : (
-                      <span className="serif text-lg leading-snug">{l.name}</span>
-                    )}
-                    <span className="shrink-0 text-sm text-fg-muted">{l.by}</span>
-                  </li>
-                ))}
-                <li className="py-3">
-                  <Link href="/lists" className="font-semibold underline underline-offset-4">
-                    And {lists.length - noteworthy.length} more
-                  </Link>
-                </li>
-              </ul>
-            </div>
-            <Link href="/lists" className="btn-secondary mt-5">Choose your lists</Link>
-
-            <div id="clubs-map" className="mt-14 scroll-mt-20">
+            <div id="clubs-map" className="scroll-mt-20">
               <UsMap
                 className="mx-auto w-full max-w-4xl"
                 pins={pins}
@@ -624,6 +587,52 @@ export default async function Home() {
 
           <Tool
             n={2}
+            icon={<IconLists className="size-14" />}
+            title="Book lists you can trust"
+            lead="Turn trusted best-book lists on and off. Books rise by how many of your chosen lists agree, so the next pick is never a guess."
+          >
+            <div className="space-y-6">
+              <BookRow label="On the most lists for grown-ups" books={adults.items} center={adults.center} note={(b) => `On ${b.l.length} lists`} />
+              {cpf && (
+                <BookRow label={cpf.name} by={cpf.by} books={trends.items} center={trends.center} note={(b) => b.topic ?? ""} />
+              )}
+              <div>
+                <p className="label">Books existing Read Upstream book clubs have read</p>
+                <div className="mt-2">
+                  <Suspense fallback={<ClubRowFallback clubs={clubs} />}>
+                    <ClubRow clubs={clubs} />
+                  </Suspense>
+                </div>
+              </div>
+            </div>
+            <div className="mt-8 max-w-3xl">
+              <p className="label">Some of the {lists.length} lists so far</p>
+              <ul className="mt-2 divide-y divide-line border-y border-line">
+                {noteworthy.map((l) => (
+                  <li key={l.id} className="flex flex-col gap-0.5 py-3 sm:flex-row sm:items-baseline sm:justify-between sm:gap-6">
+                    {l.url ? (
+                      <a href={l.url} className="serif text-lg leading-snug underline decoration-line underline-offset-4 hover:decoration-fg">
+                        {l.name}
+                      </a>
+                    ) : (
+                      <span className="serif text-lg leading-snug">{l.name}</span>
+                    )}
+                    <span className="shrink-0 text-sm text-fg-muted">{l.by}</span>
+                  </li>
+                ))}
+                <li className="py-3">
+                  <Link href="/lists" className="font-semibold underline underline-offset-4">
+                    And {lists.length - noteworthy.length} more
+                  </Link>
+                </li>
+              </ul>
+            </div>
+            <Link href="/lists" className="btn-secondary mt-5">Choose your lists</Link>
+
+          </Tool>
+
+          <Tool
+            n={3}
             icon={<IconGoRound className="size-14" />}
             title="A format that works"
             lead="Four steps to get going, and one simple way to run every meeting after that."
@@ -650,7 +659,7 @@ export default async function Home() {
           </Tool>
 
           <Tool
-            n={3}
+            n={4}
             icon={<IconChapter className="size-14" />}
             title="A page for your book club"
             lead="One link for everything your club needs to know, so nobody has to dig through a group chat."
@@ -659,7 +668,7 @@ export default async function Home() {
           </Tool>
 
           <Tool
-            n={4}
+            n={5}
             icon={<IconRecord className="size-14" />}
             title="Reflection and inspiration"
             lead="A lasting record of everything your club has read, and plenty of ideas for what to read next."

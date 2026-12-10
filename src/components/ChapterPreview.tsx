@@ -8,7 +8,7 @@ import { todayISO } from "@/lib/dates";
 import type { ChapterWithMeetings } from "@/lib/types";
 
 /**
- * Homepage section 3, "A page for your book club", shown rather than told:
+ * Homepage section "A page for your book club", shown rather than told:
  * the real club page (ClubPageView, the same component as /c/[slug]) in a DemoPhone,
  * and what each part does beside it. Pass the Provo club. Because it is the real page
  * with real data, the demo changes whenever the club page or the club does.
@@ -60,7 +60,7 @@ export async function ChapterPreview({ chapter }: { chapter?: ChapterWithMeeting
         <FeatureCallouts items={TOP} more={OTHER} />
         <div className="mt-8 flex flex-wrap gap-3">
           <Link href="/start" className="btn-primary">Start a book club with your community</Link>
-          <Link href="/c/provo-dads" className="btn-secondary">See a real one</Link>
+          <Link href="/clubs" className="btn-secondary">See real ones</Link>
         </div>
       </div>
     </div>
