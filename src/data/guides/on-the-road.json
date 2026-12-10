@@ -1,0 +1,88 @@
+{
+ "slug": "on-the-road",
+ "version": "0.1.0",
+ "updated": "2026-12-10",
+ "summary": "Sal Paradise, a young writer in New York, meets Dean Moriarty, a fast-talking, car-stealing, endlessly energetic drifter, and spends several years crossing America with him by car and bus, chasing jazz, women, talk and some idea of freedom.",
+ "whyNow": "It defined the Beat Generation and launched a million road trips. Some readers find it exhilarating, others find Dean selfish and the book thin. That split makes it a good club pick, especially for anyone who once wanted to just go.",
+ "setting": {
+  "place": "Across America, from New York to Denver, San Francisco, New Orleans and Mexico City",
+  "time": "1947 to 1950"
+ },
+ "themes": [
+  "Freedom",
+  "Friendship",
+  "America",
+  "Youth",
+  "Restlessness"
+ ],
+ "kids": {
+  "ages": "Alone from 16",
+  "short": "16 and up",
+  "mode": "For adults and older teens.",
+  "notes": [
+   "Heavy drinking and drug use throughout.",
+   "Casual sex, and Dean abandons wives and children."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "Did you want to go with them?",
+    "Which trip was your favorite?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "Is Dean a hero, a saint or just irresponsible?",
+    "What are Sal and Dean looking for?",
+    "Who pays the cost of their freedom?",
+    "Why does Sal leave Dean on a corner in New York at the end?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "What road trip changed you?",
+    "Who was the Dean Moriarty of your youth?",
+    "How do you talk with your kids about freedom and responsibility?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Does this book only work if you read it at twenty?"
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "On the Road (editions)",
+   "url": "https://openlibrary.org/works/OL65906W",
+   "by": "Open Library"
+  },
+  {
+   "label": "On the Road (facts)",
+   "url": "https://www.wikidata.org/wiki/Q743180",
+   "by": "Wikidata"
+  }
+ ],
+ "sources": [
+  {
+   "label": "On the road /",
+   "url": "https://babel.hathitrust.org/cgi/pt?id=mdp.49015001345595",
+   "by": "HathiTrust"
+  }
+ ],
+ "credits": [
+  "Drafted with AI for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-10",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}

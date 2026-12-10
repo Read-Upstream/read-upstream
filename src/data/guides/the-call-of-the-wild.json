@@ -1,0 +1,88 @@
+{
+ "slug": "the-call-of-the-wild",
+ "version": "0.1.0",
+ "updated": "2026-12-10",
+ "summary": "Buck, a big, pampered dog on a California estate, is stolen and sold to the Klondike Gold Rush, where he learns the law of club and fang as a sled dog. Through cruel masters and one loving one, John Thornton, he grows stronger and wilder until he answers the call of the wolves.",
+ "whyNow": "It is a short, thrilling adventure and one of the great animal stories, told from the dog's point of view. It is also a book about instinct and civilization that adults read differently from kids.",
+ "setting": {
+  "place": "Santa Clara Valley, California, and the Yukon, Canada",
+  "time": "1897 to about 1900"
+ },
+ "themes": [
+  "Nature and instinct",
+  "Survival",
+  "Loyalty",
+  "Cruelty",
+  "Freedom"
+ ],
+ "kids": {
+  "ages": "Read aloud from 9, alone from 11",
+  "short": "9 and up",
+  "mode": "A gripping read-aloud, but not for sensitive young children.",
+  "notes": [
+   "Dogs are beaten, starved and killed, and dogs fight to the death.",
+   "John Thornton and his partners are killed by Yeehat raiders."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "Did you want Buck to go to the wolves?",
+    "Who was Buck's best master?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "What does Buck lose by becoming wild, and what does he gain?",
+    "Why is John Thornton different from Buck's other masters?",
+    "London tells it from the dog's view. Does that work?",
+    "Is the book on the side of civilization or the wild?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "What instinct in you hasn't been tamed?",
+    "How do your kids learn the rules of a new place?",
+    "What does your family dog think of you?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Is this a dog story or a story about people?"
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "The Call of the Wild (editions)",
+   "url": "https://openlibrary.org/works/OL14942956W",
+   "by": "Open Library"
+  },
+  {
+   "label": "The Call of the Wild (facts)",
+   "url": "https://www.wikidata.org/wiki/Q476871",
+   "by": "Wikidata"
+  }
+ ],
+ "sources": [
+  {
+   "label": "The call of the wild, ebook #215",
+   "url": "https://www.gutenberg.org/ebooks/215",
+   "by": "Project Gutenberg"
+  }
+ ],
+ "credits": [
+  "Drafted with AI for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-10",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}

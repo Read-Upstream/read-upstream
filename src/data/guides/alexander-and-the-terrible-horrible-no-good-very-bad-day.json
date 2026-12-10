@@ -1,0 +1,81 @@
+{
+ "slug": "alexander-and-the-terrible-horrible-no-good-very-bad-day",
+ "version": "0.1.0",
+ "updated": "2026-12-10",
+ "summary": "Alexander wakes up with gum in his hair, and it gets worse: no prize in his cereal, his best friend demotes him, there are lima beans for dinner and kissing on TV. He decides he will move to Australia. His mother says some days are like that, even in Australia.",
+ "whyNow": "It is the funniest book there is about a bad day, and it gives children permission to feel grumpy while gently suggesting that bad days pass. Parents recognize every moment.",
+ "setting": {
+  "place": "Alexander's house, car pool, school, the dentist and the shoe store",
+  "time": "One day"
+ },
+ "themes": [
+  "Bad days",
+  "Feelings",
+  "Family",
+  "Humor",
+  "Resilience"
+ ],
+ "kids": {
+  "ages": "Read aloud from 3",
+  "short": "3 and up",
+  "mode": "A read-aloud for when someone has had a bad day.",
+  "notes": [
+   "Nothing to worry about."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "What was your terrible, horrible day this week?",
+    "Where is your Australia?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "Nobody fixes Alexander's day. Why does the book end so well anyway?",
+    "Is Alexander's family unkind, or is he just grumpy?",
+    "Why does repeating 'terrible, horrible, no good, very bad' feel so good?",
+    "What does his mother's last line teach?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "How do you respond when your child has a bad day?",
+    "What helps you get through yours?",
+    "When do you let a bad mood just be a bad mood?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Why do kids love a book about everything going wrong?"
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "Alexander and the Terrible, Horrible, No Good, Very Bad Day (editions)",
+   "url": "https://openlibrary.org/works/OL1932036W",
+   "by": "Open Library"
+  },
+  {
+   "label": "Alexander and the Terrible, Horrible, No Good, Very Bad Day (facts)",
+   "url": "https://www.wikidata.org/wiki/Q4720469",
+   "by": "Wikidata"
+  }
+ ],
+ "sources": [],
+ "credits": [
+  "Drafted with AI for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-10",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}

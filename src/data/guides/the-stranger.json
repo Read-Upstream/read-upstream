@@ -1,0 +1,88 @@
+{
+ "slug": "the-stranger",
+ "version": "0.1.0",
+ "updated": "2026-12-10",
+ "summary": "Meursault, a French clerk in Algiers, attends his mother's funeral without crying, starts an affair the next day, and a few weeks later, on a blinding beach, shoots an Arab man for no reason he can explain. At his trial he is judged less for the killing than for not having wept for his mother.",
+ "whyNow": "It is short, cool and unsettling, the classic novel of the absurd. It forces readers to ask what we expect from other people's feelings, and why. Modern readers also notice that the murdered man is never named, which Kamel Daoud answered in a 2013 novel.",
+ "setting": {
+  "place": "Algiers, French Algeria",
+  "time": "A few weeks in the late 1930s, then a year in prison"
+ },
+ "themes": [
+  "The absurd",
+  "Indifference",
+  "Justice",
+  "Death",
+  "Colonialism"
+ ],
+ "kids": {
+  "ages": "Alone from 16",
+  "short": "16 and up",
+  "mode": "For adults and older teens.",
+  "notes": [
+   "A murder, and a neighbor who beats his girlfriend.",
+   "The book ends with Meursault awaiting execution."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "Did you dislike Meursault, or just not understand him?",
+    "What did you make of the last page?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "Is Meursault condemned for murder or for not crying at his mother's funeral?",
+    "Why does the murdered man have no name?",
+    "Meursault refuses to lie about his feelings. Is that a virtue?",
+    "What does he discover in his last night?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "Which feelings is your family expected to show in public?",
+    "When have you been judged for the wrong thing?",
+    "What gives your life meaning when nothing seems to?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Is Meursault a monster, a saint, or just honest?"
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "The Stranger (editions)",
+   "url": "https://openlibrary.org/works/OL1230613W",
+   "by": "Open Library"
+  },
+  {
+   "label": "The Stranger (facts)",
+   "url": "https://www.wikidata.org/wiki/Q163297",
+   "by": "Wikidata"
+  }
+ ],
+ "sources": [
+  {
+   "label": "The stranger /",
+   "url": "https://babel.hathitrust.org/cgi/pt?id=mdp.39015066072961",
+   "by": "HathiTrust"
+  }
+ ],
+ "credits": [
+  "Drafted with AI for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-10",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}

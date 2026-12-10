@@ -1,0 +1,81 @@
+{
+ "slug": "beezus-and-ramona",
+ "version": "0.1.0",
+ "updated": "2026-12-10",
+ "summary": "Nine-year-old Beatrice, called Beezus, loves her four-year-old sister Ramona but sometimes cannot stand her: Ramona drags a toy duck on a string, scribbles in a library book, invites her whole nursery class to a party and puts eggs in places eggs should not go. Beezus worries that she doesn't always love her sister.",
+ "whyNow": "It is the first Ramona book and a perfect story about sibling feelings, told with Beverly Cleary's warmth and humor. It reassures children that annoyance and love can live together, and it reminds parents what it feels like to be the oldest.",
+ "setting": {
+  "place": "Klickitat Street, Portland, Oregon",
+  "time": "A few months, 1950s"
+ },
+ "themes": [
+  "Siblings",
+  "Family",
+  "Feelings",
+  "Childhood",
+  "Humor"
+ ],
+ "kids": {
+  "ages": "Read aloud from 5, alone from 7",
+  "short": "5 and up",
+  "mode": "A read-aloud for siblings to share.",
+  "notes": [
+   "Nothing to worry about."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "Are you a Beezus or a Ramona?",
+    "Which Ramona disaster was best?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "Is it wrong for Beezus not to love Ramona all the time?",
+    "What does Beezus learn from her mother and Aunt Beatrice about sisters?",
+    "Why does Ramona do the things she does?",
+    "How does Cleary make everyday life feel like an adventure?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "What did you and your siblings fight about?",
+    "How do you help an older child who is tired of a younger one?",
+    "What should a family do with feelings it doesn't like?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Why do Cleary's books still feel true?"
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "Beezus and Ramona (editions)",
+   "url": "https://openlibrary.org/works/OL151996W",
+   "by": "Open Library"
+  },
+  {
+   "label": "Beezus and Ramona (facts)",
+   "url": "https://www.wikidata.org/wiki/Q4880234",
+   "by": "Wikidata"
+  }
+ ],
+ "sources": [],
+ "credits": [
+  "Drafted with AI for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-10",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}

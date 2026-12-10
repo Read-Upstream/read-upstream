@@ -1,0 +1,78 @@
+{
+ "slug": "the-brothers-karamazov",
+ "version": "0.1.0",
+ "updated": "2026-12-10",
+ "summary": "Fyodor Karamazov, a coarse and greedy landowner, is murdered, and suspicion falls on one of his sons: Dmitri, passionate and reckless, who fought him over money and a woman; Ivan, a brilliant skeptic; or Alyosha, a gentle novice monk. Their illegitimate half-brother Smerdyakov, the cook, is never far away.",
+ "whyNow": "It is Dostoevsky's last and greatest novel: a murder mystery wrapped around the deepest questions about God, freedom, suffering and love. It is long, but its famous chapters, 'Rebellion' and 'The Grand Inquisitor', are among the most argued-over pages in literature.",
+ "setting": {
+  "place": "Skotoprigonyevsk, a small Russian town",
+  "time": "1860s"
+ },
+ "themes": [
+  "Faith and doubt",
+  "Fathers and sons",
+  "Freedom",
+  "Guilt",
+  "Suffering",
+  "Love"
+ ],
+ "kids": {
+  "ages": "Alone from 17",
+  "short": "17 and up",
+  "mode": "For adults; a club might spend two or three meetings.",
+  "notes": [
+   "A murder and a suicide.",
+   "Ivan describes cruelty to children in harrowing detail to argue against God."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "Which brother are you most like?",
+    "Did you guess who did it?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "Ivan says if there is no God, everything is permitted. What does the novel do with that idea?",
+    "Is the Grand Inquisitor right that people want bread and authority more than freedom?",
+    "Who is responsible for the murder: the one who did it, the one who wished it, or the one who gave permission?",
+    "Alyosha's speech to the boys at the end is about memory. Why end there?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "What did your father give you, and what did you have to overcome?",
+    "Where do you stand on Ivan's question about suffering children?",
+    "What good memory from childhood do you hope will save your kids?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Is it worth the length?"
+   ]
+  }
+ ],
+ "further": [],
+ "sources": [
+  {
+   "label": "The Brothers Karamazov, ebook #28054",
+   "url": "https://www.gutenberg.org/ebooks/28054",
+   "by": "Project Gutenberg"
+  }
+ ],
+ "credits": [
+  "Drafted with AI for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-10",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}
