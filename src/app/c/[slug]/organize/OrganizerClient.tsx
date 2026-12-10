@@ -895,6 +895,7 @@ function Details({ auth, view, setView }: { auth: Auth; view: OrganizerView; set
   const [listed, setListed] = useState(view.listed);
   const [meets, setMeets] = useState<Meets>({ virtual: c.virtual, video: view.videoUrl ?? "", tz: c.time_zone ?? "" });
   const [openSignup, setOpenSignup] = useState(c.open_signup);
+  const [timeFormat, setTimeFormat] = useState<"12h" | "24h">(c.time_format);
   const set = (k: keyof typeof f) => (e: React.ChangeEvent<HTMLInputElement | HTMLTextAreaElement | HTMLSelectElement>) =>
     setF((x) => ({ ...x, [k]: k === "weekday" ? Number(e.target.value) : e.target.value }));
   const act = useAction(auth, setView);
@@ -915,6 +916,7 @@ function Details({ auth, view, setView }: { auth: Auth; view: OrganizerView; set
             format: f.format.split("\n"),
             listed,
             open_signup: openSignup,
+            time_format: timeFormat,
             ...meetsInput(meets),
             ...(meets.virtual ? { place: undefined } : {}),
             ...(meets.virtual ? {} : { address }),
@@ -985,6 +987,19 @@ function Details({ auth, view, setView }: { auth: Auth; view: OrganizerView; set
             </select>
           </div>
         </div>
+        <fieldset>
+          <legend className="label">Show times as</legend>
+          <div className="mt-1 flex flex-wrap gap-x-6 gap-y-2">
+            <label className="flex cursor-pointer items-center gap-2">
+              <input type="radio" name="tf" checked={timeFormat === "12h"} onChange={() => setTimeFormat("12h")} className="size-4 accent-fg" />
+              12-hour (7:30 PM)
+            </label>
+            <label className="flex cursor-pointer items-center gap-2">
+              <input type="radio" name="tf" checked={timeFormat === "24h"} onChange={() => setTimeFormat("24h")} className="size-4 accent-fg" />
+              24-hour (19:30)
+            </label>
+          </div>
+        </fieldset>
         <div>
           <label htmlFor="cr" className="label">How you choose books <span className="font-normal text-fg-muted">(one per line)</span></label>
           <textarea id="cr" value={f.criteria} onChange={set("criteria")} rows={5} className="field" />

@@ -10,17 +10,17 @@ export function generateStaticParams() {
 
 export const dynamicParams = false;
 
-export async function generateMetadata({ params }: PageProps<"/marathons/[id]">): Promise<Metadata> {
+export async function generateMetadata({ params }: PageProps<"/read-a-thons/[id]">): Promise<Metadata> {
   const { id } = await params;
   const m = getMarathon(id);
   if (!m) return {};
   return {
-    title: `${m.title}: read-aloud marathon`,
+    title: `${m.title}: read-a-thon`,
     description: `Read ${m.title} aloud together, cover to cover. Chunks with done-by times, a pacing calculator and a printable wall chart. Free.`,
   };
 }
 
-export default async function MarathonPage({ params }: PageProps<"/marathons/[id]">) {
+export default async function MarathonPage({ params }: PageProps<"/read-a-thons/[id]">) {
   const { id } = await params;
   const m = getMarathon(id);
   if (!m) notFound();
@@ -30,7 +30,7 @@ export default async function MarathonPage({ params }: PageProps<"/marathons/[id
   return (
     <div className="mx-auto max-w-5xl px-4 py-10">
       <p className="eyebrow print:hidden">
-        <Link href="/marathons" className="hover:underline">Read-aloud marathons</Link>
+        <Link href="/read-a-thons" className="hover:underline">Read-a-thons</Link>
         {m.shelf !== "Scripture" && <> · {m.tradition}</>}
       </p>
       <h1 className="mt-2 text-title print:hidden">{m.title}</h1>
@@ -54,8 +54,8 @@ export default async function MarathonPage({ params }: PageProps<"/marathons/[id
       </dl>
 
       <div className="mt-6 flex flex-wrap gap-3 print:hidden">
-        <Link href={`/marathons/invite?book=${m.id}`} className="btn-primary">Invite people</Link>
-        <Link href="/marathons#playbook" className="btn-secondary">Read the playbook</Link>
+        <Link href={`/read-a-thons/invite?book=${m.id}`} className="btn-primary">Invite people</Link>
+        <Link href="/read-a-thons#playbook" className="btn-secondary">Read the playbook</Link>
       </div>
 
       <div className="mt-10">
@@ -95,7 +95,7 @@ export default async function MarathonPage({ params }: PageProps<"/marathons/[id
             <a href={suggestUrl(m.title)} className="link">Suggest a better split</a> (on GitHub)
           </li>
           <li>
-            <a href={`/marathons/${m.id}.json`} className="link">Download the data</a> for your own tracker or app
+            <a href={`/read-a-thons/${m.id}.json`} className="link">Download the data</a> for your own tracker or app
           </li>
         </ul>
         {m.contributors.length > 0 && <p className="mt-3 text-sm text-fg-muted">With thanks to {m.contributors.join(", ")}.</p>}

@@ -17,7 +17,7 @@ export function UnsubscribeButton({ p, t }: { p: string; t: string }) {
       >
         {pending ? "One moment…" : "Stop club emails"}
       </button>
-      {state === "bad" && <p className="mt-3 text-sm">That link didn&rsquo;t work. Sign in and turn off club emails on My clubs.</p>}
+      {state === "bad" && <p className="mt-3 text-sm">That link didn&rsquo;t work. Sign in and turn off club emails on My Events.</p>}
     </div>
   );
 }

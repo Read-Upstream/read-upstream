@@ -18,6 +18,7 @@ import {
   FREQUENCIES,
   baseSlug,
   formatTime,
+  parseTime,
   isAudience,
   isKidsClub,
   scheduleText,
@@ -177,6 +178,8 @@ export type DetailsInput = {
   time_zone?: string;
   /** Anyone can leave their email on the club page. */
   open_signup?: boolean;
+  /** Show times as "8 PM" or "20:00". */
+  time_format?: "12h" | "24h";
   /** Street address, members only. Required for in-person clubs. */
   address?: { address: string; lat: number | null; lng: number | null; town?: string | null };
 };
@@ -212,6 +215,16 @@ export async function saveDetails(a: Auth, input: DetailsInput): Promise<Result>
   if (input.about !== undefined) patch.about = clean(input.about, 280) || null;
   if (input.town !== undefined) patch.town = clean(input.town, 80) || null;
   if (input.ages !== undefined) patch.ages = isKidsClub(v.chapter.audience) ? clean(input.ages, 40) || null : null;
+  const tf = input.time_format === "24h" || input.time_format === "12h" ? input.time_format : v.chapter.time_format;
+  if (tf !== v.chapter.time_format) {
+    patch.time_format = tf;
+    // Re-write the stored time in the new style, even if the day and time didn't change.
+    const was = parseTime(v.chapter.meeting_time);
+    if (was && input.weekday === undefined && input.time === undefined && !input.noTime) {
+      patch.meeting_time = formatTime(was, tf);
+      if (v.chapter.schedule && v.chapter.meeting_time) patch.schedule = v.chapter.schedule.replace(v.chapter.meeting_time, patch.meeting_time);
+    }
+  }
   if (input.noTime) {
     const f = FREQUENCIES.find((x) => x.id === input.freq) ?? DEFAULT_FREQUENCY;
     patch.schedule = f.label;
@@ -222,8 +235,8 @@ export async function saveDetails(a: Auth, input: DetailsInput): Promise<Result>
     if (!(wd >= 0 && wd <= 6) || !/^\d{2}:\d{2}$/.test(time))
       return { ok: false, error: "Pick a day and a time." };
     const freq = FREQUENCIES.some((f) => f.id === input.freq) ? String(input.freq) : "monthly";
-    patch.schedule = scheduleText(wd, time, freq);
-    patch.meeting_time = formatTime(time);
+    patch.schedule = scheduleText(wd, time, freq, tf);
+    patch.meeting_time = formatTime(time, tf);
   }
   if (input.criteria !== undefined) patch.criteria = cleanLines(input.criteria, 10, 200);
   if (input.format !== undefined) patch.format = cleanLines(input.format, 8, 240);

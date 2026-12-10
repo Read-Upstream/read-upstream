@@ -15,7 +15,7 @@
    "presets": [
     {
      "id": "weekend",
-     "name": "Weekend lock-in",
+     "name": "Weekend read-a-thon",
      "days": [
       {
        "label": "Friday",
@@ -67,6 +67,78 @@
       }
      ],
      "finishMinutes": 30
+    },
+    {
+     "id": "two-long-days",
+     "name": "Two long days",
+     "days": [
+      {
+       "label": "Day 1",
+       "start": "07:00",
+       "end": "22:30"
+      },
+      {
+       "label": "Day 2",
+       "start": "07:00",
+       "end": "22:30"
+      }
+     ],
+     "breaks": [
+      {
+       "after": 5,
+       "label": "Lunch",
+       "minutes": 45
+      },
+      {
+       "after": 12,
+       "label": "Dinner",
+       "minutes": 45
+      }
+     ],
+     "finishMinutes": 20
+    },
+    {
+     "id": "own-1",
+     "name": "Your own times: one day",
+     "days": [
+      {
+       "label": "The day",
+       "start": "09:00",
+       "end": "17:00"
+      }
+     ],
+     "breaks": [
+      {
+       "after": 12,
+       "label": "Lunch",
+       "minutes": 45
+      }
+     ],
+     "finishMinutes": 20
+    },
+    {
+     "id": "own-2",
+     "name": "Your own times: two days",
+     "days": [
+      {
+       "label": "Day 1",
+       "start": "09:00",
+       "end": "17:00"
+      },
+      {
+       "label": "Day 2",
+       "start": "09:00",
+       "end": "17:00"
+      }
+     ],
+     "breaks": [
+      {
+       "after": 6,
+       "label": "Lunch",
+       "minutes": 45
+      }
+     ],
+     "finishMinutes": 20
     }
    ],
    "unit": "verse",
@@ -382,6 +454,78 @@
       }
      ],
      "finishMinutes": 30
+    },
+    {
+     "id": "day-std",
+     "name": "One day",
+     "days": [
+      {
+       "label": "Saturday",
+       "start": "08:30",
+       "end": "18:00"
+      }
+     ],
+     "breaks": [
+      {
+       "after": 7,
+       "label": "Activity",
+       "minutes": 20
+      },
+      {
+       "after": 12,
+       "label": "Lunch",
+       "minutes": 45
+      },
+      {
+       "after": 20,
+       "label": "Activity",
+       "minutes": 20
+      }
+     ],
+     "finishMinutes": 20
+    },
+    {
+     "id": "own-1",
+     "name": "Your own times: one day",
+     "days": [
+      {
+       "label": "The day",
+       "start": "09:00",
+       "end": "17:00"
+      }
+     ],
+     "breaks": [
+      {
+       "after": 11,
+       "label": "Lunch",
+       "minutes": 45
+      }
+     ],
+     "finishMinutes": 20
+    },
+    {
+     "id": "own-2",
+     "name": "Your own times: two days",
+     "days": [
+      {
+       "label": "Day 1",
+       "start": "09:00",
+       "end": "17:00"
+      },
+      {
+       "label": "Day 2",
+       "start": "09:00",
+       "end": "17:00"
+      }
+     ],
+     "breaks": [
+      {
+       "after": 6,
+       "label": "Lunch",
+       "minutes": 45
+      }
+     ],
+     "finishMinutes": 20
     }
    ],
    "unit": "verse",
@@ -612,7 +756,7 @@
    "presets": [
     {
      "id": "weekend",
-     "name": "Weekend lock-in",
+     "name": "Weekend read-a-thon",
      "days": [
       {
        "label": "Friday",
@@ -664,6 +808,78 @@
       }
      ],
      "finishMinutes": 30
+    },
+    {
+     "id": "two-days",
+     "name": "Two full days",
+     "days": [
+      {
+       "label": "Day 1",
+       "start": "08:00",
+       "end": "20:00"
+      },
+      {
+       "label": "Day 2",
+       "start": "08:00",
+       "end": "20:00"
+      }
+     ],
+     "breaks": [
+      {
+       "after": 11,
+       "label": "Lunch",
+       "minutes": 45
+      },
+      {
+       "after": 22,
+       "label": "Dinner",
+       "minutes": 45
+      }
+     ],
+     "finishMinutes": 20
+    },
+    {
+     "id": "own-1",
+     "name": "Your own times: one day",
+     "days": [
+      {
+       "label": "The day",
+       "start": "09:00",
+       "end": "17:00"
+      }
+     ],
+     "breaks": [
+      {
+       "after": 20,
+       "label": "Lunch",
+       "minutes": 45
+      }
+     ],
+     "finishMinutes": 20
+    },
+    {
+     "id": "own-2",
+     "name": "Your own times: two days",
+     "days": [
+      {
+       "label": "Day 1",
+       "start": "09:00",
+       "end": "17:00"
+      },
+      {
+       "label": "Day 2",
+       "start": "09:00",
+       "end": "17:00"
+      }
+     ],
+     "breaks": [
+      {
+       "after": 10,
+       "label": "Lunch",
+       "minutes": 45
+      }
+     ],
+     "finishMinutes": 20
     }
    ],
    "unit": "verse",
@@ -1077,6 +1293,68 @@
       }
      ],
      "finishMinutes": 20
+    },
+    {
+     "id": "evening",
+     "name": "One evening",
+     "days": [
+      {
+       "label": "Evening",
+       "start": "18:00",
+       "end": "21:30"
+      }
+     ],
+     "breaks": [
+      {
+       "after": 5,
+       "label": "Hot cocoa",
+       "minutes": 15
+      }
+     ],
+     "finishMinutes": 15
+    },
+    {
+     "id": "own-1",
+     "name": "Your own times: one day",
+     "days": [
+      {
+       "label": "The day",
+       "start": "09:00",
+       "end": "17:00"
+      }
+     ],
+     "breaks": [
+      {
+       "after": 4,
+       "label": "Lunch",
+       "minutes": 45
+      }
+     ],
+     "finishMinutes": 20
+    },
+    {
+     "id": "own-2",
+     "name": "Your own times: two days",
+     "days": [
+      {
+       "label": "Day 1",
+       "start": "09:00",
+       "end": "17:00"
+      },
+      {
+       "label": "Day 2",
+       "start": "09:00",
+       "end": "17:00"
+      }
+     ],
+     "breaks": [
+      {
+       "after": 2,
+       "label": "Lunch",
+       "minutes": 45
+      }
+     ],
+     "finishMinutes": 20
     }
    ],
    "unit": "verse",
@@ -1204,6 +1482,49 @@
       }
      ],
      "finishMinutes": 15
+    },
+    {
+     "id": "own-1",
+     "name": "Your own times: one day",
+     "days": [
+      {
+       "label": "The day",
+       "start": "09:00",
+       "end": "17:00"
+      }
+     ],
+     "breaks": [
+      {
+       "after": 2,
+       "label": "Lunch",
+       "minutes": 45
+      }
+     ],
+     "finishMinutes": 20
+    },
+    {
+     "id": "own-2",
+     "name": "Your own times: two days",
+     "days": [
+      {
+       "label": "Day 1",
+       "start": "09:00",
+       "end": "17:00"
+      },
+      {
+       "label": "Day 2",
+       "start": "09:00",
+       "end": "17:00"
+      }
+     ],
+     "breaks": [
+      {
+       "after": 1,
+       "label": "Lunch",
+       "minutes": 45
+      }
+     ],
+     "finishMinutes": 20
     }
    ],
    "unit": "paragraph",
@@ -1300,6 +1621,73 @@
        "after": 9,
        "label": "Activity",
        "minutes": 20
+      }
+     ],
+     "finishMinutes": 20
+    },
+    {
+     "id": "two-evenings",
+     "name": "Two evenings",
+     "days": [
+      {
+       "label": "Evening 1",
+       "start": "18:00",
+       "end": "21:30"
+      },
+      {
+       "label": "Evening 2",
+       "start": "18:00",
+       "end": "21:30"
+      }
+     ],
+     "breaks": [
+      {
+       "after": 3,
+       "label": "Snack",
+       "minutes": 15
+      }
+     ],
+     "finishMinutes": 20
+    },
+    {
+     "id": "own-1",
+     "name": "Your own times: one day",
+     "days": [
+      {
+       "label": "The day",
+       "start": "09:00",
+       "end": "17:00"
+      }
+     ],
+     "breaks": [
+      {
+       "after": 6,
+       "label": "Lunch",
+       "minutes": 45
+      }
+     ],
+     "finishMinutes": 20
+    },
+    {
+     "id": "own-2",
+     "name": "Your own times: two days",
+     "days": [
+      {
+       "label": "Day 1",
+       "start": "09:00",
+       "end": "17:00"
+      },
+      {
+       "label": "Day 2",
+       "start": "09:00",
+       "end": "17:00"
+      }
+     ],
+     "breaks": [
+      {
+       "after": 3,
+       "label": "Lunch",
+       "minutes": 45
       }
      ],
      "finishMinutes": 20
@@ -1489,6 +1877,78 @@
       }
      ],
      "finishMinutes": 20
+    },
+    {
+     "id": "day-std",
+     "name": "One day",
+     "days": [
+      {
+       "label": "Saturday",
+       "start": "08:30",
+       "end": "18:00"
+      }
+     ],
+     "breaks": [
+      {
+       "after": 3,
+       "label": "Activity",
+       "minutes": 20
+      },
+      {
+       "after": 6,
+       "label": "Lunch",
+       "minutes": 45
+      },
+      {
+       "after": 10,
+       "label": "Activity",
+       "minutes": 20
+      }
+     ],
+     "finishMinutes": 20
+    },
+    {
+     "id": "own-1",
+     "name": "Your own times: one day",
+     "days": [
+      {
+       "label": "The day",
+       "start": "09:00",
+       "end": "17:00"
+      }
+     ],
+     "breaks": [
+      {
+       "after": 6,
+       "label": "Lunch",
+       "minutes": 45
+      }
+     ],
+     "finishMinutes": 20
+    },
+    {
+     "id": "own-2",
+     "name": "Your own times: two days",
+     "days": [
+      {
+       "label": "Day 1",
+       "start": "09:00",
+       "end": "17:00"
+      },
+      {
+       "label": "Day 2",
+       "start": "09:00",
+       "end": "17:00"
+      }
+     ],
+     "breaks": [
+      {
+       "after": 3,
+       "label": "Lunch",
+       "minutes": 45
+      }
+     ],
+     "finishMinutes": 20
     }
    ],
    "unit": "part",
@@ -1617,7 +2077,7 @@
    "presets": [
     {
      "id": "weekend",
-     "name": "Weekend lock-in",
+     "name": "Weekend read-a-thon",
      "days": [
       {
        "label": "Friday",
@@ -1653,6 +2113,112 @@
       }
      ],
      "finishMinutes": 30
+    },
+    {
+     "id": "long-day",
+     "name": "One long day",
+     "days": [
+      {
+       "label": "Saturday",
+       "start": "07:30",
+       "end": "21:30"
+      }
+     ],
+     "breaks": [
+      {
+       "after": 3,
+       "label": "Activity",
+       "minutes": 20
+      },
+      {
+       "after": 5,
+       "label": "Lunch",
+       "minutes": 45
+      },
+      {
+       "after": 8,
+       "label": "Activity",
+       "minutes": 20
+      },
+      {
+       "after": 11,
+       "label": "Dinner",
+       "minutes": 45
+      }
+     ],
+     "finishMinutes": 20
+    },
+    {
+     "id": "fri-sat",
+     "name": "Friday night and Saturday",
+     "days": [
+      {
+       "label": "Friday",
+       "start": "18:00",
+       "end": "21:30"
+      },
+      {
+       "label": "Saturday",
+       "start": "08:30",
+       "end": "18:00"
+      }
+     ],
+     "breaks": [
+      {
+       "after": 8,
+       "label": "Lunch",
+       "minutes": 45
+      },
+      {
+       "after": 11,
+       "label": "Activity",
+       "minutes": 20
+      }
+     ],
+     "finishMinutes": 20
+    },
+    {
+     "id": "own-1",
+     "name": "Your own times: one day",
+     "days": [
+      {
+       "label": "The day",
+       "start": "09:00",
+       "end": "17:00"
+      }
+     ],
+     "breaks": [
+      {
+       "after": 6,
+       "label": "Lunch",
+       "minutes": 45
+      }
+     ],
+     "finishMinutes": 20
+    },
+    {
+     "id": "own-2",
+     "name": "Your own times: two days",
+     "days": [
+      {
+       "label": "Day 1",
+       "start": "09:00",
+       "end": "17:00"
+      },
+      {
+       "label": "Day 2",
+       "start": "09:00",
+       "end": "17:00"
+      }
+     ],
+     "breaks": [
+      {
+       "after": 3,
+       "label": "Lunch",
+       "minutes": 45
+      }
+     ],
+     "finishMinutes": 20
     }
    ],
    "unit": "paragraph",
@@ -1816,6 +2382,78 @@
       }
      ],
      "finishMinutes": 30
+    },
+    {
+     "id": "day",
+     "name": "One day",
+     "days": [
+      {
+       "label": "Saturday",
+       "start": "08:30",
+       "end": "18:00"
+      }
+     ],
+     "breaks": [
+      {
+       "after": 3,
+       "label": "Activity",
+       "minutes": 20
+      },
+      {
+       "after": 6,
+       "label": "Lunch",
+       "minutes": 45
+      },
+      {
+       "after": 10,
+       "label": "Activity",
+       "minutes": 20
+      }
+     ],
+     "finishMinutes": 20
+    },
+    {
+     "id": "own-1",
+     "name": "Your own times: one day",
+     "days": [
+      {
+       "label": "The day",
+       "start": "09:00",
+       "end": "17:00"
+      }
+     ],
+     "breaks": [
+      {
+       "after": 6,
+       "label": "Lunch",
+       "minutes": 45
+      }
+     ],
+     "finishMinutes": 20
+    },
+    {
+     "id": "own-2",
+     "name": "Your own times: two days",
+     "days": [
+      {
+       "label": "Day 1",
+       "start": "09:00",
+       "end": "17:00"
+      },
+      {
+       "label": "Day 2",
+       "start": "09:00",
+       "end": "17:00"
+      }
+     ],
+     "breaks": [
+      {
+       "after": 3,
+       "label": "Lunch",
+       "minutes": 45
+      }
+     ],
+     "finishMinutes": 20
     }
    ],
    "unit": "part",
@@ -1971,6 +2609,49 @@
       }
      ],
      "finishMinutes": 20
+    },
+    {
+     "id": "own-1",
+     "name": "Your own times: one day",
+     "days": [
+      {
+       "label": "The day",
+       "start": "09:00",
+       "end": "17:00"
+      }
+     ],
+     "breaks": [
+      {
+       "after": 4,
+       "label": "Lunch",
+       "minutes": 45
+      }
+     ],
+     "finishMinutes": 20
+    },
+    {
+     "id": "own-2",
+     "name": "Your own times: two days",
+     "days": [
+      {
+       "label": "Day 1",
+       "start": "09:00",
+       "end": "17:00"
+      },
+      {
+       "label": "Day 2",
+       "start": "09:00",
+       "end": "17:00"
+      }
+     ],
+     "breaks": [
+      {
+       "after": 2,
+       "label": "Lunch",
+       "minutes": 45
+      }
+     ],
+     "finishMinutes": 20
     }
    ],
    "unit": "part",
@@ -2104,6 +2785,73 @@
        "after": 8,
        "label": "Activity",
        "minutes": 20
+      }
+     ],
+     "finishMinutes": 20
+    },
+    {
+     "id": "two-evenings",
+     "name": "Two evenings",
+     "days": [
+      {
+       "label": "Evening 1",
+       "start": "18:00",
+       "end": "21:30"
+      },
+      {
+       "label": "Evening 2",
+       "start": "18:00",
+       "end": "21:30"
+      }
+     ],
+     "breaks": [
+      {
+       "after": 3,
+       "label": "Snack",
+       "minutes": 15
+      }
+     ],
+     "finishMinutes": 20
+    },
+    {
+     "id": "own-1",
+     "name": "Your own times: one day",
+     "days": [
+      {
+       "label": "The day",
+       "start": "09:00",
+       "end": "17:00"
+      }
+     ],
+     "breaks": [
+      {
+       "after": 5,
+       "label": "Lunch",
+       "minutes": 45
+      }
+     ],
+     "finishMinutes": 20
+    },
+    {
+     "id": "own-2",
+     "name": "Your own times: two days",
+     "days": [
+      {
+       "label": "Day 1",
+       "start": "09:00",
+       "end": "17:00"
+      },
+      {
+       "label": "Day 2",
+       "start": "09:00",
+       "end": "17:00"
+      }
+     ],
+     "breaks": [
+      {
+       "after": 2,
+       "label": "Lunch",
+       "minutes": 45
       }
      ],
      "finishMinutes": 20
@@ -2250,6 +2998,73 @@
        "after": 9,
        "label": "Dinner",
        "minutes": 30
+      }
+     ],
+     "finishMinutes": 20
+    },
+    {
+     "id": "two-evenings",
+     "name": "Two evenings",
+     "days": [
+      {
+       "label": "Evening 1",
+       "start": "18:00",
+       "end": "21:30"
+      },
+      {
+       "label": "Evening 2",
+       "start": "18:00",
+       "end": "21:30"
+      }
+     ],
+     "breaks": [
+      {
+       "after": 3,
+       "label": "Snack",
+       "minutes": 15
+      }
+     ],
+     "finishMinutes": 20
+    },
+    {
+     "id": "own-1",
+     "name": "Your own times: one day",
+     "days": [
+      {
+       "label": "The day",
+       "start": "09:00",
+       "end": "17:00"
+      }
+     ],
+     "breaks": [
+      {
+       "after": 6,
+       "label": "Lunch",
+       "minutes": 45
+      }
+     ],
+     "finishMinutes": 20
+    },
+    {
+     "id": "own-2",
+     "name": "Your own times: two days",
+     "days": [
+      {
+       "label": "Day 1",
+       "start": "09:00",
+       "end": "17:00"
+      },
+      {
+       "label": "Day 2",
+       "start": "09:00",
+       "end": "17:00"
+      }
+     ],
+     "breaks": [
+      {
+       "after": 3,
+       "label": "Lunch",
+       "minutes": 45
       }
      ],
      "finishMinutes": 20

@@ -20,6 +20,8 @@ export type Chapter = {
   time_zone: string | null;
   /** Anyone can leave their email on the club page to hear when it starts or to join. */
   open_signup: boolean;
+  /** How the club's times show: "8 PM" (12h, default) or "20:00" (24h). */
+  time_format: "12h" | "24h";
 };
 
 export type Results = {

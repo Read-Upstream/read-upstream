@@ -522,7 +522,7 @@ export default async function Home() {
               {marathons.length > 0 && (
                 <p className="mt-2 flex items-center justify-center gap-2 text-sm text-fg-muted">
                   <svg width="14" height="14" viewBox="-10 -10 20 20" aria-hidden="true"><circle r="8" fill="var(--surface)" stroke="var(--fg)" strokeWidth="2" /><circle r="4" fill="var(--accent)" /></svg>
-                  Reading marathon
+                  Read-a-thon
                 </p>
               )}
 
@@ -576,7 +576,7 @@ export default async function Home() {
               {marathons.length > 0 && (
                 <details className="group mt-6 rounded-lg border border-line bg-surface">
                   <summary className="flex min-h-12 cursor-pointer list-none items-center justify-between gap-3 px-4 font-semibold [&::-webkit-details-marker]:hidden">
-                    Reading marathons ({marathons.length})
+                    Read-a-thons ({marathons.length})
                     <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true" className="transition-transform group-open:rotate-180"><path d="M6 9l6 6 6-6" /></svg>
                   </summary>
                   <ul className="divide-y divide-line border-t border-line px-4">
@@ -584,7 +584,7 @@ export default async function Home() {
                       <li key={m.slug ?? `${m.marathonId}-${i}`} className="flex flex-wrap items-baseline justify-between gap-x-4 gap-y-1 py-3">
                         <div className="min-w-0">
                           {m.slug ? (
-                            <Link href={`/marathons/e/${m.slug}`} className="serif text-lg hover:underline">{m.title}</Link>
+                            <Link href={`/read-a-thons/e/${m.slug}`} className="serif text-lg hover:underline">{m.title}</Link>
                           ) : (
                             <span className="serif text-lg">{m.title}</span>
                           )}
@@ -595,7 +595,7 @@ export default async function Home() {
                     ))}
                   </ul>
                   <p className="border-t border-line px-4 py-3 text-sm">
-                    <Link href="/marathons" className="link">Plan a reading marathon</Link>
+                    <Link href="/read-a-thons" className="link">Plan a read-a-thon</Link>
                   </p>
                 </details>
               )}
@@ -674,11 +674,11 @@ export default async function Home() {
             <p className="eyebrow">Also free</p>
             <h2 id="marathons-h" className="mt-1 text-headline">Read a whole book aloud, together</h2>
             <p className="mt-2 max-w-2xl">
-              The lists help you choose what to read. A read-aloud marathon is how you read one thing all the way through: a group, one
+              The lists help you choose what to read. A read-a-thon is how you read one thing all the way through: a group, one
               voice at a time, cover to cover in a day or a weekend. Plans with done-by times, a pacing calculator and invites.
             </p>
           </div>
-          <Link href="/marathons" className="btn-secondary justify-self-start sm:justify-self-end">See the marathons</Link>
+          <Link href="/read-a-thons" className="btn-secondary justify-self-start sm:justify-self-end">See the read-a-thons</Link>
         </div>
       </section>
 

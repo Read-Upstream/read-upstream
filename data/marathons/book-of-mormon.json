@@ -150,7 +150,7 @@
   "presets": [
     {
       "id": "weekend",
-      "name": "Weekend lock-in",
+      "name": "Weekend read-a-thon",
       "days": [
         {
           "label": "Friday",

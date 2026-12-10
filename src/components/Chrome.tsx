@@ -14,8 +14,7 @@ export function Header() {
         </Link>
         <nav className="flex items-center gap-4 text-sm font-semibold whitespace-nowrap">
           <Link href="/lists" className="text-fg hover:underline">Book lists</Link>
-          <Link href="/marathons" className="hidden text-fg hover:underline sm:inline">Marathons</Link>
-          <Link href="/about" className="hidden text-fg hover:underline sm:inline">About</Link>
+          <Link href="/read-a-thons" className="hidden text-fg hover:underline sm:inline">Read-a-thons</Link>
           <AccountLink />
           <ThemeToggle />
         </nav>
@@ -45,7 +44,7 @@ export function Footer() {
             <Link href="/bring" className="text-on-band underline">Bring your club</Link>
             <Link href="/clubs" className="text-on-band underline">What clubs are reading</Link>
             <Link href="/lists" className="text-on-band underline">Book lists</Link>
-            <Link href="/marathons" className="text-on-band underline">Read-aloud marathons</Link>
+            <Link href="/read-a-thons" className="text-on-band underline">Read-a-thons</Link>
             <Link href="/c/provo-dads" className="text-on-band underline">Provo book club</Link>
             <Link href="/about" className="text-on-band underline">About</Link>
             <Link href="/home-screen" className="text-on-band underline">Add to home screen</Link>

@@ -61,7 +61,7 @@ export function EventForm({
       if (r.status === "ok") {
         if (edit) return onSaved?.();
         rememberKey(`marathon:${r.slug}`, r.key);
-        router.push(`/marathons/e/${r.slug}/organize?k=${encodeURIComponent(r.key)}&new=1`);
+        router.push(`/read-a-thons/e/${r.slug}/organize?k=${encodeURIComponent(r.key)}&new=1`);
       } else {
         document.getElementById(`f-${r.field ?? "top"}`)?.scrollIntoView({ block: "center" });
       }
@@ -107,6 +107,19 @@ export function EventForm({
             </fieldset>
           ))}
         </div>
+        <fieldset>
+          <legend className="label">Show times as</legend>
+          <div className="mt-1 flex flex-wrap gap-x-6 gap-y-2">
+            <label className="flex cursor-pointer items-center gap-2">
+              <input type="radio" name="timeFormat" value="12h" defaultChecked={d?.timeFormat !== "24h"} className="size-4 accent-fg" />
+              12-hour (5:00 PM)
+            </label>
+            <label className="flex cursor-pointer items-center gap-2">
+              <input type="radio" name="timeFormat" value="24h" defaultChecked={d?.timeFormat === "24h"} className="size-4 accent-fg" />
+              24-hour (17:00)
+            </label>
+          </div>
+        </fieldset>
         <p className="text-sm text-fg-muted">You can fine-tune breaks and print the wall chart from the book&rsquo;s page once you&rsquo;ve set a date.</p>
       </fieldset>
 

@@ -57,7 +57,7 @@ export const TOPICS = [
   { id: "books", label: "Books I finish", on: true },
   { id: "meetings", label: "My RSVPs and the meetings I went to", on: true },
   { id: "hosting", label: "Meetings I host", on: true },
-  { id: "marathons", label: "Read-aloud marathons I reply to", on: true },
+  { id: "marathons", label: "Read-a-thons I reply to", on: true },
   { id: "reviews", label: "My star ratings and reviews", on: false },
   { id: "questions", label: "Discussion questions I write", on: false },
 ] as const;
@@ -830,7 +830,7 @@ export async function trackMarathonReply(slug: string, dates: Record<string, "ye
         slug: e.slug,
         name: e.details.group,
         book: book ? { id: book.id, title: book.title } : { id: e.details.marathonId, title: null },
-        url: `${siteUrl()}/marathons/e/${e.slug}`,
+        url: `${siteUrl()}/read-a-thons/e/${e.slug}`,
         date: e.finalDate,
       },
       answer,
