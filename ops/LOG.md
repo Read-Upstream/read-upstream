@@ -93,3 +93,7 @@ Newest first. One line per change that visitors can see, plus setup milestones.
 - My Events: an organizer's club card opens the dashboard and shows a Dashboard button; organizer clubs are listed first.
 - Club page: organizers see a "You organize this club" bar with Dashboard and Organizer tools buttons.
 - Migration 0033 links Jordan's account as organizer of provo-dads and read-upstream-parents, and of the two Sundance read-a-thons.
+## 2026-12-10 Homepage bottom bands
+- Read-a-thons band is navy and the "Start a book club" band is white, and one current runs through both with no break at the seam.
+- The cream strip between the last band and the footer is gone (the homepage cancels the footer's top margin).
+- Map current now moves at the same on-screen speed as the hero and band currents (about 28px a second; was about 8). The map itself stays still.
