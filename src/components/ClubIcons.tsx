@@ -151,6 +151,17 @@ export function PinIcon({ size = 24 }: { size?: number }) {
   );
 }
 
+/** Online clubs: a video camera. */
+export function VideoIcon({ size = 24 }: { size?: number }) {
+  return (
+    <Svg size={size}>
+      <rect x={6} y={14} width={26} height={20} rx={4} />
+      <path d="M32 21 L42 15 V33 L32 27 Z" />
+      <circle cx={13} cy={21} r={2.5} fill={SALMON} stroke={SALMON} />
+    </Svg>
+  );
+}
+
 export function KeyIcon({ size = 24 }: { size?: number }) {
   return (
     <Svg size={size}>

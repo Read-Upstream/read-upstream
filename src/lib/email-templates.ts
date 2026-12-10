@@ -17,6 +17,9 @@ export type TemplateMeeting = {
   time: string | null;
   place: string | null;
   host: string | null;
+  /** Online clubs: the club meets by video call. `video` is the link, if set. */
+  online?: boolean;
+  video?: string | null;
 };
 
 export type TemplateData = {
@@ -37,7 +40,8 @@ export type Template = { kind: TemplateKind; label: string; subject: string; bod
 const first = (name: string) => name.trim().split(/\s+/)[0] || name;
 const book = (m: TemplateMeeting | null) => (m?.title ? `${m.title}${m.author ? ` by ${m.author}` : ""}` : "[book]");
 const when = (m: TemplateMeeting | null) => (m ? `${formatDate(m.date)}${m.time ? `, ${m.time}` : ""}` : "[date]");
-const where = (m: TemplateMeeting | null) => (m?.place ? ` at ${m.place}` : "");
+const where = (m: TemplateMeeting | null) =>
+  m?.online ? ` online${m.video ? ` (video call: ${m.video})` : ""}` : m?.place ? ` at ${m.place}` : "";
 const meetingUrl = (d: TemplateData, m: TemplateMeeting | null) => (m ? `${d.clubUrl}/m/${m.number}` : d.clubUrl);
 
 export function buildTemplate(kind: TemplateKind, d: TemplateData): Template {
@@ -63,7 +67,7 @@ export function buildTemplate(kind: TemplateKind, d: TemplateData): Template {
     case "details": {
       const lines = [
         `When: ${when(n)}`,
-        `Where: ${n?.place ?? "[place]"}`,
+        n?.online ? `Where: Online${n.video ? `, ${n.video}` : ""}` : `Where: ${n?.place ?? "[place]"}`,
         n?.host ? `Host: ${n.host}` : null,
         n?.title ? `Book: ${book(n)}` : null,
       ].filter(Boolean);

@@ -35,12 +35,13 @@ export default async function Join({ params, searchParams }: PageProps<"/c/[slug
           <p className="text-fg-muted">
             {AUDIENCE_LABEL[c.audience]}
             {c.schedule ? ` · ${c.schedule}` : ""}
+            {c.virtual ? " · Online" : ""}
           </p>
         </div>
       </div>
       {next && (
         <div className="card mt-6 p-4">
-          <MeetingHeader m={next} time={c.meeting_time} />
+          <MeetingHeader m={next} time={c.meeting_time} tz={c.virtual ? c.time_zone : null} />
         </div>
       )}
 
@@ -54,7 +55,8 @@ export default async function Join({ params, searchParams }: PageProps<"/c/[slug
         <div className="mt-6">
           <p>
             Signed in as <b>{me.name}</b>. As a member you can propose books
-            {raw.who_can_invite === "members" ? ", invite friends" : ""} and see who else is in the club.
+            {raw.who_can_invite === "members" ? ", invite friends" : ""} and see who else is in the club
+            {c.virtual ? ". You'll also get the video call link" : ""}.
           </p>
           <JoinButton slug={slug} code={code} name={c.name} />
         </div>

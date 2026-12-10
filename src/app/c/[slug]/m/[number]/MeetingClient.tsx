@@ -24,8 +24,10 @@ type Props = {
   questions: Question[];
   starters: string[];
   members: { id: string; name: string }[];
-  details: { place: string; start_time: string; host_id: string | null };
-  defaults: { place: string; time: string };
+  details: { place: string; start_time: string; host_id: string | null; video_url: string };
+  defaults: { place: string; time: string; video_url: string };
+  /** Online club: a video link instead of a place. */
+  virtual: boolean;
 };
 
 const LABEL: Record<Answer, string> = { yes: "I'm coming", maybe: "Maybe", no: "Can't make it" };
@@ -209,8 +211,9 @@ function QuestionItem({ q, mine, canRun, onChange }: { q: Question; mine: boolea
   );
 }
 
-function DetailsCard({ slug, number, isOrganizer, members, details, defaults }: Props) {
+function DetailsCard({ slug, number, isOrganizer, members, details, defaults, virtual }: Props) {
   const [place, setPlace] = useState(details.place);
+  const [video, setVideo] = useState(details.video_url);
   const [time, setTime] = useState(details.start_time);
   const [host, setHost] = useState(details.host_id ?? "");
   const [saved, setSaved] = useState(false);
@@ -219,22 +222,39 @@ function DetailsCard({ slug, number, isOrganizer, members, details, defaults }: 
   return (
     <section className="card p-5" aria-labelledby="details">
       <h2 id="details" className="text-subheading">Meeting details</h2>
-      <p className="mt-1 text-sm text-fg-muted">Only for this meeting. Leave blank to use the club&rsquo;s usual place and time.</p>
+      <p className="mt-1 text-sm text-fg-muted">Only for this meeting. Leave blank to use the club&rsquo;s usual {virtual ? "video link" : "place"} and time.</p>
       <form
         className="mt-4 space-y-4"
         onSubmit={(e) => {
           e.preventDefault();
           setSaved(false);
           run(
-            () => saveMeetingDetails(slug, number, { place, start_time: time, ...(isOrganizer ? { host_id: host || null } : {}) }),
+            () => saveMeetingDetails(slug, number, { ...(virtual ? { video_url: video } : { place }), start_time: time, ...(isOrganizer ? { host_id: host || null } : {}) }),
             () => setSaved(true),
           );
         }}
       >
-        <div>
-          <label htmlFor="mplace" className="label">Place</label>
-          <input id="mplace" value={place} onChange={(e) => setPlace(e.target.value)} placeholder={defaults.place} maxLength={160} className="field" />
-        </div>
+        {virtual ? (
+          <div>
+            <label htmlFor="mvideo" className="label">Video call link</label>
+            <input
+              id="mvideo"
+              type="url"
+              inputMode="url"
+              value={video}
+              onChange={(e) => setVideo(e.target.value)}
+              placeholder={defaults.video_url || "https://zoom.us/j/…"}
+              maxLength={500}
+              className="field"
+            />
+            <p className="mt-1 text-sm text-fg-muted">Only if this meeting uses a different link. Members see it; the public never does.</p>
+          </div>
+        ) : (
+          <div>
+            <label htmlFor="mplace" className="label">Place</label>
+            <input id="mplace" value={place} onChange={(e) => setPlace(e.target.value)} placeholder={defaults.place} maxLength={160} className="field" />
+          </div>
+        )}
         <div>
           <label htmlFor="mtime" className="label">Start time</label>
           <input id="mtime" value={time} onChange={(e) => setTime(e.target.value)} placeholder={defaults.time || "10 AM"} maxLength={20} className="field w-40" />
@@ -248,7 +268,7 @@ function DetailsCard({ slug, number, isOrganizer, members, details, defaults }: 
                 <option key={m.id} value={m.id}>{m.name}</option>
               ))}
             </select>
-            <p className="mt-1 text-sm text-fg-muted">The host can change this meeting&rsquo;s place, time and questions.</p>
+            <p className="mt-1 text-sm text-fg-muted">The host can change this meeting&rsquo;s {virtual ? "video link" : "place"}, time and questions.</p>
           </div>
         )}
         {error && <p role="alert" className="font-semibold">{error}</p>}

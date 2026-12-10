@@ -39,7 +39,9 @@ export async function withExtras(v: OrganizerView): Promise<OrganizerData> {
     const host = members.find((x) => x.id === details.host_id)?.name ?? null;
     const missing = [
       !m.book_title && "a book",
-      !(details.place ?? v.chapter.place) && "a place",
+      v.chapter.virtual
+        ? !(details.video_url ?? v.videoUrl) && "a video call link"
+        : !(details.place ?? v.chapter.place) && "a place",
       !(details.start_time ?? v.chapter.meeting_time) && "a start time",
     ].filter(Boolean) as string[];
     next = { number: m.number, yes: count.yes, people: count.people, maybe: count.maybe, host, missing };

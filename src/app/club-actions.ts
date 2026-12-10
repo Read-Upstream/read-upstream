@@ -23,6 +23,7 @@ import {
   suggestName,
 } from "@/lib/clubs";
 import { lookupBook } from "@/lib/covers";
+import { cleanVideoUrl, isTimeZone } from "@/lib/where";
 import { UNDATED, addDays, isUndated, isValidISODate, todayISO } from "@/lib/dates";
 import booksData from "@/data/books.json";
 
@@ -64,10 +65,13 @@ export async function startClub(_prev: StartState, form: FormData): Promise<Star
   const existing = form.get("kind") === "existing";
   const name = clean(form.get("name"), 80);
   const founded = monthToDate(clean(form.get("founded"), 7));
+  const virtual = form.get("meets") === "online";
+  const tz = clean(form.get("tz"), 64);
 
   if (!isAudience(audience)) return { status: "error", field: "audience", message: "Choose who the club is for." };
   if (existing && name.length < 3) return { status: "error", field: "name", message: "Add your club's name, as you call it." };
-  if (town.length < 2) return { status: "error", field: "town", message: "Add your town, like “Provo, Utah”." };
+  // Online clubs can be from anywhere; the town is optional.
+  if (!virtual && town.length < 2) return { status: "error", field: "town", message: "Add your town, like “Provo, Utah”." };
   if (zip && !/^\d{5}$/.test(zip)) return { status: "error", field: "zip", message: "Zip code should be 5 digits." };
   if (email && !/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(email))
     return { status: "error", field: "email", message: "Please check your email address." };
@@ -80,16 +84,18 @@ export async function startClub(_prev: StartState, form: FormData): Promise<Star
 
   try {
     const r = await createClub({
-      name: existing ? name : suggestName(audience, town),
+      name: existing ? name : suggestName(audience, town, virtual),
       audience,
-      town,
+      town: town || null,
+      virtual,
+      time_zone: virtual && isTimeZone(tz) ? tz : null,
       ages: isKidsClub(audience) ? ages || null : null,
       // A club that already meets has its own ways; it can add them later instead of inheriting ours.
       criteria: existing ? [] : CRITERIA_SUGGESTIONS[audience].slice(0, 3),
       format: existing ? [] : FORMAT_DEFAULTS[audience],
       founded: existing ? founded : null,
       existing,
-      baseSlug: baseSlug(audience, town),
+      baseSlug: baseSlug(audience, town, virtual),
       zip: zip || null,
       email: email || null,
       ip_hash: await ipHash(),
@@ -140,6 +146,11 @@ export type DetailsInput = {
   listed?: boolean;
   /** No set day or time: the schedule is just how often ("About once a month"). */
   noTime?: boolean;
+  /** Meets online instead of in person. */
+  virtual?: boolean;
+  /** Online clubs: the video call link (required) and time zone. */
+  video_url?: string;
+  time_zone?: string;
 };
 
 export async function saveDetails(a: Auth, input: DetailsInput): Promise<Result> {
@@ -152,6 +163,24 @@ export async function saveDetails(a: Auth, input: DetailsInput): Promise<Result>
     patch.name = name;
   }
   if (input.place !== undefined) patch.place = clean(input.place, 120) || null;
+  const virtual = input.virtual ?? v.chapter.virtual;
+  if (input.virtual !== undefined) patch.virtual = Boolean(input.virtual);
+  if (virtual) {
+    // An online club always has a link members can click.
+    if (input.video_url !== undefined || input.virtual) {
+      const url = cleanVideoUrl(input.video_url ?? v.videoUrl);
+      if (!url) return { ok: false, error: "Add your video call link, like https://zoom.us/j/123456789 or https://meet.google.com/abc-defg-hij." };
+      patch.video_url = url;
+    }
+    if (input.time_zone !== undefined) {
+      if (!isTimeZone(input.time_zone)) return { ok: false, error: "Choose your club's time zone." };
+      patch.time_zone = input.time_zone;
+    }
+    // A club is in person or online, never both: no place for an online club.
+    if (input.virtual) patch.place = null;
+  } else if (input.virtual === false) {
+    patch.video_url = null;
+  }
   if (input.about !== undefined) patch.about = clean(input.about, 280) || null;
   if (input.town !== undefined) patch.town = clean(input.town, 80) || null;
   if (input.ages !== undefined) patch.ages = isKidsClub(v.chapter.audience) ? clean(input.ages, 40) || null : null;

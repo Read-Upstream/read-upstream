@@ -1,13 +1,14 @@
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import type { Metadata } from "next";
-import { getChapter } from "@/lib/db";
+import { chapterPrivate, getChapter } from "@/lib/db";
+import { videoLabel } from "@/lib/where";
 import { currentPerson, membersOf, roleIn } from "@/lib/members";
 import { STARTER_QUESTIONS, attendanceFor, detailsFor, headCount, questionsFor, reviewsFor, rsvpsFor } from "@/lib/meetings";
 import { isKidsClub } from "@/lib/clubs";
 import { isUndated, todayISO } from "@/lib/dates";
 import { MeetingHeader, MeetingRecord } from "@/components/MeetingCard";
-import { CalendarIcon, PinIcon } from "@/components/ClubIcons";
+import { CalendarIcon, PinIcon, VideoIcon } from "@/components/ClubIcons";
 import { RecordOpener } from "../../RecordOpener";
 import { MeetingClient } from "./MeetingClient";
 import { bookByTitle, slugify } from "@/lib/books";
@@ -45,8 +46,10 @@ export default async function MeetingPage({ params }: PageProps<"/c/[slug]/m/[nu
   const isToday = m.date === today;
   const details = (await detailsFor([m.id]))[m.id];
   const role = me ? await roleIn(c.id, me.id) : null;
-  const place = details.place ?? c.place;
+  const place = c.virtual ? null : details.place ?? c.place;
   const time = details.start_time ?? c.meeting_time;
+  // Online clubs: the call link is for members only.
+  const video = c.virtual && role ? details.video_url ?? (await chapterPrivate(slug))?.videoUrl ?? null : null;
 
   const member =
     me && role
@@ -82,16 +85,34 @@ export default async function MeetingPage({ params }: PageProps<"/c/[slug]/m/[nu
       <p className="eyebrow mt-4">{past ? "Past meeting" : isToday ? "Today" : "Upcoming meeting"}</p>
 
       <section className="card mt-2 p-5">
-        <MeetingHeader m={m} time={time} big />
-        {(place || host) && <ul className="mt-4 space-y-1.5">
+        <MeetingHeader m={m} time={time} tz={c.virtual ? c.time_zone : null} big />
+        {(place || host || c.virtual) && <ul className="mt-4 space-y-1.5">
           {place && (
             <li className="flex items-center gap-2">
               <PinIcon size={22} />
               <span>{place}</span>
             </li>
           )}
+          {c.virtual && (
+            <li className="flex items-center gap-2">
+              <VideoIcon size={22} />
+              <span>
+                Online, by video call
+                {!role && !past && <span className="text-fg-muted"> · Members get the link</span>}
+              </span>
+            </li>
+          )}
           {host && <li className="text-sm text-fg-muted">Hosted by {host.name}</li>}
         </ul>}
+        {video && !past && (
+          <a href={video} target="_blank" rel="noopener noreferrer" className={`${isToday ? "btn-primary" : "btn-secondary"} mt-4 mr-2 gap-2`}>
+            <VideoIcon size={20} />
+            {videoLabel(video)}
+          </a>
+        )}
+        {c.virtual && role && !video && !past && (
+          <p className="mt-4 text-sm text-fg-muted">The video link isn&rsquo;t set yet. Ask the organizer to add it.</p>
+        )}
         {!past && !isUndated(m.date) && (
           <a href={`/c/${c.slug}/m/${m.number}/calendar`} className="btn-secondary mt-4 gap-2">
             <CalendarIcon size={20} />
@@ -124,8 +145,9 @@ export default async function MeetingPage({ params }: PageProps<"/c/[slug]/m/[nu
           questions={member.questions}
           starters={startersFor(m.book_title)}
           members={member.members}
-          details={{ place: details.place ?? "", start_time: details.start_time ?? "", host_id: details.host_id }}
-          defaults={{ place: c.place ?? "", time: c.meeting_time ?? "" }}
+          details={{ place: details.place ?? "", start_time: details.start_time ?? "", host_id: details.host_id, video_url: details.video_url ?? "" }}
+          defaults={{ place: c.place ?? "", time: c.meeting_time ?? "", video_url: c.virtual ? (await chapterPrivate(slug))?.videoUrl ?? "" : "" }}
+          virtual={c.virtual}
         />
       ) : (
         <p className="card mt-6 p-5">

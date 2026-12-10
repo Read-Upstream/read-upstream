@@ -90,7 +90,7 @@ export default async function ClubsPage() {
                   </div>
                   <p className="serif mt-2 text-heading leading-tight text-fg">{c.name}</p>
                   <p className="text-sm text-fg-muted">
-                    {[c.town ? cityOf(c.town) : null, c.founded ? `since ${monthLabel(c.founded)}` : null, `${past.length} ${past.length === 1 ? "book" : "books"}`]
+                    {[c.virtual ? "Online" : c.town ? cityOf(c.town) : null, c.founded ? `since ${monthLabel(c.founded)}` : null, `${past.length} ${past.length === 1 ? "book" : "books"}`]
                       .filter(Boolean)
                       .join(" · ")}
                   </p>

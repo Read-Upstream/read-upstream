@@ -30,12 +30,14 @@ type ChapterRow = Row<Chapter> & {
   auto_sender_id?: string | null;
   existing_club?: boolean | null;
   listed?: boolean | null;
+  /** Members-only video call link (online clubs). */
+  video_url?: string | null;
   created_at?: string;
 };
 export type ChapterPatch = Partial<
   Pick<
     ChapterRow,
-    "name" | "place" | "schedule" | "meeting_time" | "criteria" | "format" | "ages" | "about" | "town" | "setup_done" | "invite_code" | "who_can_invite" | "founded" | "listed" | "book_picking" | "mix" | "proposal_cap" | "auto_emails" | "auto_sender_id"
+    "name" | "place" | "schedule" | "meeting_time" | "criteria" | "format" | "ages" | "about" | "town" | "setup_done" | "invite_code" | "who_can_invite" | "founded" | "listed" | "book_picking" | "mix" | "proposal_cap" | "auto_emails" | "auto_sender_id" | "virtual" | "video_url" | "time_zone"
   >
 >;
 type MeetingExtras = "date_precision" | "club_rating" | "imported";
@@ -194,7 +196,7 @@ type LocalDB = {
     created_at: string;
   }[];
   // Per-meeting page (see meetings.ts).
-  meeting_details?: { meeting_id: string; place: string | null; start_time: string | null; host_id: string | null }[];
+  meeting_details?: { meeting_id: string; place: string | null; start_time: string | null; host_id: string | null; video_url?: string | null }[];
   rsvps?: { meeting_id: string; person_id: string; answer: "yes" | "maybe" | "no"; guests: number; updated_at: string }[];
   proposal_votes?: { proposal_id: string; person_id: string; created_at: string }[];
   attendance?: { meeting_id: string; person_id: string; marked_at: string }[];
@@ -406,6 +408,8 @@ function strip(c: ChapterRow): Chapter {
     criteria: criteria ?? [],
     format: format ?? [],
     founded: c.founded ?? null,
+    virtual: Boolean(c.virtual),
+    time_zone: c.time_zone ?? null,
   };
 }
 
@@ -534,7 +538,7 @@ function newKey(bytes: number) {
   return randomBytes(bytes).toString("base64url");
 }
 
-export type NewClub = Pick<Chapter, "name" | "audience" | "town" | "ages" | "criteria" | "format" | "founded"> & {
+export type NewClub = Pick<Chapter, "name" | "audience" | "town" | "ages" | "criteria" | "format" | "founded" | "virtual" | "time_zone"> & {
   existing: boolean;
   baseSlug: string;
   zip: string | null;
@@ -559,6 +563,9 @@ export async function createClub(c: NewClub): Promise<{ slug: string; key: strin
       ages: c.ages,
       founded: c.founded,
       existing_club: c.existing,
+      virtual: c.virtual,
+      time_zone: c.time_zone,
+      video_url: null,
       about: null,
       place: null,
       schedule: null,
@@ -594,6 +601,8 @@ export type OrganizerView = {
   mix: import("./genres").Mix | null;
   /** Max open proposals per member; null = no limit. */
   proposalCap: number | null;
+  /** Online clubs: the members-only video call link. */
+  videoUrl: string | null;
 };
 
 /** Private chapter fields for the members area (never sent to the public page). */
@@ -611,6 +620,7 @@ export async function chapterPrivate(slug: string) {
     listed: c.listed !== false,
     email: c.organizer_email ?? null,
     setupDone: c.setup_done !== false,
+    videoUrl: c.virtual ? c.video_url ?? null : null,
   };
 }
 
@@ -634,6 +644,7 @@ export async function organizerViewFor(slug: string): Promise<OrganizerView | nu
     bookPicking: c.book_picking ?? "organizer",
     mix: c.mix ?? null,
     proposalCap: c.proposal_cap === undefined ? 5 : c.proposal_cap,
+    videoUrl: c.video_url ?? null,
   };
 }
 

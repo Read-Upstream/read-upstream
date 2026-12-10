@@ -26,7 +26,12 @@ export function cityOf(town: string) {
   return town.split(",")[0].trim();
 }
 
-export function suggestName(audience: Audience, town: string) {
+/** Online clubs with no town are named for being online: "Online Dad Book Club". */
+export function suggestName(audience: Audience, town: string, virtual = false) {
+  if (virtual && !town.trim()) {
+    const kind = { adults: "", dads: "Dad ", moms: "Mom ", kids: "Kids ", family: "Family " }[audience];
+    return `Online ${kind}Book Club`;
+  }
   const city = cityOf(town);
   switch (audience) {
     case "dads":
@@ -61,8 +66,9 @@ export function slugify(s: string) {
     .replace(/-+$/g, "");
 }
 
-export function baseSlug(audience: Audience, town: string) {
-  return `${slugify(cityOf(town)) || "club"}-${SLUG_WORD[audience]}`;
+export function baseSlug(audience: Audience, town: string, virtual = false) {
+  const where = slugify(cityOf(town)) || (virtual ? "online" : "club");
+  return `${virtual && town.trim() ? "online-" : ""}${where}-${SLUG_WORD[audience]}`;
 }
 
 /** Starting points for a club's book criteria. Organizers tick, edit or add their own. */

@@ -1,5 +1,6 @@
 "use server";
 
+import { cleanVideoUrl } from "@/lib/where";
 import { getChapter } from "@/lib/db";
 import { currentPerson, membersOf, roleIn } from "@/lib/members";
 import {
@@ -78,13 +79,20 @@ export async function changeQuestion(slug: string, number: number, id: string, c
 export async function saveMeetingDetails(
   slug: string,
   number: number,
-  input: { place?: string; start_time?: string; host_id?: string | null },
+  input: { place?: string; start_time?: string; host_id?: string | null; video_url?: string },
 ): Promise<Result> {
   const a = await access(slug, number);
   if ("error" in a) return fail(a.error!);
   if (!a.canRun) return fail("Only the organizer or this meeting's host can change that.");
-  const patch: { place?: string | null; start_time?: string | null; host_id?: string | null } = {};
-  if (input.place !== undefined) patch.place = input.place.trim().slice(0, 160) || null;
+  const patch: { place?: string | null; start_time?: string | null; host_id?: string | null; video_url?: string | null } = {};
+  // Online clubs have no place; in-person clubs have no video link.
+  if (input.place !== undefined && !a.c.virtual) patch.place = input.place.trim().slice(0, 160) || null;
+  if (input.video_url !== undefined && a.c.virtual) {
+    const raw = input.video_url.trim();
+    const url = raw ? cleanVideoUrl(raw) : null;
+    if (raw && !url) return fail("That video link doesn't look right. Paste the full link, starting with https://");
+    patch.video_url = url;
+  }
   if (input.start_time !== undefined) {
     const t = input.start_time.trim();
     if (t && !parseTime(t)) return fail("Write the time like 7 PM or 10:30 AM.");

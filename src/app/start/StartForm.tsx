@@ -14,6 +14,7 @@ export function StartForm({ initialKind = "new" }: { initialKind?: "new" | "exis
   const [pending, startTransition] = useTransition();
   const [audience, setAudience] = useState<Audience | null>(null);
   const [town, setTown] = useState("");
+  const [online, setOnline] = useState(false);
   const [kind, setKind] = useState<"new" | "existing">(initialKind);
   const existing = kind === "existing";
   const router = useRouter();
@@ -21,6 +22,7 @@ export function StartForm({ initialKind = "new" }: { initialKind?: "new" | "exis
   function submit(e: React.FormEvent<HTMLFormElement>) {
     e.preventDefault();
     const data = new FormData(e.currentTarget);
+    if (online) data.set("tz", Intl.DateTimeFormat().resolvedOptions().timeZone ?? "");
     startTransition(async () => {
       const r = await startClub(state, data);
       setState(r);
@@ -131,9 +133,26 @@ export function StartForm({ initialKind = "new" }: { initialKind?: "new" | "exis
 
       <fieldset className="space-y-4">
         <legend className="serif text-heading">Where?</legend>
+        <div className="grid gap-3 sm:grid-cols-2">
+          {([
+            ["in_person", "In person", "At a home, library, church or anywhere you gather."],
+            ["online", "Online", "By video call: Zoom, Google Meet or any link. Members can be anywhere."],
+          ] as const).map(([id, label, blurb]) => (
+            <label
+              key={id}
+              className="card flex cursor-pointer flex-col gap-1 px-4 py-4 transition-colors hover:border-fg has-[:checked]:border-fg has-[:checked]:ring-2 has-[:checked]:ring-fg has-[:focus-visible]:outline-3 has-[:focus-visible]:outline-fg"
+            >
+              <input type="radio" name="meets" value={id} className="sr-only" checked={online === (id === "online")} onChange={() => setOnline(id === "online")} />
+              <span className="font-semibold">{label}</span>
+              <span className="text-sm leading-snug text-fg-muted">{blurb}</span>
+            </label>
+          ))}
+        </div>
         <div className="grid gap-4 sm:grid-cols-[1fr_10rem]">
           <div>
-            <label htmlFor="town" className="label">Town</label>
+            <label htmlFor="town" className="label">
+              {online ? <>Where most of you live <span className="font-normal text-fg-muted">(optional)</span></> : "Town"}
+            </label>
             <input
               id="town"
               name="town"
@@ -154,7 +173,9 @@ export function StartForm({ initialKind = "new" }: { initialKind?: "new" | "exis
           </div>
         </div>
         <p className="text-sm text-fg-muted">
-          Your zip code lets us point people near you who sign up toward your club. It is never shown.
+          {online
+            ? "You'll add your video call link next. Only members will see it."
+            : "Your zip code lets us point people near you who sign up toward your club. It is never shown."}
         </p>
       </fieldset>
 
@@ -178,9 +199,9 @@ export function StartForm({ initialKind = "new" }: { initialKind?: "new" | "exis
         <button type="submit" disabled={pending || state.status === "ok"} className="btn-primary px-8">
           {pending || state.status === "ok" ? (existing ? "Bringing your club…" : "Creating your club…") : existing ? "Bring my club" : "Create my club"}
         </button>
-        {!existing && audience && town.trim().length > 1 && (
+        {!existing && audience && (online || town.trim().length > 1) && (
           <p className="text-fg-muted">
-            We&rsquo;ll call it <span className="serif text-lg text-fg">{suggestName(audience, town)}</span>. You can
+            We&rsquo;ll call it <span className="serif text-lg text-fg">{suggestName(audience, town, online)}</span>. You can
             rename it next.
           </p>
         )}
