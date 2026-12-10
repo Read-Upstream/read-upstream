@@ -102,4 +102,90 @@ export const CLUB_BOOK_GUIDES: BookGuide[] = [
     credits: [CREDIT],
     changelog: [{ version: "0.1.0", date: "2026-12-10", note: "First draft, for Dad Book Club, Provo’s record of its first meeting." }],
   },
+  {
+    slug: "the-anxious-generation",
+    version: "0.1.0",
+    updated: "2026-12-10",
+    summary:
+      "Jonathan Haidt, a social psychologist, argues that between about 2010 and 2015 childhood moved from play-based to phone-based, and that this ‘great rewiring’ set off a sharp rise in anxiety, depression and self-harm among teens, girls most of all. He names four harms (lost time with friends, lost sleep, broken attention and addiction), says we overprotect kids in the real world while underprotecting them online, and proposes four shared norms to turn it around.",
+    whyNow:
+      "It is the book that started the phone-free school movement, and most parents have heard its claims secondhand. Reading it together lets a club weigh the evidence for itself, argue about the critics, and decide what, if anything, to change at home.",
+    setting: { place: "The United States, Britain and other wealthy countries", time: "Mostly the 1990s to the 2020s; published 2024" },
+    themes: ["Screens and the phone-based childhood", "Teen mental health", "Free play and independence", "Social media", "Parenting", "Collective action"],
+    kids: {
+      ages: "Teens from 13",
+      short: "13 and up",
+      mode: "Written for parents, but clear enough for a teen to read too. Reading it with your teen, rather than at them, makes for a better conversation.",
+      notes: ["Discusses depression, self-harm and suicide rates among teens."],
+    },
+    discussion: [
+      { title: "To open", questions: ["Did the book describe the childhood you see in your own house?", "Which chart or claim stayed with you?"] },
+      {
+        title: "The big questions",
+        questions: [
+          "Haidt’s four norms are no smartphones before high school, no social media before 16, phone-free schools, and far more independence and free play. Which is hardest, and why?",
+          "Critics say the data shows a link, not that phones are the cause. Did Haidt make the causal case for you?",
+          "Is the loss of free play just as important as the arrival of the phone, or is that the part people skip?",
+          "Why does he think these problems can only be fixed by parents acting together, not one family at a time?",
+          "Where do boys and girls fare differently in his account, and does that match what you see?",
+        ],
+      },
+      {
+        title: "Closer to home",
+        questions: [
+          "What is one freedom you had as a kid that your kids don’t have?",
+          "If two or three families here agreed on one phone rule, what would it be?",
+        ],
+      },
+      { title: "Last word", questions: ["What would you tell a parent who hasn’t read it, and what should they read next?"] },
+    ],
+    further: [
+      { label: "The Anxious Generation movement", url: "https://www.anxiousgeneration.com/", by: "Jonathan Haidt" },
+      { label: "Find it in a library (WorldCat)", url: "https://search.worldcat.org/search?q=The+Anxious+Generation+Jonathan+Haidt", by: "OCLC" },
+    ],
+    sources: [{ label: "Publisher’s page", url: "https://www.penguinrandomhouse.com/books/729231/the-anxious-generation-by-jonathan-haidt/9780593655030", by: "Penguin Random House" }],
+    credits: [CREDIT],
+    changelog: [{ version: "0.1.0", date: "2026-12-10", note: "First draft, for Read Upstream Parents’ Social Science Book Club’s March 2027 session." }],
+  },
+  {
+    slug: "10-to-25",
+    version: "0.1.0",
+    updated: "2026-12-10",
+    summary:
+      "David Yeager, a developmental psychologist at the University of Texas at Austin, sets out the science of motivating people between 10 and 25. Young people at this age crave status and respect, he argues, and adults tend to fail them in one of two ways: the enforcer, with high standards and little support, or the protector, with lots of support and low standards. He makes the case for a third way, the mentor mindset, which holds young people to high standards and gives them the support to meet them.",
+    whyNow:
+      "It is a hopeful, practical book about the years most parents dread. Where many books on teens focus on what is going wrong, this one is about what adults can do differently in the next conversation, which makes it a good follow-up to The Anxious Generation.",
+    setting: { place: "Homes, schools, workplaces and labs, mostly in the United States", time: "Present day; published 2024" },
+    themes: ["Motivation", "Adolescence", "Parenting", "Mentoring", "Respect and status", "Stress", "Purpose"],
+    kids: {
+      ages: "Adults",
+      short: "Adults",
+      mode: "A book for parents, teachers, coaches and managers. Older teens could get something from it too, especially about stress.",
+      notes: [],
+    },
+    discussion: [
+      { title: "To open", questions: ["Are you more of an enforcer or a protector by default?", "Which story from the book have you already retold to someone?"] },
+      {
+        title: "The big questions",
+        questions: [
+          "Yeager says young people’s need for status and respect is a feature, not a flaw. How does that change how you read a teenager’s behavior?",
+          "The mentor mindset asks for high standards and high support at the same time. What does that look like on a hard day?",
+          "He offers practices such as being transparent, asking questions instead of telling, reframing stress and connecting work to purpose. Which one would make the biggest difference in your home?",
+          "Does his view of adolescence fit with Haidt’s, or pull against it?",
+        ],
+      },
+      {
+        title: "Closer to home",
+        questions: [
+          "Who was a mentor to you between 10 and 25, and what did they do?",
+          "What is one standard you’d like to raise for your kids, and what support would go with it?",
+        ],
+      },
+      { title: "Last word", questions: ["Who in your life should read this book: a parent, a teacher, a boss?"] },
+    ],
+    further: [{ label: "Find it in a library (WorldCat)", url: "https://search.worldcat.org/search?q=10+to+25+David+Yeager", by: "OCLC" }],
+    sources: [{ label: "Publisher’s page", url: "https://www.simonandschuster.com/books/10-to-25/David-Yeager/9781668023884", by: "Simon & Schuster" }],
+    credits: [CREDIT],
+    changelog: [{ version: "0.1.0", date: "2026-12-10", note: "First draft, for Read Upstream Parents’ Social Science Book Club’s April 2027 session." }],
+  },
 ];
