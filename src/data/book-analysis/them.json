@@ -1,0 +1,721 @@
+{
+ "slug": "them",
+ "source": {
+  "name": "HathiTrust",
+  "id": "ucbk.ark:/28722/h2h98zh64",
+  "title": "Them : why we hate each other--and how to heal /",
+  "url": "https://babel.hathitrust.org/cgi/pt?id=ucbk.ark:/28722/h2h98zh64",
+  "edition": "2018"
+ },
+ "method": "word-counts",
+ "auto": true,
+ "role": "page",
+ "label": null,
+ "words": 90964,
+ "sentences": 5038,
+ "pages": 292,
+ "hours_silent": 6.1,
+ "hours_aloud": 10.1,
+ "difficulty": {
+  "fk_grade": 10.0,
+  "words_per_sentence": 18.1,
+  "median_sentence": null,
+  "long_sentence_share": null,
+  "syllables_per_word": 1.57
+ },
+ "dialogue_share": null,
+ "generated": "2026-12-10",
+ "vocabulary": {
+  "unique_words": 10292,
+  "ttr_1000": 0.479,
+  "rare_share": 0.0254,
+  "distinctive": [
+   {
+    "w": "rootedness",
+    "n": 15
+   },
+   {
+    "w": "rootlessness",
+    "n": 9
+   },
+   {
+    "w": "rootless",
+    "n": 11
+   },
+   {
+    "w": "tellers",
+    "n": 12
+   },
+   {
+    "w": "civics",
+    "n": 10
+   },
+   {
+    "w": "loneliness",
+    "n": 56
+   },
+   {
+    "w": "polarization",
+    "n": 17
+   },
+   {
+    "w": "urbanization",
+    "n": 9
+   },
+   {
+    "w": "upheaval",
+    "n": 10
+   },
+   {
+    "w": "disruption",
+    "n": 31
+   },
+   {
+    "w": "worldview",
+    "n": 8
+   },
+   {
+    "w": "divides",
+    "n": 11
+   },
+   {
+    "w": "expectancy",
+    "n": 12
+   },
+   {
+    "w": "conservatism",
+    "n": 10
+   },
+   {
+    "w": "humility",
+    "n": 13
+   },
+   {
+    "w": "collapsing",
+    "n": 8
+   },
+   {
+    "w": "friendships",
+    "n": 15
+   },
+   {
+    "w": "wrestle",
+    "n": 9
+   },
+   {
+    "w": "campuses",
+    "n": 11
+   },
+   {
+    "w": "smartphones",
+    "n": 14
+   },
+   {
+    "w": "navigate",
+    "n": 13
+   },
+   {
+    "w": "rooted",
+    "n": 17
+   },
+   {
+    "w": "dignity",
+    "n": 26
+   },
+   {
+    "w": "psychologists",
+    "n": 9
+   }
+  ],
+  "words_to_know": [
+   {
+    "w": "polarization",
+    "n": 17
+   },
+   {
+    "w": "tellers",
+    "n": 12
+   },
+   {
+    "w": "rootless",
+    "n": 11
+   },
+   {
+    "w": "upheaval",
+    "n": 10
+   },
+   {
+    "w": "civics",
+    "n": 10
+   },
+   {
+    "w": "urbanization",
+    "n": 9
+   },
+   {
+    "w": "worldview",
+    "n": 8
+   },
+   {
+    "w": "wedlock",
+    "n": 7
+   },
+   {
+    "w": "haves",
+    "n": 7
+   },
+   {
+    "w": "spiking",
+    "n": 6
+   },
+   {
+    "w": "shorthand",
+    "n": 6
+   },
+   {
+    "w": "homeownership",
+    "n": 6
+   },
+   {
+    "w": "generational",
+    "n": 6
+   },
+   {
+    "w": "contentment",
+    "n": 6
+   },
+   {
+    "w": "breakthroughs",
+    "n": 6
+   },
+   {
+    "w": "attainment",
+    "n": 6
+   },
+   {
+    "w": "yearn",
+    "n": 5
+   },
+   {
+    "w": "shallower",
+    "n": 5
+   },
+   {
+    "w": "partisans",
+    "n": 5
+   },
+   {
+    "w": "opioids",
+    "n": 5
+   },
+   {
+    "w": "nomads",
+    "n": 5
+   },
+   {
+    "w": "navigating",
+    "n": 5
+   },
+   {
+    "w": "journalistic",
+    "n": 5
+   },
+   {
+    "w": "inexhaustible",
+    "n": 5
+   },
+   {
+    "w": "evaporate",
+    "n": 5
+   },
+   {
+    "w": "countrymen",
+    "n": 5
+   },
+   {
+    "w": "connectedness",
+    "n": 5
+   },
+   {
+    "w": "coherence",
+    "n": 5
+   },
+   {
+    "w": "citizenry",
+    "n": 5
+   },
+   {
+    "w": "brokenness",
+    "n": 5
+   }
+  ]
+ },
+ "arc": {
+  "points": [
+   0.687,
+   0.537,
+   0.214,
+   -0.186,
+   -0.46,
+   -0.905,
+   -1.285,
+   -1.52,
+   -1.734,
+   -1.963,
+   -2.149,
+   -2.007,
+   -1.658,
+   -1.345,
+   -1.042,
+   -0.772,
+   -0.533,
+   -0.192,
+   0.209,
+   0.586,
+   0.692,
+   0.757,
+   0.836,
+   0.81,
+   0.777,
+   0.749,
+   0.616,
+   0.355,
+   0.105,
+   0.026,
+   -0.167,
+   -0.452,
+   -0.621,
+   -0.827,
+   -1.111,
+   -1.356,
+   -1.508,
+   -1.619,
+   -1.792,
+   -1.775,
+   -1.648,
+   -1.545,
+   -1.346,
+   -0.979,
+   -0.685,
+   -0.394,
+   -0.123,
+   0.132,
+   0.262,
+   0.412,
+   0.519,
+   0.561,
+   0.389,
+   0.298,
+   0.176,
+   0.062,
+   0.011,
+   -0.01,
+   -0.077,
+   -0.04,
+   0.052,
+   0.241,
+   0.39,
+   0.514,
+   0.585,
+   0.608,
+   0.642,
+   0.682,
+   0.664,
+   0.637,
+   0.625,
+   0.684,
+   0.848,
+   1.066,
+   1.281,
+   1.431,
+   1.518,
+   1.583,
+   1.611,
+   1.694,
+   1.738,
+   1.716,
+   1.611,
+   1.472,
+   1.325,
+   1.254,
+   1.179,
+   1.128,
+   0.936,
+   0.641,
+   0.306,
+   0.032,
+   -0.22,
+   -0.353,
+   -0.521,
+   -0.692,
+   -0.864,
+   -0.985,
+   -1.019,
+   -0.993
+  ],
+  "chapter_marks": [],
+  "method": "VADER word sentiment on each page's word counts (no text), 100 equal slices, smoothed, z-scored"
+ },
+ "cast": {
+  "nodes": [
+   {
+    "id": "America",
+    "mentions": 163,
+    "first_chapter": 1,
+    "by_chapter": [
+     16,
+     18,
+     15,
+     12,
+     16,
+     45,
+     8,
+     1,
+     13,
+     19
+    ]
+   },
+   {
+    "id": "Putnam",
+    "mentions": 51,
+    "first_chapter": 2,
+    "by_chapter": [
+     0,
+     42,
+     0,
+     0,
+     1,
+     0,
+     0,
+     1,
+     1,
+     6
+    ]
+   },
+   {
+    "id": "Washington",
+    "mentions": 50,
+    "first_chapter": 1,
+    "by_chapter": [
+     5,
+     0,
+     1,
+     2,
+     6,
+     23,
+     4,
+     0,
+     1,
+     8
+    ]
+   },
+   {
+    "id": "York",
+    "mentions": 40,
+    "first_chapter": 1,
+    "by_chapter": [
+     2,
+     3,
+     0,
+     2,
+     4,
+     1,
+     3,
+     1,
+     1,
+     23
+    ]
+   },
+   {
+    "id": "Nebraska",
+    "mentions": 37,
+    "first_chapter": 1,
+    "by_chapter": [
+     5,
+     1,
+     4,
+     7,
+     4,
+     1,
+     0,
+     4,
+     2,
+     9
+    ]
+   },
+   {
+    "id": "Twitter",
+    "mentions": 35,
+    "first_chapter": 1,
+    "by_chapter": [
+     1,
+     0,
+     0,
+     6,
+     6,
+     6,
+     1,
+     10,
+     0,
+     5
+    ]
+   },
+   {
+    "id": "Chicago",
+    "mentions": 34,
+    "first_chapter": 2,
+    "by_chapter": [
+     0,
+     15,
+     9,
+     0,
+     0,
+     0,
+     0,
+     0,
+     3,
+     7
+    ]
+   },
+   {
+    "id": "Hannity",
+    "mentions": 32,
+    "first_chapter": 5,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     0,
+     29,
+     0,
+     0,
+     0,
+     0,
+     3
+    ]
+   },
+   {
+    "id": "Melissa",
+    "mentions": 30,
+    "first_chapter": 1,
+    "by_chapter": [
+     5,
+     2,
+     5,
+     0,
+     0,
+     0,
+     0,
+     4,
+     11,
+     3
+    ]
+   },
+   {
+    "id": "Lincoln",
+    "mentions": 28,
+    "first_chapter": 1,
+    "by_chapter": [
+     1,
+     0,
+     1,
+     0,
+     0,
+     5,
+     6,
+     3,
+     1,
+     11
+    ]
+   },
+   {
+    "id": "United",
+    "mentions": 24,
+    "first_chapter": 1,
+    "by_chapter": [
+     5,
+     4,
+     3,
+     0,
+     1,
+     4,
+     2,
+     2,
+     2,
+     1
+    ]
+   },
+   {
+    "id": "John",
+    "mentions": 23,
+    "first_chapter": 1,
+    "by_chapter": [
+     1,
+     1,
+     1,
+     5,
+     0,
+     1,
+     3,
+     0,
+     0,
+     11
+    ]
+   }
+  ],
+  "edges": [
+   {
+    "a": "America",
+    "b": "Washington",
+    "w": 14
+   },
+   {
+    "a": "America",
+    "b": "United",
+    "w": 12
+   },
+   {
+    "a": "America",
+    "b": "Putnam",
+    "w": 12
+   },
+   {
+    "a": "America",
+    "b": "Nebraska",
+    "w": 9
+   },
+   {
+    "a": "America",
+    "b": "Twitter",
+    "w": 8
+   },
+   {
+    "a": "America",
+    "b": "Lincoln",
+    "w": 8
+   },
+   {
+    "a": "America",
+    "b": "York",
+    "w": 7
+   },
+   {
+    "a": "Lincoln",
+    "b": "Washington",
+    "w": 7
+   },
+   {
+    "a": "Lincoln",
+    "b": "Nebraska",
+    "w": 6
+   },
+   {
+    "a": "America",
+    "b": "John",
+    "w": 6
+   },
+   {
+    "a": "America",
+    "b": "Melissa",
+    "w": 5
+   },
+   {
+    "a": "Nebraska",
+    "b": "Washington",
+    "w": 5
+   },
+   {
+    "a": "Melissa",
+    "b": "Nebraska",
+    "w": 5
+   },
+   {
+    "a": "Chicago",
+    "b": "Melissa",
+    "w": 5
+   },
+   {
+    "a": "America",
+    "b": "Chicago",
+    "w": 5
+   },
+   {
+    "a": "America",
+    "b": "Hannity",
+    "w": 5
+   },
+   {
+    "a": "Twitter",
+    "b": "Washington",
+    "w": 5
+   },
+   {
+    "a": "John",
+    "b": "York",
+    "w": 5
+   },
+   {
+    "a": "United",
+    "b": "York",
+    "w": 4
+   },
+   {
+    "a": "John",
+    "b": "Nebraska",
+    "w": 4
+   },
+   {
+    "a": "John",
+    "b": "Twitter",
+    "w": 4
+   },
+   {
+    "a": "Hannity",
+    "b": "York",
+    "w": 4
+   },
+   {
+    "a": "Hannity",
+    "b": "Washington",
+    "w": 4
+   },
+   {
+    "a": "Lincoln",
+    "b": "Twitter",
+    "w": 4
+   },
+   {
+    "a": "Chicago",
+    "b": "John",
+    "w": 3
+   },
+   {
+    "a": "Twitter",
+    "b": "York",
+    "w": 3
+   },
+   {
+    "a": "Hannity",
+    "b": "Twitter",
+    "w": 3
+   },
+   {
+    "a": "Hannity",
+    "b": "Nebraska",
+    "w": 3
+   },
+   {
+    "a": "Washington",
+    "b": "York",
+    "w": 3
+   },
+   {
+    "a": "John",
+    "b": "Lincoln",
+    "w": 3
+   }
+  ],
+  "slices": 10,
+  "method": "The most-named proper nouns in HathiTrust's per-page word counts (can include places). Two are linked when named on the same page 3+ times. Columns are tenths of the book."
+ }
+}

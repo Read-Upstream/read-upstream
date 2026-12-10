@@ -1,0 +1,656 @@
+{
+ "slug": "cloud-atlas",
+ "source": {
+  "name": "HathiTrust",
+  "id": "hvd.32044121366223",
+  "title": "Cloud atlas : a novel /",
+  "url": "https://babel.hathitrust.org/cgi/pt?id=hvd.32044121366223",
+  "edition": "2004"
+ },
+ "method": "word-counts",
+ "auto": true,
+ "role": "page",
+ "label": null,
+ "words": 164904,
+ "sentences": 12767,
+ "pages": 504,
+ "hours_silent": 11.0,
+ "hours_aloud": 18.3,
+ "difficulty": {
+  "fk_grade": 6.0,
+  "words_per_sentence": 12.9,
+  "median_sentence": null,
+  "long_sentence_share": null,
+  "syllables_per_word": 1.4
+ },
+ "dialogue_share": null,
+ "generated": "2026-12-10",
+ "vocabulary": {
+  "unique_words": 21306,
+  "ttr_1000": 0.515,
+  "rare_share": 0.0713,
+  "distinctive": [
+   {
+    "w": "fabricants",
+    "n": 43
+   },
+   {
+    "w": "telled",
+    "n": 36
+   },
+   {
+    "w": "purebloods",
+    "n": 35
+   },
+   {
+    "w": "cogged",
+    "n": 13
+   },
+   {
+    "w": "gived",
+    "n": 16
+   },
+   {
+    "w": "xactly",
+    "n": 14
+   },
+   {
+    "w": "spesh",
+    "n": 16
+   },
+   {
+    "w": "thinked",
+    "n": 18
+   },
+   {
+    "w": "fabricant",
+    "n": 36
+   },
+   {
+    "w": "presh",
+    "n": 11
+   },
+   {
+    "w": "pureblood",
+    "n": 36
+   },
+   {
+    "w": "orison",
+    "n": 24
+   },
+   {
+    "w": "knowed",
+    "n": 50
+   },
+   {
+    "w": "babbit",
+    "n": 15
+   },
+   {
+    "w": "spiker",
+    "n": 19
+   },
+   {
+    "w": "postgrad",
+    "n": 23
+   },
+   {
+    "w": "hawser",
+    "n": 8
+   },
+   {
+    "w": "teached",
+    "n": 11
+   },
+   {
+    "w": "meanin",
+    "n": 8
+   },
+   {
+    "w": "sumthin",
+    "n": 8
+   },
+   {
+    "w": "gainst",
+    "n": 12
+   },
+   {
+    "w": "valise",
+    "n": 10
+   },
+   {
+    "w": "slaved",
+    "n": 13
+   },
+   {
+    "w": "buildin",
+    "n": 9
+   }
+  ],
+  "words_to_know": [
+   {
+    "w": "ruddy",
+    "n": 69
+   },
+   {
+    "w": "knowed",
+    "n": 50
+   },
+   {
+    "w": "stowaway",
+    "n": 23
+   },
+   {
+    "w": "postgrad",
+    "n": 23
+   },
+   {
+    "w": "whoah",
+    "n": 17
+   },
+   {
+    "w": "livin",
+    "n": 17
+   },
+   {
+    "w": "mornin",
+    "n": 15
+   },
+   {
+    "w": "enforcer",
+    "n": 14
+   },
+   {
+    "w": "slaved",
+    "n": 13
+   },
+   {
+    "w": "peered",
+    "n": 13
+   },
+   {
+    "w": "grinds",
+    "n": 13
+   },
+   {
+    "w": "glanced",
+    "n": 13
+   },
+   {
+    "w": "lifes",
+    "n": 12
+   },
+   {
+    "w": "gainst",
+    "n": 12
+   },
+   {
+    "w": "crossbow",
+    "n": 12
+   },
+   {
+    "w": "hooded",
+    "n": 11
+   },
+   {
+    "w": "enforcers",
+    "n": 11
+   },
+   {
+    "w": "crept",
+    "n": 11
+   },
+   {
+    "w": "burnin",
+    "n": 11
+   },
+   {
+    "w": "bartered",
+    "n": 11
+   },
+   {
+    "w": "valise",
+    "n": 10
+   },
+   {
+    "w": "spied",
+    "n": 10
+   },
+   {
+    "w": "rotted",
+    "n": 10
+   },
+   {
+    "w": "roared",
+    "n": 10
+   },
+   {
+    "w": "learnin",
+    "n": 10
+   },
+   {
+    "w": "gripped",
+    "n": 10
+   },
+   {
+    "w": "glances",
+    "n": 10
+   },
+   {
+    "w": "diners",
+    "n": 10
+   },
+   {
+    "w": "aloft",
+    "n": 10
+   },
+   {
+    "w": "succumbed",
+    "n": 9
+   }
+  ]
+ },
+ "arc": {
+  "points": [
+   -0.189,
+   -0.241,
+   -0.229,
+   -0.142,
+   -0.042,
+   0.057,
+   0.274,
+   0.571,
+   0.884,
+   1.173,
+   1.465,
+   1.685,
+   1.881,
+   1.993,
+   1.963,
+   1.775,
+   1.462,
+   1.107,
+   0.798,
+   0.514,
+   0.267,
+   -0.08,
+   -0.331,
+   -0.408,
+   -0.433,
+   -0.376,
+   -0.347,
+   -0.347,
+   -0.355,
+   -0.413,
+   -0.439,
+   -0.564,
+   -0.794,
+   -0.968,
+   -1.144,
+   -1.198,
+   -1.215,
+   -1.214,
+   -1.139,
+   -1.029,
+   -0.734,
+   -0.319,
+   0.134,
+   0.561,
+   0.907,
+   1.161,
+   1.482,
+   1.768,
+   2.049,
+   2.145,
+   2.049,
+   1.887,
+   1.715,
+   1.485,
+   1.289,
+   0.912,
+   0.586,
+   0.211,
+   -0.152,
+   -0.356,
+   -0.638,
+   -0.888,
+   -1.05,
+   -1.164,
+   -1.183,
+   -1.266,
+   -1.317,
+   -1.317,
+   -1.374,
+   -1.346,
+   -1.318,
+   -1.28,
+   -1.28,
+   -1.209,
+   -1.092,
+   -0.985,
+   -0.878,
+   -0.778,
+   -0.727,
+   -0.646,
+   -0.626,
+   -0.612,
+   -0.639,
+   -0.684,
+   -0.661,
+   -0.614,
+   -0.531,
+   -0.273,
+   -0.084,
+   0.086,
+   0.245,
+   0.374,
+   0.472,
+   0.518,
+   0.498,
+   0.457,
+   0.341,
+   0.228,
+   0.147,
+   0.08
+  ],
+  "chapter_marks": [],
+  "method": "VADER word sentiment on each page's word counts (no text), 100 equal slices, smoothed, z-scored"
+ },
+ "cast": {
+  "nodes": [
+   {
+    "id": "Luisa",
+    "mentions": 349,
+    "first_chapter": 2,
+    "by_chapter": [
+     0,
+     47,
+     137,
+     2,
+     0,
+     0,
+     0,
+     48,
+     115,
+     0
+    ]
+   },
+   {
+    "id": "Hae",
+    "mentions": 182,
+    "first_chapter": 4,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     1,
+     54,
+     0,
+     127,
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "id": "Joo",
+    "mentions": 181,
+    "first_chapter": 4,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     1,
+     53,
+     0,
+     127,
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "id": "Meronym",
+    "mentions": 173,
+    "first_chapter": 5,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     0,
+     24,
+     124,
+     25,
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "id": "Napier",
+    "mentions": 145,
+    "first_chapter": 2,
+    "by_chapter": [
+     0,
+     1,
+     39,
+     0,
+     0,
+     0,
+     0,
+     16,
+     89,
+     0
+    ]
+   },
+   {
+    "id": "Sixsmith",
+    "mentions": 134,
+    "first_chapter": 1,
+    "by_chapter": [
+     5,
+     31,
+     64,
+     1,
+     0,
+     0,
+     0,
+     6,
+     19,
+     8
+    ]
+   },
+   {
+    "id": "Sonmi",
+    "mentions": 109,
+    "first_chapter": 4,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     14,
+     38,
+     31,
+     26,
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "id": "Kona",
+    "mentions": 106,
+    "first_chapter": 5,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     0,
+     16,
+     60,
+     30,
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "id": "Henry",
+    "mentions": 102,
+    "first_chapter": 1,
+    "by_chapter": [
+     59,
+     1,
+     1,
+     0,
+     0,
+     0,
+     0,
+     0,
+     1,
+     40
+    ]
+   },
+   {
+    "id": "Rey",
+    "mentions": 91,
+    "first_chapter": 2,
+    "by_chapter": [
+     0,
+     10,
+     29,
+     2,
+     0,
+     0,
+     0,
+     21,
+     29,
+     0
+    ]
+   },
+   {
+    "id": "Ernie",
+    "mentions": 84,
+    "first_chapter": 8,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     84,
+     0,
+     0
+    ]
+   },
+   {
+    "id": "Cavendish",
+    "mentions": 81,
+    "first_chapter": 3,
+    "by_chapter": [
+     0,
+     0,
+     17,
+     21,
+     1,
+     0,
+     4,
+     38,
+     0,
+     0
+    ]
+   }
+  ],
+  "edges": [
+   {
+    "a": "Luisa",
+    "b": "Rey",
+    "w": 60
+   },
+   {
+    "a": "Hae",
+    "b": "Joo",
+    "w": 50
+   },
+   {
+    "a": "Luisa",
+    "b": "Sixsmith",
+    "w": 44
+   },
+   {
+    "a": "Luisa",
+    "b": "Napier",
+    "w": 33
+   },
+   {
+    "a": "Rey",
+    "b": "Sixsmith",
+    "w": 30
+   },
+   {
+    "a": "Meronym",
+    "b": "Sonmi",
+    "w": 29
+   },
+   {
+    "a": "Kona",
+    "b": "Meronym",
+    "w": 28
+   },
+   {
+    "a": "Napier",
+    "b": "Rey",
+    "w": 20
+   },
+   {
+    "a": "Kona",
+    "b": "Sonmi",
+    "w": 19
+   },
+   {
+    "a": "Hae",
+    "b": "Sonmi",
+    "w": 18
+   },
+   {
+    "a": "Joo",
+    "b": "Sonmi",
+    "w": 18
+   },
+   {
+    "a": "Napier",
+    "b": "Sixsmith",
+    "w": 17
+   },
+   {
+    "a": "Cavendish",
+    "b": "Ernie",
+    "w": 12
+   },
+   {
+    "a": "Cavendish",
+    "b": "Hae",
+    "w": 4
+   },
+   {
+    "a": "Cavendish",
+    "b": "Joo",
+    "w": 4
+   },
+   {
+    "a": "Cavendish",
+    "b": "Luisa",
+    "w": 3
+   },
+   {
+    "a": "Cavendish",
+    "b": "Rey",
+    "w": 3
+   }
+  ],
+  "slices": 10,
+  "method": "The most-named proper nouns in HathiTrust's per-page word counts (can include places). Two are linked when named on the same page 3+ times. Columns are tenths of the book."
+ }
+}

@@ -1,0 +1,649 @@
+{
+ "slug": "awakenings",
+ "source": {
+  "name": "HathiTrust",
+  "id": "mdp.39015004417542",
+  "title": "Awakenings /",
+  "url": "https://babel.hathitrust.org/cgi/pt?id=mdp.39015004417542",
+  "edition": "1973"
+ },
+ "method": "word-counts",
+ "auto": true,
+ "role": "page",
+ "label": null,
+ "words": 89863,
+ "sentences": 3625,
+ "pages": 270,
+ "hours_silent": 6.0,
+ "hours_aloud": 10.0,
+ "difficulty": {
+  "fk_grade": 12.7,
+  "words_per_sentence": 24.8,
+  "median_sentence": null,
+  "long_sentence_share": null,
+  "syllables_per_word": 1.58
+ },
+ "dialogue_share": null,
+ "generated": "2026-12-10",
+ "vocabulary": {
+  "unique_words": 9248,
+  "ttr_1000": 0.45,
+  "rare_share": 0.0519,
+  "distinctive": [
+   {
+    "w": "akinesia",
+    "n": 44
+   },
+   {
+    "w": "lethargica",
+    "n": 24
+   },
+   {
+    "w": "akinetic",
+    "n": 9
+   },
+   {
+    "w": "perseveration",
+    "n": 12
+   },
+   {
+    "w": "encephalitic",
+    "n": 8
+   },
+   {
+    "w": "dystonic",
+    "n": 17
+   },
+   {
+    "w": "phantasies",
+    "n": 10
+   },
+   {
+    "w": "akathisia",
+    "n": 17
+   },
+   {
+    "w": "catatonia",
+    "n": 35
+   },
+   {
+    "w": "masticatory",
+    "n": 8
+   },
+   {
+    "w": "salivation",
+    "n": 20
+   },
+   {
+    "w": "catalepsy",
+    "n": 8
+   },
+   {
+    "w": "amantadine",
+    "n": 13
+   },
+   {
+    "w": "negativism",
+    "n": 8
+   },
+   {
+    "w": "chorea",
+    "n": 11
+   },
+   {
+    "w": "tics",
+    "n": 65
+   },
+   {
+    "w": "excitements",
+    "n": 8
+   },
+   {
+    "w": "paroxysmal",
+    "n": 10
+   },
+   {
+    "w": "catatonic",
+    "n": 24
+   },
+   {
+    "w": "rigidity",
+    "n": 84
+   },
+   {
+    "w": "dystonia",
+    "n": 14
+   },
+   {
+    "w": "immobility",
+    "n": 15
+   },
+   {
+    "w": "encephalitis",
+    "n": 36
+   },
+   {
+    "w": "grimacing",
+    "n": 9
+   }
+  ],
+  "words_to_know": [
+   {
+    "w": "rigidity",
+    "n": 84
+   },
+   {
+    "w": "tremor",
+    "n": 45
+   },
+   {
+    "w": "motionless",
+    "n": 40
+   },
+   {
+    "w": "encephalitis",
+    "n": 36
+   },
+   {
+    "w": "innumerable",
+    "n": 31
+   },
+   {
+    "w": "neurotic",
+    "n": 30
+   },
+   {
+    "w": "catatonic",
+    "n": 24
+   },
+   {
+    "w": "uncontrollable",
+    "n": 20
+   },
+   {
+    "w": "metaphysical",
+    "n": 20
+   },
+   {
+    "w": "ontological",
+    "n": 18
+   },
+   {
+    "w": "speechless",
+    "n": 17
+   },
+   {
+    "w": "schizophrenic",
+    "n": 17
+   },
+   {
+    "w": "hallucinations",
+    "n": 17
+   },
+   {
+    "w": "restlessness",
+    "n": 16
+   },
+   {
+    "w": "immobility",
+    "n": 15
+   },
+   {
+    "w": "dystonia",
+    "n": 14
+   },
+   {
+    "w": "delirium",
+    "n": 14
+   },
+   {
+    "w": "neurosis",
+    "n": 12
+   },
+   {
+    "w": "hallucinatory",
+    "n": 12
+   },
+   {
+    "w": "disabling",
+    "n": 12
+   },
+   {
+    "w": "arousal",
+    "n": 12
+   },
+   {
+    "w": "psychosis",
+    "n": 10
+   },
+   {
+    "w": "paroxysmal",
+    "n": 10
+   },
+   {
+    "w": "impelled",
+    "n": 10
+   },
+   {
+    "w": "flushed",
+    "n": 10
+   },
+   {
+    "w": "compulsive",
+    "n": 10
+   },
+   {
+    "w": "repetitions",
+    "n": 9
+   },
+   {
+    "w": "propensity",
+    "n": 9
+   },
+   {
+    "w": "postures",
+    "n": 9
+   },
+   {
+    "w": "metaphysics",
+    "n": 9
+   }
+  ]
+ },
+ "arc": {
+  "points": [
+   -2.094,
+   -1.867,
+   -1.569,
+   -1.275,
+   -1.068,
+   -0.661,
+   -0.342,
+   -0.049,
+   0.179,
+   0.26,
+   0.199,
+   -0.041,
+   -0.315,
+   -0.552,
+   -0.831,
+   -0.959,
+   -1.032,
+   -1.09,
+   -1.02,
+   -0.924,
+   -0.742,
+   -0.591,
+   -0.438,
+   -0.314,
+   -0.346,
+   -0.28,
+   -0.205,
+   -0.217,
+   -0.118,
+   0.004,
+   0.123,
+   0.286,
+   0.434,
+   0.749,
+   0.724,
+   0.651,
+   0.658,
+   0.545,
+   0.311,
+   0.074,
+   -0.262,
+   -0.615,
+   -1.19,
+   -1.408,
+   -1.527,
+   -1.733,
+   -1.859,
+   -1.808,
+   -1.701,
+   -1.556,
+   -1.302,
+   -0.904,
+   -0.623,
+   -0.427,
+   -0.252,
+   -0.121,
+   -0.204,
+   -0.369,
+   -0.512,
+   -0.683,
+   -0.82,
+   -0.947,
+   -0.985,
+   -0.853,
+   -0.614,
+   -0.141,
+   0.327,
+   0.71,
+   1.018,
+   1.176,
+   1.237,
+   1.277,
+   1.243,
+   1.067,
+   0.744,
+   0.562,
+   0.456,
+   0.447,
+   0.528,
+   0.674,
+   0.732,
+   0.71,
+   0.83,
+   0.938,
+   0.934,
+   1.018,
+   1.039,
+   1.137,
+   1.282,
+   1.54,
+   1.758,
+   1.751,
+   1.831,
+   1.904,
+   1.763,
+   1.62,
+   1.551,
+   1.4,
+   1.105,
+   0.852
+  ],
+  "chapter_marks": [],
+  "method": "VADER word sentiment on each page's word counts (no text), 100 equal slices, smoothed, z-scored"
+ },
+ "cast": {
+  "nodes": [
+   {
+    "id": "Carmel",
+    "mentions": 47,
+    "first_chapter": 1,
+    "by_chapter": [
+     14,
+     5,
+     2,
+     5,
+     4,
+     2,
+     7,
+     5,
+     1,
+     2
+    ]
+   },
+   {
+    "id": "Mount",
+    "mentions": 47,
+    "first_chapter": 1,
+    "by_chapter": [
+     14,
+     5,
+     2,
+     5,
+     4,
+     2,
+     7,
+     5,
+     1,
+     2
+    ]
+   },
+   {
+    "id": "Parkinson",
+    "mentions": 30,
+    "first_chapter": 1,
+    "by_chapter": [
+     13,
+     3,
+     1,
+     2,
+     0,
+     0,
+     4,
+     1,
+     4,
+     2
+    ]
+   },
+   {
+    "id": "Leonard",
+    "mentions": 26,
+    "first_chapter": 1,
+    "by_chapter": [
+     2,
+     0,
+     0,
+     2,
+     0,
+     0,
+     2,
+     7,
+     7,
+     6
+    ]
+   },
+   {
+    "id": "York",
+    "mentions": 24,
+    "first_chapter": 1,
+    "by_chapter": [
+     4,
+     2,
+     3,
+     3,
+     4,
+     4,
+     1,
+     2,
+     1,
+     0
+    ]
+   },
+   {
+    "id": "Lucy",
+    "mentions": 21,
+    "first_chapter": 1,
+    "by_chapter": [
+     1,
+     0,
+     0,
+     1,
+     14,
+     0,
+     0,
+     1,
+     0,
+     4
+    ]
+   },
+   {
+    "id": "Freud",
+    "mentions": 19,
+    "first_chapter": 1,
+    "by_chapter": [
+     4,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     4,
+     2,
+     9
+    ]
+   },
+   {
+    "id": "Hester",
+    "mentions": 18,
+    "first_chapter": 1,
+    "by_chapter": [
+     2,
+     0,
+     0,
+     4,
+     0,
+     1,
+     0,
+     3,
+     5,
+     3
+    ]
+   },
+   {
+    "id": "Sacks",
+    "mentions": 16,
+    "first_chapter": 1,
+    "by_chapter": [
+     1,
+     1,
+     5,
+     2,
+     1,
+     2,
+     0,
+     4,
+     0,
+     0
+    ]
+   },
+   {
+    "id": "Maria",
+    "mentions": 16,
+    "first_chapter": 1,
+    "by_chapter": [
+     1,
+     0,
+     1,
+     3,
+     0,
+     2,
+     3,
+     3,
+     0,
+     3
+    ]
+   },
+   {
+    "id": "Leibniz",
+    "mentions": 16,
+    "first_chapter": 1,
+    "by_chapter": [
+     3,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     6,
+     1,
+     6
+    ]
+   }
+  ],
+  "edges": [
+   {
+    "a": "Carmel",
+    "b": "Mount",
+    "w": 33
+   },
+   {
+    "a": "Carmel",
+    "b": "Leonard",
+    "w": 5
+   },
+   {
+    "a": "Leonard",
+    "b": "Mount",
+    "w": 5
+   },
+   {
+    "a": "Hester",
+    "b": "Leonard",
+    "w": 5
+   },
+   {
+    "a": "Carmel",
+    "b": "York",
+    "w": 5
+   },
+   {
+    "a": "Mount",
+    "b": "York",
+    "w": 5
+   },
+   {
+    "a": "Carmel",
+    "b": "Parkinson",
+    "w": 4
+   },
+   {
+    "a": "Mount",
+    "b": "Parkinson",
+    "w": 4
+   },
+   {
+    "a": "Leonard",
+    "b": "Parkinson",
+    "w": 4
+   },
+   {
+    "a": "Hester",
+    "b": "Maria",
+    "w": 4
+   },
+   {
+    "a": "Carmel",
+    "b": "Lucy",
+    "w": 3
+   },
+   {
+    "a": "Carmel",
+    "b": "Hester",
+    "w": 3
+   },
+   {
+    "a": "Carmel",
+    "b": "Maria",
+    "w": 3
+   },
+   {
+    "a": "Lucy",
+    "b": "Mount",
+    "w": 3
+   },
+   {
+    "a": "Hester",
+    "b": "Mount",
+    "w": 3
+   },
+   {
+    "a": "Maria",
+    "b": "Mount",
+    "w": 3
+   },
+   {
+    "a": "Hester",
+    "b": "Parkinson",
+    "w": 3
+   },
+   {
+    "a": "Leonard",
+    "b": "Lucy",
+    "w": 3
+   },
+   {
+    "a": "Leonard",
+    "b": "Maria",
+    "w": 3
+   }
+  ],
+  "slices": 10,
+  "method": "The most-named proper nouns in HathiTrust's per-page word counts (can include places). Two are linked when named on the same page 3+ times. Columns are tenths of the book."
+ }
+}

@@ -1,0 +1,811 @@
+{
+ "slug": "foundation",
+ "source": {
+  "name": "HathiTrust",
+  "id": "pst.000059688501",
+  "title": "Foundation.",
+  "url": "https://babel.hathitrust.org/cgi/pt?id=pst.000059688501",
+  "edition": "1951"
+ },
+ "method": "word-counts",
+ "auto": true,
+ "role": "page",
+ "label": null,
+ "words": 67382,
+ "sentences": 6118,
+ "pages": 200,
+ "hours_silent": 4.5,
+ "hours_aloud": 7.5,
+ "difficulty": {
+  "fk_grade": 5.5,
+  "words_per_sentence": 11.0,
+  "median_sentence": null,
+  "long_sentence_share": null,
+  "syllables_per_word": 1.43
+ },
+ "dialogue_share": null,
+ "generated": "2026-12-10",
+ "vocabulary": {
+  "unique_words": 7462,
+  "ttr_1000": 0.434,
+  "rare_share": 0.0445,
+  "distinctive": [
+   {
+    "w": "transmuter",
+    "n": 14
+   },
+   {
+    "w": "psychohistory",
+    "n": 16
+   },
+   {
+    "w": "atomics",
+    "n": 9
+   },
+   {
+    "w": "dryly",
+    "n": 9
+   },
+   {
+    "w": "coldly",
+    "n": 8
+   },
+   {
+    "w": "thoughtfully",
+    "n": 15
+   },
+   {
+    "w": "viceroy",
+    "n": 19
+   },
+   {
+    "w": "impatiently",
+    "n": 8
+   },
+   {
+    "w": "blaster",
+    "n": 14
+   },
+   {
+    "w": "trader",
+    "n": 54
+   },
+   {
+    "w": "shrugged",
+    "n": 19
+   },
+   {
+    "w": "scarcely",
+    "n": 19
+   },
+   {
+    "w": "nodded",
+    "n": 22
+   },
+   {
+    "w": "atomic",
+    "n": 76
+   },
+   {
+    "w": "frowned",
+    "n": 12
+   },
+   {
+    "w": "stared",
+    "n": 27
+   },
+   {
+    "w": "paused",
+    "n": 16
+   },
+   {
+    "w": "leaned",
+    "n": 15
+   },
+   {
+    "w": "regent",
+    "n": 16
+   },
+   {
+    "w": "smiled",
+    "n": 40
+   },
+   {
+    "w": "priesthood",
+    "n": 11
+   },
+   {
+    "w": "cruiser",
+    "n": 17
+   },
+   {
+    "w": "eminence",
+    "n": 8
+   },
+   {
+    "w": "cigar",
+    "n": 15
+   }
+  ],
+  "words_to_know": [
+   {
+    "w": "viceroy",
+    "n": 19
+   },
+   {
+    "w": "thoughtfully",
+    "n": 15
+   },
+   {
+    "w": "blaster",
+    "n": 14
+   },
+   {
+    "w": "frowned",
+    "n": 12
+   },
+   {
+    "w": "dryly",
+    "n": 9
+   },
+   {
+    "w": "atomics",
+    "n": 9
+   },
+   {
+    "w": "impatiently",
+    "n": 8
+   },
+   {
+    "w": "eminence",
+    "n": 8
+   },
+   {
+    "w": "coldly",
+    "n": 8
+   },
+   {
+    "w": "ultimatum",
+    "n": 7
+   },
+   {
+    "w": "reverie",
+    "n": 7
+   },
+   {
+    "w": "murmured",
+    "n": 7
+   },
+   {
+    "w": "grimly",
+    "n": 7
+   },
+   {
+    "w": "barbarism",
+    "n": 7
+   },
+   {
+    "w": "wearily",
+    "n": 6
+   },
+   {
+    "w": "patrician",
+    "n": 6
+   },
+   {
+    "w": "milord",
+    "n": 6
+   },
+   {
+    "w": "indifferently",
+    "n": 6
+   },
+   {
+    "w": "hesitated",
+    "n": 6
+   },
+   {
+    "w": "gestured",
+    "n": 6
+   },
+   {
+    "w": "deputation",
+    "n": 6
+   },
+   {
+    "w": "uneasily",
+    "n": 5
+   },
+   {
+    "w": "uncertainly",
+    "n": 5
+   },
+   {
+    "w": "twitched",
+    "n": 5
+   },
+   {
+    "w": "stiffly",
+    "n": 5
+   },
+   {
+    "w": "stalemate",
+    "n": 5
+   },
+   {
+    "w": "sprang",
+    "n": 5
+   },
+   {
+    "w": "shone",
+    "n": 5
+   },
+   {
+    "w": "sacrilege",
+    "n": 5
+   },
+   {
+    "w": "rebelled",
+    "n": 5
+   }
+  ]
+ },
+ "arc": {
+  "points": [
+   1.577,
+   1.392,
+   1.207,
+   1.006,
+   0.784,
+   0.401,
+   -0.003,
+   -0.269,
+   -0.467,
+   -0.565,
+   -0.571,
+   -0.499,
+   -0.288,
+   0.039,
+   0.454,
+   0.89,
+   1.205,
+   1.54,
+   1.741,
+   1.834,
+   1.826,
+   1.715,
+   1.539,
+   1.252,
+   0.93,
+   0.665,
+   0.26,
+   -0.092,
+   -0.308,
+   -0.394,
+   -0.455,
+   -0.534,
+   -0.533,
+   -0.495,
+   -0.493,
+   -0.412,
+   -0.302,
+   -0.235,
+   -0.314,
+   -0.437,
+   -0.497,
+   -0.464,
+   -0.469,
+   -0.454,
+   -0.463,
+   -0.462,
+   -0.567,
+   -0.61,
+   -0.551,
+   -0.545,
+   -0.739,
+   -0.888,
+   -1.015,
+   -1.04,
+   -1.124,
+   -1.033,
+   -0.867,
+   -0.718,
+   -0.467,
+   -0.097,
+   0.293,
+   0.698,
+   0.94,
+   1.173,
+   1.249,
+   1.246,
+   1.068,
+   0.757,
+   0.472,
+   0.217,
+   0.04,
+   -0.012,
+   0.019,
+   0.085,
+   0.175,
+   0.453,
+   0.807,
+   1.078,
+   1.193,
+   1.129,
+   1.116,
+   0.983,
+   0.914,
+   0.857,
+   0.697,
+   0.451,
+   0.129,
+   -0.048,
+   -0.208,
+   -0.558,
+   -0.831,
+   -1.136,
+   -1.512,
+   -1.825,
+   -2.034,
+   -2.113,
+   -2.267,
+   -2.392,
+   -2.402,
+   -2.425
+  ],
+  "chapter_marks": [],
+  "method": "VADER word sentiment on each page's word counts (no text), 100 equal slices, smoothed, z-scored"
+ },
+ "cast": {
+  "nodes": [
+   {
+    "id": "Hardin",
+    "mentions": 255,
+    "first_chapter": 2,
+    "by_chapter": [
+     0,
+     36,
+     65,
+     56,
+     40,
+     46,
+     2,
+     3,
+     1,
+     6
+    ]
+   },
+   {
+    "id": "Mallow",
+    "mentions": 201,
+    "first_chapter": 7,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     9,
+     69,
+     61,
+     62
+    ]
+   },
+   {
+    "id": "Foundation",
+    "mentions": 164,
+    "first_chapter": 1,
+    "by_chapter": [
+     4,
+     6,
+     9,
+     17,
+     35,
+     22,
+     16,
+     23,
+     11,
+     21
+    ]
+   },
+   {
+    "id": "Seldon",
+    "mentions": 157,
+    "first_chapter": 1,
+    "by_chapter": [
+     43,
+     40,
+     13,
+     15,
+     9,
+     8,
+     5,
+     9,
+     1,
+     14
+    ]
+   },
+   {
+    "id": "Anacreon",
+    "mentions": 117,
+    "first_chapter": 2,
+    "by_chapter": [
+     0,
+     23,
+     20,
+     18,
+     37,
+     18,
+     1,
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "id": "Gaal",
+    "mentions": 103,
+    "first_chapter": 1,
+    "by_chapter": [
+     81,
+     22,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "id": "Sutt",
+    "mentions": 80,
+    "first_chapter": 3,
+    "by_chapter": [
+     0,
+     0,
+     5,
+     0,
+     0,
+     0,
+     13,
+     8,
+     14,
+     40
+    ]
+   },
+   {
+    "id": "Terminus",
+    "mentions": 76,
+    "first_chapter": 1,
+    "by_chapter": [
+     1,
+     21,
+     12,
+     25,
+     5,
+     8,
+     0,
+     0,
+     2,
+     2
+    ]
+   },
+   {
+    "id": "Wienis",
+    "mentions": 73,
+    "first_chapter": 4,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     8,
+     23,
+     42,
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "id": "Pirenne",
+    "mentions": 66,
+    "first_chapter": 2,
+    "by_chapter": [
+     0,
+     30,
+     34,
+     2,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "id": "Galaxy",
+    "mentions": 60,
+    "first_chapter": 1,
+    "by_chapter": [
+     7,
+     14,
+     7,
+     4,
+     4,
+     4,
+     3,
+     4,
+     8,
+     5
+    ]
+   },
+   {
+    "id": "Trantor",
+    "mentions": 58,
+    "first_chapter": 1,
+    "by_chapter": [
+     36,
+     19,
+     1,
+     0,
+     0,
+     0,
+     0,
+     0,
+     2,
+     0
+    ]
+   }
+  ],
+  "edges": [
+   {
+    "a": "Foundation",
+    "b": "Hardin",
+    "w": 48
+   },
+   {
+    "a": "Anacreon",
+    "b": "Hardin",
+    "w": 48
+   },
+   {
+    "a": "Anacreon",
+    "b": "Foundation",
+    "w": 35
+   },
+   {
+    "a": "Hardin",
+    "b": "Terminus",
+    "w": 32
+   },
+   {
+    "a": "Foundation",
+    "b": "Mallow",
+    "w": 32
+   },
+   {
+    "a": "Foundation",
+    "b": "Seldon",
+    "w": 29
+   },
+   {
+    "a": "Mallow",
+    "b": "Sutt",
+    "w": 27
+   },
+   {
+    "a": "Anacreon",
+    "b": "Terminus",
+    "w": 25
+   },
+   {
+    "a": "Foundation",
+    "b": "Galaxy",
+    "w": 24
+   },
+   {
+    "a": "Hardin",
+    "b": "Pirenne",
+    "w": 24
+   },
+   {
+    "a": "Hardin",
+    "b": "Seldon",
+    "w": 24
+   },
+   {
+    "a": "Foundation",
+    "b": "Sutt",
+    "w": 22
+   },
+   {
+    "a": "Anacreon",
+    "b": "Wienis",
+    "w": 22
+   },
+   {
+    "a": "Galaxy",
+    "b": "Seldon",
+    "w": 21
+   },
+   {
+    "a": "Foundation",
+    "b": "Terminus",
+    "w": 20
+   },
+   {
+    "a": "Gaal",
+    "b": "Seldon",
+    "w": 19
+   },
+   {
+    "a": "Seldon",
+    "b": "Trantor",
+    "w": 19
+   },
+   {
+    "a": "Gaal",
+    "b": "Trantor",
+    "w": 19
+   },
+   {
+    "a": "Hardin",
+    "b": "Wienis",
+    "w": 19
+   },
+   {
+    "a": "Foundation",
+    "b": "Wienis",
+    "w": 19
+   },
+   {
+    "a": "Anacreon",
+    "b": "Pirenne",
+    "w": 18
+   },
+   {
+    "a": "Seldon",
+    "b": "Terminus",
+    "w": 16
+   },
+   {
+    "a": "Galaxy",
+    "b": "Hardin",
+    "w": 16
+   },
+   {
+    "a": "Galaxy",
+    "b": "Mallow",
+    "w": 16
+   },
+   {
+    "a": "Hardin",
+    "b": "Sutt",
+    "w": 15
+   },
+   {
+    "a": "Mallow",
+    "b": "Seldon",
+    "w": 15
+   },
+   {
+    "a": "Anacreon",
+    "b": "Seldon",
+    "w": 14
+   },
+   {
+    "a": "Pirenne",
+    "b": "Terminus",
+    "w": 14
+   },
+   {
+    "a": "Seldon",
+    "b": "Sutt",
+    "w": 14
+   },
+   {
+    "a": "Galaxy",
+    "b": "Terminus",
+    "w": 13
+   },
+   {
+    "a": "Galaxy",
+    "b": "Trantor",
+    "w": 10
+   },
+   {
+    "a": "Foundation",
+    "b": "Pirenne",
+    "w": 10
+   },
+   {
+    "a": "Terminus",
+    "b": "Wienis",
+    "w": 10
+   },
+   {
+    "a": "Hardin",
+    "b": "Mallow",
+    "w": 10
+   },
+   {
+    "a": "Gaal",
+    "b": "Galaxy",
+    "w": 9
+   },
+   {
+    "a": "Anacreon",
+    "b": "Galaxy",
+    "w": 9
+   },
+   {
+    "a": "Galaxy",
+    "b": "Sutt",
+    "w": 9
+   },
+   {
+    "a": "Terminus",
+    "b": "Trantor",
+    "w": 7
+   },
+   {
+    "a": "Galaxy",
+    "b": "Pirenne",
+    "w": 7
+   },
+   {
+    "a": "Pirenne",
+    "b": "Seldon",
+    "w": 6
+   },
+   {
+    "a": "Seldon",
+    "b": "Wienis",
+    "w": 6
+   },
+   {
+    "a": "Gaal",
+    "b": "Terminus",
+    "w": 5
+   },
+   {
+    "a": "Anacreon",
+    "b": "Sutt",
+    "w": 5
+   },
+   {
+    "a": "Sutt",
+    "b": "Terminus",
+    "w": 5
+   },
+   {
+    "a": "Pirenne",
+    "b": "Sutt",
+    "w": 4
+   },
+   {
+    "a": "Mallow",
+    "b": "Terminus",
+    "w": 4
+   },
+   {
+    "a": "Hardin",
+    "b": "Trantor",
+    "w": 3
+   },
+   {
+    "a": "Galaxy",
+    "b": "Wienis",
+    "w": 3
+   }
+  ],
+  "slices": 10,
+  "method": "The most-named proper nouns in HathiTrust's per-page word counts (can include places). Two are linked when named on the same page 3+ times. Columns are tenths of the book."
+ }
+}

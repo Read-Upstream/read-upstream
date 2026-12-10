@@ -1,0 +1,891 @@
+{
+ "slug": "the-known-world",
+ "source": {
+  "name": "HathiTrust",
+  "id": "uiug.30112065416197",
+  "title": "The known world /",
+  "url": "https://babel.hathitrust.org/cgi/pt?id=uiug.30112065416197",
+  "edition": "2003"
+ },
+ "method": "word-counts",
+ "auto": true,
+ "role": "page",
+ "label": null,
+ "words": 141597,
+ "sentences": 9438,
+ "pages": 399,
+ "hours_silent": 9.4,
+ "hours_aloud": 15.7,
+ "difficulty": {
+  "fk_grade": 5.3,
+  "words_per_sentence": 15.0,
+  "median_sentence": null,
+  "long_sentence_share": null,
+  "syllables_per_word": 1.28
+ },
+ "dialogue_share": null,
+ "generated": "2026-12-10",
+ "vocabulary": {
+  "unique_words": 6792,
+  "ttr_1000": 0.365,
+  "rare_share": 0.0237,
+  "distinctive": [
+   {
+    "w": "patrollers",
+    "n": 66
+   },
+   {
+    "w": "patroller",
+    "n": 17
+   },
+   {
+    "w": "boardinghouse",
+    "n": 22
+   },
+   {
+    "w": "whas",
+    "n": 12
+   },
+   {
+    "w": "poultice",
+    "n": 9
+   },
+   {
+    "w": "overseer",
+    "n": 50
+   },
+   {
+    "w": "verandah",
+    "n": 20
+   },
+   {
+    "w": "outa",
+    "n": 9
+   },
+   {
+    "w": "nigger",
+    "n": 74
+   },
+   {
+    "w": "settee",
+    "n": 9
+   },
+   {
+    "w": "standin",
+    "n": 8
+   },
+   {
+    "w": "quieted",
+    "n": 8
+   },
+   {
+    "w": "mornin",
+    "n": 32
+   },
+   {
+    "w": "mule",
+    "n": 74
+   },
+   {
+    "w": "knelt",
+    "n": 14
+   },
+   {
+    "w": "dutiful",
+    "n": 9
+   },
+   {
+    "w": "plantation",
+    "n": 92
+   },
+   {
+    "w": "parlor",
+    "n": 38
+   },
+   {
+    "w": "yall",
+    "n": 27
+   },
+   {
+    "w": "tablecloth",
+    "n": 8
+   },
+   {
+    "w": "blueberries",
+    "n": 19
+   },
+   {
+    "w": "pallet",
+    "n": 19
+   },
+   {
+    "w": "slaves",
+    "n": 218
+   },
+   {
+    "w": "niggers",
+    "n": 12
+   }
+  ],
+  "words_to_know": [
+   {
+    "w": "overseer",
+    "n": 50
+   },
+   {
+    "w": "mornin",
+    "n": 32
+   },
+   {
+    "w": "verandah",
+    "n": 20
+   },
+   {
+    "w": "pallet",
+    "n": 19
+   },
+   {
+    "w": "blueberries",
+    "n": 19
+   },
+   {
+    "w": "hearth",
+    "n": 16
+   },
+   {
+    "w": "gambler",
+    "n": 16
+   },
+   {
+    "w": "tellin",
+    "n": 15
+   },
+   {
+    "w": "mules",
+    "n": 15
+   },
+   {
+    "w": "knelt",
+    "n": 14
+   },
+   {
+    "w": "chaps",
+    "n": 13
+   },
+   {
+    "w": "niggers",
+    "n": 12
+   },
+   {
+    "w": "workin",
+    "n": 10
+   },
+   {
+    "w": "sighed",
+    "n": 9
+   },
+   {
+    "w": "settee",
+    "n": 9
+   },
+   {
+    "w": "poultice",
+    "n": 9
+   },
+   {
+    "w": "pamphlets",
+    "n": 9
+   },
+   {
+    "w": "dutiful",
+    "n": 9
+   },
+   {
+    "w": "tablecloth",
+    "n": 8
+   },
+   {
+    "w": "standin",
+    "n": 8
+   },
+   {
+    "w": "quieted",
+    "n": 8
+   },
+   {
+    "w": "molasses",
+    "n": 8
+   },
+   {
+    "w": "limping",
+    "n": 8
+   },
+   {
+    "w": "frock",
+    "n": 8
+   },
+   {
+    "w": "shaker",
+    "n": 7
+   },
+   {
+    "w": "neared",
+    "n": 7
+   },
+   {
+    "w": "layin",
+    "n": 7
+   },
+   {
+    "w": "hisself",
+    "n": 7
+   },
+   {
+    "w": "dismounted",
+    "n": 7
+   },
+   {
+    "w": "whittling",
+    "n": 6
+   }
+  ]
+ },
+ "arc": {
+  "points": [
+   1.195,
+   1.199,
+   1.29,
+   1.339,
+   1.439,
+   1.51,
+   1.465,
+   1.291,
+   1.197,
+   1.113,
+   0.918,
+   0.533,
+   0.109,
+   -0.437,
+   -0.896,
+   -1.179,
+   -1.306,
+   -1.518,
+   -1.724,
+   -1.752,
+   -1.558,
+   -1.214,
+   -0.71,
+   -0.224,
+   0.155,
+   0.45,
+   0.8,
+   1.166,
+   1.455,
+   1.65,
+   1.672,
+   1.568,
+   1.459,
+   1.335,
+   1.306,
+   1.369,
+   1.35,
+   1.337,
+   1.291,
+   1.358,
+   1.426,
+   1.463,
+   1.506,
+   1.434,
+   1.138,
+   0.876,
+   0.556,
+   0.274,
+   -0.048,
+   -0.325,
+   -0.598,
+   -0.777,
+   -0.885,
+   -0.865,
+   -0.796,
+   -0.68,
+   -0.648,
+   -0.602,
+   -0.606,
+   -0.551,
+   -0.536,
+   -0.562,
+   -0.588,
+   -0.672,
+   -0.734,
+   -0.667,
+   -0.617,
+   -0.471,
+   -0.284,
+   -0.219,
+   -0.165,
+   -0.085,
+   0.054,
+   0.201,
+   0.228,
+   0.279,
+   0.159,
+   -0.096,
+   -0.215,
+   -0.274,
+   -0.346,
+   -0.448,
+   -0.55,
+   -0.573,
+   -0.684,
+   -0.644,
+   -0.546,
+   -0.545,
+   -0.614,
+   -0.78,
+   -0.87,
+   -1.008,
+   -1.153,
+   -1.168,
+   -1.276,
+   -1.332,
+   -1.376,
+   -1.384,
+   -1.277,
+   -1.259
+  ],
+  "chapter_marks": [],
+  "method": "VADER word sentiment on each page's word counts (no text), 100 equal slices, smoothed, z-scored"
+ },
+ "cast": {
+  "nodes": [
+   {
+    "id": "Henry",
+    "mentions": 527,
+    "first_chapter": 1,
+    "by_chapter": [
+     88,
+     87,
+     109,
+     139,
+     36,
+     13,
+     12,
+     23,
+     12,
+     8
+    ]
+   },
+   {
+    "id": "Moses",
+    "mentions": 423,
+    "first_chapter": 1,
+    "by_chapter": [
+     27,
+     46,
+     22,
+     31,
+     30,
+     22,
+     31,
+     66,
+     70,
+     78
+    ]
+   },
+   {
+    "id": "Skiffington",
+    "mentions": 405,
+    "first_chapter": 1,
+    "by_chapter": [
+     29,
+     26,
+     13,
+     32,
+     95,
+     13,
+     31,
+     63,
+     32,
+     71
+    ]
+   },
+   {
+    "id": "Robbins",
+    "mentions": 372,
+    "first_chapter": 1,
+    "by_chapter": [
+     79,
+     49,
+     63,
+     115,
+     25,
+     2,
+     1,
+     6,
+     12,
+     20
+    ]
+   },
+   {
+    "id": "Caldonia",
+    "mentions": 304,
+    "first_chapter": 1,
+    "by_chapter": [
+     33,
+     31,
+     30,
+     15,
+     39,
+     27,
+     25,
+     41,
+     33,
+     30
+    ]
+   },
+   {
+    "id": "Augustus",
+    "mentions": 291,
+    "first_chapter": 1,
+    "by_chapter": [
+     38,
+     57,
+     10,
+     31,
+     3,
+     45,
+     1,
+     52,
+     46,
+     8
+    ]
+   },
+   {
+    "id": "Elias",
+    "mentions": 254,
+    "first_chapter": 1,
+    "by_chapter": [
+     19,
+     20,
+     105,
+     1,
+     2,
+     5,
+     11,
+     3,
+     52,
+     36
+    ]
+   },
+   {
+    "id": "Fern",
+    "mentions": 191,
+    "first_chapter": 1,
+    "by_chapter": [
+     19,
+     15,
+     30,
+     35,
+     4,
+     5,
+     55,
+     22,
+     0,
+     6
+    ]
+   },
+   {
+    "id": "Mildred",
+    "mentions": 159,
+    "first_chapter": 1,
+    "by_chapter": [
+     23,
+     36,
+     5,
+     23,
+     1,
+     1,
+     0,
+     17,
+     6,
+     47
+    ]
+   },
+   {
+    "id": "John",
+    "mentions": 152,
+    "first_chapter": 1,
+    "by_chapter": [
+     22,
+     8,
+     5,
+     8,
+     22,
+     9,
+     1,
+     31,
+     13,
+     33
+    ]
+   },
+   {
+    "id": "Stamford",
+    "mentions": 148,
+    "first_chapter": 2,
+    "by_chapter": [
+     0,
+     20,
+     7,
+     1,
+     19,
+     77,
+     0,
+     1,
+     1,
+     22
+    ]
+   },
+   {
+    "id": "Celeste",
+    "mentions": 134,
+    "first_chapter": 1,
+    "by_chapter": [
+     3,
+     9,
+     31,
+     0,
+     5,
+     10,
+     6,
+     4,
+     34,
+     32
+    ]
+   }
+  ],
+  "edges": [
+   {
+    "a": "Henry",
+    "b": "Moses",
+    "w": 78
+   },
+   {
+    "a": "Caldonia",
+    "b": "Moses",
+    "w": 72
+   },
+   {
+    "a": "Caldonia",
+    "b": "Henry",
+    "w": 70
+   },
+   {
+    "a": "John",
+    "b": "Skiffington",
+    "w": 66
+   },
+   {
+    "a": "Henry",
+    "b": "Robbins",
+    "w": 65
+   },
+   {
+    "a": "Elias",
+    "b": "Moses",
+    "w": 61
+   },
+   {
+    "a": "Augustus",
+    "b": "Mildred",
+    "w": 54
+   },
+   {
+    "a": "Celeste",
+    "b": "Elias",
+    "w": 48
+   },
+   {
+    "a": "Elias",
+    "b": "Henry",
+    "w": 47
+   },
+   {
+    "a": "Celeste",
+    "b": "Moses",
+    "w": 45
+   },
+   {
+    "a": "Augustus",
+    "b": "Henry",
+    "w": 45
+   },
+   {
+    "a": "Moses",
+    "b": "Robbins",
+    "w": 41
+   },
+   {
+    "a": "Augustus",
+    "b": "Robbins",
+    "w": 41
+   },
+   {
+    "a": "Caldonia",
+    "b": "Elias",
+    "w": 40
+   },
+   {
+    "a": "Moses",
+    "b": "Skiffington",
+    "w": 40
+   },
+   {
+    "a": "Caldonia",
+    "b": "Fern",
+    "w": 38
+   },
+   {
+    "a": "Henry",
+    "b": "Mildred",
+    "w": 38
+   },
+   {
+    "a": "Mildred",
+    "b": "Robbins",
+    "w": 36
+   },
+   {
+    "a": "Robbins",
+    "b": "Skiffington",
+    "w": 32
+   },
+   {
+    "a": "Fern",
+    "b": "Henry",
+    "w": 31
+   },
+   {
+    "a": "Celeste",
+    "b": "Henry",
+    "w": 29
+   },
+   {
+    "a": "Caldonia",
+    "b": "Celeste",
+    "w": 29
+   },
+   {
+    "a": "Mildred",
+    "b": "Moses",
+    "w": 28
+   },
+   {
+    "a": "Augustus",
+    "b": "Moses",
+    "w": 27
+   },
+   {
+    "a": "Caldonia",
+    "b": "Robbins",
+    "w": 27
+   },
+   {
+    "a": "Augustus",
+    "b": "Skiffington",
+    "w": 27
+   },
+   {
+    "a": "Mildred",
+    "b": "Skiffington",
+    "w": 26
+   },
+   {
+    "a": "Caldonia",
+    "b": "Skiffington",
+    "w": 24
+   },
+   {
+    "a": "Elias",
+    "b": "Robbins",
+    "w": 22
+   },
+   {
+    "a": "Fern",
+    "b": "Robbins",
+    "w": 22
+   },
+   {
+    "a": "Fern",
+    "b": "Moses",
+    "w": 21
+   },
+   {
+    "a": "Henry",
+    "b": "Skiffington",
+    "w": 21
+   },
+   {
+    "a": "Augustus",
+    "b": "Caldonia",
+    "w": 21
+   },
+   {
+    "a": "John",
+    "b": "Robbins",
+    "w": 20
+   },
+   {
+    "a": "Moses",
+    "b": "Stamford",
+    "w": 20
+   },
+   {
+    "a": "Elias",
+    "b": "Skiffington",
+    "w": 19
+   },
+   {
+    "a": "John",
+    "b": "Moses",
+    "w": 18
+   },
+   {
+    "a": "Caldonia",
+    "b": "Stamford",
+    "w": 18
+   },
+   {
+    "a": "John",
+    "b": "Mildred",
+    "w": 17
+   },
+   {
+    "a": "Henry",
+    "b": "Stamford",
+    "w": 17
+   },
+   {
+    "a": "Augustus",
+    "b": "John",
+    "w": 16
+   },
+   {
+    "a": "Elias",
+    "b": "Stamford",
+    "w": 16
+   },
+   {
+    "a": "Celeste",
+    "b": "Stamford",
+    "w": 16
+   },
+   {
+    "a": "Henry",
+    "b": "John",
+    "w": 13
+   },
+   {
+    "a": "Caldonia",
+    "b": "Mildred",
+    "w": 13
+   },
+   {
+    "a": "Augustus",
+    "b": "Fern",
+    "w": 13
+   },
+   {
+    "a": "Elias",
+    "b": "Fern",
+    "w": 12
+   },
+   {
+    "a": "Fern",
+    "b": "Skiffington",
+    "w": 12
+   },
+   {
+    "a": "Fern",
+    "b": "Mildred",
+    "w": 11
+   },
+   {
+    "a": "Augustus",
+    "b": "Elias",
+    "w": 10
+   },
+   {
+    "a": "Celeste",
+    "b": "Robbins",
+    "w": 10
+   },
+   {
+    "a": "Caldonia",
+    "b": "John",
+    "w": 9
+   },
+   {
+    "a": "Elias",
+    "b": "Mildred",
+    "w": 9
+   },
+   {
+    "a": "Elias",
+    "b": "John",
+    "w": 9
+   },
+   {
+    "a": "Celeste",
+    "b": "Skiffington",
+    "w": 9
+   },
+   {
+    "a": "Celeste",
+    "b": "Fern",
+    "w": 8
+   },
+   {
+    "a": "Fern",
+    "b": "Stamford",
+    "w": 6
+   },
+   {
+    "a": "Celeste",
+    "b": "John",
+    "w": 6
+   },
+   {
+    "a": "Augustus",
+    "b": "Stamford",
+    "w": 6
+   },
+   {
+    "a": "Augustus",
+    "b": "Celeste",
+    "w": 6
+   },
+   {
+    "a": "Robbins",
+    "b": "Stamford",
+    "w": 6
+   },
+   {
+    "a": "Fern",
+    "b": "John",
+    "w": 5
+   },
+   {
+    "a": "Mildred",
+    "b": "Stamford",
+    "w": 5
+   },
+   {
+    "a": "Celeste",
+    "b": "Mildred",
+    "w": 4
+   }
+  ],
+  "slices": 10,
+  "method": "The most-named proper nouns in HathiTrust's per-page word counts (can include places). Two are linked when named on the same page 3+ times. Columns are tenths of the book."
+ }
+}

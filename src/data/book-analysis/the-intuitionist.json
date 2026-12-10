@@ -1,0 +1,871 @@
+{
+ "slug": "the-intuitionist",
+ "source": {
+  "name": "HathiTrust",
+  "id": "mdp.39015046886894",
+  "title": "The intuitionist /",
+  "url": "https://babel.hathitrust.org/cgi/pt?id=mdp.39015046886894",
+  "edition": "1999"
+ },
+ "method": "word-counts",
+ "auto": true,
+ "role": "page",
+ "label": null,
+ "words": 85002,
+ "sentences": 6544,
+ "pages": 266,
+ "hours_silent": 5.7,
+ "hours_aloud": 9.4,
+ "difficulty": {
+  "fk_grade": 5.8,
+  "words_per_sentence": 13.0,
+  "median_sentence": null,
+  "long_sentence_share": null,
+  "syllables_per_word": 1.38
+ },
+ "dialogue_share": null,
+ "generated": "2026-12-10",
+ "vocabulary": {
+  "unique_words": 9743,
+  "ttr_1000": 0.448,
+  "rare_share": 0.0384,
+  "distinctive": [
+   {
+    "w": "verticality",
+    "n": 12
+   },
+   {
+    "w": "genies",
+    "n": 8
+   },
+   {
+    "w": "elevator",
+    "n": 307
+   },
+   {
+    "w": "elevators",
+    "n": 75
+   },
+   {
+    "w": "freefall",
+    "n": 8
+   },
+   {
+    "w": "inspectors",
+    "n": 62
+   },
+   {
+    "w": "conveyance",
+    "n": 8
+   },
+   {
+    "w": "escalator",
+    "n": 12
+   },
+   {
+    "w": "nods",
+    "n": 18
+   },
+   {
+    "w": "notebooks",
+    "n": 13
+   },
+   {
+    "w": "stoop",
+    "n": 10
+   },
+   {
+    "w": "colored",
+    "n": 112
+   },
+   {
+    "w": "leans",
+    "n": 12
+   },
+   {
+    "w": "stares",
+    "n": 12
+   },
+   {
+    "w": "janitor",
+    "n": 9
+   },
+   {
+    "w": "chauffeur",
+    "n": 8
+   },
+   {
+    "w": "handkerchief",
+    "n": 8
+   },
+   {
+    "w": "nigger",
+    "n": 10
+   },
+   {
+    "w": "sedan",
+    "n": 15
+   },
+   {
+    "w": "parlor",
+    "n": 9
+   },
+   {
+    "w": "tending",
+    "n": 8
+   },
+   {
+    "w": "dime",
+    "n": 18
+   },
+   {
+    "w": "hears",
+    "n": 23
+   },
+   {
+    "w": "catastrophic",
+    "n": 14
+   }
+  ],
+  "words_to_know": [
+   {
+    "w": "notebooks",
+    "n": 13
+   },
+   {
+    "w": "leans",
+    "n": 12
+   },
+   {
+    "w": "escalator",
+    "n": 12
+   },
+   {
+    "w": "stoop",
+    "n": 10
+   },
+   {
+    "w": "janitor",
+    "n": 9
+   },
+   {
+    "w": "tending",
+    "n": 8
+   },
+   {
+    "w": "handkerchief",
+    "n": 8
+   },
+   {
+    "w": "genies",
+    "n": 8
+   },
+   {
+    "w": "freefall",
+    "n": 8
+   },
+   {
+    "w": "conveyance",
+    "n": 8
+   },
+   {
+    "w": "chauffeur",
+    "n": 8
+   },
+   {
+    "w": "withdraws",
+    "n": 7
+   },
+   {
+    "w": "sabotaged",
+    "n": 7
+   },
+   {
+    "w": "frowns",
+    "n": 7
+   },
+   {
+    "w": "watchman",
+    "n": 6
+   },
+   {
+    "w": "trembling",
+    "n": 6
+   },
+   {
+    "w": "tenements",
+    "n": 6
+   },
+   {
+    "w": "screwdrivers",
+    "n": 6
+   },
+   {
+    "w": "preoccupied",
+    "n": 6
+   },
+   {
+    "w": "lumps",
+    "n": 6
+   },
+   {
+    "w": "imagines",
+    "n": 6
+   },
+   {
+    "w": "idling",
+    "n": 6
+   },
+   {
+    "w": "gymnasium",
+    "n": 6
+   },
+   {
+    "w": "counterweight",
+    "n": 6
+   },
+   {
+    "w": "bouncers",
+    "n": 6
+   },
+   {
+    "w": "wearily",
+    "n": 5
+   },
+   {
+    "w": "slaps",
+    "n": 5
+   },
+   {
+    "w": "shafts",
+    "n": 5
+   },
+   {
+    "w": "selector",
+    "n": 5
+   },
+   {
+    "w": "receptionist",
+    "n": 5
+   }
+  ]
+ },
+ "arc": {
+  "points": [
+   1.304,
+   1.163,
+   1.059,
+   0.977,
+   0.863,
+   0.747,
+   0.583,
+   0.469,
+   0.287,
+   0.045,
+   -0.056,
+   -0.154,
+   -0.297,
+   -0.285,
+   -0.324,
+   -0.351,
+   -0.436,
+   -0.44,
+   -0.413,
+   -0.391,
+   -0.42,
+   -0.416,
+   -0.501,
+   -0.432,
+   -0.332,
+   -0.185,
+   -0.082,
+   0.029,
+   0.027,
+   0.098,
+   0.225,
+   0.176,
+   -0.101,
+   -0.328,
+   -0.523,
+   -0.675,
+   -0.843,
+   -0.838,
+   -0.854,
+   -0.98,
+   -0.865,
+   -0.569,
+   -0.295,
+   -0.123,
+   -0.107,
+   -0.032,
+   -0.007,
+   0.002,
+   0.204,
+   0.391,
+   0.463,
+   0.467,
+   0.589,
+   0.92,
+   1.164,
+   1.333,
+   1.57,
+   1.597,
+   1.534,
+   1.531,
+   1.591,
+   1.539,
+   1.336,
+   1.207,
+   1.134,
+   1.033,
+   0.952,
+   0.818,
+   0.586,
+   0.264,
+   -0.02,
+   -0.232,
+   -0.478,
+   -0.691,
+   -0.949,
+   -1.049,
+   -1.052,
+   -1.007,
+   -0.839,
+   -0.725,
+   -0.716,
+   -0.752,
+   -0.915,
+   -1.113,
+   -1.379,
+   -1.671,
+   -1.91,
+   -2.194,
+   -2.331,
+   -2.242,
+   -2.003,
+   -1.509,
+   -0.898,
+   -0.341,
+   0.283,
+   0.98,
+   1.409,
+   1.853,
+   2.249,
+   2.62
+  ],
+  "chapter_marks": [],
+  "method": "VADER word sentiment on each page's word counts (no text), 100 equal slices, smoothed, z-scored"
+ },
+ "cast": {
+  "nodes": [
+   {
+    "id": "Lila",
+    "mentions": 575,
+    "first_chapter": 1,
+    "by_chapter": [
+     99,
+     94,
+     54,
+     60,
+     50,
+     31,
+     54,
+     41,
+     28,
+     64
+    ]
+   },
+   {
+    "id": "Mae",
+    "mentions": 575,
+    "first_chapter": 1,
+    "by_chapter": [
+     99,
+     94,
+     54,
+     60,
+     50,
+     31,
+     54,
+     41,
+     28,
+     64
+    ]
+   },
+   {
+    "id": "Fulton",
+    "mentions": 152,
+    "first_chapter": 1,
+    "by_chapter": [
+     5,
+     9,
+     17,
+     40,
+     8,
+     12,
+     8,
+     9,
+     17,
+     27
+    ]
+   },
+   {
+    "id": "Chancre",
+    "mentions": 139,
+    "first_chapter": 1,
+    "by_chapter": [
+     30,
+     9,
+     10,
+     0,
+     30,
+     14,
+     13,
+     16,
+     12,
+     5
+    ]
+   },
+   {
+    "id": "Reed",
+    "mentions": 99,
+    "first_chapter": 2,
+    "by_chapter": [
+     0,
+     13,
+     31,
+     3,
+     31,
+     3,
+     6,
+     6,
+     4,
+     2
+    ]
+   },
+   {
+    "id": "Department",
+    "mentions": 91,
+    "first_chapter": 1,
+    "by_chapter": [
+     18,
+     15,
+     1,
+     4,
+     9,
+     5,
+     12,
+     14,
+     8,
+     5
+    ]
+   },
+   {
+    "id": "Chuck",
+    "mentions": 91,
+    "first_chapter": 1,
+    "by_chapter": [
+     18,
+     20,
+     0,
+     0,
+     26,
+     0,
+     8,
+     18,
+     1,
+     0
+    ]
+   },
+   {
+    "id": "Natchez",
+    "mentions": 84,
+    "first_chapter": 2,
+    "by_chapter": [
+     0,
+     1,
+     6,
+     0,
+     9,
+     20,
+     17,
+     18,
+     11,
+     2
+    ]
+   },
+   {
+    "id": "Arbo",
+    "mentions": 79,
+    "first_chapter": 1,
+    "by_chapter": [
+     12,
+     3,
+     4,
+     1,
+     5,
+     2,
+     0,
+     2,
+     35,
+     15
+    ]
+   },
+   {
+    "id": "Pompey",
+    "mentions": 78,
+    "first_chapter": 1,
+    "by_chapter": [
+     8,
+     13,
+     1,
+     4,
+     2,
+     2,
+     12,
+     28,
+     1,
+     7
+    ]
+   },
+   {
+    "id": "Ben",
+    "mentions": 65,
+    "first_chapter": 3,
+    "by_chapter": [
+     0,
+     0,
+     43,
+     0,
+     1,
+     0,
+     0,
+     3,
+     16,
+     2
+    ]
+   },
+   {
+    "id": "John",
+    "mentions": 64,
+    "first_chapter": 2,
+    "by_chapter": [
+     0,
+     45,
+     7,
+     0,
+     0,
+     0,
+     0,
+     0,
+     11,
+     1
+    ]
+   }
+  ],
+  "edges": [
+   {
+    "a": "Lila",
+    "b": "Mae",
+    "w": 190
+   },
+   {
+    "a": "Fulton",
+    "b": "Lila",
+    "w": 68
+   },
+   {
+    "a": "Fulton",
+    "b": "Mae",
+    "w": 68
+   },
+   {
+    "a": "Chancre",
+    "b": "Lila",
+    "w": 62
+   },
+   {
+    "a": "Chancre",
+    "b": "Mae",
+    "w": 62
+   },
+   {
+    "a": "Department",
+    "b": "Lila",
+    "w": 48
+   },
+   {
+    "a": "Department",
+    "b": "Mae",
+    "w": 48
+   },
+   {
+    "a": "Lila",
+    "b": "Reed",
+    "w": 42
+   },
+   {
+    "a": "Mae",
+    "b": "Reed",
+    "w": 42
+   },
+   {
+    "a": "Lila",
+    "b": "Natchez",
+    "w": 35
+   },
+   {
+    "a": "Mae",
+    "b": "Natchez",
+    "w": 35
+   },
+   {
+    "a": "Arbo",
+    "b": "Lila",
+    "w": 31
+   },
+   {
+    "a": "Arbo",
+    "b": "Mae",
+    "w": 31
+   },
+   {
+    "a": "Lila",
+    "b": "Pompey",
+    "w": 30
+   },
+   {
+    "a": "Mae",
+    "b": "Pompey",
+    "w": 30
+   },
+   {
+    "a": "Chancre",
+    "b": "Department",
+    "w": 28
+   },
+   {
+    "a": "Chuck",
+    "b": "Lila",
+    "w": 26
+   },
+   {
+    "a": "Chuck",
+    "b": "Mae",
+    "w": 26
+   },
+   {
+    "a": "Chancre",
+    "b": "Reed",
+    "w": 24
+   },
+   {
+    "a": "Chancre",
+    "b": "Fulton",
+    "w": 23
+   },
+   {
+    "a": "Fulton",
+    "b": "Natchez",
+    "w": 23
+   },
+   {
+    "a": "Chancre",
+    "b": "Chuck",
+    "w": 21
+   },
+   {
+    "a": "Fulton",
+    "b": "Reed",
+    "w": 21
+   },
+   {
+    "a": "Chancre",
+    "b": "Pompey",
+    "w": 19
+   },
+   {
+    "a": "Natchez",
+    "b": "Reed",
+    "w": 18
+   },
+   {
+    "a": "Arbo",
+    "b": "Fulton",
+    "w": 17
+   },
+   {
+    "a": "Chancre",
+    "b": "Natchez",
+    "w": 16
+   },
+   {
+    "a": "Chuck",
+    "b": "Department",
+    "w": 15
+   },
+   {
+    "a": "John",
+    "b": "Lila",
+    "w": 15
+   },
+   {
+    "a": "John",
+    "b": "Mae",
+    "w": 15
+   },
+   {
+    "a": "Department",
+    "b": "Fulton",
+    "w": 15
+   },
+   {
+    "a": "Arbo",
+    "b": "Chancre",
+    "w": 14
+   },
+   {
+    "a": "Department",
+    "b": "Pompey",
+    "w": 14
+   },
+   {
+    "a": "Department",
+    "b": "Reed",
+    "w": 13
+   },
+   {
+    "a": "Natchez",
+    "b": "Pompey",
+    "w": 11
+   },
+   {
+    "a": "Department",
+    "b": "Natchez",
+    "w": 10
+   },
+   {
+    "a": "Arbo",
+    "b": "Department",
+    "w": 9
+   },
+   {
+    "a": "Fulton",
+    "b": "Pompey",
+    "w": 9
+   },
+   {
+    "a": "Pompey",
+    "b": "Reed",
+    "w": 9
+   },
+   {
+    "a": "Ben",
+    "b": "Fulton",
+    "w": 9
+   },
+   {
+    "a": "Ben",
+    "b": "Lila",
+    "w": 9
+   },
+   {
+    "a": "Ben",
+    "b": "Mae",
+    "w": 9
+   },
+   {
+    "a": "Arbo",
+    "b": "Natchez",
+    "w": 9
+   },
+   {
+    "a": "Department",
+    "b": "John",
+    "w": 7
+   },
+   {
+    "a": "Arbo",
+    "b": "Reed",
+    "w": 7
+   },
+   {
+    "a": "Arbo",
+    "b": "Ben",
+    "w": 7
+   },
+   {
+    "a": "Chuck",
+    "b": "Pompey",
+    "w": 6
+   },
+   {
+    "a": "Ben",
+    "b": "Department",
+    "w": 6
+   },
+   {
+    "a": "Ben",
+    "b": "John",
+    "w": 5
+   },
+   {
+    "a": "Chuck",
+    "b": "Fulton",
+    "w": 5
+   },
+   {
+    "a": "Ben",
+    "b": "Chancre",
+    "w": 5
+   },
+   {
+    "a": "Arbo",
+    "b": "Chuck",
+    "w": 4
+   },
+   {
+    "a": "Fulton",
+    "b": "John",
+    "w": 4
+   },
+   {
+    "a": "Arbo",
+    "b": "John",
+    "w": 4
+   },
+   {
+    "a": "Chuck",
+    "b": "Natchez",
+    "w": 4
+   },
+   {
+    "a": "Ben",
+    "b": "Natchez",
+    "w": 4
+   },
+   {
+    "a": "Chancre",
+    "b": "John",
+    "w": 3
+   },
+   {
+    "a": "John",
+    "b": "Reed",
+    "w": 3
+   },
+   {
+    "a": "Chuck",
+    "b": "Reed",
+    "w": 3
+   },
+   {
+    "a": "Ben",
+    "b": "Reed",
+    "w": 3
+   }
+  ],
+  "slices": 10,
+  "method": "The most-named proper nouns in HathiTrust's per-page word counts (can include places). Two are linked when named on the same page 3+ times. Columns are tenths of the book."
+ }
+}

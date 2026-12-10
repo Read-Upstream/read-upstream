@@ -1,0 +1,756 @@
+{
+ "slug": "the-castle",
+ "source": {
+  "name": "HathiTrust",
+  "id": "dul1.ark:/13960/t0103hg2p",
+  "title": "The castle /",
+  "url": "https://babel.hathitrust.org/cgi/pt?id=dul1.ark:/13960/t0103hg2p",
+  "edition": "1945"
+ },
+ "method": "word-counts",
+ "auto": true,
+ "role": "page",
+ "label": null,
+ "words": 106522,
+ "sentences": 4655,
+ "pages": 364,
+ "hours_silent": 7.1,
+ "hours_aloud": 11.8,
+ "difficulty": {
+  "fk_grade": 9.5,
+  "words_per_sentence": 22.9,
+  "median_sentence": null,
+  "long_sentence_share": null,
+  "syllables_per_word": 1.37
+ },
+ "dialogue_share": null,
+ "generated": "2026-12-10",
+ "vocabulary": {
+  "unique_words": 7809,
+  "ttr_1000": 0.397,
+  "rare_share": 0.0352,
+  "distinctive": [
+   {
+    "w": "intendent",
+    "n": 9
+   },
+   {
+    "w": "lowed",
+    "n": 8
+   },
+   {
+    "w": "landlady",
+    "n": 140
+   },
+   {
+    "w": "taproom",
+    "n": 19
+   },
+   {
+    "w": "castellan",
+    "n": 11
+   },
+   {
+    "w": "bureaux",
+    "n": 9
+   },
+   {
+    "w": "coachman",
+    "n": 15
+   },
+   {
+    "w": "tion",
+    "n": 24
+   },
+   {
+    "w": "assistants",
+    "n": 139
+   },
+   {
+    "w": "sledge",
+    "n": 34
+   },
+   {
+    "w": "plied",
+    "n": 8
+   },
+   {
+    "w": "comprehensible",
+    "n": 8
+   },
+   {
+    "w": "janitor",
+    "n": 20
+   },
+   {
+    "w": "reproach",
+    "n": 10
+   },
+   {
+    "w": "incomprehensible",
+    "n": 15
+   },
+   {
+    "w": "ment",
+    "n": 12
+   },
+   {
+    "w": "landlord",
+    "n": 64
+   },
+   {
+    "w": "maids",
+    "n": 13
+   },
+   {
+    "w": "messengers",
+    "n": 10
+   },
+   {
+    "w": "reverence",
+    "n": 11
+   },
+   {
+    "w": "nodded",
+    "n": 16
+   },
+   {
+    "w": "nearer",
+    "n": 14
+   },
+   {
+    "w": "messenger",
+    "n": 51
+   },
+   {
+    "w": "scarcely",
+    "n": 12
+   }
+  ],
+  "words_to_know": [
+   {
+    "w": "landlady",
+    "n": 140
+   },
+   {
+    "w": "sledge",
+    "n": 34
+   },
+   {
+    "w": "janitor",
+    "n": 20
+   },
+   {
+    "w": "taproom",
+    "n": 19
+   },
+   {
+    "w": "incomprehensible",
+    "n": 15
+   },
+   {
+    "w": "coachman",
+    "n": 15
+   },
+   {
+    "w": "maids",
+    "n": 13
+   },
+   {
+    "w": "reverence",
+    "n": 11
+   },
+   {
+    "w": "castellan",
+    "n": 11
+   },
+   {
+    "w": "reproach",
+    "n": 10
+   },
+   {
+    "w": "messengers",
+    "n": 10
+   },
+   {
+    "w": "unimportant",
+    "n": 9
+   },
+   {
+    "w": "trembling",
+    "n": 9
+   },
+   {
+    "w": "gazing",
+    "n": 9
+   },
+   {
+    "w": "bureaux",
+    "n": 9
+   },
+   {
+    "w": "plied",
+    "n": 8
+   },
+   {
+    "w": "comprehensible",
+    "n": 8
+   },
+   {
+    "w": "trifling",
+    "n": 7
+   },
+   {
+    "w": "railings",
+    "n": 7
+   },
+   {
+    "w": "improbable",
+    "n": 7
+   },
+   {
+    "w": "hurried",
+    "n": 7
+   },
+   {
+    "w": "hitherto",
+    "n": 7
+   },
+   {
+    "w": "gazed",
+    "n": 7
+   },
+   {
+    "w": "fiancee",
+    "n": 7
+   },
+   {
+    "w": "bosom",
+    "n": 7
+   },
+   {
+    "w": "tions",
+    "n": 6
+   },
+   {
+    "w": "glanced",
+    "n": 6
+   },
+   {
+    "w": "fetching",
+    "n": 6
+   },
+   {
+    "w": "enquired",
+    "n": 6
+   },
+   {
+    "w": "breathed",
+    "n": 6
+   }
+  ]
+ },
+ "arc": {
+  "points": [
+   1.417,
+   1.243,
+   1.0,
+   0.786,
+   0.606,
+   0.205,
+   -0.017,
+   -0.131,
+   -0.214,
+   -0.347,
+   -0.339,
+   -0.213,
+   -0.047,
+   0.165,
+   0.379,
+   0.517,
+   0.564,
+   0.498,
+   0.481,
+   0.427,
+   0.357,
+   0.256,
+   0.094,
+   -0.037,
+   -0.114,
+   -0.129,
+   -0.011,
+   0.113,
+   0.205,
+   0.299,
+   0.398,
+   0.619,
+   0.882,
+   1.022,
+   1.147,
+   1.233,
+   1.346,
+   1.367,
+   1.385,
+   1.505,
+   1.446,
+   1.208,
+   1.036,
+   0.802,
+   0.497,
+   0.13,
+   -0.098,
+   -0.404,
+   -0.806,
+   -1.099,
+   -1.192,
+   -1.277,
+   -1.228,
+   -1.15,
+   -1.031,
+   -0.974,
+   -0.878,
+   -0.847,
+   -0.841,
+   -0.902,
+   -0.911,
+   -1.016,
+   -1.06,
+   -1.178,
+   -1.375,
+   -1.447,
+   -1.407,
+   -1.386,
+   -1.361,
+   -1.409,
+   -1.478,
+   -1.537,
+   -1.447,
+   -1.195,
+   -1.119,
+   -1.093,
+   -0.994,
+   -0.933,
+   -0.811,
+   -0.63,
+   -0.522,
+   -0.496,
+   -0.55,
+   -0.47,
+   -0.387,
+   -0.37,
+   -0.246,
+   -0.17,
+   -0.048,
+   0.124,
+   0.331,
+   0.63,
+   0.885,
+   1.187,
+   1.544,
+   1.838,
+   2.03,
+   2.198,
+   2.389,
+   2.583
+  ],
+  "chapter_marks": [],
+  "method": "VADER word sentiment on each page's word counts (no text), 100 equal slices, smoothed, z-scored"
+ },
+ "cast": {
+  "nodes": [
+   {
+    "id": "Frieda",
+    "mentions": 388,
+    "first_chapter": 2,
+    "by_chapter": [
+     0,
+     77,
+     40,
+     57,
+     36,
+     55,
+     20,
+     38,
+     25,
+     40
+    ]
+   },
+   {
+    "id": "Klamm",
+    "mentions": 324,
+    "first_chapter": 2,
+    "by_chapter": [
+     0,
+     35,
+     35,
+     57,
+     76,
+     46,
+     48,
+     12,
+     8,
+     7
+    ]
+   },
+   {
+    "id": "Barnabas",
+    "mentions": 247,
+    "first_chapter": 1,
+    "by_chapter": [
+     2,
+     58,
+     6,
+     0,
+     32,
+     9,
+     85,
+     12,
+     40,
+     3
+    ]
+   },
+   {
+    "id": "Amalia",
+    "mentions": 140,
+    "first_chapter": 2,
+    "by_chapter": [
+     0,
+     2,
+     0,
+     0,
+     2,
+     0,
+     43,
+     80,
+     13,
+     0
+    ]
+   },
+   {
+    "id": "Olga",
+    "mentions": 121,
+    "first_chapter": 2,
+    "by_chapter": [
+     0,
+     27,
+     2,
+     0,
+     0,
+     1,
+     49,
+     21,
+     19,
+     2
+    ]
+   },
+   {
+    "id": "Surveyor",
+    "mentions": 96,
+    "first_chapter": 1,
+    "by_chapter": [
+     19,
+     8,
+     31,
+     8,
+     9,
+     4,
+     0,
+     2,
+     8,
+     7
+    ]
+   },
+   {
+    "id": "Hans",
+    "mentions": 84,
+    "first_chapter": 4,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     19,
+     0,
+     64,
+     0,
+     0,
+     0,
+     1
+    ]
+   },
+   {
+    "id": "Sortini",
+    "mentions": 59,
+    "first_chapter": 7,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     5,
+     44,
+     8,
+     2
+    ]
+   },
+   {
+    "id": "Herrenhof",
+    "mentions": 51,
+    "first_chapter": 2,
+    "by_chapter": [
+     0,
+     2,
+     4,
+     3,
+     3,
+     5,
+     4,
+     11,
+     18,
+     1
+    ]
+   },
+   {
+    "id": "Kafka",
+    "mentions": 43,
+    "first_chapter": 1,
+    "by_chapter": [
+     14,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     29
+    ]
+   },
+   {
+    "id": "Jeremiah",
+    "mentions": 39,
+    "first_chapter": 1,
+    "by_chapter": [
+     4,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     21,
+     14
+    ]
+   },
+   {
+    "id": "Momus",
+    "mentions": 39,
+    "first_chapter": 5,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     0,
+     29,
+     0,
+     2,
+     0,
+     6,
+     2
+    ]
+   }
+  ],
+  "edges": [
+   {
+    "a": "Frieda",
+    "b": "Klamm",
+    "w": 52
+   },
+   {
+    "a": "Amalia",
+    "b": "Olga",
+    "w": 33
+   },
+   {
+    "a": "Barnabas",
+    "b": "Klamm",
+    "w": 30
+   },
+   {
+    "a": "Amalia",
+    "b": "Barnabas",
+    "w": 29
+   },
+   {
+    "a": "Barnabas",
+    "b": "Olga",
+    "w": 28
+   },
+   {
+    "a": "Barnabas",
+    "b": "Frieda",
+    "w": 28
+   },
+   {
+    "a": "Frieda",
+    "b": "Olga",
+    "w": 23
+   },
+   {
+    "a": "Frieda",
+    "b": "Surveyor",
+    "w": 21
+   },
+   {
+    "a": "Klamm",
+    "b": "Surveyor",
+    "w": 21
+   },
+   {
+    "a": "Amalia",
+    "b": "Sortini",
+    "w": 17
+   },
+   {
+    "a": "Frieda",
+    "b": "Herrenhof",
+    "w": 15
+   },
+   {
+    "a": "Klamm",
+    "b": "Olga",
+    "w": 14
+   },
+   {
+    "a": "Amalia",
+    "b": "Frieda",
+    "w": 13
+   },
+   {
+    "a": "Amalia",
+    "b": "Herrenhof",
+    "w": 13
+   },
+   {
+    "a": "Barnabas",
+    "b": "Herrenhof",
+    "w": 12
+   },
+   {
+    "a": "Herrenhof",
+    "b": "Olga",
+    "w": 12
+   },
+   {
+    "a": "Frieda",
+    "b": "Hans",
+    "w": 11
+   },
+   {
+    "a": "Klamm",
+    "b": "Momus",
+    "w": 11
+   },
+   {
+    "a": "Frieda",
+    "b": "Jeremiah",
+    "w": 11
+   },
+   {
+    "a": "Herrenhof",
+    "b": "Klamm",
+    "w": 10
+   },
+   {
+    "a": "Olga",
+    "b": "Sortini",
+    "w": 10
+   },
+   {
+    "a": "Amalia",
+    "b": "Klamm",
+    "w": 8
+   },
+   {
+    "a": "Barnabas",
+    "b": "Surveyor",
+    "w": 7
+   },
+   {
+    "a": "Hans",
+    "b": "Klamm",
+    "w": 7
+   },
+   {
+    "a": "Jeremiah",
+    "b": "Surveyor",
+    "w": 6
+   },
+   {
+    "a": "Herrenhof",
+    "b": "Sortini",
+    "w": 6
+   },
+   {
+    "a": "Frieda",
+    "b": "Sortini",
+    "w": 6
+   },
+   {
+    "a": "Herrenhof",
+    "b": "Surveyor",
+    "w": 5
+   },
+   {
+    "a": "Momus",
+    "b": "Surveyor",
+    "w": 5
+   },
+   {
+    "a": "Barnabas",
+    "b": "Sortini",
+    "w": 5
+   },
+   {
+    "a": "Amalia",
+    "b": "Surveyor",
+    "w": 4
+   },
+   {
+    "a": "Olga",
+    "b": "Surveyor",
+    "w": 4
+   },
+   {
+    "a": "Barnabas",
+    "b": "Hans",
+    "w": 4
+   },
+   {
+    "a": "Klamm",
+    "b": "Sortini",
+    "w": 4
+   },
+   {
+    "a": "Jeremiah",
+    "b": "Klamm",
+    "w": 4
+   },
+   {
+    "a": "Hans",
+    "b": "Surveyor",
+    "w": 3
+   },
+   {
+    "a": "Barnabas",
+    "b": "Jeremiah",
+    "w": 3
+   }
+  ],
+  "slices": 10,
+  "method": "The most-named proper nouns in HathiTrust's per-page word counts (can include places). Two are linked when named on the same page 3+ times. Columns are tenths of the book."
+ }
+}

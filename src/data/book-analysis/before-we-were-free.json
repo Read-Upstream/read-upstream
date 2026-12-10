@@ -1,0 +1,871 @@
+{
+ "slug": "before-we-were-free",
+ "source": {
+  "name": "HathiTrust",
+  "id": "mdp.39015056265740",
+  "title": "Before we were free /",
+  "url": "https://babel.hathitrust.org/cgi/pt?id=mdp.39015056265740",
+  "edition": "2002"
+ },
+ "method": "word-counts",
+ "auto": true,
+ "role": "page",
+ "label": null,
+ "words": 49138,
+ "sentences": 3808,
+ "pages": 174,
+ "hours_silent": 3.3,
+ "hours_aloud": 5.5,
+ "difficulty": {
+  "fk_grade": 5.2,
+  "words_per_sentence": 12.9,
+  "median_sentence": null,
+  "long_sentence_share": null,
+  "syllables_per_word": 1.33
+ },
+ "dialogue_share": null,
+ "generated": "2026-12-10",
+ "vocabulary": {
+  "unique_words": 4809,
+  "ttr_1000": 0.428,
+  "rare_share": 0.0326,
+  "distinctive": [
+   {
+    "w": "casita",
+    "n": 16
+   },
+   {
+    "w": "canasta",
+    "n": 14
+   },
+   {
+    "w": "hurries",
+    "n": 8
+   },
+   {
+    "w": "eraser",
+    "n": 8
+   },
+   {
+    "w": "patio",
+    "n": 23
+   },
+   {
+    "w": "trampoline",
+    "n": 9
+   },
+   {
+    "w": "uncles",
+    "n": 14
+   },
+   {
+    "w": "embargo",
+    "n": 13
+   },
+   {
+    "w": "whispers",
+    "n": 22
+   },
+   {
+    "w": "nods",
+    "n": 9
+   },
+   {
+    "w": "driveway",
+    "n": 20
+   },
+   {
+    "w": "diary",
+    "n": 51
+   },
+   {
+    "w": "policemen",
+    "n": 12
+   },
+   {
+    "w": "consul",
+    "n": 13
+   },
+   {
+    "w": "cousins",
+    "n": 29
+   },
+   {
+    "w": "supper",
+    "n": 15
+   },
+   {
+    "w": "closet",
+    "n": 34
+   },
+   {
+    "w": "grandparents",
+    "n": 19
+   },
+   {
+    "w": "dictator",
+    "n": 11
+   },
+   {
+    "w": "shakes",
+    "n": 10
+   },
+   {
+    "w": "compound",
+    "n": 32
+   },
+   {
+    "w": "dictatorship",
+    "n": 9
+   },
+   {
+    "w": "coffin",
+    "n": 12
+   },
+   {
+    "w": "hangs",
+    "n": 9
+   }
+  ],
+  "words_to_know": [
+   {
+    "w": "trampoline",
+    "n": 9
+   },
+   {
+    "w": "hurries",
+    "n": 8
+   },
+   {
+    "w": "eraser",
+    "n": 8
+   },
+   {
+    "w": "shawl",
+    "n": 7
+   },
+   {
+    "w": "scolds",
+    "n": 7
+   },
+   {
+    "w": "sayings",
+    "n": 7
+   },
+   {
+    "w": "entryway",
+    "n": 7
+   },
+   {
+    "w": "aunts",
+    "n": 7
+   },
+   {
+    "w": "nodding",
+    "n": 6
+   },
+   {
+    "w": "leans",
+    "n": 6
+   },
+   {
+    "w": "hibiscus",
+    "n": 6
+   },
+   {
+    "w": "glances",
+    "n": 6
+   },
+   {
+    "w": "crucifix",
+    "n": 6
+   },
+   {
+    "w": "corrects",
+    "n": 6
+   },
+   {
+    "w": "outgrown",
+    "n": 5
+   },
+   {
+    "w": "glancing",
+    "n": 5
+   },
+   {
+    "w": "shortwave",
+    "n": 4
+   },
+   {
+    "w": "scolding",
+    "n": 4
+   },
+   {
+    "w": "khaki",
+    "n": 4
+   },
+   {
+    "w": "gracias",
+    "n": 4
+   },
+   {
+    "w": "fingernails",
+    "n": 4
+   },
+   {
+    "w": "closets",
+    "n": 4
+   },
+   {
+    "w": "backseat",
+    "n": 4
+   },
+   {
+    "w": "watery",
+    "n": 3
+   },
+   {
+    "w": "tucking",
+    "n": 3
+   },
+   {
+    "w": "trays",
+    "n": 3
+   },
+   {
+    "w": "shiver",
+    "n": 3
+   },
+   {
+    "w": "recitation",
+    "n": 3
+   },
+   {
+    "w": "reassures",
+    "n": 3
+   },
+   {
+    "w": "platters",
+    "n": 3
+   }
+  ]
+ },
+ "arc": {
+  "points": [
+   1.621,
+   1.444,
+   1.248,
+   1.081,
+   0.974,
+   0.823,
+   0.683,
+   0.38,
+   0.147,
+   0.096,
+   0.181,
+   0.376,
+   0.571,
+   0.751,
+   0.897,
+   1.056,
+   1.369,
+   1.688,
+   1.809,
+   1.849,
+   1.763,
+   1.693,
+   1.532,
+   1.353,
+   1.182,
+   0.961,
+   0.7,
+   0.551,
+   0.425,
+   0.425,
+   0.451,
+   0.564,
+   0.672,
+   0.643,
+   0.515,
+   0.426,
+   0.246,
+   -0.012,
+   -0.399,
+   -0.76,
+   -1.14,
+   -1.473,
+   -1.614,
+   -1.64,
+   -1.781,
+   -1.869,
+   -1.805,
+   -1.612,
+   -1.565,
+   -1.428,
+   -1.245,
+   -1.203,
+   -1.174,
+   -0.992,
+   -0.844,
+   -0.856,
+   -0.96,
+   -0.934,
+   -1.026,
+   -1.152,
+   -1.134,
+   -1.135,
+   -1.156,
+   -1.123,
+   -0.996,
+   -0.908,
+   -0.867,
+   -0.737,
+   -0.625,
+   -0.529,
+   -0.518,
+   -0.621,
+   -0.686,
+   -0.734,
+   -0.619,
+   -0.487,
+   -0.476,
+   -0.451,
+   -0.504,
+   -0.381,
+   -0.15,
+   -0.044,
+   -0.079,
+   -0.13,
+   -0.154,
+   -0.047,
+   0.001,
+   0.056,
+   0.058,
+   0.041,
+   0.156,
+   0.451,
+   0.635,
+   0.805,
+   0.922,
+   1.054,
+   1.181,
+   1.302,
+   1.442,
+   1.523
+  ],
+  "chapter_marks": [],
+  "method": "VADER word sentiment on each page's word counts (no text), 100 equal slices, smoothed, z-scored"
+ },
+ "cast": {
+  "nodes": [
+   {
+    "id": "Mami",
+    "mentions": 389,
+    "first_chapter": 1,
+    "by_chapter": [
+     29,
+     33,
+     31,
+     59,
+     36,
+     45,
+     46,
+     52,
+     27,
+     31
+    ]
+   },
+   {
+    "id": "Papi",
+    "mentions": 214,
+    "first_chapter": 1,
+    "by_chapter": [
+     25,
+     17,
+     15,
+     21,
+     33,
+     39,
+     20,
+     15,
+     11,
+     18
+    ]
+   },
+   {
+    "id": "Lucinda",
+    "mentions": 155,
+    "first_chapter": 1,
+    "by_chapter": [
+     14,
+     27,
+     12,
+     38,
+     38,
+     5,
+     2,
+     2,
+     10,
+     7
+    ]
+   },
+   {
+    "id": "Chucha",
+    "mentions": 143,
+    "first_chapter": 1,
+    "by_chapter": [
+     30,
+     9,
+     14,
+     14,
+     18,
+     14,
+     25,
+     4,
+     10,
+     5
+    ]
+   },
+   {
+    "id": "Oscar",
+    "mentions": 106,
+    "first_chapter": 1,
+    "by_chapter": [
+     5,
+     11,
+     23,
+     4,
+     2,
+     26,
+     8,
+     13,
+     5,
+     9
+    ]
+   },
+   {
+    "id": "Washburn",
+    "mentions": 106,
+    "first_chapter": 1,
+    "by_chapter": [
+     5,
+     10,
+     13,
+     11,
+     18,
+     22,
+     6,
+     1,
+     8,
+     12
+    ]
+   },
+   {
+    "id": "Toni",
+    "mentions": 95,
+    "first_chapter": 1,
+    "by_chapter": [
+     4,
+     9,
+     8,
+     19,
+     14,
+     10,
+     15,
+     9,
+     3,
+     4
+    ]
+   },
+   {
+    "id": "Sam",
+    "mentions": 68,
+    "first_chapter": 2,
+    "by_chapter": [
+     0,
+     12,
+     12,
+     9,
+     12,
+     17,
+     1,
+     0,
+     0,
+     5
+    ]
+   },
+   {
+    "id": "Carla",
+    "mentions": 63,
+    "first_chapter": 1,
+    "by_chapter": [
+     27,
+     3,
+     4,
+     2,
+     2,
+     1,
+     0,
+     0,
+     2,
+     22
+    ]
+   },
+   {
+    "id": "Mari",
+    "mentions": 59,
+    "first_chapter": 7,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     20,
+     32,
+     7,
+     0
+    ]
+   },
+   {
+    "id": "Pepe",
+    "mentions": 53,
+    "first_chapter": 7,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     21,
+     24,
+     5,
+     3
+    ]
+   },
+   {
+    "id": "Anita",
+    "mentions": 47,
+    "first_chapter": 1,
+    "by_chapter": [
+     7,
+     4,
+     3,
+     4,
+     3,
+     4,
+     6,
+     5,
+     6,
+     5
+    ]
+   }
+  ],
+  "edges": [
+   {
+    "a": "Mami",
+    "b": "Papi",
+    "w": 76
+   },
+   {
+    "a": "Lucinda",
+    "b": "Mami",
+    "w": 56
+   },
+   {
+    "a": "Chucha",
+    "b": "Mami",
+    "w": 49
+   },
+   {
+    "a": "Mami",
+    "b": "Toni",
+    "w": 49
+   },
+   {
+    "a": "Mami",
+    "b": "Washburn",
+    "w": 46
+   },
+   {
+    "a": "Papi",
+    "b": "Toni",
+    "w": 43
+   },
+   {
+    "a": "Lucinda",
+    "b": "Papi",
+    "w": 39
+   },
+   {
+    "a": "Chucha",
+    "b": "Papi",
+    "w": 38
+   },
+   {
+    "a": "Chucha",
+    "b": "Lucinda",
+    "w": 32
+   },
+   {
+    "a": "Mami",
+    "b": "Oscar",
+    "w": 32
+   },
+   {
+    "a": "Anita",
+    "b": "Mami",
+    "w": 31
+   },
+   {
+    "a": "Lucinda",
+    "b": "Toni",
+    "w": 26
+   },
+   {
+    "a": "Toni",
+    "b": "Washburn",
+    "w": 26
+   },
+   {
+    "a": "Lucinda",
+    "b": "Washburn",
+    "w": 26
+   },
+   {
+    "a": "Chucha",
+    "b": "Toni",
+    "w": 25
+   },
+   {
+    "a": "Papi",
+    "b": "Washburn",
+    "w": 25
+   },
+   {
+    "a": "Mami",
+    "b": "Mari",
+    "w": 24
+   },
+   {
+    "a": "Anita",
+    "b": "Papi",
+    "w": 23
+   },
+   {
+    "a": "Oscar",
+    "b": "Papi",
+    "w": 22
+   },
+   {
+    "a": "Mami",
+    "b": "Sam",
+    "w": 22
+   },
+   {
+    "a": "Chucha",
+    "b": "Washburn",
+    "w": 21
+   },
+   {
+    "a": "Oscar",
+    "b": "Toni",
+    "w": 20
+   },
+   {
+    "a": "Mami",
+    "b": "Pepe",
+    "w": 20
+   },
+   {
+    "a": "Sam",
+    "b": "Washburn",
+    "w": 19
+   },
+   {
+    "a": "Sam",
+    "b": "Toni",
+    "w": 18
+   },
+   {
+    "a": "Chucha",
+    "b": "Oscar",
+    "w": 18
+   },
+   {
+    "a": "Carla",
+    "b": "Mami",
+    "w": 17
+   },
+   {
+    "a": "Anita",
+    "b": "Lucinda",
+    "w": 17
+   },
+   {
+    "a": "Lucinda",
+    "b": "Sam",
+    "w": 17
+   },
+   {
+    "a": "Mari",
+    "b": "Pepe",
+    "w": 16
+   },
+   {
+    "a": "Carla",
+    "b": "Papi",
+    "w": 15
+   },
+   {
+    "a": "Lucinda",
+    "b": "Oscar",
+    "w": 15
+   },
+   {
+    "a": "Anita",
+    "b": "Toni",
+    "w": 14
+   },
+   {
+    "a": "Papi",
+    "b": "Sam",
+    "w": 14
+   },
+   {
+    "a": "Mari",
+    "b": "Papi",
+    "w": 14
+   },
+   {
+    "a": "Anita",
+    "b": "Oscar",
+    "w": 13
+   },
+   {
+    "a": "Anita",
+    "b": "Washburn",
+    "w": 13
+   },
+   {
+    "a": "Chucha",
+    "b": "Sam",
+    "w": 12
+   },
+   {
+    "a": "Oscar",
+    "b": "Washburn",
+    "w": 11
+   },
+   {
+    "a": "Oscar",
+    "b": "Sam",
+    "w": 11
+   },
+   {
+    "a": "Papi",
+    "b": "Pepe",
+    "w": 11
+   },
+   {
+    "a": "Anita",
+    "b": "Carla",
+    "w": 10
+   },
+   {
+    "a": "Anita",
+    "b": "Chucha",
+    "w": 10
+   },
+   {
+    "a": "Carla",
+    "b": "Washburn",
+    "w": 10
+   },
+   {
+    "a": "Carla",
+    "b": "Lucinda",
+    "w": 10
+   },
+   {
+    "a": "Mari",
+    "b": "Oscar",
+    "w": 10
+   },
+   {
+    "a": "Oscar",
+    "b": "Pepe",
+    "w": 10
+   },
+   {
+    "a": "Mari",
+    "b": "Toni",
+    "w": 10
+   },
+   {
+    "a": "Carla",
+    "b": "Chucha",
+    "w": 9
+   },
+   {
+    "a": "Anita",
+    "b": "Sam",
+    "w": 9
+   },
+   {
+    "a": "Chucha",
+    "b": "Pepe",
+    "w": 9
+   },
+   {
+    "a": "Pepe",
+    "b": "Toni",
+    "w": 9
+   },
+   {
+    "a": "Carla",
+    "b": "Oscar",
+    "w": 6
+   },
+   {
+    "a": "Carla",
+    "b": "Toni",
+    "w": 6
+   },
+   {
+    "a": "Anita",
+    "b": "Pepe",
+    "w": 6
+   },
+   {
+    "a": "Anita",
+    "b": "Mari",
+    "w": 6
+   },
+   {
+    "a": "Chucha",
+    "b": "Mari",
+    "w": 6
+   },
+   {
+    "a": "Carla",
+    "b": "Sam",
+    "w": 4
+   },
+   {
+    "a": "Lucinda",
+    "b": "Pepe",
+    "w": 4
+   },
+   {
+    "a": "Pepe",
+    "b": "Washburn",
+    "w": 3
+   }
+  ],
+  "slices": 10,
+  "method": "The most-named proper nouns in HathiTrust's per-page word counts (can include places). Two are linked when named on the same page 3+ times. Columns are tenths of the book."
+ }
+}

@@ -1,0 +1,901 @@
+{
+ "slug": "the-magus",
+ "source": {
+  "name": "HathiTrust",
+  "id": "uc1.32106006440819",
+  "title": "The magus /",
+  "url": "https://babel.hathitrust.org/cgi/pt?id=uc1.32106006440819",
+  "edition": "1977"
+ },
+ "method": "word-counts",
+ "auto": true,
+ "role": "page",
+ "label": null,
+ "words": 244745,
+ "sentences": 22333,
+ "pages": 653,
+ "hours_silent": 16.3,
+ "hours_aloud": 27.2,
+ "difficulty": {
+  "fk_grade": 4.5,
+  "words_per_sentence": 11.0,
+  "median_sentence": null,
+  "long_sentence_share": null,
+  "syllables_per_word": 1.34
+ },
+ "dialogue_share": null,
+ "generated": "2026-12-10",
+ "vocabulary": {
+  "unique_words": 14976,
+  "ttr_1000": 0.431,
+  "rare_share": 0.029,
+  "distinctive": [
+   {
+    "w": "ikons",
+    "n": 8
+   },
+   {
+    "w": "colonnade",
+    "n": 58
+   },
+   {
+    "w": "collaborationist",
+    "n": 10
+   },
+   {
+    "w": "leant",
+    "n": 53
+   },
+   {
+    "w": "gulley",
+    "n": 22
+   },
+   {
+    "w": "ouzo",
+    "n": 17
+   },
+   {
+    "w": "sunshade",
+    "n": 10
+   },
+   {
+    "w": "drily",
+    "n": 8
+   },
+   {
+    "w": "guerillas",
+    "n": 20
+   },
+   {
+    "w": "raki",
+    "n": 8
+   },
+   {
+    "w": "masque",
+    "n": 27
+   },
+   {
+    "w": "affaire",
+    "n": 10
+   },
+   {
+    "w": "harpsichord",
+    "n": 22
+   },
+   {
+    "w": "murmured",
+    "n": 18
+   },
+   {
+    "w": "grimaced",
+    "n": 8
+   },
+   {
+    "w": "domaine",
+    "n": 15
+   },
+   {
+    "w": "gestured",
+    "n": 18
+   },
+   {
+    "w": "hesitated",
+    "n": 55
+   },
+   {
+    "w": "arbour",
+    "n": 8
+   },
+   {
+    "w": "grinned",
+    "n": 32
+   },
+   {
+    "w": "stared",
+    "n": 145
+   },
+   {
+    "w": "cisterns",
+    "n": 9
+   },
+   {
+    "w": "glanced",
+    "n": 51
+   },
+   {
+    "w": "knelt",
+    "n": 18
+   }
+  ],
+  "words_to_know": [
+   {
+    "w": "colonnade",
+    "n": 58
+   },
+   {
+    "w": "hesitated",
+    "n": 55
+   },
+   {
+    "w": "leant",
+    "n": 53
+   },
+   {
+    "w": "glanced",
+    "n": 51
+   },
+   {
+    "w": "grinned",
+    "n": 32
+   },
+   {
+    "w": "masque",
+    "n": 27
+   },
+   {
+    "w": "faintly",
+    "n": 25
+   },
+   {
+    "w": "headmaster",
+    "n": 23
+   },
+   {
+    "w": "flicked",
+    "n": 23
+   },
+   {
+    "w": "harpsichord",
+    "n": 22
+   },
+   {
+    "w": "gulley",
+    "n": 22
+   },
+   {
+    "w": "guerillas",
+    "n": 20
+   },
+   {
+    "w": "shingle",
+    "n": 19
+   },
+   {
+    "w": "murmured",
+    "n": 18
+   },
+   {
+    "w": "knelt",
+    "n": 18
+   },
+   {
+    "w": "gestured",
+    "n": 18
+   },
+   {
+    "w": "smelt",
+    "n": 15
+   },
+   {
+    "w": "leapt",
+    "n": 15
+   },
+   {
+    "w": "domaine",
+    "n": 15
+   },
+   {
+    "w": "whitewashed",
+    "n": 14
+   },
+   {
+    "w": "hypnosis",
+    "n": 14
+   },
+   {
+    "w": "loins",
+    "n": 13
+   },
+   {
+    "w": "jerked",
+    "n": 13
+   },
+   {
+    "w": "duffel",
+    "n": 13
+   },
+   {
+    "w": "cistern",
+    "n": 13
+   },
+   {
+    "w": "strolled",
+    "n": 12
+   },
+   {
+    "w": "shuttered",
+    "n": 12
+   },
+   {
+    "w": "parapet",
+    "n": 12
+   },
+   {
+    "w": "clung",
+    "n": 12
+   },
+   {
+    "w": "syphilis",
+    "n": 11
+   }
+  ]
+ },
+ "arc": {
+  "points": [
+   0.184,
+   -0.013,
+   -0.1,
+   -0.156,
+   -0.156,
+   -0.186,
+   -0.202,
+   -0.227,
+   -0.231,
+   -0.131,
+   -0.023,
+   0.038,
+   0.045,
+   -0.027,
+   -0.148,
+   -0.298,
+   -0.438,
+   -0.473,
+   -0.456,
+   -0.329,
+   -0.202,
+   -0.032,
+   0.22,
+   0.511,
+   0.836,
+   1.128,
+   1.307,
+   1.413,
+   1.444,
+   1.458,
+   1.51,
+   1.522,
+   1.516,
+   1.45,
+   1.382,
+   1.311,
+   1.263,
+   1.197,
+   1.111,
+   0.99,
+   0.836,
+   0.692,
+   0.646,
+   0.612,
+   0.636,
+   0.611,
+   0.665,
+   0.811,
+   0.952,
+   1.055,
+   1.069,
+   0.971,
+   0.832,
+   0.65,
+   0.484,
+   0.215,
+   -0.159,
+   -0.619,
+   -1.013,
+   -1.334,
+   -1.586,
+   -1.722,
+   -1.865,
+   -2.016,
+   -2.1,
+   -2.071,
+   -1.857,
+   -1.659,
+   -1.43,
+   -1.206,
+   -1.098,
+   -0.986,
+   -0.857,
+   -0.805,
+   -0.81,
+   -0.973,
+   -1.04,
+   -1.136,
+   -1.288,
+   -1.368,
+   -1.397,
+   -1.396,
+   -1.274,
+   -1.144,
+   -0.911,
+   -0.751,
+   -0.53,
+   -0.178,
+   0.167,
+   0.464,
+   0.684,
+   0.804,
+   0.905,
+   0.954,
+   1.019,
+   0.951,
+   0.885,
+   0.778,
+   0.655,
+   0.567
+  ],
+  "chapter_marks": [],
+  "method": "VADER word sentiment on each page's word counts (no text), 100 equal slices, smoothed, z-scored"
+ },
+ "cast": {
+  "nodes": [
+   {
+    "id": "Conchis",
+    "mentions": 405,
+    "first_chapter": 1,
+    "by_chapter": [
+     13,
+     50,
+     84,
+     39,
+     37,
+     28,
+     39,
+     35,
+     57,
+     23
+    ]
+   },
+   {
+    "id": "Alison",
+    "mentions": 270,
+    "first_chapter": 1,
+    "by_chapter": [
+     40,
+     13,
+     6,
+     71,
+     21,
+     6,
+     17,
+     11,
+     38,
+     47
+    ]
+   },
+   {
+    "id": "Julie",
+    "mentions": 228,
+    "first_chapter": 4,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     34,
+     54,
+     54,
+     33,
+     45,
+     4,
+     4
+    ]
+   },
+   {
+    "id": "Lily",
+    "mentions": 200,
+    "first_chapter": 2,
+    "by_chapter": [
+     0,
+     20,
+     46,
+     14,
+     7,
+     3,
+     5,
+     36,
+     39,
+     30
+    ]
+   },
+   {
+    "id": "Bourani",
+    "mentions": 123,
+    "first_chapter": 1,
+    "by_chapter": [
+     7,
+     13,
+     12,
+     10,
+     12,
+     28,
+     7,
+     7,
+     20,
+     7
+    ]
+   },
+   {
+    "id": "Athens",
+    "mentions": 118,
+    "first_chapter": 1,
+    "by_chapter": [
+     21,
+     3,
+     13,
+     19,
+     6,
+     10,
+     14,
+     10,
+     19,
+     3
+    ]
+   },
+   {
+    "id": "Nicholas",
+    "mentions": 109,
+    "first_chapter": 1,
+    "by_chapter": [
+     6,
+     8,
+     13,
+     17,
+     17,
+     13,
+     7,
+     12,
+     4,
+     12
+    ]
+   },
+   {
+    "id": "Maurice",
+    "mentions": 99,
+    "first_chapter": 3,
+    "by_chapter": [
+     0,
+     0,
+     8,
+     8,
+     14,
+     24,
+     3,
+     18,
+     7,
+     17
+    ]
+   },
+   {
+    "id": "Greece",
+    "mentions": 97,
+    "first_chapter": 1,
+    "by_chapter": [
+     31,
+     8,
+     1,
+     6,
+     4,
+     11,
+     7,
+     3,
+     11,
+     15
+    ]
+   },
+   {
+    "id": "London",
+    "mentions": 84,
+    "first_chapter": 1,
+    "by_chapter": [
+     14,
+     7,
+     5,
+     3,
+     8,
+     9,
+     5,
+     2,
+     15,
+     16
+    ]
+   },
+   {
+    "id": "Maria",
+    "mentions": 66,
+    "first_chapter": 2,
+    "by_chapter": [
+     0,
+     18,
+     12,
+     4,
+     2,
+     9,
+     16,
+     2,
+     2,
+     1
+    ]
+   },
+   {
+    "id": "England",
+    "mentions": 63,
+    "first_chapter": 1,
+    "by_chapter": [
+     11,
+     5,
+     7,
+     7,
+     5,
+     5,
+     9,
+     1,
+     7,
+     6
+    ]
+   }
+  ],
+  "edges": [
+   {
+    "a": "Bourani",
+    "b": "Conchis",
+    "w": 59
+   },
+   {
+    "a": "Conchis",
+    "b": "Lily",
+    "w": 58
+   },
+   {
+    "a": "Conchis",
+    "b": "Julie",
+    "w": 53
+   },
+   {
+    "a": "Alison",
+    "b": "Conchis",
+    "w": 44
+   },
+   {
+    "a": "Athens",
+    "b": "Conchis",
+    "w": 40
+   },
+   {
+    "a": "Alison",
+    "b": "Athens",
+    "w": 38
+   },
+   {
+    "a": "Conchis",
+    "b": "Maria",
+    "w": 34
+   },
+   {
+    "a": "Julie",
+    "b": "Nicholas",
+    "w": 31
+   },
+   {
+    "a": "Conchis",
+    "b": "Nicholas",
+    "w": 27
+   },
+   {
+    "a": "Alison",
+    "b": "London",
+    "w": 27
+   },
+   {
+    "a": "Alison",
+    "b": "Bourani",
+    "w": 27
+   },
+   {
+    "a": "Alison",
+    "b": "Lily",
+    "w": 27
+   },
+   {
+    "a": "Julie",
+    "b": "Maurice",
+    "w": 27
+   },
+   {
+    "a": "Bourani",
+    "b": "Julie",
+    "w": 27
+   },
+   {
+    "a": "Conchis",
+    "b": "Greece",
+    "w": 25
+   },
+   {
+    "a": "Alison",
+    "b": "Julie",
+    "w": 25
+   },
+   {
+    "a": "Lily",
+    "b": "Nicholas",
+    "w": 23
+   },
+   {
+    "a": "Maurice",
+    "b": "Nicholas",
+    "w": 22
+   },
+   {
+    "a": "Conchis",
+    "b": "Maurice",
+    "w": 21
+   },
+   {
+    "a": "Julie",
+    "b": "Lily",
+    "w": 21
+   },
+   {
+    "a": "Athens",
+    "b": "Bourani",
+    "w": 20
+   },
+   {
+    "a": "Athens",
+    "b": "Greece",
+    "w": 20
+   },
+   {
+    "a": "Bourani",
+    "b": "Greece",
+    "w": 18
+   },
+   {
+    "a": "Lily",
+    "b": "Maurice",
+    "w": 18
+   },
+   {
+    "a": "Athens",
+    "b": "Julie",
+    "w": 18
+   },
+   {
+    "a": "Alison",
+    "b": "Nicholas",
+    "w": 17
+   },
+   {
+    "a": "Alison",
+    "b": "Greece",
+    "w": 16
+   },
+   {
+    "a": "Athens",
+    "b": "London",
+    "w": 16
+   },
+   {
+    "a": "Greece",
+    "b": "London",
+    "w": 16
+   },
+   {
+    "a": "Conchis",
+    "b": "England",
+    "w": 15
+   },
+   {
+    "a": "England",
+    "b": "London",
+    "w": 14
+   },
+   {
+    "a": "Conchis",
+    "b": "London",
+    "w": 14
+   },
+   {
+    "a": "Lily",
+    "b": "London",
+    "w": 14
+   },
+   {
+    "a": "Alison",
+    "b": "England",
+    "w": 13
+   },
+   {
+    "a": "Athens",
+    "b": "England",
+    "w": 13
+   },
+   {
+    "a": "England",
+    "b": "Lily",
+    "w": 13
+   },
+   {
+    "a": "Athens",
+    "b": "Lily",
+    "w": 13
+   },
+   {
+    "a": "Bourani",
+    "b": "Lily",
+    "w": 13
+   },
+   {
+    "a": "Athens",
+    "b": "Nicholas",
+    "w": 12
+   },
+   {
+    "a": "Julie",
+    "b": "Maria",
+    "w": 12
+   },
+   {
+    "a": "England",
+    "b": "Greece",
+    "w": 11
+   },
+   {
+    "a": "Greece",
+    "b": "Lily",
+    "w": 11
+   },
+   {
+    "a": "Bourani",
+    "b": "Nicholas",
+    "w": 11
+   },
+   {
+    "a": "Julie",
+    "b": "London",
+    "w": 11
+   },
+   {
+    "a": "Bourani",
+    "b": "Maurice",
+    "w": 11
+   },
+   {
+    "a": "Bourani",
+    "b": "Maria",
+    "w": 10
+   },
+   {
+    "a": "Lily",
+    "b": "Maria",
+    "w": 10
+   },
+   {
+    "a": "England",
+    "b": "Julie",
+    "w": 10
+   },
+   {
+    "a": "Athens",
+    "b": "Maria",
+    "w": 8
+   },
+   {
+    "a": "Bourani",
+    "b": "England",
+    "w": 8
+   },
+   {
+    "a": "Athens",
+    "b": "Maurice",
+    "w": 8
+   },
+   {
+    "a": "Greece",
+    "b": "Nicholas",
+    "w": 7
+   },
+   {
+    "a": "England",
+    "b": "Nicholas",
+    "w": 7
+   },
+   {
+    "a": "Bourani",
+    "b": "London",
+    "w": 7
+   },
+   {
+    "a": "Alison",
+    "b": "Maurice",
+    "w": 7
+   },
+   {
+    "a": "Greece",
+    "b": "Maurice",
+    "w": 7
+   },
+   {
+    "a": "Greece",
+    "b": "Julie",
+    "w": 7
+   },
+   {
+    "a": "London",
+    "b": "Nicholas",
+    "w": 6
+   },
+   {
+    "a": "Maria",
+    "b": "Nicholas",
+    "w": 6
+   },
+   {
+    "a": "Alison",
+    "b": "Maria",
+    "w": 6
+   },
+   {
+    "a": "England",
+    "b": "Maurice",
+    "w": 5
+   },
+   {
+    "a": "Maria",
+    "b": "Maurice",
+    "w": 5
+   },
+   {
+    "a": "London",
+    "b": "Maurice",
+    "w": 5
+   },
+   {
+    "a": "London",
+    "b": "Maria",
+    "w": 3
+   },
+   {
+    "a": "England",
+    "b": "Maria",
+    "w": 3
+   },
+   {
+    "a": "Greece",
+    "b": "Maria",
+    "w": 3
+   }
+  ],
+  "slices": 10,
+  "method": "The most-named proper nouns in HathiTrust's per-page word counts (can include places). Two are linked when named on the same page 3+ times. Columns are tenths of the book."
+ }
+}

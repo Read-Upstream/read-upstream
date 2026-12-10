@@ -1,0 +1,901 @@
+{
+ "slug": "soldiers-statesmen-heroes",
+ "source": {
+  "name": "HathiTrust",
+  "id": "wu.89058319930",
+  "title": "Soldiers, statesmen & heroes /",
+  "url": "https://babel.hathitrust.org/cgi/pt?id=wu.89058319930",
+  "edition": "1988"
+ },
+ "method": "word-counts",
+ "auto": true,
+ "role": "page",
+ "label": null,
+ "words": 73136,
+ "sentences": 3987,
+ "pages": 253,
+ "hours_silent": 4.9,
+ "hours_aloud": 8.1,
+ "difficulty": {
+  "fk_grade": 10.7,
+  "words_per_sentence": 18.3,
+  "median_sentence": null,
+  "long_sentence_share": null,
+  "syllables_per_word": 1.62
+ },
+ "dialogue_share": null,
+ "generated": "2026-12-10",
+ "vocabulary": {
+  "unique_words": 8962,
+  "ttr_1000": 0.45,
+  "rare_share": 0.0319,
+  "distinctive": [
+   {
+    "w": "ibid",
+    "n": 42
+   },
+   {
+    "w": "vols",
+    "n": 83
+   },
+   {
+    "w": "censure",
+    "n": 14
+   },
+   {
+    "w": "posterity",
+    "n": 15
+   },
+   {
+    "w": "constitutions",
+    "n": 14
+   },
+   {
+    "w": "constitutionality",
+    "n": 10
+   },
+   {
+    "w": "ratification",
+    "n": 14
+   },
+   {
+    "w": "publishes",
+    "n": 32
+   },
+   {
+    "w": "legislatures",
+    "n": 10
+   },
+   {
+    "w": "eloquent",
+    "n": 9
+   },
+   {
+    "w": "marries",
+    "n": 10
+   },
+   {
+    "w": "petitions",
+    "n": 12
+   },
+   {
+    "w": "veto",
+    "n": 19
+   },
+   {
+    "w": "indispensable",
+    "n": 9
+   },
+   {
+    "w": "colonies",
+    "n": 31
+   },
+   {
+    "w": "delegates",
+    "n": 29
+   },
+   {
+    "w": "tariff",
+    "n": 10
+   },
+   {
+    "w": "portrait",
+    "n": 53
+   },
+   {
+    "w": "ratified",
+    "n": 8
+   },
+   {
+    "w": "treaty",
+    "n": 60
+   },
+   {
+    "w": "slavery",
+    "n": 47
+   },
+   {
+    "w": "constituent",
+    "n": 10
+   },
+   {
+    "w": "patriot",
+    "n": 14
+   },
+   {
+    "w": "neutrality",
+    "n": 12
+   }
+  ],
+  "words_to_know": [
+   {
+    "w": "posterity",
+    "n": 15
+   },
+   {
+    "w": "ratification",
+    "n": 14
+   },
+   {
+    "w": "constitutions",
+    "n": 14
+   },
+   {
+    "w": "censure",
+    "n": 14
+   },
+   {
+    "w": "marries",
+    "n": 10
+   },
+   {
+    "w": "legislatures",
+    "n": 10
+   },
+   {
+    "w": "constitutionality",
+    "n": 10
+   },
+   {
+    "w": "eloquent",
+    "n": 9
+   },
+   {
+    "w": "skillfully",
+    "n": 7
+   },
+   {
+    "w": "emancipation",
+    "n": 6
+   },
+   {
+    "w": "confederacy",
+    "n": 6
+   },
+   {
+    "w": "vigor",
+    "n": 5
+   },
+   {
+    "w": "statesmen",
+    "n": 5
+   },
+   {
+    "w": "smallpox",
+    "n": 5
+   },
+   {
+    "w": "reelected",
+    "n": 5
+   },
+   {
+    "w": "ratify",
+    "n": 5
+   },
+   {
+    "w": "preeminent",
+    "n": 5
+   },
+   {
+    "w": "plenipotentiary",
+    "n": 5
+   },
+   {
+    "w": "overflowing",
+    "n": 5
+   },
+   {
+    "w": "nullification",
+    "n": 5
+   },
+   {
+    "w": "modesty",
+    "n": 5
+   },
+   {
+    "w": "impressing",
+    "n": 5
+   },
+   {
+    "w": "exertions",
+    "n": 5
+   },
+   {
+    "w": "engrossed",
+    "n": 5
+   },
+   {
+    "w": "encroachments",
+    "n": 5
+   },
+   {
+    "w": "despotism",
+    "n": 5
+   },
+   {
+    "w": "delegated",
+    "n": 5
+   },
+   {
+    "w": "countrymen",
+    "n": 5
+   },
+   {
+    "w": "boldly",
+    "n": 5
+   },
+   {
+    "w": "virtuous",
+    "n": 4
+   }
+  ]
+ },
+ "arc": {
+  "points": [
+   -0.036,
+   -0.225,
+   -0.384,
+   -0.511,
+   -0.615,
+   -0.873,
+   -1.027,
+   -1.096,
+   -1.074,
+   -0.931,
+   -0.726,
+   -0.527,
+   -0.313,
+   -0.101,
+   0.128,
+   0.313,
+   0.394,
+   0.426,
+   0.362,
+   0.274,
+   0.296,
+   0.339,
+   0.405,
+   0.44,
+   0.501,
+   0.55,
+   0.546,
+   0.55,
+   0.525,
+   0.338,
+   0.115,
+   -0.119,
+   -0.271,
+   -0.427,
+   -0.489,
+   -0.483,
+   -0.444,
+   -0.312,
+   -0.038,
+   0.247,
+   0.395,
+   0.432,
+   0.448,
+   0.491,
+   0.62,
+   0.674,
+   0.628,
+   0.462,
+   0.243,
+   0.171,
+   0.139,
+   0.131,
+   0.03,
+   -0.207,
+   -0.32,
+   -0.305,
+   -0.23,
+   -0.082,
+   0.106,
+   0.277,
+   0.446,
+   0.536,
+   0.574,
+   0.435,
+   0.128,
+   -0.169,
+   -0.409,
+   -0.643,
+   -0.909,
+   -1.234,
+   -1.426,
+   -1.554,
+   -1.553,
+   -1.462,
+   -1.433,
+   -1.539,
+   -1.802,
+   -1.904,
+   -1.885,
+   -1.82,
+   -1.611,
+   -1.448,
+   -1.297,
+   -1.059,
+   -0.755,
+   -0.219,
+   0.22,
+   0.653,
+   1.118,
+   1.397,
+   1.674,
+   1.908,
+   2.12,
+   2.339,
+   2.325,
+   2.248,
+   2.234,
+   2.085,
+   1.983,
+   1.878
+  ],
+  "chapter_marks": [],
+  "method": "VADER word sentiment on each page's word counts (no text), 100 equal slices, smoothed, z-scored"
+ },
+ "cast": {
+  "nodes": [
+   {
+    "id": "Adams",
+    "mentions": 427,
+    "first_chapter": 1,
+    "by_chapter": [
+     26,
+     27,
+     63,
+     9,
+     4,
+     3,
+     63,
+     20,
+     31,
+     181
+    ]
+   },
+   {
+    "id": "Washington",
+    "mentions": 401,
+    "first_chapter": 1,
+    "by_chapter": [
+     114,
+     66,
+     15,
+     10,
+     8,
+     23,
+     6,
+     3,
+     19,
+     137
+    ]
+   },
+   {
+    "id": "John",
+    "mentions": 392,
+    "first_chapter": 1,
+    "by_chapter": [
+     33,
+     24,
+     24,
+     11,
+     3,
+     5,
+     62,
+     17,
+     34,
+     179
+    ]
+   },
+   {
+    "id": "Jefferson",
+    "mentions": 285,
+    "first_chapter": 1,
+    "by_chapter": [
+     14,
+     8,
+     35,
+     81,
+     16,
+     9,
+     3,
+     1,
+     16,
+     102
+    ]
+   },
+   {
+    "id": "Jackson",
+    "mentions": 256,
+    "first_chapter": 1,
+    "by_chapter": [
+     15,
+     0,
+     0,
+     0,
+     4,
+     3,
+     9,
+     64,
+     83,
+     78
+    ]
+   },
+   {
+    "id": "Monroe",
+    "mentions": 218,
+    "first_chapter": 1,
+    "by_chapter": [
+     14,
+     1,
+     0,
+     0,
+     2,
+     93,
+     29,
+     0,
+     11,
+     68
+    ]
+   },
+   {
+    "id": "Congress",
+    "mentions": 209,
+    "first_chapter": 1,
+    "by_chapter": [
+     15,
+     9,
+     28,
+     20,
+     19,
+     24,
+     17,
+     18,
+     30,
+     29
+    ]
+   },
+   {
+    "id": "Madison",
+    "mentions": 194,
+    "first_chapter": 1,
+    "by_chapter": [
+     9,
+     2,
+     1,
+     5,
+     75,
+     8,
+     3,
+     1,
+     11,
+     79
+    ]
+   },
+   {
+    "id": "James",
+    "mentions": 166,
+    "first_chapter": 1,
+    "by_chapter": [
+     10,
+     5,
+     3,
+     5,
+     20,
+     12,
+     6,
+     1,
+     8,
+     96
+    ]
+   },
+   {
+    "id": "Quincy",
+    "mentions": 160,
+    "first_chapter": 1,
+    "by_chapter": [
+     11,
+     0,
+     0,
+     0,
+     0,
+     2,
+     43,
+     10,
+     8,
+     86
+    ]
+   },
+   {
+    "id": "Thomas",
+    "mentions": 133,
+    "first_chapter": 1,
+    "by_chapter": [
+     7,
+     5,
+     17,
+     8,
+     4,
+     5,
+     1,
+     8,
+     5,
+     73
+    ]
+   },
+   {
+    "id": "America",
+    "mentions": 123,
+    "first_chapter": 1,
+    "by_chapter": [
+     14,
+     8,
+     28,
+     11,
+     9,
+     24,
+     5,
+     3,
+     6,
+     15
+    ]
+   }
+  ],
+  "edges": [
+   {
+    "a": "Adams",
+    "b": "John",
+    "w": 90
+   },
+   {
+    "a": "John",
+    "b": "Washington",
+    "w": 56
+   },
+   {
+    "a": "Jefferson",
+    "b": "Thomas",
+    "w": 55
+   },
+   {
+    "a": "John",
+    "b": "Quincy",
+    "w": 51
+   },
+   {
+    "a": "Congress",
+    "b": "John",
+    "w": 51
+   },
+   {
+    "a": "Adams",
+    "b": "Quincy",
+    "w": 50
+   },
+   {
+    "a": "Adams",
+    "b": "Washington",
+    "w": 49
+   },
+   {
+    "a": "Jefferson",
+    "b": "John",
+    "w": 48
+   },
+   {
+    "a": "Adams",
+    "b": "Congress",
+    "w": 48
+   },
+   {
+    "a": "James",
+    "b": "Washington",
+    "w": 47
+   },
+   {
+    "a": "John",
+    "b": "Thomas",
+    "w": 47
+   },
+   {
+    "a": "Adams",
+    "b": "Jefferson",
+    "w": 46
+   },
+   {
+    "a": "Jefferson",
+    "b": "Washington",
+    "w": 46
+   },
+   {
+    "a": "James",
+    "b": "Madison",
+    "w": 46
+   },
+   {
+    "a": "Congress",
+    "b": "Washington",
+    "w": 44
+   },
+   {
+    "a": "James",
+    "b": "John",
+    "w": 44
+   },
+   {
+    "a": "John",
+    "b": "Monroe",
+    "w": 41
+   },
+   {
+    "a": "Adams",
+    "b": "Thomas",
+    "w": 40
+   },
+   {
+    "a": "Thomas",
+    "b": "Washington",
+    "w": 40
+   },
+   {
+    "a": "Congress",
+    "b": "Jefferson",
+    "w": 40
+   },
+   {
+    "a": "Madison",
+    "b": "Washington",
+    "w": 39
+   },
+   {
+    "a": "Adams",
+    "b": "Monroe",
+    "w": 38
+   },
+   {
+    "a": "America",
+    "b": "Washington",
+    "w": 37
+   },
+   {
+    "a": "Adams",
+    "b": "James",
+    "w": 37
+   },
+   {
+    "a": "Monroe",
+    "b": "Washington",
+    "w": 37
+   },
+   {
+    "a": "Jackson",
+    "b": "John",
+    "w": 37
+   },
+   {
+    "a": "America",
+    "b": "Congress",
+    "w": 36
+   },
+   {
+    "a": "America",
+    "b": "John",
+    "w": 36
+   },
+   {
+    "a": "Jefferson",
+    "b": "Madison",
+    "w": 36
+   },
+   {
+    "a": "James",
+    "b": "Monroe",
+    "w": 36
+   },
+   {
+    "a": "John",
+    "b": "Madison",
+    "w": 35
+   },
+   {
+    "a": "James",
+    "b": "Jefferson",
+    "w": 34
+   },
+   {
+    "a": "Congress",
+    "b": "James",
+    "w": 34
+   },
+   {
+    "a": "Adams",
+    "b": "Madison",
+    "w": 33
+   },
+   {
+    "a": "Adams",
+    "b": "America",
+    "w": 33
+   },
+   {
+    "a": "Madison",
+    "b": "Monroe",
+    "w": 33
+   },
+   {
+    "a": "Adams",
+    "b": "Jackson",
+    "w": 31
+   },
+   {
+    "a": "America",
+    "b": "Jefferson",
+    "w": 31
+   },
+   {
+    "a": "James",
+    "b": "Thomas",
+    "w": 31
+   },
+   {
+    "a": "Congress",
+    "b": "Thomas",
+    "w": 30
+   },
+   {
+    "a": "Jackson",
+    "b": "Washington",
+    "w": 29
+   },
+   {
+    "a": "Jackson",
+    "b": "James",
+    "w": 29
+   },
+   {
+    "a": "Monroe",
+    "b": "Quincy",
+    "w": 29
+   },
+   {
+    "a": "Congress",
+    "b": "Monroe",
+    "w": 29
+   },
+   {
+    "a": "Congress",
+    "b": "Madison",
+    "w": 29
+   },
+   {
+    "a": "Jefferson",
+    "b": "Monroe",
+    "w": 28
+   },
+   {
+    "a": "Jackson",
+    "b": "Monroe",
+    "w": 28
+   },
+   {
+    "a": "America",
+    "b": "James",
+    "w": 27
+   },
+   {
+    "a": "America",
+    "b": "Thomas",
+    "w": 27
+   },
+   {
+    "a": "Jackson",
+    "b": "Quincy",
+    "w": 27
+   },
+   {
+    "a": "Madison",
+    "b": "Thomas",
+    "w": 26
+   },
+   {
+    "a": "Quincy",
+    "b": "Washington",
+    "w": 26
+   },
+   {
+    "a": "Congress",
+    "b": "Quincy",
+    "w": 26
+   },
+   {
+    "a": "James",
+    "b": "Quincy",
+    "w": 25
+   },
+   {
+    "a": "Jackson",
+    "b": "Madison",
+    "w": 24
+   },
+   {
+    "a": "Monroe",
+    "b": "Thomas",
+    "w": 24
+   },
+   {
+    "a": "America",
+    "b": "Monroe",
+    "w": 24
+   },
+   {
+    "a": "America",
+    "b": "Madison",
+    "w": 23
+   },
+   {
+    "a": "Congress",
+    "b": "Jackson",
+    "w": 22
+   },
+   {
+    "a": "Jackson",
+    "b": "Thomas",
+    "w": 21
+   },
+   {
+    "a": "Madison",
+    "b": "Quincy",
+    "w": 21
+   },
+   {
+    "a": "Jackson",
+    "b": "Jefferson",
+    "w": 19
+   },
+   {
+    "a": "Jefferson",
+    "b": "Quincy",
+    "w": 19
+   },
+   {
+    "a": "Quincy",
+    "b": "Thomas",
+    "w": 18
+   },
+   {
+    "a": "America",
+    "b": "Jackson",
+    "w": 17
+   },
+   {
+    "a": "America",
+    "b": "Quincy",
+    "w": 12
+   }
+  ],
+  "slices": 10,
+  "method": "The most-named proper nouns in HathiTrust's per-page word counts (can include places). Two are linked when named on the same page 3+ times. Columns are tenths of the book."
+ }
+}

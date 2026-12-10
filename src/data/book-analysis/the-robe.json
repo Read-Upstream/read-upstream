@@ -1,0 +1,841 @@
+{
+ "slug": "the-robe",
+ "source": {
+  "name": "HathiTrust",
+  "id": "pst.000032524437",
+  "title": "The robe /",
+  "url": "https://babel.hathitrust.org/cgi/pt?id=pst.000032524437",
+  "edition": "1942"
+ },
+ "method": "word-counts",
+ "auto": true,
+ "role": "page",
+ "label": null,
+ "words": 223856,
+ "sentences": 19034,
+ "pages": 537,
+ "hours_silent": 14.9,
+ "hours_aloud": 24.9,
+ "difficulty": {
+  "fk_grade": 5.9,
+  "words_per_sentence": 11.8,
+  "median_sentence": null,
+  "long_sentence_share": null,
+  "syllables_per_word": 1.43
+ },
+ "dialogue_share": null,
+ "generated": "2026-12-10",
+ "vocabulary": {
+  "unique_words": 12671,
+  "ttr_1000": 0.444,
+  "rare_share": 0.0662,
+  "distinctive": [
+   {
+    "w": "huskily",
+    "n": 17
+   },
+   {
+    "w": "drawled",
+    "n": 33
+   },
+   {
+    "w": "peristyle",
+    "n": 29
+   },
+   {
+    "w": "legionary",
+    "n": 45
+   },
+   {
+    "w": "moodily",
+    "n": 12
+   },
+   {
+    "w": "soberly",
+    "n": 56
+   },
+   {
+    "w": "rasped",
+    "n": 10
+   },
+   {
+    "w": "legionaries",
+    "n": 40
+   },
+   {
+    "w": "sesterces",
+    "n": 15
+   },
+   {
+    "w": "murmured",
+    "n": 79
+   },
+   {
+    "w": "dejectedly",
+    "n": 10
+   },
+   {
+    "w": "sauntered",
+    "n": 28
+   },
+   {
+    "w": "scowled",
+    "n": 18
+   },
+   {
+    "w": "gruffly",
+    "n": 9
+   },
+   {
+    "w": "sauntering",
+    "n": 15
+   },
+   {
+    "w": "pergola",
+    "n": 30
+   },
+   {
+    "w": "absently",
+    "n": 12
+   },
+   {
+    "w": "unsteadily",
+    "n": 10
+   },
+   {
+    "w": "lounged",
+    "n": 12
+   },
+   {
+    "w": "stiffly",
+    "n": 20
+   },
+   {
+    "w": "muttered",
+    "n": 74
+   },
+   {
+    "w": "entreated",
+    "n": 9
+   },
+   {
+    "w": "plodded",
+    "n": 8
+   },
+   {
+    "w": "grinned",
+    "n": 73
+   }
+  ],
+  "words_to_know": [
+   {
+    "w": "inquired",
+    "n": 85
+   },
+   {
+    "w": "murmured",
+    "n": 79
+   },
+   {
+    "w": "muttered",
+    "n": 74
+   },
+   {
+    "w": "grinned",
+    "n": 73
+   },
+   {
+    "w": "exclaimed",
+    "n": 59
+   },
+   {
+    "w": "soberly",
+    "n": 56
+   },
+   {
+    "w": "chuckled",
+    "n": 51
+   },
+   {
+    "w": "glanced",
+    "n": 49
+   },
+   {
+    "w": "mumbled",
+    "n": 46
+   },
+   {
+    "w": "legionary",
+    "n": 45
+   },
+   {
+    "w": "legionaries",
+    "n": 40
+   },
+   {
+    "w": "sighed",
+    "n": 39
+   },
+   {
+    "w": "queried",
+    "n": 36
+   },
+   {
+    "w": "growled",
+    "n": 36
+   },
+   {
+    "w": "tunic",
+    "n": 33
+   },
+   {
+    "w": "pergola",
+    "n": 30
+   },
+   {
+    "w": "atrium",
+    "n": 30
+   },
+   {
+    "w": "ventured",
+    "n": 28
+   },
+   {
+    "w": "sauntered",
+    "n": 28
+   },
+   {
+    "w": "homespun",
+    "n": 28
+   },
+   {
+    "w": "errand",
+    "n": 27
+   },
+   {
+    "w": "melons",
+    "n": 26
+   },
+   {
+    "w": "barked",
+    "n": 26
+   },
+   {
+    "w": "thoughtfully",
+    "n": 25
+   },
+   {
+    "w": "surmised",
+    "n": 24
+   },
+   {
+    "w": "lighted",
+    "n": 24
+   },
+   {
+    "w": "frowned",
+    "n": 24
+   },
+   {
+    "w": "roused",
+    "n": 23
+   },
+   {
+    "w": "sentry",
+    "n": 22
+   },
+   {
+    "w": "hesitated",
+    "n": 22
+   }
+  ]
+ },
+ "arc": {
+  "points": [
+   1.511,
+   1.274,
+   1.05,
+   0.871,
+   0.742,
+   0.485,
+   0.248,
+   0.074,
+   -0.145,
+   -0.32,
+   -0.408,
+   -0.399,
+   -0.402,
+   -0.436,
+   -0.566,
+   -0.711,
+   -0.889,
+   -1.03,
+   -1.093,
+   -1.11,
+   -1.256,
+   -1.388,
+   -1.458,
+   -1.395,
+   -1.304,
+   -1.194,
+   -1.032,
+   -0.978,
+   -0.919,
+   -0.737,
+   -0.525,
+   -0.389,
+   -0.288,
+   -0.163,
+   -0.055,
+   0.043,
+   0.169,
+   0.257,
+   0.297,
+   0.357,
+   0.512,
+   0.709,
+   0.933,
+   1.194,
+   1.433,
+   1.71,
+   1.987,
+   2.237,
+   2.404,
+   2.463,
+   2.436,
+   2.272,
+   2.053,
+   1.744,
+   1.333,
+   0.879,
+   0.449,
+   0.015,
+   -0.387,
+   -0.776,
+   -1.052,
+   -1.241,
+   -1.348,
+   -1.392,
+   -1.428,
+   -1.487,
+   -1.441,
+   -1.287,
+   -1.087,
+   -0.869,
+   -0.717,
+   -0.569,
+   -0.429,
+   -0.201,
+   0.069,
+   0.263,
+   0.31,
+   0.347,
+   0.347,
+   0.326,
+   0.302,
+   0.282,
+   0.148,
+   -0.004,
+   -0.104,
+   -0.214,
+   -0.324,
+   -0.46,
+   -0.514,
+   -0.559,
+   -0.552,
+   -0.409,
+   -0.231,
+   -0.126,
+   0.114,
+   0.322,
+   0.48,
+   0.615,
+   0.785,
+   0.943
+  ],
+  "chapter_marks": [],
+  "method": "VADER word sentiment on each page's word counts (no text), 100 equal slices, smoothed, z-scored"
+ },
+ "cast": {
+  "nodes": [
+   {
+    "id": "Marcellus",
+    "mentions": 2099,
+    "first_chapter": 1,
+    "by_chapter": [
+     217,
+     135,
+     160,
+     205,
+     280,
+     258,
+     182,
+     217,
+     242,
+     203
+    ]
+   },
+   {
+    "id": "Demetrius",
+    "mentions": 1125,
+    "first_chapter": 1,
+    "by_chapter": [
+     102,
+     147,
+     192,
+     151,
+     94,
+     17,
+     182,
+     98,
+     60,
+     82
+    ]
+   },
+   {
+    "id": "Justus",
+    "mentions": 481,
+    "first_chapter": 5,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     0,
+     173,
+     203,
+     98,
+     4,
+     3,
+     0
+    ]
+   },
+   {
+    "id": "Diana",
+    "mentions": 472,
+    "first_chapter": 1,
+    "by_chapter": [
+     67,
+     10,
+     49,
+     14,
+     29,
+     0,
+     0,
+     46,
+     124,
+     133
+    ]
+   },
+   {
+    "id": "Paulus",
+    "mentions": 356,
+    "first_chapter": 1,
+    "by_chapter": [
+     25,
+     154,
+     55,
+     0,
+     0,
+     6,
+     113,
+     2,
+     1,
+     0
+    ]
+   },
+   {
+    "id": "Gallio",
+    "mentions": 251,
+    "first_chapter": 1,
+    "by_chapter": [
+     49,
+     3,
+     35,
+     47,
+     24,
+     1,
+     4,
+     31,
+     6,
+     51
+    ]
+   },
+   {
+    "id": "Emperor",
+    "mentions": 236,
+    "first_chapter": 1,
+    "by_chapter": [
+     11,
+     5,
+     24,
+     21,
+     29,
+     1,
+     4,
+     48,
+     38,
+     55
+    ]
+   },
+   {
+    "id": "Lucia",
+    "mentions": 193,
+    "first_chapter": 1,
+    "by_chapter": [
+     105,
+     2,
+     29,
+     14,
+     3,
+     0,
+     0,
+     15,
+     3,
+     22
+    ]
+   },
+   {
+    "id": "Tiberius",
+    "mentions": 166,
+    "first_chapter": 1,
+    "by_chapter": [
+     14,
+     7,
+     22,
+     29,
+     3,
+     1,
+     3,
+     37,
+     46,
+     4
+    ]
+   },
+   {
+    "id": "Rome",
+    "mentions": 148,
+    "first_chapter": 1,
+    "by_chapter": [
+     20,
+     21,
+     13,
+     14,
+     5,
+     7,
+     5,
+     11,
+     25,
+     27
+    ]
+   },
+   {
+    "id": "Tribune",
+    "mentions": 141,
+    "first_chapter": 1,
+    "by_chapter": [
+     27,
+     7,
+     2,
+     8,
+     20,
+     0,
+     16,
+     24,
+     8,
+     29
+    ]
+   },
+   {
+    "id": "Benjamin",
+    "mentions": 137,
+    "first_chapter": 4,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     109,
+     26,
+     0,
+     2,
+     0,
+     0,
+     0
+    ]
+   }
+  ],
+  "edges": [
+   {
+    "a": "Demetrius",
+    "b": "Marcellus",
+    "w": 205
+   },
+   {
+    "a": "Gallio",
+    "b": "Marcellus",
+    "w": 109
+   },
+   {
+    "a": "Justus",
+    "b": "Marcellus",
+    "w": 103
+   },
+   {
+    "a": "Diana",
+    "b": "Marcellus",
+    "w": 97
+   },
+   {
+    "a": "Emperor",
+    "b": "Marcellus",
+    "w": 88
+   },
+   {
+    "a": "Marcellus",
+    "b": "Tribune",
+    "w": 78
+   },
+   {
+    "a": "Marcellus",
+    "b": "Rome",
+    "w": 76
+   },
+   {
+    "a": "Marcellus",
+    "b": "Paulus",
+    "w": 69
+   },
+   {
+    "a": "Emperor",
+    "b": "Tiberius",
+    "w": 59
+   },
+   {
+    "a": "Diana",
+    "b": "Emperor",
+    "w": 59
+   },
+   {
+    "a": "Lucia",
+    "b": "Marcellus",
+    "w": 57
+   },
+   {
+    "a": "Marcellus",
+    "b": "Tiberius",
+    "w": 56
+   },
+   {
+    "a": "Demetrius",
+    "b": "Tribune",
+    "w": 52
+   },
+   {
+    "a": "Demetrius",
+    "b": "Gallio",
+    "w": 51
+   },
+   {
+    "a": "Demetrius",
+    "b": "Paulus",
+    "w": 50
+   },
+   {
+    "a": "Demetrius",
+    "b": "Rome",
+    "w": 45
+   },
+   {
+    "a": "Demetrius",
+    "b": "Diana",
+    "w": 42
+   },
+   {
+    "a": "Emperor",
+    "b": "Gallio",
+    "w": 42
+   },
+   {
+    "a": "Demetrius",
+    "b": "Emperor",
+    "w": 41
+   },
+   {
+    "a": "Diana",
+    "b": "Gallio",
+    "w": 38
+   },
+   {
+    "a": "Demetrius",
+    "b": "Lucia",
+    "w": 36
+   },
+   {
+    "a": "Gallio",
+    "b": "Tribune",
+    "w": 35
+   },
+   {
+    "a": "Diana",
+    "b": "Tiberius",
+    "w": 35
+   },
+   {
+    "a": "Emperor",
+    "b": "Rome",
+    "w": 33
+   },
+   {
+    "a": "Emperor",
+    "b": "Tribune",
+    "w": 32
+   },
+   {
+    "a": "Gallio",
+    "b": "Lucia",
+    "w": 31
+   },
+   {
+    "a": "Gallio",
+    "b": "Tiberius",
+    "w": 29
+   },
+   {
+    "a": "Diana",
+    "b": "Lucia",
+    "w": 27
+   },
+   {
+    "a": "Benjamin",
+    "b": "Marcellus",
+    "w": 27
+   },
+   {
+    "a": "Rome",
+    "b": "Tiberius",
+    "w": 26
+   },
+   {
+    "a": "Diana",
+    "b": "Tribune",
+    "w": 25
+   },
+   {
+    "a": "Demetrius",
+    "b": "Justus",
+    "w": 24
+   },
+   {
+    "a": "Gallio",
+    "b": "Rome",
+    "w": 23
+   },
+   {
+    "a": "Diana",
+    "b": "Rome",
+    "w": 23
+   },
+   {
+    "a": "Rome",
+    "b": "Tribune",
+    "w": 20
+   },
+   {
+    "a": "Benjamin",
+    "b": "Demetrius",
+    "w": 20
+   },
+   {
+    "a": "Demetrius",
+    "b": "Tiberius",
+    "w": 19
+   },
+   {
+    "a": "Paulus",
+    "b": "Tribune",
+    "w": 18
+   },
+   {
+    "a": "Paulus",
+    "b": "Rome",
+    "w": 16
+   },
+   {
+    "a": "Lucia",
+    "b": "Tribune",
+    "w": 13
+   },
+   {
+    "a": "Emperor",
+    "b": "Lucia",
+    "w": 13
+   },
+   {
+    "a": "Tiberius",
+    "b": "Tribune",
+    "w": 12
+   },
+   {
+    "a": "Lucia",
+    "b": "Tiberius",
+    "w": 11
+   },
+   {
+    "a": "Lucia",
+    "b": "Rome",
+    "w": 10
+   },
+   {
+    "a": "Gallio",
+    "b": "Paulus",
+    "w": 10
+   },
+   {
+    "a": "Gallio",
+    "b": "Justus",
+    "w": 10
+   },
+   {
+    "a": "Diana",
+    "b": "Paulus",
+    "w": 8
+   },
+   {
+    "a": "Benjamin",
+    "b": "Justus",
+    "w": 7
+   },
+   {
+    "a": "Paulus",
+    "b": "Tiberius",
+    "w": 5
+   },
+   {
+    "a": "Emperor",
+    "b": "Paulus",
+    "w": 5
+   },
+   {
+    "a": "Benjamin",
+    "b": "Rome",
+    "w": 5
+   },
+   {
+    "a": "Justus",
+    "b": "Rome",
+    "w": 5
+   },
+   {
+    "a": "Justus",
+    "b": "Paulus",
+    "w": 5
+   },
+   {
+    "a": "Justus",
+    "b": "Tribune",
+    "w": 4
+   }
+  ],
+  "slices": 10,
+  "method": "The most-named proper nouns in HathiTrust's per-page word counts (can include places). Two are linked when named on the same page 3+ times. Columns are tenths of the book."
+ }
+}

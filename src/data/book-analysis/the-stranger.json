@@ -1,0 +1,492 @@
+{
+ "slug": "the-stranger",
+ "source": {
+  "name": "HathiTrust",
+  "id": "mdp.39015066072961",
+  "title": "The stranger /",
+  "url": "https://babel.hathitrust.org/cgi/pt?id=mdp.39015066072961",
+  "edition": "1946"
+ },
+ "method": "word-counts",
+ "auto": true,
+ "role": "page",
+ "label": null,
+ "words": 36546,
+ "sentences": 2395,
+ "pages": 159,
+ "hours_silent": 2.4,
+ "hours_aloud": 4.1,
+ "difficulty": {
+  "fk_grade": 5.7,
+  "words_per_sentence": 15.3,
+  "median_sentence": null,
+  "long_sentence_share": null,
+  "syllables_per_word": 1.3
+ },
+ "dialogue_share": null,
+ "generated": "2026-12-10",
+ "vocabulary": {
+  "unique_words": 4264,
+  "ttr_1000": 0.404,
+  "rare_share": 0.0218,
+  "distinctive": [
+   {
+    "w": "doorkeeper",
+    "n": 11
+   },
+   {
+    "w": "hearse",
+    "n": 8
+   },
+   {
+    "w": "streetcar",
+    "n": 8
+   },
+   {
+    "w": "anyhow",
+    "n": 19
+   },
+   {
+    "w": "glare",
+    "n": 11
+   },
+   {
+    "w": "warden",
+    "n": 16
+   },
+   {
+    "w": "nodded",
+    "n": 9
+   },
+   {
+    "w": "chaplain",
+    "n": 8
+   },
+   {
+    "w": "magistrate",
+    "n": 15
+   },
+   {
+    "w": "courtroom",
+    "n": 10
+   },
+   {
+    "w": "coffin",
+    "n": 13
+   },
+   {
+    "w": "policeman",
+    "n": 11
+   },
+   {
+    "w": "beside",
+    "n": 25
+   },
+   {
+    "w": "queer",
+    "n": 9
+   },
+   {
+    "w": "guessed",
+    "n": 8
+   },
+   {
+    "w": "promptly",
+    "n": 10
+   },
+   {
+    "w": "cigarette",
+    "n": 16
+   },
+   {
+    "w": "cheeks",
+    "n": 9
+   },
+   {
+    "w": "keeper",
+    "n": 14
+   },
+   {
+    "w": "shouted",
+    "n": 8
+   },
+   {
+    "w": "sunlight",
+    "n": 9
+   },
+   {
+    "w": "replied",
+    "n": 22
+   },
+   {
+    "w": "prisoner",
+    "n": 17
+   },
+   {
+    "w": "funeral",
+    "n": 23
+   }
+  ],
+  "words_to_know": [
+   {
+    "w": "doorkeeper",
+    "n": 11
+   },
+   {
+    "w": "streetcar",
+    "n": 8
+   },
+   {
+    "w": "hearse",
+    "n": 8
+   },
+   {
+    "w": "jailer",
+    "n": 7
+   },
+   {
+    "w": "gazing",
+    "n": 7
+   },
+   {
+    "w": "glanced",
+    "n": 6
+   },
+   {
+    "w": "streetcars",
+    "n": 5
+   },
+   {
+    "w": "skylight",
+    "n": 5
+   },
+   {
+    "w": "mortuary",
+    "n": 5
+   },
+   {
+    "w": "gazed",
+    "n": 5
+   },
+   {
+    "w": "extenuating",
+    "n": 5
+   },
+   {
+    "w": "vigil",
+    "n": 4
+   },
+   {
+    "w": "undertaker",
+    "n": 4
+   },
+   {
+    "w": "trembling",
+    "n": 4
+   },
+   {
+    "w": "tobacconist",
+    "n": 4
+   },
+   {
+    "w": "tinkle",
+    "n": 4
+   },
+   {
+    "w": "throbbing",
+    "n": 4
+   },
+   {
+    "w": "odious",
+    "n": 4
+   },
+   {
+    "w": "mumbled",
+    "n": 4
+   },
+   {
+    "w": "indignantly",
+    "n": 4
+   },
+   {
+    "w": "hurrying",
+    "n": 4
+   },
+   {
+    "w": "handkerchief",
+    "n": 4
+   },
+   {
+    "w": "chattering",
+    "n": 4
+   },
+   {
+    "w": "bawling",
+    "n": 4
+   },
+   {
+    "w": "amuse",
+    "n": 4
+   },
+   {
+    "w": "sprang",
+    "n": 3
+   },
+   {
+    "w": "rustle",
+    "n": 3
+   },
+   {
+    "w": "ripples",
+    "n": 3
+   },
+   {
+    "w": "puzzled",
+    "n": 3
+   },
+   {
+    "w": "plump",
+    "n": 3
+   }
+  ]
+ },
+ "arc": {
+  "points": [
+   -0.603,
+   -0.599,
+   -0.603,
+   -0.657,
+   -0.663,
+   -0.626,
+   -0.667,
+   -0.698,
+   -0.608,
+   -0.543,
+   -0.434,
+   -0.307,
+   -0.085,
+   0.034,
+   0.184,
+   0.283,
+   0.39,
+   0.415,
+   0.459,
+   0.474,
+   0.517,
+   0.504,
+   0.62,
+   0.688,
+   0.827,
+   0.999,
+   1.229,
+   1.393,
+   1.523,
+   1.545,
+   1.626,
+   1.637,
+   1.742,
+   1.824,
+   1.89,
+   1.847,
+   1.837,
+   1.84,
+   1.926,
+   1.916,
+   1.885,
+   1.728,
+   1.498,
+   1.183,
+   0.987,
+   0.804,
+   0.643,
+   0.384,
+   0.194,
+   -0.011,
+   -0.164,
+   -0.267,
+   -0.306,
+   -0.48,
+   -0.733,
+   -1.03,
+   -1.217,
+   -1.4,
+   -1.428,
+   -1.435,
+   -1.432,
+   -1.446,
+   -1.345,
+   -1.111,
+   -0.805,
+   -0.449,
+   -0.142,
+   -0.011,
+   0.039,
+   0.067,
+   0.122,
+   0.052,
+   -0.061,
+   -0.279,
+   -0.656,
+   -0.979,
+   -1.207,
+   -1.329,
+   -1.394,
+   -1.494,
+   -1.451,
+   -1.43,
+   -1.271,
+   -1.009,
+   -0.854,
+   -0.74,
+   -0.724,
+   -0.736,
+   -0.688,
+   -0.661,
+   -0.568,
+   -0.546,
+   -0.527,
+   -0.39,
+   -0.222,
+   0.067,
+   0.218,
+   0.365,
+   0.51,
+   0.609
+  ],
+  "chapter_marks": [],
+  "method": "VADER word sentiment on each page's word counts (no text), 100 equal slices, smoothed, z-scored"
+ },
+ "cast": {
+  "nodes": [
+   {
+    "id": "Raymond",
+    "mentions": 87,
+    "first_chapter": 3,
+    "by_chapter": [
+     0,
+     0,
+     23,
+     15,
+     29,
+     2,
+     1,
+     15,
+     1,
+     1
+    ]
+   },
+   {
+    "id": "Marie",
+    "mentions": 74,
+    "first_chapter": 2,
+    "by_chapter": [
+     0,
+     5,
+     9,
+     11,
+     18,
+     12,
+     3,
+     9,
+     3,
+     4
+    ]
+   },
+   {
+    "id": "Masson",
+    "mentions": 34,
+    "first_chapter": 5,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     0,
+     31,
+     0,
+     1,
+     1,
+     0,
+     1
+    ]
+   },
+   {
+    "id": "Prosecutor",
+    "mentions": 31,
+    "first_chapter": 7,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     2,
+     24,
+     5,
+     0
+    ]
+   },
+   {
+    "id": "Salamano",
+    "mentions": 16,
+    "first_chapter": 3,
+    "by_chapter": [
+     0,
+     0,
+     7,
+     5,
+     0,
+     0,
+     1,
+     1,
+     0,
+     2
+    ]
+   }
+  ],
+  "edges": [
+   {
+    "a": "Marie",
+    "b": "Raymond",
+    "w": 17
+   },
+   {
+    "a": "Masson",
+    "b": "Raymond",
+    "w": 9
+   },
+   {
+    "a": "Raymond",
+    "b": "Salamano",
+    "w": 8
+   },
+   {
+    "a": "Marie",
+    "b": "Masson",
+    "w": 8
+   },
+   {
+    "a": "Marie",
+    "b": "Salamano",
+    "w": 4
+   },
+   {
+    "a": "Prosecutor",
+    "b": "Raymond",
+    "w": 3
+   },
+   {
+    "a": "Marie",
+    "b": "Prosecutor",
+    "w": 3
+   },
+   {
+    "a": "Masson",
+    "b": "Salamano",
+    "w": 3
+   }
+  ],
+  "slices": 10,
+  "method": "The most-named proper nouns in HathiTrust's per-page word counts (can include places). Two are linked when named on the same page 3+ times. Columns are tenths of the book."
+ }
+}

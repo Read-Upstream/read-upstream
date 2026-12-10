@@ -1,0 +1,811 @@
+{
+ "slug": "our-kids",
+ "source": {
+  "name": "HathiTrust",
+  "id": "ucbk.ark:/28722/h29z90f6q",
+  "title": "Our kids : the American Dream in crisis /",
+  "url": "https://babel.hathitrust.org/cgi/pt?id=ucbk.ark:/28722/h29z90f6q",
+  "edition": "2015"
+ },
+ "method": "word-counts",
+ "auto": true,
+ "role": "page",
+ "label": null,
+ "words": 118494,
+ "sentences": 5717,
+ "pages": 400,
+ "hours_silent": 7.9,
+ "hours_aloud": 13.2,
+ "difficulty": {
+  "fk_grade": 12.0,
+  "words_per_sentence": 20.7,
+  "median_sentence": null,
+  "long_sentence_share": null,
+  "syllables_per_word": 1.65
+ },
+ "dialogue_share": null,
+ "generated": "2026-12-10",
+ "vocabulary": {
+  "unique_words": 10174,
+  "ttr_1000": 0.449,
+  "rare_share": 0.0271,
+  "distinctive": [
+   {
+    "w": "nonmarital",
+    "n": 26
+   },
+   {
+    "w": "noncognitive",
+    "n": 11
+   },
+   {
+    "w": "socioemotional",
+    "n": 12
+   },
+   {
+    "w": "quartile",
+    "n": 34
+   },
+   {
+    "w": "childrearing",
+    "n": 10
+   },
+   {
+    "w": "extracurricular",
+    "n": 92
+   },
+   {
+    "w": "quintile",
+    "n": 10
+   },
+   {
+    "w": "affluent",
+    "n": 104
+   },
+   {
+    "w": "affluence",
+    "n": 24
+   },
+   {
+    "w": "postsecondary",
+    "n": 24
+   },
+   {
+    "w": "socioeconomic",
+    "n": 87
+   },
+   {
+    "w": "mentoring",
+    "n": 80
+   },
+   {
+    "w": "childbearing",
+    "n": 15
+   },
+   {
+    "w": "cohabitation",
+    "n": 12
+   },
+   {
+    "w": "intermarriage",
+    "n": 8
+   },
+   {
+    "w": "premarital",
+    "n": 13
+   },
+   {
+    "w": "attainment",
+    "n": 32
+   },
+   {
+    "w": "disparities",
+    "n": 35
+   },
+   {
+    "w": "segregation",
+    "n": 79
+   },
+   {
+    "w": "parenting",
+    "n": 137
+   },
+   {
+    "w": "parental",
+    "n": 96
+   },
+   {
+    "w": "mobility",
+    "n": 161
+   },
+   {
+    "w": "accessed",
+    "n": 99
+   },
+   {
+    "w": "impoverished",
+    "n": 27
+   }
+  ],
+  "words_to_know": [
+   {
+    "w": "extracurricular",
+    "n": 92
+   },
+   {
+    "w": "disparities",
+    "n": 35
+   },
+   {
+    "w": "quartile",
+    "n": 34
+   },
+   {
+    "w": "attainment",
+    "n": 32
+   },
+   {
+    "w": "postsecondary",
+    "n": 24
+   },
+   {
+    "w": "affluence",
+    "n": 24
+   },
+   {
+    "w": "mentors",
+    "n": 23
+   },
+   {
+    "w": "childbearing",
+    "n": 15
+   },
+   {
+    "w": "dropout",
+    "n": 14
+   },
+   {
+    "w": "premarital",
+    "n": 13
+   },
+   {
+    "w": "cohabitation",
+    "n": 12
+   },
+   {
+    "w": "sociologist",
+    "n": 11
+   },
+   {
+    "w": "quintile",
+    "n": 10
+   },
+   {
+    "w": "narrowing",
+    "n": 10
+   },
+   {
+    "w": "academically",
+    "n": 10
+   },
+   {
+    "w": "upscale",
+    "n": 9
+   },
+   {
+    "w": "egalitarian",
+    "n": 9
+   },
+   {
+    "w": "methodological",
+    "n": 8
+   },
+   {
+    "w": "intermarriage",
+    "n": 8
+   },
+   {
+    "w": "hardworking",
+    "n": 8
+   },
+   {
+    "w": "divergence",
+    "n": 8
+   },
+   {
+    "w": "contraception",
+    "n": 8
+   },
+   {
+    "w": "unplanned",
+    "n": 7
+   },
+   {
+    "w": "truancy",
+    "n": 7
+   },
+   {
+    "w": "predictor",
+    "n": 7
+   },
+   {
+    "w": "powerfully",
+    "n": 7
+   },
+   {
+    "w": "nonwhites",
+    "n": 7
+   },
+   {
+    "w": "extracurriculars",
+    "n": 7
+   },
+   {
+    "w": "unwed",
+    "n": 6
+   },
+   {
+    "w": "tradeoff",
+    "n": 6
+   }
+  ]
+ },
+ "arc": {
+  "points": [
+   1.432,
+   1.374,
+   1.284,
+   1.264,
+   1.223,
+   0.944,
+   0.786,
+   0.933,
+   1.024,
+   1.204,
+   1.235,
+   1.313,
+   1.244,
+   1.071,
+   1.043,
+   0.954,
+   0.654,
+   0.458,
+   0.284,
+   0.154,
+   -0.013,
+   -0.133,
+   -0.116,
+   -0.159,
+   -0.413,
+   -0.74,
+   -1.125,
+   -1.535,
+   -1.805,
+   -2.129,
+   -2.329,
+   -2.41,
+   -2.431,
+   -2.127,
+   -1.58,
+   -1.066,
+   -0.652,
+   -0.457,
+   -0.038,
+   0.331,
+   0.427,
+   0.445,
+   0.273,
+   -0.031,
+   -0.242,
+   -0.377,
+   -0.373,
+   -0.569,
+   -0.806,
+   -0.789,
+   -0.734,
+   -0.573,
+   -0.484,
+   -0.524,
+   -0.513,
+   -0.559,
+   -0.531,
+   -0.483,
+   -0.503,
+   -0.576,
+   -0.712,
+   -0.702,
+   -0.54,
+   -0.394,
+   -0.232,
+   -0.129,
+   0.063,
+   0.099,
+   0.239,
+   0.472,
+   0.662,
+   0.766,
+   0.791,
+   0.893,
+   1.004,
+   0.967,
+   0.992,
+   0.917,
+   0.611,
+   0.252,
+   -0.183,
+   -0.508,
+   -0.947,
+   -1.279,
+   -1.494,
+   -1.485,
+   -1.391,
+   -1.062,
+   -0.637,
+   -0.096,
+   0.292,
+   0.718,
+   1.071,
+   1.375,
+   1.497,
+   1.454,
+   1.459,
+   1.376,
+   1.221,
+   1.172
+  ],
+  "chapter_marks": [],
+  "method": "VADER word sentiment on each page's word counts (no text), 100 equal slices, smoothed, z-scored"
+ },
+ "cast": {
+  "nodes": [
+   {
+    "id": "America",
+    "mentions": 163,
+    "first_chapter": 1,
+    "by_chapter": [
+     27,
+     14,
+     9,
+     5,
+     12,
+     11,
+     23,
+     25,
+     18,
+     19
+    ]
+   },
+   {
+    "id": "Port",
+    "mentions": 128,
+    "first_chapter": 1,
+    "by_chapter": [
+     69,
+     8,
+     2,
+     1,
+     3,
+     4,
+     10,
+     17,
+     2,
+     12
+    ]
+   },
+   {
+    "id": "Clinton",
+    "mentions": 127,
+    "first_chapter": 1,
+    "by_chapter": [
+     69,
+     8,
+     2,
+     1,
+     3,
+     4,
+     10,
+     16,
+     2,
+     12
+    ]
+   },
+   {
+    "id": "Press",
+    "mentions": 111,
+    "first_chapter": 8,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     17,
+     41,
+     53
+    ]
+   },
+   {
+    "id": "David",
+    "mentions": 106,
+    "first_chapter": 1,
+    "by_chapter": [
+     40,
+     4,
+     2,
+     0,
+     1,
+     1,
+     6,
+     13,
+     16,
+     23
+    ]
+   },
+   {
+    "id": "York",
+    "mentions": 102,
+    "first_chapter": 1,
+    "by_chapter": [
+     4,
+     1,
+     5,
+     0,
+     0,
+     0,
+     2,
+     13,
+     47,
+     30
+    ]
+   },
+   {
+    "id": "Journal",
+    "mentions": 86,
+    "first_chapter": 4,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     1,
+     0,
+     0,
+     0,
+     8,
+     36,
+     41
+    ]
+   },
+   {
+    "id": "Stephanie",
+    "mentions": 85,
+    "first_chapter": 3,
+    "by_chapter": [
+     0,
+     0,
+     63,
+     10,
+     2,
+     1,
+     0,
+     2,
+     4,
+     3
+    ]
+   },
+   {
+    "id": "Atlanta",
+    "mentions": 84,
+    "first_chapter": 1,
+    "by_chapter": [
+     1,
+     0,
+     34,
+     8,
+     8,
+     3,
+     8,
+     8,
+     12,
+     2
+    ]
+   },
+   {
+    "id": "Sofia",
+    "mentions": 76,
+    "first_chapter": 4,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     2,
+     61,
+     5,
+     3,
+     2,
+     1,
+     2
+    ]
+   },
+   {
+    "id": "United",
+    "mentions": 74,
+    "first_chapter": 1,
+    "by_chapter": [
+     4,
+     1,
+     1,
+     1,
+     1,
+     0,
+     4,
+     19,
+     28,
+     15
+    ]
+   },
+   {
+    "id": "Lola",
+    "mentions": 74,
+    "first_chapter": 4,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     2,
+     58,
+     5,
+     3,
+     3,
+     1,
+     2
+    ]
+   }
+  ],
+  "edges": [
+   {
+    "a": "Clinton",
+    "b": "Port",
+    "w": 64
+   },
+   {
+    "a": "Press",
+    "b": "York",
+    "w": 39
+   },
+   {
+    "a": "Journal",
+    "b": "Press",
+    "w": 34
+   },
+   {
+    "a": "Journal",
+    "b": "York",
+    "w": 29
+   },
+   {
+    "a": "Lola",
+    "b": "Sofia",
+    "w": 25
+   },
+   {
+    "a": "America",
+    "b": "York",
+    "w": 23
+   },
+   {
+    "a": "America",
+    "b": "Port",
+    "w": 22
+   },
+   {
+    "a": "America",
+    "b": "Clinton",
+    "w": 22
+   },
+   {
+    "a": "David",
+    "b": "Journal",
+    "w": 22
+   },
+   {
+    "a": "America",
+    "b": "Press",
+    "w": 22
+   },
+   {
+    "a": "David",
+    "b": "York",
+    "w": 21
+   },
+   {
+    "a": "United",
+    "b": "York",
+    "w": 20
+   },
+   {
+    "a": "Press",
+    "b": "United",
+    "w": 20
+   },
+   {
+    "a": "America",
+    "b": "United",
+    "w": 18
+   },
+   {
+    "a": "America",
+    "b": "David",
+    "w": 18
+   },
+   {
+    "a": "David",
+    "b": "Press",
+    "w": 18
+   },
+   {
+    "a": "Journal",
+    "b": "United",
+    "w": 17
+   },
+   {
+    "a": "America",
+    "b": "Journal",
+    "w": 17
+   },
+   {
+    "a": "America",
+    "b": "Atlanta",
+    "w": 16
+   },
+   {
+    "a": "David",
+    "b": "Port",
+    "w": 15
+   },
+   {
+    "a": "Clinton",
+    "b": "David",
+    "w": 15
+   },
+   {
+    "a": "David",
+    "b": "United",
+    "w": 12
+   },
+   {
+    "a": "Atlanta",
+    "b": "Port",
+    "w": 12
+   },
+   {
+    "a": "Atlanta",
+    "b": "Clinton",
+    "w": 12
+   },
+   {
+    "a": "Atlanta",
+    "b": "Stephanie",
+    "w": 12
+   },
+   {
+    "a": "America",
+    "b": "Stephanie",
+    "w": 8
+   },
+   {
+    "a": "Port",
+    "b": "York",
+    "w": 7
+   },
+   {
+    "a": "Clinton",
+    "b": "York",
+    "w": 7
+   },
+   {
+    "a": "Atlanta",
+    "b": "David",
+    "w": 7
+   },
+   {
+    "a": "America",
+    "b": "Sofia",
+    "w": 7
+   },
+   {
+    "a": "Port",
+    "b": "United",
+    "w": 6
+   },
+   {
+    "a": "Clinton",
+    "b": "United",
+    "w": 6
+   },
+   {
+    "a": "America",
+    "b": "Lola",
+    "w": 6
+   },
+   {
+    "a": "Atlanta",
+    "b": "United",
+    "w": 4
+   },
+   {
+    "a": "Lola",
+    "b": "Port",
+    "w": 4
+   },
+   {
+    "a": "Clinton",
+    "b": "Lola",
+    "w": 4
+   },
+   {
+    "a": "Atlanta",
+    "b": "Lola",
+    "w": 4
+   },
+   {
+    "a": "David",
+    "b": "Sofia",
+    "w": 4
+   },
+   {
+    "a": "David",
+    "b": "Lola",
+    "w": 4
+   },
+   {
+    "a": "Port",
+    "b": "Stephanie",
+    "w": 3
+   },
+   {
+    "a": "Clinton",
+    "b": "Stephanie",
+    "w": 3
+   },
+   {
+    "a": "Lola",
+    "b": "Stephanie",
+    "w": 3
+   },
+   {
+    "a": "Port",
+    "b": "Sofia",
+    "w": 3
+   },
+   {
+    "a": "Clinton",
+    "b": "Sofia",
+    "w": 3
+   },
+   {
+    "a": "David",
+    "b": "Stephanie",
+    "w": 3
+   },
+   {
+    "a": "Port",
+    "b": "Press",
+    "w": 3
+   },
+   {
+    "a": "Clinton",
+    "b": "Press",
+    "w": 3
+   },
+   {
+    "a": "Journal",
+    "b": "Stephanie",
+    "w": 3
+   }
+  ],
+  "slices": 10,
+  "method": "The most-named proper nouns in HathiTrust's per-page word counts (can include places). Two are linked when named on the same page 3+ times. Columns are tenths of the book."
+ }
+}

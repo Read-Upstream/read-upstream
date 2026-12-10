@@ -1,0 +1,428 @@
+{
+ "slug": "walden",
+ "source": {
+  "name": "HathiTrust",
+  "id": "uc1.c040585795",
+  "title": "Walden /",
+  "url": "https://babel.hathitrust.org/cgi/pt?id=uc1.c040585795",
+  "edition": "1878"
+ },
+ "method": "word-counts",
+ "auto": true,
+ "role": "page",
+ "label": null,
+ "words": 107434,
+ "sentences": 4119,
+ "pages": 357,
+ "hours_silent": 7.2,
+ "hours_aloud": 11.9,
+ "difficulty": {
+  "fk_grade": 10.6,
+  "words_per_sentence": 26.1,
+  "median_sentence": null,
+  "long_sentence_share": null,
+  "syllables_per_word": 1.35
+ },
+ "dialogue_share": null,
+ "generated": "2026-12-10",
+ "vocabulary": {
+  "unique_words": 10811,
+  "ttr_1000": 0.447,
+  "rare_share": 0.036,
+  "distinctive": [
+   {
+    "w": "townsmen",
+    "n": 13
+   },
+   {
+    "w": "muskrats",
+    "n": 8
+   },
+   {
+    "w": "perchance",
+    "n": 35
+   },
+   {
+    "w": "woodchucks",
+    "n": 8
+   },
+   {
+    "w": "pickerel",
+    "n": 11
+   },
+   {
+    "w": "hoeing",
+    "n": 12
+   },
+   {
+    "w": "woodchuck",
+    "n": 12
+   },
+   {
+    "w": "thither",
+    "n": 13
+   },
+   {
+    "w": "dwelt",
+    "n": 10
+   },
+   {
+    "w": "pond",
+    "n": 201
+   },
+   {
+    "w": "plastering",
+    "n": 8
+   },
+   {
+    "w": "excepting",
+    "n": 10
+   },
+   {
+    "w": "oxen",
+    "n": 11
+   },
+   {
+    "w": "loon",
+    "n": 13
+   },
+   {
+    "w": "labors",
+    "n": 8
+   },
+   {
+    "w": "perch",
+    "n": 20
+   },
+   {
+    "w": "garret",
+    "n": 8
+   },
+   {
+    "w": "pines",
+    "n": 27
+   },
+   {
+    "w": "nearer",
+    "n": 20
+   },
+   {
+    "w": "ponds",
+    "n": 24
+   },
+   {
+    "w": "hearth",
+    "n": 10
+   },
+   {
+    "w": "traveller",
+    "n": 24
+   },
+   {
+    "w": "haste",
+    "n": 18
+   },
+   {
+    "w": "stumps",
+    "n": 10
+   }
+  ],
+  "words_to_know": [
+   {
+    "w": "perchance",
+    "n": 35
+   },
+   {
+    "w": "perch",
+    "n": 20
+   },
+   {
+    "w": "thither",
+    "n": 13
+   },
+   {
+    "w": "woodchuck",
+    "n": 12
+   },
+   {
+    "w": "hoeing",
+    "n": 12
+   },
+   {
+    "w": "pickerel",
+    "n": 11
+   },
+   {
+    "w": "partridge",
+    "n": 11
+   },
+   {
+    "w": "stumps",
+    "n": 10
+   },
+   {
+    "w": "hounds",
+    "n": 10
+   },
+   {
+    "w": "hearth",
+    "n": 10
+   },
+   {
+    "w": "excepting",
+    "n": 10
+   },
+   {
+    "w": "dwelt",
+    "n": 10
+   },
+   {
+    "w": "serene",
+    "n": 9
+   },
+   {
+    "w": "plough",
+    "n": 9
+   },
+   {
+    "w": "manure",
+    "n": 9
+   },
+   {
+    "w": "plastering",
+    "n": 8
+   },
+   {
+    "w": "pastures",
+    "n": 8
+   },
+   {
+    "w": "labors",
+    "n": 8
+   },
+   {
+    "w": "garret",
+    "n": 8
+   },
+   {
+    "w": "flocks",
+    "n": 8
+   },
+   {
+    "w": "fable",
+    "n": 8
+   },
+   {
+    "w": "burrow",
+    "n": 8
+   },
+   {
+    "w": "agreeable",
+    "n": 8
+   },
+   {
+    "w": "whence",
+    "n": 7
+   },
+   {
+    "w": "vigor",
+    "n": 7
+   },
+   {
+    "w": "swallows",
+    "n": 7
+   },
+   {
+    "w": "necessaries",
+    "n": 7
+   },
+   {
+    "w": "meanness",
+    "n": 7
+   },
+   {
+    "w": "endeavoring",
+    "n": 7
+   },
+   {
+    "w": "coves",
+    "n": 7
+   }
+  ]
+ },
+ "arc": {
+  "points": [
+   -0.329,
+   -0.352,
+   -0.346,
+   -0.311,
+   -0.31,
+   -0.268,
+   -0.337,
+   -0.318,
+   -0.27,
+   -0.227,
+   -0.047,
+   0.136,
+   0.259,
+   0.461,
+   0.633,
+   0.848,
+   1.043,
+   1.206,
+   1.358,
+   1.357,
+   1.348,
+   1.394,
+   1.385,
+   1.51,
+   1.663,
+   1.728,
+   1.776,
+   1.781,
+   1.828,
+   1.845,
+   1.79,
+   1.681,
+   1.402,
+   1.026,
+   0.656,
+   0.312,
+   0.018,
+   -0.217,
+   -0.403,
+   -0.519,
+   -0.54,
+   -0.461,
+   -0.365,
+   -0.264,
+   -0.116,
+   0.018,
+   0.051,
+   0.102,
+   0.167,
+   0.163,
+   0.102,
+   0.139,
+   0.271,
+   0.29,
+   0.253,
+   0.259,
+   0.165,
+   0.05,
+   -0.09,
+   -0.173,
+   -0.363,
+   -0.694,
+   -0.945,
+   -1.071,
+   -1.12,
+   -1.124,
+   -1.131,
+   -1.023,
+   -0.977,
+   -0.962,
+   -0.848,
+   -0.762,
+   -0.754,
+   -0.899,
+   -1.088,
+   -1.383,
+   -1.727,
+   -1.98,
+   -2.047,
+   -2.113,
+   -2.122,
+   -2.121,
+   -2.001,
+   -1.725,
+   -1.234,
+   -0.734,
+   -0.312,
+   -0.021,
+   0.245,
+   0.415,
+   0.577,
+   0.802,
+   0.894,
+   0.805,
+   0.675,
+   0.569,
+   0.531,
+   0.491,
+   0.511,
+   0.557
+  ],
+  "chapter_marks": [],
+  "method": "VADER word sentiment on each page's word counts (no text), 100 equal slices, smoothed, z-scored"
+ },
+ "cast": {
+  "nodes": [
+   {
+    "id": "Walden",
+    "mentions": 82,
+    "first_chapter": 1,
+    "by_chapter": [
+     3,
+     1,
+     0,
+     2,
+     4,
+     25,
+     3,
+     11,
+     26,
+     7
+    ]
+   },
+   {
+    "id": "Concord",
+    "mentions": 42,
+    "first_chapter": 1,
+    "by_chapter": [
+     4,
+     4,
+     5,
+     7,
+     0,
+     7,
+     3,
+     5,
+     6,
+     1
+    ]
+   },
+   {
+    "id": "England",
+    "mentions": 34,
+    "first_chapter": 1,
+    "by_chapter": [
+     3,
+     5,
+     4,
+     6,
+     1,
+     0,
+     3,
+     3,
+     2,
+     7
+    ]
+   }
+  ],
+  "edges": [
+   {
+    "a": "Concord",
+    "b": "Walden",
+    "w": 9
+   },
+   {
+    "a": "England",
+    "b": "Walden",
+    "w": 4
+   }
+  ],
+  "slices": 10,
+  "method": "The most-named proper nouns in HathiTrust's per-page word counts (can include places). Two are linked when named on the same page 3+ times. Columns are tenths of the book."
+ }
+}

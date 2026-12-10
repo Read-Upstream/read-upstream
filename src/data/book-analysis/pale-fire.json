@@ -1,0 +1,751 @@
+{
+ "slug": "pale-fire",
+ "source": {
+  "name": "HathiTrust",
+  "id": "mdp.39015002343146",
+  "title": "Pale fire : a novel /",
+  "url": "https://babel.hathitrust.org/cgi/pt?id=mdp.39015002343146",
+  "edition": "1962"
+ },
+ "method": "word-counts",
+ "auto": true,
+ "role": "page",
+ "label": null,
+ "words": 79486,
+ "sentences": 3465,
+ "pages": 326,
+ "hours_silent": 5.3,
+ "hours_aloud": 8.8,
+ "difficulty": {
+  "fk_grade": 10.4,
+  "words_per_sentence": 22.9,
+  "median_sentence": null,
+  "long_sentence_share": null,
+  "syllables_per_word": 1.45
+ },
+ "dialogue_share": null,
+ "generated": "2026-12-10",
+ "vocabulary": {
+  "unique_words": 12185,
+  "ttr_1000": 0.518,
+  "rare_share": 0.0559,
+  "distinctive": [
+   {
+    "w": "allusion",
+    "n": 11
+   },
+   {
+    "w": "poet",
+    "n": 113
+   },
+   {
+    "w": "briefcase",
+    "n": 8
+   },
+   {
+    "w": "boyhood",
+    "n": 8
+   },
+   {
+    "w": "reigned",
+    "n": 8
+   },
+   {
+    "w": "poem",
+    "n": 91
+   },
+   {
+    "w": "gardener",
+    "n": 15
+   },
+   {
+    "w": "luminous",
+    "n": 8
+   },
+   {
+    "w": "pale",
+    "n": 54
+   },
+   {
+    "w": "melancholy",
+    "n": 10
+   },
+   {
+    "w": "admirable",
+    "n": 10
+   },
+   {
+    "w": "rhyme",
+    "n": 11
+   },
+   {
+    "w": "alas",
+    "n": 14
+   },
+   {
+    "w": "fugitive",
+    "n": 10
+   },
+   {
+    "w": "jewels",
+    "n": 11
+   },
+   {
+    "w": "variant",
+    "n": 16
+   },
+   {
+    "w": "poets",
+    "n": 17
+   },
+   {
+    "w": "remarked",
+    "n": 9
+   },
+   {
+    "w": "dreadful",
+    "n": 10
+   },
+   {
+    "w": "porch",
+    "n": 15
+   },
+   {
+    "w": "presently",
+    "n": 11
+   },
+   {
+    "w": "passage",
+    "n": 35
+   },
+   {
+    "w": "amusing",
+    "n": 10
+   },
+   {
+    "w": "velvet",
+    "n": 10
+   }
+  ],
+  "words_to_know": [
+   {
+    "w": "allusion",
+    "n": 11
+   },
+   {
+    "w": "reigned",
+    "n": 8
+   },
+   {
+    "w": "luminous",
+    "n": 8
+   },
+   {
+    "w": "briefcase",
+    "n": 8
+   },
+   {
+    "w": "boyhood",
+    "n": 8
+   },
+   {
+    "w": "remoteness",
+    "n": 7
+   },
+   {
+    "w": "midsummer",
+    "n": 7
+   },
+   {
+    "w": "glimpsed",
+    "n": 7
+   },
+   {
+    "w": "tenderness",
+    "n": 6
+   },
+   {
+    "w": "singularly",
+    "n": 6
+   },
+   {
+    "w": "regicide",
+    "n": 6
+   },
+   {
+    "w": "ramble",
+    "n": 6
+   },
+   {
+    "w": "poetical",
+    "n": 6
+   },
+   {
+    "w": "plump",
+    "n": 6
+   },
+   {
+    "w": "inquired",
+    "n": 6
+   },
+   {
+    "w": "grotesque",
+    "n": 6
+   },
+   {
+    "w": "diabolical",
+    "n": 6
+   },
+   {
+    "w": "clockwork",
+    "n": 6
+   },
+   {
+    "w": "vestibule",
+    "n": 5
+   },
+   {
+    "w": "valise",
+    "n": 5
+   },
+   {
+    "w": "transverse",
+    "n": 5
+   },
+   {
+    "w": "strolled",
+    "n": 5
+   },
+   {
+    "w": "puzzled",
+    "n": 5
+   },
+   {
+    "w": "pounce",
+    "n": 5
+   },
+   {
+    "w": "parapet",
+    "n": 5
+   },
+   {
+    "w": "misprint",
+    "n": 5
+   },
+   {
+    "w": "lighted",
+    "n": 5
+   },
+   {
+    "w": "lakeside",
+    "n": 5
+   },
+   {
+    "w": "glanced",
+    "n": 5
+   },
+   {
+    "w": "dutiful",
+    "n": 5
+   }
+  ]
+ },
+ "arc": {
+  "points": [
+   1.173,
+   1.172,
+   1.162,
+   1.189,
+   1.125,
+   0.936,
+   0.842,
+   0.499,
+   0.143,
+   0.17,
+   -0.06,
+   -0.216,
+   -0.458,
+   -0.518,
+   -0.303,
+   -0.122,
+   0.081,
+   0.107,
+   -0.184,
+   -0.281,
+   -0.454,
+   -0.443,
+   -0.622,
+   -1.038,
+   -1.417,
+   -1.466,
+   -1.182,
+   -0.779,
+   -0.331,
+   0.159,
+   0.392,
+   0.714,
+   1.22,
+   1.528,
+   1.558,
+   1.418,
+   1.037,
+   0.468,
+   -0.122,
+   -0.566,
+   -0.855,
+   -1.264,
+   -1.673,
+   -1.889,
+   -2.044,
+   -1.791,
+   -1.239,
+   -0.775,
+   -0.225,
+   -0.042,
+   0.042,
+   0.345,
+   0.431,
+   0.532,
+   0.446,
+   0.045,
+   -0.203,
+   -0.625,
+   -0.648,
+   -0.448,
+   -0.289,
+   0.038,
+   -0.004,
+   -0.146,
+   -0.086,
+   -0.209,
+   -0.231,
+   -0.497,
+   -0.68,
+   -0.741,
+   -0.876,
+   -0.537,
+   -0.131,
+   0.344,
+   1.005,
+   1.574,
+   2.197,
+   2.59,
+   2.647,
+   2.518,
+   2.179,
+   1.887,
+   1.483,
+   1.044,
+   0.653,
+   0.211,
+   -0.291,
+   -0.675,
+   -0.675,
+   -0.564,
+   -0.548,
+   -0.614,
+   -0.808,
+   -0.98,
+   -1.023,
+   -0.877,
+   -0.722,
+   -0.777,
+   -0.955,
+   -1.089
+  ],
+  "chapter_marks": [],
+  "method": "VADER word sentiment on each page's word counts (no text), 100 equal slices, smoothed, z-scored"
+ },
+ "cast": {
+  "nodes": [
+   {
+    "id": "Gradus",
+    "mentions": 117,
+    "first_chapter": 2,
+    "by_chapter": [
+     0,
+     8,
+     0,
+     4,
+     24,
+     20,
+     22,
+     14,
+     20,
+     5
+    ]
+   },
+   {
+    "id": "John",
+    "mentions": 81,
+    "first_chapter": 1,
+    "by_chapter": [
+     15,
+     1,
+     10,
+     2,
+     7,
+     15,
+     4,
+     7,
+     8,
+     12
+    ]
+   },
+   {
+    "id": "Zemblan",
+    "mentions": 77,
+    "first_chapter": 1,
+    "by_chapter": [
+     3,
+     4,
+     9,
+     8,
+     6,
+     1,
+     9,
+     10,
+     10,
+     17
+    ]
+   },
+   {
+    "id": "Zembla",
+    "mentions": 70,
+    "first_chapter": 1,
+    "by_chapter": [
+     1,
+     11,
+     1,
+     5,
+     3,
+     4,
+     7,
+     5,
+     11,
+     22
+    ]
+   },
+   {
+    "id": "Sybil",
+    "mentions": 52,
+    "first_chapter": 1,
+    "by_chapter": [
+     8,
+     1,
+     9,
+     2,
+     8,
+     11,
+     1,
+     2,
+     4,
+     6
+    ]
+   },
+   {
+    "id": "Odon",
+    "mentions": 35,
+    "first_chapter": 4,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     12,
+     11,
+     1,
+     5,
+     1,
+     0,
+     5
+    ]
+   },
+   {
+    "id": "Bretwit",
+    "mentions": 35,
+    "first_chapter": 6,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     28,
+     0,
+     0,
+     0,
+     7
+    ]
+   },
+   {
+    "id": "Disa",
+    "mentions": 34,
+    "first_chapter": 3,
+    "by_chapter": [
+     0,
+     0,
+     1,
+     2,
+     0,
+     2,
+     17,
+     3,
+     0,
+     9
+    ]
+   },
+   {
+    "id": "Wye",
+    "mentions": 31,
+    "first_chapter": 1,
+    "by_chapter": [
+     6,
+     5,
+     3,
+     2,
+     2,
+     2,
+     0,
+     3,
+     6,
+     2
+    ]
+   },
+   {
+    "id": "Charles",
+    "mentions": 30,
+    "first_chapter": 2,
+    "by_chapter": [
+     0,
+     2,
+     2,
+     4,
+     3,
+     2,
+     3,
+     3,
+     7,
+     4
+    ]
+   },
+   {
+    "id": "Hazel",
+    "mentions": 25,
+    "first_chapter": 4,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     1,
+     3,
+     15,
+     3,
+     0,
+     0,
+     3
+    ]
+   },
+   {
+    "id": "Paris",
+    "mentions": 17,
+    "first_chapter": 4,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     1,
+     3,
+     5,
+     2,
+     0,
+     2,
+     4
+    ]
+   }
+  ],
+  "edges": [
+   {
+    "a": "John",
+    "b": "Sybil",
+    "w": 21
+   },
+   {
+    "a": "Zembla",
+    "b": "Zemblan",
+    "w": 16
+   },
+   {
+    "a": "Gradus",
+    "b": "Zembla",
+    "w": 15
+   },
+   {
+    "a": "Wye",
+    "b": "Zemblan",
+    "w": 10
+   },
+   {
+    "a": "John",
+    "b": "Zemblan",
+    "w": 8
+   },
+   {
+    "a": "Gradus",
+    "b": "Zemblan",
+    "w": 8
+   },
+   {
+    "a": "Charles",
+    "b": "Zemblan",
+    "w": 8
+   },
+   {
+    "a": "Disa",
+    "b": "Zemblan",
+    "w": 8
+   },
+   {
+    "a": "Gradus",
+    "b": "John",
+    "w": 8
+   },
+   {
+    "a": "Bretwit",
+    "b": "Gradus",
+    "w": 8
+   },
+   {
+    "a": "Charles",
+    "b": "Zembla",
+    "w": 7
+   },
+   {
+    "a": "Sybil",
+    "b": "Zemblan",
+    "w": 7
+   },
+   {
+    "a": "Odon",
+    "b": "Zembla",
+    "w": 7
+   },
+   {
+    "a": "Paris",
+    "b": "Zembla",
+    "w": 7
+   },
+   {
+    "a": "Odon",
+    "b": "Zemblan",
+    "w": 7
+   },
+   {
+    "a": "Gradus",
+    "b": "Odon",
+    "w": 7
+   },
+   {
+    "a": "Hazel",
+    "b": "John",
+    "w": 7
+   },
+   {
+    "a": "Bretwit",
+    "b": "Zembla",
+    "w": 7
+   },
+   {
+    "a": "Disa",
+    "b": "Zembla",
+    "w": 7
+   },
+   {
+    "a": "Disa",
+    "b": "Gradus",
+    "w": 6
+   },
+   {
+    "a": "Gradus",
+    "b": "Paris",
+    "w": 6
+   },
+   {
+    "a": "Paris",
+    "b": "Zemblan",
+    "w": 6
+   },
+   {
+    "a": "Bretwit",
+    "b": "Paris",
+    "w": 6
+   },
+   {
+    "a": "Charles",
+    "b": "Gradus",
+    "w": 5
+   },
+   {
+    "a": "John",
+    "b": "Zembla",
+    "w": 5
+   },
+   {
+    "a": "Odon",
+    "b": "Paris",
+    "w": 5
+   },
+   {
+    "a": "Charles",
+    "b": "John",
+    "w": 5
+   },
+   {
+    "a": "Hazel",
+    "b": "Sybil",
+    "w": 5
+   },
+   {
+    "a": "Gradus",
+    "b": "Wye",
+    "w": 5
+   },
+   {
+    "a": "John",
+    "b": "Wye",
+    "w": 4
+   },
+   {
+    "a": "Disa",
+    "b": "John",
+    "w": 4
+   },
+   {
+    "a": "Charles",
+    "b": "Disa",
+    "w": 4
+   },
+   {
+    "a": "Sybil",
+    "b": "Zembla",
+    "w": 4
+   },
+   {
+    "a": "Bretwit",
+    "b": "Zemblan",
+    "w": 4
+   },
+   {
+    "a": "Wye",
+    "b": "Zembla",
+    "w": 3
+   },
+   {
+    "a": "Charles",
+    "b": "Sybil",
+    "w": 3
+   }
+  ],
+  "slices": 10,
+  "method": "The most-named proper nouns in HathiTrust's per-page word counts (can include places). Two are linked when named on the same page 3+ times. Columns are tenths of the book."
+ }
+}

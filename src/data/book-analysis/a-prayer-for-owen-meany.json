@@ -1,0 +1,881 @@
+{
+ "slug": "a-prayer-for-owen-meany",
+ "source": {
+  "name": "HathiTrust",
+  "id": "mdp.39015020746155",
+  "title": "A prayer for Owen Meany : a novel /",
+  "url": "https://babel.hathitrust.org/cgi/pt?id=mdp.39015020746155",
+  "edition": "1989"
+ },
+ "method": "word-counts",
+ "auto": true,
+ "role": "page",
+ "label": null,
+ "words": 243577,
+ "sentences": 13975,
+ "pages": 540,
+ "hours_silent": 16.2,
+ "hours_aloud": 27.1,
+ "difficulty": {
+  "fk_grade": 7.6,
+  "words_per_sentence": 17.4,
+  "median_sentence": null,
+  "long_sentence_share": null,
+  "syllables_per_word": 1.39
+ },
+ "dialogue_share": null,
+ "generated": "2026-12-10",
+ "vocabulary": {
+  "unique_words": 14247,
+  "ttr_1000": 0.398,
+  "rare_share": 0.0345,
+  "distinctive": [
+   {
+    "w": "turtledoves",
+    "n": 20
+   },
+   {
+    "w": "mortician",
+    "n": 23
+   },
+   {
+    "w": "armadillo",
+    "n": 67
+   },
+   {
+    "w": "quarrymen",
+    "n": 9
+   },
+   {
+    "w": "doink",
+    "n": 10
+   },
+   {
+    "w": "headmaster",
+    "n": 166
+   },
+   {
+    "w": "swaddling",
+    "n": 14
+   },
+   {
+    "w": "nondenominational",
+    "n": 8
+   },
+   {
+    "w": "armless",
+    "n": 12
+   },
+   {
+    "w": "dressmaker",
+    "n": 21
+   },
+   {
+    "w": "vestry",
+    "n": 38
+   },
+   {
+    "w": "gravestone",
+    "n": 28
+   },
+   {
+    "w": "hailstones",
+    "n": 8
+   },
+   {
+    "w": "stiffly",
+    "n": 9
+   },
+   {
+    "w": "hymnal",
+    "n": 9
+   },
+   {
+    "w": "grandmother",
+    "n": 580
+   },
+   {
+    "w": "deferment",
+    "n": 9
+   },
+   {
+    "w": "rector",
+    "n": 84
+   },
+   {
+    "w": "contras",
+    "n": 9
+   },
+   {
+    "w": "passageway",
+    "n": 27
+   },
+   {
+    "w": "dandelions",
+    "n": 10
+   },
+   {
+    "w": "gravestones",
+    "n": 10
+   },
+   {
+    "w": "manger",
+    "n": 32
+   },
+   {
+    "w": "breakwater",
+    "n": 14
+   }
+  ],
+  "words_to_know": [
+   {
+    "w": "headmaster",
+    "n": 166
+   },
+   {
+    "w": "armadillo",
+    "n": 67
+   },
+   {
+    "w": "vestry",
+    "n": 38
+   },
+   {
+    "w": "manger",
+    "n": 32
+   },
+   {
+    "w": "shepherds",
+    "n": 31
+   },
+   {
+    "w": "gravestone",
+    "n": 28
+   },
+   {
+    "w": "passageway",
+    "n": 27
+   },
+   {
+    "w": "janitor",
+    "n": 26
+   },
+   {
+    "w": "shivers",
+    "n": 25
+   },
+   {
+    "w": "mortician",
+    "n": 23
+   },
+   {
+    "w": "quarries",
+    "n": 22
+   },
+   {
+    "w": "mailman",
+    "n": 21
+   },
+   {
+    "w": "dressmaker",
+    "n": 21
+   },
+   {
+    "w": "donkeys",
+    "n": 19
+   },
+   {
+    "w": "dormitory",
+    "n": 17
+   },
+   {
+    "w": "casket",
+    "n": 16
+   },
+   {
+    "w": "stutter",
+    "n": 15
+   },
+   {
+    "w": "bosom",
+    "n": 15
+   },
+   {
+    "w": "swaddling",
+    "n": 14
+   },
+   {
+    "w": "shone",
+    "n": 14
+   },
+   {
+    "w": "breakwater",
+    "n": 14
+   },
+   {
+    "w": "boarders",
+    "n": 14
+   },
+   {
+    "w": "trifle",
+    "n": 13
+   },
+   {
+    "w": "townspeople",
+    "n": 13
+   },
+   {
+    "w": "slabs",
+    "n": 12
+   },
+   {
+    "w": "sawdust",
+    "n": 12
+   },
+   {
+    "w": "flatbed",
+    "n": 12
+   },
+   {
+    "w": "boathouse",
+    "n": 12
+   },
+   {
+    "w": "bleacher",
+    "n": 12
+   },
+   {
+    "w": "armless",
+    "n": 12
+   }
+  ]
+ },
+ "arc": {
+  "points": [
+   0.039,
+   0.228,
+   0.444,
+   0.666,
+   0.88,
+   1.235,
+   1.736,
+   2.027,
+   2.124,
+   2.171,
+   2.197,
+   2.184,
+   2.105,
+   1.883,
+   1.596,
+   1.145,
+   0.788,
+   0.504,
+   0.229,
+   -0.016,
+   -0.304,
+   -0.67,
+   -0.863,
+   -1.011,
+   -1.111,
+   -1.158,
+   -1.078,
+   -1.061,
+   -1.109,
+   -1.166,
+   -1.047,
+   -0.973,
+   -0.913,
+   -0.866,
+   -0.84,
+   -0.92,
+   -0.9,
+   -0.779,
+   -0.624,
+   -0.656,
+   -0.75,
+   -0.715,
+   -0.642,
+   -0.646,
+   -0.635,
+   -0.59,
+   -0.624,
+   -0.75,
+   -0.709,
+   -0.503,
+   -0.406,
+   -0.311,
+   -0.155,
+   -0.048,
+   0.056,
+   0.122,
+   0.301,
+   0.442,
+   0.422,
+   0.443,
+   0.472,
+   0.55,
+   0.668,
+   0.598,
+   0.617,
+   0.641,
+   0.598,
+   0.493,
+   0.371,
+   0.22,
+   0.037,
+   -0.113,
+   -0.117,
+   -0.056,
+   -0.072,
+   0.025,
+   0.25,
+   0.436,
+   0.587,
+   0.646,
+   0.685,
+   0.714,
+   0.595,
+   0.639,
+   0.571,
+   0.479,
+   0.441,
+   0.47,
+   0.482,
+   0.44,
+   0.294,
+   0.148,
+   -0.208,
+   -0.574,
+   -1.03,
+   -1.627,
+   -1.956,
+   -2.273,
+   -2.62,
+   -2.941
+  ],
+  "chapter_marks": [],
+  "method": "VADER word sentiment on each page's word counts (no text), 100 equal slices, smoothed, z-scored"
+ },
+ "cast": {
+  "nodes": [
+   {
+    "id": "Owen",
+    "mentions": 2962,
+    "first_chapter": 1,
+    "by_chapter": [
+     219,
+     323,
+     308,
+     348,
+     324,
+     305,
+     313,
+     310,
+     210,
+     302
+    ]
+   },
+   {
+    "id": "Meany",
+    "mentions": 909,
+    "first_chapter": 1,
+    "by_chapter": [
+     88,
+     70,
+     50,
+     85,
+     59,
+     69,
+     108,
+     117,
+     137,
+     126
+    ]
+   },
+   {
+    "id": "Dan",
+    "mentions": 679,
+    "first_chapter": 1,
+    "by_chapter": [
+     25,
+     106,
+     76,
+     131,
+     81,
+     37,
+     110,
+     12,
+     81,
+     20
+    ]
+   },
+   {
+    "id": "Hester",
+    "mentions": 577,
+    "first_chapter": 1,
+    "by_chapter": [
+     38,
+     105,
+     45,
+     4,
+     69,
+     29,
+     32,
+     142,
+     95,
+     18
+    ]
+   },
+   {
+    "id": "Gravesend",
+    "mentions": 338,
+    "first_chapter": 1,
+    "by_chapter": [
+     58,
+     34,
+     38,
+     24,
+     61,
+     40,
+     26,
+     28,
+     16,
+     13
+    ]
+   },
+   {
+    "id": "Merrill",
+    "mentions": 316,
+    "first_chapter": 1,
+    "by_chapter": [
+     9,
+     30,
+     22,
+     28,
+     18,
+     21,
+     69,
+     9,
+     74,
+     36
+    ]
+   },
+   {
+    "id": "Wiggin",
+    "mentions": 196,
+    "first_chapter": 1,
+    "by_chapter": [
+     1,
+     28,
+     82,
+     69,
+     6,
+     1,
+     0,
+     1,
+     4,
+     4
+    ]
+   },
+   {
+    "id": "Simon",
+    "mentions": 178,
+    "first_chapter": 1,
+    "by_chapter": [
+     25,
+     57,
+     13,
+     2,
+     34,
+     0,
+     25,
+     14,
+     2,
+     6
+    ]
+   },
+   {
+    "id": "Needham",
+    "mentions": 175,
+    "first_chapter": 1,
+    "by_chapter": [
+     23,
+     35,
+     12,
+     20,
+     24,
+     7,
+     29,
+     6,
+     14,
+     5
+    ]
+   },
+   {
+    "id": "Noah",
+    "mentions": 162,
+    "first_chapter": 1,
+    "by_chapter": [
+     24,
+     53,
+     14,
+     2,
+     34,
+     0,
+     25,
+     6,
+     1,
+     3
+    ]
+   },
+   {
+    "id": "Lydia",
+    "mentions": 148,
+    "first_chapter": 1,
+    "by_chapter": [
+     39,
+     8,
+     7,
+     47,
+     45,
+     0,
+     0,
+     0,
+     2,
+     0
+    ]
+   },
+   {
+    "id": "Mary",
+    "mentions": 147,
+    "first_chapter": 3,
+    "by_chapter": [
+     0,
+     0,
+     53,
+     25,
+     16,
+     2,
+     22,
+     12,
+     8,
+     9
+    ]
+   }
+  ],
+  "edges": [
+   {
+    "a": "Meany",
+    "b": "Owen",
+    "w": 370
+   },
+   {
+    "a": "Gravesend",
+    "b": "Owen",
+    "w": 164
+   },
+   {
+    "a": "Dan",
+    "b": "Owen",
+    "w": 158
+   },
+   {
+    "a": "Hester",
+    "b": "Owen",
+    "w": 128
+   },
+   {
+    "a": "Dan",
+    "b": "Meany",
+    "w": 126
+   },
+   {
+    "a": "Gravesend",
+    "b": "Meany",
+    "w": 125
+   },
+   {
+    "a": "Dan",
+    "b": "Needham",
+    "w": 114
+   },
+   {
+    "a": "Hester",
+    "b": "Meany",
+    "w": 106
+   },
+   {
+    "a": "Needham",
+    "b": "Owen",
+    "w": 93
+   },
+   {
+    "a": "Dan",
+    "b": "Gravesend",
+    "w": 92
+   },
+   {
+    "a": "Meany",
+    "b": "Needham",
+    "w": 76
+   },
+   {
+    "a": "Merrill",
+    "b": "Owen",
+    "w": 70
+   },
+   {
+    "a": "Meany",
+    "b": "Merrill",
+    "w": 60
+   },
+   {
+    "a": "Gravesend",
+    "b": "Needham",
+    "w": 57
+   },
+   {
+    "a": "Mary",
+    "b": "Owen",
+    "w": 57
+   },
+   {
+    "a": "Owen",
+    "b": "Wiggin",
+    "w": 52
+   },
+   {
+    "a": "Hester",
+    "b": "Simon",
+    "w": 51
+   },
+   {
+    "a": "Hester",
+    "b": "Noah",
+    "w": 51
+   },
+   {
+    "a": "Noah",
+    "b": "Simon",
+    "w": 51
+   },
+   {
+    "a": "Gravesend",
+    "b": "Hester",
+    "w": 50
+   },
+   {
+    "a": "Owen",
+    "b": "Simon",
+    "w": 49
+   },
+   {
+    "a": "Noah",
+    "b": "Owen",
+    "w": 45
+   },
+   {
+    "a": "Dan",
+    "b": "Hester",
+    "w": 42
+   },
+   {
+    "a": "Mary",
+    "b": "Meany",
+    "w": 40
+   },
+   {
+    "a": "Meany",
+    "b": "Simon",
+    "w": 36
+   },
+   {
+    "a": "Meany",
+    "b": "Wiggin",
+    "w": 35
+   },
+   {
+    "a": "Dan",
+    "b": "Merrill",
+    "w": 33
+   },
+   {
+    "a": "Meany",
+    "b": "Noah",
+    "w": 32
+   },
+   {
+    "a": "Gravesend",
+    "b": "Merrill",
+    "w": 29
+   },
+   {
+    "a": "Lydia",
+    "b": "Owen",
+    "w": 28
+   },
+   {
+    "a": "Dan",
+    "b": "Lydia",
+    "w": 24
+   },
+   {
+    "a": "Mary",
+    "b": "Wiggin",
+    "w": 23
+   },
+   {
+    "a": "Lydia",
+    "b": "Meany",
+    "w": 22
+   },
+   {
+    "a": "Gravesend",
+    "b": "Simon",
+    "w": 21
+   },
+   {
+    "a": "Gravesend",
+    "b": "Lydia",
+    "w": 20
+   },
+   {
+    "a": "Merrill",
+    "b": "Wiggin",
+    "w": 20
+   },
+   {
+    "a": "Gravesend",
+    "b": "Noah",
+    "w": 20
+   },
+   {
+    "a": "Dan",
+    "b": "Wiggin",
+    "w": 20
+   },
+   {
+    "a": "Dan",
+    "b": "Noah",
+    "w": 19
+   },
+   {
+    "a": "Merrill",
+    "b": "Needham",
+    "w": 18
+   },
+   {
+    "a": "Dan",
+    "b": "Simon",
+    "w": 17
+   },
+   {
+    "a": "Hester",
+    "b": "Needham",
+    "w": 17
+   },
+   {
+    "a": "Dan",
+    "b": "Mary",
+    "w": 17
+   },
+   {
+    "a": "Gravesend",
+    "b": "Wiggin",
+    "w": 16
+   },
+   {
+    "a": "Lydia",
+    "b": "Needham",
+    "w": 15
+   },
+   {
+    "a": "Gravesend",
+    "b": "Mary",
+    "w": 14
+   },
+   {
+    "a": "Hester",
+    "b": "Merrill",
+    "w": 13
+   },
+   {
+    "a": "Hester",
+    "b": "Mary",
+    "w": 11
+   },
+   {
+    "a": "Mary",
+    "b": "Needham",
+    "w": 11
+   },
+   {
+    "a": "Mary",
+    "b": "Merrill",
+    "w": 11
+   },
+   {
+    "a": "Needham",
+    "b": "Noah",
+    "w": 10
+   },
+   {
+    "a": "Needham",
+    "b": "Simon",
+    "w": 8
+   },
+   {
+    "a": "Needham",
+    "b": "Wiggin",
+    "w": 8
+   },
+   {
+    "a": "Lydia",
+    "b": "Simon",
+    "w": 6
+   },
+   {
+    "a": "Hester",
+    "b": "Wiggin",
+    "w": 6
+   },
+   {
+    "a": "Hester",
+    "b": "Lydia",
+    "w": 5
+   },
+   {
+    "a": "Lydia",
+    "b": "Noah",
+    "w": 5
+   },
+   {
+    "a": "Merrill",
+    "b": "Simon",
+    "w": 5
+   },
+   {
+    "a": "Lydia",
+    "b": "Merrill",
+    "w": 5
+   },
+   {
+    "a": "Simon",
+    "b": "Wiggin",
+    "w": 3
+   },
+   {
+    "a": "Lydia",
+    "b": "Wiggin",
+    "w": 3
+   },
+   {
+    "a": "Merrill",
+    "b": "Noah",
+    "w": 3
+   }
+  ],
+  "slices": 10,
+  "method": "The most-named proper nouns in HathiTrust's per-page word counts (can include places). Two are linked when named on the same page 3+ times. Columns are tenths of the book."
+ }
+}

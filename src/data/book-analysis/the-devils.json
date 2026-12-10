@@ -1,0 +1,891 @@
+{
+ "slug": "the-devils",
+ "source": {
+  "name": "HathiTrust",
+  "id": "uva.x000533216",
+  "title": "The devils",
+  "url": "https://babel.hathitrust.org/cgi/pt?id=uva.x000533216",
+  "edition": "1953"
+ },
+ "method": "word-counts",
+ "auto": true,
+ "role": "page",
+ "label": null,
+ "words": 275182,
+ "sentences": 18178,
+ "pages": 668,
+ "hours_silent": 18.3,
+ "hours_aloud": 30.6,
+ "difficulty": {
+  "fk_grade": 6.7,
+  "words_per_sentence": 15.1,
+  "median_sentence": null,
+  "long_sentence_share": null,
+  "syllables_per_word": 1.38
+ },
+ "dialogue_share": null,
+ "generated": "2026-12-10",
+ "vocabulary": {
+  "unique_words": 11775,
+  "ttr_1000": 0.4,
+  "rare_share": 0.033,
+  "distinctive": [
+   {
+    "w": "copecks",
+    "n": 17
+   },
+   {
+    "w": "flunkey",
+    "n": 12
+   },
+   {
+    "w": "agitatedly",
+    "n": 8
+   },
+   {
+    "w": "savez",
+    "n": 9
+   },
+   {
+    "w": "enfin",
+    "n": 16
+   },
+   {
+    "w": "samovar",
+    "n": 23
+   },
+   {
+    "w": "blackguards",
+    "n": 12
+   },
+   {
+    "w": "irritably",
+    "n": 17
+   },
+   {
+    "w": "connexions",
+    "n": 18
+   },
+   {
+    "w": "roubles",
+    "n": 87
+   },
+   {
+    "w": "quelque",
+    "n": 9
+   },
+   {
+    "w": "gloomily",
+    "n": 11
+   },
+   {
+    "w": "pauvre",
+    "n": 9
+   },
+   {
+    "w": "puis",
+    "n": 8
+   },
+   {
+    "w": "spitefully",
+    "n": 9
+   },
+   {
+    "w": "murmured",
+    "n": 47
+   },
+   {
+    "w": "rapturously",
+    "n": 8
+   },
+   {
+    "w": "blackguard",
+    "n": 14
+   },
+   {
+    "w": "gaily",
+    "n": 19
+   },
+   {
+    "w": "quadrille",
+    "n": 13
+   },
+   {
+    "w": "daresay",
+    "n": 34
+   },
+   {
+    "w": "governesses",
+    "n": 12
+   },
+   {
+    "w": "rouble",
+    "n": 14
+   },
+   {
+    "w": "supercilious",
+    "n": 8
+   }
+  ],
+  "words_to_know": [
+   {
+    "w": "roubles",
+    "n": 87
+   },
+   {
+    "w": "muttered",
+    "n": 61
+   },
+   {
+    "w": "murmured",
+    "n": 47
+   },
+   {
+    "w": "uttered",
+    "n": 41
+   },
+   {
+    "w": "scoundrel",
+    "n": 34
+   },
+   {
+    "w": "daresay",
+    "n": 34
+   },
+   {
+    "w": "trembling",
+    "n": 31
+   },
+   {
+    "w": "furiously",
+    "n": 29
+   },
+   {
+    "w": "indignation",
+    "n": 28
+   },
+   {
+    "w": "hurriedly",
+    "n": 27
+   },
+   {
+    "w": "glanced",
+    "n": 24
+   },
+   {
+    "w": "uttering",
+    "n": 23
+   },
+   {
+    "w": "impatiently",
+    "n": 23
+   },
+   {
+    "w": "impatience",
+    "n": 23
+   },
+   {
+    "w": "roared",
+    "n": 21
+   },
+   {
+    "w": "gazing",
+    "n": 21
+   },
+   {
+    "w": "sternly",
+    "n": 20
+   },
+   {
+    "w": "schoolboy",
+    "n": 20
+   },
+   {
+    "w": "paces",
+    "n": 19
+   },
+   {
+    "w": "hurried",
+    "n": 19
+   },
+   {
+    "w": "gaily",
+    "n": 19
+   },
+   {
+    "w": "timidly",
+    "n": 18
+   },
+   {
+    "w": "exclaimed",
+    "n": 18
+   },
+   {
+    "w": "madman",
+    "n": 17
+   },
+   {
+    "w": "landowner",
+    "n": 17
+   },
+   {
+    "w": "intently",
+    "n": 17
+   },
+   {
+    "w": "gazed",
+    "n": 17
+   },
+   {
+    "w": "frowning",
+    "n": 17
+   },
+   {
+    "w": "flushed",
+    "n": 17
+   },
+   {
+    "w": "blushed",
+    "n": 17
+   }
+  ]
+ },
+ "arc": {
+  "points": [
+   0.973,
+   1.019,
+   1.07,
+   1.11,
+   1.119,
+   1.134,
+   1.149,
+   1.089,
+   1.048,
+   0.987,
+   0.89,
+   0.791,
+   0.672,
+   0.583,
+   0.52,
+   0.52,
+   0.532,
+   0.502,
+   0.509,
+   0.548,
+   0.569,
+   0.638,
+   0.669,
+   0.682,
+   0.621,
+   0.603,
+   0.646,
+   0.695,
+   0.706,
+   0.707,
+   0.664,
+   0.669,
+   0.669,
+   0.68,
+   0.615,
+   0.483,
+   0.357,
+   0.248,
+   0.185,
+   0.154,
+   0.108,
+   0.116,
+   0.148,
+   0.281,
+   0.487,
+   0.672,
+   0.871,
+   0.996,
+   1.099,
+   1.215,
+   1.273,
+   1.307,
+   1.261,
+   1.155,
+   1.028,
+   0.845,
+   0.691,
+   0.516,
+   0.315,
+   0.136,
+   -0.021,
+   -0.122,
+   -0.163,
+   -0.198,
+   -0.195,
+   -0.2,
+   -0.164,
+   -0.176,
+   -0.241,
+   -0.325,
+   -0.471,
+   -0.691,
+   -0.912,
+   -1.142,
+   -1.333,
+   -1.566,
+   -1.717,
+   -1.797,
+   -1.903,
+   -1.934,
+   -1.942,
+   -1.957,
+   -1.937,
+   -1.948,
+   -1.934,
+   -1.926,
+   -1.859,
+   -1.704,
+   -1.64,
+   -1.531,
+   -1.404,
+   -1.273,
+   -1.119,
+   -0.917,
+   -0.753,
+   -0.743,
+   -0.748,
+   -0.687,
+   -0.654,
+   -0.599
+  ],
+  "chapter_marks": [],
+  "method": "VADER word sentiment on each page's word counts (no text), 100 equal slices, smoothed, z-scored"
+ },
+ "cast": {
+  "nodes": [
+   {
+    "id": "Stavrogin",
+    "mentions": 984,
+    "first_chapter": 1,
+    "by_chapter": [
+     122,
+     77,
+     192,
+     187,
+     114,
+     62,
+     86,
+     48,
+     29,
+     67
+    ]
+   },
+   {
+    "id": "Verkhovensky",
+    "mentions": 751,
+    "first_chapter": 1,
+    "by_chapter": [
+     117,
+     120,
+     61,
+     51,
+     51,
+     55,
+     119,
+     37,
+     30,
+     110
+    ]
+   },
+   {
+    "id": "Peter",
+    "mentions": 501,
+    "first_chapter": 1,
+    "by_chapter": [
+     8,
+     17,
+     32,
+     49,
+     31,
+     99,
+     23,
+     45,
+     115,
+     82
+    ]
+   },
+   {
+    "id": "Shatov",
+    "mentions": 480,
+    "first_chapter": 1,
+    "by_chapter": [
+     24,
+     42,
+     78,
+     74,
+     5,
+     34,
+     11,
+     8,
+     173,
+     31
+    ]
+   },
+   {
+    "id": "Lembke",
+    "mentions": 395,
+    "first_chapter": 1,
+    "by_chapter": [
+     10,
+     1,
+     8,
+     15,
+     72,
+     92,
+     107,
+     79,
+     7,
+     4
+    ]
+   },
+   {
+    "id": "Kirilov",
+    "mentions": 293,
+    "first_chapter": 1,
+    "by_chapter": [
+     2,
+     38,
+     19,
+     36,
+     27,
+     20,
+     9,
+     2,
+     67,
+     73
+    ]
+   },
+   {
+    "id": "Lisa",
+    "mentions": 245,
+    "first_chapter": 1,
+    "by_chapter": [
+     7,
+     59,
+     64,
+     15,
+     13,
+     7,
+     12,
+     61,
+     4,
+     3
+    ]
+   },
+   {
+    "id": "Liputin",
+    "mentions": 243,
+    "first_chapter": 1,
+    "by_chapter": [
+     28,
+     68,
+     5,
+     14,
+     4,
+     8,
+     15,
+     16,
+     77,
+     8
+    ]
+   },
+   {
+    "id": "Lebyatkin",
+    "mentions": 177,
+    "first_chapter": 1,
+    "by_chapter": [
+     4,
+     33,
+     87,
+     18,
+     10,
+     1,
+     8,
+     7,
+     8,
+     1
+    ]
+   },
+   {
+    "id": "Drozdov",
+    "mentions": 173,
+    "first_chapter": 1,
+    "by_chapter": [
+     10,
+     27,
+     53,
+     5,
+     27,
+     12,
+     3,
+     34,
+     0,
+     2
+    ]
+   },
+   {
+    "id": "Virginsky",
+    "mentions": 166,
+    "first_chapter": 1,
+    "by_chapter": [
+     11,
+     1,
+     2,
+     1,
+     1,
+     60,
+     4,
+     3,
+     73,
+     10
+    ]
+   },
+   {
+    "id": "Petersburg",
+    "mentions": 157,
+    "first_chapter": 1,
+    "by_chapter": [
+     36,
+     16,
+     8,
+     18,
+     14,
+     18,
+     12,
+     10,
+     5,
+     20
+    ]
+   }
+  ],
+  "edges": [
+   {
+    "a": "Stavrogin",
+    "b": "Verkhovensky",
+    "w": 182
+   },
+   {
+    "a": "Peter",
+    "b": "Verkhovensky",
+    "w": 129
+   },
+   {
+    "a": "Peter",
+    "b": "Stavrogin",
+    "w": 105
+   },
+   {
+    "a": "Shatov",
+    "b": "Stavrogin",
+    "w": 80
+   },
+   {
+    "a": "Lembke",
+    "b": "Verkhovensky",
+    "w": 80
+   },
+   {
+    "a": "Shatov",
+    "b": "Verkhovensky",
+    "w": 76
+   },
+   {
+    "a": "Lisa",
+    "b": "Stavrogin",
+    "w": 72
+   },
+   {
+    "a": "Liputin",
+    "b": "Verkhovensky",
+    "w": 67
+   },
+   {
+    "a": "Petersburg",
+    "b": "Stavrogin",
+    "w": 66
+   },
+   {
+    "a": "Petersburg",
+    "b": "Verkhovensky",
+    "w": 65
+   },
+   {
+    "a": "Lisa",
+    "b": "Verkhovensky",
+    "w": 64
+   },
+   {
+    "a": "Peter",
+    "b": "Shatov",
+    "w": 63
+   },
+   {
+    "a": "Lebyatkin",
+    "b": "Stavrogin",
+    "w": 61
+   },
+   {
+    "a": "Lembke",
+    "b": "Peter",
+    "w": 61
+   },
+   {
+    "a": "Drozdov",
+    "b": "Stavrogin",
+    "w": 59
+   },
+   {
+    "a": "Drozdov",
+    "b": "Lisa",
+    "w": 55
+   },
+   {
+    "a": "Kirilov",
+    "b": "Stavrogin",
+    "w": 52
+   },
+   {
+    "a": "Kirilov",
+    "b": "Peter",
+    "w": 50
+   },
+   {
+    "a": "Kirilov",
+    "b": "Shatov",
+    "w": 50
+   },
+   {
+    "a": "Liputin",
+    "b": "Stavrogin",
+    "w": 49
+   },
+   {
+    "a": "Lembke",
+    "b": "Stavrogin",
+    "w": 48
+   },
+   {
+    "a": "Liputin",
+    "b": "Peter",
+    "w": 47
+   },
+   {
+    "a": "Lebyatkin",
+    "b": "Verkhovensky",
+    "w": 45
+   },
+   {
+    "a": "Drozdov",
+    "b": "Verkhovensky",
+    "w": 44
+   },
+   {
+    "a": "Kirilov",
+    "b": "Verkhovensky",
+    "w": 39
+   },
+   {
+    "a": "Verkhovensky",
+    "b": "Virginsky",
+    "w": 37
+   },
+   {
+    "a": "Peter",
+    "b": "Petersburg",
+    "w": 37
+   },
+   {
+    "a": "Liputin",
+    "b": "Shatov",
+    "w": 37
+   },
+   {
+    "a": "Lisa",
+    "b": "Peter",
+    "w": 35
+   },
+   {
+    "a": "Lisa",
+    "b": "Shatov",
+    "w": 34
+   },
+   {
+    "a": "Kirilov",
+    "b": "Liputin",
+    "w": 33
+   },
+   {
+    "a": "Lebyatkin",
+    "b": "Shatov",
+    "w": 31
+   },
+   {
+    "a": "Shatov",
+    "b": "Virginsky",
+    "w": 30
+   },
+   {
+    "a": "Lebyatkin",
+    "b": "Liputin",
+    "w": 29
+   },
+   {
+    "a": "Lembke",
+    "b": "Petersburg",
+    "w": 29
+   },
+   {
+    "a": "Liputin",
+    "b": "Virginsky",
+    "w": 26
+   },
+   {
+    "a": "Liputin",
+    "b": "Petersburg",
+    "w": 25
+   },
+   {
+    "a": "Lebyatkin",
+    "b": "Lisa",
+    "w": 25
+   },
+   {
+    "a": "Drozdov",
+    "b": "Peter",
+    "w": 24
+   },
+   {
+    "a": "Peter",
+    "b": "Virginsky",
+    "w": 23
+   },
+   {
+    "a": "Stavrogin",
+    "b": "Virginsky",
+    "w": 23
+   },
+   {
+    "a": "Drozdov",
+    "b": "Shatov",
+    "w": 22
+   },
+   {
+    "a": "Lebyatkin",
+    "b": "Peter",
+    "w": 19
+   },
+   {
+    "a": "Kirilov",
+    "b": "Lebyatkin",
+    "w": 18
+   },
+   {
+    "a": "Lembke",
+    "b": "Lisa",
+    "w": 17
+   },
+   {
+    "a": "Drozdov",
+    "b": "Lebyatkin",
+    "w": 17
+   },
+   {
+    "a": "Kirilov",
+    "b": "Petersburg",
+    "w": 16
+   },
+   {
+    "a": "Kirilov",
+    "b": "Virginsky",
+    "w": 16
+   },
+   {
+    "a": "Petersburg",
+    "b": "Shatov",
+    "w": 14
+   },
+   {
+    "a": "Lebyatkin",
+    "b": "Petersburg",
+    "w": 14
+   },
+   {
+    "a": "Lembke",
+    "b": "Liputin",
+    "w": 14
+   },
+   {
+    "a": "Lisa",
+    "b": "Petersburg",
+    "w": 13
+   },
+   {
+    "a": "Drozdov",
+    "b": "Petersburg",
+    "w": 11
+   },
+   {
+    "a": "Liputin",
+    "b": "Lisa",
+    "w": 11
+   },
+   {
+    "a": "Petersburg",
+    "b": "Virginsky",
+    "w": 9
+   },
+   {
+    "a": "Drozdov",
+    "b": "Kirilov",
+    "w": 9
+   },
+   {
+    "a": "Lembke",
+    "b": "Shatov",
+    "w": 9
+   },
+   {
+    "a": "Drozdov",
+    "b": "Lembke",
+    "w": 8
+   },
+   {
+    "a": "Lebyatkin",
+    "b": "Lembke",
+    "w": 8
+   },
+   {
+    "a": "Kirilov",
+    "b": "Lisa",
+    "w": 6
+   },
+   {
+    "a": "Lembke",
+    "b": "Virginsky",
+    "w": 6
+   },
+   {
+    "a": "Kirilov",
+    "b": "Lembke",
+    "w": 5
+   },
+   {
+    "a": "Lebyatkin",
+    "b": "Virginsky",
+    "w": 4
+   },
+   {
+    "a": "Lisa",
+    "b": "Virginsky",
+    "w": 3
+   }
+  ],
+  "slices": 10,
+  "method": "The most-named proper nouns in HathiTrust's per-page word counts (can include places). Two are linked when named on the same page 3+ times. Columns are tenths of the book."
+ }
+}

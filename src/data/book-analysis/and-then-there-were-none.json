@@ -1,0 +1,901 @@
+{
+ "slug": "and-then-there-were-none",
+ "source": {
+  "name": "HathiTrust",
+  "id": "mdp.49015002952951",
+  "title": "And then there were none /",
+  "url": "https://babel.hathitrust.org/cgi/pt?id=mdp.49015002952951",
+  "edition": "1983"
+ },
+ "method": "word-counts",
+ "auto": true,
+ "role": "page",
+ "label": null,
+ "words": 53660,
+ "sentences": 5761,
+ "pages": 199,
+ "hours_silent": 3.6,
+ "hours_aloud": 6.0,
+ "difficulty": {
+  "fk_grade": 3.9,
+  "words_per_sentence": 9.3,
+  "median_sentence": null,
+  "long_sentence_share": null,
+  "syllables_per_word": 1.35
+ },
+ "dialogue_share": null,
+ "generated": "2026-12-10",
+ "vocabulary": {
+  "unique_words": 5102,
+  "ttr_1000": 0.405,
+  "rare_share": 0.0309,
+  "distinctive": [
+   {
+    "w": "doubtfully",
+    "n": 10
+   },
+   {
+    "w": "murmured",
+    "n": 24
+   },
+   {
+    "w": "shivered",
+    "n": 9
+   },
+   {
+    "w": "motorboat",
+    "n": 9
+   },
+   {
+    "w": "revolver",
+    "n": 58
+   },
+   {
+    "w": "gramophone",
+    "n": 11
+   },
+   {
+    "w": "thoughtfully",
+    "n": 15
+   },
+   {
+    "w": "nodded",
+    "n": 31
+   },
+   {
+    "w": "stroked",
+    "n": 8
+   },
+   {
+    "w": "paused",
+    "n": 25
+   },
+   {
+    "w": "cyanide",
+    "n": 15
+   },
+   {
+    "w": "hesitated",
+    "n": 10
+   },
+   {
+    "w": "stared",
+    "n": 30
+   },
+   {
+    "w": "shrugged",
+    "n": 13
+   },
+   {
+    "w": "curiously",
+    "n": 9
+   },
+   {
+    "w": "frowned",
+    "n": 9
+   },
+   {
+    "w": "syringe",
+    "n": 9
+   },
+   {
+    "w": "seaweed",
+    "n": 8
+   },
+   {
+    "w": "sharply",
+    "n": 35
+   },
+   {
+    "w": "brandy",
+    "n": 14
+   },
+   {
+    "w": "angrily",
+    "n": 9
+   },
+   {
+    "w": "damned",
+    "n": 30
+   },
+   {
+    "w": "queer",
+    "n": 23
+   },
+   {
+    "w": "startled",
+    "n": 8
+   }
+  ],
+  "words_to_know": [
+   {
+    "w": "murmured",
+    "n": 24
+   },
+   {
+    "w": "thoughtfully",
+    "n": 15
+   },
+   {
+    "w": "cyanide",
+    "n": 15
+   },
+   {
+    "w": "gramophone",
+    "n": 11
+   },
+   {
+    "w": "hesitated",
+    "n": 10
+   },
+   {
+    "w": "syringe",
+    "n": 9
+   },
+   {
+    "w": "shivered",
+    "n": 9
+   },
+   {
+    "w": "motorboat",
+    "n": 9
+   },
+   {
+    "w": "frowned",
+    "n": 9
+   },
+   {
+    "w": "curiously",
+    "n": 9
+   },
+   {
+    "w": "stroked",
+    "n": 8
+   },
+   {
+    "w": "seaweed",
+    "n": 8
+   },
+   {
+    "w": "puzzled",
+    "n": 7
+   },
+   {
+    "w": "handkerchief",
+    "n": 7
+   },
+   {
+    "w": "gravely",
+    "n": 7
+   },
+   {
+    "w": "glanced",
+    "n": 7
+   },
+   {
+    "w": "dryly",
+    "n": 7
+   },
+   {
+    "w": "tinned",
+    "n": 6
+   },
+   {
+    "w": "summing",
+    "n": 6
+   },
+   {
+    "w": "pantry",
+    "n": 6
+   },
+   {
+    "w": "mantelpiece",
+    "n": 6
+   },
+   {
+    "w": "madman",
+    "n": 6
+   },
+   {
+    "w": "impatiently",
+    "n": 6
+   },
+   {
+    "w": "guineas",
+    "n": 6
+   },
+   {
+    "w": "grunted",
+    "n": 6
+   },
+   {
+    "w": "sighed",
+    "n": 5
+   },
+   {
+    "w": "sedative",
+    "n": 5
+   },
+   {
+    "w": "muttered",
+    "n": 5
+   },
+   {
+    "w": "inquest",
+    "n": 5
+   },
+   {
+    "w": "huddled",
+    "n": 5
+   }
+  ]
+ },
+ "arc": {
+  "points": [
+   2.061,
+   2.185,
+   2.273,
+   2.331,
+   2.354,
+   2.386,
+   2.417,
+   2.431,
+   2.334,
+   2.234,
+   2.052,
+   1.849,
+   1.62,
+   1.427,
+   1.269,
+   1.083,
+   0.879,
+   0.721,
+   0.599,
+   0.487,
+   0.32,
+   0.241,
+   0.126,
+   0.034,
+   -0.013,
+   -0.041,
+   0.005,
+   0.007,
+   -0.025,
+   0.045,
+   -0.011,
+   -0.064,
+   -0.171,
+   -0.277,
+   -0.344,
+   -0.476,
+   -0.574,
+   -0.663,
+   -0.766,
+   -0.781,
+   -0.744,
+   -0.649,
+   -0.563,
+   -0.538,
+   -0.517,
+   -0.515,
+   -0.452,
+   -0.408,
+   -0.367,
+   -0.378,
+   -0.427,
+   -0.469,
+   -0.428,
+   -0.345,
+   -0.247,
+   -0.198,
+   -0.132,
+   -0.119,
+   -0.091,
+   -0.032,
+   -0.003,
+   -0.048,
+   -0.137,
+   -0.215,
+   -0.278,
+   -0.38,
+   -0.412,
+   -0.437,
+   -0.537,
+   -0.606,
+   -0.691,
+   -0.736,
+   -0.801,
+   -0.854,
+   -0.847,
+   -0.867,
+   -0.87,
+   -0.801,
+   -0.717,
+   -0.581,
+   -0.445,
+   -0.303,
+   -0.174,
+   -0.087,
+   -0.002,
+   0.046,
+   0.054,
+   0.002,
+   -0.082,
+   -0.262,
+   -0.44,
+   -0.609,
+   -0.789,
+   -1.003,
+   -1.213,
+   -1.391,
+   -1.496,
+   -1.605,
+   -1.639,
+   -1.691
+  ],
+  "chapter_marks": [],
+  "method": "VADER word sentiment on each page's word counts (no text), 100 equal slices, smoothed, z-scored"
+ },
+ "cast": {
+  "nodes": [
+   {
+    "id": "Lombard",
+    "mentions": 310,
+    "first_chapter": 1,
+    "by_chapter": [
+     21,
+     22,
+     14,
+     39,
+     48,
+     43,
+     30,
+     32,
+     48,
+     13
+    ]
+   },
+   {
+    "id": "Blore",
+    "mentions": 285,
+    "first_chapter": 1,
+    "by_chapter": [
+     12,
+     8,
+     17,
+     22,
+     57,
+     34,
+     35,
+     52,
+     32,
+     16
+    ]
+   },
+   {
+    "id": "Vera",
+    "mentions": 271,
+    "first_chapter": 1,
+    "by_chapter": [
+     13,
+     32,
+     8,
+     27,
+     23,
+     28,
+     29,
+     37,
+     61,
+     13
+    ]
+   },
+   {
+    "id": "Armstrong",
+    "mentions": 249,
+    "first_chapter": 1,
+    "by_chapter": [
+     6,
+     19,
+     14,
+     45,
+     46,
+     25,
+     24,
+     30,
+     18,
+     22
+    ]
+   },
+   {
+    "id": "Rogers",
+    "mentions": 173,
+    "first_chapter": 1,
+    "by_chapter": [
+     1,
+     43,
+     10,
+     43,
+     20,
+     36,
+     7,
+     2,
+     4,
+     7
+    ]
+   },
+   {
+    "id": "Brent",
+    "mentions": 137,
+    "first_chapter": 1,
+    "by_chapter": [
+     12,
+     21,
+     11,
+     30,
+     8,
+     22,
+     25,
+     1,
+     2,
+     5
+    ]
+   },
+   {
+    "id": "Wargrave",
+    "mentions": 114,
+    "first_chapter": 1,
+    "by_chapter": [
+     11,
+     19,
+     12,
+     8,
+     10,
+     22,
+     20,
+     7,
+     2,
+     3
+    ]
+   },
+   {
+    "id": "Philip",
+    "mentions": 106,
+    "first_chapter": 1,
+    "by_chapter": [
+     4,
+     4,
+     1,
+     23,
+     7,
+     17,
+     16,
+     11,
+     20,
+     3
+    ]
+   },
+   {
+    "id": "Emily",
+    "mentions": 80,
+    "first_chapter": 1,
+    "by_chapter": [
+     6,
+     13,
+     6,
+     22,
+     4,
+     9,
+     17,
+     0,
+     0,
+     3
+    ]
+   },
+   {
+    "id": "Claythorne",
+    "mentions": 79,
+    "first_chapter": 1,
+    "by_chapter": [
+     5,
+     6,
+     4,
+     4,
+     3,
+     9,
+     15,
+     13,
+     6,
+     14
+    ]
+   },
+   {
+    "id": "Owen",
+    "mentions": 62,
+    "first_chapter": 1,
+    "by_chapter": [
+     6,
+     21,
+     7,
+     8,
+     9,
+     3,
+     1,
+     1,
+     4,
+     2
+    ]
+   },
+   {
+    "id": "Marston",
+    "mentions": 60,
+    "first_chapter": 1,
+    "by_chapter": [
+     3,
+     13,
+     14,
+     13,
+     4,
+     4,
+     1,
+     1,
+     1,
+     6
+    ]
+   }
+  ],
+  "edges": [
+   {
+    "a": "Blore",
+    "b": "Lombard",
+    "w": 87
+   },
+   {
+    "a": "Armstrong",
+    "b": "Lombard",
+    "w": 79
+   },
+   {
+    "a": "Lombard",
+    "b": "Vera",
+    "w": 73
+   },
+   {
+    "a": "Armstrong",
+    "b": "Blore",
+    "w": 72
+   },
+   {
+    "a": "Lombard",
+    "b": "Philip",
+    "w": 61
+   },
+   {
+    "a": "Blore",
+    "b": "Vera",
+    "w": 56
+   },
+   {
+    "a": "Armstrong",
+    "b": "Vera",
+    "w": 56
+   },
+   {
+    "a": "Lombard",
+    "b": "Wargrave",
+    "w": 53
+   },
+   {
+    "a": "Lombard",
+    "b": "Rogers",
+    "w": 50
+   },
+   {
+    "a": "Claythorne",
+    "b": "Vera",
+    "w": 48
+   },
+   {
+    "a": "Armstrong",
+    "b": "Wargrave",
+    "w": 46
+   },
+   {
+    "a": "Armstrong",
+    "b": "Rogers",
+    "w": 45
+   },
+   {
+    "a": "Blore",
+    "b": "Rogers",
+    "w": 44
+   },
+   {
+    "a": "Blore",
+    "b": "Wargrave",
+    "w": 44
+   },
+   {
+    "a": "Blore",
+    "b": "Philip",
+    "w": 44
+   },
+   {
+    "a": "Vera",
+    "b": "Wargrave",
+    "w": 43
+   },
+   {
+    "a": "Brent",
+    "b": "Emily",
+    "w": 43
+   },
+   {
+    "a": "Brent",
+    "b": "Lombard",
+    "w": 42
+   },
+   {
+    "a": "Brent",
+    "b": "Vera",
+    "w": 41
+   },
+   {
+    "a": "Claythorne",
+    "b": "Lombard",
+    "w": 40
+   },
+   {
+    "a": "Philip",
+    "b": "Vera",
+    "w": 38
+   },
+   {
+    "a": "Armstrong",
+    "b": "Brent",
+    "w": 38
+   },
+   {
+    "a": "Brent",
+    "b": "Wargrave",
+    "w": 38
+   },
+   {
+    "a": "Armstrong",
+    "b": "Philip",
+    "w": 37
+   },
+   {
+    "a": "Blore",
+    "b": "Brent",
+    "w": 36
+   },
+   {
+    "a": "Rogers",
+    "b": "Wargrave",
+    "w": 35
+   },
+   {
+    "a": "Rogers",
+    "b": "Vera",
+    "w": 33
+   },
+   {
+    "a": "Blore",
+    "b": "Claythorne",
+    "w": 32
+   },
+   {
+    "a": "Brent",
+    "b": "Rogers",
+    "w": 32
+   },
+   {
+    "a": "Armstrong",
+    "b": "Claythorne",
+    "w": 31
+   },
+   {
+    "a": "Claythorne",
+    "b": "Wargrave",
+    "w": 29
+   },
+   {
+    "a": "Armstrong",
+    "b": "Marston",
+    "w": 29
+   },
+   {
+    "a": "Lombard",
+    "b": "Marston",
+    "w": 29
+   },
+   {
+    "a": "Emily",
+    "b": "Lombard",
+    "w": 28
+   },
+   {
+    "a": "Emily",
+    "b": "Vera",
+    "w": 27
+   },
+   {
+    "a": "Brent",
+    "b": "Claythorne",
+    "w": 27
+   },
+   {
+    "a": "Philip",
+    "b": "Rogers",
+    "w": 26
+   },
+   {
+    "a": "Marston",
+    "b": "Rogers",
+    "w": 26
+   },
+   {
+    "a": "Blore",
+    "b": "Emily",
+    "w": 24
+   },
+   {
+    "a": "Emily",
+    "b": "Wargrave",
+    "w": 24
+   },
+   {
+    "a": "Blore",
+    "b": "Marston",
+    "w": 23
+   },
+   {
+    "a": "Armstrong",
+    "b": "Emily",
+    "w": 23
+   },
+   {
+    "a": "Philip",
+    "b": "Wargrave",
+    "w": 23
+   },
+   {
+    "a": "Emily",
+    "b": "Rogers",
+    "w": 22
+   },
+   {
+    "a": "Claythorne",
+    "b": "Philip",
+    "w": 22
+   },
+   {
+    "a": "Brent",
+    "b": "Marston",
+    "w": 20
+   },
+   {
+    "a": "Marston",
+    "b": "Wargrave",
+    "w": 20
+   },
+   {
+    "a": "Lombard",
+    "b": "Owen",
+    "w": 20
+   },
+   {
+    "a": "Marston",
+    "b": "Vera",
+    "w": 18
+   },
+   {
+    "a": "Brent",
+    "b": "Philip",
+    "w": 17
+   },
+   {
+    "a": "Claythorne",
+    "b": "Emily",
+    "w": 17
+   },
+   {
+    "a": "Claythorne",
+    "b": "Rogers",
+    "w": 16
+   },
+   {
+    "a": "Blore",
+    "b": "Owen",
+    "w": 15
+   },
+   {
+    "a": "Owen",
+    "b": "Wargrave",
+    "w": 14
+   },
+   {
+    "a": "Emily",
+    "b": "Marston",
+    "w": 14
+   },
+   {
+    "a": "Armstrong",
+    "b": "Owen",
+    "w": 13
+   },
+   {
+    "a": "Emily",
+    "b": "Philip",
+    "w": 13
+   },
+   {
+    "a": "Marston",
+    "b": "Philip",
+    "w": 12
+   },
+   {
+    "a": "Claythorne",
+    "b": "Marston",
+    "w": 12
+   },
+   {
+    "a": "Owen",
+    "b": "Philip",
+    "w": 12
+   },
+   {
+    "a": "Owen",
+    "b": "Rogers",
+    "w": 12
+   },
+   {
+    "a": "Owen",
+    "b": "Vera",
+    "w": 11
+   },
+   {
+    "a": "Brent",
+    "b": "Owen",
+    "w": 11
+   },
+   {
+    "a": "Marston",
+    "b": "Owen",
+    "w": 11
+   },
+   {
+    "a": "Claythorne",
+    "b": "Owen",
+    "w": 7
+   },
+   {
+    "a": "Emily",
+    "b": "Owen",
+    "w": 7
+   }
+  ],
+  "slices": 10,
+  "method": "The most-named proper nouns in HathiTrust's per-page word counts (can include places). Two are linked when named on the same page 3+ times. Columns are tenths of the book."
+ }
+}

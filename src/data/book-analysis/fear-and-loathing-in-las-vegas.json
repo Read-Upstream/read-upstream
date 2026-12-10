@@ -1,0 +1,652 @@
+{
+ "slug": "fear-and-loathing-in-las-vegas",
+ "source": {
+  "name": "HathiTrust",
+  "id": "mdp.39015050695496",
+  "title": "Fear and loathing in Las Vegas : a savage journey to the heart of the American dream /",
+  "url": "https://babel.hathitrust.org/cgi/pt?id=mdp.39015050695496",
+  "edition": "1998"
+ },
+ "method": "word-counts",
+ "auto": true,
+ "role": "page",
+ "label": null,
+ "words": 53815,
+ "sentences": 4795,
+ "pages": 223,
+ "hours_silent": 3.6,
+ "hours_aloud": 6.0,
+ "difficulty": {
+  "fk_grade": 4.6,
+  "words_per_sentence": 11.2,
+  "median_sentence": null,
+  "long_sentence_share": null,
+  "syllables_per_word": 1.34
+ },
+ "dialogue_share": null,
+ "generated": "2026-12-10",
+ "vocabulary": {
+  "unique_words": 6251,
+  "ttr_1000": 0.443,
+  "rare_share": 0.0246,
+  "distinctive": [
+   {
+    "w": "mescaline",
+    "n": 23
+   },
+   {
+    "w": "blotter",
+    "n": 8
+   },
+   {
+    "w": "hitchhiker",
+    "n": 9
+   },
+   {
+    "w": "muttered",
+    "n": 17
+   },
+   {
+    "w": "goddamnit",
+    "n": 9
+   },
+   {
+    "w": "nodded",
+    "n": 44
+   },
+   {
+    "w": "groaned",
+    "n": 8
+   },
+   {
+    "w": "shrugged",
+    "n": 23
+   },
+   {
+    "w": "gibberish",
+    "n": 10
+   },
+   {
+    "w": "satchel",
+    "n": 8
+   },
+   {
+    "w": "ether",
+    "n": 25
+   },
+   {
+    "w": "slumped",
+    "n": 8
+   },
+   {
+    "w": "goddamn",
+    "n": 71
+   },
+   {
+    "w": "hurried",
+    "n": 10
+   },
+   {
+    "w": "grapefruit",
+    "n": 10
+   },
+   {
+    "w": "convertible",
+    "n": 21
+   },
+   {
+    "w": "nervously",
+    "n": 11
+   },
+   {
+    "w": "shouted",
+    "n": 35
+   },
+   {
+    "w": "glanced",
+    "n": 8
+   },
+   {
+    "w": "tacos",
+    "n": 13
+   },
+   {
+    "w": "stared",
+    "n": 19
+   },
+   {
+    "w": "bastard",
+    "n": 34
+   },
+   {
+    "w": "attorney",
+    "n": 206
+   },
+   {
+    "w": "bartender",
+    "n": 13
+   }
+  ],
+  "words_to_know": [
+   {
+    "w": "mescaline",
+    "n": 23
+   },
+   {
+    "w": "muttered",
+    "n": 17
+   },
+   {
+    "w": "nervously",
+    "n": 11
+   },
+   {
+    "w": "hurried",
+    "n": 10
+   },
+   {
+    "w": "grapefruit",
+    "n": 10
+   },
+   {
+    "w": "gibberish",
+    "n": 10
+   },
+   {
+    "w": "hitchhiker",
+    "n": 9
+   },
+   {
+    "w": "goddamnit",
+    "n": 9
+   },
+   {
+    "w": "slumped",
+    "n": 8
+   },
+   {
+    "w": "satchel",
+    "n": 8
+   },
+   {
+    "w": "groaned",
+    "n": 8
+   },
+   {
+    "w": "glanced",
+    "n": 8
+   },
+   {
+    "w": "blotter",
+    "n": 8
+   },
+   {
+    "w": "stinking",
+    "n": 7
+   },
+   {
+    "w": "quart",
+    "n": 7
+   },
+   {
+    "w": "humming",
+    "n": 7
+   },
+   {
+    "w": "grinned",
+    "n": 7
+   },
+   {
+    "w": "snarled",
+    "n": 6
+   },
+   {
+    "w": "pellets",
+    "n": 6
+   },
+   {
+    "w": "napkin",
+    "n": 6
+   },
+   {
+    "w": "maids",
+    "n": 6
+   },
+   {
+    "w": "downers",
+    "n": 6
+   },
+   {
+    "w": "buggies",
+    "n": 6
+   },
+   {
+    "w": "vagrancy",
+    "n": 5
+   },
+   {
+    "w": "uppers",
+    "n": 5
+   },
+   {
+    "w": "trembling",
+    "n": 5
+   },
+   {
+    "w": "stoplight",
+    "n": 5
+   },
+   {
+    "w": "stomped",
+    "n": 5
+   },
+   {
+    "w": "sagged",
+    "n": 5
+   },
+   {
+    "w": "lizards",
+    "n": 5
+   }
+  ]
+ },
+ "arc": {
+  "points": [
+   0.999,
+   0.853,
+   0.752,
+   0.572,
+   0.405,
+   0.028,
+   -0.238,
+   -0.414,
+   -0.62,
+   -0.803,
+   -0.78,
+   -0.772,
+   -0.644,
+   -0.47,
+   -0.151,
+   0.124,
+   0.224,
+   0.415,
+   0.521,
+   0.406,
+   0.265,
+   0.115,
+   -0.059,
+   -0.279,
+   -0.465,
+   -0.51,
+   -0.725,
+   -0.819,
+   -0.808,
+   -0.781,
+   -0.813,
+   -0.909,
+   -1.126,
+   -1.304,
+   -1.462,
+   -1.413,
+   -1.46,
+   -1.547,
+   -1.611,
+   -1.671,
+   -1.553,
+   -1.215,
+   -0.933,
+   -0.689,
+   -0.517,
+   -0.246,
+   -0.002,
+   0.256,
+   0.743,
+   1.04,
+   1.182,
+   1.334,
+   1.409,
+   1.358,
+   1.232,
+   1.185,
+   1.131,
+   0.763,
+   0.555,
+   0.322,
+   0.09,
+   -0.091,
+   -0.124,
+   -0.201,
+   -0.341,
+   -0.451,
+   -0.393,
+   -0.46,
+   -0.497,
+   -0.478,
+   -0.326,
+   -0.142,
+   0.303,
+   0.796,
+   1.235,
+   1.586,
+   1.969,
+   2.379,
+   2.66,
+   2.724,
+   2.597,
+   2.133,
+   1.619,
+   1.115,
+   0.622,
+   0.182,
+   -0.273,
+   -0.644,
+   -0.879,
+   -1.024,
+   -1.019,
+   -0.936,
+   -0.846,
+   -0.693,
+   -0.642,
+   -0.511,
+   -0.444,
+   -0.406,
+   -0.329,
+   -0.24
+  ],
+  "chapter_marks": [],
+  "method": "VADER word sentiment on each page's word counts (no text), 100 equal slices, smoothed, z-scored"
+ },
+ "cast": {
+  "nodes": [
+   {
+    "id": "Vegas",
+    "mentions": 121,
+    "first_chapter": 1,
+    "by_chapter": [
+     17,
+     14,
+     5,
+     16,
+     16,
+     8,
+     4,
+     21,
+     6,
+     14
+    ]
+   },
+   {
+    "id": "Las",
+    "mentions": 63,
+    "first_chapter": 1,
+    "by_chapter": [
+     15,
+     8,
+     4,
+     14,
+     6,
+     2,
+     1,
+     4,
+     2,
+     7
+    ]
+   },
+   {
+    "id": "Att'y",
+    "mentions": 60,
+    "first_chapter": 8,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     51,
+     9,
+     0
+    ]
+   },
+   {
+    "id": "Duke",
+    "mentions": 50,
+    "first_chapter": 1,
+    "by_chapter": [
+     1,
+     1,
+     0,
+     2,
+     3,
+     7,
+     1,
+     27,
+     6,
+     2
+    ]
+   },
+   {
+    "id": "Lucy",
+    "mentions": 35,
+    "first_chapter": 6,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     29,
+     6,
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "id": "Lou",
+    "mentions": 30,
+    "first_chapter": 8,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     23,
+     7,
+     0
+    ]
+   },
+   {
+    "id": "Mint",
+    "mentions": 28,
+    "first_chapter": 1,
+    "by_chapter": [
+     5,
+     11,
+     5,
+     3,
+     2,
+     2,
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "id": "Whale",
+    "mentions": 21,
+    "first_chapter": 5,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     0,
+     1,
+     3,
+     1,
+     6,
+     5,
+     5
+    ]
+   },
+   {
+    "id": "Dream",
+    "mentions": 20,
+    "first_chapter": 1,
+    "by_chapter": [
+     5,
+     0,
+     2,
+     0,
+     0,
+     0,
+     0,
+     11,
+     1,
+     1
+    ]
+   },
+   {
+    "id": "Flamingo",
+    "mentions": 20,
+    "first_chapter": 1,
+    "by_chapter": [
+     1,
+     0,
+     0,
+     0,
+     5,
+     4,
+     0,
+     4,
+     5,
+     1
+    ]
+   }
+  ],
+  "edges": [
+   {
+    "a": "Las",
+    "b": "Vegas",
+    "w": 51
+   },
+   {
+    "a": "Mint",
+    "b": "Vegas",
+    "w": 12
+   },
+   {
+    "a": "Las",
+    "b": "Mint",
+    "w": 10
+   },
+   {
+    "a": "Duke",
+    "b": "Vegas",
+    "w": 9
+   },
+   {
+    "a": "Flamingo",
+    "b": "Vegas",
+    "w": 9
+   },
+   {
+    "a": "Duke",
+    "b": "Las",
+    "w": 8
+   },
+   {
+    "a": "Att'y",
+    "b": "Duke",
+    "w": 8
+   },
+   {
+    "a": "Dream",
+    "b": "Vegas",
+    "w": 7
+   },
+   {
+    "a": "Vegas",
+    "b": "Whale",
+    "w": 7
+   },
+   {
+    "a": "Dream",
+    "b": "Las",
+    "w": 6
+   },
+   {
+    "a": "Flamingo",
+    "b": "Whale",
+    "w": 5
+   },
+   {
+    "a": "Lucy",
+    "b": "Vegas",
+    "w": 5
+   },
+   {
+    "a": "Att'y",
+    "b": "Lou",
+    "w": 5
+   },
+   {
+    "a": "Duke",
+    "b": "Lou",
+    "w": 5
+   },
+   {
+    "a": "Flamingo",
+    "b": "Las",
+    "w": 4
+   },
+   {
+    "a": "Flamingo",
+    "b": "Lucy",
+    "w": 4
+   },
+   {
+    "a": "Duke",
+    "b": "Lucy",
+    "w": 4
+   },
+   {
+    "a": "Att'y",
+    "b": "Dream",
+    "w": 4
+   },
+   {
+    "a": "Dream",
+    "b": "Duke",
+    "w": 4
+   },
+   {
+    "a": "Dream",
+    "b": "Mint",
+    "w": 3
+   },
+   {
+    "a": "Las",
+    "b": "Whale",
+    "w": 3
+   },
+   {
+    "a": "Duke",
+    "b": "Flamingo",
+    "w": 3
+   },
+   {
+    "a": "Dream",
+    "b": "Lou",
+    "w": 3
+   }
+  ],
+  "slices": 10,
+  "method": "The most-named proper nouns in HathiTrust's per-page word counts (can include places). Two are linked when named on the same page 3+ times. Columns are tenths of the book."
+ }
+}

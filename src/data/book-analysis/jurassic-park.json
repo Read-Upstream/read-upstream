@@ -1,0 +1,901 @@
+{
+ "slug": "jurassic-park",
+ "source": {
+  "name": "HathiTrust",
+  "id": "mdp.39015035321051",
+  "title": "Jurassic Park : a novel /",
+  "url": "https://babel.hathitrust.org/cgi/pt?id=mdp.39015035321051",
+  "edition": "1990"
+ },
+ "method": "word-counts",
+ "auto": true,
+ "role": "page",
+ "label": null,
+ "words": 130397,
+ "sentences": 13782,
+ "pages": 411,
+ "hours_silent": 8.7,
+ "hours_aloud": 14.5,
+ "difficulty": {
+  "fk_grade": 4.5,
+  "words_per_sentence": 9.5,
+  "median_sentence": null,
+  "long_sentence_share": null,
+  "syllables_per_word": 1.39
+ },
+ "dialogue_share": null,
+ "generated": "2026-12-10",
+ "vocabulary": {
+  "unique_words": 9320,
+  "ttr_1000": 0.414,
+  "rare_share": 0.035,
+  "distinctive": [
+   {
+    "w": "tyrannosaur",
+    "n": 169
+   },
+   {
+    "w": "hadrosaur",
+    "n": 20
+   },
+   {
+    "w": "dactyls",
+    "n": 13
+   },
+   {
+    "w": "hadrosaurs",
+    "n": 22
+   },
+   {
+    "w": "compy",
+    "n": 10
+   },
+   {
+    "w": "velociraptors",
+    "n": 29
+   },
+   {
+    "w": "tyrannosaurs",
+    "n": 16
+   },
+   {
+    "w": "velociraptor",
+    "n": 58
+   },
+   {
+    "w": "sauropod",
+    "n": 15
+   },
+   {
+    "w": "crackled",
+    "n": 16
+   },
+   {
+    "w": "raptor",
+    "n": 104
+   },
+   {
+    "w": "hooting",
+    "n": 14
+   },
+   {
+    "w": "squinted",
+    "n": 11
+   },
+   {
+    "w": "shrieked",
+    "n": 12
+   },
+   {
+    "w": "aviary",
+    "n": 16
+   },
+   {
+    "w": "basilisk",
+    "n": 12
+   },
+   {
+    "w": "peered",
+    "n": 20
+   },
+   {
+    "w": "paleontologists",
+    "n": 12
+   },
+   {
+    "w": "raptors",
+    "n": 114
+   },
+   {
+    "w": "tranquilizer",
+    "n": 8
+   },
+   {
+    "w": "squeaked",
+    "n": 10
+   },
+   {
+    "w": "snarled",
+    "n": 12
+   },
+   {
+    "w": "dinosaurs",
+    "n": 185
+   },
+   {
+    "w": "yawned",
+    "n": 8
+   }
+  ],
+  "words_to_know": [
+   {
+    "w": "raptor",
+    "n": 104
+   },
+   {
+    "w": "velociraptor",
+    "n": 58
+   },
+   {
+    "w": "sighed",
+    "n": 38
+   },
+   {
+    "w": "glanced",
+    "n": 27
+   },
+   {
+    "w": "frowned",
+    "n": 26
+   },
+   {
+    "w": "roared",
+    "n": 25
+   },
+   {
+    "w": "peered",
+    "n": 20
+   },
+   {
+    "w": "crouched",
+    "n": 18
+   },
+   {
+    "w": "embryos",
+    "n": 17
+   },
+   {
+    "w": "coughed",
+    "n": 17
+   },
+   {
+    "w": "crackled",
+    "n": 16
+   },
+   {
+    "w": "aviary",
+    "n": 16
+   },
+   {
+    "w": "snout",
+    "n": 15
+   },
+   {
+    "w": "snorted",
+    "n": 15
+   },
+   {
+    "w": "reptile",
+    "n": 15
+   },
+   {
+    "w": "hissing",
+    "n": 15
+   },
+   {
+    "w": "electrified",
+    "n": 15
+   },
+   {
+    "w": "snorting",
+    "n": 14
+   },
+   {
+    "w": "lizards",
+    "n": 14
+   },
+   {
+    "w": "hooting",
+    "n": 14
+   },
+   {
+    "w": "ferns",
+    "n": 14
+   },
+   {
+    "w": "workmen",
+    "n": 13
+   },
+   {
+    "w": "sniffed",
+    "n": 13
+   },
+   {
+    "w": "snarling",
+    "n": 13
+   },
+   {
+    "w": "peering",
+    "n": 13
+   },
+   {
+    "w": "hurried",
+    "n": 13
+   },
+   {
+    "w": "frowning",
+    "n": 13
+   },
+   {
+    "w": "snarled",
+    "n": 12
+   },
+   {
+    "w": "shrieked",
+    "n": 12
+   },
+   {
+    "w": "paleontologists",
+    "n": 12
+   }
+  ]
+ },
+ "arc": {
+  "points": [
+   0.318,
+   0.379,
+   0.522,
+   0.659,
+   0.762,
+   0.967,
+   1.109,
+   1.31,
+   1.496,
+   1.552,
+   1.632,
+   1.62,
+   1.625,
+   1.61,
+   1.526,
+   1.502,
+   1.445,
+   1.322,
+   1.319,
+   1.319,
+   1.337,
+   1.281,
+   1.24,
+   1.274,
+   1.247,
+   1.227,
+   1.29,
+   1.275,
+   1.222,
+   1.092,
+   0.969,
+   0.816,
+   0.598,
+   0.457,
+   0.29,
+   0.094,
+   -0.09,
+   -0.264,
+   -0.332,
+   -0.41,
+   -0.514,
+   -0.595,
+   -0.755,
+   -0.958,
+   -1.16,
+   -1.353,
+   -1.526,
+   -1.747,
+   -1.946,
+   -2.02,
+   -2.086,
+   -2.057,
+   -1.929,
+   -1.8,
+   -1.667,
+   -1.473,
+   -1.245,
+   -0.932,
+   -0.632,
+   -0.363,
+   -0.198,
+   -0.071,
+   0.087,
+   0.27,
+   0.341,
+   0.392,
+   0.356,
+   0.215,
+   0.075,
+   -0.025,
+   -0.15,
+   -0.304,
+   -0.451,
+   -0.559,
+   -0.629,
+   -0.679,
+   -0.656,
+   -0.601,
+   -0.506,
+   -0.382,
+   -0.284,
+   -0.249,
+   -0.176,
+   -0.188,
+   -0.217,
+   -0.253,
+   -0.29,
+   -0.417,
+   -0.517,
+   -0.607,
+   -0.628,
+   -0.671,
+   -0.643,
+   -0.595,
+   -0.57,
+   -0.527,
+   -0.464,
+   -0.425,
+   -0.351,
+   -0.305
+  ],
+  "chapter_marks": [],
+  "method": "VADER word sentiment on each page's word counts (no text), 100 equal slices, smoothed, z-scored"
+ },
+ "cast": {
+  "nodes": [
+   {
+    "id": "Grant",
+    "mentions": 928,
+    "first_chapter": 1,
+    "by_chapter": [
+     53,
+     124,
+     106,
+     29,
+     91,
+     77,
+     119,
+     83,
+     101,
+     145
+    ]
+   },
+   {
+    "id": "Tim",
+    "mentions": 445,
+    "first_chapter": 3,
+    "by_chapter": [
+     0,
+     0,
+     66,
+     34,
+     68,
+     64,
+     32,
+     41,
+     106,
+     34
+    ]
+   },
+   {
+    "id": "Gennaro",
+    "mentions": 406,
+    "first_chapter": 1,
+    "by_chapter": [
+     9,
+     59,
+     22,
+     30,
+     9,
+     64,
+     67,
+     54,
+     16,
+     76
+    ]
+   },
+   {
+    "id": "Muldoon",
+    "mentions": 337,
+    "first_chapter": 3,
+    "by_chapter": [
+     0,
+     0,
+     2,
+     22,
+     22,
+     84,
+     52,
+     75,
+     45,
+     35
+    ]
+   },
+   {
+    "id": "Lex",
+    "mentions": 336,
+    "first_chapter": 3,
+    "by_chapter": [
+     0,
+     0,
+     11,
+     24,
+     30,
+     44,
+     68,
+     66,
+     66,
+     27
+    ]
+   },
+   {
+    "id": "Hammond",
+    "mentions": 334,
+    "first_chapter": 1,
+    "by_chapter": [
+     14,
+     97,
+     16,
+     61,
+     37,
+     16,
+     25,
+     12,
+     5,
+     51
+    ]
+   },
+   {
+    "id": "Malcolm",
+    "mentions": 287,
+    "first_chapter": 1,
+    "by_chapter": [
+     1,
+     31,
+     39,
+     32,
+     44,
+     17,
+     35,
+     36,
+     19,
+     33
+    ]
+   },
+   {
+    "id": "Arnold",
+    "mentions": 263,
+    "first_chapter": 3,
+    "by_chapter": [
+     0,
+     0,
+     1,
+     65,
+     35,
+     43,
+     71,
+     43,
+     0,
+     5
+    ]
+   },
+   {
+    "id": "Ellie",
+    "mentions": 184,
+    "first_chapter": 1,
+    "by_chapter": [
+     9,
+     39,
+     21,
+     17,
+     4,
+     14,
+     3,
+     17,
+     23,
+     37
+    ]
+   },
+   {
+    "id": "Regis",
+    "mentions": 134,
+    "first_chapter": 1,
+    "by_chapter": [
+     2,
+     3,
+     36,
+     29,
+     28,
+     34,
+     0,
+     0,
+     1,
+     1
+    ]
+   },
+   {
+    "id": "Harding",
+    "mentions": 101,
+    "first_chapter": 3,
+    "by_chapter": [
+     0,
+     0,
+     2,
+     10,
+     17,
+     26,
+     24,
+     3,
+     8,
+     11
+    ]
+   },
+   {
+    "id": "John",
+    "mentions": 63,
+    "first_chapter": 1,
+    "by_chapter": [
+     4,
+     11,
+     2,
+     13,
+     6,
+     11,
+     4,
+     1,
+     0,
+     11
+    ]
+   }
+  ],
+  "edges": [
+   {
+    "a": "Lex",
+    "b": "Tim",
+    "w": 90
+   },
+   {
+    "a": "Grant",
+    "b": "Tim",
+    "w": 84
+   },
+   {
+    "a": "Grant",
+    "b": "Lex",
+    "w": 80
+   },
+   {
+    "a": "Ellie",
+    "b": "Grant",
+    "w": 65
+   },
+   {
+    "a": "Grant",
+    "b": "Malcolm",
+    "w": 63
+   },
+   {
+    "a": "Gennaro",
+    "b": "Grant",
+    "w": 57
+   },
+   {
+    "a": "Gennaro",
+    "b": "Muldoon",
+    "w": 50
+   },
+   {
+    "a": "Arnold",
+    "b": "Muldoon",
+    "w": 44
+   },
+   {
+    "a": "Hammond",
+    "b": "Malcolm",
+    "w": 43
+   },
+   {
+    "a": "Grant",
+    "b": "Regis",
+    "w": 37
+   },
+   {
+    "a": "Grant",
+    "b": "Muldoon",
+    "w": 37
+   },
+   {
+    "a": "Gennaro",
+    "b": "Hammond",
+    "w": 36
+   },
+   {
+    "a": "Ellie",
+    "b": "Malcolm",
+    "w": 36
+   },
+   {
+    "a": "Arnold",
+    "b": "Gennaro",
+    "w": 36
+   },
+   {
+    "a": "Grant",
+    "b": "Hammond",
+    "w": 35
+   },
+   {
+    "a": "Gennaro",
+    "b": "Malcolm",
+    "w": 35
+   },
+   {
+    "a": "Ellie",
+    "b": "Gennaro",
+    "w": 31
+   },
+   {
+    "a": "Ellie",
+    "b": "Muldoon",
+    "w": 31
+   },
+   {
+    "a": "Arnold",
+    "b": "Hammond",
+    "w": 30
+   },
+   {
+    "a": "Malcolm",
+    "b": "Tim",
+    "w": 29
+   },
+   {
+    "a": "Arnold",
+    "b": "Malcolm",
+    "w": 29
+   },
+   {
+    "a": "Regis",
+    "b": "Tim",
+    "w": 27
+   },
+   {
+    "a": "Lex",
+    "b": "Malcolm",
+    "w": 27
+   },
+   {
+    "a": "Malcolm",
+    "b": "Muldoon",
+    "w": 27
+   },
+   {
+    "a": "Hammond",
+    "b": "John",
+    "w": 26
+   },
+   {
+    "a": "Hammond",
+    "b": "Muldoon",
+    "w": 25
+   },
+   {
+    "a": "Arnold",
+    "b": "Grant",
+    "w": 25
+   },
+   {
+    "a": "Lex",
+    "b": "Regis",
+    "w": 23
+   },
+   {
+    "a": "Harding",
+    "b": "Muldoon",
+    "w": 22
+   },
+   {
+    "a": "Hammond",
+    "b": "Harding",
+    "w": 22
+   },
+   {
+    "a": "Arnold",
+    "b": "Harding",
+    "w": 22
+   },
+   {
+    "a": "Malcolm",
+    "b": "Regis",
+    "w": 21
+   },
+   {
+    "a": "Lex",
+    "b": "Muldoon",
+    "w": 21
+   },
+   {
+    "a": "Harding",
+    "b": "Malcolm",
+    "w": 21
+   },
+   {
+    "a": "Ellie",
+    "b": "Hammond",
+    "w": 20
+   },
+   {
+    "a": "Ellie",
+    "b": "Harding",
+    "w": 20
+   },
+   {
+    "a": "Gennaro",
+    "b": "Tim",
+    "w": 19
+   },
+   {
+    "a": "Gennaro",
+    "b": "Lex",
+    "w": 18
+   },
+   {
+    "a": "Grant",
+    "b": "John",
+    "w": 17
+   },
+   {
+    "a": "Muldoon",
+    "b": "Tim",
+    "w": 17
+   },
+   {
+    "a": "Arnold",
+    "b": "Lex",
+    "w": 17
+   },
+   {
+    "a": "Gennaro",
+    "b": "Harding",
+    "w": 15
+   },
+   {
+    "a": "Arnold",
+    "b": "John",
+    "w": 14
+   },
+   {
+    "a": "Ellie",
+    "b": "Tim",
+    "w": 14
+   },
+   {
+    "a": "Ellie",
+    "b": "Lex",
+    "w": 14
+   },
+   {
+    "a": "Gennaro",
+    "b": "John",
+    "w": 13
+   },
+   {
+    "a": "Arnold",
+    "b": "Ellie",
+    "w": 13
+   },
+   {
+    "a": "John",
+    "b": "Malcolm",
+    "w": 12
+   },
+   {
+    "a": "Grant",
+    "b": "Harding",
+    "w": 12
+   },
+   {
+    "a": "Arnold",
+    "b": "Tim",
+    "w": 12
+   },
+   {
+    "a": "Harding",
+    "b": "Lex",
+    "w": 11
+   },
+   {
+    "a": "Gennaro",
+    "b": "Regis",
+    "w": 10
+   },
+   {
+    "a": "John",
+    "b": "Muldoon",
+    "w": 10
+   },
+   {
+    "a": "Ellie",
+    "b": "Regis",
+    "w": 9
+   },
+   {
+    "a": "Harding",
+    "b": "Tim",
+    "w": 9
+   },
+   {
+    "a": "Muldoon",
+    "b": "Regis",
+    "w": 9
+   },
+   {
+    "a": "Ellie",
+    "b": "John",
+    "w": 8
+   },
+   {
+    "a": "Hammond",
+    "b": "Regis",
+    "w": 8
+   },
+   {
+    "a": "Harding",
+    "b": "Regis",
+    "w": 8
+   },
+   {
+    "a": "Arnold",
+    "b": "Regis",
+    "w": 8
+   },
+   {
+    "a": "Harding",
+    "b": "John",
+    "w": 7
+   },
+   {
+    "a": "Hammond",
+    "b": "Lex",
+    "w": 7
+   },
+   {
+    "a": "John",
+    "b": "Tim",
+    "w": 6
+   },
+   {
+    "a": "Hammond",
+    "b": "Tim",
+    "w": 6
+   },
+   {
+    "a": "John",
+    "b": "Lex",
+    "w": 5
+   },
+   {
+    "a": "John",
+    "b": "Regis",
+    "w": 3
+   }
+  ],
+  "slices": 10,
+  "method": "The most-named proper nouns in HathiTrust's per-page word counts (can include places). Two are linked when named on the same page 3+ times. Columns are tenths of the book."
+ }
+}

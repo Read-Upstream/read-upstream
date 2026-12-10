@@ -1,0 +1,776 @@
+{
+ "slug": "bridge-to-terabithia",
+ "source": {
+  "name": "HathiTrust",
+  "id": "mdp.39076002774730",
+  "title": "Bridge to Terabithia /",
+  "url": "https://babel.hathitrust.org/cgi/pt?id=mdp.39076002774730",
+  "edition": "1977"
+ },
+ "method": "word-counts",
+ "auto": true,
+ "role": "page",
+ "label": null,
+ "words": 34212,
+ "sentences": 3218,
+ "pages": 177,
+ "hours_silent": 2.3,
+ "hours_aloud": 3.8,
+ "difficulty": {
+  "fk_grade": 3.5,
+  "words_per_sentence": 10.6,
+  "median_sentence": null,
+  "long_sentence_share": null,
+  "syllables_per_word": 1.27
+ },
+ "dialogue_share": null,
+ "generated": "2026-12-10",
+ "vocabulary": {
+  "unique_words": 3854,
+  "ttr_1000": 0.411,
+  "rare_share": 0.0233,
+  "distinctive": [
+   {
+    "w": "pail",
+    "n": 8
+   },
+   {
+    "w": "nodded",
+    "n": 19
+   },
+   {
+    "w": "milking",
+    "n": 9
+   },
+   {
+    "w": "recess",
+    "n": 16
+   },
+   {
+    "w": "leaned",
+    "n": 12
+   },
+   {
+    "w": "stronghold",
+    "n": 12
+   },
+   {
+    "w": "swung",
+    "n": 13
+   },
+   {
+    "w": "whispered",
+    "n": 10
+   },
+   {
+    "w": "sneakers",
+    "n": 10
+   },
+   {
+    "w": "smiled",
+    "n": 15
+   },
+   {
+    "w": "paints",
+    "n": 8
+   },
+   {
+    "w": "crab",
+    "n": 10
+   },
+   {
+    "w": "creek",
+    "n": 38
+   },
+   {
+    "w": "yelled",
+    "n": 9
+   },
+   {
+    "w": "puppy",
+    "n": 15
+   },
+   {
+    "w": "grove",
+    "n": 13
+   },
+   {
+    "w": "shook",
+    "n": 16
+   },
+   {
+    "w": "rope",
+    "n": 16
+   },
+   {
+    "w": "swinging",
+    "n": 8
+   },
+   {
+    "w": "quietly",
+    "n": 16
+   },
+   {
+    "w": "pickup",
+    "n": 8
+   },
+   {
+    "w": "forehead",
+    "n": 8
+   },
+   {
+    "w": "grabbed",
+    "n": 11
+   },
+   {
+    "w": "jeans",
+    "n": 11
+   }
+  ],
+  "words_to_know": [
+   {
+    "w": "milking",
+    "n": 9
+   },
+   {
+    "w": "grinned",
+    "n": 7
+   },
+   {
+    "w": "sighed",
+    "n": 6
+   },
+   {
+    "w": "raincoat",
+    "n": 6
+   },
+   {
+    "w": "grader",
+    "n": 6
+   },
+   {
+    "w": "awkwardly",
+    "n": 5
+   },
+   {
+    "w": "yanked",
+    "n": 4
+   },
+   {
+    "w": "mumbled",
+    "n": 4
+   },
+   {
+    "w": "jerked",
+    "n": 4
+   },
+   {
+    "w": "gully",
+    "n": 4
+   },
+   {
+    "w": "grinning",
+    "n": 4
+   },
+   {
+    "w": "coldness",
+    "n": 4
+   },
+   {
+    "w": "chewed",
+    "n": 4
+   },
+   {
+    "w": "blinked",
+    "n": 4
+   },
+   {
+    "w": "tiptoed",
+    "n": 3
+   },
+   {
+    "w": "threes",
+    "n": 3
+   },
+   {
+    "w": "stroked",
+    "n": 3
+   },
+   {
+    "w": "stillness",
+    "n": 3
+   },
+   {
+    "w": "stiffly",
+    "n": 3
+   },
+   {
+    "w": "solemnly",
+    "n": 3
+   },
+   {
+    "w": "sneaked",
+    "n": 3
+   },
+   {
+    "w": "sleepily",
+    "n": 3
+   },
+   {
+    "w": "poked",
+    "n": 3
+   },
+   {
+    "w": "nodding",
+    "n": 3
+   },
+   {
+    "w": "muttered",
+    "n": 3
+   },
+   {
+    "w": "licked",
+    "n": 3
+   },
+   {
+    "w": "leaping",
+    "n": 3
+   },
+   {
+    "w": "hunched",
+    "n": 3
+   },
+   {
+    "w": "huddle",
+    "n": 3
+   },
+   {
+    "w": "hopscotch",
+    "n": 3
+   }
+  ]
+ },
+ "arc": {
+  "points": [
+   0.467,
+   0.372,
+   0.405,
+   0.435,
+   0.411,
+   0.273,
+   0.163,
+   0.22,
+   0.336,
+   0.451,
+   0.598,
+   0.572,
+   0.566,
+   0.608,
+   0.745,
+   0.959,
+   1.065,
+   1.131,
+   1.164,
+   1.218,
+   1.388,
+   1.521,
+   1.694,
+   1.834,
+   1.67,
+   1.407,
+   1.09,
+   0.867,
+   0.632,
+   0.381,
+   0.096,
+   -0.267,
+   -0.611,
+   -0.606,
+   -0.476,
+   -0.329,
+   -0.342,
+   -0.397,
+   -0.459,
+   -0.354,
+   -0.148,
+   -0.051,
+   -0.045,
+   -0.158,
+   -0.154,
+   0.141,
+   0.486,
+   0.841,
+   0.971,
+   0.963,
+   1.016,
+   1.058,
+   1.269,
+   1.287,
+   0.979,
+   0.631,
+   0.27,
+   0.041,
+   -0.139,
+   -0.248,
+   -0.391,
+   -0.656,
+   -0.766,
+   -0.76,
+   -0.758,
+   -0.728,
+   -0.728,
+   -0.616,
+   -0.521,
+   -0.457,
+   -0.324,
+   -0.231,
+   -0.172,
+   -0.14,
+   -0.21,
+   -0.285,
+   -0.5,
+   -0.811,
+   -1.081,
+   -1.374,
+   -1.677,
+   -1.904,
+   -2.053,
+   -2.156,
+   -2.223,
+   -2.174,
+   -2.092,
+   -1.993,
+   -1.938,
+   -1.804,
+   -1.581,
+   -1.261,
+   -0.803,
+   -0.351,
+   0.008,
+   0.473,
+   0.725,
+   1.098,
+   1.485,
+   1.828
+  ],
+  "chapter_marks": [],
+  "method": "VADER word sentiment on each page's word counts (no text), 100 equal slices, smoothed, z-scored"
+ },
+ "cast": {
+  "nodes": [
+   {
+    "id": "Leslie",
+    "mentions": 317,
+    "first_chapter": 1,
+    "by_chapter": [
+     3,
+     10,
+     57,
+     49,
+     36,
+     36,
+     40,
+     23,
+     38,
+     25
+    ]
+   },
+   {
+    "id": "Jess",
+    "mentions": 287,
+    "first_chapter": 1,
+    "by_chapter": [
+     25,
+     35,
+     27,
+     36,
+     23,
+     29,
+     38,
+     24,
+     36,
+     14
+    ]
+   },
+   {
+    "id": "Belle",
+    "mentions": 113,
+    "first_chapter": 1,
+    "by_chapter": [
+     18,
+     5,
+     12,
+     16,
+     14,
+     4,
+     13,
+     9,
+     7,
+     15
+    ]
+   },
+   {
+    "id": "Brenda",
+    "mentions": 58,
+    "first_chapter": 1,
+    "by_chapter": [
+     13,
+     2,
+     0,
+     2,
+     11,
+     3,
+     13,
+     4,
+     9,
+     1
+    ]
+   },
+   {
+    "id": "Janice",
+    "mentions": 53,
+    "first_chapter": 3,
+    "by_chapter": [
+     0,
+     0,
+     5,
+     13,
+     19,
+     14,
+     0,
+     0,
+     0,
+     2
+    ]
+   },
+   {
+    "id": "Bill",
+    "mentions": 42,
+    "first_chapter": 4,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     1,
+     1,
+     16,
+     2,
+     1,
+     12,
+     9
+    ]
+   },
+   {
+    "id": "Terabithia",
+    "mentions": 41,
+    "first_chapter": 1,
+    "by_chapter": [
+     6,
+     0,
+     0,
+     10,
+     3,
+     7,
+     1,
+     6,
+     2,
+     6
+    ]
+   },
+   {
+    "id": "Ellie",
+    "mentions": 40,
+    "first_chapter": 1,
+    "by_chapter": [
+     14,
+     2,
+     0,
+     1,
+     4,
+     5,
+     9,
+     1,
+     4,
+     0
+    ]
+   },
+   {
+    "id": "Myers",
+    "mentions": 40,
+    "first_chapter": 2,
+    "by_chapter": [
+     0,
+     9,
+     11,
+     8,
+     0,
+     2,
+     1,
+     0,
+     1,
+     8
+    ]
+   },
+   {
+    "id": "Edmunds",
+    "mentions": 37,
+    "first_chapter": 1,
+    "by_chapter": [
+     2,
+     8,
+     5,
+     1,
+     0,
+     1,
+     1,
+     14,
+     5,
+     0
+    ]
+   },
+   {
+    "id": "Avery",
+    "mentions": 34,
+    "first_chapter": 3,
+    "by_chapter": [
+     0,
+     0,
+     3,
+     12,
+     9,
+     9,
+     0,
+     0,
+     0,
+     1
+    ]
+   },
+   {
+    "id": "Ann",
+    "mentions": 32,
+    "first_chapter": 1,
+    "by_chapter": [
+     7,
+     0,
+     1,
+     1,
+     9,
+     2,
+     4,
+     2,
+     1,
+     5
+    ]
+   }
+  ],
+  "edges": [
+   {
+    "a": "Jess",
+    "b": "Leslie",
+    "w": 94
+   },
+   {
+    "a": "Belle",
+    "b": "Jess",
+    "w": 42
+   },
+   {
+    "a": "Belle",
+    "b": "Leslie",
+    "w": 34
+   },
+   {
+    "a": "Brenda",
+    "b": "Jess",
+    "w": 27
+   },
+   {
+    "a": "Brenda",
+    "b": "Ellie",
+    "w": 25
+   },
+   {
+    "a": "Leslie",
+    "b": "Terabithia",
+    "w": 23
+   },
+   {
+    "a": "Janice",
+    "b": "Leslie",
+    "w": 21
+   },
+   {
+    "a": "Ellie",
+    "b": "Jess",
+    "w": 20
+   },
+   {
+    "a": "Jess",
+    "b": "Terabithia",
+    "w": 20
+   },
+   {
+    "a": "Avery",
+    "b": "Janice",
+    "w": 19
+   },
+   {
+    "a": "Avery",
+    "b": "Leslie",
+    "w": 18
+   },
+   {
+    "a": "Brenda",
+    "b": "Leslie",
+    "w": 18
+   },
+   {
+    "a": "Belle",
+    "b": "Brenda",
+    "w": 17
+   },
+   {
+    "a": "Edmunds",
+    "b": "Jess",
+    "w": 17
+   },
+   {
+    "a": "Janice",
+    "b": "Jess",
+    "w": 17
+   },
+   {
+    "a": "Ann",
+    "b": "Jess",
+    "w": 16
+   },
+   {
+    "a": "Leslie",
+    "b": "Myers",
+    "w": 16
+   },
+   {
+    "a": "Avery",
+    "b": "Jess",
+    "w": 16
+   },
+   {
+    "a": "Bill",
+    "b": "Leslie",
+    "w": 16
+   },
+   {
+    "a": "Bill",
+    "b": "Jess",
+    "w": 14
+   },
+   {
+    "a": "Belle",
+    "b": "Ellie",
+    "w": 13
+   },
+   {
+    "a": "Edmunds",
+    "b": "Leslie",
+    "w": 13
+   },
+   {
+    "a": "Ann",
+    "b": "Belle",
+    "w": 12
+   },
+   {
+    "a": "Ellie",
+    "b": "Leslie",
+    "w": 12
+   },
+   {
+    "a": "Jess",
+    "b": "Myers",
+    "w": 11
+   },
+   {
+    "a": "Ann",
+    "b": "Leslie",
+    "w": 11
+   },
+   {
+    "a": "Ann",
+    "b": "Brenda",
+    "w": 8
+   },
+   {
+    "a": "Ann",
+    "b": "Ellie",
+    "w": 8
+   },
+   {
+    "a": "Belle",
+    "b": "Janice",
+    "w": 8
+   },
+   {
+    "a": "Avery",
+    "b": "Belle",
+    "w": 8
+   },
+   {
+    "a": "Belle",
+    "b": "Bill",
+    "w": 7
+   },
+   {
+    "a": "Brenda",
+    "b": "Edmunds",
+    "w": 5
+   },
+   {
+    "a": "Janice",
+    "b": "Terabithia",
+    "w": 5
+   },
+   {
+    "a": "Avery",
+    "b": "Terabithia",
+    "w": 5
+   },
+   {
+    "a": "Belle",
+    "b": "Terabithia",
+    "w": 5
+   },
+   {
+    "a": "Belle",
+    "b": "Edmunds",
+    "w": 4
+   },
+   {
+    "a": "Edmunds",
+    "b": "Ellie",
+    "w": 3
+   },
+   {
+    "a": "Bill",
+    "b": "Terabithia",
+    "w": 3
+   },
+   {
+    "a": "Edmunds",
+    "b": "Terabithia",
+    "w": 3
+   },
+   {
+    "a": "Bill",
+    "b": "Brenda",
+    "w": 3
+   },
+   {
+    "a": "Ann",
+    "b": "Terabithia",
+    "w": 3
+   }
+  ],
+  "slices": 10,
+  "method": "The most-named proper nouns in HathiTrust's per-page word counts (can include places). Two are linked when named on the same page 3+ times. Columns are tenths of the book."
+ }
+}

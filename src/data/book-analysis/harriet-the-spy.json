@@ -1,0 +1,831 @@
+{
+ "slug": "harriet-the-spy",
+ "source": {
+  "name": "HathiTrust",
+  "id": "mdp.39015058018790",
+  "title": "Harriet, the spy /",
+  "url": "https://babel.hathitrust.org/cgi/pt?id=mdp.39015058018790",
+  "edition": "1964"
+ },
+ "method": "word-counts",
+ "auto": true,
+ "role": "page",
+ "label": null,
+ "words": 58224,
+ "sentences": 5749,
+ "pages": 298,
+ "hours_silent": 3.9,
+ "hours_aloud": 6.5,
+ "difficulty": {
+  "fk_grade": 3.6,
+  "words_per_sentence": 10.1,
+  "median_sentence": null,
+  "long_sentence_share": null,
+  "syllables_per_word": 1.29
+ },
+ "dialogue_share": null,
+ "generated": "2026-12-10",
+ "vocabulary": {
+  "unique_words": 4438,
+  "ttr_1000": 0.375,
+  "rare_share": 0.0302,
+  "distinctive": [
+   {
+    "w": "dumbwaiter",
+    "n": 10
+   },
+   {
+    "w": "finks",
+    "n": 10
+   },
+   {
+    "w": "mumble",
+    "n": 23
+   },
+   {
+    "w": "notebook",
+    "n": 114
+   },
+   {
+    "w": "helplessly",
+    "n": 9
+   },
+   {
+    "w": "leaned",
+    "n": 25
+   },
+   {
+    "w": "stared",
+    "n": 37
+   },
+   {
+    "w": "whispered",
+    "n": 17
+   },
+   {
+    "w": "pinched",
+    "n": 8
+   },
+   {
+    "w": "screamed",
+    "n": 25
+   },
+   {
+    "w": "tomato",
+    "n": 28
+   },
+   {
+    "w": "smiled",
+    "n": 28
+   },
+   {
+    "w": "slammed",
+    "n": 16
+   },
+   {
+    "w": "onion",
+    "n": 28
+   },
+   {
+    "w": "rang",
+    "n": 18
+   },
+   {
+    "w": "doorway",
+    "n": 11
+   },
+   {
+    "w": "downstairs",
+    "n": 16
+   },
+   {
+    "w": "terribly",
+    "n": 23
+   },
+   {
+    "w": "shouted",
+    "n": 16
+   },
+   {
+    "w": "maid",
+    "n": 19
+   },
+   {
+    "w": "stood",
+    "n": 94
+   },
+   {
+    "w": "looked",
+    "n": 287
+   },
+   {
+    "w": "calmly",
+    "n": 8
+   },
+   {
+    "w": "abruptly",
+    "n": 8
+   }
+  ],
+  "words_to_know": [
+   {
+    "w": "mumble",
+    "n": 23
+   },
+   {
+    "w": "finks",
+    "n": 10
+   },
+   {
+    "w": "helplessly",
+    "n": 9
+   },
+   {
+    "w": "pinched",
+    "n": 8
+   },
+   {
+    "w": "nervously",
+    "n": 7
+   },
+   {
+    "w": "leaped",
+    "n": 7
+   },
+   {
+    "w": "furiously",
+    "n": 7
+   },
+   {
+    "w": "frantically",
+    "n": 7
+   },
+   {
+    "w": "skylight",
+    "n": 6
+   },
+   {
+    "w": "giggled",
+    "n": 6
+   },
+   {
+    "w": "crept",
+    "n": 6
+   },
+   {
+    "w": "briskly",
+    "n": 6
+   },
+   {
+    "w": "unconcerned",
+    "n": 5
+   },
+   {
+    "w": "someplace",
+    "n": 5
+   },
+   {
+    "w": "solidly",
+    "n": 5
+   },
+   {
+    "w": "peeked",
+    "n": 5
+   },
+   {
+    "w": "grinned",
+    "n": 5
+   },
+   {
+    "w": "giggling",
+    "n": 5
+   },
+   {
+    "w": "flagpole",
+    "n": 5
+   },
+   {
+    "w": "curiously",
+    "n": 5
+   },
+   {
+    "w": "checkers",
+    "n": 5
+   },
+   {
+    "w": "asparagus",
+    "n": 5
+   },
+   {
+    "w": "tentatively",
+    "n": 4
+   },
+   {
+    "w": "sweetly",
+    "n": 4
+   },
+   {
+    "w": "squatted",
+    "n": 4
+   },
+   {
+    "w": "squarely",
+    "n": 4
+   },
+   {
+    "w": "screeching",
+    "n": 4
+   },
+   {
+    "w": "screeched",
+    "n": 4
+   },
+   {
+    "w": "notebooks",
+    "n": 4
+   },
+   {
+    "w": "hurriedly",
+    "n": 4
+   }
+  ]
+ },
+ "arc": {
+  "points": [
+   0.212,
+   0.221,
+   0.233,
+   0.218,
+   0.258,
+   0.284,
+   0.369,
+   0.382,
+   0.354,
+   0.309,
+   0.301,
+   0.334,
+   0.414,
+   0.459,
+   0.578,
+   0.635,
+   0.671,
+   0.73,
+   0.801,
+   0.841,
+   0.8,
+   0.737,
+   0.64,
+   0.483,
+   0.396,
+   0.391,
+   0.391,
+   0.455,
+   0.572,
+   0.778,
+   0.959,
+   1.152,
+   1.301,
+   1.371,
+   1.401,
+   1.437,
+   1.374,
+   1.233,
+   1.032,
+   0.85,
+   0.663,
+   0.541,
+   0.478,
+   0.381,
+   0.246,
+   0.095,
+   -0.019,
+   -0.156,
+   -0.305,
+   -0.503,
+   -0.694,
+   -0.934,
+   -1.114,
+   -1.31,
+   -1.399,
+   -1.498,
+   -1.646,
+   -1.772,
+   -1.798,
+   -1.828,
+   -1.856,
+   -1.922,
+   -1.969,
+   -2.05,
+   -2.097,
+   -2.004,
+   -1.884,
+   -1.809,
+   -1.717,
+   -1.554,
+   -1.375,
+   -1.174,
+   -0.973,
+   -0.802,
+   -0.666,
+   -0.631,
+   -0.549,
+   -0.471,
+   -0.434,
+   -0.366,
+   -0.24,
+   -0.099,
+   0.113,
+   0.297,
+   0.597,
+   0.822,
+   1.011,
+   1.166,
+   1.283,
+   1.291,
+   1.247,
+   1.116,
+   0.982,
+   0.778,
+   0.622,
+   0.473,
+   0.389,
+   0.286,
+   0.215,
+   0.162
+  ],
+  "chapter_marks": [],
+  "method": "VADER word sentiment on each page's word counts (no text), 100 equal slices, smoothed, z-scored"
+ },
+ "cast": {
+  "nodes": [
+   {
+    "id": "Harriet",
+    "mentions": 1014,
+    "first_chapter": 1,
+    "by_chapter": [
+     131,
+     88,
+     110,
+     116,
+     107,
+     87,
+     83,
+     100,
+     114,
+     78
+    ]
+   },
+   {
+    "id": "Golly",
+    "mentions": 297,
+    "first_chapter": 1,
+    "by_chapter": [
+     72,
+     20,
+     36,
+     88,
+     58,
+     4,
+     1,
+     0,
+     16,
+     2
+    ]
+   },
+   {
+    "id": "Sport",
+    "mentions": 224,
+    "first_chapter": 1,
+    "by_chapter": [
+     69,
+     27,
+     9,
+     1,
+     19,
+     32,
+     10,
+     10,
+     31,
+     16
+    ]
+   },
+   {
+    "id": "Janie",
+    "mentions": 175,
+    "first_chapter": 1,
+    "by_chapter": [
+     15,
+     6,
+     59,
+     2,
+     10,
+     23,
+     15,
+     10,
+     15,
+     20
+    ]
+   },
+   {
+    "id": "Welsch",
+    "mentions": 145,
+    "first_chapter": 1,
+    "by_chapter": [
+     18,
+     4,
+     15,
+     20,
+     47,
+     16,
+     6,
+     6,
+     5,
+     8
+    ]
+   },
+   {
+    "id": "Marion",
+    "mentions": 85,
+    "first_chapter": 1,
+    "by_chapter": [
+     3,
+     7,
+     1,
+     0,
+     14,
+     5,
+     6,
+     13,
+     4,
+     32
+    ]
+   },
+   {
+    "id": "Rachel",
+    "mentions": 78,
+    "first_chapter": 1,
+    "by_chapter": [
+     2,
+     2,
+     0,
+     0,
+     2,
+     11,
+     16,
+     23,
+     5,
+     17
+    ]
+   },
+   {
+    "id": "Elson",
+    "mentions": 76,
+    "first_chapter": 2,
+    "by_chapter": [
+     0,
+     3,
+     0,
+     0,
+     16,
+     10,
+     10,
+     24,
+     1,
+     12
+    ]
+   },
+   {
+    "id": "Waldenstein",
+    "mentions": 59,
+    "first_chapter": 4,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     42,
+     16,
+     0,
+     0,
+     0,
+     0,
+     1
+    ]
+   },
+   {
+    "id": "Ellen",
+    "mentions": 58,
+    "first_chapter": 1,
+    "by_chapter": [
+     4,
+     2,
+     1,
+     0,
+     5,
+     5,
+     4,
+     16,
+     0,
+     21
+    ]
+   },
+   {
+    "id": "Beth",
+    "mentions": 58,
+    "first_chapter": 1,
+    "by_chapter": [
+     4,
+     2,
+     1,
+     0,
+     5,
+     5,
+     4,
+     16,
+     0,
+     21
+    ]
+   },
+   {
+    "id": "Pinky",
+    "mentions": 49,
+    "first_chapter": 1,
+    "by_chapter": [
+     3,
+     0,
+     0,
+     0,
+     7,
+     8,
+     8,
+     14,
+     0,
+     9
+    ]
+   }
+  ],
+  "edges": [
+   {
+    "a": "Golly",
+    "b": "Harriet",
+    "w": 81
+   },
+   {
+    "a": "Harriet",
+    "b": "Sport",
+    "w": 75
+   },
+   {
+    "a": "Harriet",
+    "b": "Janie",
+    "w": 57
+   },
+   {
+    "a": "Harriet",
+    "b": "Welsch",
+    "w": 55
+   },
+   {
+    "a": "Janie",
+    "b": "Sport",
+    "w": 39
+   },
+   {
+    "a": "Harriet",
+    "b": "Marion",
+    "w": 38
+   },
+   {
+    "a": "Harriet",
+    "b": "Rachel",
+    "w": 30
+   },
+   {
+    "a": "Elson",
+    "b": "Harriet",
+    "w": 30
+   },
+   {
+    "a": "Golly",
+    "b": "Welsch",
+    "w": 27
+   },
+   {
+    "a": "Beth",
+    "b": "Ellen",
+    "w": 27
+   },
+   {
+    "a": "Marion",
+    "b": "Sport",
+    "w": 26
+   },
+   {
+    "a": "Harriet",
+    "b": "Pinky",
+    "w": 25
+   },
+   {
+    "a": "Harriet",
+    "b": "Waldenstein",
+    "w": 24
+   },
+   {
+    "a": "Golly",
+    "b": "Waldenstein",
+    "w": 24
+   },
+   {
+    "a": "Ellen",
+    "b": "Harriet",
+    "w": 23
+   },
+   {
+    "a": "Beth",
+    "b": "Harriet",
+    "w": 23
+   },
+   {
+    "a": "Janie",
+    "b": "Marion",
+    "w": 22
+   },
+   {
+    "a": "Pinky",
+    "b": "Sport",
+    "w": 20
+   },
+   {
+    "a": "Rachel",
+    "b": "Sport",
+    "w": 19
+   },
+   {
+    "a": "Ellen",
+    "b": "Sport",
+    "w": 18
+   },
+   {
+    "a": "Beth",
+    "b": "Sport",
+    "w": 18
+   },
+   {
+    "a": "Marion",
+    "b": "Rachel",
+    "w": 18
+   },
+   {
+    "a": "Golly",
+    "b": "Sport",
+    "w": 17
+   },
+   {
+    "a": "Janie",
+    "b": "Pinky",
+    "w": 17
+   },
+   {
+    "a": "Elson",
+    "b": "Sport",
+    "w": 17
+   },
+   {
+    "a": "Elson",
+    "b": "Marion",
+    "w": 17
+   },
+   {
+    "a": "Marion",
+    "b": "Pinky",
+    "w": 16
+   },
+   {
+    "a": "Janie",
+    "b": "Rachel",
+    "w": 15
+   },
+   {
+    "a": "Ellen",
+    "b": "Marion",
+    "w": 15
+   },
+   {
+    "a": "Beth",
+    "b": "Marion",
+    "w": 15
+   },
+   {
+    "a": "Ellen",
+    "b": "Janie",
+    "w": 13
+   },
+   {
+    "a": "Beth",
+    "b": "Janie",
+    "w": 13
+   },
+   {
+    "a": "Ellen",
+    "b": "Rachel",
+    "w": 13
+   },
+   {
+    "a": "Beth",
+    "b": "Rachel",
+    "w": 13
+   },
+   {
+    "a": "Pinky",
+    "b": "Rachel",
+    "w": 13
+   },
+   {
+    "a": "Elson",
+    "b": "Janie",
+    "w": 12
+   },
+   {
+    "a": "Janie",
+    "b": "Welsch",
+    "w": 10
+   },
+   {
+    "a": "Elson",
+    "b": "Pinky",
+    "w": 10
+   },
+   {
+    "a": "Ellen",
+    "b": "Pinky",
+    "w": 9
+   },
+   {
+    "a": "Beth",
+    "b": "Pinky",
+    "w": 9
+   },
+   {
+    "a": "Sport",
+    "b": "Welsch",
+    "w": 8
+   },
+   {
+    "a": "Marion",
+    "b": "Welsch",
+    "w": 6
+   },
+   {
+    "a": "Golly",
+    "b": "Janie",
+    "w": 6
+   },
+   {
+    "a": "Waldenstein",
+    "b": "Welsch",
+    "w": 6
+   },
+   {
+    "a": "Ellen",
+    "b": "Elson",
+    "w": 6
+   },
+   {
+    "a": "Beth",
+    "b": "Elson",
+    "w": 6
+   },
+   {
+    "a": "Elson",
+    "b": "Rachel",
+    "w": 6
+   },
+   {
+    "a": "Elson",
+    "b": "Welsch",
+    "w": 6
+   },
+   {
+    "a": "Ellen",
+    "b": "Welsch",
+    "w": 4
+   },
+   {
+    "a": "Beth",
+    "b": "Welsch",
+    "w": 4
+   },
+   {
+    "a": "Rachel",
+    "b": "Welsch",
+    "w": 3
+   },
+   {
+    "a": "Pinky",
+    "b": "Welsch",
+    "w": 3
+   }
+  ],
+  "slices": 10,
+  "method": "The most-named proper nouns in HathiTrust's per-page word counts (can include places). Two are linked when named on the same page 3+ times. Columns are tenths of the book."
+ }
+}

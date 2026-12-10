@@ -1,0 +1,851 @@
+{
+ "slug": "words-with-power",
+ "source": {
+  "name": "HathiTrust",
+  "id": "mdp.39015019555716",
+  "title": "Words with power : being a second study of \"the Bible and literature\" /",
+  "url": "https://babel.hathitrust.org/cgi/pt?id=mdp.39015019555716",
+  "edition": "1990"
+ },
+ "method": "word-counts",
+ "auto": true,
+ "role": "page",
+ "label": null,
+ "words": 112530,
+ "sentences": 4352,
+ "pages": 361,
+ "hours_silent": 7.5,
+ "hours_aloud": 12.5,
+ "difficulty": {
+  "fk_grade": 13.3,
+  "words_per_sentence": 25.9,
+  "median_sentence": null,
+  "long_sentence_share": null,
+  "syllables_per_word": 1.59
+ },
+ "dialogue_share": null,
+ "generated": "2026-12-10",
+ "vocabulary": {
+  "unique_words": 9909,
+  "ttr_1000": 0.446,
+  "rare_share": 0.0404,
+  "distinctive": [
+   {
+    "w": "kerygma",
+    "n": 17
+   },
+   {
+    "w": "unfallen",
+    "n": 10
+   },
+   {
+    "w": "purgatorial",
+    "n": 24
+   },
+   {
+    "w": "levirate",
+    "n": 9
+   },
+   {
+    "w": "overthought",
+    "n": 8
+   },
+   {
+    "w": "dialectic",
+    "n": 38
+   },
+   {
+    "w": "mundi",
+    "n": 29
+   },
+   {
+    "w": "metaphorical",
+    "n": 79
+   },
+   {
+    "w": "demonic",
+    "n": 79
+   },
+   {
+    "w": "rationalizing",
+    "n": 9
+   },
+   {
+    "w": "symbolized",
+    "n": 21
+   },
+   {
+    "w": "discursive",
+    "n": 10
+   },
+   {
+    "w": "mythologies",
+    "n": 9
+   },
+   {
+    "w": "symbolically",
+    "n": 24
+   },
+   {
+    "w": "metaphors",
+    "n": 43
+   },
+   {
+    "w": "dialectical",
+    "n": 12
+   },
+   {
+    "w": "mythical",
+    "n": 69
+   },
+   {
+    "w": "affinities",
+    "n": 11
+   },
+   {
+    "w": "metaphor",
+    "n": 120
+   },
+   {
+    "w": "cyclical",
+    "n": 31
+   },
+   {
+    "w": "ascendancy",
+    "n": 16
+   },
+   {
+    "w": "mythos",
+    "n": 12
+   },
+   {
+    "w": "imaginative",
+    "n": 56
+   },
+   {
+    "w": "mythological",
+    "n": 21
+   }
+  ],
+  "words_to_know": [
+   {
+    "w": "metaphorical",
+    "n": 79
+   },
+   {
+    "w": "metaphors",
+    "n": 43
+   },
+   {
+    "w": "dialectic",
+    "n": 38
+   },
+   {
+    "w": "cyclical",
+    "n": 31
+   },
+   {
+    "w": "mundi",
+    "n": 29
+   },
+   {
+    "w": "prophetic",
+    "n": 25
+   },
+   {
+    "w": "symbolically",
+    "n": 24
+   },
+   {
+    "w": "symbolized",
+    "n": 21
+   },
+   {
+    "w": "mythological",
+    "n": 21
+   },
+   {
+    "w": "ladders",
+    "n": 20
+   },
+   {
+    "w": "metaphorically",
+    "n": 16
+   },
+   {
+    "w": "ascendancy",
+    "n": 16
+   },
+   {
+    "w": "anxieties",
+    "n": 16
+   },
+   {
+    "w": "totality",
+    "n": 15
+   },
+   {
+    "w": "repressed",
+    "n": 14
+   },
+   {
+    "w": "nothingness",
+    "n": 13
+   },
+   {
+    "w": "allegory",
+    "n": 13
+   },
+   {
+    "w": "purgatory",
+    "n": 12
+   },
+   {
+    "w": "mythos",
+    "n": 12
+   },
+   {
+    "w": "dialectical",
+    "n": 12
+   },
+   {
+    "w": "conceptions",
+    "n": 12
+   },
+   {
+    "w": "hierarchical",
+    "n": 11
+   },
+   {
+    "w": "descends",
+    "n": 11
+   },
+   {
+    "w": "cosmology",
+    "n": 11
+   },
+   {
+    "w": "circumference",
+    "n": 11
+   },
+   {
+    "w": "analogies",
+    "n": 11
+   },
+   {
+    "w": "affinities",
+    "n": 11
+   },
+   {
+    "w": "parable",
+    "n": 10
+   },
+   {
+    "w": "metamorphosis",
+    "n": 10
+   },
+   {
+    "w": "intelligible",
+    "n": 10
+   }
+  ]
+ },
+ "arc": {
+  "points": [
+   -0.598,
+   -0.601,
+   -0.605,
+   -0.598,
+   -0.599,
+   -0.576,
+   -0.512,
+   -0.476,
+   -0.456,
+   -0.502,
+   -0.424,
+   -0.321,
+   -0.187,
+   -0.068,
+   0.024,
+   0.042,
+   0.093,
+   0.099,
+   0.109,
+   0.074,
+   0.021,
+   -0.042,
+   -0.048,
+   -0.024,
+   0.003,
+   -0.007,
+   0.083,
+   0.206,
+   0.289,
+   0.307,
+   0.302,
+   0.28,
+   0.301,
+   0.382,
+   0.543,
+   0.616,
+   0.652,
+   0.641,
+   0.738,
+   0.815,
+   0.875,
+   0.909,
+   0.933,
+   0.873,
+   0.842,
+   0.851,
+   0.971,
+   1.061,
+   1.178,
+   1.287,
+   1.377,
+   1.392,
+   1.416,
+   1.518,
+   1.621,
+   1.743,
+   1.813,
+   1.823,
+   1.806,
+   1.729,
+   1.674,
+   1.713,
+   1.511,
+   1.233,
+   0.822,
+   0.406,
+   0.06,
+   -0.268,
+   -0.524,
+   -0.741,
+   -1.113,
+   -1.233,
+   -1.337,
+   -1.458,
+   -1.52,
+   -1.573,
+   -1.57,
+   -1.585,
+   -1.613,
+   -1.596,
+   -1.69,
+   -1.708,
+   -1.619,
+   -1.517,
+   -1.464,
+   -1.484,
+   -1.483,
+   -1.429,
+   -1.272,
+   -1.058,
+   -0.878,
+   -0.697,
+   -0.568,
+   -0.437,
+   -0.251,
+   -0.074,
+   0.033,
+   0.086,
+   0.105,
+   0.122
+  ],
+  "chapter_marks": [],
+  "method": "VADER word sentiment on each page's word counts (no text), 100 equal slices, smoothed, z-scored"
+ },
+ "cast": {
+  "nodes": [
+   {
+    "id": "Bible",
+    "mentions": 173,
+    "first_chapter": 1,
+    "by_chapter": [
+     38,
+     8,
+     4,
+     53,
+     23,
+     7,
+     13,
+     7,
+     9,
+     11
+    ]
+   },
+   {
+    "id": "Testament",
+    "mentions": 105,
+    "first_chapter": 1,
+    "by_chapter": [
+     1,
+     3,
+     1,
+     17,
+     23,
+     8,
+     11,
+     17,
+     13,
+     11
+    ]
+   },
+   {
+    "id": "Blake",
+    "mentions": 66,
+    "first_chapter": 2,
+    "by_chapter": [
+     0,
+     2,
+     4,
+     1,
+     2,
+     3,
+     7,
+     23,
+     4,
+     20
+    ]
+   },
+   {
+    "id": "John",
+    "mentions": 65,
+    "first_chapter": 1,
+    "by_chapter": [
+     1,
+     1,
+     1,
+     13,
+     4,
+     6,
+     9,
+     6,
+     3,
+     21
+    ]
+   },
+   {
+    "id": "Genesis",
+    "mentions": 62,
+    "first_chapter": 2,
+    "by_chapter": [
+     0,
+     1,
+     2,
+     4,
+     11,
+     4,
+     14,
+     6,
+     14,
+     6
+    ]
+   },
+   {
+    "id": "Dante",
+    "mentions": 59,
+    "first_chapter": 1,
+    "by_chapter": [
+     3,
+     5,
+     0,
+     2,
+     3,
+     16,
+     2,
+     5,
+     3,
+     20
+    ]
+   },
+   {
+    "id": "Yeats",
+    "mentions": 56,
+    "first_chapter": 1,
+    "by_chapter": [
+     1,
+     2,
+     1,
+     1,
+     9,
+     7,
+     3,
+     7,
+     8,
+     17
+    ]
+   },
+   {
+    "id": "Plato",
+    "mentions": 42,
+    "first_chapter": 1,
+    "by_chapter": [
+     8,
+     8,
+     2,
+     2,
+     3,
+     1,
+     5,
+     0,
+     1,
+     12
+    ]
+   },
+   {
+    "id": "Milton",
+    "mentions": 42,
+    "first_chapter": 2,
+    "by_chapter": [
+     0,
+     1,
+     2,
+     2,
+     4,
+     4,
+     6,
+     3,
+     6,
+     14
+    ]
+   },
+   {
+    "id": "Eliot",
+    "mentions": 35,
+    "first_chapter": 1,
+    "by_chapter": [
+     1,
+     0,
+     2,
+     5,
+     1,
+     11,
+     0,
+     1,
+     4,
+     10
+    ]
+   },
+   {
+    "id": "Paul",
+    "mentions": 35,
+    "first_chapter": 4,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     8,
+     8,
+     6,
+     3,
+     1,
+     3,
+     6
+    ]
+   },
+   {
+    "id": "Jacob",
+    "mentions": 34,
+    "first_chapter": 4,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     2,
+     10,
+     9,
+     4,
+     4,
+     2,
+     3
+    ]
+   }
+  ],
+  "edges": [
+   {
+    "a": "Bible",
+    "b": "Testament",
+    "w": 28
+   },
+   {
+    "a": "Bible",
+    "b": "Genesis",
+    "w": 15
+   },
+   {
+    "a": "John",
+    "b": "Testament",
+    "w": 14
+   },
+   {
+    "a": "Paul",
+    "b": "Testament",
+    "w": 14
+   },
+   {
+    "a": "Bible",
+    "b": "Blake",
+    "w": 12
+   },
+   {
+    "a": "Bible",
+    "b": "John",
+    "w": 11
+   },
+   {
+    "a": "John",
+    "b": "Yeats",
+    "w": 11
+   },
+   {
+    "a": "John",
+    "b": "Paul",
+    "w": 11
+   },
+   {
+    "a": "Genesis",
+    "b": "Testament",
+    "w": 11
+   },
+   {
+    "a": "Bible",
+    "b": "Plato",
+    "w": 9
+   },
+   {
+    "a": "Bible",
+    "b": "Eliot",
+    "w": 9
+   },
+   {
+    "a": "Bible",
+    "b": "Paul",
+    "w": 9
+   },
+   {
+    "a": "Genesis",
+    "b": "Jacob",
+    "w": 9
+   },
+   {
+    "a": "Blake",
+    "b": "Testament",
+    "w": 8
+   },
+   {
+    "a": "Bible",
+    "b": "Dante",
+    "w": 8
+   },
+   {
+    "a": "Dante",
+    "b": "Testament",
+    "w": 8
+   },
+   {
+    "a": "Eliot",
+    "b": "John",
+    "w": 8
+   },
+   {
+    "a": "Dante",
+    "b": "Yeats",
+    "w": 8
+   },
+   {
+    "a": "Bible",
+    "b": "Milton",
+    "w": 8
+   },
+   {
+    "a": "Blake",
+    "b": "Dante",
+    "w": 7
+   },
+   {
+    "a": "Blake",
+    "b": "Eliot",
+    "w": 7
+   },
+   {
+    "a": "Testament",
+    "b": "Yeats",
+    "w": 7
+   },
+   {
+    "a": "John",
+    "b": "Milton",
+    "w": 7
+   },
+   {
+    "a": "John",
+    "b": "Plato",
+    "w": 6
+   },
+   {
+    "a": "Dante",
+    "b": "Milton",
+    "w": 6
+   },
+   {
+    "a": "Bible",
+    "b": "Jacob",
+    "w": 6
+   },
+   {
+    "a": "Plato",
+    "b": "Testament",
+    "w": 6
+   },
+   {
+    "a": "Blake",
+    "b": "Yeats",
+    "w": 6
+   },
+   {
+    "a": "Blake",
+    "b": "Milton",
+    "w": 6
+   },
+   {
+    "a": "Paul",
+    "b": "Plato",
+    "w": 5
+   },
+   {
+    "a": "Genesis",
+    "b": "Yeats",
+    "w": 5
+   },
+   {
+    "a": "Bible",
+    "b": "Yeats",
+    "w": 5
+   },
+   {
+    "a": "Genesis",
+    "b": "Milton",
+    "w": 5
+   },
+   {
+    "a": "Milton",
+    "b": "Testament",
+    "w": 5
+   },
+   {
+    "a": "Jacob",
+    "b": "Plato",
+    "w": 5
+   },
+   {
+    "a": "Jacob",
+    "b": "John",
+    "w": 5
+   },
+   {
+    "a": "Dante",
+    "b": "John",
+    "w": 5
+   },
+   {
+    "a": "Dante",
+    "b": "Eliot",
+    "w": 5
+   },
+   {
+    "a": "Eliot",
+    "b": "Yeats",
+    "w": 5
+   },
+   {
+    "a": "Blake",
+    "b": "John",
+    "w": 5
+   },
+   {
+    "a": "Eliot",
+    "b": "Paul",
+    "w": 4
+   },
+   {
+    "a": "Jacob",
+    "b": "Testament",
+    "w": 4
+   },
+   {
+    "a": "Dante",
+    "b": "Plato",
+    "w": 4
+   },
+   {
+    "a": "Dante",
+    "b": "Paul",
+    "w": 4
+   },
+   {
+    "a": "Genesis",
+    "b": "Plato",
+    "w": 4
+   },
+   {
+    "a": "Blake",
+    "b": "Genesis",
+    "w": 4
+   },
+   {
+    "a": "Dante",
+    "b": "Jacob",
+    "w": 4
+   },
+   {
+    "a": "Jacob",
+    "b": "Yeats",
+    "w": 4
+   },
+   {
+    "a": "Eliot",
+    "b": "Jacob",
+    "w": 4
+   },
+   {
+    "a": "Eliot",
+    "b": "Plato",
+    "w": 3
+   },
+   {
+    "a": "Eliot",
+    "b": "Testament",
+    "w": 3
+   },
+   {
+    "a": "Eliot",
+    "b": "Milton",
+    "w": 3
+   },
+   {
+    "a": "Paul",
+    "b": "Yeats",
+    "w": 3
+   },
+   {
+    "a": "Milton",
+    "b": "Plato",
+    "w": 3
+   },
+   {
+    "a": "Blake",
+    "b": "Jacob",
+    "w": 3
+   },
+   {
+    "a": "Plato",
+    "b": "Yeats",
+    "w": 3
+   }
+  ],
+  "slices": 10,
+  "method": "The most-named proper nouns in HathiTrust's per-page word counts (can include places). Two are linked when named on the same page 3+ times. Columns are tenths of the book."
+ }
+}

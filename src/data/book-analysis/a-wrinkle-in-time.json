@@ -1,0 +1,680 @@
+{
+ "slug": "a-wrinkle-in-time",
+ "source": {
+  "name": "HathiTrust",
+  "id": "pst.000027212882",
+  "title": "A wrinkle in time /",
+  "url": "https://babel.hathitrust.org/cgi/pt?id=pst.000027212882",
+  "edition": "1962"
+ },
+ "method": "word-counts",
+ "auto": true,
+ "role": "page",
+ "label": null,
+ "words": 50846,
+ "sentences": 5255,
+ "pages": 229,
+ "hours_silent": 3.4,
+ "hours_aloud": 5.6,
+ "difficulty": {
+  "fk_grade": 3.5,
+  "words_per_sentence": 9.7,
+  "median_sentence": null,
+  "long_sentence_share": null,
+  "syllables_per_word": 1.3
+ },
+ "dialogue_share": null,
+ "generated": "2026-12-10",
+ "vocabulary": {
+  "unique_words": 4887,
+  "ttr_1000": 0.38,
+  "rare_share": 0.0334,
+  "distinctive": [
+   {
+    "w": "yyou",
+    "n": 18
+   },
+   {
+    "w": "tesser",
+    "n": 10
+   },
+   {
+    "w": "tesseract",
+    "n": 15
+   },
+   {
+    "w": "murmured",
+    "n": 13
+   },
+   {
+    "w": "pulsing",
+    "n": 12
+   },
+   {
+    "w": "sighed",
+    "n": 20
+   },
+   {
+    "w": "spectacles",
+    "n": 17
+   },
+   {
+    "w": "tramp",
+    "n": 18
+   },
+   {
+    "w": "nothingness",
+    "n": 9
+   },
+   {
+    "w": "tentacles",
+    "n": 12
+   },
+   {
+    "w": "faintly",
+    "n": 8
+   },
+   {
+    "w": "nodded",
+    "n": 17
+   },
+   {
+    "w": "tingling",
+    "n": 8
+   },
+   {
+    "w": "whispered",
+    "n": 15
+   },
+   {
+    "w": "anyhow",
+    "n": 14
+   },
+   {
+    "w": "beasts",
+    "n": 21
+   },
+   {
+    "w": "screamed",
+    "n": 16
+   },
+   {
+    "w": "attic",
+    "n": 13
+   },
+   {
+    "w": "shouted",
+    "n": 17
+   },
+   {
+    "w": "kitten",
+    "n": 12
+   },
+   {
+    "w": "barking",
+    "n": 8
+   },
+   {
+    "w": "moonlight",
+    "n": 10
+   },
+   {
+    "w": "cried",
+    "n": 37
+   },
+   {
+    "w": "swiftly",
+    "n": 8
+   }
+  ],
+  "words_to_know": [
+   {
+    "w": "sighed",
+    "n": 20
+   },
+   {
+    "w": "tramp",
+    "n": 18
+   },
+   {
+    "w": "spectacles",
+    "n": 17
+   },
+   {
+    "w": "tesseract",
+    "n": 15
+   },
+   {
+    "w": "murmured",
+    "n": 13
+   },
+   {
+    "w": "tentacles",
+    "n": 12
+   },
+   {
+    "w": "pulsing",
+    "n": 12
+   },
+   {
+    "w": "nothingness",
+    "n": 9
+   },
+   {
+    "w": "tingling",
+    "n": 8
+   },
+   {
+    "w": "faintly",
+    "n": 8
+   },
+   {
+    "w": "trembling",
+    "n": 7
+   },
+   {
+    "w": "giggled",
+    "n": 7
+   },
+   {
+    "w": "gasped",
+    "n": 7
+   },
+   {
+    "w": "shone",
+    "n": 6
+   },
+   {
+    "w": "shimmer",
+    "n": 6
+   },
+   {
+    "w": "dears",
+    "n": 6
+   },
+   {
+    "w": "coldness",
+    "n": 6
+   },
+   {
+    "w": "cloven",
+    "n": 6
+   },
+   {
+    "w": "anxiously",
+    "n": 6
+   },
+   {
+    "w": "scarves",
+    "n": 5
+   },
+   {
+    "w": "quivering",
+    "n": 5
+   },
+   {
+    "w": "quilt",
+    "n": 5
+   },
+   {
+    "w": "nervously",
+    "n": 5
+   },
+   {
+    "w": "intoned",
+    "n": 5
+   },
+   {
+    "w": "freckles",
+    "n": 5
+   },
+   {
+    "w": "flicker",
+    "n": 5
+   },
+   {
+    "w": "bruise",
+    "n": 5
+   },
+   {
+    "w": "blinked",
+    "n": 5
+   },
+   {
+    "w": "triumphantly",
+    "n": 4
+   },
+   {
+    "w": "trembled",
+    "n": 4
+   }
+  ]
+ },
+ "arc": {
+  "points": [
+   -0.211,
+   -0.257,
+   -0.2,
+   -0.169,
+   -0.141,
+   -0.095,
+   -0.188,
+   -0.271,
+   -0.323,
+   -0.303,
+   -0.232,
+   -0.196,
+   -0.124,
+   -0.025,
+   0.186,
+   0.479,
+   0.748,
+   0.961,
+   1.011,
+   1.043,
+   0.991,
+   0.959,
+   0.952,
+   0.844,
+   0.733,
+   0.711,
+   0.761,
+   0.951,
+   1.11,
+   1.304,
+   1.408,
+   1.409,
+   1.408,
+   1.351,
+   1.286,
+   1.192,
+   1.059,
+   0.951,
+   0.853,
+   0.805,
+   0.773,
+   0.779,
+   0.806,
+   0.829,
+   0.851,
+   0.848,
+   0.837,
+   0.821,
+   0.775,
+   0.788,
+   0.747,
+   0.724,
+   0.63,
+   0.497,
+   0.378,
+   0.286,
+   0.191,
+   0.122,
+   -0.038,
+   -0.138,
+   -0.272,
+   -0.4,
+   -0.508,
+   -0.673,
+   -0.884,
+   -1.095,
+   -1.297,
+   -1.477,
+   -1.658,
+   -1.823,
+   -1.965,
+   -2.083,
+   -2.131,
+   -2.18,
+   -2.227,
+   -2.278,
+   -2.184,
+   -2.084,
+   -1.925,
+   -1.733,
+   -1.523,
+   -1.301,
+   -1.005,
+   -0.689,
+   -0.408,
+   -0.23,
+   -0.109,
+   -0.089,
+   -0.125,
+   -0.147,
+   -0.139,
+   -0.143,
+   -0.099,
+   0.007,
+   0.089,
+   0.226,
+   0.332,
+   0.504,
+   0.675,
+   0.815
+  ],
+  "chapter_marks": [],
+  "method": "VADER word sentiment on each page's word counts (no text), 100 equal slices, smoothed, z-scored"
+ },
+ "cast": {
+  "nodes": [
+   {
+    "id": "Meg",
+    "mentions": 642,
+    "first_chapter": 1,
+    "by_chapter": [
+     60,
+     78,
+     84,
+     58,
+     51,
+     56,
+     83,
+     51,
+     56,
+     65
+    ]
+   },
+   {
+    "id": "Charles",
+    "mentions": 511,
+    "first_chapter": 1,
+    "by_chapter": [
+     52,
+     54,
+     36,
+     37,
+     40,
+     65,
+     110,
+     58,
+     16,
+     43
+    ]
+   },
+   {
+    "id": "Wallace",
+    "mentions": 340,
+    "first_chapter": 1,
+    "by_chapter": [
+     36,
+     39,
+     24,
+     22,
+     35,
+     43,
+     68,
+     32,
+     13,
+     28
+    ]
+   },
+   {
+    "id": "Calvin",
+    "mentions": 332,
+    "first_chapter": 2,
+    "by_chapter": [
+     0,
+     34,
+     55,
+     31,
+     29,
+     28,
+     66,
+     39,
+     31,
+     19
+    ]
+   },
+   {
+    "id": "Whatsit",
+    "mentions": 256,
+    "first_chapter": 1,
+    "by_chapter": [
+     25,
+     16,
+     25,
+     64,
+     53,
+     5,
+     7,
+     3,
+     9,
+     49
+    ]
+   },
+   {
+    "id": "Murry",
+    "mentions": 120,
+    "first_chapter": 1,
+    "by_chapter": [
+     32,
+     16,
+     15,
+     2,
+     2,
+     0,
+     4,
+     18,
+     15,
+     16
+    ]
+   },
+   {
+    "id": "Camazotz",
+    "mentions": 49,
+    "first_chapter": 5,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     0,
+     4,
+     3,
+     6,
+     17,
+     11,
+     8
+    ]
+   },
+   {
+    "id": "Fortinbras",
+    "mentions": 27,
+    "first_chapter": 1,
+    "by_chapter": [
+     14,
+     12,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     1
+    ]
+   },
+   {
+    "id": "Jenkins",
+    "mentions": 15,
+    "first_chapter": 2,
+    "by_chapter": [
+     0,
+     11,
+     0,
+     0,
+     0,
+     2,
+     1,
+     0,
+     1,
+     0
+    ]
+   }
+  ],
+  "edges": [
+   {
+    "a": "Charles",
+    "b": "Meg",
+    "w": 152
+   },
+   {
+    "a": "Charles",
+    "b": "Wallace",
+    "w": 140
+   },
+   {
+    "a": "Meg",
+    "b": "Wallace",
+    "w": 133
+   },
+   {
+    "a": "Calvin",
+    "b": "Meg",
+    "w": 129
+   },
+   {
+    "a": "Calvin",
+    "b": "Charles",
+    "w": 110
+   },
+   {
+    "a": "Calvin",
+    "b": "Wallace",
+    "w": 97
+   },
+   {
+    "a": "Meg",
+    "b": "Whatsit",
+    "w": 86
+   },
+   {
+    "a": "Charles",
+    "b": "Whatsit",
+    "w": 68
+   },
+   {
+    "a": "Meg",
+    "b": "Murry",
+    "w": 59
+   },
+   {
+    "a": "Wallace",
+    "b": "Whatsit",
+    "w": 58
+   },
+   {
+    "a": "Calvin",
+    "b": "Whatsit",
+    "w": 52
+   },
+   {
+    "a": "Charles",
+    "b": "Murry",
+    "w": 47
+   },
+   {
+    "a": "Murry",
+    "b": "Wallace",
+    "w": 38
+   },
+   {
+    "a": "Calvin",
+    "b": "Murry",
+    "w": 35
+   },
+   {
+    "a": "Camazotz",
+    "b": "Meg",
+    "w": 32
+   },
+   {
+    "a": "Camazotz",
+    "b": "Charles",
+    "w": 24
+   },
+   {
+    "a": "Murry",
+    "b": "Whatsit",
+    "w": 22
+   },
+   {
+    "a": "Camazotz",
+    "b": "Wallace",
+    "w": 21
+   },
+   {
+    "a": "Calvin",
+    "b": "Camazotz",
+    "w": 21
+   },
+   {
+    "a": "Fortinbras",
+    "b": "Meg",
+    "w": 15
+   },
+   {
+    "a": "Charles",
+    "b": "Fortinbras",
+    "w": 14
+   },
+   {
+    "a": "Fortinbras",
+    "b": "Murry",
+    "w": 12
+   },
+   {
+    "a": "Fortinbras",
+    "b": "Wallace",
+    "w": 12
+   },
+   {
+    "a": "Camazotz",
+    "b": "Whatsit",
+    "w": 12
+   },
+   {
+    "a": "Camazotz",
+    "b": "Murry",
+    "w": 11
+   },
+   {
+    "a": "Jenkins",
+    "b": "Meg",
+    "w": 8
+   },
+   {
+    "a": "Fortinbras",
+    "b": "Whatsit",
+    "w": 6
+   },
+   {
+    "a": "Charles",
+    "b": "Jenkins",
+    "w": 6
+   },
+   {
+    "a": "Calvin",
+    "b": "Fortinbras",
+    "w": 6
+   },
+   {
+    "a": "Jenkins",
+    "b": "Wallace",
+    "w": 5
+   },
+   {
+    "a": "Calvin",
+    "b": "Jenkins",
+    "w": 4
+   },
+   {
+    "a": "Jenkins",
+    "b": "Whatsit",
+    "w": 3
+   }
+  ],
+  "slices": 10,
+  "method": "The most-named proper nouns in HathiTrust's per-page word counts (can include places). Two are linked when named on the same page 3+ times. Columns are tenths of the book."
+ }
+}

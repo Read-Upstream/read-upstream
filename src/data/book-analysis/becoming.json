@@ -1,0 +1,816 @@
+{
+ "slug": "becoming",
+ "source": {
+  "name": "HathiTrust",
+  "id": "ucbk.ark:/28722/h2tb0xx7p",
+  "title": "Becoming /",
+  "url": "https://babel.hathitrust.org/cgi/pt?id=ucbk.ark:/28722/h2tb0xx7p",
+  "edition": "2018"
+ },
+ "method": "word-counts",
+ "auto": true,
+ "role": "page",
+ "label": null,
+ "words": 166035,
+ "sentences": 8719,
+ "pages": 473,
+ "hours_silent": 11.1,
+ "hours_aloud": 18.4,
+ "difficulty": {
+  "fk_grade": 8.6,
+  "words_per_sentence": 19.0,
+  "median_sentence": null,
+  "long_sentence_share": null,
+  "syllables_per_word": 1.42
+ },
+ "dialogue_share": null,
+ "generated": "2026-12-10",
+ "vocabulary": {
+  "unique_words": 12917,
+  "ttr_1000": 0.471,
+  "rare_share": 0.023,
+  "distinctive": [
+   {
+    "w": "motorcade",
+    "n": 15
+   },
+   {
+    "w": "butlers",
+    "n": 9
+   },
+   {
+    "w": "caucuses",
+    "n": 8
+   },
+   {
+    "w": "normalcy",
+    "n": 8
+   },
+   {
+    "w": "staffers",
+    "n": 19
+   },
+   {
+    "w": "mattered",
+    "n": 33
+   },
+   {
+    "w": "lightness",
+    "n": 9
+   },
+   {
+    "w": "backseat",
+    "n": 10
+   },
+   {
+    "w": "spouses",
+    "n": 20
+   },
+   {
+    "w": "organizer",
+    "n": 19
+   },
+   {
+    "w": "aunts",
+    "n": 8
+   },
+   {
+    "w": "evenings",
+    "n": 21
+   },
+   {
+    "w": "inauguration",
+    "n": 18
+   },
+   {
+    "w": "afternoons",
+    "n": 9
+   },
+   {
+    "w": "campaigning",
+    "n": 20
+   },
+   {
+    "w": "downstairs",
+    "n": 25
+   },
+   {
+    "w": "dinners",
+    "n": 15
+   },
+   {
+    "w": "candidacy",
+    "n": 11
+   },
+   {
+    "w": "onstage",
+    "n": 12
+   },
+   {
+    "w": "advisers",
+    "n": 16
+   },
+   {
+    "w": "gaze",
+    "n": 20
+   },
+   {
+    "w": "blooming",
+    "n": 8
+   },
+   {
+    "w": "hugged",
+    "n": 10
+   },
+   {
+    "w": "dorm",
+    "n": 14
+   }
+  ],
+  "words_to_know": [
+   {
+    "w": "staffers",
+    "n": 19
+   },
+   {
+    "w": "motorcade",
+    "n": 15
+   },
+   {
+    "w": "backseat",
+    "n": 10
+   },
+   {
+    "w": "lightness",
+    "n": 9
+   },
+   {
+    "w": "butlers",
+    "n": 9
+   },
+   {
+    "w": "afternoons",
+    "n": 9
+   },
+   {
+    "w": "normalcy",
+    "n": 8
+   },
+   {
+    "w": "caucuses",
+    "n": 8
+   },
+   {
+    "w": "aunts",
+    "n": 8
+   },
+   {
+    "w": "tending",
+    "n": 7
+   },
+   {
+    "w": "swerve",
+    "n": 7
+   },
+   {
+    "w": "stoop",
+    "n": 7
+   },
+   {
+    "w": "stairwell",
+    "n": 7
+   },
+   {
+    "w": "memos",
+    "n": 7
+   },
+   {
+    "w": "dutifully",
+    "n": 7
+   },
+   {
+    "w": "buzzed",
+    "n": 7
+   },
+   {
+    "w": "ushered",
+    "n": 6
+   },
+   {
+    "w": "trailed",
+    "n": 6
+   },
+   {
+    "w": "strewn",
+    "n": 6
+   },
+   {
+    "w": "relished",
+    "n": 6
+   },
+   {
+    "w": "pundits",
+    "n": 6
+   },
+   {
+    "w": "pediatrician",
+    "n": 6
+   },
+   {
+    "w": "outings",
+    "n": 6
+   },
+   {
+    "w": "nonprofits",
+    "n": 6
+   },
+   {
+    "w": "invisibility",
+    "n": 6
+   },
+   {
+    "w": "gratifying",
+    "n": 6
+   },
+   {
+    "w": "frustrations",
+    "n": 6
+   },
+   {
+    "w": "faraway",
+    "n": 6
+   },
+   {
+    "w": "energizing",
+    "n": 6
+   },
+   {
+    "w": "demoralizing",
+    "n": 6
+   }
+  ]
+ },
+ "arc": {
+  "points": [
+   -0.477,
+   -0.702,
+   -0.883,
+   -0.97,
+   -1.046,
+   -1.351,
+   -1.283,
+   -1.167,
+   -0.94,
+   -0.511,
+   -0.068,
+   0.431,
+   0.838,
+   1.217,
+   1.545,
+   1.701,
+   1.744,
+   1.69,
+   1.497,
+   1.335,
+   1.163,
+   1.01,
+   0.875,
+   0.737,
+   0.54,
+   0.35,
+   0.189,
+   -0.035,
+   -0.274,
+   -0.601,
+   -0.785,
+   -0.924,
+   -1.011,
+   -0.968,
+   -0.731,
+   -0.467,
+   -0.135,
+   0.196,
+   0.554,
+   0.687,
+   0.768,
+   0.856,
+   0.866,
+   0.696,
+   0.422,
+   0.173,
+   -0.085,
+   -0.23,
+   -0.235,
+   -0.15,
+   -0.117,
+   -0.152,
+   -0.102,
+   0.047,
+   0.104,
+   0.05,
+   -0.093,
+   -0.306,
+   -0.603,
+   -0.885,
+   -0.962,
+   -1.015,
+   -1.071,
+   -0.934,
+   -0.527,
+   -0.143,
+   0.31,
+   0.798,
+   1.294,
+   1.61,
+   1.766,
+   1.957,
+   1.856,
+   1.574,
+   1.279,
+   0.969,
+   0.664,
+   0.329,
+   -0.038,
+   -0.276,
+   -0.699,
+   -0.892,
+   -1.089,
+   -1.189,
+   -1.302,
+   -1.553,
+   -1.734,
+   -1.832,
+   -1.924,
+   -1.788,
+   -1.624,
+   -1.287,
+   -0.985,
+   -0.692,
+   -0.143,
+   0.386,
+   0.705,
+   1.072,
+   1.412,
+   1.723
+  ],
+  "chapter_marks": [],
+  "method": "VADER word sentiment on each page's word counts (no text), 100 equal slices, smoothed, z-scored"
+ },
+ "cast": {
+  "nodes": [
+   {
+    "id": "Barack",
+    "mentions": 862,
+    "first_chapter": 1,
+    "by_chapter": [
+     4,
+     1,
+     102,
+     86,
+     118,
+     153,
+     116,
+     98,
+     93,
+     91
+    ]
+   },
+   {
+    "id": "Chicago",
+    "mentions": 196,
+    "first_chapter": 1,
+    "by_chapter": [
+     21,
+     18,
+     20,
+     40,
+     29,
+     25,
+     13,
+     7,
+     8,
+     15
+    ]
+   },
+   {
+    "id": "Malia",
+    "mentions": 183,
+    "first_chapter": 1,
+    "by_chapter": [
+     2,
+     0,
+     0,
+     0,
+     29,
+     28,
+     43,
+     16,
+     27,
+     38
+    ]
+   },
+   {
+    "id": "Craig",
+    "mentions": 145,
+    "first_chapter": 1,
+    "by_chapter": [
+     58,
+     33,
+     13,
+     17,
+     4,
+     5,
+     7,
+     4,
+     3,
+     1
+    ]
+   },
+   {
+    "id": "Sasha",
+    "mentions": 140,
+    "first_chapter": 1,
+    "by_chapter": [
+     2,
+     0,
+     0,
+     0,
+     13,
+     26,
+     33,
+     15,
+     33,
+     18
+    ]
+   },
+   {
+    "id": "Obama",
+    "mentions": 77,
+    "first_chapter": 1,
+    "by_chapter": [
+     3,
+     1,
+     6,
+     3,
+     3,
+     13,
+     8,
+     5,
+     3,
+     32
+    ]
+   },
+   {
+    "id": "Washington",
+    "mentions": 76,
+    "first_chapter": 2,
+    "by_chapter": [
+     0,
+     1,
+     2,
+     19,
+     3,
+     9,
+     8,
+     9,
+     10,
+     15
+    ]
+   },
+   {
+    "id": "Princeton",
+    "mentions": 64,
+    "first_chapter": 1,
+    "by_chapter": [
+     1,
+     32,
+     15,
+     4,
+     1,
+     2,
+     2,
+     2,
+     2,
+     3
+    ]
+   },
+   {
+    "id": "Robbie",
+    "mentions": 60,
+    "first_chapter": 1,
+    "by_chapter": [
+     44,
+     3,
+     7,
+     1,
+     0,
+     3,
+     0,
+     0,
+     2,
+     0
+    ]
+   },
+   {
+    "id": "Suzanne",
+    "mentions": 55,
+    "first_chapter": 2,
+    "by_chapter": [
+     0,
+     16,
+     24,
+     11,
+     1,
+     3,
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "id": "Avenue",
+    "mentions": 53,
+    "first_chapter": 1,
+    "by_chapter": [
+     5,
+     9,
+     6,
+     9,
+     4,
+     3,
+     2,
+     7,
+     5,
+     3
+    ]
+   },
+   {
+    "id": "Valerie",
+    "mentions": 45,
+    "first_chapter": 4,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     24,
+     6,
+     6,
+     3,
+     0,
+     4,
+     2
+    ]
+   }
+  ],
+  "edges": [
+   {
+    "a": "Barack",
+    "b": "Malia",
+    "w": 95
+   },
+   {
+    "a": "Barack",
+    "b": "Chicago",
+    "w": 88
+   },
+   {
+    "a": "Barack",
+    "b": "Sasha",
+    "w": 85
+   },
+   {
+    "a": "Malia",
+    "b": "Sasha",
+    "w": 82
+   },
+   {
+    "a": "Barack",
+    "b": "Washington",
+    "w": 44
+   },
+   {
+    "a": "Barack",
+    "b": "Obama",
+    "w": 39
+   },
+   {
+    "a": "Chicago",
+    "b": "Craig",
+    "w": 30
+   },
+   {
+    "a": "Avenue",
+    "b": "Barack",
+    "w": 30
+   },
+   {
+    "a": "Chicago",
+    "b": "Malia",
+    "w": 29
+   },
+   {
+    "a": "Barack",
+    "b": "Craig",
+    "w": 25
+   },
+   {
+    "a": "Chicago",
+    "b": "Washington",
+    "w": 23
+   },
+   {
+    "a": "Chicago",
+    "b": "Sasha",
+    "w": 23
+   },
+   {
+    "a": "Avenue",
+    "b": "Chicago",
+    "w": 22
+   },
+   {
+    "a": "Barack",
+    "b": "Valerie",
+    "w": 20
+   },
+   {
+    "a": "Malia",
+    "b": "Washington",
+    "w": 20
+   },
+   {
+    "a": "Sasha",
+    "b": "Washington",
+    "w": 19
+   },
+   {
+    "a": "Chicago",
+    "b": "Obama",
+    "w": 17
+   },
+   {
+    "a": "Barack",
+    "b": "Princeton",
+    "w": 15
+   },
+   {
+    "a": "Craig",
+    "b": "Princeton",
+    "w": 14
+   },
+   {
+    "a": "Craig",
+    "b": "Robbie",
+    "w": 13
+   },
+   {
+    "a": "Chicago",
+    "b": "Valerie",
+    "w": 13
+   },
+   {
+    "a": "Avenue",
+    "b": "Craig",
+    "w": 12
+   },
+   {
+    "a": "Princeton",
+    "b": "Suzanne",
+    "w": 12
+   },
+   {
+    "a": "Chicago",
+    "b": "Princeton",
+    "w": 11
+   },
+   {
+    "a": "Craig",
+    "b": "Malia",
+    "w": 11
+   },
+   {
+    "a": "Chicago",
+    "b": "Robbie",
+    "w": 10
+   },
+   {
+    "a": "Avenue",
+    "b": "Princeton",
+    "w": 10
+   },
+   {
+    "a": "Obama",
+    "b": "Sasha",
+    "w": 10
+   },
+   {
+    "a": "Craig",
+    "b": "Sasha",
+    "w": 9
+   },
+   {
+    "a": "Malia",
+    "b": "Obama",
+    "w": 9
+   },
+   {
+    "a": "Avenue",
+    "b": "Sasha",
+    "w": 9
+   },
+   {
+    "a": "Barack",
+    "b": "Suzanne",
+    "w": 8
+   },
+   {
+    "a": "Valerie",
+    "b": "Washington",
+    "w": 8
+   },
+   {
+    "a": "Obama",
+    "b": "Washington",
+    "w": 8
+   },
+   {
+    "a": "Avenue",
+    "b": "Malia",
+    "w": 8
+   },
+   {
+    "a": "Avenue",
+    "b": "Robbie",
+    "w": 7
+   },
+   {
+    "a": "Avenue",
+    "b": "Washington",
+    "w": 7
+   },
+   {
+    "a": "Obama",
+    "b": "Princeton",
+    "w": 6
+   },
+   {
+    "a": "Craig",
+    "b": "Obama",
+    "w": 5
+   },
+   {
+    "a": "Princeton",
+    "b": "Robbie",
+    "w": 5
+   },
+   {
+    "a": "Chicago",
+    "b": "Suzanne",
+    "w": 5
+   },
+   {
+    "a": "Malia",
+    "b": "Valerie",
+    "w": 5
+   },
+   {
+    "a": "Sasha",
+    "b": "Valerie",
+    "w": 5
+   },
+   {
+    "a": "Craig",
+    "b": "Suzanne",
+    "w": 4
+   },
+   {
+    "a": "Princeton",
+    "b": "Washington",
+    "w": 4
+   },
+   {
+    "a": "Craig",
+    "b": "Washington",
+    "w": 4
+   },
+   {
+    "a": "Avenue",
+    "b": "Valerie",
+    "w": 4
+   },
+   {
+    "a": "Avenue",
+    "b": "Suzanne",
+    "w": 3
+   },
+   {
+    "a": "Barack",
+    "b": "Robbie",
+    "w": 3
+   }
+  ],
+  "slices": 10,
+  "method": "The most-named proper nouns in HathiTrust's per-page word counts (can include places). Two are linked when named on the same page 3+ times. Columns are tenths of the book."
+ }
+}

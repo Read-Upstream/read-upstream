@@ -1,0 +1,836 @@
+{
+ "slug": "and-now-miguel",
+ "source": {
+  "name": "HathiTrust",
+  "id": "mdp.39015024086715",
+  "title": "...and now Miguel /",
+  "url": "https://babel.hathitrust.org/cgi/pt?id=mdp.39015024086715",
+  "edition": "1953"
+ },
+ "method": "word-counts",
+ "auto": true,
+ "role": "page",
+ "label": null,
+ "words": 58759,
+ "sentences": 5344,
+ "pages": 245,
+ "hours_silent": 3.9,
+ "hours_aloud": 6.5,
+ "difficulty": {
+  "fk_grade": 3.1,
+  "words_per_sentence": 11.0,
+  "median_sentence": null,
+  "long_sentence_share": null,
+  "syllables_per_word": 1.22
+ },
+ "dialogue_share": null,
+ "generated": "2026-12-10",
+ "vocabulary": {
+  "unique_words": 2992,
+  "ttr_1000": 0.329,
+  "rare_share": 0.0179,
+  "distinctive": [
+   {
+    "w": "shearers",
+    "n": 43
+   },
+   {
+    "w": "fleeces",
+    "n": 24
+   },
+   {
+    "w": "ewes",
+    "n": 30
+   },
+   {
+    "w": "shearing",
+    "n": 33
+   },
+   {
+    "w": "lambing",
+    "n": 8
+   },
+   {
+    "w": "lambs",
+    "n": 56
+   },
+   {
+    "w": "corral",
+    "n": 24
+   },
+   {
+    "w": "alfalfa",
+    "n": 10
+   },
+   {
+    "w": "sheep",
+    "n": 231
+   },
+   {
+    "w": "flock",
+    "n": 63
+   },
+   {
+    "w": "lamb",
+    "n": 125
+   },
+   {
+    "w": "mules",
+    "n": 14
+   },
+   {
+    "w": "pasture",
+    "n": 17
+   },
+   {
+    "w": "orphan",
+    "n": 28
+   },
+   {
+    "w": "wool",
+    "n": 54
+   },
+   {
+    "w": "yelled",
+    "n": 37
+   },
+   {
+    "w": "clippers",
+    "n": 22
+   },
+   {
+    "w": "uncles",
+    "n": 12
+   },
+   {
+    "w": "fiesta",
+    "n": 11
+   },
+   {
+    "w": "fleece",
+    "n": 11
+   },
+   {
+    "w": "nodded",
+    "n": 12
+   },
+   {
+    "w": "irons",
+    "n": 8
+   },
+   {
+    "w": "mesa",
+    "n": 12
+   },
+   {
+    "w": "coyote",
+    "n": 8
+   }
+  ],
+  "words_to_know": [
+   {
+    "w": "lambs",
+    "n": 56
+   },
+   {
+    "w": "shearers",
+    "n": 43
+   },
+   {
+    "w": "shearing",
+    "n": 33
+   },
+   {
+    "w": "fleeces",
+    "n": 24
+   },
+   {
+    "w": "corral",
+    "n": 24
+   },
+   {
+    "w": "mules",
+    "n": 14
+   },
+   {
+    "w": "alfalfa",
+    "n": 10
+   },
+   {
+    "w": "lambing",
+    "n": 8
+   },
+   {
+    "w": "sheared",
+    "n": 7
+   },
+   {
+    "w": "barnyard",
+    "n": 7
+   },
+   {
+    "w": "clipped",
+    "n": 6
+   },
+   {
+    "w": "chute",
+    "n": 6
+   },
+   {
+    "w": "burlap",
+    "n": 6
+   },
+   {
+    "w": "bunches",
+    "n": 6
+   },
+   {
+    "w": "herded",
+    "n": 5
+   },
+   {
+    "w": "bookkeeper",
+    "n": 5
+   },
+   {
+    "w": "snowballs",
+    "n": 4
+   },
+   {
+    "w": "shearer",
+    "n": 4
+   },
+   {
+    "w": "sacking",
+    "n": 4
+   },
+   {
+    "w": "quieted",
+    "n": 4
+   },
+   {
+    "w": "lanterns",
+    "n": 4
+   },
+   {
+    "w": "hombre",
+    "n": 4
+   },
+   {
+    "w": "hammering",
+    "n": 4
+   },
+   {
+    "w": "ditching",
+    "n": 4
+   },
+   {
+    "w": "corrals",
+    "n": 4
+   },
+   {
+    "w": "cherubs",
+    "n": 4
+   },
+   {
+    "w": "bumping",
+    "n": 4
+   },
+   {
+    "w": "bawling",
+    "n": 4
+   },
+   {
+    "w": "winked",
+    "n": 3
+   },
+   {
+    "w": "veranda",
+    "n": 3
+   }
+  ]
+ },
+ "arc": {
+  "points": [
+   -0.059,
+   -0.057,
+   -0.024,
+   0.02,
+   0.013,
+   0.047,
+   0.203,
+   0.367,
+   0.508,
+   0.546,
+   0.606,
+   0.669,
+   0.68,
+   0.686,
+   0.531,
+   0.28,
+   -0.095,
+   -0.434,
+   -0.713,
+   -0.988,
+   -1.334,
+   -1.641,
+   -1.836,
+   -1.919,
+   -1.968,
+   -1.857,
+   -1.741,
+   -1.645,
+   -1.53,
+   -1.372,
+   -1.188,
+   -1.114,
+   -1.006,
+   -0.867,
+   -0.811,
+   -0.724,
+   -0.535,
+   -0.301,
+   -0.04,
+   0.207,
+   0.57,
+   0.871,
+   1.129,
+   1.442,
+   1.696,
+   1.814,
+   1.868,
+   1.905,
+   1.92,
+   1.8,
+   1.656,
+   1.541,
+   1.392,
+   1.26,
+   1.203,
+   1.146,
+   1.085,
+   1.008,
+   0.986,
+   1.046,
+   1.073,
+   1.079,
+   1.011,
+   0.881,
+   0.751,
+   0.598,
+   0.453,
+   0.309,
+   0.127,
+   -0.025,
+   -0.157,
+   -0.205,
+   -0.217,
+   -0.272,
+   -0.298,
+   -0.291,
+   -0.273,
+   -0.29,
+   -0.294,
+   -0.27,
+   -0.224,
+   -0.185,
+   -0.082,
+   -0.019,
+   0.066,
+   0.121,
+   0.194,
+   0.178,
+   0.123,
+   -0.028,
+   -0.213,
+   -0.4,
+   -0.571,
+   -0.861,
+   -1.091,
+   -1.311,
+   -1.423,
+   -1.552,
+   -1.635,
+   -1.679
+  ],
+  "chapter_marks": [],
+  "method": "VADER word sentiment on each page's word counts (no text), 100 equal slices, smoothed, z-scored"
+ },
+ "cast": {
+  "nodes": [
+   {
+    "id": "Gabriel",
+    "mentions": 184,
+    "first_chapter": 1,
+    "by_chapter": [
+     26,
+     0,
+     7,
+     1,
+     8,
+     5,
+     5,
+     41,
+     69,
+     22
+    ]
+   },
+   {
+    "id": "Miguel",
+    "mentions": 122,
+    "first_chapter": 1,
+    "by_chapter": [
+     16,
+     11,
+     6,
+     13,
+     4,
+     11,
+     34,
+     13,
+     8,
+     6
+    ]
+   },
+   {
+    "id": "Pedro",
+    "mentions": 98,
+    "first_chapter": 1,
+    "by_chapter": [
+     27,
+     34,
+     7,
+     4,
+     3,
+     1,
+     15,
+     0,
+     3,
+     4
+    ]
+   },
+   {
+    "id": "San",
+    "mentions": 87,
+    "first_chapter": 1,
+    "by_chapter": [
+     1,
+     0,
+     0,
+     0,
+     31,
+     5,
+     11,
+     16,
+     23,
+     0
+    ]
+   },
+   {
+    "id": "Ysidro",
+    "mentions": 86,
+    "first_chapter": 1,
+    "by_chapter": [
+     1,
+     0,
+     0,
+     0,
+     31,
+     5,
+     12,
+     16,
+     21,
+     0
+    ]
+   },
+   {
+    "id": "Faustina",
+    "mentions": 72,
+    "first_chapter": 1,
+    "by_chapter": [
+     8,
+     25,
+     2,
+     2,
+     2,
+     0,
+     3,
+     17,
+     8,
+     5
+    ]
+   },
+   {
+    "id": "Eli",
+    "mentions": 68,
+    "first_chapter": 1,
+    "by_chapter": [
+     5,
+     1,
+     29,
+     0,
+     1,
+     2,
+     14,
+     1,
+     4,
+     11
+    ]
+   },
+   {
+    "id": "Blasito",
+    "mentions": 51,
+    "first_chapter": 2,
+    "by_chapter": [
+     0,
+     1,
+     12,
+     16,
+     7,
+     4,
+     4,
+     1,
+     1,
+     5
+    ]
+   },
+   {
+    "id": "Cristo",
+    "mentions": 47,
+    "first_chapter": 1,
+    "by_chapter": [
+     14,
+     2,
+     3,
+     3,
+     4,
+     1,
+     3,
+     10,
+     0,
+     7
+    ]
+   },
+   {
+    "id": "Sangre",
+    "mentions": 47,
+    "first_chapter": 1,
+    "by_chapter": [
+     14,
+     2,
+     3,
+     3,
+     4,
+     1,
+     3,
+     10,
+     0,
+     7
+    ]
+   },
+   {
+    "id": "Johnny",
+    "mentions": 46,
+    "first_chapter": 6,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     28,
+     18,
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "id": "Bonifacio",
+    "mentions": 32,
+    "first_chapter": 1,
+    "by_chapter": [
+     9,
+     0,
+     5,
+     1,
+     0,
+     3,
+     1,
+     0,
+     5,
+     8
+    ]
+   }
+  ],
+  "edges": [
+   {
+    "a": "San",
+    "b": "Ysidro",
+    "w": 42
+   },
+   {
+    "a": "Cristo",
+    "b": "Sangre",
+    "w": 37
+   },
+   {
+    "a": "Gabriel",
+    "b": "Miguel",
+    "w": 27
+   },
+   {
+    "a": "Faustina",
+    "b": "Pedro",
+    "w": 24
+   },
+   {
+    "a": "Gabriel",
+    "b": "San",
+    "w": 21
+   },
+   {
+    "a": "Gabriel",
+    "b": "Ysidro",
+    "w": 21
+   },
+   {
+    "a": "Eli",
+    "b": "Miguel",
+    "w": 17
+   },
+   {
+    "a": "Miguel",
+    "b": "Pedro",
+    "w": 16
+   },
+   {
+    "a": "Cristo",
+    "b": "Miguel",
+    "w": 15
+   },
+   {
+    "a": "Miguel",
+    "b": "Sangre",
+    "w": 15
+   },
+   {
+    "a": "Blasito",
+    "b": "Miguel",
+    "w": 15
+   },
+   {
+    "a": "Blasito",
+    "b": "Gabriel",
+    "w": 15
+   },
+   {
+    "a": "Eli",
+    "b": "Gabriel",
+    "w": 14
+   },
+   {
+    "a": "Miguel",
+    "b": "San",
+    "w": 13
+   },
+   {
+    "a": "Miguel",
+    "b": "Ysidro",
+    "w": 13
+   },
+   {
+    "a": "Faustina",
+    "b": "Miguel",
+    "w": 12
+   },
+   {
+    "a": "Bonifacio",
+    "b": "Eli",
+    "w": 11
+   },
+   {
+    "a": "Blasito",
+    "b": "Eli",
+    "w": 11
+   },
+   {
+    "a": "Gabriel",
+    "b": "Pedro",
+    "w": 10
+   },
+   {
+    "a": "Bonifacio",
+    "b": "Gabriel",
+    "w": 10
+   },
+   {
+    "a": "Cristo",
+    "b": "Pedro",
+    "w": 10
+   },
+   {
+    "a": "Pedro",
+    "b": "Sangre",
+    "w": 10
+   },
+   {
+    "a": "Bonifacio",
+    "b": "Miguel",
+    "w": 8
+   },
+   {
+    "a": "Pedro",
+    "b": "San",
+    "w": 8
+   },
+   {
+    "a": "Pedro",
+    "b": "Ysidro",
+    "w": 8
+   },
+   {
+    "a": "Cristo",
+    "b": "Gabriel",
+    "w": 7
+   },
+   {
+    "a": "Gabriel",
+    "b": "Sangre",
+    "w": 7
+   },
+   {
+    "a": "Cristo",
+    "b": "San",
+    "w": 7
+   },
+   {
+    "a": "San",
+    "b": "Sangre",
+    "w": 7
+   },
+   {
+    "a": "Cristo",
+    "b": "Ysidro",
+    "w": 7
+   },
+   {
+    "a": "Sangre",
+    "b": "Ysidro",
+    "w": 7
+   },
+   {
+    "a": "Cristo",
+    "b": "Faustina",
+    "w": 7
+   },
+   {
+    "a": "Faustina",
+    "b": "Sangre",
+    "w": 7
+   },
+   {
+    "a": "Blasito",
+    "b": "Pedro",
+    "w": 7
+   },
+   {
+    "a": "Blasito",
+    "b": "Bonifacio",
+    "w": 7
+   },
+   {
+    "a": "Johnny",
+    "b": "Miguel",
+    "w": 7
+   },
+   {
+    "a": "Johnny",
+    "b": "San",
+    "w": 7
+   },
+   {
+    "a": "Johnny",
+    "b": "Ysidro",
+    "w": 7
+   },
+   {
+    "a": "Eli",
+    "b": "Pedro",
+    "w": 6
+   },
+   {
+    "a": "Faustina",
+    "b": "Gabriel",
+    "w": 6
+   },
+   {
+    "a": "Bonifacio",
+    "b": "Pedro",
+    "w": 5
+   },
+   {
+    "a": "Eli",
+    "b": "Faustina",
+    "w": 5
+   },
+   {
+    "a": "Faustina",
+    "b": "San",
+    "w": 5
+   },
+   {
+    "a": "Faustina",
+    "b": "Ysidro",
+    "w": 5
+   },
+   {
+    "a": "Gabriel",
+    "b": "Johnny",
+    "w": 5
+   },
+   {
+    "a": "Cristo",
+    "b": "Eli",
+    "w": 4
+   },
+   {
+    "a": "Eli",
+    "b": "Sangre",
+    "w": 4
+   },
+   {
+    "a": "Blasito",
+    "b": "Faustina",
+    "w": 4
+   },
+   {
+    "a": "Eli",
+    "b": "San",
+    "w": 4
+   },
+   {
+    "a": "Eli",
+    "b": "Ysidro",
+    "w": 4
+   },
+   {
+    "a": "Johnny",
+    "b": "Pedro",
+    "w": 4
+   },
+   {
+    "a": "Blasito",
+    "b": "Johnny",
+    "w": 4
+   },
+   {
+    "a": "Bonifacio",
+    "b": "Faustina",
+    "w": 3
+   }
+  ],
+  "slices": 10,
+  "method": "The most-named proper nouns in HathiTrust's per-page word counts (can include places). Two are linked when named on the same page 3+ times. Columns are tenths of the book."
+ }
+}

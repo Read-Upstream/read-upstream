@@ -1,0 +1,871 @@
+{
+ "slug": "one-hundred-years-of-solitude",
+ "source": {
+  "name": "HathiTrust",
+  "id": "txu.059173017233256",
+  "title": "One hundred years of solitude /",
+  "url": "https://babel.hathitrust.org/cgi/pt?id=txu.059173017233256",
+  "edition": "1971"
+ },
+ "method": "word-counts",
+ "auto": true,
+ "role": "page",
+ "label": null,
+ "words": 143904,
+ "sentences": 5934,
+ "pages": 386,
+ "hours_silent": 9.6,
+ "hours_aloud": 16.0,
+ "difficulty": {
+  "fk_grade": 10.7,
+  "words_per_sentence": 24.3,
+  "median_sentence": null,
+  "long_sentence_share": null,
+  "syllables_per_word": 1.43
+ },
+ "dialogue_share": null,
+ "generated": "2026-12-10",
+ "vocabulary": {
+  "unique_words": 10273,
+  "ttr_1000": 0.436,
+  "rare_share": 0.048,
+  "distinctive": [
+   {
+    "w": "pianola",
+    "n": 19
+   },
+   {
+    "w": "parchments",
+    "n": 33
+   },
+   {
+    "w": "clavichord",
+    "n": 17
+   },
+   {
+    "w": "begonias",
+    "n": 18
+   },
+   {
+    "w": "proprietress",
+    "n": 8
+   },
+   {
+    "w": "daguerreotype",
+    "n": 16
+   },
+   {
+    "w": "matrons",
+    "n": 10
+   },
+   {
+    "w": "scandalized",
+    "n": 11
+   },
+   {
+    "w": "siesta",
+    "n": 22
+   },
+   {
+    "w": "lucidity",
+    "n": 14
+   },
+   {
+    "w": "taciturn",
+    "n": 9
+   },
+   {
+    "w": "murmured",
+    "n": 13
+   },
+   {
+    "w": "languid",
+    "n": 13
+   },
+   {
+    "w": "rancor",
+    "n": 11
+   },
+   {
+    "w": "gypsies",
+    "n": 37
+   },
+   {
+    "w": "dampness",
+    "n": 8
+   },
+   {
+    "w": "interminable",
+    "n": 10
+   },
+   {
+    "w": "solemnity",
+    "n": 9
+   },
+   {
+    "w": "implacable",
+    "n": 10
+   },
+   {
+    "w": "concubine",
+    "n": 16
+   },
+   {
+    "w": "delirium",
+    "n": 18
+   },
+   {
+    "w": "deciphering",
+    "n": 9
+   },
+   {
+    "w": "solitude",
+    "n": 49
+   },
+   {
+    "w": "perfumed",
+    "n": 8
+   }
+  ],
+  "words_to_know": [
+   {
+    "w": "gypsies",
+    "n": 37
+   },
+   {
+    "w": "hammock",
+    "n": 25
+   },
+   {
+    "w": "siesta",
+    "n": 22
+   },
+   {
+    "w": "tormented",
+    "n": 21
+   },
+   {
+    "w": "accordion",
+    "n": 21
+   },
+   {
+    "w": "pretext",
+    "n": 20
+   },
+   {
+    "w": "lighted",
+    "n": 19
+   },
+   {
+    "w": "delirium",
+    "n": 18
+   },
+   {
+    "w": "begonias",
+    "n": 18
+   },
+   {
+    "w": "exclaimed",
+    "n": 16
+   },
+   {
+    "w": "daguerreotype",
+    "n": 16
+   },
+   {
+    "w": "concubine",
+    "n": 16
+   },
+   {
+    "w": "raffle",
+    "n": 15
+   },
+   {
+    "w": "splendor",
+    "n": 14
+   },
+   {
+    "w": "lucidity",
+    "n": 14
+   },
+   {
+    "w": "trembling",
+    "n": 13
+   },
+   {
+    "w": "murmured",
+    "n": 13
+   },
+   {
+    "w": "languid",
+    "n": 13
+   },
+   {
+    "w": "armistice",
+    "n": 13
+   },
+   {
+    "w": "sores",
+    "n": 12
+   },
+   {
+    "w": "foreseen",
+    "n": 12
+   },
+   {
+    "w": "deluge",
+    "n": 12
+   },
+   {
+    "w": "withered",
+    "n": 11
+   },
+   {
+    "w": "scandalized",
+    "n": 11
+   },
+   {
+    "w": "rancor",
+    "n": 11
+   },
+   {
+    "w": "complicity",
+    "n": 11
+   },
+   {
+    "w": "bandage",
+    "n": 11
+   },
+   {
+    "w": "wreaths",
+    "n": 10
+   },
+   {
+    "w": "tenderness",
+    "n": 10
+   },
+   {
+    "w": "suffocating",
+    "n": 10
+   }
+  ]
+ },
+ "arc": {
+  "points": [
+   -0.24,
+   -0.051,
+   0.069,
+   0.156,
+   0.225,
+   0.392,
+   0.646,
+   0.876,
+   1.027,
+   1.098,
+   1.053,
+   1.018,
+   0.999,
+   1.012,
+   0.976,
+   0.779,
+   0.552,
+   0.287,
+   0.077,
+   -0.067,
+   -0.25,
+   -0.479,
+   -0.834,
+   -1.175,
+   -1.39,
+   -1.531,
+   -1.557,
+   -1.631,
+   -1.723,
+   -1.713,
+   -1.647,
+   -1.468,
+   -1.302,
+   -1.183,
+   -1.136,
+   -1.09,
+   -0.969,
+   -0.788,
+   -0.611,
+   -0.435,
+   -0.239,
+   -0.015,
+   0.228,
+   0.508,
+   0.716,
+   0.891,
+   1.004,
+   1.012,
+   0.983,
+   0.853,
+   0.688,
+   0.523,
+   0.436,
+   0.374,
+   0.228,
+   0.053,
+   -0.029,
+   -0.083,
+   -0.068,
+   0.001,
+   0.069,
+   -0.028,
+   -0.153,
+   -0.159,
+   -0.204,
+   -0.378,
+   -0.575,
+   -0.759,
+   -0.944,
+   -1.157,
+   -1.314,
+   -1.406,
+   -1.507,
+   -1.445,
+   -1.304,
+   -1.165,
+   -1.024,
+   -0.937,
+   -0.806,
+   -0.617,
+   -0.494,
+   -0.415,
+   -0.398,
+   -0.241,
+   -0.035,
+   0.165,
+   0.444,
+   0.684,
+   0.925,
+   1.25,
+   1.573,
+   1.852,
+   1.922,
+   1.936,
+   1.918,
+   1.829,
+   1.836,
+   1.807,
+   1.683,
+   1.536
+  ],
+  "chapter_marks": [],
+  "method": "VADER word sentiment on each page's word counts (no text), 100 equal slices, smoothed, z-scored"
+ },
+ "cast": {
+  "nodes": [
+   {
+    "id": "Aureliano",
+    "mentions": 793,
+    "first_chapter": 1,
+    "by_chapter": [
+     28,
+     62,
+     65,
+     112,
+     105,
+     77,
+     66,
+     72,
+     104,
+     102
+    ]
+   },
+   {
+    "id": "Arcadio",
+    "mentions": 486,
+    "first_chapter": 1,
+    "by_chapter": [
+     114,
+     70,
+     106,
+     28,
+     34,
+     22,
+     14,
+     47,
+     46,
+     5
+    ]
+   },
+   {
+    "id": "Amaranta",
+    "mentions": 311,
+    "first_chapter": 1,
+    "by_chapter": [
+     10,
+     27,
+     45,
+     45,
+     13,
+     29,
+     48,
+     9,
+     27,
+     58
+    ]
+   },
+   {
+    "id": "Segundo",
+    "mentions": 292,
+    "first_chapter": 1,
+    "by_chapter": [
+     2,
+     0,
+     0,
+     4,
+     81,
+     18,
+     54,
+     90,
+     42,
+     1
+    ]
+   },
+   {
+    "id": "Fernanda",
+    "mentions": 219,
+    "first_chapter": 1,
+    "by_chapter": [
+     1,
+     0,
+     0,
+     0,
+     23,
+     27,
+     62,
+     44,
+     50,
+     12
+    ]
+   },
+   {
+    "id": "Macondo",
+    "mentions": 178,
+    "first_chapter": 1,
+    "by_chapter": [
+     19,
+     18,
+     10,
+     26,
+     20,
+     20,
+     7,
+     25,
+     5,
+     28
+    ]
+   },
+   {
+    "id": "Rebeca",
+    "mentions": 130,
+    "first_chapter": 1,
+    "by_chapter": [
+     3,
+     45,
+     44,
+     14,
+     0,
+     12,
+     10,
+     0,
+     1,
+     1
+    ]
+   },
+   {
+    "id": "Remedios",
+    "mentions": 118,
+    "first_chapter": 1,
+    "by_chapter": [
+     3,
+     27,
+     14,
+     9,
+     21,
+     32,
+     4,
+     0,
+     4,
+     4
+    ]
+   },
+   {
+    "id": "Meme",
+    "mentions": 109,
+    "first_chapter": 1,
+    "by_chapter": [
+     1,
+     0,
+     0,
+     0,
+     0,
+     4,
+     82,
+     18,
+     4,
+     0
+    ]
+   },
+   {
+    "id": "Gerineldo",
+    "mentions": 75,
+    "first_chapter": 2,
+    "by_chapter": [
+     0,
+     3,
+     6,
+     34,
+     14,
+     6,
+     6,
+     4,
+     0,
+     2
+    ]
+   },
+   {
+    "id": "Crespi",
+    "mentions": 72,
+    "first_chapter": 2,
+    "by_chapter": [
+     0,
+     18,
+     36,
+     7,
+     2,
+     4,
+     4,
+     0,
+     1,
+     0
+    ]
+   },
+   {
+    "id": "Petra",
+    "mentions": 71,
+    "first_chapter": 5,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     0,
+     22,
+     1,
+     18,
+     13,
+     16,
+     1
+    ]
+   }
+  ],
+  "edges": [
+   {
+    "a": "Arcadio",
+    "b": "Aureliano",
+    "w": 136
+   },
+   {
+    "a": "Amaranta",
+    "b": "Aureliano",
+    "w": 133
+   },
+   {
+    "a": "Aureliano",
+    "b": "Segundo",
+    "w": 109
+   },
+   {
+    "a": "Aureliano",
+    "b": "Macondo",
+    "w": 103
+   },
+   {
+    "a": "Aureliano",
+    "b": "Fernanda",
+    "w": 95
+   },
+   {
+    "a": "Amaranta",
+    "b": "Arcadio",
+    "w": 80
+   },
+   {
+    "a": "Fernanda",
+    "b": "Segundo",
+    "w": 70
+   },
+   {
+    "a": "Amaranta",
+    "b": "Fernanda",
+    "w": 63
+   },
+   {
+    "a": "Arcadio",
+    "b": "Macondo",
+    "w": 63
+   },
+   {
+    "a": "Arcadio",
+    "b": "Segundo",
+    "w": 61
+   },
+   {
+    "a": "Aureliano",
+    "b": "Remedios",
+    "w": 53
+   },
+   {
+    "a": "Arcadio",
+    "b": "Fernanda",
+    "w": 48
+   },
+   {
+    "a": "Amaranta",
+    "b": "Segundo",
+    "w": 45
+   },
+   {
+    "a": "Amaranta",
+    "b": "Macondo",
+    "w": 44
+   },
+   {
+    "a": "Arcadio",
+    "b": "Rebeca",
+    "w": 39
+   },
+   {
+    "a": "Amaranta",
+    "b": "Rebeca",
+    "w": 39
+   },
+   {
+    "a": "Macondo",
+    "b": "Segundo",
+    "w": 39
+   },
+   {
+    "a": "Aureliano",
+    "b": "Rebeca",
+    "w": 38
+   },
+   {
+    "a": "Aureliano",
+    "b": "Gerineldo",
+    "w": 38
+   },
+   {
+    "a": "Aureliano",
+    "b": "Petra",
+    "w": 38
+   },
+   {
+    "a": "Amaranta",
+    "b": "Remedios",
+    "w": 36
+   },
+   {
+    "a": "Fernanda",
+    "b": "Meme",
+    "w": 36
+   },
+   {
+    "a": "Petra",
+    "b": "Segundo",
+    "w": 36
+   },
+   {
+    "a": "Aureliano",
+    "b": "Meme",
+    "w": 34
+   },
+   {
+    "a": "Amaranta",
+    "b": "Crespi",
+    "w": 33
+   },
+   {
+    "a": "Arcadio",
+    "b": "Remedios",
+    "w": 30
+   },
+   {
+    "a": "Arcadio",
+    "b": "Crespi",
+    "w": 29
+   },
+   {
+    "a": "Fernanda",
+    "b": "Macondo",
+    "w": 29
+   },
+   {
+    "a": "Aureliano",
+    "b": "Crespi",
+    "w": 28
+   },
+   {
+    "a": "Crespi",
+    "b": "Rebeca",
+    "w": 28
+   },
+   {
+    "a": "Meme",
+    "b": "Segundo",
+    "w": 27
+   },
+   {
+    "a": "Amaranta",
+    "b": "Meme",
+    "w": 25
+   },
+   {
+    "a": "Fernanda",
+    "b": "Petra",
+    "w": 25
+   },
+   {
+    "a": "Remedios",
+    "b": "Segundo",
+    "w": 20
+   },
+   {
+    "a": "Amaranta",
+    "b": "Gerineldo",
+    "w": 20
+   },
+   {
+    "a": "Fernanda",
+    "b": "Remedios",
+    "w": 18
+   },
+   {
+    "a": "Rebeca",
+    "b": "Remedios",
+    "w": 15
+   },
+   {
+    "a": "Macondo",
+    "b": "Remedios",
+    "w": 15
+   },
+   {
+    "a": "Arcadio",
+    "b": "Gerineldo",
+    "w": 15
+   },
+   {
+    "a": "Arcadio",
+    "b": "Meme",
+    "w": 14
+   },
+   {
+    "a": "Macondo",
+    "b": "Rebeca",
+    "w": 14
+   },
+   {
+    "a": "Amaranta",
+    "b": "Petra",
+    "w": 14
+   },
+   {
+    "a": "Gerineldo",
+    "b": "Macondo",
+    "w": 13
+   },
+   {
+    "a": "Arcadio",
+    "b": "Petra",
+    "w": 13
+   },
+   {
+    "a": "Crespi",
+    "b": "Remedios",
+    "w": 11
+   },
+   {
+    "a": "Macondo",
+    "b": "Petra",
+    "w": 11
+   },
+   {
+    "a": "Macondo",
+    "b": "Meme",
+    "w": 11
+   },
+   {
+    "a": "Gerineldo",
+    "b": "Segundo",
+    "w": 10
+   },
+   {
+    "a": "Gerineldo",
+    "b": "Remedios",
+    "w": 9
+   },
+   {
+    "a": "Meme",
+    "b": "Petra",
+    "w": 8
+   },
+   {
+    "a": "Crespi",
+    "b": "Macondo",
+    "w": 7
+   },
+   {
+    "a": "Meme",
+    "b": "Remedios",
+    "w": 6
+   },
+   {
+    "a": "Gerineldo",
+    "b": "Rebeca",
+    "w": 6
+   },
+   {
+    "a": "Crespi",
+    "b": "Fernanda",
+    "w": 6
+   },
+   {
+    "a": "Fernanda",
+    "b": "Gerineldo",
+    "w": 6
+   },
+   {
+    "a": "Fernanda",
+    "b": "Rebeca",
+    "w": 5
+   },
+   {
+    "a": "Rebeca",
+    "b": "Segundo",
+    "w": 4
+   },
+   {
+    "a": "Meme",
+    "b": "Rebeca",
+    "w": 3
+   },
+   {
+    "a": "Crespi",
+    "b": "Gerineldo",
+    "w": 3
+   },
+   {
+    "a": "Crespi",
+    "b": "Segundo",
+    "w": 3
+   }
+  ],
+  "slices": 10,
+  "method": "The most-named proper nouns in HathiTrust's per-page word counts (can include places). Two are linked when named on the same page 3+ times. Columns are tenths of the book."
+ }
+}

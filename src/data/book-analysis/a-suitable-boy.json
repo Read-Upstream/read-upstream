@@ -1,0 +1,896 @@
+{
+ "slug": "a-suitable-boy",
+ "source": {
+  "name": "HathiTrust",
+  "id": "pst.000045778544",
+  "title": "A suitable boy /",
+  "url": "https://babel.hathitrust.org/cgi/pt?id=pst.000045778544",
+  "edition": "1993"
+ },
+ "method": "word-counts",
+ "auto": true,
+ "role": "page",
+ "label": null,
+ "words": 601377,
+ "sentences": 45927,
+ "pages": 1372,
+ "hours_silent": 40.1,
+ "hours_aloud": 66.8,
+ "difficulty": {
+  "fk_grade": 6.0,
+  "words_per_sentence": 13.1,
+  "median_sentence": null,
+  "long_sentence_share": null,
+  "syllables_per_word": 1.39
+ },
+ "dialogue_share": null,
+ "generated": "2026-12-10",
+ "vocabulary": {
+  "unique_words": 21441,
+  "ttr_1000": 0.419,
+  "rare_share": 0.0636,
+  "distinctive": [
+   {
+    "w": "tazia",
+    "n": 20
+   },
+   {
+    "w": "raag",
+    "n": 40
+   },
+   {
+    "w": "pipal",
+    "n": 28
+   },
+   {
+    "w": "sarangi",
+    "n": 38
+   },
+   {
+    "w": "akhara",
+    "n": 11
+   },
+   {
+    "w": "lathis",
+    "n": 13
+   },
+   {
+    "w": "patwari",
+    "n": 42
+   },
+   {
+    "w": "wonderingly",
+    "n": 11
+   },
+   {
+    "w": "ghazals",
+    "n": 30
+   },
+   {
+    "w": "seceders",
+    "n": 13
+   },
+   {
+    "w": "kababs",
+    "n": 9
+   },
+   {
+    "w": "munshi",
+    "n": 84
+   },
+   {
+    "w": "zenana",
+    "n": 22
+   },
+   {
+    "w": "wallah",
+    "n": 53
+   },
+   {
+    "w": "paan",
+    "n": 53
+   },
+   {
+    "w": "shehnai",
+    "n": 8
+   },
+   {
+    "w": "wallahs",
+    "n": 15
+   },
+   {
+    "w": "zamindars",
+    "n": 35
+   },
+   {
+    "w": "lathi",
+    "n": 26
+   },
+   {
+    "w": "kurta",
+    "n": 57
+   },
+   {
+    "w": "chamar",
+    "n": 9
+   },
+   {
+    "w": "sadhus",
+    "n": 22
+   },
+   {
+    "w": "linga",
+    "n": 40
+   },
+   {
+    "w": "khatri",
+    "n": 21
+   }
+  ],
+  "words_to_know": [
+   {
+    "w": "frowned",
+    "n": 97
+   },
+   {
+    "w": "munshi",
+    "n": 84
+   },
+   {
+    "w": "watchman",
+    "n": 81
+   },
+   {
+    "w": "tonga",
+    "n": 67
+   },
+   {
+    "w": "parakeet",
+    "n": 61
+   },
+   {
+    "w": "sighed",
+    "n": 59
+   },
+   {
+    "w": "rickshaw",
+    "n": 57
+   },
+   {
+    "w": "kurta",
+    "n": 57
+   },
+   {
+    "w": "wallah",
+    "n": 53
+   },
+   {
+    "w": "puzzled",
+    "n": 53
+   },
+   {
+    "w": "impatiently",
+    "n": 49
+   },
+   {
+    "w": "astonished",
+    "n": 49
+   },
+   {
+    "w": "glanced",
+    "n": 48
+   },
+   {
+    "w": "linga",
+    "n": 40
+   },
+   {
+    "w": "murmured",
+    "n": 38
+   },
+   {
+    "w": "tabla",
+    "n": 37
+   },
+   {
+    "w": "trembling",
+    "n": 36
+   },
+   {
+    "w": "rupee",
+    "n": 36
+   },
+   {
+    "w": "frowning",
+    "n": 36
+   },
+   {
+    "w": "verandah",
+    "n": 35
+   },
+   {
+    "w": "sherbet",
+    "n": 33
+   },
+   {
+    "w": "couplet",
+    "n": 32
+   },
+   {
+    "w": "boatman",
+    "n": 32
+   },
+   {
+    "w": "banyan",
+    "n": 32
+   },
+   {
+    "w": "annas",
+    "n": 32
+   },
+   {
+    "w": "yawned",
+    "n": 31
+   },
+   {
+    "w": "harmonium",
+    "n": 31
+   },
+   {
+    "w": "bewildered",
+    "n": 31
+   },
+   {
+    "w": "handkerchief",
+    "n": 30
+   },
+   {
+    "w": "ghazal",
+    "n": 30
+   }
+  ]
+ },
+ "arc": {
+  "points": [
+   2.411,
+   2.331,
+   2.269,
+   2.242,
+   2.184,
+   2.024,
+   1.816,
+   1.567,
+   1.292,
+   0.982,
+   0.653,
+   0.331,
+   -0.011,
+   -0.329,
+   -0.512,
+   -0.598,
+   -0.67,
+   -0.683,
+   -0.606,
+   -0.471,
+   -0.302,
+   -0.115,
+   0.087,
+   0.238,
+   0.347,
+   0.478,
+   0.626,
+   0.761,
+   0.894,
+   0.968,
+   0.986,
+   0.946,
+   0.886,
+   0.866,
+   0.859,
+   0.754,
+   0.638,
+   0.539,
+   0.41,
+   0.291,
+   0.241,
+   0.178,
+   0.024,
+   -0.142,
+   -0.134,
+   -0.126,
+   -0.268,
+   -0.344,
+   -0.329,
+   -0.317,
+   -0.254,
+   -0.129,
+   -0.093,
+   -0.245,
+   -0.42,
+   -0.326,
+   -0.224,
+   -0.175,
+   -0.09,
+   -0.073,
+   -0.018,
+   0.162,
+   0.423,
+   0.684,
+   0.767,
+   0.801,
+   0.841,
+   0.806,
+   0.8,
+   0.655,
+   0.364,
+   0.09,
+   -0.156,
+   -0.382,
+   -0.548,
+   -0.727,
+   -0.848,
+   -0.925,
+   -0.866,
+   -0.633,
+   -0.507,
+   -0.478,
+   -0.504,
+   -0.638,
+   -0.773,
+   -0.979,
+   -1.225,
+   -1.525,
+   -1.93,
+   -2.222,
+   -2.326,
+   -2.239,
+   -2.009,
+   -1.816,
+   -1.593,
+   -1.37,
+   -1.21,
+   -0.961,
+   -0.669,
+   -0.449
+  ],
+  "chapter_marks": [],
+  "method": "VADER word sentiment on each page's word counts (no text), 100 equal slices, smoothed, z-scored"
+ },
+ "cast": {
+  "nodes": [
+   {
+    "id": "Maan",
+    "mentions": 1979,
+    "first_chapter": 1,
+    "by_chapter": [
+     287,
+     14,
+     256,
+     200,
+     328,
+     128,
+     102,
+     232,
+     255,
+     177
+    ]
+   },
+   {
+    "id": "Lata",
+    "mentions": 1804,
+    "first_chapter": 1,
+    "by_chapter": [
+     217,
+     298,
+     96,
+     213,
+     255,
+     127,
+     179,
+     53,
+     154,
+     212
+    ]
+   },
+   {
+    "id": "Mehra",
+    "mentions": 985,
+    "first_chapter": 1,
+    "by_chapter": [
+     152,
+     71,
+     33,
+     150,
+     175,
+     57,
+     136,
+     64,
+     63,
+     84
+    ]
+   },
+   {
+    "id": "Haresh",
+    "mentions": 916,
+    "first_chapter": 2,
+    "by_chapter": [
+     0,
+     179,
+     1,
+     0,
+     263,
+     16,
+     175,
+     7,
+     172,
+     103
+    ]
+   },
+   {
+    "id": "Rupa",
+    "mentions": 907,
+    "first_chapter": 1,
+    "by_chapter": [
+     149,
+     70,
+     29,
+     130,
+     157,
+     55,
+     125,
+     59,
+     58,
+     75
+    ]
+   },
+   {
+    "id": "Pran",
+    "mentions": 886,
+    "first_chapter": 1,
+    "by_chapter": [
+     176,
+     51,
+     57,
+     7,
+     5,
+     168,
+     166,
+     62,
+     66,
+     128
+    ]
+   },
+   {
+    "id": "Kapoor",
+    "mentions": 875,
+    "first_chapter": 1,
+    "by_chapter": [
+     59,
+     54,
+     111,
+     8,
+     14,
+     94,
+     89,
+     221,
+     87,
+     138
+    ]
+   },
+   {
+    "id": "Mahesh",
+    "mentions": 776,
+    "first_chapter": 1,
+    "by_chapter": [
+     36,
+     51,
+     102,
+     3,
+     7,
+     87,
+     77,
+     205,
+     77,
+     131
+    ]
+   },
+   {
+    "id": "Sahib",
+    "mentions": 776,
+    "first_chapter": 1,
+    "by_chapter": [
+     75,
+     76,
+     131,
+     10,
+     102,
+     59,
+     32,
+     129,
+     90,
+     72
+    ]
+   },
+   {
+    "id": "Amit",
+    "mentions": 675,
+    "first_chapter": 3,
+    "by_chapter": [
+     0,
+     0,
+     93,
+     253,
+     3,
+     9,
+     68,
+     14,
+     143,
+     92
+    ]
+   },
+   {
+    "id": "Saeeda",
+    "mentions": 640,
+    "first_chapter": 1,
+    "by_chapter": [
+     193,
+     4,
+     129,
+     18,
+     8,
+     56,
+     27,
+     26,
+     129,
+     50
+    ]
+   },
+   {
+    "id": "Savita",
+    "mentions": 631,
+    "first_chapter": 1,
+    "by_chapter": [
+     111,
+     78,
+     32,
+     23,
+     10,
+     49,
+     171,
+     44,
+     66,
+     47
+    ]
+   }
+  ],
+  "edges": [
+   {
+    "a": "Mehra",
+    "b": "Rupa",
+    "w": 267
+   },
+   {
+    "a": "Kapoor",
+    "b": "Mahesh",
+    "w": 264
+   },
+   {
+    "a": "Lata",
+    "b": "Mehra",
+    "w": 226
+   },
+   {
+    "a": "Lata",
+    "b": "Rupa",
+    "w": 216
+   },
+   {
+    "a": "Pran",
+    "b": "Savita",
+    "w": 176
+   },
+   {
+    "a": "Maan",
+    "b": "Sahib",
+    "w": 169
+   },
+   {
+    "a": "Lata",
+    "b": "Savita",
+    "w": 165
+   },
+   {
+    "a": "Lata",
+    "b": "Pran",
+    "w": 152
+   },
+   {
+    "a": "Kapoor",
+    "b": "Maan",
+    "w": 148
+   },
+   {
+    "a": "Kapoor",
+    "b": "Sahib",
+    "w": 145
+   },
+   {
+    "a": "Maan",
+    "b": "Saeeda",
+    "w": 144
+   },
+   {
+    "a": "Mehra",
+    "b": "Savita",
+    "w": 137
+   },
+   {
+    "a": "Rupa",
+    "b": "Savita",
+    "w": 135
+   },
+   {
+    "a": "Mahesh",
+    "b": "Sahib",
+    "w": 127
+   },
+   {
+    "a": "Maan",
+    "b": "Mahesh",
+    "w": 122
+   },
+   {
+    "a": "Mehra",
+    "b": "Pran",
+    "w": 120
+   },
+   {
+    "a": "Pran",
+    "b": "Rupa",
+    "w": 119
+   },
+   {
+    "a": "Kapoor",
+    "b": "Pran",
+    "w": 109
+   },
+   {
+    "a": "Haresh",
+    "b": "Lata",
+    "w": 109
+   },
+   {
+    "a": "Amit",
+    "b": "Lata",
+    "w": 107
+   },
+   {
+    "a": "Maan",
+    "b": "Pran",
+    "w": 105
+   },
+   {
+    "a": "Saeeda",
+    "b": "Sahib",
+    "w": 92
+   },
+   {
+    "a": "Mahesh",
+    "b": "Pran",
+    "w": 84
+   },
+   {
+    "a": "Haresh",
+    "b": "Mehra",
+    "w": 80
+   },
+   {
+    "a": "Haresh",
+    "b": "Rupa",
+    "w": 74
+   },
+   {
+    "a": "Kapoor",
+    "b": "Savita",
+    "w": 72
+   },
+   {
+    "a": "Maan",
+    "b": "Savita",
+    "w": 72
+   },
+   {
+    "a": "Mahesh",
+    "b": "Savita",
+    "w": 57
+   },
+   {
+    "a": "Kapoor",
+    "b": "Mehra",
+    "w": 54
+   },
+   {
+    "a": "Kapoor",
+    "b": "Saeeda",
+    "w": 53
+   },
+   {
+    "a": "Kapoor",
+    "b": "Rupa",
+    "w": 52
+   },
+   {
+    "a": "Kapoor",
+    "b": "Lata",
+    "w": 51
+   },
+   {
+    "a": "Pran",
+    "b": "Sahib",
+    "w": 51
+   },
+   {
+    "a": "Amit",
+    "b": "Mehra",
+    "w": 50
+   },
+   {
+    "a": "Lata",
+    "b": "Maan",
+    "w": 49
+   },
+   {
+    "a": "Maan",
+    "b": "Mehra",
+    "w": 46
+   },
+   {
+    "a": "Mahesh",
+    "b": "Mehra",
+    "w": 44
+   },
+   {
+    "a": "Maan",
+    "b": "Rupa",
+    "w": 44
+   },
+   {
+    "a": "Haresh",
+    "b": "Pran",
+    "w": 44
+   },
+   {
+    "a": "Amit",
+    "b": "Rupa",
+    "w": 43
+   },
+   {
+    "a": "Mahesh",
+    "b": "Rupa",
+    "w": 42
+   },
+   {
+    "a": "Mahesh",
+    "b": "Saeeda",
+    "w": 41
+   },
+   {
+    "a": "Haresh",
+    "b": "Savita",
+    "w": 41
+   },
+   {
+    "a": "Lata",
+    "b": "Mahesh",
+    "w": 38
+   },
+   {
+    "a": "Mehra",
+    "b": "Sahib",
+    "w": 37
+   },
+   {
+    "a": "Sahib",
+    "b": "Savita",
+    "w": 34
+   },
+   {
+    "a": "Rupa",
+    "b": "Sahib",
+    "w": 33
+   },
+   {
+    "a": "Pran",
+    "b": "Saeeda",
+    "w": 32
+   },
+   {
+    "a": "Amit",
+    "b": "Savita",
+    "w": 29
+   },
+   {
+    "a": "Amit",
+    "b": "Pran",
+    "w": 29
+   },
+   {
+    "a": "Amit",
+    "b": "Haresh",
+    "w": 29
+   },
+   {
+    "a": "Lata",
+    "b": "Sahib",
+    "w": 26
+   },
+   {
+    "a": "Saeeda",
+    "b": "Savita",
+    "w": 19
+   },
+   {
+    "a": "Lata",
+    "b": "Saeeda",
+    "w": 14
+   },
+   {
+    "a": "Mehra",
+    "b": "Saeeda",
+    "w": 13
+   },
+   {
+    "a": "Rupa",
+    "b": "Saeeda",
+    "w": 13
+   },
+   {
+    "a": "Haresh",
+    "b": "Maan",
+    "w": 12
+   },
+   {
+    "a": "Haresh",
+    "b": "Sahib",
+    "w": 11
+   },
+   {
+    "a": "Haresh",
+    "b": "Kapoor",
+    "w": 11
+   },
+   {
+    "a": "Haresh",
+    "b": "Mahesh",
+    "w": 9
+   },
+   {
+    "a": "Amit",
+    "b": "Maan",
+    "w": 9
+   },
+   {
+    "a": "Amit",
+    "b": "Sahib",
+    "w": 4
+   },
+   {
+    "a": "Amit",
+    "b": "Kapoor",
+    "w": 4
+   },
+   {
+    "a": "Amit",
+    "b": "Mahesh",
+    "w": 4
+   },
+   {
+    "a": "Haresh",
+    "b": "Saeeda",
+    "w": 4
+   }
+  ],
+  "slices": 10,
+  "method": "The most-named proper nouns in HathiTrust's per-page word counts (can include places). Two are linked when named on the same page 3+ times. Columns are tenths of the book."
+ }
+}

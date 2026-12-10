@@ -1,0 +1,881 @@
+{
+ "slug": "the-war-against-boys",
+ "source": {
+  "name": "HathiTrust",
+  "id": "uva.x004400635",
+  "title": "The war against boys : how misguided feminism is harming our young men /",
+  "url": "https://babel.hathitrust.org/cgi/pt?id=uva.x004400635",
+  "edition": "2000"
+ },
+ "method": "word-counts",
+ "auto": true,
+ "role": "page",
+ "label": null,
+ "words": 83992,
+ "sentences": 4983,
+ "pages": 248,
+ "hours_silent": 5.6,
+ "hours_aloud": 9.3,
+ "difficulty": {
+  "fk_grade": 10.6,
+  "words_per_sentence": 16.9,
+  "median_sentence": null,
+  "long_sentence_share": null,
+  "syllables_per_word": 1.66
+ },
+ "dialogue_share": null,
+ "generated": "2026-12-10",
+ "vocabulary": {
+  "unique_words": 9113,
+  "ttr_1000": 0.466,
+  "rare_share": 0.0414,
+  "distinctive": [
+   {
+    "w": "fatherlessness",
+    "n": 8
+   },
+   {
+    "w": "shortchanged",
+    "n": 16
+   },
+   {
+    "w": "headmasters",
+    "n": 10
+   },
+   {
+    "w": "schoolyard",
+    "n": 12
+   },
+   {
+    "w": "patriarchal",
+    "n": 36
+   },
+   {
+    "w": "masculinity",
+    "n": 42
+   },
+   {
+    "w": "schoolboys",
+    "n": 8
+   },
+   {
+    "w": "socialization",
+    "n": 18
+   },
+   {
+    "w": "promiscuity",
+    "n": 8
+   },
+   {
+    "w": "reformers",
+    "n": 21
+   },
+   {
+    "w": "unfairness",
+    "n": 10
+   },
+   {
+    "w": "manhood",
+    "n": 22
+   },
+   {
+    "w": "academically",
+    "n": 23
+   },
+   {
+    "w": "socialized",
+    "n": 10
+   },
+   {
+    "w": "adolescence",
+    "n": 30
+   },
+   {
+    "w": "boyhood",
+    "n": 16
+   },
+   {
+    "w": "schoolchildren",
+    "n": 11
+   },
+   {
+    "w": "adolescent",
+    "n": 49
+   },
+   {
+    "w": "pedagogy",
+    "n": 14
+   },
+   {
+    "w": "boys",
+    "n": 1098
+   },
+   {
+    "w": "patriarchy",
+    "n": 13
+   },
+   {
+    "w": "esteem",
+    "n": 73
+   },
+   {
+    "w": "nurturing",
+    "n": 13
+   },
+   {
+    "w": "virtues",
+    "n": 23
+   }
+  ],
+  "words_to_know": [
+   {
+    "w": "patriarchal",
+    "n": 36
+   },
+   {
+    "w": "academically",
+    "n": 23
+   },
+   {
+    "w": "manhood",
+    "n": 22
+   },
+   {
+    "w": "reformers",
+    "n": 21
+   },
+   {
+    "w": "socialization",
+    "n": 18
+   },
+   {
+    "w": "shortchanged",
+    "n": 16
+   },
+   {
+    "w": "boyhood",
+    "n": 16
+   },
+   {
+    "w": "pedagogy",
+    "n": 14
+   },
+   {
+    "w": "patriarchy",
+    "n": 13
+   },
+   {
+    "w": "nurturing",
+    "n": 13
+   },
+   {
+    "w": "schoolyard",
+    "n": 12
+   },
+   {
+    "w": "schoolchildren",
+    "n": 11
+   },
+   {
+    "w": "repressed",
+    "n": 11
+   },
+   {
+    "w": "unfairness",
+    "n": 10
+   },
+   {
+    "w": "socialized",
+    "n": 10
+   },
+   {
+    "w": "headmasters",
+    "n": 10
+   },
+   {
+    "w": "relational",
+    "n": 9
+   },
+   {
+    "w": "partisans",
+    "n": 9
+   },
+   {
+    "w": "schoolboys",
+    "n": 8
+   },
+   {
+    "w": "promiscuity",
+    "n": 8
+   },
+   {
+    "w": "nineties",
+    "n": 8
+   },
+   {
+    "w": "antisocial",
+    "n": 8
+   },
+   {
+    "w": "socialize",
+    "n": 7
+   },
+   {
+    "w": "rearing",
+    "n": 7
+   },
+   {
+    "w": "progressivism",
+    "n": 7
+   },
+   {
+    "w": "manliness",
+    "n": 7
+   },
+   {
+    "w": "maleness",
+    "n": 7
+   },
+   {
+    "w": "hippies",
+    "n": 7
+   },
+   {
+    "w": "grader",
+    "n": 7
+   },
+   {
+    "w": "egalitarian",
+    "n": 7
+   }
+  ]
+ },
+ "arc": {
+  "points": [
+   0.529,
+   0.494,
+   0.511,
+   0.561,
+   0.606,
+   0.739,
+   0.756,
+   0.679,
+   0.56,
+   0.409,
+   0.227,
+   -0.003,
+   -0.313,
+   -0.639,
+   -1.082,
+   -1.505,
+   -1.835,
+   -2.133,
+   -2.269,
+   -2.219,
+   -2.104,
+   -1.926,
+   -1.696,
+   -1.262,
+   -0.705,
+   -0.109,
+   0.473,
+   0.896,
+   1.194,
+   1.379,
+   1.533,
+   1.661,
+   1.664,
+   1.572,
+   1.413,
+   1.251,
+   1.135,
+   1.005,
+   0.947,
+   0.913,
+   0.85,
+   0.733,
+   0.605,
+   0.497,
+   0.413,
+   0.283,
+   0.119,
+   -0.024,
+   -0.229,
+   -0.503,
+   -0.714,
+   -0.849,
+   -1.017,
+   -1.209,
+   -1.322,
+   -1.322,
+   -1.346,
+   -1.19,
+   -0.839,
+   -0.436,
+   -0.066,
+   0.4,
+   0.876,
+   1.238,
+   1.463,
+   1.567,
+   1.452,
+   1.217,
+   0.95,
+   0.66,
+   0.289,
+   -0.09,
+   -0.335,
+   -0.403,
+   -0.261,
+   0.005,
+   0.271,
+   0.495,
+   0.664,
+   0.788,
+   0.918,
+   0.926,
+   0.789,
+   0.563,
+   0.32,
+   0.036,
+   -0.221,
+   -0.404,
+   -0.527,
+   -0.669,
+   -0.683,
+   -0.679,
+   -0.712,
+   -0.801,
+   -0.849,
+   -0.926,
+   -0.947,
+   -0.982,
+   -1.0,
+   -1.135
+  ],
+  "chapter_marks": [],
+  "method": "VADER word sentiment on each page's word counts (no text), 100 equal slices, smoothed, z-scored"
+ },
+ "cast": {
+  "nodes": [
+   {
+    "id": "Gilligan",
+    "mentions": 286,
+    "first_chapter": 1,
+    "by_chapter": [
+     18,
+     3,
+     0,
+     49,
+     123,
+     51,
+     1,
+     1,
+     3,
+     37
+    ]
+   },
+   {
+    "id": "York",
+    "mentions": 118,
+    "first_chapter": 1,
+    "by_chapter": [
+     6,
+     4,
+     2,
+     7,
+     4,
+     3,
+     2,
+     2,
+     25,
+     63
+    ]
+   },
+   {
+    "id": "University",
+    "mentions": 116,
+    "first_chapter": 1,
+    "by_chapter": [
+     14,
+     5,
+     6,
+     13,
+     4,
+     9,
+     10,
+     5,
+     15,
+     35
+    ]
+   },
+   {
+    "id": "Department",
+    "mentions": 110,
+    "first_chapter": 1,
+    "by_chapter": [
+     16,
+     21,
+     12,
+     4,
+     2,
+     1,
+     3,
+     1,
+     33,
+     17
+    ]
+   },
+   {
+    "id": "Pollack",
+    "mentions": 84,
+    "first_chapter": 1,
+    "by_chapter": [
+     1,
+     0,
+     0,
+     1,
+     0,
+     60,
+     4,
+     1,
+     0,
+     17
+    ]
+   },
+   {
+    "id": "Washington",
+    "mentions": 83,
+    "first_chapter": 1,
+    "by_chapter": [
+     3,
+     6,
+     1,
+     1,
+     0,
+     1,
+     1,
+     0,
+     37,
+     33
+    ]
+   },
+   {
+    "id": "Harvard",
+    "mentions": 63,
+    "first_chapter": 1,
+    "by_chapter": [
+     4,
+     1,
+     2,
+     8,
+     12,
+     18,
+     1,
+     3,
+     2,
+     12
+    ]
+   },
+   {
+    "id": "America",
+    "mentions": 45,
+    "first_chapter": 1,
+    "by_chapter": [
+     13,
+     2,
+     3,
+     2,
+     2,
+     3,
+     3,
+     0,
+     5,
+     12
+    ]
+   },
+   {
+    "id": "Carol",
+    "mentions": 44,
+    "first_chapter": 1,
+    "by_chapter": [
+     6,
+     2,
+     1,
+     7,
+     0,
+     6,
+     0,
+     0,
+     4,
+     18
+    ]
+   },
+   {
+    "id": "Wellesley",
+    "mentions": 44,
+    "first_chapter": 1,
+    "by_chapter": [
+     3,
+     13,
+     10,
+     2,
+     0,
+     1,
+     0,
+     0,
+     9,
+     6
+    ]
+   },
+   {
+    "id": "William",
+    "mentions": 41,
+    "first_chapter": 1,
+    "by_chapter": [
+     2,
+     0,
+     7,
+     1,
+     0,
+     2,
+     2,
+     2,
+     2,
+     23
+    ]
+   },
+   {
+    "id": "McLean",
+    "mentions": 38,
+    "first_chapter": 1,
+    "by_chapter": [
+     1,
+     0,
+     0,
+     1,
+     0,
+     28,
+     0,
+     0,
+     1,
+     7
+    ]
+   }
+  ],
+  "edges": [
+   {
+    "a": "Gilligan",
+    "b": "University",
+    "w": 31
+   },
+   {
+    "a": "Carol",
+    "b": "Gilligan",
+    "w": 29
+   },
+   {
+    "a": "Gilligan",
+    "b": "Harvard",
+    "w": 29
+   },
+   {
+    "a": "Gilligan",
+    "b": "York",
+    "w": 25
+   },
+   {
+    "a": "University",
+    "b": "York",
+    "w": 25
+   },
+   {
+    "a": "Harvard",
+    "b": "University",
+    "w": 22
+   },
+   {
+    "a": "Washington",
+    "b": "York",
+    "w": 22
+   },
+   {
+    "a": "Department",
+    "b": "University",
+    "w": 21
+   },
+   {
+    "a": "University",
+    "b": "Washington",
+    "w": 18
+   },
+   {
+    "a": "Carol",
+    "b": "Harvard",
+    "w": 18
+   },
+   {
+    "a": "America",
+    "b": "Gilligan",
+    "w": 18
+   },
+   {
+    "a": "Department",
+    "b": "York",
+    "w": 17
+   },
+   {
+    "a": "Gilligan",
+    "b": "Pollack",
+    "w": 17
+   },
+   {
+    "a": "America",
+    "b": "York",
+    "w": 16
+   },
+   {
+    "a": "Carol",
+    "b": "University",
+    "w": 16
+   },
+   {
+    "a": "America",
+    "b": "University",
+    "w": 15
+   },
+   {
+    "a": "University",
+    "b": "William",
+    "w": 14
+   },
+   {
+    "a": "Carol",
+    "b": "York",
+    "w": 14
+   },
+   {
+    "a": "Department",
+    "b": "Washington",
+    "w": 14
+   },
+   {
+    "a": "Harvard",
+    "b": "York",
+    "w": 14
+   },
+   {
+    "a": "Carol",
+    "b": "Washington",
+    "w": 13
+   },
+   {
+    "a": "Department",
+    "b": "Gilligan",
+    "w": 13
+   },
+   {
+    "a": "Department",
+    "b": "Wellesley",
+    "w": 13
+   },
+   {
+    "a": "McLean",
+    "b": "Pollack",
+    "w": 12
+   },
+   {
+    "a": "Carol",
+    "b": "Department",
+    "w": 12
+   },
+   {
+    "a": "Gilligan",
+    "b": "Washington",
+    "w": 10
+   },
+   {
+    "a": "America",
+    "b": "Washington",
+    "w": 10
+   },
+   {
+    "a": "Gilligan",
+    "b": "William",
+    "w": 10
+   },
+   {
+    "a": "America",
+    "b": "William",
+    "w": 9
+   },
+   {
+    "a": "America",
+    "b": "Carol",
+    "w": 9
+   },
+   {
+    "a": "University",
+    "b": "Wellesley",
+    "w": 9
+   },
+   {
+    "a": "Department",
+    "b": "Harvard",
+    "w": 9
+   },
+   {
+    "a": "Harvard",
+    "b": "William",
+    "w": 9
+   },
+   {
+    "a": "Pollack",
+    "b": "University",
+    "w": 9
+   },
+   {
+    "a": "Washington",
+    "b": "William",
+    "w": 8
+   },
+   {
+    "a": "America",
+    "b": "Harvard",
+    "w": 8
+   },
+   {
+    "a": "Gilligan",
+    "b": "McLean",
+    "w": 8
+   },
+   {
+    "a": "Carol",
+    "b": "William",
+    "w": 8
+   },
+   {
+    "a": "Harvard",
+    "b": "Pollack",
+    "w": 8
+   },
+   {
+    "a": "William",
+    "b": "York",
+    "w": 8
+   },
+   {
+    "a": "Pollack",
+    "b": "William",
+    "w": 7
+   },
+   {
+    "a": "Harvard",
+    "b": "Washington",
+    "w": 7
+   },
+   {
+    "a": "America",
+    "b": "Department",
+    "w": 7
+   },
+   {
+    "a": "Carol",
+    "b": "Pollack",
+    "w": 7
+   },
+   {
+    "a": "Harvard",
+    "b": "McLean",
+    "w": 7
+   },
+   {
+    "a": "McLean",
+    "b": "William",
+    "w": 6
+   },
+   {
+    "a": "Gilligan",
+    "b": "Wellesley",
+    "w": 6
+   },
+   {
+    "a": "Wellesley",
+    "b": "York",
+    "w": 6
+   },
+   {
+    "a": "Harvard",
+    "b": "Wellesley",
+    "w": 6
+   },
+   {
+    "a": "Washington",
+    "b": "Wellesley",
+    "w": 6
+   },
+   {
+    "a": "McLean",
+    "b": "University",
+    "w": 6
+   },
+   {
+    "a": "Carol",
+    "b": "McLean",
+    "w": 6
+   },
+   {
+    "a": "Pollack",
+    "b": "York",
+    "w": 6
+   },
+   {
+    "a": "America",
+    "b": "Pollack",
+    "w": 5
+   },
+   {
+    "a": "Carol",
+    "b": "Wellesley",
+    "w": 5
+   },
+   {
+    "a": "Department",
+    "b": "William",
+    "w": 4
+   },
+   {
+    "a": "Pollack",
+    "b": "Washington",
+    "w": 4
+   },
+   {
+    "a": "America",
+    "b": "McLean",
+    "w": 3
+   },
+   {
+    "a": "America",
+    "b": "Wellesley",
+    "w": 3
+   },
+   {
+    "a": "Wellesley",
+    "b": "William",
+    "w": 3
+   },
+   {
+    "a": "McLean",
+    "b": "York",
+    "w": 3
+   },
+   {
+    "a": "McLean",
+    "b": "Washington",
+    "w": 3
+   }
+  ],
+  "slices": 10,
+  "method": "The most-named proper nouns in HathiTrust's per-page word counts (can include places). Two are linked when named on the same page 3+ times. Columns are tenths of the book."
+ }
+}

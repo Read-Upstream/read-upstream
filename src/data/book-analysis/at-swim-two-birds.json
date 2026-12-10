@@ -1,0 +1,756 @@
+{
+ "slug": "at-swim-two-birds",
+ "source": {
+  "name": "HathiTrust",
+  "id": "mdp.39015002159393",
+  "title": "At Swim-Two-Birds /",
+  "url": "https://babel.hathitrust.org/cgi/pt?id=mdp.39015002159393",
+  "edition": "1951"
+ },
+ "method": "word-counts",
+ "auto": true,
+ "role": "page",
+ "label": null,
+ "words": 80713,
+ "sentences": 5377,
+ "pages": 308,
+ "hours_silent": 5.4,
+ "hours_aloud": 9.0,
+ "difficulty": {
+  "fk_grade": 6.5,
+  "words_per_sentence": 15.0,
+  "median_sentence": null,
+  "long_sentence_share": null,
+  "syllables_per_word": 1.38
+ },
+ "dialogue_share": null,
+ "generated": "2026-12-10",
+ "vocabulary": {
+  "unique_words": 9523,
+  "ttr_1000": 0.432,
+  "rare_share": 0.0535,
+  "distinctive": [
+   {
+    "w": "pome",
+    "n": 17
+   },
+   {
+    "w": "piteous",
+    "n": 9
+   },
+   {
+    "w": "courteously",
+    "n": 17
+   },
+   {
+    "w": "colloquy",
+    "n": 9
+   },
+   {
+    "w": "endeavouring",
+    "n": 8
+   },
+   {
+    "w": "marsupial",
+    "n": 11
+   },
+   {
+    "w": "reminiscence",
+    "n": 14
+   },
+   {
+    "w": "attired",
+    "n": 9
+   },
+   {
+    "w": "melodious",
+    "n": 14
+   },
+   {
+    "w": "sixpence",
+    "n": 15
+   },
+   {
+    "w": "staves",
+    "n": 9
+   },
+   {
+    "w": "foregoing",
+    "n": 20
+   },
+   {
+    "w": "acorns",
+    "n": 10
+   },
+   {
+    "w": "stag",
+    "n": 23
+   },
+   {
+    "w": "pimples",
+    "n": 11
+   },
+   {
+    "w": "stout",
+    "n": 35
+   },
+   {
+    "w": "inquired",
+    "n": 11
+   },
+   {
+    "w": "clump",
+    "n": 10
+   },
+   {
+    "w": "madman",
+    "n": 18
+   },
+   {
+    "w": "countenance",
+    "n": 8
+   },
+   {
+    "w": "recital",
+    "n": 15
+   },
+   {
+    "w": "rejoined",
+    "n": 8
+   },
+   {
+    "w": "fiddle",
+    "n": 18
+   },
+   {
+    "w": "cleric",
+    "n": 16
+   }
+  ],
+  "words_to_know": [
+   {
+    "w": "foregoing",
+    "n": 20
+   },
+   {
+    "w": "madman",
+    "n": 18
+   },
+   {
+    "w": "courteously",
+    "n": 17
+   },
+   {
+    "w": "sixpence",
+    "n": 15
+   },
+   {
+    "w": "recital",
+    "n": 15
+   },
+   {
+    "w": "reminiscence",
+    "n": 14
+   },
+   {
+    "w": "melodious",
+    "n": 14
+   },
+   {
+    "w": "pimples",
+    "n": 11
+   },
+   {
+    "w": "marsupial",
+    "n": 11
+   },
+   {
+    "w": "inquired",
+    "n": 11
+   },
+   {
+    "w": "clump",
+    "n": 10
+   },
+   {
+    "w": "acorns",
+    "n": 10
+   },
+   {
+    "w": "sulphur",
+    "n": 9
+   },
+   {
+    "w": "staves",
+    "n": 9
+   },
+   {
+    "w": "frown",
+    "n": 9
+   },
+   {
+    "w": "attired",
+    "n": 9
+   },
+   {
+    "w": "shillings",
+    "n": 8
+   },
+   {
+    "w": "rejoined",
+    "n": 8
+   },
+   {
+    "w": "porridge",
+    "n": 8
+   },
+   {
+    "w": "endeavouring",
+    "n": 8
+   },
+   {
+    "w": "countenance",
+    "n": 8
+   },
+   {
+    "w": "watercress",
+    "n": 7
+   },
+   {
+    "w": "utterance",
+    "n": 7
+   },
+   {
+    "w": "thorns",
+    "n": 7
+   },
+   {
+    "w": "steers",
+    "n": 7
+   },
+   {
+    "w": "roared",
+    "n": 7
+   },
+   {
+    "w": "reciting",
+    "n": 7
+   },
+   {
+    "w": "kangaroos",
+    "n": 7
+   },
+   {
+    "w": "feeble",
+    "n": 7
+   },
+   {
+    "w": "concurred",
+    "n": 7
+   }
+  ]
+ },
+ "arc": {
+  "points": [
+   0.662,
+   0.627,
+   0.659,
+   0.657,
+   0.543,
+   0.289,
+   0.156,
+   0.219,
+   0.187,
+   0.184,
+   0.063,
+   -0.183,
+   -0.406,
+   -0.458,
+   -0.501,
+   -0.588,
+   -0.873,
+   -1.009,
+   -1.152,
+   -1.294,
+   -1.314,
+   -1.441,
+   -1.602,
+   -1.745,
+   -1.864,
+   -1.818,
+   -1.812,
+   -1.86,
+   -1.746,
+   -1.715,
+   -1.446,
+   -1.178,
+   -0.91,
+   -0.67,
+   -0.495,
+   -0.245,
+   0.089,
+   0.348,
+   0.676,
+   0.782,
+   0.856,
+   0.949,
+   1.084,
+   1.182,
+   1.145,
+   1.147,
+   1.105,
+   0.975,
+   0.964,
+   0.967,
+   0.893,
+   0.801,
+   0.775,
+   0.769,
+   0.659,
+   0.602,
+   0.71,
+   0.866,
+   1.066,
+   1.342,
+   1.609,
+   1.737,
+   1.853,
+   1.902,
+   1.956,
+   1.844,
+   1.626,
+   1.28,
+   0.87,
+   0.391,
+   0.079,
+   -0.248,
+   -0.42,
+   -0.707,
+   -0.891,
+   -1.035,
+   -1.103,
+   -1.053,
+   -0.862,
+   -0.751,
+   -0.515,
+   -0.357,
+   -0.059,
+   0.242,
+   0.449,
+   0.597,
+   0.604,
+   0.496,
+   0.345,
+   0.122,
+   -0.033,
+   -0.249,
+   -0.562,
+   -0.758,
+   -0.827,
+   -0.867,
+   -0.894,
+   -0.855,
+   -0.805,
+   -0.824
+  ],
+  "chapter_marks": [],
+  "method": "VADER word sentiment on each page's word counts (no text), 100 equal slices, smoothed, z-scored"
+ },
+ "cast": {
+  "nodes": [
+   {
+    "id": "Pooka",
+    "mentions": 230,
+    "first_chapter": 1,
+    "by_chapter": [
+     1,
+     0,
+     0,
+     0,
+     47,
+     62,
+     40,
+     16,
+     51,
+     13
+    ]
+   },
+   {
+    "id": "Furriskey",
+    "mentions": 189,
+    "first_chapter": 1,
+    "by_chapter": [
+     1,
+     10,
+     23,
+     44,
+     2,
+     0,
+     35,
+     44,
+     23,
+     7
+    ]
+   },
+   {
+    "id": "Shanahan",
+    "mentions": 162,
+    "first_chapter": 2,
+    "by_chapter": [
+     0,
+     2,
+     18,
+     48,
+     2,
+     0,
+     17,
+     32,
+     34,
+     9
+    ]
+   },
+   {
+    "id": "Lamont",
+    "mentions": 137,
+    "first_chapter": 3,
+    "by_chapter": [
+     0,
+     0,
+     17,
+     37,
+     4,
+     1,
+     26,
+     25,
+     19,
+     8
+    ]
+   },
+   {
+    "id": "Trellis",
+    "mentions": 122,
+    "first_chapter": 1,
+    "by_chapter": [
+     3,
+     19,
+     10,
+     0,
+     9,
+     1,
+     4,
+     22,
+     41,
+     13
+    ]
+   },
+   {
+    "id": "Brinsley",
+    "mentions": 94,
+    "first_chapter": 1,
+    "by_chapter": [
+     29,
+     38,
+     4,
+     0,
+     5,
+     0,
+     0,
+     18,
+     0,
+     0
+    ]
+   },
+   {
+    "id": "Sweeny",
+    "mentions": 87,
+    "first_chapter": 2,
+    "by_chapter": [
+     0,
+     1,
+     31,
+     40,
+     0,
+     6,
+     5,
+     0,
+     2,
+     2
+    ]
+   },
+   {
+    "id": "Shorty",
+    "mentions": 75,
+    "first_chapter": 3,
+    "by_chapter": [
+     0,
+     0,
+     11,
+     0,
+     0,
+     42,
+     22,
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "id": "Finn",
+    "mentions": 65,
+    "first_chapter": 1,
+    "by_chapter": [
+     49,
+     0,
+     5,
+     7,
+     0,
+     0,
+     4,
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "id": "Orlick",
+    "mentions": 63,
+    "first_chapter": 7,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     13,
+     27,
+     18,
+     5
+    ]
+   },
+   {
+    "id": "Casey",
+    "mentions": 58,
+    "first_chapter": 4,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     18,
+     0,
+     30,
+     7,
+     0,
+     1,
+     2
+    ]
+   },
+   {
+    "id": "Corcoran",
+    "mentions": 43,
+    "first_chapter": 4,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     10,
+     7,
+     10,
+     4,
+     0,
+     0,
+     12
+    ]
+   }
+  ],
+  "edges": [
+   {
+    "a": "Furriskey",
+    "b": "Shanahan",
+    "w": 62
+   },
+   {
+    "a": "Furriskey",
+    "b": "Lamont",
+    "w": 60
+   },
+   {
+    "a": "Lamont",
+    "b": "Shanahan",
+    "w": 57
+   },
+   {
+    "a": "Pooka",
+    "b": "Trellis",
+    "w": 28
+   },
+   {
+    "a": "Pooka",
+    "b": "Shorty",
+    "w": 25
+   },
+   {
+    "a": "Furriskey",
+    "b": "Trellis",
+    "w": 21
+   },
+   {
+    "a": "Lamont",
+    "b": "Orlick",
+    "w": 21
+   },
+   {
+    "a": "Furriskey",
+    "b": "Orlick",
+    "w": 20
+   },
+   {
+    "a": "Orlick",
+    "b": "Shanahan",
+    "w": 20
+   },
+   {
+    "a": "Lamont",
+    "b": "Pooka",
+    "w": 19
+   },
+   {
+    "a": "Shanahan",
+    "b": "Trellis",
+    "w": 18
+   },
+   {
+    "a": "Lamont",
+    "b": "Trellis",
+    "w": 18
+   },
+   {
+    "a": "Orlick",
+    "b": "Pooka",
+    "w": 18
+   },
+   {
+    "a": "Casey",
+    "b": "Pooka",
+    "w": 16
+   },
+   {
+    "a": "Orlick",
+    "b": "Trellis",
+    "w": 16
+   },
+   {
+    "a": "Pooka",
+    "b": "Shanahan",
+    "w": 15
+   },
+   {
+    "a": "Furriskey",
+    "b": "Pooka",
+    "w": 13
+   },
+   {
+    "a": "Casey",
+    "b": "Shorty",
+    "w": 12
+   },
+   {
+    "a": "Brinsley",
+    "b": "Trellis",
+    "w": 9
+   },
+   {
+    "a": "Pooka",
+    "b": "Sweeny",
+    "w": 9
+   },
+   {
+    "a": "Finn",
+    "b": "Furriskey",
+    "w": 8
+   },
+   {
+    "a": "Casey",
+    "b": "Furriskey",
+    "w": 8
+   },
+   {
+    "a": "Casey",
+    "b": "Shanahan",
+    "w": 8
+   },
+   {
+    "a": "Casey",
+    "b": "Lamont",
+    "w": 7
+   },
+   {
+    "a": "Finn",
+    "b": "Shanahan",
+    "w": 6
+   },
+   {
+    "a": "Furriskey",
+    "b": "Sweeny",
+    "w": 6
+   },
+   {
+    "a": "Shanahan",
+    "b": "Sweeny",
+    "w": 6
+   },
+   {
+    "a": "Lamont",
+    "b": "Sweeny",
+    "w": 6
+   },
+   {
+    "a": "Brinsley",
+    "b": "Furriskey",
+    "w": 5
+   },
+   {
+    "a": "Finn",
+    "b": "Lamont",
+    "w": 5
+   },
+   {
+    "a": "Finn",
+    "b": "Sweeny",
+    "w": 5
+   },
+   {
+    "a": "Shorty",
+    "b": "Sweeny",
+    "w": 5
+   },
+   {
+    "a": "Casey",
+    "b": "Sweeny",
+    "w": 5
+   },
+   {
+    "a": "Sweeny",
+    "b": "Trellis",
+    "w": 4
+   },
+   {
+    "a": "Casey",
+    "b": "Finn",
+    "w": 3
+   },
+   {
+    "a": "Finn",
+    "b": "Pooka",
+    "w": 3
+   },
+   {
+    "a": "Orlick",
+    "b": "Shorty",
+    "w": 3
+   }
+  ],
+  "slices": 10,
+  "method": "The most-named proper nouns in HathiTrust's per-page word counts (can include places). Two are linked when named on the same page 3+ times. Columns are tenths of the book."
+ }
+}

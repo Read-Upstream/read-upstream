@@ -1,0 +1,591 @@
+{
+ "slug": "the-giver",
+ "source": {
+  "name": "HathiTrust",
+  "id": "pst.000059005964",
+  "title": "The giver /",
+  "url": "https://babel.hathitrust.org/cgi/pt?id=pst.000059005964",
+  "edition": "1993"
+ },
+ "method": "word-counts",
+ "auto": true,
+ "role": "page",
+ "label": null,
+ "words": 45038,
+ "sentences": 4141,
+ "pages": 194,
+ "hours_silent": 3.0,
+ "hours_aloud": 5.0,
+ "difficulty": {
+  "fk_grade": 4.9,
+  "words_per_sentence": 10.9,
+  "median_sentence": null,
+  "long_sentence_share": null,
+  "syllables_per_word": 1.38
+ },
+ "dialogue_share": null,
+ "generated": "2026-12-10",
+ "vocabulary": {
+  "unique_words": 4307,
+  "ttr_1000": 0.393,
+  "rare_share": 0.0184,
+  "distinctive": [
+   {
+    "w": "sled",
+    "n": 35
+   },
+   {
+    "w": "nodded",
+    "n": 50
+   },
+   {
+    "w": "grinned",
+    "n": 12
+   },
+   {
+    "w": "sighed",
+    "n": 17
+   },
+   {
+    "w": "soundly",
+    "n": 11
+   },
+   {
+    "w": "chuckled",
+    "n": 12
+   },
+   {
+    "w": "glanced",
+    "n": 15
+   },
+   {
+    "w": "tunic",
+    "n": 12
+   },
+   {
+    "w": "rudeness",
+    "n": 8
+   },
+   {
+    "w": "bicycles",
+    "n": 15
+   },
+   {
+    "w": "dwelling",
+    "n": 32
+   },
+   {
+    "w": "whispered",
+    "n": 14
+   },
+   {
+    "w": "ribbons",
+    "n": 10
+   },
+   {
+    "w": "waved",
+    "n": 14
+   },
+   {
+    "w": "bicycle",
+    "n": 38
+   },
+   {
+    "w": "midday",
+    "n": 9
+   },
+   {
+    "w": "shrugged",
+    "n": 8
+   },
+   {
+    "w": "smiled",
+    "n": 26
+   },
+   {
+    "w": "stared",
+    "n": 12
+   },
+   {
+    "w": "beside",
+    "n": 44
+   },
+   {
+    "w": "crib",
+    "n": 8
+   },
+   {
+    "w": "memories",
+    "n": 83
+   },
+   {
+    "w": "warmth",
+    "n": 15
+   },
+   {
+    "w": "silently",
+    "n": 9
+   }
+  ],
+  "words_to_know": [
+   {
+    "w": "sighed",
+    "n": 17
+   },
+   {
+    "w": "glanced",
+    "n": 15
+   },
+   {
+    "w": "tunic",
+    "n": 12
+   },
+   {
+    "w": "grinned",
+    "n": 12
+   },
+   {
+    "w": "chuckled",
+    "n": 12
+   },
+   {
+    "w": "soundly",
+    "n": 11
+   },
+   {
+    "w": "rudeness",
+    "n": 8
+   },
+   {
+    "w": "puzzled",
+    "n": 7
+   },
+   {
+    "w": "nervously",
+    "n": 7
+   },
+   {
+    "w": "hesitated",
+    "n": 7
+   },
+   {
+    "w": "giggled",
+    "n": 7
+   },
+   {
+    "w": "frowned",
+    "n": 7
+   },
+   {
+    "w": "murmur",
+    "n": 6
+   },
+   {
+    "w": "hunched",
+    "n": 6
+   },
+   {
+    "w": "grinning",
+    "n": 6
+   },
+   {
+    "w": "chastisement",
+    "n": 6
+   },
+   {
+    "w": "bathed",
+    "n": 6
+   },
+   {
+    "w": "uneasily",
+    "n": 5
+   },
+   {
+    "w": "syringe",
+    "n": 5
+   },
+   {
+    "w": "stroked",
+    "n": 5
+   },
+   {
+    "w": "someplace",
+    "n": 5
+   },
+   {
+    "w": "solemnly",
+    "n": 5
+   },
+   {
+    "w": "murmured",
+    "n": 5
+   },
+   {
+    "w": "cheerfully",
+    "n": 5
+   },
+   {
+    "w": "unwrapped",
+    "n": 4
+   },
+   {
+    "w": "tentatively",
+    "n": 4
+   },
+   {
+    "w": "sympathetically",
+    "n": 4
+   },
+   {
+    "w": "shrubbery",
+    "n": 4
+   },
+   {
+    "w": "shivered",
+    "n": 4
+   },
+   {
+    "w": "serene",
+    "n": 4
+   }
+  ]
+ },
+ "arc": {
+  "points": [
+   -0.773,
+   -0.658,
+   -0.45,
+   -0.26,
+   -0.09,
+   0.207,
+   0.499,
+   0.723,
+   0.928,
+   1.187,
+   1.432,
+   1.584,
+   1.684,
+   1.724,
+   1.765,
+   1.821,
+   1.868,
+   1.854,
+   1.755,
+   1.608,
+   1.397,
+   1.235,
+   1.156,
+   1.076,
+   0.949,
+   0.807,
+   0.696,
+   0.634,
+   0.607,
+   0.666,
+   0.66,
+   0.506,
+   0.336,
+   0.205,
+   0.094,
+   0.043,
+   -0.073,
+   -0.216,
+   -0.375,
+   -0.457,
+   -0.393,
+   -0.305,
+   -0.274,
+   -0.213,
+   -0.138,
+   0.066,
+   0.264,
+   0.386,
+   0.415,
+   0.417,
+   0.361,
+   0.3,
+   0.129,
+   -0.194,
+   -0.662,
+   -1.084,
+   -1.367,
+   -1.579,
+   -1.86,
+   -2.05,
+   -2.091,
+   -1.955,
+   -1.635,
+   -1.163,
+   -0.751,
+   -0.489,
+   -0.195,
+   0.251,
+   0.607,
+   0.85,
+   0.95,
+   0.925,
+   0.79,
+   0.733,
+   0.763,
+   0.698,
+   0.485,
+   0.293,
+   0.093,
+   -0.069,
+   -0.165,
+   -0.279,
+   -0.436,
+   -0.554,
+   -0.64,
+   -0.718,
+   -0.787,
+   -0.926,
+   -1.028,
+   -1.153,
+   -1.202,
+   -1.249,
+   -1.36,
+   -1.453,
+   -1.442,
+   -1.371,
+   -1.306,
+   -1.255,
+   -1.189,
+   -1.153
+  ],
+  "chapter_marks": [],
+  "method": "VADER word sentiment on each page's word counts (no text), 100 equal slices, smoothed, z-scored"
+ },
+ "cast": {
+  "nodes": [
+   {
+    "id": "Jonas",
+    "mentions": 653,
+    "first_chapter": 1,
+    "by_chapter": [
+     55,
+     53,
+     66,
+     59,
+     60,
+     74,
+     68,
+     76,
+     101,
+     41
+    ]
+   },
+   {
+    "id": "Giver",
+    "mentions": 184,
+    "first_chapter": 5,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     0,
+     1,
+     52,
+     33,
+     27,
+     61,
+     10
+    ]
+   },
+   {
+    "id": "Lily",
+    "mentions": 115,
+    "first_chapter": 1,
+    "by_chapter": [
+     34,
+     30,
+     16,
+     4,
+     0,
+     7,
+     6,
+     14,
+     1,
+     3
+    ]
+   },
+   {
+    "id": "Asher",
+    "mentions": 105,
+    "first_chapter": 1,
+    "by_chapter": [
+     11,
+     22,
+     18,
+     34,
+     0,
+     3,
+     0,
+     14,
+     2,
+     1
+    ]
+   },
+   {
+    "id": "Gabriel",
+    "mentions": 84,
+    "first_chapter": 1,
+    "by_chapter": [
+     1,
+     4,
+     7,
+     1,
+     2,
+     2,
+     14,
+     11,
+     1,
+     41
+    ]
+   },
+   {
+    "id": "Fiona",
+    "mentions": 39,
+    "first_chapter": 2,
+    "by_chapter": [
+     0,
+     5,
+     7,
+     4,
+     3,
+     10,
+     1,
+     6,
+     2,
+     1
+    ]
+   },
+   {
+    "id": "Gabe",
+    "mentions": 27,
+    "first_chapter": 1,
+    "by_chapter": [
+     2,
+     0,
+     4,
+     0,
+     0,
+     0,
+     1,
+     6,
+     0,
+     14
+    ]
+   }
+  ],
+  "edges": [
+   {
+    "a": "Giver",
+    "b": "Jonas",
+    "w": 63
+   },
+   {
+    "a": "Jonas",
+    "b": "Lily",
+    "w": 46
+   },
+   {
+    "a": "Gabriel",
+    "b": "Jonas",
+    "w": 35
+   },
+   {
+    "a": "Asher",
+    "b": "Jonas",
+    "w": 32
+   },
+   {
+    "a": "Fiona",
+    "b": "Jonas",
+    "w": 21
+   },
+   {
+    "a": "Gabe",
+    "b": "Jonas",
+    "w": 18
+   },
+   {
+    "a": "Gabe",
+    "b": "Gabriel",
+    "w": 14
+   },
+   {
+    "a": "Asher",
+    "b": "Lily",
+    "w": 14
+   },
+   {
+    "a": "Gabriel",
+    "b": "Lily",
+    "w": 13
+   },
+   {
+    "a": "Gabriel",
+    "b": "Giver",
+    "w": 13
+   },
+   {
+    "a": "Asher",
+    "b": "Fiona",
+    "w": 11
+   },
+   {
+    "a": "Gabe",
+    "b": "Lily",
+    "w": 10
+   },
+   {
+    "a": "Fiona",
+    "b": "Giver",
+    "w": 7
+   },
+   {
+    "a": "Giver",
+    "b": "Lily",
+    "w": 7
+   },
+   {
+    "a": "Asher",
+    "b": "Gabe",
+    "w": 5
+   },
+   {
+    "a": "Fiona",
+    "b": "Gabe",
+    "w": 5
+   },
+   {
+    "a": "Asher",
+    "b": "Gabriel",
+    "w": 4
+   },
+   {
+    "a": "Fiona",
+    "b": "Gabriel",
+    "w": 4
+   },
+   {
+    "a": "Fiona",
+    "b": "Lily",
+    "w": 4
+   },
+   {
+    "a": "Gabe",
+    "b": "Giver",
+    "w": 4
+   },
+   {
+    "a": "Asher",
+    "b": "Giver",
+    "w": 3
+   }
+  ],
+  "slices": 10,
+  "method": "The most-named proper nouns in HathiTrust's per-page word counts (can include places). Two are linked when named on the same page 3+ times. Columns are tenths of the book."
+ }
+}

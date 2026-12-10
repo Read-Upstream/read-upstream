@@ -1,0 +1,791 @@
+{
+ "slug": "art-and-illusion",
+ "source": {
+  "name": "HathiTrust",
+  "id": "mdp.39015009195663",
+  "title": "Art and illusion; a study in the psychology of pictorial representation.",
+  "url": "https://babel.hathitrust.org/cgi/pt?id=mdp.39015009195663",
+  "edition": "1960"
+ },
+ "method": "word-counts",
+ "auto": true,
+ "role": "page",
+ "label": null,
+ "words": 139513,
+ "sentences": 7245,
+ "pages": 498,
+ "hours_silent": 9.3,
+ "hours_aloud": 15.5,
+ "difficulty": {
+  "fk_grade": 10.4,
+  "words_per_sentence": 19.3,
+  "median_sentence": null,
+  "long_sentence_share": null,
+  "syllables_per_word": 1.57
+ },
+ "dialogue_share": null,
+ "generated": "2026-12-10",
+ "vocabulary": {
+  "unique_words": 12590,
+  "ttr_1000": 0.459,
+  "rare_share": 0.054,
+  "distinctive": [
+   {
+    "w": "physiognomic",
+    "n": 17
+   },
+   {
+    "w": "schemata",
+    "n": 46
+   },
+   {
+    "w": "inkblots",
+    "n": 9
+   },
+   {
+    "w": "cryptograms",
+    "n": 9
+   },
+   {
+    "w": "mimesis",
+    "n": 22
+   },
+   {
+    "w": "inkblot",
+    "n": 11
+   },
+   {
+    "w": "foreshortening",
+    "n": 11
+   },
+   {
+    "w": "putti",
+    "n": 10
+   },
+   {
+    "w": "diagrammatic",
+    "n": 9
+   },
+   {
+    "w": "cubism",
+    "n": 27
+   },
+   {
+    "w": "beholder",
+    "n": 67
+   },
+   {
+    "w": "trompe",
+    "n": 16
+   },
+   {
+    "w": "synesthesia",
+    "n": 15
+   },
+   {
+    "w": "illusionist",
+    "n": 23
+   },
+   {
+    "w": "impressionists",
+    "n": 21
+   },
+   {
+    "w": "schema",
+    "n": 102
+   },
+   {
+    "w": "woodcut",
+    "n": 25
+   },
+   {
+    "w": "peinture",
+    "n": 13
+   },
+   {
+    "w": "universals",
+    "n": 12
+   },
+   {
+    "w": "brushstrokes",
+    "n": 13
+   },
+   {
+    "w": "imitative",
+    "n": 10
+   },
+   {
+    "w": "gradations",
+    "n": 11
+   },
+   {
+    "w": "lithograph",
+    "n": 14
+   },
+   {
+    "w": "impressionism",
+    "n": 16
+   }
+  ],
+  "words_to_know": [
+   {
+    "w": "schema",
+    "n": 102
+   },
+   {
+    "w": "beholder",
+    "n": 67
+   },
+   {
+    "w": "schematic",
+    "n": 37
+   },
+   {
+    "w": "caricature",
+    "n": 30
+   },
+   {
+    "w": "cubism",
+    "n": 27
+   },
+   {
+    "w": "woodcut",
+    "n": 25
+   },
+   {
+    "w": "pictorial",
+    "n": 25
+   },
+   {
+    "w": "illusionist",
+    "n": 23
+   },
+   {
+    "w": "mimesis",
+    "n": 22
+   },
+   {
+    "w": "impressionists",
+    "n": 21
+   },
+   {
+    "w": "naturalistic",
+    "n": 20
+   },
+   {
+    "w": "motifs",
+    "n": 18
+   },
+   {
+    "w": "trompe",
+    "n": 16
+   },
+   {
+    "w": "rhinoceros",
+    "n": 16
+   },
+   {
+    "w": "impressionism",
+    "n": 16
+   },
+   {
+    "w": "synesthesia",
+    "n": 15
+   },
+   {
+    "w": "lithograph",
+    "n": 14
+   },
+   {
+    "w": "representational",
+    "n": 13
+   },
+   {
+    "w": "peinture",
+    "n": 13
+   },
+   {
+    "w": "impressionist",
+    "n": 13
+   },
+   {
+    "w": "etching",
+    "n": 13
+   },
+   {
+    "w": "captions",
+    "n": 13
+   },
+   {
+    "w": "brushstrokes",
+    "n": 13
+   },
+   {
+    "w": "universals",
+    "n": 12
+   },
+   {
+    "w": "perceptual",
+    "n": 12
+   },
+   {
+    "w": "guesses",
+    "n": 12
+   },
+   {
+    "w": "ambiguities",
+    "n": 12
+   },
+   {
+    "w": "naturalism",
+    "n": 11
+   },
+   {
+    "w": "instructive",
+    "n": 11
+   },
+   {
+    "w": "indistinguishable",
+    "n": 11
+   }
+  ]
+ },
+ "arc": {
+  "points": [
+   1.708,
+   1.619,
+   1.487,
+   1.354,
+   1.235,
+   1.005,
+   0.862,
+   0.744,
+   0.645,
+   0.514,
+   0.427,
+   0.39,
+   0.407,
+   0.437,
+   0.438,
+   0.415,
+   0.391,
+   0.37,
+   0.375,
+   0.304,
+   0.263,
+   0.189,
+   0.099,
+   0.029,
+   -0.047,
+   -0.149,
+   -0.234,
+   -0.341,
+   -0.293,
+   -0.268,
+   -0.192,
+   -0.108,
+   0.004,
+   0.122,
+   0.333,
+   0.554,
+   0.819,
+   0.963,
+   1.061,
+   1.058,
+   1.094,
+   1.095,
+   1.062,
+   0.99,
+   0.87,
+   0.68,
+   0.511,
+   0.385,
+   0.324,
+   0.21,
+   0.141,
+   0.109,
+   -0.004,
+   -0.103,
+   -0.17,
+   -0.247,
+   -0.311,
+   -0.376,
+   -0.454,
+   -0.567,
+   -0.677,
+   -0.718,
+   -0.735,
+   -0.669,
+   -0.545,
+   -0.412,
+   -0.271,
+   -0.07,
+   0.152,
+   0.402,
+   0.635,
+   0.839,
+   0.963,
+   1.001,
+   1.011,
+   1.013,
+   1.015,
+   0.994,
+   0.899,
+   0.712,
+   0.499,
+   0.24,
+   -0.028,
+   -0.29,
+   -0.56,
+   -0.927,
+   -1.318,
+   -1.709,
+   -1.922,
+   -2.065,
+   -2.167,
+   -2.168,
+   -2.196,
+   -2.27,
+   -2.249,
+   -2.214,
+   -2.116,
+   -2.093,
+   -2.109,
+   -2.105
+  ],
+  "chapter_marks": [],
+  "method": "VADER word sentiment on each page's word counts (no text), 100 equal slices, smoothed, z-scored"
+ },
+ "cast": {
+  "nodes": [
+   {
+    "id": "London",
+    "mentions": 258,
+    "first_chapter": 1,
+    "by_chapter": [
+     62,
+     3,
+     0,
+     0,
+     1,
+     6,
+     1,
+     1,
+     65,
+     119
+    ]
+   },
+   {
+    "id": "York",
+    "mentions": 150,
+    "first_chapter": 1,
+    "by_chapter": [
+     31,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     47,
+     72
+    ]
+   },
+   {
+    "id": "Paris",
+    "mentions": 65,
+    "first_chapter": 1,
+    "by_chapter": [
+     25,
+     4,
+     0,
+     5,
+     0,
+     1,
+     0,
+     3,
+     7,
+     20
+    ]
+   },
+   {
+    "id": "National",
+    "mentions": 56,
+    "first_chapter": 1,
+    "by_chapter": [
+     44,
+     5,
+     0,
+     1,
+     0,
+     0,
+     0,
+     0,
+     4,
+     2
+    ]
+   },
+   {
+    "id": "Washington",
+    "mentions": 46,
+    "first_chapter": 1,
+    "by_chapter": [
+     38,
+     3,
+     0,
+     0,
+     0,
+     0,
+     1,
+     0,
+     3,
+     1
+    ]
+   },
+   {
+    "id": "Wivenhoe",
+    "mentions": 41,
+    "first_chapter": 1,
+    "by_chapter": [
+     7,
+     6,
+     0,
+     0,
+     1,
+     3,
+     9,
+     4,
+     4,
+     7
+    ]
+   },
+   {
+    "id": "Kunst",
+    "mentions": 41,
+    "first_chapter": 1,
+    "by_chapter": [
+     3,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     14,
+     24
+    ]
+   },
+   {
+    "id": "Gainsborough",
+    "mentions": 32,
+    "first_chapter": 1,
+    "by_chapter": [
+     5,
+     1,
+     0,
+     0,
+     5,
+     0,
+     0,
+     9,
+     4,
+     8
+    ]
+   },
+   {
+    "id": "Renaissance",
+    "mentions": 32,
+    "first_chapter": 1,
+    "by_chapter": [
+     4,
+     5,
+     3,
+     4,
+     4,
+     1,
+     1,
+     0,
+     3,
+     7
+    ]
+   },
+   {
+    "id": "Rome",
+    "mentions": 31,
+    "first_chapter": 1,
+    "by_chapter": [
+     10,
+     6,
+     0,
+     0,
+     3,
+     0,
+     2,
+     0,
+     3,
+     7
+    ]
+   },
+   {
+    "id": "Berlin",
+    "mentions": 31,
+    "first_chapter": 1,
+    "by_chapter": [
+     7,
+     0,
+     0,
+     1,
+     0,
+     0,
+     0,
+     0,
+     8,
+     15
+    ]
+   },
+   {
+    "id": "George",
+    "mentions": 30,
+    "first_chapter": 1,
+    "by_chapter": [
+     4,
+     4,
+     0,
+     0,
+     0,
+     0,
+     0,
+     2,
+     6,
+     14
+    ]
+   }
+  ],
+  "edges": [
+   {
+    "a": "London",
+    "b": "York",
+    "w": 48
+   },
+   {
+    "a": "London",
+    "b": "Paris",
+    "w": 26
+   },
+   {
+    "a": "Kunst",
+    "b": "London",
+    "w": 26
+   },
+   {
+    "a": "Kunst",
+    "b": "York",
+    "w": 22
+   },
+   {
+    "a": "Berlin",
+    "b": "London",
+    "w": 21
+   },
+   {
+    "a": "London",
+    "b": "National",
+    "w": 19
+   },
+   {
+    "a": "Paris",
+    "b": "York",
+    "w": 19
+   },
+   {
+    "a": "National",
+    "b": "Washington",
+    "w": 17
+   },
+   {
+    "a": "Berlin",
+    "b": "York",
+    "w": 17
+   },
+   {
+    "a": "London",
+    "b": "Washington",
+    "w": 15
+   },
+   {
+    "a": "Berlin",
+    "b": "Kunst",
+    "w": 15
+   },
+   {
+    "a": "London",
+    "b": "Rome",
+    "w": 14
+   },
+   {
+    "a": "National",
+    "b": "York",
+    "w": 13
+   },
+   {
+    "a": "Washington",
+    "b": "York",
+    "w": 13
+   },
+   {
+    "a": "Kunst",
+    "b": "Paris",
+    "w": 12
+   },
+   {
+    "a": "Berlin",
+    "b": "Paris",
+    "w": 12
+   },
+   {
+    "a": "George",
+    "b": "London",
+    "w": 11
+   },
+   {
+    "a": "National",
+    "b": "Paris",
+    "w": 9
+   },
+   {
+    "a": "Paris",
+    "b": "Rome",
+    "w": 9
+   },
+   {
+    "a": "Rome",
+    "b": "York",
+    "w": 9
+   },
+   {
+    "a": "National",
+    "b": "Rome",
+    "w": 8
+   },
+   {
+    "a": "George",
+    "b": "York",
+    "w": 8
+   },
+   {
+    "a": "Gainsborough",
+    "b": "Wivenhoe",
+    "w": 8
+   },
+   {
+    "a": "Paris",
+    "b": "Washington",
+    "w": 7
+   },
+   {
+    "a": "National",
+    "b": "Wivenhoe",
+    "w": 6
+   },
+   {
+    "a": "Washington",
+    "b": "Wivenhoe",
+    "w": 6
+   },
+   {
+    "a": "London",
+    "b": "Wivenhoe",
+    "w": 5
+   },
+   {
+    "a": "Gainsborough",
+    "b": "York",
+    "w": 5
+   },
+   {
+    "a": "Rome",
+    "b": "Washington",
+    "w": 5
+   },
+   {
+    "a": "George",
+    "b": "Kunst",
+    "w": 5
+   },
+   {
+    "a": "Gainsborough",
+    "b": "National",
+    "w": 4
+   },
+   {
+    "a": "Gainsborough",
+    "b": "Washington",
+    "w": 4
+   },
+   {
+    "a": "George",
+    "b": "Paris",
+    "w": 4
+   },
+   {
+    "a": "George",
+    "b": "Rome",
+    "w": 4
+   },
+   {
+    "a": "Berlin",
+    "b": "Rome",
+    "w": 4
+   },
+   {
+    "a": "Gainsborough",
+    "b": "London",
+    "w": 4
+   },
+   {
+    "a": "Paris",
+    "b": "Renaissance",
+    "w": 4
+   },
+   {
+    "a": "George",
+    "b": "National",
+    "w": 3
+   },
+   {
+    "a": "George",
+    "b": "Washington",
+    "w": 3
+   },
+   {
+    "a": "Wivenhoe",
+    "b": "York",
+    "w": 3
+   },
+   {
+    "a": "Gainsborough",
+    "b": "Paris",
+    "w": 3
+   },
+   {
+    "a": "George",
+    "b": "Wivenhoe",
+    "w": 3
+   },
+   {
+    "a": "London",
+    "b": "Renaissance",
+    "w": 3
+   },
+   {
+    "a": "Renaissance",
+    "b": "York",
+    "w": 3
+   }
+  ],
+  "slices": 10,
+  "method": "The most-named proper nouns in HathiTrust's per-page word counts (can include places). Two are linked when named on the same page 3+ times. Columns are tenths of the book."
+ }
+}

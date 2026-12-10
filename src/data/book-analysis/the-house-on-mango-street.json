@@ -1,0 +1,499 @@
+{
+ "slug": "the-house-on-mango-street",
+ "source": {
+  "name": "HathiTrust",
+  "id": "txu.059173017242552",
+  "title": "The house on Mango Street /",
+  "url": "https://babel.hathitrust.org/cgi/pt?id=txu.059173017242552",
+  "edition": "1984"
+ },
+ "method": "word-counts",
+ "auto": true,
+ "role": "page",
+ "label": null,
+ "words": 18772,
+ "sentences": 1563,
+ "pages": 100,
+ "hours_silent": 1.3,
+ "hours_aloud": 2.1,
+ "difficulty": {
+  "fk_grade": 3.9,
+  "words_per_sentence": 12.0,
+  "median_sentence": null,
+  "long_sentence_share": null,
+  "syllables_per_word": 1.25
+ },
+ "dialogue_share": null,
+ "generated": "2026-12-10",
+ "vocabulary": {
+  "unique_words": 2493,
+  "ttr_1000": 0.389,
+  "rare_share": 0.0172,
+  "distinctive": [
+   {
+    "w": "skinny",
+    "n": 16
+   },
+   {
+    "w": "hips",
+    "n": 9
+   },
+   {
+    "w": "aunt",
+    "n": 14
+   },
+   {
+    "w": "stairs",
+    "n": 13
+   },
+   {
+    "w": "monkey",
+    "n": 11
+   },
+   {
+    "w": "pale",
+    "n": 10
+   },
+   {
+    "w": "shoes",
+    "n": 38
+   },
+   {
+    "w": "ashamed",
+    "n": 9
+   },
+   {
+    "w": "cousin",
+    "n": 20
+   },
+   {
+    "w": "clouds",
+    "n": 11
+   },
+   {
+    "w": "cats",
+    "n": 14
+   },
+   {
+    "w": "sisters",
+    "n": 12
+   },
+   {
+    "w": "bones",
+    "n": 9
+   },
+   {
+    "w": "ugly",
+    "n": 11
+   },
+   {
+    "w": "pink",
+    "n": 13
+   },
+   {
+    "w": "wooden",
+    "n": 8
+   },
+   {
+    "w": "somebody",
+    "n": 22
+   },
+   {
+    "w": "thick",
+    "n": 10
+   },
+   {
+    "w": "keys",
+    "n": 8
+   },
+   {
+    "w": "laugh",
+    "n": 14
+   },
+   {
+    "w": "smell",
+    "n": 9
+   },
+   {
+    "w": "garden",
+    "n": 17
+   },
+   {
+    "w": "yellow",
+    "n": 14
+   },
+   {
+    "w": "window",
+    "n": 17
+   }
+  ],
+  "words_to_know": [
+   {
+    "w": "cumulus",
+    "n": 7
+   },
+   {
+    "w": "linoleum",
+    "n": 5
+   },
+   {
+    "w": "canteen",
+    "n": 5
+   },
+   {
+    "w": "papaya",
+    "n": 4
+   },
+   {
+    "w": "ironing",
+    "n": 4
+   },
+   {
+    "w": "washroom",
+    "n": 3
+   },
+   {
+    "w": "tamales",
+    "n": 3
+   },
+   {
+    "w": "schoolyard",
+    "n": 3
+   },
+   {
+    "w": "raggedy",
+    "n": 3
+   },
+   {
+    "w": "nylons",
+    "n": 3
+   },
+   {
+    "w": "laundromat",
+    "n": 3
+   }
+  ]
+ },
+ "arc": {
+  "points": [
+   0.188,
+   0.428,
+   0.701,
+   0.935,
+   1.151,
+   1.495,
+   1.711,
+   1.874,
+   2.018,
+   2.224,
+   2.194,
+   2.006,
+   1.829,
+   1.574,
+   1.351,
+   1.099,
+   0.852,
+   0.637,
+   0.297,
+   0.099,
+   0.014,
+   -0.094,
+   -0.137,
+   -0.132,
+   -0.015,
+   0.113,
+   0.229,
+   0.416,
+   0.517,
+   0.561,
+   0.569,
+   0.523,
+   0.492,
+   0.389,
+   0.281,
+   0.183,
+   0.046,
+   0.011,
+   -0.001,
+   -0.016,
+   -0.059,
+   -0.209,
+   -0.36,
+   -0.484,
+   -0.669,
+   -0.842,
+   -1.089,
+   -1.282,
+   -1.451,
+   -1.504,
+   -1.49,
+   -1.434,
+   -1.337,
+   -1.194,
+   -0.967,
+   -0.626,
+   -0.378,
+   -0.096,
+   0.156,
+   0.463,
+   0.726,
+   0.846,
+   1.016,
+   1.053,
+   0.876,
+   0.773,
+   0.635,
+   0.434,
+   0.167,
+   -0.055,
+   -0.19,
+   -0.426,
+   -0.554,
+   -0.506,
+   -0.553,
+   -0.733,
+   -0.869,
+   -1.025,
+   -1.227,
+   -1.396,
+   -1.518,
+   -1.709,
+   -1.912,
+   -2.046,
+   -1.919,
+   -1.797,
+   -1.575,
+   -1.304,
+   -1.086,
+   -0.817,
+   -0.494,
+   -0.223,
+   0.075,
+   0.23,
+   0.412,
+   0.482,
+   0.527,
+   0.611,
+   0.649,
+   0.658
+  ],
+  "chapter_marks": [],
+  "method": "VADER word sentiment on each page's word counts (no text), 100 equal slices, smoothed, z-scored"
+ },
+ "cast": {
+  "nodes": [
+   {
+    "id": "Sally",
+    "mentions": 37,
+    "first_chapter": 1,
+    "by_chapter": [
+     2,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     11,
+     15,
+     9
+    ]
+   },
+   {
+    "id": "Nenny",
+    "mentions": 37,
+    "first_chapter": 1,
+    "by_chapter": [
+     7,
+     10,
+     7,
+     1,
+     6,
+     0,
+     2,
+     1,
+     3,
+     0
+    ]
+   },
+   {
+    "id": "Rachel",
+    "mentions": 36,
+    "first_chapter": 2,
+    "by_chapter": [
+     0,
+     10,
+     6,
+     8,
+     7,
+     2,
+     0,
+     1,
+     0,
+     2
+    ]
+   },
+   {
+    "id": "Lucy",
+    "mentions": 32,
+    "first_chapter": 2,
+    "by_chapter": [
+     0,
+     9,
+     5,
+     7,
+     7,
+     2,
+     0,
+     0,
+     0,
+     2
+    ]
+   },
+   {
+    "id": "Mango",
+    "mentions": 25,
+    "first_chapter": 1,
+    "by_chapter": [
+     9,
+     2,
+     0,
+     1,
+     0,
+     0,
+     1,
+     2,
+     0,
+     10
+    ]
+   },
+   {
+    "id": "Ruthie",
+    "mentions": 22,
+    "first_chapter": 1,
+    "by_chapter": [
+     1,
+     0,
+     0,
+     0,
+     0,
+     1,
+     20,
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "id": "Louie",
+    "mentions": 18,
+    "first_chapter": 1,
+    "by_chapter": [
+     1,
+     15,
+     2,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "id": "Marin",
+    "mentions": 18,
+    "first_chapter": 1,
+    "by_chapter": [
+     1,
+     3,
+     11,
+     0,
+     0,
+     3,
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "id": "Esperanza",
+    "mentions": 18,
+    "first_chapter": 1,
+    "by_chapter": [
+     3,
+     1,
+     4,
+     1,
+     0,
+     1,
+     0,
+     0,
+     1,
+     7
+    ]
+   }
+  ],
+  "edges": [
+   {
+    "a": "Lucy",
+    "b": "Rachel",
+    "w": 16
+   },
+   {
+    "a": "Lucy",
+    "b": "Nenny",
+    "w": 8
+   },
+   {
+    "a": "Nenny",
+    "b": "Rachel",
+    "w": 7
+   },
+   {
+    "a": "Esperanza",
+    "b": "Rachel",
+    "w": 5
+   },
+   {
+    "a": "Esperanza",
+    "b": "Lucy",
+    "w": 5
+   },
+   {
+    "a": "Louie",
+    "b": "Marin",
+    "w": 4
+   },
+   {
+    "a": "Mango",
+    "b": "Nenny",
+    "w": 4
+   },
+   {
+    "a": "Mango",
+    "b": "Rachel",
+    "w": 4
+   },
+   {
+    "a": "Lucy",
+    "b": "Mango",
+    "w": 4
+   },
+   {
+    "a": "Esperanza",
+    "b": "Nenny",
+    "w": 3
+   },
+   {
+    "a": "Esperanza",
+    "b": "Mango",
+    "w": 3
+   }
+  ],
+  "slices": 10,
+  "method": "The most-named proper nouns in HathiTrust's per-page word counts (can include places). Two are linked when named on the same page 3+ times. Columns are tenths of the book."
+ }
+}

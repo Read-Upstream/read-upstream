@@ -1,0 +1,440 @@
+{
+ "slug": "politics",
+ "source": {
+  "name": "HathiTrust",
+  "id": "mdp.39015000058308",
+  "title": "Politics; or, A treatise on government /",
+  "url": "https://babel.hathitrust.org/cgi/pt?id=mdp.39015000058308",
+  "edition": "1952"
+ },
+ "method": "word-counts",
+ "auto": true,
+ "role": "page",
+ "label": null,
+ "words": 104594,
+ "sentences": 1960,
+ "pages": 284,
+ "hours_silent": 7.0,
+ "hours_aloud": 11.6,
+ "difficulty": {
+  "fk_grade": 22.6,
+  "words_per_sentence": 53.4,
+  "median_sentence": null,
+  "long_sentence_share": null,
+  "syllables_per_word": 1.47
+ },
+ "dialogue_share": null,
+ "generated": "2026-12-10",
+ "vocabulary": {
+  "unique_words": 6644,
+  "ttr_1000": 0.353,
+  "rare_share": 0.0282,
+  "distinctive": [
+   {
+    "w": "seditions",
+    "n": 26
+   },
+   {
+    "w": "husbandmen",
+    "n": 37
+   },
+   {
+    "w": "democratical",
+    "n": 10
+   },
+   {
+    "w": "oligarchies",
+    "n": 41
+   },
+   {
+    "w": "aristocracies",
+    "n": 13
+   },
+   {
+    "w": "husbandman",
+    "n": 13
+   },
+   {
+    "w": "employments",
+    "n": 29
+   },
+   {
+    "w": "tyrannies",
+    "n": 22
+   },
+   {
+    "w": "kingly",
+    "n": 49
+   },
+   {
+    "w": "oligarchy",
+    "n": 179
+   },
+   {
+    "w": "thereunto",
+    "n": 9
+   },
+   {
+    "w": "commotions",
+    "n": 8
+   },
+   {
+    "w": "artificers",
+    "n": 9
+   },
+   {
+    "w": "demagogues",
+    "n": 26
+   },
+   {
+    "w": "freemen",
+    "n": 31
+   },
+   {
+    "w": "desirous",
+    "n": 27
+   },
+   {
+    "w": "gymnastic",
+    "n": 21
+   },
+   {
+    "w": "legislator",
+    "n": 71
+   },
+   {
+    "w": "endeavoured",
+    "n": 13
+   },
+   {
+    "w": "servile",
+    "n": 12
+   },
+   {
+    "w": "aristocracy",
+    "n": 68
+   },
+   {
+    "w": "despotic",
+    "n": 15
+   },
+   {
+    "w": "generality",
+    "n": 13
+   },
+   {
+    "w": "magistrates",
+    "n": 132
+   }
+  ],
+  "words_to_know": [
+   {
+    "w": "oligarchy",
+    "n": 179
+   },
+   {
+    "w": "legislator",
+    "n": 71
+   },
+   {
+    "w": "aristocracy",
+    "n": 68
+   },
+   {
+    "w": "democracies",
+    "n": 58
+   },
+   {
+    "w": "particulars",
+    "n": 55
+   },
+   {
+    "w": "kingly",
+    "n": 49
+   },
+   {
+    "w": "whence",
+    "n": 37
+   },
+   {
+    "w": "freemen",
+    "n": 31
+   },
+   {
+    "w": "partake",
+    "n": 30
+   },
+   {
+    "w": "virtuous",
+    "n": 29
+   },
+   {
+    "w": "employments",
+    "n": 29
+   },
+   {
+    "w": "desirous",
+    "n": 27
+   },
+   {
+    "w": "tyrants",
+    "n": 26
+   },
+   {
+    "w": "demagogues",
+    "n": 26
+   },
+   {
+    "w": "sedition",
+    "n": 25
+   },
+   {
+    "w": "gymnastic",
+    "n": 21
+   },
+   {
+    "w": "allotted",
+    "n": 21
+   },
+   {
+    "w": "procure",
+    "n": 20
+   },
+   {
+    "w": "justly",
+    "n": 20
+   },
+   {
+    "w": "despotic",
+    "n": 15
+   },
+   {
+    "w": "monarchies",
+    "n": 14
+   },
+   {
+    "w": "conspire",
+    "n": 14
+   },
+   {
+    "w": "generality",
+    "n": 13
+   },
+   {
+    "w": "endeavoured",
+    "n": 13
+   },
+   {
+    "w": "agreeable",
+    "n": 13
+   },
+   {
+    "w": "temperance",
+    "n": 12
+   },
+   {
+    "w": "servile",
+    "n": 12
+   },
+   {
+    "w": "prevails",
+    "n": 12
+   },
+   {
+    "w": "serviceable",
+    "n": 11
+   },
+   {
+    "w": "quarrels",
+    "n": 11
+   }
+  ]
+ },
+ "arc": {
+  "points": [
+   0.679,
+   0.63,
+   0.64,
+   0.657,
+   0.682,
+   0.65,
+   0.636,
+   0.614,
+   0.634,
+   0.654,
+   0.651,
+   0.547,
+   0.38,
+   0.166,
+   -0.076,
+   -0.277,
+   -0.523,
+   -0.804,
+   -1.067,
+   -1.297,
+   -1.464,
+   -1.512,
+   -1.477,
+   -1.357,
+   -1.24,
+   -1.021,
+   -0.776,
+   -0.514,
+   -0.218,
+   0.145,
+   0.375,
+   0.554,
+   0.659,
+   0.785,
+   0.854,
+   0.932,
+   0.968,
+   0.957,
+   0.901,
+   0.985,
+   1.066,
+   1.193,
+   1.21,
+   1.247,
+   1.267,
+   1.285,
+   1.264,
+   1.159,
+   0.892,
+   0.582,
+   0.228,
+   -0.038,
+   -0.374,
+   -0.715,
+   -1.057,
+   -1.32,
+   -1.583,
+   -1.752,
+   -1.855,
+   -1.937,
+   -2.022,
+   -2.021,
+   -2.019,
+   -1.986,
+   -2.008,
+   -1.868,
+   -1.701,
+   -1.491,
+   -1.209,
+   -0.92,
+   -0.632,
+   -0.362,
+   -0.113,
+   0.241,
+   0.498,
+   0.7,
+   0.857,
+   0.936,
+   0.98,
+   0.956,
+   0.943,
+   0.976,
+   0.872,
+   0.805,
+   0.787,
+   0.738,
+   0.68,
+   0.645,
+   0.638,
+   0.647,
+   0.567,
+   0.546,
+   0.463,
+   0.347,
+   0.219,
+   0.11,
+   0.046,
+   -0.021,
+   -0.124,
+   -0.178
+  ],
+  "chapter_marks": [],
+  "method": "VADER word sentiment on each page's word counts (no text), 100 equal slices, smoothed, z-scored"
+ },
+ "cast": {
+  "nodes": [
+   {
+    "id": "Aristotle",
+    "mentions": 47,
+    "first_chapter": 1,
+    "by_chapter": [
+     45,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     2
+    ]
+   },
+   {
+    "id": "Plato",
+    "mentions": 36,
+    "first_chapter": 1,
+    "by_chapter": [
+     18,
+     8,
+     2,
+     0,
+     2,
+     0,
+     2,
+     0,
+     0,
+     4
+    ]
+   },
+   {
+    "id": "Crete",
+    "mentions": 22,
+    "first_chapter": 2,
+    "by_chapter": [
+     0,
+     1,
+     12,
+     0,
+     0,
+     0,
+     0,
+     0,
+     3,
+     6
+    ]
+   },
+   {
+    "id": "Athens",
+    "mentions": 21,
+    "first_chapter": 3,
+    "by_chapter": [
+     0,
+     0,
+     3,
+     0,
+     1,
+     8,
+     2,
+     3,
+     0,
+     4
+    ]
+   }
+  ],
+  "edges": [
+   {
+    "a": "Aristotle",
+    "b": "Plato",
+    "w": 9
+   }
+  ],
+  "slices": 10,
+  "method": "The most-named proper nouns in HathiTrust's per-page word counts (can include places). Two are linked when named on the same page 3+ times. Columns are tenths of the book."
+ }
+}

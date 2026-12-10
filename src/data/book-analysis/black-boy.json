@@ -1,0 +1,646 @@
+{
+ "slug": "black-boy",
+ "source": {
+  "name": "HathiTrust",
+  "id": "mdp.39015000353675",
+  "title": "Black boy; a record of childhood and youth.",
+  "url": "https://babel.hathitrust.org/cgi/pt?id=mdp.39015000353675",
+  "edition": "1945"
+ },
+ "method": "word-counts",
+ "auto": true,
+ "role": "page",
+ "label": null,
+ "words": 91307,
+ "sentences": 7359,
+ "pages": 284,
+ "hours_silent": 6.1,
+ "hours_aloud": 10.1,
+ "difficulty": {
+  "fk_grade": 4.3,
+  "words_per_sentence": 12.4,
+  "median_sentence": null,
+  "long_sentence_share": null,
+  "syllables_per_word": 1.28
+ },
+ "dialogue_share": null,
+ "generated": "2026-12-10",
+ "vocabulary": {
+  "unique_words": 7109,
+  "ttr_1000": 0.394,
+  "rare_share": 0.0216,
+  "distinctive": [
+   {
+    "w": "sonofabitch",
+    "n": 9
+   },
+   {
+    "w": "ached",
+    "n": 11
+   },
+   {
+    "w": "uneasily",
+    "n": 8
+   },
+   {
+    "w": "mumbled",
+    "n": 19
+   },
+   {
+    "w": "nigger",
+    "n": 63
+   },
+   {
+    "w": "eyeglasses",
+    "n": 10
+   },
+   {
+    "w": "niggers",
+    "n": 15
+   },
+   {
+    "w": "leaped",
+    "n": 9
+   },
+   {
+    "w": "pail",
+    "n": 9
+   },
+   {
+    "w": "stared",
+    "n": 55
+   },
+   {
+    "w": "loomed",
+    "n": 8
+   },
+   {
+    "w": "landlady",
+    "n": 10
+   },
+   {
+    "w": "blazed",
+    "n": 8
+   },
+   {
+    "w": "jerked",
+    "n": 9
+   },
+   {
+    "w": "whispered",
+    "n": 29
+   },
+   {
+    "w": "gasped",
+    "n": 9
+   },
+   {
+    "w": "buggy",
+    "n": 19
+   },
+   {
+    "w": "peering",
+    "n": 8
+   },
+   {
+    "w": "lashed",
+    "n": 8
+   },
+   {
+    "w": "crept",
+    "n": 11
+   },
+   {
+    "w": "baffled",
+    "n": 17
+   },
+   {
+    "w": "kitten",
+    "n": 31
+   },
+   {
+    "w": "saloon",
+    "n": 19
+   },
+   {
+    "w": "huff",
+    "n": 9
+   }
+  ],
+  "words_to_know": [
+   {
+    "w": "mumbled",
+    "n": 19
+   },
+   {
+    "w": "niggers",
+    "n": 15
+   },
+   {
+    "w": "crept",
+    "n": 11
+   },
+   {
+    "w": "ached",
+    "n": 11
+   },
+   {
+    "w": "trembling",
+    "n": 10
+   },
+   {
+    "w": "landlady",
+    "n": 10
+   },
+   {
+    "w": "eyeglasses",
+    "n": 10
+   },
+   {
+    "w": "sonofabitch",
+    "n": 9
+   },
+   {
+    "w": "sighed",
+    "n": 9
+   },
+   {
+    "w": "leaped",
+    "n": 9
+   },
+   {
+    "w": "jerked",
+    "n": 9
+   },
+   {
+    "w": "gasped",
+    "n": 9
+   },
+   {
+    "w": "uneasily",
+    "n": 8
+   },
+   {
+    "w": "peering",
+    "n": 8
+   },
+   {
+    "w": "loomed",
+    "n": 8
+   },
+   {
+    "w": "lashed",
+    "n": 8
+   },
+   {
+    "w": "blazed",
+    "n": 8
+   },
+   {
+    "w": "whimpered",
+    "n": 7
+   },
+   {
+    "w": "trembled",
+    "n": 7
+   },
+   {
+    "w": "speechless",
+    "n": 7
+   },
+   {
+    "w": "puzzled",
+    "n": 7
+   },
+   {
+    "w": "molasses",
+    "n": 7
+   },
+   {
+    "w": "frantically",
+    "n": 7
+   },
+   {
+    "w": "ducked",
+    "n": 7
+   },
+   {
+    "w": "brooding",
+    "n": 7
+   },
+   {
+    "w": "breathed",
+    "n": 7
+   },
+   {
+    "w": "astonishment",
+    "n": 7
+   },
+   {
+    "w": "yearning",
+    "n": 6
+   },
+   {
+    "w": "whirled",
+    "n": 6
+   },
+   {
+    "w": "stretcher",
+    "n": 6
+   }
+  ]
+ },
+ "arc": {
+  "points": [
+   -1.577,
+   -1.543,
+   -1.467,
+   -1.456,
+   -1.388,
+   -1.231,
+   -0.983,
+   -0.746,
+   -0.612,
+   -0.489,
+   -0.385,
+   -0.29,
+   -0.171,
+   -0.129,
+   -0.152,
+   -0.364,
+   -0.52,
+   -0.591,
+   -0.633,
+   -0.684,
+   -0.796,
+   -0.868,
+   -0.933,
+   -1.095,
+   -1.14,
+   -1.124,
+   -1.107,
+   -1.153,
+   -1.133,
+   -1.083,
+   -1.023,
+   -0.941,
+   -0.75,
+   -0.52,
+   -0.39,
+   -0.236,
+   0.027,
+   0.28,
+   0.539,
+   0.779,
+   1.051,
+   1.387,
+   1.593,
+   1.728,
+   1.779,
+   1.699,
+   1.523,
+   1.348,
+   1.108,
+   0.808,
+   0.422,
+   0.146,
+   -0.036,
+   -0.173,
+   -0.282,
+   -0.269,
+   -0.301,
+   -0.308,
+   -0.331,
+   -0.335,
+   -0.373,
+   -0.42,
+   -0.432,
+   -0.325,
+   -0.32,
+   -0.285,
+   -0.207,
+   -0.065,
+   -0.01,
+   0.048,
+   0.134,
+   0.159,
+   0.142,
+   0.265,
+   0.458,
+   0.717,
+   0.968,
+   1.318,
+   1.668,
+   1.958,
+   2.254,
+   2.476,
+   2.481,
+   2.367,
+   2.064,
+   1.675,
+   1.257,
+   0.824,
+   0.436,
+   0.074,
+   -0.33,
+   -0.57,
+   -0.736,
+   -0.746,
+   -0.668,
+   -0.612,
+   -0.582,
+   -0.564,
+   -0.56,
+   -0.424
+  ],
+  "chapter_marks": [],
+  "method": "VADER word sentiment on each page's word counts (no text), 100 equal slices, smoothed, z-scored"
+ },
+ "cast": {
+  "nodes": [
+   {
+    "id": "Granny",
+    "mentions": 161,
+    "first_chapter": 1,
+    "by_chapter": [
+     4,
+     44,
+     4,
+     18,
+     42,
+     42,
+     6,
+     1,
+     0,
+     0
+    ]
+   },
+   {
+    "id": "Richard",
+    "mentions": 72,
+    "first_chapter": 1,
+    "by_chapter": [
+     5,
+     11,
+     4,
+     11,
+     12,
+     6,
+     5,
+     8,
+     8,
+     2
+    ]
+   },
+   {
+    "id": "Harrison",
+    "mentions": 64,
+    "first_chapter": 9,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     8,
+     56
+    ]
+   },
+   {
+    "id": "Bess",
+    "mentions": 53,
+    "first_chapter": 9,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     52,
+     1
+    ]
+   },
+   {
+    "id": "Maggie",
+    "mentions": 45,
+    "first_chapter": 2,
+    "by_chapter": [
+     0,
+     4,
+     32,
+     3,
+     0,
+     1,
+     1,
+     0,
+     0,
+     4
+    ]
+   },
+   {
+    "id": "Addie",
+    "mentions": 45,
+    "first_chapter": 4,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     14,
+     15,
+     13,
+     1,
+     1,
+     1,
+     0
+    ]
+   },
+   {
+    "id": "Negro",
+    "mentions": 41,
+    "first_chapter": 1,
+    "by_chapter": [
+     1,
+     4,
+     1,
+     1,
+     2,
+     4,
+     7,
+     7,
+     8,
+     6
+    ]
+   },
+   {
+    "id": "South",
+    "mentions": 39,
+    "first_chapter": 3,
+    "by_chapter": [
+     0,
+     0,
+     2,
+     0,
+     0,
+     1,
+     4,
+     3,
+     3,
+     26
+    ]
+   },
+   {
+    "id": "Moss",
+    "mentions": 37,
+    "first_chapter": 8,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     1,
+     35,
+     1
+    ]
+   },
+   {
+    "id": "Pease",
+    "mentions": 28,
+    "first_chapter": 8,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     28,
+     0,
+     0
+    ]
+   },
+   {
+    "id": "Shorty",
+    "mentions": 27,
+    "first_chapter": 9,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     24,
+     3
+    ]
+   },
+   {
+    "id": "Memphis",
+    "mentions": 23,
+    "first_chapter": 1,
+    "by_chapter": [
+     4,
+     3,
+     0,
+     0,
+     0,
+     0,
+     0,
+     2,
+     10,
+     4
+    ]
+   }
+  ],
+  "edges": [
+   {
+    "a": "Addie",
+    "b": "Granny",
+    "w": 20
+   },
+   {
+    "a": "Granny",
+    "b": "Richard",
+    "w": 11
+   },
+   {
+    "a": "Bess",
+    "b": "Moss",
+    "w": 9
+   },
+   {
+    "a": "Granny",
+    "b": "Negro",
+    "w": 8
+   },
+   {
+    "a": "Negro",
+    "b": "South",
+    "w": 7
+   },
+   {
+    "a": "Addie",
+    "b": "Richard",
+    "w": 5
+   },
+   {
+    "a": "Negro",
+    "b": "Richard",
+    "w": 4
+   },
+   {
+    "a": "Granny",
+    "b": "Maggie",
+    "w": 4
+   },
+   {
+    "a": "Pease",
+    "b": "Richard",
+    "w": 4
+   },
+   {
+    "a": "Memphis",
+    "b": "Moss",
+    "w": 4
+   },
+   {
+    "a": "Granny",
+    "b": "Memphis",
+    "w": 3
+   },
+   {
+    "a": "Bess",
+    "b": "Richard",
+    "w": 3
+   },
+   {
+    "a": "Moss",
+    "b": "Richard",
+    "w": 3
+   },
+   {
+    "a": "Bess",
+    "b": "Memphis",
+    "w": 3
+   },
+   {
+    "a": "Memphis",
+    "b": "Negro",
+    "w": 3
+   }
+  ],
+  "slices": 10,
+  "method": "The most-named proper nouns in HathiTrust's per-page word counts (can include places). Two are linked when named on the same page 3+ times. Columns are tenths of the book."
+ }
+}

@@ -1,0 +1,866 @@
+{
+ "slug": "a-bend-in-the-river",
+ "source": {
+  "name": "HathiTrust",
+  "id": "txu.059173008794478",
+  "title": "A bend in the river /",
+  "url": "https://babel.hathitrust.org/cgi/pt?id=txu.059173008794478",
+  "edition": "1979"
+ },
+ "method": "word-counts",
+ "auto": true,
+ "role": "page",
+ "label": null,
+ "words": 110518,
+ "sentences": 7478,
+ "pages": 283,
+ "hours_silent": 7.4,
+ "hours_aloud": 12.3,
+ "difficulty": {
+  "fk_grade": 6.0,
+  "words_per_sentence": 14.8,
+  "median_sentence": null,
+  "long_sentence_share": null,
+  "syllables_per_word": 1.34
+ },
+ "dialogue_share": null,
+ "generated": "2026-12-10",
+ "vocabulary": {
+  "unique_words": 7463,
+  "ttr_1000": 0.39,
+  "rare_share": 0.0198,
+  "distinctive": [
+   {
+    "w": "dugouts",
+    "n": 26
+   },
+   {
+    "w": "hyacinths",
+    "n": 11
+   },
+   {
+    "w": "downriver",
+    "n": 12
+   },
+   {
+    "w": "steamer",
+    "n": 87
+   },
+   {
+    "w": "storeroom",
+    "n": 14
+   },
+   {
+    "w": "shanty",
+    "n": 13
+   },
+   {
+    "w": "verandah",
+    "n": 9
+   },
+   {
+    "w": "polytechnic",
+    "n": 19
+   },
+   {
+    "w": "squatters",
+    "n": 9
+   },
+   {
+    "w": "dugout",
+    "n": 10
+   },
+   {
+    "w": "barge",
+    "n": 29
+   },
+   {
+    "w": "nervousness",
+    "n": 9
+   },
+   {
+    "w": "insurrection",
+    "n": 10
+   },
+   {
+    "w": "ragged",
+    "n": 10
+   },
+   {
+    "w": "corrugated",
+    "n": 9
+   },
+   {
+    "w": "rapids",
+    "n": 26
+   },
+   {
+    "w": "manhood",
+    "n": 8
+   },
+   {
+    "w": "brothel",
+    "n": 10
+   },
+   {
+    "w": "staircase",
+    "n": 17
+   },
+   {
+    "w": "scarcely",
+    "n": 9
+   },
+   {
+    "w": "enamel",
+    "n": 9
+   },
+   {
+    "w": "solitude",
+    "n": 10
+   },
+   {
+    "w": "blouse",
+    "n": 9
+   },
+   {
+    "w": "francs",
+    "n": 11
+   }
+  ],
+  "words_to_know": [
+   {
+    "w": "dugouts",
+    "n": 26
+   },
+   {
+    "w": "polytechnic",
+    "n": 19
+   },
+   {
+    "w": "storeroom",
+    "n": 14
+   },
+   {
+    "w": "shanty",
+    "n": 13
+   },
+   {
+    "w": "downriver",
+    "n": 12
+   },
+   {
+    "w": "hyacinths",
+    "n": 11
+   },
+   {
+    "w": "ragged",
+    "n": 10
+   },
+   {
+    "w": "insurrection",
+    "n": 10
+   },
+   {
+    "w": "dugout",
+    "n": 10
+   },
+   {
+    "w": "brothel",
+    "n": 10
+   },
+   {
+    "w": "verandah",
+    "n": 9
+   },
+   {
+    "w": "squatters",
+    "n": 9
+   },
+   {
+    "w": "nervousness",
+    "n": 9
+   },
+   {
+    "w": "corrugated",
+    "n": 9
+   },
+   {
+    "w": "manhood",
+    "n": 8
+   },
+   {
+    "w": "tenderness",
+    "n": 7
+   },
+   {
+    "w": "shacks",
+    "n": 7
+   },
+   {
+    "w": "salesmen",
+    "n": 7
+   },
+   {
+    "w": "patois",
+    "n": 7
+   },
+   {
+    "w": "levelled",
+    "n": 7
+   },
+   {
+    "w": "gymnasium",
+    "n": 7
+   },
+   {
+    "w": "grubs",
+    "n": 7
+   },
+   {
+    "w": "cassava",
+    "n": 7
+   },
+   {
+    "w": "basins",
+    "n": 7
+   },
+   {
+    "w": "anxieties",
+    "n": 7
+   },
+   {
+    "w": "unsettled",
+    "n": 6
+   },
+   {
+    "w": "unprotected",
+    "n": 6
+   },
+   {
+    "w": "strangeness",
+    "n": 6
+   },
+   {
+    "w": "sleeved",
+    "n": 6
+   },
+   {
+    "w": "satisfactions",
+    "n": 6
+   }
+  ]
+ },
+ "arc": {
+  "points": [
+   -0.629,
+   -0.604,
+   -0.546,
+   -0.497,
+   -0.417,
+   -0.168,
+   -0.081,
+   0.042,
+   0.127,
+   0.314,
+   0.544,
+   0.762,
+   0.904,
+   1.015,
+   1.042,
+   1.03,
+   0.887,
+   0.707,
+   0.404,
+   -0.006,
+   -0.475,
+   -0.848,
+   -1.268,
+   -1.613,
+   -1.764,
+   -1.763,
+   -1.673,
+   -1.473,
+   -1.16,
+   -0.776,
+   -0.422,
+   -0.007,
+   0.35,
+   0.588,
+   0.794,
+   0.971,
+   1.082,
+   1.179,
+   1.295,
+   1.464,
+   1.595,
+   1.721,
+   1.8,
+   1.829,
+   1.825,
+   1.814,
+   1.759,
+   1.642,
+   1.464,
+   1.298,
+   1.123,
+   1.026,
+   0.892,
+   0.792,
+   0.704,
+   0.608,
+   0.467,
+   0.317,
+   0.143,
+   0.023,
+   -0.111,
+   -0.136,
+   -0.189,
+   -0.223,
+   -0.287,
+   -0.325,
+   -0.359,
+   -0.389,
+   -0.499,
+   -0.606,
+   -0.803,
+   -1.01,
+   -1.277,
+   -1.474,
+   -1.545,
+   -1.517,
+   -1.405,
+   -1.192,
+   -0.983,
+   -0.747,
+   -0.453,
+   -0.067,
+   0.317,
+   0.535,
+   0.628,
+   0.628,
+   0.577,
+   0.504,
+   0.418,
+   0.217,
+   -0.081,
+   -0.39,
+   -0.62,
+   -0.836,
+   -1.04,
+   -1.249,
+   -1.386,
+   -1.534,
+   -1.613,
+   -1.629
+  ],
+  "chapter_marks": [],
+  "method": "VADER word sentiment on each page's word counts (no text), 100 equal slices, smoothed, z-scored"
+ },
+ "cast": {
+  "nodes": [
+   {
+    "id": "Africa",
+    "mentions": 201,
+    "first_chapter": 1,
+    "by_chapter": [
+     26,
+     15,
+     24,
+     18,
+     39,
+     25,
+     18,
+     5,
+     28,
+     3
+    ]
+   },
+   {
+    "id": "Indar",
+    "mentions": 184,
+    "first_chapter": 1,
+    "by_chapter": [
+     10,
+     0,
+     0,
+     17,
+     79,
+     18,
+     18,
+     3,
+     38,
+     1
+    ]
+   },
+   {
+    "id": "Metty",
+    "mentions": 174,
+    "first_chapter": 1,
+    "by_chapter": [
+     4,
+     49,
+     32,
+     29,
+     7,
+     0,
+     11,
+     16,
+     2,
+     24
+    ]
+   },
+   {
+    "id": "Ferdinand",
+    "mentions": 172,
+    "first_chapter": 2,
+    "by_chapter": [
+     0,
+     69,
+     33,
+     12,
+     18,
+     28,
+     2,
+     0,
+     2,
+     8
+    ]
+   },
+   {
+    "id": "Raymond",
+    "mentions": 170,
+    "first_chapter": 5,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     0,
+     57,
+     2,
+     85,
+     22,
+     0,
+     4
+    ]
+   },
+   {
+    "id": "President",
+    "mentions": 169,
+    "first_chapter": 3,
+    "by_chapter": [
+     0,
+     0,
+     9,
+     13,
+     30,
+     3,
+     27,
+     33,
+     23,
+     31
+    ]
+   },
+   {
+    "id": "Yvette",
+    "mentions": 131,
+    "first_chapter": 5,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     0,
+     30,
+     18,
+     56,
+     20,
+     2,
+     5
+    ]
+   },
+   {
+    "id": "Mahesh",
+    "mentions": 130,
+    "first_chapter": 1,
+    "by_chapter": [
+     3,
+     13,
+     19,
+     32,
+     6,
+     2,
+     6,
+     27,
+     8,
+     14
+    ]
+   },
+   {
+    "id": "Nazruddin",
+    "mentions": 85,
+    "first_chapter": 1,
+    "by_chapter": [
+     31,
+     2,
+     2,
+     13,
+     6,
+     0,
+     3,
+     13,
+     15,
+     0
+    ]
+   },
+   {
+    "id": "Salim",
+    "mentions": 78,
+    "first_chapter": 1,
+    "by_chapter": [
+     1,
+     11,
+     11,
+     16,
+     3,
+     4,
+     2,
+     6,
+     14,
+     10
+    ]
+   },
+   {
+    "id": "Zabeth",
+    "mentions": 69,
+    "first_chapter": 1,
+    "by_chapter": [
+     31,
+     23,
+     3,
+     1,
+     0,
+     3,
+     0,
+     0,
+     7,
+     1
+    ]
+   },
+   {
+    "id": "Europe",
+    "mentions": 69,
+    "first_chapter": 1,
+    "by_chapter": [
+     10,
+     3,
+     4,
+     4,
+     5,
+     1,
+     11,
+     1,
+     27,
+     3
+    ]
+   }
+  ],
+  "edges": [
+   {
+    "a": "Raymond",
+    "b": "Yvette",
+    "w": 36
+   },
+   {
+    "a": "Africa",
+    "b": "Indar",
+    "w": 29
+   },
+   {
+    "a": "Indar",
+    "b": "Yvette",
+    "w": 29
+   },
+   {
+    "a": "Ferdinand",
+    "b": "Metty",
+    "w": 27
+   },
+   {
+    "a": "Africa",
+    "b": "Europe",
+    "w": 26
+   },
+   {
+    "a": "Indar",
+    "b": "Raymond",
+    "w": 24
+   },
+   {
+    "a": "Africa",
+    "b": "President",
+    "w": 23
+   },
+   {
+    "a": "President",
+    "b": "Raymond",
+    "w": 21
+   },
+   {
+    "a": "Africa",
+    "b": "Nazruddin",
+    "w": 20
+   },
+   {
+    "a": "Metty",
+    "b": "Salim",
+    "w": 20
+   },
+   {
+    "a": "President",
+    "b": "Yvette",
+    "w": 20
+   },
+   {
+    "a": "Africa",
+    "b": "Ferdinand",
+    "w": 18
+   },
+   {
+    "a": "Metty",
+    "b": "President",
+    "w": 18
+   },
+   {
+    "a": "Indar",
+    "b": "President",
+    "w": 18
+   },
+   {
+    "a": "Mahesh",
+    "b": "Salim",
+    "w": 17
+   },
+   {
+    "a": "Indar",
+    "b": "Nazruddin",
+    "w": 16
+   },
+   {
+    "a": "Mahesh",
+    "b": "President",
+    "w": 16
+   },
+   {
+    "a": "Ferdinand",
+    "b": "President",
+    "w": 16
+   },
+   {
+    "a": "Africa",
+    "b": "Raymond",
+    "w": 16
+   },
+   {
+    "a": "Africa",
+    "b": "Yvette",
+    "w": 16
+   },
+   {
+    "a": "Africa",
+    "b": "Metty",
+    "w": 15
+   },
+   {
+    "a": "Europe",
+    "b": "Nazruddin",
+    "w": 15
+   },
+   {
+    "a": "Mahesh",
+    "b": "Metty",
+    "w": 14
+   },
+   {
+    "a": "Ferdinand",
+    "b": "Salim",
+    "w": 13
+   },
+   {
+    "a": "Europe",
+    "b": "Indar",
+    "w": 12
+   },
+   {
+    "a": "Ferdinand",
+    "b": "Indar",
+    "w": 12
+   },
+   {
+    "a": "Mahesh",
+    "b": "Yvette",
+    "w": 12
+   },
+   {
+    "a": "Africa",
+    "b": "Mahesh",
+    "w": 11
+   },
+   {
+    "a": "Mahesh",
+    "b": "Nazruddin",
+    "w": 11
+   },
+   {
+    "a": "Africa",
+    "b": "Salim",
+    "w": 11
+   },
+   {
+    "a": "Ferdinand",
+    "b": "Zabeth",
+    "w": 11
+   },
+   {
+    "a": "President",
+    "b": "Salim",
+    "w": 11
+   },
+   {
+    "a": "Indar",
+    "b": "Metty",
+    "w": 11
+   },
+   {
+    "a": "Europe",
+    "b": "President",
+    "w": 10
+   },
+   {
+    "a": "Europe",
+    "b": "Mahesh",
+    "w": 9
+   },
+   {
+    "a": "Ferdinand",
+    "b": "Mahesh",
+    "w": 9
+   },
+   {
+    "a": "Indar",
+    "b": "Mahesh",
+    "w": 9
+   },
+   {
+    "a": "Europe",
+    "b": "Yvette",
+    "w": 9
+   },
+   {
+    "a": "Metty",
+    "b": "Nazruddin",
+    "w": 8
+   },
+   {
+    "a": "Mahesh",
+    "b": "Raymond",
+    "w": 8
+   },
+   {
+    "a": "Indar",
+    "b": "Salim",
+    "w": 7
+   },
+   {
+    "a": "Nazruddin",
+    "b": "Yvette",
+    "w": 7
+   },
+   {
+    "a": "Europe",
+    "b": "Raymond",
+    "w": 7
+   },
+   {
+    "a": "Metty",
+    "b": "Yvette",
+    "w": 7
+   },
+   {
+    "a": "Salim",
+    "b": "Zabeth",
+    "w": 6
+   },
+   {
+    "a": "Europe",
+    "b": "Metty",
+    "w": 6
+   },
+   {
+    "a": "Salim",
+    "b": "Yvette",
+    "w": 6
+   },
+   {
+    "a": "Metty",
+    "b": "Raymond",
+    "w": 6
+   },
+   {
+    "a": "Africa",
+    "b": "Zabeth",
+    "w": 5
+   },
+   {
+    "a": "Raymond",
+    "b": "Salim",
+    "w": 5
+   },
+   {
+    "a": "Nazruddin",
+    "b": "Raymond",
+    "w": 5
+   },
+   {
+    "a": "Ferdinand",
+    "b": "Yvette",
+    "w": 5
+   },
+   {
+    "a": "Metty",
+    "b": "Zabeth",
+    "w": 4
+   },
+   {
+    "a": "Nazruddin",
+    "b": "Salim",
+    "w": 4
+   },
+   {
+    "a": "Nazruddin",
+    "b": "President",
+    "w": 4
+   },
+   {
+    "a": "Ferdinand",
+    "b": "Nazruddin",
+    "w": 3
+   },
+   {
+    "a": "Europe",
+    "b": "Ferdinand",
+    "w": 3
+   },
+   {
+    "a": "Mahesh",
+    "b": "Zabeth",
+    "w": 3
+   },
+   {
+    "a": "Europe",
+    "b": "Salim",
+    "w": 3
+   }
+  ],
+  "slices": 10,
+  "method": "The most-named proper nouns in HathiTrust's per-page word counts (can include places). Two are linked when named on the same page 3+ times. Columns are tenths of the book."
+ }
+}

@@ -1,0 +1,856 @@
+{
+ "slug": "the-spy-who-came-in-from-the-cold",
+ "source": {
+  "name": "HathiTrust",
+  "id": "mdp.39015064740114",
+  "title": "The spy who came in from the cold /",
+  "url": "https://babel.hathitrust.org/cgi/pt?id=mdp.39015064740114",
+  "edition": "1964"
+ },
+ "method": "word-counts",
+ "auto": true,
+ "role": "page",
+ "label": null,
+ "words": 66469,
+ "sentences": 5865,
+ "pages": 250,
+ "hours_silent": 4.4,
+ "hours_aloud": 7.4,
+ "difficulty": {
+  "fk_grade": 4.7,
+  "words_per_sentence": 11.3,
+  "median_sentence": null,
+  "long_sentence_share": null,
+  "syllables_per_word": 1.35
+ },
+ "dialogue_share": null,
+ "generated": "2026-12-10",
+ "vocabulary": {
+  "unique_words": 6290,
+  "ttr_1000": 0.408,
+  "rare_share": 0.0397,
+  "distinctive": [
+   {
+    "w": "drily",
+    "n": 9
+   },
+   {
+    "w": "grocer",
+    "n": 25
+   },
+   {
+    "w": "hesitated",
+    "n": 28
+   },
+   {
+    "w": "muttered",
+    "n": 14
+   },
+   {
+    "w": "nodded",
+    "n": 50
+   },
+   {
+    "w": "retorted",
+    "n": 8
+   },
+   {
+    "w": "shrugged",
+    "n": 32
+   },
+   {
+    "w": "mackintosh",
+    "n": 10
+   },
+   {
+    "w": "inquired",
+    "n": 9
+   },
+   {
+    "w": "sentry",
+    "n": 10
+   },
+   {
+    "w": "glanced",
+    "n": 11
+   },
+   {
+    "w": "shillings",
+    "n": 8
+   },
+   {
+    "w": "persisted",
+    "n": 12
+   },
+   {
+    "w": "whispered",
+    "n": 15
+   },
+   {
+    "w": "plump",
+    "n": 8
+   },
+   {
+    "w": "whisky",
+    "n": 22
+   },
+   {
+    "w": "replied",
+    "n": 96
+   },
+   {
+    "w": "guessed",
+    "n": 21
+   },
+   {
+    "w": "scarcely",
+    "n": 8
+   },
+   {
+    "w": "checkpoint",
+    "n": 9
+   },
+   {
+    "w": "interrogation",
+    "n": 13
+   },
+   {
+    "w": "parcel",
+    "n": 16
+   },
+   {
+    "w": "smiled",
+    "n": 24
+   },
+   {
+    "w": "shouted",
+    "n": 17
+   }
+  ],
+  "words_to_know": [
+   {
+    "w": "hesitated",
+    "n": 28
+   },
+   {
+    "w": "grocer",
+    "n": 25
+   },
+   {
+    "w": "muttered",
+    "n": 14
+   },
+   {
+    "w": "glanced",
+    "n": 11
+   },
+   {
+    "w": "sentry",
+    "n": 10
+   },
+   {
+    "w": "mackintosh",
+    "n": 10
+   },
+   {
+    "w": "inquired",
+    "n": 9
+   },
+   {
+    "w": "shillings",
+    "n": 8
+   },
+   {
+    "w": "retorted",
+    "n": 8
+   },
+   {
+    "w": "plump",
+    "n": 8
+   },
+   {
+    "w": "indifferently",
+    "n": 7
+   },
+   {
+    "w": "wearily",
+    "n": 6
+   },
+   {
+    "w": "thoughtfully",
+    "n": 6
+   },
+   {
+    "w": "searchlight",
+    "n": 6
+   },
+   {
+    "w": "imperialist",
+    "n": 6
+   },
+   {
+    "w": "glancing",
+    "n": 6
+   },
+   {
+    "w": "treachery",
+    "n": 5
+   },
+   {
+    "w": "spectacles",
+    "n": 5
+   },
+   {
+    "w": "savagely",
+    "n": 5
+   },
+   {
+    "w": "reckoned",
+    "n": 5
+   },
+   {
+    "w": "longed",
+    "n": 5
+   },
+   {
+    "w": "hissed",
+    "n": 5
+   },
+   {
+    "w": "helplessly",
+    "n": 5
+   },
+   {
+    "w": "grinned",
+    "n": 5
+   },
+   {
+    "w": "counterintelligence",
+    "n": 5
+   },
+   {
+    "w": "binoculars",
+    "n": 5
+   },
+   {
+    "w": "stupidly",
+    "n": 4
+   },
+   {
+    "w": "sobbed",
+    "n": 4
+   },
+   {
+    "w": "shone",
+    "n": 4
+   },
+   {
+    "w": "sentries",
+    "n": 4
+   }
+  ]
+ },
+ "arc": {
+  "points": [
+   -0.632,
+   -0.676,
+   -0.678,
+   -0.727,
+   -0.77,
+   -0.814,
+   -0.788,
+   -0.792,
+   -0.84,
+   -0.83,
+   -0.788,
+   -0.762,
+   -0.646,
+   -0.464,
+   -0.318,
+   -0.235,
+   -0.071,
+   0.042,
+   0.198,
+   0.376,
+   0.522,
+   0.668,
+   0.739,
+   0.804,
+   0.921,
+   0.919,
+   0.985,
+   0.953,
+   0.819,
+   0.749,
+   0.577,
+   0.434,
+   0.351,
+   0.259,
+   0.261,
+   0.241,
+   0.248,
+   0.384,
+   0.477,
+   0.618,
+   0.712,
+   0.745,
+   0.762,
+   0.726,
+   0.729,
+   0.783,
+   0.79,
+   0.793,
+   0.816,
+   0.887,
+   0.987,
+   1.08,
+   1.198,
+   1.227,
+   1.232,
+   1.279,
+   1.381,
+   1.416,
+   1.405,
+   1.324,
+   1.267,
+   1.187,
+   1.166,
+   1.07,
+   0.843,
+   0.534,
+   0.271,
+   0.029,
+   -0.102,
+   -0.246,
+   -0.342,
+   -0.402,
+   -0.404,
+   -0.367,
+   -0.303,
+   -0.176,
+   -0.023,
+   0.088,
+   0.218,
+   0.257,
+   0.228,
+   0.174,
+   0.129,
+   0.062,
+   -0.138,
+   -0.402,
+   -0.698,
+   -1.052,
+   -1.355,
+   -1.653,
+   -1.894,
+   -2.092,
+   -2.246,
+   -2.315,
+   -2.302,
+   -2.288,
+   -2.265,
+   -2.225,
+   -2.142,
+   -2.078
+  ],
+  "chapter_marks": [],
+  "method": "VADER word sentiment on each page's word counts (no text), 100 equal slices, smoothed, z-scored"
+ },
+ "cast": {
+  "nodes": [
+   {
+    "id": "Leamas",
+    "mentions": 776,
+    "first_chapter": 1,
+    "by_chapter": [
+     115,
+     89,
+     114,
+     67,
+     68,
+     71,
+     67,
+     44,
+     67,
+     74
+    ]
+   },
+   {
+    "id": "Mundt",
+    "mentions": 252,
+    "first_chapter": 1,
+    "by_chapter": [
+     25,
+     0,
+     2,
+     1,
+     6,
+     13,
+     33,
+     68,
+     52,
+     52
+    ]
+   },
+   {
+    "id": "Fiedler",
+    "mentions": 238,
+    "first_chapter": 1,
+    "by_chapter": [
+     1,
+     0,
+     0,
+     0,
+     15,
+     74,
+     32,
+     46,
+     35,
+     35
+    ]
+   },
+   {
+    "id": "Liz",
+    "mentions": 141,
+    "first_chapter": 2,
+    "by_chapter": [
+     0,
+     30,
+     1,
+     1,
+     15,
+     0,
+     4,
+     14,
+     28,
+     48
+    ]
+   },
+   {
+    "id": "Peters",
+    "mentions": 122,
+    "first_chapter": 3,
+    "by_chapter": [
+     0,
+     0,
+     2,
+     63,
+     45,
+     10,
+     1,
+     0,
+     1,
+     0
+    ]
+   },
+   {
+    "id": "Alec",
+    "mentions": 88,
+    "first_chapter": 1,
+    "by_chapter": [
+     5,
+     19,
+     12,
+     0,
+     16,
+     0,
+     2,
+     5,
+     18,
+     11
+    ]
+   },
+   {
+    "id": "Ashe",
+    "mentions": 82,
+    "first_chapter": 2,
+    "by_chapter": [
+     0,
+     6,
+     58,
+     3,
+     3,
+     2,
+     7,
+     1,
+     2,
+     0
+    ]
+   },
+   {
+    "id": "Berlin",
+    "mentions": 77,
+    "first_chapter": 1,
+    "by_chapter": [
+     10,
+     3,
+     10,
+     20,
+     8,
+     5,
+     5,
+     8,
+     5,
+     3
+    ]
+   },
+   {
+    "id": "Karl",
+    "mentions": 70,
+    "first_chapter": 1,
+    "by_chapter": [
+     24,
+     0,
+     0,
+     19,
+     2,
+     1,
+     7,
+     10,
+     6,
+     1
+    ]
+   },
+   {
+    "id": "London",
+    "mentions": 70,
+    "first_chapter": 1,
+    "by_chapter": [
+     5,
+     4,
+     1,
+     15,
+     3,
+     6,
+     7,
+     11,
+     13,
+     5
+    ]
+   },
+   {
+    "id": "Riemeck",
+    "mentions": 68,
+    "first_chapter": 1,
+    "by_chapter": [
+     9,
+     0,
+     0,
+     19,
+     1,
+     3,
+     0,
+     22,
+     14,
+     0
+    ]
+   },
+   {
+    "id": "Kiever",
+    "mentions": 63,
+    "first_chapter": 3,
+    "by_chapter": [
+     0,
+     0,
+     52,
+     4,
+     3,
+     4,
+     0,
+     0,
+     0,
+     0
+    ]
+   }
+  ],
+  "edges": [
+   {
+    "a": "Fiedler",
+    "b": "Leamas",
+    "w": 74
+   },
+   {
+    "a": "Leamas",
+    "b": "Mundt",
+    "w": 63
+   },
+   {
+    "a": "Leamas",
+    "b": "Liz",
+    "w": 52
+   },
+   {
+    "a": "Berlin",
+    "b": "Leamas",
+    "w": 51
+   },
+   {
+    "a": "Fiedler",
+    "b": "Mundt",
+    "w": 47
+   },
+   {
+    "a": "Leamas",
+    "b": "London",
+    "w": 41
+   },
+   {
+    "a": "Leamas",
+    "b": "Peters",
+    "w": 40
+   },
+   {
+    "a": "Alec",
+    "b": "Leamas",
+    "w": 39
+   },
+   {
+    "a": "Karl",
+    "b": "Leamas",
+    "w": 27
+   },
+   {
+    "a": "Leamas",
+    "b": "Riemeck",
+    "w": 26
+   },
+   {
+    "a": "London",
+    "b": "Mundt",
+    "w": 26
+   },
+   {
+    "a": "Alec",
+    "b": "Liz",
+    "w": 26
+   },
+   {
+    "a": "Kiever",
+    "b": "Leamas",
+    "w": 26
+   },
+   {
+    "a": "Ashe",
+    "b": "Leamas",
+    "w": 25
+   },
+   {
+    "a": "Fiedler",
+    "b": "London",
+    "w": 25
+   },
+   {
+    "a": "Berlin",
+    "b": "Mundt",
+    "w": 18
+   },
+   {
+    "a": "Karl",
+    "b": "Riemeck",
+    "w": 18
+   },
+   {
+    "a": "Berlin",
+    "b": "Karl",
+    "w": 17
+   },
+   {
+    "a": "Berlin",
+    "b": "Peters",
+    "w": 17
+   },
+   {
+    "a": "Mundt",
+    "b": "Riemeck",
+    "w": 16
+   },
+   {
+    "a": "Berlin",
+    "b": "London",
+    "w": 16
+   },
+   {
+    "a": "Berlin",
+    "b": "Riemeck",
+    "w": 16
+   },
+   {
+    "a": "Berlin",
+    "b": "Fiedler",
+    "w": 15
+   },
+   {
+    "a": "Fiedler",
+    "b": "Liz",
+    "w": 15
+   },
+   {
+    "a": "Karl",
+    "b": "Mundt",
+    "w": 14
+   },
+   {
+    "a": "London",
+    "b": "Riemeck",
+    "w": 14
+   },
+   {
+    "a": "Karl",
+    "b": "London",
+    "w": 14
+   },
+   {
+    "a": "Ashe",
+    "b": "Kiever",
+    "w": 14
+   },
+   {
+    "a": "Liz",
+    "b": "Mundt",
+    "w": 14
+   },
+   {
+    "a": "Fiedler",
+    "b": "Peters",
+    "w": 12
+   },
+   {
+    "a": "Alec",
+    "b": "Berlin",
+    "w": 11
+   },
+   {
+    "a": "Ashe",
+    "b": "Berlin",
+    "w": 11
+   },
+   {
+    "a": "Fiedler",
+    "b": "Riemeck",
+    "w": 11
+   },
+   {
+    "a": "Liz",
+    "b": "London",
+    "w": 10
+   },
+   {
+    "a": "Karl",
+    "b": "Peters",
+    "w": 10
+   },
+   {
+    "a": "Alec",
+    "b": "Fiedler",
+    "w": 10
+   },
+   {
+    "a": "Fiedler",
+    "b": "Karl",
+    "w": 9
+   },
+   {
+    "a": "Berlin",
+    "b": "Kiever",
+    "w": 9
+   },
+   {
+    "a": "Kiever",
+    "b": "Peters",
+    "w": 9
+   },
+   {
+    "a": "London",
+    "b": "Peters",
+    "w": 9
+   },
+   {
+    "a": "Alec",
+    "b": "Mundt",
+    "w": 9
+   },
+   {
+    "a": "Alec",
+    "b": "Ashe",
+    "w": 8
+   },
+   {
+    "a": "Peters",
+    "b": "Riemeck",
+    "w": 8
+   },
+   {
+    "a": "Alec",
+    "b": "London",
+    "w": 6
+   },
+   {
+    "a": "Ashe",
+    "b": "Mundt",
+    "w": 6
+   },
+   {
+    "a": "Mundt",
+    "b": "Peters",
+    "w": 6
+   },
+   {
+    "a": "Berlin",
+    "b": "Liz",
+    "w": 5
+   },
+   {
+    "a": "Ashe",
+    "b": "Liz",
+    "w": 5
+   },
+   {
+    "a": "Ashe",
+    "b": "Peters",
+    "w": 5
+   },
+   {
+    "a": "Alec",
+    "b": "Karl",
+    "w": 4
+   },
+   {
+    "a": "Liz",
+    "b": "Peters",
+    "w": 4
+   },
+   {
+    "a": "Karl",
+    "b": "Liz",
+    "w": 4
+   },
+   {
+    "a": "Ashe",
+    "b": "London",
+    "w": 4
+   },
+   {
+    "a": "Fiedler",
+    "b": "Kiever",
+    "w": 4
+   },
+   {
+    "a": "Alec",
+    "b": "Kiever",
+    "w": 3
+   },
+   {
+    "a": "Kiever",
+    "b": "London",
+    "w": 3
+   },
+   {
+    "a": "Kiever",
+    "b": "Mundt",
+    "w": 3
+   }
+  ],
+  "slices": 10,
+  "method": "The most-named proper nouns in HathiTrust's per-page word counts (can include places). Two are linked when named on the same page 3+ times. Columns are tenths of the book."
+ }
+}

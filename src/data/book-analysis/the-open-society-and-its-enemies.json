@@ -1,0 +1,846 @@
+{
+ "slug": "the-open-society-and-its-enemies",
+ "source": {
+  "name": "HathiTrust",
+  "id": "uc1.32106000017357",
+  "title": "The open society and its enemies.",
+  "url": "https://babel.hathitrust.org/cgi/pt?id=uc1.32106000017357",
+  "edition": "1950"
+ },
+ "method": "word-counts",
+ "auto": true,
+ "role": "page",
+ "label": null,
+ "words": 330053,
+ "sentences": 16040,
+ "pages": 748,
+ "hours_silent": 22.0,
+ "hours_aloud": 36.7,
+ "difficulty": {
+  "fk_grade": 11.3,
+  "words_per_sentence": 20.6,
+  "median_sentence": null,
+  "long_sentence_share": null,
+  "syllables_per_word": 1.6
+ },
+ "dialogue_share": null,
+ "generated": "2026-12-10",
+ "vocabulary": {
+  "unique_words": 12135,
+  "ttr_1000": 0.388,
+  "rare_share": 0.0344,
+  "distinctive": [
+   {
+    "w": "equalitarian",
+    "n": 61
+   },
+   {
+    "w": "psychologism",
+    "n": 40
+   },
+   {
+    "w": "historicist",
+    "n": 167
+   },
+   {
+    "w": "irrationalism",
+    "n": 52
+   },
+   {
+    "w": "irrationalist",
+    "n": 21
+   },
+   {
+    "w": "historicism",
+    "n": 180
+   },
+   {
+    "w": "nominalist",
+    "n": 22
+   },
+   {
+    "w": "economism",
+    "n": 10
+   },
+   {
+    "w": "conventionalism",
+    "n": 13
+   },
+   {
+    "w": "delusive",
+    "n": 14
+   },
+   {
+    "w": "racialism",
+    "n": 31
+   },
+   {
+    "w": "irrationals",
+    "n": 8
+   },
+   {
+    "w": "antidemocratic",
+    "n": 20
+   },
+   {
+    "w": "essentialist",
+    "n": 43
+   },
+   {
+    "w": "nominalism",
+    "n": 17
+   },
+   {
+    "w": "irrationalities",
+    "n": 10
+   },
+   {
+    "w": "holism",
+    "n": 25
+   },
+   {
+    "w": "essentialism",
+    "n": 46
+   },
+   {
+    "w": "regularities",
+    "n": 29
+   },
+   {
+    "w": "disunion",
+    "n": 19
+   },
+   {
+    "w": "rationalism",
+    "n": 99
+   },
+   {
+    "w": "positivists",
+    "n": 13
+   },
+   {
+    "w": "oracular",
+    "n": 18
+   },
+   {
+    "w": "dialectics",
+    "n": 43
+   }
+  ],
+  "words_to_know": [
+   {
+    "w": "historicism",
+    "n": 180
+   },
+   {
+    "w": "rationalism",
+    "n": 99
+   },
+   {
+    "w": "quotations",
+    "n": 92
+   },
+   {
+    "w": "italics",
+    "n": 67
+   },
+   {
+    "w": "methodological",
+    "n": 64
+   },
+   {
+    "w": "sociological",
+    "n": 63
+   },
+   {
+    "w": "degeneration",
+    "n": 62
+   },
+   {
+    "w": "metaphysical",
+    "n": 60
+   },
+   {
+    "w": "totalitarian",
+    "n": 59
+   },
+   {
+    "w": "naturalism",
+    "n": 59
+   },
+   {
+    "w": "bourgeoisie",
+    "n": 55
+   },
+   {
+    "w": "doctrines",
+    "n": 54
+   },
+   {
+    "w": "totalitarianism",
+    "n": 53
+   },
+   {
+    "w": "proletariat",
+    "n": 52
+   },
+   {
+    "w": "piecemeal",
+    "n": 51
+   },
+   {
+    "w": "collectivism",
+    "n": 50
+   },
+   {
+    "w": "tribalism",
+    "n": 49
+   },
+   {
+    "w": "rationalist",
+    "n": 49
+   },
+   {
+    "w": "mysticism",
+    "n": 49
+   },
+   {
+    "w": "individualism",
+    "n": 49
+   },
+   {
+    "w": "essentialism",
+    "n": 46
+   },
+   {
+    "w": "dialogues",
+    "n": 45
+   },
+   {
+    "w": "essentialist",
+    "n": 43
+   },
+   {
+    "w": "dialectics",
+    "n": 43
+   },
+   {
+    "w": "contradictions",
+    "n": 41
+   },
+   {
+    "w": "propositions",
+    "n": 37
+   },
+   {
+    "w": "allusion",
+    "n": 37
+   },
+   {
+    "w": "protectionism",
+    "n": 36
+   },
+   {
+    "w": "prophetic",
+    "n": 35
+   },
+   {
+    "w": "essences",
+    "n": 35
+   }
+  ]
+ },
+ "arc": {
+  "points": [
+   0.411,
+   0.576,
+   0.758,
+   0.971,
+   1.104,
+   1.264,
+   1.449,
+   1.582,
+   1.733,
+   1.85,
+   1.869,
+   1.813,
+   1.651,
+   1.513,
+   1.402,
+   1.237,
+   1.103,
+   0.912,
+   0.71,
+   0.531,
+   0.318,
+   0.131,
+   -0.083,
+   -0.177,
+   -0.195,
+   -0.177,
+   -0.121,
+   -0.018,
+   0.019,
+   0.111,
+   0.224,
+   0.414,
+   0.423,
+   0.355,
+   0.216,
+   0.092,
+   -0.185,
+   -0.47,
+   -0.754,
+   -1.016,
+   -1.384,
+   -1.698,
+   -1.974,
+   -2.16,
+   -2.33,
+   -2.3,
+   -2.171,
+   -1.981,
+   -1.87,
+   -1.695,
+   -1.427,
+   -1.165,
+   -0.907,
+   -0.667,
+   -0.47,
+   -0.238,
+   -0.043,
+   0.21,
+   0.483,
+   0.686,
+   0.856,
+   0.932,
+   0.98,
+   0.998,
+   0.924,
+   0.813,
+   0.698,
+   0.567,
+   0.441,
+   0.311,
+   0.152,
+   -0.025,
+   -0.252,
+   -0.484,
+   -0.673,
+   -0.884,
+   -1.067,
+   -1.265,
+   -1.376,
+   -1.375,
+   -1.253,
+   -1.027,
+   -0.725,
+   -0.504,
+   -0.256,
+   -0.093,
+   0.063,
+   0.194,
+   0.342,
+   0.349,
+   0.279,
+   0.168,
+   0.128,
+   0.087,
+   0.143,
+   0.259,
+   0.28,
+   0.236,
+   0.267,
+   0.346
+  ],
+  "chapter_marks": [],
+  "method": "VADER word sentiment on each page's word counts (no text), 100 equal slices, smoothed, z-scored"
+ },
+ "cast": {
+  "nodes": [
+   {
+    "id": "Plato",
+    "mentions": 1612,
+    "first_chapter": 1,
+    "by_chapter": [
+     244,
+     359,
+     158,
+     26,
+     5,
+     19,
+     316,
+     259,
+     201,
+     25
+    ]
+   },
+   {
+    "id": "Marx",
+    "mentions": 722,
+    "first_chapter": 1,
+    "by_chapter": [
+     10,
+     0,
+     7,
+     122,
+     266,
+     87,
+     7,
+     0,
+     0,
+     223
+    ]
+   },
+   {
+    "id": "Hegel",
+    "mentions": 511,
+    "first_chapter": 1,
+    "by_chapter": [
+     7,
+     5,
+     66,
+     237,
+     4,
+     26,
+     16,
+     4,
+     100,
+     46
+    ]
+   },
+   {
+    "id": "Republic",
+    "mentions": 411,
+    "first_chapter": 1,
+    "by_chapter": [
+     18,
+     58,
+     7,
+     2,
+     0,
+     0,
+     134,
+     137,
+     53,
+     2
+    ]
+   },
+   {
+    "id": "Socrates",
+    "mentions": 367,
+    "first_chapter": 1,
+    "by_chapter": [
+     17,
+     75,
+     65,
+     3,
+     0,
+     4,
+     22,
+     45,
+     133,
+     3
+    ]
+   },
+   {
+    "id": "Aristotle",
+    "mentions": 351,
+    "first_chapter": 1,
+    "by_chapter": [
+     20,
+     12,
+     90,
+     8,
+     0,
+     2,
+     61,
+     47,
+     107,
+     4
+    ]
+   },
+   {
+    "id": "Kant",
+    "mentions": 131,
+    "first_chapter": 1,
+    "by_chapter": [
+     1,
+     3,
+     4,
+     36,
+     0,
+     18,
+     13,
+     9,
+     32,
+     15
+    ]
+   },
+   {
+    "id": "Heraclitus",
+    "mentions": 127,
+    "first_chapter": 1,
+    "by_chapter": [
+     47,
+     4,
+     6,
+     11,
+     0,
+     1,
+     46,
+     2,
+     6,
+     4
+    ]
+   },
+   {
+    "id": "Toynbee",
+    "mentions": 122,
+    "first_chapter": 1,
+    "by_chapter": [
+     1,
+     0,
+     1,
+     0,
+     0,
+     36,
+     30,
+     5,
+     14,
+     35
+    ]
+   },
+   {
+    "id": "Athens",
+    "mentions": 112,
+    "first_chapter": 1,
+    "by_chapter": [
+     12,
+     4,
+     52,
+     0,
+     0,
+     0,
+     10,
+     19,
+     14,
+     1
+    ]
+   },
+   {
+    "id": "Marxism",
+    "mentions": 108,
+    "first_chapter": 1,
+    "by_chapter": [
+     4,
+     0,
+     0,
+     26,
+     22,
+     11,
+     5,
+     1,
+     0,
+     39
+    ]
+   },
+   {
+    "id": "Adam",
+    "mentions": 80,
+    "first_chapter": 1,
+    "by_chapter": [
+     3,
+     6,
+     0,
+     0,
+     2,
+     0,
+     42,
+     19,
+     5,
+     3
+    ]
+   }
+  ],
+  "edges": [
+   {
+    "a": "Plato",
+    "b": "Republic",
+    "w": 147
+   },
+   {
+    "a": "Aristotle",
+    "b": "Plato",
+    "w": 110
+   },
+   {
+    "a": "Plato",
+    "b": "Socrates",
+    "w": 102
+   },
+   {
+    "a": "Marx",
+    "b": "Marxism",
+    "w": 55
+   },
+   {
+    "a": "Hegel",
+    "b": "Plato",
+    "w": 55
+   },
+   {
+    "a": "Republic",
+    "b": "Socrates",
+    "w": 52
+   },
+   {
+    "a": "Heraclitus",
+    "b": "Plato",
+    "w": 48
+   },
+   {
+    "a": "Aristotle",
+    "b": "Republic",
+    "w": 45
+   },
+   {
+    "a": "Adam",
+    "b": "Plato",
+    "w": 43
+   },
+   {
+    "a": "Athens",
+    "b": "Plato",
+    "w": 42
+   },
+   {
+    "a": "Hegel",
+    "b": "Marx",
+    "w": 39
+   },
+   {
+    "a": "Adam",
+    "b": "Republic",
+    "w": 38
+   },
+   {
+    "a": "Marx",
+    "b": "Plato",
+    "w": 32
+   },
+   {
+    "a": "Hegel",
+    "b": "Kant",
+    "w": 32
+   },
+   {
+    "a": "Aristotle",
+    "b": "Socrates",
+    "w": 31
+   },
+   {
+    "a": "Aristotle",
+    "b": "Hegel",
+    "w": 30
+   },
+   {
+    "a": "Kant",
+    "b": "Plato",
+    "w": 28
+   },
+   {
+    "a": "Athens",
+    "b": "Republic",
+    "w": 26
+   },
+   {
+    "a": "Athens",
+    "b": "Socrates",
+    "w": 25
+   },
+   {
+    "a": "Hegel",
+    "b": "Heraclitus",
+    "w": 21
+   },
+   {
+    "a": "Aristotle",
+    "b": "Heraclitus",
+    "w": 18
+   },
+   {
+    "a": "Adam",
+    "b": "Aristotle",
+    "w": 16
+   },
+   {
+    "a": "Adam",
+    "b": "Socrates",
+    "w": 16
+   },
+   {
+    "a": "Aristotle",
+    "b": "Athens",
+    "w": 16
+   },
+   {
+    "a": "Marxism",
+    "b": "Plato",
+    "w": 15
+   },
+   {
+    "a": "Hegel",
+    "b": "Marxism",
+    "w": 15
+   },
+   {
+    "a": "Plato",
+    "b": "Toynbee",
+    "w": 15
+   },
+   {
+    "a": "Aristotle",
+    "b": "Kant",
+    "w": 13
+   },
+   {
+    "a": "Heraclitus",
+    "b": "Socrates",
+    "w": 12
+   },
+   {
+    "a": "Heraclitus",
+    "b": "Republic",
+    "w": 12
+   },
+   {
+    "a": "Heraclitus",
+    "b": "Marx",
+    "w": 9
+   },
+   {
+    "a": "Kant",
+    "b": "Republic",
+    "w": 9
+   },
+   {
+    "a": "Adam",
+    "b": "Athens",
+    "w": 8
+   },
+   {
+    "a": "Kant",
+    "b": "Socrates",
+    "w": 8
+   },
+   {
+    "a": "Hegel",
+    "b": "Socrates",
+    "w": 8
+   },
+   {
+    "a": "Adam",
+    "b": "Heraclitus",
+    "w": 7
+   },
+   {
+    "a": "Marx",
+    "b": "Republic",
+    "w": 6
+   },
+   {
+    "a": "Adam",
+    "b": "Marx",
+    "w": 6
+   },
+   {
+    "a": "Marx",
+    "b": "Toynbee",
+    "w": 6
+   },
+   {
+    "a": "Hegel",
+    "b": "Republic",
+    "w": 6
+   },
+   {
+    "a": "Aristotle",
+    "b": "Marx",
+    "w": 5
+   },
+   {
+    "a": "Heraclitus",
+    "b": "Kant",
+    "w": 5
+   },
+   {
+    "a": "Kant",
+    "b": "Marx",
+    "w": 5
+   },
+   {
+    "a": "Marxism",
+    "b": "Toynbee",
+    "w": 5
+   },
+   {
+    "a": "Republic",
+    "b": "Toynbee",
+    "w": 5
+   },
+   {
+    "a": "Aristotle",
+    "b": "Toynbee",
+    "w": 5
+   },
+   {
+    "a": "Hegel",
+    "b": "Toynbee",
+    "w": 4
+   },
+   {
+    "a": "Socrates",
+    "b": "Toynbee",
+    "w": 4
+   },
+   {
+    "a": "Kant",
+    "b": "Toynbee",
+    "w": 4
+   },
+   {
+    "a": "Marxism",
+    "b": "Republic",
+    "w": 4
+   },
+   {
+    "a": "Athens",
+    "b": "Heraclitus",
+    "w": 3
+   },
+   {
+    "a": "Heraclitus",
+    "b": "Marxism",
+    "w": 3
+   },
+   {
+    "a": "Adam",
+    "b": "Marxism",
+    "w": 3
+   },
+   {
+    "a": "Marx",
+    "b": "Socrates",
+    "w": 3
+   },
+   {
+    "a": "Kant",
+    "b": "Marxism",
+    "w": 3
+   }
+  ],
+  "slices": 10,
+  "method": "The most-named proper nouns in HathiTrust's per-page word counts (can include places). Two are linked when named on the same page 3+ times. Columns are tenths of the book."
+ }
+}

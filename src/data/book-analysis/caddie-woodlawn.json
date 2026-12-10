@@ -1,0 +1,856 @@
+{
+ "slug": "caddie-woodlawn",
+ "source": {
+  "name": "HathiTrust",
+  "id": "uva.x000778605",
+  "title": "Caddie Woodlawn,",
+  "url": "https://babel.hathitrust.org/cgi/pt?id=uva.x000778605",
+  "edition": "1935"
+ },
+ "method": "word-counts",
+ "auto": true,
+ "role": "page",
+ "label": null,
+ "words": 52704,
+ "sentences": 4448,
+ "pages": 285,
+ "hours_silent": 3.5,
+ "hours_aloud": 5.9,
+ "difficulty": {
+  "fk_grade": 4.3,
+  "words_per_sentence": 11.8,
+  "median_sentence": null,
+  "long_sentence_share": null,
+  "syllables_per_word": 1.3
+ },
+ "dialogue_share": null,
+ "generated": "2026-12-10",
+ "vocabulary": {
+  "unique_words": 4991,
+  "ttr_1000": 0.406,
+  "rare_share": 0.0466,
+  "distinctive": [
+   {
+    "w": "schoolroom",
+    "n": 15
+   },
+   {
+    "w": "breeches",
+    "n": 20
+   },
+   {
+    "w": "storekeeper",
+    "n": 8
+   },
+   {
+    "w": "schoolhouse",
+    "n": 28
+   },
+   {
+    "w": "peacocks",
+    "n": 13
+   },
+   {
+    "w": "clasped",
+    "n": 8
+   },
+   {
+    "w": "clogs",
+    "n": 12
+   },
+   {
+    "w": "scalp",
+    "n": 36
+   },
+   {
+    "w": "astonishment",
+    "n": 8
+   },
+   {
+    "w": "plow",
+    "n": 15
+   },
+   {
+    "w": "raft",
+    "n": 22
+   },
+   {
+    "w": "canoe",
+    "n": 24
+   },
+   {
+    "w": "turkeys",
+    "n": 13
+   },
+   {
+    "w": "sprang",
+    "n": 9
+   },
+   {
+    "w": "shouted",
+    "n": 39
+   },
+   {
+    "w": "twinkle",
+    "n": 9
+   },
+   {
+    "w": "cried",
+    "n": 91
+   },
+   {
+    "w": "pigeons",
+    "n": 13
+   },
+   {
+    "w": "parlor",
+    "n": 12
+   },
+   {
+    "w": "curls",
+    "n": 12
+   },
+   {
+    "w": "hastily",
+    "n": 9
+   },
+   {
+    "w": "buckets",
+    "n": 14
+   },
+   {
+    "w": "banjo",
+    "n": 8
+   },
+   {
+    "w": "flung",
+    "n": 9
+   }
+  ],
+  "words_to_know": [
+   {
+    "w": "schoolhouse",
+    "n": 28
+   },
+   {
+    "w": "breeches",
+    "n": 20
+   },
+   {
+    "w": "schoolroom",
+    "n": 15
+   },
+   {
+    "w": "turkeys",
+    "n": 13
+   },
+   {
+    "w": "peacocks",
+    "n": 13
+   },
+   {
+    "w": "clogs",
+    "n": 12
+   },
+   {
+    "w": "twinkle",
+    "n": 9
+   },
+   {
+    "w": "sprang",
+    "n": 9
+   },
+   {
+    "w": "storekeeper",
+    "n": 8
+   },
+   {
+    "w": "clasped",
+    "n": 8
+   },
+   {
+    "w": "banjo",
+    "n": 8
+   },
+   {
+    "w": "astonishment",
+    "n": 8
+   },
+   {
+    "w": "trembling",
+    "n": 7
+   },
+   {
+    "w": "sighed",
+    "n": 7
+   },
+   {
+    "w": "scalps",
+    "n": 7
+   },
+   {
+    "w": "hoofs",
+    "n": 7
+   },
+   {
+    "w": "calico",
+    "n": 7
+   },
+   {
+    "w": "buckskin",
+    "n": 7
+   },
+   {
+    "w": "adventurers",
+    "n": 7
+   },
+   {
+    "w": "wistful",
+    "n": 6
+   },
+   {
+    "w": "quaint",
+    "n": 6
+   },
+   {
+    "w": "mended",
+    "n": 6
+   },
+   {
+    "w": "handkerchiefs",
+    "n": 6
+   },
+   {
+    "w": "gravely",
+    "n": 6
+   },
+   {
+    "w": "farmyard",
+    "n": 6
+   },
+   {
+    "w": "earnestly",
+    "n": 6
+   },
+   {
+    "w": "creaked",
+    "n": 6
+   },
+   {
+    "w": "uttered",
+    "n": 5
+   },
+   {
+    "w": "tomboy",
+    "n": 5
+   },
+   {
+    "w": "squishy",
+    "n": 5
+   }
+  ]
+ },
+ "arc": {
+  "points": [
+   -0.523,
+   -0.535,
+   -0.477,
+   -0.458,
+   -0.465,
+   -0.498,
+   -0.421,
+   -0.332,
+   -0.266,
+   -0.247,
+   -0.13,
+   -0.043,
+   0.09,
+   0.267,
+   0.485,
+   0.681,
+   0.764,
+   0.757,
+   0.853,
+   0.836,
+   0.745,
+   0.633,
+   0.51,
+   0.318,
+   0.114,
+   0.064,
+   0.108,
+   0.029,
+   0.019,
+   0.129,
+   0.213,
+   0.368,
+   0.546,
+   0.668,
+   0.698,
+   0.754,
+   0.869,
+   0.903,
+   0.76,
+   0.605,
+   0.282,
+   -0.144,
+   -0.528,
+   -0.938,
+   -1.375,
+   -1.856,
+   -2.242,
+   -2.449,
+   -2.585,
+   -2.677,
+   -2.598,
+   -2.391,
+   -2.084,
+   -1.725,
+   -1.311,
+   -0.927,
+   -0.587,
+   -0.26,
+   0.161,
+   0.533,
+   0.714,
+   0.83,
+   0.807,
+   0.726,
+   0.615,
+   0.473,
+   0.25,
+   -0.015,
+   -0.294,
+   -0.533,
+   -0.718,
+   -0.851,
+   -0.894,
+   -0.907,
+   -0.928,
+   -0.806,
+   -0.65,
+   -0.479,
+   -0.285,
+   -0.237,
+   -0.066,
+   0.092,
+   0.252,
+   0.432,
+   0.48,
+   0.465,
+   0.438,
+   0.543,
+   0.856,
+   1.032,
+   1.164,
+   1.251,
+   1.31,
+   1.437,
+   1.568,
+   1.705,
+   1.742,
+   1.655,
+   1.598,
+   1.538
+  ],
+  "chapter_marks": [],
+  "method": "VADER word sentiment on each page's word counts (no text), 100 equal slices, smoothed, z-scored"
+ },
+ "cast": {
+  "nodes": [
+   {
+    "id": "Caddie",
+    "mentions": 602,
+    "first_chapter": 1,
+    "by_chapter": [
+     70,
+     77,
+     52,
+     61,
+     58,
+     83,
+     50,
+     39,
+     61,
+     51
+    ]
+   },
+   {
+    "id": "Tom",
+    "mentions": 299,
+    "first_chapter": 1,
+    "by_chapter": [
+     36,
+     21,
+     31,
+     36,
+     7,
+     18,
+     57,
+     26,
+     43,
+     24
+    ]
+   },
+   {
+    "id": "Woodlawn",
+    "mentions": 170,
+    "first_chapter": 1,
+    "by_chapter": [
+     26,
+     25,
+     17,
+     33,
+     17,
+     8,
+     11,
+     10,
+     9,
+     14
+    ]
+   },
+   {
+    "id": "Warren",
+    "mentions": 146,
+    "first_chapter": 1,
+    "by_chapter": [
+     21,
+     21,
+     22,
+     13,
+     4,
+     11,
+     30,
+     7,
+     8,
+     9
+    ]
+   },
+   {
+    "id": "John",
+    "mentions": 130,
+    "first_chapter": 1,
+    "by_chapter": [
+     10,
+     3,
+     1,
+     0,
+     21,
+     67,
+     6,
+     4,
+     4,
+     14
+    ]
+   },
+   {
+    "id": "Hetty",
+    "mentions": 126,
+    "first_chapter": 1,
+    "by_chapter": [
+     12,
+     6,
+     8,
+     11,
+     1,
+     18,
+     8,
+     14,
+     31,
+     17
+    ]
+   },
+   {
+    "id": "Edmund",
+    "mentions": 99,
+    "first_chapter": 2,
+    "by_chapter": [
+     0,
+     83,
+     9,
+     0,
+     4,
+     0,
+     1,
+     0,
+     1,
+     1
+    ]
+   },
+   {
+    "id": "Annabelle",
+    "mentions": 76,
+    "first_chapter": 7,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     2,
+     3,
+     55,
+     16
+    ]
+   },
+   {
+    "id": "Clara",
+    "mentions": 60,
+    "first_chapter": 1,
+    "by_chapter": [
+     5,
+     7,
+     3,
+     8,
+     3,
+     1,
+     3,
+     3,
+     11,
+     16
+    ]
+   },
+   {
+    "id": "Nero",
+    "mentions": 55,
+    "first_chapter": 1,
+    "by_chapter": [
+     11,
+     16,
+     6,
+     1,
+     11,
+     2,
+     1,
+     1,
+     0,
+     6
+    ]
+   },
+   {
+    "id": "Katie",
+    "mentions": 49,
+    "first_chapter": 3,
+    "by_chapter": [
+     0,
+     0,
+     5,
+     5,
+     14,
+     2,
+     21,
+     1,
+     1,
+     0
+    ]
+   },
+   {
+    "id": "Boston",
+    "mentions": 48,
+    "first_chapter": 1,
+    "by_chapter": [
+     9,
+     0,
+     3,
+     1,
+     2,
+     1,
+     6,
+     5,
+     14,
+     7
+    ]
+   }
+  ],
+  "edges": [
+   {
+    "a": "Caddie",
+    "b": "Tom",
+    "w": 121
+   },
+   {
+    "a": "Caddie",
+    "b": "Woodlawn",
+    "w": 91
+   },
+   {
+    "a": "Caddie",
+    "b": "Warren",
+    "w": 80
+   },
+   {
+    "a": "Tom",
+    "b": "Warren",
+    "w": 79
+   },
+   {
+    "a": "Caddie",
+    "b": "Hetty",
+    "w": 64
+   },
+   {
+    "a": "Hetty",
+    "b": "Tom",
+    "w": 54
+   },
+   {
+    "a": "Tom",
+    "b": "Woodlawn",
+    "w": 52
+   },
+   {
+    "a": "Caddie",
+    "b": "John",
+    "w": 49
+   },
+   {
+    "a": "Hetty",
+    "b": "Warren",
+    "w": 39
+   },
+   {
+    "a": "Caddie",
+    "b": "Clara",
+    "w": 39
+   },
+   {
+    "a": "Clara",
+    "b": "Tom",
+    "w": 31
+   },
+   {
+    "a": "Warren",
+    "b": "Woodlawn",
+    "w": 29
+   },
+   {
+    "a": "Boston",
+    "b": "Caddie",
+    "w": 27
+   },
+   {
+    "a": "Caddie",
+    "b": "Nero",
+    "w": 27
+   },
+   {
+    "a": "Caddie",
+    "b": "Edmund",
+    "w": 26
+   },
+   {
+    "a": "Hetty",
+    "b": "Woodlawn",
+    "w": 25
+   },
+   {
+    "a": "Annabelle",
+    "b": "Caddie",
+    "w": 25
+   },
+   {
+    "a": "Clara",
+    "b": "Warren",
+    "w": 24
+   },
+   {
+    "a": "John",
+    "b": "Tom",
+    "w": 23
+   },
+   {
+    "a": "Annabelle",
+    "b": "Tom",
+    "w": 23
+   },
+   {
+    "a": "Clara",
+    "b": "Woodlawn",
+    "w": 22
+   },
+   {
+    "a": "Boston",
+    "b": "Tom",
+    "w": 22
+   },
+   {
+    "a": "Clara",
+    "b": "Hetty",
+    "w": 19
+   },
+   {
+    "a": "John",
+    "b": "Woodlawn",
+    "w": 19
+   },
+   {
+    "a": "Boston",
+    "b": "Woodlawn",
+    "w": 16
+   },
+   {
+    "a": "Edmund",
+    "b": "Tom",
+    "w": 16
+   },
+   {
+    "a": "Annabelle",
+    "b": "Boston",
+    "w": 15
+   },
+   {
+    "a": "Annabelle",
+    "b": "Hetty",
+    "w": 15
+   },
+   {
+    "a": "John",
+    "b": "Warren",
+    "w": 14
+   },
+   {
+    "a": "Nero",
+    "b": "Tom",
+    "w": 14
+   },
+   {
+    "a": "Edmund",
+    "b": "Nero",
+    "w": 14
+   },
+   {
+    "a": "Caddie",
+    "b": "Katie",
+    "w": 14
+   },
+   {
+    "a": "Edmund",
+    "b": "Woodlawn",
+    "w": 13
+   },
+   {
+    "a": "Hetty",
+    "b": "John",
+    "w": 12
+   },
+   {
+    "a": "Nero",
+    "b": "Woodlawn",
+    "w": 12
+   },
+   {
+    "a": "Katie",
+    "b": "Tom",
+    "w": 12
+   },
+   {
+    "a": "Boston",
+    "b": "Warren",
+    "w": 11
+   },
+   {
+    "a": "Boston",
+    "b": "Hetty",
+    "w": 11
+   },
+   {
+    "a": "Annabelle",
+    "b": "Clara",
+    "w": 11
+   },
+   {
+    "a": "Nero",
+    "b": "Warren",
+    "w": 10
+   },
+   {
+    "a": "Edmund",
+    "b": "Warren",
+    "w": 10
+   },
+   {
+    "a": "Boston",
+    "b": "Clara",
+    "w": 9
+   },
+   {
+    "a": "Annabelle",
+    "b": "Woodlawn",
+    "w": 9
+   },
+   {
+    "a": "Hetty",
+    "b": "Nero",
+    "w": 8
+   },
+   {
+    "a": "Annabelle",
+    "b": "Warren",
+    "w": 8
+   },
+   {
+    "a": "John",
+    "b": "Nero",
+    "w": 7
+   },
+   {
+    "a": "Clara",
+    "b": "Edmund",
+    "w": 7
+   },
+   {
+    "a": "Clara",
+    "b": "John",
+    "w": 7
+   },
+   {
+    "a": "Katie",
+    "b": "Woodlawn",
+    "w": 7
+   },
+   {
+    "a": "John",
+    "b": "Katie",
+    "w": 6
+   },
+   {
+    "a": "Boston",
+    "b": "John",
+    "w": 4
+   },
+   {
+    "a": "Clara",
+    "b": "Nero",
+    "w": 4
+   },
+   {
+    "a": "Annabelle",
+    "b": "John",
+    "w": 4
+   },
+   {
+    "a": "Edmund",
+    "b": "John",
+    "w": 3
+   },
+   {
+    "a": "Edmund",
+    "b": "Hetty",
+    "w": 3
+   },
+   {
+    "a": "Katie",
+    "b": "Warren",
+    "w": 3
+   },
+   {
+    "a": "Hetty",
+    "b": "Katie",
+    "w": 3
+   }
+  ],
+  "slices": 10,
+  "method": "The most-named proper nouns in HathiTrust's per-page word counts (can include places). Two are linked when named on the same page 3+ times. Columns are tenths of the book."
+ }
+}

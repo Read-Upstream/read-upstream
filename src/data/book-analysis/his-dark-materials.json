@@ -1,0 +1,881 @@
+{
+ "slug": "his-dark-materials",
+ "source": {
+  "name": "HathiTrust",
+  "id": "uva.x004013161",
+  "title": "His dark materials.",
+  "url": "https://babel.hathitrust.org/cgi/pt?id=uva.x004013161",
+  "edition": "1995"
+ },
+ "method": "word-counts",
+ "auto": true,
+ "role": "page",
+ "label": null,
+ "words": 117330,
+ "sentences": 8710,
+ "pages": 418,
+ "hours_silent": 7.8,
+ "hours_aloud": 13.0,
+ "difficulty": {
+  "fk_grade": 5.1,
+  "words_per_sentence": 13.5,
+  "median_sentence": null,
+  "long_sentence_share": null,
+  "syllables_per_word": 1.31
+ },
+ "dialogue_share": null,
+ "generated": "2026-12-10",
+ "vocabulary": {
+  "unique_words": 8231,
+  "ttr_1000": 0.407,
+  "rare_share": 0.0425,
+  "distinctive": [
+   {
+    "w": "alethiometer",
+    "n": 95
+   },
+   {
+    "w": "gyptian",
+    "n": 63
+   },
+   {
+    "w": "sledges",
+    "n": 16
+   },
+   {
+    "w": "anorak",
+    "n": 10
+   },
+   {
+    "w": "naphtha",
+    "n": 11
+   },
+   {
+    "w": "fluttered",
+    "n": 15
+   },
+   {
+    "w": "ermine",
+    "n": 15
+   },
+   {
+    "w": "darted",
+    "n": 17
+   },
+   {
+    "w": "furs",
+    "n": 36
+   },
+   {
+    "w": "sledge",
+    "n": 39
+   },
+   {
+    "w": "thickly",
+    "n": 11
+   },
+   {
+    "w": "trembled",
+    "n": 8
+   },
+   {
+    "w": "leapt",
+    "n": 23
+   },
+   {
+    "w": "tugged",
+    "n": 8
+   },
+   {
+    "w": "whispered",
+    "n": 50
+   },
+   {
+    "w": "witches",
+    "n": 71
+   },
+   {
+    "w": "snarling",
+    "n": 9
+   },
+   {
+    "w": "gazed",
+    "n": 11
+   },
+   {
+    "w": "wildcat",
+    "n": 18
+   },
+   {
+    "w": "crouched",
+    "n": 8
+   },
+   {
+    "w": "sobbed",
+    "n": 8
+   },
+   {
+    "w": "armour",
+    "n": 71
+   },
+   {
+    "w": "jetty",
+    "n": 13
+   },
+   {
+    "w": "clung",
+    "n": 11
+   }
+  ],
+  "words_to_know": [
+   {
+    "w": "sledge",
+    "n": 39
+   },
+   {
+    "w": "leapt",
+    "n": 23
+   },
+   {
+    "w": "zeppelin",
+    "n": 21
+   },
+   {
+    "w": "wildcat",
+    "n": 18
+   },
+   {
+    "w": "trembling",
+    "n": 18
+   },
+   {
+    "w": "darted",
+    "n": 17
+   },
+   {
+    "w": "sledges",
+    "n": 16
+   },
+   {
+    "w": "fluttered",
+    "n": 15
+   },
+   {
+    "w": "ermine",
+    "n": 15
+   },
+   {
+    "w": "jetty",
+    "n": 13
+   },
+   {
+    "w": "crept",
+    "n": 12
+   },
+   {
+    "w": "thickly",
+    "n": 11
+   },
+   {
+    "w": "roared",
+    "n": 11
+   },
+   {
+    "w": "naphtha",
+    "n": 11
+   },
+   {
+    "w": "gazed",
+    "n": 11
+   },
+   {
+    "w": "clung",
+    "n": 11
+   },
+   {
+    "w": "sentry",
+    "n": 10
+   },
+   {
+    "w": "anorak",
+    "n": 10
+   },
+   {
+    "w": "sprang",
+    "n": 9
+   },
+   {
+    "w": "snarling",
+    "n": 9
+   },
+   {
+    "w": "shivering",
+    "n": 9
+   },
+   {
+    "w": "ragged",
+    "n": 9
+   },
+   {
+    "w": "leaping",
+    "n": 9
+   },
+   {
+    "w": "hurried",
+    "n": 9
+   },
+   {
+    "w": "hurled",
+    "n": 9
+   },
+   {
+    "w": "dormitory",
+    "n": 9
+   },
+   {
+    "w": "crypt",
+    "n": 9
+   },
+   {
+    "w": "crouching",
+    "n": 9
+   },
+   {
+    "w": "clustered",
+    "n": 9
+   },
+   {
+    "w": "canteen",
+    "n": 9
+   }
+  ]
+ },
+ "arc": {
+  "points": [
+   0.072,
+   0.07,
+   0.158,
+   0.212,
+   0.276,
+   0.24,
+   0.176,
+   0.191,
+   0.268,
+   0.397,
+   0.532,
+   0.615,
+   0.748,
+   0.891,
+   1.172,
+   1.567,
+   1.936,
+   2.198,
+   2.343,
+   2.404,
+   2.411,
+   2.384,
+   2.306,
+   2.169,
+   1.917,
+   1.677,
+   1.519,
+   1.432,
+   1.366,
+   1.275,
+   1.131,
+   0.987,
+   0.796,
+   0.674,
+   0.512,
+   0.32,
+   0.136,
+   0.004,
+   -0.022,
+   -0.009,
+   0.039,
+   0.099,
+   0.112,
+   0.141,
+   0.16,
+   0.102,
+   0.041,
+   -0.09,
+   -0.232,
+   -0.419,
+   -0.579,
+   -0.732,
+   -0.891,
+   -1.026,
+   -1.067,
+   -1.153,
+   -1.213,
+   -1.256,
+   -1.253,
+   -1.193,
+   -1.129,
+   -1.078,
+   -1.046,
+   -1.036,
+   -1.031,
+   -1.028,
+   -0.982,
+   -0.895,
+   -0.875,
+   -0.821,
+   -0.73,
+   -0.652,
+   -0.625,
+   -0.529,
+   -0.426,
+   -0.359,
+   -0.379,
+   -0.382,
+   -0.415,
+   -0.51,
+   -0.576,
+   -0.569,
+   -0.613,
+   -0.666,
+   -0.706,
+   -0.716,
+   -0.75,
+   -0.814,
+   -0.823,
+   -0.801,
+   -0.798,
+   -0.755,
+   -0.708,
+   -0.718,
+   -0.754,
+   -0.742,
+   -0.693,
+   -0.642,
+   -0.632,
+   -0.637
+  ],
+  "chapter_marks": [],
+  "method": "VADER word sentiment on each page's word counts (no text), 100 equal slices, smoothed, z-scored"
+ },
+ "cast": {
+  "nodes": [
+   {
+    "id": "Lyra",
+    "mentions": 1088,
+    "first_chapter": 1,
+    "by_chapter": [
+     84,
+     168,
+     143,
+     91,
+     95,
+     98,
+     129,
+     106,
+     83,
+     91
+    ]
+   },
+   {
+    "id": "Iorek",
+    "mentions": 277,
+    "first_chapter": 5,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     0,
+     20,
+     64,
+     3,
+     27,
+     120,
+     43
+    ]
+   },
+   {
+    "id": "Pantalaimon",
+    "mentions": 260,
+    "first_chapter": 1,
+    "by_chapter": [
+     14,
+     23,
+     42,
+     19,
+     18,
+     38,
+     43,
+     25,
+     21,
+     17
+    ]
+   },
+   {
+    "id": "Coulter",
+    "mentions": 213,
+    "first_chapter": 2,
+    "by_chapter": [
+     0,
+     52,
+     55,
+     21,
+     1,
+     6,
+     22,
+     26,
+     11,
+     19
+    ]
+   },
+   {
+    "id": "Asriel",
+    "mentions": 209,
+    "first_chapter": 1,
+    "by_chapter": [
+     70,
+     8,
+     12,
+     35,
+     5,
+     5,
+     5,
+     9,
+     12,
+     48
+    ]
+   },
+   {
+    "id": "Coram",
+    "mentions": 178,
+    "first_chapter": 3,
+    "by_chapter": [
+     0,
+     0,
+     12,
+     58,
+     72,
+     20,
+     0,
+     14,
+     0,
+     2
+    ]
+   },
+   {
+    "id": "Farder",
+    "mentions": 177,
+    "first_chapter": 3,
+    "by_chapter": [
+     0,
+     0,
+     12,
+     58,
+     72,
+     20,
+     0,
+     13,
+     0,
+     2
+    ]
+   },
+   {
+    "id": "Faa",
+    "mentions": 166,
+    "first_chapter": 1,
+    "by_chapter": [
+     1,
+     0,
+     29,
+     46,
+     32,
+     44,
+     5,
+     4,
+     0,
+     5
+    ]
+   },
+   {
+    "id": "Byrnison",
+    "mentions": 143,
+    "first_chapter": 5,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     0,
+     18,
+     40,
+     3,
+     15,
+     46,
+     21
+    ]
+   },
+   {
+    "id": "Roger",
+    "mentions": 140,
+    "first_chapter": 1,
+    "by_chapter": [
+     5,
+     36,
+     8,
+     5,
+     0,
+     2,
+     24,
+     23,
+     6,
+     31
+    ]
+   },
+   {
+    "id": "John",
+    "mentions": 133,
+    "first_chapter": 1,
+    "by_chapter": [
+     3,
+     0,
+     26,
+     38,
+     30,
+     23,
+     5,
+     3,
+     0,
+     5
+    ]
+   },
+   {
+    "id": "Iofur",
+    "mentions": 130,
+    "first_chapter": 1,
+    "by_chapter": [
+     3,
+     0,
+     0,
+     0,
+     0,
+     3,
+     0,
+     6,
+     110,
+     8
+    ]
+   }
+  ],
+  "edges": [
+   {
+    "a": "Lyra",
+    "b": "Pantalaimon",
+    "w": 162
+   },
+   {
+    "a": "Iorek",
+    "b": "Lyra",
+    "w": 102
+   },
+   {
+    "a": "Coulter",
+    "b": "Lyra",
+    "w": 96
+   },
+   {
+    "a": "Asriel",
+    "b": "Lyra",
+    "w": 94
+   },
+   {
+    "a": "Byrnison",
+    "b": "Iorek",
+    "w": 89
+   },
+   {
+    "a": "Byrnison",
+    "b": "Lyra",
+    "w": 84
+   },
+   {
+    "a": "Coram",
+    "b": "Farder",
+    "w": 82
+   },
+   {
+    "a": "Lyra",
+    "b": "Roger",
+    "w": 79
+   },
+   {
+    "a": "Coram",
+    "b": "Lyra",
+    "w": 79
+   },
+   {
+    "a": "Farder",
+    "b": "Lyra",
+    "w": 79
+   },
+   {
+    "a": "Faa",
+    "b": "Lyra",
+    "w": 67
+   },
+   {
+    "a": "Faa",
+    "b": "John",
+    "w": 62
+   },
+   {
+    "a": "John",
+    "b": "Lyra",
+    "w": 59
+   },
+   {
+    "a": "Coulter",
+    "b": "Pantalaimon",
+    "w": 51
+   },
+   {
+    "a": "Iorek",
+    "b": "Pantalaimon",
+    "w": 46
+   },
+   {
+    "a": "Coram",
+    "b": "Faa",
+    "w": 45
+   },
+   {
+    "a": "Faa",
+    "b": "Farder",
+    "w": 45
+   },
+   {
+    "a": "Pantalaimon",
+    "b": "Roger",
+    "w": 40
+   },
+   {
+    "a": "Coram",
+    "b": "John",
+    "w": 39
+   },
+   {
+    "a": "Farder",
+    "b": "John",
+    "w": 39
+   },
+   {
+    "a": "Byrnison",
+    "b": "Pantalaimon",
+    "w": 38
+   },
+   {
+    "a": "Iofur",
+    "b": "Iorek",
+    "w": 36
+   },
+   {
+    "a": "Iofur",
+    "b": "Lyra",
+    "w": 35
+   },
+   {
+    "a": "Asriel",
+    "b": "Pantalaimon",
+    "w": 34
+   },
+   {
+    "a": "Asriel",
+    "b": "Coulter",
+    "w": 33
+   },
+   {
+    "a": "Faa",
+    "b": "Pantalaimon",
+    "w": 32
+   },
+   {
+    "a": "Coram",
+    "b": "Pantalaimon",
+    "w": 32
+   },
+   {
+    "a": "Farder",
+    "b": "Pantalaimon",
+    "w": 32
+   },
+   {
+    "a": "Byrnison",
+    "b": "Iofur",
+    "w": 30
+   },
+   {
+    "a": "John",
+    "b": "Pantalaimon",
+    "w": 27
+   },
+   {
+    "a": "Asriel",
+    "b": "Roger",
+    "w": 25
+   },
+   {
+    "a": "Faa",
+    "b": "Iorek",
+    "w": 24
+   },
+   {
+    "a": "Asriel",
+    "b": "Iorek",
+    "w": 24
+   },
+   {
+    "a": "Iorek",
+    "b": "Roger",
+    "w": 24
+   },
+   {
+    "a": "Coulter",
+    "b": "Roger",
+    "w": 22
+   },
+   {
+    "a": "Coram",
+    "b": "Iorek",
+    "w": 22
+   },
+   {
+    "a": "Farder",
+    "b": "Iorek",
+    "w": 22
+   },
+   {
+    "a": "Byrnison",
+    "b": "Faa",
+    "w": 21
+   },
+   {
+    "a": "Byrnison",
+    "b": "Coram",
+    "w": 20
+   },
+   {
+    "a": "Byrnison",
+    "b": "Farder",
+    "w": 20
+   },
+   {
+    "a": "Asriel",
+    "b": "Byrnison",
+    "w": 20
+   },
+   {
+    "a": "Asriel",
+    "b": "John",
+    "w": 19
+   },
+   {
+    "a": "Asriel",
+    "b": "Faa",
+    "w": 19
+   },
+   {
+    "a": "Coulter",
+    "b": "Iorek",
+    "w": 19
+   },
+   {
+    "a": "Coram",
+    "b": "Coulter",
+    "w": 18
+   },
+   {
+    "a": "Coulter",
+    "b": "Farder",
+    "w": 18
+   },
+   {
+    "a": "Byrnison",
+    "b": "Roger",
+    "w": 18
+   },
+   {
+    "a": "Iorek",
+    "b": "John",
+    "w": 17
+   },
+   {
+    "a": "Coulter",
+    "b": "Faa",
+    "w": 14
+   },
+   {
+    "a": "Asriel",
+    "b": "Coram",
+    "w": 14
+   },
+   {
+    "a": "Asriel",
+    "b": "Farder",
+    "w": 14
+   },
+   {
+    "a": "Byrnison",
+    "b": "John",
+    "w": 14
+   },
+   {
+    "a": "Coulter",
+    "b": "John",
+    "w": 13
+   },
+   {
+    "a": "Byrnison",
+    "b": "Coulter",
+    "w": 13
+   },
+   {
+    "a": "Asriel",
+    "b": "Iofur",
+    "w": 12
+   },
+   {
+    "a": "Faa",
+    "b": "Roger",
+    "w": 12
+   },
+   {
+    "a": "John",
+    "b": "Roger",
+    "w": 11
+   },
+   {
+    "a": "Iofur",
+    "b": "Pantalaimon",
+    "w": 10
+   },
+   {
+    "a": "Coulter",
+    "b": "Iofur",
+    "w": 9
+   },
+   {
+    "a": "Coram",
+    "b": "Roger",
+    "w": 7
+   },
+   {
+    "a": "Farder",
+    "b": "Roger",
+    "w": 7
+   },
+   {
+    "a": "Iofur",
+    "b": "Roger",
+    "w": 5
+   }
+  ],
+  "slices": 10,
+  "method": "The most-named proper nouns in HathiTrust's per-page word counts (can include places). Two are linked when named on the same page 3+ times. Columns are tenths of the book."
+ }
+}

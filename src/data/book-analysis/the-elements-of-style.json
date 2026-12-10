@@ -1,0 +1,359 @@
+{
+ "slug": "the-elements-of-style",
+ "source": {
+  "name": "HathiTrust",
+  "id": "mdp.39015048649209",
+  "title": "The elements of style /",
+  "url": "https://babel.hathitrust.org/cgi/pt?id=mdp.39015048649209",
+  "edition": "1972"
+ },
+ "method": "word-counts",
+ "auto": true,
+ "role": "page",
+ "label": null,
+ "words": 23892,
+ "sentences": 1756,
+ "pages": 95,
+ "hours_silent": 1.6,
+ "hours_aloud": 2.7,
+ "difficulty": {
+  "fk_grade": 7.5,
+  "words_per_sentence": 13.6,
+  "median_sentence": null,
+  "long_sentence_share": null,
+  "syllables_per_word": 1.5
+ },
+ "dialogue_share": null,
+ "generated": "2026-12-10",
+ "vocabulary": {
+  "unique_words": 4306,
+  "ttr_1000": 0.43,
+  "rare_share": 0.0314,
+  "distinctive": [
+   {
+    "w": "antecedent",
+    "n": 8
+   },
+   {
+    "w": "adverbs",
+    "n": 8
+   },
+   {
+    "w": "comma",
+    "n": 26
+   },
+   {
+    "w": "nouns",
+    "n": 13
+   },
+   {
+    "w": "clauses",
+    "n": 19
+   },
+   {
+    "w": "ambiguity",
+    "n": 10
+   },
+   {
+    "w": "verb",
+    "n": 20
+   },
+   {
+    "w": "noun",
+    "n": 14
+   },
+   {
+    "w": "quotation",
+    "n": 11
+   },
+   {
+    "w": "sentences",
+    "n": 44
+   },
+   {
+    "w": "prose",
+    "n": 16
+   },
+   {
+    "w": "paragraph",
+    "n": 28
+   },
+   {
+    "w": "needless",
+    "n": 11
+   },
+   {
+    "w": "expressions",
+    "n": 20
+   },
+   {
+    "w": "clause",
+    "n": 22
+   },
+   {
+    "w": "sentence",
+    "n": 77
+   },
+   {
+    "w": "reader",
+    "n": 44
+   },
+   {
+    "w": "singular",
+    "n": 9
+   },
+   {
+    "w": "definite",
+    "n": 9
+   },
+   {
+    "w": "writer",
+    "n": 73
+   },
+   {
+    "w": "conjunction",
+    "n": 12
+   },
+   {
+    "w": "phrases",
+    "n": 10
+   },
+   {
+    "w": "clarity",
+    "n": 10
+   },
+   {
+    "w": "tense",
+    "n": 11
+   }
+  ],
+  "words_to_know": [
+   {
+    "w": "comma",
+    "n": 26
+   },
+   {
+    "w": "nouns",
+    "n": 13
+   },
+   {
+    "w": "antecedent",
+    "n": 8
+   },
+   {
+    "w": "adverbs",
+    "n": 8
+   },
+   {
+    "w": "possessive",
+    "n": 7
+   },
+   {
+    "w": "misused",
+    "n": 7
+   },
+   {
+    "w": "emphatic",
+    "n": 7
+   },
+   {
+    "w": "brevity",
+    "n": 7
+   },
+   {
+    "w": "vigor",
+    "n": 6
+   },
+   {
+    "w": "hyphen",
+    "n": 6
+   },
+   {
+    "w": "commas",
+    "n": 6
+   },
+   {
+    "w": "sparingly",
+    "n": 5
+   },
+   {
+    "w": "semicolon",
+    "n": 5
+   },
+   {
+    "w": "quotations",
+    "n": 5
+   },
+   {
+    "w": "pronoun",
+    "n": 5
+   },
+   {
+    "w": "preposition",
+    "n": 5
+   },
+   {
+    "w": "infinitive",
+    "n": 5
+   },
+   {
+    "w": "adverb",
+    "n": 5
+   },
+   {
+    "w": "upturn",
+    "n": 4
+   },
+   {
+    "w": "punctuation",
+    "n": 4
+   },
+   {
+    "w": "perilous",
+    "n": 4
+   },
+   {
+    "w": "parentheses",
+    "n": 4
+   },
+   {
+    "w": "exclamation",
+    "n": 4
+   },
+   {
+    "w": "allude",
+    "n": 4
+   },
+   {
+    "w": "variously",
+    "n": 3
+   },
+   {
+    "w": "timid",
+    "n": 3
+   },
+   {
+    "w": "summarizing",
+    "n": 3
+   },
+   {
+    "w": "sixpence",
+    "n": 3
+   },
+   {
+    "w": "shortcuts",
+    "n": 3
+   },
+   {
+    "w": "romances",
+    "n": 3
+   }
+  ]
+ },
+ "arc": {
+  "points": [
+   -1.376,
+   -1.36,
+   -1.281,
+   -1.171,
+   -1.054,
+   -0.874,
+   -0.794,
+   -0.619,
+   -0.366,
+   -0.165,
+   0.073,
+   0.358,
+   0.667,
+   0.908,
+   1.188,
+   1.629,
+   1.832,
+   2.016,
+   2.125,
+   2.152,
+   1.909,
+   1.445,
+   1.051,
+   0.573,
+   -0.079,
+   -0.534,
+   -1.092,
+   -1.545,
+   -1.936,
+   -2.168,
+   -2.198,
+   -2.248,
+   -2.186,
+   -1.987,
+   -1.638,
+   -1.225,
+   -0.704,
+   -0.203,
+   0.283,
+   0.669,
+   1.053,
+   1.293,
+   1.419,
+   1.1,
+   0.846,
+   0.47,
+   0.21,
+   0.055,
+   0.03,
+   -0.018,
+   0.016,
+   -0.016,
+   0.297,
+   0.553,
+   0.687,
+   0.756,
+   0.74,
+   0.601,
+   0.459,
+   0.269,
+   0.219,
+   0.157,
+   0.116,
+   0.098,
+   -0.036,
+   -0.146,
+   -0.202,
+   -0.241,
+   -0.156,
+   -0.16,
+   -0.257,
+   -0.456,
+   -0.419,
+   -0.318,
+   -0.235,
+   -0.156,
+   -0.032,
+   -0.034,
+   0.045,
+   -0.008,
+   -0.031,
+   -0.164,
+   -0.257,
+   -0.392,
+   -0.505,
+   -0.697,
+   -0.779,
+   -0.923,
+   -0.833,
+   -0.7,
+   -0.612,
+   -0.384,
+   -0.057,
+   0.27,
+   0.637,
+   0.921,
+   1.14,
+   1.306,
+   1.528,
+   1.861
+  ],
+  "chapter_marks": [],
+  "method": "VADER word sentiment on each page's word counts (no text), 100 equal slices, smoothed, z-scored"
+ }
+}

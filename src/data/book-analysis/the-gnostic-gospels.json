@@ -1,0 +1,891 @@
+{
+ "slug": "the-gnostic-gospels",
+ "source": {
+  "name": "HathiTrust",
+  "id": "mdp.39015020676576",
+  "title": "The gnostic Gospels /",
+  "url": "https://babel.hathitrust.org/cgi/pt?id=mdp.39015020676576",
+  "edition": "1979"
+ },
+ "method": "word-counts",
+ "auto": true,
+ "role": "page",
+ "label": null,
+ "words": 61034,
+ "sentences": 3787,
+ "pages": 216,
+ "hours_silent": 4.1,
+ "hours_aloud": 6.8,
+ "difficulty": {
+  "fk_grade": 9.6,
+  "words_per_sentence": 16.1,
+  "median_sentence": null,
+  "long_sentence_share": null,
+  "syllables_per_word": 1.6
+ },
+ "dialogue_share": null,
+ "generated": "2026-12-10",
+ "vocabulary": {
+  "unique_words": 6342,
+  "ttr_1000": 0.428,
+  "rare_share": 0.0499,
+  "distinctive": [
+   {
+    "w": "gnostics",
+    "n": 102
+   },
+   {
+    "w": "gnostic",
+    "n": 269
+   },
+   {
+    "w": "gnosis",
+    "n": 70
+   },
+   {
+    "w": "gnosticism",
+    "n": 75
+   },
+   {
+    "w": "demiurge",
+    "n": 28
+   },
+   {
+    "w": "xxxiv",
+    "n": 22
+   },
+   {
+    "w": "xxxi",
+    "n": 20
+   },
+   {
+    "w": "xxxiii",
+    "n": 14
+   },
+   {
+    "w": "xxxii",
+    "n": 14
+   },
+   {
+    "w": "xxxv",
+    "n": 8
+   },
+   {
+    "w": "codices",
+    "n": 9
+   },
+   {
+    "w": "xxvii",
+    "n": 11
+   },
+   {
+    "w": "heretics",
+    "n": 49
+   },
+   {
+    "w": "xxiv",
+    "n": 13
+   },
+   {
+    "w": "martyrdom",
+    "n": 51
+   },
+   {
+    "w": "heresies",
+    "n": 8
+   },
+   {
+    "w": "heretical",
+    "n": 17
+   },
+   {
+    "w": "orthodox",
+    "n": 188
+   },
+   {
+    "w": "deacons",
+    "n": 14
+   },
+   {
+    "w": "gospels",
+    "n": 36
+   },
+   {
+    "w": "apostolic",
+    "n": 32
+   },
+   {
+    "w": "laity",
+    "n": 11
+   },
+   {
+    "w": "xxii",
+    "n": 8
+   },
+   {
+    "w": "disciples",
+    "n": 78
+   }
+  ],
+  "words_to_know": [
+   {
+    "w": "gnostic",
+    "n": 269
+   },
+   {
+    "w": "gnostics",
+    "n": 102
+   },
+   {
+    "w": "gnosticism",
+    "n": 75
+   },
+   {
+    "w": "gnosis",
+    "n": 70
+   },
+   {
+    "w": "martyrdom",
+    "n": 51
+   },
+   {
+    "w": "heretics",
+    "n": 49
+   },
+   {
+    "w": "gospels",
+    "n": 36
+   },
+   {
+    "w": "apostolic",
+    "n": 32
+   },
+   {
+    "w": "demiurge",
+    "n": 28
+   },
+   {
+    "w": "xxxiv",
+    "n": 22
+   },
+   {
+    "w": "heretical",
+    "n": 17
+   },
+   {
+    "w": "orthodoxy",
+    "n": 16
+   },
+   {
+    "w": "crucified",
+    "n": 15
+   },
+   {
+    "w": "xxxiii",
+    "n": 14
+   },
+   {
+    "w": "xxxii",
+    "n": 14
+   },
+   {
+    "w": "deacons",
+    "n": 14
+   },
+   {
+    "w": "xxiii",
+    "n": 12
+   },
+   {
+    "w": "sayings",
+    "n": 12
+   },
+   {
+    "w": "xxvii",
+    "n": 11
+   },
+   {
+    "w": "laity",
+    "n": 11
+   },
+   {
+    "w": "crucifixion",
+    "n": 10
+   },
+   {
+    "w": "xviii",
+    "n": 9
+   },
+   {
+    "w": "pagans",
+    "n": 9
+   },
+   {
+    "w": "codices",
+    "n": 9
+   },
+   {
+    "w": "heresies",
+    "n": 8
+   },
+   {
+    "w": "eucharist",
+    "n": 8
+   },
+   {
+    "w": "dwells",
+    "n": 8
+   },
+   {
+    "w": "spiritually",
+    "n": 7
+   },
+   {
+    "w": "prefect",
+    "n": 7
+   },
+   {
+    "w": "impelled",
+    "n": 7
+   }
+  ]
+ },
+ "arc": {
+  "points": [
+   0.382,
+   0.317,
+   0.281,
+   0.211,
+   0.145,
+   0.061,
+   -0.055,
+   -0.167,
+   -0.239,
+   -0.262,
+   -0.317,
+   -0.388,
+   -0.388,
+   -0.375,
+   -0.362,
+   -0.244,
+   -0.095,
+   0.076,
+   0.2,
+   0.364,
+   0.527,
+   0.635,
+   0.75,
+   0.84,
+   0.81,
+   0.748,
+   0.652,
+   0.59,
+   0.528,
+   0.52,
+   0.583,
+   0.656,
+   0.749,
+   0.925,
+   1.069,
+   1.222,
+   1.362,
+   1.5,
+   1.566,
+   1.543,
+   1.468,
+   1.296,
+   1.057,
+   0.821,
+   0.541,
+   0.229,
+   -0.114,
+   -0.469,
+   -0.835,
+   -1.202,
+   -1.475,
+   -1.745,
+   -1.944,
+   -2.103,
+   -2.24,
+   -2.334,
+   -2.393,
+   -2.383,
+   -2.32,
+   -2.24,
+   -2.083,
+   -1.951,
+   -1.777,
+   -1.561,
+   -1.338,
+   -1.094,
+   -0.83,
+   -0.533,
+   -0.303,
+   -0.161,
+   -0.016,
+   0.082,
+   0.143,
+   0.205,
+   0.239,
+   0.247,
+   0.222,
+   0.283,
+   0.408,
+   0.512,
+   0.585,
+   0.67,
+   0.719,
+   0.758,
+   0.731,
+   0.661,
+   0.519,
+   0.34,
+   0.195,
+   0.153,
+   0.095,
+   0.081,
+   0.123,
+   0.272,
+   0.444,
+   0.63,
+   0.766,
+   0.907,
+   0.995,
+   1.128
+  ],
+  "chapter_marks": [],
+  "method": "VADER word sentiment on each page's word counts (no text), 100 equal slices, smoothed, z-scored"
+ },
+ "cast": {
+  "nodes": [
+   {
+    "id": "Irenaeus",
+    "mentions": 143,
+    "first_chapter": 1,
+    "by_chapter": [
+     7,
+     0,
+     20,
+     25,
+     4,
+     10,
+     18,
+     7,
+     5,
+     47
+    ]
+   },
+   {
+    "id": "Peter",
+    "mentions": 106,
+    "first_chapter": 1,
+    "by_chapter": [
+     4,
+     35,
+     13,
+     5,
+     9,
+     4,
+     10,
+     0,
+     5,
+     21
+    ]
+   },
+   {
+    "id": "Hammadi",
+    "mentions": 95,
+    "first_chapter": 1,
+    "by_chapter": [
+     22,
+     15,
+     6,
+     3,
+     7,
+     4,
+     3,
+     5,
+     3,
+     27
+    ]
+   },
+   {
+    "id": "Nag",
+    "mentions": 95,
+    "first_chapter": 1,
+    "by_chapter": [
+     22,
+     15,
+     6,
+     3,
+     7,
+     4,
+     3,
+     5,
+     3,
+     27
+    ]
+   },
+   {
+    "id": "Christianity",
+    "mentions": 89,
+    "first_chapter": 1,
+    "by_chapter": [
+     15,
+     14,
+     1,
+     6,
+     1,
+     7,
+     4,
+     3,
+     14,
+     24
+    ]
+   },
+   {
+    "id": "Thomas",
+    "mentions": 87,
+    "first_chapter": 1,
+    "by_chapter": [
+     16,
+     4,
+     6,
+     2,
+     4,
+     0,
+     2,
+     8,
+     10,
+     35
+    ]
+   },
+   {
+    "id": "John",
+    "mentions": 87,
+    "first_chapter": 1,
+    "by_chapter": [
+     8,
+     9,
+     11,
+     6,
+     7,
+     12,
+     0,
+     7,
+     1,
+     26
+    ]
+   },
+   {
+    "id": "Tertullian",
+    "mentions": 77,
+    "first_chapter": 1,
+    "by_chapter": [
+     1,
+     4,
+     6,
+     9,
+     4,
+     6,
+     12,
+     5,
+     3,
+     27
+    ]
+   },
+   {
+    "id": "Mary",
+    "mentions": 71,
+    "first_chapter": 1,
+    "by_chapter": [
+     2,
+     23,
+     6,
+     5,
+     22,
+     0,
+     0,
+     0,
+     0,
+     13
+    ]
+   },
+   {
+    "id": "Testament",
+    "mentions": 60,
+    "first_chapter": 1,
+    "by_chapter": [
+     15,
+     7,
+     7,
+     1,
+     4,
+     0,
+     2,
+     5,
+     5,
+     14
+    ]
+   },
+   {
+    "id": "Valentinus",
+    "mentions": 57,
+    "first_chapter": 2,
+    "by_chapter": [
+     0,
+     1,
+     12,
+     17,
+     4,
+     3,
+     4,
+     6,
+     6,
+     4
+    ]
+   },
+   {
+    "id": "Paul",
+    "mentions": 51,
+    "first_chapter": 1,
+    "by_chapter": [
+     4,
+     8,
+     14,
+     3,
+     8,
+     0,
+     0,
+     2,
+     0,
+     12
+    ]
+   }
+  ],
+  "edges": [
+   {
+    "a": "Hammadi",
+    "b": "Nag",
+    "w": 64
+   },
+   {
+    "a": "Christianity",
+    "b": "Hammadi",
+    "w": 27
+   },
+   {
+    "a": "Christianity",
+    "b": "Nag",
+    "w": 27
+   },
+   {
+    "a": "Irenaeus",
+    "b": "Tertullian",
+    "w": 21
+   },
+   {
+    "a": "John",
+    "b": "Peter",
+    "w": 20
+   },
+   {
+    "a": "Hammadi",
+    "b": "John",
+    "w": 20
+   },
+   {
+    "a": "John",
+    "b": "Nag",
+    "w": 20
+   },
+   {
+    "a": "Hammadi",
+    "b": "Thomas",
+    "w": 20
+   },
+   {
+    "a": "Nag",
+    "b": "Thomas",
+    "w": 20
+   },
+   {
+    "a": "John",
+    "b": "Thomas",
+    "w": 19
+   },
+   {
+    "a": "Hammadi",
+    "b": "Peter",
+    "w": 18
+   },
+   {
+    "a": "Nag",
+    "b": "Peter",
+    "w": 18
+   },
+   {
+    "a": "Testament",
+    "b": "Thomas",
+    "w": 17
+   },
+   {
+    "a": "John",
+    "b": "Testament",
+    "w": 17
+   },
+   {
+    "a": "Irenaeus",
+    "b": "Peter",
+    "w": 16
+   },
+   {
+    "a": "Hammadi",
+    "b": "Irenaeus",
+    "w": 16
+   },
+   {
+    "a": "Irenaeus",
+    "b": "Nag",
+    "w": 16
+   },
+   {
+    "a": "Hammadi",
+    "b": "Testament",
+    "w": 14
+   },
+   {
+    "a": "Nag",
+    "b": "Testament",
+    "w": 14
+   },
+   {
+    "a": "Irenaeus",
+    "b": "John",
+    "w": 14
+   },
+   {
+    "a": "Irenaeus",
+    "b": "Valentinus",
+    "w": 14
+   },
+   {
+    "a": "Irenaeus",
+    "b": "Thomas",
+    "w": 13
+   },
+   {
+    "a": "Peter",
+    "b": "Testament",
+    "w": 13
+   },
+   {
+    "a": "Christianity",
+    "b": "Irenaeus",
+    "w": 13
+   },
+   {
+    "a": "Mary",
+    "b": "Peter",
+    "w": 13
+   },
+   {
+    "a": "Irenaeus",
+    "b": "Testament",
+    "w": 12
+   },
+   {
+    "a": "Paul",
+    "b": "Peter",
+    "w": 12
+   },
+   {
+    "a": "Paul",
+    "b": "Testament",
+    "w": 11
+   },
+   {
+    "a": "Mary",
+    "b": "Thomas",
+    "w": 11
+   },
+   {
+    "a": "Mary",
+    "b": "Testament",
+    "w": 11
+   },
+   {
+    "a": "Peter",
+    "b": "Thomas",
+    "w": 11
+   },
+   {
+    "a": "Peter",
+    "b": "Tertullian",
+    "w": 11
+   },
+   {
+    "a": "Peter",
+    "b": "Valentinus",
+    "w": 11
+   },
+   {
+    "a": "Hammadi",
+    "b": "Valentinus",
+    "w": 11
+   },
+   {
+    "a": "Nag",
+    "b": "Valentinus",
+    "w": 11
+   },
+   {
+    "a": "Christianity",
+    "b": "Peter",
+    "w": 10
+   },
+   {
+    "a": "Christianity",
+    "b": "Thomas",
+    "w": 10
+   },
+   {
+    "a": "John",
+    "b": "Mary",
+    "w": 10
+   },
+   {
+    "a": "Christianity",
+    "b": "Tertullian",
+    "w": 10
+   },
+   {
+    "a": "Hammadi",
+    "b": "Paul",
+    "w": 9
+   },
+   {
+    "a": "Nag",
+    "b": "Paul",
+    "w": 9
+   },
+   {
+    "a": "Christianity",
+    "b": "John",
+    "w": 9
+   },
+   {
+    "a": "Hammadi",
+    "b": "Mary",
+    "w": 9
+   },
+   {
+    "a": "Mary",
+    "b": "Nag",
+    "w": 9
+   },
+   {
+    "a": "John",
+    "b": "Paul",
+    "w": 9
+   },
+   {
+    "a": "John",
+    "b": "Tertullian",
+    "w": 9
+   },
+   {
+    "a": "Christianity",
+    "b": "Testament",
+    "w": 8
+   },
+   {
+    "a": "Tertullian",
+    "b": "Thomas",
+    "w": 8
+   },
+   {
+    "a": "Hammadi",
+    "b": "Tertullian",
+    "w": 7
+   },
+   {
+    "a": "Nag",
+    "b": "Tertullian",
+    "w": 7
+   },
+   {
+    "a": "Paul",
+    "b": "Thomas",
+    "w": 7
+   },
+   {
+    "a": "Testament",
+    "b": "Valentinus",
+    "w": 7
+   },
+   {
+    "a": "Christianity",
+    "b": "Valentinus",
+    "w": 7
+   },
+   {
+    "a": "John",
+    "b": "Valentinus",
+    "w": 6
+   },
+   {
+    "a": "Tertullian",
+    "b": "Testament",
+    "w": 5
+   },
+   {
+    "a": "Paul",
+    "b": "Tertullian",
+    "w": 5
+   },
+   {
+    "a": "Irenaeus",
+    "b": "Paul",
+    "w": 5
+   },
+   {
+    "a": "Christianity",
+    "b": "Mary",
+    "w": 5
+   },
+   {
+    "a": "Mary",
+    "b": "Paul",
+    "w": 5
+   },
+   {
+    "a": "Paul",
+    "b": "Valentinus",
+    "w": 5
+   },
+   {
+    "a": "Tertullian",
+    "b": "Valentinus",
+    "w": 5
+   },
+   {
+    "a": "Mary",
+    "b": "Tertullian",
+    "w": 4
+   },
+   {
+    "a": "Christianity",
+    "b": "Paul",
+    "w": 4
+   },
+   {
+    "a": "Thomas",
+    "b": "Valentinus",
+    "w": 3
+   }
+  ],
+  "slices": 10,
+  "method": "The most-named proper nouns in HathiTrust's per-page word counts (can include places). Two are linked when named on the same page 3+ times. Columns are tenths of the book."
+ }
+}

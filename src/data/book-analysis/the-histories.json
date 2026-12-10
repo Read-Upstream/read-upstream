@@ -1,0 +1,896 @@
+{
+ "slug": "the-histories",
+ "source": {
+  "name": "HathiTrust",
+  "id": "uc1.32106010313002",
+  "title": "The histories /",
+  "url": "https://babel.hathitrust.org/cgi/pt?id=uc1.32106010313002",
+  "edition": "1972"
+ },
+ "method": "word-counts",
+ "auto": true,
+ "role": "page",
+ "label": null,
+ "words": 265897,
+ "sentences": 9241,
+ "pages": 660,
+ "hours_silent": 17.7,
+ "hours_aloud": 29.5,
+ "difficulty": {
+  "fk_grade": 12.5,
+  "words_per_sentence": 28.8,
+  "median_sentence": null,
+  "long_sentence_share": null,
+  "syllables_per_word": 1.43
+ },
+ "dialogue_share": null,
+ "generated": "2026-12-10",
+ "vocabulary": {
+  "unique_words": 12716,
+  "ttr_1000": 0.419,
+  "rare_share": 0.0477,
+  "distinctive": [
+   {
+    "w": "stades",
+    "n": 8
+   },
+   {
+    "w": "oared",
+    "n": 12
+   },
+   {
+    "w": "triremes",
+    "n": 12
+   },
+   {
+    "w": "helots",
+    "n": 11
+   },
+   {
+    "w": "passim",
+    "n": 14
+   },
+   {
+    "w": "herdsman",
+    "n": 17
+   },
+   {
+    "w": "contingents",
+    "n": 34
+   },
+   {
+    "w": "soothsayers",
+    "n": 8
+   },
+   {
+    "w": "oracles",
+    "n": 47
+   },
+   {
+    "w": "drachmas",
+    "n": 9
+   },
+   {
+    "w": "subjection",
+    "n": 24
+   },
+   {
+    "w": "libation",
+    "n": 11
+   },
+   {
+    "w": "javelins",
+    "n": 12
+   },
+   {
+    "w": "diviner",
+    "n": 10
+   },
+   {
+    "w": "thereupon",
+    "n": 18
+   },
+   {
+    "w": "envoys",
+    "n": 40
+   },
+   {
+    "w": "oracle",
+    "n": 193
+   },
+   {
+    "w": "furlongs",
+    "n": 26
+   },
+   {
+    "w": "connexion",
+    "n": 11
+   },
+   {
+    "w": "frankincense",
+    "n": 10
+   },
+   {
+    "w": "eunuchs",
+    "n": 14
+   },
+   {
+    "w": "galleys",
+    "n": 16
+   },
+   {
+    "w": "whereupon",
+    "n": 33
+   },
+   {
+    "w": "fathoms",
+    "n": 9
+   }
+  ],
+  "words_to_know": [
+   {
+    "w": "oracles",
+    "n": 47
+   },
+   {
+    "w": "envoys",
+    "n": 40
+   },
+   {
+    "w": "messengers",
+    "n": 34
+   },
+   {
+    "w": "contingents",
+    "n": 34
+   },
+   {
+    "w": "whereupon",
+    "n": 33
+   },
+   {
+    "w": "hurried",
+    "n": 28
+   },
+   {
+    "w": "furlongs",
+    "n": 26
+   },
+   {
+    "w": "chariot",
+    "n": 26
+   },
+   {
+    "w": "subjection",
+    "n": 24
+   },
+   {
+    "w": "treachery",
+    "n": 22
+   },
+   {
+    "w": "eastward",
+    "n": 22
+   },
+   {
+    "w": "obeyed",
+    "n": 21
+   },
+   {
+    "w": "countrymen",
+    "n": 19
+   },
+   {
+    "w": "thereupon",
+    "n": 18
+   },
+   {
+    "w": "uninhabited",
+    "n": 17
+   },
+   {
+    "w": "reverence",
+    "n": 17
+   },
+   {
+    "w": "northward",
+    "n": 17
+   },
+   {
+    "w": "invader",
+    "n": 17
+   },
+   {
+    "w": "herdsman",
+    "n": 17
+   },
+   {
+    "w": "omens",
+    "n": 16
+   },
+   {
+    "w": "galleys",
+    "n": 16
+   },
+   {
+    "w": "donkeys",
+    "n": 16
+   },
+   {
+    "w": "confederacy",
+    "n": 16
+   },
+   {
+    "w": "exiles",
+    "n": 15
+   },
+   {
+    "w": "reigned",
+    "n": 14
+   },
+   {
+    "w": "eunuchs",
+    "n": 14
+   },
+   {
+    "w": "dominions",
+    "n": 14
+   },
+   {
+    "w": "daggers",
+    "n": 14
+   },
+   {
+    "w": "valour",
+    "n": 13
+   },
+   {
+    "w": "thence",
+    "n": 13
+   }
+  ]
+ },
+ "arc": {
+  "points": [
+   1.737,
+   1.615,
+   1.5,
+   1.357,
+   1.157,
+   0.927,
+   0.734,
+   0.395,
+   0.133,
+   -0.16,
+   -0.384,
+   -0.567,
+   -0.676,
+   -0.607,
+   -0.508,
+   -0.33,
+   0.025,
+   0.294,
+   0.564,
+   0.862,
+   1.126,
+   1.367,
+   1.504,
+   1.425,
+   1.268,
+   0.961,
+   0.707,
+   0.458,
+   0.163,
+   -0.016,
+   -0.179,
+   -0.388,
+   -0.382,
+   -0.336,
+   -0.205,
+   -0.078,
+   0.15,
+   0.38,
+   0.457,
+   0.491,
+   0.594,
+   0.592,
+   0.62,
+   0.693,
+   0.779,
+   0.757,
+   0.842,
+   0.952,
+   1.104,
+   1.299,
+   1.472,
+   1.58,
+   1.554,
+   1.452,
+   1.322,
+   1.066,
+   0.819,
+   0.503,
+   0.079,
+   -0.278,
+   -0.624,
+   -0.873,
+   -1.024,
+   -1.041,
+   -1.024,
+   -0.977,
+   -0.827,
+   -0.567,
+   -0.33,
+   -0.042,
+   0.25,
+   0.436,
+   0.464,
+   0.488,
+   0.464,
+   0.309,
+   0.068,
+   -0.165,
+   -0.5,
+   -0.886,
+   -1.15,
+   -1.295,
+   -1.413,
+   -1.502,
+   -1.458,
+   -1.384,
+   -1.319,
+   -1.141,
+   -0.94,
+   -0.836,
+   -0.871,
+   -0.973,
+   -1.071,
+   -1.274,
+   -1.482,
+   -1.681,
+   -1.844,
+   -2.05,
+   -2.267,
+   -2.396
+  ],
+  "chapter_marks": [],
+  "method": "VADER word sentiment on each page's word counts (no text), 100 equal slices, smoothed, z-scored"
+ },
+ "cast": {
+  "nodes": [
+   {
+    "id": "Xerxes",
+    "mentions": 375,
+    "first_chapter": 1,
+    "by_chapter": [
+     9,
+     1,
+     0,
+     0,
+     4,
+     0,
+     19,
+     139,
+     106,
+     97
+    ]
+   },
+   {
+    "id": "Darius",
+    "mentions": 339,
+    "first_chapter": 1,
+    "by_chapter": [
+     9,
+     7,
+     5,
+     46,
+     104,
+     40,
+     55,
+     28,
+     4,
+     41
+    ]
+   },
+   {
+    "id": "Egypt",
+    "mentions": 279,
+    "first_chapter": 1,
+    "by_chapter": [
+     27,
+     19,
+     100,
+     54,
+     14,
+     15,
+     7,
+     3,
+     0,
+     40
+    ]
+   },
+   {
+    "id": "Athens",
+    "mentions": 277,
+    "first_chapter": 1,
+    "by_chapter": [
+     47,
+     8,
+     0,
+     1,
+     1,
+     46,
+     64,
+     16,
+     44,
+     50
+    ]
+   },
+   {
+    "id": "Greece",
+    "mentions": 271,
+    "first_chapter": 1,
+    "by_chapter": [
+     20,
+     1,
+     29,
+     8,
+     13,
+     11,
+     28,
+     64,
+     45,
+     52
+    ]
+   },
+   {
+    "id": "Cyrus",
+    "mentions": 212,
+    "first_chapter": 1,
+    "by_chapter": [
+     20,
+     111,
+     0,
+     43,
+     4,
+     2,
+     5,
+     5,
+     0,
+     22
+    ]
+   },
+   {
+    "id": "Croesus",
+    "mentions": 195,
+    "first_chapter": 1,
+    "by_chapter": [
+     95,
+     63,
+     0,
+     10,
+     0,
+     1,
+     8,
+     1,
+     2,
+     15
+    ]
+   },
+   {
+    "id": "Persia",
+    "mentions": 174,
+    "first_chapter": 1,
+    "by_chapter": [
+     13,
+     17,
+     1,
+     33,
+     17,
+     10,
+     18,
+     21,
+     13,
+     31
+    ]
+   },
+   {
+    "id": "Sparta",
+    "mentions": 164,
+    "first_chapter": 1,
+    "by_chapter": [
+     20,
+     4,
+     2,
+     1,
+     5,
+     18,
+     32,
+     19,
+     24,
+     39
+    ]
+   },
+   {
+    "id": "Herodotus",
+    "mentions": 156,
+    "first_chapter": 1,
+    "by_chapter": [
+     131,
+     2,
+     7,
+     2,
+     2,
+     1,
+     4,
+     1,
+     3,
+     3
+    ]
+   },
+   {
+    "id": "Mardonius",
+    "mentions": 151,
+    "first_chapter": 1,
+    "by_chapter": [
+     3,
+     0,
+     0,
+     0,
+     0,
+     0,
+     13,
+     3,
+     29,
+     103
+    ]
+   },
+   {
+    "id": "Sardis",
+    "mentions": 138,
+    "first_chapter": 1,
+    "by_chapter": [
+     31,
+     18,
+     1,
+     9,
+     1,
+     25,
+     16,
+     13,
+     5,
+     19
+    ]
+   }
+  ],
+  "edges": [
+   {
+    "a": "Greece",
+    "b": "Xerxes",
+    "w": 72
+   },
+   {
+    "a": "Athens",
+    "b": "Greece",
+    "w": 63
+   },
+   {
+    "a": "Athens",
+    "b": "Xerxes",
+    "w": 58
+   },
+   {
+    "a": "Darius",
+    "b": "Persia",
+    "w": 55
+   },
+   {
+    "a": "Greece",
+    "b": "Persia",
+    "w": 47
+   },
+   {
+    "a": "Persia",
+    "b": "Xerxes",
+    "w": 45
+   },
+   {
+    "a": "Greece",
+    "b": "Sparta",
+    "w": 45
+   },
+   {
+    "a": "Darius",
+    "b": "Xerxes",
+    "w": 44
+   },
+   {
+    "a": "Athens",
+    "b": "Sparta",
+    "w": 42
+   },
+   {
+    "a": "Darius",
+    "b": "Greece",
+    "w": 42
+   },
+   {
+    "a": "Egypt",
+    "b": "Greece",
+    "w": 40
+   },
+   {
+    "a": "Athens",
+    "b": "Persia",
+    "w": 40
+   },
+   {
+    "a": "Mardonius",
+    "b": "Xerxes",
+    "w": 40
+   },
+   {
+    "a": "Cyrus",
+    "b": "Persia",
+    "w": 37
+   },
+   {
+    "a": "Darius",
+    "b": "Egypt",
+    "w": 36
+   },
+   {
+    "a": "Athens",
+    "b": "Darius",
+    "w": 36
+   },
+   {
+    "a": "Athens",
+    "b": "Mardonius",
+    "w": 35
+   },
+   {
+    "a": "Cyrus",
+    "b": "Darius",
+    "w": 35
+   },
+   {
+    "a": "Darius",
+    "b": "Sardis",
+    "w": 34
+   },
+   {
+    "a": "Croesus",
+    "b": "Cyrus",
+    "w": 33
+   },
+   {
+    "a": "Egypt",
+    "b": "Persia",
+    "w": 32
+   },
+   {
+    "a": "Greece",
+    "b": "Mardonius",
+    "w": 31
+   },
+   {
+    "a": "Athens",
+    "b": "Egypt",
+    "w": 30
+   },
+   {
+    "a": "Sparta",
+    "b": "Xerxes",
+    "w": 30
+   },
+   {
+    "a": "Persia",
+    "b": "Sparta",
+    "w": 29
+   },
+   {
+    "a": "Egypt",
+    "b": "Xerxes",
+    "w": 27
+   },
+   {
+    "a": "Cyrus",
+    "b": "Egypt",
+    "w": 26
+   },
+   {
+    "a": "Greece",
+    "b": "Sardis",
+    "w": 26
+   },
+   {
+    "a": "Egypt",
+    "b": "Herodotus",
+    "w": 25
+   },
+   {
+    "a": "Croesus",
+    "b": "Sardis",
+    "w": 25
+   },
+   {
+    "a": "Cyrus",
+    "b": "Sardis",
+    "w": 25
+   },
+   {
+    "a": "Sardis",
+    "b": "Xerxes",
+    "w": 24
+   },
+   {
+    "a": "Mardonius",
+    "b": "Persia",
+    "w": 23
+   },
+   {
+    "a": "Athens",
+    "b": "Sardis",
+    "w": 23
+   },
+   {
+    "a": "Athens",
+    "b": "Herodotus",
+    "w": 22
+   },
+   {
+    "a": "Darius",
+    "b": "Sparta",
+    "w": 22
+   },
+   {
+    "a": "Persia",
+    "b": "Sardis",
+    "w": 20
+   },
+   {
+    "a": "Mardonius",
+    "b": "Sparta",
+    "w": 19
+   },
+   {
+    "a": "Greece",
+    "b": "Herodotus",
+    "w": 17
+   },
+   {
+    "a": "Athens",
+    "b": "Cyrus",
+    "w": 17
+   },
+   {
+    "a": "Cyrus",
+    "b": "Xerxes",
+    "w": 17
+   },
+   {
+    "a": "Athens",
+    "b": "Croesus",
+    "w": 16
+   },
+   {
+    "a": "Darius",
+    "b": "Mardonius",
+    "w": 16
+   },
+   {
+    "a": "Egypt",
+    "b": "Sardis",
+    "w": 16
+   },
+   {
+    "a": "Croesus",
+    "b": "Persia",
+    "w": 16
+   },
+   {
+    "a": "Cyrus",
+    "b": "Sparta",
+    "w": 15
+   },
+   {
+    "a": "Croesus",
+    "b": "Sparta",
+    "w": 15
+   },
+   {
+    "a": "Egypt",
+    "b": "Sparta",
+    "w": 14
+   },
+   {
+    "a": "Cyrus",
+    "b": "Greece",
+    "w": 14
+   },
+   {
+    "a": "Croesus",
+    "b": "Xerxes",
+    "w": 14
+   },
+   {
+    "a": "Sardis",
+    "b": "Sparta",
+    "w": 14
+   },
+   {
+    "a": "Herodotus",
+    "b": "Xerxes",
+    "w": 13
+   },
+   {
+    "a": "Croesus",
+    "b": "Egypt",
+    "w": 12
+   },
+   {
+    "a": "Croesus",
+    "b": "Darius",
+    "w": 12
+   },
+   {
+    "a": "Egypt",
+    "b": "Mardonius",
+    "w": 11
+   },
+   {
+    "a": "Herodotus",
+    "b": "Persia",
+    "w": 10
+   },
+   {
+    "a": "Herodotus",
+    "b": "Sparta",
+    "w": 10
+   },
+   {
+    "a": "Mardonius",
+    "b": "Sardis",
+    "w": 10
+   },
+   {
+    "a": "Croesus",
+    "b": "Greece",
+    "w": 9
+   },
+   {
+    "a": "Cyrus",
+    "b": "Mardonius",
+    "w": 8
+   },
+   {
+    "a": "Darius",
+    "b": "Herodotus",
+    "w": 6
+   },
+   {
+    "a": "Cyrus",
+    "b": "Herodotus",
+    "w": 5
+   },
+   {
+    "a": "Herodotus",
+    "b": "Mardonius",
+    "w": 5
+   },
+   {
+    "a": "Croesus",
+    "b": "Mardonius",
+    "w": 4
+   },
+   {
+    "a": "Croesus",
+    "b": "Herodotus",
+    "w": 3
+   }
+  ],
+  "slices": 10,
+  "method": "The most-named proper nouns in HathiTrust's per-page word counts (can include places). Two are linked when named on the same page 3+ times. Columns are tenths of the book."
+ }
+}

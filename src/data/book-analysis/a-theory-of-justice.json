@@ -1,0 +1,876 @@
+{
+ "slug": "a-theory-of-justice",
+ "source": {
+  "name": "HathiTrust",
+  "id": "mdp.39015040529615",
+  "title": "A theory of justice.",
+  "url": "https://babel.hathitrust.org/cgi/pt?id=mdp.39015040529615",
+  "edition": "1971"
+ },
+ "method": "word-counts",
+ "auto": true,
+ "role": "page",
+ "label": null,
+ "words": 241635,
+ "sentences": 10975,
+ "pages": 617,
+ "hours_silent": 16.1,
+ "hours_aloud": 26.8,
+ "difficulty": {
+  "fk_grade": 12.4,
+  "words_per_sentence": 22.0,
+  "median_sentence": null,
+  "long_sentence_share": null,
+  "syllables_per_word": 1.65
+ },
+ "dialogue_share": null,
+ "generated": "2026-12-10",
+ "vocabulary": {
+  "unique_words": 7968,
+  "ttr_1000": 0.394,
+  "rare_share": 0.0209,
+  "distinctive": [
+   {
+    "w": "nonideal",
+    "n": 18
+   },
+   {
+    "w": "excellences",
+    "n": 34
+   },
+   {
+    "w": "intuitionist",
+    "n": 24
+   },
+   {
+    "w": "supererogatory",
+    "n": 22
+   },
+   {
+    "w": "allocative",
+    "n": 14
+   },
+   {
+    "w": "intuitionism",
+    "n": 26
+   },
+   {
+    "w": "regulative",
+    "n": 40
+   },
+   {
+    "w": "disinterestedness",
+    "n": 9
+   },
+   {
+    "w": "noumenal",
+    "n": 8
+   },
+   {
+    "w": "utilitarianism",
+    "n": 113
+   },
+   {
+    "w": "teleological",
+    "n": 46
+   },
+   {
+    "w": "intuitionistic",
+    "n": 16
+   },
+   {
+    "w": "maximin",
+    "n": 21
+   },
+   {
+    "w": "likelihoods",
+    "n": 11
+   },
+   {
+    "w": "conceptions",
+    "n": 188
+   },
+   {
+    "w": "distributive",
+    "n": 82
+   },
+   {
+    "w": "moralities",
+    "n": 11
+   },
+   {
+    "w": "presuppose",
+    "n": 26
+   },
+   {
+    "w": "propensities",
+    "n": 19
+   },
+   {
+    "w": "utilitarians",
+    "n": 8
+   },
+   {
+    "w": "psychologies",
+    "n": 9
+   },
+   {
+    "w": "enjoyments",
+    "n": 10
+   },
+   {
+    "w": "satisfactions",
+    "n": 18
+   },
+   {
+    "w": "straightway",
+    "n": 12
+   }
+  ],
+  "words_to_know": [
+   {
+    "w": "conceptions",
+    "n": 188
+   },
+   {
+    "w": "disobedience",
+    "n": 139
+   },
+   {
+    "w": "utilitarianism",
+    "n": 113
+   },
+   {
+    "w": "rationality",
+    "n": 104
+   },
+   {
+    "w": "precepts",
+    "n": 100
+   },
+   {
+    "w": "utilitarian",
+    "n": 96
+   },
+   {
+    "w": "distributive",
+    "n": 82
+   },
+   {
+    "w": "inequalities",
+    "n": 75
+   },
+   {
+    "w": "advantaged",
+    "n": 66
+   },
+   {
+    "w": "contingencies",
+    "n": 64
+   },
+   {
+    "w": "conscientious",
+    "n": 59
+   },
+   {
+    "w": "precept",
+    "n": 47
+   },
+   {
+    "w": "teleological",
+    "n": 46
+   },
+   {
+    "w": "lexical",
+    "n": 44
+   },
+   {
+    "w": "requisite",
+    "n": 41
+   },
+   {
+    "w": "intolerant",
+    "n": 41
+   },
+   {
+    "w": "inclinations",
+    "n": 36
+   },
+   {
+    "w": "deliberative",
+    "n": 35
+   },
+   {
+    "w": "maximizing",
+    "n": 34
+   },
+   {
+    "w": "hedonism",
+    "n": 34
+   },
+   {
+    "w": "suitably",
+    "n": 32
+   },
+   {
+    "w": "indebted",
+    "n": 32
+   },
+   {
+    "w": "congruence",
+    "n": 32
+   },
+   {
+    "w": "benevolence",
+    "n": 32
+   },
+   {
+    "w": "perfectionism",
+    "n": 30
+   },
+   {
+    "w": "suffices",
+    "n": 29
+   },
+   {
+    "w": "reciprocity",
+    "n": 29
+   },
+   {
+    "w": "justly",
+    "n": 28
+   },
+   {
+    "w": "deliberation",
+    "n": 28
+   },
+   {
+    "w": "unanimity",
+    "n": 26
+   }
+  ]
+ },
+ "arc": {
+  "points": [
+   1.814,
+   1.687,
+   1.601,
+   1.567,
+   1.584,
+   1.506,
+   1.358,
+   1.239,
+   1.158,
+   1.122,
+   1.166,
+   1.157,
+   1.084,
+   0.91,
+   0.782,
+   0.642,
+   0.485,
+   0.267,
+   0.021,
+   -0.355,
+   -0.701,
+   -1.009,
+   -1.176,
+   -1.275,
+   -1.251,
+   -1.094,
+   -0.831,
+   -0.612,
+   -0.192,
+   0.335,
+   0.861,
+   1.188,
+   1.424,
+   1.465,
+   1.314,
+   1.101,
+   0.893,
+   0.594,
+   0.176,
+   -0.28,
+   -0.607,
+   -0.888,
+   -0.962,
+   -0.964,
+   -0.999,
+   -0.845,
+   -0.694,
+   -0.492,
+   -0.25,
+   0.043,
+   0.327,
+   0.54,
+   0.639,
+   0.682,
+   0.421,
+   0.048,
+   -0.322,
+   -0.59,
+   -0.92,
+   -1.203,
+   -1.55,
+   -1.711,
+   -1.667,
+   -1.271,
+   -0.752,
+   -0.404,
+   -0.222,
+   -0.078,
+   0.028,
+   0.192,
+   0.344,
+   0.115,
+   -0.457,
+   -1.0,
+   -1.22,
+   -1.395,
+   -1.526,
+   -1.681,
+   -1.759,
+   -1.953,
+   -1.781,
+   -1.386,
+   -1.002,
+   -0.828,
+   -0.651,
+   -0.433,
+   -0.171,
+   -0.039,
+   0.182,
+   0.445,
+   0.666,
+   0.747,
+   0.848,
+   0.965,
+   0.977,
+   0.925,
+   1.009,
+   1.083,
+   0.967,
+   0.756
+  ],
+  "chapter_marks": [],
+  "method": "VADER word sentiment on each page's word counts (no text), 100 equal slices, smoothed, z-scored"
+ },
+ "cast": {
+  "nodes": [
+   {
+    "id": "University",
+    "mentions": 84,
+    "first_chapter": 1,
+    "by_chapter": [
+     9,
+     7,
+     9,
+     10,
+     11,
+     13,
+     8,
+     4,
+     9,
+     4
+    ]
+   },
+   {
+    "id": "York",
+    "mentions": 83,
+    "first_chapter": 1,
+    "by_chapter": [
+     8,
+     9,
+     9,
+     6,
+     7,
+     11,
+     10,
+     12,
+     7,
+     4
+    ]
+   },
+   {
+    "id": "Kant",
+    "mentions": 81,
+    "first_chapter": 1,
+    "by_chapter": [
+     9,
+     1,
+     6,
+     2,
+     41,
+     4,
+     2,
+     2,
+     4,
+     10
+    ]
+   },
+   {
+    "id": "London",
+    "mentions": 74,
+    "first_chapter": 1,
+    "by_chapter": [
+     9,
+     9,
+     7,
+     3,
+     11,
+     7,
+     7,
+     11,
+     6,
+     4
+    ]
+   },
+   {
+    "id": "Oxford",
+    "mentions": 70,
+    "first_chapter": 1,
+    "by_chapter": [
+     15,
+     5,
+     6,
+     13,
+     5,
+     9,
+     6,
+     4,
+     4,
+     3
+    ]
+   },
+   {
+    "id": "Mill",
+    "mentions": 65,
+    "first_chapter": 1,
+    "by_chapter": [
+     8,
+     0,
+     3,
+     21,
+     0,
+     2,
+     0,
+     11,
+     7,
+     13
+    ]
+   },
+   {
+    "id": "Aristotelian",
+    "mentions": 58,
+    "first_chapter": 1,
+    "by_chapter": [
+     3,
+     2,
+     1,
+     3,
+     0,
+     0,
+     6,
+     27,
+     4,
+     12
+    ]
+   },
+   {
+    "id": "Clarendon",
+    "mentions": 45,
+    "first_chapter": 1,
+    "by_chapter": [
+     11,
+     2,
+     5,
+     8,
+     2,
+     5,
+     6,
+     3,
+     2,
+     1
+    ]
+   },
+   {
+    "id": "Sidgwick",
+    "mentions": 44,
+    "first_chapter": 1,
+    "by_chapter": [
+     14,
+     4,
+     0,
+     3,
+     7,
+     0,
+     4,
+     2,
+     1,
+     9
+    ]
+   },
+   {
+    "id": "Cambridge",
+    "mentions": 38,
+    "first_chapter": 1,
+    "by_chapter": [
+     9,
+     2,
+     4,
+     2,
+     5,
+     4,
+     3,
+     0,
+     5,
+     4
+    ]
+   },
+   {
+    "id": "John",
+    "mentions": 33,
+    "first_chapter": 1,
+    "by_chapter": [
+     8,
+     3,
+     3,
+     2,
+     3,
+     2,
+     2,
+     5,
+     0,
+     5
+    ]
+   },
+   {
+    "id": "Aristotle",
+    "mentions": 29,
+    "first_chapter": 1,
+    "by_chapter": [
+     8,
+     1,
+     0,
+     0,
+     1,
+     1,
+     1,
+     8,
+     2,
+     7
+    ]
+   }
+  ],
+  "edges": [
+   {
+    "a": "Clarendon",
+    "b": "Oxford",
+    "w": 38
+   },
+   {
+    "a": "Cambridge",
+    "b": "University",
+    "w": 29
+   },
+   {
+    "a": "London",
+    "b": "Oxford",
+    "w": 24
+   },
+   {
+    "a": "John",
+    "b": "York",
+    "w": 20
+   },
+   {
+    "a": "University",
+    "b": "York",
+    "w": 20
+   },
+   {
+    "a": "Oxford",
+    "b": "University",
+    "w": 18
+   },
+   {
+    "a": "London",
+    "b": "University",
+    "w": 18
+   },
+   {
+    "a": "London",
+    "b": "York",
+    "w": 12
+   },
+   {
+    "a": "Cambridge",
+    "b": "Oxford",
+    "w": 11
+   },
+   {
+    "a": "Cambridge",
+    "b": "London",
+    "w": 11
+   },
+   {
+    "a": "Clarendon",
+    "b": "London",
+    "w": 11
+   },
+   {
+    "a": "Oxford",
+    "b": "York",
+    "w": 10
+   },
+   {
+    "a": "Clarendon",
+    "b": "University",
+    "w": 10
+   },
+   {
+    "a": "London",
+    "b": "Sidgwick",
+    "w": 10
+   },
+   {
+    "a": "Kant",
+    "b": "University",
+    "w": 9
+   },
+   {
+    "a": "Kant",
+    "b": "London",
+    "w": 8
+   },
+   {
+    "a": "Aristotelian",
+    "b": "London",
+    "w": 8
+   },
+   {
+    "a": "Cambridge",
+    "b": "York",
+    "w": 8
+   },
+   {
+    "a": "Kant",
+    "b": "Mill",
+    "w": 8
+   },
+   {
+    "a": "Kant",
+    "b": "Sidgwick",
+    "w": 8
+   },
+   {
+    "a": "Kant",
+    "b": "Oxford",
+    "w": 7
+   },
+   {
+    "a": "Cambridge",
+    "b": "Clarendon",
+    "w": 7
+   },
+   {
+    "a": "Aristotelian",
+    "b": "University",
+    "w": 7
+   },
+   {
+    "a": "London",
+    "b": "Mill",
+    "w": 7
+   },
+   {
+    "a": "Aristotelian",
+    "b": "Oxford",
+    "w": 7
+   },
+   {
+    "a": "John",
+    "b": "University",
+    "w": 7
+   },
+   {
+    "a": "Aristotelian",
+    "b": "York",
+    "w": 6
+   },
+   {
+    "a": "Aristotle",
+    "b": "Oxford",
+    "w": 6
+   },
+   {
+    "a": "Cambridge",
+    "b": "Kant",
+    "w": 6
+   },
+   {
+    "a": "Clarendon",
+    "b": "York",
+    "w": 6
+   },
+   {
+    "a": "Mill",
+    "b": "Sidgwick",
+    "w": 6
+   },
+   {
+    "a": "Kant",
+    "b": "York",
+    "w": 6
+   },
+   {
+    "a": "Aristotelian",
+    "b": "Kant",
+    "w": 6
+   },
+   {
+    "a": "Aristotle",
+    "b": "Clarendon",
+    "w": 5
+   },
+   {
+    "a": "Clarendon",
+    "b": "Kant",
+    "w": 5
+   },
+   {
+    "a": "Aristotle",
+    "b": "Kant",
+    "w": 5
+   },
+   {
+    "a": "Mill",
+    "b": "University",
+    "w": 5
+   },
+   {
+    "a": "Mill",
+    "b": "Oxford",
+    "w": 5
+   },
+   {
+    "a": "John",
+    "b": "Sidgwick",
+    "w": 5
+   },
+   {
+    "a": "John",
+    "b": "London",
+    "w": 5
+   },
+   {
+    "a": "Oxford",
+    "b": "Sidgwick",
+    "w": 5
+   },
+   {
+    "a": "John",
+    "b": "Kant",
+    "w": 5
+   },
+   {
+    "a": "Aristotelian",
+    "b": "Aristotle",
+    "w": 5
+   },
+   {
+    "a": "Aristotelian",
+    "b": "John",
+    "w": 4
+   },
+   {
+    "a": "Cambridge",
+    "b": "John",
+    "w": 4
+   },
+   {
+    "a": "Aristotelian",
+    "b": "Mill",
+    "w": 4
+   },
+   {
+    "a": "Aristotelian",
+    "b": "Clarendon",
+    "w": 4
+   },
+   {
+    "a": "Aristotle",
+    "b": "Sidgwick",
+    "w": 4
+   },
+   {
+    "a": "Aristotle",
+    "b": "York",
+    "w": 4
+   },
+   {
+    "a": "John",
+    "b": "Oxford",
+    "w": 3
+   },
+   {
+    "a": "Aristotle",
+    "b": "University",
+    "w": 3
+   },
+   {
+    "a": "Clarendon",
+    "b": "Mill",
+    "w": 3
+   },
+   {
+    "a": "Cambridge",
+    "b": "Mill",
+    "w": 3
+   },
+   {
+    "a": "Aristotelian",
+    "b": "Cambridge",
+    "w": 3
+   },
+   {
+    "a": "Sidgwick",
+    "b": "University",
+    "w": 3
+   },
+   {
+    "a": "Aristotelian",
+    "b": "Sidgwick",
+    "w": 3
+   },
+   {
+    "a": "Clarendon",
+    "b": "Sidgwick",
+    "w": 3
+   },
+   {
+    "a": "Mill",
+    "b": "York",
+    "w": 3
+   },
+   {
+    "a": "John",
+    "b": "Mill",
+    "w": 3
+   },
+   {
+    "a": "Sidgwick",
+    "b": "York",
+    "w": 3
+   },
+   {
+    "a": "Aristotle",
+    "b": "London",
+    "w": 3
+   }
+  ],
+  "slices": 10,
+  "method": "The most-named proper nouns in HathiTrust's per-page word counts (can include places). Two are linked when named on the same page 3+ times. Columns are tenths of the book."
+ }
+}

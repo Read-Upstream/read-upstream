@@ -1,0 +1,811 @@
+{
+ "slug": "a-wizard-of-earthsea",
+ "source": {
+  "name": "HathiTrust",
+  "id": "mdp.39015008439567",
+  "title": "A wizard of earthsea /",
+  "url": "https://babel.hathitrust.org/cgi/pt?id=mdp.39015008439567",
+  "edition": "1968"
+ },
+ "method": "word-counts",
+ "auto": true,
+ "role": "page",
+ "label": null,
+ "words": 63155,
+ "sentences": 3301,
+ "pages": 194,
+ "hours_silent": 4.2,
+ "hours_aloud": 7.0,
+ "difficulty": {
+  "fk_grade": 6.5,
+  "words_per_sentence": 19.1,
+  "median_sentence": null,
+  "long_sentence_share": null,
+  "syllables_per_word": 1.24
+ },
+ "dialogue_share": null,
+ "generated": "2026-12-10",
+ "vocabulary": {
+  "unique_words": 5568,
+  "ttr_1000": 0.412,
+  "rare_share": 0.0455,
+  "distinctive": [
+   {
+    "w": "otak",
+    "n": 28
+   },
+   {
+    "w": "firepit",
+    "n": 12
+   },
+   {
+    "w": "goatherd",
+    "n": 8
+   },
+   {
+    "w": "mage",
+    "n": 54
+   },
+   {
+    "w": "prow",
+    "n": 8
+   },
+   {
+    "w": "loosed",
+    "n": 8
+   },
+   {
+    "w": "wizardry",
+    "n": 16
+   },
+   {
+    "w": "rowed",
+    "n": 13
+   },
+   {
+    "w": "sorcerers",
+    "n": 10
+   },
+   {
+    "w": "sorcerer",
+    "n": 22
+   },
+   {
+    "w": "leaped",
+    "n": 9
+   },
+   {
+    "w": "oars",
+    "n": 15
+   },
+   {
+    "w": "runes",
+    "n": 11
+   },
+   {
+    "w": "writhing",
+    "n": 8
+   },
+   {
+    "w": "hearth",
+    "n": 14
+   },
+   {
+    "w": "sorcery",
+    "n": 15
+   },
+   {
+    "w": "wizard",
+    "n": 84
+   },
+   {
+    "w": "aloud",
+    "n": 29
+   },
+   {
+    "w": "prentice",
+    "n": 12
+   },
+   {
+    "w": "eastward",
+    "n": 15
+   },
+   {
+    "w": "isle",
+    "n": 58
+   },
+   {
+    "w": "shone",
+    "n": 13
+   },
+   {
+    "w": "spells",
+    "n": 50
+   },
+   {
+    "w": "darkened",
+    "n": 10
+   }
+  ],
+  "words_to_know": [
+   {
+    "w": "sorcerer",
+    "n": 22
+   },
+   {
+    "w": "wizardry",
+    "n": 16
+   },
+   {
+    "w": "sorcery",
+    "n": 15
+   },
+   {
+    "w": "eastward",
+    "n": 15
+   },
+   {
+    "w": "hearth",
+    "n": 14
+   },
+   {
+    "w": "shone",
+    "n": 13
+   },
+   {
+    "w": "rowed",
+    "n": 13
+   },
+   {
+    "w": "prentice",
+    "n": 12
+   },
+   {
+    "w": "runes",
+    "n": 11
+   },
+   {
+    "w": "sorcerers",
+    "n": 10
+   },
+   {
+    "w": "darkened",
+    "n": 10
+   },
+   {
+    "w": "leaped",
+    "n": 9
+   },
+   {
+    "w": "writhing",
+    "n": 8
+   },
+   {
+    "w": "southward",
+    "n": 8
+   },
+   {
+    "w": "pallet",
+    "n": 8
+   },
+   {
+    "w": "moors",
+    "n": 8
+   },
+   {
+    "w": "loosed",
+    "n": 8
+   },
+   {
+    "w": "gazing",
+    "n": 8
+   },
+   {
+    "w": "thickened",
+    "n": 7
+   },
+   {
+    "w": "stooped",
+    "n": 7
+   },
+   {
+    "w": "radiance",
+    "n": 7
+   },
+   {
+    "w": "mages",
+    "n": 7
+   },
+   {
+    "w": "hoard",
+    "n": 7
+   },
+   {
+    "w": "driftwood",
+    "n": 7
+   },
+   {
+    "w": "clung",
+    "n": 7
+   },
+   {
+    "w": "sullen",
+    "n": 6
+   },
+   {
+    "w": "scarred",
+    "n": 6
+   },
+   {
+    "w": "peering",
+    "n": 6
+   },
+   {
+    "w": "farthest",
+    "n": 6
+   },
+   {
+    "w": "enchantment",
+    "n": 6
+   }
+  ]
+ },
+ "arc": {
+  "points": [
+   -0.089,
+   -0.02,
+   0.108,
+   0.169,
+   0.166,
+   0.221,
+   0.315,
+   0.572,
+   0.864,
+   1.054,
+   1.202,
+   1.307,
+   1.479,
+   1.755,
+   1.97,
+   2.145,
+   2.108,
+   2.028,
+   2.01,
+   2.05,
+   2.043,
+   1.968,
+   1.834,
+   1.691,
+   1.509,
+   1.46,
+   1.405,
+   1.294,
+   1.048,
+   0.847,
+   0.639,
+   0.443,
+   0.282,
+   0.172,
+   0.053,
+   -0.058,
+   -0.127,
+   -0.12,
+   -0.227,
+   -0.275,
+   -0.35,
+   -0.465,
+   -0.583,
+   -0.748,
+   -0.89,
+   -1.043,
+   -1.141,
+   -1.104,
+   -1.115,
+   -1.146,
+   -1.13,
+   -1.076,
+   -1.028,
+   -0.953,
+   -0.872,
+   -0.824,
+   -0.821,
+   -0.779,
+   -0.679,
+   -0.658,
+   -0.733,
+   -0.747,
+   -0.771,
+   -0.82,
+   -0.913,
+   -0.961,
+   -1.006,
+   -1.102,
+   -1.147,
+   -1.13,
+   -1.158,
+   -1.279,
+   -1.342,
+   -1.283,
+   -1.255,
+   -1.245,
+   -1.125,
+   -1.002,
+   -0.884,
+   -0.728,
+   -0.44,
+   -0.203,
+   -0.068,
+   0.063,
+   0.196,
+   0.206,
+   0.215,
+   0.243,
+   0.208,
+   0.075,
+   -0.021,
+   -0.041,
+   -0.082,
+   -0.105,
+   -0.051,
+   0.035,
+   0.025,
+   0.06,
+   0.16,
+   0.265
+  ],
+  "chapter_marks": [],
+  "method": "VADER word sentiment on each page's word counts (no text), 100 equal slices, smoothed, z-scored"
+ },
+ "cast": {
+  "nodes": [
+   {
+    "id": "Ged",
+    "mentions": 557,
+    "first_chapter": 1,
+    "by_chapter": [
+     15,
+     66,
+     60,
+     70,
+     52,
+     67,
+     53,
+     50,
+     47,
+     77
+    ]
+   },
+   {
+    "id": "Vetch",
+    "mentions": 114,
+    "first_chapter": 3,
+    "by_chapter": [
+     0,
+     0,
+     19,
+     32,
+     0,
+     0,
+     0,
+     0,
+     19,
+     44
+    ]
+   },
+   {
+    "id": "Roke",
+    "mentions": 102,
+    "first_chapter": 2,
+    "by_chapter": [
+     0,
+     16,
+     23,
+     21,
+     13,
+     14,
+     4,
+     2,
+     5,
+     4
+    ]
+   },
+   {
+    "id": "Ogion",
+    "mentions": 84,
+    "first_chapter": 1,
+    "by_chapter": [
+     15,
+     23,
+     4,
+     3,
+     0,
+     1,
+     28,
+     8,
+     1,
+     1
+    ]
+   },
+   {
+    "id": "Jasper",
+    "mentions": 74,
+    "first_chapter": 2,
+    "by_chapter": [
+     0,
+     3,
+     39,
+     28,
+     0,
+     0,
+     0,
+     0,
+     1,
+     3
+    ]
+   },
+   {
+    "id": "Gont",
+    "mentions": 60,
+    "first_chapter": 1,
+    "by_chapter": [
+     14,
+     10,
+     3,
+     0,
+     1,
+     1,
+     10,
+     12,
+     6,
+     3
+    ]
+   },
+   {
+    "id": "Archmage",
+    "mentions": 39,
+    "first_chapter": 1,
+    "by_chapter": [
+     1,
+     6,
+     5,
+     14,
+     5,
+     0,
+     4,
+     0,
+     2,
+     2
+    ]
+   },
+   {
+    "id": "Osskil",
+    "mentions": 32,
+    "first_chapter": 2,
+    "by_chapter": [
+     0,
+     4,
+     1,
+     1,
+     2,
+     10,
+     10,
+     2,
+     2,
+     0
+    ]
+   },
+   {
+    "id": "Serret",
+    "mentions": 26,
+    "first_chapter": 6,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     2,
+     24,
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "id": "Archipelago",
+    "mentions": 23,
+    "first_chapter": 1,
+    "by_chapter": [
+     2,
+     2,
+     5,
+     0,
+     2,
+     3,
+     0,
+     2,
+     3,
+     4
+    ]
+   },
+   {
+    "id": "Havnor",
+    "mentions": 23,
+    "first_chapter": 2,
+    "by_chapter": [
+     0,
+     6,
+     5,
+     1,
+     1,
+     4,
+     0,
+     0,
+     0,
+     6
+    ]
+   },
+   {
+    "id": "Terrenon",
+    "mentions": 22,
+    "first_chapter": 2,
+    "by_chapter": [
+     0,
+     2,
+     0,
+     0,
+     0,
+     5,
+     15,
+     0,
+     0,
+     0
+    ]
+   }
+  ],
+  "edges": [
+   {
+    "a": "Ged",
+    "b": "Roke",
+    "w": 56
+   },
+   {
+    "a": "Ged",
+    "b": "Vetch",
+    "w": 45
+   },
+   {
+    "a": "Ged",
+    "b": "Gont",
+    "w": 36
+   },
+   {
+    "a": "Ged",
+    "b": "Ogion",
+    "w": 35
+   },
+   {
+    "a": "Archmage",
+    "b": "Ged",
+    "w": 25
+   },
+   {
+    "a": "Ged",
+    "b": "Osskil",
+    "w": 23
+   },
+   {
+    "a": "Ged",
+    "b": "Jasper",
+    "w": 21
+   },
+   {
+    "a": "Archipelago",
+    "b": "Ged",
+    "w": 17
+   },
+   {
+    "a": "Gont",
+    "b": "Ogion",
+    "w": 17
+   },
+   {
+    "a": "Roke",
+    "b": "Vetch",
+    "w": 17
+   },
+   {
+    "a": "Jasper",
+    "b": "Vetch",
+    "w": 16
+   },
+   {
+    "a": "Ged",
+    "b": "Havnor",
+    "w": 14
+   },
+   {
+    "a": "Ged",
+    "b": "Terrenon",
+    "w": 14
+   },
+   {
+    "a": "Gont",
+    "b": "Roke",
+    "w": 13
+   },
+   {
+    "a": "Archmage",
+    "b": "Roke",
+    "w": 13
+   },
+   {
+    "a": "Jasper",
+    "b": "Roke",
+    "w": 12
+   },
+   {
+    "a": "Ged",
+    "b": "Serret",
+    "w": 12
+   },
+   {
+    "a": "Ogion",
+    "b": "Roke",
+    "w": 9
+   },
+   {
+    "a": "Osskil",
+    "b": "Terrenon",
+    "w": 9
+   },
+   {
+    "a": "Serret",
+    "b": "Terrenon",
+    "w": 9
+   },
+   {
+    "a": "Havnor",
+    "b": "Vetch",
+    "w": 8
+   },
+   {
+    "a": "Osskil",
+    "b": "Roke",
+    "w": 8
+   },
+   {
+    "a": "Archipelago",
+    "b": "Gont",
+    "w": 7
+   },
+   {
+    "a": "Archmage",
+    "b": "Ogion",
+    "w": 7
+   },
+   {
+    "a": "Ogion",
+    "b": "Osskil",
+    "w": 7
+   },
+   {
+    "a": "Archipelago",
+    "b": "Roke",
+    "w": 7
+   },
+   {
+    "a": "Gont",
+    "b": "Osskil",
+    "w": 6
+   },
+   {
+    "a": "Archmage",
+    "b": "Osskil",
+    "w": 6
+   },
+   {
+    "a": "Havnor",
+    "b": "Jasper",
+    "w": 6
+   },
+   {
+    "a": "Archipelago",
+    "b": "Vetch",
+    "w": 6
+   },
+   {
+    "a": "Archmage",
+    "b": "Vetch",
+    "w": 6
+   },
+   {
+    "a": "Archmage",
+    "b": "Gont",
+    "w": 5
+   },
+   {
+    "a": "Gont",
+    "b": "Havnor",
+    "w": 5
+   },
+   {
+    "a": "Havnor",
+    "b": "Roke",
+    "w": 5
+   },
+   {
+    "a": "Gont",
+    "b": "Vetch",
+    "w": 5
+   },
+   {
+    "a": "Osskil",
+    "b": "Serret",
+    "w": 5
+   },
+   {
+    "a": "Archipelago",
+    "b": "Havnor",
+    "w": 4
+   },
+   {
+    "a": "Havnor",
+    "b": "Osskil",
+    "w": 4
+   },
+   {
+    "a": "Ogion",
+    "b": "Vetch",
+    "w": 4
+   },
+   {
+    "a": "Archipelago",
+    "b": "Osskil",
+    "w": 4
+   },
+   {
+    "a": "Gont",
+    "b": "Terrenon",
+    "w": 4
+   },
+   {
+    "a": "Archmage",
+    "b": "Jasper",
+    "w": 3
+   },
+   {
+    "a": "Archmage",
+    "b": "Havnor",
+    "w": 3
+   },
+   {
+    "a": "Archmage",
+    "b": "Terrenon",
+    "w": 3
+   },
+   {
+    "a": "Roke",
+    "b": "Terrenon",
+    "w": 3
+   },
+   {
+    "a": "Ogion",
+    "b": "Serret",
+    "w": 3
+   },
+   {
+    "a": "Archmage",
+    "b": "Serret",
+    "w": 3
+   },
+   {
+    "a": "Ogion",
+    "b": "Terrenon",
+    "w": 3
+   }
+  ],
+  "slices": 10,
+  "method": "The most-named proper nouns in HathiTrust's per-page word counts (can include places). Two are linked when named on the same page 3+ times. Columns are tenths of the book."
+ }
+}

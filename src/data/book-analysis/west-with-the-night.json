@@ -1,0 +1,691 @@
+{
+ "slug": "west-with-the-night",
+ "source": {
+  "name": "HathiTrust",
+  "id": "uc1.$b59042",
+  "title": "West with the night /",
+  "url": "https://babel.hathitrust.org/cgi/pt?id=uc1.$b59042",
+  "edition": "1942"
+ },
+ "method": "word-counts",
+ "auto": true,
+ "role": "page",
+ "label": null,
+ "words": 89980,
+ "sentences": 5051,
+ "pages": 295,
+ "hours_silent": 6.0,
+ "hours_aloud": 10.0,
+ "difficulty": {
+  "fk_grade": 7.2,
+  "words_per_sentence": 17.8,
+  "median_sentence": null,
+  "long_sentence_share": null,
+  "syllables_per_word": 1.34
+ },
+ "dialogue_share": null,
+ "generated": "2026-12-10",
+ "vocabulary": {
+  "unique_words": 9336,
+  "ttr_1000": 0.447,
+  "rare_share": 0.0448,
+  "distinctive": [
+   {
+    "w": "shuka",
+    "n": 8
+   },
+   {
+    "w": "warthog",
+    "n": 23
+   },
+   {
+    "w": "thicket",
+    "n": 14
+   },
+   {
+    "w": "wildebeest",
+    "n": 9
+   },
+   {
+    "w": "foal",
+    "n": 18
+   },
+   {
+    "w": "aerodrome",
+    "n": 9
+   },
+   {
+    "w": "hooves",
+    "n": 19
+   },
+   {
+    "w": "porters",
+    "n": 17
+   },
+   {
+    "w": "filly",
+    "n": 27
+   },
+   {
+    "w": "tusks",
+    "n": 11
+   },
+   {
+    "w": "earthen",
+    "n": 9
+   },
+   {
+    "w": "motionless",
+    "n": 11
+   },
+   {
+    "w": "zebra",
+    "n": 28
+   },
+   {
+    "w": "thatched",
+    "n": 8
+   },
+   {
+    "w": "nostrils",
+    "n": 13
+   },
+   {
+    "w": "huts",
+    "n": 19
+   },
+   {
+    "w": "oxen",
+    "n": 8
+   },
+   {
+    "w": "spear",
+    "n": 50
+   },
+   {
+    "w": "aeroplane",
+    "n": 15
+   },
+   {
+    "w": "blackwater",
+    "n": 10
+   },
+   {
+    "w": "circled",
+    "n": 14
+   },
+   {
+    "w": "propeller",
+    "n": 20
+   },
+   {
+    "w": "boar",
+    "n": 16
+   },
+   {
+    "w": "elephant",
+    "n": 90
+   }
+  ],
+  "words_to_know": [
+   {
+    "w": "filly",
+    "n": 27
+   },
+   {
+    "w": "warthog",
+    "n": 23
+   },
+   {
+    "w": "hooves",
+    "n": 19
+   },
+   {
+    "w": "porters",
+    "n": 17
+   },
+   {
+    "w": "aeroplane",
+    "n": 15
+   },
+   {
+    "w": "thicket",
+    "n": 14
+   },
+   {
+    "w": "circled",
+    "n": 14
+   },
+   {
+    "w": "nostrils",
+    "n": 13
+   },
+   {
+    "w": "tusks",
+    "n": 11
+   },
+   {
+    "w": "motionless",
+    "n": 11
+   },
+   {
+    "w": "stallion",
+    "n": 10
+   },
+   {
+    "w": "blackwater",
+    "n": 10
+   },
+   {
+    "w": "wildebeest",
+    "n": 9
+   },
+   {
+    "w": "lighted",
+    "n": 9
+   },
+   {
+    "w": "earthen",
+    "n": 9
+   },
+   {
+    "w": "aerodrome",
+    "n": 9
+   },
+   {
+    "w": "thatched",
+    "n": 8
+   },
+   {
+    "w": "brothel",
+    "n": 8
+   },
+   {
+    "w": "turban",
+    "n": 7
+   },
+   {
+    "w": "tendons",
+    "n": 7
+   },
+   {
+    "w": "telephoned",
+    "n": 7
+   },
+   {
+    "w": "paddock",
+    "n": 7
+   },
+   {
+    "w": "hyena",
+    "n": 7
+   },
+   {
+    "w": "hangar",
+    "n": 7
+   },
+   {
+    "w": "forts",
+    "n": 7
+   },
+   {
+    "w": "clung",
+    "n": 7
+   },
+   {
+    "w": "trembling",
+    "n": 6
+   },
+   {
+    "w": "trembled",
+    "n": 6
+   },
+   {
+    "w": "spoor",
+    "n": 6
+   },
+   {
+    "w": "sombre",
+    "n": 6
+   }
+  ]
+ },
+ "arc": {
+  "points": [
+   0.158,
+   -0.084,
+   -0.279,
+   -0.397,
+   -0.489,
+   -0.683,
+   -0.984,
+   -1.4,
+   -1.665,
+   -1.727,
+   -1.716,
+   -1.655,
+   -1.615,
+   -1.541,
+   -1.458,
+   -1.217,
+   -0.875,
+   -0.547,
+   -0.334,
+   -0.12,
+   0.03,
+   0.177,
+   0.234,
+   0.323,
+   0.223,
+   0.065,
+   -0.133,
+   -0.381,
+   -0.654,
+   -0.899,
+   -1.207,
+   -1.462,
+   -1.623,
+   -1.634,
+   -1.484,
+   -1.297,
+   -1.064,
+   -0.79,
+   -0.54,
+   -0.198,
+   0.208,
+   0.454,
+   0.628,
+   0.701,
+   0.731,
+   0.751,
+   0.764,
+   0.899,
+   1.079,
+   1.237,
+   1.449,
+   1.695,
+   1.81,
+   1.937,
+   2.048,
+   2.121,
+   2.111,
+   1.957,
+   1.692,
+   1.413,
+   1.1,
+   0.939,
+   0.813,
+   0.71,
+   0.529,
+   0.258,
+   0.153,
+   0.18,
+   0.223,
+   0.319,
+   0.422,
+   0.385,
+   0.355,
+   0.523,
+   0.801,
+   0.922,
+   0.918,
+   0.888,
+   0.787,
+   0.581,
+   0.463,
+   0.324,
+   -0.009,
+   -0.444,
+   -0.824,
+   -1.048,
+   -1.184,
+   -1.217,
+   -1.133,
+   -1.032,
+   -0.944,
+   -0.73,
+   -0.385,
+   -0.039,
+   0.151,
+   0.213,
+   0.285,
+   0.304,
+   0.319,
+   0.384
+  ],
+  "chapter_marks": [],
+  "method": "VADER word sentiment on each page's word counts (no text), 100 equal slices, smoothed, z-scored"
+ },
+ "cast": {
+  "nodes": [
+   {
+    "id": "Blix",
+    "mentions": 179,
+    "first_chapter": 7,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     14,
+     76,
+     57,
+     32
+    ]
+   },
+   {
+    "id": "Africa",
+    "mentions": 116,
+    "first_chapter": 1,
+    "by_chapter": [
+     30,
+     14,
+     7,
+     10,
+     11,
+     7,
+     11,
+     8,
+     3,
+     15
+    ]
+   },
+   {
+    "id": "Buller",
+    "mentions": 74,
+    "first_chapter": 3,
+    "by_chapter": [
+     0,
+     0,
+     36,
+     31,
+     7,
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "id": "Nairobi",
+    "mentions": 70,
+    "first_chapter": 1,
+    "by_chapter": [
+     23,
+     9,
+     0,
+     3,
+     2,
+     8,
+     12,
+     2,
+     10,
+     1
+    ]
+   },
+   {
+    "id": "Maina",
+    "mentions": 69,
+    "first_chapter": 3,
+    "by_chapter": [
+     0,
+     0,
+     47,
+     15,
+     2,
+     4,
+     0,
+     1,
+     0,
+     0
+    ]
+   },
+   {
+    "id": "Kosky",
+    "mentions": 44,
+    "first_chapter": 3,
+    "by_chapter": [
+     0,
+     0,
+     33,
+     11,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "id": "Murani",
+    "mentions": 41,
+    "first_chapter": 1,
+    "by_chapter": [
+     1,
+     6,
+     18,
+     11,
+     2,
+     2,
+     1,
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "id": "Woody",
+    "mentions": 41,
+    "first_chapter": 1,
+    "by_chapter": [
+     8,
+     32,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     1,
+     0
+    ]
+   },
+   {
+    "id": "Winston",
+    "mentions": 41,
+    "first_chapter": 7,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     1,
+     36,
+     4,
+     0
+    ]
+   },
+   {
+    "id": "Kibii",
+    "mentions": 37,
+    "first_chapter": 4,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     26,
+     7,
+     4,
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "id": "Njoro",
+    "mentions": 33,
+    "first_chapter": 1,
+    "by_chapter": [
+     2,
+     3,
+     5,
+     3,
+     13,
+     3,
+     1,
+     0,
+     3,
+     0
+    ]
+   },
+   {
+    "id": "Elkington",
+    "mentions": 28,
+    "first_chapter": 2,
+    "by_chapter": [
+     0,
+     14,
+     14,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   }
+  ],
+  "edges": [
+   {
+    "a": "Africa",
+    "b": "Nairobi",
+    "w": 20
+   },
+   {
+    "a": "Kosky",
+    "b": "Maina",
+    "w": 18
+   },
+   {
+    "a": "Buller",
+    "b": "Maina",
+    "w": 17
+   },
+   {
+    "a": "Blix",
+    "b": "Winston",
+    "w": 17
+   },
+   {
+    "a": "Buller",
+    "b": "Kosky",
+    "w": 16
+   },
+   {
+    "a": "Africa",
+    "b": "Blix",
+    "w": 16
+   },
+   {
+    "a": "Maina",
+    "b": "Murani",
+    "w": 15
+   },
+   {
+    "a": "Buller",
+    "b": "Murani",
+    "w": 14
+   },
+   {
+    "a": "Kosky",
+    "b": "Murani",
+    "w": 14
+   },
+   {
+    "a": "Blix",
+    "b": "Nairobi",
+    "w": 12
+   },
+   {
+    "a": "Nairobi",
+    "b": "Woody",
+    "w": 10
+   },
+   {
+    "a": "Africa",
+    "b": "Njoro",
+    "w": 10
+   },
+   {
+    "a": "Africa",
+    "b": "Woody",
+    "w": 7
+   },
+   {
+    "a": "Africa",
+    "b": "Murani",
+    "w": 6
+   },
+   {
+    "a": "Africa",
+    "b": "Winston",
+    "w": 6
+   },
+   {
+    "a": "Kibii",
+    "b": "Murani",
+    "w": 5
+   },
+   {
+    "a": "Africa",
+    "b": "Kibii",
+    "w": 4
+   },
+   {
+    "a": "Kibii",
+    "b": "Njoro",
+    "w": 4
+   },
+   {
+    "a": "Murani",
+    "b": "Nairobi",
+    "w": 3
+   },
+   {
+    "a": "Africa",
+    "b": "Elkington",
+    "w": 3
+   },
+   {
+    "a": "Africa",
+    "b": "Buller",
+    "w": 3
+   },
+   {
+    "a": "Murani",
+    "b": "Njoro",
+    "w": 3
+   },
+   {
+    "a": "Nairobi",
+    "b": "Njoro",
+    "w": 3
+   },
+   {
+    "a": "Nairobi",
+    "b": "Winston",
+    "w": 3
+   }
+  ],
+  "slices": 10,
+  "method": "The most-named proper nouns in HathiTrust's per-page word counts (can include places). Two are linked when named on the same page 3+ times. Columns are tenths of the book."
+ }
+}

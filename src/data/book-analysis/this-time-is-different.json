@@ -1,0 +1,856 @@
+{
+ "slug": "this-time-is-different",
+ "source": {
+  "name": "HathiTrust",
+  "id": "hvd.32044123242869",
+  "title": "This time is different : eight centuries of financial folly /",
+  "url": "https://babel.hathitrust.org/cgi/pt?id=hvd.32044123242869",
+  "edition": "2009"
+ },
+ "method": "word-counts",
+ "auto": true,
+ "role": "page",
+ "label": null,
+ "words": 119498,
+ "sentences": 6345,
+ "pages": 493,
+ "hours_silent": 8.0,
+ "hours_aloud": 13.3,
+ "difficulty": {
+  "fk_grade": 12.2,
+  "words_per_sentence": 18.8,
+  "median_sentence": null,
+  "long_sentence_share": null,
+  "syllables_per_word": 1.73
+ },
+ "dialogue_share": null,
+ "generated": "2026-12-10",
+ "vocabulary": {
+  "unique_words": 7950,
+  "ttr_1000": 0.409,
+  "rare_share": 0.0459,
+  "distinctive": [
+   {
+    "w": "procyclical",
+    "n": 11
+   },
+   {
+    "w": "nonperforming",
+    "n": 52
+   },
+   {
+    "w": "seignorage",
+    "n": 10
+   },
+   {
+    "w": "bonanzas",
+    "n": 18
+   },
+   {
+    "w": "dollarization",
+    "n": 22
+   },
+   {
+    "w": "debasement",
+    "n": 60
+   },
+   {
+    "w": "etal",
+    "n": 23
+   },
+   {
+    "w": "appendixes",
+    "n": 28
+   },
+   {
+    "w": "crises",
+    "n": 1192
+   },
+   {
+    "w": "countercyclical",
+    "n": 8
+   },
+   {
+    "w": "illiquidity",
+    "n": 10
+   },
+   {
+    "w": "defaults",
+    "n": 229
+   },
+   {
+    "w": "xliv",
+    "n": 13
+   },
+   {
+    "w": "xliii",
+    "n": 14
+   },
+   {
+    "w": "subprime",
+    "n": 71
+   },
+   {
+    "w": "xxxiv",
+    "n": 15
+   },
+   {
+    "w": "rescheduling",
+    "n": 35
+   },
+   {
+    "w": "xxxii",
+    "n": 15
+   },
+   {
+    "w": "xxxi",
+    "n": 20
+   },
+   {
+    "w": "xxxix",
+    "n": 9
+   },
+   {
+    "w": "hyperinflation",
+    "n": 31
+   },
+   {
+    "w": "unweighted",
+    "n": 9
+   },
+   {
+    "w": "restructurings",
+    "n": 8
+   },
+   {
+    "w": "illiquid",
+    "n": 14
+   }
+  ],
+  "words_to_know": [
+   {
+    "w": "defaults",
+    "n": 229
+   },
+   {
+    "w": "subprime",
+    "n": 71
+   },
+   {
+    "w": "debasement",
+    "n": 60
+   },
+   {
+    "w": "contagion",
+    "n": 47
+   },
+   {
+    "w": "defaulted",
+    "n": 44
+   },
+   {
+    "w": "macroeconomic",
+    "n": 42
+   },
+   {
+    "w": "insolvent",
+    "n": 38
+   },
+   {
+    "w": "bailout",
+    "n": 36
+   },
+   {
+    "w": "rescheduling",
+    "n": 35
+   },
+   {
+    "w": "hyperinflation",
+    "n": 31
+   },
+   {
+    "w": "inflows",
+    "n": 30
+   },
+   {
+    "w": "thresholds",
+    "n": 25
+   },
+   {
+    "w": "liberalization",
+    "n": 25
+   },
+   {
+    "w": "recessions",
+    "n": 24
+   },
+   {
+    "w": "restructured",
+    "n": 22
+   },
+   {
+    "w": "bonanza",
+    "n": 21
+   },
+   {
+    "w": "fragility",
+    "n": 20
+   },
+   {
+    "w": "denominated",
+    "n": 20
+   },
+   {
+    "w": "liquidated",
+    "n": 19
+   },
+   {
+    "w": "xxvii",
+    "n": 18
+   },
+   {
+    "w": "odious",
+    "n": 18
+   },
+   {
+    "w": "intolerant",
+    "n": 18
+   },
+   {
+    "w": "defaulting",
+    "n": 18
+   },
+   {
+    "w": "solvency",
+    "n": 17
+   },
+   {
+    "w": "debtor",
+    "n": 17
+   },
+   {
+    "w": "aggregates",
+    "n": 17
+   },
+   {
+    "w": "recurrent",
+    "n": 16
+   },
+   {
+    "w": "downturn",
+    "n": 16
+   },
+   {
+    "w": "bouts",
+    "n": 16
+   },
+   {
+    "w": "xxxiv",
+    "n": 15
+   }
+  ]
+ },
+ "arc": {
+  "points": [
+   0.073,
+   0.006,
+   -0.049,
+   -0.041,
+   -0.083,
+   -0.193,
+   -0.433,
+   -0.671,
+   -0.844,
+   -0.94,
+   -0.97,
+   -0.971,
+   -1.011,
+   -0.938,
+   -0.739,
+   -0.419,
+   -0.045,
+   0.294,
+   0.583,
+   0.789,
+   0.966,
+   1.147,
+   1.28,
+   1.404,
+   1.407,
+   1.308,
+   1.173,
+   1.055,
+   0.97,
+   0.891,
+   0.794,
+   0.633,
+   0.446,
+   0.362,
+   0.346,
+   0.403,
+   0.42,
+   0.46,
+   0.537,
+   0.635,
+   0.838,
+   0.996,
+   1.119,
+   1.229,
+   1.391,
+   1.597,
+   1.754,
+   1.819,
+   1.809,
+   1.665,
+   1.552,
+   1.403,
+   1.224,
+   0.896,
+   0.54,
+   0.138,
+   -0.237,
+   -0.521,
+   -0.707,
+   -0.838,
+   -0.888,
+   -0.856,
+   -0.715,
+   -0.666,
+   -0.421,
+   -0.049,
+   0.339,
+   0.65,
+   0.841,
+   0.904,
+   0.833,
+   0.651,
+   0.661,
+   0.417,
+   -0.027,
+   -0.565,
+   -0.984,
+   -1.265,
+   -1.445,
+   -1.519,
+   -1.5,
+   -1.578,
+   -1.495,
+   -1.303,
+   -1.026,
+   -0.792,
+   -0.661,
+   -0.615,
+   -0.58,
+   -0.63,
+   -0.672,
+   -0.753,
+   -0.843,
+   -1.02,
+   -1.307,
+   -1.57,
+   -1.653,
+   -1.777,
+   -1.857,
+   -1.963
+  ],
+  "chapter_marks": [],
+  "method": "VADER word sentiment on each page's word counts (no text), 100 equal slices, smoothed, z-scored"
+ },
+ "cast": {
+  "nodes": [
+   {
+    "id": "United",
+    "mentions": 341,
+    "first_chapter": 1,
+    "by_chapter": [
+     16,
+     19,
+     14,
+     29,
+     33,
+     87,
+     39,
+     55,
+     21,
+     28
+    ]
+   },
+   {
+    "id": "Leu",
+    "mentions": 250,
+    "first_chapter": 8,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     250,
+     0,
+     0
+    ]
+   },
+   {
+    "id": "Reinhart",
+    "mentions": 207,
+    "first_chapter": 1,
+    "by_chapter": [
+     8,
+     5,
+     11,
+     4,
+     22,
+     4,
+     17,
+     33,
+     85,
+     18
+    ]
+   },
+   {
+    "id": "Caprio",
+    "mentions": 183,
+    "first_chapter": 1,
+    "by_chapter": [
+     1,
+     0,
+     1,
+     1,
+     5,
+     3,
+     1,
+     121,
+     49,
+     1
+    ]
+   },
+   {
+    "id": "Klingebiel",
+    "mentions": 172,
+    "first_chapter": 1,
+    "by_chapter": [
+     1,
+     0,
+     0,
+     0,
+     1,
+     1,
+     0,
+     121,
+     47,
+     1
+    ]
+   },
+   {
+    "id": "America",
+    "mentions": 155,
+    "first_chapter": 1,
+    "by_chapter": [
+     22,
+     14,
+     19,
+     24,
+     29,
+     3,
+     23,
+     0,
+     6,
+     15
+    ]
+   },
+   {
+    "id": "Latin",
+    "mentions": 150,
+    "first_chapter": 1,
+    "by_chapter": [
+     17,
+     17,
+     20,
+     22,
+     20,
+     2,
+     22,
+     1,
+     9,
+     20
+    ]
+   },
+   {
+    "id": "Argentina",
+    "mentions": 128,
+    "first_chapter": 1,
+    "by_chapter": [
+     4,
+     12,
+     8,
+     18,
+     12,
+     28,
+     12,
+     22,
+     7,
+     5
+    ]
+   },
+   {
+    "id": "Japan",
+    "mentions": 121,
+    "first_chapter": 2,
+    "by_chapter": [
+     0,
+     4,
+     0,
+     8,
+     17,
+     39,
+     14,
+     28,
+     5,
+     6
+    ]
+   },
+   {
+    "id": "Spain",
+    "mentions": 109,
+    "first_chapter": 1,
+    "by_chapter": [
+     5,
+     2,
+     21,
+     7,
+     17,
+     19,
+     8,
+     18,
+     5,
+     7
+    ]
+   },
+   {
+    "id": "Africa",
+    "mentions": 107,
+    "first_chapter": 1,
+    "by_chapter": [
+     11,
+     8,
+     5,
+     20,
+     18,
+     3,
+     14,
+     18,
+     3,
+     7
+    ]
+   },
+   {
+    "id": "Europe",
+    "mentions": 105,
+    "first_chapter": 1,
+    "by_chapter": [
+     20,
+     7,
+     17,
+     13,
+     20,
+     2,
+     15,
+     0,
+     4,
+     7
+    ]
+   }
+  ],
+  "edges": [
+   {
+    "a": "America",
+    "b": "Latin",
+    "w": 75
+   },
+   {
+    "a": "Spain",
+    "b": "United",
+    "w": 49
+   },
+   {
+    "a": "Caprio",
+    "b": "Klingebiel",
+    "w": 47
+   },
+   {
+    "a": "Argentina",
+    "b": "United",
+    "w": 46
+   },
+   {
+    "a": "Japan",
+    "b": "United",
+    "w": 44
+   },
+   {
+    "a": "America",
+    "b": "Europe",
+    "w": 43
+   },
+   {
+    "a": "America",
+    "b": "United",
+    "w": 40
+   },
+   {
+    "a": "Europe",
+    "b": "Latin",
+    "w": 40
+   },
+   {
+    "a": "Latin",
+    "b": "United",
+    "w": 39
+   },
+   {
+    "a": "Caprio",
+    "b": "Reinhart",
+    "w": 39
+   },
+   {
+    "a": "Africa",
+    "b": "United",
+    "w": 34
+   },
+   {
+    "a": "Europe",
+    "b": "United",
+    "w": 34
+   },
+   {
+    "a": "Argentina",
+    "b": "Japan",
+    "w": 34
+   },
+   {
+    "a": "Africa",
+    "b": "Latin",
+    "w": 32
+   },
+   {
+    "a": "Argentina",
+    "b": "Spain",
+    "w": 32
+   },
+   {
+    "a": "Klingebiel",
+    "b": "Reinhart",
+    "w": 31
+   },
+   {
+    "a": "Japan",
+    "b": "Spain",
+    "w": 30
+   },
+   {
+    "a": "Africa",
+    "b": "America",
+    "w": 29
+   },
+   {
+    "a": "Africa",
+    "b": "Europe",
+    "w": 25
+   },
+   {
+    "a": "Africa",
+    "b": "Spain",
+    "w": 24
+   },
+   {
+    "a": "Reinhart",
+    "b": "United",
+    "w": 23
+   },
+   {
+    "a": "Argentina",
+    "b": "Latin",
+    "w": 23
+   },
+   {
+    "a": "Europe",
+    "b": "Spain",
+    "w": 22
+   },
+   {
+    "a": "America",
+    "b": "Argentina",
+    "w": 21
+   },
+   {
+    "a": "Latin",
+    "b": "Spain",
+    "w": 19
+   },
+   {
+    "a": "Africa",
+    "b": "Argentina",
+    "w": 19
+   },
+   {
+    "a": "Africa",
+    "b": "Japan",
+    "w": 19
+   },
+   {
+    "a": "America",
+    "b": "Spain",
+    "w": 17
+   },
+   {
+    "a": "Argentina",
+    "b": "Europe",
+    "w": 17
+   },
+   {
+    "a": "Argentina",
+    "b": "Reinhart",
+    "w": 15
+   },
+   {
+    "a": "Latin",
+    "b": "Reinhart",
+    "w": 14
+   },
+   {
+    "a": "Africa",
+    "b": "Reinhart",
+    "w": 14
+   },
+   {
+    "a": "Japan",
+    "b": "Reinhart",
+    "w": 14
+   },
+   {
+    "a": "Reinhart",
+    "b": "Spain",
+    "w": 13
+   },
+   {
+    "a": "America",
+    "b": "Reinhart",
+    "w": 10
+   },
+   {
+    "a": "Caprio",
+    "b": "United",
+    "w": 10
+   },
+   {
+    "a": "Europe",
+    "b": "Japan",
+    "w": 9
+   },
+   {
+    "a": "Caprio",
+    "b": "Japan",
+    "w": 8
+   },
+   {
+    "a": "America",
+    "b": "Japan",
+    "w": 8
+   },
+   {
+    "a": "America",
+    "b": "Caprio",
+    "w": 7
+   },
+   {
+    "a": "Japan",
+    "b": "Latin",
+    "w": 7
+   },
+   {
+    "a": "Caprio",
+    "b": "Latin",
+    "w": 5
+   },
+   {
+    "a": "America",
+    "b": "Klingebiel",
+    "w": 5
+   },
+   {
+    "a": "Europe",
+    "b": "Reinhart",
+    "w": 5
+   },
+   {
+    "a": "Klingebiel",
+    "b": "United",
+    "w": 5
+   },
+   {
+    "a": "Caprio",
+    "b": "Spain",
+    "w": 5
+   },
+   {
+    "a": "Leu",
+    "b": "United",
+    "w": 5
+   },
+   {
+    "a": "Argentina",
+    "b": "Caprio",
+    "w": 4
+   },
+   {
+    "a": "Argentina",
+    "b": "Klingebiel",
+    "w": 4
+   },
+   {
+    "a": "Argentina",
+    "b": "Leu",
+    "w": 4
+   },
+   {
+    "a": "Japan",
+    "b": "Leu",
+    "w": 4
+   },
+   {
+    "a": "Leu",
+    "b": "Spain",
+    "w": 4
+   },
+   {
+    "a": "Africa",
+    "b": "Leu",
+    "w": 4
+   },
+   {
+    "a": "Klingebiel",
+    "b": "Latin",
+    "w": 3
+   },
+   {
+    "a": "Africa",
+    "b": "Caprio",
+    "w": 3
+   },
+   {
+    "a": "Japan",
+    "b": "Klingebiel",
+    "w": 3
+   },
+   {
+    "a": "Klingebiel",
+    "b": "Spain",
+    "w": 3
+   }
+  ],
+  "slices": 10,
+  "method": "The most-named proper nouns in HathiTrust's per-page word counts (can include places). Two are linked when named on the same page 3+ times. Columns are tenths of the book."
+ }
+}

@@ -1,0 +1,796 @@
+{
+ "slug": "the-master-and-margarita",
+ "source": {
+  "name": "HathiTrust",
+  "id": "mdp.39015070043271",
+  "title": "The master and Margarita /",
+  "url": "https://babel.hathitrust.org/cgi/pt?id=mdp.39015070043271",
+  "edition": "1967"
+ },
+ "method": "word-counts",
+ "auto": true,
+ "role": "page",
+ "label": null,
+ "words": 126478,
+ "sentences": 9283,
+ "pages": 408,
+ "hours_silent": 8.4,
+ "hours_aloud": 14.1,
+ "difficulty": {
+  "fk_grade": 6.7,
+  "words_per_sentence": 13.6,
+  "median_sentence": null,
+  "long_sentence_share": null,
+  "syllables_per_word": 1.44
+ },
+ "dialogue_share": null,
+ "generated": "2026-12-10",
+ "vocabulary": {
+  "unique_words": 9892,
+  "ttr_1000": 0.439,
+  "rare_share": 0.0495,
+  "distinctive": [
+   {
+    "w": "lindens",
+    "n": 11
+   },
+   {
+    "w": "cowled",
+    "n": 11
+   },
+   {
+    "w": "pince",
+    "n": 19
+   },
+   {
+    "w": "choirmaster",
+    "n": 16
+   },
+   {
+    "w": "hoarsely",
+    "n": 11
+   },
+   {
+    "w": "drily",
+    "n": 8
+   },
+   {
+    "w": "squinted",
+    "n": 13
+   },
+   {
+    "w": "gaily",
+    "n": 10
+   },
+   {
+    "w": "colonnade",
+    "n": 12
+   },
+   {
+    "w": "bookkeeper",
+    "n": 33
+   },
+   {
+    "w": "exclaimed",
+    "n": 48
+   },
+   {
+    "w": "turnstile",
+    "n": 10
+   },
+   {
+    "w": "primus",
+    "n": 21
+   },
+   {
+    "w": "astonishment",
+    "n": 28
+   },
+   {
+    "w": "muttered",
+    "n": 26
+   },
+   {
+    "w": "timidly",
+    "n": 8
+   },
+   {
+    "w": "hoarse",
+    "n": 15
+   },
+   {
+    "w": "galloped",
+    "n": 8
+   },
+   {
+    "w": "leaped",
+    "n": 19
+   },
+   {
+    "w": "whispered",
+    "n": 88
+   },
+   {
+    "w": "dais",
+    "n": 13
+   },
+   {
+    "w": "legate",
+    "n": 10
+   },
+   {
+    "w": "veranda",
+    "n": 23
+   },
+   {
+    "w": "telegrams",
+    "n": 14
+   }
+  ],
+  "words_to_know": [
+   {
+    "w": "exclaimed",
+    "n": 48
+   },
+   {
+    "w": "glanced",
+    "n": 34
+   },
+   {
+    "w": "briefcase",
+    "n": 33
+   },
+   {
+    "w": "bookkeeper",
+    "n": 33
+   },
+   {
+    "w": "foyer",
+    "n": 31
+   },
+   {
+    "w": "streetcar",
+    "n": 29
+   },
+   {
+    "w": "astonishment",
+    "n": 28
+   },
+   {
+    "w": "muttered",
+    "n": 26
+   },
+   {
+    "w": "centurion",
+    "n": 26
+   },
+   {
+    "w": "veranda",
+    "n": 23
+   },
+   {
+    "w": "rubles",
+    "n": 22
+   },
+   {
+    "w": "inquired",
+    "n": 22
+   },
+   {
+    "w": "astonished",
+    "n": 22
+   },
+   {
+    "w": "primus",
+    "n": 21
+   },
+   {
+    "w": "hurried",
+    "n": 21
+   },
+   {
+    "w": "madman",
+    "n": 20
+   },
+   {
+    "w": "leaped",
+    "n": 19
+   },
+   {
+    "w": "checkered",
+    "n": 19
+   },
+   {
+    "w": "anxiously",
+    "n": 18
+   },
+   {
+    "w": "choirmaster",
+    "n": 16
+   },
+   {
+    "w": "parchment",
+    "n": 15
+   },
+   {
+    "w": "motionless",
+    "n": 15
+   },
+   {
+    "w": "hoarse",
+    "n": 15
+   },
+   {
+    "w": "glancing",
+    "n": 15
+   },
+   {
+    "w": "doorman",
+    "n": 15
+   },
+   {
+    "w": "telegrams",
+    "n": 14
+   },
+   {
+    "w": "trembling",
+    "n": 13
+   },
+   {
+    "w": "squinted",
+    "n": 13
+   },
+   {
+    "w": "handkerchief",
+    "n": 13
+   },
+   {
+    "w": "goblet",
+    "n": 13
+   }
+  ]
+ },
+ "arc": {
+  "points": [
+   -0.123,
+   -0.254,
+   -0.395,
+   -0.533,
+   -0.657,
+   -0.933,
+   -1.131,
+   -1.277,
+   -1.38,
+   -1.473,
+   -1.559,
+   -1.609,
+   -1.644,
+   -1.62,
+   -1.557,
+   -1.409,
+   -1.354,
+   -1.243,
+   -1.103,
+   -0.9,
+   -0.7,
+   -0.484,
+   -0.322,
+   -0.186,
+   -0.164,
+   -0.033,
+   0.049,
+   0.186,
+   0.261,
+   0.38,
+   0.545,
+   0.691,
+   0.831,
+   1.009,
+   1.03,
+   0.982,
+   0.803,
+   0.631,
+   0.352,
+   -0.036,
+   -0.396,
+   -0.714,
+   -1.076,
+   -1.3,
+   -1.449,
+   -1.53,
+   -1.614,
+   -1.569,
+   -1.446,
+   -1.337,
+   -1.237,
+   -1.047,
+   -0.924,
+   -0.77,
+   -0.591,
+   -0.402,
+   -0.304,
+   -0.144,
+   0.096,
+   0.319,
+   0.491,
+   0.729,
+   0.936,
+   1.097,
+   1.322,
+   1.611,
+   1.755,
+   1.822,
+   1.863,
+   1.853,
+   1.815,
+   1.744,
+   1.708,
+   1.586,
+   1.402,
+   1.269,
+   1.101,
+   0.979,
+   0.93,
+   0.801,
+   0.668,
+   0.483,
+   0.347,
+   0.226,
+   0.158,
+   0.154,
+   0.1,
+   0.045,
+   0.13,
+   0.207,
+   0.32,
+   0.358,
+   0.421,
+   0.43,
+   0.45,
+   0.523,
+   0.552,
+   0.497,
+   0.468,
+   0.417
+  ],
+  "chapter_marks": [],
+  "method": "VADER word sentiment on each page's word counts (no text), 100 equal slices, smoothed, z-scored"
+ },
+ "cast": {
+  "nodes": [
+   {
+    "id": "Margarita",
+    "mentions": 463,
+    "first_chapter": 1,
+    "by_chapter": [
+     2,
+     0,
+     0,
+     0,
+     0,
+     33,
+     226,
+     133,
+     5,
+     64
+    ]
+   },
+   {
+    "id": "Ivan",
+    "mentions": 342,
+    "first_chapter": 1,
+    "by_chapter": [
+     11,
+     109,
+     67,
+     90,
+     12,
+     2,
+     1,
+     3,
+     19,
+     28
+    ]
+   },
+   {
+    "id": "Procurator",
+    "mentions": 233,
+    "first_chapter": 1,
+    "by_chapter": [
+     83,
+     11,
+     0,
+     3,
+     3,
+     1,
+     1,
+     63,
+     63,
+     5
+    ]
+   },
+   {
+    "id": "Woland",
+    "mentions": 213,
+    "first_chapter": 3,
+    "by_chapter": [
+     0,
+     0,
+     23,
+     8,
+     3,
+     4,
+     25,
+     88,
+     10,
+     52
+    ]
+   },
+   {
+    "id": "Pilate",
+    "mentions": 183,
+    "first_chapter": 1,
+    "by_chapter": [
+     60,
+     31,
+     18,
+     14,
+     3,
+     1,
+     0,
+     21,
+     34,
+     1
+    ]
+   },
+   {
+    "id": "Koroviev",
+    "mentions": 165,
+    "first_chapter": 3,
+    "by_chapter": [
+     0,
+     0,
+     23,
+     2,
+     5,
+     13,
+     43,
+     38,
+     19,
+     22
+    ]
+   },
+   {
+    "id": "Berlioz",
+    "mentions": 139,
+    "first_chapter": 1,
+    "by_chapter": [
+     46,
+     43,
+     16,
+     11,
+     1,
+     10,
+     4,
+     1,
+     6,
+     1
+    ]
+   },
+   {
+    "id": "Azazello",
+    "mentions": 123,
+    "first_chapter": 3,
+    "by_chapter": [
+     0,
+     0,
+     1,
+     0,
+     0,
+     10,
+     37,
+     28,
+     5,
+     42
+    ]
+   },
+   {
+    "id": "Rimsky",
+    "mentions": 114,
+    "first_chapter": 3,
+    "by_chapter": [
+     0,
+     0,
+     37,
+     21,
+     40,
+     0,
+     0,
+     2,
+     9,
+     5
+    ]
+   },
+   {
+    "id": "Ivanovich",
+    "mentions": 111,
+    "first_chapter": 3,
+    "by_chapter": [
+     0,
+     0,
+     59,
+     0,
+     18,
+     0,
+     17,
+     8,
+     6,
+     3
+    ]
+   },
+   {
+    "id": "Styopa",
+    "mentions": 105,
+    "first_chapter": 3,
+    "by_chapter": [
+     0,
+     0,
+     85,
+     2,
+     8,
+     0,
+     0,
+     0,
+     5,
+     5
+    ]
+   },
+   {
+    "id": "Moscow",
+    "mentions": 101,
+    "first_chapter": 1,
+    "by_chapter": [
+     6,
+     15,
+     10,
+     9,
+     5,
+     15,
+     12,
+     3,
+     13,
+     13
+    ]
+   }
+  ],
+  "edges": [
+   {
+    "a": "Pilate",
+    "b": "Procurator",
+    "w": 45
+   },
+   {
+    "a": "Margarita",
+    "b": "Woland",
+    "w": 38
+   },
+   {
+    "a": "Azazello",
+    "b": "Margarita",
+    "w": 36
+   },
+   {
+    "a": "Koroviev",
+    "b": "Margarita",
+    "w": 35
+   },
+   {
+    "a": "Berlioz",
+    "b": "Ivan",
+    "w": 28
+   },
+   {
+    "a": "Koroviev",
+    "b": "Woland",
+    "w": 26
+   },
+   {
+    "a": "Azazello",
+    "b": "Woland",
+    "w": 25
+   },
+   {
+    "a": "Ivan",
+    "b": "Pilate",
+    "w": 23
+   },
+   {
+    "a": "Azazello",
+    "b": "Koroviev",
+    "w": 23
+   },
+   {
+    "a": "Moscow",
+    "b": "Woland",
+    "w": 18
+   },
+   {
+    "a": "Ivan",
+    "b": "Moscow",
+    "w": 17
+   },
+   {
+    "a": "Berlioz",
+    "b": "Moscow",
+    "w": 16
+   },
+   {
+    "a": "Margarita",
+    "b": "Moscow",
+    "w": 15
+   },
+   {
+    "a": "Rimsky",
+    "b": "Styopa",
+    "w": 14
+   },
+   {
+    "a": "Moscow",
+    "b": "Rimsky",
+    "w": 13
+   },
+   {
+    "a": "Moscow",
+    "b": "Styopa",
+    "w": 13
+   },
+   {
+    "a": "Styopa",
+    "b": "Woland",
+    "w": 12
+   },
+   {
+    "a": "Rimsky",
+    "b": "Woland",
+    "w": 11
+   },
+   {
+    "a": "Ivan",
+    "b": "Woland",
+    "w": 11
+   },
+   {
+    "a": "Ivanovich",
+    "b": "Koroviev",
+    "w": 11
+   },
+   {
+    "a": "Azazello",
+    "b": "Moscow",
+    "w": 10
+   },
+   {
+    "a": "Ivanovich",
+    "b": "Margarita",
+    "w": 10
+   },
+   {
+    "a": "Ivan",
+    "b": "Margarita",
+    "w": 9
+   },
+   {
+    "a": "Berlioz",
+    "b": "Pilate",
+    "w": 8
+   },
+   {
+    "a": "Ivan",
+    "b": "Rimsky",
+    "w": 8
+   },
+   {
+    "a": "Ivan",
+    "b": "Styopa",
+    "w": 8
+   },
+   {
+    "a": "Margarita",
+    "b": "Procurator",
+    "w": 8
+   },
+   {
+    "a": "Ivanovich",
+    "b": "Woland",
+    "w": 7
+   },
+   {
+    "a": "Koroviev",
+    "b": "Moscow",
+    "w": 7
+   },
+   {
+    "a": "Berlioz",
+    "b": "Styopa",
+    "w": 6
+   },
+   {
+    "a": "Ivanovich",
+    "b": "Moscow",
+    "w": 6
+   },
+   {
+    "a": "Berlioz",
+    "b": "Margarita",
+    "w": 6
+   },
+   {
+    "a": "Procurator",
+    "b": "Woland",
+    "w": 6
+   },
+   {
+    "a": "Moscow",
+    "b": "Pilate",
+    "w": 5
+   },
+   {
+    "a": "Berlioz",
+    "b": "Woland",
+    "w": 5
+   },
+   {
+    "a": "Ivan",
+    "b": "Koroviev",
+    "w": 5
+   },
+   {
+    "a": "Berlioz",
+    "b": "Koroviev",
+    "w": 5
+   },
+   {
+    "a": "Ivan",
+    "b": "Procurator",
+    "w": 4
+   },
+   {
+    "a": "Ivan",
+    "b": "Ivanovich",
+    "w": 4
+   },
+   {
+    "a": "Margarita",
+    "b": "Pilate",
+    "w": 4
+   },
+   {
+    "a": "Azazello",
+    "b": "Ivanovich",
+    "w": 4
+   },
+   {
+    "a": "Berlioz",
+    "b": "Rimsky",
+    "w": 3
+   },
+   {
+    "a": "Berlioz",
+    "b": "Ivanovich",
+    "w": 3
+   },
+   {
+    "a": "Koroviev",
+    "b": "Styopa",
+    "w": 3
+   },
+   {
+    "a": "Pilate",
+    "b": "Woland",
+    "w": 3
+   }
+  ],
+  "slices": 10,
+  "method": "The most-named proper nouns in HathiTrust's per-page word counts (can include places). Two are linked when named on the same page 3+ times. Columns are tenths of the book."
+ }
+}

@@ -1,0 +1,811 @@
+{
+ "slug": "the-sweet-science",
+ "source": {
+  "name": "HathiTrust",
+  "id": "uc1.32106009584282",
+  "title": "The sweet science.",
+  "url": "https://babel.hathitrust.org/cgi/pt?id=uc1.32106009584282",
+  "edition": "1956"
+ },
+ "method": "word-counts",
+ "auto": true,
+ "role": "page",
+ "label": null,
+ "words": 89790,
+ "sentences": 4748,
+ "pages": 304,
+ "hours_silent": 6.0,
+ "hours_aloud": 10.0,
+ "difficulty": {
+  "fk_grade": 8.2,
+  "words_per_sentence": 18.9,
+  "median_sentence": null,
+  "long_sentence_share": null,
+  "syllables_per_word": 1.39
+ },
+ "dialogue_share": null,
+ "generated": "2026-12-10",
+ "vocabulary": {
+  "unique_words": 9412,
+  "ttr_1000": 0.45,
+  "rare_share": 0.0389,
+  "distinctive": [
+   {
+    "w": "rooters",
+    "n": 8
+   },
+   {
+    "w": "newspapermen",
+    "n": 9
+   },
+   {
+    "w": "pugilist",
+    "n": 8
+   },
+   {
+    "w": "featherweight",
+    "n": 24
+   },
+   {
+    "w": "ringside",
+    "n": 27
+   },
+   {
+    "w": "jabbing",
+    "n": 11
+   },
+   {
+    "w": "coves",
+    "n": 12
+   },
+   {
+    "w": "uppercut",
+    "n": 13
+   },
+   {
+    "w": "preliminaries",
+    "n": 15
+   },
+   {
+    "w": "heavyweights",
+    "n": 13
+   },
+   {
+    "w": "welterweight",
+    "n": 16
+   },
+   {
+    "w": "knockdown",
+    "n": 13
+   },
+   {
+    "w": "middleweight",
+    "n": 22
+   },
+   {
+    "w": "sparring",
+    "n": 24
+   },
+   {
+    "w": "heavyweight",
+    "n": 75
+   },
+   {
+    "w": "boxers",
+    "n": 43
+   },
+   {
+    "w": "jabs",
+    "n": 11
+   },
+   {
+    "w": "bouts",
+    "n": 23
+   },
+   {
+    "w": "matchmaker",
+    "n": 8
+   },
+   {
+    "w": "gymnasium",
+    "n": 20
+   },
+   {
+    "w": "boxer",
+    "n": 61
+   },
+   {
+    "w": "punches",
+    "n": 46
+   },
+   {
+    "w": "boxed",
+    "n": 20
+   },
+   {
+    "w": "bout",
+    "n": 93
+   }
+  ],
+  "words_to_know": [
+   {
+    "w": "ringside",
+    "n": 27
+   },
+   {
+    "w": "sparring",
+    "n": 24
+   },
+   {
+    "w": "featherweight",
+    "n": 24
+   },
+   {
+    "w": "bouts",
+    "n": 23
+   },
+   {
+    "w": "middleweight",
+    "n": 22
+   },
+   {
+    "w": "gymnasium",
+    "n": 20
+   },
+   {
+    "w": "welterweight",
+    "n": 16
+   },
+   {
+    "w": "preliminaries",
+    "n": 15
+   },
+   {
+    "w": "uppercut",
+    "n": 13
+   },
+   {
+    "w": "knockdown",
+    "n": 13
+   },
+   {
+    "w": "heavyweights",
+    "n": 13
+   },
+   {
+    "w": "coves",
+    "n": 12
+   },
+   {
+    "w": "jabbing",
+    "n": 11
+   },
+   {
+    "w": "skillful",
+    "n": 8
+   },
+   {
+    "w": "pugilist",
+    "n": 8
+   },
+   {
+    "w": "matchmaker",
+    "n": 8
+   },
+   {
+    "w": "puncher",
+    "n": 7
+   },
+   {
+    "w": "handlers",
+    "n": 7
+   },
+   {
+    "w": "binoculars",
+    "n": 7
+   },
+   {
+    "w": "typewriter",
+    "n": 6
+   },
+   {
+    "w": "thirties",
+    "n": 6
+   },
+   {
+    "w": "semifinal",
+    "n": 6
+   },
+   {
+    "w": "habitual",
+    "n": 6
+   },
+   {
+    "w": "crowding",
+    "n": 6
+   },
+   {
+    "w": "crouch",
+    "n": 6
+   },
+   {
+    "w": "clinches",
+    "n": 6
+   },
+   {
+    "w": "brisk",
+    "n": 6
+   },
+   {
+    "w": "aisles",
+    "n": 6
+   },
+   {
+    "w": "ventured",
+    "n": 5
+   },
+   {
+    "w": "ushers",
+    "n": 5
+   }
+  ]
+ },
+ "arc": {
+  "points": [
+   1.089,
+   0.747,
+   0.471,
+   0.137,
+   0.008,
+   -0.325,
+   -0.384,
+   -0.384,
+   -0.366,
+   -0.44,
+   -0.32,
+   -0.242,
+   -0.079,
+   -0.135,
+   -0.345,
+   -0.619,
+   -0.799,
+   -0.82,
+   -0.681,
+   -0.672,
+   -0.464,
+   -0.145,
+   0.094,
+   0.251,
+   0.374,
+   0.582,
+   0.69,
+   0.56,
+   0.572,
+   0.314,
+   -0.081,
+   -0.174,
+   -0.178,
+   -0.107,
+   -0.186,
+   -0.204,
+   0.003,
+   0.041,
+   0.263,
+   0.605,
+   0.685,
+   0.698,
+   0.564,
+   0.452,
+   0.231,
+   -0.144,
+   -0.44,
+   -0.734,
+   -1.205,
+   -1.536,
+   -1.722,
+   -1.767,
+   -1.928,
+   -2.01,
+   -1.917,
+   -1.788,
+   -1.701,
+   -1.431,
+   -1.075,
+   -0.848,
+   -0.609,
+   -0.172,
+   0.083,
+   0.186,
+   0.194,
+   0.204,
+   0.016,
+   -0.254,
+   -0.489,
+   -0.786,
+   -1.026,
+   -1.05,
+   -1.089,
+   -1.015,
+   -0.994,
+   -0.796,
+   -0.607,
+   -0.371,
+   -0.097,
+   0.031,
+   -0.004,
+   0.155,
+   0.348,
+   0.675,
+   1.008,
+   1.373,
+   1.611,
+   1.842,
+   2.076,
+   2.426,
+   2.547,
+   2.493,
+   2.299,
+   2.032,
+   1.645,
+   1.424,
+   1.266,
+   1.077,
+   0.778,
+   0.535
+  ],
+  "chapter_marks": [],
+  "method": "VADER word sentiment on each page's word counts (no text), 100 equal slices, smoothed, z-scored"
+ },
+ "cast": {
+  "nodes": [
+   {
+    "id": "Marciano",
+    "mentions": 246,
+    "first_chapter": 1,
+    "by_chapter": [
+     14,
+     35,
+     22,
+     60,
+     43,
+     12,
+     2,
+     6,
+     3,
+     49
+    ]
+   },
+   {
+    "id": "Moore",
+    "mentions": 159,
+    "first_chapter": 1,
+    "by_chapter": [
+     3,
+     0,
+     3,
+     0,
+     0,
+     0,
+     73,
+     16,
+     3,
+     61
+    ]
+   },
+   {
+    "id": "Louis",
+    "mentions": 148,
+    "first_chapter": 1,
+    "by_chapter": [
+     56,
+     71,
+     6,
+     4,
+     3,
+     0,
+     5,
+     0,
+     2,
+     1
+    ]
+   },
+   {
+    "id": "Walcott",
+    "mentions": 96,
+    "first_chapter": 1,
+    "by_chapter": [
+     5,
+     4,
+     19,
+     61,
+     1,
+     0,
+     5,
+     0,
+     0,
+     1
+    ]
+   },
+   {
+    "id": "Robinson",
+    "mentions": 84,
+    "first_chapter": 1,
+    "by_chapter": [
+     2,
+     34,
+     43,
+     0,
+     3,
+     1,
+     0,
+     1,
+     0,
+     0
+    ]
+   },
+   {
+    "id": "Joe",
+    "mentions": 83,
+    "first_chapter": 1,
+    "by_chapter": [
+     15,
+     15,
+     5,
+     19,
+     4,
+     1,
+     3,
+     16,
+     3,
+     2
+    ]
+   },
+   {
+    "id": "Garden",
+    "mentions": 83,
+    "first_chapter": 1,
+    "by_chapter": [
+     15,
+     3,
+     1,
+     0,
+     12,
+     16,
+     14,
+     13,
+     8,
+     1
+    ]
+   },
+   {
+    "id": "Charles",
+    "mentions": 80,
+    "first_chapter": 1,
+    "by_chapter": [
+     4,
+     2,
+     0,
+     24,
+     46,
+     2,
+     2,
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "id": "Rocky",
+    "mentions": 77,
+    "first_chapter": 1,
+    "by_chapter": [
+     2,
+     10,
+     16,
+     16,
+     14,
+     2,
+     0,
+     1,
+     2,
+     14
+    ]
+   },
+   {
+    "id": "Saddler",
+    "mentions": 75,
+    "first_chapter": 1,
+    "by_chapter": [
+     2,
+     0,
+     0,
+     0,
+     0,
+     1,
+     9,
+     41,
+     19,
+     3
+    ]
+   },
+   {
+    "id": "Whitey",
+    "mentions": 72,
+    "first_chapter": 5,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     0,
+     8,
+     42,
+     12,
+     0,
+     8,
+     2
+    ]
+   },
+   {
+    "id": "Egan",
+    "mentions": 70,
+    "first_chapter": 1,
+    "by_chapter": [
+     20,
+     4,
+     2,
+     10,
+     6,
+     4,
+     1,
+     4,
+     4,
+     15
+    ]
+   }
+  ],
+  "edges": [
+   {
+    "a": "Marciano",
+    "b": "Rocky",
+    "w": 40
+   },
+   {
+    "a": "Marciano",
+    "b": "Walcott",
+    "w": 29
+   },
+   {
+    "a": "Joe",
+    "b": "Walcott",
+    "w": 27
+   },
+   {
+    "a": "Joe",
+    "b": "Marciano",
+    "w": 27
+   },
+   {
+    "a": "Louis",
+    "b": "Marciano",
+    "w": 26
+   },
+   {
+    "a": "Joe",
+    "b": "Louis",
+    "w": 25
+   },
+   {
+    "a": "Charles",
+    "b": "Marciano",
+    "w": 23
+   },
+   {
+    "a": "Rocky",
+    "b": "Walcott",
+    "w": 21
+   },
+   {
+    "a": "Marciano",
+    "b": "Moore",
+    "w": 20
+   },
+   {
+    "a": "Joe",
+    "b": "Rocky",
+    "w": 18
+   },
+   {
+    "a": "Louis",
+    "b": "Walcott",
+    "w": 16
+   },
+   {
+    "a": "Egan",
+    "b": "Marciano",
+    "w": 15
+   },
+   {
+    "a": "Louis",
+    "b": "Rocky",
+    "w": 14
+   },
+   {
+    "a": "Garden",
+    "b": "Marciano",
+    "w": 14
+   },
+   {
+    "a": "Moore",
+    "b": "Saddler",
+    "w": 12
+   },
+   {
+    "a": "Garden",
+    "b": "Whitey",
+    "w": 12
+   },
+   {
+    "a": "Charles",
+    "b": "Louis",
+    "w": 10
+   },
+   {
+    "a": "Egan",
+    "b": "Moore",
+    "w": 10
+   },
+   {
+    "a": "Charles",
+    "b": "Rocky",
+    "w": 10
+   },
+   {
+    "a": "Garden",
+    "b": "Joe",
+    "w": 10
+   },
+   {
+    "a": "Garden",
+    "b": "Louis",
+    "w": 9
+   },
+   {
+    "a": "Marciano",
+    "b": "Robinson",
+    "w": 8
+   },
+   {
+    "a": "Charles",
+    "b": "Joe",
+    "w": 8
+   },
+   {
+    "a": "Marciano",
+    "b": "Whitey",
+    "w": 8
+   },
+   {
+    "a": "Garden",
+    "b": "Moore",
+    "w": 8
+   },
+   {
+    "a": "Garden",
+    "b": "Rocky",
+    "w": 7
+   },
+   {
+    "a": "Egan",
+    "b": "Rocky",
+    "w": 7
+   },
+   {
+    "a": "Charles",
+    "b": "Walcott",
+    "w": 6
+   },
+   {
+    "a": "Joe",
+    "b": "Robinson",
+    "w": 6
+   },
+   {
+    "a": "Charles",
+    "b": "Garden",
+    "w": 6
+   },
+   {
+    "a": "Garden",
+    "b": "Saddler",
+    "w": 6
+   },
+   {
+    "a": "Louis",
+    "b": "Moore",
+    "w": 5
+   },
+   {
+    "a": "Moore",
+    "b": "Walcott",
+    "w": 5
+   },
+   {
+    "a": "Joe",
+    "b": "Moore",
+    "w": 5
+   },
+   {
+    "a": "Robinson",
+    "b": "Walcott",
+    "w": 5
+   },
+   {
+    "a": "Robinson",
+    "b": "Rocky",
+    "w": 5
+   },
+   {
+    "a": "Egan",
+    "b": "Robinson",
+    "w": 5
+   },
+   {
+    "a": "Moore",
+    "b": "Rocky",
+    "w": 5
+   },
+   {
+    "a": "Egan",
+    "b": "Louis",
+    "w": 4
+   },
+   {
+    "a": "Egan",
+    "b": "Joe",
+    "w": 4
+   },
+   {
+    "a": "Egan",
+    "b": "Garden",
+    "w": 4
+   },
+   {
+    "a": "Louis",
+    "b": "Robinson",
+    "w": 4
+   },
+   {
+    "a": "Garden",
+    "b": "Walcott",
+    "w": 4
+   },
+   {
+    "a": "Egan",
+    "b": "Walcott",
+    "w": 3
+   },
+   {
+    "a": "Egan",
+    "b": "Saddler",
+    "w": 3
+   },
+   {
+    "a": "Garden",
+    "b": "Robinson",
+    "w": 3
+   },
+   {
+    "a": "Rocky",
+    "b": "Whitey",
+    "w": 3
+   },
+   {
+    "a": "Moore",
+    "b": "Whitey",
+    "w": 3
+   }
+  ],
+  "slices": 10,
+  "method": "The most-named proper nouns in HathiTrust's per-page word counts (can include places). Two are linked when named on the same page 3+ times. Columns are tenths of the book."
+ }
+}

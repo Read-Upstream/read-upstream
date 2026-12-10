@@ -1,0 +1,626 @@
+{
+ "slug": "an-anthropologist-on-mars",
+ "source": {
+  "name": "HathiTrust",
+  "id": "ien.35556027351246",
+  "title": "An anthropologist on Mars : seven paradoxical tales /",
+  "url": "https://babel.hathitrust.org/cgi/pt?id=ien.35556027351246",
+  "edition": "1996"
+ },
+ "method": "word-counts",
+ "auto": true,
+ "role": "page",
+ "label": null,
+ "words": 113038,
+ "sentences": 5357,
+ "pages": 500,
+ "hours_silent": 7.5,
+ "hours_aloud": 12.6,
+ "difficulty": {
+  "fk_grade": 10.7,
+  "words_per_sentence": 21.1,
+  "median_sentence": null,
+  "long_sentence_share": null,
+  "syllables_per_word": 1.53
+ },
+ "dialogue_share": null,
+ "generated": "2026-12-10",
+ "vocabulary": {
+  "unique_words": 11126,
+  "ttr_1000": 0.45,
+  "rare_share": 0.0364,
+  "distinctive": [
+   {
+    "w": "achromatopsia",
+    "n": 34
+   },
+   {
+    "w": "colorblindness",
+    "n": 14
+   },
+   {
+    "w": "diencephalon",
+    "n": 8
+   },
+   {
+    "w": "savants",
+    "n": 34
+   },
+   {
+    "w": "agnosia",
+    "n": 8
+   },
+   {
+    "w": "savant",
+    "n": 47
+   },
+   {
+    "w": "fixations",
+    "n": 9
+   },
+   {
+    "w": "tics",
+    "n": 33
+   },
+   {
+    "w": "colorblind",
+    "n": 17
+   },
+   {
+    "w": "convulsive",
+    "n": 10
+   },
+   {
+    "w": "retinas",
+    "n": 13
+   },
+   {
+    "w": "autistic",
+    "n": 154
+   },
+   {
+    "w": "compulsions",
+    "n": 10
+   },
+   {
+    "w": "perceptual",
+    "n": 32
+   },
+   {
+    "w": "minutely",
+    "n": 9
+   },
+   {
+    "w": "reminiscence",
+    "n": 13
+   },
+   {
+    "w": "neurologists",
+    "n": 11
+   },
+   {
+    "w": "constancy",
+    "n": 8
+   },
+   {
+    "w": "prodigious",
+    "n": 19
+   },
+   {
+    "w": "syndromes",
+    "n": 16
+   },
+   {
+    "w": "lobe",
+    "n": 42
+   },
+   {
+    "w": "cataracts",
+    "n": 11
+   },
+   {
+    "w": "lobes",
+    "n": 24
+   },
+   {
+    "w": "frontal",
+    "n": 48
+   }
+  ],
+  "words_to_know": [
+   {
+    "w": "savant",
+    "n": 47
+   },
+   {
+    "w": "savants",
+    "n": 34
+   },
+   {
+    "w": "perceptual",
+    "n": 32
+   },
+   {
+    "w": "lobes",
+    "n": 24
+   },
+   {
+    "w": "prodigious",
+    "n": 19
+   },
+   {
+    "w": "neurologist",
+    "n": 17
+   },
+   {
+    "w": "colorblind",
+    "n": 17
+   },
+   {
+    "w": "wavelengths",
+    "n": 16
+   },
+   {
+    "w": "syndromes",
+    "n": 16
+   },
+   {
+    "w": "tactile",
+    "n": 15
+   },
+   {
+    "w": "retinal",
+    "n": 14
+   },
+   {
+    "w": "anthropologist",
+    "n": 14
+   },
+   {
+    "w": "retinas",
+    "n": 13
+   },
+   {
+    "w": "reminiscence",
+    "n": 13
+   },
+   {
+    "w": "sensibility",
+    "n": 11
+   },
+   {
+    "w": "puzzled",
+    "n": 11
+   },
+   {
+    "w": "neurologists",
+    "n": 11
+   },
+   {
+    "w": "cataracts",
+    "n": 11
+   },
+   {
+    "w": "auditory",
+    "n": 11
+   },
+   {
+    "w": "unintelligible",
+    "n": 10
+   },
+   {
+    "w": "tonal",
+    "n": 10
+   },
+   {
+    "w": "swami",
+    "n": 10
+   },
+   {
+    "w": "sensations",
+    "n": 10
+   },
+   {
+    "w": "phoned",
+    "n": 10
+   },
+   {
+    "w": "convulsive",
+    "n": 10
+   },
+   {
+    "w": "compulsions",
+    "n": 10
+   },
+   {
+    "w": "bandages",
+    "n": 10
+   },
+   {
+    "w": "neurology",
+    "n": 9
+   },
+   {
+    "w": "minutely",
+    "n": 9
+   },
+   {
+    "w": "fixations",
+    "n": 9
+   }
+  ]
+ },
+ "arc": {
+  "points": [
+   -0.051,
+   -0.199,
+   -0.354,
+   -0.486,
+   -0.565,
+   -0.757,
+   -0.901,
+   -1.001,
+   -1.126,
+   -1.253,
+   -1.305,
+   -1.316,
+   -1.321,
+   -1.363,
+   -1.401,
+   -1.441,
+   -1.426,
+   -1.378,
+   -1.28,
+   -1.166,
+   -1.053,
+   -0.87,
+   -0.643,
+   -0.398,
+   -0.147,
+   0.053,
+   0.195,
+   0.218,
+   0.241,
+   0.318,
+   0.259,
+   0.111,
+   -0.046,
+   -0.26,
+   -0.534,
+   -0.739,
+   -0.861,
+   -0.997,
+   -1.205,
+   -1.301,
+   -1.291,
+   -1.281,
+   -1.188,
+   -1.02,
+   -0.882,
+   -0.737,
+   -0.613,
+   -0.458,
+   -0.32,
+   -0.198,
+   -0.11,
+   0.004,
+   0.132,
+   0.309,
+   0.476,
+   0.724,
+   0.952,
+   1.175,
+   1.343,
+   1.619,
+   1.823,
+   2.004,
+   2.059,
+   2.096,
+   1.983,
+   1.877,
+   1.748,
+   1.636,
+   1.365,
+   1.086,
+   0.796,
+   0.611,
+   0.445,
+   0.401,
+   0.341,
+   0.317,
+   0.26,
+   0.297,
+   0.328,
+   0.329,
+   0.288,
+   0.202,
+   0.084,
+   -0.057,
+   -0.275,
+   -0.41,
+   -0.538,
+   -0.621,
+   -0.613,
+   -0.514,
+   -0.33,
+   -0.12,
+   0.186,
+   0.585,
+   0.932,
+   1.29,
+   1.518,
+   1.733,
+   1.908,
+   2.061
+  ],
+  "chapter_marks": [],
+  "method": "VADER word sentiment on each page's word counts (no text), 100 equal slices, smoothed, z-scored"
+ },
+ "cast": {
+  "nodes": [
+   {
+    "id": "Stephen",
+    "mentions": 260,
+    "first_chapter": 1,
+    "by_chapter": [
+     3,
+     0,
+     0,
+     0,
+     2,
+     95,
+     149,
+     0,
+     2,
+     9
+    ]
+   },
+   {
+    "id": "Virgil",
+    "mentions": 151,
+    "first_chapter": 1,
+    "by_chapter": [
+     2,
+     0,
+     0,
+     108,
+     33,
+     0,
+     0,
+     0,
+     0,
+     8
+    ]
+   },
+   {
+    "id": "Greg",
+    "mentions": 134,
+    "first_chapter": 1,
+    "by_chapter": [
+     1,
+     85,
+     38,
+     0,
+     0,
+     0,
+     0,
+     0,
+     9,
+     1
+    ]
+   },
+   {
+    "id": "Pontito",
+    "mentions": 125,
+    "first_chapter": 5,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     0,
+     70,
+     55,
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "id": "Franco",
+    "mentions": 122,
+    "first_chapter": 1,
+    "by_chapter": [
+     1,
+     0,
+     0,
+     0,
+     70,
+     47,
+     0,
+     0,
+     0,
+     4
+    ]
+   },
+   {
+    "id": "Bennett",
+    "mentions": 92,
+    "first_chapter": 1,
+    "by_chapter": [
+     1,
+     0,
+     82,
+     7,
+     0,
+     0,
+     0,
+     0,
+     1,
+     1
+    ]
+   },
+   {
+    "id": "Tourette",
+    "mentions": 91,
+    "first_chapter": 1,
+    "by_chapter": [
+     3,
+     0,
+     55,
+     2,
+     0,
+     0,
+     3,
+     2,
+     8,
+     18
+    ]
+   },
+   {
+    "id": "Amy",
+    "mentions": 51,
+    "first_chapter": 4,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     37,
+     14,
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "id": "Margaret",
+    "mentions": 48,
+    "first_chapter": 1,
+    "by_chapter": [
+     1,
+     0,
+     0,
+     0,
+     0,
+     16,
+     30,
+     0,
+     0,
+     1
+    ]
+   },
+   {
+    "id": "Chris",
+    "mentions": 35,
+    "first_chapter": 1,
+    "by_chapter": [
+     2,
+     0,
+     0,
+     0,
+     0,
+     30,
+     2,
+     0,
+     0,
+     1
+    ]
+   },
+   {
+    "id": "Gregory",
+    "mentions": 30,
+    "first_chapter": 1,
+    "by_chapter": [
+     1,
+     0,
+     0,
+     16,
+     1,
+     0,
+     0,
+     0,
+     0,
+     12
+    ]
+   },
+   {
+    "id": "Asperger",
+    "mentions": 30,
+    "first_chapter": 6,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     5,
+     3,
+     14,
+     2,
+     6
+    ]
+   }
+  ],
+  "edges": [
+   {
+    "a": "Franco",
+    "b": "Pontito",
+    "w": 34
+   },
+   {
+    "a": "Amy",
+    "b": "Virgil",
+    "w": 31
+   },
+   {
+    "a": "Margaret",
+    "b": "Stephen",
+    "w": 24
+   },
+   {
+    "a": "Bennett",
+    "b": "Tourette",
+    "w": 23
+   },
+   {
+    "a": "Chris",
+    "b": "Stephen",
+    "w": 14
+   },
+   {
+    "a": "Gregory",
+    "b": "Virgil",
+    "w": 11
+   },
+   {
+    "a": "Franco",
+    "b": "Stephen",
+    "w": 3
+   },
+   {
+    "a": "Chris",
+    "b": "Margaret",
+    "w": 3
+   },
+   {
+    "a": "Amy",
+    "b": "Gregory",
+    "w": 3
+   },
+   {
+    "a": "Asperger",
+    "b": "Stephen",
+    "w": 3
+   },
+   {
+    "a": "Stephen",
+    "b": "Tourette",
+    "w": 3
+   }
+  ],
+  "slices": 10,
+  "method": "The most-named proper nouns in HathiTrust's per-page word counts (can include places). Two are linked when named on the same page 3+ times. Columns are tenths of the book."
+ }
+}

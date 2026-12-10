@@ -1,0 +1,836 @@
+{
+ "slug": "on-the-road",
+ "source": {
+  "name": "HathiTrust",
+  "id": "mdp.49015001345595",
+  "title": "On the road /",
+  "url": "https://babel.hathitrust.org/cgi/pt?id=mdp.49015001345595",
+  "edition": "1957"
+ },
+ "method": "word-counts",
+ "auto": true,
+ "role": "page",
+ "label": null,
+ "words": 116824,
+ "sentences": 7919,
+ "pages": 252,
+ "hours_silent": 7.8,
+ "hours_aloud": 13.0,
+ "difficulty": {
+  "fk_grade": 5.5,
+  "words_per_sentence": 14.8,
+  "median_sentence": null,
+  "long_sentence_share": null,
+  "syllables_per_word": 1.3
+ },
+ "dialogue_share": null,
+ "generated": "2026-12-10",
+ "vocabulary": {
+  "unique_words": 9237,
+  "ttr_1000": 0.429,
+  "rare_share": 0.0349,
+  "distinctive": [
+   {
+    "w": "tenorman",
+    "n": 18
+   },
+   {
+    "w": "yass",
+    "n": 20
+   },
+   {
+    "w": "jalopy",
+    "n": 8
+   },
+   {
+    "w": "gurls",
+    "n": 8
+   },
+   {
+    "w": "hobos",
+    "n": 8
+   },
+   {
+    "w": "roared",
+    "n": 40
+   },
+   {
+    "w": "sullen",
+    "n": 17
+   },
+   {
+    "w": "rickety",
+    "n": 15
+   },
+   {
+    "w": "shuddered",
+    "n": 9
+   },
+   {
+    "w": "howled",
+    "n": 8
+   },
+   {
+    "w": "shacks",
+    "n": 13
+   },
+   {
+    "w": "zoomed",
+    "n": 17
+   },
+   {
+    "w": "mambo",
+    "n": 14
+   },
+   {
+    "w": "bashful",
+    "n": 8
+   },
+   {
+    "w": "leaped",
+    "n": 13
+   },
+   {
+    "w": "roadhouse",
+    "n": 10
+   },
+   {
+    "w": "saloons",
+    "n": 9
+   },
+   {
+    "w": "mournful",
+    "n": 10
+   },
+   {
+    "w": "ragged",
+    "n": 27
+   },
+   {
+    "w": "sprawled",
+    "n": 8
+   },
+   {
+    "w": "drowsy",
+    "n": 10
+   },
+   {
+    "w": "moaned",
+    "n": 9
+   },
+   {
+    "w": "leaned",
+    "n": 32
+   },
+   {
+    "w": "innumerable",
+    "n": 13
+   }
+  ],
+  "words_to_know": [
+   {
+    "w": "roared",
+    "n": 40
+   },
+   {
+    "w": "ragged",
+    "n": 27
+   },
+   {
+    "w": "zoomed",
+    "n": 17
+   },
+   {
+    "w": "sullen",
+    "n": 17
+   },
+   {
+    "w": "staggered",
+    "n": 15
+   },
+   {
+    "w": "rickety",
+    "n": 15
+   },
+   {
+    "w": "mambo",
+    "n": 14
+   },
+   {
+    "w": "shacks",
+    "n": 13
+   },
+   {
+    "w": "leaped",
+    "n": 13
+   },
+   {
+    "w": "innumerable",
+    "n": 13
+   },
+   {
+    "w": "alleys",
+    "n": 11
+   },
+   {
+    "w": "roadhouse",
+    "n": 10
+   },
+   {
+    "w": "mournful",
+    "n": 10
+   },
+   {
+    "w": "madman",
+    "n": 10
+   },
+   {
+    "w": "drowsy",
+    "n": 10
+   },
+   {
+    "w": "sighed",
+    "n": 9
+   },
+   {
+    "w": "shuddered",
+    "n": 9
+   },
+   {
+    "w": "saloons",
+    "n": 9
+   },
+   {
+    "w": "moaned",
+    "n": 9
+   },
+   {
+    "w": "amazement",
+    "n": 9
+   },
+   {
+    "w": "thirties",
+    "n": 8
+   },
+   {
+    "w": "sprawled",
+    "n": 8
+   },
+   {
+    "w": "nightfall",
+    "n": 8
+   },
+   {
+    "w": "jukebox",
+    "n": 8
+   },
+   {
+    "w": "howled",
+    "n": 8
+   },
+   {
+    "w": "hobos",
+    "n": 8
+   },
+   {
+    "w": "giggled",
+    "n": 8
+   },
+   {
+    "w": "frantically",
+    "n": 8
+   },
+   {
+    "w": "bashful",
+    "n": 8
+   },
+   {
+    "w": "whorehouse",
+    "n": 7
+   }
+  ]
+ },
+ "arc": {
+  "points": [
+   1.329,
+   1.348,
+   1.338,
+   1.345,
+   1.396,
+   1.618,
+   1.693,
+   1.806,
+   1.938,
+   1.969,
+   2.021,
+   2.162,
+   2.184,
+   2.056,
+   1.68,
+   1.335,
+   0.997,
+   0.613,
+   0.34,
+   0.018,
+   -0.449,
+   -0.713,
+   -0.743,
+   -0.581,
+   -0.327,
+   -0.133,
+   -0.019,
+   0.028,
+   0.131,
+   0.331,
+   0.409,
+   0.286,
+   0.151,
+   -0.036,
+   -0.129,
+   -0.104,
+   0.004,
+   0.122,
+   0.12,
+   0.151,
+   0.269,
+   0.302,
+   0.278,
+   0.184,
+   0.112,
+   -0.022,
+   -0.176,
+   -0.176,
+   -0.206,
+   -0.264,
+   -0.234,
+   -0.213,
+   -0.161,
+   -0.14,
+   -0.141,
+   -0.223,
+   -0.329,
+   -0.384,
+   -0.401,
+   -0.548,
+   -0.617,
+   -0.705,
+   -0.828,
+   -0.955,
+   -0.99,
+   -1.087,
+   -1.228,
+   -1.444,
+   -1.616,
+   -1.776,
+   -1.887,
+   -1.977,
+   -1.885,
+   -1.759,
+   -1.715,
+   -1.653,
+   -1.455,
+   -1.123,
+   -0.824,
+   -0.578,
+   -0.287,
+   -0.211,
+   -0.176,
+   0.136,
+   0.519,
+   0.753,
+   0.822,
+   0.787,
+   0.805,
+   0.71,
+   0.699,
+   0.676,
+   0.433,
+   0.027,
+   -0.339,
+   -0.651,
+   -0.738,
+   -0.898,
+   -1.004,
+   -1.171
+  ],
+  "chapter_marks": [],
+  "method": "VADER word sentiment on each page's word counts (no text), 100 equal slices, smoothed, z-scored"
+ },
+ "cast": {
+  "nodes": [
+   {
+    "id": "Dean",
+    "mentions": 830,
+    "first_chapter": 1,
+    "by_chapter": [
+     42,
+     70,
+     2,
+     79,
+     104,
+     95,
+     119,
+     123,
+     96,
+     100
+    ]
+   },
+   {
+    "id": "Denver",
+    "mentions": 154,
+    "first_chapter": 1,
+    "by_chapter": [
+     23,
+     51,
+     2,
+     7,
+     1,
+     7,
+     15,
+     19,
+     26,
+     3
+    ]
+   },
+   {
+    "id": "Marylou",
+    "mentions": 139,
+    "first_chapter": 1,
+    "by_chapter": [
+     10,
+     9,
+     1,
+     23,
+     42,
+     46,
+     2,
+     3,
+     3,
+     0
+    ]
+   },
+   {
+    "id": "Sal",
+    "mentions": 119,
+    "first_chapter": 2,
+    "by_chapter": [
+     0,
+     19,
+     7,
+     10,
+     8,
+     11,
+     12,
+     15,
+     21,
+     16
+    ]
+   },
+   {
+    "id": "York",
+    "mentions": 112,
+    "first_chapter": 1,
+    "by_chapter": [
+     18,
+     4,
+     11,
+     28,
+     11,
+     5,
+     7,
+     9,
+     14,
+     5
+    ]
+   },
+   {
+    "id": "Remi",
+    "mentions": 103,
+    "first_chapter": 1,
+    "by_chapter": [
+     2,
+     23,
+     68,
+     0,
+     0,
+     0,
+     3,
+     0,
+     0,
+     7
+    ]
+   },
+   {
+    "id": "Carlo",
+    "mentions": 89,
+    "first_chapter": 1,
+    "by_chapter": [
+     14,
+     42,
+     1,
+     13,
+     10,
+     3,
+     2,
+     1,
+     3,
+     0
+    ]
+   },
+   {
+    "id": "Terry",
+    "mentions": 78,
+    "first_chapter": 3,
+    "by_chapter": [
+     0,
+     0,
+     38,
+     37,
+     0,
+     2,
+     0,
+     0,
+     1,
+     0
+    ]
+   },
+   {
+    "id": "Stan",
+    "mentions": 73,
+    "first_chapter": 9,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     52,
+     21
+    ]
+   },
+   {
+    "id": "Dunkel",
+    "mentions": 68,
+    "first_chapter": 1,
+    "by_chapter": [
+     1,
+     2,
+     0,
+     18,
+     22,
+     6,
+     7,
+     0,
+     12,
+     0
+    ]
+   },
+   {
+    "id": "San",
+    "mentions": 67,
+    "first_chapter": 1,
+    "by_chapter": [
+     3,
+     6,
+     13,
+     8,
+     3,
+     17,
+     3,
+     0,
+     10,
+     4
+    ]
+   },
+   {
+    "id": "Frisco",
+    "mentions": 63,
+    "first_chapter": 2,
+    "by_chapter": [
+     0,
+     11,
+     7,
+     3,
+     2,
+     18,
+     13,
+     1,
+     7,
+     1
+    ]
+   }
+  ],
+  "edges": [
+   {
+    "a": "Dean",
+    "b": "Sal",
+    "w": 70
+   },
+   {
+    "a": "Dean",
+    "b": "Denver",
+    "w": 67
+   },
+   {
+    "a": "Dean",
+    "b": "Marylou",
+    "w": 58
+   },
+   {
+    "a": "Dean",
+    "b": "York",
+    "w": 50
+   },
+   {
+    "a": "Carlo",
+    "b": "Dean",
+    "w": 41
+   },
+   {
+    "a": "Dean",
+    "b": "Dunkel",
+    "w": 40
+   },
+   {
+    "a": "Dean",
+    "b": "Frisco",
+    "w": 33
+   },
+   {
+    "a": "Dean",
+    "b": "Stan",
+    "w": 32
+   },
+   {
+    "a": "Dean",
+    "b": "San",
+    "w": 31
+   },
+   {
+    "a": "Denver",
+    "b": "Sal",
+    "w": 30
+   },
+   {
+    "a": "Dunkel",
+    "b": "Marylou",
+    "w": 23
+   },
+   {
+    "a": "Sal",
+    "b": "York",
+    "w": 22
+   },
+   {
+    "a": "Carlo",
+    "b": "Denver",
+    "w": 21
+   },
+   {
+    "a": "Marylou",
+    "b": "Sal",
+    "w": 21
+   },
+   {
+    "a": "Marylou",
+    "b": "York",
+    "w": 20
+   },
+   {
+    "a": "Carlo",
+    "b": "Marylou",
+    "w": 19
+   },
+   {
+    "a": "Denver",
+    "b": "York",
+    "w": 19
+   },
+   {
+    "a": "Denver",
+    "b": "Dunkel",
+    "w": 19
+   },
+   {
+    "a": "Sal",
+    "b": "San",
+    "w": 19
+   },
+   {
+    "a": "Denver",
+    "b": "Marylou",
+    "w": 18
+   },
+   {
+    "a": "Carlo",
+    "b": "Sal",
+    "w": 17
+   },
+   {
+    "a": "Carlo",
+    "b": "York",
+    "w": 16
+   },
+   {
+    "a": "Marylou",
+    "b": "San",
+    "w": 16
+   },
+   {
+    "a": "Frisco",
+    "b": "Marylou",
+    "w": 15
+   },
+   {
+    "a": "Sal",
+    "b": "Stan",
+    "w": 15
+   },
+   {
+    "a": "Dunkel",
+    "b": "York",
+    "w": 14
+   },
+   {
+    "a": "Carlo",
+    "b": "Dunkel",
+    "w": 14
+   },
+   {
+    "a": "Denver",
+    "b": "San",
+    "w": 14
+   },
+   {
+    "a": "Dunkel",
+    "b": "Sal",
+    "w": 14
+   },
+   {
+    "a": "San",
+    "b": "York",
+    "w": 13
+   },
+   {
+    "a": "Remi",
+    "b": "San",
+    "w": 12
+   },
+   {
+    "a": "Denver",
+    "b": "Frisco",
+    "w": 12
+   },
+   {
+    "a": "Frisco",
+    "b": "San",
+    "w": 12
+   },
+   {
+    "a": "Denver",
+    "b": "Stan",
+    "w": 12
+   },
+   {
+    "a": "Dunkel",
+    "b": "Frisco",
+    "w": 11
+   },
+   {
+    "a": "Frisco",
+    "b": "York",
+    "w": 11
+   },
+   {
+    "a": "Frisco",
+    "b": "Sal",
+    "w": 11
+   },
+   {
+    "a": "Carlo",
+    "b": "San",
+    "w": 10
+   },
+   {
+    "a": "Carlo",
+    "b": "Frisco",
+    "w": 10
+   },
+   {
+    "a": "Frisco",
+    "b": "Remi",
+    "w": 9
+   },
+   {
+    "a": "Dean",
+    "b": "Remi",
+    "w": 8
+   },
+   {
+    "a": "Remi",
+    "b": "Sal",
+    "w": 8
+   },
+   {
+    "a": "Dunkel",
+    "b": "San",
+    "w": 8
+   },
+   {
+    "a": "Terry",
+    "b": "York",
+    "w": 7
+   },
+   {
+    "a": "Remi",
+    "b": "York",
+    "w": 6
+   },
+   {
+    "a": "Denver",
+    "b": "Remi",
+    "w": 5
+   },
+   {
+    "a": "Dean",
+    "b": "Terry",
+    "w": 5
+   },
+   {
+    "a": "Stan",
+    "b": "York",
+    "w": 4
+   },
+   {
+    "a": "Dunkel",
+    "b": "Stan",
+    "w": 4
+   },
+   {
+    "a": "Carlo",
+    "b": "Remi",
+    "w": 3
+   },
+   {
+    "a": "Frisco",
+    "b": "Terry",
+    "w": 3
+   },
+   {
+    "a": "San",
+    "b": "Terry",
+    "w": 3
+   },
+   {
+    "a": "Sal",
+    "b": "Terry",
+    "w": 3
+   }
+  ],
+  "slices": 10,
+  "method": "The most-named proper nouns in HathiTrust's per-page word counts (can include places). Two are linked when named on the same page 3+ times. Columns are tenths of the book."
+ }
+}

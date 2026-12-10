@@ -1,0 +1,307 @@
+{
+ "slug": "who-moved-my-cheese",
+ "source": {
+  "name": "HathiTrust",
+  "id": "mdp.39015048076486",
+  "title": "Who moved my cheese? : an amazing way to deal with change in your work and in your life /",
+  "url": "https://babel.hathitrust.org/cgi/pt?id=mdp.39015048076486",
+  "edition": "1998"
+ },
+ "method": "word-counts",
+ "auto": true,
+ "role": "page",
+ "label": null,
+ "words": 14049,
+ "sentences": 987,
+ "pages": 95,
+ "hours_silent": 0.9,
+ "hours_aloud": 1.6,
+ "difficulty": {
+  "fk_grade": 5.8,
+  "words_per_sentence": 14.2,
+  "median_sentence": null,
+  "long_sentence_share": null,
+  "syllables_per_word": 1.34
+ },
+ "dialogue_share": null,
+ "generated": "2026-12-10",
+ "vocabulary": {
+  "unique_words": 2049,
+  "ttr_1000": 0.371,
+  "rare_share": 0.012,
+  "distinctive": [
+   {
+    "w": "maze",
+    "n": 52
+   },
+   {
+    "w": "mice",
+    "n": 25
+   },
+   {
+    "w": "adapt",
+    "n": 9
+   },
+   {
+    "w": "laughed",
+    "n": 16
+   },
+   {
+    "w": "realized",
+    "n": 27
+   },
+   {
+    "w": "wondered",
+    "n": 9
+   },
+   {
+    "w": "fears",
+    "n": 8
+   },
+   {
+    "w": "sooner",
+    "n": 9
+   },
+   {
+    "w": "afraid",
+    "n": 25
+   },
+   {
+    "w": "beliefs",
+    "n": 8
+   },
+   {
+    "w": "enjoying",
+    "n": 10
+   },
+   {
+    "w": "change",
+    "n": 118
+   },
+   {
+    "w": "finding",
+    "n": 21
+   },
+   {
+    "w": "changing",
+    "n": 16
+   },
+   {
+    "w": "story",
+    "n": 78
+   },
+   {
+    "w": "laugh",
+    "n": 12
+   },
+   {
+    "w": "fear",
+    "n": 19
+   },
+   {
+    "w": "wall",
+    "n": 22
+   },
+   {
+    "w": "happening",
+    "n": 12
+   },
+   {
+    "w": "changed",
+    "n": 21
+   },
+   {
+    "w": "helped",
+    "n": 13
+   },
+   {
+    "w": "knew",
+    "n": 27
+   },
+   {
+    "w": "learned",
+    "n": 11
+   },
+   {
+    "w": "looked",
+    "n": 20
+   }
+  ],
+  "words_to_know": [
+   {
+    "w": "cheeses",
+    "n": 5
+   }
+  ]
+ },
+ "arc": {
+  "points": [
+   2.239,
+   2.173,
+   2.094,
+   1.943,
+   1.825,
+   1.692,
+   1.514,
+   1.241,
+   1.04,
+   0.92,
+   0.763,
+   0.626,
+   0.594,
+   0.645,
+   0.667,
+   0.729,
+   0.917,
+   1.01,
+   1.075,
+   1.199,
+   1.288,
+   1.319,
+   1.234,
+   1.055,
+   0.868,
+   0.559,
+   0.335,
+   0.112,
+   -0.181,
+   -0.449,
+   -0.705,
+   -0.979,
+   -1.102,
+   -1.206,
+   -1.233,
+   -1.28,
+   -1.458,
+   -1.585,
+   -1.672,
+   -1.698,
+   -1.639,
+   -1.624,
+   -1.65,
+   -1.7,
+   -1.781,
+   -1.672,
+   -1.519,
+   -1.39,
+   -1.288,
+   -1.252,
+   -1.246,
+   -1.176,
+   -1.045,
+   -0.823,
+   -0.729,
+   -0.691,
+   -0.626,
+   -0.579,
+   -0.499,
+   -0.33,
+   -0.164,
+   -0.032,
+   0.04,
+   0.195,
+   0.368,
+   0.485,
+   0.62,
+   0.819,
+   0.919,
+   0.941,
+   0.914,
+   0.815,
+   0.692,
+   0.582,
+   0.499,
+   0.401,
+   0.175,
+   0.03,
+   -0.095,
+   -0.185,
+   -0.17,
+   -0.206,
+   -0.246,
+   -0.263,
+   -0.285,
+   -0.244,
+   -0.29,
+   -0.252,
+   -0.236,
+   -0.248,
+   -0.158,
+   -0.142,
+   -0.151,
+   -0.147,
+   -0.108,
+   0.02,
+   0.027,
+   0.063,
+   0.101,
+   0.044
+  ],
+  "chapter_marks": [],
+  "method": "VADER word sentiment on each page's word counts (no text), 100 equal slices, smoothed, z-scored"
+ },
+ "cast": {
+  "nodes": [
+   {
+    "id": "Michael",
+    "mentions": 22,
+    "first_chapter": 1,
+    "by_chapter": [
+     1,
+     1,
+     1,
+     0,
+     0,
+     0,
+     0,
+     4,
+     6,
+     9
+    ]
+   },
+   {
+    "id": "Johnson",
+    "mentions": 18,
+    "first_chapter": 1,
+    "by_chapter": [
+     14,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     4
+    ]
+   },
+   {
+    "id": "Nathan",
+    "mentions": 15,
+    "first_chapter": 2,
+    "by_chapter": [
+     0,
+     2,
+     0,
+     0,
+     0,
+     0,
+     0,
+     9,
+     2,
+     2
+    ]
+   }
+  ],
+  "edges": [
+   {
+    "a": "Michael",
+    "b": "Nathan",
+    "w": 7
+   }
+  ],
+  "slices": 10,
+  "method": "The most-named proper nouns in HathiTrust's per-page word counts (can include places). Two are linked when named on the same page 3+ times. Columns are tenths of the book."
+ }
+}

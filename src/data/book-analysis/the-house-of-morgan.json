@@ -1,0 +1,901 @@
+{
+ "slug": "the-house-of-morgan",
+ "source": {
+  "name": "HathiTrust",
+  "id": "mdp.39076001923478",
+  "title": "The house of Morgan : an American banking dynasty and the rise of modern finance /",
+  "url": "https://babel.hathitrust.org/cgi/pt?id=mdp.39076001923478",
+  "edition": "1991"
+ },
+ "method": "word-counts",
+ "auto": true,
+ "role": "page",
+ "label": null,
+ "words": 318202,
+ "sentences": 20402,
+ "pages": 866,
+ "hours_silent": 21.2,
+ "hours_aloud": 35.4,
+ "difficulty": {
+  "fk_grade": 9.3,
+  "words_per_sentence": 15.6,
+  "median_sentence": null,
+  "long_sentence_share": null,
+  "syllables_per_word": 1.6
+ },
+ "dialogue_share": null,
+ "generated": "2026-12-10",
+ "vocabulary": {
+  "unique_words": 21129,
+  "ttr_1000": 0.495,
+  "rare_share": 0.0557,
+  "distinctive": [
+   {
+    "w": "rolltop",
+    "n": 14
+   },
+   {
+    "w": "petrodollars",
+    "n": 10
+   },
+   {
+    "w": "isolationists",
+    "n": 17
+   },
+   {
+    "w": "takeovers",
+    "n": 73
+   },
+   {
+    "w": "oilmen",
+    "n": 8
+   },
+   {
+    "w": "petrodollar",
+    "n": 8
+   },
+   {
+    "w": "cabled",
+    "n": 28
+   },
+   {
+    "w": "lunched",
+    "n": 14
+   },
+   {
+    "w": "bankers",
+    "n": 549
+   },
+   {
+    "w": "zaibatsu",
+    "n": 9
+   },
+   {
+    "w": "sheiks",
+    "n": 8
+   },
+   {
+    "w": "underwriting",
+    "n": 71
+   },
+   {
+    "w": "syndicates",
+    "n": 27
+   },
+   {
+    "w": "bondholders",
+    "n": 29
+   },
+   {
+    "w": "banker",
+    "n": 273
+   },
+   {
+    "w": "balked",
+    "n": 14
+   },
+   {
+    "w": "debonair",
+    "n": 8
+   },
+   {
+    "w": "tycoons",
+    "n": 8
+   },
+   {
+    "w": "depositors",
+    "n": 22
+   },
+   {
+    "w": "underwriters",
+    "n": 25
+   },
+   {
+    "w": "reparations",
+    "n": 56
+   },
+   {
+    "w": "railroads",
+    "n": 101
+   },
+   {
+    "w": "financiers",
+    "n": 26
+   },
+   {
+    "w": "brusque",
+    "n": 8
+   }
+  ],
+  "words_to_know": [
+   {
+    "w": "takeovers",
+    "n": 73
+   },
+   {
+    "w": "underwriting",
+    "n": 71
+   },
+   {
+    "w": "reparations",
+    "n": 56
+   },
+   {
+    "w": "bondholders",
+    "n": 29
+   },
+   {
+    "w": "cabled",
+    "n": 28
+   },
+   {
+    "w": "syndicates",
+    "n": 27
+   },
+   {
+    "w": "financiers",
+    "n": 26
+   },
+   {
+    "w": "underwriters",
+    "n": 25
+   },
+   {
+    "w": "townhouse",
+    "n": 25
+   },
+   {
+    "w": "depositors",
+    "n": 22
+   },
+   {
+    "w": "defaulted",
+    "n": 22
+   },
+   {
+    "w": "debtors",
+    "n": 21
+   },
+   {
+    "w": "boasted",
+    "n": 20
+   },
+   {
+    "w": "transatlantic",
+    "n": 18
+   },
+   {
+    "w": "reformers",
+    "n": 17
+   },
+   {
+    "w": "biographer",
+    "n": 17
+   },
+   {
+    "w": "debtor",
+    "n": 16
+   },
+   {
+    "w": "splendor",
+    "n": 14
+   },
+   {
+    "w": "shillings",
+    "n": 14
+   },
+   {
+    "w": "sedate",
+    "n": 14
+   },
+   {
+    "w": "secretive",
+    "n": 14
+   },
+   {
+    "w": "resorted",
+    "n": 14
+   },
+   {
+    "w": "profited",
+    "n": 14
+   },
+   {
+    "w": "patrician",
+    "n": 14
+   },
+   {
+    "w": "lunched",
+    "n": 14
+   },
+   {
+    "w": "isolationist",
+    "n": 14
+   },
+   {
+    "w": "embezzlement",
+    "n": 14
+   },
+   {
+    "w": "bitterly",
+    "n": 14
+   },
+   {
+    "w": "balked",
+    "n": 14
+   },
+   {
+    "w": "appeasement",
+    "n": 14
+   }
+  ]
+ },
+ "arc": {
+  "points": [
+   1.223,
+   1.127,
+   1.017,
+   0.979,
+   0.928,
+   0.827,
+   0.731,
+   0.662,
+   0.641,
+   0.685,
+   0.772,
+   0.94,
+   1.02,
+   1.126,
+   1.235,
+   1.281,
+   1.222,
+   1.008,
+   0.739,
+   0.472,
+   0.032,
+   -0.342,
+   -0.75,
+   -1.129,
+   -1.37,
+   -1.467,
+   -1.295,
+   -1.052,
+   -0.796,
+   -0.293,
+   0.2,
+   0.733,
+   1.248,
+   1.63,
+   1.925,
+   1.893,
+   1.753,
+   1.475,
+   0.982,
+   0.463,
+   -0.017,
+   -0.545,
+   -1.034,
+   -1.456,
+   -1.702,
+   -1.813,
+   -1.797,
+   -1.655,
+   -1.501,
+   -1.464,
+   -1.415,
+   -1.331,
+   -1.286,
+   -1.187,
+   -1.259,
+   -1.346,
+   -1.431,
+   -1.521,
+   -1.489,
+   -1.373,
+   -1.253,
+   -1.117,
+   -0.996,
+   -0.705,
+   -0.397,
+   -0.069,
+   0.283,
+   0.579,
+   0.768,
+   0.935,
+   1.047,
+   1.113,
+   1.096,
+   1.084,
+   0.928,
+   0.707,
+   0.443,
+   0.275,
+   0.113,
+   0.029,
+   -0.069,
+   -0.217,
+   -0.383,
+   -0.463,
+   -0.463,
+   -0.333,
+   -0.17,
+   -0.001,
+   0.107,
+   0.235,
+   0.334,
+   0.371,
+   0.444,
+   0.502,
+   0.434,
+   0.088,
+   -0.044,
+   -0.188,
+   -0.387,
+   -0.506
+  ],
+  "chapter_marks": [],
+  "method": "VADER word sentiment on each page's word counts (no text), 100 equal slices, smoothed, z-scored"
+ },
+ "cast": {
+  "nodes": [
+   {
+    "id": "Morgan",
+    "mentions": 4033,
+    "first_chapter": 1,
+    "by_chapter": [
+     325,
+     326,
+     344,
+     274,
+     262,
+     367,
+     416,
+     598,
+     484,
+     637
+    ]
+   },
+   {
+    "id": "Pierpont",
+    "mentions": 1034,
+    "first_chapter": 1,
+    "by_chapter": [
+     307,
+     360,
+     207,
+     23,
+     15,
+     13,
+     20,
+     3,
+     7,
+     79
+    ]
+   },
+   {
+    "id": "Lamont",
+    "mentions": 859,
+    "first_chapter": 1,
+    "by_chapter": [
+     3,
+     20,
+     101,
+     212,
+     140,
+     183,
+     73,
+     45,
+     2,
+     80
+    ]
+   },
+   {
+    "id": "Wall",
+    "mentions": 804,
+    "first_chapter": 1,
+    "by_chapter": [
+     59,
+     94,
+     91,
+     74,
+     99,
+     85,
+     89,
+     58,
+     72,
+     83
+    ]
+   },
+   {
+    "id": "York",
+    "mentions": 788,
+    "first_chapter": 1,
+    "by_chapter": [
+     104,
+     75,
+     77,
+     44,
+     64,
+     49,
+     51,
+     39,
+     38,
+     247
+    ]
+   },
+   {
+    "id": "Jack",
+    "mentions": 774,
+    "first_chapter": 1,
+    "by_chapter": [
+     50,
+     77,
+     244,
+     96,
+     108,
+     93,
+     55,
+     19,
+     5,
+     27
+    ]
+   },
+   {
+    "id": "Stanley",
+    "mentions": 701,
+    "first_chapter": 1,
+    "by_chapter": [
+     18,
+     0,
+     0,
+     5,
+     2,
+     66,
+     117,
+     192,
+     163,
+     138
+    ]
+   },
+   {
+    "id": "Grenfell",
+    "mentions": 562,
+    "first_chapter": 1,
+    "by_chapter": [
+     17,
+     21,
+     23,
+     46,
+     27,
+     36,
+     53,
+     108,
+     137,
+     94
+    ]
+   },
+   {
+    "id": "London",
+    "mentions": 446,
+    "first_chapter": 1,
+    "by_chapter": [
+     95,
+     66,
+     31,
+     26,
+     17,
+     27,
+     24,
+     48,
+     35,
+     77
+    ]
+   },
+   {
+    "id": "America",
+    "mentions": 340,
+    "first_chapter": 1,
+    "by_chapter": [
+     46,
+     29,
+     28,
+     31,
+     37,
+     40,
+     36,
+     12,
+     26,
+     55
+    ]
+   },
+   {
+    "id": "George",
+    "mentions": 335,
+    "first_chapter": 1,
+    "by_chapter": [
+     34,
+     23,
+     37,
+     8,
+     23,
+     61,
+     33,
+     18,
+     7,
+     91
+    ]
+   },
+   {
+    "id": "Guaranty",
+    "mentions": 291,
+    "first_chapter": 1,
+    "by_chapter": [
+     15,
+     0,
+     4,
+     6,
+     14,
+     10,
+     33,
+     130,
+     34,
+     45
+    ]
+   }
+  ],
+  "edges": [
+   {
+    "a": "Morgan",
+    "b": "Wall",
+    "w": 426
+   },
+   {
+    "a": "Morgan",
+    "b": "York",
+    "w": 343
+   },
+   {
+    "a": "Morgan",
+    "b": "Pierpont",
+    "w": 268
+   },
+   {
+    "a": "Jack",
+    "b": "Morgan",
+    "w": 241
+   },
+   {
+    "a": "Lamont",
+    "b": "Morgan",
+    "w": 237
+   },
+   {
+    "a": "America",
+    "b": "Morgan",
+    "w": 215
+   },
+   {
+    "a": "London",
+    "b": "Morgan",
+    "w": 214
+   },
+   {
+    "a": "Wall",
+    "b": "York",
+    "w": 213
+   },
+   {
+    "a": "Grenfell",
+    "b": "Morgan",
+    "w": 195
+   },
+   {
+    "a": "George",
+    "b": "Morgan",
+    "w": 190
+   },
+   {
+    "a": "Morgan",
+    "b": "Stanley",
+    "w": 176
+   },
+   {
+    "a": "Pierpont",
+    "b": "Wall",
+    "w": 160
+   },
+   {
+    "a": "Pierpont",
+    "b": "York",
+    "w": 155
+   },
+   {
+    "a": "America",
+    "b": "Wall",
+    "w": 144
+   },
+   {
+    "a": "Lamont",
+    "b": "Wall",
+    "w": 140
+   },
+   {
+    "a": "Jack",
+    "b": "Wall",
+    "w": 134
+   },
+   {
+    "a": "London",
+    "b": "York",
+    "w": 133
+   },
+   {
+    "a": "Jack",
+    "b": "York",
+    "w": 133
+   },
+   {
+    "a": "Guaranty",
+    "b": "Morgan",
+    "w": 132
+   },
+   {
+    "a": "Jack",
+    "b": "Pierpont",
+    "w": 123
+   },
+   {
+    "a": "Lamont",
+    "b": "York",
+    "w": 119
+   },
+   {
+    "a": "America",
+    "b": "York",
+    "w": 117
+   },
+   {
+    "a": "Stanley",
+    "b": "Wall",
+    "w": 114
+   },
+   {
+    "a": "London",
+    "b": "Wall",
+    "w": 112
+   },
+   {
+    "a": "George",
+    "b": "Wall",
+    "w": 112
+   },
+   {
+    "a": "Grenfell",
+    "b": "London",
+    "w": 101
+   },
+   {
+    "a": "George",
+    "b": "York",
+    "w": 100
+   },
+   {
+    "a": "Jack",
+    "b": "Lamont",
+    "w": 96
+   },
+   {
+    "a": "Grenfell",
+    "b": "York",
+    "w": 91
+   },
+   {
+    "a": "George",
+    "b": "Pierpont",
+    "w": 91
+   },
+   {
+    "a": "America",
+    "b": "Lamont",
+    "w": 91
+   },
+   {
+    "a": "London",
+    "b": "Pierpont",
+    "w": 86
+   },
+   {
+    "a": "Grenfell",
+    "b": "Wall",
+    "w": 84
+   },
+   {
+    "a": "America",
+    "b": "Pierpont",
+    "w": 82
+   },
+   {
+    "a": "George",
+    "b": "Jack",
+    "w": 81
+   },
+   {
+    "a": "Guaranty",
+    "b": "Wall",
+    "w": 75
+   },
+   {
+    "a": "Jack",
+    "b": "London",
+    "w": 71
+   },
+   {
+    "a": "America",
+    "b": "London",
+    "w": 69
+   },
+   {
+    "a": "America",
+    "b": "Jack",
+    "w": 69
+   },
+   {
+    "a": "Guaranty",
+    "b": "York",
+    "w": 67
+   },
+   {
+    "a": "Stanley",
+    "b": "York",
+    "w": 67
+   },
+   {
+    "a": "George",
+    "b": "Lamont",
+    "w": 66
+   },
+   {
+    "a": "Guaranty",
+    "b": "Stanley",
+    "w": 65
+   },
+   {
+    "a": "George",
+    "b": "London",
+    "w": 63
+   },
+   {
+    "a": "Grenfell",
+    "b": "Jack",
+    "w": 60
+   },
+   {
+    "a": "America",
+    "b": "George",
+    "w": 59
+   },
+   {
+    "a": "Lamont",
+    "b": "Pierpont",
+    "w": 59
+   },
+   {
+    "a": "Grenfell",
+    "b": "Lamont",
+    "w": 57
+   },
+   {
+    "a": "Grenfell",
+    "b": "Stanley",
+    "w": 55
+   },
+   {
+    "a": "America",
+    "b": "Grenfell",
+    "w": 50
+   },
+   {
+    "a": "Lamont",
+    "b": "London",
+    "w": 49
+   },
+   {
+    "a": "Grenfell",
+    "b": "Guaranty",
+    "w": 48
+   },
+   {
+    "a": "George",
+    "b": "Grenfell",
+    "w": 45
+   },
+   {
+    "a": "Guaranty",
+    "b": "London",
+    "w": 43
+   },
+   {
+    "a": "London",
+    "b": "Stanley",
+    "w": 40
+   },
+   {
+    "a": "America",
+    "b": "Guaranty",
+    "w": 39
+   },
+   {
+    "a": "America",
+    "b": "Stanley",
+    "w": 35
+   },
+   {
+    "a": "Grenfell",
+    "b": "Pierpont",
+    "w": 35
+   },
+   {
+    "a": "Lamont",
+    "b": "Stanley",
+    "w": 30
+   },
+   {
+    "a": "George",
+    "b": "Stanley",
+    "w": 29
+   },
+   {
+    "a": "Guaranty",
+    "b": "Lamont",
+    "w": 29
+   },
+   {
+    "a": "Jack",
+    "b": "Stanley",
+    "w": 29
+   },
+   {
+    "a": "George",
+    "b": "Guaranty",
+    "w": 26
+   },
+   {
+    "a": "Guaranty",
+    "b": "Jack",
+    "w": 26
+   },
+   {
+    "a": "Pierpont",
+    "b": "Stanley",
+    "w": 24
+   },
+   {
+    "a": "Guaranty",
+    "b": "Pierpont",
+    "w": 20
+   }
+  ],
+  "slices": 10,
+  "method": "The most-named proper nouns in HathiTrust's per-page word counts (can include places). Two are linked when named on the same page 3+ times. Columns are tenths of the book."
+ }
+}

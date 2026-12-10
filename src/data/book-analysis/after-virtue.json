@@ -1,0 +1,706 @@
+{
+ "slug": "after-virtue",
+ "source": {
+  "name": "HathiTrust",
+  "id": "uc1.b3932535",
+  "title": "After virtue : a study in moral theory /",
+  "url": "https://babel.hathitrust.org/cgi/pt?id=uc1.b3932535",
+  "edition": "1981"
+ },
+ "method": "word-counts",
+ "auto": true,
+ "role": "page",
+ "label": null,
+ "words": 126254,
+ "sentences": 4572,
+ "pages": 266,
+ "hours_silent": 8.4,
+ "hours_aloud": 14.0,
+ "difficulty": {
+  "fk_grade": 14.2,
+  "words_per_sentence": 27.6,
+  "median_sentence": null,
+  "long_sentence_share": null,
+  "syllables_per_word": 1.61
+ },
+ "dialogue_share": null,
+ "generated": "2026-12-10",
+ "vocabulary": {
+  "unique_words": 8224,
+  "ttr_1000": 0.385,
+  "rare_share": 0.0362,
+  "distinctive": [
+   {
+    "w": "emotivism",
+    "n": 90
+   },
+   {
+    "w": "generalisations",
+    "n": 65
+   },
+   {
+    "w": "incommensurable",
+    "n": 12
+   },
+   {
+    "w": "teleological",
+    "n": 28
+   },
+   {
+    "w": "evaluative",
+    "n": 37
+   },
+   {
+    "w": "teleology",
+    "n": 14
+   },
+   {
+    "w": "telos",
+    "n": 35
+   },
+   {
+    "w": "presupposed",
+    "n": 14
+   },
+   {
+    "w": "virtues",
+    "n": 491
+   },
+   {
+    "w": "presuppose",
+    "n": 18
+   },
+   {
+    "w": "aesthete",
+    "n": 12
+   },
+   {
+    "w": "selfhood",
+    "n": 9
+   },
+   {
+    "w": "intelligible",
+    "n": 57
+   },
+   {
+    "w": "presupposes",
+    "n": 23
+   },
+   {
+    "w": "maxims",
+    "n": 19
+   },
+   {
+    "w": "presupposition",
+    "n": 11
+   },
+   {
+    "w": "utterance",
+    "n": 39
+   },
+   {
+    "w": "characteristically",
+    "n": 49
+   },
+   {
+    "w": "arbitrariness",
+    "n": 9
+   },
+   {
+    "w": "determinate",
+    "n": 14
+   },
+   {
+    "w": "utilitarianism",
+    "n": 21
+   },
+   {
+    "w": "unpredictability",
+    "n": 33
+   },
+   {
+    "w": "particularity",
+    "n": 11
+   },
+   {
+    "w": "incoherence",
+    "n": 11
+   }
+  ],
+  "words_to_know": [
+   {
+    "w": "generalisations",
+    "n": 65
+   },
+   {
+    "w": "intelligible",
+    "n": 57
+   },
+   {
+    "w": "characteristically",
+    "n": 49
+   },
+   {
+    "w": "utterance",
+    "n": 39
+   },
+   {
+    "w": "evaluative",
+    "n": 37
+   },
+   {
+    "w": "conceptions",
+    "n": 37
+   },
+   {
+    "w": "telos",
+    "n": 35
+   },
+   {
+    "w": "unpredictability",
+    "n": 33
+   },
+   {
+    "w": "modernity",
+    "n": 33
+   },
+   {
+    "w": "vices",
+    "n": 32
+   },
+   {
+    "w": "rationally",
+    "n": 32
+   },
+   {
+    "w": "individualism",
+    "n": 31
+   },
+   {
+    "w": "teleological",
+    "n": 28
+   },
+   {
+    "w": "virtuous",
+    "n": 26
+   },
+   {
+    "w": "presupposes",
+    "n": 23
+   },
+   {
+    "w": "embody",
+    "n": 22
+   },
+   {
+    "w": "utilitarianism",
+    "n": 21
+   },
+   {
+    "w": "precepts",
+    "n": 21
+   },
+   {
+    "w": "impersonal",
+    "n": 21
+   },
+   {
+    "w": "entail",
+    "n": 20
+   },
+   {
+    "w": "polis",
+    "n": 19
+   },
+   {
+    "w": "peculiarly",
+    "n": 19
+   },
+   {
+    "w": "metaphysical",
+    "n": 19
+   },
+   {
+    "w": "maxims",
+    "n": 19
+   },
+   {
+    "w": "presuppose",
+    "n": 18
+   },
+   {
+    "w": "inconsistency",
+    "n": 18
+   },
+   {
+    "w": "insofar",
+    "n": 17
+   },
+   {
+    "w": "fictions",
+    "n": 17
+   },
+   {
+    "w": "individualist",
+    "n": 16
+   },
+   {
+    "w": "embodies",
+    "n": 16
+   }
+  ]
+ },
+ "arc": {
+  "points": [
+   -2.822,
+   -2.736,
+   -2.567,
+   -2.329,
+   -2.138,
+   -1.746,
+   -1.486,
+   -1.265,
+   -0.986,
+   -0.68,
+   -0.411,
+   -0.282,
+   -0.277,
+   -0.287,
+   -0.352,
+   -0.37,
+   -0.349,
+   -0.391,
+   -0.48,
+   -0.572,
+   -0.605,
+   -0.596,
+   -0.532,
+   -0.437,
+   -0.336,
+   -0.347,
+   -0.339,
+   -0.316,
+   -0.26,
+   -0.23,
+   -0.239,
+   -0.292,
+   -0.417,
+   -0.591,
+   -0.683,
+   -0.761,
+   -0.852,
+   -0.912,
+   -0.886,
+   -0.848,
+   -0.838,
+   -0.74,
+   -0.583,
+   -0.403,
+   -0.204,
+   0.02,
+   0.167,
+   0.287,
+   0.42,
+   0.602,
+   0.77,
+   0.906,
+   1.007,
+   0.993,
+   0.955,
+   0.96,
+   0.888,
+   0.798,
+   0.673,
+   0.532,
+   0.436,
+   0.335,
+   0.385,
+   0.502,
+   0.614,
+   0.809,
+   1.121,
+   1.416,
+   1.701,
+   1.93,
+   2.111,
+   2.165,
+   2.097,
+   1.954,
+   1.744,
+   1.335,
+   0.963,
+   0.59,
+   0.202,
+   -0.084,
+   -0.234,
+   -0.286,
+   -0.209,
+   -0.092,
+   0.148,
+   0.399,
+   0.625,
+   0.868,
+   0.994,
+   0.992,
+   0.921,
+   0.769,
+   0.567,
+   0.336,
+   0.056,
+   -0.191,
+   -0.365,
+   -0.504,
+   -0.616,
+   -0.709
+  ],
+  "chapter_marks": [],
+  "method": "VADER word sentiment on each page's word counts (no text), 100 equal slices, smoothed, z-scored"
+ },
+ "cast": {
+  "nodes": [
+   {
+    "id": "Aristotle",
+    "mentions": 266,
+    "first_chapter": 1,
+    "by_chapter": [
+     6,
+     0,
+     5,
+     3,
+     20,
+     90,
+     112,
+     13,
+     8,
+     9
+    ]
+   },
+   {
+    "id": "Kant",
+    "mentions": 93,
+    "first_chapter": 1,
+    "by_chapter": [
+     4,
+     57,
+     12,
+     4,
+     3,
+     4,
+     0,
+     2,
+     5,
+     2
+    ]
+   },
+   {
+    "id": "Hume",
+    "mentions": 77,
+    "first_chapter": 1,
+    "by_chapter": [
+     4,
+     21,
+     11,
+     0,
+     2,
+     0,
+     1,
+     0,
+     34,
+     4
+    ]
+   },
+   {
+    "id": "Nietzsche",
+    "mentions": 68,
+    "first_chapter": 1,
+    "by_chapter": [
+     4,
+     1,
+     0,
+     0,
+     40,
+     1,
+     2,
+     0,
+     0,
+     20
+    ]
+   },
+   {
+    "id": "Kierkegaard",
+    "mentions": 66,
+    "first_chapter": 2,
+    "by_chapter": [
+     0,
+     57,
+     6,
+     0,
+     0,
+     0,
+     0,
+     1,
+     0,
+     2
+    ]
+   },
+   {
+    "id": "Plato",
+    "mentions": 44,
+    "first_chapter": 1,
+    "by_chapter": [
+     4,
+     1,
+     0,
+     0,
+     5,
+     30,
+     3,
+     0,
+     0,
+     1
+    ]
+   },
+   {
+    "id": "Rawls",
+    "mentions": 40,
+    "first_chapter": 1,
+    "by_chapter": [
+     1,
+     0,
+     0,
+     0,
+     1,
+     1,
+     0,
+     0,
+     1,
+     36
+    ]
+   },
+   {
+    "id": "Nozick",
+    "mentions": 39,
+    "first_chapter": 6,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     1,
+     0,
+     0,
+     0,
+     38
+    ]
+   },
+   {
+    "id": "Moore",
+    "mentions": 38,
+    "first_chapter": 1,
+    "by_chapter": [
+     28,
+     0,
+     5,
+     0,
+     3,
+     1,
+     0,
+     0,
+     0,
+     1
+    ]
+   },
+   {
+    "id": "Enlightenment",
+    "mentions": 36,
+    "first_chapter": 1,
+    "by_chapter": [
+     3,
+     8,
+     6,
+     11,
+     8,
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "id": "Homer",
+    "mentions": 36,
+    "first_chapter": 5,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     0,
+     12,
+     2,
+     20,
+     1,
+     0,
+     1
+    ]
+   },
+   {
+    "id": "Diderot",
+    "mentions": 35,
+    "first_chapter": 2,
+    "by_chapter": [
+     0,
+     20,
+     7,
+     2,
+     1,
+     0,
+     0,
+     0,
+     4,
+     1
+    ]
+   }
+  ],
+  "edges": [
+   {
+    "a": "Hume",
+    "b": "Kant",
+    "w": 17
+   },
+   {
+    "a": "Diderot",
+    "b": "Hume",
+    "w": 11
+   },
+   {
+    "a": "Aristotle",
+    "b": "Kant",
+    "w": 10
+   },
+   {
+    "a": "Aristotle",
+    "b": "Plato",
+    "w": 10
+   },
+   {
+    "a": "Aristotle",
+    "b": "Hume",
+    "w": 10
+   },
+   {
+    "a": "Kant",
+    "b": "Kierkegaard",
+    "w": 10
+   },
+   {
+    "a": "Aristotle",
+    "b": "Nietzsche",
+    "w": 9
+   },
+   {
+    "a": "Diderot",
+    "b": "Kierkegaard",
+    "w": 9
+   },
+   {
+    "a": "Diderot",
+    "b": "Kant",
+    "w": 9
+   },
+   {
+    "a": "Hume",
+    "b": "Kierkegaard",
+    "w": 9
+   },
+   {
+    "a": "Nozick",
+    "b": "Rawls",
+    "w": 9
+   },
+   {
+    "a": "Enlightenment",
+    "b": "Nietzsche",
+    "w": 7
+   },
+   {
+    "a": "Enlightenment",
+    "b": "Kant",
+    "w": 7
+   },
+   {
+    "a": "Aristotle",
+    "b": "Homer",
+    "w": 7
+   },
+   {
+    "a": "Aristotle",
+    "b": "Enlightenment",
+    "w": 5
+   },
+   {
+    "a": "Aristotle",
+    "b": "Diderot",
+    "w": 5
+   },
+   {
+    "a": "Kant",
+    "b": "Plato",
+    "w": 4
+   },
+   {
+    "a": "Diderot",
+    "b": "Enlightenment",
+    "w": 4
+   },
+   {
+    "a": "Aristotle",
+    "b": "Rawls",
+    "w": 4
+   },
+   {
+    "a": "Hume",
+    "b": "Rawls",
+    "w": 4
+   },
+   {
+    "a": "Hume",
+    "b": "Plato",
+    "w": 3
+   },
+   {
+    "a": "Aristotle",
+    "b": "Moore",
+    "w": 3
+   },
+   {
+    "a": "Moore",
+    "b": "Plato",
+    "w": 3
+   },
+   {
+    "a": "Enlightenment",
+    "b": "Hume",
+    "w": 3
+   },
+   {
+    "a": "Hume",
+    "b": "Nietzsche",
+    "w": 3
+   },
+   {
+    "a": "Nietzsche",
+    "b": "Rawls",
+    "w": 3
+   },
+   {
+    "a": "Aristotle",
+    "b": "Nozick",
+    "w": 3
+   }
+  ],
+  "slices": 10,
+  "method": "The most-named proper nouns in HathiTrust's per-page word counts (can include places). Two are linked when named on the same page 3+ times. Columns are tenths of the book."
+ }
+}

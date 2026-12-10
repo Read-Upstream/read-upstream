@@ -1,0 +1,751 @@
+{
+ "slug": "a-death-in-the-family",
+ "source": {
+  "name": "HathiTrust",
+  "id": "mdp.39015000695174",
+  "title": "A death in the family.",
+  "url": "https://babel.hathitrust.org/cgi/pt?id=mdp.39015000695174",
+  "edition": "1957"
+ },
+ "method": "word-counts",
+ "auto": true,
+ "role": "page",
+ "label": null,
+ "words": 101568,
+ "sentences": 7025,
+ "pages": 356,
+ "hours_silent": 6.8,
+ "hours_aloud": 11.3,
+ "difficulty": {
+  "fk_grade": 5.2,
+  "words_per_sentence": 14.5,
+  "median_sentence": null,
+  "long_sentence_share": null,
+  "syllables_per_word": 1.29
+ },
+ "dialogue_share": null,
+ "generated": "2026-12-10",
+ "vocabulary": {
+  "unique_words": 6657,
+  "ttr_1000": 0.368,
+  "rare_share": 0.0208,
+  "distinctive": [
+   {
+    "w": "shyly",
+    "n": 17
+   },
+   {
+    "w": "quietness",
+    "n": 10
+   },
+   {
+    "w": "nodded",
+    "n": 77
+   },
+   {
+    "w": "hurried",
+    "n": 36
+   },
+   {
+    "w": "murmured",
+    "n": 9
+   },
+   {
+    "w": "frowning",
+    "n": 13
+   },
+   {
+    "w": "whispered",
+    "n": 64
+   },
+   {
+    "w": "patted",
+    "n": 14
+   },
+   {
+    "w": "clasped",
+    "n": 8
+   },
+   {
+    "w": "coldly",
+    "n": 9
+   },
+   {
+    "w": "groaned",
+    "n": 8
+   },
+   {
+    "w": "exclaimed",
+    "n": 17
+   },
+   {
+    "w": "earnestly",
+    "n": 11
+   },
+   {
+    "w": "leaned",
+    "n": 37
+   },
+   {
+    "w": "gazed",
+    "n": 9
+   },
+   {
+    "w": "tenderly",
+    "n": 8
+   },
+   {
+    "w": "streetcar",
+    "n": 14
+   },
+   {
+    "w": "smoothed",
+    "n": 8
+   },
+   {
+    "w": "intently",
+    "n": 10
+   },
+   {
+    "w": "scarcely",
+    "n": 19
+   },
+   {
+    "w": "glanced",
+    "n": 13
+   },
+   {
+    "w": "gravely",
+    "n": 10
+   },
+   {
+    "w": "hesitated",
+    "n": 9
+   },
+   {
+    "w": "bewildered",
+    "n": 9
+   }
+  ],
+  "words_to_know": [
+   {
+    "w": "hurried",
+    "n": 36
+   },
+   {
+    "w": "shyly",
+    "n": 17
+   },
+   {
+    "w": "exclaimed",
+    "n": 17
+   },
+   {
+    "w": "streetcar",
+    "n": 14
+   },
+   {
+    "w": "patted",
+    "n": 14
+   },
+   {
+    "w": "glanced",
+    "n": 13
+   },
+   {
+    "w": "frowning",
+    "n": 13
+   },
+   {
+    "w": "puzzled",
+    "n": 11
+   },
+   {
+    "w": "earnestly",
+    "n": 11
+   },
+   {
+    "w": "quietness",
+    "n": 10
+   },
+   {
+    "w": "intently",
+    "n": 10
+   },
+   {
+    "w": "gravely",
+    "n": 10
+   },
+   {
+    "w": "phoned",
+    "n": 9
+   },
+   {
+    "w": "nodding",
+    "n": 9
+   },
+   {
+    "w": "murmured",
+    "n": 9
+   },
+   {
+    "w": "hesitated",
+    "n": 9
+   },
+   {
+    "w": "gazed",
+    "n": 9
+   },
+   {
+    "w": "coldly",
+    "n": 9
+   },
+   {
+    "w": "bewildered",
+    "n": 9
+   },
+   {
+    "w": "trembling",
+    "n": 8
+   },
+   {
+    "w": "tenderly",
+    "n": 8
+   },
+   {
+    "w": "smoothed",
+    "n": 8
+   },
+   {
+    "w": "sighed",
+    "n": 8
+   },
+   {
+    "w": "handkerchief",
+    "n": 8
+   },
+   {
+    "w": "groaned",
+    "n": 8
+   },
+   {
+    "w": "gazing",
+    "n": 8
+   },
+   {
+    "w": "clasped",
+    "n": 8
+   },
+   {
+    "w": "tiptoe",
+    "n": 7
+   },
+   {
+    "w": "shyness",
+    "n": 7
+   },
+   {
+    "w": "reproach",
+    "n": 7
+   }
+  ]
+ },
+ "arc": {
+  "points": [
+   0.453,
+   0.503,
+   0.499,
+   0.477,
+   0.514,
+   0.451,
+   0.282,
+   0.275,
+   0.193,
+   0.069,
+   -0.179,
+   -0.434,
+   -0.671,
+   -0.939,
+   -1.034,
+   -1.041,
+   -1.168,
+   -1.187,
+   -1.055,
+   -0.809,
+   -0.464,
+   -0.089,
+   0.265,
+   0.555,
+   0.802,
+   1.136,
+   1.503,
+   1.683,
+   1.799,
+   1.804,
+   1.748,
+   1.631,
+   1.43,
+   1.215,
+   0.959,
+   0.556,
+   0.248,
+   -0.069,
+   -0.362,
+   -0.657,
+   -0.852,
+   -1.002,
+   -1.13,
+   -1.301,
+   -1.367,
+   -1.41,
+   -1.372,
+   -1.279,
+   -1.116,
+   -0.961,
+   -0.74,
+   -0.512,
+   -0.172,
+   0.108,
+   0.328,
+   0.438,
+   0.569,
+   0.61,
+   0.59,
+   0.518,
+   0.426,
+   0.282,
+   0.278,
+   0.336,
+   0.415,
+   0.435,
+   0.51,
+   0.557,
+   0.609,
+   0.627,
+   0.557,
+   0.201,
+   -0.277,
+   -0.729,
+   -1.153,
+   -1.561,
+   -1.866,
+   -2.154,
+   -2.349,
+   -2.396,
+   -2.129,
+   -1.715,
+   -1.183,
+   -0.66,
+   -0.167,
+   0.277,
+   0.679,
+   1.032,
+   1.306,
+   1.405,
+   1.454,
+   1.313,
+   1.088,
+   0.905,
+   0.733,
+   0.632,
+   0.535,
+   0.42,
+   0.321,
+   0.162
+  ],
+  "chapter_marks": [],
+  "method": "VADER word sentiment on each page's word counts (no text), 100 equal slices, smoothed, z-scored"
+ },
+ "cast": {
+  "nodes": [
+   {
+    "id": "Mary",
+    "mentions": 386,
+    "first_chapter": 1,
+    "by_chapter": [
+     6,
+     6,
+     16,
+     82,
+     110,
+     116,
+     22,
+     9,
+     16,
+     3
+    ]
+   },
+   {
+    "id": "Rufus",
+    "mentions": 317,
+    "first_chapter": 1,
+    "by_chapter": [
+     42,
+     20,
+     33,
+     7,
+     0,
+     2,
+     35,
+     70,
+     69,
+     39
+    ]
+   },
+   {
+    "id": "Hannah",
+    "mentions": 282,
+    "first_chapter": 2,
+    "by_chapter": [
+     0,
+     1,
+     24,
+     76,
+     36,
+     69,
+     1,
+     21,
+     37,
+     17
+    ]
+   },
+   {
+    "id": "Andrew",
+    "mentions": 216,
+    "first_chapter": 2,
+    "by_chapter": [
+     0,
+     1,
+     9,
+     18,
+     80,
+     82,
+     0,
+     1,
+     3,
+     22
+    ]
+   },
+   {
+    "id": "Catherine",
+    "mentions": 213,
+    "first_chapter": 2,
+    "by_chapter": [
+     0,
+     14,
+     2,
+     3,
+     15,
+     13,
+     2,
+     60,
+     72,
+     32
+    ]
+   },
+   {
+    "id": "Jay",
+    "mentions": 207,
+    "first_chapter": 1,
+    "by_chapter": [
+     42,
+     40,
+     14,
+     22,
+     13,
+     37,
+     32,
+     4,
+     1,
+     2
+    ]
+   },
+   {
+    "id": "Ralph",
+    "mentions": 118,
+    "first_chapter": 1,
+    "by_chapter": [
+     39,
+     24,
+     2,
+     0,
+     0,
+     23,
+     27,
+     0,
+     0,
+     3
+    ]
+   },
+   {
+    "id": "Joel",
+    "mentions": 51,
+    "first_chapter": 4,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     5,
+     20,
+     26,
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "id": "Walter",
+    "mentions": 39,
+    "first_chapter": 4,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     9,
+     17,
+     5,
+     0,
+     0,
+     3,
+     5
+    ]
+   },
+   {
+    "id": "Jackson",
+    "mentions": 36,
+    "first_chapter": 9,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     26,
+     10
+    ]
+   },
+   {
+    "id": "Victoria",
+    "mentions": 30,
+    "first_chapter": 4,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     30,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "id": "Ted",
+    "mentions": 25,
+    "first_chapter": 8,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     25,
+     0,
+     0
+    ]
+   }
+  ],
+  "edges": [
+   {
+    "a": "Hannah",
+    "b": "Mary",
+    "w": 73
+   },
+   {
+    "a": "Andrew",
+    "b": "Mary",
+    "w": 62
+   },
+   {
+    "a": "Jay",
+    "b": "Mary",
+    "w": 58
+   },
+   {
+    "a": "Andrew",
+    "b": "Hannah",
+    "w": 53
+   },
+   {
+    "a": "Catherine",
+    "b": "Rufus",
+    "w": 46
+   },
+   {
+    "a": "Catherine",
+    "b": "Hannah",
+    "w": 45
+   },
+   {
+    "a": "Hannah",
+    "b": "Rufus",
+    "w": 38
+   },
+   {
+    "a": "Andrew",
+    "b": "Jay",
+    "w": 30
+   },
+   {
+    "a": "Catherine",
+    "b": "Mary",
+    "w": 27
+   },
+   {
+    "a": "Hannah",
+    "b": "Jay",
+    "w": 26
+   },
+   {
+    "a": "Joel",
+    "b": "Mary",
+    "w": 26
+   },
+   {
+    "a": "Andrew",
+    "b": "Catherine",
+    "w": 23
+   },
+   {
+    "a": "Hannah",
+    "b": "Joel",
+    "w": 23
+   },
+   {
+    "a": "Andrew",
+    "b": "Joel",
+    "w": 23
+   },
+   {
+    "a": "Jay",
+    "b": "Ralph",
+    "w": 22
+   },
+   {
+    "a": "Andrew",
+    "b": "Rufus",
+    "w": 19
+   },
+   {
+    "a": "Jay",
+    "b": "Rufus",
+    "w": 18
+   },
+   {
+    "a": "Mary",
+    "b": "Rufus",
+    "w": 17
+   },
+   {
+    "a": "Catherine",
+    "b": "Jay",
+    "w": 17
+   },
+   {
+    "a": "Mary",
+    "b": "Ralph",
+    "w": 16
+   },
+   {
+    "a": "Mary",
+    "b": "Walter",
+    "w": 14
+   },
+   {
+    "a": "Andrew",
+    "b": "Walter",
+    "w": 14
+   },
+   {
+    "a": "Catherine",
+    "b": "Joel",
+    "w": 12
+   },
+   {
+    "a": "Jay",
+    "b": "Joel",
+    "w": 12
+   },
+   {
+    "a": "Jackson",
+    "b": "Rufus",
+    "w": 12
+   },
+   {
+    "a": "Hannah",
+    "b": "Walter",
+    "w": 11
+   },
+   {
+    "a": "Andrew",
+    "b": "Ralph",
+    "w": 10
+   },
+   {
+    "a": "Ralph",
+    "b": "Rufus",
+    "w": 8
+   },
+   {
+    "a": "Catherine",
+    "b": "Ralph",
+    "w": 8
+   },
+   {
+    "a": "Hannah",
+    "b": "Jackson",
+    "w": 8
+   },
+   {
+    "a": "Catherine",
+    "b": "Jackson",
+    "w": 8
+   },
+   {
+    "a": "Jay",
+    "b": "Walter",
+    "w": 6
+   },
+   {
+    "a": "Joel",
+    "b": "Ralph",
+    "w": 5
+   },
+   {
+    "a": "Hannah",
+    "b": "Ralph",
+    "w": 5
+   },
+   {
+    "a": "Mary",
+    "b": "Ted",
+    "w": 3
+   },
+   {
+    "a": "Andrew",
+    "b": "Jackson",
+    "w": 3
+   }
+  ],
+  "slices": 10,
+  "method": "The most-named proper nouns in HathiTrust's per-page word counts (can include places). Two are linked when named on the same page 3+ times. Columns are tenths of the book."
+ }
+}

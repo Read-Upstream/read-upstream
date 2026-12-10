@@ -1,0 +1,751 @@
+{
+ "slug": "the-goal",
+ "source": {
+  "name": "HathiTrust",
+  "id": "uc1.b4948825",
+  "title": "The goal : excellence in manufacturing /",
+  "url": "https://babel.hathitrust.org/cgi/pt?id=uc1.b4948825",
+  "edition": "1984"
+ },
+ "method": "word-counts",
+ "auto": true,
+ "role": "page",
+ "label": null,
+ "words": 96485,
+ "sentences": 9088,
+ "pages": 276,
+ "hours_silent": 6.4,
+ "hours_aloud": 10.7,
+ "difficulty": {
+  "fk_grade": 4.1,
+  "words_per_sentence": 10.6,
+  "median_sentence": null,
+  "long_sentence_share": null,
+  "syllables_per_word": 1.31
+ },
+ "dialogue_share": null,
+ "generated": "2026-12-10",
+ "vocabulary": {
+  "unique_words": 5649,
+  "ttr_1000": 0.366,
+  "rare_share": 0.0127,
+  "distinctive": [
+   {
+    "w": "expeditors",
+    "n": 8
+   },
+   {
+    "w": "bottlenecks",
+    "n": 105
+   },
+   {
+    "w": "bottleneck",
+    "n": 102
+   },
+   {
+    "w": "throughput",
+    "n": 71
+   },
+   {
+    "w": "efficiencies",
+    "n": 45
+   },
+   {
+    "w": "machinist",
+    "n": 11
+   },
+   {
+    "w": "inventories",
+    "n": 31
+   },
+   {
+    "w": "briefcase",
+    "n": 19
+   },
+   {
+    "w": "furnaces",
+    "n": 16
+   },
+   {
+    "w": "setups",
+    "n": 10
+   },
+   {
+    "w": "fluctuations",
+    "n": 31
+   },
+   {
+    "w": "backlog",
+    "n": 17
+   },
+   {
+    "w": "inventory",
+    "n": 133
+   },
+   {
+    "w": "nods",
+    "n": 17
+   },
+   {
+    "w": "asks",
+    "n": 217
+   },
+   {
+    "w": "idle",
+    "n": 37
+   },
+   {
+    "w": "leans",
+    "n": 13
+   },
+   {
+    "w": "troop",
+    "n": 31
+   },
+   {
+    "w": "robots",
+    "n": 60
+   },
+   {
+    "w": "slowest",
+    "n": 8
+   },
+   {
+    "w": "batch",
+    "n": 44
+   },
+   {
+    "w": "chauffeur",
+    "n": 8
+   },
+   {
+    "w": "batches",
+    "n": 9
+   },
+   {
+    "w": "pauses",
+    "n": 8
+   }
+  ],
+  "words_to_know": [
+   {
+    "w": "bottlenecks",
+    "n": 105
+   },
+   {
+    "w": "bottleneck",
+    "n": 102
+   },
+   {
+    "w": "throughput",
+    "n": 71
+   },
+   {
+    "w": "efficiencies",
+    "n": 45
+   },
+   {
+    "w": "inventories",
+    "n": 31
+   },
+   {
+    "w": "briefcase",
+    "n": 19
+   },
+   {
+    "w": "backlog",
+    "n": 17
+   },
+   {
+    "w": "furnaces",
+    "n": 16
+   },
+   {
+    "w": "leans",
+    "n": 13
+   },
+   {
+    "w": "machinist",
+    "n": 11
+   },
+   {
+    "w": "setups",
+    "n": 10
+   },
+   {
+    "w": "batches",
+    "n": 9
+   },
+   {
+    "w": "slowest",
+    "n": 8
+   },
+   {
+    "w": "pauses",
+    "n": 8
+   },
+   {
+    "w": "chauffeur",
+    "n": 8
+   },
+   {
+    "w": "someplace",
+    "n": 7
+   },
+   {
+    "w": "mutter",
+    "n": 7
+   },
+   {
+    "w": "glances",
+    "n": 6
+   },
+   {
+    "w": "activating",
+    "n": 6
+   },
+   {
+    "w": "unload",
+    "n": 5
+   },
+   {
+    "w": "shrugs",
+    "n": 5
+   },
+   {
+    "w": "machining",
+    "n": 5
+   },
+   {
+    "w": "helpers",
+    "n": 5
+   },
+   {
+    "w": "foremen",
+    "n": 5
+   },
+   {
+    "w": "constraint",
+    "n": 5
+   },
+   {
+    "w": "stewardess",
+    "n": 4
+   },
+   {
+    "w": "puffs",
+    "n": 4
+   },
+   {
+    "w": "paged",
+    "n": 4
+   },
+   {
+    "w": "mumble",
+    "n": 4
+   },
+   {
+    "w": "machinists",
+    "n": 4
+   }
+  ]
+ },
+ "arc": {
+  "points": [
+   -0.898,
+   -1.175,
+   -1.271,
+   -1.307,
+   -1.242,
+   -1.389,
+   -1.459,
+   -1.528,
+   -1.527,
+   -1.298,
+   -0.947,
+   -0.64,
+   -0.347,
+   -0.201,
+   0.1,
+   0.337,
+   0.666,
+   0.892,
+   0.905,
+   0.945,
+   0.925,
+   0.88,
+   0.909,
+   0.904,
+   0.981,
+   0.946,
+   0.886,
+   0.907,
+   0.913,
+   0.951,
+   0.992,
+   1.008,
+   0.978,
+   0.891,
+   0.826,
+   0.762,
+   0.609,
+   0.413,
+   0.189,
+   -0.03,
+   -0.312,
+   -0.542,
+   -0.773,
+   -0.964,
+   -1.004,
+   -0.981,
+   -0.984,
+   -0.964,
+   -0.954,
+   -0.829,
+   -0.71,
+   -0.571,
+   -0.564,
+   -0.714,
+   -0.833,
+   -0.88,
+   -0.957,
+   -0.971,
+   -1.129,
+   -1.315,
+   -1.51,
+   -1.44,
+   -1.301,
+   -1.181,
+   -1.037,
+   -0.785,
+   -0.53,
+   -0.055,
+   0.411,
+   0.843,
+   1.052,
+   1.281,
+   1.51,
+   1.688,
+   1.771,
+   1.759,
+   1.625,
+   1.528,
+   1.512,
+   1.548,
+   1.54,
+   1.503,
+   1.396,
+   1.288,
+   1.183,
+   0.992,
+   0.744,
+   0.421,
+   0.124,
+   -0.187,
+   -0.473,
+   -0.57,
+   -0.689,
+   -0.797,
+   -0.757,
+   -0.566,
+   -0.499,
+   -0.427,
+   -0.296,
+   -0.124
+  ],
+  "chapter_marks": [],
+  "method": "VADER word sentiment on each page's word counts (no text), 100 equal slices, smoothed, z-scored"
+ },
+ "cast": {
+  "nodes": [
+   {
+    "id": "Bob",
+    "mentions": 281,
+    "first_chapter": 1,
+    "by_chapter": [
+     16,
+     0,
+     16,
+     21,
+     8,
+     77,
+     49,
+     54,
+     18,
+     22
+    ]
+   },
+   {
+    "id": "Jonah",
+    "mentions": 278,
+    "first_chapter": 2,
+    "by_chapter": [
+     0,
+     48,
+     29,
+     32,
+     4,
+     52,
+     35,
+     47,
+     29,
+     2
+    ]
+   },
+   {
+    "id": "Lou",
+    "mentions": 152,
+    "first_chapter": 2,
+    "by_chapter": [
+     0,
+     15,
+     37,
+     16,
+     6,
+     18,
+     17,
+     11,
+     7,
+     25
+    ]
+   },
+   {
+    "id": "Peach",
+    "mentions": 139,
+    "first_chapter": 1,
+    "by_chapter": [
+     35,
+     38,
+     9,
+     4,
+     4,
+     3,
+     0,
+     7,
+     20,
+     19
+    ]
+   },
+   {
+    "id": "Stacey",
+    "mentions": 136,
+    "first_chapter": 3,
+    "by_chapter": [
+     0,
+     0,
+     18,
+     11,
+     3,
+     25,
+     19,
+     35,
+     14,
+     11
+    ]
+   },
+   {
+    "id": "Julie",
+    "mentions": 113,
+    "first_chapter": 1,
+    "by_chapter": [
+     8,
+     0,
+     15,
+     13,
+     10,
+     3,
+     29,
+     7,
+     20,
+     8
+    ]
+   },
+   {
+    "id": "Herbie",
+    "mentions": 97,
+    "first_chapter": 4,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     20,
+     49,
+     18,
+     0,
+     0,
+     10,
+     0
+    ]
+   },
+   {
+    "id": "Ralph",
+    "mentions": 79,
+    "first_chapter": 5,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     0,
+     2,
+     21,
+     12,
+     18,
+     18,
+     8
+    ]
+   },
+   {
+    "id": "Donovan",
+    "mentions": 67,
+    "first_chapter": 1,
+    "by_chapter": [
+     20,
+     0,
+     2,
+     0,
+     4,
+     3,
+     15,
+     12,
+     5,
+     6
+    ]
+   },
+   {
+    "id": "University",
+    "mentions": 65,
+    "first_chapter": 1,
+    "by_chapter": [
+     42,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     23
+    ]
+   },
+   {
+    "id": "Dave",
+    "mentions": 65,
+    "first_chapter": 4,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     5,
+     38,
+     3,
+     3,
+     0,
+     14,
+     2
+    ]
+   },
+   {
+    "id": "Library",
+    "mentions": 59,
+    "first_chapter": 1,
+    "by_chapter": [
+     35,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     24
+    ]
+   }
+  ],
+  "edges": [
+   {
+    "a": "Bob",
+    "b": "Stacey",
+    "w": 52
+   },
+   {
+    "a": "Bob",
+    "b": "Lou",
+    "w": 40
+   },
+   {
+    "a": "Lou",
+    "b": "Stacey",
+    "w": 38
+   },
+   {
+    "a": "Bob",
+    "b": "Jonah",
+    "w": 35
+   },
+   {
+    "a": "Jonah",
+    "b": "Stacey",
+    "w": 34
+   },
+   {
+    "a": "Bob",
+    "b": "Donovan",
+    "w": 33
+   },
+   {
+    "a": "Bob",
+    "b": "Ralph",
+    "w": 25
+   },
+   {
+    "a": "Jonah",
+    "b": "Lou",
+    "w": 24
+   },
+   {
+    "a": "Ralph",
+    "b": "Stacey",
+    "w": 22
+   },
+   {
+    "a": "Lou",
+    "b": "Peach",
+    "w": 16
+   },
+   {
+    "a": "Donovan",
+    "b": "Stacey",
+    "w": 15
+   },
+   {
+    "a": "Donovan",
+    "b": "Lou",
+    "w": 14
+   },
+   {
+    "a": "Bob",
+    "b": "Peach",
+    "w": 13
+   },
+   {
+    "a": "Lou",
+    "b": "Ralph",
+    "w": 11
+   },
+   {
+    "a": "Jonah",
+    "b": "Ralph",
+    "w": 11
+   },
+   {
+    "a": "Donovan",
+    "b": "Peach",
+    "w": 10
+   },
+   {
+    "a": "Jonah",
+    "b": "Julie",
+    "w": 10
+   },
+   {
+    "a": "Peach",
+    "b": "Stacey",
+    "w": 10
+   },
+   {
+    "a": "Donovan",
+    "b": "Jonah",
+    "w": 9
+   },
+   {
+    "a": "Bob",
+    "b": "Herbie",
+    "w": 9
+   },
+   {
+    "a": "Dave",
+    "b": "Julie",
+    "w": 8
+   },
+   {
+    "a": "Herbie",
+    "b": "Jonah",
+    "w": 8
+   },
+   {
+    "a": "Herbie",
+    "b": "Stacey",
+    "w": 8
+   },
+   {
+    "a": "Jonah",
+    "b": "Peach",
+    "w": 7
+   },
+   {
+    "a": "Dave",
+    "b": "Herbie",
+    "w": 7
+   },
+   {
+    "a": "Donovan",
+    "b": "Ralph",
+    "w": 7
+   },
+   {
+    "a": "Julie",
+    "b": "Peach",
+    "w": 5
+   },
+   {
+    "a": "Bob",
+    "b": "Julie",
+    "w": 5
+   },
+   {
+    "a": "Julie",
+    "b": "Stacey",
+    "w": 5
+   },
+   {
+    "a": "Library",
+    "b": "University",
+    "w": 4
+   },
+   {
+    "a": "Julie",
+    "b": "Lou",
+    "w": 4
+   },
+   {
+    "a": "Dave",
+    "b": "Jonah",
+    "w": 4
+   },
+   {
+    "a": "Peach",
+    "b": "Ralph",
+    "w": 4
+   },
+   {
+    "a": "Herbie",
+    "b": "Lou",
+    "w": 4
+   },
+   {
+    "a": "Herbie",
+    "b": "Ralph",
+    "w": 3
+   },
+   {
+    "a": "Julie",
+    "b": "Ralph",
+    "w": 3
+   }
+  ],
+  "slices": 10,
+  "method": "The most-named proper nouns in HathiTrust's per-page word counts (can include places). Two are linked when named on the same page 3+ times. Columns are tenths of the book."
+ }
+}

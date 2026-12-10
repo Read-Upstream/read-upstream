@@ -1,0 +1,901 @@
+{
+ "slug": "the-westing-game",
+ "source": {
+  "name": "HathiTrust",
+  "id": "mdp.49015000916503",
+  "title": "The Westing game /",
+  "url": "https://babel.hathitrust.org/cgi/pt?id=mdp.49015000916503",
+  "edition": "1978"
+ },
+ "method": "word-counts",
+ "auto": true,
+ "role": "page",
+ "label": null,
+ "words": 51152,
+ "sentences": 5066,
+ "pages": 188,
+ "hours_silent": 3.4,
+ "hours_aloud": 5.7,
+ "difficulty": {
+  "fk_grade": 4.4,
+  "words_per_sentence": 10.1,
+  "median_sentence": null,
+  "long_sentence_share": null,
+  "syllables_per_word": 1.36
+ },
+ "dialogue_share": null,
+ "generated": "2026-12-10",
+ "vocabulary": {
+  "unique_words": 5635,
+  "ttr_1000": 0.457,
+  "rare_share": 0.0432,
+  "distinctive": [
+   {
+    "w": "snowbound",
+    "n": 13
+   },
+   {
+    "w": "dressmaker",
+    "n": 24
+   },
+   {
+    "w": "doorman",
+    "n": 47
+   },
+   {
+    "w": "podiatrist",
+    "n": 10
+   },
+   {
+    "w": "jogged",
+    "n": 11
+   },
+   {
+    "w": "crutch",
+    "n": 23
+   },
+   {
+    "w": "heirs",
+    "n": 91
+   },
+   {
+    "w": "limped",
+    "n": 10
+   },
+   {
+    "w": "thump",
+    "n": 17
+   },
+   {
+    "w": "clues",
+    "n": 109
+   },
+   {
+    "w": "muttered",
+    "n": 8
+   },
+   {
+    "w": "shorthand",
+    "n": 17
+   },
+   {
+    "w": "hurried",
+    "n": 13
+   },
+   {
+    "w": "braid",
+    "n": 16
+   },
+   {
+    "w": "flask",
+    "n": 13
+   },
+   {
+    "w": "exclaimed",
+    "n": 9
+   },
+   {
+    "w": "crutches",
+    "n": 10
+   },
+   {
+    "w": "murderer",
+    "n": 49
+   },
+   {
+    "w": "heiress",
+    "n": 8
+   },
+   {
+    "w": "stared",
+    "n": 25
+   },
+   {
+    "w": "intern",
+    "n": 28
+   },
+   {
+    "w": "uttered",
+    "n": 9
+   },
+   {
+    "w": "tapestry",
+    "n": 9
+   },
+   {
+    "w": "leaned",
+    "n": 13
+   }
+  ],
+  "words_to_know": [
+   {
+    "w": "doorman",
+    "n": 47
+   },
+   {
+    "w": "dressmaker",
+    "n": 24
+   },
+   {
+    "w": "crutch",
+    "n": 23
+   },
+   {
+    "w": "thump",
+    "n": 17
+   },
+   {
+    "w": "shorthand",
+    "n": 17
+   },
+   {
+    "w": "braid",
+    "n": 16
+   },
+   {
+    "w": "snowbound",
+    "n": 13
+   },
+   {
+    "w": "hurried",
+    "n": 13
+   },
+   {
+    "w": "flask",
+    "n": 13
+   },
+   {
+    "w": "jogged",
+    "n": 11
+   },
+   {
+    "w": "podiatrist",
+    "n": 10
+   },
+   {
+    "w": "limped",
+    "n": 10
+   },
+   {
+    "w": "crutches",
+    "n": 10
+   },
+   {
+    "w": "uttered",
+    "n": 9
+   },
+   {
+    "w": "tapestry",
+    "n": 9
+   },
+   {
+    "w": "exclaimed",
+    "n": 9
+   },
+   {
+    "w": "muttered",
+    "n": 8
+   },
+   {
+    "w": "heiress",
+    "n": 8
+   },
+   {
+    "w": "slumped",
+    "n": 7
+   },
+   {
+    "w": "refine",
+    "n": 7
+   },
+   {
+    "w": "peered",
+    "n": 7
+   },
+   {
+    "w": "fruited",
+    "n": 7
+   },
+   {
+    "w": "decorator",
+    "n": 7
+   },
+   {
+    "w": "clippings",
+    "n": 7
+   },
+   {
+    "w": "winked",
+    "n": 6
+   },
+   {
+    "w": "windfall",
+    "n": 6
+   },
+   {
+    "w": "patted",
+    "n": 6
+   },
+   {
+    "w": "limping",
+    "n": 6
+   },
+   {
+    "w": "clutching",
+    "n": 6
+   },
+   {
+    "w": "bookie",
+    "n": 6
+   }
+  ]
+ },
+ "arc": {
+  "points": [
+   -0.227,
+   -0.421,
+   -0.695,
+   -0.892,
+   -0.93,
+   -1.116,
+   -1.248,
+   -1.315,
+   -1.282,
+   -1.232,
+   -1.021,
+   -0.701,
+   -0.418,
+   -0.308,
+   -0.22,
+   -0.179,
+   -0.155,
+   -0.25,
+   -0.422,
+   -0.685,
+   -0.944,
+   -1.133,
+   -1.175,
+   -1.13,
+   -1.057,
+   -1.011,
+   -0.788,
+   -0.455,
+   -0.106,
+   0.209,
+   0.434,
+   0.52,
+   0.538,
+   0.562,
+   0.645,
+   0.585,
+   0.433,
+   0.266,
+   0.16,
+   0.124,
+   0.106,
+   0.017,
+   -0.117,
+   -0.282,
+   -0.368,
+   -0.428,
+   -0.45,
+   -0.49,
+   -0.537,
+   -0.49,
+   -0.319,
+   -0.124,
+   0.051,
+   0.171,
+   0.288,
+   0.39,
+   0.513,
+   0.561,
+   0.506,
+   0.385,
+   0.228,
+   0.034,
+   -0.2,
+   -0.373,
+   -0.507,
+   -0.737,
+   -0.837,
+   -0.877,
+   -0.914,
+   -0.829,
+   -0.595,
+   -0.223,
+   0.133,
+   0.344,
+   0.579,
+   0.671,
+   0.717,
+   0.852,
+   0.782,
+   0.6,
+   0.25,
+   -0.192,
+   -0.432,
+   -0.613,
+   -0.709,
+   -0.734,
+   -0.814,
+   -0.649,
+   -0.396,
+   0.012,
+   0.565,
+   0.931,
+   1.321,
+   1.806,
+   2.299,
+   2.835,
+   3.072,
+   3.281,
+   3.447,
+   3.532
+  ],
+  "chapter_marks": [],
+  "method": "VADER word sentiment on each page's word counts (no text), 100 equal slices, smoothed, z-scored"
+ },
+ "cast": {
+  "nodes": [
+   {
+    "id": "Westing",
+    "mentions": 357,
+    "first_chapter": 1,
+    "by_chapter": [
+     27,
+     44,
+     36,
+     19,
+     20,
+     39,
+     55,
+     26,
+     50,
+     41
+    ]
+   },
+   {
+    "id": "Turtle",
+    "mentions": 296,
+    "first_chapter": 1,
+    "by_chapter": [
+     26,
+     23,
+     29,
+     20,
+     25,
+     22,
+     27,
+     37,
+     40,
+     47
+    ]
+   },
+   {
+    "id": "Angela",
+    "mentions": 221,
+    "first_chapter": 1,
+    "by_chapter": [
+     10,
+     17,
+     28,
+     39,
+     30,
+     29,
+     16,
+     27,
+     11,
+     14
+    ]
+   },
+   {
+    "id": "Hoo",
+    "mentions": 195,
+    "first_chapter": 1,
+    "by_chapter": [
+     12,
+     15,
+     14,
+     39,
+     18,
+     28,
+     13,
+     12,
+     14,
+     30
+    ]
+   },
+   {
+    "id": "Sandy",
+    "mentions": 164,
+    "first_chapter": 1,
+    "by_chapter": [
+     10,
+     8,
+     5,
+     3,
+     16,
+     18,
+     16,
+     14,
+     46,
+     28
+    ]
+   },
+   {
+    "id": "Wexler",
+    "mentions": 142,
+    "first_chapter": 1,
+    "by_chapter": [
+     21,
+     22,
+     11,
+     16,
+     11,
+     12,
+     18,
+     4,
+     10,
+     17
+    ]
+   },
+   {
+    "id": "Sydelle",
+    "mentions": 131,
+    "first_chapter": 1,
+    "by_chapter": [
+     11,
+     10,
+     26,
+     26,
+     14,
+     5,
+     6,
+     14,
+     13,
+     6
+    ]
+   },
+   {
+    "id": "Theo",
+    "mentions": 130,
+    "first_chapter": 1,
+    "by_chapter": [
+     10,
+     13,
+     12,
+     18,
+     17,
+     15,
+     19,
+     3,
+     14,
+     9
+    ]
+   },
+   {
+    "id": "Sam",
+    "mentions": 123,
+    "first_chapter": 1,
+    "by_chapter": [
+     1,
+     13,
+     10,
+     7,
+     6,
+     7,
+     22,
+     10,
+     22,
+     25
+    ]
+   },
+   {
+    "id": "Otis",
+    "mentions": 113,
+    "first_chapter": 1,
+    "by_chapter": [
+     10,
+     8,
+     7,
+     0,
+     14,
+     15,
+     15,
+     16,
+     16,
+     12
+    ]
+   },
+   {
+    "id": "Chris",
+    "mentions": 106,
+    "first_chapter": 1,
+    "by_chapter": [
+     11,
+     9,
+     8,
+     6,
+     18,
+     4,
+     16,
+     17,
+     6,
+     11
+    ]
+   },
+   {
+    "id": "Pulaski",
+    "mentions": 103,
+    "first_chapter": 1,
+    "by_chapter": [
+     12,
+     11,
+     16,
+     16,
+     6,
+     4,
+     8,
+     7,
+     14,
+     9
+    ]
+   }
+  ],
+  "edges": [
+   {
+    "a": "Turtle",
+    "b": "Westing",
+    "w": 84
+   },
+   {
+    "a": "Sandy",
+    "b": "Westing",
+    "w": 68
+   },
+   {
+    "a": "Westing",
+    "b": "Wexler",
+    "w": 62
+   },
+   {
+    "a": "Hoo",
+    "b": "Westing",
+    "w": 62
+   },
+   {
+    "a": "Sam",
+    "b": "Westing",
+    "w": 62
+   },
+   {
+    "a": "Pulaski",
+    "b": "Sydelle",
+    "w": 60
+   },
+   {
+    "a": "Angela",
+    "b": "Turtle",
+    "w": 57
+   },
+   {
+    "a": "Sandy",
+    "b": "Turtle",
+    "w": 56
+   },
+   {
+    "a": "Turtle",
+    "b": "Wexler",
+    "w": 53
+   },
+   {
+    "a": "Angela",
+    "b": "Sydelle",
+    "w": 53
+   },
+   {
+    "a": "Angela",
+    "b": "Westing",
+    "w": 51
+   },
+   {
+    "a": "Angela",
+    "b": "Wexler",
+    "w": 51
+   },
+   {
+    "a": "Hoo",
+    "b": "Turtle",
+    "w": 50
+   },
+   {
+    "a": "Theo",
+    "b": "Westing",
+    "w": 49
+   },
+   {
+    "a": "Otis",
+    "b": "Westing",
+    "w": 48
+   },
+   {
+    "a": "Hoo",
+    "b": "Sandy",
+    "w": 46
+   },
+   {
+    "a": "Sydelle",
+    "b": "Turtle",
+    "w": 46
+   },
+   {
+    "a": "Hoo",
+    "b": "Wexler",
+    "w": 45
+   },
+   {
+    "a": "Otis",
+    "b": "Turtle",
+    "w": 45
+   },
+   {
+    "a": "Angela",
+    "b": "Pulaski",
+    "w": 45
+   },
+   {
+    "a": "Theo",
+    "b": "Turtle",
+    "w": 42
+   },
+   {
+    "a": "Hoo",
+    "b": "Theo",
+    "w": 42
+   },
+   {
+    "a": "Angela",
+    "b": "Hoo",
+    "w": 42
+   },
+   {
+    "a": "Sam",
+    "b": "Turtle",
+    "w": 41
+   },
+   {
+    "a": "Sydelle",
+    "b": "Westing",
+    "w": 40
+   },
+   {
+    "a": "Sam",
+    "b": "Sandy",
+    "w": 40
+   },
+   {
+    "a": "Pulaski",
+    "b": "Turtle",
+    "w": 39
+   },
+   {
+    "a": "Pulaski",
+    "b": "Westing",
+    "w": 38
+   },
+   {
+    "a": "Otis",
+    "b": "Sandy",
+    "w": 38
+   },
+   {
+    "a": "Angela",
+    "b": "Theo",
+    "w": 38
+   },
+   {
+    "a": "Hoo",
+    "b": "Pulaski",
+    "w": 34
+   },
+   {
+    "a": "Hoo",
+    "b": "Otis",
+    "w": 34
+   },
+   {
+    "a": "Sydelle",
+    "b": "Wexler",
+    "w": 33
+   },
+   {
+    "a": "Hoo",
+    "b": "Sydelle",
+    "w": 33
+   },
+   {
+    "a": "Sandy",
+    "b": "Wexler",
+    "w": 32
+   },
+   {
+    "a": "Sandy",
+    "b": "Theo",
+    "w": 32
+   },
+   {
+    "a": "Pulaski",
+    "b": "Wexler",
+    "w": 31
+   },
+   {
+    "a": "Theo",
+    "b": "Wexler",
+    "w": 31
+   },
+   {
+    "a": "Angela",
+    "b": "Otis",
+    "w": 31
+   },
+   {
+    "a": "Hoo",
+    "b": "Sam",
+    "w": 31
+   },
+   {
+    "a": "Otis",
+    "b": "Wexler",
+    "w": 30
+   },
+   {
+    "a": "Angela",
+    "b": "Sandy",
+    "w": 30
+   },
+   {
+    "a": "Sam",
+    "b": "Wexler",
+    "w": 30
+   },
+   {
+    "a": "Otis",
+    "b": "Theo",
+    "w": 29
+   },
+   {
+    "a": "Chris",
+    "b": "Westing",
+    "w": 29
+   },
+   {
+    "a": "Chris",
+    "b": "Turtle",
+    "w": 29
+   },
+   {
+    "a": "Angela",
+    "b": "Sam",
+    "w": 28
+   },
+   {
+    "a": "Angela",
+    "b": "Chris",
+    "w": 27
+   },
+   {
+    "a": "Sydelle",
+    "b": "Theo",
+    "w": 27
+   },
+   {
+    "a": "Sam",
+    "b": "Theo",
+    "w": 26
+   },
+   {
+    "a": "Otis",
+    "b": "Sam",
+    "w": 26
+   },
+   {
+    "a": "Sandy",
+    "b": "Sydelle",
+    "w": 24
+   },
+   {
+    "a": "Pulaski",
+    "b": "Sandy",
+    "w": 24
+   },
+   {
+    "a": "Chris",
+    "b": "Theo",
+    "w": 22
+   },
+   {
+    "a": "Chris",
+    "b": "Sydelle",
+    "w": 22
+   },
+   {
+    "a": "Pulaski",
+    "b": "Theo",
+    "w": 22
+   },
+   {
+    "a": "Otis",
+    "b": "Sydelle",
+    "w": 21
+   },
+   {
+    "a": "Chris",
+    "b": "Sandy",
+    "w": 20
+   },
+   {
+    "a": "Chris",
+    "b": "Wexler",
+    "w": 20
+   },
+   {
+    "a": "Chris",
+    "b": "Pulaski",
+    "w": 20
+   },
+   {
+    "a": "Sam",
+    "b": "Sydelle",
+    "w": 19
+   },
+   {
+    "a": "Otis",
+    "b": "Pulaski",
+    "w": 19
+   },
+   {
+    "a": "Chris",
+    "b": "Hoo",
+    "w": 18
+   },
+   {
+    "a": "Pulaski",
+    "b": "Sam",
+    "w": 18
+   },
+   {
+    "a": "Chris",
+    "b": "Sam",
+    "w": 16
+   },
+   {
+    "a": "Chris",
+    "b": "Otis",
+    "w": 14
+   }
+  ],
+  "slices": 10,
+  "method": "The most-named proper nouns in HathiTrust's per-page word counts (can include places). Two are linked when named on the same page 3+ times. Columns are tenths of the book."
+ }
+}

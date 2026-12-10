@@ -1,0 +1,881 @@
+{
+ "slug": "midnights-children",
+ "source": {
+  "name": "HathiTrust",
+  "id": "mdp.39015020732668",
+  "title": "Midnight's children : a novel /",
+  "url": "https://babel.hathitrust.org/cgi/pt?id=mdp.39015020732668",
+  "edition": "1981"
+ },
+ "method": "word-counts",
+ "auto": true,
+ "role": "page",
+ "label": null,
+ "words": 214467,
+ "sentences": 9488,
+ "pages": 443,
+ "hours_silent": 14.3,
+ "hours_aloud": 23.8,
+ "difficulty": {
+  "fk_grade": 10.2,
+  "words_per_sentence": 22.6,
+  "median_sentence": null,
+  "long_sentence_share": null,
+  "syllables_per_word": 1.44
+ },
+ "dialogue_share": null,
+ "generated": "2026-12-10",
+ "vocabulary": {
+  "unique_words": 17136,
+  "ttr_1000": 0.482,
+  "rare_share": 0.0581,
+  "distinctive": [
+   {
+    "w": "spittoon",
+    "n": 64
+   },
+   {
+    "w": "shikara",
+    "n": 15
+   },
+   {
+    "w": "verrucas",
+    "n": 11
+   },
+   {
+    "w": "djinns",
+    "n": 22
+   },
+   {
+    "w": "peepshow",
+    "n": 17
+   },
+   {
+    "w": "assiduity",
+    "n": 10
+   },
+   {
+    "w": "ticktock",
+    "n": 19
+   },
+   {
+    "w": "tetrapod",
+    "n": 14
+   },
+   {
+    "w": "thees",
+    "n": 8
+   },
+   {
+    "w": "clocktower",
+    "n": 23
+   },
+   {
+    "w": "jawans",
+    "n": 12
+   },
+   {
+    "w": "godown",
+    "n": 20
+   },
+   {
+    "w": "wallah",
+    "n": 21
+   },
+   {
+    "w": "squashy",
+    "n": 8
+   },
+   {
+    "w": "paan",
+    "n": 20
+   },
+   {
+    "w": "sweetmeats",
+    "n": 9
+   },
+   {
+    "w": "ayah",
+    "n": 27
+   },
+   {
+    "w": "illusionists",
+    "n": 11
+   },
+   {
+    "w": "nipa",
+    "n": 10
+   },
+   {
+    "w": "hillock",
+    "n": 32
+   },
+   {
+    "w": "dupatta",
+    "n": 8
+   },
+   {
+    "w": "signboards",
+    "n": 8
+   },
+   {
+    "w": "tetrapods",
+    "n": 9
+   },
+   {
+    "w": "bulbul",
+    "n": 8
+   }
+  ],
+  "words_to_know": [
+   {
+    "w": "sahib",
+    "n": 65
+   },
+   {
+    "w": "magicians",
+    "n": 58
+   },
+   {
+    "w": "saffron",
+    "n": 36
+   },
+   {
+    "w": "hillock",
+    "n": 32
+   },
+   {
+    "w": "chutney",
+    "n": 30
+   },
+   {
+    "w": "boatman",
+    "n": 27
+   },
+   {
+    "w": "perforated",
+    "n": 23
+   },
+   {
+    "w": "rickshaw",
+    "n": 22
+   },
+   {
+    "w": "odours",
+    "n": 22
+   },
+   {
+    "w": "wallah",
+    "n": 21
+   },
+   {
+    "w": "nostrils",
+    "n": 21
+   },
+   {
+    "w": "clutching",
+    "n": 20
+   },
+   {
+    "w": "awoke",
+    "n": 19
+   },
+   {
+    "w": "chests",
+    "n": 18
+   },
+   {
+    "w": "landowner",
+    "n": 16
+   },
+   {
+    "w": "djinn",
+    "n": 16
+   },
+   {
+    "w": "betel",
+    "n": 16
+   },
+   {
+    "w": "sniffing",
+    "n": 15
+   },
+   {
+    "w": "palaces",
+    "n": 15
+   },
+   {
+    "w": "cornfield",
+    "n": 15
+   },
+   {
+    "w": "triplets",
+    "n": 14
+   },
+   {
+    "w": "mutilated",
+    "n": 14
+   },
+   {
+    "w": "moustache",
+    "n": 14
+   },
+   {
+    "w": "giggling",
+    "n": 14
+   },
+   {
+    "w": "aunty",
+    "n": 14
+   },
+   {
+    "w": "abracadabra",
+    "n": 14
+   },
+   {
+    "w": "umbilical",
+    "n": 13
+   },
+   {
+    "w": "latrine",
+    "n": 13
+   },
+   {
+    "w": "invisibility",
+    "n": 13
+   },
+   {
+    "w": "dowry",
+    "n": 13
+   }
+  ]
+ },
+ "arc": {
+  "points": [
+   -0.181,
+   -0.314,
+   -0.436,
+   -0.524,
+   -0.575,
+   -0.677,
+   -0.648,
+   -0.535,
+   -0.381,
+   -0.335,
+   -0.189,
+   0.026,
+   0.309,
+   0.6,
+   0.716,
+   0.872,
+   0.983,
+   1.09,
+   1.319,
+   1.489,
+   1.568,
+   1.616,
+   1.585,
+   1.59,
+   1.484,
+   1.343,
+   1.159,
+   0.915,
+   0.727,
+   0.519,
+   0.204,
+   0.003,
+   -0.112,
+   -0.168,
+   -0.165,
+   -0.114,
+   -0.011,
+   0.04,
+   0.212,
+   0.383,
+   0.509,
+   0.626,
+   0.725,
+   0.868,
+   1.073,
+   1.19,
+   1.337,
+   1.318,
+   1.384,
+   1.458,
+   1.399,
+   1.261,
+   0.908,
+   0.437,
+   0.077,
+   -0.323,
+   -0.566,
+   -0.809,
+   -1.046,
+   -1.052,
+   -0.863,
+   -0.411,
+   0.098,
+   0.443,
+   0.733,
+   0.973,
+   1.195,
+   1.33,
+   1.204,
+   0.878,
+   0.347,
+   -0.267,
+   -0.749,
+   -1.031,
+   -1.251,
+   -1.439,
+   -1.649,
+   -1.638,
+   -1.571,
+   -1.389,
+   -1.117,
+   -0.9,
+   -0.844,
+   -0.933,
+   -1.124,
+   -1.21,
+   -1.382,
+   -1.513,
+   -1.669,
+   -1.796,
+   -1.849,
+   -1.795,
+   -1.623,
+   -1.302,
+   -0.962,
+   -0.635,
+   -0.453,
+   -0.225,
+   0.001,
+   0.225
+  ],
+  "chapter_marks": [],
+  "method": "VADER word sentiment on each page's word counts (no text), 100 equal slices, smoothed, z-scored"
+ },
+ "cast": {
+  "nodes": [
+   {
+    "id": "Sinai",
+    "mentions": 257,
+    "first_chapter": 1,
+    "by_chapter": [
+     3,
+     55,
+     55,
+     35,
+     18,
+     12,
+     36,
+     11,
+     17,
+     15
+    ]
+   },
+   {
+    "id": "Amina",
+    "mentions": 246,
+    "first_chapter": 2,
+    "by_chapter": [
+     0,
+     54,
+     90,
+     43,
+     16,
+     7,
+     22,
+     9,
+     4,
+     1
+    ]
+   },
+   {
+    "id": "Aziz",
+    "mentions": 232,
+    "first_chapter": 1,
+    "by_chapter": [
+     119,
+     27,
+     15,
+     6,
+     2,
+     30,
+     5,
+     9,
+     13,
+     6
+    ]
+   },
+   {
+    "id": "Padma",
+    "mentions": 220,
+    "first_chapter": 1,
+    "by_chapter": [
+     21,
+     26,
+     22,
+     10,
+     41,
+     16,
+     19,
+     21,
+     17,
+     27
+    ]
+   },
+   {
+    "id": "Saleem",
+    "mentions": 214,
+    "first_chapter": 1,
+    "by_chapter": [
+     3,
+     1,
+     15,
+     18,
+     18,
+     16,
+     50,
+     16,
+     43,
+     34
+    ]
+   },
+   {
+    "id": "Mary",
+    "mentions": 203,
+    "first_chapter": 2,
+    "by_chapter": [
+     0,
+     5,
+     62,
+     35,
+     16,
+     40,
+     20,
+     1,
+     7,
+     17
+    ]
+   },
+   {
+    "id": "Ahmed",
+    "mentions": 188,
+    "first_chapter": 1,
+    "by_chapter": [
+     1,
+     41,
+     63,
+     22,
+     7,
+     5,
+     36,
+     7,
+     4,
+     2
+    ]
+   },
+   {
+    "id": "India",
+    "mentions": 182,
+    "first_chapter": 1,
+    "by_chapter": [
+     14,
+     12,
+     24,
+     14,
+     13,
+     15,
+     15,
+     29,
+     26,
+     20
+    ]
+   },
+   {
+    "id": "Aadam",
+    "mentions": 151,
+    "first_chapter": 1,
+    "by_chapter": [
+     61,
+     13,
+     11,
+     4,
+     2,
+     16,
+     1,
+     3,
+     0,
+     40
+    ]
+   },
+   {
+    "id": "Methwold",
+    "mentions": 120,
+    "first_chapter": 1,
+    "by_chapter": [
+     1,
+     26,
+     54,
+     10,
+     12,
+     6,
+     4,
+     0,
+     3,
+     4
+    ]
+   },
+   {
+    "id": "Singh",
+    "mentions": 109,
+    "first_chapter": 3,
+    "by_chapter": [
+     0,
+     0,
+     1,
+     1,
+     0,
+     0,
+     0,
+     0,
+     59,
+     48
+    ]
+   },
+   {
+    "id": "Pereira",
+    "mentions": 103,
+    "first_chapter": 2,
+    "by_chapter": [
+     0,
+     2,
+     24,
+     20,
+     10,
+     20,
+     17,
+     1,
+     5,
+     4
+    ]
+   }
+  ],
+  "edges": [
+   {
+    "a": "Amina",
+    "b": "Sinai",
+    "w": 91
+   },
+   {
+    "a": "Ahmed",
+    "b": "Sinai",
+    "w": 86
+   },
+   {
+    "a": "Mary",
+    "b": "Pereira",
+    "w": 74
+   },
+   {
+    "a": "Ahmed",
+    "b": "Amina",
+    "w": 72
+   },
+   {
+    "a": "Aadam",
+    "b": "Aziz",
+    "w": 62
+   },
+   {
+    "a": "Saleem",
+    "b": "Sinai",
+    "w": 53
+   },
+   {
+    "a": "Amina",
+    "b": "Mary",
+    "w": 47
+   },
+   {
+    "a": "India",
+    "b": "Sinai",
+    "w": 44
+   },
+   {
+    "a": "Mary",
+    "b": "Sinai",
+    "w": 41
+   },
+   {
+    "a": "Amina",
+    "b": "Pereira",
+    "w": 39
+   },
+   {
+    "a": "Ahmed",
+    "b": "Mary",
+    "w": 35
+   },
+   {
+    "a": "Amina",
+    "b": "India",
+    "w": 34
+   },
+   {
+    "a": "Pereira",
+    "b": "Sinai",
+    "w": 33
+   },
+   {
+    "a": "India",
+    "b": "Saleem",
+    "w": 32
+   },
+   {
+    "a": "Amina",
+    "b": "Methwold",
+    "w": 31
+   },
+   {
+    "a": "India",
+    "b": "Padma",
+    "w": 30
+   },
+   {
+    "a": "Padma",
+    "b": "Sinai",
+    "w": 30
+   },
+   {
+    "a": "Ahmed",
+    "b": "Pereira",
+    "w": 29
+   },
+   {
+    "a": "Methwold",
+    "b": "Sinai",
+    "w": 29
+   },
+   {
+    "a": "Ahmed",
+    "b": "India",
+    "w": 28
+   },
+   {
+    "a": "Padma",
+    "b": "Saleem",
+    "w": 28
+   },
+   {
+    "a": "Mary",
+    "b": "Saleem",
+    "w": 28
+   },
+   {
+    "a": "Aziz",
+    "b": "India",
+    "w": 26
+   },
+   {
+    "a": "Amina",
+    "b": "Saleem",
+    "w": 25
+   },
+   {
+    "a": "Saleem",
+    "b": "Singh",
+    "w": 25
+   },
+   {
+    "a": "Aziz",
+    "b": "Sinai",
+    "w": 24
+   },
+   {
+    "a": "Amina",
+    "b": "Padma",
+    "w": 24
+   },
+   {
+    "a": "Mary",
+    "b": "Padma",
+    "w": 24
+   },
+   {
+    "a": "Ahmed",
+    "b": "Methwold",
+    "w": 24
+   },
+   {
+    "a": "Aziz",
+    "b": "Padma",
+    "w": 22
+   },
+   {
+    "a": "Ahmed",
+    "b": "Padma",
+    "w": 22
+   },
+   {
+    "a": "Amina",
+    "b": "Aziz",
+    "w": 22
+   },
+   {
+    "a": "Pereira",
+    "b": "Saleem",
+    "w": 22
+   },
+   {
+    "a": "Aadam",
+    "b": "Sinai",
+    "w": 21
+   },
+   {
+    "a": "Ahmed",
+    "b": "Aziz",
+    "w": 21
+   },
+   {
+    "a": "Mary",
+    "b": "Methwold",
+    "w": 21
+   },
+   {
+    "a": "Aadam",
+    "b": "Padma",
+    "w": 20
+   },
+   {
+    "a": "Padma",
+    "b": "Pereira",
+    "w": 20
+   },
+   {
+    "a": "Ahmed",
+    "b": "Saleem",
+    "w": 20
+   },
+   {
+    "a": "Aziz",
+    "b": "Saleem",
+    "w": 20
+   },
+   {
+    "a": "Methwold",
+    "b": "Pereira",
+    "w": 19
+   },
+   {
+    "a": "India",
+    "b": "Mary",
+    "w": 19
+   },
+   {
+    "a": "Sinai",
+    "b": "Singh",
+    "w": 18
+   },
+   {
+    "a": "Aziz",
+    "b": "Mary",
+    "w": 18
+   },
+   {
+    "a": "India",
+    "b": "Methwold",
+    "w": 17
+   },
+   {
+    "a": "Aadam",
+    "b": "India",
+    "w": 17
+   },
+   {
+    "a": "Methwold",
+    "b": "Padma",
+    "w": 17
+   },
+   {
+    "a": "Aziz",
+    "b": "Pereira",
+    "w": 17
+   },
+   {
+    "a": "India",
+    "b": "Pereira",
+    "w": 16
+   },
+   {
+    "a": "Aadam",
+    "b": "Amina",
+    "w": 15
+   },
+   {
+    "a": "Aadam",
+    "b": "Ahmed",
+    "w": 13
+   },
+   {
+    "a": "Aadam",
+    "b": "Singh",
+    "w": 13
+   },
+   {
+    "a": "Methwold",
+    "b": "Saleem",
+    "w": 12
+   },
+   {
+    "a": "India",
+    "b": "Singh",
+    "w": 11
+   },
+   {
+    "a": "Aadam",
+    "b": "Mary",
+    "w": 10
+   },
+   {
+    "a": "Aadam",
+    "b": "Pereira",
+    "w": 10
+   },
+   {
+    "a": "Aadam",
+    "b": "Saleem",
+    "w": 9
+   },
+   {
+    "a": "Aziz",
+    "b": "Methwold",
+    "w": 8
+   },
+   {
+    "a": "Aziz",
+    "b": "Singh",
+    "w": 6
+   },
+   {
+    "a": "Aadam",
+    "b": "Methwold",
+    "w": 5
+   },
+   {
+    "a": "Padma",
+    "b": "Singh",
+    "w": 5
+   },
+   {
+    "a": "Ahmed",
+    "b": "Singh",
+    "w": 4
+   }
+  ],
+  "slices": 10,
+  "method": "The most-named proper nouns in HathiTrust's per-page word counts (can include places). Two are linked when named on the same page 3+ times. Columns are tenths of the book."
+ }
+}

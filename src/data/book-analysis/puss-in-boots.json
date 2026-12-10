@@ -1,0 +1,345 @@
+{
+ "slug": "puss-in-boots",
+ "source": {
+  "name": "HathiTrust",
+  "id": "hvd.32044089138655",
+  "title": "Puss in boots;",
+  "url": "https://babel.hathitrust.org/cgi/pt?id=hvd.32044089138655",
+  "edition": "1907"
+ },
+ "method": "word-counts",
+ "auto": true,
+ "role": "page",
+ "label": null,
+ "words": 4871,
+ "sentences": 257,
+ "pages": 59,
+ "hours_silent": 0.3,
+ "hours_aloud": 0.5,
+ "difficulty": {
+  "fk_grade": 7.1,
+  "words_per_sentence": 19.0,
+  "median_sentence": null,
+  "long_sentence_share": null,
+  "syllables_per_word": 1.29
+ },
+ "dialogue_share": null,
+ "generated": "2026-12-10",
+ "vocabulary": {
+  "unique_words": 1176,
+  "ttr_1000": 0.385,
+  "rare_share": 0.0234,
+  "distinctive": [
+   {
+    "w": "ogre",
+    "n": 24
+   },
+   {
+    "w": "miller",
+    "n": 23
+   },
+   {
+    "w": "replied",
+    "n": 11
+   },
+   {
+    "w": "mill",
+    "n": 9
+   },
+   {
+    "w": "castle",
+    "n": 9
+   },
+   {
+    "w": "king",
+    "n": 39
+   },
+   {
+    "w": "master",
+    "n": 13
+   },
+   {
+    "w": "lord",
+    "n": 9
+   },
+   {
+    "w": "father",
+    "n": 11
+   },
+   {
+    "w": "young",
+    "n": 13
+   },
+   {
+    "w": "asked",
+    "n": 9
+   },
+   {
+    "w": "quite",
+    "n": 8
+   },
+   {
+    "w": "large",
+    "n": 8
+   },
+   {
+    "w": "came",
+    "n": 10
+   },
+   {
+    "w": "went",
+    "n": 9
+   },
+   {
+    "w": "kind",
+    "n": 8
+   },
+   {
+    "w": "thought",
+    "n": 11
+   },
+   {
+    "w": "tell",
+    "n": 9
+   },
+   {
+    "w": "next",
+    "n": 8
+   },
+   {
+    "w": "home",
+    "n": 10
+   },
+   {
+    "w": "made",
+    "n": 9
+   },
+   {
+    "w": "great",
+    "n": 8
+   },
+   {
+    "w": "make",
+    "n": 8
+   }
+  ],
+  "words_to_know": [
+   {
+    "w": "mincemeat",
+    "n": 4
+   },
+   {
+    "w": "bowing",
+    "n": 4
+   },
+   {
+    "w": "stroking",
+    "n": 3
+   },
+   {
+    "w": "pastures",
+    "n": 3
+   },
+   {
+    "w": "moustache",
+    "n": 3
+   },
+   {
+    "w": "exclaimed",
+    "n": 3
+   },
+   {
+    "w": "courtiers",
+    "n": 3
+   },
+   {
+    "w": "arching",
+    "n": 3
+   },
+   {
+    "w": "abode",
+    "n": 3
+   }
+  ]
+ },
+ "arc": {
+  "points": [
+   0.17,
+   0.185,
+   0.196,
+   0.124,
+   0.067,
+   0.014,
+   -0.018,
+   -0.034,
+   -0.167,
+   -0.284,
+   -0.401,
+   -0.566,
+   -0.658,
+   -0.751,
+   -0.875,
+   -0.999,
+   -1.123,
+   -1.227,
+   -1.331,
+   -1.435,
+   -1.531,
+   -1.626,
+   -1.722,
+   -1.802,
+   -1.855,
+   -1.908,
+   -1.879,
+   -1.851,
+   -1.822,
+   -1.667,
+   -1.446,
+   -1.224,
+   -1.003,
+   -0.892,
+   -0.781,
+   -0.711,
+   -0.589,
+   -0.467,
+   -0.432,
+   -0.53,
+   -0.627,
+   -0.725,
+   -0.515,
+   -0.305,
+   -0.096,
+   -0.032,
+   0.031,
+   0.094,
+   0.243,
+   0.392,
+   0.542,
+   0.298,
+   0.054,
+   -0.19,
+   -0.264,
+   -0.339,
+   -0.413,
+   -0.528,
+   -0.515,
+   -0.502,
+   -0.32,
+   -0.068,
+   0.185,
+   0.332,
+   0.479,
+   0.626,
+   0.793,
+   0.831,
+   0.869,
+   0.907,
+   0.89,
+   0.872,
+   0.885,
+   0.899,
+   1.006,
+   1.113,
+   1.096,
+   1.079,
+   1.062,
+   0.944,
+   0.826,
+   0.795,
+   0.764,
+   0.546,
+   0.328,
+   0.413,
+   0.497,
+   0.581,
+   0.874,
+   1.167,
+   1.286,
+   1.406,
+   1.656,
+   1.954,
+   1.875,
+   1.833,
+   1.882,
+   1.786,
+   1.66,
+   1.638
+  ],
+  "chapter_marks": [],
+  "method": "VADER word sentiment on each page's word counts (no text), 100 equal slices, smoothed, z-scored"
+ },
+ "cast": {
+  "nodes": [
+   {
+    "id": "Puss",
+    "mentions": 54,
+    "first_chapter": 1,
+    "by_chapter": [
+     5,
+     4,
+     4,
+     4,
+     2,
+     13,
+     2,
+     5,
+     11,
+     4
+    ]
+   },
+   {
+    "id": "Gabriel",
+    "mentions": 24,
+    "first_chapter": 2,
+    "by_chapter": [
+     0,
+     9,
+     4,
+     4,
+     0,
+     0,
+     0,
+     0,
+     3,
+     4
+    ]
+   },
+   {
+    "id": "Carabas",
+    "mentions": 21,
+    "first_chapter": 4,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     1,
+     1,
+     4,
+     7,
+     2,
+     3,
+     3
+    ]
+   }
+  ],
+  "edges": [
+   {
+    "a": "Carabas",
+    "b": "Puss",
+    "w": 9
+   },
+   {
+    "a": "Gabriel",
+    "b": "Puss",
+    "w": 7
+   },
+   {
+    "a": "Carabas",
+    "b": "Gabriel",
+    "w": 3
+   }
+  ],
+  "slices": 10,
+  "method": "The most-named proper nouns in HathiTrust's per-page word counts (can include places). Two are linked when named on the same page 3+ times. Columns are tenths of the book."
+ }
+}

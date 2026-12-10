@@ -1,0 +1,831 @@
+{
+ "slug": "m-c-higgins-the-great",
+ "source": {
+  "name": "HathiTrust",
+  "id": "uc1.b4089055",
+  "title": "M. C. Higgins, the great.",
+  "url": "https://babel.hathitrust.org/cgi/pt?id=uc1.b4089055",
+  "edition": "1974"
+ },
+ "method": "word-counts",
+ "auto": true,
+ "role": "page",
+ "label": null,
+ "words": 69572,
+ "sentences": 7575,
+ "pages": 287,
+ "hours_silent": 4.6,
+ "hours_aloud": 7.7,
+ "difficulty": {
+  "fk_grade": 2.6,
+  "words_per_sentence": 9.2,
+  "median_sentence": null,
+  "long_sentence_share": null,
+  "syllables_per_word": 1.24
+ },
+ "dialogue_share": null,
+ "generated": "2026-12-10",
+ "vocabulary": {
+  "unique_words": 4895,
+  "ttr_1000": 0.395,
+  "rare_share": 0.022,
+  "distinctive": [
+   {
+    "w": "icemen",
+    "n": 9
+   },
+   {
+    "w": "witchy",
+    "n": 34
+   },
+   {
+    "w": "outcropping",
+    "n": 24
+   },
+   {
+    "w": "glinting",
+    "n": 13
+   },
+   {
+    "w": "yodel",
+    "n": 17
+   },
+   {
+    "w": "boughs",
+    "n": 8
+   },
+   {
+    "w": "undergrowth",
+    "n": 15
+   },
+   {
+    "w": "grinned",
+    "n": 22
+   },
+   {
+    "w": "gully",
+    "n": 36
+   },
+   {
+    "w": "mountainside",
+    "n": 15
+   },
+   {
+    "w": "ravine",
+    "n": 26
+   },
+   {
+    "w": "glint",
+    "n": 8
+   },
+   {
+    "w": "glanced",
+    "n": 24
+   },
+   {
+    "w": "howdy",
+    "n": 18
+   },
+   {
+    "w": "gazed",
+    "n": 10
+   },
+   {
+    "w": "sighed",
+    "n": 18
+   },
+   {
+    "w": "cirque",
+    "n": 11
+   },
+   {
+    "w": "jerked",
+    "n": 9
+   },
+   {
+    "w": "nodded",
+    "n": 27
+   },
+   {
+    "w": "stillness",
+    "n": 10
+   },
+   {
+    "w": "stared",
+    "n": 41
+   },
+   {
+    "w": "overalls",
+    "n": 8
+   },
+   {
+    "w": "pole",
+    "n": 125
+   },
+   {
+    "w": "whispered",
+    "n": 19
+   }
+  ],
+  "words_to_know": [
+   {
+    "w": "gully",
+    "n": 36
+   },
+   {
+    "w": "witchy",
+    "n": 34
+   },
+   {
+    "w": "ravine",
+    "n": 26
+   },
+   {
+    "w": "outcropping",
+    "n": 24
+   },
+   {
+    "w": "glanced",
+    "n": 24
+   },
+   {
+    "w": "grinned",
+    "n": 22
+   },
+   {
+    "w": "sighed",
+    "n": 18
+   },
+   {
+    "w": "howdy",
+    "n": 18
+   },
+   {
+    "w": "yodel",
+    "n": 17
+   },
+   {
+    "w": "undergrowth",
+    "n": 15
+   },
+   {
+    "w": "mountainside",
+    "n": 15
+   },
+   {
+    "w": "glinting",
+    "n": 13
+   },
+   {
+    "w": "cirque",
+    "n": 11
+   },
+   {
+    "w": "stillness",
+    "n": 10
+   },
+   {
+    "w": "pedals",
+    "n": 10
+   },
+   {
+    "w": "gazed",
+    "n": 10
+   },
+   {
+    "w": "jerked",
+    "n": 9
+   },
+   {
+    "w": "skillet",
+    "n": 8
+   },
+   {
+    "w": "overalls",
+    "n": 8
+   },
+   {
+    "w": "hurried",
+    "n": 8
+   },
+   {
+    "w": "glint",
+    "n": 8
+   },
+   {
+    "w": "eased",
+    "n": 8
+   },
+   {
+    "w": "boughs",
+    "n": 8
+   },
+   {
+    "w": "anxiously",
+    "n": 8
+   },
+   {
+    "w": "leaped",
+    "n": 7
+   },
+   {
+    "w": "crouch",
+    "n": 7
+   },
+   {
+    "w": "crawled",
+    "n": 7
+   },
+   {
+    "w": "squinting",
+    "n": 6
+   },
+   {
+    "w": "scraped",
+    "n": 6
+   },
+   {
+    "w": "possum",
+    "n": 6
+   }
+  ]
+ },
+ "arc": {
+  "points": [
+   0.822,
+   0.794,
+   0.764,
+   0.73,
+   0.718,
+   0.746,
+   0.619,
+   0.463,
+   0.384,
+   0.234,
+   0.241,
+   0.301,
+   0.426,
+   0.431,
+   0.419,
+   0.513,
+   0.603,
+   0.649,
+   0.708,
+   0.599,
+   0.357,
+   0.02,
+   -0.165,
+   -0.215,
+   -0.268,
+   -0.229,
+   -0.179,
+   -0.193,
+   -0.194,
+   -0.143,
+   -0.15,
+   -0.187,
+   -0.396,
+   -0.537,
+   -0.752,
+   -0.956,
+   -1.083,
+   -1.117,
+   -1.019,
+   -0.731,
+   -0.405,
+   -0.107,
+   0.061,
+   0.254,
+   0.398,
+   0.589,
+   0.764,
+   0.875,
+   0.836,
+   0.699,
+   0.641,
+   0.549,
+   0.456,
+   0.338,
+   0.094,
+   -0.197,
+   -0.615,
+   -0.907,
+   -1.155,
+   -1.347,
+   -1.431,
+   -1.568,
+   -1.614,
+   -1.639,
+   -1.641,
+   -1.466,
+   -1.428,
+   -1.383,
+   -1.433,
+   -1.389,
+   -1.242,
+   -1.085,
+   -0.777,
+   -0.385,
+   -0.05,
+   0.456,
+   0.898,
+   1.417,
+   1.702,
+   1.98,
+   2.169,
+   2.245,
+   2.198,
+   2.082,
+   1.831,
+   1.669,
+   1.388,
+   1.249,
+   0.956,
+   0.59,
+   0.223,
+   -0.078,
+   -0.377,
+   -0.664,
+   -0.996,
+   -1.176,
+   -1.392,
+   -1.539,
+   -1.563,
+   -1.584
+  ],
+  "chapter_marks": [],
+  "method": "VADER word sentiment on each page's word counts (no text), 100 equal slices, smoothed, z-scored"
+ },
+ "cast": {
+  "nodes": [
+   {
+    "id": "Jones",
+    "mentions": 423,
+    "first_chapter": 1,
+    "by_chapter": [
+     7,
+     3,
+     147,
+     44,
+     47,
+     9,
+     72,
+     25,
+     15,
+     54
+    ]
+   },
+   {
+    "id": "Ben",
+    "mentions": 255,
+    "first_chapter": 1,
+    "by_chapter": [
+     79,
+     3,
+     0,
+     26,
+     4,
+     0,
+     2,
+     63,
+     41,
+     37
+    ]
+   },
+   {
+    "id": "Banina",
+    "mentions": 167,
+    "first_chapter": 2,
+    "by_chapter": [
+     0,
+     1,
+     4,
+     19,
+     71,
+     5,
+     3,
+     1,
+     29,
+     34
+    ]
+   },
+   {
+    "id": "Lurhetta",
+    "mentions": 143,
+    "first_chapter": 7,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     17,
+     51,
+     48,
+     27
+    ]
+   },
+   {
+    "id": "Sarah",
+    "mentions": 124,
+    "first_chapter": 1,
+    "by_chapter": [
+     19,
+     25,
+     22,
+     20,
+     3,
+     0,
+     3,
+     4,
+     6,
+     22
+    ]
+   },
+   {
+    "id": "Lewis",
+    "mentions": 120,
+    "first_chapter": 2,
+    "by_chapter": [
+     0,
+     66,
+     1,
+     5,
+     29,
+     0,
+     2,
+     0,
+     16,
+     1
+    ]
+   },
+   {
+    "id": "Macie",
+    "mentions": 114,
+    "first_chapter": 2,
+    "by_chapter": [
+     0,
+     7,
+     11,
+     11,
+     6,
+     36,
+     22,
+     0,
+     5,
+     16
+    ]
+   },
+   {
+    "id": "Killburn",
+    "mentions": 107,
+    "first_chapter": 1,
+    "by_chapter": [
+     17,
+     0,
+     0,
+     0,
+     2,
+     0,
+     4,
+     26,
+     56,
+     2
+    ]
+   },
+   {
+    "id": "Harper",
+    "mentions": 39,
+    "first_chapter": 2,
+    "by_chapter": [
+     0,
+     2,
+     6,
+     4,
+     3,
+     9,
+     6,
+     0,
+     4,
+     5
+    ]
+   },
+   {
+    "id": "Lennie",
+    "mentions": 30,
+    "first_chapter": 2,
+    "by_chapter": [
+     0,
+     2,
+     6,
+     2,
+     1,
+     5,
+     4,
+     1,
+     2,
+     7
+    ]
+   },
+   {
+    "id": "Pearl",
+    "mentions": 29,
+    "first_chapter": 2,
+    "by_chapter": [
+     0,
+     7,
+     4,
+     3,
+     3,
+     5,
+     4,
+     0,
+     1,
+     2
+    ]
+   },
+   {
+    "id": "James",
+    "mentions": 28,
+    "first_chapter": 2,
+    "by_chapter": [
+     0,
+     10,
+     1,
+     2,
+     12,
+     0,
+     1,
+     0,
+     2,
+     0
+    ]
+   }
+  ],
+  "edges": [
+   {
+    "a": "Banina",
+    "b": "Jones",
+    "w": 48
+   },
+   {
+    "a": "Jones",
+    "b": "Macie",
+    "w": 38
+   },
+   {
+    "a": "Ben",
+    "b": "Lurhetta",
+    "w": 35
+   },
+   {
+    "a": "Jones",
+    "b": "Sarah",
+    "w": 34
+   },
+   {
+    "a": "Ben",
+    "b": "Killburn",
+    "w": 32
+   },
+   {
+    "a": "Harper",
+    "b": "Macie",
+    "w": 28
+   },
+   {
+    "a": "Banina",
+    "b": "Macie",
+    "w": 25
+   },
+   {
+    "a": "Jones",
+    "b": "Lurhetta",
+    "w": 24
+   },
+   {
+    "a": "Killburn",
+    "b": "Lurhetta",
+    "w": 24
+   },
+   {
+    "a": "Macie",
+    "b": "Pearl",
+    "w": 23
+   },
+   {
+    "a": "James",
+    "b": "Lewis",
+    "w": 23
+   },
+   {
+    "a": "Ben",
+    "b": "Sarah",
+    "w": 21
+   },
+   {
+    "a": "Lennie",
+    "b": "Macie",
+    "w": 20
+   },
+   {
+    "a": "Harper",
+    "b": "Jones",
+    "w": 18
+   },
+   {
+    "a": "Jones",
+    "b": "Lewis",
+    "w": 18
+   },
+   {
+    "a": "Banina",
+    "b": "Lewis",
+    "w": 18
+   },
+   {
+    "a": "Harper",
+    "b": "Lennie",
+    "w": 16
+   },
+   {
+    "a": "Lewis",
+    "b": "Sarah",
+    "w": 16
+   },
+   {
+    "a": "Banina",
+    "b": "Sarah",
+    "w": 16
+   },
+   {
+    "a": "Jones",
+    "b": "Lennie",
+    "w": 15
+   },
+   {
+    "a": "Jones",
+    "b": "Pearl",
+    "w": 15
+   },
+   {
+    "a": "Banina",
+    "b": "Harper",
+    "w": 14
+   },
+   {
+    "a": "Ben",
+    "b": "Jones",
+    "w": 14
+   },
+   {
+    "a": "Lurhetta",
+    "b": "Sarah",
+    "w": 14
+   },
+   {
+    "a": "Macie",
+    "b": "Sarah",
+    "w": 12
+   },
+   {
+    "a": "Banina",
+    "b": "Lennie",
+    "w": 11
+   },
+   {
+    "a": "Banina",
+    "b": "Lurhetta",
+    "w": 11
+   },
+   {
+    "a": "Banina",
+    "b": "Pearl",
+    "w": 10
+   },
+   {
+    "a": "James",
+    "b": "Jones",
+    "w": 10
+   },
+   {
+    "a": "Lurhetta",
+    "b": "Macie",
+    "w": 10
+   },
+   {
+    "a": "Harper",
+    "b": "Pearl",
+    "w": 9
+   },
+   {
+    "a": "Lennie",
+    "b": "Pearl",
+    "w": 9
+   },
+   {
+    "a": "Lewis",
+    "b": "Macie",
+    "w": 9
+   },
+   {
+    "a": "Banina",
+    "b": "James",
+    "w": 9
+   },
+   {
+    "a": "Pearl",
+    "b": "Sarah",
+    "w": 8
+   },
+   {
+    "a": "James",
+    "b": "Sarah",
+    "w": 8
+   },
+   {
+    "a": "Jones",
+    "b": "Killburn",
+    "w": 8
+   },
+   {
+    "a": "Killburn",
+    "b": "Sarah",
+    "w": 7
+   },
+   {
+    "a": "Lewis",
+    "b": "Pearl",
+    "w": 5
+   },
+   {
+    "a": "James",
+    "b": "Macie",
+    "w": 5
+   },
+   {
+    "a": "Harper",
+    "b": "Sarah",
+    "w": 5
+   },
+   {
+    "a": "Banina",
+    "b": "Ben",
+    "w": 5
+   },
+   {
+    "a": "Ben",
+    "b": "Lewis",
+    "w": 4
+   },
+   {
+    "a": "James",
+    "b": "Pearl",
+    "w": 4
+   },
+   {
+    "a": "Banina",
+    "b": "Killburn",
+    "w": 4
+   },
+   {
+    "a": "Harper",
+    "b": "Lurhetta",
+    "w": 4
+   },
+   {
+    "a": "Ben",
+    "b": "James",
+    "w": 3
+   },
+   {
+    "a": "Lennie",
+    "b": "Sarah",
+    "w": 3
+   },
+   {
+    "a": "Harper",
+    "b": "Lewis",
+    "w": 3
+   },
+   {
+    "a": "Lurhetta",
+    "b": "Pearl",
+    "w": 3
+   },
+   {
+    "a": "Lennie",
+    "b": "Lurhetta",
+    "w": 3
+   },
+   {
+    "a": "Lewis",
+    "b": "Lurhetta",
+    "w": 3
+   }
+  ],
+  "slices": 10,
+  "method": "The most-named proper nouns in HathiTrust's per-page word counts (can include places). Two are linked when named on the same page 3+ times. Columns are tenths of the book."
+ }
+}

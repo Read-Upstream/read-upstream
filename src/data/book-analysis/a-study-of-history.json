@@ -1,0 +1,876 @@
+{
+ "slug": "a-study-of-history",
+ "source": {
+  "name": "HathiTrust",
+  "id": "uc1.31822006379192",
+  "title": "A study of history",
+  "url": "https://babel.hathitrust.org/cgi/pt?id=uc1.31822006379192",
+  "edition": "1954"
+ },
+ "method": "word-counts",
+ "auto": true,
+ "role": "page",
+ "label": null,
+ "words": 366786,
+ "sentences": 11968,
+ "pages": 716,
+ "hours_silent": 24.5,
+ "hours_aloud": 40.8,
+ "difficulty": {
+  "fk_grade": 15.3,
+  "words_per_sentence": 30.6,
+  "median_sentence": null,
+  "long_sentence_share": null,
+  "syllables_per_word": 1.61
+ },
+ "dialogue_share": null,
+ "generated": "2026-12-10",
+ "vocabulary": {
+  "unique_words": 21505,
+  "ttr_1000": 0.428,
+  "rare_share": 0.0662,
+  "distinctive": [
+   {
+    "w": "proletariats",
+    "n": 39
+   },
+   {
+    "w": "oecumenical",
+    "n": 32
+   },
+   {
+    "w": "lingue",
+    "n": 20
+   },
+   {
+    "w": "vulgarization",
+    "n": 20
+   },
+   {
+    "w": "disintegrations",
+    "n": 29
+   },
+   {
+    "w": "petrifaction",
+    "n": 17
+   },
+   {
+    "w": "eundem",
+    "n": 19
+   },
+   {
+    "w": "identic",
+    "n": 10
+   },
+   {
+    "w": "predestinarian",
+    "n": 8
+   },
+   {
+    "w": "proletariat",
+    "n": 559
+   },
+   {
+    "w": "votaries",
+    "n": 12
+   },
+   {
+    "w": "auxilia",
+    "n": 10
+   },
+   {
+    "w": "fortiori",
+    "n": 14
+   },
+   {
+    "w": "partibus",
+    "n": 10
+   },
+   {
+    "w": "syncretistic",
+    "n": 11
+   },
+   {
+    "w": "interregnum",
+    "n": 64
+   },
+   {
+    "w": "passim",
+    "n": 37
+   },
+   {
+    "w": "warbands",
+    "n": 8
+   },
+   {
+    "w": "wastrels",
+    "n": 8
+   },
+   {
+    "w": "devant",
+    "n": 43
+   },
+   {
+    "w": "franche",
+    "n": 20
+   },
+   {
+    "w": "avait",
+    "n": 12
+   },
+   {
+    "w": "mimesis",
+    "n": 34
+   },
+   {
+    "w": "vernaculars",
+    "n": 15
+   }
+  ],
+  "words_to_know": [
+   {
+    "w": "proletariat",
+    "n": 559
+   },
+   {
+    "w": "barbarian",
+    "n": 448
+   },
+   {
+    "w": "footnote",
+    "n": 355
+   },
+   {
+    "w": "disintegration",
+    "n": 187
+   },
+   {
+    "w": "disintegrating",
+    "n": 133
+   },
+   {
+    "w": "proletarian",
+    "n": 94
+   },
+   {
+    "w": "conquerors",
+    "n": 75
+   },
+   {
+    "w": "frontiers",
+    "n": 74
+   },
+   {
+    "w": "barbarism",
+    "n": 68
+   },
+   {
+    "w": "schism",
+    "n": 66
+   },
+   {
+    "w": "lingua",
+    "n": 65
+   },
+   {
+    "w": "franca",
+    "n": 65
+   },
+   {
+    "w": "abortive",
+    "n": 65
+   },
+   {
+    "w": "interregnum",
+    "n": 64
+   },
+   {
+    "w": "dominions",
+    "n": 54
+   },
+   {
+    "w": "sedentary",
+    "n": 47
+   },
+   {
+    "w": "horde",
+    "n": 44
+   },
+   {
+    "w": "parochial",
+    "n": 43
+   },
+   {
+    "w": "emperors",
+    "n": 43
+   },
+   {
+    "w": "devant",
+    "n": 43
+   },
+   {
+    "w": "limes",
+    "n": 38
+   },
+   {
+    "w": "hitherto",
+    "n": 38
+   },
+   {
+    "w": "conquests",
+    "n": 38
+   },
+   {
+    "w": "philosophies",
+    "n": 37
+   },
+   {
+    "w": "paganism",
+    "n": 37
+   },
+   {
+    "w": "worships",
+    "n": 36
+   },
+   {
+    "w": "mercenaries",
+    "n": 36
+   },
+   {
+    "w": "derelict",
+    "n": 36
+   },
+   {
+    "w": "bosom",
+    "n": 36
+   },
+   {
+    "w": "mimesis",
+    "n": 34
+   }
+  ]
+ },
+ "arc": {
+  "points": [
+   -1.154,
+   -1.107,
+   -1.116,
+   -1.064,
+   -1.027,
+   -0.994,
+   -0.904,
+   -0.899,
+   -1.021,
+   -1.086,
+   -1.115,
+   -1.006,
+   -0.95,
+   -0.881,
+   -0.779,
+   -0.712,
+   -0.655,
+   -0.481,
+   -0.324,
+   -0.171,
+   -0.204,
+   -0.272,
+   -0.392,
+   -0.507,
+   -0.593,
+   -0.66,
+   -0.792,
+   -0.934,
+   -1.115,
+   -1.221,
+   -1.282,
+   -1.298,
+   -1.27,
+   -1.262,
+   -1.194,
+   -1.089,
+   -0.976,
+   -0.894,
+   -0.787,
+   -0.678,
+   -0.533,
+   -0.414,
+   -0.258,
+   -0.174,
+   -0.098,
+   -0.044,
+   -0.002,
+   0.048,
+   0.089,
+   0.06,
+   0.016,
+   -0.075,
+   -0.182,
+   -0.36,
+   -0.533,
+   -0.595,
+   -0.684,
+   -0.76,
+   -0.792,
+   -0.819,
+   -0.847,
+   -0.8,
+   -0.604,
+   -0.374,
+   -0.207,
+   -0.023,
+   0.195,
+   0.449,
+   0.701,
+   0.986,
+   1.231,
+   1.35,
+   1.417,
+   1.48,
+   1.509,
+   1.466,
+   1.42,
+   1.383,
+   1.311,
+   1.252,
+   1.256,
+   1.329,
+   1.426,
+   1.593,
+   1.741,
+   1.71,
+   1.669,
+   1.637,
+   1.609,
+   1.572,
+   1.486,
+   1.371,
+   1.165,
+   1.016,
+   1.093,
+   1.171,
+   1.197,
+   1.213,
+   1.211,
+   1.222
+  ],
+  "chapter_marks": [],
+  "method": "VADER word sentiment on each page's word counts (no text), 100 equal slices, smoothed, z-scored"
+ },
+ "cast": {
+  "nodes": [
+   {
+    "id": "Hellenic",
+    "mentions": 812,
+    "first_chapter": 1,
+    "by_chapter": [
+     153,
+     135,
+     72,
+     72,
+     13,
+     121,
+     67,
+     69,
+     61,
+     49
+    ]
+   },
+   {
+    "id": "Roman",
+    "mentions": 714,
+    "first_chapter": 1,
+    "by_chapter": [
+     100,
+     60,
+     26,
+     127,
+     56,
+     53,
+     111,
+     32,
+     90,
+     59
+    ]
+   },
+   {
+    "id": "Syriac",
+    "mentions": 368,
+    "first_chapter": 1,
+    "by_chapter": [
+     23,
+     82,
+     10,
+     86,
+     14,
+     60,
+     20,
+     20,
+     34,
+     19
+    ]
+   },
+   {
+    "id": "Egyptiac",
+    "mentions": 258,
+    "first_chapter": 1,
+    "by_chapter": [
+     63,
+     8,
+     25,
+     47,
+     21,
+     8,
+     12,
+     40,
+     4,
+     30
+    ]
+   },
+   {
+    "id": "Christianity",
+    "mentions": 215,
+    "first_chapter": 1,
+    "by_chapter": [
+     2,
+     46,
+     18,
+     16,
+     9,
+     28,
+     13,
+     26,
+     28,
+     29
+    ]
+   },
+   {
+    "id": "London",
+    "mentions": 186,
+    "first_chapter": 1,
+    "by_chapter": [
+     7,
+     36,
+     23,
+     0,
+     22,
+     14,
+     20,
+     30,
+     10,
+     24
+    ]
+   },
+   {
+    "id": "Indic",
+    "mentions": 183,
+    "first_chapter": 1,
+    "by_chapter": [
+     15,
+     58,
+     5,
+     25,
+     1,
+     34,
+     15,
+     8,
+     19,
+     3
+    ]
+   },
+   {
+    "id": "Ottoman",
+    "mentions": 176,
+    "first_chapter": 1,
+    "by_chapter": [
+     5,
+     37,
+     7,
+     0,
+     53,
+     8,
+     21,
+     26,
+     7,
+     12
+    ]
+   },
+   {
+    "id": "India",
+    "mentions": 135,
+    "first_chapter": 1,
+    "by_chapter": [
+     8,
+     18,
+     12,
+     20,
+     18,
+     3,
+     6,
+     18,
+     20,
+     12
+    ]
+   },
+   {
+    "id": "Rome",
+    "mentions": 129,
+    "first_chapter": 1,
+    "by_chapter": [
+     12,
+     8,
+     8,
+     26,
+     16,
+     5,
+     12,
+     4,
+     19,
+     19
+    ]
+   },
+   {
+    "id": "Islam",
+    "mentions": 110,
+    "first_chapter": 2,
+    "by_chapter": [
+     0,
+     25,
+     3,
+     6,
+     5,
+     14,
+     1,
+     4,
+     1,
+     51
+    ]
+   },
+   {
+    "id": "China",
+    "mentions": 109,
+    "first_chapter": 1,
+    "by_chapter": [
+     18,
+     20,
+     5,
+     3,
+     19,
+     20,
+     5,
+     17,
+     0,
+     2
+    ]
+   }
+  ],
+  "edges": [
+   {
+    "a": "Hellenic",
+    "b": "Roman",
+    "w": 157
+   },
+   {
+    "a": "Hellenic",
+    "b": "Syriac",
+    "w": 94
+   },
+   {
+    "a": "Christianity",
+    "b": "Hellenic",
+    "w": 86
+   },
+   {
+    "a": "Roman",
+    "b": "Syriac",
+    "w": 65
+   },
+   {
+    "a": "Christianity",
+    "b": "Roman",
+    "w": 56
+   },
+   {
+    "a": "Hellenic",
+    "b": "London",
+    "w": 53
+   },
+   {
+    "a": "Egyptiac",
+    "b": "Hellenic",
+    "w": 51
+   },
+   {
+    "a": "Christianity",
+    "b": "Syriac",
+    "w": 51
+   },
+   {
+    "a": "Roman",
+    "b": "Rome",
+    "w": 51
+   },
+   {
+    "a": "Hellenic",
+    "b": "Indic",
+    "w": 45
+   },
+   {
+    "a": "Hellenic",
+    "b": "Rome",
+    "w": 45
+   },
+   {
+    "a": "London",
+    "b": "Roman",
+    "w": 42
+   },
+   {
+    "a": "Indic",
+    "b": "Syriac",
+    "w": 40
+   },
+   {
+    "a": "Egyptiac",
+    "b": "Syriac",
+    "w": 32
+   },
+   {
+    "a": "Christianity",
+    "b": "Islam",
+    "w": 30
+   },
+   {
+    "a": "Ottoman",
+    "b": "Roman",
+    "w": 27
+   },
+   {
+    "a": "Hellenic",
+    "b": "India",
+    "w": 26
+   },
+   {
+    "a": "Christianity",
+    "b": "London",
+    "w": 26
+   },
+   {
+    "a": "India",
+    "b": "London",
+    "w": 25
+   },
+   {
+    "a": "India",
+    "b": "Syriac",
+    "w": 23
+   },
+   {
+    "a": "Islam",
+    "b": "Syriac",
+    "w": 23
+   },
+   {
+    "a": "China",
+    "b": "Hellenic",
+    "w": 22
+   },
+   {
+    "a": "India",
+    "b": "Indic",
+    "w": 22
+   },
+   {
+    "a": "London",
+    "b": "Syriac",
+    "w": 22
+   },
+   {
+    "a": "Christianity",
+    "b": "Indic",
+    "w": 21
+   },
+   {
+    "a": "India",
+    "b": "Roman",
+    "w": 21
+   },
+   {
+    "a": "Hellenic",
+    "b": "Islam",
+    "w": 21
+   },
+   {
+    "a": "Egyptiac",
+    "b": "Roman",
+    "w": 20
+   },
+   {
+    "a": "China",
+    "b": "Roman",
+    "w": 19
+   },
+   {
+    "a": "Islam",
+    "b": "Roman",
+    "w": 19
+   },
+   {
+    "a": "China",
+    "b": "Syriac",
+    "w": 18
+   },
+   {
+    "a": "Egyptiac",
+    "b": "London",
+    "w": 17
+   },
+   {
+    "a": "Indic",
+    "b": "London",
+    "w": 17
+   },
+   {
+    "a": "China",
+    "b": "London",
+    "w": 16
+   },
+   {
+    "a": "London",
+    "b": "Ottoman",
+    "w": 16
+   },
+   {
+    "a": "China",
+    "b": "Christianity",
+    "w": 14
+   },
+   {
+    "a": "Hellenic",
+    "b": "Ottoman",
+    "w": 14
+   },
+   {
+    "a": "Christianity",
+    "b": "Rome",
+    "w": 14
+   },
+   {
+    "a": "Egyptiac",
+    "b": "Indic",
+    "w": 13
+   },
+   {
+    "a": "Indic",
+    "b": "Roman",
+    "w": 13
+   },
+   {
+    "a": "Christianity",
+    "b": "India",
+    "w": 13
+   },
+   {
+    "a": "Islam",
+    "b": "London",
+    "w": 13
+   },
+   {
+    "a": "Rome",
+    "b": "Syriac",
+    "w": 12
+   },
+   {
+    "a": "Christianity",
+    "b": "Ottoman",
+    "w": 11
+   },
+   {
+    "a": "China",
+    "b": "Egyptiac",
+    "w": 10
+   },
+   {
+    "a": "Christianity",
+    "b": "Egyptiac",
+    "w": 10
+   },
+   {
+    "a": "India",
+    "b": "Ottoman",
+    "w": 10
+   },
+   {
+    "a": "Ottoman",
+    "b": "Syriac",
+    "w": 9
+   },
+   {
+    "a": "China",
+    "b": "Ottoman",
+    "w": 9
+   },
+   {
+    "a": "London",
+    "b": "Rome",
+    "w": 9
+   },
+   {
+    "a": "Islam",
+    "b": "Ottoman",
+    "w": 9
+   },
+   {
+    "a": "India",
+    "b": "Islam",
+    "w": 7
+   },
+   {
+    "a": "Egyptiac",
+    "b": "Ottoman",
+    "w": 6
+   },
+   {
+    "a": "Egyptiac",
+    "b": "India",
+    "w": 6
+   },
+   {
+    "a": "Egyptiac",
+    "b": "Rome",
+    "w": 6
+   },
+   {
+    "a": "China",
+    "b": "India",
+    "w": 6
+   },
+   {
+    "a": "Indic",
+    "b": "Islam",
+    "w": 6
+   },
+   {
+    "a": "Egyptiac",
+    "b": "Islam",
+    "w": 5
+   },
+   {
+    "a": "China",
+    "b": "Indic",
+    "w": 4
+   },
+   {
+    "a": "China",
+    "b": "Islam",
+    "w": 4
+   },
+   {
+    "a": "India",
+    "b": "Rome",
+    "w": 4
+   }
+  ],
+  "slices": 10,
+  "method": "The most-named proper nouns in HathiTrust's per-page word counts (can include places). Two are linked when named on the same page 3+ times. Columns are tenths of the book."
+ }
+}

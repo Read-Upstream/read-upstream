@@ -1,0 +1,726 @@
+{
+ "slug": "the-republic",
+ "source": {
+  "name": "HathiTrust",
+  "id": "mdp.39015000357510",
+  "title": "The Republic /",
+  "url": "https://babel.hathitrust.org/cgi/pt?id=mdp.39015000357510",
+  "edition": "1950"
+ },
+ "method": "word-counts",
+ "auto": true,
+ "role": "page",
+ "label": null,
+ "words": 136462,
+ "sentences": 7768,
+ "pages": 464,
+ "hours_silent": 9.1,
+ "hours_aloud": 15.2,
+ "difficulty": {
+  "fk_grade": 7.7,
+  "words_per_sentence": 17.6,
+  "median_sentence": null,
+  "long_sentence_share": null,
+  "syllables_per_word": 1.39
+ },
+ "dialogue_share": null,
+ "generated": "2026-12-10",
+ "vocabulary": {
+  "unique_words": 8361,
+  "ttr_1000": 0.358,
+  "rare_share": 0.0247,
+  "distinctive": [
+   {
+    "w": "sophists",
+    "n": 14
+   },
+   {
+    "w": "shoemaking",
+    "n": 8
+   },
+   {
+    "w": "oligarchic",
+    "n": 17
+   },
+   {
+    "w": "gymnastic",
+    "n": 42
+   },
+   {
+    "w": "philosophic",
+    "n": 27
+   },
+   {
+    "w": "imitator",
+    "n": 13
+   },
+   {
+    "w": "impious",
+    "n": 11
+   },
+   {
+    "w": "badness",
+    "n": 16
+   },
+   {
+    "w": "assuredly",
+    "n": 31
+   },
+   {
+    "w": "unjust",
+    "n": 134
+   },
+   {
+    "w": "simile",
+    "n": 12
+   },
+   {
+    "w": "dialectic",
+    "n": 22
+   },
+   {
+    "w": "natures",
+    "n": 41
+   },
+   {
+    "w": "kingly",
+    "n": 8
+   },
+   {
+    "w": "auxiliaries",
+    "n": 16
+   },
+   {
+    "w": "outdo",
+    "n": 18
+   },
+   {
+    "w": "oligarchy",
+    "n": 23
+   },
+   {
+    "w": "intelligible",
+    "n": 17
+   },
+   {
+    "w": "dissension",
+    "n": 10
+   },
+   {
+    "w": "justly",
+    "n": 18
+   },
+   {
+    "w": "imitators",
+    "n": 8
+   },
+   {
+    "w": "labours",
+    "n": 12
+   },
+   {
+    "w": "temperance",
+    "n": 34
+   },
+   {
+    "w": "tyrannical",
+    "n": 22
+   }
+  ],
+  "words_to_know": [
+   {
+    "w": "gymnastic",
+    "n": 42
+   },
+   {
+    "w": "natures",
+    "n": 41
+   },
+   {
+    "w": "imitate",
+    "n": 39
+   },
+   {
+    "w": "temperance",
+    "n": 34
+   },
+   {
+    "w": "assuredly",
+    "n": 31
+   },
+   {
+    "w": "philosophic",
+    "n": 27
+   },
+   {
+    "w": "oligarchy",
+    "n": 23
+   },
+   {
+    "w": "tyrannical",
+    "n": 22
+   },
+   {
+    "w": "dialectic",
+    "n": 22
+   },
+   {
+    "w": "constitutions",
+    "n": 20
+   },
+   {
+    "w": "falsehood",
+    "n": 19
+   },
+   {
+    "w": "outdo",
+    "n": 18
+   },
+   {
+    "w": "justly",
+    "n": 18
+   },
+   {
+    "w": "oligarchic",
+    "n": 17
+   },
+   {
+    "w": "intelligible",
+    "n": 17
+   },
+   {
+    "w": "craftsmen",
+    "n": 17
+   },
+   {
+    "w": "fairest",
+    "n": 16
+   },
+   {
+    "w": "badness",
+    "n": 16
+   },
+   {
+    "w": "auxiliaries",
+    "n": 16
+   },
+   {
+    "w": "reverence",
+    "n": 14
+   },
+   {
+    "w": "craftsman",
+    "n": 14
+   },
+   {
+    "w": "compulsion",
+    "n": 14
+   },
+   {
+    "w": "imitator",
+    "n": 13
+   },
+   {
+    "w": "simile",
+    "n": 12
+   },
+   {
+    "w": "shoemaker",
+    "n": 12
+   },
+   {
+    "w": "sedition",
+    "n": 12
+   },
+   {
+    "w": "labours",
+    "n": 12
+   },
+   {
+    "w": "hypotheses",
+    "n": 12
+   },
+   {
+    "w": "diseased",
+    "n": 12
+   },
+   {
+    "w": "compel",
+    "n": 12
+   }
+  ]
+ },
+ "arc": {
+  "points": [
+   -1.378,
+   -1.283,
+   -1.17,
+   -1.006,
+   -0.85,
+   -0.602,
+   -0.451,
+   -0.333,
+   -0.245,
+   -0.229,
+   -0.243,
+   -0.286,
+   -0.457,
+   -0.664,
+   -0.807,
+   -0.878,
+   -0.901,
+   -0.879,
+   -0.878,
+   -0.831,
+   -0.875,
+   -0.843,
+   -0.802,
+   -0.788,
+   -0.856,
+   -0.857,
+   -0.944,
+   -0.978,
+   -1.029,
+   -0.915,
+   -0.777,
+   -0.623,
+   -0.472,
+   -0.257,
+   -0.13,
+   0.111,
+   0.395,
+   0.702,
+   0.913,
+   1.069,
+   1.187,
+   1.306,
+   1.429,
+   1.491,
+   1.439,
+   1.273,
+   1.071,
+   0.94,
+   0.857,
+   0.858,
+   0.808,
+   0.679,
+   0.627,
+   0.631,
+   0.71,
+   0.863,
+   0.969,
+   1.054,
+   1.001,
+   1.003,
+   1.088,
+   1.165,
+   1.224,
+   1.278,
+   1.273,
+   1.19,
+   1.078,
+   1.031,
+   0.976,
+   0.818,
+   0.611,
+   0.459,
+   0.315,
+   0.128,
+   0.027,
+   -0.102,
+   -0.195,
+   -0.34,
+   -0.304,
+   -0.189,
+   -0.103,
+   -0.041,
+   0.127,
+   0.312,
+   0.58,
+   0.803,
+   1.054,
+   1.026,
+   0.9,
+   0.703,
+   0.456,
+   0.104,
+   -0.349,
+   -0.912,
+   -1.501,
+   -2.029,
+   -2.278,
+   -2.517,
+   -2.751,
+   -2.98
+  ],
+  "chapter_marks": [],
+  "method": "VADER word sentiment on each page's word counts (no text), 100 equal slices, smoothed, z-scored"
+ },
+ "cast": {
+  "nodes": [
+   {
+    "id": "Socrates",
+    "mentions": 174,
+    "first_chapter": 1,
+    "by_chapter": [
+     100,
+     29,
+     12,
+     7,
+     7,
+     4,
+     5,
+     6,
+     2,
+     2
+    ]
+   },
+   {
+    "id": "Glaucon",
+    "mentions": 99,
+    "first_chapter": 1,
+    "by_chapter": [
+     11,
+     12,
+     17,
+     7,
+     13,
+     7,
+     8,
+     9,
+     5,
+     10
+    ]
+   },
+   {
+    "id": "Thrasymachus",
+    "mentions": 92,
+    "first_chapter": 1,
+    "by_chapter": [
+     30,
+     52,
+     3,
+     0,
+     2,
+     0,
+     3,
+     1,
+     1,
+     0
+    ]
+   },
+   {
+    "id": "Plato",
+    "mentions": 79,
+    "first_chapter": 1,
+    "by_chapter": [
+     78,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     1
+    ]
+   },
+   {
+    "id": "Homer",
+    "mentions": 53,
+    "first_chapter": 1,
+    "by_chapter": [
+     2,
+     2,
+     13,
+     7,
+     2,
+     3,
+     2,
+     1,
+     0,
+     21
+    ]
+   },
+   {
+    "id": "Adeimantus",
+    "mentions": 47,
+    "first_chapter": 1,
+    "by_chapter": [
+     9,
+     3,
+     12,
+     8,
+     4,
+     3,
+     2,
+     5,
+     1,
+     0
+    ]
+   },
+   {
+    "id": "Polemarchus",
+    "mentions": 36,
+    "first_chapter": 1,
+    "by_chapter": [
+     12,
+     21,
+     0,
+     0,
+     2,
+     0,
+     0,
+     1,
+     0,
+     0
+    ]
+   },
+   {
+    "id": "Republic",
+    "mentions": 33,
+    "first_chapter": 1,
+    "by_chapter": [
+     33,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "id": "Zeus",
+    "mentions": 24,
+    "first_chapter": 3,
+    "by_chapter": [
+     0,
+     0,
+     12,
+     2,
+     1,
+     0,
+     0,
+     0,
+     5,
+     4
+    ]
+   },
+   {
+    "id": "Cephalus",
+    "mentions": 21,
+    "first_chapter": 1,
+    "by_chapter": [
+     11,
+     10,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "id": "Athens",
+    "mentions": 18,
+    "first_chapter": 1,
+    "by_chapter": [
+     18,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "id": "Charles",
+    "mentions": 17,
+    "first_chapter": 10,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     17
+    ]
+   }
+  ],
+  "edges": [
+   {
+    "a": "Glaucon",
+    "b": "Socrates",
+    "w": 31
+   },
+   {
+    "a": "Socrates",
+    "b": "Thrasymachus",
+    "w": 28
+   },
+   {
+    "a": "Plato",
+    "b": "Socrates",
+    "w": 18
+   },
+   {
+    "a": "Polemarchus",
+    "b": "Socrates",
+    "w": 16
+   },
+   {
+    "a": "Glaucon",
+    "b": "Thrasymachus",
+    "w": 16
+   },
+   {
+    "a": "Adeimantus",
+    "b": "Socrates",
+    "w": 16
+   },
+   {
+    "a": "Republic",
+    "b": "Socrates",
+    "w": 13
+   },
+   {
+    "a": "Plato",
+    "b": "Republic",
+    "w": 13
+   },
+   {
+    "a": "Adeimantus",
+    "b": "Glaucon",
+    "w": 12
+   },
+   {
+    "a": "Cephalus",
+    "b": "Socrates",
+    "w": 10
+   },
+   {
+    "a": "Athens",
+    "b": "Plato",
+    "w": 9
+   },
+   {
+    "a": "Polemarchus",
+    "b": "Thrasymachus",
+    "w": 8
+   },
+   {
+    "a": "Plato",
+    "b": "Thrasymachus",
+    "w": 8
+   },
+   {
+    "a": "Republic",
+    "b": "Thrasymachus",
+    "w": 7
+   },
+   {
+    "a": "Cephalus",
+    "b": "Polemarchus",
+    "w": 7
+   },
+   {
+    "a": "Athens",
+    "b": "Socrates",
+    "w": 6
+   },
+   {
+    "a": "Plato",
+    "b": "Polemarchus",
+    "w": 6
+   },
+   {
+    "a": "Adeimantus",
+    "b": "Thrasymachus",
+    "w": 6
+   },
+   {
+    "a": "Glaucon",
+    "b": "Homer",
+    "w": 6
+   },
+   {
+    "a": "Athens",
+    "b": "Republic",
+    "w": 5
+   },
+   {
+    "a": "Cephalus",
+    "b": "Thrasymachus",
+    "w": 5
+   },
+   {
+    "a": "Glaucon",
+    "b": "Plato",
+    "w": 5
+   },
+   {
+    "a": "Cephalus",
+    "b": "Plato",
+    "w": 5
+   },
+   {
+    "a": "Glaucon",
+    "b": "Polemarchus",
+    "w": 5
+   },
+   {
+    "a": "Adeimantus",
+    "b": "Polemarchus",
+    "w": 5
+   },
+   {
+    "a": "Homer",
+    "b": "Socrates",
+    "w": 4
+   },
+   {
+    "a": "Polemarchus",
+    "b": "Republic",
+    "w": 4
+   },
+   {
+    "a": "Athens",
+    "b": "Thrasymachus",
+    "w": 4
+   },
+   {
+    "a": "Cephalus",
+    "b": "Republic",
+    "w": 3
+   },
+   {
+    "a": "Cephalus",
+    "b": "Glaucon",
+    "w": 3
+   },
+   {
+    "a": "Adeimantus",
+    "b": "Homer",
+    "w": 3
+   }
+  ],
+  "slices": 10,
+  "method": "The most-named proper nouns in HathiTrust's per-page word counts (can include places). Two are linked when named on the same page 3+ times. Columns are tenths of the book."
+ }
+}

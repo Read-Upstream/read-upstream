@@ -1,0 +1,509 @@
+{
+ "slug": "the-sacred-and-the-profane",
+ "source": {
+  "name": "HathiTrust",
+  "id": "mdp.39015020405406",
+  "title": "The sacred and the profane : the nature of religion /",
+  "url": "https://babel.hathitrust.org/cgi/pt?id=mdp.39015020405406",
+  "edition": "1959"
+ },
+ "method": "word-counts",
+ "auto": true,
+ "role": "page",
+ "label": null,
+ "words": 52674,
+ "sentences": 2216,
+ "pages": 252,
+ "hours_silent": 3.5,
+ "hours_aloud": 5.9,
+ "difficulty": {
+  "fk_grade": 13.1,
+  "words_per_sentence": 23.8,
+  "median_sentence": null,
+  "long_sentence_share": null,
+  "syllables_per_word": 1.64
+ },
+ "dialogue_share": null,
+ "generated": "2026-12-10",
+ "vocabulary": {
+  "unique_words": 6174,
+  "ttr_1000": 0.413,
+  "rare_share": 0.0581,
+  "distinctive": [
+   {
+    "w": "cosmogonic",
+    "n": 23
+   },
+   {
+    "w": "cosmogony",
+    "n": 38
+   },
+   {
+    "w": "initiatory",
+    "n": 32
+   },
+   {
+    "w": "paradigmatic",
+    "n": 61
+   },
+   {
+    "w": "illo",
+    "n": 22
+   },
+   {
+    "w": "valorized",
+    "n": 9
+   },
+   {
+    "w": "illud",
+    "n": 8
+   },
+   {
+    "w": "homologies",
+    "n": 11
+   },
+   {
+    "w": "nonreligious",
+    "n": 39
+   },
+   {
+    "w": "valorization",
+    "n": 14
+   },
+   {
+    "w": "irruption",
+    "n": 8
+   },
+   {
+    "w": "transhuman",
+    "n": 11
+   },
+   {
+    "w": "profane",
+    "n": 81
+   },
+   {
+    "w": "passim",
+    "n": 8
+   },
+   {
+    "w": "initiations",
+    "n": 12
+   },
+   {
+    "w": "mundi",
+    "n": 28
+   },
+   {
+    "w": "divinities",
+    "n": 11
+   },
+   {
+    "w": "imago",
+    "n": 15
+   },
+   {
+    "w": "ritually",
+    "n": 17
+   },
+   {
+    "w": "ordeals",
+    "n": 13
+   },
+   {
+    "w": "mythologies",
+    "n": 16
+   },
+   {
+    "w": "fecundity",
+    "n": 10
+   },
+   {
+    "w": "sanctified",
+    "n": 25
+   },
+   {
+    "w": "tempus",
+    "n": 11
+   }
+  ],
+  "words_to_know": [
+   {
+    "w": "profane",
+    "n": 81
+   },
+   {
+    "w": "paradigmatic",
+    "n": 61
+   },
+   {
+    "w": "primordial",
+    "n": 53
+   },
+   {
+    "w": "nonreligious",
+    "n": 39
+   },
+   {
+    "w": "mundi",
+    "n": 28
+   },
+   {
+    "w": "sanctified",
+    "n": 25
+   },
+   {
+    "w": "cosmological",
+    "n": 24
+   },
+   {
+    "w": "tempore",
+    "n": 21
+   },
+   {
+    "w": "assimilated",
+    "n": 19
+   },
+   {
+    "w": "ontological",
+    "n": 18
+   },
+   {
+    "w": "ritually",
+    "n": 17
+   },
+   {
+    "w": "manifested",
+    "n": 17
+   },
+   {
+    "w": "habitation",
+    "n": 17
+   },
+   {
+    "w": "sanctity",
+    "n": 16
+   },
+   {
+    "w": "navel",
+    "n": 16
+   },
+   {
+    "w": "mythologies",
+    "n": 16
+   },
+   {
+    "w": "transcendence",
+    "n": 15
+   },
+   {
+    "w": "symbolically",
+    "n": 15
+   },
+   {
+    "w": "imago",
+    "n": 15
+   },
+   {
+    "w": "transcendent",
+    "n": 14
+   },
+   {
+    "w": "primitives",
+    "n": 13
+   },
+   {
+    "w": "periodical",
+    "n": 13
+   },
+   {
+    "w": "ordeals",
+    "n": 13
+   },
+   {
+    "w": "manifests",
+    "n": 12
+   },
+   {
+    "w": "initiations",
+    "n": 12
+   },
+   {
+    "w": "tempus",
+    "n": 11
+   },
+   {
+    "w": "symbolizes",
+    "n": 11
+   },
+   {
+    "w": "divinities",
+    "n": 11
+   },
+   {
+    "w": "cults",
+    "n": 11
+   },
+   {
+    "w": "consecrated",
+    "n": 11
+   }
+  ]
+ },
+ "arc": {
+  "points": [
+   -0.182,
+   -0.23,
+   -0.297,
+   -0.34,
+   -0.319,
+   -0.294,
+   -0.208,
+   -0.15,
+   -0.093,
+   -0.106,
+   -0.049,
+   0.074,
+   0.202,
+   0.231,
+   0.224,
+   0.266,
+   0.235,
+   0.195,
+   0.357,
+   0.489,
+   0.551,
+   0.581,
+   0.624,
+   0.661,
+   0.622,
+   0.695,
+   0.774,
+   0.742,
+   0.751,
+   0.772,
+   0.83,
+   0.995,
+   1.166,
+   1.314,
+   1.375,
+   1.407,
+   1.383,
+   1.222,
+   1.099,
+   1.009,
+   0.839,
+   0.65,
+   0.526,
+   0.478,
+   0.448,
+   0.447,
+   0.558,
+   0.64,
+   0.596,
+   0.531,
+   0.428,
+   0.346,
+   0.19,
+   0.075,
+   0.041,
+   0.043,
+   0.027,
+   0.136,
+   0.276,
+   0.536,
+   0.746,
+   1.026,
+   1.188,
+   1.261,
+   1.227,
+   1.208,
+   1.105,
+   0.938,
+   0.658,
+   0.253,
+   -0.25,
+   -0.67,
+   -1.175,
+   -1.604,
+   -1.977,
+   -2.257,
+   -2.449,
+   -2.599,
+   -2.553,
+   -2.398,
+   -2.217,
+   -1.817,
+   -1.433,
+   -1.061,
+   -0.778,
+   -0.523,
+   -0.23,
+   -0.009,
+   0.083,
+   0.092,
+   -0.018,
+   -0.161,
+   -0.395,
+   -0.631,
+   -0.888,
+   -1.263,
+   -1.473,
+   -1.634,
+   -1.769,
+   -1.943
+  ],
+  "chapter_marks": [],
+  "method": "VADER word sentiment on each page's word counts (no text), 100 equal slices, smoothed, z-scored"
+ },
+ "cast": {
+  "nodes": [
+   {
+    "id": "Paris",
+    "mentions": 50,
+    "first_chapter": 3,
+    "by_chapter": [
+     0,
+     0,
+     1,
+     1,
+     2,
+     5,
+     2,
+     1,
+     4,
+     34
+    ]
+   },
+   {
+    "id": "Eliade",
+    "mentions": 39,
+    "first_chapter": 1,
+    "by_chapter": [
+     2,
+     4,
+     2,
+     1,
+     6,
+     8,
+     2,
+     5,
+     4,
+     5
+    ]
+   },
+   {
+    "id": "Christianity",
+    "mentions": 30,
+    "first_chapter": 2,
+    "by_chapter": [
+     0,
+     1,
+     3,
+     1,
+     3,
+     3,
+     6,
+     6,
+     1,
+     6
+    ]
+   },
+   {
+    "id": "India",
+    "mentions": 23,
+    "first_chapter": 2,
+    "by_chapter": [
+     0,
+     3,
+     3,
+     0,
+     3,
+     0,
+     9,
+     3,
+     1,
+     1
+    ]
+   },
+   {
+    "id": "Jerusalem",
+    "mentions": 19,
+    "first_chapter": 2,
+    "by_chapter": [
+     0,
+     10,
+     5,
+     0,
+     1,
+     1,
+     0,
+     0,
+     0,
+     2
+    ]
+   },
+   {
+    "id": "China",
+    "mentions": 19,
+    "first_chapter": 3,
+    "by_chapter": [
+     0,
+     0,
+     2,
+     1,
+     0,
+     2,
+     7,
+     3,
+     0,
+     4
+    ]
+   }
+  ],
+  "edges": [
+   {
+    "a": "Eliade",
+    "b": "Paris",
+    "w": 10
+   },
+   {
+    "a": "Eliade",
+    "b": "India",
+    "w": 5
+   },
+   {
+    "a": "India",
+    "b": "Paris",
+    "w": 4
+   },
+   {
+    "a": "China",
+    "b": "India",
+    "w": 4
+   },
+   {
+    "a": "Christianity",
+    "b": "Eliade",
+    "w": 4
+   },
+   {
+    "a": "China",
+    "b": "Paris",
+    "w": 4
+   },
+   {
+    "a": "Christianity",
+    "b": "India",
+    "w": 3
+   },
+   {
+    "a": "China",
+    "b": "Eliade",
+    "w": 3
+   }
+  ],
+  "slices": 10,
+  "method": "The most-named proper nouns in HathiTrust's per-page word counts (can include places). Two are linked when named on the same page 3+ times. Columns are tenths of the book."
+ }
+}

@@ -1,0 +1,359 @@
+{
+ "slug": "andersens-fairy-tales",
+ "source": {
+  "name": "HathiTrust",
+  "id": "pst.000050929269",
+  "title": "Andersen's fairy tales /",
+  "url": "https://babel.hathitrust.org/cgi/pt?id=pst.000050929269",
+  "edition": "1966"
+ },
+ "method": "word-counts",
+ "auto": true,
+ "role": "page",
+ "label": null,
+ "words": 25492,
+ "sentences": 1729,
+ "pages": 135,
+ "hours_silent": 1.7,
+ "hours_aloud": 2.8,
+ "difficulty": {
+  "fk_grade": 5.3,
+  "words_per_sentence": 14.7,
+  "median_sentence": null,
+  "long_sentence_share": null,
+  "syllables_per_word": 1.28
+ },
+ "dialogue_share": null,
+ "generated": "2026-12-10",
+ "vocabulary": {
+  "unique_words": 2936,
+  "ttr_1000": 0.375,
+  "rare_share": 0.0217,
+  "distinctive": [
+   {
+    "w": "cockchafer",
+    "n": 8
+   },
+   {
+    "w": "swineherd",
+    "n": 16
+   },
+   {
+    "w": "swindlers",
+    "n": 10
+   },
+   {
+    "w": "nightingale",
+    "n": 50
+   },
+   {
+    "w": "mermaid",
+    "n": 53
+   },
+   {
+    "w": "toad",
+    "n": 17
+   },
+   {
+    "w": "petal",
+    "n": 8
+   },
+   {
+    "w": "swam",
+    "n": 13
+   },
+   {
+    "w": "shone",
+    "n": 10
+   },
+   {
+    "w": "fishes",
+    "n": 11
+   },
+   {
+    "w": "loom",
+    "n": 9
+   },
+   {
+    "w": "mole",
+    "n": 17
+   },
+   {
+    "w": "swallow",
+    "n": 24
+   },
+   {
+    "w": "danced",
+    "n": 12
+   },
+   {
+    "w": "immortal",
+    "n": 14
+   },
+   {
+    "w": "foam",
+    "n": 13
+   },
+   {
+    "w": "sang",
+    "n": 27
+   },
+   {
+    "w": "splendid",
+    "n": 11
+   },
+   {
+    "w": "kisses",
+    "n": 10
+   },
+   {
+    "w": "cloth",
+    "n": 18
+   },
+   {
+    "w": "depths",
+    "n": 10
+   },
+   {
+    "w": "witch",
+    "n": 21
+   },
+   {
+    "w": "bells",
+    "n": 12
+   },
+   {
+    "w": "shining",
+    "n": 14
+   }
+  ],
+  "words_to_know": [
+   {
+    "w": "nightingale",
+    "n": 50
+   },
+   {
+    "w": "swindlers",
+    "n": 10
+   },
+   {
+    "w": "shone",
+    "n": 10
+   },
+   {
+    "w": "petal",
+    "n": 8
+   },
+   {
+    "w": "clapped",
+    "n": 7
+   },
+   {
+    "w": "alderman",
+    "n": 7
+   },
+   {
+    "w": "steadfast",
+    "n": 6
+   },
+   {
+    "w": "loveliest",
+    "n": 6
+   },
+   {
+    "w": "gazed",
+    "n": 6
+   },
+   {
+    "w": "courtiers",
+    "n": 6
+   },
+   {
+    "w": "weavers",
+    "n": 5
+   },
+   {
+    "w": "tinkling",
+    "n": 5
+   },
+   {
+    "w": "prettily",
+    "n": 5
+   },
+   {
+    "w": "exclaimed",
+    "n": 5
+   },
+   {
+    "w": "draught",
+    "n": 5
+   },
+   {
+    "w": "swallows",
+    "n": 4
+   },
+   {
+    "w": "slipper",
+    "n": 4
+   },
+   {
+    "w": "prettiest",
+    "n": 4
+   },
+   {
+    "w": "musket",
+    "n": 4
+   },
+   {
+    "w": "mermaids",
+    "n": 4
+   },
+   {
+    "w": "lieber",
+    "n": 4
+   },
+   {
+    "w": "gleaming",
+    "n": 4
+   },
+   {
+    "w": "clearest",
+    "n": 4
+   },
+   {
+    "w": "bubbling",
+    "n": 4
+   },
+   {
+    "w": "whirlpools",
+    "n": 3
+   },
+   {
+    "w": "waltzes",
+    "n": 3
+   },
+   {
+    "w": "tulip",
+    "n": 3
+   },
+   {
+    "w": "treading",
+    "n": 3
+   },
+   {
+    "w": "trampled",
+    "n": 3
+   },
+   {
+    "w": "tiresome",
+    "n": 3
+   }
+  ]
+ },
+ "arc": {
+  "points": [
+   0.443,
+   0.474,
+   0.508,
+   0.426,
+   0.366,
+   0.306,
+   0.155,
+   0.002,
+   -0.178,
+   -0.492,
+   -0.802,
+   -1.166,
+   -1.352,
+   -1.504,
+   -1.599,
+   -1.555,
+   -1.42,
+   -1.298,
+   -1.059,
+   -0.871,
+   -0.562,
+   -0.372,
+   -0.336,
+   -0.377,
+   -0.595,
+   -0.946,
+   -1.324,
+   -1.628,
+   -1.768,
+   -2.03,
+   -2.192,
+   -2.159,
+   -2.061,
+   -1.735,
+   -1.268,
+   -0.731,
+   -0.306,
+   0.092,
+   0.59,
+   1.07,
+   1.477,
+   1.882,
+   2.115,
+   2.191,
+   2.168,
+   2.164,
+   2.013,
+   1.716,
+   1.326,
+   0.931,
+   0.537,
+   0.251,
+   0.07,
+   -0.051,
+   -0.192,
+   -0.258,
+   -0.149,
+   -0.037,
+   0.119,
+   0.27,
+   0.349,
+   0.445,
+   0.573,
+   0.751,
+   0.913,
+   0.952,
+   1.038,
+   1.024,
+   0.972,
+   0.867,
+   0.731,
+   0.569,
+   0.364,
+   0.21,
+   0.122,
+   0.029,
+   -0.06,
+   -0.147,
+   -0.155,
+   -0.242,
+   -0.394,
+   -0.453,
+   -0.551,
+   -0.648,
+   -0.684,
+   -0.59,
+   -0.432,
+   -0.263,
+   -0.016,
+   0.286,
+   0.479,
+   0.665,
+   0.78,
+   0.792,
+   0.718,
+   0.553,
+   0.477,
+   0.367,
+   0.227,
+   0.096
+  ],
+  "chapter_marks": [],
+  "method": "VADER word sentiment on each page's word counts (no text), 100 equal slices, smoothed, z-scored"
+ }
+}

@@ -1,0 +1,826 @@
+{
+ "slug": "the-stone-angel",
+ "source": {
+  "name": "HathiTrust",
+  "id": "mdp.39015000631633",
+  "title": "The stone angel.",
+  "url": "https://babel.hathitrust.org/cgi/pt?id=mdp.39015000631633",
+  "edition": "1964"
+ },
+ "method": "word-counts",
+ "auto": true,
+ "role": "page",
+ "label": null,
+ "words": 89711,
+ "sentences": 8703,
+ "pages": 314,
+ "hours_silent": 6.0,
+ "hours_aloud": 10.0,
+ "difficulty": {
+  "fk_grade": 3.3,
+  "words_per_sentence": 10.3,
+  "median_sentence": null,
+  "long_sentence_share": null,
+  "syllables_per_word": 1.26
+ },
+ "dialogue_share": null,
+ "generated": "2026-12-10",
+ "vocabulary": {
+  "unique_words": 8492,
+  "ttr_1000": 0.426,
+  "rare_share": 0.0366,
+  "distinctive": [
+   {
+    "w": "waken",
+    "n": 13
+   },
+   {
+    "w": "matron",
+    "n": 10
+   },
+   {
+    "w": "gull",
+    "n": 9
+   },
+   {
+    "w": "scarcely",
+    "n": 11
+   },
+   {
+    "w": "bends",
+    "n": 9
+   },
+   {
+    "w": "sighs",
+    "n": 9
+   },
+   {
+    "w": "satin",
+    "n": 9
+   },
+   {
+    "w": "coarse",
+    "n": 8
+   },
+   {
+    "w": "aloud",
+    "n": 10
+   },
+   {
+    "w": "doorway",
+    "n": 9
+   },
+   {
+    "w": "petals",
+    "n": 8
+   },
+   {
+    "w": "alarmed",
+    "n": 8
+   },
+   {
+    "w": "fuss",
+    "n": 11
+   },
+   {
+    "w": "beside",
+    "n": 40
+   },
+   {
+    "w": "supper",
+    "n": 14
+   },
+   {
+    "w": "pillows",
+    "n": 8
+   },
+   {
+    "w": "ribs",
+    "n": 15
+   },
+   {
+    "w": "bushes",
+    "n": 9
+   },
+   {
+    "w": "frightened",
+    "n": 13
+   },
+   {
+    "w": "nurse",
+    "n": 59
+   },
+   {
+    "w": "faint",
+    "n": 14
+   },
+   {
+    "w": "mare",
+    "n": 9
+   },
+   {
+    "w": "curtains",
+    "n": 10
+   },
+   {
+    "w": "fond",
+    "n": 15
+   }
+  ],
+  "words_to_know": [
+   {
+    "w": "waken",
+    "n": 13
+   },
+   {
+    "w": "matron",
+    "n": 10
+   },
+   {
+    "w": "sparrows",
+    "n": 7
+   },
+   {
+    "w": "lilac",
+    "n": 7
+   },
+   {
+    "w": "grinned",
+    "n": 7
+   },
+   {
+    "w": "fancied",
+    "n": 7
+   },
+   {
+    "w": "bowels",
+    "n": 7
+   },
+   {
+    "w": "straighten",
+    "n": 6
+   },
+   {
+    "w": "poplar",
+    "n": 6
+   },
+   {
+    "w": "peering",
+    "n": 6
+   },
+   {
+    "w": "patterned",
+    "n": 6
+   },
+   {
+    "w": "mortified",
+    "n": 6
+   },
+   {
+    "w": "cannery",
+    "n": 6
+   },
+   {
+    "w": "trestle",
+    "n": 5
+   },
+   {
+    "w": "startle",
+    "n": 5
+   },
+   {
+    "w": "shrugs",
+    "n": 5
+   },
+   {
+    "w": "shivering",
+    "n": 5
+   },
+   {
+    "w": "scrubbed",
+    "n": 5
+   },
+   {
+    "w": "rayon",
+    "n": 5
+   },
+   {
+    "w": "prays",
+    "n": 5
+   },
+   {
+    "w": "petunias",
+    "n": 5
+   },
+   {
+    "w": "peonies",
+    "n": 5
+   },
+   {
+    "w": "overalls",
+    "n": 5
+   },
+   {
+    "w": "oughta",
+    "n": 5
+   },
+   {
+    "w": "mauve",
+    "n": 5
+   },
+   {
+    "w": "leans",
+    "n": 5
+   },
+   {
+    "w": "housekeeper",
+    "n": 5
+   },
+   {
+    "w": "glances",
+    "n": 5
+   },
+   {
+    "w": "flowered",
+    "n": 5
+   },
+   {
+    "w": "flimsy",
+    "n": 5
+   }
+  ]
+ },
+ "arc": {
+  "points": [
+   -0.788,
+   -0.984,
+   -1.056,
+   -1.133,
+   -1.18,
+   -1.383,
+   -1.457,
+   -1.583,
+   -1.565,
+   -1.383,
+   -1.185,
+   -1.069,
+   -0.878,
+   -0.707,
+   -0.447,
+   -0.221,
+   0.047,
+   0.227,
+   0.304,
+   0.462,
+   0.665,
+   0.797,
+   0.928,
+   1.006,
+   1.113,
+   1.165,
+   1.24,
+   1.264,
+   1.25,
+   1.202,
+   1.183,
+   1.191,
+   1.12,
+   0.974,
+   0.879,
+   0.807,
+   0.848,
+   0.863,
+   0.865,
+   0.861,
+   0.822,
+   0.84,
+   0.945,
+   1.074,
+   1.078,
+   0.961,
+   0.774,
+   0.65,
+   0.513,
+   0.356,
+   0.249,
+   -0.026,
+   -0.42,
+   -0.713,
+   -0.954,
+   -1.126,
+   -1.284,
+   -1.474,
+   -1.608,
+   -1.777,
+   -1.703,
+   -1.498,
+   -1.317,
+   -1.127,
+   -0.88,
+   -0.699,
+   -0.461,
+   -0.212,
+   0.048,
+   0.076,
+   -0.104,
+   -0.266,
+   -0.367,
+   -0.587,
+   -0.78,
+   -0.982,
+   -1.224,
+   -1.479,
+   -1.569,
+   -1.401,
+   -1.065,
+   -0.788,
+   -0.377,
+   0.045,
+   0.411,
+   0.752,
+   1.101,
+   1.437,
+   1.587,
+   1.452,
+   1.341,
+   1.196,
+   1.012,
+   0.895,
+   0.851,
+   0.809,
+   0.678,
+   0.609,
+   0.692,
+   0.768
+  ],
+  "chapter_marks": [],
+  "method": "VADER word sentiment on each page's word counts (no text), 100 equal slices, smoothed, z-scored"
+ },
+ "cast": {
+  "nodes": [
+   {
+    "id": "Marvin",
+    "mentions": 199,
+    "first_chapter": 1,
+    "by_chapter": [
+     7,
+     25,
+     34,
+     28,
+     27,
+     19,
+     2,
+     8,
+     24,
+     25
+    ]
+   },
+   {
+    "id": "Doris",
+    "mentions": 193,
+    "first_chapter": 1,
+    "by_chapter": [
+     11,
+     37,
+     46,
+     31,
+     21,
+     6,
+     2,
+     1,
+     10,
+     28
+    ]
+   },
+   {
+    "id": "John",
+    "mentions": 185,
+    "first_chapter": 2,
+    "by_chapter": [
+     0,
+     3,
+     6,
+     8,
+     38,
+     69,
+     47,
+     10,
+     1,
+     3
+    ]
+   },
+   {
+    "id": "Bram",
+    "mentions": 133,
+    "first_chapter": 1,
+    "by_chapter": [
+     1,
+     14,
+     37,
+     14,
+     31,
+     21,
+     13,
+     0,
+     1,
+     1
+    ]
+   },
+   {
+    "id": "Shipley",
+    "mentions": 73,
+    "first_chapter": 1,
+    "by_chapter": [
+     3,
+     14,
+     9,
+     8,
+     1,
+     6,
+     4,
+     4,
+     9,
+     15
+    ]
+   },
+   {
+    "id": "Hagar",
+    "mentions": 58,
+    "first_chapter": 1,
+    "by_chapter": [
+     10,
+     12,
+     9,
+     4,
+     4,
+     5,
+     2,
+     5,
+     5,
+     2
+    ]
+   },
+   {
+    "id": "Matt",
+    "mentions": 57,
+    "first_chapter": 1,
+    "by_chapter": [
+     36,
+     18,
+     0,
+     0,
+     3,
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "id": "Lottie",
+    "mentions": 57,
+    "first_chapter": 1,
+    "by_chapter": [
+     16,
+     5,
+     1,
+     1,
+     4,
+     5,
+     22,
+     3,
+     0,
+     0
+    ]
+   },
+   {
+    "id": "Manawaka",
+    "mentions": 45,
+    "first_chapter": 1,
+    "by_chapter": [
+     8,
+     3,
+     6,
+     3,
+     5,
+     6,
+     1,
+     5,
+     6,
+     2
+    ]
+   },
+   {
+    "id": "Arlene",
+    "mentions": 37,
+    "first_chapter": 6,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     3,
+     27,
+     7,
+     0,
+     0
+    ]
+   },
+   {
+    "id": "Telford",
+    "mentions": 35,
+    "first_chapter": 1,
+    "by_chapter": [
+     13,
+     1,
+     0,
+     1,
+     2,
+     2,
+     11,
+     4,
+     0,
+     1
+    ]
+   },
+   {
+    "id": "Dan",
+    "mentions": 34,
+    "first_chapter": 1,
+    "by_chapter": [
+     32,
+     2,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   }
+  ],
+  "edges": [
+   {
+    "a": "Doris",
+    "b": "Marvin",
+    "w": 57
+   },
+   {
+    "a": "Bram",
+    "b": "John",
+    "w": 31
+   },
+   {
+    "a": "John",
+    "b": "Marvin",
+    "w": 23
+   },
+   {
+    "a": "Bram",
+    "b": "Marvin",
+    "w": 22
+   },
+   {
+    "a": "Doris",
+    "b": "Shipley",
+    "w": 21
+   },
+   {
+    "a": "Bram",
+    "b": "Shipley",
+    "w": 19
+   },
+   {
+    "a": "Bram",
+    "b": "Hagar",
+    "w": 19
+   },
+   {
+    "a": "Marvin",
+    "b": "Shipley",
+    "w": 17
+   },
+   {
+    "a": "Bram",
+    "b": "Doris",
+    "w": 16
+   },
+   {
+    "a": "Lottie",
+    "b": "Telford",
+    "w": 15
+   },
+   {
+    "a": "Bram",
+    "b": "Manawaka",
+    "w": 15
+   },
+   {
+    "a": "John",
+    "b": "Shipley",
+    "w": 15
+   },
+   {
+    "a": "Arlene",
+    "b": "John",
+    "w": 14
+   },
+   {
+    "a": "Dan",
+    "b": "Matt",
+    "w": 13
+   },
+   {
+    "a": "Hagar",
+    "b": "Manawaka",
+    "w": 12
+   },
+   {
+    "a": "John",
+    "b": "Manawaka",
+    "w": 12
+   },
+   {
+    "a": "Manawaka",
+    "b": "Marvin",
+    "w": 11
+   },
+   {
+    "a": "Bram",
+    "b": "Lottie",
+    "w": 11
+   },
+   {
+    "a": "John",
+    "b": "Lottie",
+    "w": 11
+   },
+   {
+    "a": "Hagar",
+    "b": "Shipley",
+    "w": 10
+   },
+   {
+    "a": "Manawaka",
+    "b": "Shipley",
+    "w": 10
+   },
+   {
+    "a": "Hagar",
+    "b": "Lottie",
+    "w": 10
+   },
+   {
+    "a": "John",
+    "b": "Telford",
+    "w": 9
+   },
+   {
+    "a": "Hagar",
+    "b": "Marvin",
+    "w": 8
+   },
+   {
+    "a": "Doris",
+    "b": "John",
+    "w": 8
+   },
+   {
+    "a": "Hagar",
+    "b": "John",
+    "w": 8
+   },
+   {
+    "a": "Manawaka",
+    "b": "Matt",
+    "w": 7
+   },
+   {
+    "a": "Hagar",
+    "b": "Matt",
+    "w": 7
+   },
+   {
+    "a": "Bram",
+    "b": "Telford",
+    "w": 7
+   },
+   {
+    "a": "Arlene",
+    "b": "Lottie",
+    "w": 7
+   },
+   {
+    "a": "Doris",
+    "b": "Manawaka",
+    "w": 6
+   },
+   {
+    "a": "Dan",
+    "b": "Hagar",
+    "w": 6
+   },
+   {
+    "a": "Dan",
+    "b": "Lottie",
+    "w": 6
+   },
+   {
+    "a": "Lottie",
+    "b": "Manawaka",
+    "w": 6
+   },
+   {
+    "a": "Arlene",
+    "b": "Bram",
+    "w": 6
+   },
+   {
+    "a": "Arlene",
+    "b": "Telford",
+    "w": 6
+   },
+   {
+    "a": "Doris",
+    "b": "Hagar",
+    "w": 5
+   },
+   {
+    "a": "Hagar",
+    "b": "Telford",
+    "w": 5
+   },
+   {
+    "a": "Marvin",
+    "b": "Matt",
+    "w": 4
+   },
+   {
+    "a": "Dan",
+    "b": "Manawaka",
+    "w": 3
+   },
+   {
+    "a": "Lottie",
+    "b": "Matt",
+    "w": 3
+   },
+   {
+    "a": "Dan",
+    "b": "Telford",
+    "w": 3
+   },
+   {
+    "a": "Matt",
+    "b": "Shipley",
+    "w": 3
+   },
+   {
+    "a": "Lottie",
+    "b": "Marvin",
+    "w": 3
+   },
+   {
+    "a": "Bram",
+    "b": "Matt",
+    "w": 3
+   },
+   {
+    "a": "Shipley",
+    "b": "Telford",
+    "w": 3
+   },
+   {
+    "a": "Manawaka",
+    "b": "Telford",
+    "w": 3
+   },
+   {
+    "a": "Arlene",
+    "b": "Hagar",
+    "w": 3
+   },
+   {
+    "a": "Arlene",
+    "b": "Manawaka",
+    "w": 3
+   },
+   {
+    "a": "Marvin",
+    "b": "Telford",
+    "w": 3
+   },
+   {
+    "a": "Arlene",
+    "b": "Shipley",
+    "w": 3
+   }
+  ],
+  "slices": 10,
+  "method": "The most-named proper nouns in HathiTrust's per-page word counts (can include places). Two are linked when named on the same page 3+ times. Columns are tenths of the book."
+ }
+}

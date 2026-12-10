@@ -1,0 +1,590 @@
+{
+ "slug": "island-of-the-blue-dolphins",
+ "source": {
+  "name": "HathiTrust",
+  "id": "mdp.39015002196643",
+  "title": "Island of the Blue Dolphins /",
+  "url": "https://babel.hathitrust.org/cgi/pt?id=mdp.39015002196643",
+  "edition": "1960"
+ },
+ "method": "word-counts",
+ "auto": true,
+ "role": "page",
+ "label": null,
+ "words": 40593,
+ "sentences": 2539,
+ "pages": 184,
+ "hours_silent": 2.7,
+ "hours_aloud": 4.5,
+ "difficulty": {
+  "fk_grade": 4.8,
+  "words_per_sentence": 16.0,
+  "median_sentence": null,
+  "long_sentence_share": null,
+  "syllables_per_word": 1.2
+ },
+ "dialogue_share": null,
+ "generated": "2026-12-10",
+ "vocabulary": {
+  "unique_words": 2684,
+  "ttr_1000": 0.357,
+  "rare_share": 0.0195,
+  "distinctive": [
+   {
+    "w": "devilfish",
+    "n": 29
+   },
+   {
+    "w": "sandspit",
+    "n": 20
+   },
+   {
+    "w": "abalones",
+    "n": 21
+   },
+   {
+    "w": "headland",
+    "n": 51
+   },
+   {
+    "w": "cormorant",
+    "n": 15
+   },
+   {
+    "w": "kelp",
+    "n": 41
+   },
+   {
+    "w": "sinew",
+    "n": 10
+   },
+   {
+    "w": "abalone",
+    "n": 20
+   },
+   {
+    "w": "paddled",
+    "n": 13
+   },
+   {
+    "w": "canoe",
+    "n": 94
+   },
+   {
+    "w": "canoes",
+    "n": 28
+   },
+   {
+    "w": "otter",
+    "n": 60
+   },
+   {
+    "w": "ravine",
+    "n": 35
+   },
+   {
+    "w": "gulls",
+    "n": 23
+   },
+   {
+    "w": "pelts",
+    "n": 9
+   },
+   {
+    "w": "barked",
+    "n": 8
+   },
+   {
+    "w": "spear",
+    "n": 63
+   },
+   {
+    "w": "ledge",
+    "n": 29
+   },
+   {
+    "w": "shellfish",
+    "n": 15
+   },
+   {
+    "w": "gull",
+    "n": 9
+   },
+   {
+    "w": "planks",
+    "n": 12
+   },
+   {
+    "w": "fastened",
+    "n": 9
+   },
+   {
+    "w": "crawled",
+    "n": 16
+   },
+   {
+    "w": "cave",
+    "n": 110
+   }
+  ],
+  "words_to_know": [
+   {
+    "w": "headland",
+    "n": 51
+   },
+   {
+    "w": "ravine",
+    "n": 35
+   },
+   {
+    "w": "canoes",
+    "n": 28
+   },
+   {
+    "w": "gulls",
+    "n": 23
+   },
+   {
+    "w": "abalone",
+    "n": 20
+   },
+   {
+    "w": "crawled",
+    "n": 16
+   },
+   {
+    "w": "shellfish",
+    "n": 15
+   },
+   {
+    "w": "cormorant",
+    "n": 15
+   },
+   {
+    "w": "paddled",
+    "n": 13
+   },
+   {
+    "w": "planks",
+    "n": 12
+   },
+   {
+    "w": "shone",
+    "n": 11
+   },
+   {
+    "w": "sinew",
+    "n": 10
+   },
+   {
+    "w": "seaweed",
+    "n": 9
+   },
+   {
+    "w": "pelts",
+    "n": 9
+   },
+   {
+    "w": "fastened",
+    "n": 9
+   },
+   {
+    "w": "barked",
+    "n": 8
+   },
+   {
+    "w": "yucca",
+    "n": 7
+   },
+   {
+    "w": "trotted",
+    "n": 7
+   },
+   {
+    "w": "speared",
+    "n": 6
+   },
+   {
+    "w": "flippers",
+    "n": 6
+   },
+   {
+    "w": "cormorants",
+    "n": 6
+   },
+   {
+    "w": "trotting",
+    "n": 5
+   },
+   {
+    "w": "sinews",
+    "n": 5
+   },
+   {
+    "w": "ravines",
+    "n": 5
+   },
+   {
+    "w": "pelicans",
+    "n": 5
+   },
+   {
+    "w": "pebbles",
+    "n": 5
+   },
+   {
+    "w": "crouched",
+    "n": 5
+   },
+   {
+    "w": "crevice",
+    "n": 5
+   },
+   {
+    "w": "chests",
+    "n": 5
+   },
+   {
+    "w": "sunning",
+    "n": 4
+   }
+  ]
+ },
+ "arc": {
+  "points": [
+   1.789,
+   1.696,
+   1.671,
+   1.598,
+   1.446,
+   1.191,
+   0.901,
+   0.702,
+   0.386,
+   0.13,
+   -0.054,
+   -0.339,
+   -0.54,
+   -0.545,
+   -0.506,
+   -0.399,
+   -0.434,
+   -0.451,
+   -0.566,
+   -0.734,
+   -0.85,
+   -1.035,
+   -1.286,
+   -1.504,
+   -1.812,
+   -1.939,
+   -1.956,
+   -1.835,
+   -1.647,
+   -1.346,
+   -0.974,
+   -0.673,
+   -0.371,
+   0.024,
+   0.339,
+   0.58,
+   0.699,
+   0.697,
+   0.532,
+   0.309,
+   0.168,
+   -0.049,
+   -0.345,
+   -0.646,
+   -0.95,
+   -1.121,
+   -1.167,
+   -1.105,
+   -1.006,
+   -1.032,
+   -1.028,
+   -0.922,
+   -0.791,
+   -0.596,
+   -0.57,
+   -0.594,
+   -0.673,
+   -0.806,
+   -0.928,
+   -0.932,
+   -0.977,
+   -0.996,
+   -1.009,
+   -0.968,
+   -0.948,
+   -0.912,
+   -0.767,
+   -0.458,
+   -0.268,
+   -0.03,
+   0.171,
+   0.176,
+   0.299,
+   0.432,
+   0.609,
+   0.747,
+   0.809,
+   0.885,
+   0.826,
+   0.729,
+   0.821,
+   0.883,
+   1.027,
+   1.096,
+   1.046,
+   0.965,
+   0.953,
+   1.038,
+   1.172,
+   1.363,
+   1.419,
+   1.349,
+   1.304,
+   1.371,
+   1.425,
+   1.408,
+   1.415,
+   1.406,
+   1.24,
+   1.149
+  ],
+  "chapter_marks": [],
+  "method": "VADER word sentiment on each page's word counts (no text), 100 equal slices, smoothed, z-scored"
+ },
+ "cast": {
+  "nodes": [
+   {
+    "id": "Rontu",
+    "mentions": 109,
+    "first_chapter": 6,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     28,
+     27,
+     24,
+     23,
+     7
+    ]
+   },
+   {
+    "id": "Ramo",
+    "mentions": 43,
+    "first_chapter": 1,
+    "by_chapter": [
+     10,
+     11,
+     22,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "id": "Ulape",
+    "mentions": 30,
+    "first_chapter": 1,
+    "by_chapter": [
+     10,
+     13,
+     1,
+     0,
+     1,
+     0,
+     0,
+     0,
+     4,
+     1
+    ]
+   },
+   {
+    "id": "Orlov",
+    "mentions": 25,
+    "first_chapter": 1,
+    "by_chapter": [
+     17,
+     8,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "id": "Ghalas",
+    "mentions": 21,
+    "first_chapter": 1,
+    "by_chapter": [
+     6,
+     5,
+     4,
+     2,
+     2,
+     0,
+     0,
+     0,
+     0,
+     2
+    ]
+   },
+   {
+    "id": "Aleut",
+    "mentions": 20,
+    "first_chapter": 1,
+    "by_chapter": [
+     11,
+     1,
+     0,
+     0,
+     1,
+     0,
+     0,
+     6,
+     1,
+     0
+    ]
+   },
+   {
+    "id": "Kimki",
+    "mentions": 15,
+    "first_chapter": 2,
+    "by_chapter": [
+     0,
+     13,
+     0,
+     2,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "id": "Matasaip",
+    "mentions": 15,
+    "first_chapter": 2,
+    "by_chapter": [
+     0,
+     13,
+     1,
+     1,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "id": "Tutok",
+    "mentions": 15,
+    "first_chapter": 8,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     11,
+     4,
+     0
+    ]
+   }
+  ],
+  "edges": [
+   {
+    "a": "Ramo",
+    "b": "Ulape",
+    "w": 8
+   },
+   {
+    "a": "Orlov",
+    "b": "Ulape",
+    "w": 8
+   },
+   {
+    "a": "Rontu",
+    "b": "Tutok",
+    "w": 8
+   },
+   {
+    "a": "Ghalas",
+    "b": "Ramo",
+    "w": 6
+   },
+   {
+    "a": "Ghalas",
+    "b": "Ulape",
+    "w": 6
+   },
+   {
+    "a": "Matasaip",
+    "b": "Ramo",
+    "w": 5
+   },
+   {
+    "a": "Kimki",
+    "b": "Ramo",
+    "w": 4
+   },
+   {
+    "a": "Kimki",
+    "b": "Ulape",
+    "w": 4
+   },
+   {
+    "a": "Ghalas",
+    "b": "Kimki",
+    "w": 4
+   },
+   {
+    "a": "Aleut",
+    "b": "Rontu",
+    "w": 4
+   },
+   {
+    "a": "Aleut",
+    "b": "Ramo",
+    "w": 3
+   },
+   {
+    "a": "Aleut",
+    "b": "Ghalas",
+    "w": 3
+   },
+   {
+    "a": "Aleut",
+    "b": "Orlov",
+    "w": 3
+   },
+   {
+    "a": "Rontu",
+    "b": "Ulape",
+    "w": 3
+   }
+  ],
+  "slices": 10,
+  "method": "The most-named proper nouns in HathiTrust's per-page word counts (can include places). Two are linked when named on the same page 3+ times. Columns are tenths of the book."
+ }
+}

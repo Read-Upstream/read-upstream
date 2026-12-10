@@ -1,0 +1,585 @@
+{
+ "slug": "road-to-wigan-pier",
+ "source": {
+  "name": "HathiTrust",
+  "id": "osu.32435014449367",
+  "title": "The road to Wigan Pier /",
+  "url": "https://babel.hathitrust.org/cgi/pt?id=osu.32435014449367",
+  "edition": "1958"
+ },
+ "method": "word-counts",
+ "auto": true,
+ "role": "page",
+ "label": null,
+ "words": 74546,
+ "sentences": 3405,
+ "pages": 282,
+ "hours_silent": 5.0,
+ "hours_aloud": 8.3,
+ "difficulty": {
+  "fk_grade": 9.9,
+  "words_per_sentence": 21.9,
+  "median_sentence": null,
+  "long_sentence_share": null,
+  "syllables_per_word": 1.44
+ },
+ "dialogue_share": null,
+ "generated": "2026-12-10",
+ "vocabulary": {
+  "unique_words": 7740,
+  "ttr_1000": 0.431,
+  "rare_share": 0.0303,
+  "distinctive": [
+   {
+    "w": "workingclass",
+    "n": 9
+   },
+   {
+    "w": "industrialism",
+    "n": 26
+   },
+   {
+    "w": "navvy",
+    "n": 9
+   },
+   {
+    "w": "snobbishness",
+    "n": 9
+   },
+   {
+    "w": "underfed",
+    "n": 10
+   },
+   {
+    "w": "mechanisation",
+    "n": 12
+   },
+   {
+    "w": "lodgers",
+    "n": 11
+   },
+   {
+    "w": "proletarian",
+    "n": 35
+   },
+   {
+    "w": "mechanised",
+    "n": 11
+   },
+   {
+    "w": "tramps",
+    "n": 16
+   },
+   {
+    "w": "shillings",
+    "n": 47
+   },
+   {
+    "w": "tripe",
+    "n": 14
+   },
+   {
+    "w": "tinned",
+    "n": 12
+   },
+   {
+    "w": "frightful",
+    "n": 16
+   },
+   {
+    "w": "intelligentsia",
+    "n": 12
+   },
+   {
+    "w": "miner",
+    "n": 87
+   },
+   {
+    "w": "colliery",
+    "n": 16
+   },
+   {
+    "w": "bourgeoisie",
+    "n": 19
+   },
+   {
+    "w": "slum",
+    "n": 30
+   },
+   {
+    "w": "slag",
+    "n": 26
+   },
+   {
+    "w": "bourgeois",
+    "n": 39
+   },
+   {
+    "w": "proletariat",
+    "n": 13
+   },
+   {
+    "w": "clogs",
+    "n": 8
+   },
+   {
+    "w": "oppressors",
+    "n": 9
+   }
+  ],
+  "words_to_know": [
+   {
+    "w": "shillings",
+    "n": 47
+   },
+   {
+    "w": "proletarian",
+    "n": 35
+   },
+   {
+    "w": "bourgeoisie",
+    "n": 19
+   },
+   {
+    "w": "tramps",
+    "n": 16
+   },
+   {
+    "w": "slums",
+    "n": 16
+   },
+   {
+    "w": "frightful",
+    "n": 16
+   },
+   {
+    "w": "colliery",
+    "n": 16
+   },
+   {
+    "w": "tripe",
+    "n": 14
+   },
+   {
+    "w": "proletariat",
+    "n": 13
+   },
+   {
+    "w": "tinned",
+    "n": 12
+   },
+   {
+    "w": "mechanisation",
+    "n": 12
+   },
+   {
+    "w": "intelligentsia",
+    "n": 12
+   },
+   {
+    "w": "mechanised",
+    "n": 11
+   },
+   {
+    "w": "lodgers",
+    "n": 11
+   },
+   {
+    "w": "tramp",
+    "n": 10
+   },
+   {
+    "w": "oppressors",
+    "n": 9
+   },
+   {
+    "w": "lavatory",
+    "n": 9
+   },
+   {
+    "w": "chimneys",
+    "n": 9
+   },
+   {
+    "w": "tolerable",
+    "n": 8
+   },
+   {
+    "w": "clogs",
+    "n": 8
+   },
+   {
+    "w": "stoppages",
+    "n": 7
+   },
+   {
+    "w": "sixpence",
+    "n": 7
+   },
+   {
+    "w": "pensioners",
+    "n": 7
+   },
+   {
+    "w": "lodger",
+    "n": 7
+   },
+   {
+    "w": "labourer",
+    "n": 7
+   },
+   {
+    "w": "genteel",
+    "n": 7
+   },
+   {
+    "w": "foolproof",
+    "n": 7
+   },
+   {
+    "w": "caravans",
+    "n": 7
+   },
+   {
+    "w": "blackened",
+    "n": 7
+   },
+   {
+    "w": "antithesis",
+    "n": 7
+   }
+  ]
+ },
+ "arc": {
+  "points": [
+   0.584,
+   0.481,
+   0.401,
+   0.383,
+   0.343,
+   0.283,
+   0.158,
+   0.035,
+   -0.075,
+   -0.106,
+   -0.071,
+   -0.016,
+   -0.012,
+   0.055,
+   0.085,
+   0.022,
+   -0.05,
+   -0.154,
+   -0.351,
+   -0.583,
+   -0.886,
+   -1.184,
+   -1.56,
+   -1.834,
+   -1.86,
+   -1.88,
+   -1.821,
+   -1.665,
+   -1.481,
+   -1.219,
+   -0.925,
+   -0.568,
+   -0.298,
+   -0.22,
+   -0.152,
+   -0.124,
+   -0.131,
+   -0.174,
+   -0.238,
+   -0.351,
+   -0.528,
+   -0.624,
+   -0.628,
+   -0.651,
+   -0.683,
+   -0.733,
+   -0.783,
+   -0.808,
+   -0.819,
+   -0.719,
+   -0.685,
+   -0.696,
+   -0.684,
+   -0.69,
+   -0.716,
+   -0.671,
+   -0.72,
+   -0.793,
+   -0.948,
+   -1.004,
+   -1.041,
+   -1.051,
+   -0.984,
+   -0.826,
+   -0.728,
+   -0.506,
+   -0.176,
+   0.156,
+   0.372,
+   0.58,
+   0.755,
+   0.861,
+   0.859,
+   0.854,
+   0.813,
+   0.744,
+   0.76,
+   0.929,
+   1.095,
+   1.272,
+   1.458,
+   1.718,
+   1.991,
+   2.223,
+   2.378,
+   2.425,
+   2.268,
+   2.112,
+   1.923,
+   1.712,
+   1.453,
+   1.184,
+   0.96,
+   0.757,
+   0.544,
+   0.478,
+   0.41,
+   0.355,
+   0.329,
+   0.327
+  ],
+  "chapter_marks": [],
+  "method": "VADER word sentiment on each page's word counts (no text), 100 equal slices, smoothed, z-scored"
+ },
+ "cast": {
+  "nodes": [
+   {
+    "id": "Socialist",
+    "mentions": 101,
+    "first_chapter": 1,
+    "by_chapter": [
+     14,
+     0,
+     0,
+     0,
+     0,
+     1,
+     4,
+     32,
+     9,
+     41
+    ]
+   },
+   {
+    "id": "Fascism",
+    "mentions": 55,
+    "first_chapter": 1,
+    "by_chapter": [
+     6,
+     0,
+     0,
+     0,
+     1,
+     0,
+     1,
+     4,
+     9,
+     34
+    ]
+   },
+   {
+    "id": "England",
+    "mentions": 52,
+    "first_chapter": 1,
+    "by_chapter": [
+     2,
+     2,
+     2,
+     3,
+     8,
+     11,
+     14,
+     5,
+     0,
+     5
+    ]
+   },
+   {
+    "id": "Orwell",
+    "mentions": 46,
+    "first_chapter": 1,
+    "by_chapter": [
+     44,
+     0,
+     0,
+     2,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "id": "Wigan",
+    "mentions": 37,
+    "first_chapter": 1,
+    "by_chapter": [
+     6,
+     0,
+     9,
+     13,
+     8,
+     1,
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "id": "Corporation",
+    "mentions": 32,
+    "first_chapter": 3,
+    "by_chapter": [
+     0,
+     0,
+     3,
+     29,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "id": "London",
+    "mentions": 28,
+    "first_chapter": 1,
+    "by_chapter": [
+     1,
+     2,
+     0,
+     3,
+     7,
+     6,
+     3,
+     3,
+     3,
+     0
+    ]
+   },
+   {
+    "id": "Brooker",
+    "mentions": 21,
+    "first_chapter": 1,
+    "by_chapter": [
+     18,
+     3,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "id": "Sheffield",
+    "mentions": 17,
+    "first_chapter": 3,
+    "by_chapter": [
+     0,
+     0,
+     4,
+     6,
+     6,
+     0,
+     0,
+     0,
+     0,
+     1
+    ]
+   }
+  ],
+  "edges": [
+   {
+    "a": "Fascism",
+    "b": "Socialist",
+    "w": 16
+   },
+   {
+    "a": "England",
+    "b": "Socialist",
+    "w": 9
+   },
+   {
+    "a": "Sheffield",
+    "b": "Wigan",
+    "w": 7
+   },
+   {
+    "a": "Orwell",
+    "b": "Socialist",
+    "w": 6
+   },
+   {
+    "a": "England",
+    "b": "Fascism",
+    "w": 6
+   },
+   {
+    "a": "England",
+    "b": "London",
+    "w": 6
+   },
+   {
+    "a": "Fascism",
+    "b": "Orwell",
+    "w": 4
+   },
+   {
+    "a": "Orwell",
+    "b": "Wigan",
+    "w": 4
+   },
+   {
+    "a": "England",
+    "b": "Wigan",
+    "w": 3
+   },
+   {
+    "a": "Corporation",
+    "b": "Wigan",
+    "w": 3
+   },
+   {
+    "a": "Corporation",
+    "b": "Sheffield",
+    "w": 3
+   },
+   {
+    "a": "London",
+    "b": "Sheffield",
+    "w": 3
+   },
+   {
+    "a": "London",
+    "b": "Socialist",
+    "w": 3
+   }
+  ],
+  "slices": 10,
+  "method": "The most-named proper nouns in HathiTrust's per-page word counts (can include places). Two are linked when named on the same page 3+ times. Columns are tenths of the book."
+ }
+}

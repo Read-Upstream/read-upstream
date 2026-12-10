@@ -1,0 +1,646 @@
+{
+ "slug": "ficciones",
+ "source": {
+  "name": "HathiTrust",
+  "id": "mdp.39015032523048",
+  "title": "Ficciones /",
+  "url": "https://babel.hathitrust.org/cgi/pt?id=mdp.39015032523048",
+  "edition": "1993"
+ },
+ "method": "word-counts",
+ "auto": true,
+ "role": "page",
+ "label": null,
+ "words": 56151,
+ "sentences": 3193,
+ "pages": 191,
+ "hours_silent": 3.7,
+ "hours_aloud": 6.2,
+ "difficulty": {
+  "fk_grade": 9.6,
+  "words_per_sentence": 17.6,
+  "median_sentence": null,
+  "long_sentence_share": null,
+  "syllables_per_word": 1.55
+ },
+ "dialogue_share": null,
+ "generated": "2026-12-10",
+ "vocabulary": {
+  "unique_words": 9083,
+  "ttr_1000": 0.472,
+  "rare_share": 0.0593,
+  "distinctive": [
+   {
+    "w": "sectarians",
+    "n": 12
+   },
+   {
+    "w": "gaucho",
+    "n": 9
+   },
+   {
+    "w": "infamy",
+    "n": 13
+   },
+   {
+    "w": "fictions",
+    "n": 9
+   },
+   {
+    "w": "hexagon",
+    "n": 12
+   },
+   {
+    "w": "labyrinth",
+    "n": 27
+   },
+   {
+    "w": "railings",
+    "n": 9
+   },
+   {
+    "w": "scarcely",
+    "n": 19
+   },
+   {
+    "w": "doubtless",
+    "n": 8
+   },
+   {
+    "w": "intolerable",
+    "n": 8
+   },
+   {
+    "w": "prologue",
+    "n": 9
+   },
+   {
+    "w": "conjecture",
+    "n": 11
+   },
+   {
+    "w": "metaphysical",
+    "n": 8
+   },
+   {
+    "w": "solitude",
+    "n": 10
+   },
+   {
+    "w": "dreamt",
+    "n": 8
+   },
+   {
+    "w": "eleventh",
+    "n": 11
+   },
+   {
+    "w": "seventeenth",
+    "n": 8
+   },
+   {
+    "w": "analogous",
+    "n": 8
+   },
+   {
+    "w": "infinitely",
+    "n": 11
+   },
+   {
+    "w": "dusk",
+    "n": 9
+   },
+   {
+    "w": "librarian",
+    "n": 11
+   },
+   {
+    "w": "vain",
+    "n": 15
+   },
+   {
+    "w": "encyclopedia",
+    "n": 9
+   },
+   {
+    "w": "ancestor",
+    "n": 8
+   }
+  ],
+  "words_to_know": [
+   {
+    "w": "infamy",
+    "n": 13
+   },
+   {
+    "w": "hexagon",
+    "n": 12
+   },
+   {
+    "w": "railings",
+    "n": 9
+   },
+   {
+    "w": "prologue",
+    "n": 9
+   },
+   {
+    "w": "gaucho",
+    "n": 9
+   },
+   {
+    "w": "fictions",
+    "n": 9
+   },
+   {
+    "w": "metaphysical",
+    "n": 8
+   },
+   {
+    "w": "intolerable",
+    "n": 8
+   },
+   {
+    "w": "doubtless",
+    "n": 8
+   },
+   {
+    "w": "splendour",
+    "n": 7
+   },
+   {
+    "w": "sanatorium",
+    "n": 7
+   },
+   {
+    "w": "monograph",
+    "n": 7
+   },
+   {
+    "w": "hexagons",
+    "n": 7
+   },
+   {
+    "w": "feeble",
+    "n": 7
+   },
+   {
+    "w": "engendered",
+    "n": 7
+   },
+   {
+    "w": "delirium",
+    "n": 7
+   },
+   {
+    "w": "atrocious",
+    "n": 7
+   },
+   {
+    "w": "tenuous",
+    "n": 6
+   },
+   {
+    "w": "limitless",
+    "n": 6
+   },
+   {
+    "w": "labyrinths",
+    "n": 6
+   },
+   {
+    "w": "initiates",
+    "n": 6
+   },
+   {
+    "w": "improbable",
+    "n": 6
+   },
+   {
+    "w": "illusory",
+    "n": 6
+   },
+   {
+    "w": "dialectical",
+    "n": 6
+   },
+   {
+    "w": "catalogues",
+    "n": 6
+   },
+   {
+    "w": "awoke",
+    "n": 6
+   },
+   {
+    "w": "tremulous",
+    "n": 5
+   },
+   {
+    "w": "rudimentary",
+    "n": 5
+   },
+   {
+    "w": "renounce",
+    "n": 5
+   },
+   {
+    "w": "modesty",
+    "n": 5
+   }
+  ]
+ },
+ "arc": {
+  "points": [
+   2.118,
+   2.007,
+   1.976,
+   1.903,
+   1.813,
+   1.617,
+   1.426,
+   1.21,
+   0.959,
+   0.62,
+   0.34,
+   -0.009,
+   -0.294,
+   -0.53,
+   -0.647,
+   -0.68,
+   -0.692,
+   -0.59,
+   -0.404,
+   -0.229,
+   -0.055,
+   0.092,
+   0.185,
+   0.217,
+   0.221,
+   0.261,
+   0.266,
+   0.278,
+   0.377,
+   0.521,
+   0.708,
+   0.975,
+   1.204,
+   1.382,
+   1.48,
+   1.556,
+   1.559,
+   1.468,
+   1.359,
+   1.22,
+   1.031,
+   0.874,
+   0.73,
+   0.664,
+   0.56,
+   0.492,
+   0.466,
+   0.425,
+   0.298,
+   0.163,
+   0.003,
+   -0.146,
+   -0.329,
+   -0.453,
+   -0.545,
+   -0.67,
+   -0.748,
+   -0.643,
+   -0.514,
+   -0.365,
+   -0.236,
+   -0.107,
+   -0.017,
+   0.029,
+   0.094,
+   0.13,
+   -0.003,
+   -0.155,
+   -0.325,
+   -0.497,
+   -0.7,
+   -0.871,
+   -1.037,
+   -1.226,
+   -1.458,
+   -1.639,
+   -1.807,
+   -1.932,
+   -2.016,
+   -2.036,
+   -2.06,
+   -2.042,
+   -1.976,
+   -1.778,
+   -1.544,
+   -1.3,
+   -1.063,
+   -0.833,
+   -0.602,
+   -0.381,
+   -0.199,
+   -0.014,
+   0.045,
+   0.092,
+   0.151,
+   0.164,
+   0.184,
+   0.171,
+   0.157,
+   0.155
+  ],
+  "chapter_marks": [],
+  "method": "VADER word sentiment on each page's word counts (no text), 100 equal slices, smoothed, z-scored"
+ },
+ "cast": {
+  "nodes": [
+   {
+    "id": "Borges",
+    "mentions": 104,
+    "first_chapter": 1,
+    "by_chapter": [
+     79,
+     21,
+     0,
+     0,
+     0,
+     1,
+     0,
+     1,
+     0,
+     2
+    ]
+   },
+   {
+    "id": "Argentina",
+    "mentions": 58,
+    "first_chapter": 1,
+    "by_chapter": [
+     8,
+     49,
+     0,
+     0,
+     0,
+     1,
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "id": "President",
+    "mentions": 50,
+    "first_chapter": 2,
+    "by_chapter": [
+     0,
+     50,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "id": "Dahlmann",
+    "mentions": 44,
+    "first_chapter": 1,
+    "by_chapter": [
+     2,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     42
+    ]
+   },
+   {
+    "id": "Menard",
+    "mentions": 35,
+    "first_chapter": 1,
+    "by_chapter": [
+     3,
+     3,
+     0,
+     29,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "id": "Buenos",
+    "mentions": 34,
+    "first_chapter": 1,
+    "by_chapter": [
+     11,
+     15,
+     0,
+     0,
+     0,
+     0,
+     4,
+     0,
+     1,
+     3
+    ]
+   },
+   {
+    "id": "Aires",
+    "mentions": 33,
+    "first_chapter": 1,
+    "by_chapter": [
+     11,
+     15,
+     0,
+     0,
+     0,
+     0,
+     3,
+     0,
+     1,
+     3
+    ]
+   },
+   {
+    "id": "Quixote",
+    "mentions": 33,
+    "first_chapter": 1,
+    "by_chapter": [
+     2,
+     4,
+     0,
+     27,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "id": "Runeberg",
+    "mentions": 25,
+    "first_chapter": 6,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     5,
+     0,
+     0,
+     19,
+     1
+    ]
+   },
+   {
+    "id": "Funes",
+    "mentions": 25,
+    "first_chapter": 1,
+    "by_chapter": [
+     3,
+     1,
+     0,
+     0,
+     0,
+     0,
+     21,
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "id": "Judas",
+    "mentions": 20,
+    "first_chapter": 2,
+    "by_chapter": [
+     0,
+     1,
+     0,
+     0,
+     0,
+     0,
+     1,
+     1,
+     17,
+     0
+    ]
+   },
+   {
+    "id": "Ireneo",
+    "mentions": 19,
+    "first_chapter": 1,
+    "by_chapter": [
+     1,
+     0,
+     0,
+     0,
+     0,
+     0,
+     18,
+     0,
+     0,
+     0
+    ]
+   }
+  ],
+  "edges": [
+   {
+    "a": "Aires",
+    "b": "Buenos",
+    "w": 21
+   },
+   {
+    "a": "Menard",
+    "b": "Quixote",
+    "w": 11
+   },
+   {
+    "a": "Argentina",
+    "b": "President",
+    "w": 9
+   },
+   {
+    "a": "Borges",
+    "b": "Buenos",
+    "w": 8
+   },
+   {
+    "a": "Aires",
+    "b": "Borges",
+    "w": 8
+   },
+   {
+    "a": "Argentina",
+    "b": "Borges",
+    "w": 8
+   },
+   {
+    "a": "Funes",
+    "b": "Ireneo",
+    "w": 8
+   },
+   {
+    "a": "Judas",
+    "b": "Runeberg",
+    "w": 5
+   },
+   {
+    "a": "Argentina",
+    "b": "Buenos",
+    "w": 4
+   },
+   {
+    "a": "Aires",
+    "b": "Argentina",
+    "w": 4
+   },
+   {
+    "a": "Borges",
+    "b": "Quixote",
+    "w": 4
+   },
+   {
+    "a": "Borges",
+    "b": "Menard",
+    "w": 3
+   },
+   {
+    "a": "Buenos",
+    "b": "Quixote",
+    "w": 3
+   },
+   {
+    "a": "Aires",
+    "b": "Quixote",
+    "w": 3
+   },
+   {
+    "a": "Buenos",
+    "b": "Funes",
+    "w": 3
+   }
+  ],
+  "slices": 10,
+  "method": "The most-named proper nouns in HathiTrust's per-page word counts (can include places). Two are linked when named on the same page 3+ times. Columns are tenths of the book."
+ }
+}

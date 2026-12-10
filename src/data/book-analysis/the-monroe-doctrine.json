@@ -1,0 +1,886 @@
+{
+ "slug": "the-monroe-doctrine",
+ "source": {
+  "name": "HathiTrust",
+  "id": "uva.x000859275",
+  "title": "The Monroe doctrine.",
+  "url": "https://babel.hathitrust.org/cgi/pt?id=uva.x000859275",
+  "edition": "1896"
+ },
+ "method": "word-counts",
+ "auto": true,
+ "role": "page",
+ "label": null,
+ "words": 32276,
+ "sentences": 1022,
+ "pages": 38,
+ "hours_silent": 2.2,
+ "hours_aloud": 3.6,
+ "difficulty": {
+  "fk_grade": 15.7,
+  "words_per_sentence": 31.6,
+  "median_sentence": null,
+  "long_sentence_share": null,
+  "syllables_per_word": 1.6
+ },
+ "dialogue_share": null,
+ "generated": "2026-12-10",
+ "vocabulary": {
+  "unique_words": 4265,
+  "ttr_1000": 0.401,
+  "rare_share": 0.0316,
+  "distinctive": [
+   {
+    "w": "interposition",
+    "n": 8
+   },
+   {
+    "w": "despatch",
+    "n": 17
+   },
+   {
+    "w": "arbitration",
+    "n": 61
+   },
+   {
+    "w": "doctrine",
+    "n": 98
+   },
+   {
+    "w": "boundary",
+    "n": 76
+   },
+   {
+    "w": "impartial",
+    "n": 9
+   },
+   {
+    "w": "concession",
+    "n": 11
+   },
+   {
+    "w": "hemisphere",
+    "n": 14
+   },
+   {
+    "w": "civilized",
+    "n": 9
+   },
+   {
+    "w": "merits",
+    "n": 12
+   },
+   {
+    "w": "dispute",
+    "n": 47
+   },
+   {
+    "w": "disputed",
+    "n": 14
+   },
+   {
+    "w": "continent",
+    "n": 28
+   },
+   {
+    "w": "territory",
+    "n": 87
+   },
+   {
+    "w": "controversy",
+    "n": 38
+   },
+   {
+    "w": "concessions",
+    "n": 9
+   },
+   {
+    "w": "frontier",
+    "n": 18
+   },
+   {
+    "w": "considerations",
+    "n": 10
+   },
+   {
+    "w": "contention",
+    "n": 9
+   },
+   {
+    "w": "colony",
+    "n": 22
+   },
+   {
+    "w": "possessions",
+    "n": 10
+   },
+   {
+    "w": "wholly",
+    "n": 10
+   },
+   {
+    "w": "principle",
+    "n": 31
+   },
+   {
+    "w": "negotiations",
+    "n": 22
+   }
+  ],
+  "words_to_know": [
+   {
+    "w": "despatch",
+    "n": 17
+   },
+   {
+    "w": "doctrines",
+    "n": 7
+   },
+   {
+    "w": "arbitrate",
+    "n": 7
+   },
+   {
+    "w": "thence",
+    "n": 6
+   },
+   {
+    "w": "pretensions",
+    "n": 6
+   },
+   {
+    "w": "dependencies",
+    "n": 6
+   },
+   {
+    "w": "arbitrator",
+    "n": 6
+   },
+   {
+    "w": "justly",
+    "n": 5
+   },
+   {
+    "w": "intimated",
+    "n": 5
+   },
+   {
+    "w": "heretofore",
+    "n": 5
+   },
+   {
+    "w": "foregoing",
+    "n": 5
+   },
+   {
+    "w": "expediency",
+    "n": 5
+   },
+   {
+    "w": "divisional",
+    "n": 5
+   },
+   {
+    "w": "declarations",
+    "n": 5
+   },
+   {
+    "w": "contentions",
+    "n": 5
+   },
+   {
+    "w": "amicable",
+    "n": 5
+   },
+   {
+    "w": "tributaries",
+    "n": 4
+   },
+   {
+    "w": "resumption",
+    "n": 4
+   },
+   {
+    "w": "protectorate",
+    "n": 4
+   },
+   {
+    "w": "pleases",
+    "n": 4
+   },
+   {
+    "w": "monarchical",
+    "n": 4
+   },
+   {
+    "w": "interfered",
+    "n": 4
+   },
+   {
+    "w": "injurious",
+    "n": 4
+   },
+   {
+    "w": "forcible",
+    "n": 4
+   },
+   {
+    "w": "emphatic",
+    "n": 4
+   },
+   {
+    "w": "dominions",
+    "n": 4
+   },
+   {
+    "w": "cession",
+    "n": 4
+   },
+   {
+    "w": "assent",
+    "n": 4
+   },
+   {
+    "w": "ascertained",
+    "n": 4
+   },
+   {
+    "w": "unquestionably",
+    "n": 3
+   }
+  ]
+ },
+ "arc": {
+  "points": [
+   0.813,
+   0.85,
+   0.876,
+   0.896,
+   0.778,
+   0.765,
+   0.827,
+   0.816,
+   1.004,
+   1.229,
+   1.152,
+   1.074,
+   1.112,
+   1.283,
+   1.109,
+   1.104,
+   1.154,
+   0.906,
+   0.658,
+   0.762,
+   0.866,
+   0.74,
+   0.723,
+   0.878,
+   0.695,
+   0.513,
+   0.623,
+   0.733,
+   0.559,
+   0.51,
+   0.576,
+   0.425,
+   0.274,
+   0.389,
+   0.504,
+   0.332,
+   0.266,
+   0.342,
+   0.167,
+   0.163,
+   0.267,
+   0.372,
+   0.282,
+   0.328,
+   0.517,
+   0.496,
+   0.569,
+   0.768,
+   0.626,
+   0.612,
+   0.598,
+   0.681,
+   0.493,
+   0.44,
+   0.493,
+   0.356,
+   0.368,
+   0.55,
+   0.397,
+   0.245,
+   0.145,
+   0.181,
+   0.054,
+   -0.074,
+   -0.107,
+   -0.522,
+   -0.937,
+   -1.115,
+   -1.293,
+   -1.57,
+   -1.847,
+   -2.137,
+   -2.428,
+   -2.718,
+   -2.58,
+   -2.441,
+   -2.209,
+   -1.976,
+   -1.645,
+   -1.314,
+   -1.076,
+   -0.839,
+   -0.596,
+   -0.661,
+   -0.726,
+   -0.885,
+   -1.043,
+   -1.252,
+   -1.462,
+   -1.4,
+   -1.339,
+   -1.196,
+   -0.9,
+   -0.552,
+   -0.324,
+   -0.03,
+   0.169,
+   0.425,
+   0.563,
+   0.756
+  ],
+  "chapter_marks": [],
+  "method": "VADER word sentiment on each page's word counts (no text), 100 equal slices, smoothed, z-scored"
+ },
+ "cast": {
+  "nodes": [
+   {
+    "id": "Venezuela",
+    "mentions": 145,
+    "first_chapter": 1,
+    "by_chapter": [
+     36,
+     17,
+     0,
+     12,
+     19,
+     20,
+     12,
+     7,
+     6,
+     16
+    ]
+   },
+   {
+    "id": "United",
+    "mentions": 133,
+    "first_chapter": 1,
+    "by_chapter": [
+     21,
+     14,
+     24,
+     18,
+     22,
+     1,
+     11,
+     8,
+     11,
+     3
+    ]
+   },
+   {
+    "id": "Britain",
+    "mentions": 124,
+    "first_chapter": 1,
+    "by_chapter": [
+     24,
+     17,
+     5,
+     22,
+     14,
+     14,
+     12,
+     11,
+     4,
+     1
+    ]
+   },
+   {
+    "id": "Monroe",
+    "mentions": 82,
+    "first_chapter": 1,
+    "by_chapter": [
+     2,
+     1,
+     11,
+     11,
+     12,
+     0,
+     15,
+     15,
+     15,
+     0
+    ]
+   },
+   {
+    "id": "President",
+    "mentions": 73,
+    "first_chapter": 1,
+    "by_chapter": [
+     4,
+     4,
+     4,
+     10,
+     8,
+     1,
+     13,
+     7,
+     13,
+     9
+    ]
+   },
+   {
+    "id": "Olney",
+    "mentions": 54,
+    "first_chapter": 4,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     4,
+     16,
+     4,
+     3,
+     10,
+     12,
+     5
+    ]
+   },
+   {
+    "id": "Guiana",
+    "mentions": 46,
+    "first_chapter": 1,
+    "by_chapter": [
+     6,
+     5,
+     0,
+     3,
+     6,
+     8,
+     2,
+     3,
+     0,
+     13
+    ]
+   },
+   {
+    "id": "Majesty",
+    "mentions": 42,
+    "first_chapter": 1,
+    "by_chapter": [
+     8,
+     0,
+     0,
+     3,
+     8,
+     18,
+     5,
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "id": "America",
+    "mentions": 39,
+    "first_chapter": 1,
+    "by_chapter": [
+     2,
+     0,
+     18,
+     5,
+     4,
+     0,
+     0,
+     2,
+     4,
+     4
+    ]
+   },
+   {
+    "id": "England",
+    "mentions": 27,
+    "first_chapter": 1,
+    "by_chapter": [
+     2,
+     3,
+     0,
+     0,
+     3,
+     3,
+     3,
+     3,
+     5,
+     5
+    ]
+   },
+   {
+    "id": "Secretary",
+    "mentions": 26,
+    "first_chapter": 1,
+    "by_chapter": [
+     4,
+     2,
+     2,
+     2,
+     0,
+     2,
+     2,
+     7,
+     3,
+     2
+    ]
+   },
+   {
+    "id": "Essequibo",
+    "mentions": 25,
+    "first_chapter": 1,
+    "by_chapter": [
+     4,
+     0,
+     0,
+     0,
+     3,
+     6,
+     0,
+     0,
+     0,
+     12
+    ]
+   }
+  ],
+  "edges": [
+   {
+    "a": "President",
+    "b": "United",
+    "w": 24
+   },
+   {
+    "a": "United",
+    "b": "Venezuela",
+    "w": 24
+   },
+   {
+    "a": "President",
+    "b": "Venezuela",
+    "w": 24
+   },
+   {
+    "a": "Britain",
+    "b": "Venezuela",
+    "w": 23
+   },
+   {
+    "a": "Britain",
+    "b": "United",
+    "w": 21
+   },
+   {
+    "a": "Britain",
+    "b": "President",
+    "w": 21
+   },
+   {
+    "a": "Guiana",
+    "b": "Venezuela",
+    "w": 19
+   },
+   {
+    "a": "Monroe",
+    "b": "President",
+    "w": 18
+   },
+   {
+    "a": "Monroe",
+    "b": "United",
+    "w": 17
+   },
+   {
+    "a": "Olney",
+    "b": "Venezuela",
+    "w": 17
+   },
+   {
+    "a": "Britain",
+    "b": "Olney",
+    "w": 16
+   },
+   {
+    "a": "England",
+    "b": "Venezuela",
+    "w": 15
+   },
+   {
+    "a": "Secretary",
+    "b": "Venezuela",
+    "w": 15
+   },
+   {
+    "a": "President",
+    "b": "Secretary",
+    "w": 15
+   },
+   {
+    "a": "Britain",
+    "b": "Monroe",
+    "w": 15
+   },
+   {
+    "a": "Olney",
+    "b": "President",
+    "w": 15
+   },
+   {
+    "a": "America",
+    "b": "United",
+    "w": 14
+   },
+   {
+    "a": "Guiana",
+    "b": "United",
+    "w": 14
+   },
+   {
+    "a": "Britain",
+    "b": "Guiana",
+    "w": 14
+   },
+   {
+    "a": "Guiana",
+    "b": "President",
+    "w": 14
+   },
+   {
+    "a": "Britain",
+    "b": "Secretary",
+    "w": 14
+   },
+   {
+    "a": "Olney",
+    "b": "United",
+    "w": 14
+   },
+   {
+    "a": "England",
+    "b": "United",
+    "w": 13
+   },
+   {
+    "a": "Secretary",
+    "b": "United",
+    "w": 13
+   },
+   {
+    "a": "England",
+    "b": "President",
+    "w": 13
+   },
+   {
+    "a": "Monroe",
+    "b": "Venezuela",
+    "w": 13
+   },
+   {
+    "a": "Britain",
+    "b": "England",
+    "w": 12
+   },
+   {
+    "a": "Monroe",
+    "b": "Olney",
+    "w": 12
+   },
+   {
+    "a": "Majesty",
+    "b": "Venezuela",
+    "w": 11
+   },
+   {
+    "a": "Britain",
+    "b": "Majesty",
+    "w": 11
+   },
+   {
+    "a": "Olney",
+    "b": "Secretary",
+    "w": 11
+   },
+   {
+    "a": "England",
+    "b": "Olney",
+    "w": 11
+   },
+   {
+    "a": "America",
+    "b": "Monroe",
+    "w": 10
+   },
+   {
+    "a": "America",
+    "b": "President",
+    "w": 10
+   },
+   {
+    "a": "England",
+    "b": "Secretary",
+    "w": 10
+   },
+   {
+    "a": "Guiana",
+    "b": "Olney",
+    "w": 10
+   },
+   {
+    "a": "Essequibo",
+    "b": "Venezuela",
+    "w": 9
+   },
+   {
+    "a": "Essequibo",
+    "b": "Guiana",
+    "w": 9
+   },
+   {
+    "a": "Majesty",
+    "b": "United",
+    "w": 9
+   },
+   {
+    "a": "England",
+    "b": "Guiana",
+    "w": 9
+   },
+   {
+    "a": "Guiana",
+    "b": "Secretary",
+    "w": 9
+   },
+   {
+    "a": "America",
+    "b": "Venezuela",
+    "w": 9
+   },
+   {
+    "a": "America",
+    "b": "Britain",
+    "w": 9
+   },
+   {
+    "a": "Monroe",
+    "b": "Secretary",
+    "w": 9
+   },
+   {
+    "a": "Majesty",
+    "b": "President",
+    "w": 8
+   },
+   {
+    "a": "Britain",
+    "b": "Essequibo",
+    "w": 7
+   },
+   {
+    "a": "Guiana",
+    "b": "Majesty",
+    "w": 7
+   },
+   {
+    "a": "Majesty",
+    "b": "Olney",
+    "w": 7
+   },
+   {
+    "a": "America",
+    "b": "Olney",
+    "w": 7
+   },
+   {
+    "a": "Essequibo",
+    "b": "United",
+    "w": 6
+   },
+   {
+    "a": "Majesty",
+    "b": "Secretary",
+    "w": 6
+   },
+   {
+    "a": "America",
+    "b": "England",
+    "w": 6
+   },
+   {
+    "a": "America",
+    "b": "Secretary",
+    "w": 6
+   },
+   {
+    "a": "England",
+    "b": "Monroe",
+    "w": 6
+   },
+   {
+    "a": "Essequibo",
+    "b": "Olney",
+    "w": 6
+   },
+   {
+    "a": "Essequibo",
+    "b": "President",
+    "w": 5
+   },
+   {
+    "a": "England",
+    "b": "Majesty",
+    "w": 5
+   },
+   {
+    "a": "Guiana",
+    "b": "Monroe",
+    "w": 5
+   },
+   {
+    "a": "Majesty",
+    "b": "Monroe",
+    "w": 5
+   },
+   {
+    "a": "Essequibo",
+    "b": "Majesty",
+    "w": 4
+   },
+   {
+    "a": "England",
+    "b": "Essequibo",
+    "w": 4
+   },
+   {
+    "a": "America",
+    "b": "Majesty",
+    "w": 3
+   },
+   {
+    "a": "America",
+    "b": "Guiana",
+    "w": 3
+   }
+  ],
+  "slices": 10,
+  "method": "The most-named proper nouns in HathiTrust's per-page word counts (can include places). Two are linked when named on the same page 3+ times. Columns are tenths of the book."
+ }
+}

@@ -1,0 +1,816 @@
+{
+ "slug": "the-heart-is-a-lonely-hunter",
+ "source": {
+  "name": "HathiTrust",
+  "id": "mdp.39015001506545",
+  "title": "The heart is a lonely hunter /",
+  "url": "https://babel.hathitrust.org/cgi/pt?id=mdp.39015001506545",
+  "edition": "1967"
+ },
+ "method": "word-counts",
+ "auto": true,
+ "role": "page",
+ "label": null,
+ "words": 122881,
+ "sentences": 10741,
+ "pages": 271,
+ "hours_silent": 8.2,
+ "hours_aloud": 13.7,
+ "difficulty": {
+  "fk_grade": 3.8,
+  "words_per_sentence": 11.4,
+  "median_sentence": null,
+  "long_sentence_share": null,
+  "syllables_per_word": 1.27
+ },
+ "dialogue_share": null,
+ "generated": "2026-12-10",
+ "vocabulary": {
+  "unique_words": 7508,
+  "ttr_1000": 0.401,
+  "rare_share": 0.027,
+  "distinctive": [
+   {
+    "w": "hatrack",
+    "n": 9
+   },
+   {
+    "w": "banisters",
+    "n": 12
+   },
+   {
+    "w": "everbody",
+    "n": 12
+   },
+   {
+    "w": "feets",
+    "n": 17
+   },
+   {
+    "w": "hisself",
+    "n": 11
+   },
+   {
+    "w": "hollered",
+    "n": 15
+   },
+   {
+    "w": "jinny",
+    "n": 8
+   },
+   {
+    "w": "squinted",
+    "n": 8
+   },
+   {
+    "w": "trembled",
+    "n": 13
+   },
+   {
+    "w": "haves",
+    "n": 31
+   },
+   {
+    "w": "mutes",
+    "n": 9
+   },
+   {
+    "w": "quietness",
+    "n": 8
+   },
+   {
+    "w": "sullen",
+    "n": 11
+   },
+   {
+    "w": "mute",
+    "n": 97
+   },
+   {
+    "w": "boarders",
+    "n": 15
+   },
+   {
+    "w": "leaned",
+    "n": 52
+   },
+   {
+    "w": "mandolin",
+    "n": 11
+   },
+   {
+    "w": "overalls",
+    "n": 18
+   },
+   {
+    "w": "jerked",
+    "n": 15
+   },
+   {
+    "w": "glanced",
+    "n": 19
+   },
+   {
+    "w": "handkerchief",
+    "n": 19
+   },
+   {
+    "w": "lighted",
+    "n": 18
+   },
+   {
+    "w": "fists",
+    "n": 33
+   },
+   {
+    "w": "motionless",
+    "n": 10
+   }
+  ],
+  "words_to_know": [
+   {
+    "w": "haves",
+    "n": 31
+   },
+   {
+    "w": "handkerchief",
+    "n": 19
+   },
+   {
+    "w": "glanced",
+    "n": 19
+   },
+   {
+    "w": "overalls",
+    "n": 18
+   },
+   {
+    "w": "lighted",
+    "n": 18
+   },
+   {
+    "w": "feets",
+    "n": 17
+   },
+   {
+    "w": "jerked",
+    "n": 15
+   },
+   {
+    "w": "hollered",
+    "n": 15
+   },
+   {
+    "w": "boarders",
+    "n": 15
+   },
+   {
+    "w": "trembling",
+    "n": 14
+   },
+   {
+    "w": "trembled",
+    "n": 13
+   },
+   {
+    "w": "nervously",
+    "n": 13
+   },
+   {
+    "w": "sullen",
+    "n": 11
+   },
+   {
+    "w": "straightened",
+    "n": 11
+   },
+   {
+    "w": "mandolin",
+    "n": 11
+   },
+   {
+    "w": "hisself",
+    "n": 11
+   },
+   {
+    "w": "rattled",
+    "n": 10
+   },
+   {
+    "w": "motionless",
+    "n": 10
+   },
+   {
+    "w": "awoke",
+    "n": 10
+   },
+   {
+    "w": "mutes",
+    "n": 9
+   },
+   {
+    "w": "lonesome",
+    "n": 9
+   },
+   {
+    "w": "squinted",
+    "n": 8
+   },
+   {
+    "w": "ragged",
+    "n": 8
+   },
+   {
+    "w": "quietness",
+    "n": 8
+   },
+   {
+    "w": "jinny",
+    "n": 8
+   },
+   {
+    "w": "commotion",
+    "n": 8
+   },
+   {
+    "w": "shone",
+    "n": 7
+   },
+   {
+    "w": "shawl",
+    "n": 7
+   },
+   {
+    "w": "scrubbed",
+    "n": 7
+   },
+   {
+    "w": "saucer",
+    "n": 7
+   }
+  ]
+ },
+ "arc": {
+  "points": [
+   0.438,
+   0.254,
+   0.132,
+   0.043,
+   -0.022,
+   -0.211,
+   -0.285,
+   -0.291,
+   -0.232,
+   -0.158,
+   -0.009,
+   0.127,
+   0.282,
+   0.446,
+   0.603,
+   0.735,
+   0.82,
+   0.887,
+   1.005,
+   1.132,
+   1.265,
+   1.386,
+   1.473,
+   1.53,
+   1.535,
+   1.501,
+   1.432,
+   1.336,
+   1.198,
+   0.987,
+   0.706,
+   0.486,
+   0.283,
+   0.073,
+   -0.112,
+   -0.267,
+   -0.461,
+   -0.609,
+   -0.637,
+   -0.638,
+   -0.68,
+   -0.715,
+   -0.703,
+   -0.59,
+   -0.464,
+   -0.316,
+   -0.199,
+   -0.121,
+   0.058,
+   0.215,
+   0.435,
+   0.646,
+   0.773,
+   0.87,
+   0.98,
+   1.091,
+   1.193,
+   1.24,
+   1.324,
+   1.419,
+   1.51,
+   1.523,
+   1.49,
+   1.402,
+   1.273,
+   1.13,
+   0.907,
+   0.686,
+   0.337,
+   -0.02,
+   -0.271,
+   -0.532,
+   -0.755,
+   -0.905,
+   -1.059,
+   -1.146,
+   -1.307,
+   -1.452,
+   -1.612,
+   -1.741,
+   -1.722,
+   -1.671,
+   -1.627,
+   -1.5,
+   -1.342,
+   -1.123,
+   -0.866,
+   -0.639,
+   -0.517,
+   -0.503,
+   -0.511,
+   -0.582,
+   -0.782,
+   -1.016,
+   -1.264,
+   -1.463,
+   -1.587,
+   -1.681,
+   -1.773,
+   -1.91
+  ],
+  "chapter_marks": [],
+  "method": "VADER word sentiment on each page's word counts (no text), 100 equal slices, smoothed, z-scored"
+ },
+ "cast": {
+  "nodes": [
+   {
+    "id": "Singer",
+    "mentions": 342,
+    "first_chapter": 1,
+    "by_chapter": [
+     63,
+     25,
+     33,
+     15,
+     32,
+     37,
+     52,
+     8,
+     45,
+     32
+    ]
+   },
+   {
+    "id": "Jake",
+    "mentions": 230,
+    "first_chapter": 1,
+    "by_chapter": [
+     4,
+     76,
+     4,
+     2,
+     25,
+     5,
+     2,
+     16,
+     70,
+     26
+    ]
+   },
+   {
+    "id": "Portia",
+    "mentions": 214,
+    "first_chapter": 2,
+    "by_chapter": [
+     0,
+     29,
+     57,
+     27,
+     19,
+     10,
+     3,
+     35,
+     21,
+     13
+    ]
+   },
+   {
+    "id": "Mick",
+    "mentions": 213,
+    "first_chapter": 1,
+    "by_chapter": [
+     19,
+     46,
+     18,
+     27,
+     30,
+     6,
+     10,
+     27,
+     21,
+     9
+    ]
+   },
+   {
+    "id": "Copeland",
+    "mentions": 209,
+    "first_chapter": 2,
+    "by_chapter": [
+     0,
+     11,
+     58,
+     21,
+     11,
+     32,
+     0,
+     28,
+     33,
+     15
+    ]
+   },
+   {
+    "id": "Biff",
+    "mentions": 184,
+    "first_chapter": 1,
+    "by_chapter": [
+     83,
+     1,
+     1,
+     42,
+     0,
+     6,
+     43,
+     0,
+     2,
+     6
+    ]
+   },
+   {
+    "id": "Antonapoulos",
+    "mentions": 143,
+    "first_chapter": 1,
+    "by_chapter": [
+     46,
+     0,
+     14,
+     0,
+     0,
+     46,
+     27,
+     0,
+     1,
+     9
+    ]
+   },
+   {
+    "id": "Bubber",
+    "mentions": 127,
+    "first_chapter": 1,
+    "by_chapter": [
+     6,
+     18,
+     13,
+     4,
+     82,
+     3,
+     1,
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "id": "Willie",
+    "mentions": 109,
+    "first_chapter": 1,
+    "by_chapter": [
+     8,
+     7,
+     25,
+     22,
+     0,
+     5,
+     4,
+     16,
+     19,
+     3
+    ]
+   },
+   {
+    "id": "Blount",
+    "mentions": 94,
+    "first_chapter": 1,
+    "by_chapter": [
+     41,
+     1,
+     4,
+     6,
+     1,
+     3,
+     23,
+     1,
+     7,
+     7
+    ]
+   },
+   {
+    "id": "Mister",
+    "mentions": 85,
+    "first_chapter": 1,
+    "by_chapter": [
+     7,
+     7,
+     6,
+     4,
+     20,
+     2,
+     14,
+     3,
+     17,
+     5
+    ]
+   },
+   {
+    "id": "Harry",
+    "mentions": 83,
+    "first_chapter": 3,
+    "by_chapter": [
+     0,
+     0,
+     2,
+     7,
+     5,
+     0,
+     26,
+     42,
+     1,
+     0
+    ]
+   }
+  ],
+  "edges": [
+   {
+    "a": "Copeland",
+    "b": "Portia",
+    "w": 44
+   },
+   {
+    "a": "Jake",
+    "b": "Singer",
+    "w": 40
+   },
+   {
+    "a": "Mick",
+    "b": "Singer",
+    "w": 39
+   },
+   {
+    "a": "Portia",
+    "b": "Willie",
+    "w": 36
+   },
+   {
+    "a": "Mister",
+    "b": "Singer",
+    "w": 33
+   },
+   {
+    "a": "Bubber",
+    "b": "Mick",
+    "w": 33
+   },
+   {
+    "a": "Antonapoulos",
+    "b": "Singer",
+    "w": 30
+   },
+   {
+    "a": "Portia",
+    "b": "Singer",
+    "w": 30
+   },
+   {
+    "a": "Blount",
+    "b": "Singer",
+    "w": 29
+   },
+   {
+    "a": "Biff",
+    "b": "Singer",
+    "w": 27
+   },
+   {
+    "a": "Mick",
+    "b": "Mister",
+    "w": 27
+   },
+   {
+    "a": "Copeland",
+    "b": "Willie",
+    "w": 27
+   },
+   {
+    "a": "Copeland",
+    "b": "Singer",
+    "w": 26
+   },
+   {
+    "a": "Mick",
+    "b": "Portia",
+    "w": 25
+   },
+   {
+    "a": "Biff",
+    "b": "Blount",
+    "w": 24
+   },
+   {
+    "a": "Blount",
+    "b": "Jake",
+    "w": 24
+   },
+   {
+    "a": "Biff",
+    "b": "Mick",
+    "w": 22
+   },
+   {
+    "a": "Copeland",
+    "b": "Jake",
+    "w": 19
+   },
+   {
+    "a": "Blount",
+    "b": "Mick",
+    "w": 17
+   },
+   {
+    "a": "Singer",
+    "b": "Willie",
+    "w": 16
+   },
+   {
+    "a": "Harry",
+    "b": "Mick",
+    "w": 16
+   },
+   {
+    "a": "Bubber",
+    "b": "Mister",
+    "w": 15
+   },
+   {
+    "a": "Mister",
+    "b": "Portia",
+    "w": 15
+   },
+   {
+    "a": "Biff",
+    "b": "Jake",
+    "w": 12
+   },
+   {
+    "a": "Blount",
+    "b": "Willie",
+    "w": 12
+   },
+   {
+    "a": "Bubber",
+    "b": "Singer",
+    "w": 12
+   },
+   {
+    "a": "Bubber",
+    "b": "Portia",
+    "w": 12
+   },
+   {
+    "a": "Copeland",
+    "b": "Mick",
+    "w": 12
+   },
+   {
+    "a": "Jake",
+    "b": "Mick",
+    "w": 11
+   },
+   {
+    "a": "Mick",
+    "b": "Willie",
+    "w": 10
+   },
+   {
+    "a": "Jake",
+    "b": "Portia",
+    "w": 10
+   },
+   {
+    "a": "Blount",
+    "b": "Portia",
+    "w": 9
+   },
+   {
+    "a": "Biff",
+    "b": "Willie",
+    "w": 8
+   },
+   {
+    "a": "Blount",
+    "b": "Copeland",
+    "w": 8
+   },
+   {
+    "a": "Harry",
+    "b": "Singer",
+    "w": 8
+   },
+   {
+    "a": "Jake",
+    "b": "Willie",
+    "w": 7
+   },
+   {
+    "a": "Harry",
+    "b": "Portia",
+    "w": 7
+   },
+   {
+    "a": "Harry",
+    "b": "Mister",
+    "w": 7
+   },
+   {
+    "a": "Biff",
+    "b": "Mister",
+    "w": 5
+   },
+   {
+    "a": "Antonapoulos",
+    "b": "Biff",
+    "w": 4
+   },
+   {
+    "a": "Blount",
+    "b": "Mister",
+    "w": 4
+   },
+   {
+    "a": "Jake",
+    "b": "Mister",
+    "w": 4
+   },
+   {
+    "a": "Bubber",
+    "b": "Harry",
+    "w": 4
+   },
+   {
+    "a": "Biff",
+    "b": "Copeland",
+    "w": 4
+   },
+   {
+    "a": "Mister",
+    "b": "Willie",
+    "w": 3
+   },
+   {
+    "a": "Biff",
+    "b": "Bubber",
+    "w": 3
+   },
+   {
+    "a": "Bubber",
+    "b": "Willie",
+    "w": 3
+   },
+   {
+    "a": "Antonapoulos",
+    "b": "Jake",
+    "w": 3
+   },
+   {
+    "a": "Antonapoulos",
+    "b": "Copeland",
+    "w": 3
+   }
+  ],
+  "slices": 10,
+  "method": "The most-named proper nouns in HathiTrust's per-page word counts (can include places). Two are linked when named on the same page 3+ times. Columns are tenths of the book."
+ }
+}

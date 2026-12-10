@@ -1,0 +1,891 @@
+{
+ "slug": "the-analects",
+ "source": {
+  "name": "HathiTrust",
+  "id": "hvd.32044005942230",
+  "title": "The analects = (Lun yü) /",
+  "url": "https://babel.hathitrust.org/cgi/pt?id=hvd.32044005942230",
+  "edition": "1979"
+ },
+ "method": "word-counts",
+ "auto": true,
+ "role": "page",
+ "label": null,
+ "words": 81514,
+ "sentences": 5510,
+ "pages": 254,
+ "hours_silent": 5.4,
+ "hours_aloud": 9.1,
+ "difficulty": {
+  "fk_grade": 6.6,
+  "words_per_sentence": 14.8,
+  "median_sentence": null,
+  "long_sentence_share": null,
+  "syllables_per_word": 1.39
+ },
+ "dialogue_share": null,
+ "generated": "2026-12-10",
+ "vocabulary": {
+  "unique_words": 5722,
+  "ttr_1000": 0.374,
+  "rare_share": 0.039,
+  "distinctive": [
+   {
+    "w": "shuy",
+    "n": 10
+   },
+   {
+    "w": "hsia",
+    "n": 91
+   },
+   {
+    "w": "chuan",
+    "n": 84
+   },
+   {
+    "w": "benevolence",
+    "n": 141
+   },
+   {
+    "w": "hsueh",
+    "n": 15
+   },
+   {
+    "w": "hsiang",
+    "n": 26
+   },
+   {
+    "w": "chih",
+    "n": 22
+   },
+   {
+    "w": "hsin",
+    "n": 15
+   },
+   {
+    "w": "kung",
+    "n": 224
+   },
+   {
+    "w": "hsing",
+    "n": 10
+   },
+   {
+    "w": "rightness",
+    "n": 9
+   },
+   {
+    "w": "rites",
+    "n": 136
+   },
+   {
+    "w": "benevolent",
+    "n": 88
+   },
+   {
+    "w": "reverent",
+    "n": 11
+   },
+   {
+    "w": "chien",
+    "n": 19
+   },
+   {
+    "w": "loath",
+    "n": 13
+   },
+   {
+    "w": "sayings",
+    "n": 39
+   },
+   {
+    "w": "precept",
+    "n": 10
+   },
+   {
+    "w": "disuse",
+    "n": 10
+   },
+   {
+    "w": "filial",
+    "n": 11
+   },
+   {
+    "w": "disciples",
+    "n": 96
+   },
+   {
+    "w": "apocryphal",
+    "n": 9
+   },
+   {
+    "w": "trustworthiness",
+    "n": 9
+   },
+   {
+    "w": "disciple",
+    "n": 40
+   }
+  ],
+  "words_to_know": [
+   {
+    "w": "benevolence",
+    "n": 141
+   },
+   {
+    "w": "chuan",
+    "n": 84
+   },
+   {
+    "w": "sayings",
+    "n": 39
+   },
+   {
+    "w": "hsiang",
+    "n": 26
+   },
+   {
+    "w": "chien",
+    "n": 19
+   },
+   {
+    "w": "reverence",
+    "n": 18
+   },
+   {
+    "w": "sacrificial",
+    "n": 17
+   },
+   {
+    "w": "refinement",
+    "n": 15
+   },
+   {
+    "w": "prevails",
+    "n": 15
+   },
+   {
+    "w": "observance",
+    "n": 15
+   },
+   {
+    "w": "loath",
+    "n": 13
+   },
+   {
+    "w": "reverent",
+    "n": 11
+   },
+   {
+    "w": "filial",
+    "n": 11
+   },
+   {
+    "w": "precept",
+    "n": 10
+   },
+   {
+    "w": "hsing",
+    "n": 10
+   },
+   {
+    "w": "disuse",
+    "n": 10
+   },
+   {
+    "w": "trustworthiness",
+    "n": 9
+   },
+   {
+    "w": "rightness",
+    "n": 9
+   },
+   {
+    "w": "precepts",
+    "n": 9
+   },
+   {
+    "w": "frugal",
+    "n": 9
+   },
+   {
+    "w": "dislikes",
+    "n": 9
+   },
+   {
+    "w": "apocryphal",
+    "n": 9
+   },
+   {
+    "w": "virtuous",
+    "n": 8
+   },
+   {
+    "w": "versed",
+    "n": 8
+   },
+   {
+    "w": "sheng",
+    "n": 8
+   },
+   {
+    "w": "observant",
+    "n": 8
+   },
+   {
+    "w": "mindedness",
+    "n": 8
+   },
+   {
+    "w": "extant",
+    "n": 8
+   },
+   {
+    "w": "undue",
+    "n": 7
+   },
+   {
+    "w": "resolute",
+    "n": 7
+   }
+  ]
+ },
+ "arc": {
+  "points": [
+   1.506,
+   1.47,
+   1.505,
+   1.525,
+   1.514,
+   1.491,
+   1.416,
+   1.341,
+   1.278,
+   1.186,
+   1.157,
+   1.05,
+   0.956,
+   0.912,
+   0.976,
+   1.031,
+   1.077,
+   1.042,
+   1.048,
+   1.021,
+   1.038,
+   1.038,
+   1.039,
+   0.966,
+   0.932,
+   0.85,
+   0.854,
+   0.827,
+   0.82,
+   0.765,
+   0.708,
+   0.567,
+   0.402,
+   0.187,
+   0.048,
+   -0.139,
+   -0.266,
+   -0.396,
+   -0.464,
+   -0.51,
+   -0.49,
+   -0.401,
+   -0.278,
+   -0.187,
+   -0.047,
+   0.007,
+   0.086,
+   0.108,
+   0.105,
+   0.112,
+   0.111,
+   0.102,
+   0.098,
+   -0.004,
+   -0.033,
+   -0.176,
+   -0.281,
+   -0.387,
+   -0.522,
+   -0.695,
+   -0.862,
+   -1.029,
+   -1.083,
+   -1.23,
+   -1.308,
+   -1.444,
+   -1.596,
+   -1.717,
+   -1.811,
+   -1.906,
+   -2.016,
+   -2.137,
+   -2.089,
+   -1.995,
+   -1.77,
+   -1.444,
+   -1.139,
+   -0.807,
+   -0.462,
+   -0.049,
+   0.287,
+   0.493,
+   0.684,
+   0.768,
+   0.797,
+   0.789,
+   0.683,
+   0.55,
+   0.299,
+   0.085,
+   -0.116,
+   -0.333,
+   -0.531,
+   -0.792,
+   -0.991,
+   -1.052,
+   -1.142,
+   -1.172,
+   -1.198,
+   -1.21
+  ],
+  "chapter_marks": [],
+  "method": "VADER word sentiment on each page's word counts (no text), 100 equal slices, smoothed, z-scored"
+ },
+ "cast": {
+  "nodes": [
+   {
+    "id": "Confucius",
+    "mentions": 766,
+    "first_chapter": 1,
+    "by_chapter": [
+     91,
+     76,
+     49,
+     16,
+     28,
+     45,
+     161,
+     131,
+     99,
+     70
+    ]
+   },
+   {
+    "id": "Tzu",
+    "mentions": 662,
+    "first_chapter": 1,
+    "by_chapter": [
+     23,
+     30,
+     39,
+     53,
+     71,
+     69,
+     62,
+     60,
+     146,
+     109
+    ]
+   },
+   {
+    "id": "Master",
+    "mentions": 634,
+    "first_chapter": 1,
+    "by_chapter": [
+     12,
+     16,
+     117,
+     146,
+     154,
+     90,
+     23,
+     22,
+     35,
+     19
+    ]
+   },
+   {
+    "id": "Duke",
+    "mentions": 188,
+    "first_chapter": 1,
+    "by_chapter": [
+     10,
+     10,
+     5,
+     10,
+     17,
+     5,
+     56,
+     23,
+     6,
+     46
+    ]
+   },
+   {
+    "id": "Ch'i",
+    "mentions": 95,
+    "first_chapter": 1,
+    "by_chapter": [
+     3,
+     5,
+     2,
+     10,
+     2,
+     8,
+     17,
+     12,
+     5,
+     31
+    ]
+   },
+   {
+    "id": "Chou",
+    "mentions": 76,
+    "first_chapter": 1,
+    "by_chapter": [
+     7,
+     2,
+     10,
+     5,
+     1,
+     10,
+     9,
+     4,
+     5,
+     23
+    ]
+   },
+   {
+    "id": "Jan",
+    "mentions": 72,
+    "first_chapter": 1,
+    "by_chapter": [
+     2,
+     2,
+     1,
+     6,
+     10,
+     3,
+     7,
+     9,
+     18,
+     14
+    ]
+   },
+   {
+    "id": "Tso",
+    "mentions": 71,
+    "first_chapter": 1,
+    "by_chapter": [
+     4,
+     3,
+     0,
+     4,
+     2,
+     2,
+     26,
+     8,
+     0,
+     22
+    ]
+   },
+   {
+    "id": "Mencius",
+    "mentions": 69,
+    "first_chapter": 1,
+    "by_chapter": [
+     5,
+     6,
+     4,
+     1,
+     2,
+     2,
+     38,
+     6,
+     3,
+     2
+    ]
+   },
+   {
+    "id": "Ch'en",
+    "mentions": 66,
+    "first_chapter": 1,
+    "by_chapter": [
+     1,
+     1,
+     0,
+     4,
+     5,
+     3,
+     27,
+     6,
+     0,
+     19
+    ]
+   },
+   {
+    "id": "Tseng",
+    "mentions": 64,
+    "first_chapter": 1,
+    "by_chapter": [
+     5,
+     1,
+     6,
+     7,
+     4,
+     5,
+     0,
+     5,
+     15,
+     16
+    ]
+   },
+   {
+    "id": "Meng",
+    "mentions": 59,
+    "first_chapter": 3,
+    "by_chapter": [
+     0,
+     0,
+     6,
+     4,
+     2,
+     5,
+     10,
+     2,
+     2,
+     28
+    ]
+   }
+  ],
+  "edges": [
+   {
+    "a": "Confucius",
+    "b": "Tzu",
+    "w": 128
+   },
+   {
+    "a": "Master",
+    "b": "Tzu",
+    "w": 122
+   },
+   {
+    "a": "Confucius",
+    "b": "Master",
+    "w": 94
+   },
+   {
+    "a": "Confucius",
+    "b": "Duke",
+    "w": 63
+   },
+   {
+    "a": "Duke",
+    "b": "Tzu",
+    "w": 60
+   },
+   {
+    "a": "Duke",
+    "b": "Master",
+    "w": 37
+   },
+   {
+    "a": "Ch'i",
+    "b": "Confucius",
+    "w": 34
+   },
+   {
+    "a": "Chou",
+    "b": "Confucius",
+    "w": 33
+   },
+   {
+    "a": "Confucius",
+    "b": "Mencius",
+    "w": 33
+   },
+   {
+    "a": "Chou",
+    "b": "Tzu",
+    "w": 33
+   },
+   {
+    "a": "Jan",
+    "b": "Tzu",
+    "w": 33
+   },
+   {
+    "a": "Chou",
+    "b": "Duke",
+    "w": 31
+   },
+   {
+    "a": "Ch'i",
+    "b": "Tzu",
+    "w": 31
+   },
+   {
+    "a": "Tseng",
+    "b": "Tzu",
+    "w": 31
+   },
+   {
+    "a": "Confucius",
+    "b": "Tso",
+    "w": 30
+   },
+   {
+    "a": "Confucius",
+    "b": "Jan",
+    "w": 30
+   },
+   {
+    "a": "Tso",
+    "b": "Tzu",
+    "w": 28
+   },
+   {
+    "a": "Chou",
+    "b": "Master",
+    "w": 28
+   },
+   {
+    "a": "Ch'i",
+    "b": "Duke",
+    "w": 26
+   },
+   {
+    "a": "Duke",
+    "b": "Tso",
+    "w": 26
+   },
+   {
+    "a": "Mencius",
+    "b": "Tzu",
+    "w": 26
+   },
+   {
+    "a": "Jan",
+    "b": "Master",
+    "w": 26
+   },
+   {
+    "a": "Duke",
+    "b": "Mencius",
+    "w": 24
+   },
+   {
+    "a": "Master",
+    "b": "Tseng",
+    "w": 24
+   },
+   {
+    "a": "Meng",
+    "b": "Tzu",
+    "w": 23
+   },
+   {
+    "a": "Ch'i",
+    "b": "Master",
+    "w": 22
+   },
+   {
+    "a": "Confucius",
+    "b": "Tseng",
+    "w": 20
+   },
+   {
+    "a": "Ch'en",
+    "b": "Tzu",
+    "w": 19
+   },
+   {
+    "a": "Ch'en",
+    "b": "Confucius",
+    "w": 18
+   },
+   {
+    "a": "Master",
+    "b": "Mencius",
+    "w": 18
+   },
+   {
+    "a": "Confucius",
+    "b": "Meng",
+    "w": 18
+   },
+   {
+    "a": "Mencius",
+    "b": "Tso",
+    "w": 15
+   },
+   {
+    "a": "Ch'en",
+    "b": "Master",
+    "w": 15
+   },
+   {
+    "a": "Duke",
+    "b": "Jan",
+    "w": 15
+   },
+   {
+    "a": "Master",
+    "b": "Meng",
+    "w": 14
+   },
+   {
+    "a": "Duke",
+    "b": "Meng",
+    "w": 14
+   },
+   {
+    "a": "Ch'en",
+    "b": "Duke",
+    "w": 14
+   },
+   {
+    "a": "Ch'i",
+    "b": "Tso",
+    "w": 12
+   },
+   {
+    "a": "Ch'i",
+    "b": "Chou",
+    "w": 11
+   },
+   {
+    "a": "Master",
+    "b": "Tso",
+    "w": 11
+   },
+   {
+    "a": "Ch'i",
+    "b": "Mencius",
+    "w": 10
+   },
+   {
+    "a": "Chou",
+    "b": "Mencius",
+    "w": 10
+   },
+   {
+    "a": "Meng",
+    "b": "Tso",
+    "w": 10
+   },
+   {
+    "a": "Chou",
+    "b": "Tso",
+    "w": 10
+   },
+   {
+    "a": "Ch'en",
+    "b": "Ch'i",
+    "w": 9
+   },
+   {
+    "a": "Ch'i",
+    "b": "Jan",
+    "w": 9
+   },
+   {
+    "a": "Chou",
+    "b": "Meng",
+    "w": 8
+   },
+   {
+    "a": "Ch'en",
+    "b": "Chou",
+    "w": 8
+   },
+   {
+    "a": "Ch'en",
+    "b": "Jan",
+    "w": 7
+   },
+   {
+    "a": "Ch'i",
+    "b": "Meng",
+    "w": 7
+   },
+   {
+    "a": "Mencius",
+    "b": "Meng",
+    "w": 7
+   },
+   {
+    "a": "Chou",
+    "b": "Jan",
+    "w": 7
+   },
+   {
+    "a": "Jan",
+    "b": "Meng",
+    "w": 6
+   },
+   {
+    "a": "Ch'en",
+    "b": "Mencius",
+    "w": 6
+   },
+   {
+    "a": "Jan",
+    "b": "Mencius",
+    "w": 6
+   },
+   {
+    "a": "Ch'en",
+    "b": "Tso",
+    "w": 6
+   },
+   {
+    "a": "Duke",
+    "b": "Tseng",
+    "w": 5
+   },
+   {
+    "a": "Jan",
+    "b": "Tso",
+    "w": 5
+   },
+   {
+    "a": "Ch'en",
+    "b": "Meng",
+    "w": 4
+   },
+   {
+    "a": "Meng",
+    "b": "Tseng",
+    "w": 4
+   },
+   {
+    "a": "Chou",
+    "b": "Tseng",
+    "w": 4
+   },
+   {
+    "a": "Jan",
+    "b": "Tseng",
+    "w": 3
+   },
+   {
+    "a": "Ch'en",
+    "b": "Tseng",
+    "w": 3
+   },
+   {
+    "a": "Mencius",
+    "b": "Tseng",
+    "w": 3
+   }
+  ],
+  "slices": 10,
+  "method": "The most-named proper nouns in HathiTrust's per-page word counts (can include places). Two are linked when named on the same page 3+ times. Columns are tenths of the book."
+ }
+}

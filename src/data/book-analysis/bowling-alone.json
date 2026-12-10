@@ -1,0 +1,901 @@
+{
+ "slug": "bowling-alone",
+ "source": {
+  "name": "HathiTrust",
+  "id": "mdp.39076002091200",
+  "title": "Bowling alone : the collapse and revival of American community /",
+  "url": "https://babel.hathitrust.org/cgi/pt?id=mdp.39076002091200",
+  "edition": "2000"
+ },
+ "method": "word-counts",
+ "auto": true,
+ "role": "page",
+ "label": null,
+ "words": 225903,
+ "sentences": 9930,
+ "pages": 551,
+ "hours_silent": 15.1,
+ "hours_aloud": 25.1,
+ "difficulty": {
+  "fk_grade": 14.2,
+  "words_per_sentence": 22.7,
+  "median_sentence": null,
+  "long_sentence_share": null,
+  "syllables_per_word": 1.77
+ },
+ "dialogue_share": null,
+ "generated": "2026-12-10",
+ "vocabulary": {
+  "unique_words": 14596,
+  "ttr_1000": 0.453,
+  "rare_share": 0.034,
+  "distinctive": [
+   {
+    "w": "civically",
+    "n": 20
+   },
+   {
+    "w": "associational",
+    "n": 25
+   },
+   {
+    "w": "spectatorship",
+    "n": 9
+   },
+   {
+    "w": "suburbanization",
+    "n": 21
+   },
+   {
+    "w": "connectedness",
+    "n": 113
+   },
+   {
+    "w": "churchgoing",
+    "n": 16
+   },
+   {
+    "w": "schmoozing",
+    "n": 23
+   },
+   {
+    "w": "disengagement",
+    "n": 100
+   },
+   {
+    "w": "volunteerism",
+    "n": 25
+   },
+   {
+    "w": "homemakers",
+    "n": 14
+   },
+   {
+    "w": "civic",
+    "n": 844
+   },
+   {
+    "w": "professionalization",
+    "n": 9
+   },
+   {
+    "w": "communitarian",
+    "n": 9
+   },
+   {
+    "w": "reciprocity",
+    "n": 81
+   },
+   {
+    "w": "demographically",
+    "n": 17
+   },
+   {
+    "w": "generational",
+    "n": 125
+   },
+   {
+    "w": "churchgoers",
+    "n": 8
+   },
+   {
+    "w": "volunteering",
+    "n": 185
+   },
+   {
+    "w": "religiosity",
+    "n": 23
+   },
+   {
+    "w": "urbanism",
+    "n": 20
+   },
+   {
+    "w": "altruism",
+    "n": 39
+   },
+   {
+    "w": "sociability",
+    "n": 8
+   },
+   {
+    "w": "trustworthiness",
+    "n": 20
+   },
+   {
+    "w": "secularization",
+    "n": 10
+   }
+  ],
+  "words_to_know": [
+   {
+    "w": "generational",
+    "n": 125
+   },
+   {
+    "w": "connectedness",
+    "n": 113
+   },
+   {
+    "w": "disengagement",
+    "n": 100
+   },
+   {
+    "w": "reciprocity",
+    "n": 81
+   },
+   {
+    "w": "sociologist",
+    "n": 45
+   },
+   {
+    "w": "predictor",
+    "n": 43
+   },
+   {
+    "w": "fraternal",
+    "n": 41
+   },
+   {
+    "w": "altruism",
+    "n": 39
+   },
+   {
+    "w": "congregations",
+    "n": 36
+   },
+   {
+    "w": "bridging",
+    "n": 34
+   },
+   {
+    "w": "mainline",
+    "n": 31
+   },
+   {
+    "w": "commuting",
+    "n": 31
+   },
+   {
+    "w": "predictors",
+    "n": 30
+   },
+   {
+    "w": "sprawl",
+    "n": 28
+   },
+   {
+    "w": "malaise",
+    "n": 27
+   },
+   {
+    "w": "cohorts",
+    "n": 27
+   },
+   {
+    "w": "socializing",
+    "n": 26
+   },
+   {
+    "w": "volunteerism",
+    "n": 25
+   },
+   {
+    "w": "memberships",
+    "n": 25
+   },
+   {
+    "w": "denominations",
+    "n": 25
+   },
+   {
+    "w": "schmoozing",
+    "n": 23
+   },
+   {
+    "w": "religiosity",
+    "n": 23
+   },
+   {
+    "w": "deliberation",
+    "n": 23
+   },
+   {
+    "w": "individualism",
+    "n": 22
+   },
+   {
+    "w": "tripled",
+    "n": 21
+   },
+   {
+    "w": "summarizes",
+    "n": 21
+   },
+   {
+    "w": "religiously",
+    "n": 21
+   },
+   {
+    "w": "urbanism",
+    "n": 20
+   },
+   {
+    "w": "trustworthiness",
+    "n": 20
+   },
+   {
+    "w": "temperance",
+    "n": 20
+   }
+  ]
+ },
+ "arc": {
+  "points": [
+   0.377,
+   0.444,
+   0.458,
+   0.472,
+   0.499,
+   0.492,
+   0.566,
+   0.606,
+   0.678,
+   0.805,
+   0.898,
+   1.024,
+   1.182,
+   1.297,
+   1.45,
+   1.489,
+   1.526,
+   1.548,
+   1.463,
+   1.317,
+   1.17,
+   0.932,
+   0.721,
+   0.535,
+   0.404,
+   0.248,
+   0.116,
+   0.058,
+   0.046,
+   0.002,
+   0.04,
+   0.153,
+   0.186,
+   0.118,
+   0.054,
+   -0.099,
+   -0.289,
+   -0.474,
+   -0.66,
+   -0.91,
+   -1.322,
+   -1.712,
+   -1.93,
+   -2.007,
+   -2.023,
+   -1.995,
+   -1.968,
+   -1.883,
+   -1.729,
+   -1.451,
+   -1.118,
+   -0.894,
+   -0.826,
+   -0.715,
+   -0.638,
+   -0.581,
+   -0.577,
+   -0.564,
+   -0.55,
+   -0.553,
+   -0.491,
+   -0.367,
+   -0.244,
+   -0.149,
+   -0.045,
+   0.1,
+   0.186,
+   0.218,
+   0.284,
+   0.398,
+   0.515,
+   0.633,
+   0.842,
+   1.048,
+   1.245,
+   1.452,
+   1.642,
+   1.735,
+   1.722,
+   1.664,
+   1.45,
+   1.052,
+   0.578,
+   0.09,
+   -0.376,
+   -0.798,
+   -1.104,
+   -1.391,
+   -1.605,
+   -1.62,
+   -1.448,
+   -1.157,
+   -0.866,
+   -0.615,
+   -0.378,
+   -0.27,
+   -0.112,
+   0.037,
+   0.119,
+   0.119
+  ],
+  "chapter_marks": [],
+  "method": "VADER word sentiment on each page's word counts (no text), 100 equal slices, smoothed, z-scored"
+ },
+ "cast": {
+  "nodes": [
+   {
+    "id": "America",
+    "mentions": 423,
+    "first_chapter": 1,
+    "by_chapter": [
+     47,
+     37,
+     18,
+     20,
+     22,
+     37,
+     48,
+     54,
+     48,
+     92
+    ]
+   },
+   {
+    "id": "Press",
+    "mentions": 306,
+    "first_chapter": 1,
+    "by_chapter": [
+     1,
+     0,
+     2,
+     1,
+     0,
+     0,
+     0,
+     91,
+     91,
+     120
+    ]
+   },
+   {
+    "id": "York",
+    "mentions": 288,
+    "first_chapter": 1,
+    "by_chapter": [
+     3,
+     2,
+     2,
+     1,
+     3,
+     6,
+     7,
+     81,
+     98,
+     85
+    ]
+   },
+   {
+    "id": "University",
+    "mentions": 287,
+    "first_chapter": 1,
+    "by_chapter": [
+     3,
+     1,
+     0,
+     0,
+     2,
+     1,
+     9,
+     77,
+     73,
+     121
+    ]
+   },
+   {
+    "id": "Needham",
+    "mentions": 229,
+    "first_chapter": 1,
+    "by_chapter": [
+     3,
+     2,
+     0,
+     6,
+     3,
+     1,
+     22,
+     98,
+     80,
+     14
+    ]
+   },
+   {
+    "id": "Roper",
+    "mentions": 203,
+    "first_chapter": 1,
+    "by_chapter": [
+     10,
+     6,
+     1,
+     3,
+     1,
+     2,
+     3,
+     95,
+     63,
+     19
+    ]
+   },
+   {
+    "id": "United",
+    "mentions": 179,
+    "first_chapter": 1,
+    "by_chapter": [
+     5,
+     14,
+     6,
+     1,
+     3,
+     11,
+     7,
+     64,
+     48,
+     20
+    ]
+   },
+   {
+    "id": "John",
+    "mentions": 160,
+    "first_chapter": 1,
+    "by_chapter": [
+     5,
+     3,
+     10,
+     3,
+     2,
+     3,
+     6,
+     33,
+     41,
+     54
+    ]
+   },
+   {
+    "id": "Robert",
+    "mentions": 158,
+    "first_chapter": 1,
+    "by_chapter": [
+     7,
+     2,
+     7,
+     2,
+     3,
+     2,
+     5,
+     27,
+     46,
+     57
+    ]
+   },
+   {
+    "id": "Journal",
+    "mentions": 123,
+    "first_chapter": 8,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     35,
+     44,
+     44
+    ]
+   },
+   {
+    "id": "Chicago",
+    "mentions": 115,
+    "first_chapter": 1,
+    "by_chapter": [
+     3,
+     0,
+     1,
+     1,
+     9,
+     7,
+     5,
+     24,
+     23,
+     42
+    ]
+   },
+   {
+    "id": "Washington",
+    "mentions": 113,
+    "first_chapter": 1,
+    "by_chapter": [
+     8,
+     0,
+     5,
+     0,
+     1,
+     4,
+     2,
+     46,
+     25,
+     22
+    ]
+   }
+  ],
+  "edges": [
+   {
+    "a": "America",
+    "b": "United",
+    "w": 63
+   },
+   {
+    "a": "Press",
+    "b": "York",
+    "w": 61
+   },
+   {
+    "a": "America",
+    "b": "York",
+    "w": 60
+   },
+   {
+    "a": "Press",
+    "b": "University",
+    "w": 58
+   },
+   {
+    "a": "University",
+    "b": "York",
+    "w": 58
+   },
+   {
+    "a": "America",
+    "b": "University",
+    "w": 57
+   },
+   {
+    "a": "America",
+    "b": "Robert",
+    "w": 56
+   },
+   {
+    "a": "America",
+    "b": "John",
+    "w": 55
+   },
+   {
+    "a": "America",
+    "b": "Press",
+    "w": 53
+   },
+   {
+    "a": "John",
+    "b": "University",
+    "w": 51
+   },
+   {
+    "a": "John",
+    "b": "Robert",
+    "w": 49
+   },
+   {
+    "a": "John",
+    "b": "York",
+    "w": 49
+   },
+   {
+    "a": "Robert",
+    "b": "York",
+    "w": 47
+   },
+   {
+    "a": "Press",
+    "b": "Robert",
+    "w": 46
+   },
+   {
+    "a": "United",
+    "b": "York",
+    "w": 46
+   },
+   {
+    "a": "America",
+    "b": "Washington",
+    "w": 46
+   },
+   {
+    "a": "Washington",
+    "b": "York",
+    "w": 46
+   },
+   {
+    "a": "United",
+    "b": "University",
+    "w": 46
+   },
+   {
+    "a": "John",
+    "b": "Press",
+    "w": 46
+   },
+   {
+    "a": "Robert",
+    "b": "University",
+    "w": 46
+   },
+   {
+    "a": "America",
+    "b": "Roper",
+    "w": 45
+   },
+   {
+    "a": "University",
+    "b": "Washington",
+    "w": 45
+   },
+   {
+    "a": "Press",
+    "b": "United",
+    "w": 43
+   },
+   {
+    "a": "Press",
+    "b": "Washington",
+    "w": 43
+   },
+   {
+    "a": "Needham",
+    "b": "Roper",
+    "w": 42
+   },
+   {
+    "a": "Roper",
+    "b": "York",
+    "w": 42
+   },
+   {
+    "a": "Roper",
+    "b": "University",
+    "w": 42
+   },
+   {
+    "a": "Needham",
+    "b": "York",
+    "w": 42
+   },
+   {
+    "a": "America",
+    "b": "Needham",
+    "w": 41
+   },
+   {
+    "a": "Needham",
+    "b": "University",
+    "w": 41
+   },
+   {
+    "a": "Press",
+    "b": "Roper",
+    "w": 41
+   },
+   {
+    "a": "Needham",
+    "b": "Press",
+    "w": 40
+   },
+   {
+    "a": "Journal",
+    "b": "York",
+    "w": 40
+   },
+   {
+    "a": "Journal",
+    "b": "Press",
+    "w": 40
+   },
+   {
+    "a": "America",
+    "b": "Chicago",
+    "w": 39
+   },
+   {
+    "a": "John",
+    "b": "Roper",
+    "w": 39
+   },
+   {
+    "a": "John",
+    "b": "United",
+    "w": 39
+   },
+   {
+    "a": "Journal",
+    "b": "University",
+    "w": 39
+   },
+   {
+    "a": "Robert",
+    "b": "United",
+    "w": 36
+   },
+   {
+    "a": "John",
+    "b": "Washington",
+    "w": 36
+   },
+   {
+    "a": "America",
+    "b": "Journal",
+    "w": 36
+   },
+   {
+    "a": "Chicago",
+    "b": "University",
+    "w": 35
+   },
+   {
+    "a": "Chicago",
+    "b": "York",
+    "w": 35
+   },
+   {
+    "a": "John",
+    "b": "Needham",
+    "w": 35
+   },
+   {
+    "a": "Roper",
+    "b": "United",
+    "w": 34
+   },
+   {
+    "a": "Roper",
+    "b": "Washington",
+    "w": 34
+   },
+   {
+    "a": "John",
+    "b": "Journal",
+    "w": 34
+   },
+   {
+    "a": "Robert",
+    "b": "Roper",
+    "w": 33
+   },
+   {
+    "a": "Robert",
+    "b": "Washington",
+    "w": 33
+   },
+   {
+    "a": "United",
+    "b": "Washington",
+    "w": 33
+   },
+   {
+    "a": "Needham",
+    "b": "United",
+    "w": 33
+   },
+   {
+    "a": "Journal",
+    "b": "Robert",
+    "w": 33
+   },
+   {
+    "a": "Chicago",
+    "b": "Press",
+    "w": 32
+   },
+   {
+    "a": "Needham",
+    "b": "Washington",
+    "w": 31
+   },
+   {
+    "a": "Needham",
+    "b": "Robert",
+    "w": 30
+   },
+   {
+    "a": "Journal",
+    "b": "United",
+    "w": 28
+   },
+   {
+    "a": "Journal",
+    "b": "Needham",
+    "w": 27
+   },
+   {
+    "a": "Journal",
+    "b": "Roper",
+    "w": 27
+   },
+   {
+    "a": "Journal",
+    "b": "Washington",
+    "w": 26
+   },
+   {
+    "a": "Chicago",
+    "b": "Robert",
+    "w": 24
+   },
+   {
+    "a": "Chicago",
+    "b": "United",
+    "w": 24
+   },
+   {
+    "a": "Chicago",
+    "b": "John",
+    "w": 24
+   },
+   {
+    "a": "Chicago",
+    "b": "Washington",
+    "w": 23
+   },
+   {
+    "a": "Chicago",
+    "b": "Roper",
+    "w": 21
+   },
+   {
+    "a": "Chicago",
+    "b": "Journal",
+    "w": 21
+   },
+   {
+    "a": "Chicago",
+    "b": "Needham",
+    "w": 20
+   }
+  ],
+  "slices": 10,
+  "method": "The most-named proper nouns in HathiTrust's per-page word counts (can include places). Two are linked when named on the same page 3+ times. Columns are tenths of the book."
+ }
+}

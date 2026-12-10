@@ -1,0 +1,359 @@
+{
+ "slug": "the-joy-of-sex",
+ "source": {
+  "name": "HathiTrust",
+  "id": "mdp.39015058864961",
+  "title": "The joy of sex : a Cordon Bleu guide to lovemaking /",
+  "url": "https://babel.hathitrust.org/cgi/pt?id=mdp.39015058864961",
+  "edition": "1987"
+ },
+ "method": "word-counts",
+ "auto": true,
+ "role": "page",
+ "label": null,
+ "words": 60664,
+ "sentences": 2796,
+ "pages": 239,
+ "hours_silent": 4.0,
+ "hours_aloud": 6.7,
+ "difficulty": {
+  "fk_grade": 10.6,
+  "words_per_sentence": 21.7,
+  "median_sentence": null,
+  "long_sentence_share": null,
+  "syllables_per_word": 1.5
+ },
+ "dialogue_share": null,
+ "generated": "2026-12-10",
+ "vocabulary": {
+  "unique_words": 6972,
+  "ttr_1000": 0.461,
+  "rare_share": 0.0352,
+  "distinctive": [
+   {
+    "w": "hangups",
+    "n": 12
+   },
+   {
+    "w": "overleaf",
+    "n": 12
+   },
+   {
+    "w": "frigidity",
+    "n": 8
+   },
+   {
+    "w": "handwork",
+    "n": 20
+   },
+   {
+    "w": "glans",
+    "n": 23
+   },
+   {
+    "w": "lovemaking",
+    "n": 31
+   },
+   {
+    "w": "astride",
+    "n": 32
+   },
+   {
+    "w": "pubis",
+    "n": 13
+   },
+   {
+    "w": "sperms",
+    "n": 9
+   },
+   {
+    "w": "earlobes",
+    "n": 9
+   },
+   {
+    "w": "postures",
+    "n": 29
+   },
+   {
+    "w": "vulva",
+    "n": 25
+   },
+   {
+    "w": "ejaculate",
+    "n": 16
+   },
+   {
+    "w": "coitus",
+    "n": 12
+   },
+   {
+    "w": "clitoral",
+    "n": 9
+   },
+   {
+    "w": "clitoris",
+    "n": 35
+   },
+   {
+    "w": "commonest",
+    "n": 9
+   },
+   {
+    "w": "intercourse",
+    "n": 144
+   },
+   {
+    "w": "penile",
+    "n": 16
+   },
+   {
+    "w": "nakedness",
+    "n": 12
+   },
+   {
+    "w": "venereal",
+    "n": 10
+   },
+   {
+    "w": "orgasm",
+    "n": 141
+   },
+   {
+    "w": "ejaculation",
+    "n": 25
+   },
+   {
+    "w": "vibrators",
+    "n": 11
+   }
+  ],
+  "words_to_know": [
+   {
+    "w": "clitoris",
+    "n": 35
+   },
+   {
+    "w": "astride",
+    "n": 32
+   },
+   {
+    "w": "lovemaking",
+    "n": 31
+   },
+   {
+    "w": "postures",
+    "n": 29
+   },
+   {
+    "w": "vulva",
+    "n": 25
+   },
+   {
+    "w": "ejaculation",
+    "n": 25
+   },
+   {
+    "w": "buttocks",
+    "n": 25
+   },
+   {
+    "w": "impotence",
+    "n": 23
+   },
+   {
+    "w": "glans",
+    "n": 23
+   },
+   {
+    "w": "handwork",
+    "n": 20
+   },
+   {
+    "w": "orgasms",
+    "n": 18
+   },
+   {
+    "w": "tenderness",
+    "n": 17
+   },
+   {
+    "w": "scrotum",
+    "n": 16
+   },
+   {
+    "w": "pubic",
+    "n": 16
+   },
+   {
+    "w": "penile",
+    "n": 16
+   },
+   {
+    "w": "matrimonial",
+    "n": 16
+   },
+   {
+    "w": "genitals",
+    "n": 16
+   },
+   {
+    "w": "ejaculate",
+    "n": 16
+   },
+   {
+    "w": "foreskin",
+    "n": 15
+   },
+   {
+    "w": "armpit",
+    "n": 15
+   },
+   {
+    "w": "labia",
+    "n": 14
+   },
+   {
+    "w": "pubis",
+    "n": 13
+   },
+   {
+    "w": "masturbate",
+    "n": 13
+   },
+   {
+    "w": "nakedness",
+    "n": 12
+   },
+   {
+    "w": "contraceptive",
+    "n": 12
+   },
+   {
+    "w": "coitus",
+    "n": 12
+   },
+   {
+    "w": "anxieties",
+    "n": 12
+   },
+   {
+    "w": "vibrators",
+    "n": 11
+   },
+   {
+    "w": "sensations",
+    "n": 11
+   },
+   {
+    "w": "venereal",
+    "n": 10
+   }
+  ]
+ },
+ "arc": {
+  "points": [
+   0.324,
+   0.354,
+   0.428,
+   0.493,
+   0.542,
+   0.562,
+   0.632,
+   0.756,
+   0.832,
+   0.918,
+   0.952,
+   0.925,
+   0.895,
+   0.866,
+   0.828,
+   0.74,
+   0.599,
+   0.497,
+   0.409,
+   0.319,
+   0.234,
+   0.141,
+   0.035,
+   -0.039,
+   -0.063,
+   -0.029,
+   0.003,
+   0.031,
+   0.095,
+   0.189,
+   0.296,
+   0.453,
+   0.608,
+   0.706,
+   0.772,
+   0.832,
+   0.882,
+   0.941,
+   0.974,
+   1.017,
+   1.002,
+   0.991,
+   1.041,
+   1.077,
+   1.111,
+   1.08,
+   0.973,
+   0.877,
+   0.698,
+   0.521,
+   0.336,
+   0.112,
+   -0.057,
+   -0.225,
+   -0.288,
+   -0.281,
+   -0.275,
+   -0.158,
+   -0.009,
+   0.13,
+   0.326,
+   0.471,
+   0.597,
+   0.669,
+   0.72,
+   0.772,
+   0.762,
+   0.727,
+   0.7,
+   0.598,
+   0.467,
+   0.375,
+   0.311,
+   0.239,
+   0.132,
+   0.026,
+   -0.091,
+   -0.242,
+   -0.424,
+   -0.535,
+   -0.689,
+   -0.917,
+   -1.161,
+   -1.388,
+   -1.61,
+   -1.793,
+   -1.929,
+   -2.0,
+   -2.163,
+   -2.309,
+   -2.381,
+   -2.334,
+   -2.248,
+   -2.138,
+   -2.054,
+   -1.982,
+   -1.965,
+   -1.865,
+   -1.725,
+   -1.557
+  ],
+  "chapter_marks": [],
+  "method": "VADER word sentiment on each page's word counts (no text), 100 equal slices, smoothed, z-scored"
+ }
+}

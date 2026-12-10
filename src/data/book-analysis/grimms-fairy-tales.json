@@ -1,0 +1,591 @@
+{
+ "slug": "grimms-fairy-tales",
+ "source": {
+  "name": "HathiTrust",
+  "id": "coo1.ark:/13960/t6h13mb9v",
+  "title": "Grimms' fairy tales.",
+  "url": "https://babel.hathitrust.org/cgi/pt?id=coo1.ark:/13960/t6h13mb9v",
+  "edition": "1979"
+ },
+ "method": "word-counts",
+ "auto": true,
+ "role": "page",
+ "label": null,
+ "words": 94213,
+ "sentences": 4057,
+ "pages": 188,
+ "hours_silent": 6.3,
+ "hours_aloud": 10.5,
+ "difficulty": {
+  "fk_grade": 7.6,
+  "words_per_sentence": 23.2,
+  "median_sentence": null,
+  "long_sentence_share": null,
+  "syllables_per_word": 1.2
+ },
+ "dialogue_share": null,
+ "generated": "2026-12-10",
+ "vocabulary": {
+  "unique_words": 5530,
+  "ttr_1000": 0.351,
+  "rare_share": 0.0214,
+  "distinctive": [
+   {
+    "w": "homewards",
+    "n": 8
+   },
+   {
+    "w": "fowls",
+    "n": 10
+   },
+   {
+    "w": "huntsmen",
+    "n": 10
+   },
+   {
+    "w": "sorrowful",
+    "n": 18
+   },
+   {
+    "w": "woodman",
+    "n": 18
+   },
+   {
+    "w": "bridegroom",
+    "n": 18
+   },
+   {
+    "w": "pitied",
+    "n": 10
+   },
+   {
+    "w": "whither",
+    "n": 10
+   },
+   {
+    "w": "merrily",
+    "n": 20
+   },
+   {
+    "w": "sprang",
+    "n": 35
+   },
+   {
+    "w": "huntsman",
+    "n": 24
+   },
+   {
+    "w": "rejoiced",
+    "n": 11
+   },
+   {
+    "w": "journeyed",
+    "n": 15
+   },
+   {
+    "w": "countryman",
+    "n": 18
+   },
+   {
+    "w": "wretch",
+    "n": 15
+   },
+   {
+    "w": "jogged",
+    "n": 8
+   },
+   {
+    "w": "grieved",
+    "n": 10
+   },
+   {
+    "w": "cask",
+    "n": 18
+   },
+   {
+    "w": "hither",
+    "n": 11
+   },
+   {
+    "w": "bough",
+    "n": 9
+   },
+   {
+    "w": "parson",
+    "n": 11
+   },
+   {
+    "w": "awoke",
+    "n": 23
+   },
+   {
+    "w": "fawn",
+    "n": 16
+   },
+   {
+    "w": "whistled",
+    "n": 8
+   }
+  ],
+  "words_to_know": [
+   {
+    "w": "sprang",
+    "n": 35
+   },
+   {
+    "w": "huntsman",
+    "n": 24
+   },
+   {
+    "w": "awoke",
+    "n": 23
+   },
+   {
+    "w": "merrily",
+    "n": 20
+   },
+   {
+    "w": "woodman",
+    "n": 18
+   },
+   {
+    "w": "sorrowful",
+    "n": 18
+   },
+   {
+    "w": "countryman",
+    "n": 18
+   },
+   {
+    "w": "bridegroom",
+    "n": 18
+   },
+   {
+    "w": "dwarfs",
+    "n": 17
+   },
+   {
+    "w": "plucked",
+    "n": 16
+   },
+   {
+    "w": "juniper",
+    "n": 16
+   },
+   {
+    "w": "wretch",
+    "n": 15
+   },
+   {
+    "w": "journeyed",
+    "n": 15
+   },
+   {
+    "w": "crept",
+    "n": 15
+   },
+   {
+    "w": "shoemaker",
+    "n": 14
+   },
+   {
+    "w": "rejoiced",
+    "n": 11
+   },
+   {
+    "w": "perched",
+    "n": 11
+   },
+   {
+    "w": "parson",
+    "n": 11
+   },
+   {
+    "w": "hither",
+    "n": 11
+   },
+   {
+    "w": "gallows",
+    "n": 11
+   },
+   {
+    "w": "whither",
+    "n": 10
+   },
+   {
+    "w": "pitied",
+    "n": 10
+   },
+   {
+    "w": "huntsmen",
+    "n": 10
+   },
+   {
+    "w": "grieved",
+    "n": 10
+   },
+   {
+    "w": "fowls",
+    "n": 10
+   },
+   {
+    "w": "draught",
+    "n": 10
+   },
+   {
+    "w": "yonder",
+    "n": 9
+   },
+   {
+    "w": "wares",
+    "n": 9
+   },
+   {
+    "w": "shone",
+    "n": 9
+   },
+   {
+    "w": "fairest",
+    "n": 9
+   }
+  ]
+ },
+ "arc": {
+  "points": [
+   0.124,
+   -0.107,
+   -0.333,
+   -0.444,
+   -0.41,
+   -0.536,
+   -0.709,
+   -0.827,
+   -0.869,
+   -0.799,
+   -0.544,
+   -0.285,
+   -0.273,
+   -0.471,
+   -0.578,
+   -0.653,
+   -0.769,
+   -0.969,
+   -1.211,
+   -1.765,
+   -2.243,
+   -2.418,
+   -2.442,
+   -2.489,
+   -2.451,
+   -2.357,
+   -2.257,
+   -2.172,
+   -1.719,
+   -1.278,
+   -0.939,
+   -0.636,
+   -0.353,
+   -0.192,
+   -0.091,
+   0.037,
+   0.162,
+   0.099,
+   0.035,
+   0.05,
+   -0.067,
+   -0.131,
+   -0.04,
+   0.065,
+   0.255,
+   0.48,
+   0.702,
+   0.834,
+   0.863,
+   1.051,
+   1.159,
+   1.045,
+   0.982,
+   0.759,
+   0.555,
+   0.398,
+   0.28,
+   0.213,
+   0.155,
+   0.118,
+   0.159,
+   0.128,
+   0.281,
+   0.384,
+   0.432,
+   0.563,
+   0.664,
+   0.698,
+   0.78,
+   0.916,
+   1.098,
+   1.118,
+   1.16,
+   1.288,
+   1.41,
+   1.49,
+   1.505,
+   1.507,
+   1.533,
+   1.451,
+   1.425,
+   1.372,
+   1.298,
+   1.071,
+   0.883,
+   0.737,
+   0.594,
+   0.384,
+   0.271,
+   0.141,
+   0.016,
+   -0.181,
+   -0.193,
+   -0.187,
+   -0.08,
+   -0.01,
+   0.017,
+   0.034,
+   0.083,
+   0.165
+  ],
+  "chapter_marks": [],
+  "method": "VADER word sentiment on each page's word counts (no text), 100 equal slices, smoothed, z-scored"
+ },
+ "cast": {
+  "nodes": [
+   {
+    "id": "Hans",
+    "mentions": 83,
+    "first_chapter": 1,
+    "by_chapter": [
+     23,
+     0,
+     0,
+     0,
+     0,
+     0,
+     59,
+     1,
+     0,
+     0
+    ]
+   },
+   {
+    "id": "Gretel",
+    "mentions": 70,
+    "first_chapter": 1,
+    "by_chapter": [
+     2,
+     0,
+     0,
+     0,
+     13,
+     0,
+     55,
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "id": "Uttle",
+    "mentions": 55,
+    "first_chapter": 1,
+    "by_chapter": [
+     1,
+     7,
+     8,
+     2,
+     9,
+     4,
+     2,
+     3,
+     0,
+     19
+    ]
+   },
+   {
+    "id": "John",
+    "mentions": 39,
+    "first_chapter": 1,
+    "by_chapter": [
+     1,
+     0,
+     0,
+     0,
+     6,
+     32,
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "id": "Roland",
+    "mentions": 38,
+    "first_chapter": 1,
+    "by_chapter": [
+     1,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     37
+    ]
+   },
+   {
+    "id": "Chanticleer",
+    "mentions": 29,
+    "first_chapter": 1,
+    "by_chapter": [
+     4,
+     0,
+     25,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "id": "Frederick",
+    "mentions": 24,
+    "first_chapter": 1,
+    "by_chapter": [
+     1,
+     0,
+     23,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "id": "Mary",
+    "mentions": 21,
+    "first_chapter": 8,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     21,
+     0,
+     0
+    ]
+   },
+   {
+    "id": "Pee",
+    "mentions": 20,
+    "first_chapter": 1,
+    "by_chapter": [
+     1,
+     0,
+     0,
+     0,
+     0,
+     0,
+     19,
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "id": "Margery",
+    "mentions": 19,
+    "first_chapter": 10,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     19
+    ]
+   },
+   {
+    "id": "Jew",
+    "mentions": 17,
+    "first_chapter": 1,
+    "by_chapter": [
+     1,
+     0,
+     0,
+     16,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "id": "Catherine",
+    "mentions": 16,
+    "first_chapter": 3,
+    "by_chapter": [
+     0,
+     0,
+     16,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   }
+  ],
+  "edges": [
+   {
+    "a": "Gretel",
+    "b": "Hans",
+    "w": 7
+   },
+   {
+    "a": "Catherine",
+    "b": "Frederick",
+    "w": 4
+   },
+   {
+    "a": "Gretel",
+    "b": "Uttle",
+    "w": 3
+   },
+   {
+    "a": "Roland",
+    "b": "Uttle",
+    "w": 3
+   }
+  ],
+  "slices": 10,
+  "method": "The most-named proper nouns in HathiTrust's per-page word counts (can include places). Two are linked when named on the same page 3+ times. Columns are tenths of the book."
+ }
+}

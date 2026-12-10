@@ -1,0 +1,891 @@
+{
+ "slug": "the-proper-study-of-mankind",
+ "source": {
+  "name": "HathiTrust",
+  "id": "mdp.39015041053904",
+  "title": "The proper study of mankind : an anthology of essays /",
+  "url": "https://babel.hathitrust.org/cgi/pt?id=mdp.39015041053904",
+  "edition": "1997"
+ },
+ "method": "word-counts",
+ "auto": true,
+ "role": "page",
+ "label": null,
+ "words": 292038,
+ "sentences": 9018,
+ "pages": 715,
+ "hours_silent": 19.5,
+ "hours_aloud": 32.4,
+ "difficulty": {
+  "fk_grade": 16.0,
+  "words_per_sentence": 32.4,
+  "median_sentence": null,
+  "long_sentence_share": null,
+  "syllables_per_word": 1.61
+ },
+ "dialogue_share": null,
+ "generated": "2026-12-10",
+ "vocabulary": {
+  "unique_words": 16145,
+  "ttr_1000": 0.453,
+  "rare_share": 0.0466,
+  "distinctive": [
+   {
+    "w": "irrationalism",
+    "n": 17
+   },
+   {
+    "w": "premisses",
+    "n": 13
+   },
+   {
+    "w": "moeurs",
+    "n": 10
+   },
+   {
+    "w": "philosophes",
+    "n": 17
+   },
+   {
+    "w": "impalpable",
+    "n": 13
+   },
+   {
+    "w": "unhistorical",
+    "n": 11
+   },
+   {
+    "w": "unalterable",
+    "n": 35
+   },
+   {
+    "w": "metaphysicians",
+    "n": 15
+   },
+   {
+    "w": "incommensurable",
+    "n": 10
+   },
+   {
+    "w": "positivists",
+    "n": 14
+   },
+   {
+    "w": "empiricists",
+    "n": 10
+   },
+   {
+    "w": "subjectivism",
+    "n": 10
+   },
+   {
+    "w": "generalisations",
+    "n": 37
+   },
+   {
+    "w": "monistic",
+    "n": 8
+   },
+   {
+    "w": "determinist",
+    "n": 9
+   },
+   {
+    "w": "discoverable",
+    "n": 22
+   },
+   {
+    "w": "wholes",
+    "n": 16
+   },
+   {
+    "w": "existentialists",
+    "n": 8
+   },
+   {
+    "w": "moralists",
+    "n": 11
+   },
+   {
+    "w": "regularities",
+    "n": 12
+   },
+   {
+    "w": "empiricist",
+    "n": 11
+   },
+   {
+    "w": "teleology",
+    "n": 9
+   },
+   {
+    "w": "moralising",
+    "n": 8
+   },
+   {
+    "w": "determinism",
+    "n": 62
+   }
+  ],
+  "words_to_know": [
+   {
+    "w": "metaphysical",
+    "n": 97
+   },
+   {
+    "w": "doctrines",
+    "n": 93
+   },
+   {
+    "w": "determinism",
+    "n": 62
+   },
+   {
+    "w": "impersonal",
+    "n": 51
+   },
+   {
+    "w": "propositions",
+    "n": 42
+   },
+   {
+    "w": "harmonious",
+    "n": 42
+   },
+   {
+    "w": "intelligible",
+    "n": 41
+   },
+   {
+    "w": "realisation",
+    "n": 40
+   },
+   {
+    "w": "judgements",
+    "n": 39
+   },
+   {
+    "w": "priori",
+    "n": 38
+   },
+   {
+    "w": "sociological",
+    "n": 37
+   },
+   {
+    "w": "generalisations",
+    "n": 37
+   },
+   {
+    "w": "unalterable",
+    "n": 35
+   },
+   {
+    "w": "pluralism",
+    "n": 35
+   },
+   {
+    "w": "civilised",
+    "n": 35
+   },
+   {
+    "w": "relativism",
+    "n": 33
+   },
+   {
+    "w": "civilisations",
+    "n": 32
+   },
+   {
+    "w": "rationalism",
+    "n": 29
+   },
+   {
+    "w": "hypotheses",
+    "n": 29
+   },
+   {
+    "w": "frontiers",
+    "n": 29
+   },
+   {
+    "w": "scepticism",
+    "n": 25
+   },
+   {
+    "w": "fulfilment",
+    "n": 25
+   },
+   {
+    "w": "statesmen",
+    "n": 24
+   },
+   {
+    "w": "outlooks",
+    "n": 24
+   },
+   {
+    "w": "metaphysics",
+    "n": 24
+   },
+   {
+    "w": "inexorable",
+    "n": 24
+   },
+   {
+    "w": "deductive",
+    "n": 24
+   },
+   {
+    "w": "rationality",
+    "n": 23
+   },
+   {
+    "w": "romanticism",
+    "n": 22
+   },
+   {
+    "w": "inductive",
+    "n": 22
+   }
+  ]
+ },
+ "arc": {
+  "points": [
+   1.953,
+   1.898,
+   1.821,
+   1.762,
+   1.695,
+   1.513,
+   1.427,
+   1.326,
+   1.254,
+   1.146,
+   1.077,
+   1.045,
+   1.006,
+   0.993,
+   0.929,
+   0.833,
+   0.754,
+   0.681,
+   0.589,
+   0.368,
+   0.152,
+   -0.13,
+   -0.478,
+   -0.721,
+   -0.938,
+   -1.081,
+   -1.199,
+   -1.255,
+   -1.154,
+   -1.084,
+   -0.874,
+   -0.521,
+   -0.175,
+   0.131,
+   0.331,
+   0.477,
+   0.591,
+   0.649,
+   0.738,
+   0.734,
+   0.568,
+   0.326,
+   0.114,
+   -0.05,
+   -0.151,
+   -0.207,
+   -0.285,
+   -0.369,
+   -0.367,
+   -0.244,
+   -0.093,
+   0.087,
+   0.305,
+   0.449,
+   0.553,
+   0.681,
+   0.773,
+   0.811,
+   0.81,
+   0.812,
+   0.743,
+   0.586,
+   0.479,
+   0.331,
+   0.091,
+   -0.16,
+   -0.463,
+   -0.826,
+   -1.159,
+   -1.449,
+   -1.657,
+   -1.885,
+   -2.052,
+   -2.077,
+   -2.048,
+   -1.959,
+   -1.765,
+   -1.593,
+   -1.412,
+   -1.305,
+   -1.167,
+   -1.034,
+   -0.933,
+   -0.831,
+   -0.77,
+   -0.773,
+   -0.758,
+   -0.73,
+   -0.656,
+   -0.535,
+   -0.383,
+   -0.243,
+   -0.098,
+   0.13,
+   0.41,
+   0.72,
+   0.871,
+   1.054,
+   1.197,
+   1.324
+  ],
+  "chapter_marks": [],
+  "method": "VADER word sentiment on each page's word counts (no text), 100 equal slices, smoothed, z-scored"
+ },
+ "cast": {
+  "nodes": [
+   {
+    "id": "Herder",
+    "mentions": 378,
+    "first_chapter": 1,
+    "by_chapter": [
+     24,
+     3,
+     3,
+     1,
+     21,
+     96,
+     145,
+     0,
+     20,
+     65
+    ]
+   },
+   {
+    "id": "Tolstoy",
+    "mentions": 306,
+    "first_chapter": 1,
+    "by_chapter": [
+     10,
+     2,
+     3,
+     0,
+     0,
+     1,
+     80,
+     158,
+     20,
+     32
+    ]
+   },
+   {
+    "id": "Machiavelli",
+    "mentions": 297,
+    "first_chapter": 1,
+    "by_chapter": [
+     13,
+     3,
+     0,
+     0,
+     198,
+     35,
+     2,
+     0,
+     0,
+     46
+    ]
+   },
+   {
+    "id": "Berlin",
+    "mentions": 142,
+    "first_chapter": 1,
+    "by_chapter": [
+     86,
+     0,
+     1,
+     2,
+     2,
+     1,
+     3,
+     0,
+     3,
+     44
+    ]
+   },
+   {
+    "id": "Vico",
+    "mentions": 134,
+    "first_chapter": 1,
+    "by_chapter": [
+     21,
+     4,
+     2,
+     0,
+     12,
+     62,
+     7,
+     0,
+     0,
+     26
+    ]
+   },
+   {
+    "id": "Herzen",
+    "mentions": 128,
+    "first_chapter": 1,
+    "by_chapter": [
+     9,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     83,
+     6,
+     30
+    ]
+   },
+   {
+    "id": "Kant",
+    "mentions": 113,
+    "first_chapter": 1,
+    "by_chapter": [
+     5,
+     10,
+     3,
+     23,
+     9,
+     14,
+     13,
+     1,
+     26,
+     9
+    ]
+   },
+   {
+    "id": "Maistre",
+    "mentions": 113,
+    "first_chapter": 1,
+    "by_chapter": [
+     3,
+     1,
+     0,
+     0,
+     11,
+     1,
+     1,
+     79,
+     0,
+     17
+    ]
+   },
+   {
+    "id": "London",
+    "mentions": 99,
+    "first_chapter": 1,
+    "by_chapter": [
+     11,
+     1,
+     4,
+     5,
+     21,
+     2,
+     8,
+     15,
+     8,
+     24
+    ]
+   },
+   {
+    "id": "Russia",
+    "mentions": 90,
+    "first_chapter": 1,
+    "by_chapter": [
+     3,
+     0,
+     0,
+     0,
+     1,
+     2,
+     10,
+     41,
+     18,
+     15
+    ]
+   },
+   {
+    "id": "Voltaire",
+    "mentions": 90,
+    "first_chapter": 1,
+    "by_chapter": [
+     2,
+     2,
+     1,
+     0,
+     6,
+     39,
+     18,
+     3,
+     9,
+     10
+    ]
+   },
+   {
+    "id": "Rousseau",
+    "mentions": 89,
+    "first_chapter": 1,
+    "by_chapter": [
+     2,
+     6,
+     2,
+     11,
+     16,
+     7,
+     13,
+     17,
+     10,
+     5
+    ]
+   }
+  ],
+  "edges": [
+   {
+    "a": "Herder",
+    "b": "Vico",
+    "w": 39
+   },
+   {
+    "a": "Herder",
+    "b": "Voltaire",
+    "w": 34
+   },
+   {
+    "a": "Herder",
+    "b": "Kant",
+    "w": 32
+   },
+   {
+    "a": "Maistre",
+    "b": "Tolstoy",
+    "w": 30
+   },
+   {
+    "a": "Herder",
+    "b": "Machiavelli",
+    "w": 29
+   },
+   {
+    "a": "Berlin",
+    "b": "Herder",
+    "w": 25
+   },
+   {
+    "a": "Russia",
+    "b": "Tolstoy",
+    "w": 23
+   },
+   {
+    "a": "Herder",
+    "b": "Rousseau",
+    "w": 23
+   },
+   {
+    "a": "Herder",
+    "b": "Herzen",
+    "w": 22
+   },
+   {
+    "a": "Herzen",
+    "b": "Russia",
+    "w": 21
+   },
+   {
+    "a": "Herder",
+    "b": "London",
+    "w": 20
+   },
+   {
+    "a": "London",
+    "b": "Machiavelli",
+    "w": 20
+   },
+   {
+    "a": "Herder",
+    "b": "Tolstoy",
+    "w": 20
+   },
+   {
+    "a": "Kant",
+    "b": "Rousseau",
+    "w": 19
+   },
+   {
+    "a": "Herzen",
+    "b": "Tolstoy",
+    "w": 18
+   },
+   {
+    "a": "Vico",
+    "b": "Voltaire",
+    "w": 18
+   },
+   {
+    "a": "Berlin",
+    "b": "Machiavelli",
+    "w": 16
+   },
+   {
+    "a": "Herzen",
+    "b": "Machiavelli",
+    "w": 16
+   },
+   {
+    "a": "Rousseau",
+    "b": "Tolstoy",
+    "w": 16
+   },
+   {
+    "a": "Herder",
+    "b": "Maistre",
+    "w": 15
+   },
+   {
+    "a": "Machiavelli",
+    "b": "Vico",
+    "w": 15
+   },
+   {
+    "a": "Berlin",
+    "b": "Herzen",
+    "w": 14
+   },
+   {
+    "a": "Herzen",
+    "b": "London",
+    "w": 14
+   },
+   {
+    "a": "Machiavelli",
+    "b": "Tolstoy",
+    "w": 14
+   },
+   {
+    "a": "Herder",
+    "b": "Russia",
+    "w": 13
+   },
+   {
+    "a": "Berlin",
+    "b": "Vico",
+    "w": 13
+   },
+   {
+    "a": "Herzen",
+    "b": "Vico",
+    "w": 13
+   },
+   {
+    "a": "Berlin",
+    "b": "London",
+    "w": 12
+   },
+   {
+    "a": "Tolstoy",
+    "b": "Voltaire",
+    "w": 11
+   },
+   {
+    "a": "Machiavelli",
+    "b": "Rousseau",
+    "w": 11
+   },
+   {
+    "a": "Machiavelli",
+    "b": "Maistre",
+    "w": 11
+   },
+   {
+    "a": "Herzen",
+    "b": "Maistre",
+    "w": 10
+   },
+   {
+    "a": "Maistre",
+    "b": "Russia",
+    "w": 10
+   },
+   {
+    "a": "Berlin",
+    "b": "Tolstoy",
+    "w": 10
+   },
+   {
+    "a": "Berlin",
+    "b": "Kant",
+    "w": 10
+   },
+   {
+    "a": "Tolstoy",
+    "b": "Vico",
+    "w": 10
+   },
+   {
+    "a": "Machiavelli",
+    "b": "Voltaire",
+    "w": 10
+   },
+   {
+    "a": "Maistre",
+    "b": "Rousseau",
+    "w": 10
+   },
+   {
+    "a": "Berlin",
+    "b": "Maistre",
+    "w": 9
+   },
+   {
+    "a": "Maistre",
+    "b": "Vico",
+    "w": 9
+   },
+   {
+    "a": "London",
+    "b": "Tolstoy",
+    "w": 9
+   },
+   {
+    "a": "Kant",
+    "b": "Tolstoy",
+    "w": 9
+   },
+   {
+    "a": "Rousseau",
+    "b": "Voltaire",
+    "w": 9
+   },
+   {
+    "a": "Kant",
+    "b": "Machiavelli",
+    "w": 9
+   },
+   {
+    "a": "Kant",
+    "b": "Vico",
+    "w": 8
+   },
+   {
+    "a": "Maistre",
+    "b": "Voltaire",
+    "w": 8
+   },
+   {
+    "a": "Herzen",
+    "b": "Kant",
+    "w": 8
+   },
+   {
+    "a": "London",
+    "b": "Russia",
+    "w": 8
+   },
+   {
+    "a": "London",
+    "b": "Vico",
+    "w": 7
+   },
+   {
+    "a": "Rousseau",
+    "b": "Russia",
+    "w": 7
+   },
+   {
+    "a": "Machiavelli",
+    "b": "Russia",
+    "w": 7
+   },
+   {
+    "a": "Kant",
+    "b": "Voltaire",
+    "w": 6
+   },
+   {
+    "a": "Kant",
+    "b": "London",
+    "w": 6
+   },
+   {
+    "a": "London",
+    "b": "Rousseau",
+    "w": 6
+   },
+   {
+    "a": "Berlin",
+    "b": "Voltaire",
+    "w": 6
+   },
+   {
+    "a": "Herzen",
+    "b": "Voltaire",
+    "w": 6
+   },
+   {
+    "a": "Russia",
+    "b": "Vico",
+    "w": 5
+   },
+   {
+    "a": "Russia",
+    "b": "Voltaire",
+    "w": 5
+   },
+   {
+    "a": "Berlin",
+    "b": "Rousseau",
+    "w": 4
+   },
+   {
+    "a": "Herzen",
+    "b": "Rousseau",
+    "w": 4
+   },
+   {
+    "a": "Rousseau",
+    "b": "Vico",
+    "w": 3
+   },
+   {
+    "a": "London",
+    "b": "Voltaire",
+    "w": 3
+   },
+   {
+    "a": "Kant",
+    "b": "Russia",
+    "w": 3
+   },
+   {
+    "a": "Kant",
+    "b": "Maistre",
+    "w": 3
+   }
+  ],
+  "slices": 10,
+  "method": "The most-named proper nouns in HathiTrust's per-page word counts (can include places). Two are linked when named on the same page 3+ times. Columns are tenths of the book."
+ }
+}

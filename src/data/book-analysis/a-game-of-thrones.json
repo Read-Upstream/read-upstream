@@ -1,0 +1,851 @@
+{
+ "slug": "a-game-of-thrones",
+ "source": {
+  "name": "HathiTrust",
+  "id": "mdp.39015050507618",
+  "title": "A game of thrones /",
+  "url": "https://babel.hathitrust.org/cgi/pt?id=mdp.39015050507618",
+  "edition": "1996"
+ },
+ "method": "word-counts",
+ "auto": true,
+ "role": "page",
+ "label": null,
+ "words": 305276,
+ "sentences": 26457,
+ "pages": 867,
+ "hours_silent": 20.4,
+ "hours_aloud": 33.9,
+ "difficulty": {
+  "fk_grade": 3.8,
+  "words_per_sentence": 11.5,
+  "median_sentence": null,
+  "long_sentence_share": null,
+  "syllables_per_word": 1.26
+ },
+ "dialogue_share": null,
+ "generated": "2026-12-10",
+ "vocabulary": {
+  "unique_words": 11842,
+  "ttr_1000": 0.43,
+  "rare_share": 0.061,
+  "distinctive": [
+   {
+    "w": "godswood",
+    "n": 40
+   },
+   {
+    "w": "kingsroad",
+    "n": 55
+   },
+   {
+    "w": "khalasar",
+    "n": 51
+   },
+   {
+    "w": "direwolf",
+    "n": 98
+   },
+   {
+    "w": "direwolves",
+    "n": 27
+   },
+   {
+    "w": "sellsword",
+    "n": 37
+   },
+   {
+    "w": "holdfasts",
+    "n": 18
+   },
+   {
+    "w": "stableboy",
+    "n": 12
+   },
+   {
+    "w": "weirwood",
+    "n": 17
+   },
+   {
+    "w": "sellswords",
+    "n": 16
+   },
+   {
+    "w": "southron",
+    "n": 14
+   },
+   {
+    "w": "destrier",
+    "n": 9
+   },
+   {
+    "w": "mummer",
+    "n": 16
+   },
+   {
+    "w": "longsword",
+    "n": 50
+   },
+   {
+    "w": "greatsword",
+    "n": 16
+   },
+   {
+    "w": "surcoat",
+    "n": 13
+   },
+   {
+    "w": "septon",
+    "n": 37
+   },
+   {
+    "w": "trueborn",
+    "n": 9
+   },
+   {
+    "w": "bannermen",
+    "n": 38
+   },
+   {
+    "w": "unhorsed",
+    "n": 9
+   },
+   {
+    "w": "gaoler",
+    "n": 13
+   },
+   {
+    "w": "rapers",
+    "n": 9
+   },
+   {
+    "w": "handmaids",
+    "n": 27
+   },
+   {
+    "w": "garron",
+    "n": 8
+   }
+  ],
+  "words_to_know": [
+   {
+    "w": "cloaks",
+    "n": 73
+   },
+   {
+    "w": "stallion",
+    "n": 69
+   },
+   {
+    "w": "glanced",
+    "n": 69
+   },
+   {
+    "w": "sighed",
+    "n": 50
+   },
+   {
+    "w": "knelt",
+    "n": 45
+   },
+   {
+    "w": "eunuch",
+    "n": 44
+   },
+   {
+    "w": "frowned",
+    "n": 42
+   },
+   {
+    "w": "guardsmen",
+    "n": 41
+   },
+   {
+    "w": "tourney",
+    "n": 40
+   },
+   {
+    "w": "bannermen",
+    "n": 38
+   },
+   {
+    "w": "squire",
+    "n": 36
+   },
+   {
+    "w": "muttered",
+    "n": 36
+   },
+   {
+    "w": "grinned",
+    "n": 33
+   },
+   {
+    "w": "sigil",
+    "n": 32
+   },
+   {
+    "w": "ragged",
+    "n": 30
+   },
+   {
+    "w": "murmured",
+    "n": 28
+   },
+   {
+    "w": "holdfast",
+    "n": 28
+   },
+   {
+    "w": "crept",
+    "n": 26
+   },
+   {
+    "w": "whiskers",
+    "n": 25
+   },
+   {
+    "w": "howling",
+    "n": 25
+   },
+   {
+    "w": "doublet",
+    "n": 25
+   },
+   {
+    "w": "wrenched",
+    "n": 24
+   },
+   {
+    "w": "visor",
+    "n": 24
+   },
+   {
+    "w": "shone",
+    "n": 24
+   },
+   {
+    "w": "clutched",
+    "n": 24
+   },
+   {
+    "w": "stroked",
+    "n": 23
+   },
+   {
+    "w": "silks",
+    "n": 23
+   },
+   {
+    "w": "plump",
+    "n": 23
+   },
+   {
+    "w": "leapt",
+    "n": 23
+   },
+   {
+    "w": "bedchamber",
+    "n": 23
+   }
+  ]
+ },
+ "arc": {
+  "points": [
+   1.112,
+   1.192,
+   1.284,
+   1.375,
+   1.459,
+   1.482,
+   1.461,
+   1.461,
+   1.484,
+   1.404,
+   1.266,
+   1.136,
+   0.973,
+   0.688,
+   0.571,
+   0.472,
+   0.439,
+   0.339,
+   0.288,
+   0.269,
+   0.149,
+   0.045,
+   0.122,
+   0.07,
+   0.106,
+   0.121,
+   0.234,
+   0.386,
+   0.584,
+   0.855,
+   1.118,
+   1.239,
+   1.42,
+   1.42,
+   1.322,
+   1.089,
+   0.864,
+   0.59,
+   0.323,
+   0.076,
+   -0.1,
+   -0.313,
+   -0.369,
+   -0.342,
+   -0.278,
+   -0.299,
+   -0.319,
+   -0.356,
+   -0.428,
+   -0.402,
+   -0.274,
+   -0.254,
+   -0.256,
+   -0.162,
+   0.009,
+   0.108,
+   0.169,
+   0.287,
+   0.192,
+   -0.068,
+   -0.272,
+   -0.422,
+   -0.613,
+   -0.865,
+   -0.948,
+   -0.902,
+   -0.895,
+   -0.708,
+   -0.32,
+   0.094,
+   0.443,
+   0.666,
+   0.926,
+   1.08,
+   1.022,
+   0.868,
+   0.611,
+   0.152,
+   -0.393,
+   -0.934,
+   -1.322,
+   -1.71,
+   -2.145,
+   -2.394,
+   -2.489,
+   -2.552,
+   -2.443,
+   -2.227,
+   -1.956,
+   -1.721,
+   -1.523,
+   -1.22,
+   -0.969,
+   -0.796,
+   -0.543,
+   -0.386,
+   -0.322,
+   -0.288,
+   -0.256,
+   -0.159
+  ],
+  "chapter_marks": [],
+  "method": "VADER word sentiment on each page's word counts (no text), 100 equal slices, smoothed, z-scored"
+ },
+ "cast": {
+  "nodes": [
+   {
+    "id": "Jon",
+    "mentions": 825,
+    "first_chapter": 1,
+    "by_chapter": [
+     153,
+     65,
+     121,
+     99,
+     31,
+     53,
+     142,
+     72,
+     6,
+     83
+    ]
+   },
+   {
+    "id": "Ned",
+    "mentions": 796,
+    "first_chapter": 1,
+    "by_chapter": [
+     128,
+     88,
+     76,
+     163,
+     76,
+     109,
+     85,
+     48,
+     5,
+     18
+    ]
+   },
+   {
+    "id": "Tyrion",
+    "mentions": 609,
+    "first_chapter": 1,
+    "by_chapter": [
+     8,
+     92,
+     88,
+     68,
+     69,
+     95,
+     2,
+     47,
+     102,
+     38
+    ]
+   },
+   {
+    "id": "Bran",
+    "mentions": 540,
+    "first_chapter": 1,
+    "by_chapter": [
+     117,
+     85,
+     97,
+     16,
+     85,
+     6,
+     79,
+     2,
+     46,
+     7
+    ]
+   },
+   {
+    "id": "Catelyn",
+    "mentions": 485,
+    "first_chapter": 1,
+    "by_chapter": [
+     64,
+     61,
+     32,
+     59,
+     97,
+     46,
+     8,
+     65,
+     21,
+     32
+    ]
+   },
+   {
+    "id": "Arya",
+    "mentions": 457,
+    "first_chapter": 1,
+    "by_chapter": [
+     60,
+     87,
+     74,
+     20,
+     49,
+     25,
+     73,
+     7,
+     60,
+     2
+    ]
+   },
+   {
+    "id": "Robb",
+    "mentions": 428,
+    "first_chapter": 1,
+    "by_chapter": [
+     63,
+     46,
+     45,
+     5,
+     67,
+     4,
+     50,
+     62,
+     34,
+     52
+    ]
+   },
+   {
+    "id": "Stark",
+    "mentions": 421,
+    "first_chapter": 1,
+    "by_chapter": [
+     41,
+     42,
+     51,
+     68,
+     55,
+     35,
+     34,
+     29,
+     26,
+     40
+    ]
+   },
+   {
+    "id": "Sansa",
+    "mentions": 416,
+    "first_chapter": 1,
+    "by_chapter": [
+     33,
+     96,
+     25,
+     61,
+     2,
+     51,
+     67,
+     39,
+     40,
+     2
+    ]
+   },
+   {
+    "id": "Dany",
+    "mentions": 413,
+    "first_chapter": 1,
+    "by_chapter": [
+     29,
+     31,
+     56,
+     0,
+     32,
+     38,
+     8,
+     52,
+     90,
+     77
+    ]
+   },
+   {
+    "id": "Robert",
+    "mentions": 412,
+    "first_chapter": 1,
+    "by_chapter": [
+     64,
+     59,
+     23,
+     59,
+     49,
+     53,
+     54,
+     27,
+     9,
+     15
+    ]
+   },
+   {
+    "id": "Lannister",
+    "mentions": 350,
+    "first_chapter": 1,
+    "by_chapter": [
+     31,
+     39,
+     50,
+     39,
+     37,
+     45,
+     23,
+     35,
+     29,
+     22
+    ]
+   }
+  ],
+  "edges": [
+   {
+    "a": "Ned",
+    "b": "Robert",
+    "w": 118
+   },
+   {
+    "a": "Ned",
+    "b": "Stark",
+    "w": 114
+   },
+   {
+    "a": "Lannister",
+    "b": "Tyrion",
+    "w": 108
+   },
+   {
+    "a": "Robert",
+    "b": "Stark",
+    "w": 102
+   },
+   {
+    "a": "Lannister",
+    "b": "Stark",
+    "w": 97
+   },
+   {
+    "a": "Jon",
+    "b": "Stark",
+    "w": 90
+   },
+   {
+    "a": "Bran",
+    "b": "Robb",
+    "w": 83
+   },
+   {
+    "a": "Catelyn",
+    "b": "Stark",
+    "w": 80
+   },
+   {
+    "a": "Catelyn",
+    "b": "Ned",
+    "w": 78
+   },
+   {
+    "a": "Lannister",
+    "b": "Ned",
+    "w": 75
+   },
+   {
+    "a": "Lannister",
+    "b": "Robert",
+    "w": 72
+   },
+   {
+    "a": "Stark",
+    "b": "Tyrion",
+    "w": 72
+   },
+   {
+    "a": "Catelyn",
+    "b": "Lannister",
+    "w": 71
+   },
+   {
+    "a": "Arya",
+    "b": "Sansa",
+    "w": 66
+   },
+   {
+    "a": "Robb",
+    "b": "Stark",
+    "w": 64
+   },
+   {
+    "a": "Jon",
+    "b": "Ned",
+    "w": 61
+   },
+   {
+    "a": "Bran",
+    "b": "Jon",
+    "w": 59
+   },
+   {
+    "a": "Jon",
+    "b": "Robb",
+    "w": 59
+   },
+   {
+    "a": "Jon",
+    "b": "Robert",
+    "w": 56
+   },
+   {
+    "a": "Catelyn",
+    "b": "Robb",
+    "w": 56
+   },
+   {
+    "a": "Jon",
+    "b": "Lannister",
+    "w": 52
+   },
+   {
+    "a": "Catelyn",
+    "b": "Robert",
+    "w": 51
+   },
+   {
+    "a": "Bran",
+    "b": "Stark",
+    "w": 49
+   },
+   {
+    "a": "Lannister",
+    "b": "Robb",
+    "w": 48
+   },
+   {
+    "a": "Robert",
+    "b": "Sansa",
+    "w": 44
+   },
+   {
+    "a": "Catelyn",
+    "b": "Tyrion",
+    "w": 43
+   },
+   {
+    "a": "Arya",
+    "b": "Stark",
+    "w": 41
+   },
+   {
+    "a": "Jon",
+    "b": "Tyrion",
+    "w": 40
+   },
+   {
+    "a": "Sansa",
+    "b": "Stark",
+    "w": 39
+   },
+   {
+    "a": "Arya",
+    "b": "Jon",
+    "w": 37
+   },
+   {
+    "a": "Ned",
+    "b": "Sansa",
+    "w": 36
+   },
+   {
+    "a": "Lannister",
+    "b": "Sansa",
+    "w": 36
+   },
+   {
+    "a": "Catelyn",
+    "b": "Jon",
+    "w": 34
+   },
+   {
+    "a": "Ned",
+    "b": "Robb",
+    "w": 32
+   },
+   {
+    "a": "Bran",
+    "b": "Catelyn",
+    "w": 30
+   },
+   {
+    "a": "Arya",
+    "b": "Robb",
+    "w": 30
+   },
+   {
+    "a": "Arya",
+    "b": "Robert",
+    "w": 28
+   },
+   {
+    "a": "Robert",
+    "b": "Tyrion",
+    "w": 28
+   },
+   {
+    "a": "Arya",
+    "b": "Bran",
+    "w": 27
+   },
+   {
+    "a": "Bran",
+    "b": "Lannister",
+    "w": 26
+   },
+   {
+    "a": "Bran",
+    "b": "Robert",
+    "w": 25
+   },
+   {
+    "a": "Arya",
+    "b": "Ned",
+    "w": 25
+   },
+   {
+    "a": "Robb",
+    "b": "Sansa",
+    "w": 24
+   },
+   {
+    "a": "Jon",
+    "b": "Sansa",
+    "w": 23
+   },
+   {
+    "a": "Arya",
+    "b": "Lannister",
+    "w": 23
+   },
+   {
+    "a": "Bran",
+    "b": "Sansa",
+    "w": 22
+   },
+   {
+    "a": "Robb",
+    "b": "Robert",
+    "w": 21
+   },
+   {
+    "a": "Bran",
+    "b": "Ned",
+    "w": 21
+   },
+   {
+    "a": "Catelyn",
+    "b": "Sansa",
+    "w": 20
+   },
+   {
+    "a": "Robb",
+    "b": "Tyrion",
+    "w": 20
+   },
+   {
+    "a": "Bran",
+    "b": "Tyrion",
+    "w": 19
+   },
+   {
+    "a": "Ned",
+    "b": "Tyrion",
+    "w": 14
+   },
+   {
+    "a": "Arya",
+    "b": "Catelyn",
+    "w": 12
+   },
+   {
+    "a": "Sansa",
+    "b": "Tyrion",
+    "w": 7
+   },
+   {
+    "a": "Arya",
+    "b": "Tyrion",
+    "w": 5
+   },
+   {
+    "a": "Dany",
+    "b": "Lannister",
+    "w": 3
+   }
+  ],
+  "slices": 10,
+  "method": "The most-named proper nouns in HathiTrust's per-page word counts (can include places). Two are linked when named on the same page 3+ times. Columns are tenths of the book."
+ }
+}

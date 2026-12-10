@@ -1,0 +1,796 @@
+{
+ "slug": "the-studs-lonigan-trilogy",
+ "source": {
+  "name": "HathiTrust",
+  "id": "mdp.39015019133209",
+  "title": "The Studs Lonigan trilogy: Young Lonigan, The young manhood of Studs Lonigan, Judgement day.",
+  "url": "https://babel.hathitrust.org/cgi/pt?id=mdp.39015019133209",
+  "edition": "1948"
+ },
+ "method": "word-counts",
+ "auto": true,
+ "role": "page",
+ "label": null,
+ "words": 66547,
+ "sentences": 5021,
+ "pages": 210,
+ "hours_silent": 4.4,
+ "hours_aloud": 7.4,
+ "difficulty": {
+  "fk_grade": 4.6,
+  "words_per_sentence": 13.3,
+  "median_sentence": null,
+  "long_sentence_share": null,
+  "syllables_per_word": 1.27
+ },
+ "dialogue_share": null,
+ "generated": "2026-12-10",
+ "vocabulary": {
+  "unique_words": 6334,
+  "ttr_1000": 0.387,
+  "rare_share": 0.0339,
+  "distinctive": [
+   {
+    "w": "kikes",
+    "n": 8
+   },
+   {
+    "w": "sniped",
+    "n": 8
+   },
+   {
+    "w": "socked",
+    "n": 9
+   },
+   {
+    "w": "bawled",
+    "n": 9
+   },
+   {
+    "w": "dribbled",
+    "n": 9
+   },
+   {
+    "w": "kike",
+    "n": 8
+   },
+   {
+    "w": "puffed",
+    "n": 17
+   },
+   {
+    "w": "blushed",
+    "n": 8
+   },
+   {
+    "w": "punks",
+    "n": 16
+   },
+   {
+    "w": "muttered",
+    "n": 11
+   },
+   {
+    "w": "mush",
+    "n": 11
+   },
+   {
+    "w": "sodas",
+    "n": 8
+   },
+   {
+    "w": "niggers",
+    "n": 8
+   },
+   {
+    "w": "puss",
+    "n": 9
+   },
+   {
+    "w": "goofy",
+    "n": 31
+   },
+   {
+    "w": "swell",
+    "n": 35
+   },
+   {
+    "w": "glanced",
+    "n": 11
+   },
+   {
+    "w": "lousy",
+    "n": 15
+   },
+   {
+    "w": "parlor",
+    "n": 15
+   },
+   {
+    "w": "licked",
+    "n": 11
+   },
+   {
+    "w": "paused",
+    "n": 14
+   },
+   {
+    "w": "yelled",
+    "n": 33
+   },
+   {
+    "w": "laughed",
+    "n": 82
+   },
+   {
+    "w": "flung",
+    "n": 9
+   }
+  ],
+  "words_to_know": [
+   {
+    "w": "puffed",
+    "n": 17
+   },
+   {
+    "w": "punks",
+    "n": 16
+   },
+   {
+    "w": "muttered",
+    "n": 11
+   },
+   {
+    "w": "licked",
+    "n": 11
+   },
+   {
+    "w": "glanced",
+    "n": 11
+   },
+   {
+    "w": "socked",
+    "n": 9
+   },
+   {
+    "w": "dribbled",
+    "n": 9
+   },
+   {
+    "w": "bawled",
+    "n": 9
+   },
+   {
+    "w": "sodas",
+    "n": 8
+   },
+   {
+    "w": "sniped",
+    "n": 8
+   },
+   {
+    "w": "niggers",
+    "n": 8
+   },
+   {
+    "w": "blushed",
+    "n": 8
+   },
+   {
+    "w": "vocation",
+    "n": 7
+   },
+   {
+    "w": "janitor",
+    "n": 7
+   },
+   {
+    "w": "gazed",
+    "n": 7
+   },
+   {
+    "w": "batted",
+    "n": 7
+   },
+   {
+    "w": "sneered",
+    "n": 6
+   },
+   {
+    "w": "patted",
+    "n": 6
+   },
+   {
+    "w": "leery",
+    "n": 6
+   },
+   {
+    "w": "smacked",
+    "n": 5
+   },
+   {
+    "w": "shuffled",
+    "n": 5
+   },
+   {
+    "w": "shrubbery",
+    "n": 5
+   },
+   {
+    "w": "shagged",
+    "n": 5
+   },
+   {
+    "w": "scrapper",
+    "n": 5
+   },
+   {
+    "w": "ragged",
+    "n": 5
+   },
+   {
+    "w": "perspiration",
+    "n": 5
+   },
+   {
+    "w": "nervously",
+    "n": 5
+   },
+   {
+    "w": "handkerchief",
+    "n": 5
+   },
+   {
+    "w": "goofed",
+    "n": 5
+   },
+   {
+    "w": "giggled",
+    "n": 5
+   }
+  ]
+ },
+ "arc": {
+  "points": [
+   -0.22,
+   -0.216,
+   -0.215,
+   -0.185,
+   -0.134,
+   -0.042,
+   0.092,
+   0.24,
+   0.378,
+   0.509,
+   0.663,
+   0.832,
+   0.958,
+   1.024,
+   1.025,
+   1.011,
+   0.944,
+   0.879,
+   0.792,
+   0.758,
+   0.713,
+   0.717,
+   0.771,
+   0.909,
+   0.992,
+   1.039,
+   1.081,
+   1.117,
+   1.08,
+   1.049,
+   0.98,
+   0.911,
+   0.81,
+   0.699,
+   0.598,
+   0.439,
+   0.268,
+   0.13,
+   -0.053,
+   -0.265,
+   -0.521,
+   -0.793,
+   -0.98,
+   -1.093,
+   -1.092,
+   -1.069,
+   -1.034,
+   -0.92,
+   -0.7,
+   -0.388,
+   -0.026,
+   0.334,
+   0.653,
+   0.895,
+   1.135,
+   1.334,
+   1.452,
+   1.43,
+   1.216,
+   0.916,
+   0.577,
+   0.274,
+   0.046,
+   -0.13,
+   -0.256,
+   -0.322,
+   -0.337,
+   -0.158,
+   0.053,
+   0.277,
+   0.466,
+   0.548,
+   0.558,
+   0.542,
+   0.483,
+   0.485,
+   0.418,
+   0.376,
+   0.302,
+   0.173,
+   0.111,
+   0.059,
+   -0.063,
+   -0.183,
+   -0.369,
+   -0.607,
+   -0.873,
+   -1.133,
+   -1.323,
+   -1.543,
+   -1.788,
+   -1.956,
+   -2.092,
+   -2.219,
+   -2.264,
+   -2.333,
+   -2.358,
+   -2.407,
+   -2.442,
+   -2.422
+  ],
+  "chapter_marks": [],
+  "method": "VADER word sentiment on each page's word counts (no text), 100 equal slices, smoothed, z-scored"
+ },
+ "cast": {
+  "nodes": [
+   {
+    "id": "Paulie",
+    "mentions": 149,
+    "first_chapter": 2,
+    "by_chapter": [
+     0,
+     4,
+     0,
+     3,
+     1,
+     0,
+     61,
+     25,
+     5,
+     50
+    ]
+   },
+   {
+    "id": "Lucy",
+    "mentions": 145,
+    "first_chapter": 1,
+    "by_chapter": [
+     11,
+     0,
+     13,
+     18,
+     6,
+     47,
+     16,
+     9,
+     14,
+     11
+    ]
+   },
+   {
+    "id": "Lonigan",
+    "mentions": 124,
+    "first_chapter": 1,
+    "by_chapter": [
+     17,
+     16,
+     42,
+     22,
+     3,
+     2,
+     4,
+     4,
+     6,
+     8
+    ]
+   },
+   {
+    "id": "Davey",
+    "mentions": 101,
+    "first_chapter": 2,
+    "by_chapter": [
+     0,
+     5,
+     0,
+     1,
+     0,
+     0,
+     38,
+     1,
+     10,
+     46
+    ]
+   },
+   {
+    "id": "Helen",
+    "mentions": 93,
+    "first_chapter": 1,
+    "by_chapter": [
+     1,
+     0,
+     10,
+     23,
+     28,
+     4,
+     6,
+     1,
+     18,
+     2
+    ]
+   },
+   {
+    "id": "Kenny",
+    "mentions": 88,
+    "first_chapter": 8,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     61,
+     24,
+     3
+    ]
+   },
+   {
+    "id": "Bill",
+    "mentions": 71,
+    "first_chapter": 1,
+    "by_chapter": [
+     2,
+     14,
+     34,
+     2,
+     8,
+     3,
+     0,
+     0,
+     8,
+     0
+    ]
+   },
+   {
+    "id": "O'Brien",
+    "mentions": 71,
+    "first_chapter": 2,
+    "by_chapter": [
+     0,
+     1,
+     0,
+     3,
+     39,
+     19,
+     2,
+     0,
+     6,
+     1
+    ]
+   },
+   {
+    "id": "Johnny",
+    "mentions": 67,
+    "first_chapter": 4,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     2,
+     34,
+     9,
+     1,
+     0,
+     20,
+     1
+    ]
+   },
+   {
+    "id": "Danny",
+    "mentions": 64,
+    "first_chapter": 1,
+    "by_chapter": [
+     1,
+     0,
+     0,
+     1,
+     19,
+     18,
+     9,
+     0,
+     6,
+     10
+    ]
+   },
+   {
+    "id": "Andy",
+    "mentions": 63,
+    "first_chapter": 4,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     1,
+     13,
+     2,
+     0,
+     2,
+     40,
+     5
+    ]
+   },
+   {
+    "id": "Reilley",
+    "mentions": 53,
+    "first_chapter": 1,
+    "by_chapter": [
+     4,
+     7,
+     24,
+     3,
+     6,
+     1,
+     2,
+     0,
+     3,
+     3
+    ]
+   }
+  ],
+  "edges": [
+   {
+    "a": "Helen",
+    "b": "Lucy",
+    "w": 22
+   },
+   {
+    "a": "Johnny",
+    "b": "O'Brien",
+    "w": 22
+   },
+   {
+    "a": "Lonigan",
+    "b": "Lucy",
+    "w": 18
+   },
+   {
+    "a": "Davey",
+    "b": "Paulie",
+    "w": 17
+   },
+   {
+    "a": "Bill",
+    "b": "Lonigan",
+    "w": 15
+   },
+   {
+    "a": "Lonigan",
+    "b": "Reilley",
+    "w": 13
+   },
+   {
+    "a": "Danny",
+    "b": "O'Brien",
+    "w": 11
+   },
+   {
+    "a": "Danny",
+    "b": "Johnny",
+    "w": 11
+   },
+   {
+    "a": "Lucy",
+    "b": "Reilley",
+    "w": 8
+   },
+   {
+    "a": "Helen",
+    "b": "Lonigan",
+    "w": 8
+   },
+   {
+    "a": "Bill",
+    "b": "O'Brien",
+    "w": 8
+   },
+   {
+    "a": "Helen",
+    "b": "Reilley",
+    "w": 8
+   },
+   {
+    "a": "Andy",
+    "b": "Johnny",
+    "w": 8
+   },
+   {
+    "a": "Bill",
+    "b": "Lucy",
+    "w": 7
+   },
+   {
+    "a": "Danny",
+    "b": "Lucy",
+    "w": 7
+   },
+   {
+    "a": "Andy",
+    "b": "Danny",
+    "w": 7
+   },
+   {
+    "a": "Andy",
+    "b": "Davey",
+    "w": 7
+   },
+   {
+    "a": "Bill",
+    "b": "Helen",
+    "w": 6
+   },
+   {
+    "a": "Helen",
+    "b": "O'Brien",
+    "w": 6
+   },
+   {
+    "a": "Helen",
+    "b": "Johnny",
+    "w": 6
+   },
+   {
+    "a": "Andy",
+    "b": "O'Brien",
+    "w": 6
+   },
+   {
+    "a": "Bill",
+    "b": "Johnny",
+    "w": 6
+   },
+   {
+    "a": "Davey",
+    "b": "Kenny",
+    "w": 6
+   },
+   {
+    "a": "Andy",
+    "b": "Kenny",
+    "w": 6
+   },
+   {
+    "a": "Bill",
+    "b": "Danny",
+    "w": 5
+   },
+   {
+    "a": "Lucy",
+    "b": "O'Brien",
+    "w": 5
+   },
+   {
+    "a": "Johnny",
+    "b": "Lucy",
+    "w": 5
+   },
+   {
+    "a": "Danny",
+    "b": "Helen",
+    "w": 5
+   },
+   {
+    "a": "Helen",
+    "b": "Paulie",
+    "w": 5
+   },
+   {
+    "a": "Lucy",
+    "b": "Paulie",
+    "w": 5
+   },
+   {
+    "a": "Danny",
+    "b": "Paulie",
+    "w": 5
+   },
+   {
+    "a": "Davey",
+    "b": "Lonigan",
+    "w": 5
+   },
+   {
+    "a": "Davey",
+    "b": "O'Brien",
+    "w": 5
+   },
+   {
+    "a": "Johnny",
+    "b": "Kenny",
+    "w": 5
+   },
+   {
+    "a": "Bill",
+    "b": "Reilley",
+    "w": 4
+   },
+   {
+    "a": "Kenny",
+    "b": "Lucy",
+    "w": 4
+   },
+   {
+    "a": "Davey",
+    "b": "Johnny",
+    "w": 4
+   },
+   {
+    "a": "Danny",
+    "b": "Davey",
+    "w": 4
+   },
+   {
+    "a": "Lonigan",
+    "b": "O'Brien",
+    "w": 3
+   },
+   {
+    "a": "Andy",
+    "b": "Helen",
+    "w": 3
+   },
+   {
+    "a": "O'Brien",
+    "b": "Paulie",
+    "w": 3
+   },
+   {
+    "a": "Johnny",
+    "b": "Paulie",
+    "w": 3
+   },
+   {
+    "a": "Kenny",
+    "b": "Lonigan",
+    "w": 3
+   },
+   {
+    "a": "Andy",
+    "b": "Paulie",
+    "w": 3
+   },
+   {
+    "a": "Kenny",
+    "b": "O'Brien",
+    "w": 3
+   }
+  ],
+  "slices": 10,
+  "method": "The most-named proper nouns in HathiTrust's per-page word counts (can include places). Two are linked when named on the same page 3+ times. Columns are tenths of the book."
+ }
+}

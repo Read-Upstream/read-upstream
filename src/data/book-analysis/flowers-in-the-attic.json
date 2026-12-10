@@ -1,0 +1,667 @@
+{
+ "slug": "flowers-in-the-attic",
+ "source": {
+  "name": "HathiTrust",
+  "id": "pst.000055901444",
+  "title": "Flowers in the attic /",
+  "url": "https://babel.hathitrust.org/cgi/pt?id=pst.000055901444",
+  "edition": "1979"
+ },
+ "method": "word-counts",
+ "auto": true,
+ "role": "page",
+ "label": null,
+ "words": 137455,
+ "sentences": 9576,
+ "pages": 407,
+ "hours_silent": 9.2,
+ "hours_aloud": 15.3,
+ "difficulty": {
+  "fk_grade": 5.2,
+  "words_per_sentence": 14.4,
+  "median_sentence": null,
+  "long_sentence_share": null,
+  "syllables_per_word": 1.29
+ },
+ "dialogue_share": null,
+ "generated": "2026-12-10",
+ "vocabulary": {
+  "unique_words": 8970,
+  "ttr_1000": 0.422,
+  "rare_share": 0.0233,
+  "distinctive": [
+   {
+    "w": "schoolroom",
+    "n": 20
+   },
+   {
+    "w": "draperies",
+    "n": 20
+   },
+   {
+    "w": "quivered",
+    "n": 8
+   },
+   {
+    "w": "scowled",
+    "n": 8
+   },
+   {
+    "w": "leotards",
+    "n": 8
+   },
+   {
+    "w": "attic",
+    "n": 191
+   },
+   {
+    "w": "golly",
+    "n": 22
+   },
+   {
+    "w": "sparkled",
+    "n": 10
+   },
+   {
+    "w": "darned",
+    "n": 17
+   },
+   {
+    "w": "ached",
+    "n": 9
+   },
+   {
+    "w": "shivered",
+    "n": 8
+   },
+   {
+    "w": "wailed",
+    "n": 8
+   },
+   {
+    "w": "dollhouse",
+    "n": 18
+   },
+   {
+    "w": "glared",
+    "n": 11
+   },
+   {
+    "w": "murmured",
+    "n": 8
+   },
+   {
+    "w": "nightgown",
+    "n": 8
+   },
+   {
+    "w": "sobbed",
+    "n": 14
+   },
+   {
+    "w": "suitcases",
+    "n": 23
+   },
+   {
+    "w": "gazed",
+    "n": 14
+   },
+   {
+    "w": "thermos",
+    "n": 9
+   },
+   {
+    "w": "twins",
+    "n": 284
+   },
+   {
+    "w": "stared",
+    "n": 79
+   },
+   {
+    "w": "glanced",
+    "n": 29
+   },
+   {
+    "w": "whispered",
+    "n": 50
+   }
+  ],
+  "words_to_know": [
+   {
+    "w": "glanced",
+    "n": 29
+   },
+   {
+    "w": "suitcases",
+    "n": 23
+   },
+   {
+    "w": "golly",
+    "n": 22
+   },
+   {
+    "w": "sighed",
+    "n": 20
+   },
+   {
+    "w": "schoolroom",
+    "n": 20
+   },
+   {
+    "w": "draperies",
+    "n": 20
+   },
+   {
+    "w": "ballerina",
+    "n": 19
+   },
+   {
+    "w": "dollhouse",
+    "n": 18
+   },
+   {
+    "w": "trembling",
+    "n": 17
+   },
+   {
+    "w": "darned",
+    "n": 17
+   },
+   {
+    "w": "clung",
+    "n": 16
+   },
+   {
+    "w": "sobbed",
+    "n": 14
+   },
+   {
+    "w": "nervously",
+    "n": 14
+   },
+   {
+    "w": "gazed",
+    "n": 14
+   },
+   {
+    "w": "doughnuts",
+    "n": 14
+   },
+   {
+    "w": "maids",
+    "n": 12
+   },
+   {
+    "w": "flushed",
+    "n": 12
+   },
+   {
+    "w": "knelt",
+    "n": 11
+   },
+   {
+    "w": "hesitated",
+    "n": 11
+   },
+   {
+    "w": "grinned",
+    "n": 11
+   },
+   {
+    "w": "glared",
+    "n": 11
+   },
+   {
+    "w": "charmed",
+    "n": 11
+   },
+   {
+    "w": "banjo",
+    "n": 11
+   },
+   {
+    "w": "weakly",
+    "n": 10
+   },
+   {
+    "w": "sparkled",
+    "n": 10
+   },
+   {
+    "w": "ruffled",
+    "n": 10
+   },
+   {
+    "w": "hovered",
+    "n": 10
+   },
+   {
+    "w": "unholy",
+    "n": 9
+   },
+   {
+    "w": "thermos",
+    "n": 9
+   },
+   {
+    "w": "frown",
+    "n": 9
+   }
+  ]
+ },
+ "arc": {
+  "points": [
+   0.678,
+   0.731,
+   0.767,
+   0.743,
+   0.755,
+   0.778,
+   0.835,
+   0.875,
+   0.815,
+   0.721,
+   0.612,
+   0.487,
+   0.384,
+   0.199,
+   0.016,
+   -0.135,
+   -0.261,
+   -0.296,
+   -0.31,
+   -0.307,
+   -0.305,
+   -0.251,
+   -0.094,
+   0.105,
+   0.26,
+   0.403,
+   0.471,
+   0.548,
+   0.668,
+   0.82,
+   0.93,
+   1.005,
+   1.059,
+   1.037,
+   1.013,
+   1.077,
+   1.143,
+   1.151,
+   1.181,
+   1.276,
+   1.344,
+   1.36,
+   1.496,
+   1.629,
+   1.692,
+   1.7,
+   1.681,
+   1.567,
+   1.363,
+   1.097,
+   0.844,
+   0.488,
+   0.091,
+   -0.33,
+   -0.694,
+   -0.964,
+   -1.136,
+   -1.267,
+   -1.298,
+   -1.332,
+   -1.258,
+   -1.113,
+   -0.926,
+   -0.735,
+   -0.652,
+   -0.652,
+   -0.607,
+   -0.556,
+   -0.44,
+   -0.404,
+   -0.369,
+   -0.281,
+   -0.242,
+   -0.091,
+   0.136,
+   0.299,
+   0.404,
+   0.43,
+   0.472,
+   0.441,
+   0.303,
+   0.156,
+   -0.076,
+   -0.379,
+   -0.72,
+   -1.051,
+   -1.309,
+   -1.54,
+   -1.729,
+   -1.848,
+   -1.894,
+   -1.911,
+   -1.881,
+   -1.775,
+   -1.646,
+   -1.59,
+   -1.548,
+   -1.49,
+   -1.43,
+   -1.41
+  ],
+  "chapter_marks": [],
+  "method": "VADER word sentiment on each page's word counts (no text), 100 equal slices, smoothed, z-scored"
+ },
+ "cast": {
+  "nodes": [
+   {
+    "id": "Chris",
+    "mentions": 696,
+    "first_chapter": 1,
+    "by_chapter": [
+     7,
+     19,
+     53,
+     93,
+     84,
+     87,
+     109,
+     71,
+     84,
+     89
+    ]
+   },
+   {
+    "id": "Carrie",
+    "mentions": 281,
+    "first_chapter": 1,
+    "by_chapter": [
+     13,
+     34,
+     33,
+     29,
+     26,
+     22,
+     29,
+     19,
+     30,
+     46
+    ]
+   },
+   {
+    "id": "Cathy",
+    "mentions": 254,
+    "first_chapter": 1,
+    "by_chapter": [
+     31,
+     17,
+     16,
+     18,
+     23,
+     31,
+     25,
+     27,
+     33,
+     33
+    ]
+   },
+   {
+    "id": "Christopher",
+    "mentions": 155,
+    "first_chapter": 1,
+    "by_chapter": [
+     58,
+     52,
+     9,
+     8,
+     6,
+     2,
+     5,
+     9,
+     3,
+     3
+    ]
+   },
+   {
+    "id": "Foxworth",
+    "mentions": 27,
+    "first_chapter": 1,
+    "by_chapter": [
+     3,
+     1,
+     3,
+     0,
+     7,
+     3,
+     3,
+     0,
+     2,
+     5
+    ]
+   },
+   {
+    "id": "Mickey",
+    "mentions": 27,
+    "first_chapter": 7,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     15,
+     1,
+     5,
+     6
+    ]
+   },
+   {
+    "id": "Corrine",
+    "mentions": 21,
+    "first_chapter": 1,
+    "by_chapter": [
+     1,
+     4,
+     8,
+     0,
+     5,
+     0,
+     0,
+     0,
+     3,
+     0
+    ]
+   },
+   {
+    "id": "Bart",
+    "mentions": 20,
+    "first_chapter": 6,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     4,
+     0,
+     7,
+     6,
+     3
+    ]
+   },
+   {
+    "id": "John",
+    "mentions": 18,
+    "first_chapter": 4,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     1,
+     1,
+     1,
+     0,
+     0,
+     0,
+     15
+    ]
+   },
+   {
+    "id": "Bible",
+    "mentions": 15,
+    "first_chapter": 2,
+    "by_chapter": [
+     0,
+     4,
+     5,
+     1,
+     1,
+     0,
+     0,
+     0,
+     0,
+     4
+    ]
+   }
+  ],
+  "edges": [
+   {
+    "a": "Cathy",
+    "b": "Chris",
+    "w": 130
+   },
+   {
+    "a": "Carrie",
+    "b": "Chris",
+    "w": 123
+   },
+   {
+    "a": "Carrie",
+    "b": "Cathy",
+    "w": 76
+   },
+   {
+    "a": "Cathy",
+    "b": "Christopher",
+    "w": 47
+   },
+   {
+    "a": "Chris",
+    "b": "Christopher",
+    "w": 41
+   },
+   {
+    "a": "Carrie",
+    "b": "Christopher",
+    "w": 39
+   },
+   {
+    "a": "Chris",
+    "b": "Foxworth",
+    "w": 17
+   },
+   {
+    "a": "Bart",
+    "b": "Chris",
+    "w": 11
+   },
+   {
+    "a": "Chris",
+    "b": "Mickey",
+    "w": 11
+   },
+   {
+    "a": "Carrie",
+    "b": "Mickey",
+    "w": 10
+   },
+   {
+    "a": "Cathy",
+    "b": "Foxworth",
+    "w": 8
+   },
+   {
+    "a": "Chris",
+    "b": "Corrine",
+    "w": 8
+   },
+   {
+    "a": "Chris",
+    "b": "John",
+    "w": 8
+   },
+   {
+    "a": "Bart",
+    "b": "Cathy",
+    "w": 8
+   },
+   {
+    "a": "Carrie",
+    "b": "John",
+    "w": 7
+   },
+   {
+    "a": "Cathy",
+    "b": "Mickey",
+    "w": 7
+   },
+   {
+    "a": "Christopher",
+    "b": "Corrine",
+    "w": 6
+   },
+   {
+    "a": "Christopher",
+    "b": "Foxworth",
+    "w": 6
+   },
+   {
+    "a": "Carrie",
+    "b": "Corrine",
+    "w": 6
+   },
+   {
+    "a": "Cathy",
+    "b": "John",
+    "w": 6
+   },
+   {
+    "a": "Bible",
+    "b": "Chris",
+    "w": 5
+   },
+   {
+    "a": "Bart",
+    "b": "Carrie",
+    "w": 5
+   },
+   {
+    "a": "Carrie",
+    "b": "Foxworth",
+    "w": 5
+   },
+   {
+    "a": "Cathy",
+    "b": "Corrine",
+    "w": 3
+   },
+   {
+    "a": "Corrine",
+    "b": "Foxworth",
+    "w": 3
+   },
+   {
+    "a": "Bart",
+    "b": "Christopher",
+    "w": 3
+   }
+  ],
+  "slices": 10,
+  "method": "The most-named proper nouns in HathiTrust's per-page word counts (can include places). Two are linked when named on the same page 3+ times. Columns are tenths of the book."
+ }
+}

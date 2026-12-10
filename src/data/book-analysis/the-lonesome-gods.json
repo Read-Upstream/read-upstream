@@ -1,0 +1,881 @@
+{
+ "slug": "the-lonesome-gods",
+ "source": {
+  "name": "HathiTrust",
+  "id": "uc1.b4384858",
+  "title": "The lonesome gods /",
+  "url": "https://babel.hathitrust.org/cgi/pt?id=uc1.b4384858",
+  "edition": "1983"
+ },
+ "method": "word-counts",
+ "auto": true,
+ "role": "page",
+ "label": null,
+ "words": 141932,
+ "sentences": 14025,
+ "pages": 465,
+ "hours_silent": 9.5,
+ "hours_aloud": 15.8,
+ "difficulty": {
+  "fk_grade": 3.3,
+  "words_per_sentence": 10.1,
+  "median_sentence": null,
+  "long_sentence_share": null,
+  "syllables_per_word": 1.27
+ },
+ "dialogue_share": null,
+ "generated": "2026-12-10",
+ "vocabulary": {
+  "unique_words": 7394,
+  "ttr_1000": 0.387,
+  "rare_share": 0.0246,
+  "distinctive": [
+   {
+    "w": "coffeepot",
+    "n": 14
+   },
+   {
+    "w": "dapple",
+    "n": 8
+   },
+   {
+    "w": "saddlebags",
+    "n": 10
+   },
+   {
+    "w": "buckskin",
+    "n": 13
+   },
+   {
+    "w": "corrals",
+    "n": 9
+   },
+   {
+    "w": "vaqueros",
+    "n": 8
+   },
+   {
+    "w": "glanced",
+    "n": 87
+   },
+   {
+    "w": "corral",
+    "n": 59
+   },
+   {
+    "w": "moccasins",
+    "n": 16
+   },
+   {
+    "w": "squatted",
+    "n": 15
+   },
+   {
+    "w": "uneasily",
+    "n": 8
+   },
+   {
+    "w": "stallion",
+    "n": 64
+   },
+   {
+    "w": "mesquite",
+    "n": 15
+   },
+   {
+    "w": "yonder",
+    "n": 26
+   },
+   {
+    "w": "shied",
+    "n": 9
+   },
+   {
+    "w": "coolness",
+    "n": 17
+   },
+   {
+    "w": "ridin",
+    "n": 12
+   },
+   {
+    "w": "paused",
+    "n": 56
+   },
+   {
+    "w": "gestured",
+    "n": 8
+   },
+   {
+    "w": "buzzards",
+    "n": 8
+   },
+   {
+    "w": "cantina",
+    "n": 10
+   },
+   {
+    "w": "hesitated",
+    "n": 25
+   },
+   {
+    "w": "sipped",
+    "n": 8
+   },
+   {
+    "w": "glancing",
+    "n": 16
+   }
+  ],
+  "words_to_know": [
+   {
+    "w": "glanced",
+    "n": 87
+   },
+   {
+    "w": "stallion",
+    "n": 64
+   },
+   {
+    "w": "corral",
+    "n": 59
+   },
+   {
+    "w": "yonder",
+    "n": 26
+   },
+   {
+    "w": "hesitated",
+    "n": 25
+   },
+   {
+    "w": "coolness",
+    "n": 17
+   },
+   {
+    "w": "moccasins",
+    "n": 16
+   },
+   {
+    "w": "glancing",
+    "n": 16
+   },
+   {
+    "w": "squatted",
+    "n": 15
+   },
+   {
+    "w": "mesquite",
+    "n": 15
+   },
+   {
+    "w": "canyons",
+    "n": 15
+   },
+   {
+    "w": "boulders",
+    "n": 15
+   },
+   {
+    "w": "chuckled",
+    "n": 14
+   },
+   {
+    "w": "outlaws",
+    "n": 13
+   },
+   {
+    "w": "coals",
+    "n": 13
+   },
+   {
+    "w": "buckskin",
+    "n": 13
+   },
+   {
+    "w": "sundown",
+    "n": 12
+   },
+   {
+    "w": "ridin",
+    "n": 12
+   },
+   {
+    "w": "rancho",
+    "n": 12
+   },
+   {
+    "w": "hooves",
+    "n": 12
+   },
+   {
+    "w": "puzzled",
+    "n": 11
+   },
+   {
+    "w": "canteen",
+    "n": 11
+   },
+   {
+    "w": "straightened",
+    "n": 10
+   },
+   {
+    "w": "saddled",
+    "n": 10
+   },
+   {
+    "w": "saddlebags",
+    "n": 10
+   },
+   {
+    "w": "mules",
+    "n": 10
+   },
+   {
+    "w": "livin",
+    "n": 10
+   },
+   {
+    "w": "jerked",
+    "n": 10
+   },
+   {
+    "w": "daybreak",
+    "n": 10
+   },
+   {
+    "w": "cantina",
+    "n": 10
+   }
+  ]
+ },
+ "arc": {
+  "points": [
+   -0.893,
+   -0.691,
+   -0.565,
+   -0.45,
+   -0.327,
+   -0.126,
+   0.097,
+   0.268,
+   0.511,
+   0.768,
+   0.865,
+   0.957,
+   0.998,
+   0.974,
+   0.912,
+   0.91,
+   0.912,
+   0.818,
+   0.681,
+   0.622,
+   0.648,
+   0.78,
+   0.981,
+   1.276,
+   1.49,
+   1.618,
+   1.711,
+   1.823,
+   1.923,
+   1.965,
+   1.897,
+   1.776,
+   1.521,
+   1.279,
+   1.204,
+   1.211,
+   1.134,
+   1.013,
+   0.848,
+   0.711,
+   0.617,
+   0.603,
+   0.584,
+   0.464,
+   0.308,
+   0.261,
+   0.243,
+   0.247,
+   0.267,
+   0.213,
+   0.113,
+   0.034,
+   -0.033,
+   -0.075,
+   -0.132,
+   -0.227,
+   -0.264,
+   -0.34,
+   -0.371,
+   -0.372,
+   -0.331,
+   -0.305,
+   -0.317,
+   -0.389,
+   -0.383,
+   -0.448,
+   -0.446,
+   -0.409,
+   -0.38,
+   -0.423,
+   -0.455,
+   -0.473,
+   -0.481,
+   -0.499,
+   -0.491,
+   -0.565,
+   -0.734,
+   -0.892,
+   -1.02,
+   -1.159,
+   -1.298,
+   -1.372,
+   -1.528,
+   -1.743,
+   -1.895,
+   -1.937,
+   -1.967,
+   -1.978,
+   -1.954,
+   -1.863,
+   -1.78,
+   -1.609,
+   -1.32,
+   -1.023,
+   -0.794,
+   -0.581,
+   -0.444,
+   -0.291,
+   -0.168,
+   -0.046
+  ],
+  "chapter_marks": [],
+  "method": "VADER word sentiment on each page's word counts (no text), 100 equal slices, smoothed, z-scored"
+ },
+ "cast": {
+  "nodes": [
+   {
+    "id": "Johannes",
+    "mentions": 202,
+    "first_chapter": 1,
+    "by_chapter": [
+     13,
+     7,
+     6,
+     50,
+     7,
+     13,
+     14,
+     24,
+     39,
+     29
+    ]
+   },
+   {
+    "id": "Jacob",
+    "mentions": 196,
+    "first_chapter": 1,
+    "by_chapter": [
+     15,
+     4,
+     34,
+     17,
+     55,
+     42,
+     14,
+     8,
+     5,
+     2
+    ]
+   },
+   {
+    "id": "Nesselrode",
+    "mentions": 189,
+    "first_chapter": 1,
+    "by_chapter": [
+     28,
+     12,
+     25,
+     39,
+     20,
+     10,
+     19,
+     12,
+     13,
+     11
+    ]
+   },
+   {
+    "id": "Finney",
+    "mentions": 122,
+    "first_chapter": 1,
+    "by_chapter": [
+     33,
+     9,
+     10,
+     20,
+     6,
+     4,
+     8,
+     14,
+     17,
+     1
+    ]
+   },
+   {
+    "id": "Monte",
+    "mentions": 115,
+    "first_chapter": 5,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     0,
+     29,
+     40,
+     30,
+     12,
+     2,
+     2
+    ]
+   },
+   {
+    "id": "Meghan",
+    "mentions": 113,
+    "first_chapter": 4,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     16,
+     4,
+     11,
+     19,
+     16,
+     23,
+     24
+    ]
+   },
+   {
+    "id": "Farley",
+    "mentions": 102,
+    "first_chapter": 1,
+    "by_chapter": [
+     80,
+     15,
+     3,
+     2,
+     1,
+     0,
+     1,
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "id": "Kelso",
+    "mentions": 92,
+    "first_chapter": 1,
+    "by_chapter": [
+     32,
+     6,
+     5,
+     2,
+     18,
+     2,
+     4,
+     3,
+     17,
+     3
+    ]
+   },
+   {
+    "id": "Angeles",
+    "mentions": 91,
+    "first_chapter": 1,
+    "by_chapter": [
+     9,
+     13,
+     23,
+     1,
+     7,
+     8,
+     11,
+     4,
+     4,
+     11
+    ]
+   },
+   {
+    "id": "Los",
+    "mentions": 90,
+    "first_chapter": 1,
+    "by_chapter": [
+     8,
+     13,
+     22,
+     1,
+     7,
+     8,
+     12,
+     4,
+     4,
+     11
+    ]
+   },
+   {
+    "id": "Francisco",
+    "mentions": 90,
+    "first_chapter": 2,
+    "by_chapter": [
+     0,
+     13,
+     15,
+     6,
+     16,
+     26,
+     3,
+     1,
+     0,
+     10
+    ]
+   },
+   {
+    "id": "Fletcher",
+    "mentions": 89,
+    "first_chapter": 1,
+    "by_chapter": [
+     29,
+     14,
+     1,
+     2,
+     9,
+     8,
+     1,
+     0,
+     0,
+     25
+    ]
+   }
+  ],
+  "edges": [
+   {
+    "a": "Angeles",
+    "b": "Los",
+    "w": 73
+   },
+   {
+    "a": "Finney",
+    "b": "Jacob",
+    "w": 49
+   },
+   {
+    "a": "Johannes",
+    "b": "Nesselrode",
+    "w": 48
+   },
+   {
+    "a": "Jacob",
+    "b": "Nesselrode",
+    "w": 40
+   },
+   {
+    "a": "Jacob",
+    "b": "Monte",
+    "w": 39
+   },
+   {
+    "a": "Johannes",
+    "b": "Meghan",
+    "w": 33
+   },
+   {
+    "a": "Kelso",
+    "b": "Nesselrode",
+    "w": 32
+   },
+   {
+    "a": "Finney",
+    "b": "Nesselrode",
+    "w": 30
+   },
+   {
+    "a": "Jacob",
+    "b": "Johannes",
+    "w": 29
+   },
+   {
+    "a": "Angeles",
+    "b": "Nesselrode",
+    "w": 27
+   },
+   {
+    "a": "Los",
+    "b": "Nesselrode",
+    "w": 27
+   },
+   {
+    "a": "Farley",
+    "b": "Finney",
+    "w": 26
+   },
+   {
+    "a": "Francisco",
+    "b": "Jacob",
+    "w": 26
+   },
+   {
+    "a": "Jacob",
+    "b": "Kelso",
+    "w": 25
+   },
+   {
+    "a": "Fletcher",
+    "b": "Nesselrode",
+    "w": 24
+   },
+   {
+    "a": "Finney",
+    "b": "Kelso",
+    "w": 23
+   },
+   {
+    "a": "Johannes",
+    "b": "Kelso",
+    "w": 23
+   },
+   {
+    "a": "Farley",
+    "b": "Kelso",
+    "w": 22
+   },
+   {
+    "a": "Angeles",
+    "b": "Jacob",
+    "w": 22
+   },
+   {
+    "a": "Jacob",
+    "b": "Los",
+    "w": 22
+   },
+   {
+    "a": "Farley",
+    "b": "Nesselrode",
+    "w": 20
+   },
+   {
+    "a": "Finney",
+    "b": "Johannes",
+    "w": 20
+   },
+   {
+    "a": "Jacob",
+    "b": "Meghan",
+    "w": 20
+   },
+   {
+    "a": "Farley",
+    "b": "Fletcher",
+    "w": 19
+   },
+   {
+    "a": "Angeles",
+    "b": "Francisco",
+    "w": 18
+   },
+   {
+    "a": "Francisco",
+    "b": "Los",
+    "w": 18
+   },
+   {
+    "a": "Meghan",
+    "b": "Nesselrode",
+    "w": 18
+   },
+   {
+    "a": "Fletcher",
+    "b": "Johannes",
+    "w": 17
+   },
+   {
+    "a": "Farley",
+    "b": "Jacob",
+    "w": 16
+   },
+   {
+    "a": "Francisco",
+    "b": "Nesselrode",
+    "w": 14
+   },
+   {
+    "a": "Francisco",
+    "b": "Monte",
+    "w": 14
+   },
+   {
+    "a": "Angeles",
+    "b": "Johannes",
+    "w": 13
+   },
+   {
+    "a": "Johannes",
+    "b": "Los",
+    "w": 13
+   },
+   {
+    "a": "Finney",
+    "b": "Monte",
+    "w": 13
+   },
+   {
+    "a": "Fletcher",
+    "b": "Jacob",
+    "w": 12
+   },
+   {
+    "a": "Angeles",
+    "b": "Finney",
+    "w": 12
+   },
+   {
+    "a": "Finney",
+    "b": "Los",
+    "w": 12
+   },
+   {
+    "a": "Francisco",
+    "b": "Meghan",
+    "w": 12
+   },
+   {
+    "a": "Farley",
+    "b": "Johannes",
+    "w": 11
+   },
+   {
+    "a": "Angeles",
+    "b": "Farley",
+    "w": 11
+   },
+   {
+    "a": "Farley",
+    "b": "Los",
+    "w": 11
+   },
+   {
+    "a": "Angeles",
+    "b": "Fletcher",
+    "w": 11
+   },
+   {
+    "a": "Fletcher",
+    "b": "Los",
+    "w": 11
+   },
+   {
+    "a": "Finney",
+    "b": "Fletcher",
+    "w": 11
+   },
+   {
+    "a": "Francisco",
+    "b": "Johannes",
+    "w": 11
+   },
+   {
+    "a": "Finney",
+    "b": "Meghan",
+    "w": 11
+   },
+   {
+    "a": "Angeles",
+    "b": "Monte",
+    "w": 11
+   },
+   {
+    "a": "Los",
+    "b": "Monte",
+    "w": 11
+   },
+   {
+    "a": "Fletcher",
+    "b": "Kelso",
+    "w": 10
+   },
+   {
+    "a": "Monte",
+    "b": "Nesselrode",
+    "w": 10
+   },
+   {
+    "a": "Johannes",
+    "b": "Monte",
+    "w": 10
+   },
+   {
+    "a": "Fletcher",
+    "b": "Francisco",
+    "w": 9
+   },
+   {
+    "a": "Angeles",
+    "b": "Meghan",
+    "w": 9
+   },
+   {
+    "a": "Los",
+    "b": "Meghan",
+    "w": 9
+   },
+   {
+    "a": "Meghan",
+    "b": "Monte",
+    "w": 9
+   },
+   {
+    "a": "Finney",
+    "b": "Francisco",
+    "w": 7
+   },
+   {
+    "a": "Fletcher",
+    "b": "Meghan",
+    "w": 7
+   },
+   {
+    "a": "Kelso",
+    "b": "Meghan",
+    "w": 7
+   },
+   {
+    "a": "Angeles",
+    "b": "Kelso",
+    "w": 5
+   },
+   {
+    "a": "Kelso",
+    "b": "Los",
+    "w": 5
+   },
+   {
+    "a": "Fletcher",
+    "b": "Monte",
+    "w": 5
+   },
+   {
+    "a": "Kelso",
+    "b": "Monte",
+    "w": 5
+   }
+  ],
+  "slices": 10,
+  "method": "The most-named proper nouns in HathiTrust's per-page word counts (can include places). Two are linked when named on the same page 3+ times. Columns are tenths of the book."
+ }
+}

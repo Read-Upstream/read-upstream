@@ -1,0 +1,856 @@
+{
+ "slug": "ballet-shoes",
+ "source": {
+  "name": "HathiTrust",
+  "id": "uva.x001610883",
+  "title": "Ballet shoes",
+  "url": "https://babel.hathitrust.org/cgi/pt?id=uva.x001610883",
+  "edition": "1937"
+ },
+ "method": "word-counts",
+ "auto": true,
+ "role": "page",
+ "label": null,
+ "words": 60949,
+ "sentences": 4748,
+ "pages": 296,
+ "hours_silent": 4.1,
+ "hours_aloud": 6.8,
+ "difficulty": {
+  "fk_grade": 4.7,
+  "words_per_sentence": 12.8,
+  "median_sentence": null,
+  "long_sentence_share": null,
+  "syllables_per_word": 1.3
+ },
+ "dialogue_share": null,
+ "generated": "2026-12-10",
+ "vocabulary": {
+  "unique_words": 4217,
+  "ttr_1000": 0.37,
+  "rare_share": 0.0304,
+  "distinctive": [
+   {
+    "w": "curtsied",
+    "n": 8
+   },
+   {
+    "w": "curtsy",
+    "n": 9
+   },
+   {
+    "w": "footlights",
+    "n": 9
+   },
+   {
+    "w": "frocks",
+    "n": 12
+   },
+   {
+    "w": "shillings",
+    "n": 65
+   },
+   {
+    "w": "frock",
+    "n": 32
+   },
+   {
+    "w": "boarders",
+    "n": 22
+   },
+   {
+    "w": "necklaces",
+    "n": 19
+   },
+   {
+    "w": "patted",
+    "n": 8
+   },
+   {
+    "w": "rehearsals",
+    "n": 29
+   },
+   {
+    "w": "knickers",
+    "n": 9
+   },
+   {
+    "w": "nodded",
+    "n": 25
+   },
+   {
+    "w": "pantomime",
+    "n": 8
+   },
+   {
+    "w": "nurseries",
+    "n": 8
+   },
+   {
+    "w": "matron",
+    "n": 8
+   },
+   {
+    "w": "fairies",
+    "n": 14
+   },
+   {
+    "w": "whispered",
+    "n": 17
+   },
+   {
+    "w": "sighed",
+    "n": 8
+   },
+   {
+    "w": "ballet",
+    "n": 47
+   },
+   {
+    "w": "leaned",
+    "n": 13
+   },
+   {
+    "w": "puzzled",
+    "n": 9
+   },
+   {
+    "w": "rehearsal",
+    "n": 21
+   },
+   {
+    "w": "fetched",
+    "n": 9
+   },
+   {
+    "w": "stalls",
+    "n": 13
+   }
+  ],
+  "words_to_know": [
+   {
+    "w": "shillings",
+    "n": 65
+   },
+   {
+    "w": "frock",
+    "n": 32
+   },
+   {
+    "w": "boarders",
+    "n": 22
+   },
+   {
+    "w": "necklaces",
+    "n": 19
+   },
+   {
+    "w": "frocks",
+    "n": 12
+   },
+   {
+    "w": "puzzled",
+    "n": 9
+   },
+   {
+    "w": "knickers",
+    "n": 9
+   },
+   {
+    "w": "footlights",
+    "n": 9
+   },
+   {
+    "w": "curtsy",
+    "n": 9
+   },
+   {
+    "w": "sighed",
+    "n": 8
+   },
+   {
+    "w": "patted",
+    "n": 8
+   },
+   {
+    "w": "pantomime",
+    "n": 8
+   },
+   {
+    "w": "nurseries",
+    "n": 8
+   },
+   {
+    "w": "matron",
+    "n": 8
+   },
+   {
+    "w": "recite",
+    "n": 7
+   },
+   {
+    "w": "handkerchief",
+    "n": 7
+   },
+   {
+    "w": "frills",
+    "n": 7
+   },
+   {
+    "w": "afternoons",
+    "n": 7
+   },
+   {
+    "w": "vowing",
+    "n": 6
+   },
+   {
+    "w": "tights",
+    "n": 6
+   },
+   {
+    "w": "overalls",
+    "n": 6
+   },
+   {
+    "w": "loathed",
+    "n": 6
+   },
+   {
+    "w": "inflection",
+    "n": 6
+   },
+   {
+    "w": "aeroplanes",
+    "n": 6
+   },
+   {
+    "w": "troupe",
+    "n": 5
+   },
+   {
+    "w": "toffee",
+    "n": 5
+   },
+   {
+    "w": "shabby",
+    "n": 5
+   },
+   {
+    "w": "phonograph",
+    "n": 5
+   },
+   {
+    "w": "insides",
+    "n": 5
+   },
+   {
+    "w": "gasped",
+    "n": 5
+   }
+  ]
+ },
+ "arc": {
+  "points": [
+   -0.849,
+   -0.735,
+   -0.53,
+   -0.319,
+   -0.055,
+   0.263,
+   0.628,
+   0.999,
+   1.372,
+   1.585,
+   1.838,
+   1.975,
+   2.107,
+   2.032,
+   2.014,
+   1.937,
+   1.867,
+   1.822,
+   1.798,
+   1.69,
+   1.595,
+   1.416,
+   1.422,
+   1.402,
+   1.349,
+   1.208,
+   0.967,
+   0.705,
+   0.477,
+   0.268,
+   0.097,
+   -0.162,
+   -0.399,
+   -0.586,
+   -0.7,
+   -0.778,
+   -0.748,
+   -0.641,
+   -0.553,
+   -0.457,
+   -0.342,
+   -0.267,
+   -0.158,
+   -0.112,
+   -0.017,
+   0.124,
+   0.212,
+   0.275,
+   0.204,
+   0.002,
+   -0.146,
+   -0.295,
+   -0.391,
+   -0.477,
+   -0.743,
+   -0.967,
+   -1.126,
+   -1.057,
+   -0.781,
+   -0.574,
+   -0.404,
+   -0.246,
+   -0.139,
+   0.092,
+   0.252,
+   0.372,
+   0.346,
+   0.208,
+   0.121,
+   0.027,
+   -0.002,
+   -0.014,
+   -0.13,
+   -0.278,
+   -0.445,
+   -0.53,
+   -0.556,
+   -0.611,
+   -0.749,
+   -1.021,
+   -1.263,
+   -1.445,
+   -1.46,
+   -1.551,
+   -1.682,
+   -1.832,
+   -1.908,
+   -1.784,
+   -1.558,
+   -1.4,
+   -1.182,
+   -1.067,
+   -0.733,
+   -0.384,
+   -0.06,
+   0.232,
+   0.332,
+   0.421,
+   0.594,
+   0.746
+  ],
+  "chapter_marks": [],
+  "method": "VADER word sentiment on each page's word counts (no text), 100 equal slices, smoothed, z-scored"
+ },
+ "cast": {
+  "nodes": [
+   {
+    "id": "Pauline",
+    "mentions": 676,
+    "first_chapter": 1,
+    "by_chapter": [
+     51,
+     58,
+     44,
+     45,
+     82,
+     113,
+     65,
+     87,
+     52,
+     79
+    ]
+   },
+   {
+    "id": "Petrova",
+    "mentions": 454,
+    "first_chapter": 1,
+    "by_chapter": [
+     53,
+     41,
+     54,
+     50,
+     20,
+     13,
+     66,
+     71,
+     36,
+     50
+    ]
+   },
+   {
+    "id": "Nana",
+    "mentions": 317,
+    "first_chapter": 1,
+    "by_chapter": [
+     65,
+     23,
+     39,
+     14,
+     29,
+     44,
+     31,
+     33,
+     15,
+     24
+    ]
+   },
+   {
+    "id": "Posy",
+    "mentions": 312,
+    "first_chapter": 1,
+    "by_chapter": [
+     42,
+     37,
+     40,
+     22,
+     20,
+     15,
+     19,
+     27,
+     7,
+     83
+    ]
+   },
+   {
+    "id": "Sylvia",
+    "mentions": 258,
+    "first_chapter": 1,
+    "by_chapter": [
+     58,
+     39,
+     23,
+     1,
+     9,
+     33,
+     16,
+     21,
+     36,
+     22
+    ]
+   },
+   {
+    "id": "Mytyl",
+    "mentions": 88,
+    "first_chapter": 4,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     87,
+     1,
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "id": "Academy",
+    "mentions": 72,
+    "first_chapter": 1,
+    "by_chapter": [
+     3,
+     6,
+     15,
+     2,
+     5,
+     10,
+     9,
+     5,
+     4,
+     13
+    ]
+   },
+   {
+    "id": "Simpson",
+    "mentions": 70,
+    "first_chapter": 1,
+    "by_chapter": [
+     8,
+     3,
+     16,
+     6,
+     8,
+     3,
+     12,
+     2,
+     7,
+     5
+    ]
+   },
+   {
+    "id": "Winifred",
+    "mentions": 69,
+    "first_chapter": 3,
+    "by_chapter": [
+     0,
+     0,
+     2,
+     0,
+     23,
+     37,
+     7,
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "id": "Theo",
+    "mentions": 66,
+    "first_chapter": 1,
+    "by_chapter": [
+     5,
+     17,
+     8,
+     6,
+     0,
+     0,
+     4,
+     7,
+     2,
+     17
+    ]
+   },
+   {
+    "id": "Jakes",
+    "mentions": 62,
+    "first_chapter": 2,
+    "by_chapter": [
+     0,
+     31,
+     1,
+     5,
+     2,
+     4,
+     4,
+     8,
+     5,
+     2
+    ]
+   },
+   {
+    "id": "Garnie",
+    "mentions": 45,
+    "first_chapter": 1,
+    "by_chapter": [
+     12,
+     4,
+     3,
+     0,
+     2,
+     2,
+     4,
+     4,
+     4,
+     10
+    ]
+   }
+  ],
+  "edges": [
+   {
+    "a": "Pauline",
+    "b": "Petrova",
+    "w": 163
+   },
+   {
+    "a": "Nana",
+    "b": "Pauline",
+    "w": 129
+   },
+   {
+    "a": "Pauline",
+    "b": "Posy",
+    "w": 117
+   },
+   {
+    "a": "Petrova",
+    "b": "Posy",
+    "w": 114
+   },
+   {
+    "a": "Nana",
+    "b": "Petrova",
+    "w": 103
+   },
+   {
+    "a": "Pauline",
+    "b": "Sylvia",
+    "w": 99
+   },
+   {
+    "a": "Petrova",
+    "b": "Sylvia",
+    "w": 80
+   },
+   {
+    "a": "Nana",
+    "b": "Sylvia",
+    "w": 77
+   },
+   {
+    "a": "Nana",
+    "b": "Posy",
+    "w": 77
+   },
+   {
+    "a": "Posy",
+    "b": "Sylvia",
+    "w": 62
+   },
+   {
+    "a": "Academy",
+    "b": "Pauline",
+    "w": 48
+   },
+   {
+    "a": "Petrova",
+    "b": "Simpson",
+    "w": 39
+   },
+   {
+    "a": "Academy",
+    "b": "Petrova",
+    "w": 35
+   },
+   {
+    "a": "Pauline",
+    "b": "Simpson",
+    "w": 35
+   },
+   {
+    "a": "Jakes",
+    "b": "Pauline",
+    "w": 32
+   },
+   {
+    "a": "Academy",
+    "b": "Sylvia",
+    "w": 32
+   },
+   {
+    "a": "Pauline",
+    "b": "Theo",
+    "w": 31
+   },
+   {
+    "a": "Garnie",
+    "b": "Petrova",
+    "w": 30
+   },
+   {
+    "a": "Nana",
+    "b": "Simpson",
+    "w": 30
+   },
+   {
+    "a": "Petrova",
+    "b": "Theo",
+    "w": 29
+   },
+   {
+    "a": "Jakes",
+    "b": "Petrova",
+    "w": 29
+   },
+   {
+    "a": "Academy",
+    "b": "Nana",
+    "w": 28
+   },
+   {
+    "a": "Garnie",
+    "b": "Pauline",
+    "w": 27
+   },
+   {
+    "a": "Academy",
+    "b": "Posy",
+    "w": 26
+   },
+   {
+    "a": "Posy",
+    "b": "Theo",
+    "w": 26
+   },
+   {
+    "a": "Sylvia",
+    "b": "Theo",
+    "w": 26
+   },
+   {
+    "a": "Pauline",
+    "b": "Winifred",
+    "w": 25
+   },
+   {
+    "a": "Garnie",
+    "b": "Posy",
+    "w": 24
+   },
+   {
+    "a": "Simpson",
+    "b": "Sylvia",
+    "w": 24
+   },
+   {
+    "a": "Nana",
+    "b": "Theo",
+    "w": 20
+   },
+   {
+    "a": "Jakes",
+    "b": "Sylvia",
+    "w": 20
+   },
+   {
+    "a": "Posy",
+    "b": "Simpson",
+    "w": 19
+   },
+   {
+    "a": "Academy",
+    "b": "Theo",
+    "w": 19
+   },
+   {
+    "a": "Garnie",
+    "b": "Sylvia",
+    "w": 17
+   },
+   {
+    "a": "Garnie",
+    "b": "Nana",
+    "w": 16
+   },
+   {
+    "a": "Jakes",
+    "b": "Posy",
+    "w": 16
+   },
+   {
+    "a": "Nana",
+    "b": "Winifred",
+    "w": 15
+   },
+   {
+    "a": "Jakes",
+    "b": "Nana",
+    "w": 14
+   },
+   {
+    "a": "Simpson",
+    "b": "Theo",
+    "w": 14
+   },
+   {
+    "a": "Mytyl",
+    "b": "Pauline",
+    "w": 12
+   },
+   {
+    "a": "Mytyl",
+    "b": "Petrova",
+    "w": 12
+   },
+   {
+    "a": "Academy",
+    "b": "Simpson",
+    "w": 11
+   },
+   {
+    "a": "Academy",
+    "b": "Jakes",
+    "w": 8
+   },
+   {
+    "a": "Petrova",
+    "b": "Winifred",
+    "w": 8
+   },
+   {
+    "a": "Sylvia",
+    "b": "Winifred",
+    "w": 7
+   },
+   {
+    "a": "Mytyl",
+    "b": "Posy",
+    "w": 6
+   },
+   {
+    "a": "Garnie",
+    "b": "Simpson",
+    "w": 5
+   },
+   {
+    "a": "Garnie",
+    "b": "Theo",
+    "w": 5
+   },
+   {
+    "a": "Posy",
+    "b": "Winifred",
+    "w": 5
+   },
+   {
+    "a": "Mytyl",
+    "b": "Nana",
+    "w": 5
+   },
+   {
+    "a": "Academy",
+    "b": "Garnie",
+    "w": 4
+   },
+   {
+    "a": "Garnie",
+    "b": "Jakes",
+    "w": 4
+   },
+   {
+    "a": "Jakes",
+    "b": "Theo",
+    "w": 4
+   },
+   {
+    "a": "Academy",
+    "b": "Winifred",
+    "w": 4
+   },
+   {
+    "a": "Mytyl",
+    "b": "Theo",
+    "w": 3
+   },
+   {
+    "a": "Jakes",
+    "b": "Mytyl",
+    "w": 3
+   },
+   {
+    "a": "Jakes",
+    "b": "Simpson",
+    "w": 3
+   }
+  ],
+  "slices": 10,
+  "method": "The most-named proper nouns in HathiTrust's per-page word counts (can include places). Two are linked when named on the same page 3+ times. Columns are tenths of the book."
+ }
+}

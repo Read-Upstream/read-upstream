@@ -1,0 +1,836 @@
+{
+ "slug": "the-electric-kool-aid-acid-test",
+ "source": {
+  "name": "HathiTrust",
+  "id": "uc1.31210013100860",
+  "title": "The electric kool-aid acid test /",
+  "url": "https://babel.hathitrust.org/cgi/pt?id=uc1.31210013100860",
+  "edition": "1968"
+ },
+ "method": "word-counts",
+ "auto": true,
+ "role": "page",
+ "label": null,
+ "words": 136445,
+ "sentences": 7616,
+ "pages": 430,
+ "hours_silent": 9.1,
+ "hours_aloud": 15.2,
+ "difficulty": {
+  "fk_grade": 7.7,
+  "words_per_sentence": 17.9,
+  "median_sentence": null,
+  "long_sentence_share": null,
+  "syllables_per_word": 1.38
+ },
+ "dialogue_share": null,
+ "generated": "2026-12-10",
+ "vocabulary": {
+  "unique_words": 12625,
+  "ttr_1000": 0.437,
+  "rare_share": 0.056,
+  "distinctive": [
+   {
+    "w": "crewcut",
+    "n": 9
+   },
+   {
+    "w": "thees",
+    "n": 13
+   },
+   {
+    "w": "focking",
+    "n": 8
+   },
+   {
+    "w": "zonked",
+    "n": 24
+   },
+   {
+    "w": "huaraches",
+    "n": 8
+   },
+   {
+    "w": "liva",
+    "n": 8
+   },
+   {
+    "w": "grok",
+    "n": 11
+   },
+   {
+    "w": "backhouse",
+    "n": 14
+   },
+   {
+    "w": "synched",
+    "n": 17
+   },
+   {
+    "w": "mandalas",
+    "n": 8
+   },
+   {
+    "w": "freakout",
+    "n": 12
+   },
+   {
+    "w": "coveralls",
+    "n": 13
+   },
+   {
+    "w": "shuck",
+    "n": 16
+   },
+   {
+    "w": "ricocheting",
+    "n": 8
+   },
+   {
+    "w": "synch",
+    "n": 22
+   },
+   {
+    "w": "hassling",
+    "n": 9
+   },
+   {
+    "w": "redwoods",
+    "n": 23
+   },
+   {
+    "w": "kairos",
+    "n": 9
+   },
+   {
+    "w": "buckskin",
+    "n": 11
+   },
+   {
+    "w": "grooving",
+    "n": 16
+   },
+   {
+    "w": "multitudes",
+    "n": 28
+   },
+   {
+    "w": "tions",
+    "n": 9
+   },
+   {
+    "w": "hulking",
+    "n": 15
+   },
+   {
+    "w": "rocketing",
+    "n": 13
+   }
+  ],
+  "words_to_know": [
+   {
+    "w": "rapping",
+    "n": 41
+   },
+   {
+    "w": "microphones",
+    "n": 33
+   },
+   {
+    "w": "multitudes",
+    "n": 28
+   },
+   {
+    "w": "crazies",
+    "n": 27
+   },
+   {
+    "w": "redwoods",
+    "n": 23
+   },
+   {
+    "w": "synch",
+    "n": 22
+   },
+   {
+    "w": "clump",
+    "n": 22
+   },
+   {
+    "w": "redwood",
+    "n": 21
+   },
+   {
+    "w": "flapping",
+    "n": 21
+   },
+   {
+    "w": "crazed",
+    "n": 21
+   },
+   {
+    "w": "teeny",
+    "n": 20
+   },
+   {
+    "w": "strobe",
+    "n": 19
+   },
+   {
+    "w": "synched",
+    "n": 17
+   },
+   {
+    "w": "lurid",
+    "n": 17
+   },
+   {
+    "w": "spades",
+    "n": 16
+   },
+   {
+    "w": "shuck",
+    "n": 16
+   },
+   {
+    "w": "grooving",
+    "n": 16
+   },
+   {
+    "w": "buzzard",
+    "n": 16
+   },
+   {
+    "w": "projectors",
+    "n": 15
+   },
+   {
+    "w": "hulking",
+    "n": 15
+   },
+   {
+    "w": "debacle",
+    "n": 15
+   },
+   {
+    "w": "wailing",
+    "n": 14
+   },
+   {
+    "w": "revved",
+    "n": 14
+   },
+   {
+    "w": "grinning",
+    "n": 14
+   },
+   {
+    "w": "bummer",
+    "n": 14
+   },
+   {
+    "w": "backhouse",
+    "n": 14
+   },
+   {
+    "w": "rocketing",
+    "n": 13
+   },
+   {
+    "w": "nighttime",
+    "n": 13
+   },
+   {
+    "w": "glistening",
+    "n": 13
+   },
+   {
+    "w": "coveralls",
+    "n": 13
+   }
+  ]
+ },
+ "arc": {
+  "points": [
+   0.182,
+   0.307,
+   0.363,
+   0.404,
+   0.482,
+   0.653,
+   0.879,
+   1.128,
+   1.354,
+   1.466,
+   1.536,
+   1.638,
+   1.707,
+   1.721,
+   1.657,
+   1.494,
+   1.254,
+   1.045,
+   0.914,
+   0.754,
+   0.58,
+   0.443,
+   0.322,
+   0.268,
+   0.348,
+   0.492,
+   0.633,
+   0.754,
+   0.893,
+   1.093,
+   1.314,
+   1.47,
+   1.511,
+   1.401,
+   1.153,
+   0.827,
+   0.451,
+   0.142,
+   -0.229,
+   -0.671,
+   -0.997,
+   -1.262,
+   -1.475,
+   -1.55,
+   -1.548,
+   -1.503,
+   -1.569,
+   -1.667,
+   -1.639,
+   -1.663,
+   -1.649,
+   -1.588,
+   -1.559,
+   -1.527,
+   -1.422,
+   -1.138,
+   -0.846,
+   -0.631,
+   -0.407,
+   -0.194,
+   0.071,
+   0.406,
+   0.687,
+   0.902,
+   0.931,
+   1.042,
+   1.057,
+   0.963,
+   0.782,
+   0.471,
+   0.116,
+   -0.205,
+   -0.519,
+   -0.706,
+   -0.96,
+   -1.1,
+   -1.112,
+   -0.949,
+   -0.702,
+   -0.561,
+   -0.353,
+   -0.177,
+   -0.064,
+   0.054,
+   0.171,
+   0.262,
+   0.206,
+   0.064,
+   -0.032,
+   -0.235,
+   -0.429,
+   -0.563,
+   -0.686,
+   -0.803,
+   -0.944,
+   -1.054,
+   -1.105,
+   -1.126,
+   -1.089,
+   -1.012
+  ],
+  "chapter_marks": [],
+  "method": "VADER word sentiment on each page's word counts (no text), 100 equal slices, smoothed, z-scored"
+ },
+ "cast": {
+  "nodes": [
+   {
+    "id": "Kesey",
+    "mentions": 907,
+    "first_chapter": 1,
+    "by_chapter": [
+     82,
+     96,
+     94,
+     80,
+     116,
+     88,
+     61,
+     86,
+     87,
+     117
+    ]
+   },
+   {
+    "id": "Babbs",
+    "mentions": 233,
+    "first_chapter": 1,
+    "by_chapter": [
+     5,
+     35,
+     31,
+     15,
+     8,
+     24,
+     51,
+     18,
+     21,
+     25
+    ]
+   },
+   {
+    "id": "San",
+    "mentions": 161,
+    "first_chapter": 1,
+    "by_chapter": [
+     25,
+     4,
+     6,
+     13,
+     11,
+     8,
+     35,
+     16,
+     32,
+     11
+    ]
+   },
+   {
+    "id": "Sandy",
+    "mentions": 159,
+    "first_chapter": 2,
+    "by_chapter": [
+     0,
+     21,
+     96,
+     6,
+     11,
+     2,
+     0,
+     1,
+     20,
+     2
+    ]
+   },
+   {
+    "id": "Cassady",
+    "mentions": 154,
+    "first_chapter": 1,
+    "by_chapter": [
+     12,
+     19,
+     25,
+     26,
+     4,
+     5,
+     11,
+     12,
+     7,
+     33
+    ]
+   },
+   {
+    "id": "Francisco",
+    "mentions": 102,
+    "first_chapter": 1,
+    "by_chapter": [
+     19,
+     1,
+     0,
+     7,
+     10,
+     4,
+     25,
+     3,
+     24,
+     9
+    ]
+   },
+   {
+    "id": "Mexico",
+    "mentions": 88,
+    "first_chapter": 1,
+    "by_chapter": [
+     14,
+     0,
+     1,
+     1,
+     0,
+     1,
+     6,
+     36,
+     23,
+     6
+    ]
+   },
+   {
+    "id": "Hagen",
+    "mentions": 82,
+    "first_chapter": 2,
+    "by_chapter": [
+     0,
+     26,
+     13,
+     7,
+     0,
+     3,
+     7,
+     15,
+     7,
+     4
+    ]
+   },
+   {
+    "id": "Norman",
+    "mentions": 77,
+    "first_chapter": 2,
+    "by_chapter": [
+     0,
+     1,
+     0,
+     26,
+     14,
+     10,
+     23,
+     1,
+     0,
+     2
+    ]
+   },
+   {
+    "id": "California",
+    "mentions": 64,
+    "first_chapter": 1,
+    "by_chapter": [
+     5,
+     7,
+     2,
+     3,
+     11,
+     8,
+     2,
+     12,
+     6,
+     8
+    ]
+   },
+   {
+    "id": "Lane",
+    "mentions": 61,
+    "first_chapter": 1,
+    "by_chapter": [
+     16,
+     37,
+     1,
+     0,
+     1,
+     2,
+     0,
+     1,
+     1,
+     2
+    ]
+   },
+   {
+    "id": "University",
+    "mentions": 57,
+    "first_chapter": 1,
+    "by_chapter": [
+     31,
+     1,
+     0,
+     0,
+     1,
+     4,
+     0,
+     0,
+     1,
+     19
+    ]
+   }
+  ],
+  "edges": [
+   {
+    "a": "Babbs",
+    "b": "Kesey",
+    "w": 93
+   },
+   {
+    "a": "Kesey",
+    "b": "San",
+    "w": 71
+   },
+   {
+    "a": "Francisco",
+    "b": "San",
+    "w": 70
+   },
+   {
+    "a": "Cassady",
+    "b": "Kesey",
+    "w": 59
+   },
+   {
+    "a": "Francisco",
+    "b": "Kesey",
+    "w": 55
+   },
+   {
+    "a": "California",
+    "b": "Kesey",
+    "w": 44
+   },
+   {
+    "a": "Kesey",
+    "b": "Mexico",
+    "w": 43
+   },
+   {
+    "a": "Hagen",
+    "b": "Kesey",
+    "w": 42
+   },
+   {
+    "a": "Kesey",
+    "b": "Sandy",
+    "w": 41
+   },
+   {
+    "a": "Babbs",
+    "b": "Cassady",
+    "w": 34
+   },
+   {
+    "a": "Babbs",
+    "b": "Hagen",
+    "w": 33
+   },
+   {
+    "a": "Kesey",
+    "b": "Norman",
+    "w": 26
+   },
+   {
+    "a": "California",
+    "b": "San",
+    "w": 25
+   },
+   {
+    "a": "Kesey",
+    "b": "Lane",
+    "w": 25
+   },
+   {
+    "a": "Babbs",
+    "b": "San",
+    "w": 24
+   },
+   {
+    "a": "Mexico",
+    "b": "San",
+    "w": 23
+   },
+   {
+    "a": "Babbs",
+    "b": "Sandy",
+    "w": 22
+   },
+   {
+    "a": "California",
+    "b": "Francisco",
+    "w": 17
+   },
+   {
+    "a": "Babbs",
+    "b": "Francisco",
+    "w": 17
+   },
+   {
+    "a": "Cassady",
+    "b": "Hagen",
+    "w": 17
+   },
+   {
+    "a": "Francisco",
+    "b": "Mexico",
+    "w": 16
+   },
+   {
+    "a": "Cassady",
+    "b": "San",
+    "w": 16
+   },
+   {
+    "a": "Cassady",
+    "b": "Sandy",
+    "w": 15
+   },
+   {
+    "a": "Babbs",
+    "b": "Norman",
+    "w": 15
+   },
+   {
+    "a": "Hagen",
+    "b": "Sandy",
+    "w": 14
+   },
+   {
+    "a": "Babbs",
+    "b": "Mexico",
+    "w": 14
+   },
+   {
+    "a": "Babbs",
+    "b": "California",
+    "w": 13
+   },
+   {
+    "a": "California",
+    "b": "Mexico",
+    "w": 12
+   },
+   {
+    "a": "Cassady",
+    "b": "Francisco",
+    "w": 12
+   },
+   {
+    "a": "Hagen",
+    "b": "San",
+    "w": 10
+   },
+   {
+    "a": "San",
+    "b": "Sandy",
+    "w": 9
+   },
+   {
+    "a": "Norman",
+    "b": "San",
+    "w": 9
+   },
+   {
+    "a": "Hagen",
+    "b": "Mexico",
+    "w": 9
+   },
+   {
+    "a": "California",
+    "b": "Cassady",
+    "w": 8
+   },
+   {
+    "a": "Hagen",
+    "b": "Norman",
+    "w": 8
+   },
+   {
+    "a": "Francisco",
+    "b": "Hagen",
+    "w": 8
+   },
+   {
+    "a": "Cassady",
+    "b": "Mexico",
+    "w": 7
+   },
+   {
+    "a": "Francisco",
+    "b": "Sandy",
+    "w": 7
+   },
+   {
+    "a": "Francisco",
+    "b": "Norman",
+    "w": 7
+   },
+   {
+    "a": "California",
+    "b": "Lane",
+    "w": 6
+   },
+   {
+    "a": "California",
+    "b": "Sandy",
+    "w": 6
+   },
+   {
+    "a": "Kesey",
+    "b": "University",
+    "w": 5
+   },
+   {
+    "a": "Cassady",
+    "b": "Lane",
+    "w": 5
+   },
+   {
+    "a": "Norman",
+    "b": "Sandy",
+    "w": 5
+   },
+   {
+    "a": "Cassady",
+    "b": "Norman",
+    "w": 5
+   },
+   {
+    "a": "California",
+    "b": "University",
+    "w": 5
+   },
+   {
+    "a": "Mexico",
+    "b": "Sandy",
+    "w": 5
+   },
+   {
+    "a": "Lane",
+    "b": "Sandy",
+    "w": 4
+   },
+   {
+    "a": "Lane",
+    "b": "University",
+    "w": 3
+   },
+   {
+    "a": "Babbs",
+    "b": "Lane",
+    "w": 3
+   },
+   {
+    "a": "Hagen",
+    "b": "Lane",
+    "w": 3
+   },
+   {
+    "a": "California",
+    "b": "Hagen",
+    "w": 3
+   },
+   {
+    "a": "California",
+    "b": "Norman",
+    "w": 3
+   }
+  ],
+  "slices": 10,
+  "method": "The most-named proper nouns in HathiTrust's per-page word counts (can include places). Two are linked when named on the same page 3+ times. Columns are tenths of the book."
+ }
+}

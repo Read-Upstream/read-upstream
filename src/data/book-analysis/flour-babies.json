@@ -1,0 +1,841 @@
+{
+ "slug": "flour-babies",
+ "source": {
+  "name": "HathiTrust",
+  "id": "inu.30000106601234",
+  "title": "Flour babies /",
+  "url": "https://babel.hathitrust.org/cgi/pt?id=inu.30000106601234",
+  "edition": "1994"
+ },
+ "method": "word-counts",
+ "auto": true,
+ "role": "page",
+ "label": null,
+ "words": 39494,
+ "sentences": 3815,
+ "pages": 162,
+ "hours_silent": 2.6,
+ "hours_aloud": 4.4,
+ "difficulty": {
+  "fk_grade": 4.1,
+  "words_per_sentence": 10.4,
+  "median_sentence": null,
+  "long_sentence_share": null,
+  "syllables_per_word": 1.32
+ },
+ "dialogue_share": null,
+ "generated": "2026-12-10",
+ "vocabulary": {
+  "unique_words": 4763,
+  "ttr_1000": 0.43,
+  "rare_share": 0.0357,
+  "distinctive": [
+   {
+    "w": "staffroom",
+    "n": 14
+   },
+   {
+    "w": "snoopers",
+    "n": 10
+   },
+   {
+    "w": "flour",
+    "n": 283
+   },
+   {
+    "w": "pram",
+    "n": 10
+   },
+   {
+    "w": "booting",
+    "n": 8
+   },
+   {
+    "w": "whistling",
+    "n": 17
+   },
+   {
+    "w": "glanced",
+    "n": 15
+   },
+   {
+    "w": "sacking",
+    "n": 8
+   },
+   {
+    "w": "corridor",
+    "n": 35
+   },
+   {
+    "w": "stared",
+    "n": 17
+   },
+   {
+    "w": "bonnet",
+    "n": 9
+   },
+   {
+    "w": "leaned",
+    "n": 9
+   },
+   {
+    "w": "exploding",
+    "n": 11
+   },
+   {
+    "w": "babies",
+    "n": 84
+   },
+   {
+    "w": "rang",
+    "n": 13
+   },
+   {
+    "w": "desk",
+    "n": 59
+   },
+   {
+    "w": "glorious",
+    "n": 24
+   },
+   {
+    "w": "detention",
+    "n": 17
+   },
+   {
+    "w": "sack",
+    "n": 15
+   },
+   {
+    "w": "classroom",
+    "n": 19
+   },
+   {
+    "w": "lifted",
+    "n": 15
+   },
+   {
+    "w": "canal",
+    "n": 19
+   },
+   {
+    "w": "baby",
+    "n": 197
+   },
+   {
+    "w": "cheer",
+    "n": 12
+   }
+  ],
+  "words_to_know": [
+   {
+    "w": "whistling",
+    "n": 17
+   },
+   {
+    "w": "glanced",
+    "n": 15
+   },
+   {
+    "w": "sacking",
+    "n": 8
+   },
+   {
+    "w": "booting",
+    "n": 8
+   },
+   {
+    "w": "strolled",
+    "n": 7
+   },
+   {
+    "w": "sifted",
+    "n": 7
+   },
+   {
+    "w": "queuing",
+    "n": 7
+   },
+   {
+    "w": "lavatories",
+    "n": 7
+   },
+   {
+    "w": "hurled",
+    "n": 7
+   },
+   {
+    "w": "frock",
+    "n": 7
+   },
+   {
+    "w": "custard",
+    "n": 7
+   },
+   {
+    "w": "strode",
+    "n": 6
+   },
+   {
+    "w": "bellowed",
+    "n": 6
+   },
+   {
+    "w": "roared",
+    "n": 5
+   },
+   {
+    "w": "puffed",
+    "n": 5
+   },
+   {
+    "w": "prams",
+    "n": 5
+   },
+   {
+    "w": "patted",
+    "n": 5
+   },
+   {
+    "w": "mystified",
+    "n": 5
+   },
+   {
+    "w": "muttering",
+    "n": 5
+   },
+   {
+    "w": "maggots",
+    "n": 5
+   },
+   {
+    "w": "handkerchief",
+    "n": 5
+   },
+   {
+    "w": "grubby",
+    "n": 5
+   },
+   {
+    "w": "crept",
+    "n": 5
+   },
+   {
+    "w": "bitterly",
+    "n": 5
+   },
+   {
+    "w": "astonishment",
+    "n": 5
+   },
+   {
+    "w": "astonished",
+    "n": 5
+   },
+   {
+    "w": "unhinged",
+    "n": 4
+   },
+   {
+    "w": "striding",
+    "n": 4
+   },
+   {
+    "w": "sternly",
+    "n": 4
+   },
+   {
+    "w": "slobber",
+    "n": 4
+   }
+  ]
+ },
+ "arc": {
+  "points": [
+   0.639,
+   0.532,
+   0.507,
+   0.451,
+   0.414,
+   0.39,
+   0.272,
+   0.216,
+   0.049,
+   -0.141,
+   -0.217,
+   -0.358,
+   -0.362,
+   -0.372,
+   -0.468,
+   -0.361,
+   -0.199,
+   0.076,
+   0.399,
+   0.686,
+   1.079,
+   1.327,
+   1.506,
+   1.671,
+   1.613,
+   1.504,
+   1.339,
+   1.071,
+   0.805,
+   0.357,
+   -0.071,
+   -0.382,
+   -0.672,
+   -0.785,
+   -0.828,
+   -0.978,
+   -0.978,
+   -0.975,
+   -0.818,
+   -0.657,
+   -0.546,
+   -0.395,
+   -0.374,
+   -0.505,
+   -0.403,
+   -0.392,
+   -0.326,
+   -0.244,
+   -0.116,
+   -0.039,
+   -0.055,
+   0.002,
+   0.155,
+   0.113,
+   0.09,
+   -0.195,
+   -0.604,
+   -1.102,
+   -1.501,
+   -1.756,
+   -1.994,
+   -2.246,
+   -2.358,
+   -2.503,
+   -2.325,
+   -2.017,
+   -1.602,
+   -1.182,
+   -0.814,
+   -0.439,
+   0.031,
+   0.457,
+   0.92,
+   1.172,
+   1.268,
+   1.302,
+   1.306,
+   1.277,
+   1.212,
+   0.975,
+   0.586,
+   0.29,
+   0.071,
+   -0.029,
+   -0.101,
+   -0.262,
+   -0.408,
+   -0.602,
+   -0.651,
+   -0.414,
+   -0.316,
+   -0.037,
+   0.192,
+   0.386,
+   0.739,
+   1.245,
+   1.548,
+   1.855,
+   2.031,
+   2.349
+  ],
+  "chapter_marks": [],
+  "method": "VADER word sentiment on each page's word counts (no text), 100 equal slices, smoothed, z-scored"
+ },
+ "cast": {
+  "nodes": [
+   {
+    "id": "Simon",
+    "mentions": 478,
+    "first_chapter": 1,
+    "by_chapter": [
+     26,
+     41,
+     63,
+     47,
+     47,
+     34,
+     51,
+     64,
+     42,
+     63
+    ]
+   },
+   {
+    "id": "Cartright",
+    "mentions": 211,
+    "first_chapter": 1,
+    "by_chapter": [
+     42,
+     27,
+     7,
+     10,
+     0,
+     10,
+     36,
+     25,
+     50,
+     4
+    ]
+   },
+   {
+    "id": "Martin",
+    "mentions": 89,
+    "first_chapter": 1,
+    "by_chapter": [
+     23,
+     5,
+     3,
+     13,
+     4,
+     0,
+     9,
+     21,
+     4,
+     7
+    ]
+   },
+   {
+    "id": "Wayne",
+    "mentions": 66,
+    "first_chapter": 1,
+    "by_chapter": [
+     2,
+     3,
+     19,
+     0,
+     6,
+     9,
+     3,
+     18,
+     6,
+     0
+    ]
+   },
+   {
+    "id": "Feltham",
+    "mentions": 57,
+    "first_chapter": 1,
+    "by_chapter": [
+     13,
+     3,
+     8,
+     13,
+     4,
+     0,
+     1,
+     4,
+     4,
+     7
+    ]
+   },
+   {
+    "id": "Robin",
+    "mentions": 48,
+    "first_chapter": 1,
+    "by_chapter": [
+     3,
+     7,
+     0,
+     0,
+     8,
+     20,
+     4,
+     1,
+     1,
+     4
+    ]
+   },
+   {
+    "id": "Sajid",
+    "mentions": 45,
+    "first_chapter": 1,
+    "by_chapter": [
+     4,
+     3,
+     0,
+     1,
+     22,
+     0,
+     8,
+     4,
+     2,
+     1
+    ]
+   },
+   {
+    "id": "Arnott",
+    "mentions": 44,
+    "first_chapter": 1,
+    "by_chapter": [
+     3,
+     0,
+     5,
+     3,
+     10,
+     0,
+     5,
+     9,
+     1,
+     8
+    ]
+   },
+   {
+    "id": "Sime",
+    "mentions": 37,
+    "first_chapter": 1,
+    "by_chapter": [
+     4,
+     3,
+     8,
+     0,
+     4,
+     5,
+     0,
+     4,
+     3,
+     6
+    ]
+   },
+   {
+    "id": "Foster",
+    "mentions": 28,
+    "first_chapter": 1,
+    "by_chapter": [
+     2,
+     6,
+     0,
+     4,
+     4,
+     6,
+     4,
+     1,
+     1,
+     0
+    ]
+   },
+   {
+    "id": "Russ",
+    "mentions": 26,
+    "first_chapter": 1,
+    "by_chapter": [
+     5,
+     2,
+     0,
+     1,
+     1,
+     0,
+     5,
+     7,
+     5,
+     0
+    ]
+   },
+   {
+    "id": "George",
+    "mentions": 23,
+    "first_chapter": 1,
+    "by_chapter": [
+     3,
+     0,
+     0,
+     1,
+     2,
+     8,
+     3,
+     2,
+     3,
+     1
+    ]
+   }
+  ],
+  "edges": [
+   {
+    "a": "Cartright",
+    "b": "Simon",
+    "w": 60
+   },
+   {
+    "a": "Martin",
+    "b": "Simon",
+    "w": 44
+   },
+   {
+    "a": "Simon",
+    "b": "Wayne",
+    "w": 30
+   },
+   {
+    "a": "Feltham",
+    "b": "Simon",
+    "w": 26
+   },
+   {
+    "a": "Cartright",
+    "b": "Feltham",
+    "w": 23
+   },
+   {
+    "a": "Arnott",
+    "b": "Simon",
+    "w": 23
+   },
+   {
+    "a": "Sime",
+    "b": "Simon",
+    "w": 22
+   },
+   {
+    "a": "Cartright",
+    "b": "Martin",
+    "w": 21
+   },
+   {
+    "a": "Robin",
+    "b": "Simon",
+    "w": 19
+   },
+   {
+    "a": "Foster",
+    "b": "Robin",
+    "w": 16
+   },
+   {
+    "a": "Sajid",
+    "b": "Simon",
+    "w": 16
+   },
+   {
+    "a": "Cartright",
+    "b": "Wayne",
+    "w": 15
+   },
+   {
+    "a": "Cartright",
+    "b": "Sajid",
+    "w": 14
+   },
+   {
+    "a": "Foster",
+    "b": "Simon",
+    "w": 14
+   },
+   {
+    "a": "Cartright",
+    "b": "Russ",
+    "w": 13
+   },
+   {
+    "a": "Russ",
+    "b": "Simon",
+    "w": 12
+   },
+   {
+    "a": "Feltham",
+    "b": "Martin",
+    "w": 12
+   },
+   {
+    "a": "Cartright",
+    "b": "Robin",
+    "w": 12
+   },
+   {
+    "a": "George",
+    "b": "Simon",
+    "w": 11
+   },
+   {
+    "a": "Arnott",
+    "b": "Cartright",
+    "w": 11
+   },
+   {
+    "a": "Cartright",
+    "b": "Foster",
+    "w": 11
+   },
+   {
+    "a": "Sime",
+    "b": "Wayne",
+    "w": 11
+   },
+   {
+    "a": "Arnott",
+    "b": "Martin",
+    "w": 10
+   },
+   {
+    "a": "Robin",
+    "b": "Wayne",
+    "w": 10
+   },
+   {
+    "a": "Robin",
+    "b": "Sime",
+    "w": 9
+   },
+   {
+    "a": "Cartright",
+    "b": "George",
+    "w": 7
+   },
+   {
+    "a": "Cartright",
+    "b": "Sime",
+    "w": 7
+   },
+   {
+    "a": "George",
+    "b": "Wayne",
+    "w": 7
+   },
+   {
+    "a": "George",
+    "b": "Robin",
+    "w": 7
+   },
+   {
+    "a": "Martin",
+    "b": "Russ",
+    "w": 6
+   },
+   {
+    "a": "Foster",
+    "b": "Wayne",
+    "w": 6
+   },
+   {
+    "a": "Robin",
+    "b": "Sajid",
+    "w": 6
+   },
+   {
+    "a": "Feltham",
+    "b": "Sajid",
+    "w": 5
+   },
+   {
+    "a": "Feltham",
+    "b": "Foster",
+    "w": 5
+   },
+   {
+    "a": "Martin",
+    "b": "Sime",
+    "w": 5
+   },
+   {
+    "a": "Sajid",
+    "b": "Wayne",
+    "w": 5
+   },
+   {
+    "a": "Arnott",
+    "b": "Wayne",
+    "w": 5
+   },
+   {
+    "a": "George",
+    "b": "Sime",
+    "w": 5
+   },
+   {
+    "a": "Martin",
+    "b": "Wayne",
+    "w": 5
+   },
+   {
+    "a": "Martin",
+    "b": "Robin",
+    "w": 4
+   },
+   {
+    "a": "Feltham",
+    "b": "Wayne",
+    "w": 4
+   },
+   {
+    "a": "Feltham",
+    "b": "Robin",
+    "w": 4
+   },
+   {
+    "a": "Foster",
+    "b": "Sime",
+    "w": 4
+   },
+   {
+    "a": "Foster",
+    "b": "Sajid",
+    "w": 4
+   },
+   {
+    "a": "George",
+    "b": "Martin",
+    "w": 3
+   },
+   {
+    "a": "Feltham",
+    "b": "George",
+    "w": 3
+   },
+   {
+    "a": "Russ",
+    "b": "Sajid",
+    "w": 3
+   },
+   {
+    "a": "Foster",
+    "b": "Martin",
+    "w": 3
+   },
+   {
+    "a": "Robin",
+    "b": "Russ",
+    "w": 3
+   },
+   {
+    "a": "Arnott",
+    "b": "Russ",
+    "w": 3
+   },
+   {
+    "a": "Russ",
+    "b": "Wayne",
+    "w": 3
+   },
+   {
+    "a": "Sajid",
+    "b": "Sime",
+    "w": 3
+   },
+   {
+    "a": "George",
+    "b": "Sajid",
+    "w": 3
+   },
+   {
+    "a": "Foster",
+    "b": "George",
+    "w": 3
+   }
+  ],
+  "slices": 10,
+  "method": "The most-named proper nouns in HathiTrust's per-page word counts (can include places). Two are linked when named on the same page 3+ times. Columns are tenths of the book."
+ }
+}

@@ -1,0 +1,901 @@
+{
+ "slug": "alas-babylon",
+ "source": {
+  "name": "HathiTrust",
+  "id": "mdp.39015008313002",
+  "title": "Alas, Babylon /",
+  "url": "https://babel.hathitrust.org/cgi/pt?id=mdp.39015008313002",
+  "edition": "1959"
+ },
+ "method": "word-counts",
+ "auto": true,
+ "role": "page",
+ "label": null,
+ "words": 103947,
+ "sentences": 9401,
+ "pages": 315,
+ "hours_silent": 6.9,
+ "hours_aloud": 11.5,
+ "difficulty": {
+  "fk_grade": 4.9,
+  "words_per_sentence": 11.1,
+  "median_sentence": null,
+  "long_sentence_share": null,
+  "syllables_per_word": 1.37
+ },
+ "dialogue_share": null,
+ "generated": "2026-12-10",
+ "vocabulary": {
+  "unique_words": 9832,
+  "ttr_1000": 0.451,
+  "rare_share": 0.0322,
+  "distinctive": [
+   {
+    "w": "bogy",
+    "n": 10
+   },
+   {
+    "w": "highwaymen",
+    "n": 37
+   },
+   {
+    "w": "armadillos",
+    "n": 13
+   },
+   {
+    "w": "bandstand",
+    "n": 16
+   },
+   {
+    "w": "armadillo",
+    "n": 11
+   },
+   {
+    "w": "typhoid",
+    "n": 13
+   },
+   {
+    "w": "carbine",
+    "n": 8
+   },
+   {
+    "w": "grinned",
+    "n": 8
+   },
+   {
+    "w": "kerosene",
+    "n": 10
+   },
+   {
+    "w": "hesitated",
+    "n": 10
+   },
+   {
+    "w": "quail",
+    "n": 11
+   },
+   {
+    "w": "shotguns",
+    "n": 8
+   },
+   {
+    "w": "glanced",
+    "n": 10
+   },
+   {
+    "w": "alimony",
+    "n": 8
+   },
+   {
+    "w": "carton",
+    "n": 10
+   },
+   {
+    "w": "binoculars",
+    "n": 8
+   },
+   {
+    "w": "leaned",
+    "n": 16
+   },
+   {
+    "w": "nodded",
+    "n": 15
+   },
+   {
+    "w": "goldfish",
+    "n": 11
+   },
+   {
+    "w": "awoke",
+    "n": 8
+   },
+   {
+    "w": "steaks",
+    "n": 11
+   },
+   {
+    "w": "waved",
+    "n": 17
+   },
+   {
+    "w": "guessed",
+    "n": 25
+   },
+   {
+    "w": "gasoline",
+    "n": 32
+   }
+  ],
+  "words_to_know": [
+   {
+    "w": "highwaymen",
+    "n": 37
+   },
+   {
+    "w": "bandstand",
+    "n": 16
+   },
+   {
+    "w": "typhoid",
+    "n": 13
+   },
+   {
+    "w": "armadillos",
+    "n": 13
+   },
+   {
+    "w": "quail",
+    "n": 11
+   },
+   {
+    "w": "goldfish",
+    "n": 11
+   },
+   {
+    "w": "armadillo",
+    "n": 11
+   },
+   {
+    "w": "kerosene",
+    "n": 10
+   },
+   {
+    "w": "hesitated",
+    "n": 10
+   },
+   {
+    "w": "glanced",
+    "n": 10
+   },
+   {
+    "w": "carton",
+    "n": 10
+   },
+   {
+    "w": "shotguns",
+    "n": 8
+   },
+   {
+    "w": "grinned",
+    "n": 8
+   },
+   {
+    "w": "carbine",
+    "n": 8
+   },
+   {
+    "w": "binoculars",
+    "n": 8
+   },
+   {
+    "w": "awoke",
+    "n": 8
+   },
+   {
+    "w": "alimony",
+    "n": 8
+   },
+   {
+    "w": "skunk",
+    "n": 7
+   },
+   {
+    "w": "shadowed",
+    "n": 7
+   },
+   {
+    "w": "rations",
+    "n": 7
+   },
+   {
+    "w": "dwindled",
+    "n": 7
+   },
+   {
+    "w": "artesian",
+    "n": 7
+   },
+   {
+    "w": "straightened",
+    "n": 6
+   },
+   {
+    "w": "slung",
+    "n": 6
+   },
+   {
+    "w": "refrigeration",
+    "n": 6
+   },
+   {
+    "w": "hammock",
+    "n": 6
+   },
+   {
+    "w": "convicts",
+    "n": 6
+   },
+   {
+    "w": "circled",
+    "n": 6
+   },
+   {
+    "w": "bream",
+    "n": 6
+   },
+   {
+    "w": "transistor",
+    "n": 5
+   }
+  ]
+ },
+ "arc": {
+  "points": [
+   0.8,
+   0.85,
+   0.865,
+   0.934,
+   0.98,
+   0.985,
+   1.011,
+   1.02,
+   1.083,
+   1.16,
+   1.186,
+   1.246,
+   1.207,
+   1.199,
+   1.234,
+   1.321,
+   1.434,
+   1.465,
+   1.45,
+   1.381,
+   1.249,
+   1.171,
+   1.027,
+   0.752,
+   0.414,
+   0.01,
+   -0.405,
+   -0.77,
+   -1.065,
+   -1.295,
+   -1.58,
+   -1.85,
+   -1.924,
+   -1.981,
+   -1.856,
+   -1.717,
+   -1.611,
+   -1.521,
+   -1.451,
+   -1.248,
+   -0.964,
+   -0.772,
+   -0.645,
+   -0.674,
+   -0.601,
+   -0.556,
+   -0.482,
+   -0.383,
+   -0.444,
+   -0.551,
+   -0.628,
+   -0.598,
+   -0.551,
+   -0.539,
+   -0.403,
+   -0.354,
+   -0.348,
+   -0.238,
+   -0.185,
+   -0.147,
+   -0.161,
+   -0.158,
+   -0.189,
+   -0.319,
+   -0.289,
+   -0.188,
+   -0.083,
+   0.106,
+   0.215,
+   0.38,
+   0.528,
+   0.595,
+   0.669,
+   0.605,
+   0.407,
+   0.188,
+   -0.076,
+   -0.205,
+   -0.422,
+   -0.65,
+   -0.768,
+   -0.898,
+   -0.969,
+   -0.949,
+   -1.022,
+   -1.008,
+   -1.055,
+   -0.987,
+   -0.798,
+   -0.576,
+   -0.319,
+   -0.048,
+   0.258,
+   0.733,
+   1.069,
+   1.487,
+   1.712,
+   1.883,
+   2.019,
+   2.186
+  ],
+  "chapter_marks": [],
+  "method": "VADER word sentiment on each page's word counts (no text), 100 equal slices, smoothed, z-scored"
+ },
+ "cast": {
+  "nodes": [
+   {
+    "id": "Randy",
+    "mentions": 1020,
+    "first_chapter": 1,
+    "by_chapter": [
+     84,
+     115,
+     59,
+     63,
+     112,
+     127,
+     119,
+     108,
+     115,
+     118
+    ]
+   },
+   {
+    "id": "Dan",
+    "mentions": 336,
+    "first_chapter": 1,
+    "by_chapter": [
+     3,
+     29,
+     1,
+     19,
+     24,
+     58,
+     64,
+     65,
+     37,
+     36
+    ]
+   },
+   {
+    "id": "Helen",
+    "mentions": 209,
+    "first_chapter": 1,
+    "by_chapter": [
+     9,
+     12,
+     23,
+     10,
+     50,
+     23,
+     5,
+     37,
+     7,
+     33
+    ]
+   },
+   {
+    "id": "Mark",
+    "mentions": 168,
+    "first_chapter": 1,
+    "by_chapter": [
+     43,
+     46,
+     42,
+     6,
+     7,
+     4,
+     6,
+     9,
+     1,
+     4
+    ]
+   },
+   {
+    "id": "Lib",
+    "mentions": 144,
+    "first_chapter": 1,
+    "by_chapter": [
+     2,
+     17,
+     11,
+     0,
+     1,
+     29,
+     4,
+     37,
+     20,
+     23
+    ]
+   },
+   {
+    "id": "Ben",
+    "mentions": 140,
+    "first_chapter": 1,
+    "by_chapter": [
+     5,
+     1,
+     16,
+     11,
+     31,
+     11,
+     1,
+     32,
+     8,
+     24
+    ]
+   },
+   {
+    "id": "Repose",
+    "mentions": 131,
+    "first_chapter": 1,
+    "by_chapter": [
+     14,
+     11,
+     5,
+     20,
+     11,
+     19,
+     9,
+     6,
+     15,
+     21
+    ]
+   },
+   {
+    "id": "Peyton",
+    "mentions": 129,
+    "first_chapter": 1,
+    "by_chapter": [
+     10,
+     1,
+     12,
+     20,
+     22,
+     9,
+     1,
+     10,
+     2,
+     42
+    ]
+   },
+   {
+    "id": "Fort",
+    "mentions": 127,
+    "first_chapter": 1,
+    "by_chapter": [
+     11,
+     11,
+     5,
+     21,
+     11,
+     18,
+     6,
+     6,
+     15,
+     23
+    ]
+   },
+   {
+    "id": "Malachai",
+    "mentions": 126,
+    "first_chapter": 1,
+    "by_chapter": [
+     3,
+     30,
+     0,
+     0,
+     9,
+     10,
+     1,
+     14,
+     57,
+     2
+    ]
+   },
+   {
+    "id": "Florence",
+    "mentions": 125,
+    "first_chapter": 1,
+    "by_chapter": [
+     39,
+     4,
+     16,
+     27,
+     1,
+     20,
+     4,
+     2,
+     4,
+     8
+    ]
+   },
+   {
+    "id": "Bill",
+    "mentions": 111,
+    "first_chapter": 2,
+    "by_chapter": [
+     0,
+     8,
+     16,
+     0,
+     0,
+     28,
+     19,
+     8,
+     27,
+     5
+    ]
+   }
+  ],
+  "edges": [
+   {
+    "a": "Dan",
+    "b": "Randy",
+    "w": 114
+   },
+   {
+    "a": "Helen",
+    "b": "Randy",
+    "w": 92
+   },
+   {
+    "a": "Fort",
+    "b": "Repose",
+    "w": 90
+   },
+   {
+    "a": "Fort",
+    "b": "Randy",
+    "w": 80
+   },
+   {
+    "a": "Randy",
+    "b": "Repose",
+    "w": 80
+   },
+   {
+    "a": "Lib",
+    "b": "Randy",
+    "w": 78
+   },
+   {
+    "a": "Ben",
+    "b": "Randy",
+    "w": 57
+   },
+   {
+    "a": "Peyton",
+    "b": "Randy",
+    "w": 56
+   },
+   {
+    "a": "Mark",
+    "b": "Randy",
+    "w": 56
+   },
+   {
+    "a": "Bill",
+    "b": "Randy",
+    "w": 45
+   },
+   {
+    "a": "Dan",
+    "b": "Helen",
+    "w": 44
+   },
+   {
+    "a": "Malachai",
+    "b": "Randy",
+    "w": 40
+   },
+   {
+    "a": "Helen",
+    "b": "Peyton",
+    "w": 37
+   },
+   {
+    "a": "Dan",
+    "b": "Lib",
+    "w": 37
+   },
+   {
+    "a": "Florence",
+    "b": "Randy",
+    "w": 36
+   },
+   {
+    "a": "Ben",
+    "b": "Helen",
+    "w": 36
+   },
+   {
+    "a": "Ben",
+    "b": "Peyton",
+    "w": 36
+   },
+   {
+    "a": "Dan",
+    "b": "Fort",
+    "w": 36
+   },
+   {
+    "a": "Dan",
+    "b": "Repose",
+    "w": 36
+   },
+   {
+    "a": "Helen",
+    "b": "Mark",
+    "w": 30
+   },
+   {
+    "a": "Helen",
+    "b": "Lib",
+    "w": 30
+   },
+   {
+    "a": "Bill",
+    "b": "Dan",
+    "w": 28
+   },
+   {
+    "a": "Dan",
+    "b": "Peyton",
+    "w": 26
+   },
+   {
+    "a": "Fort",
+    "b": "Helen",
+    "w": 23
+   },
+   {
+    "a": "Helen",
+    "b": "Repose",
+    "w": 22
+   },
+   {
+    "a": "Mark",
+    "b": "Repose",
+    "w": 21
+   },
+   {
+    "a": "Florence",
+    "b": "Repose",
+    "w": 20
+   },
+   {
+    "a": "Fort",
+    "b": "Lib",
+    "w": 20
+   },
+   {
+    "a": "Ben",
+    "b": "Dan",
+    "w": 20
+   },
+   {
+    "a": "Bill",
+    "b": "Lib",
+    "w": 20
+   },
+   {
+    "a": "Florence",
+    "b": "Fort",
+    "w": 19
+   },
+   {
+    "a": "Fort",
+    "b": "Mark",
+    "w": 19
+   },
+   {
+    "a": "Bill",
+    "b": "Malachai",
+    "w": 19
+   },
+   {
+    "a": "Lib",
+    "b": "Repose",
+    "w": 19
+   },
+   {
+    "a": "Dan",
+    "b": "Malachai",
+    "w": 18
+   },
+   {
+    "a": "Mark",
+    "b": "Peyton",
+    "w": 17
+   },
+   {
+    "a": "Dan",
+    "b": "Florence",
+    "w": 16
+   },
+   {
+    "a": "Fort",
+    "b": "Peyton",
+    "w": 16
+   },
+   {
+    "a": "Helen",
+    "b": "Malachai",
+    "w": 16
+   },
+   {
+    "a": "Ben",
+    "b": "Mark",
+    "w": 16
+   },
+   {
+    "a": "Ben",
+    "b": "Fort",
+    "w": 16
+   },
+   {
+    "a": "Ben",
+    "b": "Repose",
+    "w": 16
+   },
+   {
+    "a": "Ben",
+    "b": "Lib",
+    "w": 16
+   },
+   {
+    "a": "Florence",
+    "b": "Lib",
+    "w": 15
+   },
+   {
+    "a": "Peyton",
+    "b": "Repose",
+    "w": 15
+   },
+   {
+    "a": "Ben",
+    "b": "Malachai",
+    "w": 14
+   },
+   {
+    "a": "Fort",
+    "b": "Malachai",
+    "w": 14
+   },
+   {
+    "a": "Malachai",
+    "b": "Repose",
+    "w": 14
+   },
+   {
+    "a": "Bill",
+    "b": "Fort",
+    "w": 14
+   },
+   {
+    "a": "Bill",
+    "b": "Repose",
+    "w": 14
+   },
+   {
+    "a": "Lib",
+    "b": "Malachai",
+    "w": 14
+   },
+   {
+    "a": "Dan",
+    "b": "Mark",
+    "w": 13
+   },
+   {
+    "a": "Florence",
+    "b": "Helen",
+    "w": 12
+   },
+   {
+    "a": "Lib",
+    "b": "Peyton",
+    "w": 12
+   },
+   {
+    "a": "Bill",
+    "b": "Helen",
+    "w": 11
+   },
+   {
+    "a": "Lib",
+    "b": "Mark",
+    "w": 11
+   },
+   {
+    "a": "Florence",
+    "b": "Mark",
+    "w": 7
+   },
+   {
+    "a": "Bill",
+    "b": "Mark",
+    "w": 7
+   },
+   {
+    "a": "Ben",
+    "b": "Bill",
+    "w": 7
+   },
+   {
+    "a": "Florence",
+    "b": "Malachai",
+    "w": 6
+   },
+   {
+    "a": "Ben",
+    "b": "Florence",
+    "w": 6
+   },
+   {
+    "a": "Florence",
+    "b": "Peyton",
+    "w": 6
+   },
+   {
+    "a": "Bill",
+    "b": "Florence",
+    "w": 5
+   },
+   {
+    "a": "Malachai",
+    "b": "Peyton",
+    "w": 4
+   },
+   {
+    "a": "Malachai",
+    "b": "Mark",
+    "w": 3
+   },
+   {
+    "a": "Bill",
+    "b": "Peyton",
+    "w": 3
+   }
+  ],
+  "slices": 10,
+  "method": "The most-named proper nouns in HathiTrust's per-page word counts (can include places). Two are linked when named on the same page 3+ times. Columns are tenths of the book."
+ }
+}

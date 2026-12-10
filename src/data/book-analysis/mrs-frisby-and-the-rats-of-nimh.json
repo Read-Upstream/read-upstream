@@ -1,0 +1,801 @@
+{
+ "slug": "mrs-frisby-and-the-rats-of-nimh",
+ "source": {
+  "name": "HathiTrust",
+  "id": "mdp.39015004174259",
+  "title": "Mrs. Frisby and the rats of Nimh /",
+  "url": "https://babel.hathitrust.org/cgi/pt?id=mdp.39015004174259",
+  "edition": "1971"
+ },
+ "method": "word-counts",
+ "auto": true,
+ "role": "page",
+ "label": null,
+ "words": 53545,
+ "sentences": 4624,
+ "pages": 231,
+ "hours_silent": 3.6,
+ "hours_aloud": 5.9,
+ "difficulty": {
+  "fk_grade": 3.9,
+  "words_per_sentence": 11.6,
+  "median_sentence": null,
+  "long_sentence_share": null,
+  "syllables_per_word": 1.27
+ },
+ "dialogue_share": null,
+ "generated": "2026-12-10",
+ "vocabulary": {
+  "unique_words": 4295,
+  "ttr_1000": 0.385,
+  "rare_share": 0.0248,
+  "distinctive": [
+   {
+    "w": "rosebush",
+    "n": 28
+   },
+   {
+    "w": "farmyard",
+    "n": 8
+   },
+   {
+    "w": "bramble",
+    "n": 9
+   },
+   {
+    "w": "shrew",
+    "n": 10
+   },
+   {
+    "w": "rats",
+    "n": 197
+   },
+   {
+    "w": "plow",
+    "n": 25
+   },
+   {
+    "w": "spool",
+    "n": 9
+   },
+   {
+    "w": "cinder",
+    "n": 10
+   },
+   {
+    "w": "cages",
+    "n": 28
+   },
+   {
+    "w": "fastened",
+    "n": 10
+   },
+   {
+    "w": "screwdriver",
+    "n": 8
+   },
+   {
+    "w": "injections",
+    "n": 19
+   },
+   {
+    "w": "rabies",
+    "n": 9
+   },
+   {
+    "w": "thorns",
+    "n": 9
+   },
+   {
+    "w": "crow",
+    "n": 30
+   },
+   {
+    "w": "cage",
+    "n": 58
+   },
+   {
+    "w": "scarcely",
+    "n": 9
+   },
+   {
+    "w": "puzzled",
+    "n": 8
+   },
+   {
+    "w": "tractor",
+    "n": 24
+   },
+   {
+    "w": "rollers",
+    "n": 8
+   },
+   {
+    "w": "neatly",
+    "n": 11
+   },
+   {
+    "w": "farmhouse",
+    "n": 9
+   },
+   {
+    "w": "climbed",
+    "n": 24
+   },
+   {
+    "w": "stump",
+    "n": 9
+   }
+  ],
+  "words_to_know": [
+   {
+    "w": "shrew",
+    "n": 10
+   },
+   {
+    "w": "fastened",
+    "n": 10
+   },
+   {
+    "w": "cinder",
+    "n": 10
+   },
+   {
+    "w": "thorns",
+    "n": 9
+   },
+   {
+    "w": "spool",
+    "n": 9
+   },
+   {
+    "w": "rabies",
+    "n": 9
+   },
+   {
+    "w": "bramble",
+    "n": 9
+   },
+   {
+    "w": "screwdriver",
+    "n": 8
+   },
+   {
+    "w": "puzzled",
+    "n": 8
+   },
+   {
+    "w": "farmyard",
+    "n": 8
+   },
+   {
+    "w": "hurrying",
+    "n": 7
+   },
+   {
+    "w": "stairway",
+    "n": 6
+   },
+   {
+    "w": "shovels",
+    "n": 6
+   },
+   {
+    "w": "satchel",
+    "n": 6
+   },
+   {
+    "w": "mechanized",
+    "n": 6
+   },
+   {
+    "w": "hurried",
+    "n": 6
+   },
+   {
+    "w": "plows",
+    "n": 5
+   },
+   {
+    "w": "ordinarily",
+    "n": 5
+   },
+   {
+    "w": "ducts",
+    "n": 5
+   },
+   {
+    "w": "blackboard",
+    "n": 5
+   },
+   {
+    "w": "asparagus",
+    "n": 5
+   },
+   {
+    "w": "arched",
+    "n": 5
+   },
+   {
+    "w": "trembling",
+    "n": 4
+   },
+   {
+    "w": "trapdoor",
+    "n": 4
+   },
+   {
+    "w": "saplings",
+    "n": 4
+   },
+   {
+    "w": "pulleys",
+    "n": 4
+   },
+   {
+    "w": "plunger",
+    "n": 4
+   },
+   {
+    "w": "plowing",
+    "n": 4
+   },
+   {
+    "w": "peered",
+    "n": 4
+   },
+   {
+    "w": "leaped",
+    "n": 4
+   }
+  ]
+ },
+ "arc": {
+  "points": [
+   -1.236,
+   -1.279,
+   -1.301,
+   -1.283,
+   -1.234,
+   -1.129,
+   -0.981,
+   -0.946,
+   -0.8,
+   -0.514,
+   -0.228,
+   0.073,
+   0.341,
+   0.565,
+   0.71,
+   0.836,
+   1.074,
+   1.107,
+   0.966,
+   0.857,
+   0.663,
+   0.487,
+   0.375,
+   0.36,
+   0.359,
+   0.286,
+   0.417,
+   0.671,
+   0.911,
+   1.249,
+   1.489,
+   1.642,
+   1.712,
+   1.69,
+   1.621,
+   1.397,
+   1.073,
+   0.714,
+   0.337,
+   0.046,
+   -0.187,
+   -0.435,
+   -0.537,
+   -0.502,
+   -0.378,
+   -0.158,
+   0.095,
+   0.311,
+   0.603,
+   0.812,
+   0.996,
+   1.052,
+   0.995,
+   0.948,
+   0.826,
+   0.772,
+   0.716,
+   0.57,
+   0.493,
+   0.545,
+   0.666,
+   0.804,
+   0.882,
+   1.006,
+   0.975,
+   0.992,
+   1.017,
+   0.998,
+   0.863,
+   0.635,
+   0.426,
+   0.14,
+   -0.244,
+   -0.558,
+   -0.928,
+   -1.344,
+   -1.698,
+   -1.983,
+   -2.119,
+   -2.275,
+   -2.254,
+   -2.088,
+   -1.902,
+   -1.686,
+   -1.368,
+   -1.103,
+   -0.897,
+   -0.815,
+   -0.714,
+   -0.683,
+   -0.699,
+   -0.671,
+   -0.619,
+   -0.66,
+   -0.656,
+   -0.57,
+   -0.508,
+   -0.429,
+   -0.332,
+   -0.234
+  ],
+  "chapter_marks": [],
+  "method": "VADER word sentiment on each page's word counts (no text), 100 equal slices, smoothed, z-scored"
+ },
+ "cast": {
+  "nodes": [
+   {
+    "id": "Frisby",
+    "mentions": 340,
+    "first_chapter": 1,
+    "by_chapter": [
+     40,
+     59,
+     60,
+     54,
+     2,
+     1,
+     20,
+     19,
+     48,
+     37
+    ]
+   },
+   {
+    "id": "Justin",
+    "mentions": 164,
+    "first_chapter": 3,
+    "by_chapter": [
+     0,
+     0,
+     18,
+     43,
+     8,
+     27,
+     23,
+     8,
+     26,
+     11
+    ]
+   },
+   {
+    "id": "Nicodemus",
+    "mentions": 103,
+    "first_chapter": 3,
+    "by_chapter": [
+     0,
+     0,
+     8,
+     32,
+     5,
+     7,
+     14,
+     6,
+     15,
+     16
+    ]
+   },
+   {
+    "id": "Ages",
+    "mentions": 93,
+    "first_chapter": 1,
+    "by_chapter": [
+     18,
+     9,
+     14,
+     29,
+     0,
+     1,
+     6,
+     8,
+     0,
+     8
+    ]
+   },
+   {
+    "id": "Fitzgibbon",
+    "mentions": 86,
+    "first_chapter": 1,
+    "by_chapter": [
+     2,
+     13,
+     4,
+     4,
+     0,
+     0,
+     1,
+     13,
+     30,
+     19
+    ]
+   },
+   {
+    "id": "Timothy",
+    "mentions": 70,
+    "first_chapter": 1,
+    "by_chapter": [
+     24,
+     13,
+     15,
+     4,
+     0,
+     0,
+     6,
+     0,
+     4,
+     4
+    ]
+   },
+   {
+    "id": "Jenner",
+    "mentions": 58,
+    "first_chapter": 4,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     4,
+     12,
+     15,
+     7,
+     11,
+     4,
+     5
+    ]
+   },
+   {
+    "id": "Jeremy",
+    "mentions": 46,
+    "first_chapter": 2,
+    "by_chapter": [
+     0,
+     28,
+     14,
+     1,
+     0,
+     0,
+     1,
+     0,
+     0,
+     2
+    ]
+   },
+   {
+    "id": "Dragon",
+    "mentions": 44,
+    "first_chapter": 1,
+    "by_chapter": [
+     1,
+     3,
+     4,
+     13,
+     0,
+     0,
+     6,
+     7,
+     10,
+     0
+    ]
+   },
+   {
+    "id": "Brutus",
+    "mentions": 43,
+    "first_chapter": 3,
+    "by_chapter": [
+     0,
+     0,
+     24,
+     0,
+     0,
+     0,
+     1,
+     0,
+     7,
+     11
+    ]
+   },
+   {
+    "id": "Schultz",
+    "mentions": 40,
+    "first_chapter": 5,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     0,
+     24,
+     15,
+     0,
+     1,
+     0,
+     0
+    ]
+   },
+   {
+    "id": "Arthur",
+    "mentions": 38,
+    "first_chapter": 4,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     10,
+     0,
+     2,
+     2,
+     2,
+     13,
+     9
+    ]
+   }
+  ],
+  "edges": [
+   {
+    "a": "Frisby",
+    "b": "Justin",
+    "w": 46
+   },
+   {
+    "a": "Ages",
+    "b": "Frisby",
+    "w": 43
+   },
+   {
+    "a": "Frisby",
+    "b": "Nicodemus",
+    "w": 41
+   },
+   {
+    "a": "Fitzgibbon",
+    "b": "Frisby",
+    "w": 40
+   },
+   {
+    "a": "Frisby",
+    "b": "Timothy",
+    "w": 38
+   },
+   {
+    "a": "Justin",
+    "b": "Nicodemus",
+    "w": 37
+   },
+   {
+    "a": "Dragon",
+    "b": "Frisby",
+    "w": 25
+   },
+   {
+    "a": "Ages",
+    "b": "Justin",
+    "w": 23
+   },
+   {
+    "a": "Ages",
+    "b": "Nicodemus",
+    "w": 20
+   },
+   {
+    "a": "Frisby",
+    "b": "Jeremy",
+    "w": 19
+   },
+   {
+    "a": "Jenner",
+    "b": "Justin",
+    "w": 19
+   },
+   {
+    "a": "Brutus",
+    "b": "Frisby",
+    "w": 18
+   },
+   {
+    "a": "Arthur",
+    "b": "Nicodemus",
+    "w": 17
+   },
+   {
+    "a": "Arthur",
+    "b": "Frisby",
+    "w": 16
+   },
+   {
+    "a": "Arthur",
+    "b": "Justin",
+    "w": 16
+   },
+   {
+    "a": "Ages",
+    "b": "Timothy",
+    "w": 15
+   },
+   {
+    "a": "Dragon",
+    "b": "Justin",
+    "w": 14
+   },
+   {
+    "a": "Jenner",
+    "b": "Nicodemus",
+    "w": 13
+   },
+   {
+    "a": "Fitzgibbon",
+    "b": "Nicodemus",
+    "w": 12
+   },
+   {
+    "a": "Ages",
+    "b": "Fitzgibbon",
+    "w": 11
+   },
+   {
+    "a": "Ages",
+    "b": "Dragon",
+    "w": 11
+   },
+   {
+    "a": "Dragon",
+    "b": "Fitzgibbon",
+    "w": 11
+   },
+   {
+    "a": "Brutus",
+    "b": "Justin",
+    "w": 11
+   },
+   {
+    "a": "Brutus",
+    "b": "Nicodemus",
+    "w": 11
+   },
+   {
+    "a": "Dragon",
+    "b": "Nicodemus",
+    "w": 11
+   },
+   {
+    "a": "Fitzgibbon",
+    "b": "Justin",
+    "w": 11
+   },
+   {
+    "a": "Arthur",
+    "b": "Jenner",
+    "w": 10
+   },
+   {
+    "a": "Fitzgibbon",
+    "b": "Timothy",
+    "w": 9
+   },
+   {
+    "a": "Frisby",
+    "b": "Jenner",
+    "w": 9
+   },
+   {
+    "a": "Justin",
+    "b": "Schultz",
+    "w": 9
+   },
+   {
+    "a": "Ages",
+    "b": "Brutus",
+    "w": 7
+   },
+   {
+    "a": "Arthur",
+    "b": "Fitzgibbon",
+    "w": 7
+   },
+   {
+    "a": "Jenner",
+    "b": "Schultz",
+    "w": 7
+   },
+   {
+    "a": "Jeremy",
+    "b": "Timothy",
+    "w": 6
+   },
+   {
+    "a": "Nicodemus",
+    "b": "Timothy",
+    "w": 6
+   },
+   {
+    "a": "Fitzgibbon",
+    "b": "Jenner",
+    "w": 6
+   },
+   {
+    "a": "Dragon",
+    "b": "Timothy",
+    "w": 5
+   },
+   {
+    "a": "Ages",
+    "b": "Arthur",
+    "w": 5
+   },
+   {
+    "a": "Nicodemus",
+    "b": "Schultz",
+    "w": 5
+   },
+   {
+    "a": "Arthur",
+    "b": "Brutus",
+    "w": 5
+   },
+   {
+    "a": "Brutus",
+    "b": "Fitzgibbon",
+    "w": 5
+   },
+   {
+    "a": "Justin",
+    "b": "Timothy",
+    "w": 4
+   },
+   {
+    "a": "Ages",
+    "b": "Jenner",
+    "w": 4
+   },
+   {
+    "a": "Arthur",
+    "b": "Dragon",
+    "w": 4
+   },
+   {
+    "a": "Dragon",
+    "b": "Jenner",
+    "w": 3
+   },
+   {
+    "a": "Arthur",
+    "b": "Timothy",
+    "w": 3
+   }
+  ],
+  "slices": 10,
+  "method": "The most-named proper nouns in HathiTrust's per-page word counts (can include places). Two are linked when named on the same page 3+ times. Columns are tenths of the book."
+ }
+}

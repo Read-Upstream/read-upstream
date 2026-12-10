@@ -1,0 +1,737 @@
+{
+ "slug": "shadow-of-a-bull",
+ "source": {
+  "name": "HathiTrust",
+  "id": "mdp.39015012213990",
+  "title": "Shadow of a bull. /",
+  "url": "https://babel.hathitrust.org/cgi/pt?id=mdp.39015012213990",
+  "edition": "1964"
+ },
+ "method": "word-counts",
+ "auto": true,
+ "role": "page",
+ "label": null,
+ "words": 33431,
+ "sentences": 2788,
+ "pages": 182,
+ "hours_silent": 2.2,
+ "hours_aloud": 3.7,
+ "difficulty": {
+  "fk_grade": 4.3,
+  "words_per_sentence": 12.0,
+  "median_sentence": null,
+  "long_sentence_share": null,
+  "syllables_per_word": 1.29
+ },
+ "dialogue_share": null,
+ "generated": "2026-12-10",
+ "vocabulary": {
+  "unique_words": 3287,
+  "ttr_1000": 0.363,
+  "rare_share": 0.0369,
+  "distinctive": [
+   {
+    "w": "muleta",
+    "n": 41
+   },
+   {
+    "w": "bullfighter",
+    "n": 82
+   },
+   {
+    "w": "bullfighters",
+    "n": 37
+   },
+   {
+    "w": "torero",
+    "n": 17
+   },
+   {
+    "w": "faena",
+    "n": 9
+   },
+   {
+    "w": "bullfight",
+    "n": 19
+   },
+   {
+    "w": "veronicas",
+    "n": 12
+   },
+   {
+    "w": "bullfights",
+    "n": 9
+   },
+   {
+    "w": "bullfighting",
+    "n": 26
+   },
+   {
+    "w": "picador",
+    "n": 8
+   },
+   {
+    "w": "gored",
+    "n": 10
+   },
+   {
+    "w": "goring",
+    "n": 8
+   },
+   {
+    "w": "matador",
+    "n": 9
+   },
+   {
+    "w": "bull",
+    "n": 298
+   },
+   {
+    "w": "bulls",
+    "n": 102
+   },
+   {
+    "w": "fiesta",
+    "n": 18
+   },
+   {
+    "w": "horns",
+    "n": 37
+   },
+   {
+    "w": "toro",
+    "n": 10
+   },
+   {
+    "w": "pastures",
+    "n": 9
+   },
+   {
+    "w": "bravery",
+    "n": 17
+   },
+   {
+    "w": "gypsy",
+    "n": 15
+   },
+   {
+    "w": "cape",
+    "n": 74
+   },
+   {
+    "w": "lure",
+    "n": 14
+   },
+   {
+    "w": "whispered",
+    "n": 8
+   }
+  ],
+  "words_to_know": [
+   {
+    "w": "bullfighter",
+    "n": 82
+   },
+   {
+    "w": "bullfighting",
+    "n": 26
+   },
+   {
+    "w": "bullfight",
+    "n": 19
+   },
+   {
+    "w": "veronicas",
+    "n": 12
+   },
+   {
+    "w": "gored",
+    "n": 10
+   },
+   {
+    "w": "pastures",
+    "n": 9
+   },
+   {
+    "w": "matador",
+    "n": 9
+   },
+   {
+    "w": "picador",
+    "n": 8
+   },
+   {
+    "w": "goring",
+    "n": 8
+   },
+   {
+    "w": "toros",
+    "n": 6
+   },
+   {
+    "w": "bravest",
+    "n": 6
+   },
+   {
+    "w": "cowardice",
+    "n": 5
+   },
+   {
+    "w": "brava",
+    "n": 5
+   },
+   {
+    "w": "willed",
+    "n": 4
+   },
+   {
+    "w": "sawdust",
+    "n": 4
+   },
+   {
+    "w": "passageway",
+    "n": 4
+   },
+   {
+    "w": "hoofs",
+    "n": 4
+   },
+   {
+    "w": "helpers",
+    "n": 4
+   },
+   {
+    "w": "bravely",
+    "n": 4
+   },
+   {
+    "w": "barrera",
+    "n": 4
+   },
+   {
+    "w": "withers",
+    "n": 3
+   },
+   {
+    "w": "whirled",
+    "n": 3
+   },
+   {
+    "w": "templar",
+    "n": 3
+   },
+   {
+    "w": "medias",
+    "n": 3
+   },
+   {
+    "w": "gypsies",
+    "n": 3
+   },
+   {
+    "w": "fiestas",
+    "n": 3
+   },
+   {
+    "w": "caped",
+    "n": 3
+   }
+  ]
+ },
+ "arc": {
+  "points": [
+   -2.564,
+   -2.382,
+   -2.254,
+   -1.979,
+   -1.757,
+   -1.284,
+   -0.906,
+   -0.566,
+   -0.429,
+   -0.415,
+   -0.31,
+   -0.219,
+   -0.386,
+   -0.56,
+   -0.683,
+   -0.918,
+   -1.134,
+   -1.21,
+   -1.291,
+   -1.453,
+   -1.593,
+   -1.599,
+   -1.468,
+   -1.466,
+   -1.248,
+   -0.931,
+   -0.73,
+   -0.434,
+   -0.073,
+   0.31,
+   0.652,
+   0.75,
+   0.819,
+   0.751,
+   0.644,
+   0.617,
+   0.537,
+   0.368,
+   0.036,
+   -0.244,
+   -0.407,
+   -0.419,
+   -0.409,
+   -0.505,
+   -0.638,
+   -0.69,
+   -0.71,
+   -0.545,
+   -0.439,
+   -0.288,
+   -0.306,
+   -0.386,
+   -0.392,
+   -0.376,
+   -0.451,
+   -0.501,
+   -0.508,
+   -0.51,
+   -0.665,
+   -0.583,
+   -0.419,
+   -0.238,
+   -0.087,
+   0.119,
+   0.372,
+   0.46,
+   0.503,
+   0.739,
+   0.744,
+   0.741,
+   0.708,
+   0.723,
+   0.725,
+   0.594,
+   0.599,
+   0.706,
+   0.736,
+   0.905,
+   1.087,
+   1.17,
+   1.225,
+   1.214,
+   1.408,
+   1.511,
+   1.555,
+   1.543,
+   1.463,
+   1.245,
+   1.249,
+   1.255,
+   1.338,
+   1.244,
+   1.185,
+   1.147,
+   1.159,
+   1.138,
+   1.259,
+   1.259,
+   1.253,
+   1.199
+  ],
+  "chapter_marks": [],
+  "method": "VADER word sentiment on each page's word counts (no text), 100 equal slices, smoothed, z-scored"
+ },
+ "cast": {
+  "nodes": [
+   {
+    "id": "Manolo",
+    "mentions": 337,
+    "first_chapter": 1,
+    "by_chapter": [
+     33,
+     35,
+     25,
+     36,
+     37,
+     52,
+     25,
+     25,
+     53,
+     16
+    ]
+   },
+   {
+    "id": "Juan",
+    "mentions": 173,
+    "first_chapter": 1,
+    "by_chapter": [
+     24,
+     3,
+     1,
+     6,
+     35,
+     53,
+     9,
+     21,
+     15,
+     6
+    ]
+   },
+   {
+    "id": "Count",
+    "mentions": 76,
+    "first_chapter": 1,
+    "by_chapter": [
+     7,
+     2,
+     0,
+     26,
+     6,
+     1,
+     6,
+     2,
+     22,
+     4
+    ]
+   },
+   {
+    "id": "Olivar",
+    "mentions": 47,
+    "first_chapter": 1,
+    "by_chapter": [
+     21,
+     5,
+     1,
+     4,
+     6,
+     0,
+     1,
+     4,
+     5,
+     0
+    ]
+   },
+   {
+    "id": "Castillo",
+    "mentions": 38,
+    "first_chapter": 1,
+    "by_chapter": [
+     1,
+     4,
+     0,
+     0,
+     3,
+     1,
+     2,
+     0,
+     23,
+     4
+    ]
+   },
+   {
+    "id": "Jaime",
+    "mentions": 37,
+    "first_chapter": 1,
+    "by_chapter": [
+     3,
+     0,
+     0,
+     11,
+     23,
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "id": "Arcangel",
+    "mentions": 36,
+    "first_chapter": 1,
+    "by_chapter": [
+     15,
+     2,
+     1,
+     12,
+     2,
+     1,
+     1,
+     1,
+     1,
+     0
+    ]
+   },
+   {
+    "id": "Emilio",
+    "mentions": 21,
+    "first_chapter": 2,
+    "by_chapter": [
+     0,
+     4,
+     5,
+     0,
+     0,
+     0,
+     1,
+     1,
+     5,
+     5
+    ]
+   },
+   {
+    "id": "Spain",
+    "mentions": 20,
+    "first_chapter": 1,
+    "by_chapter": [
+     7,
+     2,
+     1,
+     2,
+     2,
+     0,
+     0,
+     2,
+     1,
+     3
+    ]
+   },
+   {
+    "id": "Juarez",
+    "mentions": 16,
+    "first_chapter": 2,
+    "by_chapter": [
+     0,
+     3,
+     4,
+     0,
+     0,
+     0,
+     1,
+     1,
+     5,
+     2
+    ]
+   },
+   {
+    "id": "Alfonso",
+    "mentions": 15,
+    "first_chapter": 1,
+    "by_chapter": [
+     1,
+     2,
+     0,
+     0,
+     0,
+     0,
+     1,
+     0,
+     11,
+     0
+    ]
+   }
+  ],
+  "edges": [
+   {
+    "a": "Juan",
+    "b": "Manolo",
+    "w": 64
+   },
+   {
+    "a": "Manolo",
+    "b": "Olivar",
+    "w": 32
+   },
+   {
+    "a": "Juan",
+    "b": "Olivar",
+    "w": 31
+   },
+   {
+    "a": "Count",
+    "b": "Manolo",
+    "w": 28
+   },
+   {
+    "a": "Count",
+    "b": "Juan",
+    "w": 22
+   },
+   {
+    "a": "Arcangel",
+    "b": "Manolo",
+    "w": 18
+   },
+   {
+    "a": "Jaime",
+    "b": "Manolo",
+    "w": 17
+   },
+   {
+    "a": "Castillo",
+    "b": "Manolo",
+    "w": 16
+   },
+   {
+    "a": "Arcangel",
+    "b": "Juan",
+    "w": 15
+   },
+   {
+    "a": "Emilio",
+    "b": "Manolo",
+    "w": 13
+   },
+   {
+    "a": "Juarez",
+    "b": "Manolo",
+    "w": 13
+   },
+   {
+    "a": "Emilio",
+    "b": "Juarez",
+    "w": 13
+   },
+   {
+    "a": "Manolo",
+    "b": "Spain",
+    "w": 12
+   },
+   {
+    "a": "Arcangel",
+    "b": "Olivar",
+    "w": 12
+   },
+   {
+    "a": "Jaime",
+    "b": "Juan",
+    "w": 12
+   },
+   {
+    "a": "Juan",
+    "b": "Spain",
+    "w": 11
+   },
+   {
+    "a": "Castillo",
+    "b": "Count",
+    "w": 11
+   },
+   {
+    "a": "Alfonso",
+    "b": "Castillo",
+    "w": 11
+   },
+   {
+    "a": "Castillo",
+    "b": "Juan",
+    "w": 10
+   },
+   {
+    "a": "Alfonso",
+    "b": "Manolo",
+    "w": 10
+   },
+   {
+    "a": "Count",
+    "b": "Olivar",
+    "w": 9
+   },
+   {
+    "a": "Olivar",
+    "b": "Spain",
+    "w": 7
+   },
+   {
+    "a": "Alfonso",
+    "b": "Juan",
+    "w": 7
+   },
+   {
+    "a": "Alfonso",
+    "b": "Count",
+    "w": 7
+   },
+   {
+    "a": "Arcangel",
+    "b": "Count",
+    "w": 6
+   },
+   {
+    "a": "Castillo",
+    "b": "Olivar",
+    "w": 6
+   },
+   {
+    "a": "Arcangel",
+    "b": "Spain",
+    "w": 5
+   },
+   {
+    "a": "Alfonso",
+    "b": "Olivar",
+    "w": 5
+   },
+   {
+    "a": "Count",
+    "b": "Jaime",
+    "w": 5
+   },
+   {
+    "a": "Arcangel",
+    "b": "Jaime",
+    "w": 4
+   },
+   {
+    "a": "Emilio",
+    "b": "Juan",
+    "w": 4
+   },
+   {
+    "a": "Juan",
+    "b": "Juarez",
+    "w": 4
+   },
+   {
+    "a": "Count",
+    "b": "Emilio",
+    "w": 4
+   },
+   {
+    "a": "Count",
+    "b": "Juarez",
+    "w": 4
+   },
+   {
+    "a": "Count",
+    "b": "Spain",
+    "w": 3
+   },
+   {
+    "a": "Jaime",
+    "b": "Olivar",
+    "w": 3
+   },
+   {
+    "a": "Jaime",
+    "b": "Spain",
+    "w": 3
+   },
+   {
+    "a": "Castillo",
+    "b": "Emilio",
+    "w": 3
+   },
+   {
+    "a": "Castillo",
+    "b": "Juarez",
+    "w": 3
+   }
+  ],
+  "slices": 10,
+  "method": "The most-named proper nouns in HathiTrust's per-page word counts (can include places). Two are linked when named on the same page 3+ times. Columns are tenths of the book."
+ }
+}

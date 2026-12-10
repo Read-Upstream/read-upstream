@@ -1,0 +1,886 @@
+{
+ "slug": "american-pastoral",
+ "source": {
+  "name": "HathiTrust",
+  "id": "mdp.39015054073070",
+  "title": "American pastoral /",
+  "url": "https://babel.hathitrust.org/cgi/pt?id=mdp.39015054073070",
+  "edition": "1997"
+ },
+ "method": "word-counts",
+ "auto": true,
+ "role": "page",
+ "label": null,
+ "words": 159381,
+ "sentences": 10614,
+ "pages": 430,
+ "hours_silent": 10.6,
+ "hours_aloud": 17.7,
+ "difficulty": {
+  "fk_grade": 6.5,
+  "words_per_sentence": 15.0,
+  "median_sentence": null,
+  "long_sentence_share": null,
+  "syllables_per_word": 1.37
+ },
+ "dialogue_share": null,
+ "generated": "2026-12-10",
+ "vocabulary": {
+  "unique_words": 12767,
+  "ttr_1000": 0.41,
+  "rare_share": 0.0278,
+  "distinctive": [
+   {
+    "w": "ziti",
+    "n": 10
+   },
+   {
+    "w": "unendurable",
+    "n": 8
+   },
+   {
+    "w": "tannery",
+    "n": 21
+   },
+   {
+    "w": "underpass",
+    "n": 17
+   },
+   {
+    "w": "stuttering",
+    "n": 56
+   },
+   {
+    "w": "stutter",
+    "n": 31
+   },
+   {
+    "w": "antiwar",
+    "n": 11
+   },
+   {
+    "w": "chaperone",
+    "n": 12
+   },
+   {
+    "w": "glove",
+    "n": 106
+   },
+   {
+    "w": "loathsome",
+    "n": 8
+   },
+   {
+    "w": "transgression",
+    "n": 9
+   },
+   {
+    "w": "scrapbook",
+    "n": 9
+   },
+   {
+    "w": "pageant",
+    "n": 29
+   },
+   {
+    "w": "gloves",
+    "n": 88
+   },
+   {
+    "w": "forties",
+    "n": 8
+   },
+   {
+    "w": "townhouse",
+    "n": 8
+   },
+   {
+    "w": "renounce",
+    "n": 10
+   },
+   {
+    "w": "baseman",
+    "n": 9
+   },
+   {
+    "w": "skins",
+    "n": 33
+   },
+   {
+    "w": "momentarily",
+    "n": 8
+   },
+   {
+    "w": "cutters",
+    "n": 8
+   },
+   {
+    "w": "improbable",
+    "n": 8
+   },
+   {
+    "w": "futile",
+    "n": 10
+   },
+   {
+    "w": "cutter",
+    "n": 20
+   }
+  ],
+  "words_to_know": [
+   {
+    "w": "stuttering",
+    "n": 56
+   },
+   {
+    "w": "stutter",
+    "n": 31
+   },
+   {
+    "w": "tannery",
+    "n": 21
+   },
+   {
+    "w": "underpass",
+    "n": 17
+   },
+   {
+    "w": "chaperone",
+    "n": 12
+   },
+   {
+    "w": "antiwar",
+    "n": 11
+   },
+   {
+    "w": "renounce",
+    "n": 10
+   },
+   {
+    "w": "transgression",
+    "n": 9
+   },
+   {
+    "w": "scrapbook",
+    "n": 9
+   },
+   {
+    "w": "baseman",
+    "n": 9
+   },
+   {
+    "w": "townhouse",
+    "n": 8
+   },
+   {
+    "w": "momentarily",
+    "n": 8
+   },
+   {
+    "w": "loathsome",
+    "n": 8
+   },
+   {
+    "w": "improbable",
+    "n": 8
+   },
+   {
+    "w": "forties",
+    "n": 8
+   },
+   {
+    "w": "cutters",
+    "n": 8
+   },
+   {
+    "w": "whorehouse",
+    "n": 7
+   },
+   {
+    "w": "uttered",
+    "n": 7
+   },
+   {
+    "w": "tanned",
+    "n": 7
+   },
+   {
+    "w": "stuttered",
+    "n": 7
+   },
+   {
+    "w": "acceded",
+    "n": 7
+   },
+   {
+    "w": "unimaginable",
+    "n": 6
+   },
+   {
+    "w": "swimsuit",
+    "n": 6
+   },
+   {
+    "w": "stretcher",
+    "n": 6
+   },
+   {
+    "w": "ordinarily",
+    "n": 6
+   },
+   {
+    "w": "indestructible",
+    "n": 6
+   },
+   {
+    "w": "hayride",
+    "n": 6
+   },
+   {
+    "w": "gruesome",
+    "n": 6
+   },
+   {
+    "w": "flier",
+    "n": 6
+   },
+   {
+    "w": "dignified",
+    "n": 6
+   }
+  ]
+ },
+ "arc": {
+  "points": [
+   0.664,
+   0.444,
+   0.302,
+   0.2,
+   0.032,
+   -0.338,
+   -0.475,
+   -0.636,
+   -0.734,
+   -0.758,
+   -0.746,
+   -0.784,
+   -0.819,
+   -0.701,
+   -0.637,
+   -0.625,
+   -0.544,
+   -0.427,
+   -0.436,
+   -0.341,
+   -0.16,
+   0.008,
+   0.115,
+   0.281,
+   0.402,
+   0.503,
+   0.488,
+   0.55,
+   0.46,
+   0.285,
+   0.1,
+   -0.153,
+   -0.402,
+   -0.608,
+   -0.77,
+   -0.772,
+   -0.723,
+   -0.552,
+   -0.287,
+   0.038,
+   0.434,
+   0.74,
+   1.0,
+   1.164,
+   1.207,
+   1.155,
+   1.04,
+   0.783,
+   0.461,
+   0.123,
+   -0.087,
+   -0.245,
+   -0.408,
+   -0.567,
+   -0.723,
+   -0.96,
+   -1.095,
+   -1.244,
+   -1.414,
+   -1.694,
+   -1.996,
+   -2.203,
+   -2.368,
+   -2.44,
+   -2.348,
+   -2.216,
+   -1.93,
+   -1.573,
+   -1.132,
+   -0.671,
+   -0.212,
+   0.243,
+   0.663,
+   0.995,
+   1.266,
+   1.378,
+   1.448,
+   1.459,
+   1.434,
+   1.323,
+   1.225,
+   1.009,
+   0.821,
+   0.613,
+   0.439,
+   0.284,
+   0.215,
+   0.205,
+   0.309,
+   0.383,
+   0.593,
+   0.784,
+   0.989,
+   1.19,
+   1.376,
+   1.415,
+   1.486,
+   1.487,
+   1.498,
+   1.446
+  ],
+  "chapter_marks": [],
+  "method": "VADER word sentiment on each page's word counts (no text), 100 equal slices, smoothed, z-scored"
+ },
+ "cast": {
+  "nodes": [
+   {
+    "id": "Merry",
+    "mentions": 414,
+    "first_chapter": 2,
+    "by_chapter": [
+     0,
+     5,
+     58,
+     78,
+     42,
+     54,
+     53,
+     19,
+     65,
+     40
+    ]
+   },
+   {
+    "id": "Dawn",
+    "mentions": 413,
+    "first_chapter": 1,
+    "by_chapter": [
+     1,
+     3,
+     22,
+     22,
+     95,
+     20,
+     20,
+     77,
+     73,
+     80
+    ]
+   },
+   {
+    "id": "Levov",
+    "mentions": 194,
+    "first_chapter": 1,
+    "by_chapter": [
+     41,
+     15,
+     10,
+     10,
+     21,
+     12,
+     15,
+     23,
+     23,
+     24
+    ]
+   },
+   {
+    "id": "Newark",
+    "mentions": 174,
+    "first_chapter": 1,
+    "by_chapter": [
+     34,
+     13,
+     15,
+     27,
+     10,
+     31,
+     10,
+     14,
+     11,
+     9
+    ]
+   },
+   {
+    "id": "Orcutt",
+    "mentions": 170,
+    "first_chapter": 5,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     0,
+     6,
+     0,
+     0,
+     89,
+     55,
+     20
+    ]
+   },
+   {
+    "id": "Jerry",
+    "mentions": 139,
+    "first_chapter": 1,
+    "by_chapter": [
+     45,
+     38,
+     0,
+     0,
+     3,
+     2,
+     41,
+     3,
+     1,
+     6
+    ]
+   },
+   {
+    "id": "Seymour",
+    "mentions": 107,
+    "first_chapter": 1,
+    "by_chapter": [
+     4,
+     17,
+     6,
+     4,
+     12,
+     8,
+     20,
+     11,
+     13,
+     12
+    ]
+   },
+   {
+    "id": "Jersey",
+    "mentions": 104,
+    "first_chapter": 1,
+    "by_chapter": [
+     6,
+     7,
+     7,
+     9,
+     29,
+     3,
+     9,
+     9,
+     6,
+     19
+    ]
+   },
+   {
+    "id": "America",
+    "mentions": 103,
+    "first_chapter": 1,
+    "by_chapter": [
+     5,
+     6,
+     6,
+     7,
+     23,
+     13,
+     17,
+     11,
+     5,
+     10
+    ]
+   },
+   {
+    "id": "Rimrock",
+    "mentions": 85,
+    "first_chapter": 1,
+    "by_chapter": [
+     3,
+     9,
+     10,
+     20,
+     10,
+     6,
+     5,
+     13,
+     3,
+     6
+    ]
+   },
+   {
+    "id": "York",
+    "mentions": 83,
+    "first_chapter": 1,
+    "by_chapter": [
+     9,
+     5,
+     39,
+     10,
+     2,
+     6,
+     1,
+     7,
+     2,
+     2
+    ]
+   },
+   {
+    "id": "Rita",
+    "mentions": 75,
+    "first_chapter": 3,
+    "by_chapter": [
+     0,
+     0,
+     7,
+     33,
+     2,
+     8,
+     3,
+     0,
+     20,
+     2
+    ]
+   }
+  ],
+  "edges": [
+   {
+    "a": "Dawn",
+    "b": "Merry",
+    "w": 84
+   },
+   {
+    "a": "Levov",
+    "b": "Merry",
+    "w": 48
+   },
+   {
+    "a": "Dawn",
+    "b": "Levov",
+    "w": 45
+   },
+   {
+    "a": "Levov",
+    "b": "Seymour",
+    "w": 39
+   },
+   {
+    "a": "Dawn",
+    "b": "Orcutt",
+    "w": 39
+   },
+   {
+    "a": "Dawn",
+    "b": "Jersey",
+    "w": 38
+   },
+   {
+    "a": "Merry",
+    "b": "Rimrock",
+    "w": 38
+   },
+   {
+    "a": "Levov",
+    "b": "Newark",
+    "w": 36
+   },
+   {
+    "a": "Merry",
+    "b": "Rita",
+    "w": 35
+   },
+   {
+    "a": "Dawn",
+    "b": "Seymour",
+    "w": 33
+   },
+   {
+    "a": "Merry",
+    "b": "Newark",
+    "w": 32
+   },
+   {
+    "a": "Levov",
+    "b": "Rimrock",
+    "w": 30
+   },
+   {
+    "a": "Merry",
+    "b": "York",
+    "w": 30
+   },
+   {
+    "a": "Merry",
+    "b": "Seymour",
+    "w": 29
+   },
+   {
+    "a": "Jersey",
+    "b": "Levov",
+    "w": 27
+   },
+   {
+    "a": "America",
+    "b": "Dawn",
+    "w": 27
+   },
+   {
+    "a": "Dawn",
+    "b": "Rimrock",
+    "w": 27
+   },
+   {
+    "a": "Jersey",
+    "b": "Merry",
+    "w": 27
+   },
+   {
+    "a": "Levov",
+    "b": "Orcutt",
+    "w": 23
+   },
+   {
+    "a": "Jerry",
+    "b": "Levov",
+    "w": 22
+   },
+   {
+    "a": "America",
+    "b": "Levov",
+    "w": 22
+   },
+   {
+    "a": "America",
+    "b": "Merry",
+    "w": 22
+   },
+   {
+    "a": "Merry",
+    "b": "Orcutt",
+    "w": 22
+   },
+   {
+    "a": "Jersey",
+    "b": "Newark",
+    "w": 21
+   },
+   {
+    "a": "Newark",
+    "b": "Seymour",
+    "w": 20
+   },
+   {
+    "a": "Jersey",
+    "b": "Rimrock",
+    "w": 20
+   },
+   {
+    "a": "Jersey",
+    "b": "Seymour",
+    "w": 20
+   },
+   {
+    "a": "Dawn",
+    "b": "Newark",
+    "w": 20
+   },
+   {
+    "a": "America",
+    "b": "Jersey",
+    "w": 19
+   },
+   {
+    "a": "Newark",
+    "b": "Rimrock",
+    "w": 16
+   },
+   {
+    "a": "America",
+    "b": "Rimrock",
+    "w": 16
+   },
+   {
+    "a": "Jerry",
+    "b": "Seymour",
+    "w": 16
+   },
+   {
+    "a": "America",
+    "b": "Newark",
+    "w": 15
+   },
+   {
+    "a": "America",
+    "b": "Seymour",
+    "w": 15
+   },
+   {
+    "a": "Rimrock",
+    "b": "Seymour",
+    "w": 15
+   },
+   {
+    "a": "Rimrock",
+    "b": "York",
+    "w": 15
+   },
+   {
+    "a": "Dawn",
+    "b": "York",
+    "w": 13
+   },
+   {
+    "a": "Dawn",
+    "b": "Rita",
+    "w": 12
+   },
+   {
+    "a": "Levov",
+    "b": "York",
+    "w": 11
+   },
+   {
+    "a": "Seymour",
+    "b": "York",
+    "w": 11
+   },
+   {
+    "a": "Jerry",
+    "b": "Newark",
+    "w": 11
+   },
+   {
+    "a": "Rimrock",
+    "b": "Rita",
+    "w": 11
+   },
+   {
+    "a": "Newark",
+    "b": "Orcutt",
+    "w": 11
+   },
+   {
+    "a": "Newark",
+    "b": "Rita",
+    "w": 10
+   },
+   {
+    "a": "Rita",
+    "b": "York",
+    "w": 10
+   },
+   {
+    "a": "Jersey",
+    "b": "Orcutt",
+    "w": 10
+   },
+   {
+    "a": "Orcutt",
+    "b": "Rimrock",
+    "w": 10
+   },
+   {
+    "a": "America",
+    "b": "York",
+    "w": 9
+   },
+   {
+    "a": "Newark",
+    "b": "York",
+    "w": 9
+   },
+   {
+    "a": "Jersey",
+    "b": "York",
+    "w": 9
+   },
+   {
+    "a": "Jerry",
+    "b": "Merry",
+    "w": 9
+   },
+   {
+    "a": "Levov",
+    "b": "Rita",
+    "w": 9
+   },
+   {
+    "a": "Jerry",
+    "b": "Jersey",
+    "w": 8
+   },
+   {
+    "a": "Orcutt",
+    "b": "Seymour",
+    "w": 7
+   },
+   {
+    "a": "America",
+    "b": "Orcutt",
+    "w": 7
+   },
+   {
+    "a": "Jerry",
+    "b": "Rimrock",
+    "w": 6
+   },
+   {
+    "a": "Dawn",
+    "b": "Jerry",
+    "w": 6
+   },
+   {
+    "a": "Orcutt",
+    "b": "Rita",
+    "w": 6
+   },
+   {
+    "a": "Jersey",
+    "b": "Rita",
+    "w": 5
+   },
+   {
+    "a": "America",
+    "b": "Rita",
+    "w": 5
+   },
+   {
+    "a": "America",
+    "b": "Jerry",
+    "w": 4
+   },
+   {
+    "a": "Jerry",
+    "b": "Orcutt",
+    "w": 4
+   },
+   {
+    "a": "Orcutt",
+    "b": "York",
+    "w": 3
+   }
+  ],
+  "slices": 10,
+  "method": "The most-named proper nouns in HathiTrust's per-page word counts (can include places). Two are linked when named on the same page 3+ times. Columns are tenths of the book."
+ }
+}

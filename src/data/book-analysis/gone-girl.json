@@ -1,0 +1,856 @@
+{
+ "slug": "gone-girl",
+ "source": {
+  "name": "HathiTrust",
+  "id": "cub.u183049353686",
+  "title": "Gone girl /",
+  "url": "https://babel.hathitrust.org/cgi/pt?id=cub.u183049353686",
+  "edition": "2012"
+ },
+ "method": "word-counts",
+ "auto": true,
+ "role": "page",
+ "label": null,
+ "words": 151073,
+ "sentences": 12827,
+ "pages": 482,
+ "hours_silent": 10.1,
+ "hours_aloud": 16.8,
+ "difficulty": {
+  "fk_grade": 4.4,
+  "words_per_sentence": 11.8,
+  "median_sentence": null,
+  "long_sentence_share": null,
+  "syllables_per_word": 1.31
+ },
+ "dialogue_share": null,
+ "generated": "2026-12-10",
+ "vocabulary": {
+  "unique_words": 11513,
+  "ttr_1000": 0.437,
+  "rare_share": 0.0279,
+  "distinctive": [
+   {
+    "w": "woodshed",
+    "n": 33
+   },
+   {
+    "w": "housewarming",
+    "n": 8
+   },
+   {
+    "w": "crummy",
+    "n": 9
+   },
+   {
+    "w": "peered",
+    "n": 9
+   },
+   {
+    "w": "muttered",
+    "n": 12
+   },
+   {
+    "w": "tulips",
+    "n": 11
+   },
+   {
+    "w": "leaned",
+    "n": 29
+   },
+   {
+    "w": "visor",
+    "n": 10
+   },
+   {
+    "w": "nodded",
+    "n": 26
+   },
+   {
+    "w": "shrugged",
+    "n": 21
+   },
+   {
+    "w": "cuckoo",
+    "n": 13
+   },
+   {
+    "w": "picturing",
+    "n": 8
+   },
+   {
+    "w": "phoned",
+    "n": 17
+   },
+   {
+    "w": "quizzes",
+    "n": 10
+   },
+   {
+    "w": "frowned",
+    "n": 14
+   },
+   {
+    "w": "triplets",
+    "n": 9
+   },
+   {
+    "w": "doorbell",
+    "n": 8
+   },
+   {
+    "w": "shuffling",
+    "n": 8
+   },
+   {
+    "w": "whispered",
+    "n": 19
+   },
+   {
+    "w": "glanced",
+    "n": 10
+   },
+   {
+    "w": "framing",
+    "n": 24
+   },
+   {
+    "w": "stared",
+    "n": 25
+   },
+   {
+    "w": "blond",
+    "n": 22
+   },
+   {
+    "w": "fingerprints",
+    "n": 13
+   }
+  ],
+  "words_to_know": [
+   {
+    "w": "woodshed",
+    "n": 33
+   },
+   {
+    "w": "phoned",
+    "n": 17
+   },
+   {
+    "w": "frowned",
+    "n": 14
+   },
+   {
+    "w": "cuckoo",
+    "n": 13
+   },
+   {
+    "w": "muttered",
+    "n": 12
+   },
+   {
+    "w": "tulips",
+    "n": 11
+   },
+   {
+    "w": "visor",
+    "n": 10
+   },
+   {
+    "w": "quizzes",
+    "n": 10
+   },
+   {
+    "w": "glanced",
+    "n": 10
+   },
+   {
+    "w": "triplets",
+    "n": 9
+   },
+   {
+    "w": "peered",
+    "n": 9
+   },
+   {
+    "w": "crummy",
+    "n": 9
+   },
+   {
+    "w": "shuffling",
+    "n": 8
+   },
+   {
+    "w": "picturing",
+    "n": 8
+   },
+   {
+    "w": "housewarming",
+    "n": 8
+   },
+   {
+    "w": "doorbell",
+    "n": 8
+   },
+   {
+    "w": "tugging",
+    "n": 7
+   },
+   {
+    "w": "reread",
+    "n": 7
+   },
+   {
+    "w": "layoffs",
+    "n": 7
+   },
+   {
+    "w": "hovered",
+    "n": 7
+   },
+   {
+    "w": "flushed",
+    "n": 7
+   },
+   {
+    "w": "ducked",
+    "n": 7
+   },
+   {
+    "w": "delicately",
+    "n": 7
+   },
+   {
+    "w": "damning",
+    "n": 7
+   },
+   {
+    "w": "crepes",
+    "n": 7
+   },
+   {
+    "w": "boyhood",
+    "n": 7
+   },
+   {
+    "w": "alibi",
+    "n": 7
+   },
+   {
+    "w": "yanked",
+    "n": 6
+   },
+   {
+    "w": "ushered",
+    "n": 6
+   },
+   {
+    "w": "tumbler",
+    "n": 6
+   }
+  ]
+ },
+ "arc": {
+  "points": [
+   2.329,
+   2.415,
+   2.466,
+   2.449,
+   2.315,
+   2.192,
+   2.018,
+   1.81,
+   1.552,
+   1.269,
+   0.868,
+   0.448,
+   0.076,
+   -0.106,
+   -0.26,
+   -0.341,
+   -0.403,
+   -0.427,
+   -0.35,
+   -0.223,
+   -0.063,
+   0.114,
+   0.233,
+   0.305,
+   0.356,
+   0.418,
+   0.498,
+   0.538,
+   0.559,
+   0.63,
+   0.686,
+   0.693,
+   0.741,
+   0.821,
+   0.976,
+   1.113,
+   1.196,
+   1.304,
+   1.269,
+   1.239,
+   1.204,
+   1.129,
+   0.957,
+   0.661,
+   0.364,
+   0.119,
+   -0.111,
+   -0.223,
+   -0.382,
+   -0.449,
+   -0.537,
+   -0.567,
+   -0.544,
+   -0.498,
+   -0.489,
+   -0.543,
+   -0.594,
+   -0.62,
+   -0.714,
+   -0.724,
+   -0.728,
+   -0.78,
+   -0.852,
+   -0.905,
+   -0.911,
+   -0.94,
+   -0.917,
+   -0.839,
+   -0.783,
+   -0.753,
+   -0.628,
+   -0.519,
+   -0.433,
+   -0.389,
+   -0.325,
+   -0.336,
+   -0.379,
+   -0.45,
+   -0.551,
+   -0.742,
+   -0.9,
+   -1.011,
+   -1.047,
+   -1.194,
+   -1.264,
+   -1.382,
+   -1.519,
+   -1.541,
+   -1.495,
+   -1.446,
+   -1.417,
+   -1.311,
+   -1.115,
+   -0.92,
+   -0.657,
+   -0.294,
+   -0.145,
+   0.01,
+   0.194,
+   0.447
+  ],
+  "chapter_marks": [],
+  "method": "VADER word sentiment on each page's word counts (no text), 100 equal slices, smoothed, z-scored"
+ },
+ "cast": {
+  "nodes": [
+   {
+    "id": "Amy",
+    "mentions": 921,
+    "first_chapter": 1,
+    "by_chapter": [
+     104,
+     93,
+     85,
+     98,
+     109,
+     81,
+     91,
+     80,
+     78,
+     102
+    ]
+   },
+   {
+    "id": "Nick",
+    "mentions": 647,
+    "first_chapter": 1,
+    "by_chapter": [
+     23,
+     73,
+     47,
+     65,
+     65,
+     74,
+     67,
+     57,
+     90,
+     86
+    ]
+   },
+   {
+    "id": "Boney",
+    "mentions": 192,
+    "first_chapter": 1,
+    "by_chapter": [
+     16,
+     23,
+     10,
+     14,
+     52,
+     2,
+     2,
+     4,
+     41,
+     28
+    ]
+   },
+   {
+    "id": "Desi",
+    "mentions": 169,
+    "first_chapter": 3,
+    "by_chapter": [
+     0,
+     0,
+     15,
+     5,
+     39,
+     0,
+     0,
+     34,
+     48,
+     28
+    ]
+   },
+   {
+    "id": "Andie",
+    "mentions": 148,
+    "first_chapter": 4,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     46,
+     8,
+     30,
+     25,
+     18,
+     16,
+     5
+    ]
+   },
+   {
+    "id": "Tanner",
+    "mentions": 138,
+    "first_chapter": 6,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     25,
+     36,
+     43,
+     27,
+     7
+    ]
+   },
+   {
+    "id": "Gilpin",
+    "mentions": 118,
+    "first_chapter": 1,
+    "by_chapter": [
+     14,
+     28,
+     3,
+     10,
+     35,
+     1,
+     5,
+     1,
+     18,
+     3
+    ]
+   },
+   {
+    "id": "Rand",
+    "mentions": 115,
+    "first_chapter": 1,
+    "by_chapter": [
+     3,
+     28,
+     27,
+     17,
+     15,
+     2,
+     14,
+     0,
+     1,
+     8
+    ]
+   },
+   {
+    "id": "Dunne",
+    "mentions": 90,
+    "first_chapter": 1,
+    "by_chapter": [
+     6,
+     3,
+     7,
+     13,
+     19,
+     6,
+     8,
+     8,
+     13,
+     7
+    ]
+   },
+   {
+    "id": "Marybeth",
+    "mentions": 90,
+    "first_chapter": 1,
+    "by_chapter": [
+     3,
+     27,
+     19,
+     3,
+     7,
+     6,
+     13,
+     1,
+     1,
+     10
+    ]
+   },
+   {
+    "id": "York",
+    "mentions": 64,
+    "first_chapter": 1,
+    "by_chapter": [
+     20,
+     7,
+     13,
+     5,
+     4,
+     5,
+     4,
+     2,
+     3,
+     1
+    ]
+   },
+   {
+    "id": "Greta",
+    "mentions": 60,
+    "first_chapter": 7,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     38,
+     20,
+     0,
+     2
+    ]
+   }
+  ],
+  "edges": [
+   {
+    "a": "Amy",
+    "b": "Nick",
+    "w": 192
+   },
+   {
+    "a": "Amy",
+    "b": "Boney",
+    "w": 62
+   },
+   {
+    "a": "Boney",
+    "b": "Nick",
+    "w": 54
+   },
+   {
+    "a": "Amy",
+    "b": "Dunne",
+    "w": 52
+   },
+   {
+    "a": "Amy",
+    "b": "Gilpin",
+    "w": 49
+   },
+   {
+    "a": "Amy",
+    "b": "Desi",
+    "w": 49
+   },
+   {
+    "a": "Amy",
+    "b": "Tanner",
+    "w": 49
+   },
+   {
+    "a": "Nick",
+    "b": "Tanner",
+    "w": 49
+   },
+   {
+    "a": "Amy",
+    "b": "Andie",
+    "w": 45
+   },
+   {
+    "a": "Dunne",
+    "b": "Nick",
+    "w": 44
+   },
+   {
+    "a": "Boney",
+    "b": "Gilpin",
+    "w": 44
+   },
+   {
+    "a": "Andie",
+    "b": "Nick",
+    "w": 44
+   },
+   {
+    "a": "Gilpin",
+    "b": "Nick",
+    "w": 43
+   },
+   {
+    "a": "Desi",
+    "b": "Nick",
+    "w": 43
+   },
+   {
+    "a": "Amy",
+    "b": "Rand",
+    "w": 41
+   },
+   {
+    "a": "Amy",
+    "b": "Marybeth",
+    "w": 35
+   },
+   {
+    "a": "Nick",
+    "b": "York",
+    "w": 33
+   },
+   {
+    "a": "Amy",
+    "b": "York",
+    "w": 32
+   },
+   {
+    "a": "Marybeth",
+    "b": "Rand",
+    "w": 31
+   },
+   {
+    "a": "Nick",
+    "b": "Rand",
+    "w": 30
+   },
+   {
+    "a": "Marybeth",
+    "b": "Nick",
+    "w": 26
+   },
+   {
+    "a": "Andie",
+    "b": "Tanner",
+    "w": 18
+   },
+   {
+    "a": "Boney",
+    "b": "Tanner",
+    "w": 17
+   },
+   {
+    "a": "Boney",
+    "b": "Dunne",
+    "w": 13
+   },
+   {
+    "a": "Dunne",
+    "b": "Rand",
+    "w": 13
+   },
+   {
+    "a": "Boney",
+    "b": "Desi",
+    "w": 12
+   },
+   {
+    "a": "Boney",
+    "b": "Rand",
+    "w": 11
+   },
+   {
+    "a": "Gilpin",
+    "b": "Tanner",
+    "w": 11
+   },
+   {
+    "a": "Dunne",
+    "b": "Marybeth",
+    "w": 9
+   },
+   {
+    "a": "Desi",
+    "b": "Gilpin",
+    "w": 9
+   },
+   {
+    "a": "Andie",
+    "b": "Dunne",
+    "w": 9
+   },
+   {
+    "a": "Amy",
+    "b": "Greta",
+    "w": 9
+   },
+   {
+    "a": "Greta",
+    "b": "Nick",
+    "w": 9
+   },
+   {
+    "a": "Dunne",
+    "b": "Gilpin",
+    "w": 8
+   },
+   {
+    "a": "Gilpin",
+    "b": "Rand",
+    "w": 8
+   },
+   {
+    "a": "Desi",
+    "b": "Rand",
+    "w": 8
+   },
+   {
+    "a": "Andie",
+    "b": "Boney",
+    "w": 8
+   },
+   {
+    "a": "Andie",
+    "b": "Desi",
+    "w": 8
+   },
+   {
+    "a": "Boney",
+    "b": "Marybeth",
+    "w": 7
+   },
+   {
+    "a": "Desi",
+    "b": "Marybeth",
+    "w": 7
+   },
+   {
+    "a": "Desi",
+    "b": "Dunne",
+    "w": 7
+   },
+   {
+    "a": "Tanner",
+    "b": "York",
+    "w": 7
+   },
+   {
+    "a": "Dunne",
+    "b": "Tanner",
+    "w": 7
+   },
+   {
+    "a": "Boney",
+    "b": "York",
+    "w": 6
+   },
+   {
+    "a": "Gilpin",
+    "b": "York",
+    "w": 6
+   },
+   {
+    "a": "Andie",
+    "b": "York",
+    "w": 6
+   },
+   {
+    "a": "Andie",
+    "b": "Rand",
+    "w": 6
+   },
+   {
+    "a": "Rand",
+    "b": "York",
+    "w": 5
+   },
+   {
+    "a": "Dunne",
+    "b": "York",
+    "w": 5
+   },
+   {
+    "a": "Gilpin",
+    "b": "Marybeth",
+    "w": 5
+   },
+   {
+    "a": "Andie",
+    "b": "Gilpin",
+    "w": 5
+   },
+   {
+    "a": "Rand",
+    "b": "Tanner",
+    "w": 5
+   },
+   {
+    "a": "Desi",
+    "b": "York",
+    "w": 4
+   },
+   {
+    "a": "Marybeth",
+    "b": "Tanner",
+    "w": 4
+   },
+   {
+    "a": "Dunne",
+    "b": "Greta",
+    "w": 4
+   },
+   {
+    "a": "Marybeth",
+    "b": "York",
+    "w": 3
+   },
+   {
+    "a": "Andie",
+    "b": "Marybeth",
+    "w": 3
+   }
+  ],
+  "slices": 10,
+  "method": "The most-named proper nouns in HathiTrust's per-page word counts (can include places). Two are linked when named on the same page 3+ times. Columns are tenths of the book."
+ }
+}

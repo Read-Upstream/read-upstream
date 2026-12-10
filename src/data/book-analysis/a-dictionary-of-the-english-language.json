@@ -1,0 +1,901 @@
+{
+ "slug": "a-dictionary-of-the-english-language",
+ "source": {
+  "name": "HathiTrust",
+  "id": "hvd.hxkcgb",
+  "title": "A dictionary of the English language : in which the words are deduced from their originals, explained in their different meanings, and authorized by the names o",
+  "url": "https://babel.hathitrust.org/cgi/pt?id=hvd.hxkcgb",
+  "edition": "1766"
+ },
+ "method": "word-counts",
+ "auto": true,
+ "role": "page",
+ "label": null,
+ "words": 580216,
+ "sentences": 239648,
+ "pages": 1128,
+ "hours_silent": 38.7,
+ "hours_aloud": 64.5,
+ "difficulty": {
+  "fk_grade": 4.9,
+  "words_per_sentence": 2.4,
+  "median_sentence": null,
+  "long_sentence_share": null,
+  "syllables_per_word": 1.65
+ },
+ "dialogue_share": null,
+ "generated": "2026-12-10",
+ "vocabulary": {
+  "unique_words": 76093,
+  "ttr_1000": 0.485,
+  "rare_share": 0.0958,
+  "distinctive": [
+   {
+    "w": "fuch",
+    "n": 150
+   },
+   {
+    "w": "paff",
+    "n": 119
+   },
+   {
+    "w": "reft",
+    "n": 93
+   },
+   {
+    "w": "falt",
+    "n": 79
+   },
+   {
+    "w": "particip",
+    "n": 50
+   },
+   {
+    "w": "faid",
+    "n": 44
+   },
+   {
+    "w": "lefs",
+    "n": 32
+   },
+   {
+    "w": "preterite",
+    "n": 216
+   },
+   {
+    "w": "contrariety",
+    "n": 43
+   },
+   {
+    "w": "fome",
+    "n": 234
+   },
+   {
+    "w": "elfe",
+    "n": 31
+   },
+   {
+    "w": "duft",
+    "n": 20
+   },
+   {
+    "w": "fimple",
+    "n": 31
+   },
+   {
+    "w": "grafs",
+    "n": 27
+   },
+   {
+    "w": "publick",
+    "n": 175
+   },
+   {
+    "w": "flave",
+    "n": 16
+   },
+   {
+    "w": "filk",
+    "n": 38
+   },
+   {
+    "w": "beart",
+    "n": 21
+   },
+   {
+    "w": "variegate",
+    "n": 20
+   },
+   {
+    "w": "deject",
+    "n": 18
+   },
+   {
+    "w": "facio",
+    "n": 35
+   },
+   {
+    "w": "forry",
+    "n": 21
+   },
+   {
+    "w": "fuit",
+    "n": 49
+   },
+   {
+    "w": "lity",
+    "n": 18
+   }
+  ],
+  "words_to_know": [
+   {
+    "w": "publick",
+    "n": 175
+   },
+   {
+    "w": "participle",
+    "n": 144
+   },
+   {
+    "w": "deprive",
+    "n": 89
+   },
+   {
+    "w": "reproach",
+    "n": 88
+   },
+   {
+    "w": "fides",
+    "n": 72
+   },
+   {
+    "w": "anciently",
+    "n": 61
+   },
+   {
+    "w": "reverence",
+    "n": 58
+   },
+   {
+    "w": "tumult",
+    "n": 57
+   },
+   {
+    "w": "oblique",
+    "n": 57
+   },
+   {
+    "w": "confine",
+    "n": 57
+   },
+   {
+    "w": "adorn",
+    "n": 57
+   },
+   {
+    "w": "artifice",
+    "n": 55
+   },
+   {
+    "w": "pronoun",
+    "n": 51
+   },
+   {
+    "w": "continuance",
+    "n": 49
+   },
+   {
+    "w": "whence",
+    "n": 48
+   },
+   {
+    "w": "merriment",
+    "n": 46
+   },
+   {
+    "w": "founds",
+    "n": 45
+   },
+   {
+    "w": "habitation",
+    "n": 44
+   },
+   {
+    "w": "agreeable",
+    "n": 44
+   },
+   {
+    "w": "plunder",
+    "n": 42
+   },
+   {
+    "w": "vigour",
+    "n": 41
+   },
+   {
+    "w": "trifling",
+    "n": 40
+   },
+   {
+    "w": "procure",
+    "n": 40
+   },
+   {
+    "w": "mingled",
+    "n": 40
+   },
+   {
+    "w": "wretch",
+    "n": 39
+   },
+   {
+    "w": "vehemence",
+    "n": 39
+   },
+   {
+    "w": "civility",
+    "n": 39
+   },
+   {
+    "w": "vehement",
+    "n": 38
+   },
+   {
+    "w": "countenance",
+    "n": 38
+   },
+   {
+    "w": "commotion",
+    "n": 38
+   }
+  ]
+ },
+ "arc": {
+  "points": [
+   2.707,
+   2.562,
+   2.41,
+   2.266,
+   2.144,
+   1.919,
+   1.593,
+   1.331,
+   1.16,
+   1.004,
+   0.94,
+   0.913,
+   0.94,
+   0.957,
+   0.946,
+   0.933,
+   0.862,
+   0.69,
+   0.469,
+   0.137,
+   -0.299,
+   -0.779,
+   -1.217,
+   -1.523,
+   -1.698,
+   -1.803,
+   -1.822,
+   -1.779,
+   -1.687,
+   -1.426,
+   -1.135,
+   -0.807,
+   -0.479,
+   -0.229,
+   -0.006,
+   0.207,
+   0.452,
+   0.73,
+   0.914,
+   1.047,
+   1.031,
+   0.879,
+   0.779,
+   0.636,
+   0.483,
+   0.296,
+   0.151,
+   0.077,
+   0.128,
+   0.229,
+   0.349,
+   0.397,
+   0.483,
+   0.553,
+   0.561,
+   0.473,
+   0.344,
+   0.046,
+   -0.122,
+   -0.229,
+   -0.279,
+   -0.258,
+   -0.246,
+   -0.189,
+   -0.1,
+   0.02,
+   0.255,
+   0.353,
+   0.432,
+   0.425,
+   0.337,
+   0.262,
+   0.173,
+   0.032,
+   -0.165,
+   -0.41,
+   -0.615,
+   -0.84,
+   -0.922,
+   -0.997,
+   -1.038,
+   -1.053,
+   -0.993,
+   -0.93,
+   -0.848,
+   -0.746,
+   -0.593,
+   -0.592,
+   -0.628,
+   -0.709,
+   -0.757,
+   -0.83,
+   -0.871,
+   -0.941,
+   -1.024,
+   -1.146,
+   -1.183,
+   -1.176,
+   -1.139,
+   -1.159
+  ],
+  "chapter_marks": [],
+  "method": "VADER word sentiment on each page's word counts (no text), 100 equal slices, smoothed, z-scored"
+ },
+ "cast": {
+  "nodes": [
+   {
+    "id": "Shakespeare",
+    "mentions": 5954,
+    "first_chapter": 1,
+    "by_chapter": [
+     267,
+     516,
+     494,
+     568,
+     587,
+     595,
+     637,
+     597,
+     722,
+     971
+    ]
+   },
+   {
+    "id": "Latin",
+    "mentions": 5710,
+    "first_chapter": 1,
+    "by_chapter": [
+     225,
+     429,
+     756,
+     617,
+     709,
+     592,
+     690,
+     758,
+     466,
+     468
+    ]
+   },
+   {
+    "id": "Dryden",
+    "mentions": 4529,
+    "first_chapter": 1,
+    "by_chapter": [
+     316,
+     451,
+     396,
+     411,
+     452,
+     455,
+     391,
+     421,
+     578,
+     658
+    ]
+   },
+   {
+    "id": "Bacon",
+    "mentions": 2517,
+    "first_chapter": 1,
+    "by_chapter": [
+     169,
+     256,
+     234,
+     250,
+     220,
+     263,
+     257,
+     256,
+     318,
+     294
+    ]
+   },
+   {
+    "id": "Milton",
+    "mentions": 2507,
+    "first_chapter": 1,
+    "by_chapter": [
+     138,
+     174,
+     179,
+     195,
+     223,
+     172,
+     233,
+     334,
+     343,
+     516
+    ]
+   },
+   {
+    "id": "Saxon",
+    "mentions": 1915,
+    "first_chapter": 1,
+    "by_chapter": [
+     70,
+     187,
+     144,
+     171,
+     221,
+     278,
+     72,
+     174,
+     301,
+     297
+    ]
+   },
+   {
+    "id": "Pope",
+    "mentions": 1692,
+    "first_chapter": 1,
+    "by_chapter": [
+     142,
+     196,
+     160,
+     155,
+     190,
+     147,
+     123,
+     164,
+     176,
+     239
+    ]
+   },
+   {
+    "id": "Addison",
+    "mentions": 1439,
+    "first_chapter": 1,
+    "by_chapter": [
+     95,
+     163,
+     127,
+     128,
+     130,
+     146,
+     145,
+     159,
+     162,
+     184
+    ]
+   },
+   {
+    "id": "Locke",
+    "mentions": 1389,
+    "first_chapter": 1,
+    "by_chapter": [
+     110,
+     142,
+     155,
+     122,
+     139,
+     114,
+     127,
+     144,
+     160,
+     176
+    ]
+   },
+   {
+    "id": "Hooker",
+    "mentions": 1184,
+    "first_chapter": 1,
+    "by_chapter": [
+     78,
+     126,
+     121,
+     124,
+     117,
+     101,
+     118,
+     92,
+     115,
+     192
+    ]
+   },
+   {
+    "id": "Spenser",
+    "mentions": 1154,
+    "first_chapter": 1,
+    "by_chapter": [
+     42,
+     98,
+     94,
+     135,
+     119,
+     119,
+     98,
+     105,
+     130,
+     214
+    ]
+   },
+   {
+    "id": "South",
+    "mentions": 1128,
+    "first_chapter": 1,
+    "by_chapter": [
+     90,
+     126,
+     116,
+     98,
+     113,
+     94,
+     113,
+     121,
+     117,
+     140
+    ]
+   }
+  ],
+  "edges": [
+   {
+    "a": "Dryden",
+    "b": "Shakespeare",
+    "w": 1019
+   },
+   {
+    "a": "Bacon",
+    "b": "Shakespeare",
+    "w": 930
+   },
+   {
+    "a": "Bacon",
+    "b": "Dryden",
+    "w": 922
+   },
+   {
+    "a": "Milton",
+    "b": "Shakespeare",
+    "w": 909
+   },
+   {
+    "a": "Dryden",
+    "b": "Milton",
+    "w": 897
+   },
+   {
+    "a": "Latin",
+    "b": "Shakespeare",
+    "w": 872
+   },
+   {
+    "a": "Dryden",
+    "b": "Latin",
+    "w": 852
+   },
+   {
+    "a": "Bacon",
+    "b": "Milton",
+    "w": 813
+   },
+   {
+    "a": "Pope",
+    "b": "Shakespeare",
+    "w": 797
+   },
+   {
+    "a": "Dryden",
+    "b": "Pope",
+    "w": 789
+   },
+   {
+    "a": "Bacon",
+    "b": "Latin",
+    "w": 781
+   },
+   {
+    "a": "Latin",
+    "b": "Milton",
+    "w": 768
+   },
+   {
+    "a": "Addison",
+    "b": "Shakespeare",
+    "w": 750
+   },
+   {
+    "a": "Addison",
+    "b": "Dryden",
+    "w": 740
+   },
+   {
+    "a": "Bacon",
+    "b": "Pope",
+    "w": 732
+   },
+   {
+    "a": "Locke",
+    "b": "Shakespeare",
+    "w": 720
+   },
+   {
+    "a": "Dryden",
+    "b": "Locke",
+    "w": 708
+   },
+   {
+    "a": "Milton",
+    "b": "Pope",
+    "w": 708
+   },
+   {
+    "a": "Addison",
+    "b": "Bacon",
+    "w": 675
+   },
+   {
+    "a": "Latin",
+    "b": "Pope",
+    "w": 667
+   },
+   {
+    "a": "Addison",
+    "b": "Milton",
+    "w": 666
+   },
+   {
+    "a": "Bacon",
+    "b": "Locke",
+    "w": 662
+   },
+   {
+    "a": "Shakespeare",
+    "b": "South",
+    "w": 653
+   },
+   {
+    "a": "Dryden",
+    "b": "South",
+    "w": 648
+   },
+   {
+    "a": "Hooker",
+    "b": "Shakespeare",
+    "w": 646
+   },
+   {
+    "a": "Saxon",
+    "b": "Shakespeare",
+    "w": 644
+   },
+   {
+    "a": "Dryden",
+    "b": "Saxon",
+    "w": 642
+   },
+   {
+    "a": "Dryden",
+    "b": "Hooker",
+    "w": 641
+   },
+   {
+    "a": "Shakespeare",
+    "b": "Spenser",
+    "w": 636
+   },
+   {
+    "a": "Dryden",
+    "b": "Spenser",
+    "w": 629
+   },
+   {
+    "a": "Locke",
+    "b": "Milton",
+    "w": 628
+   },
+   {
+    "a": "Addison",
+    "b": "Latin",
+    "w": 615
+   },
+   {
+    "a": "Bacon",
+    "b": "Hooker",
+    "w": 595
+   },
+   {
+    "a": "Addison",
+    "b": "Pope",
+    "w": 592
+   },
+   {
+    "a": "Bacon",
+    "b": "South",
+    "w": 591
+   },
+   {
+    "a": "Latin",
+    "b": "Locke",
+    "w": 587
+   },
+   {
+    "a": "Hooker",
+    "b": "Milton",
+    "w": 583
+   },
+   {
+    "a": "Milton",
+    "b": "South",
+    "w": 576
+   },
+   {
+    "a": "Bacon",
+    "b": "Saxon",
+    "w": 576
+   },
+   {
+    "a": "Bacon",
+    "b": "Spenser",
+    "w": 570
+   },
+   {
+    "a": "Locke",
+    "b": "Pope",
+    "w": 565
+   },
+   {
+    "a": "Milton",
+    "b": "Saxon",
+    "w": 564
+   },
+   {
+    "a": "Milton",
+    "b": "Spenser",
+    "w": 553
+   },
+   {
+    "a": "Hooker",
+    "b": "Latin",
+    "w": 552
+   },
+   {
+    "a": "Latin",
+    "b": "South",
+    "w": 549
+   },
+   {
+    "a": "Addison",
+    "b": "Locke",
+    "w": 531
+   },
+   {
+    "a": "Pope",
+    "b": "Saxon",
+    "w": 517
+   },
+   {
+    "a": "Latin",
+    "b": "Saxon",
+    "w": 512
+   },
+   {
+    "a": "Pope",
+    "b": "South",
+    "w": 510
+   },
+   {
+    "a": "Latin",
+    "b": "Spenser",
+    "w": 509
+   },
+   {
+    "a": "Hooker",
+    "b": "Pope",
+    "w": 507
+   },
+   {
+    "a": "Pope",
+    "b": "Spenser",
+    "w": 484
+   },
+   {
+    "a": "Addison",
+    "b": "Saxon",
+    "w": 475
+   },
+   {
+    "a": "Locke",
+    "b": "South",
+    "w": 470
+   },
+   {
+    "a": "Addison",
+    "b": "Hooker",
+    "w": 467
+   },
+   {
+    "a": "Addison",
+    "b": "South",
+    "w": 466
+   },
+   {
+    "a": "Addison",
+    "b": "Spenser",
+    "w": 460
+   },
+   {
+    "a": "Hooker",
+    "b": "Locke",
+    "w": 457
+   },
+   {
+    "a": "Locke",
+    "b": "Spenser",
+    "w": 445
+   },
+   {
+    "a": "Saxon",
+    "b": "Spenser",
+    "w": 437
+   },
+   {
+    "a": "Locke",
+    "b": "Saxon",
+    "w": 435
+   },
+   {
+    "a": "Hooker",
+    "b": "South",
+    "w": 428
+   },
+   {
+    "a": "Hooker",
+    "b": "Spenser",
+    "w": 396
+   },
+   {
+    "a": "Saxon",
+    "b": "South",
+    "w": 395
+   },
+   {
+    "a": "South",
+    "b": "Spenser",
+    "w": 394
+   },
+   {
+    "a": "Hooker",
+    "b": "Saxon",
+    "w": 374
+   }
+  ],
+  "slices": 10,
+  "method": "The most-named proper nouns in HathiTrust's per-page word counts (can include places). Two are linked when named on the same page 3+ times. Columns are tenths of the book."
+ }
+}

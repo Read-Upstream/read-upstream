@@ -1,0 +1,886 @@
+{
+ "slug": "band-of-brothers",
+ "source": {
+  "name": "HathiTrust",
+  "id": "pst.000048593168",
+  "title": "Band of brothers : E Company, 506th Regiment, 101st Airborne : from Normandy to Hitler's Eagle's nest /",
+  "url": "https://babel.hathitrust.org/cgi/pt?id=pst.000048593168",
+  "edition": "2001"
+ },
+ "method": "word-counts",
+ "auto": true,
+ "role": "page",
+ "label": null,
+ "words": 120467,
+ "sentences": 8344,
+ "pages": 343,
+ "hours_silent": 8.0,
+ "hours_aloud": 13.4,
+ "difficulty": {
+  "fk_grade": 6.9,
+  "words_per_sentence": 14.4,
+  "median_sentence": null,
+  "long_sentence_share": null,
+  "syllables_per_word": 1.43
+ },
+ "dialogue_share": null,
+ "generated": "2026-12-10",
+ "vocabulary": {
+  "unique_words": 9503,
+  "ttr_1000": 0.442,
+  "rare_share": 0.0397,
+  "distinctive": [
+   {
+    "w": "noncoms",
+    "n": 17
+   },
+   {
+    "w": "jumpmaster",
+    "n": 11
+   },
+   {
+    "w": "foxholes",
+    "n": 32
+   },
+   {
+    "w": "foxhole",
+    "n": 36
+   },
+   {
+    "w": "musette",
+    "n": 9
+   },
+   {
+    "w": "hedgerow",
+    "n": 21
+   },
+   {
+    "w": "dike",
+    "n": 79
+   },
+   {
+    "w": "comradeship",
+    "n": 14
+   },
+   {
+    "w": "paratroopers",
+    "n": 53
+   },
+   {
+    "w": "regimental",
+    "n": 60
+   },
+   {
+    "w": "hedgerows",
+    "n": 14
+   },
+   {
+    "w": "chickenshit",
+    "n": 9
+   },
+   {
+    "w": "platoon",
+    "n": 181
+   },
+   {
+    "w": "sergeants",
+    "n": 40
+   },
+   {
+    "w": "counterattacks",
+    "n": 9
+   },
+   {
+    "w": "latrine",
+    "n": 15
+   },
+   {
+    "w": "platoons",
+    "n": 17
+   },
+   {
+    "w": "calisthenics",
+    "n": 10
+   },
+   {
+    "w": "antiaircraft",
+    "n": 11
+   },
+   {
+    "w": "paratrooper",
+    "n": 11
+   },
+   {
+    "w": "tracers",
+    "n": 13
+   },
+   {
+    "w": "bazooka",
+    "n": 13
+   },
+   {
+    "w": "privates",
+    "n": 16
+   },
+   {
+    "w": "furlough",
+    "n": 12
+   }
+  ],
+  "words_to_know": [
+   {
+    "w": "regimental",
+    "n": 60
+   },
+   {
+    "w": "paratroopers",
+    "n": 53
+   },
+   {
+    "w": "sergeants",
+    "n": 40
+   },
+   {
+    "w": "foxhole",
+    "n": 36
+   },
+   {
+    "w": "rations",
+    "n": 24
+   },
+   {
+    "w": "mortars",
+    "n": 22
+   },
+   {
+    "w": "hedgerow",
+    "n": 21
+   },
+   {
+    "w": "chute",
+    "n": 21
+   },
+   {
+    "w": "bayonet",
+    "n": 21
+   },
+   {
+    "w": "wounding",
+    "n": 20
+   },
+   {
+    "w": "shrapnel",
+    "n": 18
+   },
+   {
+    "w": "platoons",
+    "n": 17
+   },
+   {
+    "w": "privates",
+    "n": 16
+   },
+   {
+    "w": "medics",
+    "n": 15
+   },
+   {
+    "w": "latrine",
+    "n": 15
+   },
+   {
+    "w": "outposts",
+    "n": 14
+   },
+   {
+    "w": "hedgerows",
+    "n": 14
+   },
+   {
+    "w": "comradeship",
+    "n": 14
+   },
+   {
+    "w": "tracers",
+    "n": 13
+   },
+   {
+    "w": "bazooka",
+    "n": 13
+   },
+   {
+    "w": "shelling",
+    "n": 12
+   },
+   {
+    "w": "gunners",
+    "n": 12
+   },
+   {
+    "w": "furlough",
+    "n": 12
+   },
+   {
+    "w": "paratrooper",
+    "n": 11
+   },
+   {
+    "w": "parachutes",
+    "n": 11
+   },
+   {
+    "w": "leaped",
+    "n": 11
+   },
+   {
+    "w": "counterattack",
+    "n": 11
+   },
+   {
+    "w": "battalions",
+    "n": 11
+   },
+   {
+    "w": "antiaircraft",
+    "n": 11
+   },
+   {
+    "w": "stretcher",
+    "n": 10
+   }
+  ]
+ },
+ "arc": {
+  "points": [
+   1.336,
+   1.332,
+   1.286,
+   1.218,
+   1.073,
+   0.942,
+   0.81,
+   0.585,
+   0.405,
+   0.289,
+   0.13,
+   -0.054,
+   -0.203,
+   -0.215,
+   -0.353,
+   -0.449,
+   -0.485,
+   -0.631,
+   -0.898,
+   -1.11,
+   -1.227,
+   -1.337,
+   -1.446,
+   -1.425,
+   -1.363,
+   -1.283,
+   -1.125,
+   -0.85,
+   -0.583,
+   -0.358,
+   -0.146,
+   -0.032,
+   0.075,
+   0.057,
+   -0.001,
+   -0.055,
+   -0.199,
+   -0.364,
+   -0.546,
+   -0.674,
+   -0.727,
+   -0.775,
+   -0.695,
+   -0.596,
+   -0.498,
+   -0.348,
+   -0.189,
+   -0.015,
+   0.089,
+   0.155,
+   0.168,
+   0.064,
+   -0.047,
+   -0.143,
+   -0.283,
+   -0.465,
+   -0.624,
+   -0.794,
+   -0.979,
+   -1.146,
+   -1.252,
+   -1.351,
+   -1.472,
+   -1.604,
+   -1.666,
+   -1.703,
+   -1.649,
+   -1.483,
+   -1.287,
+   -1.087,
+   -0.918,
+   -0.695,
+   -0.302,
+   0.04,
+   0.31,
+   0.543,
+   0.664,
+   0.705,
+   0.827,
+   0.994,
+   1.07,
+   1.01,
+   1.04,
+   1.149,
+   1.168,
+   1.182,
+   1.359,
+   1.403,
+   1.49,
+   1.613,
+   1.681,
+   1.681,
+   1.607,
+   1.628,
+   1.714,
+   1.57,
+   1.561,
+   1.475,
+   1.368,
+   1.342
+  ],
+  "chapter_marks": [],
+  "method": "VADER word sentiment on each page's word counts (no text), 100 equal slices, smoothed, z-scored"
+ },
+ "cast": {
+  "nodes": [
+   {
+    "id": "Winters",
+    "mentions": 582,
+    "first_chapter": 1,
+    "by_chapter": [
+     31,
+     49,
+     123,
+     56,
+     110,
+     31,
+     44,
+     45,
+     58,
+     35
+    ]
+   },
+   {
+    "id": "Webster",
+    "mentions": 186,
+    "first_chapter": 1,
+    "by_chapter": [
+     5,
+     9,
+     0,
+     41,
+     19,
+     9,
+     15,
+     50,
+     30,
+     8
+    ]
+   },
+   {
+    "id": "Lipton",
+    "mentions": 167,
+    "first_chapter": 1,
+    "by_chapter": [
+     5,
+     12,
+     39,
+     18,
+     8,
+     18,
+     46,
+     4,
+     5,
+     12
+    ]
+   },
+   {
+    "id": "Sobel",
+    "mentions": 158,
+    "first_chapter": 1,
+    "by_chapter": [
+     61,
+     55,
+     6,
+     8,
+     1,
+     4,
+     1,
+     9,
+     2,
+     11
+    ]
+   },
+   {
+    "id": "Speirs",
+    "mentions": 120,
+    "first_chapter": 3,
+    "by_chapter": [
+     0,
+     0,
+     3,
+     0,
+     0,
+     0,
+     32,
+     28,
+     50,
+     7
+    ]
+   },
+   {
+    "id": "Gordon",
+    "mentions": 109,
+    "first_chapter": 1,
+    "by_chapter": [
+     11,
+     7,
+     14,
+     17,
+     7,
+     22,
+     0,
+     0,
+     2,
+     29
+    ]
+   },
+   {
+    "id": "Bastogne",
+    "mentions": 100,
+    "first_chapter": 1,
+    "by_chapter": [
+     3,
+     0,
+     0,
+     0,
+     0,
+     39,
+     18,
+     9,
+     9,
+     22
+    ]
+   },
+   {
+    "id": "Malarkey",
+    "mentions": 97,
+    "first_chapter": 1,
+    "by_chapter": [
+     6,
+     14,
+     26,
+     18,
+     8,
+     6,
+     5,
+     3,
+     6,
+     5
+    ]
+   },
+   {
+    "id": "Sink",
+    "mentions": 95,
+    "first_chapter": 1,
+    "by_chapter": [
+     15,
+     13,
+     7,
+     12,
+     8,
+     4,
+     9,
+     7,
+     19,
+     1
+    ]
+   },
+   {
+    "id": "Normandy",
+    "mentions": 92,
+    "first_chapter": 1,
+    "by_chapter": [
+     5,
+     5,
+     4,
+     25,
+     8,
+     4,
+     9,
+     4,
+     9,
+     19
+    ]
+   },
+   {
+    "id": "Nixon",
+    "mentions": 79,
+    "first_chapter": 1,
+    "by_chapter": [
+     7,
+     5,
+     5,
+     5,
+     19,
+     6,
+     2,
+     12,
+     9,
+     9
+    ]
+   },
+   {
+    "id": "Welsh",
+    "mentions": 73,
+    "first_chapter": 1,
+    "by_chapter": [
+     5,
+     10,
+     24,
+     11,
+     8,
+     6,
+     0,
+     2,
+     3,
+     4
+    ]
+   }
+  ],
+  "edges": [
+   {
+    "a": "Lipton",
+    "b": "Winters",
+    "w": 50
+   },
+   {
+    "a": "Webster",
+    "b": "Winters",
+    "w": 40
+   },
+   {
+    "a": "Normandy",
+    "b": "Winters",
+    "w": 35
+   },
+   {
+    "a": "Welsh",
+    "b": "Winters",
+    "w": 34
+   },
+   {
+    "a": "Malarkey",
+    "b": "Winters",
+    "w": 34
+   },
+   {
+    "a": "Nixon",
+    "b": "Winters",
+    "w": 33
+   },
+   {
+    "a": "Sobel",
+    "b": "Winters",
+    "w": 32
+   },
+   {
+    "a": "Speirs",
+    "b": "Winters",
+    "w": 31
+   },
+   {
+    "a": "Sink",
+    "b": "Winters",
+    "w": 30
+   },
+   {
+    "a": "Gordon",
+    "b": "Winters",
+    "w": 27
+   },
+   {
+    "a": "Bastogne",
+    "b": "Winters",
+    "w": 26
+   },
+   {
+    "a": "Normandy",
+    "b": "Webster",
+    "w": 25
+   },
+   {
+    "a": "Lipton",
+    "b": "Malarkey",
+    "w": 24
+   },
+   {
+    "a": "Bastogne",
+    "b": "Normandy",
+    "w": 20
+   },
+   {
+    "a": "Speirs",
+    "b": "Webster",
+    "w": 18
+   },
+   {
+    "a": "Sink",
+    "b": "Webster",
+    "w": 16
+   },
+   {
+    "a": "Malarkey",
+    "b": "Normandy",
+    "w": 15
+   },
+   {
+    "a": "Lipton",
+    "b": "Speirs",
+    "w": 15
+   },
+   {
+    "a": "Sink",
+    "b": "Sobel",
+    "w": 14
+   },
+   {
+    "a": "Bastogne",
+    "b": "Webster",
+    "w": 14
+   },
+   {
+    "a": "Gordon",
+    "b": "Lipton",
+    "w": 13
+   },
+   {
+    "a": "Malarkey",
+    "b": "Webster",
+    "w": 13
+   },
+   {
+    "a": "Bastogne",
+    "b": "Speirs",
+    "w": 13
+   },
+   {
+    "a": "Lipton",
+    "b": "Sobel",
+    "w": 12
+   },
+   {
+    "a": "Lipton",
+    "b": "Nixon",
+    "w": 12
+   },
+   {
+    "a": "Lipton",
+    "b": "Normandy",
+    "w": 12
+   },
+   {
+    "a": "Gordon",
+    "b": "Welsh",
+    "w": 12
+   },
+   {
+    "a": "Normandy",
+    "b": "Speirs",
+    "w": 12
+   },
+   {
+    "a": "Lipton",
+    "b": "Sink",
+    "w": 11
+   },
+   {
+    "a": "Gordon",
+    "b": "Webster",
+    "w": 11
+   },
+   {
+    "a": "Normandy",
+    "b": "Sobel",
+    "w": 11
+   },
+   {
+    "a": "Lipton",
+    "b": "Welsh",
+    "w": 10
+   },
+   {
+    "a": "Sobel",
+    "b": "Webster",
+    "w": 10
+   },
+   {
+    "a": "Gordon",
+    "b": "Malarkey",
+    "w": 9
+   },
+   {
+    "a": "Malarkey",
+    "b": "Sink",
+    "w": 9
+   },
+   {
+    "a": "Gordon",
+    "b": "Normandy",
+    "w": 9
+   },
+   {
+    "a": "Normandy",
+    "b": "Welsh",
+    "w": 9
+   },
+   {
+    "a": "Nixon",
+    "b": "Welsh",
+    "w": 8
+   },
+   {
+    "a": "Gordon",
+    "b": "Sink",
+    "w": 8
+   },
+   {
+    "a": "Malarkey",
+    "b": "Sobel",
+    "w": 8
+   },
+   {
+    "a": "Gordon",
+    "b": "Nixon",
+    "w": 8
+   },
+   {
+    "a": "Nixon",
+    "b": "Webster",
+    "w": 8
+   },
+   {
+    "a": "Normandy",
+    "b": "Sink",
+    "w": 8
+   },
+   {
+    "a": "Malarkey",
+    "b": "Welsh",
+    "w": 8
+   },
+   {
+    "a": "Lipton",
+    "b": "Webster",
+    "w": 8
+   },
+   {
+    "a": "Sink",
+    "b": "Speirs",
+    "w": 8
+   },
+   {
+    "a": "Nixon",
+    "b": "Sobel",
+    "w": 7
+   },
+   {
+    "a": "Gordon",
+    "b": "Sobel",
+    "w": 7
+   },
+   {
+    "a": "Bastogne",
+    "b": "Sink",
+    "w": 7
+   },
+   {
+    "a": "Bastogne",
+    "b": "Lipton",
+    "w": 7
+   },
+   {
+    "a": "Nixon",
+    "b": "Normandy",
+    "w": 6
+   },
+   {
+    "a": "Sobel",
+    "b": "Welsh",
+    "w": 6
+   },
+   {
+    "a": "Sink",
+    "b": "Welsh",
+    "w": 6
+   },
+   {
+    "a": "Webster",
+    "b": "Welsh",
+    "w": 6
+   },
+   {
+    "a": "Bastogne",
+    "b": "Gordon",
+    "w": 6
+   },
+   {
+    "a": "Malarkey",
+    "b": "Nixon",
+    "w": 5
+   },
+   {
+    "a": "Bastogne",
+    "b": "Nixon",
+    "w": 5
+   },
+   {
+    "a": "Malarkey",
+    "b": "Speirs",
+    "w": 5
+   },
+   {
+    "a": "Sobel",
+    "b": "Speirs",
+    "w": 5
+   },
+   {
+    "a": "Nixon",
+    "b": "Speirs",
+    "w": 4
+   },
+   {
+    "a": "Nixon",
+    "b": "Sink",
+    "w": 3
+   },
+   {
+    "a": "Bastogne",
+    "b": "Malarkey",
+    "w": 3
+   },
+   {
+    "a": "Bastogne",
+    "b": "Sobel",
+    "w": 3
+   }
+  ],
+  "slices": 10,
+  "method": "The most-named proper nouns in HathiTrust's per-page word counts (can include places). Two are linked when named on the same page 3+ times. Columns are tenths of the book."
+ }
+}

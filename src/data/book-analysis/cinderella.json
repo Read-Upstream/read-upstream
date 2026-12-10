@@ -1,0 +1,183 @@
+{
+ "slug": "cinderella",
+ "source": {
+  "name": "HathiTrust",
+  "id": "mdp.39015002154055",
+  "title": "Cinderella, or, The little glass slipper /",
+  "url": "https://babel.hathitrust.org/cgi/pt?id=mdp.39015002154055",
+  "edition": "1954"
+ },
+ "method": "word-counts",
+ "auto": true,
+ "role": "page",
+ "label": null,
+ "words": 2212,
+ "sentences": 168,
+ "pages": 27,
+ "hours_silent": 0.1,
+ "hours_aloud": 0.2,
+ "difficulty": {
+  "fk_grade": 5.2,
+  "words_per_sentence": 13.2,
+  "median_sentence": null,
+  "long_sentence_share": null,
+  "syllables_per_word": 1.32
+ },
+ "dialogue_share": null,
+ "generated": "2026-12-10",
+ "vocabulary": {
+  "unique_words": 643,
+  "ttr_1000": 0.384,
+  "rare_share": 0.0312,
+  "distinctive": [
+   {
+    "w": "godmother",
+    "n": 16
+   },
+   {
+    "w": "sisters",
+    "n": 10
+   },
+   {
+    "w": "ball",
+    "n": 15
+   },
+   {
+    "w": "beautiful",
+    "n": 12
+   },
+   {
+    "w": "young",
+    "n": 9
+   }
+  ],
+  "words_to_know": [
+   {
+    "w": "godmother",
+    "n": 16
+   },
+   {
+    "w": "slipper",
+    "n": 7
+   },
+   {
+    "w": "lizards",
+    "n": 3
+   },
+   {
+    "w": "footmen",
+    "n": 3
+   },
+   {
+    "w": "coachman",
+    "n": 3
+   }
+  ]
+ },
+ "arc": {
+  "points": [
+   -0.999,
+   -0.999,
+   -0.999,
+   -1.073,
+   -1.13,
+   -1.226,
+   -1.267,
+   -1.294,
+   -1.31,
+   -1.318,
+   -1.371,
+   -1.423,
+   -1.411,
+   -1.223,
+   -1.034,
+   -0.917,
+   -0.799,
+   -0.682,
+   -0.564,
+   -0.425,
+   -0.285,
+   -0.126,
+   -0.317,
+   -0.508,
+   -0.664,
+   -0.638,
+   -0.612,
+   -0.587,
+   -0.561,
+   -0.433,
+   -0.344,
+   -0.08,
+   0.184,
+   0.449,
+   0.387,
+   0.326,
+   0.265,
+   0.203,
+   0.123,
+   0.062,
+   0.001,
+   -0.06,
+   -0.074,
+   0.019,
+   0.111,
+   0.29,
+   0.468,
+   0.378,
+   0.288,
+   0.198,
+   0.273,
+   0.255,
+   0.273,
+   0.292,
+   0.272,
+   0.253,
+   0.585,
+   0.918,
+   1.251,
+   1.252,
+   1.301,
+   1.35,
+   1.398,
+   1.35,
+   1.301,
+   0.918,
+   0.534,
+   0.151,
+   -0.067,
+   -0.285,
+   -0.442,
+   -0.599,
+   -0.788,
+   -0.994,
+   -1.032,
+   -1.071,
+   -1.11,
+   -0.988,
+   -0.865,
+   -0.865,
+   -0.864,
+   -0.768,
+   -0.637,
+   -0.506,
+   -0.253,
+   0.0,
+   -0.068,
+   0.093,
+   0.314,
+   0.535,
+   0.852,
+   1.15,
+   1.508,
+   1.662,
+   1.891,
+   2.386,
+   2.498,
+   2.642,
+   2.834,
+   2.908
+  ],
+  "chapter_marks": [],
+  "method": "VADER word sentiment on each page's word counts (no text), 100 equal slices, smoothed, z-scored"
+ }
+}

@@ -1,0 +1,901 @@
+{
+ "slug": "stalin-the-first-in-depth-biography-based-on-explosive-new-documents-from-russia",
+ "source": {
+  "name": "HathiTrust",
+  "id": "mdp.39015037322271",
+  "title": "Stalin : the first in-depth biography based on explosive new documents from Russia's secret archives /",
+  "url": "https://babel.hathitrust.org/cgi/pt?id=mdp.39015037322271",
+  "edition": "1996"
+ },
+ "method": "word-counts",
+ "auto": true,
+ "role": "page",
+ "label": null,
+ "words": 235405,
+ "sentences": 16293,
+ "pages": 630,
+ "hours_silent": 15.7,
+ "hours_aloud": 26.2,
+ "difficulty": {
+  "fk_grade": 8.2,
+  "words_per_sentence": 14.4,
+  "median_sentence": null,
+  "long_sentence_share": null,
+  "syllables_per_word": 1.54
+ },
+ "dialogue_share": null,
+ "generated": "2026-12-10",
+ "vocabulary": {
+  "unique_words": 15065,
+  "ttr_1000": 0.45,
+  "rare_share": 0.0564,
+  "distinctive": [
+   {
+    "w": "dacha",
+    "n": 107
+   },
+   {
+    "w": "oppositionists",
+    "n": 14
+   },
+   {
+    "w": "stenographic",
+    "n": 11
+   },
+   {
+    "w": "kulaks",
+    "n": 31
+   },
+   {
+    "w": "rightists",
+    "n": 39
+   },
+   {
+    "w": "kulak",
+    "n": 22
+   },
+   {
+    "w": "tsarist",
+    "n": 63
+   },
+   {
+    "w": "kolkhoz",
+    "n": 13
+   },
+   {
+    "w": "henceforward",
+    "n": 9
+   },
+   {
+    "w": "counterrevolutionary",
+    "n": 17
+   },
+   {
+    "w": "collectivization",
+    "n": 24
+   },
+   {
+    "w": "boyars",
+    "n": 11
+   },
+   {
+    "w": "provocateur",
+    "n": 32
+   },
+   {
+    "w": "wreckers",
+    "n": 23
+   },
+   {
+    "w": "pockmarked",
+    "n": 8
+   },
+   {
+    "w": "provocateurs",
+    "n": 14
+   },
+   {
+    "w": "intelligentsia",
+    "n": 43
+   },
+   {
+    "w": "tsar",
+    "n": 94
+   },
+   {
+    "w": "repressions",
+    "n": 8
+   },
+   {
+    "w": "tsars",
+    "n": 9
+   },
+   {
+    "w": "functionaries",
+    "n": 13
+   },
+   {
+    "w": "plenum",
+    "n": 28
+   },
+   {
+    "w": "revolutionaries",
+    "n": 74
+   },
+   {
+    "w": "mutinous",
+    "n": 8
+   }
+  ],
+  "words_to_know": [
+   {
+    "w": "dacha",
+    "n": 107
+   },
+   {
+    "w": "revolutionaries",
+    "n": 74
+   },
+   {
+    "w": "tsarist",
+    "n": 63
+   },
+   {
+    "w": "intelligentsia",
+    "n": 43
+   },
+   {
+    "w": "rightists",
+    "n": 39
+   },
+   {
+    "w": "provocateur",
+    "n": 32
+   },
+   {
+    "w": "henchmen",
+    "n": 32
+   },
+   {
+    "w": "kulaks",
+    "n": 31
+   },
+   {
+    "w": "plenum",
+    "n": 28
+   },
+   {
+    "w": "proletariat",
+    "n": 26
+   },
+   {
+    "w": "collectivization",
+    "n": 24
+   },
+   {
+    "w": "wreckers",
+    "n": 23
+   },
+   {
+    "w": "thirties",
+    "n": 22
+   },
+   {
+    "w": "proletarian",
+    "n": 20
+   },
+   {
+    "w": "pseudonym",
+    "n": 19
+   },
+   {
+    "w": "counterrevolutionary",
+    "n": 17
+   },
+   {
+    "w": "plenary",
+    "n": 16
+   },
+   {
+    "w": "liquidation",
+    "n": 15
+   },
+   {
+    "w": "indignation",
+    "n": 15
+   },
+   {
+    "w": "commandant",
+    "n": 15
+   },
+   {
+    "w": "ruthlessly",
+    "n": 14
+   },
+   {
+    "w": "provocateurs",
+    "n": 14
+   },
+   {
+    "w": "innumerable",
+    "n": 14
+   },
+   {
+    "w": "onetime",
+    "n": 13
+   },
+   {
+    "w": "industrialization",
+    "n": 13
+   },
+   {
+    "w": "functionaries",
+    "n": 13
+   },
+   {
+    "w": "telegrams",
+    "n": 12
+   },
+   {
+    "w": "overcoat",
+    "n": 12
+   },
+   {
+    "w": "mutiny",
+    "n": 12
+   },
+   {
+    "w": "interrogator",
+    "n": 12
+   }
+  ]
+ },
+ "arc": {
+  "points": [
+   1.491,
+   1.391,
+   1.275,
+   1.188,
+   1.138,
+   1.025,
+   0.957,
+   0.902,
+   0.893,
+   0.859,
+   0.904,
+   0.966,
+   1.057,
+   1.077,
+   1.019,
+   0.923,
+   0.736,
+   0.52,
+   0.298,
+   0.039,
+   -0.169,
+   -0.396,
+   -0.565,
+   -0.626,
+   -0.653,
+   -0.522,
+   -0.419,
+   -0.245,
+   -0.026,
+   0.135,
+   0.264,
+   0.437,
+   0.568,
+   0.705,
+   0.779,
+   0.943,
+   1.065,
+   1.138,
+   1.241,
+   1.306,
+   1.286,
+   1.309,
+   1.334,
+   1.354,
+   1.268,
+   1.111,
+   0.932,
+   0.761,
+   0.67,
+   0.646,
+   0.555,
+   0.399,
+   0.224,
+   0.063,
+   0.019,
+   0.026,
+   0.015,
+   0.015,
+   -0.071,
+   -0.131,
+   -0.096,
+   -0.066,
+   0.006,
+   0.036,
+   0.003,
+   -0.045,
+   -0.089,
+   -0.067,
+   -0.076,
+   -0.231,
+   -0.391,
+   -0.55,
+   -0.805,
+   -0.994,
+   -1.176,
+   -1.425,
+   -1.663,
+   -1.858,
+   -1.87,
+   -1.813,
+   -1.751,
+   -1.491,
+   -1.203,
+   -0.899,
+   -0.587,
+   -0.332,
+   -0.108,
+   -0.01,
+   0.005,
+   -0.032,
+   -0.227,
+   -0.567,
+   -0.925,
+   -1.27,
+   -1.593,
+   -1.882,
+   -2.064,
+   -2.248,
+   -2.437,
+   -2.61
+  ],
+  "chapter_marks": [],
+  "method": "VADER word sentiment on each page's word counts (no text), 100 equal slices, smoothed, z-scored"
+ },
+ "cast": {
+  "nodes": [
+   {
+    "id": "Stalin",
+    "mentions": 1575,
+    "first_chapter": 1,
+    "by_chapter": [
+     120,
+     70,
+     38,
+     264,
+     167,
+     180,
+     92,
+     240,
+     164,
+     240
+    ]
+   },
+   {
+    "id": "Lenin",
+    "mentions": 919,
+    "first_chapter": 1,
+    "by_chapter": [
+     76,
+     247,
+     214,
+     235,
+     23,
+     30,
+     26,
+     16,
+     4,
+     48
+    ]
+   },
+   {
+    "id": "Koba",
+    "mentions": 685,
+    "first_chapter": 1,
+    "by_chapter": [
+     133,
+     244,
+     203,
+     63,
+     5,
+     3,
+     17,
+     12,
+     1,
+     4
+    ]
+   },
+   {
+    "id": "Boss",
+    "mentions": 620,
+    "first_chapter": 1,
+    "by_chapter": [
+     6,
+     1,
+     0,
+     0,
+     71,
+     89,
+     126,
+     111,
+     119,
+     97
+    ]
+   },
+   {
+    "id": "Moscow",
+    "mentions": 405,
+    "first_chapter": 1,
+    "by_chapter": [
+     9,
+     11,
+     42,
+     22,
+     30,
+     47,
+     22,
+     31,
+     53,
+     138
+    ]
+   },
+   {
+    "id": "Trotsky",
+    "mentions": 399,
+    "first_chapter": 1,
+    "by_chapter": [
+     23,
+     59,
+     107,
+     146,
+     6,
+     21,
+     17,
+     9,
+     3,
+     8
+    ]
+   },
+   {
+    "id": "Bukharin",
+    "mentions": 277,
+    "first_chapter": 2,
+    "by_chapter": [
+     0,
+     1,
+     7,
+     91,
+     38,
+     35,
+     89,
+     0,
+     0,
+     16
+    ]
+   },
+   {
+    "id": "Molotov",
+    "mentions": 272,
+    "first_chapter": 1,
+    "by_chapter": [
+     1,
+     10,
+     4,
+     15,
+     54,
+     22,
+     20,
+     60,
+     58,
+     28
+    ]
+   },
+   {
+    "id": "Central",
+    "mentions": 227,
+    "first_chapter": 1,
+    "by_chapter": [
+     12,
+     41,
+     23,
+     36,
+     19,
+     33,
+     20,
+     6,
+     15,
+     22
+    ]
+   },
+   {
+    "id": "Kamenev",
+    "mentions": 227,
+    "first_chapter": 2,
+    "by_chapter": [
+     0,
+     52,
+     10,
+     84,
+     13,
+     49,
+     7,
+     2,
+     0,
+     10
+    ]
+   },
+   {
+    "id": "Russia",
+    "mentions": 200,
+    "first_chapter": 1,
+    "by_chapter": [
+     28,
+     43,
+     50,
+     15,
+     11,
+     8,
+     8,
+     9,
+     15,
+     13
+    ]
+   },
+   {
+    "id": "Zinoviev",
+    "mentions": 194,
+    "first_chapter": 1,
+    "by_chapter": [
+     1,
+     26,
+     14,
+     69,
+     10,
+     56,
+     8,
+     2,
+     0,
+     8
+    ]
+   }
+  ],
+  "edges": [
+   {
+    "a": "Boss",
+    "b": "Stalin",
+    "w": 200
+   },
+   {
+    "a": "Lenin",
+    "b": "Stalin",
+    "w": 176
+   },
+   {
+    "a": "Moscow",
+    "b": "Stalin",
+    "w": 160
+   },
+   {
+    "a": "Koba",
+    "b": "Lenin",
+    "w": 133
+   },
+   {
+    "a": "Lenin",
+    "b": "Trotsky",
+    "w": 122
+   },
+   {
+    "a": "Molotov",
+    "b": "Stalin",
+    "w": 118
+   },
+   {
+    "a": "Central",
+    "b": "Stalin",
+    "w": 111
+   },
+   {
+    "a": "Koba",
+    "b": "Stalin",
+    "w": 100
+   },
+   {
+    "a": "Stalin",
+    "b": "Trotsky",
+    "w": 99
+   },
+   {
+    "a": "Koba",
+    "b": "Trotsky",
+    "w": 89
+   },
+   {
+    "a": "Central",
+    "b": "Lenin",
+    "w": 84
+   },
+   {
+    "a": "Boss",
+    "b": "Moscow",
+    "w": 81
+   },
+   {
+    "a": "Russia",
+    "b": "Stalin",
+    "w": 80
+   },
+   {
+    "a": "Bukharin",
+    "b": "Stalin",
+    "w": 79
+   },
+   {
+    "a": "Kamenev",
+    "b": "Stalin",
+    "w": 78
+   },
+   {
+    "a": "Boss",
+    "b": "Molotov",
+    "w": 78
+   },
+   {
+    "a": "Stalin",
+    "b": "Zinoviev",
+    "w": 74
+   },
+   {
+    "a": "Lenin",
+    "b": "Russia",
+    "w": 73
+   },
+   {
+    "a": "Lenin",
+    "b": "Moscow",
+    "w": 73
+   },
+   {
+    "a": "Kamenev",
+    "b": "Zinoviev",
+    "w": 67
+   },
+   {
+    "a": "Kamenev",
+    "b": "Lenin",
+    "w": 66
+   },
+   {
+    "a": "Kamenev",
+    "b": "Trotsky",
+    "w": 59
+   },
+   {
+    "a": "Lenin",
+    "b": "Zinoviev",
+    "w": 56
+   },
+   {
+    "a": "Central",
+    "b": "Koba",
+    "w": 55
+   },
+   {
+    "a": "Trotsky",
+    "b": "Zinoviev",
+    "w": 55
+   },
+   {
+    "a": "Boss",
+    "b": "Central",
+    "w": 52
+   },
+   {
+    "a": "Kamenev",
+    "b": "Koba",
+    "w": 51
+   },
+   {
+    "a": "Central",
+    "b": "Trotsky",
+    "w": 50
+   },
+   {
+    "a": "Boss",
+    "b": "Lenin",
+    "w": 49
+   },
+   {
+    "a": "Koba",
+    "b": "Russia",
+    "w": 47
+   },
+   {
+    "a": "Moscow",
+    "b": "Trotsky",
+    "w": 45
+   },
+   {
+    "a": "Central",
+    "b": "Kamenev",
+    "w": 44
+   },
+   {
+    "a": "Bukharin",
+    "b": "Lenin",
+    "w": 43
+   },
+   {
+    "a": "Molotov",
+    "b": "Moscow",
+    "w": 43
+   },
+   {
+    "a": "Moscow",
+    "b": "Russia",
+    "w": 42
+   },
+   {
+    "a": "Central",
+    "b": "Moscow",
+    "w": 42
+   },
+   {
+    "a": "Bukharin",
+    "b": "Kamenev",
+    "w": 41
+   },
+   {
+    "a": "Boss",
+    "b": "Bukharin",
+    "w": 41
+   },
+   {
+    "a": "Koba",
+    "b": "Moscow",
+    "w": 40
+   },
+   {
+    "a": "Central",
+    "b": "Zinoviev",
+    "w": 40
+   },
+   {
+    "a": "Lenin",
+    "b": "Molotov",
+    "w": 39
+   },
+   {
+    "a": "Central",
+    "b": "Molotov",
+    "w": 39
+   },
+   {
+    "a": "Bukharin",
+    "b": "Zinoviev",
+    "w": 39
+   },
+   {
+    "a": "Koba",
+    "b": "Zinoviev",
+    "w": 37
+   },
+   {
+    "a": "Bukharin",
+    "b": "Trotsky",
+    "w": 36
+   },
+   {
+    "a": "Russia",
+    "b": "Trotsky",
+    "w": 33
+   },
+   {
+    "a": "Bukharin",
+    "b": "Central",
+    "w": 31
+   },
+   {
+    "a": "Moscow",
+    "b": "Zinoviev",
+    "w": 30
+   },
+   {
+    "a": "Boss",
+    "b": "Russia",
+    "w": 29
+   },
+   {
+    "a": "Central",
+    "b": "Russia",
+    "w": 27
+   },
+   {
+    "a": "Kamenev",
+    "b": "Moscow",
+    "w": 27
+   },
+   {
+    "a": "Bukharin",
+    "b": "Moscow",
+    "w": 26
+   },
+   {
+    "a": "Boss",
+    "b": "Kamenev",
+    "w": 26
+   },
+   {
+    "a": "Bukharin",
+    "b": "Molotov",
+    "w": 26
+   },
+   {
+    "a": "Boss",
+    "b": "Zinoviev",
+    "w": 24
+   },
+   {
+    "a": "Boss",
+    "b": "Trotsky",
+    "w": 24
+   },
+   {
+    "a": "Molotov",
+    "b": "Trotsky",
+    "w": 19
+   },
+   {
+    "a": "Bukharin",
+    "b": "Koba",
+    "w": 19
+   },
+   {
+    "a": "Russia",
+    "b": "Zinoviev",
+    "w": 18
+   },
+   {
+    "a": "Koba",
+    "b": "Molotov",
+    "w": 17
+   },
+   {
+    "a": "Molotov",
+    "b": "Russia",
+    "w": 17
+   },
+   {
+    "a": "Kamenev",
+    "b": "Russia",
+    "w": 16
+   },
+   {
+    "a": "Kamenev",
+    "b": "Molotov",
+    "w": 16
+   },
+   {
+    "a": "Boss",
+    "b": "Koba",
+    "w": 16
+   },
+   {
+    "a": "Molotov",
+    "b": "Zinoviev",
+    "w": 15
+   },
+   {
+    "a": "Bukharin",
+    "b": "Russia",
+    "w": 15
+   }
+  ],
+  "slices": 10,
+  "method": "The most-named proper nouns in HathiTrust's per-page word counts (can include places). Two are linked when named on the same page 3+ times. Columns are tenths of the book."
+ }
+}

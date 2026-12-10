@@ -1,0 +1,871 @@
+{
+ "slug": "herzog",
+ "source": {
+  "name": "HathiTrust",
+  "id": "mdp.39015002206376",
+  "title": "Herzog.",
+  "url": "https://babel.hathitrust.org/cgi/pt?id=mdp.39015002206376",
+  "edition": "1964"
+ },
+ "method": "word-counts",
+ "auto": true,
+ "role": "page",
+ "label": null,
+ "words": 135387,
+ "sentences": 12771,
+ "pages": 352,
+ "hours_silent": 9.0,
+ "hours_aloud": 15.0,
+ "difficulty": {
+  "fk_grade": 4.9,
+  "words_per_sentence": 10.6,
+  "median_sentence": null,
+  "long_sentence_share": null,
+  "syllables_per_word": 1.38
+ },
+ "dialogue_share": null,
+ "generated": "2026-12-10",
+ "vocabulary": {
+  "unique_words": 13175,
+  "ttr_1000": 0.475,
+  "rare_share": 0.0445,
+  "distinctive": [
+   {
+    "w": "valise",
+    "n": 19
+   },
+   {
+    "w": "rubles",
+    "n": 16
+   },
+   {
+    "w": "buttoned",
+    "n": 9
+   },
+   {
+    "w": "frightful",
+    "n": 9
+   },
+   {
+    "w": "wrinkled",
+    "n": 12
+   },
+   {
+    "w": "shaven",
+    "n": 8
+   },
+   {
+    "w": "eagerness",
+    "n": 8
+   },
+   {
+    "w": "cetera",
+    "n": 9
+   },
+   {
+    "w": "ruddy",
+    "n": 10
+   },
+   {
+    "w": "odors",
+    "n": 8
+   },
+   {
+    "w": "neurotic",
+    "n": 10
+   },
+   {
+    "w": "brows",
+    "n": 18
+   },
+   {
+    "w": "stinking",
+    "n": 9
+   },
+   {
+    "w": "quack",
+    "n": 9
+   },
+   {
+    "w": "handkerchief",
+    "n": 11
+   },
+   {
+    "w": "rabbis",
+    "n": 8
+   },
+   {
+    "w": "hurried",
+    "n": 9
+   },
+   {
+    "w": "odor",
+    "n": 20
+   },
+   {
+    "w": "nostrils",
+    "n": 8
+   },
+   {
+    "w": "lighted",
+    "n": 9
+   },
+   {
+    "w": "shrewd",
+    "n": 8
+   },
+   {
+    "w": "grotesque",
+    "n": 11
+   },
+   {
+    "w": "fragrant",
+    "n": 9
+   },
+   {
+    "w": "clumsy",
+    "n": 15
+   }
+  ],
+  "words_to_know": [
+   {
+    "w": "valise",
+    "n": 19
+   },
+   {
+    "w": "rubles",
+    "n": 16
+   },
+   {
+    "w": "wrinkled",
+    "n": 12
+   },
+   {
+    "w": "handkerchief",
+    "n": 11
+   },
+   {
+    "w": "grotesque",
+    "n": 11
+   },
+   {
+    "w": "ruddy",
+    "n": 10
+   },
+   {
+    "w": "neurotic",
+    "n": 10
+   },
+   {
+    "w": "impulses",
+    "n": 10
+   },
+   {
+    "w": "stinking",
+    "n": 9
+   },
+   {
+    "w": "quack",
+    "n": 9
+   },
+   {
+    "w": "lighted",
+    "n": 9
+   },
+   {
+    "w": "hurried",
+    "n": 9
+   },
+   {
+    "w": "frightful",
+    "n": 9
+   },
+   {
+    "w": "fragrant",
+    "n": 9
+   },
+   {
+    "w": "flushed",
+    "n": 9
+   },
+   {
+    "w": "cetera",
+    "n": 9
+   },
+   {
+    "w": "buttoned",
+    "n": 9
+   },
+   {
+    "w": "aching",
+    "n": 9
+   },
+   {
+    "w": "shrewd",
+    "n": 8
+   },
+   {
+    "w": "shaven",
+    "n": 8
+   },
+   {
+    "w": "rabbis",
+    "n": 8
+   },
+   {
+    "w": "odors",
+    "n": 8
+   },
+   {
+    "w": "nostrils",
+    "n": 8
+   },
+   {
+    "w": "eagerness",
+    "n": 8
+   },
+   {
+    "w": "astonished",
+    "n": 8
+   },
+   {
+    "w": "trembling",
+    "n": 7
+   },
+   {
+    "w": "metaphysical",
+    "n": 7
+   },
+   {
+    "w": "indignation",
+    "n": 7
+   },
+   {
+    "w": "fingertips",
+    "n": 7
+   },
+   {
+    "w": "faintly",
+    "n": 7
+   }
+  ]
+ },
+ "arc": {
+  "points": [
+   0.983,
+   0.972,
+   0.965,
+   0.938,
+   0.906,
+   0.83,
+   0.722,
+   0.529,
+   0.339,
+   0.117,
+   -0.101,
+   -0.297,
+   -0.429,
+   -0.526,
+   -0.579,
+   -0.614,
+   -0.611,
+   -0.568,
+   -0.441,
+   -0.303,
+   -0.182,
+   -0.116,
+   -0.092,
+   -0.022,
+   0.069,
+   0.166,
+   0.273,
+   0.316,
+   0.319,
+   0.302,
+   0.266,
+   0.217,
+   0.066,
+   -0.112,
+   -0.276,
+   -0.465,
+   -0.603,
+   -0.747,
+   -0.861,
+   -0.942,
+   -0.94,
+   -0.834,
+   -0.672,
+   -0.493,
+   -0.286,
+   -0.129,
+   0.128,
+   0.367,
+   0.63,
+   0.806,
+   0.986,
+   1.156,
+   1.304,
+   1.45,
+   1.594,
+   1.634,
+   1.634,
+   1.576,
+   1.558,
+   1.426,
+   1.176,
+   0.831,
+   0.435,
+   0.067,
+   -0.316,
+   -0.716,
+   -1.119,
+   -1.531,
+   -1.848,
+   -2.027,
+   -2.05,
+   -2.032,
+   -1.984,
+   -1.882,
+   -1.684,
+   -1.461,
+   -1.261,
+   -1.097,
+   -0.971,
+   -0.929,
+   -0.881,
+   -0.905,
+   -0.916,
+   -0.887,
+   -0.815,
+   -0.679,
+   -0.516,
+   -0.366,
+   -0.132,
+   0.097,
+   0.401,
+   0.707,
+   0.912,
+   1.122,
+   1.319,
+   1.521,
+   1.652,
+   1.734,
+   1.832,
+   1.896
+  ],
+  "chapter_marks": [],
+  "method": "VADER word sentiment on each page's word counts (no text), 100 equal slices, smoothed, z-scored"
+ },
+ "cast": {
+  "nodes": [
+   {
+    "id": "Herzog",
+    "mentions": 793,
+    "first_chapter": 1,
+    "by_chapter": [
+     86,
+     82,
+     71,
+     98,
+     79,
+     68,
+     79,
+     93,
+     86,
+     51
+    ]
+   },
+   {
+    "id": "Moses",
+    "mentions": 437,
+    "first_chapter": 1,
+    "by_chapter": [
+     30,
+     41,
+     50,
+     65,
+     41,
+     34,
+     22,
+     51,
+     57,
+     46
+    ]
+   },
+   {
+    "id": "Madeleine",
+    "mentions": 270,
+    "first_chapter": 1,
+    "by_chapter": [
+     32,
+     48,
+     38,
+     45,
+     7,
+     21,
+     16,
+     25,
+     20,
+     18
+    ]
+   },
+   {
+    "id": "Ramona",
+    "mentions": 217,
+    "first_chapter": 1,
+    "by_chapter": [
+     28,
+     5,
+     0,
+     1,
+     48,
+     86,
+     15,
+     2,
+     2,
+     30
+    ]
+   },
+   {
+    "id": "Gersbach",
+    "mentions": 120,
+    "first_chapter": 1,
+    "by_chapter": [
+     9,
+     39,
+     8,
+     5,
+     3,
+     14,
+     10,
+     22,
+     7,
+     3
+    ]
+   },
+   {
+    "id": "Chicago",
+    "mentions": 71,
+    "first_chapter": 1,
+    "by_chapter": [
+     10,
+     7,
+     10,
+     2,
+     1,
+     9,
+     6,
+     11,
+     6,
+     9
+    ]
+   },
+   {
+    "id": "Sandor",
+    "mentions": 67,
+    "first_chapter": 1,
+    "by_chapter": [
+     2,
+     1,
+     53,
+     1,
+     3,
+     0,
+     2,
+     0,
+     5,
+     0
+    ]
+   },
+   {
+    "id": "York",
+    "mentions": 62,
+    "first_chapter": 1,
+    "by_chapter": [
+     12,
+     5,
+     1,
+     8,
+     6,
+     11,
+     6,
+     2,
+     5,
+     6
+    ]
+   },
+   {
+    "id": "Asphalter",
+    "mentions": 53,
+    "first_chapter": 2,
+    "by_chapter": [
+     0,
+     23,
+     2,
+     0,
+     0,
+     1,
+     0,
+     17,
+     8,
+     2
+    ]
+   },
+   {
+    "id": "Valentine",
+    "mentions": 52,
+    "first_chapter": 1,
+    "by_chapter": [
+     12,
+     17,
+     3,
+     1,
+     3,
+     6,
+     4,
+     5,
+     0,
+     1
+    ]
+   },
+   {
+    "id": "Ludeyville",
+    "mentions": 48,
+    "first_chapter": 1,
+    "by_chapter": [
+     3,
+     4,
+     4,
+     2,
+     2,
+     4,
+     3,
+     4,
+     9,
+     13
+    ]
+   },
+   {
+    "id": "Simkin",
+    "mentions": 48,
+    "first_chapter": 1,
+    "by_chapter": [
+     13,
+     0,
+     0,
+     0,
+     0,
+     0,
+     32,
+     3,
+     0,
+     0
+    ]
+   }
+  ],
+  "edges": [
+   {
+    "a": "Herzog",
+    "b": "Moses",
+    "w": 190
+   },
+   {
+    "a": "Herzog",
+    "b": "Madeleine",
+    "w": 124
+   },
+   {
+    "a": "Madeleine",
+    "b": "Moses",
+    "w": 96
+   },
+   {
+    "a": "Herzog",
+    "b": "Ramona",
+    "w": 67
+   },
+   {
+    "a": "Gersbach",
+    "b": "Herzog",
+    "w": 60
+   },
+   {
+    "a": "Herzog",
+    "b": "York",
+    "w": 55
+   },
+   {
+    "a": "Chicago",
+    "b": "Herzog",
+    "w": 50
+   },
+   {
+    "a": "Gersbach",
+    "b": "Madeleine",
+    "w": 50
+   },
+   {
+    "a": "Moses",
+    "b": "Ramona",
+    "w": 45
+   },
+   {
+    "a": "Gersbach",
+    "b": "Moses",
+    "w": 43
+   },
+   {
+    "a": "Moses",
+    "b": "York",
+    "w": 39
+   },
+   {
+    "a": "Chicago",
+    "b": "Moses",
+    "w": 36
+   },
+   {
+    "a": "Herzog",
+    "b": "Ludeyville",
+    "w": 35
+   },
+   {
+    "a": "Herzog",
+    "b": "Valentine",
+    "w": 33
+   },
+   {
+    "a": "Madeleine",
+    "b": "Ramona",
+    "w": 32
+   },
+   {
+    "a": "Madeleine",
+    "b": "Valentine",
+    "w": 29
+   },
+   {
+    "a": "Gersbach",
+    "b": "Valentine",
+    "w": 27
+   },
+   {
+    "a": "Chicago",
+    "b": "Madeleine",
+    "w": 27
+   },
+   {
+    "a": "Herzog",
+    "b": "Sandor",
+    "w": 25
+   },
+   {
+    "a": "Moses",
+    "b": "Valentine",
+    "w": 24
+   },
+   {
+    "a": "Ludeyville",
+    "b": "Moses",
+    "w": 24
+   },
+   {
+    "a": "Madeleine",
+    "b": "York",
+    "w": 23
+   },
+   {
+    "a": "Ludeyville",
+    "b": "Madeleine",
+    "w": 21
+   },
+   {
+    "a": "Ramona",
+    "b": "York",
+    "w": 21
+   },
+   {
+    "a": "Chicago",
+    "b": "Gersbach",
+    "w": 20
+   },
+   {
+    "a": "Asphalter",
+    "b": "Herzog",
+    "w": 20
+   },
+   {
+    "a": "Moses",
+    "b": "Sandor",
+    "w": 19
+   },
+   {
+    "a": "Herzog",
+    "b": "Simkin",
+    "w": 17
+   },
+   {
+    "a": "Asphalter",
+    "b": "Moses",
+    "w": 16
+   },
+   {
+    "a": "Madeleine",
+    "b": "Sandor",
+    "w": 15
+   },
+   {
+    "a": "Gersbach",
+    "b": "Ramona",
+    "w": 15
+   },
+   {
+    "a": "Chicago",
+    "b": "Ramona",
+    "w": 14
+   },
+   {
+    "a": "Madeleine",
+    "b": "Simkin",
+    "w": 12
+   },
+   {
+    "a": "Ludeyville",
+    "b": "York",
+    "w": 12
+   },
+   {
+    "a": "Ramona",
+    "b": "Valentine",
+    "w": 11
+   },
+   {
+    "a": "Gersbach",
+    "b": "Ludeyville",
+    "w": 10
+   },
+   {
+    "a": "Asphalter",
+    "b": "Madeleine",
+    "w": 10
+   },
+   {
+    "a": "Chicago",
+    "b": "Ludeyville",
+    "w": 9
+   },
+   {
+    "a": "Chicago",
+    "b": "York",
+    "w": 8
+   },
+   {
+    "a": "Moses",
+    "b": "Simkin",
+    "w": 8
+   },
+   {
+    "a": "Ludeyville",
+    "b": "Ramona",
+    "w": 8
+   },
+   {
+    "a": "Ludeyville",
+    "b": "Valentine",
+    "w": 7
+   },
+   {
+    "a": "Gersbach",
+    "b": "York",
+    "w": 7
+   },
+   {
+    "a": "Gersbach",
+    "b": "Simkin",
+    "w": 7
+   },
+   {
+    "a": "Asphalter",
+    "b": "Chicago",
+    "w": 7
+   },
+   {
+    "a": "Valentine",
+    "b": "York",
+    "w": 6
+   },
+   {
+    "a": "Chicago",
+    "b": "Valentine",
+    "w": 6
+   },
+   {
+    "a": "Sandor",
+    "b": "Valentine",
+    "w": 6
+   },
+   {
+    "a": "Asphalter",
+    "b": "Gersbach",
+    "w": 6
+   },
+   {
+    "a": "Chicago",
+    "b": "Simkin",
+    "w": 5
+   },
+   {
+    "a": "Gersbach",
+    "b": "Sandor",
+    "w": 5
+   },
+   {
+    "a": "Simkin",
+    "b": "Valentine",
+    "w": 4
+   },
+   {
+    "a": "Ramona",
+    "b": "Simkin",
+    "w": 4
+   },
+   {
+    "a": "Chicago",
+    "b": "Sandor",
+    "w": 4
+   },
+   {
+    "a": "Ramona",
+    "b": "Sandor",
+    "w": 4
+   },
+   {
+    "a": "Asphalter",
+    "b": "York",
+    "w": 3
+   },
+   {
+    "a": "Sandor",
+    "b": "York",
+    "w": 3
+   },
+   {
+    "a": "Asphalter",
+    "b": "Ramona",
+    "w": 3
+   },
+   {
+    "a": "Simkin",
+    "b": "York",
+    "w": 3
+   },
+   {
+    "a": "Asphalter",
+    "b": "Ludeyville",
+    "w": 3
+   }
+  ],
+  "slices": 10,
+  "method": "The most-named proper nouns in HathiTrust's per-page word counts (can include places). Two are linked when named on the same page 3+ times. Columns are tenths of the book."
+ }
+}

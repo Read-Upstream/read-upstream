@@ -1,0 +1,526 @@
+{
+ "slug": "fear-and-trembling",
+ "source": {
+  "name": "HathiTrust",
+  "id": "pst.000019732954",
+  "title": "Fear and trembling : a dialectical lyric by Johannes de Silentio [pseud.] /",
+  "url": "https://babel.hathitrust.org/cgi/pt?id=pst.000019732954",
+  "edition": "1939"
+ },
+ "method": "word-counts",
+ "auto": true,
+ "role": "page",
+ "label": null,
+ "words": 47121,
+ "sentences": 1834,
+ "pages": 181,
+ "hours_silent": 3.1,
+ "hours_aloud": 5.2,
+ "difficulty": {
+  "fk_grade": 11.5,
+  "words_per_sentence": 25.7,
+  "median_sentence": null,
+  "long_sentence_share": null,
+  "syllables_per_word": 1.45
+ },
+ "dialogue_share": null,
+ "generated": "2026-12-10",
+ "vocabulary": {
+  "unique_words": 4737,
+  "ttr_1000": 0.373,
+  "rare_share": 0.0273,
+  "distinctive": [
+   {
+    "w": "daemonic",
+    "n": 17
+   },
+   {
+    "w": "inwardness",
+    "n": 8
+   },
+   {
+    "w": "doubter",
+    "n": 10
+   },
+   {
+    "w": "triton",
+    "n": 37
+   },
+   {
+    "w": "tribulation",
+    "n": 18
+   },
+   {
+    "w": "paradox",
+    "n": 83
+   },
+   {
+    "w": "concealment",
+    "n": 15
+   },
+   {
+    "w": "daemon",
+    "n": 11
+   },
+   {
+    "w": "sufferings",
+    "n": 9
+   },
+   {
+    "w": "repentance",
+    "n": 14
+   },
+   {
+    "w": "impossibility",
+    "n": 9
+   },
+   {
+    "w": "renounce",
+    "n": 9
+   },
+   {
+    "w": "deceived",
+    "n": 13
+   },
+   {
+    "w": "venerable",
+    "n": 9
+   },
+   {
+    "w": "tragic",
+    "n": 58
+   },
+   {
+    "w": "contradiction",
+    "n": 13
+   },
+   {
+    "w": "resignation",
+    "n": 47
+   },
+   {
+    "w": "virtue",
+    "n": 39
+   },
+   {
+    "w": "finite",
+    "n": 24
+   },
+   {
+    "w": "absurd",
+    "n": 37
+   },
+   {
+    "w": "dread",
+    "n": 18
+   },
+   {
+    "w": "manifestation",
+    "n": 11
+   },
+   {
+    "w": "consolation",
+    "n": 14
+   },
+   {
+    "w": "contemporaries",
+    "n": 10
+   }
+  ],
+  "words_to_know": [
+   {
+    "w": "triton",
+    "n": 37
+   },
+   {
+    "w": "tribulation",
+    "n": 18
+   },
+   {
+    "w": "concealment",
+    "n": 15
+   },
+   {
+    "w": "repentance",
+    "n": 14
+   },
+   {
+    "w": "daemon",
+    "n": 11
+   },
+   {
+    "w": "doubter",
+    "n": 10
+   },
+   {
+    "w": "venerable",
+    "n": 9
+   },
+   {
+    "w": "sufferings",
+    "n": 9
+   },
+   {
+    "w": "renounce",
+    "n": 9
+   },
+   {
+    "w": "impossibility",
+    "n": 9
+   },
+   {
+    "w": "sorrows",
+    "n": 7
+   },
+   {
+    "w": "renounces",
+    "n": 7
+   },
+   {
+    "w": "magnanimous",
+    "n": 7
+   },
+   {
+    "w": "intelligible",
+    "n": 7
+   },
+   {
+    "w": "humanly",
+    "n": 7
+   },
+   {
+    "w": "natures",
+    "n": 6
+   },
+   {
+    "w": "magnanimity",
+    "n": 6
+   },
+   {
+    "w": "dialectic",
+    "n": 6
+   },
+   {
+    "w": "weaned",
+    "n": 5
+   },
+   {
+    "w": "untruth",
+    "n": 5
+   },
+   {
+    "w": "surrenders",
+    "n": 5
+   },
+   {
+    "w": "strove",
+    "n": 5
+   },
+   {
+    "w": "seduce",
+    "n": 5
+   },
+   {
+    "w": "scorn",
+    "n": 5
+   },
+   {
+    "w": "renouncing",
+    "n": 5
+   },
+   {
+    "w": "rejoices",
+    "n": 5
+   },
+   {
+    "w": "reconciled",
+    "n": 5
+   },
+   {
+    "w": "paradoxical",
+    "n": 5
+   },
+   {
+    "w": "orator",
+    "n": 5
+   },
+   {
+    "w": "maidens",
+    "n": 5
+   }
+  ]
+ },
+ "arc": {
+  "points": [
+   0.721,
+   0.856,
+   1.015,
+   1.13,
+   1.225,
+   1.525,
+   1.674,
+   1.573,
+   1.412,
+   1.326,
+   1.203,
+   1.0,
+   0.799,
+   0.587,
+   0.41,
+   0.283,
+   0.315,
+   0.442,
+   0.495,
+   0.527,
+   0.55,
+   0.613,
+   0.634,
+   0.659,
+   0.691,
+   0.673,
+   0.686,
+   0.717,
+   0.771,
+   0.808,
+   0.721,
+   0.723,
+   0.586,
+   0.463,
+   0.343,
+   0.124,
+   -0.198,
+   -0.488,
+   -0.611,
+   -0.705,
+   -0.868,
+   -0.896,
+   -0.925,
+   -0.941,
+   -0.91,
+   -0.715,
+   -0.571,
+   -0.601,
+   -0.399,
+   -0.096,
+   0.166,
+   0.373,
+   0.529,
+   0.711,
+   0.778,
+   0.91,
+   1.157,
+   1.171,
+   1.048,
+   0.824,
+   0.67,
+   0.51,
+   0.328,
+   0.306,
+   0.196,
+   0.014,
+   -0.103,
+   -0.144,
+   -0.044,
+   0.004,
+   0.192,
+   0.35,
+   0.357,
+   0.403,
+   0.437,
+   0.423,
+   0.401,
+   0.315,
+   0.207,
+   -0.047,
+   -0.298,
+   -0.476,
+   -0.722,
+   -0.925,
+   -1.105,
+   -1.39,
+   -1.656,
+   -1.816,
+   -1.902,
+   -2.016,
+   -2.12,
+   -2.167,
+   -2.22,
+   -2.235,
+   -2.053,
+   -1.84,
+   -1.802,
+   -1.777,
+   -1.677,
+   -1.6
+  ],
+  "chapter_marks": [],
+  "method": "VADER word sentiment on each page's word counts (no text), 100 equal slices, smoothed, z-scored"
+ },
+ "cast": {
+  "nodes": [
+   {
+    "id": "Abraham",
+    "mentions": 264,
+    "first_chapter": 1,
+    "by_chapter": [
+     60,
+     62,
+     14,
+     20,
+     29,
+     21,
+     4,
+     5,
+     13,
+     36
+    ]
+   },
+   {
+    "id": "Isaac",
+    "mentions": 114,
+    "first_chapter": 1,
+    "by_chapter": [
+     32,
+     20,
+     12,
+     5,
+     8,
+     16,
+     0,
+     0,
+     5,
+     16
+    ]
+   },
+   {
+    "id": "Agnes",
+    "mentions": 40,
+    "first_chapter": 8,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     40,
+     0,
+     0
+    ]
+   },
+   {
+    "id": "Sara",
+    "mentions": 32,
+    "first_chapter": 1,
+    "by_chapter": [
+     14,
+     2,
+     0,
+     0,
+     0,
+     1,
+     0,
+     1,
+     12,
+     2
+    ]
+   },
+   {
+    "id": "Moriah",
+    "mentions": 23,
+    "first_chapter": 1,
+    "by_chapter": [
+     10,
+     7,
+     3,
+     1,
+     1,
+     0,
+     0,
+     0,
+     0,
+     1
+    ]
+   },
+   {
+    "id": "Faust",
+    "mentions": 17,
+    "first_chapter": 9,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     17,
+     0
+    ]
+   },
+   {
+    "id": "Iphigenia",
+    "mentions": 15,
+    "first_chapter": 5,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     0,
+     2,
+     1,
+     6,
+     0,
+     0,
+     6
+    ]
+   }
+  ],
+  "edges": [
+   {
+    "a": "Abraham",
+    "b": "Isaac",
+    "w": 42
+   },
+   {
+    "a": "Abraham",
+    "b": "Moriah",
+    "w": 18
+   },
+   {
+    "a": "Isaac",
+    "b": "Moriah",
+    "w": 16
+   },
+   {
+    "a": "Abraham",
+    "b": "Sara",
+    "w": 12
+   },
+   {
+    "a": "Isaac",
+    "b": "Sara",
+    "w": 10
+   },
+   {
+    "a": "Moriah",
+    "b": "Sara",
+    "w": 7
+   },
+   {
+    "a": "Abraham",
+    "b": "Iphigenia",
+    "w": 4
+   },
+   {
+    "a": "Iphigenia",
+    "b": "Isaac",
+    "w": 3
+   }
+  ],
+  "slices": 10,
+  "method": "The most-named proper nouns in HathiTrust's per-page word counts (can include places). Two are linked when named on the same page 3+ times. Columns are tenths of the book."
+ }
+}

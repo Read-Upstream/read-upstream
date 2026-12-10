@@ -1,0 +1,751 @@
+{
+ "slug": "white-noise",
+ "source": {
+  "name": "HathiTrust",
+  "id": "uc1.32106011994289",
+  "title": "White noise /",
+  "url": "https://babel.hathitrust.org/cgi/pt?id=uc1.32106011994289",
+  "edition": "1985"
+ },
+ "method": "word-counts",
+ "auto": true,
+ "role": "page",
+ "label": null,
+ "words": 103335,
+ "sentences": 10183,
+ "pages": 342,
+ "hours_silent": 6.9,
+ "hours_aloud": 11.5,
+ "difficulty": {
+  "fk_grade": 4.7,
+  "words_per_sentence": 10.1,
+  "median_sentence": null,
+  "long_sentence_share": null,
+  "syllables_per_word": 1.39
+ },
+ "dialogue_share": null,
+ "generated": "2026-12-10",
+ "vocabulary": {
+  "unique_words": 11283,
+  "ttr_1000": 0.468,
+  "rare_share": 0.0338,
+  "distinctive": [
+   {
+    "w": "billowing",
+    "n": 12
+   },
+   {
+    "w": "printout",
+    "n": 11
+   },
+   {
+    "w": "overpass",
+    "n": 14
+   },
+   {
+    "w": "repress",
+    "n": 8
+   },
+   {
+    "w": "sunsets",
+    "n": 12
+   },
+   {
+    "w": "gleaming",
+    "n": 9
+   },
+   {
+    "w": "motel",
+    "n": 28
+   },
+   {
+    "w": "sirens",
+    "n": 17
+   },
+   {
+    "w": "expressway",
+    "n": 8
+   },
+   {
+    "w": "binoculars",
+    "n": 8
+   },
+   {
+    "w": "plume",
+    "n": 9
+   },
+   {
+    "w": "hurried",
+    "n": 8
+   },
+   {
+    "w": "gripped",
+    "n": 8
+   },
+   {
+    "w": "sensed",
+    "n": 12
+   },
+   {
+    "w": "eerie",
+    "n": 12
+   },
+   {
+    "w": "paused",
+    "n": 13
+   },
+   {
+    "w": "trembling",
+    "n": 8
+   },
+   {
+    "w": "leaned",
+    "n": 11
+   },
+   {
+    "w": "carts",
+    "n": 12
+   },
+   {
+    "w": "radiator",
+    "n": 9
+   },
+   {
+    "w": "whispered",
+    "n": 11
+   },
+   {
+    "w": "supermarket",
+    "n": 24
+   },
+   {
+    "w": "tilted",
+    "n": 8
+   },
+   {
+    "w": "resembled",
+    "n": 8
+   }
+  ],
+  "words_to_know": [
+   {
+    "w": "overpass",
+    "n": 14
+   },
+   {
+    "w": "sunsets",
+    "n": 12
+   },
+   {
+    "w": "billowing",
+    "n": 12
+   },
+   {
+    "w": "printout",
+    "n": 11
+   },
+   {
+    "w": "plume",
+    "n": 9
+   },
+   {
+    "w": "gleaming",
+    "n": 9
+   },
+   {
+    "w": "trembling",
+    "n": 8
+   },
+   {
+    "w": "repress",
+    "n": 8
+   },
+   {
+    "w": "hurried",
+    "n": 8
+   },
+   {
+    "w": "gripped",
+    "n": 8
+   },
+   {
+    "w": "expressway",
+    "n": 8
+   },
+   {
+    "w": "binoculars",
+    "n": 8
+   },
+   {
+    "w": "tricycle",
+    "n": 7
+   },
+   {
+    "w": "tabloid",
+    "n": 7
+   },
+   {
+    "w": "nebulous",
+    "n": 7
+   },
+   {
+    "w": "looming",
+    "n": 7
+   },
+   {
+    "w": "lighted",
+    "n": 7
+   },
+   {
+    "w": "dangling",
+    "n": 7
+   },
+   {
+    "w": "cartons",
+    "n": 7
+   },
+   {
+    "w": "ashram",
+    "n": 7
+   },
+   {
+    "w": "aisles",
+    "n": 7
+   },
+   {
+    "w": "utensils",
+    "n": 6
+   },
+   {
+    "w": "tabloids",
+    "n": 6
+   },
+   {
+    "w": "stillness",
+    "n": 6
+   },
+   {
+    "w": "nodding",
+    "n": 6
+   },
+   {
+    "w": "nameless",
+    "n": 6
+   },
+   {
+    "w": "lawns",
+    "n": 6
+   },
+   {
+    "w": "lament",
+    "n": 6
+   },
+   {
+    "w": "cubicle",
+    "n": 6
+   },
+   {
+    "w": "armband",
+    "n": 6
+   }
+  ]
+ },
+ "arc": {
+  "points": [
+   2.52,
+   2.619,
+   2.713,
+   2.687,
+   2.584,
+   2.504,
+   2.465,
+   2.45,
+   2.322,
+   2.146,
+   1.848,
+   1.471,
+   1.127,
+   0.819,
+   0.431,
+   -0.004,
+   -0.347,
+   -0.66,
+   -0.907,
+   -1.088,
+   -1.156,
+   -1.147,
+   -1.039,
+   -0.812,
+   -0.534,
+   -0.39,
+   -0.228,
+   -0.087,
+   0.054,
+   0.119,
+   0.229,
+   0.328,
+   0.44,
+   0.48,
+   0.516,
+   0.532,
+   0.557,
+   0.595,
+   0.64,
+   0.647,
+   0.568,
+   0.377,
+   0.158,
+   0.021,
+   -0.126,
+   -0.266,
+   -0.375,
+   -0.445,
+   -0.52,
+   -0.54,
+   -0.523,
+   -0.435,
+   -0.466,
+   -0.438,
+   -0.45,
+   -0.428,
+   -0.411,
+   -0.504,
+   -0.561,
+   -0.638,
+   -0.666,
+   -0.505,
+   -0.376,
+   -0.215,
+   -0.222,
+   -0.27,
+   -0.243,
+   -0.274,
+   -0.274,
+   -0.325,
+   -0.536,
+   -0.688,
+   -0.912,
+   -0.969,
+   -0.98,
+   -0.955,
+   -0.858,
+   -0.723,
+   -0.556,
+   -0.351,
+   -0.284,
+   -0.068,
+   0.027,
+   0.023,
+   -0.008,
+   -0.207,
+   -0.463,
+   -0.724,
+   -0.852,
+   -0.862,
+   -0.976,
+   -1.045,
+   -0.999,
+   -0.977,
+   -0.809,
+   -0.602,
+   -0.461,
+   -0.428,
+   -0.431,
+   -0.393
+  ],
+  "chapter_marks": [],
+  "method": "VADER word sentiment on each page's word counts (no text), 100 equal slices, smoothed, z-scored"
+ },
+ "cast": {
+  "nodes": [
+   {
+    "id": "Babette",
+    "mentions": 222,
+    "first_chapter": 1,
+    "by_chapter": [
+     32,
+     39,
+     18,
+     31,
+     19,
+     22,
+     15,
+     29,
+     8,
+     9
+    ]
+   },
+   {
+    "id": "Denise",
+    "mentions": 132,
+    "first_chapter": 1,
+    "by_chapter": [
+     11,
+     28,
+     13,
+     16,
+     7,
+     17,
+     11,
+     12,
+     16,
+     1
+    ]
+   },
+   {
+    "id": "Murray",
+    "mentions": 108,
+    "first_chapter": 1,
+    "by_chapter": [
+     22,
+     21,
+     14,
+     9,
+     5,
+     3,
+     8,
+     10,
+     14,
+     2
+    ]
+   },
+   {
+    "id": "Steffie",
+    "mentions": 91,
+    "first_chapter": 1,
+    "by_chapter": [
+     9,
+     24,
+     9,
+     18,
+     5,
+     4,
+     8,
+     6,
+     7,
+     1
+    ]
+   },
+   {
+    "id": "Heinrich",
+    "mentions": 84,
+    "first_chapter": 1,
+    "by_chapter": [
+     9,
+     9,
+     6,
+     21,
+     7,
+     4,
+     10,
+     9,
+     9,
+     0
+    ]
+   },
+   {
+    "id": "Jack",
+    "mentions": 74,
+    "first_chapter": 1,
+    "by_chapter": [
+     6,
+     3,
+     4,
+     3,
+     1,
+     10,
+     14,
+     12,
+     17,
+     4
+    ]
+   },
+   {
+    "id": "Wilder",
+    "mentions": 66,
+    "first_chapter": 1,
+    "by_chapter": [
+     8,
+     9,
+     5,
+     9,
+     4,
+     8,
+     7,
+     8,
+     3,
+     5
+    ]
+   },
+   {
+    "id": "Dylar",
+    "mentions": 55,
+    "first_chapter": 2,
+    "by_chapter": [
+     0,
+     3,
+     1,
+     0,
+     0,
+     19,
+     12,
+     6,
+     2,
+     12
+    ]
+   },
+   {
+    "id": "University",
+    "mentions": 50,
+    "first_chapter": 1,
+    "by_chapter": [
+     31,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     19
+    ]
+   },
+   {
+    "id": "Hitler",
+    "mentions": 50,
+    "first_chapter": 1,
+    "by_chapter": [
+     21,
+     2,
+     11,
+     0,
+     2,
+     0,
+     2,
+     1,
+     10,
+     1
+    ]
+   },
+   {
+    "id": "Orest",
+    "mentions": 27,
+    "first_chapter": 7,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     4,
+     0,
+     21,
+     2
+    ]
+   },
+   {
+    "id": "Mink",
+    "mentions": 27,
+    "first_chapter": 10,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     27
+    ]
+   }
+  ],
+  "edges": [
+   {
+    "a": "Babette",
+    "b": "Denise",
+    "w": 50
+   },
+   {
+    "a": "Babette",
+    "b": "Steffie",
+    "w": 38
+   },
+   {
+    "a": "Babette",
+    "b": "Heinrich",
+    "w": 36
+   },
+   {
+    "a": "Babette",
+    "b": "Wilder",
+    "w": 32
+   },
+   {
+    "a": "Denise",
+    "b": "Steffie",
+    "w": 31
+   },
+   {
+    "a": "Babette",
+    "b": "Jack",
+    "w": 26
+   },
+   {
+    "a": "Denise",
+    "b": "Wilder",
+    "w": 24
+   },
+   {
+    "a": "Denise",
+    "b": "Heinrich",
+    "w": 24
+   },
+   {
+    "a": "Babette",
+    "b": "Murray",
+    "w": 23
+   },
+   {
+    "a": "Heinrich",
+    "b": "Steffie",
+    "w": 21
+   },
+   {
+    "a": "Steffie",
+    "b": "Wilder",
+    "w": 19
+   },
+   {
+    "a": "Heinrich",
+    "b": "Wilder",
+    "w": 16
+   },
+   {
+    "a": "Jack",
+    "b": "Murray",
+    "w": 15
+   },
+   {
+    "a": "Denise",
+    "b": "Murray",
+    "w": 15
+   },
+   {
+    "a": "Denise",
+    "b": "Jack",
+    "w": 14
+   },
+   {
+    "a": "Murray",
+    "b": "Steffie",
+    "w": 14
+   },
+   {
+    "a": "Babette",
+    "b": "Dylar",
+    "w": 14
+   },
+   {
+    "a": "Denise",
+    "b": "Dylar",
+    "w": 14
+   },
+   {
+    "a": "Murray",
+    "b": "Wilder",
+    "w": 10
+   },
+   {
+    "a": "Dylar",
+    "b": "Jack",
+    "w": 10
+   },
+   {
+    "a": "Hitler",
+    "b": "Murray",
+    "w": 9
+   },
+   {
+    "a": "Heinrich",
+    "b": "Murray",
+    "w": 8
+   },
+   {
+    "a": "Jack",
+    "b": "Wilder",
+    "w": 8
+   },
+   {
+    "a": "Jack",
+    "b": "Steffie",
+    "w": 7
+   },
+   {
+    "a": "Heinrich",
+    "b": "Orest",
+    "w": 7
+   },
+   {
+    "a": "Babette",
+    "b": "Hitler",
+    "w": 6
+   },
+   {
+    "a": "Denise",
+    "b": "Hitler",
+    "w": 6
+   },
+   {
+    "a": "Dylar",
+    "b": "Murray",
+    "w": 6
+   },
+   {
+    "a": "Heinrich",
+    "b": "Jack",
+    "w": 5
+   },
+   {
+    "a": "Dylar",
+    "b": "Mink",
+    "w": 5
+   },
+   {
+    "a": "Hitler",
+    "b": "Steffie",
+    "w": 4
+   },
+   {
+    "a": "Dylar",
+    "b": "Heinrich",
+    "w": 4
+   },
+   {
+    "a": "Heinrich",
+    "b": "Hitler",
+    "w": 3
+   },
+   {
+    "a": "Hitler",
+    "b": "Jack",
+    "w": 3
+   },
+   {
+    "a": "Jack",
+    "b": "Mink",
+    "w": 3
+   },
+   {
+    "a": "Babette",
+    "b": "Mink",
+    "w": 3
+   }
+  ],
+  "slices": 10,
+  "method": "The most-named proper nouns in HathiTrust's per-page word counts (can include places). Two are linked when named on the same page 3+ times. Columns are tenths of the book."
+ }
+}

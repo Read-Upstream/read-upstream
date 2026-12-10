@@ -1,0 +1,801 @@
+{
+ "slug": "stargirl",
+ "source": {
+  "name": "HathiTrust",
+  "id": "mdp.39015049721866",
+  "title": "Stargirl /",
+  "url": "https://babel.hathitrust.org/cgi/pt?id=mdp.39015049721866",
+  "edition": "2000"
+ },
+ "method": "word-counts",
+ "auto": true,
+ "role": "page",
+ "label": null,
+ "words": 40703,
+ "sentences": 4703,
+ "pages": 198,
+ "hours_silent": 2.7,
+ "hours_aloud": 4.5,
+ "difficulty": {
+  "fk_grade": 3.3,
+  "words_per_sentence": 8.7,
+  "median_sentence": null,
+  "long_sentence_share": null,
+  "syllables_per_word": 1.31
+ },
+ "dialogue_share": null,
+ "generated": "2026-12-10",
+ "vocabulary": {
+  "unique_words": 5039,
+  "ttr_1000": 0.425,
+  "rare_share": 0.0381,
+  "distinctive": [
+   {
+    "w": "lunchroom",
+    "n": 20
+   },
+   {
+    "w": "wagged",
+    "n": 8
+   },
+   {
+    "w": "roadrunner",
+    "n": 10
+   },
+   {
+    "w": "shunning",
+    "n": 10
+   },
+   {
+    "w": "homeroom",
+    "n": 8
+   },
+   {
+    "w": "strumming",
+    "n": 8
+   },
+   {
+    "w": "ukulele",
+    "n": 16
+   },
+   {
+    "w": "cheerleaders",
+    "n": 25
+   },
+   {
+    "w": "nodded",
+    "n": 32
+   },
+   {
+    "w": "grinned",
+    "n": 9
+   },
+   {
+    "w": "porcupine",
+    "n": 9
+   },
+   {
+    "w": "stared",
+    "n": 34
+   },
+   {
+    "w": "cheerleader",
+    "n": 16
+   },
+   {
+    "w": "hallways",
+    "n": 10
+   },
+   {
+    "w": "chuckled",
+    "n": 8
+   },
+   {
+    "w": "fillers",
+    "n": 8
+   },
+   {
+    "w": "shrugged",
+    "n": 14
+   },
+   {
+    "w": "booed",
+    "n": 8
+   },
+   {
+    "w": "whispered",
+    "n": 15
+   },
+   {
+    "w": "cactus",
+    "n": 13
+   },
+   {
+    "w": "plywood",
+    "n": 10
+   },
+   {
+    "w": "enchanted",
+    "n": 13
+   },
+   {
+    "w": "cheered",
+    "n": 9
+   },
+   {
+    "w": "courtyard",
+    "n": 16
+   }
+  ],
+  "words_to_know": [
+   {
+    "w": "cheerleaders",
+    "n": 25
+   },
+   {
+    "w": "lunchroom",
+    "n": 20
+   },
+   {
+    "w": "ukulele",
+    "n": 16
+   },
+   {
+    "w": "shunning",
+    "n": 10
+   },
+   {
+    "w": "roadrunner",
+    "n": 10
+   },
+   {
+    "w": "plywood",
+    "n": 10
+   },
+   {
+    "w": "hallways",
+    "n": 10
+   },
+   {
+    "w": "porcupine",
+    "n": 9
+   },
+   {
+    "w": "grinned",
+    "n": 9
+   },
+   {
+    "w": "wagged",
+    "n": 8
+   },
+   {
+    "w": "strumming",
+    "n": 8
+   },
+   {
+    "w": "homeroom",
+    "n": 8
+   },
+   {
+    "w": "fillers",
+    "n": 8
+   },
+   {
+    "w": "chuckled",
+    "n": 8
+   },
+   {
+    "w": "booed",
+    "n": 8
+   },
+   {
+    "w": "whistled",
+    "n": 7
+   },
+   {
+    "w": "oratorical",
+    "n": 7
+   },
+   {
+    "w": "necktie",
+    "n": 7
+   },
+   {
+    "w": "grinning",
+    "n": 7
+   },
+   {
+    "w": "cheerleading",
+    "n": 7
+   },
+   {
+    "w": "sneaker",
+    "n": 6
+   },
+   {
+    "w": "rodent",
+    "n": 6
+   },
+   {
+    "w": "prickly",
+    "n": 6
+   },
+   {
+    "w": "poked",
+    "n": 6
+   },
+   {
+    "w": "perched",
+    "n": 6
+   },
+   {
+    "w": "pebbles",
+    "n": 6
+   },
+   {
+    "w": "freckles",
+    "n": 6
+   },
+   {
+    "w": "fingertip",
+    "n": 6
+   },
+   {
+    "w": "yelped",
+    "n": 5
+   },
+   {
+    "w": "grader",
+    "n": 5
+   }
+  ]
+ },
+ "arc": {
+  "points": [
+   1.027,
+   0.81,
+   0.622,
+   0.496,
+   0.364,
+   0.138,
+   -0.097,
+   -0.341,
+   -0.407,
+   -0.338,
+   -0.184,
+   -0.037,
+   0.211,
+   0.502,
+   0.721,
+   0.813,
+   0.953,
+   0.903,
+   0.696,
+   0.411,
+   0.131,
+   -0.416,
+   -0.935,
+   -1.334,
+   -1.5,
+   -1.659,
+   -1.877,
+   -1.93,
+   -1.925,
+   -1.871,
+   -1.596,
+   -1.376,
+   -1.246,
+   -1.245,
+   -1.286,
+   -1.126,
+   -1.047,
+   -0.953,
+   -0.911,
+   -0.972,
+   -0.993,
+   -1.002,
+   -0.987,
+   -0.908,
+   -0.951,
+   -0.994,
+   -1.101,
+   -1.099,
+   -1.021,
+   -0.98,
+   -0.834,
+   -0.667,
+   -0.602,
+   -0.457,
+   -0.311,
+   -0.065,
+   0.064,
+   0.142,
+   0.201,
+   0.131,
+   0.033,
+   0.039,
+   -0.043,
+   -0.088,
+   -0.2,
+   -0.231,
+   -0.201,
+   -0.156,
+   -0.029,
+   0.185,
+   0.365,
+   0.646,
+   0.878,
+   1.159,
+   1.389,
+   1.487,
+   1.705,
+   1.885,
+   1.918,
+   1.964,
+   1.954,
+   1.942,
+   1.854,
+   1.67,
+   1.659,
+   1.459,
+   1.223,
+   1.075,
+   0.9,
+   0.665,
+   0.463,
+   0.308,
+   0.331,
+   0.193,
+   0.196,
+   0.283,
+   0.28,
+   0.276,
+   0.361,
+   0.452
+  ],
+  "chapter_marks": [],
+  "method": "VADER word sentiment on each page's word counts (no text), 100 equal slices, smoothed, z-scored"
+ },
+ "cast": {
+  "nodes": [
+   {
+    "id": "Stargirl",
+    "mentions": 181,
+    "first_chapter": 1,
+    "by_chapter": [
+     19,
+     27,
+     29,
+     42,
+     7,
+     10,
+     12,
+     12,
+     10,
+     13
+    ]
+   },
+   {
+    "id": "Kevin",
+    "mentions": 110,
+    "first_chapter": 1,
+    "by_chapter": [
+     16,
+     29,
+     6,
+     33,
+     2,
+     9,
+     4,
+     6,
+     2,
+     3
+    ]
+   },
+   {
+    "id": "Hillari",
+    "mentions": 56,
+    "first_chapter": 1,
+    "by_chapter": [
+     14,
+     21,
+     1,
+     3,
+     0,
+     1,
+     1,
+     0,
+     3,
+     12
+    ]
+   },
+   {
+    "id": "Archie",
+    "mentions": 56,
+    "first_chapter": 2,
+    "by_chapter": [
+     0,
+     22,
+     1,
+     4,
+     2,
+     10,
+     3,
+     1,
+     3,
+     10
+    ]
+   },
+   {
+    "id": "Cinnamon",
+    "mentions": 44,
+    "first_chapter": 2,
+    "by_chapter": [
+     0,
+     2,
+     1,
+     7,
+     20,
+     2,
+     5,
+     3,
+     4,
+     0
+    ]
+   },
+   {
+    "id": "Mica",
+    "mentions": 42,
+    "first_chapter": 1,
+    "by_chapter": [
+     10,
+     5,
+     4,
+     7,
+     0,
+     2,
+     3,
+     3,
+     3,
+     5
+    ]
+   },
+   {
+    "id": "Susan",
+    "mentions": 40,
+    "first_chapter": 4,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     4,
+     0,
+     0,
+     0,
+     16,
+     20,
+     0
+    ]
+   },
+   {
+    "id": "Kimble",
+    "mentions": 27,
+    "first_chapter": 1,
+    "by_chapter": [
+     7,
+     7,
+     1,
+     1,
+     0,
+     1,
+     1,
+     0,
+     2,
+     7
+    ]
+   },
+   {
+    "id": "Parr",
+    "mentions": 26,
+    "first_chapter": 1,
+    "by_chapter": [
+     5,
+     13,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     2,
+     6
+    ]
+   },
+   {
+    "id": "McShane",
+    "mentions": 23,
+    "first_chapter": 8,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     7,
+     15,
+     1
+    ]
+   },
+   {
+    "id": "Leo",
+    "mentions": 22,
+    "first_chapter": 1,
+    "by_chapter": [
+     4,
+     0,
+     0,
+     4,
+     4,
+     3,
+     3,
+     4,
+     0,
+     0
+    ]
+   },
+   {
+    "id": "Dori",
+    "mentions": 22,
+    "first_chapter": 2,
+    "by_chapter": [
+     0,
+     2,
+     0,
+     1,
+     0,
+     1,
+     1,
+     6,
+     7,
+     4
+    ]
+   }
+  ],
+  "edges": [
+   {
+    "a": "Kevin",
+    "b": "Stargirl",
+    "w": 36
+   },
+   {
+    "a": "Hillari",
+    "b": "Kimble",
+    "w": 23
+   },
+   {
+    "a": "Mica",
+    "b": "Stargirl",
+    "w": 20
+   },
+   {
+    "a": "Hillari",
+    "b": "Stargirl",
+    "w": 20
+   },
+   {
+    "a": "Kimble",
+    "b": "Stargirl",
+    "w": 18
+   },
+   {
+    "a": "Cinnamon",
+    "b": "Stargirl",
+    "w": 16
+   },
+   {
+    "a": "Hillari",
+    "b": "Kevin",
+    "w": 13
+   },
+   {
+    "a": "Dori",
+    "b": "Stargirl",
+    "w": 11
+   },
+   {
+    "a": "Kevin",
+    "b": "Kimble",
+    "w": 10
+   },
+   {
+    "a": "Kevin",
+    "b": "Mica",
+    "w": 9
+   },
+   {
+    "a": "Archie",
+    "b": "Stargirl",
+    "w": 9
+   },
+   {
+    "a": "McShane",
+    "b": "Susan",
+    "w": 9
+   },
+   {
+    "a": "Hillari",
+    "b": "Parr",
+    "w": 8
+   },
+   {
+    "a": "Archie",
+    "b": "Kevin",
+    "w": 8
+   },
+   {
+    "a": "Stargirl",
+    "b": "Susan",
+    "w": 8
+   },
+   {
+    "a": "Hillari",
+    "b": "Mica",
+    "w": 7
+   },
+   {
+    "a": "Kimble",
+    "b": "Parr",
+    "w": 7
+   },
+   {
+    "a": "Cinnamon",
+    "b": "Kevin",
+    "w": 7
+   },
+   {
+    "a": "Leo",
+    "b": "Stargirl",
+    "w": 6
+   },
+   {
+    "a": "Kevin",
+    "b": "Leo",
+    "w": 6
+   },
+   {
+    "a": "Dori",
+    "b": "Hillari",
+    "w": 6
+   },
+   {
+    "a": "Dori",
+    "b": "Kimble",
+    "w": 6
+   },
+   {
+    "a": "Cinnamon",
+    "b": "Susan",
+    "w": 6
+   },
+   {
+    "a": "Archie",
+    "b": "Cinnamon",
+    "w": 6
+   },
+   {
+    "a": "Kimble",
+    "b": "Mica",
+    "w": 5
+   },
+   {
+    "a": "Kevin",
+    "b": "Parr",
+    "w": 5
+   },
+   {
+    "a": "Cinnamon",
+    "b": "Leo",
+    "w": 5
+   },
+   {
+    "a": "Dori",
+    "b": "Kevin",
+    "w": 5
+   },
+   {
+    "a": "Dori",
+    "b": "Susan",
+    "w": 5
+   },
+   {
+    "a": "Mica",
+    "b": "Susan",
+    "w": 5
+   },
+   {
+    "a": "Leo",
+    "b": "Mica",
+    "w": 4
+   },
+   {
+    "a": "Parr",
+    "b": "Stargirl",
+    "w": 4
+   },
+   {
+    "a": "Archie",
+    "b": "Mica",
+    "w": 4
+   },
+   {
+    "a": "McShane",
+    "b": "Mica",
+    "w": 4
+   },
+   {
+    "a": "Dori",
+    "b": "McShane",
+    "w": 4
+   },
+   {
+    "a": "Archie",
+    "b": "McShane",
+    "w": 4
+   },
+   {
+    "a": "Mica",
+    "b": "Parr",
+    "w": 3
+   },
+   {
+    "a": "Cinnamon",
+    "b": "Hillari",
+    "w": 3
+   },
+   {
+    "a": "Cinnamon",
+    "b": "Mica",
+    "w": 3
+   },
+   {
+    "a": "Dori",
+    "b": "Mica",
+    "w": 3
+   },
+   {
+    "a": "Cinnamon",
+    "b": "Kimble",
+    "w": 3
+   },
+   {
+    "a": "Cinnamon",
+    "b": "Dori",
+    "w": 3
+   },
+   {
+    "a": "Kevin",
+    "b": "Susan",
+    "w": 3
+   },
+   {
+    "a": "Dori",
+    "b": "Leo",
+    "w": 3
+   },
+   {
+    "a": "Leo",
+    "b": "McShane",
+    "w": 3
+   },
+   {
+    "a": "Archie",
+    "b": "Susan",
+    "w": 3
+   }
+  ],
+  "slices": 10,
+  "method": "The most-named proper nouns in HathiTrust's per-page word counts (can include places). Two are linked when named on the same page 3+ times. Columns are tenths of the book."
+ }
+}

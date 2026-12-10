@@ -1,0 +1,846 @@
+{
+ "slug": "angle-of-repose",
+ "source": {
+  "name": "HathiTrust",
+  "id": "mdp.39015020734268",
+  "title": "Angle of repose /",
+  "url": "https://babel.hathitrust.org/cgi/pt?id=mdp.39015020734268",
+  "edition": "1971"
+ },
+ "method": "word-counts",
+ "auto": true,
+ "role": "page",
+ "label": null,
+ "words": 207308,
+ "sentences": 15141,
+ "pages": 566,
+ "hours_silent": 13.8,
+ "hours_aloud": 23.0,
+ "difficulty": {
+  "fk_grade": 5.5,
+  "words_per_sentence": 13.7,
+  "median_sentence": null,
+  "long_sentence_share": null,
+  "syllables_per_word": 1.34
+ },
+ "dialogue_share": null,
+ "generated": "2026-12-10",
+ "vocabulary": {
+  "unique_words": 14072,
+  "ttr_1000": 0.442,
+  "rare_share": 0.0323,
+  "distinctive": [
+   {
+    "w": "corredor",
+    "n": 12
+   },
+   {
+    "w": "gentility",
+    "n": 17
+   },
+   {
+    "w": "sidelong",
+    "n": 8
+   },
+   {
+    "w": "mozo",
+    "n": 8
+   },
+   {
+    "w": "absently",
+    "n": 9
+   },
+   {
+    "w": "boardinghouse",
+    "n": 10
+   },
+   {
+    "w": "sagebrush",
+    "n": 22
+   },
+   {
+    "w": "squinted",
+    "n": 9
+   },
+   {
+    "w": "sagged",
+    "n": 8
+   },
+   {
+    "w": "twitched",
+    "n": 10
+   },
+   {
+    "w": "veranda",
+    "n": 33
+   },
+   {
+    "w": "sulky",
+    "n": 9
+   },
+   {
+    "w": "gulch",
+    "n": 25
+   },
+   {
+    "w": "genteel",
+    "n": 18
+   },
+   {
+    "w": "stirrup",
+    "n": 11
+   },
+   {
+    "w": "creak",
+    "n": 11
+   },
+   {
+    "w": "mules",
+    "n": 38
+   },
+   {
+    "w": "heaved",
+    "n": 8
+   },
+   {
+    "w": "stooped",
+    "n": 10
+   },
+   {
+    "w": "frowning",
+    "n": 14
+   },
+   {
+    "w": "reminiscences",
+    "n": 16
+   },
+   {
+    "w": "winked",
+    "n": 13
+   },
+   {
+    "w": "corral",
+    "n": 24
+   },
+   {
+    "w": "squinting",
+    "n": 9
+   }
+  ],
+  "words_to_know": [
+   {
+    "w": "mules",
+    "n": 38
+   },
+   {
+    "w": "veranda",
+    "n": 33
+   },
+   {
+    "w": "piazza",
+    "n": 28
+   },
+   {
+    "w": "hammock",
+    "n": 27
+   },
+   {
+    "w": "gulch",
+    "n": 25
+   },
+   {
+    "w": "corral",
+    "n": 24
+   },
+   {
+    "w": "sagebrush",
+    "n": 22
+   },
+   {
+    "w": "planks",
+    "n": 20
+   },
+   {
+    "w": "lashed",
+    "n": 18
+   },
+   {
+    "w": "genteel",
+    "n": 18
+   },
+   {
+    "w": "windmill",
+    "n": 17
+   },
+   {
+    "w": "gentility",
+    "n": 17
+   },
+   {
+    "w": "reminiscences",
+    "n": 16
+   },
+   {
+    "w": "braced",
+    "n": 16
+   },
+   {
+    "w": "lighted",
+    "n": 15
+   },
+   {
+    "w": "frowning",
+    "n": 14
+   },
+   {
+    "w": "winked",
+    "n": 13
+   },
+   {
+    "w": "crawled",
+    "n": 13
+   },
+   {
+    "w": "clung",
+    "n": 13
+   },
+   {
+    "w": "trembling",
+    "n": 12
+   },
+   {
+    "w": "yanked",
+    "n": 11
+   },
+   {
+    "w": "stirrup",
+    "n": 11
+   },
+   {
+    "w": "sensibility",
+    "n": 11
+   },
+   {
+    "w": "repose",
+    "n": 11
+   },
+   {
+    "w": "hoist",
+    "n": 11
+   },
+   {
+    "w": "creak",
+    "n": 11
+   },
+   {
+    "w": "twitched",
+    "n": 10
+   },
+   {
+    "w": "straightened",
+    "n": 10
+   },
+   {
+    "w": "stooped",
+    "n": 10
+   },
+   {
+    "w": "sighed",
+    "n": 10
+   }
+  ]
+ },
+ "arc": {
+  "points": [
+   1.173,
+   1.273,
+   1.367,
+   1.414,
+   1.406,
+   1.41,
+   1.441,
+   1.493,
+   1.442,
+   1.329,
+   1.181,
+   1.015,
+   0.894,
+   0.837,
+   0.786,
+   0.696,
+   0.601,
+   0.515,
+   0.46,
+   0.365,
+   0.269,
+   0.133,
+   -0.065,
+   -0.263,
+   -0.415,
+   -0.551,
+   -0.586,
+   -0.636,
+   -0.62,
+   -0.672,
+   -0.753,
+   -0.793,
+   -0.824,
+   -0.862,
+   -0.874,
+   -0.931,
+   -0.89,
+   -0.875,
+   -0.739,
+   -0.51,
+   -0.258,
+   -0.033,
+   0.153,
+   0.289,
+   0.35,
+   0.339,
+   0.37,
+   0.357,
+   0.345,
+   0.374,
+   0.447,
+   0.581,
+   0.779,
+   1.076,
+   1.331,
+   1.523,
+   1.681,
+   1.751,
+   1.737,
+   1.712,
+   1.63,
+   1.422,
+   1.128,
+   0.856,
+   0.606,
+   0.345,
+   0.113,
+   -0.172,
+   -0.507,
+   -0.834,
+   -1.046,
+   -1.181,
+   -1.269,
+   -1.368,
+   -1.391,
+   -1.364,
+   -1.213,
+   -1.015,
+   -0.761,
+   -0.543,
+   -0.371,
+   -0.224,
+   -0.062,
+   0.053,
+   0.057,
+   -0.06,
+   -0.199,
+   -0.395,
+   -0.604,
+   -0.771,
+   -0.971,
+   -1.197,
+   -1.445,
+   -1.602,
+   -1.647,
+   -1.655,
+   -1.68,
+   -1.694,
+   -1.749,
+   -1.769
+  ],
+  "chapter_marks": [],
+  "method": "VADER word sentiment on each page's word counts (no text), 100 equal slices, smoothed, z-scored"
+ },
+ "cast": {
+  "nodes": [
+   {
+    "id": "Oliver",
+    "mentions": 801,
+    "first_chapter": 1,
+    "by_chapter": [
+     25,
+     139,
+     113,
+     93,
+     105,
+     78,
+     92,
+     56,
+     77,
+     23
+    ]
+   },
+   {
+    "id": "Susan",
+    "mentions": 495,
+    "first_chapter": 1,
+    "by_chapter": [
+     66,
+     59,
+     54,
+     55,
+     51,
+     43,
+     74,
+     39,
+     31,
+     23
+    ]
+   },
+   {
+    "id": "Frank",
+    "mentions": 215,
+    "first_chapter": 1,
+    "by_chapter": [
+     1,
+     0,
+     0,
+     5,
+     52,
+     37,
+     42,
+     34,
+     33,
+     11
+    ]
+   },
+   {
+    "id": "Ollie",
+    "mentions": 213,
+    "first_chapter": 3,
+    "by_chapter": [
+     0,
+     0,
+     7,
+     15,
+     30,
+     33,
+     35,
+     61,
+     19,
+     13
+    ]
+   },
+   {
+    "id": "Augusta",
+    "mentions": 206,
+    "first_chapter": 1,
+    "by_chapter": [
+     68,
+     28,
+     16,
+     11,
+     11,
+     6,
+     40,
+     11,
+     6,
+     9
+    ]
+   },
+   {
+    "id": "Ward",
+    "mentions": 181,
+    "first_chapter": 1,
+    "by_chapter": [
+     33,
+     18,
+     7,
+     11,
+     27,
+     12,
+     13,
+     22,
+     6,
+     32
+    ]
+   },
+   {
+    "id": "Thomas",
+    "mentions": 116,
+    "first_chapter": 1,
+    "by_chapter": [
+     30,
+     11,
+     15,
+     7,
+     6,
+     13,
+     21,
+     2,
+     8,
+     3
+    ]
+   },
+   {
+    "id": "Shelly",
+    "mentions": 110,
+    "first_chapter": 1,
+    "by_chapter": [
+     6,
+     0,
+     35,
+     11,
+     8,
+     0,
+     1,
+     12,
+     10,
+     27
+    ]
+   },
+   {
+    "id": "Leadville",
+    "mentions": 100,
+    "first_chapter": 1,
+    "by_chapter": [
+     4,
+     1,
+     0,
+     16,
+     43,
+     19,
+     12,
+     3,
+     2,
+     0
+    ]
+   },
+   {
+    "id": "Ada",
+    "mentions": 84,
+    "first_chapter": 1,
+    "by_chapter": [
+     20,
+     0,
+     26,
+     12,
+     0,
+     0,
+     0,
+     2,
+     5,
+     19
+    ]
+   },
+   {
+    "id": "Nellie",
+    "mentions": 77,
+    "first_chapter": 7,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     32,
+     18,
+     17,
+     10
+    ]
+   },
+   {
+    "id": "Rodman",
+    "mentions": 76,
+    "first_chapter": 1,
+    "by_chapter": [
+     32,
+     5,
+     0,
+     21,
+     2,
+     0,
+     0,
+     8,
+     4,
+     4
+    ]
+   }
+  ],
+  "edges": [
+   {
+    "a": "Oliver",
+    "b": "Susan",
+    "w": 180
+   },
+   {
+    "a": "Susan",
+    "b": "Ward",
+    "w": 86
+   },
+   {
+    "a": "Oliver",
+    "b": "Ollie",
+    "w": 84
+   },
+   {
+    "a": "Augusta",
+    "b": "Oliver",
+    "w": 82
+   },
+   {
+    "a": "Frank",
+    "b": "Oliver",
+    "w": 81
+   },
+   {
+    "a": "Oliver",
+    "b": "Ward",
+    "w": 75
+   },
+   {
+    "a": "Augusta",
+    "b": "Susan",
+    "w": 73
+   },
+   {
+    "a": "Frank",
+    "b": "Susan",
+    "w": 60
+   },
+   {
+    "a": "Leadville",
+    "b": "Oliver",
+    "w": 59
+   },
+   {
+    "a": "Oliver",
+    "b": "Thomas",
+    "w": 58
+   },
+   {
+    "a": "Augusta",
+    "b": "Thomas",
+    "w": 57
+   },
+   {
+    "a": "Ollie",
+    "b": "Susan",
+    "w": 50
+   },
+   {
+    "a": "Susan",
+    "b": "Thomas",
+    "w": 44
+   },
+   {
+    "a": "Frank",
+    "b": "Ollie",
+    "w": 43
+   },
+   {
+    "a": "Leadville",
+    "b": "Susan",
+    "w": 40
+   },
+   {
+    "a": "Nellie",
+    "b": "Oliver",
+    "w": 39
+   },
+   {
+    "a": "Augusta",
+    "b": "Ward",
+    "w": 38
+   },
+   {
+    "a": "Nellie",
+    "b": "Ollie",
+    "w": 30
+   },
+   {
+    "a": "Frank",
+    "b": "Leadville",
+    "w": 29
+   },
+   {
+    "a": "Nellie",
+    "b": "Susan",
+    "w": 28
+   },
+   {
+    "a": "Frank",
+    "b": "Ward",
+    "w": 27
+   },
+   {
+    "a": "Ada",
+    "b": "Shelly",
+    "w": 25
+   },
+   {
+    "a": "Leadville",
+    "b": "Ollie",
+    "w": 24
+   },
+   {
+    "a": "Thomas",
+    "b": "Ward",
+    "w": 23
+   },
+   {
+    "a": "Leadville",
+    "b": "Ward",
+    "w": 20
+   },
+   {
+    "a": "Ollie",
+    "b": "Ward",
+    "w": 19
+   },
+   {
+    "a": "Augusta",
+    "b": "Frank",
+    "w": 18
+   },
+   {
+    "a": "Frank",
+    "b": "Nellie",
+    "w": 18
+   },
+   {
+    "a": "Shelly",
+    "b": "Ward",
+    "w": 17
+   },
+   {
+    "a": "Augusta",
+    "b": "Ollie",
+    "w": 16
+   },
+   {
+    "a": "Rodman",
+    "b": "Ward",
+    "w": 15
+   },
+   {
+    "a": "Augusta",
+    "b": "Rodman",
+    "w": 13
+   },
+   {
+    "a": "Augusta",
+    "b": "Leadville",
+    "w": 13
+   },
+   {
+    "a": "Frank",
+    "b": "Thomas",
+    "w": 12
+   },
+   {
+    "a": "Augusta",
+    "b": "Nellie",
+    "w": 12
+   },
+   {
+    "a": "Ada",
+    "b": "Ward",
+    "w": 11
+   },
+   {
+    "a": "Shelly",
+    "b": "Susan",
+    "w": 11
+   },
+   {
+    "a": "Ollie",
+    "b": "Thomas",
+    "w": 11
+   },
+   {
+    "a": "Nellie",
+    "b": "Ward",
+    "w": 11
+   },
+   {
+    "a": "Ada",
+    "b": "Rodman",
+    "w": 10
+   },
+   {
+    "a": "Rodman",
+    "b": "Shelly",
+    "w": 9
+   },
+   {
+    "a": "Rodman",
+    "b": "Susan",
+    "w": 8
+   },
+   {
+    "a": "Oliver",
+    "b": "Shelly",
+    "w": 7
+   },
+   {
+    "a": "Leadville",
+    "b": "Thomas",
+    "w": 7
+   },
+   {
+    "a": "Augusta",
+    "b": "Shelly",
+    "w": 6
+   },
+   {
+    "a": "Oliver",
+    "b": "Rodman",
+    "w": 6
+   },
+   {
+    "a": "Rodman",
+    "b": "Thomas",
+    "w": 5
+   },
+   {
+    "a": "Frank",
+    "b": "Shelly",
+    "w": 5
+   },
+   {
+    "a": "Ada",
+    "b": "Susan",
+    "w": 4
+   },
+   {
+    "a": "Leadville",
+    "b": "Nellie",
+    "w": 4
+   },
+   {
+    "a": "Nellie",
+    "b": "Thomas",
+    "w": 4
+   },
+   {
+    "a": "Leadville",
+    "b": "Rodman",
+    "w": 3
+   },
+   {
+    "a": "Ada",
+    "b": "Augusta",
+    "w": 3
+   },
+   {
+    "a": "Ollie",
+    "b": "Rodman",
+    "w": 3
+   },
+   {
+    "a": "Nellie",
+    "b": "Rodman",
+    "w": 3
+   }
+  ],
+  "slices": 10,
+  "method": "The most-named proper nouns in HathiTrust's per-page word counts (can include places). Two are linked when named on the same page 3+ times. Columns are tenths of the book."
+ }
+}

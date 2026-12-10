@@ -1,0 +1,871 @@
+{
+ "slug": "still-connected",
+ "source": {
+  "name": "HathiTrust",
+  "id": "mdp.39076002966617",
+  "title": "Still connected : family and friends in America since 1970 /",
+  "url": "https://babel.hathitrust.org/cgi/pt?id=mdp.39076002966617",
+  "edition": "2011"
+ },
+ "method": "word-counts",
+ "auto": true,
+ "role": "page",
+ "label": null,
+ "words": 58510,
+ "sentences": 3664,
+ "pages": 179,
+ "hours_silent": 3.9,
+ "hours_aloud": 6.5,
+ "difficulty": {
+  "fk_grade": 10.0,
+  "words_per_sentence": 16.0,
+  "median_sentence": null,
+  "long_sentence_share": null,
+  "syllables_per_word": 1.64
+ },
+ "dialogue_share": null,
+ "generated": "2026-12-10",
+ "vocabulary": {
+  "unique_words": 5396,
+  "ttr_1000": 0.409,
+  "rare_share": 0.029,
+  "distinctive": [
+   {
+    "w": "logit",
+    "n": 20
+   },
+   {
+    "w": "likelier",
+    "n": 11
+   },
+   {
+    "w": "confidants",
+    "n": 13
+   },
+   {
+    "w": "respondents",
+    "n": 384
+   },
+   {
+    "w": "sociability",
+    "n": 9
+   },
+   {
+    "w": "respondent",
+    "n": 45
+   },
+   {
+    "w": "interviewees",
+    "n": 17
+   },
+   {
+    "w": "interviewers",
+    "n": 22
+   },
+   {
+    "w": "friendless",
+    "n": 9
+   },
+   {
+    "w": "cohabitation",
+    "n": 11
+   },
+   {
+    "w": "eliciting",
+    "n": 8
+   },
+   {
+    "w": "methodological",
+    "n": 15
+   },
+   {
+    "w": "loneliness",
+    "n": 54
+   },
+   {
+    "w": "surveys",
+    "n": 97
+   },
+   {
+    "w": "relatives",
+    "n": 133
+   },
+   {
+    "w": "evenings",
+    "n": 33
+   },
+   {
+    "w": "unmarried",
+    "n": 22
+   },
+   {
+    "w": "cohort",
+    "n": 16
+   },
+   {
+    "w": "spouses",
+    "n": 21
+   },
+   {
+    "w": "compilation",
+    "n": 42
+   },
+   {
+    "w": "socialize",
+    "n": 8
+   },
+   {
+    "w": "accessed",
+    "n": 42
+   },
+   {
+    "w": "friendships",
+    "n": 25
+   },
+   {
+    "w": "estimating",
+    "n": 11
+   }
+  ],
+  "words_to_know": [
+   {
+    "w": "respondent",
+    "n": 45
+   },
+   {
+    "w": "interviewers",
+    "n": 22
+   },
+   {
+    "w": "interviewees",
+    "n": 17
+   },
+   {
+    "w": "methodological",
+    "n": 15
+   },
+   {
+    "w": "confidants",
+    "n": 13
+   },
+   {
+    "w": "likelier",
+    "n": 11
+   },
+   {
+    "w": "cohabitation",
+    "n": 11
+   },
+   {
+    "w": "sociability",
+    "n": 9
+   },
+   {
+    "w": "friendless",
+    "n": 9
+   },
+   {
+    "w": "socialize",
+    "n": 8
+   },
+   {
+    "w": "eliciting",
+    "n": 8
+   },
+   {
+    "w": "predictors",
+    "n": 7
+   },
+   {
+    "w": "memberships",
+    "n": 7
+   },
+   {
+    "w": "tribulation",
+    "n": 6
+   },
+   {
+    "w": "regressions",
+    "n": 6
+   },
+   {
+    "w": "kinship",
+    "n": 6
+   },
+   {
+    "w": "consequential",
+    "n": 6
+   },
+   {
+    "w": "birthrate",
+    "n": 6
+   },
+   {
+    "w": "widowed",
+    "n": 5
+   },
+   {
+    "w": "remarriage",
+    "n": 5
+   },
+   {
+    "w": "quadratic",
+    "n": 5
+   },
+   {
+    "w": "marginals",
+    "n": 5
+   },
+   {
+    "w": "individualistic",
+    "n": 5
+   },
+   {
+    "w": "elaborated",
+    "n": 5
+   },
+   {
+    "w": "correlations",
+    "n": 5
+   },
+   {
+    "w": "correlate",
+    "n": 5
+   },
+   {
+    "w": "confide",
+    "n": 5
+   },
+   {
+    "w": "cohorts",
+    "n": 5
+   },
+   {
+    "w": "closeness",
+    "n": 5
+   },
+   {
+    "w": "weakly",
+    "n": 4
+   }
+  ]
+ },
+ "arc": {
+  "points": [
+   0.15,
+   0.108,
+   0.037,
+   0.027,
+   0.067,
+   0.08,
+   0.064,
+   0.078,
+   0.045,
+   0.034,
+   0.031,
+   0.033,
+   -0.004,
+   -0.125,
+   -0.254,
+   -0.243,
+   -0.195,
+   -0.097,
+   -0.029,
+   0.058,
+   0.217,
+   0.396,
+   0.651,
+   0.918,
+   1.058,
+   1.221,
+   1.446,
+   1.718,
+   1.976,
+   2.164,
+   2.321,
+   2.413,
+   2.421,
+   2.411,
+   2.282,
+   1.994,
+   1.593,
+   1.14,
+   0.662,
+   0.104,
+   -0.47,
+   -1.03,
+   -1.517,
+   -1.887,
+   -2.128,
+   -2.187,
+   -2.166,
+   -2.048,
+   -1.747,
+   -1.35,
+   -0.797,
+   -0.295,
+   0.073,
+   0.345,
+   0.39,
+   0.427,
+   0.392,
+   0.258,
+   0.065,
+   -0.248,
+   -0.566,
+   -0.773,
+   -0.937,
+   -0.928,
+   -0.939,
+   -0.923,
+   -0.896,
+   -0.909,
+   -0.886,
+   -0.805,
+   -0.715,
+   -0.564,
+   -0.416,
+   -0.255,
+   -0.089,
+   -0.015,
+   0.159,
+   0.308,
+   0.467,
+   0.606,
+   0.602,
+   0.501,
+   0.377,
+   0.273,
+   0.291,
+   0.268,
+   0.2,
+   -0.009,
+   -0.271,
+   -0.38,
+   -0.419,
+   -0.431,
+   -0.493,
+   -0.571,
+   -0.701,
+   -0.737,
+   -0.702,
+   -0.61,
+   -0.584,
+   -0.582
+  ],
+  "chapter_marks": [],
+  "method": "VADER word sentiment on each page's word counts (no text), 100 equal slices, smoothed, z-scored"
+ },
+ "cast": {
+  "nodes": [
+   {
+    "id": "Roper",
+    "mentions": 81,
+    "first_chapter": 2,
+    "by_chapter": [
+     0,
+     2,
+     13,
+     14,
+     0,
+     8,
+     8,
+     16,
+     14,
+     6
+    ]
+   },
+   {
+    "id": "Gallup",
+    "mentions": 64,
+    "first_chapter": 2,
+    "by_chapter": [
+     0,
+     2,
+     7,
+     0,
+     9,
+     15,
+     6,
+     6,
+     16,
+     3
+    ]
+   },
+   {
+    "id": "Fischer",
+    "mentions": 64,
+    "first_chapter": 1,
+    "by_chapter": [
+     4,
+     0,
+     0,
+     0,
+     1,
+     0,
+     32,
+     6,
+     11,
+     10
+    ]
+   },
+   {
+    "id": "York",
+    "mentions": 62,
+    "first_chapter": 1,
+    "by_chapter": [
+     10,
+     0,
+     3,
+     0,
+     0,
+     0,
+     8,
+     0,
+     3,
+     38
+    ]
+   },
+   {
+    "id": "University",
+    "mentions": 59,
+    "first_chapter": 1,
+    "by_chapter": [
+     2,
+     2,
+     2,
+     1,
+     3,
+     0,
+     5,
+     5,
+     3,
+     36
+    ]
+   },
+   {
+    "id": "Putnam",
+    "mentions": 46,
+    "first_chapter": 1,
+    "by_chapter": [
+     5,
+     4,
+     3,
+     4,
+     0,
+     0,
+     9,
+     13,
+     3,
+     5
+    ]
+   },
+   {
+    "id": "Wellman",
+    "mentions": 38,
+    "first_chapter": 3,
+    "by_chapter": [
+     0,
+     0,
+     1,
+     2,
+     0,
+     1,
+     7,
+     4,
+     8,
+     15
+    ]
+   },
+   {
+    "id": "Center",
+    "mentions": 37,
+    "first_chapter": 2,
+    "by_chapter": [
+     0,
+     3,
+     0,
+     2,
+     1,
+     0,
+     9,
+     8,
+     7,
+     7
+    ]
+   },
+   {
+    "id": "Press",
+    "mentions": 36,
+    "first_chapter": 4,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     1,
+     0,
+     0,
+     0,
+     0,
+     2,
+     33
+    ]
+   },
+   {
+    "id": "Robert",
+    "mentions": 29,
+    "first_chapter": 1,
+    "by_chapter": [
+     5,
+     1,
+     1,
+     1,
+     0,
+     0,
+     2,
+     1,
+     2,
+     16
+    ]
+   },
+   {
+    "id": "America",
+    "mentions": 29,
+    "first_chapter": 1,
+    "by_chapter": [
+     10,
+     1,
+     0,
+     1,
+     0,
+     1,
+     1,
+     2,
+     1,
+     12
+    ]
+   },
+   {
+    "id": "Comorbidity",
+    "mentions": 29,
+    "first_chapter": 2,
+    "by_chapter": [
+     0,
+     1,
+     1,
+     1,
+     11,
+     4,
+     4,
+     2,
+     3,
+     2
+    ]
+   }
+  ],
+  "edges": [
+   {
+    "a": "Center",
+    "b": "Roper",
+    "w": 18
+   },
+   {
+    "a": "Robert",
+    "b": "York",
+    "w": 13
+   },
+   {
+    "a": "University",
+    "b": "York",
+    "w": 13
+   },
+   {
+    "a": "Putnam",
+    "b": "Robert",
+    "w": 13
+   },
+   {
+    "a": "Gallup",
+    "b": "Roper",
+    "w": 13
+   },
+   {
+    "a": "Center",
+    "b": "Gallup",
+    "w": 13
+   },
+   {
+    "a": "Putnam",
+    "b": "Roper",
+    "w": 12
+   },
+   {
+    "a": "Press",
+    "b": "York",
+    "w": 12
+   },
+   {
+    "a": "America",
+    "b": "Robert",
+    "w": 11
+   },
+   {
+    "a": "Center",
+    "b": "Putnam",
+    "w": 11
+   },
+   {
+    "a": "Center",
+    "b": "University",
+    "w": 11
+   },
+   {
+    "a": "America",
+    "b": "York",
+    "w": 10
+   },
+   {
+    "a": "Fischer",
+    "b": "University",
+    "w": 10
+   },
+   {
+    "a": "Roper",
+    "b": "University",
+    "w": 10
+   },
+   {
+    "a": "Fischer",
+    "b": "Putnam",
+    "w": 10
+   },
+   {
+    "a": "Wellman",
+    "b": "York",
+    "w": 10
+   },
+   {
+    "a": "Press",
+    "b": "University",
+    "w": 10
+   },
+   {
+    "a": "Putnam",
+    "b": "University",
+    "w": 9
+   },
+   {
+    "a": "Robert",
+    "b": "University",
+    "w": 9
+   },
+   {
+    "a": "Press",
+    "b": "Robert",
+    "w": 9
+   },
+   {
+    "a": "Fischer",
+    "b": "York",
+    "w": 8
+   },
+   {
+    "a": "Center",
+    "b": "Wellman",
+    "w": 8
+   },
+   {
+    "a": "Center",
+    "b": "Fischer",
+    "w": 8
+   },
+   {
+    "a": "Robert",
+    "b": "Wellman",
+    "w": 8
+   },
+   {
+    "a": "America",
+    "b": "Putnam",
+    "w": 7
+   },
+   {
+    "a": "Comorbidity",
+    "b": "University",
+    "w": 7
+   },
+   {
+    "a": "University",
+    "b": "Wellman",
+    "w": 7
+   },
+   {
+    "a": "Fischer",
+    "b": "Gallup",
+    "w": 7
+   },
+   {
+    "a": "America",
+    "b": "University",
+    "w": 7
+   },
+   {
+    "a": "Fischer",
+    "b": "Robert",
+    "w": 6
+   },
+   {
+    "a": "Putnam",
+    "b": "York",
+    "w": 6
+   },
+   {
+    "a": "Gallup",
+    "b": "University",
+    "w": 6
+   },
+   {
+    "a": "Gallup",
+    "b": "Putnam",
+    "w": 6
+   },
+   {
+    "a": "Comorbidity",
+    "b": "Gallup",
+    "w": 6
+   },
+   {
+    "a": "Center",
+    "b": "Comorbidity",
+    "w": 6
+   },
+   {
+    "a": "Fischer",
+    "b": "Wellman",
+    "w": 6
+   },
+   {
+    "a": "Fischer",
+    "b": "Roper",
+    "w": 6
+   },
+   {
+    "a": "Center",
+    "b": "Robert",
+    "w": 6
+   },
+   {
+    "a": "America",
+    "b": "Press",
+    "w": 6
+   },
+   {
+    "a": "Press",
+    "b": "Wellman",
+    "w": 6
+   },
+   {
+    "a": "Comorbidity",
+    "b": "Roper",
+    "w": 5
+   },
+   {
+    "a": "Gallup",
+    "b": "Wellman",
+    "w": 5
+   },
+   {
+    "a": "Putnam",
+    "b": "Wellman",
+    "w": 5
+   },
+   {
+    "a": "Gallup",
+    "b": "York",
+    "w": 4
+   },
+   {
+    "a": "Center",
+    "b": "Press",
+    "w": 4
+   },
+   {
+    "a": "America",
+    "b": "Roper",
+    "w": 4
+   },
+   {
+    "a": "Center",
+    "b": "York",
+    "w": 4
+   },
+   {
+    "a": "America",
+    "b": "Fischer",
+    "w": 3
+   },
+   {
+    "a": "Comorbidity",
+    "b": "Putnam",
+    "w": 3
+   },
+   {
+    "a": "Roper",
+    "b": "York",
+    "w": 3
+   },
+   {
+    "a": "Roper",
+    "b": "Wellman",
+    "w": 3
+   },
+   {
+    "a": "America",
+    "b": "Wellman",
+    "w": 3
+   },
+   {
+    "a": "Comorbidity",
+    "b": "Fischer",
+    "w": 3
+   },
+   {
+    "a": "Comorbidity",
+    "b": "York",
+    "w": 3
+   },
+   {
+    "a": "Comorbidity",
+    "b": "Wellman",
+    "w": 3
+   },
+   {
+    "a": "America",
+    "b": "Center",
+    "w": 3
+   },
+   {
+    "a": "Gallup",
+    "b": "Robert",
+    "w": 3
+   },
+   {
+    "a": "Robert",
+    "b": "Roper",
+    "w": 3
+   },
+   {
+    "a": "Press",
+    "b": "Putnam",
+    "w": 3
+   },
+   {
+    "a": "Fischer",
+    "b": "Press",
+    "w": 3
+   }
+  ],
+  "slices": 10,
+  "method": "The most-named proper nouns in HathiTrust's per-page word counts (can include places). Two are linked when named on the same page 3+ times. Columns are tenths of the book."
+ }
+}

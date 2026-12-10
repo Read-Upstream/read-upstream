@@ -1,0 +1,359 @@
+{
+ "slug": "the-lives-of-a-cell",
+ "source": {
+  "name": "HathiTrust",
+  "id": "mdp.39015002425687",
+  "title": "The lives of a cell; notes of a biology watcher.",
+  "url": "https://babel.hathitrust.org/cgi/pt?id=mdp.39015002425687",
+  "edition": "1974"
+ },
+ "method": "word-counts",
+ "auto": true,
+ "role": "page",
+ "label": null,
+ "words": 43428,
+ "sentences": 2001,
+ "pages": 156,
+ "hours_silent": 2.9,
+ "hours_aloud": 4.8,
+ "difficulty": {
+  "fk_grade": 11.1,
+  "words_per_sentence": 21.7,
+  "median_sentence": null,
+  "long_sentence_share": null,
+  "syllables_per_word": 1.55
+ },
+ "dialogue_share": null,
+ "generated": "2026-12-10",
+ "vocabulary": {
+  "unique_words": 6637,
+  "ttr_1000": 0.462,
+  "rare_share": 0.0378,
+  "distinctive": [
+   {
+    "w": "immunologic",
+    "n": 8
+   },
+   {
+    "w": "organelles",
+    "n": 18
+   },
+   {
+    "w": "chloroplasts",
+    "n": 12
+   },
+   {
+    "w": "biologic",
+    "n": 19
+   },
+   {
+    "w": "compulsively",
+    "n": 9
+   },
+   {
+    "w": "termite",
+    "n": 16
+   },
+   {
+    "w": "pheromones",
+    "n": 16
+   },
+   {
+    "w": "termites",
+    "n": 21
+   },
+   {
+    "w": "symbiosis",
+    "n": 10
+   },
+   {
+    "w": "cilia",
+    "n": 8
+   },
+   {
+    "w": "mitochondria",
+    "n": 20
+   },
+   {
+    "w": "symbiotic",
+    "n": 11
+   },
+   {
+    "w": "olfactory",
+    "n": 12
+   },
+   {
+    "w": "genomes",
+    "n": 9
+   },
+   {
+    "w": "ants",
+    "n": 38
+   },
+   {
+    "w": "membranes",
+    "n": 14
+   },
+   {
+    "w": "nuclei",
+    "n": 9
+   },
+   {
+    "w": "pellets",
+    "n": 9
+   },
+   {
+    "w": "organism",
+    "n": 18
+   },
+   {
+    "w": "ultraviolet",
+    "n": 8
+   },
+   {
+    "w": "hive",
+    "n": 11
+   },
+   {
+    "w": "ambiguity",
+    "n": 8
+   },
+   {
+    "w": "nests",
+    "n": 9
+   },
+   {
+    "w": "organisms",
+    "n": 18
+   }
+  ],
+  "words_to_know": [
+   {
+    "w": "termites",
+    "n": 21
+   },
+   {
+    "w": "mitochondria",
+    "n": 20
+   },
+   {
+    "w": "biologic",
+    "n": 19
+   },
+   {
+    "w": "organelles",
+    "n": 18
+   },
+   {
+    "w": "termite",
+    "n": 16
+   },
+   {
+    "w": "pheromones",
+    "n": 16
+   },
+   {
+    "w": "olfactory",
+    "n": 12
+   },
+   {
+    "w": "chloroplasts",
+    "n": 12
+   },
+   {
+    "w": "symbiotic",
+    "n": 11
+   },
+   {
+    "w": "symbiosis",
+    "n": 10
+   },
+   {
+    "w": "pellets",
+    "n": 9
+   },
+   {
+    "w": "nuclei",
+    "n": 9
+   },
+   {
+    "w": "genomes",
+    "n": 9
+   },
+   {
+    "w": "compulsively",
+    "n": 9
+   },
+   {
+    "w": "immunologic",
+    "n": 8
+   },
+   {
+    "w": "cilia",
+    "n": 8
+   },
+   {
+    "w": "protozoan",
+    "n": 7
+   },
+   {
+    "w": "motile",
+    "n": 7
+   },
+   {
+    "w": "leech",
+    "n": 7
+   },
+   {
+    "w": "synchrony",
+    "n": 6
+   },
+   {
+    "w": "replicating",
+    "n": 6
+   },
+   {
+    "w": "progeny",
+    "n": 6
+   },
+   {
+    "w": "photosynthesis",
+    "n": 6
+   },
+   {
+    "w": "microbes",
+    "n": 6
+   },
+   {
+    "w": "interdependent",
+    "n": 6
+   },
+   {
+    "w": "unaccountable",
+    "n": 5
+   },
+   {
+    "w": "twigs",
+    "n": 5
+   },
+   {
+    "w": "starfish",
+    "n": 5
+   },
+   {
+    "w": "prokaryotic",
+    "n": 5
+   },
+   {
+    "w": "nucleic",
+    "n": 5
+   }
+  ]
+ },
+ "arc": {
+  "points": [
+   0.236,
+   0.374,
+   0.389,
+   0.431,
+   0.502,
+   0.645,
+   0.675,
+   0.782,
+   0.927,
+   0.953,
+   0.922,
+   1.0,
+   1.048,
+   1.093,
+   1.118,
+   1.166,
+   1.149,
+   1.061,
+   1.013,
+   1.024,
+   0.967,
+   0.926,
+   0.771,
+   0.581,
+   0.337,
+   0.098,
+   -0.141,
+   -0.397,
+   -0.737,
+   -1.112,
+   -1.496,
+   -1.695,
+   -1.787,
+   -1.757,
+   -1.599,
+   -1.316,
+   -0.969,
+   -0.628,
+   -0.152,
+   0.273,
+   0.572,
+   0.788,
+   0.825,
+   0.655,
+   0.274,
+   -0.145,
+   -0.463,
+   -0.788,
+   -1.059,
+   -1.333,
+   -1.548,
+   -1.557,
+   -1.391,
+   -0.978,
+   -0.511,
+   -0.298,
+   -0.334,
+   -0.376,
+   -0.376,
+   -0.408,
+   -0.527,
+   -0.737,
+   -1.13,
+   -1.63,
+   -1.863,
+   -1.774,
+   -1.665,
+   -1.594,
+   -1.515,
+   -1.418,
+   -1.288,
+   -1.084,
+   -0.786,
+   -0.47,
+   -0.361,
+   -0.276,
+   -0.186,
+   -0.1,
+   -0.014,
+   0.134,
+   0.317,
+   0.566,
+   0.681,
+   0.922,
+   1.046,
+   1.23,
+   1.425,
+   1.608,
+   1.664,
+   1.652,
+   1.453,
+   1.293,
+   1.03,
+   1.015,
+   0.925,
+   0.82,
+   0.699,
+   0.614,
+   0.53,
+   0.569
+  ],
+  "chapter_marks": [],
+  "method": "VADER word sentiment on each page's word counts (no text), 100 equal slices, smoothed, z-scored"
+ }
+}

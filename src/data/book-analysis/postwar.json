@@ -1,0 +1,901 @@
+{
+ "slug": "postwar",
+ "source": {
+  "name": "HathiTrust",
+  "id": "ucbk.ark:/28722/h2bg2hr6s",
+  "title": "Postwar : a history of Europe since 1945 /",
+  "url": "https://babel.hathitrust.org/cgi/pt?id=ucbk.ark:/28722/h2bg2hr6s",
+  "edition": "2005"
+ },
+ "method": "word-counts",
+ "auto": true,
+ "role": "page",
+ "label": null,
+ "words": 429276,
+ "sentences": 18153,
+ "pages": 994,
+ "hours_silent": 28.6,
+ "hours_aloud": 47.7,
+ "difficulty": {
+  "fk_grade": 13.9,
+  "words_per_sentence": 23.6,
+  "median_sentence": null,
+  "long_sentence_share": null,
+  "syllables_per_word": 1.71
+ },
+ "dialogue_share": null,
+ "generated": "2026-12-10",
+ "vocabulary": {
+  "unique_words": 22261,
+  "ttr_1000": 0.486,
+  "rare_share": 0.0413,
+  "distinctive": [
+   {
+    "w": "denazification",
+    "n": 22
+   },
+   {
+    "w": "nationalizations",
+    "n": 9
+   },
+   {
+    "w": "revanchism",
+    "n": 10
+   },
+   {
+    "w": "nomenklatura",
+    "n": 9
+   },
+   {
+    "w": "athwart",
+    "n": 9
+   },
+   {
+    "w": "lustration",
+    "n": 10
+   },
+   {
+    "w": "revealingly",
+    "n": 8
+   },
+   {
+    "w": "disabused",
+    "n": 9
+   },
+   {
+    "w": "rearmament",
+    "n": 22
+   },
+   {
+    "w": "collectivization",
+    "n": 22
+   },
+   {
+    "w": "avowedly",
+    "n": 12
+   },
+   {
+    "w": "purges",
+    "n": 58
+   },
+   {
+    "w": "resisters",
+    "n": 19
+   },
+   {
+    "w": "backwardness",
+    "n": 18
+   },
+   {
+    "w": "birthrate",
+    "n": 16
+   },
+   {
+    "w": "ostentatiously",
+    "n": 11
+   },
+   {
+    "w": "enthusiasms",
+    "n": 9
+   },
+   {
+    "w": "discontents",
+    "n": 12
+   },
+   {
+    "w": "intimations",
+    "n": 8
+   },
+   {
+    "w": "perforce",
+    "n": 8
+   },
+   {
+    "w": "intellectuals",
+    "n": 223
+   },
+   {
+    "w": "evinced",
+    "n": 11
+   },
+   {
+    "w": "decolonization",
+    "n": 18
+   },
+   {
+    "w": "czarist",
+    "n": 9
+   }
+  ],
+  "words_to_know": [
+   {
+    "w": "hitherto",
+    "n": 68
+   },
+   {
+    "w": "fifties",
+    "n": 68
+   },
+   {
+    "w": "purges",
+    "n": 58
+   },
+   {
+    "w": "retrospect",
+    "n": 53
+   },
+   {
+    "w": "privatization",
+    "n": 53
+   },
+   {
+    "w": "longstanding",
+    "n": 47
+   },
+   {
+    "w": "frontiers",
+    "n": 47
+   },
+   {
+    "w": "reparations",
+    "n": 40
+   },
+   {
+    "w": "agrarian",
+    "n": 40
+   },
+   {
+    "w": "accords",
+    "n": 37
+   },
+   {
+    "w": "partisans",
+    "n": 35
+   },
+   {
+    "w": "discredited",
+    "n": 35
+   },
+   {
+    "w": "reformers",
+    "n": 34
+   },
+   {
+    "w": "repressive",
+    "n": 33
+   },
+   {
+    "w": "thirties",
+    "n": 31
+   },
+   {
+    "w": "impediment",
+    "n": 31
+   },
+   {
+    "w": "nationalization",
+    "n": 27
+   },
+   {
+    "w": "henceforth",
+    "n": 27
+   },
+   {
+    "w": "democracies",
+    "n": 27
+   },
+   {
+    "w": "demonstrators",
+    "n": 26
+   },
+   {
+    "w": "statesmen",
+    "n": 25
+   },
+   {
+    "w": "intelligentsia",
+    "n": 24
+   },
+   {
+    "w": "erstwhile",
+    "n": 24
+   },
+   {
+    "w": "reunification",
+    "n": 23
+   },
+   {
+    "w": "extermination",
+    "n": 23
+   },
+   {
+    "w": "dissidents",
+    "n": 23
+   },
+   {
+    "w": "rearmament",
+    "n": 22
+   },
+   {
+    "w": "occupiers",
+    "n": 22
+   },
+   {
+    "w": "collectivization",
+    "n": 22
+   },
+   {
+    "w": "dissident",
+    "n": 21
+   }
+  ]
+ },
+ "arc": {
+  "points": [
+   -1.939,
+   -1.981,
+   -1.952,
+   -1.872,
+   -1.785,
+   -1.668,
+   -1.435,
+   -1.177,
+   -0.933,
+   -0.73,
+   -0.439,
+   -0.22,
+   -0.062,
+   0.038,
+   0.117,
+   0.135,
+   0.113,
+   0.089,
+   0.044,
+   -0.028,
+   -0.078,
+   -0.062,
+   0.038,
+   0.103,
+   0.116,
+   0.133,
+   0.148,
+   0.182,
+   0.267,
+   0.383,
+   0.448,
+   0.474,
+   0.535,
+   0.687,
+   0.857,
+   1.008,
+   1.187,
+   1.31,
+   1.379,
+   1.379,
+   1.354,
+   1.324,
+   1.208,
+   1.031,
+   0.808,
+   0.518,
+   0.261,
+   0.086,
+   -0.009,
+   -0.104,
+   -0.225,
+   -0.267,
+   -0.22,
+   -0.05,
+   0.178,
+   0.381,
+   0.507,
+   0.616,
+   0.745,
+   0.897,
+   0.996,
+   1.032,
+   1.004,
+   0.959,
+   0.908,
+   0.854,
+   0.803,
+   0.701,
+   0.6,
+   0.503,
+   0.466,
+   0.412,
+   0.374,
+   0.35,
+   0.364,
+   0.393,
+   0.525,
+   0.628,
+   0.756,
+   0.816,
+   0.878,
+   0.86,
+   0.821,
+   0.713,
+   0.57,
+   0.333,
+   0.048,
+   -0.289,
+   -0.627,
+   -0.985,
+   -1.269,
+   -1.539,
+   -1.732,
+   -1.927,
+   -2.103,
+   -2.163,
+   -2.211,
+   -2.235,
+   -2.219,
+   -2.219
+  ],
+  "chapter_marks": [],
+  "method": "VADER word sentiment on each page's word counts (no text), 100 equal slices, smoothed, z-scored"
+ },
+ "cast": {
+  "nodes": [
+   {
+    "id": "Europe",
+    "mentions": 1749,
+    "first_chapter": 1,
+    "by_chapter": [
+     263,
+     215,
+     174,
+     139,
+     114,
+     122,
+     75,
+     115,
+     277,
+     255
+    ]
+   },
+   {
+    "id": "Germany",
+    "mentions": 995,
+    "first_chapter": 1,
+    "by_chapter": [
+     138,
+     201,
+     95,
+     109,
+     67,
+     73,
+     31,
+     68,
+     81,
+     132
+    ]
+   },
+   {
+    "id": "Communist",
+    "mentions": 850,
+    "first_chapter": 1,
+    "by_chapter": [
+     45,
+     115,
+     148,
+     45,
+     86,
+     44,
+     113,
+     63,
+     13,
+     178
+    ]
+   },
+   {
+    "id": "France",
+    "mentions": 825,
+    "first_chapter": 1,
+    "by_chapter": [
+     82,
+     106,
+     73,
+     161,
+     49,
+     52,
+     49,
+     22,
+     99,
+     132
+    ]
+   },
+   {
+    "id": "Britain",
+    "mentions": 489,
+    "first_chapter": 1,
+    "by_chapter": [
+     36,
+     80,
+     33,
+     98,
+     52,
+     48,
+     26,
+     8,
+     39,
+     69
+    ]
+   },
+   {
+    "id": "Italy",
+    "mentions": 399,
+    "first_chapter": 1,
+    "by_chapter": [
+     57,
+     31,
+     79,
+     50,
+     39,
+     39,
+     14,
+     15,
+     34,
+     41
+    ]
+   },
+   {
+    "id": "Stalin",
+    "mentions": 370,
+    "first_chapter": 1,
+    "by_chapter": [
+     12,
+     171,
+     81,
+     24,
+     17,
+     3,
+     11,
+     2,
+     1,
+     48
+    ]
+   },
+   {
+    "id": "Poland",
+    "mentions": 354,
+    "first_chapter": 1,
+    "by_chapter": [
+     56,
+     50,
+     24,
+     19,
+     31,
+     6,
+     65,
+     38,
+     35,
+     30
+    ]
+   },
+   {
+    "id": "York",
+    "mentions": 343,
+    "first_chapter": 1,
+    "by_chapter": [
+     16,
+     1,
+     4,
+     1,
+     2,
+     0,
+     1,
+     1,
+     2,
+     315
+    ]
+   },
+   {
+    "id": "London",
+    "mentions": 317,
+    "first_chapter": 1,
+    "by_chapter": [
+     15,
+     20,
+     27,
+     32,
+     19,
+     13,
+     6,
+     10,
+     31,
+     144
+    ]
+   },
+   {
+    "id": "Communism",
+    "mentions": 313,
+    "first_chapter": 1,
+    "by_chapter": [
+     8,
+     16,
+     43,
+     12,
+     25,
+     11,
+     70,
+     43,
+     17,
+     68
+    ]
+   },
+   {
+    "id": "Moscow",
+    "mentions": 274,
+    "first_chapter": 1,
+    "by_chapter": [
+     7,
+     59,
+     54,
+     27,
+     22,
+     16,
+     31,
+     37,
+     5,
+     16
+    ]
+   }
+  ],
+  "edges": [
+   {
+    "a": "Europe",
+    "b": "Germany",
+    "w": 324
+   },
+   {
+    "a": "Europe",
+    "b": "France",
+    "w": 288
+   },
+   {
+    "a": "Communist",
+    "b": "Europe",
+    "w": 226
+   },
+   {
+    "a": "France",
+    "b": "Germany",
+    "w": 219
+   },
+   {
+    "a": "Britain",
+    "b": "Europe",
+    "w": 198
+   },
+   {
+    "a": "Europe",
+    "b": "Italy",
+    "w": 178
+   },
+   {
+    "a": "Britain",
+    "b": "France",
+    "w": 167
+   },
+   {
+    "a": "France",
+    "b": "Italy",
+    "w": 162
+   },
+   {
+    "a": "Britain",
+    "b": "Germany",
+    "w": 157
+   },
+   {
+    "a": "Communist",
+    "b": "Germany",
+    "w": 150
+   },
+   {
+    "a": "Germany",
+    "b": "Italy",
+    "w": 142
+   },
+   {
+    "a": "Europe",
+    "b": "Poland",
+    "w": 141
+   },
+   {
+    "a": "Communism",
+    "b": "Communist",
+    "w": 138
+   },
+   {
+    "a": "Europe",
+    "b": "London",
+    "w": 128
+   },
+   {
+    "a": "Communism",
+    "b": "Europe",
+    "w": 128
+   },
+   {
+    "a": "Europe",
+    "b": "Stalin",
+    "w": 122
+   },
+   {
+    "a": "Communist",
+    "b": "France",
+    "w": 119
+   },
+   {
+    "a": "Communist",
+    "b": "Stalin",
+    "w": 117
+   },
+   {
+    "a": "Communist",
+    "b": "Poland",
+    "w": 114
+   },
+   {
+    "a": "Britain",
+    "b": "Italy",
+    "w": 112
+   },
+   {
+    "a": "Communist",
+    "b": "Moscow",
+    "w": 112
+   },
+   {
+    "a": "Europe",
+    "b": "Moscow",
+    "w": 105
+   },
+   {
+    "a": "Germany",
+    "b": "Poland",
+    "w": 104
+   },
+   {
+    "a": "Communist",
+    "b": "Italy",
+    "w": 92
+   },
+   {
+    "a": "Britain",
+    "b": "London",
+    "w": 92
+   },
+   {
+    "a": "Germany",
+    "b": "Stalin",
+    "w": 85
+   },
+   {
+    "a": "Germany",
+    "b": "London",
+    "w": 84
+   },
+   {
+    "a": "France",
+    "b": "London",
+    "w": 80
+   },
+   {
+    "a": "Communism",
+    "b": "Germany",
+    "w": 73
+   },
+   {
+    "a": "Germany",
+    "b": "Moscow",
+    "w": 72
+   },
+   {
+    "a": "Britain",
+    "b": "Communist",
+    "w": 72
+   },
+   {
+    "a": "France",
+    "b": "Poland",
+    "w": 69
+   },
+   {
+    "a": "Moscow",
+    "b": "Stalin",
+    "w": 63
+   },
+   {
+    "a": "Communism",
+    "b": "Stalin",
+    "w": 62
+   },
+   {
+    "a": "Europe",
+    "b": "York",
+    "w": 60
+   },
+   {
+    "a": "Communism",
+    "b": "Poland",
+    "w": 60
+   },
+   {
+    "a": "Communism",
+    "b": "France",
+    "w": 60
+   },
+   {
+    "a": "Moscow",
+    "b": "Poland",
+    "w": 60
+   },
+   {
+    "a": "France",
+    "b": "Stalin",
+    "w": 56
+   },
+   {
+    "a": "Communism",
+    "b": "Moscow",
+    "w": 51
+   },
+   {
+    "a": "Italy",
+    "b": "Poland",
+    "w": 50
+   },
+   {
+    "a": "Poland",
+    "b": "Stalin",
+    "w": 50
+   },
+   {
+    "a": "London",
+    "b": "York",
+    "w": 47
+   },
+   {
+    "a": "Italy",
+    "b": "London",
+    "w": 46
+   },
+   {
+    "a": "Britain",
+    "b": "Communism",
+    "w": 43
+   },
+   {
+    "a": "Britain",
+    "b": "Stalin",
+    "w": 41
+   },
+   {
+    "a": "Communist",
+    "b": "London",
+    "w": 40
+   },
+   {
+    "a": "Communism",
+    "b": "Italy",
+    "w": 39
+   },
+   {
+    "a": "France",
+    "b": "Moscow",
+    "w": 35
+   },
+   {
+    "a": "Germany",
+    "b": "York",
+    "w": 33
+   },
+   {
+    "a": "London",
+    "b": "Stalin",
+    "w": 32
+   },
+   {
+    "a": "Britain",
+    "b": "Poland",
+    "w": 31
+   },
+   {
+    "a": "France",
+    "b": "York",
+    "w": 29
+   },
+   {
+    "a": "Italy",
+    "b": "Stalin",
+    "w": 29
+   },
+   {
+    "a": "Communism",
+    "b": "London",
+    "w": 27
+   },
+   {
+    "a": "Britain",
+    "b": "Moscow",
+    "w": 25
+   },
+   {
+    "a": "London",
+    "b": "Poland",
+    "w": 24
+   },
+   {
+    "a": "Italy",
+    "b": "Moscow",
+    "w": 24
+   },
+   {
+    "a": "Britain",
+    "b": "York",
+    "w": 23
+   },
+   {
+    "a": "London",
+    "b": "Moscow",
+    "w": 21
+   },
+   {
+    "a": "Communist",
+    "b": "York",
+    "w": 19
+   },
+   {
+    "a": "Communism",
+    "b": "York",
+    "w": 19
+   },
+   {
+    "a": "Italy",
+    "b": "York",
+    "w": 17
+   },
+   {
+    "a": "Stalin",
+    "b": "York",
+    "w": 15
+   },
+   {
+    "a": "Poland",
+    "b": "York",
+    "w": 12
+   },
+   {
+    "a": "Moscow",
+    "b": "York",
+    "w": 3
+   }
+  ],
+  "slices": 10,
+  "method": "The most-named proper nouns in HathiTrust's per-page word counts (can include places). Two are linked when named on the same page 3+ times. Columns are tenths of the book."
+ }
+}

@@ -1,0 +1,651 @@
+{
+ "slug": "myth-and-reality",
+ "source": {
+  "name": "HathiTrust",
+  "id": "uc1.32106018266343",
+  "title": "Myth and reality /",
+  "url": "https://babel.hathitrust.org/cgi/pt?id=uc1.32106018266343",
+  "edition": "1963"
+ },
+ "method": "word-counts",
+ "auto": true,
+ "role": "page",
+ "label": null,
+ "words": 63561,
+ "sentences": 2897,
+ "pages": 232,
+ "hours_silent": 4.2,
+ "hours_aloud": 7.1,
+ "difficulty": {
+  "fk_grade": 12.2,
+  "words_per_sentence": 21.9,
+  "median_sentence": null,
+  "long_sentence_share": null,
+  "syllables_per_word": 1.63
+ },
+ "dialogue_share": null,
+ "generated": "2026-12-10",
+ "vocabulary": {
+  "unique_words": 7860,
+  "ttr_1000": 0.426,
+  "rare_share": 0.054,
+  "distinctive": [
+   {
+    "w": "cosmogonic",
+    "n": 61
+   },
+   {
+    "w": "cosmogony",
+    "n": 49
+   },
+   {
+    "w": "anamnesis",
+    "n": 21
+   },
+   {
+    "w": "initiatory",
+    "n": 21
+   },
+   {
+    "w": "illo",
+    "n": 13
+   },
+   {
+    "w": "dema",
+    "n": 16
+   },
+   {
+    "w": "eschatological",
+    "n": 26
+   },
+   {
+    "w": "mythologies",
+    "n": 32
+   },
+   {
+    "w": "ritually",
+    "n": 19
+   },
+   {
+    "w": "reiteration",
+    "n": 8
+   },
+   {
+    "w": "sicknesses",
+    "n": 9
+   },
+   {
+    "w": "divinities",
+    "n": 10
+   },
+   {
+    "w": "primordial",
+    "n": 74
+   },
+   {
+    "w": "paradigmatic",
+    "n": 9
+   },
+   {
+    "w": "historicity",
+    "n": 13
+   },
+   {
+    "w": "eschatology",
+    "n": 12
+   },
+   {
+    "w": "mythical",
+    "n": 118
+   },
+   {
+    "w": "ordeals",
+    "n": 10
+   },
+   {
+    "w": "forgetfulness",
+    "n": 15
+   },
+   {
+    "w": "myths",
+    "n": 207
+   },
+   {
+    "w": "archaic",
+    "n": 80
+   },
+   {
+    "w": "mythological",
+    "n": 35
+   },
+   {
+    "w": "tempore",
+    "n": 13
+   },
+   {
+    "w": "recites",
+    "n": 10
+   }
+  ],
+  "words_to_know": [
+   {
+    "w": "primordial",
+    "n": 74
+   },
+   {
+    "w": "mythological",
+    "n": 35
+   },
+   {
+    "w": "mythologies",
+    "n": 32
+   },
+   {
+    "w": "eschatological",
+    "n": 26
+   },
+   {
+    "w": "ritually",
+    "n": 19
+   },
+   {
+    "w": "forgetfulness",
+    "n": 15
+   },
+   {
+    "w": "tempore",
+    "n": 13
+   },
+   {
+    "w": "recitation",
+    "n": 13
+   },
+   {
+    "w": "historicity",
+    "n": 13
+   },
+   {
+    "w": "eschatology",
+    "n": 12
+   },
+   {
+    "w": "cults",
+    "n": 12
+   },
+   {
+    "w": "recollection",
+    "n": 10
+   },
+   {
+    "w": "recites",
+    "n": 10
+   },
+   {
+    "w": "profane",
+    "n": 10
+   },
+   {
+    "w": "primitives",
+    "n": 10
+   },
+   {
+    "w": "ordeals",
+    "n": 10
+   },
+   {
+    "w": "messianic",
+    "n": 10
+   },
+   {
+    "w": "historiography",
+    "n": 10
+   },
+   {
+    "w": "divinities",
+    "n": 10
+   },
+   {
+    "w": "assimilated",
+    "n": 10
+   },
+   {
+    "w": "theologians",
+    "n": 9
+   },
+   {
+    "w": "sicknesses",
+    "n": 9
+   },
+   {
+    "w": "shamans",
+    "n": 9
+   },
+   {
+    "w": "shaman",
+    "n": 9
+   },
+   {
+    "w": "recited",
+    "n": 9
+   },
+   {
+    "w": "psychoanalysis",
+    "n": 9
+   },
+   {
+    "w": "paradigmatic",
+    "n": 9
+   },
+   {
+    "w": "motifs",
+    "n": 9
+   },
+   {
+    "w": "elaborated",
+    "n": 9
+   },
+   {
+    "w": "allegorical",
+    "n": 9
+   }
+  ]
+ },
+ "arc": {
+  "points": [
+   1.552,
+   1.673,
+   1.773,
+   1.78,
+   1.75,
+   1.769,
+   1.691,
+   1.577,
+   1.561,
+   1.438,
+   1.227,
+   1.047,
+   0.969,
+   0.931,
+   0.91,
+   0.958,
+   0.962,
+   0.818,
+   0.663,
+   0.549,
+   0.366,
+   0.089,
+   -0.196,
+   -0.508,
+   -0.815,
+   -1.022,
+   -1.037,
+   -0.911,
+   -0.814,
+   -0.715,
+   -0.482,
+   -0.245,
+   -0.011,
+   0.242,
+   0.468,
+   0.549,
+   0.443,
+   0.266,
+   0.068,
+   -0.29,
+   -0.655,
+   -0.975,
+   -1.36,
+   -1.778,
+   -2.122,
+   -2.277,
+   -2.228,
+   -2.094,
+   -1.829,
+   -1.606,
+   -1.44,
+   -1.192,
+   -0.888,
+   -0.6,
+   -0.395,
+   -0.356,
+   -0.299,
+   -0.297,
+   -0.205,
+   -0.074,
+   0.027,
+   0.056,
+   0.102,
+   0.14,
+   0.295,
+   0.4,
+   0.537,
+   0.634,
+   0.787,
+   0.826,
+   0.934,
+   1.041,
+   1.156,
+   1.165,
+   1.123,
+   1.041,
+   0.936,
+   0.733,
+   0.662,
+   0.506,
+   0.271,
+   0.061,
+   -0.093,
+   -0.151,
+   -0.206,
+   -0.254,
+   -0.321,
+   -0.486,
+   -0.614,
+   -0.693,
+   -0.768,
+   -0.764,
+   -0.868,
+   -0.984,
+   -1.072,
+   -1.019,
+   -0.988,
+   -0.929,
+   -0.839,
+   -0.758
+  ],
+  "chapter_marks": [],
+  "method": "VADER word sentiment on each page's word counts (no text), 100 equal slices, smoothed, z-scored"
+ },
+ "cast": {
+  "nodes": [
+   {
+    "id": "Christianity",
+    "mentions": 64,
+    "first_chapter": 1,
+    "by_chapter": [
+     1,
+     0,
+     2,
+     2,
+     0,
+     1,
+     8,
+     35,
+     1,
+     14
+    ]
+   },
+   {
+    "id": "Library",
+    "mentions": 56,
+    "first_chapter": 1,
+    "by_chapter": [
+     26,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     30
+    ]
+   },
+   {
+    "id": "University",
+    "mentions": 51,
+    "first_chapter": 1,
+    "by_chapter": [
+     21,
+     1,
+     1,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     28
+    ]
+   },
+   {
+    "id": "Cosmos",
+    "mentions": 41,
+    "first_chapter": 1,
+    "by_chapter": [
+     3,
+     12,
+     13,
+     3,
+     0,
+     1,
+     5,
+     2,
+     0,
+     2
+    ]
+   },
+   {
+    "id": "Europe",
+    "mentions": 33,
+    "first_chapter": 2,
+    "by_chapter": [
+     0,
+     1,
+     0,
+     2,
+     0,
+     0,
+     2,
+     17,
+     1,
+     10
+    ]
+   },
+   {
+    "id": "York",
+    "mentions": 31,
+    "first_chapter": 1,
+    "by_chapter": [
+     7,
+     0,
+     4,
+     2,
+     2,
+     4,
+     3,
+     3,
+     4,
+     2
+    ]
+   },
+   {
+    "id": "Church",
+    "mentions": 27,
+    "first_chapter": 3,
+    "by_chapter": [
+     0,
+     0,
+     1,
+     5,
+     0,
+     0,
+     0,
+     19,
+     0,
+     2
+    ]
+   },
+   {
+    "id": "East",
+    "mentions": 25,
+    "first_chapter": 1,
+    "by_chapter": [
+     3,
+     2,
+     4,
+     1,
+     3,
+     3,
+     0,
+     1,
+     2,
+     6
+    ]
+   },
+   {
+    "id": "Homer",
+    "mentions": 23,
+    "first_chapter": 1,
+    "by_chapter": [
+     2,
+     0,
+     0,
+     0,
+     1,
+     1,
+     18,
+     1,
+     0,
+     0
+    ]
+   },
+   {
+    "id": "India",
+    "mentions": 23,
+    "first_chapter": 1,
+    "by_chapter": [
+     1,
+     2,
+     1,
+     7,
+     4,
+     4,
+     3,
+     0,
+     1,
+     0
+    ]
+   },
+   {
+    "id": "Greece",
+    "mentions": 23,
+    "first_chapter": 3,
+    "by_chapter": [
+     0,
+     0,
+     2,
+     1,
+     3,
+     7,
+     7,
+     1,
+     1,
+     1
+    ]
+   },
+   {
+    "id": "Eliade",
+    "mentions": 20,
+    "first_chapter": 1,
+    "by_chapter": [
+     3,
+     2,
+     5,
+     3,
+     0,
+     5,
+     0,
+     2,
+     0,
+     0
+    ]
+   }
+  ],
+  "edges": [
+   {
+    "a": "Christianity",
+    "b": "Church",
+    "w": 10
+   },
+   {
+    "a": "Eliade",
+    "b": "York",
+    "w": 9
+   },
+   {
+    "a": "Christianity",
+    "b": "Greece",
+    "w": 7
+   },
+   {
+    "a": "Church",
+    "b": "Europe",
+    "w": 7
+   },
+   {
+    "a": "Christianity",
+    "b": "Europe",
+    "w": 6
+   },
+   {
+    "a": "Cosmos",
+    "b": "Eliade",
+    "w": 5
+   },
+   {
+    "a": "Greece",
+    "b": "India",
+    "w": 5
+   },
+   {
+    "a": "Christianity",
+    "b": "York",
+    "w": 5
+   },
+   {
+    "a": "Library",
+    "b": "University",
+    "w": 4
+   },
+   {
+    "a": "East",
+    "b": "Europe",
+    "w": 4
+   },
+   {
+    "a": "Christianity",
+    "b": "Homer",
+    "w": 4
+   },
+   {
+    "a": "Greece",
+    "b": "Homer",
+    "w": 4
+   },
+   {
+    "a": "Cosmos",
+    "b": "East",
+    "w": 3
+   },
+   {
+    "a": "Christianity",
+    "b": "East",
+    "w": 3
+   },
+   {
+    "a": "Church",
+    "b": "East",
+    "w": 3
+   },
+   {
+    "a": "Europe",
+    "b": "York",
+    "w": 3
+   }
+  ],
+  "slices": 10,
+  "method": "The most-named proper nouns in HathiTrust's per-page word counts (can include places). Two are linked when named on the same page 3+ times. Columns are tenths of the book."
+ }
+}

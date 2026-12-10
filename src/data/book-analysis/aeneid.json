@@ -1,0 +1,876 @@
+{
+ "slug": "aeneid",
+ "source": {
+  "name": "HathiTrust",
+  "id": "mdp.39076000482047",
+  "title": "The Aeneid /",
+  "url": "https://babel.hathitrust.org/cgi/pt?id=mdp.39076000482047",
+  "edition": "1952"
+ },
+ "method": "word-counts",
+ "auto": true,
+ "role": "page",
+ "label": null,
+ "words": 97462,
+ "sentences": 3901,
+ "pages": 460,
+ "hours_silent": 6.5,
+ "hours_aloud": 10.8,
+ "difficulty": {
+  "fk_grade": 9.4,
+  "words_per_sentence": 25.0,
+  "median_sentence": null,
+  "long_sentence_share": null,
+  "syllables_per_word": 1.29
+ },
+ "dialogue_share": null,
+ "generated": "2026-12-10",
+ "vocabulary": {
+  "unique_words": 9377,
+  "ttr_1000": 0.538,
+  "rare_share": 0.0944,
+  "distinctive": [
+   {
+    "w": "drave",
+    "n": 12
+   },
+   {
+    "w": "reft",
+    "n": 12
+   },
+   {
+    "w": "suppliant",
+    "n": 18
+   },
+   {
+    "w": "emulous",
+    "n": 9
+   },
+   {
+    "w": "amain",
+    "n": 14
+   },
+   {
+    "w": "plighted",
+    "n": 9
+   },
+   {
+    "w": "shoreward",
+    "n": 11
+   },
+   {
+    "w": "erewhile",
+    "n": 9
+   },
+   {
+    "w": "erst",
+    "n": 30
+   },
+   {
+    "w": "blent",
+    "n": 8
+   },
+   {
+    "w": "guerdon",
+    "n": 10
+   },
+   {
+    "w": "hies",
+    "n": 12
+   },
+   {
+    "w": "brooked",
+    "n": 8
+   },
+   {
+    "w": "steeds",
+    "n": 49
+   },
+   {
+    "w": "spake",
+    "n": 120
+   },
+   {
+    "w": "wonted",
+    "n": 12
+   },
+   {
+    "w": "hereupon",
+    "n": 9
+   },
+   {
+    "w": "girds",
+    "n": 8
+   },
+   {
+    "w": "exulting",
+    "n": 12
+   },
+   {
+    "w": "sorrowing",
+    "n": 13
+   },
+   {
+    "w": "glorying",
+    "n": 8
+   },
+   {
+    "w": "piteous",
+    "n": 14
+   },
+   {
+    "w": "bespeaks",
+    "n": 10
+   },
+   {
+    "w": "seest",
+    "n": 15
+   }
+  ],
+  "words_to_know": [
+   {
+    "w": "spake",
+    "n": 120
+   },
+   {
+    "w": "steeds",
+    "n": 49
+   },
+   {
+    "w": "thrice",
+    "n": 40
+   },
+   {
+    "w": "altars",
+    "n": 40
+   },
+   {
+    "w": "ramparts",
+    "n": 37
+   },
+   {
+    "w": "hither",
+    "n": 35
+   },
+   {
+    "w": "bosom",
+    "n": 35
+   },
+   {
+    "w": "throng",
+    "n": 34
+   },
+   {
+    "w": "neath",
+    "n": 33
+   },
+   {
+    "w": "headlong",
+    "n": 32
+   },
+   {
+    "w": "utterance",
+    "n": 31
+   },
+   {
+    "w": "steed",
+    "n": 30
+   },
+   {
+    "w": "hurled",
+    "n": 30
+   },
+   {
+    "w": "billows",
+    "n": 30
+   },
+   {
+    "w": "reared",
+    "n": 29
+   },
+   {
+    "w": "whither",
+    "n": 27
+   },
+   {
+    "w": "whence",
+    "n": 27
+   },
+   {
+    "w": "naught",
+    "n": 27
+   },
+   {
+    "w": "aught",
+    "n": 27
+   },
+   {
+    "w": "chariot",
+    "n": 26
+   },
+   {
+    "w": "towering",
+    "n": 25
+   },
+   {
+    "w": "valour",
+    "n": 24
+   },
+   {
+    "w": "sires",
+    "n": 24
+   },
+   {
+    "w": "vanquished",
+    "n": 22
+   },
+   {
+    "w": "javelin",
+    "n": 22
+   },
+   {
+    "w": "hapless",
+    "n": 22
+   },
+   {
+    "w": "fates",
+    "n": 22
+   },
+   {
+    "w": "clasped",
+    "n": 22
+   },
+   {
+    "w": "peerless",
+    "n": 21
+   },
+   {
+    "w": "mightiest",
+    "n": 21
+   }
+  ]
+ },
+ "arc": {
+  "points": [
+   1.894,
+   1.828,
+   1.729,
+   1.618,
+   1.482,
+   1.287,
+   1.061,
+   0.652,
+   0.086,
+   -0.382,
+   -0.769,
+   -1.08,
+   -1.295,
+   -1.409,
+   -1.42,
+   -1.404,
+   -1.233,
+   -0.943,
+   -0.648,
+   -0.34,
+   -0.089,
+   0.072,
+   0.103,
+   0.208,
+   0.395,
+   0.542,
+   0.713,
+   0.824,
+   0.956,
+   1.077,
+   1.261,
+   1.59,
+   1.804,
+   1.921,
+   1.945,
+   1.847,
+   1.716,
+   1.42,
+   1.23,
+   1.028,
+   0.743,
+   0.467,
+   0.269,
+   0.191,
+   0.149,
+   0.174,
+   0.324,
+   0.356,
+   0.327,
+   0.34,
+   0.39,
+   0.299,
+   0.188,
+   0.125,
+   0.101,
+   0.111,
+   0.158,
+   0.243,
+   0.318,
+   0.31,
+   0.375,
+   0.36,
+   0.364,
+   0.292,
+   0.13,
+   0.009,
+   -0.068,
+   -0.208,
+   -0.23,
+   -0.215,
+   -0.106,
+   -0.086,
+   -0.035,
+   0.055,
+   0.05,
+   -0.072,
+   -0.148,
+   -0.314,
+   -0.487,
+   -0.681,
+   -0.823,
+   -0.968,
+   -1.103,
+   -1.141,
+   -1.065,
+   -1.013,
+   -0.937,
+   -0.923,
+   -0.968,
+   -1.024,
+   -1.051,
+   -1.1,
+   -1.189,
+   -1.388,
+   -1.577,
+   -1.786,
+   -1.869,
+   -1.911,
+   -1.949,
+   -2.055
+  ],
+  "chapter_marks": [],
+  "method": "VADER word sentiment on each page's word counts (no text), 100 equal slices, smoothed, z-scored"
+ },
+ "cast": {
+  "nodes": [
+   {
+    "id": "Aeneas",
+    "mentions": 279,
+    "first_chapter": 1,
+    "by_chapter": [
+     36,
+     5,
+     19,
+     35,
+     32,
+     20,
+     25,
+     37,
+     28,
+     42
+    ]
+   },
+   {
+    "id": "Turnus",
+    "mentions": 165,
+    "first_chapter": 5,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     0,
+     3,
+     16,
+     25,
+     38,
+     21,
+     62
+    ]
+   },
+   {
+    "id": "Troy",
+    "mentions": 148,
+    "first_chapter": 1,
+    "by_chapter": [
+     29,
+     26,
+     13,
+     15,
+     7,
+     14,
+     14,
+     16,
+     12,
+     2
+    ]
+   },
+   {
+    "id": "Italy",
+    "mentions": 66,
+    "first_chapter": 1,
+    "by_chapter": [
+     10,
+     4,
+     15,
+     8,
+     6,
+     5,
+     6,
+     5,
+     2,
+     5
+    ]
+   },
+   {
+    "id": "Juno",
+    "mentions": 64,
+    "first_chapter": 1,
+    "by_chapter": [
+     14,
+     2,
+     10,
+     6,
+     3,
+     10,
+     2,
+     12,
+     0,
+     5
+    ]
+   },
+   {
+    "id": "Jove",
+    "mentions": 62,
+    "first_chapter": 1,
+    "by_chapter": [
+     6,
+     6,
+     7,
+     6,
+     4,
+     9,
+     7,
+     6,
+     0,
+     11
+    ]
+   },
+   {
+    "id": "Pallas",
+    "mentions": 55,
+    "first_chapter": 1,
+    "by_chapter": [
+     4,
+     1,
+     1,
+     1,
+     0,
+     8,
+     6,
+     19,
+     12,
+     3
+    ]
+   },
+   {
+    "id": "Dardan",
+    "mentions": 50,
+    "first_chapter": 1,
+    "by_chapter": [
+     4,
+     7,
+     2,
+     10,
+     5,
+     6,
+     2,
+     10,
+     3,
+     1
+    ]
+   },
+   {
+    "id": "Latium",
+    "mentions": 49,
+    "first_chapter": 1,
+    "by_chapter": [
+     5,
+     0,
+     1,
+     1,
+     4,
+     13,
+     1,
+     6,
+     10,
+     8
+    ]
+   },
+   {
+    "id": "Priam",
+    "mentions": 44,
+    "first_chapter": 1,
+    "by_chapter": [
+     8,
+     21,
+     1,
+     3,
+     2,
+     3,
+     3,
+     1,
+     1,
+     1
+    ]
+   },
+   {
+    "id": "Ascanius",
+    "mentions": 42,
+    "first_chapter": 1,
+    "by_chapter": [
+     6,
+     5,
+     7,
+     5,
+     0,
+     3,
+     5,
+     8,
+     0,
+     3
+    ]
+   },
+   {
+    "id": "Latinus",
+    "mentions": 42,
+    "first_chapter": 5,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     0,
+     6,
+     11,
+     2,
+     1,
+     7,
+     15
+    ]
+   }
+  ],
+  "edges": [
+   {
+    "a": "Aeneas",
+    "b": "Troy",
+    "w": 57
+   },
+   {
+    "a": "Aeneas",
+    "b": "Turnus",
+    "w": 53
+   },
+   {
+    "a": "Aeneas",
+    "b": "Juno",
+    "w": 30
+   },
+   {
+    "a": "Latinus",
+    "b": "Turnus",
+    "w": 28
+   },
+   {
+    "a": "Aeneas",
+    "b": "Italy",
+    "w": 26
+   },
+   {
+    "a": "Latium",
+    "b": "Turnus",
+    "w": 25
+   },
+   {
+    "a": "Aeneas",
+    "b": "Latium",
+    "w": 24
+   },
+   {
+    "a": "Aeneas",
+    "b": "Jove",
+    "w": 24
+   },
+   {
+    "a": "Priam",
+    "b": "Troy",
+    "w": 24
+   },
+   {
+    "a": "Aeneas",
+    "b": "Dardan",
+    "w": 24
+   },
+   {
+    "a": "Aeneas",
+    "b": "Pallas",
+    "w": 22
+   },
+   {
+    "a": "Troy",
+    "b": "Turnus",
+    "w": 22
+   },
+   {
+    "a": "Jove",
+    "b": "Troy",
+    "w": 21
+   },
+   {
+    "a": "Aeneas",
+    "b": "Ascanius",
+    "w": 20
+   },
+   {
+    "a": "Aeneas",
+    "b": "Latinus",
+    "w": 20
+   },
+   {
+    "a": "Juno",
+    "b": "Troy",
+    "w": 19
+   },
+   {
+    "a": "Latium",
+    "b": "Troy",
+    "w": 19
+   },
+   {
+    "a": "Ascanius",
+    "b": "Troy",
+    "w": 18
+   },
+   {
+    "a": "Dardan",
+    "b": "Troy",
+    "w": 17
+   },
+   {
+    "a": "Italy",
+    "b": "Troy",
+    "w": 16
+   },
+   {
+    "a": "Pallas",
+    "b": "Troy",
+    "w": 16
+   },
+   {
+    "a": "Italy",
+    "b": "Latium",
+    "w": 15
+   },
+   {
+    "a": "Italy",
+    "b": "Turnus",
+    "w": 15
+   },
+   {
+    "a": "Juno",
+    "b": "Turnus",
+    "w": 14
+   },
+   {
+    "a": "Latinus",
+    "b": "Latium",
+    "w": 14
+   },
+   {
+    "a": "Pallas",
+    "b": "Turnus",
+    "w": 14
+   },
+   {
+    "a": "Jove",
+    "b": "Juno",
+    "w": 13
+   },
+   {
+    "a": "Jove",
+    "b": "Turnus",
+    "w": 13
+   },
+   {
+    "a": "Italy",
+    "b": "Juno",
+    "w": 11
+   },
+   {
+    "a": "Aeneas",
+    "b": "Priam",
+    "w": 11
+   },
+   {
+    "a": "Latinus",
+    "b": "Troy",
+    "w": 10
+   },
+   {
+    "a": "Dardan",
+    "b": "Turnus",
+    "w": 10
+   },
+   {
+    "a": "Juno",
+    "b": "Latium",
+    "w": 9
+   },
+   {
+    "a": "Italy",
+    "b": "Jove",
+    "w": 9
+   },
+   {
+    "a": "Dardan",
+    "b": "Jove",
+    "w": 9
+   },
+   {
+    "a": "Dardan",
+    "b": "Italy",
+    "w": 9
+   },
+   {
+    "a": "Italy",
+    "b": "Latinus",
+    "w": 9
+   },
+   {
+    "a": "Jove",
+    "b": "Latium",
+    "w": 8
+   },
+   {
+    "a": "Ascanius",
+    "b": "Italy",
+    "w": 7
+   },
+   {
+    "a": "Dardan",
+    "b": "Priam",
+    "w": 7
+   },
+   {
+    "a": "Juno",
+    "b": "Latinus",
+    "w": 7
+   },
+   {
+    "a": "Latium",
+    "b": "Pallas",
+    "w": 6
+   },
+   {
+    "a": "Ascanius",
+    "b": "Juno",
+    "w": 6
+   },
+   {
+    "a": "Dardan",
+    "b": "Pallas",
+    "w": 6
+   },
+   {
+    "a": "Dardan",
+    "b": "Juno",
+    "w": 6
+   },
+   {
+    "a": "Juno",
+    "b": "Pallas",
+    "w": 5
+   },
+   {
+    "a": "Ascanius",
+    "b": "Priam",
+    "w": 5
+   },
+   {
+    "a": "Ascanius",
+    "b": "Turnus",
+    "w": 5
+   },
+   {
+    "a": "Juno",
+    "b": "Priam",
+    "w": 4
+   },
+   {
+    "a": "Jove",
+    "b": "Priam",
+    "w": 4
+   },
+   {
+    "a": "Ascanius",
+    "b": "Dardan",
+    "w": 4
+   },
+   {
+    "a": "Ascanius",
+    "b": "Jove",
+    "w": 4
+   },
+   {
+    "a": "Italy",
+    "b": "Priam",
+    "w": 4
+   },
+   {
+    "a": "Dardan",
+    "b": "Latium",
+    "w": 4
+   },
+   {
+    "a": "Dardan",
+    "b": "Latinus",
+    "w": 4
+   },
+   {
+    "a": "Italy",
+    "b": "Pallas",
+    "w": 3
+   },
+   {
+    "a": "Jove",
+    "b": "Pallas",
+    "w": 3
+   },
+   {
+    "a": "Ascanius",
+    "b": "Latium",
+    "w": 3
+   },
+   {
+    "a": "Ascanius",
+    "b": "Pallas",
+    "w": 3
+   },
+   {
+    "a": "Latinus",
+    "b": "Priam",
+    "w": 3
+   },
+   {
+    "a": "Priam",
+    "b": "Turnus",
+    "w": 3
+   }
+  ],
+  "slices": 10,
+  "method": "The most-named proper nouns in HathiTrust's per-page word counts (can include places). Two are linked when named on the same page 3+ times. Columns are tenths of the book."
+ }
+}

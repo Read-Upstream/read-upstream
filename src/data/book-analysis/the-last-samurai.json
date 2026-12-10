@@ -1,0 +1,661 @@
+{
+ "slug": "the-last-samurai",
+ "source": {
+  "name": "HathiTrust",
+  "id": "mdp.39015050244972",
+  "title": "The Last samurai /",
+  "url": "https://babel.hathitrust.org/cgi/pt?id=mdp.39015050244972",
+  "edition": "2000"
+ },
+ "method": "word-counts",
+ "auto": true,
+ "role": "page",
+ "label": null,
+ "words": 132534,
+ "sentences": 8693,
+ "pages": 533,
+ "hours_silent": 8.8,
+ "hours_aloud": 14.7,
+ "difficulty": {
+  "fk_grade": 6.1,
+  "words_per_sentence": 15.2,
+  "median_sentence": null,
+  "long_sentence_share": null,
+  "syllables_per_word": 1.33
+ },
+ "dialogue_share": null,
+ "generated": "2026-12-10",
+ "vocabulary": {
+  "unique_words": 9821,
+  "ttr_1000": 0.372,
+  "rare_share": 0.0274,
+  "distinctive": [
+   {
+    "w": "piquet",
+    "n": 10
+   },
+   {
+    "w": "pushchair",
+    "n": 10
+   },
+   {
+    "w": "boatman",
+    "n": 16
+   },
+   {
+    "w": "samurai",
+    "n": 138
+   },
+   {
+    "w": "nominative",
+    "n": 10
+   },
+   {
+    "w": "centimetre",
+    "n": 9
+   },
+   {
+    "w": "aerodynamics",
+    "n": 21
+   },
+   {
+    "w": "kono",
+    "n": 10
+   },
+   {
+    "w": "judo",
+    "n": 28
+   },
+   {
+    "w": "marvellous",
+    "n": 35
+   },
+   {
+    "w": "homely",
+    "n": 11
+   },
+   {
+    "w": "mandolin",
+    "n": 8
+   },
+   {
+    "w": "neuter",
+    "n": 8
+   },
+   {
+    "w": "kanji",
+    "n": 10
+   },
+   {
+    "w": "posterity",
+    "n": 8
+   },
+   {
+    "w": "exclaimed",
+    "n": 8
+   },
+   {
+    "w": "consul",
+    "n": 26
+   },
+   {
+    "w": "wretched",
+    "n": 13
+   },
+   {
+    "w": "ping",
+    "n": 30
+   },
+   {
+    "w": "purest",
+    "n": 8
+   },
+   {
+    "w": "motel",
+    "n": 20
+   },
+   {
+    "w": "parry",
+    "n": 13
+   },
+   {
+    "w": "cello",
+    "n": 9
+   },
+   {
+    "w": "moustache",
+    "n": 8
+   }
+  ],
+  "words_to_know": [
+   {
+    "w": "aerodynamics",
+    "n": 21
+   },
+   {
+    "w": "boatman",
+    "n": 16
+   },
+   {
+    "w": "homely",
+    "n": 11
+   },
+   {
+    "w": "pushchair",
+    "n": 10
+   },
+   {
+    "w": "piquet",
+    "n": 10
+   },
+   {
+    "w": "nominative",
+    "n": 10
+   },
+   {
+    "w": "kanji",
+    "n": 10
+   },
+   {
+    "w": "centimetre",
+    "n": 9
+   },
+   {
+    "w": "cello",
+    "n": 9
+   },
+   {
+    "w": "sweaters",
+    "n": 8
+   },
+   {
+    "w": "purest",
+    "n": 8
+   },
+   {
+    "w": "posterity",
+    "n": 8
+   },
+   {
+    "w": "neuter",
+    "n": 8
+   },
+   {
+    "w": "moustache",
+    "n": 8
+   },
+   {
+    "w": "mandolin",
+    "n": 8
+   },
+   {
+    "w": "exclaimed",
+    "n": 8
+   },
+   {
+    "w": "veritable",
+    "n": 7
+   },
+   {
+    "w": "slaughterhouse",
+    "n": 7
+   },
+   {
+    "w": "kites",
+    "n": 7
+   },
+   {
+    "w": "grinning",
+    "n": 7
+   },
+   {
+    "w": "endgame",
+    "n": 7
+   },
+   {
+    "w": "encampment",
+    "n": 7
+   },
+   {
+    "w": "dative",
+    "n": 7
+   },
+   {
+    "w": "banal",
+    "n": 7
+   },
+   {
+    "w": "accusative",
+    "n": 7
+   },
+   {
+    "w": "swerve",
+    "n": 6
+   },
+   {
+    "w": "skateboard",
+    "n": 6
+   },
+   {
+    "w": "participle",
+    "n": 6
+   },
+   {
+    "w": "mathematician",
+    "n": 6
+   },
+   {
+    "w": "lookalike",
+    "n": 6
+   }
+  ]
+ },
+ "arc": {
+  "points": [
+   0.695,
+   0.714,
+   0.727,
+   0.774,
+   0.82,
+   0.813,
+   0.984,
+   1.142,
+   1.161,
+   1.208,
+   1.224,
+   1.168,
+   1.119,
+   1.086,
+   1.124,
+   1.108,
+   1.062,
+   1.092,
+   1.053,
+   1.099,
+   1.277,
+   1.339,
+   1.301,
+   1.177,
+   1.012,
+   0.911,
+   0.805,
+   0.668,
+   0.406,
+   0.074,
+   -0.153,
+   -0.298,
+   -0.457,
+   -0.63,
+   -0.819,
+   -0.962,
+   -1.09,
+   -1.13,
+   -1.19,
+   -1.253,
+   -1.349,
+   -1.39,
+   -1.402,
+   -1.381,
+   -1.363,
+   -1.185,
+   -0.959,
+   -0.683,
+   -0.455,
+   -0.171,
+   0.07,
+   0.248,
+   0.22,
+   0.102,
+   -0.231,
+   -0.636,
+   -1.081,
+   -1.412,
+   -1.759,
+   -2.018,
+   -2.116,
+   -1.955,
+   -1.698,
+   -1.267,
+   -0.774,
+   -0.205,
+   0.232,
+   0.651,
+   1.039,
+   1.316,
+   1.525,
+   1.607,
+   1.606,
+   1.545,
+   1.373,
+   1.2,
+   1.046,
+   0.785,
+   0.51,
+   0.153,
+   -0.113,
+   -0.315,
+   -0.474,
+   -0.548,
+   -0.634,
+   -0.745,
+   -0.742,
+   -0.647,
+   -0.544,
+   -0.454,
+   -0.478,
+   -0.515,
+   -0.597,
+   -0.579,
+   -0.535,
+   -0.511,
+   -0.58,
+   -0.618,
+   -0.659,
+   -0.613
+  ],
+  "chapter_marks": [],
+  "method": "VADER word sentiment on each page's word counts (no text), 100 equal slices, smoothed, z-scored"
+ },
+ "cast": {
+  "nodes": [
+   {
+    "id": "Sibylla",
+    "mentions": 254,
+    "first_chapter": 1,
+    "by_chapter": [
+     1,
+     0,
+     30,
+     91,
+     61,
+     13,
+     25,
+     5,
+     19,
+     9
+    ]
+   },
+   {
+    "id": "Sib",
+    "mentions": 144,
+    "first_chapter": 5,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     0,
+     52,
+     13,
+     45,
+     4,
+     4,
+     26
+    ]
+   },
+   {
+    "id": "Sorabji",
+    "mentions": 98,
+    "first_chapter": 7,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     65,
+     32,
+     0,
+     1
+    ]
+   },
+   {
+    "id": "Devlin",
+    "mentions": 72,
+    "first_chapter": 4,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     2,
+     28,
+     0,
+     1,
+     0,
+     1,
+     40
+    ]
+   },
+   {
+    "id": "Yamamoto",
+    "mentions": 50,
+    "first_chapter": 3,
+    "by_chapter": [
+     0,
+     0,
+     23,
+     27,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "id": "Liberace",
+    "mentions": 49,
+    "first_chapter": 1,
+    "by_chapter": [
+     1,
+     30,
+     9,
+     3,
+     5,
+     0,
+     0,
+     0,
+     1,
+     0
+    ]
+   },
+   {
+    "id": "Buddy",
+    "mentions": 44,
+    "first_chapter": 1,
+    "by_chapter": [
+     19,
+     24,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     1
+    ]
+   },
+   {
+    "id": "Kambei",
+    "mentions": 42,
+    "first_chapter": 1,
+    "by_chapter": [
+     6,
+     9,
+     0,
+     4,
+     11,
+     4,
+     6,
+     0,
+     2,
+     0
+    ]
+   },
+   {
+    "id": "Ludo",
+    "mentions": 33,
+    "first_chapter": 1,
+    "by_chapter": [
+     1,
+     2,
+     6,
+     14,
+     2,
+     2,
+     3,
+     0,
+     1,
+     2
+    ]
+   },
+   {
+    "id": "Lewis",
+    "mentions": 32,
+    "first_chapter": 4,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     21,
+     11,
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "id": "Mifune",
+    "mentions": 32,
+    "first_chapter": 1,
+    "by_chapter": [
+     14,
+     0,
+     0,
+     5,
+     11,
+     1,
+     0,
+     0,
+     0,
+     1
+    ]
+   },
+   {
+    "id": "Oxford",
+    "mentions": 28,
+    "first_chapter": 1,
+    "by_chapter": [
+     10,
+     0,
+     2,
+     1,
+     1,
+     4,
+     7,
+     0,
+     3,
+     0
+    ]
+   }
+  ],
+  "edges": [
+   {
+    "a": "Sib",
+    "b": "Sibylla",
+    "w": 22
+   },
+   {
+    "a": "Oxford",
+    "b": "Sib",
+    "w": 10
+   },
+   {
+    "a": "Kambei",
+    "b": "Mifune",
+    "w": 9
+   },
+   {
+    "a": "Ludo",
+    "b": "Sibylla",
+    "w": 9
+   },
+   {
+    "a": "Oxford",
+    "b": "Sibylla",
+    "w": 8
+   },
+   {
+    "a": "Kambei",
+    "b": "Sibylla",
+    "w": 8
+   },
+   {
+    "a": "Sib",
+    "b": "Sorabji",
+    "w": 8
+   },
+   {
+    "a": "Liberace",
+    "b": "Sibylla",
+    "w": 7
+   },
+   {
+    "a": "Lewis",
+    "b": "Sibylla",
+    "w": 7
+   },
+   {
+    "a": "Devlin",
+    "b": "Sibylla",
+    "w": 6
+   },
+   {
+    "a": "Ludo",
+    "b": "Sib",
+    "w": 6
+   },
+   {
+    "a": "Kambei",
+    "b": "Sib",
+    "w": 5
+   },
+   {
+    "a": "Devlin",
+    "b": "Sib",
+    "w": 5
+   },
+   {
+    "a": "Mifune",
+    "b": "Sib",
+    "w": 4
+   },
+   {
+    "a": "Ludo",
+    "b": "Yamamoto",
+    "w": 3
+   },
+   {
+    "a": "Kambei",
+    "b": "Liberace",
+    "w": 3
+   },
+   {
+    "a": "Mifune",
+    "b": "Sibylla",
+    "w": 3
+   },
+   {
+    "a": "Sibylla",
+    "b": "Sorabji",
+    "w": 3
+   }
+  ],
+  "slices": 10,
+  "method": "The most-named proper nouns in HathiTrust's per-page word counts (can include places). Two are linked when named on the same page 3+ times. Columns are tenths of the book."
+ }
+}

@@ -1,0 +1,497 @@
+{
+ "slug": "many-moons",
+ "source": {
+  "name": "HathiTrust",
+  "id": "mdp.39015008312020",
+  "title": "Many moons /",
+  "url": "https://babel.hathitrust.org/cgi/pt?id=mdp.39015008312020",
+  "edition": "1943"
+ },
+ "method": "word-counts",
+ "auto": true,
+ "role": "page",
+ "label": null,
+ "words": 4795,
+ "sentences": 366,
+ "pages": 87,
+ "hours_silent": 0.3,
+ "hours_aloud": 0.5,
+ "difficulty": {
+  "fk_grade": 4.3,
+  "words_per_sentence": 13.1,
+  "median_sentence": null,
+  "long_sentence_share": null,
+  "syllables_per_word": 1.25
+ },
+ "dialogue_share": null,
+ "generated": "2026-12-10",
+ "vocabulary": {
+  "unique_words": 719,
+  "ttr_1000": 0.307,
+  "rare_share": 0.0492,
+  "distinctive": [
+   {
+    "w": "poodles",
+    "n": 18
+   },
+   {
+    "w": "moon",
+    "n": 85
+   },
+   {
+    "w": "throne",
+    "n": 9
+   },
+   {
+    "w": "wise",
+    "n": 13
+   },
+   {
+    "w": "pocket",
+    "n": 10
+   },
+   {
+    "w": "golden",
+    "n": 11
+   },
+   {
+    "w": "pulled",
+    "n": 8
+   },
+   {
+    "w": "twice",
+    "n": 10
+   },
+   {
+    "w": "blue",
+    "n": 18
+   },
+   {
+    "w": "miles",
+    "n": 10
+   },
+   {
+    "w": "room",
+    "n": 22
+   },
+   {
+    "w": "list",
+    "n": 14
+   },
+   {
+    "w": "seem",
+    "n": 8
+   },
+   {
+    "w": "sent",
+    "n": 9
+   },
+   {
+    "w": "away",
+    "n": 23
+   },
+   {
+    "w": "asked",
+    "n": 11
+   },
+   {
+    "w": "eyes",
+    "n": 8
+   },
+   {
+    "w": "gets",
+    "n": 8
+   },
+   {
+    "w": "came",
+    "n": 13
+   },
+   {
+    "w": "made",
+    "n": 25
+   },
+   {
+    "w": "things",
+    "n": 16
+   },
+   {
+    "w": "face",
+    "n": 8
+   },
+   {
+    "w": "long",
+    "n": 18
+   },
+   {
+    "w": "took",
+    "n": 9
+   }
+  ],
+  "words_to_know": [
+   {
+    "w": "poodles",
+    "n": 18
+   },
+   {
+    "w": "parchment",
+    "n": 6
+   },
+   {
+    "w": "surfeit",
+    "n": 5
+   },
+   {
+    "w": "turnips",
+    "n": 4
+   },
+   {
+    "w": "thumbnail",
+    "n": 4
+   },
+   {
+    "w": "doves",
+    "n": 4
+   },
+   {
+    "w": "unicorns",
+    "n": 3
+   },
+   {
+    "w": "tarts",
+    "n": 3
+   },
+   {
+    "w": "scarabs",
+    "n": 3
+   },
+   {
+    "w": "rubies",
+    "n": 3
+   },
+   {
+    "w": "peacocks",
+    "n": 3
+   },
+   {
+    "w": "orchids",
+    "n": 3
+   },
+   {
+    "w": "opals",
+    "n": 3
+   },
+   {
+    "w": "myrrh",
+    "n": 3
+   },
+   {
+    "w": "minstrels",
+    "n": 3
+   },
+   {
+    "w": "midgets",
+    "n": 3
+   },
+   {
+    "w": "mermaids",
+    "n": 3
+   },
+   {
+    "w": "invisibility",
+    "n": 3
+   },
+   {
+    "w": "hummingbirds",
+    "n": 3
+   },
+   {
+    "w": "handkerchief",
+    "n": 3
+   },
+   {
+    "w": "glanced",
+    "n": 3
+   },
+   {
+    "w": "frowning",
+    "n": 3
+   },
+   {
+    "w": "frankincense",
+    "n": 3
+   },
+   {
+    "w": "exclaimed",
+    "n": 3
+   },
+   {
+    "w": "emeralds",
+    "n": 3
+   },
+   {
+    "w": "bumping",
+    "n": 3
+   },
+   {
+    "w": "ambergris",
+    "n": 3
+   }
+  ]
+ },
+ "arc": {
+  "points": [
+   2.798,
+   2.719,
+   2.663,
+   2.609,
+   2.5,
+   2.271,
+   1.932,
+   1.796,
+   1.499,
+   1.209,
+   0.959,
+   0.708,
+   0.498,
+   0.403,
+   0.368,
+   0.422,
+   0.461,
+   0.636,
+   0.736,
+   0.826,
+   0.916,
+   0.868,
+   0.726,
+   0.584,
+   0.443,
+   0.209,
+   -0.053,
+   -0.255,
+   -0.355,
+   -0.455,
+   -0.371,
+   -0.242,
+   -0.065,
+   0.089,
+   0.291,
+   0.481,
+   0.672,
+   0.664,
+   0.655,
+   0.525,
+   0.395,
+   0.183,
+   -0.018,
+   -0.219,
+   -0.41,
+   -0.601,
+   -0.694,
+   -0.788,
+   -0.835,
+   -0.881,
+   -0.875,
+   -0.869,
+   -0.863,
+   -0.851,
+   -0.839,
+   -0.777,
+   -0.715,
+   -0.669,
+   -0.623,
+   -0.621,
+   -0.619,
+   -0.59,
+   -0.53,
+   -0.471,
+   -0.451,
+   -0.385,
+   -0.286,
+   -0.159,
+   0.025,
+   0.208,
+   0.337,
+   0.444,
+   0.551,
+   0.617,
+   0.592,
+   0.548,
+   0.45,
+   0.262,
+   0.074,
+   -0.087,
+   -0.382,
+   -0.676,
+   -0.889,
+   -1.045,
+   -1.2,
+   -1.327,
+   -1.356,
+   -1.425,
+   -1.555,
+   -1.483,
+   -1.412,
+   -1.313,
+   -1.239,
+   -1.168,
+   -1.1,
+   -1.095,
+   -1.053,
+   -0.922,
+   -0.869,
+   -0.795
+  ],
+  "chapter_marks": [],
+  "method": "VADER word sentiment on each page's word counts (no text), 100 equal slices, smoothed, z-scored"
+ },
+ "cast": {
+  "nodes": [
+   {
+    "id": "Royal",
+    "mentions": 42,
+    "first_chapter": 1,
+    "by_chapter": [
+     2,
+     4,
+     2,
+     4,
+     5,
+     8,
+     5,
+     6,
+     5,
+     1
+    ]
+   },
+   {
+    "id": "Lenore",
+    "mentions": 31,
+    "first_chapter": 1,
+    "by_chapter": [
+     3,
+     2,
+     0,
+     1,
+     0,
+     2,
+     4,
+     7,
+     7,
+     5
+    ]
+   },
+   {
+    "id": "Court",
+    "mentions": 30,
+    "first_chapter": 7,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     8,
+     12,
+     0,
+     10
+    ]
+   },
+   {
+    "id": "Jester",
+    "mentions": 29,
+    "first_chapter": 7,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     8,
+     11,
+     0,
+     10
+    ]
+   },
+   {
+    "id": "Chamberlain",
+    "mentions": 28,
+    "first_chapter": 1,
+    "by_chapter": [
+     6,
+     4,
+     7,
+     3,
+     4,
+     0,
+     1,
+     0,
+     3,
+     0
+    ]
+   },
+   {
+    "id": "Wizard",
+    "mentions": 23,
+    "first_chapter": 2,
+    "by_chapter": [
+     0,
+     3,
+     3,
+     3,
+     6,
+     5,
+     1,
+     0,
+     2,
+     0
+    ]
+   }
+  ],
+  "edges": [
+   {
+    "a": "Court",
+    "b": "Jester",
+    "w": 16
+   },
+   {
+    "a": "Lenore",
+    "b": "Royal",
+    "w": 14
+   },
+   {
+    "a": "Court",
+    "b": "Lenore",
+    "w": 11
+   },
+   {
+    "a": "Jester",
+    "b": "Lenore",
+    "w": 11
+   },
+   {
+    "a": "Royal",
+    "b": "Wizard",
+    "w": 10
+   },
+   {
+    "a": "Court",
+    "b": "Royal",
+    "w": 7
+   },
+   {
+    "a": "Jester",
+    "b": "Royal",
+    "w": 7
+   },
+   {
+    "a": "Lenore",
+    "b": "Wizard",
+    "w": 4
+   }
+  ],
+  "slices": 10,
+  "method": "The most-named proper nouns in HathiTrust's per-page word counts (can include places). Two are linked when named on the same page 3+ times. Columns are tenths of the book."
+ }
+}

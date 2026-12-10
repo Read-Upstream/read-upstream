@@ -1,0 +1,896 @@
+{
+ "slug": "the-discovery-of-the-unconscious",
+ "source": {
+  "name": "HathiTrust",
+  "id": "mdp.39015070044121",
+  "title": "The discovery of the unconscious; the history and evolution of dynamic psychiatry /",
+  "url": "https://babel.hathitrust.org/cgi/pt?id=mdp.39015070044121",
+  "edition": "1970"
+ },
+ "method": "word-counts",
+ "auto": true,
+ "role": "page",
+ "label": null,
+ "words": 437497,
+ "sentences": 21793,
+ "pages": 976,
+ "hours_silent": 29.2,
+ "hours_aloud": 48.6,
+ "difficulty": {
+  "fk_grade": 12.0,
+  "words_per_sentence": 20.1,
+  "median_sentence": null,
+  "long_sentence_share": null,
+  "syllables_per_word": 1.68
+ },
+ "dialogue_share": null,
+ "generated": "2026-12-10",
+ "vocabulary": {
+  "unique_words": 22314,
+  "ttr_1000": 0.456,
+  "rare_share": 0.0588,
+  "distinctive": [
+   {
+    "w": "psychologique",
+    "n": 48
+   },
+   {
+    "w": "somnambulism",
+    "n": 83
+   },
+   {
+    "w": "posthypnotic",
+    "n": 19
+   },
+   {
+    "w": "mediumistic",
+    "n": 16
+   },
+   {
+    "w": "seeress",
+    "n": 23
+   },
+   {
+    "w": "asthenic",
+    "n": 11
+   },
+   {
+    "w": "mythopoetic",
+    "n": 16
+   },
+   {
+    "w": "spiritism",
+    "n": 43
+   },
+   {
+    "w": "neurasthenia",
+    "n": 35
+   },
+   {
+    "w": "sexuelle",
+    "n": 9
+   },
+   {
+    "w": "parapsychological",
+    "n": 23
+   },
+   {
+    "w": "catalepsy",
+    "n": 25
+   },
+   {
+    "w": "automatism",
+    "n": 44
+   },
+   {
+    "w": "paralyses",
+    "n": 43
+   },
+   {
+    "w": "hypnotists",
+    "n": 38
+   },
+   {
+    "w": "mentale",
+    "n": 11
+   },
+   {
+    "w": "psychopathological",
+    "n": 25
+   },
+   {
+    "w": "psychotherapeutic",
+    "n": 62
+   },
+   {
+    "w": "neuroses",
+    "n": 129
+   },
+   {
+    "w": "hypnotism",
+    "n": 146
+   },
+   {
+    "w": "neurosis",
+    "n": 175
+   },
+   {
+    "w": "autosuggestion",
+    "n": 11
+   },
+   {
+    "w": "cataleptic",
+    "n": 8
+   },
+   {
+    "w": "totemism",
+    "n": 12
+   }
+  ],
+  "words_to_know": [
+   {
+    "w": "psychoanalysis",
+    "n": 417
+   },
+   {
+    "w": "hypnosis",
+    "n": 241
+   },
+   {
+    "w": "psychoanalytic",
+    "n": 233
+   },
+   {
+    "w": "psychotherapy",
+    "n": 227
+   },
+   {
+    "w": "magnetism",
+    "n": 176
+   },
+   {
+    "w": "neurosis",
+    "n": 175
+   },
+   {
+    "w": "hypnotic",
+    "n": 149
+   },
+   {
+    "w": "hypnotism",
+    "n": 146
+   },
+   {
+    "w": "neuroses",
+    "n": 129
+   },
+   {
+    "w": "libido",
+    "n": 129
+   },
+   {
+    "w": "neurotic",
+    "n": 115
+   },
+   {
+    "w": "inferiority",
+    "n": 115
+   },
+   {
+    "w": "manifestations",
+    "n": 108
+   },
+   {
+    "w": "hypnotized",
+    "n": 93
+   },
+   {
+    "w": "rapport",
+    "n": 81
+   },
+   {
+    "w": "contended",
+    "n": 75
+   },
+   {
+    "w": "psychoanalysts",
+    "n": 73
+   },
+   {
+    "w": "psychiatrists",
+    "n": 65
+   },
+   {
+    "w": "archetypes",
+    "n": 64
+   },
+   {
+    "w": "magnetized",
+    "n": 63
+   },
+   {
+    "w": "hypnotist",
+    "n": 63
+   },
+   {
+    "w": "psychotherapeutic",
+    "n": 62
+   },
+   {
+    "w": "transference",
+    "n": 59
+   },
+   {
+    "w": "anima",
+    "n": 58
+   },
+   {
+    "w": "repressed",
+    "n": 55
+   },
+   {
+    "w": "manifested",
+    "n": 54
+   },
+   {
+    "w": "hallucinations",
+    "n": 54
+   },
+   {
+    "w": "exorcism",
+    "n": 54
+   },
+   {
+    "w": "delusions",
+    "n": 54
+   },
+   {
+    "w": "individuation",
+    "n": 48
+   }
+  ]
+ },
+ "arc": {
+  "points": [
+   -0.223,
+   -0.309,
+   -0.304,
+   -0.256,
+   -0.176,
+   -0.053,
+   0.026,
+   0.116,
+   0.173,
+   0.304,
+   0.449,
+   0.537,
+   0.596,
+   0.642,
+   0.701,
+   0.794,
+   0.917,
+   1.121,
+   1.218,
+   1.311,
+   1.394,
+   1.431,
+   1.392,
+   1.277,
+   1.164,
+   1.053,
+   0.906,
+   0.805,
+   0.775,
+   0.786,
+   0.874,
+   1.013,
+   1.075,
+   1.042,
+   0.94,
+   0.786,
+   0.686,
+   0.516,
+   0.275,
+   0.024,
+   -0.289,
+   -0.443,
+   -0.454,
+   -0.386,
+   -0.287,
+   -0.326,
+   -0.287,
+   -0.154,
+   -0.132,
+   -0.013,
+   0.051,
+   0.053,
+   -0.026,
+   -0.172,
+   -0.25,
+   -0.331,
+   -0.521,
+   -0.609,
+   -0.744,
+   -0.892,
+   -1.049,
+   -1.139,
+   -1.104,
+   -1.016,
+   -0.983,
+   -0.856,
+   -0.737,
+   -0.535,
+   -0.269,
+   0.037,
+   0.318,
+   0.568,
+   0.849,
+   1.151,
+   1.357,
+   1.531,
+   1.535,
+   1.453,
+   1.344,
+   1.215,
+   1.037,
+   0.728,
+   0.338,
+   0.025,
+   -0.29,
+   -0.501,
+   -0.71,
+   -0.958,
+   -1.293,
+   -1.58,
+   -1.779,
+   -1.87,
+   -1.958,
+   -2.027,
+   -2.111,
+   -2.13,
+   -2.169,
+   -2.082,
+   -2.0,
+   -1.925
+  ],
+  "chapter_marks": [],
+  "method": "VADER word sentiment on each page's word counts (no text), 100 equal slices, smoothed, z-scored"
+ },
+ "cast": {
+  "nodes": [
+   {
+    "id": "Freud",
+    "mentions": 2247,
+    "first_chapter": 1,
+    "by_chapter": [
+     40,
+     13,
+     63,
+     51,
+     290,
+     702,
+     388,
+     152,
+     245,
+     303
+    ]
+   },
+   {
+    "id": "Janet",
+    "mentions": 1203,
+    "first_chapter": 1,
+    "by_chapter": [
+     29,
+     56,
+     16,
+     308,
+     473,
+     43,
+     13,
+     16,
+     112,
+     137
+    ]
+   },
+   {
+    "id": "Jung",
+    "mentions": 1130,
+    "first_chapter": 1,
+    "by_chapter": [
+     34,
+     12,
+     24,
+     26,
+     5,
+     8,
+     11,
+     591,
+     304,
+     115
+    ]
+   },
+   {
+    "id": "Adler",
+    "mentions": 799,
+    "first_chapter": 1,
+    "by_chapter": [
+     21,
+     0,
+     10,
+     12,
+     5,
+     5,
+     496,
+     172,
+     9,
+     69
+    ]
+   },
+   {
+    "id": "Paris",
+    "mentions": 707,
+    "first_chapter": 1,
+    "by_chapter": [
+     31,
+     133,
+     110,
+     108,
+     97,
+     5,
+     48,
+     25,
+     61,
+     89
+    ]
+   },
+   {
+    "id": "Charcot",
+    "mentions": 465,
+    "first_chapter": 1,
+    "by_chapter": [
+     14,
+     184,
+     3,
+     36,
+     70,
+     21,
+     6,
+     2,
+     104,
+     25
+    ]
+   },
+   {
+    "id": "Vienna",
+    "mentions": 416,
+    "first_chapter": 1,
+    "by_chapter": [
+     23,
+     8,
+     15,
+     27,
+     59,
+     31,
+     112,
+     33,
+     36,
+     72
+    ]
+   },
+   {
+    "id": "Mesmer",
+    "mentions": 291,
+    "first_chapter": 1,
+    "by_chapter": [
+     181,
+     53,
+     30,
+     1,
+     1,
+     1,
+     2,
+     1,
+     1,
+     20
+    ]
+   },
+   {
+    "id": "York",
+    "mentions": 267,
+    "first_chapter": 1,
+    "by_chapter": [
+     12,
+     16,
+     34,
+     19,
+     6,
+     0,
+     46,
+     46,
+     37,
+     51
+    ]
+   },
+   {
+    "id": "France",
+    "mentions": 261,
+    "first_chapter": 1,
+    "by_chapter": [
+     15,
+     25,
+     39,
+     52,
+     18,
+     5,
+     7,
+     9,
+     48,
+     43
+    ]
+   },
+   {
+    "id": "Alfred",
+    "mentions": 245,
+    "first_chapter": 1,
+    "by_chapter": [
+     7,
+     3,
+     7,
+     11,
+     9,
+     1,
+     95,
+     71,
+     9,
+     32
+    ]
+   },
+   {
+    "id": "Nietzsche",
+    "mentions": 242,
+    "first_chapter": 1,
+    "by_chapter": [
+     2,
+     10,
+     26,
+     129,
+     0,
+     14,
+     20,
+     18,
+     4,
+     19
+    ]
+   }
+  ],
+  "edges": [
+   {
+    "a": "Freud",
+    "b": "Jung",
+    "w": 158
+   },
+   {
+    "a": "Freud",
+    "b": "Vienna",
+    "w": 156
+   },
+   {
+    "a": "Freud",
+    "b": "Janet",
+    "w": 146
+   },
+   {
+    "a": "Adler",
+    "b": "Freud",
+    "w": 128
+   },
+   {
+    "a": "Janet",
+    "b": "Paris",
+    "w": 106
+   },
+   {
+    "a": "Freud",
+    "b": "Paris",
+    "w": 97
+   },
+   {
+    "a": "Janet",
+    "b": "Jung",
+    "w": 87
+   },
+   {
+    "a": "Charcot",
+    "b": "Janet",
+    "w": 85
+   },
+   {
+    "a": "France",
+    "b": "Paris",
+    "w": 83
+   },
+   {
+    "a": "France",
+    "b": "Freud",
+    "w": 80
+   },
+   {
+    "a": "France",
+    "b": "Janet",
+    "w": 80
+   },
+   {
+    "a": "Charcot",
+    "b": "Freud",
+    "w": 74
+   },
+   {
+    "a": "Alfred",
+    "b": "Freud",
+    "w": 73
+   },
+   {
+    "a": "Paris",
+    "b": "Vienna",
+    "w": 72
+   },
+   {
+    "a": "Paris",
+    "b": "York",
+    "w": 71
+   },
+   {
+    "a": "Charcot",
+    "b": "Paris",
+    "w": 70
+   },
+   {
+    "a": "Adler",
+    "b": "Alfred",
+    "w": 68
+   },
+   {
+    "a": "Adler",
+    "b": "Jung",
+    "w": 67
+   },
+   {
+    "a": "Freud",
+    "b": "York",
+    "w": 60
+   },
+   {
+    "a": "Adler",
+    "b": "Janet",
+    "w": 53
+   },
+   {
+    "a": "Janet",
+    "b": "Vienna",
+    "w": 53
+   },
+   {
+    "a": "Vienna",
+    "b": "York",
+    "w": 52
+   },
+   {
+    "a": "Freud",
+    "b": "Nietzsche",
+    "w": 51
+   },
+   {
+    "a": "Alfred",
+    "b": "Vienna",
+    "w": 51
+   },
+   {
+    "a": "Adler",
+    "b": "Vienna",
+    "w": 48
+   },
+   {
+    "a": "Jung",
+    "b": "Paris",
+    "w": 42
+   },
+   {
+    "a": "Jung",
+    "b": "Vienna",
+    "w": 41
+   },
+   {
+    "a": "France",
+    "b": "Vienna",
+    "w": 40
+   },
+   {
+    "a": "Jung",
+    "b": "Nietzsche",
+    "w": 38
+   },
+   {
+    "a": "France",
+    "b": "Jung",
+    "w": 37
+   },
+   {
+    "a": "Alfred",
+    "b": "Janet",
+    "w": 36
+   },
+   {
+    "a": "Charcot",
+    "b": "France",
+    "w": 35
+   },
+   {
+    "a": "Alfred",
+    "b": "Paris",
+    "w": 33
+   },
+   {
+    "a": "Charcot",
+    "b": "Vienna",
+    "w": 33
+   },
+   {
+    "a": "Janet",
+    "b": "York",
+    "w": 32
+   },
+   {
+    "a": "Alfred",
+    "b": "York",
+    "w": 31
+   },
+   {
+    "a": "France",
+    "b": "York",
+    "w": 31
+   },
+   {
+    "a": "Jung",
+    "b": "York",
+    "w": 28
+   },
+   {
+    "a": "Alfred",
+    "b": "Jung",
+    "w": 28
+   },
+   {
+    "a": "Adler",
+    "b": "Nietzsche",
+    "w": 27
+   },
+   {
+    "a": "Janet",
+    "b": "Mesmer",
+    "w": 25
+   },
+   {
+    "a": "Alfred",
+    "b": "France",
+    "w": 24
+   },
+   {
+    "a": "Adler",
+    "b": "Paris",
+    "w": 21
+   },
+   {
+    "a": "Charcot",
+    "b": "Jung",
+    "w": 20
+   },
+   {
+    "a": "Nietzsche",
+    "b": "Paris",
+    "w": 20
+   },
+   {
+    "a": "Freud",
+    "b": "Mesmer",
+    "w": 19
+   },
+   {
+    "a": "Adler",
+    "b": "York",
+    "w": 18
+   },
+   {
+    "a": "France",
+    "b": "Mesmer",
+    "w": 18
+   },
+   {
+    "a": "Adler",
+    "b": "France",
+    "w": 18
+   },
+   {
+    "a": "Janet",
+    "b": "Nietzsche",
+    "w": 17
+   },
+   {
+    "a": "Nietzsche",
+    "b": "Vienna",
+    "w": 17
+   },
+   {
+    "a": "Charcot",
+    "b": "Mesmer",
+    "w": 16
+   },
+   {
+    "a": "Mesmer",
+    "b": "Paris",
+    "w": 16
+   },
+   {
+    "a": "Jung",
+    "b": "Mesmer",
+    "w": 15
+   },
+   {
+    "a": "France",
+    "b": "Nietzsche",
+    "w": 15
+   },
+   {
+    "a": "Alfred",
+    "b": "Charcot",
+    "w": 15
+   },
+   {
+    "a": "Adler",
+    "b": "Charcot",
+    "w": 14
+   },
+   {
+    "a": "Charcot",
+    "b": "York",
+    "w": 13
+   },
+   {
+    "a": "Mesmer",
+    "b": "Vienna",
+    "w": 11
+   },
+   {
+    "a": "Alfred",
+    "b": "Nietzsche",
+    "w": 11
+   },
+   {
+    "a": "Nietzsche",
+    "b": "York",
+    "w": 9
+   },
+   {
+    "a": "Adler",
+    "b": "Mesmer",
+    "w": 7
+   },
+   {
+    "a": "Charcot",
+    "b": "Nietzsche",
+    "w": 6
+   },
+   {
+    "a": "Mesmer",
+    "b": "Nietzsche",
+    "w": 5
+   },
+   {
+    "a": "Alfred",
+    "b": "Mesmer",
+    "w": 4
+   }
+  ],
+  "slices": 10,
+  "method": "The most-named proper nouns in HathiTrust's per-page word counts (can include places). Two are linked when named on the same page 3+ times. Columns are tenths of the book."
+ }
+}

@@ -1,0 +1,901 @@
+{
+ "slug": "possession",
+ "source": {
+  "name": "HathiTrust",
+  "id": "mdp.39015066051494",
+  "title": "Possession : a romance /",
+  "url": "https://babel.hathitrust.org/cgi/pt?id=mdp.39015066051494",
+  "edition": "1990"
+ },
+ "method": "word-counts",
+ "auto": true,
+ "role": "page",
+ "label": null,
+ "words": 194902,
+ "sentences": 11753,
+ "pages": 515,
+ "hours_silent": 13.0,
+ "hours_aloud": 21.7,
+ "difficulty": {
+  "fk_grade": 7.0,
+  "words_per_sentence": 16.6,
+  "median_sentence": null,
+  "long_sentence_share": null,
+  "syllables_per_word": 1.37
+ },
+ "dialogue_share": null,
+ "generated": "2026-12-10",
+ "vocabulary": {
+  "unique_words": 15995,
+  "ttr_1000": 0.45,
+  "rare_share": 0.0464,
+  "distinctive": [
+   {
+    "w": "whiteladies",
+    "n": 8
+   },
+   {
+    "w": "ancestress",
+    "n": 8
+   },
+   {
+    "w": "seance",
+    "n": 15
+   },
+   {
+    "w": "boughs",
+    "n": 9
+   },
+   {
+    "w": "clasped",
+    "n": 13
+   },
+   {
+    "w": "howled",
+    "n": 9
+   },
+   {
+    "w": "moorland",
+    "n": 11
+   },
+   {
+    "w": "glassy",
+    "n": 12
+   },
+   {
+    "w": "creaking",
+    "n": 12
+   },
+   {
+    "w": "brooch",
+    "n": 20
+   },
+   {
+    "w": "hurrying",
+    "n": 9
+   },
+   {
+    "w": "spinster",
+    "n": 8
+   },
+   {
+    "w": "churchyard",
+    "n": 13
+   },
+   {
+    "w": "hearth",
+    "n": 18
+   },
+   {
+    "w": "silvery",
+    "n": 14
+   },
+   {
+    "w": "keyhole",
+    "n": 9
+   },
+   {
+    "w": "mediaeval",
+    "n": 8
+   },
+   {
+    "w": "shadowed",
+    "n": 9
+   },
+   {
+    "w": "gleaming",
+    "n": 15
+   },
+   {
+    "w": "faintly",
+    "n": 12
+   },
+   {
+    "w": "telephoned",
+    "n": 9
+   },
+   {
+    "w": "ruffled",
+    "n": 9
+   },
+   {
+    "w": "sighing",
+    "n": 8
+   },
+   {
+    "w": "glistening",
+    "n": 8
+   }
+  ],
+  "words_to_know": [
+   {
+    "w": "brooch",
+    "n": 20
+   },
+   {
+    "w": "hearth",
+    "n": 18
+   },
+   {
+    "w": "trembling",
+    "n": 16
+   },
+   {
+    "w": "shone",
+    "n": 16
+   },
+   {
+    "w": "seance",
+    "n": 15
+   },
+   {
+    "w": "gleaming",
+    "n": 15
+   },
+   {
+    "w": "silvery",
+    "n": 14
+   },
+   {
+    "w": "glittering",
+    "n": 14
+   },
+   {
+    "w": "vanishing",
+    "n": 13
+   },
+   {
+    "w": "clutching",
+    "n": 13
+   },
+   {
+    "w": "clasped",
+    "n": 13
+   },
+   {
+    "w": "churchyard",
+    "n": 13
+   },
+   {
+    "w": "watery",
+    "n": 12
+   },
+   {
+    "w": "glassy",
+    "n": 12
+   },
+   {
+    "w": "faintly",
+    "n": 12
+   },
+   {
+    "w": "creaking",
+    "n": 12
+   },
+   {
+    "w": "casket",
+    "n": 12
+   },
+   {
+    "w": "moorland",
+    "n": 11
+   },
+   {
+    "w": "veiled",
+    "n": 10
+   },
+   {
+    "w": "shadowy",
+    "n": 10
+   },
+   {
+    "w": "moors",
+    "n": 10
+   },
+   {
+    "w": "grassy",
+    "n": 10
+   },
+   {
+    "w": "fountains",
+    "n": 10
+   },
+   {
+    "w": "diligent",
+    "n": 10
+   },
+   {
+    "w": "craftsman",
+    "n": 10
+   },
+   {
+    "w": "telephoned",
+    "n": 9
+   },
+   {
+    "w": "sprang",
+    "n": 9
+   },
+   {
+    "w": "shawl",
+    "n": 9
+   },
+   {
+    "w": "shadowed",
+    "n": 9
+   },
+   {
+    "w": "ruffled",
+    "n": 9
+   }
+  ]
+ },
+ "arc": {
+  "points": [
+   -0.717,
+   -0.711,
+   -0.746,
+   -0.681,
+   -0.603,
+   -0.552,
+   -0.498,
+   -0.399,
+   -0.325,
+   -0.246,
+   -0.107,
+   0.148,
+   0.306,
+   0.461,
+   0.613,
+   0.877,
+   1.184,
+   1.534,
+   1.748,
+   1.846,
+   1.82,
+   1.841,
+   1.84,
+   1.836,
+   1.712,
+   1.522,
+   1.268,
+   1.17,
+   1.14,
+   1.163,
+   1.108,
+   0.998,
+   0.884,
+   0.865,
+   0.881,
+   0.916,
+   0.864,
+   0.781,
+   0.667,
+   0.592,
+   0.573,
+   0.591,
+   0.502,
+   0.407,
+   0.337,
+   0.401,
+   0.502,
+   0.6,
+   0.722,
+   0.82,
+   0.831,
+   0.891,
+   0.928,
+   0.935,
+   0.788,
+   0.55,
+   0.219,
+   -0.12,
+   -0.462,
+   -0.713,
+   -0.94,
+   -1.167,
+   -1.341,
+   -1.455,
+   -1.444,
+   -1.238,
+   -1.089,
+   -0.958,
+   -0.909,
+   -0.868,
+   -0.851,
+   -1.022,
+   -1.116,
+   -1.213,
+   -1.356,
+   -1.457,
+   -1.514,
+   -1.506,
+   -1.587,
+   -1.651,
+   -1.39,
+   -1.28,
+   -1.261,
+   -1.234,
+   -1.211,
+   -1.129,
+   -1.116,
+   -0.926,
+   -0.699,
+   -0.705,
+   -0.6,
+   -0.412,
+   -0.32,
+   -0.163,
+   -0.06,
+   0.113,
+   0.133,
+   0.134,
+   0.224,
+   0.283
+  ],
+  "chapter_marks": [],
+  "method": "VADER word sentiment on each page's word counts (no text), 100 equal slices, smoothed, z-scored"
+ },
+ "cast": {
+  "nodes": [
+   {
+    "id": "Ash",
+    "mentions": 472,
+    "first_chapter": 1,
+    "by_chapter": [
+     118,
+     29,
+     57,
+     20,
+     28,
+     25,
+     31,
+     33,
+     56,
+     75
+    ]
+   },
+   {
+    "id": "Maud",
+    "mentions": 432,
+    "first_chapter": 1,
+    "by_chapter": [
+     19,
+     78,
+     44,
+     0,
+     52,
+     47,
+     72,
+     2,
+     68,
+     50
+    ]
+   },
+   {
+    "id": "Roland",
+    "mentions": 395,
+    "first_chapter": 1,
+    "by_chapter": [
+     105,
+     59,
+     58,
+     0,
+     27,
+     38,
+     22,
+     0,
+     38,
+     48
+    ]
+   },
+   {
+    "id": "Cropper",
+    "mentions": 257,
+    "first_chapter": 1,
+    "by_chapter": [
+     20,
+     20,
+     30,
+     0,
+     10,
+     14,
+     30,
+     30,
+     27,
+     76
+    ]
+   },
+   {
+    "id": "Christabel",
+    "mentions": 231,
+    "first_chapter": 1,
+    "by_chapter": [
+     27,
+     31,
+     25,
+     8,
+     16,
+     11,
+     47,
+     23,
+     30,
+     13
+    ]
+   },
+   {
+    "id": "Blackadder",
+    "mentions": 174,
+    "first_chapter": 1,
+    "by_chapter": [
+     41,
+     6,
+     13,
+     0,
+     6,
+     7,
+     15,
+     12,
+     39,
+     35
+    ]
+   },
+   {
+    "id": "Leonora",
+    "mentions": 169,
+    "first_chapter": 1,
+    "by_chapter": [
+     5,
+     6,
+     7,
+     0,
+     6,
+     10,
+     74,
+     0,
+     42,
+     19
+    ]
+   },
+   {
+    "id": "LaMotte",
+    "mentions": 167,
+    "first_chapter": 1,
+    "by_chapter": [
+     28,
+     13,
+     21,
+     12,
+     8,
+     5,
+     29,
+     19,
+     15,
+     17
+    ]
+   },
+   {
+    "id": "Randolph",
+    "mentions": 163,
+    "first_chapter": 1,
+    "by_chapter": [
+     35,
+     15,
+     27,
+     1,
+     16,
+     11,
+     7,
+     5,
+     26,
+     20
+    ]
+   },
+   {
+    "id": "Bailey",
+    "mentions": 151,
+    "first_chapter": 1,
+    "by_chapter": [
+     17,
+     37,
+     26,
+     0,
+     11,
+     3,
+     21,
+     3,
+     20,
+     13
+    ]
+   },
+   {
+    "id": "George",
+    "mentions": 130,
+    "first_chapter": 1,
+    "by_chapter": [
+     5,
+     52,
+     15,
+     1,
+     7,
+     2,
+     28,
+     4,
+     11,
+     5
+    ]
+   },
+   {
+    "id": "Beatrice",
+    "mentions": 91,
+    "first_chapter": 1,
+    "by_chapter": [
+     6,
+     3,
+     31,
+     0,
+     23,
+     0,
+     0,
+     1,
+     4,
+     23
+    ]
+   }
+  ],
+  "edges": [
+   {
+    "a": "Maud",
+    "b": "Roland",
+    "w": 109
+   },
+   {
+    "a": "Ash",
+    "b": "Randolph",
+    "w": 106
+   },
+   {
+    "a": "Ash",
+    "b": "Roland",
+    "w": 100
+   },
+   {
+    "a": "Ash",
+    "b": "Cropper",
+    "w": 83
+   },
+   {
+    "a": "Ash",
+    "b": "Maud",
+    "w": 77
+   },
+   {
+    "a": "Bailey",
+    "b": "Maud",
+    "w": 71
+   },
+   {
+    "a": "Christabel",
+    "b": "LaMotte",
+    "w": 70
+   },
+   {
+    "a": "Christabel",
+    "b": "Maud",
+    "w": 69
+   },
+   {
+    "a": "Ash",
+    "b": "Blackadder",
+    "w": 65
+   },
+   {
+    "a": "Ash",
+    "b": "LaMotte",
+    "w": 59
+   },
+   {
+    "a": "Leonora",
+    "b": "Maud",
+    "w": 58
+   },
+   {
+    "a": "Randolph",
+    "b": "Roland",
+    "w": 57
+   },
+   {
+    "a": "Christabel",
+    "b": "Roland",
+    "w": 57
+   },
+   {
+    "a": "Ash",
+    "b": "Christabel",
+    "w": 56
+   },
+   {
+    "a": "Blackadder",
+    "b": "Cropper",
+    "w": 52
+   },
+   {
+    "a": "Bailey",
+    "b": "Roland",
+    "w": 52
+   },
+   {
+    "a": "Blackadder",
+    "b": "Roland",
+    "w": 51
+   },
+   {
+    "a": "Cropper",
+    "b": "Roland",
+    "w": 48
+   },
+   {
+    "a": "LaMotte",
+    "b": "Roland",
+    "w": 47
+   },
+   {
+    "a": "LaMotte",
+    "b": "Maud",
+    "w": 47
+   },
+   {
+    "a": "Cropper",
+    "b": "Randolph",
+    "w": 46
+   },
+   {
+    "a": "George",
+    "b": "Maud",
+    "w": 45
+   },
+   {
+    "a": "Maud",
+    "b": "Randolph",
+    "w": 44
+   },
+   {
+    "a": "Blackadder",
+    "b": "Maud",
+    "w": 44
+   },
+   {
+    "a": "Cropper",
+    "b": "Maud",
+    "w": 44
+   },
+   {
+    "a": "Ash",
+    "b": "Bailey",
+    "w": 41
+   },
+   {
+    "a": "Bailey",
+    "b": "Christabel",
+    "w": 39
+   },
+   {
+    "a": "Leonora",
+    "b": "Roland",
+    "w": 39
+   },
+   {
+    "a": "Blackadder",
+    "b": "Leonora",
+    "w": 34
+   },
+   {
+    "a": "Ash",
+    "b": "Beatrice",
+    "w": 33
+   },
+   {
+    "a": "Ash",
+    "b": "Leonora",
+    "w": 33
+   },
+   {
+    "a": "Christabel",
+    "b": "Randolph",
+    "w": 33
+   },
+   {
+    "a": "George",
+    "b": "Roland",
+    "w": 32
+   },
+   {
+    "a": "Christabel",
+    "b": "Leonora",
+    "w": 32
+   },
+   {
+    "a": "Bailey",
+    "b": "George",
+    "w": 32
+   },
+   {
+    "a": "Blackadder",
+    "b": "Randolph",
+    "w": 31
+   },
+   {
+    "a": "Cropper",
+    "b": "LaMotte",
+    "w": 31
+   },
+   {
+    "a": "Bailey",
+    "b": "LaMotte",
+    "w": 31
+   },
+   {
+    "a": "Christabel",
+    "b": "George",
+    "w": 31
+   },
+   {
+    "a": "Christabel",
+    "b": "Cropper",
+    "w": 31
+   },
+   {
+    "a": "LaMotte",
+    "b": "Randolph",
+    "w": 29
+   },
+   {
+    "a": "Bailey",
+    "b": "Blackadder",
+    "w": 27
+   },
+   {
+    "a": "Ash",
+    "b": "George",
+    "w": 26
+   },
+   {
+    "a": "Cropper",
+    "b": "Leonora",
+    "w": 26
+   },
+   {
+    "a": "Bailey",
+    "b": "Cropper",
+    "w": 26
+   },
+   {
+    "a": "LaMotte",
+    "b": "Leonora",
+    "w": 25
+   },
+   {
+    "a": "Bailey",
+    "b": "Leonora",
+    "w": 25
+   },
+   {
+    "a": "Bailey",
+    "b": "Randolph",
+    "w": 25
+   },
+   {
+    "a": "Beatrice",
+    "b": "Cropper",
+    "w": 24
+   },
+   {
+    "a": "Beatrice",
+    "b": "Blackadder",
+    "w": 23
+   },
+   {
+    "a": "Blackadder",
+    "b": "LaMotte",
+    "w": 23
+   },
+   {
+    "a": "George",
+    "b": "LaMotte",
+    "w": 21
+   },
+   {
+    "a": "Blackadder",
+    "b": "Christabel",
+    "w": 21
+   },
+   {
+    "a": "Beatrice",
+    "b": "Maud",
+    "w": 21
+   },
+   {
+    "a": "Cropper",
+    "b": "George",
+    "w": 20
+   },
+   {
+    "a": "George",
+    "b": "Randolph",
+    "w": 18
+   },
+   {
+    "a": "Beatrice",
+    "b": "Randolph",
+    "w": 17
+   },
+   {
+    "a": "George",
+    "b": "Leonora",
+    "w": 17
+   },
+   {
+    "a": "Beatrice",
+    "b": "Roland",
+    "w": 16
+   },
+   {
+    "a": "Leonora",
+    "b": "Randolph",
+    "w": 16
+   },
+   {
+    "a": "Bailey",
+    "b": "Beatrice",
+    "w": 13
+   },
+   {
+    "a": "Blackadder",
+    "b": "George",
+    "w": 12
+   },
+   {
+    "a": "Beatrice",
+    "b": "Leonora",
+    "w": 12
+   },
+   {
+    "a": "Beatrice",
+    "b": "LaMotte",
+    "w": 10
+   },
+   {
+    "a": "Beatrice",
+    "b": "Christabel",
+    "w": 10
+   },
+   {
+    "a": "Beatrice",
+    "b": "George",
+    "w": 3
+   }
+  ],
+  "slices": 10,
+  "method": "The most-named proper nouns in HathiTrust's per-page word counts (can include places). Two are linked when named on the same page 3+ times. Columns are tenths of the book."
+ }
+}

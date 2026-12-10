@@ -1,0 +1,776 @@
+{
+ "slug": "the-fifth-season",
+ "source": {
+  "name": "HathiTrust",
+  "id": "ucbk.ark:/28722/h29z8m",
+  "title": "The fifth season /",
+  "url": "https://babel.hathitrust.org/cgi/pt?id=ucbk.ark:/28722/h29z8m",
+  "edition": "2015"
+ },
+ "method": "word-counts",
+ "auto": true,
+ "role": "page",
+ "label": null,
+ "words": 139305,
+ "sentences": 11749,
+ "pages": 517,
+ "hours_silent": 9.3,
+ "hours_aloud": 15.5,
+ "difficulty": {
+  "fk_grade": 4.9,
+  "words_per_sentence": 11.9,
+  "median_sentence": null,
+  "long_sentence_share": null,
+  "syllables_per_word": 1.35
+ },
+ "dialogue_share": null,
+ "generated": "2026-12-10",
+ "vocabulary": {
+  "unique_words": 10891,
+  "ttr_1000": 0.436,
+  "rare_share": 0.0386,
+  "distinctive": [
+   {
+    "w": "orogeny",
+    "n": 66
+   },
+   {
+    "w": "waggles",
+    "n": 9
+   },
+   {
+    "w": "highroad",
+    "n": 15
+   },
+   {
+    "w": "ashfall",
+    "n": 8
+   },
+   {
+    "w": "bedroll",
+    "n": 13
+   },
+   {
+    "w": "creche",
+    "n": 26
+   },
+   {
+    "w": "sess",
+    "n": 35
+   },
+   {
+    "w": "scowls",
+    "n": 10
+   },
+   {
+    "w": "obelisks",
+    "n": 19
+   },
+   {
+    "w": "geode",
+    "n": 13
+   },
+   {
+    "w": "grimaces",
+    "n": 14
+   },
+   {
+    "w": "obelisk",
+    "n": 54
+   },
+   {
+    "w": "blurts",
+    "n": 9
+   },
+   {
+    "w": "comm",
+    "n": 170
+   },
+   {
+    "w": "rusting",
+    "n": 38
+   },
+   {
+    "w": "glares",
+    "n": 21
+   },
+   {
+    "w": "comms",
+    "n": 81
+   },
+   {
+    "w": "belatedly",
+    "n": 25
+   },
+   {
+    "w": "grits",
+    "n": 55
+   },
+   {
+    "w": "frowns",
+    "n": 29
+   },
+   {
+    "w": "torus",
+    "n": 20
+   },
+   {
+    "w": "roadhouse",
+    "n": 24
+   },
+   {
+    "w": "maintainers",
+    "n": 9
+   },
+   {
+    "w": "blinks",
+    "n": 27
+   }
+  ],
+  "words_to_know": [
+   {
+    "w": "comms",
+    "n": 81
+   },
+   {
+    "w": "orogeny",
+    "n": 66
+   },
+   {
+    "w": "grits",
+    "n": 55
+   },
+   {
+    "w": "obelisk",
+    "n": 54
+   },
+   {
+    "w": "rusting",
+    "n": 38
+   },
+   {
+    "w": "shrugs",
+    "n": 34
+   },
+   {
+    "w": "glances",
+    "n": 30
+   },
+   {
+    "w": "frowns",
+    "n": 29
+   },
+   {
+    "w": "blinks",
+    "n": 27
+   },
+   {
+    "w": "creche",
+    "n": 26
+   },
+   {
+    "w": "leans",
+    "n": 25
+   },
+   {
+    "w": "belatedly",
+    "n": 25
+   },
+   {
+    "w": "roadhouse",
+    "n": 24
+   },
+   {
+    "w": "railing",
+    "n": 23
+   },
+   {
+    "w": "glares",
+    "n": 21
+   },
+   {
+    "w": "torus",
+    "n": 20
+   },
+   {
+    "w": "stills",
+    "n": 19
+   },
+   {
+    "w": "obelisks",
+    "n": 19
+   },
+   {
+    "w": "canteen",
+    "n": 19
+   },
+   {
+    "w": "jerks",
+    "n": 18
+   },
+   {
+    "w": "grins",
+    "n": 18
+   },
+   {
+    "w": "pauses",
+    "n": 17
+   },
+   {
+    "w": "grimaces",
+    "n": 14
+   },
+   {
+    "w": "frowning",
+    "n": 14
+   },
+   {
+    "w": "strata",
+    "n": 13
+   },
+   {
+    "w": "relaxes",
+    "n": 13
+   },
+   {
+    "w": "geode",
+    "n": 13
+   },
+   {
+    "w": "cavern",
+    "n": 13
+   },
+   {
+    "w": "stumbles",
+    "n": 12
+   },
+   {
+    "w": "ringed",
+    "n": 12
+   }
+  ]
+ },
+ "arc": {
+  "points": [
+   2.142,
+   1.848,
+   1.496,
+   1.22,
+   0.877,
+   0.366,
+   -0.054,
+   -0.505,
+   -1.026,
+   -1.426,
+   -1.702,
+   -1.811,
+   -1.918,
+   -1.786,
+   -1.653,
+   -1.539,
+   -1.4,
+   -1.146,
+   -1.01,
+   -0.865,
+   -0.794,
+   -0.746,
+   -0.836,
+   -0.94,
+   -1.04,
+   -1.111,
+   -1.241,
+   -1.305,
+   -1.417,
+   -1.481,
+   -1.524,
+   -1.459,
+   -1.327,
+   -1.258,
+   -1.24,
+   -1.166,
+   -0.954,
+   -0.613,
+   -0.349,
+   -0.07,
+   0.086,
+   0.14,
+   0.208,
+   0.418,
+   0.677,
+   0.652,
+   0.493,
+   0.416,
+   0.378,
+   0.337,
+   0.261,
+   0.246,
+   0.105,
+   -0.153,
+   -0.168,
+   -0.165,
+   -0.202,
+   -0.33,
+   -0.336,
+   -0.177,
+   -0.035,
+   0.104,
+   0.195,
+   0.267,
+   0.438,
+   0.64,
+   0.924,
+   1.103,
+   1.239,
+   1.293,
+   1.325,
+   1.501,
+   1.505,
+   1.395,
+   1.252,
+   1.045,
+   0.899,
+   0.652,
+   0.544,
+   0.489,
+   0.369,
+   0.315,
+   0.222,
+   0.086,
+   -0.018,
+   -0.119,
+   -0.122,
+   -0.137,
+   -0.123,
+   -0.07,
+   0.031,
+   0.229,
+   0.545,
+   0.908,
+   1.169,
+   1.337,
+   1.456,
+   1.572,
+   1.672,
+   1.78
+  ],
+  "chapter_marks": [],
+  "method": "VADER word sentiment on each page's word counts (no text), 100 equal slices, smoothed, z-scored"
+ },
+ "cast": {
+  "nodes": [
+   {
+    "id": "Damaya",
+    "mentions": 329,
+    "first_chapter": 1,
+    "by_chapter": [
+     73,
+     26,
+     14,
+     9,
+     49,
+     0,
+     156,
+     0,
+     0,
+     2
+    ]
+   },
+   {
+    "id": "Syenite",
+    "mentions": 318,
+    "first_chapter": 2,
+    "by_chapter": [
+     0,
+     12,
+     22,
+     36,
+     40,
+     60,
+     3,
+     78,
+     57,
+     10
+    ]
+   },
+   {
+    "id": "Alabaster",
+    "mentions": 303,
+    "first_chapter": 3,
+    "by_chapter": [
+     0,
+     0,
+     44,
+     45,
+     10,
+     69,
+     6,
+     71,
+     43,
+     15
+    ]
+   },
+   {
+    "id": "Syen",
+    "mentions": 227,
+    "first_chapter": 2,
+    "by_chapter": [
+     0,
+     21,
+     26,
+     28,
+     33,
+     36,
+     8,
+     45,
+     28,
+     2
+    ]
+   },
+   {
+    "id": "Fulcrum",
+    "mentions": 174,
+    "first_chapter": 1,
+    "by_chapter": [
+     5,
+     21,
+     23,
+     16,
+     20,
+     18,
+     30,
+     25,
+     9,
+     7
+    ]
+   },
+   {
+    "id": "Innon",
+    "mentions": 151,
+    "first_chapter": 8,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     91,
+     56,
+     4
+    ]
+   },
+   {
+    "id": "Schaffa",
+    "mentions": 108,
+    "first_chapter": 1,
+    "by_chapter": [
+     17,
+     28,
+     24,
+     0,
+     0,
+     0,
+     30,
+     0,
+     0,
+     9
+    ]
+   },
+   {
+    "id": "Hoa",
+    "mentions": 97,
+    "first_chapter": 2,
+    "by_chapter": [
+     0,
+     3,
+     5,
+     21,
+     16,
+     20,
+     2,
+     4,
+     20,
+     6
+    ]
+   },
+   {
+    "id": "Guardian",
+    "mentions": 95,
+    "first_chapter": 1,
+    "by_chapter": [
+     8,
+     7,
+     5,
+     2,
+     0,
+     29,
+     30,
+     3,
+     5,
+     6
+    ]
+   },
+   {
+    "id": "Binof",
+    "mentions": 86,
+    "first_chapter": 7,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     82,
+     3,
+     1,
+     0
+    ]
+   },
+   {
+    "id": "Yumenes",
+    "mentions": 82,
+    "first_chapter": 1,
+    "by_chapter": [
+     18,
+     8,
+     6,
+     6,
+     5,
+     13,
+     12,
+     2,
+     5,
+     7
+    ]
+   },
+   {
+    "id": "Tonkee",
+    "mentions": 79,
+    "first_chapter": 5,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     0,
+     19,
+     19,
+     8,
+     13,
+     20,
+     0
+    ]
+   }
+  ],
+  "edges": [
+   {
+    "a": "Alabaster",
+    "b": "Syenite",
+    "w": 107
+   },
+   {
+    "a": "Syen",
+    "b": "Syenite",
+    "w": 99
+   },
+   {
+    "a": "Alabaster",
+    "b": "Syen",
+    "w": 90
+   },
+   {
+    "a": "Fulcrum",
+    "b": "Syenite",
+    "w": 58
+   },
+   {
+    "a": "Fulcrum",
+    "b": "Syen",
+    "w": 51
+   },
+   {
+    "a": "Alabaster",
+    "b": "Fulcrum",
+    "w": 48
+   },
+   {
+    "a": "Innon",
+    "b": "Syenite",
+    "w": 47
+   },
+   {
+    "a": "Damaya",
+    "b": "Schaffa",
+    "w": 39
+   },
+   {
+    "a": "Alabaster",
+    "b": "Innon",
+    "w": 39
+   },
+   {
+    "a": "Innon",
+    "b": "Syen",
+    "w": 33
+   },
+   {
+    "a": "Damaya",
+    "b": "Fulcrum",
+    "w": 28
+   },
+   {
+    "a": "Fulcrum",
+    "b": "Yumenes",
+    "w": 27
+   },
+   {
+    "a": "Hoa",
+    "b": "Tonkee",
+    "w": 25
+   },
+   {
+    "a": "Fulcrum",
+    "b": "Guardian",
+    "w": 21
+   },
+   {
+    "a": "Alabaster",
+    "b": "Guardian",
+    "w": 21
+   },
+   {
+    "a": "Guardian",
+    "b": "Syenite",
+    "w": 20
+   },
+   {
+    "a": "Binof",
+    "b": "Damaya",
+    "w": 20
+   },
+   {
+    "a": "Damaya",
+    "b": "Yumenes",
+    "w": 19
+   },
+   {
+    "a": "Damaya",
+    "b": "Guardian",
+    "w": 17
+   },
+   {
+    "a": "Alabaster",
+    "b": "Yumenes",
+    "w": 16
+   },
+   {
+    "a": "Syenite",
+    "b": "Yumenes",
+    "w": 15
+   },
+   {
+    "a": "Guardian",
+    "b": "Syen",
+    "w": 15
+   },
+   {
+    "a": "Guardian",
+    "b": "Schaffa",
+    "w": 14
+   },
+   {
+    "a": "Syen",
+    "b": "Yumenes",
+    "w": 14
+   },
+   {
+    "a": "Fulcrum",
+    "b": "Innon",
+    "w": 13
+   },
+   {
+    "a": "Guardian",
+    "b": "Yumenes",
+    "w": 12
+   },
+   {
+    "a": "Binof",
+    "b": "Fulcrum",
+    "w": 11
+   },
+   {
+    "a": "Fulcrum",
+    "b": "Schaffa",
+    "w": 9
+   },
+   {
+    "a": "Schaffa",
+    "b": "Yumenes",
+    "w": 8
+   },
+   {
+    "a": "Tonkee",
+    "b": "Yumenes",
+    "w": 8
+   },
+   {
+    "a": "Fulcrum",
+    "b": "Tonkee",
+    "w": 7
+   },
+   {
+    "a": "Binof",
+    "b": "Yumenes",
+    "w": 7
+   },
+   {
+    "a": "Hoa",
+    "b": "Yumenes",
+    "w": 6
+   },
+   {
+    "a": "Binof",
+    "b": "Guardian",
+    "w": 5
+   },
+   {
+    "a": "Fulcrum",
+    "b": "Hoa",
+    "w": 4
+   },
+   {
+    "a": "Schaffa",
+    "b": "Syenite",
+    "w": 4
+   },
+   {
+    "a": "Alabaster",
+    "b": "Schaffa",
+    "w": 4
+   },
+   {
+    "a": "Binof",
+    "b": "Schaffa",
+    "w": 3
+   },
+   {
+    "a": "Damaya",
+    "b": "Syenite",
+    "w": 3
+   },
+   {
+    "a": "Binof",
+    "b": "Tonkee",
+    "w": 3
+   },
+   {
+    "a": "Guardian",
+    "b": "Innon",
+    "w": 3
+   }
+  ],
+  "slices": 10,
+  "method": "The most-named proper nouns in HathiTrust's per-page word counts (can include places). Two are linked when named on the same page 3+ times. Columns are tenths of the book."
+ }
+}

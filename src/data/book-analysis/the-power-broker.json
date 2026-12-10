@@ -1,0 +1,901 @@
+{
+ "slug": "the-power-broker",
+ "source": {
+  "name": "HathiTrust",
+  "id": "mdp.39015006757952",
+  "title": "The power broker: Robert Moses and the fall of New York /",
+  "url": "https://babel.hathitrust.org/cgi/pt?id=mdp.39015006757952",
+  "edition": "1974"
+ },
+ "method": "word-counts",
+ "auto": true,
+ "role": "page",
+ "label": null,
+ "words": 662778,
+ "sentences": 29561,
+ "pages": 1342,
+ "hours_silent": 44.2,
+ "hours_aloud": 73.6,
+ "difficulty": {
+  "fk_grade": 10.8,
+  "words_per_sentence": 22.4,
+  "median_sentence": null,
+  "long_sentence_share": null,
+  "syllables_per_word": 1.5
+ },
+ "dialogue_share": null,
+ "generated": "2026-12-10",
+ "vocabulary": {
+  "unique_words": 22405,
+  "ttr_1000": 0.426,
+  "rare_share": 0.0327,
+  "distinctive": [
+   {
+    "w": "baymen",
+    "n": 25
+   },
+   {
+    "w": "parkways",
+    "n": 194
+   },
+   {
+    "w": "commissionership",
+    "n": 14
+   },
+   {
+    "w": "passim",
+    "n": 81
+   },
+   {
+    "w": "unsalaried",
+    "n": 9
+   },
+   {
+    "w": "ramrods",
+    "n": 8
+   },
+   {
+    "w": "expressways",
+    "n": 72
+   },
+   {
+    "w": "bathhouses",
+    "n": 46
+   },
+   {
+    "w": "reformers",
+    "n": 280
+   },
+   {
+    "w": "luncheons",
+    "n": 28
+   },
+   {
+    "w": "concessionaires",
+    "n": 15
+   },
+   {
+    "w": "muchachos",
+    "n": 8
+   },
+   {
+    "w": "superhighways",
+    "n": 8
+   },
+   {
+    "w": "reappoint",
+    "n": 9
+   },
+   {
+    "w": "tenements",
+    "n": 57
+   },
+   {
+    "w": "assailing",
+    "n": 9
+   },
+   {
+    "w": "mimeographed",
+    "n": 8
+   },
+   {
+    "w": "editorialized",
+    "n": 11
+   },
+   {
+    "w": "blandly",
+    "n": 14
+   },
+   {
+    "w": "nonpolitical",
+    "n": 8
+   },
+   {
+    "w": "drafter",
+    "n": 17
+   },
+   {
+    "w": "nonwhites",
+    "n": 11
+   },
+   {
+    "w": "concessionaire",
+    "n": 11
+   },
+   {
+    "w": "councilmen",
+    "n": 16
+   }
+  ],
+  "words_to_know": [
+   {
+    "w": "reformers",
+    "n": 280
+   },
+   {
+    "w": "parkways",
+    "n": 194
+   },
+   {
+    "w": "playgrounds",
+    "n": 110
+   },
+   {
+    "w": "slums",
+    "n": 96
+   },
+   {
+    "w": "barons",
+    "n": 96
+   },
+   {
+    "w": "reformer",
+    "n": 78
+   },
+   {
+    "w": "expressways",
+    "n": 72
+   },
+   {
+    "w": "commuters",
+    "n": 60
+   },
+   {
+    "w": "causeway",
+    "n": 58
+   },
+   {
+    "w": "tenements",
+    "n": 57
+   },
+   {
+    "w": "staffers",
+    "n": 55
+   },
+   {
+    "w": "idealism",
+    "n": 55
+   },
+   {
+    "w": "subways",
+    "n": 52
+   },
+   {
+    "w": "arterial",
+    "n": 52
+   },
+   {
+    "w": "telephoned",
+    "n": 48
+   },
+   {
+    "w": "memos",
+    "n": 48
+   },
+   {
+    "w": "gubernatorial",
+    "n": 48
+   },
+   {
+    "w": "motorists",
+    "n": 47
+   },
+   {
+    "w": "limousine",
+    "n": 46
+   },
+   {
+    "w": "bathhouses",
+    "n": 46
+   },
+   {
+    "w": "editorials",
+    "n": 45
+   },
+   {
+    "w": "flatly",
+    "n": 43
+   },
+   {
+    "w": "crammed",
+    "n": 40
+   },
+   {
+    "w": "mayoral",
+    "n": 38
+   },
+   {
+    "w": "brochures",
+    "n": 38
+   },
+   {
+    "w": "chairmanship",
+    "n": 34
+   },
+   {
+    "w": "assemblyman",
+    "n": 33
+   },
+   {
+    "w": "bathhouse",
+    "n": 31
+   },
+   {
+    "w": "commuting",
+    "n": 30
+   },
+   {
+    "w": "staffer",
+    "n": 28
+   }
+  ]
+ },
+ "arc": {
+  "points": [
+   2.394,
+   2.308,
+   2.258,
+   2.166,
+   2.042,
+   1.833,
+   1.648,
+   1.495,
+   1.393,
+   1.295,
+   1.179,
+   1.024,
+   0.911,
+   0.811,
+   0.693,
+   0.598,
+   0.478,
+   0.291,
+   0.139,
+   0.033,
+   -0.046,
+   -0.096,
+   -0.119,
+   -0.139,
+   -0.21,
+   -0.238,
+   -0.211,
+   -0.211,
+   -0.299,
+   -0.347,
+   -0.432,
+   -0.498,
+   -0.55,
+   -0.53,
+   -0.472,
+   -0.371,
+   -0.242,
+   0.001,
+   0.158,
+   0.346,
+   0.565,
+   0.804,
+   0.982,
+   1.077,
+   1.071,
+   0.989,
+   0.817,
+   0.718,
+   0.601,
+   0.455,
+   0.278,
+   0.133,
+   0.008,
+   -0.032,
+   -0.017,
+   0.094,
+   0.24,
+   0.376,
+   0.465,
+   0.558,
+   0.629,
+   0.678,
+   0.632,
+   0.588,
+   0.463,
+   0.193,
+   -0.091,
+   -0.33,
+   -0.624,
+   -0.888,
+   -1.117,
+   -1.275,
+   -1.461,
+   -1.609,
+   -1.672,
+   -1.697,
+   -1.727,
+   -1.608,
+   -1.494,
+   -1.361,
+   -1.194,
+   -0.988,
+   -0.8,
+   -0.594,
+   -0.346,
+   -0.116,
+   -0.055,
+   -0.067,
+   -0.104,
+   -0.208,
+   -0.343,
+   -0.489,
+   -0.676,
+   -0.988,
+   -1.31,
+   -1.521,
+   -1.609,
+   -1.715,
+   -1.822,
+   -1.948
+  ],
+  "chapter_marks": [],
+  "method": "VADER word sentiment on each page's word counts (no text), 100 equal slices, smoothed, z-scored"
+ },
+ "cast": {
+  "nodes": [
+   {
+    "id": "Moses",
+    "mentions": 7067,
+    "first_chapter": 1,
+    "by_chapter": [
+     648,
+     716,
+     685,
+     880,
+     660,
+     815,
+     756,
+     475,
+     928,
+     504
+    ]
+   },
+   {
+    "id": "York",
+    "mentions": 1543,
+    "first_chapter": 1,
+    "by_chapter": [
+     165,
+     125,
+     135,
+     123,
+     119,
+     162,
+     96,
+     128,
+     102,
+     388
+    ]
+   },
+   {
+    "id": "Robert",
+    "mentions": 1143,
+    "first_chapter": 1,
+    "by_chapter": [
+     138,
+     68,
+     54,
+     91,
+     185,
+     104,
+     124,
+     80,
+     139,
+     160
+    ]
+   },
+   {
+    "id": "Smith",
+    "mentions": 1018,
+    "first_chapter": 1,
+    "by_chapter": [
+     192,
+     267,
+     239,
+     41,
+     23,
+     6,
+     13,
+     2,
+     7,
+     228
+    ]
+   },
+   {
+    "id": "Governor",
+    "mentions": 730,
+    "first_chapter": 1,
+    "by_chapter": [
+     83,
+     158,
+     141,
+     63,
+     35,
+     29,
+     14,
+     1,
+     128,
+     78
+    ]
+   },
+   {
+    "id": "Guardia",
+    "mentions": 552,
+    "first_chapter": 1,
+    "by_chapter": [
+     3,
+     3,
+     77,
+     204,
+     70,
+     89,
+     9,
+     0,
+     16,
+     81
+    ]
+   },
+   {
+    "id": "Triborough",
+    "mentions": 533,
+    "first_chapter": 1,
+    "by_chapter": [
+     11,
+     0,
+     17,
+     75,
+     64,
+     121,
+     30,
+     48,
+     76,
+     91
+    ]
+   },
+   {
+    "id": "Roosevelt",
+    "mentions": 478,
+    "first_chapter": 1,
+    "by_chapter": [
+     6,
+     8,
+     291,
+     59,
+     16,
+     24,
+     3,
+     3,
+     7,
+     61
+    ]
+   },
+   {
+    "id": "Wagner",
+    "mentions": 439,
+    "first_chapter": 1,
+    "by_chapter": [
+     24,
+     3,
+     0,
+     2,
+     5,
+     20,
+     105,
+     31,
+     92,
+     157
+    ]
+   },
+   {
+    "id": "Paul",
+    "mentions": 332,
+    "first_chapter": 1,
+    "by_chapter": [
+     18,
+     2,
+     5,
+     10,
+     205,
+     11,
+     6,
+     0,
+     5,
+     70
+    ]
+   },
+   {
+    "id": "Manhattan",
+    "mentions": 304,
+    "first_chapter": 1,
+    "by_chapter": [
+     7,
+     9,
+     31,
+     33,
+     38,
+     59,
+     26,
+     56,
+     19,
+     26
+    ]
+   },
+   {
+    "id": "Bob",
+    "mentions": 291,
+    "first_chapter": 1,
+    "by_chapter": [
+     91,
+     47,
+     20,
+     16,
+     20,
+     21,
+     21,
+     2,
+     33,
+     20
+    ]
+   }
+  ],
+  "edges": [
+   {
+    "a": "Moses",
+    "b": "York",
+    "w": 625
+   },
+   {
+    "a": "Moses",
+    "b": "Robert",
+    "w": 580
+   },
+   {
+    "a": "Robert",
+    "b": "York",
+    "w": 350
+   },
+   {
+    "a": "Governor",
+    "b": "Moses",
+    "w": 249
+   },
+   {
+    "a": "Moses",
+    "b": "Smith",
+    "w": 226
+   },
+   {
+    "a": "Moses",
+    "b": "Triborough",
+    "w": 220
+   },
+   {
+    "a": "Guardia",
+    "b": "Moses",
+    "w": 193
+   },
+   {
+    "a": "Bob",
+    "b": "Moses",
+    "w": 177
+   },
+   {
+    "a": "Manhattan",
+    "b": "Moses",
+    "w": 165
+   },
+   {
+    "a": "Governor",
+    "b": "York",
+    "w": 157
+   },
+   {
+    "a": "Governor",
+    "b": "Smith",
+    "w": 153
+   },
+   {
+    "a": "Smith",
+    "b": "York",
+    "w": 141
+   },
+   {
+    "a": "Triborough",
+    "b": "York",
+    "w": 132
+   },
+   {
+    "a": "Moses",
+    "b": "Roosevelt",
+    "w": 132
+   },
+   {
+    "a": "Moses",
+    "b": "Wagner",
+    "w": 128
+   },
+   {
+    "a": "Guardia",
+    "b": "York",
+    "w": 127
+   },
+   {
+    "a": "Governor",
+    "b": "Robert",
+    "w": 123
+   },
+   {
+    "a": "Robert",
+    "b": "Triborough",
+    "w": 111
+   },
+   {
+    "a": "Robert",
+    "b": "Smith",
+    "w": 111
+   },
+   {
+    "a": "Manhattan",
+    "b": "York",
+    "w": 106
+   },
+   {
+    "a": "Bob",
+    "b": "York",
+    "w": 104
+   },
+   {
+    "a": "Guardia",
+    "b": "Robert",
+    "w": 103
+   },
+   {
+    "a": "Moses",
+    "b": "Paul",
+    "w": 101
+   },
+   {
+    "a": "Robert",
+    "b": "Wagner",
+    "w": 97
+   },
+   {
+    "a": "Roosevelt",
+    "b": "York",
+    "w": 92
+   },
+   {
+    "a": "Manhattan",
+    "b": "Robert",
+    "w": 80
+   },
+   {
+    "a": "Wagner",
+    "b": "York",
+    "w": 78
+   },
+   {
+    "a": "Roosevelt",
+    "b": "Smith",
+    "w": 76
+   },
+   {
+    "a": "Paul",
+    "b": "Robert",
+    "w": 76
+   },
+   {
+    "a": "Robert",
+    "b": "Roosevelt",
+    "w": 75
+   },
+   {
+    "a": "Governor",
+    "b": "Roosevelt",
+    "w": 72
+   },
+   {
+    "a": "Bob",
+    "b": "Robert",
+    "w": 69
+   },
+   {
+    "a": "Manhattan",
+    "b": "Triborough",
+    "w": 66
+   },
+   {
+    "a": "Guardia",
+    "b": "Triborough",
+    "w": 66
+   },
+   {
+    "a": "Bob",
+    "b": "Governor",
+    "w": 62
+   },
+   {
+    "a": "Paul",
+    "b": "York",
+    "w": 59
+   },
+   {
+    "a": "Guardia",
+    "b": "Roosevelt",
+    "w": 53
+   },
+   {
+    "a": "Bob",
+    "b": "Smith",
+    "w": 50
+   },
+   {
+    "a": "Guardia",
+    "b": "Smith",
+    "w": 45
+   },
+   {
+    "a": "Governor",
+    "b": "Triborough",
+    "w": 37
+   },
+   {
+    "a": "Guardia",
+    "b": "Paul",
+    "w": 36
+   },
+   {
+    "a": "Guardia",
+    "b": "Manhattan",
+    "w": 34
+   },
+   {
+    "a": "Roosevelt",
+    "b": "Triborough",
+    "w": 33
+   },
+   {
+    "a": "Bob",
+    "b": "Wagner",
+    "w": 31
+   },
+   {
+    "a": "Governor",
+    "b": "Guardia",
+    "w": 29
+   },
+   {
+    "a": "Triborough",
+    "b": "Wagner",
+    "w": 28
+   },
+   {
+    "a": "Bob",
+    "b": "Roosevelt",
+    "w": 26
+   },
+   {
+    "a": "Smith",
+    "b": "Wagner",
+    "w": 24
+   },
+   {
+    "a": "Guardia",
+    "b": "Wagner",
+    "w": 23
+   },
+   {
+    "a": "Paul",
+    "b": "Wagner",
+    "w": 23
+   },
+   {
+    "a": "Paul",
+    "b": "Smith",
+    "w": 23
+   },
+   {
+    "a": "Bob",
+    "b": "Paul",
+    "w": 22
+   },
+   {
+    "a": "Smith",
+    "b": "Triborough",
+    "w": 22
+   },
+   {
+    "a": "Governor",
+    "b": "Manhattan",
+    "w": 20
+   },
+   {
+    "a": "Bob",
+    "b": "Manhattan",
+    "w": 18
+   },
+   {
+    "a": "Paul",
+    "b": "Triborough",
+    "w": 17
+   },
+   {
+    "a": "Manhattan",
+    "b": "Smith",
+    "w": 17
+   },
+   {
+    "a": "Manhattan",
+    "b": "Wagner",
+    "w": 17
+   },
+   {
+    "a": "Bob",
+    "b": "Triborough",
+    "w": 17
+   },
+   {
+    "a": "Governor",
+    "b": "Wagner",
+    "w": 16
+   },
+   {
+    "a": "Roosevelt",
+    "b": "Wagner",
+    "w": 15
+   },
+   {
+    "a": "Manhattan",
+    "b": "Paul",
+    "w": 15
+   },
+   {
+    "a": "Paul",
+    "b": "Roosevelt",
+    "w": 15
+   },
+   {
+    "a": "Bob",
+    "b": "Guardia",
+    "w": 15
+   },
+   {
+    "a": "Governor",
+    "b": "Paul",
+    "w": 13
+   },
+   {
+    "a": "Manhattan",
+    "b": "Roosevelt",
+    "w": 12
+   }
+  ],
+  "slices": 10,
+  "method": "The most-named proper nouns in HathiTrust's per-page word counts (can include places). Two are linked when named on the same page 3+ times. Columns are tenths of the book."
+ }
+}

@@ -1,0 +1,771 @@
+{
+ "slug": "the-face-of-battle",
+ "source": {
+  "name": "HathiTrust",
+  "id": "mdp.39015007696753",
+  "title": "The face of battle /",
+  "url": "https://babel.hathitrust.org/cgi/pt?id=mdp.39015007696753",
+  "edition": "1976"
+ },
+ "method": "word-counts",
+ "auto": true,
+ "role": "page",
+ "label": null,
+ "words": 128370,
+ "sentences": 4153,
+ "pages": 372,
+ "hours_silent": 8.6,
+ "hours_aloud": 14.3,
+ "difficulty": {
+  "fk_grade": 14.6,
+  "words_per_sentence": 30.9,
+  "median_sentence": null,
+  "long_sentence_share": null,
+  "syllables_per_word": 1.54
+ },
+ "dialogue_share": null,
+ "generated": "2026-12-10",
+ "vocabulary": {
+  "unique_words": 12053,
+  "ttr_1000": 0.461,
+  "rare_share": 0.0401,
+  "distinctive": [
+   {
+    "w": "unhorsed",
+    "n": 10
+   },
+   {
+    "w": "infantrymen",
+    "n": 33
+   },
+   {
+    "w": "cavalrymen",
+    "n": 17
+   },
+   {
+    "w": "musketry",
+    "n": 12
+   },
+   {
+    "w": "generalship",
+    "n": 13
+   },
+   {
+    "w": "loth",
+    "n": 13
+   },
+   {
+    "w": "chroniclers",
+    "n": 23
+   },
+   {
+    "w": "battalions",
+    "n": 104
+   },
+   {
+    "w": "skirmishing",
+    "n": 12
+   },
+   {
+    "w": "archers",
+    "n": 84
+   },
+   {
+    "w": "howitzer",
+    "n": 12
+   },
+   {
+    "w": "contingents",
+    "n": 10
+   },
+   {
+    "w": "soldiering",
+    "n": 8
+   },
+   {
+    "w": "musket",
+    "n": 26
+   },
+   {
+    "w": "regiments",
+    "n": 65
+   },
+   {
+    "w": "howitzers",
+    "n": 8
+   },
+   {
+    "w": "infantry",
+    "n": 277
+   },
+   {
+    "w": "historiography",
+    "n": 20
+   },
+   {
+    "w": "armoured",
+    "n": 66
+   },
+   {
+    "w": "regimental",
+    "n": 29
+   },
+   {
+    "w": "cavalry",
+    "n": 179
+   },
+   {
+    "w": "dismounted",
+    "n": 11
+   },
+   {
+    "w": "parapet",
+    "n": 15
+   },
+   {
+    "w": "battlefields",
+    "n": 22
+   }
+  ],
+  "words_to_know": [
+   {
+    "w": "battalions",
+    "n": 104
+   },
+   {
+    "w": "archers",
+    "n": 84
+   },
+   {
+    "w": "gunners",
+    "n": 37
+   },
+   {
+    "w": "infantrymen",
+    "n": 33
+   },
+   {
+    "w": "regimental",
+    "n": 29
+   },
+   {
+    "w": "flanks",
+    "n": 27
+   },
+   {
+    "w": "musket",
+    "n": 26
+   },
+   {
+    "w": "chroniclers",
+    "n": 23
+   },
+   {
+    "w": "battlefields",
+    "n": 22
+   },
+   {
+    "w": "combatants",
+    "n": 21
+   },
+   {
+    "w": "historiography",
+    "n": 20
+   },
+   {
+    "w": "salient",
+    "n": 17
+   },
+   {
+    "w": "brigades",
+    "n": 16
+   },
+   {
+    "w": "parapet",
+    "n": 15
+   },
+   {
+    "w": "squadrons",
+    "n": 13
+   },
+   {
+    "w": "shrapnel",
+    "n": 13
+   },
+   {
+    "w": "manoeuvre",
+    "n": 13
+   },
+   {
+    "w": "divisional",
+    "n": 13
+   },
+   {
+    "w": "bayonets",
+    "n": 13
+   },
+   {
+    "w": "wounding",
+    "n": 12
+   },
+   {
+    "w": "skirmishing",
+    "n": 12
+   },
+   {
+    "w": "howitzer",
+    "n": 12
+   },
+   {
+    "w": "horsemen",
+    "n": 12
+   },
+   {
+    "w": "bayonet",
+    "n": 12
+   },
+   {
+    "w": "volley",
+    "n": 11
+   },
+   {
+    "w": "gallop",
+    "n": 11
+   },
+   {
+    "w": "dismounted",
+    "n": 11
+   },
+   {
+    "w": "lancers",
+    "n": 10
+   },
+   {
+    "w": "gunpowder",
+    "n": 10
+   },
+   {
+    "w": "contingents",
+    "n": 10
+   }
+  ]
+ },
+ "arc": {
+  "points": [
+   1.198,
+   1.189,
+   1.215,
+   1.216,
+   1.235,
+   1.296,
+   1.403,
+   1.429,
+   1.501,
+   1.573,
+   1.672,
+   1.755,
+   1.886,
+   1.942,
+   1.955,
+   1.895,
+   1.821,
+   1.67,
+   1.476,
+   1.21,
+   0.895,
+   0.485,
+   0.147,
+   -0.151,
+   -0.402,
+   -0.592,
+   -0.763,
+   -0.856,
+   -0.854,
+   -0.806,
+   -0.666,
+   -0.522,
+   -0.425,
+   -0.4,
+   -0.429,
+   -0.403,
+   -0.44,
+   -0.521,
+   -0.613,
+   -0.73,
+   -0.825,
+   -0.876,
+   -0.813,
+   -0.692,
+   -0.568,
+   -0.343,
+   -0.126,
+   0.059,
+   0.223,
+   0.301,
+   0.333,
+   0.305,
+   0.231,
+   0.174,
+   0.064,
+   0.024,
+   0.06,
+   0.15,
+   0.285,
+   0.468,
+   0.678,
+   0.899,
+   0.974,
+   0.966,
+   0.857,
+   0.718,
+   0.566,
+   0.411,
+   0.228,
+   -0.065,
+   -0.278,
+   -0.338,
+   -0.352,
+   -0.305,
+   -0.284,
+   -0.31,
+   -0.304,
+   -0.28,
+   -0.158,
+   -0.196,
+   -0.311,
+   -0.411,
+   -0.546,
+   -0.632,
+   -0.731,
+   -0.868,
+   -0.982,
+   -1.111,
+   -1.136,
+   -1.168,
+   -1.195,
+   -1.236,
+   -1.357,
+   -1.423,
+   -1.534,
+   -1.743,
+   -1.817,
+   -1.93,
+   -2.037,
+   -2.183
+  ],
+  "chapter_marks": [],
+  "method": "VADER word sentiment on each page's word counts (no text), 100 equal slices, smoothed, z-scored"
+ },
+ "cast": {
+  "nodes": [
+   {
+    "id": "Waterloo",
+    "mentions": 272,
+    "first_chapter": 1,
+    "by_chapter": [
+     7,
+     4,
+     1,
+     48,
+     19,
+     33,
+     7,
+     13,
+     12,
+     128
+    ]
+   },
+   {
+    "id": "Somme",
+    "mentions": 151,
+    "first_chapter": 1,
+    "by_chapter": [
+     3,
+     2,
+     3,
+     0,
+     0,
+     26,
+     14,
+     19,
+     26,
+     58
+    ]
+   },
+   {
+    "id": "Agincourt",
+    "mentions": 70,
+    "first_chapter": 1,
+    "by_chapter": [
+     2,
+     0,
+     19,
+     16,
+     1,
+     4,
+     0,
+     0,
+     7,
+     21
+    ]
+   },
+   {
+    "id": "Wellington",
+    "mentions": 59,
+    "first_chapter": 1,
+    "by_chapter": [
+     2,
+     1,
+     0,
+     20,
+     8,
+     6,
+     2,
+     7,
+     2,
+     11
+    ]
+   },
+   {
+    "id": "Napoleon",
+    "mentions": 54,
+    "first_chapter": 1,
+    "by_chapter": [
+     5,
+     4,
+     0,
+     28,
+     7,
+     2,
+     4,
+     0,
+     0,
+     4
+    ]
+   },
+   {
+    "id": "Henry",
+    "mentions": 50,
+    "first_chapter": 2,
+    "by_chapter": [
+     0,
+     1,
+     30,
+     7,
+     0,
+     0,
+     0,
+     0,
+     0,
+     12
+    ]
+   },
+   {
+    "id": "Royal",
+    "mentions": 43,
+    "first_chapter": 1,
+    "by_chapter": [
+     11,
+     1,
+     0,
+     1,
+     3,
+     2,
+     8,
+     12,
+     0,
+     5
+    ]
+   },
+   {
+    "id": "London",
+    "mentions": 40,
+    "first_chapter": 1,
+    "by_chapter": [
+     2,
+     1,
+     1,
+     1,
+     0,
+     1,
+     10,
+     16,
+     0,
+     8
+    ]
+   },
+   {
+    "id": "France",
+    "mentions": 35,
+    "first_chapter": 1,
+    "by_chapter": [
+     2,
+     2,
+     6,
+     4,
+     2,
+     2,
+     5,
+     2,
+     4,
+     6
+    ]
+   },
+   {
+    "id": "Kitchener",
+    "mentions": 32,
+    "first_chapter": 1,
+    "by_chapter": [
+     1,
+     1,
+     0,
+     0,
+     1,
+     0,
+     17,
+     8,
+     0,
+     4
+    ]
+   },
+   {
+    "id": "Caesar",
+    "mentions": 32,
+    "first_chapter": 2,
+    "by_chapter": [
+     0,
+     30,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     2
+    ]
+   },
+   {
+    "id": "Duke",
+    "mentions": 31,
+    "first_chapter": 3,
+    "by_chapter": [
+     0,
+     0,
+     6,
+     12,
+     6,
+     3,
+     0,
+     1,
+     0,
+     3
+    ]
+   }
+  ],
+  "edges": [
+   {
+    "a": "Somme",
+    "b": "Waterloo",
+    "w": 33
+   },
+   {
+    "a": "Agincourt",
+    "b": "Waterloo",
+    "w": 28
+   },
+   {
+    "a": "Waterloo",
+    "b": "Wellington",
+    "w": 28
+   },
+   {
+    "a": "Agincourt",
+    "b": "Somme",
+    "w": 18
+   },
+   {
+    "a": "Napoleon",
+    "b": "Waterloo",
+    "w": 18
+   },
+   {
+    "a": "Napoleon",
+    "b": "Wellington",
+    "w": 16
+   },
+   {
+    "a": "Agincourt",
+    "b": "Henry",
+    "w": 14
+   },
+   {
+    "a": "Duke",
+    "b": "Waterloo",
+    "w": 12
+   },
+   {
+    "a": "Kitchener",
+    "b": "Somme",
+    "w": 10
+   },
+   {
+    "a": "Henry",
+    "b": "Waterloo",
+    "w": 10
+   },
+   {
+    "a": "Duke",
+    "b": "Wellington",
+    "w": 10
+   },
+   {
+    "a": "Agincourt",
+    "b": "Wellington",
+    "w": 9
+   },
+   {
+    "a": "Royal",
+    "b": "Waterloo",
+    "w": 8
+   },
+   {
+    "a": "London",
+    "b": "Waterloo",
+    "w": 8
+   },
+   {
+    "a": "London",
+    "b": "Somme",
+    "w": 8
+   },
+   {
+    "a": "London",
+    "b": "Royal",
+    "w": 7
+   },
+   {
+    "a": "Henry",
+    "b": "Wellington",
+    "w": 6
+   },
+   {
+    "a": "Somme",
+    "b": "Wellington",
+    "w": 5
+   },
+   {
+    "a": "Duke",
+    "b": "Henry",
+    "w": 5
+   },
+   {
+    "a": "Agincourt",
+    "b": "Napoleon",
+    "w": 5
+   },
+   {
+    "a": "Duke",
+    "b": "Napoleon",
+    "w": 5
+   },
+   {
+    "a": "Royal",
+    "b": "Wellington",
+    "w": 5
+   },
+   {
+    "a": "France",
+    "b": "Somme",
+    "w": 5
+   },
+   {
+    "a": "Kitchener",
+    "b": "London",
+    "w": 5
+   },
+   {
+    "a": "France",
+    "b": "Waterloo",
+    "w": 5
+   },
+   {
+    "a": "Henry",
+    "b": "Somme",
+    "w": 4
+   },
+   {
+    "a": "Agincourt",
+    "b": "Duke",
+    "w": 4
+   },
+   {
+    "a": "France",
+    "b": "Napoleon",
+    "w": 4
+   },
+   {
+    "a": "Duke",
+    "b": "Royal",
+    "w": 4
+   },
+   {
+    "a": "Royal",
+    "b": "Somme",
+    "w": 4
+   },
+   {
+    "a": "Caesar",
+    "b": "Waterloo",
+    "w": 3
+   },
+   {
+    "a": "France",
+    "b": "Henry",
+    "w": 3
+   },
+   {
+    "a": "Agincourt",
+    "b": "London",
+    "w": 3
+   },
+   {
+    "a": "Agincourt",
+    "b": "France",
+    "w": 3
+   },
+   {
+    "a": "Agincourt",
+    "b": "Kitchener",
+    "w": 3
+   },
+   {
+    "a": "France",
+    "b": "Wellington",
+    "w": 3
+   },
+   {
+    "a": "France",
+    "b": "Kitchener",
+    "w": 3
+   },
+   {
+    "a": "Napoleon",
+    "b": "Somme",
+    "w": 3
+   },
+   {
+    "a": "Kitchener",
+    "b": "Waterloo",
+    "w": 3
+   },
+   {
+    "a": "Duke",
+    "b": "Somme",
+    "w": 3
+   }
+  ],
+  "slices": 10,
+  "method": "The most-named proper nouns in HathiTrust's per-page word counts (can include places). Two are linked when named on the same page 3+ times. Columns are tenths of the book."
+ }
+}

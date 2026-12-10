@@ -1,0 +1,786 @@
+{
+ "slug": "the-journalist-and-the-murderer",
+ "source": {
+  "name": "HathiTrust",
+  "id": "mdp.39015017740039",
+  "title": "The journalist and the murderer /",
+  "url": "https://babel.hathitrust.org/cgi/pt?id=mdp.39015017740039",
+  "edition": "1990"
+ },
+ "method": "word-counts",
+ "auto": true,
+ "role": "page",
+ "label": null,
+ "words": 48690,
+ "sentences": 2401,
+ "pages": 170,
+ "hours_silent": 3.2,
+ "hours_aloud": 5.4,
+ "difficulty": {
+  "fk_grade": 9.6,
+  "words_per_sentence": 20.3,
+  "median_sentence": null,
+  "long_sentence_share": null,
+  "syllables_per_word": 1.46
+ },
+ "dialogue_share": null,
+ "generated": "2026-12-10",
+ "vocabulary": {
+  "unique_words": 5978,
+  "ttr_1000": 0.416,
+  "rare_share": 0.0359,
+  "distinctive": [
+   {
+    "w": "crabmeat",
+    "n": 10
+   },
+   {
+    "w": "untruth",
+    "n": 16
+   },
+   {
+    "w": "nonfiction",
+    "n": 19
+   },
+   {
+    "w": "jurors",
+    "n": 27
+   },
+   {
+    "w": "narcissism",
+    "n": 10
+   },
+   {
+    "w": "journalistic",
+    "n": 16
+   },
+   {
+    "w": "libel",
+    "n": 13
+   },
+   {
+    "w": "pathological",
+    "n": 13
+   },
+   {
+    "w": "transcripts",
+    "n": 12
+   },
+   {
+    "w": "transcript",
+    "n": 22
+   },
+   {
+    "w": "plaintiff",
+    "n": 14
+   },
+   {
+    "w": "excerpts",
+    "n": 9
+   },
+   {
+    "w": "recorder",
+    "n": 15
+   },
+   {
+    "w": "lawsuit",
+    "n": 35
+   },
+   {
+    "w": "evidently",
+    "n": 11
+   },
+   {
+    "w": "courtroom",
+    "n": 10
+   },
+   {
+    "w": "journalist",
+    "n": 60
+   },
+   {
+    "w": "novelist",
+    "n": 10
+   },
+   {
+    "w": "murderer",
+    "n": 14
+   },
+   {
+    "w": "journalists",
+    "n": 33
+   },
+   {
+    "w": "writer",
+    "n": 82
+   },
+   {
+    "w": "testified",
+    "n": 11
+   },
+   {
+    "w": "trial",
+    "n": 121
+   },
+   {
+    "w": "murders",
+    "n": 18
+   }
+  ],
+  "words_to_know": [
+   {
+    "w": "nonfiction",
+    "n": 19
+   },
+   {
+    "w": "untruth",
+    "n": 16
+   },
+   {
+    "w": "journalistic",
+    "n": 16
+   },
+   {
+    "w": "narcissism",
+    "n": 10
+   },
+   {
+    "w": "psychiatrists",
+    "n": 6
+   },
+   {
+    "w": "juror",
+    "n": 6
+   },
+   {
+    "w": "verbatim",
+    "n": 5
+   },
+   {
+    "w": "juries",
+    "n": 5
+   },
+   {
+    "w": "intruders",
+    "n": 5
+   },
+   {
+    "w": "handcuffs",
+    "n": 5
+   },
+   {
+    "w": "actuality",
+    "n": 5
+   },
+   {
+    "w": "uninteresting",
+    "n": 4
+   },
+   {
+    "w": "testifying",
+    "n": 4
+   },
+   {
+    "w": "sociopathic",
+    "n": 4
+   },
+   {
+    "w": "retraction",
+    "n": 4
+   },
+   {
+    "w": "quotations",
+    "n": 4
+   },
+   {
+    "w": "narcissistic",
+    "n": 4
+   },
+   {
+    "w": "narcissist",
+    "n": 4
+   },
+   {
+    "w": "latent",
+    "n": 4
+   },
+   {
+    "w": "bluntly",
+    "n": 4
+   },
+   {
+    "w": "truthfully",
+    "n": 3
+   },
+   {
+    "w": "stubbornly",
+    "n": 3
+   },
+   {
+    "w": "stepfather",
+    "n": 3
+   },
+   {
+    "w": "repudiate",
+    "n": 3
+   },
+   {
+    "w": "relentlessly",
+    "n": 3
+   },
+   {
+    "w": "psychopathic",
+    "n": 3
+   },
+   {
+    "w": "psychoanalysis",
+    "n": 3
+   },
+   {
+    "w": "preternatural",
+    "n": 3
+   },
+   {
+    "w": "peruse",
+    "n": 3
+   },
+   {
+    "w": "mistrial",
+    "n": 3
+   }
+  ]
+ },
+ "arc": {
+  "points": [
+   -0.827,
+   -0.708,
+   -0.483,
+   -0.319,
+   -0.159,
+   0.157,
+   0.394,
+   0.286,
+   0.252,
+   0.219,
+   0.094,
+   -0.178,
+   -0.434,
+   -0.814,
+   -1.165,
+   -1.405,
+   -1.274,
+   -1.226,
+   -1.134,
+   -1.034,
+   -0.858,
+   -0.595,
+   -0.145,
+   0.285,
+   0.629,
+   0.727,
+   0.974,
+   1.284,
+   1.623,
+   1.953,
+   2.114,
+   2.131,
+   2.128,
+   2.111,
+   2.181,
+   2.069,
+   1.799,
+   1.508,
+   1.115,
+   0.822,
+   0.486,
+   0.16,
+   -0.186,
+   -0.597,
+   -0.886,
+   -1.022,
+   -0.987,
+   -0.966,
+   -0.986,
+   -0.863,
+   -0.715,
+   -0.375,
+   0.03,
+   0.379,
+   0.552,
+   0.404,
+   0.4,
+   0.408,
+   0.476,
+   0.565,
+   0.415,
+   0.264,
+   0.173,
+   0.156,
+   0.404,
+   0.649,
+   0.812,
+   0.833,
+   0.678,
+   0.628,
+   0.429,
+   0.16,
+   -0.105,
+   -0.53,
+   -1.075,
+   -1.377,
+   -1.708,
+   -1.794,
+   -1.805,
+   -1.621,
+   -1.41,
+   -1.098,
+   -0.636,
+   -0.054,
+   0.245,
+   0.579,
+   0.801,
+   0.878,
+   0.852,
+   0.781,
+   0.528,
+   0.202,
+   -0.2,
+   -0.459,
+   -0.672,
+   -0.986,
+   -1.141,
+   -1.295,
+   -1.429,
+   -1.443
+  ],
+  "chapter_marks": [],
+  "method": "VADER word sentiment on each page's word counts (no text), 100 equal slices, smoothed, z-scored"
+ },
+ "cast": {
+  "nodes": [
+   {
+    "id": "MacDonald",
+    "mentions": 376,
+    "first_chapter": 1,
+    "by_chapter": [
+     22,
+     62,
+     44,
+     30,
+     48,
+     32,
+     24,
+     59,
+     45,
+     10
+    ]
+   },
+   {
+    "id": "McGinniss",
+    "mentions": 368,
+    "first_chapter": 1,
+    "by_chapter": [
+     55,
+     61,
+     43,
+     31,
+     29,
+     35,
+     35,
+     30,
+     35,
+     14
+    ]
+   },
+   {
+    "id": "Bostwick",
+    "mentions": 91,
+    "first_chapter": 1,
+    "by_chapter": [
+     4,
+     0,
+     20,
+     30,
+     10,
+     3,
+     8,
+     6,
+     2,
+     8
+    ]
+   },
+   {
+    "id": "Jeff",
+    "mentions": 70,
+    "first_chapter": 2,
+    "by_chapter": [
+     0,
+     3,
+     4,
+     0,
+     9,
+     0,
+     1,
+     6,
+     47,
+     0
+    ]
+   },
+   {
+    "id": "Joe",
+    "mentions": 66,
+    "first_chapter": 1,
+    "by_chapter": [
+     10,
+     3,
+     0,
+     0,
+     4,
+     17,
+     4,
+     3,
+     23,
+     2
+    ]
+   },
+   {
+    "id": "Kornstein",
+    "mentions": 55,
+    "first_chapter": 1,
+    "by_chapter": [
+     4,
+     1,
+     12,
+     10,
+     4,
+     4,
+     12,
+     2,
+     4,
+     2
+    ]
+   },
+   {
+    "id": "Wambaugh",
+    "mentions": 43,
+    "first_chapter": 1,
+    "by_chapter": [
+     1,
+     11,
+     2,
+     12,
+     2,
+     1,
+     9,
+     1,
+     1,
+     3
+    ]
+   },
+   {
+    "id": "Keeler",
+    "mentions": 41,
+    "first_chapter": 1,
+    "by_chapter": [
+     1,
+     6,
+     9,
+     0,
+     0,
+     12,
+     10,
+     0,
+     3,
+     0
+    ]
+   },
+   {
+    "id": "Elliot",
+    "mentions": 35,
+    "first_chapter": 5,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     0,
+     5,
+     25,
+     0,
+     0,
+     1,
+     4
+    ]
+   },
+   {
+    "id": "Jeffrey",
+    "mentions": 31,
+    "first_chapter": 1,
+    "by_chapter": [
+     3,
+     5,
+     1,
+     0,
+     5,
+     10,
+     0,
+     0,
+     2,
+     5
+    ]
+   },
+   {
+    "id": "Malley",
+    "mentions": 26,
+    "first_chapter": 1,
+    "by_chapter": [
+     1,
+     6,
+     0,
+     0,
+     2,
+     0,
+     0,
+     2,
+     15,
+     0
+    ]
+   },
+   {
+    "id": "Segal",
+    "mentions": 26,
+    "first_chapter": 2,
+    "by_chapter": [
+     0,
+     14,
+     1,
+     0,
+     0,
+     0,
+     0,
+     9,
+     0,
+     2
+    ]
+   }
+  ],
+  "edges": [
+   {
+    "a": "MacDonald",
+    "b": "McGinniss",
+    "w": 105
+   },
+   {
+    "a": "Bostwick",
+    "b": "McGinniss",
+    "w": 39
+   },
+   {
+    "a": "Bostwick",
+    "b": "MacDonald",
+    "w": 36
+   },
+   {
+    "a": "Joe",
+    "b": "McGinniss",
+    "w": 29
+   },
+   {
+    "a": "Joe",
+    "b": "MacDonald",
+    "w": 27
+   },
+   {
+    "a": "Kornstein",
+    "b": "MacDonald",
+    "w": 25
+   },
+   {
+    "a": "Kornstein",
+    "b": "McGinniss",
+    "w": 25
+   },
+   {
+    "a": "Jeff",
+    "b": "McGinniss",
+    "w": 20
+   },
+   {
+    "a": "Jeff",
+    "b": "MacDonald",
+    "w": 18
+   },
+   {
+    "a": "Jeffrey",
+    "b": "McGinniss",
+    "w": 17
+   },
+   {
+    "a": "Bostwick",
+    "b": "Kornstein",
+    "w": 17
+   },
+   {
+    "a": "Jeffrey",
+    "b": "MacDonald",
+    "w": 16
+   },
+   {
+    "a": "Keeler",
+    "b": "McGinniss",
+    "w": 16
+   },
+   {
+    "a": "McGinniss",
+    "b": "Wambaugh",
+    "w": 16
+   },
+   {
+    "a": "Keeler",
+    "b": "MacDonald",
+    "w": 15
+   },
+   {
+    "a": "Malley",
+    "b": "McGinniss",
+    "w": 14
+   },
+   {
+    "a": "MacDonald",
+    "b": "Wambaugh",
+    "w": 14
+   },
+   {
+    "a": "MacDonald",
+    "b": "Segal",
+    "w": 14
+   },
+   {
+    "a": "McGinniss",
+    "b": "Segal",
+    "w": 13
+   },
+   {
+    "a": "MacDonald",
+    "b": "Malley",
+    "w": 12
+   },
+   {
+    "a": "Kornstein",
+    "b": "Wambaugh",
+    "w": 11
+   },
+   {
+    "a": "Jeff",
+    "b": "Joe",
+    "w": 10
+   },
+   {
+    "a": "Jeff",
+    "b": "Malley",
+    "w": 9
+   },
+   {
+    "a": "Joe",
+    "b": "Keeler",
+    "w": 8
+   },
+   {
+    "a": "Bostwick",
+    "b": "Wambaugh",
+    "w": 8
+   },
+   {
+    "a": "Elliot",
+    "b": "MacDonald",
+    "w": 8
+   },
+   {
+    "a": "Jeffrey",
+    "b": "Joe",
+    "w": 7
+   },
+   {
+    "a": "Joe",
+    "b": "Malley",
+    "w": 7
+   },
+   {
+    "a": "Elliot",
+    "b": "McGinniss",
+    "w": 7
+   },
+   {
+    "a": "Elliot",
+    "b": "Kornstein",
+    "w": 6
+   },
+   {
+    "a": "Jeffrey",
+    "b": "Keeler",
+    "w": 5
+   },
+   {
+    "a": "Joe",
+    "b": "Kornstein",
+    "w": 5
+   },
+   {
+    "a": "Bostwick",
+    "b": "Joe",
+    "w": 5
+   },
+   {
+    "a": "Jeffrey",
+    "b": "Kornstein",
+    "w": 4
+   },
+   {
+    "a": "Jeff",
+    "b": "Keeler",
+    "w": 4
+   },
+   {
+    "a": "Bostwick",
+    "b": "Jeff",
+    "w": 4
+   },
+   {
+    "a": "Bostwick",
+    "b": "Elliot",
+    "w": 4
+   },
+   {
+    "a": "Elliot",
+    "b": "Joe",
+    "w": 4
+   },
+   {
+    "a": "Joe",
+    "b": "Wambaugh",
+    "w": 3
+   },
+   {
+    "a": "Malley",
+    "b": "Segal",
+    "w": 3
+   },
+   {
+    "a": "Bostwick",
+    "b": "Jeffrey",
+    "w": 3
+   },
+   {
+    "a": "Elliot",
+    "b": "Jeffrey",
+    "w": 3
+   },
+   {
+    "a": "Bostwick",
+    "b": "Malley",
+    "w": 3
+   }
+  ],
+  "slices": 10,
+  "method": "The most-named proper nouns in HathiTrust's per-page word counts (can include places). Two are linked when named on the same page 3+ times. Columns are tenths of the book."
+ }
+}

@@ -1,0 +1,846 @@
+{
+ "slug": "a-gathering-of-days",
+ "source": {
+  "name": "HathiTrust",
+  "id": "mdp.39015005746436",
+  "title": "A gathering of days : a New England girl's journal, 1830-32 : a novel /",
+  "url": "https://babel.hathitrust.org/cgi/pt?id=mdp.39015005746436",
+  "edition": "1979"
+ },
+ "method": "word-counts",
+ "auto": true,
+ "role": "page",
+ "label": null,
+ "words": 30457,
+ "sentences": 2105,
+ "pages": 167,
+ "hours_silent": 2.0,
+ "hours_aloud": 3.4,
+ "difficulty": {
+  "fk_grade": 5.5,
+  "words_per_sentence": 14.5,
+  "median_sentence": null,
+  "long_sentence_share": null,
+  "syllables_per_word": 1.31
+ },
+ "dialogue_share": null,
+ "generated": "2026-12-10",
+ "vocabulary": {
+  "unique_words": 4457,
+  "ttr_1000": 0.463,
+  "rare_share": 0.0296,
+  "distinctive": [
+   {
+    "w": "cyder",
+    "n": 8
+   },
+   {
+    "w": "quilt",
+    "n": 23
+   },
+   {
+    "w": "naught",
+    "n": 9
+   },
+   {
+    "w": "scarcely",
+    "n": 11
+   },
+   {
+    "w": "phantom",
+    "n": 20
+   },
+   {
+    "w": "scarce",
+    "n": 9
+   },
+   {
+    "w": "warmth",
+    "n": 8
+   },
+   {
+    "w": "wagon",
+    "n": 10
+   },
+   {
+    "w": "candle",
+    "n": 8
+   },
+   {
+    "w": "wished",
+    "n": 9
+   },
+   {
+    "w": "barn",
+    "n": 8
+   },
+   {
+    "w": "farmer",
+    "n": 11
+   },
+   {
+    "w": "woods",
+    "n": 20
+   },
+   {
+    "w": "stranger",
+    "n": 12
+   },
+   {
+    "w": "ought",
+    "n": 14
+   },
+   {
+    "w": "beside",
+    "n": 9
+   },
+   {
+    "w": "wore",
+    "n": 11
+   },
+   {
+    "w": "gathering",
+    "n": 10
+   },
+   {
+    "w": "slave",
+    "n": 11
+   },
+   {
+    "w": "concerning",
+    "n": 10
+   },
+   {
+    "w": "snow",
+    "n": 21
+   },
+   {
+    "w": "colour",
+    "n": 14
+   },
+   {
+    "w": "yard",
+    "n": 14
+   },
+   {
+    "w": "meal",
+    "n": 11
+   }
+  ],
+  "words_to_know": [
+   {
+    "w": "quilt",
+    "n": 23
+   },
+   {
+    "w": "naught",
+    "n": 9
+   },
+   {
+    "w": "shawl",
+    "n": 6
+   },
+   {
+    "w": "quilting",
+    "n": 5
+   },
+   {
+    "w": "thrashing",
+    "n": 4
+   },
+   {
+    "w": "quilts",
+    "n": 4
+   },
+   {
+    "w": "kettles",
+    "n": 4
+   },
+   {
+    "w": "homeward",
+    "n": 4
+   },
+   {
+    "w": "cruelly",
+    "n": 4
+   },
+   {
+    "w": "wrung",
+    "n": 3
+   },
+   {
+    "w": "thrashed",
+    "n": 3
+   },
+   {
+    "w": "tabby",
+    "n": 3
+   },
+   {
+    "w": "speller",
+    "n": 3
+   },
+   {
+    "w": "sorely",
+    "n": 3
+   },
+   {
+    "w": "shaded",
+    "n": 3
+   },
+   {
+    "w": "remarriage",
+    "n": 3
+   },
+   {
+    "w": "prettily",
+    "n": 3
+   },
+   {
+    "w": "precepts",
+    "n": 3
+   },
+   {
+    "w": "poked",
+    "n": 3
+   },
+   {
+    "w": "plowing",
+    "n": 3
+   },
+   {
+    "w": "penmanship",
+    "n": 3
+   },
+   {
+    "w": "mending",
+    "n": 3
+   },
+   {
+    "w": "imprinted",
+    "n": 3
+   },
+   {
+    "w": "hurried",
+    "n": 3
+   },
+   {
+    "w": "hereabouts",
+    "n": 3
+   },
+   {
+    "w": "hearth",
+    "n": 3
+   },
+   {
+    "w": "headless",
+    "n": 3
+   },
+   {
+    "w": "grandad",
+    "n": 3
+   },
+   {
+    "w": "frock",
+    "n": 3
+   },
+   {
+    "w": "exclaimed",
+    "n": 3
+   }
+  ]
+ },
+ "arc": {
+  "points": [
+   0.826,
+   1.056,
+   1.168,
+   1.231,
+   1.317,
+   1.38,
+   1.318,
+   1.284,
+   1.166,
+   0.843,
+   0.301,
+   -0.23,
+   -0.785,
+   -1.29,
+   -1.617,
+   -1.756,
+   -1.87,
+   -1.826,
+   -1.557,
+   -1.19,
+   -0.717,
+   -0.249,
+   0.074,
+   0.268,
+   0.329,
+   0.486,
+   0.467,
+   0.425,
+   0.272,
+   -0.011,
+   -0.143,
+   -0.202,
+   -0.257,
+   -0.297,
+   -0.507,
+   -0.591,
+   -0.819,
+   -0.752,
+   -0.667,
+   -0.636,
+   -0.652,
+   -0.559,
+   -0.389,
+   -0.121,
+   0.121,
+   0.528,
+   0.665,
+   0.908,
+   1.026,
+   1.2,
+   1.233,
+   1.139,
+   0.926,
+   0.677,
+   0.346,
+   0.171,
+   -0.09,
+   -0.282,
+   -0.491,
+   -0.495,
+   -0.374,
+   -0.157,
+   0.066,
+   0.22,
+   0.344,
+   0.498,
+   0.644,
+   0.711,
+   0.561,
+   0.365,
+   0.159,
+   -0.086,
+   -0.255,
+   -0.526,
+   -0.999,
+   -1.385,
+   -1.572,
+   -1.688,
+   -1.849,
+   -2.061,
+   -2.093,
+   -2.043,
+   -1.849,
+   -1.385,
+   -0.948,
+   -0.706,
+   -0.436,
+   -0.029,
+   0.484,
+   0.76,
+   0.926,
+   1.082,
+   1.238,
+   1.268,
+   1.411,
+   1.519,
+   1.516,
+   1.437,
+   1.497,
+   1.629
+  ],
+  "chapter_marks": [],
+  "method": "VADER word sentiment on each page's word counts (no text), 100 equal slices, smoothed, z-scored"
+ },
+ "cast": {
+  "nodes": [
+   {
+    "id": "Cassie",
+    "mentions": 129,
+    "first_chapter": 1,
+    "by_chapter": [
+     20,
+     20,
+     9,
+     8,
+     12,
+     10,
+     12,
+     21,
+     9,
+     8
+    ]
+   },
+   {
+    "id": "Matty",
+    "mentions": 73,
+    "first_chapter": 1,
+    "by_chapter": [
+     7,
+     5,
+     9,
+     2,
+     10,
+     15,
+     8,
+     3,
+     5,
+     9
+    ]
+   },
+   {
+    "id": "Asa",
+    "mentions": 68,
+    "first_chapter": 1,
+    "by_chapter": [
+     5,
+     23,
+     12,
+     1,
+     7,
+     2,
+     6,
+     2,
+     6,
+     4
+    ]
+   },
+   {
+    "id": "Mammann",
+    "mentions": 59,
+    "first_chapter": 7,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     10,
+     13,
+     20,
+     16
+    ]
+   },
+   {
+    "id": "Shipman",
+    "mentions": 51,
+    "first_chapter": 1,
+    "by_chapter": [
+     9,
+     5,
+     5,
+     5,
+     6,
+     7,
+     3,
+     6,
+     0,
+     5
+    ]
+   },
+   {
+    "id": "Sophy",
+    "mentions": 39,
+    "first_chapter": 1,
+    "by_chapter": [
+     6,
+     6,
+     1,
+     3,
+     3,
+     1,
+     8,
+     4,
+     5,
+     2
+    ]
+   },
+   {
+    "id": "Boston",
+    "mentions": 38,
+    "first_chapter": 1,
+    "by_chapter": [
+     2,
+     0,
+     5,
+     2,
+     5,
+     7,
+     4,
+     6,
+     3,
+     4
+    ]
+   },
+   {
+    "id": "Holt",
+    "mentions": 35,
+    "first_chapter": 1,
+    "by_chapter": [
+     4,
+     5,
+     7,
+     10,
+     2,
+     1,
+     2,
+     0,
+     2,
+     2
+    ]
+   },
+   {
+    "id": "Lucy",
+    "mentions": 31,
+    "first_chapter": 1,
+    "by_chapter": [
+     3,
+     5,
+     1,
+     1,
+     2,
+     2,
+     4,
+     1,
+     7,
+     5
+    ]
+   },
+   {
+    "id": "Catherine",
+    "mentions": 30,
+    "first_chapter": 1,
+    "by_chapter": [
+     5,
+     3,
+     1,
+     0,
+     1,
+     7,
+     3,
+     3,
+     0,
+     7
+    ]
+   },
+   {
+    "id": "Jack",
+    "mentions": 26,
+    "first_chapter": 1,
+    "by_chapter": [
+     9,
+     0,
+     2,
+     2,
+     2,
+     4,
+     2,
+     1,
+     4,
+     0
+    ]
+   },
+   {
+    "id": "Daniel",
+    "mentions": 25,
+    "first_chapter": 5,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     0,
+     2,
+     6,
+     10,
+     3,
+     4,
+     0
+    ]
+   }
+  ],
+  "edges": [
+   {
+    "a": "Asa",
+    "b": "Cassie",
+    "w": 28
+   },
+   {
+    "a": "Cassie",
+    "b": "Matty",
+    "w": 24
+   },
+   {
+    "a": "Cassie",
+    "b": "Shipman",
+    "w": 22
+   },
+   {
+    "a": "Matty",
+    "b": "Shipman",
+    "w": 19
+   },
+   {
+    "a": "Cassie",
+    "b": "Sophy",
+    "w": 18
+   },
+   {
+    "a": "Boston",
+    "b": "Cassie",
+    "w": 17
+   },
+   {
+    "a": "Cassie",
+    "b": "Mammann",
+    "w": 17
+   },
+   {
+    "a": "Cassie",
+    "b": "Holt",
+    "w": 15
+   },
+   {
+    "a": "Boston",
+    "b": "Matty",
+    "w": 15
+   },
+   {
+    "a": "Asa",
+    "b": "Matty",
+    "w": 14
+   },
+   {
+    "a": "Mammann",
+    "b": "Matty",
+    "w": 13
+   },
+   {
+    "a": "Cassie",
+    "b": "Catherine",
+    "w": 11
+   },
+   {
+    "a": "Asa",
+    "b": "Shipman",
+    "w": 11
+   },
+   {
+    "a": "Asa",
+    "b": "Sophy",
+    "w": 11
+   },
+   {
+    "a": "Cassie",
+    "b": "Lucy",
+    "w": 11
+   },
+   {
+    "a": "Daniel",
+    "b": "Matty",
+    "w": 11
+   },
+   {
+    "a": "Asa",
+    "b": "Boston",
+    "w": 10
+   },
+   {
+    "a": "Holt",
+    "b": "Matty",
+    "w": 9
+   },
+   {
+    "a": "Holt",
+    "b": "Shipman",
+    "w": 9
+   },
+   {
+    "a": "Boston",
+    "b": "Shipman",
+    "w": 9
+   },
+   {
+    "a": "Catherine",
+    "b": "Matty",
+    "w": 9
+   },
+   {
+    "a": "Asa",
+    "b": "Mammann",
+    "w": 9
+   },
+   {
+    "a": "Asa",
+    "b": "Catherine",
+    "w": 8
+   },
+   {
+    "a": "Boston",
+    "b": "Catherine",
+    "w": 8
+   },
+   {
+    "a": "Lucy",
+    "b": "Matty",
+    "w": 8
+   },
+   {
+    "a": "Lucy",
+    "b": "Shipman",
+    "w": 8
+   },
+   {
+    "a": "Asa",
+    "b": "Holt",
+    "w": 8
+   },
+   {
+    "a": "Matty",
+    "b": "Sophy",
+    "w": 8
+   },
+   {
+    "a": "Shipman",
+    "b": "Sophy",
+    "w": 8
+   },
+   {
+    "a": "Cassie",
+    "b": "Daniel",
+    "w": 8
+   },
+   {
+    "a": "Mammann",
+    "b": "Shipman",
+    "w": 8
+   },
+   {
+    "a": "Boston",
+    "b": "Mammann",
+    "w": 8
+   },
+   {
+    "a": "Holt",
+    "b": "Lucy",
+    "w": 7
+   },
+   {
+    "a": "Catherine",
+    "b": "Shipman",
+    "w": 7
+   },
+   {
+    "a": "Daniel",
+    "b": "Mammann",
+    "w": 7
+   },
+   {
+    "a": "Mammann",
+    "b": "Sophy",
+    "w": 7
+   },
+   {
+    "a": "Boston",
+    "b": "Daniel",
+    "w": 6
+   },
+   {
+    "a": "Asa",
+    "b": "Daniel",
+    "w": 6
+   },
+   {
+    "a": "Catherine",
+    "b": "Mammann",
+    "w": 6
+   },
+   {
+    "a": "Lucy",
+    "b": "Mammann",
+    "w": 6
+   },
+   {
+    "a": "Cassie",
+    "b": "Jack",
+    "w": 5
+   },
+   {
+    "a": "Jack",
+    "b": "Matty",
+    "w": 4
+   },
+   {
+    "a": "Jack",
+    "b": "Shipman",
+    "w": 4
+   },
+   {
+    "a": "Holt",
+    "b": "Jack",
+    "w": 4
+   },
+   {
+    "a": "Boston",
+    "b": "Holt",
+    "w": 4
+   },
+   {
+    "a": "Holt",
+    "b": "Sophy",
+    "w": 4
+   },
+   {
+    "a": "Daniel",
+    "b": "Shipman",
+    "w": 4
+   },
+   {
+    "a": "Holt",
+    "b": "Mammann",
+    "w": 4
+   },
+   {
+    "a": "Jack",
+    "b": "Mammann",
+    "w": 4
+   },
+   {
+    "a": "Asa",
+    "b": "Lucy",
+    "w": 3
+   },
+   {
+    "a": "Lucy",
+    "b": "Sophy",
+    "w": 3
+   },
+   {
+    "a": "Catherine",
+    "b": "Holt",
+    "w": 3
+   },
+   {
+    "a": "Daniel",
+    "b": "Jack",
+    "w": 3
+   },
+   {
+    "a": "Boston",
+    "b": "Lucy",
+    "w": 3
+   },
+   {
+    "a": "Catherine",
+    "b": "Daniel",
+    "w": 3
+   }
+  ],
+  "slices": 10,
+  "method": "The most-named proper nouns in HathiTrust's per-page word counts (can include places). Two are linked when named on the same page 3+ times. Columns are tenths of the book."
+ }
+}

@@ -1,0 +1,595 @@
+{
+ "slug": "the-bfg",
+ "source": {
+  "name": "HathiTrust",
+  "id": "pst.000033364728",
+  "title": "The BFG /",
+  "url": "https://babel.hathitrust.org/cgi/pt?id=pst.000033364728",
+  "edition": "1982"
+ },
+ "method": "word-counts",
+ "auto": true,
+ "role": "page",
+ "label": null,
+ "words": 38706,
+ "sentences": 4055,
+ "pages": 210,
+ "hours_silent": 2.6,
+ "hours_aloud": 4.3,
+ "difficulty": {
+  "fk_grade": 3.6,
+  "words_per_sentence": 9.5,
+  "median_sentence": null,
+  "long_sentence_share": null,
+  "syllables_per_word": 1.31
+ },
+ "dialogue_share": null,
+ "generated": "2026-12-10",
+ "vocabulary": {
+  "unique_words": 4067,
+  "ttr_1000": 0.375,
+  "rare_share": 0.0374,
+  "distinctive": [
+   {
+    "w": "footmen",
+    "n": 14
+   },
+   {
+    "w": "nightie",
+    "n": 9
+   },
+   {
+    "w": "guzzle",
+    "n": 9
+   },
+   {
+    "w": "guzzling",
+    "n": 19
+   },
+   {
+    "w": "galloping",
+    "n": 36
+   },
+   {
+    "w": "brutes",
+    "n": 10
+   },
+   {
+    "w": "whispered",
+    "n": 65
+   },
+   {
+    "w": "sill",
+    "n": 14
+   },
+   {
+    "w": "crouched",
+    "n": 8
+   },
+   {
+    "w": "gobble",
+    "n": 8
+   },
+   {
+    "w": "cried",
+    "n": 126
+   },
+   {
+    "w": "shouted",
+    "n": 39
+   },
+   {
+    "w": "giants",
+    "n": 131
+   },
+   {
+    "w": "trumpet",
+    "n": 20
+   },
+   {
+    "w": "suitcase",
+    "n": 18
+   },
+   {
+    "w": "beans",
+    "n": 70
+   },
+   {
+    "w": "jars",
+    "n": 12
+   },
+   {
+    "w": "viper",
+    "n": 8
+   },
+   {
+    "w": "stared",
+    "n": 15
+   },
+   {
+    "w": "curtains",
+    "n": 16
+   },
+   {
+    "w": "cloak",
+    "n": 13
+   },
+   {
+    "w": "tummy",
+    "n": 9
+   },
+   {
+    "w": "cave",
+    "n": 51
+   },
+   {
+    "w": "maid",
+    "n": 22
+   }
+  ],
+  "words_to_know": [
+   {
+    "w": "galloping",
+    "n": 36
+   },
+   {
+    "w": "guzzling",
+    "n": 19
+   },
+   {
+    "w": "footmen",
+    "n": 14
+   },
+   {
+    "w": "brutes",
+    "n": 10
+   },
+   {
+    "w": "nightie",
+    "n": 9
+   },
+   {
+    "w": "guzzle",
+    "n": 9
+   },
+   {
+    "w": "gobble",
+    "n": 8
+   },
+   {
+    "w": "crouched",
+    "n": 8
+   },
+   {
+    "w": "waistcoat",
+    "n": 7
+   },
+   {
+    "w": "thrashing",
+    "n": 7
+   },
+   {
+    "w": "snoring",
+    "n": 7
+   },
+   {
+    "w": "roared",
+    "n": 7
+   },
+   {
+    "w": "gallop",
+    "n": 7
+   },
+   {
+    "w": "brooch",
+    "n": 7
+   },
+   {
+    "w": "boomed",
+    "n": 7
+   },
+   {
+    "w": "bellowed",
+    "n": 7
+   },
+   {
+    "w": "witching",
+    "n": 6
+   },
+   {
+    "w": "wasteland",
+    "n": 6
+   },
+   {
+    "w": "peering",
+    "n": 6
+   },
+   {
+    "w": "jeeps",
+    "n": 6
+   },
+   {
+    "w": "crouching",
+    "n": 6
+   },
+   {
+    "w": "trussed",
+    "n": 5
+   },
+   {
+    "w": "trembling",
+    "n": 5
+   },
+   {
+    "w": "strode",
+    "n": 5
+   },
+   {
+    "w": "snitching",
+    "n": 5
+   },
+   {
+    "w": "lumps",
+    "n": 5
+   },
+   {
+    "w": "hurried",
+    "n": 5
+   },
+   {
+    "w": "horrid",
+    "n": 5
+   },
+   {
+    "w": "fearsome",
+    "n": 5
+   },
+   {
+    "w": "crunching",
+    "n": 5
+   }
+  ]
+ },
+ "arc": {
+  "points": [
+   0.145,
+   0.141,
+   0.181,
+   0.238,
+   0.253,
+   0.291,
+   0.321,
+   0.296,
+   0.404,
+   0.519,
+   0.618,
+   0.692,
+   0.731,
+   0.803,
+   0.845,
+   0.96,
+   1.106,
+   1.08,
+   0.931,
+   0.8,
+   0.557,
+   0.314,
+   0.094,
+   -0.142,
+   -0.396,
+   -0.687,
+   -0.939,
+   -1.116,
+   -1.302,
+   -1.355,
+   -1.382,
+   -1.545,
+   -1.746,
+   -1.963,
+   -2.096,
+   -2.265,
+   -2.373,
+   -2.354,
+   -2.325,
+   -2.277,
+   -2.032,
+   -1.657,
+   -1.263,
+   -0.845,
+   -0.288,
+   0.186,
+   0.417,
+   0.58,
+   0.718,
+   0.788,
+   0.771,
+   0.781,
+   0.715,
+   0.614,
+   0.596,
+   0.79,
+   1.055,
+   1.261,
+   1.401,
+   1.522,
+   1.545,
+   1.535,
+   1.436,
+   1.299,
+   0.999,
+   0.605,
+   0.257,
+   -0.009,
+   -0.236,
+   -0.36,
+   -0.414,
+   -0.402,
+   -0.349,
+   -0.164,
+   0.073,
+   0.281,
+   0.428,
+   0.483,
+   0.454,
+   0.379,
+   0.306,
+   0.164,
+   -0.111,
+   -0.403,
+   -0.611,
+   -0.804,
+   -0.848,
+   -0.804,
+   -0.744,
+   -0.682,
+   -0.646,
+   -0.409,
+   -0.099,
+   0.167,
+   0.488,
+   0.739,
+   0.835,
+   0.966,
+   1.104,
+   1.384
+  ],
+  "chapter_marks": [],
+  "method": "VADER word sentiment on each page's word counts (no text), 100 equal slices, smoothed, z-scored"
+ },
+ "cast": {
+  "nodes": [
+   {
+    "id": "Sophie",
+    "mentions": 582,
+    "first_chapter": 1,
+    "by_chapter": [
+     62,
+     84,
+     72,
+     59,
+     67,
+     75,
+     67,
+     47,
+     28,
+     21
+    ]
+   },
+   {
+    "id": "Fleshlumpeater",
+    "mentions": 51,
+    "first_chapter": 1,
+    "by_chapter": [
+     2,
+     0,
+     0,
+     7,
+     13,
+     6,
+     1,
+     0,
+     2,
+     20
+    ]
+   },
+   {
+    "id": "Bloodbottler",
+    "mentions": 36,
+    "first_chapter": 1,
+    "by_chapter": [
+     1,
+     0,
+     29,
+     3,
+     1,
+     1,
+     0,
+     0,
+     0,
+     1
+    ]
+   },
+   {
+    "id": "Tibbs",
+    "mentions": 27,
+    "first_chapter": 8,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     14,
+     13,
+     0
+    ]
+   },
+   {
+    "id": "Majesty",
+    "mentions": 25,
+    "first_chapter": 8,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     16,
+     8,
+     1
+    ]
+   },
+   {
+    "id": "England",
+    "mentions": 24,
+    "first_chapter": 1,
+    "by_chapter": [
+     4,
+     1,
+     2,
+     0,
+     0,
+     9,
+     1,
+     1,
+     2,
+     4
+    ]
+   },
+   {
+    "id": "Mary",
+    "mentions": 21,
+    "first_chapter": 8,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     21,
+     0,
+     0
+    ]
+   },
+   {
+    "id": "Majester",
+    "mentions": 19,
+    "first_chapter": 7,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     1,
+     5,
+     10,
+     3
+    ]
+   },
+   {
+    "id": "Jack",
+    "mentions": 18,
+    "first_chapter": 5,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     0,
+     18,
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   }
+  ],
+  "edges": [
+   {
+    "a": "Fleshlumpeater",
+    "b": "Sophie",
+    "w": 18
+   },
+   {
+    "a": "England",
+    "b": "Sophie",
+    "w": 13
+   },
+   {
+    "a": "Majesty",
+    "b": "Sophie",
+    "w": 12
+   },
+   {
+    "a": "Bloodbottler",
+    "b": "Sophie",
+    "w": 10
+   },
+   {
+    "a": "Majester",
+    "b": "Sophie",
+    "w": 10
+   },
+   {
+    "a": "Mary",
+    "b": "Sophie",
+    "w": 9
+   },
+   {
+    "a": "Bloodbottler",
+    "b": "Fleshlumpeater",
+    "w": 6
+   },
+   {
+    "a": "Majester",
+    "b": "Majesty",
+    "w": 6
+   },
+   {
+    "a": "Sophie",
+    "b": "Tibbs",
+    "w": 5
+   },
+   {
+    "a": "England",
+    "b": "Fleshlumpeater",
+    "w": 3
+   },
+   {
+    "a": "Bloodbottler",
+    "b": "England",
+    "w": 3
+   },
+   {
+    "a": "Fleshlumpeater",
+    "b": "Jack",
+    "w": 3
+   },
+   {
+    "a": "Majesty",
+    "b": "Mary",
+    "w": 3
+   },
+   {
+    "a": "Majester",
+    "b": "Mary",
+    "w": 3
+   },
+   {
+    "a": "Majester",
+    "b": "Tibbs",
+    "w": 3
+   }
+  ],
+  "slices": 10,
+  "method": "The most-named proper nouns in HathiTrust's per-page word counts (can include places). Two are linked when named on the same page 3+ times. Columns are tenths of the book."
+ }
+}

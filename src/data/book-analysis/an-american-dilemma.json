@@ -1,0 +1,901 @@
+{
+ "slug": "an-american-dilemma",
+ "source": {
+  "name": "HathiTrust",
+  "id": "mdp.39015000685217",
+  "title": "An American dilemma ; the Negro problem and modern democracy /",
+  "url": "https://babel.hathitrust.org/cgi/pt?id=mdp.39015000685217",
+  "edition": "1944"
+ },
+ "method": "word-counts",
+ "auto": true,
+ "role": "page",
+ "label": null,
+ "words": 723841,
+ "sentences": 33252,
+ "pages": 1578,
+ "hours_silent": 48.3,
+ "hours_aloud": 80.4,
+ "difficulty": {
+  "fk_grade": 12.4,
+  "words_per_sentence": 21.8,
+  "median_sentence": null,
+  "long_sentence_share": null,
+  "syllables_per_word": 1.65
+ },
+ "dialogue_share": null,
+ "generated": "2026-12-10",
+ "vocabulary": {
+  "unique_words": 19059,
+  "ttr_1000": 0.415,
+  "rare_share": 0.0217,
+  "distinctive": [
+   {
+    "w": "equalitarian",
+    "n": 39
+   },
+   {
+    "w": "nonagricultural",
+    "n": 43
+   },
+   {
+    "w": "croppers",
+    "n": 63
+   },
+   {
+    "w": "disfranchise",
+    "n": 17
+   },
+   {
+    "w": "disfranchisement",
+    "n": 68
+   },
+   {
+    "w": "mulattoes",
+    "n": 60
+   },
+   {
+    "w": "peonage",
+    "n": 36
+   },
+   {
+    "w": "disfranchised",
+    "n": 45
+   },
+   {
+    "w": "intermixture",
+    "n": 8
+   },
+   {
+    "w": "exclusionist",
+    "n": 12
+   },
+   {
+    "w": "lynchers",
+    "n": 9
+   },
+   {
+    "w": "discriminations",
+    "n": 43
+   },
+   {
+    "w": "breadwinning",
+    "n": 14
+   },
+   {
+    "w": "emotionalism",
+    "n": 37
+   },
+   {
+    "w": "cumulation",
+    "n": 16
+   },
+   {
+    "w": "passim",
+    "n": 45
+   },
+   {
+    "w": "miscegenation",
+    "n": 83
+   },
+   {
+    "w": "landownership",
+    "n": 14
+   },
+   {
+    "w": "provincialism",
+    "n": 19
+   },
+   {
+    "w": "folkways",
+    "n": 42
+   },
+   {
+    "w": "intermarriage",
+    "n": 99
+   },
+   {
+    "w": "nonvoting",
+    "n": 10
+   },
+   {
+    "w": "mechanization",
+    "n": 71
+   },
+   {
+    "w": "sharecroppers",
+    "n": 42
+   }
+  ],
+  "words_to_know": [
+   {
+    "w": "valuations",
+    "n": 279
+   },
+   {
+    "w": "lynching",
+    "n": 179
+   },
+   {
+    "w": "inferiority",
+    "n": 116
+   },
+   {
+    "w": "thirties",
+    "n": 111
+   },
+   {
+    "w": "unskilled",
+    "n": 107
+   },
+   {
+    "w": "laborers",
+    "n": 100
+   },
+   {
+    "w": "intermarriage",
+    "n": 99
+   },
+   {
+    "w": "miscegenation",
+    "n": 83
+   },
+   {
+    "w": "rationalization",
+    "n": 79
+   },
+   {
+    "w": "mulatto",
+    "n": 71
+   },
+   {
+    "w": "mechanization",
+    "n": 71
+   },
+   {
+    "w": "preachers",
+    "n": 69
+   },
+   {
+    "w": "ordinarily",
+    "n": 66
+   },
+   {
+    "w": "differentials",
+    "n": 62
+   },
+   {
+    "w": "causation",
+    "n": 62
+   },
+   {
+    "w": "tenancy",
+    "n": 59
+   },
+   {
+    "w": "mores",
+    "n": 59
+   },
+   {
+    "w": "lodges",
+    "n": 58
+   },
+   {
+    "w": "footnote",
+    "n": 58
+   },
+   {
+    "w": "nonwhite",
+    "n": 56
+   },
+   {
+    "w": "amalgamation",
+    "n": 55
+   },
+   {
+    "w": "unionism",
+    "n": 49
+   },
+   {
+    "w": "prejudiced",
+    "n": 47
+   },
+   {
+    "w": "planters",
+    "n": 47
+   },
+   {
+    "w": "prejudices",
+    "n": 44
+   },
+   {
+    "w": "sharecroppers",
+    "n": 42
+   },
+   {
+    "w": "opportunistic",
+    "n": 42
+   },
+   {
+    "w": "northward",
+    "n": 42
+   },
+   {
+    "w": "folkways",
+    "n": 42
+   },
+   {
+    "w": "concerted",
+    "n": 41
+   }
+  ]
+ },
+ "arc": {
+  "points": [
+   0.581,
+   0.454,
+   0.453,
+   0.403,
+   0.337,
+   0.138,
+   0.078,
+   0.026,
+   0.064,
+   0.123,
+   0.187,
+   0.213,
+   0.255,
+   0.373,
+   0.526,
+   0.64,
+   0.802,
+   0.928,
+   1.026,
+   1.122,
+   1.133,
+   1.195,
+   1.14,
+   1.025,
+   0.863,
+   0.649,
+   0.46,
+   0.274,
+   0.177,
+   0.106,
+   -0.062,
+   -0.224,
+   -0.416,
+   -0.539,
+   -0.68,
+   -0.895,
+   -1.136,
+   -1.518,
+   -1.847,
+   -2.089,
+   -2.135,
+   -1.984,
+   -1.838,
+   -1.636,
+   -1.392,
+   -1.073,
+   -0.631,
+   -0.189,
+   0.277,
+   0.608,
+   0.759,
+   0.892,
+   1.061,
+   1.3,
+   1.508,
+   1.639,
+   1.745,
+   1.745,
+   1.648,
+   1.621,
+   1.467,
+   1.203,
+   0.854,
+   0.505,
+   0.19,
+   -0.144,
+   -0.331,
+   -0.327,
+   -0.403,
+   -0.303,
+   -0.223,
+   -0.082,
+   0.013,
+   0.082,
+   0.181,
+   0.218,
+   0.151,
+   0.16,
+   0.207,
+   0.383,
+   0.439,
+   0.536,
+   0.619,
+   0.574,
+   0.467,
+   0.382,
+   0.254,
+   -0.037,
+   -0.372,
+   -0.615,
+   -0.936,
+   -1.281,
+   -1.421,
+   -1.503,
+   -1.633,
+   -1.803,
+   -1.835,
+   -1.897,
+   -1.999,
+   -2.007
+  ],
+  "chapter_marks": [],
+  "method": "VADER word sentiment on each page's word counts (no text), 100 equal slices, smoothed, z-scored"
+ },
+ "cast": {
+  "nodes": [
+   {
+    "id": "Negro",
+    "mentions": 10539,
+    "first_chapter": 1,
+    "by_chapter": [
+     894,
+     728,
+     1128,
+     743,
+     905,
+     1504,
+     1315,
+     906,
+     838,
+     1578
+    ]
+   },
+   {
+    "id": "South",
+    "mentions": 2805,
+    "first_chapter": 1,
+    "by_chapter": [
+     172,
+     308,
+     279,
+     518,
+     284,
+     164,
+     246,
+     262,
+     298,
+     274
+    ]
+   },
+   {
+    "id": "North",
+    "mentions": 1194,
+    "first_chapter": 1,
+    "by_chapter": [
+     88,
+     135,
+     165,
+     157,
+     186,
+     75,
+     120,
+     89,
+     94,
+     85
+    ]
+   },
+   {
+    "id": "America",
+    "mentions": 873,
+    "first_chapter": 1,
+    "by_chapter": [
+     223,
+     77,
+     22,
+     49,
+     93,
+     87,
+     133,
+     70,
+     42,
+     77
+    ]
+   },
+   {
+    "id": "United",
+    "mentions": 698,
+    "first_chapter": 1,
+    "by_chapter": [
+     55,
+     72,
+     37,
+     36,
+     22,
+     17,
+     39,
+     132,
+     194,
+     94
+    ]
+   },
+   {
+    "id": "Northern",
+    "mentions": 609,
+    "first_chapter": 1,
+    "by_chapter": [
+     29,
+     63,
+     108,
+     81,
+     71,
+     49,
+     80,
+     37,
+     45,
+     46
+    ]
+   },
+   {
+    "id": "York",
+    "mentions": 443,
+    "first_chapter": 1,
+    "by_chapter": [
+     13,
+     16,
+     28,
+     18,
+     6,
+     18,
+     27,
+     228,
+     41,
+     48
+    ]
+   },
+   {
+    "id": "Washington",
+    "mentions": 368,
+    "first_chapter": 1,
+    "by_chapter": [
+     9,
+     5,
+     10,
+     30,
+     18,
+     66,
+     21,
+     124,
+     21,
+     64
+    ]
+   },
+   {
+    "id": "Johnson",
+    "mentions": 303,
+    "first_chapter": 1,
+    "by_chapter": [
+     31,
+     2,
+     3,
+     5,
+     10,
+     24,
+     29,
+     17,
+     37,
+     145
+    ]
+   },
+   {
+    "id": "Chicago",
+    "mentions": 240,
+    "first_chapter": 1,
+    "by_chapter": [
+     3,
+     4,
+     7,
+     20,
+     10,
+     9,
+     13,
+     89,
+     23,
+     62
+    ]
+   },
+   {
+    "id": "Bureau",
+    "mentions": 222,
+    "first_chapter": 1,
+    "by_chapter": [
+     3,
+     11,
+     14,
+     1,
+     0,
+     1,
+     12,
+     80,
+     79,
+     21
+    ]
+   },
+   {
+    "id": "Charles",
+    "mentions": 192,
+    "first_chapter": 1,
+    "by_chapter": [
+     20,
+     3,
+     2,
+     2,
+     5,
+     8,
+     12,
+     27,
+     32,
+     81
+    ]
+   }
+  ],
+  "edges": [
+   {
+    "a": "Negro",
+    "b": "South",
+    "w": 922
+   },
+   {
+    "a": "Negro",
+    "b": "North",
+    "w": 555
+   },
+   {
+    "a": "North",
+    "b": "South",
+    "w": 505
+   },
+   {
+    "a": "America",
+    "b": "Negro",
+    "w": 404
+   },
+   {
+    "a": "Negro",
+    "b": "United",
+    "w": 353
+   },
+   {
+    "a": "Negro",
+    "b": "Northern",
+    "w": 340
+   },
+   {
+    "a": "Northern",
+    "b": "South",
+    "w": 290
+   },
+   {
+    "a": "America",
+    "b": "South",
+    "w": 244
+   },
+   {
+    "a": "South",
+    "b": "United",
+    "w": 240
+   },
+   {
+    "a": "North",
+    "b": "Northern",
+    "w": 233
+   },
+   {
+    "a": "Negro",
+    "b": "York",
+    "w": 177
+   },
+   {
+    "a": "Johnson",
+    "b": "Negro",
+    "w": 177
+   },
+   {
+    "a": "Negro",
+    "b": "Washington",
+    "w": 176
+   },
+   {
+    "a": "North",
+    "b": "United",
+    "w": 146
+   },
+   {
+    "a": "Charles",
+    "b": "Negro",
+    "w": 140
+   },
+   {
+    "a": "America",
+    "b": "North",
+    "w": 135
+   },
+   {
+    "a": "South",
+    "b": "Washington",
+    "w": 123
+   },
+   {
+    "a": "America",
+    "b": "United",
+    "w": 119
+   },
+   {
+    "a": "Bureau",
+    "b": "Negro",
+    "w": 119
+   },
+   {
+    "a": "South",
+    "b": "York",
+    "w": 117
+   },
+   {
+    "a": "Chicago",
+    "b": "Negro",
+    "w": 115
+   },
+   {
+    "a": "Johnson",
+    "b": "South",
+    "w": 114
+   },
+   {
+    "a": "Charles",
+    "b": "Johnson",
+    "w": 94
+   },
+   {
+    "a": "Northern",
+    "b": "United",
+    "w": 91
+   },
+   {
+    "a": "Charles",
+    "b": "South",
+    "w": 89
+   },
+   {
+    "a": "Bureau",
+    "b": "South",
+    "w": 88
+   },
+   {
+    "a": "United",
+    "b": "York",
+    "w": 85
+   },
+   {
+    "a": "North",
+    "b": "Washington",
+    "w": 81
+   },
+   {
+    "a": "America",
+    "b": "Northern",
+    "w": 80
+   },
+   {
+    "a": "North",
+    "b": "York",
+    "w": 79
+   },
+   {
+    "a": "Bureau",
+    "b": "United",
+    "w": 79
+   },
+   {
+    "a": "Chicago",
+    "b": "South",
+    "w": 75
+   },
+   {
+    "a": "United",
+    "b": "Washington",
+    "w": 67
+   },
+   {
+    "a": "Johnson",
+    "b": "United",
+    "w": 61
+   },
+   {
+    "a": "Chicago",
+    "b": "York",
+    "w": 59
+   },
+   {
+    "a": "Bureau",
+    "b": "North",
+    "w": 59
+   },
+   {
+    "a": "America",
+    "b": "Washington",
+    "w": 58
+   },
+   {
+    "a": "America",
+    "b": "Johnson",
+    "w": 58
+   },
+   {
+    "a": "Chicago",
+    "b": "United",
+    "w": 54
+   },
+   {
+    "a": "America",
+    "b": "York",
+    "w": 53
+   },
+   {
+    "a": "Charles",
+    "b": "United",
+    "w": 53
+   },
+   {
+    "a": "Northern",
+    "b": "York",
+    "w": 52
+   },
+   {
+    "a": "America",
+    "b": "Charles",
+    "w": 51
+   },
+   {
+    "a": "Northern",
+    "b": "Washington",
+    "w": 50
+   },
+   {
+    "a": "Chicago",
+    "b": "North",
+    "w": 50
+   },
+   {
+    "a": "Johnson",
+    "b": "North",
+    "w": 49
+   },
+   {
+    "a": "Washington",
+    "b": "York",
+    "w": 42
+   },
+   {
+    "a": "Chicago",
+    "b": "Northern",
+    "w": 42
+   },
+   {
+    "a": "Johnson",
+    "b": "York",
+    "w": 40
+   },
+   {
+    "a": "America",
+    "b": "Chicago",
+    "w": 40
+   },
+   {
+    "a": "Charles",
+    "b": "North",
+    "w": 39
+   },
+   {
+    "a": "Johnson",
+    "b": "Washington",
+    "w": 39
+   },
+   {
+    "a": "Johnson",
+    "b": "Northern",
+    "w": 39
+   },
+   {
+    "a": "Charles",
+    "b": "Washington",
+    "w": 35
+   },
+   {
+    "a": "Charles",
+    "b": "Northern",
+    "w": 34
+   },
+   {
+    "a": "Charles",
+    "b": "York",
+    "w": 32
+   },
+   {
+    "a": "Chicago",
+    "b": "Johnson",
+    "w": 31
+   },
+   {
+    "a": "Bureau",
+    "b": "Northern",
+    "w": 29
+   },
+   {
+    "a": "Chicago",
+    "b": "Washington",
+    "w": 27
+   },
+   {
+    "a": "Bureau",
+    "b": "York",
+    "w": 25
+   },
+   {
+    "a": "Charles",
+    "b": "Chicago",
+    "w": 23
+   },
+   {
+    "a": "Bureau",
+    "b": "Chicago",
+    "w": 21
+   },
+   {
+    "a": "America",
+    "b": "Bureau",
+    "w": 19
+   },
+   {
+    "a": "Bureau",
+    "b": "Washington",
+    "w": 18
+   },
+   {
+    "a": "Bureau",
+    "b": "Johnson",
+    "w": 18
+   },
+   {
+    "a": "Bureau",
+    "b": "Charles",
+    "w": 16
+   }
+  ],
+  "slices": 10,
+  "method": "The most-named proper nouns in HathiTrust's per-page word counts (can include places). Two are linked when named on the same page 3+ times. Columns are tenths of the book."
+ }
+}

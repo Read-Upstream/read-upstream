@@ -1,0 +1,881 @@
+{
+ "slug": "gods-little-acre",
+ "source": {
+  "name": "HathiTrust",
+  "id": "pst.000029583027",
+  "title": "God's little acre.",
+  "url": "https://babel.hathitrust.org/cgi/pt?id=pst.000029583027",
+  "edition": "1933"
+ },
+ "method": "word-counts",
+ "auto": true,
+ "role": "page",
+ "label": null,
+ "words": 69642,
+ "sentences": 5573,
+ "pages": 166,
+ "hours_silent": 4.6,
+ "hours_aloud": 7.7,
+ "difficulty": {
+  "fk_grade": 3.9,
+  "words_per_sentence": 12.5,
+  "median_sentence": null,
+  "long_sentence_share": null,
+  "syllables_per_word": 1.23
+ },
+ "dialogue_share": null,
+ "generated": "2026-12-10",
+ "vocabulary": {
+  "unique_words": 3859,
+  "ttr_1000": 0.346,
+  "rare_share": 0.0202,
+  "distinctive": [
+   {
+    "w": "pluperfect",
+    "n": 16
+   },
+   {
+    "w": "darkies",
+    "n": 23
+   },
+   {
+    "w": "durn",
+    "n": 9
+   },
+   {
+    "w": "lode",
+    "n": 47
+   },
+   {
+    "w": "albino",
+    "n": 51
+   },
+   {
+    "w": "lint",
+    "n": 28
+   },
+   {
+    "w": "perspiration",
+    "n": 8
+   },
+   {
+    "w": "reckon",
+    "n": 90
+   },
+   {
+    "w": "leaned",
+    "n": 26
+   },
+   {
+    "w": "yonder",
+    "n": 8
+   },
+   {
+    "w": "shovel",
+    "n": 23
+   },
+   {
+    "w": "mules",
+    "n": 9
+   },
+   {
+    "w": "scrapping",
+    "n": 8
+   },
+   {
+    "w": "lighted",
+    "n": 10
+   },
+   {
+    "w": "porch",
+    "n": 48
+   },
+   {
+    "w": "crater",
+    "n": 23
+   },
+   {
+    "w": "diseased",
+    "n": 8
+   },
+   {
+    "w": "digging",
+    "n": 59
+   },
+   {
+    "w": "anyhow",
+    "n": 18
+   },
+   {
+    "w": "walled",
+    "n": 15
+   },
+   {
+    "w": "fists",
+    "n": 15
+   },
+   {
+    "w": "glanced",
+    "n": 8
+   },
+   {
+    "w": "mule",
+    "n": 14
+   },
+   {
+    "w": "nuggets",
+    "n": 16
+   }
+  ],
+  "words_to_know": [
+   {
+    "w": "albino",
+    "n": 51
+   },
+   {
+    "w": "lighted",
+    "n": 10
+   },
+   {
+    "w": "prettiest",
+    "n": 9
+   },
+   {
+    "w": "mules",
+    "n": 9
+   },
+   {
+    "w": "yonder",
+    "n": 8
+   },
+   {
+    "w": "scrapping",
+    "n": 8
+   },
+   {
+    "w": "rations",
+    "n": 8
+   },
+   {
+    "w": "perspiration",
+    "n": 8
+   },
+   {
+    "w": "glanced",
+    "n": 8
+   },
+   {
+    "w": "diseased",
+    "n": 8
+   },
+   {
+    "w": "weakly",
+    "n": 7
+   },
+   {
+    "w": "glories",
+    "n": 7
+   },
+   {
+    "w": "frantically",
+    "n": 7
+   },
+   {
+    "w": "welts",
+    "n": 6
+   },
+   {
+    "w": "trembling",
+    "n": 6
+   },
+   {
+    "w": "swamps",
+    "n": 6
+   },
+   {
+    "w": "prettiness",
+    "n": 6
+   },
+   {
+    "w": "plowing",
+    "n": 6
+   },
+   {
+    "w": "patted",
+    "n": 6
+   },
+   {
+    "w": "jerking",
+    "n": 6
+   },
+   {
+    "w": "handkerchief",
+    "n": 6
+   },
+   {
+    "w": "hairbrush",
+    "n": 6
+   },
+   {
+    "w": "grits",
+    "n": 6
+   },
+   {
+    "w": "glancing",
+    "n": 6
+   },
+   {
+    "w": "excitedly",
+    "n": 6
+   },
+   {
+    "w": "buttocks",
+    "n": 6
+   },
+   {
+    "w": "winking",
+    "n": 5
+   },
+   {
+    "w": "wearily",
+    "n": 5
+   },
+   {
+    "w": "uneasily",
+    "n": 5
+   },
+   {
+    "w": "trembled",
+    "n": 5
+   }
+  ]
+ },
+ "arc": {
+  "points": [
+   0.156,
+   0.22,
+   0.286,
+   0.347,
+   0.372,
+   0.481,
+   0.664,
+   0.789,
+   0.94,
+   1.085,
+   1.233,
+   1.385,
+   1.533,
+   1.723,
+   1.824,
+   1.893,
+   1.884,
+   1.816,
+   1.709,
+   1.547,
+   1.347,
+   1.096,
+   0.778,
+   0.506,
+   0.181,
+   -0.049,
+   -0.203,
+   -0.362,
+   -0.54,
+   -0.703,
+   -0.777,
+   -0.784,
+   -0.796,
+   -0.73,
+   -0.626,
+   -0.549,
+   -0.314,
+   0.022,
+   0.362,
+   0.55,
+   0.664,
+   0.735,
+   0.696,
+   0.62,
+   0.527,
+   0.309,
+   0.028,
+   -0.243,
+   -0.315,
+   -0.235,
+   -0.064,
+   0.23,
+   0.461,
+   0.658,
+   0.841,
+   1.05,
+   1.186,
+   1.217,
+   1.145,
+   0.991,
+   0.804,
+   0.737,
+   0.694,
+   0.625,
+   0.487,
+   0.432,
+   0.339,
+   0.212,
+   0.131,
+   0.016,
+   -0.241,
+   -0.528,
+   -0.771,
+   -0.988,
+   -1.292,
+   -1.44,
+   -1.552,
+   -1.736,
+   -1.899,
+   -2.01,
+   -1.968,
+   -1.853,
+   -1.709,
+   -1.459,
+   -1.36,
+   -1.27,
+   -1.119,
+   -1.051,
+   -0.915,
+   -0.905,
+   -0.959,
+   -0.984,
+   -1.023,
+   -1.025,
+   -0.988,
+   -0.961,
+   -0.893,
+   -0.866,
+   -0.8,
+   -0.712
+  ],
+  "chapter_marks": [],
+  "method": "VADER word sentiment on each page's word counts (no text), 100 equal slices, smoothed, z-scored"
+ },
+ "cast": {
+  "nodes": [
+   {
+    "id": "Pluto",
+    "mentions": 365,
+    "first_chapter": 1,
+    "by_chapter": [
+     72,
+     68,
+     68,
+     58,
+     16,
+     3,
+     39,
+     24,
+     14,
+     3
+    ]
+   },
+   {
+    "id": "Darling",
+    "mentions": 319,
+    "first_chapter": 1,
+    "by_chapter": [
+     13,
+     37,
+     67,
+     37,
+     39,
+     33,
+     28,
+     28,
+     23,
+     14
+    ]
+   },
+   {
+    "id": "Jill",
+    "mentions": 319,
+    "first_chapter": 1,
+    "by_chapter": [
+     13,
+     37,
+     67,
+     37,
+     39,
+     33,
+     28,
+     28,
+     23,
+     14
+    ]
+   },
+   {
+    "id": "Griselda",
+    "mentions": 301,
+    "first_chapter": 1,
+    "by_chapter": [
+     3,
+     46,
+     15,
+     4,
+     30,
+     57,
+     31,
+     51,
+     31,
+     33
+    ]
+   },
+   {
+    "id": "Buck",
+    "mentions": 290,
+    "first_chapter": 1,
+    "by_chapter": [
+     20,
+     27,
+     3,
+     13,
+     39,
+     13,
+     42,
+     28,
+     24,
+     81
+    ]
+   },
+   {
+    "id": "Rosamond",
+    "mentions": 234,
+    "first_chapter": 1,
+    "by_chapter": [
+     1,
+     11,
+     63,
+     41,
+     14,
+     3,
+     18,
+     49,
+     21,
+     13
+    ]
+   },
+   {
+    "id": "Jim",
+    "mentions": 123,
+    "first_chapter": 1,
+    "by_chapter": [
+     3,
+     0,
+     0,
+     7,
+     0,
+     50,
+     13,
+     0,
+     0,
+     50
+    ]
+   },
+   {
+    "id": "Leslie",
+    "mentions": 123,
+    "first_chapter": 1,
+    "by_chapter": [
+     3,
+     0,
+     0,
+     7,
+     0,
+     50,
+     13,
+     0,
+     0,
+     50
+    ]
+   },
+   {
+    "id": "Shaw",
+    "mentions": 115,
+    "first_chapter": 1,
+    "by_chapter": [
+     25,
+     20,
+     1,
+     8,
+     21,
+     7,
+     12,
+     2,
+     4,
+     15
+    ]
+   },
+   {
+    "id": "Valley",
+    "mentions": 57,
+    "first_chapter": 1,
+    "by_chapter": [
+     2,
+     2,
+     3,
+     10,
+     2,
+     1,
+     7,
+     12,
+     15,
+     3
+    ]
+   },
+   {
+    "id": "Dave",
+    "mentions": 45,
+    "first_chapter": 4,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     2,
+     21,
+     4,
+     14,
+     1,
+     0,
+     3
+    ]
+   },
+   {
+    "id": "Thompson",
+    "mentions": 44,
+    "first_chapter": 2,
+    "by_chapter": [
+     0,
+     3,
+     4,
+     0,
+     0,
+     0,
+     3,
+     3,
+     22,
+     9
+    ]
+   }
+  ],
+  "edges": [
+   {
+    "a": "Darling",
+    "b": "Jill",
+    "w": 112
+   },
+   {
+    "a": "Darling",
+    "b": "Griselda",
+    "w": 78
+   },
+   {
+    "a": "Griselda",
+    "b": "Jill",
+    "w": 78
+   },
+   {
+    "a": "Darling",
+    "b": "Rosamond",
+    "w": 71
+   },
+   {
+    "a": "Jill",
+    "b": "Rosamond",
+    "w": 71
+   },
+   {
+    "a": "Darling",
+    "b": "Pluto",
+    "w": 61
+   },
+   {
+    "a": "Jill",
+    "b": "Pluto",
+    "w": 61
+   },
+   {
+    "a": "Buck",
+    "b": "Griselda",
+    "w": 59
+   },
+   {
+    "a": "Griselda",
+    "b": "Rosamond",
+    "w": 57
+   },
+   {
+    "a": "Buck",
+    "b": "Shaw",
+    "w": 51
+   },
+   {
+    "a": "Buck",
+    "b": "Darling",
+    "w": 51
+   },
+   {
+    "a": "Buck",
+    "b": "Jill",
+    "w": 51
+   },
+   {
+    "a": "Pluto",
+    "b": "Rosamond",
+    "w": 43
+   },
+   {
+    "a": "Griselda",
+    "b": "Pluto",
+    "w": 41
+   },
+   {
+    "a": "Buck",
+    "b": "Pluto",
+    "w": 36
+   },
+   {
+    "a": "Buck",
+    "b": "Rosamond",
+    "w": 36
+   },
+   {
+    "a": "Griselda",
+    "b": "Shaw",
+    "w": 34
+   },
+   {
+    "a": "Darling",
+    "b": "Shaw",
+    "w": 31
+   },
+   {
+    "a": "Jill",
+    "b": "Shaw",
+    "w": 31
+   },
+   {
+    "a": "Darling",
+    "b": "Valley",
+    "w": 28
+   },
+   {
+    "a": "Jill",
+    "b": "Valley",
+    "w": 28
+   },
+   {
+    "a": "Jim",
+    "b": "Leslie",
+    "w": 28
+   },
+   {
+    "a": "Rosamond",
+    "b": "Valley",
+    "w": 24
+   },
+   {
+    "a": "Rosamond",
+    "b": "Shaw",
+    "w": 23
+   },
+   {
+    "a": "Pluto",
+    "b": "Shaw",
+    "w": 21
+   },
+   {
+    "a": "Griselda",
+    "b": "Valley",
+    "w": 21
+   },
+   {
+    "a": "Pluto",
+    "b": "Valley",
+    "w": 20
+   },
+   {
+    "a": "Griselda",
+    "b": "Jim",
+    "w": 19
+   },
+   {
+    "a": "Griselda",
+    "b": "Leslie",
+    "w": 19
+   },
+   {
+    "a": "Buck",
+    "b": "Jim",
+    "w": 18
+   },
+   {
+    "a": "Buck",
+    "b": "Leslie",
+    "w": 18
+   },
+   {
+    "a": "Darling",
+    "b": "Jim",
+    "w": 17
+   },
+   {
+    "a": "Darling",
+    "b": "Leslie",
+    "w": 17
+   },
+   {
+    "a": "Jill",
+    "b": "Jim",
+    "w": 17
+   },
+   {
+    "a": "Jill",
+    "b": "Leslie",
+    "w": 17
+   },
+   {
+    "a": "Darling",
+    "b": "Dave",
+    "w": 17
+   },
+   {
+    "a": "Dave",
+    "b": "Jill",
+    "w": 17
+   },
+   {
+    "a": "Buck",
+    "b": "Valley",
+    "w": 16
+   },
+   {
+    "a": "Darling",
+    "b": "Thompson",
+    "w": 14
+   },
+   {
+    "a": "Jill",
+    "b": "Thompson",
+    "w": 14
+   },
+   {
+    "a": "Griselda",
+    "b": "Thompson",
+    "w": 14
+   },
+   {
+    "a": "Jim",
+    "b": "Shaw",
+    "w": 13
+   },
+   {
+    "a": "Leslie",
+    "b": "Shaw",
+    "w": 13
+   },
+   {
+    "a": "Dave",
+    "b": "Griselda",
+    "w": 12
+   },
+   {
+    "a": "Dave",
+    "b": "Rosamond",
+    "w": 11
+   },
+   {
+    "a": "Buck",
+    "b": "Dave",
+    "w": 10
+   },
+   {
+    "a": "Jim",
+    "b": "Rosamond",
+    "w": 9
+   },
+   {
+    "a": "Leslie",
+    "b": "Rosamond",
+    "w": 9
+   },
+   {
+    "a": "Rosamond",
+    "b": "Thompson",
+    "w": 9
+   },
+   {
+    "a": "Thompson",
+    "b": "Valley",
+    "w": 9
+   },
+   {
+    "a": "Buck",
+    "b": "Thompson",
+    "w": 8
+   },
+   {
+    "a": "Dave",
+    "b": "Pluto",
+    "w": 8
+   },
+   {
+    "a": "Dave",
+    "b": "Shaw",
+    "w": 8
+   },
+   {
+    "a": "Shaw",
+    "b": "Valley",
+    "w": 7
+   },
+   {
+    "a": "Pluto",
+    "b": "Thompson",
+    "w": 6
+   },
+   {
+    "a": "Jim",
+    "b": "Valley",
+    "w": 5
+   },
+   {
+    "a": "Leslie",
+    "b": "Valley",
+    "w": 5
+   },
+   {
+    "a": "Shaw",
+    "b": "Thompson",
+    "w": 4
+   },
+   {
+    "a": "Jim",
+    "b": "Pluto",
+    "w": 3
+   },
+   {
+    "a": "Leslie",
+    "b": "Pluto",
+    "w": 3
+   },
+   {
+    "a": "Jim",
+    "b": "Thompson",
+    "w": 3
+   },
+   {
+    "a": "Leslie",
+    "b": "Thompson",
+    "w": 3
+   }
+  ],
+  "slices": 10,
+  "method": "The most-named proper nouns in HathiTrust's per-page word counts (can include places). Two are linked when named on the same page 3+ times. Columns are tenths of the book."
+ }
+}

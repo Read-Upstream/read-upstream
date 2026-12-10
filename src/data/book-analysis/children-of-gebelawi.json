@@ -1,0 +1,791 @@
+{
+ "slug": "children-of-gebelawi",
+ "source": {
+  "name": "HathiTrust",
+  "id": "uc1.32106011943203",
+  "title": "Children of Gebelawi /",
+  "url": "https://babel.hathitrust.org/cgi/pt?id=uc1.32106011943203",
+  "edition": "1981"
+ },
+ "method": "word-counts",
+ "auto": true,
+ "role": "page",
+ "label": null,
+ "words": 142538,
+ "sentences": 10420,
+ "pages": 370,
+ "hours_silent": 9.5,
+ "hours_aloud": 15.8,
+ "difficulty": {
+  "fk_grade": 5.4,
+  "words_per_sentence": 13.7,
+  "median_sentence": null,
+  "long_sentence_share": null,
+  "syllables_per_word": 1.32
+ },
+ "dialogue_share": null,
+ "generated": "2026-12-10",
+ "vocabulary": {
+  "unique_words": 7288,
+  "ttr_1000": 0.403,
+  "rare_share": 0.0393,
+  "distinctive": [
+   {
+    "w": "cudgels",
+    "n": 45
+   },
+   {
+    "w": "reproachfully",
+    "n": 9
+   },
+   {
+    "w": "scornfully",
+    "n": 26
+   },
+   {
+    "w": "resentfully",
+    "n": 10
+   },
+   {
+    "w": "pedlars",
+    "n": 11
+   },
+   {
+    "w": "cudgel",
+    "n": 49
+   },
+   {
+    "w": "hashish",
+    "n": 67
+   },
+   {
+    "w": "scowled",
+    "n": 15
+   },
+   {
+    "w": "smock",
+    "n": 46
+   },
+   {
+    "w": "upholsterer",
+    "n": 8
+   },
+   {
+    "w": "divan",
+    "n": 31
+   },
+   {
+    "w": "murmured",
+    "n": 29
+   },
+   {
+    "w": "contemptuously",
+    "n": 10
+   },
+   {
+    "w": "gatekeeper",
+    "n": 41
+   },
+   {
+    "w": "alley",
+    "n": 480
+   },
+   {
+    "w": "storyteller",
+    "n": 63
+   },
+   {
+    "w": "bellowed",
+    "n": 11
+   },
+   {
+    "w": "storytellers",
+    "n": 26
+   },
+   {
+    "w": "trembled",
+    "n": 16
+   },
+   {
+    "w": "shouted",
+    "n": 271
+   },
+   {
+    "w": "motioned",
+    "n": 10
+   },
+   {
+    "w": "anxiously",
+    "n": 41
+   },
+   {
+    "w": "groaned",
+    "n": 16
+   },
+   {
+    "w": "sighed",
+    "n": 44
+   }
+  ],
+  "words_to_know": [
+   {
+    "w": "hashish",
+    "n": 67
+   },
+   {
+    "w": "storyteller",
+    "n": 63
+   },
+   {
+    "w": "cudgel",
+    "n": 49
+   },
+   {
+    "w": "smock",
+    "n": 46
+   },
+   {
+    "w": "sighed",
+    "n": 44
+   },
+   {
+    "w": "hurried",
+    "n": 44
+   },
+   {
+    "w": "gatekeeper",
+    "n": 41
+   },
+   {
+    "w": "anxiously",
+    "n": 41
+   },
+   {
+    "w": "divan",
+    "n": 31
+   },
+   {
+    "w": "murmured",
+    "n": 29
+   },
+   {
+    "w": "leapt",
+    "n": 28
+   },
+   {
+    "w": "storytellers",
+    "n": 26
+   },
+   {
+    "w": "frowned",
+    "n": 23
+   },
+   {
+    "w": "curses",
+    "n": 23
+   },
+   {
+    "w": "gazed",
+    "n": 22
+   },
+   {
+    "w": "hesitated",
+    "n": 20
+   },
+   {
+    "w": "furiously",
+    "n": 19
+   },
+   {
+    "w": "trembling",
+    "n": 18
+   },
+   {
+    "w": "beggars",
+    "n": 18
+   },
+   {
+    "w": "amazement",
+    "n": 18
+   },
+   {
+    "w": "shawl",
+    "n": 17
+   },
+   {
+    "w": "crept",
+    "n": 17
+   },
+   {
+    "w": "trembled",
+    "n": 16
+   },
+   {
+    "w": "groaned",
+    "n": 16
+   },
+   {
+    "w": "stillness",
+    "n": 15
+   },
+   {
+    "w": "shone",
+    "n": 15
+   },
+   {
+    "w": "scowled",
+    "n": 15
+   },
+   {
+    "w": "gripped",
+    "n": 15
+   },
+   {
+    "w": "gazing",
+    "n": 15
+   },
+   {
+    "w": "scorn",
+    "n": 14
+   }
+  ]
+ },
+ "arc": {
+  "points": [
+   1.628,
+   1.393,
+   1.189,
+   1.039,
+   0.885,
+   0.694,
+   0.432,
+   0.174,
+   -0.064,
+   -0.304,
+   -0.419,
+   -0.576,
+   -0.725,
+   -0.82,
+   -0.966,
+   -1.108,
+   -1.273,
+   -1.462,
+   -1.634,
+   -1.748,
+   -1.695,
+   -1.624,
+   -1.543,
+   -1.42,
+   -1.239,
+   -1.013,
+   -0.718,
+   -0.393,
+   -0.086,
+   0.098,
+   0.214,
+   0.315,
+   0.473,
+   0.588,
+   0.732,
+   0.825,
+   0.902,
+   0.884,
+   0.912,
+   1.035,
+   1.123,
+   1.052,
+   0.956,
+   0.774,
+   0.612,
+   0.384,
+   0.17,
+   -0.074,
+   -0.349,
+   -0.571,
+   -0.69,
+   -0.716,
+   -0.653,
+   -0.487,
+   -0.192,
+   0.22,
+   0.628,
+   1.033,
+   1.419,
+   1.807,
+   2.089,
+   2.225,
+   2.151,
+   2.009,
+   1.779,
+   1.625,
+   1.426,
+   1.124,
+   0.772,
+   0.429,
+   0.211,
+   0.07,
+   -0.055,
+   -0.136,
+   -0.318,
+   -0.492,
+   -0.509,
+   -0.469,
+   -0.32,
+   -0.155,
+   0.057,
+   0.154,
+   0.147,
+   0.157,
+   0.146,
+   0.052,
+   -0.047,
+   -0.248,
+   -0.499,
+   -0.796,
+   -0.988,
+   -1.075,
+   -1.149,
+   -1.182,
+   -1.246,
+   -1.369,
+   -1.391,
+   -1.41,
+   -1.399,
+   -1.399
+  ],
+  "chapter_marks": [],
+  "method": "VADER word sentiment on each page's word counts (no text), 100 equal slices, smoothed, z-scored"
+ },
+ "cast": {
+  "nodes": [
+   {
+    "id": "Kassem",
+    "mentions": 411,
+    "first_chapter": 1,
+    "by_chapter": [
+     3,
+     0,
+     0,
+     0,
+     0,
+     58,
+     157,
+     147,
+     33,
+     13
+    ]
+   },
+   {
+    "id": "Adham",
+    "mentions": 344,
+    "first_chapter": 1,
+    "by_chapter": [
+     132,
+     135,
+     27,
+     6,
+     9,
+     10,
+     6,
+     3,
+     11,
+     5
+    ]
+   },
+   {
+    "id": "Rifaa",
+    "mentions": 336,
+    "first_chapter": 1,
+    "by_chapter": [
+     3,
+     0,
+     0,
+     13,
+     134,
+     114,
+     27,
+     12,
+     22,
+     11
+    ]
+   },
+   {
+    "id": "Arafa",
+    "mentions": 273,
+    "first_chapter": 1,
+    "by_chapter": [
+     3,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     100,
+     170
+    ]
+   },
+   {
+    "id": "Gebelawi",
+    "mentions": 249,
+    "first_chapter": 1,
+    "by_chapter": [
+     54,
+     7,
+     18,
+     21,
+     19,
+     23,
+     20,
+     5,
+     35,
+     47
+    ]
+   },
+   {
+    "id": "Idris",
+    "mentions": 223,
+    "first_chapter": 1,
+    "by_chapter": [
+     112,
+     86,
+     9,
+     0,
+     4,
+     3,
+     0,
+     1,
+     4,
+     4
+    ]
+   },
+   {
+    "id": "Hamdaan",
+    "mentions": 175,
+    "first_chapter": 3,
+    "by_chapter": [
+     0,
+     0,
+     101,
+     72,
+     1,
+     0,
+     1,
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "id": "Kadri",
+    "mentions": 174,
+    "first_chapter": 2,
+    "by_chapter": [
+     0,
+     136,
+     8,
+     0,
+     0,
+     2,
+     1,
+     0,
+     6,
+     21
+    ]
+   },
+   {
+    "id": "Hanash",
+    "mentions": 133,
+    "first_chapter": 9,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     55,
+     78
+    ]
+   },
+   {
+    "id": "Hassan",
+    "mentions": 118,
+    "first_chapter": 6,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     7,
+     48,
+     61,
+     2,
+     0
+    ]
+   },
+   {
+    "id": "Sadek",
+    "mentions": 113,
+    "first_chapter": 6,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     4,
+     43,
+     64,
+     2,
+     0
+    ]
+   },
+   {
+    "id": "Daabas",
+    "mentions": 112,
+    "first_chapter": 3,
+    "by_chapter": [
+     0,
+     0,
+     50,
+     60,
+     2,
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   }
+  ],
+  "edges": [
+   {
+    "a": "Adham",
+    "b": "Idris",
+    "w": 62
+   },
+   {
+    "a": "Kassem",
+    "b": "Rifaa",
+    "w": 54
+   },
+   {
+    "a": "Hassan",
+    "b": "Kassem",
+    "w": 49
+   },
+   {
+    "a": "Adham",
+    "b": "Gebelawi",
+    "w": 47
+   },
+   {
+    "a": "Gebelawi",
+    "b": "Rifaa",
+    "w": 47
+   },
+   {
+    "a": "Kassem",
+    "b": "Sadek",
+    "w": 46
+   },
+   {
+    "a": "Arafa",
+    "b": "Hanash",
+    "w": 44
+   },
+   {
+    "a": "Hassan",
+    "b": "Sadek",
+    "w": 41
+   },
+   {
+    "a": "Gebelawi",
+    "b": "Kassem",
+    "w": 36
+   },
+   {
+    "a": "Arafa",
+    "b": "Gebelawi",
+    "w": 36
+   },
+   {
+    "a": "Adham",
+    "b": "Kadri",
+    "w": 28
+   },
+   {
+    "a": "Gebelawi",
+    "b": "Idris",
+    "w": 26
+   },
+   {
+    "a": "Daabas",
+    "b": "Hamdaan",
+    "w": 26
+   },
+   {
+    "a": "Arafa",
+    "b": "Kassem",
+    "w": 23
+   },
+   {
+    "a": "Arafa",
+    "b": "Rifaa",
+    "w": 21
+   },
+   {
+    "a": "Idris",
+    "b": "Kadri",
+    "w": 21
+   },
+   {
+    "a": "Gebelawi",
+    "b": "Hanash",
+    "w": 21
+   },
+   {
+    "a": "Adham",
+    "b": "Rifaa",
+    "w": 20
+   },
+   {
+    "a": "Hassan",
+    "b": "Rifaa",
+    "w": 19
+   },
+   {
+    "a": "Gebelawi",
+    "b": "Hamdaan",
+    "w": 18
+   },
+   {
+    "a": "Gebelawi",
+    "b": "Kadri",
+    "w": 17
+   },
+   {
+    "a": "Rifaa",
+    "b": "Sadek",
+    "w": 17
+   },
+   {
+    "a": "Arafa",
+    "b": "Kadri",
+    "w": 17
+   },
+   {
+    "a": "Adham",
+    "b": "Kassem",
+    "w": 16
+   },
+   {
+    "a": "Hanash",
+    "b": "Kassem",
+    "w": 16
+   },
+   {
+    "a": "Hanash",
+    "b": "Rifaa",
+    "w": 14
+   },
+   {
+    "a": "Adham",
+    "b": "Arafa",
+    "w": 13
+   },
+   {
+    "a": "Adham",
+    "b": "Hamdaan",
+    "w": 11
+   },
+   {
+    "a": "Daabas",
+    "b": "Gebelawi",
+    "w": 11
+   },
+   {
+    "a": "Hanash",
+    "b": "Kadri",
+    "w": 11
+   },
+   {
+    "a": "Kadri",
+    "b": "Kassem",
+    "w": 9
+   },
+   {
+    "a": "Gebelawi",
+    "b": "Hassan",
+    "w": 9
+   },
+   {
+    "a": "Kadri",
+    "b": "Rifaa",
+    "w": 8
+   },
+   {
+    "a": "Idris",
+    "b": "Rifaa",
+    "w": 7
+   },
+   {
+    "a": "Gebelawi",
+    "b": "Sadek",
+    "w": 7
+   },
+   {
+    "a": "Adham",
+    "b": "Hanash",
+    "w": 7
+   },
+   {
+    "a": "Adham",
+    "b": "Daabas",
+    "w": 6
+   },
+   {
+    "a": "Adham",
+    "b": "Hassan",
+    "w": 6
+   },
+   {
+    "a": "Arafa",
+    "b": "Idris",
+    "w": 6
+   },
+   {
+    "a": "Adham",
+    "b": "Sadek",
+    "w": 5
+   },
+   {
+    "a": "Hanash",
+    "b": "Idris",
+    "w": 5
+   },
+   {
+    "a": "Hamdaan",
+    "b": "Kadri",
+    "w": 4
+   },
+   {
+    "a": "Daabas",
+    "b": "Kadri",
+    "w": 3
+   },
+   {
+    "a": "Idris",
+    "b": "Kassem",
+    "w": 3
+   }
+  ],
+  "slices": 10,
+  "method": "The most-named proper nouns in HathiTrust's per-page word counts (can include places). Two are linked when named on the same page 3+ times. Columns are tenths of the book."
+ }
+}

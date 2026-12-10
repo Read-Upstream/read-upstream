@@ -1,0 +1,811 @@
+{
+ "slug": "another-country",
+ "source": {
+  "name": "HathiTrust",
+  "id": "uc1.32106007393728",
+  "title": "Another country.",
+  "url": "https://babel.hathitrust.org/cgi/pt?id=uc1.32106007393728",
+  "edition": "1962"
+ },
+ "method": "word-counts",
+ "auto": true,
+ "role": "page",
+ "label": null,
+ "words": 149967,
+ "sentences": 12722,
+ "pages": 440,
+ "hours_silent": 10.0,
+ "hours_aloud": 16.7,
+ "difficulty": {
+  "fk_grade": 4.2,
+  "words_per_sentence": 11.8,
+  "median_sentence": null,
+  "long_sentence_share": null,
+  "syllables_per_word": 1.28
+ },
+ "dialogue_share": null,
+ "generated": "2026-12-10",
+ "vocabulary": {
+  "unique_words": 8116,
+  "ttr_1000": 0.384,
+  "rare_share": 0.0242,
+  "distinctive": [
+   {
+    "w": "gleamed",
+    "n": 11
+   },
+   {
+    "w": "grinned",
+    "n": 53
+   },
+   {
+    "w": "sipped",
+    "n": 30
+   },
+   {
+    "w": "wearily",
+    "n": 13
+   },
+   {
+    "w": "helplessly",
+    "n": 28
+   },
+   {
+    "w": "murmured",
+    "n": 15
+   },
+   {
+    "w": "trembled",
+    "n": 9
+   },
+   {
+    "w": "leaned",
+    "n": 65
+   },
+   {
+    "w": "blushed",
+    "n": 11
+   },
+   {
+    "w": "ashtray",
+    "n": 12
+   },
+   {
+    "w": "stared",
+    "n": 90
+   },
+   {
+    "w": "stroked",
+    "n": 16
+   },
+   {
+    "w": "paused",
+    "n": 47
+   },
+   {
+    "w": "boyish",
+    "n": 12
+   },
+   {
+    "w": "sighed",
+    "n": 26
+   },
+   {
+    "w": "juke",
+    "n": 11
+   },
+   {
+    "w": "muttered",
+    "n": 11
+   },
+   {
+    "w": "clung",
+    "n": 14
+   },
+   {
+    "w": "smiled",
+    "n": 104
+   },
+   {
+    "w": "moaned",
+    "n": 9
+   },
+   {
+    "w": "uptown",
+    "n": 27
+   },
+   {
+    "w": "gravely",
+    "n": 16
+   },
+   {
+    "w": "dimly",
+    "n": 8
+   },
+   {
+    "w": "gleaming",
+    "n": 16
+   }
+  ],
+  "words_to_know": [
+   {
+    "w": "grinned",
+    "n": 53
+   },
+   {
+    "w": "sipped",
+    "n": 30
+   },
+   {
+    "w": "helplessly",
+    "n": 28
+   },
+   {
+    "w": "sighed",
+    "n": 26
+   },
+   {
+    "w": "trembling",
+    "n": 23
+   },
+   {
+    "w": "stroked",
+    "n": 16
+   },
+   {
+    "w": "gravely",
+    "n": 16
+   },
+   {
+    "w": "gleaming",
+    "n": 16
+   },
+   {
+    "w": "murmured",
+    "n": 15
+   },
+   {
+    "w": "handkerchief",
+    "n": 15
+   },
+   {
+    "w": "grinning",
+    "n": 15
+   },
+   {
+    "w": "despised",
+    "n": 15
+   },
+   {
+    "w": "clung",
+    "n": 14
+   },
+   {
+    "w": "wearily",
+    "n": 13
+   },
+   {
+    "w": "someplace",
+    "n": 13
+   },
+   {
+    "w": "hesitated",
+    "n": 13
+   },
+   {
+    "w": "glanced",
+    "n": 13
+   },
+   {
+    "w": "typewriter",
+    "n": 12
+   },
+   {
+    "w": "boyish",
+    "n": 12
+   },
+   {
+    "w": "ashtray",
+    "n": 12
+   },
+   {
+    "w": "muttered",
+    "n": 11
+   },
+   {
+    "w": "gleamed",
+    "n": 11
+   },
+   {
+    "w": "blushed",
+    "n": 11
+   },
+   {
+    "w": "shawl",
+    "n": 10
+   },
+   {
+    "w": "murmur",
+    "n": 10
+   },
+   {
+    "w": "unspeakable",
+    "n": 9
+   },
+   {
+    "w": "trembled",
+    "n": 9
+   },
+   {
+    "w": "moaned",
+    "n": 9
+   },
+   {
+    "w": "faintly",
+    "n": 9
+   },
+   {
+    "w": "bistro",
+    "n": 9
+   }
+  ]
+ },
+ "arc": {
+  "points": [
+   -0.436,
+   -0.439,
+   -0.534,
+   -0.649,
+   -0.802,
+   -1.015,
+   -1.287,
+   -1.506,
+   -1.642,
+   -1.838,
+   -2.041,
+   -2.18,
+   -2.256,
+   -2.216,
+   -2.149,
+   -1.911,
+   -1.69,
+   -1.547,
+   -1.46,
+   -1.324,
+   -1.139,
+   -1.029,
+   -0.97,
+   -0.918,
+   -0.942,
+   -0.854,
+   -0.647,
+   -0.316,
+   -0.014,
+   0.267,
+   0.692,
+   1.124,
+   1.48,
+   1.797,
+   1.987,
+   2.057,
+   1.987,
+   1.846,
+   1.672,
+   1.383,
+   1.079,
+   0.843,
+   0.616,
+   0.347,
+   0.14,
+   0.04,
+   0.025,
+   -0.006,
+   0.007,
+   0.016,
+   0.024,
+   0.048,
+   0.189,
+   0.283,
+   0.374,
+   0.427,
+   0.553,
+   0.639,
+   0.763,
+   0.832,
+   0.883,
+   0.883,
+   0.849,
+   0.816,
+   0.791,
+   0.714,
+   0.669,
+   0.576,
+   0.581,
+   0.646,
+   0.701,
+   0.789,
+   0.761,
+   0.814,
+   0.864,
+   0.898,
+   0.907,
+   0.82,
+   0.595,
+   0.375,
+   0.208,
+   0.192,
+   0.075,
+   -0.043,
+   -0.187,
+   -0.267,
+   -0.294,
+   -0.183,
+   -0.072,
+   -0.064,
+   -0.124,
+   -0.161,
+   -0.158,
+   -0.119,
+   -0.117,
+   -0.185,
+   -0.25,
+   -0.325,
+   -0.325,
+   -0.311
+  ],
+  "chapter_marks": [],
+  "method": "VADER word sentiment on each page's word counts (no text), 100 equal slices, smoothed, z-scored"
+ },
+ "cast": {
+  "nodes": [
+   {
+    "id": "Vivaldo",
+    "mentions": 859,
+    "first_chapter": 1,
+    "by_chapter": [
+     95,
+     172,
+     71,
+     104,
+     5,
+     76,
+     61,
+     154,
+     78,
+     43
+    ]
+   },
+   {
+    "id": "Eric",
+    "mentions": 685,
+    "first_chapter": 1,
+    "by_chapter": [
+     10,
+     16,
+     0,
+     4,
+     182,
+     125,
+     24,
+     157,
+     98,
+     69
+    ]
+   },
+   {
+    "id": "Rufus",
+    "mentions": 459,
+    "first_chapter": 1,
+    "by_chapter": [
+     132,
+     161,
+     37,
+     33,
+     17,
+     23,
+     4,
+     14,
+     18,
+     20
+    ]
+   },
+   {
+    "id": "Ida",
+    "mentions": 442,
+    "first_chapter": 1,
+    "by_chapter": [
+     7,
+     7,
+     45,
+     99,
+     1,
+     67,
+     36,
+     79,
+     78,
+     23
+    ]
+   },
+   {
+    "id": "Cass",
+    "mentions": 426,
+    "first_chapter": 1,
+    "by_chapter": [
+     19,
+     26,
+     59,
+     53,
+     3,
+     44,
+     41,
+     73,
+     79,
+     29
+    ]
+   },
+   {
+    "id": "Richard",
+    "mentions": 291,
+    "first_chapter": 1,
+    "by_chapter": [
+     7,
+     29,
+     52,
+     55,
+     2,
+     40,
+     32,
+     5,
+     52,
+     17
+    ]
+   },
+   {
+    "id": "Yves",
+    "mentions": 244,
+    "first_chapter": 5,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     0,
+     148,
+     72,
+     3,
+     7,
+     3,
+     11
+    ]
+   },
+   {
+    "id": "Leona",
+    "mentions": 125,
+    "first_chapter": 1,
+    "by_chapter": [
+     71,
+     49,
+     2,
+     0,
+     0,
+     0,
+     0,
+     3,
+     0,
+     0
+    ]
+   },
+   {
+    "id": "Ellis",
+    "mentions": 120,
+    "first_chapter": 4,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     31,
+     0,
+     22,
+     15,
+     3,
+     38,
+     11
+    ]
+   },
+   {
+    "id": "Jane",
+    "mentions": 64,
+    "first_chapter": 1,
+    "by_chapter": [
+     35,
+     12,
+     6,
+     0,
+     0,
+     0,
+     9,
+     2,
+     0,
+     0
+    ]
+   },
+   {
+    "id": "Paul",
+    "mentions": 49,
+    "first_chapter": 2,
+    "by_chapter": [
+     0,
+     3,
+     15,
+     8,
+     0,
+     18,
+     1,
+     0,
+     3,
+     1
+    ]
+   },
+   {
+    "id": "York",
+    "mentions": 43,
+    "first_chapter": 1,
+    "by_chapter": [
+     3,
+     1,
+     2,
+     1,
+     13,
+     12,
+     1,
+     8,
+     0,
+     2
+    ]
+   }
+  ],
+  "edges": [
+   {
+    "a": "Ida",
+    "b": "Vivaldo",
+    "w": 131
+   },
+   {
+    "a": "Cass",
+    "b": "Vivaldo",
+    "w": 114
+   },
+   {
+    "a": "Rufus",
+    "b": "Vivaldo",
+    "w": 98
+   },
+   {
+    "a": "Cass",
+    "b": "Richard",
+    "w": 93
+   },
+   {
+    "a": "Cass",
+    "b": "Ida",
+    "w": 85
+   },
+   {
+    "a": "Richard",
+    "b": "Vivaldo",
+    "w": 78
+   },
+   {
+    "a": "Eric",
+    "b": "Vivaldo",
+    "w": 76
+   },
+   {
+    "a": "Cass",
+    "b": "Eric",
+    "w": 66
+   },
+   {
+    "a": "Eric",
+    "b": "Ida",
+    "w": 59
+   },
+   {
+    "a": "Ida",
+    "b": "Richard",
+    "w": 55
+   },
+   {
+    "a": "Eric",
+    "b": "Yves",
+    "w": 54
+   },
+   {
+    "a": "Cass",
+    "b": "Rufus",
+    "w": 49
+   },
+   {
+    "a": "Ida",
+    "b": "Rufus",
+    "w": 47
+   },
+   {
+    "a": "Leona",
+    "b": "Rufus",
+    "w": 45
+   },
+   {
+    "a": "Eric",
+    "b": "Richard",
+    "w": 38
+   },
+   {
+    "a": "Ellis",
+    "b": "Ida",
+    "w": 36
+   },
+   {
+    "a": "Leona",
+    "b": "Vivaldo",
+    "w": 35
+   },
+   {
+    "a": "Richard",
+    "b": "Rufus",
+    "w": 34
+   },
+   {
+    "a": "Ellis",
+    "b": "Vivaldo",
+    "w": 33
+   },
+   {
+    "a": "Eric",
+    "b": "Rufus",
+    "w": 28
+   },
+   {
+    "a": "Cass",
+    "b": "Ellis",
+    "w": 26
+   },
+   {
+    "a": "Ellis",
+    "b": "Richard",
+    "w": 23
+   },
+   {
+    "a": "Jane",
+    "b": "Vivaldo",
+    "w": 20
+   },
+   {
+    "a": "Eric",
+    "b": "York",
+    "w": 19
+   },
+   {
+    "a": "Jane",
+    "b": "Rufus",
+    "w": 17
+   },
+   {
+    "a": "Paul",
+    "b": "Richard",
+    "w": 17
+   },
+   {
+    "a": "York",
+    "b": "Yves",
+    "w": 16
+   },
+   {
+    "a": "Cass",
+    "b": "Paul",
+    "w": 15
+   },
+   {
+    "a": "Cass",
+    "b": "Yves",
+    "w": 15
+   },
+   {
+    "a": "Paul",
+    "b": "Vivaldo",
+    "w": 11
+   },
+   {
+    "a": "Cass",
+    "b": "Leona",
+    "w": 10
+   },
+   {
+    "a": "Vivaldo",
+    "b": "York",
+    "w": 9
+   },
+   {
+    "a": "Ida",
+    "b": "Paul",
+    "w": 9
+   },
+   {
+    "a": "Cass",
+    "b": "York",
+    "w": 9
+   },
+   {
+    "a": "Vivaldo",
+    "b": "Yves",
+    "w": 9
+   },
+   {
+    "a": "Ellis",
+    "b": "Eric",
+    "w": 9
+   },
+   {
+    "a": "Leona",
+    "b": "Richard",
+    "w": 8
+   },
+   {
+    "a": "Rufus",
+    "b": "York",
+    "w": 7
+   },
+   {
+    "a": "Jane",
+    "b": "Richard",
+    "w": 7
+   },
+   {
+    "a": "Richard",
+    "b": "Yves",
+    "w": 7
+   },
+   {
+    "a": "Ida",
+    "b": "Leona",
+    "w": 6
+   },
+   {
+    "a": "Richard",
+    "b": "York",
+    "w": 6
+   },
+   {
+    "a": "Eric",
+    "b": "Paul",
+    "w": 6
+   },
+   {
+    "a": "Cass",
+    "b": "Jane",
+    "w": 5
+   },
+   {
+    "a": "Rufus",
+    "b": "Yves",
+    "w": 5
+   },
+   {
+    "a": "Ida",
+    "b": "Yves",
+    "w": 5
+   },
+   {
+    "a": "Jane",
+    "b": "Leona",
+    "w": 4
+   },
+   {
+    "a": "Ida",
+    "b": "York",
+    "w": 4
+   }
+  ],
+  "slices": 10,
+  "method": "The most-named proper nouns in HathiTrust's per-page word counts (can include places). Two are linked when named on the same page 3+ times. Columns are tenths of the book."
+ }
+}

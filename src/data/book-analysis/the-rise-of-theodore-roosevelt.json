@@ -1,0 +1,901 @@
+{
+ "slug": "the-rise-of-theodore-roosevelt",
+ "source": {
+  "name": "HathiTrust",
+  "id": "mdp.39015000246366",
+  "title": "The rise of Theodore Roosevelt /",
+  "url": "https://babel.hathitrust.org/cgi/pt?id=mdp.39015000246366",
+  "edition": "1979"
+ },
+ "method": "word-counts",
+ "auto": true,
+ "role": "page",
+ "label": null,
+ "words": 310060,
+ "sentences": 23848,
+ "pages": 883,
+ "hours_silent": 20.7,
+ "hours_aloud": 34.5,
+ "difficulty": {
+  "fk_grade": 7.6,
+  "words_per_sentence": 13.0,
+  "median_sentence": null,
+  "long_sentence_share": null,
+  "syllables_per_word": 1.53
+ },
+ "dialogue_share": null,
+ "generated": "2026-12-10",
+ "vocabulary": {
+  "unique_words": 20989,
+  "ttr_1000": 0.497,
+  "rare_share": 0.0451,
+  "distinctive": [
+   {
+    "w": "passim",
+    "n": 111
+   },
+   {
+    "w": "pors",
+    "n": 14
+   },
+   {
+    "w": "morbus",
+    "n": 8
+   },
+   {
+    "w": "renomination",
+    "n": 17
+   },
+   {
+    "w": "buckboard",
+    "n": 10
+   },
+   {
+    "w": "frontiersmen",
+    "n": 9
+   },
+   {
+    "w": "mayoralty",
+    "n": 17
+   },
+   {
+    "w": "buttes",
+    "n": 14
+   },
+   {
+    "w": "verry",
+    "n": 8
+   },
+   {
+    "w": "ornithological",
+    "n": 9
+   },
+   {
+    "w": "galloped",
+    "n": 12
+   },
+   {
+    "w": "buckskin",
+    "n": 9
+   },
+   {
+    "w": "downriver",
+    "n": 13
+   },
+   {
+    "w": "saloons",
+    "n": 20
+   },
+   {
+    "w": "shrewdly",
+    "n": 9
+   },
+   {
+    "w": "expansionist",
+    "n": 16
+   },
+   {
+    "w": "serenely",
+    "n": 8
+   },
+   {
+    "w": "leaped",
+    "n": 20
+   },
+   {
+    "w": "rejoiced",
+    "n": 14
+   },
+   {
+    "w": "spectacles",
+    "n": 37
+   },
+   {
+    "w": "sagebrush",
+    "n": 10
+   },
+   {
+    "w": "scruples",
+    "n": 12
+   },
+   {
+    "w": "gazed",
+    "n": 17
+   },
+   {
+    "w": "wiry",
+    "n": 8
+   }
+  ],
+  "words_to_know": [
+   {
+    "w": "spectacles",
+    "n": 37
+   },
+   {
+    "w": "gubernatorial",
+    "n": 29
+   },
+   {
+    "w": "reformer",
+    "n": 24
+   },
+   {
+    "w": "doubtless",
+    "n": 21
+   },
+   {
+    "w": "saloons",
+    "n": 20
+   },
+   {
+    "w": "leaped",
+    "n": 20
+   },
+   {
+    "w": "piazza",
+    "n": 19
+   },
+   {
+    "w": "hurried",
+    "n": 19
+   },
+   {
+    "w": "hitherto",
+    "n": 18
+   },
+   {
+    "w": "mayoralty",
+    "n": 17
+   },
+   {
+    "w": "gazed",
+    "n": 17
+   },
+   {
+    "w": "whereupon",
+    "n": 16
+   },
+   {
+    "w": "expansionist",
+    "n": 16
+   },
+   {
+    "w": "deadlock",
+    "n": 16
+   },
+   {
+    "w": "ardent",
+    "n": 16
+   },
+   {
+    "w": "shone",
+    "n": 15
+   },
+   {
+    "w": "exclaimed",
+    "n": 15
+   },
+   {
+    "w": "anecdote",
+    "n": 15
+   },
+   {
+    "w": "rejoiced",
+    "n": 14
+   },
+   {
+    "w": "heartily",
+    "n": 14
+   },
+   {
+    "w": "courtship",
+    "n": 14
+   },
+   {
+    "w": "buttes",
+    "n": 14
+   },
+   {
+    "w": "whiskers",
+    "n": 13
+   },
+   {
+    "w": "shabby",
+    "n": 13
+   },
+   {
+    "w": "reformers",
+    "n": 13
+   },
+   {
+    "w": "puzzled",
+    "n": 13
+   },
+   {
+    "w": "ponies",
+    "n": 13
+   },
+   {
+    "w": "pondered",
+    "n": 13
+   },
+   {
+    "w": "leisurely",
+    "n": 13
+   },
+   {
+    "w": "grizzly",
+    "n": 13
+   }
+  ]
+ },
+ "arc": {
+  "points": [
+   1.874,
+   1.861,
+   1.771,
+   1.705,
+   1.65,
+   1.574,
+   1.583,
+   1.619,
+   1.7,
+   1.753,
+   1.766,
+   1.857,
+   1.917,
+   1.971,
+   1.95,
+   1.796,
+   1.54,
+   1.215,
+   0.922,
+   0.664,
+   0.367,
+   0.082,
+   -0.189,
+   -0.441,
+   -0.573,
+   -0.618,
+   -0.617,
+   -0.703,
+   -0.772,
+   -0.829,
+   -0.848,
+   -0.88,
+   -0.855,
+   -0.896,
+   -0.898,
+   -0.878,
+   -0.73,
+   -0.57,
+   -0.374,
+   -0.169,
+   0.036,
+   0.128,
+   0.247,
+   0.286,
+   0.294,
+   0.204,
+   0.033,
+   -0.12,
+   -0.353,
+   -0.574,
+   -0.661,
+   -0.703,
+   -0.693,
+   -0.692,
+   -0.623,
+   -0.469,
+   -0.383,
+   -0.228,
+   -0.066,
+   0.035,
+   0.052,
+   0.022,
+   0.009,
+   -0.061,
+   -0.221,
+   -0.388,
+   -0.621,
+   -0.912,
+   -1.205,
+   -1.376,
+   -1.45,
+   -1.484,
+   -1.482,
+   -1.361,
+   -1.156,
+   -0.846,
+   -0.435,
+   -0.014,
+   0.274,
+   0.467,
+   0.608,
+   0.748,
+   0.786,
+   0.738,
+   0.638,
+   0.502,
+   0.355,
+   0.28,
+   0.202,
+   0.082,
+   -0.067,
+   -0.238,
+   -0.368,
+   -0.542,
+   -0.818,
+   -1.178,
+   -1.358,
+   -1.547,
+   -1.717,
+   -1.916
+  ],
+  "chapter_marks": [],
+  "method": "VADER word sentiment on each page's word counts (no text), 100 equal slices, smoothed, z-scored"
+ },
+ "cast": {
+  "nodes": [
+   {
+    "id": "Roosevelt",
+    "mentions": 2797,
+    "first_chapter": 1,
+    "by_chapter": [
+     144,
+     130,
+     348,
+     288,
+     338,
+     329,
+     378,
+     320,
+     334,
+     188
+    ]
+   },
+   {
+    "id": "Theodore",
+    "mentions": 714,
+    "first_chapter": 1,
+    "by_chapter": [
+     120,
+     279,
+     32,
+     27,
+     36,
+     54,
+     25,
+     24,
+     75,
+     42
+    ]
+   },
+   {
+    "id": "York",
+    "mentions": 645,
+    "first_chapter": 1,
+    "by_chapter": [
+     31,
+     63,
+     67,
+     41,
+     47,
+     73,
+     39,
+     42,
+     88,
+     154
+    ]
+   },
+   {
+    "id": "Mor",
+    "mentions": 513,
+    "first_chapter": 9,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     111,
+     402
+    ]
+   },
+   {
+    "id": "Alice",
+    "mentions": 234,
+    "first_chapter": 1,
+    "by_chapter": [
+     1,
+     116,
+     50,
+     15,
+     6,
+     0,
+     0,
+     0,
+     26,
+     20
+    ]
+   },
+   {
+    "id": "McKinley",
+    "mentions": 214,
+    "first_chapter": 4,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     5,
+     4,
+     0,
+     104,
+     25,
+     60,
+     16
+    ]
+   },
+   {
+    "id": "Platt",
+    "mentions": 203,
+    "first_chapter": 4,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     1,
+     0,
+     31,
+     24,
+     53,
+     73,
+     21
+    ]
+   },
+   {
+    "id": "John",
+    "mentions": 198,
+    "first_chapter": 1,
+    "by_chapter": [
+     7,
+     6,
+     2,
+     3,
+     14,
+     12,
+     14,
+     8,
+     54,
+     78
+    ]
+   },
+   {
+    "id": "Lodge",
+    "mentions": 191,
+    "first_chapter": 1,
+    "by_chapter": [
+     5,
+     0,
+     12,
+     45,
+     23,
+     18,
+     30,
+     5,
+     38,
+     15
+    ]
+   },
+   {
+    "id": "Washington",
+    "mentions": 180,
+    "first_chapter": 1,
+    "by_chapter": [
+     12,
+     3,
+     5,
+     1,
+     40,
+     17,
+     28,
+     9,
+     19,
+     46
+    ]
+   },
+   {
+    "id": "Governor",
+    "mentions": 173,
+    "first_chapter": 1,
+    "by_chapter": [
+     3,
+     0,
+     20,
+     6,
+     4,
+     2,
+     9,
+     37,
+     68,
+     24
+    ]
+   },
+   {
+    "id": "William",
+    "mentions": 170,
+    "first_chapter": 1,
+    "by_chapter": [
+     5,
+     8,
+     3,
+     9,
+     6,
+     6,
+     33,
+     6,
+     32,
+     62
+    ]
+   }
+  ],
+  "edges": [
+   {
+    "a": "Roosevelt",
+    "b": "York",
+    "w": 336
+   },
+   {
+    "a": "Roosevelt",
+    "b": "Theodore",
+    "w": 298
+   },
+   {
+    "a": "Theodore",
+    "b": "York",
+    "w": 163
+   },
+   {
+    "a": "John",
+    "b": "Roosevelt",
+    "w": 124
+   },
+   {
+    "a": "Lodge",
+    "b": "Roosevelt",
+    "w": 121
+   },
+   {
+    "a": "Roosevelt",
+    "b": "Washington",
+    "w": 111
+   },
+   {
+    "a": "Roosevelt",
+    "b": "William",
+    "w": 111
+   },
+   {
+    "a": "Governor",
+    "b": "Roosevelt",
+    "w": 102
+   },
+   {
+    "a": "McKinley",
+    "b": "Roosevelt",
+    "w": 90
+   },
+   {
+    "a": "Alice",
+    "b": "Roosevelt",
+    "w": 86
+   },
+   {
+    "a": "Platt",
+    "b": "Roosevelt",
+    "w": 80
+   },
+   {
+    "a": "Mor",
+    "b": "Roosevelt",
+    "w": 76
+   },
+   {
+    "a": "Governor",
+    "b": "York",
+    "w": 73
+   },
+   {
+    "a": "Lodge",
+    "b": "York",
+    "w": 72
+   },
+   {
+    "a": "John",
+    "b": "York",
+    "w": 71
+   },
+   {
+    "a": "William",
+    "b": "York",
+    "w": 66
+   },
+   {
+    "a": "Alice",
+    "b": "Theodore",
+    "w": 64
+   },
+   {
+    "a": "Washington",
+    "b": "York",
+    "w": 57
+   },
+   {
+    "a": "Platt",
+    "b": "York",
+    "w": 56
+   },
+   {
+    "a": "Mor",
+    "b": "York",
+    "w": 54
+   },
+   {
+    "a": "Alice",
+    "b": "York",
+    "w": 53
+   },
+   {
+    "a": "John",
+    "b": "Theodore",
+    "w": 52
+   },
+   {
+    "a": "John",
+    "b": "Mor",
+    "w": 50
+   },
+   {
+    "a": "Theodore",
+    "b": "Washington",
+    "w": 49
+   },
+   {
+    "a": "Theodore",
+    "b": "William",
+    "w": 46
+   },
+   {
+    "a": "John",
+    "b": "William",
+    "w": 46
+   },
+   {
+    "a": "McKinley",
+    "b": "York",
+    "w": 46
+   },
+   {
+    "a": "McKinley",
+    "b": "William",
+    "w": 46
+   },
+   {
+    "a": "Governor",
+    "b": "Platt",
+    "w": 46
+   },
+   {
+    "a": "Lodge",
+    "b": "Theodore",
+    "w": 41
+   },
+   {
+    "a": "Mor",
+    "b": "Theodore",
+    "w": 39
+   },
+   {
+    "a": "John",
+    "b": "Lodge",
+    "w": 38
+   },
+   {
+    "a": "Lodge",
+    "b": "McKinley",
+    "w": 35
+   },
+   {
+    "a": "Lodge",
+    "b": "William",
+    "w": 34
+   },
+   {
+    "a": "Governor",
+    "b": "Theodore",
+    "w": 34
+   },
+   {
+    "a": "John",
+    "b": "Washington",
+    "w": 33
+   },
+   {
+    "a": "McKinley",
+    "b": "Theodore",
+    "w": 32
+   },
+   {
+    "a": "John",
+    "b": "McKinley",
+    "w": 31
+   },
+   {
+    "a": "Lodge",
+    "b": "Washington",
+    "w": 29
+   },
+   {
+    "a": "John",
+    "b": "Platt",
+    "w": 29
+   },
+   {
+    "a": "Mor",
+    "b": "William",
+    "w": 29
+   },
+   {
+    "a": "Governor",
+    "b": "McKinley",
+    "w": 27
+   },
+   {
+    "a": "Washington",
+    "b": "William",
+    "w": 26
+   },
+   {
+    "a": "Governor",
+    "b": "Lodge",
+    "w": 26
+   },
+   {
+    "a": "Governor",
+    "b": "John",
+    "w": 26
+   },
+   {
+    "a": "McKinley",
+    "b": "Washington",
+    "w": 25
+   },
+   {
+    "a": "Governor",
+    "b": "William",
+    "w": 24
+   },
+   {
+    "a": "McKinley",
+    "b": "Platt",
+    "w": 24
+   },
+   {
+    "a": "Mor",
+    "b": "Washington",
+    "w": 24
+   },
+   {
+    "a": "Platt",
+    "b": "Theodore",
+    "w": 23
+   },
+   {
+    "a": "Lodge",
+    "b": "Platt",
+    "w": 22
+   },
+   {
+    "a": "Platt",
+    "b": "William",
+    "w": 19
+   },
+   {
+    "a": "Alice",
+    "b": "John",
+    "w": 16
+   },
+   {
+    "a": "Governor",
+    "b": "Washington",
+    "w": 16
+   },
+   {
+    "a": "Alice",
+    "b": "Mor",
+    "w": 16
+   },
+   {
+    "a": "Alice",
+    "b": "William",
+    "w": 15
+   },
+   {
+    "a": "Alice",
+    "b": "Lodge",
+    "w": 15
+   },
+   {
+    "a": "Platt",
+    "b": "Washington",
+    "w": 15
+   },
+   {
+    "a": "Lodge",
+    "b": "Mor",
+    "w": 14
+   },
+   {
+    "a": "Governor",
+    "b": "Mor",
+    "w": 14
+   },
+   {
+    "a": "Alice",
+    "b": "Washington",
+    "w": 13
+   },
+   {
+    "a": "Mor",
+    "b": "Platt",
+    "w": 10
+   },
+   {
+    "a": "McKinley",
+    "b": "Mor",
+    "w": 9
+   },
+   {
+    "a": "Alice",
+    "b": "Governor",
+    "w": 8
+   },
+   {
+    "a": "Alice",
+    "b": "McKinley",
+    "w": 7
+   },
+   {
+    "a": "Alice",
+    "b": "Platt",
+    "w": 3
+   }
+  ],
+  "slices": 10,
+  "method": "The most-named proper nouns in HathiTrust's per-page word counts (can include places). Two are linked when named on the same page 3+ times. Columns are tenths of the book."
+ }
+}

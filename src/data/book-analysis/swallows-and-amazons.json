@@ -1,0 +1,896 @@
+{
+ "slug": "swallows-and-amazons",
+ "source": {
+  "name": "HathiTrust",
+  "id": "mdp.39015014501509",
+  "title": "Swallows and Amazons.",
+  "url": "https://babel.hathitrust.org/cgi/pt?id=mdp.39015014501509",
+  "edition": "1931"
+ },
+ "method": "word-counts",
+ "auto": true,
+ "role": "page",
+ "label": null,
+ "words": 101538,
+ "sentences": 8895,
+ "pages": 340,
+ "hours_silent": 6.8,
+ "hours_aloud": 11.3,
+ "difficulty": {
+  "fk_grade": 3.6,
+  "words_per_sentence": 11.4,
+  "median_sentence": null,
+  "long_sentence_share": null,
+  "syllables_per_word": 1.25
+ },
+ "dialogue_share": null,
+ "generated": "2026-12-10",
+ "vocabulary": {
+  "unique_words": 4429,
+  "ttr_1000": 0.35,
+  "rare_share": 0.0216,
+  "distinctive": [
+   {
+    "w": "pemmican",
+    "n": 29
+   },
+   {
+    "w": "houseboat",
+    "n": 188
+   },
+   {
+    "w": "duffers",
+    "n": 17
+   },
+   {
+    "w": "gunwale",
+    "n": 15
+   },
+   {
+    "w": "sculling",
+    "n": 9
+   },
+   {
+    "w": "halyard",
+    "n": 13
+   },
+   {
+    "w": "rowed",
+    "n": 65
+   },
+   {
+    "w": "seaman",
+    "n": 145
+   },
+   {
+    "w": "cormorants",
+    "n": 16
+   },
+   {
+    "w": "boathouse",
+    "n": 41
+   },
+   {
+    "w": "oars",
+    "n": 60
+   },
+   {
+    "w": "wigwam",
+    "n": 11
+   },
+   {
+    "w": "chronometer",
+    "n": 10
+   },
+   {
+    "w": "bobbed",
+    "n": 11
+   },
+   {
+    "w": "paddled",
+    "n": 15
+   },
+   {
+    "w": "promontory",
+    "n": 21
+   },
+   {
+    "w": "astern",
+    "n": 12
+   },
+   {
+    "w": "rowing",
+    "n": 87
+   },
+   {
+    "w": "gaff",
+    "n": 16
+   },
+   {
+    "w": "reeds",
+    "n": 31
+   },
+   {
+    "w": "parley",
+    "n": 12
+   },
+   {
+    "w": "parrot",
+    "n": 90
+   },
+   {
+    "w": "bough",
+    "n": 15
+   },
+   {
+    "w": "masthead",
+    "n": 8
+   }
+  ],
+  "words_to_know": [
+   {
+    "w": "houseboat",
+    "n": 188
+   },
+   {
+    "w": "seaman",
+    "n": 145
+   },
+   {
+    "w": "rowed",
+    "n": 65
+   },
+   {
+    "w": "boathouse",
+    "n": 41
+   },
+   {
+    "w": "reeds",
+    "n": 31
+   },
+   {
+    "w": "burners",
+    "n": 27
+   },
+   {
+    "w": "perch",
+    "n": 26
+   },
+   {
+    "w": "hurried",
+    "n": 23
+   },
+   {
+    "w": "firewood",
+    "n": 22
+   },
+   {
+    "w": "tiller",
+    "n": 21
+   },
+   {
+    "w": "promontory",
+    "n": 21
+   },
+   {
+    "w": "lanterns",
+    "n": 20
+   },
+   {
+    "w": "jetty",
+    "n": 20
+   },
+   {
+    "w": "crawled",
+    "n": 20
+   },
+   {
+    "w": "thwart",
+    "n": 17
+   },
+   {
+    "w": "hoisted",
+    "n": 17
+   },
+   {
+    "w": "cormorants",
+    "n": 16
+   },
+   {
+    "w": "saucepan",
+    "n": 15
+   },
+   {
+    "w": "paddled",
+    "n": 15
+   },
+   {
+    "w": "moored",
+    "n": 15
+   },
+   {
+    "w": "marmalade",
+    "n": 15
+   },
+   {
+    "w": "handkerchief",
+    "n": 15
+   },
+   {
+    "w": "bough",
+    "n": 15
+   },
+   {
+    "w": "starboard",
+    "n": 14
+   },
+   {
+    "w": "splashing",
+    "n": 14
+   },
+   {
+    "w": "steered",
+    "n": 13
+   },
+   {
+    "w": "dipper",
+    "n": 13
+   },
+   {
+    "w": "whaling",
+    "n": 12
+   },
+   {
+    "w": "parley",
+    "n": 12
+   },
+   {
+    "w": "molasses",
+    "n": 12
+   }
+  ]
+ },
+ "arc": {
+  "points": [
+   0.891,
+   0.891,
+   0.925,
+   0.951,
+   0.925,
+   0.956,
+   1.008,
+   1.068,
+   1.181,
+   1.343,
+   1.499,
+   1.576,
+   1.605,
+   1.757,
+   1.829,
+   1.794,
+   1.704,
+   1.512,
+   1.241,
+   0.896,
+   0.631,
+   0.382,
+   0.01,
+   -0.306,
+   -0.533,
+   -0.658,
+   -0.729,
+   -0.699,
+   -0.635,
+   -0.548,
+   -0.393,
+   -0.184,
+   -0.042,
+   0.057,
+   -0.006,
+   -0.07,
+   -0.227,
+   -0.29,
+   -0.369,
+   -0.488,
+   -0.618,
+   -0.606,
+   -0.572,
+   -0.378,
+   -0.187,
+   0.006,
+   0.189,
+   0.273,
+   0.357,
+   0.453,
+   0.399,
+   0.329,
+   0.199,
+   0.053,
+   0.014,
+   -0.077,
+   -0.075,
+   -0.063,
+   -0.048,
+   0.027,
+   0.14,
+   0.216,
+   0.329,
+   0.352,
+   0.346,
+   0.334,
+   0.246,
+   0.076,
+   -0.119,
+   -0.358,
+   -0.627,
+   -0.909,
+   -1.198,
+   -1.459,
+   -1.811,
+   -2.107,
+   -2.281,
+   -2.336,
+   -2.414,
+   -2.378,
+   -2.32,
+   -2.18,
+   -2.023,
+   -1.672,
+   -1.208,
+   -0.818,
+   -0.543,
+   -0.218,
+   0.112,
+   0.427,
+   0.628,
+   0.831,
+   0.847,
+   0.719,
+   0.668,
+   0.633,
+   0.624,
+   0.546,
+   0.422,
+   0.356
+  ],
+  "chapter_marks": [],
+  "method": "VADER word sentiment on each page's word counts (no text), 100 equal slices, smoothed, z-scored"
+ },
+ "cast": {
+  "nodes": [
+   {
+    "id": "John",
+    "mentions": 844,
+    "first_chapter": 1,
+    "by_chapter": [
+     103,
+     90,
+     107,
+     85,
+     102,
+     54,
+     113,
+     78,
+     39,
+     73
+    ]
+   },
+   {
+    "id": "Titty",
+    "mentions": 683,
+    "first_chapter": 1,
+    "by_chapter": [
+     63,
+     61,
+     69,
+     65,
+     76,
+     62,
+     66,
+     56,
+     85,
+     80
+    ]
+   },
+   {
+    "id": "Susan",
+    "mentions": 511,
+    "first_chapter": 1,
+    "by_chapter": [
+     69,
+     52,
+     53,
+     46,
+     55,
+     26,
+     86,
+     43,
+     32,
+     49
+    ]
+   },
+   {
+    "id": "Roger",
+    "mentions": 506,
+    "first_chapter": 1,
+    "by_chapter": [
+     57,
+     59,
+     72,
+     41,
+     56,
+     28,
+     47,
+     26,
+     73,
+     47
+    ]
+   },
+   {
+    "id": "Swallow",
+    "mentions": 323,
+    "first_chapter": 1,
+    "by_chapter": [
+     43,
+     36,
+     57,
+     24,
+     30,
+     26,
+     52,
+     12,
+     22,
+     21
+    ]
+   },
+   {
+    "id": "Nancy",
+    "mentions": 304,
+    "first_chapter": 3,
+    "by_chapter": [
+     0,
+     0,
+     9,
+     59,
+     4,
+     7,
+     31,
+     55,
+     63,
+     76
+    ]
+   },
+   {
+    "id": "Flint",
+    "mentions": 255,
+    "first_chapter": 1,
+    "by_chapter": [
+     3,
+     0,
+     1,
+     10,
+     17,
+     6,
+     6,
+     62,
+     108,
+     42
+    ]
+   },
+   {
+    "id": "Amazon",
+    "mentions": 181,
+    "first_chapter": 1,
+    "by_chapter": [
+     1,
+     0,
+     32,
+     25,
+     9,
+     25,
+     40,
+     19,
+     14,
+     16
+    ]
+   },
+   {
+    "id": "Peggy",
+    "mentions": 154,
+    "first_chapter": 3,
+    "by_chapter": [
+     0,
+     0,
+     6,
+     27,
+     1,
+     7,
+     20,
+     29,
+     28,
+     36
+    ]
+   },
+   {
+    "id": "Rio",
+    "mentions": 61,
+    "first_chapter": 1,
+    "by_chapter": [
+     2,
+     1,
+     18,
+     7,
+     4,
+     7,
+     11,
+     6,
+     2,
+     3
+    ]
+   },
+   {
+    "id": "Blackett",
+    "mentions": 60,
+    "first_chapter": 2,
+    "by_chapter": [
+     0,
+     1,
+     7,
+     19,
+     4,
+     7,
+     7,
+     2,
+     3,
+     10
+    ]
+   },
+   {
+    "id": "Dixon",
+    "mentions": 57,
+    "first_chapter": 2,
+    "by_chapter": [
+     0,
+     7,
+     10,
+     2,
+     4,
+     2,
+     12,
+     3,
+     0,
+     17
+    ]
+   }
+  ],
+  "edges": [
+   {
+    "a": "John",
+    "b": "Titty",
+    "w": 229
+   },
+   {
+    "a": "John",
+    "b": "Susan",
+    "w": 212
+   },
+   {
+    "a": "John",
+    "b": "Roger",
+    "w": 202
+   },
+   {
+    "a": "Susan",
+    "b": "Titty",
+    "w": 202
+   },
+   {
+    "a": "Roger",
+    "b": "Titty",
+    "w": 198
+   },
+   {
+    "a": "Roger",
+    "b": "Susan",
+    "w": 179
+   },
+   {
+    "a": "John",
+    "b": "Swallow",
+    "w": 145
+   },
+   {
+    "a": "Swallow",
+    "b": "Titty",
+    "w": 131
+   },
+   {
+    "a": "Susan",
+    "b": "Swallow",
+    "w": 126
+   },
+   {
+    "a": "Roger",
+    "b": "Swallow",
+    "w": 120
+   },
+   {
+    "a": "John",
+    "b": "Nancy",
+    "w": 83
+   },
+   {
+    "a": "Amazon",
+    "b": "John",
+    "w": 82
+   },
+   {
+    "a": "Nancy",
+    "b": "Titty",
+    "w": 82
+   },
+   {
+    "a": "Amazon",
+    "b": "Titty",
+    "w": 76
+   },
+   {
+    "a": "Nancy",
+    "b": "Peggy",
+    "w": 72
+   },
+   {
+    "a": "Flint",
+    "b": "Titty",
+    "w": 70
+   },
+   {
+    "a": "Nancy",
+    "b": "Susan",
+    "w": 69
+   },
+   {
+    "a": "John",
+    "b": "Peggy",
+    "w": 67
+   },
+   {
+    "a": "Peggy",
+    "b": "Titty",
+    "w": 67
+   },
+   {
+    "a": "Amazon",
+    "b": "Susan",
+    "w": 64
+   },
+   {
+    "a": "Flint",
+    "b": "John",
+    "w": 62
+   },
+   {
+    "a": "Nancy",
+    "b": "Roger",
+    "w": 62
+   },
+   {
+    "a": "Amazon",
+    "b": "Roger",
+    "w": 60
+   },
+   {
+    "a": "Peggy",
+    "b": "Susan",
+    "w": 58
+   },
+   {
+    "a": "Flint",
+    "b": "Nancy",
+    "w": 58
+   },
+   {
+    "a": "Amazon",
+    "b": "Swallow",
+    "w": 57
+   },
+   {
+    "a": "Flint",
+    "b": "Roger",
+    "w": 56
+   },
+   {
+    "a": "Peggy",
+    "b": "Roger",
+    "w": 52
+   },
+   {
+    "a": "Amazon",
+    "b": "Nancy",
+    "w": 51
+   },
+   {
+    "a": "Flint",
+    "b": "Susan",
+    "w": 51
+   },
+   {
+    "a": "Flint",
+    "b": "Peggy",
+    "w": 42
+   },
+   {
+    "a": "Amazon",
+    "b": "Peggy",
+    "w": 36
+   },
+   {
+    "a": "Nancy",
+    "b": "Swallow",
+    "w": 35
+   },
+   {
+    "a": "Blackett",
+    "b": "Titty",
+    "w": 34
+   },
+   {
+    "a": "John",
+    "b": "Rio",
+    "w": 33
+   },
+   {
+    "a": "Blackett",
+    "b": "Nancy",
+    "w": 31
+   },
+   {
+    "a": "Peggy",
+    "b": "Swallow",
+    "w": 30
+   },
+   {
+    "a": "Blackett",
+    "b": "John",
+    "w": 30
+   },
+   {
+    "a": "Amazon",
+    "b": "Flint",
+    "w": 28
+   },
+   {
+    "a": "Rio",
+    "b": "Susan",
+    "w": 28
+   },
+   {
+    "a": "Rio",
+    "b": "Titty",
+    "w": 27
+   },
+   {
+    "a": "Rio",
+    "b": "Swallow",
+    "w": 27
+   },
+   {
+    "a": "Rio",
+    "b": "Roger",
+    "w": 27
+   },
+   {
+    "a": "Blackett",
+    "b": "Peggy",
+    "w": 27
+   },
+   {
+    "a": "Blackett",
+    "b": "Susan",
+    "w": 25
+   },
+   {
+    "a": "Blackett",
+    "b": "Roger",
+    "w": 22
+   },
+   {
+    "a": "Dixon",
+    "b": "Titty",
+    "w": 21
+   },
+   {
+    "a": "Flint",
+    "b": "Swallow",
+    "w": 21
+   },
+   {
+    "a": "Blackett",
+    "b": "Flint",
+    "w": 20
+   },
+   {
+    "a": "Dixon",
+    "b": "John",
+    "w": 19
+   },
+   {
+    "a": "Dixon",
+    "b": "Roger",
+    "w": 16
+   },
+   {
+    "a": "Amazon",
+    "b": "Blackett",
+    "w": 16
+   },
+   {
+    "a": "Amazon",
+    "b": "Rio",
+    "w": 15
+   },
+   {
+    "a": "Dixon",
+    "b": "Susan",
+    "w": 14
+   },
+   {
+    "a": "Dixon",
+    "b": "Swallow",
+    "w": 13
+   },
+   {
+    "a": "Blackett",
+    "b": "Swallow",
+    "w": 13
+   },
+   {
+    "a": "Flint",
+    "b": "Rio",
+    "w": 9
+   },
+   {
+    "a": "Peggy",
+    "b": "Rio",
+    "w": 8
+   },
+   {
+    "a": "Nancy",
+    "b": "Rio",
+    "w": 7
+   },
+   {
+    "a": "Dixon",
+    "b": "Flint",
+    "w": 7
+   },
+   {
+    "a": "Blackett",
+    "b": "Rio",
+    "w": 6
+   },
+   {
+    "a": "Blackett",
+    "b": "Dixon",
+    "w": 5
+   },
+   {
+    "a": "Dixon",
+    "b": "Rio",
+    "w": 4
+   },
+   {
+    "a": "Amazon",
+    "b": "Dixon",
+    "w": 4
+   },
+   {
+    "a": "Dixon",
+    "b": "Nancy",
+    "w": 3
+   }
+  ],
+  "slices": 10,
+  "method": "The most-named proper nouns in HathiTrust's per-page word counts (can include places). Two are linked when named on the same page 3+ times. Columns are tenths of the book."
+ }
+}

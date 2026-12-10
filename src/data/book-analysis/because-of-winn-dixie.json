@@ -1,0 +1,819 @@
+{
+ "slug": "because-of-winn-dixie",
+ "source": {
+  "name": "HathiTrust",
+  "id": "mdp.39015049998670",
+  "title": "Because of Winn-Dixie /",
+  "url": "https://babel.hathitrust.org/cgi/pt?id=mdp.39015049998670",
+  "edition": "2000"
+ },
+ "method": "word-counts",
+ "auto": true,
+ "role": "page",
+ "label": null,
+ "words": 23242,
+ "sentences": 2478,
+ "pages": 197,
+ "hours_silent": 1.5,
+ "hours_aloud": 2.6,
+ "difficulty": {
+  "fk_grade": 2.7,
+  "words_per_sentence": 9.4,
+  "median_sentence": null,
+  "long_sentence_share": null,
+  "syllables_per_word": 1.24
+ },
+ "dialogue_share": null,
+ "generated": "2026-12-10",
+ "vocabulary": {
+  "unique_words": 2132,
+  "ttr_1000": 0.331,
+  "rare_share": 0.0188,
+  "distinctive": [
+   {
+    "w": "wagged",
+    "n": 14
+   },
+   {
+    "w": "hollered",
+    "n": 9
+   },
+   {
+    "w": "preacher",
+    "n": 161
+   },
+   {
+    "w": "sneezed",
+    "n": 9
+   },
+   {
+    "w": "sighed",
+    "n": 9
+   },
+   {
+    "w": "nodded",
+    "n": 14
+   },
+   {
+    "w": "whispered",
+    "n": 13
+   },
+   {
+    "w": "pickles",
+    "n": 14
+   },
+   {
+    "w": "stared",
+    "n": 15
+   },
+   {
+    "w": "leaned",
+    "n": 8
+   },
+   {
+    "w": "mama",
+    "n": 52
+   },
+   {
+    "w": "smiled",
+    "n": 20
+   },
+   {
+    "w": "rubbed",
+    "n": 9
+   },
+   {
+    "w": "shouted",
+    "n": 14
+   },
+   {
+    "w": "hmmm",
+    "n": 9
+   },
+   {
+    "w": "bald",
+    "n": 14
+   },
+   {
+    "w": "screamed",
+    "n": 10
+   },
+   {
+    "w": "sandwiches",
+    "n": 11
+   },
+   {
+    "w": "witch",
+    "n": 20
+   },
+   {
+    "w": "peanut",
+    "n": 12
+   },
+   {
+    "w": "porch",
+    "n": 9
+   },
+   {
+    "w": "tail",
+    "n": 27
+   },
+   {
+    "w": "candy",
+    "n": 22
+   },
+   {
+    "w": "smiling",
+    "n": 15
+   }
+  ],
+  "words_to_know": [
+   {
+    "w": "wagged",
+    "n": 14
+   },
+   {
+    "w": "sneezed",
+    "n": 9
+   },
+   {
+    "w": "sighed",
+    "n": 9
+   },
+   {
+    "w": "hollered",
+    "n": 9
+   },
+   {
+    "w": "unwrapped",
+    "n": 6
+   },
+   {
+    "w": "knuckle",
+    "n": 6
+   },
+   {
+    "w": "wagging",
+    "n": 5
+   },
+   {
+    "w": "lizards",
+    "n": 5
+   },
+   {
+    "w": "gerbils",
+    "n": 5
+   },
+   {
+    "w": "sniffed",
+    "n": 4
+   },
+   {
+    "w": "nodding",
+    "n": 4
+   },
+   {
+    "w": "yawned",
+    "n": 3
+   },
+   {
+    "w": "wrapper",
+    "n": 3
+   },
+   {
+    "w": "poked",
+    "n": 3
+   },
+   {
+    "w": "panting",
+    "n": 3
+   },
+   {
+    "w": "memorized",
+    "n": 3
+   },
+   {
+    "w": "croaked",
+    "n": 3
+   }
+  ]
+ },
+ "arc": {
+  "points": [
+   0.585,
+   0.608,
+   0.658,
+   0.732,
+   0.789,
+   0.858,
+   0.939,
+   1.006,
+   1.091,
+   1.215,
+   1.326,
+   1.392,
+   1.379,
+   1.333,
+   1.265,
+   1.226,
+   1.143,
+   1.028,
+   0.81,
+   0.591,
+   0.388,
+   0.251,
+   0.197,
+   0.174,
+   0.105,
+   0.115,
+   0.135,
+   0.22,
+   0.297,
+   0.396,
+   0.453,
+   0.432,
+   0.38,
+   0.373,
+   0.356,
+   0.371,
+   0.364,
+   0.39,
+   0.408,
+   0.47,
+   0.511,
+   0.577,
+   0.591,
+   0.507,
+   0.368,
+   0.226,
+   0.046,
+   -0.249,
+   -0.563,
+   -0.829,
+   -1.13,
+   -1.426,
+   -1.65,
+   -1.829,
+   -2.019,
+   -2.21,
+   -2.234,
+   -2.248,
+   -2.26,
+   -2.187,
+   -2.077,
+   -1.96,
+   -1.864,
+   -1.705,
+   -1.523,
+   -1.414,
+   -1.296,
+   -1.118,
+   -0.965,
+   -0.793,
+   -0.591,
+   -0.371,
+   -0.175,
+   0.076,
+   0.361,
+   0.625,
+   0.792,
+   0.893,
+   0.947,
+   0.932,
+   0.892,
+   0.747,
+   0.519,
+   0.243,
+   -0.063,
+   -0.294,
+   -0.459,
+   -0.6,
+   -0.686,
+   -0.745,
+   -0.628,
+   -0.432,
+   -0.202,
+   0.089,
+   0.327,
+   0.547,
+   0.691,
+   0.848,
+   1.039,
+   1.151
+  ],
+  "chapter_marks": [],
+  "method": "VADER word sentiment on each page's word counts (no text), 100 equal slices, smoothed, z-scored"
+ },
+ "cast": {
+  "nodes": [
+   {
+    "id": "Dixie",
+    "mentions": 207,
+    "first_chapter": 1,
+    "by_chapter": [
+     33,
+     40,
+     18,
+     33,
+     26,
+     14,
+     6,
+     10,
+     15,
+     12
+    ]
+   },
+   {
+    "id": "Winn",
+    "mentions": 204,
+    "first_chapter": 1,
+    "by_chapter": [
+     33,
+     40,
+     18,
+     33,
+     25,
+     14,
+     6,
+     10,
+     15,
+     10
+    ]
+   },
+   {
+    "id": "Gloria",
+    "mentions": 119,
+    "first_chapter": 4,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     13,
+     9,
+     18,
+     10,
+     28,
+     16,
+     25
+    ]
+   },
+   {
+    "id": "Franny",
+    "mentions": 104,
+    "first_chapter": 3,
+    "by_chapter": [
+     0,
+     0,
+     28,
+     3,
+     2,
+     31,
+     16,
+     9,
+     7,
+     8
+    ]
+   },
+   {
+    "id": "Otis",
+    "mentions": 84,
+    "first_chapter": 3,
+    "by_chapter": [
+     0,
+     0,
+     5,
+     2,
+     19,
+     4,
+     8,
+     12,
+     19,
+     15
+    ]
+   },
+   {
+    "id": "Amanda",
+    "mentions": 56,
+    "first_chapter": 2,
+    "by_chapter": [
+     0,
+     1,
+     3,
+     0,
+     0,
+     15,
+     15,
+     6,
+     6,
+     10
+    ]
+   },
+   {
+    "id": "Littmus",
+    "mentions": 44,
+    "first_chapter": 6,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     13,
+     24,
+     2,
+     1,
+     4
+    ]
+   },
+   {
+    "id": "Gertrude",
+    "mentions": 40,
+    "first_chapter": 3,
+    "by_chapter": [
+     0,
+     0,
+     11,
+     5,
+     8,
+     0,
+     4,
+     2,
+     9,
+     1
+    ]
+   },
+   {
+    "id": "Sweetie",
+    "mentions": 36,
+    "first_chapter": 2,
+    "by_chapter": [
+     0,
+     1,
+     0,
+     5,
+     4,
+     0,
+     2,
+     10,
+     6,
+     8
+    ]
+   },
+   {
+    "id": "Pie",
+    "mentions": 36,
+    "first_chapter": 2,
+    "by_chapter": [
+     0,
+     1,
+     0,
+     5,
+     4,
+     0,
+     2,
+     10,
+     6,
+     8
+    ]
+   },
+   {
+    "id": "Dunlap",
+    "mentions": 34,
+    "first_chapter": 2,
+    "by_chapter": [
+     0,
+     1,
+     0,
+     10,
+     3,
+     0,
+     3,
+     3,
+     4,
+     10
+    ]
+   },
+   {
+    "id": "Opal",
+    "mentions": 33,
+    "first_chapter": 1,
+    "by_chapter": [
+     9,
+     3,
+     0,
+     3,
+     3,
+     2,
+     3,
+     1,
+     7,
+     2
+    ]
+   }
+  ],
+  "edges": [
+   {
+    "a": "Dixie",
+    "b": "Winn",
+    "w": 104
+   },
+   {
+    "a": "Pie",
+    "b": "Sweetie",
+    "w": 28
+   },
+   {
+    "a": "Dixie",
+    "b": "Gloria",
+    "w": 27
+   },
+   {
+    "a": "Gloria",
+    "b": "Winn",
+    "w": 27
+   },
+   {
+    "a": "Amanda",
+    "b": "Franny",
+    "w": 24
+   },
+   {
+    "a": "Franny",
+    "b": "Gloria",
+    "w": 24
+   },
+   {
+    "a": "Dixie",
+    "b": "Otis",
+    "w": 23
+   },
+   {
+    "a": "Otis",
+    "b": "Winn",
+    "w": 23
+   },
+   {
+    "a": "Gloria",
+    "b": "Otis",
+    "w": 22
+   },
+   {
+    "a": "Dixie",
+    "b": "Franny",
+    "w": 20
+   },
+   {
+    "a": "Franny",
+    "b": "Winn",
+    "w": 20
+   },
+   {
+    "a": "Dixie",
+    "b": "Opal",
+    "w": 19
+   },
+   {
+    "a": "Opal",
+    "b": "Winn",
+    "w": 19
+   },
+   {
+    "a": "Dixie",
+    "b": "Gertrude",
+    "w": 19
+   },
+   {
+    "a": "Gertrude",
+    "b": "Winn",
+    "w": 19
+   },
+   {
+    "a": "Franny",
+    "b": "Littmus",
+    "w": 18
+   },
+   {
+    "a": "Dunlap",
+    "b": "Gloria",
+    "w": 17
+   },
+   {
+    "a": "Gloria",
+    "b": "Sweetie",
+    "w": 17
+   },
+   {
+    "a": "Gloria",
+    "b": "Pie",
+    "w": 17
+   },
+   {
+    "a": "Dixie",
+    "b": "Sweetie",
+    "w": 15
+   },
+   {
+    "a": "Dixie",
+    "b": "Pie",
+    "w": 15
+   },
+   {
+    "a": "Sweetie",
+    "b": "Winn",
+    "w": 15
+   },
+   {
+    "a": "Pie",
+    "b": "Winn",
+    "w": 15
+   },
+   {
+    "a": "Otis",
+    "b": "Sweetie",
+    "w": 15
+   },
+   {
+    "a": "Otis",
+    "b": "Pie",
+    "w": 15
+   },
+   {
+    "a": "Franny",
+    "b": "Sweetie",
+    "w": 14
+   },
+   {
+    "a": "Franny",
+    "b": "Pie",
+    "w": 14
+   },
+   {
+    "a": "Amanda",
+    "b": "Gloria",
+    "w": 14
+   },
+   {
+    "a": "Gertrude",
+    "b": "Otis",
+    "w": 13
+   },
+   {
+    "a": "Franny",
+    "b": "Otis",
+    "w": 13
+   },
+   {
+    "a": "Amanda",
+    "b": "Sweetie",
+    "w": 12
+   },
+   {
+    "a": "Amanda",
+    "b": "Pie",
+    "w": 12
+   },
+   {
+    "a": "Amanda",
+    "b": "Littmus",
+    "w": 12
+   },
+   {
+    "a": "Gloria",
+    "b": "Littmus",
+    "w": 10
+   },
+   {
+    "a": "Dixie",
+    "b": "Dunlap",
+    "w": 9
+   },
+   {
+    "a": "Dunlap",
+    "b": "Winn",
+    "w": 9
+   },
+   {
+    "a": "Dixie",
+    "b": "Littmus",
+    "w": 9
+   },
+   {
+    "a": "Littmus",
+    "b": "Winn",
+    "w": 9
+   },
+   {
+    "a": "Dunlap",
+    "b": "Sweetie",
+    "w": 8
+   },
+   {
+    "a": "Dunlap",
+    "b": "Pie",
+    "w": 8
+   },
+   {
+    "a": "Gertrude",
+    "b": "Sweetie",
+    "w": 8
+   },
+   {
+    "a": "Gertrude",
+    "b": "Pie",
+    "w": 8
+   },
+   {
+    "a": "Gertrude",
+    "b": "Gloria",
+    "w": 8
+   },
+   {
+    "a": "Gloria",
+    "b": "Opal",
+    "w": 8
+   },
+   {
+    "a": "Dunlap",
+    "b": "Franny",
+    "w": 8
+   },
+   {
+    "a": "Amanda",
+    "b": "Otis",
+    "w": 8
+   },
+   {
+    "a": "Littmus",
+    "b": "Otis",
+    "w": 8
+   },
+   {
+    "a": "Amanda",
+    "b": "Dunlap",
+    "w": 7
+   },
+   {
+    "a": "Amanda",
+    "b": "Dixie",
+    "w": 7
+   },
+   {
+    "a": "Amanda",
+    "b": "Winn",
+    "w": 7
+   },
+   {
+    "a": "Dunlap",
+    "b": "Otis",
+    "w": 6
+   },
+   {
+    "a": "Amanda",
+    "b": "Opal",
+    "w": 5
+   },
+   {
+    "a": "Dunlap",
+    "b": "Gertrude",
+    "w": 4
+   },
+   {
+    "a": "Franny",
+    "b": "Gertrude",
+    "w": 4
+   },
+   {
+    "a": "Littmus",
+    "b": "Sweetie",
+    "w": 4
+   },
+   {
+    "a": "Littmus",
+    "b": "Pie",
+    "w": 4
+   },
+   {
+    "a": "Franny",
+    "b": "Opal",
+    "w": 3
+   },
+   {
+    "a": "Littmus",
+    "b": "Opal",
+    "w": 3
+   },
+   {
+    "a": "Dunlap",
+    "b": "Littmus",
+    "w": 3
+   },
+   {
+    "a": "Opal",
+    "b": "Otis",
+    "w": 3
+   }
+  ],
+  "slices": 10,
+  "method": "The most-named proper nouns in HathiTrust's per-page word counts (can include places). Two are linked when named on the same page 3+ times. Columns are tenths of the book."
+ }
+}

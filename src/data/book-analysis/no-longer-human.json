@@ -1,0 +1,521 @@
+{
+ "slug": "no-longer-human",
+ "source": {
+  "name": "HathiTrust",
+  "id": "mdp.39015008923040",
+  "title": "No longer human /",
+  "url": "https://babel.hathitrust.org/cgi/pt?id=mdp.39015008923040",
+  "edition": "1958"
+ },
+ "method": "word-counts",
+ "auto": true,
+ "role": "page",
+ "label": null,
+ "words": 35756,
+ "sentences": 2396,
+ "pages": 175,
+ "hours_silent": 2.4,
+ "hours_aloud": 4.0,
+ "difficulty": {
+  "fk_grade": 7.0,
+  "words_per_sentence": 14.9,
+  "median_sentence": null,
+  "long_sentence_share": null,
+  "syllables_per_word": 1.42
+ },
+ "dialogue_share": null,
+ "generated": "2026-12-10",
+ "vocabulary": {
+  "unique_words": 5061,
+  "ttr_1000": 0.438,
+  "rare_share": 0.0327,
+  "distinctive": [
+   {
+    "w": "antonym",
+    "n": 17
+   },
+   {
+    "w": "clowning",
+    "n": 12
+   },
+   {
+    "w": "streetcar",
+    "n": 9
+   },
+   {
+    "w": "notebooks",
+    "n": 13
+   },
+   {
+    "w": "unhappiness",
+    "n": 9
+   },
+   {
+    "w": "wept",
+    "n": 8
+   },
+   {
+    "w": "invariably",
+    "n": 10
+   },
+   {
+    "w": "beings",
+    "n": 53
+   },
+   {
+    "w": "prostitutes",
+    "n": 12
+   },
+   {
+    "w": "madam",
+    "n": 12
+   },
+   {
+    "w": "dread",
+    "n": 13
+   },
+   {
+    "w": "cartoons",
+    "n": 14
+   },
+   {
+    "w": "liquor",
+    "n": 20
+   },
+   {
+    "w": "jelly",
+    "n": 9
+   },
+   {
+    "w": "notebook",
+    "n": 8
+   },
+   {
+    "w": "clown",
+    "n": 10
+   },
+   {
+    "w": "tragic",
+    "n": 13
+   },
+   {
+    "w": "pharmacy",
+    "n": 8
+   },
+   {
+    "w": "burst",
+    "n": 14
+   },
+   {
+    "w": "drank",
+    "n": 8
+   },
+   {
+    "w": "secretly",
+    "n": 9
+   },
+   {
+    "w": "unhappy",
+    "n": 10
+   },
+   {
+    "w": "smile",
+    "n": 36
+   },
+   {
+    "w": "pills",
+    "n": 9
+   }
+  ],
+  "words_to_know": [
+   {
+    "w": "notebooks",
+    "n": 13
+   },
+   {
+    "w": "clowning",
+    "n": 12
+   },
+   {
+    "w": "unhappiness",
+    "n": 9
+   },
+   {
+    "w": "streetcar",
+    "n": 9
+   },
+   {
+    "w": "handkerchief",
+    "n": 7
+   },
+   {
+    "w": "timid",
+    "n": 6
+   },
+   {
+    "w": "supposing",
+    "n": 5
+   },
+   {
+    "w": "pornographic",
+    "n": 5
+   },
+   {
+    "w": "nouns",
+    "n": 5
+   },
+   {
+    "w": "incomprehensible",
+    "n": 5
+   },
+   {
+    "w": "agreeable",
+    "n": 5
+   },
+   {
+    "w": "unquestionably",
+    "n": 4
+   },
+   {
+    "w": "uneasiness",
+    "n": 4
+   },
+   {
+    "w": "staggered",
+    "n": 4
+   },
+   {
+    "w": "soundly",
+    "n": 4
+   },
+   {
+    "w": "sickly",
+    "n": 4
+   },
+   {
+    "w": "shopkeeper",
+    "n": 4
+   },
+   {
+    "w": "murmured",
+    "n": 4
+   },
+   {
+    "w": "madman",
+    "n": 4
+   },
+   {
+    "w": "lodgings",
+    "n": 4
+   },
+   {
+    "w": "irrationality",
+    "n": 4
+   },
+   {
+    "w": "guarantor",
+    "n": 4
+   },
+   {
+    "w": "faintly",
+    "n": 4
+   },
+   {
+    "w": "dormitory",
+    "n": 4
+   },
+   {
+    "w": "deceiving",
+    "n": 4
+   },
+   {
+    "w": "crutches",
+    "n": 4
+   },
+   {
+    "w": "bashful",
+    "n": 4
+   },
+   {
+    "w": "unspeakable",
+    "n": 3
+   },
+   {
+    "w": "trembling",
+    "n": 3
+   },
+   {
+    "w": "stingy",
+    "n": 3
+   }
+  ]
+ },
+ "arc": {
+  "points": [
+   2.006,
+   1.821,
+   1.656,
+   1.462,
+   1.32,
+   1.084,
+   0.802,
+   0.566,
+   0.348,
+   0.15,
+   0.137,
+   0.19,
+   0.38,
+   0.523,
+   0.69,
+   0.829,
+   0.991,
+   1.107,
+   1.221,
+   1.252,
+   1.253,
+   1.117,
+   1.08,
+   1.106,
+   1.157,
+   1.107,
+   1.057,
+   0.994,
+   0.912,
+   0.782,
+   0.721,
+   0.518,
+   0.275,
+   0.072,
+   -0.047,
+   -0.122,
+   -0.257,
+   -0.368,
+   -0.477,
+   -0.572,
+   -0.584,
+   -0.666,
+   -0.778,
+   -0.904,
+   -1.0,
+   -0.969,
+   -0.911,
+   -0.771,
+   -0.623,
+   -0.446,
+   -0.137,
+   0.204,
+   0.516,
+   0.756,
+   0.951,
+   1.071,
+   1.145,
+   1.179,
+   1.166,
+   1.033,
+   0.852,
+   0.687,
+   0.584,
+   0.466,
+   0.374,
+   0.224,
+   0.08,
+   -0.072,
+   -0.161,
+   -0.194,
+   -0.226,
+   -0.372,
+   -0.565,
+   -0.706,
+   -0.848,
+   -1.009,
+   -1.129,
+   -1.247,
+   -1.456,
+   -1.701,
+   -1.793,
+   -1.871,
+   -1.983,
+   -1.982,
+   -1.9,
+   -1.867,
+   -1.818,
+   -1.706,
+   -1.571,
+   -1.512,
+   -1.302,
+   -1.051,
+   -0.83,
+   -0.683,
+   -0.47,
+   -0.334,
+   -0.231,
+   -0.083,
+   0.126,
+   0.204
+  ],
+  "chapter_marks": [],
+  "method": "VADER word sentiment on each page's word counts (no text), 100 equal slices, smoothed, z-scored"
+ },
+ "cast": {
+  "nodes": [
+   {
+    "id": "Horiki",
+    "mentions": 86,
+    "first_chapter": 4,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     18,
+     10,
+     2,
+     32,
+     8,
+     12,
+     4
+    ]
+   },
+   {
+    "id": "Flatfish",
+    "mentions": 52,
+    "first_chapter": 6,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     30,
+     8,
+     0,
+     9,
+     5
+    ]
+   },
+   {
+    "id": "Yoshiko",
+    "mentions": 39,
+    "first_chapter": 8,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     15,
+     19,
+     5
+    ]
+   },
+   {
+    "id": "Takeichi",
+    "mentions": 31,
+    "first_chapter": 3,
+    "by_chapter": [
+     0,
+     0,
+     28,
+     0,
+     0,
+     2,
+     1,
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "id": "Tokyo",
+    "mentions": 25,
+    "first_chapter": 2,
+    "by_chapter": [
+     0,
+     6,
+     3,
+     5,
+     3,
+     2,
+     1,
+     0,
+     2,
+     3
+    ]
+   },
+   {
+    "id": "Tsuneko",
+    "mentions": 22,
+    "first_chapter": 5,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     0,
+     19,
+     2,
+     0,
+     1,
+     0,
+     0
+    ]
+   },
+   {
+    "id": "Shizuko",
+    "mentions": 18,
+    "first_chapter": 7,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     11,
+     7,
+     0,
+     0
+    ]
+   }
+  ],
+  "edges": [
+   {
+    "a": "Flatfish",
+    "b": "Horiki",
+    "w": 10
+   },
+   {
+    "a": "Horiki",
+    "b": "Yoshiko",
+    "w": 9
+   },
+   {
+    "a": "Horiki",
+    "b": "Tokyo",
+    "w": 5
+   },
+   {
+    "a": "Horiki",
+    "b": "Tsuneko",
+    "w": 4
+   },
+   {
+    "a": "Horiki",
+    "b": "Shizuko",
+    "w": 4
+   },
+   {
+    "a": "Flatfish",
+    "b": "Tokyo",
+    "w": 3
+   },
+   {
+    "a": "Flatfish",
+    "b": "Yoshiko",
+    "w": 3
+   }
+  ],
+  "slices": 10,
+  "method": "The most-named proper nouns in HathiTrust's per-page word counts (can include places). Two are linked when named on the same page 3+ times. Columns are tenths of the book."
+ }
+}

@@ -1,0 +1,472 @@
+{
+ "slug": "the-power-of-positive-thinking",
+ "source": {
+  "name": "HathiTrust",
+  "id": "pst.000022794024",
+  "title": "The power of positive thinking /",
+  "url": "https://babel.hathitrust.org/cgi/pt?id=pst.000022794024",
+  "edition": "1952"
+ },
+ "method": "word-counts",
+ "auto": true,
+ "role": "page",
+ "label": null,
+ "words": 88881,
+ "sentences": 5724,
+ "pages": 256,
+ "hours_silent": 5.9,
+ "hours_aloud": 9.9,
+ "difficulty": {
+  "fk_grade": 7.4,
+  "words_per_sentence": 15.5,
+  "median_sentence": null,
+  "long_sentence_share": null,
+  "syllables_per_word": 1.44
+ },
+ "dialogue_share": null,
+ "generated": "2026-12-10",
+ "vocabulary": {
+  "unique_words": 6804,
+  "ttr_1000": 0.409,
+  "rare_share": 0.0155,
+  "distinctive": [
+   {
+    "w": "actualize",
+    "n": 8
+   },
+   {
+    "w": "quietness",
+    "n": 14
+   },
+   {
+    "w": "inferiority",
+    "n": 25
+   },
+   {
+    "w": "malady",
+    "n": 9
+   },
+   {
+    "w": "fume",
+    "n": 8
+   },
+   {
+    "w": "unhappiness",
+    "n": 26
+   },
+   {
+    "w": "inwardly",
+    "n": 9
+   },
+   {
+    "w": "affirm",
+    "n": 23
+   },
+   {
+    "w": "fretting",
+    "n": 9
+   },
+   {
+    "w": "subconscious",
+    "n": 33
+   },
+   {
+    "w": "visualize",
+    "n": 24
+   },
+   {
+    "w": "inflow",
+    "n": 8
+   },
+   {
+    "w": "heartache",
+    "n": 15
+   },
+   {
+    "w": "fuming",
+    "n": 8
+   },
+   {
+    "w": "emptying",
+    "n": 10
+   },
+   {
+    "w": "spiritually",
+    "n": 15
+   },
+   {
+    "w": "affirmation",
+    "n": 12
+   },
+   {
+    "w": "fret",
+    "n": 12
+   },
+   {
+    "w": "resentment",
+    "n": 24
+   },
+   {
+    "w": "vitality",
+    "n": 14
+   },
+   {
+    "w": "prayed",
+    "n": 25
+   },
+   {
+    "w": "luncheon",
+    "n": 10
+   },
+   {
+    "w": "prayer",
+    "n": 127
+   },
+   {
+    "w": "formulas",
+    "n": 13
+   }
+  ],
+  "words_to_know": [
+   {
+    "w": "unhappiness",
+    "n": 26
+   },
+   {
+    "w": "inferiority",
+    "n": 25
+   },
+   {
+    "w": "visualize",
+    "n": 24
+   },
+   {
+    "w": "affirm",
+    "n": 23
+   },
+   {
+    "w": "spiritually",
+    "n": 15
+   },
+   {
+    "w": "heartache",
+    "n": 15
+   },
+   {
+    "w": "quietness",
+    "n": 14
+   },
+   {
+    "w": "affirmation",
+    "n": 12
+   },
+   {
+    "w": "emptying",
+    "n": 10
+   },
+   {
+    "w": "malady",
+    "n": 9
+   },
+   {
+    "w": "inwardly",
+    "n": 9
+   },
+   {
+    "w": "fretting",
+    "n": 9
+   },
+   {
+    "w": "inflow",
+    "n": 8
+   },
+   {
+    "w": "fuming",
+    "n": 8
+   },
+   {
+    "w": "actualize",
+    "n": 8
+   },
+   {
+    "w": "colds",
+    "n": 7
+   },
+   {
+    "w": "workable",
+    "n": 6
+   },
+   {
+    "w": "unconsciously",
+    "n": 6
+   },
+   {
+    "w": "telephoned",
+    "n": 6
+   },
+   {
+    "w": "sittin",
+    "n": 6
+   },
+   {
+    "w": "psychosomatic",
+    "n": 6
+   },
+   {
+    "w": "insecurities",
+    "n": 6
+   },
+   {
+    "w": "chuckled",
+    "n": 6
+   },
+   {
+    "w": "astonishment",
+    "n": 6
+   },
+   {
+    "w": "astonished",
+    "n": 6
+   },
+   {
+    "w": "renewing",
+    "n": 5
+   },
+   {
+    "w": "recite",
+    "n": 5
+   },
+   {
+    "w": "inadequacy",
+    "n": 5
+   },
+   {
+    "w": "hesitantly",
+    "n": 5
+   },
+   {
+    "w": "healings",
+    "n": 5
+   }
+  ]
+ },
+ "arc": {
+  "points": [
+   -0.225,
+   -0.218,
+   -0.234,
+   -0.228,
+   -0.205,
+   -0.143,
+   -0.146,
+   -0.12,
+   -0.144,
+   -0.183,
+   -0.211,
+   -0.209,
+   -0.202,
+   -0.208,
+   -0.149,
+   -0.028,
+   0.117,
+   0.352,
+   0.682,
+   0.975,
+   1.275,
+   1.551,
+   1.816,
+   1.991,
+   2.035,
+   2.034,
+   1.98,
+   1.814,
+   1.701,
+   1.533,
+   1.356,
+   1.178,
+   0.981,
+   0.933,
+   0.898,
+   0.9,
+   0.925,
+   0.923,
+   0.925,
+   0.911,
+   0.895,
+   0.907,
+   0.835,
+   0.712,
+   0.467,
+   0.174,
+   -0.18,
+   -0.491,
+   -0.762,
+   -1.046,
+   -1.33,
+   -1.573,
+   -1.779,
+   -1.763,
+   -1.662,
+   -1.452,
+   -1.268,
+   -1.095,
+   -0.853,
+   -0.585,
+   -0.308,
+   -0.038,
+   0.016,
+   -0.044,
+   -0.218,
+   -0.363,
+   -0.511,
+   -0.742,
+   -1.018,
+   -1.383,
+   -1.701,
+   -1.931,
+   -1.998,
+   -1.897,
+   -1.783,
+   -1.622,
+   -1.435,
+   -1.206,
+   -0.902,
+   -0.602,
+   -0.189,
+   0.113,
+   0.306,
+   0.463,
+   0.506,
+   0.565,
+   0.603,
+   0.658,
+   0.672,
+   0.517,
+   0.39,
+   0.249,
+   0.114,
+   0.073,
+   0.051,
+   0.004,
+   -0.065,
+   -0.136,
+   -0.143,
+   -0.148
+  ],
+  "chapter_marks": [],
+  "method": "VADER word sentiment on each page's word counts (no text), 100 equal slices, smoothed, z-scored"
+ },
+ "cast": {
+  "nodes": [
+   {
+    "id": "Bible",
+    "mentions": 93,
+    "first_chapter": 1,
+    "by_chapter": [
+     12,
+     16,
+     4,
+     6,
+     11,
+     5,
+     15,
+     10,
+     7,
+     7
+    ]
+   },
+   {
+    "id": "York",
+    "mentions": 32,
+    "first_chapter": 1,
+    "by_chapter": [
+     4,
+     2,
+     2,
+     6,
+     1,
+     0,
+     6,
+     3,
+     5,
+     3
+    ]
+   },
+   {
+    "id": "Matthew",
+    "mentions": 18,
+    "first_chapter": 1,
+    "by_chapter": [
+     2,
+     0,
+     3,
+     1,
+     3,
+     1,
+     4,
+     3,
+     0,
+     1
+    ]
+   },
+   {
+    "id": "Christianity",
+    "mentions": 16,
+    "first_chapter": 1,
+    "by_chapter": [
+     1,
+     2,
+     0,
+     1,
+     0,
+     4,
+     2,
+     3,
+     1,
+     2
+    ]
+   },
+   {
+    "id": "Carl",
+    "mentions": 16,
+    "first_chapter": 7,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     1,
+     0,
+     0,
+     15
+    ]
+   }
+  ],
+  "edges": [
+   {
+    "a": "Bible",
+    "b": "Matthew",
+    "w": 8
+   },
+   {
+    "a": "Bible",
+    "b": "Christianity",
+    "w": 5
+   },
+   {
+    "a": "Bible",
+    "b": "York",
+    "w": 4
+   },
+   {
+    "a": "Matthew",
+    "b": "York",
+    "w": 3
+   }
+  ],
+  "slices": 10,
+  "method": "The most-named proper nouns in HathiTrust's per-page word counts (can include places). Two are linked when named on the same page 3+ times. Columns are tenths of the book."
+ }
+}

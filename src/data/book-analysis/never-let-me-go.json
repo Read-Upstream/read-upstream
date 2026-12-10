@@ -1,0 +1,801 @@
+{
+ "slug": "never-let-me-go",
+ "source": {
+  "name": "HathiTrust",
+  "id": "ucbk.ark:/28722/h27940w7z",
+  "title": "Never let me go /",
+  "url": "https://babel.hathitrust.org/cgi/pt?id=ucbk.ark:/28722/h27940w7z",
+  "edition": "2005"
+ },
+ "method": "word-counts",
+ "auto": true,
+ "role": "page",
+ "label": null,
+ "words": 98440,
+ "sentences": 6248,
+ "pages": 298,
+ "hours_silent": 6.6,
+ "hours_aloud": 10.9,
+ "difficulty": {
+  "fk_grade": 5.8,
+  "words_per_sentence": 15.8,
+  "median_sentence": null,
+  "long_sentence_share": null,
+  "syllables_per_word": 1.29
+ },
+ "dialogue_share": null,
+ "generated": "2026-12-10",
+ "vocabulary": {
+  "unique_words": 5559,
+  "ttr_1000": 0.37,
+  "rare_share": 0.0162,
+  "distinctive": [
+   {
+    "w": "possibles",
+    "n": 9
+   },
+   {
+    "w": "carer",
+    "n": 55
+   },
+   {
+    "w": "deferrals",
+    "n": 8
+   },
+   {
+    "w": "seafront",
+    "n": 11
+   },
+   {
+    "w": "rounders",
+    "n": 8
+   },
+   {
+    "w": "billiards",
+    "n": 11
+   },
+   {
+    "w": "carers",
+    "n": 18
+   },
+   {
+    "w": "glanced",
+    "n": 16
+   },
+   {
+    "w": "guardians",
+    "n": 63
+   },
+   {
+    "w": "shrugged",
+    "n": 21
+   },
+   {
+    "w": "puzzled",
+    "n": 17
+   },
+   {
+    "w": "sighed",
+    "n": 12
+   },
+   {
+    "w": "rhubarb",
+    "n": 8
+   },
+   {
+    "w": "rumour",
+    "n": 20
+   },
+   {
+    "w": "donors",
+    "n": 49
+   },
+   {
+    "w": "nodding",
+    "n": 11
+   },
+   {
+    "w": "gazing",
+    "n": 11
+   },
+   {
+    "w": "paused",
+    "n": 15
+   },
+   {
+    "w": "pavilion",
+    "n": 25
+   },
+   {
+    "w": "nodded",
+    "n": 15
+   },
+   {
+    "w": "tokens",
+    "n": 18
+   },
+   {
+    "w": "sensed",
+    "n": 11
+   },
+   {
+    "w": "daft",
+    "n": 14
+   },
+   {
+    "w": "shrug",
+    "n": 10
+   }
+  ],
+  "words_to_know": [
+   {
+    "w": "carer",
+    "n": 55
+   },
+   {
+    "w": "carers",
+    "n": 18
+   },
+   {
+    "w": "puzzled",
+    "n": 17
+   },
+   {
+    "w": "glanced",
+    "n": 16
+   },
+   {
+    "w": "sighed",
+    "n": 12
+   },
+   {
+    "w": "seafront",
+    "n": 11
+   },
+   {
+    "w": "nodding",
+    "n": 11
+   },
+   {
+    "w": "gazing",
+    "n": 11
+   },
+   {
+    "w": "billiards",
+    "n": 11
+   },
+   {
+    "w": "rounders",
+    "n": 8
+   },
+   {
+    "w": "rhubarb",
+    "n": 8
+   },
+   {
+    "w": "deferrals",
+    "n": 8
+   },
+   {
+    "w": "bewildered",
+    "n": 7
+   },
+   {
+    "w": "tugging",
+    "n": 6
+   },
+   {
+    "w": "eaves",
+    "n": 6
+   },
+   {
+    "w": "dears",
+    "n": 6
+   },
+   {
+    "w": "churchyard",
+    "n": 6
+   },
+   {
+    "w": "tranquil",
+    "n": 5
+   },
+   {
+    "w": "rummaging",
+    "n": 5
+   },
+   {
+    "w": "preoccupied",
+    "n": 5
+   },
+   {
+    "w": "overhanging",
+    "n": 5
+   },
+   {
+    "w": "overgrown",
+    "n": 5
+   },
+   {
+    "w": "glancing",
+    "n": 5
+   },
+   {
+    "w": "dorms",
+    "n": 5
+   },
+   {
+    "w": "deferral",
+    "n": 5
+   },
+   {
+    "w": "awkwardly",
+    "n": 5
+   },
+   {
+    "w": "veranda",
+    "n": 4
+   },
+   {
+    "w": "unzipping",
+    "n": 4
+   },
+   {
+    "w": "unzip",
+    "n": 4
+   },
+   {
+    "w": "tantrums",
+    "n": 4
+   }
+  ]
+ },
+ "arc": {
+  "points": [
+   -0.022,
+   -0.156,
+   -0.274,
+   -0.307,
+   -0.258,
+   -0.196,
+   -0.344,
+   -0.392,
+   -0.47,
+   -0.594,
+   -0.676,
+   -0.728,
+   -0.873,
+   -1.085,
+   -1.237,
+   -1.337,
+   -1.486,
+   -1.64,
+   -1.69,
+   -1.632,
+   -1.63,
+   -1.565,
+   -1.578,
+   -1.714,
+   -1.719,
+   -1.739,
+   -1.68,
+   -1.649,
+   -1.647,
+   -1.59,
+   -1.515,
+   -1.335,
+   -1.055,
+   -0.867,
+   -0.609,
+   -0.374,
+   -0.151,
+   0.029,
+   0.204,
+   0.308,
+   0.39,
+   0.468,
+   0.59,
+   0.701,
+   0.76,
+   0.798,
+   0.845,
+   0.9,
+   1.068,
+   1.237,
+   1.409,
+   1.556,
+   1.671,
+   1.805,
+   1.915,
+   2.021,
+   2.067,
+   1.955,
+   1.849,
+   1.68,
+   1.46,
+   1.233,
+   0.939,
+   0.669,
+   0.415,
+   0.276,
+   0.266,
+   0.173,
+   0.097,
+   0.042,
+   0.045,
+   0.154,
+   0.269,
+   0.399,
+   0.427,
+   0.364,
+   0.395,
+   0.473,
+   0.604,
+   0.582,
+   0.567,
+   0.575,
+   0.529,
+   0.501,
+   0.502,
+   0.417,
+   0.266,
+   0.076,
+   0.015,
+   -0.071,
+   -0.163,
+   -0.24,
+   -0.313,
+   -0.349,
+   -0.281,
+   -0.074,
+   0.001,
+   0.061,
+   0.118,
+   0.168
+  ],
+  "chapter_marks": [],
+  "method": "VADER word sentiment on each page's word counts (no text), 100 equal slices, smoothed, z-scored"
+ },
+ "cast": {
+  "nodes": [
+   {
+    "id": "Tommy",
+    "mentions": 553,
+    "first_chapter": 1,
+    "by_chapter": [
+     98,
+     8,
+     20,
+     67,
+     17,
+     70,
+     80,
+     66,
+     79,
+     48
+    ]
+   },
+   {
+    "id": "Ruth",
+    "mentions": 509,
+    "first_chapter": 1,
+    "by_chapter": [
+     23,
+     61,
+     39,
+     26,
+     60,
+     105,
+     76,
+     84,
+     20,
+     15
+    ]
+   },
+   {
+    "id": "Hailsham",
+    "mentions": 208,
+    "first_chapter": 1,
+    "by_chapter": [
+     24,
+     24,
+     15,
+     20,
+     24,
+     24,
+     25,
+     14,
+     19,
+     19
+    ]
+   },
+   {
+    "id": "Lucy",
+    "mentions": 87,
+    "first_chapter": 1,
+    "by_chapter": [
+     11,
+     15,
+     28,
+     20,
+     1,
+     0,
+     2,
+     0,
+     0,
+     10
+    ]
+   },
+   {
+    "id": "Chrissie",
+    "mentions": 86,
+    "first_chapter": 5,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     0,
+     18,
+     57,
+     5,
+     6,
+     0,
+     0
+    ]
+   },
+   {
+    "id": "Kath",
+    "mentions": 85,
+    "first_chapter": 1,
+    "by_chapter": [
+     12,
+     1,
+     2,
+     5,
+     5,
+     7,
+     21,
+     4,
+     6,
+     22
+    ]
+   },
+   {
+    "id": "Emily",
+    "mentions": 81,
+    "first_chapter": 1,
+    "by_chapter": [
+     2,
+     19,
+     9,
+     11,
+     2,
+     0,
+     4,
+     0,
+     11,
+     23
+    ]
+   },
+   {
+    "id": "Rodney",
+    "mentions": 80,
+    "first_chapter": 5,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     0,
+     13,
+     60,
+     4,
+     3,
+     0,
+     0
+    ]
+   },
+   {
+    "id": "Kathy",
+    "mentions": 45,
+    "first_chapter": 1,
+    "by_chapter": [
+     3,
+     2,
+     1,
+     4,
+     5,
+     4,
+     11,
+     3,
+     9,
+     3
+    ]
+   },
+   {
+    "id": "Laura",
+    "mentions": 44,
+    "first_chapter": 1,
+    "by_chapter": [
+     4,
+     5,
+     4,
+     6,
+     3,
+     0,
+     3,
+     19,
+     0,
+     0
+    ]
+   },
+   {
+    "id": "Geraldine",
+    "mentions": 36,
+    "first_chapter": 1,
+    "by_chapter": [
+     9,
+     16,
+     8,
+     0,
+     0,
+     0,
+     2,
+     1,
+     0,
+     0
+    ]
+   },
+   {
+    "id": "Norfolk",
+    "mentions": 35,
+    "first_chapter": 3,
+    "by_chapter": [
+     0,
+     0,
+     14,
+     0,
+     3,
+     6,
+     9,
+     1,
+     0,
+     2
+    ]
+   }
+  ],
+  "edges": [
+   {
+    "a": "Ruth",
+    "b": "Tommy",
+    "w": 108
+   },
+   {
+    "a": "Hailsham",
+    "b": "Tommy",
+    "w": 72
+   },
+   {
+    "a": "Hailsham",
+    "b": "Ruth",
+    "w": 61
+   },
+   {
+    "a": "Kath",
+    "b": "Tommy",
+    "w": 50
+   },
+   {
+    "a": "Chrissie",
+    "b": "Ruth",
+    "w": 31
+   },
+   {
+    "a": "Rodney",
+    "b": "Ruth",
+    "w": 31
+   },
+   {
+    "a": "Chrissie",
+    "b": "Rodney",
+    "w": 31
+   },
+   {
+    "a": "Emily",
+    "b": "Tommy",
+    "w": 26
+   },
+   {
+    "a": "Chrissie",
+    "b": "Tommy",
+    "w": 26
+   },
+   {
+    "a": "Emily",
+    "b": "Hailsham",
+    "w": 25
+   },
+   {
+    "a": "Kath",
+    "b": "Ruth",
+    "w": 25
+   },
+   {
+    "a": "Rodney",
+    "b": "Tommy",
+    "w": 25
+   },
+   {
+    "a": "Kathy",
+    "b": "Tommy",
+    "w": 24
+   },
+   {
+    "a": "Lucy",
+    "b": "Tommy",
+    "w": 23
+   },
+   {
+    "a": "Kathy",
+    "b": "Ruth",
+    "w": 21
+   },
+   {
+    "a": "Hailsham",
+    "b": "Lucy",
+    "w": 18
+   },
+   {
+    "a": "Laura",
+    "b": "Ruth",
+    "w": 15
+   },
+   {
+    "a": "Hailsham",
+    "b": "Kath",
+    "w": 15
+   },
+   {
+    "a": "Norfolk",
+    "b": "Tommy",
+    "w": 15
+   },
+   {
+    "a": "Chrissie",
+    "b": "Hailsham",
+    "w": 15
+   },
+   {
+    "a": "Hailsham",
+    "b": "Rodney",
+    "w": 15
+   },
+   {
+    "a": "Geraldine",
+    "b": "Ruth",
+    "w": 13
+   },
+   {
+    "a": "Hailsham",
+    "b": "Laura",
+    "w": 12
+   },
+   {
+    "a": "Emily",
+    "b": "Ruth",
+    "w": 12
+   },
+   {
+    "a": "Hailsham",
+    "b": "Norfolk",
+    "w": 11
+   },
+   {
+    "a": "Norfolk",
+    "b": "Ruth",
+    "w": 10
+   },
+   {
+    "a": "Hailsham",
+    "b": "Kathy",
+    "w": 9
+   },
+   {
+    "a": "Emily",
+    "b": "Lucy",
+    "w": 9
+   },
+   {
+    "a": "Geraldine",
+    "b": "Hailsham",
+    "w": 8
+   },
+   {
+    "a": "Laura",
+    "b": "Tommy",
+    "w": 7
+   },
+   {
+    "a": "Kath",
+    "b": "Lucy",
+    "w": 7
+   },
+   {
+    "a": "Lucy",
+    "b": "Ruth",
+    "w": 6
+   },
+   {
+    "a": "Emily",
+    "b": "Kathy",
+    "w": 6
+   },
+   {
+    "a": "Kath",
+    "b": "Norfolk",
+    "w": 6
+   },
+   {
+    "a": "Geraldine",
+    "b": "Tommy",
+    "w": 5
+   },
+   {
+    "a": "Laura",
+    "b": "Lucy",
+    "w": 5
+   },
+   {
+    "a": "Emily",
+    "b": "Laura",
+    "w": 5
+   },
+   {
+    "a": "Emily",
+    "b": "Kath",
+    "w": 5
+   },
+   {
+    "a": "Geraldine",
+    "b": "Laura",
+    "w": 4
+   },
+   {
+    "a": "Chrissie",
+    "b": "Kathy",
+    "w": 4
+   },
+   {
+    "a": "Kathy",
+    "b": "Rodney",
+    "w": 4
+   },
+   {
+    "a": "Chrissie",
+    "b": "Norfolk",
+    "w": 4
+   },
+   {
+    "a": "Norfolk",
+    "b": "Rodney",
+    "w": 4
+   },
+   {
+    "a": "Chrissie",
+    "b": "Kath",
+    "w": 4
+   },
+   {
+    "a": "Emily",
+    "b": "Norfolk",
+    "w": 3
+   },
+   {
+    "a": "Kath",
+    "b": "Rodney",
+    "w": 3
+   }
+  ],
+  "slices": 10,
+  "method": "The most-named proper nouns in HathiTrust's per-page word counts (can include places). Two are linked when named on the same page 3+ times. Columns are tenths of the book."
+ }
+}

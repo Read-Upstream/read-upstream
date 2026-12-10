@@ -1,0 +1,742 @@
+{
+ "slug": "thimble-summer",
+ "source": {
+  "name": "HathiTrust",
+  "id": "pst.000063969290",
+  "title": "Thimble summer /",
+  "url": "https://babel.hathitrust.org/cgi/pt?id=pst.000063969290",
+  "edition": "1966"
+ },
+ "method": "word-counts",
+ "auto": true,
+ "role": "page",
+ "label": null,
+ "words": 34456,
+ "sentences": 2754,
+ "pages": 122,
+ "hours_silent": 2.3,
+ "hours_aloud": 3.8,
+ "difficulty": {
+  "fk_grade": 4.5,
+  "words_per_sentence": 12.5,
+  "median_sentence": null,
+  "long_sentence_share": null,
+  "syllables_per_word": 1.29
+ },
+ "dialogue_share": null,
+ "generated": "2026-12-10",
+ "vocabulary": {
+  "unique_words": 4057,
+  "ttr_1000": 0.42,
+  "rare_share": 0.0345,
+  "distinctive": [
+   {
+    "w": "threshing",
+    "n": 11
+   },
+   {
+    "w": "thimble",
+    "n": 9
+   },
+   {
+    "w": "pigtails",
+    "n": 8
+   },
+   {
+    "w": "kiln",
+    "n": 17
+   },
+   {
+    "w": "sighed",
+    "n": 13
+   },
+   {
+    "w": "pasture",
+    "n": 14
+   },
+   {
+    "w": "hens",
+    "n": 9
+   },
+   {
+    "w": "crate",
+    "n": 13
+   },
+   {
+    "w": "oats",
+    "n": 9
+   },
+   {
+    "w": "smelled",
+    "n": 11
+   },
+   {
+    "w": "bracelet",
+    "n": 16
+   },
+   {
+    "w": "leaned",
+    "n": 8
+   },
+   {
+    "w": "supper",
+    "n": 14
+   },
+   {
+    "w": "bundles",
+    "n": 8
+   },
+   {
+    "w": "shouted",
+    "n": 14
+   },
+   {
+    "w": "dime",
+    "n": 10
+   },
+   {
+    "w": "remarked",
+    "n": 8
+   },
+   {
+    "w": "barn",
+    "n": 20
+   },
+   {
+    "w": "tents",
+    "n": 8
+   },
+   {
+    "w": "climbed",
+    "n": 13
+   },
+   {
+    "w": "stove",
+    "n": 8
+   },
+   {
+    "w": "ribbon",
+    "n": 9
+   },
+   {
+    "w": "smiled",
+    "n": 10
+   },
+   {
+    "w": "chickens",
+    "n": 9
+   }
+  ],
+  "words_to_know": [
+   {
+    "w": "sighed",
+    "n": 13
+   },
+   {
+    "w": "threshing",
+    "n": 11
+   },
+   {
+    "w": "thimble",
+    "n": 9
+   },
+   {
+    "w": "pigtails",
+    "n": 8
+   },
+   {
+    "w": "hitchhiking",
+    "n": 7
+   },
+   {
+    "w": "handkerchief",
+    "n": 7
+   },
+   {
+    "w": "pocketbook",
+    "n": 6
+   },
+   {
+    "w": "shingles",
+    "n": 5
+   },
+   {
+    "w": "railing",
+    "n": 5
+   },
+   {
+    "w": "hoofs",
+    "n": 5
+   },
+   {
+    "w": "glittered",
+    "n": 5
+   },
+   {
+    "w": "crawled",
+    "n": 5
+   },
+   {
+    "w": "anxiously",
+    "n": 5
+   },
+   {
+    "w": "whistling",
+    "n": 4
+   },
+   {
+    "w": "thump",
+    "n": 4
+   },
+   {
+    "w": "thoughtfully",
+    "n": 4
+   },
+   {
+    "w": "stillness",
+    "n": 4
+   },
+   {
+    "w": "squealing",
+    "n": 4
+   },
+   {
+    "w": "slicker",
+    "n": 4
+   },
+   {
+    "w": "poked",
+    "n": 4
+   },
+   {
+    "w": "pausing",
+    "n": 4
+   },
+   {
+    "w": "needlework",
+    "n": 4
+   },
+   {
+    "w": "grunting",
+    "n": 4
+   },
+   {
+    "w": "grumbled",
+    "n": 4
+   },
+   {
+    "w": "groaned",
+    "n": 4
+   },
+   {
+    "w": "glittering",
+    "n": 4
+   },
+   {
+    "w": "giggled",
+    "n": 4
+   },
+   {
+    "w": "freckles",
+    "n": 4
+   },
+   {
+    "w": "firelight",
+    "n": 4
+   },
+   {
+    "w": "crickets",
+    "n": 4
+   }
+  ]
+ },
+ "arc": {
+  "points": [
+   -0.107,
+   -0.159,
+   -0.193,
+   -0.305,
+   -0.329,
+   -0.434,
+   -0.47,
+   -0.52,
+   -0.564,
+   -0.62,
+   -0.644,
+   -0.737,
+   -0.701,
+   -0.785,
+   -0.881,
+   -1.026,
+   -1.17,
+   -1.264,
+   -1.278,
+   -1.297,
+   -1.207,
+   -1.217,
+   -1.162,
+   -1.039,
+   -0.884,
+   -0.804,
+   -0.777,
+   -0.841,
+   -0.917,
+   -1.039,
+   -1.097,
+   -1.146,
+   -1.223,
+   -1.299,
+   -1.257,
+   -1.136,
+   -0.913,
+   -0.749,
+   -0.63,
+   -0.492,
+   -0.41,
+   -0.311,
+   -0.187,
+   -0.101,
+   -0.091,
+   -0.133,
+   -0.136,
+   -0.096,
+   -0.151,
+   -0.125,
+   -0.115,
+   -0.18,
+   -0.233,
+   -0.271,
+   -0.345,
+   -0.324,
+   -0.224,
+   -0.04,
+   0.052,
+   0.119,
+   0.225,
+   0.272,
+   0.353,
+   0.436,
+   0.287,
+   0.058,
+   -0.149,
+   -0.28,
+   -0.349,
+   -0.377,
+   -0.376,
+   -0.42,
+   -0.446,
+   -0.205,
+   0.039,
+   0.242,
+   0.443,
+   0.6,
+   0.706,
+   0.838,
+   0.989,
+   1.162,
+   1.192,
+   1.279,
+   1.365,
+   1.404,
+   1.47,
+   1.592,
+   1.679,
+   1.724,
+   1.805,
+   1.944,
+   2.0,
+   2.054,
+   2.131,
+   2.152,
+   2.148,
+   2.158,
+   2.231,
+   2.242
+  ],
+  "chapter_marks": [],
+  "method": "VADER word sentiment on each page's word counts (no text), 100 equal slices, smoothed, z-scored"
+ },
+ "cast": {
+  "nodes": [
+   {
+    "id": "Garnet",
+    "mentions": 418,
+    "first_chapter": 1,
+    "by_chapter": [
+     49,
+     19,
+     39,
+     20,
+     50,
+     46,
+     45,
+     52,
+     56,
+     42
+    ]
+   },
+   {
+    "id": "Citronella",
+    "mentions": 118,
+    "first_chapter": 1,
+    "by_chapter": [
+     13,
+     8,
+     4,
+     0,
+     38,
+     0,
+     0,
+     4,
+     39,
+     12
+    ]
+   },
+   {
+    "id": "Jay",
+    "mentions": 104,
+    "first_chapter": 1,
+    "by_chapter": [
+     20,
+     4,
+     16,
+     6,
+     3,
+     6,
+     9,
+     13,
+     2,
+     25
+    ]
+   },
+   {
+    "id": "Freebody",
+    "mentions": 99,
+    "first_chapter": 1,
+    "by_chapter": [
+     1,
+     0,
+     11,
+     10,
+     14,
+     9,
+     0,
+     30,
+     15,
+     9
+    ]
+   },
+   {
+    "id": "Eric",
+    "mentions": 68,
+    "first_chapter": 4,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     19,
+     3,
+     7,
+     2,
+     11,
+     8,
+     18
+    ]
+   },
+   {
+    "id": "Timmy",
+    "mentions": 51,
+    "first_chapter": 1,
+    "by_chapter": [
+     1,
+     0,
+     3,
+     0,
+     0,
+     0,
+     0,
+     14,
+     14,
+     19
+    ]
+   },
+   {
+    "id": "Hauser",
+    "mentions": 27,
+    "first_chapter": 1,
+    "by_chapter": [
+     4,
+     1,
+     1,
+     0,
+     2,
+     5,
+     0,
+     5,
+     5,
+     4
+    ]
+   },
+   {
+    "id": "Linden",
+    "mentions": 24,
+    "first_chapter": 1,
+    "by_chapter": [
+     2,
+     0,
+     1,
+     2,
+     0,
+     5,
+     0,
+     6,
+     7,
+     1
+    ]
+   },
+   {
+    "id": "Donald",
+    "mentions": 23,
+    "first_chapter": 1,
+    "by_chapter": [
+     4,
+     0,
+     4,
+     1,
+     0,
+     1,
+     2,
+     2,
+     6,
+     3
+    ]
+   },
+   {
+    "id": "Conniston",
+    "mentions": 16,
+    "first_chapter": 6,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     6,
+     3,
+     4,
+     2,
+     1
+    ]
+   }
+  ],
+  "edges": [
+   {
+    "a": "Garnet",
+    "b": "Jay",
+    "w": 43
+   },
+   {
+    "a": "Citronella",
+    "b": "Garnet",
+    "w": 38
+   },
+   {
+    "a": "Freebody",
+    "b": "Garnet",
+    "w": 38
+   },
+   {
+    "a": "Eric",
+    "b": "Garnet",
+    "w": 29
+   },
+   {
+    "a": "Garnet",
+    "b": "Timmy",
+    "w": 21
+   },
+   {
+    "a": "Garnet",
+    "b": "Hauser",
+    "w": 19
+   },
+   {
+    "a": "Eric",
+    "b": "Jay",
+    "w": 18
+   },
+   {
+    "a": "Freebody",
+    "b": "Jay",
+    "w": 17
+   },
+   {
+    "a": "Citronella",
+    "b": "Freebody",
+    "w": 15
+   },
+   {
+    "a": "Eric",
+    "b": "Freebody",
+    "w": 15
+   },
+   {
+    "a": "Donald",
+    "b": "Garnet",
+    "w": 14
+   },
+   {
+    "a": "Garnet",
+    "b": "Linden",
+    "w": 13
+   },
+   {
+    "a": "Citronella",
+    "b": "Hauser",
+    "w": 12
+   },
+   {
+    "a": "Freebody",
+    "b": "Timmy",
+    "w": 12
+   },
+   {
+    "a": "Citronella",
+    "b": "Timmy",
+    "w": 12
+   },
+   {
+    "a": "Freebody",
+    "b": "Hauser",
+    "w": 11
+   },
+   {
+    "a": "Citronella",
+    "b": "Jay",
+    "w": 11
+   },
+   {
+    "a": "Conniston",
+    "b": "Garnet",
+    "w": 11
+   },
+   {
+    "a": "Hauser",
+    "b": "Jay",
+    "w": 10
+   },
+   {
+    "a": "Jay",
+    "b": "Timmy",
+    "w": 9
+   },
+   {
+    "a": "Donald",
+    "b": "Jay",
+    "w": 9
+   },
+   {
+    "a": "Freebody",
+    "b": "Linden",
+    "w": 8
+   },
+   {
+    "a": "Eric",
+    "b": "Linden",
+    "w": 8
+   },
+   {
+    "a": "Eric",
+    "b": "Timmy",
+    "w": 8
+   },
+   {
+    "a": "Donald",
+    "b": "Eric",
+    "w": 7
+   },
+   {
+    "a": "Citronella",
+    "b": "Eric",
+    "w": 7
+   },
+   {
+    "a": "Citronella",
+    "b": "Linden",
+    "w": 5
+   },
+   {
+    "a": "Hauser",
+    "b": "Linden",
+    "w": 5
+   },
+   {
+    "a": "Donald",
+    "b": "Timmy",
+    "w": 5
+   },
+   {
+    "a": "Jay",
+    "b": "Linden",
+    "w": 5
+   },
+   {
+    "a": "Eric",
+    "b": "Hauser",
+    "w": 5
+   },
+   {
+    "a": "Donald",
+    "b": "Hauser",
+    "w": 5
+   },
+   {
+    "a": "Citronella",
+    "b": "Donald",
+    "w": 5
+   },
+   {
+    "a": "Donald",
+    "b": "Freebody",
+    "w": 4
+   },
+   {
+    "a": "Donald",
+    "b": "Linden",
+    "w": 4
+   },
+   {
+    "a": "Conniston",
+    "b": "Freebody",
+    "w": 4
+   },
+   {
+    "a": "Linden",
+    "b": "Timmy",
+    "w": 4
+   },
+   {
+    "a": "Conniston",
+    "b": "Timmy",
+    "w": 4
+   },
+   {
+    "a": "Hauser",
+    "b": "Timmy",
+    "w": 4
+   },
+   {
+    "a": "Conniston",
+    "b": "Eric",
+    "w": 3
+   },
+   {
+    "a": "Citronella",
+    "b": "Conniston",
+    "w": 3
+   }
+  ],
+  "slices": 10,
+  "method": "The most-named proper nouns in HathiTrust's per-page word counts (can include places). Two are linked when named on the same page 3+ times. Columns are tenths of the book."
+ }
+}

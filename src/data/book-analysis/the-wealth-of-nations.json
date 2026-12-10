@@ -1,0 +1,836 @@
+{
+ "slug": "the-wealth-of-nations",
+ "source": {
+  "name": "HathiTrust",
+  "id": "inu.39000005711531",
+  "title": "The wealth of nations /",
+  "url": "https://babel.hathitrust.org/cgi/pt?id=inu.39000005711531",
+  "edition": "1910"
+ },
+ "method": "word-counts",
+ "auto": true,
+ "role": "page",
+ "label": null,
+ "words": 203377,
+ "sentences": 7808,
+ "pages": 473,
+ "hours_silent": 13.6,
+ "hours_aloud": 22.6,
+ "difficulty": {
+  "fk_grade": 12.9,
+  "words_per_sentence": 26.0,
+  "median_sentence": null,
+  "long_sentence_share": null,
+  "syllables_per_word": 1.55
+ },
+ "dialogue_share": null,
+ "generated": "2026-12-10",
+ "vocabulary": {
+  "unique_words": 9090,
+  "ttr_1000": 0.346,
+  "rare_share": 0.0277,
+  "distinctive": [
+   {
+    "w": "seignorage",
+    "n": 30
+   },
+   {
+    "w": "conveniency",
+    "n": 17
+   },
+   {
+    "w": "defraying",
+    "n": 28
+   },
+   {
+    "w": "eightpence",
+    "n": 12
+   },
+   {
+    "w": "artificers",
+    "n": 47
+   },
+   {
+    "w": "defrayed",
+    "n": 23
+   },
+   {
+    "w": "exportation",
+    "n": 194
+   },
+   {
+    "w": "spirituous",
+    "n": 13
+   },
+   {
+    "w": "employments",
+    "n": 51
+   },
+   {
+    "w": "taille",
+    "n": 30
+   },
+   {
+    "w": "maltster",
+    "n": 8
+   },
+   {
+    "w": "necessaries",
+    "n": 43
+   },
+   {
+    "w": "expedients",
+    "n": 13
+   },
+   {
+    "w": "capitation",
+    "n": 17
+   },
+   {
+    "w": "merchantable",
+    "n": 8
+   },
+   {
+    "w": "concernant",
+    "n": 8
+   },
+   {
+    "w": "fourpence",
+    "n": 10
+   },
+   {
+    "w": "enjoyments",
+    "n": 13
+   },
+   {
+    "w": "husbandmen",
+    "n": 8
+   },
+   {
+    "w": "effectually",
+    "n": 20
+   },
+   {
+    "w": "soever",
+    "n": 9
+   },
+   {
+    "w": "benefices",
+    "n": 22
+   },
+   {
+    "w": "poundage",
+    "n": 11
+   },
+   {
+    "w": "encouragements",
+    "n": 9
+   }
+  ],
+  "words_to_know": [
+   {
+    "w": "exportation",
+    "n": 194
+   },
+   {
+    "w": "shillings",
+    "n": 161
+   },
+   {
+    "w": "importation",
+    "n": 128
+   },
+   {
+    "w": "mercantile",
+    "n": 83
+   },
+   {
+    "w": "levied",
+    "n": 76
+   },
+   {
+    "w": "excise",
+    "n": 71
+   },
+   {
+    "w": "bounties",
+    "n": 67
+   },
+   {
+    "w": "subsistence",
+    "n": 53
+   },
+   {
+    "w": "employments",
+    "n": 51
+   },
+   {
+    "w": "proprietors",
+    "n": 48
+   },
+   {
+    "w": "necessaries",
+    "n": 43
+   },
+   {
+    "w": "annuities",
+    "n": 43
+   },
+   {
+    "w": "occasioned",
+    "n": 40
+   },
+   {
+    "w": "civilised",
+    "n": 39
+   },
+   {
+    "w": "unproductive",
+    "n": 38
+   },
+   {
+    "w": "drawbacks",
+    "n": 36
+   },
+   {
+    "w": "herrings",
+    "n": 33
+   },
+   {
+    "w": "endeavoured",
+    "n": 32
+   },
+   {
+    "w": "dearer",
+    "n": 31
+   },
+   {
+    "w": "coinage",
+    "n": 31
+   },
+   {
+    "w": "restraints",
+    "n": 29
+   },
+   {
+    "w": "proportioned",
+    "n": 29
+   },
+   {
+    "w": "fishery",
+    "n": 28
+   },
+   {
+    "w": "barbarous",
+    "n": 28
+   },
+   {
+    "w": "liquors",
+    "n": 26
+   },
+   {
+    "w": "labourers",
+    "n": 26
+   },
+   {
+    "w": "consumable",
+    "n": 26
+   },
+   {
+    "w": "adventurers",
+    "n": 26
+   },
+   {
+    "w": "luxuries",
+    "n": 25
+   },
+   {
+    "w": "dominions",
+    "n": 25
+   }
+  ]
+ },
+ "arc": {
+  "points": [
+   -0.308,
+   -0.198,
+   -0.137,
+   -0.099,
+   -0.058,
+   0.011,
+   0.184,
+   0.261,
+   0.41,
+   0.519,
+   0.573,
+   0.696,
+   0.892,
+   1.085,
+   1.221,
+   1.38,
+   1.628,
+   1.788,
+   1.94,
+   2.077,
+   2.126,
+   2.065,
+   1.952,
+   1.812,
+   1.549,
+   1.189,
+   0.878,
+   0.61,
+   0.362,
+   0.203,
+   0.095,
+   -0.026,
+   -0.069,
+   -0.078,
+   -0.028,
+   -0.015,
+   -0.065,
+   -0.095,
+   -0.21,
+   -0.385,
+   -0.46,
+   -0.547,
+   -0.605,
+   -0.632,
+   -0.619,
+   -0.602,
+   -0.612,
+   -0.618,
+   -0.556,
+   -0.517,
+   -0.477,
+   -0.437,
+   -0.471,
+   -0.561,
+   -0.612,
+   -0.671,
+   -0.693,
+   -0.627,
+   -0.607,
+   -0.583,
+   -0.544,
+   -0.412,
+   -0.221,
+   -0.029,
+   0.135,
+   0.239,
+   0.135,
+   0.036,
+   -0.114,
+   -0.284,
+   -0.568,
+   -0.859,
+   -1.161,
+   -1.435,
+   -1.601,
+   -1.647,
+   -1.616,
+   -1.5,
+   -1.396,
+   -1.28,
+   -1.222,
+   -1.168,
+   -1.082,
+   -1.054,
+   -1.035,
+   -1.039,
+   -1.122,
+   -1.163,
+   -1.046,
+   -0.825,
+   -0.534,
+   -0.174,
+   0.192,
+   0.595,
+   0.958,
+   1.421,
+   1.714,
+   1.949,
+   2.17,
+   2.364
+  ],
+  "chapter_marks": [],
+  "method": "VADER word sentiment on each page's word counts (no text), 100 equal slices, smoothed, z-scored"
+ },
+ "cast": {
+  "nodes": [
+   {
+    "id": "Britain",
+    "mentions": 301,
+    "first_chapter": 1,
+    "by_chapter": [
+     29,
+     31,
+     91,
+     11,
+     9,
+     1,
+     12,
+     16,
+     42,
+     59
+    ]
+   },
+   {
+    "id": "England",
+    "mentions": 208,
+    "first_chapter": 1,
+    "by_chapter": [
+     10,
+     48,
+     12,
+     9,
+     11,
+     11,
+     18,
+     23,
+     15,
+     51
+    ]
+   },
+   {
+    "id": "Europe",
+    "mentions": 199,
+    "first_chapter": 1,
+    "by_chapter": [
+     13,
+     35,
+     35,
+     8,
+     22,
+     16,
+     30,
+     10,
+     7,
+     23
+    ]
+   },
+   {
+    "id": "America",
+    "mentions": 143,
+    "first_chapter": 1,
+    "by_chapter": [
+     2,
+     55,
+     32,
+     11,
+     3,
+     0,
+     1,
+     2,
+     4,
+     33
+    ]
+   },
+   {
+    "id": "France",
+    "mentions": 133,
+    "first_chapter": 1,
+    "by_chapter": [
+     6,
+     21,
+     8,
+     8,
+     8,
+     0,
+     15,
+     19,
+     22,
+     26
+    ]
+   },
+   {
+    "id": "Intro",
+    "mentions": 93,
+    "first_chapter": 10,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     93
+    ]
+   },
+   {
+    "id": "East",
+    "mentions": 93,
+    "first_chapter": 1,
+    "by_chapter": [
+     2,
+     12,
+     44,
+     1,
+     2,
+     14,
+     3,
+     1,
+     5,
+     9
+    ]
+   },
+   {
+    "id": "Indies",
+    "mentions": 82,
+    "first_chapter": 1,
+    "by_chapter": [
+     2,
+     20,
+     37,
+     2,
+     4,
+     5,
+     0,
+     2,
+     1,
+     9
+    ]
+   },
+   {
+    "id": "Portugal",
+    "mentions": 76,
+    "first_chapter": 1,
+    "by_chapter": [
+     35,
+     25,
+     10,
+     1,
+     0,
+     0,
+     0,
+     0,
+     0,
+     5
+    ]
+   },
+   {
+    "id": "Spain",
+    "mentions": 73,
+    "first_chapter": 1,
+    "by_chapter": [
+     19,
+     20,
+     8,
+     0,
+     8,
+     1,
+     2,
+     1,
+     6,
+     8
+    ]
+   },
+   {
+    "id": "India",
+    "mentions": 60,
+    "first_chapter": 1,
+    "by_chapter": [
+     1,
+     2,
+     14,
+     0,
+     1,
+     24,
+     4,
+     0,
+     5,
+     9
+    ]
+   },
+   {
+    "id": "George",
+    "mentions": 54,
+    "first_chapter": 2,
+    "by_chapter": [
+     0,
+     3,
+     0,
+     7,
+     5,
+     0,
+     0,
+     0,
+     4,
+     35
+    ]
+   }
+  ],
+  "edges": [
+   {
+    "a": "England",
+    "b": "France",
+    "w": 51
+   },
+   {
+    "a": "Britain",
+    "b": "England",
+    "w": 49
+   },
+   {
+    "a": "America",
+    "b": "Britain",
+    "w": 39
+   },
+   {
+    "a": "Britain",
+    "b": "Europe",
+    "w": 38
+   },
+   {
+    "a": "England",
+    "b": "Europe",
+    "w": 38
+   },
+   {
+    "a": "America",
+    "b": "Europe",
+    "w": 32
+   },
+   {
+    "a": "Britain",
+    "b": "France",
+    "w": 31
+   },
+   {
+    "a": "America",
+    "b": "Indies",
+    "w": 30
+   },
+   {
+    "a": "America",
+    "b": "England",
+    "w": 30
+   },
+   {
+    "a": "Europe",
+    "b": "France",
+    "w": 29
+   },
+   {
+    "a": "East",
+    "b": "Indies",
+    "w": 28
+   },
+   {
+    "a": "East",
+    "b": "India",
+    "w": 26
+   },
+   {
+    "a": "Europe",
+    "b": "Indies",
+    "w": 22
+   },
+   {
+    "a": "East",
+    "b": "Europe",
+    "w": 21
+   },
+   {
+    "a": "Britain",
+    "b": "Indies",
+    "w": 20
+   },
+   {
+    "a": "America",
+    "b": "France",
+    "w": 20
+   },
+   {
+    "a": "Portugal",
+    "b": "Spain",
+    "w": 18
+   },
+   {
+    "a": "England",
+    "b": "Spain",
+    "w": 18
+   },
+   {
+    "a": "America",
+    "b": "East",
+    "w": 17
+   },
+   {
+    "a": "England",
+    "b": "Indies",
+    "w": 16
+   },
+   {
+    "a": "France",
+    "b": "Spain",
+    "w": 15
+   },
+   {
+    "a": "America",
+    "b": "Spain",
+    "w": 15
+   },
+   {
+    "a": "Britain",
+    "b": "Spain",
+    "w": 14
+   },
+   {
+    "a": "India",
+    "b": "Indies",
+    "w": 14
+   },
+   {
+    "a": "Europe",
+    "b": "Spain",
+    "w": 13
+   },
+   {
+    "a": "Britain",
+    "b": "Portugal",
+    "w": 13
+   },
+   {
+    "a": "England",
+    "b": "Portugal",
+    "w": 13
+   },
+   {
+    "a": "France",
+    "b": "Portugal",
+    "w": 13
+   },
+   {
+    "a": "Europe",
+    "b": "India",
+    "w": 13
+   },
+   {
+    "a": "East",
+    "b": "England",
+    "w": 13
+   },
+   {
+    "a": "England",
+    "b": "India",
+    "w": 12
+   },
+   {
+    "a": "Britain",
+    "b": "East",
+    "w": 11
+   },
+   {
+    "a": "Europe",
+    "b": "Portugal",
+    "w": 11
+   },
+   {
+    "a": "America",
+    "b": "Portugal",
+    "w": 11
+   },
+   {
+    "a": "Britain",
+    "b": "George",
+    "w": 11
+   },
+   {
+    "a": "France",
+    "b": "Indies",
+    "w": 9
+   },
+   {
+    "a": "Britain",
+    "b": "India",
+    "w": 9
+   },
+   {
+    "a": "George",
+    "b": "Intro",
+    "w": 8
+   },
+   {
+    "a": "America",
+    "b": "India",
+    "w": 7
+   },
+   {
+    "a": "England",
+    "b": "George",
+    "w": 7
+   },
+   {
+    "a": "America",
+    "b": "George",
+    "w": 7
+   },
+   {
+    "a": "Indies",
+    "b": "Spain",
+    "w": 6
+   },
+   {
+    "a": "Europe",
+    "b": "George",
+    "w": 6
+   },
+   {
+    "a": "East",
+    "b": "France",
+    "w": 6
+   },
+   {
+    "a": "France",
+    "b": "India",
+    "w": 5
+   },
+   {
+    "a": "East",
+    "b": "Spain",
+    "w": 4
+   },
+   {
+    "a": "Indies",
+    "b": "Portugal",
+    "w": 3
+   },
+   {
+    "a": "George",
+    "b": "Indies",
+    "w": 3
+   },
+   {
+    "a": "East",
+    "b": "George",
+    "w": 3
+   },
+   {
+    "a": "George",
+    "b": "India",
+    "w": 3
+   },
+   {
+    "a": "France",
+    "b": "George",
+    "w": 3
+   },
+   {
+    "a": "England",
+    "b": "Intro",
+    "w": 3
+   },
+   {
+    "a": "France",
+    "b": "Intro",
+    "w": 3
+   }
+  ],
+  "slices": 10,
+  "method": "The most-named proper nouns in HathiTrust's per-page word counts (can include places). Two are linked when named on the same page 3+ times. Columns are tenths of the book."
+ }
+}

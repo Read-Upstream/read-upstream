@@ -1,0 +1,731 @@
+{
+ "slug": "slaughterhouse-five",
+ "source": {
+  "name": "HathiTrust",
+  "id": "pst.000027734902",
+  "title": "Slaughterhouse-five; or, The children's crusade : a duty-dance with death.",
+  "url": "https://babel.hathitrust.org/cgi/pt?id=pst.000027734902",
+  "edition": "1969"
+ },
+ "method": "word-counts",
+ "auto": true,
+ "role": "page",
+ "label": null,
+ "words": 50544,
+ "sentences": 4288,
+ "pages": 192,
+ "hours_silent": 3.4,
+ "hours_aloud": 5.6,
+ "difficulty": {
+  "fk_grade": 5.2,
+  "words_per_sentence": 11.8,
+  "median_sentence": null,
+  "long_sentence_share": null,
+  "syllables_per_word": 1.37
+ },
+ "dialogue_share": null,
+ "generated": "2026-12-10",
+ "vocabulary": {
+  "unique_words": 6250,
+  "ttr_1000": 0.421,
+  "rare_share": 0.0316,
+  "distinctive": [
+   {
+    "w": "optometrists",
+    "n": 9
+   },
+   {
+    "w": "boxcar",
+    "n": 10
+   },
+   {
+    "w": "unstuck",
+    "n": 8
+   },
+   {
+    "w": "slaughterhouse",
+    "n": 14
+   },
+   {
+    "w": "saucer",
+    "n": 17
+   },
+   {
+    "w": "hobo",
+    "n": 9
+   },
+   {
+    "w": "azure",
+    "n": 8
+   },
+   {
+    "w": "scouts",
+    "n": 18
+   },
+   {
+    "w": "quartet",
+    "n": 10
+   },
+   {
+    "w": "bombed",
+    "n": 9
+   },
+   {
+    "w": "clocks",
+    "n": 8
+   },
+   {
+    "w": "syrup",
+    "n": 11
+   },
+   {
+    "w": "corporal",
+    "n": 8
+   },
+   {
+    "w": "traveled",
+    "n": 19
+   },
+   {
+    "w": "dome",
+    "n": 13
+   },
+   {
+    "w": "guards",
+    "n": 31
+   },
+   {
+    "w": "upstairs",
+    "n": 10
+   },
+   {
+    "w": "bombers",
+    "n": 8
+   },
+   {
+    "w": "wagon",
+    "n": 10
+   },
+   {
+    "w": "pony",
+    "n": 8
+   },
+   {
+    "w": "airplane",
+    "n": 10
+   },
+   {
+    "w": "spoon",
+    "n": 8
+   },
+   {
+    "w": "prisoners",
+    "n": 24
+   },
+   {
+    "w": "sixty",
+    "n": 8
+   }
+  ],
+  "words_to_know": [
+   {
+    "w": "saucer",
+    "n": 17
+   },
+   {
+    "w": "slaughterhouse",
+    "n": 14
+   },
+   {
+    "w": "boxcar",
+    "n": 10
+   },
+   {
+    "w": "optometrists",
+    "n": 9
+   },
+   {
+    "w": "unstuck",
+    "n": 8
+   },
+   {
+    "w": "overcoat",
+    "n": 7
+   },
+   {
+    "w": "optometrist",
+    "n": 7
+   },
+   {
+    "w": "nestled",
+    "n": 7
+   },
+   {
+    "w": "latrine",
+    "n": 7
+   },
+   {
+    "w": "ventilators",
+    "n": 6
+   },
+   {
+    "w": "saucers",
+    "n": 6
+   },
+   {
+    "w": "ditched",
+    "n": 6
+   },
+   {
+    "w": "coughed",
+    "n": 6
+   },
+   {
+    "w": "barbershop",
+    "n": 6
+   },
+   {
+    "w": "ventilator",
+    "n": 5
+   },
+   {
+    "w": "spoons",
+    "n": 5
+   },
+   {
+    "w": "scrawny",
+    "n": 5
+   },
+   {
+    "w": "rumpus",
+    "n": 5
+   },
+   {
+    "w": "pitiful",
+    "n": 5
+   },
+   {
+    "w": "monograph",
+    "n": 5
+   },
+   {
+    "w": "magnetism",
+    "n": 5
+   },
+   {
+    "w": "lumps",
+    "n": 5
+   },
+   {
+    "w": "giraffes",
+    "n": 5
+   },
+   {
+    "w": "cufflinks",
+    "n": 5
+   },
+   {
+    "w": "clogs",
+    "n": 5
+   },
+   {
+    "w": "candlelight",
+    "n": 5
+   },
+   {
+    "w": "bobbing",
+    "n": 5
+   },
+   {
+    "w": "barked",
+    "n": 5
+   },
+   {
+    "w": "antitank",
+    "n": 5
+   },
+   {
+    "w": "woolen",
+    "n": 4
+   }
+  ]
+ },
+ "arc": {
+  "points": [
+   0.226,
+   0.362,
+   0.469,
+   0.562,
+   0.544,
+   0.679,
+   0.821,
+   0.81,
+   0.789,
+   0.649,
+   0.434,
+   0.174,
+   -0.102,
+   -0.28,
+   -0.534,
+   -0.864,
+   -1.07,
+   -1.226,
+   -1.251,
+   -1.254,
+   -1.225,
+   -1.124,
+   -1.001,
+   -0.876,
+   -0.702,
+   -0.572,
+   -0.498,
+   -0.502,
+   -0.471,
+   -0.43,
+   -0.582,
+   -0.764,
+   -0.959,
+   -1.021,
+   -1.063,
+   -1.045,
+   -0.974,
+   -0.867,
+   -0.724,
+   -0.331,
+   0.049,
+   0.545,
+   0.805,
+   1.048,
+   1.296,
+   1.575,
+   1.769,
+   1.885,
+   1.919,
+   2.011,
+   1.929,
+   1.964,
+   1.948,
+   1.821,
+   1.647,
+   1.477,
+   1.343,
+   1.066,
+   0.682,
+   0.333,
+   0.038,
+   -0.201,
+   -0.305,
+   -0.478,
+   -0.661,
+   -0.792,
+   -0.819,
+   -0.806,
+   -0.658,
+   -0.613,
+   -0.526,
+   -0.453,
+   -0.28,
+   -0.014,
+   0.202,
+   0.394,
+   0.657,
+   0.787,
+   0.924,
+   0.916,
+   0.817,
+   0.595,
+   0.205,
+   -0.253,
+   -0.686,
+   -1.167,
+   -1.549,
+   -1.818,
+   -1.875,
+   -1.841,
+   -1.702,
+   -1.396,
+   -0.981,
+   -0.521,
+   -0.046,
+   0.329,
+   0.57,
+   0.734,
+   0.888,
+   1.067
+  ],
+  "chapter_marks": [],
+  "method": "VADER word sentiment on each page's word counts (no text), 100 equal slices, smoothed, z-scored"
+ },
+ "cast": {
+  "nodes": [
+   {
+    "id": "Billy",
+    "mentions": 808,
+    "first_chapter": 2,
+    "by_chapter": [
+     0,
+     92,
+     115,
+     114,
+     91,
+     95,
+     59,
+     74,
+     79,
+     89
+    ]
+   },
+   {
+    "id": "Pilgrim",
+    "mentions": 122,
+    "first_chapter": 2,
+    "by_chapter": [
+     0,
+     7,
+     12,
+     24,
+     15,
+     10,
+     14,
+     13,
+     14,
+     13
+    ]
+   },
+   {
+    "id": "Dresden",
+    "mentions": 87,
+    "first_chapter": 1,
+    "by_chapter": [
+     24,
+     0,
+     1,
+     0,
+     4,
+     2,
+     10,
+     14,
+     21,
+     11
+    ]
+   },
+   {
+    "id": "Trout",
+    "mentions": 71,
+    "first_chapter": 5,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     0,
+     5,
+     5,
+     0,
+     44,
+     9,
+     8
+    ]
+   },
+   {
+    "id": "Derby",
+    "mentions": 54,
+    "first_chapter": 1,
+    "by_chapter": [
+     1,
+     0,
+     0,
+     0,
+     11,
+     11,
+     16,
+     13,
+     1,
+     1
+    ]
+   },
+   {
+    "id": "Lazzaro",
+    "mentions": 45,
+    "first_chapter": 1,
+    "by_chapter": [
+     1,
+     0,
+     0,
+     0,
+     6,
+     5,
+     31,
+     2,
+     0,
+     0
+    ]
+   },
+   {
+    "id": "Valencia",
+    "mentions": 44,
+    "first_chapter": 3,
+    "by_chapter": [
+     0,
+     0,
+     1,
+     3,
+     0,
+     19,
+     0,
+     2,
+     19,
+     0
+    ]
+   },
+   {
+    "id": "Ilium",
+    "mentions": 42,
+    "first_chapter": 2,
+    "by_chapter": [
+     0,
+     15,
+     6,
+     1,
+     1,
+     7,
+     4,
+     4,
+     2,
+     2
+    ]
+   },
+   {
+    "id": "Rumfoord",
+    "mentions": 41,
+    "first_chapter": 6,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     3,
+     0,
+     0,
+     32,
+     6
+    ]
+   },
+   {
+    "id": "Tralfamadore",
+    "mentions": 35,
+    "first_chapter": 2,
+    "by_chapter": [
+     0,
+     11,
+     0,
+     5,
+     5,
+     6,
+     3,
+     0,
+     0,
+     5
+    ]
+   },
+   {
+    "id": "Rosewater",
+    "mentions": 32,
+    "first_chapter": 5,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     0,
+     20,
+     10,
+     0,
+     2,
+     0,
+     0
+    ]
+   },
+   {
+    "id": "O'Hare",
+    "mentions": 29,
+    "first_chapter": 1,
+    "by_chapter": [
+     23,
+     0,
+     0,
+     1,
+     0,
+     0,
+     0,
+     0,
+     0,
+     5
+    ]
+   }
+  ],
+  "edges": [
+   {
+    "a": "Billy",
+    "b": "Pilgrim",
+    "w": 88
+   },
+   {
+    "a": "Billy",
+    "b": "Dresden",
+    "w": 31
+   },
+   {
+    "a": "Billy",
+    "b": "Ilium",
+    "w": 28
+   },
+   {
+    "a": "Billy",
+    "b": "Tralfamadore",
+    "w": 24
+   },
+   {
+    "a": "Dresden",
+    "b": "Pilgrim",
+    "w": 22
+   },
+   {
+    "a": "Billy",
+    "b": "Derby",
+    "w": 21
+   },
+   {
+    "a": "Billy",
+    "b": "Valencia",
+    "w": 18
+   },
+   {
+    "a": "Ilium",
+    "b": "Pilgrim",
+    "w": 17
+   },
+   {
+    "a": "Billy",
+    "b": "Trout",
+    "w": 16
+   },
+   {
+    "a": "Derby",
+    "b": "Dresden",
+    "w": 13
+   },
+   {
+    "a": "Derby",
+    "b": "Pilgrim",
+    "w": 13
+   },
+   {
+    "a": "Pilgrim",
+    "b": "Valencia",
+    "w": 12
+   },
+   {
+    "a": "Dresden",
+    "b": "O'Hare",
+    "w": 11
+   },
+   {
+    "a": "Pilgrim",
+    "b": "Tralfamadore",
+    "w": 11
+   },
+   {
+    "a": "Billy",
+    "b": "Lazzaro",
+    "w": 10
+   },
+   {
+    "a": "Derby",
+    "b": "Lazzaro",
+    "w": 10
+   },
+   {
+    "a": "Billy",
+    "b": "Rumfoord",
+    "w": 10
+   },
+   {
+    "a": "Ilium",
+    "b": "Valencia",
+    "w": 9
+   },
+   {
+    "a": "Pilgrim",
+    "b": "Trout",
+    "w": 9
+   },
+   {
+    "a": "Dresden",
+    "b": "Lazzaro",
+    "w": 8
+   },
+   {
+    "a": "Billy",
+    "b": "Rosewater",
+    "w": 8
+   },
+   {
+    "a": "Pilgrim",
+    "b": "Rumfoord",
+    "w": 8
+   },
+   {
+    "a": "Dresden",
+    "b": "Rumfoord",
+    "w": 8
+   },
+   {
+    "a": "Lazzaro",
+    "b": "Pilgrim",
+    "w": 7
+   },
+   {
+    "a": "Rosewater",
+    "b": "Trout",
+    "w": 6
+   },
+   {
+    "a": "Trout",
+    "b": "Valencia",
+    "w": 5
+   },
+   {
+    "a": "Ilium",
+    "b": "Tralfamadore",
+    "w": 4
+   },
+   {
+    "a": "Dresden",
+    "b": "Ilium",
+    "w": 4
+   },
+   {
+    "a": "Dresden",
+    "b": "Trout",
+    "w": 3
+   },
+   {
+    "a": "Rosewater",
+    "b": "Valencia",
+    "w": 3
+   },
+   {
+    "a": "Dresden",
+    "b": "Tralfamadore",
+    "w": 3
+   },
+   {
+    "a": "Rumfoord",
+    "b": "Valencia",
+    "w": 3
+   }
+  ],
+  "slices": 10,
+  "method": "The most-named proper nouns in HathiTrust's per-page word counts (can include places). Two are linked when named on the same page 3+ times. Columns are tenths of the book."
+ }
+}

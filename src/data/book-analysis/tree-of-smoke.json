@@ -1,0 +1,776 @@
+{
+ "slug": "tree-of-smoke",
+ "source": {
+  "name": "HathiTrust",
+  "id": "mdp.39015070739217",
+  "title": "Tree of smoke /",
+  "url": "https://babel.hathitrust.org/cgi/pt?id=mdp.39015070739217",
+  "edition": "2007"
+ },
+ "method": "word-counts",
+ "auto": true,
+ "role": "page",
+ "label": null,
+ "words": 211699,
+ "sentences": 21365,
+ "pages": 619,
+ "hours_silent": 14.1,
+ "hours_aloud": 23.5,
+ "difficulty": {
+  "fk_grade": 4.0,
+  "words_per_sentence": 9.9,
+  "median_sentence": null,
+  "long_sentence_share": null,
+  "syllables_per_word": 1.34
+ },
+ "dialogue_share": null,
+ "generated": "2026-12-10",
+ "vocabulary": {
+  "unique_words": 14481,
+  "ttr_1000": 0.445,
+  "rare_share": 0.0331,
+  "distinctive": [
+   {
+    "w": "footlockers",
+    "n": 20
+   },
+   {
+    "w": "shuan",
+    "n": 10
+   },
+   {
+    "w": "aswang",
+    "n": 26
+   },
+   {
+    "w": "mamasan",
+    "n": 8
+   },
+   {
+    "w": "papasan",
+    "n": 10
+   },
+   {
+    "w": "sanan",
+    "n": 8
+   },
+   {
+    "w": "datus",
+    "n": 12
+   },
+   {
+    "w": "paddies",
+    "n": 24
+   },
+   {
+    "w": "dair",
+    "n": 8
+   },
+   {
+    "w": "headman",
+    "n": 16
+   },
+   {
+    "w": "cyclo",
+    "n": 9
+   },
+   {
+    "w": "squatted",
+    "n": 17
+   },
+   {
+    "w": "bandanna",
+    "n": 9
+   },
+   {
+    "w": "fatigues",
+    "n": 13
+   },
+   {
+    "w": "hooch",
+    "n": 12
+   },
+   {
+    "w": "barangay",
+    "n": 8
+   },
+   {
+    "w": "sipped",
+    "n": 13
+   },
+   {
+    "w": "rattan",
+    "n": 10
+   },
+   {
+    "w": "colonel",
+    "n": 562
+   },
+   {
+    "w": "pyre",
+    "n": 10
+   },
+   {
+    "w": "firecrackers",
+    "n": 10
+   },
+   {
+    "w": "polygraph",
+    "n": 12
+   },
+   {
+    "w": "peered",
+    "n": 9
+   },
+   {
+    "w": "ashtray",
+    "n": 10
+   }
+  ],
+  "words_to_know": [
+   {
+    "w": "paddies",
+    "n": 24
+   },
+   {
+    "w": "leapt",
+    "n": 21
+   },
+   {
+    "w": "ville",
+    "n": 18
+   },
+   {
+    "w": "squatted",
+    "n": 17
+   },
+   {
+    "w": "headman",
+    "n": 16
+   },
+   {
+    "w": "jukebox",
+    "n": 15
+   },
+   {
+    "w": "gripped",
+    "n": 14
+   },
+   {
+    "w": "sipped",
+    "n": 13
+   },
+   {
+    "w": "fatigues",
+    "n": 13
+   },
+   {
+    "w": "crawled",
+    "n": 13
+   },
+   {
+    "w": "briefcase",
+    "n": 13
+   },
+   {
+    "w": "polygraph",
+    "n": 12
+   },
+   {
+    "w": "motorbike",
+    "n": 12
+   },
+   {
+    "w": "hooch",
+    "n": 12
+   },
+   {
+    "w": "paces",
+    "n": 11
+   },
+   {
+    "w": "incense",
+    "n": 11
+   },
+   {
+    "w": "hunched",
+    "n": 11
+   },
+   {
+    "w": "shone",
+    "n": 10
+   },
+   {
+    "w": "rattan",
+    "n": 10
+   },
+   {
+    "w": "netting",
+    "n": 10
+   },
+   {
+    "w": "mortars",
+    "n": 10
+   },
+   {
+    "w": "guerrillas",
+    "n": 10
+   },
+   {
+    "w": "firecrackers",
+    "n": 10
+   },
+   {
+    "w": "clutched",
+    "n": 10
+   },
+   {
+    "w": "clapped",
+    "n": 10
+   },
+   {
+    "w": "ashtray",
+    "n": 10
+   },
+   {
+    "w": "superstitious",
+    "n": 9
+   },
+   {
+    "w": "stairwell",
+    "n": 9
+   },
+   {
+    "w": "slacks",
+    "n": 9
+   },
+   {
+    "w": "peered",
+    "n": 9
+   }
+  ]
+ },
+ "arc": {
+  "points": [
+   -0.396,
+   -0.315,
+   -0.2,
+   -0.098,
+   0.016,
+   0.244,
+   0.435,
+   0.58,
+   0.71,
+   0.908,
+   1.066,
+   1.134,
+   1.229,
+   1.264,
+   1.273,
+   1.331,
+   1.353,
+   1.365,
+   1.302,
+   1.262,
+   1.338,
+   1.354,
+   1.419,
+   1.491,
+   1.415,
+   1.375,
+   1.329,
+   1.277,
+   1.22,
+   1.086,
+   0.931,
+   0.753,
+   0.6,
+   0.539,
+   0.466,
+   0.411,
+   0.357,
+   0.216,
+   0.009,
+   -0.197,
+   -0.43,
+   -0.719,
+   -1.014,
+   -1.355,
+   -1.705,
+   -2.01,
+   -2.165,
+   -2.222,
+   -2.201,
+   -2.12,
+   -1.982,
+   -1.816,
+   -1.507,
+   -1.182,
+   -0.853,
+   -0.593,
+   -0.343,
+   -0.101,
+   0.123,
+   0.346,
+   0.528,
+   0.565,
+   0.646,
+   0.694,
+   0.725,
+   0.745,
+   0.741,
+   0.675,
+   0.533,
+   0.382,
+   0.276,
+   0.06,
+   -0.139,
+   -0.308,
+   -0.477,
+   -0.724,
+   -0.978,
+   -1.128,
+   -1.215,
+   -1.276,
+   -1.25,
+   -1.226,
+   -1.226,
+   -1.219,
+   -1.093,
+   -0.854,
+   -0.664,
+   -0.532,
+   -0.424,
+   -0.377,
+   -0.293,
+   -0.156,
+   -0.042,
+   0.011,
+   0.033,
+   0.101,
+   0.124,
+   0.167,
+   0.266,
+   0.33
+  ],
+  "chapter_marks": [],
+  "method": "VADER word sentiment on each page's word counts (no text), 100 equal slices, smoothed, z-scored"
+ },
+ "cast": {
+  "nodes": [
+   {
+    "id": "James",
+    "mentions": 418,
+    "first_chapter": 1,
+    "by_chapter": [
+     15,
+     10,
+     62,
+     47,
+     86,
+     107,
+     1,
+     0,
+     90,
+     0
+    ]
+   },
+   {
+    "id": "Hao",
+    "mentions": 311,
+    "first_chapter": 1,
+    "by_chapter": [
+     52,
+     0,
+     46,
+     14,
+     31,
+     29,
+     74,
+     60,
+     5,
+     0
+    ]
+   },
+   {
+    "id": "Sands",
+    "mentions": 308,
+    "first_chapter": 1,
+    "by_chapter": [
+     52,
+     59,
+     21,
+     23,
+     10,
+     4,
+     40,
+     52,
+     29,
+     18
+    ]
+   },
+   {
+    "id": "Trung",
+    "mentions": 163,
+    "first_chapter": 1,
+    "by_chapter": [
+     17,
+     0,
+     13,
+     0,
+     5,
+     1,
+     50,
+     70,
+     7,
+     0
+    ]
+   },
+   {
+    "id": "Kathy",
+    "mentions": 144,
+    "first_chapter": 2,
+    "by_chapter": [
+     0,
+     34,
+     6,
+     9,
+     22,
+     10,
+     0,
+     1,
+     18,
+     44
+    ]
+   },
+   {
+    "id": "Crodelle",
+    "mentions": 136,
+    "first_chapter": 7,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     59,
+     28,
+     49,
+     0
+    ]
+   },
+   {
+    "id": "Houston",
+    "mentions": 129,
+    "first_chapter": 1,
+    "by_chapter": [
+     32,
+     5,
+     21,
+     16,
+     26,
+     9,
+     0,
+     0,
+     20,
+     0
+    ]
+   },
+   {
+    "id": "Minh",
+    "mentions": 114,
+    "first_chapter": 1,
+    "by_chapter": [
+     19,
+     0,
+     4,
+     19,
+     18,
+     1,
+     14,
+     34,
+     4,
+     1
+    ]
+   },
+   {
+    "id": "Jimmy",
+    "mentions": 107,
+    "first_chapter": 3,
+    "by_chapter": [
+     0,
+     0,
+     12,
+     30,
+     11,
+     13,
+     6,
+     27,
+     2,
+     6
+    ]
+   },
+   {
+    "id": "Voss",
+    "mentions": 98,
+    "first_chapter": 3,
+    "by_chapter": [
+     0,
+     0,
+     17,
+     13,
+     2,
+     1,
+     47,
+     17,
+     1,
+     0
+    ]
+   },
+   {
+    "id": "Saigon",
+    "mentions": 87,
+    "first_chapter": 1,
+    "by_chapter": [
+     14,
+     2,
+     13,
+     5,
+     8,
+     9,
+     15,
+     10,
+     5,
+     6
+    ]
+   },
+   {
+    "id": "Vietnam",
+    "mentions": 83,
+    "first_chapter": 1,
+    "by_chapter": [
+     21,
+     4,
+     13,
+     7,
+     4,
+     3,
+     10,
+     9,
+     6,
+     6
+    ]
+   }
+  ],
+  "edges": [
+   {
+    "a": "Hao",
+    "b": "Trung",
+    "w": 34
+   },
+   {
+    "a": "Houston",
+    "b": "James",
+    "w": 29
+   },
+   {
+    "a": "Crodelle",
+    "b": "Sands",
+    "w": 28
+   },
+   {
+    "a": "Hao",
+    "b": "Minh",
+    "w": 26
+   },
+   {
+    "a": "Saigon",
+    "b": "Sands",
+    "w": 26
+   },
+   {
+    "a": "Hao",
+    "b": "Sands",
+    "w": 25
+   },
+   {
+    "a": "Sands",
+    "b": "Voss",
+    "w": 25
+   },
+   {
+    "a": "Hao",
+    "b": "Saigon",
+    "w": 22
+   },
+   {
+    "a": "Crodelle",
+    "b": "Voss",
+    "w": 20
+   },
+   {
+    "a": "James",
+    "b": "Vietnam",
+    "w": 16
+   },
+   {
+    "a": "Hao",
+    "b": "Jimmy",
+    "w": 15
+   },
+   {
+    "a": "Sands",
+    "b": "Vietnam",
+    "w": 14
+   },
+   {
+    "a": "Kathy",
+    "b": "Sands",
+    "w": 14
+   },
+   {
+    "a": "Jimmy",
+    "b": "Sands",
+    "w": 14
+   },
+   {
+    "a": "Sands",
+    "b": "Trung",
+    "w": 14
+   },
+   {
+    "a": "Minh",
+    "b": "Saigon",
+    "w": 12
+   },
+   {
+    "a": "Saigon",
+    "b": "Vietnam",
+    "w": 12
+   },
+   {
+    "a": "Saigon",
+    "b": "Trung",
+    "w": 12
+   },
+   {
+    "a": "Jimmy",
+    "b": "Trung",
+    "w": 12
+   },
+   {
+    "a": "Crodelle",
+    "b": "Hao",
+    "w": 11
+   },
+   {
+    "a": "Houston",
+    "b": "Vietnam",
+    "w": 10
+   },
+   {
+    "a": "Minh",
+    "b": "Sands",
+    "w": 10
+   },
+   {
+    "a": "Hao",
+    "b": "Vietnam",
+    "w": 10
+   },
+   {
+    "a": "Minh",
+    "b": "Trung",
+    "w": 9
+   },
+   {
+    "a": "James",
+    "b": "Saigon",
+    "w": 8
+   },
+   {
+    "a": "Kathy",
+    "b": "Saigon",
+    "w": 8
+   },
+   {
+    "a": "Kathy",
+    "b": "Vietnam",
+    "w": 8
+   },
+   {
+    "a": "Jimmy",
+    "b": "Voss",
+    "w": 8
+   },
+   {
+    "a": "Saigon",
+    "b": "Voss",
+    "w": 7
+   },
+   {
+    "a": "Jimmy",
+    "b": "Saigon",
+    "w": 7
+   },
+   {
+    "a": "Jimmy",
+    "b": "Minh",
+    "w": 7
+   },
+   {
+    "a": "Crodelle",
+    "b": "Trung",
+    "w": 7
+   },
+   {
+    "a": "James",
+    "b": "Kathy",
+    "w": 6
+   },
+   {
+    "a": "Crodelle",
+    "b": "Saigon",
+    "w": 6
+   },
+   {
+    "a": "Trung",
+    "b": "Vietnam",
+    "w": 5
+   },
+   {
+    "a": "Hao",
+    "b": "Voss",
+    "w": 5
+   },
+   {
+    "a": "Minh",
+    "b": "Vietnam",
+    "w": 4
+   },
+   {
+    "a": "James",
+    "b": "Sands",
+    "w": 3
+   },
+   {
+    "a": "James",
+    "b": "Voss",
+    "w": 3
+   },
+   {
+    "a": "Vietnam",
+    "b": "Voss",
+    "w": 3
+   },
+   {
+    "a": "Jimmy",
+    "b": "Vietnam",
+    "w": 3
+   }
+  ],
+  "slices": 10,
+  "method": "The most-named proper nouns in HathiTrust's per-page word counts (can include places). Two are linked when named on the same page 3+ times. Columns are tenths of the book."
+ }
+}

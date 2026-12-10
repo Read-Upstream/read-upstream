@@ -1,0 +1,741 @@
+{
+ "slug": "the-berlin-stories",
+ "source": {
+  "name": "HathiTrust",
+  "id": "mdp.39015000688526",
+  "title": "The Berlin stories.",
+  "url": "https://babel.hathitrust.org/cgi/pt?id=mdp.39015000688526",
+  "edition": "1945"
+ },
+ "method": "word-counts",
+ "auto": true,
+ "role": "page",
+ "label": null,
+ "words": 132599,
+ "sentences": 12242,
+ "pages": 412,
+ "hours_silent": 8.8,
+ "hours_aloud": 14.7,
+ "difficulty": {
+  "fk_grade": 4.8,
+  "words_per_sentence": 10.8,
+  "median_sentence": null,
+  "long_sentence_share": null,
+  "syllables_per_word": 1.37
+ },
+ "dialogue_share": null,
+ "generated": "2026-12-10",
+ "vocabulary": {
+  "unique_words": 10289,
+  "ttr_1000": 0.449,
+  "rare_share": 0.0342,
+  "distinctive": [
+   {
+    "w": "uneasily",
+    "n": 16
+   },
+   {
+    "w": "gleamed",
+    "n": 8
+   },
+   {
+    "w": "lodgers",
+    "n": 11
+   },
+   {
+    "w": "gaily",
+    "n": 8
+   },
+   {
+    "w": "yawned",
+    "n": 9
+   },
+   {
+    "w": "grinned",
+    "n": 29
+   },
+   {
+    "w": "furtive",
+    "n": 10
+   },
+   {
+    "w": "murmured",
+    "n": 11
+   },
+   {
+    "w": "monocle",
+    "n": 9
+   },
+   {
+    "w": "exclaimed",
+    "n": 34
+   },
+   {
+    "w": "gramophone",
+    "n": 13
+   },
+   {
+    "w": "overcoat",
+    "n": 15
+   },
+   {
+    "w": "blushed",
+    "n": 10
+   },
+   {
+    "w": "sighed",
+    "n": 25
+   },
+   {
+    "w": "triumphantly",
+    "n": 8
+   },
+   {
+    "w": "giggled",
+    "n": 13
+   },
+   {
+    "w": "brightened",
+    "n": 9
+   },
+   {
+    "w": "sanatorium",
+    "n": 8
+   },
+   {
+    "w": "marvellous",
+    "n": 31
+   },
+   {
+    "w": "smiled",
+    "n": 85
+   },
+   {
+    "w": "glanced",
+    "n": 17
+   },
+   {
+    "w": "landlady",
+    "n": 9
+   },
+   {
+    "w": "solemnly",
+    "n": 12
+   },
+   {
+    "w": "faintly",
+    "n": 12
+   }
+  ],
+  "words_to_know": [
+   {
+    "w": "exclaimed",
+    "n": 34
+   },
+   {
+    "w": "grinned",
+    "n": 29
+   },
+   {
+    "w": "sighed",
+    "n": 25
+   },
+   {
+    "w": "nervously",
+    "n": 19
+   },
+   {
+    "w": "glanced",
+    "n": 17
+   },
+   {
+    "w": "uneasily",
+    "n": 16
+   },
+   {
+    "w": "overcoat",
+    "n": 15
+   },
+   {
+    "w": "shabby",
+    "n": 14
+   },
+   {
+    "w": "hurried",
+    "n": 13
+   },
+   {
+    "w": "gramophone",
+    "n": 13
+   },
+   {
+    "w": "giggled",
+    "n": 13
+   },
+   {
+    "w": "uttered",
+    "n": 12
+   },
+   {
+    "w": "solemnly",
+    "n": 12
+   },
+   {
+    "w": "faintly",
+    "n": 12
+   },
+   {
+    "w": "murmured",
+    "n": 11
+   },
+   {
+    "w": "lodgers",
+    "n": 11
+   },
+   {
+    "w": "furtive",
+    "n": 10
+   },
+   {
+    "w": "blushed",
+    "n": 10
+   },
+   {
+    "w": "yawned",
+    "n": 9
+   },
+   {
+    "w": "unkind",
+    "n": 9
+   },
+   {
+    "w": "truthfully",
+    "n": 9
+   },
+   {
+    "w": "puzzled",
+    "n": 9
+   },
+   {
+    "w": "monocle",
+    "n": 9
+   },
+   {
+    "w": "lighted",
+    "n": 9
+   },
+   {
+    "w": "landlady",
+    "n": 9
+   },
+   {
+    "w": "handkerchief",
+    "n": 9
+   },
+   {
+    "w": "dismay",
+    "n": 9
+   },
+   {
+    "w": "curiously",
+    "n": 9
+   },
+   {
+    "w": "cognac",
+    "n": 9
+   },
+   {
+    "w": "brightened",
+    "n": 9
+   }
+  ]
+ },
+ "arc": {
+  "points": [
+   0.941,
+   0.986,
+   0.968,
+   1.012,
+   1.058,
+   1.128,
+   1.193,
+   1.218,
+   1.262,
+   1.197,
+   1.113,
+   1.085,
+   0.873,
+   0.601,
+   0.345,
+   0.083,
+   -0.188,
+   -0.532,
+   -0.724,
+   -0.816,
+   -0.857,
+   -0.709,
+   -0.507,
+   -0.317,
+   -0.129,
+   0.084,
+   0.385,
+   0.631,
+   0.727,
+   0.732,
+   0.683,
+   0.699,
+   0.674,
+   0.606,
+   0.484,
+   0.281,
+   0.025,
+   -0.139,
+   -0.299,
+   -0.501,
+   -0.797,
+   -0.937,
+   -1.027,
+   -1.021,
+   -0.983,
+   -0.791,
+   -0.646,
+   -0.441,
+   -0.118,
+   0.237,
+   0.442,
+   0.705,
+   0.895,
+   1.144,
+   1.247,
+   1.369,
+   1.463,
+   1.474,
+   1.478,
+   1.482,
+   1.366,
+   1.271,
+   1.085,
+   0.88,
+   0.712,
+   0.469,
+   0.203,
+   -0.081,
+   -0.336,
+   -0.473,
+   -0.716,
+   -0.9,
+   -1.035,
+   -1.147,
+   -1.205,
+   -1.218,
+   -1.216,
+   -1.085,
+   -1.009,
+   -0.71,
+   -0.422,
+   -0.081,
+   0.079,
+   0.29,
+   0.491,
+   0.657,
+   0.602,
+   0.499,
+   0.245,
+   -0.053,
+   -0.452,
+   -0.699,
+   -1.038,
+   -1.472,
+   -1.87,
+   -2.144,
+   -2.295,
+   -2.448,
+   -2.59,
+   -2.684
+  ],
+  "chapter_marks": [],
+  "method": "VADER word sentiment on each page's word counts (no text), 100 equal slices, smoothed, z-scored"
+ },
+ "cast": {
+  "nodes": [
+   {
+    "id": "Arthur",
+    "mentions": 522,
+    "first_chapter": 1,
+    "by_chapter": [
+     60,
+     149,
+     130,
+     90,
+     93,
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "id": "Otto",
+    "mentions": 272,
+    "first_chapter": 2,
+    "by_chapter": [
+     0,
+     29,
+     23,
+     0,
+     17,
+     0,
+     52,
+     121,
+     30,
+     0
+    ]
+   },
+   {
+    "id": "Sally",
+    "mentions": 252,
+    "first_chapter": 5,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     0,
+     1,
+     147,
+     82,
+     0,
+     22,
+     0
+    ]
+   },
+   {
+    "id": "Frl",
+    "mentions": 249,
+    "first_chapter": 1,
+    "by_chapter": [
+     3,
+     2,
+     37,
+     8,
+     78,
+     74,
+     18,
+     0,
+     3,
+     26
+    ]
+   },
+   {
+    "id": "Schroeder",
+    "mentions": 169,
+    "first_chapter": 1,
+    "by_chapter": [
+     4,
+     2,
+     35,
+     8,
+     59,
+     33,
+     13,
+     0,
+     0,
+     15
+    ]
+   },
+   {
+    "id": "Peter",
+    "mentions": 164,
+    "first_chapter": 2,
+    "by_chapter": [
+     0,
+     1,
+     0,
+     0,
+     0,
+     0,
+     87,
+     72,
+     0,
+     4
+    ]
+   },
+   {
+    "id": "Norris",
+    "mentions": 138,
+    "first_chapter": 1,
+    "by_chapter": [
+     63,
+     14,
+     24,
+     26,
+     11,
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "id": "William",
+    "mentions": 128,
+    "first_chapter": 1,
+    "by_chapter": [
+     13,
+     36,
+     22,
+     29,
+     25,
+     0,
+     0,
+     3,
+     0,
+     0
+    ]
+   },
+   {
+    "id": "Nowak",
+    "mentions": 113,
+    "first_chapter": 7,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     2,
+     82,
+     29,
+     0
+    ]
+   },
+   {
+    "id": "Bernhard",
+    "mentions": 109,
+    "first_chapter": 9,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     63,
+     46
+    ]
+   },
+   {
+    "id": "Natalia",
+    "mentions": 103,
+    "first_chapter": 9,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     94,
+     9
+    ]
+   },
+   {
+    "id": "Berlin",
+    "mentions": 98,
+    "first_chapter": 1,
+    "by_chapter": [
+     6,
+     11,
+     10,
+     3,
+     10,
+     12,
+     9,
+     9,
+     7,
+     21
+    ]
+   }
+  ],
+  "edges": [
+   {
+    "a": "Arthur",
+    "b": "William",
+    "w": 82
+   },
+   {
+    "a": "Frl",
+    "b": "Schroeder",
+    "w": 70
+   },
+   {
+    "a": "Arthur",
+    "b": "Norris",
+    "w": 38
+   },
+   {
+    "a": "Arthur",
+    "b": "Frl",
+    "w": 32
+   },
+   {
+    "a": "Arthur",
+    "b": "Schroeder",
+    "w": 31
+   },
+   {
+    "a": "Nowak",
+    "b": "Otto",
+    "w": 30
+   },
+   {
+    "a": "Berlin",
+    "b": "Frl",
+    "w": 25
+   },
+   {
+    "a": "Otto",
+    "b": "Peter",
+    "w": 22
+   },
+   {
+    "a": "Berlin",
+    "b": "Schroeder",
+    "w": 21
+   },
+   {
+    "a": "Arthur",
+    "b": "Otto",
+    "w": 20
+   },
+   {
+    "a": "Frl",
+    "b": "Norris",
+    "w": 20
+   },
+   {
+    "a": "Norris",
+    "b": "Schroeder",
+    "w": 19
+   },
+   {
+    "a": "Frl",
+    "b": "William",
+    "w": 18
+   },
+   {
+    "a": "Schroeder",
+    "b": "William",
+    "w": 18
+   },
+   {
+    "a": "Arthur",
+    "b": "Berlin",
+    "w": 18
+   },
+   {
+    "a": "Frl",
+    "b": "Sally",
+    "w": 17
+   },
+   {
+    "a": "Berlin",
+    "b": "Otto",
+    "w": 14
+   },
+   {
+    "a": "Sally",
+    "b": "Schroeder",
+    "w": 14
+   },
+   {
+    "a": "Norris",
+    "b": "William",
+    "w": 13
+   },
+   {
+    "a": "Bernhard",
+    "b": "Natalia",
+    "w": 13
+   },
+   {
+    "a": "Berlin",
+    "b": "Norris",
+    "w": 11
+   },
+   {
+    "a": "Berlin",
+    "b": "William",
+    "w": 11
+   },
+   {
+    "a": "Berlin",
+    "b": "Sally",
+    "w": 11
+   },
+   {
+    "a": "Berlin",
+    "b": "Peter",
+    "w": 10
+   },
+   {
+    "a": "Frl",
+    "b": "Otto",
+    "w": 9
+   },
+   {
+    "a": "Otto",
+    "b": "Schroeder",
+    "w": 8
+   },
+   {
+    "a": "Otto",
+    "b": "William",
+    "w": 7
+   },
+   {
+    "a": "Berlin",
+    "b": "Bernhard",
+    "w": 7
+   },
+   {
+    "a": "Norris",
+    "b": "Otto",
+    "w": 6
+   },
+   {
+    "a": "Natalia",
+    "b": "Sally",
+    "w": 6
+   },
+   {
+    "a": "Berlin",
+    "b": "Natalia",
+    "w": 4
+   },
+   {
+    "a": "Nowak",
+    "b": "Peter",
+    "w": 3
+   },
+   {
+    "a": "Bernhard",
+    "b": "Frl",
+    "w": 3
+   },
+   {
+    "a": "Bernhard",
+    "b": "Schroeder",
+    "w": 3
+   }
+  ],
+  "slices": 10,
+  "method": "The most-named proper nouns in HathiTrust's per-page word counts (can include places). Two are linked when named on the same page 3+ times. Columns are tenths of the book."
+ }
+}

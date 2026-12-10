@@ -1,0 +1,766 @@
+{
+ "slug": "when-you-reach-me",
+ "source": {
+  "name": "HathiTrust",
+  "id": "mdp.39076002915184",
+  "title": "When you reach me /",
+  "url": "https://babel.hathitrust.org/cgi/pt?id=mdp.39076002915184",
+  "edition": "2009"
+ },
+ "method": "word-counts",
+ "auto": true,
+ "role": "page",
+ "label": null,
+ "words": 40874,
+ "sentences": 4014,
+ "pages": 215,
+ "hours_silent": 2.7,
+ "hours_aloud": 4.5,
+ "difficulty": {
+  "fk_grade": 3.4,
+  "words_per_sentence": 10.2,
+  "median_sentence": null,
+  "long_sentence_share": null,
+  "syllables_per_word": 1.28
+ },
+ "dialogue_share": null,
+ "generated": "2026-12-10",
+ "vocabulary": {
+  "unique_words": 3620,
+  "ttr_1000": 0.395,
+  "rare_share": 0.0159,
+  "distinctive": [
+   {
+    "w": "knapsack",
+    "n": 9
+   },
+   {
+    "w": "nodded",
+    "n": 23
+   },
+   {
+    "w": "mailbox",
+    "n": 18
+   },
+   {
+    "w": "glanced",
+    "n": 10
+   },
+   {
+    "w": "shrugged",
+    "n": 14
+   },
+   {
+    "w": "dentist",
+    "n": 38
+   },
+   {
+    "w": "leaned",
+    "n": 12
+   },
+   {
+    "w": "grader",
+    "n": 8
+   },
+   {
+    "w": "smiled",
+    "n": 27
+   },
+   {
+    "w": "whispered",
+    "n": 10
+   },
+   {
+    "w": "stared",
+    "n": 14
+   },
+   {
+    "w": "waved",
+    "n": 10
+   },
+   {
+    "w": "yelled",
+    "n": 15
+   },
+   {
+    "w": "broccoli",
+    "n": 8
+   },
+   {
+    "w": "veil",
+    "n": 11
+   },
+   {
+    "w": "punched",
+    "n": 15
+   },
+   {
+    "w": "folded",
+    "n": 13
+   },
+   {
+    "w": "sandwich",
+    "n": 22
+   },
+   {
+    "w": "upstairs",
+    "n": 12
+   },
+   {
+    "w": "shook",
+    "n": 18
+   },
+   {
+    "w": "tray",
+    "n": 9
+   },
+   {
+    "w": "clues",
+    "n": 10
+   },
+   {
+    "w": "sweater",
+    "n": 9
+   },
+   {
+    "w": "lobby",
+    "n": 16
+   }
+  ],
+  "words_to_know": [
+   {
+    "w": "glanced",
+    "n": 10
+   },
+   {
+    "w": "knapsack",
+    "n": 9
+   },
+   {
+    "w": "grader",
+    "n": 8
+   },
+   {
+    "w": "doorman",
+    "n": 7
+   },
+   {
+    "w": "tights",
+    "n": 5
+   },
+   {
+    "w": "skateboard",
+    "n": 5
+   },
+   {
+    "w": "carpeting",
+    "n": 5
+   },
+   {
+    "w": "trays",
+    "n": 4
+   },
+   {
+    "w": "swiped",
+    "n": 4
+   },
+   {
+    "w": "suede",
+    "n": 4
+   },
+   {
+    "w": "ruffled",
+    "n": 4
+   },
+   {
+    "w": "origami",
+    "n": 4
+   },
+   {
+    "w": "mumbled",
+    "n": 4
+   },
+   {
+    "w": "meatballs",
+    "n": 4
+   },
+   {
+    "w": "hexagons",
+    "n": 4
+   },
+   {
+    "w": "guesses",
+    "n": 4
+   },
+   {
+    "w": "glared",
+    "n": 4
+   },
+   {
+    "w": "doorbell",
+    "n": 4
+   },
+   {
+    "w": "wedged",
+    "n": 3
+   },
+   {
+    "w": "veils",
+    "n": 3
+   },
+   {
+    "w": "swivel",
+    "n": 3
+   },
+   {
+    "w": "stopper",
+    "n": 3
+   },
+   {
+    "w": "stomped",
+    "n": 3
+   },
+   {
+    "w": "stairwell",
+    "n": 3
+   },
+   {
+    "w": "squirming",
+    "n": 3
+   },
+   {
+    "w": "spunky",
+    "n": 3
+   },
+   {
+    "w": "sodas",
+    "n": 3
+   },
+   {
+    "w": "sighed",
+    "n": 3
+   },
+   {
+    "w": "scrawled",
+    "n": 3
+   },
+   {
+    "w": "refrigerated",
+    "n": 3
+   }
+  ]
+ },
+ "arc": {
+  "points": [
+   1.266,
+   0.986,
+   0.76,
+   0.551,
+   0.323,
+   -0.093,
+   -0.458,
+   -0.906,
+   -1.18,
+   -1.323,
+   -1.385,
+   -1.404,
+   -1.322,
+   -1.184,
+   -0.976,
+   -0.778,
+   -0.478,
+   -0.306,
+   -0.006,
+   0.279,
+   0.428,
+   0.377,
+   0.364,
+   0.307,
+   0.271,
+   0.165,
+   0.093,
+   -0.175,
+   -0.47,
+   -0.633,
+   -0.636,
+   -0.641,
+   -0.58,
+   -0.629,
+   -0.697,
+   -0.698,
+   -0.598,
+   -0.579,
+   -0.589,
+   -0.576,
+   -0.606,
+   -0.722,
+   -0.692,
+   -0.615,
+   -0.637,
+   -0.8,
+   -0.824,
+   -0.795,
+   -0.887,
+   -0.956,
+   -0.944,
+   -1.059,
+   -1.16,
+   -1.162,
+   -1.037,
+   -0.921,
+   -0.911,
+   -0.768,
+   -0.515,
+   -0.324,
+   0.042,
+   0.313,
+   0.462,
+   0.586,
+   0.682,
+   0.96,
+   1.216,
+   1.303,
+   1.383,
+   1.359,
+   1.412,
+   1.5,
+   1.492,
+   1.45,
+   1.259,
+   0.952,
+   0.654,
+   0.321,
+   -0.077,
+   -0.482,
+   -0.784,
+   -0.892,
+   -0.983,
+   -1.026,
+   -0.942,
+   -0.848,
+   -0.577,
+   -0.199,
+   0.172,
+   0.506,
+   0.697,
+   1.006,
+   1.283,
+   1.532,
+   1.895,
+   2.133,
+   2.223,
+   2.345,
+   2.464,
+   2.679
+  ],
+  "chapter_marks": [],
+  "method": "VADER word sentiment on each page's word counts (no text), 100 equal slices, smoothed, z-scored"
+ },
+ "cast": {
+  "nodes": [
+   {
+    "id": "Annemarie",
+    "mentions": 172,
+    "first_chapter": 2,
+    "by_chapter": [
+     0,
+     15,
+     5,
+     38,
+     21,
+     15,
+     59,
+     14,
+     1,
+     4
+    ]
+   },
+   {
+    "id": "Sal",
+    "mentions": 167,
+    "first_chapter": 1,
+    "by_chapter": [
+     22,
+     33,
+     6,
+     0,
+     12,
+     9,
+     4,
+     33,
+     32,
+     16
+    ]
+   },
+   {
+    "id": "Colin",
+    "mentions": 97,
+    "first_chapter": 3,
+    "by_chapter": [
+     0,
+     0,
+     10,
+     24,
+     8,
+     15,
+     26,
+     12,
+     0,
+     2
+    ]
+   },
+   {
+    "id": "Marcus",
+    "mentions": 96,
+    "first_chapter": 3,
+    "by_chapter": [
+     0,
+     0,
+     11,
+     2,
+     9,
+     9,
+     0,
+     11,
+     38,
+     16
+    ]
+   },
+   {
+    "id": "Jimmy",
+    "mentions": 91,
+    "first_chapter": 2,
+    "by_chapter": [
+     0,
+     2,
+     13,
+     27,
+     10,
+     8,
+     28,
+     1,
+     0,
+     2
+    ]
+   },
+   {
+    "id": "Julia",
+    "mentions": 87,
+    "first_chapter": 2,
+    "by_chapter": [
+     0,
+     9,
+     4,
+     8,
+     22,
+     7,
+     6,
+     21,
+     0,
+     10
+    ]
+   },
+   {
+    "id": "Richard",
+    "mentions": 80,
+    "first_chapter": 1,
+    "by_chapter": [
+     13,
+     14,
+     10,
+     1,
+     6,
+     1,
+     8,
+     3,
+     8,
+     16
+    ]
+   },
+   {
+    "id": "Louisa",
+    "mentions": 45,
+    "first_chapter": 1,
+    "by_chapter": [
+     9,
+     8,
+     2,
+     0,
+     4,
+     2,
+     1,
+     1,
+     8,
+     10
+    ]
+   },
+   {
+    "id": "Miranda",
+    "mentions": 42,
+    "first_chapter": 1,
+    "by_chapter": [
+     12,
+     4,
+     3,
+     3,
+     4,
+     2,
+     7,
+     2,
+     2,
+     3
+    ]
+   },
+   {
+    "id": "Belle",
+    "mentions": 33,
+    "first_chapter": 1,
+    "by_chapter": [
+     11,
+     1,
+     0,
+     0,
+     1,
+     3,
+     1,
+     12,
+     3,
+     1
+    ]
+   },
+   {
+    "id": "Alice",
+    "mentions": 21,
+    "first_chapter": 2,
+    "by_chapter": [
+     0,
+     3,
+     3,
+     1,
+     0,
+     0,
+     0,
+     13,
+     0,
+     1
+    ]
+   },
+   {
+    "id": "Clark",
+    "mentions": 18,
+    "first_chapter": 1,
+    "by_chapter": [
+     1,
+     0,
+     2,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     15
+    ]
+   }
+  ],
+  "edges": [
+   {
+    "a": "Annemarie",
+    "b": "Colin",
+    "w": 29
+   },
+   {
+    "a": "Annemarie",
+    "b": "Julia",
+    "w": 26
+   },
+   {
+    "a": "Annemarie",
+    "b": "Jimmy",
+    "w": 26
+   },
+   {
+    "a": "Colin",
+    "b": "Jimmy",
+    "w": 25
+   },
+   {
+    "a": "Marcus",
+    "b": "Sal",
+    "w": 22
+   },
+   {
+    "a": "Louisa",
+    "b": "Sal",
+    "w": 18
+   },
+   {
+    "a": "Colin",
+    "b": "Julia",
+    "w": 15
+   },
+   {
+    "a": "Richard",
+    "b": "Sal",
+    "w": 14
+   },
+   {
+    "a": "Annemarie",
+    "b": "Sal",
+    "w": 14
+   },
+   {
+    "a": "Annemarie",
+    "b": "Miranda",
+    "w": 13
+   },
+   {
+    "a": "Jimmy",
+    "b": "Julia",
+    "w": 13
+   },
+   {
+    "a": "Belle",
+    "b": "Sal",
+    "w": 10
+   },
+   {
+    "a": "Louisa",
+    "b": "Richard",
+    "w": 9
+   },
+   {
+    "a": "Alice",
+    "b": "Julia",
+    "w": 9
+   },
+   {
+    "a": "Alice",
+    "b": "Annemarie",
+    "w": 8
+   },
+   {
+    "a": "Colin",
+    "b": "Sal",
+    "w": 8
+   },
+   {
+    "a": "Julia",
+    "b": "Sal",
+    "w": 7
+   },
+   {
+    "a": "Julia",
+    "b": "Marcus",
+    "w": 7
+   },
+   {
+    "a": "Miranda",
+    "b": "Sal",
+    "w": 6
+   },
+   {
+    "a": "Miranda",
+    "b": "Richard",
+    "w": 6
+   },
+   {
+    "a": "Julia",
+    "b": "Miranda",
+    "w": 6
+   },
+   {
+    "a": "Clark",
+    "b": "Richard",
+    "w": 6
+   },
+   {
+    "a": "Belle",
+    "b": "Marcus",
+    "w": 6
+   },
+   {
+    "a": "Alice",
+    "b": "Colin",
+    "w": 5
+   },
+   {
+    "a": "Marcus",
+    "b": "Richard",
+    "w": 5
+   },
+   {
+    "a": "Alice",
+    "b": "Sal",
+    "w": 4
+   },
+   {
+    "a": "Clark",
+    "b": "Louisa",
+    "w": 4
+   },
+   {
+    "a": "Jimmy",
+    "b": "Miranda",
+    "w": 4
+   },
+   {
+    "a": "Colin",
+    "b": "Miranda",
+    "w": 4
+   },
+   {
+    "a": "Annemarie",
+    "b": "Belle",
+    "w": 4
+   },
+   {
+    "a": "Annemarie",
+    "b": "Marcus",
+    "w": 4
+   },
+   {
+    "a": "Belle",
+    "b": "Miranda",
+    "w": 3
+   },
+   {
+    "a": "Belle",
+    "b": "Louisa",
+    "w": 3
+   },
+   {
+    "a": "Louisa",
+    "b": "Miranda",
+    "w": 3
+   },
+   {
+    "a": "Marcus",
+    "b": "Miranda",
+    "w": 3
+   },
+   {
+    "a": "Colin",
+    "b": "Marcus",
+    "w": 3
+   },
+   {
+    "a": "Belle",
+    "b": "Colin",
+    "w": 3
+   },
+   {
+    "a": "Jimmy",
+    "b": "Sal",
+    "w": 3
+   },
+   {
+    "a": "Clark",
+    "b": "Sal",
+    "w": 3
+   }
+  ],
+  "slices": 10,
+  "method": "The most-named proper nouns in HathiTrust's per-page word counts (can include places). Two are linked when named on the same page 3+ times. Columns are tenths of the book."
+ }
+}

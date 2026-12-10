@@ -1,0 +1,901 @@
+{
+ "slug": "walk-two-moons",
+ "source": {
+  "name": "HathiTrust",
+  "id": "pst.000059016359",
+  "title": "Walk two moons /",
+  "url": "https://babel.hathitrust.org/cgi/pt?id=pst.000059016359",
+  "edition": "1994"
+ },
+ "method": "word-counts",
+ "auto": true,
+ "role": "page",
+ "label": null,
+ "words": 217511,
+ "sentences": 9477,
+ "pages": 723,
+ "hours_silent": 14.5,
+ "hours_aloud": 24.2,
+ "difficulty": {
+  "fk_grade": 13.1,
+  "words_per_sentence": 23.0,
+  "median_sentence": null,
+  "long_sentence_share": null,
+  "syllables_per_word": 1.67
+ },
+ "dialogue_share": null,
+ "generated": "2026-12-10",
+ "vocabulary": {
+  "unique_words": 17045,
+  "ttr_1000": 0.452,
+  "rare_share": 0.0424,
+  "distinctive": [
+   {
+    "w": "renomination",
+    "n": 105
+   },
+   {
+    "w": "brevetted",
+    "n": 11
+   },
+   {
+    "w": "pastorale",
+    "n": 12
+   },
+   {
+    "w": "reelected",
+    "n": 117
+   },
+   {
+    "w": "interment",
+    "n": 69
+   },
+   {
+    "w": "apprenticed",
+    "n": 22
+   },
+   {
+    "w": "reelection",
+    "n": 109
+   },
+   {
+    "w": "immigrated",
+    "n": 37
+   },
+   {
+    "w": "clergyman",
+    "n": 56
+   },
+   {
+    "w": "engraver",
+    "n": 18
+   },
+   {
+    "w": "unsuccessful",
+    "n": 180
+   },
+   {
+    "w": "honorably",
+    "n": 18
+   },
+   {
+    "w": "delegate",
+    "n": 132
+   },
+   {
+    "w": "professorship",
+    "n": 13
+   },
+   {
+    "w": "pursuits",
+    "n": 55
+   },
+   {
+    "w": "resumed",
+    "n": 126
+   },
+   {
+    "w": "succeeding",
+    "n": 87
+   },
+   {
+    "w": "labors",
+    "n": 13
+   },
+   {
+    "w": "commenced",
+    "n": 118
+   },
+   {
+    "w": "clergymen",
+    "n": 8
+   },
+   {
+    "w": "vaudeville",
+    "n": 12
+   },
+   {
+    "w": "homeopathic",
+    "n": 10
+   },
+   {
+    "w": "graduated",
+    "n": 203
+   },
+   {
+    "w": "recitals",
+    "n": 9
+   }
+  ],
+  "words_to_know": [
+   {
+    "w": "reelected",
+    "n": 117
+   },
+   {
+    "w": "interment",
+    "n": 69
+   },
+   {
+    "w": "clergyman",
+    "n": 56
+   },
+   {
+    "w": "immigrated",
+    "n": 37
+   },
+   {
+    "w": "apprenticed",
+    "n": 22
+   },
+   {
+    "w": "congregations",
+    "n": 19
+   },
+   {
+    "w": "honorably",
+    "n": 18
+   },
+   {
+    "w": "engraver",
+    "n": 18
+   },
+   {
+    "w": "mercantile",
+    "n": 17
+   },
+   {
+    "w": "troupe",
+    "n": 15
+   },
+   {
+    "w": "postmaster",
+    "n": 14
+   },
+   {
+    "w": "professorship",
+    "n": 13
+   },
+   {
+    "w": "parochial",
+    "n": 13
+   },
+   {
+    "w": "labors",
+    "n": 13
+   },
+   {
+    "w": "vaudeville",
+    "n": 12
+   },
+   {
+    "w": "proprietors",
+    "n": 12
+   },
+   {
+    "w": "preachers",
+    "n": 11
+   },
+   {
+    "w": "adjutant",
+    "n": 11
+   },
+   {
+    "w": "acclaim",
+    "n": 11
+   },
+   {
+    "w": "pamphlets",
+    "n": 10
+   },
+   {
+    "w": "organist",
+    "n": 10
+   },
+   {
+    "w": "homeopathic",
+    "n": 10
+   },
+   {
+    "w": "reorganized",
+    "n": 9
+   },
+   {
+    "w": "recitals",
+    "n": 9
+   },
+   {
+    "w": "periodicals",
+    "n": 9
+   },
+   {
+    "w": "governorship",
+    "n": 9
+   },
+   {
+    "w": "botanist",
+    "n": 9
+   },
+   {
+    "w": "unsuccessfully",
+    "n": 8
+   },
+   {
+    "w": "quartermaster",
+    "n": 8
+   },
+   {
+    "w": "mustered",
+    "n": 8
+   }
+  ]
+ },
+ "arc": {
+  "points": [
+   3.48,
+   3.258,
+   2.979,
+   2.737,
+   2.505,
+   2.048,
+   1.662,
+   1.339,
+   1.076,
+   0.953,
+   0.849,
+   0.807,
+   0.783,
+   0.815,
+   0.86,
+   0.932,
+   0.97,
+   0.962,
+   0.885,
+   0.781,
+   0.709,
+   0.596,
+   0.415,
+   0.172,
+   -0.059,
+   -0.278,
+   -0.411,
+   -0.531,
+   -0.6,
+   -0.71,
+   -0.767,
+   -0.63,
+   -0.494,
+   -0.404,
+   -0.32,
+   -0.351,
+   -0.322,
+   -0.358,
+   -0.328,
+   -0.249,
+   -0.392,
+   -0.445,
+   -0.435,
+   -0.306,
+   -0.05,
+   0.04,
+   0.124,
+   0.159,
+   0.119,
+   0.163,
+   0.185,
+   0.174,
+   -0.008,
+   -0.248,
+   -0.307,
+   -0.334,
+   -0.336,
+   -0.344,
+   -0.336,
+   -0.436,
+   -0.526,
+   -0.528,
+   -0.59,
+   -0.794,
+   -0.909,
+   -1.05,
+   -1.113,
+   -1.189,
+   -1.135,
+   -1.118,
+   -1.15,
+   -1.123,
+   -0.98,
+   -0.942,
+   -0.856,
+   -0.869,
+   -0.915,
+   -0.974,
+   -0.973,
+   -0.958,
+   -0.941,
+   -0.982,
+   -1.002,
+   -1.055,
+   -1.009,
+   -0.911,
+   -0.823,
+   -0.809,
+   -0.685,
+   -0.517,
+   -0.319,
+   -0.123,
+   0.104,
+   0.284,
+   0.476,
+   0.633,
+   0.796,
+   0.894,
+   0.947,
+   0.983
+  ],
+  "chapter_marks": [],
+  "method": "VADER word sentiment on each page's word counts (no text), 100 equal slices, smoothed, z-scored"
+ },
+ "cast": {
+  "nodes": [
+   {
+    "id": "Pennsylvania",
+    "mentions": 1873,
+    "first_chapter": 1,
+    "by_chapter": [
+     131,
+     168,
+     208,
+     194,
+     224,
+     167,
+     170,
+     203,
+     196,
+     212
+    ]
+   },
+   {
+    "id": "Philadelphia",
+    "mentions": 842,
+    "first_chapter": 1,
+    "by_chapter": [
+     49,
+     95,
+     84,
+     91,
+     86,
+     106,
+     77,
+     104,
+     75,
+     75
+    ]
+   },
+   {
+    "id": "Representative",
+    "mentions": 711,
+    "first_chapter": 1,
+    "by_chapter": [
+     500,
+     18,
+     27,
+     27,
+     33,
+     21,
+     19,
+     23,
+     19,
+     24
+    ]
+   },
+   {
+    "id": "Congress",
+    "mentions": 493,
+    "first_chapter": 1,
+    "by_chapter": [
+     32,
+     37,
+     53,
+     54,
+     60,
+     42,
+     61,
+     50,
+     53,
+     51
+    ]
+   },
+   {
+    "id": "York",
+    "mentions": 476,
+    "first_chapter": 1,
+    "by_chapter": [
+     31,
+     34,
+     59,
+     54,
+     47,
+     32,
+     59,
+     73,
+     43,
+     44
+    ]
+   },
+   {
+    "id": "United",
+    "mentions": 319,
+    "first_chapter": 1,
+    "by_chapter": [
+     12,
+     26,
+     34,
+     25,
+     39,
+     45,
+     46,
+     28,
+     31,
+     33
+    ]
+   },
+   {
+    "id": "America",
+    "mentions": 234,
+    "first_chapter": 1,
+    "by_chapter": [
+     19,
+     14,
+     27,
+     26,
+     23,
+     32,
+     25,
+     20,
+     22,
+     26
+    ]
+   },
+   {
+    "id": "Washington",
+    "mentions": 208,
+    "first_chapter": 1,
+    "by_chapter": [
+     13,
+     21,
+     21,
+     17,
+     17,
+     18,
+     49,
+     26,
+     17,
+     9
+    ]
+   },
+   {
+    "id": "John",
+    "mentions": 190,
+    "first_chapter": 1,
+    "by_chapter": [
+     6,
+     35,
+     15,
+     15,
+     15,
+     17,
+     10,
+     19,
+     43,
+     15
+    ]
+   },
+   {
+    "id": "Pittsburgh",
+    "mentions": 187,
+    "first_chapter": 1,
+    "by_chapter": [
+     9,
+     8,
+     20,
+     22,
+     29,
+     28,
+     16,
+     11,
+     28,
+     16
+    ]
+   },
+   {
+    "id": "England",
+    "mentions": 180,
+    "first_chapter": 1,
+    "by_chapter": [
+     18,
+     18,
+     20,
+     27,
+     12,
+     18,
+     24,
+     19,
+     17,
+     7
+    ]
+   },
+   {
+    "id": "William",
+    "mentions": 139,
+    "first_chapter": 1,
+    "by_chapter": [
+     5,
+     21,
+     10,
+     15,
+     9,
+     16,
+     10,
+     21,
+     16,
+     16
+    ]
+   }
+  ],
+  "edges": [
+   {
+    "a": "Pennsylvania",
+    "b": "Philadelphia",
+    "w": 326
+   },
+   {
+    "a": "Pennsylvania",
+    "b": "York",
+    "w": 209
+   },
+   {
+    "a": "Congress",
+    "b": "Pennsylvania",
+    "w": 209
+   },
+   {
+    "a": "Pennsylvania",
+    "b": "Representative",
+    "w": 188
+   },
+   {
+    "a": "Pennsylvania",
+    "b": "United",
+    "w": 171
+   },
+   {
+    "a": "Philadelphia",
+    "b": "York",
+    "w": 150
+   },
+   {
+    "a": "America",
+    "b": "Pennsylvania",
+    "w": 141
+   },
+   {
+    "a": "Congress",
+    "b": "Representative",
+    "w": 135
+   },
+   {
+    "a": "Congress",
+    "b": "Philadelphia",
+    "w": 134
+   },
+   {
+    "a": "Philadelphia",
+    "b": "United",
+    "w": 131
+   },
+   {
+    "a": "John",
+    "b": "Pennsylvania",
+    "w": 115
+   },
+   {
+    "a": "Philadelphia",
+    "b": "Representative",
+    "w": 109
+   },
+   {
+    "a": "America",
+    "b": "Philadelphia",
+    "w": 108
+   },
+   {
+    "a": "Pennsylvania",
+    "b": "Washington",
+    "w": 100
+   },
+   {
+    "a": "England",
+    "b": "Pennsylvania",
+    "w": 97
+   },
+   {
+    "a": "Pennsylvania",
+    "b": "William",
+    "w": 96
+   },
+   {
+    "a": "Pennsylvania",
+    "b": "Pittsburgh",
+    "w": 94
+   },
+   {
+    "a": "John",
+    "b": "Philadelphia",
+    "w": 86
+   },
+   {
+    "a": "United",
+    "b": "York",
+    "w": 82
+   },
+   {
+    "a": "America",
+    "b": "York",
+    "w": 80
+   },
+   {
+    "a": "England",
+    "b": "Philadelphia",
+    "w": 77
+   },
+   {
+    "a": "Philadelphia",
+    "b": "Washington",
+    "w": 77
+   },
+   {
+    "a": "Congress",
+    "b": "York",
+    "w": 76
+   },
+   {
+    "a": "Congress",
+    "b": "United",
+    "w": 76
+   },
+   {
+    "a": "Philadelphia",
+    "b": "William",
+    "w": 73
+   },
+   {
+    "a": "Representative",
+    "b": "United",
+    "w": 65
+   },
+   {
+    "a": "Congress",
+    "b": "Washington",
+    "w": 63
+   },
+   {
+    "a": "Representative",
+    "b": "York",
+    "w": 61
+   },
+   {
+    "a": "John",
+    "b": "York",
+    "w": 59
+   },
+   {
+    "a": "Washington",
+    "b": "York",
+    "w": 56
+   },
+   {
+    "a": "America",
+    "b": "England",
+    "w": 53
+   },
+   {
+    "a": "America",
+    "b": "United",
+    "w": 53
+   },
+   {
+    "a": "England",
+    "b": "York",
+    "w": 48
+   },
+   {
+    "a": "United",
+    "b": "William",
+    "w": 47
+   },
+   {
+    "a": "John",
+    "b": "United",
+    "w": 47
+   },
+   {
+    "a": "Representative",
+    "b": "Washington",
+    "w": 46
+   },
+   {
+    "a": "Pittsburgh",
+    "b": "Representative",
+    "w": 45
+   },
+   {
+    "a": "Congress",
+    "b": "Pittsburgh",
+    "w": 45
+   },
+   {
+    "a": "William",
+    "b": "York",
+    "w": 44
+   },
+   {
+    "a": "America",
+    "b": "John",
+    "w": 43
+   },
+   {
+    "a": "Philadelphia",
+    "b": "Pittsburgh",
+    "w": 42
+   },
+   {
+    "a": "America",
+    "b": "William",
+    "w": 40
+   },
+   {
+    "a": "Pittsburgh",
+    "b": "York",
+    "w": 39
+   },
+   {
+    "a": "Congress",
+    "b": "England",
+    "w": 39
+   },
+   {
+    "a": "Congress",
+    "b": "William",
+    "w": 39
+   },
+   {
+    "a": "Congress",
+    "b": "John",
+    "w": 38
+   },
+   {
+    "a": "United",
+    "b": "Washington",
+    "w": 37
+   },
+   {
+    "a": "America",
+    "b": "Congress",
+    "w": 36
+   },
+   {
+    "a": "England",
+    "b": "United",
+    "w": 35
+   },
+   {
+    "a": "England",
+    "b": "John",
+    "w": 34
+   },
+   {
+    "a": "Pittsburgh",
+    "b": "United",
+    "w": 33
+   },
+   {
+    "a": "England",
+    "b": "William",
+    "w": 31
+   },
+   {
+    "a": "John",
+    "b": "William",
+    "w": 29
+   },
+   {
+    "a": "America",
+    "b": "Washington",
+    "w": 29
+   },
+   {
+    "a": "England",
+    "b": "Representative",
+    "w": 28
+   },
+   {
+    "a": "Representative",
+    "b": "William",
+    "w": 28
+   },
+   {
+    "a": "John",
+    "b": "Representative",
+    "w": 27
+   },
+   {
+    "a": "America",
+    "b": "Pittsburgh",
+    "w": 25
+   },
+   {
+    "a": "England",
+    "b": "Washington",
+    "w": 25
+   },
+   {
+    "a": "America",
+    "b": "Representative",
+    "w": 23
+   },
+   {
+    "a": "Pittsburgh",
+    "b": "Washington",
+    "w": 22
+   },
+   {
+    "a": "John",
+    "b": "Washington",
+    "w": 21
+   },
+   {
+    "a": "Washington",
+    "b": "William",
+    "w": 18
+   },
+   {
+    "a": "England",
+    "b": "Pittsburgh",
+    "w": 17
+   },
+   {
+    "a": "Pittsburgh",
+    "b": "William",
+    "w": 13
+   },
+   {
+    "a": "John",
+    "b": "Pittsburgh",
+    "w": 8
+   }
+  ],
+  "slices": 10,
+  "method": "The most-named proper nouns in HathiTrust's per-page word counts (can include places). Two are linked when named on the same page 3+ times. Columns are tenths of the book."
+ }
+}

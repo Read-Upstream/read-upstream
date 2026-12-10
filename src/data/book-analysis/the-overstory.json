@@ -1,0 +1,731 @@
+{
+ "slug": "the-overstory",
+ "source": {
+  "name": "HathiTrust",
+  "id": "uiuc.99860600412205899",
+  "title": "The overstory : a novel /",
+  "url": "https://babel.hathitrust.org/cgi/pt?id=uiuc.99860600412205899",
+  "edition": "2018"
+ },
+ "method": "word-counts",
+ "auto": true,
+ "role": "page",
+ "label": null,
+ "words": 175960,
+ "sentences": 16879,
+ "pages": 509,
+ "hours_silent": 11.7,
+ "hours_aloud": 19.6,
+ "difficulty": {
+  "fk_grade": 4.5,
+  "words_per_sentence": 10.4,
+  "median_sentence": null,
+  "long_sentence_share": null,
+  "syllables_per_word": 1.36
+ },
+ "dialogue_share": null,
+ "generated": "2026-12-10",
+ "vocabulary": {
+  "unique_words": 16407,
+  "ttr_1000": 0.505,
+  "rare_share": 0.0382,
+  "distinctive": [
+   {
+    "w": "arhats",
+    "n": 10
+   },
+   {
+    "w": "aspens",
+    "n": 16
+   },
+   {
+    "w": "spruces",
+    "n": 10
+   },
+   {
+    "w": "poplars",
+    "n": 8
+   },
+   {
+    "w": "loggers",
+    "n": 25
+   },
+   {
+    "w": "understory",
+    "n": 9
+   },
+   {
+    "w": "presences",
+    "n": 10
+   },
+   {
+    "w": "redwoods",
+    "n": 14
+   },
+   {
+    "w": "gnarled",
+    "n": 8
+   },
+   {
+    "w": "scrambles",
+    "n": 11
+   },
+   {
+    "w": "gazes",
+    "n": 11
+   },
+   {
+    "w": "sapling",
+    "n": 8
+   },
+   {
+    "w": "trunks",
+    "n": 70
+   },
+   {
+    "w": "retrieves",
+    "n": 8
+   },
+   {
+    "w": "firs",
+    "n": 14
+   },
+   {
+    "w": "mulberry",
+    "n": 32
+   },
+   {
+    "w": "frowns",
+    "n": 11
+   },
+   {
+    "w": "drawbridge",
+    "n": 9
+   },
+   {
+    "w": "maples",
+    "n": 9
+   },
+   {
+    "w": "drifts",
+    "n": 18
+   },
+   {
+    "w": "chestnut",
+    "n": 54
+   },
+   {
+    "w": "chestnuts",
+    "n": 12
+   },
+   {
+    "w": "leans",
+    "n": 33
+   },
+   {
+    "w": "undergrowth",
+    "n": 8
+   }
+  ],
+  "words_to_know": [
+   {
+    "w": "leans",
+    "n": 33
+   },
+   {
+    "w": "mulberry",
+    "n": 32
+   },
+   {
+    "w": "redwood",
+    "n": 25
+   },
+   {
+    "w": "loggers",
+    "n": 25
+   },
+   {
+    "w": "twigs",
+    "n": 19
+   },
+   {
+    "w": "drifts",
+    "n": 18
+   },
+   {
+    "w": "stumbles",
+    "n": 16
+   },
+   {
+    "w": "seedlings",
+    "n": 16
+   },
+   {
+    "w": "notebooks",
+    "n": 16
+   },
+   {
+    "w": "branching",
+    "n": 15
+   },
+   {
+    "w": "redwoods",
+    "n": 14
+   },
+   {
+    "w": "flips",
+    "n": 14
+   },
+   {
+    "w": "beech",
+    "n": 14
+   },
+   {
+    "w": "gazing",
+    "n": 12
+   },
+   {
+    "w": "chestnuts",
+    "n": 12
+   },
+   {
+    "w": "wondrous",
+    "n": 11
+   },
+   {
+    "w": "vanishing",
+    "n": 11
+   },
+   {
+    "w": "syllables",
+    "n": 11
+   },
+   {
+    "w": "scrambles",
+    "n": 11
+   },
+   {
+    "w": "glances",
+    "n": 11
+   },
+   {
+    "w": "gazes",
+    "n": 11
+   },
+   {
+    "w": "frowns",
+    "n": 11
+   },
+   {
+    "w": "wanders",
+    "n": 10
+   },
+   {
+    "w": "shrugs",
+    "n": 10
+   },
+   {
+    "w": "prophecies",
+    "n": 10
+   },
+   {
+    "w": "presences",
+    "n": 10
+   },
+   {
+    "w": "lichen",
+    "n": 10
+   },
+   {
+    "w": "grins",
+    "n": 10
+   },
+   {
+    "w": "crazed",
+    "n": 10
+   },
+   {
+    "w": "unfolds",
+    "n": 9
+   }
+  ]
+ },
+ "arc": {
+  "points": [
+   0.595,
+   0.652,
+   0.726,
+   0.897,
+   1.01,
+   1.282,
+   1.311,
+   1.173,
+   0.998,
+   0.768,
+   0.627,
+   0.483,
+   0.18,
+   -0.072,
+   -0.301,
+   -0.257,
+   0.013,
+   0.211,
+   0.411,
+   0.535,
+   0.665,
+   0.865,
+   1.007,
+   1.059,
+   0.973,
+   0.783,
+   0.721,
+   0.721,
+   0.727,
+   0.611,
+   0.552,
+   0.478,
+   0.528,
+   0.572,
+   0.609,
+   0.569,
+   0.536,
+   0.599,
+   0.827,
+   0.933,
+   1.078,
+   1.144,
+   1.252,
+   1.358,
+   1.529,
+   1.641,
+   1.567,
+   1.383,
+   1.241,
+   1.089,
+   0.988,
+   0.834,
+   0.622,
+   0.333,
+   0.011,
+   -0.15,
+   -0.345,
+   -0.507,
+   -0.606,
+   -0.757,
+   -0.885,
+   -0.996,
+   -1.156,
+   -1.242,
+   -1.359,
+   -1.33,
+   -1.421,
+   -1.602,
+   -1.785,
+   -1.949,
+   -1.998,
+   -1.904,
+   -1.893,
+   -1.916,
+   -1.987,
+   -1.847,
+   -1.619,
+   -1.341,
+   -1.075,
+   -0.87,
+   -0.7,
+   -0.414,
+   -0.113,
+   0.158,
+   0.204,
+   0.181,
+   0.108,
+   0.063,
+   -0.022,
+   -0.137,
+   -0.328,
+   -0.535,
+   -0.763,
+   -0.837,
+   -0.911,
+   -0.923,
+   -0.982,
+   -1.019,
+   -1.06,
+   -1.075
+  ],
+  "chapter_marks": [],
+  "method": "VADER word sentiment on each page's word counts (no text), 100 equal slices, smoothed, z-scored"
+ },
+ "cast": {
+  "nodes": [
+   {
+    "id": "Adam",
+    "mentions": 256,
+    "first_chapter": 1,
+    "by_chapter": [
+     26,
+     40,
+     1,
+     0,
+     8,
+     0,
+     102,
+     7,
+     41,
+     31
+    ]
+   },
+   {
+    "id": "Mimi",
+    "mentions": 216,
+    "first_chapter": 1,
+    "by_chapter": [
+     53,
+     0,
+     0,
+     11,
+     26,
+     23,
+     29,
+     42,
+     3,
+     29
+    ]
+   },
+   {
+    "id": "Douglas",
+    "mentions": 147,
+    "first_chapter": 1,
+    "by_chapter": [
+     1,
+     22,
+     4,
+     9,
+     23,
+     26,
+     25,
+     13,
+     21,
+     3
+    ]
+   },
+   {
+    "id": "Nick",
+    "mentions": 122,
+    "first_chapter": 1,
+    "by_chapter": [
+     17,
+     0,
+     0,
+     9,
+     17,
+     20,
+     22,
+     18,
+     5,
+     14
+    ]
+   },
+   {
+    "id": "Olivia",
+    "mentions": 85,
+    "first_chapter": 3,
+    "by_chapter": [
+     0,
+     0,
+     6,
+     37,
+     14,
+     12,
+     10,
+     4,
+     2,
+     0
+    ]
+   },
+   {
+    "id": "Ray",
+    "mentions": 78,
+    "first_chapter": 2,
+    "by_chapter": [
+     0,
+     11,
+     0,
+     7,
+     9,
+     0,
+     9,
+     19,
+     10,
+     13
+    ]
+   },
+   {
+    "id": "Watchman",
+    "mentions": 72,
+    "first_chapter": 5,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     0,
+     3,
+     25,
+     40,
+     0,
+     4,
+     0
+    ]
+   },
+   {
+    "id": "Patricia",
+    "mentions": 71,
+    "first_chapter": 3,
+    "by_chapter": [
+     0,
+     0,
+     28,
+     0,
+     4,
+     5,
+     2,
+     15,
+     14,
+     3
+    ]
+   },
+   {
+    "id": "Maidenhair",
+    "mentions": 67,
+    "first_chapter": 5,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     0,
+     2,
+     21,
+     39,
+     3,
+     1,
+     1
+    ]
+   },
+   {
+    "id": "Hoel",
+    "mentions": 55,
+    "first_chapter": 1,
+    "by_chapter": [
+     43,
+     0,
+     0,
+     6,
+     1,
+     1,
+     0,
+     1,
+     2,
+     1
+    ]
+   },
+   {
+    "id": "Dorothy",
+    "mentions": 54,
+    "first_chapter": 2,
+    "by_chapter": [
+     0,
+     9,
+     0,
+     8,
+     10,
+     0,
+     2,
+     5,
+     7,
+     13
+    ]
+   },
+   {
+    "id": "Douggie",
+    "mentions": 34,
+    "first_chapter": 2,
+    "by_chapter": [
+     0,
+     12,
+     0,
+     6,
+     6,
+     2,
+     1,
+     3,
+     2,
+     2
+    ]
+   }
+  ],
+  "edges": [
+   {
+    "a": "Douglas",
+    "b": "Mimi",
+    "w": 34
+   },
+   {
+    "a": "Maidenhair",
+    "b": "Watchman",
+    "w": 29
+   },
+   {
+    "a": "Dorothy",
+    "b": "Ray",
+    "w": 28
+   },
+   {
+    "a": "Adam",
+    "b": "Watchman",
+    "w": 23
+   },
+   {
+    "a": "Nick",
+    "b": "Olivia",
+    "w": 22
+   },
+   {
+    "a": "Adam",
+    "b": "Maidenhair",
+    "w": 22
+   },
+   {
+    "a": "Adam",
+    "b": "Douglas",
+    "w": 20
+   },
+   {
+    "a": "Douggie",
+    "b": "Douglas",
+    "w": 19
+   },
+   {
+    "a": "Adam",
+    "b": "Mimi",
+    "w": 16
+   },
+   {
+    "a": "Adam",
+    "b": "Nick",
+    "w": 14
+   },
+   {
+    "a": "Mimi",
+    "b": "Nick",
+    "w": 13
+   },
+   {
+    "a": "Douglas",
+    "b": "Nick",
+    "w": 12
+   },
+   {
+    "a": "Maidenhair",
+    "b": "Nick",
+    "w": 10
+   },
+   {
+    "a": "Hoel",
+    "b": "Nick",
+    "w": 9
+   },
+   {
+    "a": "Nick",
+    "b": "Watchman",
+    "w": 9
+   },
+   {
+    "a": "Douglas",
+    "b": "Watchman",
+    "w": 8
+   },
+   {
+    "a": "Douggie",
+    "b": "Mimi",
+    "w": 7
+   },
+   {
+    "a": "Douglas",
+    "b": "Maidenhair",
+    "w": 7
+   },
+   {
+    "a": "Adam",
+    "b": "Olivia",
+    "w": 7
+   },
+   {
+    "a": "Douglas",
+    "b": "Patricia",
+    "w": 6
+   },
+   {
+    "a": "Maidenhair",
+    "b": "Mimi",
+    "w": 6
+   },
+   {
+    "a": "Maidenhair",
+    "b": "Olivia",
+    "w": 5
+   },
+   {
+    "a": "Olivia",
+    "b": "Watchman",
+    "w": 5
+   },
+   {
+    "a": "Mimi",
+    "b": "Watchman",
+    "w": 5
+   },
+   {
+    "a": "Mimi",
+    "b": "Olivia",
+    "w": 5
+   },
+   {
+    "a": "Douglas",
+    "b": "Olivia",
+    "w": 5
+   },
+   {
+    "a": "Hoel",
+    "b": "Olivia",
+    "w": 4
+   },
+   {
+    "a": "Adam",
+    "b": "Dorothy",
+    "w": 4
+   },
+   {
+    "a": "Adam",
+    "b": "Patricia",
+    "w": 4
+   },
+   {
+    "a": "Hoel",
+    "b": "Mimi",
+    "w": 3
+   },
+   {
+    "a": "Mimi",
+    "b": "Ray",
+    "w": 3
+   },
+   {
+    "a": "Adam",
+    "b": "Ray",
+    "w": 3
+   }
+  ],
+  "slices": 10,
+  "method": "The most-named proper nouns in HathiTrust's per-page word counts (can include places). Two are linked when named on the same page 3+ times. Columns are tenths of the book."
+ }
+}

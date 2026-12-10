@@ -1,0 +1,831 @@
+{
+ "slug": "the-young-guard",
+ "source": {
+  "name": "HathiTrust",
+  "id": "mdp.39015010544073",
+  "title": "The young guard; a novel /",
+  "url": "https://babel.hathitrust.org/cgi/pt?id=mdp.39015010544073",
+  "edition": "1958"
+ },
+ "method": "word-counts",
+ "auto": true,
+ "role": "page",
+ "label": null,
+ "words": 264358,
+ "sentences": 16122,
+ "pages": 709,
+ "hours_silent": 17.6,
+ "hours_aloud": 29.4,
+ "difficulty": {
+  "fk_grade": 7.3,
+  "words_per_sentence": 16.4,
+  "median_sentence": null,
+  "long_sentence_share": null,
+  "syllables_per_word": 1.4
+ },
+ "dialogue_share": null,
+ "generated": "2026-12-10",
+ "vocabulary": {
+  "unique_words": 12731,
+  "ttr_1000": 0.432,
+  "rare_share": 0.0385,
+  "distinctive": [
+   {
+    "w": "farmsteads",
+    "n": 22
+   },
+   {
+    "w": "noiselessly",
+    "n": 11
+   },
+   {
+    "w": "steppe",
+    "n": 155
+   },
+   {
+    "w": "gloomily",
+    "n": 13
+   },
+   {
+    "w": "plaits",
+    "n": 25
+   },
+   {
+    "w": "gendarmerie",
+    "n": 41
+   },
+   {
+    "w": "lorries",
+    "n": 81
+   },
+   {
+    "w": "gendarmes",
+    "n": 33
+   },
+   {
+    "w": "straggling",
+    "n": 11
+   },
+   {
+    "w": "sunburnt",
+    "n": 25
+   },
+   {
+    "w": "unsociable",
+    "n": 13
+   },
+   {
+    "w": "kerchief",
+    "n": 10
+   },
+   {
+    "w": "swarthy",
+    "n": 11
+   },
+   {
+    "w": "farmstead",
+    "n": 16
+   },
+   {
+    "w": "lorry",
+    "n": 98
+   },
+   {
+    "w": "billeted",
+    "n": 9
+   },
+   {
+    "w": "sheepskin",
+    "n": 18
+   },
+   {
+    "w": "detachments",
+    "n": 26
+   },
+   {
+    "w": "trifles",
+    "n": 10
+   },
+   {
+    "w": "knapsack",
+    "n": 11
+   },
+   {
+    "w": "sparkled",
+    "n": 10
+   },
+   {
+    "w": "encirclement",
+    "n": 8
+   },
+   {
+    "w": "hoarse",
+    "n": 18
+   },
+   {
+    "w": "partisans",
+    "n": 47
+   }
+  ],
+  "words_to_know": [
+   {
+    "w": "steppe",
+    "n": 155
+   },
+   {
+    "w": "lorry",
+    "n": 98
+   },
+   {
+    "w": "lorries",
+    "n": 81
+   },
+   {
+    "w": "partisans",
+    "n": 47
+   },
+   {
+    "w": "sentry",
+    "n": 42
+   },
+   {
+    "w": "gendarmerie",
+    "n": 41
+   },
+   {
+    "w": "ravine",
+    "n": 37
+   },
+   {
+    "w": "exclaimed",
+    "n": 34
+   },
+   {
+    "w": "gendarmes",
+    "n": 33
+   },
+   {
+    "w": "flushed",
+    "n": 29
+   },
+   {
+    "w": "divisional",
+    "n": 27
+   },
+   {
+    "w": "leapt",
+    "n": 26
+   },
+   {
+    "w": "detachments",
+    "n": 26
+   },
+   {
+    "w": "sunburnt",
+    "n": 25
+   },
+   {
+    "w": "plaits",
+    "n": 25
+   },
+   {
+    "w": "shone",
+    "n": 24
+   },
+   {
+    "w": "crawled",
+    "n": 23
+   },
+   {
+    "w": "childlike",
+    "n": 22
+   },
+   {
+    "w": "gazed",
+    "n": 21
+   },
+   {
+    "w": "leaflet",
+    "n": 20
+   },
+   {
+    "w": "gunners",
+    "n": 20
+   },
+   {
+    "w": "plump",
+    "n": 19
+   },
+   {
+    "w": "hurried",
+    "n": 19
+   },
+   {
+    "w": "grasped",
+    "n": 19
+   },
+   {
+    "w": "wrinkled",
+    "n": 18
+   },
+   {
+    "w": "sheepskin",
+    "n": 18
+   },
+   {
+    "w": "moustache",
+    "n": 18
+   },
+   {
+    "w": "hoarse",
+    "n": 18
+   },
+   {
+    "w": "glanced",
+    "n": 18
+   },
+   {
+    "w": "fortifications",
+    "n": 18
+   }
+  ]
+ },
+ "arc": {
+  "points": [
+   -0.059,
+   0.039,
+   0.151,
+   0.233,
+   0.279,
+   0.48,
+   0.641,
+   0.774,
+   0.786,
+   0.844,
+   0.847,
+   0.828,
+   0.772,
+   0.769,
+   0.637,
+   0.538,
+   0.444,
+   0.43,
+   0.352,
+   0.286,
+   0.144,
+   0.106,
+   -0.012,
+   -0.051,
+   -0.066,
+   -0.007,
+   0.066,
+   0.221,
+   0.382,
+   0.684,
+   0.869,
+   1.135,
+   1.398,
+   1.592,
+   1.622,
+   1.563,
+   1.395,
+   1.262,
+   1.009,
+   0.813,
+   0.547,
+   0.211,
+   -0.12,
+   -0.365,
+   -0.495,
+   -0.537,
+   -0.668,
+   -0.756,
+   -0.818,
+   -0.816,
+   -0.73,
+   -0.643,
+   -0.511,
+   -0.486,
+   -0.49,
+   -0.36,
+   -0.221,
+   -0.1,
+   -0.009,
+   0.019,
+   0.115,
+   0.221,
+   0.384,
+   0.549,
+   0.641,
+   0.717,
+   0.793,
+   0.856,
+   0.934,
+   0.954,
+   0.911,
+   0.904,
+   0.9,
+   0.881,
+   0.846,
+   0.741,
+   0.64,
+   0.562,
+   0.494,
+   0.425,
+   0.254,
+   0.037,
+   -0.244,
+   -0.508,
+   -0.717,
+   -0.943,
+   -1.161,
+   -1.401,
+   -1.635,
+   -1.839,
+   -2.009,
+   -2.069,
+   -2.114,
+   -2.174,
+   -2.193,
+   -2.294,
+   -2.324,
+   -2.345,
+   -2.333,
+   -2.302
+  ],
+  "chapter_marks": [],
+  "method": "VADER word sentiment on each page's word counts (no text), 100 equal slices, smoothed, z-scored"
+ },
+ "cast": {
+  "nodes": [
+   {
+    "id": "Oleg",
+    "mentions": 567,
+    "first_chapter": 1,
+    "by_chapter": [
+     24,
+     12,
+     35,
+     148,
+     46,
+     56,
+     73,
+     76,
+     49,
+     48
+    ]
+   },
+   {
+    "id": "Sergei",
+    "mentions": 433,
+    "first_chapter": 2,
+    "by_chapter": [
+     0,
+     77,
+     66,
+     42,
+     0,
+     15,
+     46,
+     71,
+     27,
+     89
+    ]
+   },
+   {
+    "id": "Ulya",
+    "mentions": 356,
+    "first_chapter": 1,
+    "by_chapter": [
+     132,
+     10,
+     3,
+     0,
+     60,
+     29,
+     40,
+     28,
+     12,
+     42
+    ]
+   },
+   {
+    "id": "Vanya",
+    "mentions": 310,
+    "first_chapter": 1,
+    "by_chapter": [
+     6,
+     77,
+     15,
+     35,
+     4,
+     11,
+     70,
+     18,
+     45,
+     29
+    ]
+   },
+   {
+    "id": "Lyuba",
+    "mentions": 295,
+    "first_chapter": 1,
+    "by_chapter": [
+     22,
+     2,
+     2,
+     62,
+     0,
+     81,
+     25,
+     43,
+     3,
+     55
+    ]
+   },
+   {
+    "id": "Valya",
+    "mentions": 244,
+    "first_chapter": 1,
+    "by_chapter": [
+     28,
+     29,
+     32,
+     19,
+     18,
+     6,
+     57,
+     26,
+     11,
+     18
+    ]
+   },
+   {
+    "id": "Lyutikov",
+    "mentions": 236,
+    "first_chapter": 2,
+    "by_chapter": [
+     0,
+     19,
+     0,
+     92,
+     13,
+     7,
+     3,
+     72,
+     17,
+     13
+    ]
+   },
+   {
+    "id": "Protsenko",
+    "mentions": 234,
+    "first_chapter": 1,
+    "by_chapter": [
+     21,
+     28,
+     1,
+     3,
+     68,
+     34,
+     7,
+     1,
+     54,
+     17
+    ]
+   },
+   {
+    "id": "Krasnodon",
+    "mentions": 222,
+    "first_chapter": 1,
+    "by_chapter": [
+     33,
+     27,
+     20,
+     21,
+     28,
+     10,
+     18,
+     23,
+     11,
+     31
+    ]
+   },
+   {
+    "id": "Shulga",
+    "mentions": 206,
+    "first_chapter": 2,
+    "by_chapter": [
+     0,
+     46,
+     33,
+     13,
+     59,
+     52,
+     1,
+     1,
+     0,
+     1
+    ]
+   },
+   {
+    "id": "Katya",
+    "mentions": 205,
+    "first_chapter": 2,
+    "by_chapter": [
+     0,
+     2,
+     0,
+     0,
+     17,
+     7,
+     14,
+     0,
+     162,
+     3
+    ]
+   },
+   {
+    "id": "Volodya",
+    "mentions": 173,
+    "first_chapter": 2,
+    "by_chapter": [
+     0,
+     21,
+     32,
+     48,
+     12,
+     1,
+     23,
+     18,
+     13,
+     5
+    ]
+   }
+  ],
+  "edges": [
+   {
+    "a": "Sergei",
+    "b": "Valya",
+    "w": 52
+   },
+   {
+    "a": "Oleg",
+    "b": "Vanya",
+    "w": 47
+   },
+   {
+    "a": "Oleg",
+    "b": "Sergei",
+    "w": 46
+   },
+   {
+    "a": "Krasnodon",
+    "b": "Oleg",
+    "w": 38
+   },
+   {
+    "a": "Katya",
+    "b": "Protsenko",
+    "w": 37
+   },
+   {
+    "a": "Lyuba",
+    "b": "Sergei",
+    "w": 37
+   },
+   {
+    "a": "Lyuba",
+    "b": "Oleg",
+    "w": 36
+   },
+   {
+    "a": "Oleg",
+    "b": "Ulya",
+    "w": 35
+   },
+   {
+    "a": "Krasnodon",
+    "b": "Sergei",
+    "w": 34
+   },
+   {
+    "a": "Oleg",
+    "b": "Valya",
+    "w": 31
+   },
+   {
+    "a": "Lyutikov",
+    "b": "Oleg",
+    "w": 31
+   },
+   {
+    "a": "Krasnodon",
+    "b": "Lyutikov",
+    "w": 30
+   },
+   {
+    "a": "Krasnodon",
+    "b": "Ulya",
+    "w": 26
+   },
+   {
+    "a": "Lyuba",
+    "b": "Ulya",
+    "w": 26
+   },
+   {
+    "a": "Sergei",
+    "b": "Vanya",
+    "w": 26
+   },
+   {
+    "a": "Krasnodon",
+    "b": "Valya",
+    "w": 22
+   },
+   {
+    "a": "Vanya",
+    "b": "Volodya",
+    "w": 22
+   },
+   {
+    "a": "Krasnodon",
+    "b": "Vanya",
+    "w": 21
+   },
+   {
+    "a": "Ulya",
+    "b": "Valya",
+    "w": 20
+   },
+   {
+    "a": "Krasnodon",
+    "b": "Protsenko",
+    "w": 20
+   },
+   {
+    "a": "Krasnodon",
+    "b": "Shulga",
+    "w": 20
+   },
+   {
+    "a": "Oleg",
+    "b": "Volodya",
+    "w": 18
+   },
+   {
+    "a": "Lyutikov",
+    "b": "Shulga",
+    "w": 17
+   },
+   {
+    "a": "Krasnodon",
+    "b": "Lyuba",
+    "w": 17
+   },
+   {
+    "a": "Lyuba",
+    "b": "Vanya",
+    "w": 16
+   },
+   {
+    "a": "Lyutikov",
+    "b": "Volodya",
+    "w": 15
+   },
+   {
+    "a": "Lyutikov",
+    "b": "Vanya",
+    "w": 14
+   },
+   {
+    "a": "Ulya",
+    "b": "Vanya",
+    "w": 14
+   },
+   {
+    "a": "Sergei",
+    "b": "Ulya",
+    "w": 14
+   },
+   {
+    "a": "Lyutikov",
+    "b": "Protsenko",
+    "w": 13
+   },
+   {
+    "a": "Krasnodon",
+    "b": "Volodya",
+    "w": 13
+   },
+   {
+    "a": "Valya",
+    "b": "Vanya",
+    "w": 13
+   },
+   {
+    "a": "Protsenko",
+    "b": "Shulga",
+    "w": 11
+   },
+   {
+    "a": "Sergei",
+    "b": "Volodya",
+    "w": 10
+   },
+   {
+    "a": "Lyuba",
+    "b": "Protsenko",
+    "w": 10
+   },
+   {
+    "a": "Valya",
+    "b": "Volodya",
+    "w": 9
+   },
+   {
+    "a": "Lyuba",
+    "b": "Lyutikov",
+    "w": 8
+   },
+   {
+    "a": "Lyuba",
+    "b": "Valya",
+    "w": 8
+   },
+   {
+    "a": "Protsenko",
+    "b": "Vanya",
+    "w": 7
+   },
+   {
+    "a": "Lyuba",
+    "b": "Volodya",
+    "w": 7
+   },
+   {
+    "a": "Oleg",
+    "b": "Protsenko",
+    "w": 7
+   },
+   {
+    "a": "Katya",
+    "b": "Krasnodon",
+    "w": 6
+   },
+   {
+    "a": "Lyutikov",
+    "b": "Ulya",
+    "w": 6
+   },
+   {
+    "a": "Shulga",
+    "b": "Vanya",
+    "w": 5
+   },
+   {
+    "a": "Sergei",
+    "b": "Shulga",
+    "w": 5
+   },
+   {
+    "a": "Lyuba",
+    "b": "Shulga",
+    "w": 5
+   },
+   {
+    "a": "Lyutikov",
+    "b": "Sergei",
+    "w": 5
+   },
+   {
+    "a": "Katya",
+    "b": "Vanya",
+    "w": 4
+   },
+   {
+    "a": "Oleg",
+    "b": "Shulga",
+    "w": 4
+   },
+   {
+    "a": "Ulya",
+    "b": "Volodya",
+    "w": 4
+   },
+   {
+    "a": "Shulga",
+    "b": "Volodya",
+    "w": 3
+   },
+   {
+    "a": "Protsenko",
+    "b": "Sergei",
+    "w": 3
+   }
+  ],
+  "slices": 10,
+  "method": "The most-named proper nouns in HathiTrust's per-page word counts (can include places). Two are linked when named on the same page 3+ times. Columns are tenths of the book."
+ }
+}

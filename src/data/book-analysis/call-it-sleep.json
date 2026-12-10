@@ -1,0 +1,726 @@
+{
+ "slug": "call-it-sleep",
+ "source": {
+  "name": "HathiTrust",
+  "id": "uc1.$b63709",
+  "title": "Call it sleep /",
+  "url": "https://babel.hathitrust.org/cgi/pt?id=uc1.$b63709",
+  "edition": "1935"
+ },
+ "method": "word-counts",
+ "auto": true,
+ "role": "page",
+ "label": null,
+ "words": 151494,
+ "sentences": 20980,
+ "pages": 617,
+ "hours_silent": 10.1,
+ "hours_aloud": 16.8,
+ "difficulty": {
+  "fk_grade": 2.5,
+  "words_per_sentence": 7.2,
+  "median_sentence": null,
+  "long_sentence_share": null,
+  "syllables_per_word": 1.29
+ },
+ "dialogue_share": null,
+ "generated": "2026-12-10",
+ "vocabulary": {
+  "unique_words": 12271,
+  "ttr_1000": 0.446,
+  "rare_share": 0.0623,
+  "distinctive": [
+   {
+    "w": "cheder",
+    "n": 84
+   },
+   {
+    "w": "bedder",
+    "n": 13
+   },
+   {
+    "w": "staw",
+    "n": 15
+   },
+   {
+    "w": "troo",
+    "n": 10
+   },
+   {
+    "w": "sullenly",
+    "n": 22
+   },
+   {
+    "w": "aroun",
+    "n": 24
+   },
+   {
+    "w": "dere",
+    "n": 101
+   },
+   {
+    "w": "commin",
+    "n": 9
+   },
+   {
+    "w": "disgustedly",
+    "n": 8
+   },
+   {
+    "w": "interne",
+    "n": 19
+   },
+   {
+    "w": "modder",
+    "n": 23
+   },
+   {
+    "w": "resentfully",
+    "n": 8
+   },
+   {
+    "w": "somm",
+    "n": 8
+   },
+   {
+    "w": "washtub",
+    "n": 10
+   },
+   {
+    "w": "dontcha",
+    "n": 15
+   },
+   {
+    "w": "sidled",
+    "n": 10
+   },
+   {
+    "w": "secon",
+    "n": 14
+   },
+   {
+    "w": "foist",
+    "n": 17
+   },
+   {
+    "w": "whimpered",
+    "n": 14
+   },
+   {
+    "w": "dully",
+    "n": 9
+   },
+   {
+    "w": "nuttin",
+    "n": 12
+   },
+   {
+    "w": "dese",
+    "n": 10
+   },
+   {
+    "w": "creaked",
+    "n": 12
+   },
+   {
+    "w": "cella",
+    "n": 13
+   }
+  ],
+  "words_to_know": [
+   {
+    "w": "skates",
+    "n": 60
+   },
+   {
+    "w": "glanced",
+    "n": 39
+   },
+   {
+    "w": "hurried",
+    "n": 34
+   },
+   {
+    "w": "nostrils",
+    "n": 32
+   },
+   {
+    "w": "sighed",
+    "n": 31
+   },
+   {
+    "w": "peered",
+    "n": 29
+   },
+   {
+    "w": "stoop",
+    "n": 28
+   },
+   {
+    "w": "liddle",
+    "n": 24
+   },
+   {
+    "w": "gazed",
+    "n": 24
+   },
+   {
+    "w": "cobbles",
+    "n": 24
+   },
+   {
+    "w": "modder",
+    "n": 23
+   },
+   {
+    "w": "impatiently",
+    "n": 23
+   },
+   {
+    "w": "sprang",
+    "n": 21
+   },
+   {
+    "w": "grinned",
+    "n": 21
+   },
+   {
+    "w": "neared",
+    "n": 19
+   },
+   {
+    "w": "muttered",
+    "n": 19
+   },
+   {
+    "w": "exclaimed",
+    "n": 19
+   },
+   {
+    "w": "crept",
+    "n": 18
+   },
+   {
+    "w": "bosom",
+    "n": 18
+   },
+   {
+    "w": "foist",
+    "n": 17
+   },
+   {
+    "w": "winder",
+    "n": 16
+   },
+   {
+    "w": "pinched",
+    "n": 16
+   },
+   {
+    "w": "moaned",
+    "n": 16
+   },
+   {
+    "w": "shrill",
+    "n": 15
+   },
+   {
+    "w": "hurrying",
+    "n": 15
+   },
+   {
+    "w": "clung",
+    "n": 15
+   },
+   {
+    "w": "chuckled",
+    "n": 15
+   },
+   {
+    "w": "whimpered",
+    "n": 14
+   },
+   {
+    "w": "trembling",
+    "n": 14
+   },
+   {
+    "w": "stooped",
+    "n": 14
+   }
+  ]
+ },
+ "arc": {
+  "points": [
+   1.499,
+   1.652,
+   1.75,
+   1.781,
+   1.826,
+   1.991,
+   2.008,
+   2.013,
+   1.841,
+   1.579,
+   1.259,
+   0.95,
+   0.671,
+   0.38,
+   0.1,
+   -0.114,
+   -0.351,
+   -0.421,
+   -0.43,
+   -0.406,
+   -0.37,
+   -0.348,
+   -0.411,
+   -0.508,
+   -0.598,
+   -0.647,
+   -0.769,
+   -0.827,
+   -0.844,
+   -0.845,
+   -0.774,
+   -0.535,
+   -0.242,
+   0.074,
+   0.372,
+   0.688,
+   0.919,
+   1.082,
+   1.209,
+   1.276,
+   1.18,
+   1.073,
+   0.915,
+   0.766,
+   0.628,
+   0.518,
+   0.45,
+   0.338,
+   0.208,
+   0.157,
+   0.079,
+   0.087,
+   0.103,
+   0.098,
+   0.091,
+   0.006,
+   -0.057,
+   -0.071,
+   -0.089,
+   -0.067,
+   -0.144,
+   -0.218,
+   -0.308,
+   -0.388,
+   -0.307,
+   -0.158,
+   -0.033,
+   0.134,
+   0.291,
+   0.487,
+   0.657,
+   0.838,
+   0.935,
+   0.905,
+   0.839,
+   0.724,
+   0.531,
+   0.247,
+   -0.059,
+   -0.404,
+   -0.706,
+   -0.889,
+   -1.1,
+   -1.364,
+   -1.544,
+   -1.703,
+   -1.738,
+   -1.761,
+   -1.747,
+   -1.765,
+   -1.809,
+   -1.758,
+   -1.616,
+   -1.514,
+   -1.392,
+   -1.341,
+   -1.301,
+   -1.233,
+   -1.14,
+   -1.038
+  ],
+  "chapter_marks": [],
+  "method": "VADER word sentiment on each page's word counts (no text), 100 equal slices, smoothed, z-scored"
+ },
+ "cast": {
+  "nodes": [
+   {
+    "id": "David",
+    "mentions": 822,
+    "first_chapter": 1,
+    "by_chapter": [
+     130,
+     103,
+     82,
+     68,
+     107,
+     73,
+     80,
+     91,
+     48,
+     40
+    ]
+   },
+   {
+    "id": "Bertha",
+    "mentions": 232,
+    "first_chapter": 1,
+    "by_chapter": [
+     1,
+     0,
+     0,
+     94,
+     79,
+     3,
+     6,
+     8,
+     13,
+     28
+    ]
+   },
+   {
+    "id": "Leo",
+    "mentions": 159,
+    "first_chapter": 7,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     35,
+     114,
+     6,
+     4
+    ]
+   },
+   {
+    "id": "Luter",
+    "mentions": 125,
+    "first_chapter": 1,
+    "by_chapter": [
+     66,
+     42,
+     14,
+     2,
+     0,
+     1,
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "id": "Yussie",
+    "mentions": 114,
+    "first_chapter": 1,
+    "by_chapter": [
+     37,
+     42,
+     17,
+     17,
+     1,
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "id": "Albert",
+    "mentions": 105,
+    "first_chapter": 1,
+    "by_chapter": [
+     22,
+     5,
+     27,
+     11,
+     5,
+     1,
+     5,
+     3,
+     17,
+     9
+    ]
+   },
+   {
+    "id": "Izzy",
+    "mentions": 63,
+    "first_chapter": 4,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     9,
+     8,
+     4,
+     26,
+     0,
+     16,
+     0
+    ]
+   },
+   {
+    "id": "Esther",
+    "mentions": 63,
+    "first_chapter": 6,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     1,
+     1,
+     43,
+     18,
+     0
+    ]
+   },
+   {
+    "id": "Polly",
+    "mentions": 49,
+    "first_chapter": 6,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     3,
+     1,
+     19,
+     25,
+     1
+    ]
+   },
+   {
+    "id": "Nathan",
+    "mentions": 47,
+    "first_chapter": 4,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     4,
+     13,
+     2,
+     0,
+     0,
+     6,
+     22
+    ]
+   },
+   {
+    "id": "Jew",
+    "mentions": 45,
+    "first_chapter": 1,
+    "by_chapter": [
+     1,
+     1,
+     2,
+     4,
+     9,
+     7,
+     3,
+     9,
+     8,
+     1
+    ]
+   },
+   {
+    "id": "Davy",
+    "mentions": 44,
+    "first_chapter": 2,
+    "by_chapter": [
+     0,
+     1,
+     0,
+     8,
+     0,
+     1,
+     2,
+     20,
+     8,
+     4
+    ]
+   }
+  ],
+  "edges": [
+   {
+    "a": "Bertha",
+    "b": "David",
+    "w": 73
+   },
+   {
+    "a": "David",
+    "b": "Leo",
+    "w": 43
+   },
+   {
+    "a": "Albert",
+    "b": "David",
+    "w": 39
+   },
+   {
+    "a": "David",
+    "b": "Yussie",
+    "w": 37
+   },
+   {
+    "a": "David",
+    "b": "Luter",
+    "w": 37
+   },
+   {
+    "a": "Bertha",
+    "b": "Nathan",
+    "w": 23
+   },
+   {
+    "a": "David",
+    "b": "Jew",
+    "w": 22
+   },
+   {
+    "a": "Albert",
+    "b": "Bertha",
+    "w": 22
+   },
+   {
+    "a": "David",
+    "b": "Nathan",
+    "w": 21
+   },
+   {
+    "a": "David",
+    "b": "Davy",
+    "w": 18
+   },
+   {
+    "a": "David",
+    "b": "Izzy",
+    "w": 16
+   },
+   {
+    "a": "David",
+    "b": "Esther",
+    "w": 16
+   },
+   {
+    "a": "Esther",
+    "b": "Polly",
+    "w": 16
+   },
+   {
+    "a": "Esther",
+    "b": "Leo",
+    "w": 12
+   },
+   {
+    "a": "Davy",
+    "b": "Leo",
+    "w": 11
+   },
+   {
+    "a": "Bertha",
+    "b": "Jew",
+    "w": 10
+   },
+   {
+    "a": "David",
+    "b": "Polly",
+    "w": 9
+   },
+   {
+    "a": "Davy",
+    "b": "Esther",
+    "w": 9
+   },
+   {
+    "a": "Albert",
+    "b": "Jew",
+    "w": 7
+   },
+   {
+    "a": "Albert",
+    "b": "Nathan",
+    "w": 7
+   },
+   {
+    "a": "Bertha",
+    "b": "Polly",
+    "w": 7
+   },
+   {
+    "a": "Jew",
+    "b": "Leo",
+    "w": 7
+   },
+   {
+    "a": "Luter",
+    "b": "Yussie",
+    "w": 6
+   },
+   {
+    "a": "Leo",
+    "b": "Polly",
+    "w": 6
+   },
+   {
+    "a": "Albert",
+    "b": "Luter",
+    "w": 5
+   },
+   {
+    "a": "Davy",
+    "b": "Yussie",
+    "w": 5
+   },
+   {
+    "a": "Jew",
+    "b": "Nathan",
+    "w": 5
+   },
+   {
+    "a": "Bertha",
+    "b": "Leo",
+    "w": 5
+   },
+   {
+    "a": "Bertha",
+    "b": "Esther",
+    "w": 4
+   },
+   {
+    "a": "Davy",
+    "b": "Polly",
+    "w": 3
+   },
+   {
+    "a": "Leo",
+    "b": "Nathan",
+    "w": 3
+   }
+  ],
+  "slices": 10,
+  "method": "The most-named proper nouns in HathiTrust's per-page word counts (can include places). Two are linked when named on the same page 3+ times. Columns are tenths of the book."
+ }
+}

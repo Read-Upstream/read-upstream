@@ -1,0 +1,786 @@
+{
+ "slug": "appointment-in-samarra",
+ "source": {
+  "name": "HathiTrust",
+  "id": "mdp.39015002146614",
+  "title": "Appointment in Samarra /",
+  "url": "https://babel.hathitrust.org/cgi/pt?id=mdp.39015002146614",
+  "edition": "1953"
+ },
+ "method": "word-counts",
+ "auto": true,
+ "role": "page",
+ "label": null,
+ "words": 82153,
+ "sentences": 6886,
+ "pages": 310,
+ "hours_silent": 5.5,
+ "hours_aloud": 9.1,
+ "difficulty": {
+  "fk_grade": 4.2,
+  "words_per_sentence": 11.9,
+  "median_sentence": null,
+  "long_sentence_share": null,
+  "syllables_per_word": 1.28
+ },
+ "dialogue_share": null,
+ "generated": "2026-12-10",
+ "vocabulary": {
+  "unique_words": 6180,
+  "ttr_1000": 0.37,
+  "rare_share": 0.0188,
+  "distinctive": [
+   {
+    "w": "poolroom",
+    "n": 8
+   },
+   {
+    "w": "cack",
+    "n": 13
+   },
+   {
+    "w": "highball",
+    "n": 10
+   },
+   {
+    "w": "anthracite",
+    "n": 17
+   },
+   {
+    "w": "verandah",
+    "n": 8
+   },
+   {
+    "w": "sedan",
+    "n": 19
+   },
+   {
+    "w": "anyhow",
+    "n": 16
+   },
+   {
+    "w": "cigar",
+    "n": 14
+   },
+   {
+    "w": "swell",
+    "n": 14
+   },
+   {
+    "w": "cigarette",
+    "n": 33
+   },
+   {
+    "w": "downstairs",
+    "n": 13
+   },
+   {
+    "w": "upstairs",
+    "n": 18
+   },
+   {
+    "w": "waved",
+    "n": 8
+   },
+   {
+    "w": "garage",
+    "n": 38
+   },
+   {
+    "w": "porch",
+    "n": 15
+   },
+   {
+    "w": "danced",
+    "n": 10
+   },
+   {
+    "w": "driveway",
+    "n": 9
+   },
+   {
+    "w": "ought",
+    "n": 45
+   },
+   {
+    "w": "sore",
+    "n": 19
+   },
+   {
+    "w": "locker",
+    "n": 17
+   },
+   {
+    "w": "darling",
+    "n": 23
+   },
+   {
+    "w": "kissed",
+    "n": 16
+   },
+   {
+    "w": "champagne",
+    "n": 14
+   },
+   {
+    "w": "hated",
+    "n": 27
+   }
+  ],
+  "words_to_know": [
+   {
+    "w": "anthracite",
+    "n": 17
+   },
+   {
+    "w": "highball",
+    "n": 10
+   },
+   {
+    "w": "verandah",
+    "n": 8
+   },
+   {
+    "w": "reformatory",
+    "n": 7
+   },
+   {
+    "w": "unimportant",
+    "n": 6
+   },
+   {
+    "w": "monoxide",
+    "n": 6
+   },
+   {
+    "w": "raccoon",
+    "n": 5
+   },
+   {
+    "w": "quart",
+    "n": 5
+   },
+   {
+    "w": "handkerchief",
+    "n": 5
+   },
+   {
+    "w": "undertaker",
+    "n": 4
+   },
+   {
+    "w": "undershirt",
+    "n": 4
+   },
+   {
+    "w": "slumped",
+    "n": 4
+   },
+   {
+    "w": "salesmen",
+    "n": 4
+   },
+   {
+    "w": "roadster",
+    "n": 4
+   },
+   {
+    "w": "prettiest",
+    "n": 4
+   },
+   {
+    "w": "intermission",
+    "n": 4
+   },
+   {
+    "w": "hurried",
+    "n": 4
+   },
+   {
+    "w": "hesitated",
+    "n": 4
+   },
+   {
+    "w": "handkerchiefs",
+    "n": 4
+   },
+   {
+    "w": "flagpole",
+    "n": 4
+   },
+   {
+    "w": "waiters",
+    "n": 3
+   },
+   {
+    "w": "waistcoat",
+    "n": 3
+   },
+   {
+    "w": "ushers",
+    "n": 3
+   },
+   {
+    "w": "unassisted",
+    "n": 3
+   },
+   {
+    "w": "spectacles",
+    "n": 3
+   },
+   {
+    "w": "respiration",
+    "n": 3
+   },
+   {
+    "w": "prelims",
+    "n": 3
+   },
+   {
+    "w": "postponing",
+    "n": 3
+   },
+   {
+    "w": "pinched",
+    "n": 3
+   },
+   {
+    "w": "phonograph",
+    "n": 3
+   }
+  ]
+ },
+ "arc": {
+  "points": [
+   0.956,
+   0.878,
+   0.806,
+   0.801,
+   0.779,
+   0.805,
+   0.819,
+   0.824,
+   0.89,
+   0.871,
+   0.966,
+   1.068,
+   1.119,
+   1.208,
+   1.227,
+   1.198,
+   1.183,
+   1.082,
+   1.114,
+   1.07,
+   1.051,
+   1.021,
+   0.942,
+   0.839,
+   0.79,
+   0.732,
+   0.686,
+   0.573,
+   0.475,
+   0.268,
+   0.038,
+   -0.136,
+   -0.205,
+   -0.33,
+   -0.485,
+   -0.616,
+   -0.764,
+   -0.833,
+   -0.765,
+   -0.621,
+   -0.475,
+   -0.359,
+   -0.143,
+   0.115,
+   0.426,
+   0.688,
+   0.805,
+   0.914,
+   1.009,
+   1.063,
+   1.127,
+   1.137,
+   1.076,
+   0.942,
+   0.902,
+   0.951,
+   0.942,
+   0.834,
+   0.73,
+   0.507,
+   0.266,
+   0.071,
+   -0.13,
+   -0.312,
+   -0.466,
+   -0.62,
+   -0.688,
+   -0.831,
+   -0.864,
+   -0.906,
+   -0.979,
+   -1.084,
+   -1.293,
+   -1.503,
+   -1.657,
+   -1.758,
+   -1.69,
+   -1.673,
+   -1.604,
+   -1.455,
+   -1.194,
+   -0.808,
+   -0.452,
+   -0.122,
+   0.126,
+   0.204,
+   0.322,
+   0.354,
+   0.319,
+   0.154,
+   -0.148,
+   -0.469,
+   -0.859,
+   -1.254,
+   -1.528,
+   -1.841,
+   -2.025,
+   -2.231,
+   -2.394,
+   -2.493
+  ],
+  "chapter_marks": [],
+  "method": "VADER word sentiment on each page's word counts (no text), 100 equal slices, smoothed, z-scored"
+ },
+ "cast": {
+  "nodes": [
+   {
+    "id": "Julian",
+    "mentions": 440,
+    "first_chapter": 1,
+    "by_chapter": [
+     26,
+     2,
+     41,
+     57,
+     20,
+     46,
+     91,
+     83,
+     45,
+     29
+    ]
+   },
+   {
+    "id": "Caroline",
+    "mentions": 202,
+    "first_chapter": 1,
+    "by_chapter": [
+     4,
+     9,
+     24,
+     23,
+     30,
+     11,
+     12,
+     12,
+     47,
+     30
+    ]
+   },
+   {
+    "id": "Gibbsville",
+    "mentions": 157,
+    "first_chapter": 1,
+    "by_chapter": [
+     13,
+     17,
+     31,
+     18,
+     14,
+     10,
+     13,
+     14,
+     14,
+     13
+    ]
+   },
+   {
+    "id": "Harry",
+    "mentions": 103,
+    "first_chapter": 1,
+    "by_chapter": [
+     12,
+     7,
+     6,
+     13,
+     7,
+     3,
+     19,
+     27,
+     4,
+     5
+    ]
+   },
+   {
+    "id": "Lute",
+    "mentions": 98,
+    "first_chapter": 1,
+    "by_chapter": [
+     19,
+     6,
+     0,
+     0,
+     0,
+     42,
+     11,
+     13,
+     2,
+     5
+    ]
+   },
+   {
+    "id": "Reilly",
+    "mentions": 75,
+    "first_chapter": 1,
+    "by_chapter": [
+     24,
+     5,
+     7,
+     10,
+     4,
+     3,
+     10,
+     7,
+     4,
+     1
+    ]
+   },
+   {
+    "id": "Grecco",
+    "mentions": 52,
+    "first_chapter": 1,
+    "by_chapter": [
+     13,
+     18,
+     8,
+     0,
+     0,
+     8,
+     3,
+     2,
+     0,
+     0
+    ]
+   },
+   {
+    "id": "Irma",
+    "mentions": 49,
+    "first_chapter": 1,
+    "by_chapter": [
+     18,
+     8,
+     0,
+     0,
+     0,
+     10,
+     10,
+     2,
+     0,
+     1
+    ]
+   },
+   {
+    "id": "Helene",
+    "mentions": 49,
+    "first_chapter": 2,
+    "by_chapter": [
+     0,
+     9,
+     3,
+     0,
+     0,
+     27,
+     4,
+     5,
+     1,
+     0
+    ]
+   },
+   {
+    "id": "Whit",
+    "mentions": 49,
+    "first_chapter": 1,
+    "by_chapter": [
+     2,
+     0,
+     0,
+     19,
+     0,
+     4,
+     8,
+     6,
+     10,
+     0
+    ]
+   },
+   {
+    "id": "Charney",
+    "mentions": 45,
+    "first_chapter": 1,
+    "by_chapter": [
+     2,
+     11,
+     10,
+     0,
+     2,
+     6,
+     1,
+     13,
+     0,
+     0
+    ]
+   },
+   {
+    "id": "Froggy",
+    "mentions": 44,
+    "first_chapter": 1,
+    "by_chapter": [
+     2,
+     0,
+     0,
+     10,
+     2,
+     0,
+     0,
+     25,
+     5,
+     0
+    ]
+   }
+  ],
+  "edges": [
+   {
+    "a": "Caroline",
+    "b": "Julian",
+    "w": 55
+   },
+   {
+    "a": "Gibbsville",
+    "b": "Julian",
+    "w": 42
+   },
+   {
+    "a": "Harry",
+    "b": "Reilly",
+    "w": 36
+   },
+   {
+    "a": "Harry",
+    "b": "Julian",
+    "w": 31
+   },
+   {
+    "a": "Julian",
+    "b": "Reilly",
+    "w": 29
+   },
+   {
+    "a": "Caroline",
+    "b": "Gibbsville",
+    "w": 21
+   },
+   {
+    "a": "Julian",
+    "b": "Whit",
+    "w": 19
+   },
+   {
+    "a": "Gibbsville",
+    "b": "Harry",
+    "w": 17
+   },
+   {
+    "a": "Gibbsville",
+    "b": "Reilly",
+    "w": 17
+   },
+   {
+    "a": "Julian",
+    "b": "Lute",
+    "w": 17
+   },
+   {
+    "a": "Froggy",
+    "b": "Julian",
+    "w": 16
+   },
+   {
+    "a": "Caroline",
+    "b": "Harry",
+    "w": 15
+   },
+   {
+    "a": "Irma",
+    "b": "Lute",
+    "w": 14
+   },
+   {
+    "a": "Charney",
+    "b": "Grecco",
+    "w": 12
+   },
+   {
+    "a": "Caroline",
+    "b": "Whit",
+    "w": 11
+   },
+   {
+    "a": "Charney",
+    "b": "Julian",
+    "w": 11
+   },
+   {
+    "a": "Caroline",
+    "b": "Reilly",
+    "w": 10
+   },
+   {
+    "a": "Gibbsville",
+    "b": "Grecco",
+    "w": 10
+   },
+   {
+    "a": "Gibbsville",
+    "b": "Lute",
+    "w": 9
+   },
+   {
+    "a": "Grecco",
+    "b": "Julian",
+    "w": 9
+   },
+   {
+    "a": "Charney",
+    "b": "Gibbsville",
+    "w": 9
+   },
+   {
+    "a": "Gibbsville",
+    "b": "Whit",
+    "w": 9
+   },
+   {
+    "a": "Helene",
+    "b": "Julian",
+    "w": 9
+   },
+   {
+    "a": "Froggy",
+    "b": "Whit",
+    "w": 8
+   },
+   {
+    "a": "Froggy",
+    "b": "Gibbsville",
+    "w": 8
+   },
+   {
+    "a": "Caroline",
+    "b": "Froggy",
+    "w": 6
+   },
+   {
+    "a": "Harry",
+    "b": "Whit",
+    "w": 6
+   },
+   {
+    "a": "Froggy",
+    "b": "Harry",
+    "w": 6
+   },
+   {
+    "a": "Charney",
+    "b": "Helene",
+    "w": 6
+   },
+   {
+    "a": "Harry",
+    "b": "Lute",
+    "w": 6
+   },
+   {
+    "a": "Lute",
+    "b": "Reilly",
+    "w": 6
+   },
+   {
+    "a": "Gibbsville",
+    "b": "Irma",
+    "w": 4
+   },
+   {
+    "a": "Reilly",
+    "b": "Whit",
+    "w": 4
+   },
+   {
+    "a": "Froggy",
+    "b": "Reilly",
+    "w": 4
+   },
+   {
+    "a": "Grecco",
+    "b": "Helene",
+    "w": 4
+   },
+   {
+    "a": "Caroline",
+    "b": "Lute",
+    "w": 4
+   },
+   {
+    "a": "Caroline",
+    "b": "Helene",
+    "w": 4
+   },
+   {
+    "a": "Irma",
+    "b": "Julian",
+    "w": 4
+   },
+   {
+    "a": "Caroline",
+    "b": "Grecco",
+    "w": 3
+   },
+   {
+    "a": "Caroline",
+    "b": "Charney",
+    "w": 3
+   },
+   {
+    "a": "Grecco",
+    "b": "Lute",
+    "w": 3
+   },
+   {
+    "a": "Harry",
+    "b": "Irma",
+    "w": 3
+   },
+   {
+    "a": "Charney",
+    "b": "Lute",
+    "w": 3
+   }
+  ],
+  "slices": 10,
+  "method": "The most-named proper nouns in HathiTrust's per-page word counts (can include places). Two are linked when named on the same page 3+ times. Columns are tenths of the book."
+ }
+}

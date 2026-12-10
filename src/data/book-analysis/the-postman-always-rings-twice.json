@@ -1,0 +1,621 @@
+{
+ "slug": "the-postman-always-rings-twice",
+ "source": {
+  "name": "HathiTrust",
+  "id": "uc1.31210001505377",
+  "title": "The postman always rings twice /",
+  "url": "https://babel.hathitrust.org/cgi/pt?id=uc1.31210001505377",
+  "edition": "1942"
+ },
+ "method": "word-counts",
+ "auto": true,
+ "role": "page",
+ "label": null,
+ "words": 35839,
+ "sentences": 3702,
+ "pages": 197,
+ "hours_silent": 2.4,
+ "hours_aloud": 4.0,
+ "difficulty": {
+  "fk_grade": 2.1,
+  "words_per_sentence": 9.7,
+  "median_sentence": null,
+  "long_sentence_share": null,
+  "syllables_per_word": 1.18
+ },
+ "dialogue_share": null,
+ "generated": "2026-12-10",
+ "vocabulary": {
+  "unique_words": 2709,
+  "ttr_1000": 0.323,
+  "rare_share": 0.0129,
+  "distinctive": [
+   {
+    "w": "stepladder",
+    "n": 8
+   },
+   {
+    "w": "lunchroom",
+    "n": 11
+   },
+   {
+    "w": "goddam",
+    "n": 10
+   },
+   {
+    "w": "matron",
+    "n": 8
+   },
+   {
+    "w": "stretcher",
+    "n": 11
+   },
+   {
+    "w": "anyhow",
+    "n": 16
+   },
+   {
+    "w": "leaned",
+    "n": 9
+   },
+   {
+    "w": "shoved",
+    "n": 10
+   },
+   {
+    "w": "swell",
+    "n": 14
+   },
+   {
+    "w": "magistrate",
+    "n": 9
+   },
+   {
+    "w": "sore",
+    "n": 16
+   },
+   {
+    "w": "upstairs",
+    "n": 11
+   },
+   {
+    "w": "sunk",
+    "n": 8
+   },
+   {
+    "w": "stall",
+    "n": 8
+   },
+   {
+    "w": "cracked",
+    "n": 9
+   },
+   {
+    "w": "ambulance",
+    "n": 10
+   },
+   {
+    "w": "shook",
+    "n": 9
+   },
+   {
+    "w": "cops",
+    "n": 19
+   },
+   {
+    "w": "beside",
+    "n": 10
+   },
+   {
+    "w": "drunk",
+    "n": 26
+   },
+   {
+    "w": "accident",
+    "n": 31
+   },
+   {
+    "w": "horn",
+    "n": 8
+   },
+   {
+    "w": "nurse",
+    "n": 14
+   },
+   {
+    "w": "stepped",
+    "n": 8
+   }
+  ],
+  "words_to_know": [
+   {
+    "w": "stretcher",
+    "n": 11
+   },
+   {
+    "w": "lunchroom",
+    "n": 11
+   },
+   {
+    "w": "goddam",
+    "n": 10
+   },
+   {
+    "w": "stepladder",
+    "n": 8
+   },
+   {
+    "w": "matron",
+    "n": 8
+   },
+   {
+    "w": "arraignment",
+    "n": 7
+   },
+   {
+    "w": "inquest",
+    "n": 6
+   },
+   {
+    "w": "golly",
+    "n": 6
+   },
+   {
+    "w": "swelled",
+    "n": 5
+   },
+   {
+    "w": "ravine",
+    "n": 5
+   },
+   {
+    "w": "heaved",
+    "n": 5
+   },
+   {
+    "w": "typewriter",
+    "n": 4
+   },
+   {
+    "w": "straining",
+    "n": 4
+   },
+   {
+    "w": "pumas",
+    "n": 4
+   },
+   {
+    "w": "jerked",
+    "n": 4
+   },
+   {
+    "w": "gully",
+    "n": 4
+   },
+   {
+    "w": "stinks",
+    "n": 3
+   },
+   {
+    "w": "stead",
+    "n": 3
+   },
+   {
+    "w": "socked",
+    "n": 3
+   },
+   {
+    "w": "smock",
+    "n": 3
+   },
+   {
+    "w": "ramble",
+    "n": 3
+   },
+   {
+    "w": "pasted",
+    "n": 3
+   },
+   {
+    "w": "mumbled",
+    "n": 3
+   },
+   {
+    "w": "indemnity",
+    "n": 3
+   },
+   {
+    "w": "gurgle",
+    "n": 3
+   },
+   {
+    "w": "clippings",
+    "n": 3
+   },
+   {
+    "w": "blackjack",
+    "n": 3
+   }
+  ]
+ },
+ "arc": {
+  "points": [
+   2.354,
+   2.263,
+   2.119,
+   2.019,
+   1.917,
+   1.637,
+   1.462,
+   1.148,
+   0.888,
+   0.577,
+   0.241,
+   -0.016,
+   -0.339,
+   -0.68,
+   -0.899,
+   -1.079,
+   -1.151,
+   -1.179,
+   -1.055,
+   -0.829,
+   -0.597,
+   -0.265,
+   0.123,
+   0.331,
+   0.408,
+   0.54,
+   0.589,
+   0.476,
+   0.298,
+   0.085,
+   -0.256,
+   -0.612,
+   -0.784,
+   -0.845,
+   -0.999,
+   -1.023,
+   -0.95,
+   -0.872,
+   -0.827,
+   -0.655,
+   -0.466,
+   -0.362,
+   -0.268,
+   -0.185,
+   -0.217,
+   -0.202,
+   -0.245,
+   -0.248,
+   -0.327,
+   -0.424,
+   -0.45,
+   -0.466,
+   -0.331,
+   -0.212,
+   -0.221,
+   -0.121,
+   -0.006,
+   0.134,
+   0.25,
+   0.204,
+   0.097,
+   -0.196,
+   -0.449,
+   -0.721,
+   -1.042,
+   -1.37,
+   -1.616,
+   -1.722,
+   -1.618,
+   -1.418,
+   -1.115,
+   -0.77,
+   -0.261,
+   0.203,
+   0.679,
+   1.119,
+   1.378,
+   1.533,
+   1.59,
+   1.586,
+   1.561,
+   1.474,
+   1.475,
+   1.411,
+   1.252,
+   1.15,
+   1.076,
+   1.033,
+   0.976,
+   0.78,
+   0.475,
+   0.118,
+   -0.186,
+   -0.421,
+   -0.662,
+   -0.989,
+   -1.214,
+   -1.445,
+   -1.566,
+   -1.586
+  ],
+  "chapter_marks": [],
+  "method": "VADER word sentiment on each page's word counts (no text), 100 equal slices, smoothed, z-scored"
+ },
+ "cast": {
+  "nodes": [
+   {
+    "id": "Frank",
+    "mentions": 91,
+    "first_chapter": 1,
+    "by_chapter": [
+     9,
+     24,
+     15,
+     5,
+     2,
+     2,
+     0,
+     14,
+     6,
+     14
+    ]
+   },
+   {
+    "id": "Greek",
+    "mentions": 72,
+    "first_chapter": 1,
+    "by_chapter": [
+     14,
+     3,
+     11,
+     10,
+     8,
+     10,
+     3,
+     8,
+     0,
+     5
+    ]
+   },
+   {
+    "id": "Cora",
+    "mentions": 63,
+    "first_chapter": 1,
+    "by_chapter": [
+     4,
+     8,
+     14,
+     7,
+     6,
+     7,
+     4,
+     4,
+     2,
+     7
+    ]
+   },
+   {
+    "id": "Sackett",
+    "mentions": 49,
+    "first_chapter": 5,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     0,
+     3,
+     9,
+     23,
+     3,
+     1,
+     10
+    ]
+   },
+   {
+    "id": "Chambers",
+    "mentions": 37,
+    "first_chapter": 1,
+    "by_chapter": [
+     1,
+     0,
+     0,
+     0,
+     13,
+     10,
+     8,
+     1,
+     4,
+     0
+    ]
+   },
+   {
+    "id": "Katz",
+    "mentions": 32,
+    "first_chapter": 6,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     18,
+     4,
+     1,
+     6,
+     3
+    ]
+   },
+   {
+    "id": "Papadakis",
+    "mentions": 27,
+    "first_chapter": 1,
+    "by_chapter": [
+     4,
+     0,
+     0,
+     0,
+     10,
+     4,
+     7,
+     0,
+     2,
+     0
+    ]
+   },
+   {
+    "id": "Nick",
+    "mentions": 17,
+    "first_chapter": 1,
+    "by_chapter": [
+     4,
+     1,
+     2,
+     3,
+     6,
+     1,
+     0,
+     0,
+     0,
+     0
+    ]
+   }
+  ],
+  "edges": [
+   {
+    "a": "Cora",
+    "b": "Frank",
+    "w": 19
+   },
+   {
+    "a": "Frank",
+    "b": "Greek",
+    "w": 11
+   },
+   {
+    "a": "Chambers",
+    "b": "Papadakis",
+    "w": 10
+   },
+   {
+    "a": "Cora",
+    "b": "Greek",
+    "w": 10
+   },
+   {
+    "a": "Katz",
+    "b": "Sackett",
+    "w": 10
+   },
+   {
+    "a": "Chambers",
+    "b": "Greek",
+    "w": 8
+   },
+   {
+    "a": "Chambers",
+    "b": "Sackett",
+    "w": 8
+   },
+   {
+    "a": "Nick",
+    "b": "Papadakis",
+    "w": 7
+   },
+   {
+    "a": "Cora",
+    "b": "Nick",
+    "w": 7
+   },
+   {
+    "a": "Cora",
+    "b": "Sackett",
+    "w": 7
+   },
+   {
+    "a": "Chambers",
+    "b": "Frank",
+    "w": 6
+   },
+   {
+    "a": "Cora",
+    "b": "Papadakis",
+    "w": 6
+   },
+   {
+    "a": "Greek",
+    "b": "Katz",
+    "w": 6
+   },
+   {
+    "a": "Frank",
+    "b": "Sackett",
+    "w": 6
+   },
+   {
+    "a": "Greek",
+    "b": "Papadakis",
+    "w": 5
+   },
+   {
+    "a": "Greek",
+    "b": "Nick",
+    "w": 5
+   },
+   {
+    "a": "Papadakis",
+    "b": "Sackett",
+    "w": 5
+   },
+   {
+    "a": "Greek",
+    "b": "Sackett",
+    "w": 5
+   },
+   {
+    "a": "Cora",
+    "b": "Katz",
+    "w": 5
+   },
+   {
+    "a": "Frank",
+    "b": "Papadakis",
+    "w": 4
+   },
+   {
+    "a": "Frank",
+    "b": "Nick",
+    "w": 4
+   },
+   {
+    "a": "Chambers",
+    "b": "Nick",
+    "w": 4
+   },
+   {
+    "a": "Katz",
+    "b": "Papadakis",
+    "w": 4
+   },
+   {
+    "a": "Chambers",
+    "b": "Cora",
+    "w": 4
+   },
+   {
+    "a": "Chambers",
+    "b": "Katz",
+    "w": 4
+   },
+   {
+    "a": "Frank",
+    "b": "Katz",
+    "w": 3
+   }
+  ],
+  "slices": 10,
+  "method": "The most-named proper nouns in HathiTrust's per-page word counts (can include places). Two are linked when named on the same page 3+ times. Columns are tenths of the book."
+ }
+}

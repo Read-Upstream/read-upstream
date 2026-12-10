@@ -1,0 +1,445 @@
+{
+ "slug": "mans-search-for-meaning",
+ "source": {
+  "name": "HathiTrust",
+  "id": "mdp.39015000609191",
+  "title": "Man's search for meaning; an introduction to logotherapy.",
+  "url": "https://babel.hathitrust.org/cgi/pt?id=mdp.39015000609191",
+  "edition": "1962"
+ },
+ "method": "word-counts",
+ "auto": true,
+ "role": "page",
+ "label": null,
+ "words": 41861,
+ "sentences": 2152,
+ "pages": 160,
+ "hours_silent": 2.8,
+ "hours_aloud": 4.7,
+ "difficulty": {
+  "fk_grade": 9.2,
+  "words_per_sentence": 19.5,
+  "median_sentence": null,
+  "long_sentence_share": null,
+  "syllables_per_word": 1.46
+ },
+ "dialogue_share": null,
+ "generated": "2026-12-10",
+ "vocabulary": {
+  "unique_words": 5361,
+  "ttr_1000": 0.426,
+  "rare_share": 0.0258,
+  "distinctive": [
+   {
+    "w": "logotherapy",
+    "n": 73
+   },
+   {
+    "w": "neuroses",
+    "n": 17
+   },
+   {
+    "w": "neurosis",
+    "n": 16
+   },
+   {
+    "w": "anticipatory",
+    "n": 8
+   },
+   {
+    "w": "typhus",
+    "n": 14
+   },
+   {
+    "w": "paradoxical",
+    "n": 18
+   },
+   {
+    "w": "existential",
+    "n": 41
+   },
+   {
+    "w": "neurotic",
+    "n": 15
+   },
+   {
+    "w": "sufferings",
+    "n": 10
+   },
+   {
+    "w": "psychoanalysis",
+    "n": 11
+   },
+   {
+    "w": "huts",
+    "n": 12
+   },
+   {
+    "w": "barbed",
+    "n": 11
+   },
+   {
+    "w": "ration",
+    "n": 8
+   },
+   {
+    "w": "apathy",
+    "n": 9
+   },
+   {
+    "w": "prisoner",
+    "n": 71
+   },
+   {
+    "w": "prisoners",
+    "n": 100
+   },
+   {
+    "w": "camp",
+    "n": 208
+   },
+   {
+    "w": "detachment",
+    "n": 9
+   },
+   {
+    "w": "foreman",
+    "n": 11
+   },
+   {
+    "w": "symptom",
+    "n": 12
+   },
+   {
+    "w": "liberated",
+    "n": 9
+   },
+   {
+    "w": "inmate",
+    "n": 9
+   },
+   {
+    "w": "comrade",
+    "n": 9
+   },
+   {
+    "w": "suffering",
+    "n": 80
+   }
+  ],
+  "words_to_know": [
+   {
+    "w": "paradoxical",
+    "n": 18
+   },
+   {
+    "w": "neuroses",
+    "n": 17
+   },
+   {
+    "w": "neurosis",
+    "n": 16
+   },
+   {
+    "w": "neurotic",
+    "n": 15
+   },
+   {
+    "w": "typhus",
+    "n": 14
+   },
+   {
+    "w": "psychoanalysis",
+    "n": 11
+   },
+   {
+    "w": "barbed",
+    "n": 11
+   },
+   {
+    "w": "sufferings",
+    "n": 10
+   },
+   {
+    "w": "apathy",
+    "n": 9
+   },
+   {
+    "w": "ration",
+    "n": 8
+   },
+   {
+    "w": "anticipatory",
+    "n": 8
+   },
+   {
+    "w": "psychotherapeutic",
+    "n": 7
+   },
+   {
+    "w": "inasmuch",
+    "n": 7
+   },
+   {
+    "w": "delirium",
+    "n": 6
+   },
+   {
+    "w": "actualized",
+    "n": 6
+   },
+   {
+    "w": "sociological",
+    "n": 5
+   },
+   {
+    "w": "rucksack",
+    "n": 5
+   },
+   {
+    "w": "irritability",
+    "n": 5
+   },
+   {
+    "w": "instinctual",
+    "n": 5
+   },
+   {
+    "w": "earthen",
+    "n": 5
+   },
+   {
+    "w": "delirious",
+    "n": 5
+   },
+   {
+    "w": "contemplation",
+    "n": 5
+   },
+   {
+    "w": "ceases",
+    "n": 5
+   },
+   {
+    "w": "actualization",
+    "n": 5
+   },
+   {
+    "w": "watery",
+    "n": 4
+   },
+   {
+    "w": "unhappiness",
+    "n": 4
+   },
+   {
+    "w": "tortures",
+    "n": 4
+   },
+   {
+    "w": "smuggled",
+    "n": 4
+   },
+   {
+    "w": "ragged",
+    "n": 4
+   },
+   {
+    "w": "psychodynamic",
+    "n": 4
+   }
+  ]
+ },
+ "arc": {
+  "points": [
+   -0.873,
+   -0.822,
+   -0.647,
+   -0.487,
+   -0.339,
+   -0.098,
+   0.01,
+   0.127,
+   0.232,
+   0.201,
+   0.076,
+   -0.226,
+   -0.612,
+   -1.004,
+   -1.397,
+   -1.669,
+   -1.903,
+   -2.032,
+   -2.027,
+   -1.961,
+   -1.746,
+   -1.397,
+   -1.062,
+   -0.77,
+   -0.436,
+   -0.117,
+   0.163,
+   0.473,
+   0.915,
+   1.185,
+   1.343,
+   1.455,
+   1.53,
+   1.477,
+   1.386,
+   1.188,
+   0.897,
+   0.445,
+   0.14,
+   -0.185,
+   -0.503,
+   -0.724,
+   -0.883,
+   -1.018,
+   -0.967,
+   -0.922,
+   -0.868,
+   -0.897,
+   -0.881,
+   -0.789,
+   -0.694,
+   -0.699,
+   -0.713,
+   -0.924,
+   -1.011,
+   -1.018,
+   -1.001,
+   -0.924,
+   -0.886,
+   -0.792,
+   -0.604,
+   -0.475,
+   -0.205,
+   -0.039,
+   0.111,
+   0.396,
+   0.637,
+   0.844,
+   0.908,
+   1.014,
+   1.217,
+   1.383,
+   1.567,
+   1.776,
+   1.773,
+   1.744,
+   1.722,
+   1.668,
+   1.561,
+   1.443,
+   1.281,
+   1.088,
+   0.761,
+   0.491,
+   0.197,
+   -0.02,
+   -0.109,
+   -0.226,
+   -0.363,
+   -0.417,
+   -0.385,
+   -0.274,
+   -0.129,
+   0.144,
+   0.399,
+   0.657,
+   0.796,
+   0.972,
+   1.13,
+   1.248
+  ],
+  "chapter_marks": [],
+  "method": "VADER word sentiment on each page's word counts (no text), 100 equal slices, smoothed, z-scored"
+ },
+ "cast": {
+  "nodes": [
+   {
+    "id": "Frankl",
+    "mentions": 48,
+    "first_chapter": 1,
+    "by_chapter": [
+     19,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     29
+    ]
+   },
+   {
+    "id": "Auschwitz",
+    "mentions": 30,
+    "first_chapter": 1,
+    "by_chapter": [
+     5,
+     5,
+     2,
+     8,
+     3,
+     0,
+     1,
+     1,
+     3,
+     2
+    ]
+   },
+   {
+    "id": "Viktor",
+    "mentions": 28,
+    "first_chapter": 1,
+    "by_chapter": [
+     3,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     25
+    ]
+   },
+   {
+    "id": "Journal",
+    "mentions": 17,
+    "first_chapter": 1,
+    "by_chapter": [
+     1,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     1,
+     15
+    ]
+   }
+  ],
+  "edges": [
+   {
+    "a": "Frankl",
+    "b": "Viktor",
+    "w": 5
+   },
+   {
+    "a": "Frankl",
+    "b": "Journal",
+    "w": 3
+   }
+  ],
+  "slices": 10,
+  "method": "The most-named proper nouns in HathiTrust's per-page word counts (can include places). Two are linked when named on the same page 3+ times. Columns are tenths of the book."
+ }
+}

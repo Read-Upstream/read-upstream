@@ -1,0 +1,901 @@
+{
+ "slug": "ginger-pye",
+ "source": {
+  "name": "HathiTrust",
+  "id": "uva.x000442144",
+  "title": "Ginger Pye.",
+  "url": "https://babel.hathitrust.org/cgi/pt?id=uva.x000442144",
+  "edition": "1951"
+ },
+ "method": "word-counts",
+ "auto": true,
+ "role": "page",
+ "label": null,
+ "words": 57242,
+ "sentences": 4062,
+ "pages": 250,
+ "hours_silent": 3.8,
+ "hours_aloud": 6.4,
+ "difficulty": {
+  "fk_grade": 5.4,
+  "words_per_sentence": 14.1,
+  "median_sentence": null,
+  "long_sentence_share": null,
+  "syllables_per_word": 1.31
+ },
+ "dialogue_share": null,
+ "generated": "2026-12-10",
+ "vocabulary": {
+  "unique_words": 4626,
+  "ttr_1000": 0.369,
+  "rare_share": 0.0318,
+  "distinctive": [
+   {
+    "w": "motorman",
+    "n": 17
+   },
+   {
+    "w": "unsavory",
+    "n": 56
+   },
+   {
+    "w": "pews",
+    "n": 34
+   },
+   {
+    "w": "tramps",
+    "n": 14
+   },
+   {
+    "w": "duster",
+    "n": 16
+   },
+   {
+    "w": "dusting",
+    "n": 28
+   },
+   {
+    "w": "meteors",
+    "n": 14
+   },
+   {
+    "w": "trolley",
+    "n": 42
+   },
+   {
+    "w": "whistled",
+    "n": 8
+   },
+   {
+    "w": "tramp",
+    "n": 21
+   },
+   {
+    "w": "puppy",
+    "n": 106
+   },
+   {
+    "w": "pulpit",
+    "n": 17
+   },
+   {
+    "w": "escalator",
+    "n": 9
+   },
+   {
+    "w": "perpendicular",
+    "n": 13
+   },
+   {
+    "w": "dusted",
+    "n": 8
+   },
+   {
+    "w": "awfully",
+    "n": 15
+   },
+   {
+    "w": "pennies",
+    "n": 13
+   },
+   {
+    "w": "footsteps",
+    "n": 27
+   },
+   {
+    "w": "leash",
+    "n": 15
+   },
+   {
+    "w": "leaping",
+    "n": 8
+   },
+   {
+    "w": "cave",
+    "n": 69
+   },
+   {
+    "w": "barbed",
+    "n": 8
+   },
+   {
+    "w": "scratched",
+    "n": 12
+   },
+   {
+    "w": "measles",
+    "n": 8
+   }
+  ],
+  "words_to_know": [
+   {
+    "w": "unsavory",
+    "n": 56
+   },
+   {
+    "w": "dusting",
+    "n": 28
+   },
+   {
+    "w": "tramp",
+    "n": 21
+   },
+   {
+    "w": "pulpit",
+    "n": 17
+   },
+   {
+    "w": "duster",
+    "n": 16
+   },
+   {
+    "w": "tramps",
+    "n": 14
+   },
+   {
+    "w": "meteors",
+    "n": 14
+   },
+   {
+    "w": "perpendicular",
+    "n": 13
+   },
+   {
+    "w": "escalator",
+    "n": 9
+   },
+   {
+    "w": "whistled",
+    "n": 8
+   },
+   {
+    "w": "leaping",
+    "n": 8
+   },
+   {
+    "w": "dusted",
+    "n": 8
+   },
+   {
+    "w": "barbed",
+    "n": 8
+   },
+   {
+    "w": "panting",
+    "n": 7
+   },
+   {
+    "w": "murmured",
+    "n": 7
+   },
+   {
+    "w": "dusters",
+    "n": 7
+   },
+   {
+    "w": "counterfeiters",
+    "n": 7
+   },
+   {
+    "w": "wagged",
+    "n": 6
+   },
+   {
+    "w": "sniffed",
+    "n": 6
+   },
+   {
+    "w": "rustling",
+    "n": 6
+   },
+   {
+    "w": "plastered",
+    "n": 6
+   },
+   {
+    "w": "mincemeat",
+    "n": 6
+   },
+   {
+    "w": "licked",
+    "n": 6
+   },
+   {
+    "w": "gasping",
+    "n": 6
+   },
+   {
+    "w": "crickets",
+    "n": 6
+   },
+   {
+    "w": "barked",
+    "n": 6
+   },
+   {
+    "w": "waked",
+    "n": 5
+   },
+   {
+    "w": "terrier",
+    "n": 5
+   },
+   {
+    "w": "sniffing",
+    "n": 5
+   },
+   {
+    "w": "leaped",
+    "n": 5
+   }
+  ]
+ },
+ "arc": {
+  "points": [
+   0.937,
+   0.781,
+   0.682,
+   0.626,
+   0.626,
+   0.488,
+   0.453,
+   0.531,
+   0.614,
+   0.824,
+   1.121,
+   1.396,
+   1.621,
+   1.789,
+   1.993,
+   2.138,
+   2.194,
+   2.249,
+   2.125,
+   1.901,
+   1.629,
+   1.38,
+   1.154,
+   0.879,
+   0.59,
+   0.275,
+   -0.139,
+   -0.369,
+   -0.614,
+   -0.796,
+   -0.964,
+   -1.19,
+   -1.358,
+   -1.506,
+   -1.566,
+   -1.459,
+   -1.406,
+   -1.235,
+   -1.054,
+   -0.921,
+   -0.71,
+   -0.616,
+   -0.541,
+   -0.552,
+   -0.663,
+   -0.838,
+   -1.109,
+   -1.42,
+   -1.629,
+   -1.838,
+   -1.839,
+   -1.791,
+   -1.673,
+   -1.525,
+   -1.341,
+   -1.12,
+   -0.796,
+   -0.563,
+   -0.339,
+   -0.28,
+   -0.25,
+   -0.259,
+   -0.23,
+   -0.111,
+   0.039,
+   0.059,
+   0.145,
+   0.175,
+   0.281,
+   0.354,
+   0.415,
+   0.445,
+   0.335,
+   0.194,
+   0.171,
+   0.085,
+   0.064,
+   0.051,
+   0.121,
+   0.3,
+   0.401,
+   0.561,
+   0.726,
+   0.763,
+   0.857,
+   0.883,
+   0.838,
+   0.681,
+   0.36,
+   0.167,
+   -0.003,
+   -0.177,
+   -0.263,
+   -0.398,
+   -0.5,
+   -0.57,
+   -0.575,
+   -0.482,
+   -0.447,
+   -0.44
+  ],
+  "chapter_marks": [],
+  "method": "VADER word sentiment on each page's word counts (no text), 100 equal slices, smoothed, z-scored"
+ },
+ "cast": {
+  "nodes": [
+   {
+    "id": "Jerry",
+    "mentions": 617,
+    "first_chapter": 1,
+    "by_chapter": [
+     73,
+     65,
+     63,
+     54,
+     96,
+     49,
+     72,
+     32,
+     59,
+     54
+    ]
+   },
+   {
+    "id": "Rachel",
+    "mentions": 518,
+    "first_chapter": 1,
+    "by_chapter": [
+     79,
+     58,
+     59,
+     44,
+     9,
+     64,
+     59,
+     40,
+     70,
+     36
+    ]
+   },
+   {
+    "id": "Ginger",
+    "mentions": 436,
+    "first_chapter": 3,
+    "by_chapter": [
+     0,
+     0,
+     20,
+     74,
+     107,
+     61,
+     27,
+     24,
+     23,
+     100
+    ]
+   },
+   {
+    "id": "Bennie",
+    "mentions": 170,
+    "first_chapter": 1,
+    "by_chapter": [
+     9,
+     59,
+     19,
+     3,
+     4,
+     8,
+     1,
+     21,
+     5,
+     41
+    ]
+   },
+   {
+    "id": "Mama",
+    "mentions": 113,
+    "first_chapter": 1,
+    "by_chapter": [
+     35,
+     2,
+     13,
+     9,
+     4,
+     12,
+     5,
+     4,
+     25,
+     4
+    ]
+   },
+   {
+    "id": "Pye",
+    "mentions": 104,
+    "first_chapter": 1,
+    "by_chapter": [
+     11,
+     3,
+     11,
+     19,
+     18,
+     18,
+     4,
+     10,
+     3,
+     7
+    ]
+   },
+   {
+    "id": "Sam",
+    "mentions": 92,
+    "first_chapter": 2,
+    "by_chapter": [
+     0,
+     26,
+     11,
+     0,
+     0,
+     3,
+     34,
+     12,
+     0,
+     6
+    ]
+   },
+   {
+    "id": "Doody",
+    "mentions": 77,
+    "first_chapter": 2,
+    "by_chapter": [
+     0,
+     20,
+     10,
+     0,
+     0,
+     3,
+     28,
+     10,
+     0,
+     6
+    ]
+   },
+   {
+    "id": "Dick",
+    "mentions": 76,
+    "first_chapter": 1,
+    "by_chapter": [
+     3,
+     0,
+     8,
+     24,
+     4,
+     8,
+     13,
+     11,
+     4,
+     1
+    ]
+   },
+   {
+    "id": "Wally",
+    "mentions": 76,
+    "first_chapter": 5,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     0,
+     2,
+     9,
+     22,
+     0,
+     19,
+     24
+    ]
+   },
+   {
+    "id": "Gramma",
+    "mentions": 64,
+    "first_chapter": 1,
+    "by_chapter": [
+     3,
+     10,
+     3,
+     4,
+     4,
+     2,
+     1,
+     5,
+     6,
+     26
+    ]
+   },
+   {
+    "id": "Cranbury",
+    "mentions": 60,
+    "first_chapter": 1,
+    "by_chapter": [
+     12,
+     3,
+     3,
+     1,
+     3,
+     16,
+     6,
+     3,
+     6,
+     7
+    ]
+   }
+  ],
+  "edges": [
+   {
+    "a": "Jerry",
+    "b": "Rachel",
+    "w": 156
+   },
+   {
+    "a": "Ginger",
+    "b": "Jerry",
+    "w": 97
+   },
+   {
+    "a": "Ginger",
+    "b": "Rachel",
+    "w": 73
+   },
+   {
+    "a": "Jerry",
+    "b": "Pye",
+    "w": 61
+   },
+   {
+    "a": "Bennie",
+    "b": "Jerry",
+    "w": 61
+   },
+   {
+    "a": "Bennie",
+    "b": "Rachel",
+    "w": 59
+   },
+   {
+    "a": "Pye",
+    "b": "Rachel",
+    "w": 51
+   },
+   {
+    "a": "Mama",
+    "b": "Rachel",
+    "w": 50
+   },
+   {
+    "a": "Jerry",
+    "b": "Mama",
+    "w": 48
+   },
+   {
+    "a": "Ginger",
+    "b": "Pye",
+    "w": 48
+   },
+   {
+    "a": "Cranbury",
+    "b": "Rachel",
+    "w": 38
+   },
+   {
+    "a": "Cranbury",
+    "b": "Jerry",
+    "w": 37
+   },
+   {
+    "a": "Dick",
+    "b": "Jerry",
+    "w": 34
+   },
+   {
+    "a": "Doody",
+    "b": "Sam",
+    "w": 33
+   },
+   {
+    "a": "Bennie",
+    "b": "Ginger",
+    "w": 33
+   },
+   {
+    "a": "Dick",
+    "b": "Rachel",
+    "w": 32
+   },
+   {
+    "a": "Jerry",
+    "b": "Sam",
+    "w": 31
+   },
+   {
+    "a": "Doody",
+    "b": "Jerry",
+    "w": 31
+   },
+   {
+    "a": "Rachel",
+    "b": "Sam",
+    "w": 31
+   },
+   {
+    "a": "Doody",
+    "b": "Rachel",
+    "w": 31
+   },
+   {
+    "a": "Gramma",
+    "b": "Jerry",
+    "w": 29
+   },
+   {
+    "a": "Bennie",
+    "b": "Gramma",
+    "w": 28
+   },
+   {
+    "a": "Gramma",
+    "b": "Rachel",
+    "w": 27
+   },
+   {
+    "a": "Bennie",
+    "b": "Mama",
+    "w": 24
+   },
+   {
+    "a": "Jerry",
+    "b": "Wally",
+    "w": 24
+   },
+   {
+    "a": "Ginger",
+    "b": "Mama",
+    "w": 23
+   },
+   {
+    "a": "Ginger",
+    "b": "Gramma",
+    "w": 23
+   },
+   {
+    "a": "Rachel",
+    "b": "Wally",
+    "w": 23
+   },
+   {
+    "a": "Cranbury",
+    "b": "Ginger",
+    "w": 21
+   },
+   {
+    "a": "Dick",
+    "b": "Ginger",
+    "w": 20
+   },
+   {
+    "a": "Cranbury",
+    "b": "Pye",
+    "w": 19
+   },
+   {
+    "a": "Bennie",
+    "b": "Sam",
+    "w": 18
+   },
+   {
+    "a": "Bennie",
+    "b": "Doody",
+    "w": 18
+   },
+   {
+    "a": "Bennie",
+    "b": "Pye",
+    "w": 17
+   },
+   {
+    "a": "Ginger",
+    "b": "Wally",
+    "w": 17
+   },
+   {
+    "a": "Mama",
+    "b": "Pye",
+    "w": 15
+   },
+   {
+    "a": "Bennie",
+    "b": "Dick",
+    "w": 14
+   },
+   {
+    "a": "Bennie",
+    "b": "Cranbury",
+    "w": 14
+   },
+   {
+    "a": "Gramma",
+    "b": "Mama",
+    "w": 14
+   },
+   {
+    "a": "Ginger",
+    "b": "Sam",
+    "w": 13
+   },
+   {
+    "a": "Doody",
+    "b": "Ginger",
+    "w": 13
+   },
+   {
+    "a": "Dick",
+    "b": "Mama",
+    "w": 12
+   },
+   {
+    "a": "Cranbury",
+    "b": "Mama",
+    "w": 12
+   },
+   {
+    "a": "Pye",
+    "b": "Sam",
+    "w": 11
+   },
+   {
+    "a": "Doody",
+    "b": "Pye",
+    "w": 11
+   },
+   {
+    "a": "Cranbury",
+    "b": "Sam",
+    "w": 11
+   },
+   {
+    "a": "Cranbury",
+    "b": "Doody",
+    "w": 11
+   },
+   {
+    "a": "Dick",
+    "b": "Pye",
+    "w": 11
+   },
+   {
+    "a": "Cranbury",
+    "b": "Dick",
+    "w": 10
+   },
+   {
+    "a": "Gramma",
+    "b": "Pye",
+    "w": 8
+   },
+   {
+    "a": "Bennie",
+    "b": "Wally",
+    "w": 8
+   },
+   {
+    "a": "Gramma",
+    "b": "Wally",
+    "w": 7
+   },
+   {
+    "a": "Cranbury",
+    "b": "Wally",
+    "w": 7
+   },
+   {
+    "a": "Dick",
+    "b": "Gramma",
+    "w": 6
+   },
+   {
+    "a": "Gramma",
+    "b": "Sam",
+    "w": 6
+   },
+   {
+    "a": "Doody",
+    "b": "Gramma",
+    "w": 6
+   },
+   {
+    "a": "Pye",
+    "b": "Wally",
+    "w": 6
+   },
+   {
+    "a": "Dick",
+    "b": "Sam",
+    "w": 6
+   },
+   {
+    "a": "Dick",
+    "b": "Doody",
+    "w": 6
+   },
+   {
+    "a": "Dick",
+    "b": "Wally",
+    "w": 5
+   },
+   {
+    "a": "Cranbury",
+    "b": "Gramma",
+    "w": 4
+   },
+   {
+    "a": "Mama",
+    "b": "Wally",
+    "w": 4
+   },
+   {
+    "a": "Mama",
+    "b": "Sam",
+    "w": 4
+   },
+   {
+    "a": "Doody",
+    "b": "Mama",
+    "w": 4
+   },
+   {
+    "a": "Sam",
+    "b": "Wally",
+    "w": 3
+   },
+   {
+    "a": "Doody",
+    "b": "Wally",
+    "w": 3
+   }
+  ],
+  "slices": 10,
+  "method": "The most-named proper nouns in HathiTrust's per-page word counts (can include places). Two are linked when named on the same page 3+ times. Columns are tenths of the book."
+ }
+}

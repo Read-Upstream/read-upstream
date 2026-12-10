@@ -1,0 +1,826 @@
+{
+ "slug": "the-ginger-man",
+ "source": {
+  "name": "HathiTrust",
+  "id": "mdp.39015028713926",
+  "title": "The ginger man : a novel /",
+  "url": "https://babel.hathitrust.org/cgi/pt?id=mdp.39015028713926",
+  "edition": "1958"
+ },
+ "method": "word-counts",
+ "auto": true,
+ "role": "page",
+ "label": null,
+ "words": 103986,
+ "sentences": 12528,
+ "pages": 345,
+ "hours_silent": 6.9,
+ "hours_aloud": 11.6,
+ "difficulty": {
+  "fk_grade": 2.8,
+  "words_per_sentence": 8.3,
+  "median_sentence": null,
+  "long_sentence_share": null,
+  "syllables_per_word": 1.28
+ },
+ "dialogue_share": null,
+ "generated": "2026-12-10",
+ "vocabulary": {
+  "unique_words": 8505,
+  "ttr_1000": 0.428,
+  "rare_share": 0.0277,
+  "distinctive": [
+   {
+    "w": "quids",
+    "n": 17
+   },
+   {
+    "w": "ould",
+    "n": 40
+   },
+   {
+    "w": "teats",
+    "n": 9
+   },
+   {
+    "w": "frightfully",
+    "n": 9
+   },
+   {
+    "w": "quays",
+    "n": 10
+   },
+   {
+    "w": "frightful",
+    "n": 9
+   },
+   {
+    "w": "pram",
+    "n": 8
+   },
+   {
+    "w": "stout",
+    "n": 31
+   },
+   {
+    "w": "shillings",
+    "n": 15
+   },
+   {
+    "w": "tram",
+    "n": 25
+   },
+   {
+    "w": "shilling",
+    "n": 11
+   },
+   {
+    "w": "dreary",
+    "n": 8
+   },
+   {
+    "w": "sausages",
+    "n": 13
+   },
+   {
+    "w": "quid",
+    "n": 13
+   },
+   {
+    "w": "arse",
+    "n": 23
+   },
+   {
+    "w": "kangaroo",
+    "n": 19
+   },
+   {
+    "w": "cosy",
+    "n": 12
+   },
+   {
+    "w": "pints",
+    "n": 9
+   },
+   {
+    "w": "brandy",
+    "n": 17
+   },
+   {
+    "w": "curtains",
+    "n": 23
+   },
+   {
+    "w": "horrid",
+    "n": 9
+   },
+   {
+    "w": "pajamas",
+    "n": 9
+   },
+   {
+    "w": "dresser",
+    "n": 10
+   },
+   {
+    "w": "lash",
+    "n": 10
+   }
+  ],
+  "words_to_know": [
+   {
+    "w": "shillings",
+    "n": 15
+   },
+   {
+    "w": "shilling",
+    "n": 11
+   },
+   {
+    "w": "quays",
+    "n": 10
+   },
+   {
+    "w": "teats",
+    "n": 9
+   },
+   {
+    "w": "pints",
+    "n": 9
+   },
+   {
+    "w": "horrid",
+    "n": 9
+   },
+   {
+    "w": "frightfully",
+    "n": 9
+   },
+   {
+    "w": "frightful",
+    "n": 9
+   },
+   {
+    "w": "dreary",
+    "n": 8
+   },
+   {
+    "w": "trembling",
+    "n": 7
+   },
+   {
+    "w": "richness",
+    "n": 7
+   },
+   {
+    "w": "meself",
+    "n": 7
+   },
+   {
+    "w": "mackintosh",
+    "n": 7
+   },
+   {
+    "w": "groaning",
+    "n": 7
+   },
+   {
+    "w": "grinning",
+    "n": 7
+   },
+   {
+    "w": "doorways",
+    "n": 7
+   },
+   {
+    "w": "carnal",
+    "n": 7
+   },
+   {
+    "w": "bedlam",
+    "n": 7
+   },
+   {
+    "w": "wagging",
+    "n": 6
+   },
+   {
+    "w": "tweed",
+    "n": 6
+   },
+   {
+    "w": "tugging",
+    "n": 6
+   },
+   {
+    "w": "squealing",
+    "n": 6
+   },
+   {
+    "w": "scullery",
+    "n": 6
+   },
+   {
+    "w": "rotter",
+    "n": 6
+   },
+   {
+    "w": "rapping",
+    "n": 6
+   },
+   {
+    "w": "pitiful",
+    "n": 6
+   },
+   {
+    "w": "pawned",
+    "n": 6
+   },
+   {
+    "w": "navel",
+    "n": 6
+   },
+   {
+    "w": "lavatory",
+    "n": 6
+   },
+   {
+    "w": "grate",
+    "n": 6
+   }
+  ]
+ },
+ "arc": {
+  "points": [
+   -0.25,
+   -0.293,
+   -0.383,
+   -0.46,
+   -0.651,
+   -0.81,
+   -0.873,
+   -0.993,
+   -1.189,
+   -1.222,
+   -1.245,
+   -1.232,
+   -1.185,
+   -0.912,
+   -0.772,
+   -0.764,
+   -0.714,
+   -0.558,
+   -0.378,
+   -0.21,
+   -0.064,
+   0.036,
+   0.067,
+   0.118,
+   0.283,
+   0.441,
+   0.47,
+   0.256,
+   -0.143,
+   -0.493,
+   -0.835,
+   -1.19,
+   -1.481,
+   -1.782,
+   -2.14,
+   -2.475,
+   -2.601,
+   -2.409,
+   -2.15,
+   -1.889,
+   -1.651,
+   -1.373,
+   -1.063,
+   -0.659,
+   -0.165,
+   0.242,
+   0.474,
+   0.614,
+   0.826,
+   0.985,
+   1.016,
+   0.908,
+   0.731,
+   0.521,
+   0.369,
+   0.172,
+   0.027,
+   -0.211,
+   -0.388,
+   -0.508,
+   -0.443,
+   -0.339,
+   -0.257,
+   -0.164,
+   0.054,
+   0.168,
+   0.327,
+   0.525,
+   0.729,
+   0.826,
+   0.93,
+   1.067,
+   1.118,
+   1.13,
+   1.228,
+   1.318,
+   1.342,
+   1.307,
+   1.244,
+   1.143,
+   1.004,
+   1.003,
+   0.945,
+   0.858,
+   0.717,
+   0.657,
+   0.717,
+   0.893,
+   1.027,
+   1.155,
+   1.106,
+   1.104,
+   1.099,
+   1.175,
+   1.162,
+   1.066,
+   0.936,
+   0.841,
+   0.741,
+   0.749
+  ],
+  "chapter_marks": [],
+  "method": "VADER word sentiment on each page's word counts (no text), 100 equal slices, smoothed, z-scored"
+ },
+ "cast": {
+  "nodes": [
+   {
+    "id": "Dangerfield",
+    "mentions": 292,
+    "first_chapter": 1,
+    "by_chapter": [
+     38,
+     24,
+     7,
+     15,
+     20,
+     63,
+     42,
+     29,
+     28,
+     26
+    ]
+   },
+   {
+    "id": "Frost",
+    "mentions": 261,
+    "first_chapter": 4,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     9,
+     31,
+     126,
+     63,
+     31,
+     1,
+     0
+    ]
+   },
+   {
+    "id": "Sebastian",
+    "mentions": 242,
+    "first_chapter": 1,
+    "by_chapter": [
+     5,
+     23,
+     25,
+     29,
+     53,
+     26,
+     14,
+     43,
+     16,
+     8
+    ]
+   },
+   {
+    "id": "Mary",
+    "mentions": 226,
+    "first_chapter": 1,
+    "by_chapter": [
+     2,
+     0,
+     0,
+     1,
+     68,
+     44,
+     3,
+     2,
+     57,
+     49
+    ]
+   },
+   {
+    "id": "Marion",
+    "mentions": 186,
+    "first_chapter": 1,
+    "by_chapter": [
+     22,
+     50,
+     40,
+     29,
+     23,
+     11,
+     3,
+     4,
+     4,
+     0
+    ]
+   },
+   {
+    "id": "Kenneth",
+    "mentions": 129,
+    "first_chapter": 1,
+    "by_chapter": [
+     28,
+     23,
+     2,
+     2,
+     0,
+     28,
+     44,
+     1,
+     0,
+     1
+    ]
+   },
+   {
+    "id": "O'Keefe",
+    "mentions": 104,
+    "first_chapter": 1,
+    "by_chapter": [
+     29,
+     25,
+     5,
+     0,
+     1,
+     17,
+     22,
+     3,
+     0,
+     2
+    ]
+   },
+   {
+    "id": "Mac",
+    "mentions": 72,
+    "first_chapter": 9,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     37,
+     35
+    ]
+   },
+   {
+    "id": "Lilly",
+    "mentions": 69,
+    "first_chapter": 4,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     1,
+     0,
+     0,
+     5,
+     62,
+     1,
+     0
+    ]
+   },
+   {
+    "id": "Dublin",
+    "mentions": 57,
+    "first_chapter": 1,
+    "by_chapter": [
+     9,
+     4,
+     4,
+     7,
+     6,
+     4,
+     5,
+     3,
+     9,
+     6
+    ]
+   },
+   {
+    "id": "Ireland",
+    "mentions": 52,
+    "first_chapter": 1,
+    "by_chapter": [
+     4,
+     5,
+     7,
+     1,
+     6,
+     3,
+     8,
+     6,
+     5,
+     7
+    ]
+   },
+   {
+    "id": "Skully",
+    "mentions": 50,
+    "first_chapter": 2,
+    "by_chapter": [
+     0,
+     6,
+     3,
+     4,
+     16,
+     4,
+     2,
+     12,
+     3,
+     0
+    ]
+   }
+  ],
+  "edges": [
+   {
+    "a": "Dangerfield",
+    "b": "Sebastian",
+    "w": 74
+   },
+   {
+    "a": "Marion",
+    "b": "Sebastian",
+    "w": 50
+   },
+   {
+    "a": "Dangerfield",
+    "b": "Frost",
+    "w": 42
+   },
+   {
+    "a": "Dangerfield",
+    "b": "O'Keefe",
+    "w": 40
+   },
+   {
+    "a": "Frost",
+    "b": "Sebastian",
+    "w": 39
+   },
+   {
+    "a": "Kenneth",
+    "b": "O'Keefe",
+    "w": 36
+   },
+   {
+    "a": "Mary",
+    "b": "Sebastian",
+    "w": 34
+   },
+   {
+    "a": "Dangerfield",
+    "b": "Kenneth",
+    "w": 31
+   },
+   {
+    "a": "Dangerfield",
+    "b": "Marion",
+    "w": 30
+   },
+   {
+    "a": "Dangerfield",
+    "b": "Mary",
+    "w": 25
+   },
+   {
+    "a": "Dangerfield",
+    "b": "Ireland",
+    "w": 23
+   },
+   {
+    "a": "Sebastian",
+    "b": "Skully",
+    "w": 21
+   },
+   {
+    "a": "Dangerfield",
+    "b": "Dublin",
+    "w": 20
+   },
+   {
+    "a": "O'Keefe",
+    "b": "Sebastian",
+    "w": 18
+   },
+   {
+    "a": "Ireland",
+    "b": "Sebastian",
+    "w": 18
+   },
+   {
+    "a": "Frost",
+    "b": "Marion",
+    "w": 18
+   },
+   {
+    "a": "Dublin",
+    "b": "Sebastian",
+    "w": 17
+   },
+   {
+    "a": "Dangerfield",
+    "b": "Mac",
+    "w": 16
+   },
+   {
+    "a": "Marion",
+    "b": "O'Keefe",
+    "w": 15
+   },
+   {
+    "a": "Marion",
+    "b": "Skully",
+    "w": 15
+   },
+   {
+    "a": "Kenneth",
+    "b": "Marion",
+    "w": 14
+   },
+   {
+    "a": "Dangerfield",
+    "b": "Skully",
+    "w": 14
+   },
+   {
+    "a": "Dangerfield",
+    "b": "Lilly",
+    "w": 14
+   },
+   {
+    "a": "Mac",
+    "b": "Mary",
+    "w": 14
+   },
+   {
+    "a": "Ireland",
+    "b": "Marion",
+    "w": 12
+   },
+   {
+    "a": "Frost",
+    "b": "Lilly",
+    "w": 12
+   },
+   {
+    "a": "Frost",
+    "b": "Skully",
+    "w": 12
+   },
+   {
+    "a": "Dublin",
+    "b": "Mary",
+    "w": 11
+   },
+   {
+    "a": "Kenneth",
+    "b": "Sebastian",
+    "w": 10
+   },
+   {
+    "a": "Dublin",
+    "b": "Marion",
+    "w": 10
+   },
+   {
+    "a": "Frost",
+    "b": "Ireland",
+    "w": 10
+   },
+   {
+    "a": "Ireland",
+    "b": "Mary",
+    "w": 9
+   },
+   {
+    "a": "Ireland",
+    "b": "O'Keefe",
+    "w": 9
+   },
+   {
+    "a": "Dublin",
+    "b": "Ireland",
+    "w": 9
+   },
+   {
+    "a": "Frost",
+    "b": "O'Keefe",
+    "w": 9
+   },
+   {
+    "a": "Ireland",
+    "b": "Kenneth",
+    "w": 8
+   },
+   {
+    "a": "Lilly",
+    "b": "Sebastian",
+    "w": 8
+   },
+   {
+    "a": "Dublin",
+    "b": "Kenneth",
+    "w": 7
+   },
+   {
+    "a": "Dublin",
+    "b": "O'Keefe",
+    "w": 7
+   },
+   {
+    "a": "Ireland",
+    "b": "Skully",
+    "w": 6
+   },
+   {
+    "a": "Dublin",
+    "b": "Frost",
+    "w": 6
+   },
+   {
+    "a": "Frost",
+    "b": "Kenneth",
+    "w": 6
+   },
+   {
+    "a": "Dublin",
+    "b": "Skully",
+    "w": 5
+   },
+   {
+    "a": "Frost",
+    "b": "Mary",
+    "w": 5
+   },
+   {
+    "a": "Dublin",
+    "b": "Mac",
+    "w": 4
+   },
+   {
+    "a": "Ireland",
+    "b": "Mac",
+    "w": 4
+   },
+   {
+    "a": "O'Keefe",
+    "b": "Skully",
+    "w": 3
+   },
+   {
+    "a": "Lilly",
+    "b": "Skully",
+    "w": 3
+   },
+   {
+    "a": "Marion",
+    "b": "Mary",
+    "w": 3
+   },
+   {
+    "a": "Mary",
+    "b": "Skully",
+    "w": 3
+   },
+   {
+    "a": "Mary",
+    "b": "O'Keefe",
+    "w": 3
+   }
+  ],
+  "slices": 10,
+  "method": "The most-named proper nouns in HathiTrust's per-page word counts (can include places). Two are linked when named on the same page 3+ times. Columns are tenths of the book."
+ }
+}

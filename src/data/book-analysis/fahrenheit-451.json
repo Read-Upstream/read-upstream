@@ -1,0 +1,676 @@
+{
+ "slug": "fahrenheit-451",
+ "source": {
+  "name": "HathiTrust",
+  "id": "mdp.39015046337054",
+  "title": "Fahrenheit 451 /",
+  "url": "https://babel.hathitrust.org/cgi/pt?id=mdp.39015046337054",
+  "edition": "1953"
+ },
+ "method": "word-counts",
+ "auto": true,
+ "role": "page",
+ "label": null,
+ "words": 61261,
+ "sentences": 5784,
+ "pages": 205,
+ "hours_silent": 4.1,
+ "hours_aloud": 6.8,
+ "difficulty": {
+  "fk_grade": 3.7,
+  "words_per_sentence": 10.6,
+  "median_sentence": null,
+  "long_sentence_share": null,
+  "syllables_per_word": 1.29
+ },
+ "dialogue_share": null,
+ "generated": "2026-12-10",
+ "vocabulary": {
+  "unique_words": 5972,
+  "ttr_1000": 0.418,
+  "rare_share": 0.0302,
+  "distinctive": [
+   {
+    "w": "firehouse",
+    "n": 20
+   },
+   {
+    "w": "firemen",
+    "n": 26
+   },
+   {
+    "w": "parlor",
+    "n": 38
+   },
+   {
+    "w": "glanced",
+    "n": 24
+   },
+   {
+    "w": "fireman",
+    "n": 25
+   },
+   {
+    "w": "kerosene",
+    "n": 16
+   },
+   {
+    "w": "trembling",
+    "n": 19
+   },
+   {
+    "w": "nodded",
+    "n": 22
+   },
+   {
+    "w": "sieve",
+    "n": 8
+   },
+   {
+    "w": "beetle",
+    "n": 25
+   },
+   {
+    "w": "leapt",
+    "n": 8
+   },
+   {
+    "w": "whispered",
+    "n": 19
+   },
+   {
+    "w": "nostrils",
+    "n": 8
+   },
+   {
+    "w": "lilies",
+    "n": 8
+   },
+   {
+    "w": "emptiness",
+    "n": 10
+   },
+   {
+    "w": "nervously",
+    "n": 8
+   },
+   {
+    "w": "slid",
+    "n": 14
+   },
+   {
+    "w": "paused",
+    "n": 9
+   },
+   {
+    "w": "whisper",
+    "n": 17
+   },
+   {
+    "w": "burnt",
+    "n": 30
+   },
+   {
+    "w": "softly",
+    "n": 16
+   },
+   {
+    "w": "blazing",
+    "n": 8
+   },
+   {
+    "w": "faint",
+    "n": 15
+   },
+   {
+    "w": "stood",
+    "n": 91
+   }
+  ],
+  "words_to_know": [
+   {
+    "w": "firemen",
+    "n": 26
+   },
+   {
+    "w": "fireman",
+    "n": 25
+   },
+   {
+    "w": "glanced",
+    "n": 24
+   },
+   {
+    "w": "firehouse",
+    "n": 20
+   },
+   {
+    "w": "trembling",
+    "n": 19
+   },
+   {
+    "w": "kerosene",
+    "n": 16
+   },
+   {
+    "w": "emptiness",
+    "n": 10
+   },
+   {
+    "w": "sieve",
+    "n": 8
+   },
+   {
+    "w": "nostrils",
+    "n": 8
+   },
+   {
+    "w": "nervously",
+    "n": 8
+   },
+   {
+    "w": "lilies",
+    "n": 8
+   },
+   {
+    "w": "leapt",
+    "n": 8
+   },
+   {
+    "w": "kennel",
+    "n": 7
+   },
+   {
+    "w": "humming",
+    "n": 7
+   },
+   {
+    "w": "faintly",
+    "n": 7
+   },
+   {
+    "w": "blinked",
+    "n": 7
+   },
+   {
+    "w": "thrower",
+    "n": 6
+   },
+   {
+    "w": "shrieked",
+    "n": 6
+   },
+   {
+    "w": "shivering",
+    "n": 6
+   },
+   {
+    "w": "pesos",
+    "n": 6
+   },
+   {
+    "w": "parlors",
+    "n": 6
+   },
+   {
+    "w": "odors",
+    "n": 6
+   },
+   {
+    "w": "jerked",
+    "n": 6
+   },
+   {
+    "w": "igniter",
+    "n": 6
+   },
+   {
+    "w": "grille",
+    "n": 6
+   },
+   {
+    "w": "gasping",
+    "n": 6
+   },
+   {
+    "w": "flicked",
+    "n": 6
+   },
+   {
+    "w": "whistling",
+    "n": 5
+   },
+   {
+    "w": "ventilator",
+    "n": 5
+   },
+   {
+    "w": "valise",
+    "n": 5
+   }
+  ]
+ },
+ "arc": {
+  "points": [
+   2.205,
+   2.214,
+   2.146,
+   2.043,
+   1.963,
+   1.795,
+   1.678,
+   1.506,
+   1.346,
+   1.104,
+   0.845,
+   0.617,
+   0.438,
+   0.235,
+   0.016,
+   -0.163,
+   -0.213,
+   -0.247,
+   -0.279,
+   -0.305,
+   -0.225,
+   -0.109,
+   -0.028,
+   0.079,
+   0.17,
+   0.142,
+   0.057,
+   0.052,
+   0.055,
+   -0.056,
+   -0.209,
+   -0.274,
+   -0.306,
+   -0.297,
+   -0.301,
+   -0.2,
+   -0.179,
+   -0.199,
+   -0.196,
+   -0.214,
+   -0.236,
+   -0.336,
+   -0.534,
+   -0.634,
+   -0.799,
+   -0.966,
+   -1.089,
+   -1.179,
+   -1.254,
+   -1.376,
+   -1.422,
+   -1.394,
+   -1.393,
+   -1.374,
+   -1.233,
+   -1.004,
+   -0.774,
+   -0.499,
+   -0.142,
+   0.154,
+   0.44,
+   0.669,
+   0.858,
+   0.933,
+   0.85,
+   0.685,
+   0.43,
+   0.06,
+   -0.267,
+   -0.633,
+   -0.922,
+   -1.168,
+   -1.409,
+   -1.589,
+   -1.658,
+   -1.602,
+   -1.5,
+   -1.427,
+   -1.344,
+   -1.265,
+   -1.218,
+   -1.032,
+   -0.749,
+   -0.512,
+   -0.338,
+   -0.126,
+   0.148,
+   0.476,
+   0.744,
+   1.068,
+   1.217,
+   1.289,
+   1.335,
+   1.335,
+   1.311,
+   1.263,
+   1.201,
+   1.16,
+   1.05,
+   1.015
+  ],
+  "chapter_marks": [],
+  "method": "VADER word sentiment on each page's word counts (no text), 100 equal slices, smoothed, z-scored"
+ },
+ "cast": {
+  "nodes": [
+   {
+    "id": "Montag",
+    "mentions": 454,
+    "first_chapter": 1,
+    "by_chapter": [
+     20,
+     64,
+     58,
+     69,
+     92,
+     73,
+     52,
+     26,
+     0,
+     0
+    ]
+   },
+   {
+    "id": "Beatty",
+    "mentions": 116,
+    "first_chapter": 2,
+    "by_chapter": [
+     0,
+     26,
+     33,
+     8,
+     25,
+     24,
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "id": "Mildred",
+    "mentions": 104,
+    "first_chapter": 1,
+    "by_chapter": [
+     11,
+     10,
+     41,
+     16,
+     13,
+     9,
+     0,
+     4,
+     0,
+     0
+    ]
+   },
+   {
+    "id": "Faber",
+    "mentions": 88,
+    "first_chapter": 4,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     32,
+     16,
+     28,
+     10,
+     2,
+     0,
+     0
+    ]
+   },
+   {
+    "id": "Hound",
+    "mentions": 56,
+    "first_chapter": 2,
+    "by_chapter": [
+     0,
+     18,
+     1,
+     0,
+     2,
+     9,
+     26,
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "id": "Webb",
+    "mentions": 49,
+    "first_chapter": 9,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     21,
+     28
+    ]
+   },
+   {
+    "id": "Jim",
+    "mentions": 47,
+    "first_chapter": 8,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     22,
+     25,
+     0
+    ]
+   },
+   {
+    "id": "Underhill",
+    "mentions": 45,
+    "first_chapter": 8,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     20,
+     25,
+     0
+    ]
+   },
+   {
+    "id": "John",
+    "mentions": 31,
+    "first_chapter": 7,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     1,
+     0,
+     10,
+     20
+    ]
+   },
+   {
+    "id": "Clarisse",
+    "mentions": 29,
+    "first_chapter": 1,
+    "by_chapter": [
+     10,
+     5,
+     4,
+     3,
+     1,
+     3,
+     1,
+     2,
+     0,
+     0
+    ]
+   },
+   {
+    "id": "Millie",
+    "mentions": 29,
+    "first_chapter": 2,
+    "by_chapter": [
+     0,
+     1,
+     6,
+     6,
+     3,
+     1,
+     5,
+     7,
+     0,
+     0
+    ]
+   },
+   {
+    "id": "Granger",
+    "mentions": 25,
+    "first_chapter": 7,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     14,
+     11,
+     0,
+     0
+    ]
+   }
+  ],
+  "edges": [
+   {
+    "a": "Beatty",
+    "b": "Montag",
+    "w": 43
+   },
+   {
+    "a": "Mildred",
+    "b": "Montag",
+    "w": 41
+   },
+   {
+    "a": "Faber",
+    "b": "Montag",
+    "w": 37
+   },
+   {
+    "a": "Hound",
+    "b": "Montag",
+    "w": 22
+   },
+   {
+    "a": "Beatty",
+    "b": "Mildred",
+    "w": 19
+   },
+   {
+    "a": "John",
+    "b": "Webb",
+    "w": 17
+   },
+   {
+    "a": "Clarisse",
+    "b": "Montag",
+    "w": 16
+   },
+   {
+    "a": "Jim",
+    "b": "Underhill",
+    "w": 16
+   },
+   {
+    "a": "Millie",
+    "b": "Montag",
+    "w": 14
+   },
+   {
+    "a": "Mildred",
+    "b": "Millie",
+    "w": 12
+   },
+   {
+    "a": "Beatty",
+    "b": "Faber",
+    "w": 12
+   },
+   {
+    "a": "Faber",
+    "b": "Mildred",
+    "w": 11
+   },
+   {
+    "a": "Granger",
+    "b": "Montag",
+    "w": 11
+   },
+   {
+    "a": "Clarisse",
+    "b": "Mildred",
+    "w": 9
+   },
+   {
+    "a": "Faber",
+    "b": "Hound",
+    "w": 8
+   },
+   {
+    "a": "Beatty",
+    "b": "Hound",
+    "w": 7
+   },
+   {
+    "a": "Beatty",
+    "b": "Clarisse",
+    "w": 7
+   },
+   {
+    "a": "Beatty",
+    "b": "Millie",
+    "w": 5
+   },
+   {
+    "a": "Hound",
+    "b": "Mildred",
+    "w": 3
+   },
+   {
+    "a": "Faber",
+    "b": "Millie",
+    "w": 3
+   },
+   {
+    "a": "Granger",
+    "b": "Hound",
+    "w": 3
+   }
+  ],
+  "slices": 10,
+  "method": "The most-named proper nouns in HathiTrust's per-page word counts (can include places). Two are linked when named on the same page 3+ times. Columns are tenths of the book."
+ }
+}

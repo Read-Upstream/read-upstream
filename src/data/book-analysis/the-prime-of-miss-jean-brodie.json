@@ -1,0 +1,881 @@
+{
+ "slug": "the-prime-of-miss-jean-brodie",
+ "source": {
+  "name": "HathiTrust",
+  "id": "mdp.39015004662337",
+  "title": "The prime of Miss Jean Brodie.",
+  "url": "https://babel.hathitrust.org/cgi/pt?id=mdp.39015004662337",
+  "edition": "1961"
+ },
+ "method": "word-counts",
+ "auto": true,
+ "role": "page",
+ "label": null,
+ "words": 39685,
+ "sentences": 2423,
+ "pages": 178,
+ "hours_silent": 2.6,
+ "hours_aloud": 4.4,
+ "difficulty": {
+  "fk_grade": 6.8,
+  "words_per_sentence": 16.4,
+  "median_sentence": null,
+  "long_sentence_share": null,
+  "syllables_per_word": 1.36
+ },
+ "dialogue_share": null,
+ "generated": "2026-12-10",
+ "vocabulary": {
+  "unique_words": 4993,
+  "ttr_1000": 0.415,
+  "rare_share": 0.0289,
+  "distinctive": [
+   {
+    "w": "headmistress",
+    "n": 22
+   },
+   {
+    "w": "policewoman",
+    "n": 13
+   },
+   {
+    "w": "hoarse",
+    "n": 8
+   },
+   {
+    "w": "nineteen",
+    "n": 17
+   },
+   {
+    "w": "betrayed",
+    "n": 22
+   },
+   {
+    "w": "sewing",
+    "n": 16
+   },
+   {
+    "w": "betray",
+    "n": 8
+   },
+   {
+    "w": "benches",
+    "n": 8
+   },
+   {
+    "w": "instinct",
+    "n": 17
+   },
+   {
+    "w": "portrait",
+    "n": 19
+   },
+   {
+    "w": "girls",
+    "n": 156
+   },
+   {
+    "w": "wore",
+    "n": 20
+   },
+   {
+    "w": "holidays",
+    "n": 15
+   },
+   {
+    "w": "prime",
+    "n": 52
+   },
+   {
+    "w": "insight",
+    "n": 12
+   },
+   {
+    "w": "pupils",
+    "n": 10
+   },
+   {
+    "w": "lover",
+    "n": 12
+   },
+   {
+    "w": "autumn",
+    "n": 12
+   },
+   {
+    "w": "singing",
+    "n": 25
+   },
+   {
+    "w": "affair",
+    "n": 12
+   },
+   {
+    "w": "sisters",
+    "n": 16
+   },
+   {
+    "w": "lessons",
+    "n": 14
+   },
+   {
+    "w": "thirty",
+    "n": 13
+   },
+   {
+    "w": "stood",
+    "n": 20
+   }
+  ],
+  "words_to_know": [
+   {
+    "w": "headmistress",
+    "n": 22
+   },
+   {
+    "w": "policewoman",
+    "n": 13
+   },
+   {
+    "w": "hoarse",
+    "n": 8
+   },
+   {
+    "w": "renounced",
+    "n": 7
+   },
+   {
+    "w": "housekeeper",
+    "n": 7
+   },
+   {
+    "w": "thirties",
+    "n": 6
+   },
+   {
+    "w": "saucer",
+    "n": 6
+   },
+   {
+    "w": "mistresses",
+    "n": 5
+   },
+   {
+    "w": "grille",
+    "n": 5
+   },
+   {
+    "w": "slums",
+    "n": 4
+   },
+   {
+    "w": "ringlets",
+    "n": 4
+   },
+   {
+    "w": "mirth",
+    "n": 4
+   },
+   {
+    "w": "enquiring",
+    "n": 4
+   },
+   {
+    "w": "delinquent",
+    "n": 4
+   },
+   {
+    "w": "clutched",
+    "n": 4
+   },
+   {
+    "w": "afternoons",
+    "n": 4
+   },
+   {
+    "w": "accompaniment",
+    "n": 4
+   },
+   {
+    "w": "warmly",
+    "n": 3
+   },
+   {
+    "w": "tweed",
+    "n": 3
+   },
+   {
+    "w": "thither",
+    "n": 3
+   },
+   {
+    "w": "spits",
+    "n": 3
+   },
+   {
+    "w": "spinsters",
+    "n": 3
+   },
+   {
+    "w": "speciality",
+    "n": 3
+   },
+   {
+    "w": "smelt",
+    "n": 3
+   },
+   {
+    "w": "scorn",
+    "n": 3
+   },
+   {
+    "w": "schooldays",
+    "n": 3
+   },
+   {
+    "w": "resented",
+    "n": 3
+   },
+   {
+    "w": "probing",
+    "n": 3
+   },
+   {
+    "w": "perceiving",
+    "n": 3
+   },
+   {
+    "w": "nasally",
+    "n": 3
+   }
+  ]
+ },
+ "arc": {
+  "points": [
+   0.233,
+   0.278,
+   0.261,
+   0.196,
+   0.087,
+   -0.113,
+   -0.292,
+   -0.413,
+   -0.356,
+   -0.113,
+   -0.257,
+   -0.457,
+   -0.635,
+   -0.673,
+   -0.751,
+   -0.889,
+   -1.094,
+   -1.406,
+   -1.803,
+   -1.924,
+   -1.89,
+   -1.858,
+   -1.87,
+   -1.661,
+   -1.391,
+   -1.057,
+   -0.756,
+   -0.402,
+   -0.128,
+   0.128,
+   0.447,
+   0.72,
+   0.747,
+   0.736,
+   0.63,
+   0.493,
+   0.247,
+   -0.008,
+   -0.262,
+   -0.513,
+   -0.771,
+   -0.885,
+   -0.978,
+   -0.966,
+   -0.743,
+   -0.498,
+   -0.091,
+   0.268,
+   0.612,
+   1.02,
+   1.227,
+   1.473,
+   1.708,
+   1.772,
+   1.909,
+   1.821,
+   1.69,
+   1.413,
+   1.108,
+   1.059,
+   0.856,
+   0.64,
+   0.503,
+   0.333,
+   0.23,
+   0.287,
+   0.555,
+   0.718,
+   0.845,
+   1.091,
+   1.333,
+   1.433,
+   1.414,
+   1.51,
+   1.373,
+   1.059,
+   0.829,
+   0.492,
+   0.245,
+   -0.086,
+   -0.272,
+   -0.242,
+   -0.303,
+   -0.299,
+   -0.097,
+   0.11,
+   0.312,
+   0.345,
+   0.491,
+   0.51,
+   0.333,
+   0.051,
+   -0.123,
+   -0.486,
+   -0.901,
+   -1.399,
+   -1.592,
+   -1.89,
+   -2.174,
+   -2.413
+  ],
+  "chapter_marks": [],
+  "method": "VADER word sentiment on each page's word counts (no text), 100 equal slices, smoothed, z-scored"
+ },
+ "cast": {
+  "nodes": [
+   {
+    "id": "Brodie",
+    "mentions": 608,
+    "first_chapter": 1,
+    "by_chapter": [
+     52,
+     52,
+     49,
+     69,
+     82,
+     47,
+     45,
+     74,
+     74,
+     64
+    ]
+   },
+   {
+    "id": "Sandy",
+    "mentions": 422,
+    "first_chapter": 1,
+    "by_chapter": [
+     23,
+     71,
+     50,
+     24,
+     46,
+     35,
+     13,
+     55,
+     42,
+     63
+    ]
+   },
+   {
+    "id": "Jenny",
+    "mentions": 143,
+    "first_chapter": 1,
+    "by_chapter": [
+     13,
+     30,
+     5,
+     9,
+     13,
+     31,
+     12,
+     20,
+     4,
+     6
+    ]
+   },
+   {
+    "id": "Rose",
+    "mentions": 135,
+    "first_chapter": 1,
+    "by_chapter": [
+     5,
+     8,
+     15,
+     2,
+     8,
+     10,
+     5,
+     27,
+     27,
+     28
+    ]
+   },
+   {
+    "id": "Lloyd",
+    "mentions": 104,
+    "first_chapter": 1,
+    "by_chapter": [
+     3,
+     0,
+     0,
+     17,
+     10,
+     6,
+     6,
+     36,
+     12,
+     14
+    ]
+   },
+   {
+    "id": "Mary",
+    "mentions": 96,
+    "first_chapter": 1,
+    "by_chapter": [
+     12,
+     11,
+     21,
+     6,
+     12,
+     13,
+     6,
+     2,
+     5,
+     8
+    ]
+   },
+   {
+    "id": "Lowther",
+    "mentions": 95,
+    "first_chapter": 2,
+    "by_chapter": [
+     0,
+     2,
+     0,
+     4,
+     19,
+     6,
+     26,
+     22,
+     16,
+     0
+    ]
+   },
+   {
+    "id": "Teddy",
+    "mentions": 58,
+    "first_chapter": 4,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     3,
+     5,
+     2,
+     2,
+     24,
+     10,
+     12
+    ]
+   },
+   {
+    "id": "Eunice",
+    "mentions": 51,
+    "first_chapter": 1,
+    "by_chapter": [
+     2,
+     9,
+     5,
+     4,
+     8,
+     3,
+     4,
+     6,
+     3,
+     7
+    ]
+   },
+   {
+    "id": "Monica",
+    "mentions": 49,
+    "first_chapter": 1,
+    "by_chapter": [
+     3,
+     1,
+     4,
+     14,
+     6,
+     2,
+     1,
+     6,
+     2,
+     10
+    ]
+   },
+   {
+    "id": "Mackay",
+    "mentions": 44,
+    "first_chapter": 1,
+    "by_chapter": [
+     5,
+     1,
+     10,
+     1,
+     9,
+     4,
+     0,
+     3,
+     5,
+     6
+    ]
+   },
+   {
+    "id": "Edinburgh",
+    "mentions": 39,
+    "first_chapter": 1,
+    "by_chapter": [
+     1,
+     8,
+     10,
+     3,
+     1,
+     1,
+     3,
+     2,
+     6,
+     4
+    ]
+   }
+  ],
+  "edges": [
+   {
+    "a": "Brodie",
+    "b": "Sandy",
+    "w": 119
+   },
+   {
+    "a": "Jenny",
+    "b": "Sandy",
+    "w": 63
+   },
+   {
+    "a": "Brodie",
+    "b": "Jenny",
+    "w": 60
+   },
+   {
+    "a": "Brodie",
+    "b": "Rose",
+    "w": 57
+   },
+   {
+    "a": "Rose",
+    "b": "Sandy",
+    "w": 51
+   },
+   {
+    "a": "Brodie",
+    "b": "Lloyd",
+    "w": 45
+   },
+   {
+    "a": "Brodie",
+    "b": "Lowther",
+    "w": 43
+   },
+   {
+    "a": "Lloyd",
+    "b": "Sandy",
+    "w": 41
+   },
+   {
+    "a": "Brodie",
+    "b": "Mary",
+    "w": 34
+   },
+   {
+    "a": "Lowther",
+    "b": "Sandy",
+    "w": 32
+   },
+   {
+    "a": "Lloyd",
+    "b": "Teddy",
+    "w": 32
+   },
+   {
+    "a": "Brodie",
+    "b": "Eunice",
+    "w": 31
+   },
+   {
+    "a": "Brodie",
+    "b": "Teddy",
+    "w": 31
+   },
+   {
+    "a": "Mary",
+    "b": "Sandy",
+    "w": 30
+   },
+   {
+    "a": "Brodie",
+    "b": "Monica",
+    "w": 29
+   },
+   {
+    "a": "Lloyd",
+    "b": "Rose",
+    "w": 28
+   },
+   {
+    "a": "Brodie",
+    "b": "Edinburgh",
+    "w": 27
+   },
+   {
+    "a": "Sandy",
+    "b": "Teddy",
+    "w": 27
+   },
+   {
+    "a": "Monica",
+    "b": "Sandy",
+    "w": 25
+   },
+   {
+    "a": "Jenny",
+    "b": "Rose",
+    "w": 25
+   },
+   {
+    "a": "Eunice",
+    "b": "Sandy",
+    "w": 24
+   },
+   {
+    "a": "Brodie",
+    "b": "Mackay",
+    "w": 22
+   },
+   {
+    "a": "Edinburgh",
+    "b": "Sandy",
+    "w": 22
+   },
+   {
+    "a": "Jenny",
+    "b": "Lowther",
+    "w": 21
+   },
+   {
+    "a": "Rose",
+    "b": "Teddy",
+    "w": 20
+   },
+   {
+    "a": "Monica",
+    "b": "Rose",
+    "w": 18
+   },
+   {
+    "a": "Jenny",
+    "b": "Lloyd",
+    "w": 18
+   },
+   {
+    "a": "Jenny",
+    "b": "Mary",
+    "w": 17
+   },
+   {
+    "a": "Eunice",
+    "b": "Jenny",
+    "w": 17
+   },
+   {
+    "a": "Mackay",
+    "b": "Sandy",
+    "w": 17
+   },
+   {
+    "a": "Eunice",
+    "b": "Mary",
+    "w": 16
+   },
+   {
+    "a": "Jenny",
+    "b": "Monica",
+    "w": 16
+   },
+   {
+    "a": "Lloyd",
+    "b": "Lowther",
+    "w": 16
+   },
+   {
+    "a": "Eunice",
+    "b": "Rose",
+    "w": 15
+   },
+   {
+    "a": "Eunice",
+    "b": "Monica",
+    "w": 14
+   },
+   {
+    "a": "Mary",
+    "b": "Rose",
+    "w": 14
+   },
+   {
+    "a": "Lowther",
+    "b": "Rose",
+    "w": 12
+   },
+   {
+    "a": "Mary",
+    "b": "Monica",
+    "w": 12
+   },
+   {
+    "a": "Lloyd",
+    "b": "Monica",
+    "w": 12
+   },
+   {
+    "a": "Lowther",
+    "b": "Teddy",
+    "w": 11
+   },
+   {
+    "a": "Jenny",
+    "b": "Mackay",
+    "w": 9
+   },
+   {
+    "a": "Mackay",
+    "b": "Rose",
+    "w": 9
+   },
+   {
+    "a": "Edinburgh",
+    "b": "Jenny",
+    "w": 9
+   },
+   {
+    "a": "Jenny",
+    "b": "Teddy",
+    "w": 9
+   },
+   {
+    "a": "Edinburgh",
+    "b": "Monica",
+    "w": 8
+   },
+   {
+    "a": "Edinburgh",
+    "b": "Rose",
+    "w": 8
+   },
+   {
+    "a": "Edinburgh",
+    "b": "Eunice",
+    "w": 8
+   },
+   {
+    "a": "Mackay",
+    "b": "Mary",
+    "w": 7
+   },
+   {
+    "a": "Edinburgh",
+    "b": "Mary",
+    "w": 7
+   },
+   {
+    "a": "Monica",
+    "b": "Teddy",
+    "w": 7
+   },
+   {
+    "a": "Eunice",
+    "b": "Lowther",
+    "w": 6
+   },
+   {
+    "a": "Lloyd",
+    "b": "Mary",
+    "w": 6
+   },
+   {
+    "a": "Eunice",
+    "b": "Lloyd",
+    "w": 6
+   },
+   {
+    "a": "Edinburgh",
+    "b": "Lloyd",
+    "w": 6
+   },
+   {
+    "a": "Edinburgh",
+    "b": "Lowther",
+    "w": 6
+   },
+   {
+    "a": "Edinburgh",
+    "b": "Teddy",
+    "w": 5
+   },
+   {
+    "a": "Lowther",
+    "b": "Mary",
+    "w": 5
+   },
+   {
+    "a": "Mackay",
+    "b": "Monica",
+    "w": 4
+   },
+   {
+    "a": "Lowther",
+    "b": "Monica",
+    "w": 3
+   },
+   {
+    "a": "Lowther",
+    "b": "Mackay",
+    "w": 3
+   },
+   {
+    "a": "Eunice",
+    "b": "Mackay",
+    "w": 3
+   },
+   {
+    "a": "Eunice",
+    "b": "Teddy",
+    "w": 3
+   }
+  ],
+  "slices": 10,
+  "method": "The most-named proper nouns in HathiTrust's per-page word counts (can include places). Two are linked when named on the same page 3+ times. Columns are tenths of the book."
+ }
+}

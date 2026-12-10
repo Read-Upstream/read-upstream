@@ -1,0 +1,901 @@
+{
+ "slug": "the-great-code",
+ "source": {
+  "name": "HathiTrust",
+  "id": "uc1.32106006456864",
+  "title": "The great code : the Bible and literature /",
+  "url": "https://babel.hathitrust.org/cgi/pt?id=uc1.32106006456864",
+  "edition": "1982"
+ },
+ "method": "word-counts",
+ "auto": true,
+ "role": "page",
+ "label": null,
+ "words": 119481,
+ "sentences": 4519,
+ "pages": 298,
+ "hours_silent": 8.0,
+ "hours_aloud": 13.3,
+ "difficulty": {
+  "fk_grade": 13.3,
+  "words_per_sentence": 26.4,
+  "median_sentence": null,
+  "long_sentence_share": null,
+  "syllables_per_word": 1.57
+ },
+ "dialogue_share": null,
+ "generated": "2026-12-10",
+ "vocabulary": {
+  "unique_words": 9068,
+  "ttr_1000": 0.429,
+  "rare_share": 0.0367,
+  "distinctive": [
+   {
+    "w": "metonymic",
+    "n": 54
+   },
+   {
+    "w": "antitype",
+    "n": 28
+   },
+   {
+    "w": "polysemous",
+    "n": 11
+   },
+   {
+    "w": "kerygma",
+    "n": 11
+   },
+   {
+    "w": "metanoia",
+    "n": 8
+   },
+   {
+    "w": "langage",
+    "n": 10
+   },
+   {
+    "w": "typological",
+    "n": 22
+   },
+   {
+    "w": "demotic",
+    "n": 16
+   },
+   {
+    "w": "typology",
+    "n": 44
+   },
+   {
+    "w": "recurs",
+    "n": 15
+   },
+   {
+    "w": "analogical",
+    "n": 8
+   },
+   {
+    "w": "metaphorical",
+    "n": 94
+   },
+   {
+    "w": "oratorical",
+    "n": 10
+   },
+   {
+    "w": "centripetal",
+    "n": 12
+   },
+   {
+    "w": "folktales",
+    "n": 12
+   },
+   {
+    "w": "symbolically",
+    "n": 46
+   },
+   {
+    "w": "demonic",
+    "n": 81
+   },
+   {
+    "w": "discontinuous",
+    "n": 15
+   },
+   {
+    "w": "rationalizing",
+    "n": 9
+   },
+   {
+    "w": "metaphorically",
+    "n": 28
+   },
+   {
+    "w": "parables",
+    "n": 14
+   },
+   {
+    "w": "heathen",
+    "n": 37
+   },
+   {
+    "w": "leviathan",
+    "n": 36
+   },
+   {
+    "w": "dialectical",
+    "n": 14
+   }
+  ],
+  "words_to_know": [
+   {
+    "w": "metaphorical",
+    "n": 94
+   },
+   {
+    "w": "symbolically",
+    "n": 46
+   },
+   {
+    "w": "metaphors",
+    "n": 45
+   },
+   {
+    "w": "typology",
+    "n": 44
+   },
+   {
+    "w": "heathen",
+    "n": 37
+   },
+   {
+    "w": "leviathan",
+    "n": 36
+   },
+   {
+    "w": "metaphorically",
+    "n": 28
+   },
+   {
+    "w": "deliverance",
+    "n": 24
+   },
+   {
+    "w": "cyclical",
+    "n": 23
+   },
+   {
+    "w": "typological",
+    "n": 22
+   },
+   {
+    "w": "prophetic",
+    "n": 22
+   },
+   {
+    "w": "mythological",
+    "n": 17
+   },
+   {
+    "w": "priestly",
+    "n": 16
+   },
+   {
+    "w": "demotic",
+    "n": 16
+   },
+   {
+    "w": "deluge",
+    "n": 16
+   },
+   {
+    "w": "causality",
+    "n": 16
+   },
+   {
+    "w": "symbolized",
+    "n": 15
+   },
+   {
+    "w": "recurs",
+    "n": 15
+   },
+   {
+    "w": "discontinuous",
+    "n": 15
+   },
+   {
+    "w": "conceptions",
+    "n": 15
+   },
+   {
+    "w": "parables",
+    "n": 14
+   },
+   {
+    "w": "dialectical",
+    "n": 14
+   },
+   {
+    "w": "dialectic",
+    "n": 14
+   },
+   {
+    "w": "cults",
+    "n": 14
+   },
+   {
+    "w": "unifying",
+    "n": 13
+   },
+   {
+    "w": "spiritually",
+    "n": 13
+   },
+   {
+    "w": "idolatry",
+    "n": 13
+   },
+   {
+    "w": "allegory",
+    "n": 13
+   },
+   {
+    "w": "sacrificial",
+    "n": 12
+   },
+   {
+    "w": "intelligible",
+    "n": 12
+   }
+  ]
+ },
+ "arc": {
+  "points": [
+   1.429,
+   1.476,
+   1.466,
+   1.455,
+   1.464,
+   1.576,
+   1.585,
+   1.509,
+   1.374,
+   1.298,
+   1.222,
+   1.204,
+   1.201,
+   1.163,
+   1.051,
+   0.981,
+   0.949,
+   0.952,
+   0.869,
+   0.776,
+   0.657,
+   0.541,
+   0.424,
+   0.34,
+   0.232,
+   0.165,
+   0.076,
+   0.069,
+   0.025,
+   -0.005,
+   -0.059,
+   -0.038,
+   0.066,
+   0.195,
+   0.233,
+   0.266,
+   0.246,
+   0.313,
+   0.355,
+   0.439,
+   0.489,
+   0.473,
+   0.379,
+   0.36,
+   0.345,
+   0.338,
+   0.28,
+   0.238,
+   0.047,
+   -0.225,
+   -0.542,
+   -0.697,
+   -0.887,
+   -1.05,
+   -1.241,
+   -1.454,
+   -1.686,
+   -1.763,
+   -1.795,
+   -1.731,
+   -1.809,
+   -1.845,
+   -1.929,
+   -1.95,
+   -1.911,
+   -1.826,
+   -1.795,
+   -1.676,
+   -1.618,
+   -1.522,
+   -1.442,
+   -1.3,
+   -1.19,
+   -1.103,
+   -1.064,
+   -0.911,
+   -0.846,
+   -0.727,
+   -0.531,
+   -0.381,
+   -0.203,
+   0.018,
+   0.219,
+   0.431,
+   0.527,
+   0.602,
+   0.617,
+   0.556,
+   0.602,
+   0.601,
+   0.518,
+   0.457,
+   0.411,
+   0.362,
+   0.352,
+   0.383,
+   0.426,
+   0.393,
+   0.341,
+   0.348
+  ],
+  "chapter_marks": [],
+  "method": "VADER word sentiment on each page's word counts (no text), 100 equal slices, smoothed, z-scored"
+ },
+ "cast": {
+  "nodes": [
+   {
+    "id": "Bible",
+    "mentions": 456,
+    "first_chapter": 1,
+    "by_chapter": [
+     83,
+     40,
+     69,
+     56,
+     24,
+     28,
+     21,
+     27,
+     55,
+     53
+    ]
+   },
+   {
+    "id": "Testament",
+    "mentions": 229,
+    "first_chapter": 1,
+    "by_chapter": [
+     4,
+     15,
+     6,
+     53,
+     15,
+     23,
+     27,
+     28,
+     29,
+     29
+    ]
+   },
+   {
+    "id": "Israel",
+    "mentions": 132,
+    "first_chapter": 1,
+    "by_chapter": [
+     1,
+     6,
+     6,
+     20,
+     10,
+     19,
+     20,
+     35,
+     6,
+     9
+    ]
+   },
+   {
+    "id": "Genesis",
+    "mentions": 95,
+    "first_chapter": 1,
+    "by_chapter": [
+     4,
+     4,
+     5,
+     3,
+     18,
+     24,
+     12,
+     12,
+     8,
+     5
+    ]
+   },
+   {
+    "id": "John",
+    "mentions": 93,
+    "first_chapter": 1,
+    "by_chapter": [
+     1,
+     5,
+     5,
+     1,
+     4,
+     15,
+     20,
+     14,
+     8,
+     20
+    ]
+   },
+   {
+    "id": "Christianity",
+    "mentions": 93,
+    "first_chapter": 1,
+    "by_chapter": [
+     5,
+     4,
+     3,
+     20,
+     18,
+     10,
+     17,
+     6,
+     5,
+     5
+    ]
+   },
+   {
+    "id": "Paul",
+    "mentions": 74,
+    "first_chapter": 1,
+    "by_chapter": [
+     1,
+     5,
+     4,
+     10,
+     9,
+     5,
+     6,
+     8,
+     11,
+     15
+    ]
+   },
+   {
+    "id": "Egypt",
+    "mentions": 67,
+    "first_chapter": 1,
+    "by_chapter": [
+     1,
+     1,
+     10,
+     5,
+     3,
+     8,
+     11,
+     18,
+     6,
+     4
+    ]
+   },
+   {
+    "id": "Isaiah",
+    "mentions": 66,
+    "first_chapter": 2,
+    "by_chapter": [
+     0,
+     1,
+     1,
+     7,
+     5,
+     10,
+     27,
+     8,
+     5,
+     2
+    ]
+   },
+   {
+    "id": "Jerusalem",
+    "mentions": 59,
+    "first_chapter": 3,
+    "by_chapter": [
+     0,
+     0,
+     2,
+     4,
+     0,
+     9,
+     25,
+     9,
+     4,
+     6
+    ]
+   },
+   {
+    "id": "Matthew",
+    "mentions": 57,
+    "first_chapter": 2,
+    "by_chapter": [
+     0,
+     1,
+     3,
+     4,
+     1,
+     9,
+     12,
+     9,
+     12,
+     6
+    ]
+   },
+   {
+    "id": "Ezekiel",
+    "mentions": 48,
+    "first_chapter": 3,
+    "by_chapter": [
+     0,
+     0,
+     1,
+     1,
+     3,
+     21,
+     9,
+     4,
+     3,
+     6
+    ]
+   }
+  ],
+  "edges": [
+   {
+    "a": "Bible",
+    "b": "Testament",
+    "w": 73
+   },
+   {
+    "a": "Bible",
+    "b": "Israel",
+    "w": 46
+   },
+   {
+    "a": "Israel",
+    "b": "Testament",
+    "w": 40
+   },
+   {
+    "a": "John",
+    "b": "Testament",
+    "w": 38
+   },
+   {
+    "a": "Bible",
+    "b": "Genesis",
+    "w": 36
+   },
+   {
+    "a": "Bible",
+    "b": "John",
+    "w": 34
+   },
+   {
+    "a": "Jerusalem",
+    "b": "Testament",
+    "w": 34
+   },
+   {
+    "a": "Egypt",
+    "b": "Israel",
+    "w": 32
+   },
+   {
+    "a": "Bible",
+    "b": "Paul",
+    "w": 30
+   },
+   {
+    "a": "Bible",
+    "b": "Christianity",
+    "w": 30
+   },
+   {
+    "a": "Genesis",
+    "b": "Testament",
+    "w": 29
+   },
+   {
+    "a": "Christianity",
+    "b": "Testament",
+    "w": 28
+   },
+   {
+    "a": "Paul",
+    "b": "Testament",
+    "w": 28
+   },
+   {
+    "a": "Matthew",
+    "b": "Testament",
+    "w": 26
+   },
+   {
+    "a": "Bible",
+    "b": "Matthew",
+    "w": 26
+   },
+   {
+    "a": "Egypt",
+    "b": "Testament",
+    "w": 26
+   },
+   {
+    "a": "Bible",
+    "b": "Egypt",
+    "w": 25
+   },
+   {
+    "a": "Genesis",
+    "b": "Israel",
+    "w": 24
+   },
+   {
+    "a": "Bible",
+    "b": "Jerusalem",
+    "w": 23
+   },
+   {
+    "a": "Bible",
+    "b": "Isaiah",
+    "w": 23
+   },
+   {
+    "a": "Israel",
+    "b": "Jerusalem",
+    "w": 22
+   },
+   {
+    "a": "Isaiah",
+    "b": "Testament",
+    "w": 21
+   },
+   {
+    "a": "Christianity",
+    "b": "Israel",
+    "w": 21
+   },
+   {
+    "a": "John",
+    "b": "Matthew",
+    "w": 19
+   },
+   {
+    "a": "Genesis",
+    "b": "John",
+    "w": 18
+   },
+   {
+    "a": "Bible",
+    "b": "Ezekiel",
+    "w": 18
+   },
+   {
+    "a": "Egypt",
+    "b": "Jerusalem",
+    "w": 18
+   },
+   {
+    "a": "Egypt",
+    "b": "Genesis",
+    "w": 18
+   },
+   {
+    "a": "Jerusalem",
+    "b": "John",
+    "w": 18
+   },
+   {
+    "a": "Ezekiel",
+    "b": "Testament",
+    "w": 16
+   },
+   {
+    "a": "Genesis",
+    "b": "Jerusalem",
+    "w": 16
+   },
+   {
+    "a": "Christianity",
+    "b": "Paul",
+    "w": 15
+   },
+   {
+    "a": "Isaiah",
+    "b": "Israel",
+    "w": 15
+   },
+   {
+    "a": "John",
+    "b": "Paul",
+    "w": 14
+   },
+   {
+    "a": "Isaiah",
+    "b": "John",
+    "w": 14
+   },
+   {
+    "a": "Christianity",
+    "b": "Genesis",
+    "w": 14
+   },
+   {
+    "a": "Israel",
+    "b": "John",
+    "w": 14
+   },
+   {
+    "a": "Isaiah",
+    "b": "Matthew",
+    "w": 13
+   },
+   {
+    "a": "Ezekiel",
+    "b": "Israel",
+    "w": 13
+   },
+   {
+    "a": "Christianity",
+    "b": "Egypt",
+    "w": 13
+   },
+   {
+    "a": "Jerusalem",
+    "b": "Matthew",
+    "w": 13
+   },
+   {
+    "a": "Israel",
+    "b": "Paul",
+    "w": 12
+   },
+   {
+    "a": "Ezekiel",
+    "b": "John",
+    "w": 12
+   },
+   {
+    "a": "Egypt",
+    "b": "Paul",
+    "w": 11
+   },
+   {
+    "a": "Christianity",
+    "b": "Jerusalem",
+    "w": 11
+   },
+   {
+    "a": "Israel",
+    "b": "Matthew",
+    "w": 11
+   },
+   {
+    "a": "Christianity",
+    "b": "John",
+    "w": 11
+   },
+   {
+    "a": "Isaiah",
+    "b": "Jerusalem",
+    "w": 10
+   },
+   {
+    "a": "Genesis",
+    "b": "Isaiah",
+    "w": 10
+   },
+   {
+    "a": "Matthew",
+    "b": "Paul",
+    "w": 9
+   },
+   {
+    "a": "Egypt",
+    "b": "Matthew",
+    "w": 9
+   },
+   {
+    "a": "Genesis",
+    "b": "Matthew",
+    "w": 9
+   },
+   {
+    "a": "Ezekiel",
+    "b": "Genesis",
+    "w": 8
+   },
+   {
+    "a": "Ezekiel",
+    "b": "Jerusalem",
+    "w": 8
+   },
+   {
+    "a": "Ezekiel",
+    "b": "Matthew",
+    "w": 8
+   },
+   {
+    "a": "Jerusalem",
+    "b": "Paul",
+    "w": 7
+   },
+   {
+    "a": "Christianity",
+    "b": "Matthew",
+    "w": 7
+   },
+   {
+    "a": "Genesis",
+    "b": "Paul",
+    "w": 7
+   },
+   {
+    "a": "Ezekiel",
+    "b": "Isaiah",
+    "w": 7
+   },
+   {
+    "a": "Egypt",
+    "b": "Ezekiel",
+    "w": 7
+   },
+   {
+    "a": "Egypt",
+    "b": "John",
+    "w": 7
+   },
+   {
+    "a": "Christianity",
+    "b": "Isaiah",
+    "w": 6
+   },
+   {
+    "a": "Isaiah",
+    "b": "Paul",
+    "w": 5
+   },
+   {
+    "a": "Christianity",
+    "b": "Ezekiel",
+    "w": 5
+   },
+   {
+    "a": "Ezekiel",
+    "b": "Paul",
+    "w": 4
+   },
+   {
+    "a": "Egypt",
+    "b": "Isaiah",
+    "w": 3
+   }
+  ],
+  "slices": 10,
+  "method": "The most-named proper nouns in HathiTrust's per-page word counts (can include places). Two are linked when named on the same page 3+ times. Columns are tenths of the book."
+ }
+}

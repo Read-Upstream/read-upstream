@@ -1,0 +1,781 @@
+{
+ "slug": "with-the-old-breed",
+ "source": {
+  "name": "HathiTrust",
+  "id": "pst.000066587682",
+  "title": "With the old breed : at Peleliu and Okinawa /",
+  "url": "https://babel.hathitrust.org/cgi/pt?id=pst.000066587682",
+  "edition": "2007"
+ },
+ "method": "word-counts",
+ "auto": true,
+ "role": "page",
+ "label": null,
+ "words": 129650,
+ "sentences": 8209,
+ "pages": 356,
+ "hours_silent": 8.6,
+ "hours_aloud": 14.4,
+ "difficulty": {
+  "fk_grade": 7.3,
+  "words_per_sentence": 15.8,
+  "median_sentence": null,
+  "long_sentence_share": null,
+  "syllables_per_word": 1.42
+ },
+ "dialogue_share": null,
+ "generated": "2026-12-10",
+ "vocabulary": {
+  "unique_words": 9661,
+  "ttr_1000": 0.451,
+  "rare_share": 0.0384,
+  "distinctive": [
+   {
+    "w": "amtrac",
+    "n": 48
+   },
+   {
+    "w": "dungaree",
+    "n": 21
+   },
+   {
+    "w": "kabar",
+    "n": 19
+   },
+   {
+    "w": "defilade",
+    "n": 9
+   },
+   {
+    "w": "foxhole",
+    "n": 64
+   },
+   {
+    "w": "foxholes",
+    "n": 20
+   },
+   {
+    "w": "corpsmen",
+    "n": 16
+   },
+   {
+    "w": "corpsman",
+    "n": 36
+   },
+   {
+    "w": "pillbox",
+    "n": 27
+   },
+   {
+    "w": "riflemen",
+    "n": 42
+   },
+   {
+    "w": "swished",
+    "n": 9
+   },
+   {
+    "w": "passim",
+    "n": 11
+   },
+   {
+    "w": "dungarees",
+    "n": 17
+   },
+   {
+    "w": "infantrymen",
+    "n": 17
+   },
+   {
+    "w": "emplaced",
+    "n": 10
+   },
+   {
+    "w": "infantryman",
+    "n": 20
+   },
+   {
+    "w": "outa",
+    "n": 19
+   },
+   {
+    "w": "carbine",
+    "n": 46
+   },
+   {
+    "w": "mortars",
+    "n": 87
+   },
+   {
+    "w": "entrenching",
+    "n": 8
+   },
+   {
+    "w": "coxswain",
+    "n": 8
+   },
+   {
+    "w": "banzai",
+    "n": 11
+   },
+   {
+    "w": "canteens",
+    "n": 13
+   },
+   {
+    "w": "emplacements",
+    "n": 8
+   }
+  ],
+  "words_to_know": [
+   {
+    "w": "mortars",
+    "n": 87
+   },
+   {
+    "w": "stretcher",
+    "n": 68
+   },
+   {
+    "w": "foxhole",
+    "n": 64
+   },
+   {
+    "w": "rations",
+    "n": 57
+   },
+   {
+    "w": "airfield",
+    "n": 55
+   },
+   {
+    "w": "carbine",
+    "n": 46
+   },
+   {
+    "w": "riflemen",
+    "n": 42
+   },
+   {
+    "w": "amphibious",
+    "n": 38
+   },
+   {
+    "w": "corpsman",
+    "n": 36
+   },
+   {
+    "w": "shelling",
+    "n": 31
+   },
+   {
+    "w": "bayonet",
+    "n": 28
+   },
+   {
+    "w": "pillbox",
+    "n": 27
+   },
+   {
+    "w": "regimental",
+    "n": 23
+   },
+   {
+    "w": "snipers",
+    "n": 20
+   },
+   {
+    "w": "infantryman",
+    "n": 20
+   },
+   {
+    "w": "embankment",
+    "n": 20
+   },
+   {
+    "w": "crawled",
+    "n": 20
+   },
+   {
+    "w": "leggings",
+    "n": 19
+   },
+   {
+    "w": "poncho",
+    "n": 18
+   },
+   {
+    "w": "growled",
+    "n": 18
+   },
+   {
+    "w": "counterattack",
+    "n": 18
+   },
+   {
+    "w": "slugs",
+    "n": 17
+   },
+   {
+    "w": "shelled",
+    "n": 17
+   },
+   {
+    "w": "infantrymen",
+    "n": 17
+   },
+   {
+    "w": "grinned",
+    "n": 17
+   },
+   {
+    "w": "dungarees",
+    "n": 17
+   },
+   {
+    "w": "platoons",
+    "n": 16
+   },
+   {
+    "w": "maneuvers",
+    "n": 16
+   },
+   {
+    "w": "gunners",
+    "n": 16
+   },
+   {
+    "w": "flamethrower",
+    "n": 15
+   }
+  ]
+ },
+ "arc": {
+  "points": [
+   0.914,
+   0.886,
+   0.895,
+   0.946,
+   0.981,
+   1.004,
+   1.035,
+   1.079,
+   1.093,
+   1.097,
+   1.176,
+   1.208,
+   1.187,
+   1.136,
+   1.091,
+   1.003,
+   0.865,
+   0.678,
+   0.479,
+   0.216,
+   -0.044,
+   -0.255,
+   -0.399,
+   -0.517,
+   -0.541,
+   -0.512,
+   -0.37,
+   -0.192,
+   0.007,
+   0.215,
+   0.347,
+   0.397,
+   0.432,
+   0.365,
+   0.264,
+   0.074,
+   -0.147,
+   -0.408,
+   -0.671,
+   -0.916,
+   -1.073,
+   -1.186,
+   -1.237,
+   -1.266,
+   -1.191,
+   -1.025,
+   -0.739,
+   -0.37,
+   0.11,
+   0.576,
+   0.997,
+   1.428,
+   1.83,
+   2.126,
+   2.271,
+   2.309,
+   2.248,
+   2.022,
+   1.751,
+   1.457,
+   1.134,
+   0.806,
+   0.497,
+   0.31,
+   0.129,
+   -0.053,
+   -0.142,
+   -0.231,
+   -0.284,
+   -0.385,
+   -0.441,
+   -0.487,
+   -0.632,
+   -0.764,
+   -0.857,
+   -0.975,
+   -1.097,
+   -1.221,
+   -1.259,
+   -1.325,
+   -1.393,
+   -1.377,
+   -1.336,
+   -1.309,
+   -1.272,
+   -1.193,
+   -1.108,
+   -1.06,
+   -0.986,
+   -0.906,
+   -0.875,
+   -0.851,
+   -0.825,
+   -0.788,
+   -0.759,
+   -0.764,
+   -0.756,
+   -0.764,
+   -0.776,
+   -0.759
+  ],
+  "chapter_marks": [],
+  "method": "VADER word sentiment on each page's word counts (no text), 100 equal slices, smoothed, z-scored"
+ },
+ "cast": {
+  "nodes": [
+   {
+    "id": "Marine",
+    "mentions": 436,
+    "first_chapter": 1,
+    "by_chapter": [
+     75,
+     58,
+     19,
+     41,
+     28,
+     47,
+     34,
+     36,
+     29,
+     69
+    ]
+   },
+   {
+    "id": "Peleliu",
+    "mentions": 312,
+    "first_chapter": 1,
+    "by_chapter": [
+     39,
+     37,
+     33,
+     23,
+     34,
+     68,
+     19,
+     12,
+     11,
+     36
+    ]
+   },
+   {
+    "id": "Okinawa",
+    "mentions": 153,
+    "first_chapter": 1,
+    "by_chapter": [
+     28,
+     4,
+     4,
+     3,
+     6,
+     23,
+     21,
+     17,
+     8,
+     39
+    ]
+   },
+   {
+    "id": "Pavuvu",
+    "mentions": 76,
+    "first_chapter": 1,
+    "by_chapter": [
+     3,
+     38,
+     2,
+     3,
+     5,
+     18,
+     1,
+     1,
+     1,
+     4
+    ]
+   },
+   {
+    "id": "Sledge",
+    "mentions": 67,
+    "first_chapter": 1,
+    "by_chapter": [
+     58,
+     0,
+     0,
+     1,
+     0,
+     1,
+     0,
+     0,
+     0,
+     7
+    ]
+   },
+   {
+    "id": "Shuri",
+    "mentions": 59,
+    "first_chapter": 1,
+    "by_chapter": [
+     3,
+     0,
+     0,
+     0,
+     1,
+     1,
+     0,
+     14,
+     34,
+     6
+    ]
+   },
+   {
+    "id": "Pacific",
+    "mentions": 55,
+    "first_chapter": 1,
+    "by_chapter": [
+     21,
+     15,
+     1,
+     0,
+     2,
+     9,
+     0,
+     0,
+     1,
+     6
+    ]
+   },
+   {
+    "id": "Mac",
+    "mentions": 51,
+    "first_chapter": 6,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     3,
+     43,
+     3,
+     1,
+     1
+    ]
+   },
+   {
+    "id": "Guadalcanal",
+    "mentions": 42,
+    "first_chapter": 1,
+    "by_chapter": [
+     5,
+     17,
+     4,
+     2,
+     2,
+     8,
+     1,
+     1,
+     1,
+     1
+    ]
+   },
+   {
+    "id": "Haney",
+    "mentions": 42,
+    "first_chapter": 1,
+    "by_chapter": [
+     2,
+     24,
+     0,
+     9,
+     0,
+     7,
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "id": "Burgin",
+    "mentions": 41,
+    "first_chapter": 1,
+    "by_chapter": [
+     1,
+     0,
+     0,
+     18,
+     0,
+     0,
+     9,
+     11,
+     0,
+     2
+    ]
+   },
+   {
+    "id": "Gloucester",
+    "mentions": 40,
+    "first_chapter": 1,
+    "by_chapter": [
+     1,
+     12,
+     7,
+     3,
+     2,
+     2,
+     5,
+     2,
+     1,
+     5
+    ]
+   }
+  ],
+  "edges": [
+   {
+    "a": "Marine",
+    "b": "Peleliu",
+    "w": 101
+   },
+   {
+    "a": "Okinawa",
+    "b": "Peleliu",
+    "w": 69
+   },
+   {
+    "a": "Marine",
+    "b": "Okinawa",
+    "w": 65
+   },
+   {
+    "a": "Marine",
+    "b": "Pacific",
+    "w": 34
+   },
+   {
+    "a": "Marine",
+    "b": "Pavuvu",
+    "w": 33
+   },
+   {
+    "a": "Pavuvu",
+    "b": "Peleliu",
+    "w": 32
+   },
+   {
+    "a": "Guadalcanal",
+    "b": "Marine",
+    "w": 26
+   },
+   {
+    "a": "Pacific",
+    "b": "Peleliu",
+    "w": 24
+   },
+   {
+    "a": "Guadalcanal",
+    "b": "Peleliu",
+    "w": 23
+   },
+   {
+    "a": "Gloucester",
+    "b": "Peleliu",
+    "w": 23
+   },
+   {
+    "a": "Marine",
+    "b": "Shuri",
+    "w": 22
+   },
+   {
+    "a": "Okinawa",
+    "b": "Pacific",
+    "w": 20
+   },
+   {
+    "a": "Gloucester",
+    "b": "Marine",
+    "w": 20
+   },
+   {
+    "a": "Peleliu",
+    "b": "Shuri",
+    "w": 16
+   },
+   {
+    "a": "Marine",
+    "b": "Sledge",
+    "w": 15
+   },
+   {
+    "a": "Burgin",
+    "b": "Marine",
+    "w": 15
+   },
+   {
+    "a": "Okinawa",
+    "b": "Shuri",
+    "w": 15
+   },
+   {
+    "a": "Gloucester",
+    "b": "Guadalcanal",
+    "w": 15
+   },
+   {
+    "a": "Okinawa",
+    "b": "Pavuvu",
+    "w": 14
+   },
+   {
+    "a": "Gloucester",
+    "b": "Okinawa",
+    "w": 14
+   },
+   {
+    "a": "Peleliu",
+    "b": "Sledge",
+    "w": 13
+   },
+   {
+    "a": "Guadalcanal",
+    "b": "Okinawa",
+    "w": 13
+   },
+   {
+    "a": "Guadalcanal",
+    "b": "Pavuvu",
+    "w": 13
+   },
+   {
+    "a": "Okinawa",
+    "b": "Sledge",
+    "w": 12
+   },
+   {
+    "a": "Burgin",
+    "b": "Peleliu",
+    "w": 12
+   },
+   {
+    "a": "Gloucester",
+    "b": "Pavuvu",
+    "w": 11
+   },
+   {
+    "a": "Pacific",
+    "b": "Sledge",
+    "w": 10
+   },
+   {
+    "a": "Burgin",
+    "b": "Okinawa",
+    "w": 10
+   },
+   {
+    "a": "Haney",
+    "b": "Marine",
+    "w": 9
+   },
+   {
+    "a": "Mac",
+    "b": "Marine",
+    "w": 9
+   },
+   {
+    "a": "Guadalcanal",
+    "b": "Pacific",
+    "w": 8
+   },
+   {
+    "a": "Pacific",
+    "b": "Pavuvu",
+    "w": 7
+   },
+   {
+    "a": "Haney",
+    "b": "Peleliu",
+    "w": 7
+   },
+   {
+    "a": "Mac",
+    "b": "Peleliu",
+    "w": 7
+   },
+   {
+    "a": "Gloucester",
+    "b": "Pacific",
+    "w": 6
+   },
+   {
+    "a": "Mac",
+    "b": "Okinawa",
+    "w": 6
+   },
+   {
+    "a": "Burgin",
+    "b": "Mac",
+    "w": 6
+   },
+   {
+    "a": "Guadalcanal",
+    "b": "Haney",
+    "w": 5
+   },
+   {
+    "a": "Gloucester",
+    "b": "Haney",
+    "w": 5
+   },
+   {
+    "a": "Haney",
+    "b": "Pavuvu",
+    "w": 4
+   },
+   {
+    "a": "Pacific",
+    "b": "Shuri",
+    "w": 3
+   },
+   {
+    "a": "Burgin",
+    "b": "Gloucester",
+    "w": 3
+   }
+  ],
+  "slices": 10,
+  "method": "The most-named proper nouns in HathiTrust's per-page word counts (can include places). Two are linked when named on the same page 3+ times. Columns are tenths of the book."
+ }
+}

@@ -1,0 +1,786 @@
+{
+ "slug": "a-way-of-being",
+ "source": {
+  "name": "HathiTrust",
+  "id": "mdp.39015053138718",
+  "title": "A way of being /",
+  "url": "https://babel.hathitrust.org/cgi/pt?id=mdp.39015053138718",
+  "edition": "1980"
+ },
+ "method": "word-counts",
+ "auto": true,
+ "role": "page",
+ "label": null,
+ "words": 107910,
+ "sentences": 6644,
+ "pages": 415,
+ "hours_silent": 7.2,
+ "hours_aloud": 12.0,
+ "difficulty": {
+  "fk_grade": 9.5,
+  "words_per_sentence": 16.2,
+  "median_sentence": null,
+  "long_sentence_share": null,
+  "syllables_per_word": 1.59
+ },
+ "dialogue_share": null,
+ "generated": "2026-12-10",
+ "vocabulary": {
+  "unique_words": 8552,
+  "ttr_1000": 0.425,
+  "rare_share": 0.0246,
+  "distinctive": [
+   {
+    "w": "facilitative",
+    "n": 26
+   },
+   {
+    "w": "nondirective",
+    "n": 9
+   },
+   {
+    "w": "prizing",
+    "n": 20
+   },
+   {
+    "w": "actualizing",
+    "n": 18
+   },
+   {
+    "w": "learnings",
+    "n": 50
+   },
+   {
+    "w": "organismic",
+    "n": 8
+   },
+   {
+    "w": "empathic",
+    "n": 66
+   },
+   {
+    "w": "separateness",
+    "n": 13
+   },
+   {
+    "w": "nonjudgmental",
+    "n": 8
+   },
+   {
+    "w": "schizophrenics",
+    "n": 19
+   },
+   {
+    "w": "realness",
+    "n": 26
+   },
+   {
+    "w": "potentialities",
+    "n": 10
+   },
+   {
+    "w": "attitudinal",
+    "n": 10
+   },
+   {
+    "w": "humanistic",
+    "n": 53
+   },
+   {
+    "w": "congruence",
+    "n": 19
+   },
+   {
+    "w": "psychotherapy",
+    "n": 109
+   },
+   {
+    "w": "humanizing",
+    "n": 12
+   },
+   {
+    "w": "genuineness",
+    "n": 10
+   },
+   {
+    "w": "facilitator",
+    "n": 33
+   },
+   {
+    "w": "referent",
+    "n": 8
+   },
+   {
+    "w": "experiential",
+    "n": 35
+   },
+   {
+    "w": "facilitators",
+    "n": 13
+   },
+   {
+    "w": "sensitively",
+    "n": 9
+   },
+   {
+    "w": "endeavored",
+    "n": 8
+   }
+  ],
+  "words_to_know": [
+   {
+    "w": "psychotherapy",
+    "n": 109
+   },
+   {
+    "w": "empathic",
+    "n": 66
+   },
+   {
+    "w": "humanistic",
+    "n": 53
+   },
+   {
+    "w": "learnings",
+    "n": 50
+   },
+   {
+    "w": "experiential",
+    "n": 35
+   },
+   {
+    "w": "facilitator",
+    "n": 33
+   },
+   {
+    "w": "realness",
+    "n": 26
+   },
+   {
+    "w": "affective",
+    "n": 21
+   },
+   {
+    "w": "schizophrenics",
+    "n": 19
+   },
+   {
+    "w": "formative",
+    "n": 19
+   },
+   {
+    "w": "congruence",
+    "n": 19
+   },
+   {
+    "w": "psychiatrists",
+    "n": 14
+   },
+   {
+    "w": "facilitators",
+    "n": 13
+   },
+   {
+    "w": "oneness",
+    "n": 12
+   },
+   {
+    "w": "humanizing",
+    "n": 12
+   },
+   {
+    "w": "facilitation",
+    "n": 12
+   },
+   {
+    "w": "transcendent",
+    "n": 11
+   },
+   {
+    "w": "humankind",
+    "n": 11
+   },
+   {
+    "w": "closeness",
+    "n": 11
+   },
+   {
+    "w": "potentialities",
+    "n": 10
+   },
+   {
+    "w": "hypotheses",
+    "n": 10
+   },
+   {
+    "w": "genuineness",
+    "n": 10
+   },
+   {
+    "w": "cavern",
+    "n": 10
+   },
+   {
+    "w": "attitudinal",
+    "n": 10
+   },
+   {
+    "w": "sensitively",
+    "n": 9
+   },
+   {
+    "w": "congruent",
+    "n": 9
+   },
+   {
+    "w": "alienation",
+    "n": 9
+   },
+   {
+    "w": "wholeness",
+    "n": 8
+   },
+   {
+    "w": "referent",
+    "n": 8
+   },
+   {
+    "w": "licensure",
+    "n": 8
+   }
+  ]
+ },
+ "arc": {
+  "points": [
+   -1.369,
+   -1.031,
+   -0.841,
+   -0.712,
+   -0.625,
+   -0.433,
+   -0.09,
+   0.256,
+   0.537,
+   0.582,
+   0.533,
+   0.513,
+   0.578,
+   0.71,
+   0.779,
+   0.769,
+   0.755,
+   0.671,
+   0.695,
+   0.638,
+   0.638,
+   0.496,
+   0.21,
+   -0.069,
+   -0.31,
+   -0.561,
+   -0.61,
+   -0.561,
+   -0.326,
+   -0.176,
+   0.027,
+   0.362,
+   0.821,
+   1.229,
+   1.537,
+   1.685,
+   1.631,
+   1.374,
+   1.099,
+   0.815,
+   0.444,
+   -0.05,
+   -0.52,
+   -0.754,
+   -1.022,
+   -1.135,
+   -1.153,
+   -1.078,
+   -0.994,
+   -0.891,
+   -0.859,
+   -0.954,
+   -1.253,
+   -1.398,
+   -1.497,
+   -1.648,
+   -1.816,
+   -1.867,
+   -1.838,
+   -1.739,
+   -1.435,
+   -1.012,
+   -0.735,
+   -0.58,
+   -0.319,
+   0.017,
+   0.299,
+   0.542,
+   0.821,
+   1.048,
+   1.199,
+   1.495,
+   1.776,
+   1.956,
+   1.961,
+   1.862,
+   1.713,
+   1.537,
+   1.234,
+   0.963,
+   0.542,
+   0.154,
+   -0.199,
+   -0.469,
+   -0.716,
+   -0.924,
+   -1.156,
+   -1.191,
+   -1.125,
+   -1.045,
+   -0.84,
+   -0.637,
+   -0.474,
+   -0.222,
+   0.072,
+   0.484,
+   0.644,
+   0.717,
+   0.892,
+   0.951
+  ],
+  "chapter_marks": [],
+  "method": "VADER word sentiment on each page's word counts (no text), 100 equal slices, smoothed, z-scored"
+ },
+ "cast": {
+  "nodes": [
+   {
+    "id": "Rogers",
+    "mentions": 147,
+    "first_chapter": 1,
+    "by_chapter": [
+     31,
+     4,
+     3,
+     6,
+     7,
+     8,
+     4,
+     7,
+     10,
+     67
+    ]
+   },
+   {
+    "id": "York",
+    "mentions": 118,
+    "first_chapter": 1,
+    "by_chapter": [
+     2,
+     10,
+     7,
+     16,
+     6,
+     3,
+     11,
+     5,
+     1,
+     57
+    ]
+   },
+   {
+    "id": "Carl",
+    "mentions": 72,
+    "first_chapter": 1,
+    "by_chapter": [
+     8,
+     0,
+     4,
+     1,
+     1,
+     10,
+     3,
+     3,
+     5,
+     37
+    ]
+   },
+   {
+    "id": "Ellen",
+    "mentions": 35,
+    "first_chapter": 1,
+    "by_chapter": [
+     3,
+     0,
+     0,
+     0,
+     24,
+     0,
+     0,
+     0,
+     0,
+     8
+    ]
+   },
+   {
+    "id": "Chicago",
+    "mentions": 35,
+    "first_chapter": 2,
+    "by_chapter": [
+     0,
+     5,
+     1,
+     0,
+     9,
+     1,
+     4,
+     1,
+     2,
+     12
+    ]
+   },
+   {
+    "id": "Association",
+    "mentions": 33,
+    "first_chapter": 1,
+    "by_chapter": [
+     3,
+     3,
+     0,
+     2,
+     0,
+     0,
+     3,
+     0,
+     0,
+     22
+    ]
+   },
+   {
+    "id": "Nancy",
+    "mentions": 26,
+    "first_chapter": 6,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     16,
+     7,
+     0,
+     0,
+     3
+    ]
+   },
+   {
+    "id": "West",
+    "mentions": 25,
+    "first_chapter": 1,
+    "by_chapter": [
+     3,
+     0,
+     0,
+     0,
+     10,
+     1,
+     0,
+     1,
+     0,
+     10
+    ]
+   },
+   {
+    "id": "California",
+    "mentions": 24,
+    "first_chapter": 1,
+    "by_chapter": [
+     1,
+     1,
+     4,
+     0,
+     0,
+     2,
+     1,
+     2,
+     0,
+     13
+    ]
+   },
+   {
+    "id": "John",
+    "mentions": 24,
+    "first_chapter": 2,
+    "by_chapter": [
+     0,
+     3,
+     1,
+     1,
+     1,
+     0,
+     0,
+     4,
+     4,
+     10
+    ]
+   },
+   {
+    "id": "Brazil",
+    "mentions": 23,
+    "first_chapter": 1,
+    "by_chapter": [
+     1,
+     0,
+     7,
+     0,
+     0,
+     1,
+     0,
+     0,
+     5,
+     9
+    ]
+   },
+   {
+    "id": "Harper",
+    "mentions": 20,
+    "first_chapter": 2,
+    "by_chapter": [
+     0,
+     1,
+     1,
+     3,
+     0,
+     2,
+     2,
+     1,
+     0,
+     10
+    ]
+   }
+  ],
+  "edges": [
+   {
+    "a": "Carl",
+    "b": "Rogers",
+    "w": 35
+   },
+   {
+    "a": "Rogers",
+    "b": "York",
+    "w": 29
+   },
+   {
+    "a": "Carl",
+    "b": "York",
+    "w": 20
+   },
+   {
+    "a": "Harper",
+    "b": "York",
+    "w": 19
+   },
+   {
+    "a": "Ellen",
+    "b": "West",
+    "w": 15
+   },
+   {
+    "a": "Association",
+    "b": "Rogers",
+    "w": 14
+   },
+   {
+    "a": "Association",
+    "b": "York",
+    "w": 12
+   },
+   {
+    "a": "Harper",
+    "b": "Rogers",
+    "w": 12
+   },
+   {
+    "a": "Chicago",
+    "b": "York",
+    "w": 11
+   },
+   {
+    "a": "Brazil",
+    "b": "Rogers",
+    "w": 10
+   },
+   {
+    "a": "John",
+    "b": "Rogers",
+    "w": 10
+   },
+   {
+    "a": "Rogers",
+    "b": "West",
+    "w": 9
+   },
+   {
+    "a": "Association",
+    "b": "Carl",
+    "w": 9
+   },
+   {
+    "a": "California",
+    "b": "York",
+    "w": 9
+   },
+   {
+    "a": "California",
+    "b": "Rogers",
+    "w": 9
+   },
+   {
+    "a": "Chicago",
+    "b": "Rogers",
+    "w": 8
+   },
+   {
+    "a": "Carl",
+    "b": "Harper",
+    "w": 8
+   },
+   {
+    "a": "Ellen",
+    "b": "Rogers",
+    "w": 7
+   },
+   {
+    "a": "California",
+    "b": "John",
+    "w": 7
+   },
+   {
+    "a": "John",
+    "b": "York",
+    "w": 7
+   },
+   {
+    "a": "West",
+    "b": "York",
+    "w": 7
+   },
+   {
+    "a": "Carl",
+    "b": "John",
+    "w": 7
+   },
+   {
+    "a": "Brazil",
+    "b": "Carl",
+    "w": 7
+   },
+   {
+    "a": "California",
+    "b": "Carl",
+    "w": 7
+   },
+   {
+    "a": "Carl",
+    "b": "West",
+    "w": 6
+   },
+   {
+    "a": "Ellen",
+    "b": "York",
+    "w": 6
+   },
+   {
+    "a": "Association",
+    "b": "Brazil",
+    "w": 6
+   },
+   {
+    "a": "Carl",
+    "b": "Nancy",
+    "w": 5
+   },
+   {
+    "a": "Brazil",
+    "b": "York",
+    "w": 5
+   },
+   {
+    "a": "Carl",
+    "b": "Ellen",
+    "w": 4
+   },
+   {
+    "a": "Association",
+    "b": "Harper",
+    "w": 4
+   },
+   {
+    "a": "Brazil",
+    "b": "California",
+    "w": 4
+   },
+   {
+    "a": "Chicago",
+    "b": "Harper",
+    "w": 4
+   },
+   {
+    "a": "Brazil",
+    "b": "John",
+    "w": 4
+   },
+   {
+    "a": "Brazil",
+    "b": "West",
+    "w": 4
+   },
+   {
+    "a": "Association",
+    "b": "California",
+    "w": 4
+   },
+   {
+    "a": "California",
+    "b": "West",
+    "w": 4
+   },
+   {
+    "a": "Association",
+    "b": "Ellen",
+    "w": 3
+   },
+   {
+    "a": "Brazil",
+    "b": "Ellen",
+    "w": 3
+   },
+   {
+    "a": "Association",
+    "b": "West",
+    "w": 3
+   },
+   {
+    "a": "Harper",
+    "b": "West",
+    "w": 3
+   },
+   {
+    "a": "Nancy",
+    "b": "Rogers",
+    "w": 3
+   },
+   {
+    "a": "Nancy",
+    "b": "York",
+    "w": 3
+   }
+  ],
+  "slices": 10,
+  "method": "The most-named proper nouns in HathiTrust's per-page word counts (can include places). Two are linked when named on the same page 3+ times. Columns are tenths of the book."
+ }
+}

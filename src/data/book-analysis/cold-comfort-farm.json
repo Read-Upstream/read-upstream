@@ -1,0 +1,886 @@
+{
+ "slug": "cold-comfort-farm",
+ "source": {
+  "name": "HathiTrust",
+  "id": "mdp.39015066054233",
+  "title": "Cold Comfort Farm /",
+  "url": "https://babel.hathitrust.org/cgi/pt?id=mdp.39015066054233",
+  "edition": "1964"
+ },
+ "method": "word-counts",
+ "auto": true,
+ "role": "page",
+ "label": null,
+ "words": 78943,
+ "sentences": 5500,
+ "pages": 250,
+ "hours_silent": 5.3,
+ "hours_aloud": 8.8,
+ "difficulty": {
+  "fk_grade": 5.8,
+  "words_per_sentence": 14.4,
+  "median_sentence": null,
+  "long_sentence_share": null,
+  "syllables_per_word": 1.34
+ },
+ "dialogue_share": null,
+ "generated": "2026-12-10",
+ "vocabulary": {
+  "unique_words": 7895,
+  "ttr_1000": 0.437,
+  "rare_share": 0.0374,
+  "distinctive": [
+   {
+    "w": "niver",
+    "n": 15
+   },
+   {
+    "w": "woodshed",
+    "n": 22
+   },
+   {
+    "w": "cowshed",
+    "n": 12
+   },
+   {
+    "w": "liddle",
+    "n": 17
+   },
+   {
+    "w": "enquired",
+    "n": 10
+   },
+   {
+    "w": "voles",
+    "n": 9
+   },
+   {
+    "w": "talkies",
+    "n": 10
+   },
+   {
+    "w": "muttered",
+    "n": 18
+   },
+   {
+    "w": "roused",
+    "n": 8
+   },
+   {
+    "w": "vole",
+    "n": 8
+   },
+   {
+    "w": "coldly",
+    "n": 8
+   },
+   {
+    "w": "porridge",
+    "n": 18
+   },
+   {
+    "w": "buggy",
+    "n": 26
+   },
+   {
+    "w": "muttering",
+    "n": 10
+   },
+   {
+    "w": "parlour",
+    "n": 15
+   },
+   {
+    "w": "glancing",
+    "n": 11
+   },
+   {
+    "w": "glanced",
+    "n": 15
+   },
+   {
+    "w": "peering",
+    "n": 9
+   },
+   {
+    "w": "civilised",
+    "n": 11
+   },
+   {
+    "w": "pleasantly",
+    "n": 19
+   },
+   {
+    "w": "twig",
+    "n": 9
+   },
+   {
+    "w": "morrow",
+    "n": 21
+   },
+   {
+    "w": "huddled",
+    "n": 8
+   },
+   {
+    "w": "kennel",
+    "n": 10
+   }
+  ],
+  "words_to_know": [
+   {
+    "w": "woodshed",
+    "n": 22
+   },
+   {
+    "w": "porridge",
+    "n": 18
+   },
+   {
+    "w": "muttered",
+    "n": 18
+   },
+   {
+    "w": "liddle",
+    "n": 17
+   },
+   {
+    "w": "parlour",
+    "n": 15
+   },
+   {
+    "w": "glanced",
+    "n": 15
+   },
+   {
+    "w": "glancing",
+    "n": 11
+   },
+   {
+    "w": "dismay",
+    "n": 11
+   },
+   {
+    "w": "civilised",
+    "n": 11
+   },
+   {
+    "w": "talkies",
+    "n": 10
+   },
+   {
+    "w": "muttering",
+    "n": 10
+   },
+   {
+    "w": "kennel",
+    "n": 10
+   },
+   {
+    "w": "enquired",
+    "n": 10
+   },
+   {
+    "w": "aeroplane",
+    "n": 10
+   },
+   {
+    "w": "voles",
+    "n": 9
+   },
+   {
+    "w": "shawl",
+    "n": 9
+   },
+   {
+    "w": "peering",
+    "n": 9
+   },
+   {
+    "w": "hedges",
+    "n": 9
+   },
+   {
+    "w": "roused",
+    "n": 8
+   },
+   {
+    "w": "huddled",
+    "n": 8
+   },
+   {
+    "w": "coldly",
+    "n": 8
+   },
+   {
+    "w": "twill",
+    "n": 7
+   },
+   {
+    "w": "thoughtfully",
+    "n": 7
+   },
+   {
+    "w": "retorted",
+    "n": 7
+   },
+   {
+    "w": "murmured",
+    "n": 7
+   },
+   {
+    "w": "drowsy",
+    "n": 7
+   },
+   {
+    "w": "disagreeable",
+    "n": 7
+   },
+   {
+    "w": "chauffeur",
+    "n": 7
+   },
+   {
+    "w": "wreaths",
+    "n": 6
+   },
+   {
+    "w": "whence",
+    "n": 6
+   }
+  ]
+ },
+ "arc": {
+  "points": [
+   1.455,
+   1.41,
+   1.387,
+   1.297,
+   1.139,
+   0.891,
+   0.581,
+   0.227,
+   -0.17,
+   -0.535,
+   -0.912,
+   -1.341,
+   -1.67,
+   -1.852,
+   -1.919,
+   -1.912,
+   -1.775,
+   -1.606,
+   -1.466,
+   -1.315,
+   -1.089,
+   -0.909,
+   -0.766,
+   -0.701,
+   -0.644,
+   -0.606,
+   -0.554,
+   -0.516,
+   -0.454,
+   -0.457,
+   -0.4,
+   -0.386,
+   -0.403,
+   -0.408,
+   -0.468,
+   -0.52,
+   -0.518,
+   -0.488,
+   -0.407,
+   -0.438,
+   -0.472,
+   -0.434,
+   -0.438,
+   -0.457,
+   -0.497,
+   -0.537,
+   -0.645,
+   -0.785,
+   -0.803,
+   -0.745,
+   -0.684,
+   -0.653,
+   -0.603,
+   -0.503,
+   -0.425,
+   -0.328,
+   -0.203,
+   -0.139,
+   -0.095,
+   0.038,
+   0.274,
+   0.557,
+   0.803,
+   1.014,
+   1.214,
+   1.368,
+   1.441,
+   1.42,
+   1.17,
+   0.849,
+   0.453,
+   0.022,
+   -0.336,
+   -0.643,
+   -0.907,
+   -0.987,
+   -0.996,
+   -0.807,
+   -0.6,
+   -0.371,
+   -0.08,
+   0.142,
+   0.339,
+   0.603,
+   0.748,
+   0.89,
+   0.984,
+   1.017,
+   1.103,
+   1.164,
+   1.265,
+   1.409,
+   1.473,
+   1.555,
+   1.668,
+   1.724,
+   1.815,
+   1.878,
+   1.953,
+   2.038
+  ],
+  "chapter_marks": [],
+  "method": "VADER word sentiment on each page's word counts (no text), 100 equal slices, smoothed, z-scored"
+ },
+ "cast": {
+  "nodes": [
+   {
+    "id": "Flora",
+    "mentions": 834,
+    "first_chapter": 1,
+    "by_chapter": [
+     80,
+     33,
+     92,
+     87,
+     69,
+     101,
+     121,
+     68,
+     94,
+     89
+    ]
+   },
+   {
+    "id": "Elfine",
+    "mentions": 221,
+    "first_chapter": 2,
+    "by_chapter": [
+     0,
+     6,
+     7,
+     1,
+     10,
+     69,
+     77,
+     25,
+     12,
+     14
+    ]
+   },
+   {
+    "id": "Seth",
+    "mentions": 144,
+    "first_chapter": 1,
+    "by_chapter": [
+     5,
+     14,
+     7,
+     14,
+     6,
+     3,
+     31,
+     51,
+     13,
+     0
+    ]
+   },
+   {
+    "id": "Judith",
+    "mentions": 139,
+    "first_chapter": 1,
+    "by_chapter": [
+     7,
+     33,
+     30,
+     2,
+     4,
+     5,
+     5,
+     16,
+     35,
+     2
+    ]
+   },
+   {
+    "id": "Adam",
+    "mentions": 111,
+    "first_chapter": 2,
+    "by_chapter": [
+     0,
+     41,
+     16,
+     13,
+     14,
+     0,
+     5,
+     5,
+     3,
+     14
+    ]
+   },
+   {
+    "id": "Ada",
+    "mentions": 110,
+    "first_chapter": 1,
+    "by_chapter": [
+     3,
+     0,
+     13,
+     2,
+     7,
+     2,
+     4,
+     25,
+     27,
+     27
+    ]
+   },
+   {
+    "id": "Mybug",
+    "mentions": 97,
+    "first_chapter": 3,
+    "by_chapter": [
+     0,
+     0,
+     3,
+     1,
+     27,
+     15,
+     9,
+     14,
+     17,
+     11
+    ]
+   },
+   {
+    "id": "Reuben",
+    "mentions": 96,
+    "first_chapter": 1,
+    "by_chapter": [
+     4,
+     9,
+     5,
+     14,
+     16,
+     0,
+     2,
+     9,
+     23,
+     14
+    ]
+   },
+   {
+    "id": "Amos",
+    "mentions": 93,
+    "first_chapter": 1,
+    "by_chapter": [
+     1,
+     11,
+     4,
+     32,
+     22,
+     1,
+     2,
+     12,
+     7,
+     1
+    ]
+   },
+   {
+    "id": "Beetle",
+    "mentions": 93,
+    "first_chapter": 2,
+    "by_chapter": [
+     0,
+     1,
+     14,
+     5,
+     1,
+     14,
+     1,
+     11,
+     24,
+     22
+    ]
+   },
+   {
+    "id": "Poste",
+    "mentions": 56,
+    "first_chapter": 1,
+    "by_chapter": [
+     5,
+     10,
+     17,
+     2,
+     2,
+     2,
+     2,
+     7,
+     4,
+     5
+    ]
+   },
+   {
+    "id": "Hawk",
+    "mentions": 56,
+    "first_chapter": 2,
+    "by_chapter": [
+     0,
+     1,
+     0,
+     0,
+     2,
+     17,
+     14,
+     8,
+     6,
+     8
+    ]
+   }
+  ],
+  "edges": [
+   {
+    "a": "Elfine",
+    "b": "Flora",
+    "w": 73
+   },
+   {
+    "a": "Flora",
+    "b": "Seth",
+    "w": 50
+   },
+   {
+    "a": "Ada",
+    "b": "Flora",
+    "w": 48
+   },
+   {
+    "a": "Flora",
+    "b": "Judith",
+    "w": 47
+   },
+   {
+    "a": "Flora",
+    "b": "Reuben",
+    "w": 45
+   },
+   {
+    "a": "Amos",
+    "b": "Flora",
+    "w": 41
+   },
+   {
+    "a": "Flora",
+    "b": "Mybug",
+    "w": 41
+   },
+   {
+    "a": "Adam",
+    "b": "Flora",
+    "w": 39
+   },
+   {
+    "a": "Beetle",
+    "b": "Flora",
+    "w": 37
+   },
+   {
+    "a": "Flora",
+    "b": "Poste",
+    "w": 32
+   },
+   {
+    "a": "Flora",
+    "b": "Hawk",
+    "w": 31
+   },
+   {
+    "a": "Judith",
+    "b": "Seth",
+    "w": 30
+   },
+   {
+    "a": "Elfine",
+    "b": "Hawk",
+    "w": 27
+   },
+   {
+    "a": "Adam",
+    "b": "Judith",
+    "w": 25
+   },
+   {
+    "a": "Elfine",
+    "b": "Seth",
+    "w": 25
+   },
+   {
+    "a": "Ada",
+    "b": "Elfine",
+    "w": 24
+   },
+   {
+    "a": "Amos",
+    "b": "Judith",
+    "w": 23
+   },
+   {
+    "a": "Elfine",
+    "b": "Judith",
+    "w": 22
+   },
+   {
+    "a": "Amos",
+    "b": "Seth",
+    "w": 21
+   },
+   {
+    "a": "Amos",
+    "b": "Reuben",
+    "w": 21
+   },
+   {
+    "a": "Ada",
+    "b": "Judith",
+    "w": 21
+   },
+   {
+    "a": "Reuben",
+    "b": "Seth",
+    "w": 19
+   },
+   {
+    "a": "Adam",
+    "b": "Elfine",
+    "w": 18
+   },
+   {
+    "a": "Elfine",
+    "b": "Reuben",
+    "w": 18
+   },
+   {
+    "a": "Adam",
+    "b": "Amos",
+    "w": 18
+   },
+   {
+    "a": "Ada",
+    "b": "Beetle",
+    "w": 18
+   },
+   {
+    "a": "Ada",
+    "b": "Reuben",
+    "w": 18
+   },
+   {
+    "a": "Judith",
+    "b": "Poste",
+    "w": 17
+   },
+   {
+    "a": "Amos",
+    "b": "Elfine",
+    "w": 17
+   },
+   {
+    "a": "Judith",
+    "b": "Reuben",
+    "w": 16
+   },
+   {
+    "a": "Adam",
+    "b": "Poste",
+    "w": 16
+   },
+   {
+    "a": "Adam",
+    "b": "Seth",
+    "w": 15
+   },
+   {
+    "a": "Ada",
+    "b": "Seth",
+    "w": 15
+   },
+   {
+    "a": "Adam",
+    "b": "Reuben",
+    "w": 14
+   },
+   {
+    "a": "Beetle",
+    "b": "Elfine",
+    "w": 14
+   },
+   {
+    "a": "Beetle",
+    "b": "Reuben",
+    "w": 14
+   },
+   {
+    "a": "Adam",
+    "b": "Beetle",
+    "w": 13
+   },
+   {
+    "a": "Ada",
+    "b": "Amos",
+    "w": 13
+   },
+   {
+    "a": "Elfine",
+    "b": "Poste",
+    "w": 12
+   },
+   {
+    "a": "Ada",
+    "b": "Poste",
+    "w": 11
+   },
+   {
+    "a": "Poste",
+    "b": "Seth",
+    "w": 11
+   },
+   {
+    "a": "Beetle",
+    "b": "Judith",
+    "w": 11
+   },
+   {
+    "a": "Ada",
+    "b": "Adam",
+    "w": 11
+   },
+   {
+    "a": "Beetle",
+    "b": "Seth",
+    "w": 11
+   },
+   {
+    "a": "Elfine",
+    "b": "Mybug",
+    "w": 11
+   },
+   {
+    "a": "Beetle",
+    "b": "Poste",
+    "w": 10
+   },
+   {
+    "a": "Amos",
+    "b": "Beetle",
+    "w": 10
+   },
+   {
+    "a": "Mybug",
+    "b": "Seth",
+    "w": 10
+   },
+   {
+    "a": "Hawk",
+    "b": "Seth",
+    "w": 10
+   },
+   {
+    "a": "Amos",
+    "b": "Poste",
+    "w": 9
+   },
+   {
+    "a": "Ada",
+    "b": "Hawk",
+    "w": 8
+   },
+   {
+    "a": "Beetle",
+    "b": "Hawk",
+    "w": 8
+   },
+   {
+    "a": "Beetle",
+    "b": "Mybug",
+    "w": 8
+   },
+   {
+    "a": "Ada",
+    "b": "Mybug",
+    "w": 8
+   },
+   {
+    "a": "Hawk",
+    "b": "Judith",
+    "w": 7
+   },
+   {
+    "a": "Adam",
+    "b": "Hawk",
+    "w": 7
+   },
+   {
+    "a": "Hawk",
+    "b": "Mybug",
+    "w": 7
+   },
+   {
+    "a": "Mybug",
+    "b": "Reuben",
+    "w": 7
+   },
+   {
+    "a": "Poste",
+    "b": "Reuben",
+    "w": 6
+   },
+   {
+    "a": "Amos",
+    "b": "Mybug",
+    "w": 6
+   },
+   {
+    "a": "Judith",
+    "b": "Mybug",
+    "w": 6
+   },
+   {
+    "a": "Hawk",
+    "b": "Reuben",
+    "w": 5
+   },
+   {
+    "a": "Hawk",
+    "b": "Poste",
+    "w": 4
+   }
+  ],
+  "slices": 10,
+  "method": "The most-named proper nouns in HathiTrust's per-page word counts (can include places). Two are linked when named on the same page 3+ times. Columns are tenths of the book."
+ }
+}

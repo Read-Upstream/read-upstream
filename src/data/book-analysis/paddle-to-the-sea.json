@@ -1,0 +1,303 @@
+{
+ "slug": "paddle-to-the-sea",
+ "source": {
+  "name": "HathiTrust",
+  "id": "umn.31951000890490w",
+  "title": "Paddle to the sea /",
+  "url": "https://babel.hathitrust.org/cgi/pt?id=umn.31951000890490w",
+  "edition": "1941"
+ },
+ "method": "word-counts",
+ "auto": true,
+ "role": "page",
+ "label": null,
+ "words": 8658,
+ "sentences": 738,
+ "pages": 55,
+ "hours_silent": 0.6,
+ "hours_aloud": 1.0,
+ "difficulty": {
+  "fk_grade": 4.3,
+  "words_per_sentence": 11.7,
+  "median_sentence": null,
+  "long_sentence_share": null,
+  "syllables_per_word": 1.3
+ },
+ "dialogue_share": null,
+ "generated": "2026-12-10",
+ "vocabulary": {
+  "unique_words": 2003,
+  "ttr_1000": 0.451,
+  "rare_share": 0.0311,
+  "distinctive": [
+   {
+    "w": "canoe",
+    "n": 36
+   },
+   {
+    "w": "sawmill",
+    "n": 8
+   },
+   {
+    "w": "rapids",
+    "n": 8
+   },
+   {
+    "w": "currents",
+    "n": 8
+   },
+   {
+    "w": "brook",
+    "n": 9
+   },
+   {
+    "w": "pond",
+    "n": 10
+   },
+   {
+    "w": "dock",
+    "n": 10
+   },
+   {
+    "w": "rushed",
+    "n": 8
+   },
+   {
+    "w": "copper",
+    "n": 12
+   },
+   {
+    "w": "river",
+    "n": 64
+   },
+   {
+    "w": "shore",
+    "n": 12
+   },
+   {
+    "w": "waves",
+    "n": 13
+   },
+   {
+    "w": "ships",
+    "n": 13
+   },
+   {
+    "w": "journey",
+    "n": 15
+   },
+   {
+    "w": "pushed",
+    "n": 9
+   },
+   {
+    "w": "forest",
+    "n": 14
+   },
+   {
+    "w": "snow",
+    "n": 12
+   },
+   {
+    "w": "plate",
+    "n": 9
+   },
+   {
+    "w": "islands",
+    "n": 8
+   },
+   {
+    "w": "fish",
+    "n": 19
+   },
+   {
+    "w": "boat",
+    "n": 11
+   },
+   {
+    "w": "toward",
+    "n": 10
+   },
+   {
+    "w": "ship",
+    "n": 16
+   },
+   {
+    "w": "carried",
+    "n": 10
+   }
+  ],
+  "words_to_know": [
+   {
+    "w": "sawmill",
+    "n": 8
+   },
+   {
+    "w": "canoes",
+    "n": 7
+   },
+   {
+    "w": "freighter",
+    "n": 6
+   },
+   {
+    "w": "motorboat",
+    "n": 5
+   },
+   {
+    "w": "roared",
+    "n": 4
+   },
+   {
+    "w": "lumberjack",
+    "n": 4
+   },
+   {
+    "w": "eastward",
+    "n": 4
+   },
+   {
+    "w": "crept",
+    "n": 4
+   },
+   {
+    "w": "trapper",
+    "n": 3
+   },
+   {
+    "w": "timbers",
+    "n": 3
+   },
+   {
+    "w": "rudder",
+    "n": 3
+   },
+   {
+    "w": "lashed",
+    "n": 3
+   },
+   {
+    "w": "gulls",
+    "n": 3
+   },
+   {
+    "w": "gasped",
+    "n": 3
+   },
+   {
+    "w": "foaming",
+    "n": 3
+   },
+   {
+    "w": "chute",
+    "n": 3
+   }
+  ]
+ },
+ "arc": {
+  "points": [
+   0.749,
+   0.549,
+   0.509,
+   0.479,
+   0.47,
+   0.461,
+   0.486,
+   0.262,
+   0.002,
+   -0.229,
+   -0.327,
+   -0.587,
+   -0.777,
+   -0.981,
+   -1.188,
+   -1.275,
+   -1.242,
+   -1.061,
+   -0.88,
+   -0.624,
+   -0.288,
+   -0.09,
+   0.108,
+   0.357,
+   0.367,
+   0.377,
+   0.339,
+   0.3,
+   0.113,
+   -0.075,
+   -0.151,
+   -0.228,
+   -0.404,
+   -0.46,
+   -0.444,
+   -0.48,
+   -0.516,
+   -0.453,
+   -0.39,
+   -0.412,
+   -0.433,
+   -0.392,
+   -0.35,
+   -0.454,
+   -0.532,
+   -0.487,
+   -0.491,
+   -0.495,
+   -0.393,
+   -0.291,
+   -0.214,
+   -0.137,
+   0.064,
+   0.266,
+   0.223,
+   0.154,
+   0.085,
+   -0.111,
+   -0.307,
+   -0.532,
+   -0.757,
+   -1.086,
+   -1.322,
+   -1.435,
+   -1.449,
+   -1.462,
+   -1.377,
+   -1.291,
+   -1.122,
+   -0.954,
+   -0.658,
+   -0.549,
+   -0.44,
+   -0.38,
+   -0.273,
+   -0.237,
+   -0.202,
+   -0.103,
+   -0.004,
+   -0.057,
+   -0.016,
+   0.06,
+   0.136,
+   0.116,
+   0.198,
+   0.28,
+   0.319,
+   0.447,
+   0.652,
+   0.856,
+   1.151,
+   1.446,
+   1.849,
+   2.179,
+   2.597,
+   2.78,
+   2.902,
+   3.059,
+   3.269,
+   3.336
+  ],
+  "chapter_marks": [],
+  "method": "VADER word sentiment on each page's word counts (no text), 100 equal slices, smoothed, z-scored"
+ }
+}

@@ -1,0 +1,836 @@
+{
+ "slug": "the-wapshot-chronicle",
+ "source": {
+  "name": "HathiTrust",
+  "id": "mdp.39015002304916",
+  "title": "The Wapshot chronicle /",
+  "url": "https://babel.hathitrust.org/cgi/pt?id=mdp.39015002304916",
+  "edition": "1957"
+ },
+ "method": "word-counts",
+ "auto": true,
+ "role": "page",
+ "label": null,
+ "words": 107856,
+ "sentences": 7513,
+ "pages": 312,
+ "hours_silent": 7.2,
+ "hours_aloud": 12.0,
+ "difficulty": {
+  "fk_grade": 5.7,
+  "words_per_sentence": 14.4,
+  "median_sentence": null,
+  "long_sentence_share": null,
+  "syllables_per_word": 1.33
+ },
+ "dialogue_share": null,
+ "generated": "2026-12-10",
+ "vocabulary": {
+  "unique_words": 9966,
+  "ttr_1000": 0.432,
+  "rare_share": 0.0401,
+  "distinctive": [
+   {
+    "w": "begat",
+    "n": 9
+   },
+   {
+    "w": "lighted",
+    "n": 42
+   },
+   {
+    "w": "wheelhouse",
+    "n": 12
+   },
+   {
+    "w": "rooming",
+    "n": 9
+   },
+   {
+    "w": "rotunda",
+    "n": 13
+   },
+   {
+    "w": "sobbed",
+    "n": 10
+   },
+   {
+    "w": "cheerfully",
+    "n": 15
+   },
+   {
+    "w": "landlady",
+    "n": 10
+   },
+   {
+    "w": "telephoned",
+    "n": 10
+   },
+   {
+    "w": "undressed",
+    "n": 11
+   },
+   {
+    "w": "parlor",
+    "n": 25
+   },
+   {
+    "w": "supper",
+    "n": 55
+   },
+   {
+    "w": "smelled",
+    "n": 29
+   },
+   {
+    "w": "whisky",
+    "n": 36
+   },
+   {
+    "w": "dusk",
+    "n": 22
+   },
+   {
+    "w": "exclaimed",
+    "n": 8
+   },
+   {
+    "w": "lilac",
+    "n": 9
+   },
+   {
+    "w": "tenderness",
+    "n": 12
+   },
+   {
+    "w": "roofs",
+    "n": 23
+   },
+   {
+    "w": "hurried",
+    "n": 8
+   },
+   {
+    "w": "maids",
+    "n": 10
+   },
+   {
+    "w": "wharf",
+    "n": 16
+   },
+   {
+    "w": "carp",
+    "n": 8
+   },
+   {
+    "w": "perch",
+    "n": 10
+   }
+  ],
+  "words_to_know": [
+   {
+    "w": "lighted",
+    "n": 42
+   },
+   {
+    "w": "cheerfully",
+    "n": 15
+   },
+   {
+    "w": "rotunda",
+    "n": 13
+   },
+   {
+    "w": "wheelhouse",
+    "n": 12
+   },
+   {
+    "w": "tenderness",
+    "n": 12
+   },
+   {
+    "w": "undressed",
+    "n": 11
+   },
+   {
+    "w": "telephoned",
+    "n": 10
+   },
+   {
+    "w": "sobbed",
+    "n": 10
+   },
+   {
+    "w": "perch",
+    "n": 10
+   },
+   {
+    "w": "maids",
+    "n": 10
+   },
+   {
+    "w": "landlady",
+    "n": 10
+   },
+   {
+    "w": "rooming",
+    "n": 9
+   },
+   {
+    "w": "lilac",
+    "n": 9
+   },
+   {
+    "w": "begat",
+    "n": 9
+   },
+   {
+    "w": "lawns",
+    "n": 8
+   },
+   {
+    "w": "hurried",
+    "n": 8
+   },
+   {
+    "w": "exclaimed",
+    "n": 8
+   },
+   {
+    "w": "sighed",
+    "n": 7
+   },
+   {
+    "w": "sallow",
+    "n": 7
+   },
+   {
+    "w": "lectern",
+    "n": 7
+   },
+   {
+    "w": "yearning",
+    "n": 6
+   },
+   {
+    "w": "vases",
+    "n": 6
+   },
+   {
+    "w": "strangeness",
+    "n": 6
+   },
+   {
+    "w": "skiff",
+    "n": 6
+   },
+   {
+    "w": "shone",
+    "n": 6
+   },
+   {
+    "w": "sainted",
+    "n": 6
+   },
+   {
+    "w": "roared",
+    "n": 6
+   },
+   {
+    "w": "refreshed",
+    "n": 6
+   },
+   {
+    "w": "neckties",
+    "n": 6
+   },
+   {
+    "w": "mingled",
+    "n": 6
+   }
+  ]
+ },
+ "arc": {
+  "points": [
+   0.677,
+   0.591,
+   0.485,
+   0.351,
+   0.251,
+   0.164,
+   -0.167,
+   -0.471,
+   -0.794,
+   -1.189,
+   -1.529,
+   -1.775,
+   -1.892,
+   -2.055,
+   -2.132,
+   -2.048,
+   -1.983,
+   -1.972,
+   -1.844,
+   -1.531,
+   -1.263,
+   -1.132,
+   -0.933,
+   -0.75,
+   -0.665,
+   -0.511,
+   -0.281,
+   -0.104,
+   -0.15,
+   -0.185,
+   -0.087,
+   -0.036,
+   -0.039,
+   0.094,
+   0.153,
+   0.185,
+   0.304,
+   0.519,
+   0.657,
+   0.724,
+   0.775,
+   0.835,
+   0.831,
+   0.805,
+   0.791,
+   0.61,
+   0.381,
+   0.193,
+   -0.026,
+   -0.16,
+   -0.281,
+   -0.552,
+   -0.77,
+   -1.066,
+   -1.21,
+   -1.271,
+   -1.248,
+   -1.228,
+   -1.307,
+   -1.315,
+   -1.094,
+   -0.835,
+   -0.457,
+   -0.167,
+   0.023,
+   0.177,
+   0.413,
+   0.724,
+   1.007,
+   1.178,
+   1.326,
+   1.35,
+   1.418,
+   1.52,
+   1.56,
+   1.522,
+   1.479,
+   1.382,
+   1.331,
+   1.206,
+   1.219,
+   1.199,
+   1.19,
+   1.211,
+   1.222,
+   1.189,
+   1.129,
+   1.029,
+   0.979,
+   0.831,
+   0.663,
+   0.501,
+   0.289,
+   0.136,
+   0.038,
+   0.02,
+   -0.026,
+   -0.086,
+   -0.118,
+   -0.102
+  ],
+  "chapter_marks": [],
+  "method": "VADER word sentiment on each page's word counts (no text), 100 equal slices, smoothed, z-scored"
+ },
+ "cast": {
+  "nodes": [
+   {
+    "id": "Moses",
+    "mentions": 369,
+    "first_chapter": 1,
+    "by_chapter": [
+     13,
+     32,
+     32,
+     18,
+     31,
+     13,
+     67,
+     40,
+     54,
+     69
+    ]
+   },
+   {
+    "id": "Coverly",
+    "mentions": 314,
+    "first_chapter": 1,
+    "by_chapter": [
+     10,
+     20,
+     25,
+     35,
+     35,
+     36,
+     17,
+     54,
+     66,
+     16
+    ]
+   },
+   {
+    "id": "Leander",
+    "mentions": 261,
+    "first_chapter": 1,
+    "by_chapter": [
+     22,
+     26,
+     64,
+     6,
+     14,
+     57,
+     51,
+     5,
+     4,
+     12
+    ]
+   },
+   {
+    "id": "Honora",
+    "mentions": 156,
+    "first_chapter": 1,
+    "by_chapter": [
+     6,
+     61,
+     46,
+     3,
+     2,
+     7,
+     18,
+     0,
+     3,
+     10
+    ]
+   },
+   {
+    "id": "Wapshot",
+    "mentions": 130,
+    "first_chapter": 1,
+    "by_chapter": [
+     29,
+     33,
+     14,
+     17,
+     9,
+     11,
+     6,
+     5,
+     4,
+     2
+    ]
+   },
+   {
+    "id": "Melissa",
+    "mentions": 116,
+    "first_chapter": 7,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     11,
+     24,
+     52,
+     29
+    ]
+   },
+   {
+    "id": "Betsey",
+    "mentions": 107,
+    "first_chapter": 5,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     0,
+     1,
+     14,
+     1,
+     75,
+     10,
+     6
+    ]
+   },
+   {
+    "id": "Justina",
+    "mentions": 102,
+    "first_chapter": 2,
+    "by_chapter": [
+     0,
+     1,
+     1,
+     1,
+     0,
+     0,
+     13,
+     30,
+     28,
+     28
+    ]
+   },
+   {
+    "id": "Botolphs",
+    "mentions": 91,
+    "first_chapter": 1,
+    "by_chapter": [
+     21,
+     14,
+     4,
+     16,
+     12,
+     5,
+     8,
+     7,
+     3,
+     1
+    ]
+   },
+   {
+    "id": "Sarah",
+    "mentions": 74,
+    "first_chapter": 1,
+    "by_chapter": [
+     4,
+     8,
+     24,
+     13,
+     6,
+     4,
+     6,
+     4,
+     0,
+     5
+    ]
+   },
+   {
+    "id": "Rosalie",
+    "mentions": 58,
+    "first_chapter": 1,
+    "by_chapter": [
+     10,
+     16,
+     19,
+     11,
+     1,
+     0,
+     0,
+     0,
+     0,
+     1
+    ]
+   },
+   {
+    "id": "Badger",
+    "mentions": 49,
+    "first_chapter": 8,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     1,
+     0,
+     48
+    ]
+   }
+  ],
+  "edges": [
+   {
+    "a": "Melissa",
+    "b": "Moses",
+    "w": 45
+   },
+   {
+    "a": "Coverly",
+    "b": "Leander",
+    "w": 38
+   },
+   {
+    "a": "Justina",
+    "b": "Moses",
+    "w": 36
+   },
+   {
+    "a": "Leander",
+    "b": "Moses",
+    "w": 35
+   },
+   {
+    "a": "Coverly",
+    "b": "Moses",
+    "w": 34
+   },
+   {
+    "a": "Honora",
+    "b": "Leander",
+    "w": 33
+   },
+   {
+    "a": "Botolphs",
+    "b": "Leander",
+    "w": 31
+   },
+   {
+    "a": "Leander",
+    "b": "Sarah",
+    "w": 29
+   },
+   {
+    "a": "Betsey",
+    "b": "Coverly",
+    "w": 29
+   },
+   {
+    "a": "Justina",
+    "b": "Melissa",
+    "w": 28
+   },
+   {
+    "a": "Coverly",
+    "b": "Honora",
+    "w": 27
+   },
+   {
+    "a": "Leander",
+    "b": "Wapshot",
+    "w": 26
+   },
+   {
+    "a": "Botolphs",
+    "b": "Moses",
+    "w": 23
+   },
+   {
+    "a": "Botolphs",
+    "b": "Coverly",
+    "w": 23
+   },
+   {
+    "a": "Botolphs",
+    "b": "Wapshot",
+    "w": 22
+   },
+   {
+    "a": "Honora",
+    "b": "Moses",
+    "w": 22
+   },
+   {
+    "a": "Botolphs",
+    "b": "Honora",
+    "w": 21
+   },
+   {
+    "a": "Coverly",
+    "b": "Wapshot",
+    "w": 20
+   },
+   {
+    "a": "Honora",
+    "b": "Wapshot",
+    "w": 20
+   },
+   {
+    "a": "Moses",
+    "b": "Sarah",
+    "w": 18
+   },
+   {
+    "a": "Coverly",
+    "b": "Sarah",
+    "w": 17
+   },
+   {
+    "a": "Botolphs",
+    "b": "Sarah",
+    "w": 15
+   },
+   {
+    "a": "Honora",
+    "b": "Sarah",
+    "w": 15
+   },
+   {
+    "a": "Moses",
+    "b": "Wapshot",
+    "w": 14
+   },
+   {
+    "a": "Moses",
+    "b": "Rosalie",
+    "w": 10
+   },
+   {
+    "a": "Badger",
+    "b": "Justina",
+    "w": 10
+   },
+   {
+    "a": "Rosalie",
+    "b": "Wapshot",
+    "w": 9
+   },
+   {
+    "a": "Badger",
+    "b": "Moses",
+    "w": 9
+   },
+   {
+    "a": "Badger",
+    "b": "Melissa",
+    "w": 9
+   },
+   {
+    "a": "Sarah",
+    "b": "Wapshot",
+    "w": 8
+   },
+   {
+    "a": "Honora",
+    "b": "Rosalie",
+    "w": 8
+   },
+   {
+    "a": "Justina",
+    "b": "Wapshot",
+    "w": 7
+   },
+   {
+    "a": "Botolphs",
+    "b": "Justina",
+    "w": 7
+   },
+   {
+    "a": "Coverly",
+    "b": "Rosalie",
+    "w": 7
+   },
+   {
+    "a": "Betsey",
+    "b": "Botolphs",
+    "w": 7
+   },
+   {
+    "a": "Betsey",
+    "b": "Leander",
+    "w": 7
+   },
+   {
+    "a": "Betsey",
+    "b": "Honora",
+    "w": 7
+   },
+   {
+    "a": "Coverly",
+    "b": "Melissa",
+    "w": 7
+   },
+   {
+    "a": "Honora",
+    "b": "Justina",
+    "w": 6
+   },
+   {
+    "a": "Rosalie",
+    "b": "Sarah",
+    "w": 6
+   },
+   {
+    "a": "Leander",
+    "b": "Rosalie",
+    "w": 6
+   },
+   {
+    "a": "Betsey",
+    "b": "Moses",
+    "w": 6
+   },
+   {
+    "a": "Botolphs",
+    "b": "Melissa",
+    "w": 6
+   },
+   {
+    "a": "Botolphs",
+    "b": "Rosalie",
+    "w": 5
+   },
+   {
+    "a": "Justina",
+    "b": "Leander",
+    "w": 5
+   },
+   {
+    "a": "Betsey",
+    "b": "Sarah",
+    "w": 5
+   },
+   {
+    "a": "Leander",
+    "b": "Melissa",
+    "w": 5
+   },
+   {
+    "a": "Coverly",
+    "b": "Justina",
+    "w": 4
+   },
+   {
+    "a": "Melissa",
+    "b": "Wapshot",
+    "w": 4
+   },
+   {
+    "a": "Justina",
+    "b": "Sarah",
+    "w": 3
+   },
+   {
+    "a": "Honora",
+    "b": "Melissa",
+    "w": 3
+   },
+   {
+    "a": "Betsey",
+    "b": "Wapshot",
+    "w": 3
+   },
+   {
+    "a": "Betsey",
+    "b": "Melissa",
+    "w": 3
+   }
+  ],
+  "slices": 10,
+  "method": "The most-named proper nouns in HathiTrust's per-page word counts (can include places). Two are linked when named on the same page 3+ times. Columns are tenths of the book."
+ }
+}

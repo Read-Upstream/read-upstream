@@ -1,0 +1,891 @@
+{
+ "slug": "loving",
+ "source": {
+  "name": "HathiTrust",
+  "id": "mdp.39015000531056",
+  "title": "Loving.",
+  "url": "https://babel.hathitrust.org/cgi/pt?id=mdp.39015000531056",
+  "edition": "1945"
+ },
+ "method": "word-counts",
+ "auto": true,
+ "role": "page",
+ "label": null,
+ "words": 72260,
+ "sentences": 7130,
+ "pages": 246,
+ "hours_silent": 4.8,
+ "hours_aloud": 8.0,
+ "difficulty": {
+  "fk_grade": 3.0,
+  "words_per_sentence": 10.1,
+  "median_sentence": null,
+  "long_sentence_share": null,
+  "syllables_per_word": 1.24
+ },
+ "dialogue_share": null,
+ "generated": "2026-12-10",
+ "vocabulary": {
+  "unique_words": 5395,
+  "ttr_1000": 0.396,
+  "rare_share": 0.0268,
+  "distinctive": [
+   {
+    "w": "lampman",
+    "n": 13
+   },
+   {
+    "w": "thith",
+    "n": 8
+   },
+   {
+    "w": "dovecote",
+    "n": 9
+   },
+   {
+    "w": "murmured",
+    "n": 27
+   },
+   {
+    "w": "scullery",
+    "n": 10
+   },
+   {
+    "w": "peacocks",
+    "n": 31
+   },
+   {
+    "w": "inquired",
+    "n": 49
+   },
+   {
+    "w": "larder",
+    "n": 16
+   },
+   {
+    "w": "muttered",
+    "n": 21
+   },
+   {
+    "w": "exclaimed",
+    "n": 27
+   },
+   {
+    "w": "shrieks",
+    "n": 9
+   },
+   {
+    "w": "nanny",
+    "n": 60
+   },
+   {
+    "w": "moaned",
+    "n": 9
+   },
+   {
+    "w": "pantry",
+    "n": 24
+   },
+   {
+    "w": "remarked",
+    "n": 46
+   },
+   {
+    "w": "trifle",
+    "n": 10
+   },
+   {
+    "w": "giggled",
+    "n": 9
+   },
+   {
+    "w": "echoed",
+    "n": 28
+   },
+   {
+    "w": "doves",
+    "n": 14
+   },
+   {
+    "w": "giggling",
+    "n": 13
+   },
+   {
+    "w": "peacock",
+    "n": 20
+   },
+   {
+    "w": "replied",
+    "n": 129
+   },
+   {
+    "w": "giggle",
+    "n": 15
+   },
+   {
+    "w": "handkerchief",
+    "n": 10
+   }
+  ],
+  "words_to_know": [
+   {
+    "w": "inquired",
+    "n": 49
+   },
+   {
+    "w": "peacocks",
+    "n": 31
+   },
+   {
+    "w": "murmured",
+    "n": 27
+   },
+   {
+    "w": "exclaimed",
+    "n": 27
+   },
+   {
+    "w": "pantry",
+    "n": 24
+   },
+   {
+    "w": "muttered",
+    "n": 21
+   },
+   {
+    "w": "larder",
+    "n": 16
+   },
+   {
+    "w": "doves",
+    "n": 14
+   },
+   {
+    "w": "giggling",
+    "n": 13
+   },
+   {
+    "w": "trifle",
+    "n": 10
+   },
+   {
+    "w": "scullery",
+    "n": 10
+   },
+   {
+    "w": "handkerchief",
+    "n": 10
+   },
+   {
+    "w": "shrieks",
+    "n": 9
+   },
+   {
+    "w": "moaned",
+    "n": 9
+   },
+   {
+    "w": "giggled",
+    "n": 9
+   },
+   {
+    "w": "makin",
+    "n": 8
+   },
+   {
+    "w": "wailed",
+    "n": 7
+   },
+   {
+    "w": "shrieked",
+    "n": 7
+   },
+   {
+    "w": "shriek",
+    "n": 7
+   },
+   {
+    "w": "oblige",
+    "n": 7
+   },
+   {
+    "w": "draught",
+    "n": 7
+   },
+   {
+    "w": "decanter",
+    "n": 7
+   },
+   {
+    "w": "winked",
+    "n": 6
+   },
+   {
+    "w": "tradesmen",
+    "n": 6
+   },
+   {
+    "w": "tellin",
+    "n": 6
+   },
+   {
+    "w": "reckons",
+    "n": 6
+   },
+   {
+    "w": "notebooks",
+    "n": 6
+   },
+   {
+    "w": "mislaid",
+    "n": 6
+   },
+   {
+    "w": "glanced",
+    "n": 6
+   },
+   {
+    "w": "detestable",
+    "n": 6
+   }
+  ]
+ },
+ "arc": {
+  "points": [
+   -1.19,
+   -1.015,
+   -0.969,
+   -0.969,
+   -0.994,
+   -0.994,
+   -0.718,
+   -0.417,
+   -0.23,
+   -0.098,
+   -0.081,
+   -0.053,
+   0.027,
+   0.14,
+   0.092,
+   -0.139,
+   -0.423,
+   -0.641,
+   -0.799,
+   -0.943,
+   -0.925,
+   -0.9,
+   -0.868,
+   -0.659,
+   -0.41,
+   -0.194,
+   -0.066,
+   0.055,
+   0.226,
+   0.249,
+   0.224,
+   0.187,
+   0.044,
+   -0.181,
+   -0.391,
+   -0.517,
+   -0.724,
+   -0.922,
+   -1.077,
+   -1.348,
+   -1.616,
+   -1.79,
+   -1.818,
+   -1.748,
+   -1.673,
+   -1.515,
+   -1.421,
+   -1.266,
+   -0.865,
+   -0.502,
+   -0.338,
+   -0.246,
+   -0.195,
+   -0.145,
+   -0.028,
+   0.153,
+   0.182,
+   0.103,
+   0.061,
+   0.304,
+   0.554,
+   0.639,
+   0.729,
+   0.687,
+   0.583,
+   0.568,
+   0.572,
+   0.544,
+   0.304,
+   0.047,
+   -0.004,
+   -0.076,
+   -0.105,
+   -0.052,
+   0.098,
+   0.239,
+   0.492,
+   0.844,
+   1.24,
+   1.58,
+   1.904,
+   2.241,
+   2.481,
+   2.544,
+   2.579,
+   2.501,
+   2.352,
+   2.078,
+   1.787,
+   1.483,
+   1.128,
+   0.817,
+   0.577,
+   0.331,
+   0.074,
+   -0.129,
+   -0.198,
+   -0.286,
+   -0.366,
+   -0.406
+  ],
+  "chapter_marks": [],
+  "method": "VADER word sentiment on each page's word counts (no text), 100 equal slices, smoothed, z-scored"
+ },
+ "cast": {
+  "nodes": [
+   {
+    "id": "Edith",
+    "mentions": 474,
+    "first_chapter": 1,
+    "by_chapter": [
+     18,
+     55,
+     31,
+     74,
+     51,
+     47,
+     74,
+     35,
+     51,
+     38
+    ]
+   },
+   {
+    "id": "Raunce",
+    "mentions": 381,
+    "first_chapter": 1,
+    "by_chapter": [
+     50,
+     24,
+     37,
+     34,
+     56,
+     9,
+     64,
+     50,
+     20,
+     37
+    ]
+   },
+   {
+    "id": "Kate",
+    "mentions": 291,
+    "first_chapter": 1,
+    "by_chapter": [
+     23,
+     42,
+     36,
+     54,
+     27,
+     27,
+     23,
+     7,
+     37,
+     15
+    ]
+   },
+   {
+    "id": "Burch",
+    "mentions": 214,
+    "first_chapter": 1,
+    "by_chapter": [
+     33,
+     31,
+     21,
+     32,
+     30,
+     34,
+     21,
+     7,
+     1,
+     4
+    ]
+   },
+   {
+    "id": "Albert",
+    "mentions": 192,
+    "first_chapter": 1,
+    "by_chapter": [
+     7,
+     5,
+     36,
+     5,
+     20,
+     23,
+     41,
+     34,
+     7,
+     14
+    ]
+   },
+   {
+    "id": "Charley",
+    "mentions": 176,
+    "first_chapter": 1,
+    "by_chapter": [
+     14,
+     21,
+     11,
+     13,
+     18,
+     12,
+     31,
+     10,
+     15,
+     31
+    ]
+   },
+   {
+    "id": "Tennant",
+    "mentions": 133,
+    "first_chapter": 1,
+    "by_chapter": [
+     9,
+     12,
+     3,
+     12,
+     3,
+     6,
+     16,
+     34,
+     29,
+     9
+    ]
+   },
+   {
+    "id": "Welch",
+    "mentions": 127,
+    "first_chapter": 1,
+    "by_chapter": [
+     8,
+     20,
+     24,
+     8,
+     17,
+     7,
+     3,
+     31,
+     2,
+     7
+    ]
+   },
+   {
+    "id": "Jack",
+    "mentions": 106,
+    "first_chapter": 1,
+    "by_chapter": [
+     7,
+     13,
+     2,
+     22,
+     7,
+     6,
+     1,
+     8,
+     34,
+     6
+    ]
+   },
+   {
+    "id": "Swift",
+    "mentions": 68,
+    "first_chapter": 2,
+    "by_chapter": [
+     0,
+     5,
+     11,
+     13,
+     2,
+     28,
+     0,
+     1,
+     4,
+     4
+    ]
+   },
+   {
+    "id": "Eldon",
+    "mentions": 50,
+    "first_chapter": 1,
+    "by_chapter": [
+     19,
+     17,
+     2,
+     1,
+     2,
+     6,
+     0,
+     1,
+     1,
+     1
+    ]
+   },
+   {
+    "id": "Moira",
+    "mentions": 48,
+    "first_chapter": 2,
+    "by_chapter": [
+     0,
+     1,
+     11,
+     1,
+     7,
+     2,
+     11,
+     14,
+     0,
+     1
+    ]
+   }
+  ],
+  "edges": [
+   {
+    "a": "Edith",
+    "b": "Raunce",
+    "w": 109
+   },
+   {
+    "a": "Edith",
+    "b": "Kate",
+    "w": 91
+   },
+   {
+    "a": "Charley",
+    "b": "Raunce",
+    "w": 83
+   },
+   {
+    "a": "Charley",
+    "b": "Edith",
+    "w": 77
+   },
+   {
+    "a": "Albert",
+    "b": "Raunce",
+    "w": 74
+   },
+   {
+    "a": "Albert",
+    "b": "Edith",
+    "w": 74
+   },
+   {
+    "a": "Kate",
+    "b": "Raunce",
+    "w": 66
+   },
+   {
+    "a": "Burch",
+    "b": "Raunce",
+    "w": 56
+   },
+   {
+    "a": "Raunce",
+    "b": "Tennant",
+    "w": 54
+   },
+   {
+    "a": "Burch",
+    "b": "Edith",
+    "w": 54
+   },
+   {
+    "a": "Charley",
+    "b": "Kate",
+    "w": 51
+   },
+   {
+    "a": "Raunce",
+    "b": "Welch",
+    "w": 49
+   },
+   {
+    "a": "Edith",
+    "b": "Welch",
+    "w": 48
+   },
+   {
+    "a": "Burch",
+    "b": "Kate",
+    "w": 46
+   },
+   {
+    "a": "Albert",
+    "b": "Kate",
+    "w": 46
+   },
+   {
+    "a": "Edith",
+    "b": "Tennant",
+    "w": 45
+   },
+   {
+    "a": "Albert",
+    "b": "Welch",
+    "w": 42
+   },
+   {
+    "a": "Albert",
+    "b": "Charley",
+    "w": 41
+   },
+   {
+    "a": "Albert",
+    "b": "Tennant",
+    "w": 39
+   },
+   {
+    "a": "Kate",
+    "b": "Welch",
+    "w": 37
+   },
+   {
+    "a": "Charley",
+    "b": "Tennant",
+    "w": 36
+   },
+   {
+    "a": "Burch",
+    "b": "Charley",
+    "w": 35
+   },
+   {
+    "a": "Albert",
+    "b": "Burch",
+    "w": 35
+   },
+   {
+    "a": "Jack",
+    "b": "Raunce",
+    "w": 35
+   },
+   {
+    "a": "Charley",
+    "b": "Welch",
+    "w": 32
+   },
+   {
+    "a": "Burch",
+    "b": "Welch",
+    "w": 31
+   },
+   {
+    "a": "Jack",
+    "b": "Tennant",
+    "w": 31
+   },
+   {
+    "a": "Edith",
+    "b": "Jack",
+    "w": 27
+   },
+   {
+    "a": "Eldon",
+    "b": "Raunce",
+    "w": 24
+   },
+   {
+    "a": "Kate",
+    "b": "Tennant",
+    "w": 24
+   },
+   {
+    "a": "Edith",
+    "b": "Swift",
+    "w": 24
+   },
+   {
+    "a": "Burch",
+    "b": "Swift",
+    "w": 24
+   },
+   {
+    "a": "Tennant",
+    "b": "Welch",
+    "w": 23
+   },
+   {
+    "a": "Charley",
+    "b": "Eldon",
+    "w": 22
+   },
+   {
+    "a": "Edith",
+    "b": "Moira",
+    "w": 20
+   },
+   {
+    "a": "Albert",
+    "b": "Moira",
+    "w": 20
+   },
+   {
+    "a": "Burch",
+    "b": "Tennant",
+    "w": 19
+   },
+   {
+    "a": "Jack",
+    "b": "Kate",
+    "w": 19
+   },
+   {
+    "a": "Burch",
+    "b": "Jack",
+    "w": 19
+   },
+   {
+    "a": "Charley",
+    "b": "Jack",
+    "w": 19
+   },
+   {
+    "a": "Burch",
+    "b": "Eldon",
+    "w": 18
+   },
+   {
+    "a": "Raunce",
+    "b": "Swift",
+    "w": 18
+   },
+   {
+    "a": "Moira",
+    "b": "Raunce",
+    "w": 16
+   },
+   {
+    "a": "Kate",
+    "b": "Swift",
+    "w": 16
+   },
+   {
+    "a": "Albert",
+    "b": "Swift",
+    "w": 15
+   },
+   {
+    "a": "Albert",
+    "b": "Jack",
+    "w": 14
+   },
+   {
+    "a": "Jack",
+    "b": "Swift",
+    "w": 14
+   },
+   {
+    "a": "Jack",
+    "b": "Welch",
+    "w": 13
+   },
+   {
+    "a": "Swift",
+    "b": "Welch",
+    "w": 13
+   },
+   {
+    "a": "Eldon",
+    "b": "Tennant",
+    "w": 11
+   },
+   {
+    "a": "Edith",
+    "b": "Eldon",
+    "w": 10
+   },
+   {
+    "a": "Moira",
+    "b": "Welch",
+    "w": 9
+   },
+   {
+    "a": "Charley",
+    "b": "Swift",
+    "w": 9
+   },
+   {
+    "a": "Eldon",
+    "b": "Kate",
+    "w": 8
+   },
+   {
+    "a": "Swift",
+    "b": "Tennant",
+    "w": 8
+   },
+   {
+    "a": "Moira",
+    "b": "Tennant",
+    "w": 8
+   },
+   {
+    "a": "Albert",
+    "b": "Eldon",
+    "w": 7
+   },
+   {
+    "a": "Kate",
+    "b": "Moira",
+    "w": 7
+   },
+   {
+    "a": "Eldon",
+    "b": "Jack",
+    "w": 6
+   },
+   {
+    "a": "Moira",
+    "b": "Swift",
+    "w": 6
+   },
+   {
+    "a": "Charley",
+    "b": "Moira",
+    "w": 6
+   },
+   {
+    "a": "Eldon",
+    "b": "Welch",
+    "w": 5
+   },
+   {
+    "a": "Eldon",
+    "b": "Swift",
+    "w": 5
+   },
+   {
+    "a": "Jack",
+    "b": "Moira",
+    "w": 4
+   }
+  ],
+  "slices": 10,
+  "method": "The most-named proper nouns in HathiTrust's per-page word counts (can include places). Two are linked when named on the same page 3+ times. Columns are tenths of the book."
+ }
+}

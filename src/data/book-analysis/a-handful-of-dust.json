@@ -1,0 +1,846 @@
+{
+ "slug": "a-handful-of-dust",
+ "source": {
+  "name": "HathiTrust",
+  "id": "mdp.39015008335583",
+  "title": "A handful of dust.",
+  "url": "https://babel.hathitrust.org/cgi/pt?id=mdp.39015008335583",
+  "edition": "1948"
+ },
+ "method": "word-counts",
+ "auto": true,
+ "role": "page",
+ "label": null,
+ "words": 70060,
+ "sentences": 6372,
+ "pages": 240,
+ "hours_silent": 4.7,
+ "hours_aloud": 7.8,
+ "difficulty": {
+  "fk_grade": 4.3,
+  "words_per_sentence": 11.0,
+  "median_sentence": null,
+  "long_sentence_share": null,
+  "syllables_per_word": 1.32
+ },
+ "dialogue_share": null,
+ "generated": "2026-12-10",
+ "vocabulary": {
+  "unique_words": 6667,
+  "ttr_1000": 0.421,
+  "rare_share": 0.0285,
+  "distinctive": [
+   {
+    "w": "farine",
+    "n": 11
+   },
+   {
+    "w": "wies",
+    "n": 11
+   },
+   {
+    "w": "daresay",
+    "n": 13
+   },
+   {
+    "w": "ladyship",
+    "n": 10
+   },
+   {
+    "w": "hammocks",
+    "n": 11
+   },
+   {
+    "w": "undergrowth",
+    "n": 8
+   },
+   {
+    "w": "hammock",
+    "n": 22
+   },
+   {
+    "w": "thatch",
+    "n": 8
+   },
+   {
+    "w": "nanny",
+    "n": 40
+   },
+   {
+    "w": "morrow",
+    "n": 26
+   },
+   {
+    "w": "luncheon",
+    "n": 19
+   },
+   {
+    "w": "sundown",
+    "n": 8
+   },
+   {
+    "w": "breakfasts",
+    "n": 8
+   },
+   {
+    "w": "hounds",
+    "n": 13
+   },
+   {
+    "w": "canoes",
+    "n": 8
+   },
+   {
+    "w": "bathe",
+    "n": 11
+   },
+   {
+    "w": "shillings",
+    "n": 9
+   },
+   {
+    "w": "scarcely",
+    "n": 12
+   },
+   {
+    "w": "mummy",
+    "n": 17
+   },
+   {
+    "w": "canoe",
+    "n": 14
+   },
+   {
+    "w": "rang",
+    "n": 23
+   },
+   {
+    "w": "lousy",
+    "n": 8
+   },
+   {
+    "w": "downstairs",
+    "n": 20
+   },
+   {
+    "w": "darling",
+    "n": 42
+   }
+  ],
+  "words_to_know": [
+   {
+    "w": "hammock",
+    "n": 22
+   },
+   {
+    "w": "hounds",
+    "n": 13
+   },
+   {
+    "w": "daresay",
+    "n": 13
+   },
+   {
+    "w": "hammocks",
+    "n": 11
+   },
+   {
+    "w": "bathe",
+    "n": 11
+   },
+   {
+    "w": "ladyship",
+    "n": 10
+   },
+   {
+    "w": "shillings",
+    "n": 9
+   },
+   {
+    "w": "undergrowth",
+    "n": 8
+   },
+   {
+    "w": "thatch",
+    "n": 8
+   },
+   {
+    "w": "sundown",
+    "n": 8
+   },
+   {
+    "w": "canoes",
+    "n": 8
+   },
+   {
+    "w": "breakfasts",
+    "n": 8
+   },
+   {
+    "w": "trotted",
+    "n": 7
+   },
+   {
+    "w": "plating",
+    "n": 7
+   },
+   {
+    "w": "chromium",
+    "n": 7
+   },
+   {
+    "w": "cassava",
+    "n": 7
+   },
+   {
+    "w": "handkerchief",
+    "n": 6
+   },
+   {
+    "w": "genial",
+    "n": 6
+   },
+   {
+    "w": "footman",
+    "n": 6
+   },
+   {
+    "w": "dined",
+    "n": 6
+   },
+   {
+    "w": "battlements",
+    "n": 6
+   },
+   {
+    "w": "awoke",
+    "n": 6
+   },
+   {
+    "w": "astride",
+    "n": 6
+   },
+   {
+    "w": "tapestry",
+    "n": 5
+   },
+   {
+    "w": "rations",
+    "n": 5
+   },
+   {
+    "w": "purser",
+    "n": 5
+   },
+   {
+    "w": "leant",
+    "n": 5
+   },
+   {
+    "w": "chucked",
+    "n": 5
+   },
+   {
+    "w": "calabash",
+    "n": 5
+   },
+   {
+    "w": "beagles",
+    "n": 5
+   }
+  ]
+ },
+ "arc": {
+  "points": [
+   0.885,
+   0.852,
+   0.821,
+   0.84,
+   0.839,
+   0.757,
+   0.733,
+   0.792,
+   0.885,
+   1.069,
+   1.24,
+   1.41,
+   1.51,
+   1.684,
+   1.791,
+   1.878,
+   1.912,
+   1.895,
+   1.764,
+   1.595,
+   1.406,
+   1.215,
+   0.914,
+   0.715,
+   0.477,
+   0.208,
+   -0.021,
+   -0.184,
+   -0.28,
+   -0.337,
+   -0.348,
+   -0.291,
+   -0.214,
+   -0.033,
+   0.147,
+   0.271,
+   0.347,
+   0.24,
+   0.098,
+   -0.054,
+   -0.242,
+   -0.514,
+   -0.859,
+   -1.16,
+   -1.403,
+   -1.55,
+   -1.491,
+   -1.4,
+   -1.284,
+   -1.165,
+   -0.96,
+   -0.763,
+   -0.491,
+   -0.219,
+   -0.015,
+   0.134,
+   0.277,
+   0.401,
+   0.575,
+   0.712,
+   0.844,
+   0.83,
+   0.838,
+   0.801,
+   0.793,
+   0.813,
+   0.762,
+   0.639,
+   0.492,
+   0.349,
+   0.242,
+   0.083,
+   0.007,
+   -0.19,
+   -0.448,
+   -0.652,
+   -0.817,
+   -0.97,
+   -1.108,
+   -1.177,
+   -1.283,
+   -1.449,
+   -1.558,
+   -1.634,
+   -1.674,
+   -1.722,
+   -1.73,
+   -1.687,
+   -1.684,
+   -1.618,
+   -1.455,
+   -1.213,
+   -0.961,
+   -0.717,
+   -0.416,
+   -0.163,
+   -0.04,
+   0.115,
+   0.301,
+   0.447
+  ],
+  "chapter_marks": [],
+  "method": "VADER word sentiment on each page's word counts (no text), 100 equal slices, smoothed, z-scored"
+ },
+ "cast": {
+  "nodes": [
+   {
+    "id": "Tony",
+    "mentions": 492,
+    "first_chapter": 1,
+    "by_chapter": [
+     27,
+     42,
+     49,
+     58,
+     46,
+     63,
+     61,
+     54,
+     40,
+     52
+    ]
+   },
+   {
+    "id": "Brenda",
+    "mentions": 340,
+    "first_chapter": 1,
+    "by_chapter": [
+     30,
+     42,
+     60,
+     51,
+     33,
+     50,
+     33,
+     13,
+     18,
+     10
+    ]
+   },
+   {
+    "id": "Beaver",
+    "mentions": 196,
+    "first_chapter": 1,
+    "by_chapter": [
+     45,
+     55,
+     31,
+     7,
+     8,
+     17,
+     9,
+     7,
+     4,
+     13
+    ]
+   },
+   {
+    "id": "John",
+    "mentions": 134,
+    "first_chapter": 1,
+    "by_chapter": [
+     31,
+     13,
+     7,
+     29,
+     29,
+     11,
+     2,
+     4,
+     1,
+     7
+    ]
+   },
+   {
+    "id": "Jock",
+    "mentions": 127,
+    "first_chapter": 1,
+    "by_chapter": [
+     9,
+     1,
+     23,
+     13,
+     42,
+     32,
+     1,
+     4,
+     1,
+     1
+    ]
+   },
+   {
+    "id": "Messinger",
+    "mentions": 114,
+    "first_chapter": 7,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     9,
+     42,
+     57,
+     6
+    ]
+   },
+   {
+    "id": "Hetton",
+    "mentions": 67,
+    "first_chapter": 1,
+    "by_chapter": [
+     6,
+     3,
+     10,
+     5,
+     7,
+     12,
+     9,
+     4,
+     2,
+     9
+    ]
+   },
+   {
+    "id": "Ben",
+    "mentions": 63,
+    "first_chapter": 1,
+    "by_chapter": [
+     24,
+     5,
+     1,
+     7,
+     20,
+     4,
+     0,
+     0,
+     0,
+     2
+    ]
+   },
+   {
+    "id": "Polly",
+    "mentions": 57,
+    "first_chapter": 1,
+    "by_chapter": [
+     1,
+     10,
+     9,
+     19,
+     4,
+     5,
+     1,
+     2,
+     1,
+     5
+    ]
+   },
+   {
+    "id": "London",
+    "mentions": 48,
+    "first_chapter": 1,
+    "by_chapter": [
+     2,
+     10,
+     10,
+     6,
+     5,
+     2,
+     5,
+     4,
+     2,
+     2
+    ]
+   },
+   {
+    "id": "Marjorie",
+    "mentions": 47,
+    "first_chapter": 2,
+    "by_chapter": [
+     0,
+     17,
+     10,
+     2,
+     7,
+     3,
+     5,
+     1,
+     2,
+     0
+    ]
+   },
+   {
+    "id": "Milly",
+    "mentions": 45,
+    "first_chapter": 3,
+    "by_chapter": [
+     0,
+     0,
+     4,
+     5,
+     0,
+     20,
+     15,
+     0,
+     0,
+     1
+    ]
+   }
+  ],
+  "edges": [
+   {
+    "a": "Brenda",
+    "b": "Tony",
+    "w": 106
+   },
+   {
+    "a": "Beaver",
+    "b": "Brenda",
+    "w": 71
+   },
+   {
+    "a": "Beaver",
+    "b": "Tony",
+    "w": 59
+   },
+   {
+    "a": "John",
+    "b": "Tony",
+    "w": 55
+   },
+   {
+    "a": "Brenda",
+    "b": "John",
+    "w": 52
+   },
+   {
+    "a": "Jock",
+    "b": "Tony",
+    "w": 50
+   },
+   {
+    "a": "Hetton",
+    "b": "Tony",
+    "w": 45
+   },
+   {
+    "a": "Brenda",
+    "b": "Jock",
+    "w": 45
+   },
+   {
+    "a": "Messinger",
+    "b": "Tony",
+    "w": 45
+   },
+   {
+    "a": "Brenda",
+    "b": "Polly",
+    "w": 38
+   },
+   {
+    "a": "Brenda",
+    "b": "Hetton",
+    "w": 37
+   },
+   {
+    "a": "Brenda",
+    "b": "London",
+    "w": 33
+   },
+   {
+    "a": "London",
+    "b": "Tony",
+    "w": 31
+   },
+   {
+    "a": "Beaver",
+    "b": "Polly",
+    "w": 28
+   },
+   {
+    "a": "Brenda",
+    "b": "Marjorie",
+    "w": 28
+   },
+   {
+    "a": "Beaver",
+    "b": "John",
+    "w": 27
+   },
+   {
+    "a": "Jock",
+    "b": "John",
+    "w": 27
+   },
+   {
+    "a": "Beaver",
+    "b": "Hetton",
+    "w": 26
+   },
+   {
+    "a": "Polly",
+    "b": "Tony",
+    "w": 24
+   },
+   {
+    "a": "Beaver",
+    "b": "Marjorie",
+    "w": 23
+   },
+   {
+    "a": "Hetton",
+    "b": "John",
+    "w": 22
+   },
+   {
+    "a": "Beaver",
+    "b": "Jock",
+    "w": 22
+   },
+   {
+    "a": "Ben",
+    "b": "John",
+    "w": 22
+   },
+   {
+    "a": "Beaver",
+    "b": "London",
+    "w": 22
+   },
+   {
+    "a": "Marjorie",
+    "b": "Tony",
+    "w": 22
+   },
+   {
+    "a": "Ben",
+    "b": "Tony",
+    "w": 19
+   },
+   {
+    "a": "John",
+    "b": "Polly",
+    "w": 19
+   },
+   {
+    "a": "Milly",
+    "b": "Tony",
+    "w": 18
+   },
+   {
+    "a": "Hetton",
+    "b": "Jock",
+    "w": 17
+   },
+   {
+    "a": "John",
+    "b": "London",
+    "w": 16
+   },
+   {
+    "a": "Ben",
+    "b": "Brenda",
+    "w": 15
+   },
+   {
+    "a": "Hetton",
+    "b": "Polly",
+    "w": 14
+   },
+   {
+    "a": "Brenda",
+    "b": "Messinger",
+    "w": 14
+   },
+   {
+    "a": "London",
+    "b": "Polly",
+    "w": 12
+   },
+   {
+    "a": "Hetton",
+    "b": "Marjorie",
+    "w": 11
+   },
+   {
+    "a": "Marjorie",
+    "b": "Polly",
+    "w": 11
+   },
+   {
+    "a": "Jock",
+    "b": "Polly",
+    "w": 11
+   },
+   {
+    "a": "Hetton",
+    "b": "London",
+    "w": 10
+   },
+   {
+    "a": "London",
+    "b": "Marjorie",
+    "w": 10
+   },
+   {
+    "a": "Ben",
+    "b": "Jock",
+    "w": 10
+   },
+   {
+    "a": "Jock",
+    "b": "London",
+    "w": 9
+   },
+   {
+    "a": "Jock",
+    "b": "Marjorie",
+    "w": 9
+   },
+   {
+    "a": "John",
+    "b": "Marjorie",
+    "w": 8
+   },
+   {
+    "a": "Jock",
+    "b": "Milly",
+    "w": 8
+   },
+   {
+    "a": "Beaver",
+    "b": "Messinger",
+    "w": 8
+   },
+   {
+    "a": "Ben",
+    "b": "Hetton",
+    "w": 6
+   },
+   {
+    "a": "Hetton",
+    "b": "Messinger",
+    "w": 6
+   },
+   {
+    "a": "Beaver",
+    "b": "Ben",
+    "w": 5
+   },
+   {
+    "a": "Brenda",
+    "b": "Milly",
+    "w": 5
+   },
+   {
+    "a": "John",
+    "b": "Messinger",
+    "w": 4
+   },
+   {
+    "a": "London",
+    "b": "Messinger",
+    "w": 4
+   },
+   {
+    "a": "Jock",
+    "b": "Messinger",
+    "w": 4
+   },
+   {
+    "a": "Messinger",
+    "b": "Polly",
+    "w": 4
+   },
+   {
+    "a": "Ben",
+    "b": "Polly",
+    "w": 3
+   },
+   {
+    "a": "Ben",
+    "b": "Marjorie",
+    "w": 3
+   }
+  ],
+  "slices": 10,
+  "method": "The most-named proper nouns in HathiTrust's per-page word counts (can include places). Two are linked when named on the same page 3+ times. Columns are tenths of the book."
+ }
+}

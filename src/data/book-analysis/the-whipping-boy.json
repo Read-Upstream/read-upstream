@@ -1,0 +1,544 @@
+{
+ "slug": "the-whipping-boy",
+ "source": {
+  "name": "HathiTrust",
+  "id": "pst.000058486122",
+  "title": "The whipping boy /",
+  "url": "https://babel.hathitrust.org/cgi/pt?id=pst.000058486122",
+  "edition": "1986"
+ },
+ "method": "word-counts",
+ "auto": true,
+ "role": "page",
+ "label": null,
+ "words": 14459,
+ "sentences": 1852,
+ "pages": 95,
+ "hours_silent": 1.0,
+ "hours_aloud": 1.6,
+ "difficulty": {
+  "fk_grade": 2.5,
+  "words_per_sentence": 7.8,
+  "median_sentence": null,
+  "long_sentence_share": null,
+  "syllables_per_word": 1.28
+ },
+ "dialogue_share": null,
+ "generated": "2026-12-10",
+ "vocabulary": {
+  "unique_words": 2654,
+  "ttr_1000": 0.43,
+  "rare_share": 0.0663,
+  "distinctive": [
+   {
+    "w": "whipping",
+    "n": 46
+   },
+   {
+    "w": "exclaimed",
+    "n": 9
+   },
+   {
+    "w": "sewers",
+    "n": 12
+   },
+   {
+    "w": "embankment",
+    "n": 8
+   },
+   {
+    "w": "outlaw",
+    "n": 18
+   },
+   {
+    "w": "prince",
+    "n": 267
+   },
+   {
+    "w": "sewer",
+    "n": 17
+   },
+   {
+    "w": "whispered",
+    "n": 10
+   },
+   {
+    "w": "kettle",
+    "n": 8
+   },
+   {
+    "w": "catcher",
+    "n": 8
+   },
+   {
+    "w": "lantern",
+    "n": 9
+   },
+   {
+    "w": "saddle",
+    "n": 8
+   },
+   {
+    "w": "snapped",
+    "n": 9
+   },
+   {
+    "w": "reckon",
+    "n": 8
+   },
+   {
+    "w": "rats",
+    "n": 15
+   },
+   {
+    "w": "hairy",
+    "n": 8
+   },
+   {
+    "w": "candle",
+    "n": 9
+   },
+   {
+    "w": "garlic",
+    "n": 9
+   },
+   {
+    "w": "whip",
+    "n": 10
+   },
+   {
+    "w": "potatoes",
+    "n": 12
+   },
+   {
+    "w": "straw",
+    "n": 9
+   },
+   {
+    "w": "castle",
+    "n": 24
+   },
+   {
+    "w": "basket",
+    "n": 8
+   },
+   {
+    "w": "replied",
+    "n": 12
+   }
+  ],
+  "words_to_know": [
+   {
+    "w": "sewers",
+    "n": 12
+   },
+   {
+    "w": "exclaimed",
+    "n": 9
+   },
+   {
+    "w": "embankment",
+    "n": 8
+   },
+   {
+    "w": "muttered",
+    "n": 7
+   },
+   {
+    "w": "birdcage",
+    "n": 7
+   },
+   {
+    "w": "bellowed",
+    "n": 7
+   },
+   {
+    "w": "gazed",
+    "n": 6
+   },
+   {
+    "w": "yanked",
+    "n": 5
+   },
+   {
+    "w": "scoffed",
+    "n": 5
+   },
+   {
+    "w": "outlaws",
+    "n": 5
+   },
+   {
+    "w": "highwaymen",
+    "n": 5
+   },
+   {
+    "w": "whacks",
+    "n": 4
+   },
+   {
+    "w": "smelly",
+    "n": 4
+   },
+   {
+    "w": "rascal",
+    "n": 4
+   },
+   {
+    "w": "quill",
+    "n": 4
+   },
+   {
+    "w": "princely",
+    "n": 4
+   },
+   {
+    "w": "merest",
+    "n": 4
+   },
+   {
+    "w": "leaped",
+    "n": 4
+   },
+   {
+    "w": "gallows",
+    "n": 4
+   },
+   {
+    "w": "wicker",
+    "n": 3
+   },
+   {
+    "w": "trifle",
+    "n": 3
+   },
+   {
+    "w": "thrash",
+    "n": 3
+   },
+   {
+    "w": "straightened",
+    "n": 3
+   },
+   {
+    "w": "snort",
+    "n": 3
+   },
+   {
+    "w": "roared",
+    "n": 3
+   },
+   {
+    "w": "reckoned",
+    "n": 3
+   },
+   {
+    "w": "pheasant",
+    "n": 3
+   },
+   {
+    "w": "moldy",
+    "n": 3
+   },
+   {
+    "w": "lurched",
+    "n": 3
+   },
+   {
+    "w": "highwayman",
+    "n": 3
+   }
+  ]
+ },
+ "arc": {
+  "points": [
+   -2.147,
+   -1.882,
+   -1.669,
+   -1.408,
+   -1.124,
+   -0.778,
+   -0.41,
+   -0.196,
+   0.152,
+   0.404,
+   0.663,
+   0.931,
+   1.0,
+   0.912,
+   1.03,
+   1.066,
+   1.166,
+   1.203,
+   1.26,
+   1.047,
+   0.748,
+   0.632,
+   0.585,
+   0.431,
+   0.25,
+   -0.078,
+   -0.425,
+   -0.785,
+   -1.025,
+   -1.142,
+   -1.395,
+   -1.687,
+   -1.96,
+   -2.08,
+   -1.953,
+   -1.815,
+   -1.708,
+   -1.49,
+   -1.364,
+   -1.218,
+   -0.905,
+   -0.618,
+   -0.499,
+   -0.558,
+   -0.531,
+   -0.402,
+   -0.316,
+   -0.11,
+   0.096,
+   0.088,
+   0.048,
+   0.05,
+   0.1,
+   0.051,
+   0.039,
+   -0.101,
+   -0.326,
+   -0.332,
+   -0.23,
+   0.077,
+   0.437,
+   0.924,
+   1.386,
+   1.598,
+   1.863,
+   1.987,
+   1.826,
+   1.577,
+   1.136,
+   0.676,
+   0.153,
+   -0.341,
+   -0.601,
+   -0.824,
+   -0.909,
+   -0.795,
+   -0.533,
+   -0.439,
+   -0.362,
+   -0.454,
+   -0.415,
+   -0.379,
+   -0.269,
+   -0.018,
+   0.092,
+   0.016,
+   0.23,
+   0.483,
+   0.886,
+   1.138,
+   1.25,
+   1.296,
+   1.118,
+   0.94,
+   1.057,
+   1.128,
+   1.072,
+   0.965,
+   0.873,
+   0.871
+  ],
+  "chapter_marks": [],
+  "method": "VADER word sentiment on each page's word counts (no text), 100 equal slices, smoothed, z-scored"
+ },
+ "cast": {
+  "nodes": [
+   {
+    "id": "Jemmy",
+    "mentions": 275,
+    "first_chapter": 1,
+    "by_chapter": [
+     21,
+     20,
+     25,
+     19,
+     35,
+     36,
+     32,
+     33,
+     29,
+     25
+    ]
+   },
+   {
+    "id": "Billy",
+    "mentions": 82,
+    "first_chapter": 2,
+    "by_chapter": [
+     0,
+     23,
+     18,
+     14,
+     0,
+     9,
+     5,
+     4,
+     6,
+     3
+    ]
+   },
+   {
+    "id": "Cutwater",
+    "mentions": 77,
+    "first_chapter": 2,
+    "by_chapter": [
+     0,
+     19,
+     12,
+     12,
+     9,
+     5,
+     5,
+     1,
+     11,
+     3
+    ]
+   },
+   {
+    "id": "Brat",
+    "mentions": 69,
+    "first_chapter": 1,
+    "by_chapter": [
+     5,
+     6,
+     10,
+     10,
+     6,
+     8,
+     6,
+     3,
+     3,
+     12
+    ]
+   },
+   {
+    "id": "Betsy",
+    "mentions": 19,
+    "first_chapter": 5,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     0,
+     2,
+     0,
+     7,
+     5,
+     0,
+     5
+    ]
+   },
+   {
+    "id": "Petunia",
+    "mentions": 16,
+    "first_chapter": 5,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     0,
+     5,
+     0,
+     7,
+     3,
+     0,
+     1
+    ]
+   }
+  ],
+  "edges": [
+   {
+    "a": "Brat",
+    "b": "Jemmy",
+    "w": 45
+   },
+   {
+    "a": "Billy",
+    "b": "Jemmy",
+    "w": 40
+   },
+   {
+    "a": "Cutwater",
+    "b": "Jemmy",
+    "w": 38
+   },
+   {
+    "a": "Billy",
+    "b": "Cutwater",
+    "w": 36
+   },
+   {
+    "a": "Brat",
+    "b": "Cutwater",
+    "w": 27
+   },
+   {
+    "a": "Billy",
+    "b": "Brat",
+    "w": 26
+   },
+   {
+    "a": "Betsy",
+    "b": "Jemmy",
+    "w": 11
+   },
+   {
+    "a": "Jemmy",
+    "b": "Petunia",
+    "w": 9
+   },
+   {
+    "a": "Betsy",
+    "b": "Petunia",
+    "w": 8
+   },
+   {
+    "a": "Betsy",
+    "b": "Brat",
+    "w": 6
+   },
+   {
+    "a": "Brat",
+    "b": "Petunia",
+    "w": 5
+   },
+   {
+    "a": "Betsy",
+    "b": "Billy",
+    "w": 4
+   },
+   {
+    "a": "Billy",
+    "b": "Petunia",
+    "w": 4
+   },
+   {
+    "a": "Betsy",
+    "b": "Cutwater",
+    "w": 3
+   },
+   {
+    "a": "Cutwater",
+    "b": "Petunia",
+    "w": 3
+   }
+  ],
+  "slices": 10,
+  "method": "The most-named proper nouns in HathiTrust's per-page word counts (can include places). Two are linked when named on the same page 3+ times. Columns are tenths of the book."
+ }
+}

@@ -1,0 +1,741 @@
+{
+ "slug": "dog-soldiers",
+ "source": {
+  "name": "HathiTrust",
+  "id": "mdp.39015066049332",
+  "title": "Dog soldiers, : a novel.",
+  "url": "https://babel.hathitrust.org/cgi/pt?id=mdp.39015066049332",
+  "edition": "1974"
+ },
+ "method": "word-counts",
+ "auto": true,
+ "role": "page",
+ "label": null,
+ "words": 98712,
+ "sentences": 10582,
+ "pages": 348,
+ "hours_silent": 6.6,
+ "hours_aloud": 11.0,
+ "difficulty": {
+  "fk_grade": 3.4,
+  "words_per_sentence": 9.3,
+  "median_sentence": null,
+  "long_sentence_share": null,
+  "syllables_per_word": 1.3
+ },
+ "dialogue_share": null,
+ "generated": "2026-12-10",
+ "vocabulary": {
+  "unique_words": 8808,
+  "ttr_1000": 0.414,
+  "rare_share": 0.0337,
+  "distinctive": [
+   {
+    "w": "scag",
+    "n": 18
+   },
+   {
+    "w": "dilaudid",
+    "n": 20
+   },
+   {
+    "w": "wearily",
+    "n": 12
+   },
+   {
+    "w": "shivered",
+    "n": 10
+   },
+   {
+    "w": "shrugged",
+    "n": 36
+   },
+   {
+    "w": "megaphone",
+    "n": 10
+   },
+   {
+    "w": "briefcase",
+    "n": 20
+   },
+   {
+    "w": "nodded",
+    "n": 41
+   },
+   {
+    "w": "leaned",
+    "n": 38
+   },
+   {
+    "w": "slung",
+    "n": 9
+   },
+   {
+    "w": "knelt",
+    "n": 8
+   },
+   {
+    "w": "astonishment",
+    "n": 8
+   },
+   {
+    "w": "thoughtfully",
+    "n": 10
+   },
+   {
+    "w": "stared",
+    "n": 41
+   },
+   {
+    "w": "glanced",
+    "n": 15
+   },
+   {
+    "w": "eased",
+    "n": 18
+   },
+   {
+    "w": "bearded",
+    "n": 22
+   },
+   {
+    "w": "dope",
+    "n": 62
+   },
+   {
+    "w": "doorway",
+    "n": 25
+   },
+   {
+    "w": "sighed",
+    "n": 10
+   },
+   {
+    "w": "hippies",
+    "n": 8
+   },
+   {
+    "w": "darkened",
+    "n": 9
+   },
+   {
+    "w": "beside",
+    "n": 99
+   },
+   {
+    "w": "loader",
+    "n": 8
+   }
+  ],
+  "words_to_know": [
+   {
+    "w": "briefcase",
+    "n": 20
+   },
+   {
+    "w": "eased",
+    "n": 18
+   },
+   {
+    "w": "glanced",
+    "n": 15
+   },
+   {
+    "w": "wearily",
+    "n": 12
+   },
+   {
+    "w": "thoughtfully",
+    "n": 10
+   },
+   {
+    "w": "sighed",
+    "n": 10
+   },
+   {
+    "w": "shivered",
+    "n": 10
+   },
+   {
+    "w": "megaphone",
+    "n": 10
+   },
+   {
+    "w": "slung",
+    "n": 9
+   },
+   {
+    "w": "junkie",
+    "n": 9
+   },
+   {
+    "w": "darkened",
+    "n": 9
+   },
+   {
+    "w": "loader",
+    "n": 8
+   },
+   {
+    "w": "knelt",
+    "n": 8
+   },
+   {
+    "w": "hippies",
+    "n": 8
+   },
+   {
+    "w": "binoculars",
+    "n": 8
+   },
+   {
+    "w": "astonishment",
+    "n": 8
+   },
+   {
+    "w": "agreeable",
+    "n": 8
+   },
+   {
+    "w": "trembling",
+    "n": 7
+   },
+   {
+    "w": "sprawled",
+    "n": 7
+   },
+   {
+    "w": "sauntered",
+    "n": 7
+   },
+   {
+    "w": "forearm",
+    "n": 7
+   },
+   {
+    "w": "cocksucker",
+    "n": 7
+   },
+   {
+    "w": "clung",
+    "n": 7
+   },
+   {
+    "w": "clapped",
+    "n": 7
+   },
+   {
+    "w": "canteen",
+    "n": 7
+   },
+   {
+    "w": "termites",
+    "n": 6
+   },
+   {
+    "w": "stooped",
+    "n": 6
+   },
+   {
+    "w": "sniffed",
+    "n": 6
+   },
+   {
+    "w": "sappers",
+    "n": 6
+   },
+   {
+    "w": "lizards",
+    "n": 6
+   }
+  ]
+ },
+ "arc": {
+  "points": [
+   1.697,
+   1.644,
+   1.536,
+   1.396,
+   1.299,
+   1.153,
+   0.968,
+   0.76,
+   0.569,
+   0.408,
+   0.276,
+   0.217,
+   0.242,
+   0.289,
+   0.333,
+   0.373,
+   0.435,
+   0.465,
+   0.487,
+   0.465,
+   0.422,
+   0.302,
+   0.134,
+   -0.015,
+   -0.088,
+   -0.195,
+   -0.257,
+   -0.335,
+   -0.391,
+   -0.424,
+   -0.436,
+   -0.436,
+   -0.458,
+   -0.516,
+   -0.482,
+   -0.454,
+   -0.386,
+   -0.273,
+   -0.22,
+   -0.109,
+   -0.001,
+   0.132,
+   0.256,
+   0.337,
+   0.41,
+   0.456,
+   0.42,
+   0.479,
+   0.531,
+   0.631,
+   0.786,
+   0.884,
+   0.96,
+   1.047,
+   1.134,
+   1.323,
+   1.427,
+   1.516,
+   1.517,
+   1.42,
+   1.378,
+   1.325,
+   1.241,
+   1.108,
+   0.909,
+   0.722,
+   0.469,
+   0.273,
+   0.079,
+   -0.123,
+   -0.3,
+   -0.436,
+   -0.411,
+   -0.411,
+   -0.389,
+   -0.312,
+   -0.271,
+   -0.185,
+   -0.085,
+   -0.026,
+   -0.073,
+   -0.283,
+   -0.494,
+   -0.722,
+   -0.937,
+   -1.164,
+   -1.385,
+   -1.621,
+   -1.81,
+   -1.898,
+   -1.966,
+   -1.989,
+   -2.002,
+   -2.037,
+   -2.02,
+   -2.035,
+   -2.027,
+   -2.034,
+   -2.07,
+   -2.054
+  ],
+  "chapter_marks": [],
+  "method": "VADER word sentiment on each page's word counts (no text), 100 equal slices, smoothed, z-scored"
+ },
+ "cast": {
+  "nodes": [
+   {
+    "id": "Converse",
+    "mentions": 754,
+    "first_chapter": 1,
+    "by_chapter": [
+     143,
+     121,
+     11,
+     89,
+     78,
+     33,
+     84,
+     83,
+     81,
+     31
+    ]
+   },
+   {
+    "id": "Hicks",
+    "mentions": 549,
+    "first_chapter": 2,
+    "by_chapter": [
+     0,
+     43,
+     96,
+     68,
+     73,
+     88,
+     40,
+     9,
+     72,
+     60
+    ]
+   },
+   {
+    "id": "Marge",
+    "mentions": 430,
+    "first_chapter": 1,
+    "by_chapter": [
+     6,
+     48,
+     62,
+     48,
+     54,
+     62,
+     43,
+     12,
+     64,
+     31
+    ]
+   },
+   {
+    "id": "Danskin",
+    "mentions": 201,
+    "first_chapter": 5,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     0,
+     23,
+     0,
+     34,
+     109,
+     35,
+     0
+    ]
+   },
+   {
+    "id": "Eddie",
+    "mentions": 182,
+    "first_chapter": 4,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     4,
+     72,
+     106,
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "id": "Smitty",
+    "mentions": 167,
+    "first_chapter": 5,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     0,
+     19,
+     0,
+     49,
+     61,
+     38,
+     0
+    ]
+   },
+   {
+    "id": "Dieter",
+    "mentions": 167,
+    "first_chapter": 7,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     30,
+     30,
+     54,
+     53
+    ]
+   },
+   {
+    "id": "Antheil",
+    "mentions": 103,
+    "first_chapter": 4,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     4,
+     1,
+     6,
+     36,
+     26,
+     21,
+     9
+    ]
+   },
+   {
+    "id": "Janey",
+    "mentions": 66,
+    "first_chapter": 1,
+    "by_chapter": [
+     2,
+     0,
+     36,
+     12,
+     0,
+     6,
+     3,
+     0,
+     7,
+     0
+    ]
+   },
+   {
+    "id": "Elmer",
+    "mentions": 65,
+    "first_chapter": 1,
+    "by_chapter": [
+     6,
+     0,
+     6,
+     51,
+     1,
+     0,
+     1,
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "id": "Gerald",
+    "mentions": 47,
+    "first_chapter": 6,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     46,
+     1,
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "id": "Jill",
+    "mentions": 40,
+    "first_chapter": 1,
+    "by_chapter": [
+     27,
+     10,
+     0,
+     0,
+     0,
+     0,
+     0,
+     3,
+     0,
+     0
+    ]
+   }
+  ],
+  "edges": [
+   {
+    "a": "Hicks",
+    "b": "Marge",
+    "w": 90
+   },
+   {
+    "a": "Converse",
+    "b": "Danskin",
+    "w": 51
+   },
+   {
+    "a": "Converse",
+    "b": "Marge",
+    "w": 46
+   },
+   {
+    "a": "Converse",
+    "b": "Smitty",
+    "w": 44
+   },
+   {
+    "a": "Danskin",
+    "b": "Smitty",
+    "w": 43
+   },
+   {
+    "a": "Converse",
+    "b": "Hicks",
+    "w": 36
+   },
+   {
+    "a": "Antheil",
+    "b": "Converse",
+    "w": 33
+   },
+   {
+    "a": "Eddie",
+    "b": "Hicks",
+    "w": 31
+   },
+   {
+    "a": "Dieter",
+    "b": "Hicks",
+    "w": 31
+   },
+   {
+    "a": "Eddie",
+    "b": "Marge",
+    "w": 27
+   },
+   {
+    "a": "Dieter",
+    "b": "Marge",
+    "w": 27
+   },
+   {
+    "a": "Janey",
+    "b": "Marge",
+    "w": 24
+   },
+   {
+    "a": "Antheil",
+    "b": "Danskin",
+    "w": 20
+   },
+   {
+    "a": "Converse",
+    "b": "Janey",
+    "w": 17
+   },
+   {
+    "a": "Converse",
+    "b": "Elmer",
+    "w": 16
+   },
+   {
+    "a": "Antheil",
+    "b": "Smitty",
+    "w": 15
+   },
+   {
+    "a": "Converse",
+    "b": "Jill",
+    "w": 14
+   },
+   {
+    "a": "Gerald",
+    "b": "Hicks",
+    "w": 14
+   },
+   {
+    "a": "Hicks",
+    "b": "Janey",
+    "w": 12
+   },
+   {
+    "a": "Gerald",
+    "b": "Marge",
+    "w": 12
+   },
+   {
+    "a": "Eddie",
+    "b": "Gerald",
+    "w": 12
+   },
+   {
+    "a": "Elmer",
+    "b": "Marge",
+    "w": 10
+   },
+   {
+    "a": "Converse",
+    "b": "Dieter",
+    "w": 10
+   },
+   {
+    "a": "Antheil",
+    "b": "Marge",
+    "w": 7
+   },
+   {
+    "a": "Antheil",
+    "b": "Hicks",
+    "w": 7
+   },
+   {
+    "a": "Danskin",
+    "b": "Marge",
+    "w": 7
+   },
+   {
+    "a": "Danskin",
+    "b": "Hicks",
+    "w": 6
+   },
+   {
+    "a": "Marge",
+    "b": "Smitty",
+    "w": 6
+   },
+   {
+    "a": "Antheil",
+    "b": "Janey",
+    "w": 5
+   },
+   {
+    "a": "Danskin",
+    "b": "Dieter",
+    "w": 5
+   },
+   {
+    "a": "Hicks",
+    "b": "Smitty",
+    "w": 5
+   },
+   {
+    "a": "Dieter",
+    "b": "Smitty",
+    "w": 4
+   },
+   {
+    "a": "Danskin",
+    "b": "Janey",
+    "w": 3
+   },
+   {
+    "a": "Antheil",
+    "b": "Dieter",
+    "w": 3
+   }
+  ],
+  "slices": 10,
+  "method": "The most-named proper nouns in HathiTrust's per-page word counts (can include places). Two are linked when named on the same page 3+ times. Columns are tenths of the book."
+ }
+}

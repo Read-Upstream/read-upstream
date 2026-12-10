@@ -1,0 +1,746 @@
+{
+ "slug": "night-watch",
+ "source": {
+  "name": "HathiTrust",
+  "id": "mdp.39015066045579",
+  "title": "Night watch /",
+  "url": "https://babel.hathitrust.org/cgi/pt?id=mdp.39015066045579",
+  "edition": "2002"
+ },
+ "method": "word-counts",
+ "auto": true,
+ "role": "page",
+ "label": null,
+ "words": 115536,
+ "sentences": 11859,
+ "pages": 363,
+ "hours_silent": 7.7,
+ "hours_aloud": 12.8,
+ "difficulty": {
+  "fk_grade": 3.4,
+  "words_per_sentence": 9.7,
+  "median_sentence": null,
+  "long_sentence_share": null,
+  "syllables_per_word": 1.29
+ },
+ "dialogue_share": null,
+ "generated": "2026-12-10",
+ "vocabulary": {
+  "unique_words": 8462,
+  "ttr_1000": 0.417,
+  "rare_share": 0.0462,
+  "distinctive": [
+   {
+    "w": "botherer",
+    "n": 12
+   },
+   {
+    "w": "sarge",
+    "n": 273
+   },
+   {
+    "w": "shonky",
+    "n": 10
+   },
+   {
+    "w": "coppers",
+    "n": 37
+   },
+   {
+    "w": "barricade",
+    "n": 81
+   },
+   {
+    "w": "truncheon",
+    "n": 8
+   },
+   {
+    "w": "watchmen",
+    "n": 54
+   },
+   {
+    "w": "breastplate",
+    "n": 15
+   },
+   {
+    "w": "cobbles",
+    "n": 16
+   },
+   {
+    "w": "murmured",
+    "n": 13
+   },
+   {
+    "w": "saluted",
+    "n": 17
+   },
+   {
+    "w": "barricades",
+    "n": 32
+   },
+   {
+    "w": "crossbow",
+    "n": 32
+   },
+   {
+    "w": "growled",
+    "n": 11
+   },
+   {
+    "w": "muttered",
+    "n": 17
+   },
+   {
+    "w": "glanced",
+    "n": 37
+   },
+   {
+    "w": "lilac",
+    "n": 32
+   },
+   {
+    "w": "sighed",
+    "n": 31
+   },
+   {
+    "w": "grinned",
+    "n": 15
+   },
+   {
+    "w": "watchman",
+    "n": 19
+   },
+   {
+    "w": "sergeant",
+    "n": 233
+   },
+   {
+    "w": "mumbled",
+    "n": 9
+   },
+   {
+    "w": "sergeants",
+    "n": 12
+   },
+   {
+    "w": "megaphone",
+    "n": 9
+   }
+  ],
+  "words_to_know": [
+   {
+    "w": "sarge",
+    "n": 273
+   },
+   {
+    "w": "barricade",
+    "n": 81
+   },
+   {
+    "w": "watchmen",
+    "n": 54
+   },
+   {
+    "w": "glanced",
+    "n": 37
+   },
+   {
+    "w": "coppers",
+    "n": 37
+   },
+   {
+    "w": "lilac",
+    "n": 32
+   },
+   {
+    "w": "crossbow",
+    "n": 32
+   },
+   {
+    "w": "barricades",
+    "n": 32
+   },
+   {
+    "w": "sighed",
+    "n": 31
+   },
+   {
+    "w": "watchman",
+    "n": 19
+   },
+   {
+    "w": "grinning",
+    "n": 18
+   },
+   {
+    "w": "saluted",
+    "n": 17
+   },
+   {
+    "w": "muttered",
+    "n": 17
+   },
+   {
+    "w": "cobbles",
+    "n": 16
+   },
+   {
+    "w": "hesitated",
+    "n": 15
+   },
+   {
+    "w": "grinned",
+    "n": 15
+   },
+   {
+    "w": "breastplate",
+    "n": 15
+   },
+   {
+    "w": "lordship",
+    "n": 14
+   },
+   {
+    "w": "murmured",
+    "n": 13
+   },
+   {
+    "w": "sergeants",
+    "n": 12
+   },
+   {
+    "w": "strode",
+    "n": 11
+   },
+   {
+    "w": "growled",
+    "n": 11
+   },
+   {
+    "w": "dwarfs",
+    "n": 11
+   },
+   {
+    "w": "alleys",
+    "n": 11
+   },
+   {
+    "w": "puzzled",
+    "n": 10
+   },
+   {
+    "w": "hurried",
+    "n": 10
+   },
+   {
+    "w": "mumbled",
+    "n": 9
+   },
+   {
+    "w": "moustache",
+    "n": 9
+   },
+   {
+    "w": "megaphone",
+    "n": 9
+   },
+   {
+    "w": "ducked",
+    "n": 9
+   }
+  ]
+ },
+ "arc": {
+  "points": [
+   2.437,
+   2.237,
+   2.071,
+   1.938,
+   1.715,
+   1.351,
+   0.939,
+   0.647,
+   0.385,
+   0.28,
+   0.253,
+   0.241,
+   0.172,
+   0.35,
+   0.59,
+   0.913,
+   1.192,
+   1.457,
+   1.527,
+   1.565,
+   1.599,
+   1.735,
+   1.704,
+   1.618,
+   1.445,
+   1.228,
+   1.03,
+   0.904,
+   0.821,
+   0.731,
+   0.677,
+   0.659,
+   0.713,
+   0.693,
+   0.759,
+   0.749,
+   0.719,
+   0.53,
+   0.372,
+   0.044,
+   -0.265,
+   -0.67,
+   -0.917,
+   -1.176,
+   -1.31,
+   -1.34,
+   -1.206,
+   -1.097,
+   -0.796,
+   -0.603,
+   -0.409,
+   -0.202,
+   -0.049,
+   -0.065,
+   -0.132,
+   -0.223,
+   -0.399,
+   -0.695,
+   -0.82,
+   -0.816,
+   -0.915,
+   -1.043,
+   -1.044,
+   -0.989,
+   -0.941,
+   -0.733,
+   -0.489,
+   -0.371,
+   -0.339,
+   -0.253,
+   -0.017,
+   0.195,
+   0.183,
+   0.15,
+   0.051,
+   -0.057,
+   -0.109,
+   -0.151,
+   -0.243,
+   -0.449,
+   -0.582,
+   -0.491,
+   -0.404,
+   -0.353,
+   -0.395,
+   -0.494,
+   -0.674,
+   -0.753,
+   -0.808,
+   -0.998,
+   -1.246,
+   -1.488,
+   -1.664,
+   -1.708,
+   -1.616,
+   -1.4,
+   -1.388,
+   -1.376,
+   -1.267,
+   -1.133
+  ],
+  "chapter_marks": [],
+  "method": "VADER word sentiment on each page's word counts (no text), 100 equal slices, smoothed, z-scored"
+ },
+ "cast": {
+  "nodes": [
+   {
+    "id": "Vimes",
+    "mentions": 1403,
+    "first_chapter": 1,
+    "by_chapter": [
+     124,
+     163,
+     164,
+     159,
+     143,
+     153,
+     160,
+     87,
+     58,
+     192
+    ]
+   },
+   {
+    "id": "Carcer",
+    "mentions": 185,
+    "first_chapter": 1,
+    "by_chapter": [
+     38,
+     10,
+     2,
+     0,
+     35,
+     3,
+     2,
+     24,
+     1,
+     70
+    ]
+   },
+   {
+    "id": "Sam",
+    "mentions": 141,
+    "first_chapter": 1,
+    "by_chapter": [
+     8,
+     2,
+     22,
+     7,
+     34,
+     14,
+     20,
+     9,
+     11,
+     14
+    ]
+   },
+   {
+    "id": "Nobby",
+    "mentions": 114,
+    "first_chapter": 1,
+    "by_chapter": [
+     24,
+     1,
+     4,
+     34,
+     0,
+     9,
+     2,
+     31,
+     0,
+     9
+    ]
+   },
+   {
+    "id": "Reg",
+    "mentions": 91,
+    "first_chapter": 1,
+    "by_chapter": [
+     7,
+     0,
+     0,
+     0,
+     0,
+     0,
+     21,
+     16,
+     15,
+     32
+    ]
+   },
+   {
+    "id": "Fred",
+    "mentions": 87,
+    "first_chapter": 1,
+    "by_chapter": [
+     12,
+     0,
+     5,
+     1,
+     14,
+     9,
+     19,
+     20,
+     4,
+     3
+    ]
+   },
+   {
+    "id": "Snouty",
+    "mentions": 84,
+    "first_chapter": 2,
+    "by_chapter": [
+     0,
+     14,
+     26,
+     3,
+     8,
+     24,
+     3,
+     0,
+     2,
+     4
+    ]
+   },
+   {
+    "id": "Tilden",
+    "mentions": 61,
+    "first_chapter": 2,
+    "by_chapter": [
+     0,
+     9,
+     17,
+     23,
+     9,
+     1,
+     2,
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "id": "Winder",
+    "mentions": 57,
+    "first_chapter": 3,
+    "by_chapter": [
+     0,
+     0,
+     3,
+     7,
+     2,
+     7,
+     3,
+     2,
+     32,
+     1
+    ]
+   },
+   {
+    "id": "Ned",
+    "mentions": 56,
+    "first_chapter": 3,
+    "by_chapter": [
+     0,
+     0,
+     4,
+     5,
+     0,
+     31,
+     1,
+     0,
+     0,
+     15
+    ]
+   },
+   {
+    "id": "Rosie",
+    "mentions": 48,
+    "first_chapter": 2,
+    "by_chapter": [
+     0,
+     22,
+     10,
+     7,
+     0,
+     7,
+     0,
+     2,
+     0,
+     0
+    ]
+   },
+   {
+    "id": "Vetinari",
+    "mentions": 47,
+    "first_chapter": 1,
+    "by_chapter": [
+     10,
+     1,
+     1,
+     1,
+     3,
+     4,
+     5,
+     5,
+     2,
+     15
+    ]
+   }
+  ],
+  "edges": [
+   {
+    "a": "Sam",
+    "b": "Vimes",
+    "w": 80
+   },
+   {
+    "a": "Carcer",
+    "b": "Vimes",
+    "w": 55
+   },
+   {
+    "a": "Fred",
+    "b": "Vimes",
+    "w": 41
+   },
+   {
+    "a": "Snouty",
+    "b": "Vimes",
+    "w": 37
+   },
+   {
+    "a": "Nobby",
+    "b": "Vimes",
+    "w": 27
+   },
+   {
+    "a": "Vimes",
+    "b": "Winder",
+    "w": 27
+   },
+   {
+    "a": "Rosie",
+    "b": "Vimes",
+    "w": 26
+   },
+   {
+    "a": "Vetinari",
+    "b": "Vimes",
+    "w": 23
+   },
+   {
+    "a": "Tilden",
+    "b": "Vimes",
+    "w": 23
+   },
+   {
+    "a": "Reg",
+    "b": "Vimes",
+    "w": 21
+   },
+   {
+    "a": "Ned",
+    "b": "Vimes",
+    "w": 20
+   },
+   {
+    "a": "Fred",
+    "b": "Sam",
+    "w": 17
+   },
+   {
+    "a": "Carcer",
+    "b": "Sam",
+    "w": 16
+   },
+   {
+    "a": "Snouty",
+    "b": "Tilden",
+    "w": 11
+   },
+   {
+    "a": "Sam",
+    "b": "Snouty",
+    "w": 10
+   },
+   {
+    "a": "Fred",
+    "b": "Snouty",
+    "w": 9
+   },
+   {
+    "a": "Carcer",
+    "b": "Vetinari",
+    "w": 8
+   },
+   {
+    "a": "Carcer",
+    "b": "Nobby",
+    "w": 8
+   },
+   {
+    "a": "Nobby",
+    "b": "Reg",
+    "w": 6
+   },
+   {
+    "a": "Fred",
+    "b": "Nobby",
+    "w": 6
+   },
+   {
+    "a": "Nobby",
+    "b": "Snouty",
+    "w": 6
+   },
+   {
+    "a": "Carcer",
+    "b": "Fred",
+    "w": 6
+   },
+   {
+    "a": "Sam",
+    "b": "Winder",
+    "w": 6
+   },
+   {
+    "a": "Nobby",
+    "b": "Sam",
+    "w": 6
+   },
+   {
+    "a": "Sam",
+    "b": "Vetinari",
+    "w": 5
+   },
+   {
+    "a": "Vetinari",
+    "b": "Winder",
+    "w": 5
+   },
+   {
+    "a": "Reg",
+    "b": "Sam",
+    "w": 5
+   },
+   {
+    "a": "Carcer",
+    "b": "Reg",
+    "w": 5
+   },
+   {
+    "a": "Carcer",
+    "b": "Snouty",
+    "w": 4
+   },
+   {
+    "a": "Ned",
+    "b": "Sam",
+    "w": 4
+   },
+   {
+    "a": "Rosie",
+    "b": "Sam",
+    "w": 4
+   },
+   {
+    "a": "Carcer",
+    "b": "Ned",
+    "w": 4
+   },
+   {
+    "a": "Snouty",
+    "b": "Winder",
+    "w": 3
+   },
+   {
+    "a": "Rosie",
+    "b": "Winder",
+    "w": 3
+   },
+   {
+    "a": "Ned",
+    "b": "Reg",
+    "w": 3
+   }
+  ],
+  "slices": 10,
+  "method": "The most-named proper nouns in HathiTrust's per-page word counts (can include places). Two are linked when named on the same page 3+ times. Columns are tenths of the book."
+ }
+}

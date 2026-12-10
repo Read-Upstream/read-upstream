@@ -1,0 +1,901 @@
+{
+ "slug": "the-sot-weed-factor",
+ "source": {
+  "name": "HathiTrust",
+  "id": "uc1.32106006624362",
+  "title": "The Sot-weed factor /",
+  "url": "https://babel.hathitrust.org/cgi/pt?id=uc1.32106006624362",
+  "edition": "1965"
+ },
+ "method": "word-counts",
+ "auto": true,
+ "role": "page",
+ "label": null,
+ "words": 347310,
+ "sentences": 19458,
+ "pages": 797,
+ "hours_silent": 23.2,
+ "hours_aloud": 38.6,
+ "difficulty": {
+  "fk_grade": 7.6,
+  "words_per_sentence": 17.8,
+  "median_sentence": null,
+  "long_sentence_share": null,
+  "syllables_per_word": 1.38
+ },
+ "dialogue_share": null,
+ "generated": "2026-12-10",
+ "vocabulary": {
+  "unique_words": 19398,
+  "ttr_1000": 0.458,
+  "rare_share": 0.0642,
+  "distinctive": [
+   {
+    "w": "shallop",
+    "n": 52
+   },
+   {
+    "w": "twould",
+    "n": 89
+   },
+   {
+    "w": "haply",
+    "n": 118
+   },
+   {
+    "w": "smalle",
+    "n": 22
+   },
+   {
+    "w": "selfe",
+    "n": 63
+   },
+   {
+    "w": "twere",
+    "n": 109
+   },
+   {
+    "w": "corncrib",
+    "n": 15
+   },
+   {
+    "w": "belike",
+    "n": 67
+   },
+   {
+    "w": "againe",
+    "n": 18
+   },
+   {
+    "w": "prithee",
+    "n": 81
+   },
+   {
+    "w": "laureateship",
+    "n": 10
+   },
+   {
+    "w": "souldiers",
+    "n": 9
+   },
+   {
+    "w": "raillery",
+    "n": 10
+   },
+   {
+    "w": "periwig",
+    "n": 11
+   },
+   {
+    "w": "declar",
+    "n": 13
+   },
+   {
+    "w": "eate",
+    "n": 11
+   },
+   {
+    "w": "sawe",
+    "n": 9
+   },
+   {
+    "w": "privily",
+    "n": 15
+   },
+   {
+    "w": "companie",
+    "n": 27
+   },
+   {
+    "w": "harlotry",
+    "n": 11
+   },
+   {
+    "w": "straightway",
+    "n": 31
+   },
+   {
+    "w": "clucked",
+    "n": 11
+   },
+   {
+    "w": "sooth",
+    "n": 83
+   },
+   {
+    "w": "ratlines",
+    "n": 8
+   }
+  ],
+  "words_to_know": [
+   {
+    "w": "naught",
+    "n": 241
+   },
+   {
+    "w": "valet",
+    "n": 128
+   },
+   {
+    "w": "methinks",
+    "n": 124
+   },
+   {
+    "w": "twill",
+    "n": 119
+   },
+   {
+    "w": "sighed",
+    "n": 106
+   },
+   {
+    "w": "yonder",
+    "n": 103
+   },
+   {
+    "w": "inasmuch",
+    "n": 100
+   },
+   {
+    "w": "aught",
+    "n": 87
+   },
+   {
+    "w": "sooth",
+    "n": 83
+   },
+   {
+    "w": "wretch",
+    "n": 78
+   },
+   {
+    "w": "wight",
+    "n": 78
+   },
+   {
+    "w": "wondrous",
+    "n": 69
+   },
+   {
+    "w": "exclaimed",
+    "n": 61
+   },
+   {
+    "w": "hither",
+    "n": 52
+   },
+   {
+    "w": "breeches",
+    "n": 47
+   },
+   {
+    "w": "wench",
+    "n": 46
+   },
+   {
+    "w": "blushed",
+    "n": 45
+   },
+   {
+    "w": "sprang",
+    "n": 44
+   },
+   {
+    "w": "sloop",
+    "n": 41
+   },
+   {
+    "w": "sundry",
+    "n": 37
+   },
+   {
+    "w": "whereupon",
+    "n": 35
+   },
+   {
+    "w": "guineas",
+    "n": 34
+   },
+   {
+    "w": "frowned",
+    "n": 33
+   },
+   {
+    "w": "planter",
+    "n": 32
+   },
+   {
+    "w": "inquired",
+    "n": 31
+   },
+   {
+    "w": "indenture",
+    "n": 31
+   },
+   {
+    "w": "whence",
+    "n": 30
+   },
+   {
+    "w": "planters",
+    "n": 30
+   },
+   {
+    "w": "rascal",
+    "n": 29
+   },
+   {
+    "w": "doubtless",
+    "n": 29
+   }
+  ]
+ },
+ "arc": {
+  "points": [
+   2.041,
+   2.065,
+   2.071,
+   1.971,
+   1.882,
+   1.829,
+   1.778,
+   1.777,
+   1.704,
+   1.633,
+   1.488,
+   1.373,
+   1.413,
+   1.486,
+   1.456,
+   1.411,
+   1.275,
+   1.163,
+   0.987,
+   0.893,
+   0.764,
+   0.608,
+   0.379,
+   0.151,
+   -0.115,
+   -0.276,
+   -0.419,
+   -0.448,
+   -0.505,
+   -0.612,
+   -0.742,
+   -0.818,
+   -0.757,
+   -0.653,
+   -0.609,
+   -0.518,
+   -0.457,
+   -0.38,
+   -0.205,
+   -0.101,
+   0.031,
+   0.139,
+   0.317,
+   0.476,
+   0.573,
+   0.661,
+   0.686,
+   0.693,
+   0.733,
+   0.692,
+   0.555,
+   0.306,
+   0.05,
+   -0.198,
+   -0.424,
+   -0.505,
+   -0.612,
+   -0.692,
+   -0.741,
+   -0.786,
+   -0.84,
+   -0.798,
+   -0.807,
+   -0.885,
+   -1.134,
+   -1.304,
+   -1.497,
+   -1.661,
+   -1.774,
+   -1.784,
+   -1.89,
+   -1.856,
+   -1.756,
+   -1.522,
+   -1.382,
+   -1.186,
+   -0.971,
+   -0.736,
+   -0.557,
+   -0.292,
+   -0.109,
+   0.053,
+   0.101,
+   0.096,
+   0.053,
+   -0.021,
+   -0.093,
+   -0.139,
+   -0.244,
+   -0.371,
+   -0.501,
+   -0.532,
+   -0.462,
+   -0.357,
+   -0.217,
+   -0.191,
+   -0.181,
+   -0.153,
+   -0.072,
+   0.037
+  ],
+  "chapter_marks": [],
+  "method": "VADER word sentiment on each page's word counts (no text), 100 equal slices, smoothed, z-scored"
+ },
+ "cast": {
+  "nodes": [
+   {
+    "id": "Ebenezer",
+    "mentions": 2188,
+    "first_chapter": 1,
+    "by_chapter": [
+     284,
+     228,
+     210,
+     248,
+     222,
+     210,
+     202,
+     153,
+     224,
+     207
+    ]
+   },
+   {
+    "id": "Burlingame",
+    "mentions": 971,
+    "first_chapter": 1,
+    "by_chapter": [
+     98,
+     102,
+     97,
+     34,
+     186,
+     83,
+     98,
+     85,
+     58,
+     130
+    ]
+   },
+   {
+    "id": "Bertrand",
+    "mentions": 536,
+    "first_chapter": 1,
+    "by_chapter": [
+     31,
+     22,
+     94,
+     173,
+     26,
+     2,
+     85,
+     41,
+     10,
+     52
+    ]
+   },
+   {
+    "id": "McEvoy",
+    "mentions": 403,
+    "first_chapter": 1,
+    "by_chapter": [
+     42,
+     3,
+     4,
+     0,
+     1,
+     33,
+     39,
+     101,
+     116,
+     64
+    ]
+   },
+   {
+    "id": "Henry",
+    "mentions": 393,
+    "first_chapter": 1,
+    "by_chapter": [
+     39,
+     38,
+     30,
+     15,
+     56,
+     23,
+     27,
+     46,
+     46,
+     73
+    ]
+   },
+   {
+    "id": "Anna",
+    "mentions": 379,
+    "first_chapter": 1,
+    "by_chapter": [
+     69,
+     23,
+     13,
+     4,
+     7,
+     6,
+     50,
+     12,
+     89,
+     106
+    ]
+   },
+   {
+    "id": "Maryland",
+    "mentions": 357,
+    "first_chapter": 1,
+    "by_chapter": [
+     26,
+     100,
+     35,
+     35,
+     32,
+     23,
+     38,
+     13,
+     20,
+     35
+    ]
+   },
+   {
+    "id": "Cooke",
+    "mentions": 342,
+    "first_chapter": 1,
+    "by_chapter": [
+     41,
+     19,
+     34,
+     15,
+     17,
+     28,
+     41,
+     26,
+     28,
+     93
+    ]
+   },
+   {
+    "id": "Mary",
+    "mentions": 341,
+    "first_chapter": 1,
+    "by_chapter": [
+     6,
+     13,
+     11,
+     11,
+     14,
+     61,
+     27,
+     80,
+     104,
+     14
+    ]
+   },
+   {
+    "id": "Joan",
+    "mentions": 297,
+    "first_chapter": 1,
+    "by_chapter": [
+     84,
+     4,
+     3,
+     6,
+     37,
+     8,
+     63,
+     8,
+     27,
+     57
+    ]
+   },
+   {
+    "id": "Smith",
+    "mentions": 276,
+    "first_chapter": 1,
+    "by_chapter": [
+     3,
+     18,
+     4,
+     12,
+     57,
+     84,
+     39,
+     9,
+     6,
+     44
+    ]
+   },
+   {
+    "id": "Coode",
+    "mentions": 255,
+    "first_chapter": 2,
+    "by_chapter": [
+     0,
+     25,
+     80,
+     23,
+     33,
+     1,
+     44,
+     3,
+     11,
+     35
+    ]
+   }
+  ],
+  "edges": [
+   {
+    "a": "Burlingame",
+    "b": "Ebenezer",
+    "w": 313
+   },
+   {
+    "a": "Bertrand",
+    "b": "Ebenezer",
+    "w": 212
+   },
+   {
+    "a": "Ebenezer",
+    "b": "Maryland",
+    "w": 208
+   },
+   {
+    "a": "Ebenezer",
+    "b": "Henry",
+    "w": 201
+   },
+   {
+    "a": "Burlingame",
+    "b": "Henry",
+    "w": 189
+   },
+   {
+    "a": "Cooke",
+    "b": "Ebenezer",
+    "w": 188
+   },
+   {
+    "a": "Ebenezer",
+    "b": "McEvoy",
+    "w": 150
+   },
+   {
+    "a": "Anna",
+    "b": "Ebenezer",
+    "w": 148
+   },
+   {
+    "a": "Ebenezer",
+    "b": "Mary",
+    "w": 144
+   },
+   {
+    "a": "Ebenezer",
+    "b": "Joan",
+    "w": 120
+   },
+   {
+    "a": "Ebenezer",
+    "b": "Smith",
+    "w": 120
+   },
+   {
+    "a": "Anna",
+    "b": "Burlingame",
+    "w": 100
+   },
+   {
+    "a": "Burlingame",
+    "b": "Smith",
+    "w": 95
+   },
+   {
+    "a": "Coode",
+    "b": "Ebenezer",
+    "w": 93
+   },
+   {
+    "a": "Burlingame",
+    "b": "Maryland",
+    "w": 89
+   },
+   {
+    "a": "Burlingame",
+    "b": "Cooke",
+    "w": 85
+   },
+   {
+    "a": "Cooke",
+    "b": "Maryland",
+    "w": 81
+   },
+   {
+    "a": "Anna",
+    "b": "Henry",
+    "w": 73
+   },
+   {
+    "a": "Burlingame",
+    "b": "Coode",
+    "w": 73
+   },
+   {
+    "a": "Bertrand",
+    "b": "Burlingame",
+    "w": 68
+   },
+   {
+    "a": "Mary",
+    "b": "Maryland",
+    "w": 65
+   },
+   {
+    "a": "Bertrand",
+    "b": "Maryland",
+    "w": 65
+   },
+   {
+    "a": "Henry",
+    "b": "Smith",
+    "w": 60
+   },
+   {
+    "a": "Bertrand",
+    "b": "McEvoy",
+    "w": 60
+   },
+   {
+    "a": "Burlingame",
+    "b": "Mary",
+    "w": 59
+   },
+   {
+    "a": "Burlingame",
+    "b": "Joan",
+    "w": 57
+   },
+   {
+    "a": "Cooke",
+    "b": "McEvoy",
+    "w": 56
+   },
+   {
+    "a": "Coode",
+    "b": "Maryland",
+    "w": 56
+   },
+   {
+    "a": "Henry",
+    "b": "Maryland",
+    "w": 55
+   },
+   {
+    "a": "Anna",
+    "b": "Cooke",
+    "w": 54
+   },
+   {
+    "a": "Cooke",
+    "b": "Joan",
+    "w": 54
+   },
+   {
+    "a": "Cooke",
+    "b": "Henry",
+    "w": 52
+   },
+   {
+    "a": "Bertrand",
+    "b": "Cooke",
+    "w": 52
+   },
+   {
+    "a": "Mary",
+    "b": "McEvoy",
+    "w": 51
+   },
+   {
+    "a": "Joan",
+    "b": "McEvoy",
+    "w": 50
+   },
+   {
+    "a": "Cooke",
+    "b": "Smith",
+    "w": 50
+   },
+   {
+    "a": "Bertrand",
+    "b": "Henry",
+    "w": 48
+   },
+   {
+    "a": "Burlingame",
+    "b": "McEvoy",
+    "w": 47
+   },
+   {
+    "a": "Cooke",
+    "b": "Mary",
+    "w": 47
+   },
+   {
+    "a": "Coode",
+    "b": "Henry",
+    "w": 47
+   },
+   {
+    "a": "Henry",
+    "b": "Joan",
+    "w": 42
+   },
+   {
+    "a": "Anna",
+    "b": "Bertrand",
+    "w": 41
+   },
+   {
+    "a": "Bertrand",
+    "b": "Joan",
+    "w": 39
+   },
+   {
+    "a": "Maryland",
+    "b": "McEvoy",
+    "w": 37
+   },
+   {
+    "a": "Anna",
+    "b": "Joan",
+    "w": 37
+   },
+   {
+    "a": "Anna",
+    "b": "McEvoy",
+    "w": 37
+   },
+   {
+    "a": "Joan",
+    "b": "Maryland",
+    "w": 36
+   },
+   {
+    "a": "Anna",
+    "b": "Maryland",
+    "w": 36
+   },
+   {
+    "a": "Henry",
+    "b": "Mary",
+    "w": 34
+   },
+   {
+    "a": "Coode",
+    "b": "Mary",
+    "w": 34
+   },
+   {
+    "a": "Henry",
+    "b": "McEvoy",
+    "w": 34
+   },
+   {
+    "a": "Maryland",
+    "b": "Smith",
+    "w": 33
+   },
+   {
+    "a": "Anna",
+    "b": "Mary",
+    "w": 31
+   },
+   {
+    "a": "Coode",
+    "b": "Cooke",
+    "w": 28
+   },
+   {
+    "a": "Coode",
+    "b": "Smith",
+    "w": 28
+   },
+   {
+    "a": "Anna",
+    "b": "Smith",
+    "w": 27
+   },
+   {
+    "a": "Bertrand",
+    "b": "Mary",
+    "w": 27
+   },
+   {
+    "a": "Joan",
+    "b": "Smith",
+    "w": 26
+   },
+   {
+    "a": "Bertrand",
+    "b": "Coode",
+    "w": 25
+   },
+   {
+    "a": "Anna",
+    "b": "Coode",
+    "w": 21
+   },
+   {
+    "a": "Mary",
+    "b": "Smith",
+    "w": 20
+   },
+   {
+    "a": "Bertrand",
+    "b": "Smith",
+    "w": 20
+   },
+   {
+    "a": "McEvoy",
+    "b": "Smith",
+    "w": 19
+   },
+   {
+    "a": "Joan",
+    "b": "Mary",
+    "w": 18
+   },
+   {
+    "a": "Coode",
+    "b": "Joan",
+    "w": 11
+   },
+   {
+    "a": "Coode",
+    "b": "McEvoy",
+    "w": 8
+   }
+  ],
+  "slices": 10,
+  "method": "The most-named proper nouns in HathiTrust's per-page word counts (can include places). Two are linked when named on the same page 3+ times. Columns are tenths of the book."
+ }
+}

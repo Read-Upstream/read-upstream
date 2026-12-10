@@ -1,0 +1,259 @@
+{
+ "slug": "the-stinky-cheese-man-and-other-fairly-stupid-tales",
+ "source": {
+  "name": "HathiTrust",
+  "id": "mdp.49015001383174",
+  "title": "The Stinky Cheese Man and other fairly stupid tales /",
+  "url": "https://babel.hathitrust.org/cgi/pt?id=mdp.49015001383174",
+  "edition": "1992"
+ },
+ "method": "word-counts",
+ "auto": true,
+ "role": "page",
+ "label": null,
+ "words": 4205,
+ "sentences": 458,
+ "pages": 51,
+ "hours_silent": 0.3,
+ "hours_aloud": 0.5,
+ "difficulty": {
+  "fk_grade": 3.0,
+  "words_per_sentence": 9.2,
+  "median_sentence": null,
+  "long_sentence_share": null,
+  "syllables_per_word": 1.27
+ },
+ "dialogue_share": null,
+ "generated": "2026-12-10",
+ "vocabulary": {
+  "unique_words": 899,
+  "ttr_1000": 0.309,
+  "rare_share": 0.0338,
+  "distinctive": [
+   {
+    "w": "squeezed",
+    "n": 8
+   },
+   {
+    "w": "wheat",
+    "n": 15
+   },
+   {
+    "w": "frog",
+    "n": 11
+   },
+   {
+    "w": "tales",
+    "n": 8
+   },
+   {
+    "w": "ugly",
+    "n": 16
+   },
+   {
+    "w": "lazy",
+    "n": 9
+   },
+   {
+    "w": "cleared",
+    "n": 8
+   },
+   {
+    "w": "laughed",
+    "n": 8
+   },
+   {
+    "w": "throat",
+    "n": 9
+   },
+   {
+    "w": "falling",
+    "n": 13
+   },
+   {
+    "w": "laugh",
+    "n": 8
+   },
+   {
+    "w": "grew",
+    "n": 8
+   },
+   {
+    "w": "story",
+    "n": 46
+   },
+   {
+    "w": "kill",
+    "n": 17
+   },
+   {
+    "w": "stories",
+    "n": 9
+   },
+   {
+    "w": "page",
+    "n": 11
+   },
+   {
+    "w": "hair",
+    "n": 10
+   },
+   {
+    "w": "began",
+    "n": 9
+   },
+   {
+    "w": "tell",
+    "n": 23
+   },
+   {
+    "w": "little",
+    "n": 29
+   },
+   {
+    "w": "book",
+    "n": 9
+   },
+   {
+    "w": "girl",
+    "n": 8
+   },
+   {
+    "w": "thought",
+    "n": 10
+   },
+   {
+    "w": "help",
+    "n": 11
+   }
+  ],
+  "words_to_know": [
+   {
+    "w": "stepmother",
+    "n": 5
+   },
+   {
+    "w": "duckling",
+    "n": 5
+   },
+   {
+    "w": "stepsisters",
+    "n": 4
+   },
+   {
+    "w": "mattresses",
+    "n": 4
+   },
+   {
+    "w": "ducklings",
+    "n": 3
+   }
+  ]
+ },
+ "arc": {
+  "points": [
+   0.389,
+   0.366,
+   0.312,
+   0.271,
+   0.493,
+   0.585,
+   0.67,
+   0.75,
+   0.827,
+   0.947,
+   1.068,
+   1.217,
+   1.137,
+   0.804,
+   0.512,
+   0.349,
+   0.187,
+   0.025,
+   -0.143,
+   -0.422,
+   -0.701,
+   -0.671,
+   -0.656,
+   -0.562,
+   -0.728,
+   -0.821,
+   -0.913,
+   -1.016,
+   -0.9,
+   -0.621,
+   -0.27,
+   0.113,
+   0.301,
+   0.619,
+   0.79,
+   1.007,
+   1.225,
+   1.332,
+   1.059,
+   0.635,
+   0.036,
+   -0.174,
+   -0.412,
+   -0.577,
+   -0.835,
+   -1.093,
+   -1.35,
+   -1.334,
+   -1.317,
+   -0.983,
+   -0.842,
+   -0.645,
+   -0.501,
+   -0.311,
+   -0.12,
+   0.07,
+   0.205,
+   0.339,
+   0.314,
+   0.29,
+   0.237,
+   0.29,
+   0.343,
+   0.396,
+   0.449,
+   0.522,
+   0.595,
+   0.668,
+   0.741,
+   0.999,
+   1.205,
+   1.501,
+   1.602,
+   1.704,
+   1.617,
+   1.529,
+   1.442,
+   1.355,
+   0.71,
+   0.066,
+   -0.76,
+   -1.197,
+   -1.677,
+   -2.019,
+   -2.361,
+   -2.703,
+   -2.803,
+   -2.346,
+   -1.889,
+   -1.484,
+   -1.273,
+   -0.977,
+   -0.456,
+   0.081,
+   0.64,
+   0.551,
+   0.511,
+   0.458,
+   0.603,
+   0.805
+  ],
+  "chapter_marks": [],
+  "method": "VADER word sentiment on each page's word counts (no text), 100 equal slices, smoothed, z-scored"
+ }
+}

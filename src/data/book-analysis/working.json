@@ -1,0 +1,616 @@
+{
+ "slug": "working",
+ "source": {
+  "name": "HathiTrust",
+  "id": "wu.89033921628",
+  "title": "Working; people talk about what they do all day and how they feel about what they do",
+  "url": "https://babel.hathitrust.org/cgi/pt?id=wu.89033921628",
+  "edition": "1974"
+ },
+ "method": "word-counts",
+ "auto": true,
+ "role": "page",
+ "label": null,
+ "words": 312785,
+ "sentences": 30321,
+ "pages": 634,
+ "hours_silent": 20.9,
+ "hours_aloud": 34.8,
+ "difficulty": {
+  "fk_grade": 3.8,
+  "words_per_sentence": 10.3,
+  "median_sentence": null,
+  "long_sentence_share": null,
+  "syllables_per_word": 1.3
+ },
+ "dialogue_share": null,
+ "generated": "2026-12-10",
+ "vocabulary": {
+  "unique_words": 13493,
+  "ttr_1000": 0.378,
+  "rare_share": 0.0141,
+  "distinctive": [
+   {
+    "w": "skycap",
+    "n": 9
+   },
+   {
+    "w": "truckdriver",
+    "n": 18
+   },
+   {
+    "w": "cabdriver",
+    "n": 13
+   },
+   {
+    "w": "workingman",
+    "n": 13
+   },
+   {
+    "w": "foremen",
+    "n": 18
+   },
+   {
+    "w": "stewardesses",
+    "n": 17
+   },
+   {
+    "w": "steelworker",
+    "n": 8
+   },
+   {
+    "w": "newsboy",
+    "n": 9
+   },
+   {
+    "w": "stewardess",
+    "n": 25
+   },
+   {
+    "w": "haulers",
+    "n": 12
+   },
+   {
+    "w": "gravedigger",
+    "n": 10
+   },
+   {
+    "w": "layin",
+    "n": 10
+   },
+   {
+    "w": "washroom",
+    "n": 26
+   },
+   {
+    "w": "switchboard",
+    "n": 22
+   },
+   {
+    "w": "wintertime",
+    "n": 11
+   },
+   {
+    "w": "payin",
+    "n": 8
+   },
+   {
+    "w": "hauler",
+    "n": 9
+   },
+   {
+    "w": "outa",
+    "n": 8
+   },
+   {
+    "w": "idleness",
+    "n": 9
+   },
+   {
+    "w": "workin",
+    "n": 49
+   },
+   {
+    "w": "patrolman",
+    "n": 9
+   },
+   {
+    "w": "janitors",
+    "n": 10
+   },
+   {
+    "w": "janitor",
+    "n": 32
+   },
+   {
+    "w": "stockbroker",
+    "n": 11
+   }
+  ],
+  "words_to_know": [
+   {
+    "w": "workin",
+    "n": 49
+   },
+   {
+    "w": "makin",
+    "n": 33
+   },
+   {
+    "w": "janitor",
+    "n": 32
+   },
+   {
+    "w": "washroom",
+    "n": 26
+   },
+   {
+    "w": "stewardess",
+    "n": 25
+   },
+   {
+    "w": "fireman",
+    "n": 23
+   },
+   {
+    "w": "switchboard",
+    "n": 22
+   },
+   {
+    "w": "lotta",
+    "n": 21
+   },
+   {
+    "w": "yachts",
+    "n": 18
+   },
+   {
+    "w": "foremen",
+    "n": 18
+   },
+   {
+    "w": "stewardesses",
+    "n": 17
+   },
+   {
+    "w": "runnin",
+    "n": 16
+   },
+   {
+    "w": "checker",
+    "n": 16
+   },
+   {
+    "w": "tellin",
+    "n": 15
+   },
+   {
+    "w": "movin",
+    "n": 15
+   },
+   {
+    "w": "daydream",
+    "n": 15
+   },
+   {
+    "w": "livin",
+    "n": 14
+   },
+   {
+    "w": "jockeys",
+    "n": 14
+   },
+   {
+    "w": "firemen",
+    "n": 14
+   },
+   {
+    "w": "sittin",
+    "n": 13
+   },
+   {
+    "w": "housework",
+    "n": 13
+   },
+   {
+    "w": "salesmen",
+    "n": 12
+   },
+   {
+    "w": "haulers",
+    "n": 12
+   },
+   {
+    "w": "coulda",
+    "n": 12
+   },
+   {
+    "w": "wintertime",
+    "n": 11
+   },
+   {
+    "w": "uptight",
+    "n": 11
+   },
+   {
+    "w": "stockbroker",
+    "n": 11
+   },
+   {
+    "w": "receptionist",
+    "n": 11
+   },
+   {
+    "w": "hustler",
+    "n": 11
+   },
+   {
+    "w": "hippies",
+    "n": 11
+   }
+  ]
+ },
+ "arc": {
+  "points": [
+   -0.558,
+   -0.633,
+   -0.65,
+   -0.605,
+   -0.566,
+   -0.494,
+   -0.459,
+   -0.419,
+   -0.314,
+   -0.101,
+   0.13,
+   0.281,
+   0.364,
+   0.465,
+   0.533,
+   0.596,
+   0.674,
+   0.676,
+   0.53,
+   0.325,
+   0.178,
+   -0.017,
+   -0.25,
+   -0.498,
+   -0.757,
+   -1.03,
+   -1.246,
+   -1.375,
+   -1.384,
+   -1.414,
+   -1.36,
+   -1.3,
+   -1.193,
+   -1.047,
+   -0.894,
+   -0.794,
+   -0.684,
+   -0.619,
+   -0.475,
+   -0.313,
+   -0.097,
+   0.078,
+   0.194,
+   0.28,
+   0.415,
+   0.579,
+   0.756,
+   0.863,
+   0.99,
+   1.065,
+   1.146,
+   1.29,
+   1.453,
+   1.568,
+   1.613,
+   1.597,
+   1.588,
+   1.508,
+   1.451,
+   1.4,
+   1.324,
+   1.227,
+   1.161,
+   1.074,
+   1.032,
+   0.954,
+   0.837,
+   0.624,
+   0.414,
+   0.253,
+   0.184,
+   0.148,
+   0.158,
+   0.111,
+   0.136,
+   0.226,
+   0.438,
+   0.641,
+   0.734,
+   0.744,
+   0.684,
+   0.61,
+   0.575,
+   0.463,
+   0.344,
+   0.203,
+   0.048,
+   -0.039,
+   -0.164,
+   -0.308,
+   -0.504,
+   -0.757,
+   -0.993,
+   -1.295,
+   -1.671,
+   -2.069,
+   -2.303,
+   -2.535,
+   -2.766,
+   -2.983
+  ],
+  "chapter_marks": [],
+  "method": "VADER word sentiment on each page's word counts (no text), 100 equal slices, smoothed, z-scored"
+ },
+ "cast": {
+  "nodes": [
+   {
+    "id": "Chicago",
+    "mentions": 85,
+    "first_chapter": 1,
+    "by_chapter": [
+     8,
+     4,
+     11,
+     15,
+     4,
+     9,
+     12,
+     9,
+     6,
+     7
+    ]
+   },
+   {
+    "id": "York",
+    "mentions": 58,
+    "first_chapter": 1,
+    "by_chapter": [
+     9,
+     14,
+     1,
+     3,
+     2,
+     5,
+     7,
+     0,
+     9,
+     8
+    ]
+   },
+   {
+    "id": "Ford",
+    "mentions": 32,
+    "first_chapter": 1,
+    "by_chapter": [
+     1,
+     2,
+     0,
+     28,
+     0,
+     0,
+     1,
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "id": "John",
+    "mentions": 30,
+    "first_chapter": 1,
+    "by_chapter": [
+     7,
+     12,
+     4,
+     0,
+     0,
+     3,
+     0,
+     2,
+     0,
+     2
+    ]
+   },
+   {
+    "id": "America",
+    "mentions": 24,
+    "first_chapter": 1,
+    "by_chapter": [
+     9,
+     0,
+     0,
+     1,
+     2,
+     2,
+     1,
+     3,
+     5,
+     1
+    ]
+   },
+   {
+    "id": "Washington",
+    "mentions": 21,
+    "first_chapter": 1,
+    "by_chapter": [
+     3,
+     5,
+     0,
+     0,
+     0,
+     5,
+     7,
+     0,
+     0,
+     1
+    ]
+   },
+   {
+    "id": "Dave",
+    "mentions": 20,
+    "first_chapter": 1,
+    "by_chapter": [
+     2,
+     0,
+     0,
+     0,
+     0,
+     0,
+     7,
+     0,
+     0,
+     11
+    ]
+   },
+   {
+    "id": "Joe",
+    "mentions": 18,
+    "first_chapter": 1,
+    "by_chapter": [
+     6,
+     0,
+     0,
+     0,
+     1,
+     1,
+     1,
+     7,
+     2,
+     0
+    ]
+   },
+   {
+    "id": "Vietnam",
+    "mentions": 18,
+    "first_chapter": 1,
+    "by_chapter": [
+     6,
+     3,
+     0,
+     1,
+     0,
+     2,
+     0,
+     0,
+     0,
+     6
+    ]
+   },
+   {
+    "id": "Jim",
+    "mentions": 17,
+    "first_chapter": 1,
+    "by_chapter": [
+     1,
+     0,
+     0,
+     5,
+     8,
+     0,
+     0,
+     0,
+     0,
+     3
+    ]
+   },
+   {
+    "id": "Illinois",
+    "mentions": 17,
+    "first_chapter": 2,
+    "by_chapter": [
+     0,
+     3,
+     1,
+     3,
+     1,
+     2,
+     0,
+     5,
+     0,
+     2
+    ]
+   },
+   {
+    "id": "Loop",
+    "mentions": 15,
+    "first_chapter": 3,
+    "by_chapter": [
+     0,
+     0,
+     10,
+     0,
+     2,
+     0,
+     2,
+     0,
+     1,
+     0
+    ]
+   }
+  ],
+  "edges": [
+   {
+    "a": "Chicago",
+    "b": "York",
+    "w": 10
+   },
+   {
+    "a": "Chicago",
+    "b": "Ford",
+    "w": 6
+   },
+   {
+    "a": "John",
+    "b": "York",
+    "w": 5
+   },
+   {
+    "a": "America",
+    "b": "York",
+    "w": 4
+   },
+   {
+    "a": "Chicago",
+    "b": "Loop",
+    "w": 4
+   },
+   {
+    "a": "America",
+    "b": "John",
+    "w": 3
+   },
+   {
+    "a": "Chicago",
+    "b": "John",
+    "w": 3
+   },
+   {
+    "a": "Chicago",
+    "b": "Illinois",
+    "w": 3
+   },
+   {
+    "a": "Washington",
+    "b": "York",
+    "w": 3
+   }
+  ],
+  "slices": 10,
+  "method": "The most-named proper nouns in HathiTrust's per-page word counts (can include places). Two are linked when named on the same page 3+ times. Columns are tenths of the book."
+ }
+}

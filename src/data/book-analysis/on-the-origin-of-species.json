@@ -1,0 +1,841 @@
+{
+ "slug": "on-the-origin-of-species",
+ "source": {
+  "name": "HathiTrust",
+  "id": "ia.ark:/13960/t9765sv42",
+  "title": "On the origin of species.",
+  "url": "https://babel.hathitrust.org/cgi/pt?id=ia.ark:/13960/t9765sv42",
+  "edition": "1871"
+ },
+ "method": "word-counts",
+ "auto": true,
+ "role": "page",
+ "label": null,
+ "words": 190720,
+ "sentences": 7287,
+ "pages": 457,
+ "hours_silent": 12.7,
+ "hours_aloud": 21.2,
+ "difficulty": {
+  "fk_grade": 13.2,
+  "words_per_sentence": 26.2,
+  "median_sentence": null,
+  "long_sentence_share": null,
+  "syllables_per_word": 1.58
+ },
+ "dialogue_share": null,
+ "generated": "2026-12-10",
+ "vocabulary": {
+  "unique_words": 14815,
+  "ttr_1000": 0.426,
+  "rare_share": 0.036,
+  "distinctive": [
+   {
+    "w": "tlie",
+    "n": 300
+   },
+   {
+    "w": "prepotent",
+    "n": 11
+   },
+   {
+    "w": "tlio",
+    "n": 11
+   },
+   {
+    "w": "sanguinea",
+    "n": 14
+   },
+   {
+    "w": "systematists",
+    "n": 8
+   },
+   {
+    "w": "pouter",
+    "n": 8
+   },
+   {
+    "w": "denudation",
+    "n": 14
+   },
+   {
+    "w": "vertebrata",
+    "n": 8
+   },
+   {
+    "w": "sterility",
+    "n": 121
+   },
+   {
+    "w": "nutriment",
+    "n": 10
+   },
+   {
+    "w": "viscid",
+    "n": 8
+   },
+   {
+    "w": "gradations",
+    "n": 40
+   },
+   {
+    "w": "neuters",
+    "n": 12
+   },
+   {
+    "w": "pistils",
+    "n": 11
+   },
+   {
+    "w": "analogical",
+    "n": 20
+   },
+   {
+    "w": "embryological",
+    "n": 10
+   },
+   {
+    "w": "mongrels",
+    "n": 28
+   },
+   {
+    "w": "fantail",
+    "n": 13
+   },
+   {
+    "w": "faunas",
+    "n": 17
+   },
+   {
+    "w": "acclimatization",
+    "n": 18
+   },
+   {
+    "w": "pistil",
+    "n": 12
+   },
+   {
+    "w": "insensibly",
+    "n": 11
+   },
+   {
+    "w": "naturalists",
+    "n": 84
+   },
+   {
+    "w": "tarsi",
+    "n": 9
+   }
+  ],
+  "words_to_know": [
+   {
+    "w": "sterility",
+    "n": 121
+   },
+   {
+    "w": "naturalists",
+    "n": 84
+   },
+   {
+    "w": "rudimentary",
+    "n": 78
+   },
+   {
+    "w": "progenitor",
+    "n": 67
+   },
+   {
+    "w": "domestication",
+    "n": 50
+   },
+   {
+    "w": "inhabiting",
+    "n": 48
+   },
+   {
+    "w": "gradations",
+    "n": 40
+   },
+   {
+    "w": "disuse",
+    "n": 40
+   },
+   {
+    "w": "affinities",
+    "n": 40
+   },
+   {
+    "w": "cuckoo",
+    "n": 39
+   },
+   {
+    "w": "infer",
+    "n": 37
+   },
+   {
+    "w": "naturalist",
+    "n": 35
+   },
+   {
+    "w": "naturalized",
+    "n": 34
+   },
+   {
+    "w": "fertilized",
+    "n": 33
+   },
+   {
+    "w": "domesticated",
+    "n": 33
+   },
+   {
+    "w": "crustaceans",
+    "n": 31
+   },
+   {
+    "w": "injurious",
+    "n": 29
+   },
+   {
+    "w": "homologous",
+    "n": 29
+   },
+   {
+    "w": "divergence",
+    "n": 29
+   },
+   {
+    "w": "mongrels",
+    "n": 28
+   },
+   {
+    "w": "strata",
+    "n": 27
+   },
+   {
+    "w": "stamens",
+    "n": 27
+   },
+   {
+    "w": "reversion",
+    "n": 27
+   },
+   {
+    "w": "hereafter",
+    "n": 27
+   },
+   {
+    "w": "nectar",
+    "n": 26
+   },
+   {
+    "w": "innumerable",
+    "n": 26
+   },
+   {
+    "w": "foregoing",
+    "n": 26
+   },
+   {
+    "w": "trifling",
+    "n": 24
+   },
+   {
+    "w": "reciprocal",
+    "n": 24
+   },
+   {
+    "w": "exterminated",
+    "n": 24
+   }
+  ]
+ },
+ "arc": {
+  "points": [
+   1.514,
+   1.748,
+   1.913,
+   2.035,
+   2.115,
+   2.343,
+   2.492,
+   2.303,
+   1.849,
+   1.373,
+   0.741,
+   0.128,
+   -0.463,
+   -0.958,
+   -1.385,
+   -1.625,
+   -1.528,
+   -1.168,
+   -0.835,
+   -0.393,
+   0.027,
+   0.372,
+   0.491,
+   0.541,
+   0.456,
+   0.286,
+   -0.069,
+   -0.285,
+   -0.448,
+   -0.616,
+   -0.67,
+   -0.569,
+   -0.44,
+   -0.33,
+   -0.255,
+   0.061,
+   0.288,
+   0.284,
+   0.212,
+   0.084,
+   0.001,
+   -0.066,
+   0.041,
+   0.139,
+   0.068,
+   0.001,
+   0.18,
+   0.522,
+   0.818,
+   1.067,
+   1.259,
+   1.19,
+   1.08,
+   0.909,
+   0.726,
+   0.457,
+   0.101,
+   -0.224,
+   -0.593,
+   -0.932,
+   -1.087,
+   -1.204,
+   -1.223,
+   -1.238,
+   -1.21,
+   -1.253,
+   -1.316,
+   -1.249,
+   -1.228,
+   -1.242,
+   -1.189,
+   -1.151,
+   -1.116,
+   -1.103,
+   -0.949,
+   -0.721,
+   -0.689,
+   -0.547,
+   -0.395,
+   -0.276,
+   -0.024,
+   0.284,
+   0.532,
+   0.679,
+   0.767,
+   1.024,
+   1.158,
+   1.235,
+   1.196,
+   0.886,
+   0.489,
+   0.201,
+   -0.025,
+   -0.261,
+   -0.575,
+   -0.867,
+   -1.081,
+   -1.232,
+   -1.226,
+   -1.138
+  ],
+  "chapter_marks": [],
+  "method": "VADER word sentiment on each page's word counts (no text), 100 equal slices, smoothed, z-scored"
+ },
+ "cast": {
+  "nodes": [
+   {
+    "id": "Avhich",
+    "mentions": 142,
+    "first_chapter": 1,
+    "by_chapter": [
+     16,
+     15,
+     18,
+     10,
+     15,
+     21,
+     11,
+     12,
+     13,
+     11
+    ]
+   },
+   {
+    "id": "Avith",
+    "mentions": 107,
+    "first_chapter": 1,
+    "by_chapter": [
+     7,
+     16,
+     6,
+     8,
+     13,
+     12,
+     8,
+     15,
+     13,
+     9
+    ]
+   },
+   {
+    "id": "America",
+    "mentions": 103,
+    "first_chapter": 1,
+    "by_chapter": [
+     1,
+     5,
+     3,
+     5,
+     4,
+     3,
+     29,
+     41,
+     4,
+     8
+    ]
+   },
+   {
+    "id": "Ave",
+    "mentions": 89,
+    "first_chapter": 1,
+    "by_chapter": [
+     8,
+     11,
+     9,
+     8,
+     8,
+     4,
+     6,
+     9,
+     11,
+     15
+    ]
+   },
+   {
+    "id": "Avill",
+    "mentions": 87,
+    "first_chapter": 1,
+    "by_chapter": [
+     6,
+     6,
+     19,
+     9,
+     9,
+     3,
+     7,
+     9,
+     4,
+     15
+    ]
+   },
+   {
+    "id": "Europe",
+    "mentions": 76,
+    "first_chapter": 1,
+    "by_chapter": [
+     3,
+     4,
+     1,
+     4,
+     2,
+     2,
+     25,
+     30,
+     2,
+     3
+    ]
+   },
+   {
+    "id": "Avould",
+    "mentions": 57,
+    "first_chapter": 1,
+    "by_chapter": [
+     5,
+     9,
+     3,
+     6,
+     13,
+     1,
+     3,
+     12,
+     4,
+     1
+    ]
+   },
+   {
+    "id": "Australia",
+    "mentions": 41,
+    "first_chapter": 1,
+    "by_chapter": [
+     1,
+     2,
+     4,
+     0,
+     1,
+     0,
+     6,
+     20,
+     2,
+     5
+    ]
+   },
+   {
+    "id": "Zealand",
+    "mentions": 33,
+    "first_chapter": 1,
+    "by_chapter": [
+     1,
+     0,
+     1,
+     0,
+     1,
+     0,
+     4,
+     17,
+     0,
+     9
+    ]
+   },
+   {
+    "id": "Hooker",
+    "mentions": 33,
+    "first_chapter": 1,
+    "by_chapter": [
+     3,
+     3,
+     4,
+     2,
+     0,
+     0,
+     0,
+     19,
+     1,
+     1
+    ]
+   },
+   {
+    "id": "Avhen",
+    "mentions": 32,
+    "first_chapter": 1,
+    "by_chapter": [
+     2,
+     1,
+     0,
+     1,
+     5,
+     7,
+     2,
+     5,
+     6,
+     3
+    ]
+   },
+   {
+    "id": "Owen",
+    "mentions": 30,
+    "first_chapter": 1,
+    "by_chapter": [
+     7,
+     0,
+     1,
+     6,
+     1,
+     0,
+     6,
+     0,
+     8,
+     1
+    ]
+   }
+  ],
+  "edges": [
+   {
+    "a": "Avhich",
+    "b": "Avith",
+    "w": 34
+   },
+   {
+    "a": "America",
+    "b": "Europe",
+    "w": 26
+   },
+   {
+    "a": "Ave",
+    "b": "Avhich",
+    "w": 24
+   },
+   {
+    "a": "Avhich",
+    "b": "Avill",
+    "w": 22
+   },
+   {
+    "a": "Ave",
+    "b": "Avill",
+    "w": 18
+   },
+   {
+    "a": "Avill",
+    "b": "Avith",
+    "w": 17
+   },
+   {
+    "a": "Avith",
+    "b": "Avould",
+    "w": 17
+   },
+   {
+    "a": "Avhich",
+    "b": "Avould",
+    "w": 15
+   },
+   {
+    "a": "America",
+    "b": "Avhich",
+    "w": 14
+   },
+   {
+    "a": "Ave",
+    "b": "Avith",
+    "w": 13
+   },
+   {
+    "a": "America",
+    "b": "Australia",
+    "w": 13
+   },
+   {
+    "a": "Avhen",
+    "b": "Avith",
+    "w": 12
+   },
+   {
+    "a": "Ave",
+    "b": "Avould",
+    "w": 11
+   },
+   {
+    "a": "Avhen",
+    "b": "Avhich",
+    "w": 11
+   },
+   {
+    "a": "America",
+    "b": "Avould",
+    "w": 11
+   },
+   {
+    "a": "Australia",
+    "b": "Europe",
+    "w": 11
+   },
+   {
+    "a": "America",
+    "b": "Zealand",
+    "w": 11
+   },
+   {
+    "a": "Ave",
+    "b": "Europe",
+    "w": 10
+   },
+   {
+    "a": "Australia",
+    "b": "Zealand",
+    "w": 10
+   },
+   {
+    "a": "Australia",
+    "b": "Hooker",
+    "w": 10
+   },
+   {
+    "a": "America",
+    "b": "Avith",
+    "w": 10
+   },
+   {
+    "a": "America",
+    "b": "Ave",
+    "w": 9
+   },
+   {
+    "a": "Hooker",
+    "b": "Zealand",
+    "w": 9
+   },
+   {
+    "a": "Avhen",
+    "b": "Avill",
+    "w": 8
+   },
+   {
+    "a": "Avhich",
+    "b": "Europe",
+    "w": 8
+   },
+   {
+    "a": "America",
+    "b": "Hooker",
+    "w": 8
+   },
+   {
+    "a": "Avill",
+    "b": "Avould",
+    "w": 7
+   },
+   {
+    "a": "Avill",
+    "b": "Europe",
+    "w": 7
+   },
+   {
+    "a": "Europe",
+    "b": "Zealand",
+    "w": 7
+   },
+   {
+    "a": "Avhen",
+    "b": "Avould",
+    "w": 7
+   },
+   {
+    "a": "America",
+    "b": "Avhen",
+    "w": 7
+   },
+   {
+    "a": "Ave",
+    "b": "Avhen",
+    "w": 6
+   },
+   {
+    "a": "Avith",
+    "b": "Europe",
+    "w": 6
+   },
+   {
+    "a": "America",
+    "b": "Avill",
+    "w": 6
+   },
+   {
+    "a": "Europe",
+    "b": "Hooker",
+    "w": 6
+   },
+   {
+    "a": "Avith",
+    "b": "Hooker",
+    "w": 5
+   },
+   {
+    "a": "Ave",
+    "b": "Hooker",
+    "w": 5
+   },
+   {
+    "a": "America",
+    "b": "Owen",
+    "w": 5
+   },
+   {
+    "a": "Avith",
+    "b": "Zealand",
+    "w": 5
+   },
+   {
+    "a": "Avould",
+    "b": "Europe",
+    "w": 5
+   },
+   {
+    "a": "Owen",
+    "b": "Zealand",
+    "w": 4
+   },
+   {
+    "a": "Avhich",
+    "b": "Hooker",
+    "w": 4
+   },
+   {
+    "a": "Avill",
+    "b": "Hooker",
+    "w": 4
+   },
+   {
+    "a": "Avould",
+    "b": "Hooker",
+    "w": 4
+   },
+   {
+    "a": "Australia",
+    "b": "Avould",
+    "w": 4
+   },
+   {
+    "a": "Australia",
+    "b": "Avhich",
+    "w": 4
+   },
+   {
+    "a": "Australia",
+    "b": "Avith",
+    "w": 4
+   },
+   {
+    "a": "Australia",
+    "b": "Avill",
+    "w": 4
+   },
+   {
+    "a": "Australia",
+    "b": "Ave",
+    "w": 4
+   },
+   {
+    "a": "Ave",
+    "b": "Zealand",
+    "w": 4
+   },
+   {
+    "a": "Avith",
+    "b": "Owen",
+    "w": 4
+   },
+   {
+    "a": "Avould",
+    "b": "Zealand",
+    "w": 4
+   },
+   {
+    "a": "Avhen",
+    "b": "Hooker",
+    "w": 3
+   },
+   {
+    "a": "Avhich",
+    "b": "Zealand",
+    "w": 3
+   }
+  ],
+  "slices": 10,
+  "method": "The most-named proper nouns in HathiTrust's per-page word counts (can include places). Two are linked when named on the same page 3+ times. Columns are tenths of the book."
+ }
+}

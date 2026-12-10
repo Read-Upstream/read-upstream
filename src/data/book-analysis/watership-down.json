@@ -1,0 +1,896 @@
+{
+ "slug": "watership-down",
+ "source": {
+  "name": "HathiTrust",
+  "id": "mdp.39015020735745",
+  "title": "Watership Down /",
+  "url": "https://babel.hathitrust.org/cgi/pt?id=mdp.39015020735745",
+  "edition": "1972"
+ },
+ "method": "word-counts",
+ "auto": true,
+ "role": "page",
+ "label": null,
+ "words": 190852,
+ "sentences": 15268,
+ "pages": 515,
+ "hours_silent": 12.7,
+ "hours_aloud": 21.2,
+ "difficulty": {
+  "fk_grade": 4.6,
+  "words_per_sentence": 12.5,
+  "median_sentence": null,
+  "long_sentence_share": null,
+  "syllables_per_word": 1.3
+ },
+ "dialogue_share": null,
+ "generated": "2026-12-10",
+ "vocabulary": {
+  "unique_words": 7938,
+  "ttr_1000": 0.392,
+  "rare_share": 0.0388,
+  "distinctive": [
+   {
+    "w": "tharn",
+    "n": 13
+   },
+   {
+    "w": "yomp",
+    "n": 10
+   },
+   {
+    "w": "mudders",
+    "n": 13
+   },
+   {
+    "w": "forepaws",
+    "n": 11
+   },
+   {
+    "w": "heem",
+    "n": 23
+   },
+   {
+    "w": "copses",
+    "n": 11
+   },
+   {
+    "w": "raucously",
+    "n": 13
+   },
+   {
+    "w": "tussling",
+    "n": 11
+   },
+   {
+    "w": "hindmost",
+    "n": 10
+   },
+   {
+    "w": "vant",
+    "n": 18
+   },
+   {
+    "w": "lettuces",
+    "n": 25
+   },
+   {
+    "w": "hedgerow",
+    "n": 29
+   },
+   {
+    "w": "stoats",
+    "n": 10
+   },
+   {
+    "w": "rabbits",
+    "n": 754
+   },
+   {
+    "w": "farmyard",
+    "n": 38
+   },
+   {
+    "w": "copse",
+    "n": 30
+   },
+   {
+    "w": "stoat",
+    "n": 15
+   },
+   {
+    "w": "burrow",
+    "n": 157
+   },
+   {
+    "w": "unhurried",
+    "n": 15
+   },
+   {
+    "w": "sentries",
+    "n": 54
+   },
+   {
+    "w": "foreleg",
+    "n": 8
+   },
+   {
+    "w": "combe",
+    "n": 28
+   },
+   {
+    "w": "goot",
+    "n": 8
+   },
+   {
+    "w": "hutch",
+    "n": 89
+   }
+  ],
+  "words_to_know": [
+   {
+    "w": "burrow",
+    "n": 157
+   },
+   {
+    "w": "hutch",
+    "n": 89
+   },
+   {
+    "w": "sentries",
+    "n": 54
+   },
+   {
+    "w": "burrows",
+    "n": 46
+   },
+   {
+    "w": "beech",
+    "n": 43
+   },
+   {
+    "w": "leaped",
+    "n": 39
+   },
+   {
+    "w": "farmyard",
+    "n": 38
+   },
+   {
+    "w": "undergrowth",
+    "n": 34
+   },
+   {
+    "w": "crouching",
+    "n": 34
+   },
+   {
+    "w": "sniffing",
+    "n": 30
+   },
+   {
+    "w": "sentry",
+    "n": 30
+   },
+   {
+    "w": "copse",
+    "n": 30
+   },
+   {
+    "w": "hedgerow",
+    "n": 29
+   },
+   {
+    "w": "hanger",
+    "n": 29
+   },
+   {
+    "w": "crouched",
+    "n": 29
+   },
+   {
+    "w": "combe",
+    "n": 28
+   },
+   {
+    "w": "swedes",
+    "n": 26
+   },
+   {
+    "w": "motionless",
+    "n": 26
+   },
+   {
+    "w": "nibbling",
+    "n": 25
+   },
+   {
+    "w": "lettuces",
+    "n": 25
+   },
+   {
+    "w": "clump",
+    "n": 23
+   },
+   {
+    "w": "sniffed",
+    "n": 21
+   },
+   {
+    "w": "clumps",
+    "n": 21
+   },
+   {
+    "w": "trembling",
+    "n": 20
+   },
+   {
+    "w": "sedge",
+    "n": 19
+   },
+   {
+    "w": "scrapes",
+    "n": 19
+   },
+   {
+    "w": "limping",
+    "n": 19
+   },
+   {
+    "w": "crept",
+    "n": 19
+   },
+   {
+    "w": "droppings",
+    "n": 18
+   },
+   {
+    "w": "hesitated",
+    "n": 17
+   }
+  ]
+ },
+ "arc": {
+  "points": [
+   0.399,
+   0.239,
+   0.169,
+   0.139,
+   0.125,
+   0.015,
+   0.102,
+   0.311,
+   0.548,
+   0.822,
+   1.147,
+   1.489,
+   1.736,
+   1.88,
+   1.902,
+   1.744,
+   1.495,
+   1.186,
+   0.866,
+   0.61,
+   0.214,
+   -0.152,
+   -0.334,
+   -0.353,
+   -0.319,
+   -0.328,
+   -0.275,
+   -0.147,
+   -0.097,
+   0.146,
+   0.541,
+   0.819,
+   1.003,
+   1.119,
+   1.258,
+   1.285,
+   1.14,
+   0.979,
+   0.58,
+   -0.018,
+   -0.605,
+   -1.201,
+   -1.627,
+   -1.952,
+   -2.076,
+   -2.066,
+   -1.978,
+   -1.691,
+   -1.254,
+   -0.776,
+   -0.295,
+   0.089,
+   0.381,
+   0.54,
+   0.674,
+   0.743,
+   0.759,
+   0.742,
+   0.688,
+   0.737,
+   0.804,
+   0.895,
+   0.984,
+   1.046,
+   1.116,
+   1.138,
+   1.074,
+   1.032,
+   0.868,
+   0.623,
+   0.328,
+   0.042,
+   -0.297,
+   -0.686,
+   -1.002,
+   -1.209,
+   -1.443,
+   -1.514,
+   -1.452,
+   -1.303,
+   -1.112,
+   -0.809,
+   -0.472,
+   -0.213,
+   -0.091,
+   0.009,
+   -0.188,
+   -0.441,
+   -0.75,
+   -1.058,
+   -1.351,
+   -1.516,
+   -1.649,
+   -1.59,
+   -1.443,
+   -0.934,
+   -0.745,
+   -0.479,
+   -0.175,
+   0.147
+  ],
+  "chapter_marks": [],
+  "method": "VADER word sentiment on each page's word counts (no text), 100 equal slices, smoothed, z-scored"
+ },
+ "cast": {
+  "nodes": [
+   {
+    "id": "Hazel",
+    "mentions": 1484,
+    "first_chapter": 1,
+    "by_chapter": [
+     184,
+     184,
+     172,
+     166,
+     182,
+     136,
+     161,
+     66,
+     141,
+     92
+    ]
+   },
+   {
+    "id": "Bigwig",
+    "mentions": 836,
+    "first_chapter": 1,
+    "by_chapter": [
+     96,
+     50,
+     117,
+     59,
+     124,
+     51,
+     35,
+     187,
+     63,
+     54
+    ]
+   },
+   {
+    "id": "Fiver",
+    "mentions": 629,
+    "first_chapter": 1,
+    "by_chapter": [
+     107,
+     57,
+     76,
+     39,
+     102,
+     52,
+     133,
+     17,
+     9,
+     37
+    ]
+   },
+   {
+    "id": "Kehaar",
+    "mentions": 281,
+    "first_chapter": 1,
+    "by_chapter": [
+     1,
+     0,
+     0,
+     44,
+     28,
+     29,
+     94,
+     48,
+     28,
+     9
+    ]
+   },
+   {
+    "id": "Woundwort",
+    "mentions": 260,
+    "first_chapter": 1,
+    "by_chapter": [
+     1,
+     0,
+     0,
+     0,
+     6,
+     7,
+     41,
+     57,
+     50,
+     98
+    ]
+   },
+   {
+    "id": "Blackberry",
+    "mentions": 259,
+    "first_chapter": 1,
+    "by_chapter": [
+     33,
+     33,
+     29,
+     14,
+     50,
+     30,
+     19,
+     21,
+     12,
+     18
+    ]
+   },
+   {
+    "id": "Pipkin",
+    "mentions": 252,
+    "first_chapter": 1,
+    "by_chapter": [
+     43,
+     17,
+     15,
+     36,
+     24,
+     14,
+     83,
+     7,
+     7,
+     6
+    ]
+   },
+   {
+    "id": "Holly",
+    "mentions": 215,
+    "first_chapter": 1,
+    "by_chapter": [
+     10,
+     0,
+     51,
+     50,
+     25,
+     34,
+     2,
+     6,
+     22,
+     15
+    ]
+   },
+   {
+    "id": "Dandelion",
+    "mentions": 197,
+    "first_chapter": 1,
+    "by_chapter": [
+     26,
+     18,
+     40,
+     7,
+     46,
+     11,
+     1,
+     6,
+     15,
+     27
+    ]
+   },
+   {
+    "id": "Efrafa",
+    "mentions": 163,
+    "first_chapter": 1,
+    "by_chapter": [
+     2,
+     0,
+     0,
+     0,
+     14,
+     30,
+     22,
+     38,
+     34,
+     23
+    ]
+   },
+   {
+    "id": "Frith",
+    "mentions": 141,
+    "first_chapter": 1,
+    "by_chapter": [
+     35,
+     11,
+     15,
+     9,
+     13,
+     18,
+     3,
+     11,
+     10,
+     16
+    ]
+   },
+   {
+    "id": "Blackavar",
+    "mentions": 120,
+    "first_chapter": 5,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     0,
+     1,
+     0,
+     1,
+     57,
+     61,
+     0
+    ]
+   }
+  ],
+  "edges": [
+   {
+    "a": "Bigwig",
+    "b": "Hazel",
+    "w": 240
+   },
+   {
+    "a": "Fiver",
+    "b": "Hazel",
+    "w": 199
+   },
+   {
+    "a": "Bigwig",
+    "b": "Fiver",
+    "w": 151
+   },
+   {
+    "a": "Hazel",
+    "b": "Pipkin",
+    "w": 121
+   },
+   {
+    "a": "Hazel",
+    "b": "Kehaar",
+    "w": 110
+   },
+   {
+    "a": "Blackberry",
+    "b": "Hazel",
+    "w": 107
+   },
+   {
+    "a": "Dandelion",
+    "b": "Hazel",
+    "w": 96
+   },
+   {
+    "a": "Bigwig",
+    "b": "Kehaar",
+    "w": 91
+   },
+   {
+    "a": "Bigwig",
+    "b": "Blackberry",
+    "w": 89
+   },
+   {
+    "a": "Fiver",
+    "b": "Pipkin",
+    "w": 87
+   },
+   {
+    "a": "Hazel",
+    "b": "Holly",
+    "w": 79
+   },
+   {
+    "a": "Bigwig",
+    "b": "Dandelion",
+    "w": 78
+   },
+   {
+    "a": "Bigwig",
+    "b": "Pipkin",
+    "w": 78
+   },
+   {
+    "a": "Bigwig",
+    "b": "Holly",
+    "w": 76
+   },
+   {
+    "a": "Fiver",
+    "b": "Kehaar",
+    "w": 72
+   },
+   {
+    "a": "Bigwig",
+    "b": "Efrafa",
+    "w": 68
+   },
+   {
+    "a": "Blackberry",
+    "b": "Fiver",
+    "w": 68
+   },
+   {
+    "a": "Bigwig",
+    "b": "Frith",
+    "w": 62
+   },
+   {
+    "a": "Frith",
+    "b": "Hazel",
+    "w": 56
+   },
+   {
+    "a": "Efrafa",
+    "b": "Hazel",
+    "w": 56
+   },
+   {
+    "a": "Dandelion",
+    "b": "Fiver",
+    "w": 52
+   },
+   {
+    "a": "Kehaar",
+    "b": "Pipkin",
+    "w": 49
+   },
+   {
+    "a": "Efrafa",
+    "b": "Woundwort",
+    "w": 48
+   },
+   {
+    "a": "Bigwig",
+    "b": "Woundwort",
+    "w": 47
+   },
+   {
+    "a": "Bigwig",
+    "b": "Blackavar",
+    "w": 43
+   },
+   {
+    "a": "Fiver",
+    "b": "Holly",
+    "w": 42
+   },
+   {
+    "a": "Hazel",
+    "b": "Woundwort",
+    "w": 41
+   },
+   {
+    "a": "Fiver",
+    "b": "Frith",
+    "w": 41
+   },
+   {
+    "a": "Blackberry",
+    "b": "Dandelion",
+    "w": 39
+   },
+   {
+    "a": "Blackberry",
+    "b": "Pipkin",
+    "w": 37
+   },
+   {
+    "a": "Blackberry",
+    "b": "Kehaar",
+    "w": 34
+   },
+   {
+    "a": "Efrafa",
+    "b": "Kehaar",
+    "w": 33
+   },
+   {
+    "a": "Blackberry",
+    "b": "Holly",
+    "w": 32
+   },
+   {
+    "a": "Blackavar",
+    "b": "Efrafa",
+    "w": 30
+   },
+   {
+    "a": "Blackavar",
+    "b": "Hazel",
+    "w": 29
+   },
+   {
+    "a": "Dandelion",
+    "b": "Frith",
+    "w": 28
+   },
+   {
+    "a": "Holly",
+    "b": "Pipkin",
+    "w": 28
+   },
+   {
+    "a": "Frith",
+    "b": "Holly",
+    "w": 27
+   },
+   {
+    "a": "Efrafa",
+    "b": "Holly",
+    "w": 27
+   },
+   {
+    "a": "Blackberry",
+    "b": "Frith",
+    "w": 26
+   },
+   {
+    "a": "Dandelion",
+    "b": "Pipkin",
+    "w": 26
+   },
+   {
+    "a": "Efrafa",
+    "b": "Frith",
+    "w": 26
+   },
+   {
+    "a": "Holly",
+    "b": "Kehaar",
+    "w": 24
+   },
+   {
+    "a": "Efrafa",
+    "b": "Fiver",
+    "w": 23
+   },
+   {
+    "a": "Dandelion",
+    "b": "Holly",
+    "w": 22
+   },
+   {
+    "a": "Dandelion",
+    "b": "Kehaar",
+    "w": 22
+   },
+   {
+    "a": "Frith",
+    "b": "Woundwort",
+    "w": 20
+   },
+   {
+    "a": "Kehaar",
+    "b": "Woundwort",
+    "w": 20
+   },
+   {
+    "a": "Blackavar",
+    "b": "Kehaar",
+    "w": 19
+   },
+   {
+    "a": "Frith",
+    "b": "Kehaar",
+    "w": 18
+   },
+   {
+    "a": "Blackavar",
+    "b": "Woundwort",
+    "w": 18
+   },
+   {
+    "a": "Frith",
+    "b": "Pipkin",
+    "w": 17
+   },
+   {
+    "a": "Blackberry",
+    "b": "Efrafa",
+    "w": 16
+   },
+   {
+    "a": "Fiver",
+    "b": "Woundwort",
+    "w": 14
+   },
+   {
+    "a": "Holly",
+    "b": "Woundwort",
+    "w": 14
+   },
+   {
+    "a": "Blackavar",
+    "b": "Frith",
+    "w": 14
+   },
+   {
+    "a": "Dandelion",
+    "b": "Woundwort",
+    "w": 13
+   },
+   {
+    "a": "Blackberry",
+    "b": "Woundwort",
+    "w": 13
+   },
+   {
+    "a": "Dandelion",
+    "b": "Efrafa",
+    "w": 11
+   },
+   {
+    "a": "Pipkin",
+    "b": "Woundwort",
+    "w": 11
+   },
+   {
+    "a": "Efrafa",
+    "b": "Pipkin",
+    "w": 10
+   },
+   {
+    "a": "Blackavar",
+    "b": "Holly",
+    "w": 9
+   },
+   {
+    "a": "Blackavar",
+    "b": "Fiver",
+    "w": 6
+   },
+   {
+    "a": "Blackavar",
+    "b": "Dandelion",
+    "w": 5
+   },
+   {
+    "a": "Blackavar",
+    "b": "Blackberry",
+    "w": 4
+   }
+  ],
+  "slices": 10,
+  "method": "The most-named proper nouns in HathiTrust's per-page word counts (can include places). Two are linked when named on the same page 3+ times. Columns are tenths of the book."
+ }
+}

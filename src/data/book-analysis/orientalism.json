@@ -1,0 +1,901 @@
+{
+ "slug": "orientalism",
+ "source": {
+  "name": "HathiTrust",
+  "id": "hvd.32044033366667",
+  "title": "Orientalism /",
+  "url": "https://babel.hathitrust.org/cgi/pt?id=hvd.32044033366667",
+  "edition": "1979"
+ },
+ "method": "word-counts",
+ "auto": true,
+ "role": "page",
+ "label": null,
+ "words": 148366,
+ "sentences": 6071,
+ "pages": 413,
+ "hours_silent": 9.9,
+ "hours_aloud": 16.5,
+ "difficulty": {
+  "fk_grade": 14.1,
+  "words_per_sentence": 24.4,
+  "median_sentence": null,
+  "long_sentence_share": null,
+  "syllables_per_word": 1.71
+ },
+ "dialogue_share": null,
+ "generated": "2026-12-10",
+ "vocabulary": {
+  "unique_words": 14347,
+  "ttr_1000": 0.473,
+  "rare_share": 0.0665,
+  "distinctive": [
+   {
+    "w": "idees",
+    "n": 9
+   },
+   {
+    "w": "thawra",
+    "n": 8
+   },
+   {
+    "w": "asiatique",
+    "n": 12
+   },
+   {
+    "w": "orientale",
+    "n": 21
+   },
+   {
+    "w": "orientales",
+    "n": 10
+   },
+   {
+    "w": "arabes",
+    "n": 8
+   },
+   {
+    "w": "philology",
+    "n": 88
+   },
+   {
+    "w": "siecle",
+    "n": 9
+   },
+   {
+    "w": "langues",
+    "n": 10
+   },
+   {
+    "w": "philologist",
+    "n": 18
+   },
+   {
+    "w": "passim",
+    "n": 13
+   },
+   {
+    "w": "philological",
+    "n": 36
+   },
+   {
+    "w": "historique",
+    "n": 9
+   },
+   {
+    "w": "generalities",
+    "n": 8
+   },
+   {
+    "w": "epistemological",
+    "n": 15
+   },
+   {
+    "w": "humanistic",
+    "n": 24
+   },
+   {
+    "w": "dogmas",
+    "n": 9
+   },
+   {
+    "w": "discursive",
+    "n": 10
+   },
+   {
+    "w": "peculiarly",
+    "n": 10
+   },
+   {
+    "w": "etudes",
+    "n": 10
+   },
+   {
+    "w": "abstractions",
+    "n": 13
+   },
+   {
+    "w": "nineteenth",
+    "n": 130
+   },
+   {
+    "w": "imperialism",
+    "n": 54
+   },
+   {
+    "w": "unchanging",
+    "n": 12
+   }
+  ],
+  "words_to_know": [
+   {
+    "w": "philology",
+    "n": 88
+   },
+   {
+    "w": "philological",
+    "n": 36
+   },
+   {
+    "w": "latent",
+    "n": 24
+   },
+   {
+    "w": "humanistic",
+    "n": 24
+   },
+   {
+    "w": "philologist",
+    "n": 18
+   },
+   {
+    "w": "methodological",
+    "n": 17
+   },
+   {
+    "w": "tableau",
+    "n": 16
+   },
+   {
+    "w": "humanism",
+    "n": 16
+   },
+   {
+    "w": "actuality",
+    "n": 16
+   },
+   {
+    "w": "hegemony",
+    "n": 15
+   },
+   {
+    "w": "generalization",
+    "n": 15
+   },
+   {
+    "w": "epistemological",
+    "n": 15
+   },
+   {
+    "w": "modernity",
+    "n": 14
+   },
+   {
+    "w": "innumerable",
+    "n": 14
+   },
+   {
+    "w": "individuality",
+    "n": 14
+   },
+   {
+    "w": "generalizations",
+    "n": 14
+   },
+   {
+    "w": "theses",
+    "n": 13
+   },
+   {
+    "w": "abstractions",
+    "n": 13
+   },
+   {
+    "w": "unchanging",
+    "n": 12
+   },
+   {
+    "w": "reductive",
+    "n": 12
+   },
+   {
+    "w": "orthodoxy",
+    "n": 12
+   },
+   {
+    "w": "contrasted",
+    "n": 12
+   },
+   {
+    "w": "sensuality",
+    "n": 11
+   },
+   {
+    "w": "imperialist",
+    "n": 11
+   },
+   {
+    "w": "hitherto",
+    "n": 11
+   },
+   {
+    "w": "doctrinal",
+    "n": 11
+   },
+   {
+    "w": "anthropological",
+    "n": 11
+   },
+   {
+    "w": "voyages",
+    "n": 10
+   },
+   {
+    "w": "revisionist",
+    "n": 10
+   },
+   {
+    "w": "prejudices",
+    "n": 10
+   }
+  ]
+ },
+ "arc": {
+  "points": [
+   -1.246,
+   -1.144,
+   -1.002,
+   -0.796,
+   -0.572,
+   -0.216,
+   0.082,
+   0.334,
+   0.535,
+   0.708,
+   0.816,
+   0.928,
+   0.879,
+   0.766,
+   0.699,
+   0.607,
+   0.555,
+   0.369,
+   0.293,
+   0.332,
+   0.268,
+   0.249,
+   0.227,
+   0.171,
+   0.188,
+   0.155,
+   0.303,
+   0.374,
+   0.449,
+   0.622,
+   0.892,
+   1.205,
+   1.472,
+   1.622,
+   1.759,
+   1.754,
+   1.666,
+   1.469,
+   1.234,
+   0.951,
+   0.615,
+   0.394,
+   0.233,
+   0.104,
+   0.099,
+   0.28,
+   0.498,
+   0.682,
+   0.871,
+   1.092,
+   1.246,
+   1.446,
+   1.591,
+   1.623,
+   1.454,
+   1.337,
+   1.223,
+   0.994,
+   0.701,
+   0.409,
+   0.062,
+   -0.134,
+   -0.283,
+   -0.275,
+   -0.295,
+   -0.349,
+   -0.353,
+   -0.275,
+   -0.147,
+   -0.037,
+   -0.09,
+   -0.165,
+   -0.335,
+   -0.532,
+   -0.701,
+   -0.754,
+   -0.825,
+   -0.979,
+   -1.124,
+   -1.233,
+   -1.345,
+   -1.495,
+   -1.581,
+   -1.608,
+   -1.699,
+   -1.88,
+   -1.958,
+   -1.935,
+   -1.906,
+   -1.806,
+   -1.609,
+   -1.441,
+   -1.292,
+   -1.186,
+   -0.986,
+   -0.932,
+   -0.902,
+   -0.838,
+   -0.809,
+   -0.818
+  ],
+  "chapter_marks": [],
+  "method": "VADER word sentiment on each page's word counts (no text), 100 equal slices, smoothed, z-scored"
+ },
+ "cast": {
+  "nodes": [
+   {
+    "id": "Orient",
+    "mentions": 1107,
+    "first_chapter": 1,
+    "by_chapter": [
+     109,
+     77,
+     165,
+     95,
+     195,
+     173,
+     131,
+     59,
+     36,
+     67
+    ]
+   },
+   {
+    "id": "Orientalism",
+    "mentions": 604,
+    "first_chapter": 1,
+    "by_chapter": [
+     101,
+     60,
+     51,
+     48,
+     35,
+     62,
+     43,
+     37,
+     98,
+     69
+    ]
+   },
+   {
+    "id": "Islam",
+    "mentions": 449,
+    "first_chapter": 1,
+    "by_chapter": [
+     15,
+     32,
+     52,
+     8,
+     9,
+     21,
+     46,
+     144,
+     47,
+     75
+    ]
+   },
+   {
+    "id": "Orientalist",
+    "mentions": 394,
+    "first_chapter": 1,
+    "by_chapter": [
+     16,
+     47,
+     28,
+     52,
+     42,
+     37,
+     38,
+     43,
+     39,
+     52
+    ]
+   },
+   {
+    "id": "West",
+    "mentions": 233,
+    "first_chapter": 1,
+    "by_chapter": [
+     20,
+     42,
+     18,
+     12,
+     11,
+     25,
+     30,
+     22,
+     32,
+     21
+    ]
+   },
+   {
+    "id": "Renan",
+    "mentions": 207,
+    "first_chapter": 1,
+    "by_chapter": [
+     5,
+     2,
+     3,
+     101,
+     11,
+     8,
+     10,
+     6,
+     1,
+     60
+    ]
+   },
+   {
+    "id": "Europe",
+    "mentions": 189,
+    "first_chapter": 1,
+    "by_chapter": [
+     9,
+     31,
+     33,
+     29,
+     12,
+     22,
+     13,
+     9,
+     7,
+     24
+    ]
+   },
+   {
+    "id": "Egypt",
+    "mentions": 156,
+    "first_chapter": 1,
+    "by_chapter": [
+     11,
+     48,
+     24,
+     2,
+     23,
+     7,
+     4,
+     1,
+     7,
+     29
+    ]
+   },
+   {
+    "id": "Gibb",
+    "mentions": 140,
+    "first_chapter": 1,
+    "by_chapter": [
+     2,
+     2,
+     12,
+     0,
+     0,
+     0,
+     23,
+     71,
+     0,
+     30
+    ]
+   },
+   {
+    "id": "Flaubert",
+    "mentions": 133,
+    "first_chapter": 1,
+    "by_chapter": [
+     6,
+     2,
+     5,
+     16,
+     37,
+     31,
+     2,
+     1,
+     3,
+     30
+    ]
+   },
+   {
+    "id": "Lane",
+    "mentions": 131,
+    "first_chapter": 1,
+    "by_chapter": [
+     5,
+     1,
+     1,
+     3,
+     84,
+     13,
+     9,
+     3,
+     2,
+     10
+    ]
+   },
+   {
+    "id": "Massignon",
+    "mentions": 102,
+    "first_chapter": 1,
+    "by_chapter": [
+     1,
+     0,
+     2,
+     0,
+     0,
+     2,
+     28,
+     50,
+     1,
+     18
+    ]
+   }
+  ],
+  "edges": [
+   {
+    "a": "Orient",
+    "b": "Orientalism",
+    "w": 170
+   },
+   {
+    "a": "Orient",
+    "b": "Orientalist",
+    "w": 137
+   },
+   {
+    "a": "Orientalism",
+    "b": "Orientalist",
+    "w": 126
+   },
+   {
+    "a": "Islam",
+    "b": "Orient",
+    "w": 103
+   },
+   {
+    "a": "Islam",
+    "b": "Orientalism",
+    "w": 96
+   },
+   {
+    "a": "Orient",
+    "b": "West",
+    "w": 94
+   },
+   {
+    "a": "Europe",
+    "b": "Orient",
+    "w": 92
+   },
+   {
+    "a": "Orientalism",
+    "b": "West",
+    "w": 87
+   },
+   {
+    "a": "Islam",
+    "b": "Orientalist",
+    "w": 78
+   },
+   {
+    "a": "Europe",
+    "b": "Orientalism",
+    "w": 70
+   },
+   {
+    "a": "Orientalist",
+    "b": "West",
+    "w": 65
+   },
+   {
+    "a": "Islam",
+    "b": "West",
+    "w": 61
+   },
+   {
+    "a": "Europe",
+    "b": "Orientalist",
+    "w": 54
+   },
+   {
+    "a": "Europe",
+    "b": "Islam",
+    "w": 52
+   },
+   {
+    "a": "Flaubert",
+    "b": "Orient",
+    "w": 51
+   },
+   {
+    "a": "Lane",
+    "b": "Orient",
+    "w": 51
+   },
+   {
+    "a": "Europe",
+    "b": "West",
+    "w": 50
+   },
+   {
+    "a": "Orient",
+    "b": "Renan",
+    "w": 49
+   },
+   {
+    "a": "Orientalism",
+    "b": "Renan",
+    "w": 47
+   },
+   {
+    "a": "Egypt",
+    "b": "Orient",
+    "w": 47
+   },
+   {
+    "a": "Orientalist",
+    "b": "Renan",
+    "w": 46
+   },
+   {
+    "a": "Lane",
+    "b": "Orientalist",
+    "w": 40
+   },
+   {
+    "a": "Flaubert",
+    "b": "Orientalism",
+    "w": 37
+   },
+   {
+    "a": "Egypt",
+    "b": "Orientalism",
+    "w": 36
+   },
+   {
+    "a": "Egypt",
+    "b": "Orientalist",
+    "w": 35
+   },
+   {
+    "a": "Lane",
+    "b": "Orientalism",
+    "w": 35
+   },
+   {
+    "a": "Gibb",
+    "b": "Islam",
+    "w": 33
+   },
+   {
+    "a": "Flaubert",
+    "b": "Orientalist",
+    "w": 33
+   },
+   {
+    "a": "Gibb",
+    "b": "Orient",
+    "w": 31
+   },
+   {
+    "a": "Gibb",
+    "b": "Orientalism",
+    "w": 28
+   },
+   {
+    "a": "Egypt",
+    "b": "Islam",
+    "w": 27
+   },
+   {
+    "a": "Egypt",
+    "b": "Europe",
+    "w": 27
+   },
+   {
+    "a": "Gibb",
+    "b": "Orientalist",
+    "w": 26
+   },
+   {
+    "a": "Egypt",
+    "b": "West",
+    "w": 25
+   },
+   {
+    "a": "Flaubert",
+    "b": "Lane",
+    "w": 25
+   },
+   {
+    "a": "Islam",
+    "b": "Renan",
+    "w": 24
+   },
+   {
+    "a": "Islam",
+    "b": "Massignon",
+    "w": 24
+   },
+   {
+    "a": "Flaubert",
+    "b": "Renan",
+    "w": 23
+   },
+   {
+    "a": "Massignon",
+    "b": "Orient",
+    "w": 23
+   },
+   {
+    "a": "Lane",
+    "b": "Renan",
+    "w": 22
+   },
+   {
+    "a": "Europe",
+    "b": "Renan",
+    "w": 22
+   },
+   {
+    "a": "Massignon",
+    "b": "Orientalism",
+    "w": 22
+   },
+   {
+    "a": "Gibb",
+    "b": "Massignon",
+    "w": 20
+   },
+   {
+    "a": "Egypt",
+    "b": "Lane",
+    "w": 18
+   },
+   {
+    "a": "Europe",
+    "b": "Flaubert",
+    "w": 18
+   },
+   {
+    "a": "Massignon",
+    "b": "Orientalist",
+    "w": 18
+   },
+   {
+    "a": "Europe",
+    "b": "Lane",
+    "w": 17
+   },
+   {
+    "a": "Flaubert",
+    "b": "Islam",
+    "w": 16
+   },
+   {
+    "a": "Renan",
+    "b": "West",
+    "w": 16
+   },
+   {
+    "a": "Egypt",
+    "b": "Flaubert",
+    "w": 16
+   },
+   {
+    "a": "Lane",
+    "b": "West",
+    "w": 14
+   },
+   {
+    "a": "Gibb",
+    "b": "West",
+    "w": 13
+   },
+   {
+    "a": "Massignon",
+    "b": "West",
+    "w": 12
+   },
+   {
+    "a": "Flaubert",
+    "b": "West",
+    "w": 10
+   },
+   {
+    "a": "Egypt",
+    "b": "Renan",
+    "w": 10
+   },
+   {
+    "a": "Islam",
+    "b": "Lane",
+    "w": 10
+   },
+   {
+    "a": "Europe",
+    "b": "Massignon",
+    "w": 10
+   },
+   {
+    "a": "Gibb",
+    "b": "Renan",
+    "w": 10
+   },
+   {
+    "a": "Egypt",
+    "b": "Gibb",
+    "w": 9
+   },
+   {
+    "a": "Flaubert",
+    "b": "Gibb",
+    "w": 9
+   },
+   {
+    "a": "Europe",
+    "b": "Gibb",
+    "w": 9
+   },
+   {
+    "a": "Massignon",
+    "b": "Renan",
+    "w": 6
+   },
+   {
+    "a": "Egypt",
+    "b": "Massignon",
+    "w": 6
+   },
+   {
+    "a": "Gibb",
+    "b": "Lane",
+    "w": 4
+   },
+   {
+    "a": "Lane",
+    "b": "Massignon",
+    "w": 4
+   },
+   {
+    "a": "Flaubert",
+    "b": "Massignon",
+    "w": 4
+   }
+  ],
+  "slices": 10,
+  "method": "The most-named proper nouns in HathiTrust's per-page word counts (can include places). Two are linked when named on the same page 3+ times. Columns are tenths of the book."
+ }
+}

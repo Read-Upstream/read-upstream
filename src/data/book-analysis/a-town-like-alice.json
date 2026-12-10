@@ -1,0 +1,871 @@
+{
+ "slug": "a-town-like-alice",
+ "source": {
+  "name": "HathiTrust",
+  "id": "pst.000001408348",
+  "title": "A town like Alice /",
+  "url": "https://babel.hathitrust.org/cgi/pt?id=pst.000001408348",
+  "edition": "1953"
+ },
+ "method": "word-counts",
+ "auto": true,
+ "role": "page",
+ "label": null,
+ "words": 121698,
+ "sentences": 8977,
+ "pages": 338,
+ "hours_silent": 8.1,
+ "hours_aloud": 13.5,
+ "difficulty": {
+  "fk_grade": 4.8,
+  "words_per_sentence": 13.6,
+  "median_sentence": null,
+  "long_sentence_share": null,
+  "syllables_per_word": 1.28
+ },
+ "dialogue_share": null,
+ "generated": "2026-12-10",
+ "vocabulary": {
+  "unique_words": 7103,
+  "ttr_1000": 0.377,
+  "rare_share": 0.0245,
+  "distinctive": [
+   {
+    "w": "poddy",
+    "n": 15
+   },
+   {
+    "w": "bonza",
+    "n": 22
+   },
+   {
+    "w": "atap",
+    "n": 10
+   },
+   {
+    "w": "stockmen",
+    "n": 17
+   },
+   {
+    "w": "sarong",
+    "n": 25
+   },
+   {
+    "w": "headman",
+    "n": 28
+   },
+   {
+    "w": "veranda",
+    "n": 77
+   },
+   {
+    "w": "ringers",
+    "n": 24
+   },
+   {
+    "w": "grinned",
+    "n": 40
+   },
+   {
+    "w": "wallaby",
+    "n": 19
+   },
+   {
+    "w": "wearily",
+    "n": 9
+   },
+   {
+    "w": "enquired",
+    "n": 11
+   },
+   {
+    "w": "mems",
+    "n": 14
+   },
+   {
+    "w": "typist",
+    "n": 14
+   },
+   {
+    "w": "parlour",
+    "n": 44
+   },
+   {
+    "w": "aerodrome",
+    "n": 11
+   },
+   {
+    "w": "dysentery",
+    "n": 17
+   },
+   {
+    "w": "quinine",
+    "n": 9
+   },
+   {
+    "w": "outback",
+    "n": 39
+   },
+   {
+    "w": "nodded",
+    "n": 56
+   },
+   {
+    "w": "creeks",
+    "n": 25
+   },
+   {
+    "w": "thoughtfully",
+    "n": 19
+   },
+   {
+    "w": "paused",
+    "n": 45
+   },
+   {
+    "w": "ringer",
+    "n": 21
+   }
+  ],
+  "words_to_know": [
+   {
+    "w": "veranda",
+    "n": 77
+   },
+   {
+    "w": "parlour",
+    "n": 44
+   },
+   {
+    "w": "grinned",
+    "n": 40
+   },
+   {
+    "w": "outback",
+    "n": 39
+   },
+   {
+    "w": "headman",
+    "n": 28
+   },
+   {
+    "w": "sarong",
+    "n": 25
+   },
+   {
+    "w": "creeks",
+    "n": 25
+   },
+   {
+    "w": "ringers",
+    "n": 24
+   },
+   {
+    "w": "ringer",
+    "n": 21
+   },
+   {
+    "w": "wallaby",
+    "n": 19
+   },
+   {
+    "w": "thoughtfully",
+    "n": 19
+   },
+   {
+    "w": "aeroplane",
+    "n": 19
+   },
+   {
+    "w": "tarmac",
+    "n": 17
+   },
+   {
+    "w": "dysentery",
+    "n": 17
+   },
+   {
+    "w": "corral",
+    "n": 16
+   },
+   {
+    "w": "typist",
+    "n": 14
+   },
+   {
+    "w": "glanced",
+    "n": 14
+   },
+   {
+    "w": "bathed",
+    "n": 14
+   },
+   {
+    "w": "bathe",
+    "n": 14
+   },
+   {
+    "w": "hesitated",
+    "n": 13
+   },
+   {
+    "w": "shillings",
+    "n": 11
+   },
+   {
+    "w": "enquired",
+    "n": 11
+   },
+   {
+    "w": "curiously",
+    "n": 11
+   },
+   {
+    "w": "cholera",
+    "n": 11
+   },
+   {
+    "w": "aerodrome",
+    "n": 11
+   },
+   {
+    "w": "strolled",
+    "n": 10
+   },
+   {
+    "w": "womans",
+    "n": 9
+   },
+   {
+    "w": "wearily",
+    "n": 9
+   },
+   {
+    "w": "squatting",
+    "n": 9
+   },
+   {
+    "w": "shorthand",
+    "n": 9
+   }
+  ]
+ },
+ "arc": {
+  "points": [
+   -0.875,
+   -0.767,
+   -0.727,
+   -0.672,
+   -0.658,
+   -0.549,
+   -0.606,
+   -0.638,
+   -0.715,
+   -0.863,
+   -1.119,
+   -1.356,
+   -1.614,
+   -1.821,
+   -2.017,
+   -2.126,
+   -2.202,
+   -2.217,
+   -2.162,
+   -1.971,
+   -1.765,
+   -1.548,
+   -1.341,
+   -1.146,
+   -0.971,
+   -0.84,
+   -0.758,
+   -0.693,
+   -0.705,
+   -0.661,
+   -0.639,
+   -0.623,
+   -0.598,
+   -0.564,
+   -0.484,
+   -0.373,
+   -0.289,
+   -0.185,
+   -0.201,
+   -0.158,
+   -0.104,
+   -0.048,
+   0.03,
+   0.052,
+   0.075,
+   0.112,
+   0.198,
+   0.39,
+   0.508,
+   0.592,
+   0.656,
+   0.711,
+   0.779,
+   0.82,
+   0.898,
+   0.895,
+   0.825,
+   0.785,
+   0.768,
+   0.766,
+   0.748,
+   0.74,
+   0.746,
+   0.713,
+   0.735,
+   0.801,
+   0.888,
+   0.995,
+   1.077,
+   1.119,
+   1.164,
+   1.217,
+   1.237,
+   1.229,
+   1.178,
+   1.078,
+   0.929,
+   0.802,
+   0.691,
+   0.556,
+   0.37,
+   0.234,
+   0.104,
+   -0.039,
+   -0.135,
+   -0.207,
+   -0.265,
+   -0.25,
+   -0.159,
+   0.007,
+   0.18,
+   0.374,
+   0.646,
+   0.898,
+   1.198,
+   1.506,
+   1.663,
+   1.791,
+   1.91,
+   2.038
+  ],
+  "chapter_marks": [],
+  "method": "VADER word sentiment on each page's word counts (no text), 100 equal slices, smoothed, z-scored"
+ },
+ "cast": {
+  "nodes": [
+   {
+    "id": "Jean",
+    "mentions": 427,
+    "first_chapter": 1,
+    "by_chapter": [
+     25,
+     69,
+     58,
+     40,
+     27,
+     100,
+     30,
+     16,
+     26,
+     36
+    ]
+   },
+   {
+    "id": "Joe",
+    "mentions": 330,
+    "first_chapter": 3,
+    "by_chapter": [
+     0,
+     0,
+     12,
+     1,
+     28,
+     39,
+     54,
+     78,
+     79,
+     39
+    ]
+   },
+   {
+    "id": "Willstown",
+    "mentions": 169,
+    "first_chapter": 5,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     0,
+     16,
+     28,
+     34,
+     34,
+     25,
+     32
+    ]
+   },
+   {
+    "id": "Paget",
+    "mentions": 147,
+    "first_chapter": 1,
+    "by_chapter": [
+     49,
+     3,
+     3,
+     3,
+     37,
+     15,
+     15,
+     8,
+     5,
+     9
+    ]
+   },
+   {
+    "id": "Harman",
+    "mentions": 144,
+    "first_chapter": 3,
+    "by_chapter": [
+     0,
+     0,
+     18,
+     2,
+     39,
+     36,
+     15,
+     4,
+     19,
+     11
+    ]
+   },
+   {
+    "id": "England",
+    "mentions": 116,
+    "first_chapter": 1,
+    "by_chapter": [
+     7,
+     4,
+     4,
+     7,
+     19,
+     32,
+     23,
+     13,
+     2,
+     5
+    ]
+   },
+   {
+    "id": "Midhurst",
+    "mentions": 106,
+    "first_chapter": 5,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     0,
+     16,
+     6,
+     12,
+     15,
+     32,
+     25
+    ]
+   },
+   {
+    "id": "Cairns",
+    "mentions": 91,
+    "first_chapter": 5,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     0,
+     9,
+     18,
+     31,
+     10,
+     6,
+     17
+    ]
+   },
+   {
+    "id": "Alice",
+    "mentions": 76,
+    "first_chapter": 1,
+    "by_chapter": [
+     1,
+     0,
+     8,
+     1,
+     24,
+     19,
+     11,
+     6,
+     0,
+     6
+    ]
+   },
+   {
+    "id": "Kuantan",
+    "mentions": 71,
+    "first_chapter": 3,
+    "by_chapter": [
+     0,
+     0,
+     40,
+     18,
+     6,
+     1,
+     6,
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "id": "Malaya",
+    "mentions": 69,
+    "first_chapter": 1,
+    "by_chapter": [
+     18,
+     9,
+     5,
+     15,
+     8,
+     1,
+     8,
+     3,
+     0,
+     2
+    ]
+   },
+   {
+    "id": "Kuala",
+    "mentions": 63,
+    "first_chapter": 1,
+    "by_chapter": [
+     5,
+     29,
+     1,
+     19,
+     6,
+     0,
+     3,
+     0,
+     0,
+     0
+    ]
+   }
+  ],
+  "edges": [
+   {
+    "a": "Jean",
+    "b": "Joe",
+    "w": 70
+   },
+   {
+    "a": "Harman",
+    "b": "Joe",
+    "w": 66
+   },
+   {
+    "a": "Joe",
+    "b": "Willstown",
+    "w": 59
+   },
+   {
+    "a": "Jean",
+    "b": "Paget",
+    "w": 55
+   },
+   {
+    "a": "Joe",
+    "b": "Midhurst",
+    "w": 54
+   },
+   {
+    "a": "Harman",
+    "b": "Jean",
+    "w": 52
+   },
+   {
+    "a": "Jean",
+    "b": "Willstown",
+    "w": 46
+   },
+   {
+    "a": "Midhurst",
+    "b": "Willstown",
+    "w": 40
+   },
+   {
+    "a": "England",
+    "b": "Jean",
+    "w": 39
+   },
+   {
+    "a": "Cairns",
+    "b": "Willstown",
+    "w": 38
+   },
+   {
+    "a": "Harman",
+    "b": "Willstown",
+    "w": 37
+   },
+   {
+    "a": "Cairns",
+    "b": "Joe",
+    "w": 34
+   },
+   {
+    "a": "Joe",
+    "b": "Paget",
+    "w": 32
+   },
+   {
+    "a": "England",
+    "b": "Joe",
+    "w": 32
+   },
+   {
+    "a": "Harman",
+    "b": "Paget",
+    "w": 30
+   },
+   {
+    "a": "England",
+    "b": "Willstown",
+    "w": 30
+   },
+   {
+    "a": "England",
+    "b": "Paget",
+    "w": 29
+   },
+   {
+    "a": "Paget",
+    "b": "Willstown",
+    "w": 29
+   },
+   {
+    "a": "Jean",
+    "b": "Kuantan",
+    "w": 28
+   },
+   {
+    "a": "Harman",
+    "b": "Midhurst",
+    "w": 28
+   },
+   {
+    "a": "Jean",
+    "b": "Kuala",
+    "w": 27
+   },
+   {
+    "a": "Jean",
+    "b": "Midhurst",
+    "w": 27
+   },
+   {
+    "a": "Cairns",
+    "b": "Jean",
+    "w": 27
+   },
+   {
+    "a": "Jean",
+    "b": "Malaya",
+    "w": 25
+   },
+   {
+    "a": "Alice",
+    "b": "Joe",
+    "w": 24
+   },
+   {
+    "a": "England",
+    "b": "Harman",
+    "w": 24
+   },
+   {
+    "a": "Cairns",
+    "b": "Harman",
+    "w": 22
+   },
+   {
+    "a": "Alice",
+    "b": "Harman",
+    "w": 21
+   },
+   {
+    "a": "Cairns",
+    "b": "England",
+    "w": 21
+   },
+   {
+    "a": "Cairns",
+    "b": "Midhurst",
+    "w": 20
+   },
+   {
+    "a": "Malaya",
+    "b": "Paget",
+    "w": 19
+   },
+   {
+    "a": "Alice",
+    "b": "Jean",
+    "w": 18
+   },
+   {
+    "a": "England",
+    "b": "Midhurst",
+    "w": 17
+   },
+   {
+    "a": "Cairns",
+    "b": "Paget",
+    "w": 17
+   },
+   {
+    "a": "England",
+    "b": "Malaya",
+    "w": 14
+   },
+   {
+    "a": "Kuala",
+    "b": "Malaya",
+    "w": 14
+   },
+   {
+    "a": "Joe",
+    "b": "Malaya",
+    "w": 14
+   },
+   {
+    "a": "Alice",
+    "b": "England",
+    "w": 14
+   },
+   {
+    "a": "Midhurst",
+    "b": "Paget",
+    "w": 13
+   },
+   {
+    "a": "Alice",
+    "b": "Willstown",
+    "w": 13
+   },
+   {
+    "a": "Joe",
+    "b": "Kuantan",
+    "w": 11
+   },
+   {
+    "a": "England",
+    "b": "Kuala",
+    "w": 8
+   },
+   {
+    "a": "Kuantan",
+    "b": "Malaya",
+    "w": 8
+   },
+   {
+    "a": "Harman",
+    "b": "Malaya",
+    "w": 8
+   },
+   {
+    "a": "Malaya",
+    "b": "Willstown",
+    "w": 8
+   },
+   {
+    "a": "Alice",
+    "b": "Midhurst",
+    "w": 8
+   },
+   {
+    "a": "Kuantan",
+    "b": "Paget",
+    "w": 7
+   },
+   {
+    "a": "Harman",
+    "b": "Kuantan",
+    "w": 7
+   },
+   {
+    "a": "Kuala",
+    "b": "Kuantan",
+    "w": 7
+   },
+   {
+    "a": "Alice",
+    "b": "Paget",
+    "w": 7
+   },
+   {
+    "a": "Kuala",
+    "b": "Paget",
+    "w": 6
+   },
+   {
+    "a": "England",
+    "b": "Kuantan",
+    "w": 6
+   },
+   {
+    "a": "Joe",
+    "b": "Kuala",
+    "w": 6
+   },
+   {
+    "a": "Alice",
+    "b": "Cairns",
+    "w": 6
+   },
+   {
+    "a": "Harman",
+    "b": "Kuala",
+    "w": 4
+   },
+   {
+    "a": "Alice",
+    "b": "Kuala",
+    "w": 4
+   },
+   {
+    "a": "Cairns",
+    "b": "Malaya",
+    "w": 4
+   },
+   {
+    "a": "Alice",
+    "b": "Kuantan",
+    "w": 3
+   },
+   {
+    "a": "Alice",
+    "b": "Malaya",
+    "w": 3
+   },
+   {
+    "a": "Malaya",
+    "b": "Midhurst",
+    "w": 3
+   }
+  ],
+  "slices": 10,
+  "method": "The most-named proper nouns in HathiTrust's per-page word counts (can include places). Two are linked when named on the same page 3+ times. Columns are tenths of the book."
+ }
+}

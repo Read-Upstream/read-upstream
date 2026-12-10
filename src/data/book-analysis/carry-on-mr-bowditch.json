@@ -1,0 +1,816 @@
+{
+ "slug": "carry-on-mr-bowditch",
+ "source": {
+  "name": "HathiTrust",
+  "id": "pst.000044243555",
+  "title": "Carry on, Mr. Bowditch /",
+  "url": "https://babel.hathitrust.org/cgi/pt?id=pst.000044243555",
+  "edition": "1955"
+ },
+ "method": "word-counts",
+ "auto": true,
+ "role": "page",
+ "label": null,
+ "words": 58341,
+ "sentences": 6876,
+ "pages": 258,
+ "hours_silent": 3.9,
+ "hours_aloud": 6.5,
+ "difficulty": {
+  "fk_grade": 2.8,
+  "words_per_sentence": 8.5,
+  "median_sentence": null,
+  "long_sentence_share": null,
+  "syllables_per_word": 1.28
+ },
+ "dialogue_share": null,
+ "generated": "2026-12-10",
+ "vocabulary": {
+  "unique_words": 4494,
+  "ttr_1000": 0.39,
+  "rare_share": 0.039,
+  "distinctive": [
+   {
+    "w": "chandlery",
+    "n": 47
+   },
+   {
+    "w": "lunars",
+    "n": 16
+   },
+   {
+    "w": "supercargo",
+    "n": 10
+   },
+   {
+    "w": "larboard",
+    "n": 9
+   },
+   {
+    "w": "becalmed",
+    "n": 11
+   },
+   {
+    "w": "sextant",
+    "n": 18
+   },
+   {
+    "w": "topside",
+    "n": 20
+   },
+   {
+    "w": "privateer",
+    "n": 24
+   },
+   {
+    "w": "grinned",
+    "n": 50
+   },
+   {
+    "w": "gulped",
+    "n": 9
+   },
+   {
+    "w": "bellowed",
+    "n": 10
+   },
+   {
+    "w": "growled",
+    "n": 17
+   },
+   {
+    "w": "shivered",
+    "n": 9
+   },
+   {
+    "w": "dato",
+    "n": 9
+   },
+   {
+    "w": "muttered",
+    "n": 22
+   },
+   {
+    "w": "chuckled",
+    "n": 33
+   },
+   {
+    "w": "blubber",
+    "n": 9
+   },
+   {
+    "w": "roared",
+    "n": 27
+   },
+   {
+    "w": "glared",
+    "n": 8
+   },
+   {
+    "w": "sighed",
+    "n": 26
+   },
+   {
+    "w": "gasped",
+    "n": 15
+   },
+   {
+    "w": "stared",
+    "n": 66
+   },
+   {
+    "w": "windward",
+    "n": 10
+   },
+   {
+    "w": "aground",
+    "n": 10
+   }
+  ],
+  "words_to_know": [
+   {
+    "w": "grinned",
+    "n": 50
+   },
+   {
+    "w": "chuckled",
+    "n": 33
+   },
+   {
+    "w": "roared",
+    "n": 27
+   },
+   {
+    "w": "sighed",
+    "n": 26
+   },
+   {
+    "w": "privateer",
+    "n": 24
+   },
+   {
+    "w": "muttered",
+    "n": 22
+   },
+   {
+    "w": "topside",
+    "n": 20
+   },
+   {
+    "w": "hurried",
+    "n": 19
+   },
+   {
+    "w": "starboard",
+    "n": 18
+   },
+   {
+    "w": "sextant",
+    "n": 18
+   },
+   {
+    "w": "growled",
+    "n": 17
+   },
+   {
+    "w": "gasped",
+    "n": 15
+   },
+   {
+    "w": "almanac",
+    "n": 14
+   },
+   {
+    "w": "shilling",
+    "n": 12
+   },
+   {
+    "w": "becalmed",
+    "n": 11
+   },
+   {
+    "w": "windward",
+    "n": 10
+   },
+   {
+    "w": "bellowed",
+    "n": 10
+   },
+   {
+    "w": "aground",
+    "n": 10
+   },
+   {
+    "w": "shivered",
+    "n": 9
+   },
+   {
+    "w": "gulped",
+    "n": 9
+   },
+   {
+    "w": "blubber",
+    "n": 9
+   },
+   {
+    "w": "strode",
+    "n": 8
+   },
+   {
+    "w": "longitude",
+    "n": 8
+   },
+   {
+    "w": "indentured",
+    "n": 8
+   },
+   {
+    "w": "glared",
+    "n": 8
+   },
+   {
+    "w": "blinked",
+    "n": 8
+   },
+   {
+    "w": "shuffled",
+    "n": 7
+   },
+   {
+    "w": "puzzled",
+    "n": 7
+   },
+   {
+    "w": "mathematician",
+    "n": 7
+   },
+   {
+    "w": "indenture",
+    "n": 7
+   }
+  ]
+ },
+ "arc": {
+  "points": [
+   1.213,
+   1.153,
+   1.045,
+   0.971,
+   0.88,
+   0.658,
+   0.5,
+   0.461,
+   0.507,
+   0.499,
+   0.489,
+   0.568,
+   0.626,
+   0.737,
+   0.858,
+   1.023,
+   1.147,
+   1.262,
+   1.381,
+   1.505,
+   1.606,
+   1.736,
+   1.823,
+   1.884,
+   1.878,
+   1.849,
+   1.734,
+   1.614,
+   1.464,
+   1.248,
+   1.03,
+   0.824,
+   0.595,
+   0.363,
+   0.139,
+   0.003,
+   -0.119,
+   -0.194,
+   -0.206,
+   -0.278,
+   -0.356,
+   -0.37,
+   -0.318,
+   -0.303,
+   -0.393,
+   -0.458,
+   -0.515,
+   -0.614,
+   -0.635,
+   -0.668,
+   -0.761,
+   -0.918,
+   -1.003,
+   -1.027,
+   -1.076,
+   -1.195,
+   -1.206,
+   -1.216,
+   -1.12,
+   -0.956,
+   -0.703,
+   -0.512,
+   -0.257,
+   -0.016,
+   0.285,
+   0.443,
+   0.58,
+   0.626,
+   0.667,
+   0.589,
+   0.556,
+   0.463,
+   0.346,
+   0.24,
+   0.174,
+   0.025,
+   -0.123,
+   -0.345,
+   -0.462,
+   -0.588,
+   -0.669,
+   -0.678,
+   -0.733,
+   -0.772,
+   -0.694,
+   -0.679,
+   -0.596,
+   -0.576,
+   -0.589,
+   -0.734,
+   -0.928,
+   -1.12,
+   -1.284,
+   -1.531,
+   -1.661,
+   -1.822,
+   -1.953,
+   -2.083,
+   -2.12,
+   -2.138
+  ],
+  "chapter_marks": [],
+  "method": "VADER word sentiment on each page's word counts (no text), 100 equal slices, smoothed, z-scored"
+ },
+ "cast": {
+  "nodes": [
+   {
+    "id": "Lem",
+    "mentions": 130,
+    "first_chapter": 6,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     62,
+     16,
+     3,
+     20,
+     29
+    ]
+   },
+   {
+    "id": "Bowditch",
+    "mentions": 124,
+    "first_chapter": 1,
+    "by_chapter": [
+     7,
+     5,
+     7,
+     1,
+     25,
+     18,
+     15,
+     18,
+     19,
+     9
+    ]
+   },
+   {
+    "id": "Polly",
+    "mentions": 124,
+    "first_chapter": 1,
+    "by_chapter": [
+     3,
+     2,
+     0,
+     0,
+     4,
+     2,
+     3,
+     15,
+     67,
+     28
+    ]
+   },
+   {
+    "id": "Elizabeth",
+    "mentions": 97,
+    "first_chapter": 3,
+    "by_chapter": [
+     0,
+     0,
+     8,
+     16,
+     6,
+     7,
+     46,
+     14,
+     0,
+     0
+    ]
+   },
+   {
+    "id": "Salem",
+    "mentions": 93,
+    "first_chapter": 1,
+    "by_chapter": [
+     12,
+     13,
+     9,
+     8,
+     3,
+     3,
+     8,
+     11,
+     16,
+     10
+    ]
+   },
+   {
+    "id": "Lizza",
+    "mentions": 89,
+    "first_chapter": 1,
+    "by_chapter": [
+     37,
+     18,
+     27,
+     4,
+     0,
+     1,
+     1,
+     1,
+     0,
+     0
+    ]
+   },
+   {
+    "id": "Mary",
+    "mentions": 70,
+    "first_chapter": 1,
+    "by_chapter": [
+     1,
+     15,
+     13,
+     11,
+     10,
+     3,
+     2,
+     6,
+     9,
+     0
+    ]
+   },
+   {
+    "id": "Astrea",
+    "mentions": 70,
+    "first_chapter": 4,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     1,
+     0,
+     28,
+     13,
+     21,
+     7,
+     0
+    ]
+   },
+   {
+    "id": "Hab",
+    "mentions": 66,
+    "first_chapter": 1,
+    "by_chapter": [
+     37,
+     5,
+     12,
+     2,
+     0,
+     1,
+     0,
+     6,
+     3,
+     0
+    ]
+   },
+   {
+    "id": "Derby",
+    "mentions": 57,
+    "first_chapter": 1,
+    "by_chapter": [
+     1,
+     12,
+     1,
+     20,
+     1,
+     7,
+     10,
+     5,
+     0,
+     0
+    ]
+   },
+   {
+    "id": "Lupe",
+    "mentions": 56,
+    "first_chapter": 8,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     31,
+     5,
+     20
+    ]
+   },
+   {
+    "id": "David",
+    "mentions": 51,
+    "first_chapter": 3,
+    "by_chapter": [
+     0,
+     0,
+     16,
+     16,
+     5,
+     0,
+     14,
+     0,
+     0,
+     0
+    ]
+   }
+  ],
+  "edges": [
+   {
+    "a": "Polly",
+    "b": "Salem",
+    "w": 22
+   },
+   {
+    "a": "Bowditch",
+    "b": "Lem",
+    "w": 19
+   },
+   {
+    "a": "Bowditch",
+    "b": "Polly",
+    "w": 17
+   },
+   {
+    "a": "Astrea",
+    "b": "Bowditch",
+    "w": 17
+   },
+   {
+    "a": "Bowditch",
+    "b": "Salem",
+    "w": 15
+   },
+   {
+    "a": "Astrea",
+    "b": "Lem",
+    "w": 15
+   },
+   {
+    "a": "Lizza",
+    "b": "Mary",
+    "w": 14
+   },
+   {
+    "a": "Bowditch",
+    "b": "Elizabeth",
+    "w": 14
+   },
+   {
+    "a": "David",
+    "b": "Mary",
+    "w": 13
+   },
+   {
+    "a": "Astrea",
+    "b": "Elizabeth",
+    "w": 13
+   },
+   {
+    "a": "Mary",
+    "b": "Polly",
+    "w": 12
+   },
+   {
+    "a": "Lem",
+    "b": "Polly",
+    "w": 12
+   },
+   {
+    "a": "Derby",
+    "b": "Salem",
+    "w": 11
+   },
+   {
+    "a": "Elizabeth",
+    "b": "Salem",
+    "w": 11
+   },
+   {
+    "a": "Hab",
+    "b": "Salem",
+    "w": 10
+   },
+   {
+    "a": "David",
+    "b": "Elizabeth",
+    "w": 10
+   },
+   {
+    "a": "Mary",
+    "b": "Salem",
+    "w": 9
+   },
+   {
+    "a": "Hab",
+    "b": "Lizza",
+    "w": 9
+   },
+   {
+    "a": "Hab",
+    "b": "Mary",
+    "w": 9
+   },
+   {
+    "a": "Lizza",
+    "b": "Salem",
+    "w": 8
+   },
+   {
+    "a": "David",
+    "b": "Lizza",
+    "w": 8
+   },
+   {
+    "a": "Lem",
+    "b": "Salem",
+    "w": 8
+   },
+   {
+    "a": "Bowditch",
+    "b": "Lizza",
+    "w": 7
+   },
+   {
+    "a": "Bowditch",
+    "b": "Mary",
+    "w": 7
+   },
+   {
+    "a": "Elizabeth",
+    "b": "Lizza",
+    "w": 7
+   },
+   {
+    "a": "Elizabeth",
+    "b": "Mary",
+    "w": 7
+   },
+   {
+    "a": "Astrea",
+    "b": "Salem",
+    "w": 7
+   },
+   {
+    "a": "Bowditch",
+    "b": "Lupe",
+    "w": 7
+   },
+   {
+    "a": "Hab",
+    "b": "Polly",
+    "w": 6
+   },
+   {
+    "a": "Derby",
+    "b": "Lizza",
+    "w": 6
+   },
+   {
+    "a": "Derby",
+    "b": "Polly",
+    "w": 6
+   },
+   {
+    "a": "Astrea",
+    "b": "Derby",
+    "w": 6
+   },
+   {
+    "a": "Derby",
+    "b": "Hab",
+    "w": 5
+   },
+   {
+    "a": "Derby",
+    "b": "Mary",
+    "w": 5
+   },
+   {
+    "a": "Bowditch",
+    "b": "Derby",
+    "w": 5
+   },
+   {
+    "a": "Astrea",
+    "b": "Polly",
+    "w": 5
+   },
+   {
+    "a": "Elizabeth",
+    "b": "Lem",
+    "w": 5
+   },
+   {
+    "a": "Lem",
+    "b": "Lupe",
+    "w": 5
+   },
+   {
+    "a": "Lupe",
+    "b": "Polly",
+    "w": 5
+   },
+   {
+    "a": "Lupe",
+    "b": "Salem",
+    "w": 5
+   },
+   {
+    "a": "David",
+    "b": "Salem",
+    "w": 4
+   },
+   {
+    "a": "Elizabeth",
+    "b": "Polly",
+    "w": 4
+   },
+   {
+    "a": "Astrea",
+    "b": "Mary",
+    "w": 4
+   },
+   {
+    "a": "Derby",
+    "b": "Elizabeth",
+    "w": 4
+   },
+   {
+    "a": "Lizza",
+    "b": "Polly",
+    "w": 3
+   },
+   {
+    "a": "Bowditch",
+    "b": "Hab",
+    "w": 3
+   },
+   {
+    "a": "Bowditch",
+    "b": "David",
+    "w": 3
+   },
+   {
+    "a": "David",
+    "b": "Derby",
+    "w": 3
+   },
+   {
+    "a": "Astrea",
+    "b": "Lupe",
+    "w": 3
+   }
+  ],
+  "slices": 10,
+  "method": "The most-named proper nouns in HathiTrust's per-page word counts (can include places). Two are linked when named on the same page 3+ times. Columns are tenths of the book."
+ }
+}

@@ -1,0 +1,901 @@
+{
+ "slug": "samuel-johnson",
+ "source": {
+  "name": "HathiTrust",
+  "id": "mdp.39015000225246",
+  "title": "Samuel Johnson /",
+  "url": "https://babel.hathitrust.org/cgi/pt?id=mdp.39015000225246",
+  "edition": "1977"
+ },
+ "method": "word-counts",
+ "auto": true,
+ "role": "page",
+ "label": null,
+ "words": 281468,
+ "sentences": 12543,
+ "pages": 744,
+ "hours_silent": 18.8,
+ "hours_aloud": 31.3,
+ "difficulty": {
+  "fk_grade": 10.8,
+  "words_per_sentence": 22.4,
+  "median_sentence": null,
+  "long_sentence_share": null,
+  "syllables_per_word": 1.49
+ },
+ "dialogue_share": null,
+ "generated": "2026-12-10",
+ "vocabulary": {
+  "unique_words": 14670,
+  "ttr_1000": 0.44,
+  "rare_share": 0.0375,
+  "distinctive": [
+   {
+    "w": "poignance",
+    "n": 8
+   },
+   {
+    "w": "malignity",
+    "n": 12
+   },
+   {
+    "w": "assimilative",
+    "n": 10
+   },
+   {
+    "w": "neoclassic",
+    "n": 11
+   },
+   {
+    "w": "passim",
+    "n": 24
+   },
+   {
+    "w": "satiric",
+    "n": 30
+   },
+   {
+    "w": "indolence",
+    "n": 15
+   },
+   {
+    "w": "publick",
+    "n": 12
+   },
+   {
+    "w": "moralist",
+    "n": 16
+   },
+   {
+    "w": "prefaces",
+    "n": 17
+   },
+   {
+    "w": "straggler",
+    "n": 9
+   },
+   {
+    "w": "idleness",
+    "n": 25
+   },
+   {
+    "w": "superego",
+    "n": 14
+   },
+   {
+    "w": "reductionism",
+    "n": 9
+   },
+   {
+    "w": "convulsive",
+    "n": 10
+   },
+   {
+    "w": "essentialism",
+    "n": 9
+   },
+   {
+    "w": "scruples",
+    "n": 23
+   },
+   {
+    "w": "hesitations",
+    "n": 8
+   },
+   {
+    "w": "transl",
+    "n": 14
+   },
+   {
+    "w": "gratify",
+    "n": 9
+   },
+   {
+    "w": "couplet",
+    "n": 15
+   },
+   {
+    "w": "shew",
+    "n": 12
+   },
+   {
+    "w": "lodgings",
+    "n": 28
+   },
+   {
+    "w": "odes",
+    "n": 11
+   }
+  ],
+  "words_to_know": [
+   {
+    "w": "thirties",
+    "n": 39
+   },
+   {
+    "w": "bookshop",
+    "n": 37
+   },
+   {
+    "w": "pamphlets",
+    "n": 36
+   },
+   {
+    "w": "fifties",
+    "n": 34
+   },
+   {
+    "w": "doubtless",
+    "n": 34
+   },
+   {
+    "w": "satiric",
+    "n": 30
+   },
+   {
+    "w": "lodgings",
+    "n": 28
+   },
+   {
+    "w": "clergyman",
+    "n": 26
+   },
+   {
+    "w": "quotations",
+    "n": 25
+   },
+   {
+    "w": "idleness",
+    "n": 25
+   },
+   {
+    "w": "scruples",
+    "n": 23
+   },
+   {
+    "w": "forties",
+    "n": 23
+   },
+   {
+    "w": "bookseller",
+    "n": 23
+   },
+   {
+    "w": "scorn",
+    "n": 19
+   },
+   {
+    "w": "impatience",
+    "n": 19
+   },
+   {
+    "w": "understandably",
+    "n": 18
+   },
+   {
+    "w": "reassurance",
+    "n": 18
+   },
+   {
+    "w": "guineas",
+    "n": 18
+   },
+   {
+    "w": "disregarded",
+    "n": 18
+   },
+   {
+    "w": "biographer",
+    "n": 18
+   },
+   {
+    "w": "prefaces",
+    "n": 17
+   },
+   {
+    "w": "instinctively",
+    "n": 17
+   },
+   {
+    "w": "distilled",
+    "n": 17
+   },
+   {
+    "w": "dictionaries",
+    "n": 17
+   },
+   {
+    "w": "periodical",
+    "n": 16
+   },
+   {
+    "w": "natured",
+    "n": 16
+   },
+   {
+    "w": "moralist",
+    "n": 16
+   },
+   {
+    "w": "hurried",
+    "n": 16
+   },
+   {
+    "w": "headmaster",
+    "n": 16
+   },
+   {
+    "w": "fondness",
+    "n": 16
+   }
+  ]
+ },
+ "arc": {
+  "points": [
+   -0.83,
+   -0.577,
+   -0.303,
+   0.013,
+   0.331,
+   0.845,
+   1.291,
+   1.765,
+   2.053,
+   2.156,
+   2.064,
+   1.824,
+   1.436,
+   0.91,
+   0.4,
+   -0.11,
+   -0.667,
+   -1.121,
+   -1.333,
+   -1.399,
+   -1.32,
+   -1.191,
+   -0.977,
+   -0.814,
+   -0.619,
+   -0.326,
+   -0.047,
+   0.109,
+   0.282,
+   0.402,
+   0.557,
+   0.689,
+   0.797,
+   0.9,
+   0.843,
+   0.744,
+   0.723,
+   0.684,
+   0.575,
+   0.402,
+   0.221,
+   0.094,
+   -0.084,
+   -0.083,
+   -0.052,
+   -0.114,
+   -0.183,
+   -0.132,
+   -0.133,
+   -0.196,
+   -0.357,
+   -0.526,
+   -0.876,
+   -1.178,
+   -1.407,
+   -1.631,
+   -1.911,
+   -2.041,
+   -2.068,
+   -1.906,
+   -1.635,
+   -1.191,
+   -0.867,
+   -0.65,
+   -0.514,
+   -0.483,
+   -0.481,
+   -0.505,
+   -0.628,
+   -0.756,
+   -0.904,
+   -0.94,
+   -0.894,
+   -0.805,
+   -0.478,
+   -0.198,
+   0.062,
+   0.346,
+   0.472,
+   0.514,
+   0.486,
+   0.503,
+   0.602,
+   0.481,
+   0.297,
+   0.111,
+   -0.15,
+   -0.245,
+   -0.286,
+   -0.067,
+   0.099,
+   0.152,
+   0.299,
+   0.586,
+   0.995,
+   1.566,
+   1.834,
+   2.141,
+   2.216,
+   2.314
+  ],
+  "chapter_marks": [],
+  "method": "VADER word sentiment on each page's word counts (no text), 100 equal slices, smoothed, z-scored"
+ },
+ "cast": {
+  "nodes": [
+   {
+    "id": "Johnson",
+    "mentions": 2988,
+    "first_chapter": 1,
+    "by_chapter": [
+     317,
+     286,
+     332,
+     307,
+     279,
+     275,
+     305,
+     291,
+     334,
+     262
+    ]
+   },
+   {
+    "id": "Thrale",
+    "mentions": 552,
+    "first_chapter": 1,
+    "by_chapter": [
+     41,
+     15,
+     13,
+     2,
+     12,
+     29,
+     74,
+     101,
+     144,
+     121
+    ]
+   },
+   {
+    "id": "Boswell",
+    "mentions": 425,
+    "first_chapter": 1,
+    "by_chapter": [
+     33,
+     35,
+     41,
+     14,
+     18,
+     52,
+     34,
+     76,
+     59,
+     63
+    ]
+   },
+   {
+    "id": "John",
+    "mentions": 298,
+    "first_chapter": 1,
+    "by_chapter": [
+     35,
+     30,
+     18,
+     27,
+     17,
+     27,
+     12,
+     21,
+     15,
+     96
+    ]
+   },
+   {
+    "id": "London",
+    "mentions": 249,
+    "first_chapter": 1,
+    "by_chapter": [
+     21,
+     7,
+     66,
+     24,
+     16,
+     26,
+     17,
+     12,
+     15,
+     45
+    ]
+   },
+   {
+    "id": "Oxford",
+    "mentions": 209,
+    "first_chapter": 1,
+    "by_chapter": [
+     10,
+     71,
+     18,
+     22,
+     8,
+     10,
+     23,
+     4,
+     6,
+     37
+    ]
+   },
+   {
+    "id": "William",
+    "mentions": 194,
+    "first_chapter": 1,
+    "by_chapter": [
+     19,
+     21,
+     11,
+     13,
+     8,
+     20,
+     12,
+     6,
+     13,
+     71
+    ]
+   },
+   {
+    "id": "Shakespeare",
+    "mentions": 186,
+    "first_chapter": 1,
+    "by_chapter": [
+     10,
+     0,
+     3,
+     15,
+     7,
+     25,
+     98,
+     2,
+     5,
+     21
+    ]
+   },
+   {
+    "id": "Lichfield",
+    "mentions": 165,
+    "first_chapter": 1,
+    "by_chapter": [
+     45,
+     29,
+     35,
+     4,
+     4,
+     9,
+     7,
+     3,
+     4,
+     25
+    ]
+   },
+   {
+    "id": "Cornelius",
+    "mentions": 149,
+    "first_chapter": 1,
+    "by_chapter": [
+     61,
+     37,
+     8,
+     5,
+     8,
+     5,
+     6,
+     2,
+     8,
+     9
+    ]
+   },
+   {
+    "id": "Tetty",
+    "mentions": 148,
+    "first_chapter": 1,
+    "by_chapter": [
+     1,
+     0,
+     48,
+     26,
+     57,
+     5,
+     1,
+     2,
+     1,
+     7
+    ]
+   },
+   {
+    "id": "Garrick",
+    "mentions": 147,
+    "first_chapter": 1,
+    "by_chapter": [
+     2,
+     11,
+     31,
+     32,
+     8,
+     3,
+     28,
+     5,
+     8,
+     19
+    ]
+   }
+  ],
+  "edges": [
+   {
+    "a": "Boswell",
+    "b": "Johnson",
+    "w": 211
+   },
+   {
+    "a": "Johnson",
+    "b": "Thrale",
+    "w": 190
+   },
+   {
+    "a": "John",
+    "b": "Johnson",
+    "w": 173
+   },
+   {
+    "a": "Johnson",
+    "b": "London",
+    "w": 161
+   },
+   {
+    "a": "Johnson",
+    "b": "William",
+    "w": 120
+   },
+   {
+    "a": "Johnson",
+    "b": "Oxford",
+    "w": 117
+   },
+   {
+    "a": "Johnson",
+    "b": "Lichfield",
+    "w": 109
+   },
+   {
+    "a": "Boswell",
+    "b": "Thrale",
+    "w": 82
+   },
+   {
+    "a": "Johnson",
+    "b": "Shakespeare",
+    "w": 76
+   },
+   {
+    "a": "Garrick",
+    "b": "Johnson",
+    "w": 65
+   },
+   {
+    "a": "Johnson",
+    "b": "Tetty",
+    "w": 64
+   },
+   {
+    "a": "Boswell",
+    "b": "London",
+    "w": 64
+   },
+   {
+    "a": "Cornelius",
+    "b": "Johnson",
+    "w": 63
+   },
+   {
+    "a": "John",
+    "b": "William",
+    "w": 62
+   },
+   {
+    "a": "Boswell",
+    "b": "John",
+    "w": 61
+   },
+   {
+    "a": "John",
+    "b": "Thrale",
+    "w": 57
+   },
+   {
+    "a": "Boswell",
+    "b": "William",
+    "w": 47
+   },
+   {
+    "a": "London",
+    "b": "Thrale",
+    "w": 46
+   },
+   {
+    "a": "John",
+    "b": "Lichfield",
+    "w": 45
+   },
+   {
+    "a": "John",
+    "b": "Oxford",
+    "w": 44
+   },
+   {
+    "a": "Lichfield",
+    "b": "Oxford",
+    "w": 39
+   },
+   {
+    "a": "John",
+    "b": "London",
+    "w": 39
+   },
+   {
+    "a": "Lichfield",
+    "b": "London",
+    "w": 38
+   },
+   {
+    "a": "London",
+    "b": "Oxford",
+    "w": 37
+   },
+   {
+    "a": "Boswell",
+    "b": "Oxford",
+    "w": 36
+   },
+   {
+    "a": "Boswell",
+    "b": "Lichfield",
+    "w": 34
+   },
+   {
+    "a": "London",
+    "b": "Tetty",
+    "w": 32
+   },
+   {
+    "a": "Oxford",
+    "b": "Thrale",
+    "w": 31
+   },
+   {
+    "a": "Oxford",
+    "b": "William",
+    "w": 31
+   },
+   {
+    "a": "Thrale",
+    "b": "William",
+    "w": 29
+   },
+   {
+    "a": "Lichfield",
+    "b": "Thrale",
+    "w": 28
+   },
+   {
+    "a": "Lichfield",
+    "b": "William",
+    "w": 26
+   },
+   {
+    "a": "Boswell",
+    "b": "Garrick",
+    "w": 26
+   },
+   {
+    "a": "Garrick",
+    "b": "London",
+    "w": 26
+   },
+   {
+    "a": "Shakespeare",
+    "b": "William",
+    "w": 25
+   },
+   {
+    "a": "London",
+    "b": "William",
+    "w": 24
+   },
+   {
+    "a": "John",
+    "b": "Tetty",
+    "w": 23
+   },
+   {
+    "a": "Cornelius",
+    "b": "Oxford",
+    "w": 22
+   },
+   {
+    "a": "Garrick",
+    "b": "Lichfield",
+    "w": 22
+   },
+   {
+    "a": "Garrick",
+    "b": "Tetty",
+    "w": 22
+   },
+   {
+    "a": "Garrick",
+    "b": "John",
+    "w": 22
+   },
+   {
+    "a": "Cornelius",
+    "b": "Thrale",
+    "w": 21
+   },
+   {
+    "a": "Boswell",
+    "b": "Tetty",
+    "w": 20
+   },
+   {
+    "a": "Cornelius",
+    "b": "London",
+    "w": 19
+   },
+   {
+    "a": "Cornelius",
+    "b": "John",
+    "w": 19
+   },
+   {
+    "a": "John",
+    "b": "Shakespeare",
+    "w": 19
+   },
+   {
+    "a": "Boswell",
+    "b": "Shakespeare",
+    "w": 18
+   },
+   {
+    "a": "London",
+    "b": "Shakespeare",
+    "w": 18
+   },
+   {
+    "a": "Garrick",
+    "b": "Thrale",
+    "w": 18
+   },
+   {
+    "a": "Lichfield",
+    "b": "Tetty",
+    "w": 18
+   },
+   {
+    "a": "Cornelius",
+    "b": "Lichfield",
+    "w": 17
+   },
+   {
+    "a": "Tetty",
+    "b": "Thrale",
+    "w": 15
+   },
+   {
+    "a": "Cornelius",
+    "b": "William",
+    "w": 15
+   },
+   {
+    "a": "Boswell",
+    "b": "Cornelius",
+    "w": 14
+   },
+   {
+    "a": "Tetty",
+    "b": "William",
+    "w": 14
+   },
+   {
+    "a": "Garrick",
+    "b": "Shakespeare",
+    "w": 14
+   },
+   {
+    "a": "Shakespeare",
+    "b": "Thrale",
+    "w": 13
+   },
+   {
+    "a": "Garrick",
+    "b": "William",
+    "w": 13
+   },
+   {
+    "a": "Oxford",
+    "b": "Tetty",
+    "w": 11
+   },
+   {
+    "a": "Garrick",
+    "b": "Oxford",
+    "w": 8
+   },
+   {
+    "a": "Oxford",
+    "b": "Shakespeare",
+    "w": 7
+   },
+   {
+    "a": "Lichfield",
+    "b": "Shakespeare",
+    "w": 7
+   },
+   {
+    "a": "Shakespeare",
+    "b": "Tetty",
+    "w": 6
+   },
+   {
+    "a": "Cornelius",
+    "b": "Shakespeare",
+    "w": 5
+   },
+   {
+    "a": "Cornelius",
+    "b": "Tetty",
+    "w": 5
+   },
+   {
+    "a": "Cornelius",
+    "b": "Garrick",
+    "w": 4
+   }
+  ],
+  "slices": 10,
+  "method": "The most-named proper nouns in HathiTrust's per-page word counts (can include places). Two are linked when named on the same page 3+ times. Columns are tenths of the book."
+ }
+}

@@ -1,0 +1,610 @@
+{
+ "slug": "operating-instructions",
+ "source": {
+  "name": "HathiTrust",
+  "id": "ucbk.ark:/28722/h2rv0d78j",
+  "title": "Operating instructions : a journal of my son's first year /",
+  "url": "https://babel.hathitrust.org/cgi/pt?id=ucbk.ark:/28722/h2rv0d78j",
+  "edition": "2005"
+ },
+ "method": "word-counts",
+ "auto": true,
+ "role": "page",
+ "label": null,
+ "words": 61411,
+ "sentences": 3469,
+ "pages": 274,
+ "hours_silent": 4.1,
+ "hours_aloud": 6.8,
+ "difficulty": {
+  "fk_grade": 6.8,
+  "words_per_sentence": 17.7,
+  "median_sentence": null,
+  "long_sentence_share": null,
+  "syllables_per_word": 1.31
+ },
+ "dialogue_share": null,
+ "generated": "2026-12-10",
+ "vocabulary": {
+  "unique_words": 6478,
+  "ttr_1000": 0.43,
+  "rare_share": 0.0253,
+  "distinctive": [
+   {
+    "w": "aloneness",
+    "n": 9
+   },
+   {
+    "w": "bassinet",
+    "n": 10
+   },
+   {
+    "w": "colic",
+    "n": 15
+   },
+   {
+    "w": "futon",
+    "n": 11
+   },
+   {
+    "w": "nursed",
+    "n": 15
+   },
+   {
+    "w": "chemo",
+    "n": 15
+   },
+   {
+    "w": "frantic",
+    "n": 9
+   },
+   {
+    "w": "kitty",
+    "n": 38
+   },
+   {
+    "w": "stoned",
+    "n": 11
+   },
+   {
+    "w": "diaper",
+    "n": 9
+   },
+   {
+    "w": "crawling",
+    "n": 10
+   },
+   {
+    "w": "terribly",
+    "n": 14
+   },
+   {
+    "w": "groceries",
+    "n": 8
+   },
+   {
+    "w": "addict",
+    "n": 8
+   },
+   {
+    "w": "sober",
+    "n": 13
+   },
+   {
+    "w": "secretly",
+    "n": 15
+   },
+   {
+    "w": "crawl",
+    "n": 8
+   },
+   {
+    "w": "slept",
+    "n": 20
+   },
+   {
+    "w": "therapist",
+    "n": 11
+   },
+   {
+    "w": "baby",
+    "n": 208
+   },
+   {
+    "w": "goddamn",
+    "n": 11
+   },
+   {
+    "w": "sucking",
+    "n": 8
+   },
+   {
+    "w": "desperately",
+    "n": 10
+   },
+   {
+    "w": "nursing",
+    "n": 21
+   }
+  ],
+  "words_to_know": [
+   {
+    "w": "nursed",
+    "n": 15
+   },
+   {
+    "w": "colic",
+    "n": 15
+   },
+   {
+    "w": "chemo",
+    "n": 15
+   },
+   {
+    "w": "futon",
+    "n": 11
+   },
+   {
+    "w": "bassinet",
+    "n": 10
+   },
+   {
+    "w": "playpen",
+    "n": 7
+   },
+   {
+    "w": "pacifier",
+    "n": 7
+   },
+   {
+    "w": "cooing",
+    "n": 7
+   },
+   {
+    "w": "teething",
+    "n": 6
+   },
+   {
+    "w": "redwoods",
+    "n": 6
+   },
+   {
+    "w": "babbling",
+    "n": 6
+   },
+   {
+    "w": "puzzled",
+    "n": 5
+   },
+   {
+    "w": "joyfully",
+    "n": 5
+   },
+   {
+    "w": "farting",
+    "n": 5
+   },
+   {
+    "w": "doughnut",
+    "n": 5
+   },
+   {
+    "w": "crawls",
+    "n": 5
+   },
+   {
+    "w": "circumcision",
+    "n": 5
+   },
+   {
+    "w": "adores",
+    "n": 5
+   },
+   {
+    "w": "whiny",
+    "n": 4
+   },
+   {
+    "w": "tenderness",
+    "n": 4
+   },
+   {
+    "w": "teary",
+    "n": 4
+   },
+   {
+    "w": "stroller",
+    "n": 4
+   },
+   {
+    "w": "scooting",
+    "n": 4
+   },
+   {
+    "w": "raspberries",
+    "n": 4
+   },
+   {
+    "w": "penises",
+    "n": 4
+   },
+   {
+    "w": "intently",
+    "n": 4
+   },
+   {
+    "w": "governess",
+    "n": 4
+   },
+   {
+    "w": "fifties",
+    "n": 4
+   },
+   {
+    "w": "fabulously",
+    "n": 4
+   },
+   {
+    "w": "drool",
+    "n": 4
+   }
+  ]
+ },
+ "arc": {
+  "points": [
+   -0.142,
+   -0.384,
+   -0.627,
+   -0.842,
+   -0.982,
+   -1.181,
+   -1.119,
+   -1.179,
+   -1.043,
+   -1.05,
+   -0.844,
+   -0.521,
+   -0.17,
+   0.034,
+   0.024,
+   -0.091,
+   -0.074,
+   -0.17,
+   -0.185,
+   -0.371,
+   -0.652,
+   -0.929,
+   -1.064,
+   -1.063,
+   -1.124,
+   -1.386,
+   -1.632,
+   -1.834,
+   -1.745,
+   -1.582,
+   -1.538,
+   -1.382,
+   -1.262,
+   -0.974,
+   -0.673,
+   -0.349,
+   -0.073,
+   -0.071,
+   -0.167,
+   0.02,
+   0.126,
+   0.23,
+   0.264,
+   0.498,
+   0.776,
+   1.082,
+   1.455,
+   1.922,
+   2.135,
+   2.127,
+   2.112,
+   2.133,
+   1.873,
+   1.454,
+   1.022,
+   0.658,
+   0.324,
+   0.022,
+   -0.141,
+   -0.316,
+   -0.564,
+   -0.477,
+   -0.196,
+   0.062,
+   0.256,
+   0.339,
+   0.548,
+   0.901,
+   1.139,
+   1.259,
+   1.15,
+   0.863,
+   0.416,
+   -0.015,
+   -0.401,
+   -0.774,
+   -1.275,
+   -1.537,
+   -1.558,
+   -1.424,
+   -1.219,
+   -0.749,
+   -0.312,
+   0.184,
+   0.517,
+   0.824,
+   1.041,
+   1.201,
+   1.135,
+   1.1,
+   0.962,
+   0.96,
+   0.839,
+   0.82,
+   0.845,
+   0.762,
+   0.672,
+   0.729,
+   0.774,
+   0.851
+  ],
+  "chapter_marks": [],
+  "method": "VADER word sentiment on each page's word counts (no text), 100 equal slices, smoothed, z-scored"
+ },
+ "cast": {
+  "nodes": [
+   {
+    "id": "Sam",
+    "mentions": 388,
+    "first_chapter": 1,
+    "by_chapter": [
+     26,
+     45,
+     37,
+     52,
+     36,
+     44,
+     40,
+     31,
+     30,
+     47
+    ]
+   },
+   {
+    "id": "Pammy",
+    "mentions": 144,
+    "first_chapter": 1,
+    "by_chapter": [
+     16,
+     8,
+     11,
+     7,
+     10,
+     4,
+     4,
+     22,
+     19,
+     43
+    ]
+   },
+   {
+    "id": "Steve",
+    "mentions": 47,
+    "first_chapter": 1,
+    "by_chapter": [
+     7,
+     1,
+     10,
+     7,
+     0,
+     7,
+     0,
+     3,
+     6,
+     6
+    ]
+   },
+   {
+    "id": "Lamott",
+    "mentions": 25,
+    "first_chapter": 1,
+    "by_chapter": [
+     13,
+     1,
+     0,
+     2,
+     0,
+     3,
+     0,
+     0,
+     0,
+     6
+    ]
+   },
+   {
+    "id": "Peg",
+    "mentions": 25,
+    "first_chapter": 1,
+    "by_chapter": [
+     3,
+     7,
+     3,
+     1,
+     1,
+     1,
+     3,
+     1,
+     0,
+     5
+    ]
+   },
+   {
+    "id": "Megan",
+    "mentions": 23,
+    "first_chapter": 3,
+    "by_chapter": [
+     0,
+     0,
+     3,
+     5,
+     1,
+     4,
+     2,
+     3,
+     3,
+     2
+    ]
+   },
+   {
+    "id": "John",
+    "mentions": 19,
+    "first_chapter": 1,
+    "by_chapter": [
+     7,
+     0,
+     1,
+     4,
+     3,
+     1,
+     1,
+     1,
+     1,
+     0
+    ]
+   },
+   {
+    "id": "Dudu",
+    "mentions": 18,
+    "first_chapter": 4,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     7,
+     2,
+     3,
+     2,
+     0,
+     1,
+     3
+    ]
+   },
+   {
+    "id": "Rex",
+    "mentions": 15,
+    "first_chapter": 3,
+    "by_chapter": [
+     0,
+     0,
+     1,
+     6,
+     1,
+     2,
+     1,
+     0,
+     1,
+     3
+    ]
+   }
+  ],
+  "edges": [
+   {
+    "a": "Pammy",
+    "b": "Sam",
+    "w": 62
+   },
+   {
+    "a": "Sam",
+    "b": "Steve",
+    "w": 28
+   },
+   {
+    "a": "Peg",
+    "b": "Sam",
+    "w": 18
+   },
+   {
+    "a": "Pammy",
+    "b": "Steve",
+    "w": 16
+   },
+   {
+    "a": "Megan",
+    "b": "Sam",
+    "w": 12
+   },
+   {
+    "a": "Dudu",
+    "b": "Rex",
+    "w": 12
+   },
+   {
+    "a": "Rex",
+    "b": "Sam",
+    "w": 11
+   },
+   {
+    "a": "Dudu",
+    "b": "Sam",
+    "w": 11
+   },
+   {
+    "a": "John",
+    "b": "Sam",
+    "w": 10
+   },
+   {
+    "a": "Lamott",
+    "b": "Sam",
+    "w": 9
+   },
+   {
+    "a": "Pammy",
+    "b": "Peg",
+    "w": 6
+   },
+   {
+    "a": "John",
+    "b": "Steve",
+    "w": 5
+   },
+   {
+    "a": "Pammy",
+    "b": "Rex",
+    "w": 5
+   },
+   {
+    "a": "John",
+    "b": "Pammy",
+    "w": 4
+   },
+   {
+    "a": "Megan",
+    "b": "Pammy",
+    "w": 4
+   },
+   {
+    "a": "Dudu",
+    "b": "Pammy",
+    "w": 4
+   },
+   {
+    "a": "Lamott",
+    "b": "Steve",
+    "w": 3
+   },
+   {
+    "a": "Rex",
+    "b": "Steve",
+    "w": 3
+   }
+  ],
+  "slices": 10,
+  "method": "The most-named proper nouns in HathiTrust's per-page word counts (can include places). Two are linked when named on the same page 3+ times. Columns are tenths of the book."
+ }
+}

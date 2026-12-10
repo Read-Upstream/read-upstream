@@ -1,0 +1,836 @@
+{
+ "slug": "kane-and-abel",
+ "source": {
+  "name": "HathiTrust",
+  "id": "uva.x000397481",
+  "title": "Kane & Abel /",
+  "url": "https://babel.hathitrust.org/cgi/pt?id=uva.x000397481",
+  "edition": "1980"
+ },
+ "method": "word-counts",
+ "auto": true,
+ "role": "page",
+ "label": null,
+ "words": 178293,
+ "sentences": 12437,
+ "pages": 537,
+ "hours_silent": 11.9,
+ "hours_aloud": 19.8,
+ "difficulty": {
+  "fk_grade": 6.4,
+  "words_per_sentence": 14.3,
+  "median_sentence": null,
+  "long_sentence_share": null,
+  "syllables_per_word": 1.39
+ },
+ "dialogue_share": null,
+ "generated": "2026-12-10",
+ "vocabulary": {
+  "unique_words": 10398,
+  "ttr_1000": 0.425,
+  "rare_share": 0.0182,
+  "distinctive": [
+   {
+    "w": "headwaiter",
+    "n": 8
+   },
+   {
+    "w": "salesgirl",
+    "n": 8
+   },
+   {
+    "w": "stationmaster",
+    "n": 13
+   },
+   {
+    "w": "grandmothers",
+    "n": 45
+   },
+   {
+    "w": "gazed",
+    "n": 18
+   },
+   {
+    "w": "ruble",
+    "n": 11
+   },
+   {
+    "w": "trapper",
+    "n": 22
+   },
+   {
+    "w": "leaped",
+    "n": 12
+   },
+   {
+    "w": "inquired",
+    "n": 19
+   },
+   {
+    "w": "stared",
+    "n": 80
+   },
+   {
+    "w": "saluted",
+    "n": 9
+   },
+   {
+    "w": "matchbox",
+    "n": 8
+   },
+   {
+    "w": "hesitated",
+    "n": 20
+   },
+   {
+    "w": "boardroom",
+    "n": 15
+   },
+   {
+    "w": "rubles",
+    "n": 18
+   },
+   {
+    "w": "penniless",
+    "n": 10
+   },
+   {
+    "w": "overcoat",
+    "n": 8
+   },
+   {
+    "w": "backer",
+    "n": 13
+   },
+   {
+    "w": "motionless",
+    "n": 12
+   },
+   {
+    "w": "glanced",
+    "n": 19
+   },
+   {
+    "w": "strolled",
+    "n": 8
+   },
+   {
+    "w": "dungeons",
+    "n": 23
+   },
+   {
+    "w": "undressed",
+    "n": 10
+   },
+   {
+    "w": "hurried",
+    "n": 15
+   }
+  ],
+  "words_to_know": [
+   {
+    "w": "grandmothers",
+    "n": 45
+   },
+   {
+    "w": "trapper",
+    "n": 22
+   },
+   {
+    "w": "hesitated",
+    "n": 20
+   },
+   {
+    "w": "inquired",
+    "n": 19
+   },
+   {
+    "w": "glanced",
+    "n": 19
+   },
+   {
+    "w": "rubles",
+    "n": 18
+   },
+   {
+    "w": "gazed",
+    "n": 18
+   },
+   {
+    "w": "hurried",
+    "n": 15
+   },
+   {
+    "w": "boardroom",
+    "n": 15
+   },
+   {
+    "w": "nervously",
+    "n": 13
+   },
+   {
+    "w": "backer",
+    "n": 13
+   },
+   {
+    "w": "motionless",
+    "n": 12
+   },
+   {
+    "w": "leaped",
+    "n": 12
+   },
+   {
+    "w": "gambler",
+    "n": 12
+   },
+   {
+    "w": "ruble",
+    "n": 11
+   },
+   {
+    "w": "chauffeur",
+    "n": 11
+   },
+   {
+    "w": "ushered",
+    "n": 10
+   },
+   {
+    "w": "undressed",
+    "n": 10
+   },
+   {
+    "w": "stretcher",
+    "n": 10
+   },
+   {
+    "w": "penniless",
+    "n": 10
+   },
+   {
+    "w": "saluted",
+    "n": 9
+   },
+   {
+    "w": "strolled",
+    "n": 8
+   },
+   {
+    "w": "puzzled",
+    "n": 8
+   },
+   {
+    "w": "overcoat",
+    "n": 8
+   },
+   {
+    "w": "obeyed",
+    "n": 8
+   },
+   {
+    "w": "matchbox",
+    "n": 8
+   },
+   {
+    "w": "chairmen",
+    "n": 8
+   },
+   {
+    "w": "cello",
+    "n": 8
+   },
+   {
+    "w": "wearily",
+    "n": 7
+   },
+   {
+    "w": "suspiciously",
+    "n": 7
+   }
+  ]
+ },
+ "arc": {
+  "points": [
+   0.047,
+   0.13,
+   0.177,
+   0.167,
+   0.135,
+   0.043,
+   -0.119,
+   -0.328,
+   -0.605,
+   -0.91,
+   -1.284,
+   -1.615,
+   -1.984,
+   -2.363,
+   -2.597,
+   -2.607,
+   -2.565,
+   -2.387,
+   -2.135,
+   -1.788,
+   -1.434,
+   -0.912,
+   -0.374,
+   0.074,
+   0.289,
+   0.525,
+   0.683,
+   0.802,
+   0.845,
+   0.831,
+   0.744,
+   0.788,
+   0.882,
+   1.137,
+   1.336,
+   1.45,
+   1.477,
+   1.48,
+   1.527,
+   1.527,
+   1.339,
+   1.069,
+   0.684,
+   0.305,
+   0.07,
+   0.055,
+   0.108,
+   0.112,
+   0.166,
+   0.352,
+   0.644,
+   0.962,
+   1.231,
+   1.406,
+   1.385,
+   1.329,
+   1.282,
+   1.186,
+   1.011,
+   0.801,
+   0.66,
+   0.624,
+   0.563,
+   0.524,
+   0.355,
+   0.154,
+   -0.028,
+   -0.196,
+   -0.369,
+   -0.624,
+   -0.947,
+   -1.149,
+   -1.291,
+   -1.212,
+   -1.087,
+   -0.909,
+   -0.706,
+   -0.495,
+   -0.242,
+   0.019,
+   0.176,
+   0.279,
+   0.326,
+   0.396,
+   0.43,
+   0.43,
+   0.341,
+   0.194,
+   0.083,
+   -0.014,
+   -0.02,
+   -0.058,
+   -0.132,
+   -0.255,
+   -0.397,
+   -0.429,
+   -0.405,
+   -0.401,
+   -0.361,
+   -0.413
+  ],
+  "chapter_marks": [],
+  "method": "VADER word sentiment on each page's word counts (no text), 100 equal slices, smoothed, z-scored"
+ },
+ "cast": {
+  "nodes": [
+   {
+    "id": "William",
+    "mentions": 1424,
+    "first_chapter": 1,
+    "by_chapter": [
+     89,
+     53,
+     140,
+     168,
+     166,
+     210,
+     282,
+     89,
+     69,
+     158
+    ]
+   },
+   {
+    "id": "Abel",
+    "mentions": 1218,
+    "first_chapter": 4,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     122,
+     207,
+     192,
+     68,
+     258,
+     163,
+     208
+    ]
+   },
+   {
+    "id": "Wladek",
+    "mentions": 708,
+    "first_chapter": 1,
+    "by_chapter": [
+     163,
+     301,
+     117,
+     109,
+     0,
+     12,
+     1,
+     1,
+     4,
+     0
+    ]
+   },
+   {
+    "id": "Kane",
+    "mentions": 421,
+    "first_chapter": 1,
+    "by_chapter": [
+     33,
+     7,
+     32,
+     26,
+     38,
+     63,
+     87,
+     35,
+     41,
+     59
+    ]
+   },
+   {
+    "id": "Florentyna",
+    "mentions": 311,
+    "first_chapter": 1,
+    "by_chapter": [
+     39,
+     16,
+     0,
+     3,
+     0,
+     0,
+     3,
+     13,
+     188,
+     49
+    ]
+   },
+   {
+    "id": "Baron",
+    "mentions": 305,
+    "first_chapter": 1,
+    "by_chapter": [
+     99,
+     22,
+     2,
+     6,
+     3,
+     5,
+     28,
+     52,
+     40,
+     48
+    ]
+   },
+   {
+    "id": "Henry",
+    "mentions": 279,
+    "first_chapter": 1,
+    "by_chapter": [
+     3,
+     19,
+     121,
+     12,
+     3,
+     10,
+     11,
+     31,
+     30,
+     39
+    ]
+   },
+   {
+    "id": "Rosnovski",
+    "mentions": 273,
+    "first_chapter": 1,
+    "by_chapter": [
+     8,
+     0,
+     0,
+     2,
+     26,
+     27,
+     21,
+     61,
+     44,
+     84
+    ]
+   },
+   {
+    "id": "Richard",
+    "mentions": 266,
+    "first_chapter": 1,
+    "by_chapter": [
+     53,
+     5,
+     24,
+     3,
+     1,
+     12,
+     8,
+     16,
+     90,
+     54
+    ]
+   },
+   {
+    "id": "Anne",
+    "mentions": 261,
+    "first_chapter": 1,
+    "by_chapter": [
+     56,
+     30,
+     151,
+     24,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "id": "Matthew",
+    "mentions": 244,
+    "first_chapter": 2,
+    "by_chapter": [
+     0,
+     2,
+     20,
+     61,
+     24,
+     66,
+     68,
+     2,
+     1,
+     0
+    ]
+   },
+   {
+    "id": "Lester",
+    "mentions": 236,
+    "first_chapter": 2,
+    "by_chapter": [
+     0,
+     3,
+     18,
+     20,
+     9,
+     6,
+     102,
+     35,
+     21,
+     22
+    ]
+   }
+  ],
+  "edges": [
+   {
+    "a": "Kane",
+    "b": "William",
+    "w": 164
+   },
+   {
+    "a": "Abel",
+    "b": "Rosnovski",
+    "w": 105
+   },
+   {
+    "a": "Lester",
+    "b": "William",
+    "w": 102
+   },
+   {
+    "a": "Abel",
+    "b": "Baron",
+    "w": 86
+   },
+   {
+    "a": "Henry",
+    "b": "William",
+    "w": 78
+   },
+   {
+    "a": "Matthew",
+    "b": "William",
+    "w": 75
+   },
+   {
+    "a": "Abel",
+    "b": "William",
+    "w": 75
+   },
+   {
+    "a": "Kane",
+    "b": "Lester",
+    "w": 71
+   },
+   {
+    "a": "Abel",
+    "b": "Kane",
+    "w": 71
+   },
+   {
+    "a": "Richard",
+    "b": "William",
+    "w": 69
+   },
+   {
+    "a": "Rosnovski",
+    "b": "William",
+    "w": 63
+   },
+   {
+    "a": "Baron",
+    "b": "Florentyna",
+    "w": 58
+   },
+   {
+    "a": "Henry",
+    "b": "Kane",
+    "w": 58
+   },
+   {
+    "a": "Kane",
+    "b": "Richard",
+    "w": 52
+   },
+   {
+    "a": "Abel",
+    "b": "Henry",
+    "w": 52
+   },
+   {
+    "a": "Abel",
+    "b": "Florentyna",
+    "w": 52
+   },
+   {
+    "a": "Kane",
+    "b": "Rosnovski",
+    "w": 51
+   },
+   {
+    "a": "Baron",
+    "b": "Rosnovski",
+    "w": 50
+   },
+   {
+    "a": "Anne",
+    "b": "William",
+    "w": 43
+   },
+   {
+    "a": "Baron",
+    "b": "Wladek",
+    "w": 42
+   },
+   {
+    "a": "Kane",
+    "b": "Matthew",
+    "w": 40
+   },
+   {
+    "a": "Abel",
+    "b": "Lester",
+    "w": 39
+   },
+   {
+    "a": "Lester",
+    "b": "Matthew",
+    "w": 38
+   },
+   {
+    "a": "Anne",
+    "b": "Henry",
+    "w": 35
+   },
+   {
+    "a": "Baron",
+    "b": "William",
+    "w": 35
+   },
+   {
+    "a": "Lester",
+    "b": "Rosnovski",
+    "w": 34
+   },
+   {
+    "a": "Henry",
+    "b": "Rosnovski",
+    "w": 33
+   },
+   {
+    "a": "Anne",
+    "b": "Richard",
+    "w": 32
+   },
+   {
+    "a": "Baron",
+    "b": "Kane",
+    "w": 32
+   },
+   {
+    "a": "Florentyna",
+    "b": "Richard",
+    "w": 31
+   },
+   {
+    "a": "Florentyna",
+    "b": "Kane",
+    "w": 30
+   },
+   {
+    "a": "Henry",
+    "b": "Lester",
+    "w": 29
+   },
+   {
+    "a": "Anne",
+    "b": "Kane",
+    "w": 28
+   },
+   {
+    "a": "Henry",
+    "b": "Richard",
+    "w": 25
+   },
+   {
+    "a": "Florentyna",
+    "b": "William",
+    "w": 25
+   },
+   {
+    "a": "Baron",
+    "b": "Henry",
+    "w": 24
+   },
+   {
+    "a": "Florentyna",
+    "b": "Wladek",
+    "w": 23
+   },
+   {
+    "a": "Lester",
+    "b": "Richard",
+    "w": 23
+   },
+   {
+    "a": "Florentyna",
+    "b": "Rosnovski",
+    "w": 22
+   },
+   {
+    "a": "Baron",
+    "b": "Lester",
+    "w": 22
+   },
+   {
+    "a": "Abel",
+    "b": "Richard",
+    "w": 18
+   },
+   {
+    "a": "Matthew",
+    "b": "Richard",
+    "w": 15
+   },
+   {
+    "a": "Florentyna",
+    "b": "Henry",
+    "w": 15
+   },
+   {
+    "a": "Baron",
+    "b": "Richard",
+    "w": 14
+   },
+   {
+    "a": "Henry",
+    "b": "Matthew",
+    "w": 13
+   },
+   {
+    "a": "Richard",
+    "b": "Rosnovski",
+    "w": 13
+   },
+   {
+    "a": "Rosnovski",
+    "b": "Wladek",
+    "w": 12
+   },
+   {
+    "a": "Anne",
+    "b": "Matthew",
+    "w": 10
+   },
+   {
+    "a": "Abel",
+    "b": "Wladek",
+    "w": 10
+   },
+   {
+    "a": "Anne",
+    "b": "Lester",
+    "w": 8
+   },
+   {
+    "a": "Florentyna",
+    "b": "Lester",
+    "w": 8
+   },
+   {
+    "a": "Abel",
+    "b": "Matthew",
+    "w": 4
+   },
+   {
+    "a": "Matthew",
+    "b": "Rosnovski",
+    "w": 4
+   }
+  ],
+  "slices": 10,
+  "method": "The most-named proper nouns in HathiTrust's per-page word counts (can include places). Two are linked when named on the same page 3+ times. Columns are tenths of the book."
+ }
+}

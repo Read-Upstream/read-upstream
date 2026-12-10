@@ -1,0 +1,808 @@
+{
+ "slug": "we-are-the-ship",
+ "source": {
+  "name": "HathiTrust",
+  "id": "mdp.39015078797506",
+  "title": "We are the ship : the story of Negro League baseball /",
+  "url": "https://babel.hathitrust.org/cgi/pt?id=mdp.39015078797506",
+  "edition": "2008"
+ },
+ "method": "word-counts",
+ "auto": true,
+ "role": "page",
+ "label": null,
+ "words": 18874,
+ "sentences": 1337,
+ "pages": 91,
+ "hours_silent": 1.3,
+ "hours_aloud": 2.1,
+ "difficulty": {
+  "fk_grade": 6.0,
+  "words_per_sentence": 14.1,
+  "median_sentence": null,
+  "long_sentence_share": null,
+  "syllables_per_word": 1.36
+ },
+ "dialogue_share": null,
+ "generated": "2026-12-10",
+ "vocabulary": {
+  "unique_words": 2842,
+  "ttr_1000": 0.411,
+  "rare_share": 0.0367,
+  "distinctive": [
+   {
+    "w": "ballplayers",
+    "n": 25
+   },
+   {
+    "w": "ballplayer",
+    "n": 10
+   },
+   {
+    "w": "leaguers",
+    "n": 15
+   },
+   {
+    "w": "bunt",
+    "n": 8
+   },
+   {
+    "w": "pitchers",
+    "n": 21
+   },
+   {
+    "w": "umpires",
+    "n": 9
+   },
+   {
+    "w": "ballpark",
+    "n": 11
+   },
+   {
+    "w": "majors",
+    "n": 25
+   },
+   {
+    "w": "baseball",
+    "n": 154
+   },
+   {
+    "w": "catcher",
+    "n": 11
+   },
+   {
+    "w": "pitcher",
+    "n": 19
+   },
+   {
+    "w": "circa",
+    "n": 8
+   },
+   {
+    "w": "fellows",
+    "n": 11
+   },
+   {
+    "w": "league",
+    "n": 115
+   },
+   {
+    "w": "innings",
+    "n": 8
+   },
+   {
+    "w": "owners",
+    "n": 31
+   },
+   {
+    "w": "ball",
+    "n": 73
+   },
+   {
+    "w": "teams",
+    "n": 60
+   },
+   {
+    "w": "pitch",
+    "n": 16
+   },
+   {
+    "w": "plate",
+    "n": 15
+   },
+   {
+    "w": "folks",
+    "n": 15
+   },
+   {
+    "w": "towns",
+    "n": 9
+   },
+   {
+    "w": "played",
+    "n": 59
+   },
+   {
+    "w": "balls",
+    "n": 11
+   }
+  ],
+  "words_to_know": [
+   {
+    "w": "ballplayers",
+    "n": 25
+   },
+   {
+    "w": "leaguers",
+    "n": 15
+   },
+   {
+    "w": "ballplayer",
+    "n": 10
+   },
+   {
+    "w": "umpires",
+    "n": 9
+   },
+   {
+    "w": "baseman",
+    "n": 7
+   },
+   {
+    "w": "barnstorming",
+    "n": 7
+   },
+   {
+    "w": "outfield",
+    "n": 6
+   },
+   {
+    "w": "gatefold",
+    "n": 6
+   },
+   {
+    "w": "dugout",
+    "n": 5
+   },
+   {
+    "w": "doubleheader",
+    "n": 4
+   },
+   {
+    "w": "outfielder",
+    "n": 3
+   },
+   {
+    "w": "flashy",
+    "n": 3
+   },
+   {
+    "w": "fastball",
+    "n": 3
+   },
+   {
+    "w": "curveballs",
+    "n": 3
+   },
+   {
+    "w": "crammed",
+    "n": 3
+   },
+   {
+    "w": "bugged",
+    "n": 3
+   },
+   {
+    "w": "batters",
+    "n": 3
+   },
+   {
+    "w": "ballparks",
+    "n": 3
+   }
+  ]
+ },
+ "arc": {
+  "points": [
+   0.658,
+   0.748,
+   0.812,
+   0.913,
+   1.044,
+   1.164,
+   1.36,
+   1.518,
+   1.593,
+   1.536,
+   1.45,
+   1.364,
+   1.121,
+   0.773,
+   0.499,
+   0.16,
+   -0.15,
+   -0.451,
+   -0.672,
+   -0.857,
+   -1.009,
+   -1.052,
+   -1.042,
+   -1.093,
+   -1.102,
+   -1.112,
+   -1.061,
+   -1.011,
+   -0.961,
+   -0.924,
+   -0.886,
+   -0.849,
+   -0.754,
+   -0.676,
+   -0.558,
+   -0.517,
+   -0.458,
+   -0.4,
+   -0.417,
+   -0.407,
+   -0.396,
+   -0.458,
+   -0.472,
+   -0.566,
+   -0.618,
+   -0.645,
+   -0.626,
+   -0.552,
+   -0.515,
+   -0.478,
+   -0.367,
+   -0.335,
+   -0.262,
+   -0.161,
+   -0.159,
+   -0.25,
+   -0.321,
+   -0.402,
+   -0.482,
+   -0.617,
+   -0.67,
+   -0.723,
+   -0.784,
+   -0.85,
+   -0.824,
+   -0.837,
+   -0.831,
+   -0.81,
+   -0.705,
+   -0.684,
+   -0.649,
+   -0.685,
+   -0.594,
+   -0.595,
+   -0.581,
+   -0.511,
+   -0.473,
+   -0.55,
+   -0.543,
+   -0.496,
+   -0.399,
+   -0.294,
+   -0.143,
+   0.018,
+   0.113,
+   0.224,
+   0.433,
+   0.627,
+   0.831,
+   1.13,
+   1.3,
+   1.452,
+   1.651,
+   1.866,
+   2.159,
+   2.386,
+   2.524,
+   2.62,
+   2.603,
+   2.685
+  ],
+  "chapter_marks": [],
+  "method": "VADER word sentiment on each page's word counts (no text), 100 equal slices, smoothed, z-scored"
+ },
+ "cast": {
+  "nodes": [
+   {
+    "id": "Negro",
+    "mentions": 111,
+    "first_chapter": 1,
+    "by_chapter": [
+     16,
+     9,
+     6,
+     12,
+     4,
+     11,
+     4,
+     16,
+     15,
+     18
+    ]
+   },
+   {
+    "id": "Jackie",
+    "mentions": 52,
+    "first_chapter": 1,
+    "by_chapter": [
+     3,
+     2,
+     0,
+     0,
+     1,
+     0,
+     1,
+     17,
+     26,
+     2
+    ]
+   },
+   {
+    "id": "Satchel",
+    "mentions": 49,
+    "first_chapter": 1,
+    "by_chapter": [
+     2,
+     0,
+     1,
+     2,
+     16,
+     12,
+     7,
+     4,
+     2,
+     3
+    ]
+   },
+   {
+    "id": "Rube",
+    "mentions": 32,
+    "first_chapter": 1,
+    "by_chapter": [
+     12,
+     11,
+     0,
+     5,
+     1,
+     0,
+     0,
+     0,
+     2,
+     1
+    ]
+   },
+   {
+    "id": "Josh",
+    "mentions": 30,
+    "first_chapter": 1,
+    "by_chapter": [
+     1,
+     1,
+     0,
+     2,
+     6,
+     7,
+     0,
+     5,
+     3,
+     5
+    ]
+   },
+   {
+    "id": "Paige",
+    "mentions": 24,
+    "first_chapter": 1,
+    "by_chapter": [
+     2,
+     0,
+     1,
+     2,
+     5,
+     3,
+     3,
+     3,
+     2,
+     3
+    ]
+   },
+   {
+    "id": "York",
+    "mentions": 23,
+    "first_chapter": 1,
+    "by_chapter": [
+     6,
+     1,
+     0,
+     3,
+     1,
+     1,
+     0,
+     0,
+     0,
+     11
+    ]
+   },
+   {
+    "id": "Robinson",
+    "mentions": 23,
+    "first_chapter": 1,
+    "by_chapter": [
+     2,
+     2,
+     0,
+     2,
+     1,
+     0,
+     1,
+     5,
+     4,
+     6
+    ]
+   },
+   {
+    "id": "Buck",
+    "mentions": 22,
+    "first_chapter": 1,
+    "by_chapter": [
+     2,
+     0,
+     2,
+     1,
+     2,
+     1,
+     2,
+     3,
+     2,
+     7
+    ]
+   },
+   {
+    "id": "Gibson",
+    "mentions": 22,
+    "first_chapter": 1,
+    "by_chapter": [
+     1,
+     1,
+     0,
+     2,
+     5,
+     2,
+     0,
+     4,
+     4,
+     3
+    ]
+   },
+   {
+    "id": "Holway",
+    "mentions": 21,
+    "first_chapter": 10,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     21
+    ]
+   },
+   {
+    "id": "National",
+    "mentions": 18,
+    "first_chapter": 1,
+    "by_chapter": [
+     2,
+     2,
+     0,
+     3,
+     0,
+     0,
+     0,
+     0,
+     1,
+     10
+    ]
+   }
+  ],
+  "edges": [
+   {
+    "a": "Paige",
+    "b": "Satchel",
+    "w": 17
+   },
+   {
+    "a": "Negro",
+    "b": "Satchel",
+    "w": 16
+   },
+   {
+    "a": "Gibson",
+    "b": "Josh",
+    "w": 15
+   },
+   {
+    "a": "Negro",
+    "b": "Paige",
+    "w": 14
+   },
+   {
+    "a": "Gibson",
+    "b": "Negro",
+    "w": 14
+   },
+   {
+    "a": "Buck",
+    "b": "Negro",
+    "w": 14
+   },
+   {
+    "a": "Josh",
+    "b": "Negro",
+    "w": 13
+   },
+   {
+    "a": "Negro",
+    "b": "Robinson",
+    "w": 13
+   },
+   {
+    "a": "National",
+    "b": "Negro",
+    "w": 12
+   },
+   {
+    "a": "Negro",
+    "b": "Rube",
+    "w": 12
+   },
+   {
+    "a": "Jackie",
+    "b": "Robinson",
+    "w": 12
+   },
+   {
+    "a": "Josh",
+    "b": "Satchel",
+    "w": 12
+   },
+   {
+    "a": "Gibson",
+    "b": "Satchel",
+    "w": 12
+   },
+   {
+    "a": "Jackie",
+    "b": "Negro",
+    "w": 11
+   },
+   {
+    "a": "Negro",
+    "b": "York",
+    "w": 10
+   },
+   {
+    "a": "Josh",
+    "b": "Paige",
+    "w": 10
+   },
+   {
+    "a": "Gibson",
+    "b": "Paige",
+    "w": 10
+   },
+   {
+    "a": "Gibson",
+    "b": "Robinson",
+    "w": 10
+   },
+   {
+    "a": "Buck",
+    "b": "Josh",
+    "w": 10
+   },
+   {
+    "a": "Josh",
+    "b": "Robinson",
+    "w": 9
+   },
+   {
+    "a": "Buck",
+    "b": "Satchel",
+    "w": 9
+   },
+   {
+    "a": "Buck",
+    "b": "Robinson",
+    "w": 9
+   },
+   {
+    "a": "Buck",
+    "b": "Gibson",
+    "w": 9
+   },
+   {
+    "a": "Robinson",
+    "b": "Satchel",
+    "w": 8
+   },
+   {
+    "a": "Gibson",
+    "b": "Jackie",
+    "w": 7
+   },
+   {
+    "a": "Paige",
+    "b": "Robinson",
+    "w": 7
+   },
+   {
+    "a": "Buck",
+    "b": "Paige",
+    "w": 7
+   },
+   {
+    "a": "National",
+    "b": "York",
+    "w": 6
+   },
+   {
+    "a": "Jackie",
+    "b": "Josh",
+    "w": 6
+   },
+   {
+    "a": "Satchel",
+    "b": "York",
+    "w": 6
+   },
+   {
+    "a": "Paige",
+    "b": "York",
+    "w": 6
+   },
+   {
+    "a": "Robinson",
+    "b": "York",
+    "w": 6
+   },
+   {
+    "a": "Gibson",
+    "b": "Rube",
+    "w": 6
+   },
+   {
+    "a": "Buck",
+    "b": "Jackie",
+    "w": 6
+   },
+   {
+    "a": "Buck",
+    "b": "National",
+    "w": 6
+   },
+   {
+    "a": "Jackie",
+    "b": "Satchel",
+    "w": 5
+   },
+   {
+    "a": "Robinson",
+    "b": "Rube",
+    "w": 5
+   },
+   {
+    "a": "Josh",
+    "b": "Rube",
+    "w": 5
+   },
+   {
+    "a": "National",
+    "b": "Robinson",
+    "w": 5
+   },
+   {
+    "a": "Buck",
+    "b": "York",
+    "w": 5
+   },
+   {
+    "a": "National",
+    "b": "Rube",
+    "w": 4
+   },
+   {
+    "a": "Jackie",
+    "b": "Paige",
+    "w": 4
+   },
+   {
+    "a": "Rube",
+    "b": "Satchel",
+    "w": 4
+   },
+   {
+    "a": "Paige",
+    "b": "Rube",
+    "w": 4
+   },
+   {
+    "a": "Josh",
+    "b": "National",
+    "w": 4
+   },
+   {
+    "a": "Holway",
+    "b": "National",
+    "w": 4
+   },
+   {
+    "a": "Jackie",
+    "b": "Rube",
+    "w": 3
+   },
+   {
+    "a": "Jackie",
+    "b": "York",
+    "w": 3
+   },
+   {
+    "a": "Rube",
+    "b": "York",
+    "w": 3
+   },
+   {
+    "a": "National",
+    "b": "Satchel",
+    "w": 3
+   },
+   {
+    "a": "Josh",
+    "b": "York",
+    "w": 3
+   },
+   {
+    "a": "National",
+    "b": "Paige",
+    "w": 3
+   },
+   {
+    "a": "Gibson",
+    "b": "York",
+    "w": 3
+   },
+   {
+    "a": "Gibson",
+    "b": "National",
+    "w": 3
+   },
+   {
+    "a": "Buck",
+    "b": "Rube",
+    "w": 3
+   },
+   {
+    "a": "Jackie",
+    "b": "National",
+    "w": 3
+   },
+   {
+    "a": "Holway",
+    "b": "Negro",
+    "w": 3
+   }
+  ],
+  "slices": 10,
+  "method": "The most-named proper nouns in HathiTrust's per-page word counts (can include places). Two are linked when named on the same page 3+ times. Columns are tenths of the book."
+ }
+}

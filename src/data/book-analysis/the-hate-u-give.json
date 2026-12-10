@@ -1,0 +1,881 @@
+{
+ "slug": "the-hate-u-give",
+ "source": {
+  "name": "HathiTrust",
+  "id": "ucbk.ark:/28722/h2m61bt3h",
+  "title": "The hate u give /",
+  "url": "https://babel.hathitrust.org/cgi/pt?id=ucbk.ark:/28722/h2m61bt3h",
+  "edition": "2017"
+ },
+ "method": "word-counts",
+ "auto": true,
+ "role": "page",
+ "label": null,
+ "words": 99729,
+ "sentences": 12462,
+ "pages": 472,
+ "hours_silent": 6.6,
+ "hours_aloud": 11.1,
+ "difficulty": {
+  "fk_grade": 2.5,
+  "words_per_sentence": 8.0,
+  "median_sentence": null,
+  "long_sentence_share": null,
+  "syllables_per_word": 1.27
+ },
+ "dialogue_share": null,
+ "generated": "2026-12-10",
+ "vocabulary": {
+  "unique_words": 6722,
+  "ttr_1000": 0.409,
+  "rare_share": 0.02,
+  "distinctive": [
+   {
+    "w": "straightens",
+    "n": 12
+   },
+   {
+    "w": "hairbrush",
+    "n": 14
+   },
+   {
+    "w": "unfollowed",
+    "n": 9
+   },
+   {
+    "w": "mumbles",
+    "n": 13
+   },
+   {
+    "w": "glances",
+    "n": 30
+   },
+   {
+    "w": "stank",
+    "n": 11
+   },
+   {
+    "w": "nods",
+    "n": 35
+   },
+   {
+    "w": "grins",
+    "n": 11
+   },
+   {
+    "w": "thump",
+    "n": 15
+   },
+   {
+    "w": "bandana",
+    "n": 9
+   },
+   {
+    "w": "mumble",
+    "n": 10
+   },
+   {
+    "w": "cuss",
+    "n": 8
+   },
+   {
+    "w": "leans",
+    "n": 21
+   },
+   {
+    "w": "stares",
+    "n": 21
+   },
+   {
+    "w": "rubs",
+    "n": 17
+   },
+   {
+    "w": "skillet",
+    "n": 11
+   },
+   {
+    "w": "sighs",
+    "n": 21
+   },
+   {
+    "w": "gunshots",
+    "n": 13
+   },
+   {
+    "w": "shrugs",
+    "n": 8
+   },
+   {
+    "w": "snitch",
+    "n": 9
+   },
+   {
+    "w": "thug",
+    "n": 21
+   },
+   {
+    "w": "whoop",
+    "n": 11
+   },
+   {
+    "w": "yells",
+    "n": 18
+   },
+   {
+    "w": "wipes",
+    "n": 16
+   }
+  ],
+  "words_to_know": [
+   {
+    "w": "glances",
+    "n": 30
+   },
+   {
+    "w": "leans",
+    "n": 21
+   },
+   {
+    "w": "thump",
+    "n": 15
+   },
+   {
+    "w": "hairbrush",
+    "n": 14
+   },
+   {
+    "w": "mumbles",
+    "n": 13
+   },
+   {
+    "w": "gunshots",
+    "n": 13
+   },
+   {
+    "w": "straightens",
+    "n": 12
+   },
+   {
+    "w": "whoop",
+    "n": 11
+   },
+   {
+    "w": "stank",
+    "n": 11
+   },
+   {
+    "w": "skillet",
+    "n": 11
+   },
+   {
+    "w": "grins",
+    "n": 11
+   },
+   {
+    "w": "casket",
+    "n": 11
+   },
+   {
+    "w": "mumble",
+    "n": 10
+   },
+   {
+    "w": "unfollowed",
+    "n": 9
+   },
+   {
+    "w": "snitch",
+    "n": 9
+   },
+   {
+    "w": "bandana",
+    "n": 9
+   },
+   {
+    "w": "shrugs",
+    "n": 8
+   },
+   {
+    "w": "greets",
+    "n": 8
+   },
+   {
+    "w": "whooping",
+    "n": 7
+   },
+   {
+    "w": "squeezes",
+    "n": 7
+   },
+   {
+    "w": "snitching",
+    "n": 7
+   },
+   {
+    "w": "smirk",
+    "n": 7
+   },
+   {
+    "w": "ponytail",
+    "n": 7
+   },
+   {
+    "w": "mocks",
+    "n": 7
+   },
+   {
+    "w": "limps",
+    "n": 7
+   },
+   {
+    "w": "hollers",
+    "n": 7
+   },
+   {
+    "w": "groans",
+    "n": 7
+   },
+   {
+    "w": "flicks",
+    "n": 7
+   },
+   {
+    "w": "coughs",
+    "n": 7
+   },
+   {
+    "w": "bullhorn",
+    "n": 7
+   }
+  ]
+ },
+ "arc": {
+  "points": [
+   0.093,
+   0.155,
+   0.206,
+   0.205,
+   0.149,
+   0.174,
+   0.285,
+   0.487,
+   0.733,
+   0.966,
+   1.101,
+   1.242,
+   1.47,
+   1.783,
+   2.017,
+   2.11,
+   2.036,
+   1.862,
+   1.626,
+   1.477,
+   1.296,
+   1.067,
+   0.801,
+   0.522,
+   0.28,
+   0.11,
+   0.016,
+   0.041,
+   0.087,
+   0.163,
+   0.211,
+   0.233,
+   0.202,
+   0.232,
+   0.283,
+   0.247,
+   0.082,
+   -0.234,
+   -0.626,
+   -0.979,
+   -1.23,
+   -1.348,
+   -1.429,
+   -1.537,
+   -1.55,
+   -1.431,
+   -1.17,
+   -0.797,
+   -0.483,
+   -0.26,
+   -0.177,
+   -0.181,
+   -0.151,
+   -0.162,
+   -0.264,
+   -0.378,
+   -0.501,
+   -0.621,
+   -0.7,
+   -0.725,
+   -0.724,
+   -0.677,
+   -0.542,
+   -0.306,
+   -0.123,
+   -0.021,
+   0.241,
+   0.516,
+   0.78,
+   0.991,
+   1.085,
+   1.076,
+   0.951,
+   0.836,
+   0.829,
+   0.71,
+   0.494,
+   0.291,
+   0.135,
+   -0.02,
+   -0.231,
+   -0.44,
+   -0.596,
+   -0.91,
+   -1.302,
+   -1.622,
+   -1.914,
+   -2.117,
+   -2.22,
+   -2.19,
+   -2.009,
+   -1.758,
+   -1.367,
+   -0.879,
+   -0.347,
+   0.237,
+   0.528,
+   0.844,
+   1.187,
+   1.474
+  ],
+  "chapter_marks": [],
+  "method": "VADER word sentiment on each page's word counts (no text), 100 equal slices, smoothed, z-scored"
+ },
+ "cast": {
+  "nodes": [
+   {
+    "id": "Khalil",
+    "mentions": 374,
+    "first_chapter": 1,
+    "by_chapter": [
+     61,
+     37,
+     68,
+     39,
+     34,
+     52,
+     24,
+     22,
+     13,
+     24
+    ]
+   },
+   {
+    "id": "Chris",
+    "mentions": 265,
+    "first_chapter": 1,
+    "by_chapter": [
+     8,
+     25,
+     31,
+     11,
+     11,
+     23,
+     38,
+     2,
+     83,
+     33
+    ]
+   },
+   {
+    "id": "Starr",
+    "mentions": 229,
+    "first_chapter": 1,
+    "by_chapter": [
+     29,
+     31,
+     26,
+     15,
+     14,
+     31,
+     21,
+     14,
+     24,
+     24
+    ]
+   },
+   {
+    "id": "DeVante",
+    "mentions": 208,
+    "first_chapter": 1,
+    "by_chapter": [
+     4,
+     2,
+     0,
+     5,
+     38,
+     40,
+     4,
+     12,
+     63,
+     40
+    ]
+   },
+   {
+    "id": "Carlos",
+    "mentions": 181,
+    "first_chapter": 1,
+    "by_chapter": [
+     4,
+     28,
+     24,
+     19,
+     3,
+     43,
+     9,
+     33,
+     5,
+     13
+    ]
+   },
+   {
+    "id": "Kenya",
+    "mentions": 172,
+    "first_chapter": 1,
+    "by_chapter": [
+     42,
+     20,
+     1,
+     2,
+     24,
+     0,
+     3,
+     14,
+     55,
+     11
+    ]
+   },
+   {
+    "id": "Maya",
+    "mentions": 150,
+    "first_chapter": 1,
+    "by_chapter": [
+     3,
+     23,
+     26,
+     2,
+     8,
+     31,
+     24,
+     10,
+     21,
+     2
+    ]
+   },
+   {
+    "id": "Hailey",
+    "mentions": 146,
+    "first_chapter": 1,
+    "by_chapter": [
+     4,
+     26,
+     37,
+     1,
+     11,
+     30,
+     11,
+     19,
+     3,
+     4
+    ]
+   },
+   {
+    "id": "Sekani",
+    "mentions": 127,
+    "first_chapter": 1,
+    "by_chapter": [
+     7,
+     13,
+     17,
+     16,
+     23,
+     2,
+     9,
+     22,
+     4,
+     14
+    ]
+   },
+   {
+    "id": "Garden",
+    "mentions": 104,
+    "first_chapter": 1,
+    "by_chapter": [
+     17,
+     4,
+     5,
+     11,
+     11,
+     12,
+     10,
+     19,
+     6,
+     9
+    ]
+   },
+   {
+    "id": "Heights",
+    "mentions": 79,
+    "first_chapter": 1,
+    "by_chapter": [
+     14,
+     3,
+     4,
+     8,
+     10,
+     10,
+     8,
+     11,
+     4,
+     7
+    ]
+   },
+   {
+    "id": "Lewis",
+    "mentions": 60,
+    "first_chapter": 1,
+    "by_chapter": [
+     9,
+     0,
+     0,
+     0,
+     22,
+     13,
+     1,
+     0,
+     1,
+     14
+    ]
+   }
+  ],
+  "edges": [
+   {
+    "a": "Khalil",
+    "b": "Starr",
+    "w": 70
+   },
+   {
+    "a": "Garden",
+    "b": "Heights",
+    "w": 63
+   },
+   {
+    "a": "Hailey",
+    "b": "Maya",
+    "w": 50
+   },
+   {
+    "a": "Chris",
+    "b": "Starr",
+    "w": 48
+   },
+   {
+    "a": "Chris",
+    "b": "DeVante",
+    "w": 45
+   },
+   {
+    "a": "Carlos",
+    "b": "Starr",
+    "w": 32
+   },
+   {
+    "a": "Maya",
+    "b": "Starr",
+    "w": 32
+   },
+   {
+    "a": "DeVante",
+    "b": "Starr",
+    "w": 31
+   },
+   {
+    "a": "Chris",
+    "b": "Maya",
+    "w": 31
+   },
+   {
+    "a": "Kenya",
+    "b": "Starr",
+    "w": 30
+   },
+   {
+    "a": "Garden",
+    "b": "Khalil",
+    "w": 30
+   },
+   {
+    "a": "Chris",
+    "b": "Khalil",
+    "w": 29
+   },
+   {
+    "a": "Hailey",
+    "b": "Starr",
+    "w": 29
+   },
+   {
+    "a": "Khalil",
+    "b": "Sekani",
+    "w": 28
+   },
+   {
+    "a": "DeVante",
+    "b": "Kenya",
+    "w": 27
+   },
+   {
+    "a": "DeVante",
+    "b": "Khalil",
+    "w": 27
+   },
+   {
+    "a": "Garden",
+    "b": "Starr",
+    "w": 26
+   },
+   {
+    "a": "Garden",
+    "b": "Sekani",
+    "w": 25
+   },
+   {
+    "a": "Chris",
+    "b": "Hailey",
+    "w": 24
+   },
+   {
+    "a": "Kenya",
+    "b": "Khalil",
+    "w": 23
+   },
+   {
+    "a": "Heights",
+    "b": "Khalil",
+    "w": 22
+   },
+   {
+    "a": "Heights",
+    "b": "Sekani",
+    "w": 22
+   },
+   {
+    "a": "Heights",
+    "b": "Starr",
+    "w": 21
+   },
+   {
+    "a": "Carlos",
+    "b": "Chris",
+    "w": 21
+   },
+   {
+    "a": "Hailey",
+    "b": "Khalil",
+    "w": 20
+   },
+   {
+    "a": "Carlos",
+    "b": "DeVante",
+    "w": 20
+   },
+   {
+    "a": "Chris",
+    "b": "Kenya",
+    "w": 19
+   },
+   {
+    "a": "Carlos",
+    "b": "Khalil",
+    "w": 19
+   },
+   {
+    "a": "DeVante",
+    "b": "Garden",
+    "w": 18
+   },
+   {
+    "a": "Sekani",
+    "b": "Starr",
+    "w": 18
+   },
+   {
+    "a": "Khalil",
+    "b": "Maya",
+    "w": 18
+   },
+   {
+    "a": "Chris",
+    "b": "Garden",
+    "w": 17
+   },
+   {
+    "a": "Carlos",
+    "b": "Garden",
+    "w": 17
+   },
+   {
+    "a": "Carlos",
+    "b": "Sekani",
+    "w": 16
+   },
+   {
+    "a": "Carlos",
+    "b": "Heights",
+    "w": 15
+   },
+   {
+    "a": "Chris",
+    "b": "Heights",
+    "w": 14
+   },
+   {
+    "a": "Garden",
+    "b": "Kenya",
+    "w": 13
+   },
+   {
+    "a": "DeVante",
+    "b": "Heights",
+    "w": 13
+   },
+   {
+    "a": "Garden",
+    "b": "Hailey",
+    "w": 12
+   },
+   {
+    "a": "Heights",
+    "b": "Kenya",
+    "w": 11
+   },
+   {
+    "a": "Hailey",
+    "b": "Heights",
+    "w": 10
+   },
+   {
+    "a": "Kenya",
+    "b": "Sekani",
+    "w": 9
+   },
+   {
+    "a": "Lewis",
+    "b": "Sekani",
+    "w": 9
+   },
+   {
+    "a": "Kenya",
+    "b": "Maya",
+    "w": 8
+   },
+   {
+    "a": "Carlos",
+    "b": "Kenya",
+    "w": 8
+   },
+   {
+    "a": "Garden",
+    "b": "Maya",
+    "w": 8
+   },
+   {
+    "a": "Heights",
+    "b": "Maya",
+    "w": 8
+   },
+   {
+    "a": "Garden",
+    "b": "Lewis",
+    "w": 8
+   },
+   {
+    "a": "Heights",
+    "b": "Lewis",
+    "w": 8
+   },
+   {
+    "a": "DeVante",
+    "b": "Sekani",
+    "w": 8
+   },
+   {
+    "a": "Khalil",
+    "b": "Lewis",
+    "w": 7
+   },
+   {
+    "a": "Carlos",
+    "b": "Maya",
+    "w": 7
+   },
+   {
+    "a": "DeVante",
+    "b": "Lewis",
+    "w": 6
+   },
+   {
+    "a": "Lewis",
+    "b": "Starr",
+    "w": 5
+   },
+   {
+    "a": "Carlos",
+    "b": "Hailey",
+    "w": 5
+   },
+   {
+    "a": "DeVante",
+    "b": "Maya",
+    "w": 5
+   },
+   {
+    "a": "Hailey",
+    "b": "Kenya",
+    "w": 4
+   },
+   {
+    "a": "Maya",
+    "b": "Sekani",
+    "w": 4
+   },
+   {
+    "a": "Hailey",
+    "b": "Sekani",
+    "w": 4
+   },
+   {
+    "a": "Carlos",
+    "b": "Lewis",
+    "w": 4
+   },
+   {
+    "a": "Kenya",
+    "b": "Lewis",
+    "w": 3
+   },
+   {
+    "a": "DeVante",
+    "b": "Hailey",
+    "w": 3
+   }
+  ],
+  "slices": 10,
+  "method": "The most-named proper nouns in HathiTrust's per-page word counts (can include places). Two are linked when named on the same page 3+ times. Columns are tenths of the book."
+ }
+}

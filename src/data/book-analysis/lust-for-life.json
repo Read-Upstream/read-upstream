@@ -1,0 +1,821 @@
+{
+ "slug": "lust-for-life",
+ "source": {
+  "name": "HathiTrust",
+  "id": "pst.000029134991",
+  "title": "Lust for life : the novel of Vincent van Gogh.",
+  "url": "https://babel.hathitrust.org/cgi/pt?id=pst.000029134991",
+  "edition": "1934"
+ },
+ "method": "word-counts",
+ "auto": true,
+ "role": "page",
+ "label": null,
+ "words": 168832,
+ "sentences": 14537,
+ "pages": 500,
+ "hours_silent": 11.3,
+ "hours_aloud": 18.8,
+ "difficulty": {
+  "fk_grade": 4.5,
+  "words_per_sentence": 11.6,
+  "median_sentence": null,
+  "long_sentence_share": null,
+  "syllables_per_word": 1.32
+ },
+ "dialogue_share": null,
+ "generated": "2026-12-10",
+ "vocabulary": {
+  "unique_words": 10034,
+  "ttr_1000": 0.421,
+  "rare_share": 0.0335,
+  "distinctive": [
+   {
+    "w": "terril",
+    "n": 26
+   },
+   {
+    "w": "centime",
+    "n": 15
+   },
+   {
+    "w": "dominie",
+    "n": 8
+   },
+   {
+    "w": "easel",
+    "n": 78
+   },
+   {
+    "w": "canvases",
+    "n": 105
+   },
+   {
+    "w": "centimes",
+    "n": 10
+   },
+   {
+    "w": "valise",
+    "n": 9
+   },
+   {
+    "w": "murmured",
+    "n": 29
+   },
+   {
+    "w": "mistral",
+    "n": 24
+   },
+   {
+    "w": "absinthe",
+    "n": 24
+   },
+   {
+    "w": "wearily",
+    "n": 10
+   },
+   {
+    "w": "francs",
+    "n": 137
+   },
+   {
+    "w": "exclaimed",
+    "n": 41
+   },
+   {
+    "w": "parsonage",
+    "n": 13
+   },
+   {
+    "w": "cornfield",
+    "n": 10
+   },
+   {
+    "w": "franc",
+    "n": 36
+   },
+   {
+    "w": "gazed",
+    "n": 16
+   },
+   {
+    "w": "gaiety",
+    "n": 8
+   },
+   {
+    "w": "sketched",
+    "n": 19
+   },
+   {
+    "w": "feverish",
+    "n": 12
+   },
+   {
+    "w": "vicarage",
+    "n": 9
+   },
+   {
+    "w": "peered",
+    "n": 8
+   },
+   {
+    "w": "bitters",
+    "n": 8
+   },
+   {
+    "w": "canvas",
+    "n": 157
+   }
+  ],
+  "words_to_know": [
+   {
+    "w": "canvases",
+    "n": 105
+   },
+   {
+    "w": "easel",
+    "n": 78
+   },
+   {
+    "w": "exclaimed",
+    "n": 41
+   },
+   {
+    "w": "franc",
+    "n": 36
+   },
+   {
+    "w": "murmured",
+    "n": 29
+   },
+   {
+    "w": "mistral",
+    "n": 24
+   },
+   {
+    "w": "glanced",
+    "n": 24
+   },
+   {
+    "w": "absinthe",
+    "n": 24
+   },
+   {
+    "w": "sketched",
+    "n": 19
+   },
+   {
+    "w": "sprang",
+    "n": 16
+   },
+   {
+    "w": "gazed",
+    "n": 16
+   },
+   {
+    "w": "evangelist",
+    "n": 15
+   },
+   {
+    "w": "sketching",
+    "n": 14
+   },
+   {
+    "w": "chatted",
+    "n": 14
+   },
+   {
+    "w": "parsonage",
+    "n": 13
+   },
+   {
+    "w": "weavers",
+    "n": 12
+   },
+   {
+    "w": "parlour",
+    "n": 12
+   },
+   {
+    "w": "feverish",
+    "n": 12
+   },
+   {
+    "w": "diggers",
+    "n": 12
+   },
+   {
+    "w": "clergyman",
+    "n": 12
+   },
+   {
+    "w": "sunflowers",
+    "n": 11
+   },
+   {
+    "w": "ravine",
+    "n": 11
+   },
+   {
+    "w": "labourer",
+    "n": 11
+   },
+   {
+    "w": "epileptic",
+    "n": 11
+   },
+   {
+    "w": "awoke",
+    "n": 11
+   },
+   {
+    "w": "wearily",
+    "n": 10
+   },
+   {
+    "w": "ugliness",
+    "n": 10
+   },
+   {
+    "w": "pigments",
+    "n": 10
+   },
+   {
+    "w": "nostrils",
+    "n": 10
+   },
+   {
+    "w": "kerosene",
+    "n": 10
+   }
+  ]
+ },
+ "arc": {
+  "points": [
+   2.119,
+   1.953,
+   1.618,
+   1.36,
+   1.2,
+   0.878,
+   0.495,
+   0.058,
+   -0.442,
+   -1.011,
+   -1.506,
+   -1.747,
+   -2.025,
+   -2.322,
+   -2.459,
+   -2.491,
+   -2.428,
+   -2.216,
+   -1.798,
+   -1.29,
+   -0.814,
+   -0.227,
+   0.303,
+   0.696,
+   0.993,
+   1.296,
+   1.485,
+   1.516,
+   1.442,
+   1.28,
+   1.017,
+   0.765,
+   0.598,
+   0.497,
+   0.322,
+   0.169,
+   0.053,
+   -0.04,
+   -0.06,
+   -0.055,
+   -0.021,
+   -0.077,
+   -0.165,
+   -0.188,
+   -0.138,
+   -0.029,
+   0.073,
+   0.117,
+   0.163,
+   0.202,
+   0.339,
+   0.509,
+   0.645,
+   0.699,
+   0.615,
+   0.582,
+   0.543,
+   0.527,
+   0.562,
+   0.547,
+   0.524,
+   0.462,
+   0.464,
+   0.576,
+   0.628,
+   0.706,
+   0.735,
+   0.72,
+   0.633,
+   0.53,
+   0.543,
+   0.521,
+   0.385,
+   0.296,
+   0.242,
+   0.232,
+   0.187,
+   0.227,
+   0.266,
+   0.18,
+   0.023,
+   -0.015,
+   -0.204,
+   -0.48,
+   -0.801,
+   -1.102,
+   -1.306,
+   -1.474,
+   -1.567,
+   -1.568,
+   -1.617,
+   -1.432,
+   -1.164,
+   -0.838,
+   -0.447,
+   -0.244,
+   -0.113,
+   0.025,
+   0.174,
+   0.406
+  ],
+  "chapter_marks": [],
+  "method": "VADER word sentiment on each page's word counts (no text), 100 equal slices, smoothed, z-scored"
+ },
+ "cast": {
+  "nodes": [
+   {
+    "id": "Vincent",
+    "mentions": 1873,
+    "first_chapter": 1,
+    "by_chapter": [
+     188,
+     181,
+     236,
+     180,
+     172,
+     143,
+     159,
+     140,
+     233,
+     241
+    ]
+   },
+   {
+    "id": "Theo",
+    "mentions": 503,
+    "first_chapter": 1,
+    "by_chapter": [
+     10,
+     8,
+     60,
+     19,
+     60,
+     22,
+     91,
+     89,
+     31,
+     113
+    ]
+   },
+   {
+    "id": "Gauguin",
+    "mentions": 205,
+    "first_chapter": 1,
+    "by_chapter": [
+     1,
+     0,
+     0,
+     0,
+     1,
+     2,
+     71,
+     36,
+     88,
+     6
+    ]
+   },
+   {
+    "id": "Paris",
+    "mentions": 157,
+    "first_chapter": 1,
+    "by_chapter": [
+     7,
+     2,
+     14,
+     3,
+     5,
+     10,
+     36,
+     43,
+     14,
+     23
+    ]
+   },
+   {
+    "id": "Mauve",
+    "mentions": 143,
+    "first_chapter": 1,
+    "by_chapter": [
+     1,
+     1,
+     37,
+     57,
+     39,
+     0,
+     1,
+     4,
+     0,
+     3
+    ]
+   },
+   {
+    "id": "Gogh",
+    "mentions": 133,
+    "first_chapter": 1,
+    "by_chapter": [
+     29,
+     8,
+     6,
+     9,
+     10,
+     7,
+     38,
+     10,
+     6,
+     10
+    ]
+   },
+   {
+    "id": "Kay",
+    "mentions": 124,
+    "first_chapter": 1,
+    "by_chapter": [
+     22,
+     1,
+     40,
+     47,
+     4,
+     6,
+     0,
+     0,
+     3,
+     1
+    ]
+   },
+   {
+    "id": "Christine",
+    "mentions": 123,
+    "first_chapter": 1,
+    "by_chapter": [
+     2,
+     0,
+     0,
+     21,
+     80,
+     18,
+     0,
+     0,
+     1,
+     1
+    ]
+   },
+   {
+    "id": "Tersteeg",
+    "mentions": 103,
+    "first_chapter": 1,
+    "by_chapter": [
+     1,
+     0,
+     36,
+     31,
+     31,
+     0,
+     1,
+     2,
+     0,
+     1
+    ]
+   },
+   {
+    "id": "Margot",
+    "mentions": 95,
+    "first_chapter": 1,
+    "by_chapter": [
+     2,
+     0,
+     0,
+     0,
+     0,
+     85,
+     0,
+     1,
+     5,
+     2
+    ]
+   },
+   {
+    "id": "Ursula",
+    "mentions": 86,
+    "first_chapter": 1,
+    "by_chapter": [
+     71,
+     0,
+     8,
+     0,
+     0,
+     4,
+     0,
+     0,
+     2,
+     1
+    ]
+   },
+   {
+    "id": "Lautrec",
+    "mentions": 80,
+    "first_chapter": 1,
+    "by_chapter": [
+     1,
+     0,
+     0,
+     0,
+     1,
+     1,
+     37,
+     27,
+     2,
+     11
+    ]
+   }
+  ],
+  "edges": [
+   {
+    "a": "Theo",
+    "b": "Vincent",
+    "w": 168
+   },
+   {
+    "a": "Paris",
+    "b": "Vincent",
+    "w": 109
+   },
+   {
+    "a": "Gogh",
+    "b": "Vincent",
+    "w": 89
+   },
+   {
+    "a": "Paris",
+    "b": "Theo",
+    "w": 78
+   },
+   {
+    "a": "Gauguin",
+    "b": "Vincent",
+    "w": 70
+   },
+   {
+    "a": "Mauve",
+    "b": "Vincent",
+    "w": 55
+   },
+   {
+    "a": "Tersteeg",
+    "b": "Vincent",
+    "w": 48
+   },
+   {
+    "a": "Christine",
+    "b": "Vincent",
+    "w": 47
+   },
+   {
+    "a": "Lautrec",
+    "b": "Vincent",
+    "w": 40
+   },
+   {
+    "a": "Kay",
+    "b": "Vincent",
+    "w": 39
+   },
+   {
+    "a": "Gauguin",
+    "b": "Theo",
+    "w": 36
+   },
+   {
+    "a": "Gauguin",
+    "b": "Paris",
+    "w": 32
+   },
+   {
+    "a": "Mauve",
+    "b": "Tersteeg",
+    "w": 32
+   },
+   {
+    "a": "Gogh",
+    "b": "Theo",
+    "w": 32
+   },
+   {
+    "a": "Lautrec",
+    "b": "Theo",
+    "w": 29
+   },
+   {
+    "a": "Margot",
+    "b": "Vincent",
+    "w": 28
+   },
+   {
+    "a": "Gogh",
+    "b": "Paris",
+    "w": 28
+   },
+   {
+    "a": "Gauguin",
+    "b": "Lautrec",
+    "w": 27
+   },
+   {
+    "a": "Ursula",
+    "b": "Vincent",
+    "w": 26
+   },
+   {
+    "a": "Tersteeg",
+    "b": "Theo",
+    "w": 25
+   },
+   {
+    "a": "Lautrec",
+    "b": "Paris",
+    "w": 24
+   },
+   {
+    "a": "Mauve",
+    "b": "Theo",
+    "w": 24
+   },
+   {
+    "a": "Christine",
+    "b": "Theo",
+    "w": 23
+   },
+   {
+    "a": "Gauguin",
+    "b": "Gogh",
+    "w": 20
+   },
+   {
+    "a": "Gogh",
+    "b": "Lautrec",
+    "w": 13
+   },
+   {
+    "a": "Christine",
+    "b": "Tersteeg",
+    "w": 12
+   },
+   {
+    "a": "Kay",
+    "b": "Mauve",
+    "w": 11
+   },
+   {
+    "a": "Christine",
+    "b": "Mauve",
+    "w": 11
+   },
+   {
+    "a": "Gogh",
+    "b": "Mauve",
+    "w": 10
+   },
+   {
+    "a": "Christine",
+    "b": "Kay",
+    "w": 9
+   },
+   {
+    "a": "Kay",
+    "b": "Ursula",
+    "w": 9
+   },
+   {
+    "a": "Mauve",
+    "b": "Paris",
+    "w": 9
+   },
+   {
+    "a": "Paris",
+    "b": "Tersteeg",
+    "w": 9
+   },
+   {
+    "a": "Gogh",
+    "b": "Ursula",
+    "w": 8
+   },
+   {
+    "a": "Gogh",
+    "b": "Tersteeg",
+    "w": 8
+   },
+   {
+    "a": "Gogh",
+    "b": "Margot",
+    "w": 7
+   },
+   {
+    "a": "Kay",
+    "b": "Theo",
+    "w": 7
+   },
+   {
+    "a": "Kay",
+    "b": "Margot",
+    "w": 6
+   },
+   {
+    "a": "Christine",
+    "b": "Margot",
+    "w": 6
+   },
+   {
+    "a": "Margot",
+    "b": "Paris",
+    "w": 6
+   },
+   {
+    "a": "Gogh",
+    "b": "Kay",
+    "w": 5
+   },
+   {
+    "a": "Christine",
+    "b": "Gogh",
+    "w": 5
+   },
+   {
+    "a": "Paris",
+    "b": "Ursula",
+    "w": 5
+   },
+   {
+    "a": "Margot",
+    "b": "Theo",
+    "w": 5
+   },
+   {
+    "a": "Christine",
+    "b": "Ursula",
+    "w": 4
+   },
+   {
+    "a": "Margot",
+    "b": "Ursula",
+    "w": 4
+   },
+   {
+    "a": "Kay",
+    "b": "Tersteeg",
+    "w": 4
+   },
+   {
+    "a": "Theo",
+    "b": "Ursula",
+    "w": 4
+   },
+   {
+    "a": "Christine",
+    "b": "Paris",
+    "w": 4
+   },
+   {
+    "a": "Mauve",
+    "b": "Ursula",
+    "w": 3
+   }
+  ],
+  "slices": 10,
+  "method": "The most-named proper nouns in HathiTrust's per-page word counts (can include places). Two are linked when named on the same page 3+ times. Columns are tenths of the book."
+ }
+}

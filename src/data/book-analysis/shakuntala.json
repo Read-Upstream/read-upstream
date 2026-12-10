@@ -1,0 +1,556 @@
+{
+ "slug": "shakuntala",
+ "source": {
+  "name": "HathiTrust",
+  "id": "hvd.32044092180116",
+  "title": "Shakuntala; or, The recovered ring : a Hindoo drama /",
+  "url": "https://babel.hathitrust.org/cgi/pt?id=hvd.32044092180116",
+  "edition": "1894"
+ },
+ "method": "word-counts",
+ "auto": true,
+ "role": "page",
+ "label": null,
+ "words": 26847,
+ "sentences": 3205,
+ "pages": 209,
+ "hours_silent": 1.8,
+ "hours_aloud": 3.0,
+ "difficulty": {
+  "fk_grade": 4.6,
+  "words_per_sentence": 8.4,
+  "median_sentence": null,
+  "long_sentence_share": null,
+  "syllables_per_word": 1.43
+ },
+ "dialogue_share": null,
+ "generated": "2026-12-10",
+ "vocabulary": {
+  "unique_words": 4245,
+  "ttr_1000": 0.454,
+  "rare_share": 0.0682,
+  "distinctive": [
+   {
+    "w": "mayst",
+    "n": 9
+   },
+   {
+    "w": "hermits",
+    "n": 43
+   },
+   {
+    "w": "didst",
+    "n": 10
+   },
+   {
+    "w": "hermitage",
+    "n": 27
+   },
+   {
+    "w": "maidens",
+    "n": 15
+   },
+   {
+    "w": "venerable",
+    "n": 26
+   },
+   {
+    "w": "nymph",
+    "n": 10
+   },
+   {
+    "w": "yonder",
+    "n": 11
+   },
+   {
+    "w": "hasten",
+    "n": 10
+   },
+   {
+    "w": "penance",
+    "n": 14
+   },
+   {
+    "w": "gazing",
+    "n": 15
+   },
+   {
+    "w": "bosom",
+    "n": 9
+   },
+   {
+    "w": "sire",
+    "n": 19
+   },
+   {
+    "w": "chariot",
+    "n": 12
+   },
+   {
+    "w": "thou",
+    "n": 78
+   },
+   {
+    "w": "thee",
+    "n": 58
+   },
+   {
+    "w": "mango",
+    "n": 19
+   },
+   {
+    "w": "rites",
+    "n": 14
+   },
+   {
+    "w": "lotus",
+    "n": 21
+   },
+   {
+    "w": "revered",
+    "n": 10
+   },
+   {
+    "w": "thine",
+    "n": 9
+   },
+   {
+    "w": "grove",
+    "n": 38
+   },
+   {
+    "w": "pious",
+    "n": 8
+   },
+   {
+    "w": "anguish",
+    "n": 8
+   }
+  ],
+  "words_to_know": [
+   {
+    "w": "hermits",
+    "n": 43
+   },
+   {
+    "w": "hermitage",
+    "n": 27
+   },
+   {
+    "w": "venerable",
+    "n": 26
+   },
+   {
+    "w": "maidens",
+    "n": 15
+   },
+   {
+    "w": "gazing",
+    "n": 15
+   },
+   {
+    "w": "penance",
+    "n": 14
+   },
+   {
+    "w": "chariot",
+    "n": 12
+   },
+   {
+    "w": "yonder",
+    "n": 11
+   },
+   {
+    "w": "nymph",
+    "n": 10
+   },
+   {
+    "w": "hasten",
+    "n": 10
+   },
+   {
+    "w": "didst",
+    "n": 10
+   },
+   {
+    "w": "bosom",
+    "n": 9
+   },
+   {
+    "w": "signet",
+    "n": 7
+   },
+   {
+    "w": "reverently",
+    "n": 7
+   },
+   {
+    "w": "repose",
+    "n": 7
+   },
+   {
+    "w": "antelope",
+    "n": 7
+   },
+   {
+    "w": "wedded",
+    "n": 6
+   },
+   {
+    "w": "thyself",
+    "n": 6
+   },
+   {
+    "w": "thither",
+    "n": 6
+   },
+   {
+    "w": "sighing",
+    "n": 6
+   },
+   {
+    "w": "scion",
+    "n": 6
+   },
+   {
+    "w": "sainted",
+    "n": 6
+   },
+   {
+    "w": "sacrificial",
+    "n": 6
+   },
+   {
+    "w": "kindred",
+    "n": 6
+   },
+   {
+    "w": "joyfully",
+    "n": 6
+   },
+   {
+    "w": "doest",
+    "n": 6
+   },
+   {
+    "w": "creeper",
+    "n": 6
+   },
+   {
+    "w": "bower",
+    "n": 6
+   },
+   {
+    "w": "abode",
+    "n": 6
+   },
+   {
+    "w": "tremor",
+    "n": 5
+   }
+  ]
+ },
+ "arc": {
+  "points": [
+   2.248,
+   2.226,
+   2.154,
+   2.06,
+   2.011,
+   1.864,
+   1.715,
+   1.517,
+   1.313,
+   1.214,
+   1.003,
+   0.786,
+   0.56,
+   0.29,
+   0.069,
+   -0.095,
+   -0.27,
+   -0.407,
+   -0.575,
+   -0.627,
+   -0.547,
+   -0.403,
+   -0.251,
+   -0.079,
+   0.054,
+   0.239,
+   0.38,
+   0.475,
+   0.494,
+   0.41,
+   0.312,
+   0.209,
+   0.105,
+   0.009,
+   -0.138,
+   -0.249,
+   -0.326,
+   -0.37,
+   -0.342,
+   -0.3,
+   -0.162,
+   -0.068,
+   0.034,
+   0.198,
+   0.34,
+   0.473,
+   0.652,
+   0.718,
+   0.732,
+   0.587,
+   0.505,
+   0.459,
+   0.331,
+   0.176,
+   0.015,
+   -0.298,
+   -0.557,
+   -0.836,
+   -1.051,
+   -1.356,
+   -1.653,
+   -1.84,
+   -1.973,
+   -2.121,
+   -2.03,
+   -1.895,
+   -1.689,
+   -1.43,
+   -1.096,
+   -0.815,
+   -0.644,
+   -0.487,
+   -0.25,
+   -0.268,
+   -0.392,
+   -0.5,
+   -0.692,
+   -0.893,
+   -1.112,
+   -1.244,
+   -1.319,
+   -1.462,
+   -1.392,
+   -1.139,
+   -0.909,
+   -0.612,
+   -0.354,
+   -0.057,
+   0.239,
+   0.43,
+   0.656,
+   0.824,
+   0.842,
+   0.87,
+   0.934,
+   1.087,
+   1.127,
+   1.134,
+   1.21,
+   1.286
+  ],
+  "chapter_marks": [],
+  "method": "VADER word sentiment on each page's word counts (no text), 100 equal slices, smoothed, z-scored"
+ },
+ "cast": {
+  "nodes": [
+   {
+    "id": "Shakuntala",
+    "mentions": 137,
+    "first_chapter": 1,
+    "by_chapter": [
+     17,
+     23,
+     4,
+     19,
+     28,
+     9,
+     9,
+     17,
+     2,
+     9
+    ]
+   },
+   {
+    "id": "Majesty",
+    "mentions": 36,
+    "first_chapter": 1,
+    "by_chapter": [
+     1,
+     2,
+     9,
+     1,
+     0,
+     10,
+     1,
+     4,
+     8,
+     0
+    ]
+   },
+   {
+    "id": "Indra",
+    "mentions": 32,
+    "first_chapter": 1,
+    "by_chapter": [
+     4,
+     0,
+     4,
+     0,
+     0,
+     0,
+     1,
+     0,
+     16,
+     7
+    ]
+   },
+   {
+    "id": "Kanva",
+    "mentions": 32,
+    "first_chapter": 1,
+    "by_chapter": [
+     2,
+     4,
+     2,
+     2,
+     10,
+     6,
+     1,
+     0,
+     1,
+     4
+    ]
+   },
+   {
+    "id": "Dushyanta",
+    "mentions": 26,
+    "first_chapter": 1,
+    "by_chapter": [
+     7,
+     2,
+     2,
+     1,
+     3,
+     2,
+     2,
+     0,
+     3,
+     4
+    ]
+   },
+   {
+    "id": "Anasuya",
+    "mentions": 24,
+    "first_chapter": 2,
+    "by_chapter": [
+     0,
+     8,
+     1,
+     7,
+     5,
+     3,
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "id": "Priyamvada",
+    "mentions": 18,
+    "first_chapter": 2,
+    "by_chapter": [
+     0,
+     6,
+     0,
+     5,
+     6,
+     1,
+     0,
+     0,
+     0,
+     0
+    ]
+   }
+  ],
+  "edges": [
+   {
+    "a": "Dushyanta",
+    "b": "Shakuntala",
+    "w": 16
+   },
+   {
+    "a": "Kanva",
+    "b": "Shakuntala",
+    "w": 14
+   },
+   {
+    "a": "Anasuya",
+    "b": "Shakuntala",
+    "w": 13
+   },
+   {
+    "a": "Priyamvada",
+    "b": "Shakuntala",
+    "w": 9
+   },
+   {
+    "a": "Dushyanta",
+    "b": "Indra",
+    "w": 8
+   },
+   {
+    "a": "Indra",
+    "b": "Shakuntala",
+    "w": 7
+   },
+   {
+    "a": "Dushyanta",
+    "b": "Kanva",
+    "w": 6
+   },
+   {
+    "a": "Majesty",
+    "b": "Shakuntala",
+    "w": 5
+   },
+   {
+    "a": "Indra",
+    "b": "Kanva",
+    "w": 4
+   },
+   {
+    "a": "Anasuya",
+    "b": "Kanva",
+    "w": 4
+   },
+   {
+    "a": "Anasuya",
+    "b": "Priyamvada",
+    "w": 4
+   },
+   {
+    "a": "Kanva",
+    "b": "Priyamvada",
+    "w": 3
+   },
+   {
+    "a": "Indra",
+    "b": "Majesty",
+    "w": 3
+   },
+   {
+    "a": "Kanva",
+    "b": "Majesty",
+    "w": 3
+   }
+  ],
+  "slices": 10,
+  "method": "The most-named proper nouns in HathiTrust's per-page word counts (can include places). Two are linked when named on the same page 3+ times. Columns are tenths of the book."
+ }
+}

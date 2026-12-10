@@ -1,0 +1,901 @@
+{
+ "slug": "wild-swans",
+ "source": {
+  "name": "HathiTrust",
+  "id": "uva.x002784463",
+  "title": "Wild swans : three daughters of China /",
+  "url": "https://babel.hathitrust.org/cgi/pt?id=uva.x002784463",
+  "edition": "1992"
+ },
+ "method": "word-counts",
+ "auto": true,
+ "role": "page",
+ "label": null,
+ "words": 224040,
+ "sentences": 13179,
+ "pages": 543,
+ "hours_silent": 14.9,
+ "hours_aloud": 24.9,
+ "difficulty": {
+  "fk_grade": 8.0,
+  "words_per_sentence": 17.0,
+  "median_sentence": null,
+  "long_sentence_share": null,
+  "syllables_per_word": 1.44
+ },
+ "dialogue_share": null,
+ "generated": "2026-12-10",
+ "vocabulary": {
+  "unique_words": 13059,
+  "ttr_1000": 0.443,
+  "rare_share": 0.0293,
+  "distinctive": [
+   {
+    "w": "roaders",
+    "n": 39
+   },
+   {
+    "w": "counterrevolutionaries",
+    "n": 15
+   },
+   {
+    "w": "kowtowed",
+    "n": 9
+   },
+   {
+    "w": "bedroll",
+    "n": 12
+   },
+   {
+    "w": "rightists",
+    "n": 28
+   },
+   {
+    "w": "woks",
+    "n": 8
+   },
+   {
+    "w": "roader",
+    "n": 12
+   },
+   {
+    "w": "kowtow",
+    "n": 21
+   },
+   {
+    "w": "concubines",
+    "n": 50
+   },
+   {
+    "w": "counterrevolutionary",
+    "n": 14
+   },
+   {
+    "w": "denunciation",
+    "n": 46
+   },
+   {
+    "w": "rightist",
+    "n": 27
+   },
+   {
+    "w": "shek",
+    "n": 43
+   },
+   {
+    "w": "vendettas",
+    "n": 10
+   },
+   {
+    "w": "concubine",
+    "n": 48
+   },
+   {
+    "w": "canteens",
+    "n": 15
+   },
+   {
+    "w": "commissar",
+    "n": 23
+   },
+   {
+    "w": "ming",
+    "n": 147
+   },
+   {
+    "w": "peasants",
+    "n": 170
+   },
+   {
+    "w": "grandmother",
+    "n": 475
+   },
+   {
+    "w": "fang",
+    "n": 70
+   },
+   {
+    "w": "helmsman",
+    "n": 10
+   },
+   {
+    "w": "factional",
+    "n": 13
+   },
+   {
+    "w": "ying",
+    "n": 55
+   }
+  ],
+  "words_to_know": [
+   {
+    "w": "concubines",
+    "n": 50
+   },
+   {
+    "w": "concubine",
+    "n": 48
+   },
+   {
+    "w": "denunciation",
+    "n": 46
+   },
+   {
+    "w": "rightists",
+    "n": 28
+   },
+   {
+    "w": "rightist",
+    "n": 27
+   },
+   {
+    "w": "rehabilitated",
+    "n": 23
+   },
+   {
+    "w": "commissar",
+    "n": 23
+   },
+   {
+    "w": "canteen",
+    "n": 23
+   },
+   {
+    "w": "kowtow",
+    "n": 21
+   },
+   {
+    "w": "warlord",
+    "n": 20
+   },
+   {
+    "w": "electricians",
+    "n": 17
+   },
+   {
+    "w": "canteens",
+    "n": 15
+   },
+   {
+    "w": "sorghum",
+    "n": 14
+   },
+   {
+    "w": "quotations",
+    "n": 14
+   },
+   {
+    "w": "guerrillas",
+    "n": 14
+   },
+   {
+    "w": "denounce",
+    "n": 14
+   },
+   {
+    "w": "counterrevolutionary",
+    "n": 14
+   },
+   {
+    "w": "communes",
+    "n": 14
+   },
+   {
+    "w": "headmaster",
+    "n": 13
+   },
+   {
+    "w": "factional",
+    "n": 13
+   },
+   {
+    "w": "resented",
+    "n": 12
+   },
+   {
+    "w": "nurseries",
+    "n": 12
+   },
+   {
+    "w": "manure",
+    "n": 12
+   },
+   {
+    "w": "rations",
+    "n": 11
+   },
+   {
+    "w": "motherland",
+    "n": 11
+   },
+   {
+    "w": "gazing",
+    "n": 11
+   },
+   {
+    "w": "vendettas",
+    "n": 10
+   },
+   {
+    "w": "reactionary",
+    "n": 10
+   },
+   {
+    "w": "marshals",
+    "n": 10
+   },
+   {
+    "w": "loudspeakers",
+    "n": 10
+   }
+  ]
+ },
+ "arc": {
+  "points": [
+   2.481,
+   2.372,
+   2.189,
+   1.918,
+   1.671,
+   1.295,
+   0.94,
+   0.669,
+   0.421,
+   0.056,
+   -0.252,
+   -0.442,
+   -0.458,
+   -0.425,
+   -0.363,
+   -0.258,
+   -0.163,
+   -0.122,
+   0.012,
+   0.208,
+   0.332,
+   0.363,
+   0.387,
+   0.297,
+   0.226,
+   0.129,
+   0.116,
+   0.098,
+   -0.016,
+   -0.032,
+   0.02,
+   0.105,
+   0.265,
+   0.366,
+   0.493,
+   0.519,
+   0.531,
+   0.647,
+   0.694,
+   0.758,
+   0.748,
+   0.776,
+   0.856,
+   0.929,
+   1.157,
+   1.333,
+   1.327,
+   1.311,
+   1.153,
+   1.029,
+   0.836,
+   0.573,
+   0.263,
+   -0.147,
+   -0.495,
+   -0.733,
+   -0.955,
+   -1.07,
+   -1.197,
+   -1.322,
+   -1.447,
+   -1.539,
+   -1.657,
+   -1.783,
+   -1.842,
+   -1.892,
+   -1.931,
+   -1.999,
+   -1.968,
+   -1.82,
+   -1.706,
+   -1.541,
+   -1.357,
+   -1.256,
+   -1.149,
+   -1.048,
+   -0.881,
+   -0.812,
+   -0.854,
+   -0.771,
+   -0.657,
+   -0.481,
+   -0.267,
+   -0.074,
+   0.096,
+   0.266,
+   0.483,
+   0.708,
+   0.787,
+   0.847,
+   0.785,
+   0.689,
+   0.587,
+   0.477,
+   0.361,
+   0.191,
+   0.097,
+   0.057,
+   -0.035,
+   -0.088
+  ],
+  "chapter_marks": [],
+  "method": "VADER word sentiment on each page's word counts (no text), 100 equal slices, smoothed, z-scored"
+ },
+ "cast": {
+  "nodes": [
+   {
+    "id": "Mao",
+    "mentions": 736,
+    "first_chapter": 1,
+    "by_chapter": [
+     8,
+     6,
+     15,
+     28,
+     103,
+     165,
+     162,
+     66,
+     61,
+     122
+    ]
+   },
+   {
+    "id": "Party",
+    "mentions": 377,
+    "first_chapter": 1,
+    "by_chapter": [
+     2,
+     5,
+     65,
+     67,
+     50,
+     68,
+     35,
+     5,
+     35,
+     45
+    ]
+   },
+   {
+    "id": "China",
+    "mentions": 331,
+    "first_chapter": 1,
+    "by_chapter": [
+     39,
+     15,
+     28,
+     37,
+     49,
+     30,
+     24,
+     24,
+     19,
+     66
+    ]
+   },
+   {
+    "id": "Kuomintang",
+    "mentions": 271,
+    "first_chapter": 1,
+    "by_chapter": [
+     8,
+     95,
+     58,
+     47,
+     15,
+     7,
+     11,
+     5,
+     10,
+     15
+    ]
+   },
+   {
+    "id": "Xia",
+    "mentions": 256,
+    "first_chapter": 1,
+    "by_chapter": [
+     121,
+     66,
+     11,
+     28,
+     3,
+     0,
+     3,
+     2,
+     0,
+     22
+    ]
+   },
+   {
+    "id": "Chengdu",
+    "mentions": 225,
+    "first_chapter": 1,
+    "by_chapter": [
+     5,
+     0,
+     0,
+     26,
+     25,
+     16,
+     49,
+     45,
+     27,
+     32
+    ]
+   },
+   {
+    "id": "Cultural",
+    "mentions": 215,
+    "first_chapter": 1,
+    "by_chapter": [
+     6,
+     0,
+     0,
+     2,
+     0,
+     49,
+     48,
+     29,
+     30,
+     51
+    ]
+   },
+   {
+    "id": "Xiao",
+    "mentions": 191,
+    "first_chapter": 1,
+    "by_chapter": [
+     6,
+     1,
+     3,
+     23,
+     15,
+     13,
+     4,
+     57,
+     32,
+     37
+    ]
+   },
+   {
+    "id": "Peking",
+    "mentions": 163,
+    "first_chapter": 1,
+    "by_chapter": [
+     22,
+     3,
+     3,
+     12,
+     10,
+     49,
+     27,
+     4,
+     9,
+     24
+    ]
+   },
+   {
+    "id": "Sichuan",
+    "mentions": 161,
+    "first_chapter": 1,
+    "by_chapter": [
+     5,
+     2,
+     20,
+     17,
+     17,
+     26,
+     26,
+     15,
+     9,
+     24
+    ]
+   },
+   {
+    "id": "Jinzhou",
+    "mentions": 145,
+    "first_chapter": 1,
+    "by_chapter": [
+     16,
+     76,
+     23,
+     15,
+     0,
+     1,
+     2,
+     0,
+     1,
+     11
+    ]
+   },
+   {
+    "id": "Yibin",
+    "mentions": 118,
+    "first_chapter": 1,
+    "by_chapter": [
+     6,
+     4,
+     29,
+     40,
+     4,
+     0,
+     12,
+     14,
+     4,
+     5
+    ]
+   }
+  ],
+  "edges": [
+   {
+    "a": "China",
+    "b": "Mao",
+    "w": 105
+   },
+   {
+    "a": "Cultural",
+    "b": "Mao",
+    "w": 97
+   },
+   {
+    "a": "Mao",
+    "b": "Party",
+    "w": 90
+   },
+   {
+    "a": "Chengdu",
+    "b": "Mao",
+    "w": 87
+   },
+   {
+    "a": "China",
+    "b": "Party",
+    "w": 79
+   },
+   {
+    "a": "Mao",
+    "b": "Peking",
+    "w": 63
+   },
+   {
+    "a": "Mao",
+    "b": "Sichuan",
+    "w": 62
+   },
+   {
+    "a": "Chengdu",
+    "b": "China",
+    "w": 60
+   },
+   {
+    "a": "China",
+    "b": "Kuomintang",
+    "w": 54
+   },
+   {
+    "a": "China",
+    "b": "Peking",
+    "w": 54
+   },
+   {
+    "a": "Chengdu",
+    "b": "Sichuan",
+    "w": 50
+   },
+   {
+    "a": "Jinzhou",
+    "b": "Kuomintang",
+    "w": 49
+   },
+   {
+    "a": "China",
+    "b": "Sichuan",
+    "w": 49
+   },
+   {
+    "a": "Cultural",
+    "b": "Party",
+    "w": 49
+   },
+   {
+    "a": "China",
+    "b": "Cultural",
+    "w": 49
+   },
+   {
+    "a": "Kuomintang",
+    "b": "Party",
+    "w": 48
+   },
+   {
+    "a": "Kuomintang",
+    "b": "Mao",
+    "w": 44
+   },
+   {
+    "a": "Cultural",
+    "b": "Peking",
+    "w": 43
+   },
+   {
+    "a": "Party",
+    "b": "Sichuan",
+    "w": 43
+   },
+   {
+    "a": "Jinzhou",
+    "b": "Xia",
+    "w": 41
+   },
+   {
+    "a": "Chengdu",
+    "b": "Cultural",
+    "w": 40
+   },
+   {
+    "a": "Party",
+    "b": "Peking",
+    "w": 39
+   },
+   {
+    "a": "Chengdu",
+    "b": "Party",
+    "w": 37
+   },
+   {
+    "a": "Party",
+    "b": "Yibin",
+    "w": 35
+   },
+   {
+    "a": "Cultural",
+    "b": "Sichuan",
+    "w": 33
+   },
+   {
+    "a": "Chengdu",
+    "b": "Peking",
+    "w": 32
+   },
+   {
+    "a": "Peking",
+    "b": "Sichuan",
+    "w": 32
+   },
+   {
+    "a": "China",
+    "b": "Jinzhou",
+    "w": 31
+   },
+   {
+    "a": "Kuomintang",
+    "b": "Xia",
+    "w": 30
+   },
+   {
+    "a": "Jinzhou",
+    "b": "Party",
+    "w": 30
+   },
+   {
+    "a": "Mao",
+    "b": "Xiao",
+    "w": 28
+   },
+   {
+    "a": "Chengdu",
+    "b": "Xiao",
+    "w": 27
+   },
+   {
+    "a": "Party",
+    "b": "Xiao",
+    "w": 26
+   },
+   {
+    "a": "Sichuan",
+    "b": "Yibin",
+    "w": 26
+   },
+   {
+    "a": "China",
+    "b": "Xia",
+    "w": 25
+   },
+   {
+    "a": "Party",
+    "b": "Xia",
+    "w": 25
+   },
+   {
+    "a": "China",
+    "b": "Yibin",
+    "w": 24
+   },
+   {
+    "a": "China",
+    "b": "Xiao",
+    "w": 22
+   },
+   {
+    "a": "Kuomintang",
+    "b": "Yibin",
+    "w": 22
+   },
+   {
+    "a": "Chengdu",
+    "b": "Yibin",
+    "w": 21
+   },
+   {
+    "a": "Jinzhou",
+    "b": "Mao",
+    "w": 20
+   },
+   {
+    "a": "Kuomintang",
+    "b": "Sichuan",
+    "w": 19
+   },
+   {
+    "a": "Mao",
+    "b": "Yibin",
+    "w": 19
+   },
+   {
+    "a": "Cultural",
+    "b": "Xiao",
+    "w": 18
+   },
+   {
+    "a": "Xiao",
+    "b": "Yibin",
+    "w": 17
+   },
+   {
+    "a": "Kuomintang",
+    "b": "Peking",
+    "w": 16
+   },
+   {
+    "a": "Sichuan",
+    "b": "Xiao",
+    "w": 16
+   },
+   {
+    "a": "Chengdu",
+    "b": "Kuomintang",
+    "w": 16
+   },
+   {
+    "a": "Jinzhou",
+    "b": "Yibin",
+    "w": 15
+   },
+   {
+    "a": "Peking",
+    "b": "Xiao",
+    "w": 15
+   },
+   {
+    "a": "Kuomintang",
+    "b": "Xiao",
+    "w": 14
+   },
+   {
+    "a": "Cultural",
+    "b": "Kuomintang",
+    "w": 14
+   },
+   {
+    "a": "Peking",
+    "b": "Yibin",
+    "w": 13
+   },
+   {
+    "a": "Xia",
+    "b": "Xiao",
+    "w": 12
+   },
+   {
+    "a": "Xia",
+    "b": "Yibin",
+    "w": 12
+   },
+   {
+    "a": "Sichuan",
+    "b": "Xia",
+    "w": 10
+   },
+   {
+    "a": "Jinzhou",
+    "b": "Xiao",
+    "w": 10
+   },
+   {
+    "a": "Jinzhou",
+    "b": "Sichuan",
+    "w": 10
+   },
+   {
+    "a": "Mao",
+    "b": "Xia",
+    "w": 10
+   },
+   {
+    "a": "Chengdu",
+    "b": "Jinzhou",
+    "w": 10
+   },
+   {
+    "a": "Cultural",
+    "b": "Xia",
+    "w": 9
+   },
+   {
+    "a": "Cultural",
+    "b": "Yibin",
+    "w": 9
+   },
+   {
+    "a": "Jinzhou",
+    "b": "Peking",
+    "w": 8
+   },
+   {
+    "a": "Chengdu",
+    "b": "Xia",
+    "w": 8
+   },
+   {
+    "a": "Peking",
+    "b": "Xia",
+    "w": 7
+   },
+   {
+    "a": "Cultural",
+    "b": "Jinzhou",
+    "w": 4
+   }
+  ],
+  "slices": 10,
+  "method": "The most-named proper nouns in HathiTrust's per-page word counts (can include places). Two are linked when named on the same page 3+ times. Columns are tenths of the book."
+ }
+}

@@ -1,0 +1,786 @@
+{
+ "slug": "symbols-of-transformation",
+ "source": {
+  "name": "HathiTrust",
+  "id": "mdp.39076000958004",
+  "title": "Symbols of transformation : an analysis of the prelude to a case of schizophrenia /",
+  "url": "https://babel.hathitrust.org/cgi/pt?id=mdp.39076000958004",
+  "edition": "1956"
+ },
+ "method": "word-counts",
+ "auto": true,
+ "role": "page",
+ "label": null,
+ "words": 200280,
+ "sentences": 11208,
+ "pages": 658,
+ "hours_silent": 13.4,
+ "hours_aloud": 22.3,
+ "difficulty": {
+  "fk_grade": 9.9,
+  "words_per_sentence": 17.9,
+  "median_sentence": null,
+  "long_sentence_share": null,
+  "syllables_per_word": 1.57
+ },
+ "dialogue_share": null,
+ "generated": "2026-12-10",
+ "vocabulary": {
+  "unique_words": 16401,
+  "ttr_1000": 0.466,
+  "rare_share": 0.0649,
+  "distinctive": [
+   {
+    "w": "gamos",
+    "n": 25
+   },
+   {
+    "w": "hieros",
+    "n": 25
+   },
+   {
+    "w": "constellated",
+    "n": 10
+   },
+   {
+    "w": "cista",
+    "n": 9
+   },
+   {
+    "w": "canalization",
+    "n": 16
+   },
+   {
+    "w": "sacrificer",
+    "n": 13
+   },
+   {
+    "w": "ansata",
+    "n": 9
+   },
+   {
+    "w": "symbolical",
+    "n": 45
+   },
+   {
+    "w": "dactyls",
+    "n": 12
+   },
+   {
+    "w": "aeternus",
+    "n": 10
+   },
+   {
+    "w": "preconscious",
+    "n": 8
+   },
+   {
+    "w": "autosuggestion",
+    "n": 9
+   },
+   {
+    "w": "apotropaic",
+    "n": 10
+   },
+   {
+    "w": "imago",
+    "n": 73
+   },
+   {
+    "w": "chthonic",
+    "n": 17
+   },
+   {
+    "w": "libido",
+    "n": 389
+   },
+   {
+    "w": "entwining",
+    "n": 11
+   },
+   {
+    "w": "introversion",
+    "n": 54
+   },
+   {
+    "w": "libidinal",
+    "n": 13
+   },
+   {
+    "w": "infantilism",
+    "n": 8
+   },
+   {
+    "w": "endogamous",
+    "n": 10
+   },
+   {
+    "w": "daemonic",
+    "n": 8
+   },
+   {
+    "w": "numen",
+    "n": 8
+   },
+   {
+    "w": "hypnagogic",
+    "n": 13
+   }
+  ],
+  "words_to_know": [
+   {
+    "w": "libido",
+    "n": 389
+   },
+   {
+    "w": "archetype",
+    "n": 90
+   },
+   {
+    "w": "infantile",
+    "n": 75
+   },
+   {
+    "w": "imago",
+    "n": 73
+   },
+   {
+    "w": "mythological",
+    "n": 61
+   },
+   {
+    "w": "introversion",
+    "n": 54
+   },
+   {
+    "w": "sacrificial",
+    "n": 49
+   },
+   {
+    "w": "phallic",
+    "n": 49
+   },
+   {
+    "w": "archetypal",
+    "n": 49
+   },
+   {
+    "w": "primordial",
+    "n": 46
+   },
+   {
+    "w": "anima",
+    "n": 46
+   },
+   {
+    "w": "devouring",
+    "n": 44
+   },
+   {
+    "w": "phallus",
+    "n": 39
+   },
+   {
+    "w": "neurosis",
+    "n": 37
+   },
+   {
+    "w": "signifies",
+    "n": 36
+   },
+   {
+    "w": "archetypes",
+    "n": 35
+   },
+   {
+    "w": "animus",
+    "n": 31
+   },
+   {
+    "w": "regressive",
+    "n": 30
+   },
+   {
+    "w": "neurotic",
+    "n": 30
+   },
+   {
+    "w": "instinctual",
+    "n": 29
+   },
+   {
+    "w": "etymology",
+    "n": 27
+   },
+   {
+    "w": "cults",
+    "n": 24
+   },
+   {
+    "w": "dreamer",
+    "n": 23
+   },
+   {
+    "w": "sprang",
+    "n": 22
+   },
+   {
+    "w": "renunciation",
+    "n": 22
+   },
+   {
+    "w": "worshipped",
+    "n": 20
+   },
+   {
+    "w": "castration",
+    "n": 20
+   },
+   {
+    "w": "analogies",
+    "n": 20
+   },
+   {
+    "w": "mistletoe",
+    "n": 19
+   },
+   {
+    "w": "lamia",
+    "n": 19
+   }
+  ]
+ },
+ "arc": {
+  "points": [
+   0.562,
+   0.612,
+   0.658,
+   0.677,
+   0.721,
+   0.811,
+   0.891,
+   0.944,
+   0.959,
+   0.989,
+   0.992,
+   1.016,
+   1.098,
+   1.179,
+   1.3,
+   1.44,
+   1.529,
+   1.701,
+   1.796,
+   1.936,
+   2.005,
+   2.003,
+   1.875,
+   1.638,
+   1.381,
+   1.111,
+   0.74,
+   0.407,
+   0.087,
+   -0.176,
+   -0.381,
+   -0.431,
+   -0.384,
+   -0.295,
+   -0.128,
+   0.083,
+   0.33,
+   0.501,
+   0.609,
+   0.706,
+   0.674,
+   0.573,
+   0.41,
+   0.197,
+   0.016,
+   -0.22,
+   -0.463,
+   -0.646,
+   -0.93,
+   -1.116,
+   -1.264,
+   -1.361,
+   -1.398,
+   -1.473,
+   -1.458,
+   -1.352,
+   -1.245,
+   -1.01,
+   -0.751,
+   -0.466,
+   -0.236,
+   -0.07,
+   0.054,
+   0.063,
+   0.047,
+   0.022,
+   -0.086,
+   -0.24,
+   -0.413,
+   -0.48,
+   -0.471,
+   -0.399,
+   -0.242,
+   -0.096,
+   0.03,
+   0.207,
+   0.333,
+   0.499,
+   0.594,
+   0.613,
+   0.592,
+   0.461,
+   0.228,
+   0.014,
+   -0.23,
+   -0.42,
+   -0.715,
+   -1.029,
+   -1.338,
+   -1.624,
+   -1.766,
+   -1.741,
+   -1.738,
+   -1.707,
+   -1.692,
+   -1.628,
+   -1.569,
+   -1.467,
+   -1.327,
+   -1.241
+  ],
+  "chapter_marks": [],
+  "method": "VADER word sentiment on each page's word counts (no text), 100 equal slices, smoothed, z-scored"
+ },
+ "cast": {
+  "nodes": [
+   {
+    "id": "Miller",
+    "mentions": 152,
+    "first_chapter": 1,
+    "by_chapter": [
+     16,
+     40,
+     6,
+     16,
+     2,
+     12,
+     15,
+     7,
+     22,
+     16
+    ]
+   },
+   {
+    "id": "London",
+    "mentions": 142,
+    "first_chapter": 1,
+    "by_chapter": [
+     8,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     92,
+     42
+    ]
+   },
+   {
+    "id": "Freud",
+    "mentions": 97,
+    "first_chapter": 1,
+    "by_chapter": [
+     27,
+     2,
+     18,
+     6,
+     6,
+     3,
+     1,
+     5,
+     6,
+     23
+    ]
+   },
+   {
+    "id": "York",
+    "mentions": 97,
+    "first_chapter": 1,
+    "by_chapter": [
+     11,
+     2,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     53,
+     31
+    ]
+   },
+   {
+    "id": "Hiawatha",
+    "mentions": 93,
+    "first_chapter": 1,
+    "by_chapter": [
+     2,
+     0,
+     0,
+     0,
+     0,
+     0,
+     83,
+     1,
+     3,
+     4
+    ]
+   },
+   {
+    "id": "Mithras",
+    "mentions": 84,
+    "first_chapter": 1,
+    "by_chapter": [
+     5,
+     4,
+     15,
+     14,
+     9,
+     15,
+     0,
+     4,
+     13,
+     5
+    ]
+   },
+   {
+    "id": "Faust",
+    "mentions": 54,
+    "first_chapter": 1,
+    "by_chapter": [
+     9,
+     12,
+     9,
+     3,
+     4,
+     3,
+     1,
+     5,
+     2,
+     6
+    ]
+   },
+   {
+    "id": "Nietzsche",
+    "mentions": 54,
+    "first_chapter": 1,
+    "by_chapter": [
+     12,
+     0,
+     7,
+     1,
+     0,
+     5,
+     4,
+     18,
+     3,
+     4
+    ]
+   },
+   {
+    "id": "Osiris",
+    "mentions": 50,
+    "first_chapter": 1,
+    "by_chapter": [
+     3,
+     0,
+     1,
+     0,
+     30,
+     4,
+     0,
+     2,
+     4,
+     6
+    ]
+   },
+   {
+    "id": "Isis",
+    "mentions": 49,
+    "first_chapter": 1,
+    "by_chapter": [
+     2,
+     5,
+     0,
+     2,
+     10,
+     12,
+     3,
+     4,
+     1,
+     10
+    ]
+   },
+   {
+    "id": "Christianity",
+    "mentions": 49,
+    "first_chapter": 1,
+    "by_chapter": [
+     2,
+     13,
+     1,
+     1,
+     8,
+     6,
+     2,
+     5,
+     5,
+     6
+    ]
+   },
+   {
+    "id": "Attis",
+    "mentions": 48,
+    "first_chapter": 1,
+    "by_chapter": [
+     2,
+     0,
+     4,
+     0,
+     10,
+     2,
+     3,
+     3,
+     14,
+     10
+    ]
+   }
+  ],
+  "edges": [
+   {
+    "a": "London",
+    "b": "York",
+    "w": 32
+   },
+   {
+    "a": "Isis",
+    "b": "Osiris",
+    "w": 15
+   },
+   {
+    "a": "Christianity",
+    "b": "Mithras",
+    "w": 11
+   },
+   {
+    "a": "Christianity",
+    "b": "Miller",
+    "w": 10
+   },
+   {
+    "a": "Attis",
+    "b": "Mithras",
+    "w": 9
+   },
+   {
+    "a": "Attis",
+    "b": "Osiris",
+    "w": 8
+   },
+   {
+    "a": "Faust",
+    "b": "Miller",
+    "w": 7
+   },
+   {
+    "a": "Freud",
+    "b": "Miller",
+    "w": 7
+   },
+   {
+    "a": "Miller",
+    "b": "York",
+    "w": 6
+   },
+   {
+    "a": "Hiawatha",
+    "b": "Miller",
+    "w": 6
+   },
+   {
+    "a": "Miller",
+    "b": "Mithras",
+    "w": 6
+   },
+   {
+    "a": "Mithras",
+    "b": "Osiris",
+    "w": 6
+   },
+   {
+    "a": "Attis",
+    "b": "Isis",
+    "w": 6
+   },
+   {
+    "a": "Freud",
+    "b": "Isis",
+    "w": 6
+   },
+   {
+    "a": "Isis",
+    "b": "Mithras",
+    "w": 5
+   },
+   {
+    "a": "Isis",
+    "b": "Miller",
+    "w": 5
+   },
+   {
+    "a": "Freud",
+    "b": "Osiris",
+    "w": 5
+   },
+   {
+    "a": "Faust",
+    "b": "Freud",
+    "w": 4
+   },
+   {
+    "a": "Miller",
+    "b": "Nietzsche",
+    "w": 4
+   },
+   {
+    "a": "Christianity",
+    "b": "Isis",
+    "w": 4
+   },
+   {
+    "a": "Christianity",
+    "b": "Nietzsche",
+    "w": 4
+   },
+   {
+    "a": "Faust",
+    "b": "Mithras",
+    "w": 4
+   },
+   {
+    "a": "Freud",
+    "b": "Mithras",
+    "w": 4
+   },
+   {
+    "a": "Attis",
+    "b": "Freud",
+    "w": 4
+   },
+   {
+    "a": "Christianity",
+    "b": "Osiris",
+    "w": 4
+   },
+   {
+    "a": "Freud",
+    "b": "London",
+    "w": 3
+   },
+   {
+    "a": "Freud",
+    "b": "York",
+    "w": 3
+   },
+   {
+    "a": "London",
+    "b": "Nietzsche",
+    "w": 3
+   },
+   {
+    "a": "London",
+    "b": "Osiris",
+    "w": 3
+   },
+   {
+    "a": "Nietzsche",
+    "b": "York",
+    "w": 3
+   },
+   {
+    "a": "Osiris",
+    "b": "York",
+    "w": 3
+   },
+   {
+    "a": "Faust",
+    "b": "Nietzsche",
+    "w": 3
+   },
+   {
+    "a": "Faust",
+    "b": "Osiris",
+    "w": 3
+   },
+   {
+    "a": "Freud",
+    "b": "Nietzsche",
+    "w": 3
+   },
+   {
+    "a": "Christianity",
+    "b": "Faust",
+    "w": 3
+   },
+   {
+    "a": "Miller",
+    "b": "Osiris",
+    "w": 3
+   },
+   {
+    "a": "Faust",
+    "b": "Isis",
+    "w": 3
+   },
+   {
+    "a": "Isis",
+    "b": "Nietzsche",
+    "w": 3
+   },
+   {
+    "a": "Christianity",
+    "b": "Hiawatha",
+    "w": 3
+   },
+   {
+    "a": "Attis",
+    "b": "Nietzsche",
+    "w": 3
+   },
+   {
+    "a": "Attis",
+    "b": "Christianity",
+    "w": 3
+   },
+   {
+    "a": "Christianity",
+    "b": "London",
+    "w": 3
+   },
+   {
+    "a": "Christianity",
+    "b": "York",
+    "w": 3
+   }
+  ],
+  "slices": 10,
+  "method": "The most-named proper nouns in HathiTrust's per-page word counts (can include places). Two are linked when named on the same page 3+ times. Columns are tenths of the book."
+ }
+}

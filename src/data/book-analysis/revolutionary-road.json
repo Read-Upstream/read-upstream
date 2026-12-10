@@ -1,0 +1,766 @@
+{
+ "slug": "revolutionary-road",
+ "source": {
+  "name": "HathiTrust",
+  "id": "mdp.39015046834050",
+  "title": "Revolutionary road /",
+  "url": "https://babel.hathitrust.org/cgi/pt?id=mdp.39015046834050",
+  "edition": "1961"
+ },
+ "method": "word-counts",
+ "auto": true,
+ "role": "page",
+ "label": null,
+ "words": 107182,
+ "sentences": 6235,
+ "pages": 342,
+ "hours_silent": 7.1,
+ "hours_aloud": 11.9,
+ "difficulty": {
+  "fk_grade": 6.7,
+  "words_per_sentence": 17.2,
+  "median_sentence": null,
+  "long_sentence_share": null,
+  "syllables_per_word": 1.32
+ },
+ "dialogue_share": null,
+ "generated": "2026-12-10",
+ "vocabulary": {
+  "unique_words": 8835,
+  "ttr_1000": 0.434,
+  "rare_share": 0.0276,
+  "distinctive": [
+   {
+    "w": "damnedest",
+    "n": 8
+   },
+   {
+    "w": "shyly",
+    "n": 9
+   },
+   {
+    "w": "frowning",
+    "n": 10
+   },
+   {
+    "w": "hurrying",
+    "n": 8
+   },
+   {
+    "w": "wrinkled",
+    "n": 12
+   },
+   {
+    "w": "shrill",
+    "n": 9
+   },
+   {
+    "w": "cubicle",
+    "n": 13
+   },
+   {
+    "w": "faintly",
+    "n": 10
+   },
+   {
+    "w": "nodding",
+    "n": 11
+   },
+   {
+    "w": "sprang",
+    "n": 9
+   },
+   {
+    "w": "swaying",
+    "n": 8
+   },
+   {
+    "w": "leaned",
+    "n": 17
+   },
+   {
+    "w": "whispered",
+    "n": 18
+   },
+   {
+    "w": "trembling",
+    "n": 12
+   },
+   {
+    "w": "sitter",
+    "n": 8
+   },
+   {
+    "w": "dignified",
+    "n": 10
+   },
+   {
+    "w": "sweetie",
+    "n": 19
+   },
+   {
+    "w": "sherry",
+    "n": 12
+   },
+   {
+    "w": "whispering",
+    "n": 12
+   },
+   {
+    "w": "nodded",
+    "n": 12
+   },
+   {
+    "w": "sofa",
+    "n": 28
+   },
+   {
+    "w": "syringe",
+    "n": 8
+   },
+   {
+    "w": "comma",
+    "n": 8
+   },
+   {
+    "w": "brochure",
+    "n": 10
+   }
+  ],
+  "words_to_know": [
+   {
+    "w": "cubicle",
+    "n": 13
+   },
+   {
+    "w": "wrinkled",
+    "n": 12
+   },
+   {
+    "w": "trembling",
+    "n": 12
+   },
+   {
+    "w": "nodding",
+    "n": 11
+   },
+   {
+    "w": "frowning",
+    "n": 10
+   },
+   {
+    "w": "faintly",
+    "n": 10
+   },
+   {
+    "w": "dignified",
+    "n": 10
+   },
+   {
+    "w": "sprang",
+    "n": 9
+   },
+   {
+    "w": "shyly",
+    "n": 9
+   },
+   {
+    "w": "shrill",
+    "n": 9
+   },
+   {
+    "w": "syringe",
+    "n": 8
+   },
+   {
+    "w": "swaying",
+    "n": 8
+   },
+   {
+    "w": "sitter",
+    "n": 8
+   },
+   {
+    "w": "hurrying",
+    "n": 8
+   },
+   {
+    "w": "damnedest",
+    "n": 8
+   },
+   {
+    "w": "comma",
+    "n": 8
+   },
+   {
+    "w": "swayed",
+    "n": 7
+   },
+   {
+    "w": "lawnmower",
+    "n": 7
+   },
+   {
+    "w": "inquired",
+    "n": 7
+   },
+   {
+    "w": "handkerchief",
+    "n": 7
+   },
+   {
+    "w": "dimly",
+    "n": 7
+   },
+   {
+    "w": "wobbling",
+    "n": 6
+   },
+   {
+    "w": "wastebasket",
+    "n": 6
+   },
+   {
+    "w": "wagging",
+    "n": 6
+   },
+   {
+    "w": "soiled",
+    "n": 6
+   },
+   {
+    "w": "shuddering",
+    "n": 6
+   },
+   {
+    "w": "plump",
+    "n": 6
+   },
+   {
+    "w": "neurotic",
+    "n": 6
+   },
+   {
+    "w": "napkin",
+    "n": 6
+   },
+   {
+    "w": "intolerable",
+    "n": 6
+   }
+  ]
+ },
+ "arc": {
+  "points": [
+   0.292,
+   0.074,
+   -0.178,
+   -0.281,
+   -0.34,
+   -0.377,
+   -0.497,
+   -0.579,
+   -0.467,
+   -0.377,
+   -0.138,
+   0.171,
+   0.292,
+   0.323,
+   0.174,
+   0.088,
+   0.081,
+   -0.056,
+   -0.126,
+   -0.286,
+   -0.388,
+   -0.365,
+   -0.259,
+   -0.159,
+   -0.039,
+   -0.025,
+   0.128,
+   0.213,
+   0.388,
+   0.497,
+   0.669,
+   0.815,
+   1.067,
+   1.191,
+   1.363,
+   1.341,
+   1.301,
+   1.182,
+   1.162,
+   1.106,
+   1.167,
+   1.113,
+   1.199,
+   1.325,
+   1.584,
+   1.823,
+   2.093,
+   2.197,
+   2.07,
+   1.805,
+   1.644,
+   1.417,
+   1.194,
+   0.921,
+   0.701,
+   0.396,
+   0.168,
+   0.172,
+   0.148,
+   0.063,
+   -0.05,
+   -0.292,
+   -0.496,
+   -0.658,
+   -0.691,
+   -0.772,
+   -0.832,
+   -0.854,
+   -0.818,
+   -0.705,
+   -0.537,
+   -0.405,
+   -0.323,
+   -0.377,
+   -0.324,
+   -0.287,
+   -0.194,
+   -0.224,
+   -0.347,
+   -0.385,
+   -0.325,
+   -0.342,
+   -0.244,
+   -0.128,
+   -0.159,
+   -0.269,
+   -0.331,
+   -0.305,
+   -0.397,
+   -0.65,
+   -0.825,
+   -1.059,
+   -1.508,
+   -1.846,
+   -2.096,
+   -2.149,
+   -2.319,
+   -2.463,
+   -2.545,
+   -2.652
+  ],
+  "chapter_marks": [],
+  "method": "VADER word sentiment on each page's word counts (no text), 100 equal slices, smoothed, z-scored"
+ },
+ "cast": {
+  "nodes": [
+   {
+    "id": "Frank",
+    "mentions": 276,
+    "first_chapter": 1,
+    "by_chapter": [
+     17,
+     24,
+     33,
+     17,
+     13,
+     55,
+     29,
+     31,
+     18,
+     39
+    ]
+   },
+   {
+    "id": "Givings",
+    "mentions": 106,
+    "first_chapter": 1,
+    "by_chapter": [
+     4,
+     10,
+     0,
+     2,
+     20,
+     24,
+     10,
+     2,
+     27,
+     7
+    ]
+   },
+   {
+    "id": "Shep",
+    "mentions": 93,
+    "first_chapter": 1,
+    "by_chapter": [
+     9,
+     13,
+     1,
+     0,
+     18,
+     0,
+     0,
+     22,
+     0,
+     30
+    ]
+   },
+   {
+    "id": "Wheeler",
+    "mentions": 80,
+    "first_chapter": 1,
+    "by_chapter": [
+     9,
+     4,
+     16,
+     3,
+     14,
+     8,
+     3,
+     13,
+     3,
+     7
+    ]
+   },
+   {
+    "id": "John",
+    "mentions": 73,
+    "first_chapter": 1,
+    "by_chapter": [
+     1,
+     1,
+     0,
+     1,
+     12,
+     22,
+     8,
+     2,
+     23,
+     3
+    ]
+   },
+   {
+    "id": "Milly",
+    "mentions": 72,
+    "first_chapter": 1,
+    "by_chapter": [
+     5,
+     18,
+     1,
+     0,
+     17,
+     2,
+     0,
+     9,
+     5,
+     15
+    ]
+   },
+   {
+    "id": "Pollock",
+    "mentions": 50,
+    "first_chapter": 6,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     24,
+     10,
+     12,
+     3,
+     1
+    ]
+   },
+   {
+    "id": "Howard",
+    "mentions": 47,
+    "first_chapter": 2,
+    "by_chapter": [
+     0,
+     1,
+     0,
+     0,
+     18,
+     8,
+     5,
+     0,
+     8,
+     7
+    ]
+   },
+   {
+    "id": "Maureen",
+    "mentions": 47,
+    "first_chapter": 2,
+    "by_chapter": [
+     0,
+     2,
+     13,
+     12,
+     0,
+     0,
+     0,
+     11,
+     9,
+     0
+    ]
+   },
+   {
+    "id": "Knox",
+    "mentions": 46,
+    "first_chapter": 3,
+    "by_chapter": [
+     0,
+     0,
+     24,
+     3,
+     0,
+     8,
+     4,
+     1,
+     3,
+     3
+    ]
+   },
+   {
+    "id": "Campbell",
+    "mentions": 37,
+    "first_chapter": 1,
+    "by_chapter": [
+     8,
+     5,
+     1,
+     0,
+     8,
+     2,
+     0,
+     5,
+     0,
+     8
+    ]
+   },
+   {
+    "id": "Ordway",
+    "mentions": 33,
+    "first_chapter": 3,
+    "by_chapter": [
+     0,
+     0,
+     17,
+     2,
+     2,
+     10,
+     1,
+     1,
+     0,
+     0
+    ]
+   }
+  ],
+  "edges": [
+   {
+    "a": "Frank",
+    "b": "Wheeler",
+    "w": 41
+   },
+   {
+    "a": "Givings",
+    "b": "John",
+    "w": 32
+   },
+   {
+    "a": "Frank",
+    "b": "Shep",
+    "w": 31
+   },
+   {
+    "a": "Milly",
+    "b": "Shep",
+    "w": 29
+   },
+   {
+    "a": "Frank",
+    "b": "Milly",
+    "w": 28
+   },
+   {
+    "a": "Frank",
+    "b": "Givings",
+    "w": 26
+   },
+   {
+    "a": "Givings",
+    "b": "Howard",
+    "w": 23
+   },
+   {
+    "a": "Frank",
+    "b": "John",
+    "w": 21
+   },
+   {
+    "a": "Frank",
+    "b": "Knox",
+    "w": 20
+   },
+   {
+    "a": "Campbell",
+    "b": "Shep",
+    "w": 19
+   },
+   {
+    "a": "Campbell",
+    "b": "Milly",
+    "w": 17
+   },
+   {
+    "a": "Shep",
+    "b": "Wheeler",
+    "w": 16
+   },
+   {
+    "a": "Howard",
+    "b": "John",
+    "w": 16
+   },
+   {
+    "a": "Frank",
+    "b": "Pollock",
+    "w": 16
+   },
+   {
+    "a": "Frank",
+    "b": "Maureen",
+    "w": 14
+   },
+   {
+    "a": "Campbell",
+    "b": "Frank",
+    "w": 13
+   },
+   {
+    "a": "Frank",
+    "b": "Howard",
+    "w": 12
+   },
+   {
+    "a": "Givings",
+    "b": "Wheeler",
+    "w": 10
+   },
+   {
+    "a": "Frank",
+    "b": "Ordway",
+    "w": 10
+   },
+   {
+    "a": "Milly",
+    "b": "Wheeler",
+    "w": 9
+   },
+   {
+    "a": "Campbell",
+    "b": "Wheeler",
+    "w": 9
+   },
+   {
+    "a": "Maureen",
+    "b": "Wheeler",
+    "w": 9
+   },
+   {
+    "a": "Givings",
+    "b": "Milly",
+    "w": 8
+   },
+   {
+    "a": "Knox",
+    "b": "Wheeler",
+    "w": 8
+   },
+   {
+    "a": "John",
+    "b": "Wheeler",
+    "w": 8
+   },
+   {
+    "a": "Pollock",
+    "b": "Wheeler",
+    "w": 8
+   },
+   {
+    "a": "Knox",
+    "b": "Ordway",
+    "w": 7
+   },
+   {
+    "a": "Givings",
+    "b": "Shep",
+    "w": 5
+   },
+   {
+    "a": "Campbell",
+    "b": "Givings",
+    "w": 5
+   },
+   {
+    "a": "Maureen",
+    "b": "Ordway",
+    "w": 5
+   },
+   {
+    "a": "Howard",
+    "b": "Wheeler",
+    "w": 5
+   },
+   {
+    "a": "Knox",
+    "b": "Pollock",
+    "w": 5
+   },
+   {
+    "a": "Knox",
+    "b": "Maureen",
+    "w": 4
+   },
+   {
+    "a": "Ordway",
+    "b": "Wheeler",
+    "w": 4
+   },
+   {
+    "a": "Maureen",
+    "b": "Pollock",
+    "w": 4
+   },
+   {
+    "a": "Campbell",
+    "b": "Howard",
+    "w": 3
+   },
+   {
+    "a": "Knox",
+    "b": "Milly",
+    "w": 3
+   },
+   {
+    "a": "Campbell",
+    "b": "John",
+    "w": 3
+   },
+   {
+    "a": "Milly",
+    "b": "Pollock",
+    "w": 3
+   }
+  ],
+  "slices": 10,
+  "method": "The most-named proper nouns in HathiTrust's per-page word counts (can include places). Two are linked when named on the same page 3+ times. Columns are tenths of the book."
+ }
+}

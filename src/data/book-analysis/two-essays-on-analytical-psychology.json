@@ -1,0 +1,736 @@
+{
+ "slug": "two-essays-on-analytical-psychology",
+ "source": {
+  "name": "HathiTrust",
+  "id": "mdp.39015019805079",
+  "title": "Two essays on analytical psychology /",
+  "url": "https://babel.hathitrust.org/cgi/pt?id=mdp.39015019805079",
+  "edition": "1953"
+ },
+ "method": "word-counts",
+ "auto": true,
+ "role": "page",
+ "label": null,
+ "words": 116046,
+ "sentences": 5186,
+ "pages": 346,
+ "hours_silent": 7.7,
+ "hours_aloud": 12.9,
+ "difficulty": {
+  "fk_grade": 12.4,
+  "words_per_sentence": 22.4,
+  "median_sentence": null,
+  "long_sentence_share": null,
+  "syllables_per_word": 1.63
+ },
+ "dialogue_share": null,
+ "generated": "2026-12-10",
+ "vocabulary": {
+  "unique_words": 9298,
+  "ttr_1000": 0.435,
+  "rare_share": 0.0377,
+  "distinctive": [
+   {
+    "w": "extravert",
+    "n": 29
+   },
+   {
+    "w": "neurosis",
+    "n": 99
+   },
+   {
+    "w": "individuation",
+    "n": 29
+   },
+   {
+    "w": "extraverted",
+    "n": 11
+   },
+   {
+    "w": "sidedness",
+    "n": 11
+   },
+   {
+    "w": "anima",
+    "n": 117
+   },
+   {
+    "w": "animus",
+    "n": 60
+   },
+   {
+    "w": "transpersonal",
+    "n": 13
+   },
+   {
+    "w": "transference",
+    "n": 57
+   },
+   {
+    "w": "infantile",
+    "n": 70
+   },
+   {
+    "w": "extraversion",
+    "n": 11
+   },
+   {
+    "w": "unconscious",
+    "n": 769
+   },
+   {
+    "w": "psyche",
+    "n": 220
+   },
+   {
+    "w": "neuroses",
+    "n": 16
+   },
+   {
+    "w": "psychogenic",
+    "n": 9
+   },
+   {
+    "w": "imago",
+    "n": 15
+   },
+   {
+    "w": "deification",
+    "n": 8
+   },
+   {
+    "w": "archetypes",
+    "n": 46
+   },
+   {
+    "w": "teleological",
+    "n": 9
+   },
+   {
+    "w": "repressions",
+    "n": 8
+   },
+   {
+    "w": "peculiarity",
+    "n": 17
+   },
+   {
+    "w": "archetype",
+    "n": 46
+   },
+   {
+    "w": "neurotic",
+    "n": 53
+   },
+   {
+    "w": "instinctual",
+    "n": 16
+   }
+  ],
+  "words_to_know": [
+   {
+    "w": "anima",
+    "n": 117
+   },
+   {
+    "w": "neurosis",
+    "n": 99
+   },
+   {
+    "w": "infantile",
+    "n": 70
+   },
+   {
+    "w": "animus",
+    "n": 60
+   },
+   {
+    "w": "transference",
+    "n": 57
+   },
+   {
+    "w": "neurotic",
+    "n": 53
+   },
+   {
+    "w": "individuality",
+    "n": 50
+   },
+   {
+    "w": "repressed",
+    "n": 48
+   },
+   {
+    "w": "opposites",
+    "n": 46
+   },
+   {
+    "w": "archetypes",
+    "n": 46
+   },
+   {
+    "w": "archetype",
+    "n": 46
+   },
+   {
+    "w": "dreamer",
+    "n": 44
+   },
+   {
+    "w": "libido",
+    "n": 43
+   },
+   {
+    "w": "introvert",
+    "n": 34
+   },
+   {
+    "w": "primordial",
+    "n": 33
+   },
+   {
+    "w": "impersonal",
+    "n": 33
+   },
+   {
+    "w": "psychoanalysis",
+    "n": 31
+   },
+   {
+    "w": "individuation",
+    "n": 29
+   },
+   {
+    "w": "unconsciously",
+    "n": 26
+   },
+   {
+    "w": "inferiority",
+    "n": 24
+   },
+   {
+    "w": "reductive",
+    "n": 22
+   },
+   {
+    "w": "transcendent",
+    "n": 19
+   },
+   {
+    "w": "peculiarity",
+    "n": 17
+   },
+   {
+    "w": "mythological",
+    "n": 17
+   },
+   {
+    "w": "neuroses",
+    "n": 16
+   },
+   {
+    "w": "manifestations",
+    "n": 16
+   },
+   {
+    "w": "instinctual",
+    "n": 16
+   },
+   {
+    "w": "differentiated",
+    "n": 16
+   },
+   {
+    "w": "assimilation",
+    "n": 16
+   },
+   {
+    "w": "regressive",
+    "n": 15
+   }
+  ]
+ },
+ "arc": {
+  "points": [
+   -1.319,
+   -1.452,
+   -1.562,
+   -1.65,
+   -1.6,
+   -1.616,
+   -1.522,
+   -1.404,
+   -1.257,
+   -1.004,
+   -0.699,
+   -0.351,
+   0.108,
+   0.445,
+   0.734,
+   1.009,
+   1.17,
+   1.289,
+   1.347,
+   1.404,
+   1.481,
+   1.304,
+   1.025,
+   0.729,
+   0.438,
+   0.271,
+   0.21,
+   0.156,
+   0.059,
+   -0.101,
+   -0.054,
+   0.165,
+   0.458,
+   0.747,
+   0.981,
+   1.057,
+   1.137,
+   1.358,
+   1.568,
+   1.737,
+   1.794,
+   1.773,
+   1.643,
+   1.456,
+   1.382,
+   1.304,
+   1.095,
+   0.881,
+   0.606,
+   0.379,
+   0.227,
+   0.272,
+   0.413,
+   0.423,
+   0.373,
+   0.286,
+   0.317,
+   0.437,
+   0.607,
+   0.656,
+   0.515,
+   0.357,
+   0.262,
+   0.246,
+   0.363,
+   0.337,
+   0.212,
+   -0.01,
+   -0.104,
+   -0.137,
+   -0.217,
+   -0.265,
+   -0.355,
+   -0.512,
+   -0.67,
+   -0.751,
+   -0.752,
+   -0.797,
+   -0.779,
+   -0.704,
+   -0.594,
+   -0.45,
+   -0.331,
+   -0.196,
+   -0.101,
+   -0.121,
+   -0.14,
+   -0.188,
+   -0.367,
+   -0.611,
+   -0.935,
+   -1.241,
+   -1.444,
+   -1.626,
+   -1.672,
+   -1.768,
+   -1.89,
+   -1.919,
+   -1.93,
+   -1.838
+  ],
+  "chapter_marks": [],
+  "method": "VADER word sentiment on each page's word counts (no text), 100 equal slices, smoothed, z-scored"
+ },
+ "cast": {
+  "nodes": [
+   {
+    "id": "Freud",
+    "mentions": 101,
+    "first_chapter": 1,
+    "by_chapter": [
+     29,
+     14,
+     1,
+     8,
+     1,
+     2,
+     0,
+     10,
+     7,
+     29
+    ]
+   },
+   {
+    "id": "Coll",
+    "mentions": 62,
+    "first_chapter": 10,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     62
+    ]
+   },
+   {
+    "id": "London",
+    "mentions": 48,
+    "first_chapter": 1,
+    "by_chapter": [
+     2,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     46
+    ]
+   },
+   {
+    "id": "Nietzsche",
+    "mentions": 42,
+    "first_chapter": 1,
+    "by_chapter": [
+     12,
+     13,
+     2,
+     1,
+     0,
+     0,
+     1,
+     4,
+     0,
+     9
+    ]
+   },
+   {
+    "id": "York",
+    "mentions": 41,
+    "first_chapter": 1,
+    "by_chapter": [
+     4,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     37
+    ]
+   },
+   {
+    "id": "Adler",
+    "mentions": 34,
+    "first_chapter": 1,
+    "by_chapter": [
+     2,
+     15,
+     0,
+     2,
+     1,
+     1,
+     0,
+     0,
+     3,
+     10
+    ]
+   },
+   {
+    "id": "Jung",
+    "mentions": 30,
+    "first_chapter": 1,
+    "by_chapter": [
+     7,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     23
+    ]
+   },
+   {
+    "id": "Eros",
+    "mentions": 29,
+    "first_chapter": 1,
+    "by_chapter": [
+     8,
+     14,
+     0,
+     0,
+     0,
+     0,
+     0,
+     1,
+     0,
+     6
+    ]
+   },
+   {
+    "id": "Zurich",
+    "mentions": 26,
+    "first_chapter": 1,
+    "by_chapter": [
+     9,
+     0,
+     0,
+     1,
+     0,
+     0,
+     0,
+     0,
+     1,
+     15
+    ]
+   },
+   {
+    "id": "Freudian",
+    "mentions": 25,
+    "first_chapter": 1,
+    "by_chapter": [
+     8,
+     5,
+     1,
+     2,
+     1,
+     2,
+     0,
+     1,
+     1,
+     4
+    ]
+   },
+   {
+    "id": "Faust",
+    "mentions": 23,
+    "first_chapter": 1,
+    "by_chapter": [
+     1,
+     1,
+     1,
+     1,
+     1,
+     3,
+     1,
+     1,
+     3,
+     10
+    ]
+   },
+   {
+    "id": "Breuer",
+    "mentions": 20,
+    "first_chapter": 1,
+    "by_chapter": [
+     8,
+     0,
+     0,
+     1,
+     0,
+     0,
+     0,
+     7,
+     0,
+     4
+    ]
+   }
+  ],
+  "edges": [
+   {
+    "a": "Adler",
+    "b": "Freud",
+    "w": 17
+   },
+   {
+    "a": "London",
+    "b": "York",
+    "w": 15
+   },
+   {
+    "a": "Jung",
+    "b": "York",
+    "w": 11
+   },
+   {
+    "a": "Freud",
+    "b": "Freudian",
+    "w": 11
+   },
+   {
+    "a": "Coll",
+    "b": "London",
+    "w": 11
+   },
+   {
+    "a": "Jung",
+    "b": "London",
+    "w": 10
+   },
+   {
+    "a": "York",
+    "b": "Zurich",
+    "w": 9
+   },
+   {
+    "a": "London",
+    "b": "Zurich",
+    "w": 9
+   },
+   {
+    "a": "Coll",
+    "b": "York",
+    "w": 9
+   },
+   {
+    "a": "Breuer",
+    "b": "Freud",
+    "w": 8
+   },
+   {
+    "a": "Freud",
+    "b": "Nietzsche",
+    "w": 8
+   },
+   {
+    "a": "Adler",
+    "b": "Freudian",
+    "w": 8
+   },
+   {
+    "a": "Freud",
+    "b": "York",
+    "w": 7
+   },
+   {
+    "a": "Freud",
+    "b": "Zurich",
+    "w": 7
+   },
+   {
+    "a": "Freud",
+    "b": "Jung",
+    "w": 6
+   },
+   {
+    "a": "Jung",
+    "b": "Zurich",
+    "w": 6
+   },
+   {
+    "a": "Eros",
+    "b": "Freud",
+    "w": 6
+   },
+   {
+    "a": "Freud",
+    "b": "London",
+    "w": 6
+   },
+   {
+    "a": "Coll",
+    "b": "Jung",
+    "w": 6
+   },
+   {
+    "a": "Faust",
+    "b": "London",
+    "w": 5
+   },
+   {
+    "a": "Faust",
+    "b": "York",
+    "w": 5
+   },
+   {
+    "a": "Adler",
+    "b": "Nietzsche",
+    "w": 5
+   },
+   {
+    "a": "Coll",
+    "b": "Freud",
+    "w": 5
+   },
+   {
+    "a": "Coll",
+    "b": "Zurich",
+    "w": 5
+   },
+   {
+    "a": "Coll",
+    "b": "Faust",
+    "w": 5
+   },
+   {
+    "a": "Adler",
+    "b": "Faust",
+    "w": 4
+   },
+   {
+    "a": "Faust",
+    "b": "Jung",
+    "w": 3
+   },
+   {
+    "a": "Freudian",
+    "b": "Nietzsche",
+    "w": 3
+   },
+   {
+    "a": "Eros",
+    "b": "Nietzsche",
+    "w": 3
+   },
+   {
+    "a": "Faust",
+    "b": "Freud",
+    "w": 3
+   },
+   {
+    "a": "Faust",
+    "b": "Nietzsche",
+    "w": 3
+   },
+   {
+    "a": "Breuer",
+    "b": "Jung",
+    "w": 3
+   },
+   {
+    "a": "Eros",
+    "b": "Jung",
+    "w": 3
+   }
+  ],
+  "slices": 10,
+  "method": "The most-named proper nouns in HathiTrust's per-page word counts (can include places). Two are linked when named on the same page 3+ times. Columns are tenths of the book."
+ }
+}

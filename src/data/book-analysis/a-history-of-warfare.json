@@ -1,0 +1,871 @@
+{
+ "slug": "a-history-of-warfare",
+ "source": {
+  "name": "HathiTrust",
+  "id": "mdp.39015054082246",
+  "title": "A history of warfare /",
+  "url": "https://babel.hathitrust.org/cgi/pt?id=mdp.39015054082246",
+  "edition": "1993"
+ },
+ "method": "word-counts",
+ "auto": true,
+ "role": "page",
+ "label": null,
+ "words": 175137,
+ "sentences": 5407,
+ "pages": 468,
+ "hours_silent": 11.7,
+ "hours_aloud": 19.5,
+ "difficulty": {
+  "fk_grade": 16.1,
+  "words_per_sentence": 32.4,
+  "median_sentence": null,
+  "long_sentence_share": null,
+  "syllables_per_word": 1.62
+ },
+ "dialogue_share": null,
+ "generated": "2026-12-10",
+ "vocabulary": {
+  "unique_words": 14498,
+  "ttr_1000": 0.475,
+  "rare_share": 0.053,
+  "distinctive": [
+   {
+    "w": "warmaking",
+    "n": 134
+   },
+   {
+    "w": "charioteers",
+    "n": 32
+   },
+   {
+    "w": "steppe",
+    "n": 163
+   },
+   {
+    "w": "hoplite",
+    "n": 18
+   },
+   {
+    "w": "legionary",
+    "n": 19
+   },
+   {
+    "w": "ritualised",
+    "n": 8
+   },
+   {
+    "w": "militarisation",
+    "n": 11
+   },
+   {
+    "w": "hoplites",
+    "n": 14
+   },
+   {
+    "w": "pikemen",
+    "n": 13
+   },
+   {
+    "w": "chiefdoms",
+    "n": 9
+   },
+   {
+    "w": "besetting",
+    "n": 9
+   },
+   {
+    "w": "cavalrymen",
+    "n": 10
+   },
+   {
+    "w": "ethnographers",
+    "n": 9
+   },
+   {
+    "w": "agriculturalists",
+    "n": 9
+   },
+   {
+    "w": "potentiality",
+    "n": 14
+   },
+   {
+    "w": "knightly",
+    "n": 17
+   },
+   {
+    "w": "caliphs",
+    "n": 12
+   },
+   {
+    "w": "pastoralists",
+    "n": 13
+   },
+   {
+    "w": "phalanx",
+    "n": 42
+   },
+   {
+    "w": "legionaries",
+    "n": 8
+   },
+   {
+    "w": "fortification",
+    "n": 39
+   },
+   {
+    "w": "infantrymen",
+    "n": 10
+   },
+   {
+    "w": "gunpowder",
+    "n": 100
+   },
+   {
+    "w": "contingents",
+    "n": 13
+   }
+  ],
+  "words_to_know": [
+   {
+    "w": "steppe",
+    "n": 163
+   },
+   {
+    "w": "gunpowder",
+    "n": 100
+   },
+   {
+    "w": "chariot",
+    "n": 88
+   },
+   {
+    "w": "civilised",
+    "n": 51
+   },
+   {
+    "w": "phalanx",
+    "n": 42
+   },
+   {
+    "w": "fortifications",
+    "n": 40
+   },
+   {
+    "w": "fortification",
+    "n": 39
+   },
+   {
+    "w": "legions",
+    "n": 38
+   },
+   {
+    "w": "frontiers",
+    "n": 37
+   },
+   {
+    "w": "barbarian",
+    "n": 36
+   },
+   {
+    "w": "forts",
+    "n": 35
+   },
+   {
+    "w": "mercenaries",
+    "n": 34
+   },
+   {
+    "w": "anthropologists",
+    "n": 33
+   },
+   {
+    "w": "chariots",
+    "n": 32
+   },
+   {
+    "w": "nomads",
+    "n": 31
+   },
+   {
+    "w": "mercenary",
+    "n": 30
+   },
+   {
+    "w": "conscription",
+    "n": 27
+   },
+   {
+    "w": "conquests",
+    "n": 24
+   },
+   {
+    "w": "horsemen",
+    "n": 23
+   },
+   {
+    "w": "strongholds",
+    "n": 22
+   },
+   {
+    "w": "musketeers",
+    "n": 21
+   },
+   {
+    "w": "conquerors",
+    "n": 21
+   },
+   {
+    "w": "caliph",
+    "n": 20
+   },
+   {
+    "w": "manoeuvre",
+    "n": 19
+   },
+   {
+    "w": "legionary",
+    "n": 19
+   },
+   {
+    "w": "musket",
+    "n": 18
+   },
+   {
+    "w": "heartland",
+    "n": 18
+   },
+   {
+    "w": "captives",
+    "n": 18
+   },
+   {
+    "w": "knightly",
+    "n": 17
+   },
+   {
+    "w": "archers",
+    "n": 17
+   }
+  ]
+ },
+ "arc": {
+  "points": [
+   -0.048,
+   -0.057,
+   -0.083,
+   -0.081,
+   -0.035,
+   -0.003,
+   -0.019,
+   -0.02,
+   -0.024,
+   -0.038,
+   -0.032,
+   -0.031,
+   -0.073,
+   -0.184,
+   -0.295,
+   -0.372,
+   -0.459,
+   -0.543,
+   -0.628,
+   -0.752,
+   -0.845,
+   -0.916,
+   -0.956,
+   -0.951,
+   -0.923,
+   -0.849,
+   -0.748,
+   -0.606,
+   -0.411,
+   -0.181,
+   0.093,
+   0.354,
+   0.577,
+   0.756,
+   0.888,
+   0.979,
+   1.042,
+   1.053,
+   0.977,
+   0.849,
+   0.755,
+   0.673,
+   0.634,
+   0.645,
+   0.693,
+   0.717,
+   0.776,
+   0.908,
+   1.061,
+   1.178,
+   1.298,
+   1.362,
+   1.375,
+   1.345,
+   1.332,
+   1.289,
+   1.19,
+   1.057,
+   0.909,
+   0.735,
+   0.611,
+   0.506,
+   0.444,
+   0.4,
+   0.371,
+   0.346,
+   0.351,
+   0.384,
+   0.434,
+   0.433,
+   0.437,
+   0.41,
+   0.34,
+   0.281,
+   0.246,
+   0.186,
+   0.141,
+   0.126,
+   0.167,
+   0.151,
+   0.145,
+   0.182,
+   0.191,
+   0.18,
+   0.171,
+   0.129,
+   0.017,
+   -0.174,
+   -0.33,
+   -0.547,
+   -0.844,
+   -1.172,
+   -1.511,
+   -1.859,
+   -2.246,
+   -2.672,
+   -2.866,
+   -3.095,
+   -3.308,
+   -3.492
+  ],
+  "chapter_marks": [],
+  "method": "VADER word sentiment on each page's word counts (no text), 100 equal slices, smoothed, z-scored"
+ },
+ "cast": {
+  "nodes": [
+   {
+    "id": "London",
+    "mentions": 237,
+    "first_chapter": 1,
+    "by_chapter": [
+     3,
+     0,
+     0,
+     1,
+     0,
+     0,
+     0,
+     1,
+     1,
+     231
+    ]
+   },
+   {
+    "id": "Europe",
+    "mentions": 149,
+    "first_chapter": 1,
+    "by_chapter": [
+     19,
+     17,
+     1,
+     14,
+     12,
+     17,
+     4,
+     35,
+     12,
+     18
+    ]
+   },
+   {
+    "id": "Clausewitz",
+    "mentions": 136,
+    "first_chapter": 1,
+    "by_chapter": [
+     78,
+     21,
+     3,
+     1,
+     0,
+     7,
+     1,
+     0,
+     5,
+     20
+    ]
+   },
+   {
+    "id": "Rome",
+    "mentions": 102,
+    "first_chapter": 2,
+    "by_chapter": [
+     0,
+     1,
+     0,
+     6,
+     10,
+     6,
+     41,
+     13,
+     1,
+     24
+    ]
+   },
+   {
+    "id": "China",
+    "mentions": 99,
+    "first_chapter": 1,
+    "by_chapter": [
+     1,
+     18,
+     0,
+     8,
+     22,
+     21,
+     2,
+     3,
+     2,
+     22
+    ]
+   },
+   {
+    "id": "France",
+    "mentions": 84,
+    "first_chapter": 1,
+    "by_chapter": [
+     7,
+     7,
+     0,
+     5,
+     3,
+     2,
+     1,
+     24,
+     19,
+     16
+    ]
+   },
+   {
+    "id": "Egypt",
+    "mentions": 81,
+    "first_chapter": 1,
+    "by_chapter": [
+     3,
+     7,
+     0,
+     18,
+     11,
+     5,
+     13,
+     2,
+     1,
+     21
+    ]
+   },
+   {
+    "id": "Germany",
+    "mentions": 76,
+    "first_chapter": 1,
+    "by_chapter": [
+     1,
+     8,
+     0,
+     1,
+     4,
+     1,
+     5,
+     15,
+     27,
+     14
+    ]
+   },
+   {
+    "id": "Islam",
+    "mentions": 75,
+    "first_chapter": 1,
+    "by_chapter": [
+     13,
+     2,
+     0,
+     0,
+     24,
+     13,
+     1,
+     5,
+     1,
+     16
+    ]
+   },
+   {
+    "id": "Alexander",
+    "mentions": 74,
+    "first_chapter": 1,
+    "by_chapter": [
+     1,
+     3,
+     1,
+     5,
+     7,
+     4,
+     33,
+     7,
+     2,
+     11
+    ]
+   },
+   {
+    "id": "Asia",
+    "mentions": 71,
+    "first_chapter": 1,
+    "by_chapter": [
+     2,
+     7,
+     0,
+     0,
+     17,
+     16,
+     16,
+     3,
+     1,
+     9
+    ]
+   },
+   {
+    "id": "Italy",
+    "mentions": 66,
+    "first_chapter": 2,
+    "by_chapter": [
+     0,
+     1,
+     1,
+     2,
+     6,
+     1,
+     18,
+     17,
+     13,
+     7
+    ]
+   }
+  ],
+  "edges": [
+   {
+    "a": "Europe",
+    "b": "France",
+    "w": 28
+   },
+   {
+    "a": "China",
+    "b": "Europe",
+    "w": 21
+   },
+   {
+    "a": "France",
+    "b": "Italy",
+    "w": 21
+   },
+   {
+    "a": "Asia",
+    "b": "Egypt",
+    "w": 18
+   },
+   {
+    "a": "France",
+    "b": "Germany",
+    "w": 18
+   },
+   {
+    "a": "Europe",
+    "b": "Italy",
+    "w": 18
+   },
+   {
+    "a": "Europe",
+    "b": "Rome",
+    "w": 18
+   },
+   {
+    "a": "Italy",
+    "b": "Rome",
+    "w": 18
+   },
+   {
+    "a": "Clausewitz",
+    "b": "Europe",
+    "w": 17
+   },
+   {
+    "a": "Egypt",
+    "b": "Europe",
+    "w": 17
+   },
+   {
+    "a": "Asia",
+    "b": "Europe",
+    "w": 16
+   },
+   {
+    "a": "France",
+    "b": "Rome",
+    "w": 15
+   },
+   {
+    "a": "Europe",
+    "b": "Germany",
+    "w": 14
+   },
+   {
+    "a": "Asia",
+    "b": "China",
+    "w": 14
+   },
+   {
+    "a": "Alexander",
+    "b": "Asia",
+    "w": 13
+   },
+   {
+    "a": "China",
+    "b": "Egypt",
+    "w": 13
+   },
+   {
+    "a": "Egypt",
+    "b": "Rome",
+    "w": 13
+   },
+   {
+    "a": "Alexander",
+    "b": "Rome",
+    "w": 13
+   },
+   {
+    "a": "Germany",
+    "b": "Italy",
+    "w": 12
+   },
+   {
+    "a": "Europe",
+    "b": "Islam",
+    "w": 11
+   },
+   {
+    "a": "Asia",
+    "b": "Islam",
+    "w": 11
+   },
+   {
+    "a": "Asia",
+    "b": "Rome",
+    "w": 11
+   },
+   {
+    "a": "Europe",
+    "b": "London",
+    "w": 11
+   },
+   {
+    "a": "Germany",
+    "b": "Rome",
+    "w": 11
+   },
+   {
+    "a": "Egypt",
+    "b": "Islam",
+    "w": 10
+   },
+   {
+    "a": "Asia",
+    "b": "Italy",
+    "w": 10
+   },
+   {
+    "a": "China",
+    "b": "Rome",
+    "w": 10
+   },
+   {
+    "a": "Alexander",
+    "b": "China",
+    "w": 9
+   },
+   {
+    "a": "Alexander",
+    "b": "Italy",
+    "w": 9
+   },
+   {
+    "a": "China",
+    "b": "London",
+    "w": 9
+   },
+   {
+    "a": "China",
+    "b": "Clausewitz",
+    "w": 8
+   },
+   {
+    "a": "Clausewitz",
+    "b": "London",
+    "w": 8
+   },
+   {
+    "a": "Egypt",
+    "b": "France",
+    "w": 8
+   },
+   {
+    "a": "Alexander",
+    "b": "Egypt",
+    "w": 8
+   },
+   {
+    "a": "China",
+    "b": "Islam",
+    "w": 8
+   },
+   {
+    "a": "Egypt",
+    "b": "Italy",
+    "w": 8
+   },
+   {
+    "a": "Asia",
+    "b": "France",
+    "w": 7
+   },
+   {
+    "a": "China",
+    "b": "Italy",
+    "w": 7
+   },
+   {
+    "a": "Alexander",
+    "b": "Europe",
+    "w": 7
+   },
+   {
+    "a": "Alexander",
+    "b": "France",
+    "w": 7
+   },
+   {
+    "a": "Clausewitz",
+    "b": "France",
+    "w": 6
+   },
+   {
+    "a": "Clausewitz",
+    "b": "Egypt",
+    "w": 6
+   },
+   {
+    "a": "China",
+    "b": "France",
+    "w": 6
+   },
+   {
+    "a": "Islam",
+    "b": "Rome",
+    "w": 6
+   },
+   {
+    "a": "Egypt",
+    "b": "London",
+    "w": 6
+   },
+   {
+    "a": "London",
+    "b": "Rome",
+    "w": 6
+   },
+   {
+    "a": "Islam",
+    "b": "London",
+    "w": 5
+   },
+   {
+    "a": "Germany",
+    "b": "Islam",
+    "w": 4
+   },
+   {
+    "a": "China",
+    "b": "Germany",
+    "w": 4
+   },
+   {
+    "a": "Alexander",
+    "b": "Germany",
+    "w": 4
+   },
+   {
+    "a": "Alexander",
+    "b": "Islam",
+    "w": 4
+   },
+   {
+    "a": "France",
+    "b": "Islam",
+    "w": 4
+   },
+   {
+    "a": "Asia",
+    "b": "Germany",
+    "w": 4
+   },
+   {
+    "a": "Islam",
+    "b": "Italy",
+    "w": 4
+   },
+   {
+    "a": "Clausewitz",
+    "b": "Rome",
+    "w": 4
+   },
+   {
+    "a": "Alexander",
+    "b": "Clausewitz",
+    "w": 3
+   },
+   {
+    "a": "Asia",
+    "b": "Clausewitz",
+    "w": 3
+   },
+   {
+    "a": "Egypt",
+    "b": "Germany",
+    "w": 3
+   },
+   {
+    "a": "Alexander",
+    "b": "London",
+    "w": 3
+   },
+   {
+    "a": "Asia",
+    "b": "London",
+    "w": 3
+   }
+  ],
+  "slices": 10,
+  "method": "The most-named proper nouns in HathiTrust's per-page word counts (can include places). Two are linked when named on the same page 3+ times. Columns are tenths of the book."
+ }
+}

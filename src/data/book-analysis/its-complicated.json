@@ -1,0 +1,811 @@
+{
+ "slug": "its-complicated",
+ "source": {
+  "name": "HathiTrust",
+  "id": "hvd.32044126858059",
+  "title": "It's complicated : the social lives of networked teens /",
+  "url": "https://babel.hathitrust.org/cgi/pt?id=hvd.32044126858059",
+  "edition": "2014"
+ },
+ "method": "word-counts",
+ "auto": true,
+ "role": "page",
+ "label": null,
+ "words": 93659,
+ "sentences": 5631,
+ "pages": 290,
+ "hours_silent": 6.2,
+ "hours_aloud": 10.4,
+ "difficulty": {
+  "fk_grade": 10.5,
+  "words_per_sentence": 16.6,
+  "median_sentence": null,
+  "long_sentence_share": null,
+  "syllables_per_word": 1.66
+ },
+ "dialogue_share": null,
+ "generated": "2026-12-10",
+ "vocabulary": {
+  "unique_words": 8565,
+  "ttr_1000": 0.456,
+  "rare_share": 0.0302,
+  "distinctive": [
+   {
+    "w": "danah",
+    "n": 14
+   },
+   {
+    "w": "publics",
+    "n": 135
+   },
+   {
+    "w": "sociality",
+    "n": 22
+   },
+   {
+    "w": "affordances",
+    "n": 16
+   },
+   {
+    "w": "networked",
+    "n": 166
+   },
+   {
+    "w": "steganography",
+    "n": 9
+   },
+   {
+    "w": "meanness",
+    "n": 19
+   },
+   {
+    "w": "teens",
+    "n": 842
+   },
+   {
+    "w": "panics",
+    "n": 25
+   },
+   {
+    "w": "pseudonyms",
+    "n": 8
+   },
+   {
+    "w": "adopters",
+    "n": 17
+   },
+   {
+    "w": "socializing",
+    "n": 16
+   },
+   {
+    "w": "socialize",
+    "n": 24
+   },
+   {
+    "w": "anxieties",
+    "n": 22
+   },
+   {
+    "w": "delinquency",
+    "n": 12
+   },
+   {
+    "w": "bullying",
+    "n": 118
+   },
+   {
+    "w": "predation",
+    "n": 9
+   },
+   {
+    "w": "contexts",
+    "n": 43
+   },
+   {
+    "w": "fieldwork",
+    "n": 10
+   },
+   {
+    "w": "meaningfully",
+    "n": 8
+   },
+   {
+    "w": "mediated",
+    "n": 34
+   },
+   {
+    "w": "natives",
+    "n": 55
+   },
+   {
+    "w": "privacy",
+    "n": 222
+   },
+   {
+    "w": "byproduct",
+    "n": 10
+   }
+  ],
+  "words_to_know": [
+   {
+    "w": "networked",
+    "n": 166
+   },
+   {
+    "w": "publics",
+    "n": 135
+   },
+   {
+    "w": "panics",
+    "n": 25
+   },
+   {
+    "w": "socialize",
+    "n": 24
+   },
+   {
+    "w": "sociality",
+    "n": 22
+   },
+   {
+    "w": "anxieties",
+    "n": 22
+   },
+   {
+    "w": "meanness",
+    "n": 19
+   },
+   {
+    "w": "adopters",
+    "n": 17
+   },
+   {
+    "w": "socializing",
+    "n": 16
+   },
+   {
+    "w": "delinquency",
+    "n": 12
+   },
+   {
+    "w": "normative",
+    "n": 11
+   },
+   {
+    "w": "navigating",
+    "n": 11
+   },
+   {
+    "w": "sociologist",
+    "n": 10
+   },
+   {
+    "w": "fieldwork",
+    "n": 10
+   },
+   {
+    "w": "byproduct",
+    "n": 10
+   },
+   {
+    "w": "solicitation",
+    "n": 9
+   },
+   {
+    "w": "predation",
+    "n": 9
+   },
+   {
+    "w": "nuanced",
+    "n": 9
+   },
+   {
+    "w": "publicized",
+    "n": 8
+   },
+   {
+    "w": "pseudonyms",
+    "n": 8
+   },
+   {
+    "w": "meaningfully",
+    "n": 8
+   },
+   {
+    "w": "fraught",
+    "n": 8
+   },
+   {
+    "w": "unfolded",
+    "n": 7
+   },
+   {
+    "w": "relished",
+    "n": 7
+   },
+   {
+    "w": "inequalities",
+    "n": 7
+   },
+   {
+    "w": "curfews",
+    "n": 7
+   },
+   {
+    "w": "unstructured",
+    "n": 6
+   },
+   {
+    "w": "underpin",
+    "n": 6
+   },
+   {
+    "w": "solicitations",
+    "n": 6
+   },
+   {
+    "w": "reinforces",
+    "n": 6
+   }
+  ]
+ },
+ "arc": {
+  "points": [
+   1.56,
+   1.513,
+   1.458,
+   1.407,
+   1.33,
+   1.179,
+   1.014,
+   0.924,
+   0.864,
+   0.814,
+   0.798,
+   0.795,
+   0.79,
+   0.825,
+   0.898,
+   0.977,
+   1.003,
+   0.982,
+   0.947,
+   0.88,
+   0.81,
+   0.753,
+   0.669,
+   0.588,
+   0.489,
+   0.422,
+   0.381,
+   0.32,
+   0.257,
+   0.176,
+   0.06,
+   -0.014,
+   -0.147,
+   -0.277,
+   -0.478,
+   -0.686,
+   -0.89,
+   -1.107,
+   -1.288,
+   -1.412,
+   -1.591,
+   -1.71,
+   -1.821,
+   -1.854,
+   -1.877,
+   -1.849,
+   -1.771,
+   -1.683,
+   -1.635,
+   -1.521,
+   -1.394,
+   -1.245,
+   -1.121,
+   -0.993,
+   -0.888,
+   -0.785,
+   -0.697,
+   -0.574,
+   -0.445,
+   -0.308,
+   -0.148,
+   0.035,
+   0.23,
+   0.424,
+   0.585,
+   0.755,
+   0.914,
+   1.061,
+   1.144,
+   1.189,
+   1.259,
+   1.316,
+   1.359,
+   1.396,
+   1.387,
+   1.336,
+   1.185,
+   1.023,
+   0.852,
+   0.611,
+   0.353,
+   0.095,
+   -0.187,
+   -0.456,
+   -0.674,
+   -0.795,
+   -0.845,
+   -0.872,
+   -0.85,
+   -0.846,
+   -0.861,
+   -0.82,
+   -0.748,
+   -0.7,
+   -0.637,
+   -0.582,
+   -0.581,
+   -0.605,
+   -0.596,
+   -0.528
+  ],
+  "chapter_marks": [],
+  "method": "VADER word sentiment on each page's word counts (no text), 100 equal slices, smoothed, z-scored"
+ },
+ "cast": {
+  "nodes": [
+   {
+    "id": "Facebook",
+    "mentions": 258,
+    "first_chapter": 1,
+    "by_chapter": [
+     18,
+     35,
+     34,
+     14,
+     5,
+     16,
+     37,
+     56,
+     22,
+     21
+    ]
+   },
+   {
+    "id": "MySpace",
+    "mentions": 167,
+    "first_chapter": 1,
+    "by_chapter": [
+     9,
+     12,
+     2,
+     15,
+     21,
+     0,
+     37,
+     46,
+     14,
+     11
+    ]
+   },
+   {
+    "id": "York",
+    "mentions": 102,
+    "first_chapter": 3,
+    "by_chapter": [
+     0,
+     0,
+     4,
+     0,
+     0,
+     1,
+     3,
+     2,
+     10,
+     82
+    ]
+   },
+   {
+    "id": "Twitter",
+    "mentions": 76,
+    "first_chapter": 1,
+    "by_chapter": [
+     7,
+     14,
+     2,
+     1,
+     0,
+     11,
+     1,
+     24,
+     8,
+     8
+    ]
+   },
+   {
+    "id": "Wikipedia",
+    "mentions": 55,
+    "first_chapter": 7,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     31,
+     16,
+     3,
+     5
+    ]
+   },
+   {
+    "id": "Google",
+    "mentions": 47,
+    "first_chapter": 1,
+    "by_chapter": [
+     1,
+     0,
+     1,
+     0,
+     0,
+     0,
+     33,
+     1,
+     6,
+     5
+    ]
+   },
+   {
+    "id": "Alice",
+    "mentions": 42,
+    "first_chapter": 1,
+    "by_chapter": [
+     3,
+     3,
+     2,
+     1,
+     7,
+     5,
+     0,
+     7,
+     5,
+     9
+    ]
+   },
+   {
+    "id": "United",
+    "mentions": 40,
+    "first_chapter": 1,
+    "by_chapter": [
+     4,
+     1,
+     3,
+     3,
+     1,
+     4,
+     9,
+     6,
+     6,
+     3
+    ]
+   },
+   {
+    "id": "Los",
+    "mentions": 32,
+    "first_chapter": 2,
+    "by_chapter": [
+     0,
+     4,
+     1,
+     2,
+     4,
+     4,
+     2,
+     10,
+     1,
+     4
+    ]
+   },
+   {
+    "id": "Angeles",
+    "mentions": 32,
+    "first_chapter": 2,
+    "by_chapter": [
+     0,
+     4,
+     1,
+     2,
+     4,
+     4,
+     2,
+     10,
+     1,
+     4
+    ]
+   },
+   {
+    "id": "Cambridge",
+    "mentions": 31,
+    "first_chapter": 9,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     7,
+     24
+    ]
+   },
+   {
+    "id": "John",
+    "mentions": 29,
+    "first_chapter": 1,
+    "by_chapter": [
+     1,
+     1,
+     0,
+     0,
+     0,
+     0,
+     1,
+     1,
+     6,
+     19
+    ]
+   }
+  ],
+  "edges": [
+   {
+    "a": "Facebook",
+    "b": "MySpace",
+    "w": 35
+   },
+   {
+    "a": "Facebook",
+    "b": "Twitter",
+    "w": 34
+   },
+   {
+    "a": "Angeles",
+    "b": "Los",
+    "w": 23
+   },
+   {
+    "a": "MySpace",
+    "b": "Twitter",
+    "w": 18
+   },
+   {
+    "a": "Facebook",
+    "b": "York",
+    "w": 17
+   },
+   {
+    "a": "Cambridge",
+    "b": "York",
+    "w": 16
+   },
+   {
+    "a": "Angeles",
+    "b": "MySpace",
+    "w": 14
+   },
+   {
+    "a": "Los",
+    "b": "MySpace",
+    "w": 13
+   },
+   {
+    "a": "John",
+    "b": "York",
+    "w": 11
+   },
+   {
+    "a": "Alice",
+    "b": "Facebook",
+    "w": 10
+   },
+   {
+    "a": "Facebook",
+    "b": "Los",
+    "w": 10
+   },
+   {
+    "a": "Angeles",
+    "b": "Facebook",
+    "w": 10
+   },
+   {
+    "a": "Facebook",
+    "b": "Google",
+    "w": 9
+   },
+   {
+    "a": "MySpace",
+    "b": "York",
+    "w": 8
+   },
+   {
+    "a": "Twitter",
+    "b": "York",
+    "w": 8
+   },
+   {
+    "a": "Facebook",
+    "b": "John",
+    "w": 8
+   },
+   {
+    "a": "Cambridge",
+    "b": "Facebook",
+    "w": 7
+   },
+   {
+    "a": "Cambridge",
+    "b": "John",
+    "w": 7
+   },
+   {
+    "a": "MySpace",
+    "b": "United",
+    "w": 6
+   },
+   {
+    "a": "Google",
+    "b": "Wikipedia",
+    "w": 6
+   },
+   {
+    "a": "Alice",
+    "b": "MySpace",
+    "w": 6
+   },
+   {
+    "a": "Alice",
+    "b": "Twitter",
+    "w": 6
+   },
+   {
+    "a": "John",
+    "b": "MySpace",
+    "w": 6
+   },
+   {
+    "a": "Facebook",
+    "b": "United",
+    "w": 5
+   },
+   {
+    "a": "Los",
+    "b": "York",
+    "w": 5
+   },
+   {
+    "a": "Angeles",
+    "b": "York",
+    "w": 5
+   },
+   {
+    "a": "John",
+    "b": "Twitter",
+    "w": 5
+   },
+   {
+    "a": "Twitter",
+    "b": "United",
+    "w": 4
+   },
+   {
+    "a": "Google",
+    "b": "MySpace",
+    "w": 4
+   },
+   {
+    "a": "Google",
+    "b": "York",
+    "w": 4
+   },
+   {
+    "a": "Los",
+    "b": "Twitter",
+    "w": 4
+   },
+   {
+    "a": "Angeles",
+    "b": "Twitter",
+    "w": 4
+   },
+   {
+    "a": "Cambridge",
+    "b": "MySpace",
+    "w": 4
+   },
+   {
+    "a": "Facebook",
+    "b": "Wikipedia",
+    "w": 4
+   },
+   {
+    "a": "Google",
+    "b": "Twitter",
+    "w": 3
+   },
+   {
+    "a": "Alice",
+    "b": "York",
+    "w": 3
+   },
+   {
+    "a": "Los",
+    "b": "United",
+    "w": 3
+   },
+   {
+    "a": "Angeles",
+    "b": "United",
+    "w": 3
+   },
+   {
+    "a": "United",
+    "b": "Wikipedia",
+    "w": 3
+   },
+   {
+    "a": "Wikipedia",
+    "b": "York",
+    "w": 3
+   },
+   {
+    "a": "United",
+    "b": "York",
+    "w": 3
+   },
+   {
+    "a": "Alice",
+    "b": "United",
+    "w": 3
+   },
+   {
+    "a": "Twitter",
+    "b": "Wikipedia",
+    "w": 3
+   },
+   {
+    "a": "MySpace",
+    "b": "Wikipedia",
+    "w": 3
+   },
+   {
+    "a": "Cambridge",
+    "b": "Twitter",
+    "w": 3
+   },
+   {
+    "a": "Cambridge",
+    "b": "Los",
+    "w": 3
+   },
+   {
+    "a": "Angeles",
+    "b": "Cambridge",
+    "w": 3
+   },
+   {
+    "a": "John",
+    "b": "Wikipedia",
+    "w": 3
+   }
+  ],
+  "slices": 10,
+  "method": "The most-named proper nouns in HathiTrust's per-page word counts (can include places). Two are linked when named on the same page 3+ times. Columns are tenths of the book."
+ }
+}

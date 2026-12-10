@@ -1,0 +1,866 @@
+{
+ "slug": "left-behind",
+ "source": {
+  "name": "HathiTrust",
+  "id": "mdp.39015049522256",
+  "title": "Left behind : a novel of the earth's last days /",
+  "url": "https://babel.hathitrust.org/cgi/pt?id=mdp.39015049522256",
+  "edition": "1995"
+ },
+ "method": "word-counts",
+ "auto": true,
+ "role": "page",
+ "label": null,
+ "words": 110456,
+ "sentences": 10245,
+ "pages": 479,
+ "hours_silent": 7.4,
+ "hours_aloud": 12.3,
+ "difficulty": {
+  "fk_grade": 4.5,
+  "words_per_sentence": 10.8,
+  "median_sentence": null,
+  "long_sentence_share": null,
+  "syllables_per_word": 1.35
+ },
+ "dialogue_share": null,
+ "generated": "2026-12-10",
+ "vocabulary": {
+  "unique_words": 7845,
+  "ttr_1000": 0.407,
+  "rare_share": 0.0267,
+  "distinctive": [
+   {
+    "w": "disappearances",
+    "n": 41
+   },
+   {
+    "w": "cabbie",
+    "n": 12
+   },
+   {
+    "w": "nodded",
+    "n": 56
+   },
+   {
+    "w": "hurried",
+    "n": 21
+   },
+   {
+    "w": "dialed",
+    "n": 13
+   },
+   {
+    "w": "preachers",
+    "n": 16
+   },
+   {
+    "w": "hesitated",
+    "n": 10
+   },
+   {
+    "w": "disarmament",
+    "n": 12
+   },
+   {
+    "w": "videotape",
+    "n": 9
+   },
+   {
+    "w": "whispered",
+    "n": 18
+   },
+   {
+    "w": "sensed",
+    "n": 13
+   },
+   {
+    "w": "glanced",
+    "n": 9
+   },
+   {
+    "w": "shrugged",
+    "n": 13
+   },
+   {
+    "w": "sighed",
+    "n": 8
+   },
+   {
+    "w": "stared",
+    "n": 21
+   },
+   {
+    "w": "attendant",
+    "n": 21
+   },
+   {
+    "w": "prayed",
+    "n": 24
+   },
+   {
+    "w": "smiled",
+    "n": 37
+   },
+   {
+    "w": "phony",
+    "n": 9
+   },
+   {
+    "w": "leaned",
+    "n": 10
+   },
+   {
+    "w": "shook",
+    "n": 40
+   },
+   {
+    "w": "pastor",
+    "n": 41
+   },
+   {
+    "w": "remorse",
+    "n": 10
+   },
+   {
+    "w": "modem",
+    "n": 8
+   }
+  ],
+  "words_to_know": [
+   {
+    "w": "disappearances",
+    "n": 41
+   },
+   {
+    "w": "hurried",
+    "n": 21
+   },
+   {
+    "w": "preachers",
+    "n": 16
+   },
+   {
+    "w": "dialed",
+    "n": 13
+   },
+   {
+    "w": "disarmament",
+    "n": 12
+   },
+   {
+    "w": "cabbie",
+    "n": 12
+   },
+   {
+    "w": "hesitated",
+    "n": 10
+   },
+   {
+    "w": "videotape",
+    "n": 9
+   },
+   {
+    "w": "glanced",
+    "n": 9
+   },
+   {
+    "w": "sighed",
+    "n": 8
+   },
+   {
+    "w": "runways",
+    "n": 7
+   },
+   {
+    "w": "deceiver",
+    "n": 7
+   },
+   {
+    "w": "tragedies",
+    "n": 6
+   },
+   {
+    "w": "shuddered",
+    "n": 6
+   },
+   {
+    "w": "peacekeeping",
+    "n": 6
+   },
+   {
+    "w": "longed",
+    "n": 6
+   },
+   {
+    "w": "ducked",
+    "n": 6
+   },
+   {
+    "w": "wreckage",
+    "n": 5
+   },
+   {
+    "w": "washroom",
+    "n": 5
+   },
+   {
+    "w": "roused",
+    "n": 5
+   },
+   {
+    "w": "phoned",
+    "n": 5
+   },
+   {
+    "w": "intercom",
+    "n": 5
+   },
+   {
+    "w": "confer",
+    "n": 5
+   },
+   {
+    "w": "cataclysmic",
+    "n": 5
+   },
+   {
+    "w": "breathed",
+    "n": 5
+   },
+   {
+    "w": "bandage",
+    "n": 5
+   },
+   {
+    "w": "unfaithful",
+    "n": 4
+   },
+   {
+    "w": "unexplainable",
+    "n": 4
+   },
+   {
+    "w": "twinkling",
+    "n": 4
+   },
+   {
+    "w": "taping",
+    "n": 4
+   }
+  ]
+ },
+ "arc": {
+  "points": [
+   -1.636,
+   -1.824,
+   -2.051,
+   -2.234,
+   -2.288,
+   -2.367,
+   -2.349,
+   -2.244,
+   -2.103,
+   -1.889,
+   -1.519,
+   -1.041,
+   -0.52,
+   -0.14,
+   0.169,
+   0.366,
+   0.452,
+   0.471,
+   0.41,
+   0.332,
+   0.179,
+   0.002,
+   -0.109,
+   -0.291,
+   -0.364,
+   -0.39,
+   -0.402,
+   -0.394,
+   -0.453,
+   -0.5,
+   -0.558,
+   -0.597,
+   -0.568,
+   -0.597,
+   -0.601,
+   -0.59,
+   -0.627,
+   -0.63,
+   -0.536,
+   -0.405,
+   -0.342,
+   -0.277,
+   -0.227,
+   -0.185,
+   -0.08,
+   0.094,
+   0.3,
+   0.409,
+   0.432,
+   0.571,
+   0.733,
+   0.926,
+   1.048,
+   1.105,
+   1.106,
+   1.02,
+   0.988,
+   1.05,
+   0.957,
+   0.795,
+   0.604,
+   0.411,
+   0.174,
+   -0.004,
+   -0.12,
+   -0.28,
+   -0.532,
+   -0.639,
+   -0.666,
+   -0.654,
+   -0.503,
+   -0.269,
+   -0.044,
+   0.184,
+   0.469,
+   0.831,
+   1.114,
+   1.312,
+   1.508,
+   1.619,
+   1.655,
+   1.649,
+   1.668,
+   1.62,
+   1.561,
+   1.473,
+   1.432,
+   1.37,
+   1.201,
+   1.055,
+   0.904,
+   0.708,
+   0.537,
+   0.296,
+   0.118,
+   -0.123,
+   -0.289,
+   -0.367,
+   -0.448,
+   -0.519
+  ],
+  "chapter_marks": [],
+  "method": "VADER word sentiment on each page's word counts (no text), 100 equal slices, smoothed, z-scored"
+ },
+ "cast": {
+  "nodes": [
+   {
+    "id": "Buck",
+    "mentions": 806,
+    "first_chapter": 1,
+    "by_chapter": [
+     63,
+     58,
+     60,
+     74,
+     13,
+     53,
+     112,
+     102,
+     127,
+     144
+    ]
+   },
+   {
+    "id": "Rayford",
+    "mentions": 472,
+    "first_chapter": 1,
+    "by_chapter": [
+     65,
+     54,
+     34,
+     48,
+     70,
+     61,
+     19,
+     45,
+     51,
+     25
+    ]
+   },
+   {
+    "id": "Carpathia",
+    "mentions": 339,
+    "first_chapter": 2,
+    "by_chapter": [
+     0,
+     7,
+     14,
+     4,
+     8,
+     60,
+     65,
+     54,
+     25,
+     102
+    ]
+   },
+   {
+    "id": "Chloe",
+    "mentions": 274,
+    "first_chapter": 1,
+    "by_chapter": [
+     1,
+     9,
+     16,
+     41,
+     46,
+     30,
+     17,
+     25,
+     61,
+     28
+    ]
+   },
+   {
+    "id": "Hattie",
+    "mentions": 239,
+    "first_chapter": 1,
+    "by_chapter": [
+     39,
+     29,
+     1,
+     16,
+     7,
+     25,
+     10,
+     62,
+     25,
+     25
+    ]
+   },
+   {
+    "id": "Steve",
+    "mentions": 181,
+    "first_chapter": 1,
+    "by_chapter": [
+     5,
+     10,
+     15,
+     5,
+     15,
+     27,
+     38,
+     23,
+     4,
+     39
+    ]
+   },
+   {
+    "id": "Bruce",
+    "mentions": 150,
+    "first_chapter": 4,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     4,
+     35,
+     6,
+     19,
+     12,
+     37,
+     37
+    ]
+   },
+   {
+    "id": "Stonagal",
+    "mentions": 125,
+    "first_chapter": 2,
+    "by_chapter": [
+     0,
+     5,
+     11,
+     7,
+     2,
+     8,
+     15,
+     12,
+     4,
+     61
+    ]
+   },
+   {
+    "id": "Williams",
+    "mentions": 110,
+    "first_chapter": 1,
+    "by_chapter": [
+     11,
+     10,
+     6,
+     8,
+     10,
+     6,
+     19,
+     11,
+     19,
+     10
+    ]
+   },
+   {
+    "id": "Bible",
+    "mentions": 78,
+    "first_chapter": 1,
+    "by_chapter": [
+     5,
+     1,
+     12,
+     1,
+     22,
+     0,
+     5,
+     10,
+     11,
+     11
+    ]
+   },
+   {
+    "id": "Rosenzweig",
+    "mentions": 78,
+    "first_chapter": 1,
+    "by_chapter": [
+     10,
+     10,
+     4,
+     0,
+     4,
+     13,
+     21,
+     8,
+     2,
+     6
+    ]
+   },
+   {
+    "id": "Irene",
+    "mentions": 74,
+    "first_chapter": 1,
+    "by_chapter": [
+     12,
+     16,
+     16,
+     19,
+     3,
+     0,
+     1,
+     6,
+     1,
+     0
+    ]
+   }
+  ],
+  "edges": [
+   {
+    "a": "Chloe",
+    "b": "Rayford",
+    "w": 118
+   },
+   {
+    "a": "Buck",
+    "b": "Carpathia",
+    "w": 118
+   },
+   {
+    "a": "Buck",
+    "b": "Steve",
+    "w": 79
+   },
+   {
+    "a": "Hattie",
+    "b": "Rayford",
+    "w": 76
+   },
+   {
+    "a": "Buck",
+    "b": "Rayford",
+    "w": 70
+   },
+   {
+    "a": "Buck",
+    "b": "Hattie",
+    "w": 70
+   },
+   {
+    "a": "Buck",
+    "b": "Williams",
+    "w": 67
+   },
+   {
+    "a": "Buck",
+    "b": "Chloe",
+    "w": 61
+   },
+   {
+    "a": "Bruce",
+    "b": "Rayford",
+    "w": 51
+   },
+   {
+    "a": "Chloe",
+    "b": "Hattie",
+    "w": 49
+   },
+   {
+    "a": "Carpathia",
+    "b": "Steve",
+    "w": 49
+   },
+   {
+    "a": "Buck",
+    "b": "Stonagal",
+    "w": 46
+   },
+   {
+    "a": "Bruce",
+    "b": "Chloe",
+    "w": 46
+   },
+   {
+    "a": "Irene",
+    "b": "Rayford",
+    "w": 44
+   },
+   {
+    "a": "Buck",
+    "b": "Rosenzweig",
+    "w": 43
+   },
+   {
+    "a": "Carpathia",
+    "b": "Rosenzweig",
+    "w": 39
+   },
+   {
+    "a": "Carpathia",
+    "b": "Stonagal",
+    "w": 38
+   },
+   {
+    "a": "Bruce",
+    "b": "Buck",
+    "w": 38
+   },
+   {
+    "a": "Carpathia",
+    "b": "Hattie",
+    "w": 35
+   },
+   {
+    "a": "Bible",
+    "b": "Rayford",
+    "w": 33
+   },
+   {
+    "a": "Carpathia",
+    "b": "Rayford",
+    "w": 30
+   },
+   {
+    "a": "Rayford",
+    "b": "Williams",
+    "w": 29
+   },
+   {
+    "a": "Hattie",
+    "b": "Williams",
+    "w": 26
+   },
+   {
+    "a": "Chloe",
+    "b": "Irene",
+    "w": 26
+   },
+   {
+    "a": "Carpathia",
+    "b": "Williams",
+    "w": 26
+   },
+   {
+    "a": "Bible",
+    "b": "Bruce",
+    "w": 24
+   },
+   {
+    "a": "Steve",
+    "b": "Stonagal",
+    "w": 23
+   },
+   {
+    "a": "Carpathia",
+    "b": "Chloe",
+    "w": 22
+   },
+   {
+    "a": "Bruce",
+    "b": "Carpathia",
+    "w": 22
+   },
+   {
+    "a": "Chloe",
+    "b": "Williams",
+    "w": 20
+   },
+   {
+    "a": "Bible",
+    "b": "Buck",
+    "w": 19
+   },
+   {
+    "a": "Hattie",
+    "b": "Steve",
+    "w": 18
+   },
+   {
+    "a": "Bible",
+    "b": "Chloe",
+    "w": 18
+   },
+   {
+    "a": "Rosenzweig",
+    "b": "Steve",
+    "w": 16
+   },
+   {
+    "a": "Bruce",
+    "b": "Hattie",
+    "w": 16
+   },
+   {
+    "a": "Bible",
+    "b": "Hattie",
+    "w": 14
+   },
+   {
+    "a": "Bible",
+    "b": "Irene",
+    "w": 13
+   },
+   {
+    "a": "Steve",
+    "b": "Williams",
+    "w": 13
+   },
+   {
+    "a": "Rayford",
+    "b": "Steve",
+    "w": 13
+   },
+   {
+    "a": "Bruce",
+    "b": "Williams",
+    "w": 13
+   },
+   {
+    "a": "Rosenzweig",
+    "b": "Stonagal",
+    "w": 12
+   },
+   {
+    "a": "Chloe",
+    "b": "Steve",
+    "w": 12
+   },
+   {
+    "a": "Hattie",
+    "b": "Irene",
+    "w": 11
+   },
+   {
+    "a": "Rosenzweig",
+    "b": "Williams",
+    "w": 11
+   },
+   {
+    "a": "Hattie",
+    "b": "Stonagal",
+    "w": 11
+   },
+   {
+    "a": "Bruce",
+    "b": "Steve",
+    "w": 11
+   },
+   {
+    "a": "Bible",
+    "b": "Carpathia",
+    "w": 8
+   },
+   {
+    "a": "Hattie",
+    "b": "Rosenzweig",
+    "w": 8
+   },
+   {
+    "a": "Bruce",
+    "b": "Stonagal",
+    "w": 7
+   },
+   {
+    "a": "Rayford",
+    "b": "Rosenzweig",
+    "w": 6
+   },
+   {
+    "a": "Stonagal",
+    "b": "Williams",
+    "w": 6
+   },
+   {
+    "a": "Bruce",
+    "b": "Irene",
+    "w": 6
+   },
+   {
+    "a": "Chloe",
+    "b": "Stonagal",
+    "w": 5
+   },
+   {
+    "a": "Chloe",
+    "b": "Rosenzweig",
+    "w": 4
+   },
+   {
+    "a": "Rayford",
+    "b": "Stonagal",
+    "w": 4
+   },
+   {
+    "a": "Bruce",
+    "b": "Rosenzweig",
+    "w": 4
+   },
+   {
+    "a": "Bible",
+    "b": "Williams",
+    "w": 4
+   },
+   {
+    "a": "Buck",
+    "b": "Irene",
+    "w": 3
+   },
+   {
+    "a": "Bible",
+    "b": "Steve",
+    "w": 3
+   }
+  ],
+  "slices": 10,
+  "method": "The most-named proper nouns in HathiTrust's per-page word counts (can include places). Two are linked when named on the same page 3+ times. Columns are tenths of the book."
+ }
+}

@@ -1,0 +1,523 @@
+{
+ "slug": "play-dreams-and-imitation-in-childhood",
+ "source": {
+  "name": "HathiTrust",
+  "id": "mdp.39015013729515",
+  "title": "Play, dreams, and imitation in childhood /",
+  "url": "https://babel.hathitrust.org/cgi/pt?id=mdp.39015013729515",
+  "edition": "1951"
+ },
+ "method": "word-counts",
+ "auto": true,
+ "role": "page",
+ "label": null,
+ "words": 140001,
+ "sentences": 6728,
+ "pages": 310,
+ "hours_silent": 9.3,
+ "hours_aloud": 15.6,
+ "difficulty": {
+  "fk_grade": 11.3,
+  "words_per_sentence": 20.8,
+  "median_sentence": null,
+  "long_sentence_share": null,
+  "syllables_per_word": 1.59
+ },
+ "dialogue_share": null,
+ "generated": "2026-12-10",
+ "vocabulary": {
+  "unique_words": 6659,
+  "ttr_1000": 0.373,
+  "rare_share": 0.0321,
+  "distinctive": [
+   {
+    "w": "ludic",
+    "n": 188
+   },
+   {
+    "w": "assimilations",
+    "n": 40
+   },
+   {
+    "w": "schemas",
+    "n": 397
+   },
+   {
+    "w": "prehension",
+    "n": 20
+   },
+   {
+    "w": "pathic",
+    "n": 8
+   },
+   {
+    "w": "egocentrism",
+    "n": 27
+   },
+   {
+    "w": "imitative",
+    "n": 104
+   },
+   {
+    "w": "oneiric",
+    "n": 13
+   },
+   {
+    "w": "seriation",
+    "n": 8
+   },
+   {
+    "w": "assimilation",
+    "n": 567
+   },
+   {
+    "w": "signifier",
+    "n": 66
+   },
+   {
+    "w": "signifiers",
+    "n": 40
+   },
+   {
+    "w": "affectivity",
+    "n": 12
+   },
+   {
+    "w": "assimilates",
+    "n": 20
+   },
+   {
+    "w": "reversibility",
+    "n": 24
+   },
+   {
+    "w": "forefinger",
+    "n": 54
+   },
+   {
+    "w": "imitation",
+    "n": 644
+   },
+   {
+    "w": "imitated",
+    "n": 162
+   },
+   {
+    "w": "phonation",
+    "n": 12
+   },
+   {
+    "w": "assimilating",
+    "n": 56
+   },
+   {
+    "w": "constructional",
+    "n": 15
+   },
+   {
+    "w": "egocentric",
+    "n": 52
+   },
+   {
+    "w": "schema",
+    "n": 222
+   },
+   {
+    "w": "socialisation",
+    "n": 24
+   }
+  ],
+  "words_to_know": [
+   {
+    "w": "assimilation",
+    "n": 567
+   },
+   {
+    "w": "schemas",
+    "n": 397
+   },
+   {
+    "w": "schema",
+    "n": 222
+   },
+   {
+    "w": "imitated",
+    "n": 162
+   },
+   {
+    "w": "imitative",
+    "n": 104
+   },
+   {
+    "w": "affective",
+    "n": 85
+   },
+   {
+    "w": "imitate",
+    "n": 84
+   },
+   {
+    "w": "signified",
+    "n": 68
+   },
+   {
+    "w": "signifier",
+    "n": 66
+   },
+   {
+    "w": "assimilating",
+    "n": 56
+   },
+   {
+    "w": "assimilated",
+    "n": 56
+   },
+   {
+    "w": "forefinger",
+    "n": 54
+   },
+   {
+    "w": "egocentric",
+    "n": 52
+   },
+   {
+    "w": "imitating",
+    "n": 46
+   },
+   {
+    "w": "representational",
+    "n": 43
+   },
+   {
+    "w": "intermediary",
+    "n": 43
+   },
+   {
+    "w": "imaged",
+    "n": 42
+   },
+   {
+    "w": "signifiers",
+    "n": 40
+   },
+   {
+    "w": "differentiated",
+    "n": 40
+   },
+   {
+    "w": "perceptive",
+    "n": 38
+   },
+   {
+    "w": "primacy",
+    "n": 34
+   },
+   {
+    "w": "generalisation",
+    "n": 34
+   },
+   {
+    "w": "evoked",
+    "n": 30
+   },
+   {
+    "w": "causality",
+    "n": 29
+   },
+   {
+    "w": "distorting",
+    "n": 25
+   },
+   {
+    "w": "assimilate",
+    "n": 25
+   },
+   {
+    "w": "socialisation",
+    "n": 24
+   },
+   {
+    "w": "reversibility",
+    "n": 24
+   },
+   {
+    "w": "perceptual",
+    "n": 22
+   },
+   {
+    "w": "infantile",
+    "n": 22
+   }
+  ]
+ },
+ "arc": {
+  "points": [
+   -1.093,
+   -1.127,
+   -1.182,
+   -1.17,
+   -1.094,
+   -0.913,
+   -0.761,
+   -0.574,
+   -0.452,
+   -0.334,
+   -0.138,
+   0.129,
+   0.342,
+   0.559,
+   0.669,
+   0.898,
+   1.129,
+   1.413,
+   1.634,
+   1.855,
+   1.971,
+   2.043,
+   2.043,
+   2.06,
+   1.919,
+   1.718,
+   1.489,
+   1.295,
+   1.071,
+   0.925,
+   0.828,
+   0.712,
+   0.549,
+   0.469,
+   0.44,
+   0.387,
+   0.301,
+   0.154,
+   -0.11,
+   -0.331,
+   -0.496,
+   -0.641,
+   -0.806,
+   -0.989,
+   -1.087,
+   -1.131,
+   -1.027,
+   -0.716,
+   -0.436,
+   -0.221,
+   0.045,
+   0.273,
+   0.481,
+   0.533,
+   0.565,
+   0.508,
+   0.318,
+   0.089,
+   -0.214,
+   -0.597,
+   -0.943,
+   -1.296,
+   -1.572,
+   -1.78,
+   -1.962,
+   -2.028,
+   -2.081,
+   -1.926,
+   -1.68,
+   -1.395,
+   -1.077,
+   -0.671,
+   -0.41,
+   -0.141,
+   -0.02,
+   0.118,
+   0.112,
+   0.023,
+   -0.147,
+   -0.311,
+   -0.531,
+   -0.526,
+   -0.568,
+   -0.556,
+   -0.589,
+   -0.568,
+   -0.415,
+   -0.195,
+   0.111,
+   0.365,
+   0.441,
+   0.515,
+   0.59,
+   0.791,
+   0.976,
+   1.049,
+   1.092,
+   1.025,
+   0.992,
+   1.012
+  ],
+  "chapter_marks": [],
+  "method": "VADER word sentiment on each page's word counts (no text), 100 equal slices, smoothed, z-scored"
+ },
+ "cast": {
+  "nodes": [
+   {
+    "id": "Groos",
+    "mentions": 46,
+    "first_chapter": 4,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     13,
+     3,
+     29,
+     0,
+     0,
+     0,
+     1
+    ]
+   },
+   {
+    "id": "Freud",
+    "mentions": 43,
+    "first_chapter": 1,
+    "by_chapter": [
+     1,
+     0,
+     0,
+     0,
+     1,
+     10,
+     27,
+     2,
+     0,
+     2
+    ]
+   },
+   {
+    "id": "Guillaume",
+    "mentions": 31,
+    "first_chapter": 1,
+    "by_chapter": [
+     12,
+     7,
+     10,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     2
+    ]
+   },
+   {
+    "id": "Jung",
+    "mentions": 26,
+    "first_chapter": 1,
+    "by_chapter": [
+     3,
+     0,
+     0,
+     0,
+     0,
+     3,
+     19,
+     0,
+     0,
+     1
+    ]
+   },
+   {
+    "id": "Buytendijk",
+    "mentions": 17,
+    "first_chapter": 1,
+    "by_chapter": [
+     2,
+     0,
+     0,
+     0,
+     0,
+     14,
+     0,
+     0,
+     0,
+     1
+    ]
+   },
+   {
+    "id": "Silberer",
+    "mentions": 17,
+    "first_chapter": 1,
+    "by_chapter": [
+     3,
+     0,
+     0,
+     0,
+     0,
+     0,
+     13,
+     0,
+     0,
+     1
+    ]
+   },
+   {
+    "id": "Jacqueline",
+    "mentions": 17,
+    "first_chapter": 5,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     0,
+     4,
+     0,
+     0,
+     10,
+     0,
+     3
+    ]
+   },
+   {
+    "id": "Wallon",
+    "mentions": 16,
+    "first_chapter": 1,
+    "by_chapter": [
+     5,
+     1,
+     3,
+     0,
+     0,
+     0,
+     0,
+     1,
+     1,
+     5
+    ]
+   }
+  ],
+  "edges": [
+   {
+    "a": "Freud",
+    "b": "Jung",
+    "w": 7
+   },
+   {
+    "a": "Jung",
+    "b": "Silberer",
+    "w": 5
+   },
+   {
+    "a": "Freud",
+    "b": "Silberer",
+    "w": 4
+   },
+   {
+    "a": "Buytendijk",
+    "b": "Groos",
+    "w": 3
+   }
+  ],
+  "slices": 10,
+  "method": "The most-named proper nouns in HathiTrust's per-page word counts (can include places). Two are linked when named on the same page 3+ times. Columns are tenths of the book."
+ }
+}

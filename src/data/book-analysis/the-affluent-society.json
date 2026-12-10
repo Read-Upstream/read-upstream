@@ -1,0 +1,786 @@
+{
+ "slug": "the-affluent-society",
+ "source": {
+  "name": "HathiTrust",
+  "id": "mdp.39015026833387",
+  "title": "The affluent society.",
+  "url": "https://babel.hathitrust.org/cgi/pt?id=mdp.39015026833387",
+  "edition": "1958"
+ },
+ "method": "word-counts",
+ "auto": true,
+ "role": "page",
+ "label": null,
+ "words": 101302,
+ "sentences": 5419,
+ "pages": 375,
+ "hours_silent": 6.8,
+ "hours_aloud": 11.3,
+ "difficulty": {
+  "fk_grade": 11.3,
+  "words_per_sentence": 18.7,
+  "median_sentence": null,
+  "long_sentence_share": null,
+  "syllables_per_word": 1.66
+ },
+ "dialogue_share": null,
+ "generated": "2026-12-10",
+ "vocabulary": {
+  "unique_words": 8114,
+  "ttr_1000": 0.435,
+  "rare_share": 0.0257,
+  "distinctive": [
+   {
+    "w": "privation",
+    "n": 16
+   },
+   {
+    "w": "anciently",
+    "n": 11
+   },
+   {
+    "w": "satisfactions",
+    "n": 10
+   },
+   {
+    "w": "idleness",
+    "n": 23
+   },
+   {
+    "w": "outlays",
+    "n": 22
+   },
+   {
+    "w": "salesmanship",
+    "n": 9
+   },
+   {
+    "w": "affluence",
+    "n": 27
+   },
+   {
+    "w": "depressions",
+    "n": 31
+   },
+   {
+    "w": "preoccupation",
+    "n": 29
+   },
+   {
+    "w": "preoccupations",
+    "n": 9
+   },
+   {
+    "w": "uneasiness",
+    "n": 10
+   },
+   {
+    "w": "therewith",
+    "n": 10
+   },
+   {
+    "w": "pecuniary",
+    "n": 8
+   },
+   {
+    "w": "ostensible",
+    "n": 8
+   },
+   {
+    "w": "opulence",
+    "n": 12
+   },
+   {
+    "w": "acceptability",
+    "n": 10
+   },
+   {
+    "w": "urgency",
+    "n": 84
+   },
+   {
+    "w": "proportionately",
+    "n": 10
+   },
+   {
+    "w": "peacetime",
+    "n": 22
+   },
+   {
+    "w": "abreast",
+    "n": 19
+   },
+   {
+    "w": "obsolescence",
+    "n": 8
+   },
+   {
+    "w": "appreciable",
+    "n": 10
+   },
+   {
+    "w": "emulation",
+    "n": 18
+   },
+   {
+    "w": "inflationary",
+    "n": 12
+   }
+  ],
+  "words_to_know": [
+   {
+    "w": "depressions",
+    "n": 31
+   },
+   {
+    "w": "preoccupation",
+    "n": 29
+   },
+   {
+    "w": "affluence",
+    "n": 27
+   },
+   {
+    "w": "thirties",
+    "n": 25
+   },
+   {
+    "w": "idleness",
+    "n": 23
+   },
+   {
+    "w": "peacetime",
+    "n": 22
+   },
+   {
+    "w": "outlays",
+    "n": 22
+   },
+   {
+    "w": "abreast",
+    "n": 19
+   },
+   {
+    "w": "emulation",
+    "n": 18
+   },
+   {
+    "w": "privation",
+    "n": 16
+   },
+   {
+    "w": "tolerable",
+    "n": 14
+   },
+   {
+    "w": "ordinarily",
+    "n": 14
+   },
+   {
+    "w": "synthesized",
+    "n": 13
+   },
+   {
+    "w": "opulence",
+    "n": 12
+   },
+   {
+    "w": "inflationary",
+    "n": 12
+   },
+   {
+    "w": "unimportant",
+    "n": 11
+   },
+   {
+    "w": "redistribution",
+    "n": 11
+   },
+   {
+    "w": "inefficiency",
+    "n": 11
+   },
+   {
+    "w": "anciently",
+    "n": 11
+   },
+   {
+    "w": "accorded",
+    "n": 11
+   },
+   {
+    "w": "unquestionably",
+    "n": 10
+   },
+   {
+    "w": "uneasiness",
+    "n": 10
+   },
+   {
+    "w": "therewith",
+    "n": 10
+   },
+   {
+    "w": "satisfactions",
+    "n": 10
+   },
+   {
+    "w": "proportionately",
+    "n": 10
+   },
+   {
+    "w": "opulent",
+    "n": 10
+   },
+   {
+    "w": "contrived",
+    "n": 10
+   },
+   {
+    "w": "appreciable",
+    "n": 10
+   },
+   {
+    "w": "accords",
+    "n": 10
+   },
+   {
+    "w": "acceptability",
+    "n": 10
+   }
+  ]
+ },
+ "arc": {
+  "points": [
+   1.734,
+   1.779,
+   1.892,
+   1.872,
+   1.648,
+   1.438,
+   1.178,
+   0.943,
+   0.732,
+   0.458,
+   0.075,
+   -0.418,
+   -0.796,
+   -0.858,
+   -0.888,
+   -0.896,
+   -0.832,
+   -0.776,
+   -0.656,
+   -0.353,
+   0.007,
+   0.341,
+   0.553,
+   0.718,
+   0.907,
+   1.005,
+   1.059,
+   1.034,
+   0.927,
+   0.832,
+   0.769,
+   0.736,
+   0.753,
+   0.79,
+   0.87,
+   0.941,
+   0.994,
+   1.048,
+   1.084,
+   1.036,
+   0.941,
+   0.776,
+   0.583,
+   0.339,
+   0.098,
+   -0.011,
+   -0.107,
+   -0.208,
+   -0.214,
+   -0.166,
+   -0.084,
+   -0.027,
+   0.016,
+   0.1,
+   0.101,
+   0.062,
+   0.024,
+   -0.028,
+   -0.081,
+   -0.165,
+   -0.219,
+   -0.198,
+   -0.182,
+   -0.155,
+   -0.1,
+   -0.059,
+   -0.012,
+   0.074,
+   0.254,
+   0.399,
+   0.557,
+   0.69,
+   0.769,
+   0.782,
+   0.743,
+   0.547,
+   0.223,
+   -0.201,
+   -0.551,
+   -0.955,
+   -1.379,
+   -1.794,
+   -2.151,
+   -2.41,
+   -2.444,
+   -2.383,
+   -2.267,
+   -2.176,
+   -2.101,
+   -1.935,
+   -1.661,
+   -1.341,
+   -1.007,
+   -0.787,
+   -0.633,
+   -0.543,
+   -0.453,
+   -0.298,
+   -0.167,
+   -0.102
+  ],
+  "chapter_marks": [],
+  "method": "VADER word sentiment on each page's word counts (no text), 100 equal slices, smoothed, z-scored"
+ },
+ "cast": {
+  "nodes": [
+   {
+    "id": "United",
+    "mentions": 90,
+    "first_chapter": 1,
+    "by_chapter": [
+     6,
+     10,
+     13,
+     12,
+     4,
+     9,
+     3,
+     5,
+     4,
+     24
+    ]
+   },
+   {
+    "id": "Marx",
+    "mentions": 65,
+    "first_chapter": 1,
+    "by_chapter": [
+     4,
+     36,
+     21,
+     2,
+     0,
+     0,
+     0,
+     0,
+     0,
+     2
+    ]
+   },
+   {
+    "id": "Ricardo",
+    "mentions": 62,
+    "first_chapter": 1,
+    "by_chapter": [
+     23,
+     23,
+     6,
+     2,
+     2,
+     1,
+     0,
+     0,
+     0,
+     5
+    ]
+   },
+   {
+    "id": "York",
+    "mentions": 32,
+    "first_chapter": 1,
+    "by_chapter": [
+     1,
+     14,
+     2,
+     2,
+     1,
+     6,
+     3,
+     0,
+     0,
+     3
+    ]
+   },
+   {
+    "id": "Henry",
+    "mentions": 29,
+    "first_chapter": 2,
+    "by_chapter": [
+     0,
+     12,
+     3,
+     2,
+     0,
+     1,
+     1,
+     1,
+     0,
+     9
+    ]
+   },
+   {
+    "id": "England",
+    "mentions": 28,
+    "first_chapter": 1,
+    "by_chapter": [
+     9,
+     2,
+     2,
+     0,
+     1,
+     0,
+     3,
+     4,
+     2,
+     5
+    ]
+   },
+   {
+    "id": "John",
+    "mentions": 28,
+    "first_chapter": 1,
+    "by_chapter": [
+     4,
+     3,
+     0,
+     1,
+     1,
+     2,
+     1,
+     1,
+     0,
+     15
+    ]
+   },
+   {
+    "id": "Malthus",
+    "mentions": 28,
+    "first_chapter": 1,
+    "by_chapter": [
+     20,
+     4,
+     1,
+     1,
+     0,
+     0,
+     0,
+     0,
+     0,
+     2
+    ]
+   },
+   {
+    "id": "Smith",
+    "mentions": 26,
+    "first_chapter": 1,
+    "by_chapter": [
+     15,
+     5,
+     1,
+     3,
+     0,
+     0,
+     0,
+     0,
+     0,
+     2
+    ]
+   },
+   {
+    "id": "Keynes",
+    "mentions": 24,
+    "first_chapter": 1,
+    "by_chapter": [
+     5,
+     0,
+     1,
+     0,
+     5,
+     4,
+     0,
+     0,
+     2,
+     7
+    ]
+   },
+   {
+    "id": "America",
+    "mentions": 20,
+    "first_chapter": 1,
+    "by_chapter": [
+     4,
+     0,
+     5,
+     2,
+     0,
+     2,
+     0,
+     1,
+     0,
+     6
+    ]
+   },
+   {
+    "id": "Veblen",
+    "mentions": 20,
+    "first_chapter": 2,
+    "by_chapter": [
+     0,
+     16,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     4
+    ]
+   }
+  ],
+  "edges": [
+   {
+    "a": "Malthus",
+    "b": "Ricardo",
+    "w": 12
+   },
+   {
+    "a": "England",
+    "b": "United",
+    "w": 11
+   },
+   {
+    "a": "Henry",
+    "b": "United",
+    "w": 11
+   },
+   {
+    "a": "United",
+    "b": "York",
+    "w": 9
+   },
+   {
+    "a": "Henry",
+    "b": "John",
+    "w": 8
+   },
+   {
+    "a": "John",
+    "b": "United",
+    "w": 8
+   },
+   {
+    "a": "Marx",
+    "b": "Ricardo",
+    "w": 7
+   },
+   {
+    "a": "Ricardo",
+    "b": "Smith",
+    "w": 7
+   },
+   {
+    "a": "England",
+    "b": "John",
+    "w": 7
+   },
+   {
+    "a": "America",
+    "b": "United",
+    "w": 6
+   },
+   {
+    "a": "England",
+    "b": "Henry",
+    "w": 6
+   },
+   {
+    "a": "John",
+    "b": "Keynes",
+    "w": 5
+   },
+   {
+    "a": "England",
+    "b": "Ricardo",
+    "w": 5
+   },
+   {
+    "a": "Ricardo",
+    "b": "United",
+    "w": 5
+   },
+   {
+    "a": "Henry",
+    "b": "Ricardo",
+    "w": 5
+   },
+   {
+    "a": "Henry",
+    "b": "York",
+    "w": 5
+   },
+   {
+    "a": "Henry",
+    "b": "Veblen",
+    "w": 5
+   },
+   {
+    "a": "Keynes",
+    "b": "United",
+    "w": 5
+   },
+   {
+    "a": "Marx",
+    "b": "Smith",
+    "w": 4
+   },
+   {
+    "a": "America",
+    "b": "England",
+    "w": 4
+   },
+   {
+    "a": "Malthus",
+    "b": "Smith",
+    "w": 4
+   },
+   {
+    "a": "John",
+    "b": "Ricardo",
+    "w": 4
+   },
+   {
+    "a": "Ricardo",
+    "b": "York",
+    "w": 4
+   },
+   {
+    "a": "Marx",
+    "b": "York",
+    "w": 4
+   },
+   {
+    "a": "Ricardo",
+    "b": "Veblen",
+    "w": 4
+   },
+   {
+    "a": "United",
+    "b": "Veblen",
+    "w": 4
+   },
+   {
+    "a": "England",
+    "b": "York",
+    "w": 3
+   },
+   {
+    "a": "John",
+    "b": "Smith",
+    "w": 3
+   },
+   {
+    "a": "Malthus",
+    "b": "Marx",
+    "w": 3
+   },
+   {
+    "a": "America",
+    "b": "Ricardo",
+    "w": 3
+   },
+   {
+    "a": "America",
+    "b": "Malthus",
+    "w": 3
+   },
+   {
+    "a": "America",
+    "b": "Smith",
+    "w": 3
+   },
+   {
+    "a": "Malthus",
+    "b": "York",
+    "w": 3
+   },
+   {
+    "a": "Henry",
+    "b": "Marx",
+    "w": 3
+   },
+   {
+    "a": "Marx",
+    "b": "Veblen",
+    "w": 3
+   },
+   {
+    "a": "John",
+    "b": "Veblen",
+    "w": 3
+   },
+   {
+    "a": "John",
+    "b": "York",
+    "w": 3
+   },
+   {
+    "a": "Marx",
+    "b": "United",
+    "w": 3
+   },
+   {
+    "a": "John",
+    "b": "Marx",
+    "w": 3
+   },
+   {
+    "a": "America",
+    "b": "York",
+    "w": 3
+   },
+   {
+    "a": "Henry",
+    "b": "Keynes",
+    "w": 3
+   },
+   {
+    "a": "Keynes",
+    "b": "Veblen",
+    "w": 3
+   },
+   {
+    "a": "America",
+    "b": "John",
+    "w": 3
+   }
+  ],
+  "slices": 10,
+  "method": "The most-named proper nouns in HathiTrust's per-page word counts (can include places). Two are linked when named on the same page 3+ times. Columns are tenths of the book."
+ }
+}

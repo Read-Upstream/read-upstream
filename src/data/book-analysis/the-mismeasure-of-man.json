@@ -1,0 +1,841 @@
+{
+ "slug": "the-mismeasure-of-man",
+ "source": {
+  "name": "HathiTrust",
+  "id": "uc1.31822026111302",
+  "title": "The mismeasure of man /",
+  "url": "https://babel.hathitrust.org/cgi/pt?id=uc1.31822026111302",
+  "edition": "1981"
+ },
+ "method": "word-counts",
+ "auto": true,
+ "role": "page",
+ "label": null,
+ "words": 114136,
+ "sentences": 5697,
+ "pages": 351,
+ "hours_silent": 7.6,
+ "hours_aloud": 12.7,
+ "difficulty": {
+  "fk_grade": 12.2,
+  "words_per_sentence": 20.0,
+  "median_sentence": null,
+  "long_sentence_share": null,
+  "syllables_per_word": 1.69
+ },
+ "dialogue_share": null,
+ "generated": "2026-12-10",
+ "vocabulary": {
+  "unique_words": 10691,
+  "ttr_1000": 0.456,
+  "rare_share": 0.0492,
+  "distinctive": [
+   {
+    "w": "neoteny",
+    "n": 30
+   },
+   {
+    "w": "innateness",
+    "n": 26
+   },
+   {
+    "w": "subsamples",
+    "n": 13
+   },
+   {
+    "w": "apish",
+    "n": 8
+   },
+   {
+    "w": "reification",
+    "n": 43
+   },
+   {
+    "w": "atavism",
+    "n": 15
+   },
+   {
+    "w": "reified",
+    "n": 20
+   },
+   {
+    "w": "finagling",
+    "n": 13
+   },
+   {
+    "w": "reify",
+    "n": 9
+   },
+   {
+    "w": "tetrad",
+    "n": 27
+   },
+   {
+    "w": "defectives",
+    "n": 10
+   },
+   {
+    "w": "recapitulation",
+    "n": 35
+   },
+   {
+    "w": "eugenicists",
+    "n": 8
+   },
+   {
+    "w": "genu",
+    "n": 9
+   },
+   {
+    "w": "tetrads",
+    "n": 8
+   },
+   {
+    "w": "negroid",
+    "n": 12
+   },
+   {
+    "w": "ineluctable",
+    "n": 9
+   },
+   {
+    "w": "inborn",
+    "n": 27
+   },
+   {
+    "w": "foramen",
+    "n": 26
+   },
+   {
+    "w": "sociobiology",
+    "n": 8
+   },
+   {
+    "w": "stigmata",
+    "n": 22
+   },
+   {
+    "w": "heredity",
+    "n": 31
+   },
+   {
+    "w": "determinism",
+    "n": 32
+   },
+   {
+    "w": "heritability",
+    "n": 12
+   }
+  ],
+  "words_to_know": [
+   {
+    "w": "correlations",
+    "n": 62
+   },
+   {
+    "w": "feeble",
+    "n": 58
+   },
+   {
+    "w": "cranial",
+    "n": 47
+   },
+   {
+    "w": "inferiority",
+    "n": 45
+   },
+   {
+    "w": "recapitulation",
+    "n": 35
+   },
+   {
+    "w": "determinism",
+    "n": 32
+   },
+   {
+    "w": "heredity",
+    "n": 31
+   },
+   {
+    "w": "coefficients",
+    "n": 30
+   },
+   {
+    "w": "tetrad",
+    "n": 27
+   },
+   {
+    "w": "inborn",
+    "n": 27
+   },
+   {
+    "w": "foramen",
+    "n": 26
+   },
+   {
+    "w": "stigmata",
+    "n": 22
+   },
+   {
+    "w": "priori",
+    "n": 22
+   },
+   {
+    "w": "criminality",
+    "n": 21
+   },
+   {
+    "w": "anatomical",
+    "n": 21
+   },
+   {
+    "w": "demonstrator",
+    "n": 20
+   },
+   {
+    "w": "testers",
+    "n": 17
+   },
+   {
+    "w": "prejudices",
+    "n": 17
+   },
+   {
+    "w": "oblique",
+    "n": 16
+   },
+   {
+    "w": "monograph",
+    "n": 16
+   },
+   {
+    "w": "mindedness",
+    "n": 16
+   },
+   {
+    "w": "perpendicular",
+    "n": 15
+   },
+   {
+    "w": "objectivity",
+    "n": 15
+   },
+   {
+    "w": "fallacy",
+    "n": 15
+   },
+   {
+    "w": "eugenics",
+    "n": 15
+   },
+   {
+    "w": "innately",
+    "n": 13
+   },
+   {
+    "w": "cranium",
+    "n": 13
+   },
+   {
+    "w": "quantification",
+    "n": 12
+   },
+   {
+    "w": "mathematically",
+    "n": 12
+   },
+   {
+    "w": "heritability",
+    "n": 12
+   }
+  ]
+ },
+ "arc": {
+  "points": [
+   0.262,
+   0.283,
+   0.305,
+   0.325,
+   0.327,
+   0.371,
+   0.359,
+   0.305,
+   0.259,
+   0.238,
+   0.187,
+   0.137,
+   0.06,
+   -0.015,
+   -0.112,
+   -0.174,
+   -0.164,
+   -0.162,
+   -0.2,
+   -0.216,
+   -0.258,
+   -0.268,
+   -0.249,
+   -0.286,
+   -0.357,
+   -0.519,
+   -0.708,
+   -0.942,
+   -1.21,
+   -1.472,
+   -1.724,
+   -1.979,
+   -2.088,
+   -2.164,
+   -2.152,
+   -2.06,
+   -1.884,
+   -1.654,
+   -1.406,
+   -1.157,
+   -0.932,
+   -0.795,
+   -0.652,
+   -0.537,
+   -0.46,
+   -0.406,
+   -0.364,
+   -0.358,
+   -0.433,
+   -0.492,
+   -0.567,
+   -0.667,
+   -0.77,
+   -0.884,
+   -0.956,
+   -1.033,
+   -1.03,
+   -0.942,
+   -0.852,
+   -0.71,
+   -0.521,
+   -0.281,
+   -0.01,
+   0.252,
+   0.551,
+   0.821,
+   1.097,
+   1.376,
+   1.626,
+   1.844,
+   1.947,
+   2.013,
+   1.988,
+   1.902,
+   1.808,
+   1.674,
+   1.523,
+   1.369,
+   1.197,
+   1.097,
+   1.003,
+   0.985,
+   0.994,
+   0.943,
+   0.893,
+   0.843,
+   0.78,
+   0.728,
+   0.692,
+   0.682,
+   0.627,
+   0.52,
+   0.468,
+   0.43,
+   0.397,
+   0.399,
+   0.402,
+   0.376,
+   0.308,
+   0.258
+  ],
+  "chapter_marks": [],
+  "method": "VADER word sentiment on each page's word counts (no text), 100 equal slices, smoothed, z-scored"
+ },
+ "cast": {
+  "nodes": [
+   {
+    "id": "Burt",
+    "mentions": 275,
+    "first_chapter": 1,
+    "by_chapter": [
+     10,
+     0,
+     0,
+     0,
+     0,
+     0,
+     44,
+     90,
+     115,
+     16
+    ]
+   },
+   {
+    "id": "Spearman",
+    "mentions": 236,
+    "first_chapter": 1,
+    "by_chapter": [
+     8,
+     0,
+     0,
+     0,
+     0,
+     0,
+     21,
+     97,
+     76,
+     34
+    ]
+   },
+   {
+    "id": "Broca",
+    "mentions": 152,
+    "first_chapter": 1,
+    "by_chapter": [
+     6,
+     28,
+     100,
+     6,
+     0,
+     0,
+     0,
+     0,
+     0,
+     12
+    ]
+   },
+   {
+    "id": "Binet",
+    "mentions": 150,
+    "first_chapter": 1,
+    "by_chapter": [
+     6,
+     0,
+     0,
+     52,
+     45,
+     9,
+     4,
+     10,
+     0,
+     24
+    ]
+   },
+   {
+    "id": "Morton",
+    "mentions": 147,
+    "first_chapter": 1,
+    "by_chapter": [
+     3,
+     125,
+     1,
+     0,
+     1,
+     0,
+     0,
+     0,
+     0,
+     17
+    ]
+   },
+   {
+    "id": "Yerkes",
+    "mentions": 131,
+    "first_chapter": 1,
+    "by_chapter": [
+     1,
+     0,
+     0,
+     0,
+     4,
+     94,
+     26,
+     0,
+     0,
+     6
+    ]
+   },
+   {
+    "id": "Thurstone",
+    "mentions": 128,
+    "first_chapter": 1,
+    "by_chapter": [
+     3,
+     0,
+     0,
+     0,
+     0,
+     0,
+     1,
+     1,
+     98,
+     25
+    ]
+   },
+   {
+    "id": "Terman",
+    "mentions": 110,
+    "first_chapter": 1,
+    "by_chapter": [
+     4,
+     1,
+     0,
+     0,
+     57,
+     29,
+     3,
+     1,
+     0,
+     15
+    ]
+   },
+   {
+    "id": "Lombroso",
+    "mentions": 106,
+    "first_chapter": 1,
+    "by_chapter": [
+     1,
+     0,
+     2,
+     94,
+     2,
+     0,
+     0,
+     0,
+     0,
+     7
+    ]
+   },
+   {
+    "id": "Goddard",
+    "mentions": 99,
+    "first_chapter": 1,
+    "by_chapter": [
+     4,
+     0,
+     0,
+     0,
+     78,
+     5,
+     3,
+     0,
+     0,
+     9
+    ]
+   },
+   {
+    "id": "America",
+    "mentions": 71,
+    "first_chapter": 1,
+    "by_chapter": [
+     18,
+     10,
+     6,
+     4,
+     9,
+     2,
+     15,
+     1,
+     2,
+     4
+    ]
+   },
+   {
+    "id": "Agassiz",
+    "mentions": 53,
+    "first_chapter": 1,
+    "by_chapter": [
+     36,
+     10,
+     2,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     5
+    ]
+   }
+  ],
+  "edges": [
+   {
+    "a": "Burt",
+    "b": "Spearman",
+    "w": 42
+   },
+   {
+    "a": "Spearman",
+    "b": "Thurstone",
+    "w": 28
+   },
+   {
+    "a": "Burt",
+    "b": "Thurstone",
+    "w": 24
+   },
+   {
+    "a": "Binet",
+    "b": "Terman",
+    "w": 20
+   },
+   {
+    "a": "Binet",
+    "b": "Burt",
+    "w": 19
+   },
+   {
+    "a": "Binet",
+    "b": "Goddard",
+    "w": 17
+   },
+   {
+    "a": "Binet",
+    "b": "Spearman",
+    "w": 15
+   },
+   {
+    "a": "Goddard",
+    "b": "Terman",
+    "w": 13
+   },
+   {
+    "a": "Binet",
+    "b": "Yerkes",
+    "w": 12
+   },
+   {
+    "a": "Terman",
+    "b": "Yerkes",
+    "w": 12
+   },
+   {
+    "a": "America",
+    "b": "Yerkes",
+    "w": 12
+   },
+   {
+    "a": "Broca",
+    "b": "Morton",
+    "w": 11
+   },
+   {
+    "a": "America",
+    "b": "Binet",
+    "w": 11
+   },
+   {
+    "a": "America",
+    "b": "Goddard",
+    "w": 11
+   },
+   {
+    "a": "Binet",
+    "b": "Broca",
+    "w": 10
+   },
+   {
+    "a": "Goddard",
+    "b": "Yerkes",
+    "w": 10
+   },
+   {
+    "a": "America",
+    "b": "Morton",
+    "w": 9
+   },
+   {
+    "a": "Agassiz",
+    "b": "Morton",
+    "w": 9
+   },
+   {
+    "a": "Agassiz",
+    "b": "America",
+    "w": 9
+   },
+   {
+    "a": "America",
+    "b": "Terman",
+    "w": 9
+   },
+   {
+    "a": "Broca",
+    "b": "Lombroso",
+    "w": 8
+   },
+   {
+    "a": "Binet",
+    "b": "Thurstone",
+    "w": 8
+   },
+   {
+    "a": "Binet",
+    "b": "Morton",
+    "w": 7
+   },
+   {
+    "a": "Spearman",
+    "b": "Terman",
+    "w": 7
+   },
+   {
+    "a": "Burt",
+    "b": "Terman",
+    "w": 7
+   },
+   {
+    "a": "Burt",
+    "b": "Morton",
+    "w": 7
+   },
+   {
+    "a": "Burt",
+    "b": "Goddard",
+    "w": 6
+   },
+   {
+    "a": "America",
+    "b": "Burt",
+    "w": 6
+   },
+   {
+    "a": "Morton",
+    "b": "Spearman",
+    "w": 6
+   },
+   {
+    "a": "Binet",
+    "b": "Lombroso",
+    "w": 5
+   },
+   {
+    "a": "Lombroso",
+    "b": "Morton",
+    "w": 5
+   },
+   {
+    "a": "Goddard",
+    "b": "Morton",
+    "w": 5
+   },
+   {
+    "a": "Lombroso",
+    "b": "Terman",
+    "w": 5
+   },
+   {
+    "a": "America",
+    "b": "Spearman",
+    "w": 5
+   },
+   {
+    "a": "Broca",
+    "b": "Burt",
+    "w": 5
+   },
+   {
+    "a": "Morton",
+    "b": "Terman",
+    "w": 5
+   },
+   {
+    "a": "Broca",
+    "b": "Spearman",
+    "w": 5
+   },
+   {
+    "a": "Broca",
+    "b": "Thurstone",
+    "w": 5
+   },
+   {
+    "a": "America",
+    "b": "Broca",
+    "w": 4
+   },
+   {
+    "a": "America",
+    "b": "Thurstone",
+    "w": 4
+   },
+   {
+    "a": "Burt",
+    "b": "Lombroso",
+    "w": 4
+   },
+   {
+    "a": "Broca",
+    "b": "Terman",
+    "w": 4
+   },
+   {
+    "a": "Terman",
+    "b": "Thurstone",
+    "w": 4
+   },
+   {
+    "a": "Goddard",
+    "b": "Spearman",
+    "w": 4
+   },
+   {
+    "a": "Morton",
+    "b": "Thurstone",
+    "w": 4
+   },
+   {
+    "a": "Agassiz",
+    "b": "Broca",
+    "w": 3
+   },
+   {
+    "a": "Agassiz",
+    "b": "Burt",
+    "w": 3
+   },
+   {
+    "a": "Agassiz",
+    "b": "Binet",
+    "w": 3
+   },
+   {
+    "a": "Broca",
+    "b": "Yerkes",
+    "w": 3
+   },
+   {
+    "a": "Thurstone",
+    "b": "Yerkes",
+    "w": 3
+   },
+   {
+    "a": "Burt",
+    "b": "Yerkes",
+    "w": 3
+   },
+   {
+    "a": "Spearman",
+    "b": "Yerkes",
+    "w": 3
+   },
+   {
+    "a": "Morton",
+    "b": "Yerkes",
+    "w": 3
+   },
+   {
+    "a": "Lombroso",
+    "b": "Spearman",
+    "w": 3
+   }
+  ],
+  "slices": 10,
+  "method": "The most-named proper nouns in HathiTrust's per-page word counts (can include places). Two are linked when named on the same page 3+ times. Columns are tenths of the book."
+ }
+}

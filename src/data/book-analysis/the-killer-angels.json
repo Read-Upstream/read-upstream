@@ -1,0 +1,771 @@
+{
+ "slug": "the-killer-angels",
+ "source": {
+  "name": "HathiTrust",
+  "id": "uc1.32106014536020",
+  "title": "The killer angels; a novel.",
+  "url": "https://babel.hathitrust.org/cgi/pt?id=uc1.32106014536020",
+  "edition": "1974"
+ },
+ "method": "word-counts",
+ "auto": true,
+ "role": "page",
+ "label": null,
+ "words": 113290,
+ "sentences": 11953,
+ "pages": 406,
+ "hours_silent": 7.6,
+ "hours_aloud": 12.6,
+ "difficulty": {
+  "fk_grade": 3.8,
+  "words_per_sentence": 9.5,
+  "median_sentence": null,
+  "long_sentence_share": null,
+  "syllables_per_word": 1.33
+ },
+ "dialogue_share": null,
+ "generated": "2026-12-10",
+ "vocabulary": {
+  "unique_words": 7191,
+  "ttr_1000": 0.411,
+  "rare_share": 0.0414,
+  "distinctive": [
+   {
+    "w": "cheerily",
+    "n": 18
+   },
+   {
+    "w": "grimaced",
+    "n": 16
+   },
+   {
+    "w": "squinted",
+    "n": 17
+   },
+   {
+    "w": "grinned",
+    "n": 68
+   },
+   {
+    "w": "plumed",
+    "n": 9
+   },
+   {
+    "w": "grunted",
+    "n": 11
+   },
+   {
+    "w": "nodded",
+    "n": 142
+   },
+   {
+    "w": "firelight",
+    "n": 8
+   },
+   {
+    "w": "saluted",
+    "n": 28
+   },
+   {
+    "w": "stiffly",
+    "n": 8
+   },
+   {
+    "w": "dismounted",
+    "n": 17
+   },
+   {
+    "w": "reined",
+    "n": 8
+   },
+   {
+    "w": "gestured",
+    "n": 14
+   },
+   {
+    "w": "cupola",
+    "n": 17
+   },
+   {
+    "w": "grumbled",
+    "n": 10
+   },
+   {
+    "w": "blinked",
+    "n": 28
+   },
+   {
+    "w": "grinning",
+    "n": 39
+   },
+   {
+    "w": "bayonets",
+    "n": 14
+   },
+   {
+    "w": "pickets",
+    "n": 9
+   },
+   {
+    "w": "peered",
+    "n": 10
+   },
+   {
+    "w": "rode",
+    "n": 174
+   },
+   {
+    "w": "weariness",
+    "n": 9
+   },
+   {
+    "w": "courtly",
+    "n": 8
+   },
+   {
+    "w": "chuckled",
+    "n": 21
+   }
+  ],
+  "words_to_know": [
+   {
+    "w": "grinned",
+    "n": 68
+   },
+   {
+    "w": "grinning",
+    "n": 39
+   },
+   {
+    "w": "saluted",
+    "n": 28
+   },
+   {
+    "w": "blinked",
+    "n": 28
+   },
+   {
+    "w": "gazing",
+    "n": 25
+   },
+   {
+    "w": "brigades",
+    "n": 23
+   },
+   {
+    "w": "chuckled",
+    "n": 21
+   },
+   {
+    "w": "glanced",
+    "n": 20
+   },
+   {
+    "w": "cheerily",
+    "n": 18
+   },
+   {
+    "w": "squinted",
+    "n": 17
+   },
+   {
+    "w": "ragged",
+    "n": 17
+   },
+   {
+    "w": "dismounted",
+    "n": 17
+   },
+   {
+    "w": "cupola",
+    "n": 17
+   },
+   {
+    "w": "grimaced",
+    "n": 16
+   },
+   {
+    "w": "sighed",
+    "n": 14
+   },
+   {
+    "w": "gestured",
+    "n": 14
+   },
+   {
+    "w": "bayonets",
+    "n": 14
+   },
+   {
+    "w": "grunted",
+    "n": 11
+   },
+   {
+    "w": "clump",
+    "n": 11
+   },
+   {
+    "w": "boulders",
+    "n": 11
+   },
+   {
+    "w": "spurred",
+    "n": 10
+   },
+   {
+    "w": "picket",
+    "n": 10
+   },
+   {
+    "w": "peered",
+    "n": 10
+   },
+   {
+    "w": "grumbled",
+    "n": 10
+   },
+   {
+    "w": "weariness",
+    "n": 9
+   },
+   {
+    "w": "plumed",
+    "n": 9
+   },
+   {
+    "w": "pickets",
+    "n": 9
+   },
+   {
+    "w": "massed",
+    "n": 9
+   },
+   {
+    "w": "eastward",
+    "n": 9
+   },
+   {
+    "w": "cocked",
+    "n": 9
+   }
+  ]
+ },
+ "arc": {
+  "points": [
+   0.189,
+   0.229,
+   0.266,
+   0.233,
+   0.248,
+   0.224,
+   0.248,
+   0.231,
+   0.211,
+   0.264,
+   0.337,
+   0.419,
+   0.589,
+   0.712,
+   0.927,
+   1.139,
+   1.405,
+   1.596,
+   1.632,
+   1.623,
+   1.597,
+   1.497,
+   1.343,
+   1.109,
+   0.818,
+   0.48,
+   0.218,
+   0.118,
+   0.001,
+   -0.065,
+   -0.086,
+   0.004,
+   0.106,
+   0.213,
+   0.282,
+   0.362,
+   0.428,
+   0.522,
+   0.519,
+   0.549,
+   0.496,
+   0.501,
+   0.575,
+   0.672,
+   0.712,
+   0.676,
+   0.59,
+   0.456,
+   0.243,
+   0.065,
+   -0.157,
+   -0.45,
+   -0.721,
+   -1.044,
+   -1.407,
+   -1.754,
+   -1.935,
+   -2.0,
+   -2.013,
+   -2.053,
+   -2.01,
+   -1.922,
+   -1.67,
+   -1.297,
+   -0.825,
+   -0.371,
+   -0.053,
+   0.184,
+   0.496,
+   0.708,
+   0.892,
+   0.971,
+   0.936,
+   0.796,
+   0.609,
+   0.533,
+   0.486,
+   0.434,
+   0.398,
+   0.284,
+   0.199,
+   0.271,
+   0.402,
+   0.504,
+   0.485,
+   0.433,
+   0.265,
+   0.113,
+   0.029,
+   -0.089,
+   -0.38,
+   -0.766,
+   -1.169,
+   -1.467,
+   -1.746,
+   -1.885,
+   -2.003,
+   -2.165,
+   -2.342,
+   -2.453
+  ],
+  "chapter_marks": [],
+  "method": "VADER word sentiment on each page's word counts (no text), 100 equal slices, smoothed, z-scored"
+ },
+ "cast": {
+  "nodes": [
+   {
+    "id": "Longstreet",
+    "mentions": 851,
+    "first_chapter": 1,
+    "by_chapter": [
+     75,
+     72,
+     81,
+     67,
+     47,
+     135,
+     86,
+     93,
+     104,
+     91
+    ]
+   },
+   {
+    "id": "Lee",
+    "mentions": 675,
+    "first_chapter": 1,
+    "by_chapter": [
+     69,
+     20,
+     113,
+     114,
+     50,
+     85,
+     42,
+     70,
+     67,
+     45
+    ]
+   },
+   {
+    "id": "Chamberlain",
+    "mentions": 502,
+    "first_chapter": 1,
+    "by_chapter": [
+     65,
+     22,
+     0,
+     48,
+     59,
+     65,
+     133,
+     39,
+     56,
+     15
+    ]
+   },
+   {
+    "id": "Buford",
+    "mentions": 173,
+    "first_chapter": 1,
+    "by_chapter": [
+     6,
+     67,
+     60,
+     1,
+     39,
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "id": "Pickett",
+    "mentions": 168,
+    "first_chapter": 1,
+    "by_chapter": [
+     6,
+     42,
+     7,
+     4,
+     2,
+     3,
+     9,
+     14,
+     43,
+     38
+    ]
+   },
+   {
+    "id": "Armistead",
+    "mentions": 167,
+    "first_chapter": 1,
+    "by_chapter": [
+     4,
+     29,
+     12,
+     3,
+     0,
+     0,
+     0,
+     33,
+     25,
+     61
+    ]
+   },
+   {
+    "id": "Union",
+    "mentions": 127,
+    "first_chapter": 1,
+    "by_chapter": [
+     26,
+     5,
+     12,
+     18,
+     8,
+     13,
+     3,
+     13,
+     23,
+     6
+    ]
+   },
+   {
+    "id": "Ewell",
+    "mentions": 113,
+    "first_chapter": 1,
+    "by_chapter": [
+     5,
+     1,
+     12,
+     37,
+     28,
+     8,
+     0,
+     11,
+     11,
+     0
+    ]
+   },
+   {
+    "id": "Fremantle",
+    "mentions": 113,
+    "first_chapter": 2,
+    "by_chapter": [
+     0,
+     17,
+     4,
+     24,
+     47,
+     1,
+     0,
+     18,
+     1,
+     1
+    ]
+   },
+   {
+    "id": "Tom",
+    "mentions": 102,
+    "first_chapter": 1,
+    "by_chapter": [
+     10,
+     8,
+     1,
+     11,
+     4,
+     8,
+     24,
+     18,
+     11,
+     7
+    ]
+   },
+   {
+    "id": "Kilrain",
+    "mentions": 102,
+    "first_chapter": 1,
+    "by_chapter": [
+     15,
+     2,
+     0,
+     0,
+     20,
+     15,
+     40,
+     1,
+     6,
+     3
+    ]
+   },
+   {
+    "id": "Hood",
+    "mentions": 84,
+    "first_chapter": 1,
+    "by_chapter": [
+     2,
+     1,
+     0,
+     0,
+     12,
+     41,
+     17,
+     6,
+     5,
+     0
+    ]
+   }
+  ],
+  "edges": [
+   {
+    "a": "Lee",
+    "b": "Longstreet",
+    "w": 132
+   },
+   {
+    "a": "Longstreet",
+    "b": "Union",
+    "w": 57
+   },
+   {
+    "a": "Longstreet",
+    "b": "Pickett",
+    "w": 56
+   },
+   {
+    "a": "Lee",
+    "b": "Union",
+    "w": 53
+   },
+   {
+    "a": "Chamberlain",
+    "b": "Kilrain",
+    "w": 47
+   },
+   {
+    "a": "Chamberlain",
+    "b": "Tom",
+    "w": 47
+   },
+   {
+    "a": "Ewell",
+    "b": "Lee",
+    "w": 38
+   },
+   {
+    "a": "Fremantle",
+    "b": "Longstreet",
+    "w": 37
+   },
+   {
+    "a": "Ewell",
+    "b": "Longstreet",
+    "w": 36
+   },
+   {
+    "a": "Lee",
+    "b": "Pickett",
+    "w": 35
+   },
+   {
+    "a": "Armistead",
+    "b": "Longstreet",
+    "w": 34
+   },
+   {
+    "a": "Hood",
+    "b": "Longstreet",
+    "w": 30
+   },
+   {
+    "a": "Armistead",
+    "b": "Pickett",
+    "w": 28
+   },
+   {
+    "a": "Fremantle",
+    "b": "Lee",
+    "w": 22
+   },
+   {
+    "a": "Hood",
+    "b": "Lee",
+    "w": 22
+   },
+   {
+    "a": "Kilrain",
+    "b": "Tom",
+    "w": 21
+   },
+   {
+    "a": "Ewell",
+    "b": "Union",
+    "w": 20
+   },
+   {
+    "a": "Armistead",
+    "b": "Lee",
+    "w": 19
+   },
+   {
+    "a": "Buford",
+    "b": "Lee",
+    "w": 19
+   },
+   {
+    "a": "Pickett",
+    "b": "Union",
+    "w": 16
+   },
+   {
+    "a": "Chamberlain",
+    "b": "Union",
+    "w": 16
+   },
+   {
+    "a": "Ewell",
+    "b": "Pickett",
+    "w": 14
+   },
+   {
+    "a": "Fremantle",
+    "b": "Pickett",
+    "w": 12
+   },
+   {
+    "a": "Hood",
+    "b": "Union",
+    "w": 11
+   },
+   {
+    "a": "Armistead",
+    "b": "Union",
+    "w": 11
+   },
+   {
+    "a": "Buford",
+    "b": "Longstreet",
+    "w": 9
+   },
+   {
+    "a": "Buford",
+    "b": "Union",
+    "w": 9
+   },
+   {
+    "a": "Hood",
+    "b": "Pickett",
+    "w": 8
+   },
+   {
+    "a": "Tom",
+    "b": "Union",
+    "w": 7
+   },
+   {
+    "a": "Armistead",
+    "b": "Fremantle",
+    "w": 7
+   },
+   {
+    "a": "Ewell",
+    "b": "Hood",
+    "w": 6
+   },
+   {
+    "a": "Fremantle",
+    "b": "Union",
+    "w": 6
+   },
+   {
+    "a": "Fremantle",
+    "b": "Hood",
+    "w": 6
+   },
+   {
+    "a": "Chamberlain",
+    "b": "Longstreet",
+    "w": 5
+   },
+   {
+    "a": "Chamberlain",
+    "b": "Lee",
+    "w": 4
+   },
+   {
+    "a": "Buford",
+    "b": "Ewell",
+    "w": 4
+   },
+   {
+    "a": "Kilrain",
+    "b": "Union",
+    "w": 4
+   },
+   {
+    "a": "Armistead",
+    "b": "Ewell",
+    "w": 3
+   },
+   {
+    "a": "Buford",
+    "b": "Tom",
+    "w": 3
+   },
+   {
+    "a": "Ewell",
+    "b": "Fremantle",
+    "w": 3
+   }
+  ],
+  "slices": 10,
+  "method": "The most-named proper nouns in HathiTrust's per-page word counts (can include places). Two are linked when named on the same page 3+ times. Columns are tenths of the book."
+ }
+}

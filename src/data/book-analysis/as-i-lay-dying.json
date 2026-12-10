@@ -1,0 +1,861 @@
+{
+ "slug": "as-i-lay-dying",
+ "source": {
+  "name": "HathiTrust",
+  "id": "uva.x030185256",
+  "title": "As I lay dying",
+  "url": "https://babel.hathitrust.org/cgi/pt?id=uva.x030185256",
+  "edition": "1930"
+ },
+ "method": "word-counts",
+ "auto": true,
+ "role": "page",
+ "label": null,
+ "words": 59317,
+ "sentences": 4987,
+ "pages": 266,
+ "hours_silent": 4.0,
+ "hours_aloud": 6.6,
+ "difficulty": {
+  "fk_grade": 3.3,
+  "words_per_sentence": 11.9,
+  "median_sentence": null,
+  "long_sentence_share": null,
+  "syllables_per_word": 1.21
+ },
+ "dialogue_share": null,
+ "generated": "2026-12-10",
+ "vocabulary": {
+  "unique_words": 4572,
+  "ttr_1000": 0.355,
+  "rare_share": 0.0331,
+  "distinctive": [
+   {
+    "w": "durn",
+    "n": 48
+   },
+   {
+    "w": "outen",
+    "n": 22
+   },
+   {
+    "w": "knowed",
+    "n": 23
+   },
+   {
+    "w": "mules",
+    "n": 39
+   },
+   {
+    "w": "begrudge",
+    "n": 10
+   },
+   {
+    "w": "sawing",
+    "n": 14
+   },
+   {
+    "w": "hollering",
+    "n": 11
+   },
+   {
+    "w": "reckon",
+    "n": 99
+   },
+   {
+    "w": "motionless",
+    "n": 16
+   },
+   {
+    "w": "wagon",
+    "n": 136
+   },
+   {
+    "w": "yonder",
+    "n": 15
+   },
+   {
+    "w": "beholden",
+    "n": 8
+   },
+   {
+    "w": "squatting",
+    "n": 11
+   },
+   {
+    "w": "mumbling",
+    "n": 8
+   },
+   {
+    "w": "mule",
+    "n": 25
+   },
+   {
+    "w": "planks",
+    "n": 11
+   },
+   {
+    "w": "nigh",
+    "n": 14
+   },
+   {
+    "w": "quilt",
+    "n": 14
+   },
+   {
+    "w": "barn",
+    "n": 62
+   },
+   {
+    "w": "plank",
+    "n": 15
+   },
+   {
+    "w": "leans",
+    "n": 9
+   },
+   {
+    "w": "glare",
+    "n": 11
+   },
+   {
+    "w": "supper",
+    "n": 26
+   },
+   {
+    "w": "lantern",
+    "n": 18
+   }
+  ],
+  "words_to_know": [
+   {
+    "w": "mules",
+    "n": 39
+   },
+   {
+    "w": "knowed",
+    "n": 23
+   },
+   {
+    "w": "motionless",
+    "n": 16
+   },
+   {
+    "w": "yonder",
+    "n": 15
+   },
+   {
+    "w": "sawing",
+    "n": 14
+   },
+   {
+    "w": "quilt",
+    "n": 14
+   },
+   {
+    "w": "squatting",
+    "n": 11
+   },
+   {
+    "w": "planks",
+    "n": 11
+   },
+   {
+    "w": "hollering",
+    "n": 11
+   },
+   {
+    "w": "begrudge",
+    "n": 10
+   },
+   {
+    "w": "leans",
+    "n": 9
+   },
+   {
+    "w": "mumbling",
+    "n": 8
+   },
+   {
+    "w": "beholden",
+    "n": 8
+   },
+   {
+    "w": "tilting",
+    "n": 7
+   },
+   {
+    "w": "raincoat",
+    "n": 7
+   },
+   {
+    "w": "pallet",
+    "n": 7
+   },
+   {
+    "w": "humped",
+    "n": 7
+   },
+   {
+    "w": "hitched",
+    "n": 7
+   },
+   {
+    "w": "hissing",
+    "n": 7
+   },
+   {
+    "w": "drugstore",
+    "n": 7
+   },
+   {
+    "w": "waked",
+    "n": 6
+   },
+   {
+    "w": "stoops",
+    "n": 6
+   },
+   {
+    "w": "spits",
+    "n": 6
+   },
+   {
+    "w": "snuff",
+    "n": 6
+   },
+   {
+    "w": "overalls",
+    "n": 6
+   },
+   {
+    "w": "wetting",
+    "n": 5
+   },
+   {
+    "w": "swirling",
+    "n": 5
+   },
+   {
+    "w": "stooping",
+    "n": 5
+   },
+   {
+    "w": "stiffly",
+    "n": 5
+   },
+   {
+    "w": "slanting",
+    "n": 5
+   }
+  ]
+ },
+ "arc": {
+  "points": [
+   2.106,
+   1.979,
+   1.847,
+   1.707,
+   1.577,
+   1.315,
+   1.054,
+   0.875,
+   0.695,
+   0.509,
+   0.284,
+   0.128,
+   -0.031,
+   -0.218,
+   -0.436,
+   -0.622,
+   -0.887,
+   -1.085,
+   -1.244,
+   -1.298,
+   -1.409,
+   -1.498,
+   -1.537,
+   -1.574,
+   -1.569,
+   -1.405,
+   -1.287,
+   -1.189,
+   -1.199,
+   -1.161,
+   -1.03,
+   -0.87,
+   -0.597,
+   -0.354,
+   -0.253,
+   -0.119,
+   0.039,
+   0.332,
+   0.568,
+   0.675,
+   0.82,
+   0.88,
+   0.944,
+   1.119,
+   1.249,
+   1.318,
+   1.291,
+   1.283,
+   1.392,
+   1.368,
+   1.322,
+   1.286,
+   1.191,
+   1.161,
+   1.141,
+   1.148,
+   1.092,
+   0.923,
+   0.77,
+   0.566,
+   0.294,
+   0.044,
+   -0.25,
+   -0.462,
+   -0.644,
+   -0.631,
+   -0.546,
+   -0.422,
+   -0.165,
+   0.159,
+   0.391,
+   0.535,
+   0.551,
+   0.475,
+   0.243,
+   -0.064,
+   -0.321,
+   -0.674,
+   -1.083,
+   -1.442,
+   -1.625,
+   -1.697,
+   -1.643,
+   -1.551,
+   -1.406,
+   -1.307,
+   -1.125,
+   -0.856,
+   -0.595,
+   -0.424,
+   -0.307,
+   -0.224,
+   -0.148,
+   -0.016,
+   0.152,
+   0.264,
+   0.271,
+   0.314,
+   0.374,
+   0.481
+  ],
+  "chapter_marks": [],
+  "method": "VADER word sentiment on each page's word counts (no text), 100 equal slices, smoothed, z-scored"
+ },
+ "cast": {
+  "nodes": [
+   {
+    "id": "Jewel",
+    "mentions": 325,
+    "first_chapter": 1,
+    "by_chapter": [
+     44,
+     14,
+     5,
+     25,
+     38,
+     49,
+     41,
+     28,
+     61,
+     20
+    ]
+   },
+   {
+    "id": "Cash",
+    "mentions": 257,
+    "first_chapter": 1,
+    "by_chapter": [
+     10,
+     24,
+     29,
+     37,
+     22,
+     43,
+     21,
+     25,
+     39,
+     7
+    ]
+   },
+   {
+    "id": "Darl",
+    "mentions": 181,
+    "first_chapter": 1,
+    "by_chapter": [
+     10,
+     6,
+     4,
+     18,
+     10,
+     21,
+     6,
+     33,
+     34,
+     39
+    ]
+   },
+   {
+    "id": "Anse",
+    "mentions": 136,
+    "first_chapter": 1,
+    "by_chapter": [
+     8,
+     36,
+     4,
+     11,
+     9,
+     7,
+     27,
+     30,
+     0,
+     4
+    ]
+   },
+   {
+    "id": "Dewey",
+    "mentions": 125,
+    "first_chapter": 1,
+    "by_chapter": [
+     2,
+     13,
+     5,
+     11,
+     9,
+     7,
+     15,
+     7,
+     34,
+     22
+    ]
+   },
+   {
+    "id": "Dell",
+    "mentions": 125,
+    "first_chapter": 1,
+    "by_chapter": [
+     2,
+     13,
+     5,
+     11,
+     9,
+     7,
+     15,
+     7,
+     34,
+     22
+    ]
+   },
+   {
+    "id": "Vernon",
+    "mentions": 91,
+    "first_chapter": 1,
+    "by_chapter": [
+     9,
+     4,
+     4,
+     17,
+     5,
+     20,
+     32,
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "id": "Cora",
+    "mentions": 48,
+    "first_chapter": 2,
+    "by_chapter": [
+     0,
+     11,
+     21,
+     4,
+     0,
+     7,
+     4,
+     0,
+     0,
+     1
+    ]
+   },
+   {
+    "id": "Bundren",
+    "mentions": 37,
+    "first_chapter": 1,
+    "by_chapter": [
+     8,
+     6,
+     5,
+     4,
+     9,
+     0,
+     0,
+     0,
+     1,
+     4
+    ]
+   },
+   {
+    "id": "Tull",
+    "mentions": 37,
+    "first_chapter": 1,
+    "by_chapter": [
+     11,
+     3,
+     0,
+     12,
+     5,
+     1,
+     3,
+     0,
+     0,
+     2
+    ]
+   },
+   {
+    "id": "Addie",
+    "mentions": 34,
+    "first_chapter": 1,
+    "by_chapter": [
+     6,
+     11,
+     2,
+     3,
+     2,
+     6,
+     1,
+     0,
+     1,
+     2
+    ]
+   },
+   {
+    "id": "Peabody",
+    "mentions": 30,
+    "first_chapter": 2,
+    "by_chapter": [
+     0,
+     4,
+     5,
+     11,
+     0,
+     0,
+     0,
+     2,
+     0,
+     8
+    ]
+   }
+  ],
+  "edges": [
+   {
+    "a": "Dell",
+    "b": "Dewey",
+    "w": 69
+   },
+   {
+    "a": "Cash",
+    "b": "Jewel",
+    "w": 59
+   },
+   {
+    "a": "Darl",
+    "b": "Jewel",
+    "w": 47
+   },
+   {
+    "a": "Dewey",
+    "b": "Jewel",
+    "w": 42
+   },
+   {
+    "a": "Dell",
+    "b": "Jewel",
+    "w": 42
+   },
+   {
+    "a": "Cash",
+    "b": "Darl",
+    "w": 41
+   },
+   {
+    "a": "Cash",
+    "b": "Dewey",
+    "w": 38
+   },
+   {
+    "a": "Cash",
+    "b": "Dell",
+    "w": 38
+   },
+   {
+    "a": "Darl",
+    "b": "Dewey",
+    "w": 29
+   },
+   {
+    "a": "Darl",
+    "b": "Dell",
+    "w": 29
+   },
+   {
+    "a": "Jewel",
+    "b": "Vernon",
+    "w": 24
+   },
+   {
+    "a": "Anse",
+    "b": "Cash",
+    "w": 24
+   },
+   {
+    "a": "Cash",
+    "b": "Vernon",
+    "w": 23
+   },
+   {
+    "a": "Anse",
+    "b": "Jewel",
+    "w": 20
+   },
+   {
+    "a": "Dewey",
+    "b": "Vernon",
+    "w": 17
+   },
+   {
+    "a": "Dell",
+    "b": "Vernon",
+    "w": 17
+   },
+   {
+    "a": "Anse",
+    "b": "Darl",
+    "w": 16
+   },
+   {
+    "a": "Bundren",
+    "b": "Jewel",
+    "w": 15
+   },
+   {
+    "a": "Addie",
+    "b": "Jewel",
+    "w": 15
+   },
+   {
+    "a": "Cash",
+    "b": "Tull",
+    "w": 15
+   },
+   {
+    "a": "Addie",
+    "b": "Bundren",
+    "w": 14
+   },
+   {
+    "a": "Addie",
+    "b": "Cash",
+    "w": 13
+   },
+   {
+    "a": "Bundren",
+    "b": "Cash",
+    "w": 11
+   },
+   {
+    "a": "Anse",
+    "b": "Cora",
+    "w": 10
+   },
+   {
+    "a": "Jewel",
+    "b": "Tull",
+    "w": 9
+   },
+   {
+    "a": "Darl",
+    "b": "Vernon",
+    "w": 9
+   },
+   {
+    "a": "Jewel",
+    "b": "Peabody",
+    "w": 9
+   },
+   {
+    "a": "Tull",
+    "b": "Vernon",
+    "w": 9
+   },
+   {
+    "a": "Anse",
+    "b": "Bundren",
+    "w": 8
+   },
+   {
+    "a": "Anse",
+    "b": "Tull",
+    "w": 8
+   },
+   {
+    "a": "Cash",
+    "b": "Cora",
+    "w": 8
+   },
+   {
+    "a": "Addie",
+    "b": "Dewey",
+    "w": 8
+   },
+   {
+    "a": "Addie",
+    "b": "Dell",
+    "w": 8
+   },
+   {
+    "a": "Cash",
+    "b": "Peabody",
+    "w": 8
+   },
+   {
+    "a": "Bundren",
+    "b": "Tull",
+    "w": 7
+   },
+   {
+    "a": "Darl",
+    "b": "Tull",
+    "w": 7
+   },
+   {
+    "a": "Bundren",
+    "b": "Darl",
+    "w": 6
+   },
+   {
+    "a": "Anse",
+    "b": "Dewey",
+    "w": 6
+   },
+   {
+    "a": "Anse",
+    "b": "Dell",
+    "w": 6
+   },
+   {
+    "a": "Bundren",
+    "b": "Dewey",
+    "w": 6
+   },
+   {
+    "a": "Bundren",
+    "b": "Dell",
+    "w": 6
+   },
+   {
+    "a": "Addie",
+    "b": "Darl",
+    "w": 5
+   },
+   {
+    "a": "Bundren",
+    "b": "Cora",
+    "w": 5
+   },
+   {
+    "a": "Cora",
+    "b": "Darl",
+    "w": 5
+   },
+   {
+    "a": "Bundren",
+    "b": "Peabody",
+    "w": 5
+   },
+   {
+    "a": "Addie",
+    "b": "Anse",
+    "w": 4
+   },
+   {
+    "a": "Cora",
+    "b": "Dewey",
+    "w": 4
+   },
+   {
+    "a": "Cora",
+    "b": "Dell",
+    "w": 4
+   },
+   {
+    "a": "Cora",
+    "b": "Jewel",
+    "w": 4
+   },
+   {
+    "a": "Anse",
+    "b": "Peabody",
+    "w": 4
+   },
+   {
+    "a": "Anse",
+    "b": "Vernon",
+    "w": 4
+   },
+   {
+    "a": "Dewey",
+    "b": "Peabody",
+    "w": 4
+   },
+   {
+    "a": "Dell",
+    "b": "Peabody",
+    "w": 4
+   },
+   {
+    "a": "Dewey",
+    "b": "Tull",
+    "w": 4
+   },
+   {
+    "a": "Dell",
+    "b": "Tull",
+    "w": 4
+   },
+   {
+    "a": "Addie",
+    "b": "Vernon",
+    "w": 4
+   },
+   {
+    "a": "Addie",
+    "b": "Tull",
+    "w": 3
+   },
+   {
+    "a": "Addie",
+    "b": "Peabody",
+    "w": 3
+   }
+  ],
+  "slices": 10,
+  "method": "The most-named proper nouns in HathiTrust's per-page word counts (can include places). Two are linked when named on the same page 3+ times. Columns are tenths of the book."
+ }
+}

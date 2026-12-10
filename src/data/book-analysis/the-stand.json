@@ -1,0 +1,881 @@
+{
+ "slug": "the-stand",
+ "source": {
+  "name": "HathiTrust",
+  "id": "mdp.39015005028678",
+  "title": "The stand /",
+  "url": "https://babel.hathitrust.org/cgi/pt?id=mdp.39015005028678",
+  "edition": "1978"
+ },
+ "method": "word-counts",
+ "auto": true,
+ "role": "page",
+ "label": null,
+ "words": 329083,
+ "sentences": 28879,
+ "pages": 832,
+ "hours_silent": 21.9,
+ "hours_aloud": 36.6,
+ "difficulty": {
+  "fk_grade": 4.0,
+  "words_per_sentence": 11.4,
+  "median_sentence": null,
+  "long_sentence_share": null,
+  "syllables_per_word": 1.29
+ },
+ "dialogue_share": null,
+ "generated": "2026-12-10",
+ "vocabulary": {
+  "unique_words": 16717,
+  "ttr_1000": 0.421,
+  "rare_share": 0.0326,
+  "distinctive": [
+   {
+    "w": "superflu",
+    "n": 41
+   },
+   {
+    "w": "thok",
+    "n": 16
+   },
+   {
+    "w": "shouter",
+    "n": 16
+   },
+   {
+    "w": "fluorescents",
+    "n": 14
+   },
+   {
+    "w": "doubtfully",
+    "n": 20
+   },
+   {
+    "w": "planchette",
+    "n": 9
+   },
+   {
+    "w": "bluejeans",
+    "n": 8
+   },
+   {
+    "w": "cellblock",
+    "n": 12
+   },
+   {
+    "w": "dully",
+    "n": 11
+   },
+   {
+    "w": "absently",
+    "n": 12
+   },
+   {
+    "w": "gleamed",
+    "n": 13
+   },
+   {
+    "w": "indifferently",
+    "n": 14
+   },
+   {
+    "w": "pedaled",
+    "n": 9
+   },
+   {
+    "w": "uneasily",
+    "n": 20
+   },
+   {
+    "w": "whirled",
+    "n": 14
+   },
+   {
+    "w": "croaked",
+    "n": 13
+   },
+   {
+    "w": "wagged",
+    "n": 10
+   },
+   {
+    "w": "muttered",
+    "n": 52
+   },
+   {
+    "w": "uncertainly",
+    "n": 9
+   },
+   {
+    "w": "thudding",
+    "n": 9
+   },
+   {
+    "w": "footfalls",
+    "n": 9
+   },
+   {
+    "w": "bellowed",
+    "n": 14
+   },
+   {
+    "w": "nodded",
+    "n": 140
+   },
+   {
+    "w": "goddam",
+    "n": 26
+   }
+  ],
+  "words_to_know": [
+   {
+    "w": "grinning",
+    "n": 77
+   },
+   {
+    "w": "muttered",
+    "n": 52
+   },
+   {
+    "w": "grinned",
+    "n": 37
+   },
+   {
+    "w": "jerked",
+    "n": 30
+   },
+   {
+    "w": "glanced",
+    "n": 28
+   },
+   {
+    "w": "goddam",
+    "n": 26
+   },
+   {
+    "w": "sighed",
+    "n": 23
+   },
+   {
+    "w": "crawled",
+    "n": 23
+   },
+   {
+    "w": "camped",
+    "n": 22
+   },
+   {
+    "w": "walkie",
+    "n": 21
+   },
+   {
+    "w": "uneasily",
+    "n": 20
+   },
+   {
+    "w": "talkie",
+    "n": 20
+   },
+   {
+    "w": "roared",
+    "n": 19
+   },
+   {
+    "w": "thoughtfully",
+    "n": 18
+   },
+   {
+    "w": "turnpike",
+    "n": 17
+   },
+   {
+    "w": "trembling",
+    "n": 17
+   },
+   {
+    "w": "trailed",
+    "n": 17
+   },
+   {
+    "w": "someplace",
+    "n": 17
+   },
+   {
+    "w": "puzzled",
+    "n": 17
+   },
+   {
+    "w": "railing",
+    "n": 16
+   },
+   {
+    "w": "drugstore",
+    "n": 16
+   },
+   {
+    "w": "cocked",
+    "n": 16
+   },
+   {
+    "w": "clutched",
+    "n": 16
+   },
+   {
+    "w": "whined",
+    "n": 15
+   },
+   {
+    "w": "panting",
+    "n": 15
+   },
+   {
+    "w": "nodding",
+    "n": 15
+   },
+   {
+    "w": "helplessly",
+    "n": 15
+   },
+   {
+    "w": "whirled",
+    "n": 14
+   },
+   {
+    "w": "uttered",
+    "n": 14
+   },
+   {
+    "w": "tablecloth",
+    "n": 14
+   }
+  ]
+ },
+ "arc": {
+  "points": [
+   -0.757,
+   -0.706,
+   -0.696,
+   -0.686,
+   -0.653,
+   -0.613,
+   -0.628,
+   -0.688,
+   -0.732,
+   -0.837,
+   -0.956,
+   -1.055,
+   -1.147,
+   -1.305,
+   -1.399,
+   -1.488,
+   -1.536,
+   -1.596,
+   -1.6,
+   -1.582,
+   -1.593,
+   -1.58,
+   -1.501,
+   -1.437,
+   -1.328,
+   -1.206,
+   -1.041,
+   -0.891,
+   -0.753,
+   -0.51,
+   -0.317,
+   -0.135,
+   0.043,
+   0.161,
+   0.307,
+   0.44,
+   0.592,
+   0.697,
+   0.684,
+   0.708,
+   0.728,
+   0.735,
+   0.805,
+   0.84,
+   0.851,
+   0.858,
+   0.939,
+   1.107,
+   1.256,
+   1.405,
+   1.539,
+   1.618,
+   1.694,
+   1.761,
+   1.802,
+   1.777,
+   1.725,
+   1.671,
+   1.593,
+   1.537,
+   1.508,
+   1.463,
+   1.443,
+   1.419,
+   1.397,
+   1.299,
+   1.171,
+   1.031,
+   0.869,
+   0.677,
+   0.491,
+   0.294,
+   0.123,
+   -0.033,
+   -0.13,
+   -0.193,
+   -0.203,
+   -0.207,
+   -0.191,
+   -0.185,
+   -0.198,
+   -0.242,
+   -0.246,
+   -0.243,
+   -0.243,
+   -0.312,
+   -0.369,
+   -0.422,
+   -0.468,
+   -0.486,
+   -0.508,
+   -0.544,
+   -0.589,
+   -0.639,
+   -0.611,
+   -0.582,
+   -0.582,
+   -0.573,
+   -0.572,
+   -0.532
+  ],
+  "chapter_marks": [],
+  "method": "VADER word sentiment on each page's word counts (no text), 100 equal slices, smoothed, z-scored"
+ },
+ "cast": {
+  "nodes": [
+   {
+    "id": "Stu",
+    "mentions": 1237,
+    "first_chapter": 1,
+    "by_chapter": [
+     81,
+     40,
+     68,
+     47,
+     67,
+     177,
+     166,
+     143,
+     59,
+     389
+    ]
+   },
+   {
+    "id": "Larry",
+    "mentions": 947,
+    "first_chapter": 1,
+    "by_chapter": [
+     102,
+     75,
+     46,
+     169,
+     38,
+     131,
+     107,
+     99,
+     44,
+     136
+    ]
+   },
+   {
+    "id": "Harold",
+    "mentions": 738,
+    "first_chapter": 2,
+    "by_chapter": [
+     0,
+     32,
+     57,
+     65,
+     70,
+     219,
+     150,
+     97,
+     44,
+     4
+    ]
+   },
+   {
+    "id": "Nick",
+    "mentions": 651,
+    "first_chapter": 1,
+    "by_chapter": [
+     57,
+     175,
+     14,
+     100,
+     71,
+     66,
+     75,
+     39,
+     21,
+     33
+    ]
+   },
+   {
+    "id": "Tom",
+    "mentions": 566,
+    "first_chapter": 4,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     113,
+     15,
+     2,
+     114,
+     5,
+     62,
+     255
+    ]
+   },
+   {
+    "id": "Lloyd",
+    "mentions": 483,
+    "first_chapter": 1,
+    "by_chapter": [
+     3,
+     76,
+     113,
+     0,
+     20,
+     0,
+     0,
+     38,
+     188,
+     45
+    ]
+   },
+   {
+    "id": "Fran",
+    "mentions": 336,
+    "first_chapter": 1,
+    "by_chapter": [
+     19,
+     17,
+     11,
+     16,
+     15,
+     51,
+     51,
+     90,
+     3,
+     63
+    ]
+   },
+   {
+    "id": "Ralph",
+    "mentions": 334,
+    "first_chapter": 1,
+    "by_chapter": [
+     4,
+     0,
+     0,
+     2,
+     57,
+     63,
+     61,
+     45,
+     32,
+     70
+    ]
+   },
+   {
+    "id": "Glen",
+    "mentions": 322,
+    "first_chapter": 3,
+    "by_chapter": [
+     0,
+     0,
+     5,
+     2,
+     38,
+     71,
+     29,
+     47,
+     56,
+     74
+    ]
+   },
+   {
+    "id": "Nadine",
+    "mentions": 264,
+    "first_chapter": 4,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     89,
+     16,
+     25,
+     58,
+     32,
+     42,
+     2
+    ]
+   },
+   {
+    "id": "Frannie",
+    "mentions": 258,
+    "first_chapter": 1,
+    "by_chapter": [
+     35,
+     12,
+     11,
+     8,
+     26,
+     46,
+     37,
+     44,
+     2,
+     37
+    ]
+   },
+   {
+    "id": "Flagg",
+    "mentions": 241,
+    "first_chapter": 2,
+    "by_chapter": [
+     0,
+     1,
+     19,
+     0,
+     10,
+     3,
+     12,
+     46,
+     100,
+     50
+    ]
+   }
+  ],
+  "edges": [
+   {
+    "a": "Glen",
+    "b": "Stu",
+    "w": 113
+   },
+   {
+    "a": "Fran",
+    "b": "Stu",
+    "w": 111
+   },
+   {
+    "a": "Frannie",
+    "b": "Stu",
+    "w": 100
+   },
+   {
+    "a": "Larry",
+    "b": "Stu",
+    "w": 94
+   },
+   {
+    "a": "Harold",
+    "b": "Stu",
+    "w": 91
+   },
+   {
+    "a": "Ralph",
+    "b": "Stu",
+    "w": 89
+   },
+   {
+    "a": "Fran",
+    "b": "Frannie",
+    "w": 87
+   },
+   {
+    "a": "Fran",
+    "b": "Harold",
+    "w": 83
+   },
+   {
+    "a": "Nick",
+    "b": "Stu",
+    "w": 75
+   },
+   {
+    "a": "Larry",
+    "b": "Nadine",
+    "w": 74
+   },
+   {
+    "a": "Harold",
+    "b": "Larry",
+    "w": 74
+   },
+   {
+    "a": "Larry",
+    "b": "Ralph",
+    "w": 71
+   },
+   {
+    "a": "Frannie",
+    "b": "Harold",
+    "w": 66
+   },
+   {
+    "a": "Glen",
+    "b": "Ralph",
+    "w": 66
+   },
+   {
+    "a": "Glen",
+    "b": "Larry",
+    "w": 62
+   },
+   {
+    "a": "Nick",
+    "b": "Ralph",
+    "w": 59
+   },
+   {
+    "a": "Harold",
+    "b": "Nadine",
+    "w": 59
+   },
+   {
+    "a": "Stu",
+    "b": "Tom",
+    "w": 54
+   },
+   {
+    "a": "Fran",
+    "b": "Larry",
+    "w": 54
+   },
+   {
+    "a": "Nick",
+    "b": "Tom",
+    "w": 53
+   },
+   {
+    "a": "Fran",
+    "b": "Glen",
+    "w": 50
+   },
+   {
+    "a": "Frannie",
+    "b": "Larry",
+    "w": 47
+   },
+   {
+    "a": "Flagg",
+    "b": "Lloyd",
+    "w": 46
+   },
+   {
+    "a": "Glen",
+    "b": "Nick",
+    "w": 44
+   },
+   {
+    "a": "Frannie",
+    "b": "Glen",
+    "w": 41
+   },
+   {
+    "a": "Glen",
+    "b": "Harold",
+    "w": 40
+   },
+   {
+    "a": "Fran",
+    "b": "Ralph",
+    "w": 39
+   },
+   {
+    "a": "Harold",
+    "b": "Ralph",
+    "w": 35
+   },
+   {
+    "a": "Fran",
+    "b": "Nick",
+    "w": 34
+   },
+   {
+    "a": "Larry",
+    "b": "Nick",
+    "w": 33
+   },
+   {
+    "a": "Frannie",
+    "b": "Ralph",
+    "w": 31
+   },
+   {
+    "a": "Harold",
+    "b": "Nick",
+    "w": 30
+   },
+   {
+    "a": "Flagg",
+    "b": "Larry",
+    "w": 28
+   },
+   {
+    "a": "Frannie",
+    "b": "Nick",
+    "w": 27
+   },
+   {
+    "a": "Ralph",
+    "b": "Tom",
+    "w": 26
+   },
+   {
+    "a": "Flagg",
+    "b": "Glen",
+    "w": 24
+   },
+   {
+    "a": "Nadine",
+    "b": "Stu",
+    "w": 23
+   },
+   {
+    "a": "Flagg",
+    "b": "Stu",
+    "w": 23
+   },
+   {
+    "a": "Flagg",
+    "b": "Nadine",
+    "w": 21
+   },
+   {
+    "a": "Flagg",
+    "b": "Nick",
+    "w": 20
+   },
+   {
+    "a": "Flagg",
+    "b": "Ralph",
+    "w": 20
+   },
+   {
+    "a": "Flagg",
+    "b": "Harold",
+    "w": 19
+   },
+   {
+    "a": "Fran",
+    "b": "Nadine",
+    "w": 17
+   },
+   {
+    "a": "Fran",
+    "b": "Tom",
+    "w": 16
+   },
+   {
+    "a": "Frannie",
+    "b": "Tom",
+    "w": 16
+   },
+   {
+    "a": "Flagg",
+    "b": "Tom",
+    "w": 16
+   },
+   {
+    "a": "Larry",
+    "b": "Tom",
+    "w": 15
+   },
+   {
+    "a": "Frannie",
+    "b": "Nadine",
+    "w": 14
+   },
+   {
+    "a": "Lloyd",
+    "b": "Tom",
+    "w": 14
+   },
+   {
+    "a": "Nadine",
+    "b": "Ralph",
+    "w": 11
+   },
+   {
+    "a": "Glen",
+    "b": "Nadine",
+    "w": 11
+   },
+   {
+    "a": "Nadine",
+    "b": "Nick",
+    "w": 10
+   },
+   {
+    "a": "Larry",
+    "b": "Lloyd",
+    "w": 10
+   },
+   {
+    "a": "Flagg",
+    "b": "Fran",
+    "w": 9
+   },
+   {
+    "a": "Glen",
+    "b": "Tom",
+    "w": 9
+   },
+   {
+    "a": "Harold",
+    "b": "Tom",
+    "w": 8
+   },
+   {
+    "a": "Flagg",
+    "b": "Frannie",
+    "w": 8
+   },
+   {
+    "a": "Lloyd",
+    "b": "Nadine",
+    "w": 8
+   },
+   {
+    "a": "Lloyd",
+    "b": "Nick",
+    "w": 7
+   },
+   {
+    "a": "Nadine",
+    "b": "Tom",
+    "w": 5
+   },
+   {
+    "a": "Lloyd",
+    "b": "Ralph",
+    "w": 5
+   },
+   {
+    "a": "Glen",
+    "b": "Lloyd",
+    "w": 5
+   }
+  ],
+  "slices": 10,
+  "method": "The most-named proper nouns in HathiTrust's per-page word counts (can include places). Two are linked when named on the same page 3+ times. Columns are tenths of the book."
+ }
+}

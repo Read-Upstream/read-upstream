@@ -1,0 +1,417 @@
+{
+ "slug": "mere-christianity",
+ "source": {
+  "name": "HathiTrust",
+  "id": "uc1.32106006037243",
+  "title": "Mere Christianity; a revised and enlarged edition, with a new introduction, of the three books, The case for Christianity, Christian behaviour, and Beyond perso",
+  "url": "https://babel.hathitrust.org/cgi/pt?id=uc1.32106006037243",
+  "edition": "1952"
+ },
+ "method": "word-counts",
+ "auto": true,
+ "role": "page",
+ "label": null,
+ "words": 67864,
+ "sentences": 3527,
+ "pages": 196,
+ "hours_silent": 4.5,
+ "hours_aloud": 7.5,
+ "difficulty": {
+  "fk_grade": 7.8,
+  "words_per_sentence": 19.2,
+  "median_sentence": null,
+  "long_sentence_share": null,
+  "syllables_per_word": 1.35
+ },
+ "dialogue_share": null,
+ "generated": "2026-12-10",
+ "vocabulary": {
+  "unique_words": 4859,
+  "ttr_1000": 0.355,
+  "rare_share": 0.011,
+  "distinctive": [
+   {
+    "w": "begetting",
+    "n": 8
+   },
+   {
+    "w": "niceness",
+    "n": 9
+   },
+   {
+    "w": "badness",
+    "n": 11
+   },
+   {
+    "w": "begets",
+    "n": 10
+   },
+   {
+    "w": "begotten",
+    "n": 9
+   },
+   {
+    "w": "unselfish",
+    "n": 8
+   },
+   {
+    "w": "chastity",
+    "n": 16
+   },
+   {
+    "w": "virtues",
+    "n": 20
+   },
+   {
+    "w": "morality",
+    "n": 45
+   },
+   {
+    "w": "impulses",
+    "n": 12
+   },
+   {
+    "w": "doctrines",
+    "n": 9
+   },
+   {
+    "w": "repent",
+    "n": 8
+   },
+   {
+    "w": "ought",
+    "n": 79
+   },
+   {
+    "w": "instinct",
+    "n": 24
+   },
+   {
+    "w": "humility",
+    "n": 11
+   },
+   {
+    "w": "obey",
+    "n": 17
+   },
+   {
+    "w": "impulse",
+    "n": 13
+   },
+   {
+    "w": "mere",
+    "n": 33
+   },
+   {
+    "w": "instincts",
+    "n": 10
+   },
+   {
+    "w": "organism",
+    "n": 9
+   },
+   {
+    "w": "moral",
+    "n": 64
+   },
+   {
+    "w": "behave",
+    "n": 22
+   },
+   {
+    "w": "virtue",
+    "n": 19
+   },
+   {
+    "w": "creatures",
+    "n": 33
+   }
+  ],
+  "words_to_know": [
+   {
+    "w": "chastity",
+    "n": 16
+   },
+   {
+    "w": "impulses",
+    "n": 12
+   },
+   {
+    "w": "badness",
+    "n": 11
+   },
+   {
+    "w": "begets",
+    "n": 10
+   },
+   {
+    "w": "niceness",
+    "n": 9
+   },
+   {
+    "w": "doctrines",
+    "n": 9
+   },
+   {
+    "w": "begotten",
+    "n": 9
+   },
+   {
+    "w": "unselfish",
+    "n": 8
+   },
+   {
+    "w": "thrills",
+    "n": 7
+   },
+   {
+    "w": "supposing",
+    "n": 7
+   },
+   {
+    "w": "pretence",
+    "n": 7
+   },
+   {
+    "w": "conceit",
+    "n": 7
+   },
+   {
+    "w": "vices",
+    "n": 6
+   },
+   {
+    "w": "perversion",
+    "n": 6
+   },
+   {
+    "w": "indulgence",
+    "n": 6
+   },
+   {
+    "w": "gravitation",
+    "n": 6
+   },
+   {
+    "w": "disobey",
+    "n": 6
+   },
+   {
+    "w": "psychoanalysis",
+    "n": 5
+   },
+   {
+    "w": "propriety",
+    "n": 5
+   },
+   {
+    "w": "perverted",
+    "n": 5
+   },
+   {
+    "w": "obeying",
+    "n": 5
+   },
+   {
+    "w": "enmity",
+    "n": 5
+   },
+   {
+    "w": "creeds",
+    "n": 5
+   },
+   {
+    "w": "cowardice",
+    "n": 5
+   },
+   {
+    "w": "cleverer",
+    "n": 5
+   },
+   {
+    "w": "ceasing",
+    "n": 5
+   },
+   {
+    "w": "wishful",
+    "n": 4
+   },
+   {
+    "w": "truer",
+    "n": 4
+   },
+   {
+    "w": "repressed",
+    "n": 4
+   },
+   {
+    "w": "multiplication",
+    "n": 4
+   }
+  ]
+ },
+ "arc": {
+  "points": [
+   -0.407,
+   -0.358,
+   -0.405,
+   -0.407,
+   -0.44,
+   -0.488,
+   -0.497,
+   -0.443,
+   -0.373,
+   -0.376,
+   -0.448,
+   -0.453,
+   -0.539,
+   -0.605,
+   -0.746,
+   -0.901,
+   -1.132,
+   -1.42,
+   -1.685,
+   -1.896,
+   -2.06,
+   -2.106,
+   -2.104,
+   -1.991,
+   -1.889,
+   -1.736,
+   -1.519,
+   -1.208,
+   -0.88,
+   -0.571,
+   -0.335,
+   -0.139,
+   -0.036,
+   0.084,
+   0.149,
+   0.187,
+   0.088,
+   -0.039,
+   -0.261,
+   -0.476,
+   -0.653,
+   -0.686,
+   -0.684,
+   -0.598,
+   -0.504,
+   -0.408,
+   -0.32,
+   -0.078,
+   0.159,
+   0.356,
+   0.417,
+   0.444,
+   0.458,
+   0.519,
+   0.714,
+   0.904,
+   0.966,
+   1.042,
+   1.111,
+   1.178,
+   1.234,
+   1.307,
+   1.347,
+   1.333,
+   1.365,
+   1.431,
+   1.471,
+   1.539,
+   1.669,
+   1.845,
+   1.924,
+   1.924,
+   1.877,
+   1.737,
+   1.625,
+   1.523,
+   1.363,
+   1.153,
+   0.829,
+   0.567,
+   0.387,
+   0.261,
+   0.245,
+   0.193,
+   0.114,
+   0.081,
+   0.045,
+   0.114,
+   0.173,
+   0.161,
+   0.12,
+   -0.033,
+   -0.189,
+   -0.296,
+   -0.41,
+   -0.508,
+   -0.599,
+   -0.712,
+   -0.791,
+   -0.894
+  ],
+  "chapter_marks": [],
+  "method": "VADER word sentiment on each page's word counts (no text), 100 equal slices, smoothed, z-scored"
+ },
+ "cast": {
+  "nodes": [
+   {
+    "id": "Christianity",
+    "mentions": 110,
+    "first_chapter": 1,
+    "by_chapter": [
+     11,
+     10,
+     14,
+     12,
+     10,
+     3,
+     20,
+     7,
+     7,
+     16
+    ]
+   },
+   {
+    "id": "Dick",
+    "mentions": 20,
+    "first_chapter": 10,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     20
+    ]
+   },
+   {
+    "id": "Library",
+    "mentions": 18,
+    "first_chapter": 10,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     18
+    ]
+   }
+  ],
+  "edges": [],
+  "slices": 10,
+  "method": "The most-named proper nouns in HathiTrust's per-page word counts (can include places). Two are linked when named on the same page 3+ times. Columns are tenths of the book."
+ }
+}

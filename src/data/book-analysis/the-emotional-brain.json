@@ -1,0 +1,696 @@
+{
+ "slug": "the-emotional-brain",
+ "source": {
+  "name": "HathiTrust",
+  "id": "mdp.39015038143783",
+  "title": "The emotional brain : the mysterious underpinnings of emotional life /",
+  "url": "https://babel.hathitrust.org/cgi/pt?id=mdp.39015038143783",
+  "edition": "1996"
+ },
+ "method": "word-counts",
+ "auto": true,
+ "role": "page",
+ "label": null,
+ "words": 119807,
+ "sentences": 7461,
+ "pages": 381,
+ "hours_silent": 8.0,
+ "hours_aloud": 13.3,
+ "difficulty": {
+  "fk_grade": 11.0,
+  "words_per_sentence": 16.1,
+  "median_sentence": null,
+  "long_sentence_share": null,
+  "syllables_per_word": 1.72
+ },
+ "dialogue_share": null,
+ "generated": "2026-12-10",
+ "vocabulary": {
+  "unique_words": 8713,
+  "ttr_1000": 0.407,
+  "rare_share": 0.0526,
+  "distinctive": [
+   {
+    "w": "amygdaloid",
+    "n": 14
+   },
+   {
+    "w": "lesioned",
+    "n": 12
+   },
+   {
+    "w": "introspections",
+    "n": 8
+   },
+   {
+    "w": "perseveration",
+    "n": 11
+   },
+   {
+    "w": "amygdala",
+    "n": 457
+   },
+   {
+    "w": "eyeblink",
+    "n": 8
+   },
+   {
+    "w": "cortico",
+    "n": 9
+   },
+   {
+    "w": "phobics",
+    "n": 8
+   },
+   {
+    "w": "thalamic",
+    "n": 29
+   },
+   {
+    "w": "limbic",
+    "n": 97
+   },
+   {
+    "w": "potentiation",
+    "n": 31
+   },
+   {
+    "w": "thalamus",
+    "n": 76
+   },
+   {
+    "w": "neocortex",
+    "n": 45
+   },
+   {
+    "w": "amnesic",
+    "n": 16
+   },
+   {
+    "w": "hippocampal",
+    "n": 77
+   },
+   {
+    "w": "subcortical",
+    "n": 26
+   },
+   {
+    "w": "behaviorists",
+    "n": 14
+   },
+   {
+    "w": "cingulate",
+    "n": 43
+   },
+   {
+    "w": "hippocampus",
+    "n": 198
+   },
+   {
+    "w": "potentiated",
+    "n": 9
+   },
+   {
+    "w": "forebrain",
+    "n": 22
+   },
+   {
+    "w": "unconditioned",
+    "n": 16
+   },
+   {
+    "w": "prefrontal",
+    "n": 100
+   },
+   {
+    "w": "flashbulb",
+    "n": 10
+   }
+  ],
+  "words_to_know": [
+   {
+    "w": "amygdala",
+    "n": 457
+   },
+   {
+    "w": "hippocampus",
+    "n": 198
+   },
+   {
+    "w": "arousal",
+    "n": 130
+   },
+   {
+    "w": "cortical",
+    "n": 122
+   },
+   {
+    "w": "prefrontal",
+    "n": 100
+   },
+   {
+    "w": "limbic",
+    "n": 97
+   },
+   {
+    "w": "auditory",
+    "n": 92
+   },
+   {
+    "w": "hippocampal",
+    "n": 77
+   },
+   {
+    "w": "thalamus",
+    "n": 76
+   },
+   {
+    "w": "visceral",
+    "n": 64
+   },
+   {
+    "w": "hypothalamus",
+    "n": 59
+   },
+   {
+    "w": "medial",
+    "n": 53
+   },
+   {
+    "w": "autonomic",
+    "n": 53
+   },
+   {
+    "w": "neocortex",
+    "n": 45
+   },
+   {
+    "w": "synaptic",
+    "n": 44
+   },
+   {
+    "w": "cingulate",
+    "n": 43
+   },
+   {
+    "w": "unconsciously",
+    "n": 36
+   },
+   {
+    "w": "neuron",
+    "n": 33
+   },
+   {
+    "w": "glutamate",
+    "n": 32
+   },
+   {
+    "w": "potentiation",
+    "n": 31
+   },
+   {
+    "w": "phobias",
+    "n": 31
+   },
+   {
+    "w": "subliminal",
+    "n": 30
+   },
+   {
+    "w": "sensations",
+    "n": 30
+   },
+   {
+    "w": "elicit",
+    "n": 30
+   },
+   {
+    "w": "elicited",
+    "n": 29
+   },
+   {
+    "w": "adrenal",
+    "n": 28
+   },
+   {
+    "w": "appraisals",
+    "n": 27
+   },
+   {
+    "w": "subcortical",
+    "n": 26
+   },
+   {
+    "w": "buffers",
+    "n": 25
+   },
+   {
+    "w": "plasticity",
+    "n": 23
+   }
+  ]
+ },
+ "arc": {
+  "points": [
+   1.765,
+   1.73,
+   1.692,
+   1.667,
+   1.654,
+   1.613,
+   1.574,
+   1.505,
+   1.428,
+   1.354,
+   1.3,
+   1.266,
+   1.198,
+   1.139,
+   1.093,
+   1.029,
+   0.967,
+   0.936,
+   0.91,
+   0.877,
+   0.821,
+   0.792,
+   0.742,
+   0.703,
+   0.705,
+   0.735,
+   0.682,
+   0.592,
+   0.491,
+   0.394,
+   0.282,
+   0.138,
+   -0.035,
+   -0.222,
+   -0.444,
+   -0.574,
+   -0.667,
+   -0.754,
+   -0.823,
+   -0.837,
+   -0.795,
+   -0.719,
+   -0.673,
+   -0.61,
+   -0.545,
+   -0.454,
+   -0.347,
+   -0.237,
+   -0.187,
+   -0.126,
+   -0.047,
+   0.048,
+   0.162,
+   0.182,
+   0.145,
+   0.091,
+   -0.016,
+   -0.128,
+   -0.309,
+   -0.562,
+   -0.821,
+   -1.102,
+   -1.308,
+   -1.496,
+   -1.634,
+   -1.688,
+   -1.669,
+   -1.543,
+   -1.34,
+   -1.1,
+   -0.825,
+   -0.534,
+   -0.207,
+   0.099,
+   0.369,
+   0.613,
+   0.754,
+   0.851,
+   0.883,
+   0.893,
+   0.879,
+   0.818,
+   0.695,
+   0.541,
+   0.332,
+   0.127,
+   -0.098,
+   -0.256,
+   -0.458,
+   -0.693,
+   -0.922,
+   -1.109,
+   -1.281,
+   -1.443,
+   -1.57,
+   -1.665,
+   -1.759,
+   -1.829,
+   -1.876,
+   -1.92
+  ],
+  "chapter_marks": [],
+  "method": "VADER word sentiment on each page's word counts (no text), 100 equal slices, smoothed, z-scored"
+ },
+ "cast": {
+  "nodes": [
+   {
+    "id": "York",
+    "mentions": 177,
+    "first_chapter": 1,
+    "by_chapter": [
+     3,
+     1,
+     2,
+     2,
+     0,
+     2,
+     0,
+     0,
+     14,
+     153
+    ]
+   },
+   {
+    "id": "LeDoux",
+    "mentions": 73,
+    "first_chapter": 1,
+    "by_chapter": [
+     3,
+     0,
+     1,
+     1,
+     2,
+     0,
+     0,
+     0,
+     38,
+     28
+    ]
+   },
+   {
+    "id": "James",
+    "mentions": 67,
+    "first_chapter": 1,
+    "by_chapter": [
+     1,
+     24,
+     16,
+     4,
+     1,
+     1,
+     0,
+     4,
+     9,
+     7
+    ]
+   },
+   {
+    "id": "Journal",
+    "mentions": 66,
+    "first_chapter": 7,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     1,
+     0,
+     1,
+     64
+    ]
+   },
+   {
+    "id": "University",
+    "mentions": 57,
+    "first_chapter": 1,
+    "by_chapter": [
+     3,
+     1,
+     1,
+     2,
+     2,
+     6,
+     0,
+     0,
+     4,
+     38
+    ]
+   },
+   {
+    "id": "MacLean",
+    "mentions": 57,
+    "first_chapter": 3,
+    "by_chapter": [
+     0,
+     0,
+     38,
+     0,
+     0,
+     3,
+     0,
+     0,
+     11,
+     5
+    ]
+   },
+   {
+    "id": "Cannon",
+    "mentions": 52,
+    "first_chapter": 2,
+    "by_chapter": [
+     0,
+     15,
+     23,
+     0,
+     0,
+     0,
+     0,
+     4,
+     8,
+     2
+    ]
+   },
+   {
+    "id": "Erdelyi",
+    "mentions": 47,
+    "first_chapter": 2,
+    "by_chapter": [
+     0,
+     11,
+     0,
+     0,
+     0,
+     0,
+     1,
+     2,
+     27,
+     6
+    ]
+   },
+   {
+    "id": "Darwin",
+    "mentions": 47,
+    "first_chapter": 2,
+    "by_chapter": [
+     0,
+     1,
+     28,
+     4,
+     4,
+     0,
+     0,
+     0,
+     5,
+     5
+    ]
+   },
+   {
+    "id": "Cambridge",
+    "mentions": 43,
+    "first_chapter": 6,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     3,
+     0,
+     0,
+     1,
+     39
+    ]
+   },
+   {
+    "id": "Blanchard",
+    "mentions": 40,
+    "first_chapter": 4,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     1,
+     1,
+     0,
+     0,
+     0,
+     17,
+     21
+    ]
+   },
+   {
+    "id": "Gazzaniga",
+    "mentions": 39,
+    "first_chapter": 1,
+    "by_chapter": [
+     7,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     14,
+     18
+    ]
+   }
+  ],
+  "edges": [
+   {
+    "a": "University",
+    "b": "York",
+    "w": 31
+   },
+   {
+    "a": "Journal",
+    "b": "York",
+    "w": 31
+   },
+   {
+    "a": "Journal",
+    "b": "University",
+    "w": 24
+   },
+   {
+    "a": "Cambridge",
+    "b": "York",
+    "w": 23
+   },
+   {
+    "a": "Cambridge",
+    "b": "University",
+    "w": 23
+   },
+   {
+    "a": "Cambridge",
+    "b": "Journal",
+    "w": 20
+   },
+   {
+    "a": "LeDoux",
+    "b": "York",
+    "w": 12
+   },
+   {
+    "a": "Cannon",
+    "b": "James",
+    "w": 12
+   },
+   {
+    "a": "Gazzaniga",
+    "b": "York",
+    "w": 10
+   },
+   {
+    "a": "Journal",
+    "b": "LeDoux",
+    "w": 10
+   },
+   {
+    "a": "LeDoux",
+    "b": "University",
+    "w": 8
+   },
+   {
+    "a": "Gazzaniga",
+    "b": "Journal",
+    "w": 8
+   },
+   {
+    "a": "Gazzaniga",
+    "b": "University",
+    "w": 7
+   },
+   {
+    "a": "Cambridge",
+    "b": "Gazzaniga",
+    "w": 6
+   },
+   {
+    "a": "Cambridge",
+    "b": "LeDoux",
+    "w": 5
+   },
+   {
+    "a": "Gazzaniga",
+    "b": "LeDoux",
+    "w": 4
+   },
+   {
+    "a": "Blanchard",
+    "b": "LeDoux",
+    "w": 4
+   },
+   {
+    "a": "Blanchard",
+    "b": "York",
+    "w": 4
+   },
+   {
+    "a": "James",
+    "b": "University",
+    "w": 3
+   },
+   {
+    "a": "Cannon",
+    "b": "LeDoux",
+    "w": 3
+   },
+   {
+    "a": "Darwin",
+    "b": "York",
+    "w": 3
+   },
+   {
+    "a": "Erdelyi",
+    "b": "LeDoux",
+    "w": 3
+   },
+   {
+    "a": "Erdelyi",
+    "b": "Gazzaniga",
+    "w": 3
+   },
+   {
+    "a": "Darwin",
+    "b": "LeDoux",
+    "w": 3
+   },
+   {
+    "a": "Blanchard",
+    "b": "Journal",
+    "w": 3
+   }
+  ],
+  "slices": 10,
+  "method": "The most-named proper nouns in HathiTrust's per-page word counts (can include places). Two are linked when named on the same page 3+ times. Columns are tenths of the book."
+ }
+}

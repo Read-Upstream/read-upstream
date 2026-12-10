@@ -1,0 +1,701 @@
+{
+ "slug": "journey-to-the-end-of-the-night",
+ "source": {
+  "name": "HathiTrust",
+  "id": "mdp.39015004926724",
+  "title": "Journey to the end of the night.",
+  "url": "https://babel.hathitrust.org/cgi/pt?id=mdp.39015004926724",
+  "edition": "1934"
+ },
+ "method": "word-counts",
+ "auto": true,
+ "role": "page",
+ "label": null,
+ "words": 194991,
+ "sentences": 13271,
+ "pages": 513,
+ "hours_silent": 13.0,
+ "hours_aloud": 21.7,
+ "difficulty": {
+  "fk_grade": 6.0,
+  "words_per_sentence": 14.7,
+  "median_sentence": null,
+  "long_sentence_share": null,
+  "syllables_per_word": 1.34
+ },
+ "dialogue_share": null,
+ "generated": "2026-12-10",
+ "vocabulary": {
+  "unique_words": 12574,
+  "ttr_1000": 0.425,
+  "rare_share": 0.0273,
+  "distinctive": [
+   {
+    "w": "obstinately",
+    "n": 9
+   },
+   {
+    "w": "prettily",
+    "n": 9
+   },
+   {
+    "w": "marvellously",
+    "n": 9
+   },
+   {
+    "w": "sods",
+    "n": 9
+   },
+   {
+    "w": "quinine",
+    "n": 13
+   },
+   {
+    "w": "madmen",
+    "n": 16
+   },
+   {
+    "w": "fritters",
+    "n": 10
+   },
+   {
+    "w": "furtive",
+    "n": 9
+   },
+   {
+    "w": "frightful",
+    "n": 19
+   },
+   {
+    "w": "obstinate",
+    "n": 12
+   },
+   {
+    "w": "francs",
+    "n": 64
+   },
+   {
+    "w": "grunting",
+    "n": 10
+   },
+   {
+    "w": "concierge",
+    "n": 24
+   },
+   {
+    "w": "retorted",
+    "n": 8
+   },
+   {
+    "w": "hesitating",
+    "n": 9
+   },
+   {
+    "w": "fleas",
+    "n": 22
+   },
+   {
+    "w": "lunatics",
+    "n": 15
+   },
+   {
+    "w": "lavatory",
+    "n": 12
+   },
+   {
+    "w": "overcoat",
+    "n": 8
+   },
+   {
+    "w": "smelt",
+    "n": 13
+   },
+   {
+    "w": "unhappiness",
+    "n": 18
+   },
+   {
+    "w": "crypt",
+    "n": 15
+   },
+   {
+    "w": "stinking",
+    "n": 13
+   },
+   {
+    "w": "mummies",
+    "n": 8
+   }
+  ],
+  "words_to_know": [
+   {
+    "w": "concierge",
+    "n": 24
+   },
+   {
+    "w": "fleas",
+    "n": 22
+   },
+   {
+    "w": "frightful",
+    "n": 19
+   },
+   {
+    "w": "unhappiness",
+    "n": 18
+   },
+   {
+    "w": "madmen",
+    "n": 16
+   },
+   {
+    "w": "lunatics",
+    "n": 15
+   },
+   {
+    "w": "crypt",
+    "n": 15
+   },
+   {
+    "w": "stinking",
+    "n": 13
+   },
+   {
+    "w": "smelt",
+    "n": 13
+   },
+   {
+    "w": "quinine",
+    "n": 13
+   },
+   {
+    "w": "obstinate",
+    "n": 12
+   },
+   {
+    "w": "lavatory",
+    "n": 12
+   },
+   {
+    "w": "intolerable",
+    "n": 11
+   },
+   {
+    "w": "grunting",
+    "n": 10
+   },
+   {
+    "w": "galley",
+    "n": 10
+   },
+   {
+    "w": "gallant",
+    "n": 10
+   },
+   {
+    "w": "fritters",
+    "n": 10
+   },
+   {
+    "w": "yonder",
+    "n": 9
+   },
+   {
+    "w": "tropics",
+    "n": 9
+   },
+   {
+    "w": "prettily",
+    "n": 9
+   },
+   {
+    "w": "obstinately",
+    "n": 9
+   },
+   {
+    "w": "niggers",
+    "n": 9
+   },
+   {
+    "w": "midwife",
+    "n": 9
+   },
+   {
+    "w": "marvellously",
+    "n": 9
+   },
+   {
+    "w": "hesitating",
+    "n": 9
+   },
+   {
+    "w": "furtive",
+    "n": 9
+   },
+   {
+    "w": "franc",
+    "n": 9
+   },
+   {
+    "w": "feeble",
+    "n": 9
+   },
+   {
+    "w": "confided",
+    "n": 9
+   },
+   {
+    "w": "accordion",
+    "n": 9
+   }
+  ]
+ },
+ "arc": {
+  "points": [
+   -2.397,
+   -2.224,
+   -2.002,
+   -1.869,
+   -1.741,
+   -1.475,
+   -1.041,
+   -0.625,
+   -0.243,
+   0.06,
+   0.347,
+   0.59,
+   0.926,
+   1.228,
+   1.382,
+   1.392,
+   1.393,
+   1.324,
+   1.203,
+   1.042,
+   0.777,
+   0.42,
+   0.081,
+   -0.176,
+   -0.428,
+   -0.7,
+   -0.926,
+   -1.076,
+   -1.155,
+   -1.089,
+   -1.005,
+   -0.933,
+   -0.827,
+   -0.67,
+   -0.433,
+   -0.202,
+   -0.002,
+   0.146,
+   0.174,
+   0.233,
+   0.269,
+   0.205,
+   0.13,
+   -0.033,
+   -0.179,
+   -0.377,
+   -0.53,
+   -0.625,
+   -0.714,
+   -0.737,
+   -0.674,
+   -0.659,
+   -0.59,
+   -0.53,
+   -0.468,
+   -0.486,
+   -0.552,
+   -0.671,
+   -0.835,
+   -1.028,
+   -1.119,
+   -1.211,
+   -1.311,
+   -1.315,
+   -1.237,
+   -1.091,
+   -0.945,
+   -0.776,
+   -0.588,
+   -0.448,
+   -0.274,
+   -0.002,
+   0.267,
+   0.538,
+   0.752,
+   1.003,
+   1.214,
+   1.434,
+   1.604,
+   1.648,
+   1.557,
+   1.427,
+   1.211,
+   1.023,
+   0.863,
+   0.793,
+   0.716,
+   0.667,
+   0.698,
+   0.75,
+   0.76,
+   0.917,
+   1.104,
+   1.25,
+   1.271,
+   1.239,
+   1.249,
+   1.251,
+   1.292,
+   1.419
+  ],
+  "chapter_marks": [],
+  "method": "VADER word sentiment on each page's word counts (no text), 100 equal slices, smoothed, z-scored"
+ },
+ "cast": {
+  "nodes": [
+   {
+    "id": "Robinson",
+    "mentions": 229,
+    "first_chapter": 1,
+    "by_chapter": [
+     10,
+     0,
+     6,
+     24,
+     6,
+     20,
+     44,
+     62,
+     17,
+     40
+    ]
+   },
+   {
+    "id": "Ferdinand",
+    "mentions": 98,
+    "first_chapter": 1,
+    "by_chapter": [
+     1,
+     13,
+     0,
+     0,
+     23,
+     0,
+     0,
+     1,
+     57,
+     3
+    ]
+   },
+   {
+    "id": "Madelon",
+    "mentions": 95,
+    "first_chapter": 1,
+    "by_chapter": [
+     1,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     35,
+     16,
+     43
+    ]
+   },
+   {
+    "id": "Lola",
+    "mentions": 88,
+    "first_chapter": 1,
+    "by_chapter": [
+     24,
+     23,
+     0,
+     3,
+     36,
+     0,
+     2,
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "id": "Henrouille",
+    "mentions": 81,
+    "first_chapter": 5,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     0,
+     15,
+     9,
+     21,
+     24,
+     5,
+     7
+    ]
+   },
+   {
+    "id": "Parapine",
+    "mentions": 81,
+    "first_chapter": 6,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     15,
+     10,
+     1,
+     37,
+     18
+    ]
+   },
+   {
+    "id": "Baryton",
+    "mentions": 78,
+    "first_chapter": 7,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     3,
+     0,
+     69,
+     6
+    ]
+   },
+   {
+    "id": "Paris",
+    "mentions": 49,
+    "first_chapter": 1,
+    "by_chapter": [
+     7,
+     7,
+     3,
+     2,
+     6,
+     5,
+     3,
+     1,
+     9,
+     6
+    ]
+   },
+   {
+    "id": "Alcide",
+    "mentions": 43,
+    "first_chapter": 3,
+    "by_chapter": [
+     0,
+     0,
+     16,
+     25,
+     0,
+     0,
+     0,
+     2,
+     0,
+     0
+    ]
+   },
+   {
+    "id": "Rancy",
+    "mentions": 36,
+    "first_chapter": 5,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     0,
+     9,
+     12,
+     7,
+     6,
+     0,
+     2
+    ]
+   },
+   {
+    "id": "Molly",
+    "mentions": 34,
+    "first_chapter": 5,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     0,
+     26,
+     2,
+     2,
+     4,
+     0,
+     0
+    ]
+   },
+   {
+    "id": "Musyne",
+    "mentions": 34,
+    "first_chapter": 2,
+    "by_chapter": [
+     0,
+     29,
+     0,
+     0,
+     4,
+     0,
+     1,
+     0,
+     0,
+     0
+    ]
+   }
+  ],
+  "edges": [
+   {
+    "a": "Madelon",
+    "b": "Robinson",
+    "w": 30
+   },
+   {
+    "a": "Henrouille",
+    "b": "Robinson",
+    "w": 27
+   },
+   {
+    "a": "Baryton",
+    "b": "Parapine",
+    "w": 18
+   },
+   {
+    "a": "Baryton",
+    "b": "Ferdinand",
+    "w": 13
+   },
+   {
+    "a": "Paris",
+    "b": "Robinson",
+    "w": 12
+   },
+   {
+    "a": "Parapine",
+    "b": "Robinson",
+    "w": 12
+   },
+   {
+    "a": "Ferdinand",
+    "b": "Parapine",
+    "w": 11
+   },
+   {
+    "a": "Ferdinand",
+    "b": "Lola",
+    "w": 10
+   },
+   {
+    "a": "Baryton",
+    "b": "Robinson",
+    "w": 9
+   },
+   {
+    "a": "Lola",
+    "b": "Musyne",
+    "w": 8
+   },
+   {
+    "a": "Henrouille",
+    "b": "Madelon",
+    "w": 8
+   },
+   {
+    "a": "Madelon",
+    "b": "Paris",
+    "w": 8
+   },
+   {
+    "a": "Baryton",
+    "b": "Paris",
+    "w": 6
+   },
+   {
+    "a": "Parapine",
+    "b": "Paris",
+    "w": 6
+   },
+   {
+    "a": "Molly",
+    "b": "Robinson",
+    "w": 5
+   },
+   {
+    "a": "Madelon",
+    "b": "Parapine",
+    "w": 5
+   },
+   {
+    "a": "Lola",
+    "b": "Paris",
+    "w": 4
+   },
+   {
+    "a": "Musyne",
+    "b": "Paris",
+    "w": 4
+   },
+   {
+    "a": "Lola",
+    "b": "Robinson",
+    "w": 4
+   },
+   {
+    "a": "Ferdinand",
+    "b": "Molly",
+    "w": 4
+   },
+   {
+    "a": "Ferdinand",
+    "b": "Robinson",
+    "w": 4
+   },
+   {
+    "a": "Paris",
+    "b": "Rancy",
+    "w": 4
+   },
+   {
+    "a": "Henrouille",
+    "b": "Rancy",
+    "w": 4
+   },
+   {
+    "a": "Rancy",
+    "b": "Robinson",
+    "w": 3
+   },
+   {
+    "a": "Madelon",
+    "b": "Rancy",
+    "w": 3
+   },
+   {
+    "a": "Baryton",
+    "b": "Madelon",
+    "w": 3
+   }
+  ],
+  "slices": 10,
+  "method": "The most-named proper nouns in HathiTrust's per-page word counts (can include places). Two are linked when named on the same page 3+ times. Columns are tenths of the book."
+ }
+}

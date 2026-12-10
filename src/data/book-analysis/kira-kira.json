@@ -1,0 +1,761 @@
+{
+ "slug": "kira-kira",
+ "source": {
+  "name": "HathiTrust",
+  "id": "mdp.49015003322865",
+  "title": "Kira-kira /",
+  "url": "https://babel.hathitrust.org/cgi/pt?id=mdp.49015003322865",
+  "edition": "2006"
+ },
+ "method": "word-counts",
+ "auto": true,
+ "role": "page",
+ "label": null,
+ "words": 49099,
+ "sentences": 4576,
+ "pages": 273,
+ "hours_silent": 3.3,
+ "hours_aloud": 5.5,
+ "difficulty": {
+  "fk_grade": 3.8,
+  "words_per_sentence": 10.7,
+  "median_sentence": null,
+  "long_sentence_share": null,
+  "syllables_per_word": 1.29
+ },
+ "dialogue_share": null,
+ "generated": "2026-12-10",
+ "vocabulary": {
+  "unique_words": 4192,
+  "ttr_1000": 0.379,
+  "rare_share": 0.018,
+  "distinctive": [
+   {
+    "w": "hatchery",
+    "n": 32
+   },
+   {
+    "w": "kira",
+    "n": 54
+   },
+   {
+    "w": "carnations",
+    "n": 11
+   },
+   {
+    "w": "hurried",
+    "n": 12
+   },
+   {
+    "w": "glanced",
+    "n": 11
+   },
+   {
+    "w": "frowned",
+    "n": 12
+   },
+   {
+    "w": "stared",
+    "n": 25
+   },
+   {
+    "w": "leaned",
+    "n": 15
+   },
+   {
+    "w": "pajamas",
+    "n": 11
+   },
+   {
+    "w": "thug",
+    "n": 15
+   },
+   {
+    "w": "hugged",
+    "n": 10
+   },
+   {
+    "w": "tacos",
+    "n": 9
+   },
+   {
+    "w": "bathtub",
+    "n": 9
+   },
+   {
+    "w": "smiled",
+    "n": 23
+   },
+   {
+    "w": "nodded",
+    "n": 8
+   },
+   {
+    "w": "whispered",
+    "n": 8
+   },
+   {
+    "w": "motel",
+    "n": 11
+   },
+   {
+    "w": "poultry",
+    "n": 9
+   },
+   {
+    "w": "moth",
+    "n": 8
+   },
+   {
+    "w": "chickens",
+    "n": 16
+   },
+   {
+    "w": "swamp",
+    "n": 14
+   },
+   {
+    "w": "someday",
+    "n": 22
+   },
+   {
+    "w": "screamed",
+    "n": 10
+   },
+   {
+    "w": "camping",
+    "n": 19
+   }
+  ],
+  "words_to_know": [
+   {
+    "w": "hatchery",
+    "n": 32
+   },
+   {
+    "w": "hurried",
+    "n": 12
+   },
+   {
+    "w": "frowned",
+    "n": 12
+   },
+   {
+    "w": "glanced",
+    "n": 11
+   },
+   {
+    "w": "carnations",
+    "n": 11
+   },
+   {
+    "w": "peeked",
+    "n": 7
+   },
+   {
+    "w": "anemia",
+    "n": 7
+   },
+   {
+    "w": "outhouse",
+    "n": 6
+   },
+   {
+    "w": "hesitated",
+    "n": 6
+   },
+   {
+    "w": "alcove",
+    "n": 6
+   },
+   {
+    "w": "shone",
+    "n": 5
+   },
+   {
+    "w": "sardines",
+    "n": 5
+   },
+   {
+    "w": "knelt",
+    "n": 5
+   },
+   {
+    "w": "groaned",
+    "n": 5
+   },
+   {
+    "w": "glittering",
+    "n": 5
+   },
+   {
+    "w": "doughnuts",
+    "n": 5
+   },
+   {
+    "w": "crayons",
+    "n": 5
+   },
+   {
+    "w": "unionize",
+    "n": 4
+   },
+   {
+    "w": "stroked",
+    "n": 4
+   },
+   {
+    "w": "mansions",
+    "n": 4
+   },
+   {
+    "w": "magnolia",
+    "n": 4
+   },
+   {
+    "w": "lymphoma",
+    "n": 4
+   },
+   {
+    "w": "heathen",
+    "n": 4
+   },
+   {
+    "w": "gossiping",
+    "n": 4
+   },
+   {
+    "w": "doughnut",
+    "n": 4
+   },
+   {
+    "w": "bathhouse",
+    "n": 4
+   },
+   {
+    "w": "unselfish",
+    "n": 3
+   },
+   {
+    "w": "tending",
+    "n": 3
+   },
+   {
+    "w": "streamer",
+    "n": 3
+   },
+   {
+    "w": "stoop",
+    "n": 3
+   }
+  ]
+ },
+ "arc": {
+  "points": [
+   0.065,
+   0.023,
+   -0.022,
+   -0.097,
+   -0.13,
+   -0.149,
+   -0.119,
+   -0.137,
+   -0.138,
+   -0.139,
+   -0.041,
+   0.1,
+   0.313,
+   0.533,
+   0.699,
+   0.852,
+   1.096,
+   1.346,
+   1.524,
+   1.57,
+   1.575,
+   1.562,
+   1.487,
+   1.461,
+   1.366,
+   1.155,
+   0.938,
+   0.788,
+   0.723,
+   0.633,
+   0.435,
+   0.204,
+   -0.142,
+   -0.388,
+   -0.529,
+   -0.685,
+   -0.802,
+   -0.944,
+   -1.04,
+   -0.95,
+   -0.749,
+   -0.519,
+   -0.316,
+   -0.096,
+   0.177,
+   0.368,
+   0.546,
+   0.696,
+   0.705,
+   0.682,
+   0.665,
+   0.635,
+   0.428,
+   0.173,
+   0.007,
+   -0.127,
+   -0.236,
+   -0.309,
+   -0.421,
+   -0.424,
+   -0.522,
+   -0.484,
+   -0.448,
+   -0.5,
+   -0.569,
+   -0.58,
+   -0.594,
+   -0.636,
+   -0.757,
+   -0.833,
+   -0.916,
+   -0.992,
+   -1.047,
+   -1.091,
+   -1.282,
+   -1.532,
+   -1.656,
+   -1.824,
+   -1.84,
+   -1.825,
+   -1.846,
+   -1.848,
+   -1.853,
+   -1.75,
+   -1.447,
+   -1.186,
+   -0.761,
+   -0.481,
+   -0.166,
+   0.261,
+   0.664,
+   1.015,
+   1.376,
+   1.601,
+   1.735,
+   1.706,
+   1.8,
+   1.822,
+   1.74,
+   1.668
+  ],
+  "chapter_marks": [],
+  "method": "VADER word sentiment on each page's word counts (no text), 100 equal slices, smoothed, z-scored"
+ },
+ "cast": {
+  "nodes": [
+   {
+    "id": "Lynn",
+    "mentions": 447,
+    "first_chapter": 1,
+    "by_chapter": [
+     62,
+     54,
+     64,
+     24,
+     36,
+     44,
+     40,
+     42,
+     38,
+     43
+    ]
+   },
+   {
+    "id": "Katie",
+    "mentions": 83,
+    "first_chapter": 1,
+    "by_chapter": [
+     12,
+     6,
+     3,
+     5,
+     8,
+     2,
+     3,
+     6,
+     2,
+     36
+    ]
+   },
+   {
+    "id": "Sam",
+    "mentions": 73,
+    "first_chapter": 3,
+    "by_chapter": [
+     0,
+     0,
+     6,
+     20,
+     12,
+     31,
+     1,
+     2,
+     1,
+     0
+    ]
+   },
+   {
+    "id": "Sammy",
+    "mentions": 72,
+    "first_chapter": 3,
+    "by_chapter": [
+     0,
+     0,
+     11,
+     5,
+     11,
+     9,
+     19,
+     8,
+     6,
+     3
+    ]
+   },
+   {
+    "id": "Amber",
+    "mentions": 62,
+    "first_chapter": 3,
+    "by_chapter": [
+     0,
+     0,
+     32,
+     11,
+     11,
+     2,
+     0,
+     1,
+     0,
+     5
+    ]
+   },
+   {
+    "id": "Katsuhisa",
+    "mentions": 51,
+    "first_chapter": 1,
+    "by_chapter": [
+     23,
+     7,
+     4,
+     1,
+     6,
+     1,
+     0,
+     3,
+     3,
+     3
+    ]
+   },
+   {
+    "id": "Lyndon",
+    "mentions": 41,
+    "first_chapter": 4,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     5,
+     1,
+     7,
+     2,
+     6,
+     17,
+     3
+    ]
+   },
+   {
+    "id": "Georgia",
+    "mentions": 40,
+    "first_chapter": 1,
+    "by_chapter": [
+     10,
+     5,
+     0,
+     6,
+     1,
+     3,
+     5,
+     3,
+     0,
+     7
+    ]
+   },
+   {
+    "id": "Lynnie",
+    "mentions": 34,
+    "first_chapter": 1,
+    "by_chapter": [
+     4,
+     0,
+     6,
+     2,
+     2,
+     3,
+     6,
+     3,
+     6,
+     2
+    ]
+   },
+   {
+    "id": "Sumiko",
+    "mentions": 33,
+    "first_chapter": 10,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     33
+    ]
+   },
+   {
+    "id": "Bera",
+    "mentions": 32,
+    "first_chapter": 1,
+    "by_chapter": [
+     12,
+     10,
+     10,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "id": "David",
+    "mentions": 27,
+    "first_chapter": 2,
+    "by_chapter": [
+     0,
+     2,
+     10,
+     0,
+     8,
+     0,
+     0,
+     7,
+     0,
+     0
+    ]
+   }
+  ],
+  "edges": [
+   {
+    "a": "Lynn",
+    "b": "Sammy",
+    "w": 35
+   },
+   {
+    "a": "Lynn",
+    "b": "Sam",
+    "w": 30
+   },
+   {
+    "a": "Amber",
+    "b": "Lynn",
+    "w": 29
+   },
+   {
+    "a": "Katsuhisa",
+    "b": "Lynn",
+    "w": 27
+   },
+   {
+    "a": "Katie",
+    "b": "Lynn",
+    "w": 25
+   },
+   {
+    "a": "Lynn",
+    "b": "Lynnie",
+    "w": 24
+   },
+   {
+    "a": "Georgia",
+    "b": "Lynn",
+    "w": 20
+   },
+   {
+    "a": "Lynnie",
+    "b": "Sammy",
+    "w": 13
+   },
+   {
+    "a": "Katie",
+    "b": "Sammy",
+    "w": 12
+   },
+   {
+    "a": "Bera",
+    "b": "Lynn",
+    "w": 10
+   },
+   {
+    "a": "Katsuhisa",
+    "b": "Sammy",
+    "w": 9
+   },
+   {
+    "a": "Sam",
+    "b": "Sammy",
+    "w": 9
+   },
+   {
+    "a": "Georgia",
+    "b": "Sammy",
+    "w": 9
+   },
+   {
+    "a": "Georgia",
+    "b": "Katsuhisa",
+    "w": 8
+   },
+   {
+    "a": "Amber",
+    "b": "Sammy",
+    "w": 8
+   },
+   {
+    "a": "David",
+    "b": "Katsuhisa",
+    "w": 7
+   },
+   {
+    "a": "Bera",
+    "b": "Katsuhisa",
+    "w": 6
+   },
+   {
+    "a": "Amber",
+    "b": "Katie",
+    "w": 6
+   },
+   {
+    "a": "Amber",
+    "b": "Sam",
+    "w": 6
+   },
+   {
+    "a": "Lyndon",
+    "b": "Sammy",
+    "w": 6
+   },
+   {
+    "a": "Lyndon",
+    "b": "Lynn",
+    "w": 6
+   },
+   {
+    "a": "Katie",
+    "b": "Katsuhisa",
+    "w": 5
+   },
+   {
+    "a": "Amber",
+    "b": "Katsuhisa",
+    "w": 5
+   },
+   {
+    "a": "David",
+    "b": "Sammy",
+    "w": 5
+   },
+   {
+    "a": "Katie",
+    "b": "Sam",
+    "w": 5
+   },
+   {
+    "a": "Georgia",
+    "b": "Katie",
+    "w": 5
+   },
+   {
+    "a": "Katsuhisa",
+    "b": "Lynnie",
+    "w": 4
+   },
+   {
+    "a": "Amber",
+    "b": "Lynnie",
+    "w": 4
+   },
+   {
+    "a": "Amber",
+    "b": "David",
+    "w": 4
+   },
+   {
+    "a": "Georgia",
+    "b": "Lyndon",
+    "w": 4
+   },
+   {
+    "a": "Katie",
+    "b": "Lynnie",
+    "w": 3
+   },
+   {
+    "a": "David",
+    "b": "Lynn",
+    "w": 3
+   },
+   {
+    "a": "Amber",
+    "b": "Bera",
+    "w": 3
+   },
+   {
+    "a": "Katsuhisa",
+    "b": "Sam",
+    "w": 3
+   },
+   {
+    "a": "Lyndon",
+    "b": "Sam",
+    "w": 3
+   },
+   {
+    "a": "David",
+    "b": "Sam",
+    "w": 3
+   },
+   {
+    "a": "Georgia",
+    "b": "Lynnie",
+    "w": 3
+   },
+   {
+    "a": "Katie",
+    "b": "Lyndon",
+    "w": 3
+   }
+  ],
+  "slices": 10,
+  "method": "The most-named proper nouns in HathiTrust's per-page word counts (can include places). Two are linked when named on the same page 3+ times. Columns are tenths of the book."
+ }
+}

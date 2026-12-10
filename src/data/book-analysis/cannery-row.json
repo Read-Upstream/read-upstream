@@ -1,0 +1,816 @@
+{
+ "slug": "cannery-row",
+ "source": {
+  "name": "HathiTrust",
+  "id": "mdp.39015002347311",
+  "title": "Cannery row /",
+  "url": "https://babel.hathitrust.org/cgi/pt?id=mdp.39015002347311",
+  "edition": "1945"
+ },
+ "method": "word-counts",
+ "auto": true,
+ "role": "page",
+ "label": null,
+ "words": 50761,
+ "sentences": 4108,
+ "pages": 208,
+ "hours_silent": 3.4,
+ "hours_aloud": 5.6,
+ "difficulty": {
+  "fk_grade": 4.4,
+  "words_per_sentence": 12.4,
+  "median_sentence": null,
+  "long_sentence_share": null,
+  "syllables_per_word": 1.28
+ },
+ "dialogue_share": null,
+ "generated": "2026-12-10",
+ "vocabulary": {
+  "unique_words": 5743,
+  "ttr_1000": 0.412,
+  "rare_share": 0.0289,
+  "distinctive": [
+   {
+    "w": "canneries",
+    "n": 12
+   },
+   {
+    "w": "octopi",
+    "n": 9
+   },
+   {
+    "w": "phonograph",
+    "n": 15
+   },
+   {
+    "w": "frogs",
+    "n": 83
+   },
+   {
+    "w": "starfish",
+    "n": 20
+   },
+   {
+    "w": "gopher",
+    "n": 10
+   },
+   {
+    "w": "crept",
+    "n": 13
+   },
+   {
+    "w": "whiskey",
+    "n": 42
+   },
+   {
+    "w": "bouncer",
+    "n": 9
+   },
+   {
+    "w": "crawled",
+    "n": 8
+   },
+   {
+    "w": "weeds",
+    "n": 13
+   },
+   {
+    "w": "nodded",
+    "n": 10
+   },
+   {
+    "w": "skater",
+    "n": 8
+   },
+   {
+    "w": "smiled",
+    "n": 26
+   },
+   {
+    "w": "boiler",
+    "n": 17
+   },
+   {
+    "w": "piled",
+    "n": 8
+   },
+   {
+    "w": "curtains",
+    "n": 14
+   },
+   {
+    "w": "pint",
+    "n": 12
+   },
+   {
+    "w": "stove",
+    "n": 13
+   },
+   {
+    "w": "tide",
+    "n": 28
+   },
+   {
+    "w": "gallon",
+    "n": 14
+   },
+   {
+    "w": "poured",
+    "n": 16
+   },
+   {
+    "w": "vacant",
+    "n": 14
+   },
+   {
+    "w": "outraged",
+    "n": 8
+   }
+  ],
+  "words_to_know": [
+   {
+    "w": "starfish",
+    "n": 20
+   },
+   {
+    "w": "phonograph",
+    "n": 15
+   },
+   {
+    "w": "crept",
+    "n": 13
+   },
+   {
+    "w": "gopher",
+    "n": 10
+   },
+   {
+    "w": "bouncer",
+    "n": 9
+   },
+   {
+    "w": "crawled",
+    "n": 8
+   },
+   {
+    "w": "quilt",
+    "n": 7
+   },
+   {
+    "w": "quarts",
+    "n": 7
+   },
+   {
+    "w": "leaped",
+    "n": 7
+   },
+   {
+    "w": "delicately",
+    "n": 7
+   },
+   {
+    "w": "cypress",
+    "n": 7
+   },
+   {
+    "w": "carburetor",
+    "n": 7
+   },
+   {
+    "w": "watchman",
+    "n": 6
+   },
+   {
+    "w": "strolled",
+    "n": 6
+   },
+   {
+    "w": "straightened",
+    "n": 6
+   },
+   {
+    "w": "sardine",
+    "n": 6
+   },
+   {
+    "w": "quart",
+    "n": 6
+   },
+   {
+    "w": "gulch",
+    "n": 6
+   },
+   {
+    "w": "firecrackers",
+    "n": 6
+   },
+   {
+    "w": "bunting",
+    "n": 6
+   },
+   {
+    "w": "bookcases",
+    "n": 6
+   },
+   {
+    "w": "wearily",
+    "n": 5
+   },
+   {
+    "w": "snort",
+    "n": 5
+   },
+   {
+    "w": "rattlesnakes",
+    "n": 5
+   },
+   {
+    "w": "pints",
+    "n": 5
+   },
+   {
+    "w": "mallow",
+    "n": 5
+   },
+   {
+    "w": "lighted",
+    "n": 5
+   },
+   {
+    "w": "gunny",
+    "n": 5
+   },
+   {
+    "w": "glanced",
+    "n": 5
+   },
+   {
+    "w": "footstool",
+    "n": 5
+   }
+  ]
+ },
+ "arc": {
+  "points": [
+   -0.719,
+   -0.67,
+   -0.69,
+   -0.718,
+   -0.744,
+   -0.849,
+   -0.939,
+   -1.049,
+   -1.078,
+   -1.074,
+   -1.135,
+   -1.126,
+   -1.081,
+   -0.997,
+   -0.834,
+   -0.573,
+   -0.328,
+   -0.117,
+   0.134,
+   0.321,
+   0.573,
+   0.753,
+   0.874,
+   0.937,
+   0.934,
+   0.882,
+   0.862,
+   0.778,
+   0.838,
+   0.699,
+   0.586,
+   0.467,
+   0.324,
+   0.129,
+   0.089,
+   0.024,
+   -0.081,
+   -0.268,
+   -0.42,
+   -0.523,
+   -0.579,
+   -0.648,
+   -0.647,
+   -0.759,
+   -0.885,
+   -0.925,
+   -1.047,
+   -0.97,
+   -0.924,
+   -0.924,
+   -0.8,
+   -0.704,
+   -0.545,
+   -0.378,
+   -0.209,
+   0.07,
+   0.093,
+   0.008,
+   -0.005,
+   -0.118,
+   -0.238,
+   -0.429,
+   -0.714,
+   -1.058,
+   -1.422,
+   -1.617,
+   -1.623,
+   -1.675,
+   -1.686,
+   -1.586,
+   -1.442,
+   -1.176,
+   -0.83,
+   -0.503,
+   -0.148,
+   0.141,
+   0.42,
+   0.724,
+   0.821,
+   0.949,
+   1.086,
+   1.118,
+   1.191,
+   1.147,
+   1.154,
+   1.23,
+   1.24,
+   1.384,
+   1.481,
+   1.518,
+   1.604,
+   1.64,
+   1.752,
+   1.792,
+   1.756,
+   1.768,
+   1.748,
+   1.728,
+   1.729,
+   1.73
+  ],
+  "chapter_marks": [],
+  "method": "VADER word sentiment on each page's word counts (no text), 100 equal slices, smoothed, z-scored"
+ },
+ "cast": {
+  "nodes": [
+   {
+    "id": "Doc",
+    "mentions": 349,
+    "first_chapter": 1,
+    "by_chapter": [
+     3,
+     39,
+     71,
+     10,
+     12,
+     53,
+     45,
+     32,
+     52,
+     32
+    ]
+   },
+   {
+    "id": "Mack",
+    "mentions": 317,
+    "first_chapter": 1,
+    "by_chapter": [
+     27,
+     11,
+     55,
+     32,
+     45,
+     18,
+     43,
+     34,
+     33,
+     19
+    ]
+   },
+   {
+    "id": "Lee",
+    "mentions": 138,
+    "first_chapter": 1,
+    "by_chapter": [
+     54,
+     3,
+     20,
+     5,
+     3,
+     22,
+     16,
+     6,
+     3,
+     6
+    ]
+   },
+   {
+    "id": "Hazel",
+    "mentions": 92,
+    "first_chapter": 1,
+    "by_chapter": [
+     2,
+     41,
+     9,
+     6,
+     5,
+     1,
+     3,
+     5,
+     15,
+     5
+    ]
+   },
+   {
+    "id": "Chong",
+    "mentions": 75,
+    "first_chapter": 1,
+    "by_chapter": [
+     30,
+     4,
+     11,
+     5,
+     3,
+     3,
+     9,
+     5,
+     2,
+     3
+    ]
+   },
+   {
+    "id": "Dora",
+    "mentions": 63,
+    "first_chapter": 1,
+    "by_chapter": [
+     20,
+     2,
+     0,
+     0,
+     10,
+     1,
+     0,
+     9,
+     3,
+     18
+    ]
+   },
+   {
+    "id": "Eddie",
+    "mentions": 59,
+    "first_chapter": 1,
+    "by_chapter": [
+     3,
+     12,
+     9,
+     16,
+     2,
+     1,
+     7,
+     1,
+     3,
+     5
+    ]
+   },
+   {
+    "id": "Gay",
+    "mentions": 57,
+    "first_chapter": 2,
+    "by_chapter": [
+     0,
+     4,
+     10,
+     37,
+     0,
+     0,
+     0,
+     0,
+     5,
+     1
+    ]
+   },
+   {
+    "id": "Palace",
+    "mentions": 50,
+    "first_chapter": 1,
+    "by_chapter": [
+     6,
+     11,
+     4,
+     1,
+     2,
+     4,
+     2,
+     7,
+     8,
+     5
+    ]
+   },
+   {
+    "id": "Frankie",
+    "mentions": 46,
+    "first_chapter": 3,
+    "by_chapter": [
+     0,
+     0,
+     30,
+     0,
+     0,
+     0,
+     0,
+     0,
+     16,
+     0
+    ]
+   },
+   {
+    "id": "Henri",
+    "mentions": 40,
+    "first_chapter": 1,
+    "by_chapter": [
+     1,
+     4,
+     0,
+     0,
+     1,
+     6,
+     20,
+     5,
+     2,
+     1
+    ]
+   },
+   {
+    "id": "Hughie",
+    "mentions": 37,
+    "first_chapter": 1,
+    "by_chapter": [
+     2,
+     4,
+     8,
+     2,
+     2,
+     0,
+     7,
+     3,
+     7,
+     2
+    ]
+   }
+  ],
+  "edges": [
+   {
+    "a": "Doc",
+    "b": "Mack",
+    "w": 62
+   },
+   {
+    "a": "Chong",
+    "b": "Lee",
+    "w": 42
+   },
+   {
+    "a": "Mack",
+    "b": "Palace",
+    "w": 32
+   },
+   {
+    "a": "Hazel",
+    "b": "Mack",
+    "w": 30
+   },
+   {
+    "a": "Lee",
+    "b": "Mack",
+    "w": 29
+   },
+   {
+    "a": "Eddie",
+    "b": "Mack",
+    "w": 28
+   },
+   {
+    "a": "Doc",
+    "b": "Lee",
+    "w": 26
+   },
+   {
+    "a": "Chong",
+    "b": "Mack",
+    "w": 25
+   },
+   {
+    "a": "Doc",
+    "b": "Palace",
+    "w": 24
+   },
+   {
+    "a": "Chong",
+    "b": "Doc",
+    "w": 23
+   },
+   {
+    "a": "Hughie",
+    "b": "Mack",
+    "w": 23
+   },
+   {
+    "a": "Doc",
+    "b": "Hazel",
+    "w": 22
+   },
+   {
+    "a": "Gay",
+    "b": "Mack",
+    "w": 16
+   },
+   {
+    "a": "Doc",
+    "b": "Eddie",
+    "w": 16
+   },
+   {
+    "a": "Doc",
+    "b": "Dora",
+    "w": 15
+   },
+   {
+    "a": "Doc",
+    "b": "Hughie",
+    "w": 15
+   },
+   {
+    "a": "Eddie",
+    "b": "Hazel",
+    "w": 13
+   },
+   {
+    "a": "Hazel",
+    "b": "Palace",
+    "w": 12
+   },
+   {
+    "a": "Doc",
+    "b": "Gay",
+    "w": 12
+   },
+   {
+    "a": "Hazel",
+    "b": "Hughie",
+    "w": 11
+   },
+   {
+    "a": "Dora",
+    "b": "Mack",
+    "w": 11
+   },
+   {
+    "a": "Doc",
+    "b": "Henri",
+    "w": 10
+   },
+   {
+    "a": "Dora",
+    "b": "Lee",
+    "w": 9
+   },
+   {
+    "a": "Chong",
+    "b": "Dora",
+    "w": 9
+   },
+   {
+    "a": "Lee",
+    "b": "Palace",
+    "w": 9
+   },
+   {
+    "a": "Eddie",
+    "b": "Hughie",
+    "w": 9
+   },
+   {
+    "a": "Eddie",
+    "b": "Palace",
+    "w": 9
+   },
+   {
+    "a": "Chong",
+    "b": "Palace",
+    "w": 8
+   },
+   {
+    "a": "Eddie",
+    "b": "Lee",
+    "w": 8
+   },
+   {
+    "a": "Hughie",
+    "b": "Lee",
+    "w": 8
+   },
+   {
+    "a": "Hughie",
+    "b": "Palace",
+    "w": 8
+   },
+   {
+    "a": "Gay",
+    "b": "Lee",
+    "w": 8
+   },
+   {
+    "a": "Chong",
+    "b": "Gay",
+    "w": 8
+   },
+   {
+    "a": "Doc",
+    "b": "Frankie",
+    "w": 8
+   },
+   {
+    "a": "Hazel",
+    "b": "Lee",
+    "w": 7
+   },
+   {
+    "a": "Chong",
+    "b": "Hughie",
+    "w": 7
+   },
+   {
+    "a": "Eddie",
+    "b": "Gay",
+    "w": 7
+   },
+   {
+    "a": "Chong",
+    "b": "Hazel",
+    "w": 6
+   },
+   {
+    "a": "Chong",
+    "b": "Eddie",
+    "w": 6
+   },
+   {
+    "a": "Gay",
+    "b": "Palace",
+    "w": 6
+   },
+   {
+    "a": "Henri",
+    "b": "Lee",
+    "w": 5
+   },
+   {
+    "a": "Chong",
+    "b": "Henri",
+    "w": 5
+   },
+   {
+    "a": "Dora",
+    "b": "Palace",
+    "w": 5
+   },
+   {
+    "a": "Gay",
+    "b": "Hazel",
+    "w": 5
+   },
+   {
+    "a": "Henri",
+    "b": "Mack",
+    "w": 4
+   },
+   {
+    "a": "Dora",
+    "b": "Hazel",
+    "w": 4
+   },
+   {
+    "a": "Dora",
+    "b": "Eddie",
+    "w": 4
+   },
+   {
+    "a": "Dora",
+    "b": "Henri",
+    "w": 3
+   },
+   {
+    "a": "Hazel",
+    "b": "Henri",
+    "w": 3
+   }
+  ],
+  "slices": 10,
+  "method": "The most-named proper nouns in HathiTrust's per-page word counts (can include places). Two are linked when named on the same page 3+ times. Columns are tenths of the book."
+ }
+}

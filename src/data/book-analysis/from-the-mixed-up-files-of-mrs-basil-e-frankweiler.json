@@ -1,0 +1,806 @@
+{
+ "slug": "from-the-mixed-up-files-of-mrs-basil-e-frankweiler",
+ "source": {
+  "name": "HathiTrust",
+  "id": "mdp.39076002295025",
+  "title": "From the mixed-up files of Mrs. Basil E. Frankweiler /",
+  "url": "https://babel.hathitrust.org/cgi/pt?id=mdp.39076002295025",
+  "edition": "1967"
+ },
+ "method": "word-counts",
+ "auto": true,
+ "role": "page",
+ "label": null,
+ "words": 31977,
+ "sentences": 3244,
+ "pages": 174,
+ "hours_silent": 2.1,
+ "hours_aloud": 3.6,
+ "difficulty": {
+  "fk_grade": 4.1,
+  "words_per_sentence": 9.9,
+  "median_sentence": null,
+  "long_sentence_share": null,
+  "syllables_per_word": 1.34
+ },
+ "dialogue_share": null,
+ "generated": "2026-12-10",
+ "vocabulary": {
+  "unique_words": 3720,
+  "ttr_1000": 0.399,
+  "rare_share": 0.0146,
+  "distinctive": [
+   {
+    "w": "statue",
+    "n": 75
+   },
+   {
+    "w": "sighed",
+    "n": 8
+   },
+   {
+    "w": "whispered",
+    "n": 15
+   },
+   {
+    "w": "fingerprints",
+    "n": 10
+   },
+   {
+    "w": "pajamas",
+    "n": 9
+   },
+   {
+    "w": "nodded",
+    "n": 9
+   },
+   {
+    "w": "velvet",
+    "n": 16
+   },
+   {
+    "w": "answered",
+    "n": 48
+   },
+   {
+    "w": "museum",
+    "n": 117
+   },
+   {
+    "w": "smiled",
+    "n": 13
+   },
+   {
+    "w": "cents",
+    "n": 34
+   },
+   {
+    "w": "violin",
+    "n": 8
+   },
+   {
+    "w": "marble",
+    "n": 13
+   },
+   {
+    "w": "sketch",
+    "n": 14
+   },
+   {
+    "w": "fountain",
+    "n": 9
+   },
+   {
+    "w": "crushed",
+    "n": 10
+   },
+   {
+    "w": "fare",
+    "n": 8
+   },
+   {
+    "w": "waited",
+    "n": 16
+   },
+   {
+    "w": "clue",
+    "n": 13
+   },
+   {
+    "w": "taxi",
+    "n": 11
+   },
+   {
+    "w": "quietly",
+    "n": 9
+   },
+   {
+    "w": "booth",
+    "n": 8
+   },
+   {
+    "w": "goodness",
+    "n": 8
+   },
+   {
+    "w": "hiding",
+    "n": 12
+   }
+  ],
+  "words_to_know": [
+   {
+    "w": "sighed",
+    "n": 8
+   },
+   {
+    "w": "typewriter",
+    "n": 5
+   },
+   {
+    "w": "mummies",
+    "n": 5
+   },
+   {
+    "w": "inconspicuous",
+    "n": 5
+   },
+   {
+    "w": "hurried",
+    "n": 5
+   },
+   {
+    "w": "hunch",
+    "n": 5
+   },
+   {
+    "w": "glanced",
+    "n": 5
+   },
+   {
+    "w": "exclaimed",
+    "n": 5
+   },
+   {
+    "w": "watchman",
+    "n": 4
+   },
+   {
+    "w": "sundaes",
+    "n": 4
+   },
+   {
+    "w": "stairway",
+    "n": 4
+   },
+   {
+    "w": "sarcophagus",
+    "n": 4
+   },
+   {
+    "w": "nickels",
+    "n": 4
+   },
+   {
+    "w": "laundromat",
+    "n": 4
+   },
+   {
+    "w": "homesick",
+    "n": 4
+   },
+   {
+    "w": "drape",
+    "n": 4
+   },
+   {
+    "w": "chauffeur",
+    "n": 4
+   },
+   {
+    "w": "casserole",
+    "n": 4
+   },
+   {
+    "w": "vases",
+    "n": 3
+   },
+   {
+    "w": "transistor",
+    "n": 3
+   },
+   {
+    "w": "squinted",
+    "n": 3
+   },
+   {
+    "w": "sobbed",
+    "n": 3
+   },
+   {
+    "w": "shuffling",
+    "n": 3
+   },
+   {
+    "w": "sculptured",
+    "n": 3
+   },
+   {
+    "w": "puzzled",
+    "n": 3
+   },
+   {
+    "w": "napkin",
+    "n": 3
+   },
+   {
+    "w": "muttered",
+    "n": 3
+   },
+   {
+    "w": "jostling",
+    "n": 3
+   },
+   {
+    "w": "hitchhike",
+    "n": 3
+   },
+   {
+    "w": "gasped",
+    "n": 3
+   }
+  ]
+ },
+ "arc": {
+  "points": [
+   -0.493,
+   -0.514,
+   -0.546,
+   -0.606,
+   -0.627,
+   -0.844,
+   -1.014,
+   -0.905,
+   -0.898,
+   -1.066,
+   -1.237,
+   -1.4,
+   -1.501,
+   -1.641,
+   -1.591,
+   -1.504,
+   -1.577,
+   -1.542,
+   -1.268,
+   -1.067,
+   -0.841,
+   -0.609,
+   -0.31,
+   -0.224,
+   -0.143,
+   0.05,
+   0.168,
+   0.237,
+   0.449,
+   0.714,
+   0.98,
+   1.195,
+   1.556,
+   1.925,
+   2.101,
+   2.397,
+   2.469,
+   2.46,
+   2.255,
+   1.974,
+   1.675,
+   1.219,
+   0.722,
+   0.416,
+   -0.093,
+   -0.403,
+   -0.752,
+   -0.895,
+   -1.103,
+   -1.319,
+   -1.314,
+   -1.244,
+   -1.253,
+   -1.034,
+   -0.835,
+   -0.541,
+   -0.349,
+   0.076,
+   0.504,
+   0.738,
+   0.941,
+   1.166,
+   1.22,
+   1.193,
+   1.168,
+   1.174,
+   1.016,
+   0.915,
+   0.967,
+   0.928,
+   0.71,
+   0.487,
+   0.506,
+   0.389,
+   0.239,
+   0.143,
+   0.026,
+   -0.136,
+   -0.215,
+   -0.132,
+   -0.018,
+   -0.258,
+   -0.3,
+   -0.228,
+   -0.123,
+   -0.095,
+   -0.218,
+   -0.326,
+   -0.429,
+   -0.409,
+   -0.15,
+   -0.014,
+   -0.046,
+   -0.233,
+   -0.337,
+   -0.199,
+   -0.121,
+   -0.04,
+   -0.081,
+   -0.253
+  ],
+  "chapter_marks": [],
+  "method": "VADER word sentiment on each page's word counts (no text), 100 equal slices, smoothed, z-scored"
+ },
+ "cast": {
+  "nodes": [
+   {
+    "id": "Claudia",
+    "mentions": 433,
+    "first_chapter": 1,
+    "by_chapter": [
+     43,
+     44,
+     47,
+     36,
+     46,
+     49,
+     47,
+     49,
+     46,
+     26
+    ]
+   },
+   {
+    "id": "Jamie",
+    "mentions": 403,
+    "first_chapter": 1,
+    "by_chapter": [
+     37,
+     38,
+     43,
+     39,
+     43,
+     48,
+     43,
+     41,
+     45,
+     26
+    ]
+   },
+   {
+    "id": "Michelangelo",
+    "mentions": 51,
+    "first_chapter": 4,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     10,
+     11,
+     7,
+     1,
+     11,
+     9,
+     2
+    ]
+   },
+   {
+    "id": "Claude",
+    "mentions": 37,
+    "first_chapter": 1,
+    "by_chapter": [
+     6,
+     3,
+     2,
+     0,
+     0,
+     4,
+     3,
+     6,
+     9,
+     4
+    ]
+   },
+   {
+    "id": "York",
+    "mentions": 29,
+    "first_chapter": 1,
+    "by_chapter": [
+     8,
+     4,
+     0,
+     11,
+     0,
+     1,
+     0,
+     2,
+     0,
+     3
+    ]
+   },
+   {
+    "id": "Saxonberg",
+    "mentions": 28,
+    "first_chapter": 1,
+    "by_chapter": [
+     5,
+     1,
+     2,
+     3,
+     2,
+     1,
+     3,
+     4,
+     1,
+     6
+    ]
+   },
+   {
+    "id": "Frankweiler",
+    "mentions": 26,
+    "first_chapter": 1,
+    "by_chapter": [
+     2,
+     0,
+     0,
+     5,
+     0,
+     2,
+     0,
+     8,
+     2,
+     7
+    ]
+   },
+   {
+    "id": "Renaissance",
+    "mentions": 24,
+    "first_chapter": 3,
+    "by_chapter": [
+     0,
+     0,
+     4,
+     9,
+     1,
+     4,
+     0,
+     5,
+     1,
+     0
+    ]
+   },
+   {
+    "id": "Metropolitan",
+    "mentions": 21,
+    "first_chapter": 1,
+    "by_chapter": [
+     2,
+     6,
+     3,
+     1,
+     1,
+     1,
+     0,
+     2,
+     2,
+     3
+    ]
+   },
+   {
+    "id": "James",
+    "mentions": 21,
+    "first_chapter": 1,
+    "by_chapter": [
+     1,
+     3,
+     2,
+     0,
+     4,
+     5,
+     0,
+     4,
+     2,
+     0
+    ]
+   },
+   {
+    "id": "Kincaid",
+    "mentions": 19,
+    "first_chapter": 1,
+    "by_chapter": [
+     3,
+     2,
+     1,
+     1,
+     0,
+     1,
+     2,
+     6,
+     0,
+     3
+    ]
+   },
+   {
+    "id": "Greenwich",
+    "mentions": 16,
+    "first_chapter": 1,
+    "by_chapter": [
+     1,
+     1,
+     0,
+     2,
+     0,
+     0,
+     3,
+     5,
+     2,
+     2
+    ]
+   }
+  ],
+  "edges": [
+   {
+    "a": "Claudia",
+    "b": "Jamie",
+    "w": 129
+   },
+   {
+    "a": "Claude",
+    "b": "Jamie",
+    "w": 27
+   },
+   {
+    "a": "Claudia",
+    "b": "Michelangelo",
+    "w": 27
+   },
+   {
+    "a": "Jamie",
+    "b": "Michelangelo",
+    "w": 26
+   },
+   {
+    "a": "Claude",
+    "b": "Claudia",
+    "w": 25
+   },
+   {
+    "a": "Claudia",
+    "b": "Saxonberg",
+    "w": 21
+   },
+   {
+    "a": "Jamie",
+    "b": "Saxonberg",
+    "w": 21
+   },
+   {
+    "a": "Claudia",
+    "b": "James",
+    "w": 19
+   },
+   {
+    "a": "James",
+    "b": "Jamie",
+    "w": 18
+   },
+   {
+    "a": "Claudia",
+    "b": "Kincaid",
+    "w": 17
+   },
+   {
+    "a": "Jamie",
+    "b": "Kincaid",
+    "w": 17
+   },
+   {
+    "a": "Frankweiler",
+    "b": "Jamie",
+    "w": 15
+   },
+   {
+    "a": "Jamie",
+    "b": "Metropolitan",
+    "w": 15
+   },
+   {
+    "a": "Jamie",
+    "b": "York",
+    "w": 15
+   },
+   {
+    "a": "Claudia",
+    "b": "York",
+    "w": 15
+   },
+   {
+    "a": "Jamie",
+    "b": "Renaissance",
+    "w": 15
+   },
+   {
+    "a": "Claudia",
+    "b": "Frankweiler",
+    "w": 14
+   },
+   {
+    "a": "Claudia",
+    "b": "Metropolitan",
+    "w": 14
+   },
+   {
+    "a": "Claudia",
+    "b": "Greenwich",
+    "w": 14
+   },
+   {
+    "a": "Greenwich",
+    "b": "Jamie",
+    "w": 14
+   },
+   {
+    "a": "Claudia",
+    "b": "Renaissance",
+    "w": 14
+   },
+   {
+    "a": "Kincaid",
+    "b": "Saxonberg",
+    "w": 7
+   },
+   {
+    "a": "Metropolitan",
+    "b": "York",
+    "w": 6
+   },
+   {
+    "a": "Greenwich",
+    "b": "Saxonberg",
+    "w": 6
+   },
+   {
+    "a": "Claude",
+    "b": "James",
+    "w": 6
+   },
+   {
+    "a": "Michelangelo",
+    "b": "Renaissance",
+    "w": 6
+   },
+   {
+    "a": "Metropolitan",
+    "b": "Michelangelo",
+    "w": 6
+   },
+   {
+    "a": "Frankweiler",
+    "b": "Michelangelo",
+    "w": 6
+   },
+   {
+    "a": "James",
+    "b": "Saxonberg",
+    "w": 5
+   },
+   {
+    "a": "Claude",
+    "b": "Michelangelo",
+    "w": 5
+   },
+   {
+    "a": "Claude",
+    "b": "Frankweiler",
+    "w": 5
+   },
+   {
+    "a": "Saxonberg",
+    "b": "York",
+    "w": 4
+   },
+   {
+    "a": "James",
+    "b": "Metropolitan",
+    "w": 4
+   },
+   {
+    "a": "James",
+    "b": "Kincaid",
+    "w": 4
+   },
+   {
+    "a": "Michelangelo",
+    "b": "Saxonberg",
+    "w": 4
+   },
+   {
+    "a": "James",
+    "b": "Michelangelo",
+    "w": 4
+   },
+   {
+    "a": "Claude",
+    "b": "Kincaid",
+    "w": 4
+   },
+   {
+    "a": "Frankweiler",
+    "b": "Saxonberg",
+    "w": 3
+   },
+   {
+    "a": "Greenwich",
+    "b": "York",
+    "w": 3
+   },
+   {
+    "a": "Kincaid",
+    "b": "York",
+    "w": 3
+   },
+   {
+    "a": "Claude",
+    "b": "Saxonberg",
+    "w": 3
+   },
+   {
+    "a": "Metropolitan",
+    "b": "Renaissance",
+    "w": 3
+   },
+   {
+    "a": "Renaissance",
+    "b": "Saxonberg",
+    "w": 3
+   },
+   {
+    "a": "Metropolitan",
+    "b": "Saxonberg",
+    "w": 3
+   },
+   {
+    "a": "Greenwich",
+    "b": "Kincaid",
+    "w": 3
+   },
+   {
+    "a": "Michelangelo",
+    "b": "York",
+    "w": 3
+   },
+   {
+    "a": "Claude",
+    "b": "Greenwich",
+    "w": 3
+   }
+  ],
+  "slices": 10,
+  "method": "The most-named proper nouns in HathiTrust's per-page word counts (can include places). Two are linked when named on the same page 3+ times. Columns are tenths of the book."
+ }
+}

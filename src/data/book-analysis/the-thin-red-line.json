@@ -1,0 +1,886 @@
+{
+ "slug": "the-thin-red-line",
+ "source": {
+  "name": "HathiTrust",
+  "id": "mdp.39015008849484",
+  "title": "The thin red line /",
+  "url": "https://babel.hathitrust.org/cgi/pt?id=mdp.39015008849484",
+  "edition": "1962"
+ },
+ "method": "word-counts",
+ "auto": true,
+ "role": "page",
+ "label": null,
+ "words": 206217,
+ "sentences": 14838,
+ "pages": 516,
+ "hours_silent": 13.7,
+ "hours_aloud": 22.9,
+ "difficulty": {
+  "fk_grade": 5.7,
+  "words_per_sentence": 13.9,
+  "median_sentence": null,
+  "long_sentence_share": null,
+  "syllables_per_word": 1.34
+ },
+ "dialogue_share": null,
+ "generated": "2026-12-10",
+ "vocabulary": {
+  "unique_words": 11170,
+  "ttr_1000": 0.409,
+  "rare_share": 0.0328,
+  "distinctive": [
+   {
+    "w": "noncoms",
+    "n": 14
+   },
+   {
+    "w": "noncom",
+    "n": 10
+   },
+   {
+    "w": "strongpoint",
+    "n": 33
+   },
+   {
+    "w": "toughly",
+    "n": 8
+   },
+   {
+    "w": "hunh",
+    "n": 15
+   },
+   {
+    "w": "bivouac",
+    "n": 40
+   },
+   {
+    "w": "draftee",
+    "n": 19
+   },
+   {
+    "w": "companionway",
+    "n": 9
+   },
+   {
+    "w": "machinegun",
+    "n": 32
+   },
+   {
+    "w": "emplacements",
+    "n": 28
+   },
+   {
+    "w": "platoons",
+    "n": 57
+   },
+   {
+    "w": "machineguns",
+    "n": 16
+   },
+   {
+    "w": "klaxons",
+    "n": 8
+   },
+   {
+    "w": "lefthand",
+    "n": 11
+   },
+   {
+    "w": "righthand",
+    "n": 11
+   },
+   {
+    "w": "grinned",
+    "n": 87
+   },
+   {
+    "w": "goodby",
+    "n": 8
+   },
+   {
+    "w": "goddam",
+    "n": 44
+   },
+   {
+    "w": "martinet",
+    "n": 9
+   },
+   {
+    "w": "rearward",
+    "n": 17
+   },
+   {
+    "w": "bellowed",
+    "n": 17
+   },
+   {
+    "w": "feebly",
+    "n": 10
+   },
+   {
+    "w": "canteens",
+    "n": 18
+   },
+   {
+    "w": "jerkoff",
+    "n": 8
+   }
+  ],
+  "words_to_know": [
+   {
+    "w": "grinned",
+    "n": 87
+   },
+   {
+    "w": "grinning",
+    "n": 65
+   },
+   {
+    "w": "mortars",
+    "n": 60
+   },
+   {
+    "w": "platoons",
+    "n": 57
+   },
+   {
+    "w": "crawled",
+    "n": 50
+   },
+   {
+    "w": "goddam",
+    "n": 44
+   },
+   {
+    "w": "bivouac",
+    "n": 40
+   },
+   {
+    "w": "bayonet",
+    "n": 37
+   },
+   {
+    "w": "grassy",
+    "n": 34
+   },
+   {
+    "w": "machinegun",
+    "n": 32
+   },
+   {
+    "w": "stretcher",
+    "n": 30
+   },
+   {
+    "w": "curiously",
+    "n": 29
+   },
+   {
+    "w": "emplacements",
+    "n": 28
+   },
+   {
+    "w": "sergeants",
+    "n": 27
+   },
+   {
+    "w": "numbness",
+    "n": 24
+   },
+   {
+    "w": "goddamned",
+    "n": 20
+   },
+   {
+    "w": "furiously",
+    "n": 20
+   },
+   {
+    "w": "leaped",
+    "n": 19
+   },
+   {
+    "w": "gasping",
+    "n": 19
+   },
+   {
+    "w": "undergrowth",
+    "n": 18
+   },
+   {
+    "w": "medics",
+    "n": 18
+   },
+   {
+    "w": "canteens",
+    "n": 18
+   },
+   {
+    "w": "rearward",
+    "n": 17
+   },
+   {
+    "w": "privates",
+    "n": 17
+   },
+   {
+    "w": "bellowed",
+    "n": 17
+   },
+   {
+    "w": "machineguns",
+    "n": 16
+   },
+   {
+    "w": "bearers",
+    "n": 15
+   },
+   {
+    "w": "ration",
+    "n": 14
+   },
+   {
+    "w": "motioned",
+    "n": 14
+   },
+   {
+    "w": "knoll",
+    "n": 14
+   }
+  ]
+ },
+ "arc": {
+  "points": [
+   1.643,
+   1.542,
+   1.428,
+   1.324,
+   1.217,
+   1.071,
+   0.903,
+   0.673,
+   0.376,
+   0.223,
+   0.167,
+   0.18,
+   0.229,
+   0.259,
+   0.32,
+   0.373,
+   0.489,
+   0.611,
+   0.621,
+   0.551,
+   0.402,
+   0.182,
+   0.029,
+   -0.181,
+   -0.41,
+   -0.683,
+   -0.92,
+   -1.136,
+   -1.383,
+   -1.573,
+   -1.712,
+   -1.848,
+   -1.874,
+   -1.833,
+   -1.693,
+   -1.559,
+   -1.422,
+   -1.211,
+   -1.044,
+   -0.905,
+   -0.824,
+   -0.87,
+   -0.907,
+   -1.051,
+   -1.174,
+   -1.25,
+   -1.336,
+   -1.402,
+   -1.385,
+   -1.325,
+   -1.203,
+   -1.142,
+   -0.971,
+   -0.844,
+   -0.765,
+   -0.68,
+   -0.555,
+   -0.477,
+   -0.356,
+   -0.202,
+   0.019,
+   0.106,
+   0.198,
+   0.302,
+   0.393,
+   0.432,
+   0.449,
+   0.38,
+   0.314,
+   0.215,
+   0.204,
+   0.213,
+   0.266,
+   0.303,
+   0.411,
+   0.587,
+   0.794,
+   0.883,
+   0.866,
+   0.841,
+   0.783,
+   0.639,
+   0.538,
+   0.363,
+   0.084,
+   -0.146,
+   -0.214,
+   -0.139,
+   -0.088,
+   0.079,
+   0.332,
+   0.569,
+   0.864,
+   1.259,
+   1.582,
+   1.829,
+   1.97,
+   2.159,
+   2.281,
+   2.373
+  ],
+  "chapter_marks": [],
+  "method": "VADER word sentiment on each page's word counts (no text), 100 equal slices, smoothed, z-scored"
+ },
+ "cast": {
+  "nodes": [
+   {
+    "id": "Fife",
+    "mentions": 706,
+    "first_chapter": 1,
+    "by_chapter": [
+     95,
+     46,
+     152,
+     28,
+     47,
+     9,
+     89,
+     115,
+     34,
+     91
+    ]
+   },
+   {
+    "id": "Stein",
+    "mentions": 646,
+    "first_chapter": 1,
+    "by_chapter": [
+     40,
+     32,
+     80,
+     102,
+     185,
+     56,
+     98,
+     39,
+     5,
+     9
+    ]
+   },
+   {
+    "id": "Doll",
+    "mentions": 453,
+    "first_chapter": 1,
+    "by_chapter": [
+     107,
+     29,
+     13,
+     74,
+     34,
+     33,
+     5,
+     67,
+     28,
+     63
+    ]
+   },
+   {
+    "id": "Welsh",
+    "mentions": 381,
+    "first_chapter": 1,
+    "by_chapter": [
+     84,
+     49,
+     46,
+     43,
+     45,
+     3,
+     23,
+     44,
+     17,
+     27
+    ]
+   },
+   {
+    "id": "Bell",
+    "mentions": 365,
+    "first_chapter": 1,
+    "by_chapter": [
+     44,
+     30,
+     34,
+     15,
+     25,
+     99,
+     4,
+     32,
+     38,
+     44
+    ]
+   },
+   {
+    "id": "Witt",
+    "mentions": 305,
+    "first_chapter": 1,
+    "by_chapter": [
+     1,
+     7,
+     47,
+     0,
+     27,
+     37,
+     100,
+     15,
+     47,
+     24
+    ]
+   },
+   {
+    "id": "Band",
+    "mentions": 300,
+    "first_chapter": 1,
+    "by_chapter": [
+     13,
+     15,
+     7,
+     5,
+     23,
+     3,
+     34,
+     56,
+     117,
+     27
+    ]
+   },
+   {
+    "id": "Charlie",
+    "mentions": 297,
+    "first_chapter": 1,
+    "by_chapter": [
+     39,
+     22,
+     28,
+     35,
+     22,
+     26,
+     32,
+     24,
+     38,
+     31
+    ]
+   },
+   {
+    "id": "Dale",
+    "mentions": 212,
+    "first_chapter": 1,
+    "by_chapter": [
+     5,
+     42,
+     3,
+     4,
+     48,
+     54,
+     14,
+     4,
+     32,
+     6
+    ]
+   },
+   {
+    "id": "Gaff",
+    "mentions": 140,
+    "first_chapter": 1,
+    "by_chapter": [
+     1,
+     0,
+     0,
+     0,
+     0,
+     105,
+     10,
+     17,
+     1,
+     6
+    ]
+   },
+   {
+    "id": "Beck",
+    "mentions": 119,
+    "first_chapter": 1,
+    "by_chapter": [
+     2,
+     0,
+     0,
+     0,
+     22,
+     12,
+     7,
+     23,
+     37,
+     16
+    ]
+   },
+   {
+    "id": "Mazzi",
+    "mentions": 114,
+    "first_chapter": 1,
+    "by_chapter": [
+     40,
+     16,
+     24,
+     1,
+     0,
+     0,
+     3,
+     3,
+     6,
+     21
+    ]
+   }
+  ],
+  "edges": [
+   {
+    "a": "Stein",
+    "b": "Welsh",
+    "w": 63
+   },
+   {
+    "a": "Charlie",
+    "b": "Stein",
+    "w": 60
+   },
+   {
+    "a": "Fife",
+    "b": "Welsh",
+    "w": 57
+   },
+   {
+    "a": "Band",
+    "b": "Stein",
+    "w": 56
+   },
+   {
+    "a": "Fife",
+    "b": "Stein",
+    "w": 55
+   },
+   {
+    "a": "Charlie",
+    "b": "Dale",
+    "w": 55
+   },
+   {
+    "a": "Bell",
+    "b": "Charlie",
+    "w": 50
+   },
+   {
+    "a": "Charlie",
+    "b": "Doll",
+    "w": 46
+   },
+   {
+    "a": "Band",
+    "b": "Welsh",
+    "w": 42
+   },
+   {
+    "a": "Band",
+    "b": "Charlie",
+    "w": 42
+   },
+   {
+    "a": "Charlie",
+    "b": "Witt",
+    "w": 42
+   },
+   {
+    "a": "Charlie",
+    "b": "Fife",
+    "w": 41
+   },
+   {
+    "a": "Bell",
+    "b": "Dale",
+    "w": 40
+   },
+   {
+    "a": "Doll",
+    "b": "Fife",
+    "w": 38
+   },
+   {
+    "a": "Dale",
+    "b": "Doll",
+    "w": 38
+   },
+   {
+    "a": "Bell",
+    "b": "Doll",
+    "w": 37
+   },
+   {
+    "a": "Dale",
+    "b": "Stein",
+    "w": 37
+   },
+   {
+    "a": "Doll",
+    "b": "Stein",
+    "w": 36
+   },
+   {
+    "a": "Bell",
+    "b": "Witt",
+    "w": 36
+   },
+   {
+    "a": "Band",
+    "b": "Fife",
+    "w": 33
+   },
+   {
+    "a": "Charlie",
+    "b": "Welsh",
+    "w": 32
+   },
+   {
+    "a": "Band",
+    "b": "Doll",
+    "w": 31
+   },
+   {
+    "a": "Bell",
+    "b": "Fife",
+    "w": 30
+   },
+   {
+    "a": "Doll",
+    "b": "Welsh",
+    "w": 30
+   },
+   {
+    "a": "Band",
+    "b": "Dale",
+    "w": 28
+   },
+   {
+    "a": "Band",
+    "b": "Beck",
+    "w": 27
+   },
+   {
+    "a": "Stein",
+    "b": "Witt",
+    "w": 27
+   },
+   {
+    "a": "Dale",
+    "b": "Witt",
+    "w": 27
+   },
+   {
+    "a": "Dale",
+    "b": "Welsh",
+    "w": 25
+   },
+   {
+    "a": "Charlie",
+    "b": "Gaff",
+    "w": 25
+   },
+   {
+    "a": "Beck",
+    "b": "Stein",
+    "w": 24
+   },
+   {
+    "a": "Gaff",
+    "b": "Stein",
+    "w": 23
+   },
+   {
+    "a": "Bell",
+    "b": "Gaff",
+    "w": 23
+   },
+   {
+    "a": "Gaff",
+    "b": "Witt",
+    "w": 22
+   },
+   {
+    "a": "Beck",
+    "b": "Charlie",
+    "w": 22
+   },
+   {
+    "a": "Bell",
+    "b": "Stein",
+    "w": 22
+   },
+   {
+    "a": "Band",
+    "b": "Bell",
+    "w": 21
+   },
+   {
+    "a": "Dale",
+    "b": "Gaff",
+    "w": 21
+   },
+   {
+    "a": "Dale",
+    "b": "Fife",
+    "w": 20
+   },
+   {
+    "a": "Doll",
+    "b": "Witt",
+    "w": 19
+   },
+   {
+    "a": "Beck",
+    "b": "Dale",
+    "w": 19
+   },
+   {
+    "a": "Bell",
+    "b": "Welsh",
+    "w": 18
+   },
+   {
+    "a": "Beck",
+    "b": "Doll",
+    "w": 18
+   },
+   {
+    "a": "Fife",
+    "b": "Witt",
+    "w": 17
+   },
+   {
+    "a": "Welsh",
+    "b": "Witt",
+    "w": 17
+   },
+   {
+    "a": "Doll",
+    "b": "Gaff",
+    "w": 17
+   },
+   {
+    "a": "Charlie",
+    "b": "Mazzi",
+    "w": 15
+   },
+   {
+    "a": "Beck",
+    "b": "Bell",
+    "w": 15
+   },
+   {
+    "a": "Band",
+    "b": "Witt",
+    "w": 13
+   },
+   {
+    "a": "Doll",
+    "b": "Mazzi",
+    "w": 12
+   },
+   {
+    "a": "Beck",
+    "b": "Welsh",
+    "w": 11
+   },
+   {
+    "a": "Band",
+    "b": "Mazzi",
+    "w": 9
+   },
+   {
+    "a": "Beck",
+    "b": "Fife",
+    "w": 9
+   },
+   {
+    "a": "Fife",
+    "b": "Mazzi",
+    "w": 8
+   },
+   {
+    "a": "Mazzi",
+    "b": "Stein",
+    "w": 8
+   },
+   {
+    "a": "Band",
+    "b": "Gaff",
+    "w": 7
+   },
+   {
+    "a": "Beck",
+    "b": "Witt",
+    "w": 6
+   },
+   {
+    "a": "Mazzi",
+    "b": "Welsh",
+    "w": 5
+   },
+   {
+    "a": "Beck",
+    "b": "Gaff",
+    "w": 4
+   },
+   {
+    "a": "Gaff",
+    "b": "Welsh",
+    "w": 4
+   },
+   {
+    "a": "Beck",
+    "b": "Mazzi",
+    "w": 3
+   },
+   {
+    "a": "Bell",
+    "b": "Mazzi",
+    "w": 3
+   },
+   {
+    "a": "Fife",
+    "b": "Gaff",
+    "w": 3
+   }
+  ],
+  "slices": 10,
+  "method": "The most-named proper nouns in HathiTrust's per-page word counts (can include places). Two are linked when named on the same page 3+ times. Columns are tenths of the book."
+ }
+}

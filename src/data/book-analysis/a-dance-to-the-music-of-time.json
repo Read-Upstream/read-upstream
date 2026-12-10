@@ -1,0 +1,876 @@
+{
+ "slug": "a-dance-to-the-music-of-time",
+ "source": {
+  "name": "HathiTrust",
+  "id": "uc1.32106002008297",
+  "title": "A dance to the music of time: A question of upbringing. A buyer's market. The acceptance world.",
+  "url": "https://babel.hathitrust.org/cgi/pt?id=uc1.32106002008297",
+  "edition": "1955"
+ },
+ "method": "word-counts",
+ "auto": true,
+ "role": "page",
+ "label": null,
+ "words": 218528,
+ "sentences": 12253,
+ "pages": 731,
+ "hours_silent": 14.6,
+ "hours_aloud": 24.3,
+ "difficulty": {
+  "fk_grade": 8.7,
+  "words_per_sentence": 17.8,
+  "median_sentence": null,
+  "long_sentence_share": null,
+  "syllables_per_word": 1.47
+ },
+ "dialogue_share": null,
+ "generated": "2026-12-10",
+ "vocabulary": {
+  "unique_words": 13673,
+  "ttr_1000": 0.461,
+  "rare_share": 0.0397,
+  "distinctive": [
+   {
+    "w": "housemaster",
+    "n": 18
+   },
+   {
+    "w": "connexion",
+    "n": 37
+   },
+   {
+    "w": "enquired",
+    "n": 18
+   },
+   {
+    "w": "overcoat",
+    "n": 25
+   },
+   {
+    "w": "egotism",
+    "n": 8
+   },
+   {
+    "w": "academical",
+    "n": 8
+   },
+   {
+    "w": "scarcely",
+    "n": 75
+   },
+   {
+    "w": "personage",
+    "n": 8
+   },
+   {
+    "w": "trifle",
+    "n": 26
+   },
+   {
+    "w": "demeanour",
+    "n": 15
+   },
+   {
+    "w": "unsympathetic",
+    "n": 13
+   },
+   {
+    "w": "untidy",
+    "n": 11
+   },
+   {
+    "w": "evidently",
+    "n": 101
+   },
+   {
+    "w": "strolled",
+    "n": 14
+   },
+   {
+    "w": "spectacles",
+    "n": 25
+   },
+   {
+    "w": "outwardly",
+    "n": 18
+   },
+   {
+    "w": "disagreeable",
+    "n": 9
+   },
+   {
+    "w": "supposing",
+    "n": 16
+   },
+   {
+    "w": "habitually",
+    "n": 12
+   },
+   {
+    "w": "muttered",
+    "n": 11
+   },
+   {
+    "w": "dimly",
+    "n": 10
+   },
+   {
+    "w": "inwardly",
+    "n": 8
+   },
+   {
+    "w": "moustache",
+    "n": 25
+   },
+   {
+    "w": "remark",
+    "n": 63
+   }
+  ],
+  "words_to_know": [
+   {
+    "w": "connexion",
+    "n": 37
+   },
+   {
+    "w": "trifle",
+    "n": 26
+   },
+   {
+    "w": "spectacles",
+    "n": 25
+   },
+   {
+    "w": "overcoat",
+    "n": 25
+   },
+   {
+    "w": "moustache",
+    "n": 25
+   },
+   {
+    "w": "disapproval",
+    "n": 19
+   },
+   {
+    "w": "outwardly",
+    "n": 18
+   },
+   {
+    "w": "glanced",
+    "n": 18
+   },
+   {
+    "w": "enquired",
+    "n": 18
+   },
+   {
+    "w": "agreeable",
+    "n": 17
+   },
+   {
+    "w": "supposing",
+    "n": 16
+   },
+   {
+    "w": "undergraduates",
+    "n": 15
+   },
+   {
+    "w": "demeanour",
+    "n": 15
+   },
+   {
+    "w": "strolled",
+    "n": 14
+   },
+   {
+    "w": "unsympathetic",
+    "n": 13
+   },
+   {
+    "w": "curiously",
+    "n": 13
+   },
+   {
+    "w": "habitually",
+    "n": 12
+   },
+   {
+    "w": "emphasised",
+    "n": 12
+   },
+   {
+    "w": "collars",
+    "n": 12
+   },
+   {
+    "w": "untidy",
+    "n": 11
+   },
+   {
+    "w": "undeniably",
+    "n": 11
+   },
+   {
+    "w": "muttered",
+    "n": 11
+   },
+   {
+    "w": "grotesque",
+    "n": 11
+   },
+   {
+    "w": "flattered",
+    "n": 11
+   },
+   {
+    "w": "armchair",
+    "n": 11
+   },
+   {
+    "w": "momentarily",
+    "n": 10
+   },
+   {
+    "w": "hopelessly",
+    "n": 10
+   },
+   {
+    "w": "handkerchief",
+    "n": 10
+   },
+   {
+    "w": "formality",
+    "n": 10
+   },
+   {
+    "w": "disregarded",
+    "n": 10
+   }
+  ]
+ },
+ "arc": {
+  "points": [
+   -2.882,
+   -2.725,
+   -2.708,
+   -2.495,
+   -2.276,
+   -2.005,
+   -1.598,
+   -1.025,
+   -0.671,
+   -0.506,
+   -0.3,
+   0.016,
+   0.093,
+   -0.046,
+   -0.194,
+   -0.488,
+   -0.658,
+   -0.607,
+   -0.402,
+   -0.288,
+   -0.209,
+   -0.062,
+   0.366,
+   0.861,
+   1.181,
+   1.367,
+   1.348,
+   1.147,
+   1.141,
+   1.161,
+   1.197,
+   1.11,
+   0.772,
+   0.701,
+   0.61,
+   0.465,
+   0.4,
+   0.055,
+   -0.362,
+   -0.744,
+   -1.127,
+   -1.103,
+   -1.181,
+   -1.118,
+   -0.847,
+   -0.645,
+   -0.243,
+   0.233,
+   0.645,
+   1.047,
+   1.1,
+   1.244,
+   1.299,
+   1.188,
+   1.243,
+   1.161,
+   0.926,
+   0.675,
+   0.484,
+   0.424,
+   0.173,
+   -0.184,
+   -0.38,
+   -0.679,
+   -0.776,
+   -0.64,
+   -0.462,
+   -0.334,
+   -0.307,
+   -0.14,
+   0.144,
+   0.465,
+   0.884,
+   1.194,
+   1.463,
+   1.533,
+   1.411,
+   1.348,
+   1.294,
+   1.206,
+   0.881,
+   0.492,
+   0.019,
+   -0.597,
+   -0.858,
+   -0.696,
+   -0.416,
+   -0.271,
+   -0.142,
+   0.012,
+   0.088,
+   0.265,
+   0.539,
+   0.547,
+   0.219,
+   -0.307,
+   -0.502,
+   -0.736,
+   -0.9,
+   -0.997
+  ],
+  "chapter_marks": [],
+  "method": "VADER word sentiment on each page's word counts (no text), 100 equal slices, smoothed, z-scored"
+ },
+ "cast": {
+  "nodes": [
+   {
+    "id": "Widmerpool",
+    "mentions": 574,
+    "first_chapter": 1,
+    "by_chapter": [
+     72,
+     66,
+     54,
+     44,
+     104,
+     39,
+     80,
+     35,
+     2,
+     78
+    ]
+   },
+   {
+    "id": "Stringham",
+    "mentions": 565,
+    "first_chapter": 1,
+    "by_chapter": [
+     188,
+     21,
+     88,
+     61,
+     43,
+     43,
+     35,
+     10,
+     3,
+     73
+    ]
+   },
+   {
+    "id": "Templer",
+    "mentions": 351,
+    "first_chapter": 1,
+    "by_chapter": [
+     118,
+     34,
+     16,
+     7,
+     3,
+     14,
+     5,
+     57,
+     51,
+     46
+    ]
+   },
+   {
+    "id": "Quiggin",
+    "mentions": 346,
+    "first_chapter": 3,
+    "by_chapter": [
+     0,
+     0,
+     82,
+     0,
+     0,
+     0,
+     37,
+     48,
+     151,
+     28
+    ]
+   },
+   {
+    "id": "Deacon",
+    "mentions": 263,
+    "first_chapter": 4,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     53,
+     75,
+     49,
+     67,
+     7,
+     8,
+     4
+    ]
+   },
+   {
+    "id": "Sillery",
+    "mentions": 230,
+    "first_chapter": 3,
+    "by_chapter": [
+     0,
+     0,
+     119,
+     30,
+     24,
+     13,
+     13,
+     6,
+     20,
+     5
+    ]
+   },
+   {
+    "id": "Bas",
+    "mentions": 210,
+    "first_chapter": 1,
+    "by_chapter": [
+     93,
+     13,
+     3,
+     26,
+     8,
+     2,
+     1,
+     6,
+     1,
+     57
+    ]
+   },
+   {
+    "id": "Peter",
+    "mentions": 190,
+    "first_chapter": 1,
+    "by_chapter": [
+     18,
+     77,
+     49,
+     3,
+     3,
+     12,
+     4,
+     6,
+     10,
+     8
+    ]
+   },
+   {
+    "id": "Barnby",
+    "mentions": 167,
+    "first_chapter": 4,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     4,
+     13,
+     41,
+     45,
+     25,
+     19,
+     20
+    ]
+   },
+   {
+    "id": "Barbara",
+    "mentions": 150,
+    "first_chapter": 4,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     39,
+     58,
+     18,
+     21,
+     12,
+     1,
+     1
+    ]
+   },
+   {
+    "id": "Jean",
+    "mentions": 149,
+    "first_chapter": 1,
+    "by_chapter": [
+     1,
+     37,
+     12,
+     2,
+     0,
+     8,
+     11,
+     19,
+     31,
+     28
+    ]
+   },
+   {
+    "id": "John",
+    "mentions": 141,
+    "first_chapter": 1,
+    "by_chapter": [
+     4,
+     0,
+     0,
+     2,
+     0,
+     0,
+     8,
+     64,
+     50,
+     13
+    ]
+   }
+  ],
+  "edges": [
+   {
+    "a": "Stringham",
+    "b": "Templer",
+    "w": 74
+   },
+   {
+    "a": "Stringham",
+    "b": "Widmerpool",
+    "w": 63
+   },
+   {
+    "a": "Bas",
+    "b": "Stringham",
+    "w": 56
+   },
+   {
+    "a": "Peter",
+    "b": "Templer",
+    "w": 54
+   },
+   {
+    "a": "Jean",
+    "b": "Templer",
+    "w": 47
+   },
+   {
+    "a": "Bas",
+    "b": "Templer",
+    "w": 43
+   },
+   {
+    "a": "Peter",
+    "b": "Stringham",
+    "w": 43
+   },
+   {
+    "a": "Barbara",
+    "b": "Widmerpool",
+    "w": 43
+   },
+   {
+    "a": "Quiggin",
+    "b": "Templer",
+    "w": 42
+   },
+   {
+    "a": "Barnby",
+    "b": "Deacon",
+    "w": 40
+   },
+   {
+    "a": "Templer",
+    "b": "Widmerpool",
+    "w": 38
+   },
+   {
+    "a": "Bas",
+    "b": "Widmerpool",
+    "w": 36
+   },
+   {
+    "a": "John",
+    "b": "Quiggin",
+    "w": 35
+   },
+   {
+    "a": "Sillery",
+    "b": "Stringham",
+    "w": 34
+   },
+   {
+    "a": "Deacon",
+    "b": "Widmerpool",
+    "w": 29
+   },
+   {
+    "a": "Jean",
+    "b": "Peter",
+    "w": 28
+   },
+   {
+    "a": "Quiggin",
+    "b": "Sillery",
+    "w": 28
+   },
+   {
+    "a": "Jean",
+    "b": "Stringham",
+    "w": 21
+   },
+   {
+    "a": "Jean",
+    "b": "Quiggin",
+    "w": 21
+   },
+   {
+    "a": "Deacon",
+    "b": "Stringham",
+    "w": 20
+   },
+   {
+    "a": "John",
+    "b": "Templer",
+    "w": 17
+   },
+   {
+    "a": "Barnby",
+    "b": "Widmerpool",
+    "w": 16
+   },
+   {
+    "a": "Barnby",
+    "b": "Stringham",
+    "w": 16
+   },
+   {
+    "a": "Jean",
+    "b": "Widmerpool",
+    "w": 15
+   },
+   {
+    "a": "Peter",
+    "b": "Widmerpool",
+    "w": 14
+   },
+   {
+    "a": "Barnby",
+    "b": "Jean",
+    "w": 14
+   },
+   {
+    "a": "Bas",
+    "b": "Peter",
+    "w": 13
+   },
+   {
+    "a": "Quiggin",
+    "b": "Stringham",
+    "w": 13
+   },
+   {
+    "a": "Deacon",
+    "b": "Quiggin",
+    "w": 13
+   },
+   {
+    "a": "Barnby",
+    "b": "Templer",
+    "w": 12
+   },
+   {
+    "a": "Sillery",
+    "b": "Widmerpool",
+    "w": 11
+   },
+   {
+    "a": "Quiggin",
+    "b": "Widmerpool",
+    "w": 10
+   },
+   {
+    "a": "Barbara",
+    "b": "Stringham",
+    "w": 10
+   },
+   {
+    "a": "Barnby",
+    "b": "Quiggin",
+    "w": 10
+   },
+   {
+    "a": "Barnby",
+    "b": "John",
+    "w": 10
+   },
+   {
+    "a": "Peter",
+    "b": "Quiggin",
+    "w": 9
+   },
+   {
+    "a": "Barbara",
+    "b": "Deacon",
+    "w": 9
+   },
+   {
+    "a": "Deacon",
+    "b": "Sillery",
+    "w": 9
+   },
+   {
+    "a": "Deacon",
+    "b": "Peter",
+    "w": 8
+   },
+   {
+    "a": "Deacon",
+    "b": "Templer",
+    "w": 8
+   },
+   {
+    "a": "John",
+    "b": "Sillery",
+    "w": 8
+   },
+   {
+    "a": "John",
+    "b": "Peter",
+    "w": 8
+   },
+   {
+    "a": "Bas",
+    "b": "Sillery",
+    "w": 7
+   },
+   {
+    "a": "Bas",
+    "b": "Jean",
+    "w": 7
+   },
+   {
+    "a": "Barnby",
+    "b": "Sillery",
+    "w": 7
+   },
+   {
+    "a": "Barbara",
+    "b": "Templer",
+    "w": 6
+   },
+   {
+    "a": "Barbara",
+    "b": "Jean",
+    "w": 6
+   },
+   {
+    "a": "Jean",
+    "b": "John",
+    "w": 6
+   },
+   {
+    "a": "Sillery",
+    "b": "Templer",
+    "w": 5
+   },
+   {
+    "a": "Barnby",
+    "b": "Peter",
+    "w": 5
+   },
+   {
+    "a": "Barbara",
+    "b": "Barnby",
+    "w": 5
+   },
+   {
+    "a": "John",
+    "b": "Widmerpool",
+    "w": 4
+   },
+   {
+    "a": "Barnby",
+    "b": "Bas",
+    "w": 4
+   },
+   {
+    "a": "Barbara",
+    "b": "Peter",
+    "w": 4
+   },
+   {
+    "a": "Deacon",
+    "b": "John",
+    "w": 4
+   },
+   {
+    "a": "John",
+    "b": "Stringham",
+    "w": 3
+   },
+   {
+    "a": "Peter",
+    "b": "Sillery",
+    "w": 3
+   },
+   {
+    "a": "Bas",
+    "b": "Deacon",
+    "w": 3
+   },
+   {
+    "a": "Barbara",
+    "b": "John",
+    "w": 3
+   },
+   {
+    "a": "Barbara",
+    "b": "Sillery",
+    "w": 3
+   },
+   {
+    "a": "Deacon",
+    "b": "Jean",
+    "w": 3
+   }
+  ],
+  "slices": 10,
+  "method": "The most-named proper nouns in HathiTrust's per-page word counts (can include places). Two are linked when named on the same page 3+ times. Columns are tenths of the book."
+ }
+}

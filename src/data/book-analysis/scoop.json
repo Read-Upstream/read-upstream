@@ -1,0 +1,781 @@
+{
+ "slug": "scoop",
+ "source": {
+  "name": "HathiTrust",
+  "id": "mdp.39015000535891",
+  "title": "Scoop /",
+  "url": "https://babel.hathitrust.org/cgi/pt?id=mdp.39015000535891",
+  "edition": "1938"
+ },
+ "method": "word-counts",
+ "auto": true,
+ "role": "page",
+ "label": null,
+ "words": 64652,
+ "sentences": 5869,
+ "pages": 319,
+ "hours_silent": 4.3,
+ "hours_aloud": 7.2,
+ "difficulty": {
+  "fk_grade": 5.2,
+  "words_per_sentence": 11.0,
+  "median_sentence": null,
+  "long_sentence_share": null,
+  "syllables_per_word": 1.4
+ },
+ "dialogue_share": null,
+ "generated": "2026-12-10",
+ "vocabulary": {
+  "unique_words": 8076,
+  "ttr_1000": 0.457,
+  "rare_share": 0.0449,
+  "distinctive": [
+   {
+    "w": "grebe",
+    "n": 9
+   },
+   {
+    "w": "daresay",
+    "n": 8
+   },
+   {
+    "w": "verandah",
+    "n": 10
+   },
+   {
+    "w": "tablecloth",
+    "n": 8
+   },
+   {
+    "w": "crested",
+    "n": 11
+   },
+   {
+    "w": "cleft",
+    "n": 11
+   },
+   {
+    "w": "gazed",
+    "n": 8
+   },
+   {
+    "w": "lorry",
+    "n": 13
+   },
+   {
+    "w": "typewriter",
+    "n": 13
+   },
+   {
+    "w": "luncheon",
+    "n": 12
+   },
+   {
+    "w": "canoe",
+    "n": 14
+   },
+   {
+    "w": "banquet",
+    "n": 16
+   },
+   {
+    "w": "correspondents",
+    "n": 11
+   },
+   {
+    "w": "whisky",
+    "n": 17
+   },
+   {
+    "w": "luggage",
+    "n": 23
+   },
+   {
+    "w": "paused",
+    "n": 8
+   },
+   {
+    "w": "chap",
+    "n": 12
+   },
+   {
+    "w": "steward",
+    "n": 8
+   },
+   {
+    "w": "rang",
+    "n": 11
+   },
+   {
+    "w": "crimson",
+    "n": 8
+   },
+   {
+    "w": "specimens",
+    "n": 11
+   },
+   {
+    "w": "obliged",
+    "n": 11
+   },
+   {
+    "w": "journalists",
+    "n": 35
+   },
+   {
+    "w": "smiled",
+    "n": 12
+   }
+  ],
+  "words_to_know": [
+   {
+    "w": "typewriter",
+    "n": 13
+   },
+   {
+    "w": "lorry",
+    "n": 13
+   },
+   {
+    "w": "crested",
+    "n": 11
+   },
+   {
+    "w": "cleft",
+    "n": 11
+   },
+   {
+    "w": "verandah",
+    "n": 10
+   },
+   {
+    "w": "grebe",
+    "n": 9
+   },
+   {
+    "w": "tablecloth",
+    "n": 8
+   },
+   {
+    "w": "gazed",
+    "n": 8
+   },
+   {
+    "w": "daresay",
+    "n": 8
+   },
+   {
+    "w": "watchman",
+    "n": 7
+   },
+   {
+    "w": "valet",
+    "n": 7
+   },
+   {
+    "w": "telegrams",
+    "n": 7
+   },
+   {
+    "w": "postmaster",
+    "n": 7
+   },
+   {
+    "w": "leant",
+    "n": 7
+   },
+   {
+    "w": "despatch",
+    "n": 7
+   },
+   {
+    "w": "cheques",
+    "n": 7
+   },
+   {
+    "w": "bitterly",
+    "n": 7
+   },
+   {
+    "w": "aeroplane",
+    "n": 7
+   },
+   {
+    "w": "gravely",
+    "n": 6
+   },
+   {
+    "w": "governess",
+    "n": 6
+   },
+   {
+    "w": "dined",
+    "n": 6
+   },
+   {
+    "w": "crates",
+    "n": 6
+   },
+   {
+    "w": "cheerfully",
+    "n": 6
+   },
+   {
+    "w": "chauffeur",
+    "n": 6
+   },
+   {
+    "w": "waistcoat",
+    "n": 5
+   },
+   {
+    "w": "tinned",
+    "n": 5
+   },
+   {
+    "w": "telephoned",
+    "n": 5
+   },
+   {
+    "w": "splashed",
+    "n": 5
+   },
+   {
+    "w": "shillings",
+    "n": 5
+   },
+   {
+    "w": "roused",
+    "n": 5
+   }
+  ]
+ },
+ "arc": {
+  "points": [
+   -0.161,
+   -0.53,
+   -0.798,
+   -0.945,
+   -1.073,
+   -1.408,
+   -1.465,
+   -1.661,
+   -1.597,
+   -1.332,
+   -0.991,
+   -0.57,
+   -0.221,
+   0.139,
+   0.412,
+   0.639,
+   1.053,
+   1.186,
+   1.07,
+   1.072,
+   0.902,
+   0.771,
+   0.667,
+   0.652,
+   0.619,
+   0.342,
+   0.286,
+   0.392,
+   0.454,
+   0.528,
+   0.555,
+   0.496,
+   0.311,
+   0.189,
+   0.169,
+   -0.066,
+   -0.424,
+   -0.804,
+   -1.001,
+   -1.146,
+   -1.281,
+   -1.341,
+   -1.512,
+   -1.635,
+   -1.615,
+   -1.493,
+   -1.329,
+   -1.21,
+   -0.949,
+   -0.635,
+   -0.299,
+   -0.01,
+   0.07,
+   0.176,
+   0.224,
+   0.25,
+   0.156,
+   -0.248,
+   -0.586,
+   -0.954,
+   -1.179,
+   -1.036,
+   -1.021,
+   -0.993,
+   -1.071,
+   -1.117,
+   -0.991,
+   -0.837,
+   -0.645,
+   -0.593,
+   -0.745,
+   -0.723,
+   -0.651,
+   -0.403,
+   -0.028,
+   0.332,
+   0.564,
+   0.738,
+   1.072,
+   1.399,
+   1.577,
+   1.706,
+   1.683,
+   1.536,
+   1.422,
+   1.303,
+   1.151,
+   0.884,
+   0.669,
+   0.543,
+   0.52,
+   0.65,
+   0.804,
+   0.882,
+   1.035,
+   1.395,
+   1.596,
+   1.818,
+   2.052,
+   2.214
+  ],
+  "chapter_marks": [],
+  "method": "VADER word sentiment on each page's word counts (no text), 100 equal slices, smoothed, z-scored"
+ },
+ "cast": {
+  "nodes": [
+   {
+    "id": "William",
+    "mentions": 414,
+    "first_chapter": 1,
+    "by_chapter": [
+     40,
+     66,
+     66,
+     21,
+     32,
+     49,
+     32,
+     54,
+     28,
+     26
+    ]
+   },
+   {
+    "id": "Boot",
+    "mentions": 189,
+    "first_chapter": 1,
+    "by_chapter": [
+     42,
+     22,
+     2,
+     3,
+     2,
+     9,
+     12,
+     7,
+     53,
+     37
+    ]
+   },
+   {
+    "id": "Salter",
+    "mentions": 168,
+    "first_chapter": 1,
+    "by_chapter": [
+     6,
+     42,
+     3,
+     0,
+     0,
+     0,
+     6,
+     6,
+     50,
+     55
+    ]
+   },
+   {
+    "id": "Copper",
+    "mentions": 148,
+    "first_chapter": 1,
+    "by_chapter": [
+     31,
+     23,
+     3,
+     1,
+     0,
+     1,
+     3,
+     4,
+     28,
+     54
+    ]
+   },
+   {
+    "id": "Corker",
+    "mentions": 132,
+    "first_chapter": 3,
+    "by_chapter": [
+     0,
+     0,
+     20,
+     28,
+     53,
+     15,
+     15,
+     0,
+     0,
+     1
+    ]
+   },
+   {
+    "id": "Ishmaelia",
+    "mentions": 63,
+    "first_chapter": 1,
+    "by_chapter": [
+     6,
+     9,
+     12,
+     13,
+     6,
+     3,
+     2,
+     7,
+     3,
+     2
+    ]
+   },
+   {
+    "id": "Dressler",
+    "mentions": 59,
+    "first_chapter": 5,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     0,
+     22,
+     19,
+     11,
+     5,
+     2,
+     0
+    ]
+   },
+   {
+    "id": "Jackson",
+    "mentions": 54,
+    "first_chapter": 4,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     20,
+     11,
+     4,
+     3,
+     15,
+     1,
+     0
+    ]
+   },
+   {
+    "id": "Theodore",
+    "mentions": 49,
+    "first_chapter": 1,
+    "by_chapter": [
+     10,
+     0,
+     0,
+     0,
+     0,
+     1,
+     0,
+     1,
+     2,
+     35
+    ]
+   },
+   {
+    "id": "Ishmaelite",
+    "mentions": 41,
+    "first_chapter": 1,
+    "by_chapter": [
+     1,
+     0,
+     11,
+     9,
+     8,
+     3,
+     3,
+     5,
+     1,
+     0
+    ]
+   },
+   {
+    "id": "Pigge",
+    "mentions": 41,
+    "first_chapter": 4,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     14,
+     10,
+     5,
+     11,
+     0,
+     0,
+     1
+    ]
+   },
+   {
+    "id": "Shumble",
+    "mentions": 40,
+    "first_chapter": 4,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     19,
+     19,
+     1,
+     1,
+     0,
+     0,
+     0
+    ]
+   }
+  ],
+  "edges": [
+   {
+    "a": "Boot",
+    "b": "William",
+    "w": 57
+   },
+   {
+    "a": "Boot",
+    "b": "Salter",
+    "w": 53
+   },
+   {
+    "a": "Salter",
+    "b": "William",
+    "w": 46
+   },
+   {
+    "a": "Corker",
+    "b": "William",
+    "w": 44
+   },
+   {
+    "a": "Copper",
+    "b": "Salter",
+    "w": 40
+   },
+   {
+    "a": "Boot",
+    "b": "Copper",
+    "w": 37
+   },
+   {
+    "a": "Ishmaelia",
+    "b": "William",
+    "w": 29
+   },
+   {
+    "a": "Copper",
+    "b": "William",
+    "w": 28
+   },
+   {
+    "a": "Dressler",
+    "b": "William",
+    "w": 21
+   },
+   {
+    "a": "Ishmaelite",
+    "b": "William",
+    "w": 20
+   },
+   {
+    "a": "Boot",
+    "b": "Theodore",
+    "w": 19
+   },
+   {
+    "a": "Corker",
+    "b": "Pigge",
+    "w": 19
+   },
+   {
+    "a": "Corker",
+    "b": "Shumble",
+    "w": 19
+   },
+   {
+    "a": "Theodore",
+    "b": "William",
+    "w": 15
+   },
+   {
+    "a": "Salter",
+    "b": "Theodore",
+    "w": 15
+   },
+   {
+    "a": "Boot",
+    "b": "Ishmaelia",
+    "w": 14
+   },
+   {
+    "a": "Jackson",
+    "b": "William",
+    "w": 14
+   },
+   {
+    "a": "Shumble",
+    "b": "William",
+    "w": 14
+   },
+   {
+    "a": "Copper",
+    "b": "Ishmaelia",
+    "w": 13
+   },
+   {
+    "a": "Ishmaelia",
+    "b": "Salter",
+    "w": 13
+   },
+   {
+    "a": "Pigge",
+    "b": "William",
+    "w": 13
+   },
+   {
+    "a": "Pigge",
+    "b": "Shumble",
+    "w": 12
+   },
+   {
+    "a": "Ishmaelia",
+    "b": "Ishmaelite",
+    "w": 10
+   },
+   {
+    "a": "Copper",
+    "b": "Theodore",
+    "w": 8
+   },
+   {
+    "a": "Corker",
+    "b": "Ishmaelite",
+    "w": 8
+   },
+   {
+    "a": "Boot",
+    "b": "Ishmaelite",
+    "w": 7
+   },
+   {
+    "a": "Corker",
+    "b": "Jackson",
+    "w": 7
+   },
+   {
+    "a": "Ishmaelite",
+    "b": "Jackson",
+    "w": 6
+   },
+   {
+    "a": "Ishmaelia",
+    "b": "Jackson",
+    "w": 6
+   },
+   {
+    "a": "Boot",
+    "b": "Dressler",
+    "w": 6
+   },
+   {
+    "a": "Ishmaelite",
+    "b": "Salter",
+    "w": 5
+   },
+   {
+    "a": "Copper",
+    "b": "Ishmaelite",
+    "w": 5
+   },
+   {
+    "a": "Ishmaelite",
+    "b": "Shumble",
+    "w": 5
+   },
+   {
+    "a": "Corker",
+    "b": "Dressler",
+    "w": 5
+   },
+   {
+    "a": "Boot",
+    "b": "Corker",
+    "w": 4
+   },
+   {
+    "a": "Corker",
+    "b": "Ishmaelia",
+    "w": 4
+   },
+   {
+    "a": "Boot",
+    "b": "Jackson",
+    "w": 4
+   },
+   {
+    "a": "Ishmaelite",
+    "b": "Pigge",
+    "w": 3
+   },
+   {
+    "a": "Jackson",
+    "b": "Pigge",
+    "w": 3
+   },
+   {
+    "a": "Jackson",
+    "b": "Shumble",
+    "w": 3
+   },
+   {
+    "a": "Dressler",
+    "b": "Ishmaelite",
+    "w": 3
+   },
+   {
+    "a": "Dressler",
+    "b": "Jackson",
+    "w": 3
+   }
+  ],
+  "slices": 10,
+  "method": "The most-named proper nouns in HathiTrust's per-page word counts (can include places). Two are linked when named on the same page 3+ times. Columns are tenths of the book."
+ }
+}

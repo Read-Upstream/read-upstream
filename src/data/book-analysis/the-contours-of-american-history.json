@@ -1,0 +1,886 @@
+{
+ "slug": "the-contours-of-american-history",
+ "source": {
+  "name": "HathiTrust",
+  "id": "mdp.39015002134560",
+  "title": "The contours of American history.",
+  "url": "https://babel.hathitrust.org/cgi/pt?id=mdp.39015002134560",
+  "edition": "1961"
+ },
+ "method": "word-counts",
+ "auto": true,
+ "role": "page",
+ "label": null,
+ "words": 182932,
+ "sentences": 7501,
+ "pages": 509,
+ "hours_silent": 12.2,
+ "hours_aloud": 20.3,
+ "difficulty": {
+  "fk_grade": 14.1,
+  "words_per_sentence": 24.4,
+  "median_sentence": null,
+  "long_sentence_share": null,
+  "syllables_per_word": 1.71
+ },
+ "dialogue_share": null,
+ "generated": "2026-12-10",
+ "vocabulary": {
+  "unique_words": 11627,
+  "ttr_1000": 0.477,
+  "rare_share": 0.0327,
+  "distinctive": [
+   {
+    "w": "mercantilists",
+    "n": 67
+   },
+   {
+    "w": "mercantilist",
+    "n": 132
+   },
+   {
+    "w": "mercantilism",
+    "n": 196
+   },
+   {
+    "w": "physiocratic",
+    "n": 14
+   },
+   {
+    "w": "physiocrats",
+    "n": 18
+   },
+   {
+    "w": "expansionists",
+    "n": 17
+   },
+   {
+    "w": "laissez",
+    "n": 332
+   },
+   {
+    "w": "nabobs",
+    "n": 11
+   },
+   {
+    "w": "syndicalist",
+    "n": 78
+   },
+   {
+    "w": "agrarians",
+    "n": 19
+   },
+   {
+    "w": "antislavery",
+    "n": 46
+   },
+   {
+    "w": "nabob",
+    "n": 14
+   },
+   {
+    "w": "industrialism",
+    "n": 17
+   },
+   {
+    "w": "faire",
+    "n": 332
+   },
+   {
+    "w": "reassertion",
+    "n": 11
+   },
+   {
+    "w": "expansionist",
+    "n": 67
+   },
+   {
+    "w": "thoroughgoing",
+    "n": 10
+   },
+   {
+    "w": "syndicalism",
+    "n": 24
+   },
+   {
+    "w": "reasserted",
+    "n": 19
+   },
+   {
+    "w": "gentry",
+    "n": 138
+   },
+   {
+    "w": "abolitionism",
+    "n": 8
+   },
+   {
+    "w": "reformers",
+    "n": 97
+   },
+   {
+    "w": "spokesmen",
+    "n": 34
+   },
+   {
+    "w": "expansionism",
+    "n": 14
+   }
+  ],
+  "words_to_know": [
+   {
+    "w": "laissez",
+    "n": 332
+   },
+   {
+    "w": "faire",
+    "n": 332
+   },
+   {
+    "w": "mercantilism",
+    "n": 196
+   },
+   {
+    "w": "gentry",
+    "n": 138
+   },
+   {
+    "w": "reformers",
+    "n": 97
+   },
+   {
+    "w": "syndicalist",
+    "n": 78
+   },
+   {
+    "w": "expansionist",
+    "n": 67
+   },
+   {
+    "w": "southerners",
+    "n": 57
+   },
+   {
+    "w": "agrarian",
+    "n": 50
+   },
+   {
+    "w": "antislavery",
+    "n": 46
+   },
+   {
+    "w": "individualism",
+    "n": 42
+   },
+   {
+    "w": "spokesmen",
+    "n": 34
+   },
+   {
+    "w": "planters",
+    "n": 32
+   },
+   {
+    "w": "northerners",
+    "n": 30
+   },
+   {
+    "w": "surpluses",
+    "n": 29
+   },
+   {
+    "w": "symbolized",
+    "n": 28
+   },
+   {
+    "w": "axiom",
+    "n": 27
+   },
+   {
+    "w": "westerners",
+    "n": 25
+   },
+   {
+    "w": "syndicalism",
+    "n": 24
+   },
+   {
+    "w": "feudalism",
+    "n": 24
+   },
+   {
+    "w": "bluntly",
+    "n": 23
+   },
+   {
+    "w": "oligarchy",
+    "n": 22
+   },
+   {
+    "w": "candidly",
+    "n": 22
+   },
+   {
+    "w": "aristocracy",
+    "n": 21
+   },
+   {
+    "w": "agitation",
+    "n": 20
+   },
+   {
+    "w": "republicanism",
+    "n": 19
+   },
+   {
+    "w": "reasserted",
+    "n": 19
+   },
+   {
+    "w": "pragmatism",
+    "n": 19
+   },
+   {
+    "w": "planter",
+    "n": 19
+   },
+   {
+    "w": "manifested",
+    "n": 19
+   }
+  ]
+ },
+ "arc": {
+  "points": [
+   -0.658,
+   -0.542,
+   -0.389,
+   -0.241,
+   -0.143,
+   0.009,
+   0.181,
+   0.383,
+   0.574,
+   0.765,
+   0.903,
+   0.965,
+   0.989,
+   1.112,
+   1.214,
+   1.276,
+   1.213,
+   1.216,
+   1.206,
+   1.2,
+   1.22,
+   1.268,
+   1.226,
+   1.212,
+   1.188,
+   1.315,
+   1.326,
+   1.376,
+   1.248,
+   1.078,
+   0.788,
+   0.479,
+   0.199,
+   -0.028,
+   -0.336,
+   -0.533,
+   -0.714,
+   -0.538,
+   -0.273,
+   0.114,
+   0.435,
+   0.801,
+   1.145,
+   1.486,
+   1.626,
+   1.653,
+   1.369,
+   1.006,
+   0.66,
+   0.399,
+   -0.039,
+   -0.56,
+   -1.168,
+   -1.586,
+   -1.926,
+   -2.009,
+   -2.1,
+   -2.287,
+   -2.398,
+   -2.369,
+   -2.316,
+   -2.008,
+   -1.666,
+   -1.306,
+   -1.185,
+   -1.074,
+   -0.848,
+   -0.698,
+   -0.546,
+   -0.252,
+   -0.153,
+   -0.117,
+   -0.215,
+   -0.174,
+   -0.082,
+   -0.066,
+   -0.001,
+   -0.046,
+   -0.189,
+   -0.271,
+   -0.455,
+   -0.395,
+   -0.447,
+   -0.44,
+   -0.402,
+   -0.433,
+   -0.295,
+   -0.079,
+   0.088,
+   0.276,
+   0.274,
+   0.298,
+   0.253,
+   0.167,
+   0.12,
+   -0.119,
+   -0.294,
+   -0.485,
+   -0.643,
+   -0.769
+  ],
+  "chapter_marks": [],
+  "method": "VADER word sentiment on each page's word counts (no text), 100 equal slices, smoothed, z-scored"
+ },
+ "cast": {
+  "nodes": [
+   {
+    "id": "America",
+    "mentions": 273,
+    "first_chapter": 1,
+    "by_chapter": [
+     9,
+     28,
+     36,
+     41,
+     20,
+     13,
+     22,
+     22,
+     44,
+     38
+    ]
+   },
+   {
+    "id": "John",
+    "mentions": 234,
+    "first_chapter": 1,
+    "by_chapter": [
+     11,
+     19,
+     37,
+     31,
+     19,
+     8,
+     13,
+     10,
+     10,
+     76
+    ]
+   },
+   {
+    "id": "England",
+    "mentions": 231,
+    "first_chapter": 1,
+    "by_chapter": [
+     51,
+     68,
+     32,
+     25,
+     7,
+     11,
+     10,
+     5,
+     5,
+     17
+    ]
+   },
+   {
+    "id": "Adams",
+    "mentions": 214,
+    "first_chapter": 1,
+    "by_chapter": [
+     1,
+     44,
+     46,
+     48,
+     39,
+     4,
+     1,
+     10,
+     3,
+     18
+    ]
+   },
+   {
+    "id": "Madison",
+    "mentions": 165,
+    "first_chapter": 1,
+    "by_chapter": [
+     1,
+     3,
+     52,
+     80,
+     9,
+     4,
+     1,
+     1,
+     0,
+     14
+    ]
+   },
+   {
+    "id": "Jefferson",
+    "mentions": 162,
+    "first_chapter": 2,
+    "by_chapter": [
+     0,
+     5,
+     57,
+     82,
+     4,
+     1,
+     2,
+     0,
+     0,
+     11
+    ]
+   },
+   {
+    "id": "William",
+    "mentions": 142,
+    "first_chapter": 1,
+    "by_chapter": [
+     8,
+     10,
+     3,
+     8,
+     14,
+     9,
+     13,
+     7,
+     5,
+     65
+    ]
+   },
+   {
+    "id": "Shaftesbury",
+    "mentions": 123,
+    "first_chapter": 1,
+    "by_chapter": [
+     87,
+     15,
+     1,
+     1,
+     0,
+     1,
+     0,
+     2,
+     0,
+     16
+    ]
+   },
+   {
+    "id": "Roosevelt",
+    "mentions": 114,
+    "first_chapter": 8,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     36,
+     51,
+     27
+    ]
+   },
+   {
+    "id": "James",
+    "mentions": 113,
+    "first_chapter": 1,
+    "by_chapter": [
+     6,
+     9,
+     8,
+     8,
+     4,
+     3,
+     24,
+     4,
+     4,
+     43
+    ]
+   },
+   {
+    "id": "York",
+    "mentions": 113,
+    "first_chapter": 2,
+    "by_chapter": [
+     0,
+     27,
+     9,
+     8,
+     19,
+     22,
+     9,
+     2,
+     3,
+     14
+    ]
+   },
+   {
+    "id": "Hoover",
+    "mentions": 100,
+    "first_chapter": 8,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     3,
+     84,
+     13
+    ]
+   }
+  ],
+  "edges": [
+   {
+    "a": "America",
+    "b": "England",
+    "w": 63
+   },
+   {
+    "a": "Adams",
+    "b": "John",
+    "w": 56
+   },
+   {
+    "a": "America",
+    "b": "John",
+    "w": 55
+   },
+   {
+    "a": "England",
+    "b": "John",
+    "w": 52
+   },
+   {
+    "a": "Adams",
+    "b": "America",
+    "w": 43
+   },
+   {
+    "a": "Jefferson",
+    "b": "Madison",
+    "w": 40
+   },
+   {
+    "a": "John",
+    "b": "Madison",
+    "w": 37
+   },
+   {
+    "a": "Jefferson",
+    "b": "John",
+    "w": 37
+   },
+   {
+    "a": "Adams",
+    "b": "England",
+    "w": 36
+   },
+   {
+    "a": "Adams",
+    "b": "Madison",
+    "w": 36
+   },
+   {
+    "a": "John",
+    "b": "William",
+    "w": 34
+   },
+   {
+    "a": "America",
+    "b": "Jefferson",
+    "w": 33
+   },
+   {
+    "a": "John",
+    "b": "York",
+    "w": 32
+   },
+   {
+    "a": "James",
+    "b": "John",
+    "w": 31
+   },
+   {
+    "a": "America",
+    "b": "Roosevelt",
+    "w": 31
+   },
+   {
+    "a": "Adams",
+    "b": "Jefferson",
+    "w": 30
+   },
+   {
+    "a": "England",
+    "b": "York",
+    "w": 29
+   },
+   {
+    "a": "America",
+    "b": "Madison",
+    "w": 28
+   },
+   {
+    "a": "England",
+    "b": "Shaftesbury",
+    "w": 27
+   },
+   {
+    "a": "England",
+    "b": "Jefferson",
+    "w": 27
+   },
+   {
+    "a": "America",
+    "b": "William",
+    "w": 26
+   },
+   {
+    "a": "England",
+    "b": "James",
+    "w": 26
+   },
+   {
+    "a": "England",
+    "b": "William",
+    "w": 25
+   },
+   {
+    "a": "America",
+    "b": "James",
+    "w": 25
+   },
+   {
+    "a": "England",
+    "b": "Madison",
+    "w": 24
+   },
+   {
+    "a": "America",
+    "b": "York",
+    "w": 23
+   },
+   {
+    "a": "James",
+    "b": "Madison",
+    "w": 22
+   },
+   {
+    "a": "James",
+    "b": "William",
+    "w": 22
+   },
+   {
+    "a": "William",
+    "b": "York",
+    "w": 21
+   },
+   {
+    "a": "Adams",
+    "b": "York",
+    "w": 20
+   },
+   {
+    "a": "James",
+    "b": "Jefferson",
+    "w": 19
+   },
+   {
+    "a": "James",
+    "b": "York",
+    "w": 18
+   },
+   {
+    "a": "Adams",
+    "b": "James",
+    "w": 18
+   },
+   {
+    "a": "Madison",
+    "b": "William",
+    "w": 17
+   },
+   {
+    "a": "John",
+    "b": "Shaftesbury",
+    "w": 15
+   },
+   {
+    "a": "John",
+    "b": "Roosevelt",
+    "w": 15
+   },
+   {
+    "a": "America",
+    "b": "Hoover",
+    "w": 15
+   },
+   {
+    "a": "Adams",
+    "b": "William",
+    "w": 14
+   },
+   {
+    "a": "Jefferson",
+    "b": "William",
+    "w": 14
+   },
+   {
+    "a": "Hoover",
+    "b": "Roosevelt",
+    "w": 13
+   },
+   {
+    "a": "Hoover",
+    "b": "John",
+    "w": 13
+   },
+   {
+    "a": "Jefferson",
+    "b": "York",
+    "w": 12
+   },
+   {
+    "a": "America",
+    "b": "Shaftesbury",
+    "w": 11
+   },
+   {
+    "a": "England",
+    "b": "Roosevelt",
+    "w": 10
+   },
+   {
+    "a": "James",
+    "b": "Shaftesbury",
+    "w": 9
+   },
+   {
+    "a": "Madison",
+    "b": "York",
+    "w": 9
+   },
+   {
+    "a": "Madison",
+    "b": "Shaftesbury",
+    "w": 8
+   },
+   {
+    "a": "Hoover",
+    "b": "William",
+    "w": 8
+   },
+   {
+    "a": "Hoover",
+    "b": "James",
+    "w": 8
+   },
+   {
+    "a": "Shaftesbury",
+    "b": "William",
+    "w": 7
+   },
+   {
+    "a": "Adams",
+    "b": "Shaftesbury",
+    "w": 7
+   },
+   {
+    "a": "Roosevelt",
+    "b": "William",
+    "w": 7
+   },
+   {
+    "a": "James",
+    "b": "Roosevelt",
+    "w": 7
+   },
+   {
+    "a": "Adams",
+    "b": "Roosevelt",
+    "w": 6
+   },
+   {
+    "a": "Roosevelt",
+    "b": "York",
+    "w": 6
+   },
+   {
+    "a": "Jefferson",
+    "b": "Shaftesbury",
+    "w": 5
+   },
+   {
+    "a": "Adams",
+    "b": "Hoover",
+    "w": 5
+   },
+   {
+    "a": "England",
+    "b": "Hoover",
+    "w": 5
+   },
+   {
+    "a": "Shaftesbury",
+    "b": "York",
+    "w": 4
+   },
+   {
+    "a": "Hoover",
+    "b": "Madison",
+    "w": 4
+   },
+   {
+    "a": "Hoover",
+    "b": "York",
+    "w": 3
+   },
+   {
+    "a": "Hoover",
+    "b": "Shaftesbury",
+    "w": 3
+   },
+   {
+    "a": "Hoover",
+    "b": "Jefferson",
+    "w": 3
+   }
+  ],
+  "slices": 10,
+  "method": "The most-named proper nouns in HathiTrust's per-page word counts (can include places). Two are linked when named on the same page 3+ times. Columns are tenths of the book."
+ }
+}

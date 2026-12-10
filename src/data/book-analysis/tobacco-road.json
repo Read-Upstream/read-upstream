@@ -1,0 +1,866 @@
+{
+ "slug": "tobacco-road",
+ "source": {
+  "name": "HathiTrust",
+  "id": "inu.30000005495308",
+  "title": "Tobacco road.",
+  "url": "https://babel.hathitrust.org/cgi/pt?id=inu.30000005495308",
+  "edition": "1932"
+ },
+ "method": "word-counts",
+ "auto": true,
+ "role": "page",
+ "label": null,
+ "words": 61577,
+ "sentences": 4291,
+ "pages": 251,
+ "hours_silent": 4.1,
+ "hours_aloud": 6.8,
+ "difficulty": {
+  "fk_grade": 4.6,
+  "words_per_sentence": 14.4,
+  "median_sentence": null,
+  "long_sentence_share": null,
+  "syllables_per_word": 1.23
+ },
+ "dialogue_share": null,
+ "generated": "2026-12-10",
+ "vocabulary": {
+  "unique_words": 3655,
+  "ttr_1000": 0.347,
+  "rare_share": 0.0301,
+  "distinctive": [
+   {
+    "w": "chinaberry",
+    "n": 30
+   },
+   {
+    "w": "durn",
+    "n": 46
+   },
+   {
+    "w": "harelip",
+    "n": 10
+   },
+   {
+    "w": "knowed",
+    "n": 35
+   },
+   {
+    "w": "sedge",
+    "n": 53
+   },
+   {
+    "w": "turnips",
+    "n": 83
+   },
+   {
+    "w": "noway",
+    "n": 13
+   },
+   {
+    "w": "guano",
+    "n": 30
+   },
+   {
+    "w": "blackjack",
+    "n": 43
+   },
+   {
+    "w": "snuff",
+    "n": 37
+   },
+   {
+    "w": "plowing",
+    "n": 17
+   },
+   {
+    "w": "overalls",
+    "n": 22
+   },
+   {
+    "w": "turnip",
+    "n": 13
+   },
+   {
+    "w": "thicket",
+    "n": 9
+   },
+   {
+    "w": "chute",
+    "n": 27
+   },
+   {
+    "w": "broom",
+    "n": 40
+   },
+   {
+    "w": "reckon",
+    "n": 80
+   },
+   {
+    "w": "sinful",
+    "n": 30
+   },
+   {
+    "w": "pallet",
+    "n": 17
+   },
+   {
+    "w": "quilts",
+    "n": 8
+   },
+   {
+    "w": "negroes",
+    "n": 13
+   },
+   {
+    "w": "rotted",
+    "n": 8
+   },
+   {
+    "w": "cuss",
+    "n": 8
+   },
+   {
+    "w": "niggers",
+    "n": 10
+   }
+  ],
+  "words_to_know": [
+   {
+    "w": "turnips",
+    "n": 83
+   },
+   {
+    "w": "sedge",
+    "n": 53
+   },
+   {
+    "w": "blackjack",
+    "n": 43
+   },
+   {
+    "w": "snuff",
+    "n": 37
+   },
+   {
+    "w": "knowed",
+    "n": 35
+   },
+   {
+    "w": "guano",
+    "n": 30
+   },
+   {
+    "w": "chute",
+    "n": 27
+   },
+   {
+    "w": "overalls",
+    "n": 22
+   },
+   {
+    "w": "plowing",
+    "n": 17
+   },
+   {
+    "w": "pallet",
+    "n": 17
+   },
+   {
+    "w": "turnip",
+    "n": 13
+   },
+   {
+    "w": "negroes",
+    "n": 13
+   },
+   {
+    "w": "rations",
+    "n": 10
+   },
+   {
+    "w": "niggers",
+    "n": 10
+   },
+   {
+    "w": "thicket",
+    "n": 9
+   },
+   {
+    "w": "nostrils",
+    "n": 9
+   },
+   {
+    "w": "mules",
+    "n": 9
+   },
+   {
+    "w": "jerked",
+    "n": 9
+   },
+   {
+    "w": "twigs",
+    "n": 8
+   },
+   {
+    "w": "rotted",
+    "n": 8
+   },
+   {
+    "w": "quilts",
+    "n": 8
+   },
+   {
+    "w": "preachers",
+    "n": 7
+   },
+   {
+    "w": "hussy",
+    "n": 7
+   },
+   {
+    "w": "blackened",
+    "n": 7
+   },
+   {
+    "w": "baling",
+    "n": 7
+   },
+   {
+    "w": "shingles",
+    "n": 6
+   },
+   {
+    "w": "schoolhouse",
+    "n": 6
+   },
+   {
+    "w": "kneel",
+    "n": 6
+   },
+   {
+    "w": "wormy",
+    "n": 5
+   },
+   {
+    "w": "scoops",
+    "n": 5
+   }
+  ]
+ },
+ "arc": {
+  "points": [
+   1.091,
+   0.876,
+   0.67,
+   0.549,
+   0.426,
+   0.21,
+   -0.08,
+   -0.354,
+   -0.611,
+   -0.679,
+   -0.675,
+   -0.579,
+   -0.544,
+   -0.546,
+   -0.564,
+   -0.513,
+   -0.526,
+   -0.564,
+   -0.676,
+   -0.855,
+   -1.066,
+   -1.229,
+   -1.206,
+   -1.149,
+   -1.003,
+   -0.86,
+   -0.59,
+   -0.363,
+   -0.021,
+   0.204,
+   0.414,
+   0.446,
+   0.356,
+   0.115,
+   -0.061,
+   -0.312,
+   -0.524,
+   -0.812,
+   -0.947,
+   -1.058,
+   -1.077,
+   -0.821,
+   -0.423,
+   0.007,
+   0.346,
+   0.746,
+   1.184,
+   1.642,
+   2.046,
+   2.439,
+   2.577,
+   2.539,
+   2.451,
+   2.419,
+   2.28,
+   2.072,
+   1.724,
+   1.472,
+   1.111,
+   0.784,
+   0.579,
+   0.303,
+   0.065,
+   -0.173,
+   -0.368,
+   -0.56,
+   -0.846,
+   -1.033,
+   -1.076,
+   -1.102,
+   -0.991,
+   -0.878,
+   -0.675,
+   -0.466,
+   -0.136,
+   0.193,
+   0.548,
+   0.819,
+   1.016,
+   1.069,
+   1.035,
+   0.862,
+   0.704,
+   0.458,
+   0.218,
+   -0.113,
+   -0.38,
+   -0.621,
+   -0.784,
+   -0.887,
+   -0.861,
+   -0.903,
+   -0.919,
+   -0.931,
+   -0.83,
+   -0.847,
+   -0.84,
+   -0.836,
+   -0.825,
+   -0.89
+  ],
+  "chapter_marks": [],
+  "method": "VADER word sentiment on each page's word counts (no text), 100 equal slices, smoothed, z-scored"
+ },
+ "cast": {
+  "nodes": [
+   {
+    "id": "Jeeter",
+    "mentions": 557,
+    "first_chapter": 1,
+    "by_chapter": [
+     45,
+     41,
+     60,
+     55,
+     56,
+     32,
+     62,
+     78,
+     83,
+     45
+    ]
+   },
+   {
+    "id": "Bessie",
+    "mentions": 344,
+    "first_chapter": 3,
+    "by_chapter": [
+     0,
+     0,
+     33,
+     14,
+     43,
+     79,
+     30,
+     73,
+     62,
+     10
+    ]
+   },
+   {
+    "id": "Lov",
+    "mentions": 239,
+    "first_chapter": 1,
+    "by_chapter": [
+     60,
+     74,
+     36,
+     9,
+     8,
+     2,
+     3,
+     1,
+     11,
+     35
+    ]
+   },
+   {
+    "id": "Ada",
+    "mentions": 173,
+    "first_chapter": 1,
+    "by_chapter": [
+     12,
+     15,
+     23,
+     16,
+     21,
+     13,
+     17,
+     15,
+     23,
+     18
+    ]
+   },
+   {
+    "id": "Ellie",
+    "mentions": 169,
+    "first_chapter": 1,
+    "by_chapter": [
+     9,
+     47,
+     25,
+     21,
+     6,
+     14,
+     12,
+     4,
+     9,
+     22
+    ]
+   },
+   {
+    "id": "Pearl",
+    "mentions": 90,
+    "first_chapter": 1,
+    "by_chapter": [
+     32,
+     20,
+     14,
+     5,
+     2,
+     0,
+     1,
+     0,
+     3,
+     13
+    ]
+   },
+   {
+    "id": "Augusta",
+    "mentions": 88,
+    "first_chapter": 1,
+    "by_chapter": [
+     6,
+     14,
+     3,
+     13,
+     5,
+     1,
+     12,
+     15,
+     11,
+     8
+    ]
+   },
+   {
+    "id": "Fuller",
+    "mentions": 74,
+    "first_chapter": 1,
+    "by_chapter": [
+     4,
+     8,
+     1,
+     10,
+     21,
+     7,
+     9,
+     7,
+     2,
+     5
+    ]
+   },
+   {
+    "id": "Tom",
+    "mentions": 67,
+    "first_chapter": 4,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     11,
+     12,
+     0,
+     0,
+     0,
+     43,
+     1
+    ]
+   },
+   {
+    "id": "Lester",
+    "mentions": 45,
+    "first_chapter": 1,
+    "by_chapter": [
+     7,
+     0,
+     9,
+     3,
+     8,
+     4,
+     0,
+     3,
+     6,
+     5
+    ]
+   },
+   {
+    "id": "Belle",
+    "mentions": 21,
+    "first_chapter": 1,
+    "by_chapter": [
+     1,
+     0,
+     0,
+     3,
+     6,
+     0,
+     2,
+     0,
+     0,
+     9
+    ]
+   },
+   {
+    "id": "Lizzie",
+    "mentions": 21,
+    "first_chapter": 1,
+    "by_chapter": [
+     1,
+     0,
+     0,
+     3,
+     6,
+     0,
+     2,
+     0,
+     0,
+     9
+    ]
+   }
+  ],
+  "edges": [
+   {
+    "a": "Bessie",
+    "b": "Jeeter",
+    "w": 101
+   },
+   {
+    "a": "Ada",
+    "b": "Jeeter",
+    "w": 87
+   },
+   {
+    "a": "Ellie",
+    "b": "Jeeter",
+    "w": 78
+   },
+   {
+    "a": "Jeeter",
+    "b": "Lov",
+    "w": 71
+   },
+   {
+    "a": "Augusta",
+    "b": "Jeeter",
+    "w": 54
+   },
+   {
+    "a": "Ada",
+    "b": "Ellie",
+    "w": 53
+   },
+   {
+    "a": "Ada",
+    "b": "Bessie",
+    "w": 48
+   },
+   {
+    "a": "Ellie",
+    "b": "Lov",
+    "w": 45
+   },
+   {
+    "a": "Bessie",
+    "b": "Ellie",
+    "w": 44
+   },
+   {
+    "a": "Fuller",
+    "b": "Jeeter",
+    "w": 41
+   },
+   {
+    "a": "Ada",
+    "b": "Lov",
+    "w": 37
+   },
+   {
+    "a": "Jeeter",
+    "b": "Pearl",
+    "w": 33
+   },
+   {
+    "a": "Lov",
+    "b": "Pearl",
+    "w": 31
+   },
+   {
+    "a": "Jeeter",
+    "b": "Lester",
+    "w": 27
+   },
+   {
+    "a": "Augusta",
+    "b": "Bessie",
+    "w": 26
+   },
+   {
+    "a": "Augusta",
+    "b": "Ellie",
+    "w": 23
+   },
+   {
+    "a": "Ada",
+    "b": "Augusta",
+    "w": 22
+   },
+   {
+    "a": "Ada",
+    "b": "Fuller",
+    "w": 21
+   },
+   {
+    "a": "Bessie",
+    "b": "Fuller",
+    "w": 21
+   },
+   {
+    "a": "Augusta",
+    "b": "Fuller",
+    "w": 20
+   },
+   {
+    "a": "Ellie",
+    "b": "Pearl",
+    "w": 19
+   },
+   {
+    "a": "Bessie",
+    "b": "Lester",
+    "w": 19
+   },
+   {
+    "a": "Augusta",
+    "b": "Lov",
+    "w": 18
+   },
+   {
+    "a": "Ada",
+    "b": "Pearl",
+    "w": 16
+   },
+   {
+    "a": "Jeeter",
+    "b": "Tom",
+    "w": 16
+   },
+   {
+    "a": "Lester",
+    "b": "Lov",
+    "w": 15
+   },
+   {
+    "a": "Ada",
+    "b": "Lester",
+    "w": 15
+   },
+   {
+    "a": "Bessie",
+    "b": "Lov",
+    "w": 15
+   },
+   {
+    "a": "Fuller",
+    "b": "Lov",
+    "w": 14
+   },
+   {
+    "a": "Belle",
+    "b": "Lizzie",
+    "w": 14
+   },
+   {
+    "a": "Ellie",
+    "b": "Lester",
+    "w": 14
+   },
+   {
+    "a": "Ellie",
+    "b": "Fuller",
+    "w": 13
+   },
+   {
+    "a": "Augusta",
+    "b": "Pearl",
+    "w": 13
+   },
+   {
+    "a": "Belle",
+    "b": "Jeeter",
+    "w": 11
+   },
+   {
+    "a": "Jeeter",
+    "b": "Lizzie",
+    "w": 11
+   },
+   {
+    "a": "Ada",
+    "b": "Belle",
+    "w": 11
+   },
+   {
+    "a": "Ada",
+    "b": "Lizzie",
+    "w": 11
+   },
+   {
+    "a": "Fuller",
+    "b": "Lester",
+    "w": 11
+   },
+   {
+    "a": "Ada",
+    "b": "Tom",
+    "w": 11
+   },
+   {
+    "a": "Bessie",
+    "b": "Tom",
+    "w": 10
+   },
+   {
+    "a": "Belle",
+    "b": "Fuller",
+    "w": 8
+   },
+   {
+    "a": "Fuller",
+    "b": "Lizzie",
+    "w": 8
+   },
+   {
+    "a": "Fuller",
+    "b": "Tom",
+    "w": 8
+   },
+   {
+    "a": "Bessie",
+    "b": "Pearl",
+    "w": 7
+   },
+   {
+    "a": "Lester",
+    "b": "Pearl",
+    "w": 6
+   },
+   {
+    "a": "Fuller",
+    "b": "Pearl",
+    "w": 6
+   },
+   {
+    "a": "Belle",
+    "b": "Pearl",
+    "w": 6
+   },
+   {
+    "a": "Lizzie",
+    "b": "Pearl",
+    "w": 6
+   },
+   {
+    "a": "Augusta",
+    "b": "Tom",
+    "w": 6
+   },
+   {
+    "a": "Augusta",
+    "b": "Belle",
+    "w": 6
+   },
+   {
+    "a": "Augusta",
+    "b": "Lizzie",
+    "w": 6
+   },
+   {
+    "a": "Belle",
+    "b": "Lov",
+    "w": 5
+   },
+   {
+    "a": "Lizzie",
+    "b": "Lov",
+    "w": 5
+   },
+   {
+    "a": "Augusta",
+    "b": "Lester",
+    "w": 5
+   },
+   {
+    "a": "Belle",
+    "b": "Tom",
+    "w": 5
+   },
+   {
+    "a": "Lizzie",
+    "b": "Tom",
+    "w": 5
+   },
+   {
+    "a": "Belle",
+    "b": "Ellie",
+    "w": 4
+   },
+   {
+    "a": "Ellie",
+    "b": "Lizzie",
+    "w": 4
+   },
+   {
+    "a": "Ellie",
+    "b": "Tom",
+    "w": 3
+   }
+  ],
+  "slices": 10,
+  "method": "The most-named proper nouns in HathiTrust's per-page word counts (can include places). Two are linked when named on the same page 3+ times. Columns are tenths of the book."
+ }
+}

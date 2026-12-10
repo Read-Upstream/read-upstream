@@ -1,0 +1,856 @@
+{
+ "slug": "the-weirdest-people-in-the-world",
+ "source": {
+  "name": "HathiTrust",
+  "id": "ucbk.ark:/28722/h2mk65s07",
+  "title": "The WEIRDest people in the world : how the West became psychologically peculiar and particularly prosperous /",
+  "url": "https://babel.hathitrust.org/cgi/pt?id=ucbk.ark:/28722/h2mk65s07",
+  "edition": "2020"
+ },
+ "method": "word-counts",
+ "auto": true,
+ "role": "page",
+ "label": null,
+ "words": 212211,
+ "sentences": 14008,
+ "pages": 713,
+ "hours_silent": 14.1,
+ "hours_aloud": 23.6,
+ "difficulty": {
+  "fk_grade": 11.5,
+  "words_per_sentence": 15.1,
+  "median_sentence": null,
+  "long_sentence_share": null,
+  "syllables_per_word": 1.79
+ },
+ "dialogue_share": null,
+ "generated": "2026-12-10",
+ "vocabulary": {
+  "unique_words": 14948,
+  "ttr_1000": 0.479,
+  "rare_share": 0.0502,
+  "distinctive": [
+   {
+    "w": "polygynous",
+    "n": 94
+   },
+   {
+    "w": "mentalizing",
+    "n": 18
+   },
+   {
+    "w": "levirate",
+    "n": 29
+   },
+   {
+    "w": "universalizing",
+    "n": 24
+   },
+   {
+    "w": "intergroup",
+    "n": 151
+   },
+   {
+    "w": "polyandrous",
+    "n": 14
+   },
+   {
+    "w": "chiefdoms",
+    "n": 36
+   },
+   {
+    "w": "ethnolinguistic",
+    "n": 22
+   },
+   {
+    "w": "universalistic",
+    "n": 9
+   },
+   {
+    "w": "canonists",
+    "n": 10
+   },
+   {
+    "w": "premodern",
+    "n": 33
+   },
+   {
+    "w": "polygyny",
+    "n": 38
+   },
+   {
+    "w": "unscrambling",
+    "n": 9
+   },
+   {
+    "w": "residentially",
+    "n": 8
+   },
+   {
+    "w": "preindustrial",
+    "n": 22
+   },
+   {
+    "w": "kindreds",
+    "n": 15
+   },
+   {
+    "w": "impersonal",
+    "n": 234
+   },
+   {
+    "w": "patrilineal",
+    "n": 36
+   },
+   {
+    "w": "kinship",
+    "n": 326
+   },
+   {
+    "w": "relationally",
+    "n": 9
+   },
+   {
+    "w": "coevolution",
+    "n": 11
+   },
+   {
+    "w": "dispositional",
+    "n": 14
+   },
+   {
+    "w": "incorporations",
+    "n": 9
+   },
+   {
+    "w": "kinfolk",
+    "n": 19
+   }
+  ],
+  "words_to_know": [
+   {
+    "w": "kinship",
+    "n": 326
+   },
+   {
+    "w": "impersonal",
+    "n": 234
+   },
+   {
+    "w": "intergroup",
+    "n": 151
+   },
+   {
+    "w": "individualism",
+    "n": 99
+   },
+   {
+    "w": "relational",
+    "n": 82
+   },
+   {
+    "w": "monogamous",
+    "n": 81
+   },
+   {
+    "w": "guilds",
+    "n": 73
+   },
+   {
+    "w": "urbanization",
+    "n": 69
+   },
+   {
+    "w": "prohibitions",
+    "n": 69
+   },
+   {
+    "w": "individualistic",
+    "n": 67
+   },
+   {
+    "w": "gatherers",
+    "n": 61
+   },
+   {
+    "w": "taboos",
+    "n": 58
+   },
+   {
+    "w": "conformity",
+    "n": 58
+   },
+   {
+    "w": "monasteries",
+    "n": 56
+   },
+   {
+    "w": "inclinations",
+    "n": 49
+   },
+   {
+    "w": "lineages",
+    "n": 48
+   },
+   {
+    "w": "patrilineal",
+    "n": 36
+   },
+   {
+    "w": "egalitarian",
+    "n": 36
+   },
+   {
+    "w": "interdependence",
+    "n": 34
+   },
+   {
+    "w": "priming",
+    "n": 31
+   },
+   {
+    "w": "forbids",
+    "n": 31
+   },
+   {
+    "w": "anthropological",
+    "n": 31
+   },
+   {
+    "w": "percentile",
+    "n": 28
+   },
+   {
+    "w": "faiths",
+    "n": 28
+   },
+   {
+    "w": "anthropologists",
+    "n": 28
+   },
+   {
+    "w": "literate",
+    "n": 27
+   },
+   {
+    "w": "incestuous",
+    "n": 27
+   },
+   {
+    "w": "anthropologist",
+    "n": 26
+   },
+   {
+    "w": "undergraduates",
+    "n": 25
+   },
+   {
+    "w": "primes",
+    "n": 25
+   }
+  ]
+ },
+ "arc": {
+  "points": [
+   1.246,
+   1.047,
+   0.844,
+   0.627,
+   0.444,
+   -0.061,
+   -0.306,
+   -0.521,
+   -0.682,
+   -0.798,
+   -0.807,
+   -0.765,
+   -0.689,
+   -0.615,
+   -0.418,
+   -0.336,
+   -0.261,
+   -0.256,
+   -0.278,
+   -0.348,
+   -0.398,
+   -0.442,
+   -0.396,
+   -0.389,
+   -0.463,
+   -0.511,
+   -0.388,
+   -0.23,
+   -0.066,
+   0.064,
+   0.243,
+   0.326,
+   0.341,
+   0.504,
+   0.659,
+   0.703,
+   0.689,
+   0.631,
+   0.577,
+   0.386,
+   0.133,
+   -0.06,
+   -0.23,
+   -0.381,
+   -0.526,
+   -0.667,
+   -0.797,
+   -0.946,
+   -0.901,
+   -0.67,
+   -0.424,
+   -0.257,
+   -0.118,
+   0.011,
+   0.183,
+   0.378,
+   0.688,
+   0.976,
+   1.187,
+   1.494,
+   1.782,
+   2.094,
+   2.399,
+   2.614,
+   2.728,
+   2.712,
+   2.584,
+   2.404,
+   2.033,
+   1.645,
+   1.169,
+   0.665,
+   0.276,
+   0.038,
+   -0.189,
+   -0.421,
+   -0.645,
+   -0.79,
+   -0.844,
+   -0.806,
+   -0.74,
+   -0.729,
+   -0.793,
+   -0.84,
+   -0.84,
+   -0.838,
+   -0.752,
+   -0.747,
+   -0.833,
+   -0.878,
+   -0.926,
+   -0.974,
+   -1.026,
+   -1.043,
+   -1.048,
+   -1.208,
+   -1.273,
+   -1.274,
+   -1.316,
+   -1.354
+  ],
+  "chapter_marks": [],
+  "method": "VADER word sentiment on each page's word counts (no text), 100 equal slices, smoothed, z-scored"
+ },
+ "cast": {
+  "nodes": [
+   {
+    "id": "Church",
+    "mentions": 419,
+    "first_chapter": 1,
+    "by_chapter": [
+     8,
+     1,
+     152,
+     80,
+     35,
+     11,
+     39,
+     31,
+     26,
+     36
+    ]
+   },
+   {
+    "id": "Europe",
+    "mentions": 344,
+    "first_chapter": 1,
+    "by_chapter": [
+     25,
+     2,
+     24,
+     34,
+     41,
+     42,
+     75,
+     19,
+     37,
+     45
+    ]
+   },
+   {
+    "id": "Henrich",
+    "mentions": 235,
+    "first_chapter": 1,
+    "by_chapter": [
+     8,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     64,
+     97,
+     66
+    ]
+   },
+   {
+    "id": "Journal",
+    "mentions": 212,
+    "first_chapter": 9,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     70,
+     142
+    ]
+   },
+   {
+    "id": "China",
+    "mentions": 168,
+    "first_chapter": 1,
+    "by_chapter": [
+     6,
+     0,
+     9,
+     36,
+     16,
+     7,
+     15,
+     19,
+     20,
+     40
+    ]
+   },
+   {
+    "id": "Protestantism",
+    "mentions": 132,
+    "first_chapter": 1,
+    "by_chapter": [
+     35,
+     0,
+     0,
+     0,
+     0,
+     3,
+     49,
+     11,
+     19,
+     15
+    ]
+   },
+   {
+    "id": "York",
+    "mentions": 120,
+    "first_chapter": 1,
+    "by_chapter": [
+     5,
+     0,
+     0,
+     1,
+     0,
+     2,
+     0,
+     1,
+     20,
+     91
+    ]
+   },
+   {
+    "id": "Cambridge",
+    "mentions": 109,
+    "first_chapter": 1,
+    "by_chapter": [
+     1,
+     0,
+     0,
+     0,
+     0,
+     1,
+     0,
+     0,
+     23,
+     84
+    ]
+   },
+   {
+    "id": "France",
+    "mentions": 93,
+    "first_chapter": 1,
+    "by_chapter": [
+     2,
+     0,
+     11,
+     11,
+     6,
+     9,
+     14,
+     28,
+     8,
+     4
+    ]
+   },
+   {
+    "id": "England",
+    "mentions": 75,
+    "first_chapter": 1,
+    "by_chapter": [
+     1,
+     0,
+     10,
+     2,
+     8,
+     15,
+     11,
+     7,
+     6,
+     15
+    ]
+   },
+   {
+    "id": "Germany",
+    "mentions": 68,
+    "first_chapter": 1,
+    "by_chapter": [
+     7,
+     0,
+     6,
+     12,
+     7,
+     9,
+     7,
+     11,
+     2,
+     7
+    ]
+   },
+   {
+    "id": "Greif",
+    "mentions": 59,
+    "first_chapter": 1,
+    "by_chapter": [
+     1,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     13,
+     33,
+     12
+    ]
+   }
+  ],
+  "edges": [
+   {
+    "a": "Church",
+    "b": "Europe",
+    "w": 93
+   },
+   {
+    "a": "China",
+    "b": "Europe",
+    "w": 53
+   },
+   {
+    "a": "Journal",
+    "b": "York",
+    "w": 53
+   },
+   {
+    "a": "Cambridge",
+    "b": "Journal",
+    "w": 46
+   },
+   {
+    "a": "Cambridge",
+    "b": "York",
+    "w": 35
+   },
+   {
+    "a": "China",
+    "b": "Church",
+    "w": 33
+   },
+   {
+    "a": "Europe",
+    "b": "Protestantism",
+    "w": 30
+   },
+   {
+    "a": "England",
+    "b": "Europe",
+    "w": 29
+   },
+   {
+    "a": "Church",
+    "b": "Protestantism",
+    "w": 28
+   },
+   {
+    "a": "Europe",
+    "b": "Journal",
+    "w": 28
+   },
+   {
+    "a": "Europe",
+    "b": "France",
+    "w": 25
+   },
+   {
+    "a": "Europe",
+    "b": "Germany",
+    "w": 24
+   },
+   {
+    "a": "Henrich",
+    "b": "Journal",
+    "w": 24
+   },
+   {
+    "a": "Henrich",
+    "b": "York",
+    "w": 23
+   },
+   {
+    "a": "France",
+    "b": "Germany",
+    "w": 23
+   },
+   {
+    "a": "Church",
+    "b": "France",
+    "w": 23
+   },
+   {
+    "a": "Europe",
+    "b": "Henrich",
+    "w": 22
+   },
+   {
+    "a": "China",
+    "b": "Journal",
+    "w": 22
+   },
+   {
+    "a": "Church",
+    "b": "England",
+    "w": 21
+   },
+   {
+    "a": "Cambridge",
+    "b": "Henrich",
+    "w": 20
+   },
+   {
+    "a": "England",
+    "b": "France",
+    "w": 20
+   },
+   {
+    "a": "Cambridge",
+    "b": "Europe",
+    "w": 20
+   },
+   {
+    "a": "Europe",
+    "b": "York",
+    "w": 20
+   },
+   {
+    "a": "China",
+    "b": "Henrich",
+    "w": 20
+   },
+   {
+    "a": "China",
+    "b": "England",
+    "w": 19
+   },
+   {
+    "a": "Church",
+    "b": "Germany",
+    "w": 18
+   },
+   {
+    "a": "China",
+    "b": "York",
+    "w": 17
+   },
+   {
+    "a": "Church",
+    "b": "Henrich",
+    "w": 16
+   },
+   {
+    "a": "England",
+    "b": "Germany",
+    "w": 16
+   },
+   {
+    "a": "Cambridge",
+    "b": "China",
+    "w": 16
+   },
+   {
+    "a": "China",
+    "b": "Germany",
+    "w": 14
+   },
+   {
+    "a": "China",
+    "b": "Greif",
+    "w": 13
+   },
+   {
+    "a": "Germany",
+    "b": "Protestantism",
+    "w": 11
+   },
+   {
+    "a": "China",
+    "b": "France",
+    "w": 11
+   },
+   {
+    "a": "England",
+    "b": "Journal",
+    "w": 11
+   },
+   {
+    "a": "Henrich",
+    "b": "Protestantism",
+    "w": 10
+   },
+   {
+    "a": "Europe",
+    "b": "Greif",
+    "w": 10
+   },
+   {
+    "a": "England",
+    "b": "York",
+    "w": 9
+   },
+   {
+    "a": "Cambridge",
+    "b": "England",
+    "w": 8
+   },
+   {
+    "a": "China",
+    "b": "Protestantism",
+    "w": 7
+   },
+   {
+    "a": "England",
+    "b": "Protestantism",
+    "w": 7
+   },
+   {
+    "a": "Church",
+    "b": "York",
+    "w": 7
+   },
+   {
+    "a": "Church",
+    "b": "Greif",
+    "w": 7
+   },
+   {
+    "a": "Greif",
+    "b": "Henrich",
+    "w": 7
+   },
+   {
+    "a": "Journal",
+    "b": "Protestantism",
+    "w": 7
+   },
+   {
+    "a": "Germany",
+    "b": "York",
+    "w": 6
+   },
+   {
+    "a": "France",
+    "b": "Protestantism",
+    "w": 5
+   },
+   {
+    "a": "England",
+    "b": "Henrich",
+    "w": 5
+   },
+   {
+    "a": "Germany",
+    "b": "Journal",
+    "w": 5
+   },
+   {
+    "a": "Church",
+    "b": "Journal",
+    "w": 5
+   },
+   {
+    "a": "Cambridge",
+    "b": "Church",
+    "w": 4
+   },
+   {
+    "a": "England",
+    "b": "Greif",
+    "w": 4
+   },
+   {
+    "a": "Protestantism",
+    "b": "York",
+    "w": 4
+   },
+   {
+    "a": "France",
+    "b": "Greif",
+    "w": 3
+   },
+   {
+    "a": "Germany",
+    "b": "Greif",
+    "w": 3
+   },
+   {
+    "a": "France",
+    "b": "Henrich",
+    "w": 3
+   },
+   {
+    "a": "Cambridge",
+    "b": "Germany",
+    "w": 3
+   }
+  ],
+  "slices": 10,
+  "method": "The most-named proper nouns in HathiTrust's per-page word counts (can include places). Two are linked when named on the same page 3+ times. Columns are tenths of the book."
+ }
+}

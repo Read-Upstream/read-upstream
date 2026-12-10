@@ -1,0 +1,563 @@
+{
+ "slug": "waterless-mountain",
+ "source": {
+  "name": "HathiTrust",
+  "id": "pst.000044244729",
+  "title": "Waterless mountain /",
+  "url": "https://babel.hathitrust.org/cgi/pt?id=pst.000044244729",
+  "edition": "1931"
+ },
+ "method": "word-counts",
+ "auto": true,
+ "role": "page",
+ "label": null,
+ "words": 51328,
+ "sentences": 3851,
+ "pages": 258,
+ "hours_silent": 3.4,
+ "hours_aloud": 5.7,
+ "difficulty": {
+  "fk_grade": 4.7,
+  "words_per_sentence": 13.3,
+  "median_sentence": null,
+  "long_sentence_share": null,
+  "syllables_per_word": 1.28
+ },
+ "dialogue_share": null,
+ "generated": "2026-12-10",
+ "vocabulary": {
+  "unique_words": 4065,
+  "ttr_1000": 0.388,
+  "rare_share": 0.023,
+  "distinctive": [
+   {
+    "w": "chindi",
+    "n": 8
+   },
+   {
+    "w": "hogans",
+    "n": 8
+   },
+   {
+    "w": "buckskin",
+    "n": 12
+   },
+   {
+    "w": "firelight",
+    "n": 9
+   },
+   {
+    "w": "velveteen",
+    "n": 8
+   },
+   {
+    "w": "sagebrush",
+    "n": 18
+   },
+   {
+    "w": "burro",
+    "n": 11
+   },
+   {
+    "w": "turquoise",
+    "n": 95
+   },
+   {
+    "w": "boughs",
+    "n": 8
+   },
+   {
+    "w": "sheepskin",
+    "n": 10
+   },
+   {
+    "w": "bridle",
+    "n": 11
+   },
+   {
+    "w": "hogan",
+    "n": 76
+   },
+   {
+    "w": "juniper",
+    "n": 25
+   },
+   {
+    "w": "mutton",
+    "n": 18
+   },
+   {
+    "w": "pony",
+    "n": 113
+   },
+   {
+    "w": "pollen",
+    "n": 37
+   },
+   {
+    "w": "roadster",
+    "n": 8
+   },
+   {
+    "w": "corral",
+    "n": 13
+   },
+   {
+    "w": "campfire",
+    "n": 13
+   },
+   {
+    "w": "ponies",
+    "n": 17
+   },
+   {
+    "w": "bumble",
+    "n": 8
+   },
+   {
+    "w": "spruce",
+    "n": 20
+   },
+   {
+    "w": "ancients",
+    "n": 10
+   },
+   {
+    "w": "pinto",
+    "n": 8
+   }
+  ],
+  "words_to_know": [
+   {
+    "w": "juniper",
+    "n": 25
+   },
+   {
+    "w": "sagebrush",
+    "n": 18
+   },
+   {
+    "w": "mutton",
+    "n": 18
+   },
+   {
+    "w": "ponies",
+    "n": 17
+   },
+   {
+    "w": "corral",
+    "n": 13
+   },
+   {
+    "w": "campfire",
+    "n": 13
+   },
+   {
+    "w": "buckskin",
+    "n": 12
+   },
+   {
+    "w": "burro",
+    "n": 11
+   },
+   {
+    "w": "bridle",
+    "n": 11
+   },
+   {
+    "w": "sheepskin",
+    "n": 10
+   },
+   {
+    "w": "ancients",
+    "n": 10
+   },
+   {
+    "w": "sprinkled",
+    "n": 9
+   },
+   {
+    "w": "shone",
+    "n": 9
+   },
+   {
+    "w": "firelight",
+    "n": 9
+   },
+   {
+    "w": "velveteen",
+    "n": 8
+   },
+   {
+    "w": "roadster",
+    "n": 8
+   },
+   {
+    "w": "pinto",
+    "n": 8
+   },
+   {
+    "w": "bumble",
+    "n": 8
+   },
+   {
+    "w": "boughs",
+    "n": 8
+   },
+   {
+    "w": "yucca",
+    "n": 7
+   },
+   {
+    "w": "twigs",
+    "n": 7
+   },
+   {
+    "w": "petrified",
+    "n": 7
+   },
+   {
+    "w": "moccasin",
+    "n": 7
+   },
+   {
+    "w": "melons",
+    "n": 7
+   },
+   {
+    "w": "coals",
+    "n": 7
+   },
+   {
+    "w": "abalone",
+    "n": 7
+   },
+   {
+    "w": "yearling",
+    "n": 6
+   },
+   {
+    "w": "wicker",
+    "n": 6
+   },
+   {
+    "w": "watermelons",
+    "n": 6
+   },
+   {
+    "w": "untied",
+    "n": 6
+   }
+  ]
+ },
+ "arc": {
+  "points": [
+   1.775,
+   1.652,
+   1.54,
+   1.468,
+   1.441,
+   1.342,
+   1.24,
+   1.033,
+   0.838,
+   0.724,
+   0.733,
+   0.721,
+   0.696,
+   0.62,
+   0.54,
+   0.565,
+   0.652,
+   0.769,
+   0.856,
+   0.827,
+   0.814,
+   0.772,
+   0.77,
+   0.75,
+   0.728,
+   0.74,
+   0.608,
+   0.439,
+   0.303,
+   0.262,
+   0.223,
+   0.11,
+   0.026,
+   -0.091,
+   -0.236,
+   -0.293,
+   -0.426,
+   -0.581,
+   -0.811,
+   -1.014,
+   -1.15,
+   -1.298,
+   -1.548,
+   -1.838,
+   -2.068,
+   -2.049,
+   -1.926,
+   -1.777,
+   -1.654,
+   -1.581,
+   -1.527,
+   -1.304,
+   -0.991,
+   -0.757,
+   -0.678,
+   -0.717,
+   -0.818,
+   -0.738,
+   -0.56,
+   -0.329,
+   -0.239,
+   -0.243,
+   -0.219,
+   -0.202,
+   -0.085,
+   0.078,
+   0.065,
+   -0.033,
+   -0.182,
+   -0.225,
+   -0.229,
+   -0.191,
+   -0.205,
+   -0.349,
+   -0.536,
+   -0.722,
+   -0.871,
+   -0.998,
+   -1.166,
+   -1.25,
+   -1.383,
+   -1.377,
+   -1.207,
+   -0.923,
+   -0.605,
+   -0.316,
+   0.076,
+   0.483,
+   0.703,
+   0.988,
+   1.216,
+   1.364,
+   1.397,
+   1.411,
+   1.466,
+   1.379,
+   1.309,
+   1.357,
+   1.344,
+   1.303
+  ],
+  "chapter_marks": [],
+  "method": "VADER word sentiment on each page's word counts (no text), 100 equal slices, smoothed, z-scored"
+ },
+ "cast": {
+  "nodes": [
+   {
+    "id": "Navaho",
+    "mentions": 68,
+    "first_chapter": 1,
+    "by_chapter": [
+     14,
+     11,
+     3,
+     5,
+     14,
+     5,
+     11,
+     1,
+     3,
+     1
+    ]
+   },
+   {
+    "id": "Hasteen",
+    "mentions": 47,
+    "first_chapter": 2,
+    "by_chapter": [
+     0,
+     3,
+     28,
+     5,
+     2,
+     1,
+     0,
+     1,
+     5,
+     2
+    ]
+   },
+   {
+    "id": "Navahos",
+    "mentions": 45,
+    "first_chapter": 1,
+    "by_chapter": [
+     4,
+     7,
+     1,
+     6,
+     8,
+     4,
+     2,
+     2,
+     4,
+     7
+    ]
+   },
+   {
+    "id": "Sani",
+    "mentions": 32,
+    "first_chapter": 2,
+    "by_chapter": [
+     0,
+     2,
+     20,
+     2,
+     1,
+     0,
+     0,
+     0,
+     5,
+     2
+    ]
+   },
+   {
+    "id": "Waterless",
+    "mentions": 28,
+    "first_chapter": 1,
+    "by_chapter": [
+     2,
+     1,
+     4,
+     0,
+     3,
+     0,
+     4,
+     9,
+     2,
+     3
+    ]
+   },
+   {
+    "id": "Pelicano",
+    "mentions": 19,
+    "first_chapter": 5,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     0,
+     6,
+     0,
+     6,
+     5,
+     2,
+     0
+    ]
+   },
+   {
+    "id": "Chant",
+    "mentions": 16,
+    "first_chapter": 1,
+    "by_chapter": [
+     1,
+     1,
+     0,
+     2,
+     0,
+     0,
+     0,
+     3,
+     5,
+     4
+    ]
+   },
+   {
+    "id": "Mai",
+    "mentions": 15,
+    "first_chapter": 3,
+    "by_chapter": [
+     0,
+     0,
+     15,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   }
+  ],
+  "edges": [
+   {
+    "a": "Hasteen",
+    "b": "Sani",
+    "w": 20
+   },
+   {
+    "a": "Navaho",
+    "b": "Navahos",
+    "w": 13
+   },
+   {
+    "a": "Navahos",
+    "b": "Waterless",
+    "w": 6
+   },
+   {
+    "a": "Hasteen",
+    "b": "Navaho",
+    "w": 6
+   },
+   {
+    "a": "Hasteen",
+    "b": "Waterless",
+    "w": 5
+   },
+   {
+    "a": "Sani",
+    "b": "Waterless",
+    "w": 5
+   },
+   {
+    "a": "Navaho",
+    "b": "Pelicano",
+    "w": 5
+   },
+   {
+    "a": "Navaho",
+    "b": "Waterless",
+    "w": 4
+   },
+   {
+    "a": "Chant",
+    "b": "Navahos",
+    "w": 4
+   },
+   {
+    "a": "Navahos",
+    "b": "Pelicano",
+    "w": 4
+   },
+   {
+    "a": "Hasteen",
+    "b": "Navahos",
+    "w": 3
+   },
+   {
+    "a": "Pelicano",
+    "b": "Waterless",
+    "w": 3
+   }
+  ],
+  "slices": 10,
+  "method": "The most-named proper nouns in HathiTrust's per-page word counts (can include places). Two are linked when named on the same page 3+ times. Columns are tenths of the book."
+ }
+}

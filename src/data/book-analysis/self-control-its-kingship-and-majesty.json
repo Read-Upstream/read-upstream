@@ -1,0 +1,359 @@
+{
+ "slug": "self-control-its-kingship-and-majesty",
+ "source": {
+  "name": "HathiTrust",
+  "id": "hvd.32044112673991",
+  "title": "Self-control : its kingship and majesty /",
+  "url": "https://babel.hathitrust.org/cgi/pt?id=hvd.32044112673991",
+  "edition": "1905"
+ },
+ "method": "word-counts",
+ "auto": true,
+ "role": "page",
+ "label": null,
+ "words": 23971,
+ "sentences": 1258,
+ "pages": 188,
+ "hours_silent": 1.6,
+ "hours_aloud": 2.7,
+ "difficulty": {
+  "fk_grade": 8.9,
+  "words_per_sentence": 19.1,
+  "median_sentence": null,
+  "long_sentence_share": null,
+  "syllables_per_word": 1.44
+ },
+ "dialogue_share": null,
+ "generated": "2026-12-10",
+ "vocabulary": {
+  "unique_words": 4040,
+  "ttr_1000": 0.431,
+  "rare_share": 0.0321,
+  "distinctive": [
+   {
+    "w": "calmness",
+    "n": 24
+   },
+   {
+    "w": "sorrows",
+    "n": 21
+   },
+   {
+    "w": "wondrous",
+    "n": 15
+   },
+   {
+    "w": "sorrow",
+    "n": 31
+   },
+   {
+    "w": "simplicity",
+    "n": 27
+   },
+   {
+    "w": "folly",
+    "n": 9
+   },
+   {
+    "w": "reliant",
+    "n": 9
+   },
+   {
+    "w": "syndicate",
+    "n": 9
+   },
+   {
+    "w": "reliance",
+    "n": 16
+   },
+   {
+    "w": "ideals",
+    "n": 11
+   },
+   {
+    "w": "happiness",
+    "n": 49
+   },
+   {
+    "w": "failures",
+    "n": 15
+   },
+   {
+    "w": "mere",
+    "n": 20
+   },
+   {
+    "w": "envy",
+    "n": 10
+   },
+   {
+    "w": "possibilities",
+    "n": 17
+   },
+   {
+    "w": "revelation",
+    "n": 11
+   },
+   {
+    "w": "conscience",
+    "n": 11
+   },
+   {
+    "w": "harmony",
+    "n": 14
+   },
+   {
+    "w": "weakness",
+    "n": 16
+   },
+   {
+    "w": "sympathy",
+    "n": 8
+   },
+   {
+    "w": "failure",
+    "n": 41
+   },
+   {
+    "w": "humanity",
+    "n": 16
+   },
+   {
+    "w": "duties",
+    "n": 16
+   },
+   {
+    "w": "divine",
+    "n": 13
+   }
+  ],
+  "words_to_know": [
+   {
+    "w": "calmness",
+    "n": 24
+   },
+   {
+    "w": "sorrows",
+    "n": 21
+   },
+   {
+    "w": "wondrous",
+    "n": 15
+   },
+   {
+    "w": "bravely",
+    "n": 7
+   },
+   {
+    "w": "truer",
+    "n": 6
+   },
+   {
+    "w": "finality",
+    "n": 6
+   },
+   {
+    "w": "natures",
+    "n": 5
+   },
+   {
+    "w": "inferiority",
+    "n": 5
+   },
+   {
+    "w": "attainment",
+    "n": 5
+   },
+   {
+    "w": "weakens",
+    "n": 4
+   },
+   {
+    "w": "unselfish",
+    "n": 4
+   },
+   {
+    "w": "undaunted",
+    "n": 4
+   },
+   {
+    "w": "trifles",
+    "n": 4
+   },
+   {
+    "w": "trifle",
+    "n": 4
+   },
+   {
+    "w": "radiate",
+    "n": 4
+   },
+   {
+    "w": "nothingness",
+    "n": 4
+   },
+   {
+    "w": "nobler",
+    "n": 4
+   },
+   {
+    "w": "naught",
+    "n": 4
+   },
+   {
+    "w": "morbid",
+    "n": 4
+   },
+   {
+    "w": "latent",
+    "n": 4
+   },
+   {
+    "w": "individuality",
+    "n": 4
+   },
+   {
+    "w": "dyspepsia",
+    "n": 4
+   },
+   {
+    "w": "cynic",
+    "n": 4
+   },
+   {
+    "w": "untiring",
+    "n": 3
+   },
+   {
+    "w": "unconsciously",
+    "n": 3
+   },
+   {
+    "w": "trifling",
+    "n": 3
+   },
+   {
+    "w": "transmute",
+    "n": 3
+   },
+   {
+    "w": "temptations",
+    "n": 3
+   },
+   {
+    "w": "scourge",
+    "n": 3
+   },
+   {
+    "w": "reputations",
+    "n": 3
+   }
+  ]
+ },
+ "arc": {
+  "points": [
+   -0.653,
+   -0.816,
+   -0.983,
+   -1.141,
+   -1.258,
+   -1.509,
+   -1.66,
+   -1.594,
+   -1.402,
+   -1.162,
+   -0.888,
+   -0.58,
+   -0.239,
+   0.095,
+   0.343,
+   0.466,
+   0.413,
+   0.197,
+   -0.116,
+   -0.452,
+   -0.749,
+   -1.01,
+   -1.276,
+   -1.438,
+   -1.495,
+   -1.477,
+   -1.353,
+   -1.148,
+   -0.925,
+   -0.74,
+   -0.645,
+   -0.521,
+   -0.512,
+   -0.561,
+   -0.647,
+   -0.757,
+   -0.927,
+   -1.08,
+   -1.238,
+   -1.323,
+   -1.415,
+   -1.441,
+   -1.378,
+   -1.261,
+   -1.131,
+   -0.911,
+   -0.69,
+   -0.471,
+   -0.254,
+   -0.033,
+   0.188,
+   0.355,
+   0.495,
+   0.601,
+   0.644,
+   0.674,
+   0.735,
+   0.757,
+   0.77,
+   0.791,
+   0.776,
+   0.758,
+   0.795,
+   0.792,
+   0.768,
+   0.726,
+   0.7,
+   0.649,
+   0.561,
+   0.513,
+   0.445,
+   0.315,
+   0.267,
+   0.226,
+   0.198,
+   0.152,
+   0.117,
+   0.112,
+   0.125,
+   0.195,
+   0.31,
+   0.41,
+   0.535,
+   0.631,
+   0.806,
+   0.991,
+   1.176,
+   1.348,
+   1.456,
+   1.531,
+   1.596,
+   1.657,
+   1.762,
+   1.769,
+   1.762,
+   1.76,
+   1.739,
+   1.744,
+   1.773,
+   1.791
+  ],
+  "chapter_marks": [],
+  "method": "VADER word sentiment on each page's word counts (no text), 100 equal slices, smoothed, z-scored"
+ }
+}

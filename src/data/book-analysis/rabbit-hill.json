@@ -1,0 +1,692 @@
+{
+ "slug": "rabbit-hill",
+ "source": {
+  "name": "HathiTrust",
+  "id": "mdp.39015027559536",
+  "title": "Rabbit Hill /",
+  "url": "https://babel.hathitrust.org/cgi/pt?id=mdp.39015027559536",
+  "edition": "1944"
+ },
+ "method": "word-counts",
+ "auto": true,
+ "role": "page",
+ "label": null,
+ "words": 28072,
+ "sentences": 2013,
+ "pages": 177,
+ "hours_silent": 1.9,
+ "hours_aloud": 3.1,
+ "difficulty": {
+  "fk_grade": 5.7,
+  "words_per_sentence": 13.9,
+  "median_sentence": null,
+  "long_sentence_share": null,
+  "syllables_per_word": 1.34
+ },
+ "dialogue_share": null,
+ "generated": "2026-12-10",
+ "vocabulary": {
+  "unique_words": 3518,
+  "ttr_1000": 0.438,
+  "rare_share": 0.0378,
+  "distinctive": [
+   {
+    "w": "knapsack",
+    "n": 12
+   },
+   {
+    "w": "burrow",
+    "n": 35
+   },
+   {
+    "w": "buckwheat",
+    "n": 13
+   },
+   {
+    "w": "gulp",
+    "n": 12
+   },
+   {
+    "w": "chuckled",
+    "n": 9
+   },
+   {
+    "w": "sill",
+    "n": 8
+   },
+   {
+    "w": "clover",
+    "n": 13
+   },
+   {
+    "w": "burrows",
+    "n": 10
+   },
+   {
+    "w": "lawns",
+    "n": 8
+   },
+   {
+    "w": "comin",
+    "n": 15
+   },
+   {
+    "w": "paused",
+    "n": 10
+   },
+   {
+    "w": "traps",
+    "n": 22
+   },
+   {
+    "w": "lawn",
+    "n": 32
+   },
+   {
+    "w": "lettuce",
+    "n": 11
+   },
+   {
+    "w": "vans",
+    "n": 11
+   },
+   {
+    "w": "planting",
+    "n": 18
+   },
+   {
+    "w": "bushes",
+    "n": 10
+   },
+   {
+    "w": "driveway",
+    "n": 9
+   },
+   {
+    "w": "stirring",
+    "n": 8
+   },
+   {
+    "w": "sang",
+    "n": 21
+   },
+   {
+    "w": "shouted",
+    "n": 9
+   },
+   {
+    "w": "interrupted",
+    "n": 10
+   },
+   {
+    "w": "poison",
+    "n": 15
+   },
+   {
+    "w": "grass",
+    "n": 28
+   }
+  ],
+  "words_to_know": [
+   {
+    "w": "burrow",
+    "n": 35
+   },
+   {
+    "w": "buckwheat",
+    "n": 13
+   },
+   {
+    "w": "knapsack",
+    "n": 12
+   },
+   {
+    "w": "burrows",
+    "n": 10
+   },
+   {
+    "w": "chuckled",
+    "n": 9
+   },
+   {
+    "w": "lawns",
+    "n": 8
+   },
+   {
+    "w": "whistled",
+    "n": 7
+   },
+   {
+    "w": "poisons",
+    "n": 7
+   },
+   {
+    "w": "recited",
+    "n": 6
+   },
+   {
+    "w": "quivering",
+    "n": 6
+   },
+   {
+    "w": "mouthful",
+    "n": 6
+   },
+   {
+    "w": "mislaid",
+    "n": 6
+   },
+   {
+    "w": "leaped",
+    "n": 6
+   },
+   {
+    "w": "hummed",
+    "n": 6
+   },
+   {
+    "w": "hounds",
+    "n": 6
+   },
+   {
+    "w": "hearsay",
+    "n": 6
+   },
+   {
+    "w": "dutifully",
+    "n": 6
+   },
+   {
+    "w": "woodchuck",
+    "n": 5
+   },
+   {
+    "w": "storeroom",
+    "n": 5
+   },
+   {
+    "w": "snares",
+    "n": 5
+   },
+   {
+    "w": "sighed",
+    "n": 5
+   },
+   {
+    "w": "rattled",
+    "n": 5
+   },
+   {
+    "w": "gallop",
+    "n": 5
+   },
+   {
+    "w": "circled",
+    "n": 5
+   },
+   {
+    "w": "chattering",
+    "n": 5
+   },
+   {
+    "w": "briar",
+    "n": 5
+   },
+   {
+    "w": "bountiful",
+    "n": 5
+   },
+   {
+    "w": "barns",
+    "n": 5
+   },
+   {
+    "w": "whistling",
+    "n": 4
+   },
+   {
+    "w": "waddling",
+    "n": 4
+   }
+  ]
+ },
+ "arc": {
+  "points": [
+   0.235,
+   0.271,
+   0.322,
+   0.321,
+   0.263,
+   0.262,
+   0.101,
+   -0.132,
+   -0.417,
+   -0.662,
+   -0.977,
+   -1.211,
+   -1.338,
+   -1.403,
+   -1.522,
+   -1.529,
+   -1.481,
+   -1.321,
+   -1.126,
+   -0.872,
+   -0.792,
+   -0.776,
+   -0.71,
+   -0.386,
+   -0.09,
+   0.203,
+   0.371,
+   0.519,
+   0.682,
+   0.909,
+   1.07,
+   1.136,
+   0.931,
+   0.693,
+   0.382,
+   0.095,
+   -0.253,
+   -0.619,
+   -0.902,
+   -1.122,
+   -1.397,
+   -1.488,
+   -1.558,
+   -1.499,
+   -1.397,
+   -1.281,
+   -1.189,
+   -1.161,
+   -1.062,
+   -0.734,
+   -0.461,
+   -0.205,
+   -0.05,
+   0.149,
+   0.43,
+   0.795,
+   1.152,
+   1.46,
+   1.59,
+   1.645,
+   1.801,
+   2.031,
+   2.157,
+   2.202,
+   2.098,
+   2.002,
+   1.82,
+   1.653,
+   1.487,
+   1.18,
+   0.754,
+   0.356,
+   0.092,
+   0.008,
+   -0.083,
+   -0.191,
+   -0.243,
+   -0.184,
+   -0.084,
+   0.079,
+   0.307,
+   0.363,
+   0.195,
+   -0.077,
+   -0.254,
+   -0.429,
+   -0.669,
+   -0.795,
+   -0.87,
+   -1.009,
+   -1.066,
+   -0.921,
+   -0.599,
+   -0.225,
+   0.108,
+   0.49,
+   0.638,
+   0.777,
+   0.987,
+   1.253
+  ],
+  "chapter_marks": [],
+  "method": "VADER word sentiment on each page's word counts (no text), 100 equal slices, smoothed, z-scored"
+ },
+ "cast": {
+  "nodes": [
+   {
+    "id": "Georgie",
+    "mentions": 146,
+    "first_chapter": 1,
+    "by_chapter": [
+     4,
+     15,
+     30,
+     2,
+     23,
+     32,
+     9,
+     2,
+     17,
+     12
+    ]
+   },
+   {
+    "id": "Analdas",
+    "mentions": 99,
+    "first_chapter": 1,
+    "by_chapter": [
+     1,
+     7,
+     12,
+     0,
+     8,
+     18,
+     12,
+     7,
+     16,
+     18
+    ]
+   },
+   {
+    "id": "Willie",
+    "mentions": 71,
+    "first_chapter": 1,
+    "by_chapter": [
+     12,
+     0,
+     1,
+     11,
+     0,
+     1,
+     6,
+     21,
+     9,
+     10
+    ]
+   },
+   {
+    "id": "Hill",
+    "mentions": 69,
+    "first_chapter": 1,
+    "by_chapter": [
+     8,
+     7,
+     9,
+     4,
+     8,
+     5,
+     1,
+     7,
+     13,
+     7
+    ]
+   },
+   {
+    "id": "Porkey",
+    "mentions": 61,
+    "first_chapter": 1,
+    "by_chapter": [
+     7,
+     3,
+     7,
+     3,
+     2,
+     11,
+     4,
+     5,
+     11,
+     8
+    ]
+   },
+   {
+    "id": "Phewie",
+    "mentions": 44,
+    "first_chapter": 1,
+    "by_chapter": [
+     8,
+     0,
+     0,
+     8,
+     0,
+     1,
+     10,
+     3,
+     10,
+     4
+    ]
+   },
+   {
+    "id": "Buck",
+    "mentions": 24,
+    "first_chapter": 1,
+    "by_chapter": [
+     4,
+     1,
+     0,
+     4,
+     1,
+     2,
+     2,
+     0,
+     3,
+     7
+    ]
+   },
+   {
+    "id": "Louie",
+    "mentions": 23,
+    "first_chapter": 1,
+    "by_chapter": [
+     1,
+     0,
+     0,
+     1,
+     0,
+     2,
+     4,
+     7,
+     0,
+     8
+    ]
+   },
+   {
+    "id": "Tim",
+    "mentions": 21,
+    "first_chapter": 1,
+    "by_chapter": [
+     1,
+     0,
+     0,
+     1,
+     0,
+     6,
+     3,
+     7,
+     0,
+     3
+    ]
+   },
+   {
+    "id": "Hound",
+    "mentions": 15,
+    "first_chapter": 2,
+    "by_chapter": [
+     0,
+     2,
+     5,
+     0,
+     7,
+     1,
+     0,
+     0,
+     0,
+     0
+    ]
+   }
+  ],
+  "edges": [
+   {
+    "a": "Analdas",
+    "b": "Georgie",
+    "w": 46
+   },
+   {
+    "a": "Analdas",
+    "b": "Hill",
+    "w": 22
+   },
+   {
+    "a": "Georgie",
+    "b": "Porkey",
+    "w": 20
+   },
+   {
+    "a": "Analdas",
+    "b": "Porkey",
+    "w": 20
+   },
+   {
+    "a": "Hill",
+    "b": "Porkey",
+    "w": 20
+   },
+   {
+    "a": "Georgie",
+    "b": "Hill",
+    "w": 19
+   },
+   {
+    "a": "Analdas",
+    "b": "Phewie",
+    "w": 15
+   },
+   {
+    "a": "Analdas",
+    "b": "Willie",
+    "w": 14
+   },
+   {
+    "a": "Georgie",
+    "b": "Willie",
+    "w": 12
+   },
+   {
+    "a": "Georgie",
+    "b": "Phewie",
+    "w": 12
+   },
+   {
+    "a": "Porkey",
+    "b": "Willie",
+    "w": 11
+   },
+   {
+    "a": "Georgie",
+    "b": "Hound",
+    "w": 11
+   },
+   {
+    "a": "Louie",
+    "b": "Tim",
+    "w": 10
+   },
+   {
+    "a": "Hill",
+    "b": "Phewie",
+    "w": 10
+   },
+   {
+    "a": "Buck",
+    "b": "Phewie",
+    "w": 10
+   },
+   {
+    "a": "Phewie",
+    "b": "Porkey",
+    "w": 10
+   },
+   {
+    "a": "Analdas",
+    "b": "Buck",
+    "w": 9
+   },
+   {
+    "a": "Buck",
+    "b": "Hill",
+    "w": 8
+   },
+   {
+    "a": "Buck",
+    "b": "Georgie",
+    "w": 8
+   },
+   {
+    "a": "Phewie",
+    "b": "Willie",
+    "w": 8
+   },
+   {
+    "a": "Hill",
+    "b": "Willie",
+    "w": 7
+   },
+   {
+    "a": "Buck",
+    "b": "Porkey",
+    "w": 6
+   },
+   {
+    "a": "Louie",
+    "b": "Porkey",
+    "w": 5
+   },
+   {
+    "a": "Porkey",
+    "b": "Tim",
+    "w": 4
+   },
+   {
+    "a": "Hill",
+    "b": "Hound",
+    "w": 3
+   },
+   {
+    "a": "Hound",
+    "b": "Porkey",
+    "w": 3
+   },
+   {
+    "a": "Buck",
+    "b": "Willie",
+    "w": 3
+   },
+   {
+    "a": "Georgie",
+    "b": "Louie",
+    "w": 3
+   },
+   {
+    "a": "Tim",
+    "b": "Willie",
+    "w": 3
+   },
+   {
+    "a": "Hill",
+    "b": "Tim",
+    "w": 3
+   },
+   {
+    "a": "Analdas",
+    "b": "Louie",
+    "w": 3
+   }
+  ],
+  "slices": 10,
+  "method": "The most-named proper nouns in HathiTrust's per-page word counts (can include places). Two are linked when named on the same page 3+ times. Columns are tenths of the book."
+ }
+}

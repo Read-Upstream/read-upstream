@@ -1,0 +1,761 @@
+{
+ "slug": "invisible-man",
+ "source": {
+  "name": "HathiTrust",
+  "id": "uc1.32106002103940",
+  "title": "Invisible man.",
+  "url": "https://babel.hathitrust.org/cgi/pt?id=uc1.32106002103940",
+  "edition": "1952"
+ },
+ "method": "word-counts",
+ "auto": true,
+ "role": "page",
+ "label": null,
+ "words": 178809,
+ "sentences": 14156,
+ "pages": 458,
+ "hours_silent": 11.9,
+ "hours_aloud": 19.9,
+ "difficulty": {
+  "fk_grade": 4.7,
+  "words_per_sentence": 12.6,
+  "median_sentence": null,
+  "long_sentence_share": null,
+  "syllables_per_word": 1.3
+ },
+ "dialogue_share": null,
+ "generated": "2026-12-10",
+ "vocabulary": {
+  "unique_words": 11328,
+  "ttr_1000": 0.41,
+  "rare_share": 0.0265,
+  "distinctive": [
+   {
+    "w": "caint",
+    "n": 26
+   },
+   {
+    "w": "mahn",
+    "n": 66
+   },
+   {
+    "w": "lissen",
+    "n": 8
+   },
+   {
+    "w": "gits",
+    "n": 26
+   },
+   {
+    "w": "throbbed",
+    "n": 10
+   },
+   {
+    "w": "tole",
+    "n": 8
+   },
+   {
+    "w": "sonofabitch",
+    "n": 10
+   },
+   {
+    "w": "whirled",
+    "n": 12
+   },
+   {
+    "w": "knowed",
+    "n": 9
+   },
+   {
+    "w": "stiffly",
+    "n": 8
+   },
+   {
+    "w": "agin",
+    "n": 8
+   },
+   {
+    "w": "dispossessed",
+    "n": 20
+   },
+   {
+    "w": "hurried",
+    "n": 43
+   },
+   {
+    "w": "goddam",
+    "n": 14
+   },
+   {
+    "w": "glowed",
+    "n": 12
+   },
+   {
+    "w": "invisibility",
+    "n": 22
+   },
+   {
+    "w": "hoss",
+    "n": 10
+   },
+   {
+    "w": "yams",
+    "n": 12
+   },
+   {
+    "w": "grinned",
+    "n": 14
+   },
+   {
+    "w": "whirling",
+    "n": 10
+   },
+   {
+    "w": "overalls",
+    "n": 18
+   },
+   {
+    "w": "upturned",
+    "n": 8
+   },
+   {
+    "w": "leaped",
+    "n": 10
+   },
+   {
+    "w": "hurrying",
+    "n": 8
+   }
+  ],
+  "words_to_know": [
+   {
+    "w": "hurried",
+    "n": 43
+   },
+   {
+    "w": "invisibility",
+    "n": 22
+   },
+   {
+    "w": "puzzled",
+    "n": 20
+   },
+   {
+    "w": "dispossessed",
+    "n": 20
+   },
+   {
+    "w": "overalls",
+    "n": 18
+   },
+   {
+    "w": "blackness",
+    "n": 18
+   },
+   {
+    "w": "lighted",
+    "n": 16
+   },
+   {
+    "w": "handkerchief",
+    "n": 16
+   },
+   {
+    "w": "trembling",
+    "n": 15
+   },
+   {
+    "w": "grinned",
+    "n": 14
+   },
+   {
+    "w": "goddam",
+    "n": 14
+   },
+   {
+    "w": "whirled",
+    "n": 12
+   },
+   {
+    "w": "grinning",
+    "n": 12
+   },
+   {
+    "w": "glowed",
+    "n": 12
+   },
+   {
+    "w": "hesitated",
+    "n": 11
+   },
+   {
+    "w": "gleaming",
+    "n": 11
+   },
+   {
+    "w": "frowned",
+    "n": 11
+   },
+   {
+    "w": "whirling",
+    "n": 10
+   },
+   {
+    "w": "throbbing",
+    "n": 10
+   },
+   {
+    "w": "sonofabitch",
+    "n": 10
+   },
+   {
+    "w": "nervously",
+    "n": 10
+   },
+   {
+    "w": "muffled",
+    "n": 10
+   },
+   {
+    "w": "leaped",
+    "n": 10
+   },
+   {
+    "w": "gauges",
+    "n": 10
+   },
+   {
+    "w": "fluttering",
+    "n": 10
+   },
+   {
+    "w": "curving",
+    "n": 10
+   },
+   {
+    "w": "whiteness",
+    "n": 9
+   },
+   {
+    "w": "knowed",
+    "n": 9
+   },
+   {
+    "w": "grasping",
+    "n": 9
+   },
+   {
+    "w": "upturned",
+    "n": 8
+   }
+  ]
+ },
+ "arc": {
+  "points": [
+   -0.158,
+   0.02,
+   0.102,
+   0.184,
+   0.21,
+   0.427,
+   0.482,
+   0.424,
+   0.243,
+   0.154,
+   -0.004,
+   -0.079,
+   -0.129,
+   -0.035,
+   0.032,
+   0.231,
+   0.475,
+   0.825,
+   1.141,
+   1.419,
+   1.637,
+   1.796,
+   1.849,
+   1.944,
+   1.96,
+   1.943,
+   1.825,
+   1.643,
+   1.511,
+   1.336,
+   1.093,
+   0.787,
+   0.377,
+   -0.056,
+   -0.397,
+   -0.65,
+   -0.807,
+   -1.038,
+   -1.194,
+   -1.187,
+   -1.112,
+   -0.907,
+   -0.67,
+   -0.488,
+   -0.329,
+   -0.207,
+   0.004,
+   0.211,
+   0.316,
+   0.424,
+   0.457,
+   0.495,
+   0.486,
+   0.527,
+   0.549,
+   0.502,
+   0.424,
+   0.413,
+   0.389,
+   0.401,
+   0.39,
+   0.404,
+   0.361,
+   0.293,
+   0.346,
+   0.429,
+   0.448,
+   0.45,
+   0.376,
+   0.295,
+   0.2,
+   0.022,
+   -0.097,
+   -0.281,
+   -0.539,
+   -0.783,
+   -0.973,
+   -1.071,
+   -1.094,
+   -1.039,
+   -0.865,
+   -0.686,
+   -0.534,
+   -0.274,
+   -0.039,
+   0.141,
+   0.254,
+   0.257,
+   0.15,
+   -0.053,
+   -0.333,
+   -0.662,
+   -1.092,
+   -1.487,
+   -1.894,
+   -2.247,
+   -2.465,
+   -2.667,
+   -2.847,
+   -3.012
+  ],
+  "chapter_marks": [],
+  "method": "VADER word sentiment on each page's word counts (no text), 100 equal slices, smoothed, z-scored"
+ },
+ "cast": {
+  "nodes": [
+   {
+    "id": "Jack",
+    "mentions": 208,
+    "first_chapter": 1,
+    "by_chapter": [
+     3,
+     1,
+     3,
+     0,
+     1,
+     69,
+     49,
+     26,
+     34,
+     22
+    ]
+   },
+   {
+    "id": "Clifton",
+    "mentions": 167,
+    "first_chapter": 7,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     57,
+     83,
+     20,
+     7
+    ]
+   },
+   {
+    "id": "Norton",
+    "mentions": 140,
+    "first_chapter": 1,
+    "by_chapter": [
+     5,
+     105,
+     16,
+     1,
+     5,
+     0,
+     1,
+     0,
+     2,
+     5
+    ]
+   },
+   {
+    "id": "Brotherhood",
+    "mentions": 109,
+    "first_chapter": 1,
+    "by_chapter": [
+     1,
+     0,
+     0,
+     0,
+     0,
+     5,
+     48,
+     28,
+     19,
+     8
+    ]
+   },
+   {
+    "id": "Bledsoe",
+    "mentions": 102,
+    "first_chapter": 1,
+    "by_chapter": [
+     2,
+     26,
+     41,
+     14,
+     8,
+     0,
+     6,
+     0,
+     2,
+     3
+    ]
+   },
+   {
+    "id": "Rinehart",
+    "mentions": 68,
+    "first_chapter": 1,
+    "by_chapter": [
+     2,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     60,
+     6
+    ]
+   },
+   {
+    "id": "Harlem",
+    "mentions": 65,
+    "first_chapter": 1,
+    "by_chapter": [
+     2,
+     0,
+     5,
+     1,
+     5,
+     7,
+     18,
+     7,
+     12,
+     8
+    ]
+   },
+   {
+    "id": "Mary",
+    "mentions": 65,
+    "first_chapter": 5,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     0,
+     10,
+     40,
+     2,
+     1,
+     0,
+     12
+    ]
+   },
+   {
+    "id": "Tarp",
+    "mentions": 42,
+    "first_chapter": 7,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     27,
+     7,
+     5,
+     3
+    ]
+   },
+   {
+    "id": "Golden",
+    "mentions": 38,
+    "first_chapter": 2,
+    "by_chapter": [
+     0,
+     23,
+     6,
+     6,
+     0,
+     0,
+     0,
+     1,
+     0,
+     2
+    ]
+   },
+   {
+    "id": "Hambro",
+    "mentions": 37,
+    "first_chapter": 7,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     12,
+     0,
+     25,
+     0
+    ]
+   },
+   {
+    "id": "Emerson",
+    "mentions": 36,
+    "first_chapter": 1,
+    "by_chapter": [
+     4,
+     1,
+     3,
+     22,
+     2,
+     0,
+     0,
+     0,
+     3,
+     1
+    ]
+   }
+  ],
+  "edges": [
+   {
+    "a": "Brotherhood",
+    "b": "Jack",
+    "w": 27
+   },
+   {
+    "a": "Brotherhood",
+    "b": "Clifton",
+    "w": 26
+   },
+   {
+    "a": "Harlem",
+    "b": "Jack",
+    "w": 25
+   },
+   {
+    "a": "Golden",
+    "b": "Norton",
+    "w": 20
+   },
+   {
+    "a": "Clifton",
+    "b": "Jack",
+    "w": 20
+   },
+   {
+    "a": "Bledsoe",
+    "b": "Norton",
+    "w": 17
+   },
+   {
+    "a": "Clifton",
+    "b": "Harlem",
+    "w": 14
+   },
+   {
+    "a": "Bledsoe",
+    "b": "Emerson",
+    "w": 13
+   },
+   {
+    "a": "Brotherhood",
+    "b": "Harlem",
+    "w": 13
+   },
+   {
+    "a": "Clifton",
+    "b": "Tarp",
+    "w": 12
+   },
+   {
+    "a": "Brotherhood",
+    "b": "Tarp",
+    "w": 12
+   },
+   {
+    "a": "Brotherhood",
+    "b": "Hambro",
+    "w": 11
+   },
+   {
+    "a": "Hambro",
+    "b": "Rinehart",
+    "w": 11
+   },
+   {
+    "a": "Hambro",
+    "b": "Jack",
+    "w": 10
+   },
+   {
+    "a": "Jack",
+    "b": "Rinehart",
+    "w": 10
+   },
+   {
+    "a": "Jack",
+    "b": "Tarp",
+    "w": 7
+   },
+   {
+    "a": "Brotherhood",
+    "b": "Rinehart",
+    "w": 7
+   },
+   {
+    "a": "Clifton",
+    "b": "Rinehart",
+    "w": 7
+   },
+   {
+    "a": "Bledsoe",
+    "b": "Golden",
+    "w": 6
+   },
+   {
+    "a": "Jack",
+    "b": "Mary",
+    "w": 6
+   },
+   {
+    "a": "Brotherhood",
+    "b": "Mary",
+    "w": 6
+   },
+   {
+    "a": "Hambro",
+    "b": "Harlem",
+    "w": 6
+   },
+   {
+    "a": "Bledsoe",
+    "b": "Jack",
+    "w": 5
+   },
+   {
+    "a": "Harlem",
+    "b": "Mary",
+    "w": 5
+   },
+   {
+    "a": "Harlem",
+    "b": "Tarp",
+    "w": 5
+   },
+   {
+    "a": "Bledsoe",
+    "b": "Brotherhood",
+    "w": 5
+   },
+   {
+    "a": "Clifton",
+    "b": "Hambro",
+    "w": 5
+   },
+   {
+    "a": "Harlem",
+    "b": "Rinehart",
+    "w": 5
+   },
+   {
+    "a": "Rinehart",
+    "b": "Tarp",
+    "w": 5
+   },
+   {
+    "a": "Jack",
+    "b": "Norton",
+    "w": 4
+   },
+   {
+    "a": "Emerson",
+    "b": "Jack",
+    "w": 4
+   },
+   {
+    "a": "Emerson",
+    "b": "Norton",
+    "w": 4
+   },
+   {
+    "a": "Hambro",
+    "b": "Tarp",
+    "w": 4
+   },
+   {
+    "a": "Bledsoe",
+    "b": "Mary",
+    "w": 3
+   },
+   {
+    "a": "Clifton",
+    "b": "Mary",
+    "w": 3
+   },
+   {
+    "a": "Mary",
+    "b": "Tarp",
+    "w": 3
+   },
+   {
+    "a": "Bledsoe",
+    "b": "Tarp",
+    "w": 3
+   },
+   {
+    "a": "Brotherhood",
+    "b": "Emerson",
+    "w": 3
+   }
+  ],
+  "slices": 10,
+  "method": "The most-named proper nouns in HathiTrust's per-page word counts (can include places). Two are linked when named on the same page 3+ times. Columns are tenths of the book."
+ }
+}

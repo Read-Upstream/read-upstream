@@ -1,0 +1,841 @@
+{
+ "slug": "under-the-volcano",
+ "source": {
+  "name": "HathiTrust",
+  "id": "mdp.39015005919686",
+  "title": "Under the volcano.",
+  "url": "https://babel.hathitrust.org/cgi/pt?id=mdp.39015005919686",
+  "edition": "1947"
+ },
+ "method": "word-counts",
+ "auto": true,
+ "role": "page",
+ "label": null,
+ "words": 138259,
+ "sentences": 7846,
+ "pages": 374,
+ "hours_silent": 9.2,
+ "hours_aloud": 15.4,
+ "difficulty": {
+  "fk_grade": 8.0,
+  "words_per_sentence": 17.6,
+  "median_sentence": null,
+  "long_sentence_share": null,
+  "syllables_per_word": 1.41
+ },
+ "dialogue_share": null,
+ "generated": "2026-12-10",
+ "vocabulary": {
+  "unique_words": 13474,
+  "ttr_1000": 0.469,
+  "rare_share": 0.0487,
+  "distinctive": [
+   {
+    "w": "mescal",
+    "n": 66
+   },
+   {
+    "w": "barranca",
+    "n": 23
+   },
+   {
+    "w": "cantinas",
+    "n": 8
+   },
+   {
+    "w": "borracho",
+    "n": 9
+   },
+   {
+    "w": "strychnine",
+    "n": 26
+   },
+   {
+    "w": "mirador",
+    "n": 12
+   },
+   {
+    "w": "absently",
+    "n": 8
+   },
+   {
+    "w": "centavos",
+    "n": 8
+   },
+   {
+    "w": "cantina",
+    "n": 42
+   },
+   {
+    "w": "bougainvillea",
+    "n": 10
+   },
+   {
+    "w": "habanero",
+    "n": 13
+   },
+   {
+    "w": "parapet",
+    "n": 27
+   },
+   {
+    "w": "hombre",
+    "n": 24
+   },
+   {
+    "w": "tine",
+    "n": 18
+   },
+   {
+    "w": "peon",
+    "n": 8
+   },
+   {
+    "w": "foals",
+    "n": 16
+   },
+   {
+    "w": "pommel",
+    "n": 9
+   },
+   {
+    "w": "barman",
+    "n": 16
+   },
+   {
+    "w": "sombrero",
+    "n": 9
+   },
+   {
+    "w": "gazed",
+    "n": 15
+   },
+   {
+    "w": "racquet",
+    "n": 11
+   },
+   {
+    "w": "peered",
+    "n": 9
+   },
+   {
+    "w": "tequila",
+    "n": 55
+   },
+   {
+    "w": "defenceless",
+    "n": 12
+   }
+  ],
+  "words_to_know": [
+   {
+    "w": "cantina",
+    "n": 42
+   },
+   {
+    "w": "trembling",
+    "n": 28
+   },
+   {
+    "w": "gazing",
+    "n": 28
+   },
+   {
+    "w": "parapet",
+    "n": 27
+   },
+   {
+    "w": "strychnine",
+    "n": 26
+   },
+   {
+    "w": "hombre",
+    "n": 24
+   },
+   {
+    "w": "glanced",
+    "n": 23
+   },
+   {
+    "w": "doubtless",
+    "n": 20
+   },
+   {
+    "w": "foals",
+    "n": 16
+   },
+   {
+    "w": "barman",
+    "n": 16
+   },
+   {
+    "w": "ravine",
+    "n": 15
+   },
+   {
+    "w": "gazed",
+    "n": 15
+   },
+   {
+    "w": "habanero",
+    "n": 13
+   },
+   {
+    "w": "swaying",
+    "n": 12
+   },
+   {
+    "w": "mirador",
+    "n": 12
+   },
+   {
+    "w": "glancing",
+    "n": 12
+   },
+   {
+    "w": "defenceless",
+    "n": 12
+   },
+   {
+    "w": "racquet",
+    "n": 11
+   },
+   {
+    "w": "mysteriously",
+    "n": 11
+   },
+   {
+    "w": "motionless",
+    "n": 11
+   },
+   {
+    "w": "eternally",
+    "n": 11
+   },
+   {
+    "w": "calamity",
+    "n": 11
+   },
+   {
+    "w": "ragged",
+    "n": 10
+   },
+   {
+    "w": "pesos",
+    "n": 10
+   },
+   {
+    "w": "peering",
+    "n": 10
+   },
+   {
+    "w": "muttered",
+    "n": 10
+   },
+   {
+    "w": "emptiness",
+    "n": 10
+   },
+   {
+    "w": "curiously",
+    "n": 10
+   },
+   {
+    "w": "clutched",
+    "n": 10
+   },
+   {
+    "w": "bougainvillea",
+    "n": 10
+   }
+  ]
+ },
+ "arc": {
+  "points": [
+   0.513,
+   0.463,
+   0.399,
+   0.301,
+   0.234,
+   0.035,
+   -0.094,
+   -0.168,
+   -0.146,
+   -0.1,
+   -0.071,
+   -0.086,
+   -0.068,
+   -0.018,
+   0.005,
+   -0.037,
+   -0.058,
+   -0.173,
+   -0.292,
+   -0.402,
+   -0.4,
+   -0.389,
+   -0.44,
+   -0.435,
+   -0.3,
+   -0.159,
+   0.043,
+   0.284,
+   0.468,
+   0.636,
+   0.752,
+   0.882,
+   0.937,
+   0.897,
+   0.816,
+   0.7,
+   0.5,
+   0.351,
+   0.149,
+   0.07,
+   0.031,
+   0.144,
+   0.288,
+   0.507,
+   0.763,
+   1.072,
+   1.344,
+   1.662,
+   1.847,
+   2.018,
+   2.062,
+   1.996,
+   1.82,
+   1.596,
+   1.386,
+   1.198,
+   0.975,
+   0.807,
+   0.527,
+   0.288,
+   0.214,
+   0.182,
+   0.177,
+   0.116,
+   0.087,
+   0.02,
+   0.037,
+   0.097,
+   0.091,
+   0.022,
+   -0.019,
+   0.004,
+   0.067,
+   0.022,
+   0.069,
+   0.024,
+   0.096,
+   0.217,
+   0.289,
+   0.321,
+   0.195,
+   -0.005,
+   -0.151,
+   -0.366,
+   -0.641,
+   -1.016,
+   -1.331,
+   -1.598,
+   -1.841,
+   -1.997,
+   -2.07,
+   -2.177,
+   -2.241,
+   -2.204,
+   -2.107,
+   -2.101,
+   -2.098,
+   -2.098,
+   -2.094,
+   -2.121
+  ],
+  "chapter_marks": [],
+  "method": "VADER word sentiment on each page's word counts (no text), 100 equal slices, smoothed, z-scored"
+ },
+ "cast": {
+  "nodes": [
+   {
+    "id": "Consul",
+    "mentions": 735,
+    "first_chapter": 1,
+    "by_chapter": [
+     51,
+     89,
+     37,
+     85,
+     30,
+     127,
+     65,
+     60,
+     61,
+     130
+    ]
+   },
+   {
+    "id": "Hugh",
+    "mentions": 556,
+    "first_chapter": 1,
+    "by_chapter": [
+     15,
+     13,
+     72,
+     59,
+     127,
+     57,
+     83,
+     45,
+     72,
+     13
+    ]
+   },
+   {
+    "id": "Yvonne",
+    "mentions": 469,
+    "first_chapter": 1,
+    "by_chapter": [
+     13,
+     70,
+     61,
+     46,
+     6,
+     58,
+     41,
+     81,
+     65,
+     28
+    ]
+   },
+   {
+    "id": "Laruelle",
+    "mentions": 160,
+    "first_chapter": 1,
+    "by_chapter": [
+     98,
+     6,
+     1,
+     2,
+     0,
+     45,
+     2,
+     2,
+     0,
+     4
+    ]
+   },
+   {
+    "id": "Geoffrey",
+    "mentions": 120,
+    "first_chapter": 1,
+    "by_chapter": [
+     17,
+     20,
+     14,
+     10,
+     1,
+     12,
+     11,
+     13,
+     15,
+     7
+    ]
+   },
+   {
+    "id": "Jacques",
+    "mentions": 76,
+    "first_chapter": 1,
+    "by_chapter": [
+     18,
+     7,
+     3,
+     2,
+     0,
+     38,
+     2,
+     4,
+     1,
+     1
+    ]
+   },
+   {
+    "id": "Mexico",
+    "mentions": 60,
+    "first_chapter": 1,
+    "by_chapter": [
+     16,
+     8,
+     11,
+     5,
+     1,
+     3,
+     4,
+     4,
+     5,
+     3
+    ]
+   },
+   {
+    "id": "Vigil",
+    "mentions": 55,
+    "first_chapter": 1,
+    "by_chapter": [
+     11,
+     2,
+     4,
+     17,
+     0,
+     11,
+     6,
+     2,
+     0,
+     2
+    ]
+   },
+   {
+    "id": "Geoff",
+    "mentions": 52,
+    "first_chapter": 1,
+    "by_chapter": [
+     2,
+     4,
+     10,
+     9,
+     9,
+     3,
+     3,
+     6,
+     6,
+     0
+    ]
+   },
+   {
+    "id": "Quauhnahuac",
+    "mentions": 49,
+    "first_chapter": 1,
+    "by_chapter": [
+     13,
+     10,
+     6,
+     1,
+     1,
+     4,
+     2,
+     7,
+     4,
+     1
+    ]
+   },
+   {
+    "id": "Cervantes",
+    "mentions": 45,
+    "first_chapter": 1,
+    "by_chapter": [
+     1,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     22,
+     22,
+     0
+    ]
+   },
+   {
+    "id": "Firmin",
+    "mentions": 43,
+    "first_chapter": 1,
+    "by_chapter": [
+     7,
+     4,
+     9,
+     9,
+     0,
+     1,
+     3,
+     1,
+     2,
+     7
+    ]
+   }
+  ],
+  "edges": [
+   {
+    "a": "Consul",
+    "b": "Yvonne",
+    "w": 152
+   },
+   {
+    "a": "Hugh",
+    "b": "Yvonne",
+    "w": 128
+   },
+   {
+    "a": "Consul",
+    "b": "Hugh",
+    "w": 118
+   },
+   {
+    "a": "Consul",
+    "b": "Geoffrey",
+    "w": 59
+   },
+   {
+    "a": "Geoffrey",
+    "b": "Yvonne",
+    "w": 52
+   },
+   {
+    "a": "Consul",
+    "b": "Laruelle",
+    "w": 51
+   },
+   {
+    "a": "Geoffrey",
+    "b": "Hugh",
+    "w": 37
+   },
+   {
+    "a": "Laruelle",
+    "b": "Yvonne",
+    "w": 35
+   },
+   {
+    "a": "Consul",
+    "b": "Jacques",
+    "w": 35
+   },
+   {
+    "a": "Geoff",
+    "b": "Hugh",
+    "w": 32
+   },
+   {
+    "a": "Consul",
+    "b": "Vigil",
+    "w": 29
+   },
+   {
+    "a": "Quauhnahuac",
+    "b": "Yvonne",
+    "w": 28
+   },
+   {
+    "a": "Consul",
+    "b": "Quauhnahuac",
+    "w": 28
+   },
+   {
+    "a": "Mexico",
+    "b": "Yvonne",
+    "w": 28
+   },
+   {
+    "a": "Consul",
+    "b": "Mexico",
+    "w": 27
+   },
+   {
+    "a": "Jacques",
+    "b": "Yvonne",
+    "w": 25
+   },
+   {
+    "a": "Consul",
+    "b": "Firmin",
+    "w": 24
+   },
+   {
+    "a": "Jacques",
+    "b": "Laruelle",
+    "w": 23
+   },
+   {
+    "a": "Hugh",
+    "b": "Laruelle",
+    "w": 22
+   },
+   {
+    "a": "Hugh",
+    "b": "Mexico",
+    "w": 22
+   },
+   {
+    "a": "Cervantes",
+    "b": "Consul",
+    "w": 21
+   },
+   {
+    "a": "Hugh",
+    "b": "Quauhnahuac",
+    "w": 19
+   },
+   {
+    "a": "Geoff",
+    "b": "Yvonne",
+    "w": 19
+   },
+   {
+    "a": "Vigil",
+    "b": "Yvonne",
+    "w": 18
+   },
+   {
+    "a": "Firmin",
+    "b": "Geoffrey",
+    "w": 17
+   },
+   {
+    "a": "Hugh",
+    "b": "Jacques",
+    "w": 17
+   },
+   {
+    "a": "Laruelle",
+    "b": "Vigil",
+    "w": 16
+   },
+   {
+    "a": "Geoffrey",
+    "b": "Laruelle",
+    "w": 16
+   },
+   {
+    "a": "Consul",
+    "b": "Geoff",
+    "w": 16
+   },
+   {
+    "a": "Cervantes",
+    "b": "Hugh",
+    "w": 16
+   },
+   {
+    "a": "Cervantes",
+    "b": "Yvonne",
+    "w": 16
+   },
+   {
+    "a": "Firmin",
+    "b": "Yvonne",
+    "w": 14
+   },
+   {
+    "a": "Laruelle",
+    "b": "Quauhnahuac",
+    "w": 13
+   },
+   {
+    "a": "Geoffrey",
+    "b": "Jacques",
+    "w": 13
+   },
+   {
+    "a": "Laruelle",
+    "b": "Mexico",
+    "w": 11
+   },
+   {
+    "a": "Geoffrey",
+    "b": "Quauhnahuac",
+    "w": 11
+   },
+   {
+    "a": "Geoff",
+    "b": "Geoffrey",
+    "w": 10
+   },
+   {
+    "a": "Hugh",
+    "b": "Vigil",
+    "w": 10
+   },
+   {
+    "a": "Mexico",
+    "b": "Quauhnahuac",
+    "w": 9
+   },
+   {
+    "a": "Firmin",
+    "b": "Hugh",
+    "w": 9
+   },
+   {
+    "a": "Jacques",
+    "b": "Vigil",
+    "w": 8
+   },
+   {
+    "a": "Geoffrey",
+    "b": "Mexico",
+    "w": 8
+   },
+   {
+    "a": "Geoff",
+    "b": "Mexico",
+    "w": 8
+   },
+   {
+    "a": "Firmin",
+    "b": "Laruelle",
+    "w": 6
+   },
+   {
+    "a": "Jacques",
+    "b": "Quauhnahuac",
+    "w": 5
+   },
+   {
+    "a": "Cervantes",
+    "b": "Mexico",
+    "w": 5
+   },
+   {
+    "a": "Cervantes",
+    "b": "Geoff",
+    "w": 5
+   },
+   {
+    "a": "Mexico",
+    "b": "Vigil",
+    "w": 4
+   },
+   {
+    "a": "Cervantes",
+    "b": "Geoffrey",
+    "w": 4
+   },
+   {
+    "a": "Quauhnahuac",
+    "b": "Vigil",
+    "w": 3
+   },
+   {
+    "a": "Geoffrey",
+    "b": "Vigil",
+    "w": 3
+   },
+   {
+    "a": "Firmin",
+    "b": "Mexico",
+    "w": 3
+   },
+   {
+    "a": "Cervantes",
+    "b": "Quauhnahuac",
+    "w": 3
+   },
+   {
+    "a": "Firmin",
+    "b": "Vigil",
+    "w": 3
+   }
+  ],
+  "slices": 10,
+  "method": "The most-named proper nouns in HathiTrust's per-page word counts (can include places). Two are linked when named on the same page 3+ times. Columns are tenths of the book."
+ }
+}

@@ -1,0 +1,477 @@
+{
+ "slug": "exit-west",
+ "source": {
+  "name": "HathiTrust",
+  "id": "ucbk.ark:/28722/h2ms3k39h",
+  "title": "Exit west : a novel /",
+  "url": "https://babel.hathitrust.org/cgi/pt?id=ucbk.ark:/28722/h2ms3k39h",
+  "edition": "2017"
+ },
+ "method": "word-counts",
+ "auto": true,
+ "role": "page",
+ "label": null,
+ "words": 48703,
+ "sentences": 1608,
+ "pages": 256,
+ "hours_silent": 3.2,
+ "hours_aloud": 5.4,
+ "difficulty": {
+  "fk_grade": 12.4,
+  "words_per_sentence": 30.3,
+  "median_sentence": null,
+  "long_sentence_share": null,
+  "syllables_per_word": 1.37
+ },
+ "dialogue_share": null,
+ "generated": "2026-12-10",
+ "vocabulary": {
+  "unique_words": 6467,
+  "ttr_1000": 0.433,
+  "rare_share": 0.0236,
+  "distinctive": [
+   {
+    "w": "shanty",
+    "n": 9
+   },
+   {
+    "w": "wrinkled",
+    "n": 13
+   },
+   {
+    "w": "militants",
+    "n": 29
+   },
+   {
+    "w": "prayed",
+    "n": 24
+   },
+   {
+    "w": "robe",
+    "n": 15
+   },
+   {
+    "w": "migrants",
+    "n": 28
+   },
+   {
+    "w": "curfew",
+    "n": 8
+   },
+   {
+    "w": "preacher",
+    "n": 16
+   },
+   {
+    "w": "smiled",
+    "n": 20
+   },
+   {
+    "w": "foreman",
+    "n": 10
+   },
+   {
+    "w": "balcony",
+    "n": 15
+   },
+   {
+    "w": "maid",
+    "n": 17
+   },
+   {
+    "w": "natives",
+    "n": 12
+   },
+   {
+    "w": "upstairs",
+    "n": 11
+   },
+   {
+    "w": "wished",
+    "n": 12
+   },
+   {
+    "w": "terrace",
+    "n": 9
+   },
+   {
+    "w": "wondered",
+    "n": 18
+   },
+   {
+    "w": "gesture",
+    "n": 9
+   },
+   {
+    "w": "seemed",
+    "n": 73
+   },
+   {
+    "w": "gaps",
+    "n": 8
+   },
+   {
+    "w": "cooperative",
+    "n": 8
+   },
+   {
+    "w": "stood",
+    "n": 40
+   },
+   {
+    "w": "doors",
+    "n": 37
+   },
+   {
+    "w": "slept",
+    "n": 16
+   }
+  ],
+  "words_to_know": [
+   {
+    "w": "wrinkled",
+    "n": 13
+   },
+   {
+    "w": "shanty",
+    "n": 9
+   },
+   {
+    "w": "blackness",
+    "n": 7
+   },
+   {
+    "w": "nativist",
+    "n": 6
+   },
+   {
+    "w": "evoked",
+    "n": 6
+   },
+   {
+    "w": "trembling",
+    "n": 5
+   },
+   {
+    "w": "stubble",
+    "n": 5
+   },
+   {
+    "w": "shrooms",
+    "n": 5
+   },
+   {
+    "w": "intermittently",
+    "n": 5
+   },
+   {
+    "w": "glimpsed",
+    "n": 5
+   },
+   {
+    "w": "closeness",
+    "n": 5
+   },
+   {
+    "w": "unsettled",
+    "n": 4
+   },
+   {
+    "w": "uniformed",
+    "n": 4
+   },
+   {
+    "w": "stroked",
+    "n": 4
+   },
+   {
+    "w": "stairwell",
+    "n": 4
+   },
+   {
+    "w": "sporadically",
+    "n": 4
+   },
+   {
+    "w": "motionless",
+    "n": 4
+   },
+   {
+    "w": "motioned",
+    "n": 4
+   },
+   {
+    "w": "emptying",
+    "n": 4
+   },
+   {
+    "w": "comforted",
+    "n": 4
+   },
+   {
+    "w": "checkpoints",
+    "n": 4
+   },
+   {
+    "w": "brine",
+    "n": 4
+   },
+   {
+    "w": "visor",
+    "n": 3
+   },
+   {
+    "w": "unimaginable",
+    "n": 3
+   },
+   {
+    "w": "sweaters",
+    "n": 3
+   },
+   {
+    "w": "strangeness",
+    "n": 3
+   },
+   {
+    "w": "smallish",
+    "n": 3
+   },
+   {
+    "w": "savor",
+    "n": 3
+   },
+   {
+    "w": "prescient",
+    "n": 3
+   },
+   {
+    "w": "pleasured",
+    "n": 3
+   }
+  ]
+ },
+ "arc": {
+  "points": [
+   0.779,
+   0.763,
+   0.79,
+   0.77,
+   0.669,
+   0.523,
+   0.539,
+   0.546,
+   0.493,
+   0.331,
+   0.161,
+   -0.082,
+   -0.251,
+   -0.204,
+   -0.219,
+   -0.229,
+   -0.262,
+   -0.3,
+   -0.283,
+   -0.113,
+   0.104,
+   0.216,
+   0.061,
+   -0.041,
+   -0.245,
+   -0.399,
+   -0.509,
+   -0.568,
+   -0.803,
+   -1.12,
+   -1.373,
+   -1.443,
+   -1.558,
+   -1.631,
+   -1.795,
+   -1.975,
+   -2.172,
+   -2.321,
+   -2.378,
+   -2.402,
+   -2.411,
+   -2.344,
+   -2.196,
+   -1.853,
+   -1.517,
+   -1.239,
+   -0.879,
+   -0.522,
+   -0.178,
+   0.015,
+   0.233,
+   0.334,
+   0.265,
+   0.213,
+   0.237,
+   0.248,
+   0.24,
+   0.234,
+   0.326,
+   0.29,
+   0.279,
+   0.29,
+   0.319,
+   0.293,
+   0.178,
+   0.109,
+   0.028,
+   0.013,
+   0.086,
+   0.161,
+   0.285,
+   0.338,
+   0.356,
+   0.423,
+   0.461,
+   0.502,
+   0.419,
+   0.349,
+   0.376,
+   0.317,
+   0.4,
+   0.613,
+   0.785,
+   0.909,
+   0.978,
+   1.13,
+   1.24,
+   1.245,
+   1.283,
+   1.219,
+   1.086,
+   1.04,
+   1.092,
+   1.226,
+   1.293,
+   1.311,
+   1.349,
+   1.428,
+   1.542,
+   1.685
+  ],
+  "chapter_marks": [],
+  "method": "VADER word sentiment on each page's word counts (no text), 100 equal slices, smoothed, z-scored"
+ },
+ "cast": {
+  "nodes": [
+   {
+    "id": "Saeed",
+    "mentions": 466,
+    "first_chapter": 1,
+    "by_chapter": [
+     50,
+     29,
+     38,
+     67,
+     71,
+     37,
+     38,
+     56,
+     55,
+     25
+    ]
+   },
+   {
+    "id": "Nadia",
+    "mentions": 346,
+    "first_chapter": 1,
+    "by_chapter": [
+     19,
+     37,
+     30,
+     42,
+     44,
+     41,
+     38,
+     38,
+     27,
+     30
+    ]
+   },
+   {
+    "id": "Hamid",
+    "mentions": 29,
+    "first_chapter": 1,
+    "by_chapter": [
+     26,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     3
+    ]
+   },
+   {
+    "id": "London",
+    "mentions": 26,
+    "first_chapter": 6,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     9,
+     11,
+     6,
+     0,
+     0
+    ]
+   },
+   {
+    "id": "Marin",
+    "mentions": 15,
+    "first_chapter": 9,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     9,
+     6
+    ]
+   }
+  ],
+  "edges": [
+   {
+    "a": "Nadia",
+    "b": "Saeed",
+    "w": 139
+   },
+   {
+    "a": "London",
+    "b": "Saeed",
+    "w": 17
+   },
+   {
+    "a": "London",
+    "b": "Nadia",
+    "w": 17
+   },
+   {
+    "a": "Marin",
+    "b": "Nadia",
+    "w": 9
+   },
+   {
+    "a": "Marin",
+    "b": "Saeed",
+    "w": 8
+   }
+  ],
+  "slices": 10,
+  "method": "The most-named proper nouns in HathiTrust's per-page word counts (can include places). Two are linked when named on the same page 3+ times. Columns are tenths of the book."
+ }
+}

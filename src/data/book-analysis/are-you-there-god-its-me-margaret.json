@@ -1,0 +1,797 @@
+{
+ "slug": "are-you-there-god-its-me-margaret",
+ "source": {
+  "name": "HathiTrust",
+  "id": "mdp.39015031600623",
+  "title": "Are you there God? : It's me, Margaret.",
+  "url": "https://babel.hathitrust.org/cgi/pt?id=mdp.39015031600623",
+  "edition": "1970"
+ },
+ "method": "word-counts",
+ "auto": true,
+ "role": "page",
+ "label": null,
+ "words": 30836,
+ "sentences": 3634,
+ "pages": 151,
+ "hours_silent": 2.1,
+ "hours_aloud": 3.4,
+ "difficulty": {
+  "fk_grade": 2.6,
+  "words_per_sentence": 8.5,
+  "median_sentence": null,
+  "long_sentence_share": null,
+  "syllables_per_word": 1.26
+ },
+ "dialogue_share": null,
+ "generated": "2026-12-10",
+ "vocabulary": {
+  "unique_words": 2633,
+  "ttr_1000": 0.359,
+  "rare_share": 0.013,
+  "distinctive": [
+   {
+    "w": "whispered",
+    "n": 18
+   },
+   {
+    "w": "mower",
+    "n": 8
+   },
+   {
+    "w": "bras",
+    "n": 10
+   },
+   {
+    "w": "rabbi",
+    "n": 14
+   },
+   {
+    "w": "smiled",
+    "n": 19
+   },
+   {
+    "w": "bathing",
+    "n": 9
+   },
+   {
+    "w": "fourteen",
+    "n": 14
+   },
+   {
+    "w": "supper",
+    "n": 10
+   },
+   {
+    "w": "grandmother",
+    "n": 25
+   },
+   {
+    "w": "downstairs",
+    "n": 9
+   },
+   {
+    "w": "eighteen",
+    "n": 10
+   },
+   {
+    "w": "socks",
+    "n": 16
+   },
+   {
+    "w": "mother",
+    "n": 228
+   },
+   {
+    "w": "laughed",
+    "n": 21
+   },
+   {
+    "w": "choir",
+    "n": 9
+   },
+   {
+    "w": "shook",
+    "n": 13
+   },
+   {
+    "w": "kissed",
+    "n": 10
+   },
+   {
+    "w": "grandparents",
+    "n": 8
+   },
+   {
+    "w": "wondered",
+    "n": 15
+   },
+   {
+    "w": "stood",
+    "n": 30
+   },
+   {
+    "w": "grabbed",
+    "n": 9
+   },
+   {
+    "w": "sounded",
+    "n": 10
+   },
+   {
+    "w": "sang",
+    "n": 9
+   },
+   {
+    "w": "closet",
+    "n": 9
+   }
+  ],
+  "words_to_know": [
+   {
+    "w": "mower",
+    "n": 8
+   },
+   {
+    "w": "hollered",
+    "n": 5
+   },
+   {
+    "w": "hanky",
+    "n": 5
+   },
+   {
+    "w": "giggled",
+    "n": 5
+   },
+   {
+    "w": "drugstore",
+    "n": 5
+   },
+   {
+    "w": "deodorant",
+    "n": 5
+   },
+   {
+    "w": "loafers",
+    "n": 4
+   },
+   {
+    "w": "underpants",
+    "n": 3
+   },
+   {
+    "w": "tiptoed",
+    "n": 3
+   },
+   {
+    "w": "sweaters",
+    "n": 3
+   },
+   {
+    "w": "squealed",
+    "n": 3
+   },
+   {
+    "w": "sniffling",
+    "n": 3
+   },
+   {
+    "w": "poked",
+    "n": 3
+   },
+   {
+    "w": "pimples",
+    "n": 3
+   },
+   {
+    "w": "napkin",
+    "n": 3
+   },
+   {
+    "w": "excused",
+    "n": 3
+   },
+   {
+    "w": "delicatessen",
+    "n": 3
+   },
+   {
+    "w": "chaperones",
+    "n": 3
+   },
+   {
+    "w": "booklets",
+    "n": 3
+   }
+  ]
+ },
+ "arc": {
+  "points": [
+   0.292,
+   0.292,
+   0.326,
+   0.324,
+   0.345,
+   0.297,
+   0.162,
+   0.005,
+   0.066,
+   0.125,
+   0.087,
+   -0.017,
+   -0.127,
+   -0.285,
+   -0.311,
+   -0.245,
+   -0.198,
+   -0.247,
+   -0.27,
+   -0.229,
+   -0.084,
+   0.144,
+   0.36,
+   0.409,
+   0.399,
+   0.369,
+   0.342,
+   0.298,
+   0.287,
+   0.234,
+   0.057,
+   -0.02,
+   0.098,
+   0.279,
+   0.581,
+   0.923,
+   1.263,
+   1.359,
+   1.407,
+   1.512,
+   1.458,
+   1.265,
+   1.023,
+   0.675,
+   0.294,
+   -0.049,
+   -0.078,
+   -0.052,
+   0.075,
+   0.356,
+   0.638,
+   0.894,
+   1.166,
+   1.389,
+   1.559,
+   1.605,
+   1.63,
+   1.565,
+   1.453,
+   1.315,
+   1.198,
+   1.103,
+   1.096,
+   1.017,
+   0.831,
+   0.591,
+   0.345,
+   0.053,
+   -0.18,
+   -0.339,
+   -0.598,
+   -0.959,
+   -1.232,
+   -1.414,
+   -1.562,
+   -1.732,
+   -1.93,
+   -2.109,
+   -2.359,
+   -2.449,
+   -2.408,
+   -2.315,
+   -2.203,
+   -2.019,
+   -1.786,
+   -1.493,
+   -1.151,
+   -0.787,
+   -0.53,
+   -0.367,
+   -0.318,
+   -0.241,
+   -0.259,
+   -0.301,
+   -0.255,
+   -0.267,
+   -0.336,
+   -0.378,
+   -0.409,
+   -0.342
+  ],
+  "chapter_marks": [],
+  "method": "VADER word sentiment on each page's word counts (no text), 100 equal slices, smoothed, z-scored"
+ },
+ "cast": {
+  "nodes": [
+   {
+    "id": "Nancy",
+    "mentions": 216,
+    "first_chapter": 1,
+    "by_chapter": [
+     40,
+     8,
+     33,
+     18,
+     26,
+     27,
+     27,
+     33,
+     0,
+     4
+    ]
+   },
+   {
+    "id": "Margaret",
+    "mentions": 121,
+    "first_chapter": 1,
+    "by_chapter": [
+     9,
+     16,
+     11,
+     9,
+     13,
+     7,
+     13,
+     5,
+     24,
+     14
+    ]
+   },
+   {
+    "id": "Grandma",
+    "mentions": 114,
+    "first_chapter": 1,
+    "by_chapter": [
+     4,
+     34,
+     3,
+     26,
+     8,
+     0,
+     9,
+     3,
+     10,
+     17
+    ]
+   },
+   {
+    "id": "Janie",
+    "mentions": 90,
+    "first_chapter": 3,
+    "by_chapter": [
+     0,
+     0,
+     23,
+     7,
+     19,
+     8,
+     11,
+     3,
+     0,
+     19
+    ]
+   },
+   {
+    "id": "Gretchen",
+    "mentions": 72,
+    "first_chapter": 2,
+    "by_chapter": [
+     0,
+     2,
+     19,
+     7,
+     11,
+     4,
+     21,
+     3,
+     0,
+     5
+    ]
+   },
+   {
+    "id": "Benedict",
+    "mentions": 60,
+    "first_chapter": 2,
+    "by_chapter": [
+     0,
+     3,
+     9,
+     21,
+     7,
+     3,
+     2,
+     9,
+     0,
+     6
+    ]
+   },
+   {
+    "id": "Laura",
+    "mentions": 54,
+    "first_chapter": 3,
+    "by_chapter": [
+     0,
+     0,
+     4,
+     4,
+     6,
+     3,
+     6,
+     21,
+     8,
+     2
+    ]
+   },
+   {
+    "id": "Philip",
+    "mentions": 41,
+    "first_chapter": 3,
+    "by_chapter": [
+     0,
+     0,
+     1,
+     6,
+     9,
+     4,
+     15,
+     6,
+     0,
+     0
+    ]
+   },
+   {
+    "id": "Moose",
+    "mentions": 39,
+    "first_chapter": 1,
+    "by_chapter": [
+     7,
+     1,
+     5,
+     3,
+     2,
+     0,
+     0,
+     10,
+     0,
+     11
+    ]
+   },
+   {
+    "id": "Leroy",
+    "mentions": 31,
+    "first_chapter": 3,
+    "by_chapter": [
+     0,
+     0,
+     1,
+     6,
+     9,
+     4,
+     7,
+     4,
+     0,
+     0
+    ]
+   },
+   {
+    "id": "Norman",
+    "mentions": 31,
+    "first_chapter": 5,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     0,
+     2,
+     10,
+     14,
+     5,
+     0,
+     0
+    ]
+   },
+   {
+    "id": "Fishbein",
+    "mentions": 29,
+    "first_chapter": 5,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     0,
+     2,
+     22,
+     1,
+     3,
+     0,
+     1
+    ]
+   }
+  ],
+  "edges": [
+   {
+    "a": "Margaret",
+    "b": "Nancy",
+    "w": 31
+   },
+   {
+    "a": "Gretchen",
+    "b": "Nancy",
+    "w": 31
+   },
+   {
+    "a": "Janie",
+    "b": "Nancy",
+    "w": 29
+   },
+   {
+    "a": "Gretchen",
+    "b": "Janie",
+    "w": 28
+   },
+   {
+    "a": "Grandma",
+    "b": "Margaret",
+    "w": 27
+   },
+   {
+    "a": "Leroy",
+    "b": "Philip",
+    "w": 19
+   },
+   {
+    "a": "Laura",
+    "b": "Nancy",
+    "w": 16
+   },
+   {
+    "a": "Benedict",
+    "b": "Nancy",
+    "w": 15
+   },
+   {
+    "a": "Benedict",
+    "b": "Margaret",
+    "w": 14
+   },
+   {
+    "a": "Nancy",
+    "b": "Philip",
+    "w": 14
+   },
+   {
+    "a": "Leroy",
+    "b": "Nancy",
+    "w": 14
+   },
+   {
+    "a": "Moose",
+    "b": "Nancy",
+    "w": 13
+   },
+   {
+    "a": "Janie",
+    "b": "Margaret",
+    "w": 13
+   },
+   {
+    "a": "Laura",
+    "b": "Philip",
+    "w": 13
+   },
+   {
+    "a": "Laura",
+    "b": "Leroy",
+    "w": 13
+   },
+   {
+    "a": "Janie",
+    "b": "Laura",
+    "w": 12
+   },
+   {
+    "a": "Gretchen",
+    "b": "Laura",
+    "w": 12
+   },
+   {
+    "a": "Benedict",
+    "b": "Janie",
+    "w": 12
+   },
+   {
+    "a": "Gretchen",
+    "b": "Margaret",
+    "w": 11
+   },
+   {
+    "a": "Fishbein",
+    "b": "Norman",
+    "w": 11
+   },
+   {
+    "a": "Janie",
+    "b": "Philip",
+    "w": 10
+   },
+   {
+    "a": "Janie",
+    "b": "Leroy",
+    "w": 10
+   },
+   {
+    "a": "Gretchen",
+    "b": "Philip",
+    "w": 10
+   },
+   {
+    "a": "Gretchen",
+    "b": "Leroy",
+    "w": 10
+   },
+   {
+    "a": "Fishbein",
+    "b": "Nancy",
+    "w": 10
+   },
+   {
+    "a": "Laura",
+    "b": "Margaret",
+    "w": 9
+   },
+   {
+    "a": "Benedict",
+    "b": "Laura",
+    "w": 9
+   },
+   {
+    "a": "Margaret",
+    "b": "Moose",
+    "w": 8
+   },
+   {
+    "a": "Benedict",
+    "b": "Gretchen",
+    "w": 8
+   },
+   {
+    "a": "Norman",
+    "b": "Philip",
+    "w": 8
+   },
+   {
+    "a": "Leroy",
+    "b": "Norman",
+    "w": 8
+   },
+   {
+    "a": "Nancy",
+    "b": "Norman",
+    "w": 7
+   },
+   {
+    "a": "Fishbein",
+    "b": "Janie",
+    "w": 7
+   },
+   {
+    "a": "Fishbein",
+    "b": "Philip",
+    "w": 7
+   },
+   {
+    "a": "Fishbein",
+    "b": "Leroy",
+    "w": 7
+   },
+   {
+    "a": "Grandma",
+    "b": "Nancy",
+    "w": 6
+   },
+   {
+    "a": "Margaret",
+    "b": "Philip",
+    "w": 6
+   },
+   {
+    "a": "Leroy",
+    "b": "Margaret",
+    "w": 6
+   },
+   {
+    "a": "Benedict",
+    "b": "Philip",
+    "w": 6
+   },
+   {
+    "a": "Benedict",
+    "b": "Leroy",
+    "w": 6
+   },
+   {
+    "a": "Gretchen",
+    "b": "Moose",
+    "w": 5
+   },
+   {
+    "a": "Janie",
+    "b": "Moose",
+    "w": 5
+   },
+   {
+    "a": "Benedict",
+    "b": "Grandma",
+    "w": 5
+   },
+   {
+    "a": "Janie",
+    "b": "Norman",
+    "w": 5
+   },
+   {
+    "a": "Benedict",
+    "b": "Fishbein",
+    "w": 5
+   },
+   {
+    "a": "Fishbein",
+    "b": "Margaret",
+    "w": 5
+   },
+   {
+    "a": "Fishbein",
+    "b": "Laura",
+    "w": 5
+   },
+   {
+    "a": "Laura",
+    "b": "Norman",
+    "w": 5
+   },
+   {
+    "a": "Laura",
+    "b": "Moose",
+    "w": 4
+   },
+   {
+    "a": "Benedict",
+    "b": "Norman",
+    "w": 4
+   },
+   {
+    "a": "Margaret",
+    "b": "Norman",
+    "w": 4
+   },
+   {
+    "a": "Fishbein",
+    "b": "Gretchen",
+    "w": 4
+   },
+   {
+    "a": "Grandma",
+    "b": "Moose",
+    "w": 3
+   },
+   {
+    "a": "Gretchen",
+    "b": "Norman",
+    "w": 3
+   }
+  ],
+  "slices": 10,
+  "method": "The most-named proper nouns in HathiTrust's per-page word counts (can include places). Two are linked when named on the same page 3+ times. Columns are tenths of the book."
+ }
+}

@@ -1,0 +1,901 @@
+{
+ "slug": "to-kill-a-mockingbird",
+ "source": {
+  "name": "HathiTrust",
+  "id": "uc1.32106002122734",
+  "title": "To kill a mockingbird.",
+  "url": "https://babel.hathitrust.org/cgi/pt?id=uc1.32106002122734",
+  "edition": "1960"
+ },
+ "method": "word-counts",
+ "auto": true,
+ "role": "page",
+ "label": null,
+ "words": 101069,
+ "sentences": 8198,
+ "pages": 306,
+ "hours_silent": 6.7,
+ "hours_aloud": 11.2,
+ "difficulty": {
+  "fk_grade": 4.7,
+  "words_per_sentence": 12.3,
+  "median_sentence": null,
+  "long_sentence_share": null,
+  "syllables_per_word": 1.31
+ },
+ "dialogue_share": null,
+ "generated": "2026-12-10",
+ "vocabulary": {
+  "unique_words": 7982,
+  "ttr_1000": 0.405,
+  "rare_share": 0.0534,
+  "distinctive": [
+   {
+    "w": "diningroom",
+    "n": 15
+   },
+   {
+    "w": "livingroom",
+    "n": 35
+   },
+   {
+    "w": "chillun",
+    "n": 9
+   },
+   {
+    "w": "wanta",
+    "n": 18
+   },
+   {
+    "w": "hafta",
+    "n": 11
+   },
+   {
+    "w": "oughta",
+    "n": 20
+   },
+   {
+    "w": "murmured",
+    "n": 17
+   },
+   {
+    "w": "readin",
+    "n": 8
+   },
+   {
+    "w": "outa",
+    "n": 10
+   },
+   {
+    "w": "hollered",
+    "n": 10
+   },
+   {
+    "w": "yonder",
+    "n": 34
+   },
+   {
+    "w": "schoolyard",
+    "n": 15
+   },
+   {
+    "w": "grinned",
+    "n": 21
+   },
+   {
+    "w": "muttered",
+    "n": 17
+   },
+   {
+    "w": "nigger",
+    "n": 37
+   },
+   {
+    "w": "leaped",
+    "n": 9
+   },
+   {
+    "w": "strolled",
+    "n": 9
+   },
+   {
+    "w": "porch",
+    "n": 83
+   },
+   {
+    "w": "niggers",
+    "n": 10
+   },
+   {
+    "w": "whispered",
+    "n": 27
+   },
+   {
+    "w": "sighed",
+    "n": 13
+   },
+   {
+    "w": "jerked",
+    "n": 8
+   },
+   {
+    "w": "nodded",
+    "n": 24
+   },
+   {
+    "w": "reckon",
+    "n": 50
+   }
+  ],
+  "words_to_know": [
+   {
+    "w": "livingroom",
+    "n": 35
+   },
+   {
+    "w": "yonder",
+    "n": 34
+   },
+   {
+    "w": "grinned",
+    "n": 21
+   },
+   {
+    "w": "oughta",
+    "n": 20
+   },
+   {
+    "w": "muttered",
+    "n": 17
+   },
+   {
+    "w": "murmured",
+    "n": 17
+   },
+   {
+    "w": "schoolyard",
+    "n": 15
+   },
+   {
+    "w": "sighed",
+    "n": 13
+   },
+   {
+    "w": "glanced",
+    "n": 11
+   },
+   {
+    "w": "breathed",
+    "n": 11
+   },
+   {
+    "w": "snowman",
+    "n": 10
+   },
+   {
+    "w": "niggers",
+    "n": 10
+   },
+   {
+    "w": "hollered",
+    "n": 10
+   },
+   {
+    "w": "strolled",
+    "n": 9
+   },
+   {
+    "w": "leaped",
+    "n": 9
+   },
+   {
+    "w": "handkerchief",
+    "n": 9
+   },
+   {
+    "w": "crawled",
+    "n": 9
+   },
+   {
+    "w": "yanked",
+    "n": 8
+   },
+   {
+    "w": "summertime",
+    "n": 8
+   },
+   {
+    "w": "runnin",
+    "n": 8
+   },
+   {
+    "w": "readin",
+    "n": 8
+   },
+   {
+    "w": "juries",
+    "n": 8
+   },
+   {
+    "w": "jerked",
+    "n": 8
+   },
+   {
+    "w": "treehouse",
+    "n": 7
+   },
+   {
+    "w": "shuffled",
+    "n": 7
+   },
+   {
+    "w": "schoolhouse",
+    "n": 7
+   },
+   {
+    "w": "overalls",
+    "n": 7
+   },
+   {
+    "w": "murmur",
+    "n": 7
+   },
+   {
+    "w": "makin",
+    "n": 7
+   },
+   {
+    "w": "growled",
+    "n": 7
+   }
+  ]
+ },
+ "arc": {
+  "points": [
+   -2.723,
+   -2.591,
+   -2.49,
+   -2.367,
+   -2.197,
+   -1.906,
+   -1.633,
+   -1.283,
+   -1.018,
+   -0.64,
+   -0.336,
+   -0.092,
+   0.183,
+   0.399,
+   0.551,
+   0.628,
+   0.525,
+   0.412,
+   0.146,
+   -0.027,
+   -0.067,
+   -0.233,
+   -0.417,
+   -0.509,
+   -0.541,
+   -0.452,
+   -0.317,
+   -0.132,
+   -0.055,
+   -0.114,
+   -0.143,
+   -0.239,
+   -0.308,
+   -0.384,
+   -0.447,
+   -0.474,
+   -0.408,
+   -0.228,
+   -0.034,
+   0.259,
+   0.643,
+   0.909,
+   1.179,
+   1.418,
+   1.551,
+   1.559,
+   1.417,
+   1.363,
+   1.264,
+   1.177,
+   1.166,
+   1.064,
+   0.967,
+   0.931,
+   1.002,
+   1.15,
+   1.287,
+   1.267,
+   1.177,
+   1.106,
+   1.115,
+   1.085,
+   1.007,
+   0.757,
+   0.578,
+   0.338,
+   0.258,
+   0.241,
+   0.097,
+   -0.051,
+   -0.091,
+   -0.068,
+   0.173,
+   0.304,
+   0.462,
+   0.597,
+   0.696,
+   0.868,
+   1.079,
+   1.099,
+   0.999,
+   0.721,
+   0.465,
+   0.186,
+   -0.124,
+   -0.483,
+   -0.815,
+   -1.232,
+   -1.39,
+   -1.494,
+   -1.448,
+   -1.406,
+   -1.352,
+   -1.237,
+   -1.009,
+   -0.798,
+   -0.614,
+   -0.562,
+   -0.437,
+   -0.409
+  ],
+  "chapter_marks": [],
+  "method": "VADER word sentiment on each page's word counts (no text), 100 equal slices, smoothed, z-scored"
+ },
+ "cast": {
+  "nodes": [
+   {
+    "id": "Jem",
+    "mentions": 1067,
+    "first_chapter": 1,
+    "by_chapter": [
+     94,
+     168,
+     154,
+     149,
+     107,
+     88,
+     27,
+     101,
+     48,
+     131
+    ]
+   },
+   {
+    "id": "Atticus",
+    "mentions": 860,
+    "first_chapter": 1,
+    "by_chapter": [
+     53,
+     60,
+     103,
+     127,
+     64,
+     111,
+     99,
+     99,
+     64,
+     80
+    ]
+   },
+   {
+    "id": "Finch",
+    "mentions": 175,
+    "first_chapter": 1,
+    "by_chapter": [
+     12,
+     14,
+     22,
+     26,
+     14,
+     16,
+     29,
+     13,
+     8,
+     21
+    ]
+   },
+   {
+    "id": "Maycomb",
+    "mentions": 168,
+    "first_chapter": 1,
+    "by_chapter": [
+     31,
+     13,
+     11,
+     7,
+     26,
+     26,
+     5,
+     8,
+     29,
+     12
+    ]
+   },
+   {
+    "id": "Radley",
+    "mentions": 159,
+    "first_chapter": 1,
+    "by_chapter": [
+     58,
+     41,
+     15,
+     14,
+     4,
+     3,
+     1,
+     1,
+     9,
+     13
+    ]
+   },
+   {
+    "id": "Maudie",
+    "mentions": 159,
+    "first_chapter": 1,
+    "by_chapter": [
+     2,
+     34,
+     38,
+     20,
+     3,
+     10,
+     3,
+     18,
+     27,
+     4
+    ]
+   },
+   {
+    "id": "Scout",
+    "mentions": 157,
+    "first_chapter": 1,
+    "by_chapter": [
+     9,
+     26,
+     31,
+     16,
+     10,
+     11,
+     6,
+     12,
+     5,
+     31
+    ]
+   },
+   {
+    "id": "Calpurnia",
+    "mentions": 153,
+    "first_chapter": 1,
+    "by_chapter": [
+     21,
+     8,
+     7,
+     18,
+     51,
+     5,
+     0,
+     20,
+     23,
+     0
+    ]
+   },
+   {
+    "id": "Ewell",
+    "mentions": 125,
+    "first_chapter": 1,
+    "by_chapter": [
+     4,
+     3,
+     0,
+     0,
+     3,
+     3,
+     55,
+     13,
+     24,
+     20
+    ]
+   },
+   {
+    "id": "Alexandra",
+    "mentions": 120,
+    "first_chapter": 1,
+    "by_chapter": [
+     1,
+     0,
+     15,
+     1,
+     29,
+     9,
+     1,
+     17,
+     32,
+     15
+    ]
+   },
+   {
+    "id": "Tate",
+    "mentions": 120,
+    "first_chapter": 4,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     13,
+     0,
+     24,
+     12,
+     7,
+     5,
+     59
+    ]
+   },
+   {
+    "id": "Tom",
+    "mentions": 118,
+    "first_chapter": 1,
+    "by_chapter": [
+     2,
+     2,
+     2,
+     3,
+     7,
+     8,
+     41,
+     27,
+     26,
+     0
+    ]
+   }
+  ],
+  "edges": [
+   {
+    "a": "Atticus",
+    "b": "Jem",
+    "w": 188
+   },
+   {
+    "a": "Jem",
+    "b": "Scout",
+    "w": 95
+   },
+   {
+    "a": "Atticus",
+    "b": "Finch",
+    "w": 85
+   },
+   {
+    "a": "Atticus",
+    "b": "Scout",
+    "w": 82
+   },
+   {
+    "a": "Finch",
+    "b": "Jem",
+    "w": 79
+   },
+   {
+    "a": "Atticus",
+    "b": "Maycomb",
+    "w": 74
+   },
+   {
+    "a": "Jem",
+    "b": "Maycomb",
+    "w": 68
+   },
+   {
+    "a": "Jem",
+    "b": "Radley",
+    "w": 65
+   },
+   {
+    "a": "Calpurnia",
+    "b": "Jem",
+    "w": 54
+   },
+   {
+    "a": "Atticus",
+    "b": "Radley",
+    "w": 52
+   },
+   {
+    "a": "Atticus",
+    "b": "Tom",
+    "w": 52
+   },
+   {
+    "a": "Alexandra",
+    "b": "Atticus",
+    "w": 49
+   },
+   {
+    "a": "Alexandra",
+    "b": "Jem",
+    "w": 49
+   },
+   {
+    "a": "Jem",
+    "b": "Maudie",
+    "w": 47
+   },
+   {
+    "a": "Atticus",
+    "b": "Calpurnia",
+    "w": 45
+   },
+   {
+    "a": "Jem",
+    "b": "Tom",
+    "w": 44
+   },
+   {
+    "a": "Atticus",
+    "b": "Maudie",
+    "w": 44
+   },
+   {
+    "a": "Atticus",
+    "b": "Ewell",
+    "w": 39
+   },
+   {
+    "a": "Atticus",
+    "b": "Tate",
+    "w": 36
+   },
+   {
+    "a": "Jem",
+    "b": "Tate",
+    "w": 34
+   },
+   {
+    "a": "Finch",
+    "b": "Scout",
+    "w": 32
+   },
+   {
+    "a": "Finch",
+    "b": "Maycomb",
+    "w": 29
+   },
+   {
+    "a": "Ewell",
+    "b": "Jem",
+    "w": 27
+   },
+   {
+    "a": "Radley",
+    "b": "Scout",
+    "w": 26
+   },
+   {
+    "a": "Finch",
+    "b": "Maudie",
+    "w": 26
+   },
+   {
+    "a": "Maycomb",
+    "b": "Radley",
+    "w": 24
+   },
+   {
+    "a": "Maycomb",
+    "b": "Scout",
+    "w": 24
+   },
+   {
+    "a": "Finch",
+    "b": "Tate",
+    "w": 24
+   },
+   {
+    "a": "Finch",
+    "b": "Tom",
+    "w": 23
+   },
+   {
+    "a": "Ewell",
+    "b": "Tom",
+    "w": 23
+   },
+   {
+    "a": "Calpurnia",
+    "b": "Finch",
+    "w": 22
+   },
+   {
+    "a": "Ewell",
+    "b": "Finch",
+    "w": 22
+   },
+   {
+    "a": "Alexandra",
+    "b": "Maycomb",
+    "w": 21
+   },
+   {
+    "a": "Calpurnia",
+    "b": "Radley",
+    "w": 21
+   },
+   {
+    "a": "Alexandra",
+    "b": "Scout",
+    "w": 21
+   },
+   {
+    "a": "Maudie",
+    "b": "Maycomb",
+    "w": 19
+   },
+   {
+    "a": "Calpurnia",
+    "b": "Maycomb",
+    "w": 18
+   },
+   {
+    "a": "Maudie",
+    "b": "Scout",
+    "w": 18
+   },
+   {
+    "a": "Scout",
+    "b": "Tom",
+    "w": 18
+   },
+   {
+    "a": "Alexandra",
+    "b": "Calpurnia",
+    "w": 18
+   },
+   {
+    "a": "Finch",
+    "b": "Radley",
+    "w": 17
+   },
+   {
+    "a": "Maudie",
+    "b": "Radley",
+    "w": 17
+   },
+   {
+    "a": "Ewell",
+    "b": "Maycomb",
+    "w": 17
+   },
+   {
+    "a": "Maycomb",
+    "b": "Tom",
+    "w": 17
+   },
+   {
+    "a": "Alexandra",
+    "b": "Finch",
+    "w": 16
+   },
+   {
+    "a": "Calpurnia",
+    "b": "Scout",
+    "w": 16
+   },
+   {
+    "a": "Ewell",
+    "b": "Tate",
+    "w": 15
+   },
+   {
+    "a": "Scout",
+    "b": "Tate",
+    "w": 14
+   },
+   {
+    "a": "Calpurnia",
+    "b": "Maudie",
+    "w": 13
+   },
+   {
+    "a": "Alexandra",
+    "b": "Maudie",
+    "w": 13
+   },
+   {
+    "a": "Ewell",
+    "b": "Scout",
+    "w": 12
+   },
+   {
+    "a": "Calpurnia",
+    "b": "Tom",
+    "w": 12
+   },
+   {
+    "a": "Maycomb",
+    "b": "Tate",
+    "w": 10
+   },
+   {
+    "a": "Tate",
+    "b": "Tom",
+    "w": 10
+   },
+   {
+    "a": "Maudie",
+    "b": "Tom",
+    "w": 9
+   },
+   {
+    "a": "Alexandra",
+    "b": "Ewell",
+    "w": 9
+   },
+   {
+    "a": "Radley",
+    "b": "Tate",
+    "w": 8
+   },
+   {
+    "a": "Alexandra",
+    "b": "Tom",
+    "w": 8
+   },
+   {
+    "a": "Radley",
+    "b": "Tom",
+    "w": 7
+   },
+   {
+    "a": "Maudie",
+    "b": "Tate",
+    "w": 7
+   },
+   {
+    "a": "Alexandra",
+    "b": "Radley",
+    "w": 6
+   },
+   {
+    "a": "Alexandra",
+    "b": "Tate",
+    "w": 6
+   },
+   {
+    "a": "Ewell",
+    "b": "Radley",
+    "w": 4
+   },
+   {
+    "a": "Calpurnia",
+    "b": "Tate",
+    "w": 4
+   },
+   {
+    "a": "Calpurnia",
+    "b": "Ewell",
+    "w": 4
+   },
+   {
+    "a": "Ewell",
+    "b": "Maudie",
+    "w": 4
+   }
+  ],
+  "slices": 10,
+  "method": "The most-named proper nouns in HathiTrust's per-page word counts (can include places). Two are linked when named on the same page 3+ times. Columns are tenths of the book."
+ }
+}

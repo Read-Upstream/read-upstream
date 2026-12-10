@@ -1,0 +1,359 @@
+{
+ "slug": "sounder",
+ "source": {
+  "name": "HathiTrust",
+  "id": "mdp.39015010839044",
+  "title": "Sounder /",
+  "url": "https://babel.hathitrust.org/cgi/pt?id=mdp.39015010839044",
+  "edition": "1969"
+ },
+ "method": "word-counts",
+ "auto": true,
+ "role": "page",
+ "label": null,
+ "words": 23198,
+ "sentences": 1673,
+ "pages": 121,
+ "hours_silent": 1.5,
+ "hours_aloud": 2.6,
+ "difficulty": {
+  "fk_grade": 4.3,
+  "words_per_sentence": 13.9,
+  "median_sentence": null,
+  "long_sentence_share": null,
+  "syllables_per_word": 1.23
+ },
+ "dialogue_share": null,
+ "generated": "2026-12-10",
+ "vocabulary": {
+  "unique_words": 2635,
+  "ttr_1000": 0.381,
+  "rare_share": 0.0297,
+  "distinctive": [
+   {
+    "w": "meetin",
+    "n": 8
+   },
+   {
+    "w": "possum",
+    "n": 19
+   },
+   {
+    "w": "kernels",
+    "n": 15
+   },
+   {
+    "w": "coon",
+    "n": 14
+   },
+   {
+    "w": "thump",
+    "n": 11
+   },
+   {
+    "w": "overalls",
+    "n": 11
+   },
+   {
+    "w": "stove",
+    "n": 43
+   },
+   {
+    "w": "lantern",
+    "n": 32
+   },
+   {
+    "w": "cabin",
+    "n": 100
+   },
+   {
+    "w": "porch",
+    "n": 50
+   },
+   {
+    "w": "humming",
+    "n": 10
+   },
+   {
+    "w": "foothills",
+    "n": 8
+   },
+   {
+    "w": "whine",
+    "n": 9
+   },
+   {
+    "w": "crawled",
+    "n": 8
+   },
+   {
+    "w": "rocker",
+    "n": 8
+   },
+   {
+    "w": "smelled",
+    "n": 9
+   },
+   {
+    "w": "stalk",
+    "n": 8
+   },
+   {
+    "w": "wagon",
+    "n": 22
+   },
+   {
+    "w": "preacher",
+    "n": 11
+   },
+   {
+    "w": "sack",
+    "n": 18
+   },
+   {
+    "w": "curtains",
+    "n": 10
+   },
+   {
+    "w": "nothin",
+    "n": 10
+   },
+   {
+    "w": "quarry",
+    "n": 8
+   },
+   {
+    "w": "courthouse",
+    "n": 8
+   }
+  ],
+  "words_to_know": [
+   {
+    "w": "possum",
+    "n": 19
+   },
+   {
+    "w": "kernels",
+    "n": 15
+   },
+   {
+    "w": "thump",
+    "n": 11
+   },
+   {
+    "w": "overalls",
+    "n": 11
+   },
+   {
+    "w": "humming",
+    "n": 10
+   },
+   {
+    "w": "whine",
+    "n": 9
+   },
+   {
+    "w": "meetin",
+    "n": 8
+   },
+   {
+    "w": "foothills",
+    "n": 8
+   },
+   {
+    "w": "crawled",
+    "n": 8
+   },
+   {
+    "w": "speck",
+    "n": 7
+   },
+   {
+    "w": "lonesome",
+    "n": 6
+   },
+   {
+    "w": "hummed",
+    "n": 6
+   },
+   {
+    "w": "addled",
+    "n": 6
+   },
+   {
+    "w": "whined",
+    "n": 5
+   },
+   {
+    "w": "stovepipe",
+    "n": 5
+   },
+   {
+    "w": "squeak",
+    "n": 5
+   },
+   {
+    "w": "necked",
+    "n": 5
+   },
+   {
+    "w": "mistletoe",
+    "n": 5
+   },
+   {
+    "w": "grieved",
+    "n": 5
+   },
+   {
+    "w": "wilted",
+    "n": 4
+   },
+   {
+    "w": "whitewashing",
+    "n": 4
+   },
+   {
+    "w": "wagged",
+    "n": 4
+   },
+   {
+    "w": "schoolhouse",
+    "n": 4
+   },
+   {
+    "w": "scarecrow",
+    "n": 4
+   },
+   {
+    "w": "possums",
+    "n": 4
+   },
+   {
+    "w": "lowlands",
+    "n": 4
+   },
+   {
+    "w": "licked",
+    "n": 4
+   },
+   {
+    "w": "jerked",
+    "n": 4
+   },
+   {
+    "w": "convicts",
+    "n": 4
+   },
+   {
+    "w": "chute",
+    "n": 4
+   }
+  ]
+ },
+ "arc": {
+  "points": [
+   2.357,
+   2.117,
+   1.91,
+   1.734,
+   1.65,
+   1.462,
+   1.121,
+   0.95,
+   0.858,
+   0.869,
+   0.943,
+   1.049,
+   1.161,
+   1.154,
+   1.155,
+   1.155,
+   0.931,
+   0.632,
+   0.341,
+   0.046,
+   -0.295,
+   -0.656,
+   -0.96,
+   -1.248,
+   -1.38,
+   -1.374,
+   -1.277,
+   -1.21,
+   -1.112,
+   -0.949,
+   -0.772,
+   -0.607,
+   -0.504,
+   -0.441,
+   -0.394,
+   -0.391,
+   -0.407,
+   -0.492,
+   -0.6,
+   -0.692,
+   -0.724,
+   -0.627,
+   -0.605,
+   -0.549,
+   -0.445,
+   -0.348,
+   -0.279,
+   -0.249,
+   -0.229,
+   -0.3,
+   -0.467,
+   -0.662,
+   -0.932,
+   -1.306,
+   -1.596,
+   -1.785,
+   -1.894,
+   -1.929,
+   -1.863,
+   -1.809,
+   -1.7,
+   -1.513,
+   -1.271,
+   -1.085,
+   -0.896,
+   -0.78,
+   -0.653,
+   -0.565,
+   -0.34,
+   -0.074,
+   0.109,
+   0.351,
+   0.6,
+   0.745,
+   0.964,
+   1.028,
+   1.091,
+   1.071,
+   1.02,
+   1.054,
+   1.005,
+   0.938,
+   0.966,
+   0.886,
+   0.888,
+   0.831,
+   0.76,
+   0.708,
+   0.59,
+   0.459,
+   0.375,
+   0.243,
+   0.232,
+   0.23,
+   0.329,
+   0.367,
+   0.364,
+   0.391,
+   0.487,
+   0.555
+  ],
+  "chapter_marks": [],
+  "method": "VADER word sentiment on each page's word counts (no text), 100 equal slices, smoothed, z-scored"
+ }
+}

@@ -1,0 +1,846 @@
+{
+ "slug": "lord-of-the-flies",
+ "source": {
+  "name": "HathiTrust",
+  "id": "uc1.31210022029373",
+  "title": "Lord of the flies : a novel /",
+  "url": "https://babel.hathitrust.org/cgi/pt?id=uc1.31210022029373",
+  "edition": "1955"
+ },
+ "method": "word-counts",
+ "auto": true,
+ "role": "page",
+ "label": null,
+ "words": 63058,
+ "sentences": 6108,
+ "pages": 190,
+ "hours_silent": 4.2,
+ "hours_aloud": 7.0,
+ "difficulty": {
+  "fk_grade": 3.5,
+  "words_per_sentence": 10.3,
+  "median_sentence": null,
+  "long_sentence_share": null,
+  "syllables_per_word": 1.28
+ },
+ "dialogue_share": null,
+ "generated": "2026-12-10",
+ "vocabulary": {
+  "unique_words": 5769,
+  "ttr_1000": 0.409,
+  "rare_share": 0.0358,
+  "distinctive": [
+   {
+    "w": "ululation",
+    "n": 9
+   },
+   {
+    "w": "conch",
+    "n": 180
+   },
+   {
+    "w": "peered",
+    "n": 26
+   },
+   {
+    "w": "creepers",
+    "n": 29
+   },
+   {
+    "w": "thicket",
+    "n": 24
+   },
+   {
+    "w": "squatted",
+    "n": 14
+   },
+   {
+    "w": "blundered",
+    "n": 8
+   },
+   {
+    "w": "knelt",
+    "n": 23
+   },
+   {
+    "w": "grownups",
+    "n": 13
+   },
+   {
+    "w": "undergrowth",
+    "n": 13
+   },
+   {
+    "w": "trotted",
+    "n": 12
+   },
+   {
+    "w": "grinned",
+    "n": 17
+   },
+   {
+    "w": "crouched",
+    "n": 13
+   },
+   {
+    "w": "muttered",
+    "n": 15
+   },
+   {
+    "w": "paused",
+    "n": 41
+   },
+   {
+    "w": "beastie",
+    "n": 11
+   },
+   {
+    "w": "leapt",
+    "n": 17
+   },
+   {
+    "w": "spear",
+    "n": 70
+   },
+   {
+    "w": "nodded",
+    "n": 34
+   },
+   {
+    "w": "lagoon",
+    "n": 35
+   },
+   {
+    "w": "giggled",
+    "n": 10
+   },
+   {
+    "w": "gazed",
+    "n": 8
+   },
+   {
+    "w": "savages",
+    "n": 27
+   },
+   {
+    "w": "murmur",
+    "n": 9
+   }
+  ],
+  "words_to_know": [
+   {
+    "w": "conch",
+    "n": 180
+   },
+   {
+    "w": "creepers",
+    "n": 29
+   },
+   {
+    "w": "peered",
+    "n": 26
+   },
+   {
+    "w": "thicket",
+    "n": 24
+   },
+   {
+    "w": "knelt",
+    "n": 23
+   },
+   {
+    "w": "leapt",
+    "n": 17
+   },
+   {
+    "w": "grinned",
+    "n": 17
+   },
+   {
+    "w": "muttered",
+    "n": 15
+   },
+   {
+    "w": "glanced",
+    "n": 15
+   },
+   {
+    "w": "squatted",
+    "n": 14
+   },
+   {
+    "w": "undergrowth",
+    "n": 13
+   },
+   {
+    "w": "tangle",
+    "n": 13
+   },
+   {
+    "w": "grownups",
+    "n": 13
+   },
+   {
+    "w": "crouched",
+    "n": 13
+   },
+   {
+    "w": "trotted",
+    "n": 12
+   },
+   {
+    "w": "flushed",
+    "n": 12
+   },
+   {
+    "w": "crept",
+    "n": 12
+   },
+   {
+    "w": "sharpened",
+    "n": 11
+   },
+   {
+    "w": "breathed",
+    "n": 11
+   },
+   {
+    "w": "beastie",
+    "n": 11
+   },
+   {
+    "w": "giggled",
+    "n": 10
+   },
+   {
+    "w": "murmur",
+    "n": 9
+   },
+   {
+    "w": "excitedly",
+    "n": 9
+   },
+   {
+    "w": "creeper",
+    "n": 9
+   },
+   {
+    "w": "crawled",
+    "n": 9
+   },
+   {
+    "w": "staggered",
+    "n": 8
+   },
+   {
+    "w": "sighed",
+    "n": 8
+   },
+   {
+    "w": "mirage",
+    "n": 8
+   },
+   {
+    "w": "grinning",
+    "n": 8
+   },
+   {
+    "w": "gazed",
+    "n": 8
+   }
+  ]
+ },
+ "arc": {
+  "points": [
+   1.711,
+   1.765,
+   1.806,
+   1.817,
+   1.819,
+   1.868,
+   1.905,
+   1.893,
+   1.915,
+   1.878,
+   1.827,
+   1.751,
+   1.658,
+   1.575,
+   1.461,
+   1.36,
+   1.263,
+   1.136,
+   1.037,
+   0.942,
+   0.897,
+   0.921,
+   0.935,
+   0.962,
+   0.922,
+   0.838,
+   0.751,
+   0.635,
+   0.539,
+   0.392,
+   0.165,
+   -0.054,
+   -0.272,
+   -0.445,
+   -0.572,
+   -0.708,
+   -0.803,
+   -0.952,
+   -1.101,
+   -1.181,
+   -1.254,
+   -1.288,
+   -1.322,
+   -1.322,
+   -1.253,
+   -1.214,
+   -1.13,
+   -0.985,
+   -0.864,
+   -0.762,
+   -0.717,
+   -0.64,
+   -0.587,
+   -0.593,
+   -0.543,
+   -0.483,
+   -0.472,
+   -0.448,
+   -0.418,
+   -0.316,
+   -0.233,
+   -0.167,
+   -0.054,
+   0.026,
+   0.05,
+   0.105,
+   0.145,
+   0.203,
+   0.207,
+   0.214,
+   0.222,
+   0.139,
+   0.052,
+   0.079,
+   0.039,
+   -0.011,
+   -0.09,
+   -0.131,
+   -0.238,
+   -0.328,
+   -0.348,
+   -0.383,
+   -0.562,
+   -0.675,
+   -0.754,
+   -0.826,
+   -0.965,
+   -1.056,
+   -1.141,
+   -1.201,
+   -1.242,
+   -1.173,
+   -1.134,
+   -1.127,
+   -1.095,
+   -0.97,
+   -0.901,
+   -0.824,
+   -0.78,
+   -0.718
+  ],
+  "chapter_marks": [],
+  "method": "VADER word sentiment on each page's word counts (no text), 100 equal slices, smoothed, z-scored"
+ },
+ "cast": {
+  "nodes": [
+   {
+    "id": "Ralph",
+    "mentions": 791,
+    "first_chapter": 1,
+    "by_chapter": [
+     107,
+     77,
+     45,
+     87,
+     69,
+     98,
+     46,
+     111,
+     106,
+     45
+    ]
+   },
+   {
+    "id": "Piggy",
+    "mentions": 413,
+    "first_chapter": 1,
+    "by_chapter": [
+     69,
+     37,
+     13,
+     50,
+     39,
+     23,
+     50,
+     77,
+     48,
+     7
+    ]
+   },
+   {
+    "id": "Jack",
+    "mentions": 373,
+    "first_chapter": 1,
+    "by_chapter": [
+     24,
+     45,
+     40,
+     50,
+     46,
+     81,
+     29,
+     19,
+     29,
+     10
+    ]
+   },
+   {
+    "id": "Simon",
+    "mentions": 150,
+    "first_chapter": 1,
+    "by_chapter": [
+     8,
+     9,
+     25,
+     19,
+     26,
+     12,
+     36,
+     6,
+     3,
+     6
+    ]
+   },
+   {
+    "id": "Roger",
+    "mentions": 90,
+    "first_chapter": 1,
+    "by_chapter": [
+     2,
+     4,
+     19,
+     1,
+     0,
+     18,
+     9,
+     14,
+     18,
+     5
+    ]
+   },
+   {
+    "id": "Sam",
+    "mentions": 48,
+    "first_chapter": 1,
+    "by_chapter": [
+     5,
+     1,
+     1,
+     0,
+     13,
+     0,
+     0,
+     14,
+     13,
+     1
+    ]
+   },
+   {
+    "id": "Maurice",
+    "mentions": 47,
+    "first_chapter": 1,
+    "by_chapter": [
+     1,
+     3,
+     14,
+     9,
+     5,
+     4,
+     8,
+     3,
+     0,
+     0
+    ]
+   },
+   {
+    "id": "Eric",
+    "mentions": 45,
+    "first_chapter": 1,
+    "by_chapter": [
+     5,
+     1,
+     1,
+     0,
+     13,
+     2,
+     0,
+     15,
+     8,
+     0
+    ]
+   },
+   {
+    "id": "Samneric",
+    "mentions": 31,
+    "first_chapter": 3,
+    "by_chapter": [
+     0,
+     0,
+     1,
+     1,
+     1,
+     1,
+     6,
+     5,
+     12,
+     4
+    ]
+   },
+   {
+    "id": "Robert",
+    "mentions": 27,
+    "first_chapter": 1,
+    "by_chapter": [
+     1,
+     0,
+     1,
+     1,
+     1,
+     9,
+     5,
+     4,
+     4,
+     1
+    ]
+   },
+   {
+    "id": "Percival",
+    "mentions": 22,
+    "first_chapter": 3,
+    "by_chapter": [
+     0,
+     0,
+     8,
+     1,
+     12,
+     0,
+     0,
+     0,
+     0,
+     1
+    ]
+   },
+   {
+    "id": "Bill",
+    "mentions": 20,
+    "first_chapter": 1,
+    "by_chapter": [
+     1,
+     0,
+     4,
+     0,
+     2,
+     3,
+     6,
+     2,
+     2,
+     0
+    ]
+   }
+  ],
+  "edges": [
+   {
+    "a": "Piggy",
+    "b": "Ralph",
+    "w": 110
+   },
+   {
+    "a": "Jack",
+    "b": "Ralph",
+    "w": 103
+   },
+   {
+    "a": "Jack",
+    "b": "Piggy",
+    "w": 70
+   },
+   {
+    "a": "Ralph",
+    "b": "Simon",
+    "w": 51
+   },
+   {
+    "a": "Jack",
+    "b": "Simon",
+    "w": 40
+   },
+   {
+    "a": "Piggy",
+    "b": "Simon",
+    "w": 38
+   },
+   {
+    "a": "Ralph",
+    "b": "Roger",
+    "w": 30
+   },
+   {
+    "a": "Jack",
+    "b": "Roger",
+    "w": 27
+   },
+   {
+    "a": "Maurice",
+    "b": "Ralph",
+    "w": 24
+   },
+   {
+    "a": "Ralph",
+    "b": "Sam",
+    "w": 21
+   },
+   {
+    "a": "Ralph",
+    "b": "Samneric",
+    "w": 21
+   },
+   {
+    "a": "Piggy",
+    "b": "Roger",
+    "w": 20
+   },
+   {
+    "a": "Maurice",
+    "b": "Piggy",
+    "w": 20
+   },
+   {
+    "a": "Eric",
+    "b": "Ralph",
+    "w": 19
+   },
+   {
+    "a": "Piggy",
+    "b": "Sam",
+    "w": 19
+   },
+   {
+    "a": "Jack",
+    "b": "Maurice",
+    "w": 19
+   },
+   {
+    "a": "Piggy",
+    "b": "Samneric",
+    "w": 17
+   },
+   {
+    "a": "Eric",
+    "b": "Piggy",
+    "w": 16
+   },
+   {
+    "a": "Maurice",
+    "b": "Simon",
+    "w": 15
+   },
+   {
+    "a": "Eric",
+    "b": "Sam",
+    "w": 14
+   },
+   {
+    "a": "Jack",
+    "b": "Robert",
+    "w": 14
+   },
+   {
+    "a": "Ralph",
+    "b": "Robert",
+    "w": 13
+   },
+   {
+    "a": "Bill",
+    "b": "Ralph",
+    "w": 13
+   },
+   {
+    "a": "Bill",
+    "b": "Jack",
+    "w": 13
+   },
+   {
+    "a": "Maurice",
+    "b": "Roger",
+    "w": 12
+   },
+   {
+    "a": "Jack",
+    "b": "Sam",
+    "w": 11
+   },
+   {
+    "a": "Bill",
+    "b": "Piggy",
+    "w": 10
+   },
+   {
+    "a": "Eric",
+    "b": "Jack",
+    "w": 10
+   },
+   {
+    "a": "Piggy",
+    "b": "Robert",
+    "w": 9
+   },
+   {
+    "a": "Maurice",
+    "b": "Robert",
+    "w": 9
+   },
+   {
+    "a": "Percival",
+    "b": "Ralph",
+    "w": 9
+   },
+   {
+    "a": "Jack",
+    "b": "Samneric",
+    "w": 9
+   },
+   {
+    "a": "Robert",
+    "b": "Simon",
+    "w": 8
+   },
+   {
+    "a": "Roger",
+    "b": "Simon",
+    "w": 7
+   },
+   {
+    "a": "Bill",
+    "b": "Simon",
+    "w": 7
+   },
+   {
+    "a": "Roger",
+    "b": "Sam",
+    "w": 7
+   },
+   {
+    "a": "Robert",
+    "b": "Roger",
+    "w": 7
+   },
+   {
+    "a": "Bill",
+    "b": "Roger",
+    "w": 7
+   },
+   {
+    "a": "Sam",
+    "b": "Samneric",
+    "w": 7
+   },
+   {
+    "a": "Eric",
+    "b": "Roger",
+    "w": 6
+   },
+   {
+    "a": "Bill",
+    "b": "Robert",
+    "w": 6
+   },
+   {
+    "a": "Percival",
+    "b": "Simon",
+    "w": 6
+   },
+   {
+    "a": "Maurice",
+    "b": "Percival",
+    "w": 6
+   },
+   {
+    "a": "Percival",
+    "b": "Piggy",
+    "w": 6
+   },
+   {
+    "a": "Samneric",
+    "b": "Simon",
+    "w": 6
+   },
+   {
+    "a": "Bill",
+    "b": "Maurice",
+    "w": 5
+   },
+   {
+    "a": "Roger",
+    "b": "Samneric",
+    "w": 5
+   },
+   {
+    "a": "Bill",
+    "b": "Samneric",
+    "w": 5
+   },
+   {
+    "a": "Sam",
+    "b": "Simon",
+    "w": 4
+   },
+   {
+    "a": "Jack",
+    "b": "Percival",
+    "w": 4
+   },
+   {
+    "a": "Bill",
+    "b": "Sam",
+    "w": 3
+   },
+   {
+    "a": "Eric",
+    "b": "Maurice",
+    "w": 3
+   },
+   {
+    "a": "Eric",
+    "b": "Robert",
+    "w": 3
+   },
+   {
+    "a": "Bill",
+    "b": "Eric",
+    "w": 3
+   },
+   {
+    "a": "Eric",
+    "b": "Samneric",
+    "w": 3
+   }
+  ],
+  "slices": 10,
+  "method": "The most-named proper nouns in HathiTrust's per-page word counts (can include places). Two are linked when named on the same page 3+ times. Columns are tenths of the book."
+ }
+}

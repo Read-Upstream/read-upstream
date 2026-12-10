@@ -1,0 +1,896 @@
+{
+ "slug": "the-pillars-of-the-earth",
+ "source": {
+  "name": "HathiTrust",
+  "id": "pst.000051406523",
+  "title": "The pillars of the earth /",
+  "url": "https://babel.hathitrust.org/cgi/pt?id=pst.000051406523",
+  "edition": "1989"
+ },
+ "method": "word-counts",
+ "auto": true,
+ "role": "page",
+ "label": null,
+ "words": 409415,
+ "sentences": 33447,
+ "pages": 975,
+ "hours_silent": 27.3,
+ "hours_aloud": 45.5,
+ "difficulty": {
+  "fk_grade": 4.9,
+  "words_per_sentence": 12.2,
+  "median_sentence": null,
+  "long_sentence_share": null,
+  "syllables_per_word": 1.33
+ },
+ "dialogue_share": null,
+ "generated": "2026-12-10",
+ "vocabulary": {
+  "unique_words": 14272,
+  "ttr_1000": 0.409,
+  "rare_share": 0.0314,
+  "distinctive": [
+   {
+    "w": "cellarer",
+    "n": 35
+   },
+   {
+    "w": "jongleur",
+    "n": 19
+   },
+   {
+    "w": "falsework",
+    "n": 12
+   },
+   {
+    "w": "quarryman",
+    "n": 11
+   },
+   {
+    "w": "earldom",
+    "n": 81
+   },
+   {
+    "w": "quarrymen",
+    "n": 32
+   },
+   {
+    "w": "jongleurs",
+    "n": 9
+   },
+   {
+    "w": "clerestory",
+    "n": 38
+   },
+   {
+    "w": "priory",
+    "n": 389
+   },
+   {
+    "w": "stonecutters",
+    "n": 21
+   },
+   {
+    "w": "undercroft",
+    "n": 19
+   },
+   {
+    "w": "transepts",
+    "n": 25
+   },
+   {
+    "w": "cloisters",
+    "n": 92
+   },
+   {
+    "w": "alehouse",
+    "n": 27
+   },
+   {
+    "w": "ironbound",
+    "n": 10
+   },
+   {
+    "w": "transept",
+    "n": 54
+   },
+   {
+    "w": "hefted",
+    "n": 8
+   },
+   {
+    "w": "sourly",
+    "n": 8
+   },
+   {
+    "w": "pottage",
+    "n": 11
+   },
+   {
+    "w": "refectory",
+    "n": 34
+   },
+   {
+    "w": "irritably",
+    "n": 10
+   },
+   {
+    "w": "fleeces",
+    "n": 18
+   },
+   {
+    "w": "spurted",
+    "n": 9
+   },
+   {
+    "w": "chancel",
+    "n": 78
+   }
+  ],
+  "words_to_know": [
+   {
+    "w": "priory",
+    "n": 389
+   },
+   {
+    "w": "masons",
+    "n": 99
+   },
+   {
+    "w": "cloisters",
+    "n": 92
+   },
+   {
+    "w": "outlaws",
+    "n": 84
+   },
+   {
+    "w": "earldom",
+    "n": 81
+   },
+   {
+    "w": "chancel",
+    "n": 78
+   },
+   {
+    "w": "tunic",
+    "n": 76
+   },
+   {
+    "w": "craftsmen",
+    "n": 70
+   },
+   {
+    "w": "hesitated",
+    "n": 65
+   },
+   {
+    "w": "archdeacon",
+    "n": 61
+   },
+   {
+    "w": "knelt",
+    "n": 56
+   },
+   {
+    "w": "transept",
+    "n": 54
+   },
+   {
+    "w": "townspeople",
+    "n": 54
+   },
+   {
+    "w": "laborers",
+    "n": 49
+   },
+   {
+    "w": "frowned",
+    "n": 49
+   },
+   {
+    "w": "monastic",
+    "n": 47
+   },
+   {
+    "w": "squire",
+    "n": 45
+   },
+   {
+    "w": "glanced",
+    "n": 45
+   },
+   {
+    "w": "guesthouse",
+    "n": 44
+   },
+   {
+    "w": "dormitory",
+    "n": 41
+   },
+   {
+    "w": "aisles",
+    "n": 41
+   },
+   {
+    "w": "earls",
+    "n": 40
+   },
+   {
+    "w": "hurried",
+    "n": 39
+   },
+   {
+    "w": "crypt",
+    "n": 39
+   },
+   {
+    "w": "gatehouse",
+    "n": 38
+   },
+   {
+    "w": "clerestory",
+    "n": 38
+   },
+   {
+    "w": "ramparts",
+    "n": 36
+   },
+   {
+    "w": "drawbridge",
+    "n": 36
+   },
+   {
+    "w": "barons",
+    "n": 36
+   },
+   {
+    "w": "refectory",
+    "n": 34
+   }
+  ]
+ },
+ "arc": {
+  "points": [
+   -1.135,
+   -1.397,
+   -1.518,
+   -1.458,
+   -1.435,
+   -1.522,
+   -1.238,
+   -0.972,
+   -0.625,
+   -0.313,
+   0.124,
+   0.5,
+   0.65,
+   0.839,
+   0.925,
+   0.786,
+   0.475,
+   0.088,
+   -0.286,
+   -0.586,
+   -0.929,
+   -1.112,
+   -1.205,
+   -1.179,
+   -1.097,
+   -0.718,
+   -0.318,
+   -0.015,
+   0.192,
+   0.504,
+   0.739,
+   0.692,
+   0.495,
+   0.345,
+   -0.011,
+   -0.245,
+   -0.18,
+   0.051,
+   0.211,
+   0.319,
+   0.594,
+   0.921,
+   1.164,
+   1.365,
+   1.277,
+   0.969,
+   0.617,
+   0.339,
+   0.268,
+   0.348,
+   0.357,
+   0.38,
+   0.588,
+   0.984,
+   1.189,
+   1.175,
+   0.987,
+   0.622,
+   0.096,
+   -0.321,
+   -0.744,
+   -1.209,
+   -1.502,
+   -1.409,
+   -1.025,
+   -0.42,
+   0.163,
+   0.762,
+   1.345,
+   1.961,
+   2.442,
+   2.713,
+   2.598,
+   2.223,
+   1.709,
+   1.228,
+   0.73,
+   0.204,
+   -0.34,
+   -0.75,
+   -1.16,
+   -1.347,
+   -1.364,
+   -1.408,
+   -1.423,
+   -1.339,
+   -1.127,
+   -0.816,
+   -0.496,
+   -0.277,
+   -0.106,
+   -0.08,
+   0.063,
+   0.217,
+   0.143,
+   -0.13,
+   -0.277,
+   -0.537,
+   -0.697,
+   -0.875
+  ],
+  "chapter_marks": [],
+  "method": "VADER word sentiment on each page's word counts (no text), 100 equal slices, smoothed, z-scored"
+ },
+ "cast": {
+  "nodes": [
+   {
+    "id": "Philip",
+    "mentions": 2769,
+    "first_chapter": 1,
+    "by_chapter": [
+     110,
+     448,
+     267,
+     299,
+     317,
+     370,
+     161,
+     189,
+     193,
+     415
+    ]
+   },
+   {
+    "id": "Jack",
+    "mentions": 1729,
+    "first_chapter": 1,
+    "by_chapter": [
+     23,
+     47,
+     221,
+     0,
+     17,
+     261,
+     218,
+     551,
+     189,
+     202
+    ]
+   },
+   {
+    "id": "William",
+    "mentions": 1682,
+    "first_chapter": 1,
+    "by_chapter": [
+     31,
+     209,
+     89,
+     126,
+     324,
+     127,
+     116,
+     111,
+     334,
+     215
+    ]
+   },
+   {
+    "id": "Tom",
+    "mentions": 1420,
+    "first_chapter": 1,
+    "by_chapter": [
+     460,
+     91,
+     334,
+     60,
+     150,
+     162,
+     104,
+     14,
+     6,
+     39
+    ]
+   },
+   {
+    "id": "Aliena",
+    "mentions": 1361,
+    "first_chapter": 1,
+    "by_chapter": [
+     2,
+     42,
+     23,
+     320,
+     73,
+     141,
+     209,
+     172,
+     250,
+     129
+    ]
+   },
+   {
+    "id": "Waleran",
+    "mentions": 745,
+    "first_chapter": 2,
+    "by_chapter": [
+     0,
+     130,
+     64,
+     122,
+     88,
+     5,
+     73,
+     50,
+     88,
+     125
+    ]
+   },
+   {
+    "id": "Alfred",
+    "mentions": 728,
+    "first_chapter": 1,
+    "by_chapter": [
+     99,
+     35,
+     109,
+     9,
+     23,
+     153,
+     155,
+     46,
+     37,
+     62
+    ]
+   },
+   {
+    "id": "Richard",
+    "mentions": 671,
+    "first_chapter": 2,
+    "by_chapter": [
+     0,
+     7,
+     6,
+     195,
+     58,
+     24,
+     77,
+     42,
+     159,
+     103
+    ]
+   },
+   {
+    "id": "Kingsbridge",
+    "mentions": 490,
+    "first_chapter": 1,
+    "by_chapter": [
+     11,
+     55,
+     22,
+     19,
+     72,
+     65,
+     58,
+     70,
+     49,
+     69
+    ]
+   },
+   {
+    "id": "Ellen",
+    "mentions": 324,
+    "first_chapter": 1,
+    "by_chapter": [
+     70,
+     25,
+     64,
+     1,
+     14,
+     47,
+     56,
+     0,
+     16,
+     31
+    ]
+   },
+   {
+    "id": "Martha",
+    "mentions": 267,
+    "first_chapter": 1,
+    "by_chapter": [
+     97,
+     18,
+     44,
+     2,
+     4,
+     16,
+     45,
+     4,
+     25,
+     12
+    ]
+   },
+   {
+    "id": "Remigius",
+    "mentions": 260,
+    "first_chapter": 1,
+    "by_chapter": [
+     4,
+     69,
+     76,
+     0,
+     17,
+     3,
+     2,
+     17,
+     34,
+     38
+    ]
+   }
+  ],
+  "edges": [
+   {
+    "a": "Kingsbridge",
+    "b": "Philip",
+    "w": 216
+   },
+   {
+    "a": "Aliena",
+    "b": "Jack",
+    "w": 200
+   },
+   {
+    "a": "Aliena",
+    "b": "Richard",
+    "w": 156
+   },
+   {
+    "a": "Jack",
+    "b": "Philip",
+    "w": 147
+   },
+   {
+    "a": "Philip",
+    "b": "William",
+    "w": 144
+   },
+   {
+    "a": "Aliena",
+    "b": "William",
+    "w": 143
+   },
+   {
+    "a": "Alfred",
+    "b": "Jack",
+    "w": 133
+   },
+   {
+    "a": "Philip",
+    "b": "Waleran",
+    "w": 132
+   },
+   {
+    "a": "Philip",
+    "b": "Tom",
+    "w": 129
+   },
+   {
+    "a": "Alfred",
+    "b": "Tom",
+    "w": 126
+   },
+   {
+    "a": "Aliena",
+    "b": "Philip",
+    "w": 121
+   },
+   {
+    "a": "Jack",
+    "b": "Tom",
+    "w": 118
+   },
+   {
+    "a": "Jack",
+    "b": "Kingsbridge",
+    "w": 116
+   },
+   {
+    "a": "Kingsbridge",
+    "b": "William",
+    "w": 109
+   },
+   {
+    "a": "Aliena",
+    "b": "Kingsbridge",
+    "w": 107
+   },
+   {
+    "a": "Richard",
+    "b": "William",
+    "w": 102
+   },
+   {
+    "a": "Martha",
+    "b": "Tom",
+    "w": 95
+   },
+   {
+    "a": "Alfred",
+    "b": "Martha",
+    "w": 95
+   },
+   {
+    "a": "Kingsbridge",
+    "b": "Waleran",
+    "w": 94
+   },
+   {
+    "a": "Waleran",
+    "b": "William",
+    "w": 91
+   },
+   {
+    "a": "Alfred",
+    "b": "Aliena",
+    "w": 89
+   },
+   {
+    "a": "Ellen",
+    "b": "Tom",
+    "w": 83
+   },
+   {
+    "a": "Alfred",
+    "b": "Philip",
+    "w": 80
+   },
+   {
+    "a": "Jack",
+    "b": "Martha",
+    "w": 78
+   },
+   {
+    "a": "Jack",
+    "b": "William",
+    "w": 78
+   },
+   {
+    "a": "Ellen",
+    "b": "Jack",
+    "w": 76
+   },
+   {
+    "a": "Kingsbridge",
+    "b": "Tom",
+    "w": 73
+   },
+   {
+    "a": "Philip",
+    "b": "Richard",
+    "w": 73
+   },
+   {
+    "a": "Jack",
+    "b": "Richard",
+    "w": 65
+   },
+   {
+    "a": "Alfred",
+    "b": "Ellen",
+    "w": 62
+   },
+   {
+    "a": "Philip",
+    "b": "Remigius",
+    "w": 59
+   },
+   {
+    "a": "Aliena",
+    "b": "Tom",
+    "w": 57
+   },
+   {
+    "a": "Alfred",
+    "b": "Kingsbridge",
+    "w": 57
+   },
+   {
+    "a": "Ellen",
+    "b": "Martha",
+    "w": 55
+   },
+   {
+    "a": "Kingsbridge",
+    "b": "Richard",
+    "w": 52
+   },
+   {
+    "a": "Aliena",
+    "b": "Martha",
+    "w": 51
+   },
+   {
+    "a": "Ellen",
+    "b": "Philip",
+    "w": 41
+   },
+   {
+    "a": "Aliena",
+    "b": "Ellen",
+    "w": 40
+   },
+   {
+    "a": "Alfred",
+    "b": "Richard",
+    "w": 39
+   },
+   {
+    "a": "Tom",
+    "b": "William",
+    "w": 37
+   },
+   {
+    "a": "Alfred",
+    "b": "William",
+    "w": 37
+   },
+   {
+    "a": "Martha",
+    "b": "Philip",
+    "w": 36
+   },
+   {
+    "a": "Tom",
+    "b": "Waleran",
+    "w": 32
+   },
+   {
+    "a": "Aliena",
+    "b": "Waleran",
+    "w": 32
+   },
+   {
+    "a": "Ellen",
+    "b": "Kingsbridge",
+    "w": 31
+   },
+   {
+    "a": "Jack",
+    "b": "Waleran",
+    "w": 29
+   },
+   {
+    "a": "Kingsbridge",
+    "b": "Remigius",
+    "w": 28
+   },
+   {
+    "a": "Kingsbridge",
+    "b": "Martha",
+    "w": 25
+   },
+   {
+    "a": "Remigius",
+    "b": "Waleran",
+    "w": 25
+   },
+   {
+    "a": "Martha",
+    "b": "Richard",
+    "w": 25
+   },
+   {
+    "a": "Martha",
+    "b": "William",
+    "w": 24
+   },
+   {
+    "a": "Ellen",
+    "b": "Richard",
+    "w": 22
+   },
+   {
+    "a": "Remigius",
+    "b": "William",
+    "w": 20
+   },
+   {
+    "a": "Richard",
+    "b": "Tom",
+    "w": 19
+   },
+   {
+    "a": "Ellen",
+    "b": "William",
+    "w": 17
+   },
+   {
+    "a": "Remigius",
+    "b": "Tom",
+    "w": 16
+   },
+   {
+    "a": "Alfred",
+    "b": "Waleran",
+    "w": 16
+   },
+   {
+    "a": "Richard",
+    "b": "Waleran",
+    "w": 16
+   },
+   {
+    "a": "Jack",
+    "b": "Remigius",
+    "w": 12
+   },
+   {
+    "a": "Alfred",
+    "b": "Remigius",
+    "w": 9
+   },
+   {
+    "a": "Ellen",
+    "b": "Waleran",
+    "w": 9
+   },
+   {
+    "a": "Martha",
+    "b": "Waleran",
+    "w": 8
+   },
+   {
+    "a": "Remigius",
+    "b": "Richard",
+    "w": 8
+   },
+   {
+    "a": "Aliena",
+    "b": "Remigius",
+    "w": 7
+   },
+   {
+    "a": "Ellen",
+    "b": "Remigius",
+    "w": 4
+   }
+  ],
+  "slices": 10,
+  "method": "The most-named proper nouns in HathiTrust's per-page word counts (can include places). Two are linked when named on the same page 3+ times. Columns are tenths of the book."
+ }
+}

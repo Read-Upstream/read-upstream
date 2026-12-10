@@ -1,0 +1,379 @@
+{
+ "slug": "systemantics-how-systems-work-and-especially-how-they-fail",
+ "source": {
+  "name": "HathiTrust",
+  "id": "mdp.39015039850139",
+  "title": "Systemantics : how systems work and especially how they fail /",
+  "url": "https://babel.hathitrust.org/cgi/pt?id=mdp.39015039850139",
+  "edition": "1977"
+ },
+ "method": "word-counts",
+ "auto": true,
+ "role": "page",
+ "label": null,
+ "words": 22062,
+ "sentences": 1394,
+ "pages": 121,
+ "hours_silent": 1.5,
+ "hours_aloud": 2.5,
+ "difficulty": {
+  "fk_grade": 9.9,
+  "words_per_sentence": 15.8,
+  "median_sentence": null,
+  "long_sentence_share": null,
+  "syllables_per_word": 1.64
+ },
+ "dialogue_share": null,
+ "generated": "2026-12-10",
+ "vocabulary": {
+  "unique_words": 4332,
+  "ttr_1000": 0.472,
+  "rare_share": 0.0322,
+  "distinctive": [
+   {
+    "w": "formulations",
+    "n": 9
+   },
+   {
+    "w": "delusion",
+    "n": 10
+   },
+   {
+    "w": "paradox",
+    "n": 10
+   },
+   {
+    "w": "pyramid",
+    "n": 10
+   },
+   {
+    "w": "garbage",
+    "n": 22
+   },
+   {
+    "w": "fundamental",
+    "n": 22
+   },
+   {
+    "w": "observation",
+    "n": 13
+   },
+   {
+    "w": "attributes",
+    "n": 8
+   },
+   {
+    "w": "feedback",
+    "n": 19
+   },
+   {
+    "w": "function",
+    "n": 52
+   },
+   {
+    "w": "tends",
+    "n": 10
+   },
+   {
+    "w": "reader",
+    "n": 16
+   },
+   {
+    "w": "merely",
+    "n": 16
+   },
+   {
+    "w": "logical",
+    "n": 9
+   },
+   {
+    "w": "fails",
+    "n": 11
+   },
+   {
+    "w": "accordance",
+    "n": 8
+   },
+   {
+    "w": "insight",
+    "n": 8
+   },
+   {
+    "w": "behavior",
+    "n": 24
+   },
+   {
+    "w": "unexpected",
+    "n": 8
+   },
+   {
+    "w": "efficiency",
+    "n": 11
+   },
+   {
+    "w": "errors",
+    "n": 8
+   },
+   {
+    "w": "examples",
+    "n": 17
+   },
+   {
+    "w": "basic",
+    "n": 27
+   },
+   {
+    "w": "administrative",
+    "n": 9
+   }
+  ],
+  "words_to_know": [
+   {
+    "w": "formulations",
+    "n": 9
+   },
+   {
+    "w": "malfunction",
+    "n": 7
+   },
+   {
+    "w": "paradoxical",
+    "n": 6
+   },
+   {
+    "w": "encroach",
+    "n": 6
+   },
+   {
+    "w": "researches",
+    "n": 5
+   },
+   {
+    "w": "delusions",
+    "n": 5
+   },
+   {
+    "w": "retardation",
+    "n": 4
+   },
+   {
+    "w": "propositions",
+    "n": 4
+   },
+   {
+    "w": "wisest",
+    "n": 3
+   },
+   {
+    "w": "subsystems",
+    "n": 3
+   },
+   {
+    "w": "recalcitrant",
+    "n": 3
+   },
+   {
+    "w": "pessimistic",
+    "n": 3
+   },
+   {
+    "w": "oscillation",
+    "n": 3
+   },
+   {
+    "w": "mathematically",
+    "n": 3
+   },
+   {
+    "w": "malfunctions",
+    "n": 3
+   },
+   {
+    "w": "ingenuity",
+    "n": 3
+   },
+   {
+    "w": "computerized",
+    "n": 3
+   },
+   {
+    "w": "austere",
+    "n": 3
+   },
+   {
+    "w": "angiosperms",
+    "n": 3
+   }
+  ]
+ },
+ "arc": {
+  "points": [
+   -1.24,
+   -1.245,
+   -1.191,
+   -1.152,
+   -1.077,
+   -1.074,
+   -1.122,
+   -1.231,
+   -1.236,
+   -1.196,
+   -1.205,
+   -1.309,
+   -1.389,
+   -1.51,
+   -1.522,
+   -1.425,
+   -1.176,
+   -1.027,
+   -0.885,
+   -0.712,
+   -0.434,
+   -0.15,
+   0.082,
+   0.31,
+   0.506,
+   0.656,
+   0.793,
+   0.87,
+   0.976,
+   1.074,
+   1.082,
+   1.211,
+   1.3,
+   1.439,
+   1.486,
+   1.572,
+   1.693,
+   1.717,
+   1.59,
+   1.611,
+   1.443,
+   1.324,
+   0.959,
+   0.625,
+   0.357,
+   0.06,
+   -0.092,
+   -0.043,
+   -0.17,
+   -0.099,
+   -0.101,
+   0.138,
+   0.334,
+   0.36,
+   0.403,
+   0.314,
+   0.109,
+   0.007,
+   -0.132,
+   -0.264,
+   -0.494,
+   -0.605,
+   -0.593,
+   -0.621,
+   -0.579,
+   -0.602,
+   -0.624,
+   -0.769,
+   -0.943,
+   -1.089,
+   -1.322,
+   -1.473,
+   -1.575,
+   -1.637,
+   -1.492,
+   -1.349,
+   -1.12,
+   -0.757,
+   -0.395,
+   0.064,
+   0.355,
+   0.599,
+   0.854,
+   0.978,
+   1.115,
+   1.227,
+   1.21,
+   1.284,
+   1.249,
+   1.246,
+   1.366,
+   1.264,
+   1.12,
+   0.914,
+   0.761,
+   0.595,
+   0.453,
+   0.323,
+   0.197,
+   -0.127
+  ],
+  "chapter_marks": [],
+  "method": "VADER word sentiment on each page's word counts (no text), 100 equal slices, smoothed, z-scored"
+ },
+ "cast": {
+  "nodes": [
+   {
+    "id": "York",
+    "mentions": 22,
+    "first_chapter": 1,
+    "by_chapter": [
+     5,
+     1,
+     0,
+     0,
+     1,
+     1,
+     0,
+     0,
+     0,
+     14
+    ]
+   },
+   {
+    "id": "Trillium",
+    "mentions": 17,
+    "first_chapter": 3,
+    "by_chapter": [
+     0,
+     0,
+     11,
+     6,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "id": "Parkinson",
+    "mentions": 16,
+    "first_chapter": 1,
+    "by_chapter": [
+     4,
+     8,
+     0,
+     0,
+     1,
+     0,
+     0,
+     0,
+     1,
+     2
+    ]
+   }
+  ],
+  "edges": [
+   {
+    "a": "Parkinson",
+    "b": "York",
+    "w": 3
+   }
+  ],
+  "slices": 10,
+  "method": "The most-named proper nouns in HathiTrust's per-page word counts (can include places). Two are linked when named on the same page 3+ times. Columns are tenths of the book."
+ }
+}

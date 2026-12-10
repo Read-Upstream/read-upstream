@@ -1,0 +1,315 @@
+{
+ "slug": "gypsy-ballads",
+ "source": {
+  "name": "HathiTrust",
+  "id": "wu.89003765732",
+  "title": "The gypsy ballads;",
+  "url": "https://babel.hathitrust.org/cgi/pt?id=wu.89003765732",
+  "edition": "1953"
+ },
+ "method": "word-counts",
+ "auto": true,
+ "role": "page",
+ "label": null,
+ "words": 8012,
+ "sentences": 485,
+ "pages": 61,
+ "hours_silent": 0.5,
+ "hours_aloud": 0.9,
+ "difficulty": {
+  "fk_grade": 7.2,
+  "words_per_sentence": 16.5,
+  "median_sentence": null,
+  "long_sentence_share": null,
+  "syllables_per_word": 1.38
+ },
+ "dialogue_share": null,
+ "generated": "2026-12-10",
+ "vocabulary": {
+  "unique_words": 2357,
+  "ttr_1000": 0.494,
+  "rare_share": 0.0658,
+  "distinctive": [
+   {
+    "w": "gypsies",
+    "n": 17
+   },
+   {
+    "w": "gypsy",
+    "n": 27
+   },
+   {
+    "w": "breasts",
+    "n": 11
+   },
+   {
+    "w": "moon",
+    "n": 33
+   },
+   {
+    "w": "dawn",
+    "n": 11
+   },
+   {
+    "w": "poet",
+    "n": 8
+   },
+   {
+    "w": "frozen",
+    "n": 8
+   },
+   {
+    "w": "poetry",
+    "n": 9
+   },
+   {
+    "w": "wind",
+    "n": 23
+   },
+   {
+    "w": "horses",
+    "n": 9
+   },
+   {
+    "w": "mountain",
+    "n": 16
+   },
+   {
+    "w": "naked",
+    "n": 8
+   },
+   {
+    "w": "green",
+    "n": 28
+   },
+   {
+    "w": "twenty",
+    "n": 8
+   },
+   {
+    "w": "trouble",
+    "n": 11
+   },
+   {
+    "w": "images",
+    "n": 10
+   },
+   {
+    "w": "silver",
+    "n": 9
+   },
+   {
+    "w": "horse",
+    "n": 8
+   },
+   {
+    "w": "broken",
+    "n": 10
+   },
+   {
+    "w": "dark",
+    "n": 14
+   },
+   {
+    "w": "eyes",
+    "n": 19
+   },
+   {
+    "w": "fish",
+    "n": 9
+   },
+   {
+    "w": "tree",
+    "n": 8
+   },
+   {
+    "w": "stars",
+    "n": 8
+   }
+  ],
+  "words_to_know": [
+   {
+    "w": "gypsies",
+    "n": 17
+   },
+   {
+    "w": "railing",
+    "n": 7
+   },
+   {
+    "w": "unfaithful",
+    "n": 6
+   },
+   {
+    "w": "shears",
+    "n": 5
+   },
+   {
+    "w": "boughs",
+    "n": 5
+   },
+   {
+    "w": "hallways",
+    "n": 4
+   },
+   {
+    "w": "copyrighted",
+    "n": 4
+   },
+   {
+    "w": "saffron",
+    "n": 3
+   },
+   {
+    "w": "sabres",
+    "n": 3
+   },
+   {
+    "w": "riflemen",
+    "n": 3
+   },
+   {
+    "w": "poppies",
+    "n": 3
+   },
+   {
+    "w": "nightingale",
+    "n": 3
+   },
+   {
+    "w": "nakedness",
+    "n": 3
+   },
+   {
+    "w": "murmur",
+    "n": 3
+   },
+   {
+    "w": "mules",
+    "n": 3
+   },
+   {
+    "w": "doves",
+    "n": 3
+   },
+   {
+    "w": "comical",
+    "n": 3
+   },
+   {
+    "w": "capes",
+    "n": 3
+   },
+   {
+    "w": "anvil",
+    "n": 3
+   }
+  ]
+ },
+ "arc": {
+  "points": [
+   -0.318,
+   -0.122,
+   0.018,
+   0.065,
+   0.17,
+   0.35,
+   0.47,
+   0.58,
+   0.681,
+   0.775,
+   0.635,
+   0.494,
+   0.406,
+   0.249,
+   0.092,
+   0.006,
+   -0.08,
+   -0.167,
+   -0.253,
+   -0.163,
+   -0.074,
+   0.015,
+   0.105,
+   0.189,
+   0.226,
+   0.3,
+   0.293,
+   0.286,
+   0.318,
+   0.28,
+   0.241,
+   0.168,
+   0.064,
+   -0.03,
+   -0.134,
+   -0.094,
+   -0.054,
+   -0.127,
+   -0.057,
+   0.048,
+   0.271,
+   0.643,
+   1.015,
+   1.346,
+   1.63,
+   1.848,
+   1.977,
+   2.13,
+   2.212,
+   2.162,
+   1.926,
+   1.69,
+   1.408,
+   1.057,
+   0.838,
+   0.84,
+   0.736,
+   0.668,
+   0.644,
+   0.71,
+   0.775,
+   0.849,
+   1.005,
+   1.095,
+   0.927,
+   0.628,
+   0.33,
+   0.049,
+   -0.261,
+   -0.6,
+   -0.822,
+   -1.084,
+   -1.347,
+   -1.358,
+   -1.192,
+   -1.027,
+   -0.905,
+   -0.77,
+   -0.61,
+   -0.516,
+   -0.432,
+   -0.348,
+   -0.51,
+   -0.685,
+   -0.936,
+   -1.168,
+   -1.358,
+   -1.508,
+   -1.705,
+   -1.826,
+   -1.958,
+   -1.905,
+   -1.896,
+   -1.744,
+   -1.573,
+   -1.547,
+   -1.523,
+   -1.433,
+   -1.395,
+   -1.32
+  ],
+  "chapter_marks": [],
+  "method": "VADER word sentiment on each page's word counts (no text), 100 equal slices, smoothed, z-scored"
+ }
+}

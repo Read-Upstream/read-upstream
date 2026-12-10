@@ -1,0 +1,901 @@
+{
+ "slug": "demons",
+ "source": {
+  "name": "HathiTrust",
+  "id": "uc1.32106017269694",
+  "title": "Demons : a novel in three parts /",
+  "url": "https://babel.hathitrust.org/cgi/pt?id=uc1.32106017269694",
+  "edition": "1994"
+ },
+ "method": "word-counts",
+ "auto": true,
+ "role": "page",
+ "label": null,
+ "words": 281137,
+ "sentences": 17666,
+ "pages": 774,
+ "hours_silent": 18.7,
+ "hours_aloud": 31.2,
+ "difficulty": {
+  "fk_grade": 7.7,
+  "words_per_sentence": 15.9,
+  "median_sentence": null,
+  "long_sentence_share": null,
+  "syllables_per_word": 1.45
+ },
+ "dialogue_share": null,
+ "generated": "2026-12-10",
+ "vocabulary": {
+  "unique_words": 13585,
+  "ttr_1000": 0.417,
+  "rare_share": 0.0481,
+  "distinctive": [
+   {
+    "w": "fivesome",
+    "n": 13
+   },
+   {
+    "w": "motionlessly",
+    "n": 8
+   },
+   {
+    "w": "timorously",
+    "n": 8
+   },
+   {
+    "w": "frenziedly",
+    "n": 8
+   },
+   {
+    "w": "imposingly",
+    "n": 10
+   },
+   {
+    "w": "tailcoat",
+    "n": 16
+   },
+   {
+    "w": "kopecks",
+    "n": 19
+   },
+   {
+    "w": "savez",
+    "n": 9
+   },
+   {
+    "w": "enfin",
+    "n": 18
+   },
+   {
+    "w": "kopeck",
+    "n": 9
+   },
+   {
+    "w": "unhurriedly",
+    "n": 9
+   },
+   {
+    "w": "samovar",
+    "n": 23
+   },
+   {
+    "w": "decorously",
+    "n": 8
+   },
+   {
+    "w": "spitefully",
+    "n": 15
+   },
+   {
+    "w": "irritably",
+    "n": 13
+   },
+   {
+    "w": "impetuously",
+    "n": 10
+   },
+   {
+    "w": "pensively",
+    "n": 12
+   },
+   {
+    "w": "roubles",
+    "n": 82
+   },
+   {
+    "w": "quelque",
+    "n": 9
+   },
+   {
+    "w": "baseness",
+    "n": 9
+   },
+   {
+    "w": "rapturously",
+    "n": 11
+   },
+   {
+    "w": "fixedly",
+    "n": 13
+   },
+   {
+    "w": "vexation",
+    "n": 15
+   },
+   {
+    "w": "puis",
+    "n": 9
+   }
+  ],
+  "words_to_know": [
+   {
+    "w": "roubles",
+    "n": 82
+   },
+   {
+    "w": "muttered",
+    "n": 65
+   },
+   {
+    "w": "tracts",
+    "n": 52
+   },
+   {
+    "w": "exclaimed",
+    "n": 50
+   },
+   {
+    "w": "scoundrel",
+    "n": 48
+   },
+   {
+    "w": "trembling",
+    "n": 39
+   },
+   {
+    "w": "maman",
+    "n": 33
+   },
+   {
+    "w": "grinned",
+    "n": 33
+   },
+   {
+    "w": "blushed",
+    "n": 32
+   },
+   {
+    "w": "indignation",
+    "n": 30
+   },
+   {
+    "w": "glanced",
+    "n": 30
+   },
+   {
+    "w": "uttered",
+    "n": 29
+   },
+   {
+    "w": "landowner",
+    "n": 29
+   },
+   {
+    "w": "denunciation",
+    "n": 28
+   },
+   {
+    "w": "rapture",
+    "n": 26
+   },
+   {
+    "w": "impatiently",
+    "n": 26
+   },
+   {
+    "w": "agitation",
+    "n": 25
+   },
+   {
+    "w": "scoundrels",
+    "n": 24
+   },
+   {
+    "w": "armchair",
+    "n": 24
+   },
+   {
+    "w": "sternly",
+    "n": 23
+   },
+   {
+    "w": "impatience",
+    "n": 23
+   },
+   {
+    "w": "gaily",
+    "n": 23
+   },
+   {
+    "w": "fatherland",
+    "n": 21
+   },
+   {
+    "w": "foolishness",
+    "n": 20
+   },
+   {
+    "w": "rouble",
+    "n": 19
+   },
+   {
+    "w": "raving",
+    "n": 19
+   },
+   {
+    "w": "frowned",
+    "n": 19
+   },
+   {
+    "w": "boundless",
+    "n": 19
+   },
+   {
+    "w": "reproach",
+    "n": 18
+   },
+   {
+    "w": "furiously",
+    "n": 18
+   }
+  ]
+ },
+ "arc": {
+  "points": [
+   1.248,
+   1.307,
+   1.382,
+   1.434,
+   1.468,
+   1.533,
+   1.563,
+   1.558,
+   1.49,
+   1.411,
+   1.279,
+   1.111,
+   0.926,
+   0.733,
+   0.566,
+   0.491,
+   0.458,
+   0.414,
+   0.382,
+   0.44,
+   0.541,
+   0.654,
+   0.766,
+   0.877,
+   0.896,
+   0.892,
+   0.95,
+   1.006,
+   1.006,
+   0.946,
+   0.89,
+   0.837,
+   0.715,
+   0.593,
+   0.461,
+   0.315,
+   0.199,
+   0.083,
+   0.01,
+   -0.021,
+   -0.032,
+   0.079,
+   0.233,
+   0.412,
+   0.569,
+   0.675,
+   0.767,
+   0.834,
+   0.84,
+   0.826,
+   0.722,
+   0.585,
+   0.413,
+   0.26,
+   0.127,
+   0.037,
+   -0.033,
+   -0.055,
+   -0.068,
+   -0.08,
+   -0.081,
+   -0.067,
+   -0.109,
+   -0.18,
+   -0.292,
+   -0.457,
+   -0.706,
+   -0.976,
+   -1.194,
+   -1.402,
+   -1.608,
+   -1.745,
+   -1.824,
+   -1.909,
+   -1.977,
+   -1.985,
+   -1.977,
+   -1.986,
+   -1.955,
+   -1.851,
+   -1.727,
+   -1.656,
+   -1.553,
+   -1.391,
+   -1.225,
+   -1.01,
+   -0.841,
+   -0.733,
+   -0.739,
+   -0.767,
+   -0.75,
+   -0.7,
+   -0.667,
+   -0.624,
+   -0.612,
+   -0.486,
+   -0.452,
+   -0.351,
+   -0.239,
+   -0.116
+  ],
+  "chapter_marks": [],
+  "method": "VADER word sentiment on each page's word counts (no text), 100 equal slices, smoothed, z-scored"
+ },
+ "cast": {
+  "nodes": [
+   {
+    "id": "Stepan",
+    "mentions": 545,
+    "first_chapter": 1,
+    "by_chapter": [
+     106,
+     129,
+     57,
+     8,
+     46,
+     16,
+     66,
+     6,
+     86,
+     25
+    ]
+   },
+   {
+    "id": "Trofimovich",
+    "mentions": 536,
+    "first_chapter": 1,
+    "by_chapter": [
+     106,
+     124,
+     57,
+     8,
+     45,
+     15,
+     65,
+     6,
+     86,
+     24
+    ]
+   },
+   {
+    "id": "Pyotr",
+    "mentions": 525,
+    "first_chapter": 1,
+    "by_chapter": [
+     10,
+     4,
+     45,
+     55,
+     63,
+     73,
+     36,
+     106,
+     109,
+     24
+    ]
+   },
+   {
+    "id": "Stepanovich",
+    "mentions": 501,
+    "first_chapter": 1,
+    "by_chapter": [
+     2,
+     4,
+     45,
+     52,
+     62,
+     70,
+     36,
+     102,
+     107,
+     21
+    ]
+   },
+   {
+    "id": "Shatov",
+    "mentions": 450,
+    "first_chapter": 1,
+    "by_chapter": [
+     30,
+     38,
+     74,
+     66,
+     22,
+     24,
+     3,
+     100,
+     78,
+     15
+    ]
+   },
+   {
+    "id": "Petrovna",
+    "mentions": 425,
+    "first_chapter": 1,
+    "by_chapter": [
+     89,
+     69,
+     163,
+     16,
+     29,
+     1,
+     16,
+     1,
+     21,
+     20
+    ]
+   },
+   {
+    "id": "Varvara",
+    "mentions": 423,
+    "first_chapter": 1,
+    "by_chapter": [
+     89,
+     69,
+     163,
+     16,
+     29,
+     1,
+     14,
+     1,
+     21,
+     20
+    ]
+   },
+   {
+    "id": "Nikolai",
+    "mentions": 375,
+    "first_chapter": 1,
+    "by_chapter": [
+     23,
+     29,
+     61,
+     151,
+     39,
+     13,
+     9,
+     12,
+     2,
+     36
+    ]
+   },
+   {
+    "id": "Vsevolodovich",
+    "mentions": 343,
+    "first_chapter": 1,
+    "by_chapter": [
+     18,
+     27,
+     58,
+     148,
+     38,
+     12,
+     6,
+     12,
+     1,
+     23
+    ]
+   },
+   {
+    "id": "Stavrogin",
+    "mentions": 335,
+    "first_chapter": 1,
+    "by_chapter": [
+     32,
+     1,
+     2,
+     51,
+     24,
+     89,
+     19,
+     48,
+     13,
+     56
+    ]
+   },
+   {
+    "id": "Kirillov",
+    "mentions": 263,
+    "first_chapter": 1,
+    "by_chapter": [
+     11,
+     11,
+     14,
+     39,
+     30,
+     21,
+     0,
+     49,
+     69,
+     19
+    ]
+   },
+   {
+    "id": "Liputin",
+    "mentions": 241,
+    "first_chapter": 1,
+    "by_chapter": [
+     28,
+     69,
+     5,
+     16,
+     3,
+     10,
+     23,
+     59,
+     25,
+     3
+    ]
+   }
+  ],
+  "edges": [
+   {
+    "a": "Stepan",
+    "b": "Trofimovich",
+    "w": 234
+   },
+   {
+    "a": "Pyotr",
+    "b": "Stepanovich",
+    "w": 202
+   },
+   {
+    "a": "Petrovna",
+    "b": "Varvara",
+    "w": 174
+   },
+   {
+    "a": "Nikolai",
+    "b": "Vsevolodovich",
+    "w": 158
+   },
+   {
+    "a": "Petrovna",
+    "b": "Stepan",
+    "w": 114
+   },
+   {
+    "a": "Petrovna",
+    "b": "Trofimovich",
+    "w": 114
+   },
+   {
+    "a": "Stepan",
+    "b": "Varvara",
+    "w": 113
+   },
+   {
+    "a": "Trofimovich",
+    "b": "Varvara",
+    "w": 113
+   },
+   {
+    "a": "Pyotr",
+    "b": "Shatov",
+    "w": 70
+   },
+   {
+    "a": "Nikolai",
+    "b": "Stavrogin",
+    "w": 65
+   },
+   {
+    "a": "Pyotr",
+    "b": "Stavrogin",
+    "w": 64
+   },
+   {
+    "a": "Nikolai",
+    "b": "Pyotr",
+    "w": 59
+   },
+   {
+    "a": "Kirillov",
+    "b": "Pyotr",
+    "w": 59
+   },
+   {
+    "a": "Shatov",
+    "b": "Stepanovich",
+    "w": 59
+   },
+   {
+    "a": "Nikolai",
+    "b": "Petrovna",
+    "w": 58
+   },
+   {
+    "a": "Nikolai",
+    "b": "Varvara",
+    "w": 58
+   },
+   {
+    "a": "Stavrogin",
+    "b": "Stepanovich",
+    "w": 54
+   },
+   {
+    "a": "Petrovna",
+    "b": "Vsevolodovich",
+    "w": 54
+   },
+   {
+    "a": "Varvara",
+    "b": "Vsevolodovich",
+    "w": 54
+   },
+   {
+    "a": "Kirillov",
+    "b": "Shatov",
+    "w": 53
+   },
+   {
+    "a": "Liputin",
+    "b": "Pyotr",
+    "w": 52
+   },
+   {
+    "a": "Pyotr",
+    "b": "Vsevolodovich",
+    "w": 52
+   },
+   {
+    "a": "Kirillov",
+    "b": "Stepanovich",
+    "w": 52
+   },
+   {
+    "a": "Nikolai",
+    "b": "Stepanovich",
+    "w": 51
+   },
+   {
+    "a": "Stavrogin",
+    "b": "Vsevolodovich",
+    "w": 51
+   },
+   {
+    "a": "Shatov",
+    "b": "Stavrogin",
+    "w": 50
+   },
+   {
+    "a": "Liputin",
+    "b": "Stepanovich",
+    "w": 50
+   },
+   {
+    "a": "Stepanovich",
+    "b": "Vsevolodovich",
+    "w": 48
+   },
+   {
+    "a": "Pyotr",
+    "b": "Stepan",
+    "w": 44
+   },
+   {
+    "a": "Nikolai",
+    "b": "Shatov",
+    "w": 43
+   },
+   {
+    "a": "Kirillov",
+    "b": "Stavrogin",
+    "w": 43
+   },
+   {
+    "a": "Pyotr",
+    "b": "Trofimovich",
+    "w": 42
+   },
+   {
+    "a": "Nikolai",
+    "b": "Stepan",
+    "w": 41
+   },
+   {
+    "a": "Shatov",
+    "b": "Stepan",
+    "w": 40
+   },
+   {
+    "a": "Nikolai",
+    "b": "Trofimovich",
+    "w": 40
+   },
+   {
+    "a": "Shatov",
+    "b": "Trofimovich",
+    "w": 38
+   },
+   {
+    "a": "Liputin",
+    "b": "Stepan",
+    "w": 38
+   },
+   {
+    "a": "Petrovna",
+    "b": "Pyotr",
+    "w": 38
+   },
+   {
+    "a": "Pyotr",
+    "b": "Varvara",
+    "w": 38
+   },
+   {
+    "a": "Liputin",
+    "b": "Trofimovich",
+    "w": 37
+   },
+   {
+    "a": "Liputin",
+    "b": "Shatov",
+    "w": 37
+   },
+   {
+    "a": "Petrovna",
+    "b": "Stepanovich",
+    "w": 37
+   },
+   {
+    "a": "Stepanovich",
+    "b": "Varvara",
+    "w": 37
+   },
+   {
+    "a": "Shatov",
+    "b": "Vsevolodovich",
+    "w": 35
+   },
+   {
+    "a": "Stepan",
+    "b": "Stepanovich",
+    "w": 34
+   },
+   {
+    "a": "Stepanovich",
+    "b": "Trofimovich",
+    "w": 34
+   },
+   {
+    "a": "Stepan",
+    "b": "Vsevolodovich",
+    "w": 33
+   },
+   {
+    "a": "Trofimovich",
+    "b": "Vsevolodovich",
+    "w": 33
+   },
+   {
+    "a": "Kirillov",
+    "b": "Nikolai",
+    "w": 32
+   },
+   {
+    "a": "Kirillov",
+    "b": "Liputin",
+    "w": 29
+   },
+   {
+    "a": "Stavrogin",
+    "b": "Stepan",
+    "w": 27
+   },
+   {
+    "a": "Petrovna",
+    "b": "Shatov",
+    "w": 26
+   },
+   {
+    "a": "Shatov",
+    "b": "Varvara",
+    "w": 26
+   },
+   {
+    "a": "Kirillov",
+    "b": "Vsevolodovich",
+    "w": 26
+   },
+   {
+    "a": "Stavrogin",
+    "b": "Trofimovich",
+    "w": 25
+   },
+   {
+    "a": "Liputin",
+    "b": "Nikolai",
+    "w": 25
+   },
+   {
+    "a": "Liputin",
+    "b": "Stavrogin",
+    "w": 24
+   },
+   {
+    "a": "Petrovna",
+    "b": "Stavrogin",
+    "w": 23
+   },
+   {
+    "a": "Stavrogin",
+    "b": "Varvara",
+    "w": 23
+   },
+   {
+    "a": "Liputin",
+    "b": "Vsevolodovich",
+    "w": 22
+   },
+   {
+    "a": "Liputin",
+    "b": "Petrovna",
+    "w": 19
+   },
+   {
+    "a": "Liputin",
+    "b": "Varvara",
+    "w": 19
+   },
+   {
+    "a": "Kirillov",
+    "b": "Stepan",
+    "w": 18
+   },
+   {
+    "a": "Kirillov",
+    "b": "Trofimovich",
+    "w": 18
+   },
+   {
+    "a": "Kirillov",
+    "b": "Petrovna",
+    "w": 11
+   },
+   {
+    "a": "Kirillov",
+    "b": "Varvara",
+    "w": 11
+   }
+  ],
+  "slices": 10,
+  "method": "The most-named proper nouns in HathiTrust's per-page word counts (can include places). Two are linked when named on the same page 3+ times. Columns are tenths of the book."
+ }
+}

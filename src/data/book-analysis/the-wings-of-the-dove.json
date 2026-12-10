@@ -1,0 +1,901 @@
+{
+ "slug": "the-wings-of-the-dove",
+ "source": {
+  "name": "HathiTrust",
+  "id": "inu.30000097257897",
+  "title": "The wings of the dove /",
+  "url": "https://babel.hathitrust.org/cgi/pt?id=inu.30000097257897",
+  "edition": "1909"
+ },
+ "method": "word-counts",
+ "auto": true,
+ "role": "page",
+ "label": null,
+ "words": 196174,
+ "sentences": 10650,
+ "pages": 799,
+ "hours_silent": 13.1,
+ "hours_aloud": 21.8,
+ "difficulty": {
+  "fk_grade": 7.5,
+  "words_per_sentence": 18.4,
+  "median_sentence": null,
+  "long_sentence_share": null,
+  "syllables_per_word": 1.35
+ },
+ "dialogue_share": null,
+ "generated": "2026-12-10",
+ "vocabulary": {
+  "unique_words": 9827,
+  "ttr_1000": 0.398,
+  "rare_share": 0.0236,
+  "distinctive": [
+   {
+    "w": "headshake",
+    "n": 8
+   },
+   {
+    "w": "scruple",
+    "n": 13
+   },
+   {
+    "w": "straightway",
+    "n": 10
+   },
+   {
+    "w": "disconcerted",
+    "n": 11
+   },
+   {
+    "w": "clearness",
+    "n": 13
+   },
+   {
+    "w": "assented",
+    "n": 10
+   },
+   {
+    "w": "vividness",
+    "n": 9
+   },
+   {
+    "w": "quitted",
+    "n": 8
+   },
+   {
+    "w": "agreeably",
+    "n": 8
+   },
+   {
+    "w": "personage",
+    "n": 12
+   },
+   {
+    "w": "doubtless",
+    "n": 61
+   },
+   {
+    "w": "gaiety",
+    "n": 15
+   },
+   {
+    "w": "impatience",
+    "n": 38
+   },
+   {
+    "w": "imputed",
+    "n": 8
+   },
+   {
+    "w": "vagueness",
+    "n": 13
+   },
+   {
+    "w": "florid",
+    "n": 8
+   },
+   {
+    "w": "afresh",
+    "n": 18
+   },
+   {
+    "w": "oddity",
+    "n": 16
+   },
+   {
+    "w": "especial",
+    "n": 14
+   },
+   {
+    "w": "propriety",
+    "n": 15
+   },
+   {
+    "w": "murmured",
+    "n": 8
+   },
+   {
+    "w": "hesitated",
+    "n": 25
+   },
+   {
+    "w": "verily",
+    "n": 13
+   },
+   {
+    "w": "rejoiced",
+    "n": 9
+   }
+  ],
+  "words_to_know": [
+   {
+    "w": "doubtless",
+    "n": 61
+   },
+   {
+    "w": "impatience",
+    "n": 38
+   },
+   {
+    "w": "hesitated",
+    "n": 25
+   },
+   {
+    "w": "uttered",
+    "n": 23
+   },
+   {
+    "w": "lighted",
+    "n": 20
+   },
+   {
+    "w": "afresh",
+    "n": 18
+   },
+   {
+    "w": "oddity",
+    "n": 16
+   },
+   {
+    "w": "propriety",
+    "n": 15
+   },
+   {
+    "w": "inquired",
+    "n": 15
+   },
+   {
+    "w": "gaiety",
+    "n": 15
+   },
+   {
+    "w": "allusion",
+    "n": 15
+   },
+   {
+    "w": "sharpness",
+    "n": 14
+   },
+   {
+    "w": "pretext",
+    "n": 14
+   },
+   {
+    "w": "handsomely",
+    "n": 14
+   },
+   {
+    "w": "especial",
+    "n": 14
+   },
+   {
+    "w": "awkwardness",
+    "n": 14
+   },
+   {
+    "w": "verily",
+    "n": 13
+   },
+   {
+    "w": "vagueness",
+    "n": 13
+   },
+   {
+    "w": "prodigious",
+    "n": 13
+   },
+   {
+    "w": "lucid",
+    "n": 13
+   },
+   {
+    "w": "clearness",
+    "n": 13
+   },
+   {
+    "w": "stillness",
+    "n": 12
+   },
+   {
+    "w": "predicament",
+    "n": 12
+   },
+   {
+    "w": "personage",
+    "n": 12
+   },
+   {
+    "w": "oblige",
+    "n": 12
+   },
+   {
+    "w": "hitherto",
+    "n": 12
+   },
+   {
+    "w": "delicacy",
+    "n": 12
+   },
+   {
+    "w": "apprehension",
+    "n": 12
+   },
+   {
+    "w": "disconcerted",
+    "n": 11
+   },
+   {
+    "w": "ventured",
+    "n": 10
+   }
+  ]
+ },
+ "arc": {
+  "points": [
+   -0.917,
+   -1.011,
+   -1.084,
+   -1.115,
+   -1.169,
+   -1.235,
+   -1.31,
+   -1.354,
+   -1.335,
+   -1.186,
+   -0.985,
+   -0.771,
+   -0.597,
+   -0.367,
+   -0.189,
+   0.046,
+   0.265,
+   0.433,
+   0.522,
+   0.601,
+   0.672,
+   0.806,
+   0.928,
+   1.082,
+   1.209,
+   1.328,
+   1.457,
+   1.547,
+   1.596,
+   1.621,
+   1.573,
+   1.531,
+   1.465,
+   1.353,
+   1.227,
+   1.09,
+   1.007,
+   0.893,
+   0.799,
+   0.792,
+   0.759,
+   0.705,
+   0.691,
+   0.674,
+   0.657,
+   0.598,
+   0.613,
+   0.648,
+   0.609,
+   0.585,
+   0.614,
+   0.617,
+   0.641,
+   0.699,
+   0.811,
+   0.899,
+   0.939,
+   0.976,
+   0.956,
+   0.927,
+   0.911,
+   0.865,
+   0.787,
+   0.632,
+   0.423,
+   0.292,
+   0.184,
+   0.155,
+   0.122,
+   0.08,
+   0.053,
+   0.022,
+   -0.008,
+   -0.029,
+   -0.15,
+   -0.308,
+   -0.526,
+   -0.777,
+   -1.019,
+   -1.22,
+   -1.434,
+   -1.527,
+   -1.558,
+   -1.518,
+   -1.462,
+   -1.371,
+   -1.271,
+   -1.173,
+   -1.142,
+   -1.093,
+   -1.153,
+   -1.196,
+   -1.262,
+   -1.294,
+   -1.319,
+   -1.316,
+   -1.346,
+   -1.337,
+   -1.32,
+   -1.235
+  ],
+  "chapter_marks": [],
+  "method": "VADER word sentiment on each page's word counts (no text), 100 equal slices, smoothed, z-scored"
+ },
+ "cast": {
+  "nodes": [
+   {
+    "id": "Kate",
+    "mentions": 769,
+    "first_chapter": 1,
+    "by_chapter": [
+     65,
+     62,
+     44,
+     89,
+     110,
+     120,
+     56,
+     92,
+     54,
+     77
+    ]
+   },
+   {
+    "id": "Milly",
+    "mentions": 625,
+    "first_chapter": 1,
+    "by_chapter": [
+     11,
+     13,
+     117,
+     126,
+     89,
+     87,
+     66,
+     70,
+     27,
+     19
+    ]
+   },
+   {
+    "id": "Densher",
+    "mentions": 422,
+    "first_chapter": 1,
+    "by_chapter": [
+     18,
+     47,
+     15,
+     11,
+     33,
+     75,
+     16,
+     44,
+     106,
+     57
+    ]
+   },
+   {
+    "id": "Stringham",
+    "mentions": 265,
+    "first_chapter": 1,
+    "by_chapter": [
+     4,
+     24,
+     45,
+     19,
+     8,
+     45,
+     41,
+     28,
+     42,
+     9
+    ]
+   },
+   {
+    "id": "Lowder",
+    "mentions": 245,
+    "first_chapter": 1,
+    "by_chapter": [
+     14,
+     17,
+     44,
+     22,
+     27,
+     21,
+     42,
+     21,
+     8,
+     29
+    ]
+   },
+   {
+    "id": "Maud",
+    "mentions": 227,
+    "first_chapter": 1,
+    "by_chapter": [
+     22,
+     18,
+     28,
+     24,
+     36,
+     23,
+     19,
+     20,
+     9,
+     28
+    ]
+   },
+   {
+    "id": "Susie",
+    "mentions": 116,
+    "first_chapter": 3,
+    "by_chapter": [
+     0,
+     0,
+     28,
+     25,
+     14,
+     17,
+     30,
+     2,
+     0,
+     0
+    ]
+   },
+   {
+    "id": "Croy",
+    "mentions": 95,
+    "first_chapter": 1,
+    "by_chapter": [
+     24,
+     6,
+     17,
+     11,
+     4,
+     8,
+     10,
+     2,
+     7,
+     6
+    ]
+   },
+   {
+    "id": "Susan",
+    "mentions": 84,
+    "first_chapter": 2,
+    "by_chapter": [
+     0,
+     4,
+     12,
+     23,
+     7,
+     6,
+     10,
+     7,
+     11,
+     4
+    ]
+   },
+   {
+    "id": "Luke",
+    "mentions": 84,
+    "first_chapter": 4,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     4,
+     6,
+     4,
+     17,
+     7,
+     35,
+     11
+    ]
+   },
+   {
+    "id": "London",
+    "mentions": 78,
+    "first_chapter": 1,
+    "by_chapter": [
+     2,
+     4,
+     16,
+     10,
+     4,
+     9,
+     5,
+     13,
+     7,
+     8
+    ]
+   },
+   {
+    "id": "Shepherd",
+    "mentions": 63,
+    "first_chapter": 2,
+    "by_chapter": [
+     0,
+     2,
+     7,
+     15,
+     2,
+     6,
+     10,
+     8,
+     10,
+     3
+    ]
+   }
+  ],
+  "edges": [
+   {
+    "a": "Densher",
+    "b": "Kate",
+    "w": 175
+   },
+   {
+    "a": "Kate",
+    "b": "Milly",
+    "w": 170
+   },
+   {
+    "a": "Kate",
+    "b": "Lowder",
+    "w": 113
+   },
+   {
+    "a": "Kate",
+    "b": "Maud",
+    "w": 113
+   },
+   {
+    "a": "Milly",
+    "b": "Stringham",
+    "w": 112
+   },
+   {
+    "a": "Densher",
+    "b": "Milly",
+    "w": 110
+   },
+   {
+    "a": "Lowder",
+    "b": "Milly",
+    "w": 100
+   },
+   {
+    "a": "Lowder",
+    "b": "Maud",
+    "w": 93
+   },
+   {
+    "a": "Maud",
+    "b": "Milly",
+    "w": 80
+   },
+   {
+    "a": "Kate",
+    "b": "Stringham",
+    "w": 72
+   },
+   {
+    "a": "Densher",
+    "b": "Stringham",
+    "w": 67
+   },
+   {
+    "a": "Densher",
+    "b": "Lowder",
+    "w": 65
+   },
+   {
+    "a": "Densher",
+    "b": "Maud",
+    "w": 65
+   },
+   {
+    "a": "Croy",
+    "b": "Kate",
+    "w": 63
+   },
+   {
+    "a": "Milly",
+    "b": "Susie",
+    "w": 61
+   },
+   {
+    "a": "Shepherd",
+    "b": "Susan",
+    "w": 56
+   },
+   {
+    "a": "Lowder",
+    "b": "Stringham",
+    "w": 52
+   },
+   {
+    "a": "Milly",
+    "b": "Susan",
+    "w": 43
+   },
+   {
+    "a": "Croy",
+    "b": "Milly",
+    "w": 40
+   },
+   {
+    "a": "Maud",
+    "b": "Stringham",
+    "w": 39
+   },
+   {
+    "a": "Kate",
+    "b": "Susan",
+    "w": 39
+   },
+   {
+    "a": "Milly",
+    "b": "Shepherd",
+    "w": 36
+   },
+   {
+    "a": "Kate",
+    "b": "Susie",
+    "w": 35
+   },
+   {
+    "a": "Kate",
+    "b": "Shepherd",
+    "w": 35
+   },
+   {
+    "a": "Lowder",
+    "b": "Susie",
+    "w": 34
+   },
+   {
+    "a": "London",
+    "b": "Milly",
+    "w": 33
+   },
+   {
+    "a": "Stringham",
+    "b": "Susie",
+    "w": 33
+   },
+   {
+    "a": "Kate",
+    "b": "London",
+    "w": 32
+   },
+   {
+    "a": "Densher",
+    "b": "Luke",
+    "w": 30
+   },
+   {
+    "a": "Stringham",
+    "b": "Susan",
+    "w": 29
+   },
+   {
+    "a": "Croy",
+    "b": "Lowder",
+    "w": 27
+   },
+   {
+    "a": "Luke",
+    "b": "Milly",
+    "w": 27
+   },
+   {
+    "a": "Densher",
+    "b": "London",
+    "w": 25
+   },
+   {
+    "a": "Maud",
+    "b": "Susie",
+    "w": 25
+   },
+   {
+    "a": "Croy",
+    "b": "Densher",
+    "w": 24
+   },
+   {
+    "a": "Shepherd",
+    "b": "Stringham",
+    "w": 24
+   },
+   {
+    "a": "Densher",
+    "b": "Susan",
+    "w": 23
+   },
+   {
+    "a": "Kate",
+    "b": "Luke",
+    "w": 23
+   },
+   {
+    "a": "Lowder",
+    "b": "Susan",
+    "w": 22
+   },
+   {
+    "a": "Croy",
+    "b": "Stringham",
+    "w": 21
+   },
+   {
+    "a": "London",
+    "b": "Stringham",
+    "w": 21
+   },
+   {
+    "a": "Susan",
+    "b": "Susie",
+    "w": 21
+   },
+   {
+    "a": "Luke",
+    "b": "Stringham",
+    "w": 21
+   },
+   {
+    "a": "London",
+    "b": "Lowder",
+    "w": 20
+   },
+   {
+    "a": "Densher",
+    "b": "Shepherd",
+    "w": 20
+   },
+   {
+    "a": "Croy",
+    "b": "Maud",
+    "w": 19
+   },
+   {
+    "a": "Lowder",
+    "b": "Shepherd",
+    "w": 19
+   },
+   {
+    "a": "Densher",
+    "b": "Susie",
+    "w": 19
+   },
+   {
+    "a": "Shepherd",
+    "b": "Susie",
+    "w": 18
+   },
+   {
+    "a": "London",
+    "b": "Maud",
+    "w": 16
+   },
+   {
+    "a": "Maud",
+    "b": "Susan",
+    "w": 14
+   },
+   {
+    "a": "Croy",
+    "b": "Susie",
+    "w": 13
+   },
+   {
+    "a": "Luke",
+    "b": "Susie",
+    "w": 13
+   },
+   {
+    "a": "Maud",
+    "b": "Shepherd",
+    "w": 12
+   },
+   {
+    "a": "Lowder",
+    "b": "Luke",
+    "w": 10
+   },
+   {
+    "a": "Croy",
+    "b": "London",
+    "w": 9
+   },
+   {
+    "a": "Luke",
+    "b": "Susan",
+    "w": 8
+   },
+   {
+    "a": "Luke",
+    "b": "Shepherd",
+    "w": 8
+   },
+   {
+    "a": "Croy",
+    "b": "Susan",
+    "w": 7
+   },
+   {
+    "a": "Croy",
+    "b": "Shepherd",
+    "w": 6
+   },
+   {
+    "a": "London",
+    "b": "Susan",
+    "w": 6
+   },
+   {
+    "a": "Luke",
+    "b": "Maud",
+    "w": 6
+   },
+   {
+    "a": "Croy",
+    "b": "Luke",
+    "w": 6
+   },
+   {
+    "a": "London",
+    "b": "Shepherd",
+    "w": 5
+   },
+   {
+    "a": "London",
+    "b": "Luke",
+    "w": 5
+   },
+   {
+    "a": "London",
+    "b": "Susie",
+    "w": 3
+   }
+  ],
+  "slices": 10,
+  "method": "The most-named proper nouns in HathiTrust's per-page word counts (can include places). Two are linked when named on the same page 3+ times. Columns are tenths of the book."
+ }
+}

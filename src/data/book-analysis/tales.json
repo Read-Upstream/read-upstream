@@ -1,0 +1,636 @@
+{
+ "slug": "tales",
+ "source": {
+  "name": "HathiTrust",
+  "id": "pst.000003068625",
+  "title": "Tales : and, The raven and other poems. /",
+  "url": "https://babel.hathitrust.org/cgi/pt?id=pst.000003068625",
+  "edition": "1969"
+ },
+ "method": "word-counts",
+ "auto": true,
+ "role": "page",
+ "label": null,
+ "words": 111603,
+ "sentences": 6058,
+ "pages": 358,
+ "hours_silent": 7.4,
+ "hours_aloud": 12.4,
+ "difficulty": {
+  "fk_grade": 8.7,
+  "words_per_sentence": 18.4,
+  "median_sentence": null,
+  "long_sentence_share": null,
+  "syllables_per_word": 1.45
+ },
+ "dialogue_share": null,
+ "generated": "2026-12-10",
+ "vocabulary": {
+  "unique_words": 11562,
+  "ttr_1000": 0.441,
+  "rare_share": 0.0467,
+  "distinctive": [
+   {
+    "w": "visiter",
+    "n": 11
+   },
+   {
+    "w": "deposes",
+    "n": 10
+   },
+   {
+    "w": "rudimental",
+    "n": 16
+   },
+   {
+    "w": "reasoner",
+    "n": 10
+   },
+   {
+    "w": "mesmeric",
+    "n": 9
+   },
+   {
+    "w": "goole",
+    "n": 8
+   },
+   {
+    "w": "thicket",
+    "n": 30
+   },
+   {
+    "w": "elopement",
+    "n": 9
+   },
+   {
+    "w": "ruffians",
+    "n": 9
+   },
+   {
+    "w": "personage",
+    "n": 9
+   },
+   {
+    "w": "endeavored",
+    "n": 10
+   },
+   {
+    "w": "didst",
+    "n": 10
+   },
+   {
+    "w": "occasioned",
+    "n": 13
+   },
+   {
+    "w": "pallid",
+    "n": 8
+   },
+   {
+    "w": "thro",
+    "n": 14
+   },
+   {
+    "w": "connexion",
+    "n": 9
+   },
+   {
+    "w": "countenance",
+    "n": 23
+   },
+   {
+    "w": "massa",
+    "n": 35
+   },
+   {
+    "w": "supposition",
+    "n": 10
+   },
+   {
+    "w": "loveliness",
+    "n": 8
+   },
+   {
+    "w": "trembled",
+    "n": 8
+   },
+   {
+    "w": "shrill",
+    "n": 16
+   },
+   {
+    "w": "tarn",
+    "n": 8
+   },
+   {
+    "w": "dwelt",
+    "n": 8
+   }
+  ],
+  "words_to_know": [
+   {
+    "w": "massa",
+    "n": 35
+   },
+   {
+    "w": "thicket",
+    "n": 30
+   },
+   {
+    "w": "parchment",
+    "n": 27
+   },
+   {
+    "w": "countenance",
+    "n": 23
+   },
+   {
+    "w": "whirl",
+    "n": 16
+   },
+   {
+    "w": "shrill",
+    "n": 16
+   },
+   {
+    "w": "rudimental",
+    "n": 16
+   },
+   {
+    "w": "handkerchief",
+    "n": 14
+   },
+   {
+    "w": "ghastly",
+    "n": 14
+   },
+   {
+    "w": "feeble",
+    "n": 14
+   },
+   {
+    "w": "occasioned",
+    "n": 13
+   },
+   {
+    "w": "bosom",
+    "n": 13
+   },
+   {
+    "w": "atrocity",
+    "n": 13
+   },
+   {
+    "w": "lustre",
+    "n": 12
+   },
+   {
+    "w": "hurried",
+    "n": 12
+   },
+   {
+    "w": "fancies",
+    "n": 12
+   },
+   {
+    "w": "decomposition",
+    "n": 12
+   },
+   {
+    "w": "agitation",
+    "n": 11
+   },
+   {
+    "w": "thence",
+    "n": 10
+   },
+   {
+    "w": "supposition",
+    "n": 10
+   },
+   {
+    "w": "sprang",
+    "n": 10
+   },
+   {
+    "w": "innumerable",
+    "n": 10
+   },
+   {
+    "w": "ingenuity",
+    "n": 10
+   },
+   {
+    "w": "endeavored",
+    "n": 10
+   },
+   {
+    "w": "didst",
+    "n": 10
+   },
+   {
+    "w": "demeanor",
+    "n": 10
+   },
+   {
+    "w": "supposing",
+    "n": 9
+   },
+   {
+    "w": "ruffians",
+    "n": 9
+   },
+   {
+    "w": "personage",
+    "n": 9
+   },
+   {
+    "w": "mesmeric",
+    "n": 9
+   }
+  ]
+ },
+ "arc": {
+  "points": [
+   1.913,
+   1.8,
+   1.733,
+   1.698,
+   1.638,
+   1.521,
+   1.398,
+   1.212,
+   1.093,
+   0.99,
+   0.934,
+   0.827,
+   0.681,
+   0.531,
+   0.371,
+   0.192,
+   0.045,
+   -0.138,
+   -0.321,
+   -0.454,
+   -0.535,
+   -0.592,
+   -0.603,
+   -0.496,
+   -0.399,
+   -0.295,
+   -0.219,
+   -0.15,
+   -0.169,
+   -0.196,
+   -0.207,
+   -0.22,
+   -0.341,
+   -0.398,
+   -0.444,
+   -0.441,
+   -0.458,
+   -0.436,
+   -0.389,
+   -0.328,
+   -0.268,
+   -0.2,
+   -0.186,
+   -0.208,
+   -0.239,
+   -0.21,
+   -0.174,
+   -0.208,
+   -0.301,
+   -0.419,
+   -0.5,
+   -0.549,
+   -0.553,
+   -0.583,
+   -0.668,
+   -0.781,
+   -0.9,
+   -1.032,
+   -1.162,
+   -1.28,
+   -1.425,
+   -1.595,
+   -1.72,
+   -1.797,
+   -1.877,
+   -1.872,
+   -1.801,
+   -1.702,
+   -1.62,
+   -1.502,
+   -1.351,
+   -1.182,
+   -1.025,
+   -0.796,
+   -0.59,
+   -0.353,
+   -0.108,
+   0.121,
+   0.318,
+   0.467,
+   0.534,
+   0.587,
+   0.606,
+   0.626,
+   0.622,
+   0.575,
+   0.558,
+   0.583,
+   0.646,
+   0.78,
+   0.946,
+   1.109,
+   1.263,
+   1.367,
+   1.527,
+   1.687,
+   1.766,
+   1.846,
+   1.908,
+   1.941
+  ],
+  "chapter_marks": [],
+  "method": "VADER word sentiment on each page's word counts (no text), 100 equal slices, smoothed, z-scored"
+ },
+ "cast": {
+  "nodes": [
+   {
+    "id": "Poe",
+    "mentions": 185,
+    "first_chapter": 1,
+    "by_chapter": [
+     184,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     1,
+     0,
+     0
+    ]
+   },
+   {
+    "id": "Marie",
+    "mentions": 75,
+    "first_chapter": 1,
+    "by_chapter": [
+     1,
+     0,
+     0,
+     0,
+     0,
+     8,
+     57,
+     9,
+     0,
+     0
+    ]
+   },
+   {
+    "id": "Dupin",
+    "mentions": 74,
+    "first_chapter": 1,
+    "by_chapter": [
+     1,
+     0,
+     0,
+     0,
+     7,
+     26,
+     7,
+     29,
+     4,
+     0
+    ]
+   },
+   {
+    "id": "Jupiter",
+    "mentions": 57,
+    "first_chapter": 1,
+    "by_chapter": [
+     14,
+     40,
+     0,
+     0,
+     2,
+     0,
+     0,
+     0,
+     0,
+     1
+    ]
+   },
+   {
+    "id": "Legrand",
+    "mentions": 46,
+    "first_chapter": 1,
+    "by_chapter": [
+     12,
+     34,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "id": "Rue",
+    "mentions": 40,
+    "first_chapter": 5,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     0,
+     6,
+     17,
+     11,
+     6,
+     0,
+     0
+    ]
+   },
+   {
+    "id": "Pol",
+    "mentions": 33,
+    "first_chapter": 10,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     33
+    ]
+   },
+   {
+    "id": "Politian",
+    "mentions": 31,
+    "first_chapter": 9,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     1,
+     30
+    ]
+   },
+   {
+    "id": "Paris",
+    "mentions": 27,
+    "first_chapter": 5,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     0,
+     4,
+     6,
+     5,
+     9,
+     2,
+     1
+    ]
+   },
+   {
+    "id": "Usher",
+    "mentions": 23,
+    "first_chapter": 1,
+    "by_chapter": [
+     2,
+     0,
+     7,
+     14,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "id": "L'Espanaye",
+    "mentions": 23,
+    "first_chapter": 5,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     0,
+     4,
+     17,
+     2,
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "id": "Beauvais",
+    "mentions": 23,
+    "first_chapter": 7,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     23,
+     0,
+     0,
+     0
+    ]
+   }
+  ],
+  "edges": [
+   {
+    "a": "Jupiter",
+    "b": "Legrand",
+    "w": 18
+   },
+   {
+    "a": "Marie",
+    "b": "Rue",
+    "w": 12
+   },
+   {
+    "a": "Dupin",
+    "b": "Rue",
+    "w": 11
+   },
+   {
+    "a": "Dupin",
+    "b": "Paris",
+    "w": 10
+   },
+   {
+    "a": "L'Espanaye",
+    "b": "Rue",
+    "w": 9
+   },
+   {
+    "a": "Pol",
+    "b": "Politian",
+    "w": 9
+   },
+   {
+    "a": "Dupin",
+    "b": "Marie",
+    "w": 8
+   },
+   {
+    "a": "Beauvais",
+    "b": "Marie",
+    "w": 7
+   },
+   {
+    "a": "Marie",
+    "b": "Paris",
+    "w": 7
+   },
+   {
+    "a": "Dupin",
+    "b": "L'Espanaye",
+    "w": 6
+   },
+   {
+    "a": "Paris",
+    "b": "Rue",
+    "w": 5
+   },
+   {
+    "a": "L'Espanaye",
+    "b": "Paris",
+    "w": 3
+   },
+   {
+    "a": "Beauvais",
+    "b": "Rue",
+    "w": 3
+   }
+  ],
+  "slices": 10,
+  "method": "The most-named proper nouns in HathiTrust's per-page word counts (can include places). Two are linked when named on the same page 3+ times. Columns are tenths of the book."
+ }
+}

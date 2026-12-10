@@ -1,0 +1,761 @@
+{
+ "slug": "lives",
+ "source": {
+  "name": "HathiTrust",
+  "id": "hvd.hn5zz2",
+  "title": "Lives [select] translated from the Greek; with notes.",
+  "url": "https://babel.hathitrust.org/cgi/pt?id=hvd.hn5zz2",
+  "edition": "1886"
+ },
+ "method": "word-counts",
+ "auto": true,
+ "role": "page",
+ "label": null,
+ "words": 161528,
+ "sentences": 5997,
+ "pages": 363,
+ "hours_silent": 10.8,
+ "hours_aloud": 17.9,
+ "difficulty": {
+  "fk_grade": 12.1,
+  "words_per_sentence": 26.9,
+  "median_sentence": null,
+  "long_sentence_share": null,
+  "syllables_per_word": 1.45
+ },
+ "dialogue_share": null,
+ "generated": "2026-12-10",
+ "vocabulary": {
+  "unique_words": 10340,
+  "ttr_1000": 0.431,
+  "rare_share": 0.0526,
+  "distinctive": [
+   {
+    "w": "commonalty",
+    "n": 11
+   },
+   {
+    "w": "acclamations",
+    "n": 11
+   },
+   {
+    "w": "consulship",
+    "n": 37
+   },
+   {
+    "w": "tribunes",
+    "n": 42
+   },
+   {
+    "w": "orators",
+    "n": 37
+   },
+   {
+    "w": "orations",
+    "n": 26
+   },
+   {
+    "w": "quitted",
+    "n": 21
+   },
+   {
+    "w": "insomuch",
+    "n": 27
+   },
+   {
+    "w": "patricians",
+    "n": 21
+   },
+   {
+    "w": "endeavoured",
+    "n": 32
+   },
+   {
+    "w": "drachmas",
+    "n": 11
+   },
+   {
+    "w": "diviners",
+    "n": 8
+   },
+   {
+    "w": "desirous",
+    "n": 28
+   },
+   {
+    "w": "effectually",
+    "n": 8
+   },
+   {
+    "w": "oration",
+    "n": 27
+   },
+   {
+    "w": "matrons",
+    "n": 8
+   },
+   {
+    "w": "consuls",
+    "n": 41
+   },
+   {
+    "w": "eloquence",
+    "n": 43
+   },
+   {
+    "w": "reproached",
+    "n": 9
+   },
+   {
+    "w": "reproaches",
+    "n": 9
+   },
+   {
+    "w": "obstinacy",
+    "n": 10
+   },
+   {
+    "w": "plaudits",
+    "n": 13
+   },
+   {
+    "w": "plebeians",
+    "n": 9
+   },
+   {
+    "w": "magnanimity",
+    "n": 9
+   }
+  ],
+  "words_to_know": [
+   {
+    "w": "orator",
+    "n": 43
+   },
+   {
+    "w": "eloquence",
+    "n": 43
+   },
+   {
+    "w": "tribunes",
+    "n": 42
+   },
+   {
+    "w": "consuls",
+    "n": 41
+   },
+   {
+    "w": "orators",
+    "n": 37
+   },
+   {
+    "w": "consulship",
+    "n": 37
+   },
+   {
+    "w": "endeavoured",
+    "n": 32
+   },
+   {
+    "w": "desirous",
+    "n": 28
+   },
+   {
+    "w": "oration",
+    "n": 27
+   },
+   {
+    "w": "insomuch",
+    "n": 27
+   },
+   {
+    "w": "orations",
+    "n": 26
+   },
+   {
+    "w": "valour",
+    "n": 25
+   },
+   {
+    "w": "misfortunes",
+    "n": 25
+   },
+   {
+    "w": "agreeable",
+    "n": 25
+   },
+   {
+    "w": "legions",
+    "n": 23
+   },
+   {
+    "w": "quitted",
+    "n": 21
+   },
+   {
+    "w": "pretence",
+    "n": 21
+   },
+   {
+    "w": "perceiving",
+    "n": 21
+   },
+   {
+    "w": "patricians",
+    "n": 21
+   },
+   {
+    "w": "indignation",
+    "n": 21
+   },
+   {
+    "w": "despatched",
+    "n": 20
+   },
+   {
+    "w": "countrymen",
+    "n": 20
+   },
+   {
+    "w": "vigour",
+    "n": 19
+   },
+   {
+    "w": "thence",
+    "n": 19
+   },
+   {
+    "w": "decreed",
+    "n": 19
+   },
+   {
+    "w": "insolence",
+    "n": 18
+   },
+   {
+    "w": "chariot",
+    "n": 18
+   },
+   {
+    "w": "uneasiness",
+    "n": 16
+   },
+   {
+    "w": "conspirators",
+    "n": 16
+   },
+   {
+    "w": "calamities",
+    "n": 16
+   }
+  ]
+ },
+ "arc": {
+  "points": [
+   2.522,
+   2.209,
+   1.912,
+   1.578,
+   1.302,
+   0.806,
+   0.331,
+   0.016,
+   -0.305,
+   -0.63,
+   -0.867,
+   -1.075,
+   -1.13,
+   -1.122,
+   -1.191,
+   -1.245,
+   -1.21,
+   -1.165,
+   -1.015,
+   -0.846,
+   -0.614,
+   -0.465,
+   -0.448,
+   -0.412,
+   -0.369,
+   -0.465,
+   -0.479,
+   -0.621,
+   -0.715,
+   -0.853,
+   -0.976,
+   -0.966,
+   -0.905,
+   -0.874,
+   -0.867,
+   -0.948,
+   -0.862,
+   -0.786,
+   -0.717,
+   -0.574,
+   -0.458,
+   -0.291,
+   -0.074,
+   0.258,
+   0.634,
+   0.827,
+   0.917,
+   1.09,
+   1.196,
+   1.313,
+   1.317,
+   1.259,
+   1.119,
+   0.89,
+   0.746,
+   0.632,
+   0.341,
+   0.046,
+   -0.307,
+   -0.532,
+   -0.704,
+   -0.871,
+   -0.93,
+   -1.027,
+   -1.082,
+   -1.008,
+   -0.977,
+   -0.936,
+   -0.996,
+   -1.089,
+   -1.122,
+   -1.191,
+   -1.182,
+   -1.124,
+   -1.03,
+   -0.791,
+   -0.512,
+   -0.229,
+   0.091,
+   0.364,
+   0.671,
+   0.988,
+   1.279,
+   1.486,
+   1.527,
+   1.556,
+   1.619,
+   1.662,
+   1.698,
+   1.65,
+   1.431,
+   1.164,
+   0.938,
+   0.824,
+   0.669,
+   0.514,
+   0.381,
+   0.225,
+   0.087,
+   0.096
+  ],
+  "chapter_marks": [],
+  "method": "VADER word sentiment on each page's word counts (no text), 100 equal slices, smoothed, z-scored"
+ },
+ "cast": {
+  "nodes": [
+   {
+    "id": "Alexander",
+    "mentions": 279,
+    "first_chapter": 1,
+    "by_chapter": [
+     1,
+     0,
+     0,
+     3,
+     80,
+     127,
+     55,
+     0,
+     13,
+     0
+    ]
+   },
+   {
+    "id": "Cicero",
+    "mentions": 268,
+    "first_chapter": 1,
+    "by_chapter": [
+     2,
+     0,
+     2,
+     7,
+     0,
+     1,
+     13,
+     11,
+     39,
+     193
+    ]
+   },
+   {
+    "id": "Crassus",
+    "mentions": 213,
+    "first_chapter": 1,
+    "by_chapter": [
+     1,
+     0,
+     1,
+     115,
+     65,
+     0,
+     5,
+     6,
+     3,
+     17
+    ]
+   },
+   {
+    "id": "Alcibiades",
+    "mentions": 203,
+    "first_chapter": 1,
+    "by_chapter": [
+     122,
+     39,
+     37,
+     0,
+     2,
+     0,
+     0,
+     0,
+     2,
+     1
+    ]
+   },
+   {
+    "id": "Pompey",
+    "mentions": 196,
+    "first_chapter": 1,
+    "by_chapter": [
+     1,
+     0,
+     0,
+     43,
+     7,
+     0,
+     14,
+     92,
+     5,
+     34
+    ]
+   },
+   {
+    "id": "Rome",
+    "mentions": 177,
+    "first_chapter": 1,
+    "by_chapter": [
+     9,
+     28,
+     8,
+     19,
+     4,
+     0,
+     23,
+     33,
+     14,
+     39
+    ]
+   },
+   {
+    "id": "Nicias",
+    "mentions": 161,
+    "first_chapter": 1,
+    "by_chapter": [
+     24,
+     0,
+     96,
+     24,
+     17,
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "id": "Athens",
+    "mentions": 84,
+    "first_chapter": 1,
+    "by_chapter": [
+     22,
+     9,
+     16,
+     1,
+     3,
+     3,
+     1,
+     1,
+     24,
+     4
+    ]
+   },
+   {
+    "id": "Philip",
+    "mentions": 76,
+    "first_chapter": 1,
+    "by_chapter": [
+     1,
+     0,
+     0,
+     0,
+     37,
+     11,
+     3,
+     0,
+     22,
+     2
+    ]
+   },
+   {
+    "id": "Marcius",
+    "mentions": 70,
+    "first_chapter": 2,
+    "by_chapter": [
+     0,
+     67,
+     2,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     1
+    ]
+   },
+   {
+    "id": "Darius",
+    "mentions": 70,
+    "first_chapter": 5,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     0,
+     32,
+     36,
+     2,
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "id": "Plutarch",
+    "mentions": 68,
+    "first_chapter": 1,
+    "by_chapter": [
+     40,
+     3,
+     0,
+     3,
+     1,
+     2,
+     1,
+     5,
+     9,
+     4
+    ]
+   }
+  ],
+  "edges": [
+   {
+    "a": "Pompey",
+    "b": "Rome",
+    "w": 42
+   },
+   {
+    "a": "Cicero",
+    "b": "Rome",
+    "w": 40
+   },
+   {
+    "a": "Alcibiades",
+    "b": "Athens",
+    "w": 27
+   },
+   {
+    "a": "Crassus",
+    "b": "Pompey",
+    "w": 26
+   },
+   {
+    "a": "Crassus",
+    "b": "Rome",
+    "w": 25
+   },
+   {
+    "a": "Cicero",
+    "b": "Pompey",
+    "w": 25
+   },
+   {
+    "a": "Alexander",
+    "b": "Philip",
+    "w": 25
+   },
+   {
+    "a": "Alexander",
+    "b": "Darius",
+    "w": 23
+   },
+   {
+    "a": "Athens",
+    "b": "Nicias",
+    "w": 19
+   },
+   {
+    "a": "Alcibiades",
+    "b": "Nicias",
+    "w": 19
+   },
+   {
+    "a": "Marcius",
+    "b": "Rome",
+    "w": 16
+   },
+   {
+    "a": "Athens",
+    "b": "Plutarch",
+    "w": 11
+   },
+   {
+    "a": "Cicero",
+    "b": "Crassus",
+    "w": 11
+   },
+   {
+    "a": "Alexander",
+    "b": "Athens",
+    "w": 10
+   },
+   {
+    "a": "Plutarch",
+    "b": "Rome",
+    "w": 9
+   },
+   {
+    "a": "Cicero",
+    "b": "Plutarch",
+    "w": 9
+   },
+   {
+    "a": "Alexander",
+    "b": "Plutarch",
+    "w": 9
+   },
+   {
+    "a": "Athens",
+    "b": "Cicero",
+    "w": 6
+   },
+   {
+    "a": "Athens",
+    "b": "Rome",
+    "w": 6
+   },
+   {
+    "a": "Crassus",
+    "b": "Nicias",
+    "w": 6
+   },
+   {
+    "a": "Athens",
+    "b": "Philip",
+    "w": 6
+   },
+   {
+    "a": "Crassus",
+    "b": "Plutarch",
+    "w": 5
+   },
+   {
+    "a": "Plutarch",
+    "b": "Pompey",
+    "w": 5
+   },
+   {
+    "a": "Alexander",
+    "b": "Pompey",
+    "w": 5
+   },
+   {
+    "a": "Alexander",
+    "b": "Rome",
+    "w": 5
+   },
+   {
+    "a": "Philip",
+    "b": "Plutarch",
+    "w": 4
+   },
+   {
+    "a": "Alcibiades",
+    "b": "Plutarch",
+    "w": 4
+   },
+   {
+    "a": "Alexander",
+    "b": "Crassus",
+    "w": 4
+   },
+   {
+    "a": "Nicias",
+    "b": "Pompey",
+    "w": 4
+   },
+   {
+    "a": "Darius",
+    "b": "Philip",
+    "w": 4
+   },
+   {
+    "a": "Athens",
+    "b": "Darius",
+    "w": 4
+   },
+   {
+    "a": "Nicias",
+    "b": "Plutarch",
+    "w": 3
+   },
+   {
+    "a": "Alexander",
+    "b": "Cicero",
+    "w": 3
+   },
+   {
+    "a": "Alcibiades",
+    "b": "Cicero",
+    "w": 3
+   },
+   {
+    "a": "Alcibiades",
+    "b": "Rome",
+    "w": 3
+   },
+   {
+    "a": "Alexander",
+    "b": "Nicias",
+    "w": 3
+   },
+   {
+    "a": "Athens",
+    "b": "Pompey",
+    "w": 3
+   },
+   {
+    "a": "Cicero",
+    "b": "Philip",
+    "w": 3
+   }
+  ],
+  "slices": 10,
+  "method": "The most-named proper nouns in HathiTrust's per-page word counts (can include places). Two are linked when named on the same page 3+ times. Columns are tenths of the book."
+ }
+}

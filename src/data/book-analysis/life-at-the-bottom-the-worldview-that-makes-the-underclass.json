@@ -1,0 +1,536 @@
+{
+ "slug": "life-at-the-bottom-the-worldview-that-makes-the-underclass",
+ "source": {
+  "name": "HathiTrust",
+  "id": "mdp.39015054122554",
+  "title": "Life at the bottom : the worldview that makes the underclass /",
+  "url": "https://babel.hathitrust.org/cgi/pt?id=mdp.39015054122554",
+  "edition": "2001"
+ },
+ "method": "word-counts",
+ "auto": true,
+ "role": "page",
+ "label": null,
+ "words": 84619,
+ "sentences": 3818,
+ "pages": 280,
+ "hours_silent": 5.6,
+ "hours_aloud": 9.4,
+ "difficulty": {
+  "fk_grade": 11.1,
+  "words_per_sentence": 22.2,
+  "median_sentence": null,
+  "long_sentence_share": null,
+  "syllables_per_word": 1.53
+ },
+ "dialogue_share": null,
+ "generated": "2026-12-10",
+ "vocabulary": {
+  "unique_words": 9682,
+  "ttr_1000": 0.461,
+  "rare_share": 0.0305,
+  "distinctive": [
+   {
+    "w": "criminologists",
+    "n": 25
+   },
+   {
+    "w": "underclass",
+    "n": 72
+   },
+   {
+    "w": "illegitimacy",
+    "n": 11
+   },
+   {
+    "w": "tattooing",
+    "n": 21
+   },
+   {
+    "w": "policewoman",
+    "n": 10
+   },
+   {
+    "w": "squalor",
+    "n": 9
+   },
+   {
+    "w": "vulgarity",
+    "n": 8
+   },
+   {
+    "w": "bouncers",
+    "n": 10
+   },
+   {
+    "w": "relativism",
+    "n": 8
+   },
+   {
+    "w": "intelligentsia",
+    "n": 8
+   },
+   {
+    "w": "burglars",
+    "n": 11
+   },
+   {
+    "w": "delinquency",
+    "n": 10
+   },
+   {
+    "w": "slums",
+    "n": 18
+   },
+   {
+    "w": "criminality",
+    "n": 11
+   },
+   {
+    "w": "slum",
+    "n": 16
+   },
+   {
+    "w": "overdose",
+    "n": 31
+   },
+   {
+    "w": "intellectuals",
+    "n": 25
+   },
+   {
+    "w": "criminology",
+    "n": 8
+   },
+   {
+    "w": "tattooed",
+    "n": 20
+   },
+   {
+    "w": "hitherto",
+    "n": 8
+   },
+   {
+    "w": "bourgeois",
+    "n": 14
+   },
+   {
+    "w": "unjust",
+    "n": 15
+   },
+   {
+    "w": "illegitimate",
+    "n": 13
+   },
+   {
+    "w": "scarcely",
+    "n": 10
+   }
+  ],
+  "words_to_know": [
+   {
+    "w": "underclass",
+    "n": 72
+   },
+   {
+    "w": "criminologists",
+    "n": 25
+   },
+   {
+    "w": "tattooing",
+    "n": 21
+   },
+   {
+    "w": "slums",
+    "n": 18
+   },
+   {
+    "w": "illegitimacy",
+    "n": 11
+   },
+   {
+    "w": "criminality",
+    "n": 11
+   },
+   {
+    "w": "burglars",
+    "n": 11
+   },
+   {
+    "w": "policewoman",
+    "n": 10
+   },
+   {
+    "w": "delinquency",
+    "n": 10
+   },
+   {
+    "w": "bouncers",
+    "n": 10
+   },
+   {
+    "w": "squalor",
+    "n": 9
+   },
+   {
+    "w": "vulgarity",
+    "n": 8
+   },
+   {
+    "w": "relativism",
+    "n": 8
+   },
+   {
+    "w": "intelligentsia",
+    "n": 8
+   },
+   {
+    "w": "hitherto",
+    "n": 8
+   },
+   {
+    "w": "criminology",
+    "n": 8
+   },
+   {
+    "w": "inescapable",
+    "n": 7
+   },
+   {
+    "w": "hostels",
+    "n": 7
+   },
+   {
+    "w": "burglaries",
+    "n": 7
+   },
+   {
+    "w": "worldview",
+    "n": 6
+   },
+   {
+    "w": "scabies",
+    "n": 6
+   },
+   {
+    "w": "overdoses",
+    "n": 6
+   },
+   {
+    "w": "diction",
+    "n": 6
+   },
+   {
+    "w": "wrongfully",
+    "n": 5
+   },
+   {
+    "w": "wrongdoing",
+    "n": 5
+   },
+   {
+    "w": "willful",
+    "n": 5
+   },
+   {
+    "w": "unhappiness",
+    "n": 5
+   },
+   {
+    "w": "thirties",
+    "n": 5
+   },
+   {
+    "w": "refutation",
+    "n": 5
+   },
+   {
+    "w": "precondition",
+    "n": 5
+   }
+  ]
+ },
+ "arc": {
+  "points": [
+   -0.606,
+   -0.553,
+   -0.539,
+   -0.511,
+   -0.444,
+   -0.344,
+   -0.196,
+   -0.038,
+   0.115,
+   0.247,
+   0.325,
+   0.427,
+   0.467,
+   0.455,
+   0.39,
+   0.289,
+   0.184,
+   0.157,
+   0.141,
+   0.161,
+   0.169,
+   0.237,
+   0.301,
+   0.382,
+   0.495,
+   0.598,
+   0.655,
+   0.685,
+   0.739,
+   0.791,
+   0.844,
+   0.89,
+   0.969,
+   1.019,
+   1.116,
+   1.214,
+   1.375,
+   1.451,
+   1.549,
+   1.622,
+   1.703,
+   1.728,
+   1.773,
+   1.734,
+   1.67,
+   1.51,
+   1.399,
+   1.289,
+   1.185,
+   1.081,
+   0.98,
+   0.823,
+   0.68,
+   0.522,
+   0.426,
+   0.325,
+   0.228,
+   0.123,
+   0.059,
+   0.024,
+   0.004,
+   -0.031,
+   -0.048,
+   -0.101,
+   -0.115,
+   -0.145,
+   -0.144,
+   -0.161,
+   -0.214,
+   -0.238,
+   -0.192,
+   -0.151,
+   -0.119,
+   -0.14,
+   -0.225,
+   -0.36,
+   -0.563,
+   -0.739,
+   -0.923,
+   -1.179,
+   -1.419,
+   -1.595,
+   -1.763,
+   -1.876,
+   -1.95,
+   -1.978,
+   -1.987,
+   -1.966,
+   -1.852,
+   -1.727,
+   -1.644,
+   -1.567,
+   -1.468,
+   -1.357,
+   -1.214,
+   -1.127,
+   -1.065,
+   -1.054,
+   -1.055,
+   -1.042
+  ],
+  "chapter_marks": [],
+  "method": "VADER word sentiment on each page's word counts (no text), 100 equal slices, smoothed, z-scored"
+ },
+ "cast": {
+  "nodes": [
+   {
+    "id": "England",
+    "mentions": 59,
+    "first_chapter": 1,
+    "by_chapter": [
+     2,
+     8,
+     9,
+     10,
+     2,
+     7,
+     6,
+     2,
+     0,
+     13
+    ]
+   },
+   {
+    "id": "Britain",
+    "mentions": 52,
+    "first_chapter": 1,
+    "by_chapter": [
+     4,
+     2,
+     4,
+     7,
+     5,
+     5,
+     6,
+     6,
+     10,
+     3
+    ]
+   },
+   {
+    "id": "Zealand",
+    "mentions": 40,
+    "first_chapter": 8,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     34,
+     3,
+     3
+    ]
+   },
+   {
+    "id": "Anna",
+    "mentions": 33,
+    "first_chapter": 1,
+    "by_chapter": [
+     1,
+     0,
+     0,
+     0,
+     0,
+     0,
+     31,
+     0,
+     0,
+     1
+    ]
+   },
+   {
+    "id": "Kouao",
+    "mentions": 28,
+    "first_chapter": 7,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     27,
+     0,
+     0,
+     1
+    ]
+   },
+   {
+    "id": "Parker",
+    "mentions": 23,
+    "first_chapter": 6,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     6,
+     1,
+     12,
+     0,
+     4
+    ]
+   },
+   {
+    "id": "Hulme",
+    "mentions": 17,
+    "first_chapter": 8,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     14,
+     0,
+     3
+    ]
+   }
+  ],
+  "edges": [
+   {
+    "a": "Anna",
+    "b": "Kouao",
+    "w": 7
+   },
+   {
+    "a": "Parker",
+    "b": "Zealand",
+    "w": 6
+   },
+   {
+    "a": "Hulme",
+    "b": "Parker",
+    "w": 6
+   },
+   {
+    "a": "Anna",
+    "b": "England",
+    "w": 5
+   },
+   {
+    "a": "England",
+    "b": "Kouao",
+    "w": 5
+   },
+   {
+    "a": "Hulme",
+    "b": "Zealand",
+    "w": 5
+   },
+   {
+    "a": "England",
+    "b": "Zealand",
+    "w": 4
+   },
+   {
+    "a": "Britain",
+    "b": "Zealand",
+    "w": 3
+   },
+   {
+    "a": "England",
+    "b": "Parker",
+    "w": 3
+   },
+   {
+    "a": "England",
+    "b": "Hulme",
+    "w": 3
+   }
+  ],
+  "slices": 10,
+  "method": "The most-named proper nouns in HathiTrust's per-page word counts (can include places). Two are linked when named on the same page 3+ times. Columns are tenths of the book."
+ }
+}

@@ -1,0 +1,886 @@
+{
+ "slug": "dune",
+ "source": {
+  "name": "HathiTrust",
+  "id": "mdp.49015003071447",
+  "title": "Dune /",
+  "url": "https://babel.hathitrust.org/cgi/pt?id=mdp.49015003071447",
+  "edition": "1965"
+ },
+ "method": "word-counts",
+ "auto": true,
+ "role": "page",
+ "label": null,
+ "words": 203392,
+ "sentences": 18982,
+ "pages": 526,
+ "hours_silent": 13.6,
+ "hours_aloud": 22.6,
+ "difficulty": {
+  "fk_grade": 4.8,
+  "words_per_sentence": 10.7,
+  "median_sentence": null,
+  "long_sentence_share": null,
+  "syllables_per_word": 1.37
+ },
+ "dialogue_share": null,
+ "generated": "2026-12-10",
+ "vocabulary": {
+  "unique_words": 12182,
+  "ttr_1000": 0.432,
+  "rare_share": 0.0533,
+  "distinctive": [
+   {
+    "w": "thopter",
+    "n": 81
+   },
+   {
+    "w": "hulud",
+    "n": 29
+   },
+   {
+    "w": "slavemaster",
+    "n": 12
+   },
+   {
+    "w": "ornithopters",
+    "n": 8
+   },
+   {
+    "w": "kaifa",
+    "n": 10
+   },
+   {
+    "w": "ornithopter",
+    "n": 16
+   },
+   {
+    "w": "rasped",
+    "n": 14
+   },
+   {
+    "w": "sandworm",
+    "n": 12
+   },
+   {
+    "w": "weirding",
+    "n": 21
+   },
+   {
+    "w": "sandworms",
+    "n": 8
+   },
+   {
+    "w": "carryall",
+    "n": 16
+   },
+   {
+    "w": "snooper",
+    "n": 9
+   },
+   {
+    "w": "whirled",
+    "n": 26
+   },
+   {
+    "w": "scowled",
+    "n": 14
+   },
+   {
+    "w": "prescience",
+    "n": 15
+   },
+   {
+    "w": "flagon",
+    "n": 12
+   },
+   {
+    "w": "melange",
+    "n": 22
+   },
+   {
+    "w": "glanced",
+    "n": 161
+   },
+   {
+    "w": "ducal",
+    "n": 25
+   },
+   {
+    "w": "atomics",
+    "n": 13
+   },
+   {
+    "w": "hangings",
+    "n": 40
+   },
+   {
+    "w": "thumper",
+    "n": 24
+   },
+   {
+    "w": "muttered",
+    "n": 50
+   },
+   {
+    "w": "sneered",
+    "n": 17
+   }
+  ],
+  "words_to_know": [
+   {
+    "w": "glanced",
+    "n": 161
+   },
+   {
+    "w": "muttered",
+    "n": 50
+   },
+   {
+    "w": "crawler",
+    "n": 41
+   },
+   {
+    "w": "hangings",
+    "n": 40
+   },
+   {
+    "w": "hesitated",
+    "n": 38
+   },
+   {
+    "w": "smuggler",
+    "n": 37
+   },
+   {
+    "w": "cavern",
+    "n": 35
+   },
+   {
+    "w": "straightened",
+    "n": 32
+   },
+   {
+    "w": "barked",
+    "n": 28
+   },
+   {
+    "w": "leaped",
+    "n": 27
+   },
+   {
+    "w": "whirled",
+    "n": 26
+   },
+   {
+    "w": "obeyed",
+    "n": 26
+   },
+   {
+    "w": "prescient",
+    "n": 25
+   },
+   {
+    "w": "gladiator",
+    "n": 25
+   },
+   {
+    "w": "ducal",
+    "n": 25
+   },
+   {
+    "w": "trembling",
+    "n": 24
+   },
+   {
+    "w": "thumper",
+    "n": 24
+   },
+   {
+    "w": "jabbar",
+    "n": 24
+   },
+   {
+    "w": "smugglers",
+    "n": 23
+   },
+   {
+    "w": "gestured",
+    "n": 23
+   },
+   {
+    "w": "treachery",
+    "n": 22
+   },
+   {
+    "w": "stillness",
+    "n": 22
+   },
+   {
+    "w": "sighed",
+    "n": 22
+   },
+   {
+    "w": "melange",
+    "n": 22
+   },
+   {
+    "w": "strode",
+    "n": 20
+   },
+   {
+    "w": "legions",
+    "n": 20
+   },
+   {
+    "w": "hissed",
+    "n": 20
+   },
+   {
+    "w": "stiffened",
+    "n": 19
+   },
+   {
+    "w": "sheath",
+    "n": 19
+   },
+   {
+    "w": "growled",
+    "n": 19
+   }
+  ]
+ },
+ "arc": {
+  "points": [
+   1.491,
+   1.489,
+   1.51,
+   1.456,
+   1.399,
+   1.339,
+   1.246,
+   1.227,
+   1.223,
+   1.26,
+   1.242,
+   1.214,
+   1.321,
+   1.414,
+   1.458,
+   1.499,
+   1.545,
+   1.523,
+   1.447,
+   1.432,
+   1.403,
+   1.232,
+   1.055,
+   0.922,
+   0.84,
+   0.686,
+   0.526,
+   0.319,
+   0.031,
+   -0.29,
+   -0.564,
+   -0.788,
+   -1.076,
+   -1.362,
+   -1.578,
+   -1.73,
+   -1.817,
+   -1.783,
+   -1.665,
+   -1.499,
+   -1.295,
+   -1.03,
+   -0.818,
+   -0.63,
+   -0.416,
+   -0.187,
+   0.036,
+   0.209,
+   0.344,
+   0.398,
+   0.469,
+   0.58,
+   0.689,
+   0.705,
+   0.734,
+   0.645,
+   0.539,
+   0.449,
+   0.392,
+   0.295,
+   0.199,
+   0.094,
+   0.065,
+   -0.035,
+   -0.028,
+   -0.022,
+   0.006,
+   0.058,
+   0.142,
+   0.191,
+   0.204,
+   0.157,
+   0.125,
+   0.028,
+   -0.02,
+   -0.132,
+   -0.295,
+   -0.512,
+   -0.713,
+   -0.897,
+   -1.012,
+   -1.116,
+   -1.197,
+   -1.303,
+   -1.367,
+   -1.406,
+   -1.407,
+   -1.35,
+   -1.256,
+   -1.217,
+   -1.136,
+   -1.049,
+   -0.974,
+   -0.904,
+   -0.827,
+   -0.777,
+   -0.765,
+   -0.768,
+   -0.738,
+   -0.751
+  ],
+  "chapter_marks": [],
+  "method": "VADER word sentiment on each page's word counts (no text), 100 equal slices, smoothed, z-scored"
+ },
+ "cast": {
+  "nodes": [
+   {
+    "id": "Paul",
+    "mentions": 1711,
+    "first_chapter": 1,
+    "by_chapter": [
+     197,
+     111,
+     106,
+     107,
+     201,
+     201,
+     91,
+     240,
+     304,
+     153
+    ]
+   },
+   {
+    "id": "Jessica",
+    "mentions": 895,
+    "first_chapter": 1,
+    "by_chapter": [
+     87,
+     91,
+     121,
+     83,
+     102,
+     131,
+     79,
+     71,
+     103,
+     27
+    ]
+   },
+   {
+    "id": "Baron",
+    "mentions": 586,
+    "first_chapter": 1,
+    "by_chapter": [
+     71,
+     5,
+     0,
+     162,
+     68,
+     0,
+     155,
+     58,
+     55,
+     12
+    ]
+   },
+   {
+    "id": "Duke",
+    "mentions": 560,
+    "first_chapter": 1,
+    "by_chapter": [
+     63,
+     132,
+     200,
+     72,
+     19,
+     12,
+     8,
+     20,
+     22,
+     12
+    ]
+   },
+   {
+    "id": "Fremen",
+    "mentions": 513,
+    "first_chapter": 1,
+    "by_chapter": [
+     30,
+     50,
+     25,
+     43,
+     94,
+     42,
+     23,
+     63,
+     33,
+     110
+    ]
+   },
+   {
+    "id": "Hawat",
+    "mentions": 428,
+    "first_chapter": 1,
+    "by_chapter": [
+     53,
+     104,
+     39,
+     55,
+     79,
+     0,
+     37,
+     43,
+     7,
+     11
+    ]
+   },
+   {
+    "id": "Stilgar",
+    "mentions": 399,
+    "first_chapter": 2,
+    "by_chapter": [
+     0,
+     10,
+     1,
+     1,
+     0,
+     153,
+     42,
+     104,
+     87,
+     1
+    ]
+   },
+   {
+    "id": "Kynes",
+    "mentions": 367,
+    "first_chapter": 1,
+    "by_chapter": [
+     2,
+     6,
+     209,
+     2,
+     70,
+     33,
+     5,
+     2,
+     0,
+     38
+    ]
+   },
+   {
+    "id": "Gurney",
+    "mentions": 348,
+    "first_chapter": 1,
+    "by_chapter": [
+     25,
+     15,
+     21,
+     4,
+     9,
+     5,
+     1,
+     123,
+     122,
+     23
+    ]
+   },
+   {
+    "id": "Arrakis",
+    "mentions": 327,
+    "first_chapter": 1,
+    "by_chapter": [
+     54,
+     29,
+     29,
+     21,
+     25,
+     14,
+     20,
+     25,
+     25,
+     85
+    ]
+   },
+   {
+    "id": "Emperor",
+    "mentions": 273,
+    "first_chapter": 1,
+    "by_chapter": [
+     27,
+     9,
+     1,
+     15,
+     19,
+     1,
+     35,
+     22,
+     92,
+     52
+    ]
+   },
+   {
+    "id": "Chani",
+    "mentions": 258,
+    "first_chapter": 6,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     48,
+     68,
+     50,
+     80,
+     12
+    ]
+   }
+  ],
+  "edges": [
+   {
+    "a": "Jessica",
+    "b": "Paul",
+    "w": 183
+   },
+   {
+    "a": "Fremen",
+    "b": "Paul",
+    "w": 133
+   },
+   {
+    "a": "Duke",
+    "b": "Paul",
+    "w": 119
+   },
+   {
+    "a": "Arrakis",
+    "b": "Fremen",
+    "w": 93
+   },
+   {
+    "a": "Arrakis",
+    "b": "Paul",
+    "w": 90
+   },
+   {
+    "a": "Paul",
+    "b": "Stilgar",
+    "w": 89
+   },
+   {
+    "a": "Fremen",
+    "b": "Jessica",
+    "w": 85
+   },
+   {
+    "a": "Duke",
+    "b": "Jessica",
+    "w": 83
+   },
+   {
+    "a": "Gurney",
+    "b": "Paul",
+    "w": 83
+   },
+   {
+    "a": "Arrakis",
+    "b": "Duke",
+    "w": 76
+   },
+   {
+    "a": "Duke",
+    "b": "Hawat",
+    "w": 72
+   },
+   {
+    "a": "Duke",
+    "b": "Fremen",
+    "w": 72
+   },
+   {
+    "a": "Chani",
+    "b": "Paul",
+    "w": 68
+   },
+   {
+    "a": "Arrakis",
+    "b": "Jessica",
+    "w": 62
+   },
+   {
+    "a": "Hawat",
+    "b": "Paul",
+    "w": 58
+   },
+   {
+    "a": "Fremen",
+    "b": "Stilgar",
+    "w": 57
+   },
+   {
+    "a": "Arrakis",
+    "b": "Emperor",
+    "w": 56
+   },
+   {
+    "a": "Emperor",
+    "b": "Paul",
+    "w": 55
+   },
+   {
+    "a": "Duke",
+    "b": "Emperor",
+    "w": 53
+   },
+   {
+    "a": "Duke",
+    "b": "Gurney",
+    "w": 52
+   },
+   {
+    "a": "Baron",
+    "b": "Duke",
+    "w": 51
+   },
+   {
+    "a": "Baron",
+    "b": "Emperor",
+    "w": 50
+   },
+   {
+    "a": "Kynes",
+    "b": "Paul",
+    "w": 48
+   },
+   {
+    "a": "Fremen",
+    "b": "Gurney",
+    "w": 48
+   },
+   {
+    "a": "Jessica",
+    "b": "Stilgar",
+    "w": 48
+   },
+   {
+    "a": "Emperor",
+    "b": "Fremen",
+    "w": 47
+   },
+   {
+    "a": "Fremen",
+    "b": "Hawat",
+    "w": 47
+   },
+   {
+    "a": "Chani",
+    "b": "Jessica",
+    "w": 46
+   },
+   {
+    "a": "Chani",
+    "b": "Stilgar",
+    "w": 45
+   },
+   {
+    "a": "Duke",
+    "b": "Kynes",
+    "w": 44
+   },
+   {
+    "a": "Fremen",
+    "b": "Kynes",
+    "w": 43
+   },
+   {
+    "a": "Arrakis",
+    "b": "Baron",
+    "w": 42
+   },
+   {
+    "a": "Hawat",
+    "b": "Jessica",
+    "w": 41
+   },
+   {
+    "a": "Emperor",
+    "b": "Jessica",
+    "w": 38
+   },
+   {
+    "a": "Arrakis",
+    "b": "Hawat",
+    "w": 38
+   },
+   {
+    "a": "Chani",
+    "b": "Fremen",
+    "w": 37
+   },
+   {
+    "a": "Gurney",
+    "b": "Jessica",
+    "w": 36
+   },
+   {
+    "a": "Arrakis",
+    "b": "Gurney",
+    "w": 36
+   },
+   {
+    "a": "Arrakis",
+    "b": "Kynes",
+    "w": 33
+   },
+   {
+    "a": "Baron",
+    "b": "Hawat",
+    "w": 32
+   },
+   {
+    "a": "Emperor",
+    "b": "Hawat",
+    "w": 32
+   },
+   {
+    "a": "Jessica",
+    "b": "Kynes",
+    "w": 29
+   },
+   {
+    "a": "Baron",
+    "b": "Paul",
+    "w": 28
+   },
+   {
+    "a": "Gurney",
+    "b": "Stilgar",
+    "w": 28
+   },
+   {
+    "a": "Arrakis",
+    "b": "Stilgar",
+    "w": 27
+   },
+   {
+    "a": "Emperor",
+    "b": "Gurney",
+    "w": 26
+   },
+   {
+    "a": "Duke",
+    "b": "Stilgar",
+    "w": 26
+   },
+   {
+    "a": "Baron",
+    "b": "Jessica",
+    "w": 24
+   },
+   {
+    "a": "Baron",
+    "b": "Fremen",
+    "w": 24
+   },
+   {
+    "a": "Gurney",
+    "b": "Hawat",
+    "w": 21
+   },
+   {
+    "a": "Chani",
+    "b": "Gurney",
+    "w": 20
+   },
+   {
+    "a": "Gurney",
+    "b": "Kynes",
+    "w": 16
+   },
+   {
+    "a": "Emperor",
+    "b": "Stilgar",
+    "w": 15
+   },
+   {
+    "a": "Hawat",
+    "b": "Kynes",
+    "w": 13
+   },
+   {
+    "a": "Arrakis",
+    "b": "Chani",
+    "w": 13
+   },
+   {
+    "a": "Emperor",
+    "b": "Kynes",
+    "w": 12
+   },
+   {
+    "a": "Chani",
+    "b": "Emperor",
+    "w": 11
+   },
+   {
+    "a": "Chani",
+    "b": "Duke",
+    "w": 10
+   },
+   {
+    "a": "Kynes",
+    "b": "Stilgar",
+    "w": 9
+   },
+   {
+    "a": "Baron",
+    "b": "Gurney",
+    "w": 8
+   },
+   {
+    "a": "Baron",
+    "b": "Kynes",
+    "w": 7
+   },
+   {
+    "a": "Chani",
+    "b": "Kynes",
+    "w": 6
+   },
+   {
+    "a": "Hawat",
+    "b": "Stilgar",
+    "w": 4
+   }
+  ],
+  "slices": 10,
+  "method": "The most-named proper nouns in HathiTrust's per-page word counts (can include places). Two are linked when named on the same page 3+ times. Columns are tenths of the book."
+ }
+}

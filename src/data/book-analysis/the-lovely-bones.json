@@ -1,0 +1,901 @@
+{
+ "slug": "the-lovely-bones",
+ "source": {
+  "name": "HathiTrust",
+  "id": "mdp.39076002663594",
+  "title": "The lovely bones : a novel /",
+  "url": "https://babel.hathitrust.org/cgi/pt?id=mdp.39076002663594",
+  "edition": "2007"
+ },
+ "method": "word-counts",
+ "auto": true,
+ "role": "page",
+ "label": null,
+ "words": 107452,
+ "sentences": 8206,
+ "pages": 371,
+ "hours_silent": 7.2,
+ "hours_aloud": 11.9,
+ "difficulty": {
+  "fk_grade": 4.9,
+  "words_per_sentence": 13.1,
+  "median_sentence": null,
+  "long_sentence_share": null,
+  "syllables_per_word": 1.3
+ },
+ "dialogue_share": null,
+ "generated": "2026-12-10",
+ "vocabulary": {
+  "unique_words": 8690,
+  "ttr_1000": 0.423,
+  "rare_share": 0.0225,
+  "distinctive": [
+   {
+    "w": "dollhouses",
+    "n": 8
+   },
+   {
+    "w": "cornfield",
+    "n": 59
+   },
+   {
+    "w": "sinkhole",
+    "n": 18
+   },
+   {
+    "w": "gazebo",
+    "n": 14
+   },
+   {
+    "w": "daffodils",
+    "n": 10
+   },
+   {
+    "w": "parka",
+    "n": 8
+   },
+   {
+    "w": "sketchbook",
+    "n": 8
+   },
+   {
+    "w": "stared",
+    "n": 49
+   },
+   {
+    "w": "whispered",
+    "n": 22
+   },
+   {
+    "w": "leaned",
+    "n": 20
+   },
+   {
+    "w": "scaffold",
+    "n": 8
+   },
+   {
+    "w": "crept",
+    "n": 9
+   },
+   {
+    "w": "stalks",
+    "n": 9
+   },
+   {
+    "w": "overgrown",
+    "n": 8
+   },
+   {
+    "w": "curled",
+    "n": 13
+   },
+   {
+    "w": "nodded",
+    "n": 15
+   },
+   {
+    "w": "smelled",
+    "n": 18
+   },
+   {
+    "w": "grandmother",
+    "n": 71
+   },
+   {
+    "w": "blinds",
+    "n": 10
+   },
+   {
+    "w": "paused",
+    "n": 10
+   },
+   {
+    "w": "tucked",
+    "n": 16
+   },
+   {
+    "w": "kissed",
+    "n": 34
+   },
+   {
+    "w": "towels",
+    "n": 17
+   },
+   {
+    "w": "doorway",
+    "n": 12
+   }
+  ],
+  "words_to_know": [
+   {
+    "w": "cornfield",
+    "n": 59
+   },
+   {
+    "w": "sinkhole",
+    "n": 18
+   },
+   {
+    "w": "gazebo",
+    "n": 14
+   },
+   {
+    "w": "daffodils",
+    "n": 10
+   },
+   {
+    "w": "stalks",
+    "n": 9
+   },
+   {
+    "w": "crept",
+    "n": 9
+   },
+   {
+    "w": "sketchbook",
+    "n": 8
+   },
+   {
+    "w": "scaffold",
+    "n": 8
+   },
+   {
+    "w": "parka",
+    "n": 8
+   },
+   {
+    "w": "overgrown",
+    "n": 8
+   },
+   {
+    "w": "mousetrap",
+    "n": 7
+   },
+   {
+    "w": "jingle",
+    "n": 7
+   },
+   {
+    "w": "flicker",
+    "n": 7
+   },
+   {
+    "w": "carpeted",
+    "n": 7
+   },
+   {
+    "w": "barked",
+    "n": 7
+   },
+   {
+    "w": "stoop",
+    "n": 6
+   },
+   {
+    "w": "shivered",
+    "n": 6
+   },
+   {
+    "w": "knapsack",
+    "n": 6
+   },
+   {
+    "w": "hurriedly",
+    "n": 6
+   },
+   {
+    "w": "humming",
+    "n": 6
+   },
+   {
+    "w": "draped",
+    "n": 6
+   },
+   {
+    "w": "clung",
+    "n": 6
+   },
+   {
+    "w": "churned",
+    "n": 6
+   },
+   {
+    "w": "bottomless",
+    "n": 6
+   },
+   {
+    "w": "blinked",
+    "n": 6
+   },
+   {
+    "w": "twigs",
+    "n": 5
+   },
+   {
+    "w": "squeak",
+    "n": 5
+   },
+   {
+    "w": "insides",
+    "n": 5
+   },
+   {
+    "w": "hurried",
+    "n": 5
+   },
+   {
+    "w": "gowns",
+    "n": 5
+   }
+  ]
+ },
+ "arc": {
+  "points": [
+   0.727,
+   0.587,
+   0.468,
+   0.482,
+   0.531,
+   0.385,
+   0.288,
+   0.153,
+   0.097,
+   0.078,
+   0.002,
+   0.036,
+   -0.132,
+   -0.352,
+   -0.456,
+   -0.59,
+   -0.663,
+   -0.781,
+   -0.769,
+   -0.617,
+   -0.619,
+   -0.513,
+   -0.346,
+   -0.275,
+   -0.151,
+   -0.072,
+   0.004,
+   -0.035,
+   -0.271,
+   -0.484,
+   -0.699,
+   -1.072,
+   -1.345,
+   -1.691,
+   -1.991,
+   -2.215,
+   -2.357,
+   -2.268,
+   -2.144,
+   -1.943,
+   -1.48,
+   -1.067,
+   -0.594,
+   -0.235,
+   0.076,
+   0.272,
+   0.257,
+   0.264,
+   0.18,
+   -0.152,
+   -0.323,
+   -0.447,
+   -0.413,
+   -0.48,
+   -0.516,
+   -0.392,
+   -0.35,
+   -0.312,
+   -0.128,
+   -0.081,
+   -0.09,
+   -0.097,
+   0.023,
+   0.162,
+   0.25,
+   0.44,
+   0.665,
+   0.809,
+   0.841,
+   0.85,
+   0.729,
+   0.676,
+   0.703,
+   0.709,
+   0.618,
+   0.522,
+   0.457,
+   0.6,
+   0.807,
+   1.052,
+   1.204,
+   1.184,
+   1.245,
+   1.474,
+   1.754,
+   1.993,
+   2.154,
+   2.169,
+   2.138,
+   1.953,
+   1.811,
+   1.557,
+   1.128,
+   0.518,
+   0.004,
+   -0.612,
+   -0.937,
+   -1.275,
+   -1.508,
+   -1.75
+  ],
+  "chapter_marks": [],
+  "method": "VADER word sentiment on each page's word counts (no text), 100 equal slices, smoothed, z-scored"
+ },
+ "cast": {
+  "nodes": [
+   {
+    "id": "Lindsey",
+    "mentions": 402,
+    "first_chapter": 1,
+    "by_chapter": [
+     30,
+     37,
+     47,
+     83,
+     42,
+     39,
+     56,
+     29,
+     16,
+     23
+    ]
+   },
+   {
+    "id": "Ruth",
+    "mentions": 250,
+    "first_chapter": 1,
+    "by_chapter": [
+     1,
+     21,
+     32,
+     44,
+     1,
+     26,
+     8,
+     19,
+     83,
+     15
+    ]
+   },
+   {
+    "id": "Buckley",
+    "mentions": 217,
+    "first_chapter": 1,
+    "by_chapter": [
+     11,
+     33,
+     28,
+     17,
+     30,
+     13,
+     27,
+     30,
+     14,
+     14
+    ]
+   },
+   {
+    "id": "Harvey",
+    "mentions": 199,
+    "first_chapter": 1,
+    "by_chapter": [
+     31,
+     50,
+     8,
+     20,
+     14,
+     30,
+     12,
+     5,
+     22,
+     7
+    ]
+   },
+   {
+    "id": "Ray",
+    "mentions": 199,
+    "first_chapter": 1,
+    "by_chapter": [
+     14,
+     1,
+     41,
+     2,
+     3,
+     20,
+     7,
+     7,
+     83,
+     21
+    ]
+   },
+   {
+    "id": "Samuel",
+    "mentions": 181,
+    "first_chapter": 2,
+    "by_chapter": [
+     0,
+     11,
+     3,
+     36,
+     14,
+     14,
+     58,
+     16,
+     8,
+     21
+    ]
+   },
+   {
+    "id": "Len",
+    "mentions": 150,
+    "first_chapter": 1,
+    "by_chapter": [
+     13,
+     20,
+     14,
+     27,
+     20,
+     11,
+     16,
+     9,
+     18,
+     2
+    ]
+   },
+   {
+    "id": "Susie",
+    "mentions": 147,
+    "first_chapter": 1,
+    "by_chapter": [
+     29,
+     16,
+     12,
+     10,
+     4,
+     8,
+     1,
+     11,
+     18,
+     38
+    ]
+   },
+   {
+    "id": "Lynn",
+    "mentions": 104,
+    "first_chapter": 1,
+    "by_chapter": [
+     1,
+     0,
+     20,
+     14,
+     16,
+     4,
+     22,
+     7,
+     10,
+     10
+    ]
+   },
+   {
+    "id": "Grandma",
+    "mentions": 103,
+    "first_chapter": 1,
+    "by_chapter": [
+     1,
+     0,
+     19,
+     15,
+     16,
+     3,
+     20,
+     8,
+     12,
+     9
+    ]
+   },
+   {
+    "id": "Hal",
+    "mentions": 98,
+    "first_chapter": 4,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     7,
+     12,
+     6,
+     40,
+     3,
+     21,
+     9
+    ]
+   },
+   {
+    "id": "Salmon",
+    "mentions": 63,
+    "first_chapter": 1,
+    "by_chapter": [
+     11,
+     5,
+     7,
+     6,
+     3,
+     6,
+     5,
+     7,
+     4,
+     9
+    ]
+   }
+  ],
+  "edges": [
+   {
+    "a": "Buckley",
+    "b": "Lindsey",
+    "w": 74
+   },
+   {
+    "a": "Lindsey",
+    "b": "Samuel",
+    "w": 72
+   },
+   {
+    "a": "Grandma",
+    "b": "Lynn",
+    "w": 55
+   },
+   {
+    "a": "Ray",
+    "b": "Ruth",
+    "w": 49
+   },
+   {
+    "a": "Lindsey",
+    "b": "Lynn",
+    "w": 45
+   },
+   {
+    "a": "Lindsey",
+    "b": "Susie",
+    "w": 44
+   },
+   {
+    "a": "Grandma",
+    "b": "Lindsey",
+    "w": 43
+   },
+   {
+    "a": "Harvey",
+    "b": "Lindsey",
+    "w": 41
+   },
+   {
+    "a": "Buckley",
+    "b": "Samuel",
+    "w": 36
+   },
+   {
+    "a": "Buckley",
+    "b": "Lynn",
+    "w": 35
+   },
+   {
+    "a": "Buckley",
+    "b": "Grandma",
+    "w": 34
+   },
+   {
+    "a": "Harvey",
+    "b": "Len",
+    "w": 33
+   },
+   {
+    "a": "Hal",
+    "b": "Lindsey",
+    "w": 31
+   },
+   {
+    "a": "Buckley",
+    "b": "Susie",
+    "w": 30
+   },
+   {
+    "a": "Len",
+    "b": "Lindsey",
+    "w": 28
+   },
+   {
+    "a": "Hal",
+    "b": "Samuel",
+    "w": 28
+   },
+   {
+    "a": "Lindsey",
+    "b": "Ruth",
+    "w": 27
+   },
+   {
+    "a": "Buckley",
+    "b": "Harvey",
+    "w": 26
+   },
+   {
+    "a": "Lindsey",
+    "b": "Salmon",
+    "w": 25
+   },
+   {
+    "a": "Buckley",
+    "b": "Hal",
+    "w": 25
+   },
+   {
+    "a": "Salmon",
+    "b": "Susie",
+    "w": 24
+   },
+   {
+    "a": "Harvey",
+    "b": "Susie",
+    "w": 23
+   },
+   {
+    "a": "Buckley",
+    "b": "Len",
+    "w": 23
+   },
+   {
+    "a": "Lynn",
+    "b": "Samuel",
+    "w": 23
+   },
+   {
+    "a": "Grandma",
+    "b": "Samuel",
+    "w": 22
+   },
+   {
+    "a": "Ruth",
+    "b": "Samuel",
+    "w": 22
+   },
+   {
+    "a": "Harvey",
+    "b": "Salmon",
+    "w": 21
+   },
+   {
+    "a": "Ray",
+    "b": "Susie",
+    "w": 20
+   },
+   {
+    "a": "Harvey",
+    "b": "Samuel",
+    "w": 19
+   },
+   {
+    "a": "Hal",
+    "b": "Lynn",
+    "w": 19
+   },
+   {
+    "a": "Len",
+    "b": "Salmon",
+    "w": 18
+   },
+   {
+    "a": "Lindsey",
+    "b": "Ray",
+    "w": 18
+   },
+   {
+    "a": "Grandma",
+    "b": "Hal",
+    "w": 18
+   },
+   {
+    "a": "Harvey",
+    "b": "Ray",
+    "w": 17
+   },
+   {
+    "a": "Ray",
+    "b": "Salmon",
+    "w": 17
+   },
+   {
+    "a": "Ruth",
+    "b": "Susie",
+    "w": 17
+   },
+   {
+    "a": "Samuel",
+    "b": "Susie",
+    "w": 16
+   },
+   {
+    "a": "Buckley",
+    "b": "Ray",
+    "w": 15
+   },
+   {
+    "a": "Buckley",
+    "b": "Salmon",
+    "w": 15
+   },
+   {
+    "a": "Hal",
+    "b": "Ruth",
+    "w": 15
+   },
+   {
+    "a": "Len",
+    "b": "Samuel",
+    "w": 15
+   },
+   {
+    "a": "Len",
+    "b": "Susie",
+    "w": 14
+   },
+   {
+    "a": "Salmon",
+    "b": "Samuel",
+    "w": 14
+   },
+   {
+    "a": "Buckley",
+    "b": "Ruth",
+    "w": 14
+   },
+   {
+    "a": "Harvey",
+    "b": "Ruth",
+    "w": 14
+   },
+   {
+    "a": "Hal",
+    "b": "Ray",
+    "w": 14
+   },
+   {
+    "a": "Lynn",
+    "b": "Salmon",
+    "w": 13
+   },
+   {
+    "a": "Grandma",
+    "b": "Salmon",
+    "w": 13
+   },
+   {
+    "a": "Ray",
+    "b": "Samuel",
+    "w": 12
+   },
+   {
+    "a": "Ruth",
+    "b": "Salmon",
+    "w": 11
+   },
+   {
+    "a": "Lynn",
+    "b": "Susie",
+    "w": 11
+   },
+   {
+    "a": "Grandma",
+    "b": "Susie",
+    "w": 11
+   },
+   {
+    "a": "Harvey",
+    "b": "Lynn",
+    "w": 11
+   },
+   {
+    "a": "Grandma",
+    "b": "Harvey",
+    "w": 10
+   },
+   {
+    "a": "Hal",
+    "b": "Susie",
+    "w": 10
+   },
+   {
+    "a": "Len",
+    "b": "Ray",
+    "w": 9
+   },
+   {
+    "a": "Hal",
+    "b": "Harvey",
+    "w": 8
+   },
+   {
+    "a": "Hal",
+    "b": "Salmon",
+    "w": 8
+   },
+   {
+    "a": "Len",
+    "b": "Lynn",
+    "w": 7
+   },
+   {
+    "a": "Grandma",
+    "b": "Len",
+    "w": 7
+   },
+   {
+    "a": "Lynn",
+    "b": "Ray",
+    "w": 7
+   },
+   {
+    "a": "Grandma",
+    "b": "Ray",
+    "w": 7
+   },
+   {
+    "a": "Len",
+    "b": "Ruth",
+    "w": 6
+   },
+   {
+    "a": "Lynn",
+    "b": "Ruth",
+    "w": 6
+   },
+   {
+    "a": "Grandma",
+    "b": "Ruth",
+    "w": 6
+   },
+   {
+    "a": "Hal",
+    "b": "Len",
+    "w": 6
+   }
+  ],
+  "slices": 10,
+  "method": "The most-named proper nouns in HathiTrust's per-page word counts (can include places). Two are linked when named on the same page 3+ times. Columns are tenths of the book."
+ }
+}

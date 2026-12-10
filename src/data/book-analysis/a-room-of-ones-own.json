@@ -1,0 +1,494 @@
+{
+ "slug": "a-room-of-ones-own",
+ "source": {
+  "name": "HathiTrust",
+  "id": "ucbk.ark:/28722/h2j960j8h",
+  "title": "A room of one's own /",
+  "url": "https://babel.hathitrust.org/cgi/pt?id=ucbk.ark:/28722/h2j960j8h",
+  "edition": "1929"
+ },
+ "method": "word-counts",
+ "auto": true,
+ "role": "page",
+ "label": null,
+ "words": 38152,
+ "sentences": 1804,
+ "pages": 202,
+ "hours_silent": 2.5,
+ "hours_aloud": 4.2,
+ "difficulty": {
+  "fk_grade": 9.2,
+  "words_per_sentence": 21.1,
+  "median_sentence": null,
+  "long_sentence_share": null,
+  "syllables_per_word": 1.4
+ },
+ "dialogue_share": null,
+ "generated": "2026-12-10",
+ "vocabulary": {
+  "unique_words": 5618,
+  "ttr_1000": 0.435,
+  "rare_share": 0.0322,
+  "distinctive": [
+   {
+    "w": "novelists",
+    "n": 13
+   },
+   {
+    "w": "inferiority",
+    "n": 8
+   },
+   {
+    "w": "luncheon",
+    "n": 15
+   },
+   {
+    "w": "scarcely",
+    "n": 8
+   },
+   {
+    "w": "bitterness",
+    "n": 10
+   },
+   {
+    "w": "novelist",
+    "n": 13
+   },
+   {
+    "w": "oneself",
+    "n": 10
+   },
+   {
+    "w": "infinitely",
+    "n": 8
+   },
+   {
+    "w": "nineteenth",
+    "n": 13
+   },
+   {
+    "w": "splendid",
+    "n": 11
+   },
+   {
+    "w": "novels",
+    "n": 24
+   },
+   {
+    "w": "poets",
+    "n": 13
+   },
+   {
+    "w": "fiction",
+    "n": 42
+   },
+   {
+    "w": "poetry",
+    "n": 37
+   },
+   {
+    "w": "notebook",
+    "n": 8
+   },
+   {
+    "w": "shelf",
+    "n": 11
+   },
+   {
+    "w": "poet",
+    "n": 16
+   },
+   {
+    "w": "genius",
+    "n": 21
+   },
+   {
+    "w": "professors",
+    "n": 8
+   },
+   {
+    "w": "profound",
+    "n": 8
+   },
+   {
+    "w": "anger",
+    "n": 23
+   },
+   {
+    "w": "imagination",
+    "n": 12
+   },
+   {
+    "w": "shoulders",
+    "n": 10
+   },
+   {
+    "w": "hundred",
+    "n": 33
+   }
+  ],
+  "words_to_know": [
+   {
+    "w": "novelists",
+    "n": 13
+   },
+   {
+    "w": "inferiority",
+    "n": 8
+   },
+   {
+    "w": "innumerable",
+    "n": 7
+   },
+   {
+    "w": "androgynous",
+    "n": 7
+   },
+   {
+    "w": "shilling",
+    "n": 6
+   },
+   {
+    "w": "prunes",
+    "n": 6
+   },
+   {
+    "w": "pondered",
+    "n": 6
+   },
+   {
+    "w": "chastity",
+    "n": 6
+   },
+   {
+    "w": "venerable",
+    "n": 4
+   },
+   {
+    "w": "tragedies",
+    "n": 4
+   },
+   {
+    "w": "thither",
+    "n": 4
+   },
+   {
+    "w": "servile",
+    "n": 4
+   },
+   {
+    "w": "prejudices",
+    "n": 4
+   },
+   {
+    "w": "partridges",
+    "n": 4
+   },
+   {
+    "w": "masons",
+    "n": 4
+   },
+   {
+    "w": "liberally",
+    "n": 4
+   },
+   {
+    "w": "indignation",
+    "n": 4
+   },
+   {
+    "w": "incandescent",
+    "n": 4
+   },
+   {
+    "w": "hither",
+    "n": 4
+   },
+   {
+    "w": "grievance",
+    "n": 4
+   },
+   {
+    "w": "grasses",
+    "n": 4
+   },
+   {
+    "w": "dined",
+    "n": 4
+   },
+   {
+    "w": "custard",
+    "n": 4
+   },
+   {
+    "w": "asunder",
+    "n": 4
+   },
+   {
+    "w": "vanities",
+    "n": 3
+   },
+   {
+    "w": "unrecorded",
+    "n": 3
+   },
+   {
+    "w": "unconsciously",
+    "n": 3
+   },
+   {
+    "w": "thwarted",
+    "n": 3
+   },
+   {
+    "w": "silks",
+    "n": 3
+   },
+   {
+    "w": "scribbling",
+    "n": 3
+   }
+  ]
+ },
+ "arc": {
+  "points": [
+   1.273,
+   1.27,
+   1.254,
+   1.24,
+   1.262,
+   1.219,
+   1.261,
+   1.253,
+   1.203,
+   1.149,
+   1.093,
+   1.035,
+   0.967,
+   0.852,
+   0.826,
+   0.702,
+   0.562,
+   0.429,
+   0.163,
+   -0.145,
+   -0.448,
+   -0.767,
+   -1.085,
+   -1.494,
+   -1.816,
+   -2.078,
+   -2.315,
+   -2.307,
+   -2.174,
+   -1.997,
+   -1.737,
+   -1.438,
+   -1.058,
+   -0.756,
+   -0.488,
+   -0.202,
+   -0.168,
+   -0.144,
+   -0.175,
+   -0.248,
+   -0.432,
+   -0.641,
+   -0.844,
+   -0.995,
+   -1.19,
+   -1.156,
+   -1.185,
+   -1.188,
+   -1.215,
+   -1.151,
+   -1.09,
+   -0.955,
+   -0.872,
+   -0.739,
+   -0.765,
+   -0.79,
+   -0.821,
+   -0.792,
+   -0.757,
+   -0.647,
+   -0.553,
+   -0.428,
+   -0.292,
+   -0.083,
+   0.166,
+   0.472,
+   0.686,
+   0.957,
+   1.059,
+   1.173,
+   1.265,
+   1.285,
+   1.305,
+   1.286,
+   1.116,
+   1.019,
+   0.885,
+   0.925,
+   0.908,
+   0.873,
+   0.841,
+   0.738,
+   0.648,
+   0.661,
+   0.638,
+   0.485,
+   0.255,
+   0.059,
+   -0.077,
+   -0.15,
+   -0.122,
+   -0.06,
+   0.013,
+   0.081,
+   0.3,
+   0.524,
+   0.662,
+   0.795,
+   0.921,
+   1.012
+  ],
+  "chapter_marks": [],
+  "method": "VADER word sentiment on each page's word counts (no text), 100 equal slices, smoothed, z-scored"
+ },
+ "cast": {
+  "nodes": [
+   {
+    "id": "Shakespeare",
+    "mentions": 51,
+    "first_chapter": 3,
+    "by_chapter": [
+     0,
+     0,
+     1,
+     12,
+     19,
+     6,
+     0,
+     2,
+     8,
+     3
+    ]
+   },
+   {
+    "id": "Jane",
+    "mentions": 34,
+    "first_chapter": 1,
+    "by_chapter": [
+     1,
+     0,
+     0,
+     1,
+     1,
+     18,
+     9,
+     4,
+     0,
+     0
+    ]
+   },
+   {
+    "id": "Mary",
+    "mentions": 31,
+    "first_chapter": 1,
+    "by_chapter": [
+     3,
+     5,
+     0,
+     3,
+     0,
+     0,
+     4,
+     13,
+     2,
+     1
+    ]
+   },
+   {
+    "id": "Austen",
+    "mentions": 30,
+    "first_chapter": 1,
+    "by_chapter": [
+     1,
+     0,
+     1,
+     1,
+     2,
+     16,
+     5,
+     4,
+     0,
+     0
+    ]
+   },
+   {
+    "id": "Carmichael",
+    "mentions": 18,
+    "first_chapter": 1,
+    "by_chapter": [
+     1,
+     0,
+     0,
+     0,
+     0,
+     0,
+     3,
+     12,
+     2,
+     0
+    ]
+   },
+   {
+    "id": "London",
+    "mentions": 18,
+    "first_chapter": 3,
+    "by_chapter": [
+     0,
+     0,
+     3,
+     2,
+     3,
+     1,
+     1,
+     1,
+     6,
+     1
+    ]
+   }
+  ],
+  "edges": [
+   {
+    "a": "Austen",
+    "b": "Jane",
+    "w": 18
+   },
+   {
+    "a": "Carmichael",
+    "b": "Mary",
+    "w": 13
+   },
+   {
+    "a": "Jane",
+    "b": "Shakespeare",
+    "w": 4
+   },
+   {
+    "a": "Austen",
+    "b": "Shakespeare",
+    "w": 4
+   },
+   {
+    "a": "Mary",
+    "b": "Shakespeare",
+    "w": 3
+   }
+  ],
+  "slices": 10,
+  "method": "The most-named proper nouns in HathiTrust's per-page word counts (can include places). Two are linked when named on the same page 3+ times. Columns are tenths of the book."
+ }
+}

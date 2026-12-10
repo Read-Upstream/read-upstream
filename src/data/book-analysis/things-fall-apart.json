@@ -1,0 +1,746 @@
+{
+ "slug": "things-fall-apart",
+ "source": {
+  "name": "HathiTrust",
+  "id": "mdp.39015049725784",
+  "title": "Things fall apart.",
+  "url": "https://babel.hathitrust.org/cgi/pt?id=mdp.39015049725784",
+  "edition": "1959"
+ },
+ "method": "word-counts",
+ "auto": true,
+ "role": "page",
+ "label": null,
+ "words": 52174,
+ "sentences": 4045,
+ "pages": 193,
+ "hours_silent": 3.5,
+ "hours_aloud": 5.8,
+ "difficulty": {
+  "fk_grade": 5.1,
+  "words_per_sentence": 12.9,
+  "median_sentence": null,
+  "long_sentence_share": null,
+  "syllables_per_word": 1.33
+ },
+ "dialogue_share": null,
+ "generated": "2026-12-10",
+ "vocabulary": {
+  "unique_words": 4575,
+  "ttr_1000": 0.391,
+  "rare_share": 0.0334,
+  "distinctive": [
+   {
+    "w": "goatskin",
+    "n": 21
+   },
+   {
+    "w": "cowries",
+    "n": 13
+   },
+   {
+    "w": "yams",
+    "n": 67
+   },
+   {
+    "w": "gome",
+    "n": 8
+   },
+   {
+    "w": "kola",
+    "n": 27
+   },
+   {
+    "w": "kinsmen",
+    "n": 21
+   },
+   {
+    "w": "machetes",
+    "n": 15
+   },
+   {
+    "w": "crier",
+    "n": 11
+   },
+   {
+    "w": "priestess",
+    "n": 31
+   },
+   {
+    "w": "locusts",
+    "n": 15
+   },
+   {
+    "w": "messengers",
+    "n": 19
+   },
+   {
+    "w": "machete",
+    "n": 18
+   },
+   {
+    "w": "clan",
+    "n": 108
+   },
+   {
+    "w": "suitor",
+    "n": 11
+   },
+   {
+    "w": "snuff",
+    "n": 15
+   },
+   {
+    "w": "roared",
+    "n": 10
+   },
+   {
+    "w": "motherland",
+    "n": 10
+   },
+   {
+    "w": "huts",
+    "n": 15
+   },
+   {
+    "w": "sprang",
+    "n": 8
+   },
+   {
+    "w": "abomination",
+    "n": 8
+   },
+   {
+    "w": "buttocks",
+    "n": 8
+   },
+   {
+    "w": "interpreter",
+    "n": 18
+   },
+   {
+    "w": "elders",
+    "n": 28
+   },
+   {
+    "w": "pots",
+    "n": 27
+   }
+  ],
+  "words_to_know": [
+   {
+    "w": "priestess",
+    "n": 31
+   },
+   {
+    "w": "kinsmen",
+    "n": 21
+   },
+   {
+    "w": "messengers",
+    "n": 19
+   },
+   {
+    "w": "machete",
+    "n": 18
+   },
+   {
+    "w": "snuff",
+    "n": 15
+   },
+   {
+    "w": "machetes",
+    "n": 15
+   },
+   {
+    "w": "locusts",
+    "n": 15
+   },
+   {
+    "w": "suitor",
+    "n": 11
+   },
+   {
+    "w": "crier",
+    "n": 11
+   },
+   {
+    "w": "roared",
+    "n": 10
+   },
+   {
+    "w": "motherland",
+    "n": 10
+   },
+   {
+    "w": "sprang",
+    "n": 8
+   },
+   {
+    "w": "buttocks",
+    "n": 8
+   },
+   {
+    "w": "abomination",
+    "n": 8
+   },
+   {
+    "w": "stools",
+    "n": 7
+   },
+   {
+    "w": "saluted",
+    "n": 7
+   },
+   {
+    "w": "raffia",
+    "n": 7
+   },
+   {
+    "w": "pounded",
+    "n": 7
+   },
+   {
+    "w": "cassava",
+    "n": 7
+   },
+   {
+    "w": "wailing",
+    "n": 6
+   },
+   {
+    "w": "sighed",
+    "n": 6
+   },
+   {
+    "w": "sheathed",
+    "n": 6
+   },
+   {
+    "w": "murmur",
+    "n": 6
+   },
+   {
+    "w": "heathen",
+    "n": 6
+   },
+   {
+    "w": "tumult",
+    "n": 5
+   },
+   {
+    "w": "outcasts",
+    "n": 5
+   },
+   {
+    "w": "inwardly",
+    "n": 5
+   },
+   {
+    "w": "gazing",
+    "n": 5
+   },
+   {
+    "w": "fatherland",
+    "n": 5
+   },
+   {
+    "w": "excitedly",
+    "n": 5
+   }
+  ]
+ },
+ "arc": {
+  "points": [
+   -0.086,
+   -0.42,
+   -0.687,
+   -0.854,
+   -0.99,
+   -1.404,
+   -1.588,
+   -1.647,
+   -1.602,
+   -1.287,
+   -0.941,
+   -0.505,
+   -0.13,
+   0.267,
+   0.723,
+   1.152,
+   1.564,
+   1.873,
+   1.96,
+   2.182,
+   2.238,
+   2.326,
+   2.349,
+   2.251,
+   2.079,
+   1.787,
+   1.578,
+   1.458,
+   1.099,
+   0.753,
+   0.434,
+   0.122,
+   -0.181,
+   -0.49,
+   -0.659,
+   -0.896,
+   -1.236,
+   -1.478,
+   -1.543,
+   -1.53,
+   -1.421,
+   -1.319,
+   -1.197,
+   -1.166,
+   -1.087,
+   -0.988,
+   -0.735,
+   -0.577,
+   -0.682,
+   -0.747,
+   -0.669,
+   -0.598,
+   -0.485,
+   -0.426,
+   -0.251,
+   -0.206,
+   -0.135,
+   0.242,
+   0.371,
+   0.28,
+   0.299,
+   0.396,
+   0.57,
+   0.605,
+   0.588,
+   0.555,
+   0.242,
+   0.165,
+   0.239,
+   0.169,
+   0.065,
+   -0.065,
+   -0.08,
+   -0.027,
+   -0.009,
+   0.125,
+   0.229,
+   0.365,
+   0.59,
+   0.643,
+   0.652,
+   0.621,
+   0.604,
+   0.584,
+   0.646,
+   0.614,
+   0.44,
+   0.255,
+   0.198,
+   0.138,
+   -0.008,
+   -0.169,
+   -0.289,
+   -0.491,
+   -0.709,
+   -0.813,
+   -0.9,
+   -1.017,
+   -1.123,
+   -1.141
+  ],
+  "chapter_marks": [],
+  "method": "VADER word sentiment on each page's word counts (no text), 100 equal slices, smoothed, z-scored"
+ },
+ "cast": {
+  "nodes": [
+   {
+    "id": "Okonkwo",
+    "mentions": 378,
+    "first_chapter": 1,
+    "by_chapter": [
+     37,
+     63,
+     35,
+     49,
+     32,
+     28,
+     47,
+     34,
+     25,
+     28
+    ]
+   },
+   {
+    "id": "Umuofia",
+    "mentions": 119,
+    "first_chapter": 1,
+    "by_chapter": [
+     20,
+     7,
+     14,
+     3,
+     7,
+     4,
+     6,
+     6,
+     25,
+     27
+    ]
+   },
+   {
+    "id": "Ekwefi",
+    "mentions": 111,
+    "first_chapter": 2,
+    "by_chapter": [
+     0,
+     3,
+     18,
+     20,
+     28,
+     35,
+     0,
+     7,
+     0,
+     0
+    ]
+   },
+   {
+    "id": "Ezinma",
+    "mentions": 108,
+    "first_chapter": 2,
+    "by_chapter": [
+     0,
+     1,
+     22,
+     21,
+     38,
+     15,
+     1,
+     3,
+     4,
+     3
+    ]
+   },
+   {
+    "id": "Obierika",
+    "mentions": 108,
+    "first_chapter": 3,
+    "by_chapter": [
+     0,
+     0,
+     1,
+     34,
+     0,
+     23,
+     27,
+     2,
+     3,
+     18
+    ]
+   },
+   {
+    "id": "Nwoye",
+    "mentions": 88,
+    "first_chapter": 1,
+    "by_chapter": [
+     3,
+     12,
+     27,
+     8,
+     2,
+     7,
+     8,
+     19,
+     2,
+     0
+    ]
+   },
+   {
+    "id": "Ikemefuna",
+    "mentions": 48,
+    "first_chapter": 1,
+    "by_chapter": [
+     5,
+     15,
+     21,
+     6,
+     0,
+     0,
+     0,
+     1,
+     0,
+     0
+    ]
+   },
+   {
+    "id": "Chielo",
+    "mentions": 31,
+    "first_chapter": 3,
+    "by_chapter": [
+     0,
+     0,
+     3,
+     0,
+     5,
+     22,
+     1,
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "id": "Unoka",
+    "mentions": 30,
+    "first_chapter": 1,
+    "by_chapter": [
+     27,
+     2,
+     0,
+     0,
+     0,
+     0,
+     0,
+     1,
+     0,
+     0
+    ]
+   },
+   {
+    "id": "Uchendu",
+    "mentions": 26,
+    "first_chapter": 7,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     22,
+     3,
+     1,
+     0
+    ]
+   },
+   {
+    "id": "Commissioner",
+    "mentions": 25,
+    "first_chapter": 9,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     5,
+     20
+    ]
+   },
+   {
+    "id": "Mbanta",
+    "mentions": 22,
+    "first_chapter": 7,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     6,
+     12,
+     4,
+     0
+    ]
+   }
+  ],
+  "edges": [
+   {
+    "a": "Okonkwo",
+    "b": "Umuofia",
+    "w": 46
+   },
+   {
+    "a": "Nwoye",
+    "b": "Okonkwo",
+    "w": 38
+   },
+   {
+    "a": "Ezinma",
+    "b": "Okonkwo",
+    "w": 33
+   },
+   {
+    "a": "Obierika",
+    "b": "Okonkwo",
+    "w": 30
+   },
+   {
+    "a": "Ekwefi",
+    "b": "Okonkwo",
+    "w": 29
+   },
+   {
+    "a": "Ekwefi",
+    "b": "Ezinma",
+    "w": 28
+   },
+   {
+    "a": "Ikemefuna",
+    "b": "Okonkwo",
+    "w": 21
+   },
+   {
+    "a": "Ikemefuna",
+    "b": "Nwoye",
+    "w": 19
+   },
+   {
+    "a": "Nwoye",
+    "b": "Umuofia",
+    "w": 15
+   },
+   {
+    "a": "Ezinma",
+    "b": "Nwoye",
+    "w": 15
+   },
+   {
+    "a": "Ikemefuna",
+    "b": "Umuofia",
+    "w": 13
+   },
+   {
+    "a": "Ekwefi",
+    "b": "Nwoye",
+    "w": 12
+   },
+   {
+    "a": "Obierika",
+    "b": "Umuofia",
+    "w": 12
+   },
+   {
+    "a": "Okonkwo",
+    "b": "Uchendu",
+    "w": 12
+   },
+   {
+    "a": "Mbanta",
+    "b": "Okonkwo",
+    "w": 11
+   },
+   {
+    "a": "Chielo",
+    "b": "Ekwefi",
+    "w": 10
+   },
+   {
+    "a": "Chielo",
+    "b": "Ezinma",
+    "w": 9
+   },
+   {
+    "a": "Mbanta",
+    "b": "Umuofia",
+    "w": 9
+   },
+   {
+    "a": "Nwoye",
+    "b": "Obierika",
+    "w": 8
+   },
+   {
+    "a": "Chielo",
+    "b": "Okonkwo",
+    "w": 7
+   },
+   {
+    "a": "Okonkwo",
+    "b": "Unoka",
+    "w": 6
+   },
+   {
+    "a": "Ezinma",
+    "b": "Obierika",
+    "w": 6
+   },
+   {
+    "a": "Commissioner",
+    "b": "Umuofia",
+    "w": 6
+   },
+   {
+    "a": "Ezinma",
+    "b": "Ikemefuna",
+    "w": 5
+   },
+   {
+    "a": "Obierika",
+    "b": "Uchendu",
+    "w": 5
+   },
+   {
+    "a": "Ekwefi",
+    "b": "Ikemefuna",
+    "w": 4
+   },
+   {
+    "a": "Ekwefi",
+    "b": "Obierika",
+    "w": 4
+   },
+   {
+    "a": "Mbanta",
+    "b": "Obierika",
+    "w": 4
+   },
+   {
+    "a": "Uchendu",
+    "b": "Umuofia",
+    "w": 4
+   },
+   {
+    "a": "Mbanta",
+    "b": "Nwoye",
+    "w": 4
+   },
+   {
+    "a": "Ezinma",
+    "b": "Umuofia",
+    "w": 4
+   },
+   {
+    "a": "Commissioner",
+    "b": "Okonkwo",
+    "w": 4
+   },
+   {
+    "a": "Chielo",
+    "b": "Nwoye",
+    "w": 3
+   },
+   {
+    "a": "Mbanta",
+    "b": "Uchendu",
+    "w": 3
+   },
+   {
+    "a": "Commissioner",
+    "b": "Obierika",
+    "w": 3
+   }
+  ],
+  "slices": 10,
+  "method": "The most-named proper nouns in HathiTrust's per-page word counts (can include places). Two are linked when named on the same page 3+ times. Columns are tenths of the book."
+ }
+}

@@ -1,0 +1,871 @@
+{
+ "slug": "an-american-tragedy",
+ "source": {
+  "name": "HathiTrust",
+  "id": "mdp.39015031232666",
+  "title": "An American tragedy /",
+  "url": "https://babel.hathitrust.org/cgi/pt?id=mdp.39015031232666",
+  "edition": "1926"
+ },
+ "method": "word-counts",
+ "auto": true,
+ "role": "page",
+ "label": null,
+ "words": 362251,
+ "sentences": 20168,
+ "pages": 841,
+ "hours_silent": 24.2,
+ "hours_aloud": 40.3,
+ "difficulty": {
+  "fk_grade": 7.3,
+  "words_per_sentence": 18.0,
+  "median_sentence": null,
+  "long_sentence_share": null,
+  "syllables_per_word": 1.35
+ },
+ "dialogue_share": null,
+ "generated": "2026-12-10",
+ "vocabulary": {
+  "unique_words": 13936,
+  "ttr_1000": 0.389,
+  "rare_share": 0.0262,
+  "distinctive": [
+   {
+    "w": "gayety",
+    "n": 16
+   },
+   {
+    "w": "gayly",
+    "n": 16
+   },
+   {
+    "w": "distrait",
+    "n": 10
+   },
+   {
+    "w": "unescapable",
+    "n": 8
+   },
+   {
+    "w": "genially",
+    "n": 17
+   },
+   {
+    "w": "dubiously",
+    "n": 26
+   },
+   {
+    "w": "gloomily",
+    "n": 12
+   },
+   {
+    "w": "haberdasher",
+    "n": 13
+   },
+   {
+    "w": "heem",
+    "n": 9
+   },
+   {
+    "w": "druggist",
+    "n": 19
+   },
+   {
+    "w": "overawed",
+    "n": 12
+   },
+   {
+    "w": "effrontery",
+    "n": 9
+   },
+   {
+    "w": "exclaimed",
+    "n": 112
+   },
+   {
+    "w": "lorn",
+    "n": 8
+   },
+   {
+    "w": "indifferently",
+    "n": 11
+   },
+   {
+    "w": "briskly",
+    "n": 28
+   },
+   {
+    "w": "dere",
+    "n": 21
+   },
+   {
+    "w": "gazed",
+    "n": 45
+   },
+   {
+    "w": "chanced",
+    "n": 18
+   },
+   {
+    "w": "forthwith",
+    "n": 29
+   },
+   {
+    "w": "genial",
+    "n": 34
+   },
+   {
+    "w": "shrewdly",
+    "n": 13
+   },
+   {
+    "w": "anyhow",
+    "n": 173
+   },
+   {
+    "w": "inimical",
+    "n": 8
+   }
+  ],
+  "words_to_know": [
+   {
+    "w": "exclaimed",
+    "n": 112
+   },
+   {
+    "w": "nervously",
+    "n": 70
+   },
+   {
+    "w": "supposing",
+    "n": 46
+   },
+   {
+    "w": "gazed",
+    "n": 45
+   },
+   {
+    "w": "tripod",
+    "n": 37
+   },
+   {
+    "w": "genial",
+    "n": 34
+   },
+   {
+    "w": "brisk",
+    "n": 31
+   },
+   {
+    "w": "puzzled",
+    "n": 29
+   },
+   {
+    "w": "forthwith",
+    "n": 29
+   },
+   {
+    "w": "inquired",
+    "n": 28
+   },
+   {
+    "w": "hurried",
+    "n": 28
+   },
+   {
+    "w": "briskly",
+    "n": 28
+   },
+   {
+    "w": "dubiously",
+    "n": 26
+   },
+   {
+    "w": "curiously",
+    "n": 26
+   },
+   {
+    "w": "shrewd",
+    "n": 24
+   },
+   {
+    "w": "exclaiming",
+    "n": 24
+   },
+   {
+    "w": "collars",
+    "n": 23
+   },
+   {
+    "w": "predicament",
+    "n": 22
+   },
+   {
+    "w": "hesitated",
+    "n": 22
+   },
+   {
+    "w": "solemnly",
+    "n": 21
+   },
+   {
+    "w": "evasive",
+    "n": 21
+   },
+   {
+    "w": "weakly",
+    "n": 19
+   },
+   {
+    "w": "unquestionably",
+    "n": 19
+   },
+   {
+    "w": "lilies",
+    "n": 19
+   },
+   {
+    "w": "hitherto",
+    "n": 19
+   },
+   {
+    "w": "druggist",
+    "n": 19
+   },
+   {
+    "w": "pausing",
+    "n": 18
+   },
+   {
+    "w": "chanced",
+    "n": 18
+   },
+   {
+    "w": "astonished",
+    "n": 18
+   },
+   {
+    "w": "ventured",
+    "n": 17
+   }
+  ]
+ },
+ "arc": {
+  "points": [
+   1.38,
+   1.365,
+   1.335,
+   1.292,
+   1.255,
+   1.194,
+   1.097,
+   0.988,
+   0.886,
+   0.767,
+   0.664,
+   0.583,
+   0.561,
+   0.543,
+   0.548,
+   0.597,
+   0.692,
+   0.815,
+   0.977,
+   1.096,
+   1.235,
+   1.329,
+   1.417,
+   1.507,
+   1.56,
+   1.57,
+   1.565,
+   1.508,
+   1.463,
+   1.392,
+   1.32,
+   1.261,
+   1.186,
+   1.132,
+   1.094,
+   1.036,
+   1.032,
+   1.037,
+   1.024,
+   0.969,
+   0.894,
+   0.788,
+   0.642,
+   0.472,
+   0.303,
+   0.107,
+   -0.102,
+   -0.279,
+   -0.394,
+   -0.529,
+   -0.614,
+   -0.657,
+   -0.684,
+   -0.697,
+   -0.716,
+   -0.707,
+   -0.726,
+   -0.778,
+   -0.77,
+   -0.78,
+   -0.79,
+   -0.806,
+   -0.842,
+   -0.875,
+   -0.924,
+   -0.964,
+   -0.977,
+   -1.008,
+   -1.036,
+   -1.076,
+   -1.08,
+   -1.041,
+   -1.0,
+   -0.948,
+   -0.909,
+   -0.862,
+   -0.827,
+   -0.78,
+   -0.728,
+   -0.718,
+   -0.735,
+   -0.748,
+   -0.765,
+   -0.745,
+   -0.765,
+   -0.827,
+   -0.922,
+   -1.012,
+   -1.079,
+   -1.156,
+   -1.22,
+   -1.256,
+   -1.312,
+   -1.348,
+   -1.306,
+   -1.212,
+   -1.182,
+   -1.151,
+   -1.089,
+   -1.024
+  ],
+  "chapter_marks": [],
+  "method": "VADER word sentiment on each page's word counts (no text), 100 equal slices, smoothed, z-scored"
+ },
+ "cast": {
+  "nodes": [
+   {
+    "id": "Clyde",
+    "mentions": 2302,
+    "first_chapter": 1,
+    "by_chapter": [
+     238,
+     200,
+     347,
+     238,
+     180,
+     153,
+     144,
+     286,
+     273,
+     243
+    ]
+   },
+   {
+    "id": "Roberta",
+    "mentions": 817,
+    "first_chapter": 3,
+    "by_chapter": [
+     0,
+     0,
+     15,
+     177,
+     136,
+     140,
+     105,
+     84,
+     115,
+     45
+    ]
+   },
+   {
+    "id": "Griffiths",
+    "mentions": 558,
+    "first_chapter": 1,
+    "by_chapter": [
+     24,
+     37,
+     164,
+     66,
+     43,
+     14,
+     49,
+     68,
+     36,
+     57
+    ]
+   },
+   {
+    "id": "Sondra",
+    "mentions": 430,
+    "first_chapter": 2,
+    "by_chapter": [
+     0,
+     9,
+     13,
+     70,
+     71,
+     117,
+     80,
+     39,
+     9,
+     22
+    ]
+   },
+   {
+    "id": "Mason",
+    "mentions": 382,
+    "first_chapter": 7,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     90,
+     135,
+     134,
+     23
+    ]
+   },
+   {
+    "id": "Lycurgus",
+    "mentions": 296,
+    "first_chapter": 1,
+    "by_chapter": [
+     3,
+     13,
+     50,
+     32,
+     29,
+     34,
+     28,
+     51,
+     42,
+     14
+    ]
+   },
+   {
+    "id": "Jephson",
+    "mentions": 238,
+    "first_chapter": 8,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     102,
+     85,
+     51
+    ]
+   },
+   {
+    "id": "Belknap",
+    "mentions": 218,
+    "first_chapter": 8,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     116,
+     64,
+     38
+    ]
+   },
+   {
+    "id": "Gilbert",
+    "mentions": 215,
+    "first_chapter": 2,
+    "by_chapter": [
+     0,
+     19,
+     105,
+     47,
+     18,
+     5,
+     0,
+     16,
+     0,
+     5
+    ]
+   },
+   {
+    "id": "Alden",
+    "mentions": 175,
+    "first_chapter": 3,
+    "by_chapter": [
+     0,
+     0,
+     7,
+     5,
+     3,
+     5,
+     51,
+     21,
+     75,
+     8
+    ]
+   },
+   {
+    "id": "Bittern",
+    "mentions": 136,
+    "first_chapter": 6,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     27,
+     45,
+     24,
+     37,
+     3
+    ]
+   },
+   {
+    "id": "Hortense",
+    "mentions": 134,
+    "first_chapter": 1,
+    "by_chapter": [
+     24,
+     86,
+     4,
+     16,
+     3,
+     0,
+     0,
+     0,
+     0,
+     1
+    ]
+   }
+  ],
+  "edges": [
+   {
+    "a": "Clyde",
+    "b": "Roberta",
+    "w": 309
+   },
+   {
+    "a": "Clyde",
+    "b": "Griffiths",
+    "w": 260
+   },
+   {
+    "a": "Clyde",
+    "b": "Lycurgus",
+    "w": 176
+   },
+   {
+    "a": "Clyde",
+    "b": "Sondra",
+    "w": 165
+   },
+   {
+    "a": "Clyde",
+    "b": "Mason",
+    "w": 139
+   },
+   {
+    "a": "Roberta",
+    "b": "Sondra",
+    "w": 126
+   },
+   {
+    "a": "Lycurgus",
+    "b": "Roberta",
+    "w": 117
+   },
+   {
+    "a": "Griffiths",
+    "b": "Roberta",
+    "w": 111
+   },
+   {
+    "a": "Griffiths",
+    "b": "Lycurgus",
+    "w": 107
+   },
+   {
+    "a": "Clyde",
+    "b": "Jephson",
+    "w": 107
+   },
+   {
+    "a": "Belknap",
+    "b": "Clyde",
+    "w": 97
+   },
+   {
+    "a": "Mason",
+    "b": "Roberta",
+    "w": 92
+   },
+   {
+    "a": "Clyde",
+    "b": "Gilbert",
+    "w": 88
+   },
+   {
+    "a": "Alden",
+    "b": "Clyde",
+    "w": 88
+   },
+   {
+    "a": "Belknap",
+    "b": "Jephson",
+    "w": 87
+   },
+   {
+    "a": "Alden",
+    "b": "Roberta",
+    "w": 84
+   },
+   {
+    "a": "Griffiths",
+    "b": "Sondra",
+    "w": 81
+   },
+   {
+    "a": "Gilbert",
+    "b": "Griffiths",
+    "w": 80
+   },
+   {
+    "a": "Jephson",
+    "b": "Mason",
+    "w": 73
+   },
+   {
+    "a": "Bittern",
+    "b": "Clyde",
+    "w": 69
+   },
+   {
+    "a": "Belknap",
+    "b": "Mason",
+    "w": 67
+   },
+   {
+    "a": "Lycurgus",
+    "b": "Sondra",
+    "w": 64
+   },
+   {
+    "a": "Griffiths",
+    "b": "Mason",
+    "w": 64
+   },
+   {
+    "a": "Bittern",
+    "b": "Roberta",
+    "w": 63
+   },
+   {
+    "a": "Clyde",
+    "b": "Hortense",
+    "w": 61
+   },
+   {
+    "a": "Jephson",
+    "b": "Roberta",
+    "w": 59
+   },
+   {
+    "a": "Belknap",
+    "b": "Roberta",
+    "w": 58
+   },
+   {
+    "a": "Alden",
+    "b": "Mason",
+    "w": 54
+   },
+   {
+    "a": "Lycurgus",
+    "b": "Mason",
+    "w": 51
+   },
+   {
+    "a": "Alden",
+    "b": "Griffiths",
+    "w": 48
+   },
+   {
+    "a": "Bittern",
+    "b": "Mason",
+    "w": 46
+   },
+   {
+    "a": "Gilbert",
+    "b": "Lycurgus",
+    "w": 45
+   },
+   {
+    "a": "Mason",
+    "b": "Sondra",
+    "w": 42
+   },
+   {
+    "a": "Belknap",
+    "b": "Griffiths",
+    "w": 42
+   },
+   {
+    "a": "Gilbert",
+    "b": "Sondra",
+    "w": 40
+   },
+   {
+    "a": "Griffiths",
+    "b": "Jephson",
+    "w": 40
+   },
+   {
+    "a": "Alden",
+    "b": "Lycurgus",
+    "w": 37
+   },
+   {
+    "a": "Alden",
+    "b": "Jephson",
+    "w": 36
+   },
+   {
+    "a": "Bittern",
+    "b": "Griffiths",
+    "w": 33
+   },
+   {
+    "a": "Alden",
+    "b": "Belknap",
+    "w": 32
+   },
+   {
+    "a": "Alden",
+    "b": "Bittern",
+    "w": 30
+   },
+   {
+    "a": "Belknap",
+    "b": "Lycurgus",
+    "w": 28
+   },
+   {
+    "a": "Gilbert",
+    "b": "Roberta",
+    "w": 27
+   },
+   {
+    "a": "Bittern",
+    "b": "Sondra",
+    "w": 27
+   },
+   {
+    "a": "Jephson",
+    "b": "Lycurgus",
+    "w": 27
+   },
+   {
+    "a": "Bittern",
+    "b": "Lycurgus",
+    "w": 26
+   },
+   {
+    "a": "Belknap",
+    "b": "Bittern",
+    "w": 20
+   },
+   {
+    "a": "Bittern",
+    "b": "Jephson",
+    "w": 19
+   },
+   {
+    "a": "Alden",
+    "b": "Sondra",
+    "w": 15
+   },
+   {
+    "a": "Jephson",
+    "b": "Sondra",
+    "w": 15
+   },
+   {
+    "a": "Belknap",
+    "b": "Sondra",
+    "w": 14
+   },
+   {
+    "a": "Hortense",
+    "b": "Roberta",
+    "w": 13
+   },
+   {
+    "a": "Griffiths",
+    "b": "Hortense",
+    "w": 12
+   },
+   {
+    "a": "Hortense",
+    "b": "Sondra",
+    "w": 6
+   },
+   {
+    "a": "Gilbert",
+    "b": "Mason",
+    "w": 5
+   },
+   {
+    "a": "Gilbert",
+    "b": "Jephson",
+    "w": 5
+   },
+   {
+    "a": "Belknap",
+    "b": "Gilbert",
+    "w": 5
+   },
+   {
+    "a": "Hortense",
+    "b": "Lycurgus",
+    "w": 4
+   },
+   {
+    "a": "Gilbert",
+    "b": "Hortense",
+    "w": 4
+   },
+   {
+    "a": "Alden",
+    "b": "Gilbert",
+    "w": 3
+   }
+  ],
+  "slices": 10,
+  "method": "The most-named proper nouns in HathiTrust's per-page word counts (can include places). Two are linked when named on the same page 3+ times. Columns are tenths of the book."
+ }
+}

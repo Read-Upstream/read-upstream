@@ -1,0 +1,646 @@
+{
+ "slug": "the-decameron",
+ "source": {
+  "name": "HathiTrust",
+  "id": "mdp.39015002333014",
+  "title": "The Decameron /",
+  "url": "https://babel.hathitrust.org/cgi/pt?id=mdp.39015002333014",
+  "edition": "1948"
+ },
+ "method": "word-counts",
+ "auto": true,
+ "role": "page",
+ "label": null,
+ "words": 307363,
+ "sentences": 7635,
+ "pages": 845,
+ "hours_silent": 20.5,
+ "hours_aloud": 34.2,
+ "difficulty": {
+  "fk_grade": 16.2,
+  "words_per_sentence": 40.3,
+  "median_sentence": null,
+  "long_sentence_share": null,
+  "syllables_per_word": 1.37
+ },
+ "dialogue_share": null,
+ "generated": "2026-12-10",
+ "vocabulary": {
+  "unique_words": 13404,
+  "ttr_1000": 0.412,
+  "rare_share": 0.0619,
+  "distinctive": [
+   {
+    "w": "whenas",
+    "n": 266
+   },
+   {
+    "w": "betook",
+    "n": 155
+   },
+   {
+    "w": "bethought",
+    "n": 92
+   },
+   {
+    "w": "aforetime",
+    "n": 55
+   },
+   {
+    "w": "pleaseth",
+    "n": 63
+   },
+   {
+    "w": "kinsfolk",
+    "n": 79
+   },
+   {
+    "w": "nowise",
+    "n": 42
+   },
+   {
+    "w": "lovesome",
+    "n": 33
+   },
+   {
+    "w": "privily",
+    "n": 46
+   },
+   {
+    "w": "amain",
+    "n": 43
+   },
+   {
+    "w": "otherwhere",
+    "n": 18
+   },
+   {
+    "w": "belike",
+    "n": 88
+   },
+   {
+    "w": "mayst",
+    "n": 65
+   },
+   {
+    "w": "whereat",
+    "n": 57
+   },
+   {
+    "w": "seignory",
+    "n": 16
+   },
+   {
+    "w": "betake",
+    "n": 35
+   },
+   {
+    "w": "discoursed",
+    "n": 32
+   },
+   {
+    "w": "sendeth",
+    "n": 18
+   },
+   {
+    "w": "whereto",
+    "n": 80
+   },
+   {
+    "w": "besought",
+    "n": 54
+   },
+   {
+    "w": "seemeth",
+    "n": 28
+   },
+   {
+    "w": "appeareth",
+    "n": 18
+   },
+   {
+    "w": "thinkest",
+    "n": 22
+   },
+   {
+    "w": "leaveth",
+    "n": 11
+   }
+  ],
+  "words_to_know": [
+   {
+    "w": "wherefore",
+    "n": 583
+   },
+   {
+    "w": "whereupon",
+    "n": 334
+   },
+   {
+    "w": "thither",
+    "n": 241
+   },
+   {
+    "w": "aught",
+    "n": 217
+   },
+   {
+    "w": "whereof",
+    "n": 183
+   },
+   {
+    "w": "abode",
+    "n": 170
+   },
+   {
+    "w": "goodly",
+    "n": 135
+   },
+   {
+    "w": "chanced",
+    "n": 119
+   },
+   {
+    "w": "hither",
+    "n": 115
+   },
+   {
+    "w": "damsel",
+    "n": 103
+   },
+   {
+    "w": "nought",
+    "n": 94
+   },
+   {
+    "w": "thyself",
+    "n": 93
+   },
+   {
+    "w": "enamoured",
+    "n": 92
+   },
+   {
+    "w": "friar",
+    "n": 85
+   },
+   {
+    "w": "thence",
+    "n": 83
+   },
+   {
+    "w": "yonder",
+    "n": 79
+   },
+   {
+    "w": "whither",
+    "n": 74
+   },
+   {
+    "w": "befell",
+    "n": 74
+   },
+   {
+    "w": "whoso",
+    "n": 69
+   },
+   {
+    "w": "whiles",
+    "n": 68
+   },
+   {
+    "w": "wouldst",
+    "n": 67
+   },
+   {
+    "w": "whence",
+    "n": 67
+   },
+   {
+    "w": "therefor",
+    "n": 67
+   },
+   {
+    "w": "sundry",
+    "n": 67
+   },
+   {
+    "w": "grievous",
+    "n": 64
+   },
+   {
+    "w": "marvelled",
+    "n": 63
+   },
+   {
+    "w": "incontinent",
+    "n": 61
+   },
+   {
+    "w": "aforesaid",
+    "n": 60
+   },
+   {
+    "w": "thereto",
+    "n": 59
+   },
+   {
+    "w": "fashions",
+    "n": 59
+   }
+  ]
+ },
+ "arc": {
+  "points": [
+   -2.343,
+   -2.161,
+   -1.921,
+   -1.656,
+   -1.347,
+   -0.919,
+   -0.436,
+   -0.075,
+   0.189,
+   0.4,
+   0.57,
+   0.577,
+   0.525,
+   0.326,
+   0.11,
+   -0.213,
+   -0.316,
+   -0.305,
+   -0.346,
+   -0.369,
+   -0.345,
+   -0.274,
+   -0.105,
+   0.061,
+   0.237,
+   0.294,
+   0.234,
+   0.264,
+   0.244,
+   0.293,
+   0.223,
+   0.04,
+   -0.075,
+   -0.119,
+   -0.229,
+   -0.311,
+   -0.492,
+   -0.619,
+   -0.843,
+   -1.006,
+   -1.118,
+   -1.259,
+   -1.424,
+   -1.434,
+   -1.395,
+   -1.339,
+   -1.226,
+   -1.053,
+   -0.893,
+   -0.696,
+   -0.476,
+   -0.28,
+   -0.173,
+   -0.097,
+   0.09,
+   0.143,
+   0.188,
+   0.276,
+   0.261,
+   0.204,
+   0.108,
+   -0.026,
+   -0.108,
+   -0.308,
+   -0.415,
+   -0.461,
+   -0.548,
+   -0.552,
+   -0.667,
+   -0.667,
+   -0.596,
+   -0.626,
+   -0.528,
+   -0.426,
+   -0.387,
+   -0.434,
+   -0.428,
+   -0.181,
+   -0.043,
+   0.092,
+   0.319,
+   0.4,
+   0.462,
+   0.613,
+   0.959,
+   1.257,
+   1.399,
+   1.624,
+   1.749,
+   1.877,
+   2.084,
+   2.248,
+   2.279,
+   2.19,
+   2.042,
+   2.03,
+   1.964,
+   1.964,
+   1.899,
+   1.781
+  ],
+  "chapter_marks": [],
+  "method": "VADER word sentiment on each page's word counts (no text), 100 equal slices, smoothed, z-scored"
+ },
+ "cast": {
+  "nodes": [
+   {
+    "id": "Messer",
+    "mentions": 303,
+    "first_chapter": 1,
+    "by_chapter": [
+     32,
+     14,
+     19,
+     2,
+     5,
+     69,
+     17,
+     4,
+     32,
+     109
+    ]
+   },
+   {
+    "id": "Calandrino",
+    "mentions": 153,
+    "first_chapter": 1,
+    "by_chapter": [
+     5,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     81,
+     67,
+     0
+    ]
+   },
+   {
+    "id": "Bruno",
+    "mentions": 112,
+    "first_chapter": 1,
+    "by_chapter": [
+     5,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     71,
+     36,
+     0
+    ]
+   },
+   {
+    "id": "Florence",
+    "mentions": 86,
+    "first_chapter": 1,
+    "by_chapter": [
+     8,
+     9,
+     0,
+     12,
+     2,
+     15,
+     9,
+     17,
+     11,
+     3
+    ]
+   },
+   {
+    "id": "Pietro",
+    "mentions": 85,
+    "first_chapter": 1,
+    "by_chapter": [
+     7,
+     3,
+     0,
+     0,
+     13,
+     43,
+     0,
+     0,
+     17,
+     2
+    ]
+   },
+   {
+    "id": "Torello",
+    "mentions": 76,
+    "first_chapter": 1,
+    "by_chapter": [
+     2,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     74
+    ]
+   },
+   {
+    "id": "Fra",
+    "mentions": 75,
+    "first_chapter": 1,
+    "by_chapter": [
+     4,
+     0,
+     24,
+     4,
+     13,
+     7,
+     23,
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "id": "Ricciardo",
+    "mentions": 72,
+    "first_chapter": 1,
+    "by_chapter": [
+     6,
+     0,
+     18,
+     26,
+     1,
+     21,
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "id": "Gisippus",
+    "mentions": 69,
+    "first_chapter": 1,
+    "by_chapter": [
+     3,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     66
+    ]
+   },
+   {
+    "id": "Buffalmacco",
+    "mentions": 68,
+    "first_chapter": 1,
+    "by_chapter": [
+     5,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     50,
+     13,
+     0
+    ]
+   },
+   {
+    "id": "Tedaldo",
+    "mentions": 61,
+    "first_chapter": 1,
+    "by_chapter": [
+     1,
+     3,
+     0,
+     57,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "id": "Boccaccio",
+    "mentions": 55,
+    "first_chapter": 1,
+    "by_chapter": [
+     17,
+     3,
+     6,
+     10,
+     4,
+     4,
+     2,
+     5,
+     4,
+     0
+    ]
+   }
+  ],
+  "edges": [
+   {
+    "a": "Bruno",
+    "b": "Buffalmacco",
+    "w": 32
+   },
+   {
+    "a": "Bruno",
+    "b": "Calandrino",
+    "w": 29
+   },
+   {
+    "a": "Buffalmacco",
+    "b": "Calandrino",
+    "w": 25
+   },
+   {
+    "a": "Messer",
+    "b": "Torello",
+    "w": 21
+   },
+   {
+    "a": "Messer",
+    "b": "Ricciardo",
+    "w": 15
+   },
+   {
+    "a": "Calandrino",
+    "b": "Florence",
+    "w": 13
+   },
+   {
+    "a": "Bruno",
+    "b": "Florence",
+    "w": 13
+   },
+   {
+    "a": "Florence",
+    "b": "Messer",
+    "w": 11
+   },
+   {
+    "a": "Buffalmacco",
+    "b": "Florence",
+    "w": 11
+   },
+   {
+    "a": "Messer",
+    "b": "Pietro",
+    "w": 9
+   },
+   {
+    "a": "Boccaccio",
+    "b": "Messer",
+    "w": 4
+   },
+   {
+    "a": "Fra",
+    "b": "Messer",
+    "w": 3
+   },
+   {
+    "a": "Florence",
+    "b": "Fra",
+    "w": 3
+   },
+   {
+    "a": "Florence",
+    "b": "Tedaldo",
+    "w": 3
+   },
+   {
+    "a": "Boccaccio",
+    "b": "Fra",
+    "w": 3
+   }
+  ],
+  "slices": 10,
+  "method": "The most-named proper nouns in HathiTrust's per-page word counts (can include places). Two are linked when named on the same page 3+ times. Columns are tenths of the book."
+ }
+}

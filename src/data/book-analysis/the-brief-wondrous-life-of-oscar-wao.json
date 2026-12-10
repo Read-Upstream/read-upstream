@@ -1,0 +1,841 @@
+{
+ "slug": "the-brief-wondrous-life-of-oscar-wao",
+ "source": {
+  "name": "HathiTrust",
+  "id": "mdp.39015098367561",
+  "title": "The brief wondrous life of Oscar Wao /",
+  "url": "https://babel.hathitrust.org/cgi/pt?id=mdp.39015098367561",
+  "edition": "2007"
+ },
+ "method": "word-counts",
+ "auto": true,
+ "role": "page",
+ "label": null,
+ "words": 94693,
+ "sentences": 6246,
+ "pages": 346,
+ "hours_silent": 6.3,
+ "hours_aloud": 10.5,
+ "difficulty": {
+  "fk_grade": 6.5,
+  "words_per_sentence": 15.2,
+  "median_sentence": null,
+  "long_sentence_share": null,
+  "syllables_per_word": 1.37
+ },
+ "dialogue_share": null,
+ "generated": "2026-12-10",
+ "vocabulary": {
+  "unique_words": 10474,
+  "ttr_1000": 0.45,
+  "rare_share": 0.0448,
+  "distinctive": [
+   {
+    "w": "muchacha",
+    "n": 16
+   },
+   {
+    "w": "guapa",
+    "n": 8
+   },
+   {
+    "w": "negrita",
+    "n": 8
+   },
+   {
+    "w": "hija",
+    "n": 26
+   },
+   {
+    "w": "abuela",
+    "n": 40
+   },
+   {
+    "w": "abuelo",
+    "n": 8
+   },
+   {
+    "w": "culo",
+    "n": 10
+   },
+   {
+    "w": "hijo",
+    "n": 15
+   },
+   {
+    "w": "puta",
+    "n": 18
+   },
+   {
+    "w": "capitan",
+    "n": 21
+   },
+   {
+    "w": "shrieked",
+    "n": 8
+   },
+   {
+    "w": "mongoose",
+    "n": 16
+   },
+   {
+    "w": "niggers",
+    "n": 21
+   },
+   {
+    "w": "madre",
+    "n": 15
+   },
+   {
+    "w": "homeboy",
+    "n": 9
+   },
+   {
+    "w": "campo",
+    "n": 9
+   },
+   {
+    "w": "snorted",
+    "n": 8
+   },
+   {
+    "w": "nigger",
+    "n": 23
+   },
+   {
+    "w": "sighed",
+    "n": 11
+   },
+   {
+    "w": "amor",
+    "n": 11
+   },
+   {
+    "w": "pueblo",
+    "n": 12
+   },
+   {
+    "w": "dork",
+    "n": 8
+   },
+   {
+    "w": "machete",
+    "n": 8
+   },
+   {
+    "w": "whispered",
+    "n": 15
+   }
+  ],
+  "words_to_know": [
+   {
+    "w": "abuela",
+    "n": 40
+   },
+   {
+    "w": "niggers",
+    "n": 21
+   },
+   {
+    "w": "capitan",
+    "n": 21
+   },
+   {
+    "w": "mongoose",
+    "n": 16
+   },
+   {
+    "w": "madre",
+    "n": 15
+   },
+   {
+    "w": "pueblo",
+    "n": 12
+   },
+   {
+    "w": "sighed",
+    "n": 11
+   },
+   {
+    "w": "homeboy",
+    "n": 9
+   },
+   {
+    "w": "campo",
+    "n": 9
+   },
+   {
+    "w": "snorted",
+    "n": 8
+   },
+   {
+    "w": "shrieked",
+    "n": 8
+   },
+   {
+    "w": "machete",
+    "n": 8
+   },
+   {
+    "w": "joked",
+    "n": 8
+   },
+   {
+    "w": "senora",
+    "n": 7
+   },
+   {
+    "w": "hombre",
+    "n": 7
+   },
+   {
+    "w": "gordo",
+    "n": 7
+   },
+   {
+    "w": "boardwalk",
+    "n": 7
+   },
+   {
+    "w": "shitless",
+    "n": 6
+   },
+   {
+    "w": "parque",
+    "n": 6
+   },
+   {
+    "w": "motherfucking",
+    "n": 6
+   },
+   {
+    "w": "fifties",
+    "n": 6
+   },
+   {
+    "w": "eighties",
+    "n": 6
+   },
+   {
+    "w": "stalks",
+    "n": 5
+   },
+   {
+    "w": "mucho",
+    "n": 5
+   },
+   {
+    "w": "morena",
+    "n": 5
+   },
+   {
+    "w": "glanced",
+    "n": 5
+   },
+   {
+    "w": "dictators",
+    "n": 5
+   },
+   {
+    "w": "diablo",
+    "n": 5
+   },
+   {
+    "w": "barrio",
+    "n": 5
+   },
+   {
+    "w": "askance",
+    "n": 5
+   }
+  ]
+ },
+ "arc": {
+  "points": [
+   -0.308,
+   -0.266,
+   -0.179,
+   -0.161,
+   -0.166,
+   -0.115,
+   -0.057,
+   -0.008,
+   0.069,
+   0.217,
+   0.28,
+   0.256,
+   0.211,
+   0.174,
+   0.139,
+   0.132,
+   0.125,
+   0.176,
+   0.097,
+   0.136,
+   0.211,
+   0.445,
+   0.705,
+   0.842,
+   0.816,
+   0.779,
+   0.718,
+   0.729,
+   0.645,
+   0.575,
+   0.397,
+   0.235,
+   0.246,
+   0.423,
+   0.625,
+   0.802,
+   0.996,
+   1.184,
+   1.359,
+   1.509,
+   1.572,
+   1.481,
+   1.359,
+   1.163,
+   0.902,
+   0.575,
+   0.228,
+   -0.127,
+   -0.471,
+   -0.734,
+   -0.905,
+   -1.106,
+   -1.264,
+   -1.306,
+   -1.26,
+   -1.125,
+   -0.896,
+   -0.566,
+   -0.268,
+   0.021,
+   0.29,
+   0.556,
+   0.733,
+   0.836,
+   0.901,
+   0.795,
+   0.576,
+   0.315,
+   -0.054,
+   -0.416,
+   -0.826,
+   -1.21,
+   -1.582,
+   -1.973,
+   -2.239,
+   -2.486,
+   -2.65,
+   -2.662,
+   -2.58,
+   -2.314,
+   -1.953,
+   -1.564,
+   -1.16,
+   -0.81,
+   -0.43,
+   -0.111,
+   0.173,
+   0.389,
+   0.432,
+   0.338,
+   0.292,
+   0.298,
+   0.4,
+   0.516,
+   0.735,
+   0.958,
+   1.014,
+   1.147,
+   1.405,
+   1.656
+  ],
+  "chapter_marks": [],
+  "method": "VADER word sentiment on each page's word counts (no text), 100 equal slices, smoothed, z-scored"
+ },
+ "cast": {
+  "nodes": [
+   {
+    "id": "Oscar",
+    "mentions": 330,
+    "first_chapter": 1,
+    "by_chapter": [
+     58,
+     44,
+     8,
+     1,
+     0,
+     56,
+     17,
+     7,
+     65,
+     74
+    ]
+   },
+   {
+    "id": "Beli",
+    "mentions": 211,
+    "first_chapter": 3,
+    "by_chapter": [
+     0,
+     0,
+     66,
+     66,
+     50,
+     6,
+     0,
+     10,
+     11,
+     2
+    ]
+   },
+   {
+    "id": "Inca",
+    "mentions": 196,
+    "first_chapter": 1,
+    "by_chapter": [
+     6,
+     1,
+     42,
+     31,
+     39,
+     18,
+     4,
+     21,
+     21,
+     13
+    ]
+   },
+   {
+    "id": "Abelard",
+    "mentions": 149,
+    "first_chapter": 5,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     0,
+     1,
+     0,
+     67,
+     81,
+     0,
+     0
+    ]
+   },
+   {
+    "id": "Trujillo",
+    "mentions": 130,
+    "first_chapter": 1,
+    "by_chapter": [
+     16,
+     0,
+     9,
+     24,
+     14,
+     1,
+     33,
+     32,
+     1,
+     0
+    ]
+   },
+   {
+    "id": "Lola",
+    "mentions": 104,
+    "first_chapter": 1,
+    "by_chapter": [
+     7,
+     8,
+     6,
+     2,
+     1,
+     20,
+     13,
+     1,
+     16,
+     30
+    ]
+   },
+   {
+    "id": "Dominican",
+    "mentions": 81,
+    "first_chapter": 1,
+    "by_chapter": [
+     25,
+     7,
+     7,
+     10,
+     3,
+     6,
+     12,
+     3,
+     6,
+     2
+    ]
+   },
+   {
+    "id": "Domingo",
+    "mentions": 65,
+    "first_chapter": 1,
+    "by_chapter": [
+     12,
+     2,
+     4,
+     6,
+     4,
+     4,
+     9,
+     7,
+     12,
+     5
+    ]
+   },
+   {
+    "id": "Santo",
+    "mentions": 64,
+    "first_chapter": 1,
+    "by_chapter": [
+     12,
+     2,
+     4,
+     6,
+     4,
+     4,
+     8,
+     7,
+     12,
+     5
+    ]
+   },
+   {
+    "id": "Jefe",
+    "mentions": 58,
+    "first_chapter": 1,
+    "by_chapter": [
+     3,
+     0,
+     1,
+     10,
+     11,
+     3,
+     25,
+     5,
+     0,
+     0
+    ]
+   },
+   {
+    "id": "Ana",
+    "mentions": 42,
+    "first_chapter": 2,
+    "by_chapter": [
+     0,
+     39,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     1,
+     2
+    ]
+   },
+   {
+    "id": "Cabral",
+    "mentions": 34,
+    "first_chapter": 3,
+    "by_chapter": [
+     0,
+     0,
+     9,
+     4,
+     4,
+     3,
+     5,
+     6,
+     3,
+     0
+    ]
+   }
+  ],
+  "edges": [
+   {
+    "a": "Domingo",
+    "b": "Santo",
+    "w": 51
+   },
+   {
+    "a": "Lola",
+    "b": "Oscar",
+    "w": 49
+   },
+   {
+    "a": "Beli",
+    "b": "Inca",
+    "w": 45
+   },
+   {
+    "a": "Dominican",
+    "b": "Oscar",
+    "w": 28
+   },
+   {
+    "a": "Abelard",
+    "b": "Trujillo",
+    "w": 25
+   },
+   {
+    "a": "Domingo",
+    "b": "Oscar",
+    "w": 24
+   },
+   {
+    "a": "Oscar",
+    "b": "Santo",
+    "w": 24
+   },
+   {
+    "a": "Dominican",
+    "b": "Trujillo",
+    "w": 23
+   },
+   {
+    "a": "Inca",
+    "b": "Oscar",
+    "w": 23
+   },
+   {
+    "a": "Jefe",
+    "b": "Trujillo",
+    "w": 22
+   },
+   {
+    "a": "Beli",
+    "b": "Trujillo",
+    "w": 21
+   },
+   {
+    "a": "Domingo",
+    "b": "Trujillo",
+    "w": 18
+   },
+   {
+    "a": "Santo",
+    "b": "Trujillo",
+    "w": 18
+   },
+   {
+    "a": "Beli",
+    "b": "Cabral",
+    "w": 15
+   },
+   {
+    "a": "Abelard",
+    "b": "Jefe",
+    "w": 15
+   },
+   {
+    "a": "Dominican",
+    "b": "Jefe",
+    "w": 14
+   },
+   {
+    "a": "Inca",
+    "b": "Lola",
+    "w": 14
+   },
+   {
+    "a": "Cabral",
+    "b": "Inca",
+    "w": 14
+   },
+   {
+    "a": "Ana",
+    "b": "Oscar",
+    "w": 13
+   },
+   {
+    "a": "Inca",
+    "b": "Trujillo",
+    "w": 13
+   },
+   {
+    "a": "Cabral",
+    "b": "Trujillo",
+    "w": 13
+   },
+   {
+    "a": "Domingo",
+    "b": "Dominican",
+    "w": 12
+   },
+   {
+    "a": "Dominican",
+    "b": "Santo",
+    "w": 12
+   },
+   {
+    "a": "Domingo",
+    "b": "Inca",
+    "w": 12
+   },
+   {
+    "a": "Inca",
+    "b": "Santo",
+    "w": 12
+   },
+   {
+    "a": "Dominican",
+    "b": "Lola",
+    "w": 11
+   },
+   {
+    "a": "Dominican",
+    "b": "Inca",
+    "w": 11
+   },
+   {
+    "a": "Beli",
+    "b": "Domingo",
+    "w": 11
+   },
+   {
+    "a": "Beli",
+    "b": "Santo",
+    "w": 11
+   },
+   {
+    "a": "Abelard",
+    "b": "Dominican",
+    "w": 11
+   },
+   {
+    "a": "Abelard",
+    "b": "Cabral",
+    "w": 10
+   },
+   {
+    "a": "Oscar",
+    "b": "Trujillo",
+    "w": 9
+   },
+   {
+    "a": "Beli",
+    "b": "Dominican",
+    "w": 9
+   },
+   {
+    "a": "Beli",
+    "b": "Oscar",
+    "w": 9
+   },
+   {
+    "a": "Domingo",
+    "b": "Jefe",
+    "w": 8
+   },
+   {
+    "a": "Jefe",
+    "b": "Santo",
+    "w": 8
+   },
+   {
+    "a": "Beli",
+    "b": "Lola",
+    "w": 8
+   },
+   {
+    "a": "Inca",
+    "b": "Jefe",
+    "w": 8
+   },
+   {
+    "a": "Beli",
+    "b": "Jefe",
+    "w": 7
+   },
+   {
+    "a": "Ana",
+    "b": "Lola",
+    "w": 6
+   },
+   {
+    "a": "Cabral",
+    "b": "Oscar",
+    "w": 6
+   },
+   {
+    "a": "Cabral",
+    "b": "Dominican",
+    "w": 6
+   },
+   {
+    "a": "Cabral",
+    "b": "Domingo",
+    "w": 6
+   },
+   {
+    "a": "Cabral",
+    "b": "Santo",
+    "w": 6
+   },
+   {
+    "a": "Abelard",
+    "b": "Oscar",
+    "w": 6
+   },
+   {
+    "a": "Cabral",
+    "b": "Jefe",
+    "w": 5
+   },
+   {
+    "a": "Abelard",
+    "b": "Domingo",
+    "w": 5
+   },
+   {
+    "a": "Abelard",
+    "b": "Santo",
+    "w": 5
+   },
+   {
+    "a": "Cabral",
+    "b": "Lola",
+    "w": 4
+   },
+   {
+    "a": "Domingo",
+    "b": "Lola",
+    "w": 4
+   },
+   {
+    "a": "Lola",
+    "b": "Santo",
+    "w": 4
+   },
+   {
+    "a": "Abelard",
+    "b": "Inca",
+    "w": 4
+   },
+   {
+    "a": "Jefe",
+    "b": "Oscar",
+    "w": 3
+   },
+   {
+    "a": "Lola",
+    "b": "Trujillo",
+    "w": 3
+   }
+  ],
+  "slices": 10,
+  "method": "The most-named proper nouns in HathiTrust's per-page word counts (can include places). Two are linked when named on the same page 3+ times. Columns are tenths of the book."
+ }
+}

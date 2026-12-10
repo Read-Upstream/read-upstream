@@ -1,0 +1,826 @@
+{
+ "slug": "in-search-of-lost-time",
+ "source": {
+  "name": "HathiTrust",
+  "id": "mdp.39015053182070",
+  "title": "In search of lost time /",
+  "url": "https://babel.hathitrust.org/cgi/pt?id=mdp.39015053182070",
+  "edition": "1992"
+ },
+ "method": "word-counts",
+ "auto": true,
+ "role": "page",
+ "label": null,
+ "words": 237581,
+ "sentences": 7387,
+ "pages": 767,
+ "hours_silent": 15.8,
+ "hours_aloud": 26.4,
+ "difficulty": {
+  "fk_grade": 13.6,
+  "words_per_sentence": 32.2,
+  "median_sentence": null,
+  "long_sentence_share": null,
+  "syllables_per_word": 1.41
+ },
+ "dialogue_share": null,
+ "generated": "2026-12-10",
+ "vocabulary": {
+  "unique_words": 14386,
+  "ttr_1000": 0.433,
+  "rare_share": 0.036,
+  "distinctive": [
+   {
+    "w": "immobility",
+    "n": 14
+   },
+   {
+    "w": "connexion",
+    "n": 17
+   },
+   {
+    "w": "personage",
+    "n": 12
+   },
+   {
+    "w": "footman",
+    "n": 15
+   },
+   {
+    "w": "chrysanthemums",
+    "n": 9
+   },
+   {
+    "w": "gratify",
+    "n": 8
+   },
+   {
+    "w": "sufficed",
+    "n": 11
+   },
+   {
+    "w": "coldness",
+    "n": 15
+   },
+   {
+    "w": "endeavoured",
+    "n": 9
+   },
+   {
+    "w": "doubtless",
+    "n": 34
+   },
+   {
+    "w": "disagreeable",
+    "n": 14
+   },
+   {
+    "w": "esplanade",
+    "n": 15
+   },
+   {
+    "w": "parasol",
+    "n": 10
+   },
+   {
+    "w": "contemptuous",
+    "n": 10
+   },
+   {
+    "w": "hitherto",
+    "n": 30
+   },
+   {
+    "w": "sufferings",
+    "n": 17
+   },
+   {
+    "w": "scarcely",
+    "n": 41
+   },
+   {
+    "w": "indifference",
+    "n": 41
+   },
+   {
+    "w": "uttered",
+    "n": 28
+   },
+   {
+    "w": "astonishment",
+    "n": 13
+   },
+   {
+    "w": "exclaimed",
+    "n": 20
+   },
+   {
+    "w": "motionless",
+    "n": 16
+   },
+   {
+    "w": "longed",
+    "n": 20
+   },
+   {
+    "w": "feverish",
+    "n": 11
+   }
+  ],
+  "words_to_know": [
+   {
+    "w": "doubtless",
+    "n": 34
+   },
+   {
+    "w": "hitherto",
+    "n": 30
+   },
+   {
+    "w": "uttered",
+    "n": 28
+   },
+   {
+    "w": "longed",
+    "n": 20
+   },
+   {
+    "w": "exclaimed",
+    "n": 20
+   },
+   {
+    "w": "astonished",
+    "n": 20
+   },
+   {
+    "w": "aristocracy",
+    "n": 19
+   },
+   {
+    "w": "sensibility",
+    "n": 18
+   },
+   {
+    "w": "sufferings",
+    "n": 17
+   },
+   {
+    "w": "lighted",
+    "n": 17
+   },
+   {
+    "w": "connexion",
+    "n": 17
+   },
+   {
+    "w": "agreeable",
+    "n": 17
+   },
+   {
+    "w": "sonata",
+    "n": 16
+   },
+   {
+    "w": "motionless",
+    "n": 16
+   },
+   {
+    "w": "complexion",
+    "n": 16
+   },
+   {
+    "w": "modesty",
+    "n": 15
+   },
+   {
+    "w": "footman",
+    "n": 15
+   },
+   {
+    "w": "esplanade",
+    "n": 15
+   },
+   {
+    "w": "coldness",
+    "n": 15
+   },
+   {
+    "w": "trifle",
+    "n": 14
+   },
+   {
+    "w": "recapture",
+    "n": 14
+   },
+   {
+    "w": "momentary",
+    "n": 14
+   },
+   {
+    "w": "impossibility",
+    "n": 14
+   },
+   {
+    "w": "immobility",
+    "n": 14
+   },
+   {
+    "w": "disagreeable",
+    "n": 14
+   },
+   {
+    "w": "delicacy",
+    "n": 14
+   },
+   {
+    "w": "incessantly",
+    "n": 13
+   },
+   {
+    "w": "fastened",
+    "n": 13
+   },
+   {
+    "w": "disinterested",
+    "n": 13
+   },
+   {
+    "w": "discern",
+    "n": 13
+   }
+  ]
+ },
+ "arc": {
+  "points": [
+   -0.06,
+   -0.02,
+   0.037,
+   0.109,
+   0.095,
+   0.144,
+   0.184,
+   0.115,
+   0.065,
+   -0.049,
+   -0.158,
+   -0.289,
+   -0.416,
+   -0.388,
+   -0.404,
+   -0.397,
+   -0.352,
+   -0.265,
+   -0.066,
+   0.122,
+   0.236,
+   0.252,
+   0.177,
+   0.165,
+   0.098,
+   0.025,
+   -0.114,
+   -0.357,
+   -0.628,
+   -0.801,
+   -0.946,
+   -1.033,
+   -1.151,
+   -1.281,
+   -1.369,
+   -1.502,
+   -1.649,
+   -1.804,
+   -1.973,
+   -2.011,
+   -2.127,
+   -2.242,
+   -2.249,
+   -2.309,
+   -2.204,
+   -1.963,
+   -1.56,
+   -1.107,
+   -0.76,
+   -0.355,
+   0.066,
+   0.419,
+   0.796,
+   1.089,
+   1.258,
+   1.312,
+   1.246,
+   1.175,
+   1.006,
+   0.823,
+   0.645,
+   0.436,
+   0.196,
+   0.039,
+   -0.165,
+   -0.293,
+   -0.391,
+   -0.34,
+   -0.216,
+   -0.096,
+   0.056,
+   0.182,
+   0.234,
+   0.34,
+   0.449,
+   0.537,
+   0.517,
+   0.4,
+   0.276,
+   0.183,
+   0.202,
+   0.276,
+   0.369,
+   0.481,
+   0.628,
+   0.799,
+   1.024,
+   1.261,
+   1.439,
+   1.519,
+   1.566,
+   1.615,
+   1.604,
+   1.54,
+   1.496,
+   1.397,
+   1.336,
+   1.283,
+   1.265,
+   1.257
+  ],
+  "chapter_marks": [],
+  "method": "VADER word sentiment on each page's word counts (no text), 100 equal slices, smoothed, z-scored"
+ },
+ "cast": {
+  "nodes": [
+   {
+    "id": "Mme",
+    "mentions": 563,
+    "first_chapter": 1,
+    "by_chapter": [
+     23,
+     85,
+     52,
+     153,
+     23,
+     115,
+     37,
+     6,
+     14,
+     55
+    ]
+   },
+   {
+    "id": "Swann",
+    "mentions": 435,
+    "first_chapter": 1,
+    "by_chapter": [
+     65,
+     120,
+     97,
+     104,
+     8,
+     2,
+     2,
+     7,
+     3,
+     27
+    ]
+   },
+   {
+    "id": "Gilberte",
+    "mentions": 297,
+    "first_chapter": 1,
+    "by_chapter": [
+     13,
+     66,
+     83,
+     99,
+     6,
+     0,
+     2,
+     2,
+     4,
+     22
+    ]
+   },
+   {
+    "id": "Albertine",
+    "mentions": 274,
+    "first_chapter": 2,
+    "by_chapter": [
+     0,
+     3,
+     0,
+     2,
+     0,
+     0,
+     0,
+     14,
+     105,
+     150
+    ]
+   },
+   {
+    "id": "Balbec",
+    "mentions": 184,
+    "first_chapter": 1,
+    "by_chapter": [
+     9,
+     0,
+     0,
+     3,
+     55,
+     22,
+     25,
+     24,
+     20,
+     26
+    ]
+   },
+   {
+    "id": "Villeparisis",
+    "mentions": 145,
+    "first_chapter": 5,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     0,
+     10,
+     91,
+     23,
+     0,
+     5,
+     16
+    ]
+   },
+   {
+    "id": "Bergotte",
+    "mentions": 143,
+    "first_chapter": 1,
+    "by_chapter": [
+     16,
+     0,
+     94,
+     2,
+     2,
+     2,
+     20,
+     1,
+     0,
+     6
+    ]
+   },
+   {
+    "id": "Odette",
+    "mentions": 139,
+    "first_chapter": 1,
+    "by_chapter": [
+     21,
+     36,
+     11,
+     49,
+     0,
+     0,
+     1,
+     0,
+     8,
+     13
+    ]
+   },
+   {
+    "id": "Elstir",
+    "mentions": 139,
+    "first_chapter": 5,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     0,
+     1,
+     0,
+     0,
+     77,
+     47,
+     14
+    ]
+   },
+   {
+    "id": "Norpois",
+    "mentions": 123,
+    "first_chapter": 1,
+    "by_chapter": [
+     79,
+     10,
+     18,
+     1,
+     1,
+     3,
+     0,
+     0,
+     0,
+     11
+    ]
+   },
+   {
+    "id": "Bloch",
+    "mentions": 115,
+    "first_chapter": 2,
+    "by_chapter": [
+     0,
+     5,
+     6,
+     0,
+     0,
+     8,
+     69,
+     0,
+     16,
+     11
+    ]
+   },
+   {
+    "id": "Loup",
+    "mentions": 106,
+    "first_chapter": 6,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     18,
+     40,
+     17,
+     19,
+     12
+    ]
+   }
+  ],
+  "edges": [
+   {
+    "a": "Mme",
+    "b": "Swann",
+    "w": 137
+   },
+   {
+    "a": "Mme",
+    "b": "Villeparisis",
+    "w": 86
+   },
+   {
+    "a": "Gilberte",
+    "b": "Swann",
+    "w": 77
+   },
+   {
+    "a": "Gilberte",
+    "b": "Mme",
+    "w": 60
+   },
+   {
+    "a": "Odette",
+    "b": "Swann",
+    "w": 59
+   },
+   {
+    "a": "Balbec",
+    "b": "Mme",
+    "w": 40
+   },
+   {
+    "a": "Mme",
+    "b": "Odette",
+    "w": 39
+   },
+   {
+    "a": "Albertine",
+    "b": "Elstir",
+    "w": 30
+   },
+   {
+    "a": "Balbec",
+    "b": "Villeparisis",
+    "w": 28
+   },
+   {
+    "a": "Albertine",
+    "b": "Balbec",
+    "w": 25
+   },
+   {
+    "a": "Bergotte",
+    "b": "Swann",
+    "w": 24
+   },
+   {
+    "a": "Norpois",
+    "b": "Swann",
+    "w": 23
+   },
+   {
+    "a": "Mme",
+    "b": "Norpois",
+    "w": 20
+   },
+   {
+    "a": "Albertine",
+    "b": "Mme",
+    "w": 20
+   },
+   {
+    "a": "Balbec",
+    "b": "Loup",
+    "w": 20
+   },
+   {
+    "a": "Bergotte",
+    "b": "Mme",
+    "w": 19
+   },
+   {
+    "a": "Balbec",
+    "b": "Elstir",
+    "w": 19
+   },
+   {
+    "a": "Bergotte",
+    "b": "Gilberte",
+    "w": 18
+   },
+   {
+    "a": "Bloch",
+    "b": "Loup",
+    "w": 17
+   },
+   {
+    "a": "Gilberte",
+    "b": "Odette",
+    "w": 16
+   },
+   {
+    "a": "Bergotte",
+    "b": "Norpois",
+    "w": 14
+   },
+   {
+    "a": "Gilberte",
+    "b": "Norpois",
+    "w": 13
+   },
+   {
+    "a": "Elstir",
+    "b": "Mme",
+    "w": 13
+   },
+   {
+    "a": "Balbec",
+    "b": "Swann",
+    "w": 11
+   },
+   {
+    "a": "Loup",
+    "b": "Mme",
+    "w": 11
+   },
+   {
+    "a": "Albertine",
+    "b": "Loup",
+    "w": 11
+   },
+   {
+    "a": "Bloch",
+    "b": "Mme",
+    "w": 10
+   },
+   {
+    "a": "Elstir",
+    "b": "Loup",
+    "w": 10
+   },
+   {
+    "a": "Bergotte",
+    "b": "Bloch",
+    "w": 9
+   },
+   {
+    "a": "Bloch",
+    "b": "Swann",
+    "w": 8
+   },
+   {
+    "a": "Albertine",
+    "b": "Gilberte",
+    "w": 8
+   },
+   {
+    "a": "Balbec",
+    "b": "Gilberte",
+    "w": 8
+   },
+   {
+    "a": "Albertine",
+    "b": "Bloch",
+    "w": 8
+   },
+   {
+    "a": "Norpois",
+    "b": "Odette",
+    "w": 7
+   },
+   {
+    "a": "Albertine",
+    "b": "Swann",
+    "w": 7
+   },
+   {
+    "a": "Loup",
+    "b": "Villeparisis",
+    "w": 7
+   },
+   {
+    "a": "Bergotte",
+    "b": "Loup",
+    "w": 7
+   },
+   {
+    "a": "Elstir",
+    "b": "Swann",
+    "w": 7
+   },
+   {
+    "a": "Albertine",
+    "b": "Villeparisis",
+    "w": 7
+   },
+   {
+    "a": "Balbec",
+    "b": "Bloch",
+    "w": 6
+   },
+   {
+    "a": "Bergotte",
+    "b": "Odette",
+    "w": 5
+   },
+   {
+    "a": "Balbec",
+    "b": "Bergotte",
+    "w": 5
+   },
+   {
+    "a": "Balbec",
+    "b": "Norpois",
+    "w": 4
+   },
+   {
+    "a": "Swann",
+    "b": "Villeparisis",
+    "w": 4
+   },
+   {
+    "a": "Norpois",
+    "b": "Villeparisis",
+    "w": 4
+   },
+   {
+    "a": "Loup",
+    "b": "Swann",
+    "w": 4
+   },
+   {
+    "a": "Bloch",
+    "b": "Gilberte",
+    "w": 3
+   },
+   {
+    "a": "Bloch",
+    "b": "Odette",
+    "w": 3
+   },
+   {
+    "a": "Bergotte",
+    "b": "Villeparisis",
+    "w": 3
+   },
+   {
+    "a": "Bloch",
+    "b": "Villeparisis",
+    "w": 3
+   },
+   {
+    "a": "Elstir",
+    "b": "Odette",
+    "w": 3
+   }
+  ],
+  "slices": 10,
+  "method": "The most-named proper nouns in HathiTrust's per-page word counts (can include places). Two are linked when named on the same page 3+ times. Columns are tenths of the book."
+ }
+}

@@ -1,0 +1,896 @@
+{
+ "slug": "a-tree-grows-in-brooklyn",
+ "source": {
+  "name": "HathiTrust",
+  "id": "mdp.39015000613409",
+  "title": "A tree grows in Brooklyn : a novel /",
+  "url": "https://babel.hathitrust.org/cgi/pt?id=mdp.39015000613409",
+  "edition": "1943"
+ },
+ "method": "word-counts",
+ "auto": true,
+ "role": "page",
+ "label": null,
+ "words": 157961,
+ "sentences": 14098,
+ "pages": 443,
+ "hours_silent": 10.5,
+ "hours_aloud": 17.6,
+ "difficulty": {
+  "fk_grade": 4.1,
+  "words_per_sentence": 11.2,
+  "median_sentence": null,
+  "long_sentence_share": null,
+  "syllables_per_word": 1.3
+ },
+ "dialogue_share": null,
+ "generated": "2026-12-10",
+ "vocabulary": {
+  "unique_words": 9616,
+  "ttr_1000": 0.399,
+  "rare_share": 0.0362,
+  "distinctive": [
+   {
+    "w": "feller",
+    "n": 18
+   },
+   {
+    "w": "spats",
+    "n": 9
+   },
+   {
+    "w": "begat",
+    "n": 8
+   },
+   {
+    "w": "trembled",
+    "n": 11
+   },
+   {
+    "w": "mama",
+    "n": 470
+   },
+   {
+    "w": "papa",
+    "n": 203
+   },
+   {
+    "w": "glowed",
+    "n": 10
+   },
+   {
+    "w": "tenements",
+    "n": 9
+   },
+   {
+    "w": "sighed",
+    "n": 30
+   },
+   {
+    "w": "dicky",
+    "n": 10
+   },
+   {
+    "w": "sobbed",
+    "n": 11
+   },
+   {
+    "w": "mused",
+    "n": 8
+   },
+   {
+    "w": "pennies",
+    "n": 38
+   },
+   {
+    "w": "washroom",
+    "n": 10
+   },
+   {
+    "w": "moaned",
+    "n": 10
+   },
+   {
+    "w": "excepting",
+    "n": 10
+   },
+   {
+    "w": "pail",
+    "n": 9
+   },
+   {
+    "w": "knelt",
+    "n": 9
+   },
+   {
+    "w": "whispered",
+    "n": 39
+   },
+   {
+    "w": "stoop",
+    "n": 16
+   },
+   {
+    "w": "bannister",
+    "n": 9
+   },
+   {
+    "w": "wept",
+    "n": 19
+   },
+   {
+    "w": "saloon",
+    "n": 28
+   },
+   {
+    "w": "tuxedo",
+    "n": 12
+   }
+  ],
+  "words_to_know": [
+   {
+    "w": "sighed",
+    "n": 30
+   },
+   {
+    "w": "feller",
+    "n": 18
+   },
+   {
+    "w": "trembling",
+    "n": 17
+   },
+   {
+    "w": "midwife",
+    "n": 17
+   },
+   {
+    "w": "stoop",
+    "n": 16
+   },
+   {
+    "w": "ragged",
+    "n": 14
+   },
+   {
+    "w": "bitterly",
+    "n": 14
+   },
+   {
+    "w": "tuxedo",
+    "n": 12
+   },
+   {
+    "w": "sprinkled",
+    "n": 12
+   },
+   {
+    "w": "manure",
+    "n": 12
+   },
+   {
+    "w": "waiters",
+    "n": 11
+   },
+   {
+    "w": "trembled",
+    "n": 11
+   },
+   {
+    "w": "sobbed",
+    "n": 11
+   },
+   {
+    "w": "shabby",
+    "n": 11
+   },
+   {
+    "w": "puzzled",
+    "n": 11
+   },
+   {
+    "w": "washroom",
+    "n": 10
+   },
+   {
+    "w": "tormented",
+    "n": 10
+   },
+   {
+    "w": "moaned",
+    "n": 10
+   },
+   {
+    "w": "glowed",
+    "n": 10
+   },
+   {
+    "w": "excepting",
+    "n": 10
+   },
+   {
+    "w": "dicky",
+    "n": 10
+   },
+   {
+    "w": "tenements",
+    "n": 9
+   },
+   {
+    "w": "spats",
+    "n": 9
+   },
+   {
+    "w": "pounded",
+    "n": 9
+   },
+   {
+    "w": "knelt",
+    "n": 9
+   },
+   {
+    "w": "grocer",
+    "n": 9
+   },
+   {
+    "w": "diplomas",
+    "n": 9
+   },
+   {
+    "w": "braid",
+    "n": 9
+   },
+   {
+    "w": "bannister",
+    "n": 9
+   },
+   {
+    "w": "watchman",
+    "n": 8
+   }
+  ]
+ },
+ "arc": {
+  "points": [
+   1.694,
+   1.706,
+   1.669,
+   1.609,
+   1.564,
+   1.531,
+   1.44,
+   1.257,
+   1.023,
+   0.813,
+   0.594,
+   0.366,
+   0.179,
+   0.023,
+   -0.152,
+   -0.228,
+   -0.258,
+   -0.198,
+   -0.171,
+   -0.073,
+   0.094,
+   0.192,
+   0.247,
+   0.275,
+   0.182,
+   0.111,
+   0.031,
+   -0.009,
+   -0.161,
+   -0.308,
+   -0.343,
+   -0.334,
+   -0.166,
+   0.119,
+   0.369,
+   0.591,
+   0.757,
+   0.966,
+   1.121,
+   1.219,
+   1.222,
+   1.078,
+   0.879,
+   0.665,
+   0.346,
+   0.018,
+   -0.333,
+   -0.662,
+   -1.009,
+   -1.277,
+   -1.519,
+   -1.801,
+   -2.075,
+   -2.197,
+   -2.253,
+   -2.218,
+   -2.181,
+   -2.139,
+   -2.066,
+   -1.948,
+   -1.752,
+   -1.499,
+   -1.25,
+   -1.012,
+   -0.879,
+   -0.722,
+   -0.515,
+   -0.399,
+   -0.318,
+   -0.251,
+   -0.222,
+   -0.256,
+   -0.244,
+   -0.163,
+   -0.132,
+   -0.146,
+   -0.114,
+   -0.057,
+   -0.038,
+   -0.044,
+   -0.035,
+   -0.086,
+   -0.175,
+   -0.22,
+   -0.213,
+   -0.169,
+   -0.16,
+   -0.092,
+   0.076,
+   0.264,
+   0.442,
+   0.675,
+   0.883,
+   1.025,
+   1.118,
+   1.266,
+   1.357,
+   1.378,
+   1.386,
+   1.424
+  ],
+  "chapter_marks": [],
+  "method": "VADER word sentiment on each page's word counts (no text), 100 equal slices, smoothed, z-scored"
+ },
+ "cast": {
+  "nodes": [
+   {
+    "id": "Francie",
+    "mentions": 1546,
+    "first_chapter": 1,
+    "by_chapter": [
+     174,
+     56,
+     136,
+     168,
+     141,
+     118,
+     173,
+     239,
+     150,
+     191
+    ]
+   },
+   {
+    "id": "Katie",
+    "mentions": 678,
+    "first_chapter": 1,
+    "by_chapter": [
+     8,
+     118,
+     104,
+     44,
+     15,
+     111,
+     99,
+     71,
+     64,
+     44
+    ]
+   },
+   {
+    "id": "Johnny",
+    "mentions": 432,
+    "first_chapter": 1,
+    "by_chapter": [
+     9,
+     111,
+     63,
+     48,
+     48,
+     87,
+     57,
+     2,
+     2,
+     5
+    ]
+   },
+   {
+    "id": "Sissy",
+    "mentions": 426,
+    "first_chapter": 1,
+    "by_chapter": [
+     22,
+     60,
+     65,
+     33,
+     5,
+     67,
+     45,
+     53,
+     57,
+     19
+    ]
+   },
+   {
+    "id": "Neeley",
+    "mentions": 411,
+    "first_chapter": 1,
+    "by_chapter": [
+     31,
+     7,
+     31,
+     25,
+     25,
+     50,
+     81,
+     53,
+     65,
+     43
+    ]
+   },
+   {
+    "id": "Evy",
+    "mentions": 153,
+    "first_chapter": 1,
+    "by_chapter": [
+     6,
+     32,
+     2,
+     3,
+     21,
+     14,
+     24,
+     35,
+     3,
+     13
+    ]
+   },
+   {
+    "id": "Nolan",
+    "mentions": 126,
+    "first_chapter": 1,
+    "by_chapter": [
+     8,
+     22,
+     4,
+     9,
+     6,
+     22,
+     16,
+     12,
+     13,
+     14
+    ]
+   },
+   {
+    "id": "Mary",
+    "mentions": 102,
+    "first_chapter": 2,
+    "by_chapter": [
+     0,
+     25,
+     6,
+     5,
+     30,
+     8,
+     15,
+     1,
+     8,
+     4
+    ]
+   },
+   {
+    "id": "Brooklyn",
+    "mentions": 100,
+    "first_chapter": 1,
+    "by_chapter": [
+     11,
+     4,
+     7,
+     15,
+     3,
+     2,
+     4,
+     13,
+     15,
+     26
+    ]
+   },
+   {
+    "id": "McGarrity",
+    "mentions": 99,
+    "first_chapter": 1,
+    "by_chapter": [
+     4,
+     0,
+     0,
+     0,
+     5,
+     7,
+     71,
+     3,
+     2,
+     7
+    ]
+   },
+   {
+    "id": "Rommely",
+    "mentions": 71,
+    "first_chapter": 1,
+    "by_chapter": [
+     1,
+     24,
+     3,
+     5,
+     4,
+     4,
+     10,
+     2,
+     7,
+     11
+    ]
+   },
+   {
+    "id": "Laurie",
+    "mentions": 58,
+    "first_chapter": 3,
+    "by_chapter": [
+     0,
+     0,
+     1,
+     0,
+     0,
+     0,
+     0,
+     17,
+     20,
+     20
+    ]
+   }
+  ],
+  "edges": [
+   {
+    "a": "Francie",
+    "b": "Katie",
+    "w": 187
+   },
+   {
+    "a": "Francie",
+    "b": "Neeley",
+    "w": 163
+   },
+   {
+    "a": "Katie",
+    "b": "Neeley",
+    "w": 109
+   },
+   {
+    "a": "Francie",
+    "b": "Johnny",
+    "w": 102
+   },
+   {
+    "a": "Johnny",
+    "b": "Katie",
+    "w": 100
+   },
+   {
+    "a": "Francie",
+    "b": "Sissy",
+    "w": 81
+   },
+   {
+    "a": "Katie",
+    "b": "Sissy",
+    "w": 70
+   },
+   {
+    "a": "Francie",
+    "b": "Nolan",
+    "w": 64
+   },
+   {
+    "a": "Evy",
+    "b": "Francie",
+    "w": 54
+   },
+   {
+    "a": "Johnny",
+    "b": "Neeley",
+    "w": 51
+   },
+   {
+    "a": "Brooklyn",
+    "b": "Francie",
+    "w": 50
+   },
+   {
+    "a": "Katie",
+    "b": "Nolan",
+    "w": 49
+   },
+   {
+    "a": "Francie",
+    "b": "Rommely",
+    "w": 41
+   },
+   {
+    "a": "Katie",
+    "b": "Rommely",
+    "w": 41
+   },
+   {
+    "a": "Evy",
+    "b": "Katie",
+    "w": 41
+   },
+   {
+    "a": "Neeley",
+    "b": "Sissy",
+    "w": 39
+   },
+   {
+    "a": "Evy",
+    "b": "Sissy",
+    "w": 38
+   },
+   {
+    "a": "Francie",
+    "b": "Laurie",
+    "w": 38
+   },
+   {
+    "a": "Johnny",
+    "b": "Nolan",
+    "w": 37
+   },
+   {
+    "a": "Francie",
+    "b": "Mary",
+    "w": 37
+   },
+   {
+    "a": "Katie",
+    "b": "Mary",
+    "w": 35
+   },
+   {
+    "a": "Johnny",
+    "b": "Sissy",
+    "w": 35
+   },
+   {
+    "a": "Neeley",
+    "b": "Nolan",
+    "w": 32
+   },
+   {
+    "a": "Evy",
+    "b": "Neeley",
+    "w": 30
+   },
+   {
+    "a": "Mary",
+    "b": "Rommely",
+    "w": 30
+   },
+   {
+    "a": "Katie",
+    "b": "Laurie",
+    "w": 30
+   },
+   {
+    "a": "Laurie",
+    "b": "Neeley",
+    "w": 26
+   },
+   {
+    "a": "Mary",
+    "b": "Sissy",
+    "w": 25
+   },
+   {
+    "a": "Francie",
+    "b": "McGarrity",
+    "w": 24
+   },
+   {
+    "a": "Rommely",
+    "b": "Sissy",
+    "w": 24
+   },
+   {
+    "a": "Neeley",
+    "b": "Rommely",
+    "w": 23
+   },
+   {
+    "a": "Nolan",
+    "b": "Sissy",
+    "w": 22
+   },
+   {
+    "a": "Mary",
+    "b": "Neeley",
+    "w": 20
+   },
+   {
+    "a": "Brooklyn",
+    "b": "Katie",
+    "w": 19
+   },
+   {
+    "a": "Katie",
+    "b": "McGarrity",
+    "w": 19
+   },
+   {
+    "a": "McGarrity",
+    "b": "Neeley",
+    "w": 19
+   },
+   {
+    "a": "Evy",
+    "b": "Johnny",
+    "w": 18
+   },
+   {
+    "a": "Johnny",
+    "b": "Rommely",
+    "w": 18
+   },
+   {
+    "a": "Brooklyn",
+    "b": "Neeley",
+    "w": 17
+   },
+   {
+    "a": "Evy",
+    "b": "Rommely",
+    "w": 16
+   },
+   {
+    "a": "Evy",
+    "b": "Nolan",
+    "w": 15
+   },
+   {
+    "a": "Johnny",
+    "b": "Mary",
+    "w": 13
+   },
+   {
+    "a": "Brooklyn",
+    "b": "Johnny",
+    "w": 12
+   },
+   {
+    "a": "Evy",
+    "b": "Mary",
+    "w": 12
+   },
+   {
+    "a": "Johnny",
+    "b": "McGarrity",
+    "w": 11
+   },
+   {
+    "a": "Laurie",
+    "b": "Sissy",
+    "w": 11
+   },
+   {
+    "a": "Nolan",
+    "b": "Rommely",
+    "w": 10
+   },
+   {
+    "a": "Mary",
+    "b": "Nolan",
+    "w": 10
+   },
+   {
+    "a": "Brooklyn",
+    "b": "Sissy",
+    "w": 10
+   },
+   {
+    "a": "Evy",
+    "b": "Laurie",
+    "w": 10
+   },
+   {
+    "a": "McGarrity",
+    "b": "Nolan",
+    "w": 9
+   },
+   {
+    "a": "Laurie",
+    "b": "Nolan",
+    "w": 9
+   },
+   {
+    "a": "Brooklyn",
+    "b": "Nolan",
+    "w": 8
+   },
+   {
+    "a": "Brooklyn",
+    "b": "Evy",
+    "w": 8
+   },
+   {
+    "a": "McGarrity",
+    "b": "Sissy",
+    "w": 7
+   },
+   {
+    "a": "Laurie",
+    "b": "Rommely",
+    "w": 7
+   },
+   {
+    "a": "Brooklyn",
+    "b": "Mary",
+    "w": 6
+   },
+   {
+    "a": "Brooklyn",
+    "b": "Laurie",
+    "w": 6
+   },
+   {
+    "a": "Brooklyn",
+    "b": "Rommely",
+    "w": 5
+   },
+   {
+    "a": "Johnny",
+    "b": "Laurie",
+    "w": 5
+   },
+   {
+    "a": "Mary",
+    "b": "McGarrity",
+    "w": 5
+   },
+   {
+    "a": "McGarrity",
+    "b": "Rommely",
+    "w": 5
+   },
+   {
+    "a": "Evy",
+    "b": "McGarrity",
+    "w": 5
+   },
+   {
+    "a": "Laurie",
+    "b": "McGarrity",
+    "w": 5
+   },
+   {
+    "a": "Laurie",
+    "b": "Mary",
+    "w": 4
+   }
+  ],
+  "slices": 10,
+  "method": "The most-named proper nouns in HathiTrust's per-page word counts (can include places). Two are linked when named on the same page 3+ times. Columns are tenths of the book."
+ }
+}

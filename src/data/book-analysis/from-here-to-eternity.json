@@ -1,0 +1,851 @@
+{
+ "slug": "from-here-to-eternity",
+ "source": {
+  "name": "HathiTrust",
+  "id": "mdp.39015005711711",
+  "title": "From here to eternity.",
+  "url": "https://babel.hathitrust.org/cgi/pt?id=mdp.39015005711711",
+  "edition": "1951"
+ },
+ "method": "word-counts",
+ "auto": true,
+ "role": "page",
+ "label": null,
+ "words": 373180,
+ "sentences": 30972,
+ "pages": 863,
+ "hours_silent": 24.9,
+ "hours_aloud": 41.5,
+ "difficulty": {
+  "fk_grade": 4.5,
+  "words_per_sentence": 12.0,
+  "median_sentence": null,
+  "long_sentence_share": null,
+  "syllables_per_word": 1.31
+ },
+ "dialogue_share": null,
+ "generated": "2026-12-10",
+ "vocabulary": {
+  "unique_words": 16071,
+  "ttr_1000": 0.388,
+  "rare_share": 0.0423,
+  "distinctive": [
+   {
+    "w": "noncoms",
+    "n": 30
+   },
+   {
+    "w": "noncom",
+    "n": 35
+   },
+   {
+    "w": "cigaret",
+    "n": 45
+   },
+   {
+    "w": "disgustedly",
+    "n": 47
+   },
+   {
+    "w": "dayroom",
+    "n": 29
+   },
+   {
+    "w": "sandtrap",
+    "n": 11
+   },
+   {
+    "w": "rockpile",
+    "n": 24
+   },
+   {
+    "w": "goddam",
+    "n": 373
+   },
+   {
+    "w": "wonderingly",
+    "n": 9
+   },
+   {
+    "w": "farmboy",
+    "n": 24
+   },
+   {
+    "w": "grinned",
+    "n": 423
+   },
+   {
+    "w": "whorehouses",
+    "n": 14
+   },
+   {
+    "w": "nuther",
+    "n": 8
+   },
+   {
+    "w": "distastefully",
+    "n": 10
+   },
+   {
+    "w": "shitlist",
+    "n": 9
+   },
+   {
+    "w": "hunh",
+    "n": 23
+   },
+   {
+    "w": "irritably",
+    "n": 27
+   },
+   {
+    "w": "tailormade",
+    "n": 12
+   },
+   {
+    "w": "huskily",
+    "n": 10
+   },
+   {
+    "w": "probly",
+    "n": 66
+   },
+   {
+    "w": "leggins",
+    "n": 12
+   },
+   {
+    "w": "truckdriver",
+    "n": 9
+   },
+   {
+    "w": "wahine",
+    "n": 16
+   },
+   {
+    "w": "stolidly",
+    "n": 9
+   }
+  ],
+  "words_to_know": [
+   {
+    "w": "grinned",
+    "n": 423
+   },
+   {
+    "w": "goddam",
+    "n": 373
+   },
+   {
+    "w": "grinning",
+    "n": 111
+   },
+   {
+    "w": "bugle",
+    "n": 82
+   },
+   {
+    "w": "probly",
+    "n": 66
+   },
+   {
+    "w": "bugler",
+    "n": 56
+   },
+   {
+    "w": "bitterly",
+    "n": 49
+   },
+   {
+    "w": "hollered",
+    "n": 45
+   },
+   {
+    "w": "hadnt",
+    "n": 40
+   },
+   {
+    "w": "goddamned",
+    "n": 39
+   },
+   {
+    "w": "someplace",
+    "n": 34
+   },
+   {
+    "w": "indignantly",
+    "n": 34
+   },
+   {
+    "w": "werent",
+    "n": 31
+   },
+   {
+    "w": "maneuvers",
+    "n": 31
+   },
+   {
+    "w": "latrine",
+    "n": 30
+   },
+   {
+    "w": "furiously",
+    "n": 30
+   },
+   {
+    "w": "snorted",
+    "n": 29
+   },
+   {
+    "w": "savagely",
+    "n": 29
+   },
+   {
+    "w": "slyly",
+    "n": 27
+   },
+   {
+    "w": "nervously",
+    "n": 26
+   },
+   {
+    "w": "indifferently",
+    "n": 26
+   },
+   {
+    "w": "furlough",
+    "n": 26
+   },
+   {
+    "w": "stiffly",
+    "n": 25
+   },
+   {
+    "w": "lighted",
+    "n": 25
+   },
+   {
+    "w": "jerked",
+    "n": 25
+   },
+   {
+    "w": "bawled",
+    "n": 25
+   },
+   {
+    "w": "fatigues",
+    "n": 24
+   },
+   {
+    "w": "excitedly",
+    "n": 24
+   },
+   {
+    "w": "drunkenly",
+    "n": 24
+   },
+   {
+    "w": "whorehouse",
+    "n": 23
+   }
+  ]
+ },
+ "arc": {
+  "points": [
+   0.656,
+   0.702,
+   0.717,
+   0.763,
+   0.793,
+   0.829,
+   0.928,
+   0.928,
+   0.904,
+   0.875,
+   0.814,
+   0.817,
+   0.808,
+   0.817,
+   0.827,
+   0.712,
+   0.68,
+   0.728,
+   0.832,
+   0.967,
+   1.024,
+   1.091,
+   1.109,
+   1.162,
+   1.329,
+   1.412,
+   1.454,
+   1.387,
+   1.285,
+   1.262,
+   1.157,
+   1.129,
+   1.072,
+   0.981,
+   0.884,
+   0.778,
+   0.76,
+   0.743,
+   0.548,
+   0.365,
+   0.102,
+   -0.039,
+   -0.202,
+   -0.279,
+   -0.403,
+   -0.561,
+   -0.709,
+   -0.694,
+   -0.617,
+   -0.482,
+   -0.51,
+   -0.54,
+   -0.571,
+   -0.54,
+   -0.552,
+   -0.531,
+   -0.494,
+   -0.48,
+   -0.526,
+   -0.538,
+   -0.508,
+   -0.569,
+   -0.644,
+   -0.68,
+   -0.733,
+   -0.81,
+   -0.906,
+   -0.927,
+   -1.022,
+   -1.108,
+   -1.104,
+   -1.103,
+   -1.101,
+   -1.165,
+   -1.252,
+   -1.3,
+   -1.383,
+   -1.276,
+   -1.221,
+   -1.253,
+   -1.307,
+   -1.391,
+   -1.346,
+   -1.361,
+   -1.397,
+   -1.446,
+   -1.558,
+   -1.648,
+   -1.555,
+   -1.361,
+   -1.04,
+   -0.763,
+   -0.386,
+   0.047,
+   0.547,
+   1.061,
+   1.4,
+   1.672,
+   1.92,
+   2.109
+  ],
+  "chapter_marks": [],
+  "method": "VADER word sentiment on each page's word counts (no text), 100 equal slices, smoothed, z-scored"
+ },
+ "cast": {
+  "nodes": [
+   {
+    "id": "Prew",
+    "mentions": 1638,
+    "first_chapter": 1,
+    "by_chapter": [
+     185,
+     144,
+     226,
+     79,
+     254,
+     322,
+     251,
+     108,
+     60,
+     9
+    ]
+   },
+   {
+    "id": "Warden",
+    "mentions": 1387,
+    "first_chapter": 1,
+    "by_chapter": [
+     163,
+     203,
+     30,
+     179,
+     6,
+     155,
+     35,
+     131,
+     223,
+     262
+    ]
+   },
+   {
+    "id": "Stark",
+    "mentions": 588,
+    "first_chapter": 1,
+    "by_chapter": [
+     1,
+     64,
+     232,
+     35,
+     0,
+     74,
+     1,
+     2,
+     27,
+     152
+    ]
+   },
+   {
+    "id": "Holmes",
+    "mentions": 515,
+    "first_chapter": 1,
+    "by_chapter": [
+     160,
+     96,
+     13,
+     78,
+     47,
+     26,
+     10,
+     28,
+     6,
+     51
+    ]
+   },
+   {
+    "id": "Angelo",
+    "mentions": 481,
+    "first_chapter": 2,
+    "by_chapter": [
+     0,
+     35,
+     65,
+     17,
+     152,
+     3,
+     170,
+     35,
+     3,
+     1
+    ]
+   },
+   {
+    "id": "Maggio",
+    "mentions": 423,
+    "first_chapter": 1,
+    "by_chapter": [
+     23,
+     90,
+     98,
+     21,
+     107,
+     8,
+     42,
+     29,
+     2,
+     3
+    ]
+   },
+   {
+    "id": "Bloom",
+    "mentions": 397,
+    "first_chapter": 1,
+    "by_chapter": [
+     3,
+     65,
+     54,
+     1,
+     39,
+     124,
+     100,
+     10,
+     0,
+     1
+    ]
+   },
+   {
+    "id": "Prewitt",
+    "mentions": 360,
+    "first_chapter": 1,
+    "by_chapter": [
+     80,
+     22,
+     24,
+     39,
+     46,
+     38,
+     27,
+     16,
+     32,
+     36
+    ]
+   },
+   {
+    "id": "Karen",
+    "mentions": 277,
+    "first_chapter": 1,
+    "by_chapter": [
+     27,
+     40,
+     1,
+     43,
+     1,
+     4,
+     5,
+     45,
+     4,
+     107
+    ]
+   },
+   {
+    "id": "Pete",
+    "mentions": 222,
+    "first_chapter": 2,
+    "by_chapter": [
+     0,
+     39,
+     4,
+     39,
+     1,
+     5,
+     0,
+     7,
+     51,
+     76
+    ]
+   },
+   {
+    "id": "Alma",
+    "mentions": 210,
+    "first_chapter": 5,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     0,
+     28,
+     10,
+     17,
+     34,
+     81,
+     40
+    ]
+   },
+   {
+    "id": "Chief",
+    "mentions": 206,
+    "first_chapter": 1,
+    "by_chapter": [
+     55,
+     4,
+     2,
+     45,
+     2,
+     63,
+     4,
+     4,
+     25,
+     2
+    ]
+   }
+  ],
+  "edges": [
+   {
+    "a": "Angelo",
+    "b": "Prew",
+    "w": 131
+   },
+   {
+    "a": "Maggio",
+    "b": "Prew",
+    "w": 122
+   },
+   {
+    "a": "Prew",
+    "b": "Prewitt",
+    "w": 113
+   },
+   {
+    "a": "Holmes",
+    "b": "Warden",
+    "w": 108
+   },
+   {
+    "a": "Angelo",
+    "b": "Maggio",
+    "w": 96
+   },
+   {
+    "a": "Stark",
+    "b": "Warden",
+    "w": 89
+   },
+   {
+    "a": "Prew",
+    "b": "Warden",
+    "w": 74
+   },
+   {
+    "a": "Prewitt",
+    "b": "Warden",
+    "w": 73
+   },
+   {
+    "a": "Bloom",
+    "b": "Prew",
+    "w": 66
+   },
+   {
+    "a": "Pete",
+    "b": "Warden",
+    "w": 65
+   },
+   {
+    "a": "Karen",
+    "b": "Warden",
+    "w": 63
+   },
+   {
+    "a": "Prew",
+    "b": "Stark",
+    "w": 54
+   },
+   {
+    "a": "Holmes",
+    "b": "Karen",
+    "w": 51
+   },
+   {
+    "a": "Maggio",
+    "b": "Prewitt",
+    "w": 49
+   },
+   {
+    "a": "Holmes",
+    "b": "Prewitt",
+    "w": 46
+   },
+   {
+    "a": "Holmes",
+    "b": "Prew",
+    "w": 43
+   },
+   {
+    "a": "Bloom",
+    "b": "Maggio",
+    "w": 42
+   },
+   {
+    "a": "Chief",
+    "b": "Prew",
+    "w": 38
+   },
+   {
+    "a": "Angelo",
+    "b": "Bloom",
+    "w": 38
+   },
+   {
+    "a": "Alma",
+    "b": "Prew",
+    "w": 38
+   },
+   {
+    "a": "Chief",
+    "b": "Warden",
+    "w": 36
+   },
+   {
+    "a": "Holmes",
+    "b": "Stark",
+    "w": 36
+   },
+   {
+    "a": "Angelo",
+    "b": "Prewitt",
+    "w": 31
+   },
+   {
+    "a": "Bloom",
+    "b": "Prewitt",
+    "w": 30
+   },
+   {
+    "a": "Pete",
+    "b": "Stark",
+    "w": 28
+   },
+   {
+    "a": "Prewitt",
+    "b": "Stark",
+    "w": 25
+   },
+   {
+    "a": "Bloom",
+    "b": "Warden",
+    "w": 23
+   },
+   {
+    "a": "Karen",
+    "b": "Stark",
+    "w": 21
+   },
+   {
+    "a": "Chief",
+    "b": "Prewitt",
+    "w": 20
+   },
+   {
+    "a": "Bloom",
+    "b": "Holmes",
+    "w": 20
+   },
+   {
+    "a": "Chief",
+    "b": "Holmes",
+    "w": 19
+   },
+   {
+    "a": "Maggio",
+    "b": "Stark",
+    "w": 18
+   },
+   {
+    "a": "Chief",
+    "b": "Pete",
+    "w": 17
+   },
+   {
+    "a": "Maggio",
+    "b": "Warden",
+    "w": 16
+   },
+   {
+    "a": "Pete",
+    "b": "Prewitt",
+    "w": 16
+   },
+   {
+    "a": "Holmes",
+    "b": "Pete",
+    "w": 15
+   },
+   {
+    "a": "Chief",
+    "b": "Stark",
+    "w": 15
+   },
+   {
+    "a": "Karen",
+    "b": "Prewitt",
+    "w": 14
+   },
+   {
+    "a": "Bloom",
+    "b": "Stark",
+    "w": 14
+   },
+   {
+    "a": "Angelo",
+    "b": "Stark",
+    "w": 14
+   },
+   {
+    "a": "Angelo",
+    "b": "Chief",
+    "w": 12
+   },
+   {
+    "a": "Alma",
+    "b": "Warden",
+    "w": 12
+   },
+   {
+    "a": "Alma",
+    "b": "Prewitt",
+    "w": 11
+   },
+   {
+    "a": "Holmes",
+    "b": "Maggio",
+    "w": 10
+   },
+   {
+    "a": "Chief",
+    "b": "Maggio",
+    "w": 10
+   },
+   {
+    "a": "Angelo",
+    "b": "Warden",
+    "w": 9
+   },
+   {
+    "a": "Alma",
+    "b": "Angelo",
+    "w": 9
+   },
+   {
+    "a": "Karen",
+    "b": "Pete",
+    "w": 8
+   },
+   {
+    "a": "Alma",
+    "b": "Maggio",
+    "w": 8
+   },
+   {
+    "a": "Bloom",
+    "b": "Chief",
+    "w": 7
+   },
+   {
+    "a": "Pete",
+    "b": "Prew",
+    "w": 7
+   },
+   {
+    "a": "Angelo",
+    "b": "Holmes",
+    "w": 5
+   },
+   {
+    "a": "Alma",
+    "b": "Bloom",
+    "w": 5
+   },
+   {
+    "a": "Bloom",
+    "b": "Karen",
+    "w": 4
+   },
+   {
+    "a": "Alma",
+    "b": "Holmes",
+    "w": 4
+   },
+   {
+    "a": "Alma",
+    "b": "Chief",
+    "w": 3
+   }
+  ],
+  "slices": 10,
+  "method": "The most-named proper nouns in HathiTrust's per-page word counts (can include places). Two are linked when named on the same page 3+ times. Columns are tenths of the book."
+ }
+}

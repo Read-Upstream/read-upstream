@@ -1,0 +1,806 @@
+{
+ "slug": "the-autobiography-of-mark-twain",
+ "source": {
+  "name": "HathiTrust",
+  "id": "pst.000026281636",
+  "title": "The autobiography of Mark Twain :  including chapters now published for the first time /",
+  "url": "https://babel.hathitrust.org/cgi/pt?id=pst.000026281636",
+  "edition": "1960"
+ },
+ "method": "word-counts",
+ "auto": true,
+ "role": "page",
+ "label": null,
+ "words": 187691,
+ "sentences": 8702,
+ "pages": 424,
+ "hours_silent": 12.5,
+ "hours_aloud": 20.9,
+ "difficulty": {
+  "fk_grade": 9.2,
+  "words_per_sentence": 21.6,
+  "median_sentence": null,
+  "long_sentence_share": null,
+  "syllables_per_word": 1.39
+ },
+ "dialogue_share": null,
+ "generated": "2026-12-10",
+ "vocabulary": {
+  "unique_words": 12782,
+  "ttr_1000": 0.414,
+  "rare_share": 0.0295,
+  "distinctive": [
+   {
+    "w": "dictations",
+    "n": 10
+   },
+   {
+    "w": "padrone",
+    "n": 10
+   },
+   {
+    "w": "straightway",
+    "n": 12
+   },
+   {
+    "w": "ostler",
+    "n": 10
+   },
+   {
+    "w": "humorists",
+    "n": 8
+   },
+   {
+    "w": "phrenology",
+    "n": 11
+   },
+   {
+    "w": "coachman",
+    "n": 15
+   },
+   {
+    "w": "typescript",
+    "n": 10
+   },
+   {
+    "w": "bric",
+    "n": 9
+   },
+   {
+    "w": "furnish",
+    "n": 32
+   },
+   {
+    "w": "prodigious",
+    "n": 18
+   },
+   {
+    "w": "minstrel",
+    "n": 13
+   },
+   {
+    "w": "autobiography",
+    "n": 78
+   },
+   {
+    "w": "manifestly",
+    "n": 8
+   },
+   {
+    "w": "billiard",
+    "n": 11
+   },
+   {
+    "w": "presently",
+    "n": 73
+   },
+   {
+    "w": "anecdote",
+    "n": 20
+   },
+   {
+    "w": "remark",
+    "n": 57
+   },
+   {
+    "w": "astonishment",
+    "n": 9
+   },
+   {
+    "w": "forlorn",
+    "n": 8
+   },
+   {
+    "w": "trifle",
+    "n": 10
+   },
+   {
+    "w": "dueling",
+    "n": 8
+   },
+   {
+    "w": "steamboat",
+    "n": 12
+   },
+   {
+    "w": "furnished",
+    "n": 49
+   }
+  ],
+  "words_to_know": [
+   {
+    "w": "furnish",
+    "n": 32
+   },
+   {
+    "w": "anecdote",
+    "n": 20
+   },
+   {
+    "w": "prodigious",
+    "n": 18
+   },
+   {
+    "w": "coachman",
+    "n": 15
+   },
+   {
+    "w": "autobiographical",
+    "n": 15
+   },
+   {
+    "w": "minstrel",
+    "n": 13
+   },
+   {
+    "w": "boyhood",
+    "n": 13
+   },
+   {
+    "w": "apiece",
+    "n": 13
+   },
+   {
+    "w": "steamboat",
+    "n": 12
+   },
+   {
+    "w": "lecturing",
+    "n": 12
+   },
+   {
+    "w": "phrenology",
+    "n": 11
+   },
+   {
+    "w": "obeying",
+    "n": 11
+   },
+   {
+    "w": "notoriety",
+    "n": 11
+   },
+   {
+    "w": "dreary",
+    "n": 11
+   },
+   {
+    "w": "clothed",
+    "n": 11
+   },
+   {
+    "w": "billiard",
+    "n": 11
+   },
+   {
+    "w": "yonder",
+    "n": 10
+   },
+   {
+    "w": "typescript",
+    "n": 10
+   },
+   {
+    "w": "trifle",
+    "n": 10
+   },
+   {
+    "w": "sumptuous",
+    "n": 10
+   },
+   {
+    "w": "negroes",
+    "n": 10
+   },
+   {
+    "w": "inquired",
+    "n": 10
+   },
+   {
+    "w": "courteous",
+    "n": 10
+   },
+   {
+    "w": "aversion",
+    "n": 10
+   },
+   {
+    "w": "astonished",
+    "n": 10
+   },
+   {
+    "w": "tranquil",
+    "n": 9
+   },
+   {
+    "w": "superstition",
+    "n": 9
+   },
+   {
+    "w": "eloquent",
+    "n": 9
+   },
+   {
+    "w": "crept",
+    "n": 9
+   },
+   {
+    "w": "astonishment",
+    "n": 9
+   }
+  ]
+ },
+ "arc": {
+  "points": [
+   -1.429,
+   -1.443,
+   -1.427,
+   -1.491,
+   -1.573,
+   -1.743,
+   -1.972,
+   -2.003,
+   -2.049,
+   -2.182,
+   -2.377,
+   -2.536,
+   -2.491,
+   -2.347,
+   -2.106,
+   -1.827,
+   -1.583,
+   -1.301,
+   -0.941,
+   -0.464,
+   -0.107,
+   0.01,
+   0.077,
+   0.118,
+   0.219,
+   0.222,
+   0.145,
+   0.004,
+   -0.183,
+   -0.283,
+   -0.169,
+   -0.08,
+   -0.068,
+   -0.093,
+   -0.107,
+   0.012,
+   0.177,
+   0.361,
+   0.507,
+   0.507,
+   0.538,
+   0.652,
+   0.783,
+   0.981,
+   1.055,
+   1.102,
+   1.109,
+   1.197,
+   1.272,
+   1.248,
+   1.182,
+   1.04,
+   0.863,
+   0.739,
+   0.66,
+   0.624,
+   0.469,
+   0.453,
+   0.57,
+   0.658,
+   0.826,
+   0.945,
+   1.022,
+   1.039,
+   1.014,
+   0.987,
+   0.848,
+   0.655,
+   0.538,
+   0.401,
+   0.345,
+   0.334,
+   0.413,
+   0.491,
+   0.678,
+   0.834,
+   0.945,
+   0.951,
+   0.855,
+   0.726,
+   0.549,
+   0.254,
+   -0.0,
+   -0.285,
+   -0.467,
+   -0.545,
+   -0.531,
+   -0.36,
+   -0.259,
+   -0.113,
+   0.122,
+   0.322,
+   0.473,
+   0.547,
+   0.506,
+   0.449,
+   0.375,
+   0.366,
+   0.334,
+   0.231
+  ],
+  "chapter_marks": [],
+  "method": "VADER word sentiment on each page's word counts (no text), 100 equal slices, smoothed, z-scored"
+ },
+ "cast": {
+  "nodes": [
+   {
+    "id": "Susy",
+    "mentions": 131,
+    "first_chapter": 1,
+    "by_chapter": [
+     15,
+     1,
+     1,
+     0,
+     2,
+     75,
+     0,
+     6,
+     16,
+     15
+    ]
+   },
+   {
+    "id": "Jean",
+    "mentions": 126,
+    "first_chapter": 1,
+    "by_chapter": [
+     3,
+     0,
+     0,
+     0,
+     1,
+     3,
+     0,
+     0,
+     58,
+     61
+    ]
+   },
+   {
+    "id": "Harte",
+    "mentions": 124,
+    "first_chapter": 1,
+    "by_chapter": [
+     3,
+     0,
+     0,
+     45,
+     0,
+     0,
+     0,
+     41,
+     33,
+     2
+    ]
+   },
+   {
+    "id": "York",
+    "mentions": 123,
+    "first_chapter": 1,
+    "by_chapter": [
+     5,
+     1,
+     5,
+     10,
+     15,
+     8,
+     18,
+     7,
+     30,
+     24
+    ]
+   },
+   {
+    "id": "Clemens",
+    "mentions": 123,
+    "first_chapter": 1,
+    "by_chapter": [
+     12,
+     2,
+     4,
+     4,
+     12,
+     5,
+     12,
+     13,
+     28,
+     31
+    ]
+   },
+   {
+    "id": "Twain",
+    "mentions": 104,
+    "first_chapter": 1,
+    "by_chapter": [
+     75,
+     0,
+     2,
+     4,
+     7,
+     3,
+     0,
+     4,
+     1,
+     8
+    ]
+   },
+   {
+    "id": "Clara",
+    "mentions": 96,
+    "first_chapter": 1,
+    "by_chapter": [
+     1,
+     1,
+     0,
+     0,
+     2,
+     18,
+     0,
+     1,
+     55,
+     18
+    ]
+   },
+   {
+    "id": "Webster",
+    "mentions": 95,
+    "first_chapter": 1,
+    "by_chapter": [
+     1,
+     0,
+     0,
+     1,
+     0,
+     1,
+     84,
+     5,
+     0,
+     3
+    ]
+   },
+   {
+    "id": "Jim",
+    "mentions": 83,
+    "first_chapter": 1,
+    "by_chapter": [
+     4,
+     29,
+     1,
+     27,
+     8,
+     0,
+     0,
+     1,
+     7,
+     6
+    ]
+   },
+   {
+    "id": "Orion",
+    "mentions": 80,
+    "first_chapter": 1,
+    "by_chapter": [
+     6,
+     0,
+     23,
+     13,
+     3,
+     6,
+     25,
+     0,
+     1,
+     3
+    ]
+   },
+   {
+    "id": "John",
+    "mentions": 76,
+    "first_chapter": 1,
+    "by_chapter": [
+     10,
+     1,
+     16,
+     1,
+     3,
+     13,
+     1,
+     0,
+     7,
+     24
+    ]
+   },
+   {
+    "id": "Henry",
+    "mentions": 63,
+    "first_chapter": 1,
+    "by_chapter": [
+     9,
+     14,
+     22,
+     0,
+     5,
+     1,
+     4,
+     0,
+     0,
+     8
+    ]
+   }
+  ],
+  "edges": [
+   {
+    "a": "Clara",
+    "b": "Jean",
+    "w": 22
+   },
+   {
+    "a": "Clara",
+    "b": "Susy",
+    "w": 21
+   },
+   {
+    "a": "Clemens",
+    "b": "York",
+    "w": 16
+   },
+   {
+    "a": "Jean",
+    "b": "Susy",
+    "w": 13
+   },
+   {
+    "a": "Clemens",
+    "b": "Susy",
+    "w": 13
+   },
+   {
+    "a": "Twain",
+    "b": "York",
+    "w": 12
+   },
+   {
+    "a": "Clara",
+    "b": "York",
+    "w": 12
+   },
+   {
+    "a": "Clara",
+    "b": "Clemens",
+    "w": 12
+   },
+   {
+    "a": "Susy",
+    "b": "Twain",
+    "w": 11
+   },
+   {
+    "a": "Clemens",
+    "b": "Twain",
+    "w": 11
+   },
+   {
+    "a": "Henry",
+    "b": "John",
+    "w": 11
+   },
+   {
+    "a": "Susy",
+    "b": "York",
+    "w": 11
+   },
+   {
+    "a": "Orion",
+    "b": "York",
+    "w": 11
+   },
+   {
+    "a": "Jean",
+    "b": "York",
+    "w": 11
+   },
+   {
+    "a": "Clemens",
+    "b": "Jean",
+    "w": 10
+   },
+   {
+    "a": "Clemens",
+    "b": "Orion",
+    "w": 10
+   },
+   {
+    "a": "John",
+    "b": "Susy",
+    "w": 10
+   },
+   {
+    "a": "Henry",
+    "b": "York",
+    "w": 9
+   },
+   {
+    "a": "Clemens",
+    "b": "Henry",
+    "w": 9
+   },
+   {
+    "a": "Webster",
+    "b": "York",
+    "w": 9
+   },
+   {
+    "a": "John",
+    "b": "York",
+    "w": 8
+   },
+   {
+    "a": "Henry",
+    "b": "Twain",
+    "w": 7
+   },
+   {
+    "a": "Jean",
+    "b": "Twain",
+    "w": 7
+   },
+   {
+    "a": "Clemens",
+    "b": "Webster",
+    "w": 7
+   },
+   {
+    "a": "John",
+    "b": "Twain",
+    "w": 6
+   },
+   {
+    "a": "Clara",
+    "b": "Twain",
+    "w": 6
+   },
+   {
+    "a": "Clemens",
+    "b": "John",
+    "w": 6
+   },
+   {
+    "a": "Clara",
+    "b": "John",
+    "w": 6
+   },
+   {
+    "a": "Orion",
+    "b": "Twain",
+    "w": 5
+   },
+   {
+    "a": "Henry",
+    "b": "Susy",
+    "w": 5
+   },
+   {
+    "a": "Henry",
+    "b": "Orion",
+    "w": 5
+   },
+   {
+    "a": "Jean",
+    "b": "John",
+    "w": 5
+   },
+   {
+    "a": "Harte",
+    "b": "York",
+    "w": 5
+   },
+   {
+    "a": "Orion",
+    "b": "Susy",
+    "w": 4
+   },
+   {
+    "a": "Clemens",
+    "b": "Harte",
+    "w": 4
+   },
+   {
+    "a": "Jim",
+    "b": "Susy",
+    "w": 4
+   },
+   {
+    "a": "Clemens",
+    "b": "Jim",
+    "w": 4
+   },
+   {
+    "a": "Jim",
+    "b": "Twain",
+    "w": 4
+   },
+   {
+    "a": "Jim",
+    "b": "John",
+    "w": 4
+   },
+   {
+    "a": "Jim",
+    "b": "York",
+    "w": 4
+   },
+   {
+    "a": "Harte",
+    "b": "Twain",
+    "w": 3
+   },
+   {
+    "a": "Harte",
+    "b": "Orion",
+    "w": 3
+   },
+   {
+    "a": "Orion",
+    "b": "Webster",
+    "w": 3
+   },
+   {
+    "a": "Clara",
+    "b": "Henry",
+    "w": 3
+   },
+   {
+    "a": "Harte",
+    "b": "Jim",
+    "w": 3
+   },
+   {
+    "a": "John",
+    "b": "Orion",
+    "w": 3
+   },
+   {
+    "a": "Harte",
+    "b": "John",
+    "w": 3
+   }
+  ],
+  "slices": 10,
+  "method": "The most-named proper nouns in HathiTrust's per-page word counts (can include places). Two are linked when named on the same page 3+ times. Columns are tenths of the book."
+ }
+}

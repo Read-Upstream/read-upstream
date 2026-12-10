@@ -1,0 +1,751 @@
+{
+ "slug": "the-day-of-the-locust",
+ "source": {
+  "name": "HathiTrust",
+  "id": "mdp.49015001025403",
+  "title": "The day of the locust /",
+  "url": "https://babel.hathitrust.org/cgi/pt?id=mdp.49015001025403",
+  "edition": "1939"
+ },
+ "method": "word-counts",
+ "auto": true,
+ "role": "page",
+ "label": null,
+ "words": 53954,
+ "sentences": 4415,
+ "pages": 188,
+ "hours_silent": 3.6,
+ "hours_aloud": 6.0,
+ "difficulty": {
+  "fk_grade": 4.8,
+  "words_per_sentence": 12.2,
+  "median_sentence": null,
+  "long_sentence_share": null,
+  "syllables_per_word": 1.33
+ },
+ "dialogue_share": null,
+ "generated": "2026-12-10",
+ "vocabulary": {
+  "unique_words": 6713,
+  "ttr_1000": 0.441,
+  "rare_share": 0.0291,
+  "distinctive": [
+   {
+    "w": "motioned",
+    "n": 8
+   },
+   {
+    "w": "groaned",
+    "n": 9
+   },
+   {
+    "w": "dwarf",
+    "n": 63
+   },
+   {
+    "w": "beak",
+    "n": 13
+   },
+   {
+    "w": "leaned",
+    "n": 11
+   },
+   {
+    "w": "shouted",
+    "n": 23
+   },
+   {
+    "w": "trousers",
+    "n": 16
+   },
+   {
+    "w": "waiter",
+    "n": 13
+   },
+   {
+    "w": "laughed",
+    "n": 48
+   },
+   {
+    "w": "brandy",
+    "n": 8
+   },
+   {
+    "w": "stared",
+    "n": 9
+   },
+   {
+    "w": "smiled",
+    "n": 16
+   },
+   {
+    "w": "poured",
+    "n": 14
+   },
+   {
+    "w": "swell",
+    "n": 9
+   },
+   {
+    "w": "policeman",
+    "n": 11
+   },
+   {
+    "w": "lizard",
+    "n": 8
+   },
+   {
+    "w": "screamed",
+    "n": 9
+   },
+   {
+    "w": "canyon",
+    "n": 15
+   },
+   {
+    "w": "curb",
+    "n": 10
+   },
+   {
+    "w": "shook",
+    "n": 18
+   },
+   {
+    "w": "stove",
+    "n": 8
+   },
+   {
+    "w": "feathers",
+    "n": 9
+   },
+   {
+    "w": "climbed",
+    "n": 10
+   },
+   {
+    "w": "collar",
+    "n": 15
+   }
+  ],
+  "words_to_know": [
+   {
+    "w": "groaned",
+    "n": 9
+   },
+   {
+    "w": "motioned",
+    "n": 8
+   },
+   {
+    "w": "valise",
+    "n": 7
+   },
+   {
+    "w": "hurriedly",
+    "n": 7
+   },
+   {
+    "w": "hurried",
+    "n": 7
+   },
+   {
+    "w": "uneasily",
+    "n": 6
+   },
+   {
+    "w": "napkin",
+    "n": 6
+   },
+   {
+    "w": "mumbled",
+    "n": 6
+   },
+   {
+    "w": "gasped",
+    "n": 6
+   },
+   {
+    "w": "eucalyptus",
+    "n": 6
+   },
+   {
+    "w": "buttocks",
+    "n": 6
+   },
+   {
+    "w": "bookkeeper",
+    "n": 6
+   },
+   {
+    "w": "trembled",
+    "n": 5
+   },
+   {
+    "w": "stooped",
+    "n": 5
+   },
+   {
+    "w": "quail",
+    "n": 5
+   },
+   {
+    "w": "patted",
+    "n": 5
+   },
+   {
+    "w": "handkerchief",
+    "n": 5
+   },
+   {
+    "w": "gallant",
+    "n": 5
+   },
+   {
+    "w": "gaily",
+    "n": 5
+   },
+   {
+    "w": "bathrobe",
+    "n": 5
+   },
+   {
+    "w": "barked",
+    "n": 5
+   },
+   {
+    "w": "writhed",
+    "n": 4
+   },
+   {
+    "w": "weakly",
+    "n": 4
+   },
+   {
+    "w": "tiptoed",
+    "n": 4
+   },
+   {
+    "w": "tattered",
+    "n": 4
+   },
+   {
+    "w": "straightened",
+    "n": 4
+   },
+   {
+    "w": "skillet",
+    "n": 4
+   },
+   {
+    "w": "sighed",
+    "n": 4
+   },
+   {
+    "w": "roared",
+    "n": 4
+   },
+   {
+    "w": "pecked",
+    "n": 4
+   }
+  ]
+ },
+ "arc": {
+  "points": [
+   -0.81,
+   -0.784,
+   -0.679,
+   -0.565,
+   -0.497,
+   -0.436,
+   -0.385,
+   -0.283,
+   -0.155,
+   0.054,
+   0.237,
+   0.419,
+   0.503,
+   0.669,
+   0.905,
+   1.105,
+   1.29,
+   1.432,
+   1.457,
+   1.464,
+   1.282,
+   1.3,
+   1.213,
+   1.14,
+   1.047,
+   0.873,
+   0.742,
+   0.643,
+   0.548,
+   0.607,
+   0.483,
+   0.394,
+   0.257,
+   0.145,
+   0.097,
+   0.091,
+   0.151,
+   0.301,
+   0.45,
+   0.642,
+   0.875,
+   1.175,
+   1.42,
+   1.638,
+   1.736,
+   1.776,
+   1.634,
+   1.409,
+   1.167,
+   0.854,
+   0.437,
+   0.1,
+   -0.289,
+   -0.678,
+   -1.087,
+   -1.407,
+   -1.62,
+   -1.768,
+   -1.79,
+   -1.706,
+   -1.69,
+   -1.591,
+   -1.376,
+   -1.146,
+   -0.824,
+   -0.561,
+   -0.352,
+   -0.26,
+   -0.289,
+   -0.239,
+   -0.141,
+   -0.07,
+   0.11,
+   0.232,
+   0.332,
+   0.416,
+   0.46,
+   0.621,
+   0.781,
+   0.837,
+   0.733,
+   0.548,
+   0.33,
+   0.12,
+   -0.06,
+   -0.121,
+   -0.287,
+   -0.518,
+   -0.781,
+   -0.911,
+   -1.026,
+   -1.15,
+   -1.266,
+   -1.399,
+   -1.636,
+   -1.724,
+   -1.799,
+   -1.805,
+   -1.824,
+   -1.894
+  ],
+  "chapter_marks": [],
+  "method": "VADER word sentiment on each page's word counts (no text), 100 equal slices, smoothed, z-scored"
+ },
+ "cast": {
+  "nodes": [
+   {
+    "id": "Tod",
+    "mentions": 346,
+    "first_chapter": 1,
+    "by_chapter": [
+     8,
+     51,
+     20,
+     0,
+     42,
+     35,
+     45,
+     42,
+     56,
+     47
+    ]
+   },
+   {
+    "id": "Homer",
+    "mentions": 262,
+    "first_chapter": 1,
+    "by_chapter": [
+     2,
+     1,
+     34,
+     67,
+     1,
+     1,
+     44,
+     34,
+     47,
+     31
+    ]
+   },
+   {
+    "id": "Faye",
+    "mentions": 171,
+    "first_chapter": 1,
+    "by_chapter": [
+     1,
+     7,
+     9,
+     21,
+     26,
+     35,
+     15,
+     19,
+     33,
+     5
+    ]
+   },
+   {
+    "id": "Earle",
+    "mentions": 110,
+    "first_chapter": 5,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     0,
+     40,
+     6,
+     0,
+     32,
+     28,
+     4
+    ]
+   },
+   {
+    "id": "Harry",
+    "mentions": 68,
+    "first_chapter": 2,
+    "by_chapter": [
+     0,
+     1,
+     8,
+     38,
+     4,
+     14,
+     1,
+     0,
+     0,
+     2
+    ]
+   },
+   {
+    "id": "West",
+    "mentions": 52,
+    "first_chapter": 1,
+    "by_chapter": [
+     51,
+     0,
+     0,
+     1,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "id": "Claude",
+    "mentions": 50,
+    "first_chapter": 1,
+    "by_chapter": [
+     3,
+     8,
+     2,
+     0,
+     0,
+     0,
+     0,
+     21,
+     13,
+     3
+    ]
+   },
+   {
+    "id": "Miguel",
+    "mentions": 50,
+    "first_chapter": 5,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     0,
+     2,
+     0,
+     0,
+     35,
+     12,
+     1
+    ]
+   },
+   {
+    "id": "Greener",
+    "mentions": 29,
+    "first_chapter": 1,
+    "by_chapter": [
+     1,
+     6,
+     12,
+     6,
+     0,
+     3,
+     1,
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "id": "Abe",
+    "mentions": 26,
+    "first_chapter": 2,
+    "by_chapter": [
+     0,
+     12,
+     0,
+     0,
+     1,
+     1,
+     0,
+     8,
+     4,
+     0
+    ]
+   },
+   {
+    "id": "Hollywood",
+    "mentions": 24,
+    "first_chapter": 1,
+    "by_chapter": [
+     14,
+     3,
+     2,
+     0,
+     1,
+     2,
+     2,
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "id": "Calvin",
+    "mentions": 20,
+    "first_chapter": 5,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     0,
+     10,
+     0,
+     0,
+     0,
+     1,
+     9
+    ]
+   }
+  ],
+  "edges": [
+   {
+    "a": "Faye",
+    "b": "Tod",
+    "w": 60
+   },
+   {
+    "a": "Homer",
+    "b": "Tod",
+    "w": 44
+   },
+   {
+    "a": "Faye",
+    "b": "Homer",
+    "w": 40
+   },
+   {
+    "a": "Earle",
+    "b": "Tod",
+    "w": 34
+   },
+   {
+    "a": "Earle",
+    "b": "Faye",
+    "w": 26
+   },
+   {
+    "a": "Faye",
+    "b": "Harry",
+    "w": 24
+   },
+   {
+    "a": "Claude",
+    "b": "Tod",
+    "w": 20
+   },
+   {
+    "a": "Earle",
+    "b": "Miguel",
+    "w": 20
+   },
+   {
+    "a": "Harry",
+    "b": "Homer",
+    "w": 18
+   },
+   {
+    "a": "Miguel",
+    "b": "Tod",
+    "w": 17
+   },
+   {
+    "a": "Harry",
+    "b": "Tod",
+    "w": 15
+   },
+   {
+    "a": "Abe",
+    "b": "Tod",
+    "w": 14
+   },
+   {
+    "a": "Earle",
+    "b": "Homer",
+    "w": 13
+   },
+   {
+    "a": "Claude",
+    "b": "Earle",
+    "w": 13
+   },
+   {
+    "a": "Claude",
+    "b": "Miguel",
+    "w": 13
+   },
+   {
+    "a": "Faye",
+    "b": "Greener",
+    "w": 12
+   },
+   {
+    "a": "Faye",
+    "b": "Miguel",
+    "w": 11
+   },
+   {
+    "a": "Greener",
+    "b": "Harry",
+    "w": 10
+   },
+   {
+    "a": "Abe",
+    "b": "Earle",
+    "w": 10
+   },
+   {
+    "a": "Abe",
+    "b": "Miguel",
+    "w": 10
+   },
+   {
+    "a": "Claude",
+    "b": "Faye",
+    "w": 9
+   },
+   {
+    "a": "Claude",
+    "b": "Homer",
+    "w": 8
+   },
+   {
+    "a": "Greener",
+    "b": "Tod",
+    "w": 8
+   },
+   {
+    "a": "Abe",
+    "b": "Faye",
+    "w": 8
+   },
+   {
+    "a": "Abe",
+    "b": "Claude",
+    "w": 8
+   },
+   {
+    "a": "Greener",
+    "b": "Homer",
+    "w": 7
+   },
+   {
+    "a": "Homer",
+    "b": "Miguel",
+    "w": 7
+   },
+   {
+    "a": "Hollywood",
+    "b": "West",
+    "w": 6
+   },
+   {
+    "a": "Hollywood",
+    "b": "Tod",
+    "w": 6
+   },
+   {
+    "a": "Faye",
+    "b": "Hollywood",
+    "w": 6
+   },
+   {
+    "a": "Calvin",
+    "b": "Tod",
+    "w": 5
+   },
+   {
+    "a": "Calvin",
+    "b": "Earle",
+    "w": 5
+   },
+   {
+    "a": "Homer",
+    "b": "West",
+    "w": 3
+   },
+   {
+    "a": "Hollywood",
+    "b": "Homer",
+    "w": 3
+   },
+   {
+    "a": "Abe",
+    "b": "Greener",
+    "w": 3
+   },
+   {
+    "a": "Abe",
+    "b": "Homer",
+    "w": 3
+   }
+  ],
+  "slices": 10,
+  "method": "The most-named proper nouns in HathiTrust's per-page word counts (can include places). Two are linked when named on the same page 3+ times. Columns are tenths of the book."
+ }
+}

@@ -1,0 +1,702 @@
+{
+ "slug": "the-phantom-tollbooth",
+ "source": {
+  "name": "HathiTrust",
+  "id": "mdp.39015029838383",
+  "title": "The phantom tollbooth /",
+  "url": "https://babel.hathitrust.org/cgi/pt?id=mdp.39015029838383",
+  "edition": "1961"
+ },
+ "method": "word-counts",
+ "auto": true,
+ "role": "page",
+ "label": null,
+ "words": 43347,
+ "sentences": 2990,
+ "pages": 263,
+ "hours_silent": 2.9,
+ "hours_aloud": 4.8,
+ "difficulty": {
+  "fk_grade": 6.0,
+  "words_per_sentence": 14.5,
+  "median_sentence": null,
+  "long_sentence_share": null,
+  "syllables_per_word": 1.35
+ },
+ "dialogue_share": null,
+ "generated": "2026-12-10",
+ "vocabulary": {
+  "unique_words": 4717,
+  "ttr_1000": 0.427,
+  "rare_share": 0.0341,
+  "distinctive": [
+   {
+    "w": "tollbooth",
+    "n": 19
+   },
+   {
+    "w": "leaped",
+    "n": 15
+   },
+   {
+    "w": "growled",
+    "n": 11
+   },
+   {
+    "w": "impatiently",
+    "n": 13
+   },
+   {
+    "w": "gasped",
+    "n": 16
+   },
+   {
+    "w": "undersecretary",
+    "n": 10
+   },
+   {
+    "w": "inquired",
+    "n": 14
+   },
+   {
+    "w": "roared",
+    "n": 15
+   },
+   {
+    "w": "watchdog",
+    "n": 16
+   },
+   {
+    "w": "princesses",
+    "n": 19
+   },
+   {
+    "w": "shouted",
+    "n": 54
+   },
+   {
+    "w": "sighed",
+    "n": 11
+   },
+   {
+    "w": "exclaimed",
+    "n": 8
+   },
+   {
+    "w": "excitedly",
+    "n": 8
+   },
+   {
+    "w": "furiously",
+    "n": 10
+   },
+   {
+    "w": "stairway",
+    "n": 8
+   },
+   {
+    "w": "remarked",
+    "n": 16
+   },
+   {
+    "w": "angrily",
+    "n": 8
+   },
+   {
+    "w": "eagerly",
+    "n": 11
+   },
+   {
+    "w": "replied",
+    "n": 63
+   },
+   {
+    "w": "brightly",
+    "n": 9
+   },
+   {
+    "w": "neatly",
+    "n": 9
+   },
+   {
+    "w": "whispered",
+    "n": 8
+   },
+   {
+    "w": "softly",
+    "n": 17
+   }
+  ],
+  "words_to_know": [
+   {
+    "w": "tollbooth",
+    "n": 19
+   },
+   {
+    "w": "watchdog",
+    "n": 16
+   },
+   {
+    "w": "gasped",
+    "n": 16
+   },
+   {
+    "w": "roared",
+    "n": 15
+   },
+   {
+    "w": "leaped",
+    "n": 15
+   },
+   {
+    "w": "inquired",
+    "n": 14
+   },
+   {
+    "w": "impatiently",
+    "n": 13
+   },
+   {
+    "w": "sighed",
+    "n": 11
+   },
+   {
+    "w": "growled",
+    "n": 11
+   },
+   {
+    "w": "undersecretary",
+    "n": 10
+   },
+   {
+    "w": "furiously",
+    "n": 10
+   },
+   {
+    "w": "stairway",
+    "n": 8
+   },
+   {
+    "w": "exclaimed",
+    "n": 8
+   },
+   {
+    "w": "excitedly",
+    "n": 8
+   },
+   {
+    "w": "yawned",
+    "n": 7
+   },
+   {
+    "w": "unhappily",
+    "n": 7
+   },
+   {
+    "w": "midget",
+    "n": 7
+   },
+   {
+    "w": "bellowed",
+    "n": 7
+   },
+   {
+    "w": "barked",
+    "n": 7
+   },
+   {
+    "w": "assortment",
+    "n": 7
+   },
+   {
+    "w": "shuddered",
+    "n": 6
+   },
+   {
+    "w": "scolded",
+    "n": 6
+   },
+   {
+    "w": "recited",
+    "n": 6
+   },
+   {
+    "w": "mumbled",
+    "n": 6
+   },
+   {
+    "w": "clapped",
+    "n": 6
+   },
+   {
+    "w": "busily",
+    "n": 6
+   },
+   {
+    "w": "trumpets",
+    "n": 5
+   },
+   {
+    "w": "timidly",
+    "n": 5
+   },
+   {
+    "w": "thoughtfully",
+    "n": 5
+   },
+   {
+    "w": "striding",
+    "n": 5
+   }
+  ]
+ },
+ "arc": {
+  "points": [
+   0.133,
+   0.113,
+   0.115,
+   0.08,
+   0.039,
+   -0.052,
+   0.017,
+   0.097,
+   0.194,
+   0.273,
+   0.309,
+   0.316,
+   0.312,
+   0.265,
+   0.123,
+   -0.117,
+   -0.398,
+   -0.542,
+   -0.652,
+   -0.762,
+   -0.835,
+   -0.855,
+   -0.791,
+   -0.719,
+   -0.554,
+   -0.301,
+   -0.208,
+   -0.084,
+   0.072,
+   0.202,
+   0.36,
+   0.482,
+   0.678,
+   0.818,
+   0.943,
+   1.134,
+   1.279,
+   1.324,
+   1.329,
+   1.248,
+   1.187,
+   1.036,
+   0.78,
+   0.415,
+   0.039,
+   -0.324,
+   -0.559,
+   -0.687,
+   -0.768,
+   -0.867,
+   -0.893,
+   -0.81,
+   -0.631,
+   -0.488,
+   -0.401,
+   -0.385,
+   -0.441,
+   -0.404,
+   -0.338,
+   -0.28,
+   -0.234,
+   -0.212,
+   -0.118,
+   0.035,
+   0.245,
+   0.433,
+   0.454,
+   0.369,
+   0.238,
+   0.151,
+   0.063,
+   -0.135,
+   -0.388,
+   -0.729,
+   -1.029,
+   -1.283,
+   -1.384,
+   -1.397,
+   -1.561,
+   -1.724,
+   -1.781,
+   -1.766,
+   -1.721,
+   -1.672,
+   -1.464,
+   -1.27,
+   -1.104,
+   -0.776,
+   -0.392,
+   -0.019,
+   0.365,
+   0.882,
+   1.433,
+   1.781,
+   2.057,
+   2.298,
+   2.469,
+   2.616,
+   2.774,
+   2.924
+  ],
+  "chapter_marks": [],
+  "method": "VADER word sentiment on each page's word counts (no text), 100 equal slices, smoothed, z-scored"
+ },
+ "cast": {
+  "nodes": [
+   {
+    "id": "Milo",
+    "mentions": 469,
+    "first_chapter": 1,
+    "by_chapter": [
+     42,
+     60,
+     48,
+     49,
+     40,
+     39,
+     52,
+     61,
+     41,
+     37
+    ]
+   },
+   {
+    "id": "Tock",
+    "mentions": 138,
+    "first_chapter": 1,
+    "by_chapter": [
+     6,
+     20,
+     11,
+     17,
+     15,
+     8,
+     13,
+     19,
+     17,
+     12
+    ]
+   },
+   {
+    "id": "Humbug",
+    "mentions": 121,
+    "first_chapter": 1,
+    "by_chapter": [
+     1,
+     13,
+     12,
+     21,
+     9,
+     8,
+     16,
+     16,
+     15,
+     10
+    ]
+   },
+   {
+    "id": "Mathemagician",
+    "mentions": 53,
+    "first_chapter": 3,
+    "by_chapter": [
+     0,
+     0,
+     2,
+     0,
+     0,
+     0,
+     18,
+     19,
+     0,
+     14
+    ]
+   },
+   {
+    "id": "Alec",
+    "mentions": 37,
+    "first_chapter": 4,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     25,
+     8,
+     0,
+     0,
+     0,
+     0,
+     4
+    ]
+   },
+   {
+    "id": "Rhyme",
+    "mentions": 28,
+    "first_chapter": 1,
+    "by_chapter": [
+     1,
+     0,
+     7,
+     1,
+     0,
+     2,
+     0,
+     2,
+     8,
+     7
+    ]
+   },
+   {
+    "id": "Azaz",
+    "mentions": 27,
+    "first_chapter": 2,
+    "by_chapter": [
+     0,
+     1,
+     7,
+     3,
+     1,
+     0,
+     0,
+     3,
+     1,
+     11
+    ]
+   },
+   {
+    "id": "Dodecahedron",
+    "mentions": 26,
+    "first_chapter": 1,
+    "by_chapter": [
+     1,
+     0,
+     0,
+     0,
+     0,
+     0,
+     23,
+     2,
+     0,
+     0
+    ]
+   },
+   {
+    "id": "Soundkeeper",
+    "mentions": 21,
+    "first_chapter": 6,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     18,
+     0,
+     0,
+     0,
+     3
+    ]
+   },
+   {
+    "id": "Dictionopolis",
+    "mentions": 19,
+    "first_chapter": 1,
+    "by_chapter": [
+     8,
+     4,
+     3,
+     2,
+     0,
+     0,
+     0,
+     1,
+     0,
+     1
+    ]
+   }
+  ],
+  "edges": [
+   {
+    "a": "Milo",
+    "b": "Tock",
+    "w": 97
+   },
+   {
+    "a": "Humbug",
+    "b": "Milo",
+    "w": 81
+   },
+   {
+    "a": "Humbug",
+    "b": "Tock",
+    "w": 60
+   },
+   {
+    "a": "Mathemagician",
+    "b": "Milo",
+    "w": 21
+   },
+   {
+    "a": "Azaz",
+    "b": "Milo",
+    "w": 19
+   },
+   {
+    "a": "Milo",
+    "b": "Rhyme",
+    "w": 19
+   },
+   {
+    "a": "Alec",
+    "b": "Milo",
+    "w": 18
+   },
+   {
+    "a": "Dodecahedron",
+    "b": "Milo",
+    "w": 14
+   },
+   {
+    "a": "Humbug",
+    "b": "Mathemagician",
+    "w": 14
+   },
+   {
+    "a": "Dictionopolis",
+    "b": "Milo",
+    "w": 13
+   },
+   {
+    "a": "Rhyme",
+    "b": "Tock",
+    "w": 13
+   },
+   {
+    "a": "Azaz",
+    "b": "Humbug",
+    "w": 13
+   },
+   {
+    "a": "Milo",
+    "b": "Soundkeeper",
+    "w": 12
+   },
+   {
+    "a": "Azaz",
+    "b": "Mathemagician",
+    "w": 11
+   },
+   {
+    "a": "Dodecahedron",
+    "b": "Humbug",
+    "w": 10
+   },
+   {
+    "a": "Humbug",
+    "b": "Rhyme",
+    "w": 10
+   },
+   {
+    "a": "Alec",
+    "b": "Tock",
+    "w": 10
+   },
+   {
+    "a": "Alec",
+    "b": "Humbug",
+    "w": 10
+   },
+   {
+    "a": "Mathemagician",
+    "b": "Tock",
+    "w": 10
+   },
+   {
+    "a": "Azaz",
+    "b": "Tock",
+    "w": 9
+   },
+   {
+    "a": "Humbug",
+    "b": "Soundkeeper",
+    "w": 6
+   },
+   {
+    "a": "Dodecahedron",
+    "b": "Tock",
+    "w": 6
+   },
+   {
+    "a": "Dodecahedron",
+    "b": "Mathemagician",
+    "w": 6
+   },
+   {
+    "a": "Azaz",
+    "b": "Dictionopolis",
+    "w": 5
+   },
+   {
+    "a": "Mathemagician",
+    "b": "Rhyme",
+    "w": 5
+   },
+   {
+    "a": "Azaz",
+    "b": "Rhyme",
+    "w": 5
+   },
+   {
+    "a": "Dictionopolis",
+    "b": "Humbug",
+    "w": 4
+   },
+   {
+    "a": "Dictionopolis",
+    "b": "Tock",
+    "w": 4
+   },
+   {
+    "a": "Dictionopolis",
+    "b": "Rhyme",
+    "w": 3
+   },
+   {
+    "a": "Dictionopolis",
+    "b": "Mathemagician",
+    "w": 3
+   },
+   {
+    "a": "Alec",
+    "b": "Rhyme",
+    "w": 3
+   },
+   {
+    "a": "Mathemagician",
+    "b": "Soundkeeper",
+    "w": 3
+   },
+   {
+    "a": "Azaz",
+    "b": "Soundkeeper",
+    "w": 3
+   }
+  ],
+  "slices": 10,
+  "method": "The most-named proper nouns in HathiTrust's per-page word counts (can include places). Two are linked when named on the same page 3+ times. Columns are tenths of the book."
+ }
+}

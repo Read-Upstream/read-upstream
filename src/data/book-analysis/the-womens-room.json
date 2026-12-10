@@ -1,0 +1,741 @@
+{
+ "slug": "the-womens-room",
+ "source": {
+  "name": "HathiTrust",
+  "id": "mdp.39015046464940",
+  "title": "The women's room /",
+  "url": "https://babel.hathitrust.org/cgi/pt?id=mdp.39015046464940",
+  "edition": "1977"
+ },
+ "method": "word-counts",
+ "auto": true,
+ "role": "page",
+ "label": null,
+ "words": 229761,
+ "sentences": 18483,
+ "pages": 468,
+ "hours_silent": 15.3,
+ "hours_aloud": 25.5,
+ "difficulty": {
+  "fk_grade": 4.9,
+  "words_per_sentence": 12.4,
+  "median_sentence": null,
+  "long_sentence_share": null,
+  "syllables_per_word": 1.32
+ },
+ "dialogue_share": null,
+ "generated": "2026-12-10",
+ "vocabulary": {
+  "unique_words": 12801,
+  "ttr_1000": 0.408,
+  "rare_share": 0.0239,
+  "distinctive": [
+   {
+    "w": "orals",
+    "n": 18
+   },
+   {
+    "w": "stiffly",
+    "n": 12
+   },
+   {
+    "w": "playpen",
+    "n": 15
+   },
+   {
+    "w": "leaped",
+    "n": 34
+   },
+   {
+    "w": "gazed",
+    "n": 36
+   },
+   {
+    "w": "shrieked",
+    "n": 11
+   },
+   {
+    "w": "sipped",
+    "n": 22
+   },
+   {
+    "w": "wearily",
+    "n": 9
+   },
+   {
+    "w": "uneasily",
+    "n": 8
+   },
+   {
+    "w": "giggled",
+    "n": 29
+   },
+   {
+    "w": "crowed",
+    "n": 9
+   },
+   {
+    "w": "grimly",
+    "n": 13
+   },
+   {
+    "w": "murmured",
+    "n": 12
+   },
+   {
+    "w": "grinned",
+    "n": 25
+   },
+   {
+    "w": "glowed",
+    "n": 14
+   },
+   {
+    "w": "fairyland",
+    "n": 8
+   },
+   {
+    "w": "coldly",
+    "n": 15
+   },
+   {
+    "w": "wailed",
+    "n": 8
+   },
+   {
+    "w": "caressed",
+    "n": 9
+   },
+   {
+    "w": "sighed",
+    "n": 36
+   },
+   {
+    "w": "shrugged",
+    "n": 50
+   },
+   {
+    "w": "glanced",
+    "n": 31
+   },
+   {
+    "w": "glared",
+    "n": 8
+   },
+   {
+    "w": "clutched",
+    "n": 10
+   }
+  ],
+  "words_to_know": [
+   {
+    "w": "sighed",
+    "n": 36
+   },
+   {
+    "w": "gazed",
+    "n": 36
+   },
+   {
+    "w": "leaped",
+    "n": 34
+   },
+   {
+    "w": "glanced",
+    "n": 31
+   },
+   {
+    "w": "giggled",
+    "n": 29
+   },
+   {
+    "w": "grinned",
+    "n": 25
+   },
+   {
+    "w": "gazing",
+    "n": 24
+   },
+   {
+    "w": "sipped",
+    "n": 22
+   },
+   {
+    "w": "lighted",
+    "n": 22
+   },
+   {
+    "w": "nervously",
+    "n": 18
+   },
+   {
+    "w": "insides",
+    "n": 18
+   },
+   {
+    "w": "giggling",
+    "n": 17
+   },
+   {
+    "w": "exclaimed",
+    "n": 17
+   },
+   {
+    "w": "someplace",
+    "n": 15
+   },
+   {
+    "w": "shabby",
+    "n": 15
+   },
+   {
+    "w": "playpen",
+    "n": 15
+   },
+   {
+    "w": "dialed",
+    "n": 15
+   },
+   {
+    "w": "coldly",
+    "n": 15
+   },
+   {
+    "w": "glowed",
+    "n": 14
+   },
+   {
+    "w": "bitterly",
+    "n": 14
+   },
+   {
+    "w": "puzzled",
+    "n": 13
+   },
+   {
+    "w": "grimly",
+    "n": 13
+   },
+   {
+    "w": "stiffly",
+    "n": 12
+   },
+   {
+    "w": "murmured",
+    "n": 12
+   },
+   {
+    "w": "humming",
+    "n": 12
+   },
+   {
+    "w": "gasped",
+    "n": 12
+   },
+   {
+    "w": "shrieked",
+    "n": 11
+   },
+   {
+    "w": "shone",
+    "n": 11
+   },
+   {
+    "w": "niggers",
+    "n": 11
+   },
+   {
+    "w": "muttering",
+    "n": 11
+   }
+  ]
+ },
+ "arc": {
+  "points": [
+   -0.949,
+   -0.971,
+   -1.005,
+   -0.99,
+   -0.983,
+   -0.968,
+   -0.954,
+   -0.959,
+   -0.875,
+   -0.694,
+   -0.516,
+   -0.295,
+   -0.103,
+   0.14,
+   0.357,
+   0.569,
+   0.835,
+   1.015,
+   1.136,
+   1.277,
+   1.408,
+   1.517,
+   1.531,
+   1.507,
+   1.528,
+   1.449,
+   1.387,
+   1.255,
+   0.995,
+   0.691,
+   0.411,
+   0.166,
+   -0.012,
+   -0.28,
+   -0.508,
+   -0.758,
+   -0.918,
+   -0.957,
+   -0.953,
+   -1.02,
+   -1.067,
+   -1.136,
+   -1.126,
+   -1.075,
+   -0.95,
+   -0.808,
+   -0.681,
+   -0.66,
+   -0.523,
+   -0.384,
+   -0.242,
+   -0.134,
+   -0.076,
+   -0.055,
+   -0.072,
+   -0.086,
+   0.091,
+   0.231,
+   0.35,
+   0.475,
+   0.662,
+   0.849,
+   1.038,
+   1.22,
+   1.396,
+   1.418,
+   1.42,
+   1.422,
+   1.459,
+   1.391,
+   1.375,
+   1.316,
+   1.262,
+   1.139,
+   1.023,
+   0.856,
+   0.749,
+   0.532,
+   0.312,
+   -0.004,
+   -0.329,
+   -0.732,
+   -1.077,
+   -1.361,
+   -1.559,
+   -1.815,
+   -1.928,
+   -1.987,
+   -1.916,
+   -1.767,
+   -1.478,
+   -1.156,
+   -0.798,
+   -0.465,
+   -0.122,
+   0.086,
+   0.277,
+   0.434,
+   0.59,
+   0.691
+  ],
+  "chapter_marks": [],
+  "method": "VADER word sentiment on each page's word counts (no text), 100 equal slices, smoothed, z-scored"
+ },
+ "cast": {
+  "nodes": [
+   {
+    "id": "Mira",
+    "mentions": 1217,
+    "first_chapter": 1,
+    "by_chapter": [
+     82,
+     91,
+     213,
+     150,
+     142,
+     162,
+     145,
+     102,
+     46,
+     84
+    ]
+   },
+   {
+    "id": "Iso",
+    "mentions": 393,
+    "first_chapter": 1,
+    "by_chapter": [
+     1,
+     3,
+     2,
+     0,
+     11,
+     98,
+     30,
+     77,
+     46,
+     125
+    ]
+   },
+   {
+    "id": "Chris",
+    "mentions": 346,
+    "first_chapter": 6,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     41,
+     38,
+     20,
+     189,
+     58
+    ]
+   },
+   {
+    "id": "Kyla",
+    "mentions": 220,
+    "first_chapter": 1,
+    "by_chapter": [
+     3,
+     11,
+     4,
+     0,
+     18,
+     23,
+     10,
+     59,
+     32,
+     60
+    ]
+   },
+   {
+    "id": "Lily",
+    "mentions": 194,
+    "first_chapter": 1,
+    "by_chapter": [
+     1,
+     2,
+     5,
+     152,
+     32,
+     1,
+     0,
+     0,
+     0,
+     1
+    ]
+   },
+   {
+    "id": "Ben",
+    "mentions": 192,
+    "first_chapter": 7,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     94,
+     41,
+     14,
+     43
+    ]
+   },
+   {
+    "id": "Clarissa",
+    "mentions": 182,
+    "first_chapter": 1,
+    "by_chapter": [
+     2,
+     7,
+     3,
+     0,
+     9,
+     1,
+     23,
+     19,
+     27,
+     91
+    ]
+   },
+   {
+    "id": "Martha",
+    "mentions": 180,
+    "first_chapter": 1,
+    "by_chapter": [
+     4,
+     2,
+     6,
+     69,
+     95,
+     0,
+     2,
+     0,
+     1,
+     1
+    ]
+   },
+   {
+    "id": "Bliss",
+    "mentions": 157,
+    "first_chapter": 2,
+    "by_chapter": [
+     0,
+     17,
+     136,
+     2,
+     0,
+     0,
+     2,
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "id": "Adele",
+    "mentions": 149,
+    "first_chapter": 2,
+    "by_chapter": [
+     0,
+     66,
+     81,
+     0,
+     1,
+     0,
+     1,
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "id": "Harley",
+    "mentions": 123,
+    "first_chapter": 2,
+    "by_chapter": [
+     0,
+     3,
+     1,
+     0,
+     0,
+     11,
+     10,
+     34,
+     31,
+     33
+    ]
+   },
+   {
+    "id": "Carl",
+    "mentions": 101,
+    "first_chapter": 2,
+    "by_chapter": [
+     0,
+     1,
+     0,
+     88,
+     12,
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   }
+  ],
+  "edges": [
+   {
+    "a": "Iso",
+    "b": "Mira",
+    "w": 88
+   },
+   {
+    "a": "Kyla",
+    "b": "Mira",
+    "w": 65
+   },
+   {
+    "a": "Ben",
+    "b": "Mira",
+    "w": 62
+   },
+   {
+    "a": "Iso",
+    "b": "Kyla",
+    "w": 59
+   },
+   {
+    "a": "Clarissa",
+    "b": "Mira",
+    "w": 52
+   },
+   {
+    "a": "Clarissa",
+    "b": "Iso",
+    "w": 50
+   },
+   {
+    "a": "Clarissa",
+    "b": "Kyla",
+    "w": 48
+   },
+   {
+    "a": "Chris",
+    "b": "Mira",
+    "w": 45
+   },
+   {
+    "a": "Martha",
+    "b": "Mira",
+    "w": 44
+   },
+   {
+    "a": "Harley",
+    "b": "Mira",
+    "w": 37
+   },
+   {
+    "a": "Harley",
+    "b": "Iso",
+    "w": 36
+   },
+   {
+    "a": "Harley",
+    "b": "Kyla",
+    "w": 34
+   },
+   {
+    "a": "Bliss",
+    "b": "Mira",
+    "w": 34
+   },
+   {
+    "a": "Lily",
+    "b": "Mira",
+    "w": 33
+   },
+   {
+    "a": "Adele",
+    "b": "Mira",
+    "w": 30
+   },
+   {
+    "a": "Adele",
+    "b": "Bliss",
+    "w": 27
+   },
+   {
+    "a": "Ben",
+    "b": "Iso",
+    "w": 26
+   },
+   {
+    "a": "Carl",
+    "b": "Lily",
+    "w": 25
+   },
+   {
+    "a": "Chris",
+    "b": "Iso",
+    "w": 24
+   },
+   {
+    "a": "Lily",
+    "b": "Martha",
+    "w": 22
+   },
+   {
+    "a": "Clarissa",
+    "b": "Harley",
+    "w": 20
+   },
+   {
+    "a": "Ben",
+    "b": "Chris",
+    "w": 20
+   },
+   {
+    "a": "Ben",
+    "b": "Clarissa",
+    "w": 20
+   },
+   {
+    "a": "Ben",
+    "b": "Kyla",
+    "w": 18
+   },
+   {
+    "a": "Carl",
+    "b": "Mira",
+    "w": 17
+   },
+   {
+    "a": "Ben",
+    "b": "Harley",
+    "w": 13
+   },
+   {
+    "a": "Carl",
+    "b": "Martha",
+    "w": 11
+   },
+   {
+    "a": "Chris",
+    "b": "Kyla",
+    "w": 9
+   },
+   {
+    "a": "Chris",
+    "b": "Clarissa",
+    "w": 7
+   },
+   {
+    "a": "Chris",
+    "b": "Harley",
+    "w": 7
+   },
+   {
+    "a": "Bliss",
+    "b": "Martha",
+    "w": 5
+   },
+   {
+    "a": "Adele",
+    "b": "Lily",
+    "w": 4
+   },
+   {
+    "a": "Adele",
+    "b": "Martha",
+    "w": 4
+   },
+   {
+    "a": "Bliss",
+    "b": "Lily",
+    "w": 3
+   }
+  ],
+  "slices": 10,
+  "method": "The most-named proper nouns in HathiTrust's per-page word counts (can include places). Two are linked when named on the same page 3+ times. Columns are tenths of the book."
+ }
+}

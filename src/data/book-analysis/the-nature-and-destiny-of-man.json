@@ -1,0 +1,756 @@
+{
+ "slug": "the-nature-and-destiny-of-man",
+ "source": {
+  "name": "HathiTrust",
+  "id": "mdp.39015001649444",
+  "title": "The nature and destiny of man : a Christian interpretation. By Reinhold Niebuhr.",
+  "url": "https://babel.hathitrust.org/cgi/pt?id=mdp.39015001649444",
+  "edition": "1949"
+ },
+ "method": "word-counts",
+ "auto": true,
+ "role": "page",
+ "label": null,
+ "words": 224045,
+ "sentences": 9290,
+ "pages": 643,
+ "hours_silent": 14.9,
+ "hours_aloud": 24.9,
+ "difficulty": {
+  "fk_grade": 13.3,
+  "words_per_sentence": 24.1,
+  "median_sentence": null,
+  "long_sentence_share": null,
+  "syllables_per_word": 1.65
+ },
+ "dialogue_share": null,
+ "generated": "2026-12-10",
+ "vocabulary": {
+  "unique_words": 10379,
+  "ttr_1000": 0.383,
+  "rare_share": 0.042,
+  "distinctive": [
+   {
+    "w": "finiteness",
+    "n": 154
+   },
+   {
+    "w": "innocency",
+    "n": 37
+   },
+   {
+    "w": "literalistic",
+    "n": 18
+   },
+   {
+    "w": "sinlessness",
+    "n": 18
+   },
+   {
+    "w": "profounder",
+    "n": 11
+   },
+   {
+    "w": "unqualifiedly",
+    "n": 9
+   },
+   {
+    "w": "universalistic",
+    "n": 13
+   },
+   {
+    "w": "unities",
+    "n": 27
+   },
+   {
+    "w": "justitia",
+    "n": 21
+   },
+   {
+    "w": "rationalistic",
+    "n": 33
+   },
+   {
+    "w": "unconditioned",
+    "n": 46
+   },
+   {
+    "w": "disinterestedness",
+    "n": 9
+   },
+   {
+    "w": "fellowmen",
+    "n": 12
+   },
+   {
+    "w": "pretension",
+    "n": 61
+   },
+   {
+    "w": "donum",
+    "n": 8
+   },
+   {
+    "w": "pietistic",
+    "n": 10
+   },
+   {
+    "w": "egoistic",
+    "n": 39
+   },
+   {
+    "w": "profoundest",
+    "n": 10
+   },
+   {
+    "w": "obscurities",
+    "n": 12
+   },
+   {
+    "w": "transmutes",
+    "n": 10
+   },
+   {
+    "w": "deification",
+    "n": 26
+   },
+   {
+    "w": "antinomianism",
+    "n": 8
+   },
+   {
+    "w": "presuppositions",
+    "n": 40
+   },
+   {
+    "w": "sinfulness",
+    "n": 26
+   }
+  ],
+  "words_to_know": [
+   {
+    "w": "individuality",
+    "n": 164
+   },
+   {
+    "w": "transcendence",
+    "n": 124
+   },
+   {
+    "w": "prophetic",
+    "n": 116
+   },
+   {
+    "w": "transcends",
+    "n": 106
+   },
+   {
+    "w": "transcendent",
+    "n": 76
+   },
+   {
+    "w": "naturalism",
+    "n": 71
+   },
+   {
+    "w": "impulses",
+    "n": 71
+   },
+   {
+    "w": "rationalism",
+    "n": 70
+   },
+   {
+    "w": "pretensions",
+    "n": 69
+   },
+   {
+    "w": "conceptions",
+    "n": 66
+   },
+   {
+    "w": "idealism",
+    "n": 62
+   },
+   {
+    "w": "romanticism",
+    "n": 61
+   },
+   {
+    "w": "pretension",
+    "n": 61
+   },
+   {
+    "w": "doctrines",
+    "n": 57
+   },
+   {
+    "w": "sensuality",
+    "n": 55
+   },
+   {
+    "w": "transcend",
+    "n": 54
+   },
+   {
+    "w": "sectarian",
+    "n": 52
+   },
+   {
+    "w": "sanctification",
+    "n": 50
+   },
+   {
+    "w": "uniqueness",
+    "n": 48
+   },
+   {
+    "w": "mysticism",
+    "n": 48
+   },
+   {
+    "w": "unconditioned",
+    "n": 46
+   },
+   {
+    "w": "obscured",
+    "n": 46
+   },
+   {
+    "w": "sects",
+    "n": 43
+   },
+   {
+    "w": "perils",
+    "n": 43
+   },
+   {
+    "w": "presuppositions",
+    "n": 40
+   },
+   {
+    "w": "egoistic",
+    "n": 39
+   },
+   {
+    "w": "toleration",
+    "n": 38
+   },
+   {
+    "w": "idealistic",
+    "n": 38
+   },
+   {
+    "w": "agape",
+    "n": 36
+   },
+   {
+    "w": "naturalistic",
+    "n": 34
+   }
+  ]
+ },
+ "arc": {
+  "points": [
+   0.176,
+   0.181,
+   0.195,
+   0.213,
+   0.235,
+   0.286,
+   0.311,
+   0.278,
+   0.282,
+   0.345,
+   0.382,
+   0.404,
+   0.424,
+   0.439,
+   0.434,
+   0.429,
+   0.529,
+   0.634,
+   0.674,
+   0.681,
+   0.639,
+   0.561,
+   0.459,
+   0.331,
+   0.185,
+   -0.093,
+   -0.434,
+   -0.776,
+   -1.083,
+   -1.297,
+   -1.493,
+   -1.702,
+   -1.885,
+   -2.061,
+   -2.174,
+   -2.22,
+   -2.229,
+   -2.211,
+   -2.186,
+   -2.088,
+   -1.911,
+   -1.737,
+   -1.543,
+   -1.289,
+   -1.082,
+   -0.862,
+   -0.682,
+   -0.608,
+   -0.623,
+   -0.664,
+   -0.625,
+   -0.509,
+   -0.409,
+   -0.245,
+   -0.072,
+   0.177,
+   0.53,
+   0.91,
+   1.265,
+   1.546,
+   1.709,
+   1.793,
+   1.807,
+   1.781,
+   1.661,
+   1.482,
+   1.335,
+   1.195,
+   1.033,
+   0.916,
+   0.847,
+   0.776,
+   0.726,
+   0.709,
+   0.719,
+   0.654,
+   0.556,
+   0.512,
+   0.448,
+   0.403,
+   0.435,
+   0.428,
+   0.387,
+   0.346,
+   0.379,
+   0.449,
+   0.46,
+   0.505,
+   0.463,
+   0.324,
+   0.191,
+   0.117,
+   0.018,
+   -0.126,
+   -0.268,
+   -0.364,
+   -0.48,
+   -0.548,
+   -0.567,
+   -0.552
+  ],
+  "chapter_marks": [],
+  "method": "VADER word sentiment on each page's word counts (no text), 100 equal slices, smoothed, z-scored"
+ },
+ "cast": {
+  "nodes": [
+   {
+    "id": "Renaissance",
+    "mentions": 192,
+    "first_chapter": 1,
+    "by_chapter": [
+     30,
+     16,
+     4,
+     3,
+     7,
+     0,
+     2,
+     93,
+     31,
+     6
+    ]
+   },
+   {
+    "id": "Christianity",
+    "mentions": 146,
+    "first_chapter": 1,
+    "by_chapter": [
+     21,
+     12,
+     27,
+     20,
+     7,
+     18,
+     16,
+     12,
+     7,
+     6
+    ]
+   },
+   {
+    "id": "Pauline",
+    "mentions": 92,
+    "first_chapter": 3,
+    "by_chapter": [
+     0,
+     0,
+     9,
+     17,
+     13,
+     5,
+     38,
+     5,
+     3,
+     2
+    ]
+   },
+   {
+    "id": "Augustine",
+    "mentions": 87,
+    "first_chapter": 3,
+    "by_chapter": [
+     0,
+     0,
+     25,
+     19,
+     6,
+     1,
+     12,
+     14,
+     0,
+     10
+    ]
+   },
+   {
+    "id": "Luther",
+    "mentions": 76,
+    "first_chapter": 1,
+    "by_chapter": [
+     1,
+     3,
+     11,
+     14,
+     3,
+     0,
+     3,
+     28,
+     7,
+     6
+    ]
+   },
+   {
+    "id": "Paul",
+    "mentions": 73,
+    "first_chapter": 1,
+    "by_chapter": [
+     2,
+     0,
+     12,
+     10,
+     10,
+     7,
+     23,
+     1,
+     1,
+     7
+    ]
+   },
+   {
+    "id": "Testament",
+    "mentions": 66,
+    "first_chapter": 3,
+    "by_chapter": [
+     0,
+     0,
+     14,
+     2,
+     0,
+     14,
+     14,
+     5,
+     2,
+     15
+    ]
+   },
+   {
+    "id": "Adam",
+    "mentions": 63,
+    "first_chapter": 2,
+    "by_chapter": [
+     0,
+     3,
+     10,
+     1,
+     19,
+     2,
+     21,
+     4,
+     0,
+     3
+    ]
+   },
+   {
+    "id": "Israel",
+    "mentions": 62,
+    "first_chapter": 3,
+    "by_chapter": [
+     0,
+     0,
+     13,
+     9,
+     0,
+     36,
+     0,
+     2,
+     0,
+     2
+    ]
+   },
+   {
+    "id": "John",
+    "mentions": 58,
+    "first_chapter": 1,
+    "by_chapter": [
+     1,
+     9,
+     1,
+     1,
+     0,
+     2,
+     10,
+     3,
+     9,
+     22
+    ]
+   },
+   {
+    "id": "Cross",
+    "mentions": 47,
+    "first_chapter": 3,
+    "by_chapter": [
+     0,
+     0,
+     2,
+     0,
+     1,
+     13,
+     29,
+     0,
+     0,
+     2
+    ]
+   },
+   {
+    "id": "Catholicism",
+    "mentions": 45,
+    "first_chapter": 1,
+    "by_chapter": [
+     3,
+     0,
+     4,
+     3,
+     2,
+     0,
+     3,
+     13,
+     12,
+     5
+    ]
+   }
+  ],
+  "edges": [
+   {
+    "a": "Paul",
+    "b": "Pauline",
+    "w": 20
+   },
+   {
+    "a": "Augustine",
+    "b": "Pauline",
+    "w": 16
+   },
+   {
+    "a": "Christianity",
+    "b": "Renaissance",
+    "w": 15
+   },
+   {
+    "a": "Paul",
+    "b": "Testament",
+    "w": 15
+   },
+   {
+    "a": "Catholicism",
+    "b": "Renaissance",
+    "w": 12
+   },
+   {
+    "a": "Christianity",
+    "b": "Pauline",
+    "w": 11
+   },
+   {
+    "a": "Augustine",
+    "b": "Christianity",
+    "w": 11
+   },
+   {
+    "a": "Christianity",
+    "b": "Paul",
+    "w": 10
+   },
+   {
+    "a": "Christianity",
+    "b": "Testament",
+    "w": 10
+   },
+   {
+    "a": "Pauline",
+    "b": "Testament",
+    "w": 9
+   },
+   {
+    "a": "John",
+    "b": "Paul",
+    "w": 8
+   },
+   {
+    "a": "Adam",
+    "b": "Paul",
+    "w": 8
+   },
+   {
+    "a": "Luther",
+    "b": "Pauline",
+    "w": 8
+   },
+   {
+    "a": "John",
+    "b": "Renaissance",
+    "w": 7
+   },
+   {
+    "a": "Israel",
+    "b": "Testament",
+    "w": 7
+   },
+   {
+    "a": "Adam",
+    "b": "Christianity",
+    "w": 7
+   },
+   {
+    "a": "Christianity",
+    "b": "Cross",
+    "w": 7
+   },
+   {
+    "a": "Adam",
+    "b": "Augustine",
+    "w": 6
+   },
+   {
+    "a": "Christianity",
+    "b": "John",
+    "w": 5
+   },
+   {
+    "a": "Augustine",
+    "b": "Paul",
+    "w": 5
+   },
+   {
+    "a": "Adam",
+    "b": "Catholicism",
+    "w": 5
+   },
+   {
+    "a": "Adam",
+    "b": "Pauline",
+    "w": 5
+   },
+   {
+    "a": "Cross",
+    "b": "Paul",
+    "w": 5
+   },
+   {
+    "a": "Adam",
+    "b": "Cross",
+    "w": 5
+   },
+   {
+    "a": "Cross",
+    "b": "Testament",
+    "w": 4
+   },
+   {
+    "a": "Catholicism",
+    "b": "Luther",
+    "w": 4
+   },
+   {
+    "a": "Luther",
+    "b": "Paul",
+    "w": 4
+   },
+   {
+    "a": "Luther",
+    "b": "Renaissance",
+    "w": 4
+   },
+   {
+    "a": "Catholicism",
+    "b": "Pauline",
+    "w": 4
+   },
+   {
+    "a": "Israel",
+    "b": "Paul",
+    "w": 4
+   },
+   {
+    "a": "Adam",
+    "b": "Testament",
+    "w": 4
+   },
+   {
+    "a": "Catholicism",
+    "b": "Christianity",
+    "w": 3
+   },
+   {
+    "a": "Augustine",
+    "b": "Testament",
+    "w": 3
+   },
+   {
+    "a": "Adam",
+    "b": "Luther",
+    "w": 3
+   },
+   {
+    "a": "Cross",
+    "b": "John",
+    "w": 3
+   },
+   {
+    "a": "John",
+    "b": "Testament",
+    "w": 3
+   },
+   {
+    "a": "John",
+    "b": "Luther",
+    "w": 3
+   }
+  ],
+  "slices": 10,
+  "method": "The most-named proper nouns in HathiTrust's per-page word counts (can include places). Two are linked when named on the same page 3+ times. Columns are tenths of the book."
+ }
+}

@@ -1,0 +1,801 @@
+{
+ "slug": "capital-city",
+ "source": {
+  "name": "HathiTrust",
+  "id": "ucbk.ark:/28722/h2gm8233b",
+  "title": "Capital city : gentrification and the real estate state /",
+  "url": "https://babel.hathitrust.org/cgi/pt?id=ucbk.ark:/28722/h2gm8233b",
+  "edition": "2019"
+ },
+ "method": "word-counts",
+ "auto": true,
+ "role": "page",
+ "label": null,
+ "words": 51457,
+ "sentences": 2707,
+ "pages": 211,
+ "hours_silent": 3.4,
+ "hours_aloud": 5.7,
+ "difficulty": {
+  "fk_grade": 11.7,
+  "words_per_sentence": 19.0,
+  "median_sentence": null,
+  "long_sentence_share": null,
+  "syllables_per_word": 1.68
+ },
+ "dialogue_share": null,
+ "generated": "2026-12-10",
+ "vocabulary": {
+  "unique_words": 7030,
+  "ttr_1000": 0.484,
+  "rare_share": 0.0299,
+  "distinctive": [
+   {
+    "w": "inclusionary",
+    "n": 16
+   },
+   {
+    "w": "gentrification",
+    "n": 160
+   },
+   {
+    "w": "disinvestment",
+    "n": 13
+   },
+   {
+    "w": "rezoning",
+    "n": 21
+   },
+   {
+    "w": "livability",
+    "n": 9
+   },
+   {
+    "w": "planners",
+    "n": 248
+   },
+   {
+    "w": "gentrifying",
+    "n": 8
+   },
+   {
+    "w": "regionalism",
+    "n": 11
+   },
+   {
+    "w": "gentrified",
+    "n": 10
+   },
+   {
+    "w": "geographer",
+    "n": 11
+   },
+   {
+    "w": "subprime",
+    "n": 11
+   },
+   {
+    "w": "neoliberal",
+    "n": 20
+   },
+   {
+    "w": "zoning",
+    "n": 50
+   },
+   {
+    "w": "rents",
+    "n": 54
+   },
+   {
+    "w": "landlords",
+    "n": 45
+   },
+   {
+    "w": "capitalists",
+    "n": 19
+   },
+   {
+    "w": "capitalist",
+    "n": 57
+   },
+   {
+    "w": "speculators",
+    "n": 8
+   },
+   {
+    "w": "neighborhoods",
+    "n": 77
+   },
+   {
+    "w": "displacement",
+    "n": 28
+   },
+   {
+    "w": "contradictions",
+    "n": 11
+   },
+   {
+    "w": "subsidized",
+    "n": 12
+   },
+   {
+    "w": "tenants",
+    "n": 38
+   },
+   {
+    "w": "landowners",
+    "n": 11
+   }
+  ],
+  "words_to_know": [
+   {
+    "w": "gentrification",
+    "n": 160
+   },
+   {
+    "w": "rezoning",
+    "n": 21
+   },
+   {
+    "w": "neoliberal",
+    "n": 20
+   },
+   {
+    "w": "disinvestment",
+    "n": 13
+   },
+   {
+    "w": "subprime",
+    "n": 11
+   },
+   {
+    "w": "regionalism",
+    "n": 11
+   },
+   {
+    "w": "geographer",
+    "n": 11
+   },
+   {
+    "w": "contradictions",
+    "n": 11
+   },
+   {
+    "w": "gentrified",
+    "n": 10
+   },
+   {
+    "w": "livability",
+    "n": 9
+   },
+   {
+    "w": "speculators",
+    "n": 8
+   },
+   {
+    "w": "gentrifying",
+    "n": 8
+   },
+   {
+    "w": "renters",
+    "n": 7
+   },
+   {
+    "w": "recapture",
+    "n": 7
+   },
+   {
+    "w": "livable",
+    "n": 7
+   },
+   {
+    "w": "coalitions",
+    "n": 7
+   },
+   {
+    "w": "abatement",
+    "n": 7
+   },
+   {
+    "w": "wealthier",
+    "n": 6
+   },
+   {
+    "w": "redlining",
+    "n": 6
+   },
+   {
+    "w": "privatization",
+    "n": 6
+   },
+   {
+    "w": "inequalities",
+    "n": 6
+   },
+   {
+    "w": "homeownership",
+    "n": 6
+   },
+   {
+    "w": "evictions",
+    "n": 6
+   },
+   {
+    "w": "dispossession",
+    "n": 6
+   },
+   {
+    "w": "deregulation",
+    "n": 6
+   },
+   {
+    "w": "citywide",
+    "n": 6
+   },
+   {
+    "w": "channeled",
+    "n": 6
+   },
+   {
+    "w": "urbanism",
+    "n": 5
+   },
+   {
+    "w": "stewardship",
+    "n": 5
+   },
+   {
+    "w": "securitization",
+    "n": 5
+   }
+  ]
+ },
+ "arc": {
+  "points": [
+   0.534,
+   0.478,
+   0.675,
+   1.037,
+   1.081,
+   1.231,
+   1.073,
+   0.992,
+   0.701,
+   0.715,
+   0.673,
+   0.356,
+   -0.152,
+   -0.261,
+   -0.256,
+   -0.241,
+   -0.23,
+   0.199,
+   0.442,
+   0.655,
+   0.904,
+   0.986,
+   0.912,
+   0.855,
+   0.929,
+   1.147,
+   0.999,
+   0.612,
+   0.31,
+   0.126,
+   0.159,
+   0.145,
+   -0.087,
+   -0.212,
+   -0.647,
+   -1.01,
+   -1.119,
+   -1.057,
+   -0.974,
+   -0.791,
+   -0.577,
+   -0.17,
+   0.129,
+   0.633,
+   1.128,
+   1.659,
+   1.951,
+   2.038,
+   1.898,
+   1.724,
+   1.65,
+   1.589,
+   1.534,
+   1.418,
+   0.944,
+   0.572,
+   0.249,
+   0.037,
+   -0.105,
+   -0.488,
+   -0.877,
+   -1.321,
+   -1.515,
+   -1.165,
+   -0.972,
+   -0.661,
+   -0.576,
+   -0.569,
+   -0.397,
+   -0.312,
+   -0.244,
+   -0.306,
+   -0.706,
+   -1.017,
+   -1.297,
+   -1.256,
+   -1.066,
+   -1.005,
+   -0.885,
+   -0.749,
+   -0.803,
+   -0.706,
+   -0.542,
+   -0.506,
+   -0.648,
+   -0.903,
+   -1.214,
+   -1.598,
+   -1.885,
+   -1.874,
+   -1.865,
+   -1.715,
+   -1.476,
+   -1.129,
+   -0.663,
+   0.055,
+   0.5,
+   0.955,
+   1.378,
+   1.831
+  ],
+  "chapter_marks": [],
+  "method": "VADER word sentiment on each page's word counts (no text), 100 equal slices, smoothed, z-scored"
+ },
+ "cast": {
+  "nodes": [
+   {
+    "id": "York",
+    "mentions": 207,
+    "first_chapter": 1,
+    "by_chapter": [
+     18,
+     13,
+     19,
+     27,
+     35,
+     33,
+     24,
+     15,
+     11,
+     12
+    ]
+   },
+   {
+    "id": "Trump",
+    "mentions": 139,
+    "first_chapter": 1,
+    "by_chapter": [
+     1,
+     1,
+     0,
+     1,
+     1,
+     16,
+     58,
+     57,
+     3,
+     1
+    ]
+   },
+   {
+    "id": "Donald",
+    "mentions": 84,
+    "first_chapter": 1,
+    "by_chapter": [
+     1,
+     0,
+     0,
+     0,
+     0,
+     2,
+     51,
+     30,
+     0,
+     0
+    ]
+   },
+   {
+    "id": "Blasio",
+    "mentions": 60,
+    "first_chapter": 2,
+    "by_chapter": [
+     0,
+     1,
+     0,
+     0,
+     24,
+     33,
+     0,
+     2,
+     0,
+     0
+    ]
+   },
+   {
+    "id": "United",
+    "mentions": 49,
+    "first_chapter": 1,
+    "by_chapter": [
+     16,
+     12,
+     2,
+     2,
+     0,
+     5,
+     4,
+     4,
+     3,
+     1
+    ]
+   },
+   {
+    "id": "Bloomberg",
+    "mentions": 48,
+    "first_chapter": 1,
+    "by_chapter": [
+     1,
+     0,
+     0,
+     3,
+     33,
+     11,
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "id": "Fred",
+    "mentions": 47,
+    "first_chapter": 2,
+    "by_chapter": [
+     0,
+     2,
+     0,
+     0,
+     0,
+     3,
+     39,
+     3,
+     0,
+     0
+    ]
+   },
+   {
+    "id": "Manhattan",
+    "mentions": 31,
+    "first_chapter": 1,
+    "by_chapter": [
+     2,
+     4,
+     4,
+     2,
+     5,
+     1,
+     8,
+     4,
+     1,
+     0
+    ]
+   },
+   {
+    "id": "Friedrich",
+    "mentions": 29,
+    "first_chapter": 2,
+    "by_chapter": [
+     0,
+     1,
+     0,
+     0,
+     0,
+     14,
+     12,
+     1,
+     1,
+     0
+    ]
+   },
+   {
+    "id": "Brooklyn",
+    "mentions": 28,
+    "first_chapter": 1,
+    "by_chapter": [
+     3,
+     1,
+     2,
+     1,
+     5,
+     4,
+     7,
+     2,
+     2,
+     1
+    ]
+   },
+   {
+    "id": "East",
+    "mentions": 26,
+    "first_chapter": 1,
+    "by_chapter": [
+     1,
+     0,
+     0,
+     2,
+     4,
+     12,
+     3,
+     3,
+     1,
+     0
+    ]
+   },
+   {
+    "id": "Harlem",
+    "mentions": 21,
+    "first_chapter": 3,
+    "by_chapter": [
+     0,
+     0,
+     4,
+     5,
+     3,
+     6,
+     0,
+     2,
+     0,
+     1
+    ]
+   }
+  ],
+  "edges": [
+   {
+    "a": "Donald",
+    "b": "Trump",
+    "w": 26
+   },
+   {
+    "a": "Trump",
+    "b": "York",
+    "w": 24
+   },
+   {
+    "a": "Bloomberg",
+    "b": "York",
+    "w": 21
+   },
+   {
+    "a": "Blasio",
+    "b": "York",
+    "w": 21
+   },
+   {
+    "a": "Manhattan",
+    "b": "York",
+    "w": 20
+   },
+   {
+    "a": "Donald",
+    "b": "York",
+    "w": 19
+   },
+   {
+    "a": "Fred",
+    "b": "Trump",
+    "w": 17
+   },
+   {
+    "a": "United",
+    "b": "York",
+    "w": 16
+   },
+   {
+    "a": "Blasio",
+    "b": "Bloomberg",
+    "w": 14
+   },
+   {
+    "a": "Brooklyn",
+    "b": "York",
+    "w": 12
+   },
+   {
+    "a": "East",
+    "b": "York",
+    "w": 11
+   },
+   {
+    "a": "Donald",
+    "b": "Fred",
+    "w": 11
+   },
+   {
+    "a": "Trump",
+    "b": "United",
+    "w": 10
+   },
+   {
+    "a": "Fred",
+    "b": "York",
+    "w": 10
+   },
+   {
+    "a": "Manhattan",
+    "b": "Trump",
+    "w": 9
+   },
+   {
+    "a": "Harlem",
+    "b": "York",
+    "w": 8
+   },
+   {
+    "a": "East",
+    "b": "Harlem",
+    "w": 8
+   },
+   {
+    "a": "Friedrich",
+    "b": "Trump",
+    "w": 8
+   },
+   {
+    "a": "East",
+    "b": "Manhattan",
+    "w": 7
+   },
+   {
+    "a": "Blasio",
+    "b": "East",
+    "w": 7
+   },
+   {
+    "a": "East",
+    "b": "Trump",
+    "w": 7
+   },
+   {
+    "a": "Donald",
+    "b": "United",
+    "w": 7
+   },
+   {
+    "a": "Donald",
+    "b": "Manhattan",
+    "w": 7
+   },
+   {
+    "a": "Blasio",
+    "b": "Brooklyn",
+    "w": 6
+   },
+   {
+    "a": "Friedrich",
+    "b": "York",
+    "w": 6
+   },
+   {
+    "a": "Brooklyn",
+    "b": "Trump",
+    "w": 6
+   },
+   {
+    "a": "Brooklyn",
+    "b": "Manhattan",
+    "w": 5
+   },
+   {
+    "a": "Brooklyn",
+    "b": "East",
+    "w": 5
+   },
+   {
+    "a": "Donald",
+    "b": "Friedrich",
+    "w": 5
+   },
+   {
+    "a": "Fred",
+    "b": "Friedrich",
+    "w": 5
+   },
+   {
+    "a": "Friedrich",
+    "b": "United",
+    "w": 5
+   },
+   {
+    "a": "Brooklyn",
+    "b": "Fred",
+    "w": 5
+   },
+   {
+    "a": "Manhattan",
+    "b": "United",
+    "w": 4
+   },
+   {
+    "a": "Bloomberg",
+    "b": "Brooklyn",
+    "w": 4
+   },
+   {
+    "a": "Bloomberg",
+    "b": "East",
+    "w": 4
+   },
+   {
+    "a": "Bloomberg",
+    "b": "Harlem",
+    "w": 4
+   },
+   {
+    "a": "Blasio",
+    "b": "Manhattan",
+    "w": 4
+   },
+   {
+    "a": "Blasio",
+    "b": "Harlem",
+    "w": 4
+   },
+   {
+    "a": "Fred",
+    "b": "United",
+    "w": 4
+   },
+   {
+    "a": "Bloomberg",
+    "b": "Manhattan",
+    "w": 3
+   },
+   {
+    "a": "Harlem",
+    "b": "Manhattan",
+    "w": 3
+   },
+   {
+    "a": "Blasio",
+    "b": "Trump",
+    "w": 3
+   },
+   {
+    "a": "Friedrich",
+    "b": "Manhattan",
+    "w": 3
+   },
+   {
+    "a": "Brooklyn",
+    "b": "Donald",
+    "w": 3
+   },
+   {
+    "a": "Fred",
+    "b": "Manhattan",
+    "w": 3
+   },
+   {
+    "a": "Donald",
+    "b": "East",
+    "w": 3
+   }
+  ],
+  "slices": 10,
+  "method": "The most-named proper nouns in HathiTrust's per-page word counts (can include places). Two are linked when named on the same page 3+ times. Columns are tenths of the book."
+ }
+}

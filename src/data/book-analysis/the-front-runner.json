@@ -1,0 +1,846 @@
+{
+ "slug": "the-front-runner",
+ "source": {
+  "name": "HathiTrust",
+  "id": "mdp.49015000622127",
+  "title": "The front runner /",
+  "url": "https://babel.hathitrust.org/cgi/pt?id=mdp.49015000622127",
+  "edition": "1974"
+ },
+ "method": "word-counts",
+ "auto": true,
+ "role": "page",
+ "label": null,
+ "words": 106977,
+ "sentences": 8993,
+ "pages": 362,
+ "hours_silent": 7.1,
+ "hours_aloud": 11.9,
+ "difficulty": {
+  "fk_grade": 4.8,
+  "words_per_sentence": 11.9,
+  "median_sentence": null,
+  "long_sentence_share": null,
+  "syllables_per_word": 1.34
+ },
+ "dialogue_share": null,
+ "generated": "2026-12-10",
+ "vocabulary": {
+  "unique_words": 8945,
+  "ttr_1000": 0.429,
+  "rare_share": 0.0292,
+  "distinctive": [
+   {
+    "w": "miler",
+    "n": 19
+   },
+   {
+    "w": "straights",
+    "n": 18
+   },
+   {
+    "w": "grinned",
+    "n": 14
+   },
+   {
+    "w": "kickers",
+    "n": 11
+   },
+   {
+    "w": "clenched",
+    "n": 12
+   },
+   {
+    "w": "gays",
+    "n": 71
+   },
+   {
+    "w": "barked",
+    "n": 8
+   },
+   {
+    "w": "runners",
+    "n": 119
+   },
+   {
+    "w": "ruffled",
+    "n": 8
+   },
+   {
+    "w": "grinning",
+    "n": 14
+   },
+   {
+    "w": "cinder",
+    "n": 8
+   },
+   {
+    "w": "curls",
+    "n": 22
+   },
+   {
+    "w": "nervousness",
+    "n": 8
+   },
+   {
+    "w": "cramp",
+    "n": 8
+   },
+   {
+    "w": "sweats",
+    "n": 9
+   },
+   {
+    "w": "hugged",
+    "n": 19
+   },
+   {
+    "w": "jogging",
+    "n": 16
+   },
+   {
+    "w": "promoters",
+    "n": 14
+   },
+   {
+    "w": "sensed",
+    "n": 12
+   },
+   {
+    "w": "jock",
+    "n": 12
+   },
+   {
+    "w": "buttocks",
+    "n": 8
+   },
+   {
+    "w": "softly",
+    "n": 33
+   },
+   {
+    "w": "gazing",
+    "n": 9
+   },
+   {
+    "w": "macho",
+    "n": 10
+   }
+  ],
+  "words_to_know": [
+   {
+    "w": "miler",
+    "n": 19
+   },
+   {
+    "w": "straights",
+    "n": 18
+   },
+   {
+    "w": "grinning",
+    "n": 14
+   },
+   {
+    "w": "grinned",
+    "n": 14
+   },
+   {
+    "w": "clenched",
+    "n": 12
+   },
+   {
+    "w": "kickers",
+    "n": 11
+   },
+   {
+    "w": "macho",
+    "n": 10
+   },
+   {
+    "w": "sweats",
+    "n": 9
+   },
+   {
+    "w": "gazing",
+    "n": 9
+   },
+   {
+    "w": "bitterly",
+    "n": 9
+   },
+   {
+    "w": "spiked",
+    "n": 8
+   },
+   {
+    "w": "ruffled",
+    "n": 8
+   },
+   {
+    "w": "nervousness",
+    "n": 8
+   },
+   {
+    "w": "dharma",
+    "n": 8
+   },
+   {
+    "w": "cramp",
+    "n": 8
+   },
+   {
+    "w": "cinder",
+    "n": 8
+   },
+   {
+    "w": "buttocks",
+    "n": 8
+   },
+   {
+    "w": "barked",
+    "n": 8
+   },
+   {
+    "w": "warmups",
+    "n": 7
+   },
+   {
+    "w": "typewriter",
+    "n": 7
+   },
+   {
+    "w": "tenderness",
+    "n": 7
+   },
+   {
+    "w": "sodomy",
+    "n": 7
+   },
+   {
+    "w": "nitrite",
+    "n": 7
+   },
+   {
+    "w": "infield",
+    "n": 7
+   },
+   {
+    "w": "hustling",
+    "n": 7
+   },
+   {
+    "w": "hustler",
+    "n": 7
+   },
+   {
+    "w": "cheerfully",
+    "n": 7
+   },
+   {
+    "w": "briefcase",
+    "n": 7
+   },
+   {
+    "w": "blacklisting",
+    "n": 7
+   },
+   {
+    "w": "videotape",
+    "n": 6
+   }
+  ]
+ },
+ "arc": {
+  "points": [
+   2.137,
+   1.866,
+   1.666,
+   1.492,
+   1.269,
+   0.959,
+   0.663,
+   0.345,
+   -0.004,
+   -0.27,
+   -0.376,
+   -0.472,
+   -0.588,
+   -0.55,
+   -0.506,
+   -0.45,
+   -0.362,
+   -0.195,
+   0.042,
+   0.21,
+   0.299,
+   0.39,
+   0.34,
+   0.252,
+   0.076,
+   -0.167,
+   -0.47,
+   -0.931,
+   -1.226,
+   -1.408,
+   -1.517,
+   -1.463,
+   -1.311,
+   -1.043,
+   -0.718,
+   -0.363,
+   0.005,
+   0.183,
+   0.321,
+   0.565,
+   0.708,
+   0.748,
+   0.667,
+   0.575,
+   0.418,
+   0.372,
+   0.349,
+   0.385,
+   0.126,
+   -0.171,
+   -0.393,
+   -0.625,
+   -0.885,
+   -1.062,
+   -1.241,
+   -1.277,
+   -1.413,
+   -1.346,
+   -1.18,
+   -1.023,
+   -0.732,
+   -0.387,
+   -0.156,
+   -0.092,
+   -0.191,
+   -0.244,
+   -0.271,
+   -0.312,
+   -0.394,
+   -0.46,
+   -0.452,
+   -0.27,
+   0.038,
+   0.479,
+   0.973,
+   1.442,
+   1.86,
+   2.277,
+   2.543,
+   2.54,
+   2.313,
+   2.057,
+   1.62,
+   1.047,
+   0.381,
+   -0.309,
+   -0.949,
+   -1.389,
+   -1.578,
+   -1.568,
+   -1.537,
+   -1.291,
+   -0.945,
+   -0.588,
+   -0.199,
+   0.136,
+   0.337,
+   0.495,
+   0.605,
+   0.748
+  ],
+  "chapter_marks": [],
+  "method": "VADER word sentiment on each page's word counts (no text), 100 equal slices, smoothed, z-scored"
+ },
+ "cast": {
+  "nodes": [
+   {
+    "id": "Billy",
+    "mentions": 1019,
+    "first_chapter": 1,
+    "by_chapter": [
+     21,
+     29,
+     123,
+     95,
+     114,
+     97,
+     162,
+     177,
+     130,
+     71
+    ]
+   },
+   {
+    "id": "Vince",
+    "mentions": 338,
+    "first_chapter": 1,
+    "by_chapter": [
+     14,
+     23,
+     37,
+     29,
+     40,
+     52,
+     8,
+     25,
+     42,
+     68
+    ]
+   },
+   {
+    "id": "John",
+    "mentions": 157,
+    "first_chapter": 1,
+    "by_chapter": [
+     1,
+     5,
+     45,
+     12,
+     2,
+     21,
+     9,
+     26,
+     8,
+     28
+    ]
+   },
+   {
+    "id": "Jacques",
+    "mentions": 122,
+    "first_chapter": 1,
+    "by_chapter": [
+     9,
+     18,
+     16,
+     20,
+     28,
+     17,
+     4,
+     2,
+     2,
+     6
+    ]
+   },
+   {
+    "id": "Prescott",
+    "mentions": 73,
+    "first_chapter": 1,
+    "by_chapter": [
+     9,
+     17,
+     6,
+     4,
+     15,
+     0,
+     3,
+     9,
+     5,
+     5
+    ]
+   },
+   {
+    "id": "Sive",
+    "mentions": 69,
+    "first_chapter": 1,
+    "by_chapter": [
+     9,
+     4,
+     9,
+     5,
+     4,
+     8,
+     5,
+     15,
+     4,
+     6
+    ]
+   },
+   {
+    "id": "Armas",
+    "mentions": 68,
+    "first_chapter": 4,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     2,
+     0,
+     3,
+     0,
+     20,
+     43,
+     0
+    ]
+   },
+   {
+    "id": "York",
+    "mentions": 64,
+    "first_chapter": 1,
+    "by_chapter": [
+     12,
+     7,
+     7,
+     3,
+     6,
+     7,
+     0,
+     4,
+     5,
+     13
+    ]
+   },
+   {
+    "id": "Joe",
+    "mentions": 64,
+    "first_chapter": 1,
+    "by_chapter": [
+     14,
+     23,
+     1,
+     4,
+     6,
+     0,
+     8,
+     2,
+     0,
+     6
+    ]
+   },
+   {
+    "id": "Dellinger",
+    "mentions": 64,
+    "first_chapter": 4,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     1,
+     0,
+     24,
+     16,
+     19,
+     4,
+     0
+    ]
+   },
+   {
+    "id": "Aldo",
+    "mentions": 62,
+    "first_chapter": 2,
+    "by_chapter": [
+     0,
+     2,
+     0,
+     0,
+     34,
+     5,
+     6,
+     15,
+     0,
+     0
+    ]
+   },
+   {
+    "id": "Harlan",
+    "mentions": 60,
+    "first_chapter": 1,
+    "by_chapter": [
+     4,
+     3,
+     5,
+     3,
+     13,
+     1,
+     4,
+     1,
+     8,
+     18
+    ]
+   }
+  ],
+  "edges": [
+   {
+    "a": "Billy",
+    "b": "Vince",
+    "w": 133
+   },
+   {
+    "a": "Billy",
+    "b": "John",
+    "w": 72
+   },
+   {
+    "a": "Jacques",
+    "b": "Vince",
+    "w": 71
+   },
+   {
+    "a": "Billy",
+    "b": "Jacques",
+    "w": 67
+   },
+   {
+    "a": "Billy",
+    "b": "Sive",
+    "w": 47
+   },
+   {
+    "a": "Billy",
+    "b": "Prescott",
+    "w": 40
+   },
+   {
+    "a": "Billy",
+    "b": "Harlan",
+    "w": 40
+   },
+   {
+    "a": "John",
+    "b": "Vince",
+    "w": 39
+   },
+   {
+    "a": "Billy",
+    "b": "York",
+    "w": 32
+   },
+   {
+    "a": "John",
+    "b": "Sive",
+    "w": 31
+   },
+   {
+    "a": "Armas",
+    "b": "Billy",
+    "w": 27
+   },
+   {
+    "a": "Prescott",
+    "b": "Vince",
+    "w": 26
+   },
+   {
+    "a": "Sive",
+    "b": "Vince",
+    "w": 25
+   },
+   {
+    "a": "Harlan",
+    "b": "Vince",
+    "w": 24
+   },
+   {
+    "a": "Billy",
+    "b": "Joe",
+    "w": 21
+   },
+   {
+    "a": "Aldo",
+    "b": "Billy",
+    "w": 21
+   },
+   {
+    "a": "Billy",
+    "b": "Dellinger",
+    "w": 19
+   },
+   {
+    "a": "Joe",
+    "b": "Prescott",
+    "w": 18
+   },
+   {
+    "a": "Jacques",
+    "b": "Prescott",
+    "w": 18
+   },
+   {
+    "a": "Vince",
+    "b": "York",
+    "w": 18
+   },
+   {
+    "a": "Jacques",
+    "b": "John",
+    "w": 17
+   },
+   {
+    "a": "John",
+    "b": "York",
+    "w": 17
+   },
+   {
+    "a": "Joe",
+    "b": "Vince",
+    "w": 16
+   },
+   {
+    "a": "Jacques",
+    "b": "Sive",
+    "w": 15
+   },
+   {
+    "a": "Harlan",
+    "b": "Jacques",
+    "w": 15
+   },
+   {
+    "a": "Armas",
+    "b": "Vince",
+    "w": 13
+   },
+   {
+    "a": "Prescott",
+    "b": "Sive",
+    "w": 12
+   },
+   {
+    "a": "John",
+    "b": "Prescott",
+    "w": 12
+   },
+   {
+    "a": "Prescott",
+    "b": "York",
+    "w": 11
+   },
+   {
+    "a": "Harlan",
+    "b": "John",
+    "w": 11
+   },
+   {
+    "a": "Harlan",
+    "b": "Prescott",
+    "w": 11
+   },
+   {
+    "a": "Jacques",
+    "b": "York",
+    "w": 11
+   },
+   {
+    "a": "Aldo",
+    "b": "Vince",
+    "w": 11
+   },
+   {
+    "a": "Sive",
+    "b": "York",
+    "w": 10
+   },
+   {
+    "a": "Dellinger",
+    "b": "Vince",
+    "w": 9
+   },
+   {
+    "a": "Harlan",
+    "b": "Sive",
+    "w": 8
+   },
+   {
+    "a": "Aldo",
+    "b": "Jacques",
+    "w": 8
+   },
+   {
+    "a": "Jacques",
+    "b": "Joe",
+    "w": 7
+   },
+   {
+    "a": "Aldo",
+    "b": "Sive",
+    "w": 7
+   },
+   {
+    "a": "Aldo",
+    "b": "Harlan",
+    "w": 7
+   },
+   {
+    "a": "Aldo",
+    "b": "John",
+    "w": 7
+   },
+   {
+    "a": "Joe",
+    "b": "Sive",
+    "w": 6
+   },
+   {
+    "a": "Joe",
+    "b": "John",
+    "w": 6
+   },
+   {
+    "a": "Dellinger",
+    "b": "John",
+    "w": 6
+   },
+   {
+    "a": "Dellinger",
+    "b": "Sive",
+    "w": 6
+   },
+   {
+    "a": "Armas",
+    "b": "John",
+    "w": 6
+   },
+   {
+    "a": "Joe",
+    "b": "York",
+    "w": 5
+   },
+   {
+    "a": "Harlan",
+    "b": "York",
+    "w": 5
+   },
+   {
+    "a": "Aldo",
+    "b": "Prescott",
+    "w": 5
+   },
+   {
+    "a": "Harlan",
+    "b": "Joe",
+    "w": 4
+   },
+   {
+    "a": "Aldo",
+    "b": "York",
+    "w": 4
+   },
+   {
+    "a": "Armas",
+    "b": "York",
+    "w": 4
+   },
+   {
+    "a": "Aldo",
+    "b": "Armas",
+    "w": 4
+   },
+   {
+    "a": "Armas",
+    "b": "Dellinger",
+    "w": 3
+   },
+   {
+    "a": "Armas",
+    "b": "Prescott",
+    "w": 3
+   }
+  ],
+  "slices": 10,
+  "method": "The most-named proper nouns in HathiTrust's per-page word counts (can include places). Two are linked when named on the same page 3+ times. Columns are tenths of the book."
+ }
+}

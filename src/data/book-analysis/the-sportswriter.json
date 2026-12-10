@@ -1,0 +1,751 @@
+{
+ "slug": "the-sportswriter",
+ "source": {
+  "name": "HathiTrust",
+  "id": "uc1.32106007906800",
+  "title": "The sportswriter /",
+  "url": "https://babel.hathitrust.org/cgi/pt?id=uc1.32106007906800",
+  "edition": "1986"
+ },
+ "method": "word-counts",
+ "auto": true,
+ "role": "page",
+ "label": null,
+ "words": 141275,
+ "sentences": 9996,
+ "pages": 387,
+ "hours_silent": 9.4,
+ "hours_aloud": 15.7,
+ "difficulty": {
+  "fk_grade": 5.7,
+  "words_per_sentence": 14.1,
+  "median_sentence": null,
+  "long_sentence_share": null,
+  "syllables_per_word": 1.33
+ },
+ "dialogue_share": null,
+ "generated": "2026-12-10",
+ "vocabulary": {
+  "unique_words": 11937,
+  "ttr_1000": 0.447,
+  "rare_share": 0.031,
+  "distinctive": [
+   {
+    "w": "sportswriting",
+    "n": 12
+   },
+   {
+    "w": "dreaminess",
+    "n": 18
+   },
+   {
+    "w": "sportswriter",
+    "n": 39
+   },
+   {
+    "w": "sportswriters",
+    "n": 13
+   },
+   {
+    "w": "smirks",
+    "n": 8
+   },
+   {
+    "w": "sniffs",
+    "n": 13
+   },
+   {
+    "w": "oughta",
+    "n": 9
+   },
+   {
+    "w": "catalogs",
+    "n": 25
+   },
+   {
+    "w": "stares",
+    "n": 37
+   },
+   {
+    "w": "blinks",
+    "n": 9
+   },
+   {
+    "w": "grins",
+    "n": 10
+   },
+   {
+    "w": "glances",
+    "n": 15
+   },
+   {
+    "w": "someplace",
+    "n": 15
+   },
+   {
+    "w": "nods",
+    "n": 20
+   },
+   {
+    "w": "dreamy",
+    "n": 16
+   },
+   {
+    "w": "grin",
+    "n": 35
+   },
+   {
+    "w": "midwestern",
+    "n": 11
+   },
+   {
+    "w": "sighs",
+    "n": 18
+   },
+   {
+    "w": "somber",
+    "n": 8
+   },
+   {
+    "w": "shakes",
+    "n": 30
+   },
+   {
+    "w": "smiles",
+    "n": 54
+   },
+   {
+    "w": "vaguely",
+    "n": 18
+   },
+   {
+    "w": "leans",
+    "n": 11
+   },
+   {
+    "w": "grinning",
+    "n": 9
+   }
+  ],
+  "words_to_know": [
+   {
+    "w": "sportswriter",
+    "n": 39
+   },
+   {
+    "w": "catalogs",
+    "n": 25
+   },
+   {
+    "w": "dreamy",
+    "n": 16
+   },
+   {
+    "w": "someplace",
+    "n": 15
+   },
+   {
+    "w": "glances",
+    "n": 15
+   },
+   {
+    "w": "sportswriters",
+    "n": 13
+   },
+   {
+    "w": "sniffs",
+    "n": 13
+   },
+   {
+    "w": "midwestern",
+    "n": 11
+   },
+   {
+    "w": "leans",
+    "n": 11
+   },
+   {
+    "w": "grins",
+    "n": 10
+   },
+   {
+    "w": "oughta",
+    "n": 9
+   },
+   {
+    "w": "nighttime",
+    "n": 9
+   },
+   {
+    "w": "grinning",
+    "n": 9
+   },
+   {
+    "w": "blinks",
+    "n": 9
+   },
+   {
+    "w": "somber",
+    "n": 8
+   },
+   {
+    "w": "smirks",
+    "n": 8
+   },
+   {
+    "w": "nodding",
+    "n": 8
+   },
+   {
+    "w": "lighted",
+    "n": 7
+   },
+   {
+    "w": "cynicism",
+    "n": 7
+   },
+   {
+    "w": "confide",
+    "n": 7
+   },
+   {
+    "w": "weekender",
+    "n": 6
+   },
+   {
+    "w": "wearily",
+    "n": 6
+   },
+   {
+    "w": "squeezes",
+    "n": 6
+   },
+   {
+    "w": "puzzled",
+    "n": 6
+   },
+   {
+    "w": "purses",
+    "n": 6
+   },
+   {
+    "w": "nosed",
+    "n": 6
+   },
+   {
+    "w": "musing",
+    "n": 6
+   },
+   {
+    "w": "helluva",
+    "n": 6
+   },
+   {
+    "w": "fifties",
+    "n": 6
+   },
+   {
+    "w": "expressway",
+    "n": 6
+   }
+  ]
+ },
+ "arc": {
+  "points": [
+   -0.109,
+   -0.273,
+   -0.471,
+   -0.647,
+   -0.829,
+   -1.023,
+   -1.251,
+   -1.262,
+   -1.199,
+   -1.064,
+   -0.859,
+   -0.555,
+   -0.191,
+   0.245,
+   0.52,
+   0.806,
+   0.922,
+   1.006,
+   1.043,
+   1.02,
+   0.97,
+   0.873,
+   0.852,
+   0.913,
+   0.95,
+   1.064,
+   1.19,
+   1.332,
+   1.463,
+   1.537,
+   1.6,
+   1.495,
+   1.338,
+   1.25,
+   1.092,
+   0.89,
+   0.653,
+   0.53,
+   0.454,
+   0.431,
+   0.472,
+   0.484,
+   0.407,
+   0.326,
+   0.296,
+   0.352,
+   0.342,
+   0.327,
+   0.201,
+   0.093,
+   0.099,
+   0.137,
+   0.239,
+   0.287,
+   0.282,
+   0.206,
+   0.194,
+   0.319,
+   0.385,
+   0.337,
+   0.32,
+   0.309,
+   0.354,
+   0.342,
+   0.331,
+   0.274,
+   0.146,
+   0.121,
+   0.104,
+   0.05,
+   -0.055,
+   -0.214,
+   -0.395,
+   -0.522,
+   -0.7,
+   -0.902,
+   -1.232,
+   -1.529,
+   -1.762,
+   -1.927,
+   -2.052,
+   -2.117,
+   -2.158,
+   -2.181,
+   -2.176,
+   -2.08,
+   -1.906,
+   -1.74,
+   -1.546,
+   -1.335,
+   -1.045,
+   -0.761,
+   -0.427,
+   -0.027,
+   0.382,
+   0.74,
+   0.944,
+   1.119,
+   1.311,
+   1.449
+  ],
+  "chapter_marks": [],
+  "method": "VADER word sentiment on each page's word counts (no text), 100 equal slices, smoothed, z-scored"
+ },
+ "cast": {
+  "nodes": [
+   {
+    "id": "Walter",
+    "mentions": 296,
+    "first_chapter": 3,
+    "by_chapter": [
+     0,
+     0,
+     96,
+     2,
+     53,
+     69,
+     5,
+     8,
+     44,
+     19
+    ]
+   },
+   {
+    "id": "Frank",
+    "mentions": 246,
+    "first_chapter": 1,
+    "by_chapter": [
+     10,
+     15,
+     28,
+     12,
+     56,
+     43,
+     13,
+     50,
+     14,
+     5
+    ]
+   },
+   {
+    "id": "Vicki",
+    "mentions": 232,
+    "first_chapter": 1,
+    "by_chapter": [
+     7,
+     32,
+     20,
+     46,
+     19,
+     1,
+     51,
+     46,
+     7,
+     3
+    ]
+   },
+   {
+    "id": "Herb",
+    "mentions": 171,
+    "first_chapter": 1,
+    "by_chapter": [
+     12,
+     0,
+     0,
+     6,
+     127,
+     14,
+     0,
+     1,
+     1,
+     10
+    ]
+   },
+   {
+    "id": "Wade",
+    "mentions": 142,
+    "first_chapter": 1,
+    "by_chapter": [
+     1,
+     1,
+     0,
+     0,
+     0,
+     0,
+     1,
+     138,
+     0,
+     1
+    ]
+   },
+   {
+    "id": "Cade",
+    "mentions": 82,
+    "first_chapter": 2,
+    "by_chapter": [
+     0,
+     2,
+     0,
+     0,
+     0,
+     0,
+     20,
+     59,
+     1,
+     0
+    ]
+   },
+   {
+    "id": "Lynette",
+    "mentions": 79,
+    "first_chapter": 4,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     1,
+     0,
+     0,
+     26,
+     52,
+     0,
+     0
+    ]
+   },
+   {
+    "id": "Fincher",
+    "mentions": 65,
+    "first_chapter": 1,
+    "by_chapter": [
+     1,
+     52,
+     0,
+     0,
+     0,
+     0,
+     3,
+     2,
+     5,
+     2
+    ]
+   },
+   {
+    "id": "Ralph",
+    "mentions": 55,
+    "first_chapter": 1,
+    "by_chapter": [
+     17,
+     8,
+     7,
+     5,
+     1,
+     4,
+     3,
+     1,
+     4,
+     5
+    ]
+   },
+   {
+    "id": "Paul",
+    "mentions": 55,
+    "first_chapter": 1,
+    "by_chapter": [
+     6,
+     1,
+     24,
+     9,
+     2,
+     3,
+     2,
+     0,
+     7,
+     1
+    ]
+   },
+   {
+    "id": "Easter",
+    "mentions": 47,
+    "first_chapter": 1,
+    "by_chapter": [
+     2,
+     3,
+     1,
+     0,
+     2,
+     12,
+     7,
+     6,
+     7,
+     7
+    ]
+   },
+   {
+    "id": "University",
+    "mentions": 40,
+    "first_chapter": 1,
+    "by_chapter": [
+     35,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     1,
+     4
+    ]
+   }
+  ],
+  "edges": [
+   {
+    "a": "Frank",
+    "b": "Walter",
+    "w": 35
+   },
+   {
+    "a": "Frank",
+    "b": "Vicki",
+    "w": 33
+   },
+   {
+    "a": "Lynette",
+    "b": "Vicki",
+    "w": 28
+   },
+   {
+    "a": "Frank",
+    "b": "Wade",
+    "w": 26
+   },
+   {
+    "a": "Cade",
+    "b": "Vicki",
+    "w": 24
+   },
+   {
+    "a": "Vicki",
+    "b": "Wade",
+    "w": 23
+   },
+   {
+    "a": "Lynette",
+    "b": "Wade",
+    "w": 22
+   },
+   {
+    "a": "Cade",
+    "b": "Wade",
+    "w": 22
+   },
+   {
+    "a": "Cade",
+    "b": "Lynette",
+    "w": 19
+   },
+   {
+    "a": "Frank",
+    "b": "Herb",
+    "w": 18
+   },
+   {
+    "a": "Vicki",
+    "b": "Walter",
+    "w": 17
+   },
+   {
+    "a": "Cade",
+    "b": "Frank",
+    "w": 17
+   },
+   {
+    "a": "Frank",
+    "b": "Lynette",
+    "w": 16
+   },
+   {
+    "a": "Easter",
+    "b": "Vicki",
+    "w": 11
+   },
+   {
+    "a": "Paul",
+    "b": "Ralph",
+    "w": 11
+   },
+   {
+    "a": "Fincher",
+    "b": "Vicki",
+    "w": 10
+   },
+   {
+    "a": "Easter",
+    "b": "Walter",
+    "w": 8
+   },
+   {
+    "a": "Paul",
+    "b": "Vicki",
+    "w": 7
+   },
+   {
+    "a": "Frank",
+    "b": "Ralph",
+    "w": 7
+   },
+   {
+    "a": "Easter",
+    "b": "Frank",
+    "w": 7
+   },
+   {
+    "a": "Easter",
+    "b": "Wade",
+    "w": 6
+   },
+   {
+    "a": "Ralph",
+    "b": "Vicki",
+    "w": 6
+   },
+   {
+    "a": "Fincher",
+    "b": "Frank",
+    "w": 6
+   },
+   {
+    "a": "Herb",
+    "b": "Vicki",
+    "w": 6
+   },
+   {
+    "a": "Easter",
+    "b": "Lynette",
+    "w": 6
+   },
+   {
+    "a": "Ralph",
+    "b": "Walter",
+    "w": 5
+   },
+   {
+    "a": "Wade",
+    "b": "Walter",
+    "w": 5
+   },
+   {
+    "a": "Frank",
+    "b": "Paul",
+    "w": 4
+   },
+   {
+    "a": "Paul",
+    "b": "Walter",
+    "w": 4
+   },
+   {
+    "a": "Easter",
+    "b": "Ralph",
+    "w": 4
+   },
+   {
+    "a": "Cade",
+    "b": "Walter",
+    "w": 4
+   },
+   {
+    "a": "Fincher",
+    "b": "Ralph",
+    "w": 3
+   },
+   {
+    "a": "Herb",
+    "b": "Walter",
+    "w": 3
+   },
+   {
+    "a": "Lynette",
+    "b": "Walter",
+    "w": 3
+   },
+   {
+    "a": "Easter",
+    "b": "Fincher",
+    "w": 3
+   },
+   {
+    "a": "Cade",
+    "b": "Easter",
+    "w": 3
+   }
+  ],
+  "slices": 10,
+  "method": "The most-named proper nouns in HathiTrust's per-page word counts (can include places). Two are linked when named on the same page 3+ times. Columns are tenths of the book."
+ }
+}

@@ -1,0 +1,891 @@
+{
+ "slug": "the-rape-of-nanking",
+ "source": {
+  "name": "HathiTrust",
+  "id": "mdp.39015040547104",
+  "title": "The rape of Nanking : the forgotten holocaust of World War II /",
+  "url": "https://babel.hathitrust.org/cgi/pt?id=mdp.39015040547104",
+  "edition": "1997"
+ },
+ "method": "word-counts",
+ "auto": true,
+ "role": "page",
+ "label": null,
+ "words": 92488,
+ "sentences": 4942,
+ "pages": 328,
+ "hours_silent": 6.2,
+ "hours_aloud": 10.3,
+ "difficulty": {
+  "fk_grade": 10.7,
+  "words_per_sentence": 18.7,
+  "median_sentence": null,
+  "long_sentence_share": null,
+  "syllables_per_word": 1.61
+ },
+ "dialogue_share": null,
+ "generated": "2026-12-10",
+ "vocabulary": {
+  "unique_words": 9786,
+  "ttr_1000": 0.464,
+  "rare_share": 0.0519,
+  "distinctive": [
+   {
+    "w": "bayoneted",
+    "n": 10
+   },
+   {
+    "w": "outrages",
+    "n": 13
+   },
+   {
+    "w": "shek",
+    "n": 18
+   },
+   {
+    "w": "gunboat",
+    "n": 9
+   },
+   {
+    "w": "letterhead",
+    "n": 12
+   },
+   {
+    "w": "bayonets",
+    "n": 17
+   },
+   {
+    "w": "massacre",
+    "n": 238
+   },
+   {
+    "w": "chih",
+    "n": 8
+   },
+   {
+    "w": "atrocities",
+    "n": 83
+   },
+   {
+    "w": "newsreel",
+    "n": 8
+   },
+   {
+    "w": "bayonet",
+    "n": 27
+   },
+   {
+    "w": "aviators",
+    "n": 9
+   },
+   {
+    "w": "reparations",
+    "n": 18
+   },
+   {
+    "w": "wartime",
+    "n": 41
+   },
+   {
+    "w": "corpses",
+    "n": 33
+   },
+   {
+    "w": "captives",
+    "n": 16
+   },
+   {
+    "w": "atrocity",
+    "n": 10
+   },
+   {
+    "w": "diary",
+    "n": 109
+   },
+   {
+    "w": "raping",
+    "n": 30
+   },
+   {
+    "w": "reprinted",
+    "n": 24
+   },
+   {
+    "w": "diaries",
+    "n": 29
+   },
+   {
+    "w": "soldiers",
+    "n": 302
+   },
+   {
+    "w": "eyewitness",
+    "n": 11
+   },
+   {
+    "w": "ling",
+    "n": 17
+   }
+  ],
+  "words_to_know": [
+   {
+    "w": "bayonet",
+    "n": 27
+   },
+   {
+    "w": "reparations",
+    "n": 18
+   },
+   {
+    "w": "bayonets",
+    "n": 17
+   },
+   {
+    "w": "captives",
+    "n": 16
+   },
+   {
+    "w": "outrages",
+    "n": 13
+   },
+   {
+    "w": "letterhead",
+    "n": 12
+   },
+   {
+    "w": "atrocity",
+    "n": 10
+   },
+   {
+    "w": "gunboat",
+    "n": 9
+   },
+   {
+    "w": "aviators",
+    "n": 9
+   },
+   {
+    "w": "newsreel",
+    "n": 8
+   },
+   {
+    "w": "gruesome",
+    "n": 7
+   },
+   {
+    "w": "charred",
+    "n": 7
+   },
+   {
+    "w": "unearthed",
+    "n": 6
+   },
+   {
+    "w": "swastika",
+    "n": 6
+   },
+   {
+    "w": "militarism",
+    "n": 6
+   },
+   {
+    "w": "kneel",
+    "n": 6
+   },
+   {
+    "w": "bushido",
+    "n": 6
+   },
+   {
+    "w": "beheaded",
+    "n": 6
+   },
+   {
+    "w": "undated",
+    "n": 5
+   },
+   {
+    "w": "typhoid",
+    "n": 5
+   },
+   {
+    "w": "thrusts",
+    "n": 5
+   },
+   {
+    "w": "smuggled",
+    "n": 5
+   },
+   {
+    "w": "schoolchildren",
+    "n": 5
+   },
+   {
+    "w": "retract",
+    "n": 5
+   },
+   {
+    "w": "restitution",
+    "n": 5
+   },
+   {
+    "w": "mingled",
+    "n": 5
+   },
+   {
+    "w": "microfilm",
+    "n": 5
+   },
+   {
+    "w": "laborers",
+    "n": 5
+   },
+   {
+    "w": "herded",
+    "n": 5
+   },
+   {
+    "w": "feigned",
+    "n": 5
+   }
+  ]
+ },
+ "arc": {
+  "points": [
+   -1.555,
+   -1.331,
+   -1.091,
+   -0.829,
+   -0.646,
+   -0.225,
+   0.051,
+   0.206,
+   0.23,
+   0.181,
+   0.022,
+   -0.236,
+   -0.547,
+   -0.765,
+   -1.014,
+   -1.109,
+   -1.07,
+   -0.824,
+   -0.484,
+   -0.115,
+   0.294,
+   0.608,
+   0.717,
+   0.705,
+   0.496,
+   0.142,
+   -0.386,
+   -1.035,
+   -1.609,
+   -2.13,
+   -2.437,
+   -2.512,
+   -2.34,
+   -2.007,
+   -1.498,
+   -0.877,
+   -0.208,
+   0.353,
+   0.883,
+   1.198,
+   1.428,
+   1.48,
+   1.537,
+   1.423,
+   1.274,
+   1.282,
+   1.419,
+   1.487,
+   1.621,
+   1.681,
+   1.697,
+   1.618,
+   1.576,
+   1.452,
+   1.105,
+   0.559,
+   0.05,
+   -0.409,
+   -0.778,
+   -0.899,
+   -0.898,
+   -0.824,
+   -0.605,
+   -0.29,
+   0.127,
+   0.503,
+   0.78,
+   0.991,
+   0.9,
+   0.685,
+   0.404,
+   0.054,
+   -0.11,
+   -0.315,
+   -0.438,
+   -0.529,
+   -0.537,
+   -0.397,
+   -0.295,
+   -0.203,
+   -0.181,
+   -0.432,
+   -0.522,
+   -0.567,
+   -0.436,
+   -0.365,
+   -0.278,
+   -0.042,
+   0.305,
+   0.735,
+   1.121,
+   1.303,
+   1.333,
+   1.095,
+   0.796,
+   0.438,
+   0.273,
+   -0.037,
+   -0.479,
+   -0.872
+  ],
+  "chapter_marks": [],
+  "method": "VADER word sentiment on each page's word counts (no text), 100 equal slices, smoothed, z-scored"
+ },
+ "cast": {
+  "nodes": [
+   {
+    "id": "Nanking",
+    "mentions": 927,
+    "first_chapter": 1,
+    "by_chapter": [
+     78,
+     54,
+     72,
+     86,
+     51,
+     132,
+     110,
+     88,
+     146,
+     110
+    ]
+   },
+   {
+    "id": "Japan",
+    "mentions": 301,
+    "first_chapter": 1,
+    "by_chapter": [
+     68,
+     22,
+     5,
+     6,
+     5,
+     15,
+     26,
+     76,
+     34,
+     44
+    ]
+   },
+   {
+    "id": "China",
+    "mentions": 285,
+    "first_chapter": 1,
+    "by_chapter": [
+     34,
+     24,
+     15,
+     10,
+     9,
+     15,
+     34,
+     24,
+     52,
+     68
+    ]
+   },
+   {
+    "id": "Rabe",
+    "mentions": 220,
+    "first_chapter": 1,
+    "by_chapter": [
+     3,
+     0,
+     0,
+     45,
+     56,
+     10,
+     62,
+     5,
+     20,
+     19
+    ]
+   },
+   {
+    "id": "Tang",
+    "mentions": 123,
+    "first_chapter": 3,
+    "by_chapter": [
+     0,
+     0,
+     99,
+     3,
+     0,
+     0,
+     4,
+     0,
+     11,
+     6
+    ]
+   },
+   {
+    "id": "Vautrin",
+    "mentions": 111,
+    "first_chapter": 5,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     0,
+     49,
+     1,
+     9,
+     0,
+     9,
+     43
+    ]
+   },
+   {
+    "id": "Wilson",
+    "mentions": 99,
+    "first_chapter": 5,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     0,
+     44,
+     6,
+     4,
+     0,
+     15,
+     30
+    ]
+   },
+   {
+    "id": "John",
+    "mentions": 92,
+    "first_chapter": 1,
+    "by_chapter": [
+     1,
+     0,
+     0,
+     4,
+     3,
+     20,
+     11,
+     3,
+     18,
+     32
+    ]
+   },
+   {
+    "id": "Fitch",
+    "mentions": 81,
+    "first_chapter": 5,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     0,
+     4,
+     20,
+     3,
+     0,
+     22,
+     32
+    ]
+   },
+   {
+    "id": "Shanghai",
+    "mentions": 76,
+    "first_chapter": 1,
+    "by_chapter": [
+     3,
+     16,
+     11,
+     4,
+     5,
+     16,
+     2,
+     4,
+     9,
+     6
+    ]
+   },
+   {
+    "id": "University",
+    "mentions": 65,
+    "first_chapter": 1,
+    "by_chapter": [
+     4,
+     1,
+     0,
+     4,
+     12,
+     7,
+     2,
+     6,
+     10,
+     19
+    ]
+   },
+   {
+    "id": "Magee",
+    "mentions": 61,
+    "first_chapter": 1,
+    "by_chapter": [
+     1,
+     0,
+     0,
+     0,
+     0,
+     12,
+     6,
+     4,
+     8,
+     30
+    ]
+   }
+  ],
+  "edges": [
+   {
+    "a": "China",
+    "b": "Nanking",
+    "w": 119
+   },
+   {
+    "a": "Japan",
+    "b": "Nanking",
+    "w": 92
+   },
+   {
+    "a": "China",
+    "b": "Japan",
+    "w": 63
+   },
+   {
+    "a": "Nanking",
+    "b": "Shanghai",
+    "w": 51
+   },
+   {
+    "a": "John",
+    "b": "Nanking",
+    "w": 49
+   },
+   {
+    "a": "Nanking",
+    "b": "University",
+    "w": 46
+   },
+   {
+    "a": "Nanking",
+    "b": "Rabe",
+    "w": 41
+   },
+   {
+    "a": "Fitch",
+    "b": "Nanking",
+    "w": 38
+   },
+   {
+    "a": "China",
+    "b": "John",
+    "w": 35
+   },
+   {
+    "a": "Nanking",
+    "b": "Wilson",
+    "w": 35
+   },
+   {
+    "a": "China",
+    "b": "Shanghai",
+    "w": 32
+   },
+   {
+    "a": "Magee",
+    "b": "Nanking",
+    "w": 28
+   },
+   {
+    "a": "Nanking",
+    "b": "Vautrin",
+    "w": 27
+   },
+   {
+    "a": "John",
+    "b": "Rabe",
+    "w": 26
+   },
+   {
+    "a": "China",
+    "b": "Fitch",
+    "w": 26
+   },
+   {
+    "a": "John",
+    "b": "Magee",
+    "w": 26
+   },
+   {
+    "a": "China",
+    "b": "University",
+    "w": 25
+   },
+   {
+    "a": "Nanking",
+    "b": "Tang",
+    "w": 25
+   },
+   {
+    "a": "China",
+    "b": "Wilson",
+    "w": 24
+   },
+   {
+    "a": "China",
+    "b": "Rabe",
+    "w": 23
+   },
+   {
+    "a": "Fitch",
+    "b": "John",
+    "w": 20
+   },
+   {
+    "a": "China",
+    "b": "Vautrin",
+    "w": 20
+   },
+   {
+    "a": "China",
+    "b": "Magee",
+    "w": 18
+   },
+   {
+    "a": "Japan",
+    "b": "Shanghai",
+    "w": 17
+   },
+   {
+    "a": "John",
+    "b": "University",
+    "w": 17
+   },
+   {
+    "a": "Japan",
+    "b": "John",
+    "w": 16
+   },
+   {
+    "a": "Fitch",
+    "b": "University",
+    "w": 16
+   },
+   {
+    "a": "Fitch",
+    "b": "Wilson",
+    "w": 15
+   },
+   {
+    "a": "John",
+    "b": "Wilson",
+    "w": 15
+   },
+   {
+    "a": "University",
+    "b": "Wilson",
+    "w": 15
+   },
+   {
+    "a": "Fitch",
+    "b": "Shanghai",
+    "w": 15
+   },
+   {
+    "a": "Japan",
+    "b": "University",
+    "w": 14
+   },
+   {
+    "a": "Fitch",
+    "b": "Magee",
+    "w": 14
+   },
+   {
+    "a": "Magee",
+    "b": "University",
+    "w": 13
+   },
+   {
+    "a": "China",
+    "b": "Tang",
+    "w": 13
+   },
+   {
+    "a": "Fitch",
+    "b": "Vautrin",
+    "w": 12
+   },
+   {
+    "a": "Japan",
+    "b": "Rabe",
+    "w": 11
+   },
+   {
+    "a": "Shanghai",
+    "b": "University",
+    "w": 11
+   },
+   {
+    "a": "Fitch",
+    "b": "Rabe",
+    "w": 11
+   },
+   {
+    "a": "Vautrin",
+    "b": "Wilson",
+    "w": 11
+   },
+   {
+    "a": "University",
+    "b": "Vautrin",
+    "w": 10
+   },
+   {
+    "a": "Magee",
+    "b": "Wilson",
+    "w": 10
+   },
+   {
+    "a": "John",
+    "b": "Vautrin",
+    "w": 10
+   },
+   {
+    "a": "John",
+    "b": "Shanghai",
+    "w": 10
+   },
+   {
+    "a": "Shanghai",
+    "b": "Vautrin",
+    "w": 9
+   },
+   {
+    "a": "Rabe",
+    "b": "University",
+    "w": 9
+   },
+   {
+    "a": "Fitch",
+    "b": "Japan",
+    "w": 9
+   },
+   {
+    "a": "Japan",
+    "b": "Tang",
+    "w": 8
+   },
+   {
+    "a": "Rabe",
+    "b": "Wilson",
+    "w": 8
+   },
+   {
+    "a": "Shanghai",
+    "b": "Wilson",
+    "w": 8
+   },
+   {
+    "a": "Magee",
+    "b": "Shanghai",
+    "w": 8
+   },
+   {
+    "a": "Magee",
+    "b": "Vautrin",
+    "w": 7
+   },
+   {
+    "a": "Magee",
+    "b": "Rabe",
+    "w": 7
+   },
+   {
+    "a": "Japan",
+    "b": "Magee",
+    "w": 7
+   },
+   {
+    "a": "Japan",
+    "b": "Wilson",
+    "w": 7
+   },
+   {
+    "a": "Shanghai",
+    "b": "Tang",
+    "w": 6
+   },
+   {
+    "a": "Rabe",
+    "b": "Shanghai",
+    "w": 6
+   },
+   {
+    "a": "Fitch",
+    "b": "Tang",
+    "w": 6
+   },
+   {
+    "a": "Rabe",
+    "b": "Vautrin",
+    "w": 5
+   },
+   {
+    "a": "Japan",
+    "b": "Vautrin",
+    "w": 5
+   },
+   {
+    "a": "John",
+    "b": "Tang",
+    "w": 4
+   },
+   {
+    "a": "Tang",
+    "b": "Wilson",
+    "w": 4
+   },
+   {
+    "a": "Tang",
+    "b": "University",
+    "w": 4
+   },
+   {
+    "a": "Tang",
+    "b": "Vautrin",
+    "w": 3
+   }
+  ],
+  "slices": 10,
+  "method": "The most-named proper nouns in HathiTrust's per-page word counts (can include places). Two are linked when named on the same page 3+ times. Columns are tenths of the book."
+ }
+}

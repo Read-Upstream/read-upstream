@@ -1,0 +1,751 @@
+{
+ "slug": "lolita",
+ "source": {
+  "name": "HathiTrust",
+  "id": "mdp.39015062084390",
+  "title": "Lolita /",
+  "url": "https://babel.hathitrust.org/cgi/pt?id=mdp.39015062084390",
+  "edition": "1955"
+ },
+ "method": "word-counts",
+ "auto": true,
+ "role": "page",
+ "label": null,
+ "words": 115084,
+ "sentences": 5703,
+ "pages": 315,
+ "hours_silent": 7.7,
+ "hours_aloud": 12.8,
+ "difficulty": {
+  "fk_grade": 9.1,
+  "words_per_sentence": 20.2,
+  "median_sentence": null,
+  "long_sentence_share": null,
+  "syllables_per_word": 1.42
+ },
+ "dialogue_share": null,
+ "generated": "2026-12-10",
+ "vocabulary": {
+  "unique_words": 14053,
+  "ttr_1000": 0.511,
+  "rare_share": 0.052,
+  "distinctive": [
+   {
+    "w": "nymphet",
+    "n": 64
+   },
+   {
+    "w": "nymphets",
+    "n": 23
+   },
+   {
+    "w": "russet",
+    "n": 8
+   },
+   {
+    "w": "pubescent",
+    "n": 11
+   },
+   {
+    "w": "lodger",
+    "n": 8
+   },
+   {
+    "w": "frock",
+    "n": 13
+   },
+   {
+    "w": "slacks",
+    "n": 11
+   },
+   {
+    "w": "landlady",
+    "n": 9
+   },
+   {
+    "w": "glistening",
+    "n": 8
+   },
+   {
+    "w": "banal",
+    "n": 8
+   },
+   {
+    "w": "tenderness",
+    "n": 18
+   },
+   {
+    "w": "caress",
+    "n": 8
+   },
+   {
+    "w": "bien",
+    "n": 11
+   },
+   {
+    "w": "vous",
+    "n": 11
+   },
+   {
+    "w": "panting",
+    "n": 8
+   },
+   {
+    "w": "racket",
+    "n": 17
+   },
+   {
+    "w": "fiend",
+    "n": 10
+   },
+   {
+    "w": "rosy",
+    "n": 15
+   },
+   {
+    "w": "parlor",
+    "n": 17
+   },
+   {
+    "w": "plump",
+    "n": 12
+   },
+   {
+    "w": "whereupon",
+    "n": 8
+   },
+   {
+    "w": "schoolgirl",
+    "n": 9
+   },
+   {
+    "w": "lighted",
+    "n": 10
+   },
+   {
+    "w": "hopelessly",
+    "n": 10
+   }
+  ],
+  "words_to_know": [
+   {
+    "w": "tenderness",
+    "n": 18
+   },
+   {
+    "w": "frock",
+    "n": 13
+   },
+   {
+    "w": "plump",
+    "n": 12
+   },
+   {
+    "w": "slacks",
+    "n": 11
+   },
+   {
+    "w": "pubescent",
+    "n": 11
+   },
+   {
+    "w": "lighted",
+    "n": 10
+   },
+   {
+    "w": "hopelessly",
+    "n": 10
+   },
+   {
+    "w": "fiend",
+    "n": 10
+   },
+   {
+    "w": "dreamy",
+    "n": 10
+   },
+   {
+    "w": "schoolgirl",
+    "n": 9
+   },
+   {
+    "w": "landlady",
+    "n": 9
+   },
+   {
+    "w": "curiously",
+    "n": 9
+   },
+   {
+    "w": "whereupon",
+    "n": 8
+   },
+   {
+    "w": "trembling",
+    "n": 8
+   },
+   {
+    "w": "russet",
+    "n": 8
+   },
+   {
+    "w": "petit",
+    "n": 8
+   },
+   {
+    "w": "panting",
+    "n": 8
+   },
+   {
+    "w": "lodger",
+    "n": 8
+   },
+   {
+    "w": "glistening",
+    "n": 8
+   },
+   {
+    "w": "flushed",
+    "n": 8
+   },
+   {
+    "w": "caress",
+    "n": 8
+   },
+   {
+    "w": "banal",
+    "n": 8
+   },
+   {
+    "w": "widower",
+    "n": 7
+   },
+   {
+    "w": "telephoned",
+    "n": 7
+   },
+   {
+    "w": "shivered",
+    "n": 7
+   },
+   {
+    "w": "poplars",
+    "n": 7
+   },
+   {
+    "w": "poignant",
+    "n": 7
+   },
+   {
+    "w": "plucked",
+    "n": 7
+   },
+   {
+    "w": "nostrils",
+    "n": 7
+   },
+   {
+    "w": "inquired",
+    "n": 7
+   }
+  ]
+ },
+ "arc": {
+  "points": [
+   0.82,
+   0.851,
+   0.819,
+   0.842,
+   0.851,
+   0.631,
+   0.51,
+   0.449,
+   0.424,
+   0.551,
+   0.468,
+   0.379,
+   0.3,
+   0.179,
+   0.366,
+   0.511,
+   0.625,
+   0.705,
+   0.535,
+   0.545,
+   0.651,
+   0.619,
+   0.593,
+   0.388,
+   0.113,
+   -0.155,
+   -0.332,
+   -0.256,
+   -0.242,
+   -0.214,
+   -0.102,
+   0.107,
+   0.324,
+   0.629,
+   0.899,
+   0.957,
+   0.848,
+   0.678,
+   0.345,
+   0.088,
+   -0.227,
+   -0.512,
+   -0.816,
+   -1.016,
+   -1.011,
+   -0.882,
+   -0.662,
+   -0.274,
+   -0.03,
+   0.289,
+   0.623,
+   0.964,
+   1.206,
+   1.431,
+   1.592,
+   1.67,
+   1.589,
+   1.707,
+   1.737,
+   1.72,
+   1.572,
+   1.392,
+   1.139,
+   0.797,
+   0.595,
+   0.528,
+   0.23,
+   -0.103,
+   -0.436,
+   -0.499,
+   -0.503,
+   -0.538,
+   -0.453,
+   -0.516,
+   -0.606,
+   -0.565,
+   -0.57,
+   -0.534,
+   -0.764,
+   -1.079,
+   -1.308,
+   -1.548,
+   -1.755,
+   -2.02,
+   -2.298,
+   -2.358,
+   -2.44,
+   -2.384,
+   -2.218,
+   -1.982,
+   -1.785,
+   -1.474,
+   -1.08,
+   -0.73,
+   -0.48,
+   -0.237,
+   -0.068,
+   0.109,
+   0.203,
+   0.366
+  ],
+  "chapter_marks": [],
+  "method": "VADER word sentiment on each page's word counts (no text), 100 equal slices, smoothed, z-scored"
+ },
+ "cast": {
+  "nodes": [
+   {
+    "id": "Lolita",
+    "mentions": 252,
+    "first_chapter": 1,
+    "by_chapter": [
+     15,
+     34,
+     24,
+     37,
+     21,
+     19,
+     15,
+     28,
+     23,
+     36
+    ]
+   },
+   {
+    "id": "Humbert",
+    "mentions": 132,
+    "first_chapter": 1,
+    "by_chapter": [
+     15,
+     24,
+     33,
+     20,
+     7,
+     5,
+     9,
+     5,
+     6,
+     8
+    ]
+   },
+   {
+    "id": "Dolly",
+    "mentions": 98,
+    "first_chapter": 1,
+    "by_chapter": [
+     1,
+     0,
+     4,
+     10,
+     1,
+     17,
+     28,
+     11,
+     17,
+     9
+    ]
+   },
+   {
+    "id": "Charlotte",
+    "mentions": 96,
+    "first_chapter": 3,
+    "by_chapter": [
+     0,
+     0,
+     60,
+     17,
+     3,
+     3,
+     2,
+     2,
+     4,
+     5
+    ]
+   },
+   {
+    "id": "Dolores",
+    "mentions": 62,
+    "first_chapter": 1,
+    "by_chapter": [
+     2,
+     9,
+     3,
+     1,
+     7,
+     6,
+     5,
+     17,
+     10,
+     2
+    ]
+   },
+   {
+    "id": "Beardsley",
+    "mentions": 56,
+    "first_chapter": 3,
+    "by_chapter": [
+     0,
+     0,
+     1,
+     0,
+     1,
+     17,
+     10,
+     19,
+     4,
+     4
+    ]
+   },
+   {
+    "id": "Ramsdale",
+    "mentions": 36,
+    "first_chapter": 1,
+    "by_chapter": [
+     3,
+     8,
+     6,
+     7,
+     1,
+     0,
+     3,
+     0,
+     4,
+     4
+    ]
+   },
+   {
+    "id": "John",
+    "mentions": 31,
+    "first_chapter": 1,
+    "by_chapter": [
+     3,
+     1,
+     7,
+     14,
+     2,
+     0,
+     1,
+     0,
+     1,
+     2
+    ]
+   },
+   {
+    "id": "Jean",
+    "mentions": 25,
+    "first_chapter": 1,
+    "by_chapter": [
+     1,
+     0,
+     10,
+     13,
+     0,
+     1,
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "id": "Quilty",
+    "mentions": 24,
+    "first_chapter": 1,
+    "by_chapter": [
+     2,
+     2,
+     0,
+     1,
+     0,
+     0,
+     2,
+     0,
+     0,
+     17
+    ]
+   },
+   {
+    "id": "Mona",
+    "mentions": 23,
+    "first_chapter": 1,
+    "by_chapter": [
+     1,
+     0,
+     0,
+     0,
+     0,
+     12,
+     8,
+     2,
+     0,
+     0
+    ]
+   },
+   {
+    "id": "Rita",
+    "mentions": 21,
+    "first_chapter": 1,
+    "by_chapter": [
+     1,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     20,
+     0
+    ]
+   }
+  ],
+  "edges": [
+   {
+    "a": "Humbert",
+    "b": "Lolita",
+    "w": 38
+   },
+   {
+    "a": "Charlotte",
+    "b": "Humbert",
+    "w": 29
+   },
+   {
+    "a": "Charlotte",
+    "b": "Lolita",
+    "w": 25
+   },
+   {
+    "a": "Dolores",
+    "b": "Lolita",
+    "w": 20
+   },
+   {
+    "a": "Dolly",
+    "b": "Lolita",
+    "w": 19
+   },
+   {
+    "a": "Dolly",
+    "b": "Humbert",
+    "w": 17
+   },
+   {
+    "a": "Beardsley",
+    "b": "Lolita",
+    "w": 14
+   },
+   {
+    "a": "Lolita",
+    "b": "Ramsdale",
+    "w": 13
+   },
+   {
+    "a": "Beardsley",
+    "b": "Dolly",
+    "w": 13
+   },
+   {
+    "a": "Humbert",
+    "b": "Ramsdale",
+    "w": 12
+   },
+   {
+    "a": "Charlotte",
+    "b": "Ramsdale",
+    "w": 12
+   },
+   {
+    "a": "Humbert",
+    "b": "Jean",
+    "w": 11
+   },
+   {
+    "a": "Dolly",
+    "b": "Dolores",
+    "w": 10
+   },
+   {
+    "a": "Dolores",
+    "b": "Humbert",
+    "w": 10
+   },
+   {
+    "a": "Charlotte",
+    "b": "John",
+    "w": 10
+   },
+   {
+    "a": "Charlotte",
+    "b": "Dolly",
+    "w": 10
+   },
+   {
+    "a": "Humbert",
+    "b": "John",
+    "w": 9
+   },
+   {
+    "a": "Charlotte",
+    "b": "Jean",
+    "w": 9
+   },
+   {
+    "a": "Jean",
+    "b": "John",
+    "w": 9
+   },
+   {
+    "a": "Dolly",
+    "b": "Ramsdale",
+    "w": 9
+   },
+   {
+    "a": "Charlotte",
+    "b": "Dolores",
+    "w": 8
+   },
+   {
+    "a": "John",
+    "b": "Lolita",
+    "w": 6
+   },
+   {
+    "a": "Dolly",
+    "b": "Jean",
+    "w": 6
+   },
+   {
+    "a": "Beardsley",
+    "b": "Humbert",
+    "w": 6
+   },
+   {
+    "a": "Beardsley",
+    "b": "Dolores",
+    "w": 6
+   },
+   {
+    "a": "Dolly",
+    "b": "Mona",
+    "w": 6
+   },
+   {
+    "a": "Lolita",
+    "b": "Rita",
+    "w": 5
+   },
+   {
+    "a": "Dolly",
+    "b": "John",
+    "w": 5
+   },
+   {
+    "a": "Lolita",
+    "b": "Mona",
+    "w": 4
+   },
+   {
+    "a": "Lolita",
+    "b": "Quilty",
+    "w": 4
+   },
+   {
+    "a": "Dolores",
+    "b": "Mona",
+    "w": 4
+   },
+   {
+    "a": "John",
+    "b": "Ramsdale",
+    "w": 3
+   },
+   {
+    "a": "Dolores",
+    "b": "John",
+    "w": 3
+   },
+   {
+    "a": "Beardsley",
+    "b": "Charlotte",
+    "w": 3
+   },
+   {
+    "a": "Quilty",
+    "b": "Ramsdale",
+    "w": 3
+   },
+   {
+    "a": "Dolly",
+    "b": "Quilty",
+    "w": 3
+   }
+  ],
+  "slices": 10,
+  "method": "The most-named proper nouns in HathiTrust's per-page word counts (can include places). Two are linked when named on the same page 3+ times. Columns are tenths of the book."
+ }
+}

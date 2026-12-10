@@ -1,0 +1,681 @@
+{
+ "slug": "veronica",
+ "source": {
+  "name": "HathiTrust",
+  "id": "mdp.39015062594638",
+  "title": "Veronica /",
+  "url": "https://babel.hathitrust.org/cgi/pt?id=mdp.39015062594638",
+  "edition": "2005"
+ },
+ "method": "word-counts",
+ "auto": true,
+ "role": "page",
+ "label": null,
+ "words": 79736,
+ "sentences": 6775,
+ "pages": 235,
+ "hours_silent": 5.3,
+ "hours_aloud": 8.9,
+ "difficulty": {
+  "fk_grade": 4.4,
+  "words_per_sentence": 11.8,
+  "median_sentence": null,
+  "long_sentence_share": null,
+  "syllables_per_word": 1.3
+ },
+ "dialogue_share": null,
+ "generated": "2026-12-10",
+ "vocabulary": {
+  "unique_words": 7649,
+  "ttr_1000": 0.436,
+  "rare_share": 0.0268,
+  "distinctive": [
+   {
+    "w": "rippling",
+    "n": 9
+   },
+   {
+    "w": "fleshy",
+    "n": 11
+   },
+   {
+    "w": "leapt",
+    "n": 8
+   },
+   {
+    "w": "glanced",
+    "n": 10
+   },
+   {
+    "w": "smiled",
+    "n": 44
+   },
+   {
+    "w": "leaned",
+    "n": 15
+   },
+   {
+    "w": "stared",
+    "n": 21
+   },
+   {
+    "w": "frowned",
+    "n": 9
+   },
+   {
+    "w": "ragged",
+    "n": 8
+   },
+   {
+    "w": "whispered",
+    "n": 13
+   },
+   {
+    "w": "shone",
+    "n": 8
+   },
+   {
+    "w": "leaping",
+    "n": 8
+   },
+   {
+    "w": "crotch",
+    "n": 8
+   },
+   {
+    "w": "curled",
+    "n": 9
+   },
+   {
+    "w": "sideways",
+    "n": 14
+   },
+   {
+    "w": "flashed",
+    "n": 9
+   },
+   {
+    "w": "subtly",
+    "n": 8
+   },
+   {
+    "w": "blond",
+    "n": 14
+   },
+   {
+    "w": "shrugged",
+    "n": 8
+   },
+   {
+    "w": "yelled",
+    "n": 20
+   },
+   {
+    "w": "sweetness",
+    "n": 9
+   },
+   {
+    "w": "dripping",
+    "n": 9
+   },
+   {
+    "w": "paws",
+    "n": 8
+   },
+   {
+    "w": "radiant",
+    "n": 9
+   }
+  ],
+  "words_to_know": [
+   {
+    "w": "fleshy",
+    "n": 11
+   },
+   {
+    "w": "glanced",
+    "n": 10
+   },
+   {
+    "w": "rippling",
+    "n": 9
+   },
+   {
+    "w": "frowned",
+    "n": 9
+   },
+   {
+    "w": "shone",
+    "n": 8
+   },
+   {
+    "w": "ragged",
+    "n": 8
+   },
+   {
+    "w": "leapt",
+    "n": 8
+   },
+   {
+    "w": "leaping",
+    "n": 8
+   },
+   {
+    "w": "crotch",
+    "n": 8
+   },
+   {
+    "w": "unsaid",
+    "n": 7
+   },
+   {
+    "w": "ugliness",
+    "n": 7
+   },
+   {
+    "w": "tenderness",
+    "n": 7
+   },
+   {
+    "w": "stroked",
+    "n": 7
+   },
+   {
+    "w": "hunched",
+    "n": 7
+   },
+   {
+    "w": "exhaled",
+    "n": 7
+   },
+   {
+    "w": "bewildered",
+    "n": 7
+   },
+   {
+    "w": "trembling",
+    "n": 6
+   },
+   {
+    "w": "softness",
+    "n": 6
+   },
+   {
+    "w": "sighed",
+    "n": 6
+   },
+   {
+    "w": "scorn",
+    "n": 6
+   },
+   {
+    "w": "rumpled",
+    "n": 6
+   },
+   {
+    "w": "pursed",
+    "n": 6
+   },
+   {
+    "w": "peering",
+    "n": 6
+   },
+   {
+    "w": "lighted",
+    "n": 6
+   },
+   {
+    "w": "flapping",
+    "n": 6
+   },
+   {
+    "w": "doughnuts",
+    "n": 6
+   },
+   {
+    "w": "despised",
+    "n": 6
+   },
+   {
+    "w": "blinked",
+    "n": 6
+   },
+   {
+    "w": "yanked",
+    "n": 5
+   },
+   {
+    "w": "straining",
+    "n": 5
+   }
+  ]
+ },
+ "arc": {
+  "points": [
+   0.466,
+   0.438,
+   0.326,
+   0.288,
+   0.326,
+   0.414,
+   0.519,
+   0.597,
+   0.494,
+   0.521,
+   0.599,
+   0.75,
+   0.819,
+   0.791,
+   0.63,
+   0.499,
+   0.298,
+   0.166,
+   0.02,
+   -0.088,
+   -0.162,
+   -0.172,
+   -0.138,
+   0.028,
+   0.224,
+   0.503,
+   0.717,
+   0.873,
+   1.012,
+   1.128,
+   1.211,
+   1.23,
+   1.164,
+   1.038,
+   0.826,
+   0.767,
+   0.708,
+   0.516,
+   0.317,
+   0.145,
+   -0.062,
+   -0.215,
+   -0.302,
+   -0.229,
+   -0.244,
+   -0.206,
+   -0.062,
+   0.063,
+   0.214,
+   0.501,
+   0.779,
+   0.991,
+   1.02,
+   0.987,
+   0.892,
+   0.794,
+   0.706,
+   0.541,
+   0.343,
+   0.148,
+   -0.018,
+   -0.062,
+   0.01,
+   0.112,
+   0.2,
+   0.286,
+   0.388,
+   0.483,
+   0.499,
+   0.577,
+   0.648,
+   0.68,
+   0.631,
+   0.573,
+   0.525,
+   0.393,
+   0.222,
+   0.195,
+   -0.037,
+   -0.432,
+   -0.875,
+   -1.164,
+   -1.517,
+   -1.949,
+   -2.193,
+   -2.431,
+   -2.77,
+   -2.875,
+   -2.859,
+   -2.742,
+   -2.683,
+   -2.412,
+   -2.02,
+   -1.681,
+   -1.277,
+   -0.848,
+   -0.659,
+   -0.402,
+   -0.151,
+   0.167
+  ],
+  "chapter_marks": [],
+  "method": "VADER word sentiment on each page's word counts (no text), 100 equal slices, smoothed, z-scored"
+ },
+ "cast": {
+  "nodes": [
+   {
+    "id": "Veronica",
+    "mentions": 258,
+    "first_chapter": 1,
+    "by_chapter": [
+     15,
+     2,
+     6,
+     4,
+     5,
+     21,
+     40,
+     56,
+     40,
+     69
+    ]
+   },
+   {
+    "id": "Daphne",
+    "mentions": 74,
+    "first_chapter": 1,
+    "by_chapter": [
+     2,
+     7,
+     24,
+     3,
+     13,
+     0,
+     8,
+     4,
+     8,
+     5
+    ]
+   },
+   {
+    "id": "Sara",
+    "mentions": 57,
+    "first_chapter": 2,
+    "by_chapter": [
+     0,
+     4,
+     17,
+     2,
+     4,
+     0,
+     1,
+     9,
+     13,
+     7
+    ]
+   },
+   {
+    "id": "Alain",
+    "mentions": 57,
+    "first_chapter": 3,
+    "by_chapter": [
+     0,
+     0,
+     4,
+     15,
+     27,
+     6,
+     1,
+     0,
+     4,
+     0
+    ]
+   },
+   {
+    "id": "John",
+    "mentions": 55,
+    "first_chapter": 1,
+    "by_chapter": [
+     12,
+     23,
+     1,
+     0,
+     0,
+     0,
+     2,
+     0,
+     5,
+     12
+    ]
+   },
+   {
+    "id": "Duncan",
+    "mentions": 50,
+    "first_chapter": 3,
+    "by_chapter": [
+     0,
+     0,
+     2,
+     0,
+     1,
+     13,
+     17,
+     9,
+     2,
+     6
+    ]
+   },
+   {
+    "id": "Joanne",
+    "mentions": 45,
+    "first_chapter": 3,
+    "by_chapter": [
+     0,
+     0,
+     2,
+     42,
+     0,
+     1,
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "id": "Patrick",
+    "mentions": 24,
+    "first_chapter": 7,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     3,
+     16,
+     5,
+     0
+    ]
+   },
+   {
+    "id": "Gregory",
+    "mentions": 23,
+    "first_chapter": 2,
+    "by_chapter": [
+     0,
+     21,
+     1,
+     0,
+     0,
+     0,
+     0,
+     0,
+     1,
+     0
+    ]
+   },
+   {
+    "id": "York",
+    "mentions": 22,
+    "first_chapter": 1,
+    "by_chapter": [
+     4,
+     0,
+     0,
+     1,
+     2,
+     3,
+     1,
+     3,
+     3,
+     5
+    ]
+   },
+   {
+    "id": "Alison",
+    "mentions": 22,
+    "first_chapter": 2,
+    "by_chapter": [
+     0,
+     5,
+     2,
+     5,
+     0,
+     2,
+     2,
+     3,
+     2,
+     1
+    ]
+   },
+   {
+    "id": "George",
+    "mentions": 19,
+    "first_chapter": 7,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     7,
+     0,
+     8,
+     4
+    ]
+   }
+  ],
+  "edges": [
+   {
+    "a": "Duncan",
+    "b": "Veronica",
+    "w": 26
+   },
+   {
+    "a": "Daphne",
+    "b": "Sara",
+    "w": 20
+   },
+   {
+    "a": "Veronica",
+    "b": "York",
+    "w": 13
+   },
+   {
+    "a": "Sara",
+    "b": "Veronica",
+    "w": 13
+   },
+   {
+    "a": "John",
+    "b": "Veronica",
+    "w": 10
+   },
+   {
+    "a": "Patrick",
+    "b": "Veronica",
+    "w": 9
+   },
+   {
+    "a": "Daphne",
+    "b": "Veronica",
+    "w": 8
+   },
+   {
+    "a": "George",
+    "b": "Veronica",
+    "w": 7
+   },
+   {
+    "a": "Alison",
+    "b": "Veronica",
+    "w": 7
+   },
+   {
+    "a": "Alain",
+    "b": "Daphne",
+    "w": 6
+   },
+   {
+    "a": "John",
+    "b": "York",
+    "w": 5
+   },
+   {
+    "a": "Gregory",
+    "b": "John",
+    "w": 5
+   },
+   {
+    "a": "Alain",
+    "b": "Joanne",
+    "w": 5
+   },
+   {
+    "a": "Alain",
+    "b": "Veronica",
+    "w": 5
+   },
+   {
+    "a": "Alison",
+    "b": "Daphne",
+    "w": 4
+   },
+   {
+    "a": "Alison",
+    "b": "Joanne",
+    "w": 4
+   },
+   {
+    "a": "Daphne",
+    "b": "York",
+    "w": 3
+   },
+   {
+    "a": "Alison",
+    "b": "John",
+    "w": 3
+   },
+   {
+    "a": "Alain",
+    "b": "York",
+    "w": 3
+   },
+   {
+    "a": "Duncan",
+    "b": "George",
+    "w": 3
+   },
+   {
+    "a": "Duncan",
+    "b": "Patrick",
+    "w": 3
+   },
+   {
+    "a": "Sara",
+    "b": "York",
+    "w": 3
+   }
+  ],
+  "slices": 10,
+  "method": "The most-named proper nouns in HathiTrust's per-page word counts (can include places). Two are linked when named on the same page 3+ times. Columns are tenths of the book."
+ }
+}

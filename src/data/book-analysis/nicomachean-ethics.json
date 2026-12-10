@@ -1,0 +1,428 @@
+{
+ "slug": "nicomachean-ethics",
+ "source": {
+  "name": "HathiTrust",
+  "id": "uc1.32106005496390",
+  "title": "The Nicomachean ethics;",
+  "url": "https://babel.hathitrust.org/cgi/pt?id=uc1.32106005496390",
+  "edition": "1962"
+ },
+ "method": "word-counts",
+ "auto": true,
+ "role": "page",
+ "label": null,
+ "words": 118081,
+ "sentences": 5216,
+ "pages": 682,
+ "hours_silent": 7.9,
+ "hours_aloud": 13.1,
+ "difficulty": {
+  "fk_grade": 10.8,
+  "words_per_sentence": 22.6,
+  "median_sentence": null,
+  "long_sentence_share": null,
+  "syllables_per_word": 1.49
+ },
+ "dialogue_share": null,
+ "generated": "2026-12-10",
+ "vocabulary": {
+  "unique_words": 7847,
+  "ttr_1000": 0.368,
+  "rare_share": 0.0334,
+  "distinctive": [
+   {
+    "w": "souled",
+    "n": 29
+   },
+   {
+    "w": "profligate",
+    "n": 54
+   },
+   {
+    "w": "blameworthy",
+    "n": 12
+   },
+   {
+    "w": "deliberates",
+    "n": 9
+   },
+   {
+    "w": "unrestrained",
+    "n": 77
+   },
+   {
+    "w": "pleasantness",
+    "n": 10
+   },
+   {
+    "w": "codd",
+    "n": 9
+   },
+   {
+    "w": "sophists",
+    "n": 8
+   },
+   {
+    "w": "beneficence",
+    "n": 8
+   },
+   {
+    "w": "inasmuch",
+    "n": 50
+   },
+   {
+    "w": "dispositions",
+    "n": 32
+   },
+   {
+    "w": "arithmetical",
+    "n": 8
+   },
+   {
+    "w": "syllogism",
+    "n": 8
+   },
+   {
+    "w": "bestial",
+    "n": 14
+   },
+   {
+    "w": "comradeship",
+    "n": 9
+   },
+   {
+    "w": "pleasures",
+    "n": 176
+   },
+   {
+    "w": "praiseworthy",
+    "n": 13
+   },
+   {
+    "w": "unjustly",
+    "n": 36
+   },
+   {
+    "w": "virtues",
+    "n": 117
+   },
+   {
+    "w": "virtuous",
+    "n": 64
+   },
+   {
+    "w": "deliberation",
+    "n": 43
+   },
+   {
+    "w": "viii",
+    "n": 190
+   },
+   {
+    "w": "interpolated",
+    "n": 9
+   },
+   {
+    "w": "justly",
+    "n": 24
+   }
+  ],
+  "words_to_know": [
+   {
+    "w": "unrestrained",
+    "n": 77
+   },
+   {
+    "w": "virtuous",
+    "n": 64
+   },
+   {
+    "w": "profligate",
+    "n": 54
+   },
+   {
+    "w": "inasmuch",
+    "n": 50
+   },
+   {
+    "w": "deliberation",
+    "n": 43
+   },
+   {
+    "w": "unjustly",
+    "n": 36
+   },
+   {
+    "w": "dispositions",
+    "n": 32
+   },
+   {
+    "w": "vices",
+    "n": 29
+   },
+   {
+    "w": "souled",
+    "n": 29
+   },
+   {
+    "w": "observance",
+    "n": 29
+   },
+   {
+    "w": "contemplation",
+    "n": 29
+   },
+   {
+    "w": "justly",
+    "n": 24
+   },
+   {
+    "w": "proportionate",
+    "n": 17
+   },
+   {
+    "w": "supremely",
+    "n": 16
+   },
+   {
+    "w": "interpolation",
+    "n": 16
+   },
+   {
+    "w": "lovable",
+    "n": 15
+   },
+   {
+    "w": "doubtless",
+    "n": 15
+   },
+   {
+    "w": "prodigal",
+    "n": 14
+   },
+   {
+    "w": "infra",
+    "n": 14
+   },
+   {
+    "w": "conformity",
+    "n": 14
+   },
+   {
+    "w": "bestial",
+    "n": 14
+   },
+   {
+    "w": "wickedness",
+    "n": 13
+   },
+   {
+    "w": "pursues",
+    "n": 13
+   },
+   {
+    "w": "praiseworthy",
+    "n": 13
+   },
+   {
+    "w": "parenthesis",
+    "n": 13
+   },
+   {
+    "w": "denote",
+    "n": 13
+   },
+   {
+    "w": "giver",
+    "n": 12
+   },
+   {
+    "w": "ascertain",
+    "n": 12
+   },
+   {
+    "w": "shoemaker",
+    "n": 11
+   },
+   {
+    "w": "sanguine",
+    "n": 11
+   }
+  ]
+ },
+ "arc": {
+  "points": [
+   0.368,
+   0.471,
+   0.571,
+   0.657,
+   0.718,
+   0.839,
+   0.972,
+   1.078,
+   1.152,
+   1.174,
+   1.133,
+   1.038,
+   0.896,
+   0.728,
+   0.484,
+   0.195,
+   -0.096,
+   -0.344,
+   -0.581,
+   -0.836,
+   -1.067,
+   -1.269,
+   -1.4,
+   -1.436,
+   -1.417,
+   -1.385,
+   -1.354,
+   -1.244,
+   -1.05,
+   -0.831,
+   -0.634,
+   -0.485,
+   -0.366,
+   -0.283,
+   -0.216,
+   -0.198,
+   -0.281,
+   -0.445,
+   -0.645,
+   -0.784,
+   -0.974,
+   -1.18,
+   -1.411,
+   -1.588,
+   -1.72,
+   -1.77,
+   -1.753,
+   -1.703,
+   -1.646,
+   -1.443,
+   -1.192,
+   -0.883,
+   -0.64,
+   -0.427,
+   -0.278,
+   -0.222,
+   -0.204,
+   -0.273,
+   -0.45,
+   -0.664,
+   -0.867,
+   -1.007,
+   -1.093,
+   -1.103,
+   -0.979,
+   -0.77,
+   -0.471,
+   -0.141,
+   0.21,
+   0.545,
+   0.839,
+   1.07,
+   1.223,
+   1.292,
+   1.284,
+   1.235,
+   1.208,
+   1.161,
+   1.096,
+   1.044,
+   1.013,
+   1.025,
+   1.065,
+   1.129,
+   1.189,
+   1.213,
+   1.233,
+   1.249,
+   1.258,
+   1.274,
+   1.276,
+   1.211,
+   1.133,
+   1.051,
+   0.953,
+   0.833,
+   0.788,
+   0.731,
+   0.652,
+   0.543
+  ],
+  "chapter_marks": [],
+  "method": "VADER word sentiment on each page's word counts (no text), 100 equal slices, smoothed, z-scored"
+ },
+ "cast": {
+  "nodes": [
+   {
+    "id": "Aristotle",
+    "mentions": 98,
+    "first_chapter": 1,
+    "by_chapter": [
+     60,
+     9,
+     6,
+     3,
+     3,
+     8,
+     4,
+     0,
+     0,
+     5
+    ]
+   },
+   {
+    "id": "Plato",
+    "mentions": 36,
+    "first_chapter": 1,
+    "by_chapter": [
+     14,
+     4,
+     4,
+     1,
+     0,
+     5,
+     0,
+     2,
+     2,
+     4
+    ]
+   },
+   {
+    "id": "Nicomachean",
+    "mentions": 17,
+    "first_chapter": 1,
+    "by_chapter": [
+     17,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   }
+  ],
+  "edges": [
+   {
+    "a": "Aristotle",
+    "b": "Plato",
+    "w": 10
+   },
+   {
+    "a": "Aristotle",
+    "b": "Nicomachean",
+    "w": 8
+   }
+  ],
+  "slices": 10,
+  "method": "The most-named proper nouns in HathiTrust's per-page word counts (can include places). Two are linked when named on the same page 3+ times. Columns are tenths of the book."
+ }
+}

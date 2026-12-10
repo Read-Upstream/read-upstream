@@ -1,0 +1,901 @@
+{
+ "slug": "the-book-thief",
+ "source": {
+  "name": "HathiTrust",
+  "id": "pst.000061286726",
+  "title": "The book thief /",
+  "url": "https://babel.hathitrust.org/cgi/pt?id=pst.000061286726",
+  "edition": "2007"
+ },
+ "method": "word-counts",
+ "auto": true,
+ "role": "page",
+ "label": null,
+ "words": 124417,
+ "sentences": 12297,
+ "pages": 578,
+ "hours_silent": 8.3,
+ "hours_aloud": 13.8,
+ "difficulty": {
+  "fk_grade": 4.0,
+  "words_per_sentence": 10.1,
+  "median_sentence": null,
+  "long_sentence_share": null,
+  "syllables_per_word": 1.33
+ },
+ "dialogue_share": null,
+ "generated": "2026-12-10",
+ "vocabulary": {
+  "unique_words": 8775,
+  "ttr_1000": 0.433,
+  "rare_share": 0.0331,
+  "distinctive": [
+   {
+    "w": "accordion",
+    "n": 81
+   },
+   {
+    "w": "shivered",
+    "n": 9
+   },
+   {
+    "w": "thievery",
+    "n": 9
+   },
+   {
+    "w": "grinned",
+    "n": 16
+   },
+   {
+    "w": "crouched",
+    "n": 12
+   },
+   {
+    "w": "shaker",
+    "n": 30
+   },
+   {
+    "w": "whispered",
+    "n": 47
+   },
+   {
+    "w": "nodded",
+    "n": 43
+   },
+   {
+    "w": "ironing",
+    "n": 21
+   },
+   {
+    "w": "toolbox",
+    "n": 15
+   },
+   {
+    "w": "thief",
+    "n": 112
+   },
+   {
+    "w": "washroom",
+    "n": 9
+   },
+   {
+    "w": "dominoes",
+    "n": 9
+   },
+   {
+    "w": "sketchbook",
+    "n": 8
+   },
+   {
+    "w": "snowman",
+    "n": 16
+   },
+   {
+    "w": "leaned",
+    "n": 26
+   },
+   {
+    "w": "breathed",
+    "n": 16
+   },
+   {
+    "w": "basement",
+    "n": 144
+   },
+   {
+    "w": "hurried",
+    "n": 12
+   },
+   {
+    "w": "sirens",
+    "n": 22
+   },
+   {
+    "w": "bellows",
+    "n": 9
+   },
+   {
+    "w": "shivering",
+    "n": 10
+   },
+   {
+    "w": "shrugged",
+    "n": 14
+   },
+   {
+    "w": "tightened",
+    "n": 12
+   }
+  ],
+  "words_to_know": [
+   {
+    "w": "accordion",
+    "n": 81
+   },
+   {
+    "w": "shaker",
+    "n": 30
+   },
+   {
+    "w": "ironing",
+    "n": 21
+   },
+   {
+    "w": "snowman",
+    "n": 16
+   },
+   {
+    "w": "grinned",
+    "n": 16
+   },
+   {
+    "w": "breathed",
+    "n": 16
+   },
+   {
+    "w": "toolbox",
+    "n": 15
+   },
+   {
+    "w": "tightened",
+    "n": 12
+   },
+   {
+    "w": "hurried",
+    "n": 12
+   },
+   {
+    "w": "crouched",
+    "n": 12
+   },
+   {
+    "w": "shivering",
+    "n": 10
+   },
+   {
+    "w": "washroom",
+    "n": 9
+   },
+   {
+    "w": "thievery",
+    "n": 9
+   },
+   {
+    "w": "shivered",
+    "n": 9
+   },
+   {
+    "w": "dominoes",
+    "n": 9
+   },
+   {
+    "w": "bellows",
+    "n": 9
+   },
+   {
+    "w": "twigs",
+    "n": 8
+   },
+   {
+    "w": "sketchbook",
+    "n": 8
+   },
+   {
+    "w": "ration",
+    "n": 8
+   },
+   {
+    "w": "swampy",
+    "n": 7
+   },
+   {
+    "w": "stroked",
+    "n": 7
+   },
+   {
+    "w": "staggered",
+    "n": 7
+   },
+   {
+    "w": "shins",
+    "n": 7
+   },
+   {
+    "w": "roared",
+    "n": 7
+   },
+   {
+    "w": "mouthed",
+    "n": 7
+   },
+   {
+    "w": "kerosene",
+    "n": 7
+   },
+   {
+    "w": "gripped",
+    "n": 7
+   },
+   {
+    "w": "glanced",
+    "n": 7
+   },
+   {
+    "w": "footprints",
+    "n": 7
+   },
+   {
+    "w": "footpath",
+    "n": 7
+   }
+  ]
+ },
+ "arc": {
+  "points": [
+   -0.023,
+   -0.235,
+   -0.257,
+   -0.109,
+   0.079,
+   0.375,
+   0.459,
+   0.721,
+   1.075,
+   1.458,
+   1.959,
+   2.206,
+   2.138,
+   1.823,
+   1.4,
+   1.188,
+   0.84,
+   0.389,
+   -0.09,
+   -0.548,
+   -0.771,
+   -0.706,
+   -0.438,
+   -0.087,
+   0.147,
+   0.358,
+   0.528,
+   0.727,
+   0.927,
+   1.008,
+   0.9,
+   0.845,
+   0.663,
+   0.572,
+   0.434,
+   0.528,
+   0.702,
+   0.786,
+   0.861,
+   0.842,
+   0.717,
+   0.635,
+   0.419,
+   0.306,
+   -0.121,
+   -0.727,
+   -1.228,
+   -1.597,
+   -1.705,
+   -1.75,
+   -1.76,
+   -1.739,
+   -1.743,
+   -1.556,
+   -1.268,
+   -0.961,
+   -0.613,
+   -0.237,
+   0.118,
+   0.469,
+   0.902,
+   1.295,
+   1.58,
+   1.842,
+   1.895,
+   1.666,
+   1.236,
+   0.794,
+   0.347,
+   -0.105,
+   -0.516,
+   -0.743,
+   -0.926,
+   -0.935,
+   -0.793,
+   -0.618,
+   -0.47,
+   -0.352,
+   -0.286,
+   -0.214,
+   -0.282,
+   -0.51,
+   -0.708,
+   -0.935,
+   -1.072,
+   -1.226,
+   -1.328,
+   -1.375,
+   -1.414,
+   -1.492,
+   -1.328,
+   -1.184,
+   -0.977,
+   -0.793,
+   -0.502,
+   -0.251,
+   -0.141,
+   -0.023,
+   0.231,
+   0.377
+  ],
+  "chapter_marks": [],
+  "method": "VADER word sentiment on each page's word counts (no text), 100 equal slices, smoothed, z-scored"
+ },
+ "cast": {
+  "nodes": [
+   {
+    "id": "Liesel",
+    "mentions": 1060,
+    "first_chapter": 1,
+    "by_chapter": [
+     94,
+     126,
+     119,
+     56,
+     109,
+     127,
+     135,
+     87,
+     90,
+     117
+    ]
+   },
+   {
+    "id": "Rudy",
+    "mentions": 527,
+    "first_chapter": 1,
+    "by_chapter": [
+     42,
+     40,
+     49,
+     21,
+     41,
+     116,
+     65,
+     58,
+     53,
+     42
+    ]
+   },
+   {
+    "id": "Max",
+    "mentions": 330,
+    "first_chapter": 1,
+    "by_chapter": [
+     1,
+     0,
+     11,
+     77,
+     82,
+     50,
+     37,
+     26,
+     9,
+     37
+    ]
+   },
+   {
+    "id": "Hans",
+    "mentions": 260,
+    "first_chapter": 1,
+    "by_chapter": [
+     12,
+     34,
+     22,
+     61,
+     10,
+     10,
+     16,
+     49,
+     24,
+     22
+    ]
+   },
+   {
+    "id": "Hubermann",
+    "mentions": 206,
+    "first_chapter": 1,
+    "by_chapter": [
+     23,
+     29,
+     15,
+     30,
+     5,
+     11,
+     13,
+     41,
+     22,
+     17
+    ]
+   },
+   {
+    "id": "Rosa",
+    "mentions": 190,
+    "first_chapter": 1,
+    "by_chapter": [
+     18,
+     16,
+     1,
+     14,
+     16,
+     20,
+     33,
+     27,
+     31,
+     14
+    ]
+   },
+   {
+    "id": "Himmel",
+    "mentions": 143,
+    "first_chapter": 1,
+    "by_chapter": [
+     17,
+     11,
+     15,
+     8,
+     7,
+     9,
+     15,
+     12,
+     21,
+     28
+    ]
+   },
+   {
+    "id": "Steiner",
+    "mentions": 96,
+    "first_chapter": 1,
+    "by_chapter": [
+     10,
+     14,
+     3,
+     5,
+     1,
+     9,
+     12,
+     23,
+     8,
+     11
+    ]
+   },
+   {
+    "id": "Hitler",
+    "mentions": 95,
+    "first_chapter": 1,
+    "by_chapter": [
+     10,
+     10,
+     11,
+     8,
+     15,
+     14,
+     9,
+     4,
+     5,
+     9
+    ]
+   },
+   {
+    "id": "Vandenburg",
+    "mentions": 88,
+    "first_chapter": 1,
+    "by_chapter": [
+     1,
+     0,
+     2,
+     31,
+     19,
+     9,
+     3,
+     8,
+     4,
+     11
+    ]
+   },
+   {
+    "id": "Holtzapfel",
+    "mentions": 86,
+    "first_chapter": 1,
+    "by_chapter": [
+     7,
+     0,
+     0,
+     0,
+     0,
+     0,
+     20,
+     16,
+     38,
+     5
+    ]
+   },
+   {
+    "id": "Munich",
+    "mentions": 82,
+    "first_chapter": 1,
+    "by_chapter": [
+     9,
+     6,
+     6,
+     10,
+     6,
+     7,
+     5,
+     9,
+     12,
+     12
+    ]
+   }
+  ],
+  "edges": [
+   {
+    "a": "Liesel",
+    "b": "Rudy",
+    "w": 158
+   },
+   {
+    "a": "Liesel",
+    "b": "Max",
+    "w": 117
+   },
+   {
+    "a": "Hans",
+    "b": "Hubermann",
+    "w": 115
+   },
+   {
+    "a": "Hans",
+    "b": "Liesel",
+    "w": 112
+   },
+   {
+    "a": "Hubermann",
+    "b": "Liesel",
+    "w": 111
+   },
+   {
+    "a": "Liesel",
+    "b": "Rosa",
+    "w": 99
+   },
+   {
+    "a": "Himmel",
+    "b": "Liesel",
+    "w": 97
+   },
+   {
+    "a": "Rudy",
+    "b": "Steiner",
+    "w": 67
+   },
+   {
+    "a": "Max",
+    "b": "Vandenburg",
+    "w": 66
+   },
+   {
+    "a": "Hubermann",
+    "b": "Rosa",
+    "w": 64
+   },
+   {
+    "a": "Liesel",
+    "b": "Steiner",
+    "w": 60
+   },
+   {
+    "a": "Liesel",
+    "b": "Vandenburg",
+    "w": 55
+   },
+   {
+    "a": "Liesel",
+    "b": "Munich",
+    "w": 54
+   },
+   {
+    "a": "Hans",
+    "b": "Max",
+    "w": 53
+   },
+   {
+    "a": "Himmel",
+    "b": "Rudy",
+    "w": 51
+   },
+   {
+    "a": "Hans",
+    "b": "Rosa",
+    "w": 49
+   },
+   {
+    "a": "Hitler",
+    "b": "Liesel",
+    "w": 45
+   },
+   {
+    "a": "Max",
+    "b": "Rosa",
+    "w": 43
+   },
+   {
+    "a": "Hubermann",
+    "b": "Max",
+    "w": 39
+   },
+   {
+    "a": "Himmel",
+    "b": "Max",
+    "w": 35
+   },
+   {
+    "a": "Holtzapfel",
+    "b": "Liesel",
+    "w": 35
+   },
+   {
+    "a": "Max",
+    "b": "Rudy",
+    "w": 33
+   },
+   {
+    "a": "Hubermann",
+    "b": "Rudy",
+    "w": 32
+   },
+   {
+    "a": "Hitler",
+    "b": "Rudy",
+    "w": 32
+   },
+   {
+    "a": "Hans",
+    "b": "Himmel",
+    "w": 30
+   },
+   {
+    "a": "Himmel",
+    "b": "Hubermann",
+    "w": 29
+   },
+   {
+    "a": "Rosa",
+    "b": "Rudy",
+    "w": 29
+   },
+   {
+    "a": "Himmel",
+    "b": "Steiner",
+    "w": 26
+   },
+   {
+    "a": "Hans",
+    "b": "Rudy",
+    "w": 25
+   },
+   {
+    "a": "Hans",
+    "b": "Vandenburg",
+    "w": 25
+   },
+   {
+    "a": "Munich",
+    "b": "Rudy",
+    "w": 24
+   },
+   {
+    "a": "Himmel",
+    "b": "Rosa",
+    "w": 23
+   },
+   {
+    "a": "Hans",
+    "b": "Munich",
+    "w": 23
+   },
+   {
+    "a": "Hubermann",
+    "b": "Steiner",
+    "w": 22
+   },
+   {
+    "a": "Hubermann",
+    "b": "Munich",
+    "w": 21
+   },
+   {
+    "a": "Hubermann",
+    "b": "Vandenburg",
+    "w": 20
+   },
+   {
+    "a": "Holtzapfel",
+    "b": "Rosa",
+    "w": 19
+   },
+   {
+    "a": "Himmel",
+    "b": "Holtzapfel",
+    "w": 19
+   },
+   {
+    "a": "Rosa",
+    "b": "Steiner",
+    "w": 18
+   },
+   {
+    "a": "Hans",
+    "b": "Steiner",
+    "w": 17
+   },
+   {
+    "a": "Max",
+    "b": "Munich",
+    "w": 16
+   },
+   {
+    "a": "Rosa",
+    "b": "Vandenburg",
+    "w": 16
+   },
+   {
+    "a": "Himmel",
+    "b": "Vandenburg",
+    "w": 15
+   },
+   {
+    "a": "Hans",
+    "b": "Hitler",
+    "w": 15
+   },
+   {
+    "a": "Hitler",
+    "b": "Hubermann",
+    "w": 15
+   },
+   {
+    "a": "Hitler",
+    "b": "Munich",
+    "w": 15
+   },
+   {
+    "a": "Max",
+    "b": "Steiner",
+    "w": 15
+   },
+   {
+    "a": "Himmel",
+    "b": "Munich",
+    "w": 14
+   },
+   {
+    "a": "Himmel",
+    "b": "Hitler",
+    "w": 14
+   },
+   {
+    "a": "Hitler",
+    "b": "Steiner",
+    "w": 14
+   },
+   {
+    "a": "Holtzapfel",
+    "b": "Max",
+    "w": 14
+   },
+   {
+    "a": "Hitler",
+    "b": "Max",
+    "w": 13
+   },
+   {
+    "a": "Holtzapfel",
+    "b": "Hubermann",
+    "w": 13
+   },
+   {
+    "a": "Holtzapfel",
+    "b": "Rudy",
+    "w": 13
+   },
+   {
+    "a": "Rudy",
+    "b": "Vandenburg",
+    "w": 11
+   },
+   {
+    "a": "Hans",
+    "b": "Holtzapfel",
+    "w": 11
+   },
+   {
+    "a": "Munich",
+    "b": "Rosa",
+    "w": 10
+   },
+   {
+    "a": "Munich",
+    "b": "Vandenburg",
+    "w": 10
+   },
+   {
+    "a": "Hitler",
+    "b": "Vandenburg",
+    "w": 8
+   },
+   {
+    "a": "Hitler",
+    "b": "Rosa",
+    "w": 8
+   },
+   {
+    "a": "Holtzapfel",
+    "b": "Steiner",
+    "w": 6
+   },
+   {
+    "a": "Hitler",
+    "b": "Holtzapfel",
+    "w": 5
+   },
+   {
+    "a": "Holtzapfel",
+    "b": "Munich",
+    "w": 5
+   },
+   {
+    "a": "Munich",
+    "b": "Steiner",
+    "w": 5
+   },
+   {
+    "a": "Holtzapfel",
+    "b": "Vandenburg",
+    "w": 5
+   },
+   {
+    "a": "Steiner",
+    "b": "Vandenburg",
+    "w": 4
+   }
+  ],
+  "slices": 10,
+  "method": "The most-named proper nouns in HathiTrust's per-page word counts (can include places). Two are linked when named on the same page 3+ times. Columns are tenths of the book."
+ }
+}

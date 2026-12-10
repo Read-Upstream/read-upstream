@@ -1,0 +1,741 @@
+{
+ "slug": "the-colour-of-magic",
+ "source": {
+  "name": "HathiTrust",
+  "id": "uva.x006143745",
+  "title": "The colour of magic /",
+  "url": "https://babel.hathitrust.org/cgi/pt?id=uva.x006143745",
+  "edition": "1989"
+ },
+ "method": "word-counts",
+ "auto": true,
+ "role": "page",
+ "label": null,
+ "words": 66129,
+ "sentences": 5800,
+ "pages": 203,
+ "hours_silent": 4.4,
+ "hours_aloud": 7.3,
+ "difficulty": {
+  "fk_grade": 5.0,
+  "words_per_sentence": 11.4,
+  "median_sentence": null,
+  "long_sentence_share": null,
+  "syllables_per_word": 1.37
+ },
+ "dialogue_share": null,
+ "generated": "2026-12-10",
+ "vocabulary": {
+  "unique_words": 7594,
+  "ttr_1000": 0.455,
+  "rare_share": 0.0557,
+  "distinctive": [
+   {
+    "w": "dragonrider",
+    "n": 9
+   },
+   {
+    "w": "dragonlord",
+    "n": 9
+   },
+   {
+    "w": "dryads",
+    "n": 10
+   },
+   {
+    "w": "discworld",
+    "n": 23
+   },
+   {
+    "w": "dryad",
+    "n": 11
+   },
+   {
+    "w": "sapient",
+    "n": 8
+   },
+   {
+    "w": "hissed",
+    "n": 15
+   },
+   {
+    "w": "wearily",
+    "n": 10
+   },
+   {
+    "w": "peered",
+    "n": 14
+   },
+   {
+    "w": "snarled",
+    "n": 10
+   },
+   {
+    "w": "grinned",
+    "n": 20
+   },
+   {
+    "w": "muttered",
+    "n": 15
+   },
+   {
+    "w": "gingerly",
+    "n": 8
+   },
+   {
+    "w": "innkeeper",
+    "n": 9
+   },
+   {
+    "w": "jerked",
+    "n": 15
+   },
+   {
+    "w": "scythe",
+    "n": 10
+   },
+   {
+    "w": "wizard",
+    "n": 135
+   },
+   {
+    "w": "moaned",
+    "n": 8
+   },
+   {
+    "w": "sighed",
+    "n": 16
+   },
+   {
+    "w": "ducked",
+    "n": 12
+   },
+   {
+    "w": "barbarian",
+    "n": 22
+   },
+   {
+    "w": "glanced",
+    "n": 17
+   },
+   {
+    "w": "snorted",
+    "n": 8
+   },
+   {
+    "w": "roared",
+    "n": 11
+   }
+  ],
+  "words_to_know": [
+   {
+    "w": "discworld",
+    "n": 23
+   },
+   {
+    "w": "barbarian",
+    "n": 22
+   },
+   {
+    "w": "grinned",
+    "n": 20
+   },
+   {
+    "w": "glanced",
+    "n": 17
+   },
+   {
+    "w": "sighed",
+    "n": 16
+   },
+   {
+    "w": "muttered",
+    "n": 15
+   },
+   {
+    "w": "jerked",
+    "n": 15
+   },
+   {
+    "w": "hissed",
+    "n": 15
+   },
+   {
+    "w": "peered",
+    "n": 14
+   },
+   {
+    "w": "ducked",
+    "n": 12
+   },
+   {
+    "w": "roared",
+    "n": 11
+   },
+   {
+    "w": "dryad",
+    "n": 11
+   },
+   {
+    "w": "wearily",
+    "n": 10
+   },
+   {
+    "w": "snarled",
+    "n": 10
+   },
+   {
+    "w": "seaweed",
+    "n": 10
+   },
+   {
+    "w": "scythe",
+    "n": 10
+   },
+   {
+    "w": "thoughtfully",
+    "n": 9
+   },
+   {
+    "w": "tentacles",
+    "n": 9
+   },
+   {
+    "w": "momentarily",
+    "n": 9
+   },
+   {
+    "w": "leapt",
+    "n": 9
+   },
+   {
+    "w": "innkeeper",
+    "n": 9
+   },
+   {
+    "w": "grinning",
+    "n": 9
+   },
+   {
+    "w": "snorted",
+    "n": 8
+   },
+   {
+    "w": "sapient",
+    "n": 8
+   },
+   {
+    "w": "puzzled",
+    "n": 8
+   },
+   {
+    "w": "nervously",
+    "n": 8
+   },
+   {
+    "w": "moaned",
+    "n": 8
+   },
+   {
+    "w": "hurled",
+    "n": 8
+   },
+   {
+    "w": "gingerly",
+    "n": 8
+   },
+   {
+    "w": "weakly",
+    "n": 7
+   }
+  ]
+ },
+ "arc": {
+  "points": [
+   2.392,
+   2.258,
+   2.132,
+   2.006,
+   1.926,
+   1.87,
+   1.751,
+   1.651,
+   1.558,
+   1.451,
+   1.432,
+   1.368,
+   1.351,
+   1.301,
+   1.192,
+   1.071,
+   0.857,
+   0.599,
+   0.298,
+   0.012,
+   -0.192,
+   -0.422,
+   -0.56,
+   -0.648,
+   -0.717,
+   -0.761,
+   -0.72,
+   -0.581,
+   -0.446,
+   -0.321,
+   -0.177,
+   -0.218,
+   -0.321,
+   -0.408,
+   -0.408,
+   -0.47,
+   -0.629,
+   -0.806,
+   -0.991,
+   -1.165,
+   -1.169,
+   -1.155,
+   -1.131,
+   -1.2,
+   -1.18,
+   -1.082,
+   -0.944,
+   -0.82,
+   -0.777,
+   -0.833,
+   -0.863,
+   -0.902,
+   -0.818,
+   -0.793,
+   -0.799,
+   -0.8,
+   -0.789,
+   -0.733,
+   -0.617,
+   -0.502,
+   -0.412,
+   -0.415,
+   -0.378,
+   -0.334,
+   -0.332,
+   -0.253,
+   -0.126,
+   -0.036,
+   0.082,
+   0.273,
+   0.521,
+   0.705,
+   0.871,
+   0.986,
+   0.971,
+   0.882,
+   0.821,
+   0.72,
+   0.606,
+   0.462,
+   0.365,
+   0.31,
+   0.371,
+   0.42,
+   0.506,
+   0.61,
+   0.732,
+   0.75,
+   0.705,
+   0.561,
+   0.311,
+   -0.079,
+   -0.327,
+   -0.57,
+   -0.895,
+   -1.383,
+   -1.615,
+   -1.838,
+   -2.019,
+   -2.133
+  ],
+  "chapter_marks": [],
+  "method": "VADER word sentiment on each page's word counts (no text), 100 equal slices, smoothed, z-scored"
+ },
+ "cast": {
+  "nodes": [
+   {
+    "id": "Rincewind",
+    "mentions": 633,
+    "first_chapter": 1,
+    "by_chapter": [
+     30,
+     97,
+     64,
+     61,
+     90,
+     61,
+     27,
+     63,
+     72,
+     68
+    ]
+   },
+   {
+    "id": "Twoflower",
+    "mentions": 347,
+    "first_chapter": 1,
+    "by_chapter": [
+     15,
+     39,
+     16,
+     17,
+     60,
+     24,
+     56,
+     33,
+     49,
+     38
+    ]
+   },
+   {
+    "id": "Hrun",
+    "mentions": 141,
+    "first_chapter": 1,
+    "by_chapter": [
+     1,
+     6,
+     0,
+     7,
+     48,
+     35,
+     44,
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "id": "Ymor",
+    "mentions": 39,
+    "first_chapter": 1,
+    "by_chapter": [
+     13,
+     0,
+     26,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "id": "Broadman",
+    "mentions": 38,
+    "first_chapter": 1,
+    "by_chapter": [
+     19,
+     1,
+     18,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "id": "Weasel",
+    "mentions": 34,
+    "first_chapter": 1,
+    "by_chapter": [
+     19,
+     2,
+     11,
+     2,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "id": "Krull",
+    "mentions": 32,
+    "first_chapter": 1,
+    "by_chapter": [
+     2,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     7,
+     14,
+     9
+    ]
+   },
+   {
+    "id": "Withel",
+    "mentions": 32,
+    "first_chapter": 1,
+    "by_chapter": [
+     9,
+     4,
+     19,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "id": "Liessa",
+    "mentions": 30,
+    "first_chapter": 5,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     0,
+     2,
+     14,
+     14,
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "id": "Hugh",
+    "mentions": 29,
+    "first_chapter": 1,
+    "by_chapter": [
+     28,
+     1,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "id": "Wyrmberg",
+    "mentions": 27,
+    "first_chapter": 5,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     0,
+     2,
+     14,
+     11,
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "id": "Drum",
+    "mentions": 26,
+    "first_chapter": 1,
+    "by_chapter": [
+     10,
+     2,
+     14,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   }
+  ],
+  "edges": [
+   {
+    "a": "Rincewind",
+    "b": "Twoflower",
+    "w": 102
+   },
+   {
+    "a": "Hrun",
+    "b": "Twoflower",
+    "w": 29
+   },
+   {
+    "a": "Hrun",
+    "b": "Rincewind",
+    "w": 27
+   },
+   {
+    "a": "Krull",
+    "b": "Rincewind",
+    "w": 12
+   },
+   {
+    "a": "Drum",
+    "b": "Rincewind",
+    "w": 11
+   },
+   {
+    "a": "Krull",
+    "b": "Twoflower",
+    "w": 11
+   },
+   {
+    "a": "Drum",
+    "b": "Twoflower",
+    "w": 9
+   },
+   {
+    "a": "Broadman",
+    "b": "Rincewind",
+    "w": 9
+   },
+   {
+    "a": "Hrun",
+    "b": "Liessa",
+    "w": 9
+   },
+   {
+    "a": "Rincewind",
+    "b": "Weasel",
+    "w": 8
+   },
+   {
+    "a": "Broadman",
+    "b": "Drum",
+    "w": 8
+   },
+   {
+    "a": "Rincewind",
+    "b": "Wyrmberg",
+    "w": 8
+   },
+   {
+    "a": "Twoflower",
+    "b": "Wyrmberg",
+    "w": 8
+   },
+   {
+    "a": "Hrun",
+    "b": "Wyrmberg",
+    "w": 8
+   },
+   {
+    "a": "Liessa",
+    "b": "Twoflower",
+    "w": 8
+   },
+   {
+    "a": "Rincewind",
+    "b": "Withel",
+    "w": 7
+   },
+   {
+    "a": "Liessa",
+    "b": "Wyrmberg",
+    "w": 7
+   },
+   {
+    "a": "Twoflower",
+    "b": "Weasel",
+    "w": 6
+   },
+   {
+    "a": "Broadman",
+    "b": "Twoflower",
+    "w": 6
+   },
+   {
+    "a": "Withel",
+    "b": "Ymor",
+    "w": 5
+   },
+   {
+    "a": "Drum",
+    "b": "Withel",
+    "w": 5
+   },
+   {
+    "a": "Drum",
+    "b": "Hugh",
+    "w": 5
+   },
+   {
+    "a": "Broadman",
+    "b": "Withel",
+    "w": 5
+   },
+   {
+    "a": "Broadman",
+    "b": "Hugh",
+    "w": 5
+   },
+   {
+    "a": "Twoflower",
+    "b": "Withel",
+    "w": 5
+   },
+   {
+    "a": "Broadman",
+    "b": "Ymor",
+    "w": 4
+   },
+   {
+    "a": "Hugh",
+    "b": "Rincewind",
+    "w": 4
+   },
+   {
+    "a": "Hugh",
+    "b": "Ymor",
+    "w": 3
+   },
+   {
+    "a": "Drum",
+    "b": "Ymor",
+    "w": 3
+   },
+   {
+    "a": "Hugh",
+    "b": "Twoflower",
+    "w": 3
+   },
+   {
+    "a": "Hrun",
+    "b": "Weasel",
+    "w": 3
+   },
+   {
+    "a": "Rincewind",
+    "b": "Ymor",
+    "w": 3
+   },
+   {
+    "a": "Twoflower",
+    "b": "Ymor",
+    "w": 3
+   },
+   {
+    "a": "Liessa",
+    "b": "Rincewind",
+    "w": 3
+   }
+  ],
+  "slices": 10,
+  "method": "The most-named proper nouns in HathiTrust's per-page word counts (can include places). Two are linked when named on the same page 3+ times. Columns are tenths of the book."
+ }
+}

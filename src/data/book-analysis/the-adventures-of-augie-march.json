@@ -1,0 +1,816 @@
+{
+ "slug": "the-adventures-of-augie-march",
+ "source": {
+  "name": "HathiTrust",
+  "id": "mdp.39015002214032",
+  "title": "The adventures of Augie March : a novel /",
+  "url": "https://babel.hathitrust.org/cgi/pt?id=mdp.39015002214032",
+  "edition": "1953"
+ },
+ "method": "word-counts",
+ "auto": true,
+ "role": "page",
+ "label": null,
+ "words": 252786,
+ "sentences": 16096,
+ "pages": 539,
+ "hours_silent": 16.9,
+ "hours_aloud": 28.1,
+ "difficulty": {
+  "fk_grade": 6.1,
+  "words_per_sentence": 15.7,
+  "median_sentence": null,
+  "long_sentence_share": null,
+  "syllables_per_word": 1.32
+ },
+ "dialogue_share": null,
+ "generated": "2026-12-10",
+ "vocabulary": {
+  "unique_words": 16870,
+  "ttr_1000": 0.44,
+  "rare_share": 0.0321,
+  "distinctive": [
+   {
+    "w": "poolroom",
+    "n": 46
+   },
+   {
+    "w": "pinochle",
+    "n": 8
+   },
+   {
+    "w": "sonofabitch",
+    "n": 13
+   },
+   {
+    "w": "stockyards",
+    "n": 8
+   },
+   {
+    "w": "iguanas",
+    "n": 9
+   },
+   {
+    "w": "creased",
+    "n": 8
+   },
+   {
+    "w": "sullen",
+    "n": 13
+   },
+   {
+    "w": "peculiarity",
+    "n": 8
+   },
+   {
+    "w": "heaviness",
+    "n": 9
+   },
+   {
+    "w": "onetime",
+    "n": 8
+   },
+   {
+    "w": "anyhow",
+    "n": 53
+   },
+   {
+    "w": "parlor",
+    "n": 33
+   },
+   {
+    "w": "stroked",
+    "n": 9
+   },
+   {
+    "w": "lizards",
+    "n": 20
+   },
+   {
+    "w": "breasted",
+    "n": 11
+   },
+   {
+    "w": "streetcar",
+    "n": 12
+   },
+   {
+    "w": "bristles",
+    "n": 9
+   },
+   {
+    "w": "astonished",
+    "n": 19
+   },
+   {
+    "w": "wrinkled",
+    "n": 10
+   },
+   {
+    "w": "bandages",
+    "n": 11
+   },
+   {
+    "w": "powerfully",
+    "n": 13
+   },
+   {
+    "w": "swivel",
+    "n": 9
+   },
+   {
+    "w": "drugstore",
+    "n": 10
+   },
+   {
+    "w": "grinning",
+    "n": 13
+   }
+  ],
+  "words_to_know": [
+   {
+    "w": "lizards",
+    "n": 20
+   },
+   {
+    "w": "astonished",
+    "n": 19
+   },
+   {
+    "w": "sullen",
+    "n": 13
+   },
+   {
+    "w": "sonofabitch",
+    "n": 13
+   },
+   {
+    "w": "powerfully",
+    "n": 13
+   },
+   {
+    "w": "phoned",
+    "n": 13
+   },
+   {
+    "w": "grinning",
+    "n": 13
+   },
+   {
+    "w": "cripple",
+    "n": 13
+   },
+   {
+    "w": "streetcar",
+    "n": 12
+   },
+   {
+    "w": "afternoons",
+    "n": 12
+   },
+   {
+    "w": "trembling",
+    "n": 11
+   },
+   {
+    "w": "breasted",
+    "n": 11
+   },
+   {
+    "w": "bandages",
+    "n": 11
+   },
+   {
+    "w": "wrinkled",
+    "n": 10
+   },
+   {
+    "w": "shone",
+    "n": 10
+   },
+   {
+    "w": "drugstore",
+    "n": 10
+   },
+   {
+    "w": "tramp",
+    "n": 9
+   },
+   {
+    "w": "swivel",
+    "n": 9
+   },
+   {
+    "w": "stroked",
+    "n": 9
+   },
+   {
+    "w": "splendor",
+    "n": 9
+   },
+   {
+    "w": "shrewd",
+    "n": 9
+   },
+   {
+    "w": "iguanas",
+    "n": 9
+   },
+   {
+    "w": "hurried",
+    "n": 9
+   },
+   {
+    "w": "heaviness",
+    "n": 9
+   },
+   {
+    "w": "flattered",
+    "n": 9
+   },
+   {
+    "w": "crept",
+    "n": 9
+   },
+   {
+    "w": "bristles",
+    "n": 9
+   },
+   {
+    "w": "undertaker",
+    "n": 8
+   },
+   {
+    "w": "stockyards",
+    "n": 8
+   },
+   {
+    "w": "reckoned",
+    "n": 8
+   }
+  ]
+ },
+ "arc": {
+  "points": [
+   0.332,
+   0.038,
+   -0.156,
+   -0.175,
+   -0.181,
+   -0.209,
+   -0.231,
+   -0.154,
+   -0.082,
+   0.067,
+   0.368,
+   0.532,
+   0.585,
+   0.54,
+   0.374,
+   0.118,
+   -0.082,
+   -0.086,
+   -0.101,
+   -0.011,
+   0.318,
+   0.598,
+   0.945,
+   1.292,
+   1.587,
+   1.65,
+   1.442,
+   1.231,
+   0.753,
+   0.193,
+   -0.296,
+   -0.734,
+   -1.06,
+   -1.15,
+   -1.049,
+   -0.789,
+   -0.566,
+   -0.122,
+   0.202,
+   0.43,
+   0.649,
+   0.776,
+   0.744,
+   0.608,
+   0.384,
+   0.16,
+   -0.179,
+   -0.341,
+   -0.347,
+   -0.423,
+   -0.48,
+   -0.506,
+   -0.369,
+   -0.152,
+   0.066,
+   0.268,
+   0.345,
+   0.307,
+   0.35,
+   0.461,
+   0.486,
+   0.337,
+   0.137,
+   -0.077,
+   -0.327,
+   -0.581,
+   -0.889,
+   -1.205,
+   -1.661,
+   -2.0,
+   -2.239,
+   -2.428,
+   -2.544,
+   -2.424,
+   -2.248,
+   -1.916,
+   -1.583,
+   -1.124,
+   -0.651,
+   -0.234,
+   0.204,
+   0.619,
+   0.863,
+   1.205,
+   1.425,
+   1.615,
+   1.781,
+   1.83,
+   1.88,
+   1.845,
+   1.704,
+   1.457,
+   0.982,
+   0.608,
+   0.222,
+   -0.217,
+   -0.449,
+   -0.72,
+   -1.034,
+   -1.327
+  ],
+  "chapter_marks": [],
+  "method": "VADER word sentiment on each page's word counts (no text), 100 equal slices, smoothed, z-scored"
+ },
+ "cast": {
+  "nodes": [
+   {
+    "id": "Simon",
+    "mentions": 382,
+    "first_chapter": 1,
+    "by_chapter": [
+     60,
+     22,
+     35,
+     32,
+     124,
+     17,
+     5,
+     27,
+     42,
+     18
+    ]
+   },
+   {
+    "id": "Einhorn",
+    "mentions": 274,
+    "first_chapter": 2,
+    "by_chapter": [
+     0,
+     133,
+     62,
+     26,
+     3,
+     25,
+     4,
+     4,
+     13,
+     4
+    ]
+   },
+   {
+    "id": "Thea",
+    "mentions": 218,
+    "first_chapter": 3,
+    "by_chapter": [
+     0,
+     0,
+     9,
+     0,
+     0,
+     27,
+     125,
+     50,
+     7,
+     0
+    ]
+   },
+   {
+    "id": "Mama",
+    "mentions": 145,
+    "first_chapter": 1,
+    "by_chapter": [
+     47,
+     23,
+     16,
+     20,
+     18,
+     0,
+     3,
+     8,
+     9,
+     1
+    ]
+   },
+   {
+    "id": "Augie",
+    "mentions": 140,
+    "first_chapter": 1,
+    "by_chapter": [
+     15,
+     11,
+     25,
+     9,
+     14,
+     19,
+     10,
+     17,
+     12,
+     8
+    ]
+   },
+   {
+    "id": "Mimi",
+    "mentions": 124,
+    "first_chapter": 4,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     17,
+     41,
+     43,
+     6,
+     8,
+     9,
+     0
+    ]
+   },
+   {
+    "id": "Grandma",
+    "mentions": 113,
+    "first_chapter": 1,
+    "by_chapter": [
+     50,
+     24,
+     10,
+     11,
+     2,
+     2,
+     4,
+     4,
+     1,
+     5
+    ]
+   },
+   {
+    "id": "Stella",
+    "mentions": 99,
+    "first_chapter": 7,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     6,
+     29,
+     14,
+     50
+    ]
+   },
+   {
+    "id": "Charlotte",
+    "mentions": 88,
+    "first_chapter": 4,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     2,
+     28,
+     1,
+     1,
+     5,
+     38,
+     13
+    ]
+   },
+   {
+    "id": "Dingbat",
+    "mentions": 83,
+    "first_chapter": 2,
+    "by_chapter": [
+     0,
+     70,
+     7,
+     3,
+     0,
+     0,
+     0,
+     0,
+     3,
+     0
+    ]
+   },
+   {
+    "id": "Renling",
+    "mentions": 73,
+    "first_chapter": 3,
+    "by_chapter": [
+     0,
+     0,
+     69,
+     1,
+     0,
+     2,
+     1,
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "id": "Arthur",
+    "mentions": 72,
+    "first_chapter": 2,
+    "by_chapter": [
+     0,
+     12,
+     5,
+     0,
+     4,
+     31,
+     3,
+     0,
+     17,
+     0
+    ]
+   }
+  ],
+  "edges": [
+   {
+    "a": "Mama",
+    "b": "Simon",
+    "w": 61
+   },
+   {
+    "a": "Grandma",
+    "b": "Simon",
+    "w": 48
+   },
+   {
+    "a": "Augie",
+    "b": "Simon",
+    "w": 47
+   },
+   {
+    "a": "Grandma",
+    "b": "Mama",
+    "w": 38
+   },
+   {
+    "a": "Charlotte",
+    "b": "Simon",
+    "w": 38
+   },
+   {
+    "a": "Einhorn",
+    "b": "Simon",
+    "w": 33
+   },
+   {
+    "a": "Augie",
+    "b": "Mama",
+    "w": 26
+   },
+   {
+    "a": "Dingbat",
+    "b": "Einhorn",
+    "w": 25
+   },
+   {
+    "a": "Arthur",
+    "b": "Einhorn",
+    "w": 23
+   },
+   {
+    "a": "Augie",
+    "b": "Einhorn",
+    "w": 22
+   },
+   {
+    "a": "Mimi",
+    "b": "Simon",
+    "w": 21
+   },
+   {
+    "a": "Augie",
+    "b": "Grandma",
+    "w": 20
+   },
+   {
+    "a": "Einhorn",
+    "b": "Grandma",
+    "w": 20
+   },
+   {
+    "a": "Augie",
+    "b": "Thea",
+    "w": 18
+   },
+   {
+    "a": "Augie",
+    "b": "Mimi",
+    "w": 18
+   },
+   {
+    "a": "Einhorn",
+    "b": "Mama",
+    "w": 17
+   },
+   {
+    "a": "Stella",
+    "b": "Thea",
+    "w": 17
+   },
+   {
+    "a": "Augie",
+    "b": "Charlotte",
+    "w": 13
+   },
+   {
+    "a": "Einhorn",
+    "b": "Mimi",
+    "w": 11
+   },
+   {
+    "a": "Arthur",
+    "b": "Mimi",
+    "w": 11
+   },
+   {
+    "a": "Arthur",
+    "b": "Augie",
+    "w": 10
+   },
+   {
+    "a": "Augie",
+    "b": "Renling",
+    "w": 10
+   },
+   {
+    "a": "Simon",
+    "b": "Thea",
+    "w": 10
+   },
+   {
+    "a": "Arthur",
+    "b": "Simon",
+    "w": 9
+   },
+   {
+    "a": "Renling",
+    "b": "Simon",
+    "w": 9
+   },
+   {
+    "a": "Mimi",
+    "b": "Thea",
+    "w": 9
+   },
+   {
+    "a": "Charlotte",
+    "b": "Mama",
+    "w": 8
+   },
+   {
+    "a": "Augie",
+    "b": "Stella",
+    "w": 8
+   },
+   {
+    "a": "Arthur",
+    "b": "Dingbat",
+    "w": 7
+   },
+   {
+    "a": "Augie",
+    "b": "Dingbat",
+    "w": 7
+   },
+   {
+    "a": "Renling",
+    "b": "Thea",
+    "w": 7
+   },
+   {
+    "a": "Dingbat",
+    "b": "Grandma",
+    "w": 6
+   },
+   {
+    "a": "Arthur",
+    "b": "Grandma",
+    "w": 5
+   },
+   {
+    "a": "Einhorn",
+    "b": "Thea",
+    "w": 5
+   },
+   {
+    "a": "Grandma",
+    "b": "Thea",
+    "w": 5
+   },
+   {
+    "a": "Simon",
+    "b": "Stella",
+    "w": 5
+   },
+   {
+    "a": "Dingbat",
+    "b": "Simon",
+    "w": 4
+   },
+   {
+    "a": "Einhorn",
+    "b": "Renling",
+    "w": 4
+   },
+   {
+    "a": "Mama",
+    "b": "Mimi",
+    "w": 4
+   },
+   {
+    "a": "Charlotte",
+    "b": "Mimi",
+    "w": 4
+   },
+   {
+    "a": "Charlotte",
+    "b": "Einhorn",
+    "w": 4
+   },
+   {
+    "a": "Arthur",
+    "b": "Thea",
+    "w": 4
+   },
+   {
+    "a": "Charlotte",
+    "b": "Stella",
+    "w": 4
+   },
+   {
+    "a": "Mama",
+    "b": "Renling",
+    "w": 3
+   },
+   {
+    "a": "Grandma",
+    "b": "Renling",
+    "w": 3
+   },
+   {
+    "a": "Grandma",
+    "b": "Mimi",
+    "w": 3
+   },
+   {
+    "a": "Charlotte",
+    "b": "Grandma",
+    "w": 3
+   },
+   {
+    "a": "Arthur",
+    "b": "Mama",
+    "w": 3
+   },
+   {
+    "a": "Grandma",
+    "b": "Stella",
+    "w": 3
+   }
+  ],
+  "slices": 10,
+  "method": "The most-named proper nouns in HathiTrust's per-page word counts (can include places). Two are linked when named on the same page 3+ times. Columns are tenths of the book."
+ }
+}

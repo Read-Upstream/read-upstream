@@ -1,0 +1,891 @@
+{
+ "slug": "mephistopheles-the-devil-in-the-modern-world",
+ "source": {
+  "name": "HathiTrust",
+  "id": "mdp.39015011674853",
+  "title": "Mephistopheles : the Devil in the modern world /",
+  "url": "https://babel.hathitrust.org/cgi/pt?id=mdp.39015011674853",
+  "edition": "1986"
+ },
+ "method": "word-counts",
+ "auto": true,
+ "role": "page",
+ "label": null,
+ "words": 117655,
+ "sentences": 6856,
+ "pages": 331,
+ "hours_silent": 7.8,
+ "hours_aloud": 13.1,
+ "difficulty": {
+  "fk_grade": 10.2,
+  "words_per_sentence": 17.2,
+  "median_sentence": null,
+  "long_sentence_share": null,
+  "syllables_per_word": 1.62
+ },
+ "dialogue_share": null,
+ "generated": "2026-12-10",
+ "vocabulary": {
+  "unique_words": 13153,
+  "ttr_1000": 0.458,
+  "rare_share": 0.0621,
+  "distinctive": [
+   {
+    "w": "diable",
+    "n": 53
+   },
+   {
+    "w": "philosophes",
+    "n": 25
+   },
+   {
+    "w": "theodicy",
+    "n": 17
+   },
+   {
+    "w": "esthetic",
+    "n": 22
+   },
+   {
+    "w": "nihilo",
+    "n": 8
+   },
+   {
+    "w": "freewill",
+    "n": 11
+   },
+   {
+    "w": "omnipotence",
+    "n": 20
+   },
+   {
+    "w": "meaninglessness",
+    "n": 9
+   },
+   {
+    "w": "cosmos",
+    "n": 160
+   },
+   {
+    "w": "occultism",
+    "n": 8
+   },
+   {
+    "w": "materialist",
+    "n": 19
+   },
+   {
+    "w": "hermetic",
+    "n": 16
+   },
+   {
+    "w": "demonic",
+    "n": 94
+   },
+   {
+    "w": "positivism",
+    "n": 11
+   },
+   {
+    "w": "transcendent",
+    "n": 37
+   },
+   {
+    "w": "predestination",
+    "n": 12
+   },
+   {
+    "w": "relativism",
+    "n": 16
+   },
+   {
+    "w": "materialism",
+    "n": 28
+   },
+   {
+    "w": "ambivalence",
+    "n": 14
+   },
+   {
+    "w": "epistemological",
+    "n": 9
+   },
+   {
+    "w": "witchcraft",
+    "n": 58
+   },
+   {
+    "w": "discernment",
+    "n": 13
+   },
+   {
+    "w": "nothingness",
+    "n": 19
+   },
+   {
+    "w": "nihilism",
+    "n": 11
+   }
+  ],
+  "words_to_know": [
+   {
+    "w": "transcendent",
+    "n": 37
+   },
+   {
+    "w": "metaphysical",
+    "n": 33
+   },
+   {
+    "w": "materialism",
+    "n": 28
+   },
+   {
+    "w": "theologians",
+    "n": 24
+   },
+   {
+    "w": "selfishness",
+    "n": 24
+   },
+   {
+    "w": "esthetic",
+    "n": 22
+   },
+   {
+    "w": "omnipotence",
+    "n": 20
+   },
+   {
+    "w": "occult",
+    "n": 20
+   },
+   {
+    "w": "skeptics",
+    "n": 19
+   },
+   {
+    "w": "nothingness",
+    "n": 19
+   },
+   {
+    "w": "materialist",
+    "n": 19
+   },
+   {
+    "w": "diabolical",
+    "n": 18
+   },
+   {
+    "w": "angelic",
+    "n": 18
+   },
+   {
+    "w": "theodicy",
+    "n": 17
+   },
+   {
+    "w": "repressed",
+    "n": 17
+   },
+   {
+    "w": "alienation",
+    "n": 17
+   },
+   {
+    "w": "relativism",
+    "n": 16
+   },
+   {
+    "w": "hermetic",
+    "n": 16
+   },
+   {
+    "w": "ambivalent",
+    "n": 16
+   },
+   {
+    "w": "grotesque",
+    "n": 14
+   },
+   {
+    "w": "ambivalence",
+    "n": 14
+   },
+   {
+    "w": "tempt",
+    "n": 13
+   },
+   {
+    "w": "omnipotent",
+    "n": 13
+   },
+   {
+    "w": "discernment",
+    "n": 13
+   },
+   {
+    "w": "sensuality",
+    "n": 12
+   },
+   {
+    "w": "repentance",
+    "n": 12
+   },
+   {
+    "w": "predestination",
+    "n": 12
+   },
+   {
+    "w": "opposites",
+    "n": 12
+   },
+   {
+    "w": "negation",
+    "n": 12
+   },
+   {
+    "w": "mysticism",
+    "n": 12
+   }
+  ]
+ },
+ "arc": {
+  "points": [
+   0.338,
+   0.364,
+   0.408,
+   0.433,
+   0.443,
+   0.467,
+   0.516,
+   0.515,
+   0.519,
+   0.522,
+   0.466,
+   0.367,
+   0.251,
+   0.142,
+   0.036,
+   -0.066,
+   -0.152,
+   -0.198,
+   -0.193,
+   -0.096,
+   0.072,
+   0.291,
+   0.484,
+   0.646,
+   0.777,
+   0.951,
+   1.096,
+   1.19,
+   1.22,
+   1.188,
+   1.121,
+   1.107,
+   1.132,
+   1.15,
+   1.113,
+   1.075,
+   1.021,
+   0.93,
+   0.835,
+   0.754,
+   0.633,
+   0.469,
+   0.377,
+   0.304,
+   0.237,
+   0.222,
+   0.263,
+   0.331,
+   0.388,
+   0.48,
+   0.615,
+   0.689,
+   0.76,
+   0.815,
+   0.824,
+   0.827,
+   0.806,
+   0.787,
+   0.751,
+   0.644,
+   0.524,
+   0.374,
+   0.221,
+   0.097,
+   -0.062,
+   -0.193,
+   -0.303,
+   -0.436,
+   -0.482,
+   -0.507,
+   -0.513,
+   -0.515,
+   -0.521,
+   -0.508,
+   -0.509,
+   -0.56,
+   -0.573,
+   -0.608,
+   -0.606,
+   -0.555,
+   -0.481,
+   -0.42,
+   -0.341,
+   -0.278,
+   -0.183,
+   -0.155,
+   -0.187,
+   -0.296,
+   -0.525,
+   -0.811,
+   -1.125,
+   -1.46,
+   -1.801,
+   -2.184,
+   -2.508,
+   -2.81,
+   -2.994,
+   -3.123,
+   -3.23,
+   -3.312
+  ],
+  "chapter_marks": [],
+  "method": "VADER word sentiment on each page's word counts (no text), 100 equal slices, smoothed, z-scored"
+ },
+ "cast": {
+  "nodes": [
+   {
+    "id": "Devil",
+    "mentions": 972,
+    "first_chapter": 1,
+    "by_chapter": [
+     144,
+     93,
+     44,
+     26,
+     92,
+     78,
+     96,
+     119,
+     100,
+     180
+    ]
+   },
+   {
+    "id": "Satan",
+    "mentions": 698,
+    "first_chapter": 1,
+    "by_chapter": [
+     40,
+     44,
+     92,
+     86,
+     17,
+     113,
+     43,
+     55,
+     49,
+     159
+    ]
+   },
+   {
+    "id": "Milton",
+    "mentions": 174,
+    "first_chapter": 1,
+    "by_chapter": [
+     2,
+     2,
+     68,
+     24,
+     2,
+     20,
+     0,
+     0,
+     1,
+     55
+    ]
+   },
+   {
+    "id": "York",
+    "mentions": 174,
+    "first_chapter": 1,
+    "by_chapter": [
+     6,
+     9,
+     4,
+     3,
+     3,
+     3,
+     24,
+     24,
+     11,
+     87
+    ]
+   },
+   {
+    "id": "Faust",
+    "mentions": 135,
+    "first_chapter": 1,
+    "by_chapter": [
+     3,
+     28,
+     0,
+     0,
+     69,
+     3,
+     3,
+     1,
+     10,
+     18
+    ]
+   },
+   {
+    "id": "Christianity",
+    "mentions": 129,
+    "first_chapter": 1,
+    "by_chapter": [
+     14,
+     2,
+     9,
+     29,
+     26,
+     19,
+     9,
+     10,
+     5,
+     6
+    ]
+   },
+   {
+    "id": "Paris",
+    "mentions": 123,
+    "first_chapter": 2,
+    "by_chapter": [
+     0,
+     3,
+     4,
+     2,
+     6,
+     12,
+     23,
+     3,
+     14,
+     56
+    ]
+   },
+   {
+    "id": "Lucifer",
+    "mentions": 116,
+    "first_chapter": 1,
+    "by_chapter": [
+     7,
+     14,
+     26,
+     5,
+     5,
+     24,
+     5,
+     5,
+     2,
+     23
+    ]
+   },
+   {
+    "id": "Luther",
+    "mentions": 112,
+    "first_chapter": 1,
+    "by_chapter": [
+     77,
+     14,
+     4,
+     1,
+     0,
+     1,
+     1,
+     1,
+     2,
+     11
+    ]
+   },
+   {
+    "id": "London",
+    "mentions": 97,
+    "first_chapter": 1,
+    "by_chapter": [
+     3,
+     4,
+     9,
+     3,
+     4,
+     4,
+     10,
+     3,
+     6,
+     51
+    ]
+   },
+   {
+    "id": "John",
+    "mentions": 87,
+    "first_chapter": 1,
+    "by_chapter": [
+     8,
+     20,
+     10,
+     5,
+     4,
+     1,
+     0,
+     1,
+     0,
+     38
+    ]
+   },
+   {
+    "id": "Adam",
+    "mentions": 71,
+    "first_chapter": 1,
+    "by_chapter": [
+     5,
+     9,
+     19,
+     23,
+     2,
+     6,
+     0,
+     0,
+     3,
+     4
+    ]
+   }
+  ],
+  "edges": [
+   {
+    "a": "Devil",
+    "b": "Satan",
+    "w": 165
+   },
+   {
+    "a": "Devil",
+    "b": "York",
+    "w": 61
+   },
+   {
+    "a": "Christianity",
+    "b": "Devil",
+    "w": 60
+   },
+   {
+    "a": "Milton",
+    "b": "Satan",
+    "w": 53
+   },
+   {
+    "a": "Devil",
+    "b": "Paris",
+    "w": 50
+   },
+   {
+    "a": "Devil",
+    "b": "Lucifer",
+    "w": 49
+   },
+   {
+    "a": "Devil",
+    "b": "John",
+    "w": 48
+   },
+   {
+    "a": "Devil",
+    "b": "London",
+    "w": 48
+   },
+   {
+    "a": "Devil",
+    "b": "Milton",
+    "w": 46
+   },
+   {
+    "a": "Satan",
+    "b": "York",
+    "w": 45
+   },
+   {
+    "a": "Lucifer",
+    "b": "Satan",
+    "w": 43
+   },
+   {
+    "a": "Paris",
+    "b": "Satan",
+    "w": 42
+   },
+   {
+    "a": "John",
+    "b": "Satan",
+    "w": 41
+   },
+   {
+    "a": "Devil",
+    "b": "Luther",
+    "w": 40
+   },
+   {
+    "a": "Christianity",
+    "b": "Satan",
+    "w": 39
+   },
+   {
+    "a": "London",
+    "b": "Satan",
+    "w": 38
+   },
+   {
+    "a": "Devil",
+    "b": "Faust",
+    "w": 35
+   },
+   {
+    "a": "Luther",
+    "b": "Satan",
+    "w": 35
+   },
+   {
+    "a": "Adam",
+    "b": "Satan",
+    "w": 33
+   },
+   {
+    "a": "London",
+    "b": "York",
+    "w": 32
+   },
+   {
+    "a": "Faust",
+    "b": "Satan",
+    "w": 30
+   },
+   {
+    "a": "Paris",
+    "b": "York",
+    "w": 30
+   },
+   {
+    "a": "Adam",
+    "b": "Devil",
+    "w": 28
+   },
+   {
+    "a": "John",
+    "b": "York",
+    "w": 27
+   },
+   {
+    "a": "London",
+    "b": "Paris",
+    "w": 27
+   },
+   {
+    "a": "John",
+    "b": "London",
+    "w": 22
+   },
+   {
+    "a": "Lucifer",
+    "b": "Milton",
+    "w": 22
+   },
+   {
+    "a": "John",
+    "b": "Milton",
+    "w": 21
+   },
+   {
+    "a": "Lucifer",
+    "b": "York",
+    "w": 19
+   },
+   {
+    "a": "Faust",
+    "b": "Lucifer",
+    "w": 18
+   },
+   {
+    "a": "Christianity",
+    "b": "York",
+    "w": 18
+   },
+   {
+    "a": "Adam",
+    "b": "Milton",
+    "w": 18
+   },
+   {
+    "a": "London",
+    "b": "Lucifer",
+    "w": 18
+   },
+   {
+    "a": "John",
+    "b": "Paris",
+    "w": 18
+   },
+   {
+    "a": "Milton",
+    "b": "York",
+    "w": 18
+   },
+   {
+    "a": "John",
+    "b": "Lucifer",
+    "w": 17
+   },
+   {
+    "a": "John",
+    "b": "Luther",
+    "w": 17
+   },
+   {
+    "a": "London",
+    "b": "Milton",
+    "w": 17
+   },
+   {
+    "a": "Milton",
+    "b": "Paris",
+    "w": 17
+   },
+   {
+    "a": "Faust",
+    "b": "York",
+    "w": 16
+   },
+   {
+    "a": "Lucifer",
+    "b": "Paris",
+    "w": 16
+   },
+   {
+    "a": "Faust",
+    "b": "Paris",
+    "w": 14
+   },
+   {
+    "a": "Faust",
+    "b": "London",
+    "w": 14
+   },
+   {
+    "a": "Luther",
+    "b": "York",
+    "w": 13
+   },
+   {
+    "a": "Christianity",
+    "b": "John",
+    "w": 13
+   },
+   {
+    "a": "Faust",
+    "b": "John",
+    "w": 13
+   },
+   {
+    "a": "Adam",
+    "b": "Lucifer",
+    "w": 12
+   },
+   {
+    "a": "Faust",
+    "b": "Milton",
+    "w": 12
+   },
+   {
+    "a": "London",
+    "b": "Luther",
+    "w": 11
+   },
+   {
+    "a": "Christianity",
+    "b": "Lucifer",
+    "w": 10
+   },
+   {
+    "a": "Christianity",
+    "b": "London",
+    "w": 10
+   },
+   {
+    "a": "Luther",
+    "b": "Milton",
+    "w": 10
+   },
+   {
+    "a": "Faust",
+    "b": "Luther",
+    "w": 10
+   },
+   {
+    "a": "Christianity",
+    "b": "Paris",
+    "w": 10
+   },
+   {
+    "a": "Adam",
+    "b": "London",
+    "w": 9
+   },
+   {
+    "a": "Christianity",
+    "b": "Luther",
+    "w": 8
+   },
+   {
+    "a": "Lucifer",
+    "b": "Luther",
+    "w": 8
+   },
+   {
+    "a": "Adam",
+    "b": "John",
+    "w": 8
+   },
+   {
+    "a": "Christianity",
+    "b": "Faust",
+    "w": 7
+   },
+   {
+    "a": "Adam",
+    "b": "Luther",
+    "w": 7
+   },
+   {
+    "a": "Christianity",
+    "b": "Milton",
+    "w": 7
+   },
+   {
+    "a": "Adam",
+    "b": "Faust",
+    "w": 6
+   },
+   {
+    "a": "Luther",
+    "b": "Paris",
+    "w": 6
+   },
+   {
+    "a": "Adam",
+    "b": "York",
+    "w": 3
+   }
+  ],
+  "slices": 10,
+  "method": "The most-named proper nouns in HathiTrust's per-page word counts (can include places). Two are linked when named on the same page 3+ times. Columns are tenths of the book."
+ }
+}

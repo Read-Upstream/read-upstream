@@ -1,0 +1,676 @@
+{
+ "slug": "the-fratricides",
+ "source": {
+  "name": "HathiTrust",
+  "id": "uc1.32106001540316",
+  "title": "The fratricides",
+  "url": "https://babel.hathitrust.org/cgi/pt?id=uc1.32106001540316",
+  "edition": "1964"
+ },
+ "method": "word-counts",
+ "auto": true,
+ "role": "page",
+ "label": null,
+ "words": 92377,
+ "sentences": 6546,
+ "pages": 260,
+ "hours_silent": 6.2,
+ "hours_aloud": 10.3,
+ "difficulty": {
+  "fk_grade": 5.0,
+  "words_per_sentence": 14.1,
+  "median_sentence": null,
+  "long_sentence_share": null,
+  "syllables_per_word": 1.28
+ },
+ "dialogue_share": null,
+ "generated": "2026-12-10",
+ "vocabulary": {
+  "unique_words": 6342,
+  "ttr_1000": 0.411,
+  "rare_share": 0.0294,
+  "distinctive": [
+   {
+    "w": "coppersmith",
+    "n": 15
+   },
+   {
+    "w": "firewalker",
+    "n": 8
+   },
+   {
+    "w": "murmured",
+    "n": 61
+   },
+   {
+    "w": "kerchief",
+    "n": 12
+   },
+   {
+    "w": "growled",
+    "n": 33
+   },
+   {
+    "w": "trembled",
+    "n": 23
+   },
+   {
+    "w": "leaped",
+    "n": 31
+   },
+   {
+    "w": "ached",
+    "n": 9
+   },
+   {
+    "w": "crier",
+    "n": 9
+   },
+   {
+    "w": "schoolmaster",
+    "n": 19
+   },
+   {
+    "w": "mockingly",
+    "n": 9
+   },
+   {
+    "w": "groaned",
+    "n": 11
+   },
+   {
+    "w": "bloodied",
+    "n": 12
+   },
+   {
+    "w": "glowed",
+    "n": 9
+   },
+   {
+    "w": "knelt",
+    "n": 13
+   },
+   {
+    "w": "shouted",
+    "n": 119
+   },
+   {
+    "w": "hoarse",
+    "n": 9
+   },
+   {
+    "w": "jackals",
+    "n": 8
+   },
+   {
+    "w": "ascetic",
+    "n": 12
+   },
+   {
+    "w": "sighed",
+    "n": 25
+   },
+   {
+    "w": "wildflowers",
+    "n": 11
+   },
+   {
+    "w": "scoundrel",
+    "n": 10
+   },
+   {
+    "w": "guerrillas",
+    "n": 20
+   },
+   {
+    "w": "coals",
+    "n": 15
+   }
+  ],
+  "words_to_know": [
+   {
+    "w": "murmured",
+    "n": 61
+   },
+   {
+    "w": "growled",
+    "n": 33
+   },
+   {
+    "w": "leaped",
+    "n": 31
+   },
+   {
+    "w": "crucified",
+    "n": 27
+   },
+   {
+    "w": "sighed",
+    "n": 25
+   },
+   {
+    "w": "trembled",
+    "n": 23
+   },
+   {
+    "w": "guerrillas",
+    "n": 20
+   },
+   {
+    "w": "schoolmaster",
+    "n": 19
+   },
+   {
+    "w": "resurrected",
+    "n": 16
+   },
+   {
+    "w": "coals",
+    "n": 15
+   },
+   {
+    "w": "tightened",
+    "n": 14
+   },
+   {
+    "w": "shone",
+    "n": 14
+   },
+   {
+    "w": "nostrils",
+    "n": 13
+   },
+   {
+    "w": "lament",
+    "n": 13
+   },
+   {
+    "w": "knelt",
+    "n": 13
+   },
+   {
+    "w": "vultures",
+    "n": 12
+   },
+   {
+    "w": "kerchief",
+    "n": 12
+   },
+   {
+    "w": "dazed",
+    "n": 12
+   },
+   {
+    "w": "bloodied",
+    "n": 12
+   },
+   {
+    "w": "ascetic",
+    "n": 12
+   },
+   {
+    "w": "wildflowers",
+    "n": 11
+   },
+   {
+    "w": "trembling",
+    "n": 11
+   },
+   {
+    "w": "stench",
+    "n": 11
+   },
+   {
+    "w": "groaned",
+    "n": 11
+   },
+   {
+    "w": "wronged",
+    "n": 10
+   },
+   {
+    "w": "scoundrel",
+    "n": 10
+   },
+   {
+    "w": "resurrect",
+    "n": 10
+   },
+   {
+    "w": "outstretched",
+    "n": 10
+   },
+   {
+    "w": "hurried",
+    "n": 10
+   },
+   {
+    "w": "swelled",
+    "n": 9
+   }
+  ]
+ },
+ "arc": {
+  "points": [
+   0.689,
+   0.819,
+   0.884,
+   0.948,
+   0.912,
+   0.84,
+   0.641,
+   0.44,
+   0.121,
+   -0.228,
+   -0.607,
+   -0.934,
+   -1.366,
+   -1.671,
+   -1.746,
+   -1.549,
+   -1.235,
+   -0.62,
+   -0.039,
+   0.515,
+   1.025,
+   1.635,
+   2.19,
+   2.521,
+   2.519,
+   2.354,
+   1.868,
+   1.412,
+   0.892,
+   0.32,
+   -0.302,
+   -0.795,
+   -1.247,
+   -1.607,
+   -1.827,
+   -1.897,
+   -1.872,
+   -1.794,
+   -1.587,
+   -1.179,
+   -0.856,
+   -0.422,
+   0.119,
+   0.545,
+   0.848,
+   0.957,
+   1.068,
+   1.113,
+   0.879,
+   0.547,
+   0.193,
+   -0.176,
+   -0.428,
+   -0.461,
+   -0.414,
+   -0.384,
+   -0.42,
+   -0.263,
+   -0.087,
+   -0.026,
+   -0.032,
+   -0.1,
+   -0.363,
+   -0.587,
+   -0.748,
+   -0.738,
+   -0.782,
+   -0.684,
+   -0.461,
+   -0.216,
+   -0.093,
+   0.131,
+   0.412,
+   0.622,
+   0.763,
+   0.882,
+   0.872,
+   0.743,
+   0.723,
+   0.842,
+   0.954,
+   0.902,
+   0.855,
+   0.758,
+   0.563,
+   0.475,
+   0.449,
+   0.287,
+   0.084,
+   -0.238,
+   -0.406,
+   -0.451,
+   -0.576,
+   -0.566,
+   -0.777,
+   -0.977,
+   -1.047,
+   -1.113,
+   -1.055,
+   -1.08
+  ],
+  "chapter_marks": [],
+  "method": "VADER word sentiment on each page's word counts (no text), 100 equal slices, smoothed, z-scored"
+ },
+ "cast": {
+  "nodes": [
+   {
+    "id": "Drakos",
+    "mentions": 84,
+    "first_chapter": 7,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     1,
+     28,
+     7,
+     48
+    ]
+   },
+   {
+    "id": "Castello",
+    "mentions": 78,
+    "first_chapter": 1,
+    "by_chapter": [
+     6,
+     5,
+     6,
+     4,
+     1,
+     15,
+     10,
+     5,
+     17,
+     9
+    ]
+   },
+   {
+    "id": "Greece",
+    "mentions": 72,
+    "first_chapter": 1,
+    "by_chapter": [
+     3,
+     2,
+     0,
+     8,
+     16,
+     19,
+     14,
+     1,
+     3,
+     6
+    ]
+   },
+   {
+    "id": "Yanaros",
+    "mentions": 69,
+    "first_chapter": 1,
+    "by_chapter": [
+     4,
+     12,
+     15,
+     7,
+     0,
+     7,
+     8,
+     2,
+     7,
+     7
+    ]
+   },
+   {
+    "id": "Mandras",
+    "mentions": 45,
+    "first_chapter": 2,
+    "by_chapter": [
+     0,
+     2,
+     0,
+     0,
+     0,
+     10,
+     9,
+     0,
+     13,
+     11
+    ]
+   },
+   {
+    "id": "Library",
+    "mentions": 40,
+    "first_chapter": 1,
+    "by_chapter": [
+     28,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     12
+    ]
+   },
+   {
+    "id": "Loukas",
+    "mentions": 40,
+    "first_chapter": 8,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     17,
+     1,
+     22
+    ]
+   },
+   {
+    "id": "Stratis",
+    "mentions": 40,
+    "first_chapter": 4,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     10,
+     28,
+     0,
+     0,
+     0,
+     0,
+     2
+    ]
+   },
+   {
+    "id": "University",
+    "mentions": 38,
+    "first_chapter": 1,
+    "by_chapter": [
+     26,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     12
+    ]
+   },
+   {
+    "id": "Vassos",
+    "mentions": 33,
+    "first_chapter": 2,
+    "by_chapter": [
+     0,
+     21,
+     1,
+     5,
+     4,
+     0,
+     0,
+     0,
+     0,
+     2
+    ]
+   },
+   {
+    "id": "Satan",
+    "mentions": 30,
+    "first_chapter": 1,
+    "by_chapter": [
+     4,
+     2,
+     14,
+     2,
+     0,
+     3,
+     4,
+     0,
+     0,
+     1
+    ]
+   },
+   {
+    "id": "Bible",
+    "mentions": 26,
+    "first_chapter": 1,
+    "by_chapter": [
+     6,
+     1,
+     1,
+     0,
+     4,
+     2,
+     0,
+     2,
+     2,
+     8
+    ]
+   }
+  ],
+  "edges": [
+   {
+    "a": "Castello",
+    "b": "Yanaros",
+    "w": 15
+   },
+   {
+    "a": "Drakos",
+    "b": "Loukas",
+    "w": 14
+   },
+   {
+    "a": "Castello",
+    "b": "Greece",
+    "w": 12
+   },
+   {
+    "a": "Castello",
+    "b": "Mandras",
+    "w": 10
+   },
+   {
+    "a": "Satan",
+    "b": "Yanaros",
+    "w": 10
+   },
+   {
+    "a": "Stratis",
+    "b": "Vassos",
+    "w": 8
+   },
+   {
+    "a": "Greece",
+    "b": "Yanaros",
+    "w": 8
+   },
+   {
+    "a": "Castello",
+    "b": "Drakos",
+    "w": 8
+   },
+   {
+    "a": "Mandras",
+    "b": "Yanaros",
+    "w": 7
+   },
+   {
+    "a": "Bible",
+    "b": "Castello",
+    "w": 6
+   },
+   {
+    "a": "Bible",
+    "b": "Drakos",
+    "w": 6
+   },
+   {
+    "a": "Drakos",
+    "b": "Yanaros",
+    "w": 6
+   },
+   {
+    "a": "Drakos",
+    "b": "Mandras",
+    "w": 6
+   },
+   {
+    "a": "Bible",
+    "b": "Greece",
+    "w": 5
+   },
+   {
+    "a": "Bible",
+    "b": "Yanaros",
+    "w": 5
+   },
+   {
+    "a": "Castello",
+    "b": "Satan",
+    "w": 5
+   },
+   {
+    "a": "Greece",
+    "b": "Stratis",
+    "w": 5
+   },
+   {
+    "a": "Greece",
+    "b": "Vassos",
+    "w": 4
+   },
+   {
+    "a": "Castello",
+    "b": "Loukas",
+    "w": 4
+   },
+   {
+    "a": "Library",
+    "b": "University",
+    "w": 3
+   },
+   {
+    "a": "Drakos",
+    "b": "Greece",
+    "w": 3
+   }
+  ],
+  "slices": 10,
+  "method": "The most-named proper nouns in HathiTrust's per-page word counts (can include places). Two are linked when named on the same page 3+ times. Columns are tenths of the book."
+ }
+}

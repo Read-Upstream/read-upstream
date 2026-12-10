@@ -1,0 +1,179 @@
+{
+ "slug": "the-true-story-of-the-three-little-pigs",
+ "source": {
+  "name": "HathiTrust",
+  "id": "mdp.49015003184208",
+  "title": "The true story of the three little pigs /",
+  "url": "https://babel.hathitrust.org/cgi/pt?id=mdp.49015003184208",
+  "edition": "1989"
+ },
+ "method": "word-counts",
+ "auto": true,
+ "role": "page",
+ "label": null,
+ "words": 3203,
+ "sentences": 195,
+ "pages": 37,
+ "hours_silent": 0.2,
+ "hours_aloud": 0.4,
+ "difficulty": {
+  "fk_grade": 7.4,
+  "words_per_sentence": 16.4,
+  "median_sentence": null,
+  "long_sentence_share": null,
+  "syllables_per_word": 1.4
+ },
+ "dialogue_share": null,
+ "generated": "2026-12-10",
+ "vocabulary": {
+  "unique_words": 1356,
+  "ttr_1000": 0.5,
+  "rare_share": 0.0578,
+  "distinctive": [
+   {
+    "w": "sugar",
+    "n": 10
+   },
+   {
+    "w": "little",
+    "n": 20
+   },
+   {
+    "w": "story",
+    "n": 10
+   },
+   {
+    "w": "house",
+    "n": 12
+   },
+   {
+    "w": "first",
+    "n": 8
+   }
+  ],
+  "words_to_know": [
+   {
+    "w": "sneeze",
+    "n": 6
+   },
+   {
+    "w": "snuffed",
+    "n": 3
+   },
+   {
+    "w": "sneezed",
+    "n": 3
+   },
+   {
+    "w": "huffed",
+    "n": 3
+   }
+  ]
+ },
+ "arc": {
+  "points": [
+   -0.088,
+   -0.058,
+   -0.036,
+   -0.02,
+   -0.008,
+   0.055,
+   0.252,
+   0.305,
+   0.368,
+   0.41,
+   0.451,
+   0.492,
+   0.533,
+   0.575,
+   0.445,
+   0.066,
+   -0.25,
+   -0.642,
+   -0.994,
+   -1.204,
+   -1.415,
+   -1.607,
+   -1.718,
+   -1.494,
+   -1.18,
+   -0.757,
+   -0.18,
+   0.405,
+   0.938,
+   1.485,
+   1.998,
+   2.421,
+   2.688,
+   2.871,
+   2.835,
+   2.793,
+   2.733,
+   2.419,
+   2.076,
+   1.75,
+   1.357,
+   0.956,
+   0.779,
+   0.711,
+   0.501,
+   0.291,
+   0.178,
+   0.08,
+   -0.018,
+   -0.042,
+   -0.065,
+   -0.203,
+   -0.341,
+   -0.408,
+   -0.475,
+   -0.475,
+   -0.475,
+   -0.475,
+   -0.475,
+   -0.475,
+   -0.475,
+   -0.475,
+   -0.449,
+   -0.424,
+   -0.398,
+   -0.372,
+   -0.347,
+   -0.321,
+   -0.296,
+   -0.27,
+   -0.245,
+   -0.27,
+   -0.296,
+   -0.321,
+   -0.347,
+   -0.372,
+   -0.398,
+   -0.424,
+   -0.449,
+   -0.475,
+   -0.475,
+   -0.475,
+   -0.475,
+   -0.475,
+   -0.475,
+   -0.475,
+   -0.475,
+   -0.475,
+   -0.475,
+   -0.524,
+   -0.573,
+   -0.622,
+   -0.677,
+   -0.741,
+   -0.814,
+   -0.903,
+   -0.956,
+   -1.025,
+   -1.043,
+   -1.068
+  ],
+  "chapter_marks": [],
+  "method": "VADER word sentiment on each page's word counts (no text), 100 equal slices, smoothed, z-scored"
+ }
+}

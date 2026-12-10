@@ -1,0 +1,751 @@
+{
+ "slug": "totto-chan-the-little-girl-at-the-window",
+ "source": {
+  "name": "HathiTrust",
+  "id": "uc1.32106018785847",
+  "title": "Totto-chan, the little girl at the window /",
+  "url": "https://babel.hathitrust.org/cgi/pt?id=uc1.32106018785847",
+  "edition": "1982"
+ },
+ "method": "word-counts",
+ "auto": true,
+ "role": "page",
+ "label": null,
+ "words": 53867,
+ "sentences": 3628,
+ "pages": 207,
+ "hours_silent": 3.6,
+ "hours_aloud": 6.0,
+ "difficulty": {
+  "fk_grade": 6.3,
+  "words_per_sentence": 14.8,
+  "median_sentence": null,
+  "long_sentence_share": null,
+  "syllables_per_word": 1.37
+ },
+ "dialogue_share": null,
+ "generated": "2026-12-10",
+ "vocabulary": {
+  "unique_words": 4977,
+  "ttr_1000": 0.391,
+  "rare_share": 0.0393,
+  "distinctive": [
+   {
+    "w": "eurythmics",
+    "n": 19
+   },
+   {
+    "w": "headmaster",
+    "n": 249
+   },
+   {
+    "w": "chan",
+    "n": 760
+   },
+   {
+    "w": "stepladder",
+    "n": 8
+   },
+   {
+    "w": "pigtails",
+    "n": 13
+   },
+   {
+    "w": "homeroom",
+    "n": 10
+   },
+   {
+    "w": "cesspool",
+    "n": 9
+   },
+   {
+    "w": "haiku",
+    "n": 14
+   },
+   {
+    "w": "heave",
+    "n": 8
+   },
+   {
+    "w": "blackboard",
+    "n": 10
+   },
+   {
+    "w": "lunchtime",
+    "n": 16
+   },
+   {
+    "w": "shabby",
+    "n": 13
+   },
+   {
+    "w": "bowed",
+    "n": 14
+   },
+   {
+    "w": "clapped",
+    "n": 8
+   },
+   {
+    "w": "chew",
+    "n": 25
+   },
+   {
+    "w": "pajamas",
+    "n": 11
+   },
+   {
+    "w": "carp",
+    "n": 8
+   },
+   {
+    "w": "janitor",
+    "n": 8
+   },
+   {
+    "w": "polio",
+    "n": 9
+   },
+   {
+    "w": "bark",
+    "n": 27
+   },
+   {
+    "w": "desks",
+    "n": 8
+   },
+   {
+    "w": "leaned",
+    "n": 8
+   },
+   {
+    "w": "ribbon",
+    "n": 17
+   },
+   {
+    "w": "smiled",
+    "n": 19
+   }
+  ],
+  "words_to_know": [
+   {
+    "w": "headmaster",
+    "n": 249
+   },
+   {
+    "w": "eurythmics",
+    "n": 19
+   },
+   {
+    "w": "haiku",
+    "n": 14
+   },
+   {
+    "w": "shabby",
+    "n": 13
+   },
+   {
+    "w": "pigtails",
+    "n": 13
+   },
+   {
+    "w": "homeroom",
+    "n": 10
+   },
+   {
+    "w": "blackboard",
+    "n": 10
+   },
+   {
+    "w": "polio",
+    "n": 9
+   },
+   {
+    "w": "cesspool",
+    "n": 9
+   },
+   {
+    "w": "stepladder",
+    "n": 8
+   },
+   {
+    "w": "janitor",
+    "n": 8
+   },
+   {
+    "w": "heave",
+    "n": 8
+   },
+   {
+    "w": "clapped",
+    "n": 8
+   },
+   {
+    "w": "barbed",
+    "n": 7
+   },
+   {
+    "w": "swimsuits",
+    "n": 6
+   },
+   {
+    "w": "leaped",
+    "n": 6
+   },
+   {
+    "w": "hurriedly",
+    "n": 6
+   },
+   {
+    "w": "hurried",
+    "n": 6
+   },
+   {
+    "w": "dumplings",
+    "n": 6
+   },
+   {
+    "w": "bloomers",
+    "n": 6
+   },
+   {
+    "w": "swallows",
+    "n": 5
+   },
+   {
+    "w": "sniffed",
+    "n": 5
+   },
+   {
+    "w": "scold",
+    "n": 5
+   },
+   {
+    "w": "peered",
+    "n": 5
+   },
+   {
+    "w": "giggled",
+    "n": 5
+   },
+   {
+    "w": "gazed",
+    "n": 5
+   },
+   {
+    "w": "gaily",
+    "n": 5
+   },
+   {
+    "w": "flapping",
+    "n": 5
+   },
+   {
+    "w": "crouched",
+    "n": 5
+   },
+   {
+    "w": "clutching",
+    "n": 5
+   }
+  ]
+ },
+ "arc": {
+  "points": [
+   2.163,
+   2.21,
+   2.259,
+   2.287,
+   2.243,
+   2.222,
+   2.091,
+   1.781,
+   1.373,
+   0.974,
+   0.455,
+   -0.064,
+   -0.514,
+   -0.721,
+   -0.71,
+   -0.632,
+   -0.411,
+   0.018,
+   0.306,
+   0.739,
+   1.129,
+   1.376,
+   1.407,
+   1.362,
+   1.255,
+   1.075,
+   0.888,
+   0.807,
+   0.711,
+   0.537,
+   0.465,
+   0.462,
+   0.189,
+   -0.109,
+   -0.32,
+   -0.66,
+   -0.879,
+   -1.133,
+   -1.23,
+   -1.251,
+   -1.42,
+   -1.174,
+   -0.798,
+   -0.598,
+   -0.528,
+   -0.593,
+   -0.528,
+   -0.414,
+   -0.338,
+   -0.019,
+   0.016,
+   -0.063,
+   -0.122,
+   -0.064,
+   -0.02,
+   -0.041,
+   -0.078,
+   -0.213,
+   -0.538,
+   -0.763,
+   -0.948,
+   -0.869,
+   -0.603,
+   -0.349,
+   -0.126,
+   -0.059,
+   -0.037,
+   0.014,
+   0.189,
+   0.392,
+   0.354,
+   0.218,
+   0.146,
+   0.042,
+   0.036,
+   0.186,
+   0.467,
+   0.517,
+   0.566,
+   0.548,
+   0.496,
+   0.463,
+   0.515,
+   0.554,
+   0.356,
+   -0.163,
+   -0.503,
+   -0.881,
+   -1.03,
+   -1.219,
+   -1.442,
+   -1.674,
+   -2.007,
+   -2.069,
+   -1.704,
+   -1.434,
+   -1.31,
+   -1.273,
+   -1.178,
+   -1.036
+  ],
+  "chapter_marks": [],
+  "method": "VADER word sentiment on each page's word counts (no text), 100 equal slices, smoothed, z-scored"
+ },
+ "cast": {
+  "nodes": [
+   {
+    "id": "Totto",
+    "mentions": 606,
+    "first_chapter": 1,
+    "by_chapter": [
+     23,
+     86,
+     74,
+     65,
+     57,
+     48,
+     74,
+     63,
+     69,
+     47
+    ]
+   },
+   {
+    "id": "Tomoe",
+    "mentions": 146,
+    "first_chapter": 1,
+    "by_chapter": [
+     25,
+     3,
+     6,
+     13,
+     11,
+     11,
+     14,
+     14,
+     19,
+     30
+    ]
+   },
+   {
+    "id": "Rocky",
+    "mentions": 77,
+    "first_chapter": 1,
+    "by_chapter": [
+     1,
+     12,
+     3,
+     13,
+     0,
+     24,
+     2,
+     0,
+     7,
+     15
+    ]
+   },
+   {
+    "id": "Kobayashi",
+    "mentions": 67,
+    "first_chapter": 1,
+    "by_chapter": [
+     29,
+     3,
+     0,
+     0,
+     3,
+     11,
+     6,
+     2,
+     2,
+     11
+    ]
+   },
+   {
+    "id": "Yasuaki",
+    "mentions": 57,
+    "first_chapter": 1,
+    "by_chapter": [
+     2,
+     0,
+     2,
+     30,
+     1,
+     1,
+     1,
+     0,
+     19,
+     1
+    ]
+   },
+   {
+    "id": "Takahashi",
+    "mentions": 46,
+    "first_chapter": 1,
+    "by_chapter": [
+     1,
+     0,
+     0,
+     0,
+     13,
+     11,
+     11,
+     0,
+     0,
+     10
+    ]
+   },
+   {
+    "id": "Japan",
+    "mentions": 45,
+    "first_chapter": 1,
+    "by_chapter": [
+     24,
+     0,
+     0,
+     3,
+     3,
+     0,
+     1,
+     0,
+     3,
+     11
+    ]
+   },
+   {
+    "id": "Tottochan",
+    "mentions": 43,
+    "first_chapter": 1,
+    "by_chapter": [
+     1,
+     8,
+     7,
+     4,
+     0,
+     4,
+     5,
+     5,
+     6,
+     3
+    ]
+   },
+   {
+    "id": "Assembly",
+    "mentions": 38,
+    "first_chapter": 1,
+    "by_chapter": [
+     1,
+     2,
+     1,
+     13,
+     2,
+     4,
+     3,
+     2,
+     6,
+     4
+    ]
+   },
+   {
+    "id": "Tai",
+    "mentions": 31,
+    "first_chapter": 3,
+    "by_chapter": [
+     0,
+     0,
+     3,
+     0,
+     0,
+     0,
+     1,
+     7,
+     14,
+     6
+    ]
+   },
+   {
+    "id": "Tokyo",
+    "mentions": 22,
+    "first_chapter": 1,
+    "by_chapter": [
+     13,
+     0,
+     0,
+     0,
+     1,
+     0,
+     0,
+     1,
+     0,
+     7
+    ]
+   },
+   {
+    "id": "Ryo",
+    "mentions": 21,
+    "first_chapter": 7,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     1,
+     0,
+     0,
+     20
+    ]
+   }
+  ],
+  "edges": [
+   {
+    "a": "Tomoe",
+    "b": "Totto",
+    "w": 59
+   },
+   {
+    "a": "Totto",
+    "b": "Tottochan",
+    "w": 39
+   },
+   {
+    "a": "Assembly",
+    "b": "Totto",
+    "w": 24
+   },
+   {
+    "a": "Rocky",
+    "b": "Totto",
+    "w": 24
+   },
+   {
+    "a": "Kobayashi",
+    "b": "Tomoe",
+    "w": 23
+   },
+   {
+    "a": "Kobayashi",
+    "b": "Totto",
+    "w": 19
+   },
+   {
+    "a": "Japan",
+    "b": "Totto",
+    "w": 18
+   },
+   {
+    "a": "Totto",
+    "b": "Yasuaki",
+    "w": 16
+   },
+   {
+    "a": "Assembly",
+    "b": "Tomoe",
+    "w": 14
+   },
+   {
+    "a": "Japan",
+    "b": "Tomoe",
+    "w": 12
+   },
+   {
+    "a": "Tomoe",
+    "b": "Tottochan",
+    "w": 12
+   },
+   {
+    "a": "Tokyo",
+    "b": "Tomoe",
+    "w": 11
+   },
+   {
+    "a": "Tomoe",
+    "b": "Yasuaki",
+    "w": 10
+   },
+   {
+    "a": "Tai",
+    "b": "Totto",
+    "w": 10
+   },
+   {
+    "a": "Takahashi",
+    "b": "Totto",
+    "w": 10
+   },
+   {
+    "a": "Tai",
+    "b": "Tomoe",
+    "w": 9
+   },
+   {
+    "a": "Tokyo",
+    "b": "Totto",
+    "w": 8
+   },
+   {
+    "a": "Japan",
+    "b": "Kobayashi",
+    "w": 8
+   },
+   {
+    "a": "Japan",
+    "b": "Tokyo",
+    "w": 7
+   },
+   {
+    "a": "Rocky",
+    "b": "Tottochan",
+    "w": 7
+   },
+   {
+    "a": "Rocky",
+    "b": "Tomoe",
+    "w": 7
+   },
+   {
+    "a": "Kobayashi",
+    "b": "Tokyo",
+    "w": 6
+   },
+   {
+    "a": "Assembly",
+    "b": "Kobayashi",
+    "w": 6
+   },
+   {
+    "a": "Takahashi",
+    "b": "Tomoe",
+    "w": 5
+   },
+   {
+    "a": "Ryo",
+    "b": "Tomoe",
+    "w": 5
+   },
+   {
+    "a": "Rocky",
+    "b": "Yasuaki",
+    "w": 4
+   },
+   {
+    "a": "Assembly",
+    "b": "Tottochan",
+    "w": 4
+   },
+   {
+    "a": "Kobayashi",
+    "b": "Yasuaki",
+    "w": 3
+   },
+   {
+    "a": "Japan",
+    "b": "Tottochan",
+    "w": 3
+   },
+   {
+    "a": "Tai",
+    "b": "Tottochan",
+    "w": 3
+   },
+   {
+    "a": "Assembly",
+    "b": "Rocky",
+    "w": 3
+   },
+   {
+    "a": "Assembly",
+    "b": "Yasuaki",
+    "w": 3
+   },
+   {
+    "a": "Assembly",
+    "b": "Japan",
+    "w": 3
+   },
+   {
+    "a": "Kobayashi",
+    "b": "Takahashi",
+    "w": 3
+   },
+   {
+    "a": "Kobayashi",
+    "b": "Tottochan",
+    "w": 3
+   },
+   {
+    "a": "Ryo",
+    "b": "Totto",
+    "w": 3
+   }
+  ],
+  "slices": 10,
+  "method": "The most-named proper nouns in HathiTrust's per-page word counts (can include places). Two are linked when named on the same page 3+ times. Columns are tenths of the book."
+ }
+}

@@ -1,0 +1,726 @@
+{
+ "slug": "u-s-a",
+ "source": {
+  "name": "HathiTrust",
+  "id": "mdp.39015004661875",
+  "title": "U.S.A. /",
+  "url": "https://babel.hathitrust.org/cgi/pt?id=mdp.39015004661875",
+  "edition": "1960"
+ },
+ "method": "word-counts",
+ "auto": true,
+ "role": "page",
+ "label": null,
+ "words": 465209,
+ "sentences": 25760,
+ "pages": 1284,
+ "hours_silent": 31.0,
+ "hours_aloud": 51.7,
+ "difficulty": {
+  "fk_grade": 7.2,
+  "words_per_sentence": 18.1,
+  "median_sentence": null,
+  "long_sentence_share": null,
+  "syllables_per_word": 1.34
+ },
+ "dialogue_share": null,
+ "generated": "2026-12-10",
+ "vocabulary": {
+  "unique_words": 25552,
+  "ttr_1000": 0.435,
+  "rare_share": 0.0402,
+  "distinctive": [
+   {
+    "w": "workingclass",
+    "n": 35
+   },
+   {
+    "w": "diningroom",
+    "n": 35
+   },
+   {
+    "w": "twentyfive",
+    "n": 41
+   },
+   {
+    "w": "oldfashioned",
+    "n": 20
+   },
+   {
+    "w": "middleaged",
+    "n": 15
+   },
+   {
+    "w": "shrilling",
+    "n": 8
+   },
+   {
+    "w": "tittered",
+    "n": 8
+   },
+   {
+    "w": "puttees",
+    "n": 12
+   },
+   {
+    "w": "dressingroom",
+    "n": 11
+   },
+   {
+    "w": "loafed",
+    "n": 8
+   },
+   {
+    "w": "kidded",
+    "n": 27
+   },
+   {
+    "w": "wops",
+    "n": 21
+   },
+   {
+    "w": "trembly",
+    "n": 8
+   },
+   {
+    "w": "wobblies",
+    "n": 21
+   },
+   {
+    "w": "workingmen",
+    "n": 8
+   },
+   {
+    "w": "firstclass",
+    "n": 17
+   },
+   {
+    "w": "boardinghouse",
+    "n": 29
+   },
+   {
+    "w": "twentyfour",
+    "n": 9
+   },
+   {
+    "w": "goodlooking",
+    "n": 21
+   },
+   {
+    "w": "grippe",
+    "n": 8
+   },
+   {
+    "w": "shirtsleeves",
+    "n": 14
+   },
+   {
+    "w": "newspapermen",
+    "n": 18
+   },
+   {
+    "w": "cockeyed",
+    "n": 18
+   },
+   {
+    "w": "awright",
+    "n": 8
+   }
+  ],
+  "words_to_know": [
+   {
+    "w": "goddam",
+    "n": 97
+   },
+   {
+    "w": "smelt",
+    "n": 89
+   },
+   {
+    "w": "feller",
+    "n": 59
+   },
+   {
+    "w": "stuffy",
+    "n": 37
+   },
+   {
+    "w": "horrid",
+    "n": 37
+   },
+   {
+    "w": "cognac",
+    "n": 36
+   },
+   {
+    "w": "trembling",
+    "n": 35
+   },
+   {
+    "w": "flushed",
+    "n": 34
+   },
+   {
+    "w": "taxicab",
+    "n": 33
+   },
+   {
+    "w": "overcoat",
+    "n": 31
+   },
+   {
+    "w": "blushed",
+    "n": 31
+   },
+   {
+    "w": "giggling",
+    "n": 29
+   },
+   {
+    "w": "afternoons",
+    "n": 29
+   },
+   {
+    "w": "streetcar",
+    "n": 28
+   },
+   {
+    "w": "shivering",
+    "n": 28
+   },
+   {
+    "w": "drugstore",
+    "n": 28
+   },
+   {
+    "w": "fellers",
+    "n": 27
+   },
+   {
+    "w": "chauffeur",
+    "n": 27
+   },
+   {
+    "w": "stenographer",
+    "n": 26
+   },
+   {
+    "w": "grimy",
+    "n": 26
+   },
+   {
+    "w": "khaki",
+    "n": 25
+   },
+   {
+    "w": "hurried",
+    "n": 25
+   },
+   {
+    "w": "grinned",
+    "n": 25
+   },
+   {
+    "w": "necktie",
+    "n": 24
+   },
+   {
+    "w": "sonofabitch",
+    "n": 23
+   },
+   {
+    "w": "roared",
+    "n": 23
+   },
+   {
+    "w": "patted",
+    "n": 23
+   },
+   {
+    "w": "clatter",
+    "n": 22
+   },
+   {
+    "w": "sighed",
+    "n": 21
+   },
+   {
+    "w": "clenched",
+    "n": 21
+   }
+  ]
+ },
+ "arc": {
+  "points": [
+   -0.437,
+   -0.346,
+   -0.242,
+   -0.172,
+   -0.09,
+   0.038,
+   0.173,
+   0.399,
+   0.618,
+   0.817,
+   0.997,
+   1.13,
+   1.226,
+   1.281,
+   1.318,
+   1.368,
+   1.287,
+   1.228,
+   1.128,
+   0.916,
+   0.676,
+   0.503,
+   0.307,
+   0.034,
+   -0.273,
+   -0.519,
+   -0.85,
+   -1.151,
+   -1.303,
+   -1.368,
+   -1.472,
+   -1.547,
+   -1.548,
+   -1.546,
+   -1.576,
+   -1.511,
+   -1.393,
+   -1.346,
+   -1.349,
+   -1.311,
+   -1.262,
+   -1.197,
+   -1.039,
+   -0.775,
+   -0.533,
+   -0.378,
+   -0.295,
+   -0.254,
+   -0.251,
+   -0.226,
+   -0.278,
+   -0.477,
+   -0.775,
+   -1.07,
+   -1.237,
+   -1.277,
+   -1.244,
+   -1.134,
+   -1.04,
+   -0.818,
+   -0.532,
+   -0.201,
+   0.127,
+   0.353,
+   0.507,
+   0.654,
+   0.698,
+   0.749,
+   0.706,
+   0.72,
+   0.716,
+   0.732,
+   0.793,
+   0.929,
+   1.06,
+   1.234,
+   1.381,
+   1.506,
+   1.574,
+   1.666,
+   1.707,
+   1.744,
+   1.673,
+   1.553,
+   1.417,
+   1.235,
+   1.084,
+   0.908,
+   0.674,
+   0.433,
+   0.14,
+   -0.122,
+   -0.337,
+   -0.557,
+   -0.691,
+   -0.814,
+   -0.907,
+   -0.979,
+   -1.028,
+   -1.037
+  ],
+  "chapter_marks": [],
+  "method": "VADER word sentiment on each page's word counts (no text), 100 equal slices, smoothed, z-scored"
+ },
+ "cast": {
+  "nodes": [
+   {
+    "id": "Charley",
+    "mentions": 960,
+    "first_chapter": 2,
+    "by_chapter": [
+     0,
+     1,
+     192,
+     0,
+     7,
+     0,
+     254,
+     196,
+     310,
+     0
+    ]
+   },
+   {
+    "id": "Joe",
+    "mentions": 687,
+    "first_chapter": 1,
+    "by_chapter": [
+     51,
+     30,
+     97,
+     219,
+     144,
+     7,
+     76,
+     52,
+     11,
+     0
+    ]
+   },
+   {
+    "id": "Dick",
+    "mentions": 654,
+    "first_chapter": 1,
+    "by_chapter": [
+     4,
+     6,
+     0,
+     126,
+     62,
+     234,
+     28,
+     1,
+     0,
+     193
+    ]
+   },
+   {
+    "id": "Eveline",
+    "mentions": 521,
+    "first_chapter": 2,
+    "by_chapter": [
+     0,
+     78,
+     2,
+     100,
+     108,
+     127,
+     56,
+     7,
+     0,
+     43
+    ]
+   },
+   {
+    "id": "Margo",
+    "mentions": 411,
+    "first_chapter": 8,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     112,
+     245,
+     54
+    ]
+   },
+   {
+    "id": "Eleanor",
+    "mentions": 331,
+    "first_chapter": 2,
+    "by_chapter": [
+     0,
+     146,
+     34,
+     18,
+     53,
+     52,
+     12,
+     0,
+     0,
+     16
+    ]
+   },
+   {
+    "id": "Mary",
+    "mentions": 322,
+    "first_chapter": 1,
+    "by_chapter": [
+     1,
+     5,
+     1,
+     3,
+     1,
+     0,
+     72,
+     46,
+     0,
+     193
+    ]
+   },
+   {
+    "id": "Agnes",
+    "mentions": 302,
+    "first_chapter": 8,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     146,
+     111,
+     45
+    ]
+   },
+   {
+    "id": "Mac",
+    "mentions": 282,
+    "first_chapter": 1,
+    "by_chapter": [
+     190,
+     0,
+     92,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "id": "Janey",
+    "mentions": 260,
+    "first_chapter": 1,
+    "by_chapter": [
+     58,
+     89,
+     94,
+     12,
+     7,
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "id": "York",
+    "mentions": 235,
+    "first_chapter": 1,
+    "by_chapter": [
+     4,
+     21,
+     32,
+     17,
+     26,
+     21,
+     27,
+     31,
+     31,
+     25
+    ]
+   },
+   {
+    "id": "Ben",
+    "mentions": 213,
+    "first_chapter": 1,
+    "by_chapter": [
+     16,
+     4,
+     41,
+     3,
+     6,
+     83,
+     18,
+     0,
+     0,
+     42
+    ]
+   }
+  ],
+  "edges": [
+   {
+    "a": "Eleanor",
+    "b": "Eveline",
+    "w": 69
+   },
+   {
+    "a": "Agnes",
+    "b": "Margo",
+    "w": 55
+   },
+   {
+    "a": "Charley",
+    "b": "Joe",
+    "w": 44
+   },
+   {
+    "a": "Charley",
+    "b": "York",
+    "w": 43
+   },
+   {
+    "a": "Janey",
+    "b": "Joe",
+    "w": 39
+   },
+   {
+    "a": "Joe",
+    "b": "York",
+    "w": 29
+   },
+   {
+    "a": "Eveline",
+    "b": "York",
+    "w": 26
+   },
+   {
+    "a": "Janey",
+    "b": "York",
+    "w": 19
+   },
+   {
+    "a": "Dick",
+    "b": "Eleanor",
+    "w": 17
+   },
+   {
+    "a": "Charley",
+    "b": "Eveline",
+    "w": 17
+   },
+   {
+    "a": "Charley",
+    "b": "Margo",
+    "w": 17
+   },
+   {
+    "a": "Dick",
+    "b": "York",
+    "w": 16
+   },
+   {
+    "a": "Mary",
+    "b": "York",
+    "w": 15
+   },
+   {
+    "a": "Margo",
+    "b": "York",
+    "w": 15
+   },
+   {
+    "a": "Dick",
+    "b": "Eveline",
+    "w": 13
+   },
+   {
+    "a": "Eleanor",
+    "b": "York",
+    "w": 13
+   },
+   {
+    "a": "Agnes",
+    "b": "York",
+    "w": 13
+   },
+   {
+    "a": "Ben",
+    "b": "Mac",
+    "w": 12
+   },
+   {
+    "a": "Ben",
+    "b": "York",
+    "w": 11
+   },
+   {
+    "a": "Ben",
+    "b": "Mary",
+    "w": 11
+   },
+   {
+    "a": "Eveline",
+    "b": "Mary",
+    "w": 9
+   },
+   {
+    "a": "Joe",
+    "b": "Mary",
+    "w": 6
+   },
+   {
+    "a": "Eveline",
+    "b": "Joe",
+    "w": 6
+   },
+   {
+    "a": "Agnes",
+    "b": "Joe",
+    "w": 5
+   },
+   {
+    "a": "Dick",
+    "b": "Joe",
+    "w": 4
+   },
+   {
+    "a": "Ben",
+    "b": "Joe",
+    "w": 4
+   },
+   {
+    "a": "Agnes",
+    "b": "Charley",
+    "w": 4
+   },
+   {
+    "a": "Mac",
+    "b": "York",
+    "w": 3
+   },
+   {
+    "a": "Dick",
+    "b": "Janey",
+    "w": 3
+   },
+   {
+    "a": "Eleanor",
+    "b": "Mary",
+    "w": 3
+   },
+   {
+    "a": "Joe",
+    "b": "Margo",
+    "w": 3
+   }
+  ],
+  "slices": 10,
+  "method": "The most-named proper nouns in HathiTrust's per-page word counts (can include places). Two are linked when named on the same page 3+ times. Columns are tenths of the book."
+ }
+}

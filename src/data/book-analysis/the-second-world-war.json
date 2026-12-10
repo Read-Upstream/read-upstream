@@ -1,0 +1,901 @@
+{
+ "slug": "the-second-world-war",
+ "source": {
+  "name": "HathiTrust",
+  "id": "inu.39000013220632",
+  "title": "The Second World War.",
+  "url": "https://babel.hathitrust.org/cgi/pt?id=inu.39000013220632",
+  "edition": "1948"
+ },
+ "method": "word-counts",
+ "auto": true,
+ "role": "page",
+ "label": null,
+ "words": 266077,
+ "sentences": 12977,
+ "pages": 736,
+ "hours_silent": 17.7,
+ "hours_aloud": 29.6,
+ "difficulty": {
+  "fk_grade": 10.5,
+  "words_per_sentence": 20.5,
+  "median_sentence": null,
+  "long_sentence_share": null,
+  "syllables_per_word": 1.54
+ },
+ "dialogue_share": null,
+ "generated": "2026-12-10",
+ "vocabulary": {
+  "unique_words": 13525,
+  "ttr_1000": 0.449,
+  "rare_share": 0.032,
+  "distinctive": [
+   {
+    "w": "degaussing",
+    "n": 16
+   },
+   {
+    "w": "flotillas",
+    "n": 18
+   },
+   {
+    "w": "measureless",
+    "n": 8
+   },
+   {
+    "w": "reoccupation",
+    "n": 12
+   },
+   {
+    "w": "rearmament",
+    "n": 37
+   },
+   {
+    "w": "minesweepers",
+    "n": 14
+   },
+   {
+    "w": "henceforward",
+    "n": 10
+   },
+   {
+    "w": "passim",
+    "n": 10
+   },
+   {
+    "w": "destroyers",
+    "n": 135
+   },
+   {
+    "w": "rearm",
+    "n": 12
+   },
+   {
+    "w": "cruisers",
+    "n": 129
+   },
+   {
+    "w": "minefields",
+    "n": 14
+   },
+   {
+    "w": "underrate",
+    "n": 8
+   },
+   {
+    "w": "battleships",
+    "n": 52
+   },
+   {
+    "w": "armaments",
+    "n": 51
+   },
+   {
+    "w": "mobilisation",
+    "n": 30
+   },
+   {
+    "w": "pincers",
+    "n": 10
+   },
+   {
+    "w": "disarmament",
+    "n": 72
+   },
+   {
+    "w": "trawlers",
+    "n": 17
+   },
+   {
+    "w": "incomparably",
+    "n": 8
+   },
+   {
+    "w": "dockyards",
+    "n": 8
+   },
+   {
+    "w": "exertions",
+    "n": 12
+   },
+   {
+    "w": "squadrons",
+    "n": 47
+   },
+   {
+    "w": "vexatious",
+    "n": 8
+   }
+  ],
+  "words_to_know": [
+   {
+    "w": "destroyers",
+    "n": 135
+   },
+   {
+    "w": "cruisers",
+    "n": 129
+   },
+   {
+    "w": "disarmament",
+    "n": 72
+   },
+   {
+    "w": "battleships",
+    "n": 52
+   },
+   {
+    "w": "armaments",
+    "n": 51
+   },
+   {
+    "w": "battleship",
+    "n": 50
+   },
+   {
+    "w": "squadrons",
+    "n": 47
+   },
+   {
+    "w": "frontiers",
+    "n": 39
+   },
+   {
+    "w": "rearmament",
+    "n": 37
+   },
+   {
+    "w": "convoys",
+    "n": 33
+   },
+   {
+    "w": "hitherto",
+    "n": 31
+   },
+   {
+    "w": "mobilisation",
+    "n": 30
+   },
+   {
+    "w": "torpedoes",
+    "n": 29
+   },
+   {
+    "w": "turrets",
+    "n": 26
+   },
+   {
+    "w": "victors",
+    "n": 24
+   },
+   {
+    "w": "battalions",
+    "n": 21
+   },
+   {
+    "w": "tonnage",
+    "n": 20
+   },
+   {
+    "w": "ultimatum",
+    "n": 19
+   },
+   {
+    "w": "fortifications",
+    "n": 19
+   },
+   {
+    "w": "flotilla",
+    "n": 18
+   },
+   {
+    "w": "conscription",
+    "n": 18
+   },
+   {
+    "w": "trawlers",
+    "n": 17
+   },
+   {
+    "w": "transports",
+    "n": 17
+   },
+   {
+    "w": "staffs",
+    "n": 17
+   },
+   {
+    "w": "mobilised",
+    "n": 17
+   },
+   {
+    "w": "armament",
+    "n": 16
+   },
+   {
+    "w": "ardent",
+    "n": 16
+   },
+   {
+    "w": "aggressor",
+    "n": 16
+   },
+   {
+    "w": "plebiscite",
+    "n": 15
+   },
+   {
+    "w": "harbours",
+    "n": 15
+   }
+  ]
+ },
+ "arc": {
+  "points": [
+   -0.407,
+   -0.381,
+   -0.3,
+   -0.254,
+   -0.254,
+   -0.309,
+   -0.253,
+   -0.117,
+   0.03,
+   0.155,
+   0.313,
+   0.384,
+   0.494,
+   0.636,
+   0.805,
+   0.944,
+   1.015,
+   1.052,
+   1.102,
+   1.093,
+   1.158,
+   1.23,
+   1.32,
+   1.401,
+   1.487,
+   1.545,
+   1.65,
+   1.723,
+   1.791,
+   1.808,
+   1.779,
+   1.727,
+   1.641,
+   1.517,
+   1.462,
+   1.377,
+   1.297,
+   1.244,
+   1.2,
+   1.156,
+   1.127,
+   1.15,
+   1.127,
+   1.058,
+   0.932,
+   0.791,
+   0.583,
+   0.348,
+   0.09,
+   -0.185,
+   -0.46,
+   -0.638,
+   -0.814,
+   -0.942,
+   -1.018,
+   -0.997,
+   -0.96,
+   -0.849,
+   -0.738,
+   -0.671,
+   -0.641,
+   -0.611,
+   -0.556,
+   -0.55,
+   -0.633,
+   -0.66,
+   -0.752,
+   -0.825,
+   -0.925,
+   -1.082,
+   -1.199,
+   -1.311,
+   -1.376,
+   -1.362,
+   -1.408,
+   -1.437,
+   -1.494,
+   -1.44,
+   -1.277,
+   -1.167,
+   -1.111,
+   -1.064,
+   -1.026,
+   -0.986,
+   -0.901,
+   -0.766,
+   -0.683,
+   -0.672,
+   -0.587,
+   -0.457,
+   -0.399,
+   -0.399,
+   -0.362,
+   -0.376,
+   -0.439,
+   -0.534,
+   -0.546,
+   -0.623,
+   -0.744,
+   -0.81
+  ],
+  "chapter_marks": [],
+  "method": "VADER word sentiment on each page's word counts (no text), 100 equal slices, smoothed, z-scored"
+ },
+ "cast": {
+  "nodes": [
+   {
+    "id": "Germany",
+    "mentions": 703,
+    "first_chapter": 1,
+    "by_chapter": [
+     162,
+     108,
+     65,
+     62,
+     76,
+     59,
+     48,
+     51,
+     23,
+     49
+    ]
+   },
+   {
+    "id": "Hitler",
+    "mentions": 543,
+    "first_chapter": 1,
+    "by_chapter": [
+     62,
+     74,
+     42,
+     100,
+     106,
+     30,
+     16,
+     28,
+     8,
+     77
+    ]
+   },
+   {
+    "id": "France",
+    "mentions": 431,
+    "first_chapter": 1,
+    "by_chapter": [
+     72,
+     52,
+     64,
+     60,
+     45,
+     21,
+     36,
+     35,
+     16,
+     30
+    ]
+   },
+   {
+    "id": "Minister",
+    "mentions": 363,
+    "first_chapter": 1,
+    "by_chapter": [
+     24,
+     34,
+     35,
+     65,
+     52,
+     41,
+     13,
+     22,
+     41,
+     36
+    ]
+   },
+   {
+    "id": "Britain",
+    "mentions": 286,
+    "first_chapter": 1,
+    "by_chapter": [
+     34,
+     40,
+     59,
+     30,
+     39,
+     14,
+     17,
+     13,
+     5,
+     35
+    ]
+   },
+   {
+    "id": "Admiralty",
+    "mentions": 259,
+    "first_chapter": 1,
+    "by_chapter": [
+     1,
+     10,
+     27,
+     2,
+     5,
+     55,
+     47,
+     38,
+     34,
+     40
+    ]
+   },
+   {
+    "id": "Chamberlain",
+    "mentions": 228,
+    "first_chapter": 1,
+    "by_chapter": [
+     9,
+     3,
+     23,
+     58,
+     56,
+     15,
+     13,
+     13,
+     16,
+     22
+    ]
+   },
+   {
+    "id": "Cabinet",
+    "mentions": 211,
+    "first_chapter": 1,
+    "by_chapter": [
+     12,
+     12,
+     9,
+     27,
+     10,
+     31,
+     21,
+     37,
+     22,
+     30
+    ]
+   },
+   {
+    "id": "Italy",
+    "mentions": 188,
+    "first_chapter": 1,
+    "by_chapter": [
+     10,
+     25,
+     48,
+     35,
+     18,
+     22,
+     3,
+     2,
+     8,
+     17
+    ]
+   },
+   {
+    "id": "Czechoslovakia",
+    "mentions": 173,
+    "first_chapter": 1,
+    "by_chapter": [
+     6,
+     3,
+     4,
+     73,
+     58,
+     5,
+     2,
+     0,
+     1,
+     21
+    ]
+   },
+   {
+    "id": "Russia",
+    "mentions": 173,
+    "first_chapter": 1,
+    "by_chapter": [
+     13,
+     14,
+     5,
+     20,
+     49,
+     24,
+     9,
+     8,
+     6,
+     25
+    ]
+   },
+   {
+    "id": "Europe",
+    "mentions": 171,
+    "first_chapter": 1,
+    "by_chapter": [
+     31,
+     30,
+     35,
+     29,
+     31,
+     4,
+     4,
+     2,
+     1,
+     4
+    ]
+   }
+  ],
+  "edges": [
+   {
+    "a": "Germany",
+    "b": "Hitler",
+    "w": 159
+   },
+   {
+    "a": "France",
+    "b": "Germany",
+    "w": 159
+   },
+   {
+    "a": "Britain",
+    "b": "Germany",
+    "w": 122
+   },
+   {
+    "a": "Britain",
+    "b": "France",
+    "w": 119
+   },
+   {
+    "a": "France",
+    "b": "Hitler",
+    "w": 111
+   },
+   {
+    "a": "Germany",
+    "b": "Minister",
+    "w": 104
+   },
+   {
+    "a": "Hitler",
+    "b": "Minister",
+    "w": 103
+   },
+   {
+    "a": "Europe",
+    "b": "Germany",
+    "w": 94
+   },
+   {
+    "a": "Britain",
+    "b": "Hitler",
+    "w": 92
+   },
+   {
+    "a": "Chamberlain",
+    "b": "Minister",
+    "w": 84
+   },
+   {
+    "a": "Chamberlain",
+    "b": "Hitler",
+    "w": 80
+   },
+   {
+    "a": "Cabinet",
+    "b": "Minister",
+    "w": 80
+   },
+   {
+    "a": "France",
+    "b": "Minister",
+    "w": 79
+   },
+   {
+    "a": "Germany",
+    "b": "Italy",
+    "w": 72
+   },
+   {
+    "a": "Germany",
+    "b": "Russia",
+    "w": 72
+   },
+   {
+    "a": "Europe",
+    "b": "France",
+    "w": 71
+   },
+   {
+    "a": "Britain",
+    "b": "Minister",
+    "w": 69
+   },
+   {
+    "a": "Chamberlain",
+    "b": "Germany",
+    "w": 67
+   },
+   {
+    "a": "Czechoslovakia",
+    "b": "Hitler",
+    "w": 66
+   },
+   {
+    "a": "Czechoslovakia",
+    "b": "Germany",
+    "w": 63
+   },
+   {
+    "a": "Cabinet",
+    "b": "Hitler",
+    "w": 61
+   },
+   {
+    "a": "Hitler",
+    "b": "Russia",
+    "w": 59
+   },
+   {
+    "a": "Europe",
+    "b": "Hitler",
+    "w": 58
+   },
+   {
+    "a": "France",
+    "b": "Russia",
+    "w": 54
+   },
+   {
+    "a": "Britain",
+    "b": "Europe",
+    "w": 54
+   },
+   {
+    "a": "Cabinet",
+    "b": "Germany",
+    "w": 53
+   },
+   {
+    "a": "France",
+    "b": "Italy",
+    "w": 53
+   },
+   {
+    "a": "Chamberlain",
+    "b": "France",
+    "w": 53
+   },
+   {
+    "a": "Czechoslovakia",
+    "b": "France",
+    "w": 49
+   },
+   {
+    "a": "Britain",
+    "b": "Italy",
+    "w": 48
+   },
+   {
+    "a": "Hitler",
+    "b": "Italy",
+    "w": 47
+   },
+   {
+    "a": "Czechoslovakia",
+    "b": "Minister",
+    "w": 47
+   },
+   {
+    "a": "Admiralty",
+    "b": "Cabinet",
+    "w": 47
+   },
+   {
+    "a": "Admiralty",
+    "b": "Minister",
+    "w": 47
+   },
+   {
+    "a": "Britain",
+    "b": "Russia",
+    "w": 46
+   },
+   {
+    "a": "Britain",
+    "b": "Czechoslovakia",
+    "w": 46
+   },
+   {
+    "a": "Britain",
+    "b": "Chamberlain",
+    "w": 46
+   },
+   {
+    "a": "Europe",
+    "b": "Minister",
+    "w": 46
+   },
+   {
+    "a": "Admiralty",
+    "b": "Germany",
+    "w": 42
+   },
+   {
+    "a": "Minister",
+    "b": "Russia",
+    "w": 41
+   },
+   {
+    "a": "Italy",
+    "b": "Minister",
+    "w": 40
+   },
+   {
+    "a": "Cabinet",
+    "b": "France",
+    "w": 40
+   },
+   {
+    "a": "Chamberlain",
+    "b": "Europe",
+    "w": 40
+   },
+   {
+    "a": "Cabinet",
+    "b": "Chamberlain",
+    "w": 40
+   },
+   {
+    "a": "Chamberlain",
+    "b": "Czechoslovakia",
+    "w": 39
+   },
+   {
+    "a": "Britain",
+    "b": "Cabinet",
+    "w": 35
+   },
+   {
+    "a": "Europe",
+    "b": "Italy",
+    "w": 34
+   },
+   {
+    "a": "Chamberlain",
+    "b": "Italy",
+    "w": 33
+   },
+   {
+    "a": "Czechoslovakia",
+    "b": "Europe",
+    "w": 29
+   },
+   {
+    "a": "Czechoslovakia",
+    "b": "Russia",
+    "w": 28
+   },
+   {
+    "a": "Chamberlain",
+    "b": "Russia",
+    "w": 27
+   },
+   {
+    "a": "Italy",
+    "b": "Russia",
+    "w": 26
+   },
+   {
+    "a": "Admiralty",
+    "b": "Chamberlain",
+    "w": 26
+   },
+   {
+    "a": "Europe",
+    "b": "Russia",
+    "w": 25
+   },
+   {
+    "a": "Cabinet",
+    "b": "Italy",
+    "w": 25
+   },
+   {
+    "a": "Admiralty",
+    "b": "Britain",
+    "w": 25
+   },
+   {
+    "a": "Admiralty",
+    "b": "France",
+    "w": 23
+   },
+   {
+    "a": "Cabinet",
+    "b": "Russia",
+    "w": 23
+   },
+   {
+    "a": "Czechoslovakia",
+    "b": "Italy",
+    "w": 21
+   },
+   {
+    "a": "Admiralty",
+    "b": "Hitler",
+    "w": 21
+   },
+   {
+    "a": "Admiralty",
+    "b": "Italy",
+    "w": 21
+   },
+   {
+    "a": "Admiralty",
+    "b": "Russia",
+    "w": 17
+   },
+   {
+    "a": "Cabinet",
+    "b": "Czechoslovakia",
+    "w": 14
+   },
+   {
+    "a": "Cabinet",
+    "b": "Europe",
+    "w": 14
+   },
+   {
+    "a": "Admiralty",
+    "b": "Europe",
+    "w": 8
+   },
+   {
+    "a": "Admiralty",
+    "b": "Czechoslovakia",
+    "w": 6
+   }
+  ],
+  "slices": 10,
+  "method": "The most-named proper nouns in HathiTrust's per-page word counts (can include places). Two are linked when named on the same page 3+ times. Columns are tenths of the book."
+ }
+}

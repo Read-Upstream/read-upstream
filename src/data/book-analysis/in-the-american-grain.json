@@ -1,0 +1,631 @@
+{
+ "slug": "in-the-american-grain",
+ "source": {
+  "name": "HathiTrust",
+  "id": "mdp.39015054098994",
+  "title": "In the American grain; essays /",
+  "url": "https://babel.hathitrust.org/cgi/pt?id=mdp.39015054098994",
+  "edition": "1966"
+ },
+ "method": "word-counts",
+ "auto": true,
+ "role": "page",
+ "label": null,
+ "words": 83871,
+ "sentences": 4206,
+ "pages": 253,
+ "hours_silent": 5.6,
+ "hours_aloud": 9.3,
+ "difficulty": {
+  "fk_grade": 8.8,
+  "words_per_sentence": 19.9,
+  "median_sentence": null,
+  "long_sentence_share": null,
+  "syllables_per_word": 1.41
+ },
+ "dialogue_share": null,
+ "generated": "2026-12-10",
+ "vocabulary": {
+  "unique_words": 10070,
+  "ttr_1000": 0.442,
+  "rare_share": 0.0347,
+  "distinctive": [
+   {
+    "w": "brigantine",
+    "n": 10
+   },
+   {
+    "w": "barque",
+    "n": 9
+   },
+   {
+    "w": "homme",
+    "n": 37
+   },
+   {
+    "w": "whereof",
+    "n": 8
+   },
+   {
+    "w": "bewitched",
+    "n": 11
+   },
+   {
+    "w": "savages",
+    "n": 21
+   },
+   {
+    "w": "canoes",
+    "n": 8
+   },
+   {
+    "w": "sincerity",
+    "n": 13
+   },
+   {
+    "w": "leagues",
+    "n": 43
+   },
+   {
+    "w": "emptiness",
+    "n": 9
+   },
+   {
+    "w": "grotesque",
+    "n": 8
+   },
+   {
+    "w": "originality",
+    "n": 9
+   },
+   {
+    "w": "malice",
+    "n": 9
+   },
+   {
+    "w": "unto",
+    "n": 37
+   },
+   {
+    "w": "rendezvous",
+    "n": 8
+   },
+   {
+    "w": "pearls",
+    "n": 10
+   },
+   {
+    "w": "locality",
+    "n": 13
+   },
+   {
+    "w": "despair",
+    "n": 18
+   },
+   {
+    "w": "wilderness",
+    "n": 24
+   },
+   {
+    "w": "beasts",
+    "n": 13
+   },
+   {
+    "w": "devotion",
+    "n": 13
+   },
+   {
+    "w": "mast",
+    "n": 8
+   },
+   {
+    "w": "ashore",
+    "n": 8
+   },
+   {
+    "w": "voyage",
+    "n": 18
+   }
+  ],
+  "words_to_know": [
+   {
+    "w": "homme",
+    "n": 37
+   },
+   {
+    "w": "bewitched",
+    "n": 11
+   },
+   {
+    "w": "brigantine",
+    "n": 10
+   },
+   {
+    "w": "emptiness",
+    "n": 9
+   },
+   {
+    "w": "barque",
+    "n": 9
+   },
+   {
+    "w": "whereof",
+    "n": 8
+   },
+   {
+    "w": "grotesque",
+    "n": 8
+   },
+   {
+    "w": "canoes",
+    "n": 8
+   },
+   {
+    "w": "whence",
+    "n": 7
+   },
+   {
+    "w": "vigor",
+    "n": 7
+   },
+   {
+    "w": "tempest",
+    "n": 7
+   },
+   {
+    "w": "shrewd",
+    "n": 7
+   },
+   {
+    "w": "pounders",
+    "n": 7
+   },
+   {
+    "w": "afflicted",
+    "n": 7
+   },
+   {
+    "w": "sundry",
+    "n": 6
+   },
+   {
+    "w": "penetrated",
+    "n": 6
+   },
+   {
+    "w": "hoisted",
+    "n": 6
+   },
+   {
+    "w": "grievously",
+    "n": 6
+   },
+   {
+    "w": "thither",
+    "n": 5
+   },
+   {
+    "w": "steered",
+    "n": 5
+   },
+   {
+    "w": "southward",
+    "n": 5
+   },
+   {
+    "w": "palisades",
+    "n": 5
+   },
+   {
+    "w": "mainsail",
+    "n": 5
+   },
+   {
+    "w": "industrious",
+    "n": 5
+   },
+   {
+    "w": "horrid",
+    "n": 5
+   },
+   {
+    "w": "freshness",
+    "n": 5
+   },
+   {
+    "w": "formless",
+    "n": 5
+   },
+   {
+    "w": "endeavored",
+    "n": 5
+   },
+   {
+    "w": "chapels",
+    "n": 5
+   },
+   {
+    "w": "artisans",
+    "n": 5
+   }
+  ]
+ },
+ "arc": {
+  "points": [
+   -0.079,
+   -0.131,
+   -0.193,
+   -0.239,
+   -0.27,
+   -0.381,
+   -0.353,
+   -0.221,
+   -0.014,
+   0.255,
+   0.562,
+   0.922,
+   1.284,
+   1.607,
+   1.82,
+   1.937,
+   1.948,
+   1.907,
+   1.722,
+   1.393,
+   1.014,
+   0.663,
+   0.378,
+   0.214,
+   0.063,
+   -0.021,
+   -0.088,
+   -0.101,
+   0.016,
+   0.155,
+   0.254,
+   0.242,
+   0.143,
+   0.027,
+   -0.187,
+   -0.44,
+   -0.717,
+   -1.071,
+   -1.461,
+   -1.871,
+   -2.103,
+   -2.226,
+   -2.317,
+   -2.299,
+   -2.219,
+   -2.074,
+   -1.835,
+   -1.536,
+   -1.262,
+   -1.13,
+   -1.076,
+   -0.953,
+   -0.839,
+   -0.746,
+   -0.641,
+   -0.58,
+   -0.503,
+   -0.273,
+   0.045,
+   0.444,
+   0.737,
+   0.998,
+   1.267,
+   1.489,
+   1.684,
+   1.763,
+   1.693,
+   1.529,
+   1.274,
+   1.044,
+   0.79,
+   0.495,
+   0.2,
+   -0.04,
+   -0.182,
+   -0.257,
+   -0.268,
+   -0.252,
+   -0.225,
+   -0.165,
+   -0.038,
+   0.118,
+   0.234,
+   0.312,
+   0.356,
+   0.388,
+   0.399,
+   0.379,
+   0.35,
+   0.276,
+   0.148,
+   0.011,
+   -0.098,
+   -0.194,
+   -0.31,
+   -0.403,
+   -0.446,
+   -0.496,
+   -0.553,
+   -0.573
+  ],
+  "chapter_marks": [],
+  "method": "VADER word sentiment on each page's word counts (no text), 100 equal slices, smoothed, z-scored"
+ },
+ "cast": {
+  "nodes": [
+   {
+    "id": "America",
+    "mentions": 77,
+    "first_chapter": 1,
+    "by_chapter": [
+     5,
+     0,
+     1,
+     5,
+     2,
+     10,
+     28,
+     6,
+     8,
+     12
+    ]
+   },
+   {
+    "id": "Burr",
+    "mentions": 56,
+    "first_chapter": 1,
+    "by_chapter": [
+     2,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     54,
+     0
+    ]
+   },
+   {
+    "id": "Poe",
+    "mentions": 52,
+    "first_chapter": 1,
+    "by_chapter": [
+     2,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     2,
+     0,
+     48
+    ]
+   },
+   {
+    "id": "England",
+    "mentions": 51,
+    "first_chapter": 1,
+    "by_chapter": [
+     2,
+     0,
+     4,
+     18,
+     0,
+     7,
+     6,
+     3,
+     8,
+     3
+    ]
+   },
+   {
+    "id": "Richard",
+    "mentions": 46,
+    "first_chapter": 1,
+    "by_chapter": [
+     3,
+     0,
+     0,
+     0,
+     1,
+     0,
+     8,
+     34,
+     0,
+     0
+    ]
+   },
+   {
+    "id": "Martin",
+    "mentions": 45,
+    "first_chapter": 1,
+    "by_chapter": [
+     2,
+     7,
+     0,
+     0,
+     36,
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "id": "Bon",
+    "mentions": 37,
+    "first_chapter": 1,
+    "by_chapter": [
+     1,
+     0,
+     0,
+     0,
+     0,
+     0,
+     4,
+     32,
+     0,
+     0
+    ]
+   },
+   {
+    "id": "Boone",
+    "mentions": 35,
+    "first_chapter": 1,
+    "by_chapter": [
+     1,
+     0,
+     0,
+     0,
+     0,
+     18,
+     15,
+     0,
+     0,
+     1
+    ]
+   },
+   {
+    "id": "Bishop",
+    "mentions": 31,
+    "first_chapter": 1,
+    "by_chapter": [
+     1,
+     1,
+     0,
+     4,
+     25,
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "id": "Rasles",
+    "mentions": 30,
+    "first_chapter": 1,
+    "by_chapter": [
+     1,
+     0,
+     0,
+     0,
+     0,
+     29,
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "id": "Williams",
+    "mentions": 27,
+    "first_chapter": 1,
+    "by_chapter": [
+     25,
+     0,
+     0,
+     1,
+     0,
+     0,
+     0,
+     0,
+     0,
+     1
+    ]
+   },
+   {
+    "id": "France",
+    "mentions": 27,
+    "first_chapter": 4,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     9,
+     0,
+     6,
+     4,
+     3,
+     1,
+     4
+    ]
+   }
+  ],
+  "edges": [
+   {
+    "a": "Bon",
+    "b": "Richard",
+    "w": 14
+   },
+   {
+    "a": "America",
+    "b": "England",
+    "w": 12
+   },
+   {
+    "a": "America",
+    "b": "Poe",
+    "w": 9
+   },
+   {
+    "a": "England",
+    "b": "France",
+    "w": 7
+   },
+   {
+    "a": "America",
+    "b": "France",
+    "w": 6
+   },
+   {
+    "a": "America",
+    "b": "Williams",
+    "w": 4
+   },
+   {
+    "a": "France",
+    "b": "Richard",
+    "w": 4
+   },
+   {
+    "a": "England",
+    "b": "Poe",
+    "w": 4
+   },
+   {
+    "a": "France",
+    "b": "Poe",
+    "w": 4
+   },
+   {
+    "a": "America",
+    "b": "Rasles",
+    "w": 3
+   },
+   {
+    "a": "France",
+    "b": "Rasles",
+    "w": 3
+   },
+   {
+    "a": "Bon",
+    "b": "France",
+    "w": 3
+   }
+  ],
+  "slices": 10,
+  "method": "The most-named proper nouns in HathiTrust's per-page word counts (can include places). Two are linked when named on the same page 3+ times. Columns are tenths of the book."
+ }
+}

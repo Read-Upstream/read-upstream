@@ -1,0 +1,901 @@
+{
+ "slug": "finn-family-moomintroll",
+ "source": {
+  "name": "HathiTrust",
+  "id": "mdp.39015013296119",
+  "title": "Finn family Moomintroll /",
+  "url": "https://babel.hathitrust.org/cgi/pt?id=mdp.39015013296119",
+  "edition": "1958"
+ },
+ "method": "word-counts",
+ "auto": true,
+ "role": "page",
+ "label": null,
+ "words": 30282,
+ "sentences": 2871,
+ "pages": 170,
+ "hours_silent": 2.0,
+ "hours_aloud": 3.4,
+ "difficulty": {
+  "fk_grade": 4.4,
+  "words_per_sentence": 10.5,
+  "median_sentence": null,
+  "long_sentence_share": null,
+  "syllables_per_word": 1.35
+ },
+ "dialogue_share": null,
+ "generated": "2026-12-10",
+ "vocabulary": {
+  "unique_words": 3426,
+  "ttr_1000": 0.407,
+  "rare_share": 0.052,
+  "distinctive": [
+   {
+    "w": "verandah",
+    "n": 16
+   },
+   {
+    "w": "clambered",
+    "n": 8
+   },
+   {
+    "w": "squeaked",
+    "n": 8
+   },
+   {
+    "w": "barometer",
+    "n": 18
+   },
+   {
+    "w": "sighed",
+    "n": 11
+   },
+   {
+    "w": "whispered",
+    "n": 22
+   },
+   {
+    "w": "suitcase",
+    "n": 27
+   },
+   {
+    "w": "anxiously",
+    "n": 8
+   },
+   {
+    "w": "crept",
+    "n": 9
+   },
+   {
+    "w": "nodded",
+    "n": 13
+   },
+   {
+    "w": "cautiously",
+    "n": 8
+   },
+   {
+    "w": "handbag",
+    "n": 10
+   },
+   {
+    "w": "cellar",
+    "n": 14
+   },
+   {
+    "w": "wandered",
+    "n": 10
+   },
+   {
+    "w": "nearer",
+    "n": 8
+   },
+   {
+    "w": "raspberry",
+    "n": 10
+   },
+   {
+    "w": "shouted",
+    "n": 19
+   },
+   {
+    "w": "stared",
+    "n": 12
+   },
+   {
+    "w": "paws",
+    "n": 8
+   },
+   {
+    "w": "pancakes",
+    "n": 10
+   },
+   {
+    "w": "bows",
+    "n": 8
+   },
+   {
+    "w": "frightened",
+    "n": 13
+   },
+   {
+    "w": "screamed",
+    "n": 11
+   },
+   {
+    "w": "proudly",
+    "n": 10
+   }
+  ],
+  "words_to_know": [
+   {
+    "w": "barometer",
+    "n": 18
+   },
+   {
+    "w": "verandah",
+    "n": 16
+   },
+   {
+    "w": "sighed",
+    "n": 11
+   },
+   {
+    "w": "crept",
+    "n": 9
+   },
+   {
+    "w": "squeaked",
+    "n": 8
+   },
+   {
+    "w": "clambered",
+    "n": 8
+   },
+   {
+    "w": "anxiously",
+    "n": 8
+   },
+   {
+    "w": "solemnly",
+    "n": 7
+   },
+   {
+    "w": "muttered",
+    "n": 7
+   },
+   {
+    "w": "hammock",
+    "n": 7
+   },
+   {
+    "w": "sniffed",
+    "n": 6
+   },
+   {
+    "w": "glade",
+    "n": 6
+   },
+   {
+    "w": "exclaimed",
+    "n": 6
+   },
+   {
+    "w": "crawled",
+    "n": 6
+   },
+   {
+    "w": "trembling",
+    "n": 5
+   },
+   {
+    "w": "steered",
+    "n": 5
+   },
+   {
+    "w": "rubies",
+    "n": 5
+   },
+   {
+    "w": "lanterns",
+    "n": 5
+   },
+   {
+    "w": "whistled",
+    "n": 4
+   },
+   {
+    "w": "wailed",
+    "n": 4
+   },
+   {
+    "w": "stamens",
+    "n": 4
+   },
+   {
+    "w": "shyly",
+    "n": 4
+   },
+   {
+    "w": "shone",
+    "n": 4
+   },
+   {
+    "w": "sandbank",
+    "n": 4
+   },
+   {
+    "w": "poked",
+    "n": 4
+   },
+   {
+    "w": "overgrown",
+    "n": 4
+   },
+   {
+    "w": "moaned",
+    "n": 4
+   },
+   {
+    "w": "lilac",
+    "n": 4
+   },
+   {
+    "w": "gobble",
+    "n": 4
+   },
+   {
+    "w": "gleaming",
+    "n": 4
+   }
+  ]
+ },
+ "arc": {
+  "points": [
+   1.248,
+   1.257,
+   1.327,
+   1.326,
+   1.277,
+   1.245,
+   1.167,
+   1.077,
+   0.957,
+   0.854,
+   0.634,
+   0.316,
+   -0.016,
+   -0.317,
+   -0.67,
+   -0.89,
+   -1.071,
+   -1.365,
+   -1.614,
+   -1.726,
+   -1.719,
+   -1.558,
+   -1.4,
+   -1.246,
+   -1.14,
+   -1.018,
+   -0.793,
+   -0.599,
+   -0.432,
+   -0.374,
+   -0.457,
+   -0.492,
+   -0.457,
+   -0.448,
+   -0.569,
+   -0.704,
+   -0.807,
+   -0.92,
+   -0.998,
+   -1.016,
+   -1.019,
+   -1.049,
+   -1.112,
+   -0.955,
+   -0.713,
+   -0.536,
+   -0.337,
+   -0.135,
+   0.07,
+   0.167,
+   0.267,
+   0.451,
+   0.435,
+   0.295,
+   0.187,
+   0.039,
+   -0.181,
+   -0.369,
+   -0.45,
+   -0.537,
+   -0.674,
+   -0.648,
+   -0.65,
+   -0.63,
+   -0.613,
+   -0.474,
+   -0.475,
+   -0.512,
+   -0.579,
+   -0.643,
+   -0.868,
+   -0.904,
+   -0.967,
+   -0.93,
+   -0.883,
+   -0.623,
+   -0.413,
+   -0.174,
+   0.071,
+   0.451,
+   0.721,
+   1.02,
+   1.235,
+   1.356,
+   1.327,
+   1.362,
+   1.404,
+   1.475,
+   1.438,
+   1.4,
+   1.335,
+   1.321,
+   1.357,
+   1.456,
+   1.567,
+   1.685,
+   1.692,
+   1.761,
+   1.853,
+   1.986
+  ],
+  "chapter_marks": [],
+  "method": "VADER word sentiment on each page's word counts (no text), 100 equal slices, smoothed, z-scored"
+ },
+ "cast": {
+  "nodes": [
+   {
+    "id": "Moomintroll",
+    "mentions": 266,
+    "first_chapter": 1,
+    "by_chapter": [
+     32,
+     64,
+     38,
+     17,
+     25,
+     22,
+     15,
+     7,
+     32,
+     14
+    ]
+   },
+   {
+    "id": "Snork",
+    "mentions": 208,
+    "first_chapter": 1,
+    "by_chapter": [
+     8,
+     47,
+     8,
+     10,
+     18,
+     39,
+     27,
+     18,
+     13,
+     20
+    ]
+   },
+   {
+    "id": "Snufkin",
+    "mentions": 155,
+    "first_chapter": 1,
+    "by_chapter": [
+     25,
+     8,
+     27,
+     20,
+     17,
+     21,
+     7,
+     7,
+     20,
+     3
+    ]
+   },
+   {
+    "id": "Hemulen",
+    "mentions": 142,
+    "first_chapter": 1,
+    "by_chapter": [
+     4,
+     30,
+     6,
+     24,
+     11,
+     18,
+     14,
+     24,
+     5,
+     6
+    ]
+   },
+   {
+    "id": "Sniff",
+    "mentions": 126,
+    "first_chapter": 1,
+    "by_chapter": [
+     20,
+     11,
+     9,
+     8,
+     21,
+     13,
+     11,
+     21,
+     6,
+     6
+    ]
+   },
+   {
+    "id": "Maiden",
+    "mentions": 105,
+    "first_chapter": 1,
+    "by_chapter": [
+     5,
+     27,
+     3,
+     6,
+     12,
+     21,
+     8,
+     2,
+     7,
+     14
+    ]
+   },
+   {
+    "id": "Moominmamma",
+    "mentions": 97,
+    "first_chapter": 1,
+    "by_chapter": [
+     10,
+     7,
+     6,
+     9,
+     9,
+     8,
+     7,
+     19,
+     15,
+     7
+    ]
+   },
+   {
+    "id": "Moominpappa",
+    "mentions": 83,
+    "first_chapter": 1,
+    "by_chapter": [
+     12,
+     0,
+     12,
+     16,
+     9,
+     3,
+     8,
+     7,
+     9,
+     7
+    ]
+   },
+   {
+    "id": "Hobgoblin",
+    "mentions": 78,
+    "first_chapter": 1,
+    "by_chapter": [
+     6,
+     2,
+     5,
+     2,
+     0,
+     14,
+     2,
+     5,
+     1,
+     41
+    ]
+   },
+   {
+    "id": "Bob",
+    "mentions": 75,
+    "first_chapter": 1,
+    "by_chapter": [
+     2,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     35,
+     24,
+     14
+    ]
+   },
+   {
+    "id": "Thingumy",
+    "mentions": 75,
+    "first_chapter": 1,
+    "by_chapter": [
+     1,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     38,
+     24,
+     12
+    ]
+   },
+   {
+    "id": "Muskrat",
+    "mentions": 43,
+    "first_chapter": 1,
+    "by_chapter": [
+     1,
+     2,
+     15,
+     8,
+     0,
+     0,
+     4,
+     5,
+     4,
+     4
+    ]
+   }
+  ],
+  "edges": [
+   {
+    "a": "Moomintroll",
+    "b": "Snufkin",
+    "w": 59
+   },
+   {
+    "a": "Moomintroll",
+    "b": "Snork",
+    "w": 57
+   },
+   {
+    "a": "Moomintroll",
+    "b": "Sniff",
+    "w": 56
+   },
+   {
+    "a": "Maiden",
+    "b": "Snork",
+    "w": 54
+   },
+   {
+    "a": "Maiden",
+    "b": "Moomintroll",
+    "w": 47
+   },
+   {
+    "a": "Sniff",
+    "b": "Snufkin",
+    "w": 46
+   },
+   {
+    "a": "Hemulen",
+    "b": "Snork",
+    "w": 44
+   },
+   {
+    "a": "Hemulen",
+    "b": "Moomintroll",
+    "w": 43
+   },
+   {
+    "a": "Sniff",
+    "b": "Snork",
+    "w": 42
+   },
+   {
+    "a": "Hemulen",
+    "b": "Sniff",
+    "w": 40
+   },
+   {
+    "a": "Hemulen",
+    "b": "Snufkin",
+    "w": 37
+   },
+   {
+    "a": "Moominmamma",
+    "b": "Moomintroll",
+    "w": 37
+   },
+   {
+    "a": "Snork",
+    "b": "Snufkin",
+    "w": 36
+   },
+   {
+    "a": "Moominmamma",
+    "b": "Sniff",
+    "w": 36
+   },
+   {
+    "a": "Moominmamma",
+    "b": "Snufkin",
+    "w": 34
+   },
+   {
+    "a": "Moominpappa",
+    "b": "Moomintroll",
+    "w": 33
+   },
+   {
+    "a": "Hemulen",
+    "b": "Maiden",
+    "w": 30
+   },
+   {
+    "a": "Maiden",
+    "b": "Snufkin",
+    "w": 29
+   },
+   {
+    "a": "Maiden",
+    "b": "Sniff",
+    "w": 29
+   },
+   {
+    "a": "Bob",
+    "b": "Thingumy",
+    "w": 29
+   },
+   {
+    "a": "Moominmamma",
+    "b": "Moominpappa",
+    "w": 29
+   },
+   {
+    "a": "Hemulen",
+    "b": "Moominmamma",
+    "w": 28
+   },
+   {
+    "a": "Hobgoblin",
+    "b": "Moomintroll",
+    "w": 27
+   },
+   {
+    "a": "Moominpappa",
+    "b": "Sniff",
+    "w": 27
+   },
+   {
+    "a": "Moominmamma",
+    "b": "Snork",
+    "w": 26
+   },
+   {
+    "a": "Moominpappa",
+    "b": "Snufkin",
+    "w": 25
+   },
+   {
+    "a": "Hemulen",
+    "b": "Moominpappa",
+    "w": 22
+   },
+   {
+    "a": "Hobgoblin",
+    "b": "Snufkin",
+    "w": 20
+   },
+   {
+    "a": "Moominpappa",
+    "b": "Snork",
+    "w": 20
+   },
+   {
+    "a": "Hobgoblin",
+    "b": "Snork",
+    "w": 17
+   },
+   {
+    "a": "Moomintroll",
+    "b": "Muskrat",
+    "w": 16
+   },
+   {
+    "a": "Bob",
+    "b": "Moominmamma",
+    "w": 16
+   },
+   {
+    "a": "Moominmamma",
+    "b": "Thingumy",
+    "w": 16
+   },
+   {
+    "a": "Maiden",
+    "b": "Moominmamma",
+    "w": 16
+   },
+   {
+    "a": "Bob",
+    "b": "Snork",
+    "w": 15
+   },
+   {
+    "a": "Hobgoblin",
+    "b": "Moominmamma",
+    "w": 15
+   },
+   {
+    "a": "Hemulen",
+    "b": "Hobgoblin",
+    "w": 14
+   },
+   {
+    "a": "Hobgoblin",
+    "b": "Sniff",
+    "w": 14
+   },
+   {
+    "a": "Snork",
+    "b": "Thingumy",
+    "w": 14
+   },
+   {
+    "a": "Maiden",
+    "b": "Moominpappa",
+    "w": 14
+   },
+   {
+    "a": "Muskrat",
+    "b": "Sniff",
+    "w": 13
+   },
+   {
+    "a": "Bob",
+    "b": "Hemulen",
+    "w": 13
+   },
+   {
+    "a": "Moominpappa",
+    "b": "Muskrat",
+    "w": 12
+   },
+   {
+    "a": "Bob",
+    "b": "Moomintroll",
+    "w": 12
+   },
+   {
+    "a": "Muskrat",
+    "b": "Snufkin",
+    "w": 11
+   },
+   {
+    "a": "Hobgoblin",
+    "b": "Maiden",
+    "w": 11
+   },
+   {
+    "a": "Bob",
+    "b": "Hobgoblin",
+    "w": 11
+   },
+   {
+    "a": "Bob",
+    "b": "Sniff",
+    "w": 11
+   },
+   {
+    "a": "Moominmamma",
+    "b": "Muskrat",
+    "w": 11
+   },
+   {
+    "a": "Sniff",
+    "b": "Thingumy",
+    "w": 11
+   },
+   {
+    "a": "Moomintroll",
+    "b": "Thingumy",
+    "w": 11
+   },
+   {
+    "a": "Hemulen",
+    "b": "Thingumy",
+    "w": 11
+   },
+   {
+    "a": "Hemulen",
+    "b": "Muskrat",
+    "w": 10
+   },
+   {
+    "a": "Bob",
+    "b": "Snufkin",
+    "w": 10
+   },
+   {
+    "a": "Snufkin",
+    "b": "Thingumy",
+    "w": 10
+   },
+   {
+    "a": "Hobgoblin",
+    "b": "Thingumy",
+    "w": 10
+   },
+   {
+    "a": "Muskrat",
+    "b": "Snork",
+    "w": 9
+   },
+   {
+    "a": "Hobgoblin",
+    "b": "Moominpappa",
+    "w": 8
+   },
+   {
+    "a": "Bob",
+    "b": "Maiden",
+    "w": 8
+   },
+   {
+    "a": "Maiden",
+    "b": "Thingumy",
+    "w": 7
+   },
+   {
+    "a": "Maiden",
+    "b": "Muskrat",
+    "w": 6
+   },
+   {
+    "a": "Bob",
+    "b": "Moominpappa",
+    "w": 6
+   },
+   {
+    "a": "Hobgoblin",
+    "b": "Muskrat",
+    "w": 5
+   },
+   {
+    "a": "Moominpappa",
+    "b": "Thingumy",
+    "w": 5
+   },
+   {
+    "a": "Bob",
+    "b": "Muskrat",
+    "w": 3
+   },
+   {
+    "a": "Muskrat",
+    "b": "Thingumy",
+    "w": 3
+   }
+  ],
+  "slices": 10,
+  "method": "The most-named proper nouns in HathiTrust's per-page word counts (can include places). Two are linked when named on the same page 3+ times. Columns are tenths of the book."
+ }
+}

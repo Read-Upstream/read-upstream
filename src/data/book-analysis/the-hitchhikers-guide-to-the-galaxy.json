@@ -1,0 +1,781 @@
+{
+ "slug": "the-hitchhikers-guide-to-the-galaxy",
+ "source": {
+  "name": "HathiTrust",
+  "id": "pst.000009255135",
+  "title": "The hitchhiker's guide to the galaxy /",
+  "url": "https://babel.hathitrust.org/cgi/pt?id=pst.000009255135",
+  "edition": "1980"
+ },
+ "method": "word-counts",
+ "auto": true,
+ "role": "page",
+ "label": null,
+ "words": 48083,
+ "sentences": 3972,
+ "pages": 228,
+ "hours_silent": 3.2,
+ "hours_aloud": 5.3,
+ "difficulty": {
+  "fk_grade": 5.6,
+  "words_per_sentence": 12.1,
+  "median_sentence": null,
+  "long_sentence_share": null,
+  "syllables_per_word": 1.39
+ },
+ "dialogue_share": null,
+ "generated": "2026-12-10",
+ "vocabulary": {
+  "unique_words": 6415,
+  "ttr_1000": 0.438,
+  "rare_share": 0.0452,
+  "distinctive": [
+   {
+    "w": "aircar",
+    "n": 14
+   },
+   {
+    "w": "hatchway",
+    "n": 12
+   },
+   {
+    "w": "gargle",
+    "n": 16
+   },
+   {
+    "w": "barman",
+    "n": 16
+   },
+   {
+    "w": "muttered",
+    "n": 14
+   },
+   {
+    "w": "leaped",
+    "n": 11
+   },
+   {
+    "w": "bulldozer",
+    "n": 13
+   },
+   {
+    "w": "hyperspace",
+    "n": 8
+   },
+   {
+    "w": "astonishment",
+    "n": 8
+   },
+   {
+    "w": "grinned",
+    "n": 8
+   },
+   {
+    "w": "glanced",
+    "n": 15
+   },
+   {
+    "w": "exclaimed",
+    "n": 9
+   },
+   {
+    "w": "stared",
+    "n": 28
+   },
+   {
+    "w": "frowned",
+    "n": 12
+   },
+   {
+    "w": "ghastly",
+    "n": 8
+   },
+   {
+    "w": "shouted",
+    "n": 41
+   },
+   {
+    "w": "howl",
+    "n": 10
+   },
+   {
+    "w": "paused",
+    "n": 15
+   },
+   {
+    "w": "nervously",
+    "n": 10
+   },
+   {
+    "w": "flashed",
+    "n": 11
+   },
+   {
+    "w": "spaceship",
+    "n": 10
+   },
+   {
+    "w": "shrugged",
+    "n": 9
+   },
+   {
+    "w": "improbable",
+    "n": 8
+   },
+   {
+    "w": "crater",
+    "n": 14
+   }
+  ],
+  "words_to_know": [
+   {
+    "w": "gargle",
+    "n": 16
+   },
+   {
+    "w": "barman",
+    "n": 16
+   },
+   {
+    "w": "glanced",
+    "n": 15
+   },
+   {
+    "w": "muttered",
+    "n": 14
+   },
+   {
+    "w": "bulldozer",
+    "n": 13
+   },
+   {
+    "w": "frowned",
+    "n": 12
+   },
+   {
+    "w": "leaped",
+    "n": 11
+   },
+   {
+    "w": "nervously",
+    "n": 10
+   },
+   {
+    "w": "exclaimed",
+    "n": 9
+   },
+   {
+    "w": "improbable",
+    "n": 8
+   },
+   {
+    "w": "hyperspace",
+    "n": 8
+   },
+   {
+    "w": "grinned",
+    "n": 8
+   },
+   {
+    "w": "ghastly",
+    "n": 8
+   },
+   {
+    "w": "astonishment",
+    "n": 8
+   },
+   {
+    "w": "pints",
+    "n": 7
+   },
+   {
+    "w": "blinked",
+    "n": 7
+   },
+   {
+    "w": "humming",
+    "n": 6
+   },
+   {
+    "w": "gasped",
+    "n": 6
+   },
+   {
+    "w": "gaped",
+    "n": 6
+   },
+   {
+    "w": "airlock",
+    "n": 6
+   },
+   {
+    "w": "weakly",
+    "n": 5
+   },
+   {
+    "w": "ticker",
+    "n": 5
+   },
+   {
+    "w": "stomped",
+    "n": 5
+   },
+   {
+    "w": "satchel",
+    "n": 5
+   },
+   {
+    "w": "panicking",
+    "n": 5
+   },
+   {
+    "w": "mattresses",
+    "n": 5
+   },
+   {
+    "w": "hissed",
+    "n": 5
+   },
+   {
+    "w": "gazed",
+    "n": 5
+   },
+   {
+    "w": "crept",
+    "n": 5
+   },
+   {
+    "w": "breathed",
+    "n": 5
+   }
+  ]
+ },
+ "arc": {
+  "points": [
+   -0.341,
+   -0.311,
+   -0.168,
+   -0.022,
+   0.216,
+   0.492,
+   0.754,
+   0.948,
+   1.112,
+   1.203,
+   1.422,
+   1.498,
+   1.58,
+   1.518,
+   1.597,
+   1.707,
+   1.695,
+   1.719,
+   1.863,
+   1.828,
+   1.815,
+   1.676,
+   1.478,
+   0.976,
+   0.434,
+   0.074,
+   -0.222,
+   -0.574,
+   -0.869,
+   -1.184,
+   -1.366,
+   -1.51,
+   -1.363,
+   -1.157,
+   -0.986,
+   -0.8,
+   -0.646,
+   -0.479,
+   -0.237,
+   -0.136,
+   -0.024,
+   0.054,
+   0.12,
+   0.186,
+   0.075,
+   -0.056,
+   -0.16,
+   -0.225,
+   -0.141,
+   0.047,
+   0.102,
+   0.181,
+   0.187,
+   0.285,
+   0.6,
+   0.905,
+   1.058,
+   1.101,
+   0.97,
+   0.975,
+   0.896,
+   0.799,
+   0.766,
+   0.472,
+   0.064,
+   -0.235,
+   -0.484,
+   -0.537,
+   -0.701,
+   -0.878,
+   -0.849,
+   -0.931,
+   -0.972,
+   -0.885,
+   -0.777,
+   -0.596,
+   -0.461,
+   -0.225,
+   0.115,
+   0.149,
+   0.244,
+   0.437,
+   0.506,
+   0.501,
+   0.483,
+   0.314,
+   0.045,
+   -0.337,
+   -0.561,
+   -0.792,
+   -1.149,
+   -1.271,
+   -1.386,
+   -1.665,
+   -1.821,
+   -1.936,
+   -1.953,
+   -1.974,
+   -2.0,
+   -1.888
+  ],
+  "chapter_marks": [],
+  "method": "VADER word sentiment on each page's word counts (no text), 100 equal slices, smoothed, z-scored"
+ },
+ "cast": {
+  "nodes": [
+   {
+    "id": "Arthur",
+    "mentions": 351,
+    "first_chapter": 1,
+    "by_chapter": [
+     43,
+     24,
+     32,
+     46,
+     32,
+     33,
+     25,
+     62,
+     20,
+     34
+    ]
+   },
+   {
+    "id": "Ford",
+    "mentions": 324,
+    "first_chapter": 1,
+    "by_chapter": [
+     36,
+     43,
+     41,
+     58,
+     33,
+     39,
+     24,
+     0,
+     14,
+     36
+    ]
+   },
+   {
+    "id": "Zaphod",
+    "mentions": 209,
+    "first_chapter": 2,
+    "by_chapter": [
+     0,
+     12,
+     9,
+     0,
+     32,
+     59,
+     49,
+     1,
+     22,
+     25
+    ]
+   },
+   {
+    "id": "Trillian",
+    "mentions": 77,
+    "first_chapter": 3,
+    "by_chapter": [
+     0,
+     0,
+     4,
+     0,
+     25,
+     14,
+     18,
+     0,
+     5,
+     11
+    ]
+   },
+   {
+    "id": "Galaxy",
+    "mentions": 61,
+    "first_chapter": 1,
+    "by_chapter": [
+     7,
+     13,
+     10,
+     6,
+     3,
+     8,
+     5,
+     2,
+     4,
+     3
+    ]
+   },
+   {
+    "id": "Earth",
+    "mentions": 53,
+    "first_chapter": 1,
+    "by_chapter": [
+     10,
+     11,
+     3,
+     9,
+     0,
+     2,
+     1,
+     7,
+     5,
+     5
+    ]
+   },
+   {
+    "id": "Vogon",
+    "mentions": 49,
+    "first_chapter": 2,
+    "by_chapter": [
+     0,
+     4,
+     24,
+     21,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "id": "Marvin",
+    "mentions": 48,
+    "first_chapter": 5,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     0,
+     21,
+     8,
+     7,
+     8,
+     0,
+     4
+    ]
+   },
+   {
+    "id": "Universe",
+    "mentions": 39,
+    "first_chapter": 1,
+    "by_chapter": [
+     3,
+     0,
+     1,
+     3,
+     8,
+     0,
+     1,
+     4,
+     12,
+     7
+    ]
+   },
+   {
+    "id": "Prefect",
+    "mentions": 32,
+    "first_chapter": 1,
+    "by_chapter": [
+     8,
+     9,
+     7,
+     5,
+     1,
+     2,
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "id": "Magrathea",
+    "mentions": 32,
+    "first_chapter": 6,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     15,
+     7,
+     4,
+     1,
+     5
+    ]
+   },
+   {
+    "id": "Dent",
+    "mentions": 31,
+    "first_chapter": 1,
+    "by_chapter": [
+     22,
+     0,
+     3,
+     1,
+     1,
+     2,
+     0,
+     2,
+     0,
+     0
+    ]
+   }
+  ],
+  "edges": [
+   {
+    "a": "Arthur",
+    "b": "Ford",
+    "w": 74
+   },
+   {
+    "a": "Ford",
+    "b": "Zaphod",
+    "w": 49
+   },
+   {
+    "a": "Trillian",
+    "b": "Zaphod",
+    "w": 40
+   },
+   {
+    "a": "Arthur",
+    "b": "Zaphod",
+    "w": 33
+   },
+   {
+    "a": "Ford",
+    "b": "Trillian",
+    "w": 23
+   },
+   {
+    "a": "Arthur",
+    "b": "Earth",
+    "w": 22
+   },
+   {
+    "a": "Ford",
+    "b": "Galaxy",
+    "w": 22
+   },
+   {
+    "a": "Galaxy",
+    "b": "Zaphod",
+    "w": 21
+   },
+   {
+    "a": "Ford",
+    "b": "Prefect",
+    "w": 20
+   },
+   {
+    "a": "Arthur",
+    "b": "Trillian",
+    "w": 19
+   },
+   {
+    "a": "Arthur",
+    "b": "Dent",
+    "w": 17
+   },
+   {
+    "a": "Arthur",
+    "b": "Prefect",
+    "w": 16
+   },
+   {
+    "a": "Earth",
+    "b": "Ford",
+    "w": 16
+   },
+   {
+    "a": "Arthur",
+    "b": "Galaxy",
+    "w": 16
+   },
+   {
+    "a": "Arthur",
+    "b": "Universe",
+    "w": 16
+   },
+   {
+    "a": "Ford",
+    "b": "Vogon",
+    "w": 16
+   },
+   {
+    "a": "Arthur",
+    "b": "Vogon",
+    "w": 16
+   },
+   {
+    "a": "Ford",
+    "b": "Magrathea",
+    "w": 14
+   },
+   {
+    "a": "Magrathea",
+    "b": "Zaphod",
+    "w": 14
+   },
+   {
+    "a": "Ford",
+    "b": "Universe",
+    "w": 12
+   },
+   {
+    "a": "Arthur",
+    "b": "Magrathea",
+    "w": 11
+   },
+   {
+    "a": "Dent",
+    "b": "Ford",
+    "w": 10
+   },
+   {
+    "a": "Arthur",
+    "b": "Marvin",
+    "w": 10
+   },
+   {
+    "a": "Ford",
+    "b": "Marvin",
+    "w": 10
+   },
+   {
+    "a": "Dent",
+    "b": "Prefect",
+    "w": 9
+   },
+   {
+    "a": "Galaxy",
+    "b": "Trillian",
+    "w": 9
+   },
+   {
+    "a": "Earth",
+    "b": "Galaxy",
+    "w": 8
+   },
+   {
+    "a": "Marvin",
+    "b": "Zaphod",
+    "w": 8
+   },
+   {
+    "a": "Universe",
+    "b": "Zaphod",
+    "w": 7
+   },
+   {
+    "a": "Galaxy",
+    "b": "Universe",
+    "w": 6
+   },
+   {
+    "a": "Galaxy",
+    "b": "Prefect",
+    "w": 6
+   },
+   {
+    "a": "Earth",
+    "b": "Zaphod",
+    "w": 6
+   },
+   {
+    "a": "Magrathea",
+    "b": "Trillian",
+    "w": 6
+   },
+   {
+    "a": "Earth",
+    "b": "Prefect",
+    "w": 5
+   },
+   {
+    "a": "Earth",
+    "b": "Universe",
+    "w": 5
+   },
+   {
+    "a": "Galaxy",
+    "b": "Vogon",
+    "w": 5
+   },
+   {
+    "a": "Earth",
+    "b": "Vogon",
+    "w": 5
+   },
+   {
+    "a": "Marvin",
+    "b": "Trillian",
+    "w": 5
+   },
+   {
+    "a": "Earth",
+    "b": "Trillian",
+    "w": 5
+   },
+   {
+    "a": "Galaxy",
+    "b": "Magrathea",
+    "w": 5
+   },
+   {
+    "a": "Prefect",
+    "b": "Vogon",
+    "w": 4
+   },
+   {
+    "a": "Trillian",
+    "b": "Universe",
+    "w": 4
+   }
+  ],
+  "slices": 10,
+  "method": "The most-named proper nouns in HathiTrust's per-page word counts (can include places). Two are linked when named on the same page 3+ times. Columns are tenths of the book."
+ }
+}

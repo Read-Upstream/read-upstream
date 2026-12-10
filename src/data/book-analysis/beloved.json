@@ -1,0 +1,816 @@
+{
+ "slug": "beloved",
+ "source": {
+  "name": "HathiTrust",
+  "id": "mdp.49015003142743",
+  "title": "Beloved : a novel /",
+  "url": "https://babel.hathitrust.org/cgi/pt?id=mdp.49015003142743",
+  "edition": "1987"
+ },
+ "method": "word-counts",
+ "auto": true,
+ "role": "page",
+ "label": null,
+ "words": 99474,
+ "sentences": 8281,
+ "pages": 282,
+ "hours_silent": 6.6,
+ "hours_aloud": 11.1,
+ "difficulty": {
+  "fk_grade": 3.9,
+  "words_per_sentence": 12.0,
+  "median_sentence": null,
+  "long_sentence_share": null,
+  "syllables_per_word": 1.25
+ },
+ "dialogue_share": null,
+ "generated": "2026-12-10",
+ "vocabulary": {
+  "unique_words": 6879,
+  "ttr_1000": 0.402,
+  "rare_share": 0.0261,
+  "distinctive": [
+   {
+    "w": "schoolteacher",
+    "n": 70
+   },
+   {
+    "w": "whiteman",
+    "n": 15
+   },
+   {
+    "w": "forefinger",
+    "n": 8
+   },
+   {
+    "w": "yonder",
+    "n": 13
+   },
+   {
+    "w": "slaughterhouse",
+    "n": 11
+   },
+   {
+    "w": "nigger",
+    "n": 28
+   },
+   {
+    "w": "crouching",
+    "n": 10
+   },
+   {
+    "w": "sighed",
+    "n": 16
+   },
+   {
+    "w": "niggers",
+    "n": 8
+   },
+   {
+    "w": "lard",
+    "n": 8
+   },
+   {
+    "w": "quilt",
+    "n": 14
+   },
+   {
+    "w": "stove",
+    "n": 35
+   },
+   {
+    "w": "pallet",
+    "n": 8
+   },
+   {
+    "w": "leaned",
+    "n": 15
+   },
+   {
+    "w": "smiled",
+    "n": 40
+   },
+   {
+    "w": "porch",
+    "n": 39
+   },
+   {
+    "w": "blossoms",
+    "n": 12
+   },
+   {
+    "w": "humming",
+    "n": 9
+   },
+   {
+    "w": "clipping",
+    "n": 8
+   },
+   {
+    "w": "crawling",
+    "n": 20
+   },
+   {
+    "w": "whispered",
+    "n": 14
+   },
+   {
+    "w": "shamed",
+    "n": 8
+   },
+   {
+    "w": "kneeling",
+    "n": 9
+   },
+   {
+    "w": "supper",
+    "n": 23
+   }
+  ],
+  "words_to_know": [
+   {
+    "w": "schoolteacher",
+    "n": 70
+   },
+   {
+    "w": "sighed",
+    "n": 16
+   },
+   {
+    "w": "whiteman",
+    "n": 15
+   },
+   {
+    "w": "quilt",
+    "n": 14
+   },
+   {
+    "w": "yonder",
+    "n": 13
+   },
+   {
+    "w": "slaughterhouse",
+    "n": 11
+   },
+   {
+    "w": "crouching",
+    "n": 10
+   },
+   {
+    "w": "humming",
+    "n": 9
+   },
+   {
+    "w": "shamed",
+    "n": 8
+   },
+   {
+    "w": "pallet",
+    "n": 8
+   },
+   {
+    "w": "niggers",
+    "n": 8
+   },
+   {
+    "w": "forefinger",
+    "n": 8
+   },
+   {
+    "w": "clipping",
+    "n": 8
+   },
+   {
+    "w": "trembling",
+    "n": 7
+   },
+   {
+    "w": "meanness",
+    "n": 7
+   },
+   {
+    "w": "knelt",
+    "n": 7
+   },
+   {
+    "w": "disapproval",
+    "n": 7
+   },
+   {
+    "w": "churn",
+    "n": 7
+   },
+   {
+    "w": "chamomile",
+    "n": 7
+   },
+   {
+    "w": "antelope",
+    "n": 7
+   },
+   {
+    "w": "yearning",
+    "n": 6
+   },
+   {
+    "w": "yanked",
+    "n": 6
+   },
+   {
+    "w": "trembled",
+    "n": 6
+   },
+   {
+    "w": "storeroom",
+    "n": 6
+   },
+   {
+    "w": "skates",
+    "n": 6
+   },
+   {
+    "w": "shawl",
+    "n": 6
+   },
+   {
+    "w": "raisins",
+    "n": 6
+   },
+   {
+    "w": "murmuring",
+    "n": 6
+   },
+   {
+    "w": "licked",
+    "n": 6
+   },
+   {
+    "w": "hitched",
+    "n": 6
+   }
+  ]
+ },
+ "arc": {
+  "points": [
+   -3.049,
+   -2.809,
+   -2.601,
+   -2.383,
+   -2.169,
+   -1.731,
+   -1.327,
+   -0.74,
+   -0.292,
+   0.087,
+   0.365,
+   0.674,
+   0.999,
+   1.315,
+   1.432,
+   1.549,
+   1.497,
+   1.436,
+   1.396,
+   1.439,
+   1.366,
+   1.061,
+   0.614,
+   0.395,
+   0.111,
+   0.014,
+   0.025,
+   -0.009,
+   -0.071,
+   -0.144,
+   0.022,
+   0.283,
+   0.22,
+   0.221,
+   0.144,
+   0.045,
+   -0.055,
+   -0.167,
+   -0.15,
+   -0.167,
+   -0.074,
+   0.284,
+   0.672,
+   0.953,
+   1.197,
+   1.412,
+   1.48,
+   1.492,
+   1.387,
+   1.171,
+   1.042,
+   0.857,
+   0.678,
+   0.382,
+   0.222,
+   0.317,
+   0.384,
+   0.56,
+   0.72,
+   0.608,
+   0.517,
+   0.52,
+   0.68,
+   0.721,
+   0.634,
+   0.639,
+   0.508,
+   0.448,
+   0.454,
+   0.395,
+   0.278,
+   0.105,
+   -0.053,
+   -0.194,
+   -0.443,
+   -0.547,
+   -0.711,
+   -0.841,
+   -0.794,
+   -0.714,
+   -0.641,
+   -0.573,
+   -0.482,
+   -0.322,
+   -0.228,
+   -0.188,
+   -0.105,
+   -0.238,
+   -0.403,
+   -0.574,
+   -0.749,
+   -0.908,
+   -1.154,
+   -1.32,
+   -1.343,
+   -1.396,
+   -1.419,
+   -1.427,
+   -1.402,
+   -1.315
+  ],
+  "chapter_marks": [],
+  "method": "VADER word sentiment on each page's word counts (no text), 100 equal slices, smoothed, z-scored"
+ },
+ "cast": {
+  "nodes": [
+   {
+    "id": "Sethe",
+    "mentions": 602,
+    "first_chapter": 1,
+    "by_chapter": [
+     58,
+     74,
+     98,
+     90,
+     63,
+     19,
+     62,
+     19,
+     56,
+     63
+    ]
+   },
+   {
+    "id": "Denver",
+    "mentions": 384,
+    "first_chapter": 1,
+    "by_chapter": [
+     34,
+     73,
+     60,
+     41,
+     51,
+     1,
+     26,
+     4,
+     37,
+     57
+    ]
+   },
+   {
+    "id": "Paul",
+    "mentions": 305,
+    "first_chapter": 1,
+    "by_chapter": [
+     46,
+     44,
+     29,
+     22,
+     35,
+     20,
+     19,
+     17,
+     47,
+     26
+    ]
+   },
+   {
+    "id": "Beloved",
+    "mentions": 244,
+    "first_chapter": 1,
+    "by_chapter": [
+     2,
+     14,
+     62,
+     30,
+     52,
+     0,
+     13,
+     12,
+     29,
+     30
+    ]
+   },
+   {
+    "id": "Suggs",
+    "mentions": 170,
+    "first_chapter": 1,
+    "by_chapter": [
+     20,
+     7,
+     8,
+     35,
+     12,
+     39,
+     27,
+     6,
+     6,
+     10
+    ]
+   },
+   {
+    "id": "Halle",
+    "mentions": 119,
+    "first_chapter": 1,
+    "by_chapter": [
+     27,
+     5,
+     11,
+     10,
+     4,
+     20,
+     2,
+     13,
+     26,
+     1
+    ]
+   },
+   {
+    "id": "Garner",
+    "mentions": 106,
+    "first_chapter": 1,
+    "by_chapter": [
+     25,
+     2,
+     3,
+     0,
+     4,
+     32,
+     6,
+     13,
+     20,
+     1
+    ]
+   },
+   {
+    "id": "Sixo",
+    "mentions": 84,
+    "first_chapter": 1,
+    "by_chapter": [
+     14,
+     2,
+     4,
+     1,
+     2,
+     3,
+     11,
+     12,
+     33,
+     2
+    ]
+   },
+   {
+    "id": "Stamp",
+    "mentions": 75,
+    "first_chapter": 4,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     4,
+     6,
+     19,
+     22,
+     3,
+     15,
+     6
+    ]
+   },
+   {
+    "id": "Amy",
+    "mentions": 47,
+    "first_chapter": 2,
+    "by_chapter": [
+     0,
+     10,
+     24,
+     10,
+     0,
+     0,
+     1,
+     1,
+     0,
+     1
+    ]
+   },
+   {
+    "id": "Ella",
+    "mentions": 47,
+    "first_chapter": 2,
+    "by_chapter": [
+     0,
+     1,
+     0,
+     5,
+     6,
+     1,
+     13,
+     0,
+     2,
+     19
+    ]
+   },
+   {
+    "id": "Jones",
+    "mentions": 34,
+    "first_chapter": 2,
+    "by_chapter": [
+     0,
+     1,
+     0,
+     8,
+     2,
+     0,
+     0,
+     2,
+     17,
+     4
+    ]
+   }
+  ],
+  "edges": [
+   {
+    "a": "Denver",
+    "b": "Sethe",
+    "w": 98
+   },
+   {
+    "a": "Paul",
+    "b": "Sethe",
+    "w": 96
+   },
+   {
+    "a": "Sethe",
+    "b": "Suggs",
+    "w": 80
+   },
+   {
+    "a": "Denver",
+    "b": "Paul",
+    "w": 64
+   },
+   {
+    "a": "Beloved",
+    "b": "Sethe",
+    "w": 56
+   },
+   {
+    "a": "Beloved",
+    "b": "Denver",
+    "w": 56
+   },
+   {
+    "a": "Denver",
+    "b": "Suggs",
+    "w": 50
+   },
+   {
+    "a": "Halle",
+    "b": "Sethe",
+    "w": 43
+   },
+   {
+    "a": "Paul",
+    "b": "Suggs",
+    "w": 42
+   },
+   {
+    "a": "Beloved",
+    "b": "Paul",
+    "w": 39
+   },
+   {
+    "a": "Halle",
+    "b": "Paul",
+    "w": 35
+   },
+   {
+    "a": "Sethe",
+    "b": "Stamp",
+    "w": 33
+   },
+   {
+    "a": "Beloved",
+    "b": "Suggs",
+    "w": 27
+   },
+   {
+    "a": "Halle",
+    "b": "Suggs",
+    "w": 27
+   },
+   {
+    "a": "Garner",
+    "b": "Paul",
+    "w": 27
+   },
+   {
+    "a": "Sethe",
+    "b": "Sixo",
+    "w": 27
+   },
+   {
+    "a": "Garner",
+    "b": "Halle",
+    "w": 26
+   },
+   {
+    "a": "Halle",
+    "b": "Sixo",
+    "w": 26
+   },
+   {
+    "a": "Garner",
+    "b": "Sethe",
+    "w": 25
+   },
+   {
+    "a": "Stamp",
+    "b": "Suggs",
+    "w": 24
+   },
+   {
+    "a": "Paul",
+    "b": "Stamp",
+    "w": 23
+   },
+   {
+    "a": "Paul",
+    "b": "Sixo",
+    "w": 21
+   },
+   {
+    "a": "Garner",
+    "b": "Sixo",
+    "w": 19
+   },
+   {
+    "a": "Garner",
+    "b": "Suggs",
+    "w": 17
+   },
+   {
+    "a": "Amy",
+    "b": "Sethe",
+    "w": 17
+   },
+   {
+    "a": "Ella",
+    "b": "Sethe",
+    "w": 17
+   },
+   {
+    "a": "Denver",
+    "b": "Halle",
+    "w": 15
+   },
+   {
+    "a": "Ella",
+    "b": "Stamp",
+    "w": 14
+   },
+   {
+    "a": "Denver",
+    "b": "Jones",
+    "w": 12
+   },
+   {
+    "a": "Ella",
+    "b": "Paul",
+    "w": 12
+   },
+   {
+    "a": "Ella",
+    "b": "Suggs",
+    "w": 12
+   },
+   {
+    "a": "Denver",
+    "b": "Stamp",
+    "w": 12
+   },
+   {
+    "a": "Sixo",
+    "b": "Suggs",
+    "w": 10
+   },
+   {
+    "a": "Denver",
+    "b": "Ella",
+    "w": 10
+   },
+   {
+    "a": "Denver",
+    "b": "Garner",
+    "w": 9
+   },
+   {
+    "a": "Beloved",
+    "b": "Halle",
+    "w": 9
+   },
+   {
+    "a": "Amy",
+    "b": "Denver",
+    "w": 8
+   },
+   {
+    "a": "Jones",
+    "b": "Sethe",
+    "w": 8
+   },
+   {
+    "a": "Denver",
+    "b": "Sixo",
+    "w": 7
+   },
+   {
+    "a": "Jones",
+    "b": "Suggs",
+    "w": 6
+   },
+   {
+    "a": "Amy",
+    "b": "Suggs",
+    "w": 5
+   },
+   {
+    "a": "Beloved",
+    "b": "Jones",
+    "w": 5
+   },
+   {
+    "a": "Halle",
+    "b": "Stamp",
+    "w": 5
+   },
+   {
+    "a": "Beloved",
+    "b": "Stamp",
+    "w": 5
+   },
+   {
+    "a": "Amy",
+    "b": "Paul",
+    "w": 4
+   },
+   {
+    "a": "Amy",
+    "b": "Beloved",
+    "w": 4
+   },
+   {
+    "a": "Beloved",
+    "b": "Ella",
+    "w": 4
+   },
+   {
+    "a": "Jones",
+    "b": "Paul",
+    "w": 3
+   },
+   {
+    "a": "Ella",
+    "b": "Halle",
+    "w": 3
+   }
+  ],
+  "slices": 10,
+  "method": "The most-named proper nouns in HathiTrust's per-page word counts (can include places). Two are linked when named on the same page 3+ times. Columns are tenths of the book."
+ }
+}

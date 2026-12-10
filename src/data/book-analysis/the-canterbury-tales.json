@@ -1,0 +1,691 @@
+{
+ "slug": "the-canterbury-tales",
+ "source": {
+  "name": "HathiTrust",
+  "id": "mdp.39015047538635",
+  "title": "The Canterbury tales /",
+  "url": "https://babel.hathitrust.org/cgi/pt?id=mdp.39015047538635",
+  "edition": "1952"
+ },
+ "method": "word-counts",
+ "auto": true,
+ "role": "page",
+ "label": null,
+ "words": 154622,
+ "sentences": 7582,
+ "pages": 524,
+ "hours_silent": 10.3,
+ "hours_aloud": 17.2,
+ "difficulty": {
+  "fk_grade": 7.5,
+  "words_per_sentence": 20.4,
+  "median_sentence": null,
+  "long_sentence_share": null,
+  "syllables_per_word": 1.29
+ },
+ "dialogue_share": null,
+ "generated": "2026-12-10",
+ "vocabulary": {
+  "unique_words": 12009,
+  "ttr_1000": 0.442,
+  "rare_share": 0.0414,
+  "distinctive": [
+   {
+    "w": "churl",
+    "n": 14
+   },
+   {
+    "w": "benignity",
+    "n": 8
+   },
+   {
+    "w": "piteous",
+    "n": 19
+   },
+   {
+    "w": "nobleness",
+    "n": 9
+   },
+   {
+    "w": "summoner",
+    "n": 51
+   },
+   {
+    "w": "minstrelsy",
+    "n": 16
+   },
+   {
+    "w": "lechery",
+    "n": 11
+   },
+   {
+    "w": "vouchsafe",
+    "n": 8
+   },
+   {
+    "w": "bidden",
+    "n": 8
+   },
+   {
+    "w": "smote",
+    "n": 15
+   },
+   {
+    "w": "lecherous",
+    "n": 13
+   },
+   {
+    "w": "friar",
+    "n": 63
+   },
+   {
+    "w": "bade",
+    "n": 24
+   },
+   {
+    "w": "constancy",
+    "n": 11
+   },
+   {
+    "w": "sufficed",
+    "n": 9
+   },
+   {
+    "w": "chanced",
+    "n": 9
+   },
+   {
+    "w": "thereupon",
+    "n": 11
+   },
+   {
+    "w": "proffered",
+    "n": 8
+   },
+   {
+    "w": "befell",
+    "n": 10
+   },
+   {
+    "w": "chaste",
+    "n": 18
+   },
+   {
+    "w": "friars",
+    "n": 24
+   },
+   {
+    "w": "accursed",
+    "n": 12
+   },
+   {
+    "w": "smock",
+    "n": 10
+   },
+   {
+    "w": "wench",
+    "n": 11
+   }
+  ],
+  "words_to_know": [
+   {
+    "w": "friar",
+    "n": 63
+   },
+   {
+    "w": "summoner",
+    "n": 51
+   },
+   {
+    "w": "squire",
+    "n": 26
+   },
+   {
+    "w": "friars",
+    "n": 24
+   },
+   {
+    "w": "fiend",
+    "n": 23
+   },
+   {
+    "w": "blissful",
+    "n": 23
+   },
+   {
+    "w": "reverence",
+    "n": 21
+   },
+   {
+    "w": "virtuous",
+    "n": 18
+   },
+   {
+    "w": "chaste",
+    "n": 18
+   },
+   {
+    "w": "steed",
+    "n": 15
+   },
+   {
+    "w": "smote",
+    "n": 15
+   },
+   {
+    "w": "shone",
+    "n": 15
+   },
+   {
+    "w": "proverb",
+    "n": 15
+   },
+   {
+    "w": "chastity",
+    "n": 15
+   },
+   {
+    "w": "countenance",
+    "n": 14
+   },
+   {
+    "w": "throng",
+    "n": 13
+   },
+   {
+    "w": "renown",
+    "n": 13
+   },
+   {
+    "w": "lecherous",
+    "n": 13
+   },
+   {
+    "w": "wedded",
+    "n": 12
+   },
+   {
+    "w": "merrily",
+    "n": 12
+   },
+   {
+    "w": "crept",
+    "n": 12
+   },
+   {
+    "w": "accursed",
+    "n": 12
+   },
+   {
+    "w": "wickedness",
+    "n": 11
+   },
+   {
+    "w": "wench",
+    "n": 11
+   },
+   {
+    "w": "treachery",
+    "n": 11
+   },
+   {
+    "w": "thereupon",
+    "n": 11
+   },
+   {
+    "w": "pleases",
+    "n": 11
+   },
+   {
+    "w": "gluttony",
+    "n": 11
+   },
+   {
+    "w": "constancy",
+    "n": 11
+   },
+   {
+    "w": "wretch",
+    "n": 10
+   }
+  ]
+ },
+ "arc": {
+  "points": [
+   3.214,
+   2.997,
+   2.756,
+   2.518,
+   2.23,
+   1.828,
+   1.314,
+   0.827,
+   0.374,
+   -0.043,
+   -0.373,
+   -0.595,
+   -0.702,
+   -0.637,
+   -0.561,
+   -0.37,
+   -0.243,
+   -0.136,
+   -0.017,
+   0.131,
+   0.223,
+   0.226,
+   0.109,
+   -0.046,
+   -0.235,
+   -0.32,
+   -0.357,
+   -0.34,
+   -0.335,
+   -0.286,
+   -0.244,
+   -0.157,
+   0.036,
+   0.163,
+   0.184,
+   0.157,
+   0.006,
+   -0.147,
+   -0.37,
+   -0.536,
+   -0.693,
+   -0.962,
+   -1.133,
+   -1.234,
+   -1.309,
+   -1.319,
+   -1.362,
+   -1.349,
+   -1.412,
+   -1.438,
+   -1.352,
+   -1.237,
+   -1.128,
+   -1.054,
+   -0.962,
+   -0.885,
+   -0.835,
+   -0.661,
+   -0.487,
+   -0.403,
+   -0.39,
+   -0.335,
+   -0.203,
+   -0.074,
+   0.169,
+   0.449,
+   0.632,
+   0.746,
+   0.912,
+   1.127,
+   1.269,
+   1.36,
+   1.43,
+   1.397,
+   1.338,
+   1.296,
+   1.219,
+   1.132,
+   1.027,
+   0.954,
+   0.876,
+   0.73,
+   0.568,
+   0.375,
+   0.186,
+   0.092,
+   -0.008,
+   -0.178,
+   -0.398,
+   -0.642,
+   -0.752,
+   -0.785,
+   -0.793,
+   -0.815,
+   -0.846,
+   -0.89,
+   -0.899,
+   -0.854,
+   -0.744,
+   -0.704
+  ],
+  "chapter_marks": [],
+  "method": "VADER word sentiment on each page's word counts (no text), 100 equal slices, smoothed, z-scored"
+ },
+ "cast": {
+  "nodes": [
+   {
+    "id": "Chaucer",
+    "mentions": 139,
+    "first_chapter": 1,
+    "by_chapter": [
+     79,
+     0,
+     4,
+     7,
+     0,
+     0,
+     0,
+     3,
+     0,
+     46
+    ]
+   },
+   {
+    "id": "John",
+    "mentions": 86,
+    "first_chapter": 1,
+    "by_chapter": [
+     7,
+     0,
+     38,
+     25,
+     3,
+     3,
+     4,
+     0,
+     1,
+     5
+    ]
+   },
+   {
+    "id": "Palamon",
+    "mentions": 65,
+    "first_chapter": 1,
+    "by_chapter": [
+     8,
+     53,
+     4,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "id": "Constance",
+    "mentions": 58,
+    "first_chapter": 3,
+    "by_chapter": [
+     0,
+     0,
+     17,
+     40,
+     0,
+     0,
+     0,
+     0,
+     0,
+     1
+    ]
+   },
+   {
+    "id": "Emily",
+    "mentions": 47,
+    "first_chapter": 1,
+    "by_chapter": [
+     7,
+     38,
+     2,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "id": "Prologue",
+    "mentions": 44,
+    "first_chapter": 1,
+    "by_chapter": [
+     25,
+     0,
+     3,
+     1,
+     1,
+     3,
+     4,
+     1,
+     3,
+     3
+    ]
+   },
+   {
+    "id": "Theseus",
+    "mentions": 44,
+    "first_chapter": 1,
+    "by_chapter": [
+     5,
+     39,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "id": "Venus",
+    "mentions": 41,
+    "first_chapter": 1,
+    "by_chapter": [
+     2,
+     17,
+     0,
+     1,
+     2,
+     10,
+     0,
+     5,
+     2,
+     2
+    ]
+   },
+   {
+    "id": "Arcite",
+    "mentions": 40,
+    "first_chapter": 1,
+    "by_chapter": [
+     3,
+     37,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "id": "Arcita",
+    "mentions": 36,
+    "first_chapter": 1,
+    "by_chapter": [
+     5,
+     30,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     1
+    ]
+   },
+   {
+    "id": "Mars",
+    "mentions": 35,
+    "first_chapter": 1,
+    "by_chapter": [
+     1,
+     24,
+     2,
+     0,
+     0,
+     4,
+     0,
+     1,
+     0,
+     3
+    ]
+   },
+   {
+    "id": "Nicholas",
+    "mentions": 35,
+    "first_chapter": 3,
+    "by_chapter": [
+     0,
+     0,
+     34,
+     1,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   }
+  ],
+  "edges": [
+   {
+    "a": "Emily",
+    "b": "Palamon",
+    "w": 19
+   },
+   {
+    "a": "Arcite",
+    "b": "Palamon",
+    "w": 19
+   },
+   {
+    "a": "Palamon",
+    "b": "Theseus",
+    "w": 18
+   },
+   {
+    "a": "Emily",
+    "b": "Theseus",
+    "w": 16
+   },
+   {
+    "a": "Arcita",
+    "b": "Palamon",
+    "w": 15
+   },
+   {
+    "a": "Arcite",
+    "b": "Emily",
+    "w": 13
+   },
+   {
+    "a": "Arcite",
+    "b": "Theseus",
+    "w": 13
+   },
+   {
+    "a": "Arcita",
+    "b": "Emily",
+    "w": 12
+   },
+   {
+    "a": "Arcita",
+    "b": "Arcite",
+    "w": 12
+   },
+   {
+    "a": "Emily",
+    "b": "Mars",
+    "w": 9
+   },
+   {
+    "a": "Arcita",
+    "b": "Theseus",
+    "w": 9
+   },
+   {
+    "a": "Mars",
+    "b": "Venus",
+    "w": 9
+   },
+   {
+    "a": "Chaucer",
+    "b": "Prologue",
+    "w": 8
+   },
+   {
+    "a": "Chaucer",
+    "b": "John",
+    "w": 8
+   },
+   {
+    "a": "Palamon",
+    "b": "Venus",
+    "w": 8
+   },
+   {
+    "a": "Arcita",
+    "b": "Venus",
+    "w": 7
+   },
+   {
+    "a": "Mars",
+    "b": "Theseus",
+    "w": 6
+   },
+   {
+    "a": "Arcita",
+    "b": "Mars",
+    "w": 6
+   },
+   {
+    "a": "Mars",
+    "b": "Palamon",
+    "w": 5
+   },
+   {
+    "a": "Arcite",
+    "b": "Venus",
+    "w": 4
+   },
+   {
+    "a": "Theseus",
+    "b": "Venus",
+    "w": 4
+   },
+   {
+    "a": "Emily",
+    "b": "Venus",
+    "w": 4
+   },
+   {
+    "a": "Arcite",
+    "b": "Mars",
+    "w": 3
+   },
+   {
+    "a": "Constance",
+    "b": "Mars",
+    "w": 3
+   }
+  ],
+  "slices": 10,
+  "method": "The most-named proper nouns in HathiTrust's per-page word counts (can include places). Two are linked when named on the same page 3+ times. Columns are tenths of the book."
+ }
+}

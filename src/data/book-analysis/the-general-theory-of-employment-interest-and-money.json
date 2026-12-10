@@ -1,0 +1,647 @@
+{
+ "slug": "the-general-theory-of-employment-interest-and-money",
+ "source": {
+  "name": "HathiTrust",
+  "id": "dul1.ark:/13960/t0wq5534b",
+  "title": "The general theory of employment, interest and money.",
+  "url": "https://babel.hathitrust.org/cgi/pt?id=dul1.ark:/13960/t0wq5534b",
+  "edition": "1936"
+ },
+ "method": "word-counts",
+ "auto": true,
+ "role": "page",
+ "label": null,
+ "words": 124537,
+ "sentences": 3863,
+ "pages": 411,
+ "hours_silent": 8.3,
+ "hours_aloud": 13.8,
+ "difficulty": {
+  "fk_grade": 16.0,
+  "words_per_sentence": 32.2,
+  "median_sentence": null,
+  "long_sentence_share": null,
+  "syllables_per_word": 1.61
+ },
+ "dialogue_share": null,
+ "generated": "2026-12-10",
+ "vocabulary": {
+  "unique_words": 7186,
+  "ttr_1000": 0.369,
+  "rare_share": 0.0198,
+  "distinctive": [
+   {
+    "w": "mercantilists",
+    "n": 20
+   },
+   {
+    "w": "mercantilist",
+    "n": 27
+   },
+   {
+    "w": "contd",
+    "n": 22
+   },
+   {
+    "w": "elasticities",
+    "n": 10
+   },
+   {
+    "w": "disinvestment",
+    "n": 21
+   },
+   {
+    "w": "propensity",
+    "n": 193
+   },
+   {
+    "w": "propensities",
+    "n": 12
+   },
+   {
+    "w": "rentier",
+    "n": 10
+   },
+   {
+    "w": "passu",
+    "n": 12
+   },
+   {
+    "w": "inducement",
+    "n": 30
+   },
+   {
+    "w": "elapse",
+    "n": 9
+   },
+   {
+    "w": "marginal",
+    "n": 398
+   },
+   {
+    "w": "increment",
+    "n": 59
+   },
+   {
+    "w": "liquidity",
+    "n": 168
+   },
+   {
+    "w": "elasticity",
+    "n": 69
+   },
+   {
+    "w": "usury",
+    "n": 17
+   },
+   {
+    "w": "frictional",
+    "n": 11
+   },
+   {
+    "w": "multiplier",
+    "n": 65
+   },
+   {
+    "w": "determinate",
+    "n": 8
+   },
+   {
+    "w": "wastage",
+    "n": 15
+   },
+   {
+    "w": "maturities",
+    "n": 8
+   },
+   {
+    "w": "laissez",
+    "n": 19
+   },
+   {
+    "w": "postulates",
+    "n": 10
+   },
+   {
+    "w": "postulate",
+    "n": 11
+   }
+  ],
+  "words_to_know": [
+   {
+    "w": "propensity",
+    "n": 193
+   },
+   {
+    "w": "elasticity",
+    "n": 69
+   },
+   {
+    "w": "multiplier",
+    "n": 65
+   },
+   {
+    "w": "increment",
+    "n": 59
+   },
+   {
+    "w": "inducement",
+    "n": 30
+   },
+   {
+    "w": "hoarding",
+    "n": 23
+   },
+   {
+    "w": "disinvestment",
+    "n": 21
+   },
+   {
+    "w": "laissez",
+    "n": 19
+   },
+   {
+    "w": "faire",
+    "n": 19
+   },
+   {
+    "w": "windfall",
+    "n": 18
+   },
+   {
+    "w": "foreseen",
+    "n": 18
+   },
+   {
+    "w": "usury",
+    "n": 17
+   },
+   {
+    "w": "practicable",
+    "n": 16
+   },
+   {
+    "w": "wastage",
+    "n": 15
+   },
+   {
+    "w": "supposing",
+    "n": 15
+   },
+   {
+    "w": "remuneration",
+    "n": 14
+   },
+   {
+    "w": "efficiencies",
+    "n": 14
+   },
+   {
+    "w": "unforeseen",
+    "n": 13
+   },
+   {
+    "w": "fluctuation",
+    "n": 13
+   },
+   {
+    "w": "annum",
+    "n": 13
+   },
+   {
+    "w": "precautionary",
+    "n": 12
+   },
+   {
+    "w": "passu",
+    "n": 12
+   },
+   {
+    "w": "borrower",
+    "n": 12
+   },
+   {
+    "w": "postulate",
+    "n": 11
+   },
+   {
+    "w": "frictional",
+    "n": 11
+   },
+   {
+    "w": "redistribution",
+    "n": 10
+   },
+   {
+    "w": "presumption",
+    "n": 10
+   },
+   {
+    "w": "postulates",
+    "n": 10
+   },
+   {
+    "w": "obsolescence",
+    "n": 10
+   },
+   {
+    "w": "infer",
+    "n": 10
+   }
+  ]
+ },
+ "arc": {
+  "points": [
+   -2.008,
+   -1.919,
+   -1.822,
+   -1.698,
+   -1.579,
+   -1.34,
+   -1.161,
+   -1.015,
+   -0.906,
+   -0.809,
+   -0.71,
+   -0.621,
+   -0.605,
+   -0.588,
+   -0.615,
+   -0.561,
+   -0.479,
+   -0.442,
+   -0.397,
+   -0.338,
+   -0.325,
+   -0.245,
+   -0.238,
+   -0.189,
+   -0.183,
+   -0.194,
+   -0.105,
+   -0.031,
+   -0.004,
+   0.06,
+   0.072,
+   0.18,
+   0.269,
+   0.37,
+   0.473,
+   0.553,
+   0.629,
+   0.769,
+   0.922,
+   1.088,
+   1.211,
+   1.358,
+   1.452,
+   1.491,
+   1.509,
+   1.54,
+   1.522,
+   1.515,
+   1.547,
+   1.582,
+   1.572,
+   1.6,
+   1.726,
+   1.86,
+   1.981,
+   2.043,
+   2.013,
+   1.895,
+   1.73,
+   1.523,
+   1.25,
+   0.825,
+   0.357,
+   -0.114,
+   -0.479,
+   -0.769,
+   -1.002,
+   -1.157,
+   -1.215,
+   -1.188,
+   -1.029,
+   -0.872,
+   -0.723,
+   -0.643,
+   -0.576,
+   -0.479,
+   -0.435,
+   -0.423,
+   -0.449,
+   -0.5,
+   -0.477,
+   -0.478,
+   -0.409,
+   -0.368,
+   -0.424,
+   -0.457,
+   -0.519,
+   -0.556,
+   -0.588,
+   -0.644,
+   -0.598,
+   -0.614,
+   -0.57,
+   -0.433,
+   -0.308,
+   -0.155,
+   -0.065,
+   0.032,
+   0.144,
+   0.179
+  ],
+  "chapter_marks": [],
+  "method": "VADER word sentiment on each page's word counts (no text), 100 equal slices, smoothed, z-scored"
+ },
+ "cast": {
+  "nodes": [
+   {
+    "id": "Pigou",
+    "mentions": 75,
+    "first_chapter": 1,
+    "by_chapter": [
+     14,
+     5,
+     0,
+     1,
+     8,
+     1,
+     24,
+     0,
+     0,
+     22
+    ]
+   },
+   {
+    "id": "Marshall",
+    "mentions": 42,
+    "first_chapter": 1,
+    "by_chapter": [
+     11,
+     3,
+     0,
+     4,
+     9,
+     1,
+     1,
+     0,
+     1,
+     12
+    ]
+   },
+   {
+    "id": "Hobson",
+    "mentions": 34,
+    "first_chapter": 1,
+    "by_chapter": [
+     2,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     32
+    ]
+   },
+   {
+    "id": "United",
+    "mentions": 32,
+    "first_chapter": 1,
+    "by_chapter": [
+     1,
+     0,
+     5,
+     4,
+     2,
+     2,
+     2,
+     4,
+     2,
+     10
+    ]
+   },
+   {
+    "id": "Ricardo",
+    "mentions": 30,
+    "first_chapter": 1,
+    "by_chapter": [
+     8,
+     0,
+     0,
+     0,
+     9,
+     0,
+     0,
+     0,
+     1,
+     12
+    ]
+   },
+   {
+    "id": "Gesell",
+    "mentions": 28,
+    "first_chapter": 1,
+    "by_chapter": [
+     1,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     14,
+     13
+    ]
+   },
+   {
+    "id": "Britain",
+    "mentions": 26,
+    "first_chapter": 3,
+    "by_chapter": [
+     0,
+     0,
+     4,
+     0,
+     0,
+     3,
+     4,
+     1,
+     5,
+     9
+    ]
+   },
+   {
+    "id": "Malthus",
+    "mentions": 20,
+    "first_chapter": 1,
+    "by_chapter": [
+     4,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     16
+    ]
+   },
+   {
+    "id": "Robertson",
+    "mentions": 15,
+    "first_chapter": 3,
+    "by_chapter": [
+     0,
+     0,
+     5,
+     1,
+     2,
+     0,
+     0,
+     0,
+     1,
+     6
+    ]
+   },
+   {
+    "id": "Heckscher",
+    "mentions": 15,
+    "first_chapter": 9,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     14,
+     1
+    ]
+   }
+  ],
+  "edges": [
+   {
+    "a": "Marshall",
+    "b": "Pigou",
+    "w": 14
+   },
+   {
+    "a": "Pigou",
+    "b": "Ricardo",
+    "w": 9
+   },
+   {
+    "a": "Marshall",
+    "b": "Ricardo",
+    "w": 9
+   },
+   {
+    "a": "Hobson",
+    "b": "Pigou",
+    "w": 9
+   },
+   {
+    "a": "Britain",
+    "b": "United",
+    "w": 9
+   },
+   {
+    "a": "Malthus",
+    "b": "Ricardo",
+    "w": 7
+   },
+   {
+    "a": "Hobson",
+    "b": "Marshall",
+    "w": 7
+   },
+   {
+    "a": "Hobson",
+    "b": "Malthus",
+    "w": 7
+   },
+   {
+    "a": "Hobson",
+    "b": "Ricardo",
+    "w": 6
+   },
+   {
+    "a": "Gesell",
+    "b": "Marshall",
+    "w": 5
+   },
+   {
+    "a": "Malthus",
+    "b": "Marshall",
+    "w": 5
+   },
+   {
+    "a": "Britain",
+    "b": "Pigou",
+    "w": 5
+   },
+   {
+    "a": "Hobson",
+    "b": "Robertson",
+    "w": 5
+   },
+   {
+    "a": "Gesell",
+    "b": "Hobson",
+    "w": 5
+   },
+   {
+    "a": "Pigou",
+    "b": "United",
+    "w": 5
+   },
+   {
+    "a": "Gesell",
+    "b": "Pigou",
+    "w": 4
+   },
+   {
+    "a": "Malthus",
+    "b": "Pigou",
+    "w": 4
+   },
+   {
+    "a": "Gesell",
+    "b": "Ricardo",
+    "w": 4
+   },
+   {
+    "a": "Gesell",
+    "b": "Malthus",
+    "w": 4
+   },
+   {
+    "a": "Hobson",
+    "b": "United",
+    "w": 4
+   },
+   {
+    "a": "Gesell",
+    "b": "United",
+    "w": 3
+   },
+   {
+    "a": "Marshall",
+    "b": "Robertson",
+    "w": 3
+   }
+  ],
+  "slices": 10,
+  "method": "The most-named proper nouns in HathiTrust's per-page word counts (can include places). Two are linked when named on the same page 3+ times. Columns are tenths of the book."
+ }
+}

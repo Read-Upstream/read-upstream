@@ -1,0 +1,881 @@
+{
+ "slug": "wayward-lives-beautiful-experiments",
+ "source": {
+  "name": "HathiTrust",
+  "id": "ucbk.ark:/28722/h27d2qp4s",
+  "title": "Wayward lives, beautiful experiments : intimate histories of social upheaval /",
+  "url": "https://babel.hathitrust.org/cgi/pt?id=ucbk.ark:/28722/h27d2qp4s",
+  "edition": "2019"
+ },
+ "method": "word-counts",
+ "auto": true,
+ "role": "page",
+ "label": null,
+ "words": 129057,
+ "sentences": 6656,
+ "pages": 466,
+ "hours_silent": 8.6,
+ "hours_aloud": 14.3,
+ "difficulty": {
+  "fk_grade": 9.8,
+  "words_per_sentence": 19.4,
+  "median_sentence": null,
+  "long_sentence_share": null,
+  "syllables_per_word": 1.51
+ },
+ "dialogue_share": null,
+ "generated": "2026-12-10",
+ "vocabulary": {
+  "unique_words": 12232,
+  "ttr_1000": 0.465,
+  "rare_share": 0.0404,
+  "distinctive": [
+   {
+    "w": "repr",
+    "n": 33
+   },
+   {
+    "w": "cabarets",
+    "n": 22
+   },
+   {
+    "w": "servility",
+    "n": 8
+   },
+   {
+    "w": "sociality",
+    "n": 14
+   },
+   {
+    "w": "vagrancy",
+    "n": 25
+   },
+   {
+    "w": "domestics",
+    "n": 19
+   },
+   {
+    "w": "tenement",
+    "n": 80
+   },
+   {
+    "w": "tenements",
+    "n": 28
+   },
+   {
+    "w": "riotous",
+    "n": 21
+   },
+   {
+    "w": "wayward",
+    "n": 65
+   },
+   {
+    "w": "undergarments",
+    "n": 15
+   },
+   {
+    "w": "deviance",
+    "n": 9
+   },
+   {
+    "w": "servitude",
+    "n": 33
+   },
+   {
+    "w": "tumult",
+    "n": 15
+   },
+   {
+    "w": "disorderly",
+    "n": 37
+   },
+   {
+    "w": "slum",
+    "n": 44
+   },
+   {
+    "w": "immorality",
+    "n": 17
+   },
+   {
+    "w": "cabaret",
+    "n": 40
+   },
+   {
+    "w": "blackness",
+    "n": 27
+   },
+   {
+    "w": "errant",
+    "n": 17
+   },
+   {
+    "w": "criminality",
+    "n": 20
+   },
+   {
+    "w": "promiscuous",
+    "n": 17
+   },
+   {
+    "w": "reformers",
+    "n": 26
+   },
+   {
+    "w": "housework",
+    "n": 22
+   }
+  ],
+  "words_to_know": [
+   {
+    "w": "tenement",
+    "n": 80
+   },
+   {
+    "w": "wayward",
+    "n": 65
+   },
+   {
+    "w": "cabaret",
+    "n": 40
+   },
+   {
+    "w": "disorderly",
+    "n": 37
+   },
+   {
+    "w": "servitude",
+    "n": 33
+   },
+   {
+    "w": "tenements",
+    "n": 28
+   },
+   {
+    "w": "blackness",
+    "n": 27
+   },
+   {
+    "w": "reformers",
+    "n": 26
+   },
+   {
+    "w": "vagrancy",
+    "n": 25
+   },
+   {
+    "w": "upheaval",
+    "n": 22
+   },
+   {
+    "w": "housework",
+    "n": 22
+   },
+   {
+    "w": "cabarets",
+    "n": 22
+   },
+   {
+    "w": "riotous",
+    "n": 21
+   },
+   {
+    "w": "criminality",
+    "n": 20
+   },
+   {
+    "w": "domestics",
+    "n": 19
+   },
+   {
+    "w": "sociologist",
+    "n": 17
+   },
+   {
+    "w": "promiscuous",
+    "n": 17
+   },
+   {
+    "w": "immorality",
+    "n": 17
+   },
+   {
+    "w": "errant",
+    "n": 17
+   },
+   {
+    "w": "undergarments",
+    "n": 15
+   },
+   {
+    "w": "tumult",
+    "n": 15
+   },
+   {
+    "w": "sociological",
+    "n": 14
+   },
+   {
+    "w": "sociality",
+    "n": 14
+   },
+   {
+    "w": "discern",
+    "n": 13
+   },
+   {
+    "w": "brothel",
+    "n": 13
+   },
+   {
+    "w": "xviii",
+    "n": 12
+   },
+   {
+    "w": "uplift",
+    "n": 12
+   },
+   {
+    "w": "lynched",
+    "n": 12
+   },
+   {
+    "w": "respectability",
+    "n": 11
+   },
+   {
+    "w": "lynching",
+    "n": 11
+   }
+  ]
+ },
+ "arc": {
+  "points": [
+   1.715,
+   1.433,
+   1.154,
+   0.879,
+   0.667,
+   0.309,
+   0.03,
+   -0.25,
+   -0.397,
+   -0.516,
+   -0.527,
+   -0.413,
+   -0.234,
+   -0.061,
+   0.049,
+   0.088,
+   0.128,
+   0.109,
+   0.089,
+   0.064,
+   -0.047,
+   -0.176,
+   -0.274,
+   -0.345,
+   -0.308,
+   -0.261,
+   -0.218,
+   -0.15,
+   -0.051,
+   0.062,
+   0.18,
+   0.209,
+   0.18,
+   0.063,
+   -0.029,
+   -0.113,
+   -0.229,
+   -0.364,
+   -0.523,
+   -0.616,
+   -0.569,
+   -0.417,
+   -0.254,
+   -0.124,
+   0.035,
+   0.214,
+   0.339,
+   0.544,
+   0.633,
+   0.574,
+   0.466,
+   0.364,
+   0.279,
+   0.166,
+   -0.001,
+   -0.136,
+   -0.357,
+   -0.469,
+   -0.458,
+   -0.368,
+   -0.243,
+   -0.118,
+   0.009,
+   0.221,
+   0.55,
+   1.006,
+   1.442,
+   1.79,
+   2.023,
+   2.207,
+   2.416,
+   2.557,
+   2.627,
+   2.467,
+   2.104,
+   1.639,
+   1.187,
+   0.74,
+   0.32,
+   -0.162,
+   -0.573,
+   -0.951,
+   -1.177,
+   -1.297,
+   -1.398,
+   -1.492,
+   -1.529,
+   -1.539,
+   -1.554,
+   -1.564,
+   -1.575,
+   -1.62,
+   -1.637,
+   -1.534,
+   -1.383,
+   -1.254,
+   -1.234,
+   -1.166,
+   -1.088,
+   -0.988
+  ],
+  "chapter_marks": [],
+  "method": "VADER word sentiment on each page's word counts (no text), 100 equal slices, smoothed, z-scored"
+ },
+ "cast": {
+  "nodes": [
+   {
+    "id": "York",
+    "mentions": 470,
+    "first_chapter": 1,
+    "by_chapter": [
+     12,
+     17,
+     4,
+     12,
+     12,
+     13,
+     8,
+     30,
+     182,
+     180
+    ]
+   },
+   {
+    "id": "Negro",
+    "mentions": 269,
+    "first_chapter": 1,
+    "by_chapter": [
+     17,
+     10,
+     40,
+     17,
+     33,
+     8,
+     7,
+     17,
+     87,
+     33
+    ]
+   },
+   {
+    "id": "University",
+    "mentions": 250,
+    "first_chapter": 1,
+    "by_chapter": [
+     1,
+     0,
+     3,
+     0,
+     0,
+     0,
+     0,
+     27,
+     141,
+     78
+    ]
+   },
+   {
+    "id": "Mabel",
+    "mentions": 183,
+    "first_chapter": 1,
+    "by_chapter": [
+     4,
+     0,
+     0,
+     0,
+     0,
+     0,
+     40,
+     105,
+     0,
+     34
+    ]
+   },
+   {
+    "id": "Bois",
+    "mentions": 182,
+    "first_chapter": 1,
+    "by_chapter": [
+     4,
+     1,
+     24,
+     0,
+     6,
+     4,
+     1,
+     4,
+     106,
+     32
+    ]
+   },
+   {
+    "id": "Harlem",
+    "mentions": 169,
+    "first_chapter": 1,
+    "by_chapter": [
+     8,
+     5,
+     0,
+     0,
+     22,
+     20,
+     31,
+     20,
+     24,
+     39
+    ]
+   },
+   {
+    "id": "Mattie",
+    "mentions": 150,
+    "first_chapter": 1,
+    "by_chapter": [
+     2,
+     124,
+     0,
+     0,
+     0,
+     0,
+     2,
+     0,
+     9,
+     13
+    ]
+   },
+   {
+    "id": "Helen",
+    "mentions": 126,
+    "first_chapter": 1,
+    "by_chapter": [
+     1,
+     0,
+     4,
+     92,
+     1,
+     1,
+     0,
+     2,
+     12,
+     13
+    ]
+   },
+   {
+    "id": "Philadelphia",
+    "mentions": 118,
+    "first_chapter": 1,
+    "by_chapter": [
+     7,
+     3,
+     14,
+     10,
+     1,
+     0,
+     0,
+     10,
+     44,
+     29
+    ]
+   },
+   {
+    "id": "Mamie",
+    "mentions": 116,
+    "first_chapter": 1,
+    "by_chapter": [
+     3,
+     0,
+     0,
+     99,
+     0,
+     0,
+     1,
+     2,
+     0,
+     11
+    ]
+   },
+   {
+    "id": "Bedford",
+    "mentions": 107,
+    "first_chapter": 1,
+    "by_chapter": [
+     3,
+     2,
+     0,
+     0,
+     0,
+     8,
+     12,
+     1,
+     19,
+     62
+    ]
+   },
+   {
+    "id": "James",
+    "mentions": 83,
+    "first_chapter": 1,
+    "by_chapter": [
+     2,
+     3,
+     0,
+     47,
+     0,
+     0,
+     0,
+     2,
+     6,
+     23
+    ]
+   }
+  ],
+  "edges": [
+   {
+    "a": "Negro",
+    "b": "York",
+    "w": 69
+   },
+   {
+    "a": "University",
+    "b": "York",
+    "w": 61
+   },
+   {
+    "a": "Bois",
+    "b": "Negro",
+    "w": 47
+   },
+   {
+    "a": "Philadelphia",
+    "b": "York",
+    "w": 46
+   },
+   {
+    "a": "Bois",
+    "b": "York",
+    "w": 40
+   },
+   {
+    "a": "Harlem",
+    "b": "York",
+    "w": 39
+   },
+   {
+    "a": "Negro",
+    "b": "Philadelphia",
+    "w": 37
+   },
+   {
+    "a": "Negro",
+    "b": "University",
+    "w": 37
+   },
+   {
+    "a": "Bedford",
+    "b": "York",
+    "w": 33
+   },
+   {
+    "a": "Harlem",
+    "b": "Negro",
+    "w": 32
+   },
+   {
+    "a": "Mattie",
+    "b": "York",
+    "w": 29
+   },
+   {
+    "a": "Harlem",
+    "b": "Mabel",
+    "w": 29
+   },
+   {
+    "a": "Bois",
+    "b": "University",
+    "w": 29
+   },
+   {
+    "a": "Philadelphia",
+    "b": "University",
+    "w": 26
+   },
+   {
+    "a": "Bois",
+    "b": "Philadelphia",
+    "w": 25
+   },
+   {
+    "a": "James",
+    "b": "York",
+    "w": 23
+   },
+   {
+    "a": "Bedford",
+    "b": "Negro",
+    "w": 22
+   },
+   {
+    "a": "Harlem",
+    "b": "University",
+    "w": 21
+   },
+   {
+    "a": "Bedford",
+    "b": "University",
+    "w": 19
+   },
+   {
+    "a": "Mattie",
+    "b": "Negro",
+    "w": 18
+   },
+   {
+    "a": "James",
+    "b": "Mamie",
+    "w": 18
+   },
+   {
+    "a": "Mabel",
+    "b": "Negro",
+    "w": 18
+   },
+   {
+    "a": "Mabel",
+    "b": "York",
+    "w": 17
+   },
+   {
+    "a": "Helen",
+    "b": "Mamie",
+    "w": 17
+   },
+   {
+    "a": "Helen",
+    "b": "James",
+    "w": 17
+   },
+   {
+    "a": "Helen",
+    "b": "Negro",
+    "w": 16
+   },
+   {
+    "a": "Helen",
+    "b": "Philadelphia",
+    "w": 16
+   },
+   {
+    "a": "Bedford",
+    "b": "Harlem",
+    "w": 16
+   },
+   {
+    "a": "Helen",
+    "b": "York",
+    "w": 15
+   },
+   {
+    "a": "Bedford",
+    "b": "Mattie",
+    "w": 15
+   },
+   {
+    "a": "James",
+    "b": "University",
+    "w": 14
+   },
+   {
+    "a": "James",
+    "b": "Philadelphia",
+    "w": 13
+   },
+   {
+    "a": "Harlem",
+    "b": "Philadelphia",
+    "w": 12
+   },
+   {
+    "a": "James",
+    "b": "Negro",
+    "w": 12
+   },
+   {
+    "a": "Bedford",
+    "b": "Bois",
+    "w": 11
+   },
+   {
+    "a": "Bois",
+    "b": "James",
+    "w": 11
+   },
+   {
+    "a": "Mattie",
+    "b": "University",
+    "w": 11
+   },
+   {
+    "a": "Bois",
+    "b": "Harlem",
+    "w": 10
+   },
+   {
+    "a": "Helen",
+    "b": "University",
+    "w": 10
+   },
+   {
+    "a": "Bois",
+    "b": "Helen",
+    "w": 9
+   },
+   {
+    "a": "Harlem",
+    "b": "Mattie",
+    "w": 9
+   },
+   {
+    "a": "Mabel",
+    "b": "University",
+    "w": 9
+   },
+   {
+    "a": "Bedford",
+    "b": "Philadelphia",
+    "w": 8
+   },
+   {
+    "a": "Bois",
+    "b": "Mattie",
+    "w": 8
+   },
+   {
+    "a": "Mamie",
+    "b": "Philadelphia",
+    "w": 8
+   },
+   {
+    "a": "Bedford",
+    "b": "James",
+    "w": 8
+   },
+   {
+    "a": "Harlem",
+    "b": "James",
+    "w": 8
+   },
+   {
+    "a": "James",
+    "b": "Mabel",
+    "w": 6
+   },
+   {
+    "a": "James",
+    "b": "Mattie",
+    "w": 6
+   },
+   {
+    "a": "Mattie",
+    "b": "Philadelphia",
+    "w": 5
+   },
+   {
+    "a": "Mamie",
+    "b": "York",
+    "w": 5
+   },
+   {
+    "a": "Mabel",
+    "b": "Philadelphia",
+    "w": 5
+   },
+   {
+    "a": "Mamie",
+    "b": "Negro",
+    "w": 5
+   },
+   {
+    "a": "Bedford",
+    "b": "Helen",
+    "w": 4
+   },
+   {
+    "a": "Bedford",
+    "b": "Mabel",
+    "w": 4
+   },
+   {
+    "a": "Harlem",
+    "b": "Helen",
+    "w": 4
+   },
+   {
+    "a": "Helen",
+    "b": "Mabel",
+    "w": 4
+   },
+   {
+    "a": "Mabel",
+    "b": "Mamie",
+    "w": 3
+   },
+   {
+    "a": "Mabel",
+    "b": "Mattie",
+    "w": 3
+   },
+   {
+    "a": "Harlem",
+    "b": "Mamie",
+    "w": 3
+   },
+   {
+    "a": "Bois",
+    "b": "Mabel",
+    "w": 3
+   },
+   {
+    "a": "Bois",
+    "b": "Mamie",
+    "w": 3
+   }
+  ],
+  "slices": 10,
+  "method": "The most-named proper nouns in HathiTrust's per-page word counts (can include places). Two are linked when named on the same page 3+ times. Columns are tenths of the book."
+ }
+}

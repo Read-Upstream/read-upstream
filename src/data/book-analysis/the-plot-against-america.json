@@ -1,0 +1,901 @@
+{
+ "slug": "the-plot-against-america",
+ "source": {
+  "name": "HathiTrust",
+  "id": "mdp.39015060095216",
+  "title": "The plot against America /",
+  "url": "https://babel.hathitrust.org/cgi/pt?id=mdp.39015060095216",
+  "edition": "2004"
+ },
+ "method": "word-counts",
+ "auto": true,
+ "role": "page",
+ "label": null,
+ "words": 142034,
+ "sentences": 6783,
+ "pages": 399,
+ "hours_silent": 9.5,
+ "hours_aloud": 15.8,
+ "difficulty": {
+  "fk_grade": 9.8,
+  "words_per_sentence": 20.9,
+  "median_sentence": null,
+  "long_sentence_share": null,
+  "syllables_per_word": 1.46
+ },
+ "dialogue_share": null,
+ "generated": "2026-12-10",
+ "vocabulary": {
+  "unique_words": 13074,
+  "ttr_1000": 0.454,
+  "rare_share": 0.0351,
+  "distinctive": [
+   {
+    "w": "goyim",
+    "n": 9
+   },
+   {
+    "w": "wringer",
+    "n": 8
+   },
+   {
+    "w": "alleyway",
+    "n": 18
+   },
+   {
+    "w": "isolationist",
+    "n": 12
+   },
+   {
+    "w": "soapbox",
+    "n": 8
+   },
+   {
+    "w": "airmail",
+    "n": 8
+   },
+   {
+    "w": "prosthesis",
+    "n": 13
+   },
+   {
+    "w": "agitators",
+    "n": 8
+   },
+   {
+    "w": "stump",
+    "n": 42
+   },
+   {
+    "w": "crutches",
+    "n": 19
+   },
+   {
+    "w": "aviator",
+    "n": 11
+   },
+   {
+    "w": "foyer",
+    "n": 13
+   },
+   {
+    "w": "pretzel",
+    "n": 10
+   },
+   {
+    "w": "cellar",
+    "n": 36
+   },
+   {
+    "w": "stoop",
+    "n": 11
+   },
+   {
+    "w": "orphanage",
+    "n": 19
+   },
+   {
+    "w": "watchman",
+    "n": 8
+   },
+   {
+    "w": "emanating",
+    "n": 8
+   },
+   {
+    "w": "whispered",
+    "n": 20
+   },
+   {
+    "w": "boyhood",
+    "n": 8
+   },
+   {
+    "w": "synagogue",
+    "n": 17
+   },
+   {
+    "w": "fascist",
+    "n": 37
+   },
+   {
+    "w": "aloud",
+    "n": 18
+   },
+   {
+    "w": "parlor",
+    "n": 12
+   }
+  ],
+  "words_to_know": [
+   {
+    "w": "crutches",
+    "n": 19
+   },
+   {
+    "w": "alleyway",
+    "n": 18
+   },
+   {
+    "w": "prosthesis",
+    "n": 13
+   },
+   {
+    "w": "foyer",
+    "n": 13
+   },
+   {
+    "w": "isolationist",
+    "n": 12
+   },
+   {
+    "w": "stoop",
+    "n": 11
+   },
+   {
+    "w": "aviator",
+    "n": 11
+   },
+   {
+    "w": "pretzel",
+    "n": 10
+   },
+   {
+    "w": "goyim",
+    "n": 9
+   },
+   {
+    "w": "wringer",
+    "n": 8
+   },
+   {
+    "w": "watchman",
+    "n": 8
+   },
+   {
+    "w": "soapbox",
+    "n": 8
+   },
+   {
+    "w": "phoned",
+    "n": 8
+   },
+   {
+    "w": "ordinarily",
+    "n": 8
+   },
+   {
+    "w": "emanating",
+    "n": 8
+   },
+   {
+    "w": "boyhood",
+    "n": 8
+   },
+   {
+    "w": "bandage",
+    "n": 8
+   },
+   {
+    "w": "airmail",
+    "n": 8
+   },
+   {
+    "w": "agitators",
+    "n": 8
+   },
+   {
+    "w": "transatlantic",
+    "n": 7
+   },
+   {
+    "w": "pogrom",
+    "n": 7
+   },
+   {
+    "w": "eastward",
+    "n": 7
+   },
+   {
+    "w": "countrymen",
+    "n": 7
+   },
+   {
+    "w": "bandages",
+    "n": 7
+   },
+   {
+    "w": "astonished",
+    "n": 7
+   },
+   {
+    "w": "whereupon",
+    "n": 6
+   },
+   {
+    "w": "rioting",
+    "n": 6
+   },
+   {
+    "w": "perpetrated",
+    "n": 6
+   },
+   {
+    "w": "peering",
+    "n": 6
+   },
+   {
+    "w": "peacetime",
+    "n": 6
+   }
+  ]
+ },
+ "arc": {
+  "points": [
+   0.853,
+   0.885,
+   0.863,
+   0.869,
+   0.869,
+   0.873,
+   0.808,
+   0.764,
+   0.774,
+   0.756,
+   0.748,
+   0.847,
+   0.913,
+   1.01,
+   1.196,
+   1.395,
+   1.531,
+   1.624,
+   1.738,
+   1.805,
+   1.733,
+   1.654,
+   1.518,
+   1.301,
+   1.088,
+   0.894,
+   0.679,
+   0.377,
+   0.113,
+   -0.067,
+   -0.25,
+   -0.441,
+   -0.628,
+   -0.79,
+   -0.939,
+   -1.094,
+   -1.135,
+   -1.178,
+   -1.218,
+   -1.217,
+   -1.159,
+   -1.056,
+   -0.961,
+   -0.859,
+   -0.663,
+   -0.494,
+   -0.305,
+   -0.124,
+   0.099,
+   0.313,
+   0.488,
+   0.621,
+   0.733,
+   0.765,
+   0.78,
+   0.783,
+   0.765,
+   0.667,
+   0.575,
+   0.529,
+   0.496,
+   0.479,
+   0.47,
+   0.5,
+   0.505,
+   0.507,
+   0.504,
+   0.47,
+   0.358,
+   0.284,
+   0.229,
+   0.205,
+   0.082,
+   -0.06,
+   -0.201,
+   -0.315,
+   -0.402,
+   -0.403,
+   -0.431,
+   -0.473,
+   -0.537,
+   -0.51,
+   -0.465,
+   -0.462,
+   -0.502,
+   -0.6,
+   -0.746,
+   -0.878,
+   -1.062,
+   -1.245,
+   -1.492,
+   -1.701,
+   -1.854,
+   -1.937,
+   -1.945,
+   -1.961,
+   -2.005,
+   -2.004,
+   -1.995,
+   -1.917
+  ],
+  "chapter_marks": [],
+  "method": "VADER word sentiment on each page's word counts (no text), 100 equal slices, smoothed, z-scored"
+ },
+ "cast": {
+  "nodes": [
+   {
+    "id": "Lindbergh",
+    "mentions": 382,
+    "first_chapter": 1,
+    "by_chapter": [
+     77,
+     33,
+     28,
+     15,
+     41,
+     19,
+     22,
+     27,
+     53,
+     67
+    ]
+   },
+   {
+    "id": "Alvin",
+    "mentions": 329,
+    "first_chapter": 1,
+    "by_chapter": [
+     9,
+     51,
+     33,
+     124,
+     53,
+     9,
+     4,
+     41,
+     2,
+     3
+    ]
+   },
+   {
+    "id": "Sandy",
+    "mentions": 294,
+    "first_chapter": 1,
+    "by_chapter": [
+     28,
+     23,
+     59,
+     44,
+     54,
+     35,
+     14,
+     8,
+     13,
+     16
+    ]
+   },
+   {
+    "id": "America",
+    "mentions": 218,
+    "first_chapter": 1,
+    "by_chapter": [
+     44,
+     12,
+     20,
+     4,
+     16,
+     21,
+     14,
+     19,
+     23,
+     45
+    ]
+   },
+   {
+    "id": "Seldon",
+    "mentions": 175,
+    "first_chapter": 4,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     10,
+     21,
+     30,
+     27,
+     34,
+     43,
+     10
+    ]
+   },
+   {
+    "id": "Winchell",
+    "mentions": 166,
+    "first_chapter": 1,
+    "by_chapter": [
+     10,
+     5,
+     4,
+     0,
+     8,
+     20,
+     67,
+     33,
+     1,
+     18
+    ]
+   },
+   {
+    "id": "Newark",
+    "mentions": 150,
+    "first_chapter": 1,
+    "by_chapter": [
+     21,
+     7,
+     11,
+     14,
+     8,
+     11,
+     28,
+     20,
+     18,
+     12
+    ]
+   },
+   {
+    "id": "Roosevelt",
+    "mentions": 139,
+    "first_chapter": 1,
+    "by_chapter": [
+     18,
+     9,
+     5,
+     4,
+     8,
+     4,
+     6,
+     14,
+     15,
+     56
+    ]
+   },
+   {
+    "id": "Evelyn",
+    "mentions": 130,
+    "first_chapter": 3,
+    "by_chapter": [
+     0,
+     0,
+     42,
+     5,
+     29,
+     25,
+     5,
+     2,
+     12,
+     10
+    ]
+   },
+   {
+    "id": "Hitler",
+    "mentions": 125,
+    "first_chapter": 1,
+    "by_chapter": [
+     14,
+     14,
+     22,
+     4,
+     12,
+     8,
+     3,
+     6,
+     12,
+     30
+    ]
+   },
+   {
+    "id": "York",
+    "mentions": 92,
+    "first_chapter": 1,
+    "by_chapter": [
+     11,
+     6,
+     4,
+     2,
+     2,
+     2,
+     14,
+     20,
+     11,
+     20
+    ]
+   },
+   {
+    "id": "Washington",
+    "mentions": 89,
+    "first_chapter": 1,
+    "by_chapter": [
+     2,
+     44,
+     8,
+     0,
+     4,
+     4,
+     5,
+     8,
+     8,
+     6
+    ]
+   }
+  ],
+  "edges": [
+   {
+    "a": "America",
+    "b": "Lindbergh",
+    "w": 91
+   },
+   {
+    "a": "Lindbergh",
+    "b": "Sandy",
+    "w": 56
+   },
+   {
+    "a": "Alvin",
+    "b": "Sandy",
+    "w": 56
+   },
+   {
+    "a": "Hitler",
+    "b": "Lindbergh",
+    "w": 52
+   },
+   {
+    "a": "Lindbergh",
+    "b": "Roosevelt",
+    "w": 50
+   },
+   {
+    "a": "America",
+    "b": "Hitler",
+    "w": 45
+   },
+   {
+    "a": "America",
+    "b": "Roosevelt",
+    "w": 44
+   },
+   {
+    "a": "Alvin",
+    "b": "Lindbergh",
+    "w": 43
+   },
+   {
+    "a": "Evelyn",
+    "b": "Sandy",
+    "w": 43
+   },
+   {
+    "a": "America",
+    "b": "Sandy",
+    "w": 38
+   },
+   {
+    "a": "Newark",
+    "b": "Sandy",
+    "w": 37
+   },
+   {
+    "a": "Lindbergh",
+    "b": "Newark",
+    "w": 35
+   },
+   {
+    "a": "Lindbergh",
+    "b": "York",
+    "w": 34
+   },
+   {
+    "a": "Lindbergh",
+    "b": "Winchell",
+    "w": 34
+   },
+   {
+    "a": "Lindbergh",
+    "b": "Washington",
+    "w": 33
+   },
+   {
+    "a": "Evelyn",
+    "b": "Lindbergh",
+    "w": 32
+   },
+   {
+    "a": "Sandy",
+    "b": "Seldon",
+    "w": 31
+   },
+   {
+    "a": "America",
+    "b": "York",
+    "w": 30
+   },
+   {
+    "a": "America",
+    "b": "Newark",
+    "w": 28
+   },
+   {
+    "a": "Hitler",
+    "b": "Roosevelt",
+    "w": 27
+   },
+   {
+    "a": "Alvin",
+    "b": "Newark",
+    "w": 27
+   },
+   {
+    "a": "Winchell",
+    "b": "York",
+    "w": 26
+   },
+   {
+    "a": "Roosevelt",
+    "b": "York",
+    "w": 25
+   },
+   {
+    "a": "America",
+    "b": "Winchell",
+    "w": 25
+   },
+   {
+    "a": "Alvin",
+    "b": "Evelyn",
+    "w": 25
+   },
+   {
+    "a": "Alvin",
+    "b": "America",
+    "w": 24
+   },
+   {
+    "a": "America",
+    "b": "Washington",
+    "w": 23
+   },
+   {
+    "a": "Sandy",
+    "b": "Washington",
+    "w": 21
+   },
+   {
+    "a": "Evelyn",
+    "b": "Newark",
+    "w": 21
+   },
+   {
+    "a": "America",
+    "b": "Evelyn",
+    "w": 20
+   },
+   {
+    "a": "Newark",
+    "b": "Seldon",
+    "w": 19
+   },
+   {
+    "a": "Newark",
+    "b": "Roosevelt",
+    "w": 18
+   },
+   {
+    "a": "Hitler",
+    "b": "York",
+    "w": 18
+   },
+   {
+    "a": "Roosevelt",
+    "b": "Winchell",
+    "w": 17
+   },
+   {
+    "a": "Roosevelt",
+    "b": "Sandy",
+    "w": 16
+   },
+   {
+    "a": "Alvin",
+    "b": "Hitler",
+    "w": 16
+   },
+   {
+    "a": "Hitler",
+    "b": "Sandy",
+    "w": 15
+   },
+   {
+    "a": "Hitler",
+    "b": "Washington",
+    "w": 15
+   },
+   {
+    "a": "Hitler",
+    "b": "Winchell",
+    "w": 14
+   },
+   {
+    "a": "Sandy",
+    "b": "Winchell",
+    "w": 14
+   },
+   {
+    "a": "Roosevelt",
+    "b": "Washington",
+    "w": 14
+   },
+   {
+    "a": "Evelyn",
+    "b": "Washington",
+    "w": 14
+   },
+   {
+    "a": "Lindbergh",
+    "b": "Seldon",
+    "w": 14
+   },
+   {
+    "a": "Newark",
+    "b": "Winchell",
+    "w": 13
+   },
+   {
+    "a": "Newark",
+    "b": "York",
+    "w": 12
+   },
+   {
+    "a": "Alvin",
+    "b": "Seldon",
+    "w": 12
+   },
+   {
+    "a": "Sandy",
+    "b": "York",
+    "w": 11
+   },
+   {
+    "a": "Evelyn",
+    "b": "Hitler",
+    "w": 11
+   },
+   {
+    "a": "Hitler",
+    "b": "Newark",
+    "w": 10
+   },
+   {
+    "a": "Alvin",
+    "b": "Roosevelt",
+    "w": 10
+   },
+   {
+    "a": "Evelyn",
+    "b": "Seldon",
+    "w": 10
+   },
+   {
+    "a": "Evelyn",
+    "b": "Roosevelt",
+    "w": 9
+   },
+   {
+    "a": "Alvin",
+    "b": "Washington",
+    "w": 8
+   },
+   {
+    "a": "Washington",
+    "b": "York",
+    "w": 8
+   },
+   {
+    "a": "America",
+    "b": "Seldon",
+    "w": 8
+   },
+   {
+    "a": "Seldon",
+    "b": "Winchell",
+    "w": 7
+   },
+   {
+    "a": "Alvin",
+    "b": "York",
+    "w": 6
+   },
+   {
+    "a": "Washington",
+    "b": "Winchell",
+    "w": 6
+   },
+   {
+    "a": "Alvin",
+    "b": "Winchell",
+    "w": 5
+   },
+   {
+    "a": "Evelyn",
+    "b": "York",
+    "w": 5
+   },
+   {
+    "a": "Hitler",
+    "b": "Seldon",
+    "w": 5
+   },
+   {
+    "a": "Roosevelt",
+    "b": "Seldon",
+    "w": 5
+   },
+   {
+    "a": "Newark",
+    "b": "Washington",
+    "w": 4
+   },
+   {
+    "a": "Seldon",
+    "b": "York",
+    "w": 4
+   },
+   {
+    "a": "Seldon",
+    "b": "Washington",
+    "w": 4
+   },
+   {
+    "a": "Evelyn",
+    "b": "Winchell",
+    "w": 3
+   }
+  ],
+  "slices": 10,
+  "method": "The most-named proper nouns in HathiTrust's per-page word counts (can include places). Two are linked when named on the same page 3+ times. Columns are tenths of the book."
+ }
+}

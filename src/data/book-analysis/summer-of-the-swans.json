@@ -1,0 +1,619 @@
+{
+ "slug": "summer-of-the-swans",
+ "source": {
+  "name": "HathiTrust",
+  "id": "mdp.39015013326023",
+  "title": "The summer of the swans /",
+  "url": "https://babel.hathitrust.org/cgi/pt?id=mdp.39015013326023",
+  "edition": "1970"
+ },
+ "method": "word-counts",
+ "auto": true,
+ "role": "page",
+ "label": null,
+ "words": 25934,
+ "sentences": 2291,
+ "pages": 150,
+ "hours_silent": 1.7,
+ "hours_aloud": 2.9,
+ "difficulty": {
+  "fk_grade": 3.8,
+  "words_per_sentence": 11.3,
+  "median_sentence": null,
+  "long_sentence_share": null,
+  "syllables_per_word": 1.27
+ },
+ "dialogue_share": null,
+ "generated": "2026-12-10",
+ "vocabulary": {
+  "unique_words": 2693,
+  "ttr_1000": 0.364,
+  "rare_share": 0.0145,
+  "distinctive": [
+   {
+    "w": "puce",
+    "n": 8
+   },
+   {
+    "w": "swans",
+    "n": 74
+   },
+   {
+    "w": "slipper",
+    "n": 14
+   },
+   {
+    "w": "paused",
+    "n": 24
+   },
+   {
+    "w": "ravine",
+    "n": 11
+   },
+   {
+    "w": "pajamas",
+    "n": 15
+   },
+   {
+    "w": "nodded",
+    "n": 11
+   },
+   {
+    "w": "scooter",
+    "n": 14
+   },
+   {
+    "w": "leaned",
+    "n": 8
+   },
+   {
+    "w": "abruptly",
+    "n": 11
+   },
+   {
+    "w": "sneakers",
+    "n": 10
+   },
+   {
+    "w": "porch",
+    "n": 20
+   },
+   {
+    "w": "bushes",
+    "n": 8
+   },
+   {
+    "w": "scarf",
+    "n": 9
+   },
+   {
+    "w": "waited",
+    "n": 30
+   },
+   {
+    "w": "bent",
+    "n": 15
+   },
+   {
+    "w": "tent",
+    "n": 15
+   },
+   {
+    "w": "fence",
+    "n": 14
+   },
+   {
+    "w": "motorcycle",
+    "n": 9
+   },
+   {
+    "w": "looked",
+    "n": 98
+   },
+   {
+    "w": "slowly",
+    "n": 32
+   },
+   {
+    "w": "walked",
+    "n": 31
+   },
+   {
+    "w": "stepped",
+    "n": 10
+   },
+   {
+    "w": "stood",
+    "n": 23
+   }
+  ],
+  "words_to_know": [
+   {
+    "w": "slipper",
+    "n": 14
+   },
+   {
+    "w": "ravine",
+    "n": 11
+   },
+   {
+    "w": "drugstore",
+    "n": 6
+   },
+   {
+    "w": "motionless",
+    "n": 5
+   },
+   {
+    "w": "straightened",
+    "n": 4
+   },
+   {
+    "w": "sighed",
+    "n": 4
+   },
+   {
+    "w": "pajama",
+    "n": 4
+   },
+   {
+    "w": "hesitated",
+    "n": 4
+   },
+   {
+    "w": "chipmunk",
+    "n": 4
+   },
+   {
+    "w": "wailed",
+    "n": 3
+   },
+   {
+    "w": "tiniest",
+    "n": 3
+   },
+   {
+    "w": "shuffling",
+    "n": 3
+   },
+   {
+    "w": "searchers",
+    "n": 3
+   },
+   {
+    "w": "patted",
+    "n": 3
+   },
+   {
+    "w": "noisily",
+    "n": 3
+   },
+   {
+    "w": "kerchief",
+    "n": 3
+   },
+   {
+    "w": "impatiently",
+    "n": 3
+   },
+   {
+    "w": "handkerchief",
+    "n": 3
+   },
+   {
+    "w": "grooves",
+    "n": 3
+   },
+   {
+    "w": "gliding",
+    "n": 3
+   },
+   {
+    "w": "gasping",
+    "n": 3
+   }
+  ]
+ },
+ "arc": {
+  "points": [
+   -1.402,
+   -1.394,
+   -1.338,
+   -1.364,
+   -1.321,
+   -1.204,
+   -1.065,
+   -0.953,
+   -0.717,
+   -0.491,
+   -0.189,
+   0.095,
+   0.47,
+   0.808,
+   1.075,
+   1.364,
+   1.668,
+   1.813,
+   2.011,
+   2.069,
+   2.079,
+   2.151,
+   2.152,
+   2.14,
+   2.11,
+   1.907,
+   1.775,
+   1.535,
+   1.476,
+   1.425,
+   1.128,
+   0.76,
+   0.411,
+   0.052,
+   -0.092,
+   -0.289,
+   -0.332,
+   -0.64,
+   -0.942,
+   -1.094,
+   -1.039,
+   -0.984,
+   -0.847,
+   -0.886,
+   -0.788,
+   -0.893,
+   -0.803,
+   -0.717,
+   -0.632,
+   -0.596,
+   -0.606,
+   -0.686,
+   -0.539,
+   -0.552,
+   -0.428,
+   -0.414,
+   -0.364,
+   -0.285,
+   -0.289,
+   -0.286,
+   -0.352,
+   -0.61,
+   -0.767,
+   -0.914,
+   -0.938,
+   -0.979,
+   -1.038,
+   -1.067,
+   -1.047,
+   -0.935,
+   -0.813,
+   -0.703,
+   -0.509,
+   -0.43,
+   -0.309,
+   -0.139,
+   0.006,
+   0.128,
+   0.239,
+   0.446,
+   0.593,
+   0.492,
+   0.409,
+   0.25,
+   0.053,
+   -0.069,
+   -0.202,
+   -0.3,
+   -0.447,
+   -0.555,
+   -0.465,
+   -0.245,
+   0.008,
+   0.218,
+   0.425,
+   0.782,
+   0.908,
+   1.076,
+   1.297,
+   1.486
+  ],
+  "chapter_marks": [],
+  "method": "VADER word sentiment on each page's word counts (no text), 100 equal slices, smoothed, z-scored"
+ },
+ "cast": {
+  "nodes": [
+   {
+    "id": "Charlie",
+    "mentions": 264,
+    "first_chapter": 1,
+    "by_chapter": [
+     14,
+     18,
+     37,
+     17,
+     28,
+     26,
+     23,
+     20,
+     44,
+     37
+    ]
+   },
+   {
+    "id": "Sara",
+    "mentions": 213,
+    "first_chapter": 1,
+    "by_chapter": [
+     28,
+     22,
+     26,
+     15,
+     27,
+     36,
+     15,
+     11,
+     8,
+     25
+    ]
+   },
+   {
+    "id": "Willie",
+    "mentions": 110,
+    "first_chapter": 1,
+    "by_chapter": [
+     4,
+     25,
+     4,
+     7,
+     17,
+     24,
+     6,
+     5,
+     3,
+     15
+    ]
+   },
+   {
+    "id": "Mary",
+    "mentions": 61,
+    "first_chapter": 1,
+    "by_chapter": [
+     1,
+     3,
+     12,
+     3,
+     7,
+     13,
+     17,
+     5,
+     0,
+     0
+    ]
+   },
+   {
+    "id": "Wanda",
+    "mentions": 52,
+    "first_chapter": 1,
+    "by_chapter": [
+     6,
+     17,
+     7,
+     8,
+     5,
+     5,
+     0,
+     0,
+     0,
+     4
+    ]
+   },
+   {
+    "id": "Joe",
+    "mentions": 50,
+    "first_chapter": 1,
+    "by_chapter": [
+     1,
+     0,
+     0,
+     0,
+     0,
+     4,
+     15,
+     9,
+     8,
+     13
+    ]
+   },
+   {
+    "id": "Boysie",
+    "mentions": 36,
+    "first_chapter": 1,
+    "by_chapter": [
+     25,
+     1,
+     0,
+     1,
+     0,
+     7,
+     0,
+     0,
+     0,
+     2
+    ]
+   },
+   {
+    "id": "Frank",
+    "mentions": 30,
+    "first_chapter": 1,
+    "by_chapter": [
+     1,
+     22,
+     5,
+     2,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "id": "Melby",
+    "mentions": 23,
+    "first_chapter": 1,
+    "by_chapter": [
+     1,
+     0,
+     0,
+     0,
+     0,
+     2,
+     9,
+     3,
+     1,
+     7
+    ]
+   }
+  ],
+  "edges": [
+   {
+    "a": "Charlie",
+    "b": "Sara",
+    "w": 69
+   },
+   {
+    "a": "Sara",
+    "b": "Willie",
+    "w": 47
+   },
+   {
+    "a": "Charlie",
+    "b": "Willie",
+    "w": 44
+   },
+   {
+    "a": "Sara",
+    "b": "Wanda",
+    "w": 27
+   },
+   {
+    "a": "Charlie",
+    "b": "Mary",
+    "w": 25
+   },
+   {
+    "a": "Mary",
+    "b": "Sara",
+    "w": 24
+   },
+   {
+    "a": "Charlie",
+    "b": "Joe",
+    "w": 21
+   },
+   {
+    "a": "Wanda",
+    "b": "Willie",
+    "w": 21
+   },
+   {
+    "a": "Charlie",
+    "b": "Wanda",
+    "w": 19
+   },
+   {
+    "a": "Joe",
+    "b": "Sara",
+    "w": 18
+   },
+   {
+    "a": "Joe",
+    "b": "Melby",
+    "w": 14
+   },
+   {
+    "a": "Charlie",
+    "b": "Melby",
+    "w": 12
+   },
+   {
+    "a": "Melby",
+    "b": "Sara",
+    "w": 12
+   },
+   {
+    "a": "Frank",
+    "b": "Sara",
+    "w": 12
+   },
+   {
+    "a": "Mary",
+    "b": "Willie",
+    "w": 12
+   },
+   {
+    "a": "Frank",
+    "b": "Willie",
+    "w": 10
+   },
+   {
+    "a": "Frank",
+    "b": "Wanda",
+    "w": 10
+   },
+   {
+    "a": "Boysie",
+    "b": "Sara",
+    "w": 8
+   },
+   {
+    "a": "Charlie",
+    "b": "Frank",
+    "w": 8
+   },
+   {
+    "a": "Joe",
+    "b": "Willie",
+    "w": 7
+   },
+   {
+    "a": "Melby",
+    "b": "Willie",
+    "w": 6
+   },
+   {
+    "a": "Boysie",
+    "b": "Wanda",
+    "w": 6
+   },
+   {
+    "a": "Joe",
+    "b": "Mary",
+    "w": 6
+   },
+   {
+    "a": "Mary",
+    "b": "Melby",
+    "w": 6
+   },
+   {
+    "a": "Boysie",
+    "b": "Charlie",
+    "w": 5
+   },
+   {
+    "a": "Mary",
+    "b": "Wanda",
+    "w": 4
+   },
+   {
+    "a": "Boysie",
+    "b": "Willie",
+    "w": 4
+   }
+  ],
+  "slices": 10,
+  "method": "The most-named proper nouns in HathiTrust's per-page word counts (can include places). Two are linked when named on the same page 3+ times. Columns are tenths of the book."
+ }
+}

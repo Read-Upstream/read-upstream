@@ -1,0 +1,866 @@
+{
+ "slug": "outlander",
+ "source": {
+  "name": "HathiTrust",
+  "id": "txu.059173017251280",
+  "title": "Outlander : a novel /",
+  "url": "https://babel.hathitrust.org/cgi/pt?id=txu.059173017251280",
+  "edition": "1991"
+ },
+ "method": "word-counts",
+ "auto": true,
+ "role": "page",
+ "label": null,
+ "words": 298026,
+ "sentences": 22464,
+ "pages": 636,
+ "hours_silent": 19.9,
+ "hours_aloud": 33.1,
+ "difficulty": {
+  "fk_grade": 5.2,
+  "words_per_sentence": 13.3,
+  "median_sentence": null,
+  "long_sentence_share": null,
+  "syllables_per_word": 1.32
+ },
+ "dialogue_share": null,
+ "generated": "2026-12-10",
+ "vocabulary": {
+  "unique_words": 15724,
+  "ttr_1000": 0.451,
+  "rare_share": 0.0447,
+  "distinctive": [
+   {
+    "w": "didna",
+    "n": 124
+   },
+   {
+    "w": "wouldna",
+    "n": 49
+   },
+   {
+    "w": "couldna",
+    "n": 52
+   },
+   {
+    "w": "wasna",
+    "n": 50
+   },
+   {
+    "w": "verra",
+    "n": 79
+   },
+   {
+    "w": "dinna",
+    "n": 126
+   },
+   {
+    "w": "sporran",
+    "n": 28
+   },
+   {
+    "w": "crossly",
+    "n": 8
+   },
+   {
+    "w": "canna",
+    "n": 90
+   },
+   {
+    "w": "isna",
+    "n": 31
+   },
+   {
+    "w": "meditatively",
+    "n": 9
+   },
+   {
+    "w": "millpond",
+    "n": 9
+   },
+   {
+    "w": "ower",
+    "n": 10
+   },
+   {
+    "w": "redcoat",
+    "n": 10
+   },
+   {
+    "w": "clansman",
+    "n": 10
+   },
+   {
+    "w": "speculatively",
+    "n": 14
+   },
+   {
+    "w": "clansmen",
+    "n": 14
+   },
+   {
+    "w": "laddie",
+    "n": 26
+   },
+   {
+    "w": "dryly",
+    "n": 25
+   },
+   {
+    "w": "bedclothes",
+    "n": 9
+   },
+   {
+    "w": "whirled",
+    "n": 18
+   },
+   {
+    "w": "murmured",
+    "n": 36
+   },
+   {
+    "w": "absently",
+    "n": 8
+   },
+   {
+    "w": "lass",
+    "n": 108
+   }
+  ],
+  "words_to_know": [
+   {
+    "w": "dinna",
+    "n": 126
+   },
+   {
+    "w": "canna",
+    "n": 90
+   },
+   {
+    "w": "glanced",
+    "n": 89
+   },
+   {
+    "w": "hesitated",
+    "n": 43
+   },
+   {
+    "w": "lassie",
+    "n": 40
+   },
+   {
+    "w": "laird",
+    "n": 40
+   },
+   {
+    "w": "grinned",
+    "n": 40
+   },
+   {
+    "w": "sighed",
+    "n": 37
+   },
+   {
+    "w": "grinning",
+    "n": 37
+   },
+   {
+    "w": "patted",
+    "n": 36
+   },
+   {
+    "w": "murmured",
+    "n": 36
+   },
+   {
+    "w": "jerked",
+    "n": 34
+   },
+   {
+    "w": "peering",
+    "n": 30
+   },
+   {
+    "w": "clenched",
+    "n": 29
+   },
+   {
+    "w": "gripped",
+    "n": 27
+   },
+   {
+    "w": "thoughtfully",
+    "n": 26
+   },
+   {
+    "w": "muttered",
+    "n": 26
+   },
+   {
+    "w": "laddie",
+    "n": 26
+   },
+   {
+    "w": "curiously",
+    "n": 26
+   },
+   {
+    "w": "snorted",
+    "n": 25
+   },
+   {
+    "w": "hearth",
+    "n": 25
+   },
+   {
+    "w": "dryly",
+    "n": 25
+   },
+   {
+    "w": "bodice",
+    "n": 25
+   },
+   {
+    "w": "smoothing",
+    "n": 24
+   },
+   {
+    "w": "paddock",
+    "n": 24
+   },
+   {
+    "w": "nodding",
+    "n": 24
+   },
+   {
+    "w": "impatiently",
+    "n": 24
+   },
+   {
+    "w": "stroked",
+    "n": 23
+   },
+   {
+    "w": "peered",
+    "n": 23
+   },
+   {
+    "w": "gleaming",
+    "n": 23
+   }
+  ]
+ },
+ "arc": {
+  "points": [
+   1.273,
+   1.097,
+   0.913,
+   0.781,
+   0.659,
+   0.372,
+   0.159,
+   0.025,
+   0.004,
+   0.052,
+   0.173,
+   0.372,
+   0.547,
+   0.745,
+   0.941,
+   1.088,
+   1.243,
+   1.284,
+   1.299,
+   1.226,
+   1.096,
+   0.959,
+   0.816,
+   0.725,
+   0.672,
+   0.583,
+   0.568,
+   0.605,
+   0.734,
+   0.908,
+   1.134,
+   1.323,
+   1.424,
+   1.517,
+   1.539,
+   1.523,
+   1.387,
+   1.101,
+   0.708,
+   0.275,
+   -0.13,
+   -0.447,
+   -0.799,
+   -1.049,
+   -1.265,
+   -1.403,
+   -1.364,
+   -1.175,
+   -0.951,
+   -0.632,
+   -0.407,
+   -0.123,
+   0.097,
+   0.219,
+   0.303,
+   0.253,
+   0.086,
+   -0.148,
+   -0.513,
+   -0.808,
+   -1.162,
+   -1.407,
+   -1.476,
+   -1.453,
+   -1.314,
+   -1.079,
+   -0.759,
+   -0.362,
+   0.059,
+   0.517,
+   0.854,
+   1.021,
+   1.044,
+   0.986,
+   0.816,
+   0.568,
+   0.227,
+   -0.257,
+   -0.758,
+   -1.185,
+   -1.541,
+   -1.812,
+   -2.043,
+   -2.114,
+   -2.106,
+   -2.042,
+   -1.84,
+   -1.6,
+   -1.37,
+   -1.142,
+   -0.874,
+   -0.584,
+   -0.424,
+   -0.307,
+   -0.118,
+   0.112,
+   0.194,
+   0.28,
+   0.394,
+   0.467
+  ],
+  "chapter_marks": [],
+  "method": "VADER word sentiment on each page's word counts (no text), 100 equal slices, smoothed, z-scored"
+ },
+ "cast": {
+  "nodes": [
+   {
+    "id": "Jamie",
+    "mentions": 1440,
+    "first_chapter": 1,
+    "by_chapter": [
+     29,
+     80,
+     123,
+     195,
+     187,
+     156,
+     185,
+     194,
+     158,
+     133
+    ]
+   },
+   {
+    "id": "Dougal",
+    "mentions": 459,
+    "first_chapter": 1,
+    "by_chapter": [
+     33,
+     28,
+     143,
+     93,
+     64,
+     43,
+     16,
+     15,
+     23,
+     1
+    ]
+   },
+   {
+    "id": "Colum",
+    "mentions": 324,
+    "first_chapter": 2,
+    "by_chapter": [
+     0,
+     84,
+     69,
+     17,
+     23,
+     89,
+     29,
+     5,
+     8,
+     0
+    ]
+   },
+   {
+    "id": "Randall",
+    "mentions": 230,
+    "first_chapter": 1,
+    "by_chapter": [
+     27,
+     17,
+     36,
+     13,
+     38,
+     3,
+     14,
+     7,
+     56,
+     19
+    ]
+   },
+   {
+    "id": "Jenny",
+    "mentions": 203,
+    "first_chapter": 2,
+    "by_chapter": [
+     0,
+     5,
+     0,
+     5,
+     2,
+     0,
+     41,
+     145,
+     4,
+     1
+    ]
+   },
+   {
+    "id": "Murtagh",
+    "mentions": 190,
+    "first_chapter": 1,
+    "by_chapter": [
+     21,
+     2,
+     11,
+     26,
+     11,
+     3,
+     4,
+     35,
+     48,
+     29
+    ]
+   },
+   {
+    "id": "Frank",
+    "mentions": 179,
+    "first_chapter": 1,
+    "by_chapter": [
+     110,
+     7,
+     3,
+     17,
+     5,
+     11,
+     12,
+     0,
+     3,
+     11
+    ]
+   },
+   {
+    "id": "Sassenach",
+    "mentions": 172,
+    "first_chapter": 1,
+    "by_chapter": [
+     2,
+     1,
+     12,
+     26,
+     24,
+     36,
+     15,
+     20,
+     17,
+     19
+    ]
+   },
+   {
+    "id": "MacKenzie",
+    "mentions": 133,
+    "first_chapter": 1,
+    "by_chapter": [
+     1,
+     27,
+     38,
+     17,
+     8,
+     19,
+     10,
+     4,
+     7,
+     2
+    ]
+   },
+   {
+    "id": "Ian",
+    "mentions": 120,
+    "first_chapter": 7,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     32,
+     86,
+     0,
+     2
+    ]
+   },
+   {
+    "id": "Claire",
+    "mentions": 114,
+    "first_chapter": 1,
+    "by_chapter": [
+     16,
+     7,
+     2,
+     6,
+     11,
+     10,
+     20,
+     13,
+     15,
+     14
+    ]
+   },
+   {
+    "id": "Rupert",
+    "mentions": 110,
+    "first_chapter": 1,
+    "by_chapter": [
+     16,
+     1,
+     17,
+     24,
+     16,
+     12,
+     0,
+     0,
+     23,
+     1
+    ]
+   }
+  ],
+  "edges": [
+   {
+    "a": "Dougal",
+    "b": "Jamie",
+    "w": 130
+   },
+   {
+    "a": "Jamie",
+    "b": "Sassenach",
+    "w": 102
+   },
+   {
+    "a": "Colum",
+    "b": "Jamie",
+    "w": 84
+   },
+   {
+    "a": "Colum",
+    "b": "Dougal",
+    "w": 69
+   },
+   {
+    "a": "Jamie",
+    "b": "Randall",
+    "w": 67
+   },
+   {
+    "a": "Jamie",
+    "b": "Murtagh",
+    "w": 64
+   },
+   {
+    "a": "Claire",
+    "b": "Jamie",
+    "w": 61
+   },
+   {
+    "a": "Jamie",
+    "b": "Jenny",
+    "w": 59
+   },
+   {
+    "a": "Dougal",
+    "b": "MacKenzie",
+    "w": 58
+   },
+   {
+    "a": "Colum",
+    "b": "MacKenzie",
+    "w": 57
+   },
+   {
+    "a": "Jamie",
+    "b": "MacKenzie",
+    "w": 57
+   },
+   {
+    "a": "Jamie",
+    "b": "Rupert",
+    "w": 49
+   },
+   {
+    "a": "Dougal",
+    "b": "Murtagh",
+    "w": 38
+   },
+   {
+    "a": "Ian",
+    "b": "Jamie",
+    "w": 38
+   },
+   {
+    "a": "Ian",
+    "b": "Jenny",
+    "w": 36
+   },
+   {
+    "a": "Dougal",
+    "b": "Sassenach",
+    "w": 35
+   },
+   {
+    "a": "Dougal",
+    "b": "Rupert",
+    "w": 35
+   },
+   {
+    "a": "Frank",
+    "b": "Randall",
+    "w": 33
+   },
+   {
+    "a": "Frank",
+    "b": "Jamie",
+    "w": 33
+   },
+   {
+    "a": "Dougal",
+    "b": "Randall",
+    "w": 32
+   },
+   {
+    "a": "Murtagh",
+    "b": "Rupert",
+    "w": 26
+   },
+   {
+    "a": "Colum",
+    "b": "Sassenach",
+    "w": 22
+   },
+   {
+    "a": "Claire",
+    "b": "Dougal",
+    "w": 19
+   },
+   {
+    "a": "Claire",
+    "b": "Randall",
+    "w": 17
+   },
+   {
+    "a": "Dougal",
+    "b": "Frank",
+    "w": 16
+   },
+   {
+    "a": "MacKenzie",
+    "b": "Murtagh",
+    "w": 15
+   },
+   {
+    "a": "Claire",
+    "b": "Jenny",
+    "w": 15
+   },
+   {
+    "a": "Claire",
+    "b": "Frank",
+    "w": 14
+   },
+   {
+    "a": "MacKenzie",
+    "b": "Rupert",
+    "w": 14
+   },
+   {
+    "a": "MacKenzie",
+    "b": "Randall",
+    "w": 13
+   },
+   {
+    "a": "Claire",
+    "b": "Ian",
+    "w": 13
+   },
+   {
+    "a": "Murtagh",
+    "b": "Sassenach",
+    "w": 12
+   },
+   {
+    "a": "Jenny",
+    "b": "Randall",
+    "w": 12
+   },
+   {
+    "a": "Claire",
+    "b": "Colum",
+    "w": 12
+   },
+   {
+    "a": "MacKenzie",
+    "b": "Sassenach",
+    "w": 12
+   },
+   {
+    "a": "Murtagh",
+    "b": "Randall",
+    "w": 11
+   },
+   {
+    "a": "Colum",
+    "b": "Randall",
+    "w": 11
+   },
+   {
+    "a": "Colum",
+    "b": "Rupert",
+    "w": 11
+   },
+   {
+    "a": "Frank",
+    "b": "Murtagh",
+    "w": 10
+   },
+   {
+    "a": "Colum",
+    "b": "Frank",
+    "w": 10
+   },
+   {
+    "a": "Colum",
+    "b": "Murtagh",
+    "w": 10
+   },
+   {
+    "a": "Randall",
+    "b": "Sassenach",
+    "w": 10
+   },
+   {
+    "a": "Jenny",
+    "b": "Sassenach",
+    "w": 10
+   },
+   {
+    "a": "Claire",
+    "b": "Sassenach",
+    "w": 10
+   },
+   {
+    "a": "Jenny",
+    "b": "Murtagh",
+    "w": 10
+   },
+   {
+    "a": "Randall",
+    "b": "Rupert",
+    "w": 9
+   },
+   {
+    "a": "Frank",
+    "b": "MacKenzie",
+    "w": 8
+   },
+   {
+    "a": "Claire",
+    "b": "Murtagh",
+    "w": 8
+   },
+   {
+    "a": "Claire",
+    "b": "MacKenzie",
+    "w": 7
+   },
+   {
+    "a": "Frank",
+    "b": "Sassenach",
+    "w": 7
+   },
+   {
+    "a": "Rupert",
+    "b": "Sassenach",
+    "w": 6
+   },
+   {
+    "a": "Dougal",
+    "b": "Jenny",
+    "w": 6
+   },
+   {
+    "a": "Ian",
+    "b": "Sassenach",
+    "w": 6
+   },
+   {
+    "a": "Ian",
+    "b": "Randall",
+    "w": 6
+   },
+   {
+    "a": "Claire",
+    "b": "Rupert",
+    "w": 4
+   },
+   {
+    "a": "Jenny",
+    "b": "MacKenzie",
+    "w": 4
+   },
+   {
+    "a": "Frank",
+    "b": "Rupert",
+    "w": 3
+   },
+   {
+    "a": "Colum",
+    "b": "Jenny",
+    "w": 3
+   },
+   {
+    "a": "Ian",
+    "b": "Murtagh",
+    "w": 3
+   }
+  ],
+  "slices": 10,
+  "method": "The most-named proper nouns in HathiTrust's per-page word counts (can include places). Two are linked when named on the same page 3+ times. Columns are tenths of the book."
+ }
+}

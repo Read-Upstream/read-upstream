@@ -1,0 +1,544 @@
+{
+ "slug": "tuck-everlasting",
+ "source": {
+  "name": "HathiTrust",
+  "id": "mdp.39015051862293",
+  "title": "Tuck everlasting /",
+  "url": "https://babel.hathitrust.org/cgi/pt?id=mdp.39015051862293",
+  "edition": "1975"
+ },
+ "method": "word-counts",
+ "auto": true,
+ "role": "page",
+ "label": null,
+ "words": 27908,
+ "sentences": 2625,
+ "pages": 137,
+ "hours_silent": 1.9,
+ "hours_aloud": 3.1,
+ "difficulty": {
+  "fk_grade": 3.4,
+  "words_per_sentence": 10.6,
+  "median_sentence": null,
+  "long_sentence_share": null,
+  "syllables_per_word": 1.26
+ },
+ "dialogue_share": null,
+ "generated": "2026-12-10",
+ "vocabulary": {
+  "unique_words": 3339,
+  "ttr_1000": 0.399,
+  "rare_share": 0.0251,
+  "distinctive": [
+   {
+    "w": "rowboat",
+    "n": 11
+   },
+   {
+    "w": "jailhouse",
+    "n": 10
+   },
+   {
+    "w": "toad",
+    "n": 44
+   },
+   {
+    "w": "peered",
+    "n": 9
+   },
+   {
+    "w": "gallows",
+    "n": 10
+   },
+   {
+    "w": "sighed",
+    "n": 11
+   },
+   {
+    "w": "pebbles",
+    "n": 12
+   },
+   {
+    "w": "constable",
+    "n": 36
+   },
+   {
+    "w": "parlor",
+    "n": 11
+   },
+   {
+    "w": "whispered",
+    "n": 10
+   },
+   {
+    "w": "loft",
+    "n": 8
+   },
+   {
+    "w": "pond",
+    "n": 19
+   },
+   {
+    "w": "grandmother",
+    "n": 27
+   },
+   {
+    "w": "cottage",
+    "n": 19
+   },
+   {
+    "w": "shotgun",
+    "n": 12
+   },
+   {
+    "w": "smiled",
+    "n": 13
+   },
+   {
+    "w": "fence",
+    "n": 29
+   },
+   {
+    "w": "melody",
+    "n": 9
+   },
+   {
+    "w": "seventeen",
+    "n": 10
+   },
+   {
+    "w": "climbed",
+    "n": 8
+   },
+   {
+    "w": "wood",
+    "n": 61
+   },
+   {
+    "w": "yellow",
+    "n": 45
+   },
+   {
+    "w": "suit",
+    "n": 45
+   },
+   {
+    "w": "beside",
+    "n": 13
+   }
+  ],
+  "words_to_know": [
+   {
+    "w": "pebbles",
+    "n": 12
+   },
+   {
+    "w": "sighed",
+    "n": 11
+   },
+   {
+    "w": "rowboat",
+    "n": 11
+   },
+   {
+    "w": "jailhouse",
+    "n": 10
+   },
+   {
+    "w": "gallows",
+    "n": 10
+   },
+   {
+    "w": "peered",
+    "n": 9
+   },
+   {
+    "w": "frowned",
+    "n": 7
+   },
+   {
+    "w": "knowed",
+    "n": 6
+   },
+   {
+    "w": "bullfrog",
+    "n": 6
+   },
+   {
+    "w": "tinkling",
+    "n": 5
+   },
+   {
+    "w": "shawl",
+    "n": 5
+   },
+   {
+    "w": "knelt",
+    "n": 5
+   },
+   {
+    "w": "glowed",
+    "n": 5
+   },
+   {
+    "w": "feller",
+    "n": 5
+   },
+   {
+    "w": "faintly",
+    "n": 5
+   },
+   {
+    "w": "blinked",
+    "n": 5
+   },
+   {
+    "w": "whistling",
+    "n": 4
+   },
+   {
+    "w": "squatting",
+    "n": 4
+   },
+   {
+    "w": "quilt",
+    "n": 4
+   },
+   {
+    "w": "propped",
+    "n": 4
+   },
+   {
+    "w": "peering",
+    "n": 4
+   },
+   {
+    "w": "motionless",
+    "n": 4
+   },
+   {
+    "w": "groaned",
+    "n": 4
+   },
+   {
+    "w": "fanning",
+    "n": 4
+   },
+   {
+    "w": "crept",
+    "n": 4
+   },
+   {
+    "w": "anxiously",
+    "n": 4
+   },
+   {
+    "w": "yawning",
+    "n": 3
+   },
+   {
+    "w": "yawned",
+    "n": 3
+   },
+   {
+    "w": "wrinkled",
+    "n": 3
+   },
+   {
+    "w": "twitched",
+    "n": 3
+   }
+  ]
+ },
+ "arc": {
+  "points": [
+   -0.039,
+   0.044,
+   0.13,
+   0.246,
+   0.321,
+   0.313,
+   0.37,
+   0.528,
+   0.807,
+   1.01,
+   1.099,
+   1.137,
+   1.127,
+   1.07,
+   1.004,
+   0.904,
+   0.667,
+   0.403,
+   0.038,
+   -0.275,
+   -0.548,
+   -0.842,
+   -0.997,
+   -0.95,
+   -0.868,
+   -0.707,
+   -0.553,
+   -0.248,
+   0.094,
+   0.37,
+   0.677,
+   0.902,
+   0.893,
+   0.828,
+   0.786,
+   0.694,
+   0.534,
+   0.218,
+   0.045,
+   -0.207,
+   -0.417,
+   -0.477,
+   -0.567,
+   -0.692,
+   -0.683,
+   -0.563,
+   -0.239,
+   -0.023,
+   0.299,
+   0.619,
+   0.914,
+   1.308,
+   1.647,
+   1.894,
+   2.035,
+   2.082,
+   2.098,
+   2.097,
+   2.006,
+   1.845,
+   1.601,
+   1.386,
+   1.085,
+   0.77,
+   0.377,
+   0.06,
+   -0.302,
+   -0.649,
+   -0.951,
+   -1.217,
+   -1.531,
+   -1.675,
+   -1.74,
+   -1.735,
+   -1.749,
+   -1.743,
+   -1.651,
+   -1.594,
+   -1.555,
+   -1.34,
+   -1.197,
+   -1.03,
+   -0.857,
+   -0.751,
+   -0.696,
+   -0.685,
+   -0.669,
+   -0.57,
+   -0.591,
+   -0.586,
+   -0.731,
+   -0.854,
+   -0.863,
+   -0.689,
+   -0.531,
+   -0.287,
+   -0.244,
+   -0.174,
+   -0.131,
+   0.084
+  ],
+  "chapter_marks": [],
+  "method": "VADER word sentiment on each page's word counts (no text), 100 equal slices, smoothed, z-scored"
+ },
+ "cast": {
+  "nodes": [
+   {
+    "id": "Winnie",
+    "mentions": 269,
+    "first_chapter": 1,
+    "by_chapter": [
+     13,
+     35,
+     20,
+     29,
+     35,
+     16,
+     29,
+     27,
+     47,
+     18
+    ]
+   },
+   {
+    "id": "Mae",
+    "mentions": 133,
+    "first_chapter": 1,
+    "by_chapter": [
+     14,
+     2,
+     24,
+     18,
+     10,
+     0,
+     14,
+     23,
+     9,
+     19
+    ]
+   },
+   {
+    "id": "Tuck",
+    "mentions": 124,
+    "first_chapter": 1,
+    "by_chapter": [
+     16,
+     3,
+     6,
+     11,
+     15,
+     0,
+     20,
+     21,
+     7,
+     25
+    ]
+   },
+   {
+    "id": "Jesse",
+    "mentions": 81,
+    "first_chapter": 1,
+    "by_chapter": [
+     2,
+     10,
+     21,
+     9,
+     3,
+     7,
+     8,
+     3,
+     15,
+     3
+    ]
+   },
+   {
+    "id": "Foster",
+    "mentions": 21,
+    "first_chapter": 1,
+    "by_chapter": [
+     2,
+     1,
+     3,
+     6,
+     1,
+     5,
+     0,
+     1,
+     0,
+     2
+    ]
+   },
+   {
+    "id": "Treegap",
+    "mentions": 17,
+    "first_chapter": 1,
+    "by_chapter": [
+     5,
+     0,
+     1,
+     0,
+     2,
+     1,
+     0,
+     2,
+     1,
+     5
+    ]
+   }
+  ],
+  "edges": [
+   {
+    "a": "Mae",
+    "b": "Winnie",
+    "w": 45
+   },
+   {
+    "a": "Jesse",
+    "b": "Winnie",
+    "w": 44
+   },
+   {
+    "a": "Mae",
+    "b": "Tuck",
+    "w": 44
+   },
+   {
+    "a": "Tuck",
+    "b": "Winnie",
+    "w": 41
+   },
+   {
+    "a": "Jesse",
+    "b": "Mae",
+    "w": 32
+   },
+   {
+    "a": "Jesse",
+    "b": "Tuck",
+    "w": 27
+   },
+   {
+    "a": "Foster",
+    "b": "Winnie",
+    "w": 16
+   },
+   {
+    "a": "Foster",
+    "b": "Jesse",
+    "w": 12
+   },
+   {
+    "a": "Foster",
+    "b": "Mae",
+    "w": 10
+   },
+   {
+    "a": "Mae",
+    "b": "Treegap",
+    "w": 10
+   },
+   {
+    "a": "Treegap",
+    "b": "Tuck",
+    "w": 10
+   },
+   {
+    "a": "Treegap",
+    "b": "Winnie",
+    "w": 6
+   },
+   {
+    "a": "Foster",
+    "b": "Tuck",
+    "w": 6
+   },
+   {
+    "a": "Jesse",
+    "b": "Treegap",
+    "w": 3
+   },
+   {
+    "a": "Foster",
+    "b": "Treegap",
+    "w": 3
+   }
+  ],
+  "slices": 10,
+  "method": "The most-named proper nouns in HathiTrust's per-page word counts (can include places). Two are linked when named on the same page 3+ times. Columns are tenths of the book."
+ }
+}

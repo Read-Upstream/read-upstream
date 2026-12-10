@@ -1,0 +1,343 @@
+{
+ "slug": "darkness-visible",
+ "source": {
+  "name": "HathiTrust",
+  "id": "mdp.39076002858194",
+  "title": "Darkness visible : a memoir of madness /",
+  "url": "https://babel.hathitrust.org/cgi/pt?id=mdp.39076002858194",
+  "edition": "1990"
+ },
+ "method": "word-counts",
+ "auto": true,
+ "role": "page",
+ "label": null,
+ "words": 18438,
+ "sentences": 690,
+ "pages": 102,
+ "hours_silent": 1.2,
+ "hours_aloud": 2.0,
+ "difficulty": {
+  "fk_grade": 13.2,
+  "words_per_sentence": 26.7,
+  "median_sentence": null,
+  "long_sentence_share": null,
+  "syllables_per_word": 1.55
+ },
+ "dialogue_share": null,
+ "generated": "2026-12-10",
+ "vocabulary": {
+  "unique_words": 4353,
+  "ttr_1000": 0.496,
+  "rare_share": 0.0481,
+  "distinctive": [
+   {
+    "w": "melancholia",
+    "n": 9
+   },
+   {
+    "w": "anguish",
+    "n": 10
+   },
+   {
+    "w": "depressive",
+    "n": 8
+   },
+   {
+    "w": "suicidal",
+    "n": 10
+   },
+   {
+    "w": "depression",
+    "n": 88
+   },
+   {
+    "w": "despair",
+    "n": 9
+   },
+   {
+    "w": "madness",
+    "n": 10
+   },
+   {
+    "w": "illness",
+    "n": 23
+   },
+   {
+    "w": "pills",
+    "n": 8
+   },
+   {
+    "w": "suicide",
+    "n": 27
+   },
+   {
+    "w": "disorder",
+    "n": 13
+   },
+   {
+    "w": "mood",
+    "n": 13
+   },
+   {
+    "w": "anxiety",
+    "n": 10
+   },
+   {
+    "w": "therapy",
+    "n": 10
+   },
+   {
+    "w": "alcohol",
+    "n": 11
+   },
+   {
+    "w": "pain",
+    "n": 26
+   },
+   {
+    "w": "somehow",
+    "n": 8
+   },
+   {
+    "w": "prize",
+    "n": 9
+   },
+   {
+    "w": "disease",
+    "n": 18
+   },
+   {
+    "w": "hospital",
+    "n": 26
+   },
+   {
+    "w": "victims",
+    "n": 8
+   },
+   {
+    "w": "failure",
+    "n": 11
+   },
+   {
+    "w": "seemed",
+    "n": 12
+   },
+   {
+    "w": "beyond",
+    "n": 17
+   }
+  ],
+  "words_to_know": [
+   {
+    "w": "melancholia",
+    "n": 9
+   },
+   {
+    "w": "somber",
+    "n": 5
+   },
+   {
+    "w": "psychotherapy",
+    "n": 5
+   },
+   {
+    "w": "doubtless",
+    "n": 5
+   },
+   {
+    "w": "malaise",
+    "n": 4
+   },
+   {
+    "w": "malady",
+    "n": 4
+   },
+   {
+    "w": "antidepressant",
+    "n": 4
+   },
+   {
+    "w": "affliction",
+    "n": 4
+   },
+   {
+    "w": "throes",
+    "n": 3
+   },
+   {
+    "w": "tempest",
+    "n": 3
+   },
+   {
+    "w": "sufferers",
+    "n": 3
+   },
+   {
+    "w": "sufferer",
+    "n": 3
+   },
+   {
+    "w": "subconsciously",
+    "n": 3
+   },
+   {
+    "w": "psychiatrists",
+    "n": 3
+   },
+   {
+    "w": "platitudes",
+    "n": 3
+   },
+   {
+    "w": "pharmacology",
+    "n": 3
+   },
+   {
+    "w": "nightfall",
+    "n": 3
+   },
+   {
+    "w": "mysteriously",
+    "n": 3
+   },
+   {
+    "w": "manifestations",
+    "n": 3
+   },
+   {
+    "w": "layman",
+    "n": 3
+   },
+   {
+    "w": "intolerable",
+    "n": 3
+   },
+   {
+    "w": "hospitalization",
+    "n": 3
+   },
+   {
+    "w": "cruelly",
+    "n": 3
+   },
+   {
+    "w": "alleviation",
+    "n": 3
+   },
+   {
+    "w": "afternoons",
+    "n": 3
+   },
+   {
+    "w": "afflicted",
+    "n": 3
+   }
+  ]
+ },
+ "arc": {
+  "points": [
+   0.288,
+   0.506,
+   0.673,
+   0.782,
+   0.876,
+   1.119,
+   1.362,
+   1.569,
+   1.566,
+   1.541,
+   1.467,
+   1.398,
+   1.352,
+   1.261,
+   1.16,
+   1.061,
+   0.929,
+   0.915,
+   0.864,
+   0.79,
+   0.662,
+   0.546,
+   0.484,
+   0.384,
+   0.223,
+   0.136,
+   -0.047,
+   -0.194,
+   -0.281,
+   -0.369,
+   -0.538,
+   -0.8,
+   -1.012,
+   -1.193,
+   -1.45,
+   -1.605,
+   -1.701,
+   -1.853,
+   -1.943,
+   -1.918,
+   -1.75,
+   -1.615,
+   -1.401,
+   -1.119,
+   -0.846,
+   -0.628,
+   -0.443,
+   -0.29,
+   -0.185,
+   -0.168,
+   -0.108,
+   -0.181,
+   -0.314,
+   -0.469,
+   -0.592,
+   -0.608,
+   -0.529,
+   -0.474,
+   -0.393,
+   -0.386,
+   -0.287,
+   -0.137,
+   0.043,
+   0.177,
+   0.264,
+   0.198,
+   0.167,
+   0.15,
+   0.201,
+   0.272,
+   0.39,
+   0.458,
+   0.496,
+   0.492,
+   0.649,
+   0.738,
+   0.791,
+   0.866,
+   0.912,
+   0.867,
+   0.886,
+   1.017,
+   1.18,
+   1.149,
+   1.226,
+   1.251,
+   1.153,
+   0.955,
+   0.696,
+   0.31,
+   -0.188,
+   -0.622,
+   -0.915,
+   -1.321,
+   -1.616,
+   -1.764,
+   -1.903,
+   -1.972,
+   -1.941,
+   -1.801
+  ],
+  "chapter_marks": [],
+  "method": "VADER word sentiment on each page's word counts (no text), 100 equal slices, smoothed, z-scored"
+ }
+}

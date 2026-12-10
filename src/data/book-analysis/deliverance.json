@@ -1,0 +1,531 @@
+{
+ "slug": "deliverance",
+ "source": {
+  "name": "HathiTrust",
+  "id": "mdp.39015038911056",
+  "title": "Deliverance /",
+  "url": "https://babel.hathitrust.org/cgi/pt?id=mdp.39015038911056",
+  "edition": "1970"
+ },
+ "method": "word-counts",
+ "auto": true,
+ "role": "page",
+ "label": null,
+ "words": 83194,
+ "sentences": 5833,
+ "pages": 285,
+ "hours_silent": 5.5,
+ "hours_aloud": 9.2,
+ "difficulty": {
+  "fk_grade": 4.7,
+  "words_per_sentence": 14.3,
+  "median_sentence": null,
+  "long_sentence_share": null,
+  "syllables_per_word": 1.25
+ },
+ "dialogue_share": null,
+ "generated": "2026-12-10",
+ "vocabulary": {
+  "unique_words": 5839,
+  "ttr_1000": 0.375,
+  "rare_share": 0.0177,
+  "distinctive": [
+   {
+    "w": "broadheads",
+    "n": 10
+   },
+   {
+    "w": "broadhead",
+    "n": 9
+   },
+   {
+    "w": "bowstring",
+    "n": 8
+   },
+   {
+    "w": "downriver",
+    "n": 21
+   },
+   {
+    "w": "canoe",
+    "n": 160
+   },
+   {
+    "w": "goddamned",
+    "n": 22
+   },
+   {
+    "w": "crevice",
+    "n": 8
+   },
+   {
+    "w": "upriver",
+    "n": 8
+   },
+   {
+    "w": "canoes",
+    "n": 17
+   },
+   {
+    "w": "yonder",
+    "n": 14
+   },
+   {
+    "w": "rapids",
+    "n": 64
+   },
+   {
+    "w": "quiver",
+    "n": 9
+   },
+   {
+    "w": "broadside",
+    "n": 9
+   },
+   {
+    "w": "paddle",
+    "n": 36
+   },
+   {
+    "w": "gorge",
+    "n": 25
+   },
+   {
+    "w": "downstream",
+    "n": 32
+   },
+   {
+    "w": "archery",
+    "n": 13
+   },
+   {
+    "w": "nylon",
+    "n": 18
+   },
+   {
+    "w": "upstream",
+    "n": 24
+   },
+   {
+    "w": "crawled",
+    "n": 12
+   },
+   {
+    "w": "leaned",
+    "n": 16
+   },
+   {
+    "w": "arrow",
+    "n": 83
+   },
+   {
+    "w": "straightened",
+    "n": 8
+   },
+   {
+    "w": "boulders",
+    "n": 8
+   }
+  ],
+  "words_to_know": [
+   {
+    "w": "goddamned",
+    "n": 22
+   },
+   {
+    "w": "downriver",
+    "n": 21
+   },
+   {
+    "w": "canoes",
+    "n": 17
+   },
+   {
+    "w": "yonder",
+    "n": 14
+   },
+   {
+    "w": "archery",
+    "n": 13
+   },
+   {
+    "w": "crawled",
+    "n": 12
+   },
+   {
+    "w": "shone",
+    "n": 9
+   },
+   {
+    "w": "quiver",
+    "n": 9
+   },
+   {
+    "w": "broadside",
+    "n": 9
+   },
+   {
+    "w": "broadhead",
+    "n": 9
+   },
+   {
+    "w": "upriver",
+    "n": 8
+   },
+   {
+    "w": "straightened",
+    "n": 8
+   },
+   {
+    "w": "crevice",
+    "n": 8
+   },
+   {
+    "w": "boulders",
+    "n": 8
+   },
+   {
+    "w": "trembling",
+    "n": 7
+   },
+   {
+    "w": "slant",
+    "n": 7
+   },
+   {
+    "w": "patrolman",
+    "n": 7
+   },
+   {
+    "w": "glanced",
+    "n": 7
+   },
+   {
+    "w": "banjo",
+    "n": 7
+   },
+   {
+    "w": "overhang",
+    "n": 6
+   },
+   {
+    "w": "leapt",
+    "n": 6
+   },
+   {
+    "w": "jerked",
+    "n": 6
+   },
+   {
+    "w": "hollered",
+    "n": 6
+   },
+   {
+    "w": "eyelids",
+    "n": 6
+   },
+   {
+    "w": "crouched",
+    "n": 6
+   },
+   {
+    "w": "braced",
+    "n": 6
+   },
+   {
+    "w": "willows",
+    "n": 5
+   },
+   {
+    "w": "wavering",
+    "n": 5
+   },
+   {
+    "w": "twigs",
+    "n": 5
+   },
+   {
+    "w": "swayed",
+    "n": 5
+   }
+  ]
+ },
+ "arc": {
+  "points": [
+   2.3,
+   2.321,
+   2.322,
+   2.321,
+   2.303,
+   2.26,
+   2.206,
+   2.15,
+   2.067,
+   1.953,
+   1.758,
+   1.55,
+   1.335,
+   1.152,
+   0.957,
+   0.757,
+   0.651,
+   0.559,
+   0.496,
+   0.487,
+   0.474,
+   0.484,
+   0.461,
+   0.484,
+   0.586,
+   0.567,
+   0.543,
+   0.553,
+   0.579,
+   0.667,
+   0.709,
+   0.709,
+   0.684,
+   0.534,
+   0.41,
+   0.274,
+   0.052,
+   -0.202,
+   -0.486,
+   -0.736,
+   -0.891,
+   -1.066,
+   -1.161,
+   -1.207,
+   -1.211,
+   -1.147,
+   -1.081,
+   -1.031,
+   -0.986,
+   -0.936,
+   -0.865,
+   -0.786,
+   -0.72,
+   -0.643,
+   -0.572,
+   -0.463,
+   -0.353,
+   -0.223,
+   -0.172,
+   -0.124,
+   -0.127,
+   -0.126,
+   -0.159,
+   -0.213,
+   -0.328,
+   -0.442,
+   -0.591,
+   -0.721,
+   -0.841,
+   -0.905,
+   -0.967,
+   -1.041,
+   -1.131,
+   -1.14,
+   -1.154,
+   -1.131,
+   -1.084,
+   -1.031,
+   -1.01,
+   -0.988,
+   -0.95,
+   -0.828,
+   -0.712,
+   -0.555,
+   -0.43,
+   -0.311,
+   -0.242,
+   -0.191,
+   -0.148,
+   -0.103,
+   -0.142,
+   -0.213,
+   -0.328,
+   -0.408,
+   -0.47,
+   -0.468,
+   -0.478,
+   -0.494,
+   -0.516,
+   -0.498
+  ],
+  "chapter_marks": [],
+  "method": "VADER word sentiment on each page's word counts (no text), 100 equal slices, smoothed, z-scored"
+ },
+ "cast": {
+  "nodes": [
+   {
+    "id": "Lewis",
+    "mentions": 388,
+    "first_chapter": 1,
+    "by_chapter": [
+     42,
+     41,
+     74,
+     34,
+     87,
+     32,
+     10,
+     18,
+     30,
+     20
+    ]
+   },
+   {
+    "id": "Bobby",
+    "mentions": 226,
+    "first_chapter": 1,
+    "by_chapter": [
+     7,
+     7,
+     21,
+     46,
+     39,
+     19,
+     13,
+     31,
+     27,
+     16
+    ]
+   },
+   {
+    "id": "Martha",
+    "mentions": 37,
+    "first_chapter": 1,
+    "by_chapter": [
+     8,
+     8,
+     3,
+     1,
+     1,
+     0,
+     3,
+     0,
+     1,
+     12
+    ]
+   },
+   {
+    "id": "Thad",
+    "mentions": 20,
+    "first_chapter": 1,
+    "by_chapter": [
+     15,
+     1,
+     0,
+     1,
+     0,
+     1,
+     0,
+     1,
+     0,
+     1
+    ]
+   },
+   {
+    "id": "Aintry",
+    "mentions": 17,
+    "first_chapter": 1,
+    "by_chapter": [
+     2,
+     3,
+     2,
+     5,
+     2,
+     0,
+     0,
+     0,
+     1,
+     2
+    ]
+   },
+   {
+    "id": "Dean",
+    "mentions": 15,
+    "first_chapter": 1,
+    "by_chapter": [
+     3,
+     6,
+     2,
+     0,
+     1,
+     1,
+     1,
+     0,
+     0,
+     1
+    ]
+   },
+   {
+    "id": "Griner",
+    "mentions": 15,
+    "first_chapter": 3,
+    "by_chapter": [
+     0,
+     0,
+     13,
+     0,
+     0,
+     0,
+     0,
+     0,
+     1,
+     1
+    ]
+   }
+  ],
+  "edges": [
+   {
+    "a": "Bobby",
+    "b": "Lewis",
+    "w": 86
+   },
+   {
+    "a": "Lewis",
+    "b": "Martha",
+    "w": 14
+   },
+   {
+    "a": "Dean",
+    "b": "Lewis",
+    "w": 10
+   },
+   {
+    "a": "Aintry",
+    "b": "Lewis",
+    "w": 8
+   },
+   {
+    "a": "Griner",
+    "b": "Lewis",
+    "w": 8
+   },
+   {
+    "a": "Aintry",
+    "b": "Bobby",
+    "w": 7
+   },
+   {
+    "a": "Dean",
+    "b": "Martha",
+    "w": 7
+   },
+   {
+    "a": "Bobby",
+    "b": "Martha",
+    "w": 4
+   },
+   {
+    "a": "Bobby",
+    "b": "Dean",
+    "w": 3
+   }
+  ],
+  "slices": 10,
+  "method": "The most-named proper nouns in HathiTrust's per-page word counts (can include places). Two are linked when named on the same page 3+ times. Columns are tenths of the book."
+ }
+}

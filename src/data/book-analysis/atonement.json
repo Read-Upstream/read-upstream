@@ -1,0 +1,881 @@
+{
+ "slug": "atonement",
+ "source": {
+  "name": "HathiTrust",
+  "id": "mdp.39015056229316",
+  "title": "Atonement /",
+  "url": "https://babel.hathitrust.org/cgi/pt?id=mdp.39015056229316",
+  "edition": "2001"
+ },
+ "method": "word-counts",
+ "auto": true,
+ "role": "page",
+ "label": null,
+ "words": 124718,
+ "sentences": 8332,
+ "pages": 380,
+ "hours_silent": 8.3,
+ "hours_aloud": 13.9,
+ "difficulty": {
+  "fk_grade": 6.3,
+  "words_per_sentence": 15.0,
+  "median_sentence": null,
+  "long_sentence_share": null,
+  "syllables_per_word": 1.36
+ },
+ "dialogue_share": null,
+ "generated": "2026-12-10",
+ "vocabulary": {
+  "unique_words": 10956,
+  "ttr_1000": 0.455,
+  "rare_share": 0.0366,
+  "distinctive": [
+   {
+    "w": "corporals",
+    "n": 38
+   },
+   {
+    "w": "probationers",
+    "n": 15
+   },
+   {
+    "w": "greatcoat",
+    "n": 8
+   },
+   {
+    "w": "bedpan",
+    "n": 8
+   },
+   {
+    "w": "freckled",
+    "n": 11
+   },
+   {
+    "w": "forefinger",
+    "n": 8
+   },
+   {
+    "w": "lorries",
+    "n": 20
+   },
+   {
+    "w": "murmured",
+    "n": 9
+   },
+   {
+    "w": "murmuring",
+    "n": 10
+   },
+   {
+    "w": "nettles",
+    "n": 9
+   },
+   {
+    "w": "porters",
+    "n": 11
+   },
+   {
+    "w": "vase",
+    "n": 43
+   },
+   {
+    "w": "glanced",
+    "n": 18
+   },
+   {
+    "w": "hurried",
+    "n": 15
+   },
+   {
+    "w": "lavatory",
+    "n": 8
+   },
+   {
+    "w": "landlady",
+    "n": 8
+   },
+   {
+    "w": "tiredness",
+    "n": 8
+   },
+   {
+    "w": "paused",
+    "n": 22
+   },
+   {
+    "w": "longed",
+    "n": 10
+   },
+   {
+    "w": "faintly",
+    "n": 9
+   },
+   {
+    "w": "gripped",
+    "n": 11
+   },
+   {
+    "w": "scrubbed",
+    "n": 8
+   },
+   {
+    "w": "sensed",
+    "n": 16
+   },
+   {
+    "w": "leaned",
+    "n": 19
+   }
+  ],
+  "words_to_know": [
+   {
+    "w": "corporals",
+    "n": 38
+   },
+   {
+    "w": "lorries",
+    "n": 20
+   },
+   {
+    "w": "glanced",
+    "n": 18
+   },
+   {
+    "w": "hurried",
+    "n": 15
+   },
+   {
+    "w": "stretcher",
+    "n": 11
+   },
+   {
+    "w": "porters",
+    "n": 11
+   },
+   {
+    "w": "maniac",
+    "n": 11
+   },
+   {
+    "w": "gripped",
+    "n": 11
+   },
+   {
+    "w": "freckled",
+    "n": 11
+   },
+   {
+    "w": "obscured",
+    "n": 10
+   },
+   {
+    "w": "murmuring",
+    "n": 10
+   },
+   {
+    "w": "longed",
+    "n": 10
+   },
+   {
+    "w": "nettles",
+    "n": 9
+   },
+   {
+    "w": "murmured",
+    "n": 9
+   },
+   {
+    "w": "faintly",
+    "n": 9
+   },
+   {
+    "w": "unfolded",
+    "n": 8
+   },
+   {
+    "w": "tiredness",
+    "n": 8
+   },
+   {
+    "w": "tightened",
+    "n": 8
+   },
+   {
+    "w": "straining",
+    "n": 8
+   },
+   {
+    "w": "scrubbed",
+    "n": 8
+   },
+   {
+    "w": "propped",
+    "n": 8
+   },
+   {
+    "w": "lavatory",
+    "n": 8
+   },
+   {
+    "w": "landlady",
+    "n": 8
+   },
+   {
+    "w": "forefinger",
+    "n": 8
+   },
+   {
+    "w": "emptying",
+    "n": 8
+   },
+   {
+    "w": "unease",
+    "n": 7
+   },
+   {
+    "w": "typewriter",
+    "n": 7
+   },
+   {
+    "w": "suitcases",
+    "n": 7
+   },
+   {
+    "w": "sluice",
+    "n": 7
+   },
+   {
+    "w": "shrapnel",
+    "n": 7
+   }
+  ]
+ },
+ "arc": {
+  "points": [
+   1.196,
+   1.06,
+   0.919,
+   0.751,
+   0.649,
+   0.415,
+   0.2,
+   0.085,
+   0.048,
+   -0.008,
+   -0.024,
+   0.008,
+   0.124,
+   0.247,
+   0.461,
+   0.795,
+   1.007,
+   1.174,
+   1.384,
+   1.626,
+   1.872,
+   2.047,
+   2.125,
+   2.04,
+   1.777,
+   1.54,
+   1.285,
+   0.997,
+   0.652,
+   0.238,
+   -0.1,
+   -0.349,
+   -0.467,
+   -0.538,
+   -0.597,
+   -0.64,
+   -0.64,
+   -0.6,
+   -0.455,
+   -0.333,
+   -0.243,
+   -0.273,
+   -0.234,
+   -0.149,
+   -0.089,
+   -0.049,
+   -0.028,
+   -0.133,
+   -0.25,
+   -0.418,
+   -0.458,
+   -0.542,
+   -0.676,
+   -0.67,
+   -0.743,
+   -0.882,
+   -0.948,
+   -1.075,
+   -1.124,
+   -1.224,
+   -1.334,
+   -1.463,
+   -1.763,
+   -1.949,
+   -2.001,
+   -2.018,
+   -1.92,
+   -1.848,
+   -1.743,
+   -1.628,
+   -1.478,
+   -1.22,
+   -0.994,
+   -0.827,
+   -0.638,
+   -0.411,
+   -0.112,
+   0.073,
+   0.315,
+   0.606,
+   0.802,
+   1.011,
+   1.151,
+   1.13,
+   0.924,
+   0.612,
+   0.408,
+   0.148,
+   -0.143,
+   -0.315,
+   -0.467,
+   -0.469,
+   -0.317,
+   -0.045,
+   0.301,
+   0.7,
+   0.916,
+   1.168,
+   1.407,
+   1.664
+  ],
+  "chapter_marks": [],
+  "method": "VADER word sentiment on each page's word counts (no text), 100 equal slices, smoothed, z-scored"
+ },
+ "cast": {
+  "nodes": [
+   {
+    "id": "Briony",
+    "mentions": 464,
+    "first_chapter": 1,
+    "by_chapter": [
+     68,
+     38,
+     29,
+     65,
+     83,
+     3,
+     7,
+     65,
+     63,
+     43
+    ]
+   },
+   {
+    "id": "Cecilia",
+    "mentions": 249,
+    "first_chapter": 1,
+    "by_chapter": [
+     23,
+     42,
+     37,
+     29,
+     35,
+     4,
+     8,
+     8,
+     15,
+     48
+    ]
+   },
+   {
+    "id": "Lola",
+    "mentions": 175,
+    "first_chapter": 1,
+    "by_chapter": [
+     35,
+     28,
+     0,
+     45,
+     42,
+     0,
+     0,
+     5,
+     11,
+     9
+    ]
+   },
+   {
+    "id": "Robbie",
+    "mentions": 168,
+    "first_chapter": 1,
+    "by_chapter": [
+     21,
+     9,
+     21,
+     43,
+     31,
+     5,
+     0,
+     4,
+     2,
+     32
+    ]
+   },
+   {
+    "id": "Turner",
+    "mentions": 141,
+    "first_chapter": 1,
+    "by_chapter": [
+     3,
+     5,
+     3,
+     2,
+     7,
+     52,
+     62,
+     5,
+     0,
+     2
+    ]
+   },
+   {
+    "id": "Leon",
+    "mentions": 130,
+    "first_chapter": 1,
+    "by_chapter": [
+     10,
+     33,
+     33,
+     19,
+     26,
+     2,
+     0,
+     1,
+     0,
+     6
+    ]
+   },
+   {
+    "id": "Emily",
+    "mentions": 90,
+    "first_chapter": 1,
+    "by_chapter": [
+     4,
+     16,
+     11,
+     34,
+     16,
+     0,
+     1,
+     2,
+     1,
+     5
+    ]
+   },
+   {
+    "id": "Tallis",
+    "mentions": 86,
+    "first_chapter": 1,
+    "by_chapter": [
+     16,
+     6,
+     17,
+     11,
+     12,
+     1,
+     2,
+     8,
+     12,
+     1
+    ]
+   },
+   {
+    "id": "Marshall",
+    "mentions": 82,
+    "first_chapter": 1,
+    "by_chapter": [
+     2,
+     28,
+     3,
+     19,
+     9,
+     0,
+     0,
+     2,
+     10,
+     9
+    ]
+   },
+   {
+    "id": "Pierrot",
+    "mentions": 48,
+    "first_chapter": 1,
+    "by_chapter": [
+     17,
+     12,
+     4,
+     5,
+     1,
+     0,
+     0,
+     1,
+     1,
+     7
+    ]
+   },
+   {
+    "id": "Betty",
+    "mentions": 48,
+    "first_chapter": 1,
+    "by_chapter": [
+     6,
+     5,
+     15,
+     5,
+     10,
+     0,
+     0,
+     4,
+     3,
+     0
+    ]
+   },
+   {
+    "id": "Jackson",
+    "mentions": 46,
+    "first_chapter": 1,
+    "by_chapter": [
+     17,
+     13,
+     5,
+     7,
+     1,
+     0,
+     0,
+     1,
+     1,
+     1
+    ]
+   }
+  ],
+  "edges": [
+   {
+    "a": "Briony",
+    "b": "Cecilia",
+    "w": 87
+   },
+   {
+    "a": "Cecilia",
+    "b": "Robbie",
+    "w": 61
+   },
+   {
+    "a": "Briony",
+    "b": "Lola",
+    "w": 57
+   },
+   {
+    "a": "Briony",
+    "b": "Robbie",
+    "w": 55
+   },
+   {
+    "a": "Cecilia",
+    "b": "Leon",
+    "w": 48
+   },
+   {
+    "a": "Briony",
+    "b": "Leon",
+    "w": 43
+   },
+   {
+    "a": "Briony",
+    "b": "Tallis",
+    "w": 41
+   },
+   {
+    "a": "Briony",
+    "b": "Emily",
+    "w": 39
+   },
+   {
+    "a": "Cecilia",
+    "b": "Emily",
+    "w": 37
+   },
+   {
+    "a": "Cecilia",
+    "b": "Marshall",
+    "w": 32
+   },
+   {
+    "a": "Cecilia",
+    "b": "Tallis",
+    "w": 29
+   },
+   {
+    "a": "Cecilia",
+    "b": "Lola",
+    "w": 27
+   },
+   {
+    "a": "Briony",
+    "b": "Marshall",
+    "w": 27
+   },
+   {
+    "a": "Leon",
+    "b": "Marshall",
+    "w": 25
+   },
+   {
+    "a": "Lola",
+    "b": "Marshall",
+    "w": 25
+   },
+   {
+    "a": "Leon",
+    "b": "Tallis",
+    "w": 24
+   },
+   {
+    "a": "Emily",
+    "b": "Leon",
+    "w": 23
+   },
+   {
+    "a": "Briony",
+    "b": "Jackson",
+    "w": 23
+   },
+   {
+    "a": "Jackson",
+    "b": "Pierrot",
+    "w": 23
+   },
+   {
+    "a": "Leon",
+    "b": "Robbie",
+    "w": 23
+   },
+   {
+    "a": "Betty",
+    "b": "Briony",
+    "w": 22
+   },
+   {
+    "a": "Emily",
+    "b": "Tallis",
+    "w": 21
+   },
+   {
+    "a": "Jackson",
+    "b": "Lola",
+    "w": 21
+   },
+   {
+    "a": "Robbie",
+    "b": "Tallis",
+    "w": 20
+   },
+   {
+    "a": "Emily",
+    "b": "Robbie",
+    "w": 20
+   },
+   {
+    "a": "Betty",
+    "b": "Cecilia",
+    "w": 19
+   },
+   {
+    "a": "Marshall",
+    "b": "Robbie",
+    "w": 19
+   },
+   {
+    "a": "Lola",
+    "b": "Robbie",
+    "w": 19
+   },
+   {
+    "a": "Leon",
+    "b": "Lola",
+    "w": 18
+   },
+   {
+    "a": "Emily",
+    "b": "Lola",
+    "w": 18
+   },
+   {
+    "a": "Briony",
+    "b": "Pierrot",
+    "w": 17
+   },
+   {
+    "a": "Lola",
+    "b": "Pierrot",
+    "w": 17
+   },
+   {
+    "a": "Emily",
+    "b": "Marshall",
+    "w": 17
+   },
+   {
+    "a": "Robbie",
+    "b": "Turner",
+    "w": 16
+   },
+   {
+    "a": "Betty",
+    "b": "Emily",
+    "w": 15
+   },
+   {
+    "a": "Cecilia",
+    "b": "Turner",
+    "w": 13
+   },
+   {
+    "a": "Marshall",
+    "b": "Tallis",
+    "w": 13
+   },
+   {
+    "a": "Betty",
+    "b": "Tallis",
+    "w": 13
+   },
+   {
+    "a": "Lola",
+    "b": "Tallis",
+    "w": 12
+   },
+   {
+    "a": "Jackson",
+    "b": "Leon",
+    "w": 12
+   },
+   {
+    "a": "Betty",
+    "b": "Leon",
+    "w": 12
+   },
+   {
+    "a": "Cecilia",
+    "b": "Jackson",
+    "w": 12
+   },
+   {
+    "a": "Briony",
+    "b": "Turner",
+    "w": 12
+   },
+   {
+    "a": "Pierrot",
+    "b": "Tallis",
+    "w": 10
+   },
+   {
+    "a": "Jackson",
+    "b": "Tallis",
+    "w": 10
+   },
+   {
+    "a": "Betty",
+    "b": "Lola",
+    "w": 10
+   },
+   {
+    "a": "Betty",
+    "b": "Robbie",
+    "w": 10
+   },
+   {
+    "a": "Betty",
+    "b": "Marshall",
+    "w": 10
+   },
+   {
+    "a": "Betty",
+    "b": "Jackson",
+    "w": 10
+   },
+   {
+    "a": "Leon",
+    "b": "Pierrot",
+    "w": 9
+   },
+   {
+    "a": "Cecilia",
+    "b": "Pierrot",
+    "w": 9
+   },
+   {
+    "a": "Betty",
+    "b": "Pierrot",
+    "w": 9
+   },
+   {
+    "a": "Jackson",
+    "b": "Marshall",
+    "w": 9
+   },
+   {
+    "a": "Marshall",
+    "b": "Pierrot",
+    "w": 8
+   },
+   {
+    "a": "Jackson",
+    "b": "Robbie",
+    "w": 7
+   },
+   {
+    "a": "Emily",
+    "b": "Jackson",
+    "w": 6
+   },
+   {
+    "a": "Tallis",
+    "b": "Turner",
+    "w": 5
+   },
+   {
+    "a": "Emily",
+    "b": "Pierrot",
+    "w": 5
+   },
+   {
+    "a": "Leon",
+    "b": "Turner",
+    "w": 4
+   },
+   {
+    "a": "Pierrot",
+    "b": "Robbie",
+    "w": 4
+   },
+   {
+    "a": "Emily",
+    "b": "Turner",
+    "w": 4
+   },
+   {
+    "a": "Marshall",
+    "b": "Turner",
+    "w": 3
+   }
+  ],
+  "slices": 10,
+  "method": "The most-named proper nouns in HathiTrust's per-page word counts (can include places). Two are linked when named on the same page 3+ times. Columns are tenths of the book."
+ }
+}

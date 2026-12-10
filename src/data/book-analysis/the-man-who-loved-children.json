@@ -1,0 +1,881 @@
+{
+ "slug": "the-man-who-loved-children",
+ "source": {
+  "name": "HathiTrust",
+  "id": "inu.32000009260748",
+  "title": "The man who loved children.",
+  "url": "https://babel.hathitrust.org/cgi/pt?id=inu.32000009260748",
+  "edition": "1940"
+ },
+ "method": "word-counts",
+ "auto": true,
+ "role": "page",
+ "label": null,
+ "words": 188855,
+ "sentences": 11261,
+ "pages": 527,
+ "hours_silent": 12.6,
+ "hours_aloud": 21.0,
+ "difficulty": {
+  "fk_grade": 6.7,
+  "words_per_sentence": 16.8,
+  "median_sentence": null,
+  "long_sentence_share": null,
+  "syllables_per_word": 1.33
+ },
+ "dialogue_share": null,
+ "generated": "2026-12-10",
+ "vocabulary": {
+  "unique_words": 14007,
+  "ttr_1000": 0.429,
+  "rare_share": 0.0436,
+  "distinctive": [
+   {
+    "w": "washhouse",
+    "n": 22
+   },
+   {
+    "w": "oilcloth",
+    "n": 8
+   },
+   {
+    "w": "nuffin",
+    "n": 10
+   },
+   {
+    "w": "sunroom",
+    "n": 9
+   },
+   {
+    "w": "shrieked",
+    "n": 18
+   },
+   {
+    "w": "indignantly",
+    "n": 11
+   },
+   {
+    "w": "whut",
+    "n": 8
+   },
+   {
+    "w": "marlin",
+    "n": 54
+   },
+   {
+    "w": "sulky",
+    "n": 9
+   },
+   {
+    "w": "grumbled",
+    "n": 12
+   },
+   {
+    "w": "inquired",
+    "n": 37
+   },
+   {
+    "w": "grinned",
+    "n": 29
+   },
+   {
+    "w": "veranda",
+    "n": 27
+   },
+   {
+    "w": "sternly",
+    "n": 13
+   },
+   {
+    "w": "tuan",
+    "n": 15
+   },
+   {
+    "w": "wretch",
+    "n": 19
+   },
+   {
+    "w": "muttered",
+    "n": 19
+   },
+   {
+    "w": "blushed",
+    "n": 11
+   },
+   {
+    "w": "cheerfully",
+    "n": 24
+   },
+   {
+    "w": "wobbles",
+    "n": 8
+   },
+   {
+    "w": "offal",
+    "n": 8
+   },
+   {
+    "w": "whined",
+    "n": 9
+   },
+   {
+    "w": "impatiently",
+    "n": 13
+   },
+   {
+    "w": "sullen",
+    "n": 12
+   }
+  ],
+  "words_to_know": [
+   {
+    "w": "marlin",
+    "n": 54
+   },
+   {
+    "w": "inquired",
+    "n": 37
+   },
+   {
+    "w": "grinned",
+    "n": 29
+   },
+   {
+    "w": "veranda",
+    "n": 27
+   },
+   {
+    "w": "grinning",
+    "n": 26
+   },
+   {
+    "w": "cheerfully",
+    "n": 24
+   },
+   {
+    "w": "flushed",
+    "n": 23
+   },
+   {
+    "w": "stepmother",
+    "n": 21
+   },
+   {
+    "w": "bitterly",
+    "n": 21
+   },
+   {
+    "w": "wretch",
+    "n": 19
+   },
+   {
+    "w": "sighed",
+    "n": 19
+   },
+   {
+    "w": "muttered",
+    "n": 19
+   },
+   {
+    "w": "shrieked",
+    "n": 18
+   },
+   {
+    "w": "giggled",
+    "n": 18
+   },
+   {
+    "w": "solemnly",
+    "n": 16
+   },
+   {
+    "w": "despised",
+    "n": 16
+   },
+   {
+    "w": "shrieking",
+    "n": 15
+   },
+   {
+    "w": "exclaimed",
+    "n": 15
+   },
+   {
+    "w": "whistling",
+    "n": 14
+   },
+   {
+    "w": "sternly",
+    "n": 13
+   },
+   {
+    "w": "impatiently",
+    "n": 13
+   },
+   {
+    "w": "gravely",
+    "n": 13
+   },
+   {
+    "w": "giggling",
+    "n": 13
+   },
+   {
+    "w": "cyanide",
+    "n": 13
+   },
+   {
+    "w": "sullen",
+    "n": 12
+   },
+   {
+    "w": "madly",
+    "n": 12
+   },
+   {
+    "w": "grumbled",
+    "n": 12
+   },
+   {
+    "w": "faintly",
+    "n": 12
+   },
+   {
+    "w": "stinking",
+    "n": 11
+   },
+   {
+    "w": "sorrows",
+    "n": 11
+   }
+  ]
+ },
+ "arc": {
+  "points": [
+   0.766,
+   0.738,
+   0.727,
+   0.696,
+   0.695,
+   0.682,
+   0.588,
+   0.542,
+   0.461,
+   0.338,
+   0.288,
+   0.236,
+   0.193,
+   0.118,
+   0.058,
+   0.049,
+   -0.021,
+   -0.062,
+   -0.107,
+   -0.196,
+   -0.268,
+   -0.363,
+   -0.46,
+   -0.579,
+   -0.694,
+   -0.758,
+   -0.853,
+   -0.885,
+   -0.888,
+   -0.985,
+   -1.002,
+   -0.984,
+   -0.86,
+   -0.722,
+   -0.543,
+   -0.263,
+   0.012,
+   0.273,
+   0.689,
+   1.083,
+   1.438,
+   1.676,
+   1.876,
+   2.033,
+   2.042,
+   2.011,
+   1.943,
+   1.758,
+   1.528,
+   1.306,
+   1.148,
+   0.993,
+   0.781,
+   0.669,
+   0.536,
+   0.429,
+   0.343,
+   0.305,
+   0.29,
+   0.24,
+   0.232,
+   0.353,
+   0.446,
+   0.561,
+   0.671,
+   0.783,
+   0.858,
+   0.86,
+   0.877,
+   0.833,
+   0.674,
+   0.538,
+   0.442,
+   0.315,
+   0.185,
+   0.013,
+   -0.066,
+   -0.179,
+   -0.298,
+   -0.432,
+   -0.641,
+   -0.853,
+   -0.989,
+   -1.102,
+   -1.164,
+   -1.309,
+   -1.497,
+   -1.628,
+   -1.685,
+   -1.656,
+   -1.647,
+   -1.701,
+   -1.757,
+   -1.806,
+   -1.791,
+   -1.6,
+   -1.538,
+   -1.485,
+   -1.463,
+   -1.438
+  ],
+  "chapter_marks": [],
+  "method": "VADER word sentiment on each page's word counts (no text), 100 equal slices, smoothed, z-scored"
+ },
+ "cast": {
+  "nodes": [
+   {
+    "id": "Sam",
+    "mentions": 1536,
+    "first_chapter": 1,
+    "by_chapter": [
+     173,
+     172,
+     118,
+     53,
+     176,
+     214,
+     143,
+     195,
+     114,
+     178
+    ]
+   },
+   {
+    "id": "Louie",
+    "mentions": 968,
+    "first_chapter": 1,
+    "by_chapter": [
+     80,
+     84,
+     98,
+     160,
+     21,
+     76,
+     121,
+     129,
+     77,
+     122
+    ]
+   },
+   {
+    "id": "Henny",
+    "mentions": 804,
+    "first_chapter": 1,
+    "by_chapter": [
+     104,
+     49,
+     67,
+     136,
+     37,
+     56,
+     76,
+     60,
+     126,
+     93
+    ]
+   },
+   {
+    "id": "Ernie",
+    "mentions": 293,
+    "first_chapter": 1,
+    "by_chapter": [
+     10,
+     43,
+     5,
+     26,
+     11,
+     21,
+     14,
+     92,
+     29,
+     42
+    ]
+   },
+   {
+    "id": "Evie",
+    "mentions": 228,
+    "first_chapter": 1,
+    "by_chapter": [
+     33,
+     37,
+     10,
+     37,
+     9,
+     25,
+     2,
+     22,
+     26,
+     27
+    ]
+   },
+   {
+    "id": "Looloo",
+    "mentions": 221,
+    "first_chapter": 1,
+    "by_chapter": [
+     24,
+     17,
+     26,
+     1,
+     7,
+     21,
+     40,
+     28,
+     11,
+     46
+    ]
+   },
+   {
+    "id": "Bonnie",
+    "mentions": 208,
+    "first_chapter": 1,
+    "by_chapter": [
+     35,
+     41,
+     41,
+     0,
+     25,
+     33,
+     1,
+     0,
+     19,
+     13
+    ]
+   },
+   {
+    "id": "Pollit",
+    "mentions": 132,
+    "first_chapter": 1,
+    "by_chapter": [
+     11,
+     8,
+     8,
+     12,
+     26,
+     14,
+     7,
+     21,
+     8,
+     17
+    ]
+   },
+   {
+    "id": "Saul",
+    "mentions": 126,
+    "first_chapter": 1,
+    "by_chapter": [
+     9,
+     36,
+     6,
+     5,
+     8,
+     21,
+     5,
+     16,
+     9,
+     11
+    ]
+   },
+   {
+    "id": "Hassie",
+    "mentions": 115,
+    "first_chapter": 1,
+    "by_chapter": [
+     4,
+     7,
+     3,
+     50,
+     0,
+     0,
+     14,
+     4,
+     25,
+     8
+    ]
+   },
+   {
+    "id": "Aiden",
+    "mentions": 114,
+    "first_chapter": 7,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     33,
+     73,
+     5,
+     3
+    ]
+   },
+   {
+    "id": "Tommy",
+    "mentions": 104,
+    "first_chapter": 1,
+    "by_chapter": [
+     14,
+     12,
+     5,
+     5,
+     3,
+     7,
+     6,
+     14,
+     13,
+     25
+    ]
+   }
+  ],
+  "edges": [
+   {
+    "a": "Louie",
+    "b": "Sam",
+    "w": 229
+   },
+   {
+    "a": "Henny",
+    "b": "Sam",
+    "w": 205
+   },
+   {
+    "a": "Henny",
+    "b": "Louie",
+    "w": 172
+   },
+   {
+    "a": "Ernie",
+    "b": "Sam",
+    "w": 118
+   },
+   {
+    "a": "Evie",
+    "b": "Sam",
+    "w": 96
+   },
+   {
+    "a": "Ernie",
+    "b": "Louie",
+    "w": 93
+   },
+   {
+    "a": "Looloo",
+    "b": "Sam",
+    "w": 93
+   },
+   {
+    "a": "Evie",
+    "b": "Louie",
+    "w": 83
+   },
+   {
+    "a": "Bonnie",
+    "b": "Sam",
+    "w": 78
+   },
+   {
+    "a": "Looloo",
+    "b": "Louie",
+    "w": 78
+   },
+   {
+    "a": "Pollit",
+    "b": "Sam",
+    "w": 75
+   },
+   {
+    "a": "Ernie",
+    "b": "Henny",
+    "w": 70
+   },
+   {
+    "a": "Sam",
+    "b": "Saul",
+    "w": 69
+   },
+   {
+    "a": "Evie",
+    "b": "Henny",
+    "w": 66
+   },
+   {
+    "a": "Sam",
+    "b": "Tommy",
+    "w": 56
+   },
+   {
+    "a": "Louie",
+    "b": "Pollit",
+    "w": 55
+   },
+   {
+    "a": "Ernie",
+    "b": "Evie",
+    "w": 55
+   },
+   {
+    "a": "Henny",
+    "b": "Pollit",
+    "w": 52
+   },
+   {
+    "a": "Bonnie",
+    "b": "Henny",
+    "w": 50
+   },
+   {
+    "a": "Louie",
+    "b": "Tommy",
+    "w": 48
+   },
+   {
+    "a": "Bonnie",
+    "b": "Louie",
+    "w": 47
+   },
+   {
+    "a": "Hassie",
+    "b": "Henny",
+    "w": 46
+   },
+   {
+    "a": "Louie",
+    "b": "Saul",
+    "w": 42
+   },
+   {
+    "a": "Henny",
+    "b": "Tommy",
+    "w": 41
+   },
+   {
+    "a": "Evie",
+    "b": "Tommy",
+    "w": 38
+   },
+   {
+    "a": "Ernie",
+    "b": "Tommy",
+    "w": 37
+   },
+   {
+    "a": "Ernie",
+    "b": "Saul",
+    "w": 36
+   },
+   {
+    "a": "Ernie",
+    "b": "Looloo",
+    "w": 35
+   },
+   {
+    "a": "Aiden",
+    "b": "Louie",
+    "w": 35
+   },
+   {
+    "a": "Evie",
+    "b": "Saul",
+    "w": 32
+   },
+   {
+    "a": "Henny",
+    "b": "Looloo",
+    "w": 32
+   },
+   {
+    "a": "Henny",
+    "b": "Saul",
+    "w": 30
+   },
+   {
+    "a": "Evie",
+    "b": "Looloo",
+    "w": 30
+   },
+   {
+    "a": "Bonnie",
+    "b": "Evie",
+    "w": 27
+   },
+   {
+    "a": "Aiden",
+    "b": "Sam",
+    "w": 27
+   },
+   {
+    "a": "Hassie",
+    "b": "Sam",
+    "w": 26
+   },
+   {
+    "a": "Hassie",
+    "b": "Louie",
+    "w": 26
+   },
+   {
+    "a": "Bonnie",
+    "b": "Pollit",
+    "w": 20
+   },
+   {
+    "a": "Looloo",
+    "b": "Saul",
+    "w": 19
+   },
+   {
+    "a": "Ernie",
+    "b": "Pollit",
+    "w": 19
+   },
+   {
+    "a": "Aiden",
+    "b": "Henny",
+    "w": 19
+   },
+   {
+    "a": "Evie",
+    "b": "Pollit",
+    "w": 18
+   },
+   {
+    "a": "Bonnie",
+    "b": "Tommy",
+    "w": 17
+   },
+   {
+    "a": "Saul",
+    "b": "Tommy",
+    "w": 17
+   },
+   {
+    "a": "Evie",
+    "b": "Hassie",
+    "w": 16
+   },
+   {
+    "a": "Bonnie",
+    "b": "Ernie",
+    "w": 16
+   },
+   {
+    "a": "Bonnie",
+    "b": "Looloo",
+    "w": 15
+   },
+   {
+    "a": "Looloo",
+    "b": "Tommy",
+    "w": 15
+   },
+   {
+    "a": "Pollit",
+    "b": "Tommy",
+    "w": 13
+   },
+   {
+    "a": "Aiden",
+    "b": "Ernie",
+    "w": 13
+   },
+   {
+    "a": "Pollit",
+    "b": "Saul",
+    "w": 12
+   },
+   {
+    "a": "Aiden",
+    "b": "Pollit",
+    "w": 11
+   },
+   {
+    "a": "Bonnie",
+    "b": "Saul",
+    "w": 10
+   },
+   {
+    "a": "Ernie",
+    "b": "Hassie",
+    "w": 9
+   },
+   {
+    "a": "Hassie",
+    "b": "Pollit",
+    "w": 8
+   },
+   {
+    "a": "Looloo",
+    "b": "Pollit",
+    "w": 8
+   },
+   {
+    "a": "Aiden",
+    "b": "Evie",
+    "w": 8
+   },
+   {
+    "a": "Aiden",
+    "b": "Looloo",
+    "w": 7
+   },
+   {
+    "a": "Hassie",
+    "b": "Tommy",
+    "w": 5
+   },
+   {
+    "a": "Aiden",
+    "b": "Tommy",
+    "w": 5
+   },
+   {
+    "a": "Aiden",
+    "b": "Saul",
+    "w": 4
+   },
+   {
+    "a": "Aiden",
+    "b": "Hassie",
+    "w": 3
+   }
+  ],
+  "slices": 10,
+  "method": "The most-named proper nouns in HathiTrust's per-page word counts (can include places). Two are linked when named on the same page 3+ times. Columns are tenths of the book."
+ }
+}

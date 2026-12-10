@@ -1,0 +1,624 @@
+{
+ "slug": "a-brief-history-of-time",
+ "source": {
+  "name": "HathiTrust",
+  "id": "mdp.49015000121633",
+  "title": "A brief history of time : from the big bang to black holes /",
+  "url": "https://babel.hathitrust.org/cgi/pt?id=mdp.49015000121633",
+  "edition": "1988"
+ },
+ "method": "word-counts",
+ "auto": true,
+ "role": "page",
+ "label": null,
+ "words": 61497,
+ "sentences": 2642,
+ "pages": 204,
+ "hours_silent": 4.1,
+ "hours_aloud": 6.8,
+ "difficulty": {
+  "fk_grade": 11.7,
+  "words_per_sentence": 23.3,
+  "median_sentence": null,
+  "long_sentence_share": null,
+  "syllables_per_word": 1.54
+ },
+ "dialogue_share": null,
+ "generated": "2026-12-10",
+ "vocabulary": {
+  "unique_words": 4387,
+  "ttr_1000": 0.362,
+  "rare_share": 0.0212,
+  "distinctive": [
+   {
+    "w": "antiparticles",
+    "n": 15
+   },
+   {
+    "w": "antiparticle",
+    "n": 18
+   },
+   {
+    "w": "anthropic",
+    "n": 23
+   },
+   {
+    "w": "singularities",
+    "n": 31
+   },
+   {
+    "w": "infinities",
+    "n": 10
+   },
+   {
+    "w": "quarks",
+    "n": 44
+   },
+   {
+    "w": "relativity",
+    "n": 101
+   },
+   {
+    "w": "singularity",
+    "n": 64
+   },
+   {
+    "w": "gravitational",
+    "n": 106
+   },
+   {
+    "w": "cosmological",
+    "n": 21
+   },
+   {
+    "w": "inflationary",
+    "n": 25
+   },
+   {
+    "w": "thermodynamic",
+    "n": 23
+   },
+   {
+    "w": "protons",
+    "n": 29
+   },
+   {
+    "w": "primordial",
+    "n": 27
+   },
+   {
+    "w": "neutrons",
+    "n": 23
+   },
+   {
+    "w": "repulsion",
+    "n": 8
+   },
+   {
+    "w": "galaxies",
+    "n": 67
+   },
+   {
+    "w": "disordered",
+    "n": 18
+   },
+   {
+    "w": "orbits",
+    "n": 36
+   },
+   {
+    "w": "velocities",
+    "n": 14
+   },
+   {
+    "w": "particles",
+    "n": 192
+   },
+   {
+    "w": "particle",
+    "n": 114
+   },
+   {
+    "w": "determinism",
+    "n": 8
+   },
+   {
+    "w": "universe",
+    "n": 549
+   }
+  ],
+  "words_to_know": [
+   {
+    "w": "singularity",
+    "n": 64
+   },
+   {
+    "w": "quarks",
+    "n": 44
+   },
+   {
+    "w": "singularities",
+    "n": 31
+   },
+   {
+    "w": "protons",
+    "n": 29
+   },
+   {
+    "w": "primordial",
+    "n": 27
+   },
+   {
+    "w": "entropy",
+    "n": 26
+   },
+   {
+    "w": "inflationary",
+    "n": 25
+   },
+   {
+    "w": "thermodynamic",
+    "n": 23
+   },
+   {
+    "w": "neutrons",
+    "n": 23
+   },
+   {
+    "w": "cosmological",
+    "n": 21
+   },
+   {
+    "w": "disordered",
+    "n": 18
+   },
+   {
+    "w": "orbiting",
+    "n": 15
+   },
+   {
+    "w": "velocities",
+    "n": 14
+   },
+   {
+    "w": "curvature",
+    "n": 13
+   },
+   {
+    "w": "zeros",
+    "n": 12
+   },
+   {
+    "w": "quark",
+    "n": 12
+   },
+   {
+    "w": "photons",
+    "n": 12
+   },
+   {
+    "w": "emitting",
+    "n": 12
+   },
+   {
+    "w": "cosmology",
+    "n": 11
+   },
+   {
+    "w": "repulsive",
+    "n": 10
+   },
+   {
+    "w": "infinities",
+    "n": 10
+   },
+   {
+    "w": "wavelengths",
+    "n": 9
+   },
+   {
+    "w": "annihilate",
+    "n": 9
+   },
+   {
+    "w": "universes",
+    "n": 8
+   },
+   {
+    "w": "spectra",
+    "n": 8
+   },
+   {
+    "w": "ripples",
+    "n": 8
+   },
+   {
+    "w": "repulsion",
+    "n": 8
+   },
+   {
+    "w": "nuclei",
+    "n": 8
+   },
+   {
+    "w": "multiplied",
+    "n": 8
+   },
+   {
+    "w": "millionth",
+    "n": 8
+   }
+  ]
+ },
+ "arc": {
+  "points": [
+   2.315,
+   2.177,
+   2.006,
+   1.882,
+   1.722,
+   1.428,
+   1.226,
+   1.08,
+   0.981,
+   0.838,
+   0.768,
+   0.753,
+   0.72,
+   0.853,
+   0.94,
+   0.956,
+   0.994,
+   1.105,
+   1.348,
+   1.46,
+   1.538,
+   1.542,
+   1.393,
+   1.322,
+   1.272,
+   1.129,
+   0.827,
+   0.436,
+   0.183,
+   -0.008,
+   -0.093,
+   -0.122,
+   -0.195,
+   -0.274,
+   -0.278,
+   -0.17,
+   -0.013,
+   0.048,
+   0.02,
+   -0.049,
+   -0.173,
+   -0.311,
+   -0.464,
+   -0.614,
+   -0.748,
+   -0.92,
+   -1.064,
+   -1.077,
+   -1.076,
+   -0.983,
+   -0.883,
+   -0.746,
+   -0.627,
+   -0.601,
+   -0.594,
+   -0.549,
+   -0.599,
+   -0.57,
+   -0.691,
+   -0.689,
+   -0.673,
+   -0.652,
+   -0.545,
+   -0.376,
+   -0.261,
+   -0.083,
+   -0.011,
+   0.264,
+   0.332,
+   0.279,
+   0.189,
+   -0.026,
+   -0.295,
+   -0.642,
+   -1.07,
+   -1.448,
+   -1.873,
+   -2.167,
+   -2.256,
+   -2.284,
+   -2.162,
+   -1.966,
+   -1.559,
+   -1.016,
+   -0.503,
+   -0.077,
+   0.279,
+   0.436,
+   0.562,
+   0.645,
+   0.67,
+   0.535,
+   0.263,
+   0.002,
+   -0.235,
+   -0.346,
+   -0.392,
+   -0.442,
+   -0.532,
+   -0.65
+  ],
+  "chapter_marks": [],
+  "method": "VADER word sentiment on each page's word counts (no text), 100 equal slices, smoothed, z-scored"
+ },
+ "cast": {
+  "nodes": [
+   {
+    "id": "Newton",
+    "mentions": 68,
+    "first_chapter": 1,
+    "by_chapter": [
+     20,
+     20,
+     3,
+     3,
+     2,
+     1,
+     0,
+     0,
+     0,
+     19
+    ]
+   },
+   {
+    "id": "Einstein",
+    "mentions": 57,
+    "first_chapter": 1,
+    "by_chapter": [
+     6,
+     9,
+     6,
+     6,
+     2,
+     2,
+     2,
+     2,
+     4,
+     18
+    ]
+   },
+   {
+    "id": "Friedmann",
+    "mentions": 33,
+    "first_chapter": 3,
+    "by_chapter": [
+     0,
+     0,
+     31,
+     0,
+     0,
+     0,
+     1,
+     0,
+     0,
+     1
+    ]
+   },
+   {
+    "id": "Galileo",
+    "mentions": 30,
+    "first_chapter": 1,
+    "by_chapter": [
+     4,
+     8,
+     0,
+     0,
+     0,
+     0,
+     3,
+     0,
+     0,
+     15
+    ]
+   },
+   {
+    "id": "Aristotle",
+    "mentions": 19,
+    "first_chapter": 1,
+    "by_chapter": [
+     7,
+     6,
+     1,
+     2,
+     0,
+     0,
+     0,
+     0,
+     0,
+     3
+    ]
+   },
+   {
+    "id": "Penrose",
+    "mentions": 18,
+    "first_chapter": 1,
+    "by_chapter": [
+     1,
+     0,
+     10,
+     0,
+     2,
+     3,
+     0,
+     1,
+     0,
+     1
+    ]
+   },
+   {
+    "id": "Cambridge",
+    "mentions": 18,
+    "first_chapter": 1,
+    "by_chapter": [
+     1,
+     0,
+     2,
+     4,
+     2,
+     3,
+     0,
+     1,
+     0,
+     5
+    ]
+   },
+   {
+    "id": "Chandrasekhar",
+    "mentions": 18,
+    "first_chapter": 5,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     0,
+     11,
+     2,
+     0,
+     0,
+     0,
+     5
+    ]
+   },
+   {
+    "id": "John",
+    "mentions": 17,
+    "first_chapter": 4,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     1,
+     2,
+     3,
+     2,
+     0,
+     2,
+     7
+    ]
+   },
+   {
+    "id": "Nobel",
+    "mentions": 16,
+    "first_chapter": 2,
+    "by_chapter": [
+     0,
+     1,
+     1,
+     6,
+     6,
+     0,
+     0,
+     0,
+     1,
+     1
+    ]
+   },
+   {
+    "id": "Hubble",
+    "mentions": 15,
+    "first_chapter": 1,
+    "by_chapter": [
+     2,
+     0,
+     12,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     1
+    ]
+   }
+  ],
+  "edges": [
+   {
+    "a": "Einstein",
+    "b": "Newton",
+    "w": 7
+   },
+   {
+    "a": "Aristotle",
+    "b": "Newton",
+    "w": 7
+   },
+   {
+    "a": "Galileo",
+    "b": "Newton",
+    "w": 5
+   },
+   {
+    "a": "Einstein",
+    "b": "Nobel",
+    "w": 5
+   },
+   {
+    "a": "Cambridge",
+    "b": "Newton",
+    "w": 4
+   },
+   {
+    "a": "Einstein",
+    "b": "Penrose",
+    "w": 4
+   },
+   {
+    "a": "Chandrasekhar",
+    "b": "John",
+    "w": 4
+   },
+   {
+    "a": "Aristotle",
+    "b": "Galileo",
+    "w": 3
+   },
+   {
+    "a": "Newton",
+    "b": "Nobel",
+    "w": 3
+   },
+   {
+    "a": "Hubble",
+    "b": "Newton",
+    "w": 3
+   },
+   {
+    "a": "Einstein",
+    "b": "Friedmann",
+    "w": 3
+   },
+   {
+    "a": "Friedmann",
+    "b": "Hubble",
+    "w": 3
+   },
+   {
+    "a": "Cambridge",
+    "b": "John",
+    "w": 3
+   },
+   {
+    "a": "Galileo",
+    "b": "John",
+    "w": 3
+   }
+  ],
+  "slices": 10,
+  "method": "The most-named proper nouns in HathiTrust's per-page word counts (can include places). Two are linked when named on the same page 3+ times. Columns are tenths of the book."
+ }
+}

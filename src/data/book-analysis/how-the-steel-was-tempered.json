@@ -1,0 +1,806 @@
+{
+ "slug": "how-the-steel-was-tempered",
+ "source": {
+  "name": "HathiTrust",
+  "id": "uc1.32106010053731",
+  "title": "How the steel was tempered : a novel in two parts /",
+  "url": "https://babel.hathitrust.org/cgi/pt?id=uc1.32106010053731",
+  "edition": "1979"
+ },
+ "method": "word-counts",
+ "auto": true,
+ "role": "page",
+ "label": null,
+ "words": 148625,
+ "sentences": 11086,
+ "pages": 445,
+ "hours_silent": 9.9,
+ "hours_aloud": 16.5,
+ "difficulty": {
+  "fk_grade": 6.0,
+  "words_per_sentence": 13.4,
+  "median_sentence": null,
+  "long_sentence_share": null,
+  "syllables_per_word": 1.38
+ },
+ "dialogue_share": null,
+ "generated": "2026-12-10",
+ "vocabulary": {
+  "unique_words": 10941,
+  "ttr_1000": 0.45,
+  "rare_share": 0.0388,
+  "distinctive": [
+   {
+    "w": "samovars",
+    "n": 8
+   },
+   {
+    "w": "telegrapher",
+    "n": 9
+   },
+   {
+    "w": "workingman",
+    "n": 8
+   },
+   {
+    "w": "stevedore",
+    "n": 9
+   },
+   {
+    "w": "hoarsely",
+    "n": 11
+   },
+   {
+    "w": "railwaymen",
+    "n": 9
+   },
+   {
+    "w": "scullery",
+    "n": 12
+   },
+   {
+    "w": "galloped",
+    "n": 16
+   },
+   {
+    "w": "guardhouse",
+    "n": 8
+   },
+   {
+    "w": "curtly",
+    "n": 8
+   },
+   {
+    "w": "wearily",
+    "n": 12
+   },
+   {
+    "w": "pogrom",
+    "n": 13
+   },
+   {
+    "w": "gendarmes",
+    "n": 12
+   },
+   {
+    "w": "trembled",
+    "n": 14
+   },
+   {
+    "w": "sanatorium",
+    "n": 24
+   },
+   {
+    "w": "townsfolk",
+    "n": 11
+   },
+   {
+    "w": "storeroom",
+    "n": 11
+   },
+   {
+    "w": "wharves",
+    "n": 9
+   },
+   {
+    "w": "leapt",
+    "n": 27
+   },
+   {
+    "w": "hurried",
+    "n": 32
+   },
+   {
+    "w": "accordion",
+    "n": 28
+   },
+   {
+    "w": "growled",
+    "n": 9
+   },
+   {
+    "w": "scoundrel",
+    "n": 12
+   },
+   {
+    "w": "roused",
+    "n": 8
+   }
+  ],
+  "words_to_know": [
+   {
+    "w": "hurried",
+    "n": 32
+   },
+   {
+    "w": "accordion",
+    "n": 28
+   },
+   {
+    "w": "leapt",
+    "n": 27
+   },
+   {
+    "w": "glanced",
+    "n": 25
+   },
+   {
+    "w": "firewood",
+    "n": 25
+   },
+   {
+    "w": "sanatorium",
+    "n": 24
+   },
+   {
+    "w": "bayonet",
+    "n": 21
+   },
+   {
+    "w": "sentry",
+    "n": 20
+   },
+   {
+    "w": "paces",
+    "n": 17
+   },
+   {
+    "w": "tunic",
+    "n": 16
+   },
+   {
+    "w": "sprang",
+    "n": 16
+   },
+   {
+    "w": "sabre",
+    "n": 16
+   },
+   {
+    "w": "galloped",
+    "n": 16
+   },
+   {
+    "w": "dashed",
+    "n": 15
+   },
+   {
+    "w": "trembled",
+    "n": 14
+   },
+   {
+    "w": "nervously",
+    "n": 14
+   },
+   {
+    "w": "gallows",
+    "n": 14
+   },
+   {
+    "w": "youngster",
+    "n": 13
+   },
+   {
+    "w": "stoker",
+    "n": 13
+   },
+   {
+    "w": "pogrom",
+    "n": 13
+   },
+   {
+    "w": "electrician",
+    "n": 13
+   },
+   {
+    "w": "bitterly",
+    "n": 13
+   },
+   {
+    "w": "agitation",
+    "n": 13
+   },
+   {
+    "w": "wearily",
+    "n": 12
+   },
+   {
+    "w": "sleepers",
+    "n": 12
+   },
+   {
+    "w": "scullery",
+    "n": 12
+   },
+   {
+    "w": "scoundrel",
+    "n": 12
+   },
+   {
+    "w": "muttered",
+    "n": 12
+   },
+   {
+    "w": "kilometre",
+    "n": 12
+   },
+   {
+    "w": "inquired",
+    "n": 12
+   }
+  ]
+ },
+ "arc": {
+  "points": [
+   2.446,
+   2.141,
+   1.991,
+   1.808,
+   1.593,
+   1.121,
+   0.716,
+   0.385,
+   0.158,
+   0.027,
+   0.012,
+   -0.086,
+   -0.159,
+   -0.188,
+   -0.2,
+   -0.095,
+   0.019,
+   0.052,
+   -0.048,
+   -0.245,
+   -0.461,
+   -0.561,
+   -0.64,
+   -0.709,
+   -0.872,
+   -1.061,
+   -1.23,
+   -1.239,
+   -1.124,
+   -0.909,
+   -0.788,
+   -0.675,
+   -0.525,
+   -0.41,
+   -0.324,
+   -0.317,
+   -0.477,
+   -0.685,
+   -0.957,
+   -1.23,
+   -1.462,
+   -1.691,
+   -1.85,
+   -1.884,
+   -1.766,
+   -1.576,
+   -1.399,
+   -1.263,
+   -1.123,
+   -0.956,
+   -0.811,
+   -0.682,
+   -0.67,
+   -0.726,
+   -0.721,
+   -0.641,
+   -0.45,
+   -0.187,
+   0.01,
+   0.158,
+   0.308,
+   0.55,
+   0.779,
+   0.967,
+   1.024,
+   1.005,
+   0.898,
+   0.731,
+   0.628,
+   0.459,
+   0.221,
+   0.056,
+   -0.158,
+   -0.33,
+   -0.484,
+   -0.652,
+   -0.646,
+   -0.669,
+   -0.575,
+   -0.498,
+   -0.46,
+   -0.334,
+   -0.143,
+   0.093,
+   0.419,
+   0.635,
+   0.813,
+   0.922,
+   1.105,
+   1.273,
+   1.383,
+   1.462,
+   1.488,
+   1.484,
+   1.474,
+   1.583,
+   1.634,
+   1.644,
+   1.656,
+   1.688
+  ],
+  "chapter_marks": [],
+  "method": "VADER word sentiment on each page's word counts (no text), 100 equal slices, smoothed, z-scored"
+ },
+ "cast": {
+  "nodes": [
+   {
+    "id": "Pavel",
+    "mentions": 1039,
+    "first_chapter": 1,
+    "by_chapter": [
+     112,
+     160,
+     87,
+     51,
+     121,
+     41,
+     145,
+     51,
+     100,
+     171
+    ]
+   },
+   {
+    "id": "Korchagin",
+    "mentions": 318,
+    "first_chapter": 1,
+    "by_chapter": [
+     6,
+     7,
+     28,
+     6,
+     38,
+     24,
+     61,
+     83,
+     29,
+     36
+    ]
+   },
+   {
+    "id": "Tonya",
+    "mentions": 174,
+    "first_chapter": 1,
+    "by_chapter": [
+     5,
+     70,
+     37,
+     38,
+     14,
+     4,
+     6,
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "id": "Artem",
+    "mentions": 148,
+    "first_chapter": 1,
+    "by_chapter": [
+     21,
+     50,
+     17,
+     17,
+     5,
+     0,
+     11,
+     3,
+     16,
+     8
+    ]
+   },
+   {
+    "id": "Sergei",
+    "mentions": 145,
+    "first_chapter": 1,
+    "by_chapter": [
+     9,
+     9,
+     17,
+     100,
+     10,
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "id": "Komsomol",
+    "mentions": 143,
+    "first_chapter": 1,
+    "by_chapter": [
+     3,
+     0,
+     0,
+     15,
+     16,
+     13,
+     34,
+     28,
+     26,
+     8
+    ]
+   },
+   {
+    "id": "Zhukhrai",
+    "mentions": 110,
+    "first_chapter": 1,
+    "by_chapter": [
+     3,
+     23,
+     38,
+     1,
+     8,
+     31,
+     4,
+     0,
+     1,
+     1
+    ]
+   },
+   {
+    "id": "Rita",
+    "mentions": 103,
+    "first_chapter": 4,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     20,
+     36,
+     11,
+     6,
+     0,
+     30,
+     0
+    ]
+   },
+   {
+    "id": "Dubava",
+    "mentions": 68,
+    "first_chapter": 5,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     0,
+     4,
+     24,
+     4,
+     0,
+     36,
+     0
+    ]
+   },
+   {
+    "id": "Petlyura",
+    "mentions": 67,
+    "first_chapter": 2,
+    "by_chapter": [
+     0,
+     12,
+     29,
+     21,
+     0,
+     4,
+     1,
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "id": "Pankratov",
+    "mentions": 65,
+    "first_chapter": 5,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     0,
+     5,
+     23,
+     20,
+     1,
+     15,
+     1
+    ]
+   },
+   {
+    "id": "Tokarev",
+    "mentions": 58,
+    "first_chapter": 6,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     37,
+     17,
+     0,
+     4,
+     0
+    ]
+   }
+  ],
+  "edges": [
+   {
+    "a": "Korchagin",
+    "b": "Pavel",
+    "w": 126
+   },
+   {
+    "a": "Komsomol",
+    "b": "Pavel",
+    "w": 55
+   },
+   {
+    "a": "Komsomol",
+    "b": "Korchagin",
+    "w": 45
+   },
+   {
+    "a": "Artem",
+    "b": "Pavel",
+    "w": 42
+   },
+   {
+    "a": "Pavel",
+    "b": "Tonya",
+    "w": 38
+   },
+   {
+    "a": "Pavel",
+    "b": "Zhukhrai",
+    "w": 32
+   },
+   {
+    "a": "Pavel",
+    "b": "Sergei",
+    "w": 24
+   },
+   {
+    "a": "Pavel",
+    "b": "Rita",
+    "w": 23
+   },
+   {
+    "a": "Pankratov",
+    "b": "Pavel",
+    "w": 21
+   },
+   {
+    "a": "Korchagin",
+    "b": "Pankratov",
+    "w": 19
+   },
+   {
+    "a": "Korchagin",
+    "b": "Tonya",
+    "w": 18
+   },
+   {
+    "a": "Komsomol",
+    "b": "Pankratov",
+    "w": 16
+   },
+   {
+    "a": "Korchagin",
+    "b": "Rita",
+    "w": 16
+   },
+   {
+    "a": "Dubava",
+    "b": "Pankratov",
+    "w": 16
+   },
+   {
+    "a": "Artem",
+    "b": "Korchagin",
+    "w": 15
+   },
+   {
+    "a": "Pavel",
+    "b": "Tokarev",
+    "w": 15
+   },
+   {
+    "a": "Korchagin",
+    "b": "Tokarev",
+    "w": 15
+   },
+   {
+    "a": "Dubava",
+    "b": "Pavel",
+    "w": 14
+   },
+   {
+    "a": "Dubava",
+    "b": "Komsomol",
+    "w": 14
+   },
+   {
+    "a": "Pankratov",
+    "b": "Tokarev",
+    "w": 14
+   },
+   {
+    "a": "Artem",
+    "b": "Zhukhrai",
+    "w": 13
+   },
+   {
+    "a": "Korchagin",
+    "b": "Zhukhrai",
+    "w": 13
+   },
+   {
+    "a": "Artem",
+    "b": "Tonya",
+    "w": 12
+   },
+   {
+    "a": "Pavel",
+    "b": "Petlyura",
+    "w": 12
+   },
+   {
+    "a": "Komsomol",
+    "b": "Rita",
+    "w": 12
+   },
+   {
+    "a": "Dubava",
+    "b": "Korchagin",
+    "w": 12
+   },
+   {
+    "a": "Petlyura",
+    "b": "Sergei",
+    "w": 10
+   },
+   {
+    "a": "Tokarev",
+    "b": "Zhukhrai",
+    "w": 10
+   },
+   {
+    "a": "Pankratov",
+    "b": "Zhukhrai",
+    "w": 10
+   },
+   {
+    "a": "Komsomol",
+    "b": "Zhukhrai",
+    "w": 9
+   },
+   {
+    "a": "Dubava",
+    "b": "Zhukhrai",
+    "w": 9
+   },
+   {
+    "a": "Dubava",
+    "b": "Tokarev",
+    "w": 9
+   },
+   {
+    "a": "Sergei",
+    "b": "Zhukhrai",
+    "w": 8
+   },
+   {
+    "a": "Petlyura",
+    "b": "Zhukhrai",
+    "w": 8
+   },
+   {
+    "a": "Komsomol",
+    "b": "Sergei",
+    "w": 8
+   },
+   {
+    "a": "Korchagin",
+    "b": "Sergei",
+    "w": 7
+   },
+   {
+    "a": "Korchagin",
+    "b": "Petlyura",
+    "w": 7
+   },
+   {
+    "a": "Komsomol",
+    "b": "Tokarev",
+    "w": 7
+   },
+   {
+    "a": "Artem",
+    "b": "Sergei",
+    "w": 6
+   },
+   {
+    "a": "Rita",
+    "b": "Sergei",
+    "w": 6
+   },
+   {
+    "a": "Dubava",
+    "b": "Rita",
+    "w": 6
+   },
+   {
+    "a": "Tonya",
+    "b": "Zhukhrai",
+    "w": 5
+   },
+   {
+    "a": "Sergei",
+    "b": "Tonya",
+    "w": 4
+   },
+   {
+    "a": "Pankratov",
+    "b": "Rita",
+    "w": 4
+   },
+   {
+    "a": "Petlyura",
+    "b": "Tonya",
+    "w": 3
+   },
+   {
+    "a": "Artem",
+    "b": "Komsomol",
+    "w": 3
+   },
+   {
+    "a": "Rita",
+    "b": "Tokarev",
+    "w": 3
+   }
+  ],
+  "slices": 10,
+  "method": "The most-named proper nouns in HathiTrust's per-page word counts (can include places). Two are linked when named on the same page 3+ times. Columns are tenths of the book."
+ }
+}

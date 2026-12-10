@@ -1,0 +1,359 @@
+{
+ "slug": "the-screwtape-letters",
+ "source": {
+  "name": "HathiTrust",
+  "id": "mdp.39015054084283",
+  "title": "The Screwtape letters /",
+  "url": "https://babel.hathitrust.org/cgi/pt?id=mdp.39015054084283",
+  "edition": "1954"
+ },
+ "method": "word-counts",
+ "auto": true,
+ "role": "page",
+ "label": null,
+ "words": 31056,
+ "sentences": 1475,
+ "pages": 159,
+ "hours_silent": 2.1,
+ "hours_aloud": 3.5,
+ "difficulty": {
+  "fk_grade": 9.5,
+  "words_per_sentence": 21.1,
+  "median_sentence": null,
+  "long_sentence_share": null,
+  "syllables_per_word": 1.43
+ },
+ "dialogue_share": null,
+ "generated": "2026-12-10",
+ "vocabulary": {
+  "unique_words": 4427,
+  "ttr_1000": 0.426,
+  "rare_share": 0.0237,
+  "distinctive": [
+   {
+    "w": "cowardice",
+    "n": 12
+   },
+   {
+    "w": "chastity",
+    "n": 12
+   },
+   {
+    "w": "temptations",
+    "n": 8
+   },
+   {
+    "w": "pleasures",
+    "n": 11
+   },
+   {
+    "w": "humility",
+    "n": 12
+   },
+   {
+    "w": "mere",
+    "n": 25
+   },
+   {
+    "w": "virtue",
+    "n": 15
+   },
+   {
+    "w": "vanity",
+    "n": 9
+   },
+   {
+    "w": "patient",
+    "n": 96
+   },
+   {
+    "w": "hatred",
+    "n": 18
+   },
+   {
+    "w": "prayers",
+    "n": 21
+   },
+   {
+    "w": "humans",
+    "n": 60
+   },
+   {
+    "w": "neighbours",
+    "n": 10
+   },
+   {
+    "w": "imaginary",
+    "n": 8
+   },
+   {
+    "w": "eternity",
+    "n": 8
+   },
+   {
+    "w": "humour",
+    "n": 8
+   },
+   {
+    "w": "fatigue",
+    "n": 8
+   },
+   {
+    "w": "praying",
+    "n": 9
+   },
+   {
+    "w": "desires",
+    "n": 9
+   },
+   {
+    "w": "spiritual",
+    "n": 22
+   },
+   {
+    "w": "specially",
+    "n": 8
+   },
+   {
+    "w": "sins",
+    "n": 8
+   },
+   {
+    "w": "ought",
+    "n": 16
+   },
+   {
+    "w": "merely",
+    "n": 16
+   }
+  ],
+  "words_to_know": [
+   {
+    "w": "cowardice",
+    "n": 12
+   },
+   {
+    "w": "chastity",
+    "n": 12
+   },
+   {
+    "w": "temptations",
+    "n": 8
+   },
+   {
+    "w": "enchantment",
+    "n": 7
+   },
+   {
+    "w": "troughs",
+    "n": 6
+   },
+   {
+    "w": "gluttony",
+    "n": 6
+   },
+   {
+    "w": "vices",
+    "n": 5
+   },
+   {
+    "w": "repentance",
+    "n": 5
+   },
+   {
+    "w": "infernal",
+    "n": 5
+   },
+   {
+    "w": "dryness",
+    "n": 5
+   },
+   {
+    "w": "vermin",
+    "n": 4
+   },
+   {
+    "w": "tempt",
+    "n": 4
+   },
+   {
+    "w": "grocer",
+    "n": 4
+   },
+   {
+    "w": "delicacy",
+    "n": 4
+   },
+   {
+    "w": "bawdy",
+    "n": 4
+   },
+   {
+    "w": "agreeable",
+    "n": 4
+   },
+   {
+    "w": "weariness",
+    "n": 3
+   },
+   {
+    "w": "unbalanced",
+    "n": 3
+   },
+   {
+    "w": "tedium",
+    "n": 3
+   },
+   {
+    "w": "supposes",
+    "n": 3
+   },
+   {
+    "w": "subtler",
+    "n": 3
+   },
+   {
+    "w": "scruples",
+    "n": 3
+   },
+   {
+    "w": "pleasurable",
+    "n": 3
+   },
+   {
+    "w": "platitudes",
+    "n": 3
+   },
+   {
+    "w": "persuading",
+    "n": 3
+   },
+   {
+    "w": "pacifist",
+    "n": 3
+   },
+   {
+    "w": "misdirection",
+    "n": 3
+   },
+   {
+    "w": "materialist",
+    "n": 3
+   },
+   {
+    "w": "lukewarm",
+    "n": 3
+   },
+   {
+    "w": "innocuous",
+    "n": 3
+   }
+  ]
+ },
+ "arc": {
+  "points": [
+   -0.591,
+   -0.609,
+   -0.59,
+   -0.553,
+   -0.494,
+   -0.463,
+   -0.419,
+   -0.409,
+   -0.454,
+   -0.543,
+   -0.626,
+   -0.74,
+   -0.877,
+   -1.054,
+   -1.163,
+   -1.232,
+   -1.225,
+   -1.084,
+   -0.783,
+   -0.459,
+   -0.079,
+   0.297,
+   0.697,
+   1.086,
+   1.405,
+   1.719,
+   1.895,
+   1.919,
+   1.904,
+   1.754,
+   1.618,
+   1.482,
+   1.232,
+   1.01,
+   0.754,
+   0.533,
+   0.412,
+   0.316,
+   0.363,
+   0.392,
+   0.35,
+   0.366,
+   0.363,
+   0.323,
+   0.364,
+   0.314,
+   0.285,
+   0.198,
+   0.16,
+   0.203,
+   0.286,
+   0.404,
+   0.622,
+   0.749,
+   0.908,
+   0.995,
+   1.056,
+   1.058,
+   1.027,
+   0.941,
+   0.84,
+   0.628,
+   0.446,
+   0.254,
+   0.168,
+   0.13,
+   0.138,
+   0.137,
+   0.258,
+   0.359,
+   0.503,
+   0.639,
+   0.84,
+   0.923,
+   0.925,
+   0.857,
+   0.826,
+   0.645,
+   0.433,
+   0.209,
+   0.016,
+   -0.27,
+   -0.543,
+   -0.765,
+   -0.978,
+   -1.247,
+   -1.437,
+   -1.486,
+   -1.524,
+   -1.672,
+   -1.83,
+   -1.881,
+   -1.918,
+   -1.874,
+   -1.756,
+   -1.646,
+   -1.694,
+   -1.746,
+   -1.693,
+   -1.523
+  ],
+  "chapter_marks": [],
+  "method": "VADER word sentiment on each page's word counts (no text), 100 equal slices, smoothed, z-scored"
+ }
+}

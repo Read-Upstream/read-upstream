@@ -1,0 +1,851 @@
+{
+ "slug": "berlin-alexanderplatz",
+ "source": {
+  "name": "HathiTrust",
+  "id": "uc1.32106011860282",
+  "title": "Berlin Alexanderplatz : the story of Franz Biberkopf /",
+  "url": "https://babel.hathitrust.org/cgi/pt?id=uc1.32106011860282",
+  "edition": "1983"
+ },
+ "method": "word-counts",
+ "auto": true,
+ "role": "page",
+ "label": null,
+ "words": 179918,
+ "sentences": 13166,
+ "pages": 656,
+ "hours_silent": 12.0,
+ "hours_aloud": 20.0,
+ "difficulty": {
+  "fk_grade": 4.9,
+  "words_per_sentence": 13.7,
+  "median_sentence": null,
+  "long_sentence_share": null,
+  "syllables_per_word": 1.29
+ },
+ "dialogue_share": null,
+ "generated": "2026-12-10",
+ "vocabulary": {
+  "unique_words": 11052,
+  "ttr_1000": 0.403,
+  "rare_share": 0.033,
+  "distinctive": [
+   {
+    "w": "pfennigs",
+    "n": 48
+   },
+   {
+    "w": "tinner",
+    "n": 40
+   },
+   {
+    "w": "whatsa",
+    "n": 10
+   },
+   {
+    "w": "yourn",
+    "n": 11
+   },
+   {
+    "w": "wanta",
+    "n": 34
+   },
+   {
+    "w": "didja",
+    "n": 11
+   },
+   {
+    "w": "coupla",
+    "n": 19
+   },
+   {
+    "w": "dontcha",
+    "n": 11
+   },
+   {
+    "w": "drumm",
+    "n": 11
+   },
+   {
+    "w": "wheelwright",
+    "n": 22
+   },
+   {
+    "w": "topcoat",
+    "n": 11
+   },
+   {
+    "w": "musta",
+    "n": 16
+   },
+   {
+    "w": "oughta",
+    "n": 22
+   },
+   {
+    "w": "boozing",
+    "n": 12
+   },
+   {
+    "w": "feller",
+    "n": 26
+   },
+   {
+    "w": "outa",
+    "n": 12
+   },
+   {
+    "w": "trembles",
+    "n": 9
+   },
+   {
+    "w": "janes",
+    "n": 11
+   },
+   {
+    "w": "whoo",
+    "n": 19
+   },
+   {
+    "w": "louse",
+    "n": 12
+   },
+   {
+    "w": "landlady",
+    "n": 23
+   },
+   {
+    "w": "overcoat",
+    "n": 17
+   },
+   {
+    "w": "whimpering",
+    "n": 10
+   },
+   {
+    "w": "weeps",
+    "n": 14
+   }
+  ],
+  "words_to_know": [
+   {
+    "w": "feller",
+    "n": 26
+   },
+   {
+    "w": "lotta",
+    "n": 24
+   },
+   {
+    "w": "landlady",
+    "n": 23
+   },
+   {
+    "w": "astonished",
+    "n": 23
+   },
+   {
+    "w": "youngster",
+    "n": 22
+   },
+   {
+    "w": "wheelwright",
+    "n": 22
+   },
+   {
+    "w": "oughta",
+    "n": 22
+   },
+   {
+    "w": "cripple",
+    "n": 20
+   },
+   {
+    "w": "watchman",
+    "n": 18
+   },
+   {
+    "w": "cognac",
+    "n": 18
+   },
+   {
+    "w": "trembling",
+    "n": 17
+   },
+   {
+    "w": "overcoat",
+    "n": 17
+   },
+   {
+    "w": "dames",
+    "n": 17
+   },
+   {
+    "w": "musta",
+    "n": 16
+   },
+   {
+    "w": "puffs",
+    "n": 15
+   },
+   {
+    "w": "weeps",
+    "n": 14
+   },
+   {
+    "w": "mower",
+    "n": 14
+   },
+   {
+    "w": "leans",
+    "n": 14
+   },
+   {
+    "w": "hatchet",
+    "n": 14
+   },
+   {
+    "w": "crooks",
+    "n": 14
+   },
+   {
+    "w": "trumpets",
+    "n": 13
+   },
+   {
+    "w": "locksmith",
+    "n": 13
+   },
+   {
+    "w": "tortures",
+    "n": 12
+   },
+   {
+    "w": "tellin",
+    "n": 12
+   },
+   {
+    "w": "scoundrel",
+    "n": 12
+   },
+   {
+    "w": "pours",
+    "n": 12
+   },
+   {
+    "w": "louse",
+    "n": 12
+   },
+   {
+    "w": "lighted",
+    "n": 12
+   },
+   {
+    "w": "groans",
+    "n": 12
+   },
+   {
+    "w": "boozing",
+    "n": 12
+   }
+  ]
+ },
+ "arc": {
+  "points": [
+   -0.3,
+   -0.186,
+   -0.061,
+   0.033,
+   0.138,
+   0.332,
+   0.526,
+   0.711,
+   0.882,
+   1.071,
+   1.187,
+   1.228,
+   1.278,
+   1.261,
+   1.193,
+   1.071,
+   0.919,
+   0.77,
+   0.603,
+   0.428,
+   0.289,
+   0.106,
+   -0.035,
+   -0.136,
+   -0.187,
+   -0.217,
+   -0.279,
+   -0.304,
+   -0.286,
+   -0.228,
+   -0.144,
+   -0.049,
+   0.065,
+   0.168,
+   0.296,
+   0.429,
+   0.507,
+   0.574,
+   0.585,
+   0.597,
+   0.557,
+   0.451,
+   0.353,
+   0.235,
+   0.153,
+   0.12,
+   0.083,
+   0.123,
+   0.197,
+   0.31,
+   0.488,
+   0.634,
+   0.773,
+   0.91,
+   0.976,
+   0.986,
+   0.903,
+   0.77,
+   0.653,
+   0.492,
+   0.368,
+   0.27,
+   0.158,
+   0.141,
+   0.159,
+   0.258,
+   0.429,
+   0.6,
+   0.777,
+   0.919,
+   1.057,
+   1.153,
+   1.161,
+   1.194,
+   1.123,
+   0.921,
+   0.605,
+   0.27,
+   -0.057,
+   -0.448,
+   -0.796,
+   -1.112,
+   -1.436,
+   -1.708,
+   -1.885,
+   -1.925,
+   -1.937,
+   -1.971,
+   -1.977,
+   -1.991,
+   -1.966,
+   -1.956,
+   -1.925,
+   -1.896,
+   -1.94,
+   -1.956,
+   -1.959,
+   -1.934,
+   -1.895,
+   -1.895
+  ],
+  "chapter_marks": [],
+  "method": "VADER word sentiment on each page's word counts (no text), 100 equal slices, smoothed, z-scored"
+ },
+ "cast": {
+  "nodes": [
+   {
+    "id": "Franz",
+    "mentions": 1290,
+    "first_chapter": 1,
+    "by_chapter": [
+     48,
+     127,
+     79,
+     154,
+     214,
+     187,
+     145,
+     135,
+     87,
+     114
+    ]
+   },
+   {
+    "id": "Reinhold",
+    "mentions": 402,
+    "first_chapter": 4,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     77,
+     93,
+     1,
+     56,
+     69,
+     41,
+     65
+    ]
+   },
+   {
+    "id": "Biberkopf",
+    "mentions": 292,
+    "first_chapter": 1,
+    "by_chapter": [
+     19,
+     18,
+     35,
+     24,
+     45,
+     20,
+     25,
+     6,
+     32,
+     68
+    ]
+   },
+   {
+    "id": "Eva",
+    "mentions": 254,
+    "first_chapter": 4,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     3,
+     51,
+     87,
+     27,
+     27,
+     45,
+     14
+    ]
+   },
+   {
+    "id": "Mieze",
+    "mentions": 230,
+    "first_chapter": 4,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     6,
+     0,
+     34,
+     46,
+     91,
+     33,
+     20
+    ]
+   },
+   {
+    "id": "Herbert",
+    "mentions": 143,
+    "first_chapter": 4,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     2,
+     36,
+     37,
+     34,
+     13,
+     16,
+     5
+    ]
+   },
+   {
+    "id": "Berlin",
+    "mentions": 130,
+    "first_chapter": 1,
+    "by_chapter": [
+     25,
+     8,
+     11,
+     12,
+     16,
+     9,
+     16,
+     6,
+     13,
+     14
+    ]
+   },
+   {
+    "id": "Pums",
+    "mentions": 118,
+    "first_chapter": 4,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     3,
+     50,
+     6,
+     28,
+     25,
+     2,
+     4
+    ]
+   },
+   {
+    "id": "Meck",
+    "mentions": 98,
+    "first_chapter": 1,
+    "by_chapter": [
+     5,
+     9,
+     25,
+     26,
+     11,
+     21,
+     0,
+     1,
+     0,
+     0
+    ]
+   },
+   {
+    "id": "Karl",
+    "mentions": 83,
+    "first_chapter": 1,
+    "by_chapter": [
+     7,
+     2,
+     1,
+     11,
+     0,
+     0,
+     1,
+     29,
+     27,
+     5
+    ]
+   },
+   {
+    "id": "Strasse",
+    "mentions": 77,
+    "first_chapter": 1,
+    "by_chapter": [
+     8,
+     5,
+     2,
+     12,
+     12,
+     11,
+     5,
+     5,
+     12,
+     5
+    ]
+   },
+   {
+    "id": "Lina",
+    "mentions": 73,
+    "first_chapter": 2,
+    "by_chapter": [
+     0,
+     47,
+     18,
+     4,
+     2,
+     0,
+     2,
+     0,
+     0,
+     0
+    ]
+   }
+  ],
+  "edges": [
+   {
+    "a": "Biberkopf",
+    "b": "Franz",
+    "w": 174
+   },
+   {
+    "a": "Franz",
+    "b": "Reinhold",
+    "w": 129
+   },
+   {
+    "a": "Franz",
+    "b": "Mieze",
+    "w": 88
+   },
+   {
+    "a": "Eva",
+    "b": "Franz",
+    "w": 79
+   },
+   {
+    "a": "Franz",
+    "b": "Herbert",
+    "w": 66
+   },
+   {
+    "a": "Biberkopf",
+    "b": "Reinhold",
+    "w": 63
+   },
+   {
+    "a": "Berlin",
+    "b": "Franz",
+    "w": 61
+   },
+   {
+    "a": "Eva",
+    "b": "Herbert",
+    "w": 57
+   },
+   {
+    "a": "Mieze",
+    "b": "Reinhold",
+    "w": 55
+   },
+   {
+    "a": "Franz",
+    "b": "Pums",
+    "w": 54
+   },
+   {
+    "a": "Franz",
+    "b": "Strasse",
+    "w": 48
+   },
+   {
+    "a": "Eva",
+    "b": "Mieze",
+    "w": 44
+   },
+   {
+    "a": "Pums",
+    "b": "Reinhold",
+    "w": 39
+   },
+   {
+    "a": "Berlin",
+    "b": "Biberkopf",
+    "w": 34
+   },
+   {
+    "a": "Franz",
+    "b": "Meck",
+    "w": 33
+   },
+   {
+    "a": "Franz",
+    "b": "Lina",
+    "w": 31
+   },
+   {
+    "a": "Herbert",
+    "b": "Mieze",
+    "w": 31
+   },
+   {
+    "a": "Biberkopf",
+    "b": "Mieze",
+    "w": 29
+   },
+   {
+    "a": "Eva",
+    "b": "Reinhold",
+    "w": 28
+   },
+   {
+    "a": "Herbert",
+    "b": "Reinhold",
+    "w": 27
+   },
+   {
+    "a": "Biberkopf",
+    "b": "Pums",
+    "w": 24
+   },
+   {
+    "a": "Biberkopf",
+    "b": "Eva",
+    "w": 23
+   },
+   {
+    "a": "Berlin",
+    "b": "Reinhold",
+    "w": 22
+   },
+   {
+    "a": "Biberkopf",
+    "b": "Strasse",
+    "w": 20
+   },
+   {
+    "a": "Biberkopf",
+    "b": "Herbert",
+    "w": 20
+   },
+   {
+    "a": "Eva",
+    "b": "Pums",
+    "w": 20
+   },
+   {
+    "a": "Franz",
+    "b": "Karl",
+    "w": 19
+   },
+   {
+    "a": "Karl",
+    "b": "Reinhold",
+    "w": 19
+   },
+   {
+    "a": "Herbert",
+    "b": "Pums",
+    "w": 18
+   },
+   {
+    "a": "Biberkopf",
+    "b": "Meck",
+    "w": 16
+   },
+   {
+    "a": "Reinhold",
+    "b": "Strasse",
+    "w": 16
+   },
+   {
+    "a": "Biberkopf",
+    "b": "Lina",
+    "w": 15
+   },
+   {
+    "a": "Berlin",
+    "b": "Eva",
+    "w": 15
+   },
+   {
+    "a": "Berlin",
+    "b": "Herbert",
+    "w": 14
+   },
+   {
+    "a": "Berlin",
+    "b": "Mieze",
+    "w": 14
+   },
+   {
+    "a": "Mieze",
+    "b": "Pums",
+    "w": 13
+   },
+   {
+    "a": "Berlin",
+    "b": "Strasse",
+    "w": 12
+   },
+   {
+    "a": "Karl",
+    "b": "Mieze",
+    "w": 12
+   },
+   {
+    "a": "Berlin",
+    "b": "Meck",
+    "w": 10
+   },
+   {
+    "a": "Lina",
+    "b": "Meck",
+    "w": 9
+   },
+   {
+    "a": "Pums",
+    "b": "Strasse",
+    "w": 9
+   },
+   {
+    "a": "Meck",
+    "b": "Pums",
+    "w": 8
+   },
+   {
+    "a": "Meck",
+    "b": "Reinhold",
+    "w": 8
+   },
+   {
+    "a": "Herbert",
+    "b": "Strasse",
+    "w": 7
+   },
+   {
+    "a": "Berlin",
+    "b": "Pums",
+    "w": 7
+   },
+   {
+    "a": "Biberkopf",
+    "b": "Karl",
+    "w": 6
+   },
+   {
+    "a": "Eva",
+    "b": "Strasse",
+    "w": 6
+   },
+   {
+    "a": "Berlin",
+    "b": "Lina",
+    "w": 5
+   },
+   {
+    "a": "Mieze",
+    "b": "Strasse",
+    "w": 5
+   },
+   {
+    "a": "Karl",
+    "b": "Strasse",
+    "w": 4
+   },
+   {
+    "a": "Lina",
+    "b": "Strasse",
+    "w": 4
+   },
+   {
+    "a": "Meck",
+    "b": "Strasse",
+    "w": 4
+   },
+   {
+    "a": "Karl",
+    "b": "Pums",
+    "w": 4
+   },
+   {
+    "a": "Lina",
+    "b": "Reinhold",
+    "w": 3
+   },
+   {
+    "a": "Berlin",
+    "b": "Karl",
+    "w": 3
+   },
+   {
+    "a": "Eva",
+    "b": "Karl",
+    "w": 3
+   }
+  ],
+  "slices": 10,
+  "method": "The most-named proper nouns in HathiTrust's per-page word counts (can include places). Two are linked when named on the same page 3+ times. Columns are tenths of the book."
+ }
+}

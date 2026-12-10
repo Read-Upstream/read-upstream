@@ -1,0 +1,901 @@
+{
+ "slug": "the-american-political-tradition",
+ "source": {
+  "name": "HathiTrust",
+  "id": "mdp.39015038908417",
+  "title": "The American political tradition : and the men who made it /",
+  "url": "https://babel.hathitrust.org/cgi/pt?id=mdp.39015038908417",
+  "edition": "1948"
+ },
+ "method": "word-counts",
+ "auto": true,
+ "role": "page",
+ "label": null,
+ "words": 152353,
+ "sentences": 6407,
+ "pages": 413,
+ "hours_silent": 10.2,
+ "hours_aloud": 16.9,
+ "difficulty": {
+  "fk_grade": 12.9,
+  "words_per_sentence": 23.8,
+  "median_sentence": null,
+  "long_sentence_share": null,
+  "syllables_per_word": 1.63
+ },
+ "dialogue_share": null,
+ "generated": "2026-12-10",
+ "vocabulary": {
+  "unique_words": 12598,
+  "ttr_1000": 0.465,
+  "rare_share": 0.0341,
+  "distinctive": [
+   {
+    "w": "propertied",
+    "n": 14
+   },
+   {
+    "w": "proslavery",
+    "n": 9
+   },
+   {
+    "w": "antislavery",
+    "n": 18
+   },
+   {
+    "w": "abolitionism",
+    "n": 14
+   },
+   {
+    "w": "industrialism",
+    "n": 8
+   },
+   {
+    "w": "abolitionists",
+    "n": 51
+   },
+   {
+    "w": "laissez",
+    "n": 26
+   },
+   {
+    "w": "abolitionist",
+    "n": 22
+   },
+   {
+    "w": "agitator",
+    "n": 14
+   },
+   {
+    "w": "nullification",
+    "n": 13
+   },
+   {
+    "w": "progressivism",
+    "n": 12
+   },
+   {
+    "w": "capitalistic",
+    "n": 11
+   },
+   {
+    "w": "statesmen",
+    "n": 18
+   },
+   {
+    "w": "biographers",
+    "n": 8
+   },
+   {
+    "w": "individualism",
+    "n": 22
+   },
+   {
+    "w": "laborer",
+    "n": 17
+   },
+   {
+    "w": "emancipation",
+    "n": 41
+   },
+   {
+    "w": "republicanism",
+    "n": 10
+   },
+   {
+    "w": "laboring",
+    "n": 8
+   },
+   {
+    "w": "faire",
+    "n": 26
+   },
+   {
+    "w": "scruples",
+    "n": 8
+   },
+   {
+    "w": "agrarian",
+    "n": 28
+   },
+   {
+    "w": "tariff",
+    "n": 52
+   },
+   {
+    "w": "planters",
+    "n": 20
+   }
+  ],
+  "words_to_know": [
+   {
+    "w": "abolitionists",
+    "n": 51
+   },
+   {
+    "w": "emancipation",
+    "n": 41
+   },
+   {
+    "w": "agrarian",
+    "n": 28
+   },
+   {
+    "w": "laissez",
+    "n": 26
+   },
+   {
+    "w": "faire",
+    "n": 26
+   },
+   {
+    "w": "aristocracy",
+    "n": 24
+   },
+   {
+    "w": "individualism",
+    "n": 22
+   },
+   {
+    "w": "abolitionist",
+    "n": 22
+   },
+   {
+    "w": "planters",
+    "n": 20
+   },
+   {
+    "w": "agitation",
+    "n": 20
+   },
+   {
+    "w": "statesmen",
+    "n": 18
+   },
+   {
+    "w": "antislavery",
+    "n": 18
+   },
+   {
+    "w": "laborer",
+    "n": 17
+   },
+   {
+    "w": "reformers",
+    "n": 16
+   },
+   {
+    "w": "secession",
+    "n": 15
+   },
+   {
+    "w": "biographies",
+    "n": 15
+   },
+   {
+    "w": "reformer",
+    "n": 14
+   },
+   {
+    "w": "planter",
+    "n": 14
+   },
+   {
+    "w": "agitator",
+    "n": 14
+   },
+   {
+    "w": "abolitionism",
+    "n": 14
+   },
+   {
+    "w": "nullification",
+    "n": 13
+   },
+   {
+    "w": "progressivism",
+    "n": 12
+   },
+   {
+    "w": "aristocrats",
+    "n": 12
+   },
+   {
+    "w": "shrewd",
+    "n": 11
+   },
+   {
+    "w": "radicalism",
+    "n": 11
+   },
+   {
+    "w": "monopolies",
+    "n": 11
+   },
+   {
+    "w": "legislatures",
+    "n": 11
+   },
+   {
+    "w": "industrialists",
+    "n": 11
+   },
+   {
+    "w": "capitalistic",
+    "n": 11
+   },
+   {
+    "w": "bitterly",
+    "n": 11
+   }
+  ]
+ },
+ "arc": {
+  "points": [
+   1.342,
+   1.336,
+   1.35,
+   1.329,
+   1.309,
+   1.256,
+   1.287,
+   1.23,
+   1.136,
+   1.029,
+   0.95,
+   0.857,
+   0.748,
+   0.575,
+   0.473,
+   0.31,
+   0.17,
+   0.101,
+   -0.018,
+   -0.18,
+   -0.375,
+   -0.505,
+   -0.571,
+   -0.73,
+   -0.939,
+   -1.129,
+   -1.41,
+   -1.638,
+   -1.804,
+   -1.906,
+   -2.041,
+   -2.135,
+   -2.163,
+   -2.069,
+   -1.941,
+   -1.698,
+   -1.449,
+   -1.201,
+   -0.984,
+   -0.734,
+   -0.502,
+   -0.255,
+   -0.058,
+   0.069,
+   0.114,
+   0.131,
+   0.126,
+   0.103,
+   0.036,
+   -0.064,
+   -0.178,
+   -0.29,
+   -0.386,
+   -0.432,
+   -0.43,
+   -0.373,
+   -0.254,
+   -0.032,
+   0.209,
+   0.395,
+   0.521,
+   0.663,
+   0.74,
+   0.756,
+   0.671,
+   0.511,
+   0.229,
+   -0.052,
+   -0.288,
+   -0.455,
+   -0.623,
+   -0.779,
+   -0.898,
+   -0.906,
+   -0.887,
+   -0.842,
+   -0.783,
+   -0.712,
+   -0.652,
+   -0.62,
+   -0.493,
+   -0.373,
+   -0.263,
+   -0.114,
+   0.057,
+   0.218,
+   0.397,
+   0.63,
+   0.993,
+   1.238,
+   1.452,
+   1.548,
+   1.585,
+   1.631,
+   1.644,
+   1.621,
+   1.602,
+   1.446,
+   1.315,
+   1.181
+  ],
+  "chapter_marks": [],
+  "method": "VADER word sentiment on each page's word counts (no text), 100 equal slices, smoothed, z-scored"
+ },
+ "cast": {
+  "nodes": [
+   {
+    "id": "Roosevelt",
+    "mentions": 472,
+    "first_chapter": 1,
+    "by_chapter": [
+     5,
+     2,
+     0,
+     0,
+     5,
+     129,
+     33,
+     3,
+     163,
+     132
+    ]
+   },
+   {
+    "id": "York",
+    "mentions": 374,
+    "first_chapter": 1,
+    "by_chapter": [
+     3,
+     9,
+     3,
+     4,
+     17,
+     16,
+     4,
+     1,
+     18,
+     299
+    ]
+   },
+   {
+    "id": "Lincoln",
+    "mentions": 366,
+    "first_chapter": 1,
+    "by_chapter": [
+     4,
+     1,
+     143,
+     121,
+     2,
+     3,
+     1,
+     3,
+     1,
+     87
+    ]
+   },
+   {
+    "id": "Wilson",
+    "mentions": 321,
+    "first_chapter": 1,
+    "by_chapter": [
+     5,
+     0,
+     0,
+     1,
+     5,
+     16,
+     163,
+     47,
+     16,
+     68
+    ]
+   },
+   {
+    "id": "Hoover",
+    "mentions": 243,
+    "first_chapter": 1,
+    "by_chapter": [
+     3,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     164,
+     23,
+     53
+    ]
+   },
+   {
+    "id": "United",
+    "mentions": 208,
+    "first_chapter": 1,
+    "by_chapter": [
+     12,
+     15,
+     6,
+     11,
+     8,
+     16,
+     37,
+     36,
+     34,
+     33
+    ]
+   },
+   {
+    "id": "Jefferson",
+    "mentions": 194,
+    "first_chapter": 1,
+    "by_chapter": [
+     92,
+     29,
+     6,
+     0,
+     0,
+     1,
+     5,
+     4,
+     0,
+     57
+    ]
+   },
+   {
+    "id": "Bryan",
+    "mentions": 176,
+    "first_chapter": 1,
+    "by_chapter": [
+     4,
+     1,
+     0,
+     0,
+     59,
+     50,
+     10,
+     0,
+     1,
+     51
+    ]
+   },
+   {
+    "id": "John",
+    "mentions": 166,
+    "first_chapter": 1,
+    "by_chapter": [
+     15,
+     13,
+     9,
+     6,
+     8,
+     10,
+     1,
+     5,
+     6,
+     93
+    ]
+   },
+   {
+    "id": "Calhoun",
+    "mentions": 161,
+    "first_chapter": 1,
+    "by_chapter": [
+     2,
+     56,
+     52,
+     1,
+     1,
+     0,
+     2,
+     0,
+     0,
+     47
+    ]
+   },
+   {
+    "id": "South",
+    "mentions": 160,
+    "first_chapter": 1,
+    "by_chapter": [
+     2,
+     28,
+     51,
+     40,
+     6,
+     0,
+     7,
+     0,
+     0,
+     26
+    ]
+   },
+   {
+    "id": "Jackson",
+    "mentions": 147,
+    "first_chapter": 1,
+    "by_chapter": [
+     4,
+     96,
+     4,
+     0,
+     1,
+     0,
+     1,
+     1,
+     4,
+     36
+    ]
+   }
+  ],
+  "edges": [
+   {
+    "a": "United",
+    "b": "Wilson",
+    "w": 44
+   },
+   {
+    "a": "Roosevelt",
+    "b": "United",
+    "w": 44
+   },
+   {
+    "a": "Roosevelt",
+    "b": "Wilson",
+    "w": 42
+   },
+   {
+    "a": "United",
+    "b": "York",
+    "w": 36
+   },
+   {
+    "a": "Calhoun",
+    "b": "South",
+    "w": 31
+   },
+   {
+    "a": "John",
+    "b": "Roosevelt",
+    "w": 30
+   },
+   {
+    "a": "John",
+    "b": "York",
+    "w": 30
+   },
+   {
+    "a": "Lincoln",
+    "b": "South",
+    "w": 29
+   },
+   {
+    "a": "Jefferson",
+    "b": "John",
+    "w": 27
+   },
+   {
+    "a": "Bryan",
+    "b": "Wilson",
+    "w": 26
+   },
+   {
+    "a": "Hoover",
+    "b": "Roosevelt",
+    "w": 26
+   },
+   {
+    "a": "Bryan",
+    "b": "Roosevelt",
+    "w": 26
+   },
+   {
+    "a": "John",
+    "b": "Lincoln",
+    "w": 26
+   },
+   {
+    "a": "Roosevelt",
+    "b": "York",
+    "w": 26
+   },
+   {
+    "a": "John",
+    "b": "Wilson",
+    "w": 25
+   },
+   {
+    "a": "John",
+    "b": "United",
+    "w": 25
+   },
+   {
+    "a": "Hoover",
+    "b": "Wilson",
+    "w": 23
+   },
+   {
+    "a": "Lincoln",
+    "b": "Roosevelt",
+    "w": 21
+   },
+   {
+    "a": "Lincoln",
+    "b": "Wilson",
+    "w": 20
+   },
+   {
+    "a": "Bryan",
+    "b": "John",
+    "w": 20
+   },
+   {
+    "a": "Jefferson",
+    "b": "Lincoln",
+    "w": 19
+   },
+   {
+    "a": "Calhoun",
+    "b": "John",
+    "w": 19
+   },
+   {
+    "a": "South",
+    "b": "United",
+    "w": 19
+   },
+   {
+    "a": "Hoover",
+    "b": "United",
+    "w": 18
+   },
+   {
+    "a": "Hoover",
+    "b": "John",
+    "w": 18
+   },
+   {
+    "a": "Lincoln",
+    "b": "United",
+    "w": 17
+   },
+   {
+    "a": "Jackson",
+    "b": "United",
+    "w": 17
+   },
+   {
+    "a": "John",
+    "b": "South",
+    "w": 17
+   },
+   {
+    "a": "Wilson",
+    "b": "York",
+    "w": 17
+   },
+   {
+    "a": "Jefferson",
+    "b": "Wilson",
+    "w": 16
+   },
+   {
+    "a": "Jackson",
+    "b": "John",
+    "w": 16
+   },
+   {
+    "a": "Jefferson",
+    "b": "United",
+    "w": 15
+   },
+   {
+    "a": "Hoover",
+    "b": "Lincoln",
+    "w": 14
+   },
+   {
+    "a": "Hoover",
+    "b": "Jefferson",
+    "w": 14
+   },
+   {
+    "a": "Bryan",
+    "b": "United",
+    "w": 14
+   },
+   {
+    "a": "Jefferson",
+    "b": "Roosevelt",
+    "w": 14
+   },
+   {
+    "a": "Jackson",
+    "b": "South",
+    "w": 14
+   },
+   {
+    "a": "Jackson",
+    "b": "York",
+    "w": 14
+   },
+   {
+    "a": "Bryan",
+    "b": "Lincoln",
+    "w": 13
+   },
+   {
+    "a": "Jackson",
+    "b": "Lincoln",
+    "w": 13
+   },
+   {
+    "a": "Calhoun",
+    "b": "Jackson",
+    "w": 13
+   },
+   {
+    "a": "South",
+    "b": "York",
+    "w": 13
+   },
+   {
+    "a": "Calhoun",
+    "b": "Lincoln",
+    "w": 12
+   },
+   {
+    "a": "Calhoun",
+    "b": "Wilson",
+    "w": 12
+   },
+   {
+    "a": "Bryan",
+    "b": "Jefferson",
+    "w": 12
+   },
+   {
+    "a": "Jackson",
+    "b": "Jefferson",
+    "w": 12
+   },
+   {
+    "a": "Bryan",
+    "b": "Hoover",
+    "w": 10
+   },
+   {
+    "a": "Jackson",
+    "b": "Roosevelt",
+    "w": 10
+   },
+   {
+    "a": "Calhoun",
+    "b": "Jefferson",
+    "w": 10
+   },
+   {
+    "a": "Lincoln",
+    "b": "York",
+    "w": 10
+   },
+   {
+    "a": "South",
+    "b": "Wilson",
+    "w": 9
+   },
+   {
+    "a": "Bryan",
+    "b": "Calhoun",
+    "w": 9
+   },
+   {
+    "a": "Jackson",
+    "b": "Wilson",
+    "w": 9
+   },
+   {
+    "a": "Calhoun",
+    "b": "Roosevelt",
+    "w": 9
+   },
+   {
+    "a": "Calhoun",
+    "b": "Hoover",
+    "w": 9
+   },
+   {
+    "a": "Bryan",
+    "b": "York",
+    "w": 9
+   },
+   {
+    "a": "Bryan",
+    "b": "Jackson",
+    "w": 8
+   },
+   {
+    "a": "Jefferson",
+    "b": "York",
+    "w": 8
+   },
+   {
+    "a": "Hoover",
+    "b": "Jackson",
+    "w": 7
+   },
+   {
+    "a": "Bryan",
+    "b": "South",
+    "w": 6
+   },
+   {
+    "a": "Calhoun",
+    "b": "York",
+    "w": 6
+   },
+   {
+    "a": "Calhoun",
+    "b": "United",
+    "w": 6
+   },
+   {
+    "a": "Roosevelt",
+    "b": "South",
+    "w": 6
+   },
+   {
+    "a": "Hoover",
+    "b": "York",
+    "w": 5
+   },
+   {
+    "a": "Jefferson",
+    "b": "South",
+    "w": 4
+   },
+   {
+    "a": "Hoover",
+    "b": "South",
+    "w": 4
+   }
+  ],
+  "slices": 10,
+  "method": "The most-named proper nouns in HathiTrust's per-page word counts (can include places). Two are linked when named on the same page 3+ times. Columns are tenths of the book."
+ }
+}
