@@ -57,7 +57,7 @@ export function ReplyForm({ slug, dates, days, final, host }: { slug: string; da
         </div>
       </fieldset>
 
-      <div className="grid gap-4 sm:grid-cols-2">
+      <div className="grid gap-4 @xl:grid-cols-2">
         <div>
           <label htmlFor="r-name" className="label">Your name</label>
           <input id="r-name" name="name" className="field" autoComplete="name" required />
@@ -100,7 +100,7 @@ export function ReplyForm({ slug, dates, days, final, host }: { slug: string; da
 
       <fieldset>
         <legend className="label">Can you help?</legend>
-        <div className="grid gap-1 sm:grid-cols-2">
+        <div className="grid gap-1 @xl:grid-cols-2">
           {HELPS.map(([id, label]) => (
             <label key={id} className="flex min-h-11 items-center gap-2">
               <input type="checkbox" name="help" value={id} />
@@ -126,7 +126,7 @@ export function ReplyForm({ slug, dates, days, final, host }: { slug: string; da
       {err?.field === "adult" && <p role="alert" className="font-semibold">{err.message}</p>}
       {err && !err.field && <p role="alert" className="font-semibold">{err.message}</p>}
 
-      <button className="btn-primary w-full sm:w-auto" disabled={pending}>
+      <button className="btn-primary w-full @xl:w-auto" disabled={pending}>
         {pending ? "Sending…" : "Send my reply"}
       </button>
     </form>

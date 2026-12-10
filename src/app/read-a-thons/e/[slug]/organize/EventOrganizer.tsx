@@ -22,6 +22,7 @@ export function EventOrganizer({
   bookTitle,
   isNew,
   startEditing = false,
+  demo = false,
 }: {
   slug: string;
   orgKey: string;
@@ -30,6 +31,8 @@ export function EventOrganizer({
   isNew: boolean;
   /** Open straight into the edit form (?edit=1, e.g. from My Events or the invite page). */
   startEditing?: boolean;
+  /** The demo phone on /read-a-thons: its sample invite doesn't exist, so the QR code opens /read-a-thons instead. */
+  demo?: boolean;
 }) {
   const [ev, setEv] = useState(initial);
   const [editing, setEditing] = useState(startEditing);
@@ -49,8 +52,8 @@ export function EventOrganizer({
   } Reply here: ${inviteUrl}`;
 
   useEffect(() => {
-    QRCode.toDataURL(inviteUrl, { margin: 1, width: 320, color: QR_COLORS }).then(setQr, () => {});
-  }, [inviteUrl]);
+    QRCode.toDataURL(demo ? `${origin}/read-a-thons` : inviteUrl, { margin: 1, width: 320, color: QR_COLORS }).then(setQr, () => {});
+  }, [inviteUrl, demo, origin]);
 
   const tally = useMemo(
     () =>
@@ -94,7 +97,7 @@ export function EventOrganizer({
     );
 
   return (
-    <div className="mx-auto max-w-4xl px-4 py-10">
+    <div className="@container mx-auto max-w-4xl px-4 py-10">
       <p className="eyebrow">Read-a-thon organizer · private</p>
       <h1 className="mt-2 text-title">{d.group}: {bookTitle}</h1>
       <div className="mt-4 flex flex-wrap gap-3">
@@ -125,7 +128,7 @@ export function EventOrganizer({
         </section>
       )}
 
-      <section className="card mt-8 grid gap-6 p-5 sm:grid-cols-[1fr_auto]" aria-labelledby="share-h">
+      <section className="card mt-8 grid gap-6 p-5 @xl:grid-cols-[1fr_auto]" aria-labelledby="share-h">
         <div>
           <h2 id="share-h" className="text-heading">Share the invite</h2>
           <p className="mt-1 text-fg-muted">Send this to families: in your group email, a text thread, or on a screen with the QR code.</p>
@@ -149,7 +152,7 @@ export function EventOrganizer({
             {pending ? "Checking…" : "Check for new replies"}
           </button>
         </div>
-        <ul className="mt-3 grid gap-3 sm:grid-cols-2">
+        <ul className="mt-3 grid gap-3 @xl:grid-cols-2">
           {tally.map((t) => {
             const isFinal = ev.finalDate === t.date;
             return (
@@ -186,7 +189,7 @@ export function EventOrganizer({
           {ev.responses.length} {ev.responses.length === 1 ? "family has" : "families have"} replied.{" "}
           {ev.finalDate ? "Coming on the date" : "In total"}: <strong>{kidsCount} kids</strong> and <strong>{adultsCount} adults</strong>.
         </p>
-        <div className="mt-4 grid gap-3 sm:grid-cols-2">
+        <div className="mt-4 grid gap-3 @xl:grid-cols-2">
           {HELPS.map(([id, label]) => {
             const names = coming.filter((r) => r.helps.includes(id)).map((r) => r.name);
             return (
