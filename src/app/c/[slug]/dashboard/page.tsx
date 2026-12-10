@@ -41,7 +41,7 @@ export default async function DashboardPage({ params, searchParams }: PageProps<
   const started = d.booksRead > 0 || d.attendance.marked > 0;
 
   return (
-    <div className="mx-auto max-w-5xl px-4 py-10">
+    <div className="page py-10">
       <div className="flex flex-wrap items-end justify-between gap-4">
         <div className="min-w-0">
           <p className="eyebrow">Organizer dashboard</p>

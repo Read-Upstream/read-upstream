@@ -10,9 +10,11 @@ import { Stars } from "@/components/Stars";
 import { CopyShare } from "@/components/CopyShare";
 import { AudienceIcon, CalendarIcon, PinIcon, ShelfIcon, VideoIcon } from "@/components/ClubIcons";
 import { videoLabel, zoneShort } from "@/lib/where";
-import { AUDIENCE_LABEL, cityOf } from "@/lib/clubs";
+import { AUDIENCE_LABEL, cityOf, publicClub, publicWhere } from "@/lib/clubs";
 import { SITE } from "@/lib/site";
-import { meetingDateLabel, monthLabel } from "@/lib/history";
+import { meetingDateLabel, monthLabel, publicDateLabel } from "@/lib/history";
+import { BookCarousel } from "@/components/BookCarousel";
+import { ClubCharts } from "./ClubCharts";
 import { mapsUrl, type MeetingDetails } from "@/lib/meetings";
 import type { ChapterWithMeetings } from "@/lib/types";
 
@@ -38,25 +40,28 @@ export type ClubPageViewProps = {
   memberArea?: ReactNode;
 };
 
-export function ClubPageView({ c, signedIn, role, member, nextDetails, nextAddress, nextRsvp, memberArea }: ClubPageViewProps) {
+export function ClubPageView({ c: club, signedIn, role, member, nextDetails: details, nextAddress, nextRsvp, memberArea }: ClubPageViewProps) {
+  // Visitors see the city and the month; the venue, schedule and times are for members.
+  const c = member ? club : publicClub(club);
+  const nextDetails = member ? details : null;
   const today = todayISO();
   const upcoming = c.meetings.filter((m) => m.date >= today);
   const next = upcoming[0];
   const later = upcoming.slice(1);
   const past = c.meetings.filter((m) => m.date < today).reverse();
-  const tonight = next && next.date === today ? next : null;
-  // Only offer the record once a meeting has happened (or is tonight).
+  const today_ = next && next.date === today ? next : null;
+  // The "Today" card is for members; visitors only see the month.
+  const tonight = member ? today_ : null;
+  // Only offer the record once a meeting has happened (or is today: it's filled in at the meeting).
   // Not for books pasted in from a club's old list.
-  const recordable = tonight ?? (past[0] && !past[0].imported ? past[0] : null);
+  const recordable = today_ ?? (past[0] && !past[0].imported ? past[0] : null);
   const city = c.town ? cityOf(c.town) : null;
-  const where = c.virtual
-    ? `Meets online${c.town ? `, from ${c.town}` : ""}`
-    : [c.place, city && c.place?.includes(city) ? null : c.town].filter(Boolean).join(", ");
+  const where = c.virtual || !c.place ? publicWhere(c) : [c.place, city && c.place.includes(city) ? null : c.town].filter(Boolean).join(", ");
   // Online clubs: this meeting's link, or the club's usual one. Members only.
   const nextVideo = c.virtual && member ? nextDetails?.video_url ?? member.videoUrl : null;
 
   return (
-    <div className="@container mx-auto max-w-3xl px-4 py-10">
+    <div className="@container page py-10">
       {role === "organizer" && (
         <div className="card mb-6 flex flex-wrap items-center justify-between gap-3 p-4">
           <p className="text-sm">
@@ -144,7 +149,7 @@ export function ClubPageView({ c, signedIn, role, member, nextDetails, nextAddre
             <Link href={`/c/${c.slug}/m/${next.number}`} className={member && !(tonight && nextVideo) ? "btn-primary" : "btn-secondary"}>
               {member ? "RSVP and questions" : "Meeting details"}
             </Link>
-            {!isUndated(next.date) && (
+            {member && !isUndated(next.date) && (
               <CalendarButtons slug={c.slug} number={next.number} signedIn={signedIn} dated={next.date_precision === "day"} className="order-last mt-2" />
             )}
             <CopyShare
@@ -172,7 +177,7 @@ export function ClubPageView({ c, signedIn, role, member, nextDetails, nextAddre
         </section>
       )}
 
-      {recordable && <RecordOpener member={Boolean(role)} slug={c.slug} number={recordable.number} label={tonight ? "Fill in today’s record" : `Fill in the record for No. ${recordable.number}`} />}
+      {recordable && <RecordOpener member={Boolean(role)} slug={c.slug} number={recordable.number} label={today_ ? "Fill in today’s record" : `Fill in the record for No. ${recordable.number}`} />}
 
       {!next && c.meetings.length === 0 && (
         <section className="card mt-8 p-5">
@@ -188,25 +193,28 @@ export function ClubPageView({ c, signedIn, role, member, nextDetails, nextAddre
             <h2 id="shelf" className="text-heading">Our shelf</h2>
             <span className="text-fg-muted">· {past.length} {past.length === 1 ? "book" : "books"}</span>
           </div>
-          <ol className="mt-4 flex gap-4 overflow-x-auto border-b-4 border-fg/80 pb-3">
-            {past.map((m) => (
-              <li key={m.id} className="w-24 shrink-0">
-                <a href={`#m${m.number}`} className="block no-underline">
-                  <Cover src={m.book_cover_url} title={m.book_title ?? "Untitled"} author={m.book_author} className="w-full text-[8px]" />
-                  <p className="mt-1 line-clamp-2 text-sm leading-tight font-semibold text-fg">{m.book_title}</p>
-                  {m.results.avg_stars || m.club_rating ? (
-                    <Stars value={(m.results.avg_stars || m.club_rating) as number} label={`${m.results.avg_stars || m.club_rating} out of 5 stars`} />
-                  ) : (
-                    <p className="text-xs text-fg-muted">No. {m.number}</p>
-                  )}
-                </a>
-              </li>
-            ))}
-          </ol>
+          <div className="mt-4">
+            <BookCarousel
+              label="Our shelf"
+              bleed={false}
+              drift
+              center={0}
+              books={past.map((m) => ({
+                t: m.book_title ?? "Untitled",
+                a: m.book_author ?? "",
+                src: m.book_cover_url,
+                href: `#m${m.number}`,
+                rating: m.results.avg_stars || m.club_rating || null,
+                note: [`No. ${m.number}`, publicDateLabel(m)].filter(Boolean).join(" · "),
+              }))}
+            />
+          </div>
         </section>
       )}
 
       {memberArea}
+
+      <ClubCharts past={past} since={c.founded ?? past[past.length - 1]?.date ?? null} />
 
       <div className="mt-10 grid gap-8 @xl:grid-cols-2">
         {c.criteria.length > 0 && <section aria-labelledby="criteria">

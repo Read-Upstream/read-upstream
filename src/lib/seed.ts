@@ -4,7 +4,7 @@
 export const PROVO = {
   id: "8b0c6a0e-4f6e-4d3a-9a51-2f1f6c1d0a01",
   slug: "provo-dads",
-  name: "Dad Book Club, Provo",
+  name: "Dad Book Club",
   audience: "dads" as const,
   town: "Provo, Utah",
   ages: null as string | null,
@@ -20,7 +20,6 @@ export const PROVO = {
   criteria: [
     "On Audible, 5 to 18 hours long",
     "Fiction welcome",
-    "Outside the feed",
     "Ties back to fatherhood or manhood",
     "No how-to or productivity self-help",
     "Partisan books welcome if they are the most rigorous of their kind, with balance across camps",

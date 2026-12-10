@@ -10,7 +10,7 @@ export const metadata: Metadata = {
 export default function ThemesPage() {
   const shelves = allShelves();
   return (
-    <div className="mx-auto max-w-5xl px-4 py-10">
+    <div className="page py-10">
       <p className="eyebrow"><Link href="/books" className="hover:underline">Books</Link> · Themes</p>
       <h1 className="mt-2 serif text-title">Books by theme and genre</h1>
       <p className="mt-3 max-w-2xl text-lg">Themes from our club guides, and genres from Wikidata. A shelf appears once three books share it.</p>

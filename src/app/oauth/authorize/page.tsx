@@ -12,7 +12,7 @@ type Q = Record<string, string | undefined>;
 
 function Problem({ text }: { text: string }) {
   return (
-    <div className="mx-auto max-w-xl px-4 py-10">
+    <div className="page page-form py-10">
       <p className="eyebrow">Connect an app</p>
       <h1 className="mt-1 text-title">This link doesn&rsquo;t work</h1>
       <p className="mt-4 text-lg">{text}</p>
@@ -48,7 +48,7 @@ export default async function Authorize({ searchParams }: { searchParams: Promis
   const ask = { clientId: app.client_id, redirectUri, state: q.state ?? "", challenge: q.code_challenge!, scopes };
 
   return (
-    <div className="mx-auto max-w-xl px-4 py-10">
+    <div className="page page-form py-10">
       <p className="eyebrow">Signed in as {me.name}</p>
       <h1 className="mt-1 text-title">Connect {app.name}?</h1>
       {app.description && <p className="mt-3 text-lg">{app.description}</p>}

@@ -113,6 +113,20 @@ select.field {
 
 /* ---------- Components ---------- */
 
+/* Page width. Every page's outer box is .page: the same body width as the header and footer
+   on every page of the site (the layout.page token). Narrow things sit inside it, left-aligned:
+   .page-form keeps each child to form width (sign-in, short forms), .page-reading to reading width.
+   `npm run lint` fails on a page box that sets its own max-w. */
+@utility page {
+  @apply mx-auto w-full max-w-page px-4;
+}
+@utility page-form {
+  & > * { max-width: var(--container-form); }
+}
+@utility page-reading {
+  & > * { max-width: var(--container-reading); }
+}
+
 /* Buttons. Use on <button> or <a>. One primary per view. */
 @utility btn {
   @apply inline-flex min-h-12 items-center justify-center gap-2 rounded-md px-5 font-semibold no-underline transition-colors disabled:cursor-not-allowed disabled:opacity-60;

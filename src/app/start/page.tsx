@@ -20,7 +20,7 @@ export default async function Start({ searchParams }: PageProps<"/start">) {
   const { existing } = await searchParams;
   const bring = existing === "1";
   return (
-    <div className="mx-auto max-w-4xl px-4 py-10 sm:py-14">
+    <div className="page py-10 sm:py-14">
       <p className="eyebrow">No cost. Completely free.</p>
       {bring ? (
         <>
@@ -59,7 +59,7 @@ export default async function Start({ searchParams }: PageProps<"/start">) {
         </ul>
         <p className="mt-8 text-fg-muted">
           No ads, no affiliate links. Organizers don&rsquo;t need an account. See a club in action:{" "}
-          <Link href="/c/provo-dads" className="link">Dad Book Club, Provo</Link>.
+          <Link href="/c/provo-dads" className="link">Dad Book Club</Link> in Provo.
         </p>
       </section>
     </div>

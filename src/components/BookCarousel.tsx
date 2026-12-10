@@ -1,5 +1,5 @@
 "use client";
-import { useEffect, useRef, useState } from "react";
+import { useEffect, useRef, useState, type ReactNode } from "react";
 import Link from "next/link";
 import { Cover } from "@/components/Cover";
 import { Stars } from "@/components/Stars";
@@ -7,15 +7,25 @@ import { Stars } from "@/components/Stars";
 /**
  * One book in the row. note: a short line under the title (a club, a list, "3 clubs").
  * noteTitle: the full detail behind the note, shown on hover (e.g. every club's name). href: where the book links.
- * rating: stars, 1 to 5 in half steps.
+ * rating: stars, 1 to 5 in half steps. extra: something to do with the book, under it (a Propose or Vote button).
  */
-export type CarouselBook = { t: string; a: string; src: string | null; note: string; noteTitle?: string; href?: string; rating?: number | null };
+export type CarouselBook = {
+  t: string;
+  a: string;
+  src: string | null;
+  note: string;
+  noteTitle?: string;
+  href?: string;
+  rating?: number | null;
+  extra?: ReactNode;
+};
 
 /**
  * The design system's book row: use it for every horizontal list of book covers.
  * A full-width row of books that opens centred on `center` (the best book; x.5 centres between two) and loops:
  * scroll far enough either way and you come back round to where you started.
  * The list is drawn three times; when you settle in the outer copies we jump, unseen, to the same spot in the middle one.
+ * When every book fits on screen at once there's nothing to scroll: the books just sit in a row, from the left.
  */
 export function BookCarousel({
   books,
@@ -35,10 +45,26 @@ export function BookCarousel({
 }) {
   const ref = useRef<HTMLDivElement>(null);
   const [ready, setReady] = useState(false);
+  /** Every book fits on screen: draw them once, no loop, no drift, no arrows. */
+  const [fits, setFits] = useState(false);
   /** Drift waits until this time (performance.now()) after someone scrolls it themselves. */
   const restUntil = useRef(0);
   /** Set while drifting: holds the drift off for a few seconds (the arrow buttons sit outside the scroller). */
   const pauseDrift = useRef<() => void>(() => {});
+
+  useEffect(() => {
+    const el = ref.current;
+    if (!el) return;
+    const measure = () => {
+      const item = el.querySelector<HTMLElement>("li");
+      if (!item) return;
+      const gap = 16; // gap-4
+      setFits(books.length * (item.offsetWidth + gap) + gap <= el.clientWidth);
+    };
+    measure();
+    window.addEventListener("resize", measure);
+    return () => window.removeEventListener("resize", measure);
+  }, [books.length]);
 
   useEffect(() => {
     const el = ref.current;
@@ -54,10 +80,12 @@ export function BookCarousel({
       const b = mid(Math.ceil(center));
       if (a !== null && b !== null) el.scrollLeft = (a + b) / 2 - el.clientWidth / 2;
     };
-    place();
+    if (fits) el.scrollLeft = 0;
+    else place();
     setReady(true);
     let timer: ReturnType<typeof setTimeout> | undefined;
     const settle = () => {
+      if (fits) return;
       const w = copy();
       if (el.scrollLeft < w * 0.5) el.scrollLeft += w;
       else if (el.scrollLeft > w * 1.5) el.scrollLeft -= w;
@@ -67,17 +95,20 @@ export function BookCarousel({
       timer = setTimeout(settle, 140);
     };
     el.addEventListener("scroll", onScroll, { passive: true });
-    window.addEventListener("resize", place);
+    const onResize = () => {
+      if (!fits) place();
+    };
+    window.addEventListener("resize", onResize);
     return () => {
       clearTimeout(timer);
       el.removeEventListener("scroll", onScroll);
-      window.removeEventListener("resize", place);
+      window.removeEventListener("resize", onResize);
     };
-  }, [center]);
+  }, [center, fits]);
 
   useEffect(() => {
     const el = ref.current;
-    if (!el || !drift || !ready) return;
+    if (!el || !drift || !ready || fits) return;
     if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
     const SPEED = 18; // pixels a second: slow enough to read the titles going by
     let pos = el.scrollLeft;
@@ -118,7 +149,7 @@ export function BookCarousel({
       el.removeEventListener("touchstart", pause);
       el.removeEventListener("wheel", pause);
     };
-  }, [drift, ready]);
+  }, [drift, ready, fits]);
 
   const nudge = (dir: 1 | -1) => {
     const el = ref.current;
@@ -136,7 +167,7 @@ export function BookCarousel({
         className={`overflow-x-auto pb-3 [scrollbar-width:none] focus-visible:outline-2 focus-visible:outline-accent ${ready ? "opacity-100" : "opacity-0"} transition-opacity duration-300`}
       >
         <ol className="flex w-max gap-4 px-2">
-          {[0, 1, 2].flatMap((c) =>
+          {(fits ? [1] : [0, 1, 2]).flatMap((c) =>
             books.map((b, i) => (
               <li
                 key={`${c}-${i}`}
@@ -157,7 +188,7 @@ export function BookCarousel({
           type="button"
           onClick={() => nudge(d)}
           aria-label={d < 0 ? "Scroll left" : "Scroll right"}
-          className={`absolute top-[38%] hidden size-11 -translate-y-1/2 items-center justify-center rounded-full border border-line bg-surface/95 text-fg shadow-md hover:bg-page sm:flex ${d < 0 ? "left-3" : "right-3"}`}
+          className={`absolute top-[38%] hidden size-11 -translate-y-1/2 items-center justify-center rounded-full border border-line bg-surface/95 text-fg shadow-md hover:bg-page ${fits ? "" : "sm:flex"} ${d < 0 ? "left-3" : "right-3"}`}
         >
           <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
             <path d={d < 0 ? "M15 5l-7 7 7 7" : "M9 5l7 7-7 7"} />
@@ -183,5 +214,13 @@ function BookBody({ b }: { b: CarouselBook }) {
       </p>
     </>
   );
-  return b.href ? <Link href={b.href} className="block no-underline">{body}</Link> : body;
+  const linked = b.href ? <Link href={b.href} className="block no-underline">{body}</Link> : body;
+  return b.extra ? (
+    <>
+      {linked}
+      <div className="mt-2">{b.extra}</div>
+    </>
+  ) : (
+    linked
+  );
 }
