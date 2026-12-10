@@ -92,6 +92,7 @@ export function MemberArea({
   memberCount,
   joined,
   voting = false,
+  together = false,
   picks = [],
   cap = null,
 }: {
@@ -106,6 +107,8 @@ export function MemberArea({
   joined: boolean;
   /** The club votes on proposed books. */
   voting?: boolean;
+  /** The club discusses and decides the next book as a group. */
+  together?: boolean;
   picks?: Pick[];
   /** Max open proposals per member; null = no limit. */
   cap?: number | null;
@@ -161,9 +164,11 @@ export function MemberArea({
         <p className="mt-1 text-sm text-fg-muted">
           Ideas for what to read next. {voting
             ? "Vote for the ones you want to read. You can vote for as many as you like; the organizer makes the pick."
-            : isOrganizer
-              ? "Make one the next book from your organizer tools."
-              : "The organizer picks the next book."}
+            : together
+              ? "Bring them to the meeting; we discuss and decide the next book as a group."
+              : isOrganizer
+                ? "Make one the next book from your organizer tools."
+                : "The organizer picks the next book."}
           {cap != null ? ` You can have up to ${cap} proposed at a time.` : ""}
         </p>
         <div className="mt-4">

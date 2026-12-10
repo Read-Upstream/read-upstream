@@ -5,7 +5,7 @@ import { getChapter } from "@/lib/db";
 import { currentPerson, membersOf, roleIn } from "@/lib/members";
 import { STARTER_QUESTIONS, attendanceFor, detailsFor, headCount, questionsFor, reviewsFor, rsvpsFor } from "@/lib/meetings";
 import { isKidsClub } from "@/lib/clubs";
-import { todayISO } from "@/lib/dates";
+import { isUndated, todayISO } from "@/lib/dates";
 import { MeetingHeader, MeetingRecord } from "@/components/MeetingCard";
 import { CalendarIcon, PinIcon } from "@/components/ClubIcons";
 import { RecordOpener } from "../../RecordOpener";
@@ -92,7 +92,7 @@ export default async function MeetingPage({ params }: PageProps<"/c/[slug]/m/[nu
           )}
           {host && <li className="text-sm text-fg-muted">Hosted by {host.name}</li>}
         </ul>}
-        {!past && (
+        {!past && !isUndated(m.date) && (
           <a href={`/c/${c.slug}/m/${m.number}/calendar`} className="btn-secondary mt-4 gap-2">
             <CalendarIcon size={20} />
             Add to calendar

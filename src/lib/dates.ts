@@ -15,7 +15,15 @@ function parse(iso: string) {
   return new Date(Date.UTC(y, m - 1, d, 12));
 }
 
+/**
+ * A meeting whose date the club will decide later (many clubs pick the next date at the end of each meeting).
+ * Stored as this far-future date so it always sorts last and counts as upcoming; shown as "Date to be decided".
+ */
+export const UNDATED = "9999-12-31";
+export const isUndated = (iso: string | null | undefined) => iso === UNDATED;
+
 export function formatDate(iso: string, opts: { weekday?: boolean; year?: boolean } = {}) {
+  if (iso === UNDATED) return "Date to be decided";
   return new Intl.DateTimeFormat("en-US", {
     timeZone: "UTC",
     weekday: opts.weekday === false ? undefined : "short",
@@ -26,6 +34,7 @@ export function formatDate(iso: string, opts: { weekday?: boolean; year?: boolea
 }
 
 export function addDays(iso: string, days: number): string {
+  if (iso === UNDATED) return iso;
   const d = parse(iso);
   d.setUTCDate(d.getUTCDate() + days);
   return d.toISOString().slice(0, 10);

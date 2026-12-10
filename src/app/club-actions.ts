@@ -23,7 +23,7 @@ import {
   suggestName,
 } from "@/lib/clubs";
 import { lookupBook } from "@/lib/covers";
-import { addDays, isValidISODate, todayISO } from "@/lib/dates";
+import { UNDATED, addDays, isUndated, isValidISODate, todayISO } from "@/lib/dates";
 import booksData from "@/data/books.json";
 
 const clean = (v: unknown, len: number) => String(v ?? "").trim().replace(/\s+/g, " ").slice(0, len);
@@ -203,10 +203,15 @@ export async function saveMeetingAction(a: Auth, input: MeetingInput): Promise<R
   const existing = v.chapter.meetings.find((m) => m.number === number);
   const maxNumber = Math.max(0, ...v.chapter.meetings.map((m) => m.number));
   if (!(number >= 1) || (!existing && number !== maxNumber + 1)) return { ok: false, error: "Something went wrong. Please reload." };
+  const nextM = v.chapter.meetings.find((m) => m.number === number + 1);
+  // An empty date means the club decides it later; only the last meeting can wait for a date.
+  if (!input.date) {
+    if (nextM) return { ok: false, error: `No. ${number} needs a date, because No. ${number + 1} comes after it.` };
+    input = { ...input, date: UNDATED };
+  }
   if (!isValidISODate(input.date)) return { ok: false, error: "Pick a date." };
   const prev = v.chapter.meetings.find((m) => m.number === number - 1);
   if (prev && input.date <= prev.date) return { ok: false, error: `No. ${number} has to come after No. ${number - 1}.` };
-  const nextM = v.chapter.meetings.find((m) => m.number === number + 1);
   if (nextM && input.date >= nextM.date) return { ok: false, error: `No. ${number} has to come before No. ${number + 1}.` };
 
   const title = clean(input.title, 200);
@@ -315,10 +320,10 @@ export async function setWhoCanInvite(a: Auth, who: "organizers" | "members"): P
   return refreshed(a);
 }
 
-export async function setBookPicking(a: Auth, mode: "organizer" | "vote"): Promise<Result> {
+export async function setBookPicking(a: Auth, mode: "organizer" | "vote" | "group"): Promise<Result> {
   const v = await organizerAccess(a.slug, a.key);
   if (!v) return NO_ACCESS;
-  await updateClub(v.chapter.id, { book_picking: mode === "vote" ? "vote" : "organizer" });
+  await updateClub(v.chapter.id, { book_picking: mode === "vote" || mode === "group" ? mode : "organizer" });
   return refreshed(a);
 }
 
@@ -400,12 +405,14 @@ export async function pickProposal(a: Auth, proposalId: string, newDate?: string
       book_cover_url: p.cover_url,
     });
   } else {
-    if (!newDate || !isValidISODate(newDate)) return { ok: false, error: "Pick a date for the meeting." };
     const last = ms[ms.length - 1];
-    if (last && newDate <= last.date) return { ok: false, error: "Pick a date after the last meeting." };
+    if (isUndated(last?.date)) return { ok: false, error: `Set a date for No. ${last.number} first.` };
+    const date = newDate || UNDATED;
+    if (!isValidISODate(date)) return { ok: false, error: "Pick a date for the meeting." };
+    if (last && date <= last.date) return { ok: false, error: "Pick a date after the last meeting." };
     await saveMeeting(v.chapter.id, {
       number: (last?.number ?? 0) + 1,
-      date: newDate,
+      date,
       book_title: p.title,
       book_author: p.author,
       book_cover_url: p.cover_url,

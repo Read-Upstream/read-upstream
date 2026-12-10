@@ -6,7 +6,7 @@ import QRCode from "qrcode";
 import { getRecord, saveNote, saveRating, type RecordSnapshot } from "@/app/actions";
 import { Stars } from "@/components/Stars";
 import { MeetingHeader } from "@/components/MeetingCard";
-import { addDays, formatDate } from "@/lib/dates";
+import { addDays, formatDate, isUndated } from "@/lib/dates";
 import booksData from "@/data/books.json";
 import { QR_COLORS } from "@/design/brand";
 
@@ -53,12 +53,14 @@ export function RecordClient({
   const [ratingState, setRatingState] = useState<SaveState>("idle");
 
   const notes = initial.meeting.notes;
-  const defaultDate = addDays(initial.meeting.date, 28);
+  // No date filled in for them: many clubs decide the next date together at the end of the meeting.
+  const defaultDate = "";
+  const knownNext = initial.next && !isUndated(initial.next.date) ? initial.next.date : "";
   const [questions, setQuestions] = useState<string[]>(padQuestions(notes?.questions ?? []));
   const [who, setWho] = useState(notes?.who_should_read ?? "");
   const [mentioned, setMentioned] = useState((notes?.books_mentioned ?? []).join("\n"));
   const [nextTitle, setNextTitle] = useState(notes?.next_book_title ?? initial.next?.book_title ?? "");
-  const [nextDate, setNextDate] = useState(notes?.next_date ?? initial.next?.date ?? defaultDate);
+  const [nextDate, setNextDate] = useState(notes?.next_date ?? (knownNext || defaultDate));
   const [saveStates, setSaveStates] = useState<Record<Field, SaveState>>({
     questions: "idle",
     who_should_read: "idle",
@@ -352,12 +354,13 @@ export function RecordClient({
           </div>
           <button
             type="button"
-            disabled={saveStates.next_book === "saving" || !nextDate}
+            disabled={saveStates.next_book === "saving" || (!nextDate && !nextTitle.trim())}
             onClick={() => persist("next_book", { title: nextTitle.trim(), date: nextDate })}
             className="btn-primary w-full"
           >
             {saveStates.next_book === "saving" ? "Saving…" : "Save the next meeting"}
           </button>
+          <p className="text-sm text-fg-muted">No date yet? Leave it blank and decide it next time.</p>
           {snap.next && (
             <p className="text-sm text-fg-muted" aria-live="polite">
               On the club page: No. {snap.next.number}, {formatDate(snap.next.date)}

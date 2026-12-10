@@ -1,6 +1,7 @@
 import { getChapter } from "@/lib/db";
 import { parseTime } from "@/lib/clubs";
 import { SITE } from "@/lib/site";
+import { UNDATED } from "@/lib/dates";
 import { detailsFor } from "@/lib/meetings";
 
 export const dynamic = "force-dynamic";
@@ -12,7 +13,7 @@ export async function GET(_req: Request, ctx: RouteContext<"/c/[slug]/m/[number]
   const { slug, number } = await ctx.params;
   const c = await getChapter(slug);
   const m = c?.meetings.find((x) => x.number === Number(number));
-  if (!c || !m) return new Response("Not found", { status: 404 });
+  if (!c || !m || m.date === UNDATED) return new Response("Not found", { status: 404 });
 
   const d = (await detailsFor([m.id]))[m.id];
   const place = d.place ?? c.place;

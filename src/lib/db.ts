@@ -5,6 +5,7 @@ import path from "path";
 import { createHash, randomBytes, randomUUID, timingSafeEqual } from "crypto";
 import type { Chapter, ChapterWithMeetings, Meeting, Notes, Results } from "./types";
 import { SEED_CHAPTERS, SEED_MEETINGS } from "./seed";
+import { UNDATED } from "./dates";
 
 /**
  * Data access. On Vercel this talks to Supabase with the service role key, which
@@ -22,7 +23,7 @@ type ChapterRow = Row<Chapter> & {
   setup_done?: boolean | null;
   invite_code?: string | null;
   who_can_invite?: "organizers" | "members" | null;
-  book_picking?: "organizer" | "vote" | null;
+  book_picking?: "organizer" | "vote" | "group" | null;
   mix?: import("./genres").Mix | null;
   proposal_cap?: number | null;
   auto_emails?: { announce?: boolean; recap?: boolean; welcome?: boolean } | null;
@@ -500,13 +501,15 @@ export async function updateNotes(chapter: ChapterWithMeetings, meeting: Meeting
   const s = store();
   if (u.field === "next_book") {
     await s.upsertNotes(meeting.id, { next_book_title: u.value.title || null, next_date: u.value.date || null });
-    if (u.value.date) {
-      const nextNumber = meeting.number + 1;
-      const existing = chapter.meetings.find((m) => m.number === nextNumber);
+    const nextNumber = meeting.number + 1;
+    const existing = chapter.meetings.find((m) => m.number === nextNumber);
+    // No date yet (the club decides it later): keep the next meeting's date, or leave it to be decided.
+    const date = u.value.date || existing?.date || (u.value.title ? UNDATED : "");
+    if (date) {
       await s.upsertMeeting({
         chapter_id: chapter.id,
         number: nextNumber,
-        date: u.value.date,
+        date,
         book_title: u.value.title || existing?.book_title || null,
         book_author: u.value.title ? u.value.author : existing?.book_author ?? null,
         book_cover_url: u.value.title ? u.value.cover_url : existing?.book_cover_url ?? null,
@@ -587,7 +590,7 @@ export type OrganizerView = {
   setupDone: boolean;
   inviteCode: string;
   whoCanInvite: "organizers" | "members";
-  bookPicking: "organizer" | "vote";
+  bookPicking: "organizer" | "vote" | "group";
   mix: import("./genres").Mix | null;
   /** Max open proposals per member; null = no limit. */
   proposalCap: number | null;
@@ -602,7 +605,7 @@ export async function chapterPrivate(slug: string) {
     recordKey: c.record_key,
     inviteCode: c.invite_code ?? "",
     whoCanInvite: (c.who_can_invite ?? "organizers") as "organizers" | "members",
-    bookPicking: (c.book_picking ?? "organizer") as "organizer" | "vote",
+    bookPicking: (c.book_picking ?? "organizer") as "organizer" | "vote" | "group",
     mix: c.mix ?? null,
     proposalCap: c.proposal_cap === undefined ? 5 : c.proposal_cap,
     listed: c.listed !== false,
