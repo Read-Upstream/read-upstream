@@ -13,7 +13,7 @@ export default async function Apps() {
   if (!me) redirect("/signin?next=/developers/apps");
   const apps = await appsOwnedBy(me.id);
   return (
-    <div className="mx-auto max-w-2xl px-4 py-10">
+    <div className="page page-reading py-10">
       <Link href="/developers" className="link text-sm">‹ Developers</Link>
       <h1 className="mt-4 text-title">Your apps</h1>
       <p className="mt-3 text-lg">

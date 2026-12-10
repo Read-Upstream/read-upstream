@@ -10,7 +10,7 @@ export const metadata: Metadata = {
 export default async function InvitePage({ searchParams }: PageProps<"/read-a-thons/invite">) {
   const { book } = await searchParams;
   return (
-    <div className="mx-auto max-w-2xl px-4 py-10">
+    <div className="page py-10">
       <p className="eyebrow">
         <Link href="/read-a-thons" className="hover:underline">Read-a-thons</Link>
       </p>

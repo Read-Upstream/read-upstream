@@ -20,7 +20,7 @@ export async function ClubBookPage({ c }: { c: ClubBook }) {
     c.genre ? genreLabel(c.genre) : null,
   ].filter(Boolean);
   return (
-    <div className="mx-auto max-w-5xl px-4 py-10">
+    <div className="page py-10">
       <p className="eyebrow">
         <Link href="/books" className="hover:underline">Books</Link> · Added by a club
       </p>

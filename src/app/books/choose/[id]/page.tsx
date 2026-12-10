@@ -28,7 +28,7 @@ export default async function PollPage({ params, searchParams }: PageProps<"/boo
   const url = `${SITE.url}/books/choose/${id}`;
   const lead = Math.max(...Object.values(p.counts));
   return (
-    <div className="mx-auto max-w-5xl px-4 py-10">
+    <div className="page py-10">
       <p className="eyebrow"><Link href="/books/choose" className="hover:underline">Help us choose</Link> · Vote</p>
       <h1 className="mt-2 serif text-title">{p.poll.title ?? "Which book should we read?"}</h1>
       {sp.new && (

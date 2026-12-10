@@ -1,4 +1,4 @@
-import type { Audience } from "./types";
+import type { Audience, ChapterWithMeetings } from "./types";
 
 /** Who a club is for. The order is the order shown on /start. */
 export const AUDIENCES: { id: Audience; label: string; blurb: string; kids: boolean }[] = [
@@ -27,27 +27,16 @@ export function cityOf(town: string) {
   return town.split(",")[0].trim();
 }
 
-/** Online clubs with no town are named for being online: "Online Dad Book Club". */
+/**
+ * The name we suggest. The town shows under the name on the club page, so it isn't repeated in it
+ * (Jordan, 10 Dec: "Dad Book Club", not "Dad Book Club, Provo"). Online clubs with no town are named
+ * for being online: "Online Dad Book Club". A general club has nothing else to go by, so it takes its town.
+ */
 export function suggestName(audience: Audience, town: string, virtual = false) {
-  if (virtual && !town.trim()) {
-    const kind = { adults: "", parents: "Parents ", dads: "Dad ", moms: "Mom ", kids: "Kids ", family: "Family " }[audience];
-    return `Online ${kind}Book Club`;
-  }
-  const city = cityOf(town);
-  switch (audience) {
-    case "parents":
-      return `Parents Book Club, ${city}`;
-    case "dads":
-      return `Dad Book Club, ${city}`;
-    case "moms":
-      return `Mom Book Club, ${city}`;
-    case "kids":
-      return `Kids Book Club, ${city}`;
-    case "family":
-      return `Family Book Club, ${city}`;
-    default:
-      return `${city} Book Club`;
-  }
+  const kind = { adults: "", parents: "Parents ", dads: "Dad ", moms: "Mom ", kids: "Kids ", family: "Family " }[audience];
+  if (virtual && !town.trim()) return `Online ${kind}Book Club`;
+  if (audience === "adults") return `${cityOf(town)} Book Club`;
+  return `${kind}Book Club`;
 }
 
 const SLUG_WORD: Record<Audience, string> = {
@@ -81,7 +70,6 @@ export const CRITERIA_SUGGESTIONS: Record<Audience, string[]> = {
     "Worth discussing: a book that raises real questions",
     "Fiction and nonfiction both welcome",
     "Under 400 pages, or about 12 hours on audio",
-    "Outside the feed: nothing we'd see trending this week",
     "No how-to or productivity self-help",
     "Classics welcome",
   ],
@@ -89,7 +77,6 @@ export const CRITERIA_SUGGESTIONS: Record<Audience, string[]> = {
     "Ties back to parenting, family or the life of the mind",
     "Readable in a busy month",
     "Fiction and nonfiction both welcome",
-    "Outside the feed",
     "No how-to or productivity self-help",
     "Classics welcome",
   ],
@@ -97,7 +84,6 @@ export const CRITERIA_SUGGESTIONS: Record<Audience, string[]> = {
     "Ties back to fatherhood or manhood",
     "On Audible, 5 to 18 hours long",
     "Fiction welcome",
-    "Outside the feed",
     "No how-to or productivity self-help",
     "Partisan books welcome if they are the most rigorous of their kind, with balance across camps",
   ],
@@ -105,7 +91,6 @@ export const CRITERIA_SUGGESTIONS: Record<Audience, string[]> = {
     "Ties back to motherhood, family or the life of the mind",
     "Readable in a busy month",
     "Fiction and nonfiction both welcome",
-    "Outside the feed",
     "No how-to or productivity self-help",
     "Classics welcome",
   ],
@@ -204,4 +189,29 @@ export function parseTime(t: string | null): string | null {
 export function scheduleText(weekday: number, time: string, freq: string, format: "12h" | "24h" = "12h") {
   const f = FREQUENCIES.find((x) => x.id === freq) ?? DEFAULT_FREQUENCY;
   return `${WEEKDAYS[weekday]} at ${formatTime(time, format)}, ${f.label.charAt(0).toLowerCase()}${f.label.slice(1)}`;
+}
+
+/**
+ * What visitors see of a club: its city and the month of each meeting, never the venue, address,
+ * schedule or meeting times (Jordan, 10 Dec: "Don't publish the location and time of book clubs on
+ * the site other than month and city"). Members see everything. Dates keep their real value for
+ * ordering; only how precisely they're shown changes.
+ */
+export function publicClub<C extends ChapterWithMeetings>(c: C): C {
+  return {
+    ...c,
+    place: null,
+    schedule: null,
+    meeting_time: null,
+    meetings: c.meetings.map((m) => ({
+      ...m,
+      date_precision: m.date_precision === "day" ? "month" : m.date_precision,
+      notes: m.notes ? { ...m.notes, next_date: null } : m.notes,
+    })),
+  };
+}
+
+/** A club's public one-line description: who it's for and its town. */
+export function publicWhere(c: { virtual: boolean; town: string | null }) {
+  return c.virtual ? `Meets online${c.town ? `, from ${c.town}` : ""}` : c.town;
 }

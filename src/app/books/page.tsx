@@ -21,7 +21,7 @@ export default async function BooksPage() {
   const top = [...BOOKS].filter((b) => b.l.length >= 5).sort((a, b) => b.l.length - a.l.length || a.t.localeCompare(b.t));
   const index = [...BOOKS.map((b) => ({ slug: b.slug, t: b.t, a: b.a, n: b.l.length })), ...club.added.map((c) => ({ slug: c.slug, t: c.t, a: c.a, n: 0 }))];
   return (
-    <div className="mx-auto max-w-5xl px-4 py-10">
+    <div className="page py-10">
       <h1 className="text-title">Books for book clubs</h1>
       <p className="mt-3 max-w-2xl text-lg">
         A page for each of the {BOOKS.length.toLocaleString()} books on the {LISTS.length} lists we track: who recommends it, how long and

@@ -60,7 +60,7 @@ const FAQ = [
 export default function BringPage() {
   const flagship = CLUBS.find((c) => c.key === "bentonville");
   return (
-    <div className="mx-auto max-w-5xl px-4 py-10 sm:py-14">
+    <div className="page py-10 sm:py-14">
       <p className="eyebrow">For book clubs that already meet</p>
       <h1 className="mt-2 max-w-3xl text-title leading-tight sm:text-display">Your club isn&rsquo;t the only one reading upstream.</h1>
       <p className="serif mt-4 max-w-2xl text-subheading leading-snug sm:text-heading">

@@ -2,7 +2,7 @@ import { notFound } from "next/navigation";
 import type { Metadata } from "next";
 import { chapterPrivate, getChapter } from "@/lib/db";
 import { currentPerson, membersOf, openProposals, roleIn } from "@/lib/members";
-import { isKidsClub } from "@/lib/clubs";
+import { isKidsClub, publicWhere, AUDIENCE_LABEL } from "@/lib/clubs";
 import { MemberArea } from "./MemberArea";
 import { ClubPageView } from "./ClubPageView";
 import { todayISO } from "@/lib/dates";
@@ -15,7 +15,7 @@ export async function generateMetadata({ params }: PageProps<"/c/[slug]">): Prom
   const { slug } = await params;
   const c = await getChapter(slug).catch(() => null);
   return c
-    ? { title: c.name, description: `${c.name}: ${c.schedule ?? ""}${c.virtual ? ", online" : c.place ? ` at ${c.place}` : ""}.` }
+    ? { title: c.name, description: `${c.name}: a book club for ${AUDIENCE_LABEL[c.audience].toLowerCase()}${publicWhere(c) ? `. ${publicWhere(c)}` : ""}.` }
     : {};
 }
 
@@ -30,7 +30,7 @@ export default async function ChapterPage({ params, searchParams }: PageProps<"/
       ? await (async () => {
           const [priv, proposals, members] = await Promise.all([chapterPrivate(slug), openProposals(c.id), membersOf(c.id)]);
           const canInvite = role === "organizer" || priv?.whoCanInvite === "members";
-          const picks = priv?.mix && priv.listed ? weeklyPicks(c, priv.mix) : [];
+          const picks = priv?.mix && priv.listed ? weeklyPicks(c, priv.mix, [], undefined, 20) : [];
           return {
             proposals,
             count: members.length,
