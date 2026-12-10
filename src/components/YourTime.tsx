@@ -29,13 +29,16 @@ function localLabel(date: string, time: string | null, tz: string | null) {
     new Intl.DateTimeFormat("en-US", { timeZone: zone, weekday: "short", hour: "numeric", minute: "2-digit" }).format(at);
   if (fmt(mine) === fmt(tz)) return "";
   const sameDay = new Intl.DateTimeFormat("en-CA", { timeZone: mine }).format(at) === date;
+  // A club on the 24-hour clock writes its time like "19:30": show the viewer's time the same way.
+  const h23 = !/[AP]M/i.test(time ?? "");
   const out = new Intl.DateTimeFormat("en-US", {
     timeZone: mine,
+    ...(h23 ? { hourCycle: "h23" as const } : {}),
     ...(sameDay ? {} : { weekday: "short" }),
     hour: "numeric",
     minute: "2-digit",
   })
     .format(at)
-    .replace(":00", "");
+    .replace(h23 ? /$^/ : ":00", "");
   return out;
 }

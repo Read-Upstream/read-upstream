@@ -178,18 +178,22 @@ export const FREQUENCIES = [
 export const DEFAULT_FREQUENCY = FREQUENCIES[3];
 
 /** "19:30" -> "7:30 PM" */
-export function formatTime(hhmm: string) {
+/** "19:30" -> "7:30 PM", or kept as "19:30" for a club on the 24-hour clock. */
+export function formatTime(hhmm: string, format: "12h" | "24h" = "12h") {
   const m = /^(\d{1,2}):(\d{2})$/.exec(hhmm);
   if (!m) return hhmm;
   const h = Number(m[1]);
   const min = m[2];
+  if (format === "24h") return `${String(h).padStart(2, "0")}:${min}`;
   const h12 = h % 12 === 0 ? 12 : h % 12;
   return `${h12}${min === "00" ? "" : `:${min}`} ${h < 12 ? "AM" : "PM"}`;
 }
 
-/** "8 PM" or "7:30 PM" -> "20:00" / "19:30" (for calendar files). */
+/** "8 PM", "7:30 PM" or "19:30" -> "20:00" / "19:30" / "19:30" (for calendar files and forms). */
 export function parseTime(t: string | null): string | null {
   if (!t) return null;
+  const h24 = /^([01]?\d|2[0-3]):([0-5]\d)$/.exec(t.trim());
+  if (h24) return `${h24[1].padStart(2, "0")}:${h24[2]}`;
   const m = /^(\d{1,2})(?::(\d{2}))?\s*(AM|PM)$/i.exec(t.trim());
   if (!m) return null;
   let h = Number(m[1]) % 12;
@@ -197,7 +201,7 @@ export function parseTime(t: string | null): string | null {
   return `${String(h).padStart(2, "0")}:${m[2] ?? "00"}`;
 }
 
-export function scheduleText(weekday: number, time: string, freq: string) {
+export function scheduleText(weekday: number, time: string, freq: string, format: "12h" | "24h" = "12h") {
   const f = FREQUENCIES.find((x) => x.id === freq) ?? DEFAULT_FREQUENCY;
-  return `${WEEKDAYS[weekday]} at ${formatTime(time)}, ${f.label.charAt(0).toLowerCase()}${f.label.slice(1)}`;
+  return `${WEEKDAYS[weekday]} at ${formatTime(time, format)}, ${f.label.charAt(0).toLowerCase()}${f.label.slice(1)}`;
 }

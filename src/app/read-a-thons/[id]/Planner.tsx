@@ -24,6 +24,7 @@ export function Planner({ m }: { m: Marathon }) {
   const [plan, setPlan] = useState<Plan>(() => planFromPreset(m.presets[0]));
   const { days, night } = useMemo(() => schedule(m, plan), [m, plan]);
   const two = plan.days.length > 1;
+  const [tf, setTf] = useState<"12h" | "24h">("12h");
   const set = (p: Partial<Plan>) => setPlan((x) => ({ ...x, ...p }));
 
   const choosePreset = (id: string) => {
@@ -46,7 +47,7 @@ export function Planner({ m }: { m: Marathon }) {
   return (
     <div>
       <section className="card p-5 print:hidden" aria-labelledby="plan-h">
-        <h2 id="plan-h" className="text-heading">Plan your marathon</h2>
+        <h2 id="plan-h" className="text-heading">Plan your read-a-thon</h2>
         <p className="mt-1 text-fg-muted">
           Set your times and breaks. The done-by times stretch to fit.
         </p>
@@ -170,6 +171,20 @@ export function Planner({ m }: { m: Marathon }) {
         </div>
 
         <fieldset className="mt-5">
+          <legend className="label">Show times as</legend>
+          <div className="flex flex-wrap gap-x-6">
+            <label className="flex min-h-11 items-center gap-2">
+              <input type="radio" name="tf" checked={tf === "12h"} onChange={() => setTf("12h")} />
+              12-hour (5:00 PM)
+            </label>
+            <label className="flex min-h-11 items-center gap-2">
+              <input type="radio" name="tf" checked={tf === "24h"} onChange={() => setTf("24h")} />
+              24-hour (17:00)
+            </label>
+          </div>
+        </fieldset>
+
+        <fieldset className="mt-5">
           <legend className="label">Pace</legend>
           <label className="flex min-h-11 items-center gap-2">
             <input type="radio" name="mode" checked={plan.mode === "fit"} onChange={() => set({ mode: "fit" })} />
@@ -203,7 +218,7 @@ export function Planner({ m }: { m: Marathon }) {
             Print the wall chart
           </button>
         </div>
-        <p className="hidden print:block serif text-headline">{m.title}: read-aloud marathon</p>
+        <p className="hidden print:block serif text-headline">{m.title}: read-a-thon</p>
 
         <div className="mt-4 space-y-3 print:hidden">
           {days.map((d, i) => {
@@ -215,7 +230,7 @@ export function Planner({ m }: { m: Marathon }) {
                   <> in {fmtDuration(d.readingMinutes)} of reading, so about <strong>{Math.round(d.wpm)} words a minute</strong>.</>
                 ) : (
                   <>
-                    {" "}at {plan.wpm} words a minute finishes at <strong>{fmtTime(d.finishAt)}</strong>
+                    {" "}at {plan.wpm} words a minute finishes at <strong>{fmtTime(d.finishAt, tf)}</strong>
                     {Math.abs(d.overrun) < 5
                       ? ", right on time."
                       : d.overrun > 0
@@ -238,7 +253,7 @@ export function Planner({ m }: { m: Marathon }) {
           {days.map((d, i) => (
             <div key={i} className="card overflow-hidden print:mb-6 print:break-inside-avoid print:border-fg">
               <p className="bg-band px-4 py-2 font-semibold text-on-band print:text-lg">
-                {d.label} · {fmtTime(d.start)} to {fmtTime(d.end)}
+                {d.label} · {fmtTime(d.start, tf)} to {fmtTime(d.end, tf)}
               </p>
               <table className="w-full text-left">
                 <thead>
@@ -252,7 +267,7 @@ export function Planner({ m }: { m: Marathon }) {
                     r.kind === "chunk" ? (
                       <tr key={j} className={`border-t border-line ${r.done ? "text-fg-muted line-through" : ""}`}>
                         <td className="w-32 px-4 py-2 align-top font-semibold whitespace-nowrap tabular-nums print:text-lg">
-                          {r.done ? "Done" : fmtTime(r.end)}
+                          {r.done ? "Done" : fmtTime(r.end, tf)}
                         </td>
                         <td className="py-2 pr-4 print:text-lg">
                           <span className="serif text-lg print:text-subheading">{r.chunk.label}</span>
@@ -263,7 +278,7 @@ export function Planner({ m }: { m: Marathon }) {
                       </tr>
                     ) : (
                       <tr key={j} className="border-t border-line bg-page/70">
-                        <td className="px-4 py-2 align-top text-sm whitespace-nowrap tabular-nums text-fg-muted">{fmtTime(r.start)}</td>
+                        <td className="px-4 py-2 align-top text-sm whitespace-nowrap tabular-nums text-fg-muted">{fmtTime(r.start, tf)}</td>
                         <td className="py-2 pr-4 text-sm font-semibold">
                           {r.kind === "break" ? `${r.label}, ${fmtDuration(r.end - r.start)}` : `Finish together, ${fmtDuration(r.end - r.start)}`}
                         </td>

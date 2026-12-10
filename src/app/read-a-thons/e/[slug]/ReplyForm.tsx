@@ -18,7 +18,7 @@ export function ReplyForm({ slug, dates, days, final, host }: { slug: string; da
         <p className="serif text-heading">Thanks, {state.name}. {host} has your reply.</p>
         <p className="mt-2">Final details will come from {host} directly. Need to change something? Reply again and mention it in the note.</p>
         <p className="mt-4">
-          While you&rsquo;re here: <Link href="/marathons" className="link">how a marathon works</Link>, or{" "}
+          While you&rsquo;re here: <Link href="/read-a-thons" className="link">how a read-a-thon works</Link>, or{" "}
           <Link href="/start" className="link">start a book club</Link> of your own.
         </p>
       </div>

@@ -123,7 +123,7 @@ export default async function Me() {
 
       {marathons.length > 0 && (
         <section className="mt-10" aria-labelledby="my-marathons">
-          <h2 id="my-marathons" className="text-heading">Reading marathons you organize</h2>
+          <h2 id="my-marathons" className="text-heading">Read-a-thons you organize</h2>
           <ul className="mt-3 space-y-3">
             {marathons.map((m) => (
               <li key={m.slug} className="card p-4">
@@ -138,9 +138,9 @@ export default async function Me() {
                 <p className="serif mt-1 text-subheading leading-tight">{m.title}</p>
                 <p className="text-sm text-fg-muted">{m.group}</p>
                 <span className="mt-2 flex flex-wrap gap-x-5 gap-y-1 text-sm">
-                  <Link href={`/marathons/e/${m.slug}/organize?edit=1`} className="link">Edit</Link>
-                  <Link href={`/marathons/e/${m.slug}/organize`} className="link">Replies and headcount</Link>
-                  <Link href={`/marathons/e/${m.slug}`} className="link">Invite page</Link>
+                  <Link href={`/read-a-thons/e/${m.slug}/organize?edit=1`} className="link">Edit</Link>
+                  <Link href={`/read-a-thons/e/${m.slug}/organize`} className="link">Replies and headcount</Link>
+                  <Link href={`/read-a-thons/e/${m.slug}`} className="link">Invite page</Link>
                 </span>
               </li>
             ))}
@@ -150,7 +150,7 @@ export default async function Me() {
 
       <div className="mt-6 flex flex-wrap gap-3">
         <Link href="/start" className="btn-secondary">Start a book club with your community</Link>
-        <Link href="/marathons/invite" className="btn-quiet">Plan a reading marathon</Link>
+        <Link href="/read-a-thons/invite" className="btn-quiet">Plan a read-a-thon</Link>
       </div>
 
       {read.length > 0 && (

@@ -74,7 +74,7 @@ export const RANK_DEFAULT = [
   "M3", "P19", "M4", "M8", "M12", "P12", "M18", "P8", "M10", "M6", "M9", "P1", "M14", "P5",
   "P4", "M15", "P2", "P20", "M5", "P7", "M7", "M16", "M17", "M13",
 ];
-/** Kids books: the kids notes, words to know and read-aloud marathon move up; the mood arc and cast move down. */
+/** Kids books: the kids notes, words to know and read-a-thon move up; the mood arc and cast move down. */
 export const RANK_KIDS = [
   "M3", "P19", "M9", "M4", "M8", "M12", "P12", "M18", "P8", "M17", "M13", "M10", "M6", "P5",
   "P1", "P4", "M15", "P2", "P20", "M14", "M5", "P7", "M7", "M16",

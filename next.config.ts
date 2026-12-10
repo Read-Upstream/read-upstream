@@ -12,7 +12,12 @@ const nextConfig: NextConfig = {
   },
   async redirects() {
     // A duplicate Provo page; the club lives at /c/provo-dads (migration 0015).
-    return [{ source: "/c/provo-dads-2/:path*", destination: "/c/provo-dads/:path*", permanent: false }];
+    return [
+      { source: "/c/provo-dads-2/:path*", destination: "/c/provo-dads/:path*", permanent: false },
+      // "Marathons" became "Read-a-thons" (10 Dec 2026). Old links, invites and open data keep working.
+      { source: "/marathons", destination: "/read-a-thons", permanent: true },
+      { source: "/marathons/:path*", destination: "/read-a-thons/:path*", permanent: true },
+    ];
   },
   async headers() {
     return [

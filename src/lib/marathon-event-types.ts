@@ -21,7 +21,11 @@ export type EventDetails = {
   formsUrl: string; // organizer's own permission/medical form
   replyBy: string; // ISO date or ""
   note: string;
+  /** How times show on the invite: "5:00 PM" (12h, default) or "17:00" (24h). */
+  timeFormat?: TimeFormat;
 };
+
+export type TimeFormat = "12h" | "24h";
 
 export type EventPrivate = { address: string; email: string };
 

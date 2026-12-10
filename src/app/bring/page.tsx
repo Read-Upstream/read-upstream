@@ -6,7 +6,7 @@ import { CLUBS } from "@/data/club-reads";
 export const metadata: Metadata = {
   title: "Bring your book club",
   description:
-    "Your club isn't the only one reading upstream. Join a network of book clubs led by parents, with free tools to run your club and read-aloud marathons. Free forever, no ads.",
+    "Your club isn't the only one reading upstream. Join a network of book clubs led by parents, with free tools to run your club and read-a-thons. Free forever, no ads.",
 };
 
 const REASONS = [
@@ -20,7 +20,7 @@ const REASONS = [
   },
   {
     title: "Everything your club needs, free forever",
-    body: "Run your meetings, your members and your read-aloud marathons in one place. No ads, no affiliate links, open source. Nothing to sell you.",
+    body: "Run your meetings, your members and your read-a-thons in one place. No ads, no affiliate links, open source. Nothing to sell you.",
   },
 ];
 
@@ -101,7 +101,7 @@ export default function BringPage() {
       </section>
 
       <section className="mt-16 rounded-lg bg-band p-6 text-on-band sm:p-10" aria-labelledby="marathons">
-        <p className="eyebrow text-on-band/80">Read-aloud marathons</p>
+        <p className="eyebrow text-on-band/80">Read-a-thons</p>
         <h2 id="marathons" className="mt-1 max-w-2xl text-headline text-on-band sm:text-headline">Read a whole book aloud, together, in one go</h2>
         <p className="mt-3 max-w-2xl">
           Once a year, try something your club will talk about for years: a whole book, cover to cover, one voice at a time. We give
@@ -115,7 +115,7 @@ export default function BringPage() {
             </li>
           ))}
         </ul>
-        <Link href="/marathons" className="btn-primary mt-8">See the marathons</Link>
+        <Link href="/read-a-thons" className="btn-primary mt-8">See the read-a-thons</Link>
       </section>
 
       <section className="mt-16" aria-labelledby="how">
