@@ -2,6 +2,7 @@
 
 Newest first. One line per change that visitors can see, plus setup milestones.
 
+- 2026-12-10: Homepage: read-a-thons get a full-width band like "Start a book club", both with the current running to the top-right corner; the Sources list is gone (each [n] now opens its source); no Provo link in the footer.
 - 2026-12-10: /clubs: each club lists its planned books and a planned count (21st Century Parenting shows its March and April books); "Clubs loved these" is the full-width book row, with ratings averaged across clubs and "N clubs" listing every club on hover. The book row is now a documented design-system component. "Design system" is gone from the footer.
 - 2026-12-10: Homepage clubs section simplified: the map on top (online clubs as a pin on a computer beside it, reading marathons as dots), then a table of clubs (who it is for, where, since when, what it mostly reads), a collapsed Reading marathons list, and Sign up only for clubs with open sign-up.
 - 2026-12-10: Category tags. All 1,690 catalog books carry 1 to 3 of 43 specific tags (Military history, Picture books, Parenting and so on), plus the books clubs have read. The homepage clubs list shows each club's audience icon and tag (Dads for Bentonville and Provo, Parents for 21st Century Parenting) and its top 3 tags from its lineup. The stats ribbon now counts scheduled clubs that haven't started yet. Migration 0025.

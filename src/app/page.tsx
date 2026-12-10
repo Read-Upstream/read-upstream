@@ -48,10 +48,33 @@ const START_LABEL = "Start a book club with your community";
 const SOURCE_ORDER: SourceKey[] = ["essay", "atus", "naep", "larb"];
 const ref = (k: SourceKey) => SOURCE_ORDER.indexOf(k) + 1;
 
+/** The current running off the right edge of a band, from its top corner to its bottom one. */
+function StreamEdge() {
+  return (
+    <svg
+      viewBox="0 0 400 300"
+      preserveAspectRatio="xMaxYMid slice"
+      className="pointer-events-none absolute inset-y-0 right-0 h-full w-2/3 opacity-40 [mask-image:linear-gradient(to_right,transparent,black_45%)] sm:w-1/2"
+      aria-hidden="true"
+    >
+      <g fill="none" stroke="var(--illustration)" strokeWidth="1.4" strokeLinecap="round" transform="rotate(-20 200 150)">
+        <g className="flow" style={{ "--wave": 120, "--flow-time": "12s" } as CSSProperties}>
+          {Array.from({ length: 16 }, (_, i) => (
+            <path key={i} d={`M-220 ${-40 + i * 26} q 30 -7 60 0${" t 60 0".repeat(16)}`} />
+          ))}
+        </g>
+      </g>
+    </svg>
+  );
+}
+
 function Ref({ k, onInk = false }: { k: SourceKey; onInk?: boolean }) {
   return (
     <a
-      href={`#src-${k}`}
+      href={SOURCES[k].url}
+      title={SOURCES[k].label}
+      target="_blank"
+      rel="noopener noreferrer"
       className={`ml-0.5 align-super text-xs font-semibold no-underline hover:underline ${onInk ? "text-on-band/80" : "text-fg-muted"}`}
     >
       [{ref(k)}]
@@ -668,21 +691,20 @@ export default async function Home() {
         </ol>
       </section>
 
-      <section className="mx-auto max-w-5xl px-4 pt-6 pb-8" aria-labelledby="marathons-h">
-        <div className="card grid gap-4 p-6 sm:grid-cols-[2fr_1fr] sm:items-center">
-          <div>
-            <p className="eyebrow">Also free</p>
-            <h2 id="marathons-h" className="mt-1 text-headline">Read a whole book aloud, together</h2>
-            <p className="mt-2 max-w-2xl">
-              The lists help you choose what to read. A read-a-thon is how you read one thing all the way through: a group, one
-              voice at a time, cover to cover in a day or a weekend. Plans with done-by times, a pacing calculator and invites.
-            </p>
-          </div>
-          <Link href="/read-a-thons" className="btn-secondary justify-self-start sm:justify-self-end">See the read-a-thons</Link>
+      <section className="relative mt-6 overflow-hidden border-y border-line bg-surface py-16" aria-labelledby="marathons-h">
+        <div className="relative z-10 mx-auto max-w-5xl px-4">
+          <p className="eyebrow">Also free</p>
+          <h2 id="marathons-h" className="mt-2 max-w-2xl text-title">Read a whole book aloud, together</h2>
+          <p className="mt-4 max-w-xl text-lg">
+            The lists help you choose what to read. A read-a-thon is how you read one thing all the way through: a group, one voice
+            at a time, cover to cover in a day or a weekend. Plans with done-by times, a pacing calculator and invites.
+          </p>
+          <Link href="/read-a-thons" className="btn-secondary mt-8">See the read-a-thons</Link>
         </div>
+        <StreamEdge />
       </section>
 
-      <section className="relative mt-6 overflow-hidden bg-band py-16 text-on-band" aria-labelledby="start-h">
+      <section className="relative overflow-hidden bg-band py-16 text-on-band" aria-labelledby="start-h">
         <div className="relative z-10 mx-auto max-w-5xl px-4">
           <h2 id="start-h" className="max-w-2xl text-title text-on-band">{START_LABEL}</h2>
           <p className="mt-4 max-w-xl text-lg">
@@ -691,27 +713,9 @@ export default async function Home() {
           </p>
           <Link href="/start" className="btn-primary mt-8">Start a book club</Link>
         </div>
-        <svg viewBox="0 0 400 200" className="absolute -bottom-6 right-0 h-48 w-auto opacity-40 [mask-image:linear-gradient(to_right,transparent,black_35%)] sm:h-64" aria-hidden="true">
-          <g fill="none" stroke="var(--illustration)" strokeWidth="1.4" strokeLinecap="round" transform="rotate(-20 200 100)">
-            <g className="flow" style={{ "--wave": 120, "--flow-time": "12s" } as CSSProperties}>
-              {[0, 1, 2, 3, 4, 5, 6].map((i) => (
-                <path key={i} d={`M-160 ${40 + i * 22} q 30 -7 60 0${" t 60 0".repeat(13)}`} />
-              ))}
-            </g>
-          </g>
-        </svg>
+        <StreamEdge />
       </section>
 
-      <section className="mx-auto max-w-5xl px-4 pt-10" aria-labelledby="sources-h">
-        <h2 id="sources-h" className="text-lg">Sources</h2>
-        <ol className="mt-2 space-y-1 text-sm text-fg-muted">
-          {SOURCE_ORDER.map((k, i) => (
-            <li key={k} id={`src-${k}`} className="scroll-mt-4">
-              [{i + 1}] <a href={SOURCES[k].url} className="text-fg-muted underline">{SOURCES[k].label}</a>
-            </li>
-          ))}
-        </ol>
-      </section>
     </>
   );
 }

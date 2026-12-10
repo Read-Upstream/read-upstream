@@ -45,7 +45,6 @@ export function Footer() {
             <Link href="/clubs" className="text-on-band underline">What clubs are reading</Link>
             <Link href="/lists" className="text-on-band underline">Book lists</Link>
             <Link href="/read-a-thons" className="text-on-band underline">Read-a-thons</Link>
-            <Link href="/c/provo-dads" className="text-on-band underline">Provo book club</Link>
             <Link href="/about" className="text-on-band underline">About</Link>
             <Link href="/home-screen" className="text-on-band underline">Add to home screen</Link>
             <Link href="/developers" className="text-on-band underline">Developers</Link>
