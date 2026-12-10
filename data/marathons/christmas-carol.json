@@ -1,7 +1,8 @@
 {
   "id": "christmas-carol",
   "title": "A Christmas Carol",
-  "shelf": "Classics",
+  "shelf": "Seasonal",
+  "season": "Christmas",
   "tradition": "Charles Dickens",
   "text": "christmas-carol",
   "edition": "Word counts from the Project Gutenberg text. Any edition works.",
