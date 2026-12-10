@@ -8,6 +8,7 @@ import { Mark } from "@/components/Mark";
 import { Stars } from "@/components/Stars";
 import { Cover } from "@/components/Cover";
 import { BookCarousel } from "@/components/BookCarousel";
+import { DemoPhone } from "@/components/DemoPhone";
 import { IconLists, IconGoRound, IconChapter, IconRecord, IconInvite, IconRate, CurrentDivider } from "@/components/Icons";
 import { CalendarIcon, ShareIcon, PinIcon, KeyIcon, FishBullet } from "@/components/ClubIcons";
 import { SITE } from "@/lib/site";
@@ -466,6 +467,34 @@ export default function DesignSystem() {
                     { t: "The New Dark Ages", a: "James Marriott", src: null, rating: 4.5, note: "Dad Book Club, Provo" },
                   ]}
                 />
+              </div>
+            </div>
+
+            <div>
+              <h3 className="text-heading">Demo phone</h3>
+              <p className="help">
+                <Code>{"<DemoPhone label=…>"}</Code> for every phone mockup, so they are all one size. Put the real page component inside, never a
+                drawn copy, so the demo keeps up with the app: the homepage puts <Code>ClubPageView</Code> (the club page) and{" "}
+                <Code>RecordClient demo</Code> (the meeting record) in it. The contents are laid out at a 375px phone width and scaled to fit, so they
+                show their phone layout; use container queries (<Code>@container</Code>, <Code>@xl:</Code>), not <Code>sm:</Code>, for anything that
+                should change inside it. The contents are <Code>inert</Code>: nothing can be clicked or typed in, but the screen still scrolls.
+              </p>
+              <div className="mt-4">
+                <DemoPhone label="Example demo phone">
+                  <div className="px-4 py-10">
+                    <p className="eyebrow">Book club · Dads</p>
+                    <p className="mt-2 text-title">A page in a phone</p>
+                    <p className="mt-3">Try to press the button or type in the field. Nothing happens, but you can scroll.</p>
+                    <button type="button" className="btn-primary mt-6 w-full">Nothing happens</button>
+                    <label className="label mt-6 block">
+                      Town
+                      <input className="field mt-1 font-normal" defaultValue="Provo, Utah" />
+                    </label>
+                    {Array.from({ length: 6 }, (_, i) => (
+                      <div key={i} className="card mt-4 p-4">Card {i + 1}</div>
+                    ))}
+                  </div>
+                </DemoPhone>
               </div>
             </div>
           </div>
