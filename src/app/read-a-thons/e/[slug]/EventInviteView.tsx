@@ -3,6 +3,7 @@ import type { ReactNode } from "react";
 import { fmtHours, readingHours, fmtTime, parseTime, type Marathon } from "@/lib/marathons";
 import { dateLabel, fmtDate, type PublicEvent } from "@/lib/marathon-event-types";
 import { Mark } from "@/components/Mark";
+import { Cover } from "@/components/Cover";
 import { ReplyForm } from "./ReplyForm";
 
 /**
@@ -18,7 +19,8 @@ function Item({ label, children }: { label: string; children: React.ReactNode })
   );
 }
 
-export function EventInviteView({ ev, m, top }: { ev: PublicEvent; m: Marathon; top?: ReactNode }) {
+/** `cover`: the book's cover (marathonCover); null shows the typographic cover, so the invite always has one. */
+export function EventInviteView({ ev, m, cover, top }: { ev: PublicEvent; m: Marathon; cover: string | null; top?: ReactNode }) {
   const d = ev.details;
   const two = d.days.length > 1;
   const hours = Math.round(
@@ -34,10 +36,13 @@ export function EventInviteView({ ev, m, top }: { ev: PublicEvent; m: Marathon; 
     <div className="@container page py-10">
       {top}
       <div className="card overflow-hidden">
-        <div className="bg-band px-6 py-8 text-on-band">
-          <p className="eyebrow text-on-band/80!">You&rsquo;re invited · {d.group}</p>
-          <h1 className="mt-2 text-title text-on-band @xl:text-title">{m.title}, read aloud, cover to cover</h1>
-          {d.audience && <p className="mt-3 text-lg text-on-band/90">{d.audience}</p>}
+        <div className="flex items-start gap-5 bg-band px-6 py-8 text-on-band">
+          <Cover src={cover} title={m.title} author={m.shelf === "Scripture" ? null : m.tradition} className="w-20 shrink-0 text-[8px] shadow-md ring-1 ring-on-band/30 @xl:w-28 @xl:text-[10px]" />
+          <div className="min-w-0">
+            <p className="eyebrow text-on-band/80!">You&rsquo;re invited · {d.group}</p>
+            <h1 className="mt-2 text-heading text-on-band @xl:text-headline">{m.title}, read aloud, cover to cover</h1>
+            {d.audience && <p className="mt-2 text-on-band/90 @xl:text-lg">{d.audience}</p>}
+          </div>
         </div>
         <div className="px-6 py-6">
           {ev.finalDate ? (

@@ -10,6 +10,7 @@ import { coverShape, foundCover } from "@/lib/covers";
 import { Cover } from "@/components/Cover";
 import { FishBullet } from "@/components/ClubIcons";
 import { ReadathonJourney } from "@/components/ReadathonJourney";
+import { daysUntil } from "@/lib/seasons";
 
 export const revalidate = 600;
 
@@ -20,27 +21,6 @@ export const metadata: Metadata = {
 };
 
 const SHELVES: Marathon["shelf"][] = ["Seasonal", "Scripture", "Classics", "Kids today"];
-
-/** Month and day each season peaks, so the Seasonal shelf starts with whichever comes next. */
-const SEASON_AT: Record<string, [number, number]> = {
-  "New Year's Eve": [12, 31],
-  "Black History Month": [2, 1],
-  "Valentine's Day": [2, 14],
-  Spring: [3, 20],
-  Easter: [4, 5],
-  "Fourth of July": [7, 4],
-  Summer: [6, 21],
-  Halloween: [10, 31],
-  "Veterans Day": [11, 11],
-  Thanksgiving: [11, 26],
-  Christmas: [12, 25],
-};
-function daysUntil(season: string | undefined, now: Date) {
-  const [m, d] = SEASON_AT[season ?? ""] ?? [12, 31];
-  const t = Date.UTC(now.getUTCFullYear(), m - 1, d);
-  const today = Date.UTC(now.getUTCFullYear(), now.getUTCMonth(), now.getUTCDate());
-  return (t >= today ? t - today : t + 365 * 864e5 - today) / 864e5;
-}
 
 const coverOf = (m: Marathon) => marathonCover(m);
 
