@@ -263,9 +263,16 @@ def main() -> None:
             want_isbns.setdefault(i13, []).append(b)
     cands = scan_hathifile(want_titles, want_isbns)
     by_slug = {b["slug"]: b for b in books}
+    # a volume belongs to one book: when two books match the same scan (March Book One and Two), neither gets it
+    claims: dict[str, int] = {}
+    for cs in cands.values():
+        for h in {c["htid"] for c in cs}:
+            claims[h] = claims.get(h, 0) + 1
     for s, cs in cands.items():
         b = by_slug[s]
-        uniq = {c["htid"]: c for c in cs}.values()
+        uniq = [c for c in {c["htid"]: c for c in cs}.values() if claims[c["htid"]] == 1]
+        if not uniq:
+            continue
         ranked = sorted(uniq, key=lambda c: rank(b, c))
         best = ranked[0]
         out[s] = {"htid": best["htid"], "how": best["how"], "matched": best["title"], "year": best["year"],

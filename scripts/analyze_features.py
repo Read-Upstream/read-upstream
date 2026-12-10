@@ -209,15 +209,26 @@ def names(body: list[dict], total: int, limit: int = 12) -> dict | None:
 
 
 def plausible(res: dict, book: dict, enrich: dict) -> bool:
-    if res["words"] < (300 if book.get("k") else 3000):
+    """Catch the wrong volume: a scan bound with other works, a different book with the same title, an anthology."""
+    words = res["words"]
+    if words < (300 if book.get("k") else 3000):
         return False
-    pages = (enrich.get(str(book["id"])) or {}).get("pages")
-    if pages and not (0.25 <= res["words"] / (pages * 275) <= 3.0):
+    if book.get("k") and words > 120_000:
         return False
+    if res.get("pages") and words / res["pages"] > 650:
+        return False
+    e = enrich.get(str(book["id"])) or {}
+    pages = e.get("pages") or e.get("wdPages")
+    if pages:
+        if not (0.25 <= words / (pages * 275) <= 1.8):
+            return False
+        if res.get("pages") and not (0.4 <= res["pages"] / pages <= 2.2):
+            return False
     return 2 <= res["difficulty"]["words_per_sentence"] <= 80
 
 
-def up_to_date(slug: str, htid: str) -> bool:
+def up_to_date(slug: str, htid: str, book: dict, enrich: dict) -> bool | None:
+    """True: keep. False: analyze. None: the saved result fails today's checks; delete it and try the other volumes."""
     f = OUT / f"{slug}.json"
     if not f.exists():
         return False
@@ -226,7 +237,12 @@ def up_to_date(slug: str, htid: str) -> bool:
     except ValueError:
         return False
     # a full-text analysis always wins over word counts
-    return old.get("method") == "full-text" or old.get("source", {}).get("id") == htid
+    if old.get("method", "full-text") == "full-text":
+        return True
+    if not plausible(old, book, enrich):
+        f.unlink()
+        return None
+    return old.get("source", {}).get("id") == htid
 
 
 def main() -> None:
@@ -242,9 +258,14 @@ def main() -> None:
             continue
         if args and slug not in args:
             continue
-        if not force and not args and up_to_date(slug, src["htid"]):
+        ids = [src["htid"], *src.get("alternates", [])]
+        state = up_to_date(slug, src["htid"], books[slug], enrich)
+        if state is None:
+            ids = ids[1:]  # the first choice already failed
+        elif not force and not args and state:
             continue
-        todo.append((slug, [src["htid"], *src.get("alternates", [])]))
+        if ids:
+            todo.append((slug, ids))
     if limit:
         todo = todo[:limit]
     print(f"{len(todo)} books to analyze from HathiTrust word counts", flush=True)
