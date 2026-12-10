@@ -17,6 +17,8 @@ const nextConfig: NextConfig = {
       // "Marathons" became "Read-a-thons" (10 Dec 2026). Old links, invites and open data keep working.
       { source: "/marathons", destination: "/read-a-thons", permanent: true },
       { source: "/marathons/:path*", destination: "/read-a-thons/:path*", permanent: true },
+      // The home screen steps moved to the bottom of the homepage (10 Dec 2026).
+      { source: "/home-screen", destination: "/#home-screen", permanent: false },
     ];
   },
   async headers() {

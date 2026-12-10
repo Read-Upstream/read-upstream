@@ -2,6 +2,7 @@
 
 Newest first. One line per change that visitors can see, plus setup milestones.
 
+- 2026-12-10: Shared pages stay organic. A new club shows on What clubs are reading, the homepage, the public API and the catalog only after its first meeting here that 3 or more people finished and rated; clubs from before today are unchanged. Its own page always shows what it chooses. A title from a newer club gets a catalog book page only once Open Library knows the book. Organizers and the Bring your club FAQ say so. Migration 0034.
 - 2026-12-10: Read-a-thons page: a "How it works" section shows an organizer's four steps (plan the day, make the invite, share one link, get the headcount and set the date), each in a demo phone running the real app with example answers. The "time a chunk" pace stopwatch is gone.
 - 2026-12-10: Homepage phones: both demo phones (club page, meeting record) are now one design-system component (DemoPhone), the same size, showing the real club page and the real record form inside, so they keep up with the app. Their contents can be scrolled but not tapped or typed in.
 - 2026-12-10: Faster clicks. The homepage, /clubs, /lists and /books are built ahead and served from Vercel's cache (refreshed at most once a minute) instead of being rebuilt on every visit, and every click now shows a loading bar and page outline at once while the next page arrives.
@@ -108,3 +109,12 @@ Newest first. One line per change that visitors can see, plus setup milestones.
 - Read-a-thons can be marked "the day isn't settled yet" (month only); the Book of Mormon read-a-thon is (migration 0035).
 - Switch it up uses the site's category tags (or whole types); picks favour books on the most lists and match the club's audience.
 - "Outside the feed" removed from suggestions, examples and every club's criteria (migration 0036).
+## 2026-12-10 Home screen steps on the homepage, open source line
+- "Put Read Upstream on your home screen" steps now sit beside "Start a book club" at the bottom of the homepage; the /home-screen page and its footer link are gone (/home-screen redirects to /#home-screen).
+- Homepage mission band says Read Upstream is open source and links to /developers.
+- /developers "Full reference" button has the GitHub mark.
+- Club audience icons for adults, parents, dads and moms show grown-ups only (no child figures).
+
+## 2026-12-10 Homepage section 1 columns line up
+- "Read Upstream book clubs" and "Upcoming read-a-thons" use text-subheading, not label.
+- On md+ every club and read-a-thon row is 7.5rem tall, so the columns line up row for row. "Plan a read-a-thon" sits 2.5rem below its divider, the same as Sign up in its row.

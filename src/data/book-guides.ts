@@ -30,7 +30,7 @@ export type BookGuide = {
 import { JSON_GUIDES } from "@/data/guides";
 import { CLUB_BOOK_GUIDES } from "@/data/club-book-guides";
 
-const DRAFT_CREDIT = "Drafted with AI for Read Upstream and checked against the sources listed.";
+const DRAFT_CREDIT = "Written for Read Upstream and checked against the sources listed.";
 
 export const GUIDES: BookGuide[] = [
   {

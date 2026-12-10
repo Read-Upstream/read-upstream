@@ -3,7 +3,7 @@
  "name": "Books on the trends facing our kids",
  "by": "21st Century Parenting Foundation",
  "url": null,
- "note": "For each trend working against kids today, three to five of the strongest books, from more than one camp, including the strongest dissent. Two trends (girls, and boys adrift) are still being researched.",
+ "note": "For each trend working against kids today, the strongest books, from more than one camp, including the strongest dissent. Most picks rate 4.5 stars or more with readers.",
  "books": [
   {
    "t": "Career and Family",
@@ -41,13 +41,6 @@
    "hours": 11.0
   },
   {
-   "t": "After the Spike",
-   "a": "Dean Spears & Michael Geruso",
-   "y": 2025,
-   "topic": "The birth rate",
-   "hours": 9.3
-  },
-  {
    "t": "Hannah's Children",
    "a": "Catherine Pakaluk",
    "y": 2024,
@@ -55,25 +48,18 @@
    "hours": 10.1
   },
   {
+   "t": "What to Expect When No One's Expecting",
+   "a": "Jonathan Last",
+   "y": 2013,
+   "topic": "The birth rate",
+   "hours": 6.5
+  },
+  {
    "t": "Empty Planet",
    "a": "Darrell Bricker & John Ibbitson",
    "y": 2019,
    "topic": "The birth rate",
    "hours": 8.7
-  },
-  {
-   "t": "The Human Tide",
-   "a": "Paul Morland",
-   "y": 2019,
-   "topic": "The birth rate",
-   "hours": 10.7
-  },
-  {
-   "t": "8 Billion and Counting",
-   "a": "Jennifer Sciubba",
-   "y": 2022,
-   "topic": "The birth rate",
-   "hours": 7.9
   },
   {
    "t": "The Two-Parent Privilege",
@@ -97,13 +83,6 @@
    "hours": 12.4
   },
   {
-   "t": "Our Kids",
-   "a": "Robert Putnam",
-   "y": 2015,
-   "topic": "Fatherlessness and marriage",
-   "hours": 10.3
-  },
-  {
    "t": "Marriage, a History",
    "a": "Stephanie Coontz",
    "y": 2005,
@@ -125,13 +104,6 @@
    "hours": 7.4
   },
   {
-   "t": "Men Without Work",
-   "a": "Nicholas Eberstadt",
-   "y": 2016,
-   "topic": "Boys falling behind",
-   "hours": 3.8
-  },
-  {
    "t": "The Boy Crisis",
    "a": "Warren Farrell & John Gray",
    "y": 2018,
@@ -139,11 +111,25 @@
    "hours": 15.2
   },
   {
-   "t": "Angry White Men",
-   "a": "Michael Kimmel",
-   "y": 2013,
+   "t": "Boys Adrift",
+   "a": "Leonard Sax",
+   "y": 2007,
    "topic": "Boys falling behind",
-   "hours": 12.8
+   "hours": 9.1
+  },
+  {
+   "t": "Under Pressure",
+   "a": "Lisa Damour",
+   "y": 2019,
+   "topic": "Girls under pressure",
+   "hours": 7.3
+  },
+  {
+   "t": "Girls on the Edge",
+   "a": "Leonard Sax",
+   "y": 2010,
+   "topic": "Girls under pressure",
+   "hours": 7.7
   },
   {
    "t": "How Countries Go Broke",
@@ -153,24 +139,10 @@
    "hours": 10.0
   },
   {
-   "t": "This Time Is Different",
-   "a": "Carmen Reinhart & Kenneth Rogoff",
-   "y": 2009,
-   "topic": "The national debt",
-   "hours": 8.9
-  },
-  {
    "t": "The Clash of Generations",
    "a": "Laurence Kotlikoff & Scott Burns",
    "y": 2012,
    "topic": "The national debt"
-  },
-  {
-   "t": "The Theft of a Decade",
-   "a": "Joseph Sternberg",
-   "y": 2019,
-   "topic": "The national debt",
-   "hours": 9.8
   },
   {
    "t": "The Deficit Myth",
@@ -180,11 +152,11 @@
    "hours": 10.9
   },
   {
-   "t": "Power and Progress",
-   "a": "Daron Acemoglu & Simon Johnson",
-   "y": 2023,
+   "t": "Co-Intelligence",
+   "a": "Ethan Mollick",
+   "y": 2024,
    "topic": "AI and the entry-level rungs",
-   "hours": 15.8
+   "hours": 4.7
   },
   {
    "t": "The Technology Trap",
@@ -194,25 +166,11 @@
    "hours": 15.5
   },
   {
-   "t": "A World Without Work",
-   "a": "Daniel Susskind",
-   "y": 2020,
-   "topic": "AI and the entry-level rungs",
-   "hours": 9.9
-  },
-  {
    "t": "AI Snake Oil",
    "a": "Arvind Narayanan & Sayash Kapoor",
    "y": 2024,
    "topic": "AI and the entry-level rungs",
    "hours": 10.5
-  },
-  {
-   "t": "Shop Class as Soulcraft",
-   "a": "Matthew Crawford",
-   "y": 2009,
-   "topic": "AI and the entry-level rungs",
-   "hours": 6.6
   },
   {
    "t": "The Anxious Generation",
@@ -236,18 +194,18 @@
    "hours": 11.1
   },
   {
-   "t": "Unlocked",
-   "a": "Pete Etchells",
-   "y": 2024,
-   "topic": "Screens and the phone-based childhood",
-   "hours": 9.5
+   "t": "Stolen Focus",
+   "a": "Johann Hari",
+   "y": 2022,
+   "topic": "Reading and attention",
+   "hours": 10.4
   },
   {
-   "t": "It's Complicated",
-   "a": "danah boyd",
-   "y": 2014,
-   "topic": "Screens and the phone-based childhood",
-   "hours": 8.4
+   "t": "The Enchanted Hour",
+   "a": "Meghan Cox Gurdon",
+   "y": 2019,
+   "topic": "Reading and attention",
+   "hours": 7.9
   },
   {
    "t": "The New Dark Ages",
@@ -354,13 +312,6 @@
    "hours": 8.3
   },
   {
-   "t": "Capital City",
-   "a": "Samuel Stein",
-   "y": 2019,
-   "topic": "Housing costs",
-   "hours": 5.5
-  },
-  {
    "t": "Bowling Alone",
    "a": "Robert Putnam",
    "y": 2000,
@@ -402,13 +353,6 @@
    "hours": 19.1
   },
   {
-   "t": "Loneliness",
-   "a": "John Cacioppo & William Patrick",
-   "y": 2008,
-   "topic": "Kin and loneliness",
-   "hours": 10.5
-  },
-  {
    "t": "Them",
    "a": "Ben Sasse",
    "y": 2018,
@@ -416,11 +360,18 @@
    "hours": 9.3
   },
   {
-   "t": "Going Solo",
-   "a": "Eric Klinenberg",
-   "y": 2012,
-   "topic": "Kin and loneliness",
-   "hours": 8.6
+   "t": "Faith for Exiles",
+   "a": "David Kinnaman & Mark Matlock",
+   "y": 2019,
+   "topic": "Faith and meaning",
+   "hours": 5.9
+  },
+  {
+   "t": "Strange New World",
+   "a": "Carl Trueman",
+   "y": 2022,
+   "topic": "Faith and meaning",
+   "hours": 5.2
   },
   {
    "t": "Ultra-Processed People",

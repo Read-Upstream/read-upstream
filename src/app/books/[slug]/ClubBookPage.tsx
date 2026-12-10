@@ -29,7 +29,6 @@ export async function ClubBookPage({ c }: { c: ClubBook }) {
         <div className="min-w-0">
           <div className="flex flex-wrap gap-2">
             <span className="badge">New to the catalog</span>
-            {guide && <span className="badge">AI-drafted guide</span>}
             {publicDomain && <span className="badge">Public domain</span>}
           </div>
           <h1 className="mt-3 text-title">{c.t}</h1>

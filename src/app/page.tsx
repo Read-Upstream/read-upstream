@@ -27,8 +27,8 @@ import { FeatureCallouts, type Callout } from "@/components/FeatureCallouts";
 import { AudienceIcon, PinIcon, RecordIcon, ShelfIcon } from "@/components/ClubIcons";
 import { homepageClubs } from "@/lib/db";
 import { todayISO } from "@/lib/dates";
-import { coverFromId, coverFromIsbn, cachedCover } from "@/lib/covers";
-import { bookByTitle, bookHref, titleKey } from "@/lib/books";
+import { catalogCover, cachedCover } from "@/lib/covers";
+import { bookByTitle, bookCover, bookHref, titleKey } from "@/lib/books";
 import { clubCatalog, type ClubBook } from "@/lib/club-books";
 import { UsMap, projectUS, type MapDot, type MapPin } from "@/components/UsMap";
 import { listedMarathonEvents, pendingLabel } from "@/lib/marathon-events";
@@ -39,13 +39,22 @@ import { monthLabel } from "@/lib/history";
 import { STEPS, FORMAT } from "@/lib/content";
 import { BOOK, SOURCES, LEAD_QUOTE, STATS, BOOK_QUOTE, COGNITION_QUOTE, type SourceKey } from "@/data/new-dark-ages";
 import { QuoteCarousel } from "@/components/QuoteCarousel";
+import { HomeScreenSteps } from "@/components/HomeScreenSteps";
 import booksData from "@/data/books.json";
 
 /** Built ahead and served from Vercel's cache, refreshed at most once a minute, so a click lands at once. Club edits call revalidatePath("/"). */
 export const revalidate = 60;
 
-type B = { t: string; a: string; c?: number; isbn?: string; l: string[]; k?: boolean; topic?: string };
+type B = { id: number; t: string; a: string; c?: number; isbn?: string; l: string[]; k?: boolean; topic?: string };
 type L = { id: string; name: string; by: string; audience: string; url?: string | null };
+
+/**
+ * Section 1's club and read-a-thon rows share one height on wide screens, so the two columns line up row for row.
+ * Sign up sits centred in its row, so BTN_GAP puts "Plan a read-a-thon" the same distance below its divider:
+ * (row height 7.5rem - button height 2.5rem) / 2 = 2.5rem.
+ */
+const ROW_H = "md:h-[7.5rem] min-h-[5.5rem]";
+const BTN_GAP = "mt-4 md:mt-10";
 
 const START_LABEL = "Start a book club with your community";
 
@@ -288,7 +297,7 @@ function BookRow({ label, by, books, center, note }: { label: string; by?: strin
           drift
           books={books.map((b) => {
             const hit = bookByTitle(b.t);
-            return { t: b.t, a: b.a, src: coverFromId(b.c) ?? coverFromIsbn(b.isbn), note: note(b), href: hit ? bookHref(hit) : undefined };
+            return { t: b.t, a: b.a, src: catalogCover(b), note: note(b), href: hit ? bookHref(hit) : undefined };
           })}
         />
       </div>
@@ -455,7 +464,7 @@ export default async function Home() {
             label={`Quotes from ${BOOK.title}`}
             cover={
               <a href={BOOK.url} aria-label={`${BOOK.title} by ${BOOK.author}`}>
-                <Cover src={BOOK.cover} title={BOOK.title} author={BOOK.author} className="w-28 text-[12px] shadow-md sm:w-36" />
+                <Cover src={bookCover(BOOK.title, BOOK.cover)} title={BOOK.title} author={BOOK.author} className="w-28 text-[12px] shadow-md sm:w-36" />
               </a>
             }
             slides={[
@@ -514,6 +523,10 @@ export default async function Home() {
       <section className="page pb-4 pt-14">
         <p className="eyebrow">Our mission</p>
         <h2 id="tools" className="serif mt-2 max-w-3xl text-title">Every tool a book club needs, free and open forever.</h2>
+        <p className="mt-4 max-w-2xl text-lg">
+          Read Upstream is open source: anyone can read its code and use its book data, and{" "}
+          <Link href="/developers" className="link">developers can build on it</Link>.
+        </p>
       </section>
 
       <section className="page" aria-labelledby="tools">
@@ -549,7 +562,7 @@ export default async function Home() {
 
               <div className="mt-8 grid gap-10 md:grid-cols-[2fr_1fr]">
                 <div>
-                  <h3 className="label">Read Upstream book clubs</h3>
+                  <h3 className="serif text-subheading">Read Upstream book clubs</h3>
                   <ul className="mt-2 divide-y divide-line border-y border-line">
                     {shownClubs.map(({ c, start }) => {
                       const upcoming = stats.upcoming.some((u) => u.c === c);
@@ -557,7 +570,7 @@ export default async function Home() {
                       const where = c.online ? "Online" : stats.placeOf(c) || "Somewhere new";
                       const when = upcoming ? `Starting ${monthLabel(start!)}` : `Since ${monthLabel(start!)}`;
                       return (
-                        <li key={c.slug} className="flex min-h-[5.5rem] items-center gap-3 py-3">
+                        <li key={c.slug} className={`flex items-center gap-3 py-3 ${ROW_H}`}>
                           <AudienceIcon audience={c.audience} size={32} />
                           <div className="min-w-0 flex-1">
                             <Link href={`/c/${c.slug}`} className="serif text-lg leading-tight hover:underline">{c.name}</Link>
@@ -588,11 +601,11 @@ export default async function Home() {
                 </div>
 
                 <div>
-                  <h3 className="label">Upcoming read-a-thons</h3>
+                  <h3 className="serif text-subheading">Upcoming read-a-thons</h3>
                   {shownMarathons.length > 0 ? (
                     <ul className="mt-2 divide-y divide-line border-y border-line">
                       {shownMarathons.map((m, i) => (
-                        <li key={m.slug ?? `${m.marathonId}-${i}`} className="flex min-h-[5.5rem] flex-col justify-center py-3">
+                        <li key={m.slug ?? `${m.marathonId}-${i}`} className={`flex flex-col justify-center py-3 ${ROW_H}`}>
                           {m.slug ? (
                             <Link href={`/read-a-thons/e/${m.slug}`} className="serif text-lg leading-tight hover:underline">{m.title}</Link>
                           ) : (
@@ -604,9 +617,9 @@ export default async function Home() {
                       ))}
                     </ul>
                   ) : (
-                    <p className="mt-2 border-y border-line py-3 text-sm text-fg-muted">None scheduled yet.</p>
+                    <p className={`mt-2 flex items-center border-y border-line py-3 text-sm text-fg-muted ${ROW_H}`}>None scheduled yet.</p>
                   )}
-                  <Link href="/read-a-thons" className="btn-secondary mt-4 min-h-10 whitespace-nowrap px-3 text-sm">
+                  <Link href="/read-a-thons" className={`btn-secondary min-h-10 whitespace-nowrap px-3 text-sm ${BTN_GAP}`}>
                     {marathons.length > shownMarathons.length ? `See all ${marathons.length} read-a-thons` : "Plan a read-a-thon"}
                   </Link>
                 </div>
@@ -736,13 +749,19 @@ export default async function Home() {
         </section>
 
         <section className="border-t border-line bg-surface py-16" aria-labelledby="start-h">
-          <div className="page relative z-10">
-            <h2 id="start-h" className="max-w-2xl text-title">{START_LABEL}</h2>
-            <p className="mt-4 max-w-xl text-lg">
-              Three people and a book is enough. We&rsquo;ll set up your book club&rsquo;s page and meeting record. No cost. Completely
-              free.
-            </p>
-            <Link href="/start" className="btn-primary mt-8">Start a book club</Link>
+          <div className="page relative z-10 grid gap-10 md:grid-cols-[1fr_1fr] md:items-start">
+            <div>
+              <h2 id="start-h" className="max-w-2xl text-title">{START_LABEL}</h2>
+              <p className="mt-4 max-w-xl text-lg">
+                Three people and a book is enough. We&rsquo;ll set up your book club&rsquo;s page and meeting record. No cost. Completely
+                free.
+              </p>
+              <Link href="/start" className="btn-primary mt-8">Start a book club</Link>
+            </div>
+            {/* Until there's a Read Upstream app: how to put the site on a phone's home screen (was /home-screen). */}
+            <div id="home-screen" className="scroll-mt-20">
+              <HomeScreenSteps />
+            </div>
           </div>
         </section>
         <StreamEdge />

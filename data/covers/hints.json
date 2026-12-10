@@ -1,0 +1,9 @@
+{
+"1165": {"url": "https://images1.penguinrandomhouse.com/cover/9780385552943"},
+"m:book-of-mormon": {"q": "The Book of Mormon", "theme": "Book of Mormon 1830 first edition title page"},
+"m:four-gospels": {"q": "The Four Gospels", "theme": "Book of Kells four evangelists"},
+"m:new-testament": {"q": "The New Testament", "sources": ["theme"], "theme": "Codex Sinaiticus"},
+"m:genesis": {"q": "Genesis", "sources": ["theme"], "theme": "Rembrandt Moses with the Ten Commandments"},
+"m:gospel-of-mark": {"q": "The Gospel According to Mark", "theme": "Saint Mark the Evangelist painting"},
+"m:psalms": {"q": "The Book of Psalms", "sources": ["theme"], "theme": "King David playing the harp painting"}
+}

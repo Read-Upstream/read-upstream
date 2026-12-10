@@ -26,7 +26,7 @@ DRAFTS = ROOT / "data" / "guides"
 OUT = ROOT / "src" / "data" / "guides"
 ANALYSIS = ROOT / "src" / "data" / "book-analysis"
 ENRICH = ROOT / "src" / "data" / "book-enrichment.json"
-CREDIT = "Drafted with AI for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+CREDIT = "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
 
 
 def main() -> None:
