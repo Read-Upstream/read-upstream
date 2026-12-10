@@ -87,12 +87,75 @@ export function matchScore(query: string, title: string, author?: string | null)
   return total;
 }
 
-/** The same book twice? Main title (before any subtitle) plus the author's surname. */
+/** A title without an edition's subtitle, series note or "by <author>" tacked on. */
+export function mainTitle(title: string) {
+  return title.split(/[:(/]| - | – /)[0].replace(/\s+by\s+.*$/i, "").trim() || title;
+}
+
+/** The same book twice? Main title plus the author's surname. */
 export function sameBookKey(title: string, author?: string | null) {
-  const main = fold(title.split(/[:(]| - /)[0]).replace(/^(the|a|an) /, "");
+  const main = fold(mainTitle(title)).replace(/^(the|a|an) /, "");
   const surname = fold((author ?? "").split(/,| and | with | & /)[0]).split(" ").pop() ?? "";
   return `${main}|${surname}`;
 }
 
 /** A book found beyond the catalog, by Open Library or Google Books. */
 export type FoundBook = { title: string; author: string; year?: number; cover?: string; source: "ol" | "gb" };
+
+const SMALL = new Set(["a", "an", "the", "of", "and", "or", "to", "in", "on", "for", "by", "at", "as", "but", "nor", "with"]);
+
+/** Library records often keep only the first letter capital ("The collapse of parenting"); give those title case. */
+export function tidyCase(title: string) {
+  if (title !== title[0] + title.slice(1).toLowerCase()) return title;
+  return title.replace(/[A-Za-z][^\s]*/g, (w, i: number) => (i === 0 || !SMALL.has(w.toLowerCase()) ? w[0].toUpperCase() + w.slice(1) : w));
+}
+
+/** A raw result from one source, with how much it is read (editions, reading logs or ratings). */
+export type Candidate = FoundBook & { pop: number };
+
+/** Not the book itself: summaries, study guides and the like, unless that's what was asked for. */
+const NOT_THE_BOOK =
+  /\b(summary|summaries|study guide|sparknotes|cliffs ?notes|workbook|guidebook|analysis of|notes on|quicklet|trivia|coloring book)\b/i;
+
+/**
+ * One row per book from both sources' results: editions collapse into the most-read one (its title, year and
+ * cover, else any cover found), summaries and guides drop out, and only books whose title or author match what was
+ * typed stay. Best match first, then the most read.
+ */
+export function mergeFound(query: string, ol: Candidate[], gb: Candidate[], limit = 8): FoundBook[] {
+  const wantsGuides = NOT_THE_BOOK.test(query);
+  const rows = new Map<string, { best: Candidate; pop: number; score: number; cover?: string; order: number }>();
+  let order = 0;
+  // Interleave so the top of each source's own ranking comes first.
+  const all = Array.from({ length: Math.max(ol.length, gb.length) }, (_, i) => [ol[i], gb[i]]).flat();
+  for (const b of all) {
+    if (!b) continue;
+    if (!wantsGuides && (NOT_THE_BOOK.test(b.title) || NOT_THE_BOOK.test(b.author))) continue;
+    const score = matchScore(query, b.title, b.author);
+    if (!score) continue;
+    const key = sameBookKey(b.title, b.author);
+    const row = rows.get(key);
+    if (!row) {
+      rows.set(key, { best: b, pop: b.pop, score, cover: b.cover, order: order++ });
+      continue;
+    }
+    row.pop += b.pop;
+    row.score = Math.max(row.score, score);
+    row.cover ??= b.cover;
+    if (b.pop > row.best.pop) {
+      row.best = b;
+      if (b.cover) row.cover = b.cover;
+    }
+  }
+  return [...rows.values()]
+    // A whole-title match first; otherwise the sources' own sense of the book people mean: the most read.
+    .sort((x, y) => +(y.score >= 20) - +(x.score >= 20) || y.pop - x.pop || y.score - x.score || x.order - y.order)
+    .slice(0, limit)
+    .map(({ best, cover }) => ({
+      title: tidyCase(mainTitle(best.title)),
+      author: best.author,
+      year: best.year,
+      cover,
+      source: best.source,
+    }));
+}

@@ -1,12 +1,9 @@
 import "server-only";
 import { coverFromId } from "@/lib/covers";
-import { fold, matchScore, sameBookKey, type FoundBook } from "@/lib/book-search";
+import { mergeFound, type Candidate } from "@/lib/book-search";
 
 const DAY = 60 * 60 * 24;
 const UA = { "User-Agent": "ReadUpstream/1.0 (readupstream.org)" };
-
-/** Not the book itself: summaries, study guides and the like, unless that's what was asked for. */
-const NOT_THE_BOOK = /\b(summary|summaries|study guide|sparknotes|cliffs ?notes|workbook|analysis of|notes on|quicklet|trivia|coloring book)\b/i;
 
 type OlDoc = {
   title: string;
@@ -20,7 +17,7 @@ type OlDoc = {
 };
 
 /** Open Library: the widest free catalog, ranked by its own relevance. Each query is cached for a day. */
-async function openLibrary(q: string): Promise<(FoundBook & { pop: number })[]> {
+async function openLibrary(q: string): Promise<Candidate[]> {
   try {
     const params = new URLSearchParams({
       q,
@@ -62,7 +59,7 @@ type GbItem = {
 };
 
 /** Google Books: newer and self-published books Open Library may lack. GOOGLE_BOOKS_API_KEY raises its daily limit. */
-async function googleBooks(q: string): Promise<(FoundBook & { pop: number })[]> {
+async function googleBooks(q: string): Promise<Candidate[]> {
   try {
     const params = new URLSearchParams({
       q,
@@ -98,40 +95,10 @@ async function googleBooks(q: string): Promise<(FoundBook & { pop: number })[]> 
   }
 }
 
-/**
- * Books matching a query from Open Library and Google Books, asked at the same time. One entry per book (the
- * editions of a book collapse into one, keeping the earliest year and the first cover found), best match first,
- * then the most read. Only books whose title or author actually match what was typed.
- */
-export async function searchBeyondCatalog(query: string, limit = 8): Promise<FoundBook[]> {
+/** Books matching a query from Open Library and Google Books, asked at the same time, merged one row per book. */
+export async function searchBeyondCatalog(query: string, limit = 8) {
   const q = query.trim().slice(0, 100);
-  if (fold(q).length < 2) return [];
+  if (q.length < 2) return [];
   const [ol, gb] = await Promise.all([openLibrary(q), googleBooks(q)]);
-  const wantsGuides = NOT_THE_BOOK.test(q);
-  const byKey = new Map<string, FoundBook & { pop: number; score: number; order: number }>();
-  let order = 0;
-  // Interleave so the top of each source's own ranking comes first.
-  const merged = Array.from({ length: Math.max(ol.length, gb.length) }, (_, i) => [ol[i], gb[i]]).flat();
-  for (const b of merged) {
-    if (!b) continue;
-    if (!wantsGuides && (NOT_THE_BOOK.test(b.title) || NOT_THE_BOOK.test(b.author))) continue;
-    const score = matchScore(q, b.title, b.author);
-    if (!score) continue;
-    const key = sameBookKey(b.title, b.author);
-    const had = byKey.get(key);
-    if (!had) {
-      byKey.set(key, { ...b, score, order: order++ });
-      continue;
-    }
-    had.pop += b.pop;
-    had.score = Math.max(had.score, score);
-    if (b.year && (!had.year || b.year < had.year)) had.year = b.year;
-    if (!had.cover && b.cover) had.cover = b.cover;
-    // Prefer Open Library's cleaner title, without an edition's subtitle.
-    if (b.source === "ol" && had.source === "gb") Object.assign(had, { title: b.title, author: b.author, source: "ol" });
-  }
-  return [...byKey.values()]
-    .sort((x, y) => y.score - x.score || y.pop - x.pop || x.order - y.order)
-    .slice(0, limit)
-    .map(({ title, author, year, cover, source }) => ({ title, author, year, cover, source }));
+  return mergeFound(q, ol, gb, limit);
 }
