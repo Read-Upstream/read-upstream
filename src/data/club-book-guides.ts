@@ -145,7 +145,7 @@ export const CLUB_BOOK_GUIDES: BookGuide[] = [
     ],
     sources: [{ label: "Publisher’s page", url: "https://www.penguinrandomhouse.com/books/729231/the-anxious-generation-by-jonathan-haidt/9780593655030", by: "Penguin Random House" }],
     credits: [CREDIT],
-    changelog: [{ version: "0.1.0", date: "2026-12-10", note: "First draft, for Read Upstream Parents Book Club’s March 2027 session." }],
+    changelog: [{ version: "0.1.0", date: "2026-12-10", note: "First draft, for Read Upstream Parents’ Social Science Book Club’s March 2027 session." }],
   },
   {
     slug: "10-to-25",
@@ -186,6 +186,6 @@ export const CLUB_BOOK_GUIDES: BookGuide[] = [
     further: [{ label: "Find it in a library (WorldCat)", url: "https://search.worldcat.org/search?q=10+to+25+David+Yeager", by: "OCLC" }],
     sources: [{ label: "Publisher’s page", url: "https://www.simonandschuster.com/books/10-to-25/David-Yeager/9781668023884", by: "Simon & Schuster" }],
     credits: [CREDIT],
-    changelog: [{ version: "0.1.0", date: "2026-12-10", note: "First draft, for Read Upstream Parents Book Club’s April 2027 session." }],
+    changelog: [{ version: "0.1.0", date: "2026-12-10", note: "First draft, for Read Upstream Parents’ Social Science Book Club’s April 2027 session." }],
   },
 ];
