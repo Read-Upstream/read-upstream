@@ -456,10 +456,10 @@ export default function DesignSystem() {
                   <div className="space-y-4">
                     <div>
                       <label className="label">
-                        Town
-                        <input className="field mt-1 font-normal" placeholder="Provo, Utah" />
+                        Club name
+                        <input className="field mt-1 font-normal" placeholder="e.g. Dad Book Club" />
                       </label>
-                      <p className="help">Where you&rsquo;ll meet. You can change it later.</p>
+                      <p className="help">You can change it later.</p>
                     </div>
                     <div>
                       <label className="label">
@@ -473,12 +473,44 @@ export default function DesignSystem() {
                     <div>
                       <label className="label">
                         Notes
-                        <textarea className="field mt-1 font-normal" rows={2} defaultValue="Bring a question for the group." />
+                        <textarea className="field mt-1 font-normal" rows={2} placeholder="e.g. Bring a question for the group." />
                       </label>
                     </div>
                     <div className="flex flex-wrap gap-5">
                       <label className="flex items-center gap-2"><input type="checkbox" className="check" defaultChecked /> I&rsquo;m a parent</label>
                       <label className="flex items-center gap-2"><input type="radio" name="ds-example" className="check" defaultChecked /> Either</label>
+                    </div>
+                  </div>
+                </BothThemes>
+              </div>
+            </div>
+
+            <div id="placeholders" className="scroll-mt-6">
+              <h3 className="text-heading">Placeholders</h3>
+              <p className="help">
+                A field never starts filled in with a made-up answer: no sample names, no house rules, no &ldquo;Free&rdquo;, and no
+                default city. It starts empty. If an example helps, it goes in the placeholder and starts with{" "}
+                <strong>e.g.</strong>, and <Code>field</Code> shows it lighter and in italics, so it can&rsquo;t be mistaken for
+                something already typed. A placeholder may instead say what to type (&ldquo;Title or author&rdquo;, &ldquo;Start
+                typing the street address&rdquo;), or, where a blank field falls back to the club&rsquo;s usual value, show it as{" "}
+                <strong>Usual: &hellip;</strong>. Lint fails on any other placeholder text. Saved answers are the only values a field
+                opens with (see Saved, then edit).
+              </p>
+              <div className="mt-4">
+                <BothThemes>
+                  <div className="space-y-4">
+                    <div>
+                      <label className="label">
+                        House rules (optional)
+                        <textarea className="field mt-1 font-normal" rows={2} placeholder="e.g. Phones go in a bin at the door. One voice at a time." />
+                      </label>
+                    </div>
+                    <div>
+                      <label className="label">
+                        Cost (optional)
+                        <input className="field mt-1 font-normal" defaultValue="$5 a family" />
+                      </label>
+                      <p className="help">What someone typed reads as solid text; the example above reads as an example.</p>
                     </div>
                   </div>
                 </BothThemes>
@@ -700,8 +732,8 @@ export default function DesignSystem() {
                     <p className="mt-3">Try to press the button or type in the field. Nothing happens, but you can scroll.</p>
                     <button type="button" className="btn-primary mt-6 w-full">Nothing happens</button>
                     <label className="label mt-6 block">
-                      Town
-                      <input className="field mt-1 font-normal" defaultValue="Provo, Utah" />
+                      Your first name
+                      <input className="field mt-1 font-normal" placeholder="e.g. Sarah" />
                     </label>
                     {Array.from({ length: 6 }, (_, i) => (
                       <div key={i} className="card mt-4 p-4">Card {i + 1}</div>

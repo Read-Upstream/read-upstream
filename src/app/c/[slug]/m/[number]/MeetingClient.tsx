@@ -260,7 +260,7 @@ function DetailsCard({ slug, number, isOrganizer, members, details, defaults }: 
               inputMode="url"
               value={video}
               onChange={(e) => setVideo(e.target.value)}
-              placeholder={defaults.video_url || "https://zoom.us/j/…"}
+              placeholder={defaults.video_url ? `Usual: ${defaults.video_url}` : "e.g. https://zoom.us/j/…"}
               maxLength={500}
               className="field"
             />
@@ -270,18 +270,18 @@ function DetailsCard({ slug, number, isOrganizer, members, details, defaults }: 
           <>
           <div>
             <label htmlFor="mplace" className="label">Name of location <span className="font-normal text-fg-muted">(optional)</span></label>
-            <input id="mplace" value={place} onChange={(e) => setPlace(e.target.value)} placeholder={defaults.place} maxLength={160} className="field" />
+            <input id="mplace" value={place} onChange={(e) => setPlace(e.target.value)} placeholder={defaults.place ? `Usual: ${defaults.place}` : undefined} maxLength={160} className="field" />
           </div>
           <div>
             <label htmlFor="maddr" className="label">Address</label>
-            <AddressInput id="maddr" value={address} onChange={setAddress} placeholder={defaults.address || "Start typing the street address"} />
+            <AddressInput id="maddr" value={address} onChange={setAddress} placeholder={defaults.address ? `Usual: ${defaults.address}` : "Start typing the street address"} />
             <p className="mt-1 text-sm text-fg-muted">Only members see it. Leave blank for the club&rsquo;s usual address.</p>
           </div>
           </>
         )}
         <div>
           <label htmlFor="mtime" className="label">Start time</label>
-          <input id="mtime" value={time} onChange={(e) => setTime(e.target.value)} placeholder={defaults.time || "10 AM"} maxLength={20} className="field w-40" />
+          <input id="mtime" value={time} onChange={(e) => setTime(e.target.value)} placeholder={defaults.time ? `Usual: ${defaults.time}` : "e.g. 10 AM"} maxLength={20} className="field w-40" />
         </div>
         {isOrganizer && (
           <div>

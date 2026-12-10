@@ -148,9 +148,11 @@ select.field {
   @apply inline-flex size-10 items-center justify-center rounded-full text-fg transition-colors hover:bg-line;
 }
 
-/* Form fields. Pair every field with a .label. */
+/* Form fields. Pair every field with a .label. A placeholder is an example, never a value: it starts
+   with "e.g." and is lighter and italic, so it can't be mistaken for something already typed in
+   (lint checks the "e.g."; see /design-system#placeholders). */
 @utility field {
-  @apply block min-h-12 w-full rounded-md border-[1.5px] border-line-strong bg-surface px-3 py-2 text-fg placeholder:text-fg-muted focus:border-fg focus:outline-none;
+  @apply block min-h-12 w-full rounded-md border-[1.5px] border-line-strong bg-surface px-3 py-2 text-fg placeholder:text-fg-muted/70 placeholder:italic focus:border-fg focus:outline-none;
 }
 @utility label {
   @apply mb-1 block text-sm font-semibold text-fg;

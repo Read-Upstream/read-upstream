@@ -4,18 +4,18 @@ import { useState, useTransition } from "react";
 import { useRouter } from "next/navigation";
 import { createMarathonEvent, saveMarathonEvent, type EventFormState } from "@/app/marathon-actions";
 import { MARATHONS } from "@/lib/marathons";
-import { DEFAULT_RULES, type EventDetails, type EventPrivate, type Visibility } from "@/lib/marathon-event-types";
+import { SAMPLE_RULES, type EventDetails, type EventPrivate, type Visibility } from "@/lib/marathon-event-types";
 import { rememberKey } from "@/lib/organizer-key";
+import { AudiencePicker, OptionCards, OrganizerEmail } from "@/components/FormChoices";
+import type { Audience } from "@/lib/types";
 
-const SLEEPING_DEFAULT =
-  "Chaperoned sleepover at the venue. Bring a sleeping bag, pillow and toothbrush. Separate rooms for boys and girls, with adults in each.";
-const BRING_DEFAULT = "Your own copy of the book if you have one (we'll have spares), a water bottle, warm clothes for an outdoor break.";
-
-const VISIBILITY: [Visibility, string, string][] = [
-  ["listed", "Anyone", "Listed under Coming up on the Read-a-thons page and as a dot on the map. Families can reply."],
+// No field starts filled in with made-up answers: an empty field with an "e.g." example (Jordan, 10 Dec).
+// Private group is the default: a read-a-thon is usually for one ward, troop or co-op (Jordan, 10 Dec).
+const VISIBILITY = [
   ["private", "Private group", "The map shows a dot in your town marked \u201cPrivate group\u201d, with no name or link. Only people you send the link to can see it."],
+  ["listed", "Anyone", "Listed under Coming up on the Read-a-thons page and as a dot on the map. Families can reply."],
   ["hidden", "Only people with the link", "Not listed anywhere on the site."],
-];
+] as const satisfies readonly (readonly [Visibility, string, string])[];
 
 function Field({ id, label, hint, err, children }: { id: string; label: string; hint?: string; err?: string; children: React.ReactNode }) {
   return (
@@ -47,6 +47,8 @@ export function EventForm({
   const [presetId, setPresetId] = useState(d?.presetId ?? m.presets[0].id);
   const preset = m.presets.find((p) => p.id === presetId) ?? m.presets[0];
   const [overnight, setOvernight] = useState(d ? d.overnight : preset.days.length > 1);
+  const [audience, setAudience] = useState<Audience | null>(d?.audienceKind ?? null);
+  const [visibility, setVisibility] = useState<Visibility>(filled?.visibility ?? "private");
   const [dates, setDates] = useState<string[]>(d?.dates.length ? [...d.dates, ...Array(Math.max(0, 3 - d.dates.length)).fill("")] : ["", "", ""]);
   const [state, setState] = useState<EventFormState>({ status: "idle", message: "" });
   const [pending, startTransition] = useTransition();
@@ -136,10 +138,18 @@ export function EventForm({
       <fieldset className="space-y-4">
         <legend className="serif text-heading">Who and when</legend>
         <Field id="f-group" label="Your group" hint="A ward, parish, youth group, troop, homeschool co-op or family." err={e("group")}>
-          <input id="f-group" name="group" className="field" defaultValue={d?.group} placeholder="Maple Grove Youth Group" required />
+          <input id="f-group" name="group" className="field" defaultValue={d?.group} placeholder="e.g. Maple Grove Youth Group" required />
         </Field>
-        <Field id="f-audience" label="Who it's for" hint="Ages help parents decide.">
-          <input id="f-audience" name="audience" className="field" defaultValue={d?.audience} placeholder="Young men ages 12 to 17, and their dads" />
+        <AudiencePicker
+          legend="Who it's for"
+          legendClassName="label"
+          value={audience}
+          onChange={setAudience}
+          error={e("audience")}
+        />
+        <Field id="f-audienceNote" label="Ages or more detail (optional)" hint="Ages help parents decide.">
+          {/* Invites from before the audience cards kept who it's for as one line: it carries over here. */}
+          <input id="f-audienceNote" name="audienceNote" className="field" maxLength={120} defaultValue={d ? (d.audienceKind ? d.audienceNote : d.audience) : undefined} placeholder="e.g. Ages 12 to 17, with their dads" />
         </Field>
         <Field id="f-host" label="Your first name" err={e("host")}>
           <input id="f-host" name="host" className="field" defaultValue={d?.host} autoComplete="given-name" required />
@@ -175,27 +185,19 @@ export function EventForm({
 
       <fieldset className="space-y-4">
         <legend className="serif text-heading">Where</legend>
-        <Field id="f-placeName" label="Place">
-          <input id="f-placeName" name="placeName" className="field" defaultValue={d?.placeName} placeholder="The church building, a home, a cabin" />
+        <Field id="f-placeName" label="Place (optional)">
+          <input id="f-placeName" name="placeName" className="field" defaultValue={d?.placeName} placeholder="e.g. The church building, a home or a cabin" />
         </Field>
-        <Field id="f-town" label="Town" err={e("town")}>
-          <input id="f-town" name="town" className="field" defaultValue={d?.town} placeholder="Provo, Utah" required />
+        <Field id="f-town" label="City" hint="City and state. Puts your dot on the map in the right town." err={e("town")}>
+          <input id="f-town" name="town" className="field" defaultValue={d?.town} autoComplete="address-level2" maxLength={80} required />
         </Field>
         <Field id="f-address" label="Street address (optional)" hint="Kept private until you set the final date. Then it shows on the invite.">
           <input id="f-address" name="address" className="field" defaultValue={filled?.priv.address} autoComplete="street-address" />
         </Field>
         <fieldset>
           <legend className="label">Who can find it</legend>
-          <div className="mt-1 space-y-2">
-            {VISIBILITY.map(([v, label, hint]) => (
-              <label key={v} className="flex cursor-pointer items-start gap-2">
-                <input type="radio" name="visibility" value={v} defaultChecked={(filled?.visibility ?? "listed") === v} className="mt-1 size-4 accent-fg" />
-                <span>
-                  <span className="font-semibold">{label}</span>
-                  <span className="block text-sm text-fg-muted">{hint}</span>
-                </span>
-              </label>
-            ))}
+          <div className="mt-1">
+            <OptionCards name="visibility" options={VISIBILITY} value={visibility} onChange={setVisibility} cols={1} />
           </div>
         </fieldset>
       </fieldset>
@@ -208,45 +210,66 @@ export function EventForm({
         </label>
         {overnight && (
           <Field id="f-sleeping" label="Sleeping arrangements" hint="What's provided, what to bring, how rooms are split.">
-            <textarea id="f-sleeping" name="sleeping" rows={3} className="field" defaultValue={d?.sleeping ?? SLEEPING_DEFAULT} />
+            <textarea
+              id="f-sleeping"
+              name="sleeping"
+              rows={3}
+              className="field"
+              defaultValue={d?.sleeping}
+              placeholder="e.g. Sleeping bag, pillow and toothbrush. Separate rooms for boys and girls, with adults in each."
+            />
           </Field>
         )}
-        <Field id="f-chaperones" label="Chaperones" hint="One per line, first names and roles. Plan for at least two adults at all times, and one adult off the reading rotation.">
-          <textarea id="f-chaperones" name="chaperones" rows={3} className="field" defaultValue={d?.chaperones.join("\n")} placeholder={"Jordan (organizer)\nSarah\nMike (overnight)"} />
+        {/* Chaperones are required once kids sleep over (Jordan, 10 Dec); for a day event they're optional. */}
+        <Field
+          id="f-chaperones"
+          label={overnight ? "Chaperones" : "Chaperones (optional)"}
+          hint="One per line, first names and roles. Plan for at least two adults at all times, and one adult off the reading rotation."
+          err={e("chaperones")}
+        >
+          <textarea
+            id="f-chaperones"
+            name="chaperones"
+            rows={3}
+            className="field"
+            required={overnight}
+            aria-invalid={e("chaperones") ? true : undefined}
+            defaultValue={d?.chaperones.join("\n")}
+            placeholder={"e.g. Sarah (organizer)\nMike (overnight)"}
+          />
         </Field>
       </fieldset>
 
       <fieldset className="space-y-4">
         <legend className="serif text-heading">Food, cost and what to bring</legend>
-        <Field id="f-food" label="Food">
-          <textarea id="f-food" name="food" rows={2} className="field" defaultValue={d?.food ?? "Meals and a snack table provided. Tell us about allergies when you reply."} />
+        <Field id="f-food" label="Food (optional)">
+          <textarea id="f-food" name="food" rows={2} className="field" defaultValue={d?.food} placeholder="e.g. Meals and a snack table provided. Tell us about allergies when you reply." />
         </Field>
-        <Field id="f-cost" label="Cost">
-          <input id="f-cost" name="cost" className="field" defaultValue={d?.cost ?? "Free"} />
+        <Field id="f-cost" label="Cost (optional)">
+          <input id="f-cost" name="cost" className="field" defaultValue={d?.cost} placeholder="e.g. Free" />
         </Field>
-        <Field id="f-bring" label="What to bring">
-          <textarea id="f-bring" name="bring" rows={2} className="field" defaultValue={d?.bring ?? BRING_DEFAULT} />
+        <Field id="f-bring" label="What to bring (optional)">
+          <textarea id="f-bring" name="bring" rows={2} className="field" defaultValue={d?.bring} placeholder="e.g. Your own copy of the book if you have one, a water bottle, warm clothes for an outdoor break." />
         </Field>
       </fieldset>
 
       <fieldset className="space-y-4">
         <legend className="serif text-heading">Rules and forms</legend>
-        <Field id="f-rules" label="House rules" hint="Mention any activity that needs a parent's OK, like a cold plunge or a hike.">
-          <textarea id="f-rules" name="rules" rows={3} className="field" defaultValue={d?.rules ?? DEFAULT_RULES} />
+        <Field id="f-rules" label="House rules (optional)" hint="Mention any activity that needs a parent's OK, like a cold plunge or a hike.">
+          <textarea id="f-rules" name="rules" rows={3} className="field" defaultValue={d?.rules} placeholder={`e.g. ${SAMPLE_RULES}`} />
         </Field>
         <Field id="f-formsUrl" label="Permission or medical form link (optional)" hint="Your organization's own form. Read Upstream never collects medical details." err={e("formsUrl")}>
-          <input id="f-formsUrl" name="formsUrl" type="url" className="field" defaultValue={d?.formsUrl} placeholder="https://" />
+          <input id="f-formsUrl" name="formsUrl" type="url" className="field" defaultValue={d?.formsUrl} placeholder="e.g. https://forms.google.com/…" />
         </Field>
         <Field id="f-note" label="A note from you (optional)">
-          <textarea id="f-note" name="note" rows={3} className="field" defaultValue={d?.note} placeholder="Why we're doing this, and what it'll be like." />
+          <textarea id="f-note" name="note" rows={3} className="field" defaultValue={d?.note} placeholder="e.g. Why we're doing this, and what it'll be like." />
         </Field>
       </fieldset>
 
       <fieldset className="space-y-4">
         <legend className="serif text-heading">Your private organizer link</legend>
-        <Field id="f-email" label="Email (optional, private)" hint="So you can find your organizer link again. Never shown on the invite." err={e("email")}>
-          <input id="f-email" name="email" type="email" className="field" defaultValue={filled?.priv.email} autoComplete="email" />
-        </Field>
+        <span id="f-email" />
+        <OrganizerEmail what="read-a-thon" defaultValue={filled?.priv.email || undefined} error={e("email")} />
       </fieldset>
 
       {err && !err.field && <p role="alert" className="font-semibold">{err.message}</p>}

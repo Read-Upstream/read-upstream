@@ -274,7 +274,7 @@ export function RecordClient({
                 rows={2}
                 value={q}
                 aria-label={`Question ${i + 1}`}
-                placeholder={i === 0 ? "e.g. What did the West get right that we've forgotten?" : `Question ${i + 1}`}
+                placeholder={i === 0 ? "e.g. What did the West get right that we've forgotten?" : undefined}
                 onChange={(e) => {
                   const next = questions.map((x, j) => (j === i ? e.target.value : x));
                   setQuestions(next);

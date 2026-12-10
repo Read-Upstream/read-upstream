@@ -111,7 +111,7 @@ export function BookPicker({
         id="book-q"
         value={q}
         onChange={(e) => setQ(e.target.value)}
-        placeholder={forKids ? "Charlotte’s Web" : "East of Eden"}
+        placeholder={forKids ? "e.g. Charlotte’s Web" : "e.g. East of Eden"}
         autoComplete="off"
         className="field"
       />
