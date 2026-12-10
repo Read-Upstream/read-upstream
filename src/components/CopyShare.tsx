@@ -13,6 +13,7 @@ export function CopyShare({
   copyText,
   className = "",
   secondary = false,
+  copyOnly = false,
 }: {
   url: string;
   text?: string;
@@ -24,6 +25,8 @@ export function CopyShare({
   className?: string;
   /** Use secondary buttons only, for pages whose primary action is something else. */
   secondary?: boolean;
+  /** Only the copy button, no share sheet (book pages, where Propose this does the sharing). */
+  copyOnly?: boolean;
 }) {
   const [copied, setCopied] = useState(false);
   const canShare = typeof navigator !== "undefined" && typeof navigator.share === "function";
@@ -40,7 +43,7 @@ export function CopyShare({
 
   return (
     <div className={`flex flex-wrap gap-2 ${className}`}>
-      {canShare && (
+      {canShare && !copyOnly && (
         <button
           type="button"
           className={`${secondary ? "btn-secondary" : "btn-primary"} gap-2`}
@@ -50,7 +53,7 @@ export function CopyShare({
           {shareLabel}
         </button>
       )}
-      <button type="button" className={canShare || secondary ? "btn-secondary" : "btn-primary"} onClick={copy}>
+      <button type="button" className={(canShare && !copyOnly) || secondary ? "btn-secondary" : "btn-primary"} onClick={copy}>
         <span aria-live="polite">{copied ? "Copied" : copyLabel}</span>
       </button>
     </div>

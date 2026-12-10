@@ -19,6 +19,7 @@ import { difficultyRows, type BookContext } from "@/lib/book-page";
 import { SITE } from "@/lib/site";
 import { foundationTopic, summaryFor } from "@/lib/book-summaries";
 import { ProposeButton } from "@/components/book/ProposeButton";
+import { SuggestForm } from "@/components/book/SuggestForm";
 import { coverShape, foundCover } from "@/lib/covers";
 
 export type ModuleProps = { ctx: BookContext };
@@ -87,7 +88,7 @@ export function HeaderModule({ ctx, titleAs = "h1" }: ModuleProps & { titleAs?: 
         <div className="mt-5 flex flex-wrap gap-3">
           <Link href="/start" className="btn-primary">Start a club with this book</Link>
           <ProposeButton title={b.t} author={b.a} />
-          <CopyShare url={url} title={b.t} text={`${b.t} for our book club?`} shareLabel="Send to my club" copyLabel="Copy link" secondary />
+          <CopyShare url={url} title={b.t} copyLabel="Copy link" secondary copyOnly />
         </div>
       </div>
     </div>
@@ -755,8 +756,8 @@ export function AboutModule({ ctx }: ModuleProps) {
         <Heading>Status</Heading>
         <p className="mt-2">
           {status && <><span className="badge">{status}</span>{" "}</>}
-          {g && "Checked against the sources below. Spot a mistake? Suggest a change and we’ll fix it."}
-          {!g && "No club guide yet; the lists and numbers are built automatically. A full guide is on the way."}
+          {g && "Checked against the sources below. Spot a mistake? Suggest a change below and we’ll fix it, with credit to you in the changelog."}
+          {!g && "No club guide yet; the lists and numbers are built automatically. A full guide is on the way. Spot a mistake? Suggest a change below."}
         </p>
         {g && <p className="mt-2 text-sm text-fg-muted">Version {g.version} · updated {g.updated}</p>}
 
@@ -812,8 +813,8 @@ export function AboutModule({ ctx }: ModuleProps) {
         </p>
         <div className="mt-4 flex flex-wrap gap-3">
           <a href={`${bookHref(b)}/json`} className="btn-secondary btn-sm">Download JSON</a>
-          <a href={`${SITE.repo}/issues/new?title=${encodeURIComponent(`Book page: ${b.t}`)}`} className="btn-quiet btn-sm" rel="noopener">Suggest a change</a>
         </div>
+        <div className="mt-6"><SuggestForm slug={b.slug} title={b.t} /></div>
       </div>
     </div>
   );
