@@ -73,7 +73,7 @@ export default async function Connections({ searchParams }: { searchParams: Prom
   const connectHref = `/connect/${app.id}`;
 
   return (
-    <div className="mx-auto max-w-2xl px-4 py-10">
+    <div className="page py-10">
       <Link href="/me" className="link text-sm">‹ My book clubs</Link>
       <h1 className="mt-4 text-title">Connected apps</h1>
       <h2 className="mt-8 text-heading">{app.name}</h2>
@@ -175,7 +175,7 @@ type Grants = Awaited<ReturnType<typeof grantsOf>>;
 
 function Page({ grants }: { grants: Grants }) {
   return (
-    <div className="mx-auto max-w-2xl px-4 py-10">
+    <div className="page py-10">
       <Link href="/me" className="link text-sm">‹ My book clubs</Link>
       <h1 className="mt-4 text-title">Connected apps</h1>
       {grants.length === 0 && <p className="mt-4 text-lg">You haven&rsquo;t connected any apps.</p>}

@@ -5,6 +5,7 @@ import { membersOf, openProposals, type Member } from "./members";
 import { signupsFor } from "./signups";
 import { addDays, isUndated, todayISO } from "./dates";
 import { genreLabel, GENRES, type GenreCode } from "./genres";
+import { tagById } from "./tag-list";
 import { tagsForTitle, topTags } from "./tags";
 import type { Meeting } from "./types";
 
@@ -193,7 +194,12 @@ export async function dashboardFor(v: OrganizerView): Promise<Dashboard> {
     tagged++;
     genreCount.set(t.genre, (genreCount.get(t.genre) ?? 0) + 1);
   }
-  const targets = (v.mix?.targets ?? {}) as Partial<Record<GenreCode, number>>;
+  // Mix targets by genre: a whole-genre target plus the targets of the category tags under it.
+  const targets: Partial<Record<GenreCode, number>> = {};
+  for (const [k, t] of Object.entries(v.mix?.targets ?? {})) {
+    const g = (tagById(k)?.genre ?? k) as GenreCode;
+    targets[g] = (targets[g] ?? 0) + t;
+  }
   const genres = GENRES.filter((g) => genreCount.has(g.code) || targets[g.code])
     .map((g) => ({ code: g.code as GenreCode | "?", label: genreLabel(g.code), books: genreCount.get(g.code) ?? 0, target: targets[g.code] ?? null }))
     .sort((a, b) => b.books - a.books);

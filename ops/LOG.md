@@ -98,3 +98,13 @@ Newest first. One line per change that visitors can see, plus setup milestones.
 - Read-a-thons band is navy and the "Start a book club" band is white, and one current runs through both with no break at the seam.
 - The cream strip between the last band and the footer is gone (the homepage cancels the footer's top margin).
 - Map current now moves at the same on-screen speed as the hero and band currents (about 28px a second; was about 8). The map itself stays still.
+## 2026-12-10 Club page polish, one page width, open invitations
+- "Dad Book Club, Provo" is now "Dad Book Club" (migration 0034); suggested names no longer repeat the town.
+- Visitors see only a club's city and the month of each meeting: no venue, address, schedule or times, on the club page, meeting pages, /clubs and the homepage demo. "Add to calendar" is members only.
+- Club page: Our shelf, Proposed books (with who proposed each) and up to 20 switch-up picks use the design system's book row; new "Our reading, in numbers" charts.
+- One body width for every page (layout.page, the `page` class); lint fails on a page that sets its own width.
+- Meeting page: the book title is the page title, "No. 1 · February 2027" its eyebrow, the author its subtitle.
+- My Events: 21st Century Parenting Book Club's next meeting shows for everyone as an invitation (OPEN_CLUBS); yes or maybe joins the club. Tentative dates show the month only; read-a-thon rows have covers; Sign out at the bottom removed.
+- Read-a-thons can be marked "the day isn't settled yet" (month only); the Book of Mormon read-a-thon is (migration 0035).
+- Switch it up uses the site's category tags (or whole types); picks favour books on the most lists and match the club's audience.
+- "Outside the feed" removed from suggestions, examples and every club's criteria (migration 0036).

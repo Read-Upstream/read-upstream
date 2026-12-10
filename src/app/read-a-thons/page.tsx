@@ -3,10 +3,8 @@ import type { Metadata } from "next";
 import { MARATHONS, fmtHours, readingHours, type Marathon } from "@/lib/marathons";
 import { PLAYBOOK_LINE } from "@/data/marathon-content";
 import { SITE } from "@/lib/site";
-import { listedMarathonEvents, pendingLabel } from "@/lib/marathon-events";
+import { listedMarathonEvents, marathonCover, pendingLabel } from "@/lib/marathon-events";
 import { dateLabel } from "@/lib/marathon-event-types";
-import { bookByTitle, coverFor } from "@/lib/books";
-import { cachedCover } from "@/lib/covers";
 import { Cover } from "@/components/Cover";
 import { FishBullet } from "@/components/ClubIcons";
 import { ReadathonJourney } from "@/components/ReadathonJourney";
@@ -42,13 +40,7 @@ function daysUntil(season: string | undefined, now: Date) {
   return (t >= today ? t - today : t + 365 * 864e5 - today) / 864e5;
 }
 
-/** A cover from the book catalog, else Open Library (cached a month); scripture gets a typographic cover. */
-async function coverOf(m: Marathon) {
-  const b = bookByTitle(m.title);
-  if (b?.c) return coverFor(b);
-  if (m.shelf === "Scripture") return null;
-  return cachedCover(m.title, m.tradition);
-}
+const coverOf = (m: Marathon) => marathonCover(m);
 
 function shelfOf(shelf: Marathon["shelf"], now: Date) {
   // Seasonal gathers every book tied to a season or holiday, including scripture (the Gospels at Easter).
@@ -70,7 +62,7 @@ export default async function MarathonsPage() {
   const covers = new Map(await Promise.all(MARATHONS.map(async (m) => [m.id, await coverOf(m)] as const)));
   const now = new Date();
   return (
-    <div className="mx-auto max-w-5xl px-4 py-10">
+    <div className="page py-10">
       <p className="eyebrow">Read-a-thons</p>
       <h1 className="mt-2 max-w-3xl text-title">Read a whole book aloud, together</h1>
       <p className="mt-4 max-w-2xl text-lg">
@@ -91,7 +83,7 @@ export default async function MarathonsPage() {
                 <>
                   <span className="serif text-subheading leading-tight">{e.title}</span>
                   <span className="block text-sm text-fg-muted">
-                    {e.datePending ? pendingLabel(e.dateOptions, e.days) : dateLabel(e.startDate, e.days)} · {e.group} · {e.town}
+                    {e.datePending ? pendingLabel(e.dateOptions, e.days) : dateLabel(e.startDate, e.days, e.monthOnly)} · {e.group} · {e.town}
                   </span>
                 </>
               );

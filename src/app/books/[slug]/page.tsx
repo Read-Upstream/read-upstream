@@ -55,7 +55,7 @@ export default async function BookPage({ params }: PageProps<"/books/[slug]">) {
   const hidden = sections.filter((s) => s.more.length);
 
   return (
-    <div className="mx-auto max-w-5xl px-4 py-10">
+    <div className="page py-10">
       <p className="eyebrow">
         <Link href="/books" className="hover:underline">Books</Link> · For book clubs
       </p>

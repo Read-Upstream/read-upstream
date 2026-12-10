@@ -296,6 +296,11 @@ export function meetingDateLabel(m: Pick<Meeting, "date" | "date_precision">, op
   }
 }
 
+/** A meeting's date for visitors: never finer than the month (Jordan, 10 Dec). */
+export function publicDateLabel(m: Pick<Meeting, "date" | "date_precision">) {
+  return meetingDateLabel({ date: m.date, date_precision: m.date_precision === "day" ? "month" : m.date_precision });
+}
+
 /** "June 2018" for a club's founded month. */
 export function monthLabel(isoDate: string) {
   return new Intl.DateTimeFormat("en-US", { timeZone: "UTC", month: "long", year: "numeric" }).format(new Date(isoDate + "T12:00:00Z"));

@@ -3,7 +3,7 @@ import type { Metadata } from "next";
 import { redirect } from "next/navigation";
 import { getChapter, rawChapter } from "@/lib/db";
 import { currentPerson, roleIn } from "@/lib/members";
-import { AUDIENCE_LABEL, isKidsClub } from "@/lib/clubs";
+import { AUDIENCE_LABEL, isKidsClub, publicClub } from "@/lib/clubs";
 import { todayISO } from "@/lib/dates";
 import { AudienceIcon } from "@/components/ClubIcons";
 import { AuthForm } from "@/components/AuthForm";
@@ -17,16 +17,18 @@ export default async function Join({ params, searchParams }: PageProps<"/c/[slug
   const { slug } = await params;
   const { i } = await searchParams;
   const code = typeof i === "string" ? i : "";
-  const [raw, c, me] = await Promise.all([rawChapter(slug), getChapter(slug), currentPerson()]);
-  if (!raw || !c) redirect("/");
+  const [raw, club, me] = await Promise.all([rawChapter(slug), getChapter(slug), currentPerson()]);
+  if (!raw || !club) redirect("/");
   if (me && (await roleIn(raw.id, me.id))) redirect(`/c/${slug}`);
 
   const valid = Boolean(code && raw.invite_code && code === raw.invite_code);
+  // Someone with a working invite sees when the club meets; anyone else sees only the month.
+  const c = valid ? club : publicClub(club);
   const next = c.meetings.find((m) => m.date >= todayISO());
   const here = `/c/${slug}/join?i=${encodeURIComponent(code)}`;
 
   return (
-    <div className="mx-auto max-w-xl px-4 py-10">
+    <div className="page page-form py-10">
       <p className="eyebrow">You&rsquo;re invited</p>
       <div className="mt-2 flex items-center gap-3">
         <AudienceIcon audience={c.audience} size={48} />
