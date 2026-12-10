@@ -190,6 +190,28 @@ export function ListIcon({ size = 24 }: { size?: number }) {
   );
 }
 
+/** A printed chart with chunks ticked off, for the read-a-thon wall chart. */
+export function WallChartIcon({ size = 24 }: { size?: number }) {
+  return (
+    <Svg size={size}>
+      <rect x={9} y={6} width={30} height={36} rx={2} />
+      <path d="M21 15 H33 M21 23 H33 M21 31 H29" />
+      <path d="M13 15 L15.5 17.5 L19 12.5 M13 23 L15.5 25.5 L19 20.5" stroke={SALMON} strokeWidth={2.5} />
+    </Svg>
+  );
+}
+
+/** A clock, for pacing. */
+export function ClockIcon({ size = 24 }: { size?: number }) {
+  return (
+    <Svg size={size}>
+      <circle cx={24} cy={25} r={16} />
+      <path d="M20 5 H28" />
+      <path d="M24 25 V15 M24 25 L31 29" stroke={SALMON} strokeWidth={3} />
+    </Svg>
+  );
+}
+
 /** A small salmon heading upstream, for list bullets and step markers. */
 export function FishBullet({ size = 18, className = "" }: { size?: number; className?: string }) {
   return (
