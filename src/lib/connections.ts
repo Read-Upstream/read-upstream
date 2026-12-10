@@ -57,7 +57,7 @@ export const TOPICS = [
   { id: "books", label: "Books I finish", on: true },
   { id: "meetings", label: "My RSVPs and the meetings I went to", on: true },
   { id: "hosting", label: "Meetings I host", on: true },
-  { id: "marathons", label: "Read-aloud marathons I reply to", on: true },
+  { id: "marathons", label: "Read-a-thons I reply to", on: true },
   { id: "reviews", label: "My star ratings and reviews", on: false },
   { id: "questions", label: "Discussion questions I write", on: false },
 ] as const;
