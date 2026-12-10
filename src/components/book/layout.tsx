@@ -11,7 +11,7 @@ import type { ModuleSection } from "@/lib/book-modules";
 import {
   AdaptationsModule, AuthorShelfModule, BookMapModule, ChooseModule, ShelvesModule, ClubQuestionsModule, AwardsModule, CampsModule, CastModule, ClubsModule, ConsensusModule,
   DifficultyModule, FirstLineModule, FitModule, KidsNotesModule, MarathonModule, MoodArcModule, PresenceModule,
-  QuestionsModule, SentenceModule, SettingMapModule, SimilarModule, TimelineModule, WhyModule, WordsModule,
+  QuestionsModule, QUESTIONS_NOTE, SentenceModule, SettingMapModule, SimilarModule, TimelineModule, WhyModule, WordsModule,
   type ModuleProps,
 } from "@/components/book/modules";
 import { ANALYSES } from "@/data/book-analysis";
@@ -23,7 +23,7 @@ export type PageSection = Exclude<ModuleSection, "Identity" | "Clubs and copies"
 export const PAGE_SECTIONS: { id: string; title: PageSection; intro?: string }[] = [
   { id: "read", title: "Should we read it?" },
   { id: "fit", title: "Is it right for us?" },
-  { id: "run", title: "How to run it" },
+  { id: "run", title: "Discussion questions", intro: QUESTIONS_NOTE },
   { id: "world", title: "The book in its world" },
   { id: "inside", title: "Inside the book", intro: "Patterns we measured across the full text. These charts give away the shape of the story." },
   { id: "clubs", title: "What clubs thought" },
@@ -54,9 +54,9 @@ export const SLOTS: Slot[] = [
   { id: "M9", section: "Is it right for us?", half: true, applies: (c) => !!c.guide?.kids.notes.length, Render: KidsNotesModule },
   { id: "M10", section: "Is it right for us?", applies: (c) => !!c.analysis, Render: DifficultyModule },
   { id: "P7", section: "Is it right for us?", applies: hasFoil, Render: SentenceModule },
-  { id: "M12", section: "How to run it", applies: (c) => !!c.guide, Render: QuestionsModule },
-  { id: "P12", section: "How to run it", applies: (c) => c.clubs.some((r) => r.questions.length > 0), Render: ClubQuestionsModule },
-  { id: "M13", section: "How to run it", applies: (c) => !!c.marathon, Render: MarathonModule },
+  { id: "M12", section: "Discussion questions", applies: (c) => !!c.guide, Render: (p) => <QuestionsModule {...p} titled={false} /> },
+  { id: "P12", section: "Discussion questions", applies: (c) => c.clubs.some((r) => r.questions.length > 0), Render: ClubQuestionsModule },
+  { id: "M13", section: "Discussion questions", applies: (c) => !!c.marathon, Render: MarathonModule },
   { id: "P2", section: "The book in its world", applies: (c) => c.b.y !== null && c.b.y !== undefined, Render: TimelineModule },
   { id: "P1", section: "The book in its world", applies: (c) => !!c.enrich?.setting?.some((p) => p.lat !== undefined), Render: SettingMapModule },
   { id: "P4", section: "The book in its world", half: true, applies: (c) => !!(c.enrich?.awards?.length || c.guide?.awards?.length), Render: AwardsModule },
