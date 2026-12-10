@@ -1,0 +1,87 @@
+{
+ "slug": "the-little-prince",
+ "version": "0.1.0",
+ "updated": "2026-12-10",
+ "summary": "A pilot stranded in the Sahara meets a small boy who has fallen to Earth from a tiny asteroid, where he left a vain, beloved rose. The prince tells of the strange grown-ups he met on other planets, and of the fox who taught him what it means to tame someone and be responsible for them.",
+ "whyNow": "It is a children's book written mainly for adults, short, sad and wise, with watercolors by its author. It is one of the most translated books in the world and a perfect club read for a short month.",
+ "setting": {
+  "place": "The Sahara desert and the asteroids the prince visited",
+  "time": "Eight days in the desert, about 1942"
+ },
+ "themes": [
+  "Love",
+  "Friendship",
+  "Childhood and adulthood",
+  "Loss",
+  "Seeing with the heart"
+ ],
+ "kids": {
+  "ages": "Read aloud from 7, alone from 10",
+  "short": "7 and up",
+  "mode": "Read it to kids, and read it again alone.",
+  "notes": [
+   "The prince lets a snake bite him so he can go home; the ending is sad and open."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "Which grown-up on which planet did you recognize?",
+    "Did you find the ending sad?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "The fox says that what is essential is invisible to the eye. What does he mean?",
+    "Why does the prince love his rose, who is vain and difficult?",
+    "What has the pilot lost by growing up, and what does he get back?",
+    "What happens to the prince at the end?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "Which of the grown-ups on the asteroids are you on a busy day?",
+    "Who has 'tamed' you, and whom have you tamed?",
+    "What do your kids see that you no longer do?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Is this a book for children at all?"
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "The Little Prince (editions)",
+   "url": "https://openlibrary.org/works/OL10264W",
+   "by": "Open Library"
+  },
+  {
+   "label": "The Little Prince (facts)",
+   "url": "https://www.wikidata.org/wiki/Q25338",
+   "by": "Wikidata"
+  }
+ ],
+ "sources": [
+  {
+   "label": "The little prince /",
+   "url": "https://babel.hathitrust.org/cgi/pt?id=mdp.39015000656184",
+   "by": "HathiTrust"
+  }
+ ],
+ "credits": [
+  "Drafted with AI for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-10",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}

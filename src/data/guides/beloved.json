@@ -1,0 +1,93 @@
+{
+ "slug": "beloved",
+ "version": "0.1.0",
+ "updated": "2026-12-10",
+ "summary": "In 1873, outside Cincinnati, Sethe, who escaped slavery eighteen years earlier, lives with her daughter Denver in a house haunted by the ghost of her dead baby. When Paul D, a man from the same Kentucky farm, arrives, the ghost leaves, and a young woman who calls herself Beloved appears.",
+ "whyNow": "It is one of the great American novels and one of the hardest, a ghost story about the memory of slavery and what a mother will do to keep her children free. It demands slow, attentive reading, and a club is the best way to read it.",
+ "setting": {
+  "place": "124 Bluestone Road, outside Cincinnati, Ohio, with memories of Sweet Home farm in Kentucky",
+  "time": "1873, with flashbacks to the 1850s"
+ },
+ "themes": [
+  "Slavery and its memory",
+  "Motherhood",
+  "Trauma",
+  "Freedom",
+  "Love",
+  "Community"
+ ],
+ "kids": {
+  "ages": "Alone from 17",
+  "short": "17 and up",
+  "mode": "For adults.",
+  "notes": [
+   "The central act is a mother killing her child to save her from slavery.",
+   "Sexual violence, including the abuse of enslaved people, and an explicit sexual relationship with the ghost.",
+   "Graphic violence under slavery."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "What did you make of Beloved the first time she appears?",
+    "Which passage did you have to read twice?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "Was Sethe's act love or something else? The book lets different characters answer differently.",
+    "Who or what is Beloved?",
+    "Morrison calls it a story not to pass on. What does that last chapter mean?",
+    "How does the community fail Sethe, and how does it finally save her?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "What memories does your family carry that nobody talks about?",
+    "What would you do to keep your children free?",
+    "How do you teach your kids the history of slavery?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Why tell this history as a ghost story?"
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "Beloved (editions)",
+   "url": "https://openlibrary.org/works/OL50548W",
+   "by": "Open Library"
+  },
+  {
+   "label": "Beloved (facts)",
+   "url": "https://www.wikidata.org/wiki/Q971767",
+   "by": "Wikidata"
+  }
+ ],
+ "sources": [
+  {
+   "label": "Beloved : a novel /",
+   "url": "https://babel.hathitrust.org/cgi/pt?id=mdp.49015003142743",
+   "by": "HathiTrust"
+  }
+ ],
+ "credits": [
+  "Drafted with AI for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-10",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ],
+ "awards": [
+  "Pulitzer Prize for Fiction, 1988"
+ ]
+}

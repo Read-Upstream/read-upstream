@@ -1,0 +1,89 @@
+{
+ "slug": "moby-dick",
+ "version": "0.1.0",
+ "updated": "2026-12-10",
+ "summary": "Ishmael signs on to the whaling ship Pequod out of Nantucket, with his friend the harpooner Queequeg. The ship's captain, Ahab, who lost a leg to a great white sperm whale, reveals that the voyage has one purpose: to hunt down Moby Dick, whatever it costs.",
+ "whyNow": "It is a sea adventure, an encyclopedia of whaling, a tragedy and a philosophical book about obsession, and its digressions are part of the point. It is a big commitment for a club, but few books produce better arguments.",
+ "setting": {
+  "place": "Nantucket and the Pequod at sea across the world's oceans",
+  "time": "A voyage of about a year, 1840s"
+ },
+ "themes": [
+  "Obsession",
+  "Nature",
+  "Fate",
+  "Good and evil",
+  "Friendship",
+  "Meaning"
+ ],
+ "kids": {
+  "ages": "Alone from 16",
+  "short": "16 and up",
+  "mode": "For adults and ambitious older teens; consider skipping some whaling chapters on a first read.",
+  "notes": [
+   "Whaling is described in bloody detail.",
+   "The ending kills almost everyone aboard."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "Did you read the chapters about whales or skip them?",
+    "What did you think the whale meant?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "Is Ahab mad, heroic, or both?",
+    "Why does Melville stop the story for chapters on the whale's anatomy and on whiteness?",
+    "Ishmael and Queequeg's friendship is the warmest thing in the book. What does it show?",
+    "Starbuck almost stops Ahab. Why doesn't he?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "What is the white whale in your life, the thing you might chase too far?",
+    "When have you followed a leader you knew was wrong?",
+    "What does nature mean to your family?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Is Moby-Dick worth the effort?"
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "Moby-Dick (editions)",
+   "url": "https://openlibrary.org/works/OL21501229W",
+   "by": "Open Library"
+  },
+  {
+   "label": "Moby-Dick (facts)",
+   "url": "https://www.wikidata.org/wiki/Q174596",
+   "by": "Wikidata"
+  }
+ ],
+ "sources": [
+  {
+   "label": "Moby Dick; Or, The Whale, ebook #2701",
+   "url": "https://www.gutenberg.org/ebooks/2701",
+   "by": "Project Gutenberg"
+  }
+ ],
+ "credits": [
+  "Drafted with AI for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-10",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}

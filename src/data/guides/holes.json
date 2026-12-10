@@ -1,0 +1,92 @@
+{
+ "slug": "holes",
+ "version": "0.1.0",
+ "updated": "2026-12-10",
+ "summary": "Stanley Yelnats, cursed by a family history of bad luck, is wrongly sent to Camp Green Lake, a juvenile detention camp in the Texas desert where there is no lake and the boys must dig one hole a day, five feet deep and five feet wide. The Warden is looking for something, and Stanley's family curse turns out to be part of the story.",
+ "whyNow": "It is one of the cleverest children's novels ever plotted, with three stories a century apart that click together at the end. It is funny, has a little magic, and carries serious themes about racism, friendship and injustice lightly.",
+ "setting": {
+  "place": "Camp Green Lake, a dried-up lake in Texas, and Latvia and Green Lake town in the past",
+  "time": "The present, with stories from about 110 years ago and four generations back"
+ },
+ "themes": [
+  "Fate and luck",
+  "Friendship",
+  "Injustice",
+  "Racism",
+  "Redemption"
+ ],
+ "kids": {
+  "ages": "Read aloud from 9, alone from 10",
+  "short": "9 and up",
+  "mode": "A family read-aloud that keeps adults guessing too.",
+  "notes": [
+   "In the backstory, a Black man is shot by a white mob for kissing a white woman, and she becomes a killer outlaw.",
+   "Lizards, rattlesnakes and the camp's cruelty can be scary."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "When did the three stories start connecting for you?",
+    "Who was your favorite of the boys?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "Is Stanley's family really cursed, or is it something else?",
+    "What does Stanley give Zero, and what does Zero give him?",
+    "How is the story of Kissin' Kate Barlow and Sam connected to everything that goes wrong at Green Lake?",
+    "Does the book's happy ending feel earned?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "Does your family have a story about bad luck that gets passed down?",
+    "Who taught you to read, or who did you teach?",
+    "Where do the kids your kids know get labeled 'bad' unfairly?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Why do kids love a book about digging holes?"
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "Holes (editions)",
+   "url": "https://openlibrary.org/works/OL116250W",
+   "by": "Open Library"
+  },
+  {
+   "label": "Holes (facts)",
+   "url": "https://www.wikidata.org/wiki/Q175421",
+   "by": "Wikidata"
+  }
+ ],
+ "sources": [
+  {
+   "label": "Holes /",
+   "url": "https://babel.hathitrust.org/cgi/pt?id=mdp.39015045993188",
+   "by": "HathiTrust"
+  }
+ ],
+ "credits": [
+  "Drafted with AI for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-10",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ],
+ "awards": [
+  "Newbery Medal, 1999",
+  "National Book Award for Young People's Literature, 1998"
+ ]
+}

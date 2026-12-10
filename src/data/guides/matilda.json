@@ -1,0 +1,88 @@
+{
+ "slug": "matilda",
+ "version": "0.1.0",
+ "updated": "2026-12-10",
+ "summary": "Matilda Wormwood is a genius who taught herself to read at three and has read Dickens by five, but her crooked used-car-salesman father and bingo-playing mother think she is a nuisance. At school, the headmistress Miss Trunchbull terrorizes everyone, and only the gentle teacher Miss Honey sees what Matilda is. Then Matilda discovers she can move things with her eyes.",
+ "whyNow": "It is Roald Dahl's love letter to reading and to children who are smarter than the adults around them. Children cheer the revenge; parents may wince, laugh, and then think about what they notice in their own kids.",
+ "setting": {
+  "place": "A village in England, the Wormwoods' house and Crunchem Hall Primary School",
+  "time": "Matilda at about five and a half"
+ },
+ "themes": [
+  "Reading",
+  "Intelligence",
+  "Injustice",
+  "Bad parents",
+  "Kindness"
+ ],
+ "kids": {
+  "ages": "Read aloud from 6, alone from 8",
+  "short": "6 and up",
+  "mode": "A family read-aloud; the Trunchbull scenes are a hit.",
+  "notes": [
+   "Miss Trunchbull throws a girl by her pigtails and locks children in a spiked cupboard, played for comic horror.",
+   "Matilda's parents are neglectful and openly mean."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "Which of Matilda's tricks was the best?",
+    "Who was your Miss Honey?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "Matilda's parents prefer television to books. Is the book unfair to them?",
+    "Why does Matilda lose her powers at the end?",
+    "Is Matilda's revenge on her parents fair?",
+    "What makes Miss Honey a good teacher?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "What did your kids read on their own before you expected them to?",
+    "How do you notice a gift in a child who doesn't fit?",
+    "Which books did you find in a library that changed you?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Is Matilda a fantasy about children or about adults?"
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "Matilda (editions)",
+   "url": "https://openlibrary.org/works/OL45846W",
+   "by": "Open Library"
+  },
+  {
+   "label": "Matilda (facts)",
+   "url": "https://www.wikidata.org/wiki/Q1426188",
+   "by": "Wikidata"
+  }
+ ],
+ "sources": [
+  {
+   "label": "Matilda /",
+   "url": "https://babel.hathitrust.org/cgi/pt?id=pst.000060224040",
+   "by": "HathiTrust"
+  }
+ ],
+ "credits": [
+  "Drafted with AI for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-10",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}

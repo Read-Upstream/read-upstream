@@ -1,0 +1,88 @@
+{
+ "slug": "are-you-there-god-its-me-margaret",
+ "version": "0.1.0",
+ "updated": "2026-12-10",
+ "summary": "Eleven-year-old Margaret Simon moves from New York City to a New Jersey suburb, joins a secret club of girls obsessed with bras and periods, and tries to choose a religion: her father is Jewish, her mother Christian, and she talks privately to God.",
+ "whyNow": "Since 1970 it has been the book that tells girls the truth about growing up, and it still works. It is funny and honest, and reading it alongside a daughter opens conversations that are otherwise hard to start.",
+ "setting": {
+  "place": "Farbrook, New Jersey",
+  "time": "Sixth grade, late 1960s"
+ },
+ "themes": [
+  "Growing up",
+  "Puberty",
+  "Religion and faith",
+  "Friendship",
+  "Identity"
+ ],
+ "kids": {
+  "ages": "Alone from 10",
+  "short": "10 and up",
+  "mode": "Ideal for a parent and daughter to read separately and talk about.",
+  "notes": [
+   "Frank, matter-of-fact talk about periods, bras and growing bodies.",
+   "Family conflict about religion; grandparents who disowned Margaret's mother."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "What did you know about puberty at eleven, and from whom?",
+    "Was Margaret's friend group familiar?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "Why does Margaret talk to God when she doesn't belong to a religion?",
+    "What does the book say about choosing a religion versus being raised in one?",
+    "Nancy lies about getting her period. Why?",
+    "Why was this book banned in some places, and should it have been?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "How did you, or how will you, talk with your kids about puberty?",
+    "How do you handle faith in a family with two traditions, or none?",
+    "Who do your kids talk to when they can't talk to you?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Would you hand this to your daughter? Your son?"
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "Are You There, God? It's Me, Margaret (editions)",
+   "url": "https://openlibrary.org/works/OL268217W",
+   "by": "Open Library"
+  },
+  {
+   "label": "Are You There, God? It's Me, Margaret (facts)",
+   "url": "https://www.wikidata.org/wiki/Q4466947",
+   "by": "Wikidata"
+  }
+ ],
+ "sources": [
+  {
+   "label": "Are you there God? : It's me, Margaret.",
+   "url": "https://babel.hathitrust.org/cgi/pt?id=mdp.39015031600623",
+   "by": "HathiTrust"
+  }
+ ],
+ "credits": [
+  "Drafted with AI for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-10",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}

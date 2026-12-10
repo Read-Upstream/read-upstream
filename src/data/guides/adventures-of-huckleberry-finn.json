@@ -1,0 +1,88 @@
+{
+ "slug": "adventures-of-huckleberry-finn",
+ "version": "0.1.0",
+ "updated": "2026-12-10",
+ "summary": "Huck Finn, the son of the town drunk, fakes his own death to escape his violent father and floats down the Mississippi on a raft with Jim, a man escaping slavery. Along the river they meet feuding families, con men and slave catchers, and Huck has to decide whether to turn Jim in.",
+ "whyNow": "Hemingway said all modern American literature comes from it. It is very funny, told in Huck's own voice, and it is also a fierce satire of a society built on slavery. Its use of a racial slur over two hundred times makes it hard to teach and essential to discuss.",
+ "setting": {
+  "place": "St. Petersburg, Missouri, and down the Mississippi River",
+  "time": "About 1840"
+ },
+ "themes": [
+  "Freedom",
+  "Race and slavery",
+  "Conscience",
+  "Friendship",
+  "Society and hypocrisy"
+ ],
+ "kids": {
+  "ages": "Alone from 14",
+  "short": "14 and up",
+  "mode": "Best read by a parent and teen together, with time to talk about the language.",
+  "notes": [
+   "The n-word is used constantly, as it was by white characters of the time.",
+   "Pap Finn is violent and drunk; a feud leaves a boy dead; there is a lynch mob."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "What made you laugh, and what made you wince?",
+    "Who is the most decent person in the book?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "Huck decides he'll 'go to hell' rather than betray Jim. Why is that the moral center of the book?",
+    "Is Jim a full character, or does Twain fall back on stereotypes?",
+    "What happens to the book when Tom Sawyer shows up at the end?",
+    "Should schools still teach it?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "When has your conscience disagreed with what everyone around you said was right?",
+    "How do you talk with your kids about offensive language in old books?",
+    "Who is the Jim in your life, a friend your community told you not to trust?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Is this book still worth the discomfort?"
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "Adventures of Huckleberry Finn (editions)",
+   "url": "https://openlibrary.org/works/OL53908W",
+   "by": "Open Library"
+  },
+  {
+   "label": "Adventures of Huckleberry Finn (facts)",
+   "url": "https://www.wikidata.org/wiki/Q215410",
+   "by": "Wikidata"
+  }
+ ],
+ "sources": [
+  {
+   "label": "Adventures of Huckleberry Finn, ebook #76",
+   "url": "https://www.gutenberg.org/ebooks/76",
+   "by": "Project Gutenberg"
+  }
+ ],
+ "credits": [
+  "Drafted with AI for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-10",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}
