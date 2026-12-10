@@ -181,6 +181,20 @@ function supabaseStore(client: SupabaseClient): Store {
 
 // ---------- Local JSON file (development only) ----------
 
+export type SuggestionRow = {
+  id: string;
+  book_slug: string;
+  book_title: string;
+  section: string;
+  body: string;
+  name: string | null;
+  email: string | null;
+  person_id: string | null;
+  ip_hash: string;
+  status: "open" | "done" | "declined";
+  created_at: string;
+};
+
 type LocalDB = {
   chapters: ChapterRow[];
   meetings: MeetingRow[];
@@ -195,6 +209,8 @@ type LocalDB = {
   sessions?: { token_hash: string; person_id: string; expires_at: string }[];
   club_signups?: { chapter_id: string; email: string; name: string | null; ip_hash: string; created_at: string }[];
   memberships?: { chapter_id: string; person_id: string; role: "organizer" | "member"; joined_at: string }[];
+  // Reader suggestions for book pages (see suggestions.ts).
+  book_suggestions?: SuggestionRow[];
   proposals?: {
     id: string;
     chapter_id: string;

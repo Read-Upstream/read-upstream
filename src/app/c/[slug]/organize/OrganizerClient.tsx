@@ -530,7 +530,7 @@ function Setup({
         ) : (
           <>
             <Link href={`/c/${view.chapter.slug}`} className="btn-primary">See your club page</Link>
-            <button type="button" onClick={onDone} className="btn-secondary">Go to organizer tools</button>
+            <button type="button" onClick={onDone} className="btn-secondary">Go to your club settings</button>
           </>
         )}
       </div>
@@ -542,7 +542,7 @@ function OrganizerLinkCard({ auth, view }: { auth: Auth; view: OrganizerView }) 
   const origin = useOrigin();
   const url = organizerUrl(origin, auth.slug, auth.key);
   const mail = `mailto:${view.email ?? ""}?subject=${encodeURIComponent(`Organizer link for ${view.chapter.name}`)}&body=${encodeURIComponent(
-    `Keep this private. It opens the organizer tools for ${view.chapter.name} on Read Upstream:\n\n${url}\n`,
+    `Keep this private. It opens the edit page for ${view.chapter.name} on Read Upstream:\n\n${url}\n`,
   )}`;
   return (
     <section className="card border-fg p-5" aria-labelledby="orgkey">
@@ -614,12 +614,12 @@ function Dashboard({ auth, view, setView }: { auth: Auth; view: OrganizerView; s
 
   return (
     <div className="page py-8 sm:py-12">
-      <p className="eyebrow">Organizer tools</p>
+      <p className="eyebrow">Edit club</p>
       <div className="mt-1 flex flex-wrap items-end justify-between gap-3">
         <h1 className="text-title">{c.name}</h1>
-        <span className="flex flex-wrap gap-4">
-          <Link href={`/c/${c.slug}/dashboard${auth.key ? `?k=${encodeURIComponent(auth.key)}` : ""}`} className="link">Club dashboard</Link>
+        <span className="flex flex-wrap items-center gap-4">
           <Link href={`/c/${c.slug}`} className="link">View club page</Link>
+          <Link href={`/c/${c.slug}/dashboard${auth.key ? `?k=${encodeURIComponent(auth.key)}` : ""}`} className="btn-primary btn-sm">Done</Link>
         </span>
       </div>
 
@@ -1384,7 +1384,7 @@ function HistoryStep({
         </section>
       )}
       <p className="text-sm text-fg-muted">
-        No list handy? Skip this. You can paste it later from your organizer tools, or add meetings one at a time.
+        No list handy? Skip this. You can paste it later from Edit club, or add meetings one at a time.
       </p>
     </>
   );

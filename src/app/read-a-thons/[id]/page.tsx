@@ -1,8 +1,8 @@
-import Link from "next/link";
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
-import { HARD, MARATHONS, STEADY_WPM, fmtHours, getMarathon, readingHours, suggestUrl } from "@/lib/marathons";
+import { HARD, MARATHONS, getMarathon, suggestUrl } from "@/lib/marathons";
 import { Planner } from "./Planner";
+import { MarathonIntro } from "./MarathonIntro";
 
 export function generateStaticParams() {
   return MARATHONS.map((m) => ({ id: m.id }));
@@ -29,34 +29,7 @@ export default async function MarathonPage({ params }: PageProps<"/read-a-thons/
 
   return (
     <div className="page py-10">
-      <p className="eyebrow print:hidden">
-        <Link href="/read-a-thons" className="hover:underline">Read-a-thons</Link>
-        {m.shelf !== "Scripture" && <> · {m.tradition}</>}
-      </p>
-      <h1 className="mt-2 text-title print:hidden">{m.title}</h1>
-      <p className="mt-3 max-w-2xl text-lg print:hidden">{m.about}</p>
-
-      <dl className="mt-6 grid max-w-3xl grid-cols-2 gap-3 sm:grid-cols-4 print:hidden">
-        {[
-          [m.words.toLocaleString(), "words"],
-          [String(m.chapters), "chapters"],
-          [String(m.chunks.length), "chunks"],
-          [`${m.estimated ? "~" : ""}${fmtHours(readingHours(m.words))} h`, `aloud at ${STEADY_WPM} words a minute`],
-        ].map(([v, k]) => (
-          <div key={k} className="card p-3">
-            <dt className="sr-only">{k}</dt>
-            <dd>
-              <span className="serif block text-heading">{v}</span>
-              <span className="text-sm text-fg-muted">{k}</span>
-            </dd>
-          </div>
-        ))}
-      </dl>
-
-      <div className="mt-6 flex flex-wrap gap-3 print:hidden">
-        <Link href={`/read-a-thons/invite?book=${m.id}`} className="btn-primary">Invite people</Link>
-        <Link href="/read-a-thons#playbook" className="btn-secondary">Read the playbook</Link>
-      </div>
+      <MarathonIntro m={m} />
 
       <div className="mt-10">
         <Planner m={m} />

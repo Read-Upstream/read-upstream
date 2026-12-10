@@ -341,3 +341,13 @@ export function IconGitHub({ className = "size-5" }: { className?: string }) {
     </svg>
   );
 }
+
+/** A pencil, for Edit buttons. */
+export function IconEdit({ className = "size-4" }: { className?: string }) {
+  return (
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" className={className} aria-hidden="true">
+      <path d="M4 20h4L19 9l-4-4L4 16z" />
+      <path d="M13.5 6.5l4 4" />
+    </svg>
+  );
+}

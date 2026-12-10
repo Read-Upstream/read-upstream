@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import Link from "next/link";
+import { IconEdit } from "@/components/Icons";
 import { notFound } from "next/navigation";
 import { organizerAccess } from "@/lib/organizer";
 import { clubsOf, currentPerson } from "@/lib/members";
@@ -52,8 +53,8 @@ export default async function DashboardPage({ params, searchParams }: PageProps<
           </p>
         </div>
         <div className="flex flex-wrap gap-2">
-          <Link href={organize} className="btn-secondary btn-sm">Organizer tools</Link>
           <Link href={`/c/${slug}`} className="btn-quiet btn-sm">Club page</Link>
+          <Link href={organize} className="btn-secondary btn-sm"><IconEdit />Edit</Link>
         </div>
       </div>
 
@@ -194,7 +195,7 @@ function NextUp({ d, slug, organize }: { d: Dashboard; slug: string; organize: s
             {n.rsvp.none > 0 && n.rsvp.none <= 8 && <p className="mt-2 text-sm text-fg-muted">Not yet: {n.rsvp.noneNames.join(", ")}</p>}
           </>
         ) : (
-          <p className="mt-2 text-sm text-fg-muted">No members yet. Share the invite link from organizer tools.</p>
+          <p className="mt-2 text-sm text-fg-muted">No members yet. Share the invite link from Edit.</p>
         )}
       </div>
       <div>

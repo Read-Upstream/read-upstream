@@ -51,7 +51,7 @@ export function RecordDemo({ chapter, aside }: { chapter?: ChapterWithMeetings |
         <RecordClient
           demo
           refInfo={{ slug: chapter?.slug ?? "demo", number: meeting.number, key: "" }}
-          chapterName={chapter?.name ?? "Dad Book Club"}
+          chapterName={chapter?.name ?? "Your book club"}
           meetingTime={chapter?.meeting_time ?? null}
           initial={{ meeting, next, myRating: mine }}
         />

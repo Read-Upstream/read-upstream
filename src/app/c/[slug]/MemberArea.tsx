@@ -171,7 +171,7 @@ export function MemberArea({
           {isOrganizer && (
             <>
               {" · "}
-              <Link href={`/c/${slug}/organize`} className="link">Organizer tools</Link>
+              <Link href={`/c/${slug}/organize`} className="link">Edit club</Link>
             </>
           )}
         </p>
@@ -189,7 +189,7 @@ export function MemberArea({
             : together
               ? "Bring them to the meeting; we discuss and decide the next book as a group."
               : isOrganizer
-                ? "Make one the next book from your organizer tools."
+                ? "Make one the next book from Edit club."
                 : "The organizer picks the next book."}
           {cap != null ? ` You can have up to ${cap} proposed at a time.` : ""}
         </p>

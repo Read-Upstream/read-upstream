@@ -2,6 +2,7 @@
 
 Newest first. One line per change that visitors can see, plus setup milestones.
 
+- 2026-12-10: Read-a-thon invites always show the book cover (on the page and in the link preview when shared), with a smaller title. /read-a-thons demo: step 1 is now the book page and wall chart (no repeat of the invite form's fields), and the seasonal example's date options are the Saturdays before the holiday, never after. Homepage step 5 record demo uses the online club.
 - 2026-12-10: Shared pages stay organic. A new club shows on What clubs are reading, the homepage, the public API and the catalog only after its first meeting here that 3 or more people finished and rated; clubs from before today are unchanged. Its own page always shows what it chooses. A title from a newer club gets a catalog book page only once Open Library knows the book. Organizers and the Bring your club FAQ say so. Migration 0034.
 - 2026-12-10: Read-a-thons page: a "How it works" section shows an organizer's four steps (plan the day, make the invite, share one link, get the headcount and set the date), each in a demo phone running the real app with example answers. The "time a chunk" pace stopwatch is gone.
 - 2026-12-10: Homepage phones: both demo phones (club page, meeting record) are now one design-system component (DemoPhone), the same size, showing the real club page and the real record form inside, so they keep up with the app. Their contents can be scrolled but not tapped or typed in.
@@ -118,3 +119,9 @@ Newest first. One line per change that visitors can see, plus setup milestones.
 ## 2026-12-10 Homepage section 1 columns line up
 - "Read Upstream book clubs" and "Upcoming read-a-thons" use text-subheading, not label.
 - On md+ every club and read-a-thon row is 7.5rem tall, so the columns line up row for row. "Plan a read-a-thon" sits 2.5rem below its divider, the same as Sign up in its row.
+## 2026-12-10 My Events: one list, one row format, reviews to share
+- "Coming up" holds club meetings and read-a-thons together, soonest first; read-a-thons that are over move to "Read-a-thons you ran".
+- One row format for meetings, read-a-thons and clubs: the row opens the public page, and whoever runs it gets one Manage button on the right. The rows of links under clubs and read-a-thons are gone.
+- Organizer tools is now "Edit club", opened from an Edit button at the top right of the club dashboard (same address, so organizer links still work).
+- What I've read shows your review under each book, with "Share on:" Goodreads, Amazon, StoryGraph and LibraryThing, and a Copy my review button.
+- Connected apps lists the apps that integrate with Read Upstream (INTEGRATED_APPS): Patrol Family, with Connect, Reconnect or Manage, and "Coming soon" until its sync is switched on.

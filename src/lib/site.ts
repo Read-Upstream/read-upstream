@@ -8,6 +8,8 @@ export const SITE = {
   vision:
     "Screen addiction is a powerful current, and it’s carrying a whole generation away from reading. Kids who read deeply learn to think for themselves, and no one shapes a kid’s reading more than their parents. So put the phone down and pick up a book, alongside families who want the same. Read upstream.",
   timeZone: "America/Denver",
+  /** The organizers of this club are the site's editors: book page suggestions are emailed to them. */
+  editorsClub: "read-upstream-parents",
   supporters: [
     {
       name: "Patrol Family",
@@ -24,3 +26,17 @@ export const SITE = {
  * everyone's My Events, and answering "I'm coming" or "Maybe" joins the club.
  */
 export const OPEN_CLUBS: readonly string[] = ["read-upstream-parents"];
+
+/**
+ * Apps that integrate with Read Upstream, listed on My Events (Jordan, 10 Dec). `id` matches
+ * CONNECTED_APP_ID when the app's one-way sync is switched on; until then it shows as coming soon.
+ */
+export const INTEGRATED_APPS = [
+  {
+    id: "patrol-family",
+    name: "Patrol Family",
+    url: "https://patrolfamily.com",
+    blurb: "A free parenting system for raising high-agency kids.",
+    sees: "your clubs, the books you finish, and the meetings you go to or host",
+  },
+] as const;
