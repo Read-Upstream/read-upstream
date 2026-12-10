@@ -50,6 +50,7 @@ export function Footer() {
             <Link href="/about" className="text-on-band underline">About</Link>
             <Link href="/home-screen" className="text-on-band underline">Add to home screen</Link>
             <Link href="/design-system" className="text-on-band underline">Design system</Link>
+            <Link href="/developers" className="text-on-band underline">Developers</Link>
           </p>
         </div>
       </div>

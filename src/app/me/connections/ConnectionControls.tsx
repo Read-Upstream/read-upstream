@@ -3,6 +3,7 @@
 import { useState, useTransition } from "react";
 import { useRouter } from "next/navigation";
 import { disconnect, sendHistory, setConnectionClub, setConnectionTopic, skipHistory } from "@/app/connection-actions";
+import { disconnectApp } from "@/app/developer-actions";
 import type { Topic } from "@/lib/connections";
 
 function Switch({ label, initial, save }: { label: string; initial: boolean; save: (on: boolean) => Promise<{ ok: boolean }> }) {
@@ -113,5 +114,25 @@ export function DisconnectButton({ appName }: { appName: string }) {
         </button>
       </div>
     </div>
+  );
+}
+
+export function AppDisconnect({ appId, name }: { appId: string; name: string }) {
+  const router = useRouter();
+  const [pending, start] = useTransition();
+  return (
+    <button
+      type="button"
+      className="btn-secondary btn-sm"
+      disabled={pending}
+      onClick={() =>
+        start(async () => {
+          await disconnectApp(appId);
+          router.refresh();
+        })
+      }
+    >
+      Disconnect {name}
+    </button>
   );
 }
