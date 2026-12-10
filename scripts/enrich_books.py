@@ -220,6 +220,10 @@ def wd_facts(ids: list[str]) -> dict[str, dict]:
     each("""SELECT ?item ?ad ?adLabel ?cls ?date WHERE { VALUES ?item { %VALUES% }
       ?ad wdt:P144 ?item . ?ad wdt:P31 ?cls . OPTIONAL { ?ad wdt:P577 ?date }
       SERVICE wikibase:label { bd:serviceParam wikibase:language "en". } }""", add("adaptations"))
+    each("""SELECT ?item ?o ?oLabel WHERE { VALUES ?item { %VALUES% }
+      ?item wdt:P495 ?o . SERVICE wikibase:label { bd:serviceParam wikibase:language "en". } }""", add("origin"))
+    each("""SELECT ?item ?c ?cLabel WHERE { VALUES ?item { %VALUES% }
+      ?item wdt:P50 ?au . ?au wdt:P27 ?c . SERVICE wikibase:label { bd:serviceParam wikibase:language "en". } }""", add("authorCountry"))
     each("""SELECT ?item ?g ?gLabel WHERE { VALUES ?item { %VALUES% }
       ?item wdt:P136 ?g . SERVICE wikibase:label { bd:serviceParam wikibase:language "en". } }""", add("genres"))
     each("""SELECT ?item ?s ?sLabel WHERE { VALUES ?item { %VALUES% }
@@ -285,7 +289,7 @@ def tidy_wd(raw: dict) -> dict:
     if ads:
         out["adaptations"] = sorted(ads.values(), key=lambda a: (a["year"] or 9999, a["title"]))[:24]
 
-    for key, label in (("genres", "gLabel"), ("subjects", "sLabel")):
+    for key, label in (("genres", "gLabel"), ("subjects", "sLabel"), ("origin", "oLabel"), ("authorCountry", "cLabel")):
         vals = []
         for r in raw.get(key, []):
             v = r.get(label, "")
