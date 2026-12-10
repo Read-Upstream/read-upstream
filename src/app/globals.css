@@ -64,8 +64,28 @@ select.field {
   animation: flow var(--flow-time, 16s) linear infinite;
   will-change: transform;
 }
+/* Hero salmon swimming: a tail beat around the tail root and a small counter-sway of the body.
+   Origins are in the fish SVG's own units (transform-box: view-box). */
+@keyframes swim-tail {
+  0%, 100% { transform: rotate(-16deg); }
+  50% { transform: rotate(16deg); }
+}
+@keyframes swim-body {
+  0%, 100% { transform: rotate(2.5deg) translateY(0); }
+  50% { transform: rotate(-2.5deg) translateY(0.5px); }
+}
+.swim-tail {
+  transform-box: view-box;
+  transform-origin: 41px 14px;
+  animation: swim-tail 1.1s ease-in-out infinite;
+}
+.swim-body {
+  transform-box: view-box;
+  transform-origin: 24px 14px;
+  animation: swim-body 1.1s ease-in-out infinite;
+}
 @media (prefers-reduced-motion: reduce) {
-  .flow { animation: none; }
+  .flow, .swim-tail, .swim-body { animation: none; }
 }
 
 @media (prefers-reduced-motion: reduce) {
