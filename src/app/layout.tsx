@@ -2,6 +2,7 @@ import type { Metadata, Viewport } from "next";
 import { Inter, Newsreader } from "next/font/google";
 import "./globals.css";
 import { Header, Footer } from "@/components/Chrome";
+import { SessionBanner } from "@/components/SessionBanner";
 import { SITE } from "@/lib/site";
 import { THEME_SCRIPT } from "@/design/theme";
 import { BRAND } from "@/design/brand";
@@ -38,6 +39,7 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
           Skip to content
         </a>
         <Header />
+        <SessionBanner />
         <main id="main" className="flex-1">{children}</main>
         <Footer />
       </body>
