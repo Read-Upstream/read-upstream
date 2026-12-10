@@ -10,6 +10,8 @@ import { monthLabel } from "@/lib/history";
 import { Cover } from "@/components/Cover";
 import { Stars } from "@/components/Stars";
 import { OrganizerGate } from "../organize/OrganizerGate";
+import { Starter } from "./Starter";
+import { SITE } from "@/lib/site";
 
 export const dynamic = "force-dynamic";
 export const metadata: Metadata = {
@@ -67,7 +69,23 @@ export default async function DashboardPage({ params, searchParams }: PageProps<
 
       <NextUp d={d} slug={slug} organize={organize} />
 
-      {started ? (
+      {d.starter ? (
+        <>
+          <Starter
+            d={d}
+            s={d.starter}
+            slug={slug}
+            organize={organize}
+            clubName={c.name}
+            inviteUrl={`${SITE.url}/c/${slug}/join?i=${encodeURIComponent(view.inviteCode)}`}
+          />
+          {d.picking.open > 0 && (
+            <div className="mt-6 max-w-xl">
+              <Picking d={d} organize={organize} />
+            </div>
+          )}
+        </>
+      ) : started ? (
         <>
           <section aria-label="Key numbers" className="mt-6 grid grid-cols-2 gap-3 md:grid-cols-5">
             <Stat label="Books read" value={String(d.booksRead)} note={d.since ? `since ${monthLabel(d.since)}` : "so far"} />
@@ -104,6 +122,7 @@ export default async function DashboardPage({ params, searchParams }: PageProps<
         </>
       ) : null}
 
+      {!d.starter && (
       <div className="mt-6 grid gap-4 md:grid-cols-2">
         <Members d={d} />
         <div className="space-y-4">
@@ -111,6 +130,7 @@ export default async function DashboardPage({ params, searchParams }: PageProps<
           <Growth d={d} />
         </div>
       </div>
+      )}
     </div>
   );
 }

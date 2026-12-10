@@ -53,3 +53,4 @@ Newest first. One line per change that visitors can see, plus setup milestones.
 ## 2026-12-10 Organizer dashboard
 - /c/[slug]/dashboard (organizers only: signed-in organizer or organizer link): next meeting with RSVPs and who hasn't answered, 5 key numbers, attendance chart with 6-meeting average, books per year, reading by type against the club's target mix (from category tags), highest rated and fewest finished, members table (last 12, streak, reviews, drifting members), book picking, growth and email sign-ups. Code: src/lib/dashboard.ts.
 - Linked from My book clubs (organizer rows) and the organizer tools header.
+- New clubs (fewer than 4 past meetings) get a getting-started dashboard instead: 8-step checklist linking to where each step is done, who's in with the invite link and latest sign-ups, a first-meetings table, and early signs (RSVPs, people coming back, attendance, book picked ahead) with tips.
