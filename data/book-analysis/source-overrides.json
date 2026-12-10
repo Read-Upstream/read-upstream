@@ -1,0 +1,3 @@
+{
+  "$comment": "Hand fixes for scripts/find_sources.py, by book slug: {\"gutenberg\": 1342} or {\"htid\": \"mdp.39015...\"} to pin a source, {\"none\": true} when every match is wrong."
+}
