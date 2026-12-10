@@ -65,7 +65,7 @@ REMAINING = Path(os.environ.get("RUNNER_TEMP", "/tmp")) / "covers-remaining"  # 
 TRIED = ROOT / "data" / "covers" / "tried.json"  # key -> date of the last search that found nothing
 UA = "ReadUpstream-covers/1.0 (https://readupstream.org; open source book club tools)"
 GKEY = os.environ.get("GOOGLE_BOOKS_API_KEY", "").strip()
-RULES = 3  # bump when the choosing rules change: every book is looked at again on the next run
+RULES = 4  # bump when the choosing rules change: every book is looked at again on the next run
 REFRESH_DAYS = 180
 RETRY_DAYS = 30
 THIS_YEAR = dt.date.today().year
@@ -73,7 +73,7 @@ OK_LICENCE = re.compile(r"^(public domain|pd|cc0|cc[- ]by(-sa)?( \d\.\d)?|cc by(
 NOT_THE_BOOK = re.compile(r"\b(study guide|summary|sparknotes|cliffs ?notes|coles notes|york notes|analysis of|workbook|"
                           r"coloring|colouring|teacher|lesson plan|quiz|trivia|companion to|unofficial|insights|"
                           r"by instaread|key takeaways|bookrags|novel units|literature guide|commentary|introduction|"
-                          r"reader's guide|handbook)\b", re.I)
+                          r"reader's guide|handbook|retold|abridged|adapted|graphic novel)\b", re.I)
 # Print-on-demand reprint houses: their "new" editions of old books have plain stock covers (a title on a
 # coloured board), so they never count as the newest edition.
 REPRINT_HOUSE = re.compile(r"(legare street|creative media partners|franklin classics|wentworth|hansebooks|andesite|"
@@ -91,6 +91,7 @@ GOOGLE = {"on": True, "fails": 0}
 
 def norm(s: str) -> str:
     s = unicodedata.normalize("NFKD", s or "").encode("ascii", "ignore").decode().lower()
+    s = s.replace("&", " and ")
     s = re.sub(r"[’']", "", s)
     return re.sub(r"[^a-z0-9]+", " ", s).strip()
 
@@ -106,13 +107,17 @@ def surname(a: str) -> str:
 
 
 def title_ok(want: str, got: str) -> bool:
-    """The first two words of the title (after an article) match, and it isn't a study guide."""
+    """The same book, not a sequel or a guide to it. After an article and any subtitle, the title is the one
+    wanted, or ends with it ("The Adventures of Tom Sawyer" for "Tom Sawyer"), or goes on only with an
+    alternative title ("Frankenstein, or the Modern Prometheus"). "Tom Sawyer, Detective" is another book."""
     bad = NOT_THE_BOOK.search(got or "")
     if bad and bad.group(0).lower() not in (want or "").lower():
         return False
-    strip = lambda s: re.sub(r"^(the|a|an) ", "", norm(short_title(s)))
-    w, g = strip(want).split()[:2], strip(got).split()[:2]
-    return bool(w) and w == g
+    strip = lambda s: re.sub(r"^(the|a|an) ", "", norm(re.split(r"\s*[:;(\[/]", s or "")[0] or s or ""))
+    w, g = strip(want), strip(got)
+    if not w or not g:
+        return False
+    return g == w or g.endswith(" " + w) or g.startswith(w + " or ") or w.endswith(" " + g) and len(g.split()) >= 2
 
 
 def author_ok(want: str, got: list[str] | str | None) -> bool:
@@ -164,6 +169,16 @@ def plain(img) -> bool:
     return (hi or 0) - (lo or 0) < 25
 
 
+def blank(img) -> bool:
+    """True for a page that is almost all one colour: Google's "reproduction of a library book" notice, an
+    empty endpaper, a grey placeholder. A real cover is never 88% a single flat colour."""
+    small = img.convert("L").resize((60, 90))
+    hist = small.histogram()
+    mode = max(range(256), key=lambda v: hist[v])
+    near = sum(hist[max(0, mode - 10):mode + 11])
+    return near / (60 * 90) > 0.88
+
+
 def measure(url: str, scan: bool = False) -> float | None:
     """Width / height of a real picture at least 100 px wide; None for placeholders, 1x1 pixels and failures.
     scan=True (Internet Archive) also refuses a blank binding, which is what many old scans start with."""
@@ -175,7 +190,7 @@ def measure(url: str, scan: bool = False) -> float | None:
     try:
         img = Image.open(io.BytesIO(body))
         w, h = img.size
-        if scan and plain(img):
+        if blank(img) or (scan and plain(img)):
             return None
     except Exception:  # noqa: BLE001
         return None
@@ -382,6 +397,17 @@ def candidates() -> list[dict]:
     for m in marathons:
         author = "" if m.get("shelf") == "Scripture" else (m.get("tradition") or "")
         out.append({"key": f"m:{m['id']}", "q": m["title"], "a": author})
+    # A read-a-thon of a catalog book uses that book's identity (its Open Library work, cover and Wikidata
+    # item), so the two always find the same cover. Searching separately is how the Frankenstein read-a-thon
+    # fell through to an old scan while the catalog's Frankenstein had a 2022 edition.
+    by_title = {}
+    for c in out:
+        if not c["key"].startswith("m:"):
+            by_title.setdefault(norm(c["q"]), c)
+    for c in out:
+        b = by_title.get(norm(c["q"])) if c["key"].startswith("m:") else None
+        if b and author_ok(c["a"], b["a"]):
+            c["book"] = b["key"]
     keys = {c["key"] for c in out}
     for k, h in hints.items():  # a read-a-thon on its way (hinted before it is in marathons.json)
         if k.startswith("m:") and k not in keys:
@@ -390,6 +416,11 @@ def candidates() -> list[dict]:
         h = hints.get(c["key"]) or {}
         c.update({k: h[k] for k in ("q", "a", "wd", "olWork") if k in h})
         c["theme"], c["url"], c["none"], c["sources"] = h.get("theme"), h.get("url"), h.get("none", False), h.get("sources")
+    books_by_key = {c["key"]: c for c in out}
+    for c in out:  # after hints, so a hint on the catalog book reaches its read-a-thon too
+        b = books_by_key.get(c.pop("book", None) or "")
+        if b and c["key"] not in hints:
+            c.update({k: b.get(k) for k in ("c", "olWork", "wd")})
     return out
 
 
