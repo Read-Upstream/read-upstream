@@ -6,6 +6,7 @@ import { createHash, randomBytes, randomUUID, timingSafeEqual } from "crypto";
 import type { Chapter, ChapterWithMeetings, Meeting, Notes, Results } from "./types";
 import { SEED_CHAPTERS, SEED_MEETINGS } from "./seed";
 import { UNDATED } from "./dates";
+import { bookCover } from "./books";
 
 /**
  * Data access. On Vercel this talks to Supabase with the service role key, which
@@ -460,6 +461,8 @@ async function assemble(chapter: ChapterRow): Promise<ChapterWithMeetings> {
       const n = notes.find((x) => x.meeting_id === m.id);
       return {
         ...m,
+        // One cover per book, site-wide: the catalog's when it has the title, else the one saved with the meeting.
+        book_cover_url: m.book_title ? bookCover(m.book_title, m.book_cover_url) : m.book_cover_url,
         date_precision: m.date_precision ?? "day",
         club_rating: m.club_rating == null ? null : Number(m.club_rating),
         imported: Boolean(m.imported),

@@ -291,6 +291,10 @@ def candidates() -> list[dict]:
         tradition = m.get("tradition") or ""
         author = "" if m.get("shelf") == "Scripture" else tradition
         out.append({"key": f"m:{m['id']}", "q": m["title"], "a": author, "isbn": None, "ol": None, "wd": None})
+    keys = {c["key"] for c in out}
+    for k, h in hints.items():  # a read-a-thon on its way (hinted before it is in marathons.json)
+        if k.startswith("m:") and k not in keys:
+            out.append({"key": k, "q": h.get("q", k[2:]), "a": "", "isbn": None, "ol": None, "wd": None})
     for c in out:
         h = hints.get(c["key"]) or {}
         c["q"] = h.get("q", c["q"])

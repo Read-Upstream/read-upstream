@@ -28,6 +28,7 @@ import { AudienceIcon, PinIcon, RecordIcon, ShelfIcon } from "@/components/ClubI
 import { homepageClubs } from "@/lib/db";
 import { todayISO } from "@/lib/dates";
 import { catalogCover, cachedCover } from "@/lib/covers";
+import { bookCover } from "@/lib/books";
 import { UsMap, projectUS, type MapDot, type MapPin } from "@/components/UsMap";
 import { listedMarathonEvents } from "@/lib/marathon-events";
 import { AUDIENCE_LABEL, cityOf } from "@/lib/clubs";
@@ -405,7 +406,7 @@ export default async function Home() {
             label={`Quotes from ${BOOK.title}`}
             cover={
               <a href={BOOK.url} aria-label={`${BOOK.title} by ${BOOK.author}`}>
-                <Cover src={BOOK.cover} title={BOOK.title} author={BOOK.author} className="w-28 text-[12px] shadow-md sm:w-36" />
+                <Cover src={bookCover(BOOK.title, BOOK.cover)} title={BOOK.title} author={BOOK.author} className="w-28 text-[12px] shadow-md sm:w-36" />
               </a>
             }
             slides={[

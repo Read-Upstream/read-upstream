@@ -8,7 +8,7 @@ import "server-only";
  * cover, subjects) come from Open Library and are cached in public.book_lookups, filled in the background.
  */
 import { cache } from "react";
-import { BOOKS, bookByTitle, slugify, titleKey, type Book } from "@/lib/books";
+import { BOOKS, bookByTitle, bookCover, slugify, titleKey, type Book } from "@/lib/books";
 import { CLUB_READS } from "@/data/club-reads";
 import { getChapters, loadLocal, serviceClient } from "@/lib/db";
 import { clubFacts, genreFromSubjects, type Facts } from "@/lib/catalog-facts";
@@ -84,7 +84,7 @@ export const clubCatalog = cache(async (): Promise<{ listed: Set<number>; added:
   for (const c of chapters)
     for (const m of c.meetings)
       if (m.book_title) seen.push({ t: m.book_title, a: m.book_author ?? "", cover: m.book_cover_url, club: c.id, date: m.date });
-  for (const r of CLUB_READS) seen.push({ t: r.t, a: r.a, cover: r.cover ?? null, club: r.club, date: `${r.year}-01-01` });
+  for (const r of CLUB_READS) seen.push({ t: r.t, a: r.a, cover: bookCover(r.t, r.cover), club: r.club, date: `${r.year}-01-01` });
   seen.push(...(await proposalTitles().catch(() => [])));
 
   const listed = new Set<number>();
