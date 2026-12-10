@@ -7,6 +7,7 @@
 //  - one-off versions of the shared patterns on /design-system#standards: a text size on a <Cover>, a
 //    hand-made small ghost button, a clickable or choosable card built by hand, a <details> that isn't a
 //    .disclosure, and force-dynamic on a page that every visitor sees the same way
+//  - a placeholder that could pass for a real answer, or a field prefilled with one (/design-system#placeholders)
 // Exempt a line with a `token-exempt` comment that says why.
 import { readFileSync, readdirSync, statSync } from "node:fs";
 import { join } from "node:path";
@@ -60,6 +61,18 @@ const DETAILS_OK = new Set([
   "src/app/developers/apps/AppForms.tsx", // becomes the Saved, then Edit pattern
 ]);
 
+/** A placeholder is an example ("e.g. …"), says what to type, or shows the usual value a blank field falls back to. */
+const PLACEHOLDER_OK = /^(?:e\.g\.(?:\s|\\n)|Usual: |Search |Start typing|Title or author|Add your own|First name|Author \(optional\))/;
+function placeholderProblem(line) {
+  for (const m of line.matchAll(/placeholder=(?:"([^"]*)"|\{([^}]*)\})/g)) {
+    const texts = m[1] !== undefined ? [m[1]] : [...m[2].matchAll(/"([^"]*)"|`([^`$]*)/g)].map((x) => x[1] ?? x[2]);
+    const bad = texts.find((t) => t && !PLACEHOLDER_OK.test(t));
+    if (bad !== undefined) return `placeholder "${bad}" could pass for a real answer: start an example with "e.g. "`;
+  }
+  if (/defaultValue=\{[^}]*\?\?\s*["`'][^"`']/.test(line)) return "field prefilled with a made-up answer: leave it empty and put an \"e.g.\" example in the placeholder";
+  return null;
+}
+
 const files = [];
 (function walk(d) {
   for (const f of readdirSync(d)) {
@@ -78,6 +91,14 @@ for (const f of files) {
       console.error(`${f}:${i + 1}: a page everyone sees the same way is cached: use \`export const revalidate = 60\`, not force-dynamic\n    ${line.trim()}`);
       bad++;
       return;
+    }
+    if (f.endsWith(".tsx")) {
+      const why = placeholderProblem(line);
+      if (why) {
+        console.error(`${f}:${i + 1}: ${why} (/design-system#placeholders)\n    ${line.trim().slice(0, 140)}`);
+        bad++;
+        return;
+      }
     }
     for (const [re, why] of checks) {
       if (re.source.includes("<details") && DETAILS_OK.has(f)) continue;

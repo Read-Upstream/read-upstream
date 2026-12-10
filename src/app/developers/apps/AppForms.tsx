@@ -29,7 +29,7 @@ function Fields({ app }: { app?: App }) {
       </label>
       <label className="block">
         <span className="font-semibold">Website</span>
-        <input name="homepage" type="url" placeholder="https://" defaultValue={app?.homepage ?? ""} className="field mt-1" />
+        <input name="homepage" type="url" placeholder="e.g. https://yourapp.com" defaultValue={app?.homepage ?? ""} className="field mt-1" />
       </label>
       <label className="block">
         <span className="font-semibold">Redirect URIs</span>
@@ -39,7 +39,7 @@ function Fields({ app }: { app?: App }) {
       <label className="block">
         <span className="font-semibold">Webhook URL (optional)</span>
         <span className="block text-sm text-fg-muted">We&rsquo;ll POST members&rsquo; activity here, signed with your secret.</span>
-        <input name="webhook_url" type="url" placeholder="https://" defaultValue={app?.webhook_url ?? ""} className="field mt-1" />
+        <input name="webhook_url" type="url" placeholder="e.g. https://yourapp.com/webhooks/read-upstream" defaultValue={app?.webhook_url ?? ""} className="field mt-1" />
       </label>
     </div>
   );

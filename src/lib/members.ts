@@ -433,3 +433,96 @@ export async function setRemindersOn(personId: string, on: boolean) {
     if (p) p.email_reminders = on;
   });
 }
+
+// ---------- Your account ----------
+
+export async function setName(personId: string, name: string) {
+  const db = serviceClient();
+  if (db) {
+    must(await db.from("people").update({ name }).eq("id", personId));
+    return;
+  }
+  await mutate((l) => {
+    const p = l.people?.find((x) => x.id === personId);
+    if (p) p.name = name;
+  });
+}
+
+/** Changes the sign-in email. "exists" when another account already uses it. */
+export async function setEmail(personId: string, email: string): Promise<"ok" | "exists"> {
+  const other = await personByEmail(email);
+  if (other && other.id !== personId) return "exists";
+  const db = serviceClient();
+  if (db) {
+    const { error } = await freshAuthClient()!.auth.admin.updateUserById(personId, { email, email_confirm: true });
+    if (error) {
+      if (/already|registered|exists/i.test(error.message)) return "exists";
+      throw new Error(error.message);
+    }
+    must(await db.from("people").update({ email }).eq("id", personId));
+    return "ok";
+  }
+  const r = await mutate((l) => {
+    if (l.people?.some((x) => x.email === email && x.id !== personId)) return "exists";
+    const p = l.people?.find((x) => x.id === personId);
+    if (p) p.email = email;
+    return "ok";
+  });
+  return r === "exists" ? "exists" : "ok";
+}
+
+/** Sets a new password and signs the person out everywhere (the caller starts a fresh session here). */
+export async function setPassword(personId: string, password: string) {
+  const db = serviceClient();
+  if (db) {
+    const { error } = await freshAuthClient()!.auth.admin.updateUserById(personId, { password });
+    if (error) throw new Error(error.message);
+    await db.from("sessions").delete().eq("person_id", personId);
+    return;
+  }
+  await mutate((l) => {
+    const p = l.people?.find((x) => x.id === personId);
+    if (p) p.password_hash = hashPassword(password);
+    l.sessions = (l.sessions ?? []).filter((s) => s.person_id !== personId);
+  });
+}
+
+/**
+ * Deletes the account and everything tied to it: memberships, RSVPs, reviews, attendance, votes, email settings,
+ * connected apps. Things the person made for others stay without their name (the database sets those links to
+ * null): questions they asked, books they proposed, emails they sent to a club, read-a-thons they organized.
+ * Clubs and read-a-thons are run from their organizer links, so they keep working.
+ */
+export async function deleteAccount(personId: string) {
+  const db = serviceClient();
+  if (db) {
+    must(await db.from("people").delete().eq("id", personId)); // cascades and set-nulls (see the migrations)
+    const { error } = await freshAuthClient()!.auth.admin.deleteUser(personId);
+    if (error && !/not.?found/i.test(error.message)) throw new Error(error.message);
+    return;
+  }
+  // Local development store: the same cascade by hand.
+  const SET_NULL = new Set(["proposals", "meeting_questions"]);
+  await mutate((l) => {
+    const rec = l as unknown as Record<string, unknown>;
+    for (const [table, rows] of Object.entries(rec)) {
+      if (!Array.isArray(rows)) continue;
+      if (table === "people") {
+        rec[table] = rows.filter((r) => (r as { id?: string }).id !== personId);
+        continue;
+      }
+      const kept = [];
+      for (const r of rows as Record<string, unknown>[]) {
+        if (r === null || typeof r !== "object") {
+          kept.push(r);
+          continue;
+        }
+        const mine = r.person_id === personId || r.owner_id === personId || r.to_person === personId;
+        if (mine && !SET_NULL.has(table)) continue;
+        for (const k of ["person_id", "sender_id", "host_id", "organizer_id", "auto_sender_id"]) if (r[k] === personId) r[k] = null;
+        kept.push(r);
+      }
+      rec[table] = kept;
+    }
+  });
+}

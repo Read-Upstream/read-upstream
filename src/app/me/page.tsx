@@ -16,6 +16,7 @@ import type { Audience } from "@/lib/types";
 import { AudienceIcon } from "@/components/ClubIcons";
 import { EventRow } from "@/components/EventRow";
 import { ShareReview } from "./ShareReview";
+import { AccountSettings } from "./AccountSettings";
 import { HomeScreenSteps } from "@/components/HomeScreenSteps";
 import { getChapter } from "@/lib/db";
 import { detailsFor, historyOf, myRsvps, type Answer } from "@/lib/meetings";
@@ -278,6 +279,8 @@ export default async function Me() {
           })}
         </ul>
       </section>
+
+      <AccountSettings name={me.name} email={me.email} />
 
       <div className="mt-10">
         <HomeScreenSteps />

@@ -3,12 +3,20 @@
 import { useState, useTransition } from "react";
 import { useRouter } from "next/navigation";
 import { startClub, type StartState } from "@/app/club-actions";
-import { AUDIENCES, isKidsClub, suggestName } from "@/lib/clubs";
-import { AudienceIcon } from "@/components/ClubIcons";
+import { isKidsClub, suggestName } from "@/lib/clubs";
+import { AudiencePicker, OptionCards, OrganizerEmail } from "@/components/FormChoices";
 import { rememberKey } from "@/lib/organizer-key";
 import { ClubBenefits } from "@/components/ClubBenefits";
-import Link from "next/link";
 import type { Audience } from "@/lib/types";
+
+const KINDS = [
+  ["new", "A new club", "We'll help you start one from scratch."],
+  ["existing", "A club that already meets", "Keep your name and schedule. Bring your past books and members."],
+] as const;
+const MEETS = [
+  ["in_person", "In person", "At a home, library, church or anywhere you gather."],
+  ["online", "Online", "By video call: Zoom, Google Meet or any link. Members can be anywhere."],
+] as const;
 
 export function StartForm({ initialKind = "new" }: { initialKind?: "new" | "existing" }) {
   // A plain submit handler (not a form action) so a validation error never clears what was typed.
@@ -43,20 +51,8 @@ export function StartForm({ initialKind = "new" }: { initialKind?: "new" | "exis
     <form onSubmit={submit} className="space-y-8" noValidate>
       <fieldset>
         <legend className="serif text-heading">Is your club new?</legend>
-        <div className="mt-3 grid gap-3 sm:grid-cols-2">
-          {([
-            ["new", "A new club", "We'll help you start one from scratch."],
-            ["existing", "A club that already meets", "Keep your name and schedule. Bring your past books and members."],
-          ] as const).map(([id, label, blurb]) => (
-            <label
-              key={id}
-              className="option-card flex flex-col gap-1 px-4 py-4"
-            >
-              <input type="radio" name="kind" value={id} className="sr-only" checked={kind === id} onChange={() => setKind(id)} />
-              <span className="font-semibold">{label}</span>
-              <span className="text-sm leading-snug text-fg-muted">{blurb}</span>
-            </label>
-          ))}
+        <div className="mt-3">
+          <OptionCards name="kind" options={KINDS} value={kind} onChange={setKind} />
         </div>
       </fieldset>
 
@@ -69,7 +65,7 @@ export function StartForm({ initialKind = "new" }: { initialKind?: "new" | "exis
               <input
                 id="name"
                 name="name"
-                placeholder="Man Book Club"
+                placeholder="e.g. Man Book Club"
                 maxLength={80}
                 className="field"
                 aria-invalid={err?.field === "name" || undefined}
@@ -84,31 +80,7 @@ export function StartForm({ initialKind = "new" }: { initialKind?: "new" | "exis
         </fieldset>
       )}
 
-      <fieldset>
-        <legend className="serif text-heading">Who is it for?</legend>
-        <div className="mt-3 grid grid-cols-2 gap-3 sm:grid-cols-3">
-          {AUDIENCES.map((a) => (
-            <label
-              key={a.id}
-              className="option-card flex flex-col items-center gap-1 px-2 py-4 text-center has-[:checked]:bg-page"
-            >
-              <input
-                type="radio"
-                name="audience"
-                value={a.id}
-                className="sr-only"
-                checked={audience === a.id}
-                onChange={() => setAudience(a.id)}
-                required
-              />
-              <AudienceIcon audience={a.id} size={52} />
-              <span className="font-semibold">{a.label}</span>
-              <span className="text-xs leading-snug text-fg-muted">{a.blurb}</span>
-            </label>
-          ))}
-        </div>
-        {err?.field === "audience" && <p role="alert" className="mt-2 font-semibold">{err.message}</p>}
-      </fieldset>
+      <AudiencePicker value={audience} onChange={setAudience} error={err?.field === "audience" ? err.message : undefined} />
 
       {kids && (
         <div className="card space-y-4 border-accent p-5">
@@ -129,28 +101,14 @@ export function StartForm({ initialKind = "new" }: { initialKind?: "new" | "exis
           {err?.field === "parent" && <p role="alert" className="font-semibold">{err.message}</p>}
           <div>
             <label htmlFor="ages" className="label">Kids&rsquo; ages (optional)</label>
-            <input id="ages" name="ages" placeholder="Ages 8 to 12" maxLength={40} className="field sm:max-w-xs" />
+            <input id="ages" name="ages" placeholder="e.g. Ages 8 to 12" maxLength={40} className="field sm:max-w-xs" />
           </div>
         </div>
       )}
 
       <fieldset className="space-y-4">
         <legend className="serif text-heading">Where?</legend>
-        <div className="grid gap-3 sm:grid-cols-2">
-          {([
-            ["in_person", "In person", "At a home, library, church or anywhere you gather."],
-            ["online", "Online", "By video call: Zoom, Google Meet or any link. Members can be anywhere."],
-          ] as const).map(([id, label, blurb]) => (
-            <label
-              key={id}
-              className="option-card flex flex-col gap-1 px-4 py-4"
-            >
-              <input type="radio" name="meets" value={id} className="sr-only" checked={online === (id === "online")} onChange={() => setOnline(id === "online")} />
-              <span className="font-semibold">{label}</span>
-              <span className="text-sm leading-snug text-fg-muted">{blurb}</span>
-            </label>
-          ))}
-        </div>
+        <OptionCards name="meets" options={MEETS} value={online ? "online" : "in_person"} onChange={(v) => setOnline(v === "online")} />
         <div className="grid gap-4 sm:grid-cols-[1fr_10rem]">
           <div>
             <label htmlFor="town" className="label">
@@ -159,7 +117,6 @@ export function StartForm({ initialKind = "new" }: { initialKind?: "new" | "exis
             <input
               id="town"
               name="town"
-              placeholder="New York City, NY"
               autoComplete="address-level2"
               maxLength={80}
               value={town}
@@ -182,26 +139,7 @@ export function StartForm({ initialKind = "new" }: { initialKind?: "new" | "exis
         </p>
       </fieldset>
 
-      <div>
-        <label htmlFor="email" className="label">Your email</label>
-        <input
-          id="email"
-          name="email"
-          type="email"
-          autoComplete="email"
-          maxLength={254}
-          required
-          aria-describedby="email-help"
-          aria-invalid={err?.field === "email" || undefined}
-          className="field sm:max-w-md"
-        />
-        {err?.field === "email" && <p role="alert" className="mt-1 font-semibold">{err.message}</p>}
-        <p id="email-help" className="mt-1 text-sm text-fg-muted">
-          Your club lives on a private organizer link. Your email is how you get it back if you lose it, and how we reach you
-          about your club. Never shown on your page, never shared or sold.{" "}
-          <Link href="/privacy" className="link">Privacy</Link>
-        </p>
-      </div>
+      <OrganizerEmail what="club" error={err?.field === "email" ? err.message : undefined} />
 
       <div aria-hidden="true" className="absolute -left-[9999px]">
         <label htmlFor="website">Leave this empty</label>
