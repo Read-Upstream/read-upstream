@@ -10,6 +10,10 @@ const nextConfig: NextConfig = {
       },
     },
   },
+  async redirects() {
+    // A duplicate Provo page; the club lives at /c/provo-dads (migration 0015).
+    return [{ source: "/c/provo-dads-2/:path*", destination: "/c/provo-dads/:path*", permanent: false }];
+  },
   async headers() {
     return [
       {
