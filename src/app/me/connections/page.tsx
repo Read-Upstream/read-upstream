@@ -88,7 +88,7 @@ export default async function Connections({ searchParams }: { searchParams: Prom
           </p>
           <section className="card mt-6 p-5">
             <h2 className="text-subheading serif">What gets shared</h2>
-            <ul className="mt-2 list-disc space-y-1 pl-5">
+            <ul className="mt-2 list-fish space-y-1">
               {TOPICS.filter((t) => t.on).map((t) => (
                 <li key={t.id}>{t.label}</li>
               ))}
@@ -195,7 +195,7 @@ function OtherApps({ grants }: { grants: Grants }) {
               <li key={g.id} className="card p-5">
                 <p className="serif text-subheading">{g.app.name}</p>
                 {g.app.homepage && <p className="text-sm text-fg-muted">{new URL(g.app.homepage).host}</p>}
-                <ul className="mt-2 list-disc pl-5 text-sm">
+                <ul className="mt-2 list-fish text-sm">
                   {g.scopes.filter(isScope).map((s) => (
                     <li key={s}>{SCOPES[s].label}</li>
                   ))}

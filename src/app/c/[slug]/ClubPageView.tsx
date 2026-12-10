@@ -1,4 +1,5 @@
 import type { ReactNode } from "react";
+import type { Take } from "@/lib/meetings";
 import Link from "next/link";
 import { ClubSignup } from "./ClubSignup";
 import { RecordOpener } from "./RecordOpener";
@@ -36,11 +37,13 @@ export type ClubPageViewProps = {
   /** Members only: where exactly the next meeting is. */
   nextAddress: string | null;
   nextRsvp: { mine: string | null; count: { yes: number } } | null;
+  /** What members who finished each past book thought (takesFor). */
+  takes?: Record<string, Take[]>;
   /** The members' area (proposals, invites). Rendered by the route, which has the person. */
   memberArea?: ReactNode;
 };
 
-export function ClubPageView({ c: club, signedIn, role, member, nextDetails: details, nextAddress, nextRsvp, memberArea }: ClubPageViewProps) {
+export function ClubPageView({ c: club, signedIn, role, member, nextDetails: details, nextAddress, nextRsvp, memberArea, takes }: ClubPageViewProps) {
   // Visitors see the city and the month; the venue, schedule and times are for members.
   const c = member ? club : publicClub(club);
   const nextDetails = member ? details : null;
@@ -196,7 +199,6 @@ export function ClubPageView({ c: club, signedIn, role, member, nextDetails: det
           <div className="mt-4">
             <BookCarousel
               label="Our shelf"
-              bleed={false}
               drift
               center={0}
               books={past.map((m) => ({
@@ -219,13 +221,8 @@ export function ClubPageView({ c: club, signedIn, role, member, nextDetails: det
       <div className="mt-10 grid gap-8 @xl:grid-cols-2">
         {c.criteria.length > 0 && <section aria-labelledby="criteria">
           <h2 id="criteria" className="text-heading">How we choose books</h2>
-          <ul className="mt-3 space-y-2">
-            {c.criteria.map((x) => (
-              <li key={x} className="flex gap-2">
-                <span aria-hidden="true" className="mt-2.5 h-0.5 w-3 shrink-0 bg-accent" />
-                <span>{x}</span>
-              </li>
-            ))}
+          <ul className="list-fish mt-3 space-y-2">
+            {c.criteria.map((x) => <li key={x}>{x}</li>)}
           </ul>
         </section>}
         {c.format.length > 0 && <section aria-labelledby="format">
@@ -262,6 +259,7 @@ export function ClubPageView({ c: club, signedIn, role, member, nextDetails: det
                 </Link>
                 <div className="mt-4 border-t border-line pt-4">
                   <MeetingRecord m={m} />
+                  {takes?.[m.id]?.length ? <Takes takes={takes[m.id]} /> : null}
                 </div>
               </li>
             ),
@@ -286,6 +284,26 @@ export function ClubPageView({ c: club, signedIn, role, member, nextDetails: det
           · Running this club? <a href={`/c/${c.slug}/organize`} className="link">Edit club</a>
         </p>
       )}
+    </div>
+  );
+}
+
+/** Each finished member's stars and review under a past book. */
+function Takes({ takes }: { takes: Take[] }) {
+  return (
+    <div className="mt-4">
+      <h4 className="eyebrow mb-2">What members thought</h4>
+      <ul className="space-y-3">
+        {takes.map((t, i) => (
+          <li key={i}>
+            <p className="flex flex-wrap items-center gap-x-2 gap-y-1">
+              <span className="font-semibold">{t.by ?? "A member"}</span>
+              {t.stars ? <Stars value={t.stars} size={14} label={`${t.stars} out of 5`} /> : null}
+            </p>
+            {t.review && <p className="serif mt-0.5 max-w-reading text-lg leading-snug">&ldquo;{t.review}&rdquo;</p>}
+          </li>
+        ))}
+      </ul>
     </div>
   );
 }

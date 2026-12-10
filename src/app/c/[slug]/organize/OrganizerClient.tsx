@@ -1,5 +1,6 @@
 "use client";
 
+import { EditActions, Fact, SavedFacts } from "@/components/Saved";
 import { useEffect, useMemo, useState, useSyncExternalStore, useTransition } from "react";
 import Link from "next/link";
 import QRCode from "qrcode";
@@ -14,6 +15,7 @@ import {
   saveMeetingAction,
   setRole,
   setWhoCanInvite,
+  setInvitePrompt,
   setBookPicking,
   setMix,
   setProposalCap,
@@ -874,7 +876,52 @@ function MeetingEditor({
   );
 }
 
+/** Club page details: saved, they read as facts; the form opens only from Edit (design system: Saved, then edit). */
 function Details({ auth, view, setView }: { auth: Auth; view: OrganizerView; setView: (v: OrganizerView) => void }) {
+  const [editing, setEditing] = useState(false);
+  const c = view.chapter;
+  const kids = isKidsClub(c.audience);
+  return (
+    <section className="mt-10" aria-labelledby="details">
+      <div className="flex items-center gap-2">
+        <ShelfIcon size={28} />
+        <h2 id="details" className="text-heading">Club page details</h2>
+      </div>
+      {editing ? (
+        <DetailsForm auth={auth} view={view} setView={setView} onDone={() => setEditing(false)} />
+      ) : (
+        <SavedFacts className="card mt-4 p-5" onEdit={() => setEditing(true)}>
+          <Fact label="Club name">{c.name}</Fact>
+          <Fact label="How you meet">{c.virtual ? "Online, by video call" : "In person"}</Fact>
+          {!c.virtual && <Fact label="Name of location">{c.place}</Fact>}
+          <Fact label="Town">{c.town}</Fact>
+          {!c.virtual && <Fact label="Address (members only)">{view.address}</Fact>}
+          {c.virtual && <Fact label="Video call link (members only)">{view.videoUrl}</Fact>}
+          {kids && <Fact label="Kids' ages">{c.ages}</Fact>}
+          <Fact label="Meeting since">{c.founded ? monthLabelOf(c.founded) : null}</Fact>
+          <Fact label="When">{c.schedule ? c.schedule : "No set day or time"}</Fact>
+          <Fact label="Show times as">{c.time_format === "24h" ? "24-hour (19:30)" : "12-hour (7:30 PM)"}</Fact>
+          <Fact label="One line about the club" wide>{c.about}</Fact>
+          <Fact label="How you choose books">
+            {c.criteria.length ? <ul className="list-fish space-y-1">{c.criteria.map((x) => <li key={x}>{x}</li>)}</ul> : null}
+          </Fact>
+          <Fact label="How a meeting runs">
+            {c.format.length ? <ol className="list-decimal space-y-1 pl-5">{c.format.map((x) => <li key={x}>{x}</li>)}</ol> : null}
+          </Fact>
+          <Fact label="On What clubs are reading">{view.listed ? (view.shared ? "Shown" : "Shown after your first meeting here that 3 or more people finish and rate") : "Not shown"}</Fact>
+          <Fact label="Email sign-ups on your page">{c.open_signup ? "On" : "Off"}</Fact>
+        </SavedFacts>
+      )}
+    </section>
+  );
+}
+
+function monthLabelOf(iso: string) {
+  const [y, m] = iso.split("-").map(Number);
+  return new Date(Date.UTC(y, (m || 1) - 1, 1)).toLocaleDateString("en-US", { month: "long", year: "numeric", timeZone: "UTC" });
+}
+
+function DetailsForm({ auth, view, setView, onDone }: { auth: Auth; view: OrganizerView; setView: (v: OrganizerView) => void; onDone: () => void }) {
   const c = view.chapter;
   const kids = isKidsClub(c.audience);
   const sched = parseSchedule(c.schedule, c.meeting_time);
@@ -902,11 +949,6 @@ function Details({ auth, view, setView }: { auth: Auth; view: OrganizerView; set
   const act = useAction(auth, setView);
 
   return (
-    <section className="mt-10" aria-labelledby="details">
-      <div className="flex items-center gap-2">
-        <ShelfIcon size={28} />
-        <h2 id="details" className="text-heading">Club page details</h2>
-      </div>
       <form
         className="card mt-4 space-y-5 p-5"
         onSubmit={(e) => {
@@ -923,7 +965,7 @@ function Details({ auth, view, setView }: { auth: Auth; view: OrganizerView; set
             ...(meets.virtual ? {} : { address }),
             ...(noTime ? { noTime: true, weekday: undefined, time: undefined } : {}),
           };
-          act.run(() => saveDetails(auth, input));
+          act.run(() => saveDetails(auth, input), onDone);
         }}
       >
         <div>
@@ -1034,12 +1076,8 @@ function Details({ auth, view, setView }: { auth: Auth; view: OrganizerView; set
           </span>
         </label>
         {act.error && <p role="alert" className="font-semibold">{act.error}</p>}
-        <div className="flex items-center gap-3">
-          <button disabled={act.pending} className="btn-primary">{act.pending ? "Saving…" : "Save changes"}</button>
-          {act.saved && !act.pending && <p role="status" className="text-fg-muted">Saved.</p>}
-        </div>
+        <EditActions pending={act.pending} onCancel={onDone} saveLabel="Save changes" />
       </form>
-    </section>
   );
 }
 
@@ -1130,6 +1168,20 @@ function Members({ auth, view, setView }: { auth: Auth; view: OrganizerView; set
             ))}
           </div>
         </fieldset>
+        <label className="flex cursor-pointer items-start gap-3">
+          <input
+            type="checkbox"
+            checked={view.invitePrompt}
+            onChange={(e) => act.run(() => setInvitePrompt(auth, e.target.checked))}
+            className="check mt-1"
+          />
+          <span>
+            <span className="font-semibold">Encourage participants to invite people</span>
+            <span className="block text-sm text-fg-muted">
+              Shows the &ldquo;Invite someone&rdquo; card on the club page to {view.whoCanInvite === "members" ? "every member" : "organizers"}. Off for a club that wants to stay the size it is.
+            </span>
+          </span>
+        </label>
         <p className="text-sm text-fg-muted">
           Link shared too widely?{" "}
           <button type="button" onClick={() => act.run(() => resetInviteLink(auth))} className="link">

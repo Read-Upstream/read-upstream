@@ -1,4 +1,5 @@
 import Link from "next/link";
+import { Fact, SavedFacts } from "@/components/Saved";
 import type { Metadata } from "next";
 import type { ReactNode } from "react";
 import tokens from "@/design/tokens.json";
@@ -401,6 +402,43 @@ export default function DesignSystem() {
               </div>
             </div>
 
+            <div id="saved-then-edit" className="scroll-mt-6">
+              <h3 className="text-heading">Saved, then edit</h3>
+              <p className="help">
+                Once something is saved it reads as information, never as a form. Show it with <Code>SavedFacts</Code> and{" "}
+                <Code>Fact</Code> (from <Code>@/components/Saved</Code>) and one <strong>Edit</strong> button. Open fields appear only in the
+                Edit view, with Save and Cancel (<Code>EditActions</Code>), and close again when saved. A blank form is fine for
+                something not saved yet. On/off switches that save the moment they change are settings, not forms, and stay as they are.
+              </p>
+              <div className="mt-4">
+                <BothThemes>
+                  <SavedFacts preview>
+                    <Fact label="Club name">Dad Book Club</Fact>
+                    <Fact label="Town">Provo, Utah</Fact>
+                    <Fact label="When">Saturdays at 8 PM, about once a month</Fact>
+                    <Fact label="Meeting since">November 2026</Fact>
+                  </SavedFacts>
+                </BothThemes>
+              </div>
+            </div>
+
+            <div>
+              <h3 className="text-heading">Lists</h3>
+              <p className="help">
+                Bulleted lists use <Code>list-fish</Code>: the salmon fish heading upstream, as on the homepage. Never a hyphen,
+                dash or disc bullet (lint fails on them). Steps in order stay numbered.
+              </p>
+              <div className="mt-4">
+                <BothThemes>
+                  <ul className="list-fish space-y-2">
+                    <li>On Audible, 8 to 18 hours long</li>
+                    <li>Fiction welcome</li>
+                    <li>Ties back to fatherhood or manhood</li>
+                  </ul>
+                </BothThemes>
+              </div>
+            </div>
+
             <div>
               <h3 className="text-heading">Chips and segmented controls</h3>
               <p className="help">
@@ -548,7 +586,7 @@ export default function DesignSystem() {
               </figure>
             </div>
           </BothThemes>
-          <ul className="mt-6 max-w-2xl list-disc space-y-1 pl-5 text-sm text-fg-muted">
+          <ul className="mt-6 max-w-2xl list-fish space-y-1 text-sm text-fg-muted">
             <li>Book covers are the main imagery. No stock photos of people.</li>
             <li>
               <Code>&lt;Cover&gt;</Code> has three frames: <strong>portrait</strong> (2:3, most books), <strong>square</strong> (many picture

@@ -335,7 +335,7 @@ export function KidsNotesModule({ ctx }: ModuleProps) {
   return (
     <div className="card p-5">
       <h3 className="text-subheading">Before you read it with kids</h3>
-      <ul className="mt-3 list-disc space-y-2 pl-5">
+      <ul className="mt-3 list-fish space-y-2">
         {g.kids.notes.map((n) => <li key={n}>{n}</li>)}
       </ul>
     </div>
@@ -491,7 +491,7 @@ export function QuestionsModule({ ctx, titled = true }: ModuleProps & { titled?:
         {g.discussion.map((grp) => (
           <section key={grp.title} className="card p-5">
             <h4 className="serif text-subheading">{grp.title}</h4>
-            <ul className="mt-3 list-disc space-y-2 pl-5">
+            <ul className="mt-3 list-fish space-y-2">
               {grp.questions.map((q) => <li key={q}>{q}</li>)}
             </ul>
           </section>
@@ -527,7 +527,7 @@ export function ClubQuestionsModule({ ctx }: ModuleProps) {
             <p className="text-sm text-fg-muted">
               {c.href ? <Link href={c.href} className="link">{c.club}</Link> : c.club}{c.place ? ` · ${c.place}` : ""} · {c.year}
             </p>
-            <ul className="mt-2 list-disc space-y-1 pl-5">{c.questions.slice(0, 6).map((q) => <li key={q}>{q}</li>)}</ul>
+            <ul className="mt-2 list-fish space-y-1">{c.questions.slice(0, 6).map((q) => <li key={q}>{q}</li>)}</ul>
           </li>
         ))}
       </ul>
@@ -786,7 +786,7 @@ export function AboutModule({ ctx }: ModuleProps) {
         {an && (
           <>
             <h3 className="text-subheading">How we measured</h3>
-            <ul className="mt-2 list-disc space-y-1 pl-5 text-sm">
+            <ul className="mt-2 list-fish space-y-1 text-sm">
               <li>Reading time at 250 words a minute; read-aloud at 150.</li>
               <li>Reading level: Flesch&ndash;Kincaid grade over all {an.sentences.toLocaleString()} sentences.</li>
               <li>Rare words: share of words used less than once per million words of modern English (wordfreq).</li>

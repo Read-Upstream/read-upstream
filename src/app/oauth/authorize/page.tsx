@@ -63,7 +63,7 @@ export default async function Authorize({ searchParams }: { searchParams: Promis
       )}
       <section className="card mt-6 p-5">
         <h2 className="serif text-subheading">{app.name} will be able to</h2>
-        <ul className="mt-2 list-disc space-y-1 pl-5">
+        <ul className="mt-2 list-fish space-y-1">
           <li>See your name</li>
           {scopes.map((s) => (
             <li key={s}>{SCOPES[s].label}</li>

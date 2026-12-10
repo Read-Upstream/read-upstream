@@ -166,7 +166,8 @@ export function BookCarousel({
         tabIndex={0}
         className={`overflow-x-auto pb-3 [scrollbar-width:none] focus-visible:outline-2 focus-visible:outline-accent ${ready ? "opacity-100" : "opacity-0"} transition-opacity duration-300`}
       >
-        <ol className="flex w-max gap-4 px-2">
+        {/* Edge to edge but only a few books: start them where the page's text starts, not at the window's edge. */}
+        <ol className={`flex w-max gap-4 ${fits && bleed ? "pr-2 pl-[max(1rem,calc((100vw_-_var(--container-page))_/_2_+_1rem))]" : "px-2"}`}>
           {(fits ? [1] : [0, 1, 2]).flatMap((c) =>
             books.map((b, i) => (
               <li
@@ -202,7 +203,11 @@ export function BookCarousel({
 function BookBody({ b }: { b: CarouselBook }) {
   const body = (
     <>
-      <Cover src={b.src} title={b.t} author={b.a} className="w-full text-[10px]" />
+      {/* Every cover sits on one baseline, the bottom of a 2:3 box, so the text under square and wide
+          covers lines up with the rest of the row. */}
+      <div className="flex aspect-[2/3] w-full flex-col justify-end">
+        <Cover src={b.src} title={b.t} author={b.a} className="w-full text-[10px]" />
+      </div>
       <p className="mt-2 line-clamp-2 min-h-[2.5em] leading-tight text-fg" title={b.a ? `${b.t}, ${b.a}` : b.t}>
         <span className="font-semibold">{b.t}</span>
         {b.a && <span className="text-fg-muted"> {b.a}</span>}
