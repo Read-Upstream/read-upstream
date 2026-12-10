@@ -5,6 +5,9 @@ import { EventForm } from "@/app/read-a-thons/invite/EventForm";
 import { EventInviteView } from "@/app/read-a-thons/e/[slug]/EventInviteView";
 import { EventOrganizer } from "@/app/read-a-thons/e/[slug]/organize/EventOrganizer";
 import type { Marathon } from "@/lib/marathons";
+import { marathonCover } from "@/lib/marathon-events";
+import { seasonSaturdays } from "@/lib/seasons";
+import { MarathonIntro } from "@/app/read-a-thons/[id]/MarathonIntro";
 import { DEFAULT_RULES, type EventDetails, type Response } from "@/lib/marathon-event-types";
 
 /**
@@ -13,16 +16,10 @@ import { DEFAULT_RULES, type EventDetails, type Response } from "@/lib/marathon-
  * the demo changes whenever the app does. Only the example answers are made up, and nothing is saved.
  */
 
-/** The next three Saturdays that are at least a week away: the date options on the sample invite. */
-function sampleDates(now: Date) {
-  const d = new Date(Date.UTC(now.getUTCFullYear(), now.getUTCMonth(), now.getUTCDate() + 7));
-  d.setUTCDate(d.getUTCDate() + ((6 - d.getUTCDay() + 7) % 7));
-  return [0, 7, 14].map((k) => new Date(d.getTime() + k * 864e5).toISOString().slice(0, 10));
-}
-
 function sample(m: Marathon, now: Date) {
   const preset = m.presets[0];
-  const dates = sampleDates(now);
+  // Date options never fall after the holiday (A Christmas Carol: the three Saturdays before Christmas). Past dates are fine here.
+  const dates = seasonSaturdays(m.season, now);
   const details: EventDetails = {
     marathonId: m.id,
     presetId: preset.id,
@@ -82,23 +79,23 @@ function Stage({ n, title, body, children }: { n: number; title: string; body: s
   );
 }
 
-export function ReadathonJourney({ m, now = new Date() }: { m: Marathon; now?: Date }) {
+export async function ReadathonJourney({ m, now = new Date() }: { m: Marathon; now?: Date }) {
   const { details, responses } = sample(m, now);
+  const cover = await marathonCover(m).catch(() => null);
   const slug = "example";
   return (
     <ol className="grid justify-center gap-x-10 gap-y-14 md:grid-cols-2">
-      <Stage n={1} title="Pick a book, plan the day" body="Set your times and breaks. Every chunk gets a done-by time, ready to print as a wall chart.">
-        <DemoPhone label={`Example: planning a ${m.title} read-a-thon on a phone`}>
+      <Stage n={1} title="Pick a book, get the plan" body="Every book is cut into reading chunks, each with a done-by time. Print it as a wall chart.">
+        <DemoPhone label={`Example: the ${m.title} read-a-thon page and its wall chart, on a phone`}>
           <div className="px-4 py-6">
-            <p className="eyebrow">Read-a-thons · {m.tradition}</p>
-            <p className="serif mt-2 text-title">{m.title}</p>
-            <div className="mt-6">
-              <Planner m={m} />
+            <MarathonIntro m={m} />
+            <div className="mt-8">
+              <Planner m={m} chartOnly />
             </div>
           </div>
         </DemoPhone>
       </Stage>
-      <Stage n={2} title="Make the invite" body="Date options, the place, food, chaperones and house rules. Free, and no account needed.">
+      <Stage n={2} title="Make the invite" body="Pick the format and times, offer a few dates, and add the place, food, chaperones and house rules. No account needed.">
         <DemoPhone label="Example: filling in a read-a-thon invite on a phone">
           <div className="px-4 py-6">
             <p className="serif text-title">Invite people to a read-a-thon</p>
@@ -110,7 +107,7 @@ export function ReadathonJourney({ m, now = new Date() }: { m: Marathon; now?: D
       </Stage>
       <Stage n={3} title="Share one link" body="Families open the invite, say which dates work, who's coming and how they can help.">
         <DemoPhone label="Example: the invite page families see, on a phone">
-          <EventInviteView ev={{ slug, details, finalDate: null, address: null, createdAt: now.toISOString() }} m={m} />
+          <EventInviteView ev={{ slug, details, finalDate: null, address: null, createdAt: now.toISOString() }} m={m} cover={cover} />
         </DemoPhone>
       </Stage>
       <Stage n={4} title="Get the headcount, set the date" body="See every reply in one place, pick the date that works best, and the invite updates itself.">
