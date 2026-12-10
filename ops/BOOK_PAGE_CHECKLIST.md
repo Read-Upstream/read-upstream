@@ -30,9 +30,12 @@ Tick every line. The queue checks the first six from the site's data; the others
    Club-added books take the cover from Open Library through the book lookup.
 4. **Facts.** Author, first publication year and page count are right. Fix a wrong match in
    `data/enrichment/overrides.json` (catalog books) or `CLUB_BOOK_GENRES` (genre of a club-added book).
-5. **Direct store link.** The buy link opens the book's own page at the store (`amazon.com/dp/<ISBN-10 or ASIN>`),
-   never a search. Use the ISBN of a current, in-print edition. Plain link, no affiliate code. Store links are
-   set where the store-links work keeps them (the `amz` and `aud` fields in `src/data/books.json` today).
+5. **Direct store links.** Goodreads, Amazon, StoryGraph and LibraryThing open the book's own page, never a
+   search. The IDs live in `src/data/store-links.json` (keyed by slug: `isbn13`, `isbn10`, `asin`, `goodreads`,
+   `librarything`, `storygraph`); the `store-links` Action fills them from Wikidata and Open Library whenever
+   `books.json` changes on a branch. Check the entry; StoryGraph has no open source, so paste its id
+   (`app.thestorygraph.com/books/<id>`) and any missed or wrong id into `data/store-links/overrides.json`.
+   Plain links, no affiliate code.
 6. **Sources.** At least one source for the facts on the page, listed in the guide's `sources`
    (Open Library work, Wikidata, the publisher or the prize's own site). Link to them; never copy their text.
 7. **Lists.** The page names every list the book is on (automatic for catalog books). A club-added book that
