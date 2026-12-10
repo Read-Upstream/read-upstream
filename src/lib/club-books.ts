@@ -6,11 +6,15 @@ import "server-only";
  *
  * Nothing to keep in sync: the club books are worked out from the club records each time. Facts (year, pages,
  * cover, subjects) come from Open Library and are cached in public.book_lookups, filled in the background.
+ *
+ * Only clubs that have earned a place on the shared pages feed the catalog (see "Shared pages" in db.ts), and a
+ * title from a club that joined after that rule gets a book page only once Open Library finds it, so a made-up
+ * title never becomes a page (Jordan, 10 Dec).
  */
 import { cache } from "react";
 import { BOOKS, bookByTitle, slugify, titleKey, type Book } from "@/lib/books";
 import { CLUB_READS } from "@/data/club-reads";
-import { getChapters, loadLocal, serviceClient } from "@/lib/db";
+import { loadLocal, serviceClient, trustedChapters } from "@/lib/db";
 import { clubFacts, genreFromSubjects, type Facts } from "@/lib/catalog-facts";
 import { CLUB_BOOK_GENRES } from "@/data/club-book-guides";
 
@@ -31,7 +35,7 @@ export type ClubBook = {
   added: string;
 };
 
-type Seen = { t: string; a: string; cover: string | null; club: string; date: string };
+type Seen = { t: string; a: string; cover: string | null; club: string; date: string; vouched?: boolean };
 
 type Lookup = {
   key: string;
@@ -80,12 +84,13 @@ const tidy = (s: string) => s.replace(/\s+/g, " ").trim();
 /** Every book clubs have added: the ones already in the catalog (by id) and the new ones. */
 export const clubCatalog = cache(async (): Promise<{ listed: Set<number>; added: ClubBook[]; pending: Seen[] }> => {
   const seen: Seen[] = [];
-  const chapters = await getChapters().catch(() => []);
-  for (const c of chapters)
+  const chapters = await trustedChapters().catch(() => []);
+  const vouched = new Map(chapters.map((x) => [x.chapter.id, x.approved]));
+  for (const { chapter: c, approved } of chapters)
     for (const m of c.meetings)
-      if (m.book_title) seen.push({ t: m.book_title, a: m.book_author ?? "", cover: m.book_cover_url, club: c.id, date: m.date });
-  for (const r of CLUB_READS) seen.push({ t: r.t, a: r.a, cover: r.cover ?? null, club: r.club, date: `${r.year}-01-01` });
-  seen.push(...(await proposalTitles().catch(() => [])));
+      if (m.book_title) seen.push({ t: m.book_title, a: m.book_author ?? "", cover: m.book_cover_url, club: c.id, date: m.date, vouched: approved });
+  for (const r of CLUB_READS) seen.push({ t: r.t, a: r.a, cover: r.cover ?? null, club: r.club, date: `${r.year}-01-01`, vouched: true });
+  for (const p of await proposalTitles().catch(() => [])) if (vouched.has(p.club)) seen.push({ ...p, vouched: vouched.get(p.club) });
 
   const listed = new Set<number>();
   const groups = new Map<string, Seen[]>();
@@ -121,6 +126,7 @@ export const clubCatalog = cache(async (): Promise<{ listed: Set<number>; added:
     const l = found.get(k);
     if (!l) pending.push({ ...first, a });
     const ok = l?.found ? l : null;
+    if (!ok && !g.some((s) => s.vouched)) continue; // a title Open Library doesn't know, from a newer club: no page
     const subjects = ok?.subjects ?? [];
     added.push({
       key: k,
