@@ -2,6 +2,7 @@ import { parseTime } from "./clubs";
 import { SITE } from "./site";
 import { UNDATED } from "./dates";
 import type { Meeting } from "./types";
+import { zonedInstant } from "./where";
 
 /**
  * One meeting as a calendar event. Shared by "Add to Google Calendar" and the .ics file for Apple and Outlook.
@@ -24,10 +25,11 @@ export type CalendarEvent = {
 
 export function eventFor(
   club: { name: string; slug: string; place: string | null; meeting_time: string | null; time_zone?: string | null },
-  meeting: Pick<Meeting, "id" | "number" | "date" | "book_title" | "book_author">,
+  meeting: Pick<Meeting, "id" | "number" | "date" | "book_title" | "book_author"> & { date_precision?: Meeting["date_precision"] },
   details: { place?: string | null; start_time?: string | null; address?: string | null; video_url?: string | null } = {},
 ): CalendarEvent | null {
-  if (meeting.date === UNDATED) return null;
+  // Only a meeting with an exact day goes in a calendar: "February 2027" must not land on 1 February.
+  if (meeting.date === UNDATED || (meeting.date_precision && meeting.date_precision !== "day")) return null;
   const url = `${SITE.url}/c/${club.slug}/m/${meeting.number}`;
   const place = details.place ?? club.place;
   // The address (members only) is the useful bit for a map; the place name rides along in front of it.
@@ -73,6 +75,23 @@ export function googleCalendarUrl(e: CalendarEvent) {
   if (e.location) p.set("location", e.location);
   if (!s.allDay) p.set("ctz", e.timeZone);
   return `https://calendar.google.com/calendar/render?${p}`;
+}
+
+/** Opens Outlook on the web (Outlook.com and Microsoft 365) with the meeting filled in. */
+export function outlookCalendarUrl(e: CalendarEvent) {
+  const p = new URLSearchParams({ path: "/calendar/action/compose", rru: "addevent", subject: e.title, body: e.description });
+  if (e.start) {
+    const start = zonedInstant(e.date, e.start, e.timeZone);
+    p.set("startdt", start.toISOString());
+    p.set("enddt", new Date(start.getTime() + e.minutes * 60000).toISOString());
+  } else {
+    p.set("allday", "true");
+    p.set("startdt", e.date);
+    p.set("enddt", plusDays(e.date, 1));
+  }
+  if (e.location) p.set("location", e.location);
+  // Spaces as %20, not "+": Outlook shows a literal "+" otherwise.
+  return `https://outlook.live.com/calendar/0/deeplink/compose?${p.toString().replace(/\+/g, "%20")}`;
 }
 
 const esc = (s: string) => s.replace(/\\/g, "\\\\").replace(/;/g, "\\;").replace(/,/g, "\\,").replace(/\r?\n/g, "\\n");

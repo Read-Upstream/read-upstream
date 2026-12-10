@@ -2,13 +2,13 @@ import { chapterPrivate, getChapter } from "@/lib/db";
 import { UNDATED } from "@/lib/dates";
 import { detailsFor, meetingAddress } from "@/lib/meetings";
 import { currentPerson, roleIn } from "@/lib/members";
-import { eventFor, googleCalendarUrl, icsFor } from "@/lib/calendar";
+import { eventFor, googleCalendarUrl, icsFor, outlookCalendarUrl } from "@/lib/calendar";
 
 export const dynamic = "force-dynamic";
 
 /**
  * "Add to calendar". Signed in: opens Google Calendar with the meeting filled in
- * (or, with ?as=ics, an .ics file for Apple Calendar and Outlook). Signed out: asks you to sign in first.
+ * (?as=outlook: Outlook on the web; ?as=ics: an .ics file for Apple Calendar and desktop Outlook). Signed out: asks you to sign in first.
  */
 export async function GET(req: Request, ctx: RouteContext<"/c/[slug]/m/[number]/calendar">) {
   const { slug, number } = await ctx.params;
@@ -39,5 +39,6 @@ export async function GET(req: Request, ctx: RouteContext<"/c/[slug]/m/[number]/
       },
     });
   }
+  if (u.searchParams.get("as") === "outlook") return Response.redirect(outlookCalendarUrl(e), 303);
   return Response.redirect(googleCalendarUrl(e), 303);
 }
