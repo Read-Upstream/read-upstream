@@ -1,0 +1,143 @@
+{
+  "id": "moby-dick",
+  "title": "Moby-Dick",
+  "shelf": "Classics",
+  "tradition": "Herman Melville",
+  "text": "moby-dick",
+  "edition": "Word counts are estimates from the book's length for now. Any edition works; it's free on Project Gutenberg. Time your group on this page to tune the plan.",
+  "about": "Ishmael, Ahab and the white whale. The classic read-a-thon book: about 21 hours aloud over two long days, as at the New Bedford Whaling Museum each January.",
+  "finish": {
+    "passage": "The Epilogue",
+    "note": "Ishmael floats on Queequeg's coffin. Then go around: who was right, Ahab or Starbuck?"
+  },
+  "contributors": [],
+  "chunks": [
+    {
+      "from": "Chapter 1",
+      "to": "Chapter 10",
+      "difficulty": 4,
+      "label": "Chapters 1–10",
+      "setup": "“Call me Ishmael.” The first line goes to your best reader."
+    },
+    {
+      "from": "Chapter 11",
+      "to": "Chapter 20",
+      "difficulty": 4,
+      "label": "Chapters 11–20"
+    },
+    {
+      "from": "Chapter 21",
+      "to": "Chapter 30",
+      "difficulty": 4,
+      "label": "Chapters 21–30"
+    },
+    {
+      "from": "Chapter 31",
+      "to": "Chapter 40",
+      "difficulty": 4,
+      "label": "Chapters 31–40",
+      "setup": "Some chapters are whaling lore. Keep them moving; they're part of the fun."
+    },
+    {
+      "from": "Chapter 41",
+      "to": "Chapter 50",
+      "difficulty": 4,
+      "label": "Chapters 41–50"
+    },
+    {
+      "from": "Chapter 51",
+      "to": "Chapter 60",
+      "difficulty": 4,
+      "label": "Chapters 51–60"
+    },
+    {
+      "from": "Chapter 61",
+      "to": "Chapter 70",
+      "difficulty": 4,
+      "label": "Chapters 61–70"
+    },
+    {
+      "from": "Chapter 71",
+      "to": "Chapter 80",
+      "difficulty": 4,
+      "label": "Chapters 71–80"
+    },
+    {
+      "from": "Chapter 81",
+      "to": "Chapter 90",
+      "difficulty": 4,
+      "label": "Chapters 81–90"
+    },
+    {
+      "from": "Chapter 91",
+      "to": "Chapter 100",
+      "difficulty": 4,
+      "label": "Chapters 91–100"
+    },
+    {
+      "from": "Chapter 101",
+      "to": "Chapter 110",
+      "difficulty": 4,
+      "label": "Chapters 101–110"
+    },
+    {
+      "from": "Chapter 111",
+      "to": "Chapter 120",
+      "difficulty": 4,
+      "label": "Chapters 111–120"
+    },
+    {
+      "from": "Chapter 121",
+      "to": "Chapter 130",
+      "difficulty": 4,
+      "label": "Chapters 121–130"
+    },
+    {
+      "from": "Chapter 131",
+      "to": "Epilogue 1",
+      "difficulty": 4,
+      "label": "Chapters 131–135 and Epilogue"
+    }
+  ],
+  "presets": [
+    {
+      "id": "two-long-days",
+      "name": "Two long days",
+      "days": [
+        {
+          "label": "Day 1",
+          "start": "08:00",
+          "end": "23:00"
+        },
+        {
+          "label": "Day 2",
+          "start": "08:00",
+          "end": "23:00"
+        }
+      ],
+      "breaks": [
+        {
+          "after": 2,
+          "label": "Lunch",
+          "minutes": 45
+        },
+        {
+          "after": 5,
+          "label": "Dinner",
+          "minutes": 45
+        },
+        {
+          "after": 9,
+          "label": "Lunch",
+          "minutes": 45
+        },
+        {
+          "after": 12,
+          "label": "Dinner",
+          "minutes": 45
+        }
+      ],
+      "finishMinutes": 20
+    }
+  ]
+}

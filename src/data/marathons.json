@@ -1,384 +1,6 @@
 {
  "marathons": [
   {
-   "id": "book-of-mormon",
-   "title": "The Book of Mormon",
-   "shelf": "Scripture",
-   "tradition": "Latter-day Saint",
-   "about": "Fifteen books, from Lehi leaving Jerusalem to Moroni's farewell: fast war chapters, slow Isaiah poetry. A weekend lock-in.",
-   "edition": "Word counts from the 1981 text. Any edition works; counts differ by a few percent.",
-   "finish": {
-    "passage": "Moroni 10:3–5",
-    "note": "Many groups end by reading Moroni's promise aloud together, then sharing a favorite verse or a short testimony before the last word."
-   },
-   "contributors": [],
-   "presets": [
-    {
-     "id": "weekend",
-     "name": "Weekend read-a-thon",
-     "days": [
-      {
-       "label": "Friday",
-       "start": "17:00",
-       "end": "24:00"
-      },
-      {
-       "label": "Saturday",
-       "start": "07:00",
-       "end": "20:00"
-      }
-     ],
-     "nightAfter": 9,
-     "breaks": [
-      {
-       "after": 2,
-       "label": "Dinner",
-       "minutes": 45
-      },
-      {
-       "after": 4,
-       "label": "Stretch",
-       "minutes": 15
-      },
-      {
-       "after": 9,
-       "label": "Wind down",
-       "minutes": 15
-      },
-      {
-       "after": 12,
-       "label": "Speed hike",
-       "minutes": 30
-      },
-      {
-       "after": 15,
-       "label": "Lunch",
-       "minutes": 45
-      },
-      {
-       "after": 18,
-       "label": "Activity",
-       "minutes": 30
-      },
-      {
-       "after": 22,
-       "label": "Dinner",
-       "minutes": 40
-      }
-     ],
-     "finishMinutes": 30
-    },
-    {
-     "id": "two-long-days",
-     "name": "Two long days",
-     "days": [
-      {
-       "label": "Day 1",
-       "start": "07:00",
-       "end": "22:30"
-      },
-      {
-       "label": "Day 2",
-       "start": "07:00",
-       "end": "22:30"
-      }
-     ],
-     "breaks": [
-      {
-       "after": 5,
-       "label": "Lunch",
-       "minutes": 45
-      },
-      {
-       "after": 12,
-       "label": "Dinner",
-       "minutes": 45
-      }
-     ],
-     "finishMinutes": 20
-    },
-    {
-     "id": "own-1",
-     "name": "Your own times: one day",
-     "days": [
-      {
-       "label": "The day",
-       "start": "09:00",
-       "end": "17:00"
-      }
-     ],
-     "breaks": [
-      {
-       "after": 12,
-       "label": "Lunch",
-       "minutes": 45
-      }
-     ],
-     "finishMinutes": 20
-    },
-    {
-     "id": "own-2",
-     "name": "Your own times: two days",
-     "days": [
-      {
-       "label": "Day 1",
-       "start": "09:00",
-       "end": "17:00"
-      },
-      {
-       "label": "Day 2",
-       "start": "09:00",
-       "end": "17:00"
-      }
-     ],
-     "breaks": [
-      {
-       "after": 6,
-       "label": "Lunch",
-       "minutes": 45
-      }
-     ],
-     "finishMinutes": 20
-    }
-   ],
-   "unit": "verse",
-   "estimated": false,
-   "textName": "The Book of Mormon",
-   "textSource": "https://github.com/bcbooks/scriptures-json",
-   "words": 266938,
-   "chapters": 239,
-   "chunks": [
-    {
-     "n": 1,
-     "label": "1 Nephi 1–11",
-     "from": "1 Nephi 1",
-     "to": "1 Nephi 11",
-     "words": 9778,
-     "verses": 265,
-     "difficulty": 2
-    },
-    {
-     "n": 2,
-     "label": "1 Nephi 12–22",
-     "from": "1 Nephi 12",
-     "to": "1 Nephi 22",
-     "words": 15335,
-     "verses": 353,
-     "difficulty": 3,
-     "setup": "Chapters 20 and 21 quote Isaiah: poems about a scattered family gathered home."
-    },
-    {
-     "n": 3,
-     "label": "2 Nephi 1–11",
-     "from": "2 Nephi 1",
-     "to": "2 Nephi 11",
-     "words": 12418,
-     "verses": 297,
-     "difficulty": 3,
-     "setup": "Lehi's last words to his sons, then Jacob's sermon. Listen for one line about choice in chapter 2."
-    },
-    {
-     "n": 4,
-     "label": "2 Nephi 12–24",
-     "from": "2 Nephi 12",
-     "to": "2 Nephi 24",
-     "words": 7532,
-     "verses": 275,
-     "difficulty": 5,
-     "setup": "Thirteen chapters of Isaiah: Hebrew poetry. Listen for pictures, not every sentence."
-    },
-    {
-     "n": 5,
-     "label": "2 Nephi 25–33",
-     "from": "2 Nephi 25",
-     "to": "2 Nephi 33",
-     "words": 9441,
-     "verses": 207,
-     "difficulty": 3,
-     "setup": "Nephi explains Isaiah plainly. Tell the group the hardest stretch of the night is behind them."
-    },
-    {
-     "n": 6,
-     "label": "Jacob 1–4",
-     "from": "Jacob 1",
-     "to": "Jacob 4",
-     "words": 3627,
-     "verses": 86,
-     "difficulty": 3
-    },
-    {
-     "n": 7,
-     "label": "Jacob 5–7",
-     "from": "Jacob 5",
-     "to": "Jacob 7",
-     "words": 5508,
-     "verses": 117,
-     "difficulty": 5,
-     "setup": "One long allegory of an olive vineyard tended over generations. Track the tame tree and the wild branches."
-    },
-    {
-     "n": 8,
-     "label": "Enos, Jarom, Omni and Words of Mormon",
-     "from": "Enos 1",
-     "to": "Words of Mormon 1",
-     "words": 4141,
-     "verses": 90,
-     "difficulty": 2
-    },
-    {
-     "n": 9,
-     "label": "Mosiah 1–10",
-     "from": "Mosiah 1",
-     "to": "Mosiah 10",
-     "words": 11133,
-     "verses": 233,
-     "difficulty": 4,
-     "setup": "King Benjamin speaks from a tower to his whole people (chapters 2 to 5). Notice what he asks and how they answer."
-    },
-    {
-     "n": 10,
-     "label": "Mosiah 11–20",
-     "from": "Mosiah 11",
-     "to": "Mosiah 20",
-     "words": 9597,
-     "verses": 269,
-     "difficulty": 3,
-     "setup": "Abinadi before King Noah. Slow down for chapter 14, Isaiah's suffering servant."
-    },
-    {
-     "n": 11,
-     "label": "Mosiah 21–29",
-     "from": "Mosiah 21",
-     "to": "Mosiah 29",
-     "words": 10401,
-     "verses": 283,
-     "difficulty": 2
-    },
-    {
-     "n": 12,
-     "label": "Alma 1–10",
-     "from": "Alma 1",
-     "to": "Alma 10",
-     "words": 13752,
-     "verses": 313,
-     "difficulty": 3
-    },
-    {
-     "n": 13,
-     "label": "Alma 11–20",
-     "from": "Alma 11",
-     "to": "Alma 20",
-     "words": 14345,
-     "verses": 331,
-     "difficulty": 2
-    },
-    {
-     "n": 14,
-     "label": "Alma 21–30",
-     "from": "Alma 21",
-     "to": "Alma 30",
-     "words": 12675,
-     "verses": 281,
-     "difficulty": 2
-    },
-    {
-     "n": 15,
-     "label": "Alma 31–42",
-     "from": "Alma 31",
-     "to": "Alma 42",
-     "words": 14188,
-     "verses": 344,
-     "difficulty": 4,
-     "setup": "Alma's sermons and his counsel to his three sons: dense, but a father talking to his boys."
-    },
-    {
-     "n": 16,
-     "label": "Alma 43–52",
-     "from": "Alma 43",
-     "to": "Alma 52",
-     "words": 15311,
-     "verses": 351,
-     "difficulty": 1,
-     "setup": "The war chapters: fast and vivid. Good turns for newer readers."
-    },
-    {
-     "n": 17,
-     "label": "Alma 53–63",
-     "from": "Alma 53",
-     "to": "Alma 63",
-     "words": 14673,
-     "verses": 355,
-     "difficulty": 2
-    },
-    {
-     "n": 18,
-     "label": "Helaman 1–16",
-     "from": "Helaman 1",
-     "to": "Helaman 16",
-     "words": 20379,
-     "verses": 497,
-     "difficulty": 3,
-     "setup": "Samuel the Lamanite preaches from the city wall in chapters 13 to 15."
-    },
-    {
-     "n": 19,
-     "label": "3 Nephi 1–10",
-     "from": "3 Nephi 1",
-     "to": "3 Nephi 10",
-     "words": 10868,
-     "verses": 256,
-     "difficulty": 2
-    },
-    {
-     "n": 20,
-     "label": "3 Nephi 11–20",
-     "from": "3 Nephi 11",
-     "to": "3 Nephi 20",
-     "words": 10810,
-     "verses": 340,
-     "difficulty": 4,
-     "setup": "Christ's visit and temple sermon, which parallels the Sermon on the Mount. Strongest readers."
-    },
-    {
-     "n": 21,
-     "label": "3 Nephi 21–30 and 4 Nephi",
-     "from": "3 Nephi 21",
-     "to": "4 Nephi 1",
-     "words": 8872,
-     "verses": 238,
-     "difficulty": 3,
-     "setup": "Isaiah 54 and Malachi are quoted. 4 Nephi covers two hundred peaceful years in one chapter."
-    },
-    {
-     "n": 22,
-     "label": "Mormon 1–9",
-     "from": "Mormon 1",
-     "to": "Mormon 9",
-     "words": 9427,
-     "verses": 227,
-     "difficulty": 2
-    },
-    {
-     "n": 23,
-     "label": "Ether 1–15",
-     "from": "Ether 1",
-     "to": "Ether 15",
-     "words": 16613,
-     "verses": 433,
-     "difficulty": 3
-    },
-    {
-     "n": 24,
-     "label": "Moroni 1–10",
-     "from": "Moroni 1",
-     "to": "Moroni 10",
-     "words": 6114,
-     "verses": 163,
-     "difficulty": 2
-    }
-   ]
-  },
-  {
    "id": "four-gospels",
    "title": "The Four Gospels",
    "shelf": "Scripture",
@@ -1259,6 +881,325 @@
    ]
   },
   {
+   "id": "gospel-of-mark",
+   "title": "The Gospel of Mark",
+   "shelf": "Scripture",
+   "tradition": "Bible",
+   "about": "The shortest Gospel, told at a run. About an hour and a half aloud: one evening, start to finish.",
+   "edition": "Word counts from the King James Version. Any translation works; counts differ by a few percent.",
+   "finish": {
+    "passage": "Mark 16",
+    "note": "The women run from the empty tomb. Sit in silence for a minute, then go around: what surprised you?"
+   },
+   "contributors": [],
+   "presets": [
+    {
+     "id": "evening",
+     "name": "One evening",
+     "days": [
+      {
+       "label": "Evening",
+       "start": "19:00",
+       "end": "21:00"
+      }
+     ],
+     "breaks": [],
+     "finishMinutes": 10
+    },
+    {
+     "id": "own-1",
+     "name": "Your own times: one day",
+     "days": [
+      {
+       "label": "The day",
+       "start": "09:00",
+       "end": "17:00"
+      }
+     ],
+     "breaks": [
+      {
+       "after": 4,
+       "label": "Lunch",
+       "minutes": 45
+      }
+     ],
+     "finishMinutes": 20
+    },
+    {
+     "id": "own-2",
+     "name": "Your own times: two days",
+     "days": [
+      {
+       "label": "Day 1",
+       "start": "09:00",
+       "end": "17:00"
+      },
+      {
+       "label": "Day 2",
+       "start": "09:00",
+       "end": "17:00"
+      }
+     ],
+     "breaks": [
+      {
+       "after": 2,
+       "label": "Lunch",
+       "minutes": 45
+      }
+     ],
+     "finishMinutes": 20
+    }
+   ],
+   "unit": "verse",
+   "estimated": false,
+   "textName": "New Testament (King James Version)",
+   "textSource": "https://github.com/thiagobodruk/bible",
+   "words": 15225,
+   "chapters": 16,
+   "chunks": [
+    {
+     "n": 1,
+     "label": "Mark 1–2",
+     "from": "Mark 1",
+     "to": "Mark 2",
+     "words": 1657,
+     "verses": 73,
+     "difficulty": 3
+    },
+    {
+     "n": 2,
+     "label": "Mark 3–4",
+     "from": "Mark 3",
+     "to": "Mark 4",
+     "words": 1590,
+     "verses": 76,
+     "difficulty": 3
+    },
+    {
+     "n": 3,
+     "label": "Mark 5–6",
+     "from": "Mark 5",
+     "to": "Mark 6",
+     "words": 2281,
+     "verses": 99,
+     "difficulty": 3
+    },
+    {
+     "n": 4,
+     "label": "Mark 7–8",
+     "from": "Mark 7",
+     "to": "Mark 8",
+     "words": 1658,
+     "verses": 75,
+     "difficulty": 3
+    },
+    {
+     "n": 5,
+     "label": "Mark 9–10",
+     "from": "Mark 9",
+     "to": "Mark 10",
+     "words": 2390,
+     "verses": 102,
+     "difficulty": 3
+    },
+    {
+     "n": 6,
+     "label": "Mark 11–12",
+     "from": "Mark 11",
+     "to": "Mark 12",
+     "words": 1848,
+     "verses": 77,
+     "difficulty": 3
+    },
+    {
+     "n": 7,
+     "label": "Mark 13",
+     "from": "Mark 13",
+     "to": "Mark 13",
+     "words": 832,
+     "verses": 37,
+     "difficulty": 4
+    },
+    {
+     "n": 8,
+     "label": "Mark 14",
+     "from": "Mark 14",
+     "to": "Mark 14",
+     "words": 1601,
+     "verses": 72,
+     "difficulty": 3,
+     "setup": "The Last Supper and Gethsemane. Slow down."
+    },
+    {
+     "n": 9,
+     "label": "Mark 15–16",
+     "from": "Mark 15",
+     "to": "Mark 16",
+     "words": 1368,
+     "verses": 67,
+     "difficulty": 3
+    }
+   ]
+  },
+  {
+   "id": "psalms",
+   "title": "Psalms",
+   "shelf": "Scripture",
+   "tradition": "Bible",
+   "about": "All 150 Psalms: praise, lament and the songs of ascent. About four and a half hours aloud: one afternoon.",
+   "edition": "Word counts from the King James Version. Any translation works; counts differ by a few percent.",
+   "finish": {
+    "passage": "Psalm 150",
+    "note": "“Let every thing that hath breath praise the Lord.” Read it together, all at once."
+   },
+   "contributors": [],
+   "presets": [
+    {
+     "id": "afternoon",
+     "name": "One afternoon",
+     "days": [
+      {
+       "label": "Afternoon",
+       "start": "12:30",
+       "end": "17:30"
+      }
+     ],
+     "breaks": [
+      {
+       "after": 4,
+       "label": "Snack",
+       "minutes": 15
+      }
+     ],
+     "finishMinutes": 20
+    },
+    {
+     "id": "own-1",
+     "name": "Your own times: one day",
+     "days": [
+      {
+       "label": "The day",
+       "start": "09:00",
+       "end": "17:00"
+      }
+     ],
+     "breaks": [
+      {
+       "after": 4,
+       "label": "Lunch",
+       "minutes": 45
+      }
+     ],
+     "finishMinutes": 20
+    },
+    {
+     "id": "own-2",
+     "name": "Your own times: two days",
+     "days": [
+      {
+       "label": "Day 1",
+       "start": "09:00",
+       "end": "17:00"
+      },
+      {
+       "label": "Day 2",
+       "start": "09:00",
+       "end": "17:00"
+      }
+     ],
+     "breaks": [
+      {
+       "after": 2,
+       "label": "Lunch",
+       "minutes": 45
+      }
+     ],
+     "finishMinutes": 20
+    }
+   ],
+   "unit": "verse",
+   "estimated": false,
+   "textName": "Old Testament (King James Version)",
+   "textSource": "https://github.com/thiagobodruk/bible",
+   "words": 43203,
+   "chapters": 150,
+   "chunks": [
+    {
+     "n": 1,
+     "label": "Psalms 1–20",
+     "from": "Psalms 1",
+     "to": "Psalms 20",
+     "words": 4795,
+     "verses": 252,
+     "difficulty": 3
+    },
+    {
+     "n": 2,
+     "label": "Psalms 21–41",
+     "from": "Psalms 21",
+     "to": "Psalms 41",
+     "words": 6913,
+     "verses": 364,
+     "difficulty": 3
+    },
+    {
+     "n": 3,
+     "label": "Psalms 42–72",
+     "from": "Psalms 42",
+     "to": "Psalms 72",
+     "words": 8697,
+     "verses": 465,
+     "difficulty": 3
+    },
+    {
+     "n": 4,
+     "label": "Psalms 73–89",
+     "from": "Psalms 73",
+     "to": "Psalms 89",
+     "words": 6147,
+     "verses": 358,
+     "difficulty": 3
+    },
+    {
+     "n": 5,
+     "label": "Psalms 90–106",
+     "from": "Psalms 90",
+     "to": "Psalms 106",
+     "words": 5372,
+     "verses": 321,
+     "difficulty": 3
+    },
+    {
+     "n": 6,
+     "label": "Psalms 107–118",
+     "from": "Psalms 107",
+     "to": "Psalms 118",
+     "words": 3278,
+     "verses": 199,
+     "difficulty": 3
+    },
+    {
+     "n": 7,
+     "label": "Psalm 119",
+     "from": "Psalms 119",
+     "to": "Psalms 119",
+     "words": 2450,
+     "verses": 176,
+     "difficulty": 4,
+     "setup": "The longest chapter in the Bible: 22 stanzas. Pass it round, one stanza each."
+    },
+    {
+     "n": 8,
+     "label": "Psalms 120–150",
+     "from": "Psalms 120",
+     "to": "Psalms 150",
+     "words": 5551,
+     "verses": 326,
+     "difficulty": 2
+    }
+   ]
+  },
+  {
    "id": "genesis",
    "title": "Genesis",
    "shelf": "Scripture",
@@ -1296,25 +1237,6 @@
      "finishMinutes": 20
     },
     {
-     "id": "afternoon",
-     "name": "One afternoon",
-     "days": [
-      {
-       "label": "Afternoon",
-       "start": "12:30",
-       "end": "17:30"
-      }
-     ],
-     "breaks": [
-      {
-       "after": 5,
-       "label": "Snack",
-       "minutes": 15
-      }
-     ],
-     "finishMinutes": 20
-    },
-    {
      "id": "evening",
      "name": "One evening",
      "days": [
@@ -1332,6 +1254,25 @@
       }
      ],
      "finishMinutes": 15
+    },
+    {
+     "id": "afternoon",
+     "name": "One afternoon",
+     "days": [
+      {
+       "label": "Afternoon",
+       "start": "12:30",
+       "end": "17:30"
+      }
+     ],
+     "breaks": [
+      {
+       "after": 5,
+       "label": "Snack",
+       "minutes": 15
+      }
+     ],
+     "finishMinutes": 20
     },
     {
      "id": "own-1",
@@ -1471,477 +1412,98 @@
    ]
   },
   {
-   "id": "christmas-carol",
-   "title": "A Christmas Carol",
-   "shelf": "Seasonal",
-   "season": "Christmas",
-   "tradition": "Charles Dickens",
-   "about": "Five staves, four ghosts, one changed man. About three hours aloud: one December evening with cocoa.",
-   "edition": "Word counts from the Project Gutenberg text. Any edition works.",
+   "id": "book-of-mormon",
+   "title": "The Book of Mormon",
+   "shelf": "Scripture",
+   "tradition": "Latter-day Saint",
+   "about": "Fifteen books, from Lehi leaving Jerusalem to Moroni's farewell: fast war chapters, slow Isaiah poetry. A weekend lock-in.",
+   "edition": "Word counts from the 1981 text. Any edition works; counts differ by a few percent.",
    "finish": {
-    "passage": "The last paragraph of Stave V",
-    "note": "“God bless Us, Every One!” Let the youngest reader say the last line, then go around: who would you send a turkey to?"
+    "passage": "Moroni 10:3–5",
+    "note": "Many groups end by reading Moroni's promise aloud together, then sharing a favorite verse or a short testimony before the last word."
    },
    "contributors": [],
    "presets": [
     {
-     "id": "evening",
-     "name": "One evening",
+     "id": "weekend",
+     "name": "Weekend read-a-thon",
      "days": [
       {
-       "label": "Evening",
-       "start": "18:00",
-       "end": "21:30"
-      }
-     ],
-     "breaks": [
-      {
-       "after": 2,
-       "label": "Hot cocoa",
-       "minutes": 15
-      }
-     ],
-     "finishMinutes": 15
-    },
-    {
-     "id": "morning",
-     "name": "One morning",
-     "days": [
-      {
-       "label": "Morning",
-       "start": "08:30",
-       "end": "11:30"
-      }
-     ],
-     "breaks": [
-      {
-       "after": 3,
-       "label": "Snack",
-       "minutes": 15
-      }
-     ],
-     "finishMinutes": 15
-    },
-    {
-     "id": "own-1",
-     "name": "Your own times: one day",
-     "days": [
-      {
-       "label": "The day",
-       "start": "09:00",
-       "end": "17:00"
-      }
-     ],
-     "breaks": [
-      {
-       "after": 2,
-       "label": "Lunch",
-       "minutes": 45
-      }
-     ],
-     "finishMinutes": 20
-    },
-    {
-     "id": "own-2",
-     "name": "Your own times: two days",
-     "days": [
-      {
-       "label": "Day 1",
-       "start": "09:00",
-       "end": "17:00"
+       "label": "Friday",
+       "start": "17:00",
+       "end": "24:00"
       },
-      {
-       "label": "Day 2",
-       "start": "09:00",
-       "end": "17:00"
-      }
-     ],
-     "breaks": [
-      {
-       "after": 1,
-       "label": "Lunch",
-       "minutes": 45
-      }
-     ],
-     "finishMinutes": 20
-    }
-   ],
-   "unit": "paragraph",
-   "estimated": false,
-   "textName": "A Christmas Carol (Project Gutenberg 46)",
-   "textSource": "https://www.gutenberg.org/ebooks/46",
-   "words": 28402,
-   "chapters": 5,
-   "chunks": [
-    {
-     "n": 1,
-     "label": "Stave 1",
-     "from": "Stave 1",
-     "to": "Stave 1",
-     "words": 6414,
-     "verses": 173,
-     "difficulty": 3,
-     "setup": "Marley's ghost. Dickens's sentences are long; tell readers to take a breath at the commas and enjoy the jokes."
-    },
-    {
-     "n": 2,
-     "label": "Stave 2",
-     "from": "Stave 2",
-     "to": "Stave 2",
-     "words": 6149,
-     "verses": 151,
-     "difficulty": 2
-    },
-    {
-     "n": 3,
-     "label": "Stave 3",
-     "from": "Stave 3",
-     "to": "Stave 3",
-     "words": 8199,
-     "verses": 148,
-     "difficulty": 2,
-     "setup": "The longest stave: the Cratchits' Christmas dinner and Tiny Tim. Give it to a warm, expressive reader."
-    },
-    {
-     "n": 4,
-     "label": "Stave 4",
-     "from": "Stave 4",
-     "to": "Stave 4",
-     "words": 5348,
-     "verses": 166,
-     "difficulty": 3
-    },
-    {
-     "n": 5,
-     "label": "Stave 5",
-     "from": "Stave 5",
-     "to": "Stave 5",
-     "words": 2292,
-     "verses": 71,
-     "difficulty": 1
-    }
-   ]
-  },
-  {
-   "id": "treasure-island",
-   "title": "Treasure Island",
-   "shelf": "Classics",
-   "tradition": "Robert Louis Stevenson",
-   "about": "Pirates, a map and Long John Silver, told by a boy. About seven hours aloud: one great Saturday.",
-   "edition": "Word counts from the Project Gutenberg text. Any edition works.",
-   "finish": {
-    "passage": "The last two paragraphs",
-    "note": "Jim's last words about the island and “Pieces of eight!” Then go around: was Long John Silver a villain?"
-   },
-   "contributors": [],
-   "presets": [
-    {
-     "id": "day",
-     "name": "One day",
-     "days": [
       {
        "label": "Saturday",
-       "start": "08:30",
-       "end": "17:30"
+       "start": "07:00",
+       "end": "20:00"
       }
      ],
+     "nightAfter": 9,
      "breaks": [
       {
-       "after": 3,
-       "label": "Activity",
-       "minutes": 20
+       "after": 2,
+       "label": "Dinner",
+       "minutes": 45
       },
       {
-       "after": 6,
-       "label": "Lunch",
-       "minutes": 45
+       "after": 4,
+       "label": "Stretch",
+       "minutes": 15
       },
       {
        "after": 9,
-       "label": "Activity",
-       "minutes": 20
-      }
-     ],
-     "finishMinutes": 20
-    },
-    {
-     "id": "two-evenings",
-     "name": "Two evenings",
-     "days": [
-      {
-       "label": "Evening 1",
-       "start": "18:00",
-       "end": "21:30"
+       "label": "Wind down",
+       "minutes": 15
       },
       {
-       "label": "Evening 2",
-       "start": "18:00",
-       "end": "21:30"
-      }
-     ],
-     "breaks": [
+       "after": 12,
+       "label": "Speed hike",
+       "minutes": 30
+      },
       {
-       "after": 3,
-       "label": "Snack",
-       "minutes": 15
-      }
-     ],
-     "finishMinutes": 20
-    },
-    {
-     "id": "own-1",
-     "name": "Your own times: one day",
-     "days": [
-      {
-       "label": "The day",
-       "start": "09:00",
-       "end": "17:00"
-      }
-     ],
-     "breaks": [
-      {
-       "after": 6,
+       "after": 15,
        "label": "Lunch",
        "minutes": 45
+      },
+      {
+       "after": 18,
+       "label": "Activity",
+       "minutes": 30
+      },
+      {
+       "after": 22,
+       "label": "Dinner",
+       "minutes": 40
       }
      ],
-     "finishMinutes": 20
+     "finishMinutes": 30
     },
     {
-     "id": "own-2",
-     "name": "Your own times: two days",
+     "id": "two-long-days",
+     "name": "Two long days",
      "days": [
       {
        "label": "Day 1",
-       "start": "09:00",
-       "end": "17:00"
+       "start": "07:00",
+       "end": "22:30"
       },
       {
        "label": "Day 2",
-       "start": "09:00",
-       "end": "17:00"
+       "start": "07:00",
+       "end": "22:30"
       }
      ],
      "breaks": [
-      {
-       "after": 3,
-       "label": "Lunch",
-       "minutes": 45
-      }
-     ],
-     "finishMinutes": 20
-    }
-   ],
-   "unit": "paragraph",
-   "estimated": false,
-   "textName": "Treasure Island (Project Gutenberg 120)",
-   "textSource": "https://www.gutenberg.org/ebooks/120",
-   "words": 67838,
-   "chapters": 34,
-   "chunks": [
-    {
-     "n": 1,
-     "label": "Chapters 1–3 · The Old Buccaneer",
-     "from": "Chapter 1",
-     "to": "Chapter 3",
-     "words": 6612,
-     "verses": 113,
-     "difficulty": 2
-    },
-    {
-     "n": 2,
-     "label": "Chapters 4–6 · The Old Buccaneer",
-     "from": "Chapter 4",
-     "to": "Chapter 6",
-     "words": 5946,
-     "verses": 128,
-     "difficulty": 2
-    },
-    {
-     "n": 3,
-     "label": "Chapters 7–9 · The Sea-Cook",
-     "from": "Chapter 7",
-     "to": "Chapter 9",
-     "words": 5304,
-     "verses": 142,
-     "difficulty": 2
-    },
-    {
-     "n": 4,
-     "label": "Chapters 10–12 · The Sea-Cook",
-     "from": "Chapter 10",
-     "to": "Chapter 12",
-     "words": 5845,
-     "verses": 121,
-     "difficulty": 2
-    },
-    {
-     "n": 5,
-     "label": "Chapters 13–15 · My Shore Adventure",
-     "from": "Chapter 13",
-     "to": "Chapter 15",
-     "words": 5935,
-     "verses": 121,
-     "difficulty": 2
-    },
-    {
-     "n": 6,
-     "label": "Chapters 16–18 · The Stockade",
-     "from": "Chapter 16",
-     "to": "Chapter 18",
-     "words": 4603,
-     "verses": 123,
-     "difficulty": 3,
-     "setup": "Chapters 16 to 18 are told by Dr. Livesey, not Jim. Tell listeners the narrator changes."
-    },
-    {
-     "n": 7,
-     "label": "Chapters 19–21 · The Stockade",
-     "from": "Chapter 19",
-     "to": "Chapter 21",
-     "words": 5904,
-     "verses": 145,
-     "difficulty": 2
-    },
-    {
-     "n": 8,
-     "label": "Chapters 22–24 · My Sea Adventure",
-     "from": "Chapter 22",
-     "to": "Chapter 24",
-     "words": 5638,
-     "verses": 90,
-     "difficulty": 2
-    },
-    {
-     "n": 9,
-     "label": "Chapters 25–27 · My Sea Adventure",
-     "from": "Chapter 25",
-     "to": "Chapter 27",
-     "words": 6805,
-     "verses": 117,
-     "difficulty": 2
-    },
-    {
-     "n": 10,
-     "label": "Chapters 28–30 · Captain Silver",
-     "from": "Chapter 28",
-     "to": "Chapter 30",
-     "words": 7149,
-     "verses": 154,
-     "difficulty": 2
-    },
-    {
-     "n": 11,
-     "label": "Chapters 31–34 · Captain Silver",
-     "from": "Chapter 31",
-     "to": "Chapter 34",
-     "words": 8097,
-     "verses": 161,
-     "difficulty": 2
-    }
-   ]
-  },
-  {
-   "id": "the-hobbit",
-   "title": "The Hobbit",
-   "shelf": "Classics",
-   "tradition": "J. R. R. Tolkien",
-   "about": "Bilbo, thirteen dwarves, a wizard and a dragon. About ten hours aloud: one long day or a Friday night and Saturday.",
-   "edition": "Still in copyright, so word counts are estimates from the published book. Bring your own copies; time your group on this page to tune the plan.",
-   "finish": {
-    "passage": "The last lines of the book",
-    "note": "Gandalf reminds Bilbo he's “only quite a little fellow in a wide world after all.” Then go around: what's your Lonely Mountain?"
-   },
-   "contributors": [],
-   "presets": [
-    {
-     "id": "day",
-     "name": "One long day",
-     "days": [
-      {
-       "label": "Saturday",
-       "start": "08:00",
-       "end": "20:30"
-      }
-     ],
-     "breaks": [
-      {
-       "after": 3,
-       "label": "Activity",
-       "minutes": 20
-      },
       {
        "after": 5,
        "label": "Lunch",
        "minutes": 45
       },
       {
-       "after": 8,
-       "label": "Activity",
-       "minutes": 20
-      },
-      {
-       "after": 10,
+       "after": 12,
        "label": "Dinner",
-       "minutes": 40
-      }
-     ],
-     "finishMinutes": 20
-    },
-    {
-     "id": "weekend",
-     "name": "Friday night and Saturday",
-     "days": [
-      {
-       "label": "Friday",
-       "start": "18:00",
-       "end": "21:30"
-      },
-      {
-       "label": "Saturday",
-       "start": "09:00",
-       "end": "17:00"
-      }
-     ],
-     "breaks": [
-      {
-       "after": 6,
-       "label": "Activity",
-       "minutes": 20
-      },
-      {
-       "after": 8,
-       "label": "Lunch",
        "minutes": 45
-      }
-     ],
-     "finishMinutes": 20
-    },
-    {
-     "id": "day-std",
-     "name": "One day",
-     "days": [
-      {
-       "label": "Saturday",
-       "start": "08:30",
-       "end": "18:00"
-      }
-     ],
-     "breaks": [
-      {
-       "after": 3,
-       "label": "Activity",
-       "minutes": 20
-      },
-      {
-       "after": 6,
-       "label": "Lunch",
-       "minutes": 45
-      },
-      {
-       "after": 10,
-       "label": "Activity",
-       "minutes": 20
       }
      ],
      "finishMinutes": 20
@@ -1958,7 +1520,7 @@
      ],
      "breaks": [
       {
-       "after": 6,
+       "after": 12,
        "label": "Lunch",
        "minutes": 45
       }
@@ -1982,7 +1544,403 @@
      ],
      "breaks": [
       {
+       "after": 6,
+       "label": "Lunch",
+       "minutes": 45
+      }
+     ],
+     "finishMinutes": 20
+    }
+   ],
+   "unit": "verse",
+   "estimated": false,
+   "textName": "The Book of Mormon",
+   "textSource": "https://github.com/bcbooks/scriptures-json",
+   "words": 266938,
+   "chapters": 239,
+   "chunks": [
+    {
+     "n": 1,
+     "label": "1 Nephi 1–11",
+     "from": "1 Nephi 1",
+     "to": "1 Nephi 11",
+     "words": 9778,
+     "verses": 265,
+     "difficulty": 2
+    },
+    {
+     "n": 2,
+     "label": "1 Nephi 12–22",
+     "from": "1 Nephi 12",
+     "to": "1 Nephi 22",
+     "words": 15335,
+     "verses": 353,
+     "difficulty": 3,
+     "setup": "Chapters 20 and 21 quote Isaiah: poems about a scattered family gathered home."
+    },
+    {
+     "n": 3,
+     "label": "2 Nephi 1–11",
+     "from": "2 Nephi 1",
+     "to": "2 Nephi 11",
+     "words": 12418,
+     "verses": 297,
+     "difficulty": 3,
+     "setup": "Lehi's last words to his sons, then Jacob's sermon. Listen for one line about choice in chapter 2."
+    },
+    {
+     "n": 4,
+     "label": "2 Nephi 12–24",
+     "from": "2 Nephi 12",
+     "to": "2 Nephi 24",
+     "words": 7532,
+     "verses": 275,
+     "difficulty": 5,
+     "setup": "Thirteen chapters of Isaiah: Hebrew poetry. Listen for pictures, not every sentence."
+    },
+    {
+     "n": 5,
+     "label": "2 Nephi 25–33",
+     "from": "2 Nephi 25",
+     "to": "2 Nephi 33",
+     "words": 9441,
+     "verses": 207,
+     "difficulty": 3,
+     "setup": "Nephi explains Isaiah plainly. Tell the group the hardest stretch of the night is behind them."
+    },
+    {
+     "n": 6,
+     "label": "Jacob 1–4",
+     "from": "Jacob 1",
+     "to": "Jacob 4",
+     "words": 3627,
+     "verses": 86,
+     "difficulty": 3
+    },
+    {
+     "n": 7,
+     "label": "Jacob 5–7",
+     "from": "Jacob 5",
+     "to": "Jacob 7",
+     "words": 5508,
+     "verses": 117,
+     "difficulty": 5,
+     "setup": "One long allegory of an olive vineyard tended over generations. Track the tame tree and the wild branches."
+    },
+    {
+     "n": 8,
+     "label": "Enos, Jarom, Omni and Words of Mormon",
+     "from": "Enos 1",
+     "to": "Words of Mormon 1",
+     "words": 4141,
+     "verses": 90,
+     "difficulty": 2
+    },
+    {
+     "n": 9,
+     "label": "Mosiah 1–10",
+     "from": "Mosiah 1",
+     "to": "Mosiah 10",
+     "words": 11133,
+     "verses": 233,
+     "difficulty": 4,
+     "setup": "King Benjamin speaks from a tower to his whole people (chapters 2 to 5). Notice what he asks and how they answer."
+    },
+    {
+     "n": 10,
+     "label": "Mosiah 11–20",
+     "from": "Mosiah 11",
+     "to": "Mosiah 20",
+     "words": 9597,
+     "verses": 269,
+     "difficulty": 3,
+     "setup": "Abinadi before King Noah. Slow down for chapter 14, Isaiah's suffering servant."
+    },
+    {
+     "n": 11,
+     "label": "Mosiah 21–29",
+     "from": "Mosiah 21",
+     "to": "Mosiah 29",
+     "words": 10401,
+     "verses": 283,
+     "difficulty": 2
+    },
+    {
+     "n": 12,
+     "label": "Alma 1–10",
+     "from": "Alma 1",
+     "to": "Alma 10",
+     "words": 13752,
+     "verses": 313,
+     "difficulty": 3
+    },
+    {
+     "n": 13,
+     "label": "Alma 11–20",
+     "from": "Alma 11",
+     "to": "Alma 20",
+     "words": 14345,
+     "verses": 331,
+     "difficulty": 2
+    },
+    {
+     "n": 14,
+     "label": "Alma 21–30",
+     "from": "Alma 21",
+     "to": "Alma 30",
+     "words": 12675,
+     "verses": 281,
+     "difficulty": 2
+    },
+    {
+     "n": 15,
+     "label": "Alma 31–42",
+     "from": "Alma 31",
+     "to": "Alma 42",
+     "words": 14188,
+     "verses": 344,
+     "difficulty": 4,
+     "setup": "Alma's sermons and his counsel to his three sons: dense, but a father talking to his boys."
+    },
+    {
+     "n": 16,
+     "label": "Alma 43–52",
+     "from": "Alma 43",
+     "to": "Alma 52",
+     "words": 15311,
+     "verses": 351,
+     "difficulty": 1,
+     "setup": "The war chapters: fast and vivid. Good turns for newer readers."
+    },
+    {
+     "n": 17,
+     "label": "Alma 53–63",
+     "from": "Alma 53",
+     "to": "Alma 63",
+     "words": 14673,
+     "verses": 355,
+     "difficulty": 2
+    },
+    {
+     "n": 18,
+     "label": "Helaman 1–16",
+     "from": "Helaman 1",
+     "to": "Helaman 16",
+     "words": 20379,
+     "verses": 497,
+     "difficulty": 3,
+     "setup": "Samuel the Lamanite preaches from the city wall in chapters 13 to 15."
+    },
+    {
+     "n": 19,
+     "label": "3 Nephi 1–10",
+     "from": "3 Nephi 1",
+     "to": "3 Nephi 10",
+     "words": 10868,
+     "verses": 256,
+     "difficulty": 2
+    },
+    {
+     "n": 20,
+     "label": "3 Nephi 11–20",
+     "from": "3 Nephi 11",
+     "to": "3 Nephi 20",
+     "words": 10810,
+     "verses": 340,
+     "difficulty": 4,
+     "setup": "Christ's visit and temple sermon, which parallels the Sermon on the Mount. Strongest readers."
+    },
+    {
+     "n": 21,
+     "label": "3 Nephi 21–30 and 4 Nephi",
+     "from": "3 Nephi 21",
+     "to": "4 Nephi 1",
+     "words": 8872,
+     "verses": 238,
+     "difficulty": 3,
+     "setup": "Isaiah 54 and Malachi are quoted. 4 Nephi covers two hundred peaceful years in one chapter."
+    },
+    {
+     "n": 22,
+     "label": "Mormon 1–9",
+     "from": "Mormon 1",
+     "to": "Mormon 9",
+     "words": 9427,
+     "verses": 227,
+     "difficulty": 2
+    },
+    {
+     "n": 23,
+     "label": "Ether 1–15",
+     "from": "Ether 1",
+     "to": "Ether 15",
+     "words": 16613,
+     "verses": 433,
+     "difficulty": 3
+    },
+    {
+     "n": 24,
+     "label": "Moroni 1–10",
+     "from": "Moroni 1",
+     "to": "Moroni 10",
+     "words": 6114,
+     "verses": 163,
+     "difficulty": 2
+    }
+   ]
+  },
+  {
+   "id": "moby-dick",
+   "title": "Moby-Dick",
+   "shelf": "Classics",
+   "tradition": "Herman Melville",
+   "about": "Ishmael, Ahab and the white whale. The classic read-a-thon book: about 21 hours aloud over two long days, as at the New Bedford Whaling Museum each January.",
+   "edition": "Word counts are estimates from the book's length for now. Any edition works; it's free on Project Gutenberg. Time your group on this page to tune the plan.",
+   "finish": {
+    "passage": "The Epilogue",
+    "note": "Ishmael floats on Queequeg's coffin. Then go around: who was right, Ahab or Starbuck?"
+   },
+   "contributors": [],
+   "presets": [
+    {
+     "id": "two-long-days",
+     "name": "Two long days",
+     "days": [
+      {
+       "label": "Day 1",
+       "start": "08:00",
+       "end": "23:00"
+      },
+      {
+       "label": "Day 2",
+       "start": "08:00",
+       "end": "23:00"
+      }
+     ],
+     "breaks": [
+      {
+       "after": 2,
+       "label": "Lunch",
+       "minutes": 45
+      },
+      {
+       "after": 5,
+       "label": "Dinner",
+       "minutes": 45
+      },
+      {
+       "after": 9,
+       "label": "Lunch",
+       "minutes": 45
+      },
+      {
+       "after": 12,
+       "label": "Dinner",
+       "minutes": 45
+      }
+     ],
+     "finishMinutes": 20
+    },
+    {
+     "id": "weekend",
+     "name": "Weekend read-a-thon",
+     "days": [
+      {
+       "label": "Friday",
+       "start": "17:00",
+       "end": "24:00"
+      },
+      {
+       "label": "Saturday",
+       "start": "07:00",
+       "end": "20:00"
+      }
+     ],
+     "breaks": [
+      {
+       "after": 1,
+       "label": "Dinner",
+       "minutes": 45
+      },
+      {
+       "after": 9,
+       "label": "Lunch",
+       "minutes": 45
+      },
+      {
+       "after": 11,
+       "label": "Activity",
+       "minutes": 20
+      }
+     ],
+     "finishMinutes": 20
+    },
+    {
+     "id": "two-days",
+     "name": "Two full days",
+     "days": [
+      {
+       "label": "Day 1",
+       "start": "08:00",
+       "end": "20:00"
+      },
+      {
+       "label": "Day 2",
+       "start": "08:00",
+       "end": "20:00"
+      }
+     ],
+     "breaks": [
+      {
        "after": 3,
+       "label": "Lunch",
+       "minutes": 45
+      },
+      {
+       "after": 6,
+       "label": "Dinner",
+       "minutes": 45
+      }
+     ],
+     "finishMinutes": 20
+    },
+    {
+     "id": "own-1",
+     "name": "Your own times: one day",
+     "days": [
+      {
+       "label": "The day",
+       "start": "09:00",
+       "end": "17:00"
+      }
+     ],
+     "breaks": [
+      {
+       "after": 7,
+       "label": "Lunch",
+       "minutes": 45
+      }
+     ],
+     "finishMinutes": 20
+    },
+    {
+     "id": "own-2",
+     "name": "Your own times: two days",
+     "days": [
+      {
+       "label": "Day 1",
+       "start": "09:00",
+       "end": "17:00"
+      },
+      {
+       "label": "Day 2",
+       "start": "09:00",
+       "end": "17:00"
+      }
+     ],
+     "breaks": [
+      {
+       "after": 4,
        "label": "Lunch",
        "minutes": 45
       }
@@ -1992,112 +1950,138 @@
    ],
    "unit": "part",
    "estimated": true,
-   "textName": "The Hobbit (estimated word counts)",
+   "textName": "Moby-Dick (estimated word counts)",
    "textSource": "Estimated from the published book; no text is stored",
-   "words": 95000,
-   "chapters": 19,
+   "words": 205850,
+   "chapters": 136,
    "chunks": [
     {
      "n": 1,
-     "label": "Chapter 1",
+     "label": "Chapters 1–10",
      "from": "Chapter 1",
-     "to": "Chapter 1",
-     "words": 8700,
-     "verses": 58,
-     "difficulty": 2,
-     "setup": "An Unexpected Party is the longest chapter. Let the dwarves' song be sung or read with gusto."
+     "to": "Chapter 10",
+     "words": 15200,
+     "verses": 110,
+     "difficulty": 4,
+     "setup": "“Call me Ishmael.” The first line goes to your best reader."
     },
     {
      "n": 2,
-     "label": "Chapters 2–3",
-     "from": "Chapter 2",
-     "to": "Chapter 3",
-     "words": 8600,
-     "verses": 58,
-     "difficulty": 2
+     "label": "Chapters 11–20",
+     "from": "Chapter 11",
+     "to": "Chapter 20",
+     "words": 15200,
+     "verses": 110,
+     "difficulty": 4
     },
     {
      "n": 3,
-     "label": "Chapters 4–5",
-     "from": "Chapter 4",
-     "to": "Chapter 5",
-     "words": 10900,
-     "verses": 73,
-     "difficulty": 2
+     "label": "Chapters 21–30",
+     "from": "Chapter 21",
+     "to": "Chapter 30",
+     "words": 15200,
+     "verses": 110,
+     "difficulty": 4
     },
     {
      "n": 4,
-     "label": "Chapter 6",
-     "from": "Chapter 6",
-     "to": "Chapter 6",
-     "words": 6700,
-     "verses": 45,
-     "difficulty": 2
+     "label": "Chapters 31–40",
+     "from": "Chapter 31",
+     "to": "Chapter 40",
+     "words": 15200,
+     "verses": 110,
+     "difficulty": 4,
+     "setup": "Some chapters are whaling lore. Keep them moving; they're part of the fun."
     },
     {
      "n": 5,
-     "label": "Chapter 7",
-     "from": "Chapter 7",
-     "to": "Chapter 7",
-     "words": 8600,
-     "verses": 58,
-     "difficulty": 2
+     "label": "Chapters 41–50",
+     "from": "Chapter 41",
+     "to": "Chapter 50",
+     "words": 15200,
+     "verses": 110,
+     "difficulty": 4
     },
     {
      "n": 6,
-     "label": "Chapter 8",
-     "from": "Chapter 8",
-     "to": "Chapter 8",
-     "words": 7600,
-     "verses": 51,
-     "difficulty": 2,
-     "setup": "Flies and Spiders: the scariest stretch for young kids. A good one for a steady older reader."
+     "label": "Chapters 51–60",
+     "from": "Chapter 51",
+     "to": "Chapter 60",
+     "words": 15200,
+     "verses": 110,
+     "difficulty": 4
     },
     {
      "n": 7,
-     "label": "Chapters 9–10",
-     "from": "Chapter 9",
-     "to": "Chapter 10",
-     "words": 9000,
-     "verses": 60,
-     "difficulty": 2
+     "label": "Chapters 61–70",
+     "from": "Chapter 61",
+     "to": "Chapter 70",
+     "words": 15200,
+     "verses": 110,
+     "difficulty": 4
     },
     {
      "n": 8,
-     "label": "Chapters 11–12",
-     "from": "Chapter 11",
-     "to": "Chapter 12",
-     "words": 9000,
-     "verses": 60,
-     "difficulty": 2
+     "label": "Chapters 71–80",
+     "from": "Chapter 71",
+     "to": "Chapter 80",
+     "words": 15200,
+     "verses": 110,
+     "difficulty": 4
     },
     {
      "n": 9,
-     "label": "Chapters 13–14",
-     "from": "Chapter 13",
-     "to": "Chapter 14",
-     "words": 7800,
-     "verses": 52,
-     "difficulty": 2
+     "label": "Chapters 81–90",
+     "from": "Chapter 81",
+     "to": "Chapter 90",
+     "words": 15200,
+     "verses": 110,
+     "difficulty": 4
     },
     {
      "n": 10,
-     "label": "Chapters 15–16",
-     "from": "Chapter 15",
-     "to": "Chapter 16",
-     "words": 7100,
-     "verses": 48,
-     "difficulty": 2
+     "label": "Chapters 91–100",
+     "from": "Chapter 91",
+     "to": "Chapter 100",
+     "words": 15200,
+     "verses": 110,
+     "difficulty": 4
     },
     {
      "n": 11,
-     "label": "Chapters 17–19",
-     "from": "Chapter 17",
-     "to": "Chapter 19",
-     "words": 11000,
-     "verses": 74,
-     "difficulty": 2,
-     "setup": "The Battle of Five Armies, then home. Save energy for the last chapter."
+     "label": "Chapters 101–110",
+     "from": "Chapter 101",
+     "to": "Chapter 110",
+     "words": 15200,
+     "verses": 110,
+     "difficulty": 4
+    },
+    {
+     "n": 12,
+     "label": "Chapters 111–120",
+     "from": "Chapter 111",
+     "to": "Chapter 120",
+     "words": 15200,
+     "verses": 110,
+     "difficulty": 4
+    },
+    {
+     "n": 13,
+     "label": "Chapters 121–130",
+     "from": "Chapter 121",
+     "to": "Chapter 130",
+     "words": 15200,
+     "verses": 110,
+     "difficulty": 4
+    },
+    {
+     "n": 14,
+     "label": "Chapters 131–135 and Epilogue",
+     "from": "Chapter 131",
+     "to": "Epilogue 1",
+     "words": 8250,
+     "verses": 60,
+     "difficulty": 4
     }
    ]
   },
@@ -2381,6 +2365,865 @@
    ]
   },
   {
+   "id": "paradise-lost",
+   "title": "Paradise Lost",
+   "shelf": "Classics",
+   "tradition": "John Milton",
+   "about": "Milton's epic of the Fall, in blank verse made to be heard. About eight hours aloud: one long day, as colleges do it.",
+   "edition": "Word counts are estimates from the book's length for now. Any edition works; it's free on Project Gutenberg. Time your group on this page to tune the plan.",
+   "finish": {
+    "passage": "The last lines of Book XII",
+    "note": "Adam and Eve walk out “hand in hand with wandering steps and slow.” Read the last four lines together."
+   },
+   "contributors": [],
+   "presets": [
+    {
+     "id": "day",
+     "name": "One day",
+     "days": [
+      {
+       "label": "Saturday",
+       "start": "08:30",
+       "end": "18:00"
+      }
+     ],
+     "breaks": [
+      {
+       "after": 3,
+       "label": "Activity",
+       "minutes": 20
+      },
+      {
+       "after": 6,
+       "label": "Lunch",
+       "minutes": 45
+      },
+      {
+       "after": 11,
+       "label": "Activity",
+       "minutes": 20
+      }
+     ],
+     "finishMinutes": 20
+    },
+    {
+     "id": "two-evenings",
+     "name": "Two evenings",
+     "days": [
+      {
+       "label": "Evening 1",
+       "start": "18:00",
+       "end": "21:30"
+      },
+      {
+       "label": "Evening 2",
+       "start": "18:00",
+       "end": "21:30"
+      }
+     ],
+     "breaks": [
+      {
+       "after": 3,
+       "label": "Snack",
+       "minutes": 15
+      }
+     ],
+     "finishMinutes": 20
+    },
+    {
+     "id": "own-1",
+     "name": "Your own times: one day",
+     "days": [
+      {
+       "label": "The day",
+       "start": "09:00",
+       "end": "17:00"
+      }
+     ],
+     "breaks": [
+      {
+       "after": 6,
+       "label": "Lunch",
+       "minutes": 45
+      }
+     ],
+     "finishMinutes": 20
+    },
+    {
+     "id": "own-2",
+     "name": "Your own times: two days",
+     "days": [
+      {
+       "label": "Day 1",
+       "start": "09:00",
+       "end": "17:00"
+      },
+      {
+       "label": "Day 2",
+       "start": "09:00",
+       "end": "17:00"
+      }
+     ],
+     "breaks": [
+      {
+       "after": 3,
+       "label": "Lunch",
+       "minutes": 45
+      }
+     ],
+     "finishMinutes": 20
+    }
+   ],
+   "unit": "part",
+   "estimated": true,
+   "textName": "Paradise Lost, 1674 text (estimated from line counts)",
+   "textSource": "Estimated from the published book; no text is stored",
+   "words": 79268,
+   "chapters": 12,
+   "chunks": [
+    {
+     "n": 1,
+     "label": "Book I",
+     "from": "Book 1",
+     "to": "Book 1",
+     "words": 5985,
+     "verses": 40,
+     "difficulty": 5,
+     "setup": "Satan's speeches. Give them to your boldest reader."
+    },
+    {
+     "n": 2,
+     "label": "Book II",
+     "from": "Book 2",
+     "to": "Book 2",
+     "words": 7912,
+     "verses": 53,
+     "difficulty": 5
+    },
+    {
+     "n": 3,
+     "label": "Book III",
+     "from": "Book 3",
+     "to": "Book 3",
+     "words": 5565,
+     "verses": 38,
+     "difficulty": 4
+    },
+    {
+     "n": 4,
+     "label": "Book IV",
+     "from": "Book 4",
+     "to": "Book 4",
+     "words": 7612,
+     "verses": 51,
+     "difficulty": 4
+    },
+    {
+     "n": 5,
+     "label": "Book V",
+     "from": "Book 5",
+     "to": "Book 5",
+     "words": 6802,
+     "verses": 46,
+     "difficulty": 4
+    },
+    {
+     "n": 6,
+     "label": "Book VI",
+     "from": "Book 6",
+     "to": "Book 6",
+     "words": 6840,
+     "verses": 46,
+     "difficulty": 4
+    },
+    {
+     "n": 7,
+     "label": "Book VII",
+     "from": "Book 7",
+     "to": "Book 7",
+     "words": 4800,
+     "verses": 32,
+     "difficulty": 4
+    },
+    {
+     "n": 8,
+     "label": "Book VIII",
+     "from": "Book 8",
+     "to": "Book 8",
+     "words": 4898,
+     "verses": 33,
+     "difficulty": 4
+    },
+    {
+     "n": 9,
+     "label": "Book IX",
+     "from": "Book 9",
+     "to": "Book 9",
+     "words": 8918,
+     "verses": 60,
+     "difficulty": 5,
+     "setup": "The temptation. The heart of the poem."
+    },
+    {
+     "n": 10,
+     "label": "Book X",
+     "from": "Book 10",
+     "to": "Book 10",
+     "words": 8280,
+     "verses": 56,
+     "difficulty": 4
+    },
+    {
+     "n": 11,
+     "label": "Book XI",
+     "from": "Book 11",
+     "to": "Book 11",
+     "words": 6788,
+     "verses": 46,
+     "difficulty": 4
+    },
+    {
+     "n": 12,
+     "label": "Book XII",
+     "from": "Book 12",
+     "to": "Book 12",
+     "words": 4868,
+     "verses": 33,
+     "difficulty": 4
+    }
+   ]
+  },
+  {
+   "id": "hamlet",
+   "title": "Hamlet",
+   "shelf": "Classics",
+   "tradition": "William Shakespeare",
+   "about": "Shakespeare's longest play, read in parts. About three and a quarter hours aloud: one evening, a reader for each role.",
+   "edition": "Word counts are estimates from the book's length for now. Any edition works; it's free on Project Gutenberg. Time your group on this page to tune the plan.",
+   "finish": {
+    "passage": "The last scene of Act 5",
+    "note": "Fortinbras orders the soldiers to shoot. Then go around: was Hamlet mad?"
+   },
+   "contributors": [],
+   "presets": [
+    {
+     "id": "evening",
+     "name": "One evening",
+     "days": [
+      {
+       "label": "Evening",
+       "start": "18:00",
+       "end": "21:30"
+      }
+     ],
+     "breaks": [
+      {
+       "after": 3,
+       "label": "Hot cocoa",
+       "minutes": 15
+      }
+     ],
+     "finishMinutes": 15
+    },
+    {
+     "id": "morning",
+     "name": "One morning",
+     "days": [
+      {
+       "label": "Morning",
+       "start": "08:30",
+       "end": "11:30"
+      }
+     ],
+     "breaks": [
+      {
+       "after": 3,
+       "label": "Snack",
+       "minutes": 15
+      }
+     ],
+     "finishMinutes": 15
+    },
+    {
+     "id": "own-1",
+     "name": "Your own times: one day",
+     "days": [
+      {
+       "label": "The day",
+       "start": "09:00",
+       "end": "17:00"
+      }
+     ],
+     "breaks": [
+      {
+       "after": 2,
+       "label": "Lunch",
+       "minutes": 45
+      }
+     ],
+     "finishMinutes": 20
+    },
+    {
+     "id": "own-2",
+     "name": "Your own times: two days",
+     "days": [
+      {
+       "label": "Day 1",
+       "start": "09:00",
+       "end": "17:00"
+      },
+      {
+       "label": "Day 2",
+       "start": "09:00",
+       "end": "17:00"
+      }
+     ],
+     "breaks": [
+      {
+       "after": 1,
+       "label": "Lunch",
+       "minutes": 45
+      }
+     ],
+     "finishMinutes": 20
+    }
+   ],
+   "unit": "part",
+   "estimated": true,
+   "textName": "Hamlet (estimated word counts)",
+   "textSource": "Estimated from the published book; no text is stored",
+   "words": 31200,
+   "chapters": 5,
+   "chunks": [
+    {
+     "n": 1,
+     "label": "Act 1",
+     "from": "Act 1",
+     "to": "Act 1",
+     "words": 7700,
+     "verses": 52,
+     "difficulty": 4,
+     "setup": "Hand out parts. The ghost scene: lights low."
+    },
+    {
+     "n": 2,
+     "label": "Act 2",
+     "from": "Act 2",
+     "to": "Act 2",
+     "words": 5800,
+     "verses": 39,
+     "difficulty": 4
+    },
+    {
+     "n": 3,
+     "label": "Act 3",
+     "from": "Act 3",
+     "to": "Act 3",
+     "words": 7100,
+     "verses": 48,
+     "difficulty": 4,
+     "setup": "“To be, or not to be.” Let Hamlet's reader take their time."
+    },
+    {
+     "n": 4,
+     "label": "Act 4",
+     "from": "Act 4",
+     "to": "Act 4",
+     "words": 5000,
+     "verses": 34,
+     "difficulty": 4
+    },
+    {
+     "n": 5,
+     "label": "Act 5",
+     "from": "Act 5",
+     "to": "Act 5",
+     "words": 5600,
+     "verses": 38,
+     "difficulty": 4
+    }
+   ]
+  },
+  {
+   "id": "the-hobbit",
+   "title": "The Hobbit",
+   "shelf": "Classics",
+   "tradition": "J. R. R. Tolkien",
+   "about": "Bilbo, thirteen dwarves, a wizard and a dragon. About ten hours aloud: one long day or a Friday night and Saturday.",
+   "edition": "Still in copyright, so word counts are estimates from the published book. Bring your own copies; time your group on this page to tune the plan.",
+   "finish": {
+    "passage": "The last lines of the book",
+    "note": "Gandalf reminds Bilbo he's “only quite a little fellow in a wide world after all.” Then go around: what's your Lonely Mountain?"
+   },
+   "contributors": [],
+   "presets": [
+    {
+     "id": "day",
+     "name": "One long day",
+     "days": [
+      {
+       "label": "Saturday",
+       "start": "08:00",
+       "end": "20:30"
+      }
+     ],
+     "breaks": [
+      {
+       "after": 3,
+       "label": "Activity",
+       "minutes": 20
+      },
+      {
+       "after": 5,
+       "label": "Lunch",
+       "minutes": 45
+      },
+      {
+       "after": 8,
+       "label": "Activity",
+       "minutes": 20
+      },
+      {
+       "after": 10,
+       "label": "Dinner",
+       "minutes": 40
+      }
+     ],
+     "finishMinutes": 20
+    },
+    {
+     "id": "weekend",
+     "name": "Friday night and Saturday",
+     "days": [
+      {
+       "label": "Friday",
+       "start": "18:00",
+       "end": "21:30"
+      },
+      {
+       "label": "Saturday",
+       "start": "09:00",
+       "end": "17:00"
+      }
+     ],
+     "breaks": [
+      {
+       "after": 6,
+       "label": "Activity",
+       "minutes": 20
+      },
+      {
+       "after": 8,
+       "label": "Lunch",
+       "minutes": 45
+      }
+     ],
+     "finishMinutes": 20
+    },
+    {
+     "id": "day-std",
+     "name": "One day",
+     "days": [
+      {
+       "label": "Saturday",
+       "start": "08:30",
+       "end": "18:00"
+      }
+     ],
+     "breaks": [
+      {
+       "after": 3,
+       "label": "Activity",
+       "minutes": 20
+      },
+      {
+       "after": 6,
+       "label": "Lunch",
+       "minutes": 45
+      },
+      {
+       "after": 10,
+       "label": "Activity",
+       "minutes": 20
+      }
+     ],
+     "finishMinutes": 20
+    },
+    {
+     "id": "own-1",
+     "name": "Your own times: one day",
+     "days": [
+      {
+       "label": "The day",
+       "start": "09:00",
+       "end": "17:00"
+      }
+     ],
+     "breaks": [
+      {
+       "after": 6,
+       "label": "Lunch",
+       "minutes": 45
+      }
+     ],
+     "finishMinutes": 20
+    },
+    {
+     "id": "own-2",
+     "name": "Your own times: two days",
+     "days": [
+      {
+       "label": "Day 1",
+       "start": "09:00",
+       "end": "17:00"
+      },
+      {
+       "label": "Day 2",
+       "start": "09:00",
+       "end": "17:00"
+      }
+     ],
+     "breaks": [
+      {
+       "after": 3,
+       "label": "Lunch",
+       "minutes": 45
+      }
+     ],
+     "finishMinutes": 20
+    }
+   ],
+   "unit": "part",
+   "estimated": true,
+   "textName": "The Hobbit (estimated word counts)",
+   "textSource": "Estimated from the published book; no text is stored",
+   "words": 95000,
+   "chapters": 19,
+   "chunks": [
+    {
+     "n": 1,
+     "label": "Chapter 1",
+     "from": "Chapter 1",
+     "to": "Chapter 1",
+     "words": 8700,
+     "verses": 58,
+     "difficulty": 2,
+     "setup": "An Unexpected Party is the longest chapter. Let the dwarves' song be sung or read with gusto."
+    },
+    {
+     "n": 2,
+     "label": "Chapters 2–3",
+     "from": "Chapter 2",
+     "to": "Chapter 3",
+     "words": 8600,
+     "verses": 58,
+     "difficulty": 2
+    },
+    {
+     "n": 3,
+     "label": "Chapters 4–5",
+     "from": "Chapter 4",
+     "to": "Chapter 5",
+     "words": 10900,
+     "verses": 73,
+     "difficulty": 2
+    },
+    {
+     "n": 4,
+     "label": "Chapter 6",
+     "from": "Chapter 6",
+     "to": "Chapter 6",
+     "words": 6700,
+     "verses": 45,
+     "difficulty": 2
+    },
+    {
+     "n": 5,
+     "label": "Chapter 7",
+     "from": "Chapter 7",
+     "to": "Chapter 7",
+     "words": 8600,
+     "verses": 58,
+     "difficulty": 2
+    },
+    {
+     "n": 6,
+     "label": "Chapter 8",
+     "from": "Chapter 8",
+     "to": "Chapter 8",
+     "words": 7600,
+     "verses": 51,
+     "difficulty": 2,
+     "setup": "Flies and Spiders: the scariest stretch for young kids. A good one for a steady older reader."
+    },
+    {
+     "n": 7,
+     "label": "Chapters 9–10",
+     "from": "Chapter 9",
+     "to": "Chapter 10",
+     "words": 9000,
+     "verses": 60,
+     "difficulty": 2
+    },
+    {
+     "n": 8,
+     "label": "Chapters 11–12",
+     "from": "Chapter 11",
+     "to": "Chapter 12",
+     "words": 9000,
+     "verses": 60,
+     "difficulty": 2
+    },
+    {
+     "n": 9,
+     "label": "Chapters 13–14",
+     "from": "Chapter 13",
+     "to": "Chapter 14",
+     "words": 7800,
+     "verses": 52,
+     "difficulty": 2
+    },
+    {
+     "n": 10,
+     "label": "Chapters 15–16",
+     "from": "Chapter 15",
+     "to": "Chapter 16",
+     "words": 7100,
+     "verses": 48,
+     "difficulty": 2
+    },
+    {
+     "n": 11,
+     "label": "Chapters 17–19",
+     "from": "Chapter 17",
+     "to": "Chapter 19",
+     "words": 11000,
+     "verses": 74,
+     "difficulty": 2,
+     "setup": "The Battle of Five Armies, then home. Save energy for the last chapter."
+    }
+   ]
+  },
+  {
+   "id": "treasure-island",
+   "title": "Treasure Island",
+   "shelf": "Classics",
+   "tradition": "Robert Louis Stevenson",
+   "about": "Pirates, a map and Long John Silver, told by a boy. About seven hours aloud: one great Saturday.",
+   "edition": "Word counts from the Project Gutenberg text. Any edition works.",
+   "finish": {
+    "passage": "The last two paragraphs",
+    "note": "Jim's last words about the island and “Pieces of eight!” Then go around: was Long John Silver a villain?"
+   },
+   "contributors": [],
+   "presets": [
+    {
+     "id": "day",
+     "name": "One day",
+     "days": [
+      {
+       "label": "Saturday",
+       "start": "08:30",
+       "end": "17:30"
+      }
+     ],
+     "breaks": [
+      {
+       "after": 3,
+       "label": "Activity",
+       "minutes": 20
+      },
+      {
+       "after": 6,
+       "label": "Lunch",
+       "minutes": 45
+      },
+      {
+       "after": 9,
+       "label": "Activity",
+       "minutes": 20
+      }
+     ],
+     "finishMinutes": 20
+    },
+    {
+     "id": "two-evenings",
+     "name": "Two evenings",
+     "days": [
+      {
+       "label": "Evening 1",
+       "start": "18:00",
+       "end": "21:30"
+      },
+      {
+       "label": "Evening 2",
+       "start": "18:00",
+       "end": "21:30"
+      }
+     ],
+     "breaks": [
+      {
+       "after": 3,
+       "label": "Snack",
+       "minutes": 15
+      }
+     ],
+     "finishMinutes": 20
+    },
+    {
+     "id": "own-1",
+     "name": "Your own times: one day",
+     "days": [
+      {
+       "label": "The day",
+       "start": "09:00",
+       "end": "17:00"
+      }
+     ],
+     "breaks": [
+      {
+       "after": 6,
+       "label": "Lunch",
+       "minutes": 45
+      }
+     ],
+     "finishMinutes": 20
+    },
+    {
+     "id": "own-2",
+     "name": "Your own times: two days",
+     "days": [
+      {
+       "label": "Day 1",
+       "start": "09:00",
+       "end": "17:00"
+      },
+      {
+       "label": "Day 2",
+       "start": "09:00",
+       "end": "17:00"
+      }
+     ],
+     "breaks": [
+      {
+       "after": 3,
+       "label": "Lunch",
+       "minutes": 45
+      }
+     ],
+     "finishMinutes": 20
+    }
+   ],
+   "unit": "paragraph",
+   "estimated": false,
+   "textName": "Treasure Island (Project Gutenberg 120)",
+   "textSource": "https://www.gutenberg.org/ebooks/120",
+   "words": 67838,
+   "chapters": 34,
+   "chunks": [
+    {
+     "n": 1,
+     "label": "Chapters 1–3 · The Old Buccaneer",
+     "from": "Chapter 1",
+     "to": "Chapter 3",
+     "words": 6612,
+     "verses": 113,
+     "difficulty": 2
+    },
+    {
+     "n": 2,
+     "label": "Chapters 4–6 · The Old Buccaneer",
+     "from": "Chapter 4",
+     "to": "Chapter 6",
+     "words": 5946,
+     "verses": 128,
+     "difficulty": 2
+    },
+    {
+     "n": 3,
+     "label": "Chapters 7–9 · The Sea-Cook",
+     "from": "Chapter 7",
+     "to": "Chapter 9",
+     "words": 5304,
+     "verses": 142,
+     "difficulty": 2
+    },
+    {
+     "n": 4,
+     "label": "Chapters 10–12 · The Sea-Cook",
+     "from": "Chapter 10",
+     "to": "Chapter 12",
+     "words": 5845,
+     "verses": 121,
+     "difficulty": 2
+    },
+    {
+     "n": 5,
+     "label": "Chapters 13–15 · My Shore Adventure",
+     "from": "Chapter 13",
+     "to": "Chapter 15",
+     "words": 5935,
+     "verses": 121,
+     "difficulty": 2
+    },
+    {
+     "n": 6,
+     "label": "Chapters 16–18 · The Stockade",
+     "from": "Chapter 16",
+     "to": "Chapter 18",
+     "words": 4603,
+     "verses": 123,
+     "difficulty": 3,
+     "setup": "Chapters 16 to 18 are told by Dr. Livesey, not Jim. Tell listeners the narrator changes."
+    },
+    {
+     "n": 7,
+     "label": "Chapters 19–21 · The Stockade",
+     "from": "Chapter 19",
+     "to": "Chapter 21",
+     "words": 5904,
+     "verses": 145,
+     "difficulty": 2
+    },
+    {
+     "n": 8,
+     "label": "Chapters 22–24 · My Sea Adventure",
+     "from": "Chapter 22",
+     "to": "Chapter 24",
+     "words": 5638,
+     "verses": 90,
+     "difficulty": 2
+    },
+    {
+     "n": 9,
+     "label": "Chapters 25–27 · My Sea Adventure",
+     "from": "Chapter 25",
+     "to": "Chapter 27",
+     "words": 6805,
+     "verses": 117,
+     "difficulty": 2
+    },
+    {
+     "n": 10,
+     "label": "Chapters 28–30 · Captain Silver",
+     "from": "Chapter 28",
+     "to": "Chapter 30",
+     "words": 7149,
+     "verses": 154,
+     "difficulty": 2
+    },
+    {
+     "n": 11,
+     "label": "Chapters 31–34 · Captain Silver",
+     "from": "Chapter 31",
+     "to": "Chapter 34",
+     "words": 8097,
+     "verses": 161,
+     "difficulty": 2
+    }
+   ]
+  },
+  {
    "id": "anxious-generation",
    "title": "The Anxious Generation",
    "shelf": "Kids today",
@@ -2603,6 +3446,1058 @@
      "verses": 61,
      "difficulty": 2,
      "setup": "What parents can do now. Let a teen and a parent alternate turns."
+    }
+   ]
+  },
+  {
+   "id": "ten-to-twenty-five",
+   "title": "10 to 25",
+   "shelf": "Kids today",
+   "tradition": "David Yeager",
+   "about": "How to motivate young people by respecting them: the mentor mindset. About eleven and a half hours aloud: a Friday night and Saturday for parents, coaches and teachers.",
+   "edition": "Still in copyright, so word counts are estimates and the plan cuts it into equal sections by length: mark where each section starts in your copy. Bring your own copies; time your group on this page to tune the plan.",
+   "finish": {
+    "passage": "The last chapter",
+    "note": "Then go around: one thing you'll stop doing, and one you'll start."
+   },
+   "contributors": [],
+   "presets": [
+    {
+     "id": "long-day",
+     "name": "One long day",
+     "days": [
+      {
+       "label": "Saturday",
+       "start": "07:30",
+       "end": "21:30"
+      }
+     ],
+     "breaks": [
+      {
+       "after": 2,
+       "label": "Activity",
+       "minutes": 20
+      },
+      {
+       "after": 4,
+       "label": "Lunch",
+       "minutes": 45
+      },
+      {
+       "after": 7,
+       "label": "Activity",
+       "minutes": 20
+      },
+      {
+       "after": 9,
+       "label": "Dinner",
+       "minutes": 45
+      }
+     ],
+     "finishMinutes": 20
+    },
+    {
+     "id": "fri-sat",
+     "name": "Friday night and Saturday",
+     "days": [
+      {
+       "label": "Friday",
+       "start": "18:00",
+       "end": "21:30"
+      },
+      {
+       "label": "Saturday",
+       "start": "08:30",
+       "end": "18:00"
+      }
+     ],
+     "breaks": [
+      {
+       "after": 6,
+       "label": "Lunch",
+       "minutes": 45
+      },
+      {
+       "after": 9,
+       "label": "Activity",
+       "minutes": 20
+      }
+     ],
+     "finishMinutes": 20
+    },
+    {
+     "id": "own-1",
+     "name": "Your own times: one day",
+     "days": [
+      {
+       "label": "The day",
+       "start": "09:00",
+       "end": "17:00"
+      }
+     ],
+     "breaks": [
+      {
+       "after": 5,
+       "label": "Lunch",
+       "minutes": 45
+      }
+     ],
+     "finishMinutes": 20
+    },
+    {
+     "id": "own-2",
+     "name": "Your own times: two days",
+     "days": [
+      {
+       "label": "Day 1",
+       "start": "09:00",
+       "end": "17:00"
+      },
+      {
+       "label": "Day 2",
+       "start": "09:00",
+       "end": "17:00"
+      }
+     ],
+     "breaks": [
+      {
+       "after": 2,
+       "label": "Lunch",
+       "minutes": 45
+      }
+     ],
+     "finishMinutes": 20
+    }
+   ],
+   "unit": "part",
+   "estimated": true,
+   "textName": "10 to 25 (estimated, equal sections)",
+   "textSource": "Estimated from the published book; no text is stored",
+   "words": 110000,
+   "chapters": 10,
+   "chunks": [
+    {
+     "n": 1,
+     "label": "Section 1 of 10",
+     "from": "Section 1",
+     "to": "Section 1",
+     "words": 11000,
+     "verses": 74,
+     "difficulty": 3,
+     "setup": "Start with the introduction. Ask every adult to think of one young person they lead."
+    },
+    {
+     "n": 2,
+     "label": "Section 2 of 10",
+     "from": "Section 2",
+     "to": "Section 2",
+     "words": 11000,
+     "verses": 74,
+     "difficulty": 3
+    },
+    {
+     "n": 3,
+     "label": "Section 3 of 10",
+     "from": "Section 3",
+     "to": "Section 3",
+     "words": 11000,
+     "verses": 74,
+     "difficulty": 3
+    },
+    {
+     "n": 4,
+     "label": "Section 4 of 10",
+     "from": "Section 4",
+     "to": "Section 4",
+     "words": 11000,
+     "verses": 74,
+     "difficulty": 3
+    },
+    {
+     "n": 5,
+     "label": "Section 5 of 10",
+     "from": "Section 5",
+     "to": "Section 5",
+     "words": 11000,
+     "verses": 74,
+     "difficulty": 3
+    },
+    {
+     "n": 6,
+     "label": "Section 6 of 10",
+     "from": "Section 6",
+     "to": "Section 6",
+     "words": 11000,
+     "verses": 74,
+     "difficulty": 3
+    },
+    {
+     "n": 7,
+     "label": "Section 7 of 10",
+     "from": "Section 7",
+     "to": "Section 7",
+     "words": 11000,
+     "verses": 74,
+     "difficulty": 3
+    },
+    {
+     "n": 8,
+     "label": "Section 8 of 10",
+     "from": "Section 8",
+     "to": "Section 8",
+     "words": 11000,
+     "verses": 74,
+     "difficulty": 3
+    },
+    {
+     "n": 9,
+     "label": "Section 9 of 10",
+     "from": "Section 9",
+     "to": "Section 9",
+     "words": 11000,
+     "verses": 74,
+     "difficulty": 3
+    },
+    {
+     "n": 10,
+     "label": "Section 10 of 10",
+     "from": "Section 10",
+     "to": "Section 10",
+     "words": 11000,
+     "verses": 74,
+     "difficulty": 3
+    }
+   ]
+  },
+  {
+   "id": "new-dark-ages",
+   "title": "The New Dark Ages",
+   "shelf": "Kids today",
+   "tradition": "James Marriott",
+   "about": "Why the collapse of reading is a civilizational turn, and what to do about it. About nine hours aloud: one long day.",
+   "edition": "Still in copyright, so word counts are estimates and the plan cuts it into equal sections by length: mark where each section starts in your copy. Bring your own copies; time your group on this page to tune the plan.",
+   "finish": {
+    "passage": "The last chapter",
+    "note": "Then go around: what will your house read next?"
+   },
+   "contributors": [],
+   "presets": [
+    {
+     "id": "day",
+     "name": "One day",
+     "days": [
+      {
+       "label": "Saturday",
+       "start": "08:30",
+       "end": "18:00"
+      }
+     ],
+     "breaks": [
+      {
+       "after": 2,
+       "label": "Activity",
+       "minutes": 20
+      },
+      {
+       "after": 4,
+       "label": "Lunch",
+       "minutes": 45
+      },
+      {
+       "after": 7,
+       "label": "Activity",
+       "minutes": 20
+      }
+     ],
+     "finishMinutes": 20
+    },
+    {
+     "id": "own-1",
+     "name": "Your own times: one day",
+     "days": [
+      {
+       "label": "The day",
+       "start": "09:00",
+       "end": "17:00"
+      }
+     ],
+     "breaks": [
+      {
+       "after": 4,
+       "label": "Lunch",
+       "minutes": 45
+      }
+     ],
+     "finishMinutes": 20
+    },
+    {
+     "id": "own-2",
+     "name": "Your own times: two days",
+     "days": [
+      {
+       "label": "Day 1",
+       "start": "09:00",
+       "end": "17:00"
+      },
+      {
+       "label": "Day 2",
+       "start": "09:00",
+       "end": "17:00"
+      }
+     ],
+     "breaks": [
+      {
+       "after": 2,
+       "label": "Lunch",
+       "minutes": 45
+      }
+     ],
+     "finishMinutes": 20
+    }
+   ],
+   "unit": "part",
+   "estimated": true,
+   "textName": "The New Dark Ages (estimated, equal sections)",
+   "textSource": "Estimated from the published book; no text is stored",
+   "words": 84000,
+   "chapters": 8,
+   "chunks": [
+    {
+     "n": 1,
+     "label": "Section 1 of 8",
+     "from": "Section 1",
+     "to": "Section 1",
+     "words": 10500,
+     "verses": 70,
+     "difficulty": 3
+    },
+    {
+     "n": 2,
+     "label": "Section 2 of 8",
+     "from": "Section 2",
+     "to": "Section 2",
+     "words": 10500,
+     "verses": 70,
+     "difficulty": 3
+    },
+    {
+     "n": 3,
+     "label": "Section 3 of 8",
+     "from": "Section 3",
+     "to": "Section 3",
+     "words": 10500,
+     "verses": 70,
+     "difficulty": 3
+    },
+    {
+     "n": 4,
+     "label": "Section 4 of 8",
+     "from": "Section 4",
+     "to": "Section 4",
+     "words": 10500,
+     "verses": 70,
+     "difficulty": 3
+    },
+    {
+     "n": 5,
+     "label": "Section 5 of 8",
+     "from": "Section 5",
+     "to": "Section 5",
+     "words": 10500,
+     "verses": 70,
+     "difficulty": 3
+    },
+    {
+     "n": 6,
+     "label": "Section 6 of 8",
+     "from": "Section 6",
+     "to": "Section 6",
+     "words": 10500,
+     "verses": 70,
+     "difficulty": 3
+    },
+    {
+     "n": 7,
+     "label": "Section 7 of 8",
+     "from": "Section 7",
+     "to": "Section 7",
+     "words": 10500,
+     "verses": 70,
+     "difficulty": 3
+    },
+    {
+     "n": 8,
+     "label": "Section 8 of 8",
+     "from": "Section 8",
+     "to": "Section 8",
+     "words": 10500,
+     "verses": 70,
+     "difficulty": 3
+    }
+   ]
+  },
+  {
+   "id": "boys-adrift",
+   "title": "Boys Adrift",
+   "shelf": "Kids today",
+   "tradition": "Leonard Sax",
+   "about": "Five factors behind unmotivated boys and underachieving young men. About seven and a half hours aloud: a Friday night and Saturday for parents of sons.",
+   "edition": "Still in copyright, so word counts are estimates and the plan cuts it into equal sections by length: mark where each section starts in your copy. Bring your own copies; time your group on this page to tune the plan.",
+   "finish": {
+    "passage": "The last chapter",
+    "note": "Then go around: one change for the boys in your life."
+   },
+   "contributors": [],
+   "presets": [
+    {
+     "id": "day",
+     "name": "One day",
+     "days": [
+      {
+       "label": "Saturday",
+       "start": "08:30",
+       "end": "18:00"
+      }
+     ],
+     "breaks": [
+      {
+       "after": 2,
+       "label": "Activity",
+       "minutes": 20
+      },
+      {
+       "after": 4,
+       "label": "Lunch",
+       "minutes": 45
+      },
+      {
+       "after": 7,
+       "label": "Activity",
+       "minutes": 20
+      }
+     ],
+     "finishMinutes": 20
+    },
+    {
+     "id": "two-evenings",
+     "name": "Two evenings",
+     "days": [
+      {
+       "label": "Evening 1",
+       "start": "18:00",
+       "end": "21:30"
+      },
+      {
+       "label": "Evening 2",
+       "start": "18:00",
+       "end": "21:30"
+      }
+     ],
+     "breaks": [
+      {
+       "after": 2,
+       "label": "Snack",
+       "minutes": 15
+      }
+     ],
+     "finishMinutes": 20
+    },
+    {
+     "id": "own-1",
+     "name": "Your own times: one day",
+     "days": [
+      {
+       "label": "The day",
+       "start": "09:00",
+       "end": "17:00"
+      }
+     ],
+     "breaks": [
+      {
+       "after": 4,
+       "label": "Lunch",
+       "minutes": 45
+      }
+     ],
+     "finishMinutes": 20
+    },
+    {
+     "id": "own-2",
+     "name": "Your own times: two days",
+     "days": [
+      {
+       "label": "Day 1",
+       "start": "09:00",
+       "end": "17:00"
+      },
+      {
+       "label": "Day 2",
+       "start": "09:00",
+       "end": "17:00"
+      }
+     ],
+     "breaks": [
+      {
+       "after": 2,
+       "label": "Lunch",
+       "minutes": 45
+      }
+     ],
+     "finishMinutes": 20
+    }
+   ],
+   "unit": "part",
+   "estimated": true,
+   "textName": "Boys Adrift (estimated, equal sections)",
+   "textSource": "Estimated from the published book; no text is stored",
+   "words": 72000,
+   "chapters": 8,
+   "chunks": [
+    {
+     "n": 1,
+     "label": "Section 1 of 8",
+     "from": "Section 1",
+     "to": "Section 1",
+     "words": 9000,
+     "verses": 60,
+     "difficulty": 3
+    },
+    {
+     "n": 2,
+     "label": "Section 2 of 8",
+     "from": "Section 2",
+     "to": "Section 2",
+     "words": 9000,
+     "verses": 60,
+     "difficulty": 3
+    },
+    {
+     "n": 3,
+     "label": "Section 3 of 8",
+     "from": "Section 3",
+     "to": "Section 3",
+     "words": 9000,
+     "verses": 60,
+     "difficulty": 3
+    },
+    {
+     "n": 4,
+     "label": "Section 4 of 8",
+     "from": "Section 4",
+     "to": "Section 4",
+     "words": 9000,
+     "verses": 60,
+     "difficulty": 3
+    },
+    {
+     "n": 5,
+     "label": "Section 5 of 8",
+     "from": "Section 5",
+     "to": "Section 5",
+     "words": 9000,
+     "verses": 60,
+     "difficulty": 3
+    },
+    {
+     "n": 6,
+     "label": "Section 6 of 8",
+     "from": "Section 6",
+     "to": "Section 6",
+     "words": 9000,
+     "verses": 60,
+     "difficulty": 3
+    },
+    {
+     "n": 7,
+     "label": "Section 7 of 8",
+     "from": "Section 7",
+     "to": "Section 7",
+     "words": 9000,
+     "verses": 60,
+     "difficulty": 3
+    },
+    {
+     "n": 8,
+     "label": "Section 8 of 8",
+     "from": "Section 8",
+     "to": "Section 8",
+     "words": 9000,
+     "verses": 60,
+     "difficulty": 3
+    }
+   ]
+  },
+  {
+   "id": "girls-on-the-edge",
+   "title": "Girls on the Edge",
+   "shelf": "Kids today",
+   "tradition": "Leonard Sax",
+   "about": "Four factors behind the crisis among girls, and how parents can help. About seven and a half hours aloud: a Friday night and Saturday for parents of daughters.",
+   "edition": "Still in copyright, so word counts are estimates and the plan cuts it into equal sections by length: mark where each section starts in your copy. Bring your own copies; time your group on this page to tune the plan.",
+   "finish": {
+    "passage": "The last chapter",
+    "note": "Then go around: one change for the girls in your life."
+   },
+   "contributors": [],
+   "presets": [
+    {
+     "id": "day",
+     "name": "One day",
+     "days": [
+      {
+       "label": "Saturday",
+       "start": "08:30",
+       "end": "18:00"
+      }
+     ],
+     "breaks": [
+      {
+       "after": 2,
+       "label": "Activity",
+       "minutes": 20
+      },
+      {
+       "after": 4,
+       "label": "Lunch",
+       "minutes": 45
+      },
+      {
+       "after": 7,
+       "label": "Activity",
+       "minutes": 20
+      }
+     ],
+     "finishMinutes": 20
+    },
+    {
+     "id": "two-evenings",
+     "name": "Two evenings",
+     "days": [
+      {
+       "label": "Evening 1",
+       "start": "18:00",
+       "end": "21:30"
+      },
+      {
+       "label": "Evening 2",
+       "start": "18:00",
+       "end": "21:30"
+      }
+     ],
+     "breaks": [
+      {
+       "after": 2,
+       "label": "Snack",
+       "minutes": 15
+      }
+     ],
+     "finishMinutes": 20
+    },
+    {
+     "id": "own-1",
+     "name": "Your own times: one day",
+     "days": [
+      {
+       "label": "The day",
+       "start": "09:00",
+       "end": "17:00"
+      }
+     ],
+     "breaks": [
+      {
+       "after": 4,
+       "label": "Lunch",
+       "minutes": 45
+      }
+     ],
+     "finishMinutes": 20
+    },
+    {
+     "id": "own-2",
+     "name": "Your own times: two days",
+     "days": [
+      {
+       "label": "Day 1",
+       "start": "09:00",
+       "end": "17:00"
+      },
+      {
+       "label": "Day 2",
+       "start": "09:00",
+       "end": "17:00"
+      }
+     ],
+     "breaks": [
+      {
+       "after": 2,
+       "label": "Lunch",
+       "minutes": 45
+      }
+     ],
+     "finishMinutes": 20
+    }
+   ],
+   "unit": "part",
+   "estimated": true,
+   "textName": "Girls on the Edge (estimated, equal sections)",
+   "textSource": "Estimated from the published book; no text is stored",
+   "words": 74400,
+   "chapters": 8,
+   "chunks": [
+    {
+     "n": 1,
+     "label": "Section 1 of 8",
+     "from": "Section 1",
+     "to": "Section 1",
+     "words": 9300,
+     "verses": 62,
+     "difficulty": 3
+    },
+    {
+     "n": 2,
+     "label": "Section 2 of 8",
+     "from": "Section 2",
+     "to": "Section 2",
+     "words": 9300,
+     "verses": 62,
+     "difficulty": 3
+    },
+    {
+     "n": 3,
+     "label": "Section 3 of 8",
+     "from": "Section 3",
+     "to": "Section 3",
+     "words": 9300,
+     "verses": 62,
+     "difficulty": 3
+    },
+    {
+     "n": 4,
+     "label": "Section 4 of 8",
+     "from": "Section 4",
+     "to": "Section 4",
+     "words": 9300,
+     "verses": 62,
+     "difficulty": 3
+    },
+    {
+     "n": 5,
+     "label": "Section 5 of 8",
+     "from": "Section 5",
+     "to": "Section 5",
+     "words": 9300,
+     "verses": 62,
+     "difficulty": 3
+    },
+    {
+     "n": 6,
+     "label": "Section 6 of 8",
+     "from": "Section 6",
+     "to": "Section 6",
+     "words": 9300,
+     "verses": 62,
+     "difficulty": 3
+    },
+    {
+     "n": 7,
+     "label": "Section 7 of 8",
+     "from": "Section 7",
+     "to": "Section 7",
+     "words": 9300,
+     "verses": 62,
+     "difficulty": 3
+    },
+    {
+     "n": 8,
+     "label": "Section 8 of 8",
+     "from": "Section 8",
+     "to": "Section 8",
+     "words": 9300,
+     "verses": 62,
+     "difficulty": 3
+    }
+   ]
+  },
+  {
+   "id": "amusing-ourselves-to-death",
+   "title": "Amusing Ourselves to Death",
+   "shelf": "Kids today",
+   "tradition": "Neil Postman",
+   "about": "Postman's 1985 warning that a culture of entertainment crowds out serious thought. About five hours aloud: one afternoon.",
+   "edition": "Still in copyright, so word counts are estimates. Bring your own copies; time your group on this page to tune the plan.",
+   "finish": {
+    "passage": "The last chapter",
+    "note": "Then go around: where does entertainment crowd out thinking in your house?"
+   },
+   "contributors": [],
+   "presets": [
+    {
+     "id": "afternoon",
+     "name": "One afternoon",
+     "days": [
+      {
+       "label": "Afternoon",
+       "start": "12:30",
+       "end": "17:30"
+      }
+     ],
+     "breaks": [
+      {
+       "after": 3,
+       "label": "Snack",
+       "minutes": 15
+      }
+     ],
+     "finishMinutes": 20
+    },
+    {
+     "id": "own-1",
+     "name": "Your own times: one day",
+     "days": [
+      {
+       "label": "The day",
+       "start": "09:00",
+       "end": "17:00"
+      }
+     ],
+     "breaks": [
+      {
+       "after": 2,
+       "label": "Lunch",
+       "minutes": 45
+      }
+     ],
+     "finishMinutes": 20
+    },
+    {
+     "id": "own-2",
+     "name": "Your own times: two days",
+     "days": [
+      {
+       "label": "Day 1",
+       "start": "09:00",
+       "end": "17:00"
+      },
+      {
+       "label": "Day 2",
+       "start": "09:00",
+       "end": "17:00"
+      }
+     ],
+     "breaks": [
+      {
+       "after": 1,
+       "label": "Lunch",
+       "minutes": 45
+      }
+     ],
+     "finishMinutes": 20
+    }
+   ],
+   "unit": "part",
+   "estimated": true,
+   "textName": "Amusing Ourselves to Death (estimated word counts)",
+   "textSource": "Estimated from the published book; no text is stored",
+   "words": 48000,
+   "chapters": 12,
+   "chunks": [
+    {
+     "n": 1,
+     "label": "Foreword and Chapters 1–2",
+     "from": "Foreword 1",
+     "to": "Chapter 2",
+     "words": 9300,
+     "verses": 63,
+     "difficulty": 3,
+     "setup": "Orwell versus Huxley. Read the foreword slowly."
+    },
+    {
+     "n": 2,
+     "label": "Chapters 3–4",
+     "from": "Chapter 3",
+     "to": "Chapter 4",
+     "words": 8600,
+     "verses": 58,
+     "difficulty": 3
+    },
+    {
+     "n": 3,
+     "label": "Chapters 5–6",
+     "from": "Chapter 5",
+     "to": "Chapter 6",
+     "words": 8600,
+     "verses": 58,
+     "difficulty": 3
+    },
+    {
+     "n": 4,
+     "label": "Chapters 7–8",
+     "from": "Chapter 7",
+     "to": "Chapter 8",
+     "words": 8600,
+     "verses": 58,
+     "difficulty": 3
+    },
+    {
+     "n": 5,
+     "label": "Chapters 9–11",
+     "from": "Chapter 9",
+     "to": "Chapter 11",
+     "words": 12900,
+     "verses": 87,
+     "difficulty": 3
+    }
+   ]
+  },
+  {
+   "id": "christmas-carol",
+   "title": "A Christmas Carol",
+   "shelf": "Seasonal",
+   "season": "Christmas",
+   "tradition": "Charles Dickens",
+   "about": "Five staves, four ghosts, one changed man. About three hours aloud: one December evening with cocoa.",
+   "edition": "Word counts from the Project Gutenberg text. Any edition works.",
+   "finish": {
+    "passage": "The last paragraph of Stave V",
+    "note": "“God bless Us, Every One!” Let the youngest reader say the last line, then go around: who would you send a turkey to?"
+   },
+   "contributors": [],
+   "presets": [
+    {
+     "id": "evening",
+     "name": "One evening",
+     "days": [
+      {
+       "label": "Evening",
+       "start": "18:00",
+       "end": "21:30"
+      }
+     ],
+     "breaks": [
+      {
+       "after": 2,
+       "label": "Hot cocoa",
+       "minutes": 15
+      }
+     ],
+     "finishMinutes": 15
+    },
+    {
+     "id": "morning",
+     "name": "One morning",
+     "days": [
+      {
+       "label": "Morning",
+       "start": "08:30",
+       "end": "11:30"
+      }
+     ],
+     "breaks": [
+      {
+       "after": 3,
+       "label": "Snack",
+       "minutes": 15
+      }
+     ],
+     "finishMinutes": 15
+    },
+    {
+     "id": "own-1",
+     "name": "Your own times: one day",
+     "days": [
+      {
+       "label": "The day",
+       "start": "09:00",
+       "end": "17:00"
+      }
+     ],
+     "breaks": [
+      {
+       "after": 2,
+       "label": "Lunch",
+       "minutes": 45
+      }
+     ],
+     "finishMinutes": 20
+    },
+    {
+     "id": "own-2",
+     "name": "Your own times: two days",
+     "days": [
+      {
+       "label": "Day 1",
+       "start": "09:00",
+       "end": "17:00"
+      },
+      {
+       "label": "Day 2",
+       "start": "09:00",
+       "end": "17:00"
+      }
+     ],
+     "breaks": [
+      {
+       "after": 1,
+       "label": "Lunch",
+       "minutes": 45
+      }
+     ],
+     "finishMinutes": 20
+    }
+   ],
+   "unit": "paragraph",
+   "estimated": false,
+   "textName": "A Christmas Carol (Project Gutenberg 46)",
+   "textSource": "https://www.gutenberg.org/ebooks/46",
+   "words": 28402,
+   "chapters": 5,
+   "chunks": [
+    {
+     "n": 1,
+     "label": "Stave 1",
+     "from": "Stave 1",
+     "to": "Stave 1",
+     "words": 6414,
+     "verses": 173,
+     "difficulty": 3,
+     "setup": "Marley's ghost. Dickens's sentences are long; tell readers to take a breath at the commas and enjoy the jokes."
+    },
+    {
+     "n": 2,
+     "label": "Stave 2",
+     "from": "Stave 2",
+     "to": "Stave 2",
+     "words": 6149,
+     "verses": 151,
+     "difficulty": 2
+    },
+    {
+     "n": 3,
+     "label": "Stave 3",
+     "from": "Stave 3",
+     "to": "Stave 3",
+     "words": 8199,
+     "verses": 148,
+     "difficulty": 2,
+     "setup": "The longest stave: the Cratchits' Christmas dinner and Tiny Tim. Give it to a warm, expressive reader."
+    },
+    {
+     "n": 4,
+     "label": "Stave 4",
+     "from": "Stave 4",
+     "to": "Stave 4",
+     "words": 5348,
+     "verses": 166,
+     "difficulty": 3
+    },
+    {
+     "n": 5,
+     "label": "Stave 5",
+     "from": "Stave 5",
+     "to": "Stave 5",
+     "words": 2292,
+     "verses": 71,
+     "difficulty": 1
     }
    ]
   },
@@ -3254,25 +5149,6 @@
      "finishMinutes": 10
     },
     {
-     "id": "morning",
-     "name": "One morning",
-     "days": [
-      {
-       "label": "Morning",
-       "start": "08:30",
-       "end": "11:30"
-      }
-     ],
-     "breaks": [
-      {
-       "after": 2,
-       "label": "Snack",
-       "minutes": 15
-      }
-     ],
-     "finishMinutes": 15
-    },
-    {
      "id": "evening",
      "name": "One evening",
      "days": [
@@ -3286,6 +5162,25 @@
       {
        "after": 2,
        "label": "Hot cocoa",
+       "minutes": 15
+      }
+     ],
+     "finishMinutes": 15
+    },
+    {
+     "id": "morning",
+     "name": "One morning",
+     "days": [
+      {
+       "label": "Morning",
+       "start": "08:30",
+       "end": "11:30"
+      }
+     ],
+     "breaks": [
+      {
+       "after": 2,
+       "label": "Snack",
        "minutes": 15
       }
      ],

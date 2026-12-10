@@ -64,6 +64,39 @@ BOOKS = {
         "name": "Little Women, both parts (estimated word counts)",
         "books": [("Chapter", [3940] * 47)],
     },
+    "moby-dick": {
+        "name": "Moby-Dick (estimated word counts)",
+        "books": [("Chapter", [1520] * 135), ("Epilogue", [650])],
+    },
+    "paradise-lost": {
+        "name": "Paradise Lost, 1674 text (estimated from line counts)",
+        "books": [("Book", [5985, 7912, 5565, 7612, 6802, 6840, 4800, 4898, 8918, 8280, 6788, 4868])],
+    },
+    "hamlet": {
+        "name": "Hamlet (estimated word counts)",
+        "books": [("Act", [7700, 5800, 7100, 5000, 5600])],
+    },
+    # In copyright, chapter structure not checked: equal sections by length.
+    "ten-to-twenty-five": {
+        "name": "10 to 25 (estimated, equal sections)",
+        "books": [("Section", [11000] * 10)],
+    },
+    "new-dark-ages": {
+        "name": "The New Dark Ages (estimated, equal sections)",
+        "books": [("Section", [10500] * 8)],
+    },
+    "boys-adrift": {
+        "name": "Boys Adrift (estimated, equal sections)",
+        "books": [("Section", [9000] * 8)],
+    },
+    "girls-on-the-edge": {
+        "name": "Girls on the Edge (estimated, equal sections)",
+        "books": [("Section", [9300] * 8)],
+    },
+    "amusing-ourselves-to-death": {
+        "name": "Amusing Ourselves to Death (estimated word counts)",
+        "books": [("Foreword", [700]), ("Chapter", [4300] * 11)],
+    },
 }
 
 

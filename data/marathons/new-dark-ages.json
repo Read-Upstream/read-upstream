@@ -1,0 +1,65 @@
+{
+  "id": "new-dark-ages",
+  "title": "The New Dark Ages",
+  "shelf": "Kids today",
+  "tradition": "James Marriott",
+  "text": "new-dark-ages",
+  "edition": "Still in copyright, so word counts are estimates and the plan cuts it into equal sections by length: mark where each section starts in your copy. Bring your own copies; time your group on this page to tune the plan.",
+  "about": "Why the collapse of reading is a civilizational turn, and what to do about it. About nine hours aloud: one long day.",
+  "finish": {
+    "passage": "The last chapter",
+    "note": "Then go around: what will your house read next?"
+  },
+  "contributors": [],
+  "chunks": [
+    {
+      "from": "Section 1",
+      "to": "Section 1",
+      "difficulty": 3,
+      "label": "Section 1 of 8"
+    },
+    {
+      "from": "Section 2",
+      "to": "Section 2",
+      "difficulty": 3,
+      "label": "Section 2 of 8"
+    },
+    {
+      "from": "Section 3",
+      "to": "Section 3",
+      "difficulty": 3,
+      "label": "Section 3 of 8"
+    },
+    {
+      "from": "Section 4",
+      "to": "Section 4",
+      "difficulty": 3,
+      "label": "Section 4 of 8"
+    },
+    {
+      "from": "Section 5",
+      "to": "Section 5",
+      "difficulty": 3,
+      "label": "Section 5 of 8"
+    },
+    {
+      "from": "Section 6",
+      "to": "Section 6",
+      "difficulty": 3,
+      "label": "Section 6 of 8"
+    },
+    {
+      "from": "Section 7",
+      "to": "Section 7",
+      "difficulty": 3,
+      "label": "Section 7 of 8"
+    },
+    {
+      "from": "Section 8",
+      "to": "Section 8",
+      "difficulty": 3,
+      "label": "Section 8 of 8"
+    }
+  ],
+  "presets": []
+}
