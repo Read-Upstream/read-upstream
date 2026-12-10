@@ -5,6 +5,7 @@ import { getChapter } from "@/lib/db";
 import { currentPerson, membersOf, roleIn } from "@/lib/members";
 import {
   addQuestion as addQ,
+  attendanceFor,
   deleteQuestion,
   detailsFor,
   getQuestion,
@@ -22,6 +23,7 @@ import {
 import { revalidatePath } from "next/cache";
 import { todayISO } from "@/lib/dates";
 import { parseTime } from "@/lib/clubs";
+import { trackMeeting } from "@/lib/connections";
 
 type Result = { ok: true } | { ok: false; error: string };
 const fail = (error: string): Result => ({ ok: false, error });
@@ -51,6 +53,7 @@ export async function rsvp(slug: string, number: number, answer: Answer, guests:
     console.error("rsvp", e);
     return fail("We couldn't save that just now. Please try again.");
   }
+  await trackMeeting(a.me.id, slug, a.m.id, "rsvp.set", { answer });
   return { ok: true };
 }
 
@@ -63,6 +66,7 @@ export async function addQuestion(slug: string, number: number, body: string): P
   if (existing.length >= 40) return fail("This meeting already has plenty of questions.");
   if (existing.some((q) => q.body.toLowerCase() === text.toLowerCase())) return fail("That question is already on the list.");
   await addQ(a.m.id, a.me.id, text);
+  await trackMeeting(a.me.id, slug, a.m.id, "question.added", { question: text });
   return { ok: true };
 }
 
@@ -108,6 +112,10 @@ export async function saveMeetingDetails(
     patch.host_id = input.host_id || null;
   }
   await setDetails(a.m.id, patch);
+  if (patch.host_id !== undefined && patch.host_id !== a.details.host_id) {
+    if (a.details.host_id) await trackMeeting(a.details.host_id, slug, a.m.id, "meeting.hosted", { hosting: false });
+    if (patch.host_id) await trackMeeting(patch.host_id, slug, a.m.id, "meeting.hosted", { hosting: true });
+  }
   if (input.address !== undefined && !a.c.virtual) {
     const text = String(input.address?.address ?? "").trim().replace(/\s+/g, " ").slice(0, 300);
     const n = (v: unknown) => (typeof v === "number" && Number.isFinite(v) ? v : null);
@@ -123,7 +131,12 @@ export async function saveAttendance(slug: string, number: number, personIds: st
   if (!a.canRun) return fail("Only the organizer or this meeting's host can mark who came.");
   if (a.m.date > todayISO()) return fail("You can mark who came on the day of the meeting.");
   const ids = new Set((await membersOf(a.c.id)).map((x) => x.id));
-  await setAttendance(a.m.id, Array.from(new Set(personIds)).filter((id) => ids.has(id)));
+  const before = new Set(await attendanceFor(a.m.id));
+  const now = Array.from(new Set(personIds)).filter((id) => ids.has(id));
+  await setAttendance(a.m.id, now);
+  const marked = new Set(now);
+  for (const id of marked) if (!before.has(id)) await trackMeeting(id, slug, a.m.id, "meeting.attended", { attended: true });
+  for (const id of before) if (!marked.has(id)) await trackMeeting(id, slug, a.m.id, "meeting.attended", { attended: false });
   return { ok: true };
 }
 
@@ -142,6 +155,7 @@ export async function saveReview(
   const review = String(input.review ?? "").trim().slice(0, 600) || null;
   const shown: Shown = input.shown === "name" || input.shown === "anonymous" ? input.shown : "members";
   await setReview(a.m.id, a.me.id, { finished, stars, review, shown });
+  await trackMeeting(a.me.id, slug, a.m.id, "book.finished", { finished, stars: stars ?? undefined, review: review ?? undefined });
   revalidatePath(`/c/${slug}/m/${number}`);
   return { ok: true };
 }
