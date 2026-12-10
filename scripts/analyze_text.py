@@ -456,8 +456,8 @@ def main() -> None:
     for entry in entries():
         if only and entry["slug"] not in only:
             continue
-        # hand entries are always redone when asked by name; automatic ones only when new or changed
-        if not force and not only and entry.get("auto") and up_to_date(entry):
+        # every entry is redone when asked by name or with --force; otherwise only when new or its source changed
+        if not force and not only and up_to_date(entry):
             continue
         try:
             res = analyze(entry)
