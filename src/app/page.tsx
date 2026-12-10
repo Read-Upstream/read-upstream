@@ -25,12 +25,12 @@ import { Cover } from "@/components/Cover";
 import { RecordDemo } from "@/components/RecordDemo";
 import { FeatureCallouts, type Callout } from "@/components/FeatureCallouts";
 import { PinIcon, RecordIcon, ShelfIcon } from "@/components/ClubIcons";
-import { getChapters } from "@/lib/db";
-import type { ChapterWithMeetings } from "@/lib/types";
+import { homepageClubs } from "@/lib/db";
 import { todayISO } from "@/lib/dates";
 import { coverFromId, coverFromIsbn, cachedCover } from "@/lib/covers";
-import { UsMap, PIN_XY } from "@/components/UsMap";
-import { CLUBS, CENTRE, CLUB_READS, type ClubRead } from "@/data/club-reads";
+import { UsMap, projectUS, type MapPin } from "@/components/UsMap";
+import { cityOf } from "@/lib/clubs";
+import { monthLabel } from "@/lib/history";
 import { STEPS, FORMAT } from "@/lib/content";
 import { BOOK, SOURCES, LEAD_QUOTE, STATS, BOOK_QUOTE, COGNITION_QUOTE, type SourceKey } from "@/data/new-dark-ages";
 import { QuoteCarousel } from "@/components/QuoteCarousel";
@@ -42,7 +42,6 @@ type B = { t: string; a: string; c?: number; isbn?: string; l: string[]; k?: boo
 type L = { id: string; name: string; by: string; audience: string; url?: string | null };
 
 const START_LABEL = "Start a book club with your community";
-const FIRST_CLUB = CLUBS[0];
 
 const SOURCE_ORDER: SourceKey[] = ["essay", "atus", "naep", "larb"];
 const ref = (k: SourceKey) => SOURCE_ORDER.indexOf(k) + 1;
@@ -184,27 +183,49 @@ function centreOut<T>(groups: T[][]): { items: T[]; center: number } {
   return { items: [...before, ...(groups[0] ?? []), ...right.flat()], center: before.length };
 }
 
-/** Books our clubs have read: the two centre books in the middle, then the best-rated fanning out to either side. Covers stream in. */
-async function ClubRow() {
-  const rest = [...CLUB_READS].sort((x, y) => (y.rating ?? 0) - (x.rating ?? 0));
-  const { items, center } = centreOut<ClubRead>([CENTRE, ...rest.map((b) => [b])]);
+type ClubRead = { t: string; a: string; note: string; rating: number | null; cover: string | null; date: string };
+type HomeClub = Awaited<ReturnType<typeof homepageClubs>>[number];
+
+/** Every book our clubs have read and recorded: the two most recent in the middle, then the best-rated fanning out to either side. */
+function clubReads(clubs: HomeClub[]) {
+  const today = todayISO();
+  const all: ClubRead[] = clubs.flatMap((c) =>
+    c.meetings
+      .filter((m) => m.date < today && m.book_title)
+      .map((m) => ({
+        t: m.book_title!,
+        a: m.book_author ?? "",
+        note: m.date_precision === "none" ? c.name : `${c.name} · ${m.date.slice(0, 4)}`,
+        rating: m.club_rating ?? m.results.avg_stars,
+        cover: m.book_cover_url,
+        date: m.date,
+      })),
+  );
+  const recent = [...all].sort((x, y) => y.date.localeCompare(x.date)).slice(0, 2);
+  const rest = all.filter((b) => !recent.includes(b)).sort((x, y) => (y.rating ?? 0) - (x.rating ?? 0)).slice(0, 40);
+  return centreOut<ClubRead>([recent.reverse(), ...rest.map((b) => [b])]);
+}
+
+/** Covers stream in: known ones first, the rest looked up. */
+async function ClubRow({ clubs }: { clubs: HomeClub[] }) {
+  const { items, center } = clubReads(clubs);
   const covers = await Promise.all(items.map((b) => (b.cover ? Promise.resolve(b.cover) : cachedCover(b.t, b.a))));
   return (
     <BookCarousel
       label="Books existing Read Upstream book clubs have read"
       center={center + 0.5}
-      books={items.map((b, i) => ({ t: b.t, a: b.a, src: covers[i], note: `${b.club} · ${b.year}` }))}
+      books={items.map((b, i) => ({ t: b.t, a: b.a, src: covers[i], note: b.note }))}
     />
   );
 }
 
-function ClubRowFallback() {
-  const { items, center } = centreOut<ClubRead>([CENTRE, ...CLUB_READS.map((b) => [b])]);
+function ClubRowFallback({ clubs }: { clubs: HomeClub[] }) {
+  const { items, center } = clubReads(clubs);
   return (
     <BookCarousel
       label="Books existing Read Upstream book clubs have read"
       center={center + 0.5}
-      books={items.map((b) => ({ t: b.t, a: b.a, src: b.cover ?? null, note: `${b.club} · ${b.year}` }))}
+      books={items.map((b) => ({ t: b.t, a: b.a, src: b.cover, note: b.note }))}
     />
   );
 }
@@ -228,22 +249,38 @@ function BookRow({ label, by, books, center, note }: { label: string; by?: strin
   );
 }
 
-/**
- * Every book any club has read together and recorded: past meetings with a book, across all clubs,
- * so the number grows with each club that joins. Until Man Book Club's history is on the site,
- * its known record (src/data/club-reads.ts) stands in for it.
- */
-function booksReadTogether(chapters: ChapterWithMeetings[]) {
-  const today = todayISO();
-  const recorded = chapters.reduce((n, c) => n + c.meetings.filter((m) => m.date < today && m.book_title).length, 0);
-  const mbcOnSite = chapters.some((c) => c.name.trim().toLowerCase() === CLUBS[0].name.toLowerCase());
-  return recorded + (mbcOnSite ? 0 : CLUB_READS.length);
+/** When a club started: the month it says it began meeting, or its first meeting. */
+function startOf(c: HomeClub) {
+  return c.founded ?? c.meetings[0]?.date ?? null;
 }
 
+/**
+ * The homepage's club numbers, straight from the clubs themselves, so they grow as clubs meet and new ones join.
+ * A club whose first meeting is still ahead shows as "Starting …" and isn't counted yet.
+ */
+function clubStats(clubs: HomeClub[]) {
+  const today = todayISO();
+  const withStart = clubs.map((c) => ({ c, start: startOf(c) })).filter((x) => x.start);
+  const started = withStart.filter((x) => x.start! < today || x.c.meetings.some((m) => m.date <= today)).sort((x, y) => x.start!.localeCompare(y.start!));
+  const upcoming = withStart.filter((x) => !started.includes(x)).sort((x, y) => x.start!.localeCompare(y.start!));
+  const books = clubs.reduce((n, c) => n + c.meetings.filter((m) => m.date < today && m.book_title).length, 0);
+  const placeOf = (c: HomeClub) => (c.online ? "Online" : c.town ?? "");
+  const places = [...new Set(started.map((x) => placeOf(x.c)).filter(Boolean))];
+  return { started, upcoming, books, places, first: started[0] ?? null, placeOf };
+}
+
+const listAnd = (xs: string[]) => (xs.length < 3 ? xs.join(" and ") : `${xs.slice(0, -1).join(", ")} and ${xs[xs.length - 1]}`);
+
 export default async function Home() {
-  const chapters = await getChapters().catch(() => []);
-  const provo = chapters.find((c) => c.slug === "provo-dads") ?? null;
-  const bookCount = booksReadTogether(chapters);
+  const clubs = await homepageClubs().catch(() => []);
+  const provo = clubs.find((c) => c.slug === "provo-dads") ?? null;
+  const stats = clubStats(clubs);
+  const pins: MapPin[] = stats.started.flatMap(({ c }) => {
+    const xy = c.pin ? projectUS(c.pin.lat, c.pin.lng) : null;
+    if (!xy) return [];
+    const left = xy[0] < 300;
+    return [{ x: xy[0], y: xy[1], label: c.town ? cityOf(c.town) : c.name, ...(left ? { dx: -28, anchor: "end" as const } : {}) }];
+  });
   const lists = booksData.lists as L[];
   const books = booksData.books as B[];
   const aud = new Map(lists.map((l) => [l.id, l.audience]));
@@ -281,26 +318,29 @@ export default async function Home() {
         </div>
       </section>
 
-      <section className="border-y border-line bg-surface/70" aria-label="Read Upstream clubs so far">
+      {stats.first && <section className="border-y border-line bg-surface/70" aria-label="Read Upstream clubs so far">
         <div className="mx-auto grid max-w-5xl gap-6 px-4 py-8 sm:grid-cols-3">
           <div>
-            <p className="serif text-headline leading-none">{CLUBS.length} clubs so far</p>
+            <p className="serif text-headline leading-none">
+              {stats.started.length} {stats.started.length === 1 ? "club" : "clubs"} so far
+            </p>
             <p className="mt-2 text-sm text-fg-muted">
-              {CLUBS.map((c) => c.place).join(" and ")}. <a href="#clubs-map" className="underline underline-offset-2">See them on the map</a>.
+              {listAnd(stats.places)}. <a href="#clubs-map" className="underline underline-offset-2">See them on the map</a>.
             </p>
           </div>
           <div>
-            <p className="serif text-headline leading-none">{bookCount} books</p>
+            <p className="serif text-headline leading-none">{stats.books} {stats.books === 1 ? "book" : "books"}</p>
             <p className="mt-2 text-sm text-fg-muted">read together and recorded by our clubs, with ratings.</p>
           </div>
           <div>
-            <p className="serif text-headline leading-none">Since {FIRST_CLUB.founded.slice(-4)}</p>
+            <p className="serif text-headline leading-none">Since {stats.first.start!.slice(0, 4)}</p>
             <p className="mt-2 text-sm text-fg-muted">
-              The longest-standing book club on Read Upstream is {FIRST_CLUB.name} in {FIRST_CLUB.place}.
+              The longest-standing book club on Read Upstream is {stats.first.c.name}
+              {stats.first.c.online ? ", online" : stats.first.c.town ? ` in ${stats.first.c.town}` : ""}.
             </p>
           </div>
         </div>
-      </section>
+      </section>}
 
       <section className="mx-auto max-w-5xl px-4 pb-12 pt-10" aria-labelledby="why">
         <p className="eyebrow">Why it matters</p>
@@ -414,8 +454,8 @@ export default async function Home() {
               <div>
                 <p className="label">Books existing Read Upstream book clubs have read</p>
                 <div className="mt-2">
-                  <Suspense fallback={<ClubRowFallback />}>
-                    <ClubRow />
+                  <Suspense fallback={<ClubRowFallback clubs={clubs} />}>
+                    <ClubRow clubs={clubs} />
                   </Suspense>
                 </div>
               </div>
@@ -447,20 +487,28 @@ export default async function Home() {
             <div id="clubs-map" className="mt-14 scroll-mt-20 grid items-center gap-8 md:grid-cols-[3fr_2fr]">
               <UsMap
                 className="w-full"
-                pins={[
-                  { x: PIN_XY.bentonville[0], y: PIN_XY.bentonville[1], label: "Bentonville" },
-                  { x: PIN_XY.provo[0], y: PIN_XY.provo[1], label: "Provo", dx: -28, anchor: "end" },
-                ]}
+                pins={pins}
               />
               <div>
                 <p className="label">Read Upstream book clubs</p>
                 <ul className="mt-2 divide-y divide-line border-y border-line">
-                  {CLUBS.map((c) => (
-                    <li key={c.key} className="py-3">
-                      <p className="serif text-heading leading-tight">{c.name}</p>
+                  {stats.started.map(({ c, start }) => (
+                    <li key={c.slug} className="py-3">
+                      <Link href={`/c/${c.slug}`} className="serif text-heading leading-tight hover:underline">{c.name}</Link>
                       <p className="text-fg-muted">
-                        {c.place} · Since {c.founded}
+                        {stats.placeOf(c) || "Somewhere new"} · Since {monthLabel(start!)}
                       </p>
+                    </li>
+                  ))}
+                  {stats.upcoming.map(({ c, start }) => (
+                    <li key={c.slug} className="flex items-center justify-between gap-4 py-3">
+                      <div className="min-w-0">
+                        <Link href={`/c/${c.slug}`} className="serif text-heading leading-tight hover:underline">{c.name}</Link>
+                        <p className="text-fg-muted">
+                          {c.online ? "Virtual" : stats.placeOf(c)} · Starting {monthLabel(start!)}
+                        </p>
+                      </div>
+                      <Link href={`/c/${c.slug}`} className="btn-secondary shrink-0">Sign up</Link>
                     </li>
                   ))}
                 </ul>

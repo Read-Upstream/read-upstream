@@ -1,7 +1,7 @@
 import Link from "next/link";
 import type { Metadata } from "next";
 import { getRecord } from "@/app/actions";
-import { getChapter } from "@/lib/db";
+import { getChapter, rawChapter } from "@/lib/db";
 import { RecordClient } from "./RecordClient";
 
 export const dynamic = "force-dynamic";
@@ -12,7 +12,7 @@ export default async function RecordPage({ params, searchParams }: PageProps<"/c
   const { k } = await searchParams;
   const n = Number(number);
   const key = typeof k === "string" ? k : "";
-  const snap = Number.isInteger(n) && key ? await getRecord({ slug, number: n, key }, "") : null;
+  const snap = Number.isInteger(n) ? await getRecord({ slug, number: n, key }, "") : null;
 
   if (!snap) {
     return (
@@ -23,6 +23,7 @@ export default async function RecordPage({ params, searchParams }: PageProps<"/c
       </div>
     );
   }
-  const chapter = await getChapter(slug);
-  return <RecordClient refInfo={{ slug, number: n, key }} chapterName={chapter?.name ?? ""} meetingTime={chapter?.meeting_time ?? null} initial={snap} />;
+  const [chapter, raw] = await Promise.all([getChapter(slug), rawChapter(slug)]);
+  // Members get in without the code; the share link and QR code still carry it for guests.
+  return <RecordClient refInfo={{ slug, number: n, key: raw?.record_key ?? key }} chapterName={chapter?.name ?? ""} meetingTime={chapter?.meeting_time ?? null} initial={snap} />;
 }

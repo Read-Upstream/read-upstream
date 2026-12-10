@@ -4,6 +4,7 @@
  * so feedback on a module applies to every page that uses it.
  */
 import Link from "next/link";
+import { ReviewQuote } from "@/components/ReviewQuote";
 import { Cover } from "@/components/Cover";
 import { Stars } from "@/components/Stars";
 import { CopyShare } from "@/components/CopyShare";
@@ -663,6 +664,15 @@ export function ClubsModule({ ctx }: ModuleProps) {
               <span className="text-fg-muted"> · {c.year}</span>
             </span>
             {c.rating !== null && <Stars value={Math.round(c.rating)} size={16} label={`${c.rating} out of 5`} />}
+            {c.quotes && c.quotes.length > 0 && (
+              <ul className="w-full space-y-4 pt-1">
+                {c.quotes.map((q, j) => (
+                  <li key={j}>
+                    <ReviewQuote r={{ ...q, club: c.club }} />
+                  </li>
+                ))}
+              </ul>
+            )}
           </li>
         ))}
       </ul>

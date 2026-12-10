@@ -7,6 +7,7 @@ import { MemberArea } from "./MemberArea";
 import { isUndated, todayISO } from "@/lib/dates";
 import { MeetingHeader, MeetingRecord } from "@/components/MeetingCard";
 import { RecordOpener } from "./RecordOpener";
+import { CalendarButtons } from "@/components/CalendarButtons";
 import { Cover } from "@/components/Cover";
 import { Stars } from "@/components/Stars";
 import { CopyShare } from "@/components/CopyShare";
@@ -14,7 +15,7 @@ import { AudienceIcon, CalendarIcon, PinIcon, ShelfIcon } from "@/components/Clu
 import { AUDIENCE_LABEL, cityOf } from "@/lib/clubs";
 import { SITE } from "@/lib/site";
 import { weeklyPicks } from "@/lib/switchups";
-import { detailsFor, headCount, myRsvps, rsvpsFor } from "@/lib/meetings";
+import { detailsFor, headCount, mapsUrl, meetingAddress, myRsvps, rsvpsFor } from "@/lib/meetings";
 import Link from "next/link";
 import { meetingDateLabel, monthLabel } from "@/lib/history";
 
@@ -46,6 +47,7 @@ export default async function ChapterPage({ params, searchParams }: PageProps<"/
             together: priv?.bookPicking === "group",
             picks,
             cap: priv?.proposalCap ?? null,
+            address: priv?.address ?? null,
           };
         })()
       : null;
@@ -60,6 +62,8 @@ export default async function ChapterPage({ params, searchParams }: PageProps<"/
   // Not for books pasted in from a club's old list.
   const recordable = tonight ?? (past[0] && !past[0].imported ? past[0] : null);
   const nextDetails = next ? (await detailsFor([next.id]))[next.id] : null;
+  // Members only: where exactly the next meeting is.
+  const nextAddress = next && member ? (await meetingAddress(next.id))?.address ?? member.address : null;
   const nextRsvp =
     next && me && member
       ? await Promise.all([myRsvps(me.id, [next.id]), rsvpsFor(next.id)]).then(([mine, all]) => ({ mine: mine[next.id] ?? null, count: headCount(all) }))
@@ -111,6 +115,12 @@ export default async function ChapterPage({ params, searchParams }: PageProps<"/
               <span>{nextDetails.place}</span>
             </p>
           )}
+          {nextAddress && (
+            <p className="mt-3 flex items-center gap-2">
+              <PinIcon size={20} />
+              <a href={mapsUrl(nextAddress)} target="_blank" rel="noopener" className="link">{nextAddress}</a>
+            </p>
+          )}
           {nextRsvp && (
             <p className="mt-3 text-sm">
               {nextRsvp.mine === "yes" ? "You're coming." : nextRsvp.mine === "maybe" ? "You said maybe." : nextRsvp.mine === "no" ? "You can't make it." : "You haven't answered yet."}
@@ -122,10 +132,7 @@ export default async function ChapterPage({ params, searchParams }: PageProps<"/
               {member ? "RSVP and questions" : "Meeting details"}
             </Link>
             {!isUndated(next.date) && (
-              <a href={`/c/${c.slug}/m/${next.number}/calendar`} className="btn-secondary gap-2">
-                <CalendarIcon size={20} />
-                Add to calendar
-              </a>
+              <CalendarButtons slug={c.slug} number={next.number} signedIn={Boolean(me)} />
             )}
             <CopyShare
               url={`${SITE.url}/c/${c.slug}`}
@@ -152,7 +159,7 @@ export default async function ChapterPage({ params, searchParams }: PageProps<"/
         </section>
       )}
 
-      {recordable && <RecordOpener slug={c.slug} number={recordable.number} label={tonight ? "Fill in today’s record" : `Fill in the record for No. ${recordable.number}`} />}
+      {recordable && <RecordOpener member={Boolean(role)} slug={c.slug} number={recordable.number} label={tonight ? "Fill in today’s record" : `Fill in the record for No. ${recordable.number}`} />}
 
       {!next && c.meetings.length === 0 && (
         <section className="card mt-8 p-5">

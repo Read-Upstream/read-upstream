@@ -140,6 +140,8 @@ export type DetailsInput = {
   listed?: boolean;
   /** No set day or time: the schedule is just how often ("About once a month"). */
   noTime?: boolean;
+  /** Street address, members only. Required for in-person clubs. */
+  address?: { address: string; lat: number | null; lng: number | null; town?: string | null };
 };
 
 export async function saveDetails(a: Auth, input: DetailsInput): Promise<Result> {
@@ -173,6 +175,21 @@ export async function saveDetails(a: Auth, input: DetailsInput): Promise<Result>
   if (input.listed !== undefined) patch.listed = Boolean(input.listed);
   if (input.founded !== undefined) patch.founded = monthToDate(clean(input.founded, 7));
   if (input.setup_done !== undefined) patch.setup_done = Boolean(input.setup_done);
+  if (input.address !== undefined) {
+    const address = clean(input.address.address ?? "", 300);
+    if (!address && !v.virtual) return { ok: false, error: "Add the address where you meet. Only members see it." };
+    const num = (n: unknown) => (typeof n === "number" && Number.isFinite(n) ? n : null);
+    patch.address = address || null;
+    // Coordinates come with an address picked from the list. A typed-in address keeps the old pin.
+    const lat = num(input.address.lat);
+    const lng = num(input.address.lng);
+    if (address && lat != null && lng != null && Math.abs(lat) <= 90 && Math.abs(lng) <= 180) {
+      patch.lat = lat;
+      patch.lng = lng;
+    }
+    const town = clean(input.address.town ?? "", 80);
+    if (town && !v.chapter.town && patch.town == null) patch.town = town;
+  }
   await updateClub(v.chapter.id, patch);
   return refreshed(a);
 }
