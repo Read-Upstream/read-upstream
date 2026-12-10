@@ -1,4 +1,5 @@
 import Link from "next/link";
+import { IconGitHub } from "@/components/Icons";
 import type { Metadata } from "next";
 import { SITE } from "@/lib/site";
 import { LIMIT_IP, LIMIT_TOKEN } from "@/lib/api";
@@ -53,7 +54,10 @@ export default function Developers() {
       </p>
       <div className="mt-6 flex flex-wrap gap-3">
         <Link href="/developers/apps" className="btn-primary">Register an app</Link>
-        <a href={DOCS} className="btn-secondary">Full reference</a>
+        <a href={DOCS} className="btn-secondary">
+          <IconGitHub />
+          Full reference
+        </a>
       </div>
 
       <section className="mt-10">

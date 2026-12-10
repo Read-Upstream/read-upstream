@@ -39,6 +39,7 @@ import { monthLabel } from "@/lib/history";
 import { STEPS, FORMAT } from "@/lib/content";
 import { BOOK, SOURCES, LEAD_QUOTE, STATS, BOOK_QUOTE, COGNITION_QUOTE, type SourceKey } from "@/data/new-dark-ages";
 import { QuoteCarousel } from "@/components/QuoteCarousel";
+import { HomeScreenSteps } from "@/components/HomeScreenSteps";
 import booksData from "@/data/books.json";
 
 /** Built ahead and served from Vercel's cache, refreshed at most once a minute, so a click lands at once. Club edits call revalidatePath("/"). */
@@ -512,6 +513,10 @@ export default async function Home() {
       <section className="page pb-4 pt-14">
         <p className="eyebrow">Our mission</p>
         <h2 id="tools" className="serif mt-2 max-w-3xl text-title">Every tool a book club needs, free and open forever.</h2>
+        <p className="mt-4 max-w-2xl text-lg">
+          Read Upstream is open source: anyone can read its code and use its book data, and{" "}
+          <Link href="/developers" className="link">developers can build on it</Link>.
+        </p>
       </section>
 
       <section className="page" aria-labelledby="tools">
@@ -734,13 +739,19 @@ export default async function Home() {
         </section>
 
         <section className="border-t border-line bg-surface py-16" aria-labelledby="start-h">
-          <div className="page relative z-10">
-            <h2 id="start-h" className="max-w-2xl text-title">{START_LABEL}</h2>
-            <p className="mt-4 max-w-xl text-lg">
-              Three people and a book is enough. We&rsquo;ll set up your book club&rsquo;s page and meeting record. No cost. Completely
-              free.
-            </p>
-            <Link href="/start" className="btn-primary mt-8">Start a book club</Link>
+          <div className="page relative z-10 grid gap-10 md:grid-cols-[1fr_1fr] md:items-start">
+            <div>
+              <h2 id="start-h" className="max-w-2xl text-title">{START_LABEL}</h2>
+              <p className="mt-4 max-w-xl text-lg">
+                Three people and a book is enough. We&rsquo;ll set up your book club&rsquo;s page and meeting record. No cost. Completely
+                free.
+              </p>
+              <Link href="/start" className="btn-primary mt-8">Start a book club</Link>
+            </div>
+            {/* Until there's a Read Upstream app: how to put the site on a phone's home screen (was /home-screen). */}
+            <div id="home-screen" className="scroll-mt-20">
+              <HomeScreenSteps />
+            </div>
           </div>
         </section>
         <StreamEdge />
