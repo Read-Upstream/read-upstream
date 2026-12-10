@@ -18,17 +18,24 @@ import { detailsFor, historyOf, myRsvps, type Answer } from "@/lib/meetings";
 import { Stars } from "@/components/Stars";
 import { formatDate, todayISO } from "@/lib/dates";
 import { Cover } from "@/components/Cover";
+import { marathonsOrganizedBy } from "@/lib/marathon-events";
+import { dateLabel } from "@/lib/marathon-event-types";
 import { appConfig, getConnection } from "@/lib/connections";
 
 const ANSWER: Record<Answer, string> = { yes: "You're coming", maybe: "You said maybe", no: "You can't make it" };
 
 export const dynamic = "force-dynamic";
-export const metadata: Metadata = { title: "My book clubs", robots: { index: false } };
+export const metadata: Metadata = { title: "My Events", robots: { index: false } };
 
 export default async function Me() {
   const me = await currentPerson();
   if (!me) redirect("/signin?next=/me");
-  const [clubs, reminders, clubEmails] = await Promise.all([clubsOf(me.id), remindersOn(me.id), clubEmailsOn(me.id)]);
+  const [clubs, reminders, clubEmails, marathons] = await Promise.all([
+    clubsOf(me.id),
+    remindersOn(me.id),
+    clubEmailsOn(me.id),
+    marathonsOrganizedBy(me.id),
+  ]);
   const today = todayISO();
   const nexts = await Promise.all(
     clubs.map(async (club) => {
@@ -51,7 +58,7 @@ export default async function Me() {
   return (
     <div className="mx-auto max-w-2xl px-4 py-10">
       <p className="eyebrow">Signed in as {me.name}</p>
-      <h1 className="mt-1 text-title">My book clubs</h1>
+      <h1 className="mt-1 text-title">My Events</h1>
 
       {upcoming.length > 0 && (
         <section className="mt-6" aria-labelledby="coming-up">
@@ -83,7 +90,7 @@ export default async function Me() {
         </section>
       )}
 
-      {clubs.length > 0 && <h2 className="mt-8 text-heading">Clubs</h2>}
+      {clubs.length > 0 && <h2 className="mt-8 text-heading">Book clubs</h2>}
       {clubs.length === 0 ? (
         <div className="card mt-6 p-5">
           <p className="serif text-subheading">You&rsquo;re not in a book club yet.</p>
@@ -104,16 +111,47 @@ export default async function Me() {
                 <span aria-hidden="true" className="text-heading text-fg">›</span>
               </Link>
               {c.role === "organizer" && (
-                <Link href={`/c/${c.slug}/dashboard`} className="link mt-2 ml-1 inline-block text-sm">
-                  Organizer dashboard: reading, attendance and members
-                </Link>
+                <span className="mt-2 ml-1 flex flex-wrap gap-x-5 gap-y-1 text-sm">
+                  <Link href={`/c/${c.slug}/dashboard`} className="link">Dashboard</Link>
+                  <Link href={`/c/${c.slug}/organize`} className="link">Organizer tools</Link>
+                </span>
               )}
             </li>
           ))}
         </ul>
       )}
 
-      <Link href="/start" className="btn-secondary mt-6">Start a book club with your community</Link>
+      {marathons.length > 0 && (
+        <section className="mt-10" aria-labelledby="my-marathons">
+          <h2 id="my-marathons" className="text-heading">Reading marathons you organize</h2>
+          <ul className="mt-3 space-y-3">
+            {marathons.map((m) => (
+              <li key={m.slug} className="card p-4">
+                <p className="eyebrow">
+                  {m.finalDate
+                    ? dateLabel(m.finalDate, m.days)
+                    : m.dates.length
+                      ? `Choosing between ${m.dates.length} ${m.dates.length === 1 ? "date" : "dates"}`
+                      : "No date yet"}
+                  {m.town ? ` · ${m.town}` : ""}
+                </p>
+                <p className="serif mt-1 text-subheading leading-tight">{m.title}</p>
+                <p className="text-sm text-fg-muted">{m.group}</p>
+                <span className="mt-2 flex flex-wrap gap-x-5 gap-y-1 text-sm">
+                  <Link href={`/marathons/e/${m.slug}/organize?edit=1`} className="link">Edit</Link>
+                  <Link href={`/marathons/e/${m.slug}/organize`} className="link">Replies and headcount</Link>
+                  <Link href={`/marathons/e/${m.slug}`} className="link">Invite page</Link>
+                </span>
+              </li>
+            ))}
+          </ul>
+        </section>
+      )}
+
+      <div className="mt-6 flex flex-wrap gap-3">
+        <Link href="/start" className="btn-secondary">Start a book club with your community</Link>
+        <Link href="/marathons/invite" className="btn-quiet">Plan a reading marathon</Link>
+      </div>
 
       {read.length > 0 && (
         <section className="mt-10" aria-labelledby="my-reading">
