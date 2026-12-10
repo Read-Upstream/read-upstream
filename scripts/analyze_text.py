@@ -35,6 +35,7 @@ ARC_POINTS = 100
 
 WORD = re.compile(r"[A-Za-z]+(?:['’][A-Za-z]+)*")
 SENT_SPLIT = re.compile(r"(?<=[.!?])[\"'”’)\]]*\s+(?=[\"'“‘(\[]*[A-Z])")
+ABBREV_I = re.compile(r"\b(MR|MRS|DR|ST)\.")
 ABBREV = re.compile(r"\b(Mr|Mrs|Ms|Dr|St|Jr|Sr|Mt|Rev|Capt|Col|Gen|Lt|Prof)\.")
 
 STOP = set(
@@ -138,23 +139,6 @@ def split_chapters(text: str, pattern: str | None) -> list[dict]:
         s = best[k]
         out.append({"n": i, "label": k, "title": s["title"], "text": s["text"]})
     return out
-
-
-def meeting_splits(chapter_words: list[int], meetings: int) -> list[int]:
-    """Indexes (0-based) of the last chapter of each meeting but the final one, so each meeting
-    covers as close to an equal share of words as chapter breaks allow."""
-    total = sum(chapter_words)
-    cum, acc = [], 0
-    for w in chapter_words:
-        acc += w
-        cum.append(acc)
-    cuts, start = [], 0
-    for k in range(1, meetings):
-        target = total * k / meetings
-        best = min(range(start, len(cum) - (meetings - k)), key=lambda i: abs(cum[i] - target))
-        cuts.append(best)
-        start = best + 1
-    return cuts
 
 
 def smooth(xs: list[float], w: int) -> list[float]:
@@ -261,6 +245,31 @@ def dialogue_share(text: str) -> float:
     return round(sum(len(words(x)) for x in inside) / max(1, len(words(t))), 3)
 
 
+HIST_BINS = [(1, 5), (6, 10), (11, 15), (16, 20), (21, 25), (26, 30), (31, 40), (41, 50), (51, 9999)]
+
+
+def sentence_hist(lens: list[int]) -> list[float]:
+    """Share of sentences in each length band (words): 1-5, 6-10, ... 41-50, 51+."""
+    n = max(1, len(lens))
+    return [round(sum(1 for x in lens if lo <= x <= hi) / n, 4) for lo, hi in HIST_BINS]
+
+
+def first_line(text: str) -> str | None:
+    """The opening sentence (public domain texts only), skipping headings and epigraph-like lines."""
+    paras = [p.strip() for p in re.split(r"\n\s*\n", text) if p.strip()]
+    for p in paras[:12]:
+        flat = re.sub(r"\s+", " ", p)
+        if len(words(flat)) < 8 or flat.isupper() or flat.startswith(("[", "_", "*")):
+            continue
+        parts = sentences(ABBREV_I.sub(lambda m: m.group(1).capitalize() + ".", flat))
+        s = parts[0] if parts else flat
+        ws = s.replace("\u2024", ".").split()
+        if ws and len(ws[0]) > 1 and ws[0].rstrip(".,").isupper():  # small-caps opening word: "MRS." -> "Mrs."
+            ws[0] = ws[0][0] + ws[0][1:].lower()
+        return " ".join(ws[:70]) + ("…" if len(ws) > 70 else "")
+    return None
+
+
 def analyze(entry: dict) -> dict:
     raw = fetch(entry["gutenberg"])
     text, title = strip_gutenberg(raw)
@@ -294,6 +303,7 @@ def analyze(entry: dict) -> dict:
             "long_sentence_share": round(sum(1 for n in sent_lens if n >= 40) / max(1, len(sent_lens)), 3),
             "syllables_per_word": round(spw, 2),
         },
+        "sentence_hist": sentence_hist(sent_lens),
         "dialogue_share": dialogue_share(body),
         "generated": time.strftime("%Y-%m-%d"),
     }
@@ -309,7 +319,9 @@ def analyze(entry: dict) -> dict:
              "aloud_min": round(w / ALOUD_WPM), "silent_min": round(w / SILENT_WPM)}
             for c, w in zip(chapters, cw)
         ]
-        out["meeting_splits"] = {str(m): meeting_splits(cw, m) for m in (2, 3, 4, 6) if len(cw) >= m}
+        first = first_line(chapters[0]["text"] if chapters else body)
+        if first:
+            out["first_line"] = first
         out["arc"] = arc(body, starts, len(ws))
         if entry.get("cast"):
             out["cast"] = cast_network(chapters, entry["cast"])

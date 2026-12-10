@@ -4,6 +4,7 @@ import { guideFor } from "@/data/book-guides";
 import { CLUB_READS, CLUBS } from "@/data/club-reads";
 import { MARATHONS } from "@/lib/marathons";
 import { getChapters } from "@/lib/db";
+import { enrichmentFor } from "@/lib/book-enrichment";
 import {
   type Book,
   campsFor,
@@ -33,6 +34,7 @@ export async function clubRecordsFor(b: Book): Promise<ClubRecord[]> {
         year: Number(m.date.slice(0, 4)),
         rating: m.results.avg_stars,
         ratedBy: m.results.finished_count,
+        // P12: only the questions on the public meeting record. Questions members add before a meeting stay members-only.
         questions: m.notes?.questions ?? [],
       });
     }
@@ -96,6 +98,7 @@ export function bookPageData(b: Book) {
     kids: isKidsBook(b),
     publicDomain: isPublicDomain(b),
     marathon: marathonFor(b),
+    enrich: enrichmentFor(b.id),
   };
 }
 

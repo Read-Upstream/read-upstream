@@ -19,6 +19,17 @@
   "long_sentence_share": 0.117,
   "syllables_per_word": 1.28
  },
+ "sentence_hist": [
+  0.1215,
+  0.2452,
+  0.1684,
+  0.1125,
+  0.0976,
+  0.0559,
+  0.0894,
+  0.0432,
+  0.0663
+ ],
  "dialogue_share": 0.547,
  "generated": "2026-12-09",
  "vocabulary": {

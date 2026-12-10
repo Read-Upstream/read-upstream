@@ -3,11 +3,8 @@ import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 import { bookBySlug, LISTS } from "@/lib/books";
 import { bookContext } from "@/lib/book-page";
-import {
-  AboutModule, AuthorShelfModule, CampsModule, CastModule, ClubsModule, ConsensusModule, consensusIntro, CopiesModule,
-  DifficultyModule, FitModule, GlanceModule, HeaderModule, KidsNotesModule, MarathonModule,
-  MoodArcModule, PresenceModule, QuestionsModule, SimilarModule, WhyModule, WordsModule,
-} from "@/components/book/modules";
+import { AboutModule, consensusIntro, CopiesModule, GlanceModule, HeaderModule } from "@/components/book/modules";
+import { ModuleRun, PAGE_SECTIONS, planPage } from "@/components/book/layout";
 
 export const dynamic = "force-dynamic";
 
@@ -36,8 +33,15 @@ export default async function BookPage({ params }: PageProps<"/books/[slug]">) {
   const b = bookBySlug(slug);
   if (!b) notFound();
   const ctx = await bookContext(b);
-  const { analysis: an, guide: g } = ctx;
-  const runIt = !!(g || ctx.marathon);
+  const { featured, more } = planPage(ctx);
+  const sections = PAGE_SECTIONS.map((s) => ({
+    ...s,
+    intro: s.id === "read" ? consensusIntro(ctx) : s.intro,
+    featured: featured.filter((m) => m.section === s.title),
+    more: more.filter((m) => m.section === s.title),
+  }));
+  const shown = sections.filter((s) => s.featured.length);
+  const hidden = sections.filter((s) => s.more.length);
 
   return (
     <div className="mx-auto max-w-5xl px-4 py-10">
@@ -49,60 +53,34 @@ export default async function BookPage({ params }: PageProps<"/books/[slug]">) {
       <div className="mt-8"><GlanceModule ctx={ctx} /></div>
 
       <nav aria-label="On this page" className="mt-6 flex flex-wrap gap-x-5 gap-y-2 text-sm">
-        {g && <a className="link" href="#why">Why read it</a>}
-        <a className="link" href="#consensus">The consensus</a>
-        <a className="link" href="#fit">Is it right for us</a>
-        {runIt && <a className="link" href="#run">How to run it</a>}
-        {an && <a className="link" href="#inside">Inside the book</a>}
-        <a className="link" href="#clubs">What clubs thought</a>
+        {shown.map((s) => <a key={s.id} className="link" href={`#${s.id}`}>{s.title.replace("?", "")}</a>)}
+        {more.length > 0 && <a className="link" href="#more">More about this book</a>}
         <a className="link" href="#copy">Get a copy</a>
         <a className="link" href="#about">About this page</a>
       </nav>
 
-      {g && (
-        <Section id="why" title="Why clubs read it">
-          <WhyModule ctx={ctx} />
+      {shown.map((s) => (
+        <Section key={s.id} id={s.id} title={s.title} intro={s.intro}>
+          <ModuleRun slots={s.featured} ctx={ctx} />
         </Section>
-      )}
+      ))}
 
-      <Section id="consensus" title="The consensus" intro={consensusIntro(ctx)}>
-        <div className="grid gap-8 lg:grid-cols-2">
-          <CampsModule ctx={ctx} />
-          <ConsensusModule ctx={ctx} />
-        </div>
-        {ctx.similar.length > 0 && <div className="mt-10"><SimilarModule ctx={ctx} /></div>}
-        {ctx.byAuthor.length > 0 && <div className="mt-10"><AuthorShelfModule ctx={ctx} /></div>}
-      </Section>
-
-      <Section id="fit" title="Is it right for us?">
-        <div className="grid gap-8 lg:grid-cols-2">
-          <FitModule ctx={ctx} />
-          <div className="self-start"><KidsNotesModule ctx={ctx} /></div>
-        </div>
-        {an && <div className="mt-10"><DifficultyModule ctx={ctx} /></div>}
-      </Section>
-
-      {runIt && (
-        <Section id="run" title="How to run it">
-          {g && <QuestionsModule ctx={ctx} />}
-          {ctx.marathon && <div className={g ? "mt-6" : ""}><MarathonModule ctx={ctx} /></div>}
-        </Section>
-      )}
-
-      {an && (
-        <Section id="inside" title="Inside the book" intro="Patterns we measured across the full text. These charts give away the shape of the story.">
-          <div className="space-y-12">
-            <MoodArcModule ctx={ctx} />
-            <CastModule ctx={ctx} />
-            <PresenceModule ctx={ctx} />
-            <WordsModule ctx={ctx} />
+      {more.length > 0 && (
+        <details id="more" className="mt-14 scroll-mt-20 rounded-lg border border-line">
+          <summary className="cursor-pointer px-5 py-4">
+            <span className="text-heading">More about this book</span>
+            <span className="ml-2 text-fg-muted">{more.length} more {more.length === 1 ? "section" : "sections"}</span>
+          </summary>
+          <div className="border-t border-line px-5 pb-6">
+            {hidden.map((s) => (
+              <section key={s.id} className="mt-8" aria-label={s.title}>
+                <h2 className="eyebrow">{s.title}</h2>
+                <div className="mt-4"><ModuleRun slots={s.more} ctx={ctx} /></div>
+              </section>
+            ))}
           </div>
-        </Section>
+        </details>
       )}
-
-      <Section id="clubs" title="What clubs thought">
-        <ClubsModule ctx={ctx} />
-      </Section>
 
       <Section id="copy" title="Get a copy">
         <CopiesModule ctx={ctx} />
