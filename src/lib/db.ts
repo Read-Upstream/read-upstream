@@ -24,6 +24,8 @@ type ChapterRow = Row<Chapter> & {
   setup_done?: boolean | null;
   invite_code?: string | null;
   who_can_invite?: "organizers" | "members" | null;
+  /** Show members the "Invite someone" card on the club page (0038). */
+  invite_prompt?: boolean | null;
   book_picking?: "organizer" | "vote" | "group" | null;
   mix?: import("./genres").Mix | null;
   proposal_cap?: number | null;
@@ -46,7 +48,7 @@ type ChapterRow = Row<Chapter> & {
 export type ChapterPatch = Partial<
   Pick<
     ChapterRow,
-    "name" | "place" | "schedule" | "meeting_time" | "criteria" | "format" | "ages" | "about" | "town" | "setup_done" | "invite_code" | "who_can_invite" | "founded" | "listed" | "book_picking" | "mix" | "proposal_cap" | "auto_emails" | "auto_sender_id" | "virtual" | "video_url" | "time_zone" | "open_signup" | "time_format" | "address" | "lat" | "lng" | "shared_status"
+    "name" | "place" | "schedule" | "meeting_time" | "criteria" | "format" | "ages" | "about" | "town" | "setup_done" | "invite_code" | "who_can_invite" | "invite_prompt" | "founded" | "listed" | "book_picking" | "mix" | "proposal_cap" | "auto_emails" | "auto_sender_id" | "virtual" | "video_url" | "time_zone" | "open_signup" | "time_format" | "address" | "lat" | "lng" | "shared_status"
   >
 >;
 export type SharedStatus = "auto" | "approved";
@@ -682,6 +684,7 @@ export type OrganizerView = {
   setupDone: boolean;
   inviteCode: string;
   whoCanInvite: "organizers" | "members";
+  invitePrompt: boolean;
   bookPicking: "organizer" | "vote" | "group";
   mix: import("./genres").Mix | null;
   /** Max open proposals per member; null = no limit. */
@@ -704,6 +707,7 @@ export async function chapterPrivate(slug: string) {
     recordKey: c.record_key,
     inviteCode: c.invite_code ?? "",
     whoCanInvite: (c.who_can_invite ?? "organizers") as "organizers" | "members",
+    invitePrompt: c.invite_prompt !== false,
     bookPicking: (c.book_picking ?? "organizer") as "organizer" | "vote" | "group",
     mix: c.mix ?? null,
     proposalCap: c.proposal_cap === undefined ? 5 : c.proposal_cap,
@@ -735,6 +739,7 @@ export async function organizerViewFor(slug: string): Promise<OrganizerView | nu
     setupDone: c.setup_done !== false,
     inviteCode: c.invite_code ?? "",
     whoCanInvite: c.who_can_invite ?? "organizers",
+    invitePrompt: c.invite_prompt !== false,
     bookPicking: c.book_picking ?? "organizer",
     mix: c.mix ?? null,
     proposalCap: c.proposal_cap === undefined ? 5 : c.proposal_cap,

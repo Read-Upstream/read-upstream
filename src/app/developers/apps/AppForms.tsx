@@ -2,6 +2,7 @@
 
 import { useActionState, useState, useTransition } from "react";
 import { useRouter } from "next/navigation";
+import { Fact, SavedFacts } from "@/components/Saved";
 import { newSecret, registerApp, removeApp, saveApp, testWebhook, type AppFormState } from "@/app/developer-actions";
 
 type App = {
@@ -84,7 +85,15 @@ export function NewApp() {
 
 export function AppEditor({ app }: { app: App }) {
   const router = useRouter();
-  const [state, action, pending] = useActionState(saveApp.bind(null, app.id), { status: "idle" } as AppFormState);
+  const [editing, setEditing] = useState(false);
+  const [state, action, pending] = useActionState(async (prev: AppFormState, fd: FormData) => {
+    const r = await saveApp(app.id, prev, fd);
+    if (r.status === "ok") {
+      setEditing(false);
+      router.refresh();
+    }
+    return r;
+  }, { status: "idle" } as AppFormState);
   const [secret, setSecret] = useState<string | null>(null);
   const [note, setNote] = useState<string | null>(null);
   const [busy, start] = useTransition();
@@ -125,12 +134,24 @@ export function AppEditor({ app }: { app: App }) {
           </button>
         )}
       </div>
-      <details className="mt-4">
-        <summary className="cursor-pointer font-semibold">Edit</summary>
+      {!editing ? (
+        <SavedFacts className="mt-4" onEdit={() => setEditing(true)}>
+          <Fact label="What it does" wide>{app.description}</Fact>
+          <Fact label="Website">{app.homepage}</Fact>
+          <Fact label="Webhook URL">{app.webhook_url}</Fact>
+          <Fact label="Redirect URIs" wide>
+            {app.redirect_uris.length ? <ul className="space-y-0.5 break-all">{app.redirect_uris.map((u) => <li key={u}><code>{u}</code></li>)}</ul> : null}
+          </Fact>
+        </SavedFacts>
+      ) : (
+      <div className="mt-4">
         <form action={action} className="mt-4">
           <Fields app={app} />
           {state.status !== "idle" && <p className="mt-3 font-semibold">{state.message}</p>}
-          <button className="btn-primary mt-5" disabled={pending}>Save</button>
+          <div className="mt-5 flex flex-wrap gap-3">
+            <button className="btn-primary" disabled={pending}>Save</button>
+            <button type="button" className="btn-secondary" onClick={() => setEditing(false)}>Cancel</button>
+          </div>
         </form>
         <div className="mt-6 border-t border-line pt-4">
           {!sure ? (
@@ -154,7 +175,8 @@ export function AppEditor({ app }: { app: App }) {
             </div>
           )}
         </div>
-      </details>
+      </div>
+      )}
     </section>
   );
 }

@@ -3,6 +3,7 @@
 //  - retired colour classes (bg-ink, text-muted, border-rule ...) or Tailwind's default palette
 //  - default type sizes (text-2xl ...) instead of the type tokens
 //  - a page box with its own width (mx-auto max-w-3xl px-4) instead of the shared `page` width
+//  - hyphen or disc bullets instead of `list-fish`
 //  - one-off versions of the shared patterns on /design-system#standards: a text size on a <Cover>, a
 //    hand-made small ghost button, a clickable or choosable card built by hand, a <details> that isn't a
 //    .disclosure, and force-dynamic on a page that every visitor sees the same way
@@ -20,6 +21,7 @@ const checks = [
   [/\b(?:bg|text|border|ring|outline|fill|stroke|divide|decoration)-(?:white|black|(?:slate|gray|zinc|neutral|stone|red|orange|amber|yellow|lime|green|emerald|teal|cyan|sky|blue|indigo|violet|purple|fuchsia|pink|rose)-\d{2,3})\b/, "Tailwind palette colour: use a semantic token"],
   [/\b(?:bg|text|border)-\[#/, "arbitrary colour: use a token"],
   [/(?:^|[\s"'`:])text-(?:xl|[2-9]xl)\b/, "default type size: use text-display/title/headline/heading/subheading"],
+  [/\blist-disc\b|className="(?=[^"]*\bh-0\.5\b)(?=[^"]*\bw-[23]\b)(?=[^"]*\bbg-accent\b)/, "hyphen or disc bullet: bulleted lists use `list-fish` (the salmon fish bullet)"],
   [/className="(?=[^"]*\bmx-auto\b)(?=[^"]*\bmax-w-(?:md|lg|xl|[2-7]xl)\b)(?=[^"]*\bpx-\d)/, "page with its own width: every page's outer box is `page` (same body width site-wide); use page-form or page-reading for narrow content"],
   [/<Cover\b[^>]*className="[^"]*\btext-(?:\[|xs|sm)/, "a <Cover> is sized by width only: its words scale with it, so drop the text size"],
   [/btn-secondary min-h-10|btn-secondary[^"]*\bpx-3 text-sm/, "small ghost button: use `btn-secondary btn-sm`"],

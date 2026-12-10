@@ -304,6 +304,43 @@ export async function publicReviewsFor(meetingIds: string[]): Promise<Record<str
   return out;
 }
 
+/** What each member who finished thought, by meeting, for "What we've read" on the club page.
+ *  Members see everyone's stars and review with names (as on the meeting page); visitors see only the
+ *  ones members chose to show everyone, named only when they chose that. */
+export type Take = { by: string | null; stars: number | null; review: string | null };
+export async function takesFor(meetingIds: string[], member: boolean): Promise<Record<string, Take[]>> {
+  const out: Record<string, Take[]> = {};
+  if (!meetingIds.length) return out;
+  type R = { meeting_id: string; finished: boolean; stars: number | null; review: string | null; shown: Shown | null; name: string | null; updated_at: string };
+  let rows: R[] = [];
+  const db = serviceClient();
+  if (db) {
+    const { data, error } = await db
+      .from("member_reviews")
+      .select("meeting_id, finished, stars, review, shown, updated_at, people(name)")
+      .in("meeting_id", meetingIds)
+      .order("updated_at");
+    if (error) {
+      console.error("takes", error.message);
+      return out;
+    }
+    rows = (data as unknown as (Omit<R, "name"> & { people: { name: string } | null })[]).map((r) => ({ ...r, name: r.people?.name ?? null }));
+  } else {
+    const l = await loadLocal();
+    rows = (l.member_reviews ?? [])
+      .filter((r) => meetingIds.includes(r.meeting_id))
+      .map((r) => ({ ...r, shown: r.shown ?? null, name: l.people?.find((p) => p.id === r.person_id)?.name ?? null }));
+  }
+  for (const r of rows) {
+    if (!r.finished || (!r.stars && !r.review?.trim())) continue;
+    const shown = r.shown ?? "members";
+    if (!member && shown === "members") continue;
+    const by = member ? r.name ?? "A member" : shown === "name" ? r.name : null;
+    (out[r.meeting_id] ??= []).push({ by, stars: r.stars, review: r.review?.trim() || null });
+  }
+  return out;
+}
+
 export async function setReview(meetingId: string, personId: string, r: { finished: boolean; stars: number | null; review: string | null; shown: Shown }) {
   const row = { meeting_id: meetingId, person_id: personId, ...r, updated_at: new Date().toISOString() };
   const db = serviceClient();

@@ -187,6 +187,31 @@ select.field {
   @apply bg-band text-on-band;
 }
 
+/* Bulleted lists use the salmon fish heading upstream (the homepage's FishBullet), never a hyphen,
+   dash or disc. The eye is a hole in the mask, so it shows the page through it in both themes. */
+@utility list-fish {
+  list-style: none;
+  padding-left: 0;
+  & > li {
+    position: relative;
+    padding-left: 1.6rem;
+  }
+  & > li::before {
+    content: "";
+    position: absolute;
+    left: 0;
+    top: calc(0.75lh - 0.5rem);
+    width: 1rem;
+    height: 0.5rem;
+    background-color: var(--accent);
+    -webkit-mask: var(--fish-mask) no-repeat center / contain;
+    mask: var(--fish-mask) no-repeat center / contain;
+  }
+}
+:root {
+  --fish-mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 12'%3E%3Cpath fill-rule='evenodd' d='M1 6 C2.5 3 6 1.8 10 1.8 C13.5 1.8 16.5 3 18.5 4.6 L23 1.5 L21.8 6 L23 10.5 L18.5 7.4 C16.5 9 13.5 10.2 10 10.2 C6 10.2 2.5 9 1 6 Z M3.7 5.4 a0.9 0.9 0 1 0 1.8 0 a0.9 0.9 0 1 0 -1.8 0 Z'/%3E%3C/svg%3E"); /* token-exempt: SVG fill-rule in a mask, not a colour class */
+}
+
 /* Small type */
 @utility eyebrow {
   @apply font-sans text-xs font-semibold tracking-[0.14em] uppercase;

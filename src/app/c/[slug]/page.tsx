@@ -7,7 +7,7 @@ import { MemberArea } from "./MemberArea";
 import { ClubPageView } from "./ClubPageView";
 import { todayISO } from "@/lib/dates";
 import { weeklyPicks } from "@/lib/switchups";
-import { detailsFor, headCount, meetingAddress, myRsvps, rsvpsFor } from "@/lib/meetings";
+import { detailsFor, headCount, meetingAddress, myRsvps, rsvpsFor, takesFor } from "@/lib/meetings";
 
 export const dynamic = "force-dynamic";
 
@@ -34,7 +34,8 @@ export default async function ChapterPage({ params, searchParams }: PageProps<"/
           return {
             proposals,
             count: members.length,
-            inviteCode: canInvite ? priv?.inviteCode ?? null : null,
+            // The "Invite someone" card, unless the organizer switched off encouraging invites.
+            inviteCode: canInvite && priv?.invitePrompt !== false ? priv?.inviteCode ?? null : null,
             voting: priv?.bookPicking === "vote",
             together: priv?.bookPicking === "group",
             picks,
@@ -54,8 +55,12 @@ export default async function ChapterPage({ params, searchParams }: PageProps<"/
       ? await Promise.all([myRsvps(me.id, [next.id]), rsvpsFor(next.id)]).then(([mine, all]) => ({ mine: mine[next.id] ?? null, count: headCount(all) }))
       : null;
 
+  const pastIds = c.meetings.filter((m) => m.date < todayISO()).map((m) => m.id);
+  const takes = await takesFor(pastIds, Boolean(member));
+
   return (
     <ClubPageView
+      takes={takes}
       c={c}
       signedIn={Boolean(me)}
       role={role}

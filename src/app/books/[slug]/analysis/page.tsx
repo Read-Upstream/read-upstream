@@ -163,7 +163,7 @@ export default async function AnalysisPage({ params }: PageProps<"/books/[slug]/
           </Section>
 
           <Section id="method" title="How we measured">
-            <ul className="max-w-2xl list-disc space-y-1 pl-5 text-sm">
+            <ul className="max-w-2xl list-fish space-y-1 text-sm">
               <li>Reading time at 250 words a minute; read-aloud at 150.</li>
               <li>Reading level: Flesch&ndash;Kincaid grade over all {an.sentences.toLocaleString()} sentences{full ? "" : " (HathiTrust counts the sentences on each page)"}.</li>
               <li>New words in any 1,000: the share of each 1,000-word stretch that is a different word. Higher means a richer vocabulary.</li>
@@ -180,7 +180,7 @@ export default async function AnalysisPage({ params }: PageProps<"/books/[slug]/
         </>
       ) : (
         <Section id="numbers" title="What we know">
-          <ul className="max-w-2xl list-disc space-y-1 pl-5">
+          <ul className="max-w-2xl list-fish space-y-1">
             {pagesKnown && <li>About {pagesKnown.toLocaleString()} pages, so roughly {hours((pagesKnown * 275) / 250 / 60)} to read at 250 words a minute.</li>}
             {ctx.enrich?.editions && <li>{ctx.enrich.editions.toLocaleString()} editions in Open Library.</li>}
             <li>

@@ -125,3 +125,9 @@ Newest first. One line per change that visitors can see, plus setup milestones.
 - Organizer tools is now "Edit club", opened from an Edit button at the top right of the club dashboard (same address, so organizer links still work).
 - What I've read shows your review under each book, with "Share on:" Goodreads, Amazon, StoryGraph and LibraryThing, and a Copy my review button.
 - Connected apps lists the apps that integrate with Read Upstream (INTEGRATED_APPS): Patrol Family, with Connect, Reconnect or Manage, and "Coming soon" until its sync is switched on.
+## 2026-12-10 Saved, then edit; fish bullets; club page fixes
+- Design rule "Saved, then edit" (design system, AGENTS.md, `src/components/Saved.tsx`): saved information reads as facts with one Edit button; fields only in the Edit view. Applied to club page details, meeting details, who came and developer apps.
+- Bulleted lists use `list-fish` (the salmon fish); lint fails on hyphen and disc bullets.
+- Book rows: club page rows run full device width like the homepage, and covers sit on one baseline so the text under every cover shape lines up.
+- Organizers can switch off "Encourage participants to invite people", which hides the Invite someone card on the club page (migration 0038, `chapters.invite_prompt`).
+- What we've read shows each finished member's stars and review. Members see all, with names; visitors see only what members chose to show everyone.
