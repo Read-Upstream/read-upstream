@@ -80,7 +80,7 @@ def build_one(mid):
         for br in p.get("breaks", []):
             if not 1 <= br["after"] <= len(chunks):
                 sys.exit(f"{mid}: preset {p['id']}: break after chunk {br['after']} doesn't exist")
-    meta = {k: spec[k] for k in ("id", "title", "shelf", "tradition", "about", "edition", "finish", "contributors", "presets") if k in spec}
+    meta = {k: spec[k] for k in ("id", "title", "shelf", "season", "tradition", "about", "edition", "finish", "contributors", "presets") if k in spec}
     meta["unit"] = text.get("unit", "verse")
     meta["estimated"] = bool(text.get("estimated"))
     meta["textName"] = text["name"]

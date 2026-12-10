@@ -1,0 +1,117 @@
+{
+  "id": "frankenstein",
+  "title": "Frankenstein",
+  "shelf": "Seasonal",
+  "season": "Halloween",
+  "tradition": "Mary Shelley",
+  "text": "frankenstein",
+  "edition": "Word counts are estimates from the book's length for now. Any edition works; it's free on Project Gutenberg. Time your group on this page to tune the plan.",
+  "about": "A scientist, his creature and the cost of playing God. About eight hours aloud: one October Saturday, finishing after dark.",
+  "finish": {
+    "passage": "The last lines of Walton's final letter",
+    "note": "The creature is “borne away by the waves and lost in darkness and distance.” Then go around: who was the real monster?"
+  },
+  "contributors": [],
+  "chunks": [
+    {
+      "from": "Letter 1",
+      "to": "Letter 4",
+      "difficulty": 3,
+      "label": "Letters 1–4",
+      "setup": "Walton's letters from the Arctic frame the whole story. Read them like letters home."
+    },
+    {
+      "from": "Chapter 1",
+      "to": "Chapter 3",
+      "difficulty": 3,
+      "label": "Chapters 1–3"
+    },
+    {
+      "from": "Chapter 4",
+      "to": "Chapter 6",
+      "difficulty": 3,
+      "label": "Chapters 4–6",
+      "setup": "Chapter 5 is the creation scene. Dim the lights."
+    },
+    {
+      "from": "Chapter 7",
+      "to": "Chapter 8",
+      "difficulty": 3,
+      "label": "Chapters 7–8"
+    },
+    {
+      "from": "Chapter 9",
+      "to": "Chapter 10",
+      "difficulty": 3,
+      "label": "Chapters 9–10"
+    },
+    {
+      "from": "Chapter 11",
+      "to": "Chapter 12",
+      "difficulty": 4,
+      "label": "Chapters 11–12",
+      "setup": "The creature tells his own story. Give it to a strong, steady reader."
+    },
+    {
+      "from": "Chapter 13",
+      "to": "Chapter 15",
+      "difficulty": 4,
+      "label": "Chapters 13–15"
+    },
+    {
+      "from": "Chapter 16",
+      "to": "Chapter 17",
+      "difficulty": 3,
+      "label": "Chapters 16–17"
+    },
+    {
+      "from": "Chapter 18",
+      "to": "Chapter 19",
+      "difficulty": 3,
+      "label": "Chapters 18–19"
+    },
+    {
+      "from": "Chapter 20",
+      "to": "Chapter 21",
+      "difficulty": 3,
+      "label": "Chapters 20–21"
+    },
+    {
+      "from": "Chapter 22",
+      "to": "Chapter 24",
+      "difficulty": 3,
+      "label": "Chapters 22–24"
+    }
+  ],
+  "presets": [
+    {
+      "id": "day",
+      "name": "One day",
+      "days": [
+        {
+          "label": "Saturday",
+          "start": "09:30",
+          "end": "19:30"
+        }
+      ],
+      "breaks": [
+        {
+          "after": 3,
+          "label": "Lunch",
+          "minutes": 45
+        },
+        {
+          "after": 6,
+          "label": "Activity",
+          "minutes": 20
+        },
+        {
+          "after": 9,
+          "label": "Dinner",
+          "minutes": 30
+        }
+      ],
+      "finishMinutes": 20
+    }
+  ]
+}

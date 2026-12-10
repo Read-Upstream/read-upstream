@@ -3,6 +3,7 @@ import { promises as fs } from "fs";
 import path from "path";
 import { randomBytes, randomUUID } from "crypto";
 import { hashKey, keyMatches, serviceClient } from "./db";
+import { MARATHONS } from "./marathons";
 import type { Answer, EventDetails, EventPrivate, Help, PublicEvent, Response } from "./marathon-event-types";
 
 /**
@@ -223,4 +224,73 @@ export async function removeResponse(slug: string, key: string, id: string): Pro
   if (db) must(await db.from("marathon_responses").delete().eq("id", id).eq("event_id", e.id));
   else await mutateLocal((l) => void (l.responses = l.responses.filter((r) => !(r.id === id && r.event_id === e.id))));
   return true;
+}
+
+export type ListedMarathonEvent = {
+  /** null for a private event: never link to it. */
+  slug: string | null;
+  marathonId: string;
+  title: string;
+  /** "Private group" for a private event. */
+  group: string;
+  town: string;
+  lat: number | null;
+  lng: number | null;
+  /** YYYY-MM-DD */
+  startDate: string;
+  days: number;
+  isPrivate: boolean;
+};
+
+type ListedRow = EventRow & { listed?: boolean; is_private?: boolean; lat?: number | null; lng?: number | null };
+
+function addDays(iso: string, n: number) {
+  const [y, m, d] = iso.split("-").map(Number);
+  return new Date(Date.UTC(y, m - 1, d + n)).toISOString().slice(0, 10);
+}
+
+/**
+ * Upcoming marathons the organizer chose to list (homepage map, /marathons).
+ * Only events with a set date. Private ones keep their town but lose their name
+ * and link. Returns [] if the listing columns (migration 0027) aren't there yet.
+ */
+export async function listedMarathonEvents(): Promise<ListedMarathonEvent[]> {
+  let rows: ListedRow[] = [];
+  try {
+    const db = serviceClient();
+    if (db) {
+      const { data, error } = await db
+        .from("marathon_events")
+        .select("slug, marathon_id, details, final_date, is_private, lat, lng")
+        .eq("listed", true)
+        .not("final_date", "is", null);
+      if (error) return [];
+      rows = (data ?? []) as ListedRow[];
+    } else {
+      rows = ((await loadLocal()).events as ListedRow[]).filter((e) => e.listed && e.final_date);
+    }
+  } catch {
+    return [];
+  }
+  const today = new Date().toISOString().slice(0, 10);
+  const titles = new Map(MARATHONS.map((m) => [m.id, m.title]));
+  return rows
+    .map((e): ListedMarathonEvent => {
+      const isPrivate = Boolean(e.is_private);
+      const days = Math.max(1, e.details.days?.length ?? 1);
+      return {
+        slug: isPrivate ? null : e.slug,
+        marathonId: e.marathon_id,
+        title: titles.get(e.marathon_id) ?? e.marathon_id,
+        group: isPrivate ? "Private group" : e.details.group,
+        town: e.details.town,
+        lat: typeof e.lat === "number" ? e.lat : null,
+        lng: typeof e.lng === "number" ? e.lng : null,
+        startDate: e.final_date as string,
+        days,
+        isPrivate,
+      };
+    })
+    .filter((e) => addDays(e.startDate, e.days - 1) >= addDays(today, -1))
+    .sort((a, b) => a.startDate.localeCompare(b.startDate));
 }
