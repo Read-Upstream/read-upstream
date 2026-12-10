@@ -65,27 +65,35 @@ select.field {
   will-change: transform;
 }
 /* Hero salmon swimming: a tail beat around the tail root and a small counter-sway of the body.
-   Origins are in the fish SVG's own units (transform-box: view-box). */
+   Origins are relative to each shape's own box (transform-box: fill-box): the tail turns at its root,
+   the body at its middle. */
 @keyframes swim-tail {
   0%, 100% { transform: rotate(-16deg); }
   50% { transform: rotate(16deg); }
 }
 @keyframes swim-body {
-  0%, 100% { transform: rotate(2.5deg) translateY(0); }
-  50% { transform: rotate(-2.5deg) translateY(0.5px); }
+  0%, 100% { transform: rotate(3deg) translateY(0); }
+  50% { transform: rotate(-3deg) translateY(0.6px); }
 }
+/* A slow surge forward and back, so the whole fish reads as swimming against the current. */
+@keyframes swim-drift {
+  0%, 100% { transform: translateX(0); }
+  50% { transform: translateX(-2.2px); }
+}
+.swim-drift { animation: swim-drift 4.4s ease-in-out infinite; }
 .swim-tail {
-  transform-box: view-box;
-  transform-origin: 41px 14px;
+  transform-box: fill-box;
+  transform-origin: 0% 52%;
   animation: swim-tail 1.1s ease-in-out infinite;
+  animation-delay: -0.28s; /* the tail trails the body by a quarter beat */
 }
 .swim-body {
-  transform-box: view-box;
-  transform-origin: 24px 14px;
+  transform-box: fill-box;
+  transform-origin: 45% 64%;
   animation: swim-body 1.1s ease-in-out infinite;
 }
 @media (prefers-reduced-motion: reduce) {
-  .flow, .swim-tail, .swim-body { animation: none; }
+  .flow, .swim-tail, .swim-body, .swim-drift { animation: none; }
 }
 
 @media (prefers-reduced-motion: reduce) {

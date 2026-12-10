@@ -78,6 +78,7 @@ export function HeroCurrent() {
         className="absolute bottom-[16%] right-[10%] w-28 -rotate-[28deg] -scale-x-100 sm:bottom-auto sm:right-[6%] sm:top-[38%] sm:w-40 lg:right-[4%] lg:w-56"
       >
         {/* Swimming: the body sways gently and the tail beats around the tail root (see .swim-* in globals.css). */}
+        <g className="swim-drift">
         <g className="swim-body">
           {/* Paper outline first, salmon fill on top, so the moving tail never shows a seam at the body. */}
           {[{ fill: BRAND.paper, stroke: BRAND.paper, strokeWidth: 1.4 }, { fill: BRAND.salmon }].map((paint, i) => (
@@ -88,6 +89,7 @@ export function HeroCurrent() {
             </g>
           ))}
           <circle cx="14.5" cy="13.4" r="1.2" fill={BRAND.paper} />
+        </g>
         </g>
       </svg>
     </div>
