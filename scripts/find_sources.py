@@ -57,12 +57,27 @@ def get(url: str, timeout: int = 120) -> bytes:
 
 
 def norm_title(t: str) -> str:
+    t = re.sub(r"['’‘`]", "", t)
+    t = re.sub(r"\s*\([^)]*\)", "", t)  # "The Alchemist (O Alquimista)"
     t = unicodedata.normalize("NFKD", t).encode("ascii", "ignore").decode().lower()
     t = re.split(r"\s/\s|\s*[:;\[\n\r]|\s*,? or,? ", t)[0]
     t = t.replace("&", " and ")
     t = re.sub(r"[^a-z0-9 ]+", " ", t)
     t = re.sub(r"^(the|a|an) ", "", t.strip())
     return re.sub(r"\s+", " ", t).strip()
+
+
+def title_keys(t: str) -> set[str]:
+    """A catalog title and its shorter forms: 'Charlottes web. Pictures by Garth Williams' also as 'charlottes web';
+    'Walden, and On the Duty of Civil Disobedience' also as 'walden'."""
+    keys = {norm_title(t)}
+    head = re.split(r"\s/\s|\n", t)[0]
+    for m in re.finditer(r"\.\s+(?=[A-Z])|,\s", head):
+        k = norm_title(head[: m.start()])
+        if len(k) >= 3:
+            keys.add(k)
+    keys.discard("")
+    return keys
 
 
 SUFFIX = {"jr", "sr", "ii", "iii", "phd", "md"}
@@ -83,11 +98,9 @@ def author_matches(ours: str, theirs: str) -> bool:
     t = unicodedata.normalize("NFKD", theirs).encode("ascii", "ignore").decode().lower()
     surnames = [re.sub(r"[^a-z ]+", " ", x.split(",")[0]).split() for x in re.split(r";|\|", t) if x.strip()]
     for s in surnames:
-        if not s:
-            continue
-        cand = s[-1]
-        if cand == mine or SequenceMatcher(None, cand, mine).ratio() >= 0.8:
-            return True
+        for cand in s:
+            if len(cand) > 2 and (cand == mine or SequenceMatcher(None, cand, mine).ratio() >= 0.8):
+                return True
     return False
 
 
@@ -114,14 +127,14 @@ def gutenberg_catalog() -> dict[str, list[dict]]:
         langs = (r.get("Language") or "").split(";")
         if "en" not in [x.strip() for x in langs]:
             continue
-        key = norm_title(r.get("Title") or "")
-        if key:
+        for key in title_keys(r.get("Title") or ""):
             by_title.setdefault(key, []).append({"id": int(r["Text#"]), "authors": r.get("Authors") or "", "title": r.get("Title") or ""})
     return by_title
 
 
 def find_gutenberg(b: dict, cat: dict[str, list[dict]]) -> dict | None:
-    rows = [r for r in cat.get(norm_title(b["t"]), []) if author_matches(b["a"], r["authors"])]
+    rows = {r["id"]: r for r in cat.get(norm_title(b["t"]), []) if author_matches(b["a"], r["authors"])}.values()
+    rows = list(rows)
     if not rows:
         return None
     rows.sort(key=lambda r: r["id"])  # the oldest transcription is usually the complete, canonical one
@@ -161,14 +174,14 @@ def scan_hathifile(want_titles: dict[str, list[dict]], want_isbns: dict[str, lis
             if len(row) < len(fields):
                 continue
             title = row[ix["title"]]
-            key = norm_title(title)
             try:
                 isbns = [isbn13(x) for x in row[ix["isbn"]].split(",") if x.strip()]
             except Exception:  # noqa: BLE001
                 isbns = []
             hits: list[tuple[dict, str]] = []
-            for b in want_titles.get(key, []):
-                hits.append((b, "title"))
+            for key in title_keys(title):
+                for b in want_titles.get(key, []):
+                    hits.append((b, "title"))
             for i13 in isbns:
                 for b in want_isbns.get(i13 or "", []):
                     hits.append((b, "isbn"))

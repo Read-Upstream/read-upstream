@@ -254,6 +254,8 @@ def main() -> None:
     module = features_module()
     print(f"rsync module: {module}", flush=True)
     done, failed = 0, []
+    all_slugs = [s for s, _ in todo]
+    ok: set[str] = set()
     tmp = Path(tempfile.mkdtemp(prefix="ef-"))
     # first choice for every book, then alternates for the ones that didn't work
     for rnd in range(3):
@@ -275,6 +277,7 @@ def main() -> None:
                 if res and plausible(res, books[slug], enrich):
                     (OUT / f"{slug}.json").write_text(json.dumps(res, indent=1, ensure_ascii=False) + "\n")
                     done += 1
+                    ok.add(slug)
                     print(f"{slug}: {htid} {res['words']} words, {res['pages']} pages, grade {res['difficulty']['fk_grade']}, "
                           f"{len(res.get('cast', {}).get('nodes', []))} names", flush=True)
                 else:
@@ -285,7 +288,7 @@ def main() -> None:
         todo = [(s, ids) for s, ids in todo if s in set(todo_next)]
         if not todo:
             break
-    failed = [s for s, _ in todo]
+    failed = [s for s in all_slugs if s not in ok]
     write_index()
     print(f"HathiTrust: analyzed {done}; no usable volume for {len(failed)}: {', '.join(failed)}")
 
