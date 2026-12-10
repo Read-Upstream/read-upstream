@@ -1,6 +1,7 @@
 "use client";
 
 import { useState, useTransition } from "react";
+import { EditActions, Fact, SavedFacts } from "@/components/Saved";
 import { useRouter } from "next/navigation";
 import { addQuestion, changeQuestion, rsvp, saveAttendance, saveMeetingDetails, saveReview } from "@/app/meeting-actions";
 import { Stars } from "@/components/Stars";
@@ -205,8 +206,31 @@ function DetailsCard({ slug, number, isOrganizer, members, details, defaults }: 
   const [address, setAddress] = useState<AddressValue>({ address: details.address, lat: null, lng: null });
   const [time, setTime] = useState(details.start_time);
   const [host, setHost] = useState(details.host_id ?? "");
-  const [saved, setSaved] = useState(false);
+  const [editing, setEditing] = useState(false);
   const { pending, error, run } = useRun();
+  const usual = (v: string | null | undefined, d: string | null | undefined) =>
+    v ? v : d ? <span className="text-fg-muted">{d} (the club&rsquo;s usual)</span> : null;
+  const hostName = members.find((m) => m.id === details.host_id)?.name ?? null;
+
+  if (!editing) {
+    return (
+      <section className="card p-5" aria-labelledby="details">
+        <h2 id="details" className="text-subheading">Meeting details</h2>
+        <SavedFacts className="mt-3" note="Only for this meeting." onEdit={() => setEditing(true)}>
+          {virtual ? (
+            <Fact label="Video call link">{usual(details.video_url, defaults.video_url)}</Fact>
+          ) : (
+            <>
+              <Fact label="Name of location">{usual(details.place, defaults.place)}</Fact>
+              <Fact label="Address (members only)">{usual(details.address, defaults.address)}</Fact>
+            </>
+          )}
+          <Fact label="Start time">{usual(details.start_time, defaults.time)}</Fact>
+          <Fact label="Host">{hostName ?? "No host"}</Fact>
+        </SavedFacts>
+      </section>
+    );
+  }
 
   return (
     <section className="card p-5" aria-labelledby="details">
@@ -216,7 +240,6 @@ function DetailsCard({ slug, number, isOrganizer, members, details, defaults }: 
         className="mt-4 space-y-4"
         onSubmit={(e) => {
           e.preventDefault();
-          setSaved(false);
           run(
             () =>
               saveMeetingDetails(slug, number, {
@@ -224,7 +247,7 @@ function DetailsCard({ slug, number, isOrganizer, members, details, defaults }: 
                 start_time: time,
                 ...(isOrganizer ? { host_id: host || null } : {}),
               }),
-            () => setSaved(true),
+            () => setEditing(false),
           );
         }}
       >
@@ -273,10 +296,7 @@ function DetailsCard({ slug, number, isOrganizer, members, details, defaults }: 
           </div>
         )}
         {error && <p role="alert" className="font-semibold">{error}</p>}
-        <div className="flex items-center gap-3">
-          <button type="submit" disabled={pending} className="btn-primary">{pending ? "Saving…" : "Save details"}</button>
-          {saved && !pending && <span role="status" className="text-sm">Saved.</span>}
-        </div>
+        <EditActions pending={pending} onCancel={() => setEditing(false)} saveLabel="Save details" />
       </form>
     </section>
   );
@@ -405,7 +425,7 @@ function ReviewCard({ slug, number, myId, myName, clubName, reviews }: Props) {
 function AttendanceCard({ slug, number, canRun, members, attended, rsvps }: Props) {
   const marked = attended.length > 0;
   const [picked, setPicked] = useState<string[]>(marked ? attended : rsvps.filter((r) => r.answer === "yes").map((r) => r.person_id));
-  const [saved, setSaved] = useState(false);
+  const [editing, setEditing] = useState(!marked);
   const { pending, error, run } = useRun();
   const names = members.filter((m) => attended.includes(m.id)).map((m) => m.name);
 
@@ -417,10 +437,20 @@ function AttendanceCard({ slug, number, canRun, members, attended, rsvps }: Prop
       </section>
     ) : null;
   }
+  if (!editing) {
+    return (
+      <section className="card p-5" aria-labelledby="came">
+        <h2 id="came" className="text-subheading">Who came</h2>
+        <SavedFacts className="mt-3" onEdit={() => { setPicked(attended); setEditing(true); }}>
+          <Fact label={`${names.length} came`} wide>{names.join(", ")}</Fact>
+        </SavedFacts>
+      </section>
+    );
+  }
   return (
     <section className="card p-5" aria-labelledby="came">
       <h2 id="came" className="text-subheading">Who came</h2>
-      <p className="mt-1 text-sm text-fg-muted">{marked ? "Saved. Change it any time." : "Ticked from the RSVPs. Fix it to match who was there."}</p>
+      <p className="mt-1 text-sm text-fg-muted">{marked ? "Tick who was there." : "Ticked from the RSVPs. Fix it to match who was there."}</p>
       <ul className="mt-3 grid gap-2 sm:grid-cols-2">
         {members.map((m) => (
           <li key={m.id}>
@@ -437,11 +467,11 @@ function AttendanceCard({ slug, number, canRun, members, attended, rsvps }: Prop
         ))}
       </ul>
       {error && <p role="alert" className="mt-2 font-semibold">{error}</p>}
-      <div className="mt-4 flex items-center gap-3">
-        <button type="button" disabled={pending} onClick={() => { setSaved(false); run(() => saveAttendance(slug, number, picked), () => setSaved(true)); }} className="btn-primary">
+      <div className="mt-4 flex flex-wrap items-center gap-3">
+        <button type="button" disabled={pending} onClick={() => run(() => saveAttendance(slug, number, picked), () => setEditing(false))} className="btn-primary">
           {pending ? "Saving…" : `Save (${picked.length} came)`}
         </button>
-        {saved && !pending && <span role="status" className="text-sm">Saved.</span>}
+        {marked && <button type="button" disabled={pending} onClick={() => setEditing(false)} className="btn-secondary">Cancel</button>}
       </div>
     </section>
   );

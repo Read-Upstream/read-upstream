@@ -63,7 +63,7 @@ export default async function MarathonPage({ params }: PageProps<"/read-a-thons/
         <p className="mt-2">
           {m.edition} The chunks are open data (CC BY 4.0).
         </p>
-        <ul className="mt-3 list-disc space-y-1 pl-5">
+        <ul className="mt-3 list-fish space-y-1">
           <li>
             <a href={suggestUrl(m.title)} className="link">Suggest a better split</a> (on GitHub)
           </li>

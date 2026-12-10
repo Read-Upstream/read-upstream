@@ -197,7 +197,6 @@ export function MemberArea({
           {groups.length ? (
             <BookCarousel
               label="Proposed books"
-              bleed={false}
               drift
               center={0}
               books={groups.map((g) => {
@@ -290,7 +289,6 @@ export function MemberArea({
           <div className="mt-4">
             <BookCarousel
               label="This week's switch-up picks"
-              bleed={false}
               drift
               books={picks.map((p) => {
                 const already = proposals.some((x) => x.title.toLowerCase() === p.title.toLowerCase());

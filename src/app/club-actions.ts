@@ -408,6 +408,13 @@ export async function setWhoCanInvite(a: Auth, who: "organizers" | "members"): P
   return refreshed(a);
 }
 
+export async function setInvitePrompt(a: Auth, on: boolean): Promise<Result> {
+  const v = await organizerAccess(a.slug, a.key);
+  if (!v) return NO_ACCESS;
+  await updateClub(v.chapter.id, { invite_prompt: Boolean(on) });
+  return refreshed(a);
+}
+
 export async function setBookPicking(a: Auth, mode: "organizer" | "vote" | "group"): Promise<Result> {
   const v = await organizerAccess(a.slug, a.key);
   if (!v) return NO_ACCESS;
