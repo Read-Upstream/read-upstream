@@ -1,0 +1,80 @@
+{
+ "slug": "the-gruffalo",
+ "version": "0.1.0",
+ "updated": "2026-12-10",
+ "summary": "A small mouse walks through the deep dark wood. When a fox, an owl and a snake each want to eat him, he invents a monster called the Gruffalo to scare them off, and then meets the Gruffalo.",
+ "whyNow": "It is a modern classic in rhyme, perfect to read aloud, and a story about a small creature winning with his wits. It is in many homes in Britain and has become a favorite in America too.",
+ "setting": {
+  "place": "The deep dark wood",
+  "time": "One walk"
+ },
+ "themes": [
+  "Cleverness",
+  "Courage",
+  "Imagination",
+  "Humor"
+ ],
+ "kids": {
+  "ages": "Read aloud from 2",
+  "short": "2 and up",
+  "mode": "A read-aloud with voices; kids learn the rhymes fast.",
+  "notes": [
+   "The Gruffalo's description is mildly scary for very young children."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "Which line do your kids say with you?",
+    "Is the mouse lying, or just clever?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "How does the mouse turn his small size into an advantage?",
+    "Why does the story repeat so much, and why do children love it?",
+    "Is the Gruffalo scarier in words or in pictures?",
+    "What does the ending say about stories having power?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "When have you talked your way out of trouble?",
+    "Which of your kids is the mouse, small and quick-witted?",
+    "Which rhyming books does your family know by heart?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "What makes a picture book a modern classic?"
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "The Gruffalo (editions)",
+   "url": "https://openlibrary.org/works/OL1938178W",
+   "by": "Open Library"
+  },
+  {
+   "label": "The Gruffalo (facts)",
+   "url": "https://www.wikidata.org/wiki/Q775917",
+   "by": "Wikidata"
+  }
+ ],
+ "sources": [],
+ "credits": [
+  "Drafted with AI for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-10",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}

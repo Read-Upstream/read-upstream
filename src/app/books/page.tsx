@@ -1,7 +1,7 @@
 import Link from "next/link";
 import type { Metadata } from "next";
 import { Cover } from "@/components/Cover";
-import { GUIDES } from "@/data/book-guides";
+import { allGuides } from "@/data/book-guides";
 import { BOOKS, bookBySlug, bookHref, coverFor, LISTS } from "@/lib/books";
 import { BookSearch } from "./BookSearch";
 import { clubCatalog } from "@/lib/club-books";
@@ -15,7 +15,8 @@ export const metadata: Metadata = {
 
 export default async function BooksPage() {
   const club = await clubCatalog().catch(() => ({ added: [] as Awaited<ReturnType<typeof clubCatalog>>["added"] }));
-  const guided = GUIDES.map((g) => bookBySlug(g.slug)).filter((b) => !!b);
+  const guides = allGuides();
+  const guided = guides.map((g) => bookBySlug(g.slug)).filter((b) => !!b).sort((a, b) => b!.l.length - a!.l.length).slice(0, 12);
   const top = [...BOOKS].filter((b) => b.l.length >= 5).sort((a, b) => b.l.length - a.l.length || a.t.localeCompare(b.t));
   const index = [...BOOKS.map((b) => ({ slug: b.slug, t: b.t, a: b.a, n: b.l.length })), ...club.added.map((c) => ({ slug: c.slug, t: c.t, a: c.a, n: 0 }))];
   return (
@@ -33,7 +34,7 @@ export default async function BooksPage() {
 
       <section className="mt-12" aria-labelledby="guided-h">
         <h2 id="guided-h" className="text-headline">With a club guide</h2>
-        <p className="mt-2 max-w-2xl text-fg-muted">Summary, kids notes and discussion questions. Drafts until a club organizer reviews them.</p>
+        <p className="mt-2 max-w-2xl text-fg-muted">Summary, kids notes and discussion questions, drafted with AI. {guides.length.toLocaleString()} books so far; the most-listed are below.</p>
         <ul className="mt-5 grid grid-cols-2 gap-5 sm:grid-cols-3 lg:grid-cols-6">
           {guided.map((b) => (
             <li key={b!.id}>

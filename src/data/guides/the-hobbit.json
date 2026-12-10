@@ -1,0 +1,88 @@
+{
+ "slug": "the-hobbit",
+ "version": "0.1.0",
+ "updated": "2026-12-10",
+ "summary": "Bilbo Baggins, a comfortable hobbit who likes his armchair and second breakfast, is talked by the wizard Gandalf into joining thirteen dwarves on a quest to win back their treasure from Smaug the dragon. Along the way he meets trolls, goblins, giant spiders, elves, and a creature named Gollum with a ring.",
+ "whyNow": "It is the best family read-aloud in the fantasy shelf: funny, exciting, told by a narrator who talks directly to you. And it carries a real question for adults: what does a comfortable person find out about himself when he leaves home?",
+ "setting": {
+  "place": "Middle-earth, from the Shire to the Lonely Mountain",
+  "time": "Bilbo's journey of about a year"
+ },
+ "themes": [
+  "Courage",
+  "Home",
+  "Greed",
+  "Adventure",
+  "Growing up"
+ ],
+ "kids": {
+  "ages": "Read aloud from 7, alone from 9",
+  "short": "7 and up",
+  "mode": "A classic family read-aloud; the songs can be skipped or sung.",
+  "notes": [
+   "Battles, a dragon attack and the deaths of some characters near the end.",
+   "The spiders in Mirkwood frighten some younger children."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "Which chapter would make the best film? Which did?",
+    "What would you take on an adventure, if you had to leave as fast as Bilbo did?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "Bilbo has a Baggins side and a Took side. How do they fight it out over the book?",
+    "Thorin is brave and also ruined by gold. What does the book say about greed?",
+    "Bilbo's bravest act is not a fight. Which do you think it is?",
+    "He comes home changed. Is he happier?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "What is your family's version of second breakfast, the comfort you hate to leave?",
+    "When did you last do something you didn't think you were the kind of person to do?",
+    "What do you want your kids to find out about themselves by leaving home?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Is this a children's book, or the first part of The Lord of the Rings?"
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "The Hobbit (editions)",
+   "url": "https://openlibrary.org/works/OL27482W",
+   "by": "Open Library"
+  },
+  {
+   "label": "The Hobbit (facts)",
+   "url": "https://www.wikidata.org/wiki/Q74287",
+   "by": "Wikidata"
+  }
+ ],
+ "sources": [
+  {
+   "label": "The Hobbit, or, There and back again /",
+   "url": "https://babel.hathitrust.org/cgi/pt?id=pst.000029329236",
+   "by": "HathiTrust"
+  }
+ ],
+ "credits": [
+  "Drafted with AI for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-10",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}

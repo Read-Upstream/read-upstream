@@ -1,0 +1,78 @@
+{
+ "slug": "the-diary-of-anne-frank-het-achterhuis",
+ "version": "0.1.0",
+ "updated": "2026-12-10",
+ "summary": "From June 1942 to August 1944, a Jewish girl named Anne Frank kept a diary while hiding with her family and four others in a secret annex above her father's business in Amsterdam. She writes about the war, her mother, her first love and who she wants to become. The diary ends three days before they were betrayed and arrested.",
+ "whyNow": "It is the most read account of the Holocaust and the voice of a real teenager, funny, moody and fiercely honest. Reading it as a family puts a human face on history and on the ordinary courage of the people who hid them.",
+ "setting": {
+  "place": "The secret annex, 263 Prinsengracht, Amsterdam",
+  "time": "June 1942 to August 1944"
+ },
+ "themes": [
+  "The Holocaust",
+  "Adolescence",
+  "Hope",
+  "Family",
+  "Identity",
+  "Writing"
+ ],
+ "kids": {
+  "ages": "Alone from 12",
+  "short": "12 and up",
+  "mode": "Good for a parent and teen to read together.",
+  "notes": [
+   "Anne writes frankly about her body, puberty and sexuality; some schools have challenged these passages.",
+   "Everyone knows how it ends; an afterword tells what happened to the eight people in hiding."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "What surprised you about Anne?",
+    "Which entry would you read aloud to your club?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "Anne rewrote her diary hoping it would be published. How does that change how we read it?",
+    "She writes that people are really good at heart. Can you believe that, knowing what happened?",
+    "How does Anne's relationship with her mother change?",
+    "What did it take for Miep Gies and the other helpers to hide eight people for two years?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "What would your teen write in a diary nobody would read?",
+    "What would your family need to survive two years in two rooms?",
+    "Would you hide someone, knowing the risk?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Why does a teenager's diary still teach the Holocaust better than history books?"
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "The Diary of Anne Frank (Het Achterhuis) (editions)",
+   "url": "https://openlibrary.org/works/OL5259772W",
+   "by": "Open Library"
+  }
+ ],
+ "sources": [],
+ "credits": [
+  "Drafted with AI for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-10",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}

@@ -1,0 +1,88 @@
+{
+ "slug": "catch-22",
+ "version": "0.1.0",
+ "updated": "2026-12-10",
+ "summary": "Captain John Yossarian, a bombardier on a small island off Italy in 1944, wants only to stay alive, but his colonel keeps raising the number of missions the men must fly. He could be grounded for insanity, except that asking to be grounded proves he is sane. That is Catch-22.",
+ "whyNow": "It is one of the funniest books about war and one of the angriest, and its title became a phrase for every trap built out of rules. It rewards a club that is willing to laugh and then notice what it was laughing at.",
+ "setting": {
+  "place": "Pianosa, a small island off the coast of Italy, and Rome",
+  "time": "1944, near the end of the Second World War"
+ },
+ "themes": [
+  "War",
+  "Bureaucracy",
+  "Absurdity",
+  "Survival",
+  "Money and profit"
+ ],
+ "kids": {
+  "ages": "Alone from 16",
+  "short": "16 and up",
+  "mode": "For adults and older teens.",
+  "notes": [
+   "Sexual content, including scenes in brothels and a rape and murder in Rome.",
+   "A gruesome death (Snowden's) is revealed in detail near the end."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "Which character's logic drove you craziest?",
+    "Did the book stop being funny for you? Where?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "Why does Heller tell the story out of order, circling back to Snowden's death again and again?",
+    "Milo Minderbinder bombs his own base for profit and everyone comes out ahead. What is Heller saying about business and war?",
+    "Is Yossarian a coward, a hero, or the only sane man?",
+    "What do you make of the ending and Orr's escape?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "Where have you met a real Catch-22 at work, school or the doctor's office?",
+    "How do you talk with your kids about rules that don't make sense?",
+    "What would you do in Yossarian's place?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Is this a war novel, or a novel about every institution?"
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "Catch-22 (editions)",
+   "url": "https://openlibrary.org/works/OL276798W",
+   "by": "Open Library"
+  },
+  {
+   "label": "Catch-22 (facts)",
+   "url": "https://www.wikidata.org/wiki/Q278208",
+   "by": "Wikidata"
+  }
+ ],
+ "sources": [
+  {
+   "label": "Catch-22.",
+   "url": "https://babel.hathitrust.org/cgi/pt?id=mdp.39015022653680",
+   "by": "HathiTrust"
+  }
+ ],
+ "credits": [
+  "Drafted with AI for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-10",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}

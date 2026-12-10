@@ -1,0 +1,87 @@
+{
+ "slug": "winnie-the-pooh",
+ "version": "0.1.0",
+ "updated": "2026-12-10",
+ "summary": "In the Hundred Acre Wood, a bear of very little brain and his friends Piglet, Eeyore, Owl, Rabbit, Kanga and Roo have small adventures: hunting a Heffalump, getting stuck in Rabbit's door, an expedition to the North Pole. Christopher Robin is always there to help, and the stories are told to him by his father.",
+ "whyNow": "The humor works on two levels at once, and parents often laugh more than children. It is a book about friendship and kindness without a single lecture, and its gentle pace is a rest from almost everything else in a family's week.",
+ "setting": {
+  "place": "The Hundred Acre Wood, modeled on Ashdown Forest, Sussex, England",
+  "time": "A timeless childhood, written in the 1920s"
+ },
+ "themes": [
+  "Friendship",
+  "Kindness",
+  "Imagination",
+  "Childhood",
+  "Humor"
+ ],
+ "kids": {
+  "ages": "Read aloud from 3, alone from 7",
+  "short": "3 and up",
+  "mode": "A bedtime read-aloud; each chapter is its own story.",
+  "notes": [
+   "Nothing to worry about. The jokes about spelling and long words are part of the fun."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "Which character are you, honestly?",
+    "Which story did you like best?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "Pooh has very little brain, yet he is often the one who helps. What kind of wisdom does he have?",
+    "Eeyore is gloomy and his friends keep including him anyway. What does the book say about loving difficult people?",
+    "The stories are told by a father to his son, who is in them. Why does that frame matter?",
+    "Is the Hundred Acre Wood a place you grow out of?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "Which of your kids' stuffed animals have personalities, and who gave them those?",
+    "Who is the Eeyore in your life, and how do you include them?",
+    "What would your family's Hundred Acre Wood be?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Would you read the original before or after your kids see the cartoon?"
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "Winnie-the-Pooh (editions)",
+   "url": "https://openlibrary.org/works/OL476641W",
+   "by": "Open Library"
+  },
+  {
+   "label": "Winnie-the-Pooh (facts)",
+   "url": "https://www.wikidata.org/wiki/Q3766392",
+   "by": "Wikidata"
+  }
+ ],
+ "sources": [
+  {
+   "label": "Winnie-the-Pooh, ebook #67098",
+   "url": "https://www.gutenberg.org/ebooks/67098",
+   "by": "Project Gutenberg"
+  }
+ ],
+ "credits": [
+  "Drafted with AI for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-10",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}

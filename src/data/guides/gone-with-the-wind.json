@@ -1,0 +1,93 @@
+{
+ "slug": "gone-with-the-wind",
+ "version": "0.1.0",
+ "updated": "2026-12-10",
+ "summary": "Scarlett O'Hara, the spoiled daughter of a Georgia plantation owner, loves Ashley Wilkes, who marries his cousin Melanie. Through the Civil War, the burning of Atlanta and Reconstruction, Scarlett survives by any means necessary, marries three times, and meets her match in the blockade-runner Rhett Butler.",
+ "whyNow": "It is one of the best-selling American novels ever and a gripping story of survival, but it is also a romantic defense of the slave-holding South, with Black characters drawn as stereotypes and the Ku Klux Klan as heroes. A club that reads it should read it with both eyes open.",
+ "setting": {
+  "place": "Tara plantation and Atlanta, Georgia",
+  "time": "1861 to 1873"
+ },
+ "themes": [
+  "Survival",
+  "Love",
+  "The Civil War",
+  "Race and myth",
+  "Land",
+  "Women's independence"
+ ],
+ "kids": {
+  "ages": "Alone from 16",
+  "short": "16 and up",
+  "mode": "For adults.",
+  "notes": [
+   "Romanticized slavery, racist stereotypes and a sympathetic portrayal of the Klan.",
+   "A marital rape scene presented romantically.",
+   "War deaths, a child's death and a miscarriage."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "Did you admire Scarlett?",
+    "How did the book's view of slavery strike you?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "What makes Scarlett survive when the Ashleys of the world don't?",
+    "Rhett and Scarlett are alike. Why can't they make it work?",
+    "How does the book build the myth of the 'Lost Cause'?",
+    "What does the land, Tara, mean to Scarlett?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "Who in your family survived by being tough when it wasn't pretty?",
+    "How do you read a book you love that is wrong about something important?",
+    "What place would you fight to keep?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Should this book still be read, and how?"
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "Gone with the Wind (editions)",
+   "url": "https://openlibrary.org/works/OL267933W",
+   "by": "Open Library"
+  },
+  {
+   "label": "Gone with the Wind (facts)",
+   "url": "https://www.wikidata.org/wiki/Q2870",
+   "by": "Wikidata"
+  }
+ ],
+ "sources": [
+  {
+   "label": "Gone with the wind.",
+   "url": "https://babel.hathitrust.org/cgi/pt?id=dul1.ark:/13960/t3fz3mq09",
+   "by": "HathiTrust"
+  }
+ ],
+ "credits": [
+  "Drafted with AI for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-10",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ],
+ "awards": [
+  "Pulitzer Prize for the Novel, 1937"
+ ]
+}

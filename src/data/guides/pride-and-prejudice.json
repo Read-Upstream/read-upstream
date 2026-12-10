@@ -1,0 +1,88 @@
+{
+ "slug": "pride-and-prejudice",
+ "version": "0.1.0",
+ "updated": "2026-12-10",
+ "summary": "Mrs. Bennet has five unmarried daughters and one ambition. When rich young Mr. Bingley rents a nearby estate and brings his proud friend Mr. Darcy, the second daughter, sharp-witted Elizabeth, takes an instant dislike to Darcy, and both have a great deal to learn about first impressions.",
+ "whyNow": "It is the most perfectly made comic novel in English, and it is still the model for every romance where two clever people misjudge each other. Under the wit is a serious book about money, marriage and the dangers of being sure you are right.",
+ "setting": {
+  "place": "Longbourn, Netherfield and Pemberley in the English countryside",
+  "time": "About a year, around 1811 to 1812"
+ },
+ "themes": [
+  "Love and marriage",
+  "Pride",
+  "Prejudice and judgment",
+  "Money and class",
+  "Family",
+  "Women's lives"
+ ],
+ "kids": {
+  "ages": "Alone from 13",
+  "short": "13 and up",
+  "mode": "A good first classic for teens, especially after watching an adaptation together.",
+  "notes": [
+   "Nothing to worry about. A sister's elopement is the scandal of the book."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "When did you first suspect Darcy wasn't who Elizabeth thought?",
+    "Which marriage in the book would you least want?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "Who has more pride, and who has more prejudice, Elizabeth or Darcy?",
+    "Charlotte Lucas marries Mr. Collins for security. Is she wrong?",
+    "What finally changes Elizabeth's mind about Darcy: the letter, Pemberley, or what he does for Lydia?",
+    "Mr. Bennet is the funniest character. Is he also a bad father?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "When have you badly misjudged someone on first impression?",
+    "What do you want your kids to look for in someone they marry?",
+    "Which of Mrs. Bennet's worries were actually reasonable?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Why do we keep retelling this story?"
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "Pride and Prejudice (editions)",
+   "url": "https://openlibrary.org/works/OL66554W",
+   "by": "Open Library"
+  },
+  {
+   "label": "Pride and Prejudice (facts)",
+   "url": "https://www.wikidata.org/wiki/Q170583",
+   "by": "Wikidata"
+  }
+ ],
+ "sources": [
+  {
+   "label": "Pride and Prejudice, ebook #1342",
+   "url": "https://www.gutenberg.org/ebooks/1342",
+   "by": "Project Gutenberg"
+  }
+ ],
+ "credits": [
+  "Drafted with AI for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-10",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}

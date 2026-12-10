@@ -1,0 +1,84 @@
+{
+ "slug": "where-the-wild-things-are",
+ "version": "0.1.0",
+ "updated": "2026-12-10",
+ "summary": "Sent to bed without supper after making mischief in his wolf suit, Max sails away to the land of the wild things, tames them with a magic trick and becomes their king, until he gets lonely and wants to be where someone loves him best of all.",
+ "whyNow": "In fewer than 350 words it tells the whole story of a child's anger and how it passes. It is a picture book for the youngest reader and a perfect short text for adults to talk about how children feel big feelings, and what a hot supper waiting means.",
+ "setting": {
+  "place": "Max's bedroom, which grows into a forest, and an island across the sea",
+  "time": "One night"
+ },
+ "themes": [
+  "Anger",
+  "Imagination",
+  "Home",
+  "Parents and children",
+  "Power"
+ ],
+ "kids": {
+  "ages": "Read aloud from 2",
+  "short": "2 and up",
+  "mode": "A read-aloud to look at together; the wordless pages in the middle are meant for the rumpus.",
+  "notes": [
+   "Some very young children find the wild things scary at first; most come to love them."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "Which picture would you hang on your wall?",
+    "Did you read this as a child, and what do you remember of it?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "Why does Max leave the land of the wild things when he is king and can do anything?",
+    "The wild things are frightening and they want to eat Max up because they love him. What is Sendak saying about love?",
+    "The supper is still hot when Max gets home. Why is that the perfect ending?",
+    "The pictures grow bigger as Max gets angrier and wilder. How do the pictures tell the story the words don't?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "What do your kids do with their anger, and what do you do with yours?",
+    "What is the hot supper in your house, the sign that someone still loves them best of all?",
+    "When did you last let your kids have a wild rumpus?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Why has this little book lasted sixty years?"
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "Where the Wild Things Are (editions)",
+   "url": "https://openlibrary.org/works/OL15638539W",
+   "by": "Open Library"
+  },
+  {
+   "label": "Where the Wild Things Are (facts)",
+   "url": "https://www.wikidata.org/wiki/Q13912",
+   "by": "Wikidata"
+  }
+ ],
+ "sources": [],
+ "credits": [
+  "Drafted with AI for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-10",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ],
+ "awards": [
+  "Caldecott Medal, 1964"
+ ]
+}

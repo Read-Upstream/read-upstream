@@ -1,0 +1,88 @@
+{
+ "slug": "anna-karenina",
+ "version": "0.1.0",
+ "updated": "2026-12-10",
+ "summary": "Anna, the beautiful wife of a cold St. Petersburg official, falls in love with the dashing officer Vronsky and leaves her husband and son for him, while in the countryside the awkward landowner Levin courts Kitty and searches for the meaning of life. The two stories mirror each other to the end.",
+ "whyNow": "It opens with one of the most famous sentences in literature, about happy and unhappy families, and many readers think it is the greatest novel ever written. It is about marriage, faith, society and what makes a life worth living, and it gives a club endless material.",
+ "setting": {
+  "place": "St. Petersburg, Moscow and Levin's country estate",
+  "time": "1870s"
+ },
+ "themes": [
+  "Love and marriage",
+  "Family",
+  "Society and judgment",
+  "Faith",
+  "Meaning of life"
+ ],
+ "kids": {
+  "ages": "Alone from 16",
+  "short": "16 and up",
+  "mode": "For adults.",
+  "notes": [
+   "Adultery is central, though not described explicitly.",
+   "Anna's suicide under a train is one of the most famous deaths in fiction."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "Did you care more about Anna's story or Levin's?",
+    "Who did you judge most harshly?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "Is Anna destroyed by her own choices or by a society that punishes women and forgives men?",
+    "Why does Tolstoy pair Anna's story with Levin's?",
+    "Is Karenin a villain?",
+    "Levin finds meaning at the end without a dramatic change. What does he find?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "Happy families are all alike? Is that true of yours?",
+    "What does your marriage, or the marriages you know, owe to Levin and Kitty's honesty?",
+    "Where do you find meaning when life feels flat?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Is the first sentence true?"
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "Anna Karenina (editions)",
+   "url": "https://openlibrary.org/works/OL267096W",
+   "by": "Open Library"
+  },
+  {
+   "label": "Anna Karenina (facts)",
+   "url": "https://www.wikidata.org/wiki/Q147787",
+   "by": "Wikidata"
+  }
+ ],
+ "sources": [
+  {
+   "label": "Anna Karenina, ebook #1399",
+   "url": "https://www.gutenberg.org/ebooks/1399",
+   "by": "Project Gutenberg"
+  }
+ ],
+ "credits": [
+  "Drafted with AI for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-10",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}

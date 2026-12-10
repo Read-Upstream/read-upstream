@@ -1,0 +1,82 @@
+{
+ "slug": "the-hunger-games",
+ "version": "0.1.0",
+ "updated": "2026-12-10",
+ "summary": "In Panem, the nation that replaced North America, the Capitol forces each of twelve districts to send two teenagers every year to fight to the death on live television. When her little sister is chosen, sixteen-year-old Katniss Everdeen volunteers to take her place.",
+ "whyNow": "It is a page-turner that teenagers devour, and it is also a sharp book about spectacle, inequality and what violence does to people. Reading it with a teen is a way to talk about media, power and how far you would go for family.",
+ "setting": {
+  "place": "District 12 and the Capitol of Panem, in a future North America",
+  "time": "About a month, sometime in the future"
+ },
+ "themes": [
+  "Survival",
+  "Power and oppression",
+  "Media and spectacle",
+  "Family",
+  "Violence"
+ ],
+ "kids": {
+  "ages": "Alone from 12",
+  "short": "12 and up",
+  "mode": "Great for a parent and teen to read separately and discuss.",
+  "notes": [
+   "Children kill other children, including the death of eleven-year-old Rue.",
+   "Starvation and poverty are described plainly."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "Would you have volunteered?",
+    "Which tribute's death hit you hardest?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "Why do the Games need an audience? What does the Capitol get from them?",
+    "Katniss performs a romance to survive. How much of it is real?",
+    "How does Katniss defy the Capitol without a speech?",
+    "Is there anything of the Capitol in us, as viewers?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "What reality shows does your family watch, and why?",
+    "Who would you volunteer for?",
+    "How do you talk with kids about violence in entertainment?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Is this book about the future or about now?"
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "The Hunger Games (editions)",
+   "url": "https://openlibrary.org/works/OL5735363W",
+   "by": "Open Library"
+  },
+  {
+   "label": "The Hunger Games (facts)",
+   "url": "https://www.wikidata.org/wiki/Q11678",
+   "by": "Wikidata"
+  }
+ ],
+ "sources": [],
+ "credits": [
+  "Drafted with AI for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-10",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}

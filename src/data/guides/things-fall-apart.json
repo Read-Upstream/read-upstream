@@ -1,0 +1,90 @@
+{
+ "slug": "things-fall-apart",
+ "version": "0.1.0",
+ "updated": "2026-12-10",
+ "summary": "Okonkwo is a respected wrestler, farmer and warrior in the Igbo village of Umuofia, driven by fear of being weak like his father. A tragedy sends him into exile for seven years, and when he returns, Christian missionaries and British colonial government have arrived, and his world is coming apart.",
+ "whyNow": "It is the most widely read African novel and a direct answer to the way Europeans had written Africa: a full, complex society with its own laws, stories and arguments, seen from inside. It is short and powerful, and it gives clubs a tragic hero worth arguing about.",
+ "setting": {
+  "place": "Umuofia and Mbanta, Igbo villages in what is now southeastern Nigeria",
+  "time": "The 1890s, as British colonization arrives"
+ },
+ "themes": [
+  "Masculinity",
+  "Tradition and change",
+  "Colonialism",
+  "Fathers and sons",
+  "Fate",
+  "Religion"
+ ],
+ "kids": {
+  "ages": "Alone from 15",
+  "short": "15 and up",
+  "mode": "For adults and older teens.",
+  "notes": [
+   "A boy Okonkwo has raised is killed, and Okonkwo strikes the blow.",
+   "Domestic violence: Okonkwo beats his wives.",
+   "The ending includes a suicide."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "What surprised you most about life in Umuofia?",
+    "Did you sympathize with Okonkwo?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "Okonkwo's fear of weakness drives everything he does. Where does it lead him?",
+    "Why are some villagers, like Nwoye, drawn to the missionaries?",
+    "Is Okonkwo destroyed by colonialism, by his own character, or both?",
+    "The final paragraph is told from the District Commissioner's point of view. Why end there?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "What did your father fear, and how did it shape you?",
+    "Which traditions in your family are worth keeping when everything else changes?",
+    "How do you raise a son to be strong without being Okonkwo?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Who gets to tell a people's story?"
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "Things Fall Apart (editions)",
+   "url": "https://openlibrary.org/works/OL891786W",
+   "by": "Open Library"
+  },
+  {
+   "label": "Things Fall Apart (facts)",
+   "url": "https://www.wikidata.org/wiki/Q622400",
+   "by": "Wikidata"
+  }
+ ],
+ "sources": [
+  {
+   "label": "Things fall apart.",
+   "url": "https://babel.hathitrust.org/cgi/pt?id=mdp.39015049725784",
+   "by": "HathiTrust"
+  }
+ ],
+ "credits": [
+  "Drafted with AI for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-10",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}

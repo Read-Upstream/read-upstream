@@ -1,0 +1,92 @@
+{
+ "slug": "invisible-man",
+ "version": "0.1.0",
+ "updated": "2026-12-10",
+ "summary": "The nameless narrator, a young Black man, tells his story from a hidden basement room lit by stolen electricity: expelled from a Southern Black college, hired and hurt in a New York paint factory, recruited as a speaker by a political organization called the Brotherhood in Harlem, and used by everyone, until he decides he is invisible because nobody sees him.",
+ "whyNow": "It is a great American novel about identity: being seen as a type instead of a person, and having to invent yourself anyway. It is funny, surreal and dazzling, and it gives clubs an enormous amount to talk about, including about themselves.",
+ "setting": {
+  "place": "The American South, a Black college modeled on Tuskegee, and Harlem, New York",
+  "time": "The 1930s, told from just after"
+ },
+ "themes": [
+  "Identity",
+  "Race",
+  "Visibility",
+  "Politics and ideology",
+  "Self-invention"
+ ],
+ "kids": {
+  "ages": "Alone from 16",
+  "short": "16 and up",
+  "mode": "For adults and older teens.",
+  "notes": [
+   "The opening 'battle royal' is a brutal, humiliating scene of racist violence.",
+   "An early chapter involves incest, told by the man who committed it.",
+   "A riot near the end is violent."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "Which scene stayed with you longest?",
+    "When did you start to see what the narrator meant by invisible?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "Every group the narrator joins has a role ready for him. What does each one want him to be?",
+    "His grandfather's dying advice is to overcome them with yeses. What does it mean, and does the narrator follow it?",
+    "Is the Brotherhood better or worse than the people who came before it?",
+    "The prologue and epilogue say he will come out of hiding. What has he learned?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "When have you been seen as a type instead of as yourself?",
+    "Who in your town is invisible to most people?",
+    "How do you help your kids invent themselves instead of accepting a role?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Ellison wrote that the end is in the beginning. Is the book hopeful?"
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "Invisible Man (editions)",
+   "url": "https://openlibrary.org/works/OL495477W",
+   "by": "Open Library"
+  },
+  {
+   "label": "Invisible Man (facts)",
+   "url": "https://www.wikidata.org/wiki/Q1784288",
+   "by": "Wikidata"
+  }
+ ],
+ "sources": [
+  {
+   "label": "Invisible man.",
+   "url": "https://babel.hathitrust.org/cgi/pt?id=uc1.32106002103940",
+   "by": "HathiTrust"
+  }
+ ],
+ "credits": [
+  "Drafted with AI for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-10",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ],
+ "awards": [
+  "National Book Award for Fiction, 1953"
+ ]
+}

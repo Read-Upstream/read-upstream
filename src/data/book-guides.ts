@@ -27,6 +27,8 @@ export type BookGuide = {
   changelog: { version: string; date: string; note: string }[];
 };
 
+import { JSON_GUIDES } from "@/data/guides";
+
 const DRAFT_CREDIT = "Drafted with AI for Read Upstream and checked against the sources listed.";
 
 export const GUIDES: BookGuide[] = [
@@ -224,6 +226,13 @@ export const GUIDES: BookGuide[] = [
   },
 ];
 
+/** Guides written in batches for the rest of the catalog live in src/data/guides/<slug>.json (scripts/build_guides.py). */
+const ALL: Map<string, BookGuide> = new Map([...Object.entries(JSON_GUIDES), ...GUIDES.map((g) => [g.slug, g] as const)]);
+
 export function guideFor(slug: string) {
-  return GUIDES.find((g) => g.slug === slug) ?? null;
+  return ALL.get(slug) ?? null;
+}
+
+export function allGuides() {
+  return [...ALL.values()];
 }

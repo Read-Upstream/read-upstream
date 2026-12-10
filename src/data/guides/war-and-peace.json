@@ -1,0 +1,89 @@
+{
+ "slug": "war-and-peace",
+ "version": "0.1.0",
+ "updated": "2026-12-10",
+ "summary": "Tolstoy follows five aristocratic Russian families from 1805 to 1820 through Napoleon's wars, his invasion of Russia and the burning of Moscow. At the center are Pierre, a clumsy rich searcher; Prince Andrei, a proud officer; and Natasha Rostova, who grows from an exuberant girl into a woman.",
+ "whyNow": "It is very long and much easier to read than its reputation. The people are completely alive, the battles are unforgettable, and the questions it asks (how to live, whether history is made by great men, what makes a happy family) are the questions a club exists to talk about.",
+ "setting": {
+  "place": "St. Petersburg, Moscow, country estates and the battlefields of Austerlitz and Borodino",
+  "time": "1805 to 1820"
+ },
+ "themes": [
+  "War",
+  "Love and marriage",
+  "Meaning of life",
+  "History",
+  "Family",
+  "Faith"
+ ],
+ "kids": {
+  "ages": "Alone from 16",
+  "short": "16 and up",
+  "mode": "For adults and keen older teens; a club might read it over a season.",
+  "notes": [
+   "Battlefield death and wounds, described in detail.",
+   "An attempted elopement and an unhappy marriage, handled without explicit scenes."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "Which character would you most like to have dinner with?",
+    "Did you read the essays on history, or skip them? Be honest."
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "Tolstoy argues that Napoleon and Kutuzov control history less than they think. Do you buy it?",
+    "Pierre spends the book searching for what to live for. Where does he find it?",
+    "Prince Andrei finds meaning lying wounded at Austerlitz, looking at the sky. What does he see?",
+    "Is Natasha's ending a happy one, or has she lost something?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "Which of these families is most like yours?",
+    "What did you think you would live for at twenty, and what do you live for now?",
+    "What do you want your kids to understand about war?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Was it worth the time? What would you tell a friend thinking of starting it?"
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "War and Peace (editions)",
+   "url": "https://openlibrary.org/works/OL267171W",
+   "by": "Open Library"
+  },
+  {
+   "label": "War and Peace (facts)",
+   "url": "https://www.wikidata.org/wiki/Q161531",
+   "by": "Wikidata"
+  }
+ ],
+ "sources": [
+  {
+   "label": "War and Peace, ebook #2600",
+   "url": "https://www.gutenberg.org/ebooks/2600",
+   "by": "Project Gutenberg"
+  }
+ ],
+ "credits": [
+  "Drafted with AI for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-10",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}

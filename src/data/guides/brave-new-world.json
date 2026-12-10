@@ -1,0 +1,88 @@
+{
+ "slug": "brave-new-world",
+ "version": "0.1.0",
+ "updated": "2026-12-10",
+ "summary": "In the World State, six hundred years after Henry Ford, babies are grown in bottles and conditioned into castes, everyone is happy, sex is casual, and unhappiness is cured with a drug called soma. Bernard Marx, an unhappy misfit, brings back a young man raised on a reservation who has read only Shakespeare.",
+ "whyNow": "It is the other great dystopia, the one where people are controlled by pleasure rather than fear, and many readers think it predicted our world better than 1984. It sets up a great argument about whether a comfortable, shallow happiness is worth the price.",
+ "setting": {
+  "place": "London in the World State, and a 'savage reservation' in New Mexico",
+  "time": "AF 632 (about 2540)"
+ },
+ "themes": [
+  "Happiness and freedom",
+  "Technology",
+  "Pleasure",
+  "Conformity",
+  "Individuality"
+ ],
+ "kids": {
+  "ages": "Alone from 15",
+  "short": "15 and up",
+  "mode": "For older teens and adults.",
+  "notes": [
+   "Frequent sexual content, including children's sexual play presented as normal in the State.",
+   "Drug use is central; the ending includes a suicide."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "Would you live in the World State?",
+    "What modern invention would Huxley find most familiar?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "Mustapha Mond argues that stability requires giving up art, science and religion. Is he right?",
+    "John claims the right to be unhappy. Why would anyone want that?",
+    "Who is controlled more: the people of 1984 or of Brave New World?",
+    "Is Bernard a rebel, or does he just want to be popular?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "What is your family's soma: the screen, the snack, the scroll?",
+    "Would you choose happiness for your kids over truth?",
+    "What hard experiences have made you who you are?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Is this book more relevant now than when it was written?"
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "Brave New World (editions)",
+   "url": "https://openlibrary.org/works/OL64365W",
+   "by": "Open Library"
+  },
+  {
+   "label": "Brave New World (facts)",
+   "url": "https://www.wikidata.org/wiki/Q191949",
+   "by": "Wikidata"
+  }
+ ],
+ "sources": [
+  {
+   "label": "Brave new world : a novel by Aldous Huxley.",
+   "url": "https://babel.hathitrust.org/cgi/pt?id=pst.000027847633",
+   "by": "HathiTrust"
+  }
+ ],
+ "credits": [
+  "Drafted with AI for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-10",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}

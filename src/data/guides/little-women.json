@@ -1,0 +1,89 @@
+{
+ "slug": "little-women",
+ "version": "0.1.0",
+ "updated": "2026-12-10",
+ "summary": "The four March sisters, Meg, Jo, Beth and Amy, grow up in Concord, Massachusetts, while their father serves as a chaplain in the Civil War. With their mother Marmee and the boy next door, Laurie, they put on plays, quarrel, make mistakes and grow into women with very different ideas of a good life.",
+ "whyNow": "Every generation finds a different sister to identify with, which is exactly why it is good for a club: you will argue about Jo and Laurie, about Amy, about whether Beth's life is a sacrifice, and about what the book thinks women should want.",
+ "setting": {
+  "place": "Concord, Massachusetts, and later New York and Europe",
+  "time": "About ten years, starting in the Civil War"
+ },
+ "themes": [
+  "Sisters",
+  "Family",
+  "Ambition",
+  "Women's lives",
+  "Poverty and character",
+  "Grief"
+ ],
+ "kids": {
+  "ages": "Read aloud from 9, alone from 11",
+  "short": "9 and up",
+  "mode": "A family read; the first half moves faster than the second.",
+  "notes": [
+   "Beth dies of an illness in the second half. It is one of the most famous deaths in children's books.",
+   "Some chapters are explicitly moral lessons, which modern kids may find preachy."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "Which March sister are you?",
+    "Were you happy with who Jo marries?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "Jo wants to write and be independent. Does the book let her?",
+    "Meg chooses love and a small house. Is the book on her side?",
+    "Amy is often the least liked sister. Is that fair?",
+    "Marmee says she is angry nearly every day of her life. What does that tell you about her goodness?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "Which sister were you at twelve, and which are you now?",
+    "What does 'a good life' mean for your daughters? For your sons?",
+    "What does your family do on Christmas when money is short?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Has this book aged well?"
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "Little Women (editions)",
+   "url": "https://openlibrary.org/works/OL29983W",
+   "by": "Open Library"
+  },
+  {
+   "label": "Little Women (facts)",
+   "url": "https://www.wikidata.org/wiki/Q523076",
+   "by": "Wikidata"
+  }
+ ],
+ "sources": [
+  {
+   "label": "Little Women, ebook #514",
+   "url": "https://www.gutenberg.org/ebooks/514",
+   "by": "Project Gutenberg"
+  }
+ ],
+ "credits": [
+  "Drafted with AI for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-10",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}

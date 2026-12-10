@@ -1,0 +1,83 @@
+{
+ "slug": "crime-and-punishment",
+ "version": "0.1.0",
+ "updated": "2026-12-10",
+ "summary": "Raskolnikov, a poor former student in St. Petersburg, convinces himself that an extraordinary man may step over moral law for a greater good, and murders an old pawnbroker with an axe. The rest of the novel is his punishment: fever, guilt, a cat-and-mouse game with a clever detective, and the love of Sonya.",
+ "whyNow": "It is a psychological thriller and a philosophical argument about whether anything can justify murder. Long, feverish and gripping, it is one of the best books for a club that wants to talk about conscience, redemption and the seduction of clever ideas.",
+ "setting": {
+  "place": "St. Petersburg, Russia, then Siberia",
+  "time": "Summer 1865, with an epilogue in Siberia"
+ },
+ "themes": [
+  "Guilt and conscience",
+  "Redemption",
+  "Poverty",
+  "Ideas and their consequences",
+  "Faith"
+ ],
+ "kids": {
+  "ages": "Alone from 16",
+  "short": "16 and up",
+  "mode": "For adults and older teens.",
+  "notes": [
+   "The murders are described in detail.",
+   "Sonya is forced into prostitution to feed her family; a predatory older man pursues Raskolnikov's sister; there is a suicide."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "Did you want Raskolnikov to get caught?",
+    "Which character was most alive for you?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "Raskolnikov's theory says some people may break moral law for humanity. Where else have we heard this?",
+    "Why does Porfiry let him stay free so long?",
+    "What does Sonya give Raskolnikov that no one else can?",
+    "Is the epilogue convincing, or tacked on?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "When have you talked yourself into something wrong with a clever argument?",
+    "How does guilt show itself in your kids? In you?",
+    "Who has been a Sonya for someone in your family?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Is this book about crime at all?"
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "Crime and Punishment (editions)",
+   "url": "https://openlibrary.org/works/OL45018229W",
+   "by": "Open Library"
+  }
+ ],
+ "sources": [
+  {
+   "label": "Crime and Punishment, ebook #2554",
+   "url": "https://www.gutenberg.org/ebooks/2554",
+   "by": "Project Gutenberg"
+  }
+ ],
+ "credits": [
+  "Drafted with AI for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-10",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}

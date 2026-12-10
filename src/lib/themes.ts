@@ -3,7 +3,7 @@
  * once three or more books share it. Too-broad labels ("novel", "fiction") are skipped.
  */
 import { BOOKS, type Book, slugify } from "@/lib/books";
-import { GUIDES } from "@/data/book-guides";
+import { allGuides } from "@/data/book-guides";
 import { enrichmentFor } from "@/lib/book-enrichment";
 
 const SKIP = new Set([
@@ -29,7 +29,7 @@ function shelves() {
     if (!s.books.some((x) => x.id === b.id)) s.books.push(b);
     m.set(slug, s);
   };
-  for (const g of GUIDES) {
+  for (const g of allGuides()) {
     const b = BOOKS.find((x) => x.slug === g.slug);
     if (b) for (const t of g.themes) add(t, "theme", b);
   }
