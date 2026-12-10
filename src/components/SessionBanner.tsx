@@ -7,7 +7,7 @@ import { YourTime } from "./YourTime";
 
 /**
  * A banner under the header for the days before a featured club's session
- * (the Read Upstream Parents' Social Science Book Club), linking to that session's page.
+ * (21st Century Parenting Book Club), linking to that session's page.
  */
 export function SessionBanner() {
   const [b, setB] = useState<Banner | null>(null);
