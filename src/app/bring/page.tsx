@@ -62,7 +62,7 @@ export default function BringPage() {
   return (
     <div className="page py-10 sm:py-14">
       <p className="eyebrow">For book clubs that already meet</p>
-      <h1 className="mt-2 max-w-3xl text-title leading-tight sm:text-display">Your club isn&rsquo;t the only one reading upstream.</h1>
+      <h1 className="mt-2 max-w-reading text-title leading-tight sm:text-display">Your club isn&rsquo;t the only one reading upstream.</h1>
       <p className="serif mt-4 max-w-2xl text-subheading leading-snug sm:text-heading">
         Join a network of book clubs, led by parents, keeping their families reading in a post-literate age. See what other clubs
         read, how they rated it, and the questions it raised. Bring your club&rsquo;s history with you. Free forever, no ads.
@@ -101,7 +101,7 @@ export default function BringPage() {
         </ul>
       </section>
 
-      <section className="mt-16 rounded-lg bg-band p-6 text-on-band sm:p-10" aria-labelledby="marathons">
+      <section className="mt-16 band rounded-lg p-6 sm:p-10" aria-labelledby="marathons">
         <p className="eyebrow text-on-band/80">Read-a-thons</p>
         <h2 id="marathons" className="mt-1 max-w-2xl text-headline text-on-band sm:text-headline">Read a whole book aloud, together, in one go</h2>
         <p className="mt-3 max-w-2xl">
@@ -133,7 +133,7 @@ export default function BringPage() {
         <Link href="/start?existing=1" className="btn-primary mt-8">Bring your club</Link>
       </section>
 
-      <section className="mt-16 max-w-3xl" aria-labelledby="faq">
+      <section className="mt-16 max-w-reading" aria-labelledby="faq">
         <h2 id="faq" className="text-headline">Questions organizers ask</h2>
         <dl className="mt-4 divide-y divide-line border-y border-line">
           {FAQ.map(([q, a]) => (

@@ -14,8 +14,9 @@ import {
   type OrganizerEvent,
 } from "@/lib/marathon-events";
 import { trackMarathonReply } from "@/lib/connections";
-import { HELPS, type Answer, type EventDetails, type EventPrivate, type Help, type Where } from "@/lib/marathon-event-types";
+import { audienceText, HELPS, type Answer, type EventDetails, type EventPrivate, type Help, type Where } from "@/lib/marathon-event-types";
 import { townPoint } from "@/lib/address";
+import { AUDIENCE_LABEL, isAudience } from "@/lib/clubs";
 
 const clean = (v: unknown, len: number) => String(v ?? "").trim().replace(/\s+/g, " ").slice(0, len);
 const cleanBlock = (v: unknown, len: number) => String(v ?? "").replace(/\r/g, "").trim().slice(0, len);
@@ -51,13 +52,21 @@ function parseEvent(form: FormData): { details: EventDetails; priv: EventPrivate
   const formsUrl = clean(form.get("formsUrl"), 300);
   const email = clean(form.get("email"), 254).toLowerCase();
   const replyBy = String(form.get("replyBy") ?? "");
+  const audienceKind = form.get("audience");
+  const audienceNote = clean(form.get("audienceNote"), 120);
+  const overnight = form.get("overnight") === "yes";
+  const chaperones = lines(form.get("chaperones"), 12, 60);
 
   if (group.length < 2) return { field: "group", message: "Add your group's name, like “Maple Grove Youth Group”." };
   if (host.length < 1) return { field: "host", message: "Add your first name so families know who's organizing." };
+  if (!isAudience(audienceKind)) return { field: "audience", message: "Choose who it's for." };
   if (dates.length === 0) return { field: "dates", message: "Add at least one date option." };
-  if (clean(form.get("town"), 80).length < 2) return { field: "town", message: "Add the town, like “Provo, Utah”." };
+  if (clean(form.get("town"), 80).length < 2) return { field: "town", message: "Add the city and state." };
   if (formsUrl && !/^https:\/\/\S+$/.test(formsUrl)) return { field: "formsUrl", message: "The forms link should start with https://" };
-  if (email && !EMAIL.test(email)) return { field: "email", message: "Please check your email address." };
+  if (overnight && chaperones.length === 0)
+    return { field: "chaperones", message: "Kids are sleeping over, so add the adults who'll be there, one per line." };
+  if (!email) return { field: "email", message: "Add your email so you can get your organizer link back." };
+  if (!EMAIL.test(email)) return { field: "email", message: "Please check your email address." };
 
   return {
     details: {
@@ -65,14 +74,16 @@ function parseEvent(form: FormData): { details: EventDetails; priv: EventPrivate
       presetId: preset.id,
       group,
       host,
-      audience: clean(form.get("audience"), 120),
+      audience: audienceText(AUDIENCE_LABEL[audienceKind], audienceNote),
+      audienceKind,
+      audienceNote,
       dates,
       days,
       placeName: clean(form.get("placeName"), 100),
       town: clean(form.get("town"), 80),
-      overnight: form.get("overnight") === "yes",
-      sleeping: cleanBlock(form.get("sleeping"), 500),
-      chaperones: lines(form.get("chaperones"), 12, 60),
+      overnight,
+      sleeping: overnight ? cleanBlock(form.get("sleeping"), 500) : "",
+      chaperones,
       food: cleanBlock(form.get("food"), 400),
       cost: clean(form.get("cost"), 120),
       bring: cleanBlock(form.get("bring"), 400),
@@ -89,8 +100,8 @@ function parseEvent(form: FormData): { details: EventDetails; priv: EventPrivate
 
 /** Who can find it, plus a map point for the town (best effort). */
 async function whereOf(form: FormData, town: string): Promise<Where> {
-  const v = String(form.get("visibility") ?? "listed");
-  const visibility = v === "private" || v === "hidden" ? v : "listed";
+  const v = String(form.get("visibility") ?? "private");
+  const visibility = v === "listed" || v === "hidden" ? v : "private";
   const pt = visibility === "hidden" ? null : await townPoint(town);
   return { visibility, lat: pt?.lat ?? null, lng: pt?.lng ?? null };
 }

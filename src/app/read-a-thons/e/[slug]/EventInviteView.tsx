@@ -36,8 +36,8 @@ export function EventInviteView({ ev, m, cover, top }: { ev: PublicEvent; m: Mar
     <div className="@container page py-10">
       {top}
       <div className="card overflow-hidden">
-        <div className="flex items-start gap-5 bg-band px-6 py-8 text-on-band">
-          <Cover src={cover} title={m.title} author={m.shelf === "Scripture" ? null : m.tradition} className="w-20 shrink-0 text-[8px] shadow-md ring-1 ring-on-band/30 @xl:w-28 @xl:text-[10px]" />
+        <div className="flex items-start gap-5 band px-6 py-8">
+          <Cover src={cover} title={m.title} author={m.shelf === "Scripture" ? null : m.tradition} className="w-20 shrink-0 shadow-md ring-1 ring-on-band/30 @xl:w-28" />
           <div className="min-w-0">
             <p className="eyebrow text-on-band/80!">You&rsquo;re invited · {d.group}</p>
             <h1 className="mt-2 text-heading text-on-band @xl:text-headline">{m.title}, read aloud, cover to cover</h1>

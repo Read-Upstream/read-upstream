@@ -17,8 +17,8 @@ export function SuggestForm({ slug, title }: { slug: string; title: string }) {
     );
 
   return (
-    <details className="card p-5" open={state.status === "error"}>
-      <summary className="cursor-pointer font-semibold">Suggest a change</summary>
+    <details className="disclosure" open={state.status === "error"}>
+      <summary>Suggest a change</summary>
       <p className="mt-2 text-sm text-fg-muted">Spot a mistake, or have a better question for clubs? Tell us. No account needed.</p>
       <form action={action} className="mt-4 space-y-4" noValidate>
         <input type="hidden" name="slug" value={slug} />

@@ -1,11 +1,18 @@
 // Shared (server and browser) types and helpers for marathon invites.
 
+import type { Audience } from "./types";
+
 export type EventDetails = {
   marathonId: string;
   presetId: string;
   group: string; // "Provo 3rd Ward Young Men"
   host: string; // organizer's first name
-  audience: string; // "Young men ages 12–17 and their parents"
+  /** Who it's for, as shown on the invite: "Kids & family · Ages 10 to 15". Built from the two fields below. */
+  audience: string;
+  /** The same six audiences a book club picks from (/start). Missing on invites made before 10 Dec 2026. */
+  audienceKind?: Audience;
+  /** Ages or more detail, in the organizer's words: "Ages 12 to 17, with their dads". */
+  audienceNote?: string;
   /** Candidate start dates (ISO). A two-day format runs the start date and the next day. */
   dates: string[];
   days: { label: string; start: string; end: string }[];
@@ -67,7 +74,13 @@ export type Response = {
   createdAt: string;
 };
 
-export const DEFAULT_RULES = "Phones go in a bin at the door. One voice at a time. Snacks and water out the whole time.";
+/** House rules for the demo invite on /read-a-thons, and the example under the empty field. Never prefilled. */
+export const SAMPLE_RULES = "Phones go in a bin at the door. One voice at a time. Snacks and water out the whole time.";
+
+/** "Kids & family · Ages 10 to 15": what the invite shows for who it's for. */
+export function audienceText(label: string | undefined, note: string) {
+  return [label, note].filter(Boolean).join(" · ");
+}
 
 export function fmtDate(iso: string, opts: Intl.DateTimeFormatOptions = { weekday: "long", month: "long", day: "numeric" }) {
   const [y, m, d] = iso.split("-").map(Number);

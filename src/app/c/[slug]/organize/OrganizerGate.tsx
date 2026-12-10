@@ -49,7 +49,7 @@ export function OrganizerGate({ slug, tried, signedIn }: { slug: string; tried: 
           id="org-link"
           value={link}
           onChange={(e) => setLink(e.target.value)}
-          placeholder="https://readupstream.org/c/…/organize?k=…"
+          placeholder="e.g. https://readupstream.org/c/…/organize?k=…"
           autoCapitalize="none"
           autoCorrect="off"
           className="field"

@@ -1,0 +1,133 @@
+"use client";
+
+import { useActionState, useEffect, useState } from "react";
+import { useRouter } from "next/navigation";
+import Link from "next/link";
+import { deleteMyAccount, saveAccount, type AccountState } from "@/app/member-actions";
+import { Fact, SavedFacts } from "@/components/Saved";
+
+const IDLE: AccountState = { status: "idle", message: "" };
+
+/** Your account on /me: name, email and password (Saved, then edit), and deleting the account. */
+export function AccountSettings({ name, email }: { name: string; email: string }) {
+  const [editing, setEditing] = useState(false);
+  const router = useRouter();
+  return (
+    <section className="mt-10" aria-labelledby="your-account">
+      <h2 id="your-account" className="text-heading">Your account</h2>
+      {editing ? (
+        <EditAccount
+          name={name}
+          email={email}
+          onDone={() => {
+            setEditing(false);
+            router.refresh();
+          }}
+        />
+      ) : (
+        <SavedFacts className="card mt-3 p-5" onEdit={() => setEditing(true)}>
+          <Fact label="Name">{name}</Fact>
+          <Fact label="Email">{email}</Fact>
+          <Fact label="Password">Set. Change it with Edit, or <Link href="/forgot" className="link">reset it by email</Link>.</Fact>
+        </SavedFacts>
+      )}
+      <DeleteAccount />
+    </section>
+  );
+}
+
+function EditAccount({ name, email, onDone }: { name: string; email: string; onDone: () => void }) {
+  const [state, action, pending] = useActionState(saveAccount, IDLE);
+  const [newEmail, setNewEmail] = useState(email);
+  const [password, setPassword] = useState("");
+  useEffect(() => {
+    if (state.status === "ok") onDone();
+  }, [state, onDone]);
+  const err = (f: string) => (state.status === "error" && state.field === f ? state.message : null);
+  const needsCurrent = newEmail.trim().toLowerCase() !== email || password.length > 0;
+  return (
+    <form action={action} className="card mt-3 space-y-4 p-5">
+      <div>
+        <label htmlFor="acct-name" className="label">Name</label>
+        <input id="acct-name" name="name" defaultValue={name} maxLength={80} autoComplete="name" required className="field sm:max-w-md" />
+        <p className="help">Members of your clubs see it.</p>
+        {err("name") && <p role="alert" className="mt-1 font-semibold">{err("name")}</p>}
+      </div>
+      <div>
+        <label htmlFor="acct-email" className="label">Email</label>
+        <input
+          id="acct-email"
+          name="email"
+          type="email"
+          value={newEmail}
+          onChange={(e) => setNewEmail(e.target.value)}
+          maxLength={254}
+          autoComplete="email"
+          required
+          className="field sm:max-w-md"
+        />
+        <p className="help">You sign in with it, and reminders and club emails go to it.</p>
+        {err("email") && <p role="alert" className="mt-1 font-semibold">{err("email")}</p>}
+      </div>
+      <div>
+        <label htmlFor="acct-password" className="label">New password <span className="font-normal text-fg-muted">(optional)</span></label>
+        <input
+          id="acct-password"
+          name="password"
+          type="password"
+          value={password}
+          onChange={(e) => setPassword(e.target.value)}
+          minLength={8}
+          maxLength={200}
+          autoComplete="new-password"
+          className="field sm:max-w-md"
+        />
+        <p className="help">Leave blank to keep your password. At least 8 characters. Changing it signs you out on other devices.</p>
+        {err("password") && <p role="alert" className="mt-1 font-semibold">{err("password")}</p>}
+      </div>
+      {needsCurrent && (
+        <div>
+          <label htmlFor="acct-current" className="label">Current password</label>
+          <input id="acct-current" name="current" type="password" autoComplete="current-password" required className="field sm:max-w-md" />
+          <p className="help">To change your email or password, confirm it&rsquo;s you.</p>
+          {err("current") && <p role="alert" className="mt-1 font-semibold">{err("current")}</p>}
+        </div>
+      )}
+      {state.status === "error" && !state.field && <p role="alert" className="font-semibold">{state.message}</p>}
+      <div className="flex flex-wrap gap-3">
+        <button type="submit" disabled={pending} className="btn-primary">{pending ? "Saving…" : "Save"}</button>
+        <button type="button" onClick={onDone} className="btn-quiet">Cancel</button>
+      </div>
+    </form>
+  );
+}
+
+function DeleteAccount() {
+  const [state, action, pending] = useActionState(deleteMyAccount, IDLE);
+
+  const err = (f: string) => (state.status === "error" && state.field === f ? state.message : null);
+  return (
+    <details className="disclosure mt-4">
+      <summary>Delete my account</summary>
+      <form action={action} className="mt-3 space-y-4">
+        <p className="max-w-reading">
+          This deletes your account, your club memberships, RSVPs, ratings and reviews, and your email settings, for good. It
+          can&rsquo;t be undone. Clubs and read-a-thons you organize keep running from their organizer links, and questions or
+          books you suggested stay on them without your name.
+        </p>
+        <label className="flex cursor-pointer items-start gap-3">
+          <input type="checkbox" name="confirm" value="yes" required className="check mt-0.5" />
+          <span className="font-semibold">I understand. Delete my account and my data.</span>
+        </label>
+        {err("confirm") && <p role="alert" className="font-semibold">{err("confirm")}</p>}
+        <div>
+          <label htmlFor="del-current" className="label">Your password</label>
+          <input id="del-current" name="current" type="password" autoComplete="current-password" required className="field sm:max-w-md" />
+          {err("current") && <p role="alert" className="mt-1 font-semibold">{err("current")}</p>}
+        </div>
+        {state.status === "error" && !state.field && <p role="alert" className="font-semibold">{state.message}</p>}
+        <button type="submit" disabled={pending} className="btn-secondary">{pending ? "Deleting…" : "Delete my account"}</button>
+      </form>
+    </details>
+  );
+}

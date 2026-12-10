@@ -39,7 +39,7 @@ export function CalendarButtons({
               {b.label}
             </a>
           ) : (
-            <button key={b.label} type="button" disabled className="btn-secondary btn-sm cursor-not-allowed opacity-40 hover:bg-transparent hover:text-fg">
+            <button key={b.label} type="button" disabled className="btn-secondary btn-sm">
               {b.label}
             </button>
           ),

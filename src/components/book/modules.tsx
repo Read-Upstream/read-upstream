@@ -5,6 +5,7 @@
  */
 import Link from "next/link";
 import { ReviewQuote } from "@/components/ReviewQuote";
+import { BookGrid, BookTile } from "@/components/BookTile";
 import { Cover } from "@/components/Cover";
 import { Stars } from "@/components/Stars";
 import { CopyShare } from "@/components/CopyShare";
@@ -61,7 +62,7 @@ export function HeaderModule({ ctx, titleAs = "h1" }: ModuleProps & { titleAs?: 
   const summary = g?.summary ?? summaryFor(b.slug);
   return (
     <div className="flex flex-col gap-6 sm:flex-row sm:items-start">
-      <Cover src={coverFor(b, "L")} title={b.t} author={b.a} credit={foundCover(b.id)?.cr} shape={coverShape(b.id)} className="w-36 shrink-0 text-xs sm:w-44" />
+      <Cover src={coverFor(b, "L")} title={b.t} author={b.a} credit={foundCover(b.id)?.cr} shape={coverShape(b.id)} className="w-36 shrink-0 sm:w-44" />
       <div className="min-w-0">
         <div className="flex flex-wrap gap-2">
           {statusLabel(ctx) && <span className="badge">{statusLabel(ctx)}</span>}
@@ -167,11 +168,11 @@ export function ShelvesModule({ ctx }: ModuleProps) {
             {(list as typeof shelves).map((s) => (
               <li key={s.slug}>
                 {s.hasPage ? (
-                  <Link href={`/books/themes/${s.slug}`} title={`See all ${s.books.length} books`} className="inline-block rounded-md border border-line px-3 py-1 text-sm hover:border-line-strong">
+                  <Link href={`/books/themes/${s.slug}`} title={`See all ${s.books.length} books`} className="tag">
                     {s.name}
                   </Link>
                 ) : (
-                  <span className="inline-block rounded-md border border-line px-3 py-1 text-sm">{s.name}</span>
+                  <span className="tag hover:border-line">{s.name}</span>
                 )}
               </li>
             ))}
@@ -238,21 +239,17 @@ export function SimilarModule({ ctx }: ModuleProps) {
   return (
     <div>
       <Heading>Often listed with</Heading>
-      <ul className="mt-4 grid grid-cols-2 gap-4 sm:grid-cols-3 lg:grid-cols-6">
+      <BookGrid className="mt-4">
         {ctx.similar.map(({ book: o, shared }) => (
-          <li key={o.id}>
-            <Link href={bookHref(o)} className="group block">
-              <Cover src={coverFor(o)} title={o.t} author={o.a} className="w-full text-[9px]" />
-              <span className="mt-2 block text-sm font-semibold group-hover:underline">{o.t}</span>
-              <span className="block text-xs text-fg-muted">{o.a}</span>
-              <span className="mt-1 block text-xs text-fg-muted">
-                Both on {shared.slice(0, 2).map((id) => LIST_SHORT[id] ?? id).join(" and ")}
-                {shared.length > 2 ? ` +${shared.length - 2}` : ""}
-              </span>
-            </Link>
-          </li>
+          <BookTile
+            key={o.id}
+            href={bookHref(o)}
+            cover={<Cover src={coverFor(o)} title={o.t} author={o.a} className="w-full" />}
+            title={o.t}
+            lines={[o.a, `Both on ${shared.slice(0, 2).map((id) => LIST_SHORT[id] ?? id).join(" and ")}${shared.length > 2 ? ` +${shared.length - 2}` : ""}`]}
+          />
         ))}
-      </ul>
+      </BookGrid>
     </div>
   );
 }
@@ -262,17 +259,17 @@ export function AuthorShelfModule({ ctx }: ModuleProps) {
   return (
     <div>
       <Heading sub={`Other books by ${ctx.b.a} on our lists.`}>Also by this author</Heading>
-      <ul className="mt-4 grid grid-cols-3 gap-4 sm:grid-cols-4 lg:grid-cols-6">
+      <BookGrid className="mt-4">
         {ctx.byAuthor.map((o) => (
-          <li key={o.id}>
-            <Link href={bookHref(o)} className="group block">
-              <Cover src={coverFor(o)} title={o.t} author={o.a} className="w-full text-[9px]" />
-              <span className="mt-2 block text-sm font-semibold group-hover:underline">{o.t}</span>
-              <span className="block text-xs text-fg-muted">{yearLabel(o.y)} · {o.l.length} {o.l.length === 1 ? "list" : "lists"}</span>
-            </Link>
-          </li>
+          <BookTile
+            key={o.id}
+            href={bookHref(o)}
+            cover={<Cover src={coverFor(o)} title={o.t} author={o.a} className="w-full" />}
+            title={o.t}
+            lines={[`${yearLabel(o.y)} · ${o.l.length} ${o.l.length === 1 ? "list" : "lists"}`]}
+          />
         ))}
-      </ul>
+      </BookGrid>
     </div>
   );
 }
@@ -551,8 +548,8 @@ export function MoodArcModule({ ctx, open = false }: ModuleProps & { open?: bool
   const arc = ctx.analysis?.arc;
   if (!arc) return null;
   return (
-    <details className="card p-5" open={open}>
-      <summary className="cursor-pointer font-semibold">The mood of the story, first page to last (spoilers)</summary>
+    <details className="disclosure" open={open}>
+      <summary>The mood of the story, first page to last (spoilers)</summary>
       <div className="mt-4">
         <MoodArc points={arc.points} marks={arc.chapter_marks} byPage={ctx.analysis?.method === "word-counts"} />
       </div>
@@ -732,7 +729,7 @@ export function CopiesModule({ ctx }: ModuleProps) {
       <ul className="grid gap-3 sm:grid-cols-2 lg:grid-cols-3">
         {[...copies.free, copies.library, ...(copies.buy ? [copies.buy] : [])].map((c) => (
           <li key={c.label}>
-            <a href={c.href} className="card block h-full p-4 hover:border-line-strong" rel="noopener" target="_blank">
+            <a href={c.href} className="card-link h-full p-4" rel="noopener" target="_blank">
               <span className="font-semibold">{c.label}</span>
               <span className="mt-1 block text-sm text-fg-muted">{c.note}</span>
             </a>

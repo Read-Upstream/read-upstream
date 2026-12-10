@@ -2,9 +2,11 @@ import Link from "next/link";
 import type { ReactNode } from "react";
 
 /**
- * One row format for everything on My Events: club meetings, read-a-thons and clubs, whether you
- * run them or just go. The row opens the public page; someone who runs it also gets one Manage
- * button on the right, so admins and participants see the same shape and no extra row of links.
+ * The design system's event row: the one row format for a club meeting, a read-a-thon or a club, anywhere
+ * the site lists them (My Events, Coming up on /read-a-thons). Cover on the left, then an eyebrow with the
+ * date, the title, a line of detail and the person's status. The whole row opens the public page; someone who
+ * runs it also gets one Manage button on the right, so admins and participants see the same shape.
+ * A private event has no page: leave out `href` and the row is not a link.
  */
 export function EventRow({
   href,
@@ -16,7 +18,7 @@ export function EventRow({
   statusStrong = false,
   manage,
 }: {
-  href: string;
+  href?: string;
   art: ReactNode;
   eyebrow?: ReactNode;
   title: string;
@@ -27,13 +29,17 @@ export function EventRow({
   manage?: { href: string; label?: string };
 }) {
   return (
-    <div className="card relative flex items-center gap-4 p-4 hover:border-fg">
+    <div className={`card relative flex items-center gap-4 p-4 ${href ? "transition-colors hover:border-fg" : ""}`}>
       <span className="shrink-0 self-start">{art}</span>
       <span className="min-w-0 flex-1">
         {eyebrow && <span className="eyebrow block">{eyebrow}</span>}
-        <Link href={href} className="serif block text-subheading leading-tight text-fg no-underline after:absolute after:inset-0 after:content-['']">
-          {title}
-        </Link>
+        {href ? (
+          <Link href={href} className="serif block text-subheading leading-tight text-fg no-underline after:absolute after:inset-0 after:content-['']">
+            {title}
+          </Link>
+        ) : (
+          <span className="serif block text-subheading leading-tight text-fg">{title}</span>
+        )}
         {sub && <span className="block text-sm text-fg-muted">{sub}</span>}
         {status && <span className={`mt-1 block text-sm text-fg ${statusStrong ? "font-semibold" : ""}`}>{status}</span>}
       </span>
@@ -41,9 +47,9 @@ export function EventRow({
         <Link href={manage.href} className="btn-secondary btn-sm relative z-10 shrink-0">
           {manage.label ?? "Manage"}
         </Link>
-      ) : (
+      ) : href ? (
         <span aria-hidden="true" className="text-heading text-fg">›</span>
-      )}
+      ) : null}
     </div>
   );
 }

@@ -166,7 +166,7 @@ function NextUp({ d, slug, organize }: { d: Dashboard; slug: string; organize: s
   return (
     <section aria-labelledby="next-up" className="card mt-6 grid gap-6 p-5 md:grid-cols-[2fr_1.3fr_1fr]">
       <Link href={`/c/${slug}/m/${n.number}`} className="flex gap-4 no-underline">
-        <Cover src={n.cover} title={n.title ?? "Book to be chosen"} author={n.author} className="w-16 shrink-0 text-[8px]" />
+        <Cover src={n.cover} title={n.title ?? "Book to be chosen"} author={n.author} className="w-16 shrink-0" />
         <span className="min-w-0">
           <span id="next-up" className="eyebrow block">Next meeting · {when(n)}</span>
           <span className="serif mt-1 block text-heading leading-tight text-fg">{n.title ?? "Book to be chosen"}</span>

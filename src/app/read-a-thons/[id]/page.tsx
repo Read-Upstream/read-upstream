@@ -45,20 +45,20 @@ export default async function MarathonPage({ params }: PageProps<"/read-a-thons/
                 {c.label}
                 {c.difficulty >= HARD && <span className="ml-2 badge">Strong readers</span>}
               </p>
-              <p className="mt-1 max-w-3xl">{c.setup}</p>
+              <p className="mt-1 max-w-reading">{c.setup}</p>
             </li>
           ))}
         </ul>
       </section>
 
-      <section className="mt-12 max-w-3xl print:hidden" aria-labelledby="finish-h">
+      <section className="mt-12 max-w-reading print:hidden" aria-labelledby="finish-h">
         <h2 id="finish-h" className="text-heading">Finishing together</h2>
         <p className="mt-2">
           <strong>{m.finish.passage}.</strong> {m.finish.note}
         </p>
       </section>
 
-      <section className="mt-12 max-w-3xl print:hidden" aria-labelledby="data-h">
+      <section className="mt-12 max-w-reading print:hidden" aria-labelledby="data-h">
         <h2 id="data-h" className="text-heading">Improve this split</h2>
         <p className="mt-2">
           {m.edition} The chunks are open data (CC BY 4.0).

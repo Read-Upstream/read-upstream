@@ -89,7 +89,7 @@ export function BookPicker({
     const known = books.find((b) => b.t === value.title);
     return (
       <div className="flex items-center gap-4">
-        <Cover src={known ? coverOf(known) : (value.cover ?? null)} title={value.title} author={value.author} className="w-16 text-[8px]" />
+        <Cover src={known ? coverOf(known) : (value.cover ?? null)} title={value.title} author={value.author} className="w-16" />
         <div className="min-w-0">
           <p className="serif text-subheading leading-tight">{value.title}</p>
           {value.author && <p className="text-fg-muted">{value.author}</p>}
@@ -111,13 +111,13 @@ export function BookPicker({
         id="book-q"
         value={q}
         onChange={(e) => setQ(e.target.value)}
-        placeholder={forKids ? "Charlotte’s Web" : "East of Eden"}
+        placeholder={forKids ? "e.g. Charlotte’s Web" : "e.g. East of Eden"}
         autoComplete="off"
         className="field"
       />
 
       {q.trim().length >= 2 ? (
-        <ul className="mt-3 divide-y divide-line rounded-lg border border-line bg-surface">
+        <ul className="result-list mt-3">
           {results.map((b) => (
             <li key={b.t + b.a}>
               <button
@@ -125,7 +125,7 @@ export function BookPicker({
                 onClick={() => onPick({ title: b.t, author: b.a })}
                 className="flex w-full items-center gap-3 px-3 py-2 text-left hover:bg-page"
               >
-                <Cover src={coverOf(b, "S")} title={b.t} author={b.a} className="w-9 text-[5px]" />
+                <Cover src={coverOf(b, "S")} title={b.t} author={b.a} className="w-9" />
                 <span className="min-w-0 flex-1">
                   <span className="block font-semibold leading-tight">{b.t}</span>
                   <span className="block text-sm text-fg-muted">
@@ -143,7 +143,7 @@ export function BookPicker({
                 onClick={() => onPick({ title: f.title, author: f.author, cover: f.cover })}
                 className="flex w-full items-center gap-3 px-3 py-2 text-left hover:bg-page"
               >
-                <Cover src={f.cover ?? null} title={f.title} author={f.author} className="w-9 text-[5px]" />
+                <Cover src={f.cover ?? null} title={f.title} author={f.author} className="w-9" />
                 <span className="min-w-0 flex-1">
                   <span className="block font-semibold leading-tight">{f.title}</span>
                   <span className="block text-sm text-fg-muted">
@@ -182,7 +182,7 @@ export function BookPicker({
             {top.map((b) => (
               <li key={b.t} className="w-24 shrink-0">
                 <button type="button" onClick={() => onPick({ title: b.t, author: b.a })} className="block w-full text-left">
-                  <Cover src={coverOf(b)} title={b.t} author={b.a} className="w-full text-[8px]" />
+                  <Cover src={coverOf(b)} title={b.t} author={b.a} className="w-full" />
                   <span className="mt-1 line-clamp-2 block text-sm leading-tight font-semibold">{b.t}</span>
                   <span className="block text-xs text-fg-muted">On {b.l.length} lists</span>
                 </button>

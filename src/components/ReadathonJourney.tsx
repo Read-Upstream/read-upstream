@@ -8,7 +8,7 @@ import type { Marathon } from "@/lib/marathons";
 import { marathonCover } from "@/lib/marathon-events";
 import { seasonSaturdays } from "@/lib/seasons";
 import { MarathonIntro } from "@/app/read-a-thons/[id]/MarathonIntro";
-import { DEFAULT_RULES, type EventDetails, type Response } from "@/lib/marathon-event-types";
+import { SAMPLE_RULES, type EventDetails, type Response } from "@/lib/marathon-event-types";
 
 /**
  * /read-a-thons: an organizer's journey, one stage per demo phone. Every phone holds the real
@@ -25,7 +25,9 @@ function sample(m: Marathon, now: Date) {
     presetId: preset.id,
     group: "Maple Grove Youth Group",
     host: "Sarah",
-    audience: "Kids ages 10 to 15, and their parents",
+    audience: "Kids & family · Ages 10 to 15",
+    audienceKind: "family",
+    audienceNote: "Ages 10 to 15",
     dates,
     days: preset.days,
     placeName: "The church building",
@@ -36,7 +38,7 @@ function sample(m: Marathon, now: Date) {
     food: "Dinner and a snack table provided. Tell us about allergies when you reply.",
     cost: "Free",
     bring: "Your own copy of the book if you have one (we'll have spares) and a water bottle.",
-    rules: DEFAULT_RULES,
+    rules: SAMPLE_RULES,
     formsUrl: "",
     replyBy: new Date(Date.parse(dates[0]) - 5 * 864e5).toISOString().slice(0, 10),
     note: `We've never read a whole book together out loud. Let's try ${m.title}, start to finish, in one go.`,
@@ -100,7 +102,7 @@ export async function ReadathonJourney({ m, now = new Date() }: { m: Marathon; n
           <div className="px-4 py-6">
             <p className="serif text-title">Invite people to a read-a-thon</p>
             <div className="mt-6">
-              <EventForm sample={{ details, priv: { address: "", email: "" }, visibility: "listed" }} />
+              <EventForm sample={{ details, priv: { address: "", email: "" }, visibility: "private" }} />
             </div>
           </div>
         </DemoPhone>

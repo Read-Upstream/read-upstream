@@ -66,7 +66,7 @@ export function AutoEmails({ slug, initial, from, me, voting, previews, on }: Pr
               {open === r.key ? "Hide the email" : "See the email"}
             </button>
             {open === r.key && (
-              <div className="ml-8 mt-2 rounded-lg border border-line bg-page p-3 text-sm">
+              <div className="inset ml-8 mt-2 text-sm">
                 <p className="font-semibold">{previews[r.key].subject}</p>
                 <p className="mt-2 whitespace-pre-line">{previews[r.key].body}</p>
               </div>

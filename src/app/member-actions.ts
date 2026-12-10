@@ -4,6 +4,7 @@ import { after } from "next/server";
 import { autoWelcome } from "@/lib/club-email";
 
 import { headers } from "next/headers";
+import { redirect } from "next/navigation";
 import { createHash } from "crypto";
 import { rawChapter } from "@/lib/db";
 import { lookupBook } from "@/lib/covers";
@@ -26,6 +27,10 @@ import {
   createReset,
   redeemReset,
   setRemindersOn,
+  setName,
+  setEmail,
+  setPassword,
+  deleteAccount,
 } from "@/lib/members";
 import { emailOn, sendEmail, simpleHtml } from "@/lib/email";
 import { SITE } from "@/lib/site";
@@ -236,4 +241,65 @@ export async function setReminders(on: boolean): Promise<{ ok: boolean }> {
   if (!me) return { ok: false };
   await setRemindersOn(me.id, Boolean(on));
   return { ok: true };
+}
+
+// ---------- Your account (/me) ----------
+
+export type AccountState = { status: "idle" | "error" | "ok"; message: string; field?: string };
+
+/** Name, email and password in one Edit view. Changing the email or password needs the current password. */
+export async function saveAccount(_prev: AccountState, form: FormData): Promise<AccountState> {
+  const me = await currentPerson();
+  if (!me) return { status: "error", message: "Please sign in again." };
+  const name = clean(form.get("name"), 80);
+  const email = clean(form.get("email"), 254).toLowerCase();
+  const password = String(form.get("password") ?? "");
+  const current = String(form.get("current") ?? "");
+  if (name.length < 1) return { status: "error", field: "name", message: "Add your name. Members of your club will see it." };
+  if (!EMAIL.test(email)) return { status: "error", field: "email", message: "Please check your email address." };
+  if (password && password.length < 8) return { status: "error", field: "password", message: "Use at least 8 characters." };
+  if (password.length > 200) return { status: "error", field: "password", message: "That password is too long." };
+  const emailChanged = email !== me.email;
+  if (emailChanged || password) {
+    const t = await throttled(me.email);
+    if (t.blocked) return { status: "error", message: "Too many tries. Please wait 15 minutes and try again." };
+    if (!current || !(await checkCredentials(me.email, current))) {
+      fail(t.k);
+      return { status: "error", field: "current", message: "That isn't your current password." };
+    }
+  }
+  try {
+    if (name !== me.name) await setName(me.id, name);
+    if (emailChanged && (await setEmail(me.id, email)) === "exists")
+      return { status: "error", field: "email", message: "Another account already uses that email." };
+    if (password) {
+      await setPassword(me.id, password);
+      await startSession(me.id); // signed out everywhere else, still signed in here
+    }
+  } catch (e) {
+    console.error("saveAccount", e);
+    return { status: "error", message: "We couldn't save that just now. Please try again." };
+  }
+  return { status: "ok", message: "" };
+}
+
+/** Deletes the signed-in person's account for good, after they confirm with their password. */
+export async function deleteMyAccount(_prev: AccountState, form: FormData): Promise<AccountState> {
+  const me = await currentPerson();
+  if (!me) return { status: "error", message: "Please sign in again." };
+  if (form.get("confirm") !== "yes") return { status: "error", field: "confirm", message: "Tick the box to confirm." };
+  const t = await throttled(me.email);
+  if (t.blocked) return { status: "error", message: "Too many tries. Please wait 15 minutes and try again." };
+  if (!(await checkCredentials(me.email, String(form.get("current") ?? "")))) {
+    fail(t.k);
+    return { status: "error", field: "current", message: "That isn't your current password." };
+  }
+  try {
+    await endSession();
+    await deleteAccount(me.id);
+  } catch (e) {
+    console.error("deleteMyAccount", e);
+    return { status: "error", message: "We couldn't delete your account just now. Please try again, or email us." };
+  }
+  redirect("/");
 }

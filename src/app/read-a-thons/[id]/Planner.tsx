@@ -73,7 +73,7 @@ export function Planner({ m, chartOnly = false }: { m: Marathon; chartOnly?: boo
 
         <div className="mt-5 grid gap-4 @xl:grid-cols-2">
           {plan.days.map((d, i) => (
-            <fieldset key={i} className="rounded-md border border-line p-3">
+            <fieldset key={i} className="inset">
               <legend className="px-1 text-sm font-semibold">{two ? `Day ${i + 1}` : "The day"}</legend>
               <label className="label" htmlFor={`dl${i}`}>Name</label>
               <input id={`dl${i}`} className="field" value={d.label} onChange={(e) => setDay(i, "label", e.target.value)} />
@@ -252,7 +252,7 @@ export function Planner({ m, chartOnly = false }: { m: Marathon; chartOnly?: boo
         <div className={`mt-4 grid gap-6 ${two ? "@4xl:grid-cols-2" : ""} print:block`}>
           {days.map((d, i) => (
             <div key={i} className="card overflow-hidden print:mb-6 print:break-inside-avoid print:border-fg">
-              <p className="bg-band px-4 py-2 font-semibold text-on-band print:text-lg">
+              <p className="band px-4 py-2 font-semibold print:text-lg">
                 {d.label} · {fmtTime(d.start, tf)} to {fmtTime(d.end, tf)}
               </p>
               <table className="w-full text-left">
@@ -305,8 +305,8 @@ function Replan({ m, plan, onChange }: { m: Marathon; plan: Plan; onChange: (r: 
   const [time, setTime] = useState(plan.replan?.time ?? "");
 
   return (
-    <details className="mt-5 rounded-md border border-line p-3" open={plan.replan !== null}>
-      <summary className="cursor-pointer font-semibold">On the day: behind or ahead? Re-plan from here</summary>
+    <details className="disclosure mt-5" open={plan.replan !== null}>
+      <summary>On the day: behind or ahead? Re-plan from here</summary>
       <p className="mt-2 text-sm text-fg-muted">
         Pick the chunk you&rsquo;re starting and the time. The rest of the day re-times from there.
       </p>

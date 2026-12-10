@@ -4,6 +4,10 @@
 //  - default type sizes (text-2xl ...) instead of the type tokens
 //  - a page box with its own width (mx-auto max-w-3xl px-4) instead of the shared `page` width
 //  - hyphen or disc bullets instead of `list-fish`
+//  - one-off versions of the shared patterns on /design-system#standards: a text size on a <Cover>, a
+//    hand-made small ghost button, a clickable or choosable card built by hand, a <details> that isn't a
+//    .disclosure, and force-dynamic on a page that every visitor sees the same way
+//  - a placeholder that could pass for a real answer, or a field prefilled with one (/design-system#placeholders)
 // Exempt a line with a `token-exempt` comment that says why.
 import { readFileSync, readdirSync, statSync } from "node:fs";
 import { join } from "node:path";
@@ -20,7 +24,54 @@ const checks = [
   [/(?:^|[\s"'`:])text-(?:xl|[2-9]xl)\b/, "default type size: use text-display/title/headline/heading/subheading"],
   [/\blist-disc\b|className="(?=[^"]*\bh-0\.5\b)(?=[^"]*\bw-[23]\b)(?=[^"]*\bbg-accent\b)/, "hyphen or disc bullet: bulleted lists use `list-fish` (the salmon fish bullet)"],
   [/className="(?=[^"]*\bmx-auto\b)(?=[^"]*\bmax-w-(?:md|lg|xl|[2-7]xl)\b)(?=[^"]*\bpx-\d)/, "page with its own width: every page's outer box is `page` (same body width site-wide); use page-form or page-reading for narrow content"],
+  [/<Cover\b[^>]*className="[^"]*\btext-(?:\[|xs|sm)/, "a <Cover> is sized by width only: its words scale with it, so drop the text size"],
+  [/btn-secondary min-h-10|btn-secondary[^"]*\bpx-3 text-sm/, "small ghost button: use `btn-secondary btn-sm`"],
+  [/className="btn [^"]*border-on-band/, "ghost button on a band: `btn-secondary` already outlines in the band's colour"],
+  [/className=["{`][^"]*(?:\bbg-band\b[^"]*\btext-on-band\b|\btext-on-band\b[^"]*\bbg-band\b)/, "dark section: use `band` (it also turns ghost buttons inside it the band's colour)"],
+  [/\bmax-w-3xl\b/, "reading width: use `max-w-reading` (the same 48rem, from the layout token)"],
+  [/className="card\b[^"]*hover:border/, "clickable card: use `card-link`"],
+  [/className="card\b[^"]*has-\[:checked\]:ring/, "card you choose: use `option-card`"],
+  [/^\s*<details(?![^>]*\bdisclosure\b)/, "show-more: use <details className=\"disclosure\"> with the label in <summary>"],
 ];
+
+/** Pages that show each person their own things (or sign them in) and so must render per request. Every other
+ *  page is the same for everyone: cache it (`export const revalidate = 60`), never force-dynamic. */
+const PER_PERSON_PAGES = new Set([
+  "src/app/me/page.tsx",
+  "src/app/me/connections/page.tsx",
+  "src/app/signin/page.tsx",
+  "src/app/signup/page.tsx",
+  "src/app/reset/page.tsx",
+  "src/app/books/choose/[id]/page.tsx", // which book you voted for
+  "src/app/c/[slug]/join/page.tsx",
+  "src/app/c/[slug]/dashboard/page.tsx",
+  "src/app/oauth/authorize/page.tsx",
+  "src/app/developers/apps/page.tsx",
+  "src/app/c/[slug]/page.tsx", // the member area under the public club page
+  "src/app/c/[slug]/m/[number]/page.tsx", // your RSVP and review
+  "src/app/c/[slug]/m/[number]/record/page.tsx",
+  "src/app/c/[slug]/organize/page.tsx",
+  "src/app/c/[slug]/email/page.tsx",
+  "src/app/read-a-thons/e/[slug]/page.tsx", // the organizer bar for whoever holds the link
+  "src/app/read-a-thons/e/[slug]/organize/page.tsx",
+]);
+/** Lines the <details> rule leaves alone, with why. */
+const DETAILS_OK = new Set([
+  "src/app/c/[slug]/organize/OrganizerClient.tsx", // tag groups inside a fieldset: a checklist accordion, not show-more
+  "src/app/developers/apps/AppForms.tsx", // becomes the Saved, then Edit pattern
+]);
+
+/** A placeholder is an example ("e.g. …"), says what to type, or shows the usual value a blank field falls back to. */
+const PLACEHOLDER_OK = /^(?:e\.g\.(?:\s|\\n)|Usual: |Search |Start typing|Title or author|Add your own|First name|Author \(optional\))/;
+function placeholderProblem(line) {
+  for (const m of line.matchAll(/placeholder=(?:"([^"]*)"|\{([^}]*)\})/g)) {
+    const texts = m[1] !== undefined ? [m[1]] : [...m[2].matchAll(/"([^"]*)"|`([^`$]*)/g)].map((x) => x[1] ?? x[2]);
+    const bad = texts.find((t) => t && !PLACEHOLDER_OK.test(t));
+    if (bad !== undefined) return `placeholder "${bad}" could pass for a real answer: start an example with "e.g. "`;
+  }
+  if (/defaultValue=\{[^}]*\?\?\s*["`'][^"`']/.test(line)) return "field prefilled with a made-up answer: leave it empty and put an \"e.g.\" example in the placeholder";
+  return null;
+}
 
 const files = [];
 (function walk(d) {
@@ -36,7 +87,21 @@ for (const f of files) {
   if (ALLOW.has(f) || SKIP_DIRS.test(f) || f.endsWith(".json")) continue;
   readFileSync(f, "utf8").split("\n").forEach((line, i) => {
     if (line.includes("token-exempt")) return;
+    if (/export const dynamic = "force-dynamic"/.test(line) && f.endsWith("/page.tsx") && !PER_PERSON_PAGES.has(f)) {
+      console.error(`${f}:${i + 1}: a page everyone sees the same way is cached: use \`export const revalidate = 60\`, not force-dynamic\n    ${line.trim()}`);
+      bad++;
+      return;
+    }
+    if (f.endsWith(".tsx")) {
+      const why = placeholderProblem(line);
+      if (why) {
+        console.error(`${f}:${i + 1}: ${why} (/design-system#placeholders)\n    ${line.trim().slice(0, 140)}`);
+        bad++;
+        return;
+      }
+    }
     for (const [re, why] of checks) {
+      if (re.source.includes("<details") && DETAILS_OK.has(f)) continue;
       if (re.test(line)) {
         console.error(`${f}:${i + 1}: ${why}\n    ${line.trim().slice(0, 140)}`);
         bad++;

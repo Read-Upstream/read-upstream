@@ -167,7 +167,7 @@ function HowYouMeet({ value, onChange }: { value: Meets; onChange: (v: Meets) =>
               required
               value={value.video}
               onChange={(e) => onChange({ ...value, video: e.target.value })}
-              placeholder="https://zoom.us/j/123456789"
+              placeholder="e.g. https://zoom.us/j/123456789"
               maxLength={500}
               className="field"
             />
@@ -280,7 +280,7 @@ function Setup({
       }, next);
   }
 
-  const placeHint = kids ? "Our living room, or the library story room" : "Our living room, or the library’s meeting room";
+  const placeHint = kids ? "e.g. Our living room, or the library story room" : "e.g. Our living room, or the library’s meeting room";
 
   return (
     <div className="page py-8 sm:py-12">
@@ -344,7 +344,7 @@ function Setup({
             {kids && (
               <div>
                 <label htmlFor="ages" className="label">Kids&rsquo; ages</label>
-                <input id="ages" value={ages} onChange={(e) => setAges(e.target.value)} placeholder="Ages 8 to 12" maxLength={40} className="field sm:max-w-xs" />
+                <input id="ages" value={ages} onChange={(e) => setAges(e.target.value)} placeholder="e.g. Ages 8 to 12" maxLength={40} className="field sm:max-w-xs" />
               </div>
             )}
             <div>
@@ -353,7 +353,7 @@ function Setup({
                 id="about"
                 value={about}
                 onChange={(e) => setAbout(e.target.value)}
-                placeholder={kids ? "Neighborhood kids reading the classics together" : "A few friends reading books worth arguing about"}
+                placeholder={kids ? "e.g. Neighborhood kids reading the classics together" : "e.g. A few friends reading books worth arguing about"}
                 maxLength={280}
                 className="field"
               />
@@ -761,7 +761,7 @@ function Meetings({ auth, view, setView }: { auth: Auth; view: OrganizerView; se
               />
             ) : (
               <div className="flex items-center gap-4">
-                <Cover src={m.book_cover_url} title={m.book_title ?? "To be chosen"} author={m.book_author} className="w-12 text-[6px]" />
+                <Cover src={m.book_cover_url} title={m.book_title ?? "To be chosen"} author={m.book_author} className="w-12" />
                 <div className="min-w-0 flex-1">
                   <p className="text-sm text-fg-muted">
                     No. {m.number}
@@ -774,7 +774,7 @@ function Meetings({ auth, view, setView }: { auth: Auth; view: OrganizerView; se
                     <Link href={`/c/${c.slug}/m/${m.number}#came`} className="link text-sm">Who came</Link>
                   )}
                 </div>
-                <button type="button" onClick={() => setEditing(m.number)} className="btn-secondary min-h-10 px-3 text-sm">
+                <button type="button" onClick={() => setEditing(m.number)} className="btn-secondary btn-sm">
                   Edit
                 </button>
               </div>
@@ -1343,7 +1343,7 @@ function Members({ auth, view, setView }: { auth: Auth; view: OrganizerView; set
                   <button type="button" disabled={act.pending} onClick={() => act.run(() => pickProposal(auth, p.id, date), () => setPicking(null))} className="btn-primary min-h-10 px-3 text-sm">
                     Add meeting
                   </button>
-                  <button type="button" disabled={act.pending} onClick={() => act.run(() => pickProposal(auth, p.id, ""), () => setPicking(null))} className="btn-secondary min-h-10 px-3 text-sm">
+                  <button type="button" disabled={act.pending} onClick={() => act.run(() => pickProposal(auth, p.id, ""), () => setPicking(null))} className="btn-secondary btn-sm">
                     No date yet
                   </button>
                   <button type="button" onClick={() => setPicking(null)} className="link text-sm">Cancel</button>
@@ -1383,7 +1383,8 @@ function Members({ auth, view, setView }: { auth: Auth; view: OrganizerView; set
 
 type HistoryDraft = { text: string; newestFirst: boolean; total: string };
 
-const HISTORY_EXAMPLE = `Endurance by Alfred Lansing, June 2018
+const HISTORY_EXAMPLE = `e.g.
+Endurance by Alfred Lansing, June 2018
 Unbroken by Laura Hillenbrand, July 2018 (4.5)
 East of Eden - John Steinbeck - 9/15/2018`;
 
@@ -1442,7 +1443,7 @@ function HistoryStep({
             max={5000}
             value={draft.total}
             onChange={(e) => setDraft({ ...draft, total: e.target.value })}
-            placeholder={n ? String(n) : "74"}
+            placeholder={`e.g. ${n || 74}`}
             className="field sm:max-w-40"
           />
           <p className="mt-1 text-sm text-fg-muted">If your list is missing early books, we&rsquo;ll number from your real count.</p>
@@ -1727,7 +1728,7 @@ function MixSection({ auth, view, setView }: { auth: Auth; view: OrganizerView; 
                     type="button"
                     disabled={act.pending}
                     onClick={() => act.run(() => proposePick(auth, p.title, p.author))}
-                    className="btn-secondary min-h-10 px-3 text-sm"
+                    className="btn-secondary btn-sm"
                   >
                     Propose
                   </button>

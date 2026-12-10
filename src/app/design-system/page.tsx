@@ -12,6 +12,8 @@ import { bookById, coverFor } from "@/lib/books";
 import type { CoverShape } from "@/lib/covers";
 import { BookCarousel } from "@/components/BookCarousel";
 import { DemoPhone } from "@/components/DemoPhone";
+import { BookGrid, BookTile } from "@/components/BookTile";
+import { EventRow } from "@/components/EventRow";
 import { IconLists, IconGoRound, IconChapter, IconRecord, IconInvite, IconRate, CurrentDivider } from "@/components/Icons";
 import { CalendarIcon, ShareIcon, PinIcon, KeyIcon, FishBullet } from "@/components/ClubIcons";
 import { SITE } from "@/lib/site";
@@ -33,6 +35,7 @@ const COLORS = Object.entries(tokens.color).filter(([k]) => k !== "shadow") as [
 
 const SECTIONS = [
   ["principles", "Principles"],
+  ["standards", "Standards"],
   ["architecture", "How it's built"],
   ["color", "Colour"],
   ["contrast", "Contrast"],
@@ -44,6 +47,69 @@ const SECTIONS = [
   ["voice", "Voice"],
   ["map", "Retired names"],
 ] as const;
+
+/**
+ * The site's design standards: each is a rule, what it does for the people using the site, and the one
+ * shared piece that carries it. `npm run lint` fails on the one-off versions where it can see them.
+ */
+const STANDARDS: { rule: string; why: string; use: ReactNode; lint?: boolean }[] = [
+  {
+    rule: "One body width",
+    why: "Every page lines up with the header and footer, so moving between pages never jumps.",
+    use: <><Code>page</Code> on every page&rsquo;s outer box. Narrow things sit inside it, on the left: <Code>page-form</Code>, <Code>page-reading</Code>.</>,
+    lint: true,
+  },
+  {
+    rule: "Book rows drift left, edge to edge",
+    why: "A row of books reads as a current carrying books past, the same on every page. Nobody has to find the scroll.",
+    use: <><Code>{"<BookCarousel>"}</Code> for every horizontal row of books. It has no switches: it always runs the full width of the device and always drifts. It stops for a hand on it and for anyone who asks for less motion.</>,
+  },
+  {
+    rule: "Grids of books share one tile",
+    why: "A catalog page, a shelf and a list of similar books all look and read the same.",
+    use: <><Code>{"<BookGrid>"}</Code> + <Code>{"<BookTile>"}</Code>: two across on a phone, four on a tablet, six on a computer.</>,
+  },
+  {
+    rule: "Covers sit on one line",
+    why: "Square and wide picture-book covers line up with tall ones, so the titles under them are level.",
+    use: <>Covers in a row or grid go in a <Code>{"<CoverBox>"}</Code> (BookCarousel and BookTile do it for you). Size a <Code>{"<Cover>"}</Code> by width only; its words scale with it.</>,
+    lint: true,
+  },
+  {
+    rule: "Fish bullets, never hyphens",
+    why: "Lists carry the brand's salmon swimming upstream instead of a generic dot or dash.",
+    use: <><Code>list-fish</Code> on a <Code>{"<ul>"}</Code>, or <Code>{"<FishBullet>"}</Code> beside custom list items. No dots, no typed hyphens.</>,
+    lint: true,
+  },
+  {
+    rule: "Ghost buttons for secondary actions",
+    why: "One filled salmon button per view shows the main thing to do; everything else steps back.",
+    use: <><Code>btn-primary</Code> once per view; <Code>btn-secondary</Code> (the outlined ghost button) for every other action, <Code>btn-sm</Code> in tight rows. On a dark band it outlines in the band&rsquo;s colour by itself.</>,
+    lint: true,
+  },
+  {
+    rule: "Saved information shows read-only",
+    why: "People see what they saved as plain facts, and fields appear only when they choose Edit, so nothing changes by accident.",
+    use: <><a className="link" href="#saved-then-edit">Saved, then edit</a>: <Code>SavedFacts</Code> and <Code>Fact</Code>, then one Edit button that opens the fields with Save and Cancel (<Code>EditActions</Code>).</>,
+  },
+  {
+    rule: "One row for events",
+    why: "A club meeting and a read-a-thon look the same wherever they are listed, so people learn the shape once.",
+    use: <><Code>{"<EventRow>"}</Code>: cover, date eyebrow, title, detail, your status, and one Manage button for whoever runs it.</>,
+  },
+  {
+    rule: "One look for each kind of box",
+    why: "The same thing is drawn the same way everywhere, so people can tell at a glance what a box does.",
+    use: <><Code>card</Code> groups content, <Code>card-link</Code> is a card you click, <Code>option-card</Code> a card you choose, <Code>inset</Code> a small box inside a card, <Code>result-list</Code> search results, <Code>tag</Code> a theme or genre, <Code>disclosure</Code> a show-more.</>,
+    lint: true,
+  },
+  {
+    rule: "Pages open fast",
+    why: "Pages everyone sees the same way are served from the cache, so they open at once.",
+    use: <><Code>export const revalidate = 60</Code>. Only pages that show each person their own things render per request.</>,
+    lint: true,
+  },
+];
 
 function Section({ id, title, intro, children }: { id: string; title: string; intro?: ReactNode; children: ReactNode }) {
   return (
@@ -126,6 +192,23 @@ export default function DesignSystem() {
         </Section>
 
         <Section
+          id="standards"
+          title="Standards"
+          intro="Each pattern is defined once and used everywhere. When a page needs something these don't cover, it is added here first, then used."
+        >
+          <ul className="grid gap-4 md:grid-cols-2">
+            {STANDARDS.map((x) => (
+              <li key={x.rule} className="card p-5">
+                <h3 className="text-subheading">{x.rule}</h3>
+                <p className="mt-2">{x.why}</p>
+                <p className="mt-2 text-sm text-fg-muted">{x.use}</p>
+                {x.lint && <p className="mt-3"><span className="badge">Checked by npm run lint</span></p>}
+              </li>
+            ))}
+          </ul>
+        </Section>
+
+        <Section
           id="architecture"
           title="How it's built"
           intro="Three layers. Change a value once and it changes everywhere, in both themes."
@@ -153,7 +236,7 @@ export default function DesignSystem() {
               </p>
             </li>
           </ol>
-          <div className="mt-6 max-w-3xl space-y-2 text-sm text-fg-muted">
+          <div className="mt-6 max-w-reading space-y-2 text-sm text-fg-muted">
             <p>
               The source of truth is <a className="link" href={`${SITE.repo}/blob/main/src/design/tokens.json`}>src/design/tokens.json</a>.{" "}
               <Code>npm run tokens</Code> writes it into CSS variables and Tailwind theme values (<Code>src/app/tokens.css</Code>); this page reads the same file.
@@ -373,10 +456,10 @@ export default function DesignSystem() {
                   <div className="space-y-4">
                     <div>
                       <label className="label">
-                        Town
-                        <input className="field mt-1 font-normal" placeholder="Provo, Utah" />
+                        Club name
+                        <input className="field mt-1 font-normal" placeholder="e.g. Dad Book Club" />
                       </label>
-                      <p className="help">Where you&rsquo;ll meet. You can change it later.</p>
+                      <p className="help">You can change it later.</p>
                     </div>
                     <div>
                       <label className="label">
@@ -390,12 +473,44 @@ export default function DesignSystem() {
                     <div>
                       <label className="label">
                         Notes
-                        <textarea className="field mt-1 font-normal" rows={2} defaultValue="Bring a question for the group." />
+                        <textarea className="field mt-1 font-normal" rows={2} placeholder="e.g. Bring a question for the group." />
                       </label>
                     </div>
                     <div className="flex flex-wrap gap-5">
                       <label className="flex items-center gap-2"><input type="checkbox" className="check" defaultChecked /> I&rsquo;m a parent</label>
                       <label className="flex items-center gap-2"><input type="radio" name="ds-example" className="check" defaultChecked /> Either</label>
+                    </div>
+                  </div>
+                </BothThemes>
+              </div>
+            </div>
+
+            <div id="placeholders" className="scroll-mt-6">
+              <h3 className="text-heading">Placeholders</h3>
+              <p className="help">
+                A field never starts filled in with a made-up answer: no sample names, no house rules, no &ldquo;Free&rdquo;, and no
+                default city. It starts empty. If an example helps, it goes in the placeholder and starts with{" "}
+                <strong>e.g.</strong>, and <Code>field</Code> shows it lighter and in italics, so it can&rsquo;t be mistaken for
+                something already typed. A placeholder may instead say what to type (&ldquo;Title or author&rdquo;, &ldquo;Start
+                typing the street address&rdquo;), or, where a blank field falls back to the club&rsquo;s usual value, show it as{" "}
+                <strong>Usual: &hellip;</strong>. Lint fails on any other placeholder text. Saved answers are the only values a field
+                opens with (see Saved, then edit).
+              </p>
+              <div className="mt-4">
+                <BothThemes>
+                  <div className="space-y-4">
+                    <div>
+                      <label className="label">
+                        House rules (optional)
+                        <textarea className="field mt-1 font-normal" rows={2} placeholder="e.g. Phones go in a bin at the door. One voice at a time." />
+                      </label>
+                    </div>
+                    <div>
+                      <label className="label">
+                        Cost (optional)
+                        <input className="field mt-1 font-normal" defaultValue="$5 a family" />
+                      </label>
+                      <p className="help">What someone typed reads as solid text; the example above reads as an example.</p>
                     </div>
                   </div>
                 </BothThemes>
@@ -497,14 +612,14 @@ export default function DesignSystem() {
             <div>
               <h3 className="text-heading">Book row</h3>
               <p className="help">
-                <Code>{"<BookCarousel>"}</Code> for every horizontal list of book covers: the homepage rows and &ldquo;Clubs loved these&rdquo;. It runs
-                edge to edge, opens on the middle book (or <Code>center</Code>), loops when scrolled, and has arrow buttons on wider screens. Each book
-                can carry a link, stars and a short note; give <Code>noteTitle</Code> the full detail behind the note (&ldquo;3 clubs&rdquo; lists every
-                club on hover). Pass <Code>bleed={"{false}"}</Code> to keep it inside a box.
+                <Code>{"<BookCarousel>"}</Code> for every horizontal row of books, on every page. It always runs edge to edge of the device
+                (the window, or the screen inside a <Code>{"<DemoPhone>"}</Code>) and always drifts slowly left; there are no switches to turn
+                either off. It opens on the middle book (or <Code>center</Code>), loops when scrolled, stops for a hand on it, and has arrow
+                buttons on wider screens. When every book fits on screen it sits still. Each book can carry a link, stars and a short note; give{" "}
+                <Code>noteTitle</Code> the full detail behind the note (&ldquo;3 clubs&rdquo; lists every club on hover).
               </p>
               <div className="mt-4">
                 <BookCarousel
-                  bleed={false}
                   label="Example book row"
                   books={[
                     { t: "With the Old Breed", a: "E. B. Sledge", src: null, rating: 5, note: "Man Book Club" },
@@ -514,6 +629,89 @@ export default function DesignSystem() {
                     { t: "The New Dark Ages", a: "James Marriott", src: null, rating: 4.5, note: "Dad Book Club" },
                   ]}
                 />
+              </div>
+            </div>
+
+            <div>
+              <h3 className="text-heading">Book grid</h3>
+              <p className="help">
+                <Code>{"<BookGrid>"}</Code> of <Code>{"<BookTile>"}</Code> when there are more books than fit in a row. Covers sit at the bottom of a
+                2:3 <Code>{"<CoverBox>"}</Code>, so a square or wide cover lines up with the tall ones and the titles are level.
+              </p>
+              <div className="mt-4">
+                <BookGrid label="Example book grid">
+                  {COVER_SHAPES.concat([["Portrait (2:3)", 12, "portrait"], ["Portrait (2:3)", 30, "portrait"], ["Portrait (2:3)", 44, "portrait"]]).map(([, id, shape]) => {
+                    const b = bookById(id);
+                    return b ? (
+                      <BookTile key={id} href="#components" cover={<Cover src={coverFor(b)} title={b.t} author={b.a} shape={shape} className="w-full" />} title={b.t} lines={[b.a]} />
+                    ) : null;
+                  })}
+                </BookGrid>
+              </div>
+            </div>
+
+            <div>
+              <h3 className="text-heading">Event row</h3>
+              <p className="help">
+                <Code>{"<EventRow>"}</Code> for every listed club meeting or read-a-thon. The whole row opens the event; whoever runs it gets one{" "}
+                <Code>Manage</Code> button. Leave out <Code>href</Code> for a private event with no page.
+              </p>
+              <div className="mt-4 max-w-2xl space-y-3">
+                <EventRow
+                  href="#components"
+                  art={<Cover title="The New Dark Ages" author="James Marriott" className="w-14" />}
+                  eyebrow="Thursday, 7 January, 7:00 PM"
+                  title="The New Dark Ages"
+                  sub="Provo Dads Book Club · Provo"
+                  status="You're going"
+                  manage={{ href: "#components" }}
+                />
+                <EventRow
+                  art={<Cover title="A Christmas Carol" author="Charles Dickens" className="w-14" />}
+                  eyebrow="Read-a-thon · 19 December"
+                  title="A Christmas Carol"
+                  sub="Private group · Sundance"
+                />
+              </div>
+            </div>
+
+            <div>
+              <h3 className="text-heading">Boxes</h3>
+              <p className="help">
+                <Code>card-link</Code> a card you click, <Code>option-card</Code> a card you choose (it wraps a radio), <Code>inset</Code> a small box inside
+                a card, <Code>result-list</Code> search results under a field, <Code>tag</Code> a theme or genre that links to more,{" "}
+                <Code>disclosure</Code> a show-more. A ghost button on a band outlines in the band&rsquo;s colour by itself.
+              </p>
+              <div className="mt-4">
+                <BothThemes>
+                  <div className="grid gap-3 sm:grid-cols-2">
+                    <a href="#components" className="card-link p-4">
+                      <span className="font-semibold">Card link</span>
+                      <span className="mt-1 block text-sm text-fg-muted">Hover: the border darkens.</span>
+                    </a>
+                    <label className="option-card flex flex-col gap-1 p-4">
+                      <input type="radio" name="ds-option" className="sr-only" defaultChecked />
+                      <span className="font-semibold">Option card</span>
+                      <span className="text-sm text-fg-muted">Chosen: ring and border.</span>
+                    </label>
+                  </div>
+                  <div className="inset mt-3 text-sm">An inset: one date option, one reply, a message to copy.</div>
+                  <ul className="result-list mt-3 text-sm">
+                    <li className="px-3 py-2">Result one</li>
+                    <li className="px-3 py-2">Result two</li>
+                  </ul>
+                  <div className="mt-3 flex flex-wrap gap-2">
+                    <a href="#components" className="tag">Courage</a>
+                    <a href="#components" className="tag">History</a>
+                  </div>
+                  <details className="disclosure mt-3">
+                    <summary>Show more</summary>
+                    <p className="text-sm">The rest of it, inside the same card.</p>
+                  </details>
+                  <div className="band mt-3 rounded-lg p-4">
+                    <button type="button" className="btn-secondary btn-sm">Ghost on a band</button>
+                  </div>
+                </BothThemes>
               </div>
             </div>
 
@@ -534,8 +732,8 @@ export default function DesignSystem() {
                     <p className="mt-3">Try to press the button or type in the field. Nothing happens, but you can scroll.</p>
                     <button type="button" className="btn-primary mt-6 w-full">Nothing happens</button>
                     <label className="label mt-6 block">
-                      Town
-                      <input className="field mt-1 font-normal" defaultValue="Provo, Utah" />
+                      Your first name
+                      <input className="field mt-1 font-normal" placeholder="e.g. Sarah" />
                     </label>
                     {Array.from({ length: 6 }, (_, i) => (
                       <div key={i} className="card mt-4 p-4">Card {i + 1}</div>
@@ -575,13 +773,13 @@ export default function DesignSystem() {
                 const b = bookById(id);
                 return b ? (
                   <figure key={label} className="w-24">
-                    <Cover src={coverFor(b)} title={b.t} author={b.a} shape={shape} className="w-24 text-[10px]" />
+                    <Cover src={coverFor(b)} title={b.t} author={b.a} shape={shape} className="w-24" />
                     <figcaption className="mt-1 text-xs text-fg-muted">{label}</figcaption>
                   </figure>
                 ) : null;
               })}
               <figure className="w-24">
-                <Cover title="Gilead" author="Marilynne Robinson" className="w-24 text-[10px]" />
+                <Cover title="Gilead" author="Marilynne Robinson" className="w-24" />
                 <figcaption className="mt-1 text-xs text-fg-muted">No cover found</figcaption>
               </figure>
             </div>
