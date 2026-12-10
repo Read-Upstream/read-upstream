@@ -1,0 +1,87 @@
+{
+ "slug": "black-beauty",
+ "version": "0.1.0",
+ "updated": "2026-12-10",
+ "summary": "Black Beauty, a handsome horse, tells his own life story: a happy colthood in the English countryside, good masters and cruel ones, a fall that ruins his knees, hard years pulling a London cab, and at last a kind home.",
+ "whyNow": "Written by Anna Sewell to make people treat horses kindly, it was one of the first animal autobiographies and changed how readers thought about animal cruelty. It is also a moving story about kindness and its absence.",
+ "setting": {
+  "place": "English country estates and the streets of London",
+  "time": "A horse's lifetime, 1800s"
+ },
+ "themes": [
+  "Kindness to animals",
+  "Cruelty",
+  "Work",
+  "Friendship",
+  "Dignity"
+ ],
+ "kids": {
+  "ages": "Read aloud from 7, alone from 9",
+  "short": "7 and up",
+  "mode": "A family read-aloud, especially for horse lovers.",
+  "notes": [
+   "Horses are mistreated and some die, including Ginger, whose death is sad."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "Which master would you want to work for?",
+    "What happened to Ginger stayed with many readers. Did it with you?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "Why tell the story from the horse's point of view?",
+    "The bearing rein was fashionable and cruel. What fashions today hurt animals or people?",
+    "What makes a good master in the book?",
+    "The book was written to change minds. Does it still work?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "How do your kids treat animals, and who taught them?",
+    "Who in your life has been a Ginger, hurt into bitterness?",
+    "What cause would you write a novel for?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Can a book change how a society treats animals?"
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "Black Beauty (editions)",
+   "url": "https://openlibrary.org/works/OL15854658W",
+   "by": "Open Library"
+  },
+  {
+   "label": "Black Beauty (facts)",
+   "url": "https://www.wikidata.org/wiki/Q880092",
+   "by": "Wikidata"
+  }
+ ],
+ "sources": [
+  {
+   "label": "Black Beauty, ebook #271",
+   "url": "https://www.gutenberg.org/ebooks/271",
+   "by": "Project Gutenberg"
+  }
+ ],
+ "credits": [
+  "Drafted with AI for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-10",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}

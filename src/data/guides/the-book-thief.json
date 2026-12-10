@@ -1,0 +1,90 @@
+{
+ "slug": "the-book-thief",
+ "version": "0.1.0",
+ "updated": "2026-12-10",
+ "summary": "Narrated by Death, the story follows Liesel Meminger, a girl sent to foster parents on Himmel Street in a town near Munich in 1939. She steals books, learns to read with her foster father Hans, and her family hides a young Jewish man, Max, in their basement, as the war closes in.",
+ "whyNow": "It is a novel about the power of words, in a country where words were used to do terrible things. It is moving and unusual, and it works for teens and adults reading together.",
+ "setting": {
+  "place": "Molching, a town near Munich, Germany",
+  "time": "1939 to 1943"
+ },
+ "themes": [
+  "Words and reading",
+  "The Holocaust",
+  "Kindness and courage",
+  "Death",
+  "Family",
+  "Friendship"
+ ],
+ "kids": {
+  "ages": "Alone from 13",
+  "short": "13 and up",
+  "mode": "Good for a parent and teen to read and discuss.",
+  "notes": [
+   "Many beloved characters die in a bombing near the end.",
+   "Jews are marched through town to Dachau.",
+   "Swearing in German."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "What did you think of Death as a narrator?",
+    "Which character will you remember?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "Why does Death tell us early who will die?",
+    "Words are used by Hitler and by Liesel. How does the book show both?",
+    "What does Hans risk by hiding Max, and why does he do it?",
+    "Is Rudy the real hero?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "Which book did you 'steal', or need, at a hard time?",
+    "Would your family hide someone in the basement?",
+    "How do you talk with your kids about ordinary Germans in the war?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Why tell this story through Death?"
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "The Book Thief (editions)",
+   "url": "https://openlibrary.org/works/OL5819456W",
+   "by": "Open Library"
+  },
+  {
+   "label": "The Book Thief (facts)",
+   "url": "https://www.wikidata.org/wiki/Q819101",
+   "by": "Wikidata"
+  }
+ ],
+ "sources": [
+  {
+   "label": "The book thief /",
+   "url": "https://babel.hathitrust.org/cgi/pt?id=pst.000061286726",
+   "by": "HathiTrust"
+  }
+ ],
+ "credits": [
+  "Drafted with AI for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-10",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}

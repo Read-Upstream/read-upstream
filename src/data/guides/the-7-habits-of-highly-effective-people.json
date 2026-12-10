@@ -1,0 +1,81 @@
+{
+ "slug": "the-7-habits-of-highly-effective-people",
+ "version": "0.1.0",
+ "updated": "2026-12-10",
+ "summary": "Stephen Covey argues that lasting effectiveness comes from character, not technique, and lays out seven habits in three stages: from dependence to independence (be proactive, begin with the end in mind, put first things first), to interdependence (think win-win, seek first to understand, synergize), and renewal (sharpen the saw).",
+ "whyNow": "It is one of the most influential self-help books ever written, and much of its language is now everyday office talk. A club can test it against real life: which habits stuck, and which sound better on paper?",
+ "setting": {
+  "place": "Work, family and personal life",
+  "time": "Written 1989"
+ },
+ "themes": [
+  "Character",
+  "Personal responsibility",
+  "Habits",
+  "Family",
+  "Leadership"
+ ],
+ "kids": {
+  "ages": "Alone from 14",
+  "short": "14 and up",
+  "mode": "For adults; there is also a version for teens by Sean Covey.",
+  "notes": [
+   "Nothing to worry about."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "Which habit do you already have, and which do you lack?",
+    "What story from the book stayed with you?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "Covey says we choose our response to whatever happens. Is that always true?",
+    "What is the difference between the 'personality ethic' and the 'character ethic'?",
+    "How does 'seek first to understand' change an argument?",
+    "Do the habits work in families as well as at work?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "What would your family mission statement say?",
+    "Which habits do you most want your kids to have by eighteen?",
+    "What goes in your 'big rocks' this week?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Did this book change anything you do?"
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "The 7 Habits of Highly Effective People (editions)",
+   "url": "https://openlibrary.org/works/OL2630082W",
+   "by": "Open Library"
+  },
+  {
+   "label": "The 7 Habits of Highly Effective People (facts)",
+   "url": "https://www.wikidata.org/wiki/Q1053942",
+   "by": "Wikidata"
+  }
+ ],
+ "sources": [],
+ "credits": [
+  "Drafted with AI for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-10",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}

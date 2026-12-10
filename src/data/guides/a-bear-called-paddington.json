@@ -1,0 +1,87 @@
+{
+ "slug": "a-bear-called-paddington",
+ "version": "0.1.0",
+ "updated": "2026-12-10",
+ "summary": "The Brown family find a small bear in a hat sitting on a suitcase at Paddington Station, with a label that says 'Please look after this bear. Thank you.' He has come from darkest Peru, loves marmalade, means well, and causes chaos everywhere he goes.",
+ "whyNow": "It is gentle, funny and full of kindness, and its picture of a family taking in a stranger with a label round his neck was inspired by children evacuated in wartime. It is a lovely first chapter book to read aloud.",
+ "setting": {
+  "place": "The Browns' house at 32 Windsor Gardens, London",
+  "time": "Paddington's first weeks in London, 1950s"
+ },
+ "themes": [
+  "Kindness",
+  "Belonging",
+  "Home",
+  "Humor",
+  "Strangers and refugees"
+ ],
+ "kids": {
+  "ages": "Read aloud from 4, alone from 7",
+  "short": "4 and up",
+  "mode": "A family read-aloud; each chapter is a separate adventure.",
+  "notes": [
+   "Nothing to worry about."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "Which Paddington disaster made you laugh?",
+    "What would you put in your marmalade sandwich?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "Why do the Browns take Paddington home without a second thought?",
+    "Paddington causes trouble but never means to. How do the Browns respond?",
+    "Michael Bond thought of evacuee children with labels. How does that change how you read it?",
+    "What does Paddington's 'hard stare' say about him?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "Who has your family taken in, for a night or for years?",
+    "How do you treat a child who makes a mess while trying to help?",
+    "What would you write on a label for your child if you had to send them away?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "What makes Paddington so lovable?"
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "A Bear Called Paddington (editions)",
+   "url": "https://openlibrary.org/works/OL10490647W",
+   "by": "Open Library"
+  },
+  {
+   "label": "A Bear Called Paddington (facts)",
+   "url": "https://www.wikidata.org/wiki/Q125258887",
+   "by": "Wikidata"
+  }
+ ],
+ "sources": [
+  {
+   "label": "A bear called Paddington /",
+   "url": "https://babel.hathitrust.org/cgi/pt?id=mdp.39015010544107",
+   "by": "HathiTrust"
+  }
+ ],
+ "credits": [
+  "Drafted with AI for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-10",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}

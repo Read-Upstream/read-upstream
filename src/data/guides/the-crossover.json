@@ -1,0 +1,84 @@
+{
+ "slug": "the-crossover",
+ "version": "0.1.0",
+ "updated": "2026-12-10",
+ "summary": "Twelve-year-old twins Josh and Jordan Bell are basketball stars, sons of a former pro player. Told in Josh's poems, the story follows a season of games, a girl who comes between the brothers, and their father's failing health, which he refuses to take seriously.",
+ "whyNow": "It is a novel in verse that moves like a basketball game, and it has turned a lot of reluctant readers into readers. Under the rhythm is a story about brothers and fathers that will hit parents hard.",
+ "setting": {
+  "place": "The Bells' home and school basketball courts",
+  "time": "One school basketball season"
+ },
+ "themes": [
+  "Brothers",
+  "Fathers and sons",
+  "Basketball",
+  "Grief",
+  "Growing up"
+ ],
+ "kids": {
+  "ages": "Alone from 10",
+  "short": "10 and up",
+  "mode": "Great for a parent and child to read aloud together, poems and all.",
+  "notes": [
+   "The twins' father dies of a heart attack near the end."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "Which poem would you read aloud?",
+    "Did you see what was coming with Dad?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "How does the poetry make the games exciting?",
+    "Why does Josh feel he is losing his brother?",
+    "Dad's basketball rules are also life rules. Which one is best?",
+    "Why won't Dad see a doctor?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "What sport or passion connects your family?",
+    "What rules for life did your father give you?",
+    "How do you talk with kids about a parent's health?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Could poetry get your kids reading?"
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "The Crossover (editions)",
+   "url": "https://openlibrary.org/works/OL17081974W",
+   "by": "Open Library"
+  },
+  {
+   "label": "The Crossover (facts)",
+   "url": "https://www.wikidata.org/wiki/Q19892335",
+   "by": "Wikidata"
+  }
+ ],
+ "sources": [],
+ "credits": [
+  "Drafted with AI for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-10",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ],
+ "awards": [
+  "Newbery Medal, 2015"
+ ]
+}

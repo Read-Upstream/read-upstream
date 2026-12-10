@@ -1,0 +1,84 @@
+{
+ "slug": "native-son",
+ "version": "0.1.0",
+ "updated": "2026-12-10",
+ "summary": "Bigger Thomas, twenty, lives with his mother, brother and sister in one rat-infested room on Chicago's South Side. Hired as a chauffeur for a wealthy white family, he accidentally kills their daughter, Mary, in panic, and the rest of the novel follows his flight, capture and trial.",
+ "whyNow": "It was a bestseller in 1940 and a shock: a book that refused to make its Black protagonist likable and insisted readers understand how a society produces a Bigger Thomas. It is a hard, powerful book for clubs ready to argue about race, fear and responsibility.",
+ "setting": {
+  "place": "The South Side of Chicago",
+  "time": "Winter, late 1930s"
+ },
+ "themes": [
+  "Race and racism",
+  "Fear",
+  "Poverty",
+  "Violence",
+  "Justice",
+  "Responsibility"
+ ],
+ "kids": {
+  "ages": "Alone from 17",
+  "short": "17 and up",
+  "mode": "For adults.",
+  "notes": [
+   "Two murders, one described graphically, including the burning of a body.",
+   "A rape and murder of Bigger's girlfriend.",
+   "Racist language and violence throughout."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "Was Bigger sympathetic to you at any point?",
+    "What did you make of the long courtroom speech?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "Wright said he wanted a book so hard no one could weep over it. Did he succeed?",
+    "What role does fear play in everything Bigger does?",
+    "The Daltons give money to Black causes and own Bigger's slum building. What is Wright saying about white liberals?",
+    "Is Bigger responsible for what he did?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "How does fear shape the choices of the young men you know?",
+    "Who in your city lives in a 'world apart' from yours?",
+    "How do you talk with your kids about responsibility and circumstance?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Is this book still the shock it was in 1940?"
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "Native Son (editions)",
+   "url": "https://openlibrary.org/works/OL15147463W",
+   "by": "Open Library"
+  },
+  {
+   "label": "Native Son (facts)",
+   "url": "https://www.wikidata.org/wiki/Q165599",
+   "by": "Wikidata"
+  }
+ ],
+ "sources": [],
+ "credits": [
+  "Drafted with AI for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-10",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}
