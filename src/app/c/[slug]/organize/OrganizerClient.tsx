@@ -17,6 +17,7 @@ import {
   setBookPicking,
   setMix,
   setProposalCap,
+  setShortName,
   proposePick,
   type DetailsInput,
 } from "@/app/club-actions";
@@ -40,6 +41,8 @@ import { Cover } from "@/components/Cover";
 import { CopyShare } from "@/components/CopyShare";
 import { AudienceIcon, CalendarIcon, KeyIcon, RecordIcon, ShareIcon, ShelfIcon } from "@/components/ClubIcons";
 import { QR_COLORS } from "@/design/brand";
+import { joinLink, rateLink } from "@/lib/club-links";
+import { normalizeShortName } from "@/lib/short-names";
 import { GENRES, defaultMix, type GenreCode } from "@/lib/genres";
 
 type Props = { slug: string; orgKey: string; initial: OrganizerView; startInSetup: boolean };
@@ -524,7 +527,7 @@ function ShareStep({ auth, view }: { auth: Auth; view: OrganizerView }) {
 function Dashboard({ auth, view, setView }: { auth: Auth; view: OrganizerView; setView: (v: OrganizerView) => void }) {
   const c = view.chapter;
   const origin = useOrigin();
-  const url = `${origin}/c/${c.slug}`;
+  const url = view.shortName ? `${origin}/${view.shortName}` : `${origin}/c/${c.slug}`;
   const today = todayISO();
   const upcoming = c.meetings.filter((m) => m.date >= today);
   const past = c.meetings.filter((m) => m.date < today).reverse();
@@ -577,6 +580,7 @@ function Dashboard({ auth, view, setView }: { auth: Auth; view: OrganizerView; s
         )}
       </div>
 
+      <AddressSection auth={auth} view={view} setView={setView} />
       <Meetings auth={auth} view={view} setView={setView} />
       <PastBooks auth={auth} view={view} setView={setView} />
       <p className="mt-4 text-sm text-fg-muted">
@@ -601,6 +605,74 @@ function Dashboard({ auth, view, setView }: { auth: Auth; view: OrganizerView; s
         {auth.key ? <OrganizerLinkCard auth={auth} view={view} /> : null}
       </div>
     </div>
+  );
+}
+
+function QrImage({ url, label }: { url: string; label: string }) {
+  const [qr, setQr] = useState<string | null>(null);
+  useEffect(() => {
+    QRCode.toDataURL(url, { margin: 1, width: 320, color: QR_COLORS })
+      .then(setQr)
+      .catch(() => setQr(null));
+  }, [url]);
+  return qr ? <img src={qr} alt={`QR code: ${label}`} width={160} height={160} className="mx-auto rounded-md" /> : <div className="mx-auto h-40 w-40" />;
+}
+
+function AddressSection({ auth, view, setView }: { auth: Auth; view: OrganizerView; setView: (v: OrganizerView) => void }) {
+  const origin = useOrigin();
+  const host = origin.replace(/^https?:\/\//, "");
+  const act = useAction(auth, setView);
+  const [name, setName] = useState(view.shortName ?? normalizeShortName(view.chapter.name).slice(0, 30));
+  const c = { slug: auth.slug, shortName: view.shortName };
+  const cardHref = `/c/${auth.slug}/card${auth.key ? `?k=${encodeURIComponent(auth.key)}` : ""}`;
+  return (
+    <section className="mt-10" aria-labelledby="address">
+      <h2 id="address" className="text-heading">Your club&rsquo;s address and QR codes</h2>
+      <div className="card mt-3 p-5">
+        <label htmlFor="short" className="label">Short address</label>
+        <div className="mt-1 flex flex-wrap items-center gap-2">
+          <span className="text-fg-muted">{host}/</span>
+          <input
+            id="short"
+            className="field w-auto min-w-0 flex-1"
+            value={name}
+            maxLength={30}
+            autoCapitalize="none"
+            autoCorrect="off"
+            spellCheck={false}
+            onChange={(e) => setName(e.target.value.toLowerCase().replace(/[^a-z0-9-]/g, ""))}
+          />
+          <button type="button" className="btn-primary" disabled={act.pending || name === (view.shortName ?? "")} onClick={() => act.run(() => setShortName(auth, name))}>
+            {act.pending ? "Saving…" : "Save"}
+          </button>
+        </div>
+        <p className="help">Easy to say and type: letters, numbers and dashes. Your /c/{auth.slug} link keeps working.</p>
+        {act.error && <p role="alert" className="mt-2 text-sm font-semibold">{act.error}</p>}
+        {view.shortName && (
+          <p className="mt-2 text-sm">
+            Your club is at{" "}
+            <a href={`/${view.shortName}`} className="link font-semibold">{host}/{view.shortName}</a>
+          </p>
+        )}
+
+        <div className="mt-6 grid gap-6 sm:grid-cols-2">
+          <div className="text-center">
+            <QrImage url={rateLink(c, view.recordKey, origin)} label="Rate our latest book" />
+            <p className="mt-2 font-semibold">Rate our latest book</p>
+            <p className="text-sm text-fg-muted">Always opens the most recent meeting.</p>
+          </div>
+          {view.inviteCode && (
+            <div className="text-center">
+              <QrImage url={joinLink(c, view.inviteCode, origin)} label="Join the club" />
+              <p className="mt-2 font-semibold">Join the club</p>
+              <p className="text-sm text-fg-muted">Works until you make a new invite link.</p>
+            </div>
+          )}
+        </div>
+        <a href={cardHref} className="btn-secondary mt-6">Print a club card</a>
+        <p className="mt-2 text-xs text-fg-muted">These codes stay the same from meeting to meeting, so print them once.</p>
+      </div>
+    </section>
   );
 }
 

@@ -16,6 +16,7 @@ import { SITE } from "@/lib/site";
 import { weeklyPicks } from "@/lib/switchups";
 import { detailsFor, headCount, myRsvps, rsvpsFor } from "@/lib/meetings";
 import Link from "next/link";
+import { InstallNudge } from "@/components/InstallNudge";
 import { meetingDateLabel, monthLabel } from "@/lib/history";
 
 export const dynamic = "force-dynamic";
@@ -183,6 +184,7 @@ export default async function ChapterPage({ params, searchParams }: PageProps<"/
         </section>
       )}
 
+      {me && member && <InstallNudge />}
       {me && member && (
         <MemberArea
           slug={c.slug}
@@ -255,7 +257,7 @@ export default async function ChapterPage({ params, searchParams }: PageProps<"/
       {past.length > 0 && (
         <p className="mt-8 text-sm text-fg-muted">
           <a href={`/c/${c.slug}/download`} className="link">Download our record</a> (a spreadsheet file
-          of every meeting) · <a href="/clubs" className="link">What other clubs are reading</a>
+          of every meeting) · <Link href="/clubs" className="link">What other clubs are reading</Link>
         </p>
       )}
       {!member && (

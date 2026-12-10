@@ -27,6 +27,7 @@ type ChapterRow = Row<Chapter> & {
   proposal_cap?: number | null;
   auto_emails?: { announce?: boolean; recap?: boolean; welcome?: boolean } | null;
   auto_sender_id?: string | null;
+  short_name?: string | null;
   existing_club?: boolean | null;
   listed?: boolean | null;
   created_at?: string;
@@ -34,7 +35,7 @@ type ChapterRow = Row<Chapter> & {
 export type ChapterPatch = Partial<
   Pick<
     ChapterRow,
-    "name" | "place" | "schedule" | "meeting_time" | "criteria" | "format" | "ages" | "about" | "town" | "setup_done" | "invite_code" | "who_can_invite" | "founded" | "listed" | "book_picking" | "mix" | "proposal_cap" | "auto_emails" | "auto_sender_id"
+    "name" | "place" | "schedule" | "meeting_time" | "criteria" | "format" | "ages" | "about" | "town" | "setup_done" | "invite_code" | "who_can_invite" | "founded" | "listed" | "book_picking" | "mix" | "proposal_cap" | "auto_emails" | "auto_sender_id" | "short_name"
   >
 >;
 type MeetingExtras = "date_precision" | "club_rating" | "imported";
@@ -591,6 +592,8 @@ export type OrganizerView = {
   mix: import("./genres").Mix | null;
   /** Max open proposals per member; null = no limit. */
   proposalCap: number | null;
+  /** readupstream.org/<shortName>, if the club picked one. */
+  shortName: string | null;
 };
 
 /** Private chapter fields for the members area (never sent to the public page). */
@@ -631,7 +634,23 @@ export async function organizerViewFor(slug: string): Promise<OrganizerView | nu
     bookPicking: c.book_picking ?? "organizer",
     mix: c.mix ?? null,
     proposalCap: c.proposal_cap === undefined ? 5 : c.proposal_cap,
+    shortName: c.short_name ?? null,
   };
+}
+
+/** The club a short address (or its slug) points to. */
+export async function chapterByShortName(name: string): Promise<ChapterRow | null> {
+  const n = name.toLowerCase();
+  const db = serviceClient();
+  if (db) {
+    const { data, error } = await db.from("chapters").select("*").eq("short_name", n).maybeSingle();
+    if (error) throw new Error(error.message);
+    if (data) return data as ChapterRow;
+  } else {
+    const hit = (await loadLocal()).chapters.find((c) => c.short_name === n);
+    if (hit) return hit;
+  }
+  return store().chapterBySlug(n);
 }
 
 export async function rawChapter(slug: string) {
