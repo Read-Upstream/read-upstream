@@ -210,6 +210,9 @@ type LocalDB = {
   attendance?: { meeting_id: string; person_id: string; marked_at: string }[];
   member_reviews?: { meeting_id: string; person_id: string; finished: boolean; stars: number | null; review: string | null; shown?: "members" | "name" | "anonymous"; updated_at: string }[];
   meeting_questions?: { id: string; meeting_id: string; person_id: string | null; body: string; hidden: boolean; created_at: string }[];
+  // Connected apps (see connections.ts).
+  connections?: import("./connections").Connection[];
+  connection_events?: import("./connections").SentEvent[];
 };
 export type { LocalDB };
 

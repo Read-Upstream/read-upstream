@@ -13,6 +13,7 @@ import {
   updateEvent,
   type OrganizerEvent,
 } from "@/lib/marathon-events";
+import { trackMarathonReply } from "@/lib/connections";
 import { HELPS, type Answer, type EventDetails, type EventPrivate, type Help } from "@/lib/marathon-event-types";
 
 const clean = (v: unknown, len: number) => String(v ?? "").trim().replace(/\s+/g, " ").slice(0, len);
@@ -150,5 +151,6 @@ export async function replyToMarathon(_prev: ReplyState, form: FormData): Promis
   );
   if (r === "missing") return { status: "error", message: "This marathon isn't open any more." };
   if (r === "rate_limited") return { status: "error", message: "That's a lot of replies from here. Please try again later." };
+  await trackMarathonReply(slug, dates);
   return { status: "ok", name };
 }

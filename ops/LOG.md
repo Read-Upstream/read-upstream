@@ -54,3 +54,7 @@ Newest first. One line per change that visitors can see, plus setup milestones.
 - /c/[slug]/dashboard (organizers only: signed-in organizer or organizer link): next meeting with RSVPs and who hasn't answered, 5 key numbers, attendance chart with 6-meeting average, books per year, reading by type against the club's target mix (from category tags), highest rated and fewest finished, members table (last 12, streak, reviews, drifting members), book picking, growth and email sign-ups. Code: src/lib/dashboard.ts.
 - Linked from My book clubs (organizer rows) and the organizer tools header.
 - New clubs (fewer than 4 past meetings) get a getting-started dashboard instead: 8-step checklist linking to where each step is done, who's in with the invite link and latest sign-ups, a first-meetings table, and early signs (RSVPs, people coming back, attendance, book picked ahead) with tips.
+
+## 2026-12-10 Connected apps (Patrol Family link)
+- My clubs → Connected apps (/me/connections): a member links another app (configured by env vars; Patrol Family first) and their own activity is sent as signed events: clubs joined/left, upcoming meetings, RSVPs, attendance, books finished, hosting, marathon replies; reviews and questions off by default. Per-topic and per-club switches, one-time history send, a "What we've sent" log, disconnect from either side. Hidden until the CONNECTED_APP_* variables exist.
+- Contract: docs/connected-apps.md. Mock app: scripts/mock-connected-app.mjs. Migration 0029. Retries ride the daily cron.
