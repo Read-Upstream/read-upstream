@@ -64,3 +64,9 @@ Newest first. One line per change that visitors can see, plus setup milestones.
 ## 2026-12-10 Connected apps (Patrol Family link)
 - My clubs → Connected apps (/me/connections): a member links another app (configured by env vars; Patrol Family first) and their own activity is sent as signed events: clubs joined/left, upcoming meetings, RSVPs, attendance, books finished, hosting, marathon replies; reviews and questions off by default. Per-topic and per-club switches, one-time history send, a "What we've sent" log, disconnect from either side. Hidden until the CONNECTED_APP_* variables exist.
 - Contract: docs/connected-apps.md. Mock app: scripts/mock-connected-app.mjs. Migration 0029. Retries ride the daily cron.
+
+## 2026-12-10 Developer platform (open API)
+- /developers explains it; /developers/apps lets anyone signed in register an app (client ID + secret, redirect URIs, optional webhook URL, test webhook, new secret, delete).
+- Sign in with Read Upstream: /oauth/authorize approval screen (OAuth 2.0 code + PKCE, scopes reading:read, reviews:read, reading:write); token and revoke at /api/v1/oauth/*.
+- /api/v1: public clubs, club records, books, lists, marathons with no key (30/min per visitor); member endpoints /me, /me/clubs, /me/meetings, /me/reading, POST rsvp and review (60/min per token).
+- Webhooks reuse the connected-apps outbox (one at a time per member, signed with the app's secret). My clubs → Connected apps lists approved apps with Disconnect. Footer links Developers. Migration 0031. Reference: docs/api.md.

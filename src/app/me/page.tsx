@@ -191,19 +191,18 @@ export default async function Me() {
         </div>
       )}
 
-      {app && (
-        <Link href="/me/connections" className="card mt-10 block p-5 no-underline hover:border-fg">
-          <span className="eyebrow block">Connected apps</span>
-          <span className="serif mt-1 block text-subheading leading-tight text-fg">{app.name}</span>
-          <span className="mt-1 block text-sm text-fg-muted">
-            {linked?.status === "active"
-              ? `Connected. Your reading is sent to ${app.name}.`
-              : linked
-                ? "Needs reconnecting."
-                : `Send your clubs, books and meetings to ${app.name}.`}
-          </span>
-        </Link>
-      )}
+      <Link href="/me/connections" className="card mt-10 block p-5 no-underline hover:border-fg">
+        <span className="eyebrow block">Connected apps</span>
+        <span className="mt-1 block text-fg">
+          {app && linked?.status === "active"
+            ? `Your reading is sent to ${app.name}.`
+            : app && linked
+              ? `${app.name} needs reconnecting.`
+              : app
+                ? `Send your clubs, books and meetings to ${app.name}, or see apps you've connected.`
+                : "Apps you've let see your reading."}
+        </span>
+      </Link>
 
       <div className="mt-10">
         <HomeScreenSteps />

@@ -1,10 +1,11 @@
 import Link from "next/link";
 import type { Metadata } from "next";
-import { notFound, redirect } from "next/navigation";
+import { redirect } from "next/navigation";
 import { clubsOf, currentPerson } from "@/lib/members";
 import { getChapter } from "@/lib/db";
-import { appConfig, getConnection, recentEvents, syncUpcoming, TOPICS, type SentEvent } from "@/lib/connections";
-import { ClubSwitch, DisconnectButton, HistoryAsk, TopicSwitch } from "./ConnectionControls";
+import { appConfig, getConnection, isScope, recentEvents, SCOPES, syncUpcoming, TOPICS, type SentEvent } from "@/lib/connections";
+import { AppDisconnect, ClubSwitch, DisconnectButton, HistoryAsk, TopicSwitch } from "./ConnectionControls";
+import { grantsOf } from "@/lib/api";
 
 export const dynamic = "force-dynamic";
 export const metadata: Metadata = { title: "Connected apps", robots: { index: false } };
@@ -54,10 +55,11 @@ const STATUS: Record<SentEvent["status"], string> = { sent: "Sent", pending: "Wa
 
 export default async function Connections({ searchParams }: { searchParams: Promise<Record<string, string | undefined>> }) {
   const app = appConfig();
-  if (!app) notFound();
   const me = await currentPerson();
   if (!me) redirect("/signin?next=/me/connections");
   const q = await searchParams;
+  const grants = await grantsOf(me.id);
+  if (!app) return <Page grants={grants} />;
   let conn = await getConnection(me.id, app.id);
   if (conn?.status === "active") {
     await syncUpcoming(me.id).catch((e) => console.error("connections sync", e));
@@ -73,8 +75,8 @@ export default async function Connections({ searchParams }: { searchParams: Prom
   return (
     <div className="mx-auto max-w-2xl px-4 py-10">
       <Link href="/me" className="link text-sm">‹ My book clubs</Link>
-      <p className="eyebrow mt-4">Connected apps</p>
-      <h1 className="mt-1 text-title">{app.name}</h1>
+      <h1 className="mt-4 text-title">Connected apps</h1>
+      <h2 className="mt-8 text-heading">{app.name}</h2>
 
       {q.error && ERRORS[q.error] && <p className="card mt-6 p-4">{ERRORS[q.error]}</p>}
 
@@ -164,6 +166,55 @@ export default async function Connections({ searchParams }: { searchParams: Prom
           </div>
         </>
       )}
+      <OtherApps grants={grants} />
     </div>
+  );
+}
+
+type Grants = Awaited<ReturnType<typeof grantsOf>>;
+
+function Page({ grants }: { grants: Grants }) {
+  return (
+    <div className="mx-auto max-w-2xl px-4 py-10">
+      <Link href="/me" className="link text-sm">‹ My book clubs</Link>
+      <h1 className="mt-4 text-title">Connected apps</h1>
+      {grants.length === 0 && <p className="mt-4 text-lg">You haven&rsquo;t connected any apps.</p>}
+      <OtherApps grants={grants} />
+    </div>
+  );
+}
+
+function OtherApps({ grants }: { grants: Grants }) {
+  return (
+    <>
+      {grants.length > 0 && (
+        <section className="mt-12" aria-labelledby="other-apps">
+          <h2 id="other-apps" className="text-heading">Other apps you&rsquo;ve connected</h2>
+          <ul className="mt-4 space-y-4">
+            {grants.map((g) => (
+              <li key={g.id} className="card p-5">
+                <p className="serif text-subheading">{g.app.name}</p>
+                {g.app.homepage && <p className="text-sm text-fg-muted">{new URL(g.app.homepage).host}</p>}
+                <ul className="mt-2 list-disc pl-5 text-sm">
+                  {g.scopes.filter(isScope).map((s) => (
+                    <li key={s}>{SCOPES[s].label}</li>
+                  ))}
+                </ul>
+                <p className="mt-2 text-xs text-fg-muted">
+                  Connected {new Date(g.created_at).toLocaleDateString("en-US", { month: "short", day: "numeric", year: "numeric" })}
+                  {g.last_used_at ? ` · last used ${new Date(g.last_used_at).toLocaleDateString("en-US", { month: "short", day: "numeric" })}` : ""}
+                </p>
+                <div className="mt-3">
+                  <AppDisconnect appId={g.app.id} name={g.app.name} />
+                </div>
+              </li>
+            ))}
+          </ul>
+        </section>
+      )}
+      <p className="mt-10 text-sm text-fg-muted">
+        Building something? <Link href="/developers" className="link">Read Upstream for developers</Link>.
+      </p>
+    </>
   );
 }

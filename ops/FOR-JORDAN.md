@@ -11,7 +11,7 @@ Only things Claude can't do. Each has click-by-click steps. Claude removes an it
 6. Click **Create**.
 
 ## Turn on the Patrol Family connection (5 minutes, after the Patrol Family side ships)
-The Patrol Family thread gives you a client ID and a client secret. Paste them only into Vercel.
+The client ID and secret are in the project files at read-upstream-rebuild/private/patrolfamily-read-upstream-link-keys.md. Paste them only into Vercel.
 1. Open vercel.com → the **read-upstream** project → **Settings** → **Environment Variables**.
 2. Add each of these for **Production** (name on the left, value on the right):
    - `CONNECTED_APP_ID` = `patrolfamily`
@@ -20,7 +20,7 @@ The Patrol Family thread gives you a client ID and a client secret. Paste them o
    - `CONNECTED_APP_TOKEN_URL` = `https://app.patrolfamily.com/api/read-upstream/token`
    - `CONNECTED_APP_EVENTS_URL` = `https://app.patrolfamily.com/api/read-upstream/events`
    - `CONNECTED_APP_REVOKE_URL` = `https://app.patrolfamily.com/api/read-upstream/revoke`
-   - `CONNECTED_APP_CLIENT_ID` = the client ID from the Patrol Family thread
-   - `CONNECTED_APP_CLIENT_SECRET` = the client secret from the Patrol Family thread
+   - `CONNECTED_APP_CLIENT_ID` = the client ID from that file
+   - `CONNECTED_APP_CLIENT_SECRET` = the client secret from that file
 3. Click **Save**, then **Deployments** → the top one → **⋯** → **Redeploy**.
 Until these exist, nobody sees the Connected apps section.

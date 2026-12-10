@@ -213,6 +213,10 @@ type LocalDB = {
   // Connected apps (see connections.ts).
   connections?: import("./connections").Connection[];
   connection_events?: import("./connections").SentEvent[];
+  // Developer platform (see api.ts).
+  api_apps?: import("./api").ApiApp[];
+  api_codes?: { code_hash: string; app_id: string; person_id: string; scopes: string[]; redirect_uri: string; code_challenge: string; expires_at: string; used_at: string | null }[];
+  api_grants?: import("./api").Grant[];
 };
 export type { LocalDB };
 
@@ -237,7 +241,10 @@ export async function loadLocal(): Promise<LocalDB> {
 let writeChain: Promise<unknown> = Promise.resolve();
 async function saveLocal(db: LocalDB) {
   await fs.mkdir(path.dirname(LOCAL_PATH), { recursive: true });
-  await fs.writeFile(LOCAL_PATH, JSON.stringify(db, null, 2));
+  // Write then rename, so a read at the same moment never sees half a file (and reseeds).
+  const tmp = `${LOCAL_PATH}.${process.pid}.${randomUUID()}.tmp`;
+  await fs.writeFile(tmp, JSON.stringify(db, null, 2));
+  await fs.rename(tmp, LOCAL_PATH);
 }
 export function mutate(fn: (db: LocalDB) => void | string): Promise<string | void> {
   const next = writeChain.then(async () => {

@@ -115,7 +115,32 @@ function openToken(app: AppConfig, sealed: string): string | null {
 }
 
 export function sign(app: AppConfig, body: string, ts = Math.floor(Date.now() / 1000)) {
-  return { ts, sig: `sha256=${createHmac("sha256", app.clientSecret).update(`${ts}.${body}`).digest("hex")}` };
+  return signWith(app.clientSecret, body, ts);
+}
+export function signWith(secret: string, body: string, ts = Math.floor(Date.now() / 1000)) {
+  return { ts, sig: `sha256=${createHmac("sha256", secret).update(`${ts}.${body}`).digest("hex")}` };
+}
+
+/** Seals secrets that only the server reads back (developer app secrets). */
+function serverKey() {
+  const base = process.env.API_ENCRYPTION_KEY || process.env.SUPABASE_SERVICE_ROLE_KEY || process.env.SUPABASE_SECRET_KEY || "local-development-only";
+  return createHash("sha256").update(`read-upstream api:${base}`).digest();
+}
+export function serverSeal(text: string) {
+  const iv = randomBytes(12);
+  const c = createCipheriv("aes-256-gcm", serverKey(), iv);
+  const enc = Buffer.concat([c.update(text, "utf8"), c.final()]);
+  return [iv, c.getAuthTag(), enc].map((b) => b.toString("base64url")).join(".");
+}
+export function serverOpen(sealed: string): string | null {
+  try {
+    const [iv, tag, enc] = sealed.split(".").map((x) => Buffer.from(x, "base64url"));
+    const d = createDecipheriv("aes-256-gcm", serverKey(), iv);
+    d.setAuthTag(tag);
+    return Buffer.concat([d.update(enc), d.final()]).toString("utf8");
+  } catch {
+    return null;
+  }
 }
 
 // ---------- Storage ----------
@@ -258,16 +283,16 @@ async function insertEvent(e: SentEvent): Promise<boolean> {
   return r !== "dup";
 }
 
-async function pendingEvents(appId: string, personId?: string, limit = 100): Promise<SentEvent[]> {
+async function pendingEvents(personId?: string, limit = 100): Promise<SentEvent[]> {
   const db = serviceClient();
   if (db) {
     // Not filtered by time: an event still waiting for a retry holds back the member's later ones.
-    let q = db.from("connection_events").select("*").eq("app", appId).eq("status", "pending");
+    let q = db.from("connection_events").select("*").eq("status", "pending");
     if (personId) q = q.eq("person_id", personId);
     return must(await q.order("created_at").limit(limit));
   }
   return ((await loadLocal()).connection_events ?? [])
-    .filter((e) => e.app === appId && e.status === "pending" && (!personId || e.person_id === personId))
+    .filter((e) => e.status === "pending" && (!personId || e.person_id === personId))
     .sort((a, b) => a.created_at.localeCompare(b.created_at))
     .slice(0, limit);
 }
@@ -319,46 +344,129 @@ export function meetingShape(c: Chapter, m: Meeting, startTime?: string | null) 
   };
 }
 
+// ---------- Destinations ----------
+
+/** Scopes a member grants a developer app (docs/api.md), and the activity topics each one covers. */
+export const SCOPES = {
+  "reading:read": { label: "See your clubs, meetings, RSVPs and the books you've read", topics: ["clubs", "books", "meetings", "hosting", "marathons"] as Topic[] },
+  "reviews:read": { label: "See your star ratings, reviews and discussion questions", topics: ["reviews", "questions"] as Topic[] },
+  "reading:write": { label: "RSVP and mark books finished for you", topics: [] as Topic[] },
+} as const;
+export type Scope = keyof typeof SCOPES;
+export const isScope = (s: string): s is Scope => s in SCOPES;
+
+/** Where a member's events go: the configured partner app, and developer apps they approved that take webhooks. */
+export type Dest = {
+  key: string; // connection_events.app: the partner's id, or "api:<app uuid>"
+  url: string;
+  bearer: string | null;
+  secret: string;
+  topics: Topic[];
+  clubsOff: string[];
+  kind: "env" | "api";
+  grantId?: string;
+};
+
+type GrantRow = {
+  id: string;
+  app_id: string;
+  person_id: string;
+  scopes: string[];
+  clubs_off: string[];
+  delivering_until: string | null;
+  revoked_at: string | null;
+};
+type ApiAppRow = { id: string; secret_enc: string; webhook_url: string | null; disabled: boolean };
+
+async function webhookGrants(personId?: string): Promise<{ g: GrantRow; app: ApiAppRow }[]> {
+  const db = serviceClient();
+  let grants: GrantRow[];
+  let apps: ApiAppRow[];
+  if (db) {
+    let q = db.from("api_grants").select("id, app_id, person_id, scopes, clubs_off, delivering_until, revoked_at").is("revoked_at", null);
+    if (personId) q = q.eq("person_id", personId);
+    grants = must(await q);
+    if (!grants.length) return [];
+    apps = must(await db.from("api_apps").select("id, secret_enc, webhook_url, disabled").in("id", Array.from(new Set(grants.map((g) => g.app_id)))));
+  } else {
+    const l = await loadLocal();
+    grants = (l.api_grants ?? []).filter((g) => !g.revoked_at && (!personId || g.person_id === personId));
+    apps = l.api_apps ?? [];
+  }
+  return grants.flatMap((g) => {
+    const app = apps.find((a) => a.id === g.app_id);
+    return app && app.webhook_url && !app.disabled ? [{ g, app }] : [];
+  });
+}
+
+export async function destinations(personId: string): Promise<Dest[]> {
+  const out: Dest[] = [];
+  const env = appConfig();
+  if (env) {
+    const conn = await getConnection(personId, env.id);
+    const bearer = conn?.status === "active" ? openToken(env, conn.token_enc) : null;
+    if (conn && bearer)
+      out.push({ key: env.id, url: env.eventsUrl, bearer, secret: env.clientSecret, topics: conn.topics, clubsOff: conn.clubs_off, kind: "env" });
+  }
+  for (const { g, app } of await webhookGrants(personId)) {
+    const secret = serverOpen(app.secret_enc);
+    if (!secret) continue;
+    out.push({
+      key: `api:${app.id}`,
+      url: app.webhook_url!,
+      bearer: null,
+      secret,
+      topics: g.scopes.filter(isScope).flatMap((sc) => SCOPES[sc].topics),
+      clubsOff: g.clubs_off,
+      kind: "api",
+      grantId: g.id,
+    });
+  }
+  return out;
+}
+
 // ---------- Sending ----------
 
-type EmitOptions = { dedupe?: string; backfill?: boolean; clubId?: string; occurredAt?: string; force?: boolean };
+type EmitOptions = { dedupe?: string; backfill?: boolean; clubId?: string; occurredAt?: string; only?: string };
 
 /**
- * Queues an event for a member if they've connected the app, the topic is on and the
- * club isn't switched off, then tries to send it after the response. Never throws:
- * a member's action always succeeds whatever happens here.
+ * Queues an event for each place the member sends their activity, where the topic is
+ * on and the club isn't switched off, then tries to send it after the response.
+ * Never throws: a member's action always succeeds whatever happens here.
  */
 export async function emit(personId: string, type: EventType, data: Record<string, unknown>, opts: EmitOptions = {}): Promise<void> {
   try {
-    const app = appConfig();
-    if (!app) return;
-    const conn = await getConnection(personId, app.id);
-    if (!conn || conn.status !== "active") return;
-    const topic = TOPIC_OF[type];
-    if (topic && !conn.topics.includes(topic)) return;
-    if (opts.clubId && conn.clubs_off.includes(opts.clubId)) return;
-    if (type === "book.finished" && !conn.topics.includes("reviews")) {
-      delete data.stars;
-      delete data.review;
+    let any = false;
+    for (const d of await destinations(personId)) {
+      if (opts.only && d.key !== opts.only) continue;
+      const topic = TOPIC_OF[type];
+      if (topic && !d.topics.includes(topic)) continue;
+      if (opts.clubId && d.clubsOff.includes(opts.clubId)) continue;
+      const body = { ...data };
+      if (type === "book.finished" && !d.topics.includes("reviews")) {
+        delete body.stars;
+        delete body.review;
+      }
+      const id = randomUUID();
+      const now = new Date().toISOString();
+      const payload: Envelope = { id, type, version: 1, occurred_at: opts.occurredAt ?? now, backfill: Boolean(opts.backfill), member: { id: personId }, data: body };
+      const added = await insertEvent({
+        id,
+        person_id: personId,
+        app: d.key,
+        type,
+        dedupe: opts.dedupe ?? null,
+        payload,
+        status: "pending",
+        attempts: 0,
+        next_attempt_at: now,
+        last_error: null,
+        created_at: now,
+        sent_at: null,
+      });
+      any ||= added;
     }
-    const id = randomUUID();
-    const now = new Date().toISOString();
-    const payload: Envelope = { id, type, version: 1, occurred_at: opts.occurredAt ?? now, backfill: Boolean(opts.backfill), member: { id: personId }, data };
-    const added = await insertEvent({
-      id,
-      person_id: personId,
-      app: app.id,
-      type,
-      dedupe: opts.dedupe ?? null,
-      payload,
-      status: "pending",
-      attempts: 0,
-      next_attempt_at: now,
-      last_error: null,
-      created_at: now,
-      sent_at: null,
-    });
-    if (added && !opts.backfill) later(() => deliverPending(personId));
+    if (any && !opts.backfill) later(() => deliverPending(personId));
   } catch (e) {
     console.error("connections emit", type, e);
   }
@@ -379,94 +487,100 @@ const MAX_ATTEMPTS = BACKOFF_MIN.length + 1;
 const CLAIM_MS = 5 * 60_000;
 
 /** Claims a member's link for sending, so their events go one at a time. */
-async function claim(personId: string, appId: string): Promise<boolean> {
+async function claim(personId: string, d: Dest): Promise<boolean> {
   const now = new Date();
   const until = new Date(now.getTime() + CLAIM_MS).toISOString();
   const db = serviceClient();
   if (db) {
-    const rows = must(
-      await db
-        .from("connections")
-        .update({ delivering_until: until })
-        .eq("person_id", personId)
-        .eq("app", appId)
-        .eq("status", "active")
-        .or(`delivering_until.is.null,delivering_until.lt.${now.toISOString()}`)
-        .select("person_id"),
-    ) as unknown[];
+    const q =
+      d.kind === "env"
+        ? db.from("connections").update({ delivering_until: until }).eq("person_id", personId).eq("app", d.key).eq("status", "active")
+        : db.from("api_grants").update({ delivering_until: until }).eq("id", d.grantId!).is("revoked_at", null);
+    const rows = must(await q.or(`delivering_until.is.null,delivering_until.lt.${now.toISOString()}`).select("delivering_until")) as unknown[];
     return rows.length > 0;
   }
   const r = await mutate((l) => {
-    const c = l.connections?.find((x) => x.person_id === personId && x.app === appId && x.status === "active");
+    const c =
+      d.kind === "env"
+        ? l.connections?.find((x) => x.person_id === personId && x.app === d.key && x.status === "active")
+        : l.api_grants?.find((x) => x.id === d.grantId && !x.revoked_at);
     if (!c || (c.delivering_until && c.delivering_until > now.toISOString())) return "busy";
     c.delivering_until = until;
   });
   return r !== "busy";
 }
 
-async function release(personId: string, appId: string) {
+async function release(personId: string, d: Dest) {
   const db = serviceClient();
   if (db) {
-    must(await db.from("connections").update({ delivering_until: null }).eq("person_id", personId).eq("app", appId));
+    if (d.kind === "env") must(await db.from("connections").update({ delivering_until: null }).eq("person_id", personId).eq("app", d.key));
+    else must(await db.from("api_grants").update({ delivering_until: null }).eq("id", d.grantId!));
     return;
   }
   await mutate((l) => {
-    const c = l.connections?.find((x) => x.person_id === personId && x.app === appId);
+    const c = d.kind === "env" ? l.connections?.find((x) => x.person_id === personId && x.app === d.key) : l.api_grants?.find((x) => x.id === d.grantId);
     if (c) c.delivering_until = null;
   });
 }
 
+type Tally = { sent: number; failed: number; retrying: number };
+
 /**
  * Sends what's due. Called after each action and by the daily cron. Each member's
- * events go one at a time, oldest first; if one has to wait for a retry, the ones
- * after it wait too, so the app sees them in order.
+ * events go to each place one at a time, oldest first; if one has to wait for a
+ * retry, the ones after it wait too, so the app sees them in order.
  */
-export async function deliverPending(personId?: string, limit = 100): Promise<{ sent: number; failed: number; retrying: number }> {
-  const app = appConfig();
-  const out = { sent: 0, failed: 0, retrying: 0 };
-  if (!app) return out;
-  const due = await pendingEvents(app.id, personId, limit);
-  const byPerson = new Map<string, SentEvent[]>();
-  for (const ev of due) byPerson.set(ev.person_id, [...(byPerson.get(ev.person_id) ?? []), ev]);
-  for (const [pid, events] of byPerson) {
-    if (!(await claim(pid, app.id))) continue; // someone else is sending for this member right now
+export async function deliverPending(personId?: string, limit = 100): Promise<Tally> {
+  const out: Tally = { sent: 0, failed: 0, retrying: 0 };
+  const add = (r: Tally) => {
+    out.sent += r.sent;
+    out.failed += r.failed;
+    out.retrying += r.retrying;
+  };
+  const due = await pendingEvents(personId, limit);
+  const groups = new Map<string, SentEvent[]>();
+  for (const ev of due) {
+    const k = `${ev.person_id} ${ev.app}`;
+    groups.set(k, [...(groups.get(k) ?? []), ev]);
+  }
+  const dests = new Map<string, Dest[]>();
+  for (const [k, events] of groups) {
+    const [pid, key] = k.split(" ");
+    if (!dests.has(pid)) dests.set(pid, await destinations(pid));
+    const d = dests.get(pid)!.find((x) => x.key === key);
+    if (!d || !(await claim(pid, d))) continue; // not connected any more, or someone else is sending right now
     try {
-      const r = await deliverFor(app, pid, events);
-      out.sent += r.sent;
-      out.failed += r.failed;
-      out.retrying += r.retrying;
+      const r = await deliverFor(d, events);
+      add(r);
       // More may have queued while we were sending.
       if (r.drained) {
-        const more = await pendingEvents(app.id, pid, limit);
-        if (more.length) {
-          const r2 = await deliverFor(app, pid, more);
-          out.sent += r2.sent;
-          out.failed += r2.failed;
-          out.retrying += r2.retrying;
-        }
+        const more = (await pendingEvents(pid, limit)).filter((e) => e.app === key);
+        if (more.length) add(await deliverFor(d, more));
       }
     } finally {
-      await release(pid, app.id);
+      await release(pid, d);
     }
   }
   return out;
 }
 
-async function post(app: AppConfig, token: string, ev: SentEvent) {
+async function post(d: Dest, ev: SentEvent) {
   const body = JSON.stringify(ev.payload);
-  const { ts, sig } = sign(app, body);
+  const { ts, sig } = signWith(d.secret, body);
   try {
-    const res = await fetch(app.eventsUrl, {
+    const res = await fetch(d.url, {
       method: "POST",
       headers: {
-        Authorization: `Bearer ${token}`,
+        ...(d.bearer ? { Authorization: `Bearer ${d.bearer}` } : {}),
         "Content-Type": "application/json",
+        "User-Agent": "ReadUpstream-Webhooks/1",
         "X-ReadUpstream-Event": ev.type,
         "X-ReadUpstream-Delivery": ev.id,
         "X-ReadUpstream-Timestamp": String(ts),
         "X-ReadUpstream-Signature": sig,
       },
       body,
+      redirect: "manual",
       signal: AbortSignal.timeout(10_000),
     });
     return {
@@ -479,22 +593,15 @@ async function post(app: AppConfig, token: string, ev: SentEvent) {
   }
 }
 
-async function deliverFor(app: AppConfig, personId: string, events: SentEvent[]) {
+async function deliverFor(d: Dest, events: SentEvent[]) {
   const out = { sent: 0, failed: 0, retrying: 0, drained: true };
-  const conn = await getConnection(personId, app.id);
-  if (!conn || conn.status !== "active") return { ...out, drained: false };
-  const token = openToken(app, conn.token_enc);
-  if (!token) {
-    await updateConnection(personId, app.id, { status: "needs_reconnect" });
-    return { ...out, drained: false };
-  }
   for (const ev of events) {
     if (ev.next_attempt_at > new Date().toISOString()) return { ...out, drained: false }; // still waiting to retry
-    let r = await post(app, token, ev);
+    let r = await post(d, ev);
     // The app is busy with this member's previous event: a short wait, then try again.
     for (let busy = 0; r.status === 429 && r.retryAfter > 0 && r.retryAfter <= 30 && busy < 3; busy++) {
       await new Promise((ok) => setTimeout(ok, r.retryAfter * 1000));
-      r = await post(app, token, ev);
+      r = await post(d, ev);
     }
     const { status, error, retryAfter } = r;
     const attempts = ev.attempts + 1;
@@ -503,9 +610,9 @@ async function deliverFor(app: AppConfig, personId: string, events: SentEvent[])
       out.sent++;
       continue;
     }
-    if (status === 401 || status === 403) {
+    if (d.kind === "env" && (status === 401 || status === 403)) {
       await markEvent(ev.id, { attempts, last_error: "The app says this link is no longer valid." });
-      await updateConnection(personId, app.id, { status: "needs_reconnect" });
+      await updateConnection(ev.person_id, d.key, { status: "needs_reconnect" });
       out.retrying++;
       return { ...out, drained: false };
     }
@@ -570,37 +677,36 @@ const UPCOMING_PER_CLUB = 3;
  * book changes), and meeting.cancelled for sent meetings that were deleted.
  */
 export async function syncUpcoming(personId: string): Promise<void> {
-  const app = appConfig();
-  if (!app) return;
-  const conn = await getConnection(personId, app.id);
-  if (!conn || conn.status !== "active" || !conn.topics.includes("clubs")) return;
+  const dests = (await destinations(personId)).filter((d) => d.topics.includes("clubs"));
+  if (!dests.length) return;
   const today = todayISO();
-  const sent = await sentDedupes(personId, app.id, "meeting.scheduled:");
-  const cancelled = await sentDedupes(personId, app.id, "meeting.cancelled:");
-  const live = new Set<string>();
-  const sentByMeeting = new Map<string, { club: string; number: number }>();
-  for (const k of sent) {
-    const [, meetingId, slug, number] = k.split(":");
-    if (meetingId && slug) sentByMeeting.set(meetingId, { club: slug, number: Number(number) });
-  }
-  for (const club of await myClubIds(personId)) {
-    const c = await getChapter(club.slug);
-    if (!c) continue;
-    for (const m of c.meetings) live.add(m.id);
-    if (conn.clubs_off.includes(c.id)) continue;
-    const next = c.meetings.filter((m) => m.date >= today && !m.imported).slice(0, UPCOMING_PER_CLUB);
-    for (const m of next) {
-      const dedupe = `meeting.scheduled:${m.id}:${c.slug}:${m.number}:${m.date}:${createHash("sha1").update(m.book_title ?? "").digest("hex").slice(0, 8)}`;
-      if (sent.has(dedupe)) continue;
-      await emit(personId, "meeting.scheduled", { club: clubShape(c), meeting: meetingShape(c, m) }, { dedupe, clubId: c.id });
+  const clubs = await myClubIds(personId);
+  const chapters = (await Promise.all(clubs.map((c) => getChapter(c.slug)))).filter((c): c is NonNullable<typeof c> => Boolean(c));
+  const live = new Set(chapters.flatMap((c) => c.meetings.map((m) => m.id)));
+  for (const d of dests) {
+    const sent = await sentDedupes(personId, d.key, "meeting.scheduled:");
+    const cancelled = await sentDedupes(personId, d.key, "meeting.cancelled:");
+    for (const c of chapters) {
+      if (d.clubsOff.includes(c.id)) continue;
+      const next = c.meetings.filter((m) => m.date >= today && !m.imported).slice(0, UPCOMING_PER_CLUB);
+      for (const m of next) {
+        const dedupe = `meeting.scheduled:${m.id}:${c.slug}:${m.number}:${m.date}:${createHash("sha1").update(m.book_title ?? "").digest("hex").slice(0, 8)}`;
+        if (sent.has(dedupe)) continue;
+        await emit(personId, "meeting.scheduled", { club: clubShape(c), meeting: meetingShape(c, m) }, { dedupe, clubId: c.id, only: d.key });
+      }
     }
-  }
-  // Meetings we told the app about that no longer exist.
-  for (const [meetingId, where] of sentByMeeting) {
-    if (live.has(meetingId) || cancelled.has(`meeting.cancelled:${meetingId}`)) continue;
-    const c = await getChapter(where.club);
-    if (!c || !(await myClubIds(personId)).some((x) => x.id === c.id)) continue;
-    await emit(personId, "meeting.cancelled", { club: clubShape(c), meeting: { id: meetingId, number: where.number } }, { dedupe: `meeting.cancelled:${meetingId}`, clubId: c.id });
+    // Meetings we told this app about that no longer exist.
+    const told = new Map<string, { club: string; number: number }>();
+    for (const k of sent) {
+      const [, meetingId, slug, number] = k.split(":");
+      if (meetingId && slug) told.set(meetingId, { club: slug, number: Number(number) });
+    }
+    for (const [meetingId, where] of told) {
+      if (live.has(meetingId) || cancelled.has(`meeting.cancelled:${meetingId}`)) continue;
+      const c = chapters.find((x) => x.slug === where.club);
+      if (!c) continue;
+      await emit(personId, "meeting.cancelled", { club: clubShape(c), meeting: { id: meetingId, number: where.number } }, { dedupe: `meeting.cancelled:${meetingId}`, clubId: c.id, only: d.key });
+    }
   }
 }
 
@@ -617,7 +723,7 @@ export async function backfill(personId: string): Promise<number> {
   for (const club of await myClubIds(personId)) {
     const c = await getChapter(club.slug);
     if (!c) continue;
-    const opts = { backfill: true, clubId: c.id };
+    const opts = { backfill: true, clubId: c.id, only: app.id };
     await emit(personId, "club.joined", { club: clubShape(c), role: club.role }, { ...opts, dedupe: `club.joined:${c.id}:${club.role}` });
     for (const m of c.meetings) {
       const h = history[m.id];
@@ -646,20 +752,21 @@ export async function backfill(personId: string): Promise<number> {
 
 /** Daily cron: upcoming meetings for everyone connected, then anything due. */
 export async function dailyConnections() {
+  const people = new Set<string>();
   const app = appConfig();
-  if (!app) return { status: "off" };
-  for (const c of await activeConnections(app.id)) {
-    await syncUpcoming(c.person_id).catch((e) => console.error("connections sync", e));
-  }
-  return deliverPending(undefined, 1000);
+  if (app) for (const c of await activeConnections(app.id)) people.add(c.person_id);
+  for (const { g } of await webhookGrants()) people.add(g.person_id);
+  for (const pid of people) await syncUpcoming(pid).catch((e) => console.error("connections sync", e));
+  const db = serviceClient();
+  if (db) await db.from("api_hits").delete().lt("minute", new Date(Date.now() - 86_400_000).toISOString());
+  return { people: people.size, ...(await deliverPending(undefined, 1000)) };
 }
 
 // ---------- Hooks used by the rest of the site ----------
 
 /** For hooks that only know ids: the club and meeting shapes, if the member is connected. */
 async function meetingContext(personId: string, slug: string, meetingId: string) {
-  const app = appConfig();
-  if (!app || !(await getConnection(personId, app.id))) return null;
+  if (!(await destinations(personId)).length) return null;
   const c = await getChapter(slug);
   const m = c?.meetings.find((x) => x.id === meetingId);
   if (!c || !m) return null;
@@ -687,8 +794,7 @@ export async function trackMeeting(
 
 export async function trackMembership(personId: string, chapterId: string, change: { role: "organizer" | "member" } | "left") {
   try {
-    const app = appConfig();
-    if (!app || !(await getConnection(personId, app.id))) return;
+    if (!(await destinations(personId)).length) return;
     const db = serviceClient();
     const slug = db
       ? ((await db.from("chapters").select("slug").eq("id", chapterId).maybeSingle()).data as { slug: string } | null)?.slug
@@ -708,11 +814,9 @@ export async function trackMembership(personId: string, chapterId: string, chang
 /** A signed-in member replied to a marathon invite. Replies don't need an account, so only these sync. */
 export async function trackMarathonReply(slug: string, dates: Record<string, "yes" | "maybe" | "no">) {
   try {
-    const app = appConfig();
-    if (!app) return;
     const { currentPerson } = await import("./members");
     const me = await currentPerson();
-    if (!me || !(await getConnection(me.id, app.id))) return;
+    if (!me || !(await destinations(me.id)).length) return;
     const { getEvent } = await import("./marathon-events");
     const { getMarathon } = await import("./marathons");
     const e = await getEvent(slug);
