@@ -1,0 +1,691 @@
+{
+ "slug": "siddhartha",
+ "source": {
+  "name": "Project Gutenberg",
+  "id": 2500,
+  "title": "Siddhartha",
+  "url": "https://www.gutenberg.org/ebooks/2500"
+ },
+ "method": "full-text",
+ "auto": true,
+ "role": "page",
+ "label": null,
+ "words": 39320,
+ "sentences": 1831,
+ "hours_silent": 2.6,
+ "hours_aloud": 4.4,
+ "difficulty": {
+  "fk_grade": 8.8,
+  "words_per_sentence": 21.5,
+  "median_sentence": 17,
+  "long_sentence_share": 0.121,
+  "syllables_per_word": 1.36
+ },
+ "sentence_hist": [
+  0.1043,
+  0.1808,
+  0.1638,
+  0.1431,
+  0.106,
+  0.0792,
+  0.1125,
+  0.0541,
+  0.0563
+ ],
+ "dialogue_share": 0.328,
+ "generated": "2026-12-10",
+ "vocabulary": {
+  "unique_words": 3597,
+  "ttr_1000": 0.371,
+  "rare_share": 0.0394,
+  "distinctive": [
+   {
+    "w": "ferryman",
+    "n": 33
+   },
+   {
+    "w": "exalted",
+    "n": 39
+   },
+   {
+    "w": "childlike",
+    "n": 22
+   },
+   {
+    "w": "ferried",
+    "n": 8
+   },
+   {
+    "w": "oneness",
+    "n": 13
+   },
+   {
+    "w": "innermost",
+    "n": 11
+   },
+   {
+    "w": "teachings",
+    "n": 78
+   },
+   {
+    "w": "tiredness",
+    "n": 11
+   },
+   {
+    "w": "venerable",
+    "n": 21
+   },
+   {
+    "w": "motionless",
+    "n": 9
+   },
+   {
+    "w": "foolishness",
+    "n": 11
+   },
+   {
+    "w": "exclaimed",
+    "n": 10
+   },
+   {
+    "w": "perfected",
+    "n": 12
+   },
+   {
+    "w": "flowed",
+    "n": 11
+   },
+   {
+    "w": "pilgrimage",
+    "n": 15
+   },
+   {
+    "w": "silently",
+    "n": 18
+   },
+   {
+    "w": "wrinkles",
+    "n": 9
+   },
+   {
+    "w": "thirst",
+    "n": 18
+   },
+   {
+    "w": "monks",
+    "n": 20
+   },
+   {
+    "w": "bowed",
+    "n": 8
+   },
+   {
+    "w": "brightly",
+    "n": 10
+   },
+   {
+    "w": "pilgrim",
+    "n": 8
+   },
+   {
+    "w": "nodded",
+    "n": 8
+   },
+   {
+    "w": "robe",
+    "n": 10
+   }
+  ],
+  "words_to_know": [
+   {
+    "w": "exalted",
+    "n": 39
+   },
+   {
+    "w": "ferryman",
+    "n": 33
+   },
+   {
+    "w": "childlike",
+    "n": 22
+   },
+   {
+    "w": "venerable",
+    "n": 21
+   },
+   {
+    "w": "oneness",
+    "n": 13
+   },
+   {
+    "w": "tiredness",
+    "n": 11
+   },
+   {
+    "w": "innermost",
+    "n": 11
+   },
+   {
+    "w": "foolishness",
+    "n": 11
+   },
+   {
+    "w": "exclaimed",
+    "n": 10
+   },
+   {
+    "w": "motionless",
+    "n": 9
+   },
+   {
+    "w": "ferried",
+    "n": 8
+   },
+   {
+    "w": "yearning",
+    "n": 7
+   },
+   {
+    "w": "ascetic",
+    "n": 7
+   },
+   {
+    "w": "wondrous",
+    "n": 6
+   },
+   {
+    "w": "mockery",
+    "n": 6
+   },
+   {
+    "w": "cheerfulness",
+    "n": 6
+   },
+   {
+    "w": "breathed",
+    "n": 6
+   },
+   {
+    "w": "awoken",
+    "n": 6
+   },
+   {
+    "w": "attentively",
+    "n": 6
+   },
+   {
+    "w": "veneration",
+    "n": 5
+   },
+   {
+    "w": "sloth",
+    "n": 5
+   },
+   {
+    "w": "numbing",
+    "n": 5
+   },
+   {
+    "w": "feats",
+    "n": 5
+   },
+   {
+    "w": "emptiness",
+    "n": 5
+   },
+   {
+    "w": "destitute",
+    "n": 5
+   },
+   {
+    "w": "astonishment",
+    "n": 5
+   },
+   {
+    "w": "ascetics",
+    "n": 5
+   },
+   {
+    "w": "wisest",
+    "n": 4
+   },
+   {
+    "w": "shone",
+    "n": 4
+   },
+   {
+    "w": "scolding",
+    "n": 4
+   }
+  ]
+ },
+ "chapters": [
+  {
+   "n": 1,
+   "label": "Whole book",
+   "title": null,
+   "words": 39320,
+   "aloud_min": 262,
+   "silent_min": 157
+  }
+ ],
+ "first_line": "In the shade of the house, in the sunshine of the riverbank near the boats, in the shade of the Sal-wood forest, in the shade of the fig tree is where Siddhartha grew up, the handsome son of the Brahman, the young falcon, together with his friend Govinda, son of a Brahman.",
+ "arc": {
+  "points": [
+   1.269,
+   0.947,
+   0.603,
+   0.322,
+   0.107,
+   -0.325,
+   -0.661,
+   -0.891,
+   -1.025,
+   -1.011,
+   -0.877,
+   -0.624,
+   -0.329,
+   -0.079,
+   0.168,
+   0.384,
+   0.528,
+   0.613,
+   0.554,
+   0.475,
+   0.353,
+   0.226,
+   0.188,
+   0.118,
+   0.082,
+   0.109,
+   0.186,
+   0.372,
+   0.524,
+   0.68,
+   0.794,
+   0.84,
+   0.892,
+   0.951,
+   0.963,
+   0.922,
+   0.8,
+   0.722,
+   0.68,
+   0.665,
+   0.652,
+   0.599,
+   0.453,
+   0.25,
+   0.058,
+   -0.09,
+   -0.317,
+   -0.661,
+   -1.094,
+   -1.508,
+   -1.857,
+   -2.11,
+   -2.238,
+   -2.313,
+   -2.385,
+   -2.365,
+   -2.217,
+   -1.897,
+   -1.535,
+   -1.136,
+   -0.775,
+   -0.484,
+   -0.214,
+   0.029,
+   0.253,
+   0.447,
+   0.527,
+   0.536,
+   0.432,
+   0.315,
+   0.22,
+   0.053,
+   -0.092,
+   -0.305,
+   -0.507,
+   -0.71,
+   -0.838,
+   -0.85,
+   -0.853,
+   -0.842,
+   -0.786,
+   -0.735,
+   -0.57,
+   -0.42,
+   -0.179,
+   -0.043,
+   0.054,
+   0.192,
+   0.313,
+   0.488,
+   0.666,
+   0.869,
+   1.085,
+   1.241,
+   1.547,
+   1.789,
+   1.918,
+   2.08,
+   2.226,
+   2.42
+  ],
+  "chapter_marks": [
+   0.0
+  ],
+  "method": "VADER sentence sentiment, 100 equal slices, smoothed, z-scored"
+ },
+ "cast": {
+  "nodes": [
+   {
+    "id": "Siddhartha",
+    "mentions": 404,
+    "first_chapter": 1,
+    "by_chapter": [
+     404
+    ]
+   },
+   {
+    "id": "Govinda",
+    "mentions": 145,
+    "first_chapter": 1,
+    "by_chapter": [
+     145
+    ]
+   },
+   {
+    "id": "Kamala",
+    "mentions": 82,
+    "first_chapter": 1,
+    "by_chapter": [
+     82
+    ]
+   },
+   {
+    "id": "Vasudeva",
+    "mentions": 70,
+    "first_chapter": 1,
+    "by_chapter": [
+     70
+    ]
+   },
+   {
+    "id": "Samana",
+    "mentions": 63,
+    "first_chapter": 1,
+    "by_chapter": [
+     63
+    ]
+   },
+   {
+    "id": "Buddha",
+    "mentions": 55,
+    "first_chapter": 1,
+    "by_chapter": [
+     55
+    ]
+   },
+   {
+    "id": "Brahman",
+    "mentions": 48,
+    "first_chapter": 1,
+    "by_chapter": [
+     48
+    ]
+   },
+   {
+    "id": "Gotama",
+    "mentions": 46,
+    "first_chapter": 1,
+    "by_chapter": [
+     46
+    ]
+   },
+   {
+    "id": "Samanas",
+    "mentions": 42,
+    "first_chapter": 1,
+    "by_chapter": [
+     42
+    ]
+   },
+   {
+    "id": "Kamaswami",
+    "mentions": 31,
+    "first_chapter": 1,
+    "by_chapter": [
+     31
+    ]
+   },
+   {
+    "id": "Brahmans",
+    "mentions": 24,
+    "first_chapter": 1,
+    "by_chapter": [
+     24
+    ]
+   }
+  ],
+  "edges": [
+   {
+    "a": "Govinda",
+    "b": "Siddhartha",
+    "w": 66
+   },
+   {
+    "a": "Kamala",
+    "b": "Siddhartha",
+    "w": 36
+   },
+   {
+    "a": "Samana",
+    "b": "Siddhartha",
+    "w": 34
+   },
+   {
+    "a": "Siddhartha",
+    "b": "Vasudeva",
+    "w": 34
+   },
+   {
+    "a": "Brahman",
+    "b": "Siddhartha",
+    "w": 31
+   },
+   {
+    "a": "Samanas",
+    "b": "Siddhartha",
+    "w": 29
+   },
+   {
+    "a": "Gotama",
+    "b": "Siddhartha",
+    "w": 20
+   },
+   {
+    "a": "Govinda",
+    "b": "Samanas",
+    "w": 18
+   },
+   {
+    "a": "Buddha",
+    "b": "Gotama",
+    "w": 18
+   },
+   {
+    "a": "Buddha",
+    "b": "Siddhartha",
+    "w": 17
+   },
+   {
+    "a": "Buddha",
+    "b": "Govinda",
+    "w": 16
+   },
+   {
+    "a": "Gotama",
+    "b": "Govinda",
+    "w": 15
+   },
+   {
+    "a": "Kamala",
+    "b": "Samana",
+    "w": 13
+   },
+   {
+    "a": "Kamaswami",
+    "b": "Siddhartha",
+    "w": 12
+   },
+   {
+    "a": "Brahmans",
+    "b": "Siddhartha",
+    "w": 11
+   },
+   {
+    "a": "Samana",
+    "b": "Samanas",
+    "w": 10
+   },
+   {
+    "a": "Brahman",
+    "b": "Govinda",
+    "w": 9
+   },
+   {
+    "a": "Govinda",
+    "b": "Samana",
+    "w": 8
+   },
+   {
+    "a": "Brahmans",
+    "b": "Samanas",
+    "w": 8
+   },
+   {
+    "a": "Gotama",
+    "b": "Samanas",
+    "w": 8
+   },
+   {
+    "a": "Kamala",
+    "b": "Kamaswami",
+    "w": 8
+   },
+   {
+    "a": "Brahmans",
+    "b": "Govinda",
+    "w": 7
+   },
+   {
+    "a": "Brahman",
+    "b": "Samana",
+    "w": 7
+   },
+   {
+    "a": "Buddha",
+    "b": "Samanas",
+    "w": 6
+   },
+   {
+    "a": "Kamaswami",
+    "b": "Samana",
+    "w": 6
+   },
+   {
+    "a": "Brahman",
+    "b": "Buddha",
+    "w": 5
+   },
+   {
+    "a": "Brahman",
+    "b": "Kamala",
+    "w": 5
+   },
+   {
+    "a": "Gotama",
+    "b": "Kamala",
+    "w": 5
+   },
+   {
+    "a": "Brahmans",
+    "b": "Samana",
+    "w": 4
+   },
+   {
+    "a": "Brahmans",
+    "b": "Buddha",
+    "w": 4
+   },
+   {
+    "a": "Brahman",
+    "b": "Samanas",
+    "w": 4
+   },
+   {
+    "a": "Kamala",
+    "b": "Samanas",
+    "w": 4
+   },
+   {
+    "a": "Brahman",
+    "b": "Brahmans",
+    "w": 3
+   },
+   {
+    "a": "Brahman",
+    "b": "Gotama",
+    "w": 3
+   },
+   {
+    "a": "Brahman",
+    "b": "Kamaswami",
+    "w": 3
+   },
+   {
+    "a": "Govinda",
+    "b": "Kamala",
+    "w": 3
+   },
+   {
+    "a": "Buddha",
+    "b": "Kamala",
+    "w": 3
+   },
+   {
+    "a": "Brahmans",
+    "b": "Gotama",
+    "w": 2
+   },
+   {
+    "a": "Brahmans",
+    "b": "Kamaswami",
+    "w": 2
+   },
+   {
+    "a": "Gotama",
+    "b": "Kamaswami",
+    "w": 2
+   },
+   {
+    "a": "Kamaswami",
+    "b": "Samanas",
+    "w": 2
+   },
+   {
+    "a": "Brahman",
+    "b": "Vasudeva",
+    "w": 2
+   },
+   {
+    "a": "Kamala",
+    "b": "Vasudeva",
+    "w": 2
+   }
+  ],
+  "method": "Name mentions; two characters are linked when named in the same paragraph (2+ times). Names found automatically: the most-named capitalised words, which can include places."
+ }
+}

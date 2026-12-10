@@ -1,0 +1,484 @@
+{
+ "slug": "philosophy-and-civilization",
+ "source": {
+  "name": "HathiTrust",
+  "id": "mdp.39015003848788",
+  "title": "Philosophy and civilization /",
+  "url": "https://babel.hathitrust.org/cgi/pt?id=mdp.39015003848788",
+  "edition": "1931"
+ },
+ "method": "word-counts",
+ "auto": true,
+ "role": "page",
+ "label": null,
+ "words": 110951,
+ "sentences": 4516,
+ "pages": 342,
+ "hours_silent": 7.4,
+ "hours_aloud": 12.3,
+ "difficulty": {
+  "fk_grade": 13.5,
+  "words_per_sentence": 24.6,
+  "median_sentence": null,
+  "long_sentence_share": null,
+  "syllables_per_word": 1.65
+ },
+ "dialogue_share": null,
+ "generated": "2026-12-10",
+ "vocabulary": {
+  "unique_words": 7958,
+  "ttr_1000": 0.401,
+  "rare_share": 0.0282,
+  "distinctive": [
+   {
+    "w": "specifiable",
+    "n": 10
+   },
+   {
+    "w": "antecedently",
+    "n": 11
+   },
+   {
+    "w": "instrumentalism",
+    "n": 11
+   },
+   {
+    "w": "contiguity",
+    "n": 13
+   },
+   {
+    "w": "philosophic",
+    "n": 48
+   },
+   {
+    "w": "quale",
+    "n": 10
+   },
+   {
+    "w": "predication",
+    "n": 11
+   },
+   {
+    "w": "behaviorists",
+    "n": 9
+   },
+   {
+    "w": "potentiality",
+    "n": 18
+   },
+   {
+    "w": "existences",
+    "n": 17
+   },
+   {
+    "w": "esthetic",
+    "n": 24
+   },
+   {
+    "w": "behaviorism",
+    "n": 12
+   },
+   {
+    "w": "potentialities",
+    "n": 10
+   },
+   {
+    "w": "psychical",
+    "n": 18
+   },
+   {
+    "w": "syllogism",
+    "n": 10
+   },
+   {
+    "w": "antecedent",
+    "n": 30
+   },
+   {
+    "w": "existentially",
+    "n": 8
+   },
+   {
+    "w": "teleological",
+    "n": 10
+   },
+   {
+    "w": "determinate",
+    "n": 12
+   },
+   {
+    "w": "actualized",
+    "n": 8
+   },
+   {
+    "w": "ecclesiastic",
+    "n": 8
+   },
+   {
+    "w": "epistemological",
+    "n": 19
+   },
+   {
+    "w": "furnishes",
+    "n": 8
+   },
+   {
+    "w": "behaviorist",
+    "n": 8
+   }
+  ],
+  "words_to_know": [
+   {
+    "w": "philosophic",
+    "n": 48
+   },
+   {
+    "w": "pragmatism",
+    "n": 37
+   },
+   {
+    "w": "conceptions",
+    "n": 32
+   },
+   {
+    "w": "antecedent",
+    "n": 30
+   },
+   {
+    "w": "signifies",
+    "n": 27
+   },
+   {
+    "w": "propositions",
+    "n": 26
+   },
+   {
+    "w": "metaphysical",
+    "n": 25
+   },
+   {
+    "w": "inference",
+    "n": 25
+   },
+   {
+    "w": "esthetic",
+    "n": 24
+   },
+   {
+    "w": "signify",
+    "n": 19
+   },
+   {
+    "w": "epistemological",
+    "n": 19
+   },
+   {
+    "w": "sensations",
+    "n": 18
+   },
+   {
+    "w": "psychical",
+    "n": 18
+   },
+   {
+    "w": "potentiality",
+    "n": 18
+   },
+   {
+    "w": "idealism",
+    "n": 17
+   },
+   {
+    "w": "existences",
+    "n": 17
+   },
+   {
+    "w": "inferred",
+    "n": 16
+   },
+   {
+    "w": "metaphysics",
+    "n": 15
+   },
+   {
+    "w": "individuality",
+    "n": 15
+   },
+   {
+    "w": "foresight",
+    "n": 14
+   },
+   {
+    "w": "indeterminate",
+    "n": 13
+   },
+   {
+    "w": "fictitious",
+    "n": 13
+   },
+   {
+    "w": "assimilation",
+    "n": 13
+   },
+   {
+    "w": "priori",
+    "n": 12
+   },
+   {
+    "w": "philosophies",
+    "n": 12
+   },
+   {
+    "w": "perceiving",
+    "n": 12
+   },
+   {
+    "w": "fallacy",
+    "n": 12
+   },
+   {
+    "w": "extraneous",
+    "n": 12
+   },
+   {
+    "w": "empiricism",
+    "n": 12
+   },
+   {
+    "w": "dialectic",
+    "n": 12
+   }
+  ]
+ },
+ "arc": {
+  "points": [
+   1.551,
+   1.576,
+   1.578,
+   1.608,
+   1.597,
+   1.594,
+   1.516,
+   1.407,
+   1.239,
+   1.018,
+   0.802,
+   0.584,
+   0.277,
+   0.015,
+   -0.258,
+   -0.45,
+   -0.615,
+   -0.726,
+   -0.812,
+   -0.923,
+   -1.066,
+   -1.121,
+   -1.19,
+   -1.226,
+   -1.301,
+   -1.371,
+   -1.455,
+   -1.469,
+   -1.437,
+   -1.265,
+   -1.071,
+   -0.886,
+   -0.663,
+   -0.361,
+   -0.068,
+   0.209,
+   0.399,
+   0.55,
+   0.571,
+   0.528,
+   0.488,
+   0.394,
+   0.268,
+   0.136,
+   0.021,
+   -0.074,
+   -0.145,
+   -0.157,
+   -0.131,
+   -0.116,
+   -0.139,
+   -0.254,
+   -0.328,
+   -0.387,
+   -0.44,
+   -0.472,
+   -0.581,
+   -0.731,
+   -0.847,
+   -0.886,
+   -0.816,
+   -0.796,
+   -0.823,
+   -0.841,
+   -0.868,
+   -0.811,
+   -0.742,
+   -0.703,
+   -0.689,
+   -0.723,
+   -0.75,
+   -0.784,
+   -0.826,
+   -0.892,
+   -0.986,
+   -1.015,
+   -0.944,
+   -0.832,
+   -0.65,
+   -0.382,
+   0.02,
+   0.483,
+   0.993,
+   1.462,
+   1.834,
+   2.07,
+   2.24,
+   2.3,
+   2.239,
+   2.034,
+   1.733,
+   1.341,
+   1.026,
+   0.745,
+   0.516,
+   0.291,
+   0.153,
+   0.037,
+   -0.048,
+   -0.098
+  ],
+  "chapter_marks": [],
+  "method": "VADER word sentiment on each page's word counts (no text), 100 equal slices, smoothed, z-scored"
+ },
+ "cast": {
+  "nodes": [
+   {
+    "id": "James",
+    "mentions": 48,
+    "first_chapter": 1,
+    "by_chapter": [
+     41,
+     0,
+     1,
+     1,
+     2,
+     0,
+     1,
+     1,
+     0,
+     1
+    ]
+   },
+   {
+    "id": "Bergson",
+    "mentions": 42,
+    "first_chapter": 3,
+    "by_chapter": [
+     0,
+     0,
+     1,
+     0,
+     0,
+     3,
+     37,
+     0,
+     0,
+     1
+    ]
+   },
+   {
+    "id": "Peirce",
+    "mentions": 28,
+    "first_chapter": 1,
+    "by_chapter": [
+     25,
+     0,
+     0,
+     0,
+     2,
+     0,
+     0,
+     0,
+     0,
+     1
+    ]
+   },
+   {
+    "id": "Kant",
+    "mentions": 19,
+    "first_chapter": 1,
+    "by_chapter": [
+     9,
+     0,
+     1,
+     0,
+     2,
+     0,
+     0,
+     0,
+     6,
+     1
+    ]
+   },
+   {
+    "id": "Locke",
+    "mentions": 17,
+    "first_chapter": 1,
+    "by_chapter": [
+     3,
+     0,
+     0,
+     1,
+     2,
+     4,
+     0,
+     0,
+     6,
+     1
+    ]
+   },
+   {
+    "id": "Maitland",
+    "mentions": 17,
+    "first_chapter": 5,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     0,
+     16,
+     0,
+     0,
+     0,
+     0,
+     1
+    ]
+   }
+  ],
+  "edges": [
+   {
+    "a": "James",
+    "b": "Peirce",
+    "w": 7
+   },
+   {
+    "a": "James",
+    "b": "Kant",
+    "w": 4
+   },
+   {
+    "a": "Kant",
+    "b": "Peirce",
+    "w": 3
+   }
+  ],
+  "slices": 10,
+  "method": "The most-named proper nouns in HathiTrust's per-page word counts (can include places). Two are linked when named on the same page 3+ times. Columns are tenths of the book."
+ }
+}

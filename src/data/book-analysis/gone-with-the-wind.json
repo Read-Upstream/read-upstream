@@ -1,0 +1,901 @@
+{
+ "slug": "gone-with-the-wind",
+ "source": {
+  "name": "HathiTrust",
+  "id": "dul1.ark:/13960/t3fz3mq09",
+  "title": "Gone with the wind.",
+  "url": "https://babel.hathitrust.org/cgi/pt?id=dul1.ark:/13960/t3fz3mq09",
+  "edition": "1936"
+ },
+ "method": "word-counts",
+ "auto": true,
+ "role": "page",
+ "label": null,
+ "words": 426294,
+ "sentences": 28449,
+ "pages": 1038,
+ "hours_silent": 28.4,
+ "hours_aloud": 47.4,
+ "difficulty": {
+  "fk_grade": 5.8,
+  "words_per_sentence": 15.0,
+  "median_sentence": null,
+  "long_sentence_share": null,
+  "syllables_per_word": 1.32
+ },
+ "dialogue_share": null,
+ "generated": "2026-12-10",
+ "vocabulary": {
+  "unique_words": 18587,
+  "ttr_1000": 0.426,
+  "rare_share": 0.0432,
+  "distinctive": [
+   {
+    "w": "hyah",
+    "n": 38
+   },
+   {
+    "w": "gwine",
+    "n": 69
+   },
+   {
+    "w": "affer",
+    "n": 15
+   },
+   {
+    "w": "darkies",
+    "n": 87
+   },
+   {
+    "w": "ingly",
+    "n": 9
+   },
+   {
+    "w": "ened",
+    "n": 17
+   },
+   {
+    "w": "effen",
+    "n": 10
+   },
+   {
+    "w": "unwomanly",
+    "n": 12
+   },
+   {
+    "w": "carpetbag",
+    "n": 13
+   },
+   {
+    "w": "alius",
+    "n": 9
+   },
+   {
+    "w": "darky",
+    "n": 36
+   },
+   {
+    "w": "hawse",
+    "n": 15
+   },
+   {
+    "w": "whut",
+    "n": 72
+   },
+   {
+    "w": "sech",
+    "n": 14
+   },
+   {
+    "w": "daid",
+    "n": 8
+   },
+   {
+    "w": "aimin",
+    "n": 10
+   },
+   {
+    "w": "tiredly",
+    "n": 18
+   },
+   {
+    "w": "chaperons",
+    "n": 8
+   },
+   {
+    "w": "sumpin",
+    "n": 11
+   },
+   {
+    "w": "embar",
+    "n": 8
+   },
+   {
+    "w": "doan",
+    "n": 80
+   },
+   {
+    "w": "bizness",
+    "n": 15
+   },
+   {
+    "w": "whar",
+    "n": 16
+   },
+   {
+    "w": "gittin",
+    "n": 12
+   }
+  ],
+  "words_to_know": [
+   {
+    "w": "negroes",
+    "n": 124
+   },
+   {
+    "w": "niggers",
+    "n": 51
+   },
+   {
+    "w": "convicts",
+    "n": 50
+   },
+   {
+    "w": "leaped",
+    "n": 39
+   },
+   {
+    "w": "mules",
+    "n": 38
+   },
+   {
+    "w": "hurried",
+    "n": 38
+   },
+   {
+    "w": "indignation",
+    "n": 37
+   },
+   {
+    "w": "bosom",
+    "n": 35
+   },
+   {
+    "w": "sighed",
+    "n": 34
+   },
+   {
+    "w": "hooves",
+    "n": 34
+   },
+   {
+    "w": "clutched",
+    "n": 34
+   },
+   {
+    "w": "beaux",
+    "n": 34
+   },
+   {
+    "w": "nuthin",
+    "n": 33
+   },
+   {
+    "w": "bewildered",
+    "n": 33
+   },
+   {
+    "w": "trembling",
+    "n": 32
+   },
+   {
+    "w": "handkerchief",
+    "n": 32
+   },
+   {
+    "w": "clutching",
+    "n": 31
+   },
+   {
+    "w": "ragged",
+    "n": 30
+   },
+   {
+    "w": "coldly",
+    "n": 30
+   },
+   {
+    "w": "puzzled",
+    "n": 27
+   },
+   {
+    "w": "stillness",
+    "n": 26
+   },
+   {
+    "w": "shawl",
+    "n": 26
+   },
+   {
+    "w": "indignantly",
+    "n": 25
+   },
+   {
+    "w": "indignant",
+    "n": 25
+   },
+   {
+    "w": "grinned",
+    "n": 25
+   },
+   {
+    "w": "overseer",
+    "n": 24
+   },
+   {
+    "w": "jerked",
+    "n": 23
+   },
+   {
+    "w": "timid",
+    "n": 22
+   },
+   {
+    "w": "sawmill",
+    "n": 22
+   },
+   {
+    "w": "peering",
+    "n": 22
+   }
+  ]
+ },
+ "arc": {
+  "points": [
+   1.804,
+   1.847,
+   1.884,
+   1.886,
+   1.881,
+   1.859,
+   1.799,
+   1.717,
+   1.662,
+   1.595,
+   1.498,
+   1.359,
+   1.247,
+   1.14,
+   1.073,
+   1.004,
+   0.925,
+   0.83,
+   0.712,
+   0.54,
+   0.411,
+   0.3,
+   0.163,
+   0.026,
+   -0.125,
+   -0.265,
+   -0.472,
+   -0.677,
+   -0.788,
+   -0.917,
+   -1.124,
+   -1.307,
+   -1.493,
+   -1.673,
+   -1.825,
+   -1.9,
+   -1.934,
+   -2.006,
+   -2.034,
+   -1.983,
+   -1.913,
+   -1.788,
+   -1.621,
+   -1.464,
+   -1.308,
+   -1.148,
+   -0.926,
+   -0.752,
+   -0.576,
+   -0.402,
+   -0.241,
+   -0.101,
+   0.085,
+   0.266,
+   0.399,
+   0.424,
+   0.458,
+   0.453,
+   0.429,
+   0.37,
+   0.276,
+   0.115,
+   -0.03,
+   -0.126,
+   -0.174,
+   -0.216,
+   -0.222,
+   -0.247,
+   -0.303,
+   -0.346,
+   -0.393,
+   -0.47,
+   -0.539,
+   -0.577,
+   -0.567,
+   -0.572,
+   -0.542,
+   -0.439,
+   -0.271,
+   -0.084,
+   0.135,
+   0.315,
+   0.464,
+   0.517,
+   0.544,
+   0.551,
+   0.528,
+   0.466,
+   0.406,
+   0.292,
+   0.205,
+   0.141,
+   0.129,
+   0.149,
+   0.198,
+   0.237,
+   0.243,
+   0.251,
+   0.307,
+   0.362
+  ],
+  "chapter_marks": [],
+  "method": "VADER word sentiment on each page's word counts (no text), 100 equal slices, smoothed, z-scored"
+ },
+ "cast": {
+  "nodes": [
+   {
+    "id": "Scarlett",
+    "mentions": 2728,
+    "first_chapter": 1,
+    "by_chapter": [
+     270,
+     288,
+     218,
+     332,
+     374,
+     248,
+     232,
+     255,
+     265,
+     246
+    ]
+   },
+   {
+    "id": "Melanie",
+    "mentions": 1013,
+    "first_chapter": 1,
+    "by_chapter": [
+     40,
+     96,
+     143,
+     162,
+     133,
+     18,
+     13,
+     167,
+     80,
+     161
+    ]
+   },
+   {
+    "id": "Ashley",
+    "mentions": 965,
+    "first_chapter": 1,
+    "by_chapter": [
+     96,
+     78,
+     142,
+     38,
+     56,
+     48,
+     104,
+     141,
+     114,
+     148
+    ]
+   },
+   {
+    "id": "Rhett",
+    "mentions": 928,
+    "first_chapter": 1,
+    "by_chapter": [
+     9,
+     24,
+     106,
+     60,
+     5,
+     94,
+     37,
+     103,
+     284,
+     206
+    ]
+   },
+   {
+    "id": "Tara",
+    "mentions": 507,
+    "first_chapter": 1,
+    "by_chapter": [
+     36,
+     30,
+     18,
+     87,
+     111,
+     83,
+     64,
+     31,
+     25,
+     22
+    ]
+   },
+   {
+    "id": "Atlanta",
+    "mentions": 449,
+    "first_chapter": 1,
+    "by_chapter": [
+     15,
+     63,
+     77,
+     58,
+     35,
+     44,
+     55,
+     44,
+     38,
+     20
+    ]
+   },
+   {
+    "id": "Mammy",
+    "mentions": 428,
+    "first_chapter": 1,
+    "by_chapter": [
+     96,
+     21,
+     0,
+     41,
+     38,
+     84,
+     6,
+     16,
+     68,
+     58
+    ]
+   },
+   {
+    "id": "Gerald",
+    "mentions": 388,
+    "first_chapter": 1,
+    "by_chapter": [
+     198,
+     61,
+     8,
+     40,
+     35,
+     6,
+     21,
+     8,
+     4,
+     7
+    ]
+   },
+   {
+    "id": "Ellen",
+    "mentions": 351,
+    "first_chapter": 1,
+    "by_chapter": [
+     125,
+     39,
+     17,
+     55,
+     43,
+     25,
+     19,
+     7,
+     13,
+     8
+    ]
+   },
+   {
+    "id": "Pitty",
+    "mentions": 327,
+    "first_chapter": 1,
+    "by_chapter": [
+     2,
+     36,
+     56,
+     24,
+     23,
+     62,
+     25,
+     46,
+     19,
+     34
+    ]
+   },
+   {
+    "id": "Melly",
+    "mentions": 316,
+    "first_chapter": 1,
+    "by_chapter": [
+     6,
+     57,
+     31,
+     27,
+     43,
+     8,
+     14,
+     23,
+     37,
+     70
+    ]
+   },
+   {
+    "id": "Wade",
+    "mentions": 250,
+    "first_chapter": 2,
+    "by_chapter": [
+     0,
+     17,
+     11,
+     56,
+     44,
+     5,
+     9,
+     6,
+     81,
+     21
+    ]
+   }
+  ],
+  "edges": [
+   {
+    "a": "Melanie",
+    "b": "Scarlett",
+    "w": 358
+   },
+   {
+    "a": "Ashley",
+    "b": "Scarlett",
+    "w": 321
+   },
+   {
+    "a": "Rhett",
+    "b": "Scarlett",
+    "w": 288
+   },
+   {
+    "a": "Scarlett",
+    "b": "Tara",
+    "w": 267
+   },
+   {
+    "a": "Atlanta",
+    "b": "Scarlett",
+    "w": 222
+   },
+   {
+    "a": "Ashley",
+    "b": "Melanie",
+    "w": 206
+   },
+   {
+    "a": "Pitty",
+    "b": "Scarlett",
+    "w": 158
+   },
+   {
+    "a": "Ellen",
+    "b": "Scarlett",
+    "w": 151
+   },
+   {
+    "a": "Melly",
+    "b": "Scarlett",
+    "w": 150
+   },
+   {
+    "a": "Mammy",
+    "b": "Scarlett",
+    "w": 149
+   },
+   {
+    "a": "Gerald",
+    "b": "Scarlett",
+    "w": 137
+   },
+   {
+    "a": "Ashley",
+    "b": "Rhett",
+    "w": 123
+   },
+   {
+    "a": "Melanie",
+    "b": "Tara",
+    "w": 122
+   },
+   {
+    "a": "Melanie",
+    "b": "Rhett",
+    "w": 122
+   },
+   {
+    "a": "Scarlett",
+    "b": "Wade",
+    "w": 117
+   },
+   {
+    "a": "Melanie",
+    "b": "Melly",
+    "w": 111
+   },
+   {
+    "a": "Ashley",
+    "b": "Tara",
+    "w": 111
+   },
+   {
+    "a": "Melanie",
+    "b": "Pitty",
+    "w": 102
+   },
+   {
+    "a": "Atlanta",
+    "b": "Melanie",
+    "w": 97
+   },
+   {
+    "a": "Atlanta",
+    "b": "Tara",
+    "w": 93
+   },
+   {
+    "a": "Ellen",
+    "b": "Tara",
+    "w": 83
+   },
+   {
+    "a": "Ashley",
+    "b": "Atlanta",
+    "w": 82
+   },
+   {
+    "a": "Rhett",
+    "b": "Tara",
+    "w": 81
+   },
+   {
+    "a": "Atlanta",
+    "b": "Rhett",
+    "w": 80
+   },
+   {
+    "a": "Ellen",
+    "b": "Gerald",
+    "w": 78
+   },
+   {
+    "a": "Gerald",
+    "b": "Tara",
+    "w": 76
+   },
+   {
+    "a": "Ashley",
+    "b": "Melly",
+    "w": 75
+   },
+   {
+    "a": "Ashley",
+    "b": "Pitty",
+    "w": 74
+   },
+   {
+    "a": "Atlanta",
+    "b": "Pitty",
+    "w": 74
+   },
+   {
+    "a": "Ellen",
+    "b": "Melanie",
+    "w": 72
+   },
+   {
+    "a": "Ellen",
+    "b": "Mammy",
+    "w": 68
+   },
+   {
+    "a": "Melanie",
+    "b": "Wade",
+    "w": 68
+   },
+   {
+    "a": "Pitty",
+    "b": "Rhett",
+    "w": 67
+   },
+   {
+    "a": "Mammy",
+    "b": "Melanie",
+    "w": 60
+   },
+   {
+    "a": "Mammy",
+    "b": "Tara",
+    "w": 58
+   },
+   {
+    "a": "Ashley",
+    "b": "Ellen",
+    "w": 57
+   },
+   {
+    "a": "Ashley",
+    "b": "Gerald",
+    "w": 57
+   },
+   {
+    "a": "Gerald",
+    "b": "Melanie",
+    "w": 56
+   },
+   {
+    "a": "Melly",
+    "b": "Rhett",
+    "w": 56
+   },
+   {
+    "a": "Pitty",
+    "b": "Tara",
+    "w": 55
+   },
+   {
+    "a": "Atlanta",
+    "b": "Ellen",
+    "w": 52
+   },
+   {
+    "a": "Melly",
+    "b": "Pitty",
+    "w": 50
+   },
+   {
+    "a": "Ashley",
+    "b": "Mammy",
+    "w": 49
+   },
+   {
+    "a": "Gerald",
+    "b": "Mammy",
+    "w": 49
+   },
+   {
+    "a": "Rhett",
+    "b": "Wade",
+    "w": 48
+   },
+   {
+    "a": "Mammy",
+    "b": "Rhett",
+    "w": 47
+   },
+   {
+    "a": "Atlanta",
+    "b": "Gerald",
+    "w": 43
+   },
+   {
+    "a": "Ashley",
+    "b": "Wade",
+    "w": 40
+   },
+   {
+    "a": "Melly",
+    "b": "Tara",
+    "w": 40
+   },
+   {
+    "a": "Mammy",
+    "b": "Pitty",
+    "w": 38
+   },
+   {
+    "a": "Atlanta",
+    "b": "Mammy",
+    "w": 37
+   },
+   {
+    "a": "Atlanta",
+    "b": "Melly",
+    "w": 36
+   },
+   {
+    "a": "Mammy",
+    "b": "Melly",
+    "w": 35
+   },
+   {
+    "a": "Atlanta",
+    "b": "Wade",
+    "w": 35
+   },
+   {
+    "a": "Tara",
+    "b": "Wade",
+    "w": 35
+   },
+   {
+    "a": "Mammy",
+    "b": "Wade",
+    "w": 34
+   },
+   {
+    "a": "Ellen",
+    "b": "Wade",
+    "w": 27
+   },
+   {
+    "a": "Melly",
+    "b": "Wade",
+    "w": 27
+   },
+   {
+    "a": "Ellen",
+    "b": "Rhett",
+    "w": 26
+   },
+   {
+    "a": "Pitty",
+    "b": "Wade",
+    "w": 26
+   },
+   {
+    "a": "Gerald",
+    "b": "Rhett",
+    "w": 25
+   },
+   {
+    "a": "Gerald",
+    "b": "Melly",
+    "w": 25
+   },
+   {
+    "a": "Ellen",
+    "b": "Pitty",
+    "w": 25
+   },
+   {
+    "a": "Gerald",
+    "b": "Wade",
+    "w": 24
+   },
+   {
+    "a": "Ellen",
+    "b": "Melly",
+    "w": 22
+   },
+   {
+    "a": "Gerald",
+    "b": "Pitty",
+    "w": 16
+   }
+  ],
+  "slices": 10,
+  "method": "The most-named proper nouns in HathiTrust's per-page word counts (can include places). Two are linked when named on the same page 3+ times. Columns are tenths of the book."
+ }
+}

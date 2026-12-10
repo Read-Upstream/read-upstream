@@ -1,0 +1,359 @@
+{
+ "slug": "politics",
+ "source": {
+  "name": "HathiTrust",
+  "id": "uva.x000492926",
+  "title": "Politics, books III-V ; On interpretation, chapters 1-10 /",
+  "url": "https://babel.hathitrust.org/cgi/pt?id=uva.x000492926",
+  "edition": "1949"
+ },
+ "method": "word-counts",
+ "auto": true,
+ "role": "page",
+ "label": null,
+ "words": 49895,
+ "sentences": 1291,
+ "pages": 153,
+ "hours_silent": 3.3,
+ "hours_aloud": 5.5,
+ "difficulty": {
+  "fk_grade": 16.6,
+  "words_per_sentence": 38.6,
+  "median_sentence": null,
+  "long_sentence_share": null,
+  "syllables_per_word": 1.45
+ },
+ "dialogue_share": null,
+ "generated": "2026-12-10",
+ "vocabulary": {
+  "unique_words": 3664,
+  "ttr_1000": 0.333,
+  "rare_share": 0.0269,
+  "distinctive": [
+   {
+    "w": "seditions",
+    "n": 24
+   },
+   {
+    "w": "oligarchies",
+    "n": 36
+   },
+   {
+    "w": "aristocracies",
+    "n": 14
+   },
+   {
+    "w": "husbandmen",
+    "n": 8
+   },
+   {
+    "w": "tyrannies",
+    "n": 17
+   },
+   {
+    "w": "commotions",
+    "n": 8
+   },
+   {
+    "w": "oligarchy",
+    "n": 136
+   },
+   {
+    "w": "kingly",
+    "n": 32
+   },
+   {
+    "w": "employments",
+    "n": 10
+   },
+   {
+    "w": "demagogues",
+    "n": 18
+   },
+   {
+    "w": "negation",
+    "n": 51
+   },
+   {
+    "w": "freemen",
+    "n": 13
+   },
+   {
+    "w": "aristocracy",
+    "n": 51
+   },
+   {
+    "w": "tyrants",
+    "n": 28
+   },
+   {
+    "w": "polity",
+    "n": 22
+   },
+   {
+    "w": "affirmation",
+    "n": 47
+   },
+   {
+    "w": "despotic",
+    "n": 10
+   },
+   {
+    "w": "subsist",
+    "n": 8
+   },
+   {
+    "w": "democracies",
+    "n": 41
+   },
+   {
+    "w": "justly",
+    "n": 15
+   },
+   {
+    "w": "magistrates",
+    "n": 65
+   },
+   {
+    "w": "conspire",
+    "n": 12
+   },
+   {
+    "w": "tyranny",
+    "n": 59
+   },
+   {
+    "w": "monarchies",
+    "n": 10
+   }
+  ],
+  "words_to_know": [
+   {
+    "w": "oligarchy",
+    "n": 136
+   },
+   {
+    "w": "negation",
+    "n": 51
+   },
+   {
+    "w": "aristocracy",
+    "n": 51
+   },
+   {
+    "w": "affirmation",
+    "n": 47
+   },
+   {
+    "w": "democracies",
+    "n": 41
+   },
+   {
+    "w": "kingly",
+    "n": 32
+   },
+   {
+    "w": "tyrants",
+    "n": 28
+   },
+   {
+    "w": "polity",
+    "n": 22
+   },
+   {
+    "w": "particulars",
+    "n": 20
+   },
+   {
+    "w": "demagogues",
+    "n": 18
+   },
+   {
+    "w": "signifies",
+    "n": 16
+   },
+   {
+    "w": "sedition",
+    "n": 16
+   },
+   {
+    "w": "justly",
+    "n": 15
+   },
+   {
+    "w": "virtuous",
+    "n": 13
+   },
+   {
+    "w": "signify",
+    "n": 13
+   },
+   {
+    "w": "freemen",
+    "n": 13
+   },
+   {
+    "w": "conspire",
+    "n": 12
+   },
+   {
+    "w": "propositions",
+    "n": 11
+   },
+   {
+    "w": "partake",
+    "n": 11
+   },
+   {
+    "w": "monarchies",
+    "n": 10
+   },
+   {
+    "w": "employments",
+    "n": 10
+   },
+   {
+    "w": "despotic",
+    "n": 10
+   },
+   {
+    "w": "wherefore",
+    "n": 9
+   },
+   {
+    "w": "whence",
+    "n": 9
+   },
+   {
+    "w": "subsist",
+    "n": 8
+   },
+   {
+    "w": "nouns",
+    "n": 8
+   },
+   {
+    "w": "legislator",
+    "n": 8
+   },
+   {
+    "w": "conspired",
+    "n": 8
+   },
+   {
+    "w": "universals",
+    "n": 7
+   },
+   {
+    "w": "quarrels",
+    "n": 7
+   }
+  ]
+ },
+ "arc": {
+  "points": [
+   0.073,
+   0.149,
+   0.238,
+   0.345,
+   0.448,
+   0.642,
+   0.748,
+   0.798,
+   0.798,
+   0.781,
+   0.797,
+   0.777,
+   0.742,
+   0.694,
+   0.663,
+   0.65,
+   0.652,
+   0.703,
+   0.752,
+   0.748,
+   0.732,
+   0.701,
+   0.696,
+   0.694,
+   0.77,
+   0.855,
+   0.913,
+   0.972,
+   1.059,
+   1.183,
+   1.276,
+   1.309,
+   1.328,
+   1.268,
+   1.251,
+   1.26,
+   1.257,
+   1.234,
+   1.2,
+   1.193,
+   1.23,
+   1.249,
+   1.219,
+   1.118,
+   0.946,
+   0.805,
+   0.69,
+   0.564,
+   0.469,
+   0.31,
+   0.151,
+   0.097,
+   0.032,
+   -0.0,
+   -0.106,
+   -0.244,
+   -0.425,
+   -0.688,
+   -0.892,
+   -1.039,
+   -1.212,
+   -1.336,
+   -1.452,
+   -1.476,
+   -1.502,
+   -1.423,
+   -1.294,
+   -1.152,
+   -1.045,
+   -0.964,
+   -0.883,
+   -0.831,
+   -0.877,
+   -0.868,
+   -0.979,
+   -1.118,
+   -1.284,
+   -1.471,
+   -1.658,
+   -1.869,
+   -1.969,
+   -1.94,
+   -1.946,
+   -1.848,
+   -1.697,
+   -1.519,
+   -1.313,
+   -1.07,
+   -0.822,
+   -0.632,
+   -0.486,
+   -0.318,
+   -0.182,
+   -0.055,
+   0.049,
+   0.189,
+   0.241,
+   0.318,
+   0.396,
+   0.463
+  ],
+  "chapter_marks": [],
+  "method": "VADER word sentiment on each page's word counts (no text), 100 equal slices, smoothed, z-scored"
+ }
+}

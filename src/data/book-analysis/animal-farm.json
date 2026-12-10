@@ -1,0 +1,697 @@
+{
+ "slug": "animal-farm",
+ "source": {
+  "name": "HathiTrust",
+  "id": "dul1.ark:/13960/t2k69nz10",
+  "title": "Animal farm",
+  "url": "https://babel.hathitrust.org/cgi/pt?id=dul1.ark:/13960/t2k69nz10",
+  "edition": "1946"
+ },
+ "method": "word-counts",
+ "auto": true,
+ "role": "page",
+ "label": null,
+ "words": 30272,
+ "sentences": 1776,
+ "pages": 116,
+ "hours_silent": 2.0,
+ "hours_aloud": 3.4,
+ "difficulty": {
+  "fk_grade": 7.3,
+  "words_per_sentence": 17.0,
+  "median_sentence": null,
+  "long_sentence_share": null,
+  "syllables_per_word": 1.38
+ },
+ "dialogue_share": null,
+ "generated": "2026-12-10",
+ "vocabulary": {
+  "unique_words": 4234,
+  "ttr_1000": 0.432,
+  "rare_share": 0.0312,
+  "distinctive": [
+   {
+    "w": "hoofs",
+    "n": 10
+   },
+   {
+    "w": "windmill",
+    "n": 70
+   },
+   {
+    "w": "bleating",
+    "n": 8
+   },
+   {
+    "w": "hoof",
+    "n": 16
+   },
+   {
+    "w": "hens",
+    "n": 23
+   },
+   {
+    "w": "farmhouse",
+    "n": 34
+   },
+   {
+    "w": "comrades",
+    "n": 55
+   },
+   {
+    "w": "pigs",
+    "n": 93
+   },
+   {
+    "w": "rations",
+    "n": 11
+   },
+   {
+    "w": "pigeons",
+    "n": 13
+   },
+   {
+    "w": "pasture",
+    "n": 11
+   },
+   {
+    "w": "hedges",
+    "n": 8
+   },
+   {
+    "w": "flung",
+    "n": 9
+   },
+   {
+    "w": "animals",
+    "n": 245
+   },
+   {
+    "w": "expulsion",
+    "n": 8
+   },
+   {
+    "w": "farm",
+    "n": 166
+   },
+   {
+    "w": "orchard",
+    "n": 10
+   },
+   {
+    "w": "stalls",
+    "n": 8
+   },
+   {
+    "w": "barn",
+    "n": 24
+   },
+   {
+    "w": "cows",
+    "n": 20
+   },
+   {
+    "w": "sheep",
+    "n": 36
+   },
+   {
+    "w": "mornings",
+    "n": 9
+   },
+   {
+    "w": "stall",
+    "n": 11
+   },
+   {
+    "w": "animal",
+    "n": 108
+   }
+  ],
+  "words_to_know": [
+   {
+    "w": "windmill",
+    "n": 70
+   },
+   {
+    "w": "rations",
+    "n": 11
+   },
+   {
+    "w": "hoofs",
+    "n": 10
+   },
+   {
+    "w": "hedges",
+    "n": 8
+   },
+   {
+    "w": "bleating",
+    "n": 8
+   },
+   {
+    "w": "trotter",
+    "n": 7
+   },
+   {
+    "w": "sprang",
+    "n": 6
+   },
+   {
+    "w": "pellets",
+    "n": 6
+   },
+   {
+    "w": "knoll",
+    "n": 6
+   },
+   {
+    "w": "crept",
+    "n": 6
+   },
+   {
+    "w": "cockerel",
+    "n": 6
+   },
+   {
+    "w": "whisking",
+    "n": 5
+   },
+   {
+    "w": "whips",
+    "n": 5
+   },
+   {
+    "w": "uttering",
+    "n": 5
+   },
+   {
+    "w": "snuffed",
+    "n": 5
+   },
+   {
+    "w": "gallop",
+    "n": 5
+   },
+   {
+    "w": "uttered",
+    "n": 4
+   },
+   {
+    "w": "uproar",
+    "n": 4
+   },
+   {
+    "w": "toiled",
+    "n": 4
+   },
+   {
+    "w": "shrill",
+    "n": 4
+   },
+   {
+    "w": "ration",
+    "n": 4
+   },
+   {
+    "w": "perch",
+    "n": 4
+   },
+   {
+    "w": "milked",
+    "n": 4
+   },
+   {
+    "w": "hoisting",
+    "n": 4
+   },
+   {
+    "w": "hayfield",
+    "n": 4
+   },
+   {
+    "w": "glances",
+    "n": 4
+   },
+   {
+    "w": "gazing",
+    "n": 4
+   },
+   {
+    "w": "gazed",
+    "n": 4
+   },
+   {
+    "w": "flagstaff",
+    "n": 4
+   },
+   {
+    "w": "ducklings",
+    "n": 4
+   }
+  ]
+ },
+ "arc": {
+  "points": [
+   1.039,
+   1.038,
+   0.971,
+   0.851,
+   0.74,
+   0.627,
+   0.605,
+   0.635,
+   0.665,
+   0.731,
+   0.767,
+   0.882,
+   1.084,
+   1.367,
+   1.622,
+   1.807,
+   1.912,
+   1.998,
+   1.977,
+   1.93,
+   1.829,
+   1.666,
+   1.377,
+   1.033,
+   0.684,
+   0.455,
+   0.231,
+   0.092,
+   -0.004,
+   -0.052,
+   -0.045,
+   0.042,
+   0.156,
+   0.332,
+   0.306,
+   0.296,
+   0.334,
+   0.381,
+   0.391,
+   0.416,
+   0.395,
+   0.331,
+   0.139,
+   0.107,
+   0.034,
+   -0.136,
+   -0.342,
+   -0.573,
+   -0.879,
+   -1.142,
+   -1.331,
+   -1.43,
+   -1.573,
+   -1.648,
+   -1.702,
+   -1.762,
+   -1.702,
+   -1.57,
+   -1.473,
+   -1.423,
+   -1.339,
+   -1.279,
+   -1.26,
+   -1.226,
+   -1.15,
+   -1.192,
+   -1.279,
+   -1.359,
+   -1.414,
+   -1.487,
+   -1.471,
+   -1.397,
+   -1.261,
+   -1.114,
+   -0.905,
+   -0.664,
+   -0.334,
+   -0.018,
+   0.218,
+   0.296,
+   0.274,
+   0.178,
+   0.122,
+   0.044,
+   -0.071,
+   -0.285,
+   -0.437,
+   -0.477,
+   -0.357,
+   -0.184,
+   0.038,
+   0.167,
+   0.28,
+   0.43,
+   0.617,
+   0.713,
+   0.782,
+   0.788,
+   0.791,
+   0.735
+  ],
+  "chapter_marks": [],
+  "method": "VADER word sentiment on each page's word counts (no text), 100 equal slices, smoothed, z-scored"
+ },
+ "cast": {
+  "nodes": [
+   {
+    "id": "Napoleon",
+    "mentions": 164,
+    "first_chapter": 1,
+    "by_chapter": [
+     3,
+     6,
+     4,
+     19,
+     20,
+     29,
+     36,
+     23,
+     14,
+     10
+    ]
+   },
+   {
+    "id": "Snowball",
+    "mentions": 128,
+    "first_chapter": 1,
+    "by_chapter": [
+     2,
+     14,
+     20,
+     31,
+     9,
+     35,
+     10,
+     1,
+     6,
+     0
+    ]
+   },
+   {
+    "id": "Boxer",
+    "mentions": 95,
+    "first_chapter": 1,
+    "by_chapter": [
+     5,
+     6,
+     5,
+     3,
+     5,
+     13,
+     1,
+     11,
+     46,
+     0
+    ]
+   },
+   {
+    "id": "Jones",
+    "mentions": 82,
+    "first_chapter": 1,
+    "by_chapter": [
+     8,
+     24,
+     13,
+     6,
+     4,
+     12,
+     3,
+     5,
+     3,
+     4
+    ]
+   },
+   {
+    "id": "Squealer",
+    "mentions": 66,
+    "first_chapter": 2,
+    "by_chapter": [
+     0,
+     3,
+     2,
+     2,
+     9,
+     10,
+     10,
+     11,
+     12,
+     7
+    ]
+   },
+   {
+    "id": "Benjamin",
+    "mentions": 32,
+    "first_chapter": 1,
+    "by_chapter": [
+     2,
+     1,
+     3,
+     1,
+     2,
+     1,
+     2,
+     4,
+     12,
+     4
+    ]
+   },
+   {
+    "id": "Frederick",
+    "mentions": 31,
+    "first_chapter": 3,
+    "by_chapter": [
+     0,
+     0,
+     3,
+     0,
+     1,
+     3,
+     23,
+     1,
+     0,
+     0
+    ]
+   },
+   {
+    "id": "England",
+    "mentions": 28,
+    "first_chapter": 1,
+    "by_chapter": [
+     9,
+     2,
+     4,
+     1,
+     2,
+     0,
+     6,
+     1,
+     0,
+     3
+    ]
+   },
+   {
+    "id": "Pilkington",
+    "mentions": 28,
+    "first_chapter": 3,
+    "by_chapter": [
+     0,
+     0,
+     3,
+     1,
+     1,
+     2,
+     9,
+     3,
+     1,
+     8
+    ]
+   },
+   {
+    "id": "Mollie",
+    "mentions": 20,
+    "first_chapter": 1,
+    "by_chapter": [
+     1,
+     5,
+     3,
+     10,
+     0,
+     0,
+     0,
+     0,
+     1,
+     0
+    ]
+   }
+  ],
+  "edges": [
+   {
+    "a": "Napoleon",
+    "b": "Snowball",
+    "w": 35
+   },
+   {
+    "a": "Jones",
+    "b": "Napoleon",
+    "w": 25
+   },
+   {
+    "a": "Napoleon",
+    "b": "Squealer",
+    "w": 25
+   },
+   {
+    "a": "Jones",
+    "b": "Snowball",
+    "w": 24
+   },
+   {
+    "a": "Boxer",
+    "b": "Napoleon",
+    "w": 21
+   },
+   {
+    "a": "Snowball",
+    "b": "Squealer",
+    "w": 18
+   },
+   {
+    "a": "Boxer",
+    "b": "Jones",
+    "w": 16
+   },
+   {
+    "a": "Jones",
+    "b": "Squealer",
+    "w": 16
+   },
+   {
+    "a": "Boxer",
+    "b": "Snowball",
+    "w": 16
+   },
+   {
+    "a": "Boxer",
+    "b": "Squealer",
+    "w": 14
+   },
+   {
+    "a": "Napoleon",
+    "b": "Pilkington",
+    "w": 12
+   },
+   {
+    "a": "Benjamin",
+    "b": "Boxer",
+    "w": 11
+   },
+   {
+    "a": "Frederick",
+    "b": "Napoleon",
+    "w": 9
+   },
+   {
+    "a": "England",
+    "b": "Snowball",
+    "w": 8
+   },
+   {
+    "a": "England",
+    "b": "Jones",
+    "w": 7
+   },
+   {
+    "a": "England",
+    "b": "Napoleon",
+    "w": 7
+   },
+   {
+    "a": "Benjamin",
+    "b": "Snowball",
+    "w": 7
+   },
+   {
+    "a": "Benjamin",
+    "b": "Napoleon",
+    "w": 7
+   },
+   {
+    "a": "Mollie",
+    "b": "Snowball",
+    "w": 6
+   },
+   {
+    "a": "Frederick",
+    "b": "Pilkington",
+    "w": 6
+   },
+   {
+    "a": "Frederick",
+    "b": "Snowball",
+    "w": 6
+   },
+   {
+    "a": "Boxer",
+    "b": "Mollie",
+    "w": 5
+   },
+   {
+    "a": "Jones",
+    "b": "Mollie",
+    "w": 5
+   },
+   {
+    "a": "Boxer",
+    "b": "England",
+    "w": 5
+   },
+   {
+    "a": "England",
+    "b": "Squealer",
+    "w": 5
+   },
+   {
+    "a": "Frederick",
+    "b": "Squealer",
+    "w": 5
+   },
+   {
+    "a": "Pilkington",
+    "b": "Snowball",
+    "w": 5
+   },
+   {
+    "a": "Benjamin",
+    "b": "Squealer",
+    "w": 5
+   },
+   {
+    "a": "Benjamin",
+    "b": "Jones",
+    "w": 4
+   },
+   {
+    "a": "Benjamin",
+    "b": "Mollie",
+    "w": 3
+   },
+   {
+    "a": "Boxer",
+    "b": "Frederick",
+    "w": 3
+   },
+   {
+    "a": "Pilkington",
+    "b": "Squealer",
+    "w": 3
+   }
+  ],
+  "slices": 10,
+  "method": "The most-named proper nouns in HathiTrust's per-page word counts (can include places). Two are linked when named on the same page 3+ times. Columns are tenths of the book."
+ }
+}

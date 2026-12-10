@@ -1,0 +1,191 @@
+{
+ "slug": "twas-the-night-before-christmas",
+ "source": {
+  "name": "Project Gutenberg",
+  "id": 17135,
+  "title": "Twas the Night before Christmas: A Visit from St. Nicholas",
+  "url": "https://www.gutenberg.org/ebooks/17135"
+ },
+ "method": "full-text",
+ "auto": true,
+ "role": "page",
+ "label": null,
+ "words": 1118,
+ "sentences": 50,
+ "hours_silent": 0.1,
+ "hours_aloud": 0.1,
+ "difficulty": {
+  "fk_grade": 8.8,
+  "words_per_sentence": 22.4,
+  "median_sentence": 17.5,
+  "long_sentence_share": 0.16,
+  "syllables_per_word": 1.33
+ },
+ "sentence_hist": [
+  0.12,
+  0.16,
+  0.16,
+  0.24,
+  0.12,
+  0.0,
+  0.04,
+  0.08,
+  0.08
+ ],
+ "dialogue_share": 0.055,
+ "generated": "2026-12-10",
+ "vocabulary": {
+  "unique_words": 430,
+  "ttr_1000": 0.397,
+  "rare_share": 0.0277,
+  "distinctive": [
+   {
+    "w": "children",
+    "n": 12
+   },
+   {
+    "w": "like",
+    "n": 10
+   }
+  ],
+  "words_to_know": [
+   {
+    "w": "sleigh",
+    "n": 3
+   }
+  ]
+ },
+ "chapters": [
+  {
+   "n": 1,
+   "label": "Whole book",
+   "title": null,
+   "words": 1118,
+   "aloud_min": 7,
+   "silent_min": 4
+  }
+ ],
+ "first_line": "All rights reserved.",
+ "arc": {
+  "points": [
+   -1.344,
+   -1.326,
+   -1.051,
+   -0.845,
+   -0.685,
+   -0.442,
+   -0.2,
+   -0.048,
+   0.111,
+   0.274,
+   0.437,
+   0.336,
+   0.235,
+   0.294,
+   0.352,
+   0.411,
+   0.51,
+   0.608,
+   0.707,
+   0.805,
+   0.824,
+   0.842,
+   0.541,
+   0.239,
+   -0.153,
+   -0.546,
+   -0.774,
+   -1.001,
+   -1.229,
+   -1.315,
+   -1.401,
+   -1.327,
+   -1.254,
+   -0.998,
+   -0.742,
+   -0.816,
+   -0.915,
+   -1.015,
+   -1.149,
+   -1.283,
+   -1.254,
+   -1.226,
+   -1.289,
+   -1.351,
+   -1.249,
+   -1.095,
+   -0.763,
+   -0.361,
+   0.041,
+   0.118,
+   0.195,
+   0.353,
+   0.512,
+   0.671,
+   0.969,
+   0.908,
+   0.813,
+   0.718,
+   0.786,
+   0.985,
+   1.021,
+   1.057,
+   1.092,
+   0.798,
+   0.602,
+   0.405,
+   0.208,
+   0.011,
+   -0.449,
+   -0.827,
+   -1.206,
+   -1.503,
+   -1.634,
+   -1.461,
+   -1.142,
+   -0.822,
+   -0.502,
+   0.141,
+   0.783,
+   1.426,
+   1.905,
+   2.384,
+   2.499,
+   2.32,
+   2.142,
+   2.146,
+   1.768,
+   1.39,
+   1.012,
+   0.716,
+   0.42,
+   0.265,
+   0.279,
+   0.323,
+   -0.051,
+   -0.234,
+   -0.27,
+   -0.317,
+   -0.379,
+   -0.466
+  ],
+  "chapter_marks": [
+   0.0
+  ],
+  "method": "VADER sentence sentiment, 100 equal slices, smoothed, z-scored"
+ },
+ "cast": {
+  "nodes": [
+   {
+    "id": "Illustration",
+    "mentions": 15,
+    "first_chapter": 1,
+    "by_chapter": [
+     15
+    ]
+   }
+  ],
+  "edges": [],
+  "method": "Name mentions; two characters are linked when named in the same paragraph (2+ times). Names found automatically: the most-named capitalised words, which can include places."
+ }
+}

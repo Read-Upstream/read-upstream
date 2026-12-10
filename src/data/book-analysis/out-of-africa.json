@@ -1,0 +1,796 @@
+{
+ "slug": "out-of-africa",
+ "source": {
+  "name": "HathiTrust",
+  "id": "mdp.39015046369909",
+  "title": "Out of Africa /",
+  "url": "https://babel.hathitrust.org/cgi/pt?id=mdp.39015046369909",
+  "edition": "1938"
+ },
+ "method": "word-counts",
+ "auto": true,
+ "role": "page",
+ "label": null,
+ "words": 122745,
+ "sentences": 5296,
+ "pages": 391,
+ "hours_silent": 8.2,
+ "hours_aloud": 13.6,
+ "difficulty": {
+  "fk_grade": 8.8,
+  "words_per_sentence": 23.2,
+  "median_sentence": null,
+  "long_sentence_share": null,
+  "syllables_per_word": 1.3
+ },
+ "dialogue_share": null,
+ "generated": "2026-12-10",
+ "vocabulary": {
+  "unique_words": 8552,
+  "ttr_1000": 0.401,
+  "rare_share": 0.0277,
+  "distinctive": [
+   {
+    "w": "houseboys",
+    "n": 26
+   },
+   {
+    "w": "manyatta",
+    "n": 10
+   },
+   {
+    "w": "bushbuck",
+    "n": 10
+   },
+   {
+    "w": "waggons",
+    "n": 21
+   },
+   {
+    "w": "waggon",
+    "n": 11
+   },
+   {
+    "w": "oxen",
+    "n": 52
+   },
+   {
+    "w": "squatters",
+    "n": 42
+   },
+   {
+    "w": "grasshoppers",
+    "n": 27
+   },
+   {
+    "w": "squatter",
+    "n": 10
+   },
+   {
+    "w": "immovable",
+    "n": 13
+   },
+   {
+    "w": "fawn",
+    "n": 17
+   },
+   {
+    "w": "gravely",
+    "n": 19
+   },
+   {
+    "w": "showman",
+    "n": 9
+   },
+   {
+    "w": "lioness",
+    "n": 8
+   },
+   {
+    "w": "aeroplane",
+    "n": 18
+   },
+   {
+    "w": "huts",
+    "n": 22
+   },
+   {
+    "w": "settler",
+    "n": 15
+   },
+   {
+    "w": "onlookers",
+    "n": 8
+   },
+   {
+    "w": "firewood",
+    "n": 13
+   },
+   {
+    "w": "maize",
+    "n": 19
+   },
+   {
+    "w": "stillness",
+    "n": 8
+   },
+   {
+    "w": "plains",
+    "n": 59
+   },
+   {
+    "w": "flax",
+    "n": 8
+   },
+   {
+    "w": "farm",
+    "n": 391
+   }
+  ],
+  "words_to_know": [
+   {
+    "w": "squatters",
+    "n": 42
+   },
+   {
+    "w": "grasshoppers",
+    "n": 27
+   },
+   {
+    "w": "gravely",
+    "n": 19
+   },
+   {
+    "w": "aeroplane",
+    "n": 18
+   },
+   {
+    "w": "settler",
+    "n": 15
+   },
+   {
+    "w": "immovable",
+    "n": 13
+   },
+   {
+    "w": "firewood",
+    "n": 13
+   },
+   {
+    "w": "waggon",
+    "n": 11
+   },
+   {
+    "w": "squatter",
+    "n": 10
+   },
+   {
+    "w": "shone",
+    "n": 10
+   },
+   {
+    "w": "lorry",
+    "n": 10
+   },
+   {
+    "w": "lighted",
+    "n": 10
+   },
+   {
+    "w": "showman",
+    "n": 9
+   },
+   {
+    "w": "colouring",
+    "n": 9
+   },
+   {
+    "w": "stillness",
+    "n": 8
+   },
+   {
+    "w": "onlookers",
+    "n": 8
+   },
+   {
+    "w": "lioness",
+    "n": 8
+   },
+   {
+    "w": "cuckoo",
+    "n": 8
+   },
+   {
+    "w": "contemplation",
+    "n": 8
+   },
+   {
+    "w": "stork",
+    "n": 7
+   },
+   {
+    "w": "solemnly",
+    "n": 7
+   },
+   {
+    "w": "heifer",
+    "n": 7
+   },
+   {
+    "w": "gramophone",
+    "n": 7
+   },
+   {
+    "w": "flogging",
+    "n": 7
+   },
+   {
+    "w": "diminutive",
+    "n": 7
+   },
+   {
+    "w": "whips",
+    "n": 6
+   },
+   {
+    "w": "turkeys",
+    "n": 6
+   },
+   {
+    "w": "stench",
+    "n": 6
+   },
+   {
+    "w": "snuff",
+    "n": 6
+   },
+   {
+    "w": "shrieked",
+    "n": 6
+   }
+  ]
+ },
+ "arc": {
+  "points": [
+   1.758,
+   1.74,
+   1.731,
+   1.693,
+   1.673,
+   1.606,
+   1.499,
+   1.436,
+   1.249,
+   1.045,
+   0.871,
+   0.657,
+   0.519,
+   0.369,
+   0.33,
+   0.376,
+   0.397,
+   0.488,
+   0.51,
+   0.515,
+   0.487,
+   0.295,
+   0.052,
+   -0.342,
+   -0.74,
+   -1.06,
+   -1.402,
+   -1.594,
+   -1.835,
+   -1.927,
+   -1.857,
+   -1.714,
+   -1.536,
+   -1.35,
+   -1.175,
+   -0.926,
+   -0.74,
+   -0.42,
+   -0.157,
+   0.144,
+   0.436,
+   0.765,
+   1.019,
+   1.227,
+   1.424,
+   1.619,
+   1.731,
+   1.78,
+   1.649,
+   1.532,
+   1.32,
+   1.142,
+   0.969,
+   0.755,
+   0.538,
+   0.284,
+   0.038,
+   -0.121,
+   -0.294,
+   -0.367,
+   -0.419,
+   -0.453,
+   -0.486,
+   -0.585,
+   -0.697,
+   -0.736,
+   -0.744,
+   -0.784,
+   -0.795,
+   -0.746,
+   -0.703,
+   -0.694,
+   -0.566,
+   -0.319,
+   -0.153,
+   -0.045,
+   0.063,
+   0.077,
+   -0.046,
+   -0.228,
+   -0.313,
+   -0.522,
+   -0.815,
+   -1.058,
+   -1.245,
+   -1.363,
+   -1.438,
+   -1.385,
+   -1.261,
+   -1.204,
+   -1.003,
+   -0.758,
+   -0.497,
+   -0.218,
+   -0.027,
+   0.186,
+   0.287,
+   0.394,
+   0.551,
+   0.635
+  ],
+  "chapter_marks": [],
+  "method": "VADER word sentiment on each page's word counts (no text), 100 equal slices, smoothed, z-scored"
+ },
+ "cast": {
+  "nodes": [
+   {
+    "id": "Farah",
+    "mentions": 171,
+    "first_chapter": 1,
+    "by_chapter": [
+     15,
+     7,
+     14,
+     39,
+     20,
+     13,
+     16,
+     7,
+     23,
+     17
+    ]
+   },
+   {
+    "id": "Masai",
+    "mentions": 141,
+    "first_chapter": 1,
+    "by_chapter": [
+     1,
+     6,
+     12,
+     37,
+     14,
+     35,
+     21,
+     2,
+     8,
+     5
+    ]
+   },
+   {
+    "id": "Kikuyu",
+    "mentions": 140,
+    "first_chapter": 1,
+    "by_chapter": [
+     18,
+     10,
+     17,
+     33,
+     17,
+     2,
+     5,
+     8,
+     12,
+     18
+    ]
+   },
+   {
+    "id": "Africa",
+    "mentions": 126,
+    "first_chapter": 1,
+    "by_chapter": [
+     21,
+     9,
+     15,
+     4,
+     6,
+     10,
+     11,
+     20,
+     18,
+     12
+    ]
+   },
+   {
+    "id": "Denys",
+    "mentions": 114,
+    "first_chapter": 3,
+    "by_chapter": [
+     0,
+     0,
+     1,
+     1,
+     3,
+     32,
+     19,
+     1,
+     21,
+     36
+    ]
+   },
+   {
+    "id": "Nairobi",
+    "mentions": 113,
+    "first_chapter": 1,
+    "by_chapter": [
+     15,
+     10,
+     7,
+     8,
+     7,
+     7,
+     12,
+     7,
+     18,
+     22
+    ]
+   },
+   {
+    "id": "Kamante",
+    "mentions": 99,
+    "first_chapter": 1,
+    "by_chapter": [
+     27,
+     48,
+     12,
+     0,
+     9,
+     1,
+     0,
+     0,
+     0,
+     2
+    ]
+   },
+   {
+    "id": "Kaninu",
+    "mentions": 93,
+    "first_chapter": 3,
+    "by_chapter": [
+     0,
+     0,
+     19,
+     63,
+     8,
+     0,
+     0,
+     0,
+     1,
+     2
+    ]
+   },
+   {
+    "id": "Kinanjui",
+    "mentions": 82,
+    "first_chapter": 1,
+    "by_chapter": [
+     1,
+     0,
+     1,
+     30,
+     4,
+     0,
+     0,
+     0,
+     46,
+     0
+    ]
+   },
+   {
+    "id": "Reserve",
+    "mentions": 64,
+    "first_chapter": 1,
+    "by_chapter": [
+     3,
+     6,
+     11,
+     4,
+     1,
+     7,
+     12,
+     3,
+     7,
+     10
+    ]
+   },
+   {
+    "id": "Knudsen",
+    "mentions": 55,
+    "first_chapter": 1,
+    "by_chapter": [
+     1,
+     18,
+     0,
+     0,
+     27,
+     7,
+     0,
+     0,
+     1,
+     1
+    ]
+   },
+   {
+    "id": "Berkeley",
+    "mentions": 51,
+    "first_chapter": 2,
+    "by_chapter": [
+     0,
+     1,
+     1,
+     0,
+     2,
+     46,
+     0,
+     0,
+     0,
+     1
+    ]
+   }
+  ],
+  "edges": [
+   {
+    "a": "Masai",
+    "b": "Reserve",
+    "w": 28
+   },
+   {
+    "a": "Farah",
+    "b": "Kikuyu",
+    "w": 25
+   },
+   {
+    "a": "Farah",
+    "b": "Nairobi",
+    "w": 23
+   },
+   {
+    "a": "Kikuyu",
+    "b": "Nairobi",
+    "w": 21
+   },
+   {
+    "a": "Africa",
+    "b": "Nairobi",
+    "w": 19
+   },
+   {
+    "a": "Farah",
+    "b": "Kaninu",
+    "w": 18
+   },
+   {
+    "a": "Kaninu",
+    "b": "Kikuyu",
+    "w": 17
+   },
+   {
+    "a": "Nairobi",
+    "b": "Reserve",
+    "w": 16
+   },
+   {
+    "a": "Farah",
+    "b": "Masai",
+    "w": 16
+   },
+   {
+    "a": "Kikuyu",
+    "b": "Masai",
+    "w": 16
+   },
+   {
+    "a": "Kamante",
+    "b": "Kikuyu",
+    "w": 16
+   },
+   {
+    "a": "Africa",
+    "b": "Denys",
+    "w": 16
+   },
+   {
+    "a": "Kikuyu",
+    "b": "Reserve",
+    "w": 15
+   },
+   {
+    "a": "Africa",
+    "b": "Farah",
+    "w": 15
+   },
+   {
+    "a": "Denys",
+    "b": "Nairobi",
+    "w": 15
+   },
+   {
+    "a": "Africa",
+    "b": "Kikuyu",
+    "w": 14
+   },
+   {
+    "a": "Kikuyu",
+    "b": "Kinanjui",
+    "w": 14
+   },
+   {
+    "a": "Africa",
+    "b": "Masai",
+    "w": 12
+   },
+   {
+    "a": "Farah",
+    "b": "Reserve",
+    "w": 12
+   },
+   {
+    "a": "Farah",
+    "b": "Kinanjui",
+    "w": 11
+   },
+   {
+    "a": "Africa",
+    "b": "Reserve",
+    "w": 11
+   },
+   {
+    "a": "Farah",
+    "b": "Kamante",
+    "w": 11
+   },
+   {
+    "a": "Denys",
+    "b": "Masai",
+    "w": 10
+   },
+   {
+    "a": "Kamante",
+    "b": "Nairobi",
+    "w": 8
+   },
+   {
+    "a": "Kaninu",
+    "b": "Nairobi",
+    "w": 8
+   },
+   {
+    "a": "Kaninu",
+    "b": "Masai",
+    "w": 8
+   },
+   {
+    "a": "Denys",
+    "b": "Farah",
+    "w": 8
+   },
+   {
+    "a": "Kaninu",
+    "b": "Reserve",
+    "w": 7
+   },
+   {
+    "a": "Denys",
+    "b": "Reserve",
+    "w": 7
+   },
+   {
+    "a": "Masai",
+    "b": "Nairobi",
+    "w": 6
+   },
+   {
+    "a": "Knudsen",
+    "b": "Nairobi",
+    "w": 6
+   },
+   {
+    "a": "Berkeley",
+    "b": "Denys",
+    "w": 6
+   },
+   {
+    "a": "Kaninu",
+    "b": "Kinanjui",
+    "w": 6
+   },
+   {
+    "a": "Kamante",
+    "b": "Masai",
+    "w": 5
+   },
+   {
+    "a": "Kinanjui",
+    "b": "Masai",
+    "w": 5
+   },
+   {
+    "a": "Farah",
+    "b": "Knudsen",
+    "w": 4
+   },
+   {
+    "a": "Africa",
+    "b": "Kamante",
+    "w": 4
+   },
+   {
+    "a": "Denys",
+    "b": "Kikuyu",
+    "w": 4
+   },
+   {
+    "a": "Africa",
+    "b": "Berkeley",
+    "w": 4
+   },
+   {
+    "a": "Berkeley",
+    "b": "Masai",
+    "w": 4
+   },
+   {
+    "a": "Berkeley",
+    "b": "Kikuyu",
+    "w": 3
+   },
+   {
+    "a": "Kamante",
+    "b": "Reserve",
+    "w": 3
+   },
+   {
+    "a": "Kinanjui",
+    "b": "Reserve",
+    "w": 3
+   },
+   {
+    "a": "Kinanjui",
+    "b": "Nairobi",
+    "w": 3
+   },
+   {
+    "a": "Berkeley",
+    "b": "Farah",
+    "w": 3
+   }
+  ],
+  "slices": 10,
+  "method": "The most-named proper nouns in HathiTrust's per-page word counts (can include places). Two are linked when named on the same page 3+ times. Columns are tenths of the book."
+ }
+}

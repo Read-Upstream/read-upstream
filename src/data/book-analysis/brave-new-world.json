@@ -1,0 +1,826 @@
+{
+ "slug": "brave-new-world",
+ "source": {
+  "name": "HathiTrust",
+  "id": "pst.000027847633",
+  "title": "Brave new world : a novel by Aldous Huxley.",
+  "url": "https://babel.hathitrust.org/cgi/pt?id=pst.000027847633",
+  "edition": "1932"
+ },
+ "method": "word-counts",
+ "auto": true,
+ "role": "page",
+ "label": null,
+ "words": 64946,
+ "sentences": 5467,
+ "pages": 315,
+ "hours_silent": 4.3,
+ "hours_aloud": 7.2,
+ "difficulty": {
+  "fk_grade": 5.9,
+  "words_per_sentence": 11.9,
+  "median_sentence": null,
+  "long_sentence_share": null,
+  "syllables_per_word": 1.43
+ },
+ "dialogue_share": null,
+ "generated": "2026-12-10",
+ "vocabulary": {
+  "unique_words": 7654,
+  "ttr_1000": 0.45,
+  "rare_share": 0.045,
+  "distinctive": [
+   {
+    "w": "gramme",
+    "n": 26
+   },
+   {
+    "w": "strumpet",
+    "n": 13
+   },
+   {
+    "w": "feelies",
+    "n": 9
+   },
+   {
+    "w": "decanted",
+    "n": 8
+   },
+   {
+    "w": "porgy",
+    "n": 11
+   },
+   {
+    "w": "viscose",
+    "n": 9
+   },
+   {
+    "w": "soma",
+    "n": 68
+   },
+   {
+    "w": "feely",
+    "n": 13
+   },
+   {
+    "w": "murmured",
+    "n": 9
+   },
+   {
+    "w": "astonishment",
+    "n": 17
+   },
+   {
+    "w": "beastly",
+    "n": 13
+   },
+   {
+    "w": "blushed",
+    "n": 9
+   },
+   {
+    "w": "repetitions",
+    "n": 8
+   },
+   {
+    "w": "khaki",
+    "n": 14
+   },
+   {
+    "w": "pneumatic",
+    "n": 15
+   },
+   {
+    "w": "sighed",
+    "n": 15
+   },
+   {
+    "w": "surrogate",
+    "n": 24
+   },
+   {
+    "w": "mending",
+    "n": 8
+   },
+   {
+    "w": "embryo",
+    "n": 21
+   },
+   {
+    "w": "pueblo",
+    "n": 16
+   },
+   {
+    "w": "whisk",
+    "n": 11
+   },
+   {
+    "w": "averted",
+    "n": 10
+   },
+   {
+    "w": "whispered",
+    "n": 21
+   },
+   {
+    "w": "hesitated",
+    "n": 9
+   }
+  ],
+  "words_to_know": [
+   {
+    "w": "astonishment",
+    "n": 17
+   },
+   {
+    "w": "pueblo",
+    "n": 16
+   },
+   {
+    "w": "sighed",
+    "n": 15
+   },
+   {
+    "w": "pneumatic",
+    "n": 15
+   },
+   {
+    "w": "khaki",
+    "n": 14
+   },
+   {
+    "w": "feely",
+    "n": 13
+   },
+   {
+    "w": "embryos",
+    "n": 13
+   },
+   {
+    "w": "beastly",
+    "n": 13
+   },
+   {
+    "w": "whisk",
+    "n": 11
+   },
+   {
+    "w": "porgy",
+    "n": 11
+   },
+   {
+    "w": "averted",
+    "n": 10
+   },
+   {
+    "w": "viscose",
+    "n": 9
+   },
+   {
+    "w": "murmured",
+    "n": 9
+   },
+   {
+    "w": "hesitated",
+    "n": 9
+   },
+   {
+    "w": "blushed",
+    "n": 9
+   },
+   {
+    "w": "repetitions",
+    "n": 8
+   },
+   {
+    "w": "mending",
+    "n": 8
+   },
+   {
+    "w": "hurried",
+    "n": 8
+   },
+   {
+    "w": "humming",
+    "n": 8
+   },
+   {
+    "w": "acetate",
+    "n": 8
+   },
+   {
+    "w": "shuddered",
+    "n": 7
+   },
+   {
+    "w": "shrill",
+    "n": 7
+   },
+   {
+    "w": "ovary",
+    "n": 7
+   },
+   {
+    "w": "astonished",
+    "n": 7
+   },
+   {
+    "w": "yearning",
+    "n": 6
+   },
+   {
+    "w": "ventured",
+    "n": 6
+   },
+   {
+    "w": "tremulous",
+    "n": 6
+   },
+   {
+    "w": "murmur",
+    "n": 6
+   },
+   {
+    "w": "monorail",
+    "n": 6
+   },
+   {
+    "w": "momentarily",
+    "n": 6
+   }
+  ]
+ },
+ "arc": {
+  "points": [
+   1.901,
+   1.769,
+   1.702,
+   1.636,
+   1.533,
+   1.386,
+   1.177,
+   0.938,
+   0.753,
+   0.659,
+   0.634,
+   0.589,
+   0.536,
+   0.524,
+   0.512,
+   0.568,
+   0.67,
+   0.801,
+   0.877,
+   0.932,
+   0.99,
+   1.105,
+   1.242,
+   1.37,
+   1.478,
+   1.565,
+   1.582,
+   1.559,
+   1.476,
+   1.338,
+   1.132,
+   0.926,
+   0.715,
+   0.445,
+   0.166,
+   -0.082,
+   -0.334,
+   -0.539,
+   -0.752,
+   -0.944,
+   -1.134,
+   -1.29,
+   -1.415,
+   -1.536,
+   -1.626,
+   -1.611,
+   -1.546,
+   -1.345,
+   -1.126,
+   -0.975,
+   -0.797,
+   -0.556,
+   -0.295,
+   -0.036,
+   0.129,
+   0.251,
+   0.285,
+   0.283,
+   0.394,
+   0.458,
+   0.459,
+   0.45,
+   0.383,
+   0.331,
+   0.233,
+   0.103,
+   0.017,
+   -0.156,
+   -0.344,
+   -0.514,
+   -0.747,
+   -0.944,
+   -1.19,
+   -1.356,
+   -1.408,
+   -1.444,
+   -1.448,
+   -1.433,
+   -1.39,
+   -1.164,
+   -0.897,
+   -0.526,
+   -0.205,
+   0.02,
+   0.161,
+   0.3,
+   0.421,
+   0.481,
+   0.336,
+   0.16,
+   -0.064,
+   -0.329,
+   -0.591,
+   -0.776,
+   -0.998,
+   -1.208,
+   -1.335,
+   -1.387,
+   -1.471,
+   -1.577
+  ],
+  "chapter_marks": [],
+  "method": "VADER word sentiment on each page's word counts (no text), 100 equal slices, smoothed, z-scored"
+ },
+ "cast": {
+  "nodes": [
+   {
+    "id": "Bernard",
+    "mentions": 244,
+    "first_chapter": 1,
+    "by_chapter": [
+     1,
+     21,
+     30,
+     61,
+     15,
+     44,
+     45,
+     0,
+     22,
+     5
+    ]
+   },
+   {
+    "id": "Lenina",
+    "mentions": 200,
+    "first_chapter": 1,
+    "by_chapter": [
+     2,
+     38,
+     23,
+     48,
+     22,
+     8,
+     25,
+     28,
+     0,
+     6
+    ]
+   },
+   {
+    "id": "Linda",
+    "mentions": 107,
+    "first_chapter": 5,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     0,
+     62,
+     17,
+     1,
+     17,
+     4,
+     6
+    ]
+   },
+   {
+    "id": "Director",
+    "mentions": 93,
+    "first_chapter": 1,
+    "by_chapter": [
+     39,
+     14,
+     0,
+     18,
+     1,
+     20,
+     1,
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "id": "Helmholtz",
+    "mentions": 79,
+    "first_chapter": 3,
+    "by_chapter": [
+     0,
+     0,
+     17,
+     7,
+     0,
+     4,
+     18,
+     6,
+     21,
+     6
+    ]
+   },
+   {
+    "id": "Ford",
+    "mentions": 74,
+    "first_chapter": 1,
+    "by_chapter": [
+     2,
+     15,
+     17,
+     8,
+     7,
+     5,
+     4,
+     3,
+     10,
+     3
+    ]
+   },
+   {
+    "id": "Henry",
+    "mentions": 58,
+    "first_chapter": 1,
+    "by_chapter": [
+     1,
+     20,
+     26,
+     2,
+     0,
+     3,
+     1,
+     2,
+     0,
+     3
+    ]
+   },
+   {
+    "id": "John",
+    "mentions": 54,
+    "first_chapter": 5,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     0,
+     8,
+     12,
+     10,
+     18,
+     1,
+     5
+    ]
+   },
+   {
+    "id": "Foster",
+    "mentions": 51,
+    "first_chapter": 1,
+    "by_chapter": [
+     31,
+     12,
+     3,
+     0,
+     0,
+     3,
+     1,
+     0,
+     0,
+     1
+    ]
+   },
+   {
+    "id": "Controller",
+    "mentions": 50,
+    "first_chapter": 2,
+    "by_chapter": [
+     0,
+     15,
+     0,
+     1,
+     0,
+     2,
+     4,
+     0,
+     24,
+     4
+    ]
+   },
+   {
+    "id": "Fanny",
+    "mentions": 46,
+    "first_chapter": 2,
+    "by_chapter": [
+     0,
+     28,
+     1,
+     2,
+     0,
+     2,
+     8,
+     5,
+     0,
+     0
+    ]
+   },
+   {
+    "id": "Mustapha",
+    "mentions": 39,
+    "first_chapter": 2,
+    "by_chapter": [
+     0,
+     9,
+     0,
+     2,
+     0,
+     3,
+     3,
+     0,
+     16,
+     6
+    ]
+   }
+  ],
+  "edges": [
+   {
+    "a": "Bernard",
+    "b": "Lenina",
+    "w": 48
+   },
+   {
+    "a": "Bernard",
+    "b": "Helmholtz",
+    "w": 28
+   },
+   {
+    "a": "Bernard",
+    "b": "Ford",
+    "w": 26
+   },
+   {
+    "a": "Henry",
+    "b": "Lenina",
+    "w": 22
+   },
+   {
+    "a": "Fanny",
+    "b": "Lenina",
+    "w": 21
+   },
+   {
+    "a": "Foster",
+    "b": "Henry",
+    "w": 20
+   },
+   {
+    "a": "Bernard",
+    "b": "Henry",
+    "w": 18
+   },
+   {
+    "a": "Bernard",
+    "b": "John",
+    "w": 18
+   },
+   {
+    "a": "Bernard",
+    "b": "Director",
+    "w": 17
+   },
+   {
+    "a": "Controller",
+    "b": "Mustapha",
+    "w": 17
+   },
+   {
+    "a": "Director",
+    "b": "Foster",
+    "w": 15
+   },
+   {
+    "a": "Bernard",
+    "b": "Controller",
+    "w": 15
+   },
+   {
+    "a": "Ford",
+    "b": "Lenina",
+    "w": 15
+   },
+   {
+    "a": "Bernard",
+    "b": "Foster",
+    "w": 12
+   },
+   {
+    "a": "John",
+    "b": "Lenina",
+    "w": 12
+   },
+   {
+    "a": "John",
+    "b": "Linda",
+    "w": 12
+   },
+   {
+    "a": "Director",
+    "b": "Lenina",
+    "w": 10
+   },
+   {
+    "a": "Bernard",
+    "b": "Mustapha",
+    "w": 10
+   },
+   {
+    "a": "Controller",
+    "b": "Lenina",
+    "w": 10
+   },
+   {
+    "a": "Bernard",
+    "b": "Fanny",
+    "w": 10
+   },
+   {
+    "a": "Foster",
+    "b": "Lenina",
+    "w": 9
+   },
+   {
+    "a": "Director",
+    "b": "Ford",
+    "w": 9
+   },
+   {
+    "a": "Controller",
+    "b": "Henry",
+    "w": 9
+   },
+   {
+    "a": "Fanny",
+    "b": "Henry",
+    "w": 9
+   },
+   {
+    "a": "Bernard",
+    "b": "Linda",
+    "w": 9
+   },
+   {
+    "a": "Director",
+    "b": "Henry",
+    "w": 8
+   },
+   {
+    "a": "Controller",
+    "b": "Helmholtz",
+    "w": 8
+   },
+   {
+    "a": "Controller",
+    "b": "Foster",
+    "w": 7
+   },
+   {
+    "a": "Lenina",
+    "b": "Mustapha",
+    "w": 7
+   },
+   {
+    "a": "Ford",
+    "b": "Henry",
+    "w": 7
+   },
+   {
+    "a": "Helmholtz",
+    "b": "Lenina",
+    "w": 7
+   },
+   {
+    "a": "Controller",
+    "b": "Fanny",
+    "w": 6
+   },
+   {
+    "a": "Ford",
+    "b": "Linda",
+    "w": 6
+   },
+   {
+    "a": "Ford",
+    "b": "John",
+    "w": 6
+   },
+   {
+    "a": "Henry",
+    "b": "Mustapha",
+    "w": 5
+   },
+   {
+    "a": "Controller",
+    "b": "Ford",
+    "w": 5
+   },
+   {
+    "a": "Ford",
+    "b": "Mustapha",
+    "w": 5
+   },
+   {
+    "a": "Fanny",
+    "b": "Mustapha",
+    "w": 5
+   },
+   {
+    "a": "Director",
+    "b": "Fanny",
+    "w": 5
+   },
+   {
+    "a": "Ford",
+    "b": "Helmholtz",
+    "w": 5
+   },
+   {
+    "a": "Lenina",
+    "b": "Linda",
+    "w": 5
+   },
+   {
+    "a": "Director",
+    "b": "Linda",
+    "w": 5
+   },
+   {
+    "a": "Director",
+    "b": "Mustapha",
+    "w": 4
+   },
+   {
+    "a": "Foster",
+    "b": "Mustapha",
+    "w": 4
+   },
+   {
+    "a": "Fanny",
+    "b": "Foster",
+    "w": 4
+   },
+   {
+    "a": "Controller",
+    "b": "Director",
+    "w": 3
+   },
+   {
+    "a": "Fanny",
+    "b": "Ford",
+    "w": 3
+   },
+   {
+    "a": "Ford",
+    "b": "Foster",
+    "w": 3
+   },
+   {
+    "a": "Controller",
+    "b": "John",
+    "w": 3
+   },
+   {
+    "a": "Fanny",
+    "b": "John",
+    "w": 3
+   },
+   {
+    "a": "Helmholtz",
+    "b": "John",
+    "w": 3
+   }
+  ],
+  "slices": 10,
+  "method": "The most-named proper nouns in HathiTrust's per-page word counts (can include places). Two are linked when named on the same page 3+ times. Columns are tenths of the book."
+ }
+}

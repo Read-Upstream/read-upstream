@@ -1,0 +1,696 @@
+{
+ "slug": "speak",
+ "source": {
+  "name": "HathiTrust",
+  "id": "mdp.39015096508216",
+  "title": "Speak /",
+  "url": "https://babel.hathitrust.org/cgi/pt?id=mdp.39015096508216",
+  "edition": "1999"
+ },
+ "method": "word-counts",
+ "auto": true,
+ "role": "page",
+ "label": null,
+ "words": 47665,
+ "sentences": 5014,
+ "pages": 214,
+ "hours_silent": 3.2,
+ "hours_aloud": 5.3,
+ "difficulty": {
+  "fk_grade": 3.4,
+  "words_per_sentence": 9.5,
+  "median_sentence": null,
+  "long_sentence_share": null,
+  "syllables_per_word": 1.29
+ },
+ "dialogue_share": null,
+ "generated": "2026-12-10",
+ "vocabulary": {
+  "unique_words": 5999,
+  "ttr_1000": 0.451,
+  "rare_share": 0.0225,
+  "distinctive": [
+   {
+    "w": "suffragettes",
+    "n": 8
+   },
+   {
+    "w": "linoleum",
+    "n": 11
+   },
+   {
+    "w": "cheerleaders",
+    "n": 12
+   },
+   {
+    "w": "stares",
+    "n": 11
+   },
+   {
+    "w": "cafeteria",
+    "n": 14
+   },
+   {
+    "w": "algebra",
+    "n": 25
+   },
+   {
+    "w": "carve",
+    "n": 10
+   },
+   {
+    "w": "notebook",
+    "n": 14
+   },
+   {
+    "w": "counselor",
+    "n": 15
+   },
+   {
+    "w": "bushes",
+    "n": 9
+   },
+   {
+    "w": "blah",
+    "n": 17
+   },
+   {
+    "w": "prom",
+    "n": 13
+   },
+   {
+    "w": "smiles",
+    "n": 17
+   },
+   {
+    "w": "locker",
+    "n": 18
+   },
+   {
+    "w": "chew",
+    "n": 9
+   },
+   {
+    "w": "closet",
+    "n": 24
+   },
+   {
+    "w": "scarf",
+    "n": 8
+   },
+   {
+    "w": "blows",
+    "n": 16
+   },
+   {
+    "w": "pulls",
+    "n": 14
+   },
+   {
+    "w": "homework",
+    "n": 18
+   },
+   {
+    "w": "seniors",
+    "n": 9
+   },
+   {
+    "w": "clan",
+    "n": 11
+   },
+   {
+    "w": "tree",
+    "n": 80
+   },
+   {
+    "w": "lips",
+    "n": 25
+   }
+  ],
+  "words_to_know": [
+   {
+    "w": "cheerleaders",
+    "n": 12
+   },
+   {
+    "w": "linoleum",
+    "n": 11
+   },
+   {
+    "w": "suffragettes",
+    "n": 8
+   },
+   {
+    "w": "shiver",
+    "n": 6
+   },
+   {
+    "w": "grader",
+    "n": 6
+   },
+   {
+    "w": "beets",
+    "n": 6
+   },
+   {
+    "w": "swish",
+    "n": 5
+   },
+   {
+    "w": "suffragette",
+    "n": 5
+   },
+   {
+    "w": "groan",
+    "n": 5
+   },
+   {
+    "w": "eyelids",
+    "n": 5
+   },
+   {
+    "w": "bounces",
+    "n": 5
+   },
+   {
+    "w": "bleachers",
+    "n": 5
+   },
+   {
+    "w": "slush",
+    "n": 4
+   },
+   {
+    "w": "sketchbook",
+    "n": 4
+   },
+   {
+    "w": "shutters",
+    "n": 4
+   },
+   {
+    "w": "pauses",
+    "n": 4
+   },
+   {
+    "w": "mittens",
+    "n": 4
+   },
+   {
+    "w": "lockers",
+    "n": 4
+   },
+   {
+    "w": "leans",
+    "n": 4
+   },
+   {
+    "w": "janitor",
+    "n": 4
+   },
+   {
+    "w": "grins",
+    "n": 4
+   },
+   {
+    "w": "freezes",
+    "n": 4
+   },
+   {
+    "w": "fashions",
+    "n": 4
+   },
+   {
+    "w": "doughnuts",
+    "n": 4
+   },
+   {
+    "w": "doughnut",
+    "n": 4
+   },
+   {
+    "w": "comforter",
+    "n": 4
+   },
+   {
+    "w": "chisel",
+    "n": 4
+   },
+   {
+    "w": "blushes",
+    "n": 4
+   },
+   {
+    "w": "whines",
+    "n": 3
+   },
+   {
+    "w": "whine",
+    "n": 3
+   }
+  ]
+ },
+ "arc": {
+  "points": [
+   0.551,
+   0.633,
+   0.812,
+   0.969,
+   1.095,
+   1.193,
+   1.045,
+   1.066,
+   1.113,
+   1.232,
+   1.158,
+   0.946,
+   0.62,
+   0.319,
+   0.114,
+   0.127,
+   0.047,
+   -0.044,
+   -0.181,
+   -0.212,
+   -0.17,
+   0.037,
+   0.162,
+   0.382,
+   0.499,
+   0.557,
+   0.574,
+   0.646,
+   0.799,
+   0.908,
+   0.911,
+   1.103,
+   1.174,
+   1.223,
+   1.396,
+   1.728,
+   1.886,
+   1.91,
+   1.912,
+   1.896,
+   1.658,
+   1.415,
+   1.176,
+   0.896,
+   0.442,
+   0.192,
+   0.012,
+   -0.085,
+   -0.094,
+   -0.058,
+   -0.017,
+   0.115,
+   0.241,
+   0.406,
+   0.388,
+   0.291,
+   0.075,
+   -0.253,
+   -0.552,
+   -0.713,
+   -0.914,
+   -1.165,
+   -1.331,
+   -1.353,
+   -1.312,
+   -1.115,
+   -0.696,
+   -0.276,
+   -0.039,
+   0.134,
+   0.267,
+   0.342,
+   0.339,
+   0.261,
+   0.047,
+   -0.416,
+   -0.784,
+   -1.027,
+   -1.197,
+   -1.222,
+   -1.352,
+   -1.398,
+   -1.27,
+   -1.118,
+   -0.839,
+   -0.751,
+   -0.787,
+   -0.846,
+   -0.999,
+   -1.003,
+   -1.026,
+   -1.276,
+   -1.465,
+   -1.682,
+   -1.732,
+   -1.712,
+   -1.719,
+   -1.689,
+   -1.72,
+   -1.828
+  ],
+  "chapter_marks": [],
+  "method": "VADER word sentiment on each page's word counts (no text), 100 equal slices, smoothed, z-scored"
+ },
+ "cast": {
+  "nodes": [
+   {
+    "id": "Heather",
+    "mentions": 134,
+    "first_chapter": 1,
+    "by_chapter": [
+     8,
+     31,
+     19,
+     7,
+     30,
+     17,
+     3,
+     0,
+     13,
+     6
+    ]
+   },
+   {
+    "id": "Freeman",
+    "mentions": 71,
+    "first_chapter": 1,
+    "by_chapter": [
+     6,
+     5,
+     0,
+     19,
+     5,
+     9,
+     6,
+     7,
+     5,
+     9
+    ]
+   },
+   {
+    "id": "Rachel",
+    "mentions": 68,
+    "first_chapter": 1,
+    "by_chapter": [
+     5,
+     2,
+     3,
+     1,
+     0,
+     4,
+     10,
+     17,
+     8,
+     18
+    ]
+   },
+   {
+    "id": "David",
+    "mentions": 65,
+    "first_chapter": 2,
+    "by_chapter": [
+     0,
+     2,
+     7,
+     15,
+     4,
+     7,
+     5,
+     25,
+     0,
+     0
+    ]
+   },
+   {
+    "id": "Andy",
+    "mentions": 45,
+    "first_chapter": 5,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     0,
+     9,
+     5,
+     0,
+     9,
+     8,
+     14
+    ]
+   },
+   {
+    "id": "Ivy",
+    "mentions": 37,
+    "first_chapter": 1,
+    "by_chapter": [
+     5,
+     1,
+     2,
+     6,
+     0,
+     1,
+     0,
+     10,
+     11,
+     1
+    ]
+   },
+   {
+    "id": "Rachelle",
+    "mentions": 33,
+    "first_chapter": 2,
+    "by_chapter": [
+     0,
+     9,
+     4,
+     0,
+     0,
+     3,
+     2,
+     13,
+     2,
+     0
+    ]
+   },
+   {
+    "id": "Melinda",
+    "mentions": 31,
+    "first_chapter": 1,
+    "by_chapter": [
+     3,
+     5,
+     2,
+     2,
+     1,
+     7,
+     6,
+     1,
+     1,
+     3
+    ]
+   },
+   {
+    "id": "Nicole",
+    "mentions": 28,
+    "first_chapter": 1,
+    "by_chapter": [
+     12,
+     1,
+     0,
+     1,
+     2,
+     0,
+     0,
+     0,
+     10,
+     2
+    ]
+   },
+   {
+    "id": "Keen",
+    "mentions": 20,
+    "first_chapter": 2,
+    "by_chapter": [
+     0,
+     2,
+     0,
+     5,
+     2,
+     4,
+     2,
+     4,
+     1,
+     0
+    ]
+   },
+   {
+    "id": "Petrakis",
+    "mentions": 20,
+    "first_chapter": 2,
+    "by_chapter": [
+     0,
+     1,
+     6,
+     4,
+     2,
+     2,
+     1,
+     4,
+     0,
+     0
+    ]
+   },
+   {
+    "id": "Emily",
+    "mentions": 20,
+    "first_chapter": 3,
+    "by_chapter": [
+     0,
+     0,
+     4,
+     0,
+     13,
+     1,
+     1,
+     0,
+     1,
+     0
+    ]
+   }
+  ],
+  "edges": [
+   {
+    "a": "David",
+    "b": "Petrakis",
+    "w": 15
+   },
+   {
+    "a": "Andy",
+    "b": "Rachel",
+    "w": 15
+   },
+   {
+    "a": "Rachel",
+    "b": "Rachelle",
+    "w": 10
+   },
+   {
+    "a": "Emily",
+    "b": "Heather",
+    "w": 10
+   },
+   {
+    "a": "Heather",
+    "b": "Rachel",
+    "w": 9
+   },
+   {
+    "a": "Freeman",
+    "b": "Ivy",
+    "w": 9
+   },
+   {
+    "a": "David",
+    "b": "Keen",
+    "w": 8
+   },
+   {
+    "a": "Ivy",
+    "b": "Rachel",
+    "w": 7
+   },
+   {
+    "a": "Heather",
+    "b": "Melinda",
+    "w": 6
+   },
+   {
+    "a": "Heather",
+    "b": "Nicole",
+    "w": 5
+   },
+   {
+    "a": "Freeman",
+    "b": "Rachel",
+    "w": 5
+   },
+   {
+    "a": "Andy",
+    "b": "Ivy",
+    "w": 5
+   },
+   {
+    "a": "Keen",
+    "b": "Petrakis",
+    "w": 4
+   },
+   {
+    "a": "Freeman",
+    "b": "Melinda",
+    "w": 4
+   },
+   {
+    "a": "David",
+    "b": "Melinda",
+    "w": 4
+   },
+   {
+    "a": "Andy",
+    "b": "Freeman",
+    "w": 4
+   },
+   {
+    "a": "Andy",
+    "b": "Rachelle",
+    "w": 4
+   },
+   {
+    "a": "Nicole",
+    "b": "Rachel",
+    "w": 3
+   },
+   {
+    "a": "Melinda",
+    "b": "Rachel",
+    "w": 3
+   },
+   {
+    "a": "Ivy",
+    "b": "Melinda",
+    "w": 3
+   },
+   {
+    "a": "Freeman",
+    "b": "Heather",
+    "w": 3
+   },
+   {
+    "a": "Freeman",
+    "b": "Keen",
+    "w": 3
+   },
+   {
+    "a": "David",
+    "b": "Heather",
+    "w": 3
+   },
+   {
+    "a": "Andy",
+    "b": "Melinda",
+    "w": 3
+   },
+   {
+    "a": "Heather",
+    "b": "Keen",
+    "w": 3
+   }
+  ],
+  "slices": 10,
+  "method": "The most-named proper nouns in HathiTrust's per-page word counts (can include places). Two are linked when named on the same page 3+ times. Columns are tenths of the book."
+ }
+}

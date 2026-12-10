@@ -1,0 +1,731 @@
+{
+ "slug": "shakuntala",
+ "source": {
+  "name": "HathiTrust",
+  "id": "uc1.32106010311790",
+  "title": "Shakuntala, and other writings.",
+  "url": "https://babel.hathitrust.org/cgi/pt?id=uc1.32106010311790",
+  "edition": "1959"
+ },
+ "method": "word-counts",
+ "auto": true,
+ "role": "page",
+ "label": null,
+ "words": 64986,
+ "sentences": 5341,
+ "pages": 258,
+ "hours_silent": 4.3,
+ "hours_aloud": 7.2,
+ "difficulty": {
+  "fk_grade": 5.9,
+  "words_per_sentence": 12.2,
+  "median_sentence": null,
+  "long_sentence_share": null,
+  "syllables_per_word": 1.42
+ },
+ "dialogue_share": null,
+ "generated": "2026-12-10",
+ "vocabulary": {
+  "unique_words": 7432,
+  "ttr_1000": 0.452,
+  "rare_share": 0.0542,
+  "distinctive": [
+   {
+    "w": "cantos",
+    "n": 31
+   },
+   {
+    "w": "hermits",
+    "n": 41
+   },
+   {
+    "w": "canto",
+    "n": 56
+   },
+   {
+    "w": "hermitage",
+    "n": 55
+   },
+   {
+    "w": "blest",
+    "n": 8
+   },
+   {
+    "w": "kingly",
+    "n": 10
+   },
+   {
+    "w": "hermit",
+    "n": 77
+   },
+   {
+    "w": "stanzas",
+    "n": 20
+   },
+   {
+    "w": "joyfully",
+    "n": 18
+   },
+   {
+    "w": "loveliness",
+    "n": 11
+   },
+   {
+    "w": "thereupon",
+    "n": 9
+   },
+   {
+    "w": "ashoka",
+    "n": 8
+   },
+   {
+    "w": "nymph",
+    "n": 16
+   },
+   {
+    "w": "poetical",
+    "n": 8
+   },
+   {
+    "w": "thunders",
+    "n": 8
+   },
+   {
+    "w": "nymphs",
+    "n": 13
+   },
+   {
+    "w": "pious",
+    "n": 40
+   },
+   {
+    "w": "glances",
+    "n": 19
+   },
+   {
+    "w": "blossoms",
+    "n": 33
+   },
+   {
+    "w": "breezes",
+    "n": 10
+   },
+   {
+    "w": "thine",
+    "n": 25
+   },
+   {
+    "w": "sighing",
+    "n": 9
+   },
+   {
+    "w": "lotus",
+    "n": 50
+   },
+   {
+    "w": "chariot",
+    "n": 22
+   }
+  ],
+  "words_to_know": [
+   {
+    "w": "hermit",
+    "n": 77
+   },
+   {
+    "w": "canto",
+    "n": 56
+   },
+   {
+    "w": "hermitage",
+    "n": 55
+   },
+   {
+    "w": "hermits",
+    "n": 41
+   },
+   {
+    "w": "cantos",
+    "n": 31
+   },
+   {
+    "w": "chariot",
+    "n": 22
+   },
+   {
+    "w": "stanzas",
+    "n": 20
+   },
+   {
+    "w": "glances",
+    "n": 19
+   },
+   {
+    "w": "joyfully",
+    "n": 18
+   },
+   {
+    "w": "nymph",
+    "n": 16
+   },
+   {
+    "w": "maids",
+    "n": 16
+   },
+   {
+    "w": "nymphs",
+    "n": 13
+   },
+   {
+    "w": "stanza",
+    "n": 11
+   },
+   {
+    "w": "loveliness",
+    "n": 11
+   },
+   {
+    "w": "fragrant",
+    "n": 11
+   },
+   {
+    "w": "bower",
+    "n": 11
+   },
+   {
+    "w": "austere",
+    "n": 11
+   },
+   {
+    "w": "trembling",
+    "n": 10
+   },
+   {
+    "w": "manhood",
+    "n": 10
+   },
+   {
+    "w": "kingly",
+    "n": 10
+   },
+   {
+    "w": "breezes",
+    "n": 10
+   },
+   {
+    "w": "bosom",
+    "n": 10
+   },
+   {
+    "w": "thereupon",
+    "n": 9
+   },
+   {
+    "w": "sighing",
+    "n": 9
+   },
+   {
+    "w": "prologue",
+    "n": 9
+   },
+   {
+    "w": "maidens",
+    "n": 9
+   },
+   {
+    "w": "gazing",
+    "n": 9
+   },
+   {
+    "w": "virtuous",
+    "n": 8
+   },
+   {
+    "w": "twigs",
+    "n": 8
+   },
+   {
+    "w": "thunders",
+    "n": 8
+   }
+  ]
+ },
+ "arc": {
+  "points": [
+   0.163,
+   0.331,
+   0.46,
+   0.591,
+   0.72,
+   1.027,
+   1.367,
+   1.563,
+   1.618,
+   1.669,
+   1.664,
+   1.628,
+   1.54,
+   1.389,
+   1.17,
+   0.884,
+   0.677,
+   0.5,
+   0.313,
+   0.143,
+   0.05,
+   -0.019,
+   -0.048,
+   -0.073,
+   -0.011,
+   0.051,
+   0.137,
+   0.257,
+   0.398,
+   0.443,
+   0.422,
+   0.357,
+   0.302,
+   0.133,
+   -0.067,
+   -0.261,
+   -0.49,
+   -0.793,
+   -1.028,
+   -1.175,
+   -1.258,
+   -1.355,
+   -1.372,
+   -1.362,
+   -1.302,
+   -1.165,
+   -0.902,
+   -0.649,
+   -0.367,
+   -0.108,
+   0.177,
+   0.48,
+   0.845,
+   1.136,
+   1.269,
+   1.324,
+   1.33,
+   1.29,
+   1.273,
+   1.247,
+   1.157,
+   0.924,
+   0.638,
+   0.442,
+   0.248,
+   0.04,
+   -0.282,
+   -0.657,
+   -1.081,
+   -1.434,
+   -1.661,
+   -1.798,
+   -1.888,
+   -1.966,
+   -1.914,
+   -1.67,
+   -1.399,
+   -1.109,
+   -0.964,
+   -0.916,
+   -0.896,
+   -0.904,
+   -0.886,
+   -0.929,
+   -1.083,
+   -1.207,
+   -1.239,
+   -1.062,
+   -0.823,
+   -0.547,
+   -0.275,
+   -0.007,
+   0.209,
+   0.485,
+   0.747,
+   0.932,
+   0.99,
+   1.048,
+   1.085,
+   1.117
+  ],
+  "chapter_marks": [],
+  "method": "VADER word sentiment on each page's word counts (no text), 100 equal slices, smoothed, z-scored"
+ },
+ "cast": {
+  "nodes": [
+   {
+    "id": "Shakuntala",
+    "mentions": 251,
+    "first_chapter": 1,
+    "by_chapter": [
+     7,
+     59,
+     64,
+     52,
+     21,
+     46,
+     1,
+     1,
+     0,
+     0
+    ]
+   },
+   {
+    "id": "Kalidasa",
+    "mentions": 159,
+    "first_chapter": 1,
+    "by_chapter": [
+     80,
+     20,
+     0,
+     0,
+     0,
+     15,
+     14,
+     20,
+     9,
+     1
+    ]
+   },
+   {
+    "id": "Rama",
+    "mentions": 87,
+    "first_chapter": 1,
+    "by_chapter": [
+     2,
+     1,
+     0,
+     0,
+     0,
+     0,
+     8,
+     72,
+     2,
+     2
+    ]
+   },
+   {
+    "id": "Priyamvada",
+    "mentions": 75,
+    "first_chapter": 2,
+    "by_chapter": [
+     0,
+     23,
+     36,
+     15,
+     0,
+     1,
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "id": "Kanva",
+    "mentions": 72,
+    "first_chapter": 2,
+    "by_chapter": [
+     0,
+     9,
+     2,
+     41,
+     0,
+     20,
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "id": "Anusuya",
+    "mentions": 66,
+    "first_chapter": 2,
+    "by_chapter": [
+     0,
+     23,
+     26,
+     16,
+     0,
+     1,
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "id": "Raghu",
+    "mentions": 50,
+    "first_chapter": 1,
+    "by_chapter": [
+     11,
+     2,
+     0,
+     0,
+     0,
+     0,
+     17,
+     12,
+     8,
+     0
+    ]
+   },
+   {
+    "id": "Dushyanta",
+    "mentions": 41,
+    "first_chapter": 1,
+    "by_chapter": [
+     4,
+     10,
+     4,
+     3,
+     4,
+     16,
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "id": "Indra",
+    "mentions": 38,
+    "first_chapter": 3,
+    "by_chapter": [
+     0,
+     0,
+     2,
+     2,
+     8,
+     6,
+     2,
+     0,
+     16,
+     2
+    ]
+   },
+   {
+    "id": "Sanskrit",
+    "mentions": 37,
+    "first_chapter": 1,
+    "by_chapter": [
+     18,
+     16,
+     0,
+     1,
+     0,
+     1,
+     0,
+     0,
+     1,
+     0
+    ]
+   },
+   {
+    "id": "India",
+    "mentions": 36,
+    "first_chapter": 1,
+    "by_chapter": [
+     19,
+     3,
+     0,
+     0,
+     0,
+     1,
+     3,
+     6,
+     4,
+     0
+    ]
+   },
+   {
+    "id": "Urvashi",
+    "mentions": 36,
+    "first_chapter": 1,
+    "by_chapter": [
+     5,
+     2,
+     0,
+     0,
+     0,
+     0,
+     28,
+     1,
+     0,
+     0
+    ]
+   }
+  ],
+  "edges": [
+   {
+    "a": "Kanva",
+    "b": "Shakuntala",
+    "w": 24
+   },
+   {
+    "a": "Priyamvada",
+    "b": "Shakuntala",
+    "w": 24
+   },
+   {
+    "a": "Anusuya",
+    "b": "Shakuntala",
+    "w": 22
+   },
+   {
+    "a": "Dushyanta",
+    "b": "Shakuntala",
+    "w": 21
+   },
+   {
+    "a": "Anusuya",
+    "b": "Priyamvada",
+    "w": 20
+   },
+   {
+    "a": "Kalidasa",
+    "b": "Raghu",
+    "w": 17
+   },
+   {
+    "a": "Kalidasa",
+    "b": "Shakuntala",
+    "w": 17
+   },
+   {
+    "a": "India",
+    "b": "Kalidasa",
+    "w": 16
+   },
+   {
+    "a": "Kalidasa",
+    "b": "Sanskrit",
+    "w": 15
+   },
+   {
+    "a": "Kalidasa",
+    "b": "Rama",
+    "w": 12
+   },
+   {
+    "a": "Raghu",
+    "b": "Rama",
+    "w": 11
+   },
+   {
+    "a": "Kalidasa",
+    "b": "Urvashi",
+    "w": 10
+   },
+   {
+    "a": "India",
+    "b": "Raghu",
+    "w": 10
+   },
+   {
+    "a": "Sanskrit",
+    "b": "Shakuntala",
+    "w": 10
+   },
+   {
+    "a": "Kanva",
+    "b": "Priyamvada",
+    "w": 9
+   },
+   {
+    "a": "India",
+    "b": "Sanskrit",
+    "w": 8
+   },
+   {
+    "a": "Anusuya",
+    "b": "Kanva",
+    "w": 8
+   },
+   {
+    "a": "India",
+    "b": "Shakuntala",
+    "w": 7
+   },
+   {
+    "a": "India",
+    "b": "Rama",
+    "w": 7
+   },
+   {
+    "a": "Dushyanta",
+    "b": "Kanva",
+    "w": 7
+   },
+   {
+    "a": "Dushyanta",
+    "b": "Kalidasa",
+    "w": 6
+   },
+   {
+    "a": "India",
+    "b": "Urvashi",
+    "w": 5
+   },
+   {
+    "a": "Dushyanta",
+    "b": "Priyamvada",
+    "w": 5
+   },
+   {
+    "a": "Raghu",
+    "b": "Shakuntala",
+    "w": 4
+   },
+   {
+    "a": "Raghu",
+    "b": "Urvashi",
+    "w": 4
+   },
+   {
+    "a": "Dushyanta",
+    "b": "Sanskrit",
+    "w": 4
+   },
+   {
+    "a": "Anusuya",
+    "b": "Dushyanta",
+    "w": 4
+   },
+   {
+    "a": "Dushyanta",
+    "b": "Indra",
+    "w": 4
+   },
+   {
+    "a": "Indra",
+    "b": "Shakuntala",
+    "w": 4
+   },
+   {
+    "a": "Kalidasa",
+    "b": "Kanva",
+    "w": 4
+   },
+   {
+    "a": "Shakuntala",
+    "b": "Urvashi",
+    "w": 3
+   },
+   {
+    "a": "Raghu",
+    "b": "Sanskrit",
+    "w": 3
+   }
+  ],
+  "slices": 10,
+  "method": "The most-named proper nouns in HathiTrust's per-page word counts (can include places). Two are linked when named on the same page 3+ times. Columns are tenths of the book."
+ }
+}

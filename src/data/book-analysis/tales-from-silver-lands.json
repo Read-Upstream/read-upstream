@@ -1,0 +1,541 @@
+{
+ "slug": "tales-from-silver-lands",
+ "source": {
+  "name": "Project Gutenberg",
+  "id": 68292,
+  "title": "Tales from silver lands",
+  "url": "https://www.gutenberg.org/ebooks/68292"
+ },
+ "method": "full-text",
+ "auto": true,
+ "role": "page",
+ "label": null,
+ "words": 56387,
+ "sentences": 2268,
+ "hours_silent": 3.8,
+ "hours_aloud": 6.3,
+ "difficulty": {
+  "fk_grade": 8.6,
+  "words_per_sentence": 24.9,
+  "median_sentence": 23.0,
+  "long_sentence_share": 0.166,
+  "syllables_per_word": 1.23
+ },
+ "sentence_hist": [
+  0.0732,
+  0.1252,
+  0.1195,
+  0.1265,
+  0.1204,
+  0.1221,
+  0.1636,
+  0.0864,
+  0.0631
+ ],
+ "dialogue_share": 0.124,
+ "generated": "2026-12-10",
+ "vocabulary": {
+  "unique_words": 4422,
+  "ttr_1000": 0.38,
+  "rare_share": 0.0226,
+  "distinctive": [
+   {
+    "w": "manikins",
+    "n": 17
+   },
+   {
+    "w": "calabash",
+    "n": 16
+   },
+   {
+    "w": "leaped",
+    "n": 20
+   },
+   {
+    "w": "bade",
+    "n": 13
+   },
+   {
+    "w": "condor",
+    "n": 19
+   },
+   {
+    "w": "crag",
+    "n": 9
+   },
+   {
+    "w": "humming",
+    "n": 29
+   },
+   {
+    "w": "iguana",
+    "n": 8
+   },
+   {
+    "w": "gourd",
+    "n": 9
+   },
+   {
+    "w": "rubies",
+    "n": 8
+   },
+   {
+    "w": "roared",
+    "n": 9
+   },
+   {
+    "w": "wrinkled",
+    "n": 8
+   },
+   {
+    "w": "witch",
+    "n": 83
+   },
+   {
+    "w": "swiftly",
+    "n": 22
+   },
+   {
+    "w": "stepmother",
+    "n": 9
+   },
+   {
+    "w": "toad",
+    "n": 12
+   },
+   {
+    "w": "leaping",
+    "n": 9
+   },
+   {
+    "w": "wept",
+    "n": 9
+   },
+   {
+    "w": "maiden",
+    "n": 32
+   },
+   {
+    "w": "mischief",
+    "n": 11
+   },
+   {
+    "w": "bushes",
+    "n": 18
+   },
+   {
+    "w": "panther",
+    "n": 21
+   },
+   {
+    "w": "thorn",
+    "n": 14
+   },
+   {
+    "w": "sped",
+    "n": 8
+   }
+  ],
+  "words_to_know": [
+   {
+    "w": "humming",
+    "n": 29
+   },
+   {
+    "w": "leaped",
+    "n": 20
+   },
+   {
+    "w": "condor",
+    "n": 19
+   },
+   {
+    "w": "calabash",
+    "n": 16
+   },
+   {
+    "w": "stepmother",
+    "n": 9
+   },
+   {
+    "w": "roared",
+    "n": 9
+   },
+   {
+    "w": "leaping",
+    "n": 9
+   },
+   {
+    "w": "gourd",
+    "n": 9
+   },
+   {
+    "w": "wrinkled",
+    "n": 8
+   },
+   {
+    "w": "rubies",
+    "n": 8
+   },
+   {
+    "w": "iguana",
+    "n": 8
+   },
+   {
+    "w": "shone",
+    "n": 7
+   },
+   {
+    "w": "plucked",
+    "n": 7
+   },
+   {
+    "w": "hilltop",
+    "n": 7
+   },
+   {
+    "w": "armadillo",
+    "n": 7
+   },
+   {
+    "w": "withered",
+    "n": 6
+   },
+   {
+    "w": "tangle",
+    "n": 6
+   },
+   {
+    "w": "serpents",
+    "n": 6
+   },
+   {
+    "w": "ragged",
+    "n": 6
+   },
+   {
+    "w": "pluck",
+    "n": 6
+   },
+   {
+    "w": "glittering",
+    "n": 6
+   },
+   {
+    "w": "flamingo",
+    "n": 6
+   },
+   {
+    "w": "crouched",
+    "n": 6
+   },
+   {
+    "w": "crawled",
+    "n": 6
+   },
+   {
+    "w": "astonished",
+    "n": 6
+   },
+   {
+    "w": "whiskers",
+    "n": 5
+   },
+   {
+    "w": "whirled",
+    "n": 5
+   },
+   {
+    "w": "thorns",
+    "n": 5
+   },
+   {
+    "w": "lasso",
+    "n": 5
+   },
+   {
+    "w": "grieved",
+    "n": 5
+   }
+  ]
+ },
+ "chapters": [
+  {
+   "n": 1,
+   "label": "CL",
+   "title": "COPYRIGHT, 1924, BY",
+   "words": 42689,
+   "aloud_min": 285,
+   "silent_min": 171
+  },
+  {
+   "n": 2,
+   "label": "II",
+   "title": null,
+   "words": 3870,
+   "aloud_min": 26,
+   "silent_min": 15
+  },
+  {
+   "n": 3,
+   "label": "III",
+   "title": null,
+   "words": 9828,
+   "aloud_min": 66,
+   "silent_min": 39
+  }
+ ],
+ "first_line": "One day there came to their house a man in a torn poncho....................... _Frontispiece_",
+ "arc": {
+  "points": [
+   3.01,
+   2.839,
+   2.717,
+   2.542,
+   2.354,
+   2.001,
+   1.694,
+   1.24,
+   0.771,
+   0.392,
+   0.07,
+   -0.287,
+   -0.598,
+   -0.794,
+   -0.865,
+   -0.94,
+   -0.942,
+   -0.945,
+   -0.917,
+   -0.952,
+   -1.016,
+   -1.05,
+   -1.184,
+   -1.373,
+   -1.508,
+   -1.545,
+   -1.523,
+   -1.55,
+   -1.516,
+   -1.31,
+   -1.062,
+   -0.772,
+   -0.479,
+   -0.217,
+   -0.13,
+   -0.056,
+   0.062,
+   0.177,
+   0.112,
+   0.048,
+   -0.034,
+   -0.096,
+   -0.138,
+   -0.052,
+   -0.066,
+   -0.153,
+   -0.248,
+   -0.255,
+   -0.339,
+   -0.335,
+   -0.362,
+   -0.412,
+   -0.488,
+   -0.35,
+   -0.146,
+   0.076,
+   0.334,
+   0.598,
+   0.723,
+   0.837,
+   0.907,
+   1.008,
+   0.893,
+   0.72,
+   0.471,
+   0.182,
+   -0.089,
+   -0.296,
+   -0.512,
+   -0.712,
+   -0.953,
+   -1.082,
+   -1.093,
+   -1.001,
+   -0.959,
+   -0.872,
+   -0.796,
+   -0.672,
+   -0.488,
+   -0.295,
+   -0.111,
+   -0.046,
+   -0.018,
+   -0.001,
+   -0.049,
+   -0.047,
+   -0.038,
+   -0.01,
+   0.066,
+   0.13,
+   0.24,
+   0.328,
+   0.527,
+   0.796,
+   1.024,
+   1.274,
+   1.376,
+   1.445,
+   1.529,
+   1.632
+  ],
+  "chapter_marks": [
+   0.0,
+   75.71,
+   82.57
+  ],
+  "method": "VADER sentence sentiment, 100 equal slices, smoothed, z-scored"
+ },
+ "cast": {
+  "nodes": [
+   {
+    "id": "Nasca",
+    "mentions": 61,
+    "first_chapter": 2,
+    "by_chapter": [
+     0,
+     61,
+     0
+    ]
+   },
+   {
+    "id": "Aura",
+    "mentions": 42,
+    "first_chapter": 1,
+    "by_chapter": [
+     42,
+     0,
+     0
+    ]
+   },
+   {
+    "id": "Suso",
+    "mentions": 33,
+    "first_chapter": 1,
+    "by_chapter": [
+     25,
+     0,
+     8
+    ]
+   },
+   {
+    "id": "Cabrakan",
+    "mentions": 31,
+    "first_chapter": 1,
+    "by_chapter": [
+     31,
+     0,
+     0
+    ]
+   },
+   {
+    "id": "Borac",
+    "mentions": 30,
+    "first_chapter": 1,
+    "by_chapter": [
+     30,
+     0,
+     0
+    ]
+   },
+   {
+    "id": "Rairu",
+    "mentions": 29,
+    "first_chapter": 3,
+    "by_chapter": [
+     0,
+     0,
+     29
+    ]
+   },
+   {
+    "id": "Enano",
+    "mentions": 27,
+    "first_chapter": 1,
+    "by_chapter": [
+     27,
+     0,
+     0
+    ]
+   },
+   {
+    "id": "Luis",
+    "mentions": 23,
+    "first_chapter": 1,
+    "by_chapter": [
+     23,
+     0,
+     0
+    ]
+   },
+   {
+    "id": "Hunbatz",
+    "mentions": 22,
+    "first_chapter": 1,
+    "by_chapter": [
+     22,
+     0,
+     0
+    ]
+   },
+   {
+    "id": "Maconahola",
+    "mentions": 22,
+    "first_chapter": 1,
+    "by_chapter": [
+     22,
+     0,
+     0
+    ]
+   },
+   {
+    "id": "Hunapu",
+    "mentions": 21,
+    "first_chapter": 1,
+    "by_chapter": [
+     21,
+     0,
+     0
+    ]
+   },
+   {
+    "id": "Zipacna",
+    "mentions": 21,
+    "first_chapter": 1,
+    "by_chapter": [
+     21,
+     0,
+     0
+    ]
+   }
+  ],
+  "edges": [
+   {
+    "a": "Cabrakan",
+    "b": "Hunapu",
+    "w": 6
+   },
+   {
+    "a": "Cabrakan",
+    "b": "Zipacna",
+    "w": 3
+   },
+   {
+    "a": "Hunapu",
+    "b": "Zipacna",
+    "w": 2
+   }
+  ],
+  "method": "Name mentions; two characters are linked when named in the same paragraph (2+ times). Names found automatically: the most-named capitalised words, which can include places."
+ }
+}

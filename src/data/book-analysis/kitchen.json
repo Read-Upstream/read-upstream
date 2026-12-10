@@ -1,0 +1,548 @@
+{
+ "slug": "kitchen",
+ "source": {
+  "name": "HathiTrust",
+  "id": "uva.x030008381",
+  "title": "Kitchen /",
+  "url": "https://babel.hathitrust.org/cgi/pt?id=uva.x030008381",
+  "edition": "1993"
+ },
+ "method": "word-counts",
+ "auto": true,
+ "role": "page",
+ "label": null,
+ "words": 39946,
+ "sentences": 3612,
+ "pages": 163,
+ "hours_silent": 2.7,
+ "hours_aloud": 4.4,
+ "difficulty": {
+  "fk_grade": 4.4,
+  "words_per_sentence": 11.1,
+  "median_sentence": null,
+  "long_sentence_share": null,
+  "syllables_per_word": 1.33
+ },
+ "dialogue_share": null,
+ "generated": "2026-12-10",
+ "vocabulary": {
+  "unique_words": 4476,
+  "ttr_1000": 0.416,
+  "rare_share": 0.0322,
+  "distinctive": [
+   {
+    "w": "katsudon",
+    "n": 14
+   },
+   {
+    "w": "tofu",
+    "n": 13
+   },
+   {
+    "w": "awoke",
+    "n": 9
+   },
+   {
+    "w": "smiled",
+    "n": 43
+   },
+   {
+    "w": "shone",
+    "n": 10
+   },
+   {
+    "w": "gloom",
+    "n": 8
+   },
+   {
+    "w": "nodded",
+    "n": 9
+   },
+   {
+    "w": "jogging",
+    "n": 8
+   },
+   {
+    "w": "sofa",
+    "n": 20
+   },
+   {
+    "w": "parted",
+    "n": 8
+   },
+   {
+    "w": "grandmother",
+    "n": 39
+   },
+   {
+    "w": "smiling",
+    "n": 38
+   },
+   {
+    "w": "waved",
+    "n": 8
+   },
+   {
+    "w": "refrigerator",
+    "n": 9
+   },
+   {
+    "w": "calmly",
+    "n": 8
+   },
+   {
+    "w": "pineapple",
+    "n": 8
+   },
+   {
+    "w": "sleepy",
+    "n": 10
+   },
+   {
+    "w": "stared",
+    "n": 8
+   },
+   {
+    "w": "loneliness",
+    "n": 8
+   },
+   {
+    "w": "laughed",
+    "n": 28
+   },
+   {
+    "w": "rang",
+    "n": 8
+   },
+   {
+    "w": "sailor",
+    "n": 9
+   },
+   {
+    "w": "faint",
+    "n": 9
+   },
+   {
+    "w": "terribly",
+    "n": 12
+   }
+  ],
+  "words_to_know": [
+   {
+    "w": "shone",
+    "n": 10
+   },
+   {
+    "w": "awoke",
+    "n": 9
+   },
+   {
+    "w": "thermos",
+    "n": 6
+   },
+   {
+    "w": "puzzled",
+    "n": 6
+   },
+   {
+    "w": "enveloped",
+    "n": 6
+   },
+   {
+    "w": "darkened",
+    "n": 6
+   },
+   {
+    "w": "trembled",
+    "n": 5
+   },
+   {
+    "w": "tempura",
+    "n": 5
+   },
+   {
+    "w": "intently",
+    "n": 5
+   },
+   {
+    "w": "dirigible",
+    "n": 5
+   },
+   {
+    "w": "cheerfully",
+    "n": 5
+   },
+   {
+    "w": "soupy",
+    "n": 4
+   },
+   {
+    "w": "scrubbing",
+    "n": 4
+   },
+   {
+    "w": "peering",
+    "n": 4
+   },
+   {
+    "w": "panting",
+    "n": 4
+   },
+   {
+    "w": "mopping",
+    "n": 4
+   },
+   {
+    "w": "handkerchief",
+    "n": 4
+   },
+   {
+    "w": "glittering",
+    "n": 4
+   },
+   {
+    "w": "faintly",
+    "n": 4
+   },
+   {
+    "w": "exclaimed",
+    "n": 4
+   },
+   {
+    "w": "doorbell",
+    "n": 4
+   },
+   {
+    "w": "weakly",
+    "n": 3
+   },
+   {
+    "w": "trembling",
+    "n": 3
+   },
+   {
+    "w": "takeout",
+    "n": 3
+   },
+   {
+    "w": "swish",
+    "n": 3
+   },
+   {
+    "w": "sleepily",
+    "n": 3
+   },
+   {
+    "w": "shudder",
+    "n": 3
+   },
+   {
+    "w": "serene",
+    "n": 3
+   },
+   {
+    "w": "rustled",
+    "n": 3
+   },
+   {
+    "w": "roared",
+    "n": 3
+   }
+  ]
+ },
+ "arc": {
+  "points": [
+   0.901,
+   0.978,
+   1.049,
+   1.176,
+   1.338,
+   1.554,
+   1.784,
+   1.893,
+   1.987,
+   2.045,
+   2.062,
+   1.996,
+   1.906,
+   1.685,
+   1.449,
+   1.169,
+   1.011,
+   0.826,
+   0.715,
+   0.653,
+   0.614,
+   0.429,
+   0.272,
+   0.136,
+   0.06,
+   -0.122,
+   -0.317,
+   -0.645,
+   -0.941,
+   -1.191,
+   -1.282,
+   -1.248,
+   -1.243,
+   -1.291,
+   -1.313,
+   -1.304,
+   -1.136,
+   -1.068,
+   -0.984,
+   -1.021,
+   -1.166,
+   -1.169,
+   -1.163,
+   -1.078,
+   -0.947,
+   -0.987,
+   -0.992,
+   -1.023,
+   -0.989,
+   -0.885,
+   -0.952,
+   -0.919,
+   -0.998,
+   -1.128,
+   -1.114,
+   -1.061,
+   -1.07,
+   -1.001,
+   -0.987,
+   -0.899,
+   -0.926,
+   -0.824,
+   -0.663,
+   -0.616,
+   -0.643,
+   -0.56,
+   -0.533,
+   -0.478,
+   -0.375,
+   -0.285,
+   -0.285,
+   -0.444,
+   -0.505,
+   -0.475,
+   -0.341,
+   -0.242,
+   -0.155,
+   -0.159,
+   -0.029,
+   0.111,
+   0.402,
+   0.613,
+   0.803,
+   0.809,
+   0.786,
+   0.745,
+   0.753,
+   0.639,
+   0.542,
+   0.367,
+   0.324,
+   0.362,
+   0.419,
+   0.561,
+   0.693,
+   0.835,
+   0.94,
+   1.066,
+   1.284,
+   1.43
+  ],
+  "chapter_marks": [],
+  "method": "VADER word sentiment on each page's word counts (no text), 100 equal slices, smoothed, z-scored"
+ },
+ "cast": {
+  "nodes": [
+   {
+    "id": "Yuichi",
+    "mentions": 183,
+    "first_chapter": 1,
+    "by_chapter": [
+     17,
+     24,
+     24,
+     31,
+     30,
+     23,
+     34,
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "id": "Eriko",
+    "mentions": 70,
+    "first_chapter": 1,
+    "by_chapter": [
+     5,
+     5,
+     18,
+     14,
+     3,
+     17,
+     8,
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "id": "Hitoshi",
+    "mentions": 53,
+    "first_chapter": 8,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     22,
+     16,
+     15
+    ]
+   },
+   {
+    "id": "Hiiragi",
+    "mentions": 45,
+    "first_chapter": 8,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     19,
+     19,
+     7
+    ]
+   },
+   {
+    "id": "Mikage",
+    "mentions": 37,
+    "first_chapter": 1,
+    "by_chapter": [
+     6,
+     2,
+     3,
+     4,
+     11,
+     7,
+     4,
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "id": "Urara",
+    "mentions": 33,
+    "first_chapter": 8,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     6,
+     10,
+     17
+    ]
+   },
+   {
+    "id": "Yoshimoto",
+    "mentions": 22,
+    "first_chapter": 1,
+    "by_chapter": [
+     18,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     4
+    ]
+   },
+   {
+    "id": "Chika",
+    "mentions": 20,
+    "first_chapter": 6,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     19,
+     1,
+     0,
+     0,
+     0
+    ]
+   }
+  ],
+  "edges": [
+   {
+    "a": "Eriko",
+    "b": "Yuichi",
+    "w": 31
+   },
+   {
+    "a": "Mikage",
+    "b": "Yuichi",
+    "w": 24
+   },
+   {
+    "a": "Eriko",
+    "b": "Mikage",
+    "w": 14
+   },
+   {
+    "a": "Hiiragi",
+    "b": "Hitoshi",
+    "w": 14
+   },
+   {
+    "a": "Hitoshi",
+    "b": "Urara",
+    "w": 7
+   },
+   {
+    "a": "Hiiragi",
+    "b": "Urara",
+    "w": 6
+   },
+   {
+    "a": "Chika",
+    "b": "Mikage",
+    "w": 5
+   },
+   {
+    "a": "Chika",
+    "b": "Eriko",
+    "w": 4
+   },
+   {
+    "a": "Chika",
+    "b": "Yuichi",
+    "w": 4
+   }
+  ],
+  "slices": 10,
+  "method": "The most-named proper nouns in HathiTrust's per-page word counts (can include places). Two are linked when named on the same page 3+ times. Columns are tenths of the book."
+ }
+}

@@ -1,0 +1,445 @@
+{
+ "slug": "the-antichrist",
+ "source": {
+  "name": "Project Gutenberg",
+  "id": 19322,
+  "title": "The Antichrist",
+  "url": "https://www.gutenberg.org/ebooks/19322"
+ },
+ "method": "full-text",
+ "auto": true,
+ "role": "page",
+ "label": null,
+ "words": 34330,
+ "sentences": 1116,
+ "hours_silent": 2.3,
+ "hours_aloud": 3.8,
+ "difficulty": {
+  "fk_grade": 14.4,
+  "words_per_sentence": 30.8,
+  "median_sentence": 26.0,
+  "long_sentence_share": 0.265,
+  "syllables_per_word": 1.52
+ },
+ "sentence_hist": [
+  0.0573,
+  0.1022,
+  0.1156,
+  0.103,
+  0.1102,
+  0.1093,
+  0.1461,
+  0.0959,
+  0.1604
+ ],
+ "dialogue_share": 0.056,
+ "generated": "2026-12-10",
+ "vocabulary": {
+  "unique_words": 5150,
+  "ttr_1000": 0.435,
+  "rare_share": 0.0358,
+  "distinctive": [
+   {
+    "w": "ressentiment",
+    "n": 9
+   },
+   {
+    "w": "blessedness",
+    "n": 10
+   },
+   {
+    "w": "plutocracy",
+    "n": 11
+   },
+   {
+    "w": "tidings",
+    "n": 11
+   },
+   {
+    "w": "cadence",
+    "n": 24
+   },
+   {
+    "w": "priestly",
+    "n": 13
+   },
+   {
+    "w": "theologians",
+    "n": 12
+   },
+   {
+    "w": "instincts",
+    "n": 37
+   },
+   {
+    "w": "theologian",
+    "n": 8
+   },
+   {
+    "w": "sickly",
+    "n": 8
+   },
+   {
+    "w": "instinct",
+    "n": 52
+   },
+   {
+    "w": "botched",
+    "n": 8
+   },
+   {
+    "w": "intellect",
+    "n": 14
+   },
+   {
+    "w": "mankind",
+    "n": 29
+   },
+   {
+    "w": "morality",
+    "n": 23
+   },
+   {
+    "w": "immortality",
+    "n": 8
+   },
+   {
+    "w": "contradiction",
+    "n": 8
+   },
+   {
+    "w": "notions",
+    "n": 9
+   },
+   {
+    "w": "salvation",
+    "n": 21
+   },
+   {
+    "w": "priest",
+    "n": 50
+   },
+   {
+    "w": "virtue",
+    "n": 20
+   },
+   {
+    "w": "conscience",
+    "n": 18
+   },
+   {
+    "w": "spectacle",
+    "n": 8
+   },
+   {
+    "w": "convictions",
+    "n": 10
+   }
+  ],
+  "words_to_know": [
+   {
+    "w": "cadence",
+    "n": 24
+   },
+   {
+    "w": "priestly",
+    "n": 13
+   },
+   {
+    "w": "theologians",
+    "n": 12
+   },
+   {
+    "w": "tidings",
+    "n": 11
+   },
+   {
+    "w": "plutocracy",
+    "n": 11
+   },
+   {
+    "w": "theologian",
+    "n": 8
+   },
+   {
+    "w": "sickly",
+    "n": 8
+   },
+   {
+    "w": "botched",
+    "n": 8
+   },
+   {
+    "w": "subterranean",
+    "n": 7
+   },
+   {
+    "w": "instinctive",
+    "n": 7
+   },
+   {
+    "w": "imperium",
+    "n": 7
+   },
+   {
+    "w": "egoism",
+    "n": 7
+   },
+   {
+    "w": "willed",
+    "n": 6
+   },
+   {
+    "w": "prerequisite",
+    "n": 6
+   },
+   {
+    "w": "susceptibility",
+    "n": 5
+   },
+   {
+    "w": "shrewd",
+    "n": 5
+   },
+   {
+    "w": "indecent",
+    "n": 5
+   },
+   {
+    "w": "imaginable",
+    "n": 5
+   },
+   {
+    "w": "hitherto",
+    "n": 5
+   },
+   {
+    "w": "falsification",
+    "n": 5
+   },
+   {
+    "w": "falsehood",
+    "n": 5
+   },
+   {
+    "w": "doctrines",
+    "n": 5
+   },
+   {
+    "w": "bigots",
+    "n": 5
+   },
+   {
+    "w": "aristocracy",
+    "n": 5
+   },
+   {
+    "w": "superstition",
+    "n": 4
+   },
+   {
+    "w": "sentimentality",
+    "n": 4
+   },
+   {
+    "w": "scepticism",
+    "n": 4
+   },
+   {
+    "w": "rabble",
+    "n": 4
+   },
+   {
+    "w": "proletariat",
+    "n": 4
+   },
+   {
+    "w": "piety",
+    "n": 4
+   }
+  ]
+ },
+ "chapters": [
+  {
+   "n": 1,
+   "label": "Whole book",
+   "title": null,
+   "words": 34330,
+   "aloud_min": 229,
+   "silent_min": 137
+  }
+ ],
+ "first_line": "A complete list to date of this series of popular reprints, bound uniformly with a design and endpapers by Claude Bragdon, may be found at the back of this volume.",
+ "arc": {
+  "points": [
+   -1.334,
+   -1.239,
+   -1.186,
+   -1.118,
+   -1.111,
+   -1.15,
+   -1.106,
+   -0.829,
+   -0.691,
+   -0.742,
+   -0.735,
+   -0.658,
+   -0.563,
+   -0.441,
+   -0.367,
+   -0.405,
+   -0.561,
+   -0.537,
+   -0.449,
+   -0.424,
+   -0.442,
+   -0.505,
+   -0.492,
+   -0.27,
+   0.124,
+   0.526,
+   0.741,
+   0.994,
+   1.2,
+   1.323,
+   1.463,
+   1.572,
+   1.459,
+   1.272,
+   1.102,
+   1.107,
+   1.092,
+   1.129,
+   1.229,
+   1.265,
+   1.181,
+   1.072,
+   0.886,
+   0.764,
+   0.495,
+   0.176,
+   0.002,
+   -0.149,
+   -0.207,
+   -0.161,
+   0.01,
+   0.181,
+   0.203,
+   0.267,
+   0.325,
+   0.048,
+   -0.275,
+   -0.699,
+   -1.076,
+   -1.4,
+   -1.658,
+   -1.813,
+   -1.956,
+   -2.011,
+   -1.747,
+   -1.487,
+   -1.212,
+   -1.07,
+   -0.894,
+   -0.771,
+   -0.701,
+   -0.672,
+   -0.614,
+   -0.667,
+   -0.611,
+   -0.359,
+   0.027,
+   0.149,
+   0.294,
+   0.47,
+   0.754,
+   1.019,
+   1.362,
+   1.581,
+   1.599,
+   1.514,
+   1.565,
+   1.69,
+   1.766,
+   1.752,
+   1.548,
+   1.139,
+   0.782,
+   0.435,
+   0.149,
+   -0.126,
+   -0.371,
+   -0.637,
+   -0.958,
+   -1.148
+  ],
+  "chapter_marks": [
+   0.0
+  ],
+  "method": "VADER sentence sentiment, 100 equal slices, smoothed, z-scored"
+ },
+ "cast": {
+  "nodes": [
+   {
+    "id": "Christianity",
+    "mentions": 110,
+    "first_chapter": 1,
+    "by_chapter": [
+     110
+    ]
+   },
+   {
+    "id": "Nietzsche",
+    "mentions": 43,
+    "first_chapter": 1,
+    "by_chapter": [
+     43
+    ]
+   },
+   {
+    "id": "Paul",
+    "mentions": 28,
+    "first_chapter": 1,
+    "by_chapter": [
+     28
+    ]
+   },
+   {
+    "id": "Jews",
+    "mentions": 21,
+    "first_chapter": 1,
+    "by_chapter": [
+     21
+    ]
+   }
+  ],
+  "edges": [
+   {
+    "a": "Christianity",
+    "b": "Paul",
+    "w": 9
+   },
+   {
+    "a": "Christianity",
+    "b": "Nietzsche",
+    "w": 8
+   },
+   {
+    "a": "Christianity",
+    "b": "Jews",
+    "w": 4
+   },
+   {
+    "a": "Jews",
+    "b": "Paul",
+    "w": 4
+   },
+   {
+    "a": "Nietzsche",
+    "b": "Paul",
+    "w": 2
+   }
+  ],
+  "method": "Name mentions; two characters are linked when named in the same paragraph (2+ times). Names found automatically: the most-named capitalised words, which can include places."
+ }
+}

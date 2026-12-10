@@ -1,0 +1,628 @@
+{
+ "slug": "the-days-of-abandonment",
+ "source": {
+  "name": "HathiTrust",
+  "id": "mdp.39015062571693",
+  "title": "The days of abandonment /",
+  "url": "https://babel.hathitrust.org/cgi/pt?id=mdp.39015062571693",
+  "edition": "2005"
+ },
+ "method": "word-counts",
+ "auto": true,
+ "role": "page",
+ "label": null,
+ "words": 60531,
+ "sentences": 3598,
+ "pages": 195,
+ "hours_silent": 4.0,
+ "hours_aloud": 6.7,
+ "difficulty": {
+  "fk_grade": 7.0,
+  "words_per_sentence": 16.8,
+  "median_sentence": null,
+  "long_sentence_share": null,
+  "syllables_per_word": 1.36
+ },
+ "dialogue_share": null,
+ "generated": "2026-12-10",
+ "vocabulary": {
+  "unique_words": 6038,
+  "ttr_1000": 0.427,
+  "rare_share": 0.0281,
+  "distinctive": [
+   {
+    "w": "murmured",
+    "n": 17
+   },
+   {
+    "w": "nightgown",
+    "n": 9
+   },
+   {
+    "w": "insecticide",
+    "n": 12
+   },
+   {
+    "w": "odor",
+    "n": 22
+   },
+   {
+    "w": "thermometer",
+    "n": 11
+   },
+   {
+    "w": "hurried",
+    "n": 9
+   },
+   {
+    "w": "abandonment",
+    "n": 15
+   },
+   {
+    "w": "frightened",
+    "n": 31
+   },
+   {
+    "w": "unbearable",
+    "n": 13
+   },
+   {
+    "w": "adolescence",
+    "n": 10
+   },
+   {
+    "w": "cautiously",
+    "n": 9
+   },
+   {
+    "w": "angrily",
+    "n": 9
+   },
+   {
+    "w": "earrings",
+    "n": 17
+   },
+   {
+    "w": "saliva",
+    "n": 9
+   },
+   {
+    "w": "leaned",
+    "n": 10
+   },
+   {
+    "w": "leash",
+    "n": 11
+   },
+   {
+    "w": "gestures",
+    "n": 14
+   },
+   {
+    "w": "anguish",
+    "n": 8
+   },
+   {
+    "w": "stared",
+    "n": 13
+   },
+   {
+    "w": "rubbed",
+    "n": 12
+   },
+   {
+    "w": "poisoned",
+    "n": 12
+   },
+   {
+    "w": "slid",
+    "n": 11
+   },
+   {
+    "w": "barking",
+    "n": 10
+   },
+   {
+    "w": "alarmed",
+    "n": 9
+   }
+  ],
+  "words_to_know": [
+   {
+    "w": "murmured",
+    "n": 17
+   },
+   {
+    "w": "insecticide",
+    "n": 12
+   },
+   {
+    "w": "thermometer",
+    "n": 11
+   },
+   {
+    "w": "nightgown",
+    "n": 9
+   },
+   {
+    "w": "hurried",
+    "n": 9
+   },
+   {
+    "w": "reassured",
+    "n": 7
+   },
+   {
+    "w": "pediatrician",
+    "n": 7
+   },
+   {
+    "w": "eyelids",
+    "n": 7
+   },
+   {
+    "w": "exclaimed",
+    "n": 7
+   },
+   {
+    "w": "uttered",
+    "n": 6
+   },
+   {
+    "w": "underpants",
+    "n": 6
+   },
+   {
+    "w": "strychnine",
+    "n": 6
+   },
+   {
+    "w": "retorted",
+    "n": 6
+   },
+   {
+    "w": "railing",
+    "n": 6
+   },
+   {
+    "w": "nervously",
+    "n": 6
+   },
+   {
+    "w": "hammering",
+    "n": 6
+   },
+   {
+    "w": "definitively",
+    "n": 6
+   },
+   {
+    "w": "coldly",
+    "n": 6
+   },
+   {
+    "w": "bathrobe",
+    "n": 6
+   },
+   {
+    "w": "barked",
+    "n": 6
+   },
+   {
+    "w": "solidity",
+    "n": 5
+   },
+   {
+    "w": "roused",
+    "n": 5
+   },
+   {
+    "w": "reappeared",
+    "n": 5
+   },
+   {
+    "w": "quarreled",
+    "n": 5
+   },
+   {
+    "w": "obscenity",
+    "n": 5
+   },
+   {
+    "w": "luminous",
+    "n": 5
+   },
+   {
+    "w": "hissing",
+    "n": 5
+   },
+   {
+    "w": "furiously",
+    "n": 5
+   },
+   {
+    "w": "caressed",
+    "n": 5
+   },
+   {
+    "w": "whistling",
+    "n": 4
+   }
+  ]
+ },
+ "arc": {
+  "points": [
+   -0.21,
+   -0.212,
+   -0.262,
+   -0.269,
+   -0.331,
+   -0.38,
+   -0.457,
+   -0.54,
+   -0.624,
+   -0.748,
+   -0.821,
+   -0.891,
+   -0.989,
+   -0.948,
+   -0.949,
+   -0.853,
+   -0.759,
+   -0.677,
+   -0.612,
+   -0.606,
+   -0.592,
+   -0.547,
+   -0.605,
+   -0.635,
+   -0.754,
+   -0.896,
+   -1.018,
+   -1.117,
+   -1.172,
+   -1.154,
+   -1.124,
+   -1.039,
+   -0.97,
+   -0.788,
+   -0.454,
+   -0.115,
+   0.248,
+   0.564,
+   0.791,
+   0.929,
+   0.978,
+   1.051,
+   1.023,
+   0.767,
+   0.461,
+   0.131,
+   -0.046,
+   -0.149,
+   -0.249,
+   -0.304,
+   -0.38,
+   -0.538,
+   -0.57,
+   -0.61,
+   -0.614,
+   -0.787,
+   -0.949,
+   -0.965,
+   -0.931,
+   -0.922,
+   -0.774,
+   -0.638,
+   -0.41,
+   -0.195,
+   0.035,
+   0.153,
+   0.167,
+   0.122,
+   0.109,
+   0.043,
+   0.019,
+   -0.111,
+   -0.233,
+   -0.305,
+   -0.343,
+   -0.445,
+   -0.431,
+   -0.422,
+   -0.375,
+   -0.39,
+   -0.256,
+   -0.121,
+   0.019,
+   0.243,
+   0.61,
+   0.842,
+   1.076,
+   1.341,
+   1.629,
+   1.805,
+   1.948,
+   2.098,
+   2.243,
+   2.261,
+   2.307,
+   2.463,
+   2.479,
+   2.49,
+   2.529,
+   2.604
+  ],
+  "chapter_marks": [],
+  "method": "VADER word sentiment on each page's word counts (no text), 100 equal slices, smoothed, z-scored"
+ },
+ "cast": {
+  "nodes": [
+   {
+    "id": "Mario",
+    "mentions": 162,
+    "first_chapter": 1,
+    "by_chapter": [
+     17,
+     18,
+     18,
+     18,
+     22,
+     11,
+     9,
+     15,
+     21,
+     13
+    ]
+   },
+   {
+    "id": "Ilaria",
+    "mentions": 145,
+    "first_chapter": 1,
+    "by_chapter": [
+     2,
+     20,
+     5,
+     7,
+     11,
+     17,
+     24,
+     29,
+     15,
+     15
+    ]
+   },
+   {
+    "id": "Gianni",
+    "mentions": 121,
+    "first_chapter": 1,
+    "by_chapter": [
+     2,
+     12,
+     7,
+     8,
+     9,
+     22,
+     10,
+     13,
+     17,
+     21
+    ]
+   },
+   {
+    "id": "Otto",
+    "mentions": 120,
+    "first_chapter": 1,
+    "by_chapter": [
+     11,
+     7,
+     22,
+     3,
+     8,
+     14,
+     12,
+     14,
+     17,
+     12
+    ]
+   },
+   {
+    "id": "Carrano",
+    "mentions": 74,
+    "first_chapter": 1,
+    "by_chapter": [
+     2,
+     2,
+     7,
+     7,
+     18,
+     1,
+     6,
+     12,
+     5,
+     14
+    ]
+   },
+   {
+    "id": "Carla",
+    "mentions": 55,
+    "first_chapter": 1,
+    "by_chapter": [
+     3,
+     0,
+     0,
+     7,
+     9,
+     4,
+     2,
+     3,
+     8,
+     19
+    ]
+   },
+   {
+    "id": "Lea",
+    "mentions": 23,
+    "first_chapter": 2,
+    "by_chapter": [
+     0,
+     3,
+     2,
+     1,
+     0,
+     0,
+     0,
+     0,
+     11,
+     6
+    ]
+   },
+   {
+    "id": "Olga",
+    "mentions": 22,
+    "first_chapter": 1,
+    "by_chapter": [
+     2,
+     1,
+     0,
+     1,
+     0,
+     2,
+     14,
+     0,
+     1,
+     1
+    ]
+   }
+  ],
+  "edges": [
+   {
+    "a": "Gianni",
+    "b": "Ilaria",
+    "w": 58
+   },
+   {
+    "a": "Mario",
+    "b": "Otto",
+    "w": 48
+   },
+   {
+    "a": "Gianni",
+    "b": "Otto",
+    "w": 38
+   },
+   {
+    "a": "Gianni",
+    "b": "Mario",
+    "w": 37
+   },
+   {
+    "a": "Ilaria",
+    "b": "Otto",
+    "w": 37
+   },
+   {
+    "a": "Ilaria",
+    "b": "Mario",
+    "w": 36
+   },
+   {
+    "a": "Carla",
+    "b": "Mario",
+    "w": 35
+   },
+   {
+    "a": "Carrano",
+    "b": "Mario",
+    "w": 25
+   },
+   {
+    "a": "Carrano",
+    "b": "Otto",
+    "w": 19
+   },
+   {
+    "a": "Carrano",
+    "b": "Ilaria",
+    "w": 14
+   },
+   {
+    "a": "Carla",
+    "b": "Otto",
+    "w": 14
+   },
+   {
+    "a": "Carla",
+    "b": "Gianni",
+    "w": 14
+   },
+   {
+    "a": "Carla",
+    "b": "Ilaria",
+    "w": 12
+   },
+   {
+    "a": "Carla",
+    "b": "Carrano",
+    "w": 11
+   },
+   {
+    "a": "Carrano",
+    "b": "Gianni",
+    "w": 8
+   },
+   {
+    "a": "Lea",
+    "b": "Mario",
+    "w": 7
+   },
+   {
+    "a": "Mario",
+    "b": "Olga",
+    "w": 7
+   },
+   {
+    "a": "Olga",
+    "b": "Otto",
+    "w": 7
+   },
+   {
+    "a": "Ilaria",
+    "b": "Lea",
+    "w": 6
+   },
+   {
+    "a": "Gianni",
+    "b": "Lea",
+    "w": 6
+   },
+   {
+    "a": "Lea",
+    "b": "Otto",
+    "w": 5
+   },
+   {
+    "a": "Ilaria",
+    "b": "Olga",
+    "w": 5
+   },
+   {
+    "a": "Gianni",
+    "b": "Olga",
+    "w": 4
+   },
+   {
+    "a": "Carrano",
+    "b": "Olga",
+    "w": 3
+   },
+   {
+    "a": "Carrano",
+    "b": "Lea",
+    "w": 3
+   }
+  ],
+  "slices": 10,
+  "method": "The most-named proper nouns in HathiTrust's per-page word counts (can include places). Two are linked when named on the same page 3+ times. Columns are tenths of the book."
+ }
+}

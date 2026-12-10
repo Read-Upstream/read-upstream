@@ -1,0 +1,841 @@
+{
+ "slug": "cosmos",
+ "source": {
+  "name": "HathiTrust",
+  "id": "pst.000023228313",
+  "title": "Cosmos /",
+  "url": "https://babel.hathitrust.org/cgi/pt?id=pst.000023228313",
+  "edition": "1980"
+ },
+ "method": "word-counts",
+ "auto": true,
+ "role": "page",
+ "label": null,
+ "words": 154000,
+ "sentences": 9156,
+ "pages": 387,
+ "hours_silent": 10.3,
+ "hours_aloud": 17.1,
+ "difficulty": {
+  "fk_grade": 9.9,
+  "words_per_sentence": 16.8,
+  "median_sentence": null,
+  "long_sentence_share": null,
+  "syllables_per_word": 1.6
+ },
+ "dialogue_share": null,
+ "generated": "2026-12-10",
+ "vocabulary": {
+  "unique_words": 14051,
+  "ttr_1000": 0.452,
+  "rare_share": 0.048,
+  "distinctive": [
+   {
+    "w": "illus",
+    "n": 474
+   },
+   {
+    "w": "googolplex",
+    "n": 8
+   },
+   {
+    "w": "quasars",
+    "n": 34
+   },
+   {
+    "w": "cometary",
+    "n": 19
+   },
+   {
+    "w": "windblown",
+    "n": 9
+   },
+   {
+    "w": "absurdum",
+    "n": 9
+   },
+   {
+    "w": "dodecahedron",
+    "n": 8
+   },
+   {
+    "w": "reductio",
+    "n": 9
+   },
+   {
+    "w": "lifeforms",
+    "n": 16
+   },
+   {
+    "w": "gravitationally",
+    "n": 11
+   },
+   {
+    "w": "supernovae",
+    "n": 16
+   },
+   {
+    "w": "craters",
+    "n": 66
+   },
+   {
+    "w": "heliocentric",
+    "n": 9
+   },
+   {
+    "w": "floaters",
+    "n": 12
+   },
+   {
+    "w": "quasar",
+    "n": 14
+   },
+   {
+    "w": "interstellar",
+    "n": 109
+   },
+   {
+    "w": "supernova",
+    "n": 63
+   },
+   {
+    "w": "hieroglyphics",
+    "n": 14
+   },
+   {
+    "w": "globular",
+    "n": 21
+   },
+   {
+    "w": "galaxies",
+    "n": 151
+   },
+   {
+    "w": "nebulae",
+    "n": 13
+   },
+   {
+    "w": "campfires",
+    "n": 10
+   },
+   {
+    "w": "neutrinos",
+    "n": 22
+   },
+   {
+    "w": "extraterrestrial",
+    "n": 47
+   }
+  ],
+  "words_to_know": [
+   {
+    "w": "illus",
+    "n": 474
+   },
+   {
+    "w": "craters",
+    "n": 66
+   },
+   {
+    "w": "supernova",
+    "n": 63
+   },
+   {
+    "w": "comets",
+    "n": 53
+   },
+   {
+    "w": "extraterrestrial",
+    "n": 47
+   },
+   {
+    "w": "protons",
+    "n": 41
+   },
+   {
+    "w": "telescopes",
+    "n": 35
+   },
+   {
+    "w": "constellations",
+    "n": 35
+   },
+   {
+    "w": "quasars",
+    "n": 34
+   },
+   {
+    "w": "astronomer",
+    "n": 31
+   },
+   {
+    "w": "microbes",
+    "n": 29
+   },
+   {
+    "w": "neutrons",
+    "n": 28
+   },
+   {
+    "w": "elliptical",
+    "n": 25
+   },
+   {
+    "w": "microbiology",
+    "n": 23
+   },
+   {
+    "w": "nucleic",
+    "n": 22
+   },
+   {
+    "w": "neutrinos",
+    "n": 22
+   },
+   {
+    "w": "lander",
+    "n": 22
+   },
+   {
+    "w": "voyages",
+    "n": 21
+   },
+   {
+    "w": "globular",
+    "n": 21
+   },
+   {
+    "w": "interplanetary",
+    "n": 20
+   },
+   {
+    "w": "nuclei",
+    "n": 19
+   },
+   {
+    "w": "cometary",
+    "n": 19
+   },
+   {
+    "w": "nucleotides",
+    "n": 18
+   },
+   {
+    "w": "universes",
+    "n": 17
+   },
+   {
+    "w": "thermonuclear",
+    "n": 16
+   },
+   {
+    "w": "supernovae",
+    "n": 16
+   },
+   {
+    "w": "lifeforms",
+    "n": 16
+   },
+   {
+    "w": "superstition",
+    "n": 14
+   },
+   {
+    "w": "quasar",
+    "n": 14
+   },
+   {
+    "w": "orbiting",
+    "n": 14
+   }
+  ]
+ },
+ "arc": {
+  "points": [
+   2.359,
+   2.268,
+   2.157,
+   2.071,
+   1.985,
+   1.754,
+   1.537,
+   1.329,
+   1.089,
+   0.839,
+   0.577,
+   0.32,
+   0.014,
+   -0.331,
+   -0.622,
+   -0.861,
+   -1.078,
+   -1.229,
+   -1.349,
+   -1.438,
+   -1.482,
+   -1.445,
+   -1.315,
+   -1.148,
+   -1.012,
+   -0.841,
+   -0.672,
+   -0.538,
+   -0.352,
+   -0.163,
+   -0.0,
+   0.149,
+   0.267,
+   0.401,
+   0.518,
+   0.617,
+   0.74,
+   0.78,
+   0.78,
+   0.787,
+   0.752,
+   0.686,
+   0.607,
+   0.503,
+   0.413,
+   0.332,
+   0.315,
+   0.343,
+   0.371,
+   0.414,
+   0.519,
+   0.621,
+   0.711,
+   0.766,
+   0.793,
+   0.747,
+   0.664,
+   0.543,
+   0.412,
+   0.233,
+   0.052,
+   -0.083,
+   -0.206,
+   -0.306,
+   -0.341,
+   -0.362,
+   -0.332,
+   -0.278,
+   -0.211,
+   -0.114,
+   -0.038,
+   0.067,
+   0.169,
+   0.283,
+   0.427,
+   0.526,
+   0.621,
+   0.659,
+   0.668,
+   0.633,
+   0.463,
+   0.179,
+   -0.193,
+   -0.622,
+   -1.033,
+   -1.463,
+   -1.809,
+   -2.123,
+   -2.341,
+   -2.35,
+   -2.179,
+   -1.909,
+   -1.601,
+   -1.278,
+   -0.92,
+   -0.583,
+   -0.349,
+   -0.12,
+   0.044,
+   0.144
+  ],
+  "chapter_marks": [],
+  "method": "VADER word sentiment on each page's word counts (no text), 100 equal slices, smoothed, z-scored"
+ },
+ "cast": {
+  "nodes": [
+   {
+    "id": "Mars",
+    "mentions": 276,
+    "first_chapter": 1,
+    "by_chapter": [
+     10,
+     24,
+     41,
+     152,
+     7,
+     0,
+     1,
+     1,
+     1,
+     39
+    ]
+   },
+   {
+    "id": "Kepler",
+    "mentions": 140,
+    "first_chapter": 1,
+    "by_chapter": [
+     2,
+     94,
+     8,
+     2,
+     4,
+     5,
+     4,
+     0,
+     1,
+     20
+    ]
+   },
+   {
+    "id": "Jupiter",
+    "mentions": 138,
+    "first_chapter": 1,
+    "by_chapter": [
+     3,
+     16,
+     18,
+     12,
+     66,
+     3,
+     3,
+     1,
+     2,
+     14
+    ]
+   },
+   {
+    "id": "Venus",
+    "mentions": 134,
+    "first_chapter": 2,
+    "by_chapter": [
+     0,
+     9,
+     97,
+     8,
+     1,
+     1,
+     2,
+     0,
+     0,
+     16
+    ]
+   },
+   {
+    "id": "Cosmos",
+    "mentions": 126,
+    "first_chapter": 1,
+    "by_chapter": [
+     36,
+     8,
+     3,
+     3,
+     5,
+     11,
+     5,
+     20,
+     8,
+     27
+    ]
+   },
+   {
+    "id": "York",
+    "mentions": 104,
+    "first_chapter": 1,
+    "by_chapter": [
+     1,
+     2,
+     2,
+     7,
+     1,
+     0,
+     0,
+     12,
+     1,
+     78
+    ]
+   },
+   {
+    "id": "Voyager",
+    "mentions": 99,
+    "first_chapter": 1,
+    "by_chapter": [
+     3,
+     1,
+     3,
+     10,
+     52,
+     1,
+     1,
+     0,
+     11,
+     17
+    ]
+   },
+   {
+    "id": "Milky",
+    "mentions": 86,
+    "first_chapter": 1,
+    "by_chapter": [
+     8,
+     2,
+     0,
+     0,
+     8,
+     13,
+     22,
+     9,
+     10,
+     14
+    ]
+   },
+   {
+    "id": "University",
+    "mentions": 73,
+    "first_chapter": 1,
+    "by_chapter": [
+     15,
+     3,
+     5,
+     5,
+     1,
+     3,
+     2,
+     0,
+     3,
+     36
+    ]
+   },
+   {
+    "id": "Saturn",
+    "mentions": 66,
+    "first_chapter": 1,
+    "by_chapter": [
+     3,
+     8,
+     7,
+     4,
+     31,
+     2,
+     0,
+     0,
+     2,
+     9
+    ]
+   },
+   {
+    "id": "Newton",
+    "mentions": 60,
+    "first_chapter": 1,
+    "by_chapter": [
+     1,
+     20,
+     16,
+     5,
+     1,
+     2,
+     1,
+     0,
+     0,
+     14
+    ]
+   },
+   {
+    "id": "Lowell",
+    "mentions": 60,
+    "first_chapter": 3,
+    "by_chapter": [
+     0,
+     0,
+     9,
+     40,
+     1,
+     0,
+     0,
+     1,
+     0,
+     9
+    ]
+   }
+  ],
+  "edges": [
+   {
+    "a": "Mars",
+    "b": "Venus",
+    "w": 26
+   },
+   {
+    "a": "Jupiter",
+    "b": "Voyager",
+    "w": 25
+   },
+   {
+    "a": "Jupiter",
+    "b": "Mars",
+    "w": 24
+   },
+   {
+    "a": "Jupiter",
+    "b": "Saturn",
+    "w": 23
+   },
+   {
+    "a": "Mars",
+    "b": "Saturn",
+    "w": 21
+   },
+   {
+    "a": "Cosmos",
+    "b": "Milky",
+    "w": 20
+   },
+   {
+    "a": "Kepler",
+    "b": "Mars",
+    "w": 16
+   },
+   {
+    "a": "Cosmos",
+    "b": "Mars",
+    "w": 15
+   },
+   {
+    "a": "Jupiter",
+    "b": "Venus",
+    "w": 15
+   },
+   {
+    "a": "Lowell",
+    "b": "Mars",
+    "w": 15
+   },
+   {
+    "a": "Mars",
+    "b": "Voyager",
+    "w": 14
+   },
+   {
+    "a": "Kepler",
+    "b": "Newton",
+    "w": 14
+   },
+   {
+    "a": "Jupiter",
+    "b": "Kepler",
+    "w": 14
+   },
+   {
+    "a": "Cosmos",
+    "b": "Jupiter",
+    "w": 12
+   },
+   {
+    "a": "Jupiter",
+    "b": "Milky",
+    "w": 11
+   },
+   {
+    "a": "Saturn",
+    "b": "Voyager",
+    "w": 11
+   },
+   {
+    "a": "Kepler",
+    "b": "Saturn",
+    "w": 11
+   },
+   {
+    "a": "Saturn",
+    "b": "Venus",
+    "w": 11
+   },
+   {
+    "a": "University",
+    "b": "York",
+    "w": 11
+   },
+   {
+    "a": "Cosmos",
+    "b": "University",
+    "w": 10
+   },
+   {
+    "a": "Kepler",
+    "b": "Venus",
+    "w": 10
+   },
+   {
+    "a": "Mars",
+    "b": "University",
+    "w": 10
+   },
+   {
+    "a": "Cosmos",
+    "b": "York",
+    "w": 9
+   },
+   {
+    "a": "Cosmos",
+    "b": "Kepler",
+    "w": 9
+   },
+   {
+    "a": "Cosmos",
+    "b": "Voyager",
+    "w": 8
+   },
+   {
+    "a": "University",
+    "b": "Voyager",
+    "w": 8
+   },
+   {
+    "a": "Mars",
+    "b": "Milky",
+    "w": 8
+   },
+   {
+    "a": "Mars",
+    "b": "Newton",
+    "w": 8
+   },
+   {
+    "a": "Jupiter",
+    "b": "University",
+    "w": 7
+   },
+   {
+    "a": "Mars",
+    "b": "York",
+    "w": 7
+   },
+   {
+    "a": "Newton",
+    "b": "University",
+    "w": 6
+   },
+   {
+    "a": "Cosmos",
+    "b": "Saturn",
+    "w": 6
+   },
+   {
+    "a": "Kepler",
+    "b": "University",
+    "w": 6
+   },
+   {
+    "a": "Jupiter",
+    "b": "Newton",
+    "w": 6
+   },
+   {
+    "a": "Lowell",
+    "b": "University",
+    "w": 6
+   },
+   {
+    "a": "Milky",
+    "b": "Voyager",
+    "w": 6
+   },
+   {
+    "a": "Cosmos",
+    "b": "Newton",
+    "w": 5
+   },
+   {
+    "a": "Kepler",
+    "b": "Milky",
+    "w": 5
+   },
+   {
+    "a": "Milky",
+    "b": "University",
+    "w": 5
+   },
+   {
+    "a": "Cosmos",
+    "b": "Venus",
+    "w": 4
+   },
+   {
+    "a": "Newton",
+    "b": "Saturn",
+    "w": 4
+   },
+   {
+    "a": "Venus",
+    "b": "Voyager",
+    "w": 4
+   },
+   {
+    "a": "University",
+    "b": "Venus",
+    "w": 4
+   },
+   {
+    "a": "Lowell",
+    "b": "York",
+    "w": 4
+   },
+   {
+    "a": "Milky",
+    "b": "Newton",
+    "w": 4
+   },
+   {
+    "a": "Kepler",
+    "b": "Voyager",
+    "w": 4
+   },
+   {
+    "a": "Newton",
+    "b": "Voyager",
+    "w": 4
+   },
+   {
+    "a": "Newton",
+    "b": "York",
+    "w": 3
+   },
+   {
+    "a": "Venus",
+    "b": "York",
+    "w": 3
+   },
+   {
+    "a": "Lowell",
+    "b": "Newton",
+    "w": 3
+   },
+   {
+    "a": "Newton",
+    "b": "Venus",
+    "w": 3
+   },
+   {
+    "a": "Lowell",
+    "b": "Voyager",
+    "w": 3
+   },
+   {
+    "a": "Milky",
+    "b": "Saturn",
+    "w": 3
+   },
+   {
+    "a": "Kepler",
+    "b": "York",
+    "w": 3
+   }
+  ],
+  "slices": 10,
+  "method": "The most-named proper nouns in HathiTrust's per-page word counts (can include places). Two are linked when named on the same page 3+ times. Columns are tenths of the book."
+ }
+}

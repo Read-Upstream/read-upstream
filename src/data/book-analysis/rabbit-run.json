@@ -1,0 +1,836 @@
+{
+ "slug": "rabbit-run",
+ "source": {
+  "name": "HathiTrust",
+  "id": "pst.000050221356",
+  "title": "Rabbit, run /",
+  "url": "https://babel.hathitrust.org/cgi/pt?id=pst.000050221356",
+  "edition": "1960"
+ },
+ "method": "word-counts",
+ "auto": true,
+ "role": "page",
+ "label": null,
+ "words": 103594,
+ "sentences": 8133,
+ "pages": 258,
+ "hours_silent": 6.9,
+ "hours_aloud": 11.5,
+ "difficulty": {
+  "fk_grade": 4.7,
+  "words_per_sentence": 12.7,
+  "median_sentence": null,
+  "long_sentence_share": null,
+  "syllables_per_word": 1.3
+ },
+ "dialogue_share": null,
+ "generated": "2026-12-10",
+ "vocabulary": {
+  "unique_words": 9542,
+  "ttr_1000": 0.451,
+  "rare_share": 0.0337,
+  "distinctive": [
+   {
+    "w": "sullen",
+    "n": 8
+   },
+   {
+    "w": "lopsided",
+    "n": 12
+   },
+   {
+    "w": "clings",
+    "n": 8
+   },
+   {
+    "w": "lids",
+    "n": 14
+   },
+   {
+    "w": "nostrils",
+    "n": 12
+   },
+   {
+    "w": "drugstore",
+    "n": 9
+   },
+   {
+    "w": "glances",
+    "n": 8
+   },
+   {
+    "w": "stares",
+    "n": 14
+   },
+   {
+    "w": "leans",
+    "n": 12
+   },
+   {
+    "w": "stalks",
+    "n": 9
+   },
+   {
+    "w": "undertaker",
+    "n": 9
+   },
+   {
+    "w": "pavement",
+    "n": 23
+   },
+   {
+    "w": "lifts",
+    "n": 32
+   },
+   {
+    "w": "eyelids",
+    "n": 8
+   },
+   {
+    "w": "startled",
+    "n": 11
+   },
+   {
+    "w": "wrinkles",
+    "n": 10
+   },
+   {
+    "w": "fingertips",
+    "n": 9
+   },
+   {
+    "w": "sighs",
+    "n": 11
+   },
+   {
+    "w": "nods",
+    "n": 9
+   },
+   {
+    "w": "hangs",
+    "n": 22
+   },
+   {
+    "w": "frightened",
+    "n": 24
+   },
+   {
+    "w": "presses",
+    "n": 14
+   },
+   {
+    "w": "puzzled",
+    "n": 8
+   },
+   {
+    "w": "bends",
+    "n": 9
+   }
+  ],
+  "words_to_know": [
+   {
+    "w": "nostrils",
+    "n": 12
+   },
+   {
+    "w": "lopsided",
+    "n": 12
+   },
+   {
+    "w": "leans",
+    "n": 12
+   },
+   {
+    "w": "undertaker",
+    "n": 9
+   },
+   {
+    "w": "stalks",
+    "n": 9
+   },
+   {
+    "w": "fingertips",
+    "n": 9
+   },
+   {
+    "w": "drugstore",
+    "n": 9
+   },
+   {
+    "w": "sullen",
+    "n": 8
+   },
+   {
+    "w": "puzzled",
+    "n": 8
+   },
+   {
+    "w": "glances",
+    "n": 8
+   },
+   {
+    "w": "eyelids",
+    "n": 8
+   },
+   {
+    "w": "clings",
+    "n": 8
+   },
+   {
+    "w": "underpants",
+    "n": 7
+   },
+   {
+    "w": "trembling",
+    "n": 7
+   },
+   {
+    "w": "rumpled",
+    "n": 7
+   },
+   {
+    "w": "pours",
+    "n": 7
+   },
+   {
+    "w": "plump",
+    "n": 7
+   },
+   {
+    "w": "pauses",
+    "n": 7
+   },
+   {
+    "w": "panes",
+    "n": 7
+   },
+   {
+    "w": "irises",
+    "n": 7
+   },
+   {
+    "w": "frightens",
+    "n": 7
+   },
+   {
+    "w": "freckles",
+    "n": 7
+   },
+   {
+    "w": "fingernails",
+    "n": 7
+   },
+   {
+    "w": "diagonally",
+    "n": 7
+   },
+   {
+    "w": "armchair",
+    "n": 7
+   },
+   {
+    "w": "aches",
+    "n": 7
+   },
+   {
+    "w": "wordless",
+    "n": 6
+   },
+   {
+    "w": "wanders",
+    "n": 6
+   },
+   {
+    "w": "tremble",
+    "n": 6
+   },
+   {
+    "w": "tilts",
+    "n": 6
+   }
+  ]
+ },
+ "arc": {
+  "points": [
+   -1.045,
+   -1.066,
+   -1.065,
+   -1.098,
+   -1.068,
+   -1.07,
+   -0.995,
+   -0.854,
+   -0.646,
+   -0.421,
+   -0.19,
+   0.061,
+   0.384,
+   0.636,
+   0.915,
+   1.224,
+   1.455,
+   1.614,
+   1.767,
+   1.893,
+   1.965,
+   2.003,
+   2.041,
+   1.996,
+   1.843,
+   1.724,
+   1.602,
+   1.429,
+   1.276,
+   1.14,
+   0.974,
+   0.812,
+   0.68,
+   0.562,
+   0.435,
+   0.288,
+   0.197,
+   0.112,
+   0.04,
+   -0.039,
+   -0.069,
+   -0.097,
+   -0.067,
+   0.004,
+   0.081,
+   0.128,
+   0.106,
+   0.082,
+   0.104,
+   0.067,
+   0.014,
+   -0.038,
+   -0.168,
+   -0.295,
+   -0.404,
+   -0.422,
+   -0.465,
+   -0.508,
+   -0.469,
+   -0.409,
+   -0.377,
+   -0.274,
+   -0.063,
+   0.184,
+   0.417,
+   0.653,
+   0.824,
+   0.927,
+   1.011,
+   1.112,
+   1.113,
+   0.961,
+   0.702,
+   0.438,
+   0.204,
+   0.08,
+   -0.105,
+   -0.274,
+   -0.469,
+   -0.623,
+   -0.693,
+   -0.721,
+   -0.798,
+   -0.899,
+   -1.126,
+   -1.27,
+   -1.413,
+   -1.57,
+   -1.646,
+   -1.752,
+   -1.792,
+   -1.738,
+   -1.677,
+   -1.522,
+   -1.374,
+   -1.246,
+   -1.129,
+   -1.042,
+   -0.911,
+   -0.806
+  ],
+  "chapter_marks": [],
+  "method": "VADER word sentiment on each page's word counts (no text), 100 equal slices, smoothed, z-scored"
+ },
+ "cast": {
+  "nodes": [
+   {
+    "id": "Harry",
+    "mentions": 305,
+    "first_chapter": 1,
+    "by_chapter": [
+     13,
+     52,
+     14,
+     10,
+     27,
+     38,
+     41,
+     19,
+     51,
+     40
+    ]
+   },
+   {
+    "id": "Eccles",
+    "mentions": 234,
+    "first_chapter": 4,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     52,
+     49,
+     41,
+     35,
+     16,
+     12,
+     29
+    ]
+   },
+   {
+    "id": "Janice",
+    "mentions": 163,
+    "first_chapter": 1,
+    "by_chapter": [
+     16,
+     14,
+     13,
+     8,
+     12,
+     5,
+     27,
+     18,
+     21,
+     29
+    ]
+   },
+   {
+    "id": "Tothero",
+    "mentions": 157,
+    "first_chapter": 1,
+    "by_chapter": [
+     3,
+     83,
+     27,
+     0,
+     2,
+     9,
+     18,
+     6,
+     0,
+     9
+    ]
+   },
+   {
+    "id": "Ruth",
+    "mentions": 134,
+    "first_chapter": 2,
+    "by_chapter": [
+     0,
+     21,
+     33,
+     18,
+     7,
+     27,
+     10,
+     7,
+     5,
+     6
+    ]
+   },
+   {
+    "id": "Nelson",
+    "mentions": 119,
+    "first_chapter": 1,
+    "by_chapter": [
+     7,
+     0,
+     3,
+     1,
+     12,
+     5,
+     7,
+     45,
+     27,
+     12
+    ]
+   },
+   {
+    "id": "Springer",
+    "mentions": 85,
+    "first_chapter": 1,
+    "by_chapter": [
+     4,
+     3,
+     2,
+     3,
+     11,
+     9,
+     8,
+     11,
+     15,
+     19
+    ]
+   },
+   {
+    "id": "Angstrom",
+    "mentions": 71,
+    "first_chapter": 1,
+    "by_chapter": [
+     3,
+     3,
+     1,
+     5,
+     7,
+     36,
+     9,
+     3,
+     2,
+     2
+    ]
+   },
+   {
+    "id": "Harrison",
+    "mentions": 52,
+    "first_chapter": 3,
+    "by_chapter": [
+     0,
+     0,
+     4,
+     0,
+     1,
+     46,
+     0,
+     1,
+     0,
+     0
+    ]
+   },
+   {
+    "id": "Brewer",
+    "mentions": 51,
+    "first_chapter": 1,
+    "by_chapter": [
+     10,
+     9,
+     1,
+     7,
+     5,
+     3,
+     4,
+     4,
+     6,
+     2
+    ]
+   },
+   {
+    "id": "Margaret",
+    "mentions": 46,
+    "first_chapter": 1,
+    "by_chapter": [
+     2,
+     15,
+     10,
+     0,
+     0,
+     15,
+     2,
+     1,
+     0,
+     1
+    ]
+   },
+   {
+    "id": "Jack",
+    "mentions": 36,
+    "first_chapter": 4,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     7,
+     0,
+     6,
+     11,
+     4,
+     7,
+     1
+    ]
+   }
+  ],
+  "edges": [
+   {
+    "a": "Harry",
+    "b": "Janice",
+    "w": 50
+   },
+   {
+    "a": "Eccles",
+    "b": "Harry",
+    "w": 46
+   },
+   {
+    "a": "Janice",
+    "b": "Nelson",
+    "w": 36
+   },
+   {
+    "a": "Harry",
+    "b": "Springer",
+    "w": 33
+   },
+   {
+    "a": "Eccles",
+    "b": "Janice",
+    "w": 32
+   },
+   {
+    "a": "Harry",
+    "b": "Nelson",
+    "w": 30
+   },
+   {
+    "a": "Janice",
+    "b": "Springer",
+    "w": 30
+   },
+   {
+    "a": "Harry",
+    "b": "Tothero",
+    "w": 28
+   },
+   {
+    "a": "Angstrom",
+    "b": "Harry",
+    "w": 28
+   },
+   {
+    "a": "Harry",
+    "b": "Ruth",
+    "w": 26
+   },
+   {
+    "a": "Nelson",
+    "b": "Springer",
+    "w": 22
+   },
+   {
+    "a": "Eccles",
+    "b": "Springer",
+    "w": 21
+   },
+   {
+    "a": "Brewer",
+    "b": "Harry",
+    "w": 20
+   },
+   {
+    "a": "Janice",
+    "b": "Ruth",
+    "w": 20
+   },
+   {
+    "a": "Angstrom",
+    "b": "Eccles",
+    "w": 20
+   },
+   {
+    "a": "Margaret",
+    "b": "Ruth",
+    "w": 19
+   },
+   {
+    "a": "Ruth",
+    "b": "Tothero",
+    "w": 18
+   },
+   {
+    "a": "Eccles",
+    "b": "Jack",
+    "w": 18
+   },
+   {
+    "a": "Brewer",
+    "b": "Janice",
+    "w": 17
+   },
+   {
+    "a": "Margaret",
+    "b": "Tothero",
+    "w": 17
+   },
+   {
+    "a": "Angstrom",
+    "b": "Janice",
+    "w": 16
+   },
+   {
+    "a": "Eccles",
+    "b": "Nelson",
+    "w": 16
+   },
+   {
+    "a": "Janice",
+    "b": "Tothero",
+    "w": 15
+   },
+   {
+    "a": "Eccles",
+    "b": "Ruth",
+    "w": 15
+   },
+   {
+    "a": "Brewer",
+    "b": "Eccles",
+    "w": 15
+   },
+   {
+    "a": "Harry",
+    "b": "Margaret",
+    "w": 14
+   },
+   {
+    "a": "Angstrom",
+    "b": "Springer",
+    "w": 13
+   },
+   {
+    "a": "Brewer",
+    "b": "Ruth",
+    "w": 13
+   },
+   {
+    "a": "Harrison",
+    "b": "Ruth",
+    "w": 12
+   },
+   {
+    "a": "Harry",
+    "b": "Jack",
+    "w": 11
+   },
+   {
+    "a": "Harrison",
+    "b": "Margaret",
+    "w": 9
+   },
+   {
+    "a": "Angstrom",
+    "b": "Brewer",
+    "w": 8
+   },
+   {
+    "a": "Nelson",
+    "b": "Ruth",
+    "w": 8
+   },
+   {
+    "a": "Angstrom",
+    "b": "Jack",
+    "w": 8
+   },
+   {
+    "a": "Angstrom",
+    "b": "Nelson",
+    "w": 8
+   },
+   {
+    "a": "Brewer",
+    "b": "Tothero",
+    "w": 7
+   },
+   {
+    "a": "Angstrom",
+    "b": "Tothero",
+    "w": 7
+   },
+   {
+    "a": "Angstrom",
+    "b": "Ruth",
+    "w": 7
+   },
+   {
+    "a": "Harrison",
+    "b": "Harry",
+    "w": 6
+   },
+   {
+    "a": "Harrison",
+    "b": "Tothero",
+    "w": 6
+   },
+   {
+    "a": "Brewer",
+    "b": "Springer",
+    "w": 6
+   },
+   {
+    "a": "Brewer",
+    "b": "Nelson",
+    "w": 6
+   },
+   {
+    "a": "Brewer",
+    "b": "Jack",
+    "w": 6
+   },
+   {
+    "a": "Janice",
+    "b": "Margaret",
+    "w": 5
+   },
+   {
+    "a": "Ruth",
+    "b": "Springer",
+    "w": 5
+   },
+   {
+    "a": "Jack",
+    "b": "Ruth",
+    "w": 5
+   },
+   {
+    "a": "Eccles",
+    "b": "Tothero",
+    "w": 5
+   },
+   {
+    "a": "Springer",
+    "b": "Tothero",
+    "w": 4
+   },
+   {
+    "a": "Angstrom",
+    "b": "Margaret",
+    "w": 4
+   },
+   {
+    "a": "Harrison",
+    "b": "Janice",
+    "w": 3
+   },
+   {
+    "a": "Nelson",
+    "b": "Tothero",
+    "w": 3
+   },
+   {
+    "a": "Jack",
+    "b": "Springer",
+    "w": 3
+   },
+   {
+    "a": "Jack",
+    "b": "Janice",
+    "w": 3
+   }
+  ],
+  "slices": 10,
+  "method": "The most-named proper nouns in HathiTrust's per-page word counts (can include places). Two are linked when named on the same page 3+ times. Columns are tenths of the book."
+ }
+}

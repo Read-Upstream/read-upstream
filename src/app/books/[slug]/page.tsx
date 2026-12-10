@@ -47,7 +47,7 @@ export default async function BookPage({ params }: PageProps<"/books/[slug]">) {
   const { featured, more } = planPage(ctx);
   const sections = PAGE_SECTIONS.map((s) => ({
     ...s,
-    intro: s.id === "read" ? consensusIntro(ctx) : s.intro,
+    intro: s.id === "read" ? consensusIntro(ctx) : s.id === "inside" && ctx.analysis?.method === "word-counts" ? "Patterns we measured from HathiTrust’s word counts for a scanned edition (we never see the text). These charts give away the shape of the story." : s.intro,
     featured: featured.filter((m) => m.section === s.title),
     more: more.filter((m) => m.section === s.title),
   }));
@@ -65,6 +65,7 @@ export default async function BookPage({ params }: PageProps<"/books/[slug]">) {
 
       <nav aria-label="On this page" className="mt-6 flex flex-wrap gap-x-5 gap-y-2 text-sm">
         {shown.map((s) => <a key={s.id} className="link" href={`#${s.id}`}>{s.title.replace("?", "")}</a>)}
+        <Link className="link font-semibold" href={`/books/${b.slug}/analysis`}>In-depth analysis</Link>
         {more.length > 0 && <a className="link" href="#more">More about this book</a>}
         <a className="link" href="#copy">Get a copy</a>
         <a className="link" href="#about">About this page</a>
@@ -73,6 +74,11 @@ export default async function BookPage({ params }: PageProps<"/books/[slug]">) {
       {shown.map((s) => (
         <Section key={s.id} id={s.id} title={s.title} intro={s.intro}>
           <ModuleRun slots={s.featured} ctx={ctx} />
+          {s.id === "inside" && (
+            <p className="mt-8">
+              <Link href={`/books/${b.slug}/analysis`} className="btn-secondary">See the in-depth analysis</Link>
+            </p>
+          )}
         </Section>
       ))}
 

@@ -1,0 +1,704 @@
+{
+ "slug": "love-story",
+ "source": {
+  "name": "HathiTrust",
+  "id": "mdp.39015008850250",
+  "title": "Love story.",
+  "url": "https://babel.hathitrust.org/cgi/pt?id=mdp.39015008850250",
+  "edition": "1970"
+ },
+ "method": "word-counts",
+ "auto": true,
+ "role": "page",
+ "label": null,
+ "words": 26818,
+ "sentences": 2932,
+ "pages": 146,
+ "hours_silent": 1.8,
+ "hours_aloud": 3.0,
+ "difficulty": {
+  "fk_grade": 4.0,
+  "words_per_sentence": 9.1,
+  "median_sentence": null,
+  "long_sentence_share": null,
+  "syllables_per_word": 1.36
+ },
+ "dialogue_share": null,
+ "generated": "2026-12-10",
+ "vocabulary": {
+  "unique_words": 4124,
+  "ttr_1000": 0.428,
+  "rare_share": 0.0245,
+  "distinctive": [
+   {
+    "w": "goddammit",
+    "n": 9
+   },
+   {
+    "w": "lousy",
+    "n": 8
+   },
+   {
+    "w": "nodded",
+    "n": 9
+   },
+   {
+    "w": "goddamn",
+    "n": 25
+   },
+   {
+    "w": "replied",
+    "n": 41
+   },
+   {
+    "w": "bastard",
+    "n": 12
+   },
+   {
+    "w": "smiled",
+    "n": 10
+   },
+   {
+    "w": "answered",
+    "n": 24
+   },
+   {
+    "w": "quietly",
+    "n": 9
+   },
+   {
+    "w": "forty",
+    "n": 10
+   },
+   {
+    "w": "merely",
+    "n": 14
+   },
+   {
+    "w": "hockey",
+    "n": 13
+   },
+   {
+    "w": "forth",
+    "n": 11
+   },
+   {
+    "w": "asked",
+    "n": 87
+   },
+   {
+    "w": "bullshit",
+    "n": 12
+   },
+   {
+    "w": "walked",
+    "n": 18
+   },
+   {
+    "w": "father",
+    "n": 68
+   },
+   {
+    "w": "drove",
+    "n": 8
+   },
+   {
+    "w": "desk",
+    "n": 9
+   },
+   {
+    "w": "marry",
+    "n": 8
+   },
+   {
+    "w": "silence",
+    "n": 9
+   },
+   {
+    "w": "penalty",
+    "n": 8
+   },
+   {
+    "w": "onto",
+    "n": 16
+   },
+   {
+    "w": "stood",
+    "n": 10
+   }
+  ],
+  "words_to_know": [
+   {
+    "w": "goddammit",
+    "n": 9
+   },
+   {
+    "w": "inquired",
+    "n": 7
+   },
+   {
+    "w": "scrounge",
+    "n": 5
+   },
+   {
+    "w": "skated",
+    "n": 4
+   },
+   {
+    "w": "afternoons",
+    "n": 4
+   },
+   {
+    "w": "triumphs",
+    "n": 3
+   },
+   {
+    "w": "skates",
+    "n": 3
+   },
+   {
+    "w": "sizing",
+    "n": 3
+   },
+   {
+    "w": "pastries",
+    "n": 3
+   },
+   {
+    "w": "numeral",
+    "n": 3
+   },
+   {
+    "w": "mutter",
+    "n": 3
+   },
+   {
+    "w": "enclosing",
+    "n": 3
+   }
+  ]
+ },
+ "arc": {
+  "points": [
+   1.673,
+   1.237,
+   0.8,
+   0.525,
+   0.316,
+   -0.039,
+   -0.443,
+   -0.93,
+   -1.31,
+   -1.542,
+   -1.602,
+   -1.54,
+   -1.563,
+   -1.607,
+   -1.726,
+   -1.76,
+   -1.629,
+   -1.501,
+   -1.386,
+   -1.303,
+   -1.169,
+   -0.941,
+   -0.685,
+   -0.433,
+   -0.214,
+   -0.046,
+   0.12,
+   0.297,
+   0.539,
+   0.648,
+   0.642,
+   0.655,
+   0.756,
+   0.862,
+   0.996,
+   1.134,
+   1.182,
+   1.105,
+   1.091,
+   1.19,
+   1.256,
+   1.195,
+   1.156,
+   1.066,
+   0.96,
+   0.898,
+   0.963,
+   1.048,
+   1.049,
+   1.023,
+   1.105,
+   1.087,
+   1.089,
+   1.128,
+   1.199,
+   1.145,
+   1.003,
+   0.795,
+   0.559,
+   0.084,
+   -0.234,
+   -0.59,
+   -1.007,
+   -1.452,
+   -1.806,
+   -2.029,
+   -2.063,
+   -1.961,
+   -1.525,
+   -1.135,
+   -0.641,
+   -0.153,
+   0.313,
+   0.714,
+   0.99,
+   1.072,
+   1.081,
+   0.858,
+   0.629,
+   0.326,
+   0.053,
+   -0.148,
+   -0.316,
+   -0.384,
+   -0.325,
+   -0.353,
+   -0.293,
+   -0.341,
+   -0.394,
+   -0.384,
+   -0.431,
+   -0.386,
+   -0.408,
+   -0.433,
+   -0.303,
+   -0.056,
+   0.072,
+   0.247,
+   0.387,
+   0.598
+  ],
+  "chapter_marks": [],
+  "method": "VADER word sentiment on each page's word counts (no text), 100 equal slices, smoothed, z-scored"
+ },
+ "cast": {
+  "nodes": [
+   {
+    "id": "Jenny",
+    "mentions": 215,
+    "first_chapter": 1,
+    "by_chapter": [
+     9,
+     10,
+     26,
+     30,
+     22,
+     31,
+     26,
+     27,
+     23,
+     11
+    ]
+   },
+   {
+    "id": "Oliver",
+    "mentions": 127,
+    "first_chapter": 1,
+    "by_chapter": [
+     3,
+     9,
+     17,
+     23,
+     11,
+     8,
+     18,
+     14,
+     15,
+     9
+    ]
+   },
+   {
+    "id": "Barrett",
+    "mentions": 78,
+    "first_chapter": 1,
+    "by_chapter": [
+     12,
+     7,
+     8,
+     18,
+     6,
+     7,
+     3,
+     8,
+     6,
+     3
+    ]
+   },
+   {
+    "id": "Phil",
+    "mentions": 54,
+    "first_chapter": 3,
+    "by_chapter": [
+     0,
+     0,
+     7,
+     0,
+     11,
+     20,
+     7,
+     0,
+     1,
+     8
+    ]
+   },
+   {
+    "id": "Harvard",
+    "mentions": 45,
+    "first_chapter": 1,
+    "by_chapter": [
+     9,
+     8,
+     3,
+     3,
+     3,
+     7,
+     6,
+     5,
+     0,
+     1
+    ]
+   },
+   {
+    "id": "Jennifer",
+    "mentions": 35,
+    "first_chapter": 1,
+    "by_chapter": [
+     1,
+     0,
+     2,
+     8,
+     9,
+     4,
+     3,
+     1,
+     5,
+     2
+    ]
+   },
+   {
+    "id": "Jen",
+    "mentions": 28,
+    "first_chapter": 2,
+    "by_chapter": [
+     0,
+     3,
+     4,
+     4,
+     4,
+     2,
+     1,
+     7,
+     3,
+     0
+    ]
+   },
+   {
+    "id": "Cavilleri",
+    "mentions": 24,
+    "first_chapter": 1,
+    "by_chapter": [
+     1,
+     2,
+     1,
+     1,
+     12,
+     5,
+     0,
+     0,
+     0,
+     2
+    ]
+   },
+   {
+    "id": "York",
+    "mentions": 21,
+    "first_chapter": 1,
+    "by_chapter": [
+     7,
+     2,
+     2,
+     1,
+     0,
+     0,
+     1,
+     5,
+     1,
+     2
+    ]
+   },
+   {
+    "id": "Ollie",
+    "mentions": 20,
+    "first_chapter": 2,
+    "by_chapter": [
+     0,
+     5,
+     0,
+     4,
+     1,
+     0,
+     4,
+     1,
+     1,
+     4
+    ]
+   },
+   {
+    "id": "Radcliffe",
+    "mentions": 17,
+    "first_chapter": 1,
+    "by_chapter": [
+     6,
+     1,
+     1,
+     0,
+     3,
+     0,
+     4,
+     0,
+     1,
+     1
+    ]
+   },
+   {
+    "id": "Stratton",
+    "mentions": 15,
+    "first_chapter": 2,
+    "by_chapter": [
+     0,
+     2,
+     1,
+     3,
+     0,
+     6,
+     0,
+     1,
+     2,
+     0
+    ]
+   }
+  ],
+  "edges": [
+   {
+    "a": "Jenny",
+    "b": "Oliver",
+    "w": 55
+   },
+   {
+    "a": "Barrett",
+    "b": "Oliver",
+    "w": 39
+   },
+   {
+    "a": "Barrett",
+    "b": "Jenny",
+    "w": 38
+   },
+   {
+    "a": "Harvard",
+    "b": "Jenny",
+    "w": 22
+   },
+   {
+    "a": "Jennifer",
+    "b": "Jenny",
+    "w": 22
+   },
+   {
+    "a": "Jen",
+    "b": "Jenny",
+    "w": 21
+   },
+   {
+    "a": "Jennifer",
+    "b": "Oliver",
+    "w": 19
+   },
+   {
+    "a": "Harvard",
+    "b": "Oliver",
+    "w": 18
+   },
+   {
+    "a": "Jenny",
+    "b": "Phil",
+    "w": 17
+   },
+   {
+    "a": "Barrett",
+    "b": "Harvard",
+    "w": 16
+   },
+   {
+    "a": "Jen",
+    "b": "Oliver",
+    "w": 16
+   },
+   {
+    "a": "Cavilleri",
+    "b": "Jenny",
+    "w": 14
+   },
+   {
+    "a": "Barrett",
+    "b": "Jennifer",
+    "w": 13
+   },
+   {
+    "a": "Jenny",
+    "b": "Ollie",
+    "w": 11
+   },
+   {
+    "a": "Cavilleri",
+    "b": "Jennifer",
+    "w": 9
+   },
+   {
+    "a": "Jenny",
+    "b": "Stratton",
+    "w": 9
+   },
+   {
+    "a": "Jenny",
+    "b": "York",
+    "w": 9
+   },
+   {
+    "a": "Cavilleri",
+    "b": "Phil",
+    "w": 9
+   },
+   {
+    "a": "Barrett",
+    "b": "Jen",
+    "w": 9
+   },
+   {
+    "a": "Oliver",
+    "b": "Ollie",
+    "w": 8
+   },
+   {
+    "a": "Oliver",
+    "b": "Phil",
+    "w": 8
+   },
+   {
+    "a": "Harvard",
+    "b": "Radcliffe",
+    "w": 7
+   },
+   {
+    "a": "Cavilleri",
+    "b": "Oliver",
+    "w": 7
+   },
+   {
+    "a": "Oliver",
+    "b": "York",
+    "w": 7
+   },
+   {
+    "a": "Barrett",
+    "b": "Cavilleri",
+    "w": 6
+   },
+   {
+    "a": "Jenny",
+    "b": "Radcliffe",
+    "w": 6
+   },
+   {
+    "a": "Oliver",
+    "b": "Radcliffe",
+    "w": 6
+   },
+   {
+    "a": "Barrett",
+    "b": "Ollie",
+    "w": 6
+   },
+   {
+    "a": "Barrett",
+    "b": "Stratton",
+    "w": 6
+   },
+   {
+    "a": "Jennifer",
+    "b": "Phil",
+    "w": 6
+   },
+   {
+    "a": "Barrett",
+    "b": "Radcliffe",
+    "w": 5
+   },
+   {
+    "a": "Harvard",
+    "b": "York",
+    "w": 5
+   },
+   {
+    "a": "Barrett",
+    "b": "York",
+    "w": 5
+   },
+   {
+    "a": "Jen",
+    "b": "Jennifer",
+    "w": 5
+   },
+   {
+    "a": "Cavilleri",
+    "b": "Jen",
+    "w": 5
+   },
+   {
+    "a": "Harvard",
+    "b": "Phil",
+    "w": 5
+   },
+   {
+    "a": "Harvard",
+    "b": "Jennifer",
+    "w": 4
+   },
+   {
+    "a": "Harvard",
+    "b": "Jen",
+    "w": 4
+   },
+   {
+    "a": "Jennifer",
+    "b": "Ollie",
+    "w": 4
+   },
+   {
+    "a": "Jen",
+    "b": "Phil",
+    "w": 3
+   },
+   {
+    "a": "Barrett",
+    "b": "Phil",
+    "w": 3
+   }
+  ],
+  "slices": 10,
+  "method": "The most-named proper nouns in HathiTrust's per-page word counts (can include places). Two are linked when named on the same page 3+ times. Columns are tenths of the book."
+ }
+}

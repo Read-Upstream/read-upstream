@@ -1,0 +1,811 @@
+{
+ "slug": "flowers-for-algernon",
+ "source": {
+  "name": "HathiTrust",
+  "id": "mdp.39015040597794",
+  "title": "Flowers for Algernon /",
+  "url": "https://babel.hathitrust.org/cgi/pt?id=mdp.39015040597794",
+  "edition": "1966"
+ },
+ "method": "word-counts",
+ "auto": true,
+ "role": "page",
+ "label": null,
+ "words": 86233,
+ "sentences": 6868,
+ "pages": 293,
+ "hours_silent": 5.7,
+ "hours_aloud": 9.6,
+ "difficulty": {
+  "fk_grade": 4.4,
+  "words_per_sentence": 12.6,
+  "median_sentence": null,
+  "long_sentence_share": null,
+  "syllables_per_word": 1.28
+ },
+ "dialogue_share": null,
+ "generated": "2026-12-10",
+ "vocabulary": {
+  "unique_words": 6574,
+  "ttr_1000": 0.382,
+  "rare_share": 0.0225,
+  "distinctive": [
+   {
+    "w": "coudnt",
+    "n": 17
+   },
+   {
+    "w": "lern",
+    "n": 22
+   },
+   {
+    "w": "frends",
+    "n": 19
+   },
+   {
+    "w": "mabye",
+    "n": 17
+   },
+   {
+    "w": "inkblots",
+    "n": 12
+   },
+   {
+    "w": "littel",
+    "n": 12
+   },
+   {
+    "w": "reely",
+    "n": 8
+   },
+   {
+    "w": "coud",
+    "n": 20
+   },
+   {
+    "w": "wite",
+    "n": 12
+   },
+   {
+    "w": "woud",
+    "n": 15
+   },
+   {
+    "w": "shoud",
+    "n": 15
+   },
+   {
+    "w": "laff",
+    "n": 13
+   },
+   {
+    "w": "dint",
+    "n": 45
+   },
+   {
+    "w": "werk",
+    "n": 31
+   },
+   {
+    "w": "somthing",
+    "n": 9
+   },
+   {
+    "w": "thot",
+    "n": 10
+   },
+   {
+    "w": "locket",
+    "n": 9
+   },
+   {
+    "w": "bakery",
+    "n": 54
+   },
+   {
+    "w": "gasped",
+    "n": 9
+   },
+   {
+    "w": "goddamned",
+    "n": 9
+   },
+   {
+    "w": "rite",
+    "n": 35
+   },
+   {
+    "w": "barbershop",
+    "n": 8
+   },
+   {
+    "w": "sighed",
+    "n": 11
+   },
+   {
+    "w": "frowned",
+    "n": 14
+   }
+  ],
+  "words_to_know": [
+   {
+    "w": "shoud",
+    "n": 15
+   },
+   {
+    "w": "frowned",
+    "n": 14
+   },
+   {
+    "w": "sighed",
+    "n": 11
+   },
+   {
+    "w": "somthing",
+    "n": 9
+   },
+   {
+    "w": "locket",
+    "n": 9
+   },
+   {
+    "w": "goddamned",
+    "n": 9
+   },
+   {
+    "w": "gasped",
+    "n": 9
+   },
+   {
+    "w": "punctuation",
+    "n": 8
+   },
+   {
+    "w": "barbershop",
+    "n": 8
+   },
+   {
+    "w": "tryed",
+    "n": 7
+   },
+   {
+    "w": "trembling",
+    "n": 7
+   },
+   {
+    "w": "frist",
+    "n": 7
+   },
+   {
+    "w": "undressed",
+    "n": 6
+   },
+   {
+    "w": "mabey",
+    "n": 6
+   },
+   {
+    "w": "geniuses",
+    "n": 6
+   },
+   {
+    "w": "frown",
+    "n": 6
+   },
+   {
+    "w": "becaus",
+    "n": 6
+   },
+   {
+    "w": "youll",
+    "n": 5
+   },
+   {
+    "w": "tremble",
+    "n": 5
+   },
+   {
+    "w": "straightened",
+    "n": 5
+   },
+   {
+    "w": "phonies",
+    "n": 5
+   },
+   {
+    "w": "peering",
+    "n": 5
+   },
+   {
+    "w": "incinerator",
+    "n": 5
+   },
+   {
+    "w": "humming",
+    "n": 5
+   },
+   {
+    "w": "frowns",
+    "n": 5
+   },
+   {
+    "w": "feeble",
+    "n": 5
+   },
+   {
+    "w": "comma",
+    "n": 5
+   },
+   {
+    "w": "bakers",
+    "n": 5
+   },
+   {
+    "w": "amaze",
+    "n": 5
+   },
+   {
+    "w": "uncertainly",
+    "n": 4
+   }
+  ]
+ },
+ "arc": {
+  "points": [
+   2.551,
+   2.526,
+   2.522,
+   2.505,
+   2.457,
+   2.354,
+   2.231,
+   2.092,
+   1.981,
+   1.844,
+   1.735,
+   1.559,
+   1.385,
+   1.256,
+   1.21,
+   1.155,
+   1.106,
+   0.976,
+   0.819,
+   0.615,
+   0.468,
+   0.319,
+   0.173,
+   -0.034,
+   -0.219,
+   -0.416,
+   -0.524,
+   -0.586,
+   -0.632,
+   -0.67,
+   -0.668,
+   -0.691,
+   -0.708,
+   -0.694,
+   -0.623,
+   -0.608,
+   -0.578,
+   -0.519,
+   -0.457,
+   -0.438,
+   -0.451,
+   -0.426,
+   -0.441,
+   -0.483,
+   -0.454,
+   -0.455,
+   -0.452,
+   -0.476,
+   -0.483,
+   -0.395,
+   -0.32,
+   -0.269,
+   -0.238,
+   -0.213,
+   -0.141,
+   -0.117,
+   -0.064,
+   -0.012,
+   -0.052,
+   -0.102,
+   -0.087,
+   -0.064,
+   -0.1,
+   -0.202,
+   -0.22,
+   -0.228,
+   -0.264,
+   -0.248,
+   -0.212,
+   -0.185,
+   -0.145,
+   -0.077,
+   0.046,
+   0.124,
+   0.116,
+   0.157,
+   0.152,
+   0.136,
+   0.087,
+   0.01,
+   -0.129,
+   -0.317,
+   -0.569,
+   -0.74,
+   -0.937,
+   -1.074,
+   -1.236,
+   -1.407,
+   -1.552,
+   -1.583,
+   -1.551,
+   -1.43,
+   -1.321,
+   -1.191,
+   -1.078,
+   -0.914,
+   -0.8,
+   -0.662,
+   -0.558,
+   -0.475
+  ],
+  "chapter_marks": [],
+  "method": "VADER word sentiment on each page's word counts (no text), 100 equal slices, smoothed, z-scored"
+ },
+ "cast": {
+  "nodes": [
+   {
+    "id": "Charlie",
+    "mentions": 377,
+    "first_chapter": 1,
+    "by_chapter": [
+     34,
+     52,
+     58,
+     53,
+     42,
+     16,
+     41,
+     18,
+     36,
+     27
+    ]
+   },
+   {
+    "id": "Nemur",
+    "mentions": 132,
+    "first_chapter": 1,
+    "by_chapter": [
+     31,
+     12,
+     18,
+     4,
+     15,
+     22,
+     8,
+     13,
+     6,
+     3
+    ]
+   },
+   {
+    "id": "Strauss",
+    "mentions": 114,
+    "first_chapter": 1,
+    "by_chapter": [
+     31,
+     18,
+     13,
+     5,
+     3,
+     15,
+     2,
+     10,
+     11,
+     6
+    ]
+   },
+   {
+    "id": "Burt",
+    "mentions": 101,
+    "first_chapter": 1,
+    "by_chapter": [
+     41,
+     14,
+     3,
+     1,
+     6,
+     19,
+     6,
+     6,
+     3,
+     2
+    ]
+   },
+   {
+    "id": "Algernon",
+    "mentions": 97,
+    "first_chapter": 1,
+    "by_chapter": [
+     20,
+     10,
+     1,
+     2,
+     0,
+     33,
+     13,
+     6,
+     8,
+     4
+    ]
+   },
+   {
+    "id": "Gimpy",
+    "mentions": 89,
+    "first_chapter": 1,
+    "by_chapter": [
+     6,
+     8,
+     60,
+     12,
+     0,
+     0,
+     0,
+     0,
+     0,
+     3
+    ]
+   },
+   {
+    "id": "Alice",
+    "mentions": 81,
+    "first_chapter": 1,
+    "by_chapter": [
+     1,
+     0,
+     7,
+     19,
+     5,
+     3,
+     14,
+     14,
+     2,
+     16
+    ]
+   },
+   {
+    "id": "Fay",
+    "mentions": 64,
+    "first_chapter": 6,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     1,
+     38,
+     20,
+     1,
+     4
+    ]
+   },
+   {
+    "id": "Norma",
+    "mentions": 56,
+    "first_chapter": 1,
+    "by_chapter": [
+     3,
+     3,
+     6,
+     13,
+     2,
+     8,
+     0,
+     1,
+     19,
+     1
+    ]
+   },
+   {
+    "id": "Kinnian",
+    "mentions": 54,
+    "first_chapter": 1,
+    "by_chapter": [
+     19,
+     25,
+     5,
+     1,
+     0,
+     0,
+     0,
+     0,
+     0,
+     4
+    ]
+   },
+   {
+    "id": "Frank",
+    "mentions": 49,
+    "first_chapter": 1,
+    "by_chapter": [
+     5,
+     13,
+     25,
+     4,
+     0,
+     0,
+     0,
+     0,
+     0,
+     2
+    ]
+   },
+   {
+    "id": "Gordon",
+    "mentions": 48,
+    "first_chapter": 1,
+    "by_chapter": [
+     5,
+     3,
+     1,
+     2,
+     9,
+     10,
+     2,
+     7,
+     5,
+     4
+    ]
+   }
+  ],
+  "edges": [
+   {
+    "a": "Nemur",
+    "b": "Strauss",
+    "w": 41
+   },
+   {
+    "a": "Charlie",
+    "b": "Strauss",
+    "w": 33
+   },
+   {
+    "a": "Charlie",
+    "b": "Nemur",
+    "w": 31
+   },
+   {
+    "a": "Charlie",
+    "b": "Gordon",
+    "w": 26
+   },
+   {
+    "a": "Algernon",
+    "b": "Nemur",
+    "w": 24
+   },
+   {
+    "a": "Charlie",
+    "b": "Kinnian",
+    "w": 22
+   },
+   {
+    "a": "Burt",
+    "b": "Nemur",
+    "w": 22
+   },
+   {
+    "a": "Algernon",
+    "b": "Strauss",
+    "w": 22
+   },
+   {
+    "a": "Alice",
+    "b": "Charlie",
+    "w": 22
+   },
+   {
+    "a": "Charlie",
+    "b": "Norma",
+    "w": 21
+   },
+   {
+    "a": "Algernon",
+    "b": "Burt",
+    "w": 20
+   },
+   {
+    "a": "Charlie",
+    "b": "Frank",
+    "w": 19
+   },
+   {
+    "a": "Kinnian",
+    "b": "Strauss",
+    "w": 18
+   },
+   {
+    "a": "Burt",
+    "b": "Strauss",
+    "w": 18
+   },
+   {
+    "a": "Charlie",
+    "b": "Gimpy",
+    "w": 18
+   },
+   {
+    "a": "Burt",
+    "b": "Charlie",
+    "w": 17
+   },
+   {
+    "a": "Frank",
+    "b": "Gimpy",
+    "w": 17
+   },
+   {
+    "a": "Kinnian",
+    "b": "Nemur",
+    "w": 16
+   },
+   {
+    "a": "Algernon",
+    "b": "Charlie",
+    "w": 16
+   },
+   {
+    "a": "Gordon",
+    "b": "Nemur",
+    "w": 12
+   },
+   {
+    "a": "Charlie",
+    "b": "Fay",
+    "w": 12
+   },
+   {
+    "a": "Alice",
+    "b": "Fay",
+    "w": 12
+   },
+   {
+    "a": "Alice",
+    "b": "Strauss",
+    "w": 11
+   },
+   {
+    "a": "Gordon",
+    "b": "Strauss",
+    "w": 8
+   },
+   {
+    "a": "Alice",
+    "b": "Nemur",
+    "w": 8
+   },
+   {
+    "a": "Algernon",
+    "b": "Alice",
+    "w": 8
+   },
+   {
+    "a": "Algernon",
+    "b": "Gordon",
+    "w": 8
+   },
+   {
+    "a": "Frank",
+    "b": "Gordon",
+    "w": 7
+   },
+   {
+    "a": "Algernon",
+    "b": "Fay",
+    "w": 7
+   },
+   {
+    "a": "Burt",
+    "b": "Kinnian",
+    "w": 6
+   },
+   {
+    "a": "Gimpy",
+    "b": "Strauss",
+    "w": 6
+   },
+   {
+    "a": "Gimpy",
+    "b": "Kinnian",
+    "w": 6
+   },
+   {
+    "a": "Algernon",
+    "b": "Kinnian",
+    "w": 6
+   },
+   {
+    "a": "Gimpy",
+    "b": "Nemur",
+    "w": 6
+   },
+   {
+    "a": "Gimpy",
+    "b": "Gordon",
+    "w": 6
+   },
+   {
+    "a": "Frank",
+    "b": "Kinnian",
+    "w": 6
+   },
+   {
+    "a": "Norma",
+    "b": "Strauss",
+    "w": 5
+   },
+   {
+    "a": "Frank",
+    "b": "Nemur",
+    "w": 5
+   },
+   {
+    "a": "Frank",
+    "b": "Strauss",
+    "w": 5
+   },
+   {
+    "a": "Gordon",
+    "b": "Norma",
+    "w": 5
+   },
+   {
+    "a": "Alice",
+    "b": "Norma",
+    "w": 5
+   },
+   {
+    "a": "Gordon",
+    "b": "Kinnian",
+    "w": 4
+   },
+   {
+    "a": "Alice",
+    "b": "Kinnian",
+    "w": 4
+   },
+   {
+    "a": "Algernon",
+    "b": "Frank",
+    "w": 4
+   },
+   {
+    "a": "Kinnian",
+    "b": "Norma",
+    "w": 3
+   },
+   {
+    "a": "Alice",
+    "b": "Burt",
+    "w": 3
+   },
+   {
+    "a": "Burt",
+    "b": "Gordon",
+    "w": 3
+   },
+   {
+    "a": "Burt",
+    "b": "Fay",
+    "w": 3
+   }
+  ],
+  "slices": 10,
+  "method": "The most-named proper nouns in HathiTrust's per-page word counts (can include places). Two are linked when named on the same page 3+ times. Columns are tenths of the book."
+ }
+}

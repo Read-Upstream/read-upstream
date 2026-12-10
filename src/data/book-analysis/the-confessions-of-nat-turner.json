@@ -1,0 +1,876 @@
+{
+ "slug": "the-confessions-of-nat-turner",
+ "source": {
+  "name": "HathiTrust",
+  "id": "mdp.39015024078944",
+  "title": "The confessions of Nat Turner.",
+  "url": "https://babel.hathitrust.org/cgi/pt?id=mdp.39015024078944",
+  "edition": "1967"
+ },
+ "method": "word-counts",
+ "auto": true,
+ "role": "page",
+ "label": null,
+ "words": 152992,
+ "sentences": 7151,
+ "pages": 456,
+ "hours_silent": 10.2,
+ "hours_aloud": 17.0,
+ "difficulty": {
+  "fk_grade": 8.9,
+  "words_per_sentence": 21.4,
+  "median_sentence": null,
+  "long_sentence_share": null,
+  "syllables_per_word": 1.37
+ },
+ "dialogue_share": null,
+ "generated": "2026-12-10",
+ "vocabulary": {
+  "unique_words": 13636,
+  "ttr_1000": 0.474,
+  "rare_share": 0.0537,
+  "distinctive": [
+   {
+    "w": "gwine",
+    "n": 37
+   },
+   {
+    "w": "massah",
+    "n": 29
+   },
+   {
+    "w": "yere",
+    "n": 21
+   },
+   {
+    "w": "darky",
+    "n": 32
+   },
+   {
+    "w": "figger",
+    "n": 9
+   },
+   {
+    "w": "awright",
+    "n": 16
+   },
+   {
+    "w": "darkies",
+    "n": 28
+   },
+   {
+    "w": "millpond",
+    "n": 9
+   },
+   {
+    "w": "whispery",
+    "n": 8
+   },
+   {
+    "w": "aroun",
+    "n": 11
+   },
+   {
+    "w": "rutted",
+    "n": 10
+   },
+   {
+    "w": "dese",
+    "n": 8
+   },
+   {
+    "w": "niggers",
+    "n": 78
+   },
+   {
+    "w": "hisself",
+    "n": 12
+   },
+   {
+    "w": "inmost",
+    "n": 8
+   },
+   {
+    "w": "pone",
+    "n": 11
+   },
+   {
+    "w": "nigger",
+    "n": 156
+   },
+   {
+    "w": "chattel",
+    "n": 22
+   },
+   {
+    "w": "gits",
+    "n": 9
+   },
+   {
+    "w": "knowed",
+    "n": 9
+   },
+   {
+    "w": "dere",
+    "n": 18
+   },
+   {
+    "w": "perplexity",
+    "n": 8
+   },
+   {
+    "w": "shivered",
+    "n": 12
+   },
+   {
+    "w": "meetin",
+    "n": 8
+   }
+  ],
+  "words_to_know": [
+   {
+    "w": "niggers",
+    "n": 78
+   },
+   {
+    "w": "gazed",
+    "n": 28
+   },
+   {
+    "w": "veranda",
+    "n": 25
+   },
+   {
+    "w": "missy",
+    "n": 25
+   },
+   {
+    "w": "mules",
+    "n": 22
+   },
+   {
+    "w": "chattel",
+    "n": 22
+   },
+   {
+    "w": "gazing",
+    "n": 21
+   },
+   {
+    "w": "clutched",
+    "n": 19
+   },
+   {
+    "w": "overseer",
+    "n": 17
+   },
+   {
+    "w": "serene",
+    "n": 16
+   },
+   {
+    "w": "lingered",
+    "n": 15
+   },
+   {
+    "w": "hooves",
+    "n": 15
+   },
+   {
+    "w": "crouched",
+    "n": 15
+   },
+   {
+    "w": "wintry",
+    "n": 14
+   },
+   {
+    "w": "trembling",
+    "n": 14
+   },
+   {
+    "w": "stillness",
+    "n": 14
+   },
+   {
+    "w": "somber",
+    "n": 14
+   },
+   {
+    "w": "ragged",
+    "n": 14
+   },
+   {
+    "w": "murmur",
+    "n": 14
+   },
+   {
+    "w": "doubtless",
+    "n": 14
+   },
+   {
+    "w": "cornfield",
+    "n": 14
+   },
+   {
+    "w": "recollection",
+    "n": 13
+   },
+   {
+    "w": "ravine",
+    "n": 13
+   },
+   {
+    "w": "faintly",
+    "n": 13
+   },
+   {
+    "w": "clatter",
+    "n": 13
+   },
+   {
+    "w": "assed",
+    "n": 13
+   },
+   {
+    "w": "timbers",
+    "n": 12
+   },
+   {
+    "w": "sluggish",
+    "n": 12
+   },
+   {
+    "w": "shivering",
+    "n": 12
+   },
+   {
+    "w": "shivered",
+    "n": 12
+   }
+  ]
+ },
+ "arc": {
+  "points": [
+   -0.712,
+   -0.717,
+   -0.726,
+   -0.678,
+   -0.578,
+   -0.472,
+   -0.326,
+   -0.193,
+   -0.105,
+   -0.104,
+   -0.055,
+   -0.032,
+   -0.105,
+   -0.232,
+   -0.334,
+   -0.463,
+   -0.604,
+   -0.729,
+   -0.786,
+   -0.794,
+   -0.701,
+   -0.51,
+   -0.376,
+   -0.278,
+   -0.18,
+   -0.054,
+   0.073,
+   0.189,
+   0.254,
+   0.236,
+   0.168,
+   0.165,
+   0.194,
+   0.28,
+   0.409,
+   0.595,
+   0.823,
+   1.068,
+   1.275,
+   1.491,
+   1.734,
+   1.956,
+   2.085,
+   2.13,
+   2.107,
+   2.057,
+   1.96,
+   1.92,
+   1.862,
+   1.695,
+   1.465,
+   1.246,
+   1.086,
+   0.911,
+   0.647,
+   0.431,
+   0.223,
+   -0.005,
+   -0.151,
+   -0.208,
+   -0.22,
+   -0.341,
+   -0.418,
+   -0.428,
+   -0.46,
+   -0.515,
+   -0.515,
+   -0.506,
+   -0.526,
+   -0.519,
+   -0.331,
+   -0.13,
+   0.11,
+   0.316,
+   0.519,
+   0.674,
+   0.751,
+   0.828,
+   0.883,
+   0.808,
+   0.64,
+   0.394,
+   0.166,
+   -0.053,
+   -0.277,
+   -0.486,
+   -0.695,
+   -0.966,
+   -1.261,
+   -1.476,
+   -1.628,
+   -1.721,
+   -1.821,
+   -1.882,
+   -1.861,
+   -1.83,
+   -1.819,
+   -1.736,
+   -1.643,
+   -1.549
+  ],
+  "chapter_marks": [],
+  "method": "VADER word sentiment on each page's word counts (no text), 100 equal slices, smoothed, z-scored"
+ },
+ "cast": {
+  "nodes": [
+   {
+    "id": "Hark",
+    "mentions": 297,
+    "first_chapter": 1,
+    "by_chapter": [
+     18,
+     96,
+     32,
+     0,
+     0,
+     0,
+     69,
+     25,
+     25,
+     32
+    ]
+   },
+   {
+    "id": "Marse",
+    "mentions": 160,
+    "first_chapter": 1,
+    "by_chapter": [
+     2,
+     13,
+     8,
+     49,
+     56,
+     24,
+     2,
+     5,
+     1,
+     0
+    ]
+   },
+   {
+    "id": "Negro",
+    "mentions": 139,
+    "first_chapter": 1,
+    "by_chapter": [
+     8,
+     13,
+     27,
+     9,
+     17,
+     13,
+     31,
+     11,
+     5,
+     5
+    ]
+   },
+   {
+    "id": "Samuel",
+    "mentions": 135,
+    "first_chapter": 2,
+    "by_chapter": [
+     0,
+     4,
+     7,
+     40,
+     55,
+     26,
+     2,
+     1,
+     0,
+     0
+    ]
+   },
+   {
+    "id": "Travis",
+    "mentions": 124,
+    "first_chapter": 1,
+    "by_chapter": [
+     4,
+     32,
+     1,
+     0,
+     0,
+     0,
+     20,
+     13,
+     36,
+     18
+    ]
+   },
+   {
+    "id": "Moore",
+    "mentions": 123,
+    "first_chapter": 1,
+    "by_chapter": [
+     3,
+     11,
+     0,
+     0,
+     0,
+     23,
+     58,
+     26,
+     2,
+     0
+    ]
+   },
+   {
+    "id": "Turner",
+    "mentions": 100,
+    "first_chapter": 1,
+    "by_chapter": [
+     10,
+     5,
+     14,
+     27,
+     15,
+     12,
+     3,
+     7,
+     1,
+     6
+    ]
+   },
+   {
+    "id": "Jerusalem",
+    "mentions": 93,
+    "first_chapter": 1,
+    "by_chapter": [
+     10,
+     8,
+     5,
+     1,
+     13,
+     5,
+     13,
+     12,
+     17,
+     9
+    ]
+   },
+   {
+    "id": "Reverend",
+    "mentions": 88,
+    "first_chapter": 1,
+    "by_chapter": [
+     19,
+     0,
+     18,
+     1,
+     0,
+     33,
+     2,
+     1,
+     0,
+     14
+    ]
+   },
+   {
+    "id": "Bible",
+    "mentions": 74,
+    "first_chapter": 1,
+    "by_chapter": [
+     5,
+     7,
+     11,
+     4,
+     13,
+     5,
+     7,
+     11,
+     6,
+     5
+    ]
+   },
+   {
+    "id": "Sam",
+    "mentions": 73,
+    "first_chapter": 1,
+    "by_chapter": [
+     1,
+     0,
+     14,
+     5,
+     1,
+     2,
+     4,
+     20,
+     13,
+     13
+    ]
+   },
+   {
+    "id": "Nelson",
+    "mentions": 70,
+    "first_chapter": 1,
+    "by_chapter": [
+     1,
+     0,
+     19,
+     0,
+     0,
+     0,
+     0,
+     15,
+     20,
+     15
+    ]
+   }
+  ],
+  "edges": [
+   {
+    "a": "Marse",
+    "b": "Samuel",
+    "w": 65
+   },
+   {
+    "a": "Hark",
+    "b": "Travis",
+    "w": 33
+   },
+   {
+    "a": "Hark",
+    "b": "Negro",
+    "w": 29
+   },
+   {
+    "a": "Samuel",
+    "b": "Turner",
+    "w": 29
+   },
+   {
+    "a": "Hark",
+    "b": "Jerusalem",
+    "w": 24
+   },
+   {
+    "a": "Nelson",
+    "b": "Sam",
+    "w": 23
+   },
+   {
+    "a": "Jerusalem",
+    "b": "Marse",
+    "w": 21
+   },
+   {
+    "a": "Hark",
+    "b": "Sam",
+    "w": 21
+   },
+   {
+    "a": "Hark",
+    "b": "Moore",
+    "w": 20
+   },
+   {
+    "a": "Hark",
+    "b": "Nelson",
+    "w": 20
+   },
+   {
+    "a": "Moore",
+    "b": "Negro",
+    "w": 19
+   },
+   {
+    "a": "Marse",
+    "b": "Negro",
+    "w": 18
+   },
+   {
+    "a": "Negro",
+    "b": "Samuel",
+    "w": 18
+   },
+   {
+    "a": "Marse",
+    "b": "Turner",
+    "w": 18
+   },
+   {
+    "a": "Negro",
+    "b": "Turner",
+    "w": 17
+   },
+   {
+    "a": "Jerusalem",
+    "b": "Moore",
+    "w": 17
+   },
+   {
+    "a": "Jerusalem",
+    "b": "Negro",
+    "w": 16
+   },
+   {
+    "a": "Jerusalem",
+    "b": "Nelson",
+    "w": 15
+   },
+   {
+    "a": "Bible",
+    "b": "Moore",
+    "w": 14
+   },
+   {
+    "a": "Moore",
+    "b": "Travis",
+    "w": 14
+   },
+   {
+    "a": "Jerusalem",
+    "b": "Travis",
+    "w": 14
+   },
+   {
+    "a": "Jerusalem",
+    "b": "Sam",
+    "w": 14
+   },
+   {
+    "a": "Reverend",
+    "b": "Samuel",
+    "w": 14
+   },
+   {
+    "a": "Jerusalem",
+    "b": "Samuel",
+    "w": 13
+   },
+   {
+    "a": "Nelson",
+    "b": "Travis",
+    "w": 12
+   },
+   {
+    "a": "Marse",
+    "b": "Reverend",
+    "w": 12
+   },
+   {
+    "a": "Bible",
+    "b": "Jerusalem",
+    "w": 11
+   },
+   {
+    "a": "Negro",
+    "b": "Travis",
+    "w": 11
+   },
+   {
+    "a": "Bible",
+    "b": "Samuel",
+    "w": 11
+   },
+   {
+    "a": "Hark",
+    "b": "Marse",
+    "w": 11
+   },
+   {
+    "a": "Sam",
+    "b": "Travis",
+    "w": 11
+   },
+   {
+    "a": "Moore",
+    "b": "Turner",
+    "w": 10
+   },
+   {
+    "a": "Jerusalem",
+    "b": "Reverend",
+    "w": 10
+   },
+   {
+    "a": "Bible",
+    "b": "Negro",
+    "w": 10
+   },
+   {
+    "a": "Bible",
+    "b": "Marse",
+    "w": 9
+   },
+   {
+    "a": "Bible",
+    "b": "Hark",
+    "w": 9
+   },
+   {
+    "a": "Bible",
+    "b": "Turner",
+    "w": 9
+   },
+   {
+    "a": "Marse",
+    "b": "Sam",
+    "w": 9
+   },
+   {
+    "a": "Jerusalem",
+    "b": "Turner",
+    "w": 8
+   },
+   {
+    "a": "Reverend",
+    "b": "Turner",
+    "w": 8
+   },
+   {
+    "a": "Bible",
+    "b": "Reverend",
+    "w": 8
+   },
+   {
+    "a": "Negro",
+    "b": "Sam",
+    "w": 8
+   },
+   {
+    "a": "Marse",
+    "b": "Moore",
+    "w": 7
+   },
+   {
+    "a": "Negro",
+    "b": "Reverend",
+    "w": 7
+   },
+   {
+    "a": "Hark",
+    "b": "Turner",
+    "w": 7
+   },
+   {
+    "a": "Bible",
+    "b": "Sam",
+    "w": 7
+   },
+   {
+    "a": "Sam",
+    "b": "Samuel",
+    "w": 7
+   },
+   {
+    "a": "Moore",
+    "b": "Sam",
+    "w": 7
+   },
+   {
+    "a": "Travis",
+    "b": "Turner",
+    "w": 6
+   },
+   {
+    "a": "Hark",
+    "b": "Reverend",
+    "w": 5
+   },
+   {
+    "a": "Moore",
+    "b": "Samuel",
+    "w": 5
+   },
+   {
+    "a": "Negro",
+    "b": "Nelson",
+    "w": 5
+   },
+   {
+    "a": "Reverend",
+    "b": "Sam",
+    "w": 4
+   },
+   {
+    "a": "Reverend",
+    "b": "Travis",
+    "w": 4
+   },
+   {
+    "a": "Hark",
+    "b": "Samuel",
+    "w": 4
+   },
+   {
+    "a": "Moore",
+    "b": "Nelson",
+    "w": 4
+   },
+   {
+    "a": "Nelson",
+    "b": "Reverend",
+    "w": 3
+   },
+   {
+    "a": "Sam",
+    "b": "Turner",
+    "w": 3
+   },
+   {
+    "a": "Moore",
+    "b": "Reverend",
+    "w": 3
+   },
+   {
+    "a": "Bible",
+    "b": "Travis",
+    "w": 3
+   },
+   {
+    "a": "Bible",
+    "b": "Nelson",
+    "w": 3
+   }
+  ],
+  "slices": 10,
+  "method": "The most-named proper nouns in HathiTrust's per-page word counts (can include places). Two are linked when named on the same page 3+ times. Columns are tenths of the book."
+ }
+}

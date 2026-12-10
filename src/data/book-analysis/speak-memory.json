@@ -1,0 +1,543 @@
+{
+ "slug": "speak-memory",
+ "source": {
+  "name": "HathiTrust",
+  "id": "inu.32000001874777",
+  "title": "Speak, memory; a memoir.",
+  "url": "https://babel.hathitrust.org/cgi/pt?id=inu.32000001874777",
+  "edition": "1951"
+ },
+ "method": "word-counts",
+ "auto": true,
+ "role": "page",
+ "label": null,
+ "words": 67940,
+ "sentences": 2353,
+ "pages": 231,
+ "hours_silent": 4.5,
+ "hours_aloud": 7.5,
+ "difficulty": {
+  "fk_grade": 12.9,
+  "words_per_sentence": 28.9,
+  "median_sentence": null,
+  "long_sentence_share": null,
+  "syllables_per_word": 1.46
+ },
+ "dialogue_share": null,
+ "generated": "2026-12-10",
+ "vocabulary": {
+  "unique_words": 11428,
+  "ttr_1000": 0.527,
+  "rare_share": 0.058,
+  "distinctive": [
+   {
+    "w": "sleigh",
+    "n": 17
+   },
+   {
+    "w": "singularly",
+    "n": 10
+   },
+   {
+    "w": "governess",
+    "n": 11
+   },
+   {
+    "w": "firs",
+    "n": 8
+   },
+   {
+    "w": "gleam",
+    "n": 9
+   },
+   {
+    "w": "curiously",
+    "n": 9
+   },
+   {
+    "w": "puzzled",
+    "n": 9
+   },
+   {
+    "w": "recollection",
+    "n": 8
+   },
+   {
+    "w": "butterflies",
+    "n": 20
+   },
+   {
+    "w": "tutor",
+    "n": 19
+   },
+   {
+    "w": "dusk",
+    "n": 11
+   },
+   {
+    "w": "presently",
+    "n": 16
+   },
+   {
+    "w": "mist",
+    "n": 14
+   },
+   {
+    "w": "glossy",
+    "n": 8
+   },
+   {
+    "w": "damp",
+    "n": 12
+   },
+   {
+    "w": "coloured",
+    "n": 22
+   },
+   {
+    "w": "moth",
+    "n": 8
+   },
+   {
+    "w": "peculiar",
+    "n": 10
+   },
+   {
+    "w": "butterfly",
+    "n": 18
+   },
+   {
+    "w": "heap",
+    "n": 8
+   },
+   {
+    "w": "pale",
+    "n": 24
+   },
+   {
+    "w": "chess",
+    "n": 17
+   },
+   {
+    "w": "compartment",
+    "n": 8
+   },
+   {
+    "w": "shadows",
+    "n": 20
+   }
+  ],
+  "words_to_know": [
+   {
+    "w": "sleigh",
+    "n": 17
+   },
+   {
+    "w": "governess",
+    "n": 11
+   },
+   {
+    "w": "singularly",
+    "n": 10
+   },
+   {
+    "w": "puzzled",
+    "n": 9
+   },
+   {
+    "w": "gleam",
+    "n": 9
+   },
+   {
+    "w": "curiously",
+    "n": 9
+   },
+   {
+    "w": "recollection",
+    "n": 8
+   },
+   {
+    "w": "tutors",
+    "n": 7
+   },
+   {
+    "w": "tenderness",
+    "n": 7
+   },
+   {
+    "w": "schoolmaster",
+    "n": 7
+   },
+   {
+    "w": "panting",
+    "n": 7
+   },
+   {
+    "w": "moths",
+    "n": 7
+   },
+   {
+    "w": "governesses",
+    "n": 7
+   },
+   {
+    "w": "footman",
+    "n": 7
+   },
+   {
+    "w": "divan",
+    "n": 7
+   },
+   {
+    "w": "greenish",
+    "n": 6
+   },
+   {
+    "w": "dwelt",
+    "n": 6
+   },
+   {
+    "w": "boyhood",
+    "n": 6
+   },
+   {
+    "w": "bosom",
+    "n": 6
+   },
+   {
+    "w": "aunts",
+    "n": 6
+   },
+   {
+    "w": "visualized",
+    "n": 5
+   },
+   {
+    "w": "vestibule",
+    "n": 5
+   },
+   {
+    "w": "tawny",
+    "n": 5
+   },
+   {
+    "w": "retrospect",
+    "n": 5
+   },
+   {
+    "w": "receding",
+    "n": 5
+   },
+   {
+    "w": "puffs",
+    "n": 5
+   },
+   {
+    "w": "plage",
+    "n": 5
+   },
+   {
+    "w": "petal",
+    "n": 5
+   },
+   {
+    "w": "periodicals",
+    "n": 5
+   },
+   {
+    "w": "muffled",
+    "n": 5
+   }
+  ]
+ },
+ "arc": {
+  "points": [
+   2.231,
+   2.346,
+   2.165,
+   1.882,
+   1.778,
+   1.643,
+   1.421,
+   1.198,
+   0.952,
+   0.66,
+   0.35,
+   0.26,
+   0.42,
+   0.363,
+   0.28,
+   0.312,
+   0.296,
+   0.444,
+   0.668,
+   0.71,
+   0.722,
+   0.47,
+   0.285,
+   0.149,
+   -0.218,
+   -0.35,
+   -0.579,
+   -0.92,
+   -1.21,
+   -1.367,
+   -1.257,
+   -1.043,
+   -0.748,
+   -0.199,
+   0.094,
+   0.379,
+   0.871,
+   1.388,
+   1.686,
+   1.833,
+   1.857,
+   1.732,
+   1.473,
+   1.365,
+   1.197,
+   0.732,
+   0.288,
+   0.027,
+   -0.376,
+   -0.672,
+   -0.914,
+   -1.187,
+   -1.475,
+   -1.72,
+   -1.709,
+   -1.53,
+   -1.491,
+   -1.29,
+   -1.124,
+   -1.031,
+   -0.725,
+   -0.534,
+   -0.266,
+   -0.056,
+   -0.147,
+   -0.191,
+   -0.066,
+   0.097,
+   0.182,
+   0.046,
+   -0.025,
+   -0.244,
+   -0.53,
+   -0.708,
+   -0.724,
+   -0.944,
+   -1.353,
+   -1.542,
+   -1.633,
+   -1.647,
+   -1.395,
+   -1.175,
+   -0.891,
+   -0.894,
+   -0.741,
+   -0.406,
+   -0.143,
+   0.082,
+   0.211,
+   0.094,
+   0.095,
+   0.112,
+   0.288,
+   0.25,
+   0.176,
+   0.159,
+   0.117,
+   0.106,
+   0.203,
+   0.243
+  ],
+  "chapter_marks": [],
+  "method": "VADER word sentiment on each page's word counts (no text), 100 equal slices, smoothed, z-scored"
+ },
+ "cast": {
+  "nodes": [
+   {
+    "id": "Petersburg",
+    "mentions": 49,
+    "first_chapter": 1,
+    "by_chapter": [
+     6,
+     3,
+     4,
+     3,
+     10,
+     6,
+     7,
+     9,
+     1,
+     0
+    ]
+   },
+   {
+    "id": "Russia",
+    "mentions": 40,
+    "first_chapter": 1,
+    "by_chapter": [
+     4,
+     3,
+     2,
+     3,
+     1,
+     4,
+     1,
+     12,
+     10,
+     0
+    ]
+   },
+   {
+    "id": "Lenski",
+    "mentions": 30,
+    "first_chapter": 4,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     6,
+     20,
+     4,
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "id": "Tamara",
+    "mentions": 29,
+    "first_chapter": 7,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     11,
+     18,
+     0,
+     0
+    ]
+   },
+   {
+    "id": "Paris",
+    "mentions": 25,
+    "first_chapter": 2,
+    "by_chapter": [
+     0,
+     4,
+     0,
+     5,
+     4,
+     0,
+     0,
+     0,
+     6,
+     6
+    ]
+   },
+   {
+    "id": "Berlin",
+    "mentions": 20,
+    "first_chapter": 3,
+    "by_chapter": [
+     0,
+     0,
+     1,
+     1,
+     2,
+     4,
+     0,
+     1,
+     5,
+     6
+    ]
+   },
+   {
+    "id": "Cambridge",
+    "mentions": 19,
+    "first_chapter": 8,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     7,
+     12,
+     0
+    ]
+   },
+   {
+    "id": "Lenin",
+    "mentions": 15,
+    "first_chapter": 1,
+    "by_chapter": [
+     1,
+     0,
+     0,
+     0,
+     0,
+     1,
+     0,
+     6,
+     7,
+     0
+    ]
+   }
+  ],
+  "edges": [
+   {
+    "a": "Petersburg",
+    "b": "Russia",
+    "w": 8
+   },
+   {
+    "a": "Petersburg",
+    "b": "Tamara",
+    "w": 8
+   },
+   {
+    "a": "Cambridge",
+    "b": "Russia",
+    "w": 6
+   },
+   {
+    "a": "Lenski",
+    "b": "Petersburg",
+    "w": 5
+   },
+   {
+    "a": "Lenin",
+    "b": "Russia",
+    "w": 5
+   },
+   {
+    "a": "Berlin",
+    "b": "Petersburg",
+    "w": 4
+   },
+   {
+    "a": "Berlin",
+    "b": "Paris",
+    "w": 4
+   },
+   {
+    "a": "Russia",
+    "b": "Tamara",
+    "w": 3
+   }
+  ],
+  "slices": 10,
+  "method": "The most-named proper nouns in HathiTrust's per-page word counts (can include places). Two are linked when named on the same page 3+ times. Columns are tenths of the book."
+ }
+}

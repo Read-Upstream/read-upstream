@@ -1,0 +1,928 @@
+{
+ "slug": "little-lord-fauntleroy",
+ "source": {
+  "name": "Project Gutenberg",
+  "id": 479,
+  "title": "Little Lord Fauntleroy",
+  "url": "https://www.gutenberg.org/ebooks/479"
+ },
+ "method": "full-text",
+ "auto": true,
+ "role": "page",
+ "label": null,
+ "words": 58940,
+ "sentences": 3113,
+ "hours_silent": 3.9,
+ "hours_aloud": 6.5,
+ "difficulty": {
+  "fk_grade": 7.2,
+  "words_per_sentence": 18.9,
+  "median_sentence": 14,
+  "long_sentence_share": 0.101,
+  "syllables_per_word": 1.3
+ },
+ "sentence_hist": [
+  0.1134,
+  0.2615,
+  0.1854,
+  0.1259,
+  0.0774,
+  0.0633,
+  0.0793,
+  0.0466,
+  0.0472
+ ],
+ "dialogue_share": 0.461,
+ "generated": "2026-12-10",
+ "vocabulary": {
+  "unique_words": 4588,
+  "ttr_1000": 0.389,
+  "rare_share": 0.0312,
+  "distinctive": [
+   {
+    "w": "grandpapa",
+    "n": 11
+   },
+   {
+    "w": "footman",
+    "n": 22
+   },
+   {
+    "w": "earls",
+    "n": 34
+   },
+   {
+    "w": "lordship",
+    "n": 77
+   },
+   {
+    "w": "dryly",
+    "n": 8
+   },
+   {
+    "w": "exclaimed",
+    "n": 26
+   },
+   {
+    "w": "gout",
+    "n": 20
+   },
+   {
+    "w": "inquired",
+    "n": 16
+   },
+   {
+    "w": "feller",
+    "n": 8
+   },
+   {
+    "w": "scarcely",
+    "n": 31
+   },
+   {
+    "w": "trifle",
+    "n": 12
+   },
+   {
+    "w": "mamma",
+    "n": 24
+   },
+   {
+    "w": "nobleman",
+    "n": 12
+   },
+   {
+    "w": "stately",
+    "n": 11
+   },
+   {
+    "w": "hearth",
+    "n": 9
+   },
+   {
+    "w": "glanced",
+    "n": 9
+   },
+   {
+    "w": "amuse",
+    "n": 8
+   },
+   {
+    "w": "uttered",
+    "n": 9
+   },
+   {
+    "w": "shaggy",
+    "n": 9
+   },
+   {
+    "w": "handkerchief",
+    "n": 9
+   },
+   {
+    "w": "affectionate",
+    "n": 13
+   },
+   {
+    "w": "carriage",
+    "n": 41
+   },
+   {
+    "w": "childish",
+    "n": 29
+   },
+   {
+    "w": "fond",
+    "n": 40
+   }
+  ],
+  "words_to_know": [
+   {
+    "w": "lordship",
+    "n": 77
+   },
+   {
+    "w": "earls",
+    "n": 34
+   },
+   {
+    "w": "exclaimed",
+    "n": 26
+   },
+   {
+    "w": "footman",
+    "n": 22
+   },
+   {
+    "w": "inquired",
+    "n": 16
+   },
+   {
+    "w": "trifle",
+    "n": 12
+   },
+   {
+    "w": "nobleman",
+    "n": 12
+   },
+   {
+    "w": "stately",
+    "n": 11
+   },
+   {
+    "w": "uttered",
+    "n": 9
+   },
+   {
+    "w": "shaggy",
+    "n": 9
+   },
+   {
+    "w": "puzzled",
+    "n": 9
+   },
+   {
+    "w": "hearth",
+    "n": 9
+   },
+   {
+    "w": "handkerchief",
+    "n": 9
+   },
+   {
+    "w": "glanced",
+    "n": 9
+   },
+   {
+    "w": "flushed",
+    "n": 9
+   },
+   {
+    "w": "shone",
+    "n": 8
+   },
+   {
+    "w": "feller",
+    "n": 8
+   },
+   {
+    "w": "dryly",
+    "n": 8
+   },
+   {
+    "w": "amuse",
+    "n": 8
+   },
+   {
+    "w": "uneasily",
+    "n": 7
+   },
+   {
+    "w": "quaint",
+    "n": 7
+   },
+   {
+    "w": "livery",
+    "n": 7
+   },
+   {
+    "w": "bewildered",
+    "n": 7
+   },
+   {
+    "w": "becaus",
+    "n": 7
+   },
+   {
+    "w": "agreeable",
+    "n": 7
+   },
+   {
+    "w": "solemnly",
+    "n": 6
+   },
+   {
+    "w": "lordly",
+    "n": 6
+   },
+   {
+    "w": "housekeeper",
+    "n": 6
+   },
+   {
+    "w": "gratified",
+    "n": 6
+   },
+   {
+    "w": "gleam",
+    "n": 6
+   }
+  ]
+ },
+ "chapters": [
+  {
+   "n": 1,
+   "label": "I",
+   "title": null,
+   "words": 3612,
+   "aloud_min": 24,
+   "silent_min": 14
+  },
+  {
+   "n": 2,
+   "label": "II",
+   "title": null,
+   "words": 8446,
+   "aloud_min": 56,
+   "silent_min": 34
+  },
+  {
+   "n": 3,
+   "label": "III",
+   "title": null,
+   "words": 1976,
+   "aloud_min": 13,
+   "silent_min": 8
+  },
+  {
+   "n": 4,
+   "label": "IV",
+   "title": null,
+   "words": 3921,
+   "aloud_min": 26,
+   "silent_min": 16
+  },
+  {
+   "n": 5,
+   "label": "V",
+   "title": null,
+   "words": 6627,
+   "aloud_min": 44,
+   "silent_min": 27
+  },
+  {
+   "n": 6,
+   "label": "VI",
+   "title": null,
+   "words": 7349,
+   "aloud_min": 49,
+   "silent_min": 29
+  },
+  {
+   "n": 7,
+   "label": "VII",
+   "title": null,
+   "words": 2478,
+   "aloud_min": 17,
+   "silent_min": 10
+  },
+  {
+   "n": 8,
+   "label": "VIII",
+   "title": null,
+   "words": 3197,
+   "aloud_min": 21,
+   "silent_min": 13
+  },
+  {
+   "n": 9,
+   "label": "IX",
+   "title": null,
+   "words": 2186,
+   "aloud_min": 15,
+   "silent_min": 9
+  },
+  {
+   "n": 10,
+   "label": "X",
+   "title": null,
+   "words": 6381,
+   "aloud_min": 43,
+   "silent_min": 26
+  },
+  {
+   "n": 11,
+   "label": "XI",
+   "title": null,
+   "words": 3864,
+   "aloud_min": 26,
+   "silent_min": 15
+  },
+  {
+   "n": 12,
+   "label": "XII",
+   "title": null,
+   "words": 3010,
+   "aloud_min": 20,
+   "silent_min": 12
+  },
+  {
+   "n": 13,
+   "label": "XIII",
+   "title": null,
+   "words": 1902,
+   "aloud_min": 13,
+   "silent_min": 8
+  },
+  {
+   "n": 14,
+   "label": "XIV",
+   "title": null,
+   "words": 1527,
+   "aloud_min": 10,
+   "silent_min": 6
+  },
+  {
+   "n": 15,
+   "label": "XV",
+   "title": null,
+   "words": 2464,
+   "aloud_min": 16,
+   "silent_min": 10
+  }
+ ],
+ "first_line": "Cedric himself knew nothing whatever about it.",
+ "arc": {
+  "points": [
+   1.591,
+   1.46,
+   1.394,
+   1.246,
+   1.094,
+   0.744,
+   0.488,
+   0.348,
+   0.266,
+   0.224,
+   0.223,
+   0.178,
+   0.234,
+   0.27,
+   0.323,
+   0.339,
+   0.335,
+   0.395,
+   0.422,
+   0.387,
+   0.365,
+   0.254,
+   0.242,
+   0.286,
+   0.392,
+   0.479,
+   0.443,
+   0.427,
+   0.412,
+   0.406,
+   0.518,
+   0.581,
+   0.548,
+   0.472,
+   0.375,
+   0.369,
+   0.365,
+   0.398,
+   0.388,
+   0.301,
+   0.205,
+   0.145,
+   0.054,
+   -0.048,
+   -0.2,
+   -0.37,
+   -0.57,
+   -0.627,
+   -0.592,
+   -0.523,
+   -0.463,
+   -0.316,
+   -0.135,
+   0.067,
+   0.275,
+   0.493,
+   0.601,
+   0.65,
+   0.628,
+   0.661,
+   0.629,
+   0.656,
+   0.63,
+   0.612,
+   0.609,
+   0.608,
+   0.639,
+   0.767,
+   0.823,
+   0.801,
+   0.652,
+   0.509,
+   0.342,
+   0.117,
+   -0.188,
+   -0.604,
+   -1.143,
+   -1.61,
+   -1.925,
+   -2.205,
+   -2.395,
+   -2.548,
+   -2.626,
+   -2.58,
+   -2.466,
+   -2.256,
+   -2.099,
+   -2.004,
+   -1.839,
+   -1.66,
+   -1.39,
+   -1.117,
+   -0.836,
+   -0.477,
+   -0.039,
+   0.536,
+   0.825,
+   1.143,
+   1.467,
+   1.727
+  ],
+  "chapter_marks": [
+   0.0,
+   6.13,
+   20.46,
+   23.81,
+   30.46,
+   41.71,
+   54.18,
+   58.38,
+   63.8,
+   67.51,
+   78.34,
+   84.89,
+   90.0,
+   93.23,
+   95.82
+  ],
+  "method": "VADER sentence sentiment, 100 equal slices, smoothed, z-scored"
+ },
+ "cast": {
+  "nodes": [
+   {
+    "id": "Fauntleroy",
+    "mentions": 267,
+    "first_chapter": 1,
+    "by_chapter": [
+     1,
+     23,
+     5,
+     8,
+     33,
+     55,
+     16,
+     23,
+     16,
+     39,
+     7,
+     10,
+     6,
+     6,
+     19
+    ]
+   },
+   {
+    "id": "Cedric",
+    "mentions": 167,
+    "first_chapter": 1,
+    "by_chapter": [
+     23,
+     48,
+     14,
+     10,
+     31,
+     6,
+     2,
+     6,
+     2,
+     7,
+     5,
+     8,
+     3,
+     2,
+     0
+    ]
+   },
+   {
+    "id": "Dick",
+    "mentions": 121,
+    "first_chapter": 2,
+    "by_chapter": [
+     0,
+     12,
+     13,
+     1,
+     13,
+     1,
+     0,
+     0,
+     0,
+     5,
+     36,
+     0,
+     29,
+     3,
+     8
+    ]
+   },
+   {
+    "id": "Dorincourt",
+    "mentions": 74,
+    "first_chapter": 2,
+    "by_chapter": [
+     0,
+     22,
+     1,
+     1,
+     2,
+     4,
+     2,
+     8,
+     3,
+     9,
+     3,
+     6,
+     6,
+     3,
+     4
+    ]
+   },
+   {
+    "id": "Errol",
+    "mentions": 61,
+    "first_chapter": 1,
+    "by_chapter": [
+     2,
+     22,
+     1,
+     8,
+     1,
+     0,
+     0,
+     2,
+     0,
+     7,
+     1,
+     12,
+     0,
+     4,
+     1
+    ]
+   },
+   {
+    "id": "Mary",
+    "mentions": 34,
+    "first_chapter": 1,
+    "by_chapter": [
+     14,
+     6,
+     0,
+     9,
+     1,
+     1,
+     0,
+     0,
+     0,
+     0,
+     3,
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "id": "Ceddie",
+    "mentions": 32,
+    "first_chapter": 1,
+    "by_chapter": [
+     2,
+     25,
+     0,
+     2,
+     0,
+     0,
+     3,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "id": "Dawson",
+    "mentions": 29,
+    "first_chapter": 6,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     29,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "id": "England",
+    "mentions": 28,
+    "first_chapter": 1,
+    "by_chapter": [
+     4,
+     13,
+     2,
+     0,
+     1,
+     1,
+     0,
+     0,
+     0,
+     1,
+     2,
+     2,
+     1,
+     0,
+     1
+    ]
+   },
+   {
+    "id": "Thomas",
+    "mentions": 28,
+    "first_chapter": 6,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     13,
+     6,
+     0,
+     0,
+     1,
+     0,
+     5,
+     0,
+     2,
+     1
+    ]
+   },
+   {
+    "id": "Bridget",
+    "mentions": 25,
+    "first_chapter": 2,
+    "by_chapter": [
+     0,
+     14,
+     0,
+     0,
+     8,
+     2,
+     0,
+     0,
+     1,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "id": "Ben",
+    "mentions": 20,
+    "first_chapter": 11,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     7,
+     0,
+     2,
+     7,
+     4
+    ]
+   }
+  ],
+  "edges": [
+   {
+    "a": "Cedric",
+    "b": "Fauntleroy",
+    "w": 26
+   },
+   {
+    "a": "Dorincourt",
+    "b": "Fauntleroy",
+    "w": 21
+   },
+   {
+    "a": "Dick",
+    "b": "Fauntleroy",
+    "w": 18
+   },
+   {
+    "a": "Cedric",
+    "b": "Errol",
+    "w": 16
+   },
+   {
+    "a": "Cedric",
+    "b": "Dick",
+    "w": 13
+   },
+   {
+    "a": "Errol",
+    "b": "Fauntleroy",
+    "w": 12
+   },
+   {
+    "a": "Cedric",
+    "b": "England",
+    "w": 11
+   },
+   {
+    "a": "Cedric",
+    "b": "Dorincourt",
+    "w": 9
+   },
+   {
+    "a": "Dorincourt",
+    "b": "Errol",
+    "w": 8
+   },
+   {
+    "a": "England",
+    "b": "Fauntleroy",
+    "w": 7
+   },
+   {
+    "a": "Dorincourt",
+    "b": "England",
+    "w": 7
+   },
+   {
+    "a": "Bridget",
+    "b": "Fauntleroy",
+    "w": 7
+   },
+   {
+    "a": "Ben",
+    "b": "Dick",
+    "w": 7
+   },
+   {
+    "a": "England",
+    "b": "Errol",
+    "w": 6
+   },
+   {
+    "a": "Bridget",
+    "b": "Dick",
+    "w": 5
+   },
+   {
+    "a": "Errol",
+    "b": "Mary",
+    "w": 4
+   },
+   {
+    "a": "Ceddie",
+    "b": "Errol",
+    "w": 4
+   },
+   {
+    "a": "Dick",
+    "b": "England",
+    "w": 4
+   },
+   {
+    "a": "Fauntleroy",
+    "b": "Thomas",
+    "w": 4
+   },
+   {
+    "a": "Dick",
+    "b": "Dorincourt",
+    "w": 4
+   },
+   {
+    "a": "Fauntleroy",
+    "b": "Mary",
+    "w": 3
+   },
+   {
+    "a": "Bridget",
+    "b": "Cedric",
+    "w": 3
+   },
+   {
+    "a": "Bridget",
+    "b": "Ceddie",
+    "w": 3
+   },
+   {
+    "a": "Dick",
+    "b": "Mary",
+    "w": 3
+   },
+   {
+    "a": "Cedric",
+    "b": "Mary",
+    "w": 2
+   },
+   {
+    "a": "Ceddie",
+    "b": "Fauntleroy",
+    "w": 2
+   },
+   {
+    "a": "Bridget",
+    "b": "Mary",
+    "w": 2
+   },
+   {
+    "a": "Dick",
+    "b": "Errol",
+    "w": 2
+   },
+   {
+    "a": "Dawson",
+    "b": "Fauntleroy",
+    "w": 2
+   },
+   {
+    "a": "Dorincourt",
+    "b": "Thomas",
+    "w": 2
+   }
+  ],
+  "method": "Name mentions; two characters are linked when named in the same paragraph (2+ times). Names found automatically: the most-named capitalised words, which can include places."
+ }
+}

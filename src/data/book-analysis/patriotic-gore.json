@@ -1,0 +1,871 @@
+{
+ "slug": "patriotic-gore",
+ "source": {
+  "name": "HathiTrust",
+  "id": "mdp.39015004830769",
+  "title": "Patriotic gore; studies in the literature of the American Civil War.",
+  "url": "https://babel.hathitrust.org/cgi/pt?id=mdp.39015004830769",
+  "edition": "1962"
+ },
+ "method": "word-counts",
+ "auto": true,
+ "role": "page",
+ "label": null,
+ "words": 265137,
+ "sentences": 9543,
+ "pages": 846,
+ "hours_silent": 17.7,
+ "hours_aloud": 29.5,
+ "difficulty": {
+  "fk_grade": 12.7,
+  "words_per_sentence": 27.8,
+  "median_sentence": null,
+  "long_sentence_share": null,
+  "syllables_per_word": 1.48
+ },
+ "dialogue_share": null,
+ "generated": "2026-12-10",
+ "vocabulary": {
+  "unique_words": 18859,
+  "ttr_1000": 0.461,
+  "rare_share": 0.0396,
+  "distinctive": [
+   {
+    "w": "mulatto",
+    "n": 16
+   },
+   {
+    "w": "despotism",
+    "n": 10
+   },
+   {
+    "w": "seceded",
+    "n": 8
+   },
+   {
+    "w": "eloquence",
+    "n": 18
+   },
+   {
+    "w": "detested",
+    "n": 8
+   },
+   {
+    "w": "planters",
+    "n": 26
+   },
+   {
+    "w": "planter",
+    "n": 25
+   },
+   {
+    "w": "secession",
+    "n": 35
+   },
+   {
+    "w": "countenance",
+    "n": 14
+   },
+   {
+    "w": "disagreeable",
+    "n": 9
+   },
+   {
+    "w": "biographer",
+    "n": 20
+   },
+   {
+    "w": "tion",
+    "n": 10
+   },
+   {
+    "w": "evidently",
+    "n": 64
+   },
+   {
+    "w": "chivalry",
+    "n": 19
+   },
+   {
+    "w": "utterance",
+    "n": 8
+   },
+   {
+    "w": "obstinate",
+    "n": 8
+   },
+   {
+    "w": "secede",
+    "n": 9
+   },
+   {
+    "w": "insolent",
+    "n": 8
+   },
+   {
+    "w": "odious",
+    "n": 8
+   },
+   {
+    "w": "indignation",
+    "n": 16
+   },
+   {
+    "w": "habeas",
+    "n": 10
+   },
+   {
+    "w": "statesmen",
+    "n": 9
+   },
+   {
+    "w": "oratory",
+    "n": 10
+   },
+   {
+    "w": "sympathize",
+    "n": 13
+   }
+  ],
+  "words_to_know": [
+   {
+    "w": "secession",
+    "n": 35
+   },
+   {
+    "w": "planters",
+    "n": 26
+   },
+   {
+    "w": "planter",
+    "n": 25
+   },
+   {
+    "w": "biographer",
+    "n": 20
+   },
+   {
+    "w": "chivalry",
+    "n": 19
+   },
+   {
+    "w": "eloquence",
+    "n": 18
+   },
+   {
+    "w": "mulatto",
+    "n": 16
+   },
+   {
+    "w": "indignation",
+    "n": 16
+   },
+   {
+    "w": "quotations",
+    "n": 14
+   },
+   {
+    "w": "countenance",
+    "n": 14
+   },
+   {
+    "w": "sympathize",
+    "n": 13
+   },
+   {
+    "w": "idealism",
+    "n": 13
+   },
+   {
+    "w": "firsthand",
+    "n": 13
+   },
+   {
+    "w": "fifties",
+    "n": 13
+   },
+   {
+    "w": "seventies",
+    "n": 12
+   },
+   {
+    "w": "hitherto",
+    "n": 12
+   },
+   {
+    "w": "boyhood",
+    "n": 12
+   },
+   {
+    "w": "melodrama",
+    "n": 11
+   },
+   {
+    "w": "aristocratic",
+    "n": 11
+   },
+   {
+    "w": "admirer",
+    "n": 11
+   },
+   {
+    "w": "prejudices",
+    "n": 10
+   },
+   {
+    "w": "oratory",
+    "n": 10
+   },
+   {
+    "w": "mysticism",
+    "n": 10
+   },
+   {
+    "w": "habeas",
+    "n": 10
+   },
+   {
+    "w": "despotism",
+    "n": 10
+   },
+   {
+    "w": "damnation",
+    "n": 10
+   },
+   {
+    "w": "agreeable",
+    "n": 10
+   },
+   {
+    "w": "vocation",
+    "n": 9
+   },
+   {
+    "w": "statesmen",
+    "n": 9
+   },
+   {
+    "w": "secede",
+    "n": 9
+   }
+  ]
+ },
+ "arc": {
+  "points": [
+   -2.295,
+   -2.101,
+   -1.899,
+   -1.662,
+   -1.424,
+   -0.882,
+   -0.39,
+   0.071,
+   0.504,
+   0.855,
+   1.116,
+   1.372,
+   1.595,
+   1.646,
+   1.541,
+   1.469,
+   1.25,
+   1.02,
+   0.771,
+   0.555,
+   0.267,
+   -0.112,
+   -0.311,
+   -0.527,
+   -0.855,
+   -0.941,
+   -1.009,
+   -1.053,
+   -1.039,
+   -1.03,
+   -1.014,
+   -1.074,
+   -1.094,
+   -0.974,
+   -1.055,
+   -1.056,
+   -0.954,
+   -0.94,
+   -0.887,
+   -0.757,
+   -0.613,
+   -0.527,
+   -0.57,
+   -0.553,
+   -0.655,
+   -0.831,
+   -0.967,
+   -1.081,
+   -1.169,
+   -1.158,
+   -1.018,
+   -0.756,
+   -0.517,
+   -0.215,
+   0.066,
+   0.42,
+   0.742,
+   0.832,
+   0.71,
+   0.514,
+   0.214,
+   0.004,
+   -0.238,
+   -0.487,
+   -0.772,
+   -1.022,
+   -0.933,
+   -0.724,
+   -0.471,
+   -0.212,
+   -0.082,
+   0.102,
+   0.308,
+   0.457,
+   0.511,
+   0.366,
+   0.214,
+   0.026,
+   0.007,
+   0.064,
+   0.105,
+   0.188,
+   0.355,
+   0.61,
+   0.837,
+   1.098,
+   1.3,
+   1.314,
+   1.369,
+   1.43,
+   1.405,
+   1.308,
+   1.224,
+   1.259,
+   1.285,
+   1.491,
+   1.591,
+   1.651,
+   1.687,
+   1.804
+  ],
+  "chapter_marks": [],
+  "method": "VADER word sentiment on each page's word counts (no text), 100 equal slices, smoothed, z-scored"
+ },
+ "cast": {
+  "nodes": [
+   {
+    "id": "South",
+    "mentions": 459,
+    "first_chapter": 1,
+    "by_chapter": [
+     49,
+     11,
+     41,
+     61,
+     74,
+     54,
+     49,
+     81,
+     21,
+     18
+    ]
+   },
+   {
+    "id": "Lincoln",
+    "mentions": 342,
+    "first_chapter": 1,
+    "by_chapter": [
+     19,
+     162,
+     31,
+     13,
+     20,
+     47,
+     10,
+     7,
+     17,
+     16
+    ]
+   },
+   {
+    "id": "John",
+    "mentions": 202,
+    "first_chapter": 1,
+    "by_chapter": [
+     13,
+     11,
+     19,
+     19,
+     17,
+     18,
+     8,
+     18,
+     23,
+     56
+    ]
+   },
+   {
+    "id": "Cable",
+    "mentions": 199,
+    "first_chapter": 1,
+    "by_chapter": [
+     4,
+     0,
+     0,
+     0,
+     0,
+     0,
+     51,
+     132,
+     6,
+     6
+    ]
+   },
+   {
+    "id": "Sherman",
+    "mentions": 186,
+    "first_chapter": 1,
+    "by_chapter": [
+     3,
+     2,
+     148,
+     8,
+     4,
+     2,
+     2,
+     3,
+     2,
+     12
+    ]
+   },
+   {
+    "id": "England",
+    "mentions": 168,
+    "first_chapter": 1,
+    "by_chapter": [
+     26,
+     25,
+     8,
+     15,
+     13,
+     10,
+     15,
+     15,
+     20,
+     21
+    ]
+   },
+   {
+    "id": "Holmes",
+    "mentions": 149,
+    "first_chapter": 1,
+    "by_chapter": [
+     6,
+     1,
+     0,
+     0,
+     0,
+     3,
+     0,
+     4,
+     6,
+     129
+    ]
+   },
+   {
+    "id": "James",
+    "mentions": 146,
+    "first_chapter": 1,
+    "by_chapter": [
+     5,
+     5,
+     4,
+     13,
+     2,
+     9,
+     5,
+     9,
+     47,
+     47
+    ]
+   },
+   {
+    "id": "Union",
+    "mentions": 146,
+    "first_chapter": 1,
+    "by_chapter": [
+     11,
+     16,
+     24,
+     19,
+     16,
+     23,
+     5,
+     16,
+     7,
+     9
+    ]
+   },
+   {
+    "id": "Henry",
+    "mentions": 138,
+    "first_chapter": 1,
+    "by_chapter": [
+     12,
+     4,
+     7,
+     2,
+     1,
+     12,
+     1,
+     8,
+     43,
+     48
+    ]
+   },
+   {
+    "id": "Stephens",
+    "mentions": 133,
+    "first_chapter": 1,
+    "by_chapter": [
+     2,
+     2,
+     1,
+     0,
+     33,
+     91,
+     0,
+     0,
+     0,
+     4
+    ]
+   },
+   {
+    "id": "Stowe",
+    "mentions": 128,
+    "first_chapter": 1,
+    "by_chapter": [
+     70,
+     25,
+     2,
+     9,
+     2,
+     0,
+     0,
+     7,
+     7,
+     6
+    ]
+   }
+  ],
+  "edges": [
+   {
+    "a": "John",
+    "b": "South",
+    "w": 56
+   },
+   {
+    "a": "South",
+    "b": "Union",
+    "w": 49
+   },
+   {
+    "a": "Lincoln",
+    "b": "South",
+    "w": 48
+   },
+   {
+    "a": "England",
+    "b": "South",
+    "w": 46
+   },
+   {
+    "a": "Henry",
+    "b": "James",
+    "w": 42
+   },
+   {
+    "a": "Cable",
+    "b": "South",
+    "w": 41
+   },
+   {
+    "a": "Lincoln",
+    "b": "Union",
+    "w": 38
+   },
+   {
+    "a": "Sherman",
+    "b": "South",
+    "w": 28
+   },
+   {
+    "a": "Lincoln",
+    "b": "Stephens",
+    "w": 28
+   },
+   {
+    "a": "England",
+    "b": "John",
+    "w": 28
+   },
+   {
+    "a": "Henry",
+    "b": "John",
+    "w": 26
+   },
+   {
+    "a": "England",
+    "b": "Lincoln",
+    "w": 25
+   },
+   {
+    "a": "England",
+    "b": "Stowe",
+    "w": 24
+   },
+   {
+    "a": "James",
+    "b": "John",
+    "w": 23
+   },
+   {
+    "a": "John",
+    "b": "Lincoln",
+    "w": 22
+   },
+   {
+    "a": "James",
+    "b": "South",
+    "w": 22
+   },
+   {
+    "a": "John",
+    "b": "Sherman",
+    "w": 21
+   },
+   {
+    "a": "South",
+    "b": "Stephens",
+    "w": 20
+   },
+   {
+    "a": "Henry",
+    "b": "South",
+    "w": 20
+   },
+   {
+    "a": "Cable",
+    "b": "John",
+    "w": 17
+   },
+   {
+    "a": "South",
+    "b": "Stowe",
+    "w": 17
+   },
+   {
+    "a": "John",
+    "b": "Union",
+    "w": 17
+   },
+   {
+    "a": "England",
+    "b": "Union",
+    "w": 17
+   },
+   {
+    "a": "Henry",
+    "b": "Lincoln",
+    "w": 15
+   },
+   {
+    "a": "England",
+    "b": "Henry",
+    "w": 15
+   },
+   {
+    "a": "England",
+    "b": "Holmes",
+    "w": 15
+   },
+   {
+    "a": "Lincoln",
+    "b": "Sherman",
+    "w": 14
+   },
+   {
+    "a": "Stephens",
+    "b": "Union",
+    "w": 14
+   },
+   {
+    "a": "James",
+    "b": "Lincoln",
+    "w": 14
+   },
+   {
+    "a": "England",
+    "b": "James",
+    "w": 14
+   },
+   {
+    "a": "Holmes",
+    "b": "John",
+    "w": 12
+   },
+   {
+    "a": "Sherman",
+    "b": "Union",
+    "w": 12
+   },
+   {
+    "a": "Cable",
+    "b": "England",
+    "w": 12
+   },
+   {
+    "a": "Holmes",
+    "b": "South",
+    "w": 11
+   },
+   {
+    "a": "Henry",
+    "b": "Holmes",
+    "w": 11
+   },
+   {
+    "a": "Henry",
+    "b": "Stowe",
+    "w": 11
+   },
+   {
+    "a": "Lincoln",
+    "b": "Stowe",
+    "w": 10
+   },
+   {
+    "a": "John",
+    "b": "Stowe",
+    "w": 10
+   },
+   {
+    "a": "James",
+    "b": "Stowe",
+    "w": 10
+   },
+   {
+    "a": "Cable",
+    "b": "Henry",
+    "w": 10
+   },
+   {
+    "a": "Holmes",
+    "b": "Lincoln",
+    "w": 9
+   },
+   {
+    "a": "James",
+    "b": "Union",
+    "w": 9
+   },
+   {
+    "a": "Cable",
+    "b": "James",
+    "w": 9
+   },
+   {
+    "a": "Holmes",
+    "b": "James",
+    "w": 9
+   },
+   {
+    "a": "Cable",
+    "b": "Union",
+    "w": 8
+   },
+   {
+    "a": "John",
+    "b": "Stephens",
+    "w": 7
+   },
+   {
+    "a": "Henry",
+    "b": "Sherman",
+    "w": 7
+   },
+   {
+    "a": "Sherman",
+    "b": "Stephens",
+    "w": 6
+   },
+   {
+    "a": "Henry",
+    "b": "Union",
+    "w": 6
+   },
+   {
+    "a": "England",
+    "b": "Sherman",
+    "w": 6
+   },
+   {
+    "a": "James",
+    "b": "Sherman",
+    "w": 6
+   },
+   {
+    "a": "Holmes",
+    "b": "Stowe",
+    "w": 5
+   },
+   {
+    "a": "Holmes",
+    "b": "Union",
+    "w": 5
+   },
+   {
+    "a": "Sherman",
+    "b": "Stowe",
+    "w": 4
+   },
+   {
+    "a": "James",
+    "b": "Stephens",
+    "w": 4
+   },
+   {
+    "a": "Cable",
+    "b": "Holmes",
+    "w": 3
+   },
+   {
+    "a": "Stowe",
+    "b": "Union",
+    "w": 3
+   },
+   {
+    "a": "Stephens",
+    "b": "Stowe",
+    "w": 3
+   },
+   {
+    "a": "Holmes",
+    "b": "Sherman",
+    "w": 3
+   },
+   {
+    "a": "Cable",
+    "b": "Lincoln",
+    "w": 3
+   }
+  ],
+  "slices": 10,
+  "method": "The most-named proper nouns in HathiTrust's per-page word counts (can include places). Two are linked when named on the same page 3+ times. Columns are tenths of the book."
+ }
+}

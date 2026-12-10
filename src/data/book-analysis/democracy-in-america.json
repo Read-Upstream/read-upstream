@@ -1,0 +1,621 @@
+{
+ "slug": "democracy-in-america",
+ "source": {
+  "name": "Project Gutenberg",
+  "id": 816,
+  "title": "Democracy in America — Volume 2",
+  "url": "https://www.gutenberg.org/ebooks/816"
+ },
+ "method": "full-text",
+ "auto": true,
+ "role": "page",
+ "label": null,
+ "words": 141669,
+ "sentences": 4207,
+ "hours_silent": 9.4,
+ "hours_aloud": 15.7,
+ "difficulty": {
+  "fk_grade": 16.0,
+  "words_per_sentence": 33.7,
+  "median_sentence": 31,
+  "long_sentence_share": 0.304,
+  "syllables_per_word": 1.56
+ },
+ "sentence_hist": [
+  0.0171,
+  0.0309,
+  0.0841,
+  0.1067,
+  0.1174,
+  0.1381,
+  0.2215,
+  0.1353,
+  0.1488
+ ],
+ "dialogue_share": 0.029,
+ "generated": "2026-12-10",
+ "vocabulary": {
+  "unique_words": 8654,
+  "ttr_1000": 0.419,
+  "rare_share": 0.0269,
+  "distinctive": [
+   {
+    "w": "aristocracies",
+    "n": 41
+   },
+   {
+    "w": "gratifications",
+    "n": 31
+   },
+   {
+    "w": "propensities",
+    "n": 30
+   },
+   {
+    "w": "enjoyments",
+    "n": 17
+   },
+   {
+    "w": "aristocratic",
+    "n": 193
+   },
+   {
+    "w": "unceasingly",
+    "n": 11
+   },
+   {
+    "w": "despotism",
+    "n": 32
+   },
+   {
+    "w": "exertions",
+    "n": 23
+   },
+   {
+    "w": "insensible",
+    "n": 11
+   },
+   {
+    "w": "privations",
+    "n": 9
+   },
+   {
+    "w": "wretchedness",
+    "n": 8
+   },
+   {
+    "w": "aristocracy",
+    "n": 116
+   },
+   {
+    "w": "egotism",
+    "n": 13
+   },
+   {
+    "w": "engenders",
+    "n": 10
+   },
+   {
+    "w": "peculiarly",
+    "n": 22
+   },
+   {
+    "w": "ardor",
+    "n": 11
+   },
+   {
+    "w": "imperfectly",
+    "n": 11
+   },
+   {
+    "w": "centralization",
+    "n": 22
+   },
+   {
+    "w": "engendered",
+    "n": 18
+   },
+   {
+    "w": "rapidity",
+    "n": 10
+   },
+   {
+    "w": "democracies",
+    "n": 75
+   },
+   {
+    "w": "undertakings",
+    "n": 29
+   },
+   {
+    "w": "tranquillity",
+    "n": 19
+   },
+   {
+    "w": "unbounded",
+    "n": 10
+   }
+  ],
+  "words_to_know": [
+   {
+    "w": "aristocratic",
+    "n": 193
+   },
+   {
+    "w": "aristocracy",
+    "n": 116
+   },
+   {
+    "w": "democracies",
+    "n": 75
+   },
+   {
+    "w": "despotism",
+    "n": 32
+   },
+   {
+    "w": "perpetually",
+    "n": 31
+   },
+   {
+    "w": "undertakings",
+    "n": 29
+   },
+   {
+    "w": "vices",
+    "n": 24
+   },
+   {
+    "w": "exertions",
+    "n": 23
+   },
+   {
+    "w": "peculiarly",
+    "n": 22
+   },
+   {
+    "w": "centralization",
+    "n": 22
+   },
+   {
+    "w": "tranquillity",
+    "n": 19
+   },
+   {
+    "w": "servitude",
+    "n": 19
+   },
+   {
+    "w": "forefathers",
+    "n": 18
+   },
+   {
+    "w": "engendered",
+    "n": 18
+   },
+   {
+    "w": "workman",
+    "n": 15
+   },
+   {
+    "w": "virtuous",
+    "n": 14
+   },
+   {
+    "w": "uniformity",
+    "n": 14
+   },
+   {
+    "w": "speedily",
+    "n": 14
+   },
+   {
+    "w": "gratification",
+    "n": 14
+   },
+   {
+    "w": "prevails",
+    "n": 13
+   },
+   {
+    "w": "individualism",
+    "n": 13
+   },
+   {
+    "w": "habitually",
+    "n": 13
+   },
+   {
+    "w": "furnish",
+    "n": 13
+   },
+   {
+    "w": "egotism",
+    "n": 13
+   },
+   {
+    "w": "castes",
+    "n": 13
+   },
+   {
+    "w": "discern",
+    "n": 12
+   },
+   {
+    "w": "confine",
+    "n": 12
+   },
+   {
+    "w": "bosom",
+    "n": 12
+   },
+   {
+    "w": "ardent",
+    "n": 12
+   },
+   {
+    "w": "workmen",
+    "n": 11
+   }
+  ]
+ },
+ "chapters": [
+  {
+   "n": 1,
+   "label": "Whole book",
+   "title": null,
+   "words": 141669,
+   "aloud_min": 944,
+   "silent_min": 567
+  }
+ ],
+ "first_line": "Book Two: Influence Of Democracy On Progress Of Opinion In the United States.",
+ "arc": {
+  "points": [
+   0.177,
+   0.343,
+   0.5,
+   0.64,
+   0.728,
+   0.892,
+   1.069,
+   1.222,
+   1.373,
+   1.361,
+   1.261,
+   1.11,
+   0.908,
+   0.734,
+   0.52,
+   0.296,
+   0.108,
+   -0.13,
+   -0.214,
+   -0.254,
+   -0.27,
+   -0.206,
+   -0.145,
+   0.011,
+   0.2,
+   0.404,
+   0.638,
+   0.797,
+   0.994,
+   1.209,
+   1.353,
+   1.55,
+   1.664,
+   1.666,
+   1.487,
+   1.306,
+   1.146,
+   0.89,
+   0.583,
+   0.294,
+   -0.118,
+   -0.471,
+   -0.673,
+   -0.654,
+   -0.571,
+   -0.475,
+   -0.324,
+   -0.123,
+   0.055,
+   0.343,
+   0.602,
+   0.75,
+   0.797,
+   0.822,
+   0.879,
+   0.94,
+   0.989,
+   1.086,
+   1.113,
+   1.068,
+   1.077,
+   1.027,
+   0.886,
+   0.691,
+   0.439,
+   0.085,
+   -0.332,
+   -0.739,
+   -1.01,
+   -1.339,
+   -1.551,
+   -1.651,
+   -1.741,
+   -1.714,
+   -1.505,
+   -1.222,
+   -0.907,
+   -0.725,
+   -0.488,
+   -0.303,
+   -0.243,
+   -0.192,
+   -0.216,
+   -0.347,
+   -0.552,
+   -0.835,
+   -1.024,
+   -1.23,
+   -1.396,
+   -1.448,
+   -1.527,
+   -1.629,
+   -1.717,
+   -1.729,
+   -1.621,
+   -1.532,
+   -1.491,
+   -1.476,
+   -1.518,
+   -1.504
+  ],
+  "chapter_marks": [
+   0.0
+  ],
+  "method": "VADER sentence sentiment, 100 equal slices, smoothed, z-scored"
+ },
+ "cast": {
+  "nodes": [
+   {
+    "id": "States",
+    "mentions": 261,
+    "first_chapter": 1,
+    "by_chapter": [
+     261
+    ]
+   },
+   {
+    "id": "America",
+    "mentions": 93,
+    "first_chapter": 1,
+    "by_chapter": [
+     93
+    ]
+   },
+   {
+    "id": "Europe",
+    "mentions": 85,
+    "first_chapter": 1,
+    "by_chapter": [
+     85
+    ]
+   },
+   {
+    "id": "President",
+    "mentions": 60,
+    "first_chapter": 1,
+    "by_chapter": [
+     60
+    ]
+   },
+   {
+    "id": "England",
+    "mentions": 53,
+    "first_chapter": 1,
+    "by_chapter": [
+     53
+    ]
+   },
+   {
+    "id": "Congress",
+    "mentions": 43,
+    "first_chapter": 1,
+    "by_chapter": [
+     43
+    ]
+   },
+   {
+    "id": "France",
+    "mentions": 41,
+    "first_chapter": 1,
+    "by_chapter": [
+     41
+    ]
+   },
+   {
+    "id": "Footnote",
+    "mentions": 39,
+    "first_chapter": 1,
+    "by_chapter": [
+     39
+    ]
+   },
+   {
+    "id": "Senate",
+    "mentions": 23,
+    "first_chapter": 1,
+    "by_chapter": [
+     23
+    ]
+   },
+   {
+    "id": "European",
+    "mentions": 20,
+    "first_chapter": 1,
+    "by_chapter": [
+     20
+    ]
+   },
+   {
+    "id": "Carolina",
+    "mentions": 16,
+    "first_chapter": 1,
+    "by_chapter": [
+     16
+    ]
+   }
+  ],
+  "edges": [
+   {
+    "a": "America",
+    "b": "States",
+    "w": 41
+   },
+   {
+    "a": "Europe",
+    "b": "States",
+    "w": 23
+   },
+   {
+    "a": "Congress",
+    "b": "States",
+    "w": 23
+   },
+   {
+    "a": "America",
+    "b": "Europe",
+    "w": 21
+   },
+   {
+    "a": "England",
+    "b": "States",
+    "w": 16
+   },
+   {
+    "a": "President",
+    "b": "States",
+    "w": 16
+   },
+   {
+    "a": "America",
+    "b": "England",
+    "w": 12
+   },
+   {
+    "a": "France",
+    "b": "States",
+    "w": 10
+   },
+   {
+    "a": "America",
+    "b": "France",
+    "w": 10
+   },
+   {
+    "a": "Senate",
+    "b": "States",
+    "w": 10
+   },
+   {
+    "a": "Europe",
+    "b": "European",
+    "w": 9
+   },
+   {
+    "a": "Europe",
+    "b": "France",
+    "w": 8
+   },
+   {
+    "a": "President",
+    "b": "Senate",
+    "w": 8
+   },
+   {
+    "a": "European",
+    "b": "States",
+    "w": 7
+   },
+   {
+    "a": "England",
+    "b": "Europe",
+    "w": 6
+   },
+   {
+    "a": "England",
+    "b": "France",
+    "w": 6
+   },
+   {
+    "a": "America",
+    "b": "European",
+    "w": 6
+   },
+   {
+    "a": "Europe",
+    "b": "Footnote",
+    "w": 6
+   },
+   {
+    "a": "Congress",
+    "b": "President",
+    "w": 5
+   },
+   {
+    "a": "European",
+    "b": "France",
+    "w": 4
+   },
+   {
+    "a": "Footnote",
+    "b": "States",
+    "w": 4
+   },
+   {
+    "a": "Carolina",
+    "b": "States",
+    "w": 4
+   },
+   {
+    "a": "Congress",
+    "b": "Senate",
+    "w": 4
+   },
+   {
+    "a": "Footnote",
+    "b": "France",
+    "w": 3
+   },
+   {
+    "a": "America",
+    "b": "President",
+    "w": 2
+   },
+   {
+    "a": "England",
+    "b": "Footnote",
+    "w": 2
+   },
+   {
+    "a": "America",
+    "b": "Carolina",
+    "w": 2
+   },
+   {
+    "a": "Carolina",
+    "b": "England",
+    "w": 2
+   },
+   {
+    "a": "Carolina",
+    "b": "Senate",
+    "w": 2
+   }
+  ],
+  "method": "Name mentions; two characters are linked when named in the same paragraph (2+ times). Names found automatically: the most-named capitalised words, which can include places."
+ }
+}

@@ -1,0 +1,851 @@
+{
+ "slug": "the-da-vinci-code",
+ "source": {
+  "name": "HathiTrust",
+  "id": "mdp.39015057979588",
+  "title": "The Da Vinci code : a novel /",
+  "url": "https://babel.hathitrust.org/cgi/pt?id=mdp.39015057979588",
+  "edition": "2003"
+ },
+ "method": "word-counts",
+ "auto": true,
+ "role": "page",
+ "label": null,
+ "words": 139820,
+ "sentences": 13041,
+ "pages": 461,
+ "hours_silent": 9.3,
+ "hours_aloud": 15.5,
+ "difficulty": {
+  "fk_grade": 5.8,
+  "words_per_sentence": 10.7,
+  "median_sentence": null,
+  "long_sentence_share": null,
+  "syllables_per_word": 1.46
+ },
+ "dialogue_share": null,
+ "generated": "2026-12-10",
+ "vocabulary": {
+  "unique_words": 11199,
+  "ttr_1000": 0.462,
+  "rare_share": 0.0507,
+  "distinctive": [
+   {
+    "w": "cryptex",
+    "n": 93
+   },
+   {
+    "w": "prelature",
+    "n": 10
+   },
+   {
+    "w": "pentacle",
+    "n": 35
+   },
+   {
+    "w": "pentacles",
+    "n": 9
+   },
+   {
+    "w": "motioned",
+    "n": 30
+   },
+   {
+    "w": "manservant",
+    "n": 17
+   },
+   {
+    "w": "cryptology",
+    "n": 10
+   },
+   {
+    "w": "symbology",
+    "n": 12
+   },
+   {
+    "w": "cruciform",
+    "n": 11
+   },
+   {
+    "w": "gazed",
+    "n": 47
+   },
+   {
+    "w": "docent",
+    "n": 13
+   },
+   {
+    "w": "motioning",
+    "n": 8
+   },
+   {
+    "w": "keystone",
+    "n": 168
+   },
+   {
+    "w": "anagrams",
+    "n": 9
+   },
+   {
+    "w": "parquet",
+    "n": 15
+   },
+   {
+    "w": "cassock",
+    "n": 8
+   },
+   {
+    "w": "glanced",
+    "n": 62
+   },
+   {
+    "w": "peered",
+    "n": 18
+   },
+   {
+    "w": "scrawled",
+    "n": 13
+   },
+   {
+    "w": "chalice",
+    "n": 39
+   },
+   {
+    "w": "archway",
+    "n": 17
+   },
+   {
+    "w": "heaved",
+    "n": 10
+   },
+   {
+    "w": "vellum",
+    "n": 12
+   },
+   {
+    "w": "divan",
+    "n": 11
+   }
+  ],
+  "words_to_know": [
+   {
+    "w": "glanced",
+    "n": 62
+   },
+   {
+    "w": "gazed",
+    "n": 47
+   },
+   {
+    "w": "chalice",
+    "n": 39
+   },
+   {
+    "w": "motioned",
+    "n": 30
+   },
+   {
+    "w": "limousine",
+    "n": 29
+   },
+   {
+    "w": "hangar",
+    "n": 28
+   },
+   {
+    "w": "hurried",
+    "n": 27
+   },
+   {
+    "w": "rosewood",
+    "n": 26
+   },
+   {
+    "w": "sighed",
+    "n": 24
+   },
+   {
+    "w": "crutches",
+    "n": 24
+   },
+   {
+    "w": "hesitated",
+    "n": 22
+   },
+   {
+    "w": "frowned",
+    "n": 22
+   },
+   {
+    "w": "eyeing",
+    "n": 21
+   },
+   {
+    "w": "dials",
+    "n": 21
+   },
+   {
+    "w": "bloodline",
+    "n": 21
+   },
+   {
+    "w": "papyrus",
+    "n": 19
+   },
+   {
+    "w": "peered",
+    "n": 18
+   },
+   {
+    "w": "manservant",
+    "n": 17
+   },
+   {
+    "w": "headstone",
+    "n": 17
+   },
+   {
+    "w": "gazing",
+    "n": 17
+   },
+   {
+    "w": "archway",
+    "n": 17
+   },
+   {
+    "w": "inlaid",
+    "n": 16
+   },
+   {
+    "w": "glancing",
+    "n": 16
+   },
+   {
+    "w": "albino",
+    "n": 16
+   },
+   {
+    "w": "parquet",
+    "n": 15
+   },
+   {
+    "w": "interred",
+    "n": 15
+   },
+   {
+    "w": "grinned",
+    "n": 15
+   },
+   {
+    "w": "gospels",
+    "n": 15
+   },
+   {
+    "w": "scrawled",
+    "n": 13
+   },
+   {
+    "w": "sarcophagus",
+    "n": 13
+   }
+  ]
+ },
+ "arc": {
+  "points": [
+   -0.161,
+   -0.221,
+   -0.317,
+   -0.411,
+   -0.584,
+   -0.804,
+   -1.088,
+   -1.373,
+   -1.622,
+   -1.918,
+   -2.234,
+   -2.47,
+   -2.598,
+   -2.532,
+   -2.46,
+   -2.286,
+   -1.996,
+   -1.648,
+   -1.215,
+   -0.729,
+   -0.312,
+   -0.121,
+   0.025,
+   0.148,
+   0.198,
+   0.128,
+   -0.02,
+   -0.22,
+   -0.431,
+   -0.534,
+   -0.432,
+   -0.407,
+   -0.37,
+   -0.323,
+   -0.259,
+   -0.151,
+   0.024,
+   0.243,
+   0.291,
+   0.251,
+   0.274,
+   0.346,
+   0.466,
+   0.657,
+   0.849,
+   0.936,
+   0.931,
+   1.106,
+   1.357,
+   1.539,
+   1.614,
+   1.605,
+   1.452,
+   1.231,
+   1.033,
+   0.92,
+   0.69,
+   0.383,
+   0.126,
+   0.001,
+   -0.05,
+   0.019,
+   0.225,
+   0.494,
+   0.699,
+   0.899,
+   1.111,
+   1.296,
+   1.395,
+   1.422,
+   1.376,
+   1.135,
+   0.821,
+   0.526,
+   0.314,
+   0.133,
+   -0.048,
+   -0.205,
+   -0.356,
+   -0.397,
+   -0.285,
+   -0.165,
+   -0.099,
+   -0.095,
+   -0.172,
+   -0.282,
+   -0.384,
+   -0.362,
+   -0.443,
+   -0.571,
+   -0.573,
+   -0.429,
+   -0.257,
+   0.022,
+   0.414,
+   0.831,
+   0.978,
+   1.207,
+   1.515,
+   1.766
+  ],
+  "chapter_marks": [],
+  "method": "VADER word sentiment on each page's word counts (no text), 100 equal slices, smoothed, z-scored"
+ },
+ "cast": {
+  "nodes": [
+   {
+    "id": "Langdon",
+    "mentions": 1578,
+    "first_chapter": 1,
+    "by_chapter": [
+     203,
+     179,
+     157,
+     137,
+     182,
+     105,
+     162,
+     125,
+     141,
+     187
+    ]
+   },
+   {
+    "id": "Sophie",
+    "mentions": 1126,
+    "first_chapter": 2,
+    "by_chapter": [
+     0,
+     133,
+     145,
+     142,
+     149,
+     165,
+     109,
+     84,
+     102,
+     97
+    ]
+   },
+   {
+    "id": "Teabing",
+    "mentions": 602,
+    "first_chapter": 4,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     2,
+     38,
+     163,
+     116,
+     145,
+     49,
+     89
+    ]
+   },
+   {
+    "id": "Fache",
+    "mentions": 398,
+    "first_chapter": 1,
+    "by_chapter": [
+     83,
+     162,
+     16,
+     10,
+     8,
+     2,
+     44,
+     25,
+     21,
+     27
+    ]
+   },
+   {
+    "id": "Grail",
+    "mentions": 289,
+    "first_chapter": 4,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     43,
+     39,
+     80,
+     28,
+     16,
+     28,
+     55
+    ]
+   },
+   {
+    "id": "Silas",
+    "mentions": 270,
+    "first_chapter": 1,
+    "by_chapter": [
+     17,
+     36,
+     25,
+     17,
+     17,
+     11,
+     18,
+     40,
+     56,
+     33
+    ]
+   },
+   {
+    "id": "Collet",
+    "mentions": 181,
+    "first_chapter": 1,
+    "by_chapter": [
+     3,
+     43,
+     3,
+     5,
+     6,
+     8,
+     56,
+     26,
+     26,
+     5
+    ]
+   },
+   {
+    "id": "Aringarosa",
+    "mentions": 181,
+    "first_chapter": 1,
+    "by_chapter": [
+     20,
+     4,
+     4,
+     51,
+     16,
+     11,
+     11,
+     5,
+     10,
+     49
+    ]
+   },
+   {
+    "id": "Priory",
+    "mentions": 176,
+    "first_chapter": 1,
+    "by_chapter": [
+     2,
+     0,
+     14,
+     30,
+     38,
+     33,
+     13,
+     8,
+     18,
+     20
+    ]
+   },
+   {
+    "id": "Robert",
+    "mentions": 165,
+    "first_chapter": 1,
+    "by_chapter": [
+     7,
+     14,
+     16,
+     8,
+     15,
+     22,
+     30,
+     13,
+     16,
+     24
+    ]
+   },
+   {
+    "id": "Vinci",
+    "mentions": 123,
+    "first_chapter": 1,
+    "by_chapter": [
+     2,
+     18,
+     41,
+     16,
+     15,
+     18,
+     8,
+     0,
+     3,
+     2
+    ]
+   },
+   {
+    "id": "Vernet",
+    "mentions": 115,
+    "first_chapter": 1,
+    "by_chapter": [
+     1,
+     0,
+     0,
+     1,
+     92,
+     0,
+     6,
+     8,
+     6,
+     1
+    ]
+   }
+  ],
+  "edges": [
+   {
+    "a": "Langdon",
+    "b": "Sophie",
+    "w": 255
+   },
+   {
+    "a": "Langdon",
+    "b": "Teabing",
+    "w": 124
+   },
+   {
+    "a": "Sophie",
+    "b": "Teabing",
+    "w": 118
+   },
+   {
+    "a": "Langdon",
+    "b": "Robert",
+    "w": 110
+   },
+   {
+    "a": "Grail",
+    "b": "Langdon",
+    "w": 104
+   },
+   {
+    "a": "Grail",
+    "b": "Sophie",
+    "w": 97
+   },
+   {
+    "a": "Robert",
+    "b": "Sophie",
+    "w": 90
+   },
+   {
+    "a": "Fache",
+    "b": "Langdon",
+    "w": 87
+   },
+   {
+    "a": "Langdon",
+    "b": "Priory",
+    "w": 76
+   },
+   {
+    "a": "Grail",
+    "b": "Teabing",
+    "w": 75
+   },
+   {
+    "a": "Priory",
+    "b": "Sophie",
+    "w": 71
+   },
+   {
+    "a": "Fache",
+    "b": "Sophie",
+    "w": 54
+   },
+   {
+    "a": "Robert",
+    "b": "Teabing",
+    "w": 54
+   },
+   {
+    "a": "Langdon",
+    "b": "Vinci",
+    "w": 48
+   },
+   {
+    "a": "Grail",
+    "b": "Priory",
+    "w": 43
+   },
+   {
+    "a": "Grail",
+    "b": "Robert",
+    "w": 41
+   },
+   {
+    "a": "Sophie",
+    "b": "Vinci",
+    "w": 40
+   },
+   {
+    "a": "Priory",
+    "b": "Teabing",
+    "w": 38
+   },
+   {
+    "a": "Fache",
+    "b": "Robert",
+    "w": 31
+   },
+   {
+    "a": "Collet",
+    "b": "Fache",
+    "w": 28
+   },
+   {
+    "a": "Priory",
+    "b": "Robert",
+    "w": 28
+   },
+   {
+    "a": "Fache",
+    "b": "Teabing",
+    "w": 27
+   },
+   {
+    "a": "Collet",
+    "b": "Langdon",
+    "w": 25
+   },
+   {
+    "a": "Aringarosa",
+    "b": "Silas",
+    "w": 23
+   },
+   {
+    "a": "Langdon",
+    "b": "Vernet",
+    "w": 21
+   },
+   {
+    "a": "Grail",
+    "b": "Vinci",
+    "w": 20
+   },
+   {
+    "a": "Sophie",
+    "b": "Vernet",
+    "w": 19
+   },
+   {
+    "a": "Langdon",
+    "b": "Silas",
+    "w": 18
+   },
+   {
+    "a": "Silas",
+    "b": "Teabing",
+    "w": 18
+   },
+   {
+    "a": "Teabing",
+    "b": "Vinci",
+    "w": 17
+   },
+   {
+    "a": "Fache",
+    "b": "Grail",
+    "w": 16
+   },
+   {
+    "a": "Collet",
+    "b": "Sophie",
+    "w": 15
+   },
+   {
+    "a": "Silas",
+    "b": "Sophie",
+    "w": 14
+   },
+   {
+    "a": "Grail",
+    "b": "Silas",
+    "w": 14
+   },
+   {
+    "a": "Robert",
+    "b": "Vinci",
+    "w": 12
+   },
+   {
+    "a": "Priory",
+    "b": "Vinci",
+    "w": 11
+   },
+   {
+    "a": "Fache",
+    "b": "Silas",
+    "w": 9
+   },
+   {
+    "a": "Robert",
+    "b": "Silas",
+    "w": 8
+   },
+   {
+    "a": "Collet",
+    "b": "Teabing",
+    "w": 8
+   },
+   {
+    "a": "Fache",
+    "b": "Priory",
+    "w": 7
+   },
+   {
+    "a": "Fache",
+    "b": "Vernet",
+    "w": 7
+   },
+   {
+    "a": "Aringarosa",
+    "b": "Fache",
+    "w": 7
+   },
+   {
+    "a": "Collet",
+    "b": "Vernet",
+    "w": 6
+   },
+   {
+    "a": "Fache",
+    "b": "Vinci",
+    "w": 5
+   },
+   {
+    "a": "Collet",
+    "b": "Robert",
+    "w": 5
+   },
+   {
+    "a": "Priory",
+    "b": "Silas",
+    "w": 5
+   },
+   {
+    "a": "Robert",
+    "b": "Vernet",
+    "w": 5
+   },
+   {
+    "a": "Priory",
+    "b": "Vernet",
+    "w": 4
+   },
+   {
+    "a": "Aringarosa",
+    "b": "Langdon",
+    "w": 4
+   },
+   {
+    "a": "Teabing",
+    "b": "Vernet",
+    "w": 4
+   },
+   {
+    "a": "Grail",
+    "b": "Vernet",
+    "w": 3
+   },
+   {
+    "a": "Collet",
+    "b": "Silas",
+    "w": 3
+   },
+   {
+    "a": "Aringarosa",
+    "b": "Sophie",
+    "w": 3
+   },
+   {
+    "a": "Aringarosa",
+    "b": "Collet",
+    "w": 3
+   },
+   {
+    "a": "Aringarosa",
+    "b": "Teabing",
+    "w": 3
+   },
+   {
+    "a": "Aringarosa",
+    "b": "Grail",
+    "w": 3
+   }
+  ],
+  "slices": 10,
+  "method": "The most-named proper nouns in HathiTrust's per-page word counts (can include places). Two are linked when named on the same page 3+ times. Columns are tenths of the book."
+ }
+}

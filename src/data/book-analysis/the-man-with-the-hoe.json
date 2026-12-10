@@ -1,0 +1,365 @@
+{
+ "slug": "the-man-with-the-hoe",
+ "source": {
+  "name": "Project Gutenberg",
+  "id": 67012,
+  "title": "The man with the hoe, and other poems",
+  "url": "https://www.gutenberg.org/ebooks/67012"
+ },
+ "method": "full-text",
+ "auto": true,
+ "role": "page",
+ "label": null,
+ "words": 10744,
+ "sentences": 368,
+ "hours_silent": 0.7,
+ "hours_aloud": 1.2,
+ "difficulty": {
+  "fk_grade": 10.5,
+  "words_per_sentence": 29.2,
+  "median_sentence": 25.5,
+  "long_sentence_share": 0.179,
+  "syllables_per_word": 1.24
+ },
+ "sentence_hist": [
+  0.0136,
+  0.0842,
+  0.125,
+  0.1685,
+  0.1087,
+  0.0951,
+  0.231,
+  0.0815,
+  0.0924
+ ],
+ "dialogue_share": 0.014,
+ "generated": "2026-12-10",
+ "vocabulary": {
+  "unique_words": 2298,
+  "ttr_1000": 0.461,
+  "rare_share": 0.0488,
+  "distinctive": [
+   {
+    "w": "leafy",
+    "n": 8
+   },
+   {
+    "w": "weary",
+    "n": 10
+   },
+   {
+    "w": "fading",
+    "n": 10
+   },
+   {
+    "w": "heavens",
+    "n": 8
+   },
+   {
+    "w": "lightly",
+    "n": 12
+   },
+   {
+    "w": "peaks",
+    "n": 9
+   },
+   {
+    "w": "cries",
+    "n": 10
+   },
+   {
+    "w": "thou",
+    "n": 12
+   },
+   {
+    "w": "dawn",
+    "n": 15
+   },
+   {
+    "w": "souls",
+    "n": 13
+   },
+   {
+    "w": "thee",
+    "n": 8
+   },
+   {
+    "w": "cliff",
+    "n": 9
+   },
+   {
+    "w": "grief",
+    "n": 8
+   },
+   {
+    "w": "silent",
+    "n": 17
+   },
+   {
+    "w": "gray",
+    "n": 15
+   },
+   {
+    "w": "blowing",
+    "n": 8
+   },
+   {
+    "w": "gulf",
+    "n": 8
+   },
+   {
+    "w": "darkness",
+    "n": 8
+   },
+   {
+    "w": "wild",
+    "n": 23
+   },
+   {
+    "w": "hills",
+    "n": 10
+   },
+   {
+    "w": "flower",
+    "n": 9
+   },
+   {
+    "w": "moon",
+    "n": 15
+   },
+   {
+    "w": "ages",
+    "n": 10
+   },
+   {
+    "w": "hearts",
+    "n": 8
+   }
+  ],
+  "words_to_know": [
+   {
+    "w": "hurrying",
+    "n": 6
+   },
+   {
+    "w": "hollows",
+    "n": 6
+   },
+   {
+    "w": "bough",
+    "n": 6
+   },
+   {
+    "w": "whirlwind",
+    "n": 5
+   },
+   {
+    "w": "rapture",
+    "n": 5
+   },
+   {
+    "w": "trembling",
+    "n": 4
+   },
+   {
+    "w": "mirth",
+    "n": 4
+   },
+   {
+    "w": "hushed",
+    "n": 4
+   },
+   {
+    "w": "furrow",
+    "n": 4
+   },
+   {
+    "w": "darken",
+    "n": 4
+   },
+   {
+    "w": "boughs",
+    "n": 4
+   },
+   {
+    "w": "wintry",
+    "n": 3
+   },
+   {
+    "w": "wanders",
+    "n": 3
+   },
+   {
+    "w": "splendor",
+    "n": 3
+   },
+   {
+    "w": "poppies",
+    "n": 3
+   },
+   {
+    "w": "pitiless",
+    "n": 3
+   },
+   {
+    "w": "phantoms",
+    "n": 3
+   },
+   {
+    "w": "perilous",
+    "n": 3
+   },
+   {
+    "w": "maidens",
+    "n": 3
+   },
+   {
+    "w": "lighted",
+    "n": 3
+   },
+   {
+    "w": "gladness",
+    "n": 3
+   },
+   {
+    "w": "flinging",
+    "n": 3
+   },
+   {
+    "w": "ethereal",
+    "n": 3
+   },
+   {
+    "w": "bugles",
+    "n": 3
+   },
+   {
+    "w": "bugle",
+    "n": 3
+   },
+   {
+    "w": "billow",
+    "n": 3
+   }
+  ]
+ },
+ "chapters": [
+  {
+   "n": 1,
+   "label": "Whole book",
+   "title": null,
+   "words": 10744,
+   "aloud_min": 72,
+   "silent_min": 43
+  }
+ ],
+ "first_line": "Many of these poems have appeared in _Scribner’s_, _The Century_, _The Atlantic_, and the San Francisco _Examiner_, and my thanks are due them for permission to republish.",
+ "arc": {
+  "points": [
+   -0.53,
+   -0.58,
+   -0.532,
+   -0.628,
+   -0.652,
+   -0.861,
+   -0.96,
+   -0.843,
+   -0.628,
+   -0.487,
+   -0.388,
+   -0.391,
+   -0.205,
+   0.01,
+   0.327,
+   0.687,
+   0.827,
+   0.91,
+   1.025,
+   1.242,
+   1.496,
+   1.604,
+   1.501,
+   1.293,
+   0.958,
+   0.681,
+   0.393,
+   0.029,
+   -0.461,
+   -0.963,
+   -1.395,
+   -1.624,
+   -1.781,
+   -1.949,
+   -2.061,
+   -2.065,
+   -1.89,
+   -1.614,
+   -1.337,
+   -1.025,
+   -0.709,
+   -0.384,
+   0.152,
+   0.72,
+   1.143,
+   1.421,
+   1.632,
+   1.855,
+   2.061,
+   2.056,
+   1.907,
+   1.642,
+   1.266,
+   0.897,
+   0.551,
+   0.195,
+   -0.179,
+   -0.536,
+   -0.684,
+   -0.641,
+   -0.648,
+   -0.518,
+   -0.23,
+   0.061,
+   0.398,
+   0.734,
+   0.999,
+   1.207,
+   1.338,
+   1.495,
+   1.491,
+   1.224,
+   0.953,
+   0.618,
+   0.324,
+   0.046,
+   -0.223,
+   -0.589,
+   -0.924,
+   -1.082,
+   -0.985,
+   -0.948,
+   -0.805,
+   -0.693,
+   -0.554,
+   -0.484,
+   -0.318,
+   -0.195,
+   -0.288,
+   -0.431,
+   -0.403,
+   -0.419,
+   -0.41,
+   -0.383,
+   -0.346,
+   -0.292,
+   -0.277,
+   -0.104,
+   0.057,
+   0.107
+  ],
+  "chapter_marks": [
+   0.0
+  ],
+  "method": "VADER sentence sentiment, 100 equal slices, smoothed, z-scored"
+ }
+}

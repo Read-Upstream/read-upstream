@@ -1,0 +1,791 @@
+{
+ "slug": "a-history-of-religious-ideas-vol-1-vol-2-vol-3",
+ "source": {
+  "name": "HathiTrust",
+  "id": "uva.x001013266",
+  "title": "A history of religious ideas /",
+  "url": "https://babel.hathitrust.org/cgi/pt?id=uva.x001013266",
+  "edition": "1985"
+ },
+ "method": "word-counts",
+ "auto": true,
+ "role": "page",
+ "label": null,
+ "words": 133425,
+ "sentences": 7538,
+ "pages": 369,
+ "hours_silent": 8.9,
+ "hours_aloud": 14.8,
+ "difficulty": {
+  "fk_grade": 11.2,
+  "words_per_sentence": 17.7,
+  "median_sentence": null,
+  "long_sentence_share": null,
+  "syllables_per_word": 1.68
+ },
+ "dialogue_share": null,
+ "generated": "2026-12-10",
+ "vocabulary": {
+  "unique_words": 13054,
+  "ttr_1000": 0.457,
+  "rare_share": 0.0788,
+  "distinctive": [
+   {
+    "w": "islamique",
+    "n": 17
+   },
+   {
+    "w": "cosmogonic",
+    "n": 22
+   },
+   {
+    "w": "devotio",
+    "n": 9
+   },
+   {
+    "w": "musulmane",
+    "n": 11
+   },
+   {
+    "w": "idem",
+    "n": 102
+   },
+   {
+    "w": "christianisme",
+    "n": 12
+   },
+   {
+    "w": "initiatory",
+    "n": 35
+   },
+   {
+    "w": "juive",
+    "n": 9
+   },
+   {
+    "w": "origines",
+    "n": 28
+   },
+   {
+    "w": "passim",
+    "n": 30
+   },
+   {
+    "w": "metaphysic",
+    "n": 8
+   },
+   {
+    "w": "theosis",
+    "n": 10
+   },
+   {
+    "w": "archaism",
+    "n": 9
+   },
+   {
+    "w": "peuples",
+    "n": 9
+   },
+   {
+    "w": "unio",
+    "n": 13
+   },
+   {
+    "w": "metempsychosis",
+    "n": 8
+   },
+   {
+    "w": "mystica",
+    "n": 12
+   },
+   {
+    "w": "suras",
+    "n": 12
+   },
+   {
+    "w": "filioque",
+    "n": 10
+   },
+   {
+    "w": "esotericism",
+    "n": 10
+   },
+   {
+    "w": "cosmogony",
+    "n": 13
+   },
+   {
+    "w": "magico",
+    "n": 9
+   },
+   {
+    "w": "philosophie",
+    "n": 36
+   },
+   {
+    "w": "dhikr",
+    "n": 11
+   }
+  ],
+  "words_to_know": [
+   {
+    "w": "shaman",
+    "n": 72
+   },
+   {
+    "w": "mysticism",
+    "n": 67
+   },
+   {
+    "w": "theologians",
+    "n": 57
+   },
+   {
+    "w": "attested",
+    "n": 48
+   },
+   {
+    "w": "shamans",
+    "n": 44
+   },
+   {
+    "w": "alchemy",
+    "n": 43
+   },
+   {
+    "w": "esoteric",
+    "n": 38
+   },
+   {
+    "w": "philosophie",
+    "n": 36
+   },
+   {
+    "w": "conceptions",
+    "n": 31
+   },
+   {
+    "w": "mystique",
+    "n": 28
+   },
+   {
+    "w": "primordial",
+    "n": 27
+   },
+   {
+    "w": "theologian",
+    "n": 26
+   },
+   {
+    "w": "sorcerers",
+    "n": 26
+   },
+   {
+    "w": "shamanic",
+    "n": 26
+   },
+   {
+    "w": "mystics",
+    "n": 26
+   },
+   {
+    "w": "paganism",
+    "n": 25
+   },
+   {
+    "w": "doctrines",
+    "n": 22
+   },
+   {
+    "w": "conserved",
+    "n": 22
+   },
+   {
+    "w": "treatises",
+    "n": 21
+   },
+   {
+    "w": "sacraments",
+    "n": 21
+   },
+   {
+    "w": "messianic",
+    "n": 21
+   },
+   {
+    "w": "elaborated",
+    "n": 21
+   },
+   {
+    "w": "bibliographies",
+    "n": 21
+   },
+   {
+    "w": "piety",
+    "n": 19
+   },
+   {
+    "w": "innumerable",
+    "n": 19
+   },
+   {
+    "w": "contemplation",
+    "n": 19
+   },
+   {
+    "w": "audacious",
+    "n": 19
+   },
+   {
+    "w": "veneration",
+    "n": 18
+   },
+   {
+    "w": "predestination",
+    "n": 18
+   },
+   {
+    "w": "henceforth",
+    "n": 18
+   }
+  ]
+ },
+ "arc": {
+  "points": [
+   -0.943,
+   -1.045,
+   -1.127,
+   -1.265,
+   -1.332,
+   -1.426,
+   -1.521,
+   -1.502,
+   -1.452,
+   -1.369,
+   -1.203,
+   -1.044,
+   -0.795,
+   -0.556,
+   -0.39,
+   -0.191,
+   -0.054,
+   0.031,
+   0.043,
+   -0.03,
+   -0.13,
+   -0.184,
+   -0.279,
+   -0.292,
+   -0.338,
+   -0.308,
+   -0.185,
+   0.02,
+   0.291,
+   0.631,
+   0.851,
+   1.118,
+   1.304,
+   1.543,
+   1.748,
+   1.889,
+   1.927,
+   1.938,
+   1.923,
+   2.011,
+   2.043,
+   2.076,
+   2.055,
+   1.969,
+   1.801,
+   1.692,
+   1.538,
+   1.412,
+   1.182,
+   0.978,
+   0.786,
+   0.541,
+   0.349,
+   0.244,
+   0.165,
+   0.197,
+   0.204,
+   0.235,
+   0.168,
+   0.019,
+   -0.069,
+   -0.194,
+   -0.307,
+   -0.475,
+   -0.734,
+   -1.001,
+   -1.179,
+   -1.175,
+   -0.995,
+   -0.777,
+   -0.551,
+   -0.319,
+   -0.02,
+   0.265,
+   0.552,
+   0.727,
+   0.748,
+   0.633,
+   0.386,
+   0.218,
+   -0.011,
+   -0.326,
+   -0.55,
+   -0.806,
+   -1.0,
+   -1.102,
+   -1.154,
+   -1.037,
+   -0.957,
+   -0.853,
+   -0.719,
+   -0.676,
+   -0.594,
+   -0.525,
+   -0.508,
+   -0.478,
+   -0.505,
+   -0.567,
+   -0.633,
+   -0.694
+  ],
+  "chapter_marks": [],
+  "method": "VADER word sentiment on each page's word counts (no text), 100 equal slices, smoothed, z-scored"
+ },
+ "cast": {
+  "nodes": [
+   {
+    "id": "Paris",
+    "mentions": 239,
+    "first_chapter": 1,
+    "by_chapter": [
+     1,
+     2,
+     0,
+     2,
+     0,
+     9,
+     1,
+     2,
+     96,
+     126
+    ]
+   },
+   {
+    "id": "Muhammad",
+    "mentions": 186,
+    "first_chapter": 1,
+    "by_chapter": [
+     3,
+     31,
+     84,
+     18,
+     1,
+     0,
+     1,
+     0,
+     44,
+     4
+    ]
+   },
+   {
+    "id": "Islam",
+    "mentions": 155,
+    "first_chapter": 1,
+    "by_chapter": [
+     4,
+     2,
+     38,
+     30,
+     18,
+     3,
+     1,
+     0,
+     34,
+     25
+    ]
+   },
+   {
+    "id": "London",
+    "mentions": 103,
+    "first_chapter": 1,
+    "by_chapter": [
+     1,
+     1,
+     0,
+     0,
+     0,
+     0,
+     0,
+     1,
+     28,
+     72
+    ]
+   },
+   {
+    "id": "York",
+    "mentions": 102,
+    "first_chapter": 2,
+    "by_chapter": [
+     0,
+     2,
+     0,
+     0,
+     0,
+     1,
+     0,
+     1,
+     23,
+     75
+    ]
+   },
+   {
+    "id": "Augustine",
+    "mentions": 96,
+    "first_chapter": 1,
+    "by_chapter": [
+     3,
+     70,
+     1,
+     1,
+     1,
+     3,
+     1,
+     2,
+     12,
+     2
+    ]
+   },
+   {
+    "id": "Christianity",
+    "mentions": 93,
+    "first_chapter": 1,
+    "by_chapter": [
+     9,
+     16,
+     13,
+     5,
+     5,
+     4,
+     15,
+     9,
+     10,
+     7
+    ]
+   },
+   {
+    "id": "Luther",
+    "mentions": 91,
+    "first_chapter": 1,
+    "by_chapter": [
+     2,
+     0,
+     0,
+     1,
+     0,
+     0,
+     25,
+     43,
+     0,
+     20
+    ]
+   },
+   {
+    "id": "Europe",
+    "mentions": 78,
+    "first_chapter": 1,
+    "by_chapter": [
+     13,
+     9,
+     7,
+     2,
+     1,
+     8,
+     21,
+     7,
+     4,
+     6
+    ]
+   },
+   {
+    "id": "John",
+    "mentions": 76,
+    "first_chapter": 1,
+    "by_chapter": [
+     1,
+     8,
+     1,
+     4,
+     0,
+     5,
+     15,
+     7,
+     6,
+     29
+    ]
+   },
+   {
+    "id": "Corbin",
+    "mentions": 75,
+    "first_chapter": 1,
+    "by_chapter": [
+     1,
+     0,
+     2,
+     32,
+     21,
+     0,
+     0,
+     0,
+     3,
+     16
+    ]
+   },
+   {
+    "id": "Scholem",
+    "mentions": 74,
+    "first_chapter": 5,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     0,
+     32,
+     18,
+     0,
+     0,
+     0,
+     24
+    ]
+   }
+  ],
+  "edges": [
+   {
+    "a": "London",
+    "b": "Paris",
+    "w": 44
+   },
+   {
+    "a": "London",
+    "b": "York",
+    "w": 37
+   },
+   {
+    "a": "Paris",
+    "b": "York",
+    "w": 37
+   },
+   {
+    "a": "Islam",
+    "b": "Muhammad",
+    "w": 36
+   },
+   {
+    "a": "Corbin",
+    "b": "Islam",
+    "w": 27
+   },
+   {
+    "a": "Christianity",
+    "b": "Islam",
+    "w": 21
+   },
+   {
+    "a": "Christianity",
+    "b": "Europe",
+    "w": 18
+   },
+   {
+    "a": "John",
+    "b": "Paris",
+    "w": 17
+   },
+   {
+    "a": "Islam",
+    "b": "London",
+    "w": 16
+   },
+   {
+    "a": "Islam",
+    "b": "Paris",
+    "w": 16
+   },
+   {
+    "a": "Europe",
+    "b": "John",
+    "w": 15
+   },
+   {
+    "a": "Christianity",
+    "b": "John",
+    "w": 13
+   },
+   {
+    "a": "John",
+    "b": "York",
+    "w": 13
+   },
+   {
+    "a": "Christianity",
+    "b": "Muhammad",
+    "w": 12
+   },
+   {
+    "a": "John",
+    "b": "London",
+    "w": 12
+   },
+   {
+    "a": "Christianity",
+    "b": "Paris",
+    "w": 11
+   },
+   {
+    "a": "Islam",
+    "b": "York",
+    "w": 11
+   },
+   {
+    "a": "Corbin",
+    "b": "Muhammad",
+    "w": 10
+   },
+   {
+    "a": "Corbin",
+    "b": "Paris",
+    "w": 10
+   },
+   {
+    "a": "Christianity",
+    "b": "London",
+    "w": 9
+   },
+   {
+    "a": "Christianity",
+    "b": "York",
+    "w": 9
+   },
+   {
+    "a": "Europe",
+    "b": "Paris",
+    "w": 9
+   },
+   {
+    "a": "John",
+    "b": "Luther",
+    "w": 9
+   },
+   {
+    "a": "Corbin",
+    "b": "London",
+    "w": 9
+   },
+   {
+    "a": "Muhammad",
+    "b": "Paris",
+    "w": 8
+   },
+   {
+    "a": "London",
+    "b": "Muhammad",
+    "w": 8
+   },
+   {
+    "a": "Islam",
+    "b": "John",
+    "w": 8
+   },
+   {
+    "a": "Europe",
+    "b": "London",
+    "w": 8
+   },
+   {
+    "a": "Europe",
+    "b": "York",
+    "w": 8
+   },
+   {
+    "a": "Europe",
+    "b": "Luther",
+    "w": 7
+   },
+   {
+    "a": "Augustine",
+    "b": "John",
+    "w": 6
+   },
+   {
+    "a": "Muhammad",
+    "b": "York",
+    "w": 6
+   },
+   {
+    "a": "Christianity",
+    "b": "Corbin",
+    "w": 6
+   },
+   {
+    "a": "Augustine",
+    "b": "Christianity",
+    "w": 5
+   },
+   {
+    "a": "Luther",
+    "b": "Paris",
+    "w": 5
+   },
+   {
+    "a": "Corbin",
+    "b": "York",
+    "w": 5
+   },
+   {
+    "a": "Europe",
+    "b": "Islam",
+    "w": 4
+   },
+   {
+    "a": "Augustine",
+    "b": "Muhammad",
+    "w": 3
+   },
+   {
+    "a": "John",
+    "b": "Muhammad",
+    "w": 3
+   },
+   {
+    "a": "Augustine",
+    "b": "Luther",
+    "w": 3
+   },
+   {
+    "a": "Augustine",
+    "b": "Paris",
+    "w": 3
+   },
+   {
+    "a": "Paris",
+    "b": "Scholem",
+    "w": 3
+   },
+   {
+    "a": "London",
+    "b": "Scholem",
+    "w": 3
+   },
+   {
+    "a": "Scholem",
+    "b": "York",
+    "w": 3
+   }
+  ],
+  "slices": 10,
+  "method": "The most-named proper nouns in HathiTrust's per-page word counts (can include places). Two are linked when named on the same page 3+ times. Columns are tenths of the book."
+ }
+}

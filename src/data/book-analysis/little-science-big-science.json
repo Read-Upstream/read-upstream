@@ -1,0 +1,359 @@
+{
+ "slug": "little-science-big-science",
+ "source": {
+  "name": "HathiTrust",
+  "id": "mdp.49015000306887",
+  "title": "Little science, big science.",
+  "url": "https://babel.hathitrust.org/cgi/pt?id=mdp.49015000306887",
+  "edition": "1963"
+ },
+ "method": "word-counts",
+ "auto": true,
+ "role": "page",
+ "label": null,
+ "words": 30678,
+ "sentences": 1139,
+ "pages": 126,
+ "hours_silent": 2.0,
+ "hours_aloud": 3.4,
+ "difficulty": {
+  "fk_grade": 13.7,
+  "words_per_sentence": 26.9,
+  "median_sentence": null,
+  "long_sentence_share": null,
+  "syllables_per_word": 1.6
+ },
+ "dialogue_share": null,
+ "generated": "2026-12-10",
+ "vocabulary": {
+  "unique_words": 4147,
+  "ttr_1000": 0.425,
+  "rare_share": 0.0255,
+  "distinctive": [
+   {
+    "w": "solidness",
+    "n": 20
+   },
+   {
+    "w": "exponential",
+    "n": 64
+   },
+   {
+    "w": "logistic",
+    "n": 30
+   },
+   {
+    "w": "immediacy",
+    "n": 10
+   },
+   {
+    "w": "manpower",
+    "n": 36
+   },
+   {
+    "w": "midpoint",
+    "n": 8
+   },
+   {
+    "w": "doubling",
+    "n": 36
+   },
+   {
+    "w": "periodicals",
+    "n": 10
+   },
+   {
+    "w": "saturation",
+    "n": 15
+   },
+   {
+    "w": "scorers",
+    "n": 8
+   },
+   {
+    "w": "eminence",
+    "n": 8
+   },
+   {
+    "w": "journals",
+    "n": 40
+   },
+   {
+    "w": "inverse",
+    "n": 12
+   },
+   {
+    "w": "physicists",
+    "n": 9
+   },
+   {
+    "w": "approximation",
+    "n": 9
+   },
+   {
+    "w": "eminent",
+    "n": 15
+   },
+   {
+    "w": "scientific",
+    "n": 192
+   },
+   {
+    "w": "exponentially",
+    "n": 8
+   },
+   {
+    "w": "scientists",
+    "n": 112
+   },
+   {
+    "w": "papers",
+    "n": 134
+   },
+   {
+    "w": "distributions",
+    "n": 10
+   },
+   {
+    "w": "prolific",
+    "n": 12
+   },
+   {
+    "w": "scientist",
+    "n": 46
+   },
+   {
+    "w": "incidence",
+    "n": 12
+   }
+  ],
+  "words_to_know": [
+   {
+    "w": "logistic",
+    "n": 30
+   },
+   {
+    "w": "periodicals",
+    "n": 10
+   },
+   {
+    "w": "immediacy",
+    "n": 10
+   },
+   {
+    "w": "scorers",
+    "n": 8
+   },
+   {
+    "w": "midpoint",
+    "n": 8
+   },
+   {
+    "w": "eminence",
+    "n": 8
+   },
+   {
+    "w": "growths",
+    "n": 7
+   },
+   {
+    "w": "logarithm",
+    "n": 6
+   },
+   {
+    "w": "crystallization",
+    "n": 6
+   },
+   {
+    "w": "underdeveloped",
+    "n": 5
+   },
+   {
+    "w": "sensibly",
+    "n": 5
+   },
+   {
+    "w": "inducements",
+    "n": 5
+   },
+   {
+    "w": "humanistic",
+    "n": 5
+   },
+   {
+    "w": "cutoff",
+    "n": 5
+   },
+   {
+    "w": "commuting",
+    "n": 5
+   },
+   {
+    "w": "beanstalk",
+    "n": 5
+   },
+   {
+    "w": "wastage",
+    "n": 4
+   },
+   {
+    "w": "uniformly",
+    "n": 4
+   },
+   {
+    "w": "periodical",
+    "n": 4
+   },
+   {
+    "w": "inflection",
+    "n": 4
+   },
+   {
+    "w": "inducement",
+    "n": 4
+   },
+   {
+    "w": "cybernetic",
+    "n": 4
+   },
+   {
+    "w": "usefully",
+    "n": 3
+   },
+   {
+    "w": "sociological",
+    "n": 3
+   },
+   {
+    "w": "reprints",
+    "n": 3
+   },
+   {
+    "w": "pickers",
+    "n": 3
+   },
+   {
+    "w": "multiplied",
+    "n": 3
+   },
+   {
+    "w": "multiplicity",
+    "n": 3
+   },
+   {
+    "w": "linearly",
+    "n": 3
+   },
+   {
+    "w": "gratification",
+    "n": 3
+   }
+  ]
+ },
+ "arc": {
+  "points": [
+   2.579,
+   2.414,
+   2.24,
+   2.192,
+   2.162,
+   1.928,
+   1.653,
+   1.406,
+   1.211,
+   0.919,
+   0.679,
+   0.488,
+   0.216,
+   -0.136,
+   -0.354,
+   -0.579,
+   -0.681,
+   -0.898,
+   -0.933,
+   -0.988,
+   -1.021,
+   -1.023,
+   -0.89,
+   -0.792,
+   -0.652,
+   -0.619,
+   -0.451,
+   -0.311,
+   -0.144,
+   -0.062,
+   0.039,
+   -0.013,
+   -0.079,
+   -0.101,
+   -0.099,
+   -0.087,
+   -0.072,
+   -0.03,
+   0.116,
+   0.122,
+   0.241,
+   0.448,
+   0.555,
+   0.634,
+   0.676,
+   0.65,
+   0.568,
+   0.4,
+   0.336,
+   0.236,
+   0.037,
+   -0.114,
+   -0.264,
+   -0.405,
+   -0.561,
+   -0.718,
+   -0.834,
+   -1.012,
+   -1.143,
+   -1.295,
+   -1.33,
+   -1.317,
+   -1.461,
+   -1.519,
+   -1.529,
+   -1.504,
+   -1.348,
+   -1.194,
+   -0.905,
+   -0.803,
+   -0.763,
+   -0.55,
+   -0.368,
+   -0.194,
+   -0.12,
+   -0.213,
+   -0.389,
+   -0.63,
+   -0.773,
+   -0.831,
+   -0.896,
+   -0.957,
+   -1.052,
+   -1.02,
+   -0.819,
+   -0.484,
+   -0.107,
+   0.264,
+   0.594,
+   0.901,
+   1.156,
+   1.383,
+   1.561,
+   1.658,
+   1.61,
+   1.412,
+   1.348,
+   1.26,
+   1.128,
+   1.012
+  ],
+  "chapter_marks": [],
+  "method": "VADER word sentiment on each page's word counts (no text), 100 equal slices, smoothed, z-scored"
+ }
+}

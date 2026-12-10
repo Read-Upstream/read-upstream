@@ -1,0 +1,630 @@
+{
+ "slug": "robinson-crusoe",
+ "source": {
+  "name": "Project Gutenberg",
+  "id": 12623,
+  "title": "The Life and Adventures of Robinson Crusoe (1808)",
+  "url": "https://www.gutenberg.org/ebooks/12623"
+ },
+ "method": "full-text",
+ "auto": true,
+ "role": "page",
+ "label": null,
+ "words": 235509,
+ "sentences": 3635,
+ "hours_silent": 15.7,
+ "hours_aloud": 26.2,
+ "difficulty": {
+  "fk_grade": 24.9,
+  "words_per_sentence": 64.8,
+  "median_sentence": 56,
+  "long_sentence_share": 0.664,
+  "syllables_per_word": 1.29
+ },
+ "sentence_hist": [
+  0.0303,
+  0.0278,
+  0.0336,
+  0.0424,
+  0.052,
+  0.0503,
+  0.11,
+  0.1023,
+  0.5513
+ ],
+ "dialogue_share": 0.07,
+ "generated": "2026-12-10",
+ "vocabulary": {
+  "unique_words": 8588,
+  "ttr_1000": 0.364,
+  "rare_share": 0.0201,
+  "distinctive": [
+   {
+    "w": "frighted",
+    "n": 47
+   },
+   {
+    "w": "makee",
+    "n": 22
+   },
+   {
+    "w": "supercargo",
+    "n": 13
+   },
+   {
+    "w": "fowling",
+    "n": 17
+   },
+   {
+    "w": "overset",
+    "n": 11
+   },
+   {
+    "w": "shewed",
+    "n": 37
+   },
+   {
+    "w": "effectually",
+    "n": 30
+   },
+   {
+    "w": "pinnace",
+    "n": 10
+   },
+   {
+    "w": "awaked",
+    "n": 8
+   },
+   {
+    "w": "necessaries",
+    "n": 21
+   },
+   {
+    "w": "soever",
+    "n": 9
+   },
+   {
+    "w": "thither",
+    "n": 56
+   },
+   {
+    "w": "shewing",
+    "n": 8
+   },
+   {
+    "w": "boatswain",
+    "n": 25
+   },
+   {
+    "w": "plentifully",
+    "n": 8
+   },
+   {
+    "w": "wretches",
+    "n": 27
+   },
+   {
+    "w": "victuals",
+    "n": 14
+   },
+   {
+    "w": "apprehensions",
+    "n": 30
+   },
+   {
+    "w": "inexpressible",
+    "n": 13
+   },
+   {
+    "w": "hatchets",
+    "n": 16
+   },
+   {
+    "w": "fowls",
+    "n": 17
+   },
+   {
+    "w": "entreated",
+    "n": 8
+   },
+   {
+    "w": "straggling",
+    "n": 9
+   },
+   {
+    "w": "whither",
+    "n": 28
+   }
+  ],
+  "words_to_know": [
+   {
+    "w": "deliverance",
+    "n": 69
+   },
+   {
+    "w": "thither",
+    "n": 56
+   },
+   {
+    "w": "habitation",
+    "n": 56
+   },
+   {
+    "w": "canoes",
+    "n": 51
+   },
+   {
+    "w": "whence",
+    "n": 36
+   },
+   {
+    "w": "seamen",
+    "n": 34
+   },
+   {
+    "w": "effectually",
+    "n": 30
+   },
+   {
+    "w": "countrymen",
+    "n": 30
+   },
+   {
+    "w": "apprehensions",
+    "n": 30
+   },
+   {
+    "w": "muskets",
+    "n": 29
+   },
+   {
+    "w": "barbarous",
+    "n": 29
+   },
+   {
+    "w": "whither",
+    "n": 28
+   },
+   {
+    "w": "devoured",
+    "n": 28
+   },
+   {
+    "w": "wretches",
+    "n": 27
+   },
+   {
+    "w": "agreeable",
+    "n": 27
+   },
+   {
+    "w": "clergyman",
+    "n": 26
+   },
+   {
+    "w": "boatswain",
+    "n": 25
+   },
+   {
+    "w": "chests",
+    "n": 24
+   },
+   {
+    "w": "musket",
+    "n": 23
+   },
+   {
+    "w": "heartily",
+    "n": 23
+   },
+   {
+    "w": "thence",
+    "n": 22
+   },
+   {
+    "w": "hatchet",
+    "n": 22
+   },
+   {
+    "w": "earnestly",
+    "n": 22
+   },
+   {
+    "w": "durst",
+    "n": 22
+   },
+   {
+    "w": "necessaries",
+    "n": 21
+   },
+   {
+    "w": "staid",
+    "n": 20
+   },
+   {
+    "w": "bower",
+    "n": 20
+   },
+   {
+    "w": "thereabouts",
+    "n": 19
+   },
+   {
+    "w": "particulars",
+    "n": 19
+   },
+   {
+    "w": "affliction",
+    "n": 19
+   }
+  ]
+ },
+ "chapters": [
+  {
+   "n": 1,
+   "label": "Whole book",
+   "title": null,
+   "words": 235509,
+   "aloud_min": 1570,
+   "silent_min": 942
+  }
+ ],
+ "first_line": "Daniel De Foe was descended from a respectable family in the county of Northampton, and born in London, about the year 1663.",
+ "arc": {
+  "points": [
+   0.062,
+   0.212,
+   0.317,
+   0.41,
+   0.469,
+   0.541,
+   0.66,
+   0.577,
+   0.399,
+   0.266,
+   0.034,
+   -0.215,
+   -0.46,
+   -0.641,
+   -0.736,
+   -0.771,
+   -0.575,
+   -0.263,
+   -0.015,
+   0.253,
+   0.517,
+   0.707,
+   0.763,
+   0.793,
+   0.732,
+   0.511,
+   0.177,
+   -0.176,
+   -0.437,
+   -0.629,
+   -0.687,
+   -0.601,
+   -0.578,
+   -0.593,
+   -0.559,
+   -0.457,
+   -0.272,
+   -0.204,
+   -0.224,
+   -0.289,
+   -0.359,
+   -0.299,
+   -0.119,
+   -0.01,
+   0.108,
+   0.193,
+   0.345,
+   0.587,
+   0.687,
+   0.658,
+   0.55,
+   0.35,
+   0.307,
+   0.216,
+   0.009,
+   -0.216,
+   -0.552,
+   -0.821,
+   -1.127,
+   -1.529,
+   -1.867,
+   -2.24,
+   -2.511,
+   -2.531,
+   -2.561,
+   -2.495,
+   -2.219,
+   -1.704,
+   -0.935,
+   -0.22,
+   0.35,
+   0.85,
+   1.128,
+   1.332,
+   1.342,
+   1.198,
+   0.938,
+   0.44,
+   -0.026,
+   -0.333,
+   -0.748,
+   -0.989,
+   -1.04,
+   -0.739,
+   -0.488,
+   -0.263,
+   0.004,
+   0.306,
+   0.552,
+   0.985,
+   1.333,
+   1.547,
+   1.518,
+   1.538,
+   1.56,
+   1.732,
+   1.792,
+   1.863,
+   1.831,
+   1.771
+  ],
+  "chapter_marks": [
+   0.0
+  ],
+  "method": "VADER sentence sentiment, 100 equal slices, smoothed, z-scored"
+ },
+ "cast": {
+  "nodes": [
+   {
+    "id": "Spaniards",
+    "mentions": 132,
+    "first_chapter": 1,
+    "by_chapter": [
+     132
+    ]
+   },
+   {
+    "id": "England",
+    "mentions": 89,
+    "first_chapter": 1,
+    "by_chapter": [
+     89
+    ]
+   },
+   {
+    "id": "Spaniard",
+    "mentions": 83,
+    "first_chapter": 1,
+    "by_chapter": [
+     83
+    ]
+   },
+   {
+    "id": "Atkins",
+    "mentions": 83,
+    "first_chapter": 1,
+    "by_chapter": [
+     83
+    ]
+   },
+   {
+    "id": "Englishmen",
+    "mentions": 70,
+    "first_chapter": 1,
+    "by_chapter": [
+     70
+    ]
+   },
+   {
+    "id": "Tartars",
+    "mentions": 46,
+    "first_chapter": 1,
+    "by_chapter": [
+     46
+    ]
+   },
+   {
+    "id": "Brasils",
+    "mentions": 42,
+    "first_chapter": 1,
+    "by_chapter": [
+     42
+    ]
+   },
+   {
+    "id": "Dutch",
+    "mentions": 37,
+    "first_chapter": 1,
+    "by_chapter": [
+     37
+    ]
+   },
+   {
+    "id": "Portuguese",
+    "mentions": 34,
+    "first_chapter": 1,
+    "by_chapter": [
+     34
+    ]
+   },
+   {
+    "id": "Xury",
+    "mentions": 32,
+    "first_chapter": 1,
+    "by_chapter": [
+     32
+    ]
+   },
+   {
+    "id": "Englishman",
+    "mentions": 29,
+    "first_chapter": 1,
+    "by_chapter": [
+     29
+    ]
+   },
+   {
+    "id": "Chinese",
+    "mentions": 28,
+    "first_chapter": 1,
+    "by_chapter": [
+     28
+    ]
+   },
+   {
+    "id": "Lisbon",
+    "mentions": 25,
+    "first_chapter": 1,
+    "by_chapter": [
+     25
+    ]
+   },
+   {
+    "id": "Foe",
+    "mentions": 24,
+    "first_chapter": 1,
+    "by_chapter": [
+     24
+    ]
+   }
+  ],
+  "edges": [
+   {
+    "a": "Englishmen",
+    "b": "Spaniards",
+    "w": 25
+   },
+   {
+    "a": "Spaniard",
+    "b": "Spaniards",
+    "w": 19
+   },
+   {
+    "a": "Englishmen",
+    "b": "Spaniard",
+    "w": 13
+   },
+   {
+    "a": "Atkins",
+    "b": "Spaniards",
+    "w": 10
+   },
+   {
+    "a": "Chinese",
+    "b": "Tartars",
+    "w": 9
+   },
+   {
+    "a": "Atkins",
+    "b": "Spaniard",
+    "w": 7
+   },
+   {
+    "a": "Brasils",
+    "b": "England",
+    "w": 6
+   },
+   {
+    "a": "Englishman",
+    "b": "Spaniard",
+    "w": 6
+   },
+   {
+    "a": "Atkins",
+    "b": "Englishmen",
+    "w": 6
+   },
+   {
+    "a": "Englishman",
+    "b": "Englishmen",
+    "w": 5
+   },
+   {
+    "a": "Brasils",
+    "b": "Lisbon",
+    "w": 5
+   },
+   {
+    "a": "Atkins",
+    "b": "England",
+    "w": 5
+   },
+   {
+    "a": "England",
+    "b": "Portuguese",
+    "w": 4
+   },
+   {
+    "a": "Englishman",
+    "b": "Foe",
+    "w": 3
+   },
+   {
+    "a": "Brasils",
+    "b": "Englishman",
+    "w": 3
+   },
+   {
+    "a": "Lisbon",
+    "b": "Portuguese",
+    "w": 3
+   },
+   {
+    "a": "Portuguese",
+    "b": "Spaniards",
+    "w": 3
+   },
+   {
+    "a": "Dutch",
+    "b": "Portuguese",
+    "w": 3
+   },
+   {
+    "a": "Chinese",
+    "b": "Dutch",
+    "w": 3
+   },
+   {
+    "a": "Chinese",
+    "b": "Portuguese",
+    "w": 3
+   },
+   {
+    "a": "Portuguese",
+    "b": "Xury",
+    "w": 2
+   },
+   {
+    "a": "Portuguese",
+    "b": "Spaniard",
+    "w": 2
+   },
+   {
+    "a": "Atkins",
+    "b": "Englishman",
+    "w": 2
+   },
+   {
+    "a": "Englishman",
+    "b": "Spaniards",
+    "w": 2
+   },
+   {
+    "a": "England",
+    "b": "Spaniards",
+    "w": 2
+   },
+   {
+    "a": "Portuguese",
+    "b": "Tartars",
+    "w": 2
+   }
+  ],
+  "method": "Name mentions; two characters are linked when named in the same paragraph (2+ times). Names found automatically: the most-named capitalised words, which can include places."
+ }
+}

@@ -1,0 +1,845 @@
+{
+ "slug": "the-red-and-the-black",
+ "source": {
+  "name": "Project Gutenberg",
+  "id": 798,
+  "title": "Le rouge et le noir: chronique du XIXe siècle",
+  "url": "https://www.gutenberg.org/ebooks/798"
+ },
+ "method": "full-text",
+ "auto": true,
+ "role": "page",
+ "label": null,
+ "words": 186320,
+ "sentences": 8388,
+ "hours_silent": 12.4,
+ "hours_aloud": 20.7,
+ "difficulty": {
+  "fk_grade": 9.7,
+  "words_per_sentence": 22.2,
+  "median_sentence": 19.0,
+  "long_sentence_share": 0.11,
+  "syllables_per_word": 1.41
+ },
+ "sentence_hist": [
+  0.059,
+  0.1445,
+  0.1758,
+  0.1711,
+  0.135,
+  0.0905,
+  0.1216,
+  0.0553,
+  0.0472
+ ],
+ "dialogue_share": 0.0,
+ "generated": "2026-12-10",
+ "vocabulary": {
+  "unique_words": 11775,
+  "ttr_1000": 0.456,
+  "rare_share": 0.2636,
+  "distinctive": [
+   {
+    "w": "avait",
+    "n": 880
+   },
+   {
+    "w": "serait",
+    "n": 111
+   },
+   {
+    "w": "larmes",
+    "n": 81
+   },
+   {
+    "w": "quelque",
+    "n": 239
+   },
+   {
+    "w": "souvent",
+    "n": 78
+   },
+   {
+    "w": "cette",
+    "n": 760
+   },
+   {
+    "w": "assez",
+    "n": 114
+   },
+   {
+    "w": "perdre",
+    "n": 41
+   },
+   {
+    "w": "prit",
+    "n": 59
+   },
+   {
+    "w": "profond",
+    "n": 61
+   },
+   {
+    "w": "pensa",
+    "n": 126
+   },
+   {
+    "w": "arriv",
+    "n": 55
+   },
+   {
+    "w": "aucune",
+    "n": 40
+   },
+   {
+    "w": "aurait",
+    "n": 37
+   },
+   {
+    "w": "enfin",
+    "n": 171
+   },
+   {
+    "w": "paysan",
+    "n": 49
+   },
+   {
+    "w": "veille",
+    "n": 44
+   },
+   {
+    "w": "surtout",
+    "n": 70
+   },
+   {
+    "w": "cria",
+    "n": 105
+   },
+   {
+    "w": "yeux",
+    "n": 279
+   },
+   {
+    "w": "longtemps",
+    "n": 61
+   },
+   {
+    "w": "lequel",
+    "n": 34
+   },
+   {
+    "w": "vivement",
+    "n": 33
+   },
+   {
+    "w": "aucun",
+    "n": 48
+   }
+  ],
+  "words_to_know": [
+   {
+    "w": "cette",
+    "n": 760
+   },
+   {
+    "w": "comme",
+    "n": 539
+   },
+   {
+    "w": "faire",
+    "n": 369
+   },
+   {
+    "w": "homme",
+    "n": 365
+   },
+   {
+    "w": "jamais",
+    "n": 266
+   },
+   {
+    "w": "toute",
+    "n": 251
+   },
+   {
+    "w": "quand",
+    "n": 249
+   },
+   {
+    "w": "jeune",
+    "n": 231
+   },
+   {
+    "w": "femme",
+    "n": 196
+   },
+   {
+    "w": "votre",
+    "n": 190
+   },
+   {
+    "w": "jours",
+    "n": 187
+   },
+   {
+    "w": "coeur",
+    "n": 186
+   },
+   {
+    "w": "trois",
+    "n": 171
+   },
+   {
+    "w": "lettre",
+    "n": 167
+   },
+   {
+    "w": "aussi",
+    "n": 167
+   },
+   {
+    "w": "toutes",
+    "n": 166
+   },
+   {
+    "w": "presque",
+    "n": 158
+   },
+   {
+    "w": "chambre",
+    "n": 158
+   },
+   {
+    "w": "parler",
+    "n": 157
+   },
+   {
+    "w": "petit",
+    "n": 156
+   },
+   {
+    "w": "bonheur",
+    "n": 150
+   },
+   {
+    "w": "depuis",
+    "n": 147
+   },
+   {
+    "w": "avoir",
+    "n": 138
+   },
+   {
+    "w": "enfants",
+    "n": 133
+   },
+   {
+    "w": "monde",
+    "n": 130
+   },
+   {
+    "w": "quelques",
+    "n": 128
+   },
+   {
+    "w": "maison",
+    "n": 126
+   },
+   {
+    "w": "porte",
+    "n": 125
+   },
+   {
+    "w": "toujours",
+    "n": 124
+   },
+   {
+    "w": "beaucoup",
+    "n": 110
+   }
+  ]
+ },
+ "chapters": [
+  {
+   "n": 1,
+   "label": "Whole book",
+   "title": null,
+   "words": 186320,
+   "aloud_min": 1242,
+   "silent_min": 745
+  }
+ ],
+ "first_line": "Produced by Tokuya Matsumoto <toqyam@os.rim.or.jp>",
+ "arc": {
+  "points": [
+   -2.082,
+   -1.999,
+   -1.958,
+   -1.885,
+   -1.764,
+   -1.557,
+   -1.295,
+   -0.97,
+   -0.719,
+   -0.45,
+   -0.281,
+   0.021,
+   0.356,
+   0.621,
+   0.759,
+   0.937,
+   0.956,
+   0.997,
+   0.941,
+   0.935,
+   0.685,
+   0.303,
+   -0.181,
+   -0.538,
+   -0.917,
+   -1.231,
+   -1.443,
+   -1.574,
+   -1.662,
+   -1.701,
+   -1.657,
+   -1.47,
+   -1.301,
+   -1.127,
+   -0.815,
+   -0.55,
+   -0.445,
+   -0.386,
+   -0.112,
+   0.125,
+   0.438,
+   0.617,
+   0.756,
+   0.716,
+   0.625,
+   0.917,
+   1.302,
+   1.46,
+   1.664,
+   1.636,
+   1.704,
+   1.651,
+   1.717,
+   1.809,
+   1.565,
+   1.204,
+   0.996,
+   0.679,
+   0.517,
+   0.314,
+   0.253,
+   0.114,
+   0.06,
+   0.017,
+   -0.059,
+   -0.219,
+   -0.246,
+   -0.325,
+   -0.426,
+   -0.419,
+   -0.315,
+   -0.335,
+   -0.222,
+   -0.033,
+   0.207,
+   0.455,
+   0.715,
+   1.045,
+   1.134,
+   1.102,
+   1.048,
+   0.912,
+   0.857,
+   0.787,
+   0.645,
+   0.558,
+   0.444,
+   0.419,
+   0.321,
+   0.206,
+   0.147,
+   0.07,
+   -0.053,
+   -0.234,
+   -0.564,
+   -0.938,
+   -1.137,
+   -1.239,
+   -1.26,
+   -1.341
+  ],
+  "chapter_marks": [
+   0.0
+  ],
+  "method": "VADER sentence sentiment, 100 equal slices, smoothed, z-scored"
+ },
+ "cast": {
+  "nodes": [
+   {
+    "id": "Julien",
+    "mentions": 1907,
+    "first_chapter": 1,
+    "by_chapter": [
+     1907
+    ]
+   },
+   {
+    "id": "Mme",
+    "mentions": 571,
+    "first_chapter": 1,
+    "by_chapter": [
+     571
+    ]
+   },
+   {
+    "id": "Mathilde",
+    "mentions": 357,
+    "first_chapter": 1,
+    "by_chapter": [
+     357
+    ]
+   },
+   {
+    "id": "Mole",
+    "mentions": 339,
+    "first_chapter": 1,
+    "by_chapter": [
+     339
+    ]
+   },
+   {
+    "id": "Mlle",
+    "mentions": 165,
+    "first_chapter": 1,
+    "by_chapter": [
+     165
+    ]
+   },
+   {
+    "id": "Paris",
+    "mentions": 150,
+    "first_chapter": 1,
+    "by_chapter": [
+     150
+    ]
+   },
+   {
+    "id": "Pirard",
+    "mentions": 108,
+    "first_chapter": 1,
+    "by_chapter": [
+     108
+    ]
+   },
+   {
+    "id": "Sorel",
+    "mentions": 99,
+    "first_chapter": 1,
+    "by_chapter": [
+     99
+    ]
+   },
+   {
+    "id": "Croisenois",
+    "mentions": 80,
+    "first_chapter": 1,
+    "by_chapter": [
+     80
+    ]
+   },
+   {
+    "id": "France",
+    "mentions": 62,
+    "first_chapter": 1,
+    "by_chapter": [
+     62
+    ]
+   },
+   {
+    "id": "Frilair",
+    "mentions": 57,
+    "first_chapter": 1,
+    "by_chapter": [
+     57
+    ]
+   },
+   {
+    "id": "Fervaques",
+    "mentions": 53,
+    "first_chapter": 1,
+    "by_chapter": [
+     53
+    ]
+   },
+   {
+    "id": "Derville",
+    "mentions": 52,
+    "first_chapter": 1,
+    "by_chapter": [
+     52
+    ]
+   },
+   {
+    "id": "Norbert",
+    "mentions": 50,
+    "first_chapter": 1,
+    "by_chapter": [
+     50
+    ]
+   }
+  ],
+  "edges": [
+   {
+    "a": "Julien",
+    "b": "Mme",
+    "w": 272
+   },
+   {
+    "a": "Julien",
+    "b": "Mole",
+    "w": 162
+   },
+   {
+    "a": "Julien",
+    "b": "Mathilde",
+    "w": 153
+   },
+   {
+    "a": "Mlle",
+    "b": "Mole",
+    "w": 139
+   },
+   {
+    "a": "Julien",
+    "b": "Mlle",
+    "w": 86
+   },
+   {
+    "a": "Julien",
+    "b": "Paris",
+    "w": 60
+   },
+   {
+    "a": "Mathilde",
+    "b": "Mole",
+    "w": 58
+   },
+   {
+    "a": "Julien",
+    "b": "Pirard",
+    "w": 51
+   },
+   {
+    "a": "Derville",
+    "b": "Mme",
+    "w": 47
+   },
+   {
+    "a": "Mme",
+    "b": "Mole",
+    "w": 46
+   },
+   {
+    "a": "Mathilde",
+    "b": "Mme",
+    "w": 39
+   },
+   {
+    "a": "Fervaques",
+    "b": "Mme",
+    "w": 39
+   },
+   {
+    "a": "Julien",
+    "b": "Sorel",
+    "w": 38
+   },
+   {
+    "a": "Mathilde",
+    "b": "Mlle",
+    "w": 35
+   },
+   {
+    "a": "Croisenois",
+    "b": "Mathilde",
+    "w": 34
+   },
+   {
+    "a": "Fervaques",
+    "b": "Julien",
+    "w": 32
+   },
+   {
+    "a": "Derville",
+    "b": "Julien",
+    "w": 31
+   },
+   {
+    "a": "Mme",
+    "b": "Paris",
+    "w": 26
+   },
+   {
+    "a": "Croisenois",
+    "b": "Julien",
+    "w": 26
+   },
+   {
+    "a": "Frilair",
+    "b": "Julien",
+    "w": 24
+   },
+   {
+    "a": "Julien",
+    "b": "Norbert",
+    "w": 24
+   },
+   {
+    "a": "Mole",
+    "b": "Paris",
+    "w": 19
+   },
+   {
+    "a": "Croisenois",
+    "b": "Mole",
+    "w": 19
+   },
+   {
+    "a": "Mlle",
+    "b": "Mme",
+    "w": 17
+   },
+   {
+    "a": "Mole",
+    "b": "Pirard",
+    "w": 17
+   },
+   {
+    "a": "Mole",
+    "b": "Norbert",
+    "w": 17
+   },
+   {
+    "a": "France",
+    "b": "Julien",
+    "w": 16
+   },
+   {
+    "a": "Frilair",
+    "b": "Mole",
+    "w": 15
+   },
+   {
+    "a": "Mathilde",
+    "b": "Paris",
+    "w": 15
+   },
+   {
+    "a": "Fervaques",
+    "b": "Mathilde",
+    "w": 14
+   },
+   {
+    "a": "Mme",
+    "b": "Sorel",
+    "w": 13
+   },
+   {
+    "a": "Croisenois",
+    "b": "Mlle",
+    "w": 13
+   },
+   {
+    "a": "Frilair",
+    "b": "Mathilde",
+    "w": 13
+   },
+   {
+    "a": "Mathilde",
+    "b": "Norbert",
+    "w": 11
+   },
+   {
+    "a": "Fervaques",
+    "b": "Mole",
+    "w": 11
+   },
+   {
+    "a": "Paris",
+    "b": "Sorel",
+    "w": 9
+   },
+   {
+    "a": "Mlle",
+    "b": "Norbert",
+    "w": 9
+   },
+   {
+    "a": "France",
+    "b": "Mole",
+    "w": 8
+   },
+   {
+    "a": "Mole",
+    "b": "Sorel",
+    "w": 8
+   },
+   {
+    "a": "Frilair",
+    "b": "Pirard",
+    "w": 8
+   },
+   {
+    "a": "Mlle",
+    "b": "Paris",
+    "w": 8
+   },
+   {
+    "a": "Paris",
+    "b": "Pirard",
+    "w": 7
+   },
+   {
+    "a": "Croisenois",
+    "b": "Norbert",
+    "w": 7
+   },
+   {
+    "a": "Croisenois",
+    "b": "Mme",
+    "w": 7
+   },
+   {
+    "a": "Frilair",
+    "b": "Paris",
+    "w": 6
+   },
+   {
+    "a": "Croisenois",
+    "b": "Paris",
+    "w": 6
+   },
+   {
+    "a": "Mathilde",
+    "b": "Sorel",
+    "w": 6
+   },
+   {
+    "a": "Frilair",
+    "b": "Mme",
+    "w": 6
+   },
+   {
+    "a": "France",
+    "b": "Paris",
+    "w": 5
+   },
+   {
+    "a": "France",
+    "b": "Mme",
+    "w": 5
+   },
+   {
+    "a": "Derville",
+    "b": "Paris",
+    "w": 4
+   },
+   {
+    "a": "Frilair",
+    "b": "Sorel",
+    "w": 4
+   },
+   {
+    "a": "Frilair",
+    "b": "Mlle",
+    "w": 4
+   },
+   {
+    "a": "Fervaques",
+    "b": "Mlle",
+    "w": 4
+   },
+   {
+    "a": "Mathilde",
+    "b": "Pirard",
+    "w": 4
+   },
+   {
+    "a": "Pirard",
+    "b": "Sorel",
+    "w": 3
+   },
+   {
+    "a": "Mme",
+    "b": "Pirard",
+    "w": 3
+   },
+   {
+    "a": "Croisenois",
+    "b": "Sorel",
+    "w": 3
+   },
+   {
+    "a": "France",
+    "b": "Mathilde",
+    "w": 3
+   },
+   {
+    "a": "Fervaques",
+    "b": "Paris",
+    "w": 3
+   },
+   {
+    "a": "Fervaques",
+    "b": "Sorel",
+    "w": 3
+   },
+   {
+    "a": "France",
+    "b": "Norbert",
+    "w": 2
+   },
+   {
+    "a": "Mme",
+    "b": "Norbert",
+    "w": 2
+   },
+   {
+    "a": "Norbert",
+    "b": "Sorel",
+    "w": 2
+   },
+   {
+    "a": "France",
+    "b": "Mlle",
+    "w": 2
+   },
+   {
+    "a": "Norbert",
+    "b": "Paris",
+    "w": 2
+   },
+   {
+    "a": "Croisenois",
+    "b": "Fervaques",
+    "w": 2
+   },
+   {
+    "a": "Fervaques",
+    "b": "France",
+    "w": 2
+   },
+   {
+    "a": "Fervaques",
+    "b": "Frilair",
+    "w": 2
+   }
+  ],
+  "method": "Name mentions; two characters are linked when named in the same paragraph (2+ times). Names found automatically: the most-named capitalised words, which can include places."
+ }
+}

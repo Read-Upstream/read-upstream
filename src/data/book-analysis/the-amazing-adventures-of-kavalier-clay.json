@@ -1,0 +1,876 @@
+{
+ "slug": "the-amazing-adventures-of-kavalier-clay",
+ "source": {
+  "name": "HathiTrust",
+  "id": "mdp.39015046459338",
+  "title": "The amazing adventures of Kavalier & Clay : a novel /",
+  "url": "https://babel.hathitrust.org/cgi/pt?id=mdp.39015046459338",
+  "edition": "2000"
+ },
+ "method": "word-counts",
+ "auto": true,
+ "role": "page",
+ "label": null,
+ "words": 224221,
+ "sentences": 14789,
+ "pages": 650,
+ "hours_silent": 14.9,
+ "hours_aloud": 24.9,
+ "difficulty": {
+  "fk_grade": 6.7,
+  "words_per_sentence": 15.2,
+  "median_sentence": null,
+  "long_sentence_share": null,
+  "syllables_per_word": 1.38
+ },
+ "dialogue_share": null,
+ "generated": "2026-12-10",
+ "vocabulary": {
+  "unique_words": 17998,
+  "ttr_1000": 0.463,
+  "rare_share": 0.0431,
+  "distinctive": [
+   {
+    "w": "valise",
+    "n": 8
+   },
+   {
+    "w": "pulps",
+    "n": 8
+   },
+   {
+    "w": "nodded",
+    "n": 119
+   },
+   {
+    "w": "workroom",
+    "n": 9
+   },
+   {
+    "w": "necktie",
+    "n": 15
+   },
+   {
+    "w": "costumed",
+    "n": 19
+   },
+   {
+    "w": "novelties",
+    "n": 12
+   },
+   {
+    "w": "ashtray",
+    "n": 14
+   },
+   {
+    "w": "dangled",
+    "n": 9
+   },
+   {
+    "w": "cutaway",
+    "n": 8
+   },
+   {
+    "w": "mitzvah",
+    "n": 18
+   },
+   {
+    "w": "peered",
+    "n": 11
+   },
+   {
+    "w": "billowing",
+    "n": 8
+   },
+   {
+    "w": "glint",
+    "n": 10
+   },
+   {
+    "w": "bandstand",
+    "n": 8
+   },
+   {
+    "w": "blushed",
+    "n": 9
+   },
+   {
+    "w": "knelt",
+    "n": 13
+   },
+   {
+    "w": "terse",
+    "n": 9
+   },
+   {
+    "w": "bathrobe",
+    "n": 9
+   },
+   {
+    "w": "tugged",
+    "n": 8
+   },
+   {
+    "w": "woolen",
+    "n": 9
+   },
+   {
+    "w": "moth",
+    "n": 54
+   },
+   {
+    "w": "overcoat",
+    "n": 9
+   },
+   {
+    "w": "parka",
+    "n": 8
+   }
+  ],
+  "words_to_know": [
+   {
+    "w": "cuffs",
+    "n": 21
+   },
+   {
+    "w": "crates",
+    "n": 20
+   },
+   {
+    "w": "costumed",
+    "n": 19
+   },
+   {
+    "w": "mitzvah",
+    "n": 18
+   },
+   {
+    "w": "handkerchief",
+    "n": 17
+   },
+   {
+    "w": "typewriter",
+    "n": 15
+   },
+   {
+    "w": "necktie",
+    "n": 15
+   },
+   {
+    "w": "sighed",
+    "n": 14
+   },
+   {
+    "w": "rattling",
+    "n": 14
+   },
+   {
+    "w": "ashtray",
+    "n": 14
+   },
+   {
+    "w": "knelt",
+    "n": 13
+   },
+   {
+    "w": "gleaming",
+    "n": 13
+   },
+   {
+    "w": "glanced",
+    "n": 13
+   },
+   {
+    "w": "expanse",
+    "n": 13
+   },
+   {
+    "w": "novelties",
+    "n": 12
+   },
+   {
+    "w": "yanked",
+    "n": 11
+   },
+   {
+    "w": "tuxedo",
+    "n": 11
+   },
+   {
+    "w": "tumbled",
+    "n": 11
+   },
+   {
+    "w": "peered",
+    "n": 11
+   },
+   {
+    "w": "peeling",
+    "n": 11
+   },
+   {
+    "w": "magicians",
+    "n": 11
+   },
+   {
+    "w": "hesitated",
+    "n": 11
+   },
+   {
+    "w": "draped",
+    "n": 11
+   },
+   {
+    "w": "smoothed",
+    "n": 10
+   },
+   {
+    "w": "ragged",
+    "n": 10
+   },
+   {
+    "w": "poked",
+    "n": 10
+   },
+   {
+    "w": "particulars",
+    "n": 10
+   },
+   {
+    "w": "napkin",
+    "n": 10
+   },
+   {
+    "w": "glint",
+    "n": 10
+   },
+   {
+    "w": "casket",
+    "n": 10
+   }
+  ]
+ },
+ "arc": {
+  "points": [
+   -0.171,
+   -0.393,
+   -0.587,
+   -0.701,
+   -0.792,
+   -1.062,
+   -1.192,
+   -1.249,
+   -1.299,
+   -1.272,
+   -1.125,
+   -0.906,
+   -0.749,
+   -0.572,
+   -0.424,
+   -0.29,
+   -0.129,
+   0.053,
+   0.119,
+   0.133,
+   0.047,
+   -0.041,
+   -0.17,
+   -0.266,
+   -0.408,
+   -0.547,
+   -0.642,
+   -0.637,
+   -0.573,
+   -0.417,
+   -0.129,
+   0.201,
+   0.597,
+   0.955,
+   1.208,
+   1.357,
+   1.452,
+   1.468,
+   1.459,
+   1.356,
+   1.281,
+   1.109,
+   0.998,
+   0.934,
+   0.887,
+   0.895,
+   0.95,
+   0.961,
+   0.945,
+   0.858,
+   0.83,
+   0.788,
+   0.851,
+   1.01,
+   1.096,
+   1.152,
+   1.251,
+   1.311,
+   1.334,
+   1.223,
+   1.063,
+   0.683,
+   0.175,
+   -0.311,
+   -0.863,
+   -1.414,
+   -1.866,
+   -2.241,
+   -2.456,
+   -2.568,
+   -2.454,
+   -2.24,
+   -1.986,
+   -1.613,
+   -1.241,
+   -0.89,
+   -0.517,
+   -0.215,
+   -0.006,
+   0.062,
+   0.104,
+   0.108,
+   0.13,
+   0.098,
+   0.068,
+   -0.03,
+   -0.076,
+   -0.09,
+   -0.029,
+   0.021,
+   0.12,
+   0.177,
+   0.306,
+   0.414,
+   0.598,
+   0.748,
+   0.839,
+   0.922,
+   1.03,
+   1.109
+  ],
+  "chapter_marks": [],
+  "method": "VADER word sentiment on each page's word counts (no text), 100 equal slices, smoothed, z-scored"
+ },
+ "cast": {
+  "nodes": [
+   {
+    "id": "Joe",
+    "mentions": 1557,
+    "first_chapter": 1,
+    "by_chapter": [
+     1,
+     136,
+     253,
+     216,
+     162,
+     118,
+     168,
+     108,
+     203,
+     192
+    ]
+   },
+   {
+    "id": "Sammy",
+    "mentions": 1310,
+    "first_chapter": 1,
+    "by_chapter": [
+     53,
+     210,
+     156,
+     68,
+     175,
+     186,
+     75,
+     92,
+     122,
+     173
+    ]
+   },
+   {
+    "id": "Rosa",
+    "mentions": 392,
+    "first_chapter": 2,
+    "by_chapter": [
+     0,
+     5,
+     4,
+     22,
+     71,
+     45,
+     41,
+     41,
+     81,
+     82
+    ]
+   },
+   {
+    "id": "Tommy",
+    "mentions": 308,
+    "first_chapter": 1,
+    "by_chapter": [
+     1,
+     0,
+     0,
+     0,
+     1,
+     1,
+     1,
+     144,
+     89,
+     71
+    ]
+   },
+   {
+    "id": "Josef",
+    "mentions": 287,
+    "first_chapter": 1,
+    "by_chapter": [
+     246,
+     27,
+     2,
+     1,
+     3,
+     3,
+     1,
+     1,
+     2,
+     1
+    ]
+   },
+   {
+    "id": "Bacon",
+    "mentions": 245,
+    "first_chapter": 5,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     0,
+     71,
+     129,
+     35,
+     2,
+     0,
+     8
+    ]
+   },
+   {
+    "id": "Anapol",
+    "mentions": 243,
+    "first_chapter": 1,
+    "by_chapter": [
+     1,
+     55,
+     70,
+     24,
+     40,
+     27,
+     0,
+     11,
+     3,
+     12
+    ]
+   },
+   {
+    "id": "Kornblum",
+    "mentions": 200,
+    "first_chapter": 1,
+    "by_chapter": [
+     142,
+     10,
+     0,
+     0,
+     9,
+     0,
+     3,
+     1,
+     24,
+     11
+    ]
+   },
+   {
+    "id": "Kavalier",
+    "mentions": 182,
+    "first_chapter": 1,
+    "by_chapter": [
+     33,
+     11,
+     22,
+     30,
+     24,
+     10,
+     10,
+     22,
+     8,
+     12
+    ]
+   },
+   {
+    "id": "Escapist",
+    "mentions": 164,
+    "first_chapter": 1,
+    "by_chapter": [
+     2,
+     3,
+     34,
+     16,
+     27,
+     33,
+     5,
+     20,
+     6,
+     18
+    ]
+   },
+   {
+    "id": "Empire",
+    "mentions": 144,
+    "first_chapter": 1,
+    "by_chapter": [
+     3,
+     12,
+     27,
+     21,
+     16,
+     18,
+     3,
+     15,
+     16,
+     13
+    ]
+   },
+   {
+    "id": "Thomas",
+    "mentions": 142,
+    "first_chapter": 1,
+    "by_chapter": [
+     87,
+     4,
+     7,
+     1,
+     6,
+     5,
+     17,
+     5,
+     1,
+     9
+    ]
+   }
+  ],
+  "edges": [
+   {
+    "a": "Joe",
+    "b": "Sammy",
+    "w": 219
+   },
+   {
+    "a": "Joe",
+    "b": "Rosa",
+    "w": 129
+   },
+   {
+    "a": "Rosa",
+    "b": "Sammy",
+    "w": 101
+   },
+   {
+    "a": "Joe",
+    "b": "Kavalier",
+    "w": 93
+   },
+   {
+    "a": "Escapist",
+    "b": "Joe",
+    "w": 79
+   },
+   {
+    "a": "Empire",
+    "b": "Joe",
+    "w": 78
+   },
+   {
+    "a": "Anapol",
+    "b": "Joe",
+    "w": 74
+   },
+   {
+    "a": "Kavalier",
+    "b": "Sammy",
+    "w": 71
+   },
+   {
+    "a": "Escapist",
+    "b": "Sammy",
+    "w": 66
+   },
+   {
+    "a": "Joe",
+    "b": "Tommy",
+    "w": 66
+   },
+   {
+    "a": "Anapol",
+    "b": "Sammy",
+    "w": 64
+   },
+   {
+    "a": "Bacon",
+    "b": "Sammy",
+    "w": 56
+   },
+   {
+    "a": "Empire",
+    "b": "Sammy",
+    "w": 54
+   },
+   {
+    "a": "Josef",
+    "b": "Kornblum",
+    "w": 44
+   },
+   {
+    "a": "Sammy",
+    "b": "Tommy",
+    "w": 44
+   },
+   {
+    "a": "Rosa",
+    "b": "Tommy",
+    "w": 44
+   },
+   {
+    "a": "Anapol",
+    "b": "Empire",
+    "w": 39
+   },
+   {
+    "a": "Escapist",
+    "b": "Kavalier",
+    "w": 37
+   },
+   {
+    "a": "Empire",
+    "b": "Escapist",
+    "w": 36
+   },
+   {
+    "a": "Empire",
+    "b": "Kavalier",
+    "w": 33
+   },
+   {
+    "a": "Joe",
+    "b": "Thomas",
+    "w": 33
+   },
+   {
+    "a": "Josef",
+    "b": "Kavalier",
+    "w": 32
+   },
+   {
+    "a": "Anapol",
+    "b": "Escapist",
+    "w": 31
+   },
+   {
+    "a": "Anapol",
+    "b": "Kavalier",
+    "w": 30
+   },
+   {
+    "a": "Josef",
+    "b": "Thomas",
+    "w": 24
+   },
+   {
+    "a": "Empire",
+    "b": "Rosa",
+    "w": 24
+   },
+   {
+    "a": "Bacon",
+    "b": "Joe",
+    "w": 24
+   },
+   {
+    "a": "Empire",
+    "b": "Tommy",
+    "w": 24
+   },
+   {
+    "a": "Joe",
+    "b": "Kornblum",
+    "w": 23
+   },
+   {
+    "a": "Kavalier",
+    "b": "Rosa",
+    "w": 22
+   },
+   {
+    "a": "Josef",
+    "b": "Sammy",
+    "w": 20
+   },
+   {
+    "a": "Rosa",
+    "b": "Thomas",
+    "w": 20
+   },
+   {
+    "a": "Kavalier",
+    "b": "Thomas",
+    "w": 18
+   },
+   {
+    "a": "Kornblum",
+    "b": "Thomas",
+    "w": 18
+   },
+   {
+    "a": "Bacon",
+    "b": "Escapist",
+    "w": 17
+   },
+   {
+    "a": "Bacon",
+    "b": "Rosa",
+    "w": 17
+   },
+   {
+    "a": "Escapist",
+    "b": "Rosa",
+    "w": 16
+   },
+   {
+    "a": "Escapist",
+    "b": "Tommy",
+    "w": 14
+   },
+   {
+    "a": "Sammy",
+    "b": "Thomas",
+    "w": 12
+   },
+   {
+    "a": "Kavalier",
+    "b": "Tommy",
+    "w": 12
+   },
+   {
+    "a": "Kavalier",
+    "b": "Kornblum",
+    "w": 11
+   },
+   {
+    "a": "Joe",
+    "b": "Josef",
+    "w": 11
+   },
+   {
+    "a": "Kornblum",
+    "b": "Rosa",
+    "w": 11
+   },
+   {
+    "a": "Empire",
+    "b": "Kornblum",
+    "w": 9
+   },
+   {
+    "a": "Kornblum",
+    "b": "Tommy",
+    "w": 9
+   },
+   {
+    "a": "Kornblum",
+    "b": "Sammy",
+    "w": 8
+   },
+   {
+    "a": "Bacon",
+    "b": "Kavalier",
+    "w": 8
+   },
+   {
+    "a": "Empire",
+    "b": "Josef",
+    "w": 7
+   },
+   {
+    "a": "Empire",
+    "b": "Thomas",
+    "w": 6
+   },
+   {
+    "a": "Josef",
+    "b": "Rosa",
+    "w": 6
+   },
+   {
+    "a": "Anapol",
+    "b": "Rosa",
+    "w": 6
+   },
+   {
+    "a": "Josef",
+    "b": "Tommy",
+    "w": 5
+   },
+   {
+    "a": "Bacon",
+    "b": "Empire",
+    "w": 5
+   },
+   {
+    "a": "Escapist",
+    "b": "Josef",
+    "w": 4
+   },
+   {
+    "a": "Thomas",
+    "b": "Tommy",
+    "w": 4
+   },
+   {
+    "a": "Bacon",
+    "b": "Tommy",
+    "w": 4
+   },
+   {
+    "a": "Anapol",
+    "b": "Josef",
+    "w": 3
+   },
+   {
+    "a": "Escapist",
+    "b": "Kornblum",
+    "w": 3
+   },
+   {
+    "a": "Anapol",
+    "b": "Bacon",
+    "w": 3
+   },
+   {
+    "a": "Bacon",
+    "b": "Thomas",
+    "w": 3
+   },
+   {
+    "a": "Anapol",
+    "b": "Tommy",
+    "w": 3
+   }
+  ],
+  "slices": 10,
+  "method": "The most-named proper nouns in HathiTrust's per-page word counts (can include places). Two are linked when named on the same page 3+ times. Columns are tenths of the book."
+ }
+}

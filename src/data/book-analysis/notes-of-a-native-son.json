@@ -1,0 +1,647 @@
+{
+ "slug": "notes-of-a-native-son",
+ "source": {
+  "name": "HathiTrust",
+  "id": "mdp.39015000361173",
+  "title": "Notes of a native son.",
+  "url": "https://babel.hathitrust.org/cgi/pt?id=mdp.39015000361173",
+  "edition": "1955"
+ },
+ "method": "word-counts",
+ "auto": true,
+ "role": "page",
+ "label": null,
+ "words": 51179,
+ "sentences": 1861,
+ "pages": 196,
+ "hours_silent": 3.4,
+ "hours_aloud": 5.7,
+ "difficulty": {
+  "fk_grade": 12.3,
+  "words_per_sentence": 27.5,
+  "median_sentence": null,
+  "long_sentence_share": null,
+  "syllables_per_word": 1.46
+ },
+ "dialogue_share": null,
+ "generated": "2026-12-10",
+ "vocabulary": {
+  "unique_words": 6391,
+  "ttr_1000": 0.419,
+  "rare_share": 0.0255,
+  "distinctive": [
+   {
+    "w": "scarcely",
+    "n": 20
+   },
+   {
+    "w": "inescapable",
+    "n": 8
+   },
+   {
+    "w": "perpetually",
+    "n": 10
+   },
+   {
+    "w": "bewildered",
+    "n": 8
+   },
+   {
+    "w": "bitterness",
+    "n": 16
+   },
+   {
+    "w": "policemen",
+    "n": 16
+   },
+   {
+    "w": "nigger",
+    "n": 10
+   },
+   {
+    "w": "quartet",
+    "n": 12
+   },
+   {
+    "w": "ghetto",
+    "n": 14
+   },
+   {
+    "w": "endured",
+    "n": 10
+   },
+   {
+    "w": "oppressed",
+    "n": 9
+   },
+   {
+    "w": "frightened",
+    "n": 12
+   },
+   {
+    "w": "necessity",
+    "n": 17
+   },
+   {
+    "w": "betrayed",
+    "n": 12
+   },
+   {
+    "w": "hatred",
+    "n": 22
+   },
+   {
+    "w": "peculiar",
+    "n": 9
+   },
+   {
+    "w": "vengeance",
+    "n": 9
+   },
+   {
+    "w": "contempt",
+    "n": 9
+   },
+   {
+    "w": "rage",
+    "n": 18
+   },
+   {
+    "w": "virtue",
+    "n": 12
+   },
+   {
+    "w": "innocence",
+    "n": 8
+   },
+   {
+    "w": "bitter",
+    "n": 19
+   },
+   {
+    "w": "confronted",
+    "n": 8
+   },
+   {
+    "w": "whites",
+    "n": 12
+   }
+  ],
+  "words_to_know": [
+   {
+    "w": "perpetually",
+    "n": 10
+   },
+   {
+    "w": "inescapable",
+    "n": 8
+   },
+   {
+    "w": "bewildered",
+    "n": 8
+   },
+   {
+    "w": "hurled",
+    "n": 7
+   },
+   {
+    "w": "despised",
+    "n": 7
+   },
+   {
+    "w": "countrymen",
+    "n": 7
+   },
+   {
+    "w": "blackness",
+    "n": 7
+   },
+   {
+    "w": "alienation",
+    "n": 7
+   },
+   {
+    "w": "quartets",
+    "n": 6
+   },
+   {
+    "w": "improbable",
+    "n": 6
+   },
+   {
+    "w": "casket",
+    "n": 6
+   },
+   {
+    "w": "astonishment",
+    "n": 6
+   },
+   {
+    "w": "uneasiness",
+    "n": 5
+   },
+   {
+    "w": "intolerable",
+    "n": 5
+   },
+   {
+    "w": "helplessly",
+    "n": 5
+   },
+   {
+    "w": "handcuffed",
+    "n": 5
+   },
+   {
+    "w": "ciphers",
+    "n": 5
+   },
+   {
+    "w": "amoral",
+    "n": 5
+   },
+   {
+    "w": "sharpies",
+    "n": 4
+   },
+   {
+    "w": "sentimentality",
+    "n": 4
+   },
+   {
+    "w": "resolutely",
+    "n": 4
+   },
+   {
+    "w": "precarious",
+    "n": 4
+   },
+   {
+    "w": "ludicrously",
+    "n": 4
+   },
+   {
+    "w": "kinsmen",
+    "n": 4
+   },
+   {
+    "w": "insofar",
+    "n": 4
+   },
+   {
+    "w": "impossibility",
+    "n": 4
+   },
+   {
+    "w": "glories",
+    "n": 4
+   },
+   {
+    "w": "faintest",
+    "n": 4
+   },
+   {
+    "w": "exasperating",
+    "n": 4
+   },
+   {
+    "w": "denominator",
+    "n": 4
+   }
+  ]
+ },
+ "arc": {
+  "points": [
+   2.247,
+   2.106,
+   1.884,
+   1.633,
+   1.389,
+   1.061,
+   0.668,
+   0.322,
+   -0.081,
+   -0.458,
+   -0.755,
+   -0.959,
+   -1.094,
+   -1.176,
+   -1.276,
+   -1.332,
+   -1.389,
+   -1.453,
+   -1.504,
+   -1.537,
+   -1.533,
+   -1.463,
+   -1.371,
+   -1.246,
+   -1.049,
+   -0.841,
+   -0.628,
+   -0.453,
+   -0.359,
+   -0.285,
+   -0.26,
+   -0.256,
+   -0.226,
+   -0.19,
+   -0.122,
+   0.036,
+   0.258,
+   0.543,
+   0.789,
+   1.083,
+   1.337,
+   1.492,
+   1.53,
+   1.529,
+   1.384,
+   1.204,
+   1.008,
+   0.789,
+   0.42,
+   0.104,
+   -0.143,
+   -0.384,
+   -0.65,
+   -0.833,
+   -1.022,
+   -1.198,
+   -1.293,
+   -1.246,
+   -1.192,
+   -1.136,
+   -1.012,
+   -0.85,
+   -0.62,
+   -0.332,
+   -0.026,
+   0.279,
+   0.587,
+   0.874,
+   1.111,
+   1.307,
+   1.491,
+   1.566,
+   1.556,
+   1.493,
+   1.363,
+   1.1,
+   0.795,
+   0.558,
+   0.363,
+   0.1,
+   -0.136,
+   -0.255,
+   -0.299,
+   -0.275,
+   -0.123,
+   0.042,
+   0.2,
+   0.326,
+   0.461,
+   0.591,
+   0.558,
+   0.43,
+   0.225,
+   -0.083,
+   -0.342,
+   -0.685,
+   -0.888,
+   -1.079,
+   -1.31,
+   -1.484
+  ],
+  "chapter_marks": [],
+  "method": "VADER word sentiment on each page's word counts (no text), 100 equal slices, smoothed, z-scored"
+ },
+ "cast": {
+  "nodes": [
+   {
+    "id": "Negro",
+    "mentions": 224,
+    "first_chapter": 1,
+    "by_chapter": [
+     24,
+     34,
+     28,
+     75,
+     12,
+     10,
+     21,
+     0,
+     1,
+     19
+    ]
+   },
+   {
+    "id": "Paris",
+    "mentions": 62,
+    "first_chapter": 1,
+    "by_chapter": [
+     7,
+     0,
+     0,
+     0,
+     0,
+     0,
+     14,
+     31,
+     10,
+     0
+    ]
+   },
+   {
+    "id": "Harlem",
+    "mentions": 42,
+    "first_chapter": 1,
+    "by_chapter": [
+     7,
+     0,
+     5,
+     12,
+     5,
+     4,
+     8,
+     0,
+     1,
+     0
+    ]
+   },
+   {
+    "id": "America",
+    "mentions": 38,
+    "first_chapter": 1,
+    "by_chapter": [
+     5,
+     10,
+     3,
+     2,
+     1,
+     0,
+     4,
+     3,
+     0,
+     10
+    ]
+   },
+   {
+    "id": "Carmen",
+    "mentions": 35,
+    "first_chapter": 1,
+    "by_chapter": [
+     4,
+     0,
+     31,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "id": "Jew",
+    "mentions": 26,
+    "first_chapter": 2,
+    "by_chapter": [
+     0,
+     1,
+     0,
+     25,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "id": "York",
+    "mentions": 23,
+    "first_chapter": 2,
+    "by_chapter": [
+     0,
+     1,
+     0,
+     1,
+     6,
+     3,
+     1,
+     3,
+     7,
+     1
+    ]
+   },
+   {
+    "id": "Europe",
+    "mentions": 20,
+    "first_chapter": 1,
+    "by_chapter": [
+     1,
+     0,
+     0,
+     1,
+     0,
+     0,
+     2,
+     8,
+     0,
+     8
+    ]
+   },
+   {
+    "id": "Warde",
+    "mentions": 16,
+    "first_chapter": 5,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     0,
+     16,
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "id": "Jones",
+    "mentions": 15,
+    "first_chapter": 1,
+    "by_chapter": [
+     4,
+     0,
+     11,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   }
+  ],
+  "edges": [
+   {
+    "a": "America",
+    "b": "Negro",
+    "w": 23
+   },
+   {
+    "a": "Harlem",
+    "b": "Negro",
+    "w": 17
+   },
+   {
+    "a": "Carmen",
+    "b": "Jones",
+    "w": 10
+   },
+   {
+    "a": "Negro",
+    "b": "Paris",
+    "w": 8
+   },
+   {
+    "a": "Jew",
+    "b": "Negro",
+    "w": 8
+   },
+   {
+    "a": "Carmen",
+    "b": "Negro",
+    "w": 7
+   },
+   {
+    "a": "Europe",
+    "b": "Paris",
+    "w": 7
+   },
+   {
+    "a": "Jones",
+    "b": "Negro",
+    "w": 6
+   },
+   {
+    "a": "Negro",
+    "b": "Warde",
+    "w": 6
+   },
+   {
+    "a": "Paris",
+    "b": "York",
+    "w": 6
+   },
+   {
+    "a": "Harlem",
+    "b": "Paris",
+    "w": 5
+   },
+   {
+    "a": "Europe",
+    "b": "Negro",
+    "w": 5
+   },
+   {
+    "a": "America",
+    "b": "Europe",
+    "w": 5
+   },
+   {
+    "a": "Carmen",
+    "b": "Paris",
+    "w": 4
+   },
+   {
+    "a": "Jones",
+    "b": "Paris",
+    "w": 4
+   },
+   {
+    "a": "Carmen",
+    "b": "Harlem",
+    "w": 4
+   },
+   {
+    "a": "Harlem",
+    "b": "Jones",
+    "w": 4
+   },
+   {
+    "a": "Negro",
+    "b": "York",
+    "w": 4
+   },
+   {
+    "a": "Harlem",
+    "b": "Jew",
+    "w": 4
+   },
+   {
+    "a": "America",
+    "b": "Paris",
+    "w": 4
+   },
+   {
+    "a": "Harlem",
+    "b": "Warde",
+    "w": 3
+   },
+   {
+    "a": "Warde",
+    "b": "York",
+    "w": 3
+   }
+  ],
+  "slices": 10,
+  "method": "The most-named proper nouns in HathiTrust's per-page word counts (can include places). Two are linked when named on the same page 3+ times. Columns are tenths of the book."
+ }
+}

@@ -1,0 +1,955 @@
+{
+ "slug": "crime-and-punishment",
+ "source": {
+  "name": "Project Gutenberg",
+  "id": 2554,
+  "title": "Crime and Punishment",
+  "url": "https://www.gutenberg.org/ebooks/2554"
+ },
+ "method": "full-text",
+ "auto": true,
+ "role": "page",
+ "label": null,
+ "words": 204496,
+ "sentences": 14600,
+ "hours_silent": 13.6,
+ "hours_aloud": 22.7,
+ "difficulty": {
+  "fk_grade": 6.2,
+  "words_per_sentence": 14.0,
+  "median_sentence": 11.0,
+  "long_sentence_share": 0.04,
+  "syllables_per_word": 1.38
+ },
+ "sentence_hist": [
+  0.2278,
+  0.2701,
+  0.1761,
+  0.1136,
+  0.0777,
+  0.0475,
+  0.0497,
+  0.021,
+  0.0164
+ ],
+ "dialogue_share": 0.4,
+ "generated": "2026-12-10",
+ "vocabulary": {
+  "unique_words": 9487,
+  "ttr_1000": 0.402,
+  "rare_share": 0.0439,
+  "distinctive": [
+   {
+    "w": "copecks",
+    "n": 36
+   },
+   {
+    "w": "inquiringly",
+    "n": 10
+   },
+   {
+    "w": "irritably",
+    "n": 15
+   },
+   {
+    "w": "rouble",
+    "n": 34
+   },
+   {
+    "w": "roubles",
+    "n": 95
+   },
+   {
+    "w": "fianc",
+    "n": 8
+   },
+   {
+    "w": "gloomily",
+    "n": 11
+   },
+   {
+    "w": "inquisitively",
+    "n": 8
+   },
+   {
+    "w": "lodgers",
+    "n": 19
+   },
+   {
+    "w": "vexation",
+    "n": 11
+   },
+   {
+    "w": "waked",
+    "n": 13
+   },
+   {
+    "w": "timidly",
+    "n": 23
+   },
+   {
+    "w": "disconcerted",
+    "n": 11
+   },
+   {
+    "w": "muttered",
+    "n": 67
+   },
+   {
+    "w": "uneasily",
+    "n": 18
+   },
+   {
+    "w": "consumptive",
+    "n": 8
+   },
+   {
+    "w": "contemptuously",
+    "n": 10
+   },
+   {
+    "w": "perplexity",
+    "n": 10
+   },
+   {
+    "w": "pawnbroker",
+    "n": 14
+   },
+   {
+    "w": "landlady",
+    "n": 55
+   },
+   {
+    "w": "gazed",
+    "n": 43
+   },
+   {
+    "w": "recollected",
+    "n": 8
+   },
+   {
+    "w": "ironical",
+    "n": 8
+   },
+   {
+    "w": "attentively",
+    "n": 20
+   }
+  ],
+  "words_to_know": [
+   {
+    "w": "roubles",
+    "n": 95
+   },
+   {
+    "w": "muttered",
+    "n": 67
+   },
+   {
+    "w": "landlady",
+    "n": 55
+   },
+   {
+    "w": "gazed",
+    "n": 43
+   },
+   {
+    "w": "intently",
+    "n": 39
+   },
+   {
+    "w": "trembling",
+    "n": 38
+   },
+   {
+    "w": "rouble",
+    "n": 34
+   },
+   {
+    "w": "fancied",
+    "n": 33
+   },
+   {
+    "w": "hurriedly",
+    "n": 31
+   },
+   {
+    "w": "delirium",
+    "n": 31
+   },
+   {
+    "w": "paces",
+    "n": 29
+   },
+   {
+    "w": "delirious",
+    "n": 29
+   },
+   {
+    "w": "lodgings",
+    "n": 27
+   },
+   {
+    "w": "timidly",
+    "n": 23
+   },
+   {
+    "w": "feverish",
+    "n": 20
+   },
+   {
+    "w": "attentively",
+    "n": 20
+   },
+   {
+    "w": "lodgers",
+    "n": 19
+   },
+   {
+    "w": "gazing",
+    "n": 19
+   },
+   {
+    "w": "uttered",
+    "n": 18
+   },
+   {
+    "w": "uneasily",
+    "n": 18
+   },
+   {
+    "w": "flushed",
+    "n": 18
+   },
+   {
+    "w": "uneasiness",
+    "n": 17
+   },
+   {
+    "w": "hastened",
+    "n": 17
+   },
+   {
+    "w": "betrothed",
+    "n": 17
+   },
+   {
+    "w": "trembled",
+    "n": 16
+   },
+   {
+    "w": "reckoning",
+    "n": 16
+   },
+   {
+    "w": "impatience",
+    "n": 16
+   },
+   {
+    "w": "frowning",
+    "n": 16
+   },
+   {
+    "w": "contemptible",
+    "n": 16
+   },
+   {
+    "w": "shawl",
+    "n": 15
+   }
+  ]
+ },
+ "chapters": [
+  {
+   "n": 1,
+   "label": "PART VI",
+   "title": "CHAPTER I",
+   "words": 42722,
+   "aloud_min": 285,
+   "silent_min": 171
+  },
+  {
+   "n": 2,
+   "label": "PART I",
+   "title": "CHAPTER I",
+   "words": 35604,
+   "aloud_min": 237,
+   "silent_min": 142
+  },
+  {
+   "n": 3,
+   "label": "PART II",
+   "title": "CHAPTER I",
+   "words": 38997,
+   "aloud_min": 260,
+   "silent_min": 156
+  },
+  {
+   "n": 4,
+   "label": "PART III",
+   "title": "CHAPTER I",
+   "words": 30181,
+   "aloud_min": 201,
+   "silent_min": 121
+  },
+  {
+   "n": 5,
+   "label": "PART IV",
+   "title": "CHAPTER I",
+   "words": 28534,
+   "aloud_min": 190,
+   "silent_min": 114
+  },
+  {
+   "n": 6,
+   "label": "PART V",
+   "title": "CHAPTER I",
+   "words": 28458,
+   "aloud_min": 190,
+   "silent_min": 114
+  }
+ ],
+ "first_line": "A strange period began for Raskolnikov: it was as though a fog had fallen upon him and wrapped him in a dreary solitude from which there was no escape.",
+ "arc": {
+  "points": [
+   1.14,
+   1.223,
+   1.291,
+   1.311,
+   1.344,
+   1.441,
+   1.414,
+   1.312,
+   1.211,
+   0.987,
+   0.726,
+   0.371,
+   0.023,
+   -0.366,
+   -0.714,
+   -1.021,
+   -1.187,
+   -1.325,
+   -1.403,
+   -1.359,
+   -1.016,
+   -0.548,
+   -0.074,
+   0.402,
+   0.834,
+   1.211,
+   1.557,
+   1.859,
+   2.038,
+   1.845,
+   1.412,
+   1.001,
+   0.589,
+   0.245,
+   -0.145,
+   -0.504,
+   -0.766,
+   -0.943,
+   -0.932,
+   -0.774,
+   -0.606,
+   -0.472,
+   -0.358,
+   -0.2,
+   -0.055,
+   -0.002,
+   -0.037,
+   -0.148,
+   -0.173,
+   -0.232,
+   -0.272,
+   -0.242,
+   -0.253,
+   -0.236,
+   -0.134,
+   0.046,
+   0.33,
+   0.474,
+   0.66,
+   0.805,
+   0.823,
+   0.883,
+   0.883,
+   0.788,
+   0.666,
+   0.47,
+   0.316,
+   0.139,
+   0.034,
+   0.03,
+   0.004,
+   0.014,
+   0.073,
+   0.052,
+   0.072,
+   0.075,
+   0.049,
+   -0.028,
+   -0.181,
+   -0.306,
+   -0.354,
+   -0.335,
+   -0.188,
+   -0.057,
+   0.059,
+   0.215,
+   0.332,
+   0.427,
+   0.413,
+   0.244,
+   -0.06,
+   -0.462,
+   -0.923,
+   -1.367,
+   -1.856,
+   -2.249,
+   -2.517,
+   -2.75,
+   -2.943,
+   -3.086
+  ],
+  "chapter_marks": [
+   0.0,
+   20.89,
+   38.3,
+   57.37,
+   72.13,
+   86.08
+  ],
+  "method": "VADER sentence sentiment, 100 equal slices, smoothed, z-scored"
+ },
+ "cast": {
+  "nodes": [
+   {
+    "id": "Raskolnikov",
+    "mentions": 784,
+    "first_chapter": 1,
+    "by_chapter": [
+     150,
+     75,
+     202,
+     143,
+     150,
+     64
+    ]
+   },
+   {
+    "id": "Sonia",
+    "mentions": 402,
+    "first_chapter": 1,
+    "by_chapter": [
+     73,
+     24,
+     11,
+     32,
+     63,
+     199
+    ]
+   },
+   {
+    "id": "Razumihin",
+    "mentions": 347,
+    "first_chapter": 1,
+    "by_chapter": [
+     48,
+     14,
+     105,
+     140,
+     37,
+     3
+    ]
+   },
+   {
+    "id": "Dounia",
+    "mentions": 325,
+    "first_chapter": 1,
+    "by_chapter": [
+     97,
+     76,
+     2,
+     84,
+     54,
+     12
+    ]
+   },
+   {
+    "id": "Ivanovna",
+    "mentions": 304,
+    "first_chapter": 1,
+    "by_chapter": [
+     10,
+     36,
+     48,
+     12,
+     16,
+     182
+    ]
+   },
+   {
+    "id": "Petrovitch",
+    "mentions": 287,
+    "first_chapter": 1,
+    "by_chapter": [
+     25,
+     13,
+     49,
+     46,
+     68,
+     86
+    ]
+   },
+   {
+    "id": "Katerina",
+    "mentions": 216,
+    "first_chapter": 1,
+    "by_chapter": [
+     9,
+     21,
+     36,
+     9,
+     14,
+     127
+    ]
+   },
+   {
+    "id": "Porfiry",
+    "mentions": 206,
+    "first_chapter": 1,
+    "by_chapter": [
+     53,
+     0,
+     4,
+     62,
+     87,
+     0
+    ]
+   },
+   {
+    "id": "Pyotr",
+    "mentions": 173,
+    "first_chapter": 2,
+    "by_chapter": [
+     0,
+     13,
+     24,
+     21,
+     29,
+     86
+    ]
+   },
+   {
+    "id": "Rodya",
+    "mentions": 127,
+    "first_chapter": 1,
+    "by_chapter": [
+     27,
+     18,
+     18,
+     46,
+     18,
+     0
+    ]
+   },
+   {
+    "id": "Alexandrovna",
+    "mentions": 123,
+    "first_chapter": 1,
+    "by_chapter": [
+     13,
+     0,
+     1,
+     75,
+     34,
+     0
+    ]
+   },
+   {
+    "id": "Pulcheria",
+    "mentions": 123,
+    "first_chapter": 1,
+    "by_chapter": [
+     13,
+     0,
+     1,
+     75,
+     34,
+     0
+    ]
+   },
+   {
+    "id": "Romanovna",
+    "mentions": 115,
+    "first_chapter": 1,
+    "by_chapter": [
+     34,
+     1,
+     0,
+     49,
+     29,
+     2
+    ]
+   },
+   {
+    "id": "Avdotya",
+    "mentions": 115,
+    "first_chapter": 1,
+    "by_chapter": [
+     34,
+     1,
+     0,
+     49,
+     29,
+     2
+    ]
+   }
+  ],
+  "edges": [
+   {
+    "a": "Ivanovna",
+    "b": "Katerina",
+    "w": 138
+   },
+   {
+    "a": "Petrovitch",
+    "b": "Pyotr",
+    "w": 122
+   },
+   {
+    "a": "Alexandrovna",
+    "b": "Pulcheria",
+    "w": 112
+   },
+   {
+    "a": "Raskolnikov",
+    "b": "Razumihin",
+    "w": 84
+   },
+   {
+    "a": "Avdotya",
+    "b": "Romanovna",
+    "w": 83
+   },
+   {
+    "a": "Petrovitch",
+    "b": "Porfiry",
+    "w": 74
+   },
+   {
+    "a": "Porfiry",
+    "b": "Raskolnikov",
+    "w": 66
+   },
+   {
+    "a": "Petrovitch",
+    "b": "Raskolnikov",
+    "w": 64
+   },
+   {
+    "a": "Raskolnikov",
+    "b": "Sonia",
+    "w": 55
+   },
+   {
+    "a": "Ivanovna",
+    "b": "Sonia",
+    "w": 47
+   },
+   {
+    "a": "Katerina",
+    "b": "Sonia",
+    "w": 46
+   },
+   {
+    "a": "Ivanovna",
+    "b": "Raskolnikov",
+    "w": 39
+   },
+   {
+    "a": "Alexandrovna",
+    "b": "Dounia",
+    "w": 35
+   },
+   {
+    "a": "Dounia",
+    "b": "Pulcheria",
+    "w": 35
+   },
+   {
+    "a": "Katerina",
+    "b": "Raskolnikov",
+    "w": 33
+   },
+   {
+    "a": "Dounia",
+    "b": "Rodya",
+    "w": 31
+   },
+   {
+    "a": "Dounia",
+    "b": "Raskolnikov",
+    "w": 29
+   },
+   {
+    "a": "Alexandrovna",
+    "b": "Rodya",
+    "w": 28
+   },
+   {
+    "a": "Pulcheria",
+    "b": "Rodya",
+    "w": 28
+   },
+   {
+    "a": "Alexandrovna",
+    "b": "Razumihin",
+    "w": 28
+   },
+   {
+    "a": "Pulcheria",
+    "b": "Razumihin",
+    "w": 28
+   },
+   {
+    "a": "Porfiry",
+    "b": "Razumihin",
+    "w": 27
+   },
+   {
+    "a": "Dounia",
+    "b": "Petrovitch",
+    "w": 26
+   },
+   {
+    "a": "Dounia",
+    "b": "Pyotr",
+    "w": 25
+   },
+   {
+    "a": "Dounia",
+    "b": "Razumihin",
+    "w": 23
+   },
+   {
+    "a": "Pyotr",
+    "b": "Raskolnikov",
+    "w": 23
+   },
+   {
+    "a": "Petrovitch",
+    "b": "Razumihin",
+    "w": 22
+   },
+   {
+    "a": "Razumihin",
+    "b": "Romanovna",
+    "w": 21
+   },
+   {
+    "a": "Avdotya",
+    "b": "Razumihin",
+    "w": 21
+   },
+   {
+    "a": "Alexandrovna",
+    "b": "Raskolnikov",
+    "w": 19
+   },
+   {
+    "a": "Pulcheria",
+    "b": "Raskolnikov",
+    "w": 19
+   },
+   {
+    "a": "Petrovitch",
+    "b": "Sonia",
+    "w": 19
+   },
+   {
+    "a": "Ivanovna",
+    "b": "Petrovitch",
+    "w": 19
+   },
+   {
+    "a": "Ivanovna",
+    "b": "Pyotr",
+    "w": 18
+   },
+   {
+    "a": "Pyotr",
+    "b": "Sonia",
+    "w": 18
+   },
+   {
+    "a": "Katerina",
+    "b": "Petrovitch",
+    "w": 16
+   },
+   {
+    "a": "Katerina",
+    "b": "Pyotr",
+    "w": 16
+   },
+   {
+    "a": "Alexandrovna",
+    "b": "Petrovitch",
+    "w": 15
+   },
+   {
+    "a": "Petrovitch",
+    "b": "Pulcheria",
+    "w": 15
+   },
+   {
+    "a": "Alexandrovna",
+    "b": "Pyotr",
+    "w": 15
+   },
+   {
+    "a": "Pulcheria",
+    "b": "Pyotr",
+    "w": 15
+   },
+   {
+    "a": "Dounia",
+    "b": "Sonia",
+    "w": 13
+   },
+   {
+    "a": "Razumihin",
+    "b": "Rodya",
+    "w": 12
+   },
+   {
+    "a": "Alexandrovna",
+    "b": "Romanovna",
+    "w": 11
+   },
+   {
+    "a": "Pulcheria",
+    "b": "Romanovna",
+    "w": 11
+   },
+   {
+    "a": "Alexandrovna",
+    "b": "Avdotya",
+    "w": 11
+   },
+   {
+    "a": "Avdotya",
+    "b": "Pulcheria",
+    "w": 11
+   },
+   {
+    "a": "Raskolnikov",
+    "b": "Rodya",
+    "w": 11
+   },
+   {
+    "a": "Petrovitch",
+    "b": "Rodya",
+    "w": 11
+   },
+   {
+    "a": "Pyotr",
+    "b": "Razumihin",
+    "w": 11
+   },
+   {
+    "a": "Pyotr",
+    "b": "Rodya",
+    "w": 10
+   },
+   {
+    "a": "Razumihin",
+    "b": "Sonia",
+    "w": 9
+   },
+   {
+    "a": "Petrovitch",
+    "b": "Romanovna",
+    "w": 9
+   },
+   {
+    "a": "Avdotya",
+    "b": "Petrovitch",
+    "w": 9
+   },
+   {
+    "a": "Pyotr",
+    "b": "Romanovna",
+    "w": 9
+   },
+   {
+    "a": "Avdotya",
+    "b": "Pyotr",
+    "w": 9
+   },
+   {
+    "a": "Dounia",
+    "b": "Romanovna",
+    "w": 7
+   },
+   {
+    "a": "Avdotya",
+    "b": "Dounia",
+    "w": 7
+   },
+   {
+    "a": "Raskolnikov",
+    "b": "Romanovna",
+    "w": 7
+   },
+   {
+    "a": "Avdotya",
+    "b": "Raskolnikov",
+    "w": 7
+   },
+   {
+    "a": "Rodya",
+    "b": "Romanovna",
+    "w": 7
+   },
+   {
+    "a": "Avdotya",
+    "b": "Rodya",
+    "w": 7
+   },
+   {
+    "a": "Porfiry",
+    "b": "Sonia",
+    "w": 4
+   },
+   {
+    "a": "Dounia",
+    "b": "Porfiry",
+    "w": 4
+   },
+   {
+    "a": "Rodya",
+    "b": "Sonia",
+    "w": 3
+   },
+   {
+    "a": "Alexandrovna",
+    "b": "Sonia",
+    "w": 3
+   },
+   {
+    "a": "Pulcheria",
+    "b": "Sonia",
+    "w": 3
+   },
+   {
+    "a": "Ivanovna",
+    "b": "Razumihin",
+    "w": 2
+   }
+  ],
+  "method": "Name mentions; two characters are linked when named in the same paragraph (2+ times). Names found automatically: the most-named capitalised words, which can include places."
+ }
+}

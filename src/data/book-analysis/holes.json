@@ -1,0 +1,771 @@
+{
+ "slug": "holes",
+ "source": {
+  "name": "HathiTrust",
+  "id": "mdp.39015045993188",
+  "title": "Holes /",
+  "url": "https://babel.hathitrust.org/cgi/pt?id=mdp.39015045993188",
+  "edition": "1998"
+ },
+ "method": "word-counts",
+ "auto": true,
+ "role": "page",
+ "label": null,
+ "words": 47712,
+ "sentences": 5123,
+ "pages": 242,
+ "hours_silent": 3.2,
+ "hours_aloud": 5.3,
+ "difficulty": {
+  "fk_grade": 3.1,
+  "words_per_sentence": 9.3,
+  "median_sentence": null,
+  "long_sentence_share": null,
+  "syllables_per_word": 1.28
+ },
+ "dialogue_share": null,
+ "generated": "2026-12-10",
+ "vocabulary": {
+  "unique_words": 3842,
+  "ttr_1000": 0.377,
+  "rare_share": 0.017,
+  "distinctive": [
+   {
+    "w": "sploosh",
+    "n": 13
+   },
+   {
+    "w": "shovel",
+    "n": 110
+   },
+   {
+    "w": "canteens",
+    "n": 9
+   },
+   {
+    "w": "canteen",
+    "n": 47
+   },
+   {
+    "w": "rattlesnake",
+    "n": 13
+   },
+   {
+    "w": "lizards",
+    "n": 26
+   },
+   {
+    "w": "sunflower",
+    "n": 23
+   },
+   {
+    "w": "schoolhouse",
+    "n": 8
+   },
+   {
+    "w": "jars",
+    "n": 27
+   },
+   {
+    "w": "jerked",
+    "n": 8
+   },
+   {
+    "w": "glanced",
+    "n": 13
+   },
+   {
+    "w": "shovels",
+    "n": 8
+   },
+   {
+    "w": "stared",
+    "n": 30
+   },
+   {
+    "w": "suitcase",
+    "n": 26
+   },
+   {
+    "w": "onions",
+    "n": 39
+   },
+   {
+    "w": "dirt",
+    "n": 112
+   },
+   {
+    "w": "counselors",
+    "n": 14
+   },
+   {
+    "w": "sneakers",
+    "n": 20
+   },
+   {
+    "w": "digging",
+    "n": 55
+   },
+   {
+    "w": "lizard",
+    "n": 24
+   },
+   {
+    "w": "campers",
+    "n": 10
+   },
+   {
+    "w": "sack",
+    "n": 45
+   },
+   {
+    "w": "wasteland",
+    "n": 8
+   },
+   {
+    "w": "weeds",
+    "n": 17
+   }
+  ],
+  "words_to_know": [
+   {
+    "w": "canteen",
+    "n": 47
+   },
+   {
+    "w": "lizards",
+    "n": 26
+   },
+   {
+    "w": "rattlesnake",
+    "n": 13
+   },
+   {
+    "w": "glanced",
+    "n": 13
+   },
+   {
+    "w": "campers",
+    "n": 10
+   },
+   {
+    "w": "canteens",
+    "n": 9
+   },
+   {
+    "w": "wasteland",
+    "n": 8
+   },
+   {
+    "w": "shovels",
+    "n": 8
+   },
+   {
+    "w": "schoolhouse",
+    "n": 8
+   },
+   {
+    "w": "jerked",
+    "n": 8
+   },
+   {
+    "w": "crawled",
+    "n": 8
+   },
+   {
+    "w": "scooped",
+    "n": 7
+   },
+   {
+    "w": "wheelbarrow",
+    "n": 6
+   },
+   {
+    "w": "stationery",
+    "n": 6
+   },
+   {
+    "w": "grunted",
+    "n": 6
+   },
+   {
+    "w": "wheelbarrows",
+    "n": 5
+   },
+   {
+    "w": "hurried",
+    "n": 5
+   },
+   {
+    "w": "groaned",
+    "n": 5
+   },
+   {
+    "w": "exclaimed",
+    "n": 5
+   },
+   {
+    "w": "digger",
+    "n": 5
+   },
+   {
+    "w": "delirious",
+    "n": 5
+   },
+   {
+    "w": "burlap",
+    "n": 5
+   },
+   {
+    "w": "tarantula",
+    "n": 4
+   },
+   {
+    "w": "spiced",
+    "n": 4
+   },
+   {
+    "w": "smelly",
+    "n": 4
+   },
+   {
+    "w": "sighed",
+    "n": 4
+   },
+   {
+    "w": "pried",
+    "n": 4
+   },
+   {
+    "w": "poked",
+    "n": 4
+   },
+   {
+    "w": "pitchfork",
+    "n": 4
+   },
+   {
+    "w": "piglet",
+    "n": 4
+   }
+  ]
+ },
+ "arc": {
+  "points": [
+   -1.627,
+   -1.405,
+   -1.183,
+   -0.963,
+   -0.748,
+   -0.47,
+   -0.182,
+   0.184,
+   0.406,
+   0.515,
+   0.66,
+   0.694,
+   0.699,
+   0.539,
+   0.503,
+   0.465,
+   0.476,
+   0.53,
+   0.709,
+   0.749,
+   0.92,
+   1.037,
+   1.307,
+   1.445,
+   1.534,
+   1.367,
+   1.139,
+   0.827,
+   0.584,
+   0.316,
+   0.061,
+   -0.18,
+   -0.312,
+   -0.426,
+   -0.248,
+   -0.001,
+   0.267,
+   0.504,
+   0.686,
+   0.895,
+   1.09,
+   1.214,
+   1.349,
+   1.196,
+   0.933,
+   0.721,
+   0.531,
+   0.375,
+   0.193,
+   -0.086,
+   -0.431,
+   -0.827,
+   -1.031,
+   -1.071,
+   -1.278,
+   -1.502,
+   -1.818,
+   -2.078,
+   -2.165,
+   -2.035,
+   -1.861,
+   -1.794,
+   -1.699,
+   -1.463,
+   -1.145,
+   -0.811,
+   -0.553,
+   -0.425,
+   -0.421,
+   -0.369,
+   -0.145,
+   -0.072,
+   -0.035,
+   -0.122,
+   -0.126,
+   0.024,
+   0.139,
+   0.26,
+   0.227,
+   0.051,
+   -0.109,
+   -0.208,
+   -0.25,
+   -0.317,
+   -0.57,
+   -0.816,
+   -1.027,
+   -1.018,
+   -0.953,
+   -0.753,
+   -0.534,
+   -0.276,
+   0.015,
+   0.405,
+   0.956,
+   1.534,
+   1.781,
+   2.072,
+   2.316,
+   2.536
+  ],
+  "chapter_marks": [],
+  "method": "VADER word sentiment on each page's word counts (no text), 100 equal slices, smoothed, z-scored"
+ },
+ "cast": {
+  "nodes": [
+   {
+    "id": "Stanley",
+    "mentions": 751,
+    "first_chapter": 1,
+    "by_chapter": [
+     117,
+     56,
+     78,
+     87,
+     53,
+     69,
+     59,
+     68,
+     71,
+     93
+    ]
+   },
+   {
+    "id": "Zero",
+    "mentions": 455,
+    "first_chapter": 1,
+    "by_chapter": [
+     4,
+     8,
+     20,
+     25,
+     50,
+     76,
+     72,
+     92,
+     78,
+     30
+    ]
+   },
+   {
+    "id": "Warden",
+    "mentions": 144,
+    "first_chapter": 1,
+    "by_chapter": [
+     4,
+     2,
+     18,
+     36,
+     5,
+     23,
+     11,
+     1,
+     10,
+     34
+    ]
+   },
+   {
+    "id": "Pendanski",
+    "mentions": 139,
+    "first_chapter": 1,
+    "by_chapter": [
+     20,
+     10,
+     48,
+     5,
+     3,
+     24,
+     9,
+     1,
+     10,
+     9
+    ]
+   },
+   {
+    "id": "Zigzag",
+    "mentions": 74,
+    "first_chapter": 1,
+    "by_chapter": [
+     1,
+     2,
+     10,
+     18,
+     2,
+     39,
+     0,
+     0,
+     0,
+     2
+    ]
+   },
+   {
+    "id": "Caveman",
+    "mentions": 59,
+    "first_chapter": 2,
+    "by_chapter": [
+     0,
+     4,
+     20,
+     17,
+     2,
+     12,
+     1,
+     0,
+     0,
+     3
+    ]
+   },
+   {
+    "id": "Squid",
+    "mentions": 56,
+    "first_chapter": 1,
+    "by_chapter": [
+     4,
+     2,
+     18,
+     15,
+     2,
+     10,
+     0,
+     0,
+     0,
+     5
+    ]
+   },
+   {
+    "id": "Sam",
+    "mentions": 55,
+    "first_chapter": 5,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     0,
+     37,
+     2,
+     0,
+     10,
+     0,
+     6
+    ]
+   },
+   {
+    "id": "Armpit",
+    "mentions": 49,
+    "first_chapter": 1,
+    "by_chapter": [
+     5,
+     4,
+     14,
+     14,
+     3,
+     6,
+     0,
+     0,
+     0,
+     3
+    ]
+   },
+   {
+    "id": "Elya",
+    "mentions": 48,
+    "first_chapter": 2,
+    "by_chapter": [
+     0,
+     47,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     1
+    ]
+   },
+   {
+    "id": "Magnet",
+    "mentions": 47,
+    "first_chapter": 1,
+    "by_chapter": [
+     1,
+     5,
+     12,
+     19,
+     3,
+     3,
+     2,
+     0,
+     0,
+     2
+    ]
+   },
+   {
+    "id": "Kate",
+    "mentions": 31,
+    "first_chapter": 1,
+    "by_chapter": [
+     3,
+     0,
+     0,
+     3,
+     2,
+     20,
+     1,
+     0,
+     2,
+     0
+    ]
+   }
+  ],
+  "edges": [
+   {
+    "a": "Stanley",
+    "b": "Zero",
+    "w": 103
+   },
+   {
+    "a": "Stanley",
+    "b": "Warden",
+    "w": 56
+   },
+   {
+    "a": "Pendanski",
+    "b": "Stanley",
+    "w": 50
+   },
+   {
+    "a": "Caveman",
+    "b": "Stanley",
+    "w": 34
+   },
+   {
+    "a": "Pendanski",
+    "b": "Warden",
+    "w": 32
+   },
+   {
+    "a": "Armpit",
+    "b": "Stanley",
+    "w": 32
+   },
+   {
+    "a": "Stanley",
+    "b": "Zigzag",
+    "w": 29
+   },
+   {
+    "a": "Squid",
+    "b": "Stanley",
+    "w": 29
+   },
+   {
+    "a": "Pendanski",
+    "b": "Zero",
+    "w": 28
+   },
+   {
+    "a": "Warden",
+    "b": "Zero",
+    "w": 28
+   },
+   {
+    "a": "Magnet",
+    "b": "Stanley",
+    "w": 26
+   },
+   {
+    "a": "Armpit",
+    "b": "Zigzag",
+    "w": 21
+   },
+   {
+    "a": "Armpit",
+    "b": "Squid",
+    "w": 20
+   },
+   {
+    "a": "Armpit",
+    "b": "Caveman",
+    "w": 19
+   },
+   {
+    "a": "Armpit",
+    "b": "Magnet",
+    "w": 17
+   },
+   {
+    "a": "Zero",
+    "b": "Zigzag",
+    "w": 17
+   },
+   {
+    "a": "Caveman",
+    "b": "Squid",
+    "w": 17
+   },
+   {
+    "a": "Caveman",
+    "b": "Magnet",
+    "w": 17
+   },
+   {
+    "a": "Squid",
+    "b": "Zigzag",
+    "w": 16
+   },
+   {
+    "a": "Caveman",
+    "b": "Warden",
+    "w": 16
+   },
+   {
+    "a": "Magnet",
+    "b": "Zigzag",
+    "w": 15
+   },
+   {
+    "a": "Magnet",
+    "b": "Squid",
+    "w": 15
+   },
+   {
+    "a": "Armpit",
+    "b": "Zero",
+    "w": 15
+   },
+   {
+    "a": "Squid",
+    "b": "Zero",
+    "w": 15
+   },
+   {
+    "a": "Armpit",
+    "b": "Warden",
+    "w": 15
+   },
+   {
+    "a": "Caveman",
+    "b": "Pendanski",
+    "w": 15
+   },
+   {
+    "a": "Pendanski",
+    "b": "Zigzag",
+    "w": 14
+   },
+   {
+    "a": "Caveman",
+    "b": "Zero",
+    "w": 14
+   },
+   {
+    "a": "Pendanski",
+    "b": "Squid",
+    "w": 13
+   },
+   {
+    "a": "Armpit",
+    "b": "Pendanski",
+    "w": 13
+   },
+   {
+    "a": "Magnet",
+    "b": "Pendanski",
+    "w": 13
+   },
+   {
+    "a": "Magnet",
+    "b": "Zero",
+    "w": 13
+   },
+   {
+    "a": "Warden",
+    "b": "Zigzag",
+    "w": 13
+   },
+   {
+    "a": "Caveman",
+    "b": "Zigzag",
+    "w": 12
+   },
+   {
+    "a": "Magnet",
+    "b": "Warden",
+    "w": 11
+   },
+   {
+    "a": "Squid",
+    "b": "Warden",
+    "w": 10
+   },
+   {
+    "a": "Kate",
+    "b": "Stanley",
+    "w": 8
+   },
+   {
+    "a": "Elya",
+    "b": "Stanley",
+    "w": 8
+   },
+   {
+    "a": "Kate",
+    "b": "Warden",
+    "w": 3
+   },
+   {
+    "a": "Kate",
+    "b": "Zero",
+    "w": 3
+   }
+  ],
+  "slices": 10,
+  "method": "The most-named proper nouns in HathiTrust's per-page word counts (can include places). Two are linked when named on the same page 3+ times. Columns are tenths of the book."
+ }
+}

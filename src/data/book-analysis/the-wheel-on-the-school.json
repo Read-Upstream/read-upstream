@@ -1,0 +1,836 @@
+{
+ "slug": "the-wheel-on-the-school",
+ "source": {
+  "name": "HathiTrust",
+  "id": "mdp.39015024085220",
+  "title": "The wheel on the school /",
+  "url": "https://babel.hathitrust.org/cgi/pt?id=mdp.39015024085220",
+  "edition": "1954"
+ },
+ "method": "word-counts",
+ "auto": true,
+ "role": "page",
+ "label": null,
+ "words": 67268,
+ "sentences": 6446,
+ "pages": 305,
+ "hours_silent": 4.5,
+ "hours_aloud": 7.5,
+ "difficulty": {
+  "fk_grade": 3.3,
+  "words_per_sentence": 10.4,
+  "median_sentence": null,
+  "long_sentence_share": null,
+  "syllables_per_word": 1.25
+ },
+ "dialogue_share": null,
+ "generated": "2026-12-10",
+ "vocabulary": {
+  "unique_words": 4239,
+  "ttr_1000": 0.348,
+  "rare_share": 0.0307,
+  "distinctive": [
+   {
+    "w": "storks",
+    "n": 350
+   },
+   {
+    "w": "dike",
+    "n": 209
+   },
+   {
+    "w": "doubtfully",
+    "n": 9
+   },
+   {
+    "w": "stork",
+    "n": 78
+   },
+   {
+    "w": "legless",
+    "n": 10
+   },
+   {
+    "w": "schoolroom",
+    "n": 9
+   },
+   {
+    "w": "spokes",
+    "n": 23
+   },
+   {
+    "w": "schoolyard",
+    "n": 14
+   },
+   {
+    "w": "wagon",
+    "n": 203
+   },
+   {
+    "w": "stooped",
+    "n": 8
+   },
+   {
+    "w": "peered",
+    "n": 10
+   },
+   {
+    "w": "awed",
+    "n": 9
+   },
+   {
+    "w": "grinned",
+    "n": 15
+   },
+   {
+    "w": "dominoes",
+    "n": 13
+   },
+   {
+    "w": "hurried",
+    "n": 26
+   },
+   {
+    "w": "impatiently",
+    "n": 10
+   },
+   {
+    "w": "upturned",
+    "n": 8
+   },
+   {
+    "w": "stoop",
+    "n": 23
+   },
+   {
+    "w": "golly",
+    "n": 8
+   },
+   {
+    "w": "wheel",
+    "n": 469
+   },
+   {
+    "w": "ladders",
+    "n": 25
+   },
+   {
+    "w": "hastily",
+    "n": 28
+   },
+   {
+    "w": "muttered",
+    "n": 9
+   },
+   {
+    "w": "dinghy",
+    "n": 9
+   }
+  ],
+  "words_to_know": [
+   {
+    "w": "storks",
+    "n": 350
+   },
+   {
+    "w": "stork",
+    "n": 78
+   },
+   {
+    "w": "hurried",
+    "n": 26
+   },
+   {
+    "w": "ladders",
+    "n": 25
+   },
+   {
+    "w": "stoop",
+    "n": 23
+   },
+   {
+    "w": "spokes",
+    "n": 23
+   },
+   {
+    "w": "cherries",
+    "n": 21
+   },
+   {
+    "w": "grinned",
+    "n": 15
+   },
+   {
+    "w": "schoolyard",
+    "n": 14
+   },
+   {
+    "w": "dominoes",
+    "n": 13
+   },
+   {
+    "w": "rattling",
+    "n": 12
+   },
+   {
+    "w": "anxiously",
+    "n": 12
+   },
+   {
+    "w": "clung",
+    "n": 11
+   },
+   {
+    "w": "peered",
+    "n": 10
+   },
+   {
+    "w": "legless",
+    "n": 10
+   },
+   {
+    "w": "impatiently",
+    "n": 10
+   },
+   {
+    "w": "churchyard",
+    "n": 10
+   },
+   {
+    "w": "chuckled",
+    "n": 10
+   },
+   {
+    "w": "schoolroom",
+    "n": 9
+   },
+   {
+    "w": "roared",
+    "n": 9
+   },
+   {
+    "w": "muttered",
+    "n": 9
+   },
+   {
+    "w": "jerked",
+    "n": 9
+   },
+   {
+    "w": "dinghy",
+    "n": 9
+   },
+   {
+    "w": "upturned",
+    "n": 8
+   },
+   {
+    "w": "stooped",
+    "n": 8
+   },
+   {
+    "w": "sawed",
+    "n": 8
+   },
+   {
+    "w": "golly",
+    "n": 8
+   },
+   {
+    "w": "glanced",
+    "n": 8
+   },
+   {
+    "w": "gasped",
+    "n": 8
+   },
+   {
+    "w": "dashed",
+    "n": 8
+   }
+  ]
+ },
+ "arc": {
+  "points": [
+   2.656,
+   2.614,
+   2.57,
+   2.579,
+   2.6,
+   2.568,
+   2.492,
+   2.453,
+   2.296,
+   2.091,
+   1.905,
+   1.673,
+   1.331,
+   0.961,
+   0.688,
+   0.413,
+   0.172,
+   0.02,
+   -0.073,
+   -0.13,
+   -0.11,
+   -0.015,
+   0.063,
+   0.05,
+   0.037,
+   0.037,
+   0.019,
+   -0.052,
+   -0.142,
+   -0.262,
+   -0.36,
+   -0.378,
+   -0.332,
+   -0.217,
+   -0.173,
+   -0.129,
+   -0.061,
+   0.027,
+   0.117,
+   0.157,
+   0.115,
+   0.046,
+   -0.11,
+   -0.202,
+   -0.256,
+   -0.294,
+   -0.375,
+   -0.389,
+   -0.404,
+   -0.405,
+   -0.384,
+   -0.273,
+   -0.174,
+   -0.102,
+   -0.033,
+   0.037,
+   0.026,
+   0.036,
+   0.108,
+   0.145,
+   0.09,
+   -0.006,
+   -0.158,
+   -0.334,
+   -0.474,
+   -0.575,
+   -0.646,
+   -0.755,
+   -0.843,
+   -0.825,
+   -0.783,
+   -0.679,
+   -0.568,
+   -0.443,
+   -0.314,
+   -0.227,
+   -0.131,
+   -0.099,
+   -0.179,
+   -0.238,
+   -0.327,
+   -0.429,
+   -0.585,
+   -0.803,
+   -0.99,
+   -1.229,
+   -1.337,
+   -1.401,
+   -1.467,
+   -1.495,
+   -1.457,
+   -1.351,
+   -1.186,
+   -1.049,
+   -0.857,
+   -0.792,
+   -0.709,
+   -0.618,
+   -0.525,
+   -0.471
+  ],
+  "chapter_marks": [],
+  "method": "VADER word sentiment on each page's word counts (no text), 100 equal slices, smoothed, z-scored"
+ },
+ "cast": {
+  "nodes": [
+   {
+    "id": "Janus",
+    "mentions": 438,
+    "first_chapter": 2,
+    "by_chapter": [
+     0,
+     11,
+     78,
+     1,
+     3,
+     108,
+     56,
+     55,
+     45,
+     81
+    ]
+   },
+   {
+    "id": "Lina",
+    "mentions": 433,
+    "first_chapter": 1,
+    "by_chapter": [
+     87,
+     26,
+     2,
+     21,
+     86,
+     39,
+     64,
+     26,
+     41,
+     41
+    ]
+   },
+   {
+    "id": "Jella",
+    "mentions": 358,
+    "first_chapter": 1,
+    "by_chapter": [
+     39,
+     59,
+     32,
+     82,
+     2,
+     28,
+     18,
+     14,
+     36,
+     48
+    ]
+   },
+   {
+    "id": "Auka",
+    "mentions": 221,
+    "first_chapter": 1,
+    "by_chapter": [
+     8,
+     21,
+     0,
+     79,
+     19,
+     6,
+     5,
+     25,
+     10,
+     48
+    ]
+   },
+   {
+    "id": "Eelka",
+    "mentions": 214,
+    "first_chapter": 1,
+    "by_chapter": [
+     32,
+     10,
+     52,
+     64,
+     0,
+     19,
+     3,
+     14,
+     7,
+     13
+    ]
+   },
+   {
+    "id": "Pier",
+    "mentions": 182,
+    "first_chapter": 1,
+    "by_chapter": [
+     11,
+     32,
+     57,
+     0,
+     0,
+     16,
+     8,
+     15,
+     3,
+     40
+    ]
+   },
+   {
+    "id": "Shora",
+    "mentions": 169,
+    "first_chapter": 1,
+    "by_chapter": [
+     38,
+     40,
+     10,
+     10,
+     16,
+     20,
+     7,
+     7,
+     10,
+     11
+    ]
+   },
+   {
+    "id": "Dirk",
+    "mentions": 134,
+    "first_chapter": 1,
+    "by_chapter": [
+     10,
+     30,
+     55,
+     0,
+     0,
+     8,
+     5,
+     10,
+     0,
+     16
+    ]
+   },
+   {
+    "id": "Douwa",
+    "mentions": 121,
+    "first_chapter": 5,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     0,
+     46,
+     18,
+     22,
+     0,
+     3,
+     32
+    ]
+   },
+   {
+    "id": "Jan",
+    "mentions": 100,
+    "first_chapter": 8,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     10,
+     69,
+     21
+    ]
+   },
+   {
+    "id": "Linda",
+    "mentions": 83,
+    "first_chapter": 1,
+    "by_chapter": [
+     1,
+     0,
+     0,
+     0,
+     0,
+     0,
+     2,
+     0,
+     61,
+     19
+    ]
+   },
+   {
+    "id": "Sibble",
+    "mentions": 70,
+    "first_chapter": 1,
+    "by_chapter": [
+     41,
+     11,
+     1,
+     0,
+     4,
+     3,
+     0,
+     0,
+     1,
+     9
+    ]
+   }
+  ],
+  "edges": [
+   {
+    "a": "Jella",
+    "b": "Lina",
+    "w": 58
+   },
+   {
+    "a": "Lina",
+    "b": "Shora",
+    "w": 53
+   },
+   {
+    "a": "Dirk",
+    "b": "Pier",
+    "w": 45
+   },
+   {
+    "a": "Janus",
+    "b": "Lina",
+    "w": 45
+   },
+   {
+    "a": "Eelka",
+    "b": "Jella",
+    "w": 44
+   },
+   {
+    "a": "Janus",
+    "b": "Pier",
+    "w": 44
+   },
+   {
+    "a": "Douwa",
+    "b": "Lina",
+    "w": 43
+   },
+   {
+    "a": "Janus",
+    "b": "Jella",
+    "w": 42
+   },
+   {
+    "a": "Auka",
+    "b": "Lina",
+    "w": 41
+   },
+   {
+    "a": "Jella",
+    "b": "Pier",
+    "w": 37
+   },
+   {
+    "a": "Jella",
+    "b": "Shora",
+    "w": 31
+   },
+   {
+    "a": "Janus",
+    "b": "Shora",
+    "w": 31
+   },
+   {
+    "a": "Eelka",
+    "b": "Lina",
+    "w": 29
+   },
+   {
+    "a": "Auka",
+    "b": "Jella",
+    "w": 29
+   },
+   {
+    "a": "Lina",
+    "b": "Sibble",
+    "w": 29
+   },
+   {
+    "a": "Dirk",
+    "b": "Janus",
+    "w": 29
+   },
+   {
+    "a": "Lina",
+    "b": "Pier",
+    "w": 27
+   },
+   {
+    "a": "Eelka",
+    "b": "Shora",
+    "w": 26
+   },
+   {
+    "a": "Dirk",
+    "b": "Jella",
+    "w": 25
+   },
+   {
+    "a": "Eelka",
+    "b": "Pier",
+    "w": 25
+   },
+   {
+    "a": "Dirk",
+    "b": "Eelka",
+    "w": 23
+   },
+   {
+    "a": "Eelka",
+    "b": "Janus",
+    "w": 22
+   },
+   {
+    "a": "Jan",
+    "b": "Linda",
+    "w": 22
+   },
+   {
+    "a": "Douwa",
+    "b": "Janus",
+    "w": 21
+   },
+   {
+    "a": "Auka",
+    "b": "Shora",
+    "w": 20
+   },
+   {
+    "a": "Shora",
+    "b": "Sibble",
+    "w": 20
+   },
+   {
+    "a": "Auka",
+    "b": "Janus",
+    "w": 20
+   },
+   {
+    "a": "Dirk",
+    "b": "Lina",
+    "w": 18
+   },
+   {
+    "a": "Douwa",
+    "b": "Shora",
+    "w": 18
+   },
+   {
+    "a": "Auka",
+    "b": "Eelka",
+    "w": 17
+   },
+   {
+    "a": "Auka",
+    "b": "Pier",
+    "w": 17
+   },
+   {
+    "a": "Pier",
+    "b": "Shora",
+    "w": 17
+   },
+   {
+    "a": "Dirk",
+    "b": "Shora",
+    "w": 17
+   },
+   {
+    "a": "Lina",
+    "b": "Linda",
+    "w": 17
+   },
+   {
+    "a": "Auka",
+    "b": "Dirk",
+    "w": 16
+   },
+   {
+    "a": "Jan",
+    "b": "Lina",
+    "w": 16
+   },
+   {
+    "a": "Auka",
+    "b": "Douwa",
+    "w": 11
+   },
+   {
+    "a": "Jella",
+    "b": "Linda",
+    "w": 10
+   },
+   {
+    "a": "Auka",
+    "b": "Sibble",
+    "w": 10
+   },
+   {
+    "a": "Jan",
+    "b": "Jella",
+    "w": 10
+   },
+   {
+    "a": "Janus",
+    "b": "Sibble",
+    "w": 9
+   },
+   {
+    "a": "Douwa",
+    "b": "Sibble",
+    "w": 9
+   },
+   {
+    "a": "Jella",
+    "b": "Sibble",
+    "w": 8
+   },
+   {
+    "a": "Eelka",
+    "b": "Sibble",
+    "w": 7
+   },
+   {
+    "a": "Douwa",
+    "b": "Eelka",
+    "w": 7
+   },
+   {
+    "a": "Auka",
+    "b": "Jan",
+    "w": 7
+   },
+   {
+    "a": "Auka",
+    "b": "Linda",
+    "w": 6
+   },
+   {
+    "a": "Dirk",
+    "b": "Sibble",
+    "w": 6
+   },
+   {
+    "a": "Douwa",
+    "b": "Jella",
+    "w": 6
+   },
+   {
+    "a": "Douwa",
+    "b": "Pier",
+    "w": 6
+   },
+   {
+    "a": "Dirk",
+    "b": "Douwa",
+    "w": 6
+   },
+   {
+    "a": "Pier",
+    "b": "Sibble",
+    "w": 5
+   },
+   {
+    "a": "Jan",
+    "b": "Janus",
+    "w": 3
+   }
+  ],
+  "slices": 10,
+  "method": "The most-named proper nouns in HathiTrust's per-page word counts (can include places). Two are linked when named on the same page 3+ times. Columns are tenths of the book."
+ }
+}

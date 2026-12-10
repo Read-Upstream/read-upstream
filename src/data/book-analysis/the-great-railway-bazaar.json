@@ -1,0 +1,651 @@
+{
+ "slug": "the-great-railway-bazaar",
+ "source": {
+  "name": "HathiTrust",
+  "id": "pst.000048584920",
+  "title": "The great railway bazaar : by train through Asia /",
+  "url": "https://babel.hathitrust.org/cgi/pt?id=pst.000048584920",
+  "edition": "1995"
+ },
+ "method": "word-counts",
+ "auto": true,
+ "role": "page",
+ "label": null,
+ "words": 120009,
+ "sentences": 8383,
+ "pages": 384,
+ "hours_silent": 8.0,
+ "hours_aloud": 13.3,
+ "difficulty": {
+  "fk_grade": 6.2,
+  "words_per_sentence": 14.3,
+  "median_sentence": null,
+  "long_sentence_share": null,
+  "syllables_per_word": 1.37
+ },
+ "dialogue_share": null,
+ "generated": "2026-12-10",
+ "vocabulary": {
+  "unique_words": 12908,
+  "ttr_1000": 0.463,
+  "rare_share": 0.0469,
+  "distinctive": [
+   {
+    "w": "stationmaster",
+    "n": 19
+   },
+   {
+    "w": "baksheesh",
+    "n": 9
+   },
+   {
+    "w": "compartment",
+    "n": 126
+   },
+   {
+    "w": "verandah",
+    "n": 12
+   },
+   {
+    "w": "hawkers",
+    "n": 8
+   },
+   {
+    "w": "hashish",
+    "n": 8
+   },
+   {
+    "w": "pyjamas",
+    "n": 17
+   },
+   {
+    "w": "berths",
+    "n": 12
+   },
+   {
+    "w": "leaped",
+    "n": 10
+   },
+   {
+    "w": "viaduct",
+    "n": 9
+   },
+   {
+    "w": "puffing",
+    "n": 10
+   },
+   {
+    "w": "woollen",
+    "n": 8
+   },
+   {
+    "w": "berth",
+    "n": 40
+   },
+   {
+    "w": "crouched",
+    "n": 8
+   },
+   {
+    "w": "hunched",
+    "n": 8
+   },
+   {
+    "w": "huts",
+    "n": 21
+   },
+   {
+    "w": "turban",
+    "n": 10
+   },
+   {
+    "w": "salami",
+    "n": 8
+   },
+   {
+    "w": "rupees",
+    "n": 24
+   },
+   {
+    "w": "sahib",
+    "n": 10
+   },
+   {
+    "w": "lighted",
+    "n": 14
+   },
+   {
+    "w": "compartments",
+    "n": 16
+   },
+   {
+    "w": "yogi",
+    "n": 13
+   },
+   {
+    "w": "muttering",
+    "n": 8
+   }
+  ],
+  "words_to_know": [
+   {
+    "w": "pyjamas",
+    "n": 17
+   },
+   {
+    "w": "compartments",
+    "n": 16
+   },
+   {
+    "w": "lighted",
+    "n": 14
+   },
+   {
+    "w": "verandah",
+    "n": 12
+   },
+   {
+    "w": "berths",
+    "n": 12
+   },
+   {
+    "w": "hurried",
+    "n": 11
+   },
+   {
+    "w": "gleaming",
+    "n": 11
+   },
+   {
+    "w": "turban",
+    "n": 10
+   },
+   {
+    "w": "sahib",
+    "n": 10
+   },
+   {
+    "w": "ragged",
+    "n": 10
+   },
+   {
+    "w": "puffing",
+    "n": 10
+   },
+   {
+    "w": "leaped",
+    "n": 10
+   },
+   {
+    "w": "viaduct",
+    "n": 9
+   },
+   {
+    "w": "rattling",
+    "n": 9
+   },
+   {
+    "w": "leaping",
+    "n": 9
+   },
+   {
+    "w": "hippies",
+    "n": 9
+   },
+   {
+    "w": "woollen",
+    "n": 8
+   },
+   {
+    "w": "waiters",
+    "n": 8
+   },
+   {
+    "w": "splashed",
+    "n": 8
+   },
+   {
+    "w": "snooker",
+    "n": 8
+   },
+   {
+    "w": "salami",
+    "n": 8
+   },
+   {
+    "w": "muttering",
+    "n": 8
+   },
+   {
+    "w": "moustache",
+    "n": 8
+   },
+   {
+    "w": "hunched",
+    "n": 8
+   },
+   {
+    "w": "hawkers",
+    "n": 8
+   },
+   {
+    "w": "hashish",
+    "n": 8
+   },
+   {
+    "w": "flapping",
+    "n": 8
+   },
+   {
+    "w": "crouched",
+    "n": 8
+   },
+   {
+    "w": "tribesmen",
+    "n": 7
+   },
+   {
+    "w": "trays",
+    "n": 7
+   }
+  ]
+ },
+ "arc": {
+  "points": [
+   2.907,
+   2.426,
+   2.088,
+   1.826,
+   1.675,
+   1.162,
+   0.738,
+   0.603,
+   0.537,
+   0.533,
+   0.792,
+   0.974,
+   1.209,
+   1.218,
+   1.255,
+   1.286,
+   1.208,
+   1.146,
+   1.03,
+   0.767,
+   0.544,
+   0.193,
+   0.151,
+   0.106,
+   0.035,
+   -0.021,
+   -0.096,
+   -0.232,
+   -0.366,
+   -0.376,
+   -0.209,
+   -0.246,
+   -0.293,
+   -0.289,
+   -0.37,
+   -0.427,
+   -0.394,
+   -0.242,
+   -0.191,
+   -0.321,
+   -0.326,
+   -0.197,
+   -0.14,
+   -0.069,
+   -0.007,
+   0.057,
+   0.05,
+   0.032,
+   0.176,
+   0.218,
+   0.041,
+   -0.043,
+   -0.032,
+   -0.018,
+   -0.014,
+   0.058,
+   0.096,
+   -0.042,
+   -0.121,
+   -0.065,
+   -0.064,
+   -0.115,
+   -0.175,
+   -0.289,
+   -0.546,
+   -0.725,
+   -0.845,
+   -1.008,
+   -1.23,
+   -1.514,
+   -1.751,
+   -1.983,
+   -2.173,
+   -2.233,
+   -2.248,
+   -2.087,
+   -1.819,
+   -1.432,
+   -0.932,
+   -0.497,
+   -0.042,
+   0.403,
+   0.856,
+   1.275,
+   1.48,
+   1.494,
+   1.331,
+   1.123,
+   0.883,
+   0.54,
+   0.244,
+   -0.067,
+   -0.501,
+   -0.841,
+   -1.02,
+   -1.024,
+   -1.115,
+   -1.158,
+   -1.101,
+   -1.084
+  ],
+  "chapter_marks": [],
+  "method": "VADER word sentiment on each page's word counts (no text), 100 equal slices, smoothed, z-scored"
+ },
+ "cast": {
+  "nodes": [
+   {
+    "id": "India",
+    "mentions": 78,
+    "first_chapter": 1,
+    "by_chapter": [
+     6,
+     3,
+     18,
+     14,
+     17,
+     12,
+     3,
+     3,
+     1,
+     1
+    ]
+   },
+   {
+    "id": "Molesworth",
+    "mentions": 73,
+    "first_chapter": 1,
+    "by_chapter": [
+     67,
+     6,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "id": "Duffill",
+    "mentions": 52,
+    "first_chapter": 1,
+    "by_chapter": [
+     52,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "id": "Singapore",
+    "mentions": 47,
+    "first_chapter": 1,
+    "by_chapter": [
+     3,
+     0,
+     0,
+     1,
+     2,
+     0,
+     38,
+     2,
+     1,
+     0
+    ]
+   },
+   {
+    "id": "London",
+    "mentions": 40,
+    "first_chapter": 1,
+    "by_chapter": [
+     8,
+     1,
+     9,
+     3,
+     0,
+     3,
+     1,
+     2,
+     3,
+     10
+    ]
+   },
+   {
+    "id": "Istanbul",
+    "mentions": 40,
+    "first_chapter": 1,
+    "by_chapter": [
+     13,
+     24,
+     1,
+     1,
+     0,
+     0,
+     0,
+     0,
+     1,
+     0
+    ]
+   },
+   {
+    "id": "Vassily",
+    "mentions": 38,
+    "first_chapter": 10,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     38
+    ]
+   },
+   {
+    "id": "Ceylon",
+    "mentions": 35,
+    "first_chapter": 1,
+    "by_chapter": [
+     2,
+     1,
+     2,
+     1,
+     28,
+     1,
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "id": "Yashar",
+    "mentions": 34,
+    "first_chapter": 2,
+    "by_chapter": [
+     0,
+     34,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "id": "Madras",
+    "mentions": 32,
+    "first_chapter": 1,
+    "by_chapter": [
+     3,
+     0,
+     2,
+     6,
+     16,
+     3,
+     0,
+     0,
+     1,
+     1
+    ]
+   },
+   {
+    "id": "Vietnam",
+    "mentions": 32,
+    "first_chapter": 1,
+    "by_chapter": [
+     1,
+     0,
+     0,
+     0,
+     0,
+     0,
+     2,
+     29,
+     0,
+     0
+    ]
+   },
+   {
+    "id": "Teheran",
+    "mentions": 31,
+    "first_chapter": 1,
+    "by_chapter": [
+     2,
+     21,
+     7,
+     1,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   }
+  ],
+  "edges": [
+   {
+    "a": "India",
+    "b": "Madras",
+    "w": 12
+   },
+   {
+    "a": "Ceylon",
+    "b": "India",
+    "w": 10
+   },
+   {
+    "a": "Duffill",
+    "b": "Molesworth",
+    "w": 9
+   },
+   {
+    "a": "India",
+    "b": "London",
+    "w": 8
+   },
+   {
+    "a": "Istanbul",
+    "b": "Molesworth",
+    "w": 8
+   },
+   {
+    "a": "London",
+    "b": "Madras",
+    "w": 4
+   },
+   {
+    "a": "Istanbul",
+    "b": "Teheran",
+    "w": 4
+   },
+   {
+    "a": "Duffill",
+    "b": "Istanbul",
+    "w": 4
+   },
+   {
+    "a": "Ceylon",
+    "b": "Madras",
+    "w": 4
+   },
+   {
+    "a": "Istanbul",
+    "b": "London",
+    "w": 3
+   },
+   {
+    "a": "London",
+    "b": "Teheran",
+    "w": 3
+   },
+   {
+    "a": "Duffill",
+    "b": "London",
+    "w": 3
+   },
+   {
+    "a": "London",
+    "b": "Vietnam",
+    "w": 3
+   },
+   {
+    "a": "Duffill",
+    "b": "India",
+    "w": 3
+   },
+   {
+    "a": "India",
+    "b": "Vietnam",
+    "w": 3
+   },
+   {
+    "a": "Singapore",
+    "b": "Vietnam",
+    "w": 3
+   }
+  ],
+  "slices": 10,
+  "method": "The most-named proper nouns in HathiTrust's per-page word counts (can include places). Two are linked when named on the same page 3+ times. Columns are tenths of the book."
+ }
+}

@@ -1,0 +1,901 @@
+{
+ "slug": "autobiography-of-a-yogi",
+ "source": {
+  "name": "HathiTrust",
+  "id": "uc1.32106000156668",
+  "title": "Autobiography of a yogi.",
+  "url": "https://babel.hathitrust.org/cgi/pt?id=uc1.32106000156668",
+  "edition": "1946"
+ },
+ "method": "word-counts",
+ "auto": true,
+ "role": "page",
+ "label": null,
+ "words": 173809,
+ "sentences": 11329,
+ "pages": 561,
+ "hours_silent": 11.6,
+ "hours_aloud": 19.3,
+ "difficulty": {
+  "fk_grade": 8.9,
+  "words_per_sentence": 15.3,
+  "median_sentence": null,
+  "long_sentence_share": null,
+  "syllables_per_word": 1.57
+ },
+ "dialogue_share": null,
+ "generated": "2026-12-10",
+ "vocabulary": {
+  "unique_words": 14913,
+  "ttr_1000": 0.497,
+  "rare_share": 0.0627,
+  "distinctive": [
+   {
+    "w": "chelas",
+    "n": 16
+   },
+   {
+    "w": "superconscious",
+    "n": 13
+   },
+   {
+    "w": "parama",
+    "n": 12
+   },
+   {
+    "w": "renunciate",
+    "n": 8
+   },
+   {
+    "w": "astrally",
+    "n": 8
+   },
+   {
+    "w": "illumined",
+    "n": 20
+   },
+   {
+    "w": "swamis",
+    "n": 11
+   },
+   {
+    "w": "rishis",
+    "n": 30
+   },
+   {
+    "w": "supernal",
+    "n": 8
+   },
+   {
+    "w": "yogic",
+    "n": 42
+   },
+   {
+    "w": "yogis",
+    "n": 40
+   },
+   {
+    "w": "chela",
+    "n": 18
+   },
+   {
+    "w": "smilingly",
+    "n": 10
+   },
+   {
+    "w": "samadhi",
+    "n": 45
+   },
+   {
+    "w": "sadhu",
+    "n": 27
+   },
+   {
+    "w": "sadhus",
+    "n": 12
+   },
+   {
+    "w": "astral",
+    "n": 203
+   },
+   {
+    "w": "hermitage",
+    "n": 118
+   },
+   {
+    "w": "omnipresence",
+    "n": 17
+   },
+   {
+    "w": "prostrated",
+    "n": 10
+   },
+   {
+    "w": "deathless",
+    "n": 21
+   },
+   {
+    "w": "boardinghouse",
+    "n": 11
+   },
+   {
+    "w": "entrained",
+    "n": 13
+   },
+   {
+    "w": "yogi",
+    "n": 166
+   }
+  ],
+  "words_to_know": [
+   {
+    "w": "astral",
+    "n": 203
+   },
+   {
+    "w": "hermitage",
+    "n": 118
+   },
+   {
+    "w": "ashram",
+    "n": 83
+   },
+   {
+    "w": "devotee",
+    "n": 55
+   },
+   {
+    "w": "devotees",
+    "n": 46
+   },
+   {
+    "w": "samadhi",
+    "n": 45
+   },
+   {
+    "w": "yogic",
+    "n": 42
+   },
+   {
+    "w": "yogis",
+    "n": 40
+   },
+   {
+    "w": "gazed",
+    "n": 29
+   },
+   {
+    "w": "sadhu",
+    "n": 27
+   },
+   {
+    "w": "omnipresent",
+    "n": 25
+   },
+   {
+    "w": "vibratory",
+    "n": 24
+   },
+   {
+    "w": "scriptural",
+    "n": 22
+   },
+   {
+    "w": "karmic",
+    "n": 22
+   },
+   {
+    "w": "humbly",
+    "n": 22
+   },
+   {
+    "w": "deathless",
+    "n": 21
+   },
+   {
+    "w": "motionless",
+    "n": 20
+   },
+   {
+    "w": "monastic",
+    "n": 20
+   },
+   {
+    "w": "wondrous",
+    "n": 19
+   },
+   {
+    "w": "uttered",
+    "n": 19
+   },
+   {
+    "w": "nonviolence",
+    "n": 19
+   },
+   {
+    "w": "householder",
+    "n": 19
+   },
+   {
+    "w": "amulet",
+    "n": 19
+   },
+   {
+    "w": "resurrected",
+    "n": 18
+   },
+   {
+    "w": "pundit",
+    "n": 18
+   },
+   {
+    "w": "inquired",
+    "n": 18
+   },
+   {
+    "w": "glanced",
+    "n": 18
+   },
+   {
+    "w": "astonishment",
+    "n": 18
+   },
+   {
+    "w": "omnipresence",
+    "n": 17
+   },
+   {
+    "w": "meditate",
+    "n": 17
+   }
+  ]
+ },
+ "arc": {
+  "points": [
+   0.17,
+   0.078,
+   0.021,
+   -0.09,
+   -0.22,
+   -0.371,
+   -0.496,
+   -0.615,
+   -0.645,
+   -0.691,
+   -0.712,
+   -0.724,
+   -0.617,
+   -0.398,
+   -0.299,
+   -0.261,
+   -0.178,
+   -0.169,
+   -0.214,
+   -0.226,
+   -0.316,
+   -0.486,
+   -0.738,
+   -0.873,
+   -0.9,
+   -1.007,
+   -1.085,
+   -1.095,
+   -1.11,
+   -1.055,
+   -1.004,
+   -0.959,
+   -0.962,
+   -1.071,
+   -1.102,
+   -1.174,
+   -1.204,
+   -1.184,
+   -1.133,
+   -1.021,
+   -0.893,
+   -0.761,
+   -0.525,
+   -0.364,
+   -0.092,
+   0.065,
+   0.111,
+   0.065,
+   -0.078,
+   -0.201,
+   -0.371,
+   -0.613,
+   -0.726,
+   -0.945,
+   -1.031,
+   -1.033,
+   -0.909,
+   -0.686,
+   -0.443,
+   -0.042,
+   0.35,
+   0.667,
+   1.071,
+   1.335,
+   1.539,
+   1.733,
+   1.895,
+   1.955,
+   1.838,
+   1.746,
+   1.659,
+   1.433,
+   1.282,
+   1.171,
+   0.852,
+   0.488,
+   0.222,
+   0.059,
+   -0.115,
+   -0.37,
+   -0.554,
+   -0.702,
+   -0.872,
+   -0.833,
+   -0.651,
+   -0.444,
+   -0.255,
+   -0.053,
+   0.315,
+   0.726,
+   1.093,
+   1.435,
+   1.752,
+   1.901,
+   1.957,
+   1.973,
+   2.062,
+   2.054,
+   1.992,
+   1.903
+  ],
+  "chapter_marks": [],
+  "method": "VADER word sentiment on each page's word counts (no text), 100 equal slices, smoothed, z-scored"
+ },
+ "cast": {
+  "nodes": [
+   {
+    "id": "Sri",
+    "mentions": 368,
+    "first_chapter": 1,
+    "by_chapter": [
+     16,
+     5,
+     84,
+     74,
+     36,
+     16,
+     33,
+     35,
+     26,
+     43
+    ]
+   },
+   {
+    "id": "Mahasaya",
+    "mentions": 329,
+    "first_chapter": 1,
+    "by_chapter": [
+     56,
+     28,
+     25,
+     0,
+     5,
+     58,
+     98,
+     8,
+     4,
+     47
+    ]
+   },
+   {
+    "id": "Yukteswar",
+    "mentions": 324,
+    "first_chapter": 1,
+    "by_chapter": [
+     15,
+     2,
+     84,
+     71,
+     29,
+     15,
+     24,
+     25,
+     20,
+     39
+    ]
+   },
+   {
+    "id": "India",
+    "mentions": 319,
+    "first_chapter": 1,
+    "by_chapter": [
+     34,
+     29,
+     11,
+     15,
+     24,
+     15,
+     24,
+     56,
+     34,
+     77
+    ]
+   },
+   {
+    "id": "Lahiri",
+    "mentions": 318,
+    "first_chapter": 1,
+    "by_chapter": [
+     53,
+     1,
+     24,
+     0,
+     6,
+     65,
+     111,
+     9,
+     4,
+     45
+    ]
+   },
+   {
+    "id": "Babaji",
+    "mentions": 175,
+    "first_chapter": 1,
+    "by_chapter": [
+     5,
+     0,
+     2,
+     0,
+     6,
+     12,
+     113,
+     7,
+     3,
+     27
+    ]
+   },
+   {
+    "id": "Kriya",
+    "mentions": 153,
+    "first_chapter": 1,
+    "by_chapter": [
+     9,
+     1,
+     9,
+     5,
+     42,
+     10,
+     38,
+     3,
+     5,
+     31
+    ]
+   },
+   {
+    "id": "Calcutta",
+    "mentions": 122,
+    "first_chapter": 1,
+    "by_chapter": [
+     16,
+     14,
+     7,
+     20,
+     15,
+     10,
+     4,
+     19,
+     8,
+     9
+    ]
+   },
+   {
+    "id": "Yogananda",
+    "mentions": 111,
+    "first_chapter": 1,
+    "by_chapter": [
+     33,
+     2,
+     1,
+     3,
+     9,
+     6,
+     7,
+     20,
+     16,
+     14
+    ]
+   },
+   {
+    "id": "Benares",
+    "mentions": 102,
+    "first_chapter": 1,
+    "by_chapter": [
+     18,
+     10,
+     8,
+     2,
+     0,
+     21,
+     24,
+     2,
+     1,
+     16
+    ]
+   },
+   {
+    "id": "Gandhi",
+    "mentions": 97,
+    "first_chapter": 1,
+    "by_chapter": [
+     4,
+     1,
+     0,
+     0,
+     1,
+     2,
+     0,
+     3,
+     68,
+     18
+    ]
+   },
+   {
+    "id": "Serampore",
+    "mentions": 87,
+    "first_chapter": 1,
+    "by_chapter": [
+     4,
+     4,
+     12,
+     23,
+     9,
+     1,
+     4,
+     10,
+     4,
+     16
+    ]
+   }
+  ],
+  "edges": [
+   {
+    "a": "Sri",
+    "b": "Yukteswar",
+    "w": 179
+   },
+   {
+    "a": "Lahiri",
+    "b": "Mahasaya",
+    "w": 127
+   },
+   {
+    "a": "India",
+    "b": "Sri",
+    "w": 67
+   },
+   {
+    "a": "India",
+    "b": "Yukteswar",
+    "w": 60
+   },
+   {
+    "a": "Mahasaya",
+    "b": "Sri",
+    "w": 58
+   },
+   {
+    "a": "Lahiri",
+    "b": "Sri",
+    "w": 56
+   },
+   {
+    "a": "India",
+    "b": "Mahasaya",
+    "w": 52
+   },
+   {
+    "a": "Serampore",
+    "b": "Yukteswar",
+    "w": 52
+   },
+   {
+    "a": "Serampore",
+    "b": "Sri",
+    "w": 52
+   },
+   {
+    "a": "Mahasaya",
+    "b": "Yukteswar",
+    "w": 51
+   },
+   {
+    "a": "Lahiri",
+    "b": "Yukteswar",
+    "w": 51
+   },
+   {
+    "a": "India",
+    "b": "Lahiri",
+    "w": 50
+   },
+   {
+    "a": "Babaji",
+    "b": "Lahiri",
+    "w": 50
+   },
+   {
+    "a": "Benares",
+    "b": "Lahiri",
+    "w": 46
+   },
+   {
+    "a": "Babaji",
+    "b": "Mahasaya",
+    "w": 45
+   },
+   {
+    "a": "Benares",
+    "b": "Mahasaya",
+    "w": 45
+   },
+   {
+    "a": "Calcutta",
+    "b": "Sri",
+    "w": 43
+   },
+   {
+    "a": "Kriya",
+    "b": "Lahiri",
+    "w": 41
+   },
+   {
+    "a": "Calcutta",
+    "b": "Yukteswar",
+    "w": 41
+   },
+   {
+    "a": "Kriya",
+    "b": "Mahasaya",
+    "w": 39
+   },
+   {
+    "a": "Calcutta",
+    "b": "India",
+    "w": 38
+   },
+   {
+    "a": "Gandhi",
+    "b": "India",
+    "w": 33
+   },
+   {
+    "a": "India",
+    "b": "Kriya",
+    "w": 32
+   },
+   {
+    "a": "Babaji",
+    "b": "Yukteswar",
+    "w": 32
+   },
+   {
+    "a": "Babaji",
+    "b": "Sri",
+    "w": 32
+   },
+   {
+    "a": "India",
+    "b": "Yogananda",
+    "w": 31
+   },
+   {
+    "a": "Babaji",
+    "b": "India",
+    "w": 30
+   },
+   {
+    "a": "Sri",
+    "b": "Yogananda",
+    "w": 30
+   },
+   {
+    "a": "Yogananda",
+    "b": "Yukteswar",
+    "w": 29
+   },
+   {
+    "a": "Kriya",
+    "b": "Sri",
+    "w": 29
+   },
+   {
+    "a": "Benares",
+    "b": "India",
+    "w": 28
+   },
+   {
+    "a": "Kriya",
+    "b": "Yukteswar",
+    "w": 27
+   },
+   {
+    "a": "Babaji",
+    "b": "Kriya",
+    "w": 26
+   },
+   {
+    "a": "Calcutta",
+    "b": "Serampore",
+    "w": 26
+   },
+   {
+    "a": "Benares",
+    "b": "Sri",
+    "w": 26
+   },
+   {
+    "a": "India",
+    "b": "Serampore",
+    "w": 25
+   },
+   {
+    "a": "Benares",
+    "b": "Yukteswar",
+    "w": 23
+   },
+   {
+    "a": "Calcutta",
+    "b": "Mahasaya",
+    "w": 22
+   },
+   {
+    "a": "Calcutta",
+    "b": "Lahiri",
+    "w": 21
+   },
+   {
+    "a": "Benares",
+    "b": "Calcutta",
+    "w": 20
+   },
+   {
+    "a": "Mahasaya",
+    "b": "Serampore",
+    "w": 19
+   },
+   {
+    "a": "Lahiri",
+    "b": "Serampore",
+    "w": 19
+   },
+   {
+    "a": "Babaji",
+    "b": "Benares",
+    "w": 18
+   },
+   {
+    "a": "Lahiri",
+    "b": "Yogananda",
+    "w": 15
+   },
+   {
+    "a": "Benares",
+    "b": "Kriya",
+    "w": 15
+   },
+   {
+    "a": "Mahasaya",
+    "b": "Yogananda",
+    "w": 14
+   },
+   {
+    "a": "Gandhi",
+    "b": "Sri",
+    "w": 14
+   },
+   {
+    "a": "Gandhi",
+    "b": "Mahasaya",
+    "w": 13
+   },
+   {
+    "a": "Gandhi",
+    "b": "Lahiri",
+    "w": 13
+   },
+   {
+    "a": "Gandhi",
+    "b": "Yukteswar",
+    "w": 13
+   },
+   {
+    "a": "Babaji",
+    "b": "Yogananda",
+    "w": 12
+   },
+   {
+    "a": "Calcutta",
+    "b": "Yogananda",
+    "w": 12
+   },
+   {
+    "a": "Benares",
+    "b": "Serampore",
+    "w": 12
+   },
+   {
+    "a": "Kriya",
+    "b": "Serampore",
+    "w": 11
+   },
+   {
+    "a": "Kriya",
+    "b": "Yogananda",
+    "w": 10
+   },
+   {
+    "a": "Babaji",
+    "b": "Calcutta",
+    "w": 9
+   },
+   {
+    "a": "Babaji",
+    "b": "Serampore",
+    "w": 9
+   },
+   {
+    "a": "Serampore",
+    "b": "Yogananda",
+    "w": 9
+   },
+   {
+    "a": "Gandhi",
+    "b": "Serampore",
+    "w": 9
+   },
+   {
+    "a": "Gandhi",
+    "b": "Kriya",
+    "w": 9
+   },
+   {
+    "a": "Calcutta",
+    "b": "Kriya",
+    "w": 8
+   },
+   {
+    "a": "Babaji",
+    "b": "Gandhi",
+    "w": 8
+   },
+   {
+    "a": "Calcutta",
+    "b": "Gandhi",
+    "w": 8
+   },
+   {
+    "a": "Benares",
+    "b": "Gandhi",
+    "w": 7
+   },
+   {
+    "a": "Gandhi",
+    "b": "Yogananda",
+    "w": 6
+   },
+   {
+    "a": "Benares",
+    "b": "Yogananda",
+    "w": 3
+   }
+  ],
+  "slices": 10,
+  "method": "The most-named proper nouns in HathiTrust's per-page word counts (can include places). Two are linked when named on the same page 3+ times. Columns are tenths of the book."
+ }
+}

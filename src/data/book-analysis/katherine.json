@@ -1,0 +1,901 @@
+{
+ "slug": "katherine",
+ "source": {
+  "name": "HathiTrust",
+  "id": "mdp.39015046853498",
+  "title": "Katherine.",
+  "url": "https://babel.hathitrust.org/cgi/pt?id=mdp.39015046853498",
+  "edition": "1954"
+ },
+ "method": "word-counts",
+ "auto": true,
+ "role": "page",
+ "label": null,
+ "words": 248311,
+ "sentences": 15705,
+ "pages": 605,
+ "hours_silent": 16.6,
+ "hours_aloud": 27.6,
+ "difficulty": {
+  "fk_grade": 6.4,
+  "words_per_sentence": 15.8,
+  "median_sentence": null,
+  "long_sentence_share": null,
+  "syllables_per_word": 1.34
+ },
+ "dialogue_share": null,
+ "generated": "2026-12-10",
+ "vocabulary": {
+  "unique_words": 15540,
+  "ttr_1000": 0.467,
+  "rare_share": 0.0571,
+  "distinctive": [
+   {
+    "w": "varlets",
+    "n": 22
+   },
+   {
+    "w": "garderobe",
+    "n": 20
+   },
+   {
+    "w": "curtsied",
+    "n": 17
+   },
+   {
+    "w": "villeins",
+    "n": 17
+   },
+   {
+    "w": "prioress",
+    "n": 66
+   },
+   {
+    "w": "goodwife",
+    "n": 8
+   },
+   {
+    "w": "hauberk",
+    "n": 8
+   },
+   {
+    "w": "twould",
+    "n": 15
+   },
+   {
+    "w": "tiler",
+    "n": 28
+   },
+   {
+    "w": "prie",
+    "n": 16
+   },
+   {
+    "w": "churl",
+    "n": 8
+   },
+   {
+    "w": "mayhap",
+    "n": 13
+   },
+   {
+    "w": "friar",
+    "n": 189
+   },
+   {
+    "w": "flagon",
+    "n": 15
+   },
+   {
+    "w": "cantered",
+    "n": 9
+   },
+   {
+    "w": "mummers",
+    "n": 11
+   },
+   {
+    "w": "coif",
+    "n": 17
+   },
+   {
+    "w": "coverlet",
+    "n": 9
+   },
+   {
+    "w": "fishmonger",
+    "n": 26
+   },
+   {
+    "w": "quivered",
+    "n": 12
+   },
+   {
+    "w": "postern",
+    "n": 8
+   },
+   {
+    "w": "twinkled",
+    "n": 8
+   },
+   {
+    "w": "flaxen",
+    "n": 11
+   },
+   {
+    "w": "seemly",
+    "n": 13
+   }
+  ],
+  "words_to_know": [
+   {
+    "w": "friar",
+    "n": 189
+   },
+   {
+    "w": "squire",
+    "n": 125
+   },
+   {
+    "w": "glanced",
+    "n": 86
+   },
+   {
+    "w": "prioress",
+    "n": 66
+   },
+   {
+    "w": "sighed",
+    "n": 53
+   },
+   {
+    "w": "gazed",
+    "n": 53
+   },
+   {
+    "w": "serfs",
+    "n": 49
+   },
+   {
+    "w": "naught",
+    "n": 48
+   },
+   {
+    "w": "knelt",
+    "n": 46
+   },
+   {
+    "w": "squires",
+    "n": 39
+   },
+   {
+    "w": "parchment",
+    "n": 39
+   },
+   {
+    "w": "reeve",
+    "n": 38
+   },
+   {
+    "w": "murmured",
+    "n": 33
+   },
+   {
+    "w": "frowning",
+    "n": 31
+   },
+   {
+    "w": "jeweled",
+    "n": 30
+   },
+   {
+    "w": "girdle",
+    "n": 29
+   },
+   {
+    "w": "flushed",
+    "n": 29
+   },
+   {
+    "w": "plump",
+    "n": 28
+   },
+   {
+    "w": "longed",
+    "n": 28
+   },
+   {
+    "w": "hurried",
+    "n": 28
+   },
+   {
+    "w": "retinue",
+    "n": 27
+   },
+   {
+    "w": "gatehouse",
+    "n": 27
+   },
+   {
+    "w": "gasped",
+    "n": 27
+   },
+   {
+    "w": "faintly",
+    "n": 27
+   },
+   {
+    "w": "crucifix",
+    "n": 27
+   },
+   {
+    "w": "priory",
+    "n": 26
+   },
+   {
+    "w": "fishmonger",
+    "n": 26
+   },
+   {
+    "w": "ducal",
+    "n": 26
+   },
+   {
+    "w": "clung",
+    "n": 26
+   },
+   {
+    "w": "brooch",
+    "n": 26
+   }
+  ]
+ },
+ "arc": {
+  "points": [
+   2.236,
+   2.164,
+   2.114,
+   2.075,
+   1.985,
+   1.851,
+   1.686,
+   1.569,
+   1.5,
+   1.355,
+   1.185,
+   0.971,
+   0.735,
+   0.562,
+   0.411,
+   0.274,
+   0.053,
+   -0.151,
+   -0.332,
+   -0.458,
+   -0.507,
+   -0.515,
+   -0.535,
+   -0.656,
+   -0.818,
+   -0.898,
+   -1.013,
+   -1.041,
+   -1.048,
+   -1.101,
+   -1.17,
+   -1.202,
+   -1.092,
+   -0.854,
+   -0.606,
+   -0.372,
+   -0.199,
+   0.017,
+   0.258,
+   0.472,
+   0.675,
+   0.83,
+   0.866,
+   0.818,
+   0.831,
+   0.87,
+   0.796,
+   0.677,
+   0.582,
+   0.427,
+   0.233,
+   0.029,
+   -0.103,
+   -0.316,
+   -0.577,
+   -0.811,
+   -0.963,
+   -1.094,
+   -1.104,
+   -1.066,
+   -0.956,
+   -0.846,
+   -0.666,
+   -0.432,
+   -0.181,
+   0.035,
+   0.207,
+   0.218,
+   0.153,
+   0.041,
+   -0.115,
+   -0.262,
+   -0.454,
+   -0.676,
+   -0.971,
+   -1.244,
+   -1.427,
+   -1.548,
+   -1.596,
+   -1.587,
+   -1.655,
+   -1.631,
+   -1.509,
+   -1.297,
+   -1.06,
+   -0.783,
+   -0.483,
+   -0.218,
+   0.033,
+   0.36,
+   0.628,
+   0.772,
+   0.908,
+   1.002,
+   1.059,
+   1.128,
+   1.155,
+   1.169,
+   1.139,
+   1.083
+  ],
+  "chapter_marks": [],
+  "method": "VADER word sentiment on each page's word counts (no text), 100 equal slices, smoothed, z-scored"
+ },
+ "cast": {
+  "nodes": [
+   {
+    "id": "Katherine",
+    "mentions": 2130,
+    "first_chapter": 1,
+    "by_chapter": [
+     273,
+     194,
+     266,
+     188,
+     175,
+     159,
+     216,
+     195,
+     240,
+     224
+    ]
+   },
+   {
+    "id": "Duke",
+    "mentions": 886,
+    "first_chapter": 1,
+    "by_chapter": [
+     71,
+     45,
+     56,
+     81,
+     113,
+     195,
+     92,
+     51,
+     110,
+     72
+    ]
+   },
+   {
+    "id": "John",
+    "mentions": 535,
+    "first_chapter": 1,
+    "by_chapter": [
+     30,
+     71,
+     19,
+     33,
+     73,
+     68,
+     82,
+     47,
+     41,
+     71
+    ]
+   },
+   {
+    "id": "Hugh",
+    "mentions": 477,
+    "first_chapter": 1,
+    "by_chapter": [
+     75,
+     148,
+     103,
+     38,
+     76,
+     3,
+     7,
+     10,
+     10,
+     7
+    ]
+   },
+   {
+    "id": "Philippa",
+    "mentions": 328,
+    "first_chapter": 1,
+    "by_chapter": [
+     88,
+     44,
+     40,
+     26,
+     28,
+     39,
+     30,
+     1,
+     8,
+     24
+    ]
+   },
+   {
+    "id": "Blanchette",
+    "mentions": 253,
+    "first_chapter": 1,
+    "by_chapter": [
+     1,
+     0,
+     17,
+     7,
+     16,
+     10,
+     31,
+     119,
+     26,
+     26
+    ]
+   },
+   {
+    "id": "Hawise",
+    "mentions": 252,
+    "first_chapter": 1,
+    "by_chapter": [
+     1,
+     31,
+     1,
+     62,
+     12,
+     40,
+     25,
+     24,
+     4,
+     52
+    ]
+   },
+   {
+    "id": "Duchess",
+    "mentions": 204,
+    "first_chapter": 1,
+    "by_chapter": [
+     21,
+     13,
+     38,
+     38,
+     11,
+     19,
+     17,
+     4,
+     23,
+     20
+    ]
+   },
+   {
+    "id": "Swynford",
+    "mentions": 189,
+    "first_chapter": 1,
+    "by_chapter": [
+     23,
+     18,
+     11,
+     28,
+     23,
+     11,
+     21,
+     17,
+     17,
+     20
+    ]
+   },
+   {
+    "id": "Richard",
+    "mentions": 186,
+    "first_chapter": 1,
+    "by_chapter": [
+     1,
+     0,
+     2,
+     3,
+     0,
+     15,
+     44,
+     24,
+     31,
+     66
+    ]
+   },
+   {
+    "id": "Geoffrey",
+    "mentions": 165,
+    "first_chapter": 1,
+    "by_chapter": [
+     27,
+     12,
+     36,
+     4,
+     3,
+     10,
+     25,
+     0,
+     41,
+     7
+    ]
+   },
+   {
+    "id": "Lancaster",
+    "mentions": 158,
+    "first_chapter": 1,
+    "by_chapter": [
+     24,
+     14,
+     10,
+     25,
+     7,
+     30,
+     8,
+     3,
+     13,
+     24
+    ]
+   }
+  ],
+  "edges": [
+   {
+    "a": "Duke",
+    "b": "Katherine",
+    "w": 277
+   },
+   {
+    "a": "John",
+    "b": "Katherine",
+    "w": 193
+   },
+   {
+    "a": "Duke",
+    "b": "John",
+    "w": 180
+   },
+   {
+    "a": "Hugh",
+    "b": "Katherine",
+    "w": 157
+   },
+   {
+    "a": "Katherine",
+    "b": "Philippa",
+    "w": 136
+   },
+   {
+    "a": "Katherine",
+    "b": "Swynford",
+    "w": 120
+   },
+   {
+    "a": "Duchess",
+    "b": "Katherine",
+    "w": 116
+   },
+   {
+    "a": "Blanchette",
+    "b": "Katherine",
+    "w": 98
+   },
+   {
+    "a": "Duke",
+    "b": "Lancaster",
+    "w": 97
+   },
+   {
+    "a": "Katherine",
+    "b": "Lancaster",
+    "w": 94
+   },
+   {
+    "a": "Duke",
+    "b": "Swynford",
+    "w": 94
+   },
+   {
+    "a": "Duke",
+    "b": "Philippa",
+    "w": 90
+   },
+   {
+    "a": "Duke",
+    "b": "Hugh",
+    "w": 89
+   },
+   {
+    "a": "Hawise",
+    "b": "Katherine",
+    "w": 87
+   },
+   {
+    "a": "Duchess",
+    "b": "Duke",
+    "w": 86
+   },
+   {
+    "a": "Duke",
+    "b": "Hawise",
+    "w": 63
+   },
+   {
+    "a": "Hugh",
+    "b": "Swynford",
+    "w": 62
+   },
+   {
+    "a": "John",
+    "b": "Lancaster",
+    "w": 61
+   },
+   {
+    "a": "Geoffrey",
+    "b": "Katherine",
+    "w": 57
+   },
+   {
+    "a": "Blanchette",
+    "b": "Duke",
+    "w": 57
+   },
+   {
+    "a": "John",
+    "b": "Swynford",
+    "w": 54
+   },
+   {
+    "a": "Hugh",
+    "b": "Philippa",
+    "w": 53
+   },
+   {
+    "a": "John",
+    "b": "Richard",
+    "w": 52
+   },
+   {
+    "a": "Katherine",
+    "b": "Richard",
+    "w": 51
+   },
+   {
+    "a": "Duke",
+    "b": "Richard",
+    "w": 48
+   },
+   {
+    "a": "Duchess",
+    "b": "John",
+    "w": 48
+   },
+   {
+    "a": "John",
+    "b": "Philippa",
+    "w": 46
+   },
+   {
+    "a": "Duchess",
+    "b": "Philippa",
+    "w": 46
+   },
+   {
+    "a": "Geoffrey",
+    "b": "Philippa",
+    "w": 43
+   },
+   {
+    "a": "Hugh",
+    "b": "John",
+    "w": 41
+   },
+   {
+    "a": "Blanchette",
+    "b": "John",
+    "w": 39
+   },
+   {
+    "a": "Duke",
+    "b": "Geoffrey",
+    "w": 38
+   },
+   {
+    "a": "Duchess",
+    "b": "Hugh",
+    "w": 38
+   },
+   {
+    "a": "Duchess",
+    "b": "Swynford",
+    "w": 38
+   },
+   {
+    "a": "Hawise",
+    "b": "John",
+    "w": 36
+   },
+   {
+    "a": "Philippa",
+    "b": "Swynford",
+    "w": 36
+   },
+   {
+    "a": "Lancaster",
+    "b": "Philippa",
+    "w": 33
+   },
+   {
+    "a": "Duchess",
+    "b": "Lancaster",
+    "w": 33
+   },
+   {
+    "a": "Hugh",
+    "b": "Lancaster",
+    "w": 30
+   },
+   {
+    "a": "Blanchette",
+    "b": "Philippa",
+    "w": 29
+   },
+   {
+    "a": "Blanchette",
+    "b": "Hugh",
+    "w": 28
+   },
+   {
+    "a": "Hawise",
+    "b": "Philippa",
+    "w": 27
+   },
+   {
+    "a": "Lancaster",
+    "b": "Swynford",
+    "w": 25
+   },
+   {
+    "a": "Lancaster",
+    "b": "Richard",
+    "w": 25
+   },
+   {
+    "a": "Hawise",
+    "b": "Hugh",
+    "w": 24
+   },
+   {
+    "a": "Blanchette",
+    "b": "Swynford",
+    "w": 24
+   },
+   {
+    "a": "Duchess",
+    "b": "Geoffrey",
+    "w": 23
+   },
+   {
+    "a": "Blanchette",
+    "b": "Hawise",
+    "w": 22
+   },
+   {
+    "a": "Geoffrey",
+    "b": "Hugh",
+    "w": 21
+   },
+   {
+    "a": "Blanchette",
+    "b": "Duchess",
+    "w": 21
+   },
+   {
+    "a": "Philippa",
+    "b": "Richard",
+    "w": 21
+   },
+   {
+    "a": "Duchess",
+    "b": "Richard",
+    "w": 20
+   },
+   {
+    "a": "Duchess",
+    "b": "Hawise",
+    "w": 19
+   },
+   {
+    "a": "Hawise",
+    "b": "Swynford",
+    "w": 19
+   },
+   {
+    "a": "Geoffrey",
+    "b": "John",
+    "w": 17
+   },
+   {
+    "a": "Geoffrey",
+    "b": "Lancaster",
+    "w": 15
+   },
+   {
+    "a": "Blanchette",
+    "b": "Geoffrey",
+    "w": 15
+   },
+   {
+    "a": "Hawise",
+    "b": "Lancaster",
+    "w": 14
+   },
+   {
+    "a": "Richard",
+    "b": "Swynford",
+    "w": 14
+   },
+   {
+    "a": "Geoffrey",
+    "b": "Swynford",
+    "w": 13
+   },
+   {
+    "a": "Blanchette",
+    "b": "Lancaster",
+    "w": 11
+   },
+   {
+    "a": "Hawise",
+    "b": "Richard",
+    "w": 11
+   },
+   {
+    "a": "Blanchette",
+    "b": "Richard",
+    "w": 9
+   },
+   {
+    "a": "Geoffrey",
+    "b": "Richard",
+    "w": 9
+   },
+   {
+    "a": "Geoffrey",
+    "b": "Hawise",
+    "w": 7
+   },
+   {
+    "a": "Hugh",
+    "b": "Richard",
+    "w": 3
+   }
+  ],
+  "slices": 10,
+  "method": "The most-named proper nouns in HathiTrust's per-page word counts (can include places). Two are linked when named on the same page 3+ times. Columns are tenths of the book."
+ }
+}

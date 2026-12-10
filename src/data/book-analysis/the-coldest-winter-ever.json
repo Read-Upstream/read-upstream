@@ -1,0 +1,731 @@
+{
+ "slug": "the-coldest-winter-ever",
+ "source": {
+  "name": "HathiTrust",
+  "id": "mdp.39015046410166",
+  "title": "The coldest winter ever : a novel /",
+  "url": "https://babel.hathitrust.org/cgi/pt?id=mdp.39015046410166",
+  "edition": "1999"
+ },
+ "method": "word-counts",
+ "auto": true,
+ "role": "page",
+ "label": null,
+ "words": 120549,
+ "sentences": 11699,
+ "pages": 346,
+ "hours_silent": 8.0,
+ "hours_aloud": 13.4,
+ "difficulty": {
+  "fk_grade": 3.5,
+  "words_per_sentence": 10.3,
+  "median_sentence": null,
+  "long_sentence_share": null,
+  "syllables_per_word": 1.28
+ },
+ "dialogue_share": null,
+ "generated": "2026-12-10",
+ "vocabulary": {
+  "unique_words": 7090,
+  "ttr_1000": 0.4,
+  "rare_share": 0.0152,
+  "distinctive": [
+   {
+    "w": "tryna",
+    "n": 59
+   },
+   {
+    "w": "niggas",
+    "n": 81
+   },
+   {
+    "w": "peeped",
+    "n": 11
+   },
+   {
+    "w": "crackheads",
+    "n": 8
+   },
+   {
+    "w": "pocketbook",
+    "n": 15
+   },
+   {
+    "w": "blurted",
+    "n": 9
+   },
+   {
+    "w": "mumbled",
+    "n": 11
+   },
+   {
+    "w": "nigga",
+    "n": 84
+   },
+   {
+    "w": "karat",
+    "n": 8
+   },
+   {
+    "w": "crackhead",
+    "n": 8
+   },
+   {
+    "w": "vexed",
+    "n": 10
+   },
+   {
+    "w": "titties",
+    "n": 25
+   },
+   {
+    "w": "bugging",
+    "n": 13
+   },
+   {
+    "w": "slid",
+    "n": 28
+   },
+   {
+    "w": "leaned",
+    "n": 20
+   },
+   {
+    "w": "glanced",
+    "n": 10
+   },
+   {
+    "w": "motherfuckers",
+    "n": 12
+   },
+   {
+    "w": "smiled",
+    "n": 48
+   },
+   {
+    "w": "loot",
+    "n": 19
+   },
+   {
+    "w": "moms",
+    "n": 37
+   },
+   {
+    "w": "dough",
+    "n": 34
+   },
+   {
+    "w": "slippers",
+    "n": 11
+   },
+   {
+    "w": "whispered",
+    "n": 12
+   },
+   {
+    "w": "grabbed",
+    "n": 51
+   }
+  ],
+  "words_to_know": [
+   {
+    "w": "niggas",
+    "n": 81
+   },
+   {
+    "w": "tryna",
+    "n": 59
+   },
+   {
+    "w": "titties",
+    "n": 25
+   },
+   {
+    "w": "pocketbook",
+    "n": 15
+   },
+   {
+    "w": "bugging",
+    "n": 13
+   },
+   {
+    "w": "motherfuckers",
+    "n": 12
+   },
+   {
+    "w": "peeped",
+    "n": 11
+   },
+   {
+    "w": "mumbled",
+    "n": 11
+   },
+   {
+    "w": "vexed",
+    "n": 10
+   },
+   {
+    "w": "glanced",
+    "n": 10
+   },
+   {
+    "w": "blurted",
+    "n": 9
+   },
+   {
+    "w": "karat",
+    "n": 8
+   },
+   {
+    "w": "crackheads",
+    "n": 8
+   },
+   {
+    "w": "crackhead",
+    "n": 8
+   },
+   {
+    "w": "womanhood",
+    "n": 7
+   },
+   {
+    "w": "signaled",
+    "n": 7
+   },
+   {
+    "w": "nervously",
+    "n": 7
+   },
+   {
+    "w": "licked",
+    "n": 7
+   },
+   {
+    "w": "jetted",
+    "n": 7
+   },
+   {
+    "w": "doorman",
+    "n": 7
+   },
+   {
+    "w": "whatnot",
+    "n": 6
+   },
+   {
+    "w": "sarcastically",
+    "n": 6
+   },
+   {
+    "w": "puffed",
+    "n": 6
+   },
+   {
+    "w": "pager",
+    "n": 6
+   },
+   {
+    "w": "motherfucking",
+    "n": 6
+   },
+   {
+    "w": "dryly",
+    "n": 6
+   },
+   {
+    "w": "crawled",
+    "n": 6
+   },
+   {
+    "w": "commissary",
+    "n": 6
+   },
+   {
+    "w": "uptight",
+    "n": 5
+   },
+   {
+    "w": "tinted",
+    "n": 5
+   }
+  ]
+ },
+ "arc": {
+  "points": [
+   0.802,
+   0.733,
+   0.628,
+   0.502,
+   0.336,
+   0.154,
+   -0.045,
+   -0.173,
+   -0.302,
+   -0.378,
+   -0.412,
+   -0.33,
+   -0.113,
+   0.16,
+   0.363,
+   0.607,
+   0.769,
+   0.998,
+   1.132,
+   1.136,
+   1.012,
+   0.762,
+   0.541,
+   0.366,
+   0.123,
+   -0.095,
+   -0.398,
+   -0.606,
+   -0.699,
+   -0.72,
+   -0.709,
+   -0.716,
+   -0.766,
+   -0.8,
+   -0.848,
+   -0.902,
+   -0.986,
+   -1.002,
+   -1.015,
+   -1.045,
+   -1.084,
+   -1.046,
+   -0.919,
+   -0.737,
+   -0.538,
+   -0.423,
+   -0.434,
+   -0.478,
+   -0.504,
+   -0.469,
+   -0.531,
+   -0.65,
+   -0.731,
+   -0.749,
+   -0.58,
+   -0.372,
+   -0.094,
+   0.166,
+   0.346,
+   0.632,
+   0.842,
+   1.039,
+   1.177,
+   1.198,
+   1.232,
+   1.14,
+   1.127,
+   1.171,
+   1.165,
+   1.286,
+   1.331,
+   1.449,
+   1.555,
+   1.577,
+   1.713,
+   1.759,
+   1.8,
+   1.743,
+   1.55,
+   1.32,
+   0.907,
+   0.571,
+   0.452,
+   0.297,
+   0.13,
+   -0.116,
+   -0.325,
+   -0.435,
+   -0.446,
+   -0.342,
+   -0.43,
+   -0.729,
+   -1.097,
+   -1.419,
+   -1.713,
+   -1.869,
+   -2.012,
+   -2.238,
+   -2.53,
+   -2.698
+  ],
+  "chapter_marks": [],
+  "method": "VADER word sentiment on each page's word counts (no text), 100 equal slices, smoothed, z-scored"
+ },
+ "cast": {
+  "nodes": [
+   {
+    "id": "Santiaga",
+    "mentions": 326,
+    "first_chapter": 1,
+    "by_chapter": [
+     69,
+     57,
+     87,
+     32,
+     21,
+     13,
+     3,
+     2,
+     27,
+     15
+    ]
+   },
+   {
+    "id": "Souljah",
+    "mentions": 178,
+    "first_chapter": 1,
+    "by_chapter": [
+     9,
+     3,
+     0,
+     3,
+     3,
+     44,
+     58,
+     46,
+     6,
+     6
+    ]
+   },
+   {
+    "id": "Natalie",
+    "mentions": 130,
+    "first_chapter": 1,
+    "by_chapter": [
+     10,
+     29,
+     17,
+     41,
+     21,
+     7,
+     1,
+     0,
+     1,
+     3
+    ]
+   },
+   {
+    "id": "Lauren",
+    "mentions": 126,
+    "first_chapter": 1,
+    "by_chapter": [
+     1,
+     0,
+     0,
+     0,
+     0,
+     9,
+     54,
+     62,
+     0,
+     0
+    ]
+   },
+   {
+    "id": "Simone",
+    "mentions": 101,
+    "first_chapter": 1,
+    "by_chapter": [
+     1,
+     1,
+     1,
+     31,
+     25,
+     31,
+     1,
+     0,
+     3,
+     7
+    ]
+   },
+   {
+    "id": "Brooklyn",
+    "mentions": 96,
+    "first_chapter": 1,
+    "by_chapter": [
+     24,
+     19,
+     6,
+     16,
+     2,
+     3,
+     3,
+     3,
+     9,
+     11
+    ]
+   },
+   {
+    "id": "Rashida",
+    "mentions": 68,
+    "first_chapter": 5,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     0,
+     18,
+     45,
+     3,
+     2,
+     0,
+     0
+    ]
+   },
+   {
+    "id": "Mommy",
+    "mentions": 28,
+    "first_chapter": 1,
+    "by_chapter": [
+     4,
+     14,
+     9,
+     1,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "id": "Porsche",
+    "mentions": 27,
+    "first_chapter": 1,
+    "by_chapter": [
+     2,
+     5,
+     4,
+     13,
+     1,
+     0,
+     0,
+     0,
+     0,
+     2
+    ]
+   },
+   {
+    "id": "Lashay",
+    "mentions": 27,
+    "first_chapter": 5,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     0,
+     6,
+     20,
+     0,
+     0,
+     0,
+     1
+    ]
+   },
+   {
+    "id": "Benz",
+    "mentions": 25,
+    "first_chapter": 2,
+    "by_chapter": [
+     0,
+     12,
+     3,
+     0,
+     0,
+     3,
+     5,
+     0,
+     1,
+     1
+    ]
+   },
+   {
+    "id": "Sasha",
+    "mentions": 23,
+    "first_chapter": 6,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     5,
+     10,
+     5,
+     0,
+     3
+    ]
+   }
+  ],
+  "edges": [
+   {
+    "a": "Brooklyn",
+    "b": "Santiaga",
+    "w": 38
+   },
+   {
+    "a": "Lauren",
+    "b": "Souljah",
+    "w": 36
+   },
+   {
+    "a": "Natalie",
+    "b": "Santiaga",
+    "w": 25
+   },
+   {
+    "a": "Brooklyn",
+    "b": "Natalie",
+    "w": 20
+   },
+   {
+    "a": "Natalie",
+    "b": "Simone",
+    "w": 19
+   },
+   {
+    "a": "Rashida",
+    "b": "Souljah",
+    "w": 16
+   },
+   {
+    "a": "Santiaga",
+    "b": "Simone",
+    "w": 15
+   },
+   {
+    "a": "Mommy",
+    "b": "Santiaga",
+    "w": 15
+   },
+   {
+    "a": "Brooklyn",
+    "b": "Simone",
+    "w": 12
+   },
+   {
+    "a": "Porsche",
+    "b": "Santiaga",
+    "w": 11
+   },
+   {
+    "a": "Sasha",
+    "b": "Souljah",
+    "w": 10
+   },
+   {
+    "a": "Lauren",
+    "b": "Sasha",
+    "w": 10
+   },
+   {
+    "a": "Benz",
+    "b": "Santiaga",
+    "w": 9
+   },
+   {
+    "a": "Benz",
+    "b": "Souljah",
+    "w": 8
+   },
+   {
+    "a": "Lashay",
+    "b": "Simone",
+    "w": 7
+   },
+   {
+    "a": "Rashida",
+    "b": "Simone",
+    "w": 7
+   },
+   {
+    "a": "Santiaga",
+    "b": "Souljah",
+    "w": 6
+   },
+   {
+    "a": "Brooklyn",
+    "b": "Souljah",
+    "w": 6
+   },
+   {
+    "a": "Benz",
+    "b": "Natalie",
+    "w": 6
+   },
+   {
+    "a": "Benz",
+    "b": "Lauren",
+    "w": 6
+   },
+   {
+    "a": "Brooklyn",
+    "b": "Mommy",
+    "w": 5
+   },
+   {
+    "a": "Benz",
+    "b": "Brooklyn",
+    "w": 5
+   },
+   {
+    "a": "Brooklyn",
+    "b": "Porsche",
+    "w": 5
+   },
+   {
+    "a": "Lashay",
+    "b": "Rashida",
+    "w": 5
+   },
+   {
+    "a": "Rashida",
+    "b": "Santiaga",
+    "w": 5
+   },
+   {
+    "a": "Lauren",
+    "b": "Santiaga",
+    "w": 4
+   },
+   {
+    "a": "Brooklyn",
+    "b": "Lauren",
+    "w": 4
+   },
+   {
+    "a": "Natalie",
+    "b": "Souljah",
+    "w": 4
+   },
+   {
+    "a": "Simone",
+    "b": "Souljah",
+    "w": 4
+   },
+   {
+    "a": "Lauren",
+    "b": "Rashida",
+    "w": 4
+   },
+   {
+    "a": "Benz",
+    "b": "Porsche",
+    "w": 3
+   },
+   {
+    "a": "Santiaga",
+    "b": "Sasha",
+    "w": 3
+   }
+  ],
+  "slices": 10,
+  "method": "The most-named proper nouns in HathiTrust's per-page word counts (can include places). Two are linked when named on the same page 3+ times. Columns are tenths of the book."
+ }
+}

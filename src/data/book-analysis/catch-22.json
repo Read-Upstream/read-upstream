@@ -1,0 +1,876 @@
+{
+ "slug": "catch-22",
+ "source": {
+  "name": "HathiTrust",
+  "id": "mdp.39015022653680",
+  "title": "Catch-22.",
+  "url": "https://babel.hathitrust.org/cgi/pt?id=mdp.39015022653680",
+  "edition": "1970"
+ },
+ "method": "word-counts",
+ "auto": true,
+ "role": "page",
+ "label": null,
+ "words": 176610,
+ "sentences": 13403,
+ "pages": 440,
+ "hours_silent": 11.8,
+ "hours_aloud": 19.6,
+ "difficulty": {
+  "fk_grade": 6.3,
+  "words_per_sentence": 13.2,
+  "median_sentence": null,
+  "long_sentence_share": null,
+  "syllables_per_word": 1.42
+ },
+ "dialogue_share": null,
+ "generated": "2026-12-10",
+ "vocabulary": {
+  "unique_words": 13345,
+  "ttr_1000": 0.42,
+  "rare_share": 0.0579,
+  "distinctive": [
+   {
+    "w": "pazzo",
+    "n": 14
+   },
+   {
+    "w": "bombsight",
+    "n": 10
+   },
+   {
+    "w": "bombardiers",
+    "n": 8
+   },
+   {
+    "w": "chaplain",
+    "n": 510
+   },
+   {
+    "w": "bedsheet",
+    "n": 20
+   },
+   {
+    "w": "snickered",
+    "n": 12
+   },
+   {
+    "w": "whimpered",
+    "n": 11
+   },
+   {
+    "w": "brooded",
+    "n": 8
+   },
+   {
+    "w": "goddam",
+    "n": 43
+   },
+   {
+    "w": "indignantly",
+    "n": 9
+   },
+   {
+    "w": "shrieked",
+    "n": 14
+   },
+   {
+    "w": "whirled",
+    "n": 10
+   },
+   {
+    "w": "exclaimed",
+    "n": 61
+   },
+   {
+    "w": "inquired",
+    "n": 49
+   },
+   {
+    "w": "coveralls",
+    "n": 9
+   },
+   {
+    "w": "flak",
+    "n": 55
+   },
+   {
+    "w": "retorted",
+    "n": 20
+   },
+   {
+    "w": "bombardier",
+    "n": 33
+   },
+   {
+    "w": "uneasily",
+    "n": 9
+   },
+   {
+    "w": "antiaircraft",
+    "n": 13
+   },
+   {
+    "w": "wearily",
+    "n": 9
+   },
+   {
+    "w": "skeet",
+    "n": 18
+   },
+   {
+    "w": "squadron",
+    "n": 167
+   },
+   {
+    "w": "moaned",
+    "n": 20
+   }
+  ],
+  "words_to_know": [
+   {
+    "w": "exclaimed",
+    "n": 61
+   },
+   {
+    "w": "inquired",
+    "n": 49
+   },
+   {
+    "w": "goddam",
+    "n": 43
+   },
+   {
+    "w": "apiece",
+    "n": 34
+   },
+   {
+    "w": "bombardier",
+    "n": 33
+   },
+   {
+    "w": "parades",
+    "n": 27
+   },
+   {
+    "w": "intercom",
+    "n": 22
+   },
+   {
+    "w": "spied",
+    "n": 20
+   },
+   {
+    "w": "roared",
+    "n": 20
+   },
+   {
+    "w": "retorted",
+    "n": 20
+   },
+   {
+    "w": "moaned",
+    "n": 20
+   },
+   {
+    "w": "bedsheet",
+    "n": 20
+   },
+   {
+    "w": "grinning",
+    "n": 19
+   },
+   {
+    "w": "amazement",
+    "n": 19
+   },
+   {
+    "w": "skeet",
+    "n": 18
+   },
+   {
+    "w": "gazed",
+    "n": 17
+   },
+   {
+    "w": "astonishment",
+    "n": 16
+   },
+   {
+    "w": "leaped",
+    "n": 15
+   },
+   {
+    "w": "hurled",
+    "n": 15
+   },
+   {
+    "w": "chestnuts",
+    "n": 15
+   },
+   {
+    "w": "trembling",
+    "n": 14
+   },
+   {
+    "w": "shrieked",
+    "n": 14
+   },
+   {
+    "w": "hurried",
+    "n": 14
+   },
+   {
+    "w": "frantically",
+    "n": 14
+   },
+   {
+    "w": "sighed",
+    "n": 13
+   },
+   {
+    "w": "exasperation",
+    "n": 13
+   },
+   {
+    "w": "antiaircraft",
+    "n": 13
+   },
+   {
+    "w": "thermometer",
+    "n": 12
+   },
+   {
+    "w": "squadrons",
+    "n": 12
+   },
+   {
+    "w": "sprang",
+    "n": 12
+   }
+  ]
+ },
+ "arc": {
+  "points": [
+   -1.137,
+   -0.956,
+   -0.842,
+   -0.723,
+   -0.573,
+   -0.329,
+   0.028,
+   0.162,
+   0.105,
+   0.053,
+   -0.015,
+   -0.057,
+   -0.025,
+   -0.096,
+   -0.26,
+   -0.51,
+   -0.475,
+   -0.25,
+   -0.039,
+   0.049,
+   0.243,
+   0.207,
+   0.296,
+   0.506,
+   0.728,
+   0.777,
+   0.867,
+   0.898,
+   1.026,
+   0.83,
+   0.772,
+   0.56,
+   0.431,
+   0.266,
+   0.065,
+   -0.307,
+   -0.509,
+   -0.656,
+   -0.496,
+   -0.393,
+   -0.184,
+   -0.161,
+   0.026,
+   0.256,
+   0.632,
+   0.915,
+   1.211,
+   1.313,
+   1.405,
+   1.451,
+   1.685,
+   1.643,
+   1.594,
+   1.408,
+   1.214,
+   0.869,
+   0.708,
+   0.754,
+   0.724,
+   0.456,
+   0.358,
+   0.279,
+   0.357,
+   0.443,
+   0.524,
+   0.417,
+   0.239,
+   0.178,
+   0.294,
+   0.351,
+   0.434,
+   0.31,
+   0.055,
+   -0.007,
+   0.112,
+   -0.081,
+   -0.206,
+   -0.369,
+   -0.551,
+   -0.828,
+   -1.005,
+   -1.073,
+   -1.353,
+   -1.868,
+   -2.128,
+   -2.374,
+   -2.498,
+   -2.561,
+   -2.577,
+   -2.558,
+   -2.38,
+   -1.981,
+   -1.277,
+   -0.489,
+   0.1,
+   0.423,
+   0.693,
+   1.057,
+   1.514,
+   1.89
+  ],
+  "chapter_marks": [],
+  "method": "VADER word sentiment on each page's word counts (no text), 100 equal slices, smoothed, z-scored"
+ },
+ "cast": {
+  "nodes": [
+   {
+    "id": "Yossarian",
+    "mentions": 1472,
+    "first_chapter": 1,
+    "by_chapter": [
+     228,
+     104,
+     105,
+     202,
+     91,
+     124,
+     168,
+     123,
+     103,
+     224
+    ]
+   },
+   {
+    "id": "Milo",
+    "mentions": 430,
+    "first_chapter": 1,
+    "by_chapter": [
+     6,
+     63,
+     51,
+     0,
+     23,
+     172,
+     5,
+     5,
+     81,
+     24
+    ]
+   },
+   {
+    "id": "Cathcart",
+    "mentions": 349,
+    "first_chapter": 1,
+    "by_chapter": [
+     13,
+     19,
+     41,
+     3,
+     97,
+     15,
+     36,
+     22,
+     51,
+     52
+    ]
+   },
+   {
+    "id": "Korn",
+    "mentions": 225,
+    "first_chapter": 1,
+    "by_chapter": [
+     8,
+     2,
+     29,
+     1,
+     72,
+     5,
+     4,
+     14,
+     27,
+     63
+    ]
+   },
+   {
+    "id": "Orr",
+    "mentions": 206,
+    "first_chapter": 1,
+    "by_chapter": [
+     49,
+     6,
+     0,
+     10,
+     14,
+     27,
+     64,
+     26,
+     2,
+     8
+    ]
+   },
+   {
+    "id": "Dunbar",
+    "mentions": 186,
+    "first_chapter": 1,
+    "by_chapter": [
+     41,
+     4,
+     15,
+     6,
+     6,
+     10,
+     40,
+     42,
+     21,
+     1
+    ]
+   },
+   {
+    "id": "Daneeka",
+    "mentions": 163,
+    "first_chapter": 1,
+    "by_chapter": [
+     50,
+     16,
+     9,
+     18,
+     2,
+     11,
+     14,
+     42,
+     0,
+     1
+    ]
+   },
+   {
+    "id": "Joe",
+    "mentions": 155,
+    "first_chapter": 1,
+    "by_chapter": [
+     20,
+     36,
+     21,
+     30,
+     2,
+     9,
+     4,
+     16,
+     15,
+     2
+    ]
+   },
+   {
+    "id": "Doc",
+    "mentions": 152,
+    "first_chapter": 1,
+    "by_chapter": [
+     49,
+     14,
+     9,
+     18,
+     2,
+     11,
+     13,
+     35,
+     0,
+     1
+    ]
+   },
+   {
+    "id": "Dreedle",
+    "mentions": 150,
+    "first_chapter": 1,
+    "by_chapter": [
+     19,
+     4,
+     10,
+     0,
+     68,
+     6,
+     13,
+     16,
+     9,
+     5
+    ]
+   },
+   {
+    "id": "Aarfy",
+    "mentions": 144,
+    "first_chapter": 1,
+    "by_chapter": [
+     8,
+     4,
+     3,
+     51,
+     0,
+     12,
+     28,
+     9,
+     2,
+     27
+    ]
+   },
+   {
+    "id": "Clevinger",
+    "mentions": 136,
+    "first_chapter": 1,
+    "by_chapter": [
+     46,
+     51,
+     26,
+     6,
+     1,
+     0,
+     0,
+     4,
+     0,
+     2
+    ]
+   }
+  ],
+  "edges": [
+   {
+    "a": "Cathcart",
+    "b": "Yossarian",
+    "w": 87
+   },
+   {
+    "a": "Cathcart",
+    "b": "Korn",
+    "w": 70
+   },
+   {
+    "a": "Dunbar",
+    "b": "Yossarian",
+    "w": 61
+   },
+   {
+    "a": "Milo",
+    "b": "Yossarian",
+    "w": 59
+   },
+   {
+    "a": "Korn",
+    "b": "Yossarian",
+    "w": 58
+   },
+   {
+    "a": "Orr",
+    "b": "Yossarian",
+    "w": 57
+   },
+   {
+    "a": "Joe",
+    "b": "Yossarian",
+    "w": 57
+   },
+   {
+    "a": "Daneeka",
+    "b": "Doc",
+    "w": 50
+   },
+   {
+    "a": "Daneeka",
+    "b": "Yossarian",
+    "w": 39
+   },
+   {
+    "a": "Doc",
+    "b": "Yossarian",
+    "w": 39
+   },
+   {
+    "a": "Aarfy",
+    "b": "Yossarian",
+    "w": 37
+   },
+   {
+    "a": "Cathcart",
+    "b": "Dreedle",
+    "w": 35
+   },
+   {
+    "a": "Clevinger",
+    "b": "Yossarian",
+    "w": 31
+   },
+   {
+    "a": "Cathcart",
+    "b": "Milo",
+    "w": 29
+   },
+   {
+    "a": "Dreedle",
+    "b": "Yossarian",
+    "w": 24
+   },
+   {
+    "a": "Dreedle",
+    "b": "Korn",
+    "w": 23
+   },
+   {
+    "a": "Dunbar",
+    "b": "Joe",
+    "w": 22
+   },
+   {
+    "a": "Cathcart",
+    "b": "Daneeka",
+    "w": 17
+   },
+   {
+    "a": "Cathcart",
+    "b": "Joe",
+    "w": 16
+   },
+   {
+    "a": "Cathcart",
+    "b": "Doc",
+    "w": 16
+   },
+   {
+    "a": "Daneeka",
+    "b": "Milo",
+    "w": 14
+   },
+   {
+    "a": "Milo",
+    "b": "Orr",
+    "w": 14
+   },
+   {
+    "a": "Cathcart",
+    "b": "Dunbar",
+    "w": 13
+   },
+   {
+    "a": "Doc",
+    "b": "Milo",
+    "w": 13
+   },
+   {
+    "a": "Aarfy",
+    "b": "Joe",
+    "w": 13
+   },
+   {
+    "a": "Dunbar",
+    "b": "Korn",
+    "w": 13
+   },
+   {
+    "a": "Cathcart",
+    "b": "Orr",
+    "w": 12
+   },
+   {
+    "a": "Korn",
+    "b": "Milo",
+    "w": 12
+   },
+   {
+    "a": "Joe",
+    "b": "Orr",
+    "w": 11
+   },
+   {
+    "a": "Daneeka",
+    "b": "Joe",
+    "w": 11
+   },
+   {
+    "a": "Doc",
+    "b": "Joe",
+    "w": 11
+   },
+   {
+    "a": "Aarfy",
+    "b": "Orr",
+    "w": 9
+   },
+   {
+    "a": "Dreedle",
+    "b": "Milo",
+    "w": 9
+   },
+   {
+    "a": "Clevinger",
+    "b": "Dunbar",
+    "w": 8
+   },
+   {
+    "a": "Dunbar",
+    "b": "Orr",
+    "w": 8
+   },
+   {
+    "a": "Clevinger",
+    "b": "Orr",
+    "w": 8
+   },
+   {
+    "a": "Daneeka",
+    "b": "Korn",
+    "w": 8
+   },
+   {
+    "a": "Doc",
+    "b": "Korn",
+    "w": 8
+   },
+   {
+    "a": "Joe",
+    "b": "Korn",
+    "w": 8
+   },
+   {
+    "a": "Joe",
+    "b": "Milo",
+    "w": 7
+   },
+   {
+    "a": "Daneeka",
+    "b": "Orr",
+    "w": 7
+   },
+   {
+    "a": "Doc",
+    "b": "Orr",
+    "w": 7
+   },
+   {
+    "a": "Doc",
+    "b": "Dunbar",
+    "w": 7
+   },
+   {
+    "a": "Cathcart",
+    "b": "Clevinger",
+    "w": 6
+   },
+   {
+    "a": "Aarfy",
+    "b": "Milo",
+    "w": 6
+   },
+   {
+    "a": "Aarfy",
+    "b": "Cathcart",
+    "w": 6
+   },
+   {
+    "a": "Aarfy",
+    "b": "Dunbar",
+    "w": 6
+   },
+   {
+    "a": "Daneeka",
+    "b": "Dunbar",
+    "w": 6
+   },
+   {
+    "a": "Korn",
+    "b": "Orr",
+    "w": 6
+   },
+   {
+    "a": "Dunbar",
+    "b": "Milo",
+    "w": 5
+   },
+   {
+    "a": "Aarfy",
+    "b": "Korn",
+    "w": 5
+   },
+   {
+    "a": "Clevinger",
+    "b": "Milo",
+    "w": 4
+   },
+   {
+    "a": "Clevinger",
+    "b": "Daneeka",
+    "w": 4
+   },
+   {
+    "a": "Clevinger",
+    "b": "Doc",
+    "w": 4
+   },
+   {
+    "a": "Clevinger",
+    "b": "Korn",
+    "w": 4
+   },
+   {
+    "a": "Dreedle",
+    "b": "Dunbar",
+    "w": 4
+   },
+   {
+    "a": "Clevinger",
+    "b": "Joe",
+    "w": 4
+   },
+   {
+    "a": "Dreedle",
+    "b": "Joe",
+    "w": 3
+   },
+   {
+    "a": "Aarfy",
+    "b": "Daneeka",
+    "w": 3
+   },
+   {
+    "a": "Aarfy",
+    "b": "Doc",
+    "w": 3
+   },
+   {
+    "a": "Dreedle",
+    "b": "Orr",
+    "w": 3
+   }
+  ],
+  "slices": 10,
+  "method": "The most-named proper nouns in HathiTrust's per-page word counts (can include places). Two are linked when named on the same page 3+ times. Columns are tenths of the book."
+ }
+}

@@ -1,0 +1,1292 @@
+{
+ "slug": "a-room-with-a-view",
+ "source": {
+  "name": "Project Gutenberg",
+  "id": 2641,
+  "title": "A Room with a View",
+  "url": "https://www.gutenberg.org/ebooks/2641"
+ },
+ "method": "full-text",
+ "auto": true,
+ "role": "page",
+ "label": null,
+ "words": 67312,
+ "sentences": 5562,
+ "hours_silent": 4.5,
+ "hours_aloud": 7.5,
+ "difficulty": {
+  "fk_grade": 5.2,
+  "words_per_sentence": 12.1,
+  "median_sentence": 10.0,
+  "long_sentence_share": 0.014,
+  "syllables_per_word": 1.36
+ },
+ "sentence_hist": [
+  0.2364,
+  0.3073,
+  0.1845,
+  0.1165,
+  0.071,
+  0.0403,
+  0.0315,
+  0.0093,
+  0.0032
+ ],
+ "dialogue_share": 0.453,
+ "generated": "2026-12-10",
+ "vocabulary": {
+  "unique_words": 6841,
+  "ttr_1000": 0.437,
+  "rare_share": 0.0395,
+  "distinctive": [
+   {
+    "w": "murmured",
+    "n": 18
+   },
+   {
+    "w": "leant",
+    "n": 9
+   },
+   {
+    "w": "exclaimed",
+    "n": 29
+   },
+   {
+    "w": "muddle",
+    "n": 13
+   },
+   {
+    "w": "clergyman",
+    "n": 27
+   },
+   {
+    "w": "violets",
+    "n": 17
+   },
+   {
+    "w": "tiresome",
+    "n": 13
+   },
+   {
+    "w": "sighed",
+    "n": 10
+   },
+   {
+    "w": "bathe",
+    "n": 11
+   },
+   {
+    "w": "remark",
+    "n": 27
+   },
+   {
+    "w": "shillings",
+    "n": 8
+   },
+   {
+    "w": "dreadful",
+    "n": 25
+   },
+   {
+    "w": "glanced",
+    "n": 8
+   },
+   {
+    "w": "dearest",
+    "n": 14
+   },
+   {
+    "w": "scarcely",
+    "n": 10
+   },
+   {
+    "w": "chaplain",
+    "n": 12
+   },
+   {
+    "w": "carriage",
+    "n": 29
+   },
+   {
+    "w": "whispered",
+    "n": 11
+   },
+   {
+    "w": "carriages",
+    "n": 9
+   },
+   {
+    "w": "bowed",
+    "n": 8
+   },
+   {
+    "w": "behaved",
+    "n": 14
+   },
+   {
+    "w": "villas",
+    "n": 9
+   },
+   {
+    "w": "cried",
+    "n": 50
+   },
+   {
+    "w": "despise",
+    "n": 10
+   }
+  ],
+  "words_to_know": [
+   {
+    "w": "exclaimed",
+    "n": 29
+   },
+   {
+    "w": "clergyman",
+    "n": 27
+   },
+   {
+    "w": "murmured",
+    "n": 18
+   },
+   {
+    "w": "violets",
+    "n": 17
+   },
+   {
+    "w": "tiresome",
+    "n": 13
+   },
+   {
+    "w": "muddle",
+    "n": 13
+   },
+   {
+    "w": "bathe",
+    "n": 11
+   },
+   {
+    "w": "sighed",
+    "n": 10
+   },
+   {
+    "w": "leant",
+    "n": 9
+   },
+   {
+    "w": "shillings",
+    "n": 8
+   },
+   {
+    "w": "glanced",
+    "n": 8
+   },
+   {
+    "w": "unkind",
+    "n": 7
+   },
+   {
+    "w": "gazed",
+    "n": 7
+   },
+   {
+    "w": "bracken",
+    "n": 7
+   },
+   {
+    "w": "bewildered",
+    "n": 7
+   },
+   {
+    "w": "hurried",
+    "n": 6
+   },
+   {
+    "w": "gravely",
+    "n": 6
+   },
+   {
+    "w": "frock",
+    "n": 6
+   },
+   {
+    "w": "clergymen",
+    "n": 6
+   },
+   {
+    "w": "chivalry",
+    "n": 6
+   },
+   {
+    "w": "tenderness",
+    "n": 5
+   },
+   {
+    "w": "tangle",
+    "n": 5
+   },
+   {
+    "w": "tactful",
+    "n": 5
+   },
+   {
+    "w": "stupidly",
+    "n": 5
+   },
+   {
+    "w": "retorted",
+    "n": 5
+   },
+   {
+    "w": "parapet",
+    "n": 5
+   },
+   {
+    "w": "nervously",
+    "n": 5
+   },
+   {
+    "w": "maids",
+    "n": 5
+   },
+   {
+    "w": "longed",
+    "n": 5
+   },
+   {
+    "w": "knelt",
+    "n": 5
+   }
+  ]
+ },
+ "chapters": [
+  {
+   "n": 1,
+   "label": "Chapter I",
+   "title": "The Bertolini",
+   "words": 3887,
+   "aloud_min": 26,
+   "silent_min": 16
+  },
+  {
+   "n": 2,
+   "label": "Chapter II",
+   "title": "In Santa Croce with No Baedeker",
+   "words": 4949,
+   "aloud_min": 33,
+   "silent_min": 20
+  },
+  {
+   "n": 3,
+   "label": "Chapter III",
+   "title": "Music, Violets, and the Letter “S”",
+   "words": 3428,
+   "aloud_min": 23,
+   "silent_min": 14
+  },
+  {
+   "n": 4,
+   "label": "Chapter IV",
+   "title": "Fourth Chapter",
+   "words": 2088,
+   "aloud_min": 14,
+   "silent_min": 8
+  },
+  {
+   "n": 5,
+   "label": "Chapter V",
+   "title": "Possibilities of a Pleasant Outing",
+   "words": 3933,
+   "aloud_min": 26,
+   "silent_min": 16
+  },
+  {
+   "n": 6,
+   "label": "Chapter VI",
+   "title": null,
+   "words": 3631,
+   "aloud_min": 24,
+   "silent_min": 15
+  },
+  {
+   "n": 7,
+   "label": "Chapter VII",
+   "title": "They Return",
+   "words": 3634,
+   "aloud_min": 24,
+   "silent_min": 15
+  },
+  {
+   "n": 8,
+   "label": "Chapter VIII",
+   "title": "Medieval",
+   "words": 4725,
+   "aloud_min": 32,
+   "silent_min": 19
+  },
+  {
+   "n": 9,
+   "label": "Chapter IX",
+   "title": "Lucy As a Work of Art",
+   "words": 4207,
+   "aloud_min": 28,
+   "silent_min": 17
+  },
+  {
+   "n": 10,
+   "label": "Chapter X",
+   "title": "Cecil as a Humourist",
+   "words": 2823,
+   "aloud_min": 19,
+   "silent_min": 11
+  },
+  {
+   "n": 11,
+   "label": "Chapter XI",
+   "title": "In Mrs. Vyse’s Well-Appointed Flat",
+   "words": 1736,
+   "aloud_min": 12,
+   "silent_min": 7
+  },
+  {
+   "n": 12,
+   "label": "Chapter XII",
+   "title": "Twelfth Chapter",
+   "words": 2926,
+   "aloud_min": 20,
+   "silent_min": 12
+  },
+  {
+   "n": 13,
+   "label": "Chapter XIII",
+   "title": "How Miss Bartlett’s Boiler Was So Tiresome",
+   "words": 2553,
+   "aloud_min": 17,
+   "silent_min": 10
+  },
+  {
+   "n": 14,
+   "label": "Chapter XIV",
+   "title": "How Lucy Faced the External Situation Bravely",
+   "words": 1981,
+   "aloud_min": 13,
+   "silent_min": 8
+  },
+  {
+   "n": 15,
+   "label": "Chapter XV",
+   "title": "The Disaster Within",
+   "words": 4349,
+   "aloud_min": 29,
+   "silent_min": 17
+  },
+  {
+   "n": 16,
+   "label": "Chapter XVI",
+   "title": "Lying to George",
+   "words": 2666,
+   "aloud_min": 18,
+   "silent_min": 11
+  },
+  {
+   "n": 17,
+   "label": "Chapter XVII",
+   "title": "Lying to Cecil",
+   "words": 2021,
+   "aloud_min": 13,
+   "silent_min": 8
+  },
+  {
+   "n": 18,
+   "label": "Chapter XVIII",
+   "title": "Lying to Mr. Beebe, Mrs. Honeychurch, Freddy, and The Servants",
+   "words": 5138,
+   "aloud_min": 34,
+   "silent_min": 21
+  },
+  {
+   "n": 19,
+   "label": "Chapter XIX",
+   "title": "Lying to Mr. Emerson",
+   "words": 5078,
+   "aloud_min": 34,
+   "silent_min": 20
+  },
+  {
+   "n": 20,
+   "label": "Chapter XX",
+   "title": "The End of the Middle Ages",
+   "words": 1559,
+   "aloud_min": 10,
+   "silent_min": 6
+  }
+ ],
+ "first_line": "“The Signora had no business to do it,” said Miss Bartlett, “no business at all.",
+ "arc": {
+  "points": [
+   0.5,
+   0.724,
+   0.882,
+   1.004,
+   1.073,
+   1.456,
+   1.664,
+   1.719,
+   1.868,
+   1.953,
+   1.987,
+   2.009,
+   1.879,
+   1.809,
+   1.632,
+   1.487,
+   1.354,
+   1.083,
+   0.913,
+   0.591,
+   0.278,
+   0.219,
+   0.086,
+   0.047,
+   -0.119,
+   -0.328,
+   -0.364,
+   -0.583,
+   -0.562,
+   -0.625,
+   -0.814,
+   -0.879,
+   -1.046,
+   -0.98,
+   -0.8,
+   -0.759,
+   -0.377,
+   -0.155,
+   0.261,
+   0.668,
+   0.86,
+   1.066,
+   1.101,
+   1.081,
+   1.112,
+   0.826,
+   0.567,
+   0.192,
+   -0.115,
+   -0.153,
+   -0.173,
+   -0.097,
+   0.032,
+   0.156,
+   0.349,
+   0.481,
+   0.57,
+   0.65,
+   0.578,
+   0.459,
+   0.279,
+   0.023,
+   -0.232,
+   -0.398,
+   -0.39,
+   -0.265,
+   -0.22,
+   -0.277,
+   -0.326,
+   -0.406,
+   -0.395,
+   -0.367,
+   -0.447,
+   -0.638,
+   -0.85,
+   -0.913,
+   -0.866,
+   -0.733,
+   -0.504,
+   -0.456,
+   -0.358,
+   -0.154,
+   0.069,
+   0.17,
+   -0.036,
+   -0.166,
+   -0.373,
+   -0.69,
+   -0.848,
+   -1.068,
+   -1.387,
+   -1.736,
+   -2.002,
+   -1.944,
+   -1.981,
+   -1.923,
+   -1.891,
+   -1.895,
+   -1.896,
+   -1.812
+  ],
+  "chapter_marks": [
+   0.0,
+   5.77,
+   13.13,
+   18.22,
+   21.32,
+   27.16,
+   32.56,
+   37.96,
+   44.98,
+   51.23,
+   55.42,
+   58.0,
+   62.35,
+   66.14,
+   69.08,
+   75.54,
+   79.5,
+   82.51,
+   90.14,
+   97.68
+  ],
+  "method": "VADER sentence sentiment, 100 equal slices, smoothed, z-scored"
+ },
+ "cast": {
+  "nodes": [
+   {
+    "id": "Lucy",
+    "mentions": 477,
+    "first_chapter": 1,
+    "by_chapter": [
+     33,
+     42,
+     21,
+     6,
+     25,
+     23,
+     28,
+     35,
+     34,
+     23,
+     19,
+     8,
+     24,
+     18,
+     28,
+     23,
+     6,
+     33,
+     41,
+     7
+    ]
+   },
+   {
+    "id": "Cecil",
+    "mentions": 251,
+    "first_chapter": 8,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     38,
+     35,
+     18,
+     15,
+     7,
+     29,
+     15,
+     42,
+     14,
+     14,
+     14,
+     9,
+     1
+    ]
+   },
+   {
+    "id": "Bartlett",
+    "mentions": 204,
+    "first_chapter": 1,
+    "by_chapter": [
+     32,
+     6,
+     8,
+     1,
+     31,
+     11,
+     27,
+     2,
+     0,
+     0,
+     3,
+     0,
+     11,
+     18,
+     12,
+     14,
+     1,
+     21,
+     4,
+     2
+    ]
+   },
+   {
+    "id": "Honeychurch",
+    "mentions": 156,
+    "first_chapter": 1,
+    "by_chapter": [
+     2,
+     4,
+     9,
+     2,
+     7,
+     5,
+     1,
+     25,
+     17,
+     11,
+     2,
+     13,
+     9,
+     2,
+     8,
+     0,
+     0,
+     20,
+     19,
+     0
+    ]
+   },
+   {
+    "id": "George",
+    "mentions": 139,
+    "first_chapter": 1,
+    "by_chapter": [
+     4,
+     8,
+     0,
+     2,
+     3,
+     6,
+     6,
+     0,
+     0,
+     1,
+     0,
+     26,
+     1,
+     5,
+     29,
+     6,
+     4,
+     1,
+     27,
+     10
+    ]
+   },
+   {
+    "id": "Freddy",
+    "mentions": 134,
+    "first_chapter": 1,
+    "by_chapter": [
+     1,
+     1,
+     0,
+     0,
+     1,
+     1,
+     0,
+     24,
+     8,
+     12,
+     2,
+     27,
+     13,
+     8,
+     3,
+     4,
+     4,
+     21,
+     2,
+     2
+    ]
+   },
+   {
+    "id": "Charlotte",
+    "mentions": 96,
+    "first_chapter": 1,
+    "by_chapter": [
+     6,
+     1,
+     4,
+     1,
+     13,
+     2,
+     12,
+     0,
+     3,
+     2,
+     2,
+     0,
+     15,
+     5,
+     2,
+     7,
+     0,
+     5,
+     8,
+     8
+    ]
+   },
+   {
+    "id": "Lavish",
+    "mentions": 94,
+    "first_chapter": 2,
+    "by_chapter": [
+     0,
+     18,
+     21,
+     0,
+     13,
+     20,
+     5,
+     0,
+     0,
+     0,
+     3,
+     1,
+     0,
+     0,
+     7,
+     5,
+     0,
+     1,
+     0,
+     0
+    ]
+   },
+   {
+    "id": "Italy",
+    "mentions": 55,
+    "first_chapter": 1,
+    "by_chapter": [
+     3,
+     11,
+     6,
+     0,
+     3,
+     0,
+     0,
+     4,
+     1,
+     5,
+     3,
+     3,
+     1,
+     2,
+     3,
+     0,
+     0,
+     6,
+     3,
+     1
+    ]
+   },
+   {
+    "id": "Florence",
+    "mentions": 54,
+    "first_chapter": 1,
+    "by_chapter": [
+     2,
+     5,
+     0,
+     0,
+     9,
+     6,
+     1,
+     4,
+     1,
+     1,
+     1,
+     3,
+     2,
+     1,
+     8,
+     2,
+     0,
+     3,
+     5,
+     0
+    ]
+   },
+   {
+    "id": "Windy",
+    "mentions": 40,
+    "first_chapter": 1,
+    "by_chapter": [
+     3,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     6,
+     2,
+     3,
+     4,
+     0,
+     3,
+     1,
+     2,
+     1,
+     0,
+     10,
+     3,
+     2
+    ]
+   },
+   {
+    "id": "Emersons",
+    "mentions": 35,
+    "first_chapter": 2,
+    "by_chapter": [
+     0,
+     1,
+     4,
+     0,
+     5,
+     3,
+     0,
+     0,
+     0,
+     8,
+     5,
+     0,
+     1,
+     1,
+     3,
+     1,
+     0,
+     2,
+     1,
+     0
+    ]
+   },
+   {
+    "id": "Alans",
+    "mentions": 31,
+    "first_chapter": 2,
+    "by_chapter": [
+     0,
+     1,
+     1,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     9,
+     1,
+     0,
+     0,
+     0,
+     5,
+     0,
+     0,
+     9,
+     4,
+     1
+    ]
+   },
+   {
+    "id": "Harry",
+    "mentions": 29,
+    "first_chapter": 2,
+    "by_chapter": [
+     0,
+     1,
+     0,
+     0,
+     1,
+     0,
+     0,
+     1,
+     17,
+     7,
+     1,
+     1,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   }
+  ],
+  "edges": [
+   {
+    "a": "Cecil",
+    "b": "Lucy",
+    "w": 72
+   },
+   {
+    "a": "Bartlett",
+    "b": "Lucy",
+    "w": 66
+   },
+   {
+    "a": "Honeychurch",
+    "b": "Lucy",
+    "w": 41
+   },
+   {
+    "a": "Charlotte",
+    "b": "Lucy",
+    "w": 39
+   },
+   {
+    "a": "George",
+    "b": "Lucy",
+    "w": 25
+   },
+   {
+    "a": "Cecil",
+    "b": "Freddy",
+    "w": 24
+   },
+   {
+    "a": "Lavish",
+    "b": "Lucy",
+    "w": 23
+   },
+   {
+    "a": "Freddy",
+    "b": "Honeychurch",
+    "w": 18
+   },
+   {
+    "a": "Cecil",
+    "b": "George",
+    "w": 18
+   },
+   {
+    "a": "Florence",
+    "b": "Lucy",
+    "w": 17
+   },
+   {
+    "a": "Italy",
+    "b": "Lucy",
+    "w": 17
+   },
+   {
+    "a": "Freddy",
+    "b": "Lucy",
+    "w": 17
+   },
+   {
+    "a": "Cecil",
+    "b": "Honeychurch",
+    "w": 16
+   },
+   {
+    "a": "Bartlett",
+    "b": "Honeychurch",
+    "w": 14
+   },
+   {
+    "a": "Bartlett",
+    "b": "Cecil",
+    "w": 13
+   },
+   {
+    "a": "Bartlett",
+    "b": "Charlotte",
+    "w": 12
+   },
+   {
+    "a": "Emersons",
+    "b": "Lucy",
+    "w": 12
+   },
+   {
+    "a": "Bartlett",
+    "b": "George",
+    "w": 12
+   },
+   {
+    "a": "Lucy",
+    "b": "Windy",
+    "w": 12
+   },
+   {
+    "a": "Alans",
+    "b": "Lucy",
+    "w": 10
+   },
+   {
+    "a": "Cecil",
+    "b": "Windy",
+    "w": 10
+   },
+   {
+    "a": "Honeychurch",
+    "b": "Windy",
+    "w": 10
+   },
+   {
+    "a": "Freddy",
+    "b": "George",
+    "w": 10
+   },
+   {
+    "a": "Bartlett",
+    "b": "Florence",
+    "w": 9
+   },
+   {
+    "a": "Bartlett",
+    "b": "Lavish",
+    "w": 9
+   },
+   {
+    "a": "Bartlett",
+    "b": "Emersons",
+    "w": 8
+   },
+   {
+    "a": "Charlotte",
+    "b": "Lavish",
+    "w": 8
+   },
+   {
+    "a": "Bartlett",
+    "b": "Freddy",
+    "w": 8
+   },
+   {
+    "a": "George",
+    "b": "Honeychurch",
+    "w": 8
+   },
+   {
+    "a": "Freddy",
+    "b": "Windy",
+    "w": 8
+   },
+   {
+    "a": "Alans",
+    "b": "Honeychurch",
+    "w": 8
+   },
+   {
+    "a": "Florence",
+    "b": "Lavish",
+    "w": 7
+   },
+   {
+    "a": "Charlotte",
+    "b": "George",
+    "w": 7
+   },
+   {
+    "a": "Charlotte",
+    "b": "Honeychurch",
+    "w": 7
+   },
+   {
+    "a": "Cecil",
+    "b": "Charlotte",
+    "w": 7
+   },
+   {
+    "a": "Emersons",
+    "b": "Honeychurch",
+    "w": 6
+   },
+   {
+    "a": "George",
+    "b": "Lavish",
+    "w": 6
+   },
+   {
+    "a": "Florence",
+    "b": "George",
+    "w": 6
+   },
+   {
+    "a": "Harry",
+    "b": "Lucy",
+    "w": 6
+   },
+   {
+    "a": "Harry",
+    "b": "Honeychurch",
+    "w": 6
+   },
+   {
+    "a": "Cecil",
+    "b": "Emersons",
+    "w": 6
+   },
+   {
+    "a": "Italy",
+    "b": "Lavish",
+    "w": 5
+   },
+   {
+    "a": "Florence",
+    "b": "Honeychurch",
+    "w": 5
+   },
+   {
+    "a": "Cecil",
+    "b": "Harry",
+    "w": 5
+   },
+   {
+    "a": "Bartlett",
+    "b": "Windy",
+    "w": 4
+   },
+   {
+    "a": "Bartlett",
+    "b": "Italy",
+    "w": 4
+   },
+   {
+    "a": "Emersons",
+    "b": "Lavish",
+    "w": 4
+   },
+   {
+    "a": "Freddy",
+    "b": "Italy",
+    "w": 4
+   },
+   {
+    "a": "Cecil",
+    "b": "Italy",
+    "w": 4
+   },
+   {
+    "a": "Emersons",
+    "b": "Freddy",
+    "w": 4
+   },
+   {
+    "a": "Cecil",
+    "b": "Florence",
+    "w": 4
+   },
+   {
+    "a": "George",
+    "b": "Italy",
+    "w": 4
+   },
+   {
+    "a": "Charlotte",
+    "b": "Freddy",
+    "w": 4
+   },
+   {
+    "a": "Honeychurch",
+    "b": "Italy",
+    "w": 3
+   },
+   {
+    "a": "Alans",
+    "b": "Emersons",
+    "w": 3
+   },
+   {
+    "a": "Italy",
+    "b": "Windy",
+    "w": 3
+   },
+   {
+    "a": "Alans",
+    "b": "Freddy",
+    "w": 3
+   },
+   {
+    "a": "Alans",
+    "b": "Harry",
+    "w": 3
+   },
+   {
+    "a": "Alans",
+    "b": "Windy",
+    "w": 3
+   },
+   {
+    "a": "Cecil",
+    "b": "Lavish",
+    "w": 3
+   },
+   {
+    "a": "Emersons",
+    "b": "George",
+    "w": 3
+   },
+   {
+    "a": "Honeychurch",
+    "b": "Lavish",
+    "w": 2
+   },
+   {
+    "a": "Alans",
+    "b": "Bartlett",
+    "w": 2
+   },
+   {
+    "a": "Charlotte",
+    "b": "Emersons",
+    "w": 2
+   },
+   {
+    "a": "Charlotte",
+    "b": "Italy",
+    "w": 2
+   },
+   {
+    "a": "Charlotte",
+    "b": "Florence",
+    "w": 2
+   },
+   {
+    "a": "Freddy",
+    "b": "Harry",
+    "w": 2
+   },
+   {
+    "a": "Emersons",
+    "b": "Florence",
+    "w": 2
+   },
+   {
+    "a": "Alans",
+    "b": "Cecil",
+    "w": 2
+   },
+   {
+    "a": "Emersons",
+    "b": "Windy",
+    "w": 2
+   },
+   {
+    "a": "Alans",
+    "b": "George",
+    "w": 2
+   }
+  ],
+  "method": "Name mentions; two characters are linked when named in the same paragraph (2+ times). Names found automatically: the most-named capitalised words, which can include places."
+ }
+}

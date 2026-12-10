@@ -1,0 +1,821 @@
+{
+ "slug": "the-heart-of-the-matter",
+ "source": {
+  "name": "HathiTrust",
+  "id": "mdp.39015000618481",
+  "title": "The heart of the matter.",
+  "url": "https://babel.hathitrust.org/cgi/pt?id=mdp.39015000618481",
+  "edition": "1948"
+ },
+ "method": "word-counts",
+ "auto": true,
+ "role": "page",
+ "label": null,
+ "words": 87800,
+ "sentences": 7821,
+ "pages": 308,
+ "hours_silent": 5.9,
+ "hours_aloud": 9.8,
+ "difficulty": {
+  "fk_grade": 4.3,
+  "words_per_sentence": 11.2,
+  "median_sentence": null,
+  "long_sentence_share": null,
+  "syllables_per_word": 1.31
+ },
+ "dialogue_share": null,
+ "generated": "2026-12-10",
+ "vocabulary": {
+  "unique_words": 6806,
+  "ttr_1000": 0.409,
+  "rare_share": 0.0342,
+  "distinctive": [
+   {
+    "w": "wearily",
+    "n": 12
+   },
+   {
+    "w": "angina",
+    "n": 13
+   },
+   {
+    "w": "verandah",
+    "n": 9
+   },
+   {
+    "w": "tinned",
+    "n": 8
+   },
+   {
+    "w": "knelt",
+    "n": 9
+   },
+   {
+    "w": "damnation",
+    "n": 10
+   },
+   {
+    "w": "huts",
+    "n": 17
+   },
+   {
+    "w": "whisky",
+    "n": 35
+   },
+   {
+    "w": "bungalow",
+    "n": 17
+   },
+   {
+    "w": "stretcher",
+    "n": 13
+   },
+   {
+    "w": "cockroach",
+    "n": 11
+   },
+   {
+    "w": "exclaimed",
+    "n": 8
+   },
+   {
+    "w": "draught",
+    "n": 8
+   },
+   {
+    "w": "handkerchief",
+    "n": 9
+   },
+   {
+    "w": "aloud",
+    "n": 18
+   },
+   {
+    "w": "handcuffs",
+    "n": 9
+   },
+   {
+    "w": "shillings",
+    "n": 8
+   },
+   {
+    "w": "rosary",
+    "n": 8
+   },
+   {
+    "w": "momentarily",
+    "n": 9
+   },
+   {
+    "w": "wharf",
+    "n": 16
+   },
+   {
+    "w": "diamonds",
+    "n": 55
+   },
+   {
+    "w": "steward",
+    "n": 14
+   },
+   {
+    "w": "unimportant",
+    "n": 8
+   },
+   {
+    "w": "shone",
+    "n": 8
+   }
+  ],
+  "words_to_know": [
+   {
+    "w": "stretcher",
+    "n": 13
+   },
+   {
+    "w": "angina",
+    "n": 13
+   },
+   {
+    "w": "wearily",
+    "n": 12
+   },
+   {
+    "w": "cockroach",
+    "n": 11
+   },
+   {
+    "w": "damnation",
+    "n": 10
+   },
+   {
+    "w": "verandah",
+    "n": 9
+   },
+   {
+    "w": "momentarily",
+    "n": 9
+   },
+   {
+    "w": "knelt",
+    "n": 9
+   },
+   {
+    "w": "handkerchief",
+    "n": 9
+   },
+   {
+    "w": "handcuffs",
+    "n": 9
+   },
+   {
+    "w": "unimportant",
+    "n": 8
+   },
+   {
+    "w": "tinned",
+    "n": 8
+   },
+   {
+    "w": "shone",
+    "n": 8
+   },
+   {
+    "w": "shillings",
+    "n": 8
+   },
+   {
+    "w": "rosary",
+    "n": 8
+   },
+   {
+    "w": "exclaimed",
+    "n": 8
+   },
+   {
+    "w": "draught",
+    "n": 8
+   },
+   {
+    "w": "sleeplessness",
+    "n": 7
+   },
+   {
+    "w": "restlessly",
+    "n": 7
+   },
+   {
+    "w": "moustache",
+    "n": 7
+   },
+   {
+    "w": "mammy",
+    "n": 7
+   },
+   {
+    "w": "leant",
+    "n": 7
+   },
+   {
+    "w": "jetty",
+    "n": 7
+   },
+   {
+    "w": "humbug",
+    "n": 7
+   },
+   {
+    "w": "hopelessly",
+    "n": 7
+   },
+   {
+    "w": "hesitated",
+    "n": 7
+   },
+   {
+    "w": "furiously",
+    "n": 7
+   },
+   {
+    "w": "bromide",
+    "n": 7
+   },
+   {
+    "w": "blackwater",
+    "n": 7
+   },
+   {
+    "w": "wailed",
+    "n": 6
+   }
+  ]
+ },
+ "arc": {
+  "points": [
+   -0.301,
+   -0.212,
+   -0.152,
+   -0.109,
+   0.023,
+   0.27,
+   0.563,
+   0.793,
+   1.012,
+   1.135,
+   1.264,
+   1.423,
+   1.614,
+   1.746,
+   1.777,
+   1.74,
+   1.734,
+   1.822,
+   1.896,
+   1.921,
+   1.868,
+   1.721,
+   1.455,
+   1.231,
+   0.964,
+   0.856,
+   0.635,
+   0.488,
+   0.465,
+   0.506,
+   0.643,
+   0.846,
+   1.002,
+   1.118,
+   1.034,
+   0.893,
+   0.612,
+   0.183,
+   -0.288,
+   -0.756,
+   -1.2,
+   -1.593,
+   -1.812,
+   -1.934,
+   -1.934,
+   -1.747,
+   -1.521,
+   -1.238,
+   -1.024,
+   -0.844,
+   -0.53,
+   -0.358,
+   -0.2,
+   -0.068,
+   -0.039,
+   0.121,
+   0.235,
+   0.388,
+   0.646,
+   0.619,
+   0.667,
+   0.584,
+   0.44,
+   0.325,
+   0.085,
+   -0.089,
+   -0.255,
+   -0.587,
+   -0.687,
+   -0.801,
+   -0.75,
+   -0.591,
+   -0.448,
+   -0.187,
+   -0.072,
+   -0.051,
+   0.071,
+   -0.004,
+   -0.073,
+   -0.137,
+   -0.197,
+   -0.323,
+   -0.659,
+   -0.832,
+   -0.874,
+   -0.983,
+   -0.917,
+   -0.963,
+   -1.108,
+   -1.302,
+   -1.355,
+   -1.243,
+   -1.215,
+   -1.25,
+   -1.153,
+   -1.094,
+   -1.038,
+   -0.91,
+   -0.758,
+   -0.67
+  ],
+  "chapter_marks": [],
+  "method": "VADER word sentiment on each page's word counts (no text), 100 equal slices, smoothed, z-scored"
+ },
+ "cast": {
+  "nodes": [
+   {
+    "id": "Scobie",
+    "mentions": 622,
+    "first_chapter": 1,
+    "by_chapter": [
+     77,
+     71,
+     47,
+     85,
+     62,
+     60,
+     51,
+     57,
+     95,
+     17
+    ]
+   },
+   {
+    "id": "Wilson",
+    "mentions": 309,
+    "first_chapter": 1,
+    "by_chapter": [
+     37,
+     9,
+     71,
+     18,
+     31,
+     34,
+     35,
+     35,
+     27,
+     12
+    ]
+   },
+   {
+    "id": "Yusef",
+    "mentions": 230,
+    "first_chapter": 1,
+    "by_chapter": [
+     18,
+     6,
+     18,
+     45,
+     11,
+     45,
+     13,
+     23,
+     47,
+     4
+    ]
+   },
+   {
+    "id": "Louise",
+    "mentions": 166,
+    "first_chapter": 1,
+    "by_chapter": [
+     25,
+     19,
+     13,
+     22,
+     3,
+     6,
+     14,
+     28,
+     15,
+     21
+    ]
+   },
+   {
+    "id": "Ali",
+    "mentions": 98,
+    "first_chapter": 1,
+    "by_chapter": [
+     9,
+     8,
+     22,
+     6,
+     1,
+     1,
+     0,
+     9,
+     35,
+     7
+    ]
+   },
+   {
+    "id": "Harris",
+    "mentions": 88,
+    "first_chapter": 1,
+    "by_chapter": [
+     12,
+     0,
+     30,
+     1,
+     0,
+     31,
+     2,
+     10,
+     2,
+     0
+    ]
+   },
+   {
+    "id": "Commissioner",
+    "mentions": 76,
+    "first_chapter": 1,
+    "by_chapter": [
+     15,
+     2,
+     7,
+     7,
+     8,
+     6,
+     9,
+     1,
+     12,
+     9
+    ]
+   },
+   {
+    "id": "Tallit",
+    "mentions": 76,
+    "first_chapter": 1,
+    "by_chapter": [
+     3,
+     0,
+     28,
+     20,
+     7,
+     13,
+     3,
+     2,
+     0,
+     0
+    ]
+   },
+   {
+    "id": "Ticki",
+    "mentions": 73,
+    "first_chapter": 1,
+    "by_chapter": [
+     10,
+     24,
+     6,
+     13,
+     2,
+     0,
+     0,
+     7,
+     2,
+     9
+    ]
+   },
+   {
+    "id": "Helen",
+    "mentions": 52,
+    "first_chapter": 5,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     0,
+     4,
+     6,
+     10,
+     11,
+     12,
+     9
+    ]
+   },
+   {
+    "id": "Bagster",
+    "mentions": 37,
+    "first_chapter": 6,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     14,
+     3,
+     4,
+     1,
+     15
+    ]
+   },
+   {
+    "id": "Pemberton",
+    "mentions": 32,
+    "first_chapter": 3,
+    "by_chapter": [
+     0,
+     0,
+     14,
+     5,
+     1,
+     1,
+     4,
+     4,
+     3,
+     0
+    ]
+   }
+  ],
+  "edges": [
+   {
+    "a": "Scobie",
+    "b": "Wilson",
+    "w": 68
+   },
+   {
+    "a": "Louise",
+    "b": "Scobie",
+    "w": 63
+   },
+   {
+    "a": "Scobie",
+    "b": "Yusef",
+    "w": 57
+   },
+   {
+    "a": "Commissioner",
+    "b": "Scobie",
+    "w": 37
+   },
+   {
+    "a": "Louise",
+    "b": "Wilson",
+    "w": 36
+   },
+   {
+    "a": "Ali",
+    "b": "Scobie",
+    "w": 33
+   },
+   {
+    "a": "Harris",
+    "b": "Wilson",
+    "w": 31
+   },
+   {
+    "a": "Ali",
+    "b": "Louise",
+    "w": 24
+   },
+   {
+    "a": "Wilson",
+    "b": "Yusef",
+    "w": 24
+   },
+   {
+    "a": "Helen",
+    "b": "Scobie",
+    "w": 24
+   },
+   {
+    "a": "Scobie",
+    "b": "Tallit",
+    "w": 23
+   },
+   {
+    "a": "Tallit",
+    "b": "Yusef",
+    "w": 21
+   },
+   {
+    "a": "Helen",
+    "b": "Louise",
+    "w": 19
+   },
+   {
+    "a": "Commissioner",
+    "b": "Louise",
+    "w": 18
+   },
+   {
+    "a": "Pemberton",
+    "b": "Scobie",
+    "w": 18
+   },
+   {
+    "a": "Harris",
+    "b": "Scobie",
+    "w": 17
+   },
+   {
+    "a": "Louise",
+    "b": "Ticki",
+    "w": 16
+   },
+   {
+    "a": "Scobie",
+    "b": "Ticki",
+    "w": 15
+   },
+   {
+    "a": "Louise",
+    "b": "Yusef",
+    "w": 15
+   },
+   {
+    "a": "Tallit",
+    "b": "Wilson",
+    "w": 14
+   },
+   {
+    "a": "Commissioner",
+    "b": "Yusef",
+    "w": 13
+   },
+   {
+    "a": "Ali",
+    "b": "Wilson",
+    "w": 13
+   },
+   {
+    "a": "Ali",
+    "b": "Yusef",
+    "w": 13
+   },
+   {
+    "a": "Louise",
+    "b": "Pemberton",
+    "w": 12
+   },
+   {
+    "a": "Helen",
+    "b": "Wilson",
+    "w": 12
+   },
+   {
+    "a": "Commissioner",
+    "b": "Wilson",
+    "w": 11
+   },
+   {
+    "a": "Ali",
+    "b": "Pemberton",
+    "w": 9
+   },
+   {
+    "a": "Ali",
+    "b": "Ticki",
+    "w": 8
+   },
+   {
+    "a": "Commissioner",
+    "b": "Ticki",
+    "w": 8
+   },
+   {
+    "a": "Harris",
+    "b": "Louise",
+    "w": 8
+   },
+   {
+    "a": "Ticki",
+    "b": "Wilson",
+    "w": 8
+   },
+   {
+    "a": "Commissioner",
+    "b": "Pemberton",
+    "w": 8
+   },
+   {
+    "a": "Pemberton",
+    "b": "Yusef",
+    "w": 8
+   },
+   {
+    "a": "Ali",
+    "b": "Commissioner",
+    "w": 7
+   },
+   {
+    "a": "Pemberton",
+    "b": "Wilson",
+    "w": 7
+   },
+   {
+    "a": "Commissioner",
+    "b": "Tallit",
+    "w": 7
+   },
+   {
+    "a": "Bagster",
+    "b": "Helen",
+    "w": 7
+   },
+   {
+    "a": "Bagster",
+    "b": "Louise",
+    "w": 7
+   },
+   {
+    "a": "Bagster",
+    "b": "Scobie",
+    "w": 6
+   },
+   {
+    "a": "Commissioner",
+    "b": "Helen",
+    "w": 6
+   },
+   {
+    "a": "Ali",
+    "b": "Helen",
+    "w": 6
+   },
+   {
+    "a": "Louise",
+    "b": "Tallit",
+    "w": 5
+   },
+   {
+    "a": "Helen",
+    "b": "Pemberton",
+    "w": 5
+   },
+   {
+    "a": "Harris",
+    "b": "Yusef",
+    "w": 4
+   },
+   {
+    "a": "Bagster",
+    "b": "Wilson",
+    "w": 4
+   },
+   {
+    "a": "Helen",
+    "b": "Yusef",
+    "w": 4
+   },
+   {
+    "a": "Harris",
+    "b": "Tallit",
+    "w": 3
+   },
+   {
+    "a": "Ali",
+    "b": "Harris",
+    "w": 3
+   },
+   {
+    "a": "Ali",
+    "b": "Tallit",
+    "w": 3
+   },
+   {
+    "a": "Harris",
+    "b": "Helen",
+    "w": 3
+   }
+  ],
+  "slices": 10,
+  "method": "The most-named proper nouns in HathiTrust's per-page word counts (can include places). Two are linked when named on the same page 3+ times. Columns are tenths of the book."
+ }
+}

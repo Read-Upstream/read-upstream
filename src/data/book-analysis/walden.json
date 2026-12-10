@@ -1,0 +1,427 @@
+{
+ "slug": "walden",
+ "source": {
+  "name": "Project Gutenberg",
+  "id": 205,
+  "title": "Walden, and On The Duty Of Civil Disobedience",
+  "url": "https://www.gutenberg.org/ebooks/205"
+ },
+ "method": "full-text",
+ "auto": true,
+ "role": "page",
+ "label": null,
+ "words": 116919,
+ "sentences": 3961,
+ "hours_silent": 7.8,
+ "hours_aloud": 13.0,
+ "difficulty": {
+  "fk_grade": 12.0,
+  "words_per_sentence": 29.5,
+  "median_sentence": 23,
+  "long_sentence_share": 0.232,
+  "syllables_per_word": 1.36
+ },
+ "sentence_hist": [
+  0.0235,
+  0.1308,
+  0.1439,
+  0.1363,
+  0.1121,
+  0.0995,
+  0.1315,
+  0.0843,
+  0.1381
+ ],
+ "dialogue_share": 0.044,
+ "generated": "2026-12-10",
+ "vocabulary": {
+  "unique_words": 11097,
+  "ttr_1000": 0.446,
+  "rare_share": 0.0345,
+  "distinctive": [
+   {
+    "w": "townsmen",
+    "n": 16
+   },
+   {
+    "w": "perchance",
+    "n": 39
+   },
+   {
+    "w": "muskrats",
+    "n": 8
+   },
+   {
+    "w": "woodchucks",
+    "n": 8
+   },
+   {
+    "w": "pickerel",
+    "n": 12
+   },
+   {
+    "w": "hoeing",
+    "n": 12
+   },
+   {
+    "w": "woodchuck",
+    "n": 12
+   },
+   {
+    "w": "endeavoring",
+    "n": 8
+   },
+   {
+    "w": "thither",
+    "n": 13
+   },
+   {
+    "w": "meanness",
+    "n": 8
+   },
+   {
+    "w": "fain",
+    "n": 9
+   },
+   {
+    "w": "dwelt",
+    "n": 10
+   },
+   {
+    "w": "pond",
+    "n": 203
+   },
+   {
+    "w": "plastering",
+    "n": 8
+   },
+   {
+    "w": "excepting",
+    "n": 10
+   },
+   {
+    "w": "oxen",
+    "n": 11
+   },
+   {
+    "w": "loon",
+    "n": 13
+   },
+   {
+    "w": "labors",
+    "n": 8
+   },
+   {
+    "w": "perch",
+    "n": 20
+   },
+   {
+    "w": "garret",
+    "n": 8
+   },
+   {
+    "w": "pines",
+    "n": 27
+   },
+   {
+    "w": "ponds",
+    "n": 25
+   },
+   {
+    "w": "nearer",
+    "n": 20
+   },
+   {
+    "w": "haste",
+    "n": 19
+   }
+  ],
+  "words_to_know": [
+   {
+    "w": "perchance",
+    "n": 39
+   },
+   {
+    "w": "perch",
+    "n": 20
+   },
+   {
+    "w": "thither",
+    "n": 13
+   },
+   {
+    "w": "woodchuck",
+    "n": 12
+   },
+   {
+    "w": "pickerel",
+    "n": 12
+   },
+   {
+    "w": "hoeing",
+    "n": 12
+   },
+   {
+    "w": "partridge",
+    "n": 11
+   },
+   {
+    "w": "stumps",
+    "n": 10
+   },
+   {
+    "w": "serene",
+    "n": 10
+   },
+   {
+    "w": "hounds",
+    "n": 10
+   },
+   {
+    "w": "hearth",
+    "n": 10
+   },
+   {
+    "w": "excepting",
+    "n": 10
+   },
+   {
+    "w": "dwelt",
+    "n": 10
+   },
+   {
+    "w": "manure",
+    "n": 9
+   },
+   {
+    "w": "plastering",
+    "n": 8
+   },
+   {
+    "w": "pastures",
+    "n": 8
+   },
+   {
+    "w": "meanness",
+    "n": 8
+   },
+   {
+    "w": "labors",
+    "n": 8
+   },
+   {
+    "w": "garret",
+    "n": 8
+   },
+   {
+    "w": "flocks",
+    "n": 8
+   },
+   {
+    "w": "fable",
+    "n": 8
+   },
+   {
+    "w": "endeavoring",
+    "n": 8
+   },
+   {
+    "w": "burrow",
+    "n": 8
+   },
+   {
+    "w": "agreeable",
+    "n": 8
+   },
+   {
+    "w": "whence",
+    "n": 7
+   },
+   {
+    "w": "vigor",
+    "n": 7
+   },
+   {
+    "w": "swallows",
+    "n": 7
+   },
+   {
+    "w": "superfluous",
+    "n": 7
+   },
+   {
+    "w": "rafters",
+    "n": 7
+   },
+   {
+    "w": "plough",
+    "n": 7
+   }
+  ]
+ },
+ "chapters": [
+  {
+   "n": 1,
+   "label": "Whole book",
+   "title": null,
+   "words": 116919,
+   "aloud_min": 779,
+   "silent_min": 468
+  }
+ ],
+ "first_line": "Economy Where I Lived, and What I Lived For Reading Sounds Solitude Visitors The Bean-Field The Village The Ponds Baker Farm Higher Laws Brute Neighbors House-Warming Former Inhabitants and Winter Visitors Winter Animals The Pond in Winter Spring Conclusion",
+ "arc": {
+  "points": [
+   -0.628,
+   -0.679,
+   -0.628,
+   -0.644,
+   -0.614,
+   -0.573,
+   -0.565,
+   -0.497,
+   -0.467,
+   -0.325,
+   -0.152,
+   -0.037,
+   0.147,
+   0.261,
+   0.449,
+   0.702,
+   0.847,
+   0.964,
+   1.039,
+   1.142,
+   1.249,
+   1.429,
+   1.61,
+   1.678,
+   1.686,
+   1.713,
+   1.736,
+   1.736,
+   1.692,
+   1.568,
+   1.305,
+   1.06,
+   0.865,
+   0.677,
+   0.568,
+   0.529,
+   0.523,
+   0.526,
+   0.58,
+   0.633,
+   0.727,
+   0.795,
+   0.816,
+   0.816,
+   0.777,
+   0.712,
+   0.596,
+   0.513,
+   0.469,
+   0.35,
+   0.241,
+   0.202,
+   0.13,
+   0.037,
+   -0.053,
+   -0.159,
+   -0.288,
+   -0.366,
+   -0.328,
+   -0.256,
+   -0.163,
+   -0.07,
+   0.041,
+   0.069,
+   0.184,
+   0.292,
+   0.325,
+   0.206,
+   -0.039,
+   -0.391,
+   -0.715,
+   -1.052,
+   -1.241,
+   -1.37,
+   -1.486,
+   -1.522,
+   -1.461,
+   -1.215,
+   -0.848,
+   -0.534,
+   -0.192,
+   0.08,
+   0.214,
+   0.39,
+   0.469,
+   0.499,
+   0.34,
+   0.042,
+   -0.221,
+   -0.517,
+   -0.836,
+   -1.079,
+   -1.441,
+   -1.79,
+   -2.104,
+   -2.211,
+   -2.269,
+   -2.343,
+   -2.413,
+   -2.46
+  ],
+  "chapter_marks": [
+   0.0
+  ],
+  "method": "VADER sentence sentiment, 100 equal slices, smoothed, z-scored"
+ },
+ "cast": {
+  "nodes": [
+   {
+    "id": "Walden",
+    "mentions": 82,
+    "first_chapter": 1,
+    "by_chapter": [
+     82
+    ]
+   },
+   {
+    "id": "Concord",
+    "mentions": 43,
+    "first_chapter": 1,
+    "by_chapter": [
+     43
+    ]
+   },
+   {
+    "id": "England",
+    "mentions": 34,
+    "first_chapter": 1,
+    "by_chapter": [
+     34
+    ]
+   }
+  ],
+  "edges": [
+   {
+    "a": "Concord",
+    "b": "Walden",
+    "w": 11
+   },
+   {
+    "a": "Concord",
+    "b": "England",
+    "w": 4
+   },
+   {
+    "a": "England",
+    "b": "Walden",
+    "w": 2
+   }
+  ],
+  "method": "Name mentions; two characters are linked when named in the same paragraph (2+ times). Names found automatically: the most-named capitalised words, which can include places."
+ }
+}

@@ -1,0 +1,731 @@
+{
+ "slug": "light-in-august",
+ "source": {
+  "name": "HathiTrust",
+  "id": "mdp.39015047734325",
+  "title": "Light in August /",
+  "url": "https://babel.hathitrust.org/cgi/pt?id=mdp.39015047734325",
+  "edition": "1950"
+ },
+ "method": "word-counts",
+ "auto": true,
+ "role": "page",
+ "label": null,
+ "words": 158321,
+ "sentences": 10990,
+ "pages": 464,
+ "hours_silent": 10.6,
+ "hours_aloud": 17.6,
+ "difficulty": {
+  "fk_grade": 5.2,
+  "words_per_sentence": 14.4,
+  "median_sentence": null,
+  "long_sentence_share": null,
+  "syllables_per_word": 1.29
+ },
+ "dialogue_share": null,
+ "generated": "2026-12-10",
+ "vocabulary": {
+  "unique_words": 9258,
+  "ttr_1000": 0.371,
+  "rare_share": 0.0264,
+  "distinctive": [
+   {
+    "w": "bitchery",
+    "n": 10
+   },
+   {
+    "w": "sunbonnet",
+    "n": 10
+   },
+   {
+    "w": "durn",
+    "n": 23
+   },
+   {
+    "w": "twentyfive",
+    "n": 10
+   },
+   {
+    "w": "knowed",
+    "n": 38
+   },
+   {
+    "w": "waked",
+    "n": 12
+   },
+   {
+    "w": "whirled",
+    "n": 9
+   },
+   {
+    "w": "nigger",
+    "n": 119
+   },
+   {
+    "w": "reckon",
+    "n": 262
+   },
+   {
+    "w": "hollering",
+    "n": 21
+   },
+   {
+    "w": "musing",
+    "n": 16
+   },
+   {
+    "w": "motionless",
+    "n": 36
+   },
+   {
+    "w": "rapt",
+    "n": 13
+   },
+   {
+    "w": "shapeless",
+    "n": 9
+   },
+   {
+    "w": "astonishment",
+    "n": 25
+   },
+   {
+    "w": "overalls",
+    "n": 30
+   },
+   {
+    "w": "squatted",
+    "n": 9
+   },
+   {
+    "w": "afire",
+    "n": 8
+   },
+   {
+    "w": "gaunt",
+    "n": 21
+   },
+   {
+    "w": "planing",
+    "n": 15
+   },
+   {
+    "w": "galloping",
+    "n": 21
+   },
+   {
+    "w": "implacable",
+    "n": 10
+   },
+   {
+    "w": "dietitian",
+    "n": 12
+   },
+   {
+    "w": "glared",
+    "n": 9
+   }
+  ],
+  "words_to_know": [
+   {
+    "w": "knowed",
+    "n": 38
+   },
+   {
+    "w": "motionless",
+    "n": 36
+   },
+   {
+    "w": "overalls",
+    "n": 30
+   },
+   {
+    "w": "pulpit",
+    "n": 28
+   },
+   {
+    "w": "sprang",
+    "n": 25
+   },
+   {
+    "w": "astonishment",
+    "n": 25
+   },
+   {
+    "w": "matron",
+    "n": 22
+   },
+   {
+    "w": "yonder",
+    "n": 21
+   },
+   {
+    "w": "hollering",
+    "n": 21
+   },
+   {
+    "w": "gaunt",
+    "n": 21
+   },
+   {
+    "w": "galloping",
+    "n": 21
+   },
+   {
+    "w": "ceases",
+    "n": 19
+   },
+   {
+    "w": "mules",
+    "n": 17
+   },
+   {
+    "w": "soiled",
+    "n": 16
+   },
+   {
+    "w": "musing",
+    "n": 16
+   },
+   {
+    "w": "serene",
+    "n": 15
+   },
+   {
+    "w": "sawdust",
+    "n": 15
+   },
+   {
+    "w": "planing",
+    "n": 15
+   },
+   {
+    "w": "jerked",
+    "n": 15
+   },
+   {
+    "w": "lighted",
+    "n": 14
+   },
+   {
+    "w": "fumbling",
+    "n": 14
+   },
+   {
+    "w": "abomination",
+    "n": 14
+   },
+   {
+    "w": "propped",
+    "n": 13
+   },
+   {
+    "w": "inescapable",
+    "n": 13
+   },
+   {
+    "w": "waked",
+    "n": 12
+   },
+   {
+    "w": "panting",
+    "n": 12
+   },
+   {
+    "w": "dietitian",
+    "n": 12
+   },
+   {
+    "w": "wailing",
+    "n": 11
+   },
+   {
+    "w": "tranquil",
+    "n": 11
+   },
+   {
+    "w": "squatting",
+    "n": 11
+   }
+  ]
+ },
+ "arc": {
+  "points": [
+   2.429,
+   2.332,
+   2.224,
+   2.176,
+   2.104,
+   1.955,
+   1.795,
+   1.549,
+   1.296,
+   1.05,
+   0.8,
+   0.596,
+   0.341,
+   0.12,
+   -0.104,
+   -0.233,
+   -0.307,
+   -0.401,
+   -0.485,
+   -0.541,
+   -0.616,
+   -0.646,
+   -0.663,
+   -0.645,
+   -0.68,
+   -0.707,
+   -0.605,
+   -0.453,
+   -0.256,
+   -0.042,
+   0.17,
+   0.322,
+   0.488,
+   0.667,
+   0.838,
+   0.865,
+   0.802,
+   0.735,
+   0.603,
+   0.371,
+   0.185,
+   -0.062,
+   -0.366,
+   -0.669,
+   -0.899,
+   -1.059,
+   -1.298,
+   -1.474,
+   -1.544,
+   -1.591,
+   -1.549,
+   -1.439,
+   -1.293,
+   -1.154,
+   -1.021,
+   -0.809,
+   -0.598,
+   -0.418,
+   -0.261,
+   -0.22,
+   -0.23,
+   -0.279,
+   -0.347,
+   -0.426,
+   -0.562,
+   -0.749,
+   -0.989,
+   -1.209,
+   -1.31,
+   -1.343,
+   -1.394,
+   -1.404,
+   -1.398,
+   -1.32,
+   -1.123,
+   -0.811,
+   -0.534,
+   -0.332,
+   -0.123,
+   0.137,
+   0.358,
+   0.542,
+   0.657,
+   0.658,
+   0.551,
+   0.508,
+   0.49,
+   0.393,
+   0.288,
+   0.186,
+   0.135,
+   0.205,
+   0.329,
+   0.579,
+   0.801,
+   1.102,
+   1.254,
+   1.424,
+   1.658,
+   1.926
+  ],
+  "chapter_marks": [],
+  "method": "VADER word sentiment on each page's word counts (no text), 100 equal slices, smoothed, z-scored"
+ },
+ "cast": {
+  "nodes": [
+   {
+    "id": "Byron",
+    "mentions": 316,
+    "first_chapter": 1,
+    "by_chapter": [
+     35,
+     80,
+     6,
+     0,
+     0,
+     25,
+     50,
+     78,
+     41,
+     1
+    ]
+   },
+   {
+    "id": "Brown",
+    "mentions": 250,
+    "first_chapter": 1,
+    "by_chapter": [
+     34,
+     71,
+     56,
+     0,
+     0,
+     32,
+     14,
+     5,
+     38,
+     0
+    ]
+   },
+   {
+    "id": "Hightower",
+    "mentions": 175,
+    "first_chapter": 1,
+    "by_chapter": [
+     17,
+     46,
+     3,
+     0,
+     0,
+     9,
+     27,
+     50,
+     19,
+     4
+    ]
+   },
+   {
+    "id": "Joe",
+    "mentions": 138,
+    "first_chapter": 1,
+    "by_chapter": [
+     7,
+     9,
+     2,
+     77,
+     34,
+     2,
+     0,
+     6,
+     1,
+     0
+    ]
+   },
+   {
+    "id": "McEachern",
+    "mentions": 123,
+    "first_chapter": 1,
+    "by_chapter": [
+     2,
+     0,
+     15,
+     98,
+     5,
+     3,
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "id": "Negro",
+    "mentions": 122,
+    "first_chapter": 1,
+    "by_chapter": [
+     3,
+     16,
+     10,
+     5,
+     10,
+     23,
+     26,
+     1,
+     17,
+     11
+    ]
+   },
+   {
+    "id": "Jefferson",
+    "mentions": 109,
+    "first_chapter": 1,
+    "by_chapter": [
+     24,
+     20,
+     1,
+     0,
+     2,
+     6,
+     25,
+     7,
+     12,
+     12
+    ]
+   },
+   {
+    "id": "Hines",
+    "mentions": 73,
+    "first_chapter": 7,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     14,
+     59,
+     0,
+     0
+    ]
+   },
+   {
+    "id": "Doc",
+    "mentions": 70,
+    "first_chapter": 7,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     13,
+     57,
+     0,
+     0
+    ]
+   },
+   {
+    "id": "Faulkner",
+    "mentions": 51,
+    "first_chapter": 1,
+    "by_chapter": [
+     51,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "id": "Burch",
+    "mentions": 50,
+    "first_chapter": 1,
+    "by_chapter": [
+     19,
+     13,
+     0,
+     0,
+     0,
+     0,
+     9,
+     3,
+     6,
+     0
+    ]
+   },
+   {
+    "id": "Armstid",
+    "mentions": 46,
+    "first_chapter": 1,
+    "by_chapter": [
+     46,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   }
+  ],
+  "edges": [
+   {
+    "a": "Byron",
+    "b": "Hightower",
+    "w": 61
+   },
+   {
+    "a": "Brown",
+    "b": "Byron",
+    "w": 33
+   },
+   {
+    "a": "Joe",
+    "b": "McEachern",
+    "w": 25
+   },
+   {
+    "a": "Byron",
+    "b": "Jefferson",
+    "w": 24
+   },
+   {
+    "a": "Hightower",
+    "b": "Jefferson",
+    "w": 19
+   },
+   {
+    "a": "Byron",
+    "b": "Negro",
+    "w": 14
+   },
+   {
+    "a": "Jefferson",
+    "b": "Negro",
+    "w": 13
+   },
+   {
+    "a": "Brown",
+    "b": "Hightower",
+    "w": 13
+   },
+   {
+    "a": "Burch",
+    "b": "Jefferson",
+    "w": 12
+   },
+   {
+    "a": "Doc",
+    "b": "Hines",
+    "w": 12
+   },
+   {
+    "a": "Armstid",
+    "b": "Jefferson",
+    "w": 11
+   },
+   {
+    "a": "Hightower",
+    "b": "Negro",
+    "w": 11
+   },
+   {
+    "a": "Burch",
+    "b": "Byron",
+    "w": 11
+   },
+   {
+    "a": "Brown",
+    "b": "Negro",
+    "w": 10
+   },
+   {
+    "a": "Byron",
+    "b": "Hines",
+    "w": 10
+   },
+   {
+    "a": "Armstid",
+    "b": "Burch",
+    "w": 9
+   },
+   {
+    "a": "Brown",
+    "b": "Jefferson",
+    "w": 9
+   },
+   {
+    "a": "Doc",
+    "b": "Jefferson",
+    "w": 7
+   },
+   {
+    "a": "Hightower",
+    "b": "Hines",
+    "w": 7
+   },
+   {
+    "a": "Faulkner",
+    "b": "Hightower",
+    "w": 6
+   },
+   {
+    "a": "Faulkner",
+    "b": "Joe",
+    "w": 6
+   },
+   {
+    "a": "Brown",
+    "b": "Burch",
+    "w": 6
+   },
+   {
+    "a": "Hightower",
+    "b": "Joe",
+    "w": 5
+   },
+   {
+    "a": "Byron",
+    "b": "Joe",
+    "w": 5
+   },
+   {
+    "a": "Hines",
+    "b": "Jefferson",
+    "w": 5
+   },
+   {
+    "a": "Brown",
+    "b": "Joe",
+    "w": 4
+   },
+   {
+    "a": "Burch",
+    "b": "Hightower",
+    "w": 4
+   },
+   {
+    "a": "Joe",
+    "b": "Negro",
+    "w": 4
+   },
+   {
+    "a": "Byron",
+    "b": "Doc",
+    "w": 4
+   },
+   {
+    "a": "Doc",
+    "b": "Hightower",
+    "w": 4
+   },
+   {
+    "a": "Byron",
+    "b": "Faulkner",
+    "w": 3
+   },
+   {
+    "a": "McEachern",
+    "b": "Negro",
+    "w": 3
+   }
+  ],
+  "slices": 10,
+  "method": "The most-named proper nouns in HathiTrust's per-page word counts (can include places). Two are linked when named on the same page 3+ times. Columns are tenths of the book."
+ }
+}

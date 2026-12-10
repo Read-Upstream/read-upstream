@@ -1,0 +1,534 @@
+{
+ "slug": "dr-jekyll-and-mr-hyde",
+ "source": {
+  "name": "Project Gutenberg",
+  "id": 43,
+  "title": "The strange case of Dr. Jekyll and Mr. Hyde",
+  "url": "https://www.gutenberg.org/ebooks/43"
+ },
+ "method": "full-text",
+ "auto": true,
+ "role": "page",
+ "label": null,
+ "words": 25787,
+ "sentences": 1120,
+ "hours_silent": 1.7,
+ "hours_aloud": 2.9,
+ "difficulty": {
+  "fk_grade": 9.2,
+  "words_per_sentence": 23.0,
+  "median_sentence": 18.0,
+  "long_sentence_share": 0.163,
+  "syllables_per_word": 1.34
+ },
+ "sentence_hist": [
+  0.0973,
+  0.1679,
+  0.1616,
+  0.1196,
+  0.0955,
+  0.0848,
+  0.117,
+  0.0786,
+  0.0777
+ ],
+ "dialogue_share": 0.314,
+ "generated": "2026-12-10",
+ "vocabulary": {
+  "unique_words": 3970,
+  "ttr_1000": 0.431,
+  "rare_share": 0.0399,
+  "distinctive": [
+   {
+    "w": "countenance",
+    "n": 8
+   },
+   {
+    "w": "lighted",
+    "n": 8
+   },
+   {
+    "w": "cheque",
+    "n": 10
+   },
+   {
+    "w": "scarce",
+    "n": 8
+   },
+   {
+    "w": "drawer",
+    "n": 9
+   },
+   {
+    "w": "lawyer",
+    "n": 67
+   },
+   {
+    "w": "candle",
+    "n": 9
+   },
+   {
+    "w": "bore",
+    "n": 9
+   },
+   {
+    "w": "curiosity",
+    "n": 9
+   },
+   {
+    "w": "butler",
+    "n": 11
+   },
+   {
+    "w": "gentleman",
+    "n": 13
+   },
+   {
+    "w": "visitor",
+    "n": 9
+   },
+   {
+    "w": "cabinet",
+    "n": 26
+   },
+   {
+    "w": "replied",
+    "n": 15
+   },
+   {
+    "w": "servants",
+    "n": 8
+   },
+   {
+    "w": "contents",
+    "n": 11
+   },
+   {
+    "w": "terror",
+    "n": 13
+   },
+   {
+    "w": "cried",
+    "n": 11
+   },
+   {
+    "w": "creature",
+    "n": 10
+   },
+   {
+    "w": "pale",
+    "n": 8
+   },
+   {
+    "w": "conscious",
+    "n": 9
+   },
+   {
+    "w": "laboratory",
+    "n": 10
+   },
+   {
+    "w": "strange",
+    "n": 20
+   },
+   {
+    "w": "struck",
+    "n": 12
+   }
+  ],
+  "words_to_know": [
+   {
+    "w": "lighted",
+    "n": 8
+   },
+   {
+    "w": "countenance",
+    "n": 8
+   },
+   {
+    "w": "hitherto",
+    "n": 6
+   },
+   {
+    "w": "draught",
+    "n": 6
+   },
+   {
+    "w": "pangs",
+    "n": 5
+   },
+   {
+    "w": "inquired",
+    "n": 5
+   },
+   {
+    "w": "deformity",
+    "n": 5
+   },
+   {
+    "w": "trifle",
+    "n": 4
+   },
+   {
+    "w": "trembling",
+    "n": 4
+   },
+   {
+    "w": "shone",
+    "n": 4
+   },
+   {
+    "w": "sensations",
+    "n": 4
+   },
+   {
+    "w": "powders",
+    "n": 4
+   },
+   {
+    "w": "penitence",
+    "n": 4
+   },
+   {
+    "w": "impatience",
+    "n": 4
+   },
+   {
+    "w": "hearth",
+    "n": 4
+   },
+   {
+    "w": "gallows",
+    "n": 4
+   },
+   {
+    "w": "chanced",
+    "n": 4
+   },
+   {
+    "w": "stair",
+    "n": 3
+   },
+   {
+    "w": "sprang",
+    "n": 3
+   },
+   {
+    "w": "solemnly",
+    "n": 3
+   },
+   {
+    "w": "slumber",
+    "n": 3
+   },
+   {
+    "w": "sighed",
+    "n": 3
+   },
+   {
+    "w": "raged",
+    "n": 3
+   },
+   {
+    "w": "quaint",
+    "n": 3
+   },
+   {
+    "w": "pedant",
+    "n": 3
+   },
+   {
+    "w": "locksmith",
+    "n": 3
+   },
+   {
+    "w": "leaped",
+    "n": 3
+   },
+   {
+    "w": "incongruous",
+    "n": 3
+   },
+   {
+    "w": "gaiety",
+    "n": 3
+   },
+   {
+    "w": "displeasing",
+    "n": 3
+   }
+  ]
+ },
+ "chapters": [
+  {
+   "n": 1,
+   "label": "Whole book",
+   "title": null,
+   "words": 25787,
+   "aloud_min": 172,
+   "silent_min": 103
+  }
+ ],
+ "first_line": "The Strange Case Of Dr. Jekyll And Mr. Hyde",
+ "arc": {
+  "points": [
+   1.12,
+   1.109,
+   0.986,
+   0.932,
+   0.907,
+   0.936,
+   0.966,
+   0.993,
+   0.982,
+   0.99,
+   1.035,
+   1.183,
+   1.217,
+   1.276,
+   1.255,
+   1.292,
+   1.325,
+   1.344,
+   1.346,
+   1.289,
+   1.196,
+   1.285,
+   1.294,
+   1.301,
+   1.2,
+   1.052,
+   0.936,
+   0.879,
+   0.848,
+   0.808,
+   0.594,
+   0.41,
+   0.237,
+   0.024,
+   -0.13,
+   -0.266,
+   -0.413,
+   -0.586,
+   -0.694,
+   -0.716,
+   -0.721,
+   -0.702,
+   -0.548,
+   -0.441,
+   -0.348,
+   -0.297,
+   -0.211,
+   -0.133,
+   -0.098,
+   -0.074,
+   -0.091,
+   -0.155,
+   -0.176,
+   -0.21,
+   -0.184,
+   -0.18,
+   -0.2,
+   -0.134,
+   -0.062,
+   0.094,
+   0.276,
+   0.414,
+   0.598,
+   0.663,
+   0.746,
+   0.781,
+   0.735,
+   0.675,
+   0.46,
+   0.182,
+   -0.089,
+   -0.444,
+   -0.69,
+   -0.83,
+   -0.889,
+   -0.99,
+   -1.03,
+   -0.883,
+   -0.686,
+   -0.453,
+   -0.28,
+   -0.171,
+   -0.235,
+   -0.321,
+   -0.27,
+   -0.296,
+   -0.493,
+   -0.685,
+   -0.949,
+   -1.09,
+   -1.22,
+   -1.318,
+   -1.477,
+   -1.738,
+   -2.064,
+   -2.295,
+   -2.426,
+   -2.529,
+   -2.684,
+   -2.872
+  ],
+  "chapter_marks": [
+   0.0
+  ],
+  "method": "VADER sentence sentiment, 100 equal slices, smoothed, z-scored"
+ },
+ "cast": {
+  "nodes": [
+   {
+    "id": "Utterson",
+    "mentions": 131,
+    "first_chapter": 1,
+    "by_chapter": [
+     131
+    ]
+   },
+   {
+    "id": "Hyde",
+    "mentions": 99,
+    "first_chapter": 1,
+    "by_chapter": [
+     99
+    ]
+   },
+   {
+    "id": "Jekyll",
+    "mentions": 97,
+    "first_chapter": 1,
+    "by_chapter": [
+     97
+    ]
+   },
+   {
+    "id": "Poole",
+    "mentions": 61,
+    "first_chapter": 1,
+    "by_chapter": [
+     61
+    ]
+   },
+   {
+    "id": "Lanyon",
+    "mentions": 30,
+    "first_chapter": 1,
+    "by_chapter": [
+     30
+    ]
+   },
+   {
+    "id": "Henry",
+    "mentions": 27,
+    "first_chapter": 1,
+    "by_chapter": [
+     27
+    ]
+   },
+   {
+    "id": "Edward",
+    "mentions": 25,
+    "first_chapter": 1,
+    "by_chapter": [
+     25
+    ]
+   }
+  ],
+  "edges": [
+   {
+    "a": "Hyde",
+    "b": "Jekyll",
+    "w": 30
+   },
+   {
+    "a": "Jekyll",
+    "b": "Utterson",
+    "w": 25
+   },
+   {
+    "a": "Henry",
+    "b": "Jekyll",
+    "w": 24
+   },
+   {
+    "a": "Hyde",
+    "b": "Utterson",
+    "w": 23
+   },
+   {
+    "a": "Poole",
+    "b": "Utterson",
+    "w": 22
+   },
+   {
+    "a": "Edward",
+    "b": "Hyde",
+    "w": 17
+   },
+   {
+    "a": "Henry",
+    "b": "Hyde",
+    "w": 13
+   },
+   {
+    "a": "Edward",
+    "b": "Jekyll",
+    "w": 11
+   },
+   {
+    "a": "Edward",
+    "b": "Henry",
+    "w": 8
+   },
+   {
+    "a": "Lanyon",
+    "b": "Utterson",
+    "w": 8
+   },
+   {
+    "a": "Jekyll",
+    "b": "Lanyon",
+    "w": 8
+   },
+   {
+    "a": "Jekyll",
+    "b": "Poole",
+    "w": 8
+   },
+   {
+    "a": "Hyde",
+    "b": "Poole",
+    "w": 7
+   },
+   {
+    "a": "Henry",
+    "b": "Utterson",
+    "w": 6
+   },
+   {
+    "a": "Hyde",
+    "b": "Lanyon",
+    "w": 6
+   },
+   {
+    "a": "Henry",
+    "b": "Lanyon",
+    "w": 4
+   },
+   {
+    "a": "Edward",
+    "b": "Utterson",
+    "w": 3
+   },
+   {
+    "a": "Lanyon",
+    "b": "Poole",
+    "w": 2
+   }
+  ],
+  "method": "Name mentions; two characters are linked when named in the same paragraph (2+ times). Names found automatically: the most-named capitalised words, which can include places."
+ }
+}

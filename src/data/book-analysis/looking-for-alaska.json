@@ -1,0 +1,791 @@
+{
+ "slug": "looking-for-alaska",
+ "source": {
+  "name": "HathiTrust",
+  "id": "mdp.39076002549280",
+  "title": "Looking for Alaska : a novel /",
+  "url": "https://babel.hathitrust.org/cgi/pt?id=mdp.39076002549280",
+  "edition": "2005"
+ },
+ "method": "word-counts",
+ "auto": true,
+ "role": "page",
+ "label": null,
+ "words": 71354,
+ "sentences": 5989,
+ "pages": 247,
+ "hours_silent": 4.8,
+ "hours_aloud": 7.9,
+ "difficulty": {
+  "fk_grade": 4.5,
+  "words_per_sentence": 11.9,
+  "median_sentence": null,
+  "long_sentence_share": null,
+  "syllables_per_word": 1.31
+ },
+ "dialogue_share": null,
+ "generated": "2026-12-10",
+ "vocabulary": {
+  "unique_words": 6353,
+  "ttr_1000": 0.413,
+  "rare_share": 0.0254,
+  "distinctive": [
+   {
+    "w": "precalc",
+    "n": 18
+   },
+   {
+    "w": "ratted",
+    "n": 11
+   },
+   {
+    "w": "labyrinth",
+    "n": 38
+   },
+   {
+    "w": "firecrackers",
+    "n": 9
+   },
+   {
+    "w": "knelt",
+    "n": 8
+   },
+   {
+    "w": "goddamned",
+    "n": 11
+   },
+   {
+    "w": "tulips",
+    "n": 10
+   },
+   {
+    "w": "sighed",
+    "n": 11
+   },
+   {
+    "w": "dorm",
+    "n": 30
+   },
+   {
+    "w": "bunk",
+    "n": 22
+   },
+   {
+    "w": "whispered",
+    "n": 19
+   },
+   {
+    "w": "smiled",
+    "n": 47
+   },
+   {
+    "w": "stared",
+    "n": 25
+   },
+   {
+    "w": "leaned",
+    "n": 16
+   },
+   {
+    "w": "prank",
+    "n": 31
+   },
+   {
+    "w": "cafeteria",
+    "n": 17
+   },
+   {
+    "w": "nodded",
+    "n": 11
+   },
+   {
+    "w": "laughed",
+    "n": 70
+   },
+   {
+    "w": "cigarette",
+    "n": 45
+   },
+   {
+    "w": "notebook",
+    "n": 21
+   },
+   {
+    "w": "grabbed",
+    "n": 43
+   },
+   {
+    "w": "paused",
+    "n": 8
+   },
+   {
+    "w": "couch",
+    "n": 48
+   },
+   {
+    "w": "booze",
+    "n": 14
+   }
+  ],
+  "words_to_know": [
+   {
+    "w": "sighed",
+    "n": 11
+   },
+   {
+    "w": "ratted",
+    "n": 11
+   },
+   {
+    "w": "goddamned",
+    "n": 11
+   },
+   {
+    "w": "tulips",
+    "n": 10
+   },
+   {
+    "w": "firecrackers",
+    "n": 9
+   },
+   {
+    "w": "knelt",
+    "n": 8
+   },
+   {
+    "w": "jogged",
+    "n": 7
+   },
+   {
+    "w": "doodling",
+    "n": 7
+   },
+   {
+    "w": "breaths",
+    "n": 7
+   },
+   {
+    "w": "biographies",
+    "n": 7
+   },
+   {
+    "w": "ambrosia",
+    "n": 7
+   },
+   {
+    "w": "shuffled",
+    "n": 6
+   },
+   {
+    "w": "pranks",
+    "n": 6
+   },
+   {
+    "w": "coughed",
+    "n": 6
+   },
+   {
+    "w": "condescending",
+    "n": 6
+   },
+   {
+    "w": "comforter",
+    "n": 6
+   },
+   {
+    "w": "bleachers",
+    "n": 6
+   },
+   {
+    "w": "almanac",
+    "n": 6
+   },
+   {
+    "w": "smirked",
+    "n": 5
+   },
+   {
+    "w": "pranking",
+    "n": 5
+   },
+   {
+    "w": "patriarchal",
+    "n": 5
+   },
+   {
+    "w": "impulsive",
+    "n": 5
+   },
+   {
+    "w": "hunched",
+    "n": 5
+   },
+   {
+    "w": "headlong",
+    "n": 5
+   },
+   {
+    "w": "excitedly",
+    "n": 5
+   },
+   {
+    "w": "sweatshirt",
+    "n": 4
+   },
+   {
+    "w": "scribbled",
+    "n": 4
+   },
+   {
+    "w": "pursed",
+    "n": 4
+   },
+   {
+    "w": "puking",
+    "n": 4
+   },
+   {
+    "w": "perky",
+    "n": 4
+   }
+  ]
+ },
+ "arc": {
+  "points": [
+   1.7,
+   1.624,
+   1.535,
+   1.447,
+   1.351,
+   1.163,
+   0.994,
+   0.807,
+   0.628,
+   0.418,
+   0.227,
+   0.017,
+   -0.155,
+   -0.303,
+   -0.407,
+   -0.493,
+   -0.542,
+   -0.57,
+   -0.571,
+   -0.514,
+   -0.332,
+   -0.15,
+   0.029,
+   0.209,
+   0.365,
+   0.458,
+   0.552,
+   0.674,
+   0.751,
+   0.707,
+   0.611,
+   0.602,
+   0.601,
+   0.656,
+   0.785,
+   0.858,
+   0.889,
+   0.907,
+   0.994,
+   1.116,
+   1.062,
+   0.951,
+   0.769,
+   0.527,
+   0.388,
+   0.253,
+   0.125,
+   -0.086,
+   -0.252,
+   -0.287,
+   -0.246,
+   -0.163,
+   -0.055,
+   -0.089,
+   -0.143,
+   -0.183,
+   -0.182,
+   -0.271,
+   -0.417,
+   -0.622,
+   -0.905,
+   -1.227,
+   -1.467,
+   -1.677,
+   -1.882,
+   -2.053,
+   -2.193,
+   -2.32,
+   -2.388,
+   -2.36,
+   -2.253,
+   -2.107,
+   -1.919,
+   -1.722,
+   -1.537,
+   -1.305,
+   -1.043,
+   -0.806,
+   -0.613,
+   -0.458,
+   -0.329,
+   -0.219,
+   -0.088,
+   0.063,
+   0.235,
+   0.421,
+   0.572,
+   0.723,
+   0.898,
+   1.037,
+   1.103,
+   1.153,
+   1.158,
+   1.059,
+   0.867,
+   0.739,
+   0.68,
+   0.573,
+   0.465,
+   0.405
+  ],
+  "chapter_marks": [],
+  "method": "VADER word sentiment on each page's word counts (no text), 100 equal slices, smoothed, z-scored"
+ },
+ "cast": {
+  "nodes": [
+   {
+    "id": "Alaska",
+    "mentions": 330,
+    "first_chapter": 1,
+    "by_chapter": [
+     20,
+     21,
+     52,
+     39,
+     39,
+     49,
+     32,
+     31,
+     25,
+     22
+    ]
+   },
+   {
+    "id": "Takumi",
+    "mentions": 203,
+    "first_chapter": 1,
+    "by_chapter": [
+     6,
+     15,
+     32,
+     11,
+     24,
+     28,
+     9,
+     13,
+     38,
+     27
+    ]
+   },
+   {
+    "id": "Eagle",
+    "mentions": 126,
+    "first_chapter": 1,
+    "by_chapter": [
+     6,
+     4,
+     13,
+     6,
+     26,
+     7,
+     17,
+     11,
+     16,
+     20
+    ]
+   },
+   {
+    "id": "Pudge",
+    "mentions": 117,
+    "first_chapter": 1,
+    "by_chapter": [
+     11,
+     6,
+     14,
+     21,
+     10,
+     15,
+     7,
+     16,
+     10,
+     7
+    ]
+   },
+   {
+    "id": "Jake",
+    "mentions": 62,
+    "first_chapter": 1,
+    "by_chapter": [
+     1,
+     0,
+     11,
+     7,
+     1,
+     2,
+     5,
+     22,
+     12,
+     1
+    ]
+   },
+   {
+    "id": "Culver",
+    "mentions": 50,
+    "first_chapter": 1,
+    "by_chapter": [
+     11,
+     7,
+     10,
+     5,
+     5,
+     1,
+     0,
+     2,
+     2,
+     7
+    ]
+   },
+   {
+    "id": "Kevin",
+    "mentions": 33,
+    "first_chapter": 2,
+    "by_chapter": [
+     0,
+     9,
+     8,
+     2,
+     2,
+     9,
+     2,
+     0,
+     0,
+     1
+    ]
+   },
+   {
+    "id": "Hyde",
+    "mentions": 26,
+    "first_chapter": 2,
+    "by_chapter": [
+     0,
+     11,
+     1,
+     3,
+     0,
+     1,
+     6,
+     4,
+     0,
+     0
+    ]
+   },
+   {
+    "id": "Alabama",
+    "mentions": 25,
+    "first_chapter": 1,
+    "by_chapter": [
+     7,
+     1,
+     3,
+     2,
+     2,
+     0,
+     3,
+     2,
+     1,
+     4
+    ]
+   },
+   {
+    "id": "Weekday",
+    "mentions": 24,
+    "first_chapter": 1,
+    "by_chapter": [
+     1,
+     6,
+     3,
+     5,
+     1,
+     2,
+     0,
+     3,
+     1,
+     2
+    ]
+   },
+   {
+    "id": "Morse",
+    "mentions": 23,
+    "first_chapter": 7,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     1,
+     3,
+     0,
+     19
+    ]
+   },
+   {
+    "id": "Maxx",
+    "mentions": 22,
+    "first_chapter": 10,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     22
+    ]
+   }
+  ],
+  "edges": [
+   {
+    "a": "Alaska",
+    "b": "Takumi",
+    "w": 64
+   },
+   {
+    "a": "Alaska",
+    "b": "Pudge",
+    "w": 56
+   },
+   {
+    "a": "Alaska",
+    "b": "Eagle",
+    "w": 39
+   },
+   {
+    "a": "Pudge",
+    "b": "Takumi",
+    "w": 35
+   },
+   {
+    "a": "Eagle",
+    "b": "Takumi",
+    "w": 32
+   },
+   {
+    "a": "Eagle",
+    "b": "Pudge",
+    "w": 27
+   },
+   {
+    "a": "Alaska",
+    "b": "Culver",
+    "w": 26
+   },
+   {
+    "a": "Alaska",
+    "b": "Jake",
+    "w": 23
+   },
+   {
+    "a": "Alabama",
+    "b": "Alaska",
+    "w": 17
+   },
+   {
+    "a": "Jake",
+    "b": "Pudge",
+    "w": 16
+   },
+   {
+    "a": "Jake",
+    "b": "Takumi",
+    "w": 16
+   },
+   {
+    "a": "Culver",
+    "b": "Takumi",
+    "w": 15
+   },
+   {
+    "a": "Alaska",
+    "b": "Weekday",
+    "w": 14
+   },
+   {
+    "a": "Culver",
+    "b": "Pudge",
+    "w": 13
+   },
+   {
+    "a": "Alaska",
+    "b": "Kevin",
+    "w": 12
+   },
+   {
+    "a": "Alaska",
+    "b": "Hyde",
+    "w": 12
+   },
+   {
+    "a": "Culver",
+    "b": "Eagle",
+    "w": 11
+   },
+   {
+    "a": "Alabama",
+    "b": "Takumi",
+    "w": 10
+   },
+   {
+    "a": "Eagle",
+    "b": "Weekday",
+    "w": 10
+   },
+   {
+    "a": "Pudge",
+    "b": "Weekday",
+    "w": 10
+   },
+   {
+    "a": "Alabama",
+    "b": "Culver",
+    "w": 9
+   },
+   {
+    "a": "Alabama",
+    "b": "Pudge",
+    "w": 9
+   },
+   {
+    "a": "Takumi",
+    "b": "Weekday",
+    "w": 8
+   },
+   {
+    "a": "Kevin",
+    "b": "Takumi",
+    "w": 8
+   },
+   {
+    "a": "Culver",
+    "b": "Weekday",
+    "w": 7
+   },
+   {
+    "a": "Hyde",
+    "b": "Takumi",
+    "w": 7
+   },
+   {
+    "a": "Eagle",
+    "b": "Morse",
+    "w": 7
+   },
+   {
+    "a": "Eagle",
+    "b": "Jake",
+    "w": 6
+   },
+   {
+    "a": "Kevin",
+    "b": "Pudge",
+    "w": 5
+   },
+   {
+    "a": "Hyde",
+    "b": "Pudge",
+    "w": 5
+   },
+   {
+    "a": "Alaska",
+    "b": "Morse",
+    "w": 5
+   },
+   {
+    "a": "Morse",
+    "b": "Takumi",
+    "w": 5
+   },
+   {
+    "a": "Eagle",
+    "b": "Maxx",
+    "w": 5
+   },
+   {
+    "a": "Maxx",
+    "b": "Morse",
+    "w": 5
+   },
+   {
+    "a": "Maxx",
+    "b": "Takumi",
+    "w": 5
+   },
+   {
+    "a": "Eagle",
+    "b": "Kevin",
+    "w": 4
+   },
+   {
+    "a": "Culver",
+    "b": "Kevin",
+    "w": 4
+   },
+   {
+    "a": "Culver",
+    "b": "Jake",
+    "w": 4
+   },
+   {
+    "a": "Morse",
+    "b": "Pudge",
+    "w": 4
+   },
+   {
+    "a": "Culver",
+    "b": "Morse",
+    "w": 4
+   },
+   {
+    "a": "Alaska",
+    "b": "Maxx",
+    "w": 4
+   },
+   {
+    "a": "Eagle",
+    "b": "Hyde",
+    "w": 3
+   },
+   {
+    "a": "Morse",
+    "b": "Weekday",
+    "w": 3
+   },
+   {
+    "a": "Culver",
+    "b": "Maxx",
+    "w": 3
+   }
+  ],
+  "slices": 10,
+  "method": "The most-named proper nouns in HathiTrust's per-page word counts (can include places). Two are linked when named on the same page 3+ times. Columns are tenths of the book."
+ }
+}

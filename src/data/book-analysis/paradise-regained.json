@@ -1,0 +1,409 @@
+{
+ "slug": "paradise-regained",
+ "source": {
+  "name": "Project Gutenberg",
+  "id": 58,
+  "title": "Paradise Regained",
+  "url": "https://www.gutenberg.org/ebooks/58"
+ },
+ "method": "full-text",
+ "auto": true,
+ "role": "page",
+ "label": null,
+ "words": 15774,
+ "sentences": 408,
+ "hours_silent": 1.1,
+ "hours_aloud": 1.8,
+ "difficulty": {
+  "fk_grade": 15.3,
+  "words_per_sentence": 38.7,
+  "median_sentence": 31.0,
+  "long_sentence_share": 0.353,
+  "syllables_per_word": 1.34
+ },
+ "sentence_hist": [
+  0.0221,
+  0.0735,
+  0.1152,
+  0.0858,
+  0.1127,
+  0.0711,
+  0.1716,
+  0.0956,
+  0.2525
+ ],
+ "dialogue_share": 0.259,
+ "generated": "2026-12-10",
+ "vocabulary": {
+  "unique_words": 3648,
+  "ttr_1000": 0.503,
+  "rare_share": 0.0602,
+  "distinctive": [
+   {
+    "w": "canst",
+    "n": 10
+   },
+   {
+    "w": "aught",
+    "n": 12
+   },
+   {
+    "w": "spake",
+    "n": 13
+   },
+   {
+    "w": "thyself",
+    "n": 11
+   },
+   {
+    "w": "thence",
+    "n": 14
+   },
+   {
+    "w": "foretold",
+    "n": 8
+   },
+   {
+    "w": "thou",
+    "n": 154
+   },
+   {
+    "w": "thee",
+    "n": 97
+   },
+   {
+    "w": "hast",
+    "n": 12
+   },
+   {
+    "w": "shalt",
+    "n": 18
+   },
+   {
+    "w": "hath",
+    "n": 27
+   },
+   {
+    "w": "wilt",
+    "n": 9
+   },
+   {
+    "w": "nigh",
+    "n": 8
+   },
+   {
+    "w": "vain",
+    "n": 12
+   },
+   {
+    "w": "riches",
+    "n": 8
+   },
+   {
+    "w": "scarce",
+    "n": 8
+   },
+   {
+    "w": "behold",
+    "n": 10
+   },
+   {
+    "w": "virtue",
+    "n": 15
+   },
+   {
+    "w": "throne",
+    "n": 21
+   },
+   {
+    "w": "glory",
+    "n": 37
+   },
+   {
+    "w": "deeds",
+    "n": 9
+   },
+   {
+    "w": "wilderness",
+    "n": 12
+   },
+   {
+    "w": "reign",
+    "n": 14
+   },
+   {
+    "w": "hunger",
+    "n": 14
+   }
+  ],
+  "words_to_know": [
+   {
+    "w": "thence",
+    "n": 14
+   },
+   {
+    "w": "spake",
+    "n": 13
+   },
+   {
+    "w": "aught",
+    "n": 12
+   },
+   {
+    "w": "thyself",
+    "n": 11
+   },
+   {
+    "w": "canst",
+    "n": 10
+   },
+   {
+    "w": "foretold",
+    "n": 8
+   },
+   {
+    "w": "whence",
+    "n": 7
+   },
+   {
+    "w": "tempt",
+    "n": 6
+   },
+   {
+    "w": "wiles",
+    "n": 5
+   },
+   {
+    "w": "godlike",
+    "n": 5
+   },
+   {
+    "w": "wisest",
+    "n": 4
+   },
+   {
+    "w": "whereof",
+    "n": 4
+   },
+   {
+    "w": "subdue",
+    "n": 4
+   },
+   {
+    "w": "henceforth",
+    "n": 4
+   },
+   {
+    "w": "assay",
+    "n": 4
+   },
+   {
+    "w": "virtuous",
+    "n": 3
+   },
+   {
+    "w": "thither",
+    "n": 3
+   },
+   {
+    "w": "terrors",
+    "n": 3
+   },
+   {
+    "w": "snares",
+    "n": 3
+   },
+   {
+    "w": "sceptre",
+    "n": 3
+   },
+   {
+    "w": "repulse",
+    "n": 3
+   },
+   {
+    "w": "renown",
+    "n": 3
+   },
+   {
+    "w": "oracles",
+    "n": 3
+   },
+   {
+    "w": "naught",
+    "n": 3
+   },
+   {
+    "w": "matchless",
+    "n": 3
+   },
+   {
+    "w": "justly",
+    "n": 3
+   },
+   {
+    "w": "inured",
+    "n": 3
+   },
+   {
+    "w": "horrid",
+    "n": 3
+   },
+   {
+    "w": "hither",
+    "n": 3
+   },
+   {
+    "w": "heathen",
+    "n": 3
+   }
+  ]
+ },
+ "chapters": [
+  {
+   "n": 1,
+   "label": "Whole book",
+   "title": null,
+   "words": 15774,
+   "aloud_min": 105,
+   "silent_min": 63
+  }
+ ],
+ "first_line": "I, who erewhile the happy Garden sung By one man’s disobedience lost, now sing Recovered Paradise to all mankind, By one man’s firm obedience fully tried Through all temptation, and the Tempter foiled In all his wiles, defeated and repulsed, And Eden raised in the waste Wilderness.",
+ "arc": {
+  "points": [
+   0.837,
+   0.778,
+   0.74,
+   0.837,
+   0.888,
+   0.922,
+   0.901,
+   0.927,
+   1.055,
+   1.211,
+   1.242,
+   1.176,
+   0.923,
+   0.616,
+   0.233,
+   -0.128,
+   -0.535,
+   -0.955,
+   -1.349,
+   -1.588,
+   -1.744,
+   -1.773,
+   -1.721,
+   -1.528,
+   -1.28,
+   -0.92,
+   -0.519,
+   -0.073,
+   0.232,
+   0.616,
+   0.971,
+   1.386,
+   1.607,
+   1.697,
+   1.665,
+   1.462,
+   1.111,
+   0.885,
+   0.585,
+   0.289,
+   -0.097,
+   -0.289,
+   -0.284,
+   -0.141,
+   0.063,
+   0.382,
+   0.689,
+   0.986,
+   1.279,
+   1.532,
+   1.574,
+   1.515,
+   1.302,
+   1.297,
+   1.219,
+   0.976,
+   0.762,
+   0.498,
+   0.272,
+   0.216,
+   0.11,
+   -0.03,
+   -0.331,
+   -0.566,
+   -0.542,
+   -0.55,
+   -0.579,
+   -0.549,
+   -0.556,
+   -0.531,
+   -0.381,
+   -0.33,
+   -0.342,
+   -0.526,
+   -0.663,
+   -0.686,
+   -0.681,
+   -0.663,
+   -0.585,
+   -0.501,
+   -0.436,
+   -0.38,
+   -0.349,
+   -0.379,
+   -0.589,
+   -0.917,
+   -1.258,
+   -1.657,
+   -2.031,
+   -2.067,
+   -2.008,
+   -1.873,
+   -1.707,
+   -1.322,
+   -0.801,
+   -0.259,
+   0.1,
+   0.485,
+   0.669,
+   0.83
+  ],
+  "chapter_marks": [
+   0.0
+  ],
+  "method": "VADER sentence sentiment, 100 equal slices, smoothed, z-scored"
+ },
+ "cast": {
+  "nodes": [
+   {
+    "id": "Saviour",
+    "mentions": 21,
+    "first_chapter": 1,
+    "by_chapter": [
+     21
+    ]
+   },
+   {
+    "id": "Angels",
+    "mentions": 15,
+    "first_chapter": 1,
+    "by_chapter": [
+     15
+    ]
+   }
+  ],
+  "edges": [
+   {
+    "a": "Angels",
+    "b": "Saviour",
+    "w": 4
+   }
+  ],
+  "method": "Name mentions; two characters are linked when named in the same paragraph (2+ times). Names found automatically: the most-named capitalised words, which can include places."
+ }
+}

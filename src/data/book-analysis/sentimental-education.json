@@ -1,0 +1,972 @@
+{
+ "slug": "sentimental-education",
+ "source": {
+  "name": "Project Gutenberg",
+  "id": 27537,
+  "title": "Sentimental Education; Or, The History of a Young Man. Volume 2",
+  "url": "https://www.gutenberg.org/ebooks/27537"
+ },
+ "method": "full-text",
+ "auto": true,
+ "role": "page",
+ "label": null,
+ "words": 87353,
+ "sentences": 5461,
+ "hours_silent": 5.8,
+ "hours_aloud": 9.7,
+ "difficulty": {
+  "fk_grade": 7.4,
+  "words_per_sentence": 16.0,
+  "median_sentence": 12,
+  "long_sentence_share": 0.058,
+  "syllables_per_word": 1.42
+ },
+ "sentence_hist": [
+  0.173,
+  0.2582,
+  0.1829,
+  0.1271,
+  0.0804,
+  0.0599,
+  0.0639,
+  0.0269,
+  0.0277
+ ],
+ "dialogue_share": 0.185,
+ "generated": "2026-12-10",
+ "vocabulary": {
+  "unique_words": 9121,
+  "ttr_1000": 0.474,
+  "rare_share": 0.0425,
+  "distinctive": [
+   {
+    "w": "anteroom",
+    "n": 11
+   },
+   {
+    "w": "reproached",
+    "n": 8
+   },
+   {
+    "w": "gazed",
+    "n": 22
+   },
+   {
+    "w": "exclaimed",
+    "n": 33
+   },
+   {
+    "w": "murmured",
+    "n": 9
+   },
+   {
+    "w": "clasped",
+    "n": 8
+   },
+   {
+    "w": "francs",
+    "n": 60
+   },
+   {
+    "w": "mingled",
+    "n": 13
+   },
+   {
+    "w": "exclaiming",
+    "n": 8
+   },
+   {
+    "w": "footpath",
+    "n": 14
+   },
+   {
+    "w": "astonishment",
+    "n": 10
+   },
+   {
+    "w": "reappeared",
+    "n": 10
+   },
+   {
+    "w": "motionless",
+    "n": 11
+   },
+   {
+    "w": "countenance",
+    "n": 9
+   },
+   {
+    "w": "uttered",
+    "n": 16
+   },
+   {
+    "w": "allusion",
+    "n": 9
+   },
+   {
+    "w": "indignation",
+    "n": 12
+   },
+   {
+    "w": "flung",
+    "n": 21
+   },
+   {
+    "w": "workmen",
+    "n": 8
+   },
+   {
+    "w": "abode",
+    "n": 11
+   },
+   {
+    "w": "astonished",
+    "n": 15
+   },
+   {
+    "w": "armchair",
+    "n": 13
+   },
+   {
+    "w": "barricades",
+    "n": 8
+   },
+   {
+    "w": "exceedingly",
+    "n": 17
+   }
+  ],
+  "words_to_know": [
+   {
+    "w": "exclaimed",
+    "n": 33
+   },
+   {
+    "w": "gazed",
+    "n": 22
+   },
+   {
+    "w": "uttered",
+    "n": 16
+   },
+   {
+    "w": "astonished",
+    "n": 15
+   },
+   {
+    "w": "footpath",
+    "n": 14
+   },
+   {
+    "w": "mingled",
+    "n": 13
+   },
+   {
+    "w": "armchair",
+    "n": 13
+   },
+   {
+    "w": "indignation",
+    "n": 12
+   },
+   {
+    "w": "tenderness",
+    "n": 11
+   },
+   {
+    "w": "recollection",
+    "n": 11
+   },
+   {
+    "w": "motionless",
+    "n": 11
+   },
+   {
+    "w": "abode",
+    "n": 11
+   },
+   {
+    "w": "shone",
+    "n": 10
+   },
+   {
+    "w": "reappeared",
+    "n": 10
+   },
+   {
+    "w": "intolerable",
+    "n": 10
+   },
+   {
+    "w": "astonishment",
+    "n": 10
+   },
+   {
+    "w": "amuse",
+    "n": 10
+   },
+   {
+    "w": "murmured",
+    "n": 9
+   },
+   {
+    "w": "countenance",
+    "n": 9
+   },
+   {
+    "w": "allusion",
+    "n": 9
+   },
+   {
+    "w": "workmen",
+    "n": 8
+   },
+   {
+    "w": "reproached",
+    "n": 8
+   },
+   {
+    "w": "hurried",
+    "n": 8
+   },
+   {
+    "w": "handkerchief",
+    "n": 8
+   },
+   {
+    "w": "eyelids",
+    "n": 8
+   },
+   {
+    "w": "exclaiming",
+    "n": 8
+   },
+   {
+    "w": "delicacy",
+    "n": 8
+   },
+   {
+    "w": "congratulated",
+    "n": 8
+   },
+   {
+    "w": "clasped",
+    "n": 8
+   },
+   {
+    "w": "barricades",
+    "n": 8
+   }
+  ]
+ },
+ "chapters": [
+  {
+   "n": 1,
+   "label": "CHAPTER XI.",
+   "title": null,
+   "words": 12214,
+   "aloud_min": 81,
+   "silent_min": 49
+  },
+  {
+   "n": 2,
+   "label": "CHAPTER XII.",
+   "title": null,
+   "words": 3807,
+   "aloud_min": 25,
+   "silent_min": 15
+  },
+  {
+   "n": 3,
+   "label": "CHAPTER XIII.",
+   "title": null,
+   "words": 12650,
+   "aloud_min": 84,
+   "silent_min": 51
+  },
+  {
+   "n": 4,
+   "label": "CHAPTER XIV.",
+   "title": null,
+   "words": 22795,
+   "aloud_min": 152,
+   "silent_min": 91
+  },
+  {
+   "n": 5,
+   "label": "CHAPTER XV.",
+   "title": "\"HOW HAPPY COULD I BE WITH EITHER.\"",
+   "words": 5355,
+   "aloud_min": 36,
+   "silent_min": 21
+  },
+  {
+   "n": 6,
+   "label": "CHAPTER XVI.",
+   "title": null,
+   "words": 7477,
+   "aloud_min": 50,
+   "silent_min": 30
+  },
+  {
+   "n": 7,
+   "label": "CHAPTER XVII.",
+   "title": null,
+   "words": 13664,
+   "aloud_min": 91,
+   "silent_min": 55
+  },
+  {
+   "n": 8,
+   "label": "CHAPTER XVIII.",
+   "title": null,
+   "words": 6018,
+   "aloud_min": 40,
+   "silent_min": 24
+  },
+  {
+   "n": 9,
+   "label": "CHAPTER XIX.",
+   "title": null,
+   "words": 1970,
+   "aloud_min": 13,
+   "silent_min": 8
+  },
+  {
+   "n": 10,
+   "label": "CHAPTER XX.",
+   "title": "\"WAIT TILL YOU COME TO FORTY YEAR.\"",
+   "words": 1403,
+   "aloud_min": 9,
+   "silent_min": 6
+  }
+ ],
+ "first_line": "Frederick passed the whole of the next day in brooding over his anger and humiliation.",
+ "arc": {
+  "points": [
+   -0.457,
+   -0.532,
+   -0.597,
+   -0.657,
+   -0.685,
+   -0.756,
+   -0.707,
+   -0.642,
+   -0.622,
+   -0.457,
+   -0.237,
+   0.039,
+   0.352,
+   0.672,
+   0.883,
+   1.064,
+   1.265,
+   1.516,
+   1.764,
+   1.916,
+   2.008,
+   1.991,
+   1.851,
+   1.796,
+   1.671,
+   1.454,
+   1.137,
+   0.624,
+   0.16,
+   -0.319,
+   -0.691,
+   -0.862,
+   -1.04,
+   -1.168,
+   -1.178,
+   -1.082,
+   -0.886,
+   -0.697,
+   -0.465,
+   -0.272,
+   -0.245,
+   -0.205,
+   -0.143,
+   -0.148,
+   -0.143,
+   -0.057,
+   0.017,
+   0.026,
+   0.069,
+   0.174,
+   0.198,
+   0.14,
+   0.127,
+   0.01,
+   -0.208,
+   -0.435,
+   -0.587,
+   -0.705,
+   -0.808,
+   -0.842,
+   -0.848,
+   -0.791,
+   -0.579,
+   -0.312,
+   -0.012,
+   0.355,
+   0.697,
+   1.009,
+   1.354,
+   1.672,
+   1.806,
+   1.75,
+   1.726,
+   1.636,
+   1.36,
+   0.942,
+   0.545,
+   0.065,
+   -0.292,
+   -0.589,
+   -0.785,
+   -1.104,
+   -1.341,
+   -1.504,
+   -1.529,
+   -1.58,
+   -1.525,
+   -1.637,
+   -1.641,
+   -1.529,
+   -1.346,
+   -1.121,
+   -0.84,
+   -0.554,
+   -0.161,
+   0.172,
+   0.447,
+   0.709,
+   0.875,
+   1.106
+  ],
+  "chapter_marks": [
+   0.0,
+   13.98,
+   18.34,
+   32.82,
+   58.92,
+   65.05,
+   73.61,
+   89.25,
+   96.14,
+   98.39
+  ],
+  "method": "VADER sentence sentiment, 100 equal slices, smoothed, z-scored"
+ },
+ "cast": {
+  "nodes": [
+   {
+    "id": "Frederick",
+    "mentions": 519,
+    "first_chapter": 1,
+    "by_chapter": [
+     89,
+     21,
+     71,
+     124,
+     28,
+     47,
+     74,
+     41,
+     12,
+     12
+    ]
+   },
+   {
+    "id": "Arnoux",
+    "mentions": 191,
+    "first_chapter": 1,
+    "by_chapter": [
+     28,
+     9,
+     34,
+     22,
+     21,
+     19,
+     24,
+     23,
+     8,
+     3
+    ]
+   },
+   {
+    "id": "Dambreuse",
+    "mentions": 158,
+    "first_chapter": 1,
+    "by_chapter": [
+     25,
+     3,
+     1,
+     16,
+     19,
+     19,
+     52,
+     22,
+     0,
+     1
+    ]
+   },
+   {
+    "id": "Rosanette",
+    "mentions": 110,
+    "first_chapter": 1,
+    "by_chapter": [
+     7,
+     1,
+     7,
+     44,
+     2,
+     11,
+     27,
+     11,
+     0,
+     0
+    ]
+   },
+   {
+    "id": "Deslauriers",
+    "mentions": 77,
+    "first_chapter": 1,
+    "by_chapter": [
+     10,
+     9,
+     18,
+     3,
+     0,
+     10,
+     15,
+     5,
+     0,
+     7
+    ]
+   },
+   {
+    "id": "Rue",
+    "mentions": 53,
+    "first_chapter": 1,
+    "by_chapter": [
+     2,
+     0,
+     16,
+     18,
+     4,
+     2,
+     4,
+     5,
+     0,
+     2
+    ]
+   },
+   {
+    "id": "Senecal",
+    "mentions": 53,
+    "first_chapter": 1,
+    "by_chapter": [
+     17,
+     0,
+     12,
+     8,
+     0,
+     2,
+     9,
+     4,
+     0,
+     1
+    ]
+   },
+   {
+    "id": "Dussardier",
+    "mentions": 49,
+    "first_chapter": 1,
+    "by_chapter": [
+     15,
+     0,
+     8,
+     13,
+     2,
+     2,
+     7,
+     2,
+     0,
+     0
+    ]
+   },
+   {
+    "id": "Marechale",
+    "mentions": 48,
+    "first_chapter": 1,
+    "by_chapter": [
+     9,
+     0,
+     12,
+     9,
+     1,
+     6,
+     7,
+     1,
+     1,
+     2
+    ]
+   },
+   {
+    "id": "Cisy",
+    "mentions": 48,
+    "first_chapter": 1,
+    "by_chapter": [
+     38,
+     0,
+     0,
+     0,
+     7,
+     1,
+     1,
+     0,
+     0,
+     1
+    ]
+   },
+   {
+    "id": "Roque",
+    "mentions": 48,
+    "first_chapter": 1,
+    "by_chapter": [
+     11,
+     6,
+     4,
+     8,
+     14,
+     1,
+     2,
+     1,
+     0,
+     1
+    ]
+   },
+   {
+    "id": "Regimbart",
+    "mentions": 40,
+    "first_chapter": 1,
+    "by_chapter": [
+     16,
+     0,
+     2,
+     6,
+     0,
+     1,
+     6,
+     8,
+     0,
+     1
+    ]
+   },
+   {
+    "id": "Paris",
+    "mentions": 37,
+    "first_chapter": 1,
+    "by_chapter": [
+     3,
+     2,
+     4,
+     15,
+     0,
+     3,
+     5,
+     4,
+     0,
+     1
+    ]
+   },
+   {
+    "id": "Vatnaz",
+    "mentions": 33,
+    "first_chapter": 3,
+    "by_chapter": [
+     0,
+     0,
+     5,
+     16,
+     0,
+     4,
+     7,
+     0,
+     0,
+     1
+    ]
+   }
+  ],
+  "edges": [
+   {
+    "a": "Arnoux",
+    "b": "Frederick",
+    "w": 60
+   },
+   {
+    "a": "Dambreuse",
+    "b": "Frederick",
+    "w": 50
+   },
+   {
+    "a": "Deslauriers",
+    "b": "Frederick",
+    "w": 35
+   },
+   {
+    "a": "Frederick",
+    "b": "Rosanette",
+    "w": 28
+   },
+   {
+    "a": "Dussardier",
+    "b": "Frederick",
+    "w": 22
+   },
+   {
+    "a": "Frederick",
+    "b": "Senecal",
+    "w": 19
+   },
+   {
+    "a": "Frederick",
+    "b": "Marechale",
+    "w": 17
+   },
+   {
+    "a": "Frederick",
+    "b": "Regimbart",
+    "w": 17
+   },
+   {
+    "a": "Frederick",
+    "b": "Rue",
+    "w": 16
+   },
+   {
+    "a": "Arnoux",
+    "b": "Rosanette",
+    "w": 14
+   },
+   {
+    "a": "Frederick",
+    "b": "Roque",
+    "w": 13
+   },
+   {
+    "a": "Arnoux",
+    "b": "Marechale",
+    "w": 12
+   },
+   {
+    "a": "Frederick",
+    "b": "Vatnaz",
+    "w": 10
+   },
+   {
+    "a": "Frederick",
+    "b": "Paris",
+    "w": 9
+   },
+   {
+    "a": "Dambreuse",
+    "b": "Roque",
+    "w": 9
+   },
+   {
+    "a": "Cisy",
+    "b": "Frederick",
+    "w": 8
+   },
+   {
+    "a": "Arnoux",
+    "b": "Deslauriers",
+    "w": 8
+   },
+   {
+    "a": "Arnoux",
+    "b": "Rue",
+    "w": 8
+   },
+   {
+    "a": "Marechale",
+    "b": "Rosanette",
+    "w": 7
+   },
+   {
+    "a": "Dambreuse",
+    "b": "Deslauriers",
+    "w": 7
+   },
+   {
+    "a": "Arnoux",
+    "b": "Regimbart",
+    "w": 7
+   },
+   {
+    "a": "Dussardier",
+    "b": "Senecal",
+    "w": 7
+   },
+   {
+    "a": "Arnoux",
+    "b": "Dambreuse",
+    "w": 7
+   },
+   {
+    "a": "Dambreuse",
+    "b": "Marechale",
+    "w": 6
+   },
+   {
+    "a": "Dussardier",
+    "b": "Vatnaz",
+    "w": 6
+   },
+   {
+    "a": "Rosanette",
+    "b": "Vatnaz",
+    "w": 5
+   },
+   {
+    "a": "Deslauriers",
+    "b": "Senecal",
+    "w": 5
+   },
+   {
+    "a": "Rosanette",
+    "b": "Rue",
+    "w": 5
+   },
+   {
+    "a": "Arnoux",
+    "b": "Roque",
+    "w": 5
+   },
+   {
+    "a": "Cisy",
+    "b": "Regimbart",
+    "w": 4
+   },
+   {
+    "a": "Dussardier",
+    "b": "Regimbart",
+    "w": 4
+   },
+   {
+    "a": "Dussardier",
+    "b": "Rue",
+    "w": 4
+   },
+   {
+    "a": "Arnoux",
+    "b": "Senecal",
+    "w": 3
+   },
+   {
+    "a": "Deslauriers",
+    "b": "Roque",
+    "w": 3
+   },
+   {
+    "a": "Marechale",
+    "b": "Paris",
+    "w": 3
+   },
+   {
+    "a": "Deslauriers",
+    "b": "Regimbart",
+    "w": 3
+   },
+   {
+    "a": "Paris",
+    "b": "Rosanette",
+    "w": 3
+   },
+   {
+    "a": "Dambreuse",
+    "b": "Rosanette",
+    "w": 3
+   },
+   {
+    "a": "Cisy",
+    "b": "Marechale",
+    "w": 2
+   },
+   {
+    "a": "Arnoux",
+    "b": "Paris",
+    "w": 2
+   },
+   {
+    "a": "Regimbart",
+    "b": "Rue",
+    "w": 2
+   },
+   {
+    "a": "Deslauriers",
+    "b": "Dussardier",
+    "w": 2
+   },
+   {
+    "a": "Paris",
+    "b": "Roque",
+    "w": 2
+   },
+   {
+    "a": "Marechale",
+    "b": "Vatnaz",
+    "w": 2
+   },
+   {
+    "a": "Deslauriers",
+    "b": "Rue",
+    "w": 2
+   },
+   {
+    "a": "Regimbart",
+    "b": "Senecal",
+    "w": 2
+   },
+   {
+    "a": "Dambreuse",
+    "b": "Senecal",
+    "w": 2
+   },
+   {
+    "a": "Dambreuse",
+    "b": "Dussardier",
+    "w": 2
+   },
+   {
+    "a": "Dambreuse",
+    "b": "Paris",
+    "w": 2
+   },
+   {
+    "a": "Roque",
+    "b": "Rue",
+    "w": 2
+   },
+   {
+    "a": "Cisy",
+    "b": "Dambreuse",
+    "w": 2
+   },
+   {
+    "a": "Deslauriers",
+    "b": "Rosanette",
+    "w": 2
+   },
+   {
+    "a": "Rosanette",
+    "b": "Senecal",
+    "w": 2
+   }
+  ],
+  "method": "Name mentions; two characters are linked when named in the same paragraph (2+ times). Names found automatically: the most-named capitalised words, which can include places."
+ }
+}

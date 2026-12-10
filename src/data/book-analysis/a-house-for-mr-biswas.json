@@ -1,0 +1,876 @@
+{
+ "slug": "a-house-for-mr-biswas",
+ "source": {
+  "name": "HathiTrust",
+  "id": "uc1.32106002004437",
+  "title": "A house for Mr. Biswas.",
+  "url": "https://babel.hathitrust.org/cgi/pt?id=uc1.32106002004437",
+  "edition": "1961"
+ },
+ "method": "word-counts",
+ "auto": true,
+ "role": "page",
+ "label": null,
+ "words": 199120,
+ "sentences": 15446,
+ "pages": 525,
+ "hours_silent": 13.3,
+ "hours_aloud": 22.1,
+ "difficulty": {
+  "fk_grade": 5.5,
+  "words_per_sentence": 12.9,
+  "median_sentence": null,
+  "long_sentence_share": null,
+  "syllables_per_word": 1.36
+ },
+ "dialogue_share": null,
+ "generated": "2026-12-10",
+ "vocabulary": {
+  "unique_words": 11869,
+  "ttr_1000": 0.427,
+  "rare_share": 0.0511,
+  "distinctive": [
+   {
+    "w": "destitutes",
+    "n": 24
+   },
+   {
+    "w": "hatrack",
+    "n": 15
+   },
+   {
+    "w": "diningroom",
+    "n": 15
+   },
+   {
+    "w": "rediffusion",
+    "n": 10
+   },
+   {
+    "w": "oldfashioned",
+    "n": 10
+   },
+   {
+    "w": "verandah",
+    "n": 112
+   },
+   {
+    "w": "dhoti",
+    "n": 18
+   },
+   {
+    "w": "saman",
+    "n": 9
+   },
+   {
+    "w": "pundit",
+    "n": 88
+   },
+   {
+    "w": "contortionist",
+    "n": 12
+   },
+   {
+    "w": "motorcar",
+    "n": 12
+   },
+   {
+    "w": "icecream",
+    "n": 17
+   },
+   {
+    "w": "quarrelled",
+    "n": 8
+   },
+   {
+    "w": "gaiety",
+    "n": 16
+   },
+   {
+    "w": "bookcase",
+    "n": 25
+   },
+   {
+    "w": "bawled",
+    "n": 9
+   },
+   {
+    "w": "marvelled",
+    "n": 8
+   },
+   {
+    "w": "unpainted",
+    "n": 11
+   },
+   {
+    "w": "noisily",
+    "n": 12
+   },
+   {
+    "w": "briskly",
+    "n": 15
+   },
+   {
+    "w": "cycled",
+    "n": 27
+   },
+   {
+    "w": "gramophone",
+    "n": 18
+   },
+   {
+    "w": "prunes",
+    "n": 15
+   },
+   {
+    "w": "flogged",
+    "n": 16
+   }
+  ],
+  "words_to_know": [
+   {
+    "w": "verandah",
+    "n": 112
+   },
+   {
+    "w": "pundit",
+    "n": 88
+   },
+   {
+    "w": "labourers",
+    "n": 45
+   },
+   {
+    "w": "corrugated",
+    "n": 34
+   },
+   {
+    "w": "lorry",
+    "n": 29
+   },
+   {
+    "w": "cycled",
+    "n": 27
+   },
+   {
+    "w": "khaki",
+    "n": 26
+   },
+   {
+    "w": "bookcase",
+    "n": 25
+   },
+   {
+    "w": "labourer",
+    "n": 21
+   },
+   {
+    "w": "hurried",
+    "n": 21
+   },
+   {
+    "w": "destitute",
+    "n": 21
+   },
+   {
+    "w": "quarrels",
+    "n": 18
+   },
+   {
+    "w": "puzzled",
+    "n": 18
+   },
+   {
+    "w": "hammock",
+    "n": 18
+   },
+   {
+    "w": "gramophone",
+    "n": 18
+   },
+   {
+    "w": "dhoti",
+    "n": 18
+   },
+   {
+    "w": "sugarcane",
+    "n": 17
+   },
+   {
+    "w": "icecream",
+    "n": 17
+   },
+   {
+    "w": "rafters",
+    "n": 16
+   },
+   {
+    "w": "gully",
+    "n": 16
+   },
+   {
+    "w": "gaiety",
+    "n": 16
+   },
+   {
+    "w": "frighten",
+    "n": 16
+   },
+   {
+    "w": "flogged",
+    "n": 16
+   },
+   {
+    "w": "prunes",
+    "n": 15
+   },
+   {
+    "w": "lorries",
+    "n": 15
+   },
+   {
+    "w": "hampers",
+    "n": 15
+   },
+   {
+    "w": "briskly",
+    "n": 15
+   },
+   {
+    "w": "afternoons",
+    "n": 15
+   },
+   {
+    "w": "typewriter",
+    "n": 14
+   },
+   {
+    "w": "shopkeeper",
+    "n": 14
+   }
+  ]
+ },
+ "arc": {
+  "points": [
+   0.428,
+   0.36,
+   0.223,
+   0.169,
+   0.204,
+   0.164,
+   0.296,
+   0.326,
+   0.358,
+   0.54,
+   0.694,
+   1.031,
+   1.295,
+   1.423,
+   1.48,
+   1.412,
+   1.352,
+   1.287,
+   1.082,
+   0.979,
+   0.754,
+   0.536,
+   0.415,
+   0.453,
+   0.572,
+   0.709,
+   0.828,
+   0.943,
+   0.968,
+   0.873,
+   0.818,
+   0.667,
+   0.495,
+   0.339,
+   0.244,
+   0.206,
+   0.182,
+   0.161,
+   0.279,
+   0.299,
+   0.353,
+   0.21,
+   -0.051,
+   -0.381,
+   -0.829,
+   -1.188,
+   -1.402,
+   -1.5,
+   -1.423,
+   -1.17,
+   -0.715,
+   -0.168,
+   0.349,
+   0.931,
+   1.405,
+   1.705,
+   1.798,
+   1.75,
+   1.48,
+   1.102,
+   0.672,
+   0.247,
+   -0.196,
+   -0.633,
+   -1.038,
+   -1.392,
+   -1.734,
+   -2.028,
+   -2.222,
+   -2.39,
+   -2.454,
+   -2.404,
+   -2.237,
+   -2.018,
+   -1.729,
+   -1.38,
+   -0.958,
+   -0.686,
+   -0.365,
+   -0.141,
+   -0.055,
+   -0.068,
+   -0.138,
+   -0.227,
+   -0.261,
+   -0.361,
+   -0.39,
+   -0.498,
+   -0.54,
+   -0.51,
+   -0.383,
+   -0.184,
+   -0.043,
+   -0.042,
+   -0.061,
+   0.014,
+   0.104,
+   0.177,
+   0.244,
+   0.206
+  ],
+  "chapter_marks": [],
+  "method": "VADER word sentiment on each page's word counts (no text), 100 equal slices, smoothed, z-scored"
+ },
+ "cast": {
+  "nodes": [
+   {
+    "id": "Biswas",
+    "mentions": 1810,
+    "first_chapter": 1,
+    "by_chapter": [
+     199,
+     191,
+     227,
+     154,
+     178,
+     233,
+     151,
+     171,
+     151,
+     155
+    ]
+   },
+   {
+    "id": "Shama",
+    "mentions": 714,
+    "first_chapter": 1,
+    "by_chapter": [
+     13,
+     57,
+     106,
+     133,
+     41,
+     76,
+     89,
+     59,
+     66,
+     74
+    ]
+   },
+   {
+    "id": "Anand",
+    "mentions": 596,
+    "first_chapter": 4,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     64,
+     121,
+     98,
+     75,
+     84,
+     70,
+     84
+    ]
+   },
+   {
+    "id": "Tulsi",
+    "mentions": 438,
+    "first_chapter": 1,
+    "by_chapter": [
+     4,
+     83,
+     61,
+     68,
+     6,
+     34,
+     68,
+     29,
+     42,
+     43
+    ]
+   },
+   {
+    "id": "Seth",
+    "mentions": 268,
+    "first_chapter": 2,
+    "by_chapter": [
+     0,
+     65,
+     31,
+     70,
+     24,
+     9,
+     47,
+     9,
+     4,
+     9
+    ]
+   },
+   {
+    "id": "Savi",
+    "mentions": 257,
+    "first_chapter": 3,
+    "by_chapter": [
+     0,
+     0,
+     12,
+     112,
+     29,
+     38,
+     22,
+     21,
+     4,
+     19
+    ]
+   },
+   {
+    "id": "Owad",
+    "mentions": 189,
+    "first_chapter": 2,
+    "by_chapter": [
+     0,
+     1,
+     9,
+     5,
+     0,
+     30,
+     17,
+     1,
+     13,
+     113
+    ]
+   },
+   {
+    "id": "Hanuman",
+    "mentions": 175,
+    "first_chapter": 1,
+    "by_chapter": [
+     1,
+     27,
+     22,
+     44,
+     12,
+     26,
+     22,
+     7,
+     6,
+     8
+    ]
+   },
+   {
+    "id": "Tara",
+    "mentions": 165,
+    "first_chapter": 1,
+    "by_chapter": [
+     73,
+     40,
+     3,
+     5,
+     29,
+     2,
+     7,
+     2,
+     3,
+     1
+    ]
+   },
+   {
+    "id": "Ajodha",
+    "mentions": 154,
+    "first_chapter": 1,
+    "by_chapter": [
+     20,
+     22,
+     1,
+     10,
+     49,
+     5,
+     6,
+     26,
+     10,
+     5
+    ]
+   },
+   {
+    "id": "Bipti",
+    "mentions": 133,
+    "first_chapter": 1,
+    "by_chapter": [
+     92,
+     21,
+     1,
+     0,
+     0,
+     2,
+     0,
+     13,
+     4,
+     0
+    ]
+   },
+   {
+    "id": "Govind",
+    "mentions": 129,
+    "first_chapter": 2,
+    "by_chapter": [
+     0,
+     19,
+     29,
+     5,
+     4,
+     0,
+     11,
+     36,
+     16,
+     9
+    ]
+   }
+  ],
+  "edges": [
+   {
+    "a": "Biswas",
+    "b": "Shama",
+    "w": 268
+   },
+   {
+    "a": "Biswas",
+    "b": "Tulsi",
+    "w": 163
+   },
+   {
+    "a": "Anand",
+    "b": "Biswas",
+    "w": 160
+   },
+   {
+    "a": "Shama",
+    "b": "Tulsi",
+    "w": 123
+   },
+   {
+    "a": "Anand",
+    "b": "Shama",
+    "w": 120
+   },
+   {
+    "a": "Biswas",
+    "b": "Hanuman",
+    "w": 114
+   },
+   {
+    "a": "Biswas",
+    "b": "Seth",
+    "w": 104
+   },
+   {
+    "a": "Biswas",
+    "b": "Savi",
+    "w": 96
+   },
+   {
+    "a": "Hanuman",
+    "b": "Shama",
+    "w": 87
+   },
+   {
+    "a": "Savi",
+    "b": "Shama",
+    "w": 87
+   },
+   {
+    "a": "Anand",
+    "b": "Savi",
+    "w": 80
+   },
+   {
+    "a": "Hanuman",
+    "b": "Tulsi",
+    "w": 77
+   },
+   {
+    "a": "Seth",
+    "b": "Shama",
+    "w": 76
+   },
+   {
+    "a": "Seth",
+    "b": "Tulsi",
+    "w": 69
+   },
+   {
+    "a": "Biswas",
+    "b": "Tara",
+    "w": 57
+   },
+   {
+    "a": "Biswas",
+    "b": "Govind",
+    "w": 55
+   },
+   {
+    "a": "Biswas",
+    "b": "Owad",
+    "w": 55
+   },
+   {
+    "a": "Ajodha",
+    "b": "Biswas",
+    "w": 54
+   },
+   {
+    "a": "Anand",
+    "b": "Tulsi",
+    "w": 50
+   },
+   {
+    "a": "Bipti",
+    "b": "Biswas",
+    "w": 47
+   },
+   {
+    "a": "Anand",
+    "b": "Hanuman",
+    "w": 47
+   },
+   {
+    "a": "Hanuman",
+    "b": "Seth",
+    "w": 45
+   },
+   {
+    "a": "Hanuman",
+    "b": "Savi",
+    "w": 43
+   },
+   {
+    "a": "Owad",
+    "b": "Shama",
+    "w": 42
+   },
+   {
+    "a": "Savi",
+    "b": "Tulsi",
+    "w": 40
+   },
+   {
+    "a": "Govind",
+    "b": "Shama",
+    "w": 38
+   },
+   {
+    "a": "Owad",
+    "b": "Tulsi",
+    "w": 37
+   },
+   {
+    "a": "Ajodha",
+    "b": "Tara",
+    "w": 35
+   },
+   {
+    "a": "Anand",
+    "b": "Seth",
+    "w": 31
+   },
+   {
+    "a": "Anand",
+    "b": "Owad",
+    "w": 31
+   },
+   {
+    "a": "Govind",
+    "b": "Tulsi",
+    "w": 29
+   },
+   {
+    "a": "Savi",
+    "b": "Seth",
+    "w": 25
+   },
+   {
+    "a": "Bipti",
+    "b": "Tara",
+    "w": 24
+   },
+   {
+    "a": "Anand",
+    "b": "Govind",
+    "w": 24
+   },
+   {
+    "a": "Hanuman",
+    "b": "Owad",
+    "w": 20
+   },
+   {
+    "a": "Ajodha",
+    "b": "Shama",
+    "w": 19
+   },
+   {
+    "a": "Ajodha",
+    "b": "Hanuman",
+    "w": 19
+   },
+   {
+    "a": "Owad",
+    "b": "Savi",
+    "w": 19
+   },
+   {
+    "a": "Hanuman",
+    "b": "Tara",
+    "w": 18
+   },
+   {
+    "a": "Ajodha",
+    "b": "Tulsi",
+    "w": 17
+   },
+   {
+    "a": "Tara",
+    "b": "Tulsi",
+    "w": 15
+   },
+   {
+    "a": "Shama",
+    "b": "Tara",
+    "w": 15
+   },
+   {
+    "a": "Govind",
+    "b": "Seth",
+    "w": 13
+   },
+   {
+    "a": "Owad",
+    "b": "Seth",
+    "w": 13
+   },
+   {
+    "a": "Govind",
+    "b": "Owad",
+    "w": 13
+   },
+   {
+    "a": "Govind",
+    "b": "Savi",
+    "w": 12
+   },
+   {
+    "a": "Bipti",
+    "b": "Shama",
+    "w": 11
+   },
+   {
+    "a": "Ajodha",
+    "b": "Bipti",
+    "w": 10
+   },
+   {
+    "a": "Ajodha",
+    "b": "Seth",
+    "w": 10
+   },
+   {
+    "a": "Ajodha",
+    "b": "Anand",
+    "w": 10
+   },
+   {
+    "a": "Bipti",
+    "b": "Tulsi",
+    "w": 9
+   },
+   {
+    "a": "Govind",
+    "b": "Hanuman",
+    "w": 9
+   },
+   {
+    "a": "Bipti",
+    "b": "Hanuman",
+    "w": 7
+   },
+   {
+    "a": "Seth",
+    "b": "Tara",
+    "w": 6
+   },
+   {
+    "a": "Bipti",
+    "b": "Seth",
+    "w": 6
+   },
+   {
+    "a": "Anand",
+    "b": "Tara",
+    "w": 6
+   },
+   {
+    "a": "Savi",
+    "b": "Tara",
+    "w": 4
+   },
+   {
+    "a": "Ajodha",
+    "b": "Savi",
+    "w": 4
+   },
+   {
+    "a": "Anand",
+    "b": "Bipti",
+    "w": 4
+   },
+   {
+    "a": "Ajodha",
+    "b": "Owad",
+    "w": 4
+   },
+   {
+    "a": "Owad",
+    "b": "Tara",
+    "w": 3
+   }
+  ],
+  "slices": 10,
+  "method": "The most-named proper nouns in HathiTrust's per-page word counts (can include places). Two are linked when named on the same page 3+ times. Columns are tenths of the book."
+ }
+}

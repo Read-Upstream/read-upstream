@@ -1,0 +1,447 @@
+{
+ "slug": "the-matchlock-gun",
+ "source": {
+  "name": "HathiTrust",
+  "id": "uva.x001541231",
+  "title": "The matchlock gun,",
+  "url": "https://babel.hathitrust.org/cgi/pt?id=uva.x001541231",
+  "edition": "1941"
+ },
+ "method": "word-counts",
+ "auto": true,
+ "role": "page",
+ "label": null,
+ "words": 7010,
+ "sentences": 600,
+ "pages": 85,
+ "hours_silent": 0.5,
+ "hours_aloud": 0.8,
+ "difficulty": {
+  "fk_grade": 4.0,
+  "words_per_sentence": 11.7,
+  "median_sentence": null,
+  "long_sentence_share": null,
+  "syllables_per_word": 1.27
+ },
+ "dialogue_share": null,
+ "generated": "2026-12-10",
+ "vocabulary": {
+  "unique_words": 1400,
+  "ttr_1000": 0.4,
+  "rare_share": 0.0359,
+  "distinctive": [
+   {
+    "w": "stoop",
+    "n": 15
+   },
+   {
+    "w": "candle",
+    "n": 12
+   },
+   {
+    "w": "cows",
+    "n": 8
+   },
+   {
+    "w": "roof",
+    "n": 8
+   },
+   {
+    "w": "wind",
+    "n": 15
+   },
+   {
+    "w": "seemed",
+    "n": 11
+   },
+   {
+    "w": "door",
+    "n": 15
+   },
+   {
+    "w": "looked",
+    "n": 15
+   },
+   {
+    "w": "voice",
+    "n": 12
+   },
+   {
+    "w": "touch",
+    "n": 8
+   },
+   {
+    "w": "mother",
+    "n": 17
+   },
+   {
+    "w": "dark",
+    "n": 10
+   },
+   {
+    "w": "round",
+    "n": 9
+   },
+   {
+    "w": "dead",
+    "n": 10
+   },
+   {
+    "w": "children",
+    "n": 18
+   },
+   {
+    "w": "father",
+    "n": 11
+   },
+   {
+    "w": "felt",
+    "n": 8
+   },
+   {
+    "w": "light",
+    "n": 11
+   },
+   {
+    "w": "house",
+    "n": 26
+   },
+   {
+    "w": "knew",
+    "n": 8
+   },
+   {
+    "w": "road",
+    "n": 8
+   },
+   {
+    "w": "fire",
+    "n": 9
+   },
+   {
+    "w": "outside",
+    "n": 8
+   },
+   {
+    "w": "asked",
+    "n": 8
+   }
+  ],
+  "words_to_know": [
+   {
+    "w": "stoop",
+    "n": 15
+   },
+   {
+    "w": "musket",
+    "n": 7
+   },
+   {
+    "w": "priming",
+    "n": 6
+   },
+   {
+    "w": "breeches",
+    "n": 5
+   },
+   {
+    "w": "tomahawk",
+    "n": 3
+   },
+   {
+    "w": "spinster",
+    "n": 3
+   },
+   {
+    "w": "plump",
+    "n": 3
+   }
+  ]
+ },
+ "arc": {
+  "points": [
+   1.921,
+   1.894,
+   1.682,
+   1.523,
+   1.301,
+   0.998,
+   0.741,
+   0.422,
+   0.143,
+   -0.117,
+   -0.393,
+   -0.443,
+   -0.493,
+   -0.402,
+   -0.31,
+   -0.225,
+   -0.054,
+   0.095,
+   0.245,
+   0.372,
+   0.435,
+   0.498,
+   0.521,
+   0.545,
+   0.571,
+   0.528,
+   0.497,
+   0.556,
+   0.712,
+   0.777,
+   0.842,
+   0.865,
+   0.888,
+   0.91,
+   0.934,
+   0.948,
+   0.779,
+   0.456,
+   0.27,
+   0.173,
+   0.134,
+   0.086,
+   0.038,
+   0.012,
+   0.068,
+   0.214,
+   0.467,
+   0.662,
+   0.68,
+   0.678,
+   0.753,
+   0.843,
+   0.932,
+   0.93,
+   0.927,
+   0.888,
+   0.849,
+   0.865,
+   0.881,
+   0.798,
+   0.686,
+   0.568,
+   0.432,
+   0.315,
+   0.237,
+   0.101,
+   0.031,
+   -0.034,
+   -0.097,
+   -0.146,
+   -0.235,
+   -0.285,
+   -0.374,
+   -0.471,
+   -0.456,
+   -0.508,
+   -0.474,
+   -0.499,
+   -0.525,
+   -0.449,
+   -0.401,
+   -0.406,
+   -0.458,
+   -0.594,
+   -0.661,
+   -0.944,
+   -1.051,
+   -1.157,
+   -1.311,
+   -1.525,
+   -1.595,
+   -1.751,
+   -1.871,
+   -2.067,
+   -2.148,
+   -2.384,
+   -2.495,
+   -2.647,
+   -2.717,
+   -2.946
+  ],
+  "chapter_marks": [],
+  "method": "VADER word sentiment on each page's word counts (no text), 100 equal slices, smoothed, z-scored"
+ },
+ "cast": {
+  "nodes": [
+   {
+    "id": "Edward",
+    "mentions": 64,
+    "first_chapter": 1,
+    "by_chapter": [
+     2,
+     10,
+     1,
+     8,
+     6,
+     8,
+     9,
+     3,
+     5,
+     12
+    ]
+   },
+   {
+    "id": "Trudy",
+    "mentions": 46,
+    "first_chapter": 1,
+    "by_chapter": [
+     6,
+     1,
+     3,
+     5,
+     4,
+     5,
+     6,
+     2,
+     1,
+     13
+    ]
+   },
+   {
+    "id": "Gertrude",
+    "mentions": 36,
+    "first_chapter": 1,
+    "by_chapter": [
+     2,
+     2,
+     8,
+     3,
+     5,
+     7,
+     3,
+     1,
+     2,
+     3
+    ]
+   },
+   {
+    "id": "Teunis",
+    "mentions": 27,
+    "first_chapter": 1,
+    "by_chapter": [
+     2,
+     9,
+     3,
+     1,
+     6,
+     0,
+     2,
+     1,
+     1,
+     2
+    ]
+   },
+   {
+    "id": "Van",
+    "mentions": 21,
+    "first_chapter": 1,
+    "by_chapter": [
+     3,
+     5,
+     4,
+     2,
+     2,
+     0,
+     0,
+     2,
+     2,
+     1
+    ]
+   },
+   {
+    "id": "Mama",
+    "mentions": 20,
+    "first_chapter": 3,
+    "by_chapter": [
+     0,
+     0,
+     2,
+     3,
+     4,
+     2,
+     6,
+     3,
+     0,
+     0
+    ]
+   }
+  ],
+  "edges": [
+   {
+    "a": "Edward",
+    "b": "Trudy",
+    "w": 23
+   },
+   {
+    "a": "Edward",
+    "b": "Gertrude",
+    "w": 17
+   },
+   {
+    "a": "Gertrude",
+    "b": "Trudy",
+    "w": 15
+   },
+   {
+    "a": "Gertrude",
+    "b": "Van",
+    "w": 12
+   },
+   {
+    "a": "Gertrude",
+    "b": "Teunis",
+    "w": 12
+   },
+   {
+    "a": "Teunis",
+    "b": "Van",
+    "w": 12
+   },
+   {
+    "a": "Edward",
+    "b": "Teunis",
+    "w": 12
+   },
+   {
+    "a": "Edward",
+    "b": "Van",
+    "w": 10
+   },
+   {
+    "a": "Teunis",
+    "b": "Trudy",
+    "w": 10
+   },
+   {
+    "a": "Edward",
+    "b": "Mama",
+    "w": 10
+   },
+   {
+    "a": "Mama",
+    "b": "Trudy",
+    "w": 9
+   },
+   {
+    "a": "Trudy",
+    "b": "Van",
+    "w": 7
+   },
+   {
+    "a": "Gertrude",
+    "b": "Mama",
+    "w": 7
+   },
+   {
+    "a": "Mama",
+    "b": "Teunis",
+    "w": 4
+   }
+  ],
+  "slices": 10,
+  "method": "The most-named proper nouns in HathiTrust's per-page word counts (can include places). Two are linked when named on the same page 3+ times. Columns are tenths of the book."
+ }
+}

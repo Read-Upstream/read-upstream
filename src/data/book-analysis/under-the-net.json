@@ -1,0 +1,861 @@
+{
+ "slug": "under-the-net",
+ "source": {
+  "name": "HathiTrust",
+  "id": "uc1.$b104423",
+  "title": "Under the net, a novel.",
+  "url": "https://babel.hathitrust.org/cgi/pt?id=uc1.$b104423",
+  "edition": "1954"
+ },
+ "method": "word-counts",
+ "auto": true,
+ "role": "page",
+ "label": null,
+ "words": 98410,
+ "sentences": 7594,
+ "pages": 282,
+ "hours_silent": 6.6,
+ "hours_aloud": 10.9,
+ "difficulty": {
+  "fk_grade": 5.2,
+  "words_per_sentence": 13.0,
+  "median_sentence": null,
+  "long_sentence_share": null,
+  "syllables_per_word": 1.33
+ },
+ "dialogue_share": null,
+ "generated": "2026-12-10",
+ "vocabulary": {
+  "unique_words": 8181,
+  "ttr_1000": 0.407,
+  "rare_share": 0.0264,
+  "distinctive": [
+   {
+    "w": "typescript",
+    "n": 21
+   },
+   {
+    "w": "phonograph",
+    "n": 8
+   },
+   {
+    "w": "leaped",
+    "n": 8
+   },
+   {
+    "w": "murmur",
+    "n": 11
+   },
+   {
+    "w": "strode",
+    "n": 9
+   },
+   {
+    "w": "doubtless",
+    "n": 11
+   },
+   {
+    "w": "motionless",
+    "n": 8
+   },
+   {
+    "w": "lorry",
+    "n": 13
+   },
+   {
+    "w": "hesitated",
+    "n": 9
+   },
+   {
+    "w": "leaned",
+    "n": 17
+   },
+   {
+    "w": "stared",
+    "n": 20
+   },
+   {
+    "w": "whisky",
+    "n": 20
+   },
+   {
+    "w": "trembling",
+    "n": 8
+   },
+   {
+    "w": "haste",
+    "n": 9
+   },
+   {
+    "w": "gaze",
+    "n": 17
+   },
+   {
+    "w": "paused",
+    "n": 8
+   },
+   {
+    "w": "enormously",
+    "n": 8
+   },
+   {
+    "w": "cage",
+    "n": 43
+   },
+   {
+    "w": "vaguely",
+    "n": 9
+   },
+   {
+    "w": "rang",
+    "n": 16
+   },
+   {
+    "w": "pubs",
+    "n": 11
+   },
+   {
+    "w": "translating",
+    "n": 9
+   },
+   {
+    "w": "parted",
+    "n": 8
+   },
+   {
+    "w": "corridor",
+    "n": 22
+   }
+  ],
+  "words_to_know": [
+   {
+    "w": "typescript",
+    "n": 21
+   },
+   {
+    "w": "lorry",
+    "n": 13
+   },
+   {
+    "w": "murmur",
+    "n": 11
+   },
+   {
+    "w": "doubtless",
+    "n": 11
+   },
+   {
+    "w": "strode",
+    "n": 9
+   },
+   {
+    "w": "hesitated",
+    "n": 9
+   },
+   {
+    "w": "trembling",
+    "n": 8
+   },
+   {
+    "w": "phonograph",
+    "n": 8
+   },
+   {
+    "w": "motionless",
+    "n": 8
+   },
+   {
+    "w": "leaped",
+    "n": 8
+   },
+   {
+    "w": "telephoned",
+    "n": 7
+   },
+   {
+    "w": "madly",
+    "n": 7
+   },
+   {
+    "w": "curiously",
+    "n": 7
+   },
+   {
+    "w": "storeroom",
+    "n": 6
+   },
+   {
+    "w": "stillness",
+    "n": 6
+   },
+   {
+    "w": "sprang",
+    "n": 6
+   },
+   {
+    "w": "sighed",
+    "n": 6
+   },
+   {
+    "w": "shivered",
+    "n": 6
+   },
+   {
+    "w": "pinafore",
+    "n": 6
+   },
+   {
+    "w": "pavements",
+    "n": 6
+   },
+   {
+    "w": "parapet",
+    "n": 6
+   },
+   {
+    "w": "murmuring",
+    "n": 6
+   },
+   {
+    "w": "forthwith",
+    "n": 6
+   },
+   {
+    "w": "darkened",
+    "n": 6
+   },
+   {
+    "w": "coronet",
+    "n": 6
+   },
+   {
+    "w": "clutching",
+    "n": 6
+   },
+   {
+    "w": "burly",
+    "n": 6
+   },
+   {
+    "w": "bandage",
+    "n": 6
+   },
+   {
+    "w": "uttered",
+    "n": 5
+   },
+   {
+    "w": "typewriter",
+    "n": 5
+   }
+  ]
+ },
+ "arc": {
+  "points": [
+   0.865,
+   0.858,
+   0.797,
+   0.754,
+   0.729,
+   0.669,
+   0.704,
+   0.77,
+   0.823,
+   0.893,
+   1.002,
+   1.179,
+   1.336,
+   1.478,
+   1.551,
+   1.572,
+   1.501,
+   1.435,
+   1.367,
+   1.233,
+   1.103,
+   1.026,
+   0.988,
+   0.991,
+   0.958,
+   1.041,
+   1.118,
+   1.16,
+   1.171,
+   1.131,
+   1.04,
+   0.888,
+   0.756,
+   0.633,
+   0.433,
+   0.241,
+   0.07,
+   -0.088,
+   -0.248,
+   -0.433,
+   -0.598,
+   -0.768,
+   -0.896,
+   -0.959,
+   -1.036,
+   -1.067,
+   -1.004,
+   -0.944,
+   -0.879,
+   -0.829,
+   -0.859,
+   -0.879,
+   -0.941,
+   -0.997,
+   -1.154,
+   -1.387,
+   -1.561,
+   -1.639,
+   -1.581,
+   -1.359,
+   -1.146,
+   -0.929,
+   -0.686,
+   -0.345,
+   0.022,
+   0.382,
+   0.701,
+   0.824,
+   0.768,
+   0.635,
+   0.486,
+   0.344,
+   0.139,
+   -0.094,
+   -0.421,
+   -0.804,
+   -1.12,
+   -1.282,
+   -1.357,
+   -1.4,
+   -1.524,
+   -1.605,
+   -1.637,
+   -1.543,
+   -1.427,
+   -1.275,
+   -1.219,
+   -1.112,
+   -0.965,
+   -0.738,
+   -0.498,
+   -0.278,
+   -0.121,
+   0.107,
+   0.344,
+   0.686,
+   0.823,
+   0.932,
+   1.041,
+   1.134
+  ],
+  "chapter_marks": [],
+  "method": "VADER word sentiment on each page's word counts (no text), 100 equal slices, smoothed, z-scored"
+ },
+ "cast": {
+  "nodes": [
+   {
+    "id": "Hugo",
+    "mentions": 509,
+    "first_chapter": 2,
+    "by_chapter": [
+     0,
+     17,
+     92,
+     85,
+     11,
+     64,
+     8,
+     2,
+     133,
+     97
+    ]
+   },
+   {
+    "id": "Anna",
+    "mentions": 263,
+    "first_chapter": 1,
+    "by_chapter": [
+     22,
+     88,
+     0,
+     27,
+     14,
+     9,
+     9,
+     50,
+     29,
+     15
+    ]
+   },
+   {
+    "id": "Finn",
+    "mentions": 252,
+    "first_chapter": 1,
+    "by_chapter": [
+     60,
+     2,
+     4,
+     48,
+     79,
+     13,
+     22,
+     6,
+     6,
+     12
+    ]
+   },
+   {
+    "id": "Dave",
+    "mentions": 233,
+    "first_chapter": 1,
+    "by_chapter": [
+     59,
+     1,
+     9,
+     57,
+     10,
+     3,
+     55,
+     27,
+     8,
+     4
+    ]
+   },
+   {
+    "id": "Sadie",
+    "mentions": 209,
+    "first_chapter": 1,
+    "by_chapter": [
+     9,
+     48,
+     20,
+     21,
+     45,
+     13,
+     15,
+     2,
+     19,
+     17
+    ]
+   },
+   {
+    "id": "Sammy",
+    "mentions": 180,
+    "first_chapter": 1,
+    "by_chapter": [
+     4,
+     0,
+     70,
+     0,
+     60,
+     11,
+     32,
+     1,
+     2,
+     0
+    ]
+   },
+   {
+    "id": "Madge",
+    "mentions": 154,
+    "first_chapter": 1,
+    "by_chapter": [
+     25,
+     1,
+     11,
+     0,
+     11,
+     2,
+     90,
+     13,
+     0,
+     1
+    ]
+   },
+   {
+    "id": "Mars",
+    "mentions": 150,
+    "first_chapter": 1,
+    "by_chapter": [
+     1,
+     0,
+     0,
+     0,
+     25,
+     66,
+     16,
+     16,
+     11,
+     15
+    ]
+   },
+   {
+    "id": "Lefty",
+    "mentions": 94,
+    "first_chapter": 1,
+    "by_chapter": [
+     1,
+     0,
+     0,
+     48,
+     2,
+     26,
+     0,
+     1,
+     8,
+     8
+    ]
+   },
+   {
+    "id": "Tinckham",
+    "mentions": 68,
+    "first_chapter": 1,
+    "by_chapter": [
+     28,
+     0,
+     2,
+     1,
+     0,
+     1,
+     0,
+     0,
+     0,
+     36
+    ]
+   },
+   {
+    "id": "Jake",
+    "mentions": 57,
+    "first_chapter": 1,
+    "by_chapter": [
+     6,
+     10,
+     0,
+     1,
+     0,
+     2,
+     15,
+     3,
+     12,
+     8
+    ]
+   },
+   {
+    "id": "Paris",
+    "mentions": 40,
+    "first_chapter": 1,
+    "by_chapter": [
+     2,
+     0,
+     1,
+     0,
+     0,
+     2,
+     19,
+     13,
+     1,
+     2
+    ]
+   }
+  ],
+  "edges": [
+   {
+    "a": "Dave",
+    "b": "Finn",
+    "w": 38
+   },
+   {
+    "a": "Hugo",
+    "b": "Sadie",
+    "w": 36
+   },
+   {
+    "a": "Anna",
+    "b": "Hugo",
+    "w": 30
+   },
+   {
+    "a": "Anna",
+    "b": "Sadie",
+    "w": 28
+   },
+   {
+    "a": "Sadie",
+    "b": "Sammy",
+    "w": 22
+   },
+   {
+    "a": "Finn",
+    "b": "Mars",
+    "w": 22
+   },
+   {
+    "a": "Madge",
+    "b": "Sammy",
+    "w": 21
+   },
+   {
+    "a": "Anna",
+    "b": "Jake",
+    "w": 21
+   },
+   {
+    "a": "Hugo",
+    "b": "Mars",
+    "w": 21
+   },
+   {
+    "a": "Dave",
+    "b": "Hugo",
+    "w": 19
+   },
+   {
+    "a": "Dave",
+    "b": "Mars",
+    "w": 19
+   },
+   {
+    "a": "Finn",
+    "b": "Sammy",
+    "w": 18
+   },
+   {
+    "a": "Finn",
+    "b": "Sadie",
+    "w": 17
+   },
+   {
+    "a": "Finn",
+    "b": "Hugo",
+    "w": 17
+   },
+   {
+    "a": "Hugo",
+    "b": "Jake",
+    "w": 17
+   },
+   {
+    "a": "Mars",
+    "b": "Sammy",
+    "w": 17
+   },
+   {
+    "a": "Mars",
+    "b": "Sadie",
+    "w": 16
+   },
+   {
+    "a": "Dave",
+    "b": "Sadie",
+    "w": 15
+   },
+   {
+    "a": "Anna",
+    "b": "Dave",
+    "w": 14
+   },
+   {
+    "a": "Hugo",
+    "b": "Lefty",
+    "w": 14
+   },
+   {
+    "a": "Anna",
+    "b": "Paris",
+    "w": 14
+   },
+   {
+    "a": "Dave",
+    "b": "Lefty",
+    "w": 13
+   },
+   {
+    "a": "Finn",
+    "b": "Madge",
+    "w": 12
+   },
+   {
+    "a": "Madge",
+    "b": "Sadie",
+    "w": 12
+   },
+   {
+    "a": "Dave",
+    "b": "Sammy",
+    "w": 12
+   },
+   {
+    "a": "Jake",
+    "b": "Sadie",
+    "w": 11
+   },
+   {
+    "a": "Hugo",
+    "b": "Sammy",
+    "w": 11
+   },
+   {
+    "a": "Jake",
+    "b": "Madge",
+    "w": 10
+   },
+   {
+    "a": "Finn",
+    "b": "Lefty",
+    "w": 10
+   },
+   {
+    "a": "Anna",
+    "b": "Finn",
+    "w": 9
+   },
+   {
+    "a": "Anna",
+    "b": "Madge",
+    "w": 9
+   },
+   {
+    "a": "Dave",
+    "b": "Madge",
+    "w": 8
+   },
+   {
+    "a": "Dave",
+    "b": "Jake",
+    "w": 8
+   },
+   {
+    "a": "Anna",
+    "b": "Mars",
+    "w": 8
+   },
+   {
+    "a": "Hugo",
+    "b": "Madge",
+    "w": 8
+   },
+   {
+    "a": "Jake",
+    "b": "Mars",
+    "w": 8
+   },
+   {
+    "a": "Finn",
+    "b": "Jake",
+    "w": 7
+   },
+   {
+    "a": "Dave",
+    "b": "Paris",
+    "w": 7
+   },
+   {
+    "a": "Hugo",
+    "b": "Paris",
+    "w": 7
+   },
+   {
+    "a": "Madge",
+    "b": "Paris",
+    "w": 7
+   },
+   {
+    "a": "Mars",
+    "b": "Tinckham",
+    "w": 7
+   },
+   {
+    "a": "Jake",
+    "b": "Sammy",
+    "w": 6
+   },
+   {
+    "a": "Sadie",
+    "b": "Tinckham",
+    "w": 6
+   },
+   {
+    "a": "Anna",
+    "b": "Lefty",
+    "w": 6
+   },
+   {
+    "a": "Mars",
+    "b": "Paris",
+    "w": 6
+   },
+   {
+    "a": "Lefty",
+    "b": "Mars",
+    "w": 6
+   },
+   {
+    "a": "Finn",
+    "b": "Paris",
+    "w": 6
+   },
+   {
+    "a": "Finn",
+    "b": "Tinckham",
+    "w": 5
+   },
+   {
+    "a": "Hugo",
+    "b": "Tinckham",
+    "w": 5
+   },
+   {
+    "a": "Lefty",
+    "b": "Sadie",
+    "w": 5
+   },
+   {
+    "a": "Paris",
+    "b": "Sadie",
+    "w": 5
+   },
+   {
+    "a": "Madge",
+    "b": "Mars",
+    "w": 5
+   },
+   {
+    "a": "Madge",
+    "b": "Tinckham",
+    "w": 4
+   },
+   {
+    "a": "Anna",
+    "b": "Sammy",
+    "w": 4
+   },
+   {
+    "a": "Paris",
+    "b": "Sammy",
+    "w": 4
+   },
+   {
+    "a": "Dave",
+    "b": "Tinckham",
+    "w": 3
+   },
+   {
+    "a": "Anna",
+    "b": "Tinckham",
+    "w": 3
+   },
+   {
+    "a": "Jake",
+    "b": "Lefty",
+    "w": 3
+   }
+  ],
+  "slices": 10,
+  "method": "The most-named proper nouns in HathiTrust's per-page word counts (can include places). Two are linked when named on the same page 3+ times. Columns are tenths of the book."
+ }
+}

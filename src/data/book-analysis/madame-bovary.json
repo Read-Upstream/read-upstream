@@ -1,0 +1,805 @@
+{
+ "slug": "madame-bovary",
+ "source": {
+  "name": "Project Gutenberg",
+  "id": 14155,
+  "title": "Madame Bovary",
+  "url": "https://www.gutenberg.org/ebooks/14155"
+ },
+ "method": "full-text",
+ "auto": true,
+ "role": "page",
+ "label": null,
+ "words": 120553,
+ "sentences": 5158,
+ "hours_silent": 8.0,
+ "hours_aloud": 13.4,
+ "difficulty": {
+  "fk_grade": 10.8,
+  "words_per_sentence": 23.4,
+  "median_sentence": 19.0,
+  "long_sentence_share": 0.157,
+  "syllables_per_word": 1.47
+ },
+ "sentence_hist": [
+  0.1084,
+  0.1609,
+  0.1446,
+  0.1218,
+  0.0981,
+  0.0886,
+  0.1295,
+  0.0725,
+  0.0756
+ ],
+ "dialogue_share": 0.0,
+ "generated": "2026-12-10",
+ "vocabulary": {
+  "unique_words": 12616,
+  "ttr_1000": 0.51,
+  "rare_share": 0.2528,
+  "distinctive": [
+   {
+    "w": "avait",
+    "n": 527
+   },
+   {
+    "w": "pourtant",
+    "n": 53
+   },
+   {
+    "w": "puis",
+    "n": 262
+   },
+   {
+    "w": "serait",
+    "n": 45
+   },
+   {
+    "w": "aurait",
+    "n": 45
+   },
+   {
+    "w": "quelque",
+    "n": 184
+   },
+   {
+    "w": "demanda",
+    "n": 61
+   },
+   {
+    "w": "prit",
+    "n": 55
+   },
+   {
+    "w": "voil",
+    "n": 42
+   },
+   {
+    "w": "poitrine",
+    "n": 35
+   },
+   {
+    "w": "donc",
+    "n": 171
+   },
+   {
+    "w": "ayant",
+    "n": 37
+   },
+   {
+    "w": "enfin",
+    "n": 126
+   },
+   {
+    "w": "doigts",
+    "n": 48
+   },
+   {
+    "w": "pleins",
+    "n": 22
+   },
+   {
+    "w": "puisque",
+    "n": 22
+   },
+   {
+    "w": "lorsque",
+    "n": 27
+   },
+   {
+    "w": "cria",
+    "n": 67
+   },
+   {
+    "w": "portait",
+    "n": 43
+   },
+   {
+    "w": "doute",
+    "n": 61
+   },
+   {
+    "w": "rivi",
+    "n": 25
+   },
+   {
+    "w": "rideaux",
+    "n": 20
+   },
+   {
+    "w": "faisant",
+    "n": 24
+   },
+   {
+    "w": "tournant",
+    "n": 19
+   }
+  ],
+  "words_to_know": [
+   {
+    "w": "comme",
+    "n": 667
+   },
+   {
+    "w": "quand",
+    "n": 228
+   },
+   {
+    "w": "cette",
+    "n": 227
+   },
+   {
+    "w": "faire",
+    "n": 168
+   },
+   {
+    "w": "leurs",
+    "n": 137
+   },
+   {
+    "w": "contre",
+    "n": 133
+   },
+   {
+    "w": "trois",
+    "n": 129
+   },
+   {
+    "w": "entre",
+    "n": 127
+   },
+   {
+    "w": "femme",
+    "n": 124
+   },
+   {
+    "w": "toujours",
+    "n": 122
+   },
+   {
+    "w": "devant",
+    "n": 117
+   },
+   {
+    "w": "toutes",
+    "n": 105
+   },
+   {
+    "w": "porte",
+    "n": 103
+   },
+   {
+    "w": "homme",
+    "n": 99
+   },
+   {
+    "w": "toute",
+    "n": 98
+   },
+   {
+    "w": "autre",
+    "n": 96
+   },
+   {
+    "w": "aussi",
+    "n": 82
+   },
+   {
+    "w": "maison",
+    "n": 80
+   },
+   {
+    "w": "quelques",
+    "n": 79
+   },
+   {
+    "w": "jamais",
+    "n": 75
+   },
+   {
+    "w": "jours",
+    "n": 74
+   },
+   {
+    "w": "bonne",
+    "n": 74
+   },
+   {
+    "w": "terre",
+    "n": 73
+   },
+   {
+    "w": "monde",
+    "n": 71
+   },
+   {
+    "w": "chambre",
+    "n": 70
+   },
+   {
+    "w": "votre",
+    "n": 69
+   },
+   {
+    "w": "petit",
+    "n": 63
+   },
+   {
+    "w": "grands",
+    "n": 63
+   },
+   {
+    "w": "avoir",
+    "n": 62
+   },
+   {
+    "w": "quatre",
+    "n": 60
+   }
+  ]
+ },
+ "chapters": [
+  {
+   "n": 1,
+   "label": "Whole book",
+   "title": null,
+   "words": 120553,
+   "aloud_min": 804,
+   "silent_min": 482
+  }
+ ],
+ "first_line": "Permettez-moi d’inscrire votre nom en tête de ce livre et au-dessus même de sa dédicace; car c’est à vous, surtout, que j’en dois la publication.",
+ "arc": {
+  "points": [
+   0.415,
+   0.418,
+   0.487,
+   0.644,
+   0.758,
+   0.915,
+   1.121,
+   1.314,
+   1.498,
+   1.652,
+   1.821,
+   1.949,
+   1.895,
+   1.897,
+   1.812,
+   1.72,
+   1.62,
+   1.517,
+   1.423,
+   1.339,
+   1.193,
+   1.137,
+   0.977,
+   0.838,
+   0.632,
+   0.462,
+   0.297,
+   0.068,
+   -0.24,
+   -0.444,
+   -0.683,
+   -0.841,
+   -0.947,
+   -0.901,
+   -0.858,
+   -0.794,
+   -0.651,
+   -0.406,
+   -0.207,
+   0.045,
+   0.298,
+   0.546,
+   0.645,
+   0.748,
+   0.798,
+   0.811,
+   0.695,
+   0.543,
+   0.412,
+   0.245,
+   0.031,
+   -0.134,
+   -0.358,
+   -0.549,
+   -0.72,
+   -0.675,
+   -0.591,
+   -0.542,
+   -0.494,
+   -0.364,
+   -0.22,
+   -0.017,
+   0.249,
+   0.538,
+   0.638,
+   0.711,
+   0.738,
+   0.75,
+   0.659,
+   0.528,
+   0.327,
+   0.034,
+   -0.267,
+   -0.448,
+   -0.596,
+   -0.762,
+   -0.907,
+   -1.028,
+   -1.069,
+   -1.091,
+   -1.037,
+   -1.085,
+   -1.177,
+   -1.374,
+   -1.472,
+   -1.568,
+   -1.611,
+   -1.725,
+   -1.739,
+   -1.838,
+   -1.788,
+   -1.718,
+   -1.494,
+   -1.307,
+   -1.073,
+   -0.874,
+   -0.731,
+   -0.636,
+   -0.449,
+   -0.305
+  ],
+  "chapter_marks": [
+   0.0
+  ],
+  "method": "VADER sentence sentiment, 100 equal slices, smoothed, z-scored"
+ },
+ "cast": {
+  "nodes": [
+   {
+    "id": "Emma",
+    "mentions": 372,
+    "first_chapter": 1,
+    "by_chapter": [
+     372
+    ]
+   },
+   {
+    "id": "Charles",
+    "mentions": 317,
+    "first_chapter": 1,
+    "by_chapter": [
+     317
+    ]
+   },
+   {
+    "id": "Bovary",
+    "mentions": 212,
+    "first_chapter": 1,
+    "by_chapter": [
+     212
+    ]
+   },
+   {
+    "id": "Homais",
+    "mentions": 168,
+    "first_chapter": 1,
+    "by_chapter": [
+     168
+    ]
+   },
+   {
+    "id": "Rodolphe",
+    "mentions": 130,
+    "first_chapter": 1,
+    "by_chapter": [
+     130
+    ]
+   },
+   {
+    "id": "Lheureux",
+    "mentions": 66,
+    "first_chapter": 1,
+    "by_chapter": [
+     66
+    ]
+   },
+   {
+    "id": "Yonville",
+    "mentions": 65,
+    "first_chapter": 1,
+    "by_chapter": [
+     65
+    ]
+   },
+   {
+    "id": "Rouen",
+    "mentions": 61,
+    "first_chapter": 1,
+    "by_chapter": [
+     61
+    ]
+   },
+   {
+    "id": "Rouault",
+    "mentions": 39,
+    "first_chapter": 1,
+    "by_chapter": [
+     39
+    ]
+   },
+   {
+    "id": "Justin",
+    "mentions": 37,
+    "first_chapter": 1,
+    "by_chapter": [
+     37
+    ]
+   },
+   {
+    "id": "Binet",
+    "mentions": 37,
+    "first_chapter": 1,
+    "by_chapter": [
+     37
+    ]
+   },
+   {
+    "id": "Tostes",
+    "mentions": 24,
+    "first_chapter": 1,
+    "by_chapter": [
+     24
+    ]
+   },
+   {
+    "id": "Hirondelle",
+    "mentions": 23,
+    "first_chapter": 1,
+    "by_chapter": [
+     23
+    ]
+   },
+   {
+    "id": "Bertaux",
+    "mentions": 21,
+    "first_chapter": 1,
+    "by_chapter": [
+     21
+    ]
+   }
+  ],
+  "edges": [
+   {
+    "a": "Charles",
+    "b": "Emma",
+    "w": 66
+   },
+   {
+    "a": "Bovary",
+    "b": "Charles",
+    "w": 36
+   },
+   {
+    "a": "Bovary",
+    "b": "Emma",
+    "w": 32
+   },
+   {
+    "a": "Emma",
+    "b": "Rodolphe",
+    "w": 32
+   },
+   {
+    "a": "Bovary",
+    "b": "Homais",
+    "w": 19
+   },
+   {
+    "a": "Charles",
+    "b": "Homais",
+    "w": 19
+   },
+   {
+    "a": "Emma",
+    "b": "Homais",
+    "w": 18
+   },
+   {
+    "a": "Charles",
+    "b": "Rouault",
+    "w": 16
+   },
+   {
+    "a": "Emma",
+    "b": "Lheureux",
+    "w": 15
+   },
+   {
+    "a": "Charles",
+    "b": "Rodolphe",
+    "w": 15
+   },
+   {
+    "a": "Charles",
+    "b": "Rouen",
+    "w": 14
+   },
+   {
+    "a": "Bovary",
+    "b": "Yonville",
+    "w": 13
+   },
+   {
+    "a": "Homais",
+    "b": "Justin",
+    "w": 12
+   },
+   {
+    "a": "Charles",
+    "b": "Tostes",
+    "w": 11
+   },
+   {
+    "a": "Bertaux",
+    "b": "Charles",
+    "w": 10
+   },
+   {
+    "a": "Homais",
+    "b": "Rouen",
+    "w": 10
+   },
+   {
+    "a": "Bovary",
+    "b": "Rodolphe",
+    "w": 10
+   },
+   {
+    "a": "Emma",
+    "b": "Rouault",
+    "w": 9
+   },
+   {
+    "a": "Emma",
+    "b": "Yonville",
+    "w": 9
+   },
+   {
+    "a": "Bovary",
+    "b": "Lheureux",
+    "w": 9
+   },
+   {
+    "a": "Bovary",
+    "b": "Tostes",
+    "w": 8
+   },
+   {
+    "a": "Charles",
+    "b": "Yonville",
+    "w": 8
+   },
+   {
+    "a": "Rouen",
+    "b": "Yonville",
+    "w": 8
+   },
+   {
+    "a": "Charles",
+    "b": "Lheureux",
+    "w": 8
+   },
+   {
+    "a": "Emma",
+    "b": "Rouen",
+    "w": 8
+   },
+   {
+    "a": "Bovary",
+    "b": "Justin",
+    "w": 7
+   },
+   {
+    "a": "Rodolphe",
+    "b": "Yonville",
+    "w": 7
+   },
+   {
+    "a": "Bertaux",
+    "b": "Rouault",
+    "w": 6
+   },
+   {
+    "a": "Homais",
+    "b": "Yonville",
+    "w": 6
+   },
+   {
+    "a": "Binet",
+    "b": "Emma",
+    "w": 6
+   },
+   {
+    "a": "Bovary",
+    "b": "Rouen",
+    "w": 5
+   },
+   {
+    "a": "Bovary",
+    "b": "Rouault",
+    "w": 5
+   },
+   {
+    "a": "Emma",
+    "b": "Tostes",
+    "w": 5
+   },
+   {
+    "a": "Hirondelle",
+    "b": "Rouen",
+    "w": 5
+   },
+   {
+    "a": "Binet",
+    "b": "Homais",
+    "w": 5
+   },
+   {
+    "a": "Justin",
+    "b": "Rouen",
+    "w": 5
+   },
+   {
+    "a": "Lheureux",
+    "b": "Rouen",
+    "w": 5
+   },
+   {
+    "a": "Emma",
+    "b": "Hirondelle",
+    "w": 5
+   },
+   {
+    "a": "Emma",
+    "b": "Justin",
+    "w": 5
+   },
+   {
+    "a": "Charles",
+    "b": "Hirondelle",
+    "w": 5
+   },
+   {
+    "a": "Bertaux",
+    "b": "Emma",
+    "w": 4
+   },
+   {
+    "a": "Justin",
+    "b": "Yonville",
+    "w": 4
+   },
+   {
+    "a": "Charles",
+    "b": "Justin",
+    "w": 4
+   },
+   {
+    "a": "Bertaux",
+    "b": "Bovary",
+    "w": 3
+   },
+   {
+    "a": "Hirondelle",
+    "b": "Homais",
+    "w": 3
+   },
+   {
+    "a": "Binet",
+    "b": "Yonville",
+    "w": 3
+   },
+   {
+    "a": "Hirondelle",
+    "b": "Rodolphe",
+    "w": 3
+   },
+   {
+    "a": "Binet",
+    "b": "Bovary",
+    "w": 3
+   },
+   {
+    "a": "Rodolphe",
+    "b": "Rouen",
+    "w": 3
+   },
+   {
+    "a": "Bovary",
+    "b": "Hirondelle",
+    "w": 3
+   },
+   {
+    "a": "Homais",
+    "b": "Lheureux",
+    "w": 3
+   },
+   {
+    "a": "Bertaux",
+    "b": "Tostes",
+    "w": 2
+   },
+   {
+    "a": "Rouault",
+    "b": "Rouen",
+    "w": 2
+   },
+   {
+    "a": "Rouen",
+    "b": "Tostes",
+    "w": 2
+   },
+   {
+    "a": "Tostes",
+    "b": "Yonville",
+    "w": 2
+   },
+   {
+    "a": "Homais",
+    "b": "Rouault",
+    "w": 2
+   },
+   {
+    "a": "Justin",
+    "b": "Rodolphe",
+    "w": 2
+   },
+   {
+    "a": "Lheureux",
+    "b": "Rodolphe",
+    "w": 2
+   },
+   {
+    "a": "Hirondelle",
+    "b": "Yonville",
+    "w": 2
+   },
+   {
+    "a": "Hirondelle",
+    "b": "Lheureux",
+    "w": 2
+   },
+   {
+    "a": "Binet",
+    "b": "Lheureux",
+    "w": 2
+   }
+  ],
+  "method": "Name mentions; two characters are linked when named in the same paragraph (2+ times). Names found automatically: the most-named capitalised words, which can include places."
+ }
+}

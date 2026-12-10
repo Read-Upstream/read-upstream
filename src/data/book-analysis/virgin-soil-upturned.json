@@ -1,0 +1,866 @@
+{
+ "slug": "virgin-soil-upturned",
+ "source": {
+  "name": "HathiTrust",
+  "id": "mdp.39015005319200",
+  "title": "Virgin soil upturned.",
+  "url": "https://babel.hathitrust.org/cgi/pt?id=mdp.39015005319200",
+  "edition": "1935"
+ },
+ "method": "word-counts",
+ "auto": true,
+ "role": "page",
+ "label": null,
+ "words": 138206,
+ "sentences": 11121,
+ "pages": 493,
+ "hours_silent": 9.2,
+ "hours_aloud": 15.4,
+ "difficulty": {
+  "fk_grade": 5.3,
+  "words_per_sentence": 12.4,
+  "median_sentence": null,
+  "long_sentence_share": null,
+  "syllables_per_word": 1.36
+ },
+ "dialogue_share": null,
+ "generated": "2026-12-10",
+ "vocabulary": {
+  "unique_words": 9152,
+  "ttr_1000": 0.432,
+  "rare_share": 0.0479,
+  "distinctive": [
+   {
+    "w": "poods",
+    "n": 39
+   },
+   {
+    "w": "kulak",
+    "n": 71
+   },
+   {
+    "w": "kulaks",
+    "n": 64
+   },
+   {
+    "w": "collectivisation",
+    "n": 26
+   },
+   {
+    "w": "girths",
+    "n": 8
+   },
+   {
+    "w": "bullocks",
+    "n": 51
+   },
+   {
+    "w": "fowls",
+    "n": 37
+   },
+   {
+    "w": "granaries",
+    "n": 35
+   },
+   {
+    "w": "sidelong",
+    "n": 10
+   },
+   {
+    "w": "cossack",
+    "n": 95
+   },
+   {
+    "w": "sheepskin",
+    "n": 46
+   },
+   {
+    "w": "cossacks",
+    "n": 104
+   },
+   {
+    "w": "hoarsely",
+    "n": 13
+   },
+   {
+    "w": "marmots",
+    "n": 10
+   },
+   {
+    "w": "quivered",
+    "n": 11
+   },
+   {
+    "w": "swarthy",
+    "n": 17
+   },
+   {
+    "w": "granary",
+    "n": 41
+   },
+   {
+    "w": "brushwood",
+    "n": 8
+   },
+   {
+    "w": "oxen",
+    "n": 79
+   },
+   {
+    "w": "hoofs",
+    "n": 15
+   },
+   {
+    "w": "threshing",
+    "n": 25
+   },
+   {
+    "w": "steppe",
+    "n": 60
+   },
+   {
+    "w": "plough",
+    "n": 103
+   },
+   {
+    "w": "rouble",
+    "n": 10
+   }
+  ],
+  "words_to_know": [
+   {
+    "w": "cossacks",
+    "n": 104
+   },
+   {
+    "w": "plough",
+    "n": 103
+   },
+   {
+    "w": "cossack",
+    "n": 95
+   },
+   {
+    "w": "sowing",
+    "n": 68
+   },
+   {
+    "w": "kulaks",
+    "n": 64
+   },
+   {
+    "w": "steppe",
+    "n": 60
+   },
+   {
+    "w": "bullocks",
+    "n": 51
+   },
+   {
+    "w": "sheepskin",
+    "n": 46
+   },
+   {
+    "w": "middling",
+    "n": 41
+   },
+   {
+    "w": "granary",
+    "n": 41
+   },
+   {
+    "w": "ploughing",
+    "n": 37
+   },
+   {
+    "w": "fowls",
+    "n": 37
+   },
+   {
+    "w": "granaries",
+    "n": 35
+   },
+   {
+    "w": "hectare",
+    "n": 32
+   },
+   {
+    "w": "hurriedly",
+    "n": 26
+   },
+   {
+    "w": "whiskers",
+    "n": 25
+   },
+   {
+    "w": "threshing",
+    "n": 25
+   },
+   {
+    "w": "sighed",
+    "n": 24
+   },
+   {
+    "w": "ploughed",
+    "n": 23
+   },
+   {
+    "w": "strode",
+    "n": 22
+   },
+   {
+    "w": "sledge",
+    "n": 22
+   },
+   {
+    "w": "roared",
+    "n": 22
+   },
+   {
+    "w": "reptile",
+    "n": 22
+   },
+   {
+    "w": "hoarse",
+    "n": 22
+   },
+   {
+    "w": "furiously",
+    "n": 21
+   },
+   {
+    "w": "glanced",
+    "n": 19
+   },
+   {
+    "w": "fallow",
+    "n": 19
+   },
+   {
+    "w": "trembling",
+    "n": 17
+   },
+   {
+    "w": "swarthy",
+    "n": 17
+   },
+   {
+    "w": "gipsy",
+    "n": 16
+   }
+  ]
+ },
+ "arc": {
+  "points": [
+   2.582,
+   2.298,
+   1.985,
+   1.723,
+   1.468,
+   0.945,
+   0.51,
+   0.115,
+   -0.313,
+   -0.694,
+   -0.885,
+   -0.943,
+   -0.945,
+   -0.903,
+   -0.774,
+   -0.713,
+   -0.626,
+   -0.468,
+   -0.259,
+   -0.162,
+   -0.135,
+   -0.107,
+   -0.078,
+   -0.012,
+   0.081,
+   0.113,
+   0.083,
+   -0.045,
+   -0.141,
+   -0.233,
+   -0.378,
+   -0.529,
+   -0.766,
+   -0.998,
+   -1.183,
+   -1.268,
+   -1.175,
+   -1.125,
+   -1.003,
+   -0.855,
+   -0.661,
+   -0.403,
+   -0.127,
+   0.105,
+   0.327,
+   0.388,
+   0.481,
+   0.547,
+   0.535,
+   0.477,
+   0.442,
+   0.453,
+   0.523,
+   0.539,
+   0.614,
+   0.725,
+   0.759,
+   0.888,
+   1.048,
+   1.081,
+   1.044,
+   0.975,
+   0.881,
+   0.786,
+   0.586,
+   0.431,
+   0.264,
+   0.08,
+   -0.019,
+   -0.08,
+   -0.157,
+   -0.238,
+   -0.35,
+   -0.416,
+   -0.551,
+   -0.724,
+   -0.91,
+   -1.141,
+   -1.424,
+   -1.692,
+   -1.853,
+   -1.994,
+   -2.055,
+   -1.958,
+   -1.795,
+   -1.566,
+   -1.226,
+   -0.82,
+   -0.363,
+   0.031,
+   0.45,
+   0.806,
+   1.085,
+   1.328,
+   1.484,
+   1.567,
+   1.628,
+   1.651,
+   1.671,
+   1.656
+  ],
+  "chapter_marks": [],
+  "method": "VADER word sentiment on each page's word counts (no text), 100 equal slices, smoothed, z-scored"
+ },
+ "cast": {
+  "nodes": [
+   {
+    "id": "Davidov",
+    "mentions": 599,
+    "first_chapter": 1,
+    "by_chapter": [
+     61,
+     58,
+     26,
+     82,
+     71,
+     36,
+     47,
+     28,
+     89,
+     101
+    ]
+   },
+   {
+    "id": "Nagulnov",
+    "mentions": 296,
+    "first_chapter": 1,
+    "by_chapter": [
+     22,
+     59,
+     16,
+     23,
+     14,
+     57,
+     16,
+     51,
+     26,
+     12
+    ]
+   },
+   {
+    "id": "Lukich",
+    "mentions": 229,
+    "first_chapter": 1,
+    "by_chapter": [
+     23,
+     0,
+     45,
+     34,
+     37,
+     23,
+     34,
+     3,
+     3,
+     27
+    ]
+   },
+   {
+    "id": "Yakov",
+    "mentions": 226,
+    "first_chapter": 1,
+    "by_chapter": [
+     21,
+     0,
+     41,
+     32,
+     36,
+     29,
+     28,
+     4,
+     4,
+     31
+    ]
+   },
+   {
+    "id": "Makar",
+    "mentions": 184,
+    "first_chapter": 1,
+    "by_chapter": [
+     5,
+     21,
+     12,
+     13,
+     7,
+     24,
+     23,
+     35,
+     27,
+     17
+    ]
+   },
+   {
+    "id": "Andrei",
+    "mentions": 160,
+    "first_chapter": 1,
+    "by_chapter": [
+     8,
+     82,
+     6,
+     10,
+     1,
+     6,
+     12,
+     27,
+     3,
+     5
+    ]
+   },
+   {
+    "id": "Razmiotnov",
+    "mentions": 140,
+    "first_chapter": 1,
+    "by_chapter": [
+     17,
+     15,
+     15,
+     20,
+     8,
+     13,
+     16,
+     13,
+     19,
+     4
+    ]
+   },
+   {
+    "id": "Polovtsiev",
+    "mentions": 138,
+    "first_chapter": 1,
+    "by_chapter": [
+     6,
+     0,
+     44,
+     17,
+     20,
+     10,
+     34,
+     0,
+     1,
+     6
+    ]
+   },
+   {
+    "id": "Shchukar",
+    "mentions": 128,
+    "first_chapter": 1,
+    "by_chapter": [
+     1,
+     15,
+     1,
+     18,
+     10,
+     2,
+     26,
+     19,
+     30,
+     6
+    ]
+   },
+   {
+    "id": "Liubishkin",
+    "mentions": 123,
+    "first_chapter": 1,
+    "by_chapter": [
+     8,
+     17,
+     6,
+     11,
+     9,
+     4,
+     17,
+     1,
+     40,
+     10
+    ]
+   },
+   {
+    "id": "Gremyachy",
+    "mentions": 122,
+    "first_chapter": 1,
+    "by_chapter": [
+     15,
+     8,
+     15,
+     13,
+     7,
+     10,
+     17,
+     15,
+     3,
+     19
+    ]
+   },
+   {
+    "id": "Kondrat",
+    "mentions": 91,
+    "first_chapter": 1,
+    "by_chapter": [
+     1,
+     5,
+     32,
+     10,
+     14,
+     0,
+     0,
+     0,
+     6,
+     23
+    ]
+   }
+  ],
+  "edges": [
+   {
+    "a": "Lukich",
+    "b": "Yakov",
+    "w": 107
+   },
+   {
+    "a": "Davidov",
+    "b": "Nagulnov",
+    "w": 100
+   },
+   {
+    "a": "Makar",
+    "b": "Nagulnov",
+    "w": 81
+   },
+   {
+    "a": "Davidov",
+    "b": "Razmiotnov",
+    "w": 70
+   },
+   {
+    "a": "Davidov",
+    "b": "Makar",
+    "w": 57
+   },
+   {
+    "a": "Davidov",
+    "b": "Liubishkin",
+    "w": 54
+   },
+   {
+    "a": "Lukich",
+    "b": "Polovtsiev",
+    "w": 48
+   },
+   {
+    "a": "Nagulnov",
+    "b": "Razmiotnov",
+    "w": 47
+   },
+   {
+    "a": "Polovtsiev",
+    "b": "Yakov",
+    "w": 47
+   },
+   {
+    "a": "Davidov",
+    "b": "Gremyachy",
+    "w": 44
+   },
+   {
+    "a": "Andrei",
+    "b": "Razmiotnov",
+    "w": 40
+   },
+   {
+    "a": "Davidov",
+    "b": "Yakov",
+    "w": 40
+   },
+   {
+    "a": "Davidov",
+    "b": "Lukich",
+    "w": 39
+   },
+   {
+    "a": "Andrei",
+    "b": "Davidov",
+    "w": 38
+   },
+   {
+    "a": "Davidov",
+    "b": "Shchukar",
+    "w": 33
+   },
+   {
+    "a": "Makar",
+    "b": "Razmiotnov",
+    "w": 32
+   },
+   {
+    "a": "Gremyachy",
+    "b": "Nagulnov",
+    "w": 31
+   },
+   {
+    "a": "Liubishkin",
+    "b": "Nagulnov",
+    "w": 30
+   },
+   {
+    "a": "Andrei",
+    "b": "Nagulnov",
+    "w": 29
+   },
+   {
+    "a": "Davidov",
+    "b": "Kondrat",
+    "w": 27
+   },
+   {
+    "a": "Gremyachy",
+    "b": "Lukich",
+    "w": 26
+   },
+   {
+    "a": "Gremyachy",
+    "b": "Yakov",
+    "w": 26
+   },
+   {
+    "a": "Andrei",
+    "b": "Makar",
+    "w": 23
+   },
+   {
+    "a": "Liubishkin",
+    "b": "Razmiotnov",
+    "w": 23
+   },
+   {
+    "a": "Gremyachy",
+    "b": "Makar",
+    "w": 21
+   },
+   {
+    "a": "Liubishkin",
+    "b": "Shchukar",
+    "w": 20
+   },
+   {
+    "a": "Nagulnov",
+    "b": "Shchukar",
+    "w": 19
+   },
+   {
+    "a": "Liubishkin",
+    "b": "Makar",
+    "w": 19
+   },
+   {
+    "a": "Gremyachy",
+    "b": "Razmiotnov",
+    "w": 19
+   },
+   {
+    "a": "Liubishkin",
+    "b": "Lukich",
+    "w": 17
+   },
+   {
+    "a": "Liubishkin",
+    "b": "Yakov",
+    "w": 17
+   },
+   {
+    "a": "Andrei",
+    "b": "Gremyachy",
+    "w": 17
+   },
+   {
+    "a": "Makar",
+    "b": "Shchukar",
+    "w": 16
+   },
+   {
+    "a": "Gremyachy",
+    "b": "Liubishkin",
+    "w": 16
+   },
+   {
+    "a": "Gremyachy",
+    "b": "Polovtsiev",
+    "w": 14
+   },
+   {
+    "a": "Kondrat",
+    "b": "Razmiotnov",
+    "w": 13
+   },
+   {
+    "a": "Andrei",
+    "b": "Liubishkin",
+    "w": 12
+   },
+   {
+    "a": "Gremyachy",
+    "b": "Shchukar",
+    "w": 12
+   },
+   {
+    "a": "Kondrat",
+    "b": "Liubishkin",
+    "w": 12
+   },
+   {
+    "a": "Razmiotnov",
+    "b": "Yakov",
+    "w": 11
+   },
+   {
+    "a": "Lukich",
+    "b": "Nagulnov",
+    "w": 10
+   },
+   {
+    "a": "Nagulnov",
+    "b": "Yakov",
+    "w": 10
+   },
+   {
+    "a": "Kondrat",
+    "b": "Nagulnov",
+    "w": 10
+   },
+   {
+    "a": "Lukich",
+    "b": "Razmiotnov",
+    "w": 10
+   },
+   {
+    "a": "Davidov",
+    "b": "Polovtsiev",
+    "w": 10
+   },
+   {
+    "a": "Razmiotnov",
+    "b": "Shchukar",
+    "w": 9
+   },
+   {
+    "a": "Andrei",
+    "b": "Kondrat",
+    "w": 8
+   },
+   {
+    "a": "Kondrat",
+    "b": "Makar",
+    "w": 7
+   },
+   {
+    "a": "Gremyachy",
+    "b": "Kondrat",
+    "w": 7
+   },
+   {
+    "a": "Lukich",
+    "b": "Makar",
+    "w": 6
+   },
+   {
+    "a": "Andrei",
+    "b": "Lukich",
+    "w": 6
+   },
+   {
+    "a": "Kondrat",
+    "b": "Lukich",
+    "w": 6
+   },
+   {
+    "a": "Makar",
+    "b": "Yakov",
+    "w": 6
+   },
+   {
+    "a": "Andrei",
+    "b": "Yakov",
+    "w": 6
+   },
+   {
+    "a": "Kondrat",
+    "b": "Yakov",
+    "w": 6
+   },
+   {
+    "a": "Lukich",
+    "b": "Shchukar",
+    "w": 5
+   },
+   {
+    "a": "Shchukar",
+    "b": "Yakov",
+    "w": 5
+   },
+   {
+    "a": "Andrei",
+    "b": "Shchukar",
+    "w": 5
+   },
+   {
+    "a": "Makar",
+    "b": "Polovtsiev",
+    "w": 3
+   }
+  ],
+  "slices": 10,
+  "method": "The most-named proper nouns in HathiTrust's per-page word counts (can include places). Two are linked when named on the same page 3+ times. Columns are tenths of the book."
+ }
+}

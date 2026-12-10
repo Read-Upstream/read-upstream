@@ -1,0 +1,881 @@
+{
+ "slug": "the-high-king",
+ "source": {
+  "name": "HathiTrust",
+  "id": "mdp.39015046381862",
+  "title": "The high king.",
+  "url": "https://babel.hathitrust.org/cgi/pt?id=mdp.39015046381862",
+  "edition": "1968"
+ },
+ "method": "word-counts",
+ "auto": true,
+ "role": "page",
+ "label": null,
+ "words": 67506,
+ "sentences": 5831,
+ "pages": 285,
+ "hours_silent": 4.5,
+ "hours_aloud": 7.5,
+ "difficulty": {
+  "fk_grade": 4.4,
+  "words_per_sentence": 11.6,
+  "median_sentence": null,
+  "long_sentence_share": null,
+  "syllables_per_word": 1.32
+ },
+ "dialogue_share": null,
+ "generated": "2026-12-10",
+ "vocabulary": {
+  "unique_words": 5880,
+  "ttr_1000": 0.455,
+  "rare_share": 0.0698,
+  "distinctive": [
+   {
+    "w": "enchanter",
+    "n": 32
+   },
+   {
+    "w": "deathless",
+    "n": 19
+   },
+   {
+    "w": "oracular",
+    "n": 8
+   },
+   {
+    "w": "bauble",
+    "n": 17
+   },
+   {
+    "w": "murmured",
+    "n": 29
+   },
+   {
+    "w": "galloped",
+    "n": 20
+   },
+   {
+    "w": "steeds",
+    "n": 9
+   },
+   {
+    "w": "glittered",
+    "n": 11
+   },
+   {
+    "w": "vainly",
+    "n": 13
+   },
+   {
+    "w": "bard",
+    "n": 109
+   },
+   {
+    "w": "uneasily",
+    "n": 10
+   },
+   {
+    "w": "twitched",
+    "n": 9
+   },
+   {
+    "w": "leaped",
+    "n": 24
+   },
+   {
+    "w": "strove",
+    "n": 17
+   },
+   {
+    "w": "glimpsed",
+    "n": 18
+   },
+   {
+    "w": "scabbard",
+    "n": 10
+   },
+   {
+    "w": "crags",
+    "n": 10
+   },
+   {
+    "w": "fearfully",
+    "n": 8
+   },
+   {
+    "w": "trembled",
+    "n": 10
+   },
+   {
+    "w": "muttered",
+    "n": 19
+   },
+   {
+    "w": "quenched",
+    "n": 8
+   },
+   {
+    "w": "astride",
+    "n": 11
+   },
+   {
+    "w": "companions",
+    "n": 158
+   },
+   {
+    "w": "strode",
+    "n": 19
+   }
+  ],
+  "words_to_know": [
+   {
+    "w": "enchanter",
+    "n": 32
+   },
+   {
+    "w": "murmured",
+    "n": 29
+   },
+   {
+    "w": "leaped",
+    "n": 24
+   },
+   {
+    "w": "horsemen",
+    "n": 22
+   },
+   {
+    "w": "galloped",
+    "n": 20
+   },
+   {
+    "w": "strode",
+    "n": 19
+   },
+   {
+    "w": "muttered",
+    "n": 19
+   },
+   {
+    "w": "deathless",
+    "n": 19
+   },
+   {
+    "w": "glimpsed",
+    "n": 18
+   },
+   {
+    "w": "strove",
+    "n": 17
+   },
+   {
+    "w": "bauble",
+    "n": 17
+   },
+   {
+    "w": "sprang",
+    "n": 16
+   },
+   {
+    "w": "snorted",
+    "n": 16
+   },
+   {
+    "w": "glanced",
+    "n": 16
+   },
+   {
+    "w": "gasped",
+    "n": 16
+   },
+   {
+    "w": "tidings",
+    "n": 14
+   },
+   {
+    "w": "sighed",
+    "n": 14
+   },
+   {
+    "w": "grinned",
+    "n": 14
+   },
+   {
+    "w": "vainly",
+    "n": 13
+   },
+   {
+    "w": "cavern",
+    "n": 13
+   },
+   {
+    "w": "hastened",
+    "n": 12
+   },
+   {
+    "w": "clung",
+    "n": 12
+   },
+   {
+    "w": "blinked",
+    "n": 12
+   },
+   {
+    "w": "hurried",
+    "n": 11
+   },
+   {
+    "w": "glittered",
+    "n": 11
+   },
+   {
+    "w": "crouched",
+    "n": 11
+   },
+   {
+    "w": "clapped",
+    "n": 11
+   },
+   {
+    "w": "bards",
+    "n": 11
+   },
+   {
+    "w": "astride",
+    "n": 11
+   },
+   {
+    "w": "aloft",
+    "n": 11
+   }
+  ]
+ },
+ "arc": {
+  "points": [
+   1.224,
+   1.033,
+   0.834,
+   0.645,
+   0.465,
+   0.158,
+   -0.027,
+   -0.132,
+   -0.233,
+   -0.268,
+   -0.196,
+   -0.088,
+   0.039,
+   0.206,
+   0.303,
+   0.3,
+   0.275,
+   0.239,
+   0.172,
+   0.072,
+   0.005,
+   -0.044,
+   -0.133,
+   -0.152,
+   -0.109,
+   -0.101,
+   -0.104,
+   -0.12,
+   -0.105,
+   -0.058,
+   0.037,
+   0.224,
+   0.359,
+   0.479,
+   0.645,
+   0.89,
+   1.17,
+   1.422,
+   1.577,
+   1.624,
+   1.576,
+   1.571,
+   1.501,
+   1.351,
+   1.064,
+   0.679,
+   0.252,
+   -0.16,
+   -0.524,
+   -0.857,
+   -1.217,
+   -1.461,
+   -1.561,
+   -1.587,
+   -1.53,
+   -1.434,
+   -1.321,
+   -1.166,
+   -0.957,
+   -0.701,
+   -0.522,
+   -0.466,
+   -0.397,
+   -0.317,
+   -0.201,
+   -0.03,
+   0.072,
+   0.042,
+   -0.077,
+   -0.186,
+   -0.244,
+   -0.365,
+   -0.529,
+   -0.765,
+   -1.034,
+   -1.246,
+   -1.348,
+   -1.402,
+   -1.452,
+   -1.53,
+   -1.572,
+   -1.597,
+   -1.522,
+   -1.425,
+   -1.306,
+   -1.176,
+   -0.941,
+   -0.661,
+   -0.301,
+   0.117,
+   0.559,
+   0.924,
+   1.255,
+   1.533,
+   1.8,
+   1.932,
+   2.041,
+   2.102,
+   2.109,
+   2.082
+  ],
+  "chapter_marks": [],
+  "method": "VADER word sentiment on each page's word counts (no text), 100 equal slices, smoothed, z-scored"
+ },
+ "cast": {
+  "nodes": [
+   {
+    "id": "Taran",
+    "mentions": 665,
+    "first_chapter": 1,
+    "by_chapter": [
+     73,
+     77,
+     21,
+     72,
+     76,
+     86,
+     47,
+     57,
+     82,
+     74
+    ]
+   },
+   {
+    "id": "Eilonwy",
+    "mentions": 246,
+    "first_chapter": 1,
+    "by_chapter": [
+     36,
+     14,
+     53,
+     12,
+     10,
+     17,
+     50,
+     16,
+     14,
+     24
+    ]
+   },
+   {
+    "id": "Gwydion",
+    "mentions": 235,
+    "first_chapter": 1,
+    "by_chapter": [
+     48,
+     48,
+     17,
+     15,
+     33,
+     15,
+     3,
+     2,
+     36,
+     18
+    ]
+   },
+   {
+    "id": "Fflewddur",
+    "mentions": 195,
+    "first_chapter": 1,
+    "by_chapter": [
+     19,
+     21,
+     49,
+     7,
+     20,
+     21,
+     12,
+     18,
+     15,
+     13
+    ]
+   },
+   {
+    "id": "Gurgi",
+    "mentions": 157,
+    "first_chapter": 1,
+    "by_chapter": [
+     19,
+     15,
+     7,
+     7,
+     13,
+     15,
+     30,
+     10,
+     19,
+     22
+    ]
+   },
+   {
+    "id": "Dallben",
+    "mentions": 148,
+    "first_chapter": 1,
+    "by_chapter": [
+     36,
+     16,
+     2,
+     4,
+     4,
+     1,
+     1,
+     35,
+     3,
+     46
+    ]
+   },
+   {
+    "id": "Coll",
+    "mentions": 103,
+    "first_chapter": 1,
+    "by_chapter": [
+     7,
+     19,
+     5,
+     16,
+     21,
+     31,
+     0,
+     0,
+     1,
+     3
+    ]
+   },
+   {
+    "id": "Doli",
+    "mentions": 100,
+    "first_chapter": 1,
+    "by_chapter": [
+     2,
+     0,
+     0,
+     0,
+     0,
+     3,
+     37,
+     40,
+     8,
+     10
+    ]
+   },
+   {
+    "id": "Arawn",
+    "mentions": 98,
+    "first_chapter": 1,
+    "by_chapter": [
+     16,
+     20,
+     1,
+     11,
+     12,
+     7,
+     0,
+     9,
+     18,
+     4
+    ]
+   },
+   {
+    "id": "Glew",
+    "mentions": 93,
+    "first_chapter": 1,
+    "by_chapter": [
+     13,
+     15,
+     11,
+     1,
+     6,
+     8,
+     25,
+     2,
+     7,
+     5
+    ]
+   },
+   {
+    "id": "Rhun",
+    "mentions": 91,
+    "first_chapter": 1,
+    "by_chapter": [
+     11,
+     25,
+     43,
+     11,
+     1,
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "id": "Caer",
+    "mentions": 91,
+    "first_chapter": 1,
+    "by_chapter": [
+     7,
+     11,
+     8,
+     13,
+     18,
+     13,
+     2,
+     7,
+     1,
+     11
+    ]
+   }
+  ],
+  "edges": [
+   {
+    "a": "Eilonwy",
+    "b": "Taran",
+    "w": 94
+   },
+   {
+    "a": "Fflewddur",
+    "b": "Taran",
+    "w": 94
+   },
+   {
+    "a": "Gwydion",
+    "b": "Taran",
+    "w": 92
+   },
+   {
+    "a": "Gurgi",
+    "b": "Taran",
+    "w": 84
+   },
+   {
+    "a": "Eilonwy",
+    "b": "Fflewddur",
+    "w": 70
+   },
+   {
+    "a": "Eilonwy",
+    "b": "Gurgi",
+    "w": 62
+   },
+   {
+    "a": "Caer",
+    "b": "Taran",
+    "w": 54
+   },
+   {
+    "a": "Dallben",
+    "b": "Taran",
+    "w": 53
+   },
+   {
+    "a": "Coll",
+    "b": "Taran",
+    "w": 53
+   },
+   {
+    "a": "Fflewddur",
+    "b": "Gwydion",
+    "w": 52
+   },
+   {
+    "a": "Fflewddur",
+    "b": "Gurgi",
+    "w": 51
+   },
+   {
+    "a": "Arawn",
+    "b": "Taran",
+    "w": 46
+   },
+   {
+    "a": "Eilonwy",
+    "b": "Gwydion",
+    "w": 43
+   },
+   {
+    "a": "Arawn",
+    "b": "Gwydion",
+    "w": 41
+   },
+   {
+    "a": "Glew",
+    "b": "Taran",
+    "w": 39
+   },
+   {
+    "a": "Doli",
+    "b": "Taran",
+    "w": 38
+   },
+   {
+    "a": "Fflewddur",
+    "b": "Glew",
+    "w": 38
+   },
+   {
+    "a": "Dallben",
+    "b": "Eilonwy",
+    "w": 36
+   },
+   {
+    "a": "Dallben",
+    "b": "Gwydion",
+    "w": 36
+   },
+   {
+    "a": "Caer",
+    "b": "Gwydion",
+    "w": 36
+   },
+   {
+    "a": "Gurgi",
+    "b": "Gwydion",
+    "w": 35
+   },
+   {
+    "a": "Caer",
+    "b": "Dallben",
+    "w": 34
+   },
+   {
+    "a": "Coll",
+    "b": "Gurgi",
+    "w": 32
+   },
+   {
+    "a": "Coll",
+    "b": "Gwydion",
+    "w": 32
+   },
+   {
+    "a": "Caer",
+    "b": "Eilonwy",
+    "w": 31
+   },
+   {
+    "a": "Doli",
+    "b": "Fflewddur",
+    "w": 31
+   },
+   {
+    "a": "Eilonwy",
+    "b": "Rhun",
+    "w": 30
+   },
+   {
+    "a": "Eilonwy",
+    "b": "Glew",
+    "w": 30
+   },
+   {
+    "a": "Fflewddur",
+    "b": "Rhun",
+    "w": 30
+   },
+   {
+    "a": "Caer",
+    "b": "Fflewddur",
+    "w": 30
+   },
+   {
+    "a": "Coll",
+    "b": "Eilonwy",
+    "w": 28
+   },
+   {
+    "a": "Caer",
+    "b": "Coll",
+    "w": 28
+   },
+   {
+    "a": "Coll",
+    "b": "Fflewddur",
+    "w": 26
+   },
+   {
+    "a": "Dallben",
+    "b": "Gurgi",
+    "w": 25
+   },
+   {
+    "a": "Caer",
+    "b": "Gurgi",
+    "w": 25
+   },
+   {
+    "a": "Rhun",
+    "b": "Taran",
+    "w": 25
+   },
+   {
+    "a": "Glew",
+    "b": "Gwydion",
+    "w": 25
+   },
+   {
+    "a": "Dallben",
+    "b": "Fflewddur",
+    "w": 22
+   },
+   {
+    "a": "Glew",
+    "b": "Gurgi",
+    "w": 22
+   },
+   {
+    "a": "Caer",
+    "b": "Glew",
+    "w": 19
+   },
+   {
+    "a": "Gwydion",
+    "b": "Rhun",
+    "w": 19
+   },
+   {
+    "a": "Dallben",
+    "b": "Glew",
+    "w": 17
+   },
+   {
+    "a": "Doli",
+    "b": "Eilonwy",
+    "w": 17
+   },
+   {
+    "a": "Arawn",
+    "b": "Fflewddur",
+    "w": 17
+   },
+   {
+    "a": "Coll",
+    "b": "Dallben",
+    "w": 16
+   },
+   {
+    "a": "Glew",
+    "b": "Rhun",
+    "w": 16
+   },
+   {
+    "a": "Arawn",
+    "b": "Dallben",
+    "w": 15
+   },
+   {
+    "a": "Doli",
+    "b": "Glew",
+    "w": 14
+   },
+   {
+    "a": "Arawn",
+    "b": "Caer",
+    "w": 14
+   },
+   {
+    "a": "Doli",
+    "b": "Gurgi",
+    "w": 14
+   },
+   {
+    "a": "Caer",
+    "b": "Rhun",
+    "w": 13
+   },
+   {
+    "a": "Coll",
+    "b": "Glew",
+    "w": 13
+   },
+   {
+    "a": "Arawn",
+    "b": "Eilonwy",
+    "w": 13
+   },
+   {
+    "a": "Arawn",
+    "b": "Coll",
+    "w": 13
+   },
+   {
+    "a": "Dallben",
+    "b": "Rhun",
+    "w": 12
+   },
+   {
+    "a": "Coll",
+    "b": "Rhun",
+    "w": 10
+   },
+   {
+    "a": "Gurgi",
+    "b": "Rhun",
+    "w": 9
+   },
+   {
+    "a": "Arawn",
+    "b": "Gurgi",
+    "w": 9
+   },
+   {
+    "a": "Doli",
+    "b": "Gwydion",
+    "w": 8
+   },
+   {
+    "a": "Dallben",
+    "b": "Doli",
+    "w": 7
+   },
+   {
+    "a": "Caer",
+    "b": "Doli",
+    "w": 5
+   },
+   {
+    "a": "Arawn",
+    "b": "Doli",
+    "w": 4
+   }
+  ],
+  "slices": 10,
+  "method": "The most-named proper nouns in HathiTrust's per-page word counts (can include places). Two are linked when named on the same page 3+ times. Columns are tenths of the book."
+ }
+}

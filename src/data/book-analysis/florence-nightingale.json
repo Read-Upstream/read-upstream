@@ -1,0 +1,901 @@
+{
+ "slug": "florence-nightingale",
+ "source": {
+  "name": "HathiTrust",
+  "id": "mdp.39015002332784",
+  "title": "Florence Nightingale, 1820-1910 /",
+  "url": "https://babel.hathitrust.org/cgi/pt?id=mdp.39015002332784",
+  "edition": "1950"
+ },
+ "method": "word-counts",
+ "auto": true,
+ "role": "page",
+ "label": null,
+ "words": 236075,
+ "sentences": 12805,
+ "pages": 626,
+ "hours_silent": 15.7,
+ "hours_aloud": 26.2,
+ "difficulty": {
+  "fk_grade": 9.2,
+  "words_per_sentence": 18.4,
+  "median_sentence": null,
+  "long_sentence_share": null,
+  "syllables_per_word": 1.5
+ },
+ "dialogue_share": null,
+ "generated": "2026-12-10",
+ "vocabulary": {
+  "unique_words": 13473,
+  "ttr_1000": 0.435,
+  "rare_share": 0.0356,
+  "distinctive": [
+   {
+    "w": "infirmaries",
+    "n": 27
+   },
+   {
+    "w": "convalescents",
+    "n": 9
+   },
+   {
+    "w": "purveying",
+    "n": 9
+   },
+   {
+    "w": "probationers",
+    "n": 22
+   },
+   {
+    "w": "probationer",
+    "n": 12
+   },
+   {
+    "w": "privies",
+    "n": 9
+   },
+   {
+    "w": "workhouses",
+    "n": 18
+   },
+   {
+    "w": "orderlies",
+    "n": 26
+   },
+   {
+    "w": "matrons",
+    "n": 16
+   },
+   {
+    "w": "arrowroot",
+    "n": 10
+   },
+   {
+    "w": "workhouse",
+    "n": 62
+   },
+   {
+    "w": "despatch",
+    "n": 35
+   },
+   {
+    "w": "requisitions",
+    "n": 10
+   },
+   {
+    "w": "contemptuously",
+    "n": 8
+   },
+   {
+    "w": "scribbled",
+    "n": 32
+   },
+   {
+    "w": "agonies",
+    "n": 9
+   },
+   {
+    "w": "paupers",
+    "n": 10
+   },
+   {
+    "w": "lavatories",
+    "n": 10
+   },
+   {
+    "w": "convalescent",
+    "n": 15
+   },
+   {
+    "w": "implored",
+    "n": 17
+   },
+   {
+    "w": "reorganisation",
+    "n": 28
+   },
+   {
+    "w": "hysterics",
+    "n": 12
+   },
+   {
+    "w": "nurses",
+    "n": 430
+   },
+   {
+    "w": "frightful",
+    "n": 20
+   }
+  ],
+  "words_to_know": [
+   {
+    "w": "workhouse",
+    "n": 62
+   },
+   {
+    "w": "cholera",
+    "n": 46
+   },
+   {
+    "w": "despatch",
+    "n": 35
+   },
+   {
+    "w": "scribbled",
+    "n": 32
+   },
+   {
+    "w": "matron",
+    "n": 29
+   },
+   {
+    "w": "reorganisation",
+    "n": 28
+   },
+   {
+    "w": "orderlies",
+    "n": 26
+   },
+   {
+    "w": "sufferings",
+    "n": 23
+   },
+   {
+    "w": "frightful",
+    "n": 20
+   },
+   {
+    "w": "corresponded",
+    "n": 20
+   },
+   {
+    "w": "rations",
+    "n": 19
+   },
+   {
+    "w": "nursed",
+    "n": 19
+   },
+   {
+    "w": "workhouses",
+    "n": 18
+   },
+   {
+    "w": "regimental",
+    "n": 18
+   },
+   {
+    "w": "implored",
+    "n": 17
+   },
+   {
+    "w": "matrons",
+    "n": 16
+   },
+   {
+    "w": "longed",
+    "n": 15
+   },
+   {
+    "w": "convalescent",
+    "n": 15
+   },
+   {
+    "w": "unwell",
+    "n": 14
+   },
+   {
+    "w": "transports",
+    "n": 13
+   },
+   {
+    "w": "requisition",
+    "n": 13
+   },
+   {
+    "w": "mysticism",
+    "n": 13
+   },
+   {
+    "w": "midwives",
+    "n": 13
+   },
+   {
+    "w": "innumerable",
+    "n": 13
+   },
+   {
+    "w": "furiously",
+    "n": 13
+   },
+   {
+    "w": "exacting",
+    "n": 13
+   },
+   {
+    "w": "christened",
+    "n": 13
+   },
+   {
+    "w": "unsatisfactory",
+    "n": 12
+   },
+   {
+    "w": "superintendents",
+    "n": 12
+   },
+   {
+    "w": "hysterics",
+    "n": 12
+   }
+  ]
+ },
+ "arc": {
+  "points": [
+   3.182,
+   2.98,
+   2.842,
+   2.769,
+   2.665,
+   2.409,
+   2.108,
+   1.791,
+   1.542,
+   1.395,
+   1.337,
+   1.253,
+   1.089,
+   0.944,
+   0.899,
+   0.927,
+   0.915,
+   0.877,
+   0.72,
+   0.479,
+   0.22,
+   0.02,
+   -0.13,
+   -0.355,
+   -0.678,
+   -0.932,
+   -1.185,
+   -1.33,
+   -1.39,
+   -1.41,
+   -1.426,
+   -1.468,
+   -1.457,
+   -1.361,
+   -1.232,
+   -1.061,
+   -0.951,
+   -0.831,
+   -0.695,
+   -0.605,
+   -0.517,
+   -0.431,
+   -0.301,
+   -0.223,
+   -0.216,
+   -0.198,
+   -0.214,
+   -0.224,
+   -0.149,
+   -0.054,
+   0.033,
+   -0.008,
+   -0.046,
+   -0.044,
+   -0.027,
+   -0.052,
+   -0.122,
+   -0.277,
+   -0.453,
+   -0.641,
+   -0.699,
+   -0.738,
+   -0.726,
+   -0.723,
+   -0.698,
+   -0.648,
+   -0.548,
+   -0.423,
+   -0.288,
+   -0.26,
+   -0.26,
+   -0.358,
+   -0.389,
+   -0.4,
+   -0.44,
+   -0.498,
+   -0.566,
+   -0.626,
+   -0.621,
+   -0.546,
+   -0.447,
+   -0.435,
+   -0.404,
+   -0.327,
+   -0.25,
+   -0.141,
+   0.012,
+   0.157,
+   0.219,
+   0.278,
+   0.315,
+   0.345,
+   0.353,
+   0.359,
+   0.274,
+   0.065,
+   -0.036,
+   -0.125,
+   -0.211,
+   -0.247
+  ],
+  "chapter_marks": [],
+  "method": "VADER word sentiment on each page's word counts (no text), 100 equal slices, smoothed, z-scored"
+ },
+ "cast": {
+  "nodes": [
+   {
+    "id": "Nightingale",
+    "mentions": 1295,
+    "first_chapter": 1,
+    "by_chapter": [
+     51,
+     94,
+     119,
+     174,
+     121,
+     132,
+     111,
+     155,
+     152,
+     186
+    ]
+   },
+   {
+    "id": "Herbert",
+    "mentions": 395,
+    "first_chapter": 1,
+    "by_chapter": [
+     5,
+     13,
+     43,
+     58,
+     57,
+     82,
+     92,
+     11,
+     10,
+     24
+    ]
+   },
+   {
+    "id": "Fanny",
+    "mentions": 365,
+    "first_chapter": 1,
+    "by_chapter": [
+     134,
+     82,
+     8,
+     3,
+     48,
+     15,
+     2,
+     19,
+     47,
+     7
+    ]
+   },
+   {
+    "id": "Florence",
+    "mentions": 362,
+    "first_chapter": 1,
+    "by_chapter": [
+     140,
+     93,
+     7,
+     11,
+     24,
+     28,
+     6,
+     7,
+     6,
+     40
+    ]
+   },
+   {
+    "id": "India",
+    "mentions": 340,
+    "first_chapter": 4,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     1,
+     0,
+     15,
+     109,
+     64,
+     84,
+     67
+    ]
+   },
+   {
+    "id": "Sidney",
+    "mentions": 336,
+    "first_chapter": 1,
+    "by_chapter": [
+     1,
+     8,
+     37,
+     44,
+     47,
+     84,
+     76,
+     10,
+     10,
+     19
+    ]
+   },
+   {
+    "id": "Parthe",
+    "mentions": 272,
+    "first_chapter": 1,
+    "by_chapter": [
+     38,
+     84,
+     10,
+     9,
+     61,
+     12,
+     3,
+     17,
+     23,
+     15
+    ]
+   },
+   {
+    "id": "London",
+    "mentions": 256,
+    "first_chapter": 1,
+    "by_chapter": [
+     38,
+     28,
+     11,
+     3,
+     37,
+     23,
+     17,
+     35,
+     34,
+     30
+    ]
+   },
+   {
+    "id": "John",
+    "mentions": 214,
+    "first_chapter": 1,
+    "by_chapter": [
+     2,
+     0,
+     5,
+     19,
+     43,
+     20,
+     38,
+     35,
+     15,
+     37
+    ]
+   },
+   {
+    "id": "Scutari",
+    "mentions": 186,
+    "first_chapter": 3,
+    "by_chapter": [
+     0,
+     0,
+     65,
+     50,
+     16,
+     5,
+     4,
+     2,
+     5,
+     39
+    ]
+   },
+   {
+    "id": "Mai",
+    "mentions": 158,
+    "first_chapter": 1,
+    "by_chapter": [
+     25,
+     18,
+     4,
+     13,
+     32,
+     36,
+     2,
+     5,
+     10,
+     13
+    ]
+   },
+   {
+    "id": "Embley",
+    "mentions": 151,
+    "first_chapter": 1,
+    "by_chapter": [
+     52,
+     29,
+     7,
+     1,
+     18,
+     5,
+     0,
+     8,
+     26,
+     5
+    ]
+   }
+  ],
+  "edges": [
+   {
+    "a": "Herbert",
+    "b": "Sidney",
+    "w": 171
+   },
+   {
+    "a": "Herbert",
+    "b": "Nightingale",
+    "w": 169
+   },
+   {
+    "a": "Nightingale",
+    "b": "Sidney",
+    "w": 154
+   },
+   {
+    "a": "London",
+    "b": "Nightingale",
+    "w": 153
+   },
+   {
+    "a": "Fanny",
+    "b": "Nightingale",
+    "w": 118
+   },
+   {
+    "a": "Florence",
+    "b": "Nightingale",
+    "w": 112
+   },
+   {
+    "a": "John",
+    "b": "Nightingale",
+    "w": 109
+   },
+   {
+    "a": "Nightingale",
+    "b": "Scutari",
+    "w": 95
+   },
+   {
+    "a": "Nightingale",
+    "b": "Parthe",
+    "w": 93
+   },
+   {
+    "a": "India",
+    "b": "Nightingale",
+    "w": 93
+   },
+   {
+    "a": "Fanny",
+    "b": "Parthe",
+    "w": 88
+   },
+   {
+    "a": "Fanny",
+    "b": "Florence",
+    "w": 87
+   },
+   {
+    "a": "Fanny",
+    "b": "London",
+    "w": 75
+   },
+   {
+    "a": "Embley",
+    "b": "Nightingale",
+    "w": 72
+   },
+   {
+    "a": "Embley",
+    "b": "Fanny",
+    "w": 68
+   },
+   {
+    "a": "Florence",
+    "b": "Parthe",
+    "w": 66
+   },
+   {
+    "a": "Florence",
+    "b": "London",
+    "w": 65
+   },
+   {
+    "a": "Mai",
+    "b": "Nightingale",
+    "w": 65
+   },
+   {
+    "a": "Embley",
+    "b": "Florence",
+    "w": 58
+   },
+   {
+    "a": "Embley",
+    "b": "London",
+    "w": 54
+   },
+   {
+    "a": "Herbert",
+    "b": "John",
+    "w": 52
+   },
+   {
+    "a": "Herbert",
+    "b": "Scutari",
+    "w": 51
+   },
+   {
+    "a": "Scutari",
+    "b": "Sidney",
+    "w": 51
+   },
+   {
+    "a": "Herbert",
+    "b": "London",
+    "w": 50
+   },
+   {
+    "a": "London",
+    "b": "Parthe",
+    "w": 50
+   },
+   {
+    "a": "John",
+    "b": "Sidney",
+    "w": 50
+   },
+   {
+    "a": "Embley",
+    "b": "Parthe",
+    "w": 48
+   },
+   {
+    "a": "Fanny",
+    "b": "Mai",
+    "w": 45
+   },
+   {
+    "a": "India",
+    "b": "John",
+    "w": 43
+   },
+   {
+    "a": "London",
+    "b": "Sidney",
+    "w": 42
+   },
+   {
+    "a": "Florence",
+    "b": "Mai",
+    "w": 38
+   },
+   {
+    "a": "John",
+    "b": "London",
+    "w": 35
+   },
+   {
+    "a": "India",
+    "b": "London",
+    "w": 33
+   },
+   {
+    "a": "Mai",
+    "b": "Parthe",
+    "w": 32
+   },
+   {
+    "a": "London",
+    "b": "Mai",
+    "w": 32
+   },
+   {
+    "a": "Florence",
+    "b": "Herbert",
+    "w": 30
+   },
+   {
+    "a": "Embley",
+    "b": "Mai",
+    "w": 28
+   },
+   {
+    "a": "Florence",
+    "b": "Sidney",
+    "w": 26
+   },
+   {
+    "a": "John",
+    "b": "Scutari",
+    "w": 26
+   },
+   {
+    "a": "Fanny",
+    "b": "Herbert",
+    "w": 25
+   },
+   {
+    "a": "Herbert",
+    "b": "Mai",
+    "w": 25
+   },
+   {
+    "a": "Herbert",
+    "b": "India",
+    "w": 24
+   },
+   {
+    "a": "India",
+    "b": "Sidney",
+    "w": 24
+   },
+   {
+    "a": "Herbert",
+    "b": "Parthe",
+    "w": 22
+   },
+   {
+    "a": "Fanny",
+    "b": "Sidney",
+    "w": 22
+   },
+   {
+    "a": "Mai",
+    "b": "Sidney",
+    "w": 22
+   },
+   {
+    "a": "London",
+    "b": "Scutari",
+    "w": 21
+   },
+   {
+    "a": "Parthe",
+    "b": "Sidney",
+    "w": 20
+   },
+   {
+    "a": "Embley",
+    "b": "Herbert",
+    "w": 18
+   },
+   {
+    "a": "Florence",
+    "b": "John",
+    "w": 17
+   },
+   {
+    "a": "Embley",
+    "b": "Sidney",
+    "w": 15
+   },
+   {
+    "a": "Florence",
+    "b": "Scutari",
+    "w": 15
+   },
+   {
+    "a": "Mai",
+    "b": "Scutari",
+    "w": 15
+   },
+   {
+    "a": "India",
+    "b": "Scutari",
+    "w": 14
+   },
+   {
+    "a": "John",
+    "b": "Mai",
+    "w": 14
+   },
+   {
+    "a": "Parthe",
+    "b": "Scutari",
+    "w": 13
+   },
+   {
+    "a": "John",
+    "b": "Parthe",
+    "w": 12
+   },
+   {
+    "a": "Fanny",
+    "b": "John",
+    "w": 11
+   },
+   {
+    "a": "Embley",
+    "b": "Scutari",
+    "w": 11
+   },
+   {
+    "a": "Fanny",
+    "b": "Scutari",
+    "w": 11
+   },
+   {
+    "a": "Florence",
+    "b": "India",
+    "w": 11
+   },
+   {
+    "a": "Embley",
+    "b": "John",
+    "w": 10
+   },
+   {
+    "a": "India",
+    "b": "Mai",
+    "w": 10
+   },
+   {
+    "a": "Fanny",
+    "b": "India",
+    "w": 10
+   },
+   {
+    "a": "Embley",
+    "b": "India",
+    "w": 7
+   },
+   {
+    "a": "India",
+    "b": "Parthe",
+    "w": 7
+   }
+  ],
+  "slices": 10,
+  "method": "The most-named proper nouns in HathiTrust's per-page word counts (can include places). Two are linked when named on the same page 3+ times. Columns are tenths of the book."
+ }
+}

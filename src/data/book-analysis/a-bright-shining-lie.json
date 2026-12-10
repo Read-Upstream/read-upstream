@@ -1,0 +1,901 @@
+{
+ "slug": "a-bright-shining-lie",
+ "source": {
+  "name": "HathiTrust",
+  "id": "mdp.39015035315897",
+  "title": "A bright shining lie : John Paul Vann and America in Vietnam /",
+  "url": "https://babel.hathitrust.org/cgi/pt?id=mdp.39015035315897",
+  "edition": "1988"
+ },
+ "method": "word-counts",
+ "auto": true,
+ "role": "page",
+ "label": null,
+ "words": 381732,
+ "sentences": 18532,
+ "pages": 895,
+ "hours_silent": 25.4,
+ "hours_aloud": 42.4,
+ "difficulty": {
+  "fk_grade": 10.1,
+  "words_per_sentence": 20.6,
+  "median_sentence": null,
+  "long_sentence_share": null,
+  "syllables_per_word": 1.5
+ },
+ "dialogue_share": null,
+ "generated": "2026-12-10",
+ "vocabulary": {
+  "unique_words": 18624,
+  "ttr_1000": 0.45,
+  "rare_share": 0.0501,
+  "distinctive": [
+   {
+    "w": "noncoms",
+    "n": 21
+   },
+   {
+    "w": "foxholes",
+    "n": 51
+   },
+   {
+    "w": "pacification",
+    "n": 163
+   },
+   {
+    "w": "paratroops",
+    "n": 29
+   },
+   {
+    "w": "guerrillas",
+    "n": 489
+   },
+   {
+    "w": "sampans",
+    "n": 11
+   },
+   {
+    "w": "piasters",
+    "n": 10
+   },
+   {
+    "w": "paratroop",
+    "n": 20
+   },
+   {
+    "w": "territorials",
+    "n": 10
+   },
+   {
+    "w": "recoilless",
+    "n": 15
+   },
+   {
+    "w": "foxhole",
+    "n": 32
+   },
+   {
+    "w": "infantrymen",
+    "n": 32
+   },
+   {
+    "w": "paddies",
+    "n": 39
+   },
+   {
+    "w": "hamlets",
+    "n": 125
+   },
+   {
+    "w": "dike",
+    "n": 93
+   },
+   {
+    "w": "newsmen",
+    "n": 16
+   },
+   {
+    "w": "predawn",
+    "n": 14
+   },
+   {
+    "w": "peasantry",
+    "n": 60
+   },
+   {
+    "w": "soldiery",
+    "n": 10
+   },
+   {
+    "w": "reconquest",
+    "n": 11
+   },
+   {
+    "w": "cadres",
+    "n": 65
+   },
+   {
+    "w": "battalions",
+    "n": 129
+   },
+   {
+    "w": "boardinghouse",
+    "n": 8
+   },
+   {
+    "w": "airstrip",
+    "n": 53
+   }
+  ],
+  "words_to_know": [
+   {
+    "w": "guerrillas",
+    "n": 489
+   },
+   {
+    "w": "pacification",
+    "n": 163
+   },
+   {
+    "w": "battalions",
+    "n": 129
+   },
+   {
+    "w": "hamlets",
+    "n": 125
+   },
+   {
+    "w": "cadres",
+    "n": 65
+   },
+   {
+    "w": "peasantry",
+    "n": 60
+   },
+   {
+    "w": "attrition",
+    "n": 55
+   },
+   {
+    "w": "airstrip",
+    "n": 53
+   },
+   {
+    "w": "clandestine",
+    "n": 45
+   },
+   {
+    "w": "paddies",
+    "n": 39
+   },
+   {
+    "w": "outposts",
+    "n": 39
+   },
+   {
+    "w": "bunkers",
+    "n": 38
+   },
+   {
+    "w": "regimental",
+    "n": 35
+   },
+   {
+    "w": "briefings",
+    "n": 34
+   },
+   {
+    "w": "airfield",
+    "n": 33
+   },
+   {
+    "w": "mortars",
+    "n": 32
+   },
+   {
+    "w": "infantrymen",
+    "n": 32
+   },
+   {
+    "w": "gunners",
+    "n": 32
+   },
+   {
+    "w": "foxhole",
+    "n": 32
+   },
+   {
+    "w": "firepower",
+    "n": 31
+   },
+   {
+    "w": "shelling",
+    "n": 29
+   },
+   {
+    "w": "napalm",
+    "n": 28
+   },
+   {
+    "w": "barbed",
+    "n": 28
+   },
+   {
+    "w": "spotter",
+    "n": 27
+   },
+   {
+    "w": "briefed",
+    "n": 27
+   },
+   {
+    "w": "subordinates",
+    "n": 25
+   },
+   {
+    "w": "ambushes",
+    "n": 24
+   },
+   {
+    "w": "amphibious",
+    "n": 23
+   },
+   {
+    "w": "radioed",
+    "n": 22
+   },
+   {
+    "w": "dispatches",
+    "n": 22
+   }
+  ]
+ },
+ "arc": {
+  "points": [
+   0.803,
+   0.898,
+   0.926,
+   0.906,
+   0.797,
+   0.652,
+   0.513,
+   0.382,
+   0.238,
+   0.034,
+   -0.174,
+   -0.35,
+   -0.448,
+   -0.394,
+   -0.242,
+   -0.027,
+   0.05,
+   0.042,
+   0.043,
+   -0.019,
+   -0.079,
+   -0.242,
+   -0.507,
+   -0.782,
+   -1.149,
+   -1.399,
+   -1.533,
+   -1.583,
+   -1.559,
+   -1.51,
+   -1.356,
+   -1.097,
+   -0.877,
+   -0.592,
+   -0.303,
+   -0.104,
+   -0.002,
+   0.072,
+   0.125,
+   0.142,
+   0.155,
+   0.228,
+   0.355,
+   0.512,
+   0.733,
+   0.967,
+   1.193,
+   1.387,
+   1.569,
+   1.725,
+   1.817,
+   1.755,
+   1.539,
+   1.35,
+   1.238,
+   1.148,
+   1.119,
+   1.106,
+   0.995,
+   0.877,
+   0.802,
+   0.854,
+   0.891,
+   0.886,
+   0.939,
+   0.915,
+   0.87,
+   0.886,
+   0.879,
+   0.981,
+   1.039,
+   1.029,
+   0.976,
+   0.746,
+   0.565,
+   0.361,
+   0.137,
+   -0.007,
+   -0.26,
+   -0.438,
+   -0.624,
+   -0.779,
+   -0.819,
+   -0.906,
+   -0.965,
+   -1.009,
+   -1.006,
+   -0.919,
+   -0.941,
+   -0.96,
+   -1.045,
+   -1.173,
+   -1.262,
+   -1.339,
+   -1.411,
+   -1.679,
+   -1.854,
+   -2.012,
+   -2.162,
+   -2.249
+  ],
+  "chapter_marks": [],
+  "method": "VADER word sentiment on each page's word counts (no text), 100 equal slices, smoothed, z-scored"
+ },
+ "cast": {
+  "nodes": [
+   {
+    "id": "Vann",
+    "mentions": 2872,
+    "first_chapter": 1,
+    "by_chapter": [
+     294,
+     228,
+     168,
+     268,
+     162,
+     293,
+     310,
+     276,
+     318,
+     555
+    ]
+   },
+   {
+    "id": "Vietnam",
+    "mentions": 930,
+    "first_chapter": 1,
+    "by_chapter": [
+     113,
+     104,
+     51,
+     82,
+     46,
+     33,
+     89,
+     94,
+     107,
+     211
+    ]
+   },
+   {
+    "id": "Viet",
+    "mentions": 840,
+    "first_chapter": 1,
+    "by_chapter": [
+     58,
+     136,
+     184,
+     73,
+     53,
+     8,
+     100,
+     39,
+     83,
+     106
+    ]
+   },
+   {
+    "id": "Saigon",
+    "mentions": 807,
+    "first_chapter": 1,
+    "by_chapter": [
+     87,
+     74,
+     52,
+     93,
+     71,
+     28,
+     121,
+     107,
+     117,
+     57
+    ]
+   },
+   {
+    "id": "Cong",
+    "mentions": 636,
+    "first_chapter": 1,
+    "by_chapter": [
+     58,
+     75,
+     103,
+     64,
+     44,
+     8,
+     97,
+     33,
+     75,
+     79
+    ]
+   },
+   {
+    "id": "John",
+    "mentions": 508,
+    "first_chapter": 1,
+    "by_chapter": [
+     57,
+     12,
+     5,
+     19,
+     67,
+     121,
+     22,
+     27,
+     45,
+     133
+    ]
+   },
+   {
+    "id": "Cao",
+    "mentions": 426,
+    "first_chapter": 1,
+    "by_chapter": [
+     101,
+     153,
+     34,
+     64,
+     9,
+     19,
+     4,
+     8,
+     1,
+     33
+    ]
+   },
+   {
+    "id": "Diem",
+    "mentions": 402,
+    "first_chapter": 1,
+    "by_chapter": [
+     24,
+     108,
+     90,
+     43,
+     78,
+     7,
+     7,
+     6,
+     5,
+     34
+    ]
+   },
+   {
+    "id": "Harkins",
+    "mentions": 400,
+    "first_chapter": 1,
+    "by_chapter": [
+     8,
+     61,
+     14,
+     224,
+     49,
+     7,
+     12,
+     4,
+     8,
+     13
+    ]
+   },
+   {
+    "id": "Westmoreland",
+    "mentions": 335,
+    "first_chapter": 1,
+    "by_chapter": [
+     15,
+     1,
+     0,
+     0,
+     7,
+     4,
+     63,
+     107,
+     115,
+     23
+    ]
+   },
+   {
+    "id": "York",
+    "mentions": 316,
+    "first_chapter": 1,
+    "by_chapter": [
+     4,
+     1,
+     0,
+     56,
+     26,
+     20,
+     18,
+     5,
+     9,
+     177
+    ]
+   },
+   {
+    "id": "United",
+    "mentions": 309,
+    "first_chapter": 1,
+    "by_chapter": [
+     39,
+     59,
+     16,
+     30,
+     26,
+     20,
+     36,
+     17,
+     39,
+     27
+    ]
+   }
+  ],
+  "edges": [
+   {
+    "a": "Saigon",
+    "b": "Vann",
+    "w": 321
+   },
+   {
+    "a": "Vann",
+    "b": "Vietnam",
+    "w": 304
+   },
+   {
+    "a": "Cong",
+    "b": "Viet",
+    "w": 303
+   },
+   {
+    "a": "Saigon",
+    "b": "Vietnam",
+    "w": 273
+   },
+   {
+    "a": "Vann",
+    "b": "Viet",
+    "w": 249
+   },
+   {
+    "a": "Cong",
+    "b": "Vann",
+    "w": 236
+   },
+   {
+    "a": "Saigon",
+    "b": "Viet",
+    "w": 227
+   },
+   {
+    "a": "Viet",
+    "b": "Vietnam",
+    "w": 214
+   },
+   {
+    "a": "John",
+    "b": "Vann",
+    "w": 204
+   },
+   {
+    "a": "Cong",
+    "b": "Saigon",
+    "w": 202
+   },
+   {
+    "a": "Cong",
+    "b": "Vietnam",
+    "w": 173
+   },
+   {
+    "a": "United",
+    "b": "Vietnam",
+    "w": 156
+   },
+   {
+    "a": "John",
+    "b": "Vietnam",
+    "w": 133
+   },
+   {
+    "a": "Saigon",
+    "b": "United",
+    "w": 124
+   },
+   {
+    "a": "United",
+    "b": "Vann",
+    "w": 122
+   },
+   {
+    "a": "Cao",
+    "b": "Vann",
+    "w": 122
+   },
+   {
+    "a": "Harkins",
+    "b": "Vann",
+    "w": 111
+   },
+   {
+    "a": "Vietnam",
+    "b": "Westmoreland",
+    "w": 108
+   },
+   {
+    "a": "Diem",
+    "b": "Saigon",
+    "w": 108
+   },
+   {
+    "a": "Harkins",
+    "b": "Saigon",
+    "w": 105
+   },
+   {
+    "a": "Diem",
+    "b": "Vietnam",
+    "w": 104
+   },
+   {
+    "a": "Diem",
+    "b": "Vann",
+    "w": 99
+   },
+   {
+    "a": "John",
+    "b": "Saigon",
+    "w": 96
+   },
+   {
+    "a": "United",
+    "b": "Viet",
+    "w": 95
+   },
+   {
+    "a": "Vann",
+    "b": "Westmoreland",
+    "w": 94
+   },
+   {
+    "a": "Diem",
+    "b": "Viet",
+    "w": 94
+   },
+   {
+    "a": "Cao",
+    "b": "Saigon",
+    "w": 93
+   },
+   {
+    "a": "Cao",
+    "b": "Viet",
+    "w": 87
+   },
+   {
+    "a": "Harkins",
+    "b": "Vietnam",
+    "w": 86
+   },
+   {
+    "a": "Saigon",
+    "b": "Westmoreland",
+    "w": 85
+   },
+   {
+    "a": "Cao",
+    "b": "Cong",
+    "w": 77
+   },
+   {
+    "a": "Harkins",
+    "b": "Viet",
+    "w": 74
+   },
+   {
+    "a": "Vann",
+    "b": "York",
+    "w": 72
+   },
+   {
+    "a": "Cong",
+    "b": "United",
+    "w": 72
+   },
+   {
+    "a": "Cong",
+    "b": "Harkins",
+    "w": 72
+   },
+   {
+    "a": "Cong",
+    "b": "Diem",
+    "w": 68
+   },
+   {
+    "a": "Cao",
+    "b": "Vietnam",
+    "w": 67
+   },
+   {
+    "a": "John",
+    "b": "Viet",
+    "w": 63
+   },
+   {
+    "a": "Vietnam",
+    "b": "York",
+    "w": 63
+   },
+   {
+    "a": "Cao",
+    "b": "Diem",
+    "w": 61
+   },
+   {
+    "a": "Viet",
+    "b": "Westmoreland",
+    "w": 61
+   },
+   {
+    "a": "Cong",
+    "b": "Westmoreland",
+    "w": 56
+   },
+   {
+    "a": "Cong",
+    "b": "John",
+    "w": 53
+   },
+   {
+    "a": "John",
+    "b": "United",
+    "w": 52
+   },
+   {
+    "a": "Diem",
+    "b": "United",
+    "w": 51
+   },
+   {
+    "a": "Saigon",
+    "b": "York",
+    "w": 47
+   },
+   {
+    "a": "Cao",
+    "b": "Harkins",
+    "w": 46
+   },
+   {
+    "a": "Diem",
+    "b": "Harkins",
+    "w": 46
+   },
+   {
+    "a": "United",
+    "b": "Westmoreland",
+    "w": 41
+   },
+   {
+    "a": "John",
+    "b": "York",
+    "w": 38
+   },
+   {
+    "a": "John",
+    "b": "Westmoreland",
+    "w": 37
+   },
+   {
+    "a": "Harkins",
+    "b": "United",
+    "w": 37
+   },
+   {
+    "a": "Diem",
+    "b": "John",
+    "w": 36
+   },
+   {
+    "a": "Cao",
+    "b": "John",
+    "w": 34
+   },
+   {
+    "a": "Viet",
+    "b": "York",
+    "w": 34
+   },
+   {
+    "a": "Harkins",
+    "b": "York",
+    "w": 32
+   },
+   {
+    "a": "Cong",
+    "b": "York",
+    "w": 29
+   },
+   {
+    "a": "Harkins",
+    "b": "John",
+    "w": 28
+   },
+   {
+    "a": "Cao",
+    "b": "United",
+    "w": 28
+   },
+   {
+    "a": "United",
+    "b": "York",
+    "w": 25
+   },
+   {
+    "a": "Westmoreland",
+    "b": "York",
+    "w": 17
+   },
+   {
+    "a": "Harkins",
+    "b": "Westmoreland",
+    "w": 16
+   },
+   {
+    "a": "Cao",
+    "b": "York",
+    "w": 16
+   },
+   {
+    "a": "Diem",
+    "b": "Westmoreland",
+    "w": 14
+   },
+   {
+    "a": "Diem",
+    "b": "York",
+    "w": 11
+   },
+   {
+    "a": "Cao",
+    "b": "Westmoreland",
+    "w": 8
+   }
+  ],
+  "slices": 10,
+  "method": "The most-named proper nouns in HathiTrust's per-page word counts (can include places). Two are linked when named on the same page 3+ times. Columns are tenths of the book."
+ }
+}

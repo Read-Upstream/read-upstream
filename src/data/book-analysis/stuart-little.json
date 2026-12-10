@@ -1,0 +1,531 @@
+{
+ "slug": "stuart-little",
+ "source": {
+  "name": "HathiTrust",
+  "id": "mdp.39015005468767",
+  "title": "Stuart Little /",
+  "url": "https://babel.hathitrust.org/cgi/pt?id=mdp.39015005468767",
+  "edition": "1945"
+ },
+ "method": "word-counts",
+ "auto": true,
+ "role": "page",
+ "label": null,
+ "words": 19058,
+ "sentences": 1569,
+ "pages": 136,
+ "hours_silent": 1.3,
+ "hours_aloud": 2.1,
+ "difficulty": {
+  "fk_grade": 4.5,
+  "words_per_sentence": 12.1,
+  "median_sentence": null,
+  "long_sentence_share": null,
+  "syllables_per_word": 1.3
+ },
+ "dialogue_share": null,
+ "generated": "2026-12-10",
+ "vocabulary": {
+  "unique_words": 2924,
+  "ttr_1000": 0.411,
+  "rare_share": 0.0291,
+  "distinctive": [
+   {
+    "w": "mousehole",
+    "n": 9
+   },
+   {
+    "w": "storekeeper",
+    "n": 19
+   },
+   {
+    "w": "repairman",
+    "n": 12
+   },
+   {
+    "w": "schooner",
+    "n": 10
+   },
+   {
+    "w": "canoe",
+    "n": 29
+   },
+   {
+    "w": "fern",
+    "n": 11
+   },
+   {
+    "w": "skates",
+    "n": 8
+   },
+   {
+    "w": "climbed",
+    "n": 16
+   },
+   {
+    "w": "replied",
+    "n": 39
+   },
+   {
+    "w": "pond",
+    "n": 16
+   },
+   {
+    "w": "cried",
+    "n": 23
+   },
+   {
+    "w": "mouse",
+    "n": 28
+   },
+   {
+    "w": "shouted",
+    "n": 8
+   },
+   {
+    "w": "pillow",
+    "n": 10
+   },
+   {
+    "w": "automobile",
+    "n": 9
+   },
+   {
+    "w": "shook",
+    "n": 11
+   },
+   {
+    "w": "garbage",
+    "n": 11
+   },
+   {
+    "w": "bird",
+    "n": 31
+   },
+   {
+    "w": "drain",
+    "n": 8
+   },
+   {
+    "w": "shade",
+    "n": 9
+   },
+   {
+    "w": "boats",
+    "n": 11
+   },
+   {
+    "w": "flew",
+    "n": 8
+   },
+   {
+    "w": "substitute",
+    "n": 8
+   },
+   {
+    "w": "shore",
+    "n": 10
+   }
+  ],
+  "words_to_know": [
+   {
+    "w": "storekeeper",
+    "n": 19
+   },
+   {
+    "w": "repairman",
+    "n": 12
+   },
+   {
+    "w": "schooner",
+    "n": 10
+   },
+   {
+    "w": "skates",
+    "n": 8
+   },
+   {
+    "w": "paddles",
+    "n": 7
+   },
+   {
+    "w": "pastures",
+    "n": 6
+   },
+   {
+    "w": "glanced",
+    "n": 6
+   },
+   {
+    "w": "sarsaparilla",
+    "n": 5
+   },
+   {
+    "w": "handkerchief",
+    "n": 5
+   },
+   {
+    "w": "sloop",
+    "n": 4
+   },
+   {
+    "w": "pantry",
+    "n": 4
+   },
+   {
+    "w": "louse",
+    "n": 4
+   },
+   {
+    "w": "inkwell",
+    "n": 4
+   },
+   {
+    "w": "gauze",
+    "n": 4
+   },
+   {
+    "w": "faucet",
+    "n": 4
+   },
+   {
+    "w": "whiskers",
+    "n": 3
+   },
+   {
+    "w": "vales",
+    "n": 3
+   },
+   {
+    "w": "thoughtfully",
+    "n": 3
+   },
+   {
+    "w": "thistle",
+    "n": 3
+   },
+   {
+    "w": "swiping",
+    "n": 3
+   },
+   {
+    "w": "spyglass",
+    "n": 3
+   },
+   {
+    "w": "spied",
+    "n": 3
+   },
+   {
+    "w": "sighed",
+    "n": 3
+   },
+   {
+    "w": "shivered",
+    "n": 3
+   },
+   {
+    "w": "schoolroom",
+    "n": 3
+   },
+   {
+    "w": "peered",
+    "n": 3
+   },
+   {
+    "w": "orchards",
+    "n": 3
+   },
+   {
+    "w": "muttered",
+    "n": 3
+   },
+   {
+    "w": "murmured",
+    "n": 3
+   },
+   {
+    "w": "gleaming",
+    "n": 3
+   }
+  ]
+ },
+ "arc": {
+  "points": [
+   1.544,
+   1.532,
+   1.547,
+   1.465,
+   1.381,
+   1.278,
+   1.054,
+   0.843,
+   0.726,
+   0.625,
+   0.367,
+   -0.035,
+   -0.387,
+   -0.755,
+   -1.139,
+   -1.442,
+   -1.584,
+   -1.831,
+   -2.068,
+   -2.089,
+   -1.861,
+   -1.553,
+   -1.163,
+   -0.823,
+   -0.63,
+   -0.572,
+   -0.396,
+   -0.269,
+   -0.29,
+   -0.471,
+   -0.603,
+   -0.747,
+   -0.772,
+   -0.624,
+   -0.45,
+   -0.415,
+   -0.372,
+   -0.343,
+   -0.333,
+   -0.513,
+   -0.778,
+   -1.04,
+   -1.275,
+   -1.556,
+   -1.683,
+   -1.717,
+   -1.709,
+   -1.572,
+   -1.312,
+   -0.955,
+   -0.597,
+   -0.366,
+   -0.14,
+   -0.019,
+   0.035,
+   0.163,
+   0.23,
+   0.262,
+   0.231,
+   0.101,
+   -0.001,
+   -0.01,
+   0.046,
+   0.063,
+   0.111,
+   0.116,
+   0.147,
+   0.214,
+   0.306,
+   0.487,
+   0.68,
+   0.854,
+   1.089,
+   1.212,
+   1.373,
+   1.52,
+   1.596,
+   1.726,
+   1.637,
+   1.393,
+   1.176,
+   0.936,
+   0.707,
+   0.5,
+   0.223,
+   -0.027,
+   -0.316,
+   -0.366,
+   -0.231,
+   -0.124,
+   -0.014,
+   0.154,
+   0.239,
+   0.465,
+   0.802,
+   1.195,
+   1.351,
+   1.435,
+   1.533,
+   1.67
+  ],
+  "chapter_marks": [],
+  "method": "VADER word sentiment on each page's word counts (no text), 100 equal slices, smoothed, z-scored"
+ },
+ "cast": {
+  "nodes": [
+   {
+    "id": "Stuart",
+    "mentions": 394,
+    "first_chapter": 1,
+    "by_chapter": [
+     28,
+     36,
+     38,
+     55,
+     38,
+     32,
+     47,
+     43,
+     29,
+     48
+    ]
+   },
+   {
+    "id": "George",
+    "mentions": 38,
+    "first_chapter": 1,
+    "by_chapter": [
+     8,
+     19,
+     0,
+     4,
+     1,
+     5,
+     0,
+     1,
+     0,
+     0
+    ]
+   },
+   {
+    "id": "Margalo",
+    "mentions": 37,
+    "first_chapter": 4,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     7,
+     18,
+     6,
+     1,
+     3,
+     0,
+     2
+    ]
+   },
+   {
+    "id": "Harriet",
+    "mentions": 35,
+    "first_chapter": 8,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     5,
+     12,
+     18
+    ]
+   },
+   {
+    "id": "Snowbell",
+    "mentions": 31,
+    "first_chapter": 2,
+    "by_chapter": [
+     0,
+     8,
+     0,
+     2,
+     6,
+     15,
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "id": "Wasp",
+    "mentions": 25,
+    "first_chapter": 3,
+    "by_chapter": [
+     0,
+     0,
+     13,
+     11,
+     0,
+     1,
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "id": "Carey",
+    "mentions": 17,
+    "first_chapter": 4,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     1,
+     0,
+     11,
+     5,
+     0,
+     0,
+     0
+    ]
+   }
+  ],
+  "edges": [
+   {
+    "a": "George",
+    "b": "Stuart",
+    "w": 20
+   },
+   {
+    "a": "Margalo",
+    "b": "Stuart",
+    "w": 20
+   },
+   {
+    "a": "Harriet",
+    "b": "Stuart",
+    "w": 17
+   },
+   {
+    "a": "Snowbell",
+    "b": "Stuart",
+    "w": 13
+   },
+   {
+    "a": "Stuart",
+    "b": "Wasp",
+    "w": 12
+   },
+   {
+    "a": "Carey",
+    "b": "Stuart",
+    "w": 9
+   },
+   {
+    "a": "Margalo",
+    "b": "Snowbell",
+    "w": 8
+   },
+   {
+    "a": "George",
+    "b": "Margalo",
+    "w": 4
+   },
+   {
+    "a": "George",
+    "b": "Snowbell",
+    "w": 3
+   }
+  ],
+  "slices": 10,
+  "method": "The most-named proper nouns in HathiTrust's per-page word counts (can include places). Two are linked when named on the same page 3+ times. Columns are tenths of the book."
+ }
+}

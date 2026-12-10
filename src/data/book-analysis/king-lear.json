@@ -1,0 +1,649 @@
+{
+ "slug": "king-lear",
+ "source": {
+  "name": "Project Gutenberg",
+  "id": 1128,
+  "title": "King Lear",
+  "url": "https://www.gutenberg.org/ebooks/1128"
+ },
+ "method": "full-text",
+ "auto": true,
+ "role": "page",
+ "label": null,
+ "words": 25354,
+ "sentences": 2075,
+ "hours_silent": 1.7,
+ "hours_aloud": 2.8,
+ "difficulty": {
+  "fk_grade": 4.3,
+  "words_per_sentence": 12.2,
+  "median_sentence": 7,
+  "long_sentence_share": 0.055,
+  "syllables_per_word": 1.28
+ },
+ "sentence_hist": [
+  0.4376,
+  0.1798,
+  0.1166,
+  0.0766,
+  0.052,
+  0.0424,
+  0.0443,
+  0.0241,
+  0.0265
+ ],
+ "dialogue_share": 0.0,
+ "generated": "2026-12-10",
+ "vocabulary": {
+  "unique_words": 4278,
+  "ttr_1000": 0.453,
+  "rare_share": 0.1128,
+  "distinctive": [
+   {
+    "w": "haue",
+    "n": 188
+   },
+   {
+    "w": "vpon",
+    "n": 46
+   },
+   {
+    "w": "loue",
+    "n": 48
+   },
+   {
+    "w": "thinke",
+    "n": 21
+   },
+   {
+    "w": "keepe",
+    "n": 17
+   },
+   {
+    "w": "againe",
+    "n": 20
+   },
+   {
+    "w": "euer",
+    "n": 19
+   },
+   {
+    "w": "halfe",
+    "n": 14
+   },
+   {
+    "w": "meanes",
+    "n": 12
+   },
+   {
+    "w": "selfe",
+    "n": 42
+   },
+   {
+    "w": "heare",
+    "n": 25
+   },
+   {
+    "w": "returne",
+    "n": 11
+   },
+   {
+    "w": "foule",
+    "n": 13
+   },
+   {
+    "w": "speake",
+    "n": 45
+   },
+   {
+    "w": "businesse",
+    "n": 11
+   },
+   {
+    "w": "seene",
+    "n": 10
+   },
+   {
+    "w": "lesse",
+    "n": 19
+   },
+   {
+    "w": "farre",
+    "n": 10
+   },
+   {
+    "w": "feare",
+    "n": 13
+   },
+   {
+    "w": "owne",
+    "n": 23
+   },
+   {
+    "w": "heere",
+    "n": 38
+   },
+   {
+    "w": "looke",
+    "n": 21
+   },
+   {
+    "w": "gaue",
+    "n": 10
+   },
+   {
+    "w": "poore",
+    "n": 42
+   }
+  ],
+  "words_to_know": [
+   {
+    "w": "poore",
+    "n": 42
+   },
+   {
+    "w": "neuer",
+    "n": 28
+   },
+   {
+    "w": "deere",
+    "n": 19
+   },
+   {
+    "w": "downe",
+    "n": 18
+   },
+   {
+    "w": "hither",
+    "n": 14
+   },
+   {
+    "w": "weare",
+    "n": 9
+   },
+   {
+    "w": "faire",
+    "n": 9
+   },
+   {
+    "w": "plaine",
+    "n": 8
+   },
+   {
+    "w": "gainst",
+    "n": 8
+   },
+   {
+    "w": "comming",
+    "n": 8
+   },
+   {
+    "w": "beseech",
+    "n": 8
+   },
+   {
+    "w": "beene",
+    "n": 8
+   },
+   {
+    "w": "pitty",
+    "n": 7
+   },
+   {
+    "w": "passe",
+    "n": 7
+   },
+   {
+    "w": "displeasure",
+    "n": 7
+   },
+   {
+    "w": "marke",
+    "n": 6
+   },
+   {
+    "w": "darke",
+    "n": 6
+   },
+   {
+    "w": "canst",
+    "n": 6
+   },
+   {
+    "w": "armes",
+    "n": 6
+   },
+   {
+    "w": "foote",
+    "n": 5
+   },
+   {
+    "w": "folio",
+    "n": 5
+   },
+   {
+    "w": "wretch",
+    "n": 4
+   },
+   {
+    "w": "twixt",
+    "n": 4
+   },
+   {
+    "w": "tempest",
+    "n": 4
+   },
+   {
+    "w": "sharpe",
+    "n": 4
+   },
+   {
+    "w": "riotous",
+    "n": 4
+   },
+   {
+    "w": "perchance",
+    "n": 4
+   },
+   {
+    "w": "durst",
+    "n": 4
+   },
+   {
+    "w": "countenance",
+    "n": 4
+   },
+   {
+    "w": "beate",
+    "n": 4
+   }
+  ]
+ },
+ "chapters": [
+  {
+   "n": 1,
+   "label": "Whole book",
+   "title": null,
+   "words": 25354,
+   "aloud_min": 169,
+   "silent_min": 101
+  }
+ ],
+ "first_line": "In addition to the notes below, and so you will *NOT* think all the spelling errors introduced by the printers of the time have been corrected, here are the first few lines of Hamlet, as they are presented herein:",
+ "arc": {
+  "points": [
+   2.242,
+   2.406,
+   2.552,
+   2.671,
+   2.736,
+   2.852,
+   2.907,
+   2.642,
+   2.382,
+   2.133,
+   1.717,
+   1.246,
+   0.767,
+   0.342,
+   0.009,
+   -0.343,
+   -0.534,
+   -0.616,
+   -0.655,
+   -0.612,
+   -0.511,
+   -0.405,
+   -0.33,
+   -0.209,
+   -0.105,
+   -0.034,
+   0.016,
+   0.002,
+   -0.05,
+   -0.148,
+   -0.248,
+   -0.337,
+   -0.482,
+   -0.585,
+   -0.647,
+   -0.838,
+   -0.922,
+   -0.918,
+   -0.894,
+   -0.901,
+   -0.917,
+   -0.882,
+   -0.808,
+   -0.775,
+   -0.622,
+   -0.586,
+   -0.611,
+   -0.656,
+   -0.629,
+   -0.599,
+   -0.571,
+   -0.565,
+   -0.503,
+   -0.441,
+   -0.266,
+   -0.132,
+   0.035,
+   0.132,
+   0.248,
+   0.292,
+   0.286,
+   0.253,
+   0.135,
+   -0.12,
+   -0.305,
+   -0.531,
+   -0.734,
+   -0.954,
+   -1.114,
+   -1.165,
+   -1.231,
+   -1.207,
+   -1.059,
+   -0.945,
+   -0.732,
+   -0.558,
+   -0.372,
+   -0.202,
+   -0.114,
+   0.006,
+   0.089,
+   0.124,
+   0.232,
+   0.241,
+   0.311,
+   0.367,
+   0.436,
+   0.507,
+   0.548,
+   0.575,
+   0.559,
+   0.41,
+   0.251,
+   0.08,
+   -0.139,
+   -0.373,
+   -0.502,
+   -0.653,
+   -0.836,
+   -1.009
+  ],
+  "chapter_marks": [
+   0.0
+  ],
+  "method": "VADER sentence sentiment, 100 equal slices, smoothed, z-scored"
+ },
+ "cast": {
+  "nodes": [
+   {
+    "id": "Lear",
+    "mentions": 199,
+    "first_chapter": 1,
+    "by_chapter": [
+     199
+    ]
+   },
+   {
+    "id": "Kent",
+    "mentions": 133,
+    "first_chapter": 1,
+    "by_chapter": [
+     133
+    ]
+   },
+   {
+    "id": "Ile",
+    "mentions": 66,
+    "first_chapter": 1,
+    "by_chapter": [
+     66
+    ]
+   },
+   {
+    "id": "Regan",
+    "mentions": 28,
+    "first_chapter": 1,
+    "by_chapter": [
+     28
+    ]
+   },
+   {
+    "id": "Gods",
+    "mentions": 26,
+    "first_chapter": 1,
+    "by_chapter": [
+     26
+    ]
+   },
+   {
+    "id": "Cordelia",
+    "mentions": 25,
+    "first_chapter": 1,
+    "by_chapter": [
+     25
+    ]
+   },
+   {
+    "id": "Edgar",
+    "mentions": 25,
+    "first_chapter": 1,
+    "by_chapter": [
+     25
+    ]
+   },
+   {
+    "id": "Edmund",
+    "mentions": 25,
+    "first_chapter": 1,
+    "by_chapter": [
+     25
+    ]
+   },
+   {
+    "id": "Duke",
+    "mentions": 22,
+    "first_chapter": 1,
+    "by_chapter": [
+     22
+    ]
+   },
+   {
+    "id": "Gloster",
+    "mentions": 21,
+    "first_chapter": 1,
+    "by_chapter": [
+     21
+    ]
+   },
+   {
+    "id": "Noble",
+    "mentions": 19,
+    "first_chapter": 1,
+    "by_chapter": [
+     19
+    ]
+   },
+   {
+    "id": "France",
+    "mentions": 19,
+    "first_chapter": 1,
+    "by_chapter": [
+     19
+    ]
+   }
+  ],
+  "edges": [
+   {
+    "a": "Kent",
+    "b": "Lear",
+    "w": 28
+   },
+   {
+    "a": "Ile",
+    "b": "Lear",
+    "w": 16
+   },
+   {
+    "a": "Cordelia",
+    "b": "Lear",
+    "w": 11
+   },
+   {
+    "a": "Lear",
+    "b": "Regan",
+    "w": 10
+   },
+   {
+    "a": "Gods",
+    "b": "Lear",
+    "w": 8
+   },
+   {
+    "a": "Ile",
+    "b": "Kent",
+    "w": 8
+   },
+   {
+    "a": "France",
+    "b": "Lear",
+    "w": 7
+   },
+   {
+    "a": "Gloster",
+    "b": "Lear",
+    "w": 6
+   },
+   {
+    "a": "Edgar",
+    "b": "Lear",
+    "w": 5
+   },
+   {
+    "a": "France",
+    "b": "Kent",
+    "w": 4
+   },
+   {
+    "a": "Lear",
+    "b": "Noble",
+    "w": 4
+   },
+   {
+    "a": "Edgar",
+    "b": "Gods",
+    "w": 4
+   },
+   {
+    "a": "Cordelia",
+    "b": "Kent",
+    "w": 4
+   },
+   {
+    "a": "Edmund",
+    "b": "Gloster",
+    "w": 4
+   },
+   {
+    "a": "Gods",
+    "b": "Kent",
+    "w": 3
+   },
+   {
+    "a": "Cordelia",
+    "b": "Gods",
+    "w": 3
+   },
+   {
+    "a": "Kent",
+    "b": "Noble",
+    "w": 3
+   },
+   {
+    "a": "Duke",
+    "b": "Lear",
+    "w": 3
+   },
+   {
+    "a": "Duke",
+    "b": "Regan",
+    "w": 3
+   },
+   {
+    "a": "Duke",
+    "b": "Ile",
+    "w": 3
+   },
+   {
+    "a": "Gloster",
+    "b": "Regan",
+    "w": 3
+   },
+   {
+    "a": "France",
+    "b": "Gloster",
+    "w": 2
+   },
+   {
+    "a": "France",
+    "b": "Noble",
+    "w": 2
+   },
+   {
+    "a": "Ile",
+    "b": "Regan",
+    "w": 2
+   },
+   {
+    "a": "Edmund",
+    "b": "Regan",
+    "w": 2
+   },
+   {
+    "a": "Gloster",
+    "b": "Noble",
+    "w": 2
+   },
+   {
+    "a": "Edgar",
+    "b": "Kent",
+    "w": 2
+   },
+   {
+    "a": "Cordelia",
+    "b": "Edgar",
+    "w": 2
+   },
+   {
+    "a": "Edgar",
+    "b": "Ile",
+    "w": 2
+   },
+   {
+    "a": "Gods",
+    "b": "Ile",
+    "w": 2
+   },
+   {
+    "a": "Gods",
+    "b": "Noble",
+    "w": 2
+   },
+   {
+    "a": "Edmund",
+    "b": "Noble",
+    "w": 2
+   },
+   {
+    "a": "Cordelia",
+    "b": "Edmund",
+    "w": 2
+   }
+  ],
+  "method": "Name mentions; two characters are linked when named in the same paragraph (2+ times). Names found automatically: the most-named capitalised words, which can include places."
+ }
+}

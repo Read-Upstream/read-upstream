@@ -1,0 +1,1367 @@
+{
+ "slug": "pollyanna",
+ "source": {
+  "name": "Project Gutenberg",
+  "id": 1450,
+  "title": "Pollyanna",
+  "url": "https://www.gutenberg.org/ebooks/1450"
+ },
+ "method": "full-text",
+ "auto": true,
+ "role": "page",
+ "label": null,
+ "words": 56623,
+ "sentences": 4334,
+ "hours_silent": 3.8,
+ "hours_aloud": 6.3,
+ "difficulty": {
+  "fk_grade": 4.8,
+  "words_per_sentence": 13.1,
+  "median_sentence": 10.0,
+  "long_sentence_share": 0.025,
+  "syllables_per_word": 1.3
+ },
+ "sentence_hist": [
+  0.242,
+  0.2764,
+  0.1763,
+  0.1184,
+  0.0761,
+  0.0401,
+  0.0473,
+  0.0125,
+  0.0108
+ ],
+ "dialogue_share": 0.473,
+ "generated": "2026-12-10",
+ "vocabulary": {
+  "unique_words": 4202,
+  "ttr_1000": 0.391,
+  "rare_share": 0.0428,
+  "distinctive": [
+   {
+    "w": "twould",
+    "n": 10
+   },
+   {
+    "w": "panted",
+    "n": 8
+   },
+   {
+    "w": "stammered",
+    "n": 14
+   },
+   {
+    "w": "anythin",
+    "n": 12
+   },
+   {
+    "w": "ejaculated",
+    "n": 11
+   },
+   {
+    "w": "contentedly",
+    "n": 8
+   },
+   {
+    "w": "murmured",
+    "n": 17
+   },
+   {
+    "w": "retorted",
+    "n": 21
+   },
+   {
+    "w": "sighed",
+    "n": 60
+   },
+   {
+    "w": "hurrying",
+    "n": 15
+   },
+   {
+    "w": "jest",
+    "n": 28
+   },
+   {
+    "w": "hurriedly",
+    "n": 15
+   },
+   {
+    "w": "grimly",
+    "n": 9
+   },
+   {
+    "w": "sternly",
+    "n": 9
+   },
+   {
+    "w": "faltered",
+    "n": 14
+   },
+   {
+    "w": "twas",
+    "n": 21
+   },
+   {
+    "w": "prisms",
+    "n": 8
+   },
+   {
+    "w": "frowned",
+    "n": 29
+   },
+   {
+    "w": "chuckled",
+    "n": 17
+   },
+   {
+    "w": "nodded",
+    "n": 36
+   },
+   {
+    "w": "gasped",
+    "n": 12
+   },
+   {
+    "w": "rejoined",
+    "n": 14
+   },
+   {
+    "w": "crutches",
+    "n": 17
+   },
+   {
+    "w": "sobbed",
+    "n": 8
+   }
+  ],
+  "words_to_know": [
+   {
+    "w": "sighed",
+    "n": 60
+   },
+   {
+    "w": "frowned",
+    "n": 29
+   },
+   {
+    "w": "retorted",
+    "n": 21
+   },
+   {
+    "w": "murmured",
+    "n": 17
+   },
+   {
+    "w": "crutches",
+    "n": 17
+   },
+   {
+    "w": "chuckled",
+    "n": 17
+   },
+   {
+    "w": "hurried",
+    "n": 16
+   },
+   {
+    "w": "hurrying",
+    "n": 15
+   },
+   {
+    "w": "hurriedly",
+    "n": 15
+   },
+   {
+    "w": "hesitated",
+    "n": 15
+   },
+   {
+    "w": "stammered",
+    "n": 14
+   },
+   {
+    "w": "rejoined",
+    "n": 14
+   },
+   {
+    "w": "faltered",
+    "n": 14
+   },
+   {
+    "w": "breathed",
+    "n": 13
+   },
+   {
+    "w": "tellin",
+    "n": 12
+   },
+   {
+    "w": "heathen",
+    "n": 12
+   },
+   {
+    "w": "gasped",
+    "n": 12
+   },
+   {
+    "w": "anythin",
+    "n": 12
+   },
+   {
+    "w": "ejaculated",
+    "n": 11
+   },
+   {
+    "w": "shawl",
+    "n": 10
+   },
+   {
+    "w": "dazed",
+    "n": 10
+   },
+   {
+    "w": "cheerfully",
+    "n": 10
+   },
+   {
+    "w": "sternly",
+    "n": 9
+   },
+   {
+    "w": "grimly",
+    "n": 9
+   },
+   {
+    "w": "dismay",
+    "n": 9
+   },
+   {
+    "w": "sprang",
+    "n": 8
+   },
+   {
+    "w": "sobbed",
+    "n": 8
+   },
+   {
+    "w": "prisms",
+    "n": 8
+   },
+   {
+    "w": "frown",
+    "n": 8
+   },
+   {
+    "w": "freckles",
+    "n": 8
+   }
+  ]
+ },
+ "chapters": [
+  {
+   "n": 1,
+   "label": "CHAPTER I.",
+   "title": "MISS POLLY",
+   "words": 1393,
+   "aloud_min": 9,
+   "silent_min": 6
+  },
+  {
+   "n": 2,
+   "label": "CHAPTER II.",
+   "title": "OLD TOM AND NANCY",
+   "words": 974,
+   "aloud_min": 6,
+   "silent_min": 4
+  },
+  {
+   "n": 3,
+   "label": "CHAPTER III.",
+   "title": "THE COMING OF POLLYANNA",
+   "words": 2329,
+   "aloud_min": 16,
+   "silent_min": 9
+  },
+  {
+   "n": 4,
+   "label": "CHAPTER IV.",
+   "title": "THE LITTLE ATTIC ROOM",
+   "words": 2415,
+   "aloud_min": 16,
+   "silent_min": 10
+  },
+  {
+   "n": 5,
+   "label": "CHAPTER V.",
+   "title": "THE GAME",
+   "words": 1516,
+   "aloud_min": 10,
+   "silent_min": 6
+  },
+  {
+   "n": 6,
+   "label": "CHAPTER VI.",
+   "title": "A QUESTION OF DUTY",
+   "words": 2612,
+   "aloud_min": 17,
+   "silent_min": 10
+  },
+  {
+   "n": 7,
+   "label": "CHAPTER VII.",
+   "title": "POLLYANNA AND PUNISHMENTS",
+   "words": 1727,
+   "aloud_min": 12,
+   "silent_min": 7
+  },
+  {
+   "n": 8,
+   "label": "CHAPTER VIII.",
+   "title": "POLLYANNA PAYS A VISIT",
+   "words": 2638,
+   "aloud_min": 18,
+   "silent_min": 11
+  },
+  {
+   "n": 9,
+   "label": "CHAPTER IX.",
+   "title": "WHICH TELLS OF THE MAN",
+   "words": 1220,
+   "aloud_min": 8,
+   "silent_min": 5
+  },
+  {
+   "n": 10,
+   "label": "CHAPTER X.",
+   "title": "A SURPRISE FOR MRS. SNOW",
+   "words": 2541,
+   "aloud_min": 17,
+   "silent_min": 10
+  },
+  {
+   "n": 11,
+   "label": "CHAPTER XI.",
+   "title": "INTRODUCING JIMMY",
+   "words": 2816,
+   "aloud_min": 19,
+   "silent_min": 11
+  },
+  {
+   "n": 12,
+   "label": "CHAPTER XII.",
+   "title": "BEFORE THE LADIES' AID",
+   "words": 1145,
+   "aloud_min": 8,
+   "silent_min": 5
+  },
+  {
+   "n": 13,
+   "label": "CHAPTER XIII.",
+   "title": "IN PENDLETON WOODS",
+   "words": 1942,
+   "aloud_min": 13,
+   "silent_min": 8
+  },
+  {
+   "n": 14,
+   "label": "CHAPTER XIV.",
+   "title": "JUST A MATTER OF JELLY",
+   "words": 1557,
+   "aloud_min": 10,
+   "silent_min": 6
+  },
+  {
+   "n": 15,
+   "label": "CHAPTER XV.",
+   "title": "DR. CHILTON",
+   "words": 2760,
+   "aloud_min": 18,
+   "silent_min": 11
+  },
+  {
+   "n": 16,
+   "label": "CHAPTER XVI.",
+   "title": "A RED ROSE AND A LACE SHAWL",
+   "words": 2115,
+   "aloud_min": 14,
+   "silent_min": 8
+  },
+  {
+   "n": 17,
+   "label": "CHAPTER XVII.",
+   "title": "“JUST LIKE A BOOK”",
+   "words": 1846,
+   "aloud_min": 12,
+   "silent_min": 7
+  },
+  {
+   "n": 18,
+   "label": "CHAPTER XVIII.",
+   "title": "PRISMS",
+   "words": 1619,
+   "aloud_min": 11,
+   "silent_min": 6
+  },
+  {
+   "n": 19,
+   "label": "CHAPTER XIX.",
+   "title": "WHICH IS SOMEWHAT SURPRISING",
+   "words": 912,
+   "aloud_min": 6,
+   "silent_min": 4
+  },
+  {
+   "n": 20,
+   "label": "CHAPTER XX.",
+   "title": "WHICH IS MORE SURPRISING",
+   "words": 1704,
+   "aloud_min": 11,
+   "silent_min": 7
+  },
+  {
+   "n": 21,
+   "label": "CHAPTER XXI.",
+   "title": "A QUESTION ANSWERED",
+   "words": 1782,
+   "aloud_min": 12,
+   "silent_min": 7
+  },
+  {
+   "n": 22,
+   "label": "CHAPTER XXII.",
+   "title": "SERMONS AND WOODBOXES",
+   "words": 2333,
+   "aloud_min": 16,
+   "silent_min": 9
+  },
+  {
+   "n": 23,
+   "label": "CHAPTER XXIII.",
+   "title": "AN ACCIDENT",
+   "words": 1607,
+   "aloud_min": 11,
+   "silent_min": 6
+  },
+  {
+   "n": 24,
+   "label": "CHAPTER XXIV.",
+   "title": "JOHN PENDLETON",
+   "words": 1937,
+   "aloud_min": 13,
+   "silent_min": 8
+  },
+  {
+   "n": 25,
+   "label": "CHAPTER XXV.",
+   "title": "A WAITING GAME",
+   "words": 1677,
+   "aloud_min": 11,
+   "silent_min": 7
+  },
+  {
+   "n": 26,
+   "label": "CHAPTER XXVI.",
+   "title": "A DOOR AJAR",
+   "words": 942,
+   "aloud_min": 6,
+   "silent_min": 4
+  },
+  {
+   "n": 27,
+   "label": "CHAPTER XXVII.",
+   "title": "TWO VISITS",
+   "words": 2057,
+   "aloud_min": 14,
+   "silent_min": 8
+  },
+  {
+   "n": 28,
+   "label": "CHAPTER XXVIII.",
+   "title": "THE GAME AND ITS PLAYERS",
+   "words": 3866,
+   "aloud_min": 26,
+   "silent_min": 15
+  },
+  {
+   "n": 29,
+   "label": "CHAPTER XXIX.",
+   "title": "THROUGH AN OPEN WINDOW",
+   "words": 1376,
+   "aloud_min": 9,
+   "silent_min": 6
+  },
+  {
+   "n": 30,
+   "label": "CHAPTER XXX.",
+   "title": "JIMMY TAKES THE HELM",
+   "words": 793,
+   "aloud_min": 5,
+   "silent_min": 3
+  },
+  {
+   "n": 31,
+   "label": "CHAPTER XXXI.",
+   "title": "A NEW UNCLE",
+   "words": 472,
+   "aloud_min": 3,
+   "silent_min": 2
+  }
+ ],
+ "first_line": "Miss Polly Harrington entered her kitchen a little hurriedly this June morning.",
+ "arc": {
+  "points": [
+   -1.83,
+   -1.634,
+   -1.523,
+   -1.323,
+   -1.186,
+   -0.809,
+   -0.434,
+   -0.052,
+   0.244,
+   0.488,
+   0.607,
+   0.777,
+   0.907,
+   1.106,
+   1.16,
+   1.157,
+   1.052,
+   1.004,
+   1.053,
+   1.178,
+   1.288,
+   1.256,
+   1.118,
+   1.088,
+   1.04,
+   1.014,
+   0.929,
+   0.731,
+   0.571,
+   0.363,
+   0.235,
+   0.175,
+   0.001,
+   -0.149,
+   -0.289,
+   -0.367,
+   -0.44,
+   -0.595,
+   -0.734,
+   -0.892,
+   -1.057,
+   -1.138,
+   -1.201,
+   -1.196,
+   -1.148,
+   -0.981,
+   -0.747,
+   -0.46,
+   -0.113,
+   0.252,
+   0.591,
+   0.976,
+   1.31,
+   1.577,
+   1.703,
+   1.838,
+   1.957,
+   1.99,
+   1.953,
+   1.877,
+   1.676,
+   1.464,
+   1.162,
+   0.861,
+   0.488,
+   0.102,
+   -0.199,
+   -0.482,
+   -0.718,
+   -0.856,
+   -1.041,
+   -1.03,
+   -0.883,
+   -0.665,
+   -0.491,
+   -0.452,
+   -0.366,
+   -0.313,
+   -0.319,
+   -0.226,
+   -0.289,
+   -0.527,
+   -0.845,
+   -1.142,
+   -1.286,
+   -1.394,
+   -1.441,
+   -1.396,
+   -1.406,
+   -1.35,
+   -1.206,
+   -0.945,
+   -0.637,
+   -0.394,
+   -0.205,
+   -0.056,
+   -0.007,
+   0.074,
+   0.166,
+   0.303
+  ],
+  "chapter_marks": [
+   0.0,
+   2.46,
+   4.18,
+   8.29,
+   12.56,
+   15.24,
+   19.85,
+   22.9,
+   27.56,
+   29.71,
+   34.2,
+   39.17,
+   41.2,
+   44.62,
+   47.37,
+   52.25,
+   55.98,
+   59.24,
+   62.1,
+   63.71,
+   66.72,
+   69.87,
+   73.99,
+   76.83,
+   80.25,
+   83.21,
+   84.88,
+   88.51,
+   95.34,
+   97.77,
+   99.17
+  ],
+  "method": "VADER sentence sentiment, 100 equal slices, smoothed, z-scored"
+ },
+ "cast": {
+  "nodes": [
+   {
+    "id": "Pollyanna",
+    "mentions": 822,
+    "first_chapter": 1,
+    "by_chapter": [
+     3,
+     0,
+     20,
+     35,
+     26,
+     42,
+     28,
+     42,
+     26,
+     50,
+     52,
+     19,
+     33,
+     32,
+     48,
+     46,
+     29,
+     29,
+     25,
+     29,
+     36,
+     19,
+     20,
+     22,
+     19,
+     15,
+     20,
+     29,
+     12,
+     6,
+     10
+    ]
+   },
+   {
+    "id": "Polly",
+    "mentions": 464,
+    "first_chapter": 1,
+    "by_chapter": [
+     17,
+     9,
+     14,
+     15,
+     8,
+     41,
+     20,
+     10,
+     0,
+     28,
+     28,
+     7,
+     3,
+     18,
+     15,
+     29,
+     11,
+     12,
+     5,
+     14,
+     11,
+     1,
+     14,
+     15,
+     16,
+     13,
+     20,
+     44,
+     6,
+     10,
+     10
+    ]
+   },
+   {
+    "id": "Nancy",
+    "mentions": 303,
+    "first_chapter": 1,
+    "by_chapter": [
+     19,
+     17,
+     32,
+     29,
+     24,
+     8,
+     12,
+     14,
+     11,
+     8,
+     4,
+     0,
+     0,
+     11,
+     11,
+     1,
+     18,
+     0,
+     0,
+     5,
+     19,
+     0,
+     9,
+     8,
+     13,
+     0,
+     14,
+     15,
+     0,
+     1,
+     0
+    ]
+   },
+   {
+    "id": "Pendleton",
+    "mentions": 157,
+    "first_chapter": 9,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     4,
+     0,
+     0,
+     0,
+     11,
+     6,
+     10,
+     4,
+     12,
+     13,
+     9,
+     17,
+     10,
+     5,
+     6,
+     6,
+     3,
+     1,
+     16,
+     5,
+     17,
+     2,
+     0
+    ]
+   },
+   {
+    "id": "John",
+    "mentions": 77,
+    "first_chapter": 1,
+    "by_chapter": [
+     1,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     2,
+     0,
+     0,
+     0,
+     3,
+     4,
+     5,
+     3,
+     9,
+     4,
+     4,
+     9,
+     8,
+     1,
+     0,
+     2,
+     1,
+     0,
+     11,
+     2,
+     8,
+     0,
+     0
+    ]
+   },
+   {
+    "id": "Jimmy",
+    "mentions": 59,
+    "first_chapter": 11,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     7,
+     6,
+     2,
+     6,
+     0,
+     2,
+     2,
+     0,
+     0,
+     0,
+     6,
+     1,
+     1,
+     0,
+     0,
+     0,
+     6,
+     0,
+     5,
+     15,
+     0
+    ]
+   },
+   {
+    "id": "Tom",
+    "mentions": 56,
+    "first_chapter": 2,
+    "by_chapter": [
+     0,
+     8,
+     2,
+     3,
+     0,
+     2,
+     5,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     2,
+     0,
+     0,
+     0,
+     0,
+     6,
+     6,
+     11,
+     9,
+     0,
+     0,
+     2,
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "id": "Aid",
+    "mentions": 35,
+    "first_chapter": 3,
+    "by_chapter": [
+     0,
+     0,
+     3,
+     3,
+     3,
+     3,
+     0,
+     0,
+     2,
+     0,
+     6,
+     7,
+     0,
+     1,
+     1,
+     3,
+     0,
+     0,
+     1,
+     0,
+     1,
+     1,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "id": "Bean",
+    "mentions": 34,
+    "first_chapter": 11,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     7,
+     6,
+     2,
+     1,
+     0,
+     0,
+     2,
+     0,
+     0,
+     0,
+     5,
+     1,
+     1,
+     0,
+     0,
+     0,
+     5,
+     0,
+     3,
+     1,
+     0
+    ]
+   },
+   {
+    "id": "Harrington",
+    "mentions": 31,
+    "first_chapter": 1,
+    "by_chapter": [
+     5,
+     0,
+     0,
+     2,
+     0,
+     0,
+     0,
+     5,
+     0,
+     0,
+     1,
+     1,
+     0,
+     0,
+     4,
+     0,
+     0,
+     0,
+     0,
+     1,
+     0,
+     0,
+     0,
+     2,
+     1,
+     0,
+     2,
+     4,
+     3,
+     0,
+     0
+    ]
+   },
+   {
+    "id": "Timothy",
+    "mentions": 29,
+    "first_chapter": 3,
+    "by_chapter": [
+     0,
+     0,
+     21,
+     1,
+     0,
+     1,
+     4,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     1,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     1,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "id": "Milly",
+    "mentions": 19,
+    "first_chapter": 8,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     5,
+     0,
+     3,
+     1,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     10,
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "id": "Aiders",
+    "mentions": 18,
+    "first_chapter": 7,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     1,
+     0,
+     0,
+     1,
+     1,
+     4,
+     1,
+     5,
+     0,
+     3,
+     0,
+     0,
+     0,
+     0,
+     0,
+     1,
+     0,
+     1,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   }
+  ],
+  "edges": [
+   {
+    "a": "Polly",
+    "b": "Pollyanna",
+    "w": 135
+   },
+   {
+    "a": "Nancy",
+    "b": "Pollyanna",
+    "w": 71
+   },
+   {
+    "a": "John",
+    "b": "Pendleton",
+    "w": 71
+   },
+   {
+    "a": "Pendleton",
+    "b": "Pollyanna",
+    "w": 65
+   },
+   {
+    "a": "Nancy",
+    "b": "Polly",
+    "w": 51
+   },
+   {
+    "a": "John",
+    "b": "Pollyanna",
+    "w": 35
+   },
+   {
+    "a": "Pendleton",
+    "b": "Polly",
+    "w": 32
+   },
+   {
+    "a": "Bean",
+    "b": "Jimmy",
+    "w": 31
+   },
+   {
+    "a": "Harrington",
+    "b": "Polly",
+    "w": 21
+   },
+   {
+    "a": "Aid",
+    "b": "Pollyanna",
+    "w": 18
+   },
+   {
+    "a": "Jimmy",
+    "b": "Pollyanna",
+    "w": 18
+   },
+   {
+    "a": "John",
+    "b": "Polly",
+    "w": 15
+   },
+   {
+    "a": "Bean",
+    "b": "Pollyanna",
+    "w": 14
+   },
+   {
+    "a": "Nancy",
+    "b": "Timothy",
+    "w": 12
+   },
+   {
+    "a": "Aid",
+    "b": "Polly",
+    "w": 12
+   },
+   {
+    "a": "Nancy",
+    "b": "Pendleton",
+    "w": 12
+   },
+   {
+    "a": "Nancy",
+    "b": "Tom",
+    "w": 11
+   },
+   {
+    "a": "Polly",
+    "b": "Tom",
+    "w": 11
+   },
+   {
+    "a": "Harrington",
+    "b": "Pollyanna",
+    "w": 11
+   },
+   {
+    "a": "Jimmy",
+    "b": "Polly",
+    "w": 10
+   },
+   {
+    "a": "Pollyanna",
+    "b": "Timothy",
+    "w": 9
+   },
+   {
+    "a": "Aiders",
+    "b": "Pollyanna",
+    "w": 9
+   },
+   {
+    "a": "Jimmy",
+    "b": "Pendleton",
+    "w": 8
+   },
+   {
+    "a": "Polly",
+    "b": "Timothy",
+    "w": 7
+   },
+   {
+    "a": "John",
+    "b": "Nancy",
+    "w": 7
+   },
+   {
+    "a": "Harrington",
+    "b": "Pendleton",
+    "w": 7
+   },
+   {
+    "a": "Harrington",
+    "b": "Nancy",
+    "w": 6
+   },
+   {
+    "a": "Pollyanna",
+    "b": "Tom",
+    "w": 6
+   },
+   {
+    "a": "Milly",
+    "b": "Polly",
+    "w": 6
+   },
+   {
+    "a": "Bean",
+    "b": "Pendleton",
+    "w": 6
+   },
+   {
+    "a": "Aiders",
+    "b": "Polly",
+    "w": 5
+   },
+   {
+    "a": "Milly",
+    "b": "Pollyanna",
+    "w": 5
+   },
+   {
+    "a": "Aid",
+    "b": "Jimmy",
+    "w": 5
+   },
+   {
+    "a": "Aid",
+    "b": "Bean",
+    "w": 5
+   },
+   {
+    "a": "Aid",
+    "b": "Nancy",
+    "w": 4
+   },
+   {
+    "a": "Aiders",
+    "b": "Jimmy",
+    "w": 4
+   },
+   {
+    "a": "Jimmy",
+    "b": "John",
+    "w": 4
+   },
+   {
+    "a": "Bean",
+    "b": "John",
+    "w": 4
+   },
+   {
+    "a": "Harrington",
+    "b": "John",
+    "w": 4
+   },
+   {
+    "a": "Timothy",
+    "b": "Tom",
+    "w": 3
+   },
+   {
+    "a": "Bean",
+    "b": "Polly",
+    "w": 3
+   },
+   {
+    "a": "Milly",
+    "b": "Pendleton",
+    "w": 2
+   },
+   {
+    "a": "John",
+    "b": "Milly",
+    "w": 2
+   }
+  ],
+  "method": "Name mentions; two characters are linked when named in the same paragraph (2+ times). Names found automatically: the most-named capitalised words, which can include places."
+ }
+}

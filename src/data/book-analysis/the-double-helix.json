@@ -1,0 +1,886 @@
+{
+ "slug": "the-double-helix",
+ "source": {
+  "name": "HathiTrust",
+  "id": "uc1.31822013570759",
+  "title": "The double helix; a personal account of the discovery of the structure of DNA,",
+  "url": "https://babel.hathitrust.org/cgi/pt?id=uc1.31822013570759",
+  "edition": "1968"
+ },
+ "method": "word-counts",
+ "auto": true,
+ "role": "page",
+ "label": null,
+ "words": 43935,
+ "sentences": 2316,
+ "pages": 250,
+ "hours_silent": 2.9,
+ "hours_aloud": 4.9,
+ "difficulty": {
+  "fk_grade": 9.8,
+  "words_per_sentence": 19.0,
+  "median_sentence": null,
+  "long_sentence_share": null,
+  "syllables_per_word": 1.52
+ },
+ "dialogue_share": null,
+ "generated": "2026-12-10",
+ "vocabulary": {
+  "unique_words": 5559,
+  "ttr_1000": 0.459,
+  "rare_share": 0.0337,
+  "distinctive": [
+   {
+    "w": "tautomeric",
+    "n": 11
+   },
+   {
+    "w": "polynucleotide",
+    "n": 10
+   },
+   {
+    "w": "thymine",
+    "n": 30
+   },
+   {
+    "w": "pyrimidines",
+    "n": 8
+   },
+   {
+    "w": "cytosine",
+    "n": 28
+   },
+   {
+    "w": "guanine",
+    "n": 32
+   },
+   {
+    "w": "adenine",
+    "n": 31
+   },
+   {
+    "w": "pyrimidine",
+    "n": 11
+   },
+   {
+    "w": "purines",
+    "n": 8
+   },
+   {
+    "w": "crystallographic",
+    "n": 20
+   },
+   {
+    "w": "purine",
+    "n": 13
+   },
+   {
+    "w": "helical",
+    "n": 42
+   },
+   {
+    "w": "helices",
+    "n": 9
+   },
+   {
+    "w": "phage",
+    "n": 17
+   },
+   {
+    "w": "helix",
+    "n": 57
+   },
+   {
+    "w": "nucleic",
+    "n": 23
+   },
+   {
+    "w": "biochemist",
+    "n": 8
+   },
+   {
+    "w": "nucleotides",
+    "n": 13
+   },
+   {
+    "w": "diffraction",
+    "n": 18
+   },
+   {
+    "w": "phosphate",
+    "n": 34
+   },
+   {
+    "w": "subunits",
+    "n": 8
+   },
+   {
+    "w": "hemoglobin",
+    "n": 9
+   },
+   {
+    "w": "backbone",
+    "n": 36
+   },
+   {
+    "w": "keto",
+    "n": 10
+   }
+  ],
+  "words_to_know": [
+   {
+    "w": "helix",
+    "n": 57
+   },
+   {
+    "w": "helical",
+    "n": 42
+   },
+   {
+    "w": "guanine",
+    "n": 32
+   },
+   {
+    "w": "adenine",
+    "n": 31
+   },
+   {
+    "w": "thymine",
+    "n": 30
+   },
+   {
+    "w": "cytosine",
+    "n": 28
+   },
+   {
+    "w": "nucleic",
+    "n": 23
+   },
+   {
+    "w": "crystallographic",
+    "n": 20
+   },
+   {
+    "w": "diffraction",
+    "n": 18
+   },
+   {
+    "w": "phage",
+    "n": 17
+   },
+   {
+    "w": "chemists",
+    "n": 14
+   },
+   {
+    "w": "purine",
+    "n": 13
+   },
+   {
+    "w": "nucleotides",
+    "n": 13
+   },
+   {
+    "w": "crystalline",
+    "n": 12
+   },
+   {
+    "w": "pyrimidine",
+    "n": 11
+   },
+   {
+    "w": "hemoglobin",
+    "n": 9
+   },
+   {
+    "w": "helices",
+    "n": 9
+   },
+   {
+    "w": "subunits",
+    "n": 8
+   },
+   {
+    "w": "nucleotide",
+    "n": 8
+   },
+   {
+    "w": "biochemist",
+    "n": 8
+   },
+   {
+    "w": "polypeptide",
+    "n": 7
+   },
+   {
+    "w": "phages",
+    "n": 7
+   },
+   {
+    "w": "geneticists",
+    "n": 7
+   },
+   {
+    "w": "crystallography",
+    "n": 7
+   },
+   {
+    "w": "schematic",
+    "n": 6
+   },
+   {
+    "w": "phosphorus",
+    "n": 6
+   },
+   {
+    "w": "momentarily",
+    "n": 6
+   },
+   {
+    "w": "fiddling",
+    "n": 6
+   },
+   {
+    "w": "divalent",
+    "n": 6
+   },
+   {
+    "w": "biochemists",
+    "n": 6
+   }
+  ]
+ },
+ "arc": {
+  "points": [
+   2.357,
+   2.286,
+   2.239,
+   2.167,
+   2.107,
+   1.893,
+   1.627,
+   1.375,
+   1.188,
+   1.036,
+   0.886,
+   0.742,
+   0.642,
+   0.534,
+   0.544,
+   0.627,
+   0.661,
+   0.584,
+   0.444,
+   0.277,
+   0.082,
+   -0.133,
+   -0.331,
+   -0.515,
+   -0.683,
+   -0.818,
+   -0.875,
+   -0.82,
+   -0.754,
+   -0.683,
+   -0.591,
+   -0.485,
+   -0.42,
+   -0.42,
+   -0.352,
+   -0.255,
+   -0.252,
+   -0.259,
+   -0.277,
+   -0.313,
+   -0.442,
+   -0.563,
+   -0.633,
+   -0.79,
+   -0.958,
+   -1.149,
+   -1.25,
+   -1.296,
+   -1.37,
+   -1.301,
+   -1.237,
+   -1.18,
+   -1.044,
+   -0.908,
+   -0.643,
+   -0.361,
+   -0.088,
+   0.207,
+   0.427,
+   0.669,
+   0.903,
+   1.059,
+   1.16,
+   1.102,
+   0.815,
+   0.454,
+   0.11,
+   -0.19,
+   -0.51,
+   -0.88,
+   -1.265,
+   -1.61,
+   -1.783,
+   -1.726,
+   -1.602,
+   -1.498,
+   -1.462,
+   -1.434,
+   -1.3,
+   -0.966,
+   -0.63,
+   -0.376,
+   -0.238,
+   -0.128,
+   0.025,
+   0.158,
+   0.35,
+   0.511,
+   0.506,
+   0.509,
+   0.452,
+   0.486,
+   0.566,
+   0.658,
+   0.867,
+   1.016,
+   1.052,
+   1.118,
+   1.185,
+   1.38
+  ],
+  "chapter_marks": [],
+  "method": "VADER word sentiment on each page's word counts (no text), 100 equal slices, smoothed, z-scored"
+ },
+ "cast": {
+  "nodes": [
+   {
+    "id": "Francis",
+    "mentions": 259,
+    "first_chapter": 1,
+    "by_chapter": [
+     25,
+     0,
+     41,
+     42,
+     26,
+     27,
+     26,
+     28,
+     20,
+     24
+    ]
+   },
+   {
+    "id": "Maurice",
+    "mentions": 140,
+    "first_chapter": 1,
+    "by_chapter": [
+     20,
+     14,
+     13,
+     17,
+     10,
+     8,
+     10,
+     29,
+     2,
+     17
+    ]
+   },
+   {
+    "id": "Cambridge",
+    "mentions": 79,
+    "first_chapter": 1,
+    "by_chapter": [
+     8,
+     5,
+     15,
+     5,
+     6,
+     16,
+     10,
+     4,
+     2,
+     8
+    ]
+   },
+   {
+    "id": "Pauling",
+    "mentions": 78,
+    "first_chapter": 1,
+    "by_chapter": [
+     6,
+     8,
+     9,
+     6,
+     2,
+     10,
+     8,
+     11,
+     4,
+     14
+    ]
+   },
+   {
+    "id": "Linus",
+    "mentions": 76,
+    "first_chapter": 1,
+    "by_chapter": [
+     6,
+     10,
+     4,
+     4,
+     0,
+     12,
+     12,
+     15,
+     2,
+     11
+    ]
+   },
+   {
+    "id": "Bragg",
+    "mentions": 60,
+    "first_chapter": 1,
+    "by_chapter": [
+     9,
+     5,
+     15,
+     5,
+     8,
+     1,
+     5,
+     3,
+     3,
+     6
+    ]
+   },
+   {
+    "id": "John",
+    "mentions": 51,
+    "first_chapter": 1,
+    "by_chapter": [
+     3,
+     4,
+     9,
+     7,
+     7,
+     8,
+     5,
+     1,
+     2,
+     5
+    ]
+   },
+   {
+    "id": "Max",
+    "mentions": 48,
+    "first_chapter": 1,
+    "by_chapter": [
+     2,
+     11,
+     9,
+     2,
+     7,
+     1,
+     7,
+     4,
+     2,
+     3
+    ]
+   },
+   {
+    "id": "Peter",
+    "mentions": 39,
+    "first_chapter": 1,
+    "by_chapter": [
+     1,
+     0,
+     0,
+     0,
+     0,
+     7,
+     12,
+     9,
+     2,
+     8
+    ]
+   },
+   {
+    "id": "Crick",
+    "mentions": 36,
+    "first_chapter": 1,
+    "by_chapter": [
+     13,
+     0,
+     6,
+     2,
+     3,
+     0,
+     3,
+     2,
+     2,
+     5
+    ]
+   },
+   {
+    "id": "London",
+    "mentions": 31,
+    "first_chapter": 1,
+    "by_chapter": [
+     5,
+     3,
+     1,
+     2,
+     3,
+     5,
+     3,
+     2,
+     0,
+     7
+    ]
+   },
+   {
+    "id": "Cavendish",
+    "mentions": 30,
+    "first_chapter": 1,
+    "by_chapter": [
+     8,
+     1,
+     4,
+     3,
+     1,
+     4,
+     1,
+     3,
+     1,
+     4
+    ]
+   }
+  ],
+  "edges": [
+   {
+    "a": "Cambridge",
+    "b": "Francis",
+    "w": 42
+   },
+   {
+    "a": "Francis",
+    "b": "Maurice",
+    "w": 39
+   },
+   {
+    "a": "Linus",
+    "b": "Pauling",
+    "w": 36
+   },
+   {
+    "a": "Francis",
+    "b": "Pauling",
+    "w": 35
+   },
+   {
+    "a": "Francis",
+    "b": "Linus",
+    "w": 29
+   },
+   {
+    "a": "Francis",
+    "b": "John",
+    "w": 27
+   },
+   {
+    "a": "Bragg",
+    "b": "Francis",
+    "w": 26
+   },
+   {
+    "a": "Francis",
+    "b": "Max",
+    "w": 23
+   },
+   {
+    "a": "Crick",
+    "b": "Francis",
+    "w": 22
+   },
+   {
+    "a": "Maurice",
+    "b": "Pauling",
+    "w": 19
+   },
+   {
+    "a": "Cambridge",
+    "b": "Pauling",
+    "w": 18
+   },
+   {
+    "a": "Cavendish",
+    "b": "Francis",
+    "w": 17
+   },
+   {
+    "a": "John",
+    "b": "Max",
+    "w": 17
+   },
+   {
+    "a": "Cambridge",
+    "b": "Max",
+    "w": 16
+   },
+   {
+    "a": "Bragg",
+    "b": "Crick",
+    "w": 15
+   },
+   {
+    "a": "Linus",
+    "b": "Maurice",
+    "w": 15
+   },
+   {
+    "a": "Francis",
+    "b": "London",
+    "w": 15
+   },
+   {
+    "a": "London",
+    "b": "Maurice",
+    "w": 15
+   },
+   {
+    "a": "Cambridge",
+    "b": "John",
+    "w": 14
+   },
+   {
+    "a": "Bragg",
+    "b": "Cambridge",
+    "w": 14
+   },
+   {
+    "a": "Pauling",
+    "b": "Peter",
+    "w": 13
+   },
+   {
+    "a": "Bragg",
+    "b": "Max",
+    "w": 13
+   },
+   {
+    "a": "Cambridge",
+    "b": "Linus",
+    "w": 13
+   },
+   {
+    "a": "Bragg",
+    "b": "Cavendish",
+    "w": 12
+   },
+   {
+    "a": "Cavendish",
+    "b": "Max",
+    "w": 11
+   },
+   {
+    "a": "Bragg",
+    "b": "John",
+    "w": 11
+   },
+   {
+    "a": "Cambridge",
+    "b": "Maurice",
+    "w": 11
+   },
+   {
+    "a": "Cambridge",
+    "b": "Crick",
+    "w": 10
+   },
+   {
+    "a": "Bragg",
+    "b": "Linus",
+    "w": 10
+   },
+   {
+    "a": "Max",
+    "b": "Pauling",
+    "w": 10
+   },
+   {
+    "a": "John",
+    "b": "Maurice",
+    "w": 10
+   },
+   {
+    "a": "Francis",
+    "b": "Peter",
+    "w": 10
+   },
+   {
+    "a": "Bragg",
+    "b": "Maurice",
+    "w": 9
+   },
+   {
+    "a": "Crick",
+    "b": "Maurice",
+    "w": 9
+   },
+   {
+    "a": "Bragg",
+    "b": "Pauling",
+    "w": 9
+   },
+   {
+    "a": "Cambridge",
+    "b": "Peter",
+    "w": 8
+   },
+   {
+    "a": "Cavendish",
+    "b": "Crick",
+    "w": 8
+   },
+   {
+    "a": "London",
+    "b": "Pauling",
+    "w": 8
+   },
+   {
+    "a": "Cambridge",
+    "b": "Cavendish",
+    "w": 8
+   },
+   {
+    "a": "Crick",
+    "b": "Max",
+    "w": 8
+   },
+   {
+    "a": "Cambridge",
+    "b": "London",
+    "w": 8
+   },
+   {
+    "a": "Maurice",
+    "b": "Max",
+    "w": 8
+   },
+   {
+    "a": "Linus",
+    "b": "Peter",
+    "w": 8
+   },
+   {
+    "a": "John",
+    "b": "Pauling",
+    "w": 7
+   },
+   {
+    "a": "Cavendish",
+    "b": "Maurice",
+    "w": 7
+   },
+   {
+    "a": "Crick",
+    "b": "Pauling",
+    "w": 7
+   },
+   {
+    "a": "Linus",
+    "b": "London",
+    "w": 7
+   },
+   {
+    "a": "Cavendish",
+    "b": "John",
+    "w": 7
+   },
+   {
+    "a": "John",
+    "b": "London",
+    "w": 7
+   },
+   {
+    "a": "Crick",
+    "b": "Linus",
+    "w": 6
+   },
+   {
+    "a": "Cavendish",
+    "b": "Pauling",
+    "w": 6
+   },
+   {
+    "a": "Bragg",
+    "b": "London",
+    "w": 6
+   },
+   {
+    "a": "Crick",
+    "b": "John",
+    "w": 6
+   },
+   {
+    "a": "London",
+    "b": "Max",
+    "w": 5
+   },
+   {
+    "a": "Linus",
+    "b": "Max",
+    "w": 5
+   },
+   {
+    "a": "Cavendish",
+    "b": "Linus",
+    "w": 4
+   },
+   {
+    "a": "Cavendish",
+    "b": "London",
+    "w": 4
+   },
+   {
+    "a": "John",
+    "b": "Linus",
+    "w": 4
+   },
+   {
+    "a": "Maurice",
+    "b": "Peter",
+    "w": 4
+   },
+   {
+    "a": "John",
+    "b": "Peter",
+    "w": 3
+   },
+   {
+    "a": "Crick",
+    "b": "London",
+    "w": 3
+   },
+   {
+    "a": "Bragg",
+    "b": "Peter",
+    "w": 3
+   },
+   {
+    "a": "Max",
+    "b": "Peter",
+    "w": 3
+   }
+  ],
+  "slices": 10,
+  "method": "The most-named proper nouns in HathiTrust's per-page word counts (can include places). Two are linked when named on the same page 3+ times. Columns are tenths of the book."
+ }
+}

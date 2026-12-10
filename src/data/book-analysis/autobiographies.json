@@ -1,0 +1,731 @@
+{
+ "slug": "autobiographies",
+ "source": {
+  "name": "HathiTrust",
+  "id": "mdp.39015000691108",
+  "title": "Autobiographies: Reveries over childhood and youth and The trembling of the veil /",
+  "url": "https://babel.hathitrust.org/cgi/pt?id=mdp.39015000691108",
+  "edition": "1927"
+ },
+ "method": "word-counts",
+ "auto": true,
+ "role": "page",
+ "label": null,
+ "words": 111702,
+ "sentences": 3880,
+ "pages": 515,
+ "hours_silent": 7.4,
+ "hours_aloud": 12.4,
+ "difficulty": {
+  "fk_grade": 12.1,
+  "words_per_sentence": 28.8,
+  "median_sentence": null,
+  "long_sentence_share": null,
+  "syllables_per_word": 1.4
+ },
+ "dialogue_share": null,
+ "generated": "2026-12-10",
+ "vocabulary": {
+  "unique_words": 9222,
+  "ttr_1000": 0.439,
+  "rare_share": 0.0312,
+  "distinctive": [
+   {
+    "w": "quarrelled",
+    "n": 12
+   },
+   {
+    "w": "poetical",
+    "n": 15
+   },
+   {
+    "w": "mantelpiece",
+    "n": 8
+   },
+   {
+    "w": "reverie",
+    "n": 11
+   },
+   {
+    "w": "schoolmaster",
+    "n": 8
+   },
+   {
+    "w": "impassioned",
+    "n": 12
+   },
+   {
+    "w": "quarrel",
+    "n": 23
+   },
+   {
+    "w": "melancholy",
+    "n": 26
+   },
+   {
+    "w": "antithesis",
+    "n": 9
+   },
+   {
+    "w": "murmur",
+    "n": 8
+   },
+   {
+    "w": "abstraction",
+    "n": 19
+   },
+   {
+    "w": "intellect",
+    "n": 29
+   },
+   {
+    "w": "boyhood",
+    "n": 11
+   },
+   {
+    "w": "perpetually",
+    "n": 12
+   },
+   {
+    "w": "indignation",
+    "n": 9
+   },
+   {
+    "w": "toil",
+    "n": 8
+   },
+   {
+    "w": "doubtless",
+    "n": 9
+   },
+   {
+    "w": "clergyman",
+    "n": 10
+   },
+   {
+    "w": "scorn",
+    "n": 8
+   },
+   {
+    "w": "contemplation",
+    "n": 8
+   },
+   {
+    "w": "timid",
+    "n": 10
+   },
+   {
+    "w": "civilisation",
+    "n": 12
+   },
+   {
+    "w": "eighteenth",
+    "n": 15
+   },
+   {
+    "w": "moths",
+    "n": 8
+   }
+  ],
+  "words_to_know": [
+   {
+    "w": "poetical",
+    "n": 15
+   },
+   {
+    "w": "quarrelled",
+    "n": 12
+   },
+   {
+    "w": "perpetually",
+    "n": 12
+   },
+   {
+    "w": "impassioned",
+    "n": 12
+   },
+   {
+    "w": "reverie",
+    "n": 11
+   },
+   {
+    "w": "boyhood",
+    "n": 11
+   },
+   {
+    "w": "timid",
+    "n": 10
+   },
+   {
+    "w": "clergyman",
+    "n": 10
+   },
+   {
+    "w": "indignation",
+    "n": 9
+   },
+   {
+    "w": "doubtless",
+    "n": 9
+   },
+   {
+    "w": "antithesis",
+    "n": 9
+   },
+   {
+    "w": "scorn",
+    "n": 8
+   },
+   {
+    "w": "schoolmaster",
+    "n": 8
+   },
+   {
+    "w": "murmur",
+    "n": 8
+   },
+   {
+    "w": "moths",
+    "n": 8
+   },
+   {
+    "w": "mantelpiece",
+    "n": 8
+   },
+   {
+    "w": "contemplation",
+    "n": 8
+   },
+   {
+    "w": "vexed",
+    "n": 7
+   },
+   {
+    "w": "thither",
+    "n": 7
+   },
+   {
+    "w": "sedentary",
+    "n": 7
+   },
+   {
+    "w": "quarrels",
+    "n": 7
+   },
+   {
+    "w": "proportioned",
+    "n": 7
+   },
+   {
+    "w": "professed",
+    "n": 7
+   },
+   {
+    "w": "phantasy",
+    "n": 7
+   },
+   {
+    "w": "mockery",
+    "n": 7
+   },
+   {
+    "w": "longed",
+    "n": 7
+   },
+   {
+    "w": "gaunt",
+    "n": 7
+   },
+   {
+    "w": "dissipation",
+    "n": 7
+   },
+   {
+    "w": "derided",
+    "n": 7
+   },
+   {
+    "w": "cavern",
+    "n": 7
+   }
+  ]
+ },
+ "arc": {
+  "points": [
+   -3.053,
+   -2.922,
+   -2.808,
+   -2.524,
+   -2.317,
+   -1.973,
+   -1.854,
+   -1.741,
+   -1.678,
+   -1.503,
+   -1.339,
+   -1.148,
+   -1.166,
+   -1.138,
+   -0.967,
+   -0.687,
+   -0.361,
+   -0.128,
+   0.051,
+   0.102,
+   0.112,
+   0.234,
+   0.355,
+   0.39,
+   0.36,
+   0.312,
+   0.414,
+   0.543,
+   0.835,
+   1.074,
+   1.188,
+   1.228,
+   1.252,
+   1.262,
+   1.249,
+   1.075,
+   0.769,
+   0.36,
+   0.071,
+   -0.193,
+   -0.31,
+   -0.391,
+   -0.304,
+   -0.25,
+   -0.128,
+   0.101,
+   0.401,
+   0.596,
+   0.752,
+   0.704,
+   0.609,
+   0.354,
+   0.183,
+   0.074,
+   0.038,
+   -0.077,
+   -0.133,
+   -0.087,
+   0.063,
+   0.222,
+   0.382,
+   0.401,
+   0.308,
+   0.084,
+   -0.092,
+   -0.296,
+   -0.505,
+   -0.721,
+   -0.858,
+   -0.913,
+   -0.852,
+   -0.632,
+   -0.329,
+   -0.038,
+   0.279,
+   0.536,
+   0.834,
+   1.033,
+   1.127,
+   1.279,
+   1.247,
+   1.104,
+   0.959,
+   0.781,
+   0.601,
+   0.326,
+   0.124,
+   0.001,
+   -0.184,
+   -0.237,
+   -0.121,
+   0.013,
+   0.164,
+   0.377,
+   0.716,
+   1.028,
+   1.204,
+   1.404,
+   1.603,
+   1.711
+  ],
+  "chapter_marks": [],
+  "method": "VADER word sentiment on each page's word counts (no text), 100 equal slices, smoothed, z-scored"
+ },
+ "cast": {
+  "nodes": [
+   {
+    "id": "Ireland",
+    "mentions": 91,
+    "first_chapter": 1,
+    "by_chapter": [
+     3,
+     4,
+     15,
+     4,
+     10,
+     29,
+     6,
+     5,
+     2,
+     13
+    ]
+   },
+   {
+    "id": "London",
+    "mentions": 77,
+    "first_chapter": 1,
+    "by_chapter": [
+     9,
+     3,
+     6,
+     3,
+     8,
+     12,
+     5,
+     10,
+     7,
+     14
+    ]
+   },
+   {
+    "id": "Dublin",
+    "mentions": 77,
+    "first_chapter": 1,
+    "by_chapter": [
+     3,
+     3,
+     12,
+     7,
+     10,
+     22,
+     3,
+     1,
+     0,
+     16
+    ]
+   },
+   {
+    "id": "Wilde",
+    "mentions": 70,
+    "first_chapter": 4,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     27,
+     2,
+     0,
+     9,
+     21,
+     9,
+     2
+    ]
+   },
+   {
+    "id": "Sligo",
+    "mentions": 64,
+    "first_chapter": 1,
+    "by_chapter": [
+     27,
+     18,
+     3,
+     3,
+     2,
+     1,
+     8,
+     0,
+     0,
+     2
+    ]
+   },
+   {
+    "id": "Johnson",
+    "mentions": 63,
+    "first_chapter": 5,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     0,
+     7,
+     1,
+     1,
+     32,
+     22,
+     0
+    ]
+   },
+   {
+    "id": "John",
+    "mentions": 41,
+    "first_chapter": 1,
+    "by_chapter": [
+     2,
+     3,
+     6,
+     2,
+     5,
+     12,
+     0,
+     1,
+     5,
+     5
+    ]
+   },
+   {
+    "id": "O'Leary",
+    "mentions": 40,
+    "first_chapter": 3,
+    "by_chapter": [
+     0,
+     0,
+     17,
+     1,
+     0,
+     15,
+     0,
+     1,
+     2,
+     4
+    ]
+   },
+   {
+    "id": "Henley",
+    "mentions": 40,
+    "first_chapter": 4,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     25,
+     2,
+     1,
+     1,
+     10,
+     1,
+     0
+    ]
+   },
+   {
+    "id": "England",
+    "mentions": 38,
+    "first_chapter": 1,
+    "by_chapter": [
+     6,
+     2,
+     4,
+     1,
+     5,
+     3,
+     1,
+     2,
+     4,
+     10
+    ]
+   },
+   {
+    "id": "Symons",
+    "mentions": 38,
+    "first_chapter": 5,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     0,
+     7,
+     0,
+     0,
+     5,
+     21,
+     5
+    ]
+   },
+   {
+    "id": "Mathers",
+    "mentions": 38,
+    "first_chapter": 5,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     0,
+     14,
+     0,
+     4,
+     0,
+     5,
+     15
+    ]
+   }
+  ],
+  "edges": [
+   {
+    "a": "Dublin",
+    "b": "London",
+    "w": 19
+   },
+   {
+    "a": "Ireland",
+    "b": "London",
+    "w": 15
+   },
+   {
+    "a": "Dublin",
+    "b": "Ireland",
+    "w": 15
+   },
+   {
+    "a": "Johnson",
+    "b": "Symons",
+    "w": 13
+   },
+   {
+    "a": "England",
+    "b": "Ireland",
+    "w": 11
+   },
+   {
+    "a": "Henley",
+    "b": "Wilde",
+    "w": 11
+   },
+   {
+    "a": "John",
+    "b": "O'Leary",
+    "w": 10
+   },
+   {
+    "a": "Dublin",
+    "b": "England",
+    "w": 9
+   },
+   {
+    "a": "Ireland",
+    "b": "John",
+    "w": 8
+   },
+   {
+    "a": "Ireland",
+    "b": "O'Leary",
+    "w": 8
+   },
+   {
+    "a": "London",
+    "b": "Sligo",
+    "w": 7
+   },
+   {
+    "a": "London",
+    "b": "Wilde",
+    "w": 6
+   },
+   {
+    "a": "John",
+    "b": "Sligo",
+    "w": 5
+   },
+   {
+    "a": "Ireland",
+    "b": "Sligo",
+    "w": 5
+   },
+   {
+    "a": "Dublin",
+    "b": "John",
+    "w": 5
+   },
+   {
+    "a": "John",
+    "b": "London",
+    "w": 5
+   },
+   {
+    "a": "London",
+    "b": "O'Leary",
+    "w": 5
+   },
+   {
+    "a": "Dublin",
+    "b": "O'Leary",
+    "w": 5
+   },
+   {
+    "a": "London",
+    "b": "Symons",
+    "w": 5
+   },
+   {
+    "a": "Dublin",
+    "b": "Sligo",
+    "w": 4
+   },
+   {
+    "a": "Henley",
+    "b": "London",
+    "w": 4
+   },
+   {
+    "a": "Johnson",
+    "b": "Wilde",
+    "w": 4
+   },
+   {
+    "a": "John",
+    "b": "Johnson",
+    "w": 4
+   },
+   {
+    "a": "Ireland",
+    "b": "Wilde",
+    "w": 4
+   },
+   {
+    "a": "Ireland",
+    "b": "Johnson",
+    "w": 4
+   },
+   {
+    "a": "Ireland",
+    "b": "Symons",
+    "w": 4
+   },
+   {
+    "a": "England",
+    "b": "London",
+    "w": 3
+   },
+   {
+    "a": "England",
+    "b": "Sligo",
+    "w": 3
+   },
+   {
+    "a": "England",
+    "b": "O'Leary",
+    "w": 3
+   },
+   {
+    "a": "Symons",
+    "b": "Wilde",
+    "w": 3
+   },
+   {
+    "a": "Johnson",
+    "b": "London",
+    "w": 3
+   },
+   {
+    "a": "England",
+    "b": "Wilde",
+    "w": 3
+   }
+  ],
+  "slices": 10,
+  "method": "The most-named proper nouns in HathiTrust's per-page word counts (can include places). Two are linked when named on the same page 3+ times. Columns are tenths of the book."
+ }
+}

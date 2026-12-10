@@ -1,0 +1,756 @@
+{
+ "slug": "the-sheltering-sky",
+ "source": {
+  "name": "HathiTrust",
+  "id": "uc1.32106007983064",
+  "title": "The sheltering sky.",
+  "url": "https://babel.hathitrust.org/cgi/pt?id=uc1.32106007983064",
+  "edition": "1949"
+ },
+ "method": "word-counts",
+ "auto": true,
+ "role": "page",
+ "label": null,
+ "words": 97992,
+ "sentences": 7740,
+ "pages": 316,
+ "hours_silent": 6.5,
+ "hours_aloud": 10.9,
+ "difficulty": {
+  "fk_grade": 5.1,
+  "words_per_sentence": 12.7,
+  "median_sentence": null,
+  "long_sentence_share": null,
+  "syllables_per_word": 1.33
+ },
+ "dialogue_share": null,
+ "generated": "2026-12-10",
+ "vocabulary": {
+  "unique_words": 7887,
+  "ttr_1000": 0.429,
+  "rare_share": 0.0301,
+  "distinctive": [
+   {
+    "w": "valises",
+    "n": 8
+   },
+   {
+    "w": "valise",
+    "n": 36
+   },
+   {
+    "w": "straightway",
+    "n": 9
+   },
+   {
+    "w": "absently",
+    "n": 10
+   },
+   {
+    "w": "unmoving",
+    "n": 8
+   },
+   {
+    "w": "murmured",
+    "n": 15
+   },
+   {
+    "w": "noisily",
+    "n": 8
+   },
+   {
+    "w": "glanced",
+    "n": 27
+   },
+   {
+    "w": "peered",
+    "n": 8
+   },
+   {
+    "w": "omens",
+    "n": 9
+   },
+   {
+    "w": "crouched",
+    "n": 8
+   },
+   {
+    "w": "cognac",
+    "n": 9
+   },
+   {
+    "w": "monsieur",
+    "n": 26
+   },
+   {
+    "w": "faintly",
+    "n": 11
+   },
+   {
+    "w": "lighted",
+    "n": 14
+   },
+   {
+    "w": "vous",
+    "n": 12
+   },
+   {
+    "w": "turban",
+    "n": 8
+   },
+   {
+    "w": "leaned",
+    "n": 22
+   },
+   {
+    "w": "awoke",
+    "n": 12
+   },
+   {
+    "w": "sighed",
+    "n": 11
+   },
+   {
+    "w": "camels",
+    "n": 16
+   },
+   {
+    "w": "whispered",
+    "n": 21
+   },
+   {
+    "w": "hesitated",
+    "n": 9
+   },
+   {
+    "w": "doorway",
+    "n": 24
+   }
+  ],
+  "words_to_know": [
+   {
+    "w": "valise",
+    "n": 36
+   },
+   {
+    "w": "glanced",
+    "n": 27
+   },
+   {
+    "w": "murmured",
+    "n": 15
+   },
+   {
+    "w": "lighted",
+    "n": 14
+   },
+   {
+    "w": "awoke",
+    "n": 12
+   },
+   {
+    "w": "sighed",
+    "n": 11
+   },
+   {
+    "w": "frowned",
+    "n": 11
+   },
+   {
+    "w": "faintly",
+    "n": 11
+   },
+   {
+    "w": "omens",
+    "n": 9
+   },
+   {
+    "w": "inert",
+    "n": 9
+   },
+   {
+    "w": "hurried",
+    "n": 9
+   },
+   {
+    "w": "hesitated",
+    "n": 9
+   },
+   {
+    "w": "franc",
+    "n": 9
+   },
+   {
+    "w": "cognac",
+    "n": 9
+   },
+   {
+    "w": "unmoving",
+    "n": 8
+   },
+   {
+    "w": "turban",
+    "n": 8
+   },
+   {
+    "w": "peered",
+    "n": 8
+   },
+   {
+    "w": "noisily",
+    "n": 8
+   },
+   {
+    "w": "furiously",
+    "n": 8
+   },
+   {
+    "w": "exclaimed",
+    "n": 8
+   },
+   {
+    "w": "crouched",
+    "n": 8
+   },
+   {
+    "w": "breathed",
+    "n": 8
+   },
+   {
+    "w": "uttered",
+    "n": 7
+   },
+   {
+    "w": "typhoid",
+    "n": 7
+   },
+   {
+    "w": "sprang",
+    "n": 7
+   },
+   {
+    "w": "smoothed",
+    "n": 7
+   },
+   {
+    "w": "porters",
+    "n": 7
+   },
+   {
+    "w": "patted",
+    "n": 7
+   },
+   {
+    "w": "panting",
+    "n": 7
+   },
+   {
+    "w": "crawled",
+    "n": 7
+   }
+  ]
+ },
+ "arc": {
+  "points": [
+   -0.481,
+   -0.446,
+   -0.365,
+   -0.33,
+   -0.33,
+   -0.237,
+   -0.154,
+   -0.001,
+   0.11,
+   0.304,
+   0.488,
+   0.589,
+   0.716,
+   0.921,
+   1.01,
+   1.085,
+   1.025,
+   0.936,
+   0.77,
+   0.658,
+   0.657,
+   0.684,
+   0.633,
+   0.731,
+   0.818,
+   0.961,
+   1.174,
+   1.351,
+   1.529,
+   1.514,
+   1.484,
+   1.545,
+   1.451,
+   1.482,
+   1.52,
+   1.446,
+   1.462,
+   1.341,
+   1.423,
+   1.454,
+   1.331,
+   1.339,
+   1.184,
+   0.997,
+   0.894,
+   0.68,
+   0.616,
+   0.476,
+   0.313,
+   0.289,
+   0.171,
+   0.109,
+   0.071,
+   0.065,
+   0.147,
+   0.042,
+   -0.097,
+   -0.181,
+   -0.316,
+   -0.452,
+   -0.588,
+   -0.747,
+   -0.997,
+   -1.286,
+   -1.447,
+   -1.646,
+   -1.728,
+   -1.783,
+   -1.705,
+   -1.61,
+   -1.472,
+   -1.263,
+   -1.028,
+   -0.728,
+   -0.291,
+   -0.039,
+   0.133,
+   0.113,
+   0.117,
+   0.046,
+   -0.031,
+   -0.128,
+   -0.389,
+   -0.684,
+   -0.964,
+   -1.171,
+   -1.237,
+   -1.454,
+   -1.497,
+   -1.557,
+   -1.607,
+   -1.493,
+   -1.447,
+   -1.293,
+   -1.161,
+   -1.114,
+   -0.957,
+   -0.905,
+   -0.834,
+   -0.732
+  ],
+  "chapter_marks": [],
+  "method": "VADER word sentiment on each page's word counts (no text), 100 equal slices, smoothed, z-scored"
+ },
+ "cast": {
+  "nodes": [
+   {
+    "id": "Port",
+    "mentions": 456,
+    "first_chapter": 1,
+    "by_chapter": [
+     68,
+     88,
+     47,
+     84,
+     52,
+     63,
+     32,
+     18,
+     4,
+     0
+    ]
+   },
+   {
+    "id": "Tunner",
+    "mentions": 188,
+    "first_chapter": 1,
+    "by_chapter": [
+     13,
+     27,
+     31,
+     39,
+     6,
+     7,
+     6,
+     37,
+     20,
+     2
+    ]
+   },
+   {
+    "id": "Belqassim",
+    "mentions": 77,
+    "first_chapter": 9,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     51,
+     26
+    ]
+   },
+   {
+    "id": "Eric",
+    "mentions": 67,
+    "first_chapter": 2,
+    "by_chapter": [
+     0,
+     20,
+     6,
+     21,
+     1,
+     0,
+     0,
+     0,
+     19,
+     0
+    ]
+   },
+   {
+    "id": "Bou",
+    "mentions": 44,
+    "first_chapter": 4,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     10,
+     16,
+     2,
+     3,
+     9,
+     3,
+     1
+    ]
+   },
+   {
+    "id": "Noura",
+    "mentions": 43,
+    "first_chapter": 4,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     10,
+     16,
+     2,
+     3,
+     9,
+     3,
+     0
+    ]
+   },
+   {
+    "id": "Lyle",
+    "mentions": 35,
+    "first_chapter": 2,
+    "by_chapter": [
+     0,
+     14,
+     5,
+     8,
+     2,
+     0,
+     0,
+     0,
+     6,
+     0
+    ]
+   },
+   {
+    "id": "Mohammed",
+    "mentions": 35,
+    "first_chapter": 4,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     20,
+     15,
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "id": "Krorfa",
+    "mentions": 30,
+    "first_chapter": 3,
+    "by_chapter": [
+     0,
+     0,
+     2,
+     19,
+     5,
+     2,
+     1,
+     0,
+     1,
+     0
+    ]
+   },
+   {
+    "id": "Moresby",
+    "mentions": 29,
+    "first_chapter": 2,
+    "by_chapter": [
+     0,
+     10,
+     2,
+     3,
+     0,
+     0,
+     0,
+     4,
+     0,
+     10
+    ]
+   },
+   {
+    "id": "Abdelkader",
+    "mentions": 27,
+    "first_chapter": 5,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     0,
+     13,
+     4,
+     0,
+     2,
+     8,
+     0
+    ]
+   },
+   {
+    "id": "Ga'a",
+    "mentions": 27,
+    "first_chapter": 5,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     0,
+     9,
+     14,
+     3,
+     1,
+     0,
+     0
+    ]
+   }
+  ],
+  "edges": [
+   {
+    "a": "Port",
+    "b": "Tunner",
+    "w": 59
+   },
+   {
+    "a": "Bou",
+    "b": "Noura",
+    "w": 31
+   },
+   {
+    "a": "Lyle",
+    "b": "Port",
+    "w": 25
+   },
+   {
+    "a": "Eric",
+    "b": "Port",
+    "w": 22
+   },
+   {
+    "a": "Eric",
+    "b": "Lyle",
+    "w": 18
+   },
+   {
+    "a": "Krorfa",
+    "b": "Port",
+    "w": 18
+   },
+   {
+    "a": "Bou",
+    "b": "Port",
+    "w": 17
+   },
+   {
+    "a": "Noura",
+    "b": "Port",
+    "w": 17
+   },
+   {
+    "a": "Bou",
+    "b": "Tunner",
+    "w": 16
+   },
+   {
+    "a": "Noura",
+    "b": "Tunner",
+    "w": 16
+   },
+   {
+    "a": "Mohammed",
+    "b": "Port",
+    "w": 13
+   },
+   {
+    "a": "Eric",
+    "b": "Tunner",
+    "w": 12
+   },
+   {
+    "a": "Lyle",
+    "b": "Tunner",
+    "w": 12
+   },
+   {
+    "a": "Moresby",
+    "b": "Port",
+    "w": 11
+   },
+   {
+    "a": "Abdelkader",
+    "b": "Port",
+    "w": 11
+   },
+   {
+    "a": "Ga'a",
+    "b": "Port",
+    "w": 10
+   },
+   {
+    "a": "Eric",
+    "b": "Moresby",
+    "w": 9
+   },
+   {
+    "a": "Krorfa",
+    "b": "Tunner",
+    "w": 9
+   },
+   {
+    "a": "Lyle",
+    "b": "Moresby",
+    "w": 8
+   },
+   {
+    "a": "Bou",
+    "b": "Krorfa",
+    "w": 7
+   },
+   {
+    "a": "Krorfa",
+    "b": "Noura",
+    "w": 7
+   },
+   {
+    "a": "Abdelkader",
+    "b": "Bou",
+    "w": 7
+   },
+   {
+    "a": "Abdelkader",
+    "b": "Noura",
+    "w": 7
+   },
+   {
+    "a": "Abdelkader",
+    "b": "Tunner",
+    "w": 6
+   },
+   {
+    "a": "Krorfa",
+    "b": "Lyle",
+    "w": 5
+   },
+   {
+    "a": "Bou",
+    "b": "Lyle",
+    "w": 5
+   },
+   {
+    "a": "Lyle",
+    "b": "Noura",
+    "w": 5
+   },
+   {
+    "a": "Abdelkader",
+    "b": "Lyle",
+    "w": 5
+   },
+   {
+    "a": "Moresby",
+    "b": "Tunner",
+    "w": 4
+   },
+   {
+    "a": "Bou",
+    "b": "Eric",
+    "w": 4
+   },
+   {
+    "a": "Eric",
+    "b": "Noura",
+    "w": 4
+   },
+   {
+    "a": "Krorfa",
+    "b": "Mohammed",
+    "w": 4
+   },
+   {
+    "a": "Ga'a",
+    "b": "Tunner",
+    "w": 4
+   },
+   {
+    "a": "Abdelkader",
+    "b": "Eric",
+    "w": 4
+   },
+   {
+    "a": "Eric",
+    "b": "Krorfa",
+    "w": 3
+   },
+   {
+    "a": "Mohammed",
+    "b": "Tunner",
+    "w": 3
+   },
+   {
+    "a": "Abdelkader",
+    "b": "Krorfa",
+    "w": 3
+   }
+  ],
+  "slices": 10,
+  "method": "The most-named proper nouns in HathiTrust's per-page word counts (can include places). Two are linked when named on the same page 3+ times. Columns are tenths of the book."
+ }
+}

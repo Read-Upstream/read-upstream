@@ -1,0 +1,816 @@
+{
+ "slug": "silver-sword",
+ "source": {
+  "name": "HathiTrust",
+  "id": "mdp.39076001749501",
+  "title": "The silver sword /",
+  "url": "https://babel.hathitrust.org/cgi/pt?id=mdp.39076001749501",
+  "edition": "1965"
+ },
+ "method": "word-counts",
+ "auto": true,
+ "role": "page",
+ "label": null,
+ "words": 40441,
+ "sentences": 3472,
+ "pages": 180,
+ "hours_silent": 2.7,
+ "hours_aloud": 4.5,
+ "difficulty": {
+  "fk_grade": 3.9,
+  "words_per_sentence": 11.6,
+  "median_sentence": null,
+  "long_sentence_share": null,
+  "syllables_per_word": 1.27
+ },
+ "dialogue_share": null,
+ "generated": "2026-12-10",
+ "vocabulary": {
+  "unique_words": 4497,
+  "ttr_1000": 0.41,
+  "rare_share": 0.0261,
+  "distinctive": [
+   {
+    "w": "lorries",
+    "n": 11
+   },
+   {
+    "w": "clung",
+    "n": 11
+   },
+   {
+    "w": "dazed",
+    "n": 8
+   },
+   {
+    "w": "canoe",
+    "n": 18
+   },
+   {
+    "w": "lorry",
+    "n": 9
+   },
+   {
+    "w": "huts",
+    "n": 9
+   },
+   {
+    "w": "rubble",
+    "n": 13
+   },
+   {
+    "w": "cellar",
+    "n": 17
+   },
+   {
+    "w": "flung",
+    "n": 9
+   },
+   {
+    "w": "crates",
+    "n": 8
+   },
+   {
+    "w": "troopers",
+    "n": 8
+   },
+   {
+    "w": "farmer",
+    "n": 51
+   },
+   {
+    "w": "wooded",
+    "n": 8
+   },
+   {
+    "w": "shouted",
+    "n": 20
+   },
+   {
+    "w": "paddle",
+    "n": 10
+   },
+   {
+    "w": "blankets",
+    "n": 15
+   },
+   {
+    "w": "coughing",
+    "n": 8
+   },
+   {
+    "w": "jeep",
+    "n": 13
+   },
+   {
+    "w": "chimney",
+    "n": 8
+   },
+   {
+    "w": "fetch",
+    "n": 9
+   },
+   {
+    "w": "attic",
+    "n": 8
+   },
+   {
+    "w": "mattress",
+    "n": 8
+   },
+   {
+    "w": "sword",
+    "n": 40
+   },
+   {
+    "w": "vanished",
+    "n": 8
+   }
+  ],
+  "words_to_know": [
+   {
+    "w": "lorries",
+    "n": 11
+   },
+   {
+    "w": "clung",
+    "n": 11
+   },
+   {
+    "w": "lorry",
+    "n": 9
+   },
+   {
+    "w": "dazed",
+    "n": 8
+   },
+   {
+    "w": "crates",
+    "n": 8
+   },
+   {
+    "w": "canoes",
+    "n": 7
+   },
+   {
+    "w": "tarpaulin",
+    "n": 6
+   },
+   {
+    "w": "sentry",
+    "n": 6
+   },
+   {
+    "w": "scraped",
+    "n": 6
+   },
+   {
+    "w": "hurried",
+    "n": 6
+   },
+   {
+    "w": "chimpanzee",
+    "n": 6
+   },
+   {
+    "w": "chimp",
+    "n": 6
+   },
+   {
+    "w": "sprang",
+    "n": 5
+   },
+   {
+    "w": "ragged",
+    "n": 5
+   },
+   {
+    "w": "pinched",
+    "n": 5
+   },
+   {
+    "w": "paddles",
+    "n": 5
+   },
+   {
+    "w": "mantelpiece",
+    "n": 5
+   },
+   {
+    "w": "hyena",
+    "n": 5
+   },
+   {
+    "w": "clapped",
+    "n": 5
+   },
+   {
+    "w": "westwards",
+    "n": 4
+   },
+   {
+    "w": "tattered",
+    "n": 4
+   },
+   {
+    "w": "seater",
+    "n": 4
+   },
+   {
+    "w": "scrum",
+    "n": 4
+   },
+   {
+    "w": "prong",
+    "n": 4
+   },
+   {
+    "w": "peered",
+    "n": 4
+   },
+   {
+    "w": "pebbles",
+    "n": 4
+   },
+   {
+    "w": "mended",
+    "n": 4
+   },
+   {
+    "w": "leapt",
+    "n": 4
+   },
+   {
+    "w": "headland",
+    "n": 4
+   },
+   {
+    "w": "handkerchief",
+    "n": 4
+   }
+  ]
+ },
+ "arc": {
+  "points": [
+   -2.258,
+   -2.162,
+   -2.029,
+   -1.907,
+   -1.768,
+   -1.56,
+   -1.436,
+   -1.182,
+   -0.927,
+   -0.793,
+   -0.787,
+   -0.872,
+   -0.948,
+   -1.023,
+   -1.085,
+   -1.083,
+   -1.261,
+   -1.455,
+   -1.366,
+   -1.209,
+   -0.978,
+   -0.693,
+   -0.527,
+   -0.314,
+   -0.16,
+   0.134,
+   0.437,
+   0.571,
+   0.717,
+   0.817,
+   0.754,
+   0.815,
+   0.69,
+   0.657,
+   0.589,
+   0.578,
+   0.515,
+   0.361,
+   0.235,
+   0.189,
+   0.113,
+   0.206,
+   0.226,
+   0.202,
+   0.123,
+   0.12,
+   0.204,
+   0.254,
+   0.205,
+   0.11,
+   -0.111,
+   -0.366,
+   -0.696,
+   -0.977,
+   -1.29,
+   -1.52,
+   -1.685,
+   -1.718,
+   -1.61,
+   -1.381,
+   -1.067,
+   -0.554,
+   -0.099,
+   0.405,
+   0.772,
+   1.062,
+   1.367,
+   1.494,
+   1.548,
+   1.591,
+   1.555,
+   1.568,
+   1.43,
+   1.298,
+   1.174,
+   0.989,
+   0.819,
+   0.725,
+   0.608,
+   0.441,
+   0.251,
+   0.226,
+   0.324,
+   0.46,
+   0.562,
+   0.743,
+   0.77,
+   0.814,
+   0.856,
+   0.888,
+   0.901,
+   0.794,
+   0.675,
+   0.69,
+   0.638,
+   0.823,
+   0.842,
+   0.903,
+   0.987,
+   1.041
+  ],
+  "chapter_marks": [],
+  "method": "VADER word sentiment on each page's word counts (no text), 100 equal slices, smoothed, z-scored"
+ },
+ "cast": {
+  "nodes": [
+   {
+    "id": "Ruth",
+    "mentions": 290,
+    "first_chapter": 1,
+    "by_chapter": [
+     2,
+     16,
+     49,
+     47,
+     12,
+     33,
+     19,
+     30,
+     46,
+     36
+    ]
+   },
+   {
+    "id": "Jan",
+    "mentions": 237,
+    "first_chapter": 2,
+    "by_chapter": [
+     0,
+     5,
+     10,
+     37,
+     30,
+     53,
+     25,
+     22,
+     28,
+     27
+    ]
+   },
+   {
+    "id": "Edek",
+    "mentions": 211,
+    "first_chapter": 1,
+    "by_chapter": [
+     1,
+     22,
+     13,
+     19,
+     15,
+     33,
+     36,
+     23,
+     24,
+     25
+    ]
+   },
+   {
+    "id": "Bronia",
+    "mentions": 148,
+    "first_chapter": 1,
+    "by_chapter": [
+     1,
+     19,
+     16,
+     21,
+     9,
+     10,
+     13,
+     22,
+     21,
+     16
+    ]
+   },
+   {
+    "id": "Joseph",
+    "mentions": 105,
+    "first_chapter": 1,
+    "by_chapter": [
+     45,
+     42,
+     0,
+     3,
+     0,
+     0,
+     2,
+     0,
+     2,
+     11
+    ]
+   },
+   {
+    "id": "Switzerland",
+    "mentions": 35,
+    "first_chapter": 2,
+    "by_chapter": [
+     0,
+     4,
+     0,
+     6,
+     6,
+     2,
+     3,
+     4,
+     9,
+     1
+    ]
+   },
+   {
+    "id": "Ivan",
+    "mentions": 35,
+    "first_chapter": 3,
+    "by_chapter": [
+     0,
+     0,
+     15,
+     19,
+     0,
+     0,
+     0,
+     0,
+     0,
+     1
+    ]
+   },
+   {
+    "id": "Warsaw",
+    "mentions": 32,
+    "first_chapter": 1,
+    "by_chapter": [
+     3,
+     4,
+     11,
+     3,
+     4,
+     0,
+     3,
+     1,
+     1,
+     2
+    ]
+   },
+   {
+    "id": "Ludwig",
+    "mentions": 29,
+    "first_chapter": 7,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     4,
+     10,
+     7,
+     8
+    ]
+   },
+   {
+    "id": "Joe",
+    "mentions": 28,
+    "first_chapter": 9,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     28,
+     0
+    ]
+   },
+   {
+    "id": "Wolff",
+    "mentions": 26,
+    "first_chapter": 7,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     14,
+     4,
+     7,
+     1
+    ]
+   },
+   {
+    "id": "Jimpy",
+    "mentions": 22,
+    "first_chapter": 3,
+    "by_chapter": [
+     0,
+     0,
+     9,
+     11,
+     0,
+     1,
+     0,
+     0,
+     0,
+     1
+    ]
+   }
+  ],
+  "edges": [
+   {
+    "a": "Edek",
+    "b": "Ruth",
+    "w": 81
+   },
+   {
+    "a": "Bronia",
+    "b": "Ruth",
+    "w": 77
+   },
+   {
+    "a": "Jan",
+    "b": "Ruth",
+    "w": 75
+   },
+   {
+    "a": "Bronia",
+    "b": "Edek",
+    "w": 62
+   },
+   {
+    "a": "Edek",
+    "b": "Jan",
+    "w": 58
+   },
+   {
+    "a": "Bronia",
+    "b": "Jan",
+    "w": 54
+   },
+   {
+    "a": "Ruth",
+    "b": "Switzerland",
+    "w": 23
+   },
+   {
+    "a": "Ruth",
+    "b": "Warsaw",
+    "w": 20
+   },
+   {
+    "a": "Edek",
+    "b": "Switzerland",
+    "w": 19
+   },
+   {
+    "a": "Jan",
+    "b": "Ludwig",
+    "w": 19
+   },
+   {
+    "a": "Edek",
+    "b": "Warsaw",
+    "w": 17
+   },
+   {
+    "a": "Bronia",
+    "b": "Switzerland",
+    "w": 17
+   },
+   {
+    "a": "Ludwig",
+    "b": "Ruth",
+    "w": 17
+   },
+   {
+    "a": "Jan",
+    "b": "Switzerland",
+    "w": 16
+   },
+   {
+    "a": "Bronia",
+    "b": "Warsaw",
+    "w": 15
+   },
+   {
+    "a": "Jimpy",
+    "b": "Ruth",
+    "w": 14
+   },
+   {
+    "a": "Bronia",
+    "b": "Ludwig",
+    "w": 14
+   },
+   {
+    "a": "Ruth",
+    "b": "Wolff",
+    "w": 13
+   },
+   {
+    "a": "Joseph",
+    "b": "Ruth",
+    "w": 12
+   },
+   {
+    "a": "Jan",
+    "b": "Wolff",
+    "w": 12
+   },
+   {
+    "a": "Edek",
+    "b": "Wolff",
+    "w": 12
+   },
+   {
+    "a": "Edek",
+    "b": "Ludwig",
+    "w": 12
+   },
+   {
+    "a": "Jan",
+    "b": "Joseph",
+    "w": 11
+   },
+   {
+    "a": "Jan",
+    "b": "Warsaw",
+    "w": 11
+   },
+   {
+    "a": "Jan",
+    "b": "Jimpy",
+    "w": 11
+   },
+   {
+    "a": "Ivan",
+    "b": "Ruth",
+    "w": 11
+   },
+   {
+    "a": "Edek",
+    "b": "Joseph",
+    "w": 10
+   },
+   {
+    "a": "Bronia",
+    "b": "Wolff",
+    "w": 10
+   },
+   {
+    "a": "Bronia",
+    "b": "Jimpy",
+    "w": 9
+   },
+   {
+    "a": "Ivan",
+    "b": "Jan",
+    "w": 9
+   },
+   {
+    "a": "Joseph",
+    "b": "Warsaw",
+    "w": 8
+   },
+   {
+    "a": "Bronia",
+    "b": "Joseph",
+    "w": 7
+   },
+   {
+    "a": "Ludwig",
+    "b": "Wolff",
+    "w": 7
+   },
+   {
+    "a": "Ivan",
+    "b": "Jimpy",
+    "w": 6
+   },
+   {
+    "a": "Switzerland",
+    "b": "Warsaw",
+    "w": 6
+   },
+   {
+    "a": "Joe",
+    "b": "Ruth",
+    "w": 6
+   },
+   {
+    "a": "Joseph",
+    "b": "Switzerland",
+    "w": 5
+   },
+   {
+    "a": "Edek",
+    "b": "Ivan",
+    "w": 5
+   },
+   {
+    "a": "Bronia",
+    "b": "Ivan",
+    "w": 5
+   },
+   {
+    "a": "Edek",
+    "b": "Jimpy",
+    "w": 5
+   },
+   {
+    "a": "Bronia",
+    "b": "Joe",
+    "w": 5
+   },
+   {
+    "a": "Jimpy",
+    "b": "Warsaw",
+    "w": 4
+   },
+   {
+    "a": "Ivan",
+    "b": "Warsaw",
+    "w": 4
+   },
+   {
+    "a": "Switzerland",
+    "b": "Wolff",
+    "w": 4
+   },
+   {
+    "a": "Warsaw",
+    "b": "Wolff",
+    "w": 3
+   },
+   {
+    "a": "Joseph",
+    "b": "Wolff",
+    "w": 3
+   },
+   {
+    "a": "Edek",
+    "b": "Joe",
+    "w": 3
+   },
+   {
+    "a": "Joe",
+    "b": "Switzerland",
+    "w": 3
+   },
+   {
+    "a": "Jan",
+    "b": "Joe",
+    "w": 3
+   }
+  ],
+  "slices": 10,
+  "method": "The most-named proper nouns in HathiTrust's per-page word counts (can include places). Two are linked when named on the same page 3+ times. Columns are tenths of the book."
+ }
+}

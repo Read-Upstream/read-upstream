@@ -1,0 +1,440 @@
+{
+ "slug": "the-road-not-taken",
+ "source": {
+  "name": "HathiTrust",
+  "id": "mdp.39015000556756",
+  "title": "The road not taken; an introduction to Robert Frost /",
+  "url": "https://babel.hathitrust.org/cgi/pt?id=mdp.39015000556756",
+  "edition": "1951"
+ },
+ "method": "word-counts",
+ "auto": true,
+ "role": "page",
+ "label": null,
+ "words": 58480,
+ "sentences": 3691,
+ "pages": 313,
+ "hours_silent": 3.9,
+ "hours_aloud": 6.5,
+ "difficulty": {
+  "fk_grade": 5.7,
+  "words_per_sentence": 15.8,
+  "median_sentence": null,
+  "long_sentence_share": null,
+  "syllables_per_word": 1.28
+ },
+ "dialogue_share": null,
+ "generated": "2026-12-10",
+ "vocabulary": {
+  "unique_words": 6857,
+  "ttr_1000": 0.433,
+  "rare_share": 0.0285,
+  "distinctive": [
+   {
+    "w": "birches",
+    "n": 15
+   },
+   {
+    "w": "grindstone",
+    "n": 10
+   },
+   {
+    "w": "boughs",
+    "n": 9
+   },
+   {
+    "w": "scythe",
+    "n": 10
+   },
+   {
+    "w": "tidings",
+    "n": 9
+   },
+   {
+    "w": "brook",
+    "n": 47
+   },
+   {
+    "w": "pasture",
+    "n": 17
+   },
+   {
+    "w": "chimney",
+    "n": 20
+   },
+   {
+    "w": "poet",
+    "n": 90
+   },
+   {
+    "w": "birch",
+    "n": 17
+   },
+   {
+    "w": "collars",
+    "n": 8
+   },
+   {
+    "w": "poems",
+    "n": 66
+   },
+   {
+    "w": "poem",
+    "n": 86
+   },
+   {
+    "w": "cellar",
+    "n": 18
+   },
+   {
+    "w": "lantern",
+    "n": 15
+   },
+   {
+    "w": "orchard",
+    "n": 13
+   },
+   {
+    "w": "grapes",
+    "n": 16
+   },
+   {
+    "w": "berries",
+    "n": 11
+   },
+   {
+    "w": "attic",
+    "n": 11
+   },
+   {
+    "w": "impulse",
+    "n": 11
+   },
+   {
+    "w": "poetry",
+    "n": 52
+   },
+   {
+    "w": "breeze",
+    "n": 14
+   },
+   {
+    "w": "barn",
+    "n": 18
+   },
+   {
+    "w": "stove",
+    "n": 9
+   }
+  ],
+  "words_to_know": [
+   {
+    "w": "birches",
+    "n": 15
+   },
+   {
+    "w": "scythe",
+    "n": 10
+   },
+   {
+    "w": "grindstone",
+    "n": 10
+   },
+   {
+    "w": "tidings",
+    "n": 9
+   },
+   {
+    "w": "boughs",
+    "n": 9
+   },
+   {
+    "w": "collars",
+    "n": 8
+   },
+   {
+    "w": "woodchuck",
+    "n": 6
+   },
+   {
+    "w": "versed",
+    "n": 6
+   },
+   {
+    "w": "bridegroom",
+    "n": 6
+   },
+   {
+    "w": "naught",
+    "n": 5
+   },
+   {
+    "w": "lingers",
+    "n": 5
+   },
+   {
+    "w": "darkly",
+    "n": 5
+   },
+   {
+    "w": "conversational",
+    "n": 5
+   },
+   {
+    "w": "withered",
+    "n": 4
+   },
+   {
+    "w": "whimsical",
+    "n": 4
+   },
+   {
+    "w": "unsatisfied",
+    "n": 4
+   },
+   {
+    "w": "twinkle",
+    "n": 4
+   },
+   {
+    "w": "thrush",
+    "n": 4
+   },
+   {
+    "w": "tenderness",
+    "n": 4
+   },
+   {
+    "w": "sways",
+    "n": 4
+   },
+   {
+    "w": "sunken",
+    "n": 4
+   },
+   {
+    "w": "stung",
+    "n": 4
+   },
+   {
+    "w": "stanzas",
+    "n": 4
+   },
+   {
+    "w": "shrewdly",
+    "n": 4
+   },
+   {
+    "w": "shrewd",
+    "n": 4
+   },
+   {
+    "w": "sakes",
+    "n": 4
+   },
+   {
+    "w": "realist",
+    "n": 4
+   },
+   {
+    "w": "misunderstand",
+    "n": 4
+   },
+   {
+    "w": "hushed",
+    "n": 4
+   },
+   {
+    "w": "headboard",
+    "n": 4
+   }
+  ]
+ },
+ "arc": {
+  "points": [
+   1.253,
+   1.303,
+   1.4,
+   1.419,
+   1.507,
+   1.623,
+   1.812,
+   1.934,
+   1.992,
+   1.902,
+   1.752,
+   1.533,
+   1.38,
+   1.075,
+   0.723,
+   0.309,
+   -0.109,
+   -0.486,
+   -0.783,
+   -0.932,
+   -1.073,
+   -1.318,
+   -1.504,
+   -1.638,
+   -1.701,
+   -1.641,
+   -1.565,
+   -1.517,
+   -1.511,
+   -1.458,
+   -1.222,
+   -0.932,
+   -0.659,
+   -0.486,
+   -0.424,
+   -0.343,
+   -0.24,
+   -0.14,
+   -0.138,
+   -0.182,
+   -0.28,
+   -0.334,
+   -0.252,
+   -0.1,
+   0.003,
+   0.134,
+   0.253,
+   0.474,
+   0.651,
+   0.897,
+   1.074,
+   1.135,
+   1.135,
+   1.173,
+   1.205,
+   1.255,
+   1.236,
+   1.138,
+   0.988,
+   0.868,
+   0.671,
+   0.434,
+   0.111,
+   -0.249,
+   -0.618,
+   -0.903,
+   -1.065,
+   -1.247,
+   -1.426,
+   -1.435,
+   -1.279,
+   -1.052,
+   -0.84,
+   -0.618,
+   -0.49,
+   -0.384,
+   -0.287,
+   -0.178,
+   -0.089,
+   -0.159,
+   -0.226,
+   -0.26,
+   -0.329,
+   -0.383,
+   -0.527,
+   -0.625,
+   -0.734,
+   -0.839,
+   -0.854,
+   -0.791,
+   -0.681,
+   -0.538,
+   -0.355,
+   -0.042,
+   0.24,
+   0.561,
+   0.745,
+   0.94,
+   1.069,
+   1.166
+  ],
+  "chapter_marks": [],
+  "method": "VADER word sentiment on each page's word counts (no text), 100 equal slices, smoothed, z-scored"
+ },
+ "cast": {
+  "nodes": [
+   {
+    "id": "Paul",
+    "mentions": 42,
+    "first_chapter": 2,
+    "by_chapter": [
+     0,
+     2,
+     38,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     2
+    ]
+   },
+   {
+    "id": "Robert",
+    "mentions": 38,
+    "first_chapter": 1,
+    "by_chapter": [
+     21,
+     2,
+     2,
+     0,
+     3,
+     1,
+     3,
+     1,
+     3,
+     2
+    ]
+   },
+   {
+    "id": "John",
+    "mentions": 23,
+    "first_chapter": 4,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     12,
+     7,
+     3,
+     0,
+     0,
+     1,
+     0
+    ]
+   },
+   {
+    "id": "England",
+    "mentions": 17,
+    "first_chapter": 1,
+    "by_chapter": [
+     12,
+     1,
+     0,
+     0,
+     0,
+     1,
+     1,
+     1,
+     0,
+     1
+    ]
+   }
+  ],
+  "edges": [
+   {
+    "a": "England",
+    "b": "Robert",
+    "w": 8
+   }
+  ],
+  "slices": 10,
+  "method": "The most-named proper nouns in HathiTrust's per-page word counts (can include places). Two are linked when named on the same page 3+ times. Columns are tenths of the book."
+ }
+}

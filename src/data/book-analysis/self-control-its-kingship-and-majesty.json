@@ -1,0 +1,516 @@
+{
+ "slug": "self-control-its-kingship-and-majesty",
+ "source": {
+  "name": "Project Gutenberg",
+  "id": 51469,
+  "title": "Self-Control, Its Kingship and Majesty",
+  "url": "https://www.gutenberg.org/ebooks/51469"
+ },
+ "method": "full-text",
+ "auto": true,
+ "role": "page",
+ "label": null,
+ "words": 24033,
+ "sentences": 1102,
+ "hours_silent": 1.6,
+ "hours_aloud": 2.7,
+ "difficulty": {
+  "fk_grade": 10.0,
+  "words_per_sentence": 21.8,
+  "median_sentence": 19.0,
+  "long_sentence_share": 0.086,
+  "syllables_per_word": 1.44
+ },
+ "sentence_hist": [
+  0.02,
+  0.1443,
+  0.2123,
+  0.1679,
+  0.1397,
+  0.1207,
+  0.1152,
+  0.0499,
+  0.0299
+ ],
+ "dialogue_share": 0.052,
+ "generated": "2026-12-10",
+ "vocabulary": {
+  "unique_words": 3995,
+  "ttr_1000": 0.428,
+  "rare_share": 0.0313,
+  "distinctive": [
+   {
+    "w": "calmness",
+    "n": 27
+   },
+   {
+    "w": "sorrows",
+    "n": 21
+   },
+   {
+    "w": "wondrous",
+    "n": 15
+   },
+   {
+    "w": "sorrow",
+    "n": 31
+   },
+   {
+    "w": "simplicity",
+    "n": 28
+   },
+   {
+    "w": "folly",
+    "n": 9
+   },
+   {
+    "w": "reliant",
+    "n": 9
+   },
+   {
+    "w": "reliance",
+    "n": 18
+   },
+   {
+    "w": "syndicate",
+    "n": 9
+   },
+   {
+    "w": "ideals",
+    "n": 11
+   },
+   {
+    "w": "happiness",
+    "n": 50
+   },
+   {
+    "w": "failures",
+    "n": 15
+   },
+   {
+    "w": "mere",
+    "n": 20
+   },
+   {
+    "w": "envy",
+    "n": 10
+   },
+   {
+    "w": "possibilities",
+    "n": 18
+   },
+   {
+    "w": "revelation",
+    "n": 11
+   },
+   {
+    "w": "conscience",
+    "n": 11
+   },
+   {
+    "w": "harmony",
+    "n": 14
+   },
+   {
+    "w": "weakness",
+    "n": 16
+   },
+   {
+    "w": "sympathy",
+    "n": 8
+   },
+   {
+    "w": "failure",
+    "n": 41
+   },
+   {
+    "w": "duties",
+    "n": 16
+   },
+   {
+    "w": "duty",
+    "n": 39
+   },
+   {
+    "w": "divine",
+    "n": 13
+   }
+  ],
+  "words_to_know": [
+   {
+    "w": "calmness",
+    "n": 27
+   },
+   {
+    "w": "sorrows",
+    "n": 21
+   },
+   {
+    "w": "wondrous",
+    "n": 15
+   },
+   {
+    "w": "bravely",
+    "n": 7
+   },
+   {
+    "w": "truer",
+    "n": 6
+   },
+   {
+    "w": "finality",
+    "n": 6
+   },
+   {
+    "w": "unselfish",
+    "n": 5
+   },
+   {
+    "w": "radiate",
+    "n": 5
+   },
+   {
+    "w": "natures",
+    "n": 5
+   },
+   {
+    "w": "inferiority",
+    "n": 5
+   },
+   {
+    "w": "attainment",
+    "n": 5
+   },
+   {
+    "w": "weakens",
+    "n": 4
+   },
+   {
+    "w": "undaunted",
+    "n": 4
+   },
+   {
+    "w": "trifles",
+    "n": 4
+   },
+   {
+    "w": "trifle",
+    "n": 4
+   },
+   {
+    "w": "nothingness",
+    "n": 4
+   },
+   {
+    "w": "nobler",
+    "n": 4
+   },
+   {
+    "w": "naught",
+    "n": 4
+   },
+   {
+    "w": "morbid",
+    "n": 4
+   },
+   {
+    "w": "latent",
+    "n": 4
+   },
+   {
+    "w": "individuality",
+    "n": 4
+   },
+   {
+    "w": "dyspepsia",
+    "n": 4
+   },
+   {
+    "w": "cynic",
+    "n": 4
+   },
+   {
+    "w": "untiring",
+    "n": 3
+   },
+   {
+    "w": "unconsciously",
+    "n": 3
+   },
+   {
+    "w": "trifling",
+    "n": 3
+   },
+   {
+    "w": "transmute",
+    "n": 3
+   },
+   {
+    "w": "temptations",
+    "n": 3
+   },
+   {
+    "w": "scourge",
+    "n": 3
+   },
+   {
+    "w": "reputations",
+    "n": 3
+   }
+  ]
+ },
+ "chapters": [
+  {
+   "n": 1,
+   "label": "I",
+   "title": "The Kingship _of_ Self-Control",
+   "words": 1363,
+   "aloud_min": 9,
+   "silent_min": 5
+  },
+  {
+   "n": 2,
+   "label": "II",
+   "title": "The Crimes _of the_ Tongue",
+   "words": 1186,
+   "aloud_min": 8,
+   "silent_min": 5
+  },
+  {
+   "n": 3,
+   "label": "III",
+   "title": "The Red Tape _of_ Duty",
+   "words": 1353,
+   "aloud_min": 9,
+   "silent_min": 5
+  },
+  {
+   "n": 4,
+   "label": "IV",
+   "title": "The Supreme Charity _of the_ World",
+   "words": 1409,
+   "aloud_min": 9,
+   "silent_min": 6
+  },
+  {
+   "n": 5,
+   "label": "V",
+   "title": "Worry, _the_ Great American Disease",
+   "words": 1343,
+   "aloud_min": 9,
+   "silent_min": 5
+  },
+  {
+   "n": 6,
+   "label": "VI",
+   "title": "The Greatness _of_ Simplicity",
+   "words": 1388,
+   "aloud_min": 9,
+   "silent_min": 6
+  },
+  {
+   "n": 7,
+   "label": "VII",
+   "title": "Living Life Over Again",
+   "words": 1474,
+   "aloud_min": 10,
+   "silent_min": 6
+  },
+  {
+   "n": 8,
+   "label": "VIII",
+   "title": "Syndicating Our Sorrows",
+   "words": 1464,
+   "aloud_min": 10,
+   "silent_min": 6
+  },
+  {
+   "n": 9,
+   "label": "IX",
+   "title": "The Revelations _of_ Reserve Power",
+   "words": 1431,
+   "aloud_min": 10,
+   "silent_min": 6
+  },
+  {
+   "n": 10,
+   "label": "X",
+   "title": "The Majesty _of_ Calmness",
+   "words": 1230,
+   "aloud_min": 8,
+   "silent_min": 5
+  },
+  {
+   "n": 11,
+   "label": "XI",
+   "title": "Hurry, _the_ Scourge _of_ America",
+   "words": 1373,
+   "aloud_min": 9,
+   "silent_min": 5
+  },
+  {
+   "n": 12,
+   "label": "XII",
+   "title": "The Power _of_ Personal Influence",
+   "words": 1348,
+   "aloud_min": 9,
+   "silent_min": 5
+  },
+  {
+   "n": 13,
+   "label": "XIII",
+   "title": "The Dignity _of_ Self-Reliance",
+   "words": 1658,
+   "aloud_min": 11,
+   "silent_min": 7
+  },
+  {
+   "n": 14,
+   "label": "XIV",
+   "title": "Failure _as a_ Success",
+   "words": 1757,
+   "aloud_min": 12,
+   "silent_min": 7
+  },
+  {
+   "n": 15,
+   "label": "XV",
+   "title": "Doing Our Best _at_ All Times",
+   "words": 2228,
+   "aloud_min": 15,
+   "silent_min": 9
+  },
+  {
+   "n": 16,
+   "label": "XVI",
+   "title": "The Royal Road _to_ Happiness",
+   "words": 2028,
+   "aloud_min": 14,
+   "silent_min": 8
+  }
+ ],
+ "first_line": "Man has two creators,—his God and himself.",
+ "arc": {
+  "points": [
+   -1.095,
+   -1.215,
+   -1.322,
+   -1.439,
+   -1.486,
+   -1.68,
+   -1.721,
+   -1.524,
+   -1.255,
+   -0.941,
+   -0.598,
+   -0.259,
+   0.129,
+   0.432,
+   0.65,
+   0.722,
+   0.586,
+   0.296,
+   -0.057,
+   -0.424,
+   -0.724,
+   -1.04,
+   -1.297,
+   -1.443,
+   -1.498,
+   -1.472,
+   -1.337,
+   -1.183,
+   -1.019,
+   -0.892,
+   -0.76,
+   -0.667,
+   -0.619,
+   -0.628,
+   -0.665,
+   -0.723,
+   -0.777,
+   -0.843,
+   -0.95,
+   -1.064,
+   -1.147,
+   -1.205,
+   -1.191,
+   -1.105,
+   -0.999,
+   -0.852,
+   -0.725,
+   -0.537,
+   -0.291,
+   -0.058,
+   0.175,
+   0.361,
+   0.476,
+   0.568,
+   0.596,
+   0.703,
+   0.745,
+   0.704,
+   0.683,
+   0.62,
+   0.541,
+   0.506,
+   0.436,
+   0.388,
+   0.26,
+   0.186,
+   0.14,
+   0.073,
+   0.049,
+   0.075,
+   0.004,
+   0.003,
+   0.028,
+   0.11,
+   0.175,
+   0.223,
+   0.307,
+   0.386,
+   0.443,
+   0.647,
+   0.819,
+   0.974,
+   1.089,
+   1.224,
+   1.398,
+   1.534,
+   1.635,
+   1.729,
+   1.71,
+   1.696,
+   1.678,
+   1.685,
+   1.665,
+   1.592,
+   1.53,
+   1.49,
+   1.459,
+   1.465,
+   1.465,
+   1.462
+  ],
+  "chapter_marks": [
+   0.0,
+   5.67,
+   10.61,
+   16.24,
+   22.1,
+   27.69,
+   33.46,
+   39.6,
+   45.69,
+   51.64,
+   56.76,
+   62.47,
+   68.08,
+   74.98,
+   82.29,
+   91.56
+  ],
+  "method": "VADER sentence sentiment, 100 equal slices, smoothed, z-scored"
+ }
+}

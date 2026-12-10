@@ -1,0 +1,811 @@
+{
+ "slug": "the-man-without-qualities",
+ "source": {
+  "name": "HathiTrust",
+  "id": "mdp.39015005293272",
+  "title": "The man without qualities /",
+  "url": "https://babel.hathitrust.org/cgi/pt?id=mdp.39015005293272",
+  "edition": "1960"
+ },
+ "method": "word-counts",
+ "auto": true,
+ "role": "page",
+ "label": null,
+ "words": 155352,
+ "sentences": 6209,
+ "pages": 400,
+ "hours_silent": 10.4,
+ "hours_aloud": 17.3,
+ "difficulty": {
+  "fk_grade": 11.5,
+  "words_per_sentence": 25.0,
+  "median_sentence": null,
+  "long_sentence_share": null,
+  "syllables_per_word": 1.47
+ },
+ "dialogue_share": null,
+ "generated": "2026-12-10",
+ "vocabulary": {
+  "unique_words": 12031,
+  "ttr_1000": 0.441,
+  "rare_share": 0.0328,
+  "distinctive": [
+   {
+    "w": "nabob",
+    "n": 8
+   },
+   {
+    "w": "exactitude",
+    "n": 8
+   },
+   {
+    "w": "ohne",
+    "n": 17
+   },
+   {
+    "w": "exertions",
+    "n": 10
+   },
+   {
+    "w": "philosophic",
+    "n": 9
+   },
+   {
+    "w": "disagreeable",
+    "n": 15
+   },
+   {
+    "w": "perceptible",
+    "n": 9
+   },
+   {
+    "w": "gazed",
+    "n": 14
+   },
+   {
+    "w": "doubtless",
+    "n": 19
+   },
+   {
+    "w": "inwardly",
+    "n": 8
+   },
+   {
+    "w": "formulae",
+    "n": 8
+   },
+   {
+    "w": "sensuality",
+    "n": 8
+   },
+   {
+    "w": "gazing",
+    "n": 18
+   },
+   {
+    "w": "oneself",
+    "n": 39
+   },
+   {
+    "w": "mistrust",
+    "n": 12
+   },
+   {
+    "w": "scarcely",
+    "n": 21
+   },
+   {
+    "w": "idealism",
+    "n": 12
+   },
+   {
+    "w": "faintly",
+    "n": 9
+   },
+   {
+    "w": "infrequently",
+    "n": 8
+   },
+   {
+    "w": "financier",
+    "n": 8
+   },
+   {
+    "w": "bourgeois",
+    "n": 19
+   },
+   {
+    "w": "uncanny",
+    "n": 16
+   },
+   {
+    "w": "aristocracy",
+    "n": 12
+   },
+   {
+    "w": "aroused",
+    "n": 16
+   }
+  ],
+  "words_to_know": [
+   {
+    "w": "doubtless",
+    "n": 19
+   },
+   {
+    "w": "gazing",
+    "n": 18
+   },
+   {
+    "w": "disagreeable",
+    "n": 15
+   },
+   {
+    "w": "gazed",
+    "n": 14
+   },
+   {
+    "w": "yearning",
+    "n": 12
+   },
+   {
+    "w": "mistrust",
+    "n": 12
+   },
+   {
+    "w": "idealism",
+    "n": 12
+   },
+   {
+    "w": "aristocracy",
+    "n": 12
+   },
+   {
+    "w": "sensations",
+    "n": 10
+   },
+   {
+    "w": "exertions",
+    "n": 10
+   },
+   {
+    "w": "uttered",
+    "n": 9
+   },
+   {
+    "w": "philosophic",
+    "n": 9
+   },
+   {
+    "w": "perceptible",
+    "n": 9
+   },
+   {
+    "w": "moustache",
+    "n": 9
+   },
+   {
+    "w": "mathematician",
+    "n": 9
+   },
+   {
+    "w": "incomprehensible",
+    "n": 9
+   },
+   {
+    "w": "faintly",
+    "n": 9
+   },
+   {
+    "w": "epoch",
+    "n": 9
+   },
+   {
+    "w": "despised",
+    "n": 9
+   },
+   {
+    "w": "contradictions",
+    "n": 9
+   },
+   {
+    "w": "aristocratic",
+    "n": 9
+   },
+   {
+    "w": "tenderness",
+    "n": 8
+   },
+   {
+    "w": "sensuality",
+    "n": 8
+   },
+   {
+    "w": "realisation",
+    "n": 8
+   },
+   {
+    "w": "permissible",
+    "n": 8
+   },
+   {
+    "w": "inwardly",
+    "n": 8
+   },
+   {
+    "w": "infrequently",
+    "n": 8
+   },
+   {
+    "w": "hitherto",
+    "n": 8
+   },
+   {
+    "w": "formulae",
+    "n": 8
+   },
+   {
+    "w": "financier",
+    "n": 8
+   }
+  ]
+ },
+ "arc": {
+  "points": [
+   -2.034,
+   -2.047,
+   -2.04,
+   -1.953,
+   -1.863,
+   -1.756,
+   -1.565,
+   -1.442,
+   -1.267,
+   -1.068,
+   -0.883,
+   -0.679,
+   -0.585,
+   -0.524,
+   -0.415,
+   -0.37,
+   -0.288,
+   -0.266,
+   -0.275,
+   -0.314,
+   -0.463,
+   -0.544,
+   -0.584,
+   -0.671,
+   -0.692,
+   -0.663,
+   -0.583,
+   -0.397,
+   -0.075,
+   0.412,
+   0.896,
+   1.305,
+   1.64,
+   1.833,
+   1.974,
+   2.007,
+   1.872,
+   1.655,
+   1.346,
+   0.972,
+   0.67,
+   0.437,
+   0.301,
+   0.111,
+   -0.011,
+   -0.137,
+   -0.301,
+   -0.433,
+   -0.496,
+   -0.559,
+   -0.572,
+   -0.516,
+   -0.374,
+   -0.209,
+   0.13,
+   0.569,
+   0.961,
+   1.306,
+   1.609,
+   1.744,
+   1.745,
+   1.655,
+   1.571,
+   1.372,
+   1.067,
+   0.789,
+   0.501,
+   0.235,
+   0.161,
+   0.088,
+   0.048,
+   -0.09,
+   -0.219,
+   -0.305,
+   -0.451,
+   -0.559,
+   -0.702,
+   -0.976,
+   -1.119,
+   -1.197,
+   -1.172,
+   -1.114,
+   -1.027,
+   -0.839,
+   -0.67,
+   -0.459,
+   -0.2,
+   -0.01,
+   0.18,
+   0.365,
+   0.52,
+   0.622,
+   0.663,
+   0.711,
+   0.752,
+   0.829,
+   0.875,
+   0.88,
+   0.843,
+   0.802
+  ],
+  "chapter_marks": [],
+  "method": "VADER word sentiment on each page's word counts (no text), 100 equal slices, smoothed, z-scored"
+ },
+ "cast": {
+  "nodes": [
+   {
+    "id": "Ulrich",
+    "mentions": 577,
+    "first_chapter": 1,
+    "by_chapter": [
+     56,
+     69,
+     39,
+     56,
+     75,
+     71,
+     6,
+     55,
+     83,
+     67
+    ]
+   },
+   {
+    "id": "Diotima",
+    "mentions": 295,
+    "first_chapter": 1,
+    "by_chapter": [
+     13,
+     0,
+     0,
+     76,
+     2,
+     45,
+     42,
+     22,
+     41,
+     54
+    ]
+   },
+   {
+    "id": "Arnheim",
+    "mentions": 228,
+    "first_chapter": 1,
+    "by_chapter": [
+     18,
+     0,
+     0,
+     16,
+     0,
+     31,
+     83,
+     22,
+     23,
+     35
+    ]
+   },
+   {
+    "id": "Moosbrugger",
+    "mentions": 168,
+    "first_chapter": 1,
+    "by_chapter": [
+     20,
+     0,
+     43,
+     3,
+     33,
+     0,
+     2,
+     49,
+     17,
+     1
+    ]
+   },
+   {
+    "id": "Walter",
+    "mentions": 142,
+    "first_chapter": 1,
+    "by_chapter": [
+     9,
+     1,
+     51,
+     0,
+     40,
+     4,
+     0,
+     24,
+     0,
+     13
+    ]
+   },
+   {
+    "id": "Clarisse",
+    "mentions": 127,
+    "first_chapter": 1,
+    "by_chapter": [
+     11,
+     1,
+     47,
+     2,
+     33,
+     1,
+     0,
+     21,
+     0,
+     11
+    ]
+   },
+   {
+    "id": "Leinsdorf",
+    "mentions": 107,
+    "first_chapter": 1,
+    "by_chapter": [
+     5,
+     0,
+     0,
+     24,
+     22,
+     24,
+     10,
+     17,
+     3,
+     2
+    ]
+   },
+   {
+    "id": "Highness",
+    "mentions": 91,
+    "first_chapter": 1,
+    "by_chapter": [
+     2,
+     0,
+     0,
+     18,
+     8,
+     23,
+     13,
+     21,
+     3,
+     3
+    ]
+   },
+   {
+    "id": "Musil",
+    "mentions": 86,
+    "first_chapter": 1,
+    "by_chapter": [
+     85,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     1
+    ]
+   },
+   {
+    "id": "Bonadea",
+    "mentions": 84,
+    "first_chapter": 1,
+    "by_chapter": [
+     3,
+     6,
+     0,
+     6,
+     21,
+     1,
+     0,
+     0,
+     47,
+     0
+    ]
+   },
+   {
+    "id": "Tuzzi",
+    "mentions": 75,
+    "first_chapter": 1,
+    "by_chapter": [
+     4,
+     0,
+     1,
+     17,
+     0,
+     3,
+     36,
+     7,
+     0,
+     7
+    ]
+   },
+   {
+    "id": "Rachel",
+    "mentions": 50,
+    "first_chapter": 1,
+    "by_chapter": [
+     4,
+     0,
+     0,
+     1,
+     0,
+     25,
+     7,
+     13,
+     0,
+     0
+    ]
+   }
+  ],
+  "edges": [
+   {
+    "a": "Diotima",
+    "b": "Ulrich",
+    "w": 59
+   },
+   {
+    "a": "Arnheim",
+    "b": "Diotima",
+    "w": 58
+   },
+   {
+    "a": "Arnheim",
+    "b": "Ulrich",
+    "w": 40
+   },
+   {
+    "a": "Clarisse",
+    "b": "Walter",
+    "w": 40
+   },
+   {
+    "a": "Clarisse",
+    "b": "Ulrich",
+    "w": 38
+   },
+   {
+    "a": "Moosbrugger",
+    "b": "Ulrich",
+    "w": 35
+   },
+   {
+    "a": "Diotima",
+    "b": "Tuzzi",
+    "w": 34
+   },
+   {
+    "a": "Highness",
+    "b": "Leinsdorf",
+    "w": 33
+   },
+   {
+    "a": "Ulrich",
+    "b": "Walter",
+    "w": 33
+   },
+   {
+    "a": "Diotima",
+    "b": "Highness",
+    "w": 31
+   },
+   {
+    "a": "Leinsdorf",
+    "b": "Ulrich",
+    "w": 30
+   },
+   {
+    "a": "Bonadea",
+    "b": "Ulrich",
+    "w": 29
+   },
+   {
+    "a": "Diotima",
+    "b": "Leinsdorf",
+    "w": 28
+   },
+   {
+    "a": "Arnheim",
+    "b": "Tuzzi",
+    "w": 27
+   },
+   {
+    "a": "Highness",
+    "b": "Ulrich",
+    "w": 26
+   },
+   {
+    "a": "Arnheim",
+    "b": "Highness",
+    "w": 20
+   },
+   {
+    "a": "Arnheim",
+    "b": "Leinsdorf",
+    "w": 17
+   },
+   {
+    "a": "Diotima",
+    "b": "Rachel",
+    "w": 15
+   },
+   {
+    "a": "Clarisse",
+    "b": "Moosbrugger",
+    "w": 11
+   },
+   {
+    "a": "Highness",
+    "b": "Tuzzi",
+    "w": 11
+   },
+   {
+    "a": "Musil",
+    "b": "Ulrich",
+    "w": 11
+   },
+   {
+    "a": "Tuzzi",
+    "b": "Ulrich",
+    "w": 10
+   },
+   {
+    "a": "Leinsdorf",
+    "b": "Tuzzi",
+    "w": 10
+   },
+   {
+    "a": "Rachel",
+    "b": "Ulrich",
+    "w": 9
+   },
+   {
+    "a": "Arnheim",
+    "b": "Rachel",
+    "w": 9
+   },
+   {
+    "a": "Moosbrugger",
+    "b": "Walter",
+    "w": 9
+   },
+   {
+    "a": "Bonadea",
+    "b": "Moosbrugger",
+    "w": 9
+   },
+   {
+    "a": "Diotima",
+    "b": "Moosbrugger",
+    "w": 8
+   },
+   {
+    "a": "Arnheim",
+    "b": "Moosbrugger",
+    "w": 8
+   },
+   {
+    "a": "Leinsdorf",
+    "b": "Rachel",
+    "w": 8
+   },
+   {
+    "a": "Bonadea",
+    "b": "Diotima",
+    "w": 7
+   },
+   {
+    "a": "Arnheim",
+    "b": "Clarisse",
+    "w": 6
+   },
+   {
+    "a": "Highness",
+    "b": "Rachel",
+    "w": 6
+   },
+   {
+    "a": "Leinsdorf",
+    "b": "Moosbrugger",
+    "w": 6
+   },
+   {
+    "a": "Clarisse",
+    "b": "Diotima",
+    "w": 5
+   },
+   {
+    "a": "Bonadea",
+    "b": "Clarisse",
+    "w": 5
+   },
+   {
+    "a": "Arnheim",
+    "b": "Walter",
+    "w": 5
+   },
+   {
+    "a": "Moosbrugger",
+    "b": "Rachel",
+    "w": 5
+   },
+   {
+    "a": "Rachel",
+    "b": "Tuzzi",
+    "w": 5
+   },
+   {
+    "a": "Clarisse",
+    "b": "Leinsdorf",
+    "w": 4
+   },
+   {
+    "a": "Moosbrugger",
+    "b": "Tuzzi",
+    "w": 4
+   },
+   {
+    "a": "Diotima",
+    "b": "Musil",
+    "w": 4
+   },
+   {
+    "a": "Moosbrugger",
+    "b": "Musil",
+    "w": 4
+   },
+   {
+    "a": "Clarisse",
+    "b": "Highness",
+    "w": 3
+   },
+   {
+    "a": "Highness",
+    "b": "Moosbrugger",
+    "w": 3
+   },
+   {
+    "a": "Clarisse",
+    "b": "Rachel",
+    "w": 3
+   },
+   {
+    "a": "Arnheim",
+    "b": "Musil",
+    "w": 3
+   },
+   {
+    "a": "Bonadea",
+    "b": "Walter",
+    "w": 3
+   }
+  ],
+  "slices": 10,
+  "method": "The most-named proper nouns in HathiTrust's per-page word counts (can include places). Two are linked when named on the same page 3+ times. Columns are tenths of the book."
+ }
+}

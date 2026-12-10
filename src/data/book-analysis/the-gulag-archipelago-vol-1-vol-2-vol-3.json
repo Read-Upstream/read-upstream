@@ -1,0 +1,721 @@
+{
+ "slug": "the-gulag-archipelago-vol-1-vol-2-vol-3",
+ "source": {
+  "name": "HathiTrust",
+  "id": "inu.30000011761990",
+  "title": "The Gulag Archipelago, 1918-1956 : an experiment in literary investigation /",
+  "url": "https://babel.hathitrust.org/cgi/pt?id=inu.30000011761990",
+  "edition": "1986"
+ },
+ "method": "word-counts",
+ "auto": true,
+ "role": "page",
+ "label": null,
+ "words": 179070,
+ "sentences": 10288,
+ "pages": 492,
+ "hours_silent": 11.9,
+ "hours_aloud": 19.9,
+ "difficulty": {
+  "fk_grade": 8.3,
+  "words_per_sentence": 17.4,
+  "median_sentence": null,
+  "long_sentence_share": null,
+  "syllables_per_word": 1.45
+ },
+ "dialogue_share": null,
+ "generated": "2026-12-10",
+ "vocabulary": {
+  "unique_words": 14013,
+  "ttr_1000": 0.445,
+  "rare_share": 0.035,
+  "distinctive": [
+   {
+    "w": "politicals",
+    "n": 30
+   },
+   {
+    "w": "stoolies",
+    "n": 15
+   },
+   {
+    "w": "escapers",
+    "n": 16
+   },
+   {
+    "w": "escaper",
+    "n": 14
+   },
+   {
+    "w": "trusties",
+    "n": 14
+   },
+   {
+    "w": "leggers",
+    "n": 8
+   },
+   {
+    "w": "warders",
+    "n": 28
+   },
+   {
+    "w": "interrogator",
+    "n": 74
+   },
+   {
+    "w": "jailers",
+    "n": 33
+   },
+   {
+    "w": "nonpolitical",
+    "n": 9
+   },
+   {
+    "w": "kulaks",
+    "n": 13
+   },
+   {
+    "w": "watchtowers",
+    "n": 14
+   },
+   {
+    "w": "interrogators",
+    "n": 32
+   },
+   {
+    "w": "abridgment",
+    "n": 9
+   },
+   {
+    "w": "bloodsuckers",
+    "n": 8
+   },
+   {
+    "w": "latrine",
+    "n": 24
+   },
+   {
+    "w": "evildoers",
+    "n": 12
+   },
+   {
+    "w": "guardhouse",
+    "n": 9
+   },
+   {
+    "w": "bunks",
+    "n": 28
+   },
+   {
+    "w": "gruel",
+    "n": 15
+   },
+   {
+    "w": "tenner",
+    "n": 19
+   },
+   {
+    "w": "jailer",
+    "n": 16
+   },
+   {
+    "w": "warder",
+    "n": 8
+   },
+   {
+    "w": "serf",
+    "n": 9
+   }
+  ],
+  "words_to_know": [
+   {
+    "w": "interrogator",
+    "n": 74
+   },
+   {
+    "w": "ration",
+    "n": 33
+   },
+   {
+    "w": "jailers",
+    "n": 33
+   },
+   {
+    "w": "interrogators",
+    "n": 32
+   },
+   {
+    "w": "warders",
+    "n": 28
+   },
+   {
+    "w": "bunks",
+    "n": 28
+   },
+   {
+    "w": "latrine",
+    "n": 24
+   },
+   {
+    "w": "rations",
+    "n": 22
+   },
+   {
+    "w": "lorry",
+    "n": 21
+   },
+   {
+    "w": "exiles",
+    "n": 21
+   },
+   {
+    "w": "tenner",
+    "n": 19
+   },
+   {
+    "w": "barbed",
+    "n": 19
+   },
+   {
+    "w": "thirties",
+    "n": 17
+   },
+   {
+    "w": "jailer",
+    "n": 16
+   },
+   {
+    "w": "gruel",
+    "n": 15
+   },
+   {
+    "w": "watchtowers",
+    "n": 14
+   },
+   {
+    "w": "taiga",
+    "n": 14
+   },
+   {
+    "w": "regimen",
+    "n": 14
+   },
+   {
+    "w": "revolutionaries",
+    "n": 13
+   },
+   {
+    "w": "kulaks",
+    "n": 13
+   },
+   {
+    "w": "interrogations",
+    "n": 13
+   },
+   {
+    "w": "gunners",
+    "n": 13
+   },
+   {
+    "w": "counterintelligence",
+    "n": 13
+   },
+   {
+    "w": "serfs",
+    "n": 12
+   },
+   {
+    "w": "overcrowded",
+    "n": 12
+   },
+   {
+    "w": "juveniles",
+    "n": 12
+   },
+   {
+    "w": "handcuffs",
+    "n": 12
+   },
+   {
+    "w": "evildoers",
+    "n": 12
+   },
+   {
+    "w": "steppe",
+    "n": 11
+   },
+   {
+    "w": "banishment",
+    "n": 11
+   }
+  ]
+ },
+ "arc": {
+  "points": [
+   0.846,
+   0.601,
+   0.283,
+   0.101,
+   -0.03,
+   -0.381,
+   -0.695,
+   -0.973,
+   -1.327,
+   -1.653,
+   -1.768,
+   -1.743,
+   -1.813,
+   -1.854,
+   -1.674,
+   -1.354,
+   -1.063,
+   -0.732,
+   -0.442,
+   -0.268,
+   -0.083,
+   0.174,
+   0.419,
+   0.373,
+   0.108,
+   -0.078,
+   -0.231,
+   -0.411,
+   -0.561,
+   -0.828,
+   -1.127,
+   -1.561,
+   -1.822,
+   -1.929,
+   -2.061,
+   -2.16,
+   -2.087,
+   -1.911,
+   -1.618,
+   -1.309,
+   -0.855,
+   -0.432,
+   -0.116,
+   0.264,
+   0.612,
+   0.767,
+   0.772,
+   0.768,
+   0.748,
+   0.683,
+   0.595,
+   0.608,
+   0.48,
+   0.284,
+   0.186,
+   0.152,
+   0.116,
+   0.126,
+   0.233,
+   0.386,
+   0.479,
+   0.693,
+   0.913,
+   1.064,
+   1.177,
+   1.186,
+   1.125,
+   0.954,
+   0.756,
+   0.709,
+   0.615,
+   0.589,
+   0.666,
+   0.767,
+   0.955,
+   1.138,
+   1.313,
+   1.444,
+   1.302,
+   1.135,
+   0.939,
+   0.628,
+   0.313,
+   0.005,
+   -0.28,
+   -0.511,
+   -0.613,
+   -0.472,
+   -0.32,
+   -0.195,
+   -0.003,
+   0.255,
+   0.523,
+   0.849,
+   1.145,
+   1.277,
+   1.31,
+   1.362,
+   1.469,
+   1.602
+  ],
+  "chapter_marks": [],
+  "method": "VADER word sentiment on each page's word counts (no text), 100 equal slices, smoothed, z-scored"
+ },
+ "cast": {
+  "nodes": [
+   {
+    "id": "Archipelago",
+    "mentions": 193,
+    "first_chapter": 1,
+    "by_chapter": [
+     35,
+     1,
+     1,
+     16,
+     52,
+     30,
+     28,
+     5,
+     5,
+     20
+    ]
+   },
+   {
+    "id": "Stalin",
+    "mentions": 113,
+    "first_chapter": 1,
+    "by_chapter": [
+     12,
+     12,
+     10,
+     8,
+     5,
+     15,
+     10,
+     19,
+     4,
+     18
+    ]
+   },
+   {
+    "id": "Gulag",
+    "mentions": 72,
+    "first_chapter": 1,
+    "by_chapter": [
+     26,
+     5,
+     1,
+     6,
+     6,
+     8,
+     9,
+     3,
+     6,
+     2
+    ]
+   },
+   {
+    "id": "Moscow",
+    "mentions": 65,
+    "first_chapter": 1,
+    "by_chapter": [
+     9,
+     6,
+     7,
+     14,
+     8,
+     4,
+     4,
+     6,
+     5,
+     2
+    ]
+   },
+   {
+    "id": "Russia",
+    "mentions": 64,
+    "first_chapter": 1,
+    "by_chapter": [
+     5,
+     4,
+     16,
+     11,
+     4,
+     4,
+     1,
+     9,
+     0,
+     10
+    ]
+   },
+   {
+    "id": "Tenno",
+    "mentions": 54,
+    "first_chapter": 1,
+    "by_chapter": [
+     1,
+     0,
+     1,
+     0,
+     0,
+     0,
+     0,
+     38,
+     14,
+     0
+    ]
+   },
+   {
+    "id": "West",
+    "mentions": 40,
+    "first_chapter": 1,
+    "by_chapter": [
+     5,
+     2,
+     15,
+     8,
+     3,
+     2,
+     2,
+     0,
+     0,
+     3
+    ]
+   },
+   {
+    "id": "Motherland",
+    "mentions": 35,
+    "first_chapter": 1,
+    "by_chapter": [
+     2,
+     3,
+     20,
+     3,
+     0,
+     1,
+     1,
+     0,
+     4,
+     1
+    ]
+   },
+   {
+    "id": "Lenin",
+    "mentions": 31,
+    "first_chapter": 1,
+    "by_chapter": [
+     2,
+     0,
+     5,
+     3,
+     6,
+     2,
+     3,
+     6,
+     0,
+     4
+    ]
+   },
+   {
+    "id": "Leningrad",
+    "mentions": 29,
+    "first_chapter": 1,
+    "by_chapter": [
+     8,
+     1,
+     5,
+     3,
+     2,
+     3,
+     1,
+     0,
+     1,
+     5
+    ]
+   },
+   {
+    "id": "Kengir",
+    "mentions": 29,
+    "first_chapter": 1,
+    "by_chapter": [
+     3,
+     0,
+     0,
+     0,
+     0,
+     2,
+     1,
+     0,
+     20,
+     3
+    ]
+   },
+   {
+    "id": "Gorky",
+    "mentions": 27,
+    "first_chapter": 1,
+    "by_chapter": [
+     2,
+     1,
+     0,
+     0,
+     20,
+     2,
+     0,
+     1,
+     0,
+     1
+    ]
+   }
+  ],
+  "edges": [
+   {
+    "a": "Archipelago",
+    "b": "Gulag",
+    "w": 27
+   },
+   {
+    "a": "Archipelago",
+    "b": "Stalin",
+    "w": 19
+   },
+   {
+    "a": "Archipelago",
+    "b": "Russia",
+    "w": 11
+   },
+   {
+    "a": "Archipelago",
+    "b": "Moscow",
+    "w": 11
+   },
+   {
+    "a": "Moscow",
+    "b": "Stalin",
+    "w": 9
+   },
+   {
+    "a": "Russia",
+    "b": "Stalin",
+    "w": 9
+   },
+   {
+    "a": "Moscow",
+    "b": "Russia",
+    "w": 8
+   },
+   {
+    "a": "Stalin",
+    "b": "West",
+    "w": 8
+   },
+   {
+    "a": "Archipelago",
+    "b": "Kengir",
+    "w": 7
+   },
+   {
+    "a": "Archipelago",
+    "b": "Lenin",
+    "w": 7
+   },
+   {
+    "a": "Gulag",
+    "b": "Stalin",
+    "w": 7
+   },
+   {
+    "a": "Lenin",
+    "b": "Stalin",
+    "w": 7
+   },
+   {
+    "a": "Archipelago",
+    "b": "West",
+    "w": 6
+   },
+   {
+    "a": "Moscow",
+    "b": "West",
+    "w": 6
+   },
+   {
+    "a": "Gulag",
+    "b": "Russia",
+    "w": 6
+   },
+   {
+    "a": "Russia",
+    "b": "West",
+    "w": 6
+   },
+   {
+    "a": "Gulag",
+    "b": "Moscow",
+    "w": 5
+   },
+   {
+    "a": "Archipelago",
+    "b": "Leningrad",
+    "w": 5
+   },
+   {
+    "a": "Leningrad",
+    "b": "Russia",
+    "w": 5
+   },
+   {
+    "a": "Motherland",
+    "b": "Stalin",
+    "w": 5
+   },
+   {
+    "a": "Lenin",
+    "b": "Moscow",
+    "w": 5
+   },
+   {
+    "a": "Lenin",
+    "b": "Russia",
+    "w": 5
+   },
+   {
+    "a": "Archipelago",
+    "b": "Motherland",
+    "w": 4
+   },
+   {
+    "a": "Gulag",
+    "b": "West",
+    "w": 4
+   },
+   {
+    "a": "Motherland",
+    "b": "Russia",
+    "w": 4
+   },
+   {
+    "a": "Leningrad",
+    "b": "Moscow",
+    "w": 4
+   },
+   {
+    "a": "Moscow",
+    "b": "Motherland",
+    "w": 3
+   },
+   {
+    "a": "Gorky",
+    "b": "Moscow",
+    "w": 3
+   },
+   {
+    "a": "Lenin",
+    "b": "West",
+    "w": 3
+   },
+   {
+    "a": "Gulag",
+    "b": "Kengir",
+    "w": 3
+   }
+  ],
+  "slices": 10,
+  "method": "The most-named proper nouns in HathiTrust's per-page word counts (can include places). Two are linked when named on the same page 3+ times. Columns are tenths of the book."
+ }
+}

@@ -1,0 +1,801 @@
+{
+ "slug": "the-neverending-story-die-unendliche-geschichte",
+ "source": {
+  "name": "HathiTrust",
+  "id": "mdp.39015040128517",
+  "title": "The neverending story /",
+  "url": "https://babel.hathitrust.org/cgi/pt?id=mdp.39015040128517",
+  "edition": "1983"
+ },
+ "method": "word-counts",
+ "auto": true,
+ "role": "page",
+ "label": null,
+ "words": 113012,
+ "sentences": 10075,
+ "pages": 396,
+ "hours_silent": 7.5,
+ "hours_aloud": 12.6,
+ "difficulty": {
+  "fk_grade": 4.4,
+  "words_per_sentence": 11.2,
+  "median_sentence": null,
+  "long_sentence_share": null,
+  "syllables_per_word": 1.32
+ },
+ "dialogue_share": null,
+ "generated": "2026-12-10",
+ "vocabulary": {
+  "unique_words": 7301,
+  "ttr_1000": 0.399,
+  "rare_share": 0.0468,
+  "distinctive": [
+   {
+    "w": "chewer",
+    "n": 10
+   },
+   {
+    "w": "sphinxes",
+    "n": 19
+   },
+   {
+    "w": "stammered",
+    "n": 13
+   },
+   {
+    "w": "glittered",
+    "n": 13
+   },
+   {
+    "w": "wisp",
+    "n": 31
+   },
+   {
+    "w": "djinn",
+    "n": 18
+   },
+   {
+    "w": "crackled",
+    "n": 9
+   },
+   {
+    "w": "belfry",
+    "n": 14
+   },
+   {
+    "w": "amulet",
+    "n": 36
+   },
+   {
+    "w": "grumbled",
+    "n": 10
+   },
+   {
+    "w": "motionless",
+    "n": 30
+   },
+   {
+    "w": "leaden",
+    "n": 8
+   },
+   {
+    "w": "murmured",
+    "n": 10
+   },
+   {
+    "w": "centaur",
+    "n": 16
+   },
+   {
+    "w": "glowed",
+    "n": 11
+   },
+   {
+    "w": "filigree",
+    "n": 9
+   },
+   {
+    "w": "messengers",
+    "n": 31
+   },
+   {
+    "w": "nodded",
+    "n": 57
+   },
+   {
+    "w": "amazement",
+    "n": 20
+   },
+   {
+    "w": "muttered",
+    "n": 12
+   },
+   {
+    "w": "gnomes",
+    "n": 10
+   },
+   {
+    "w": "whispered",
+    "n": 44
+   },
+   {
+    "w": "innumerable",
+    "n": 16
+   },
+   {
+    "w": "schoolhouse",
+    "n": 12
+   }
+  ],
+  "words_to_know": [
+   {
+    "w": "amulet",
+    "n": 36
+   },
+   {
+    "w": "messengers",
+    "n": 31
+   },
+   {
+    "w": "motionless",
+    "n": 30
+   },
+   {
+    "w": "amazement",
+    "n": 20
+   },
+   {
+    "w": "sphinxes",
+    "n": 19
+   },
+   {
+    "w": "glittering",
+    "n": 18
+   },
+   {
+    "w": "djinn",
+    "n": 18
+   },
+   {
+    "w": "innumerable",
+    "n": 16
+   },
+   {
+    "w": "centaur",
+    "n": 16
+   },
+   {
+    "w": "gnome",
+    "n": 14
+   },
+   {
+    "w": "belfry",
+    "n": 14
+   },
+   {
+    "w": "stammered",
+    "n": 13
+   },
+   {
+    "w": "sighed",
+    "n": 13
+   },
+   {
+    "w": "sheath",
+    "n": 13
+   },
+   {
+    "w": "glittered",
+    "n": 13
+   },
+   {
+    "w": "trembling",
+    "n": 12
+   },
+   {
+    "w": "schoolhouse",
+    "n": 12
+   },
+   {
+    "w": "muttered",
+    "n": 12
+   },
+   {
+    "w": "satchel",
+    "n": 11
+   },
+   {
+    "w": "glowed",
+    "n": 11
+   },
+   {
+    "w": "obeyed",
+    "n": 10
+   },
+   {
+    "w": "murmured",
+    "n": 10
+   },
+   {
+    "w": "leapt",
+    "n": 10
+   },
+   {
+    "w": "hesitated",
+    "n": 10
+   },
+   {
+    "w": "grumbled",
+    "n": 10
+   },
+   {
+    "w": "gnomes",
+    "n": 10
+   },
+   {
+    "w": "deathly",
+    "n": 10
+   },
+   {
+    "w": "cushions",
+    "n": 10
+   },
+   {
+    "w": "cleft",
+    "n": 10
+   },
+   {
+    "w": "swayed",
+    "n": 9
+   }
+  ]
+ },
+ "arc": {
+  "points": [
+   -0.028,
+   -0.034,
+   -0.021,
+   -0.018,
+   -0.025,
+   -0.032,
+   -0.076,
+   -0.169,
+   -0.267,
+   -0.378,
+   -0.474,
+   -0.621,
+   -0.744,
+   -0.857,
+   -0.95,
+   -1.037,
+   -1.083,
+   -1.058,
+   -1.002,
+   -0.999,
+   -0.973,
+   -1.01,
+   -1.044,
+   -1.104,
+   -1.125,
+   -1.183,
+   -1.322,
+   -1.504,
+   -1.638,
+   -1.729,
+   -1.741,
+   -1.736,
+   -1.662,
+   -1.645,
+   -1.557,
+   -1.411,
+   -1.164,
+   -0.88,
+   -0.587,
+   -0.317,
+   -0.091,
+   0.105,
+   0.338,
+   0.546,
+   0.753,
+   0.908,
+   1.022,
+   1.108,
+   1.184,
+   1.341,
+   1.51,
+   1.685,
+   1.862,
+   2.019,
+   2.109,
+   2.165,
+   2.147,
+   2.113,
+   1.974,
+   1.761,
+   1.55,
+   1.277,
+   0.971,
+   0.705,
+   0.433,
+   0.243,
+   0.091,
+   -0.006,
+   -0.042,
+   -0.069,
+   -0.072,
+   -0.035,
+   0.017,
+   0.125,
+   0.173,
+   0.139,
+   0.096,
+   0.013,
+   -0.112,
+   -0.22,
+   -0.329,
+   -0.443,
+   -0.552,
+   -0.566,
+   -0.47,
+   -0.378,
+   -0.266,
+   -0.143,
+   0.059,
+   0.238,
+   0.402,
+   0.515,
+   0.583,
+   0.594,
+   0.622,
+   0.693,
+   0.743,
+   0.709,
+   0.687,
+   0.672
+  ],
+  "chapter_marks": [],
+  "method": "VADER word sentiment on each page's word counts (no text), 100 equal slices, smoothed, z-scored"
+ },
+ "cast": {
+  "nodes": [
+   {
+    "id": "Bastian",
+    "mentions": 1109,
+    "first_chapter": 1,
+    "by_chapter": [
+     49,
+     34,
+     16,
+     26,
+     112,
+     167,
+     192,
+     184,
+     163,
+     166
+    ]
+   },
+   {
+    "id": "Atreyu",
+    "mentions": 791,
+    "first_chapter": 1,
+    "by_chapter": [
+     15,
+     166,
+     128,
+     157,
+     14,
+     56,
+     106,
+     84,
+     32,
+     33
+    ]
+   },
+   {
+    "id": "Fantastica",
+    "mentions": 268,
+    "first_chapter": 1,
+    "by_chapter": [
+     26,
+     18,
+     20,
+     52,
+     19,
+     29,
+     24,
+     21,
+     26,
+     33
+    ]
+   },
+   {
+    "id": "Falkor",
+    "mentions": 223,
+    "first_chapter": 2,
+    "by_chapter": [
+     0,
+     5,
+     29,
+     50,
+     6,
+     9,
+     42,
+     51,
+     3,
+     28
+    ]
+   },
+   {
+    "id": "Empress",
+    "mentions": 156,
+    "first_chapter": 1,
+    "by_chapter": [
+     25,
+     22,
+     18,
+     33,
+     34,
+     6,
+     8,
+     2,
+     4,
+     4
+    ]
+   },
+   {
+    "id": "Childlike",
+    "mentions": 156,
+    "first_chapter": 1,
+    "by_chapter": [
+     25,
+     22,
+     17,
+     33,
+     32,
+     6,
+     8,
+     2,
+     7,
+     4
+    ]
+   },
+   {
+    "id": "Xayide",
+    "mentions": 91,
+    "first_chapter": 7,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     2,
+     63,
+     25,
+     1
+    ]
+   },
+   {
+    "id": "Hynreck",
+    "mentions": 69,
+    "first_chapter": 6,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     41,
+     28,
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "id": "Grograman",
+    "mentions": 64,
+    "first_chapter": 5,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     0,
+     16,
+     41,
+     2,
+     1,
+     2,
+     2
+    ]
+   },
+   {
+    "id": "Engywook",
+    "mentions": 52,
+    "first_chapter": 2,
+    "by_chapter": [
+     0,
+     10,
+     41,
+     0,
+     1,
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "id": "Coreander",
+    "mentions": 50,
+    "first_chapter": 1,
+    "by_chapter": [
+     17,
+     1,
+     0,
+     0,
+     0,
+     0,
+     2,
+     0,
+     0,
+     30
+    ]
+   },
+   {
+    "id": "Gmork",
+    "mentions": 43,
+    "first_chapter": 4,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     42,
+     1,
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   }
+  ],
+  "edges": [
+   {
+    "a": "Atreyu",
+    "b": "Bastian",
+    "w": 117
+   },
+   {
+    "a": "Bastian",
+    "b": "Fantastica",
+    "w": 97
+   },
+   {
+    "a": "Childlike",
+    "b": "Empress",
+    "w": 91
+   },
+   {
+    "a": "Atreyu",
+    "b": "Fantastica",
+    "w": 90
+   },
+   {
+    "a": "Atreyu",
+    "b": "Falkor",
+    "w": 78
+   },
+   {
+    "a": "Atreyu",
+    "b": "Childlike",
+    "w": 64
+   },
+   {
+    "a": "Atreyu",
+    "b": "Empress",
+    "w": 63
+   },
+   {
+    "a": "Bastian",
+    "b": "Falkor",
+    "w": 54
+   },
+   {
+    "a": "Childlike",
+    "b": "Fantastica",
+    "w": 53
+   },
+   {
+    "a": "Empress",
+    "b": "Fantastica",
+    "w": 51
+   },
+   {
+    "a": "Bastian",
+    "b": "Childlike",
+    "w": 47
+   },
+   {
+    "a": "Bastian",
+    "b": "Empress",
+    "w": 45
+   },
+   {
+    "a": "Falkor",
+    "b": "Fantastica",
+    "w": 36
+   },
+   {
+    "a": "Bastian",
+    "b": "Xayide",
+    "w": 35
+   },
+   {
+    "a": "Empress",
+    "b": "Falkor",
+    "w": 24
+   },
+   {
+    "a": "Childlike",
+    "b": "Falkor",
+    "w": 24
+   },
+   {
+    "a": "Bastian",
+    "b": "Grograman",
+    "w": 24
+   },
+   {
+    "a": "Atreyu",
+    "b": "Xayide",
+    "w": 24
+   },
+   {
+    "a": "Atreyu",
+    "b": "Engywook",
+    "w": 18
+   },
+   {
+    "a": "Bastian",
+    "b": "Hynreck",
+    "w": 18
+   },
+   {
+    "a": "Fantastica",
+    "b": "Xayide",
+    "w": 18
+   },
+   {
+    "a": "Falkor",
+    "b": "Xayide",
+    "w": 17
+   },
+   {
+    "a": "Atreyu",
+    "b": "Gmork",
+    "w": 15
+   },
+   {
+    "a": "Bastian",
+    "b": "Coreander",
+    "w": 14
+   },
+   {
+    "a": "Fantastica",
+    "b": "Grograman",
+    "w": 11
+   },
+   {
+    "a": "Atreyu",
+    "b": "Hynreck",
+    "w": 11
+   },
+   {
+    "a": "Fantastica",
+    "b": "Hynreck",
+    "w": 11
+   },
+   {
+    "a": "Fantastica",
+    "b": "Gmork",
+    "w": 10
+   },
+   {
+    "a": "Atreyu",
+    "b": "Grograman",
+    "w": 9
+   },
+   {
+    "a": "Empress",
+    "b": "Gmork",
+    "w": 7
+   },
+   {
+    "a": "Childlike",
+    "b": "Gmork",
+    "w": 7
+   },
+   {
+    "a": "Engywook",
+    "b": "Falkor",
+    "w": 6
+   },
+   {
+    "a": "Bastian",
+    "b": "Engywook",
+    "w": 6
+   },
+   {
+    "a": "Empress",
+    "b": "Engywook",
+    "w": 4
+   },
+   {
+    "a": "Childlike",
+    "b": "Engywook",
+    "w": 4
+   },
+   {
+    "a": "Empress",
+    "b": "Hynreck",
+    "w": 4
+   },
+   {
+    "a": "Childlike",
+    "b": "Hynreck",
+    "w": 4
+   },
+   {
+    "a": "Coreander",
+    "b": "Fantastica",
+    "w": 4
+   },
+   {
+    "a": "Atreyu",
+    "b": "Coreander",
+    "w": 3
+   },
+   {
+    "a": "Engywook",
+    "b": "Fantastica",
+    "w": 3
+   },
+   {
+    "a": "Bastian",
+    "b": "Gmork",
+    "w": 3
+   },
+   {
+    "a": "Falkor",
+    "b": "Gmork",
+    "w": 3
+   },
+   {
+    "a": "Empress",
+    "b": "Grograman",
+    "w": 3
+   },
+   {
+    "a": "Childlike",
+    "b": "Grograman",
+    "w": 3
+   },
+   {
+    "a": "Childlike",
+    "b": "Xayide",
+    "w": 3
+   },
+   {
+    "a": "Grograman",
+    "b": "Xayide",
+    "w": 3
+   }
+  ],
+  "slices": 10,
+  "method": "The most-named proper nouns in HathiTrust's per-page word counts (can include places). Two are linked when named on the same page 3+ times. Columns are tenths of the book."
+ }
+}

@@ -1,0 +1,901 @@
+{
+ "slug": "sometimes-a-great-notion",
+ "source": {
+  "name": "HathiTrust",
+  "id": "pst.000020620158",
+  "title": "Sometimes a great notion : a novel /",
+  "url": "https://babel.hathitrust.org/cgi/pt?id=pst.000020620158",
+  "edition": "1964"
+ },
+ "method": "word-counts",
+ "auto": true,
+ "role": "page",
+ "label": null,
+ "words": 282761,
+ "sentences": 18471,
+ "pages": 633,
+ "hours_silent": 18.9,
+ "hours_aloud": 31.4,
+ "difficulty": {
+  "fk_grade": 5.7,
+  "words_per_sentence": 15.3,
+  "median_sentence": null,
+  "long_sentence_share": null,
+  "syllables_per_word": 1.3
+ },
+ "dialogue_share": null,
+ "generated": "2026-12-10",
+ "vocabulary": {
+  "unique_words": 17011,
+  "ttr_1000": 0.439,
+  "rare_share": 0.0389,
+  "distinctive": [
+   {
+    "w": "manless",
+    "n": 9
+   },
+   {
+    "w": "whup",
+    "n": 18
+   },
+   {
+    "w": "dishtowel",
+    "n": 8
+   },
+   {
+    "w": "oldtime",
+    "n": 8
+   },
+   {
+    "w": "honker",
+    "n": 15
+   },
+   {
+    "w": "neons",
+    "n": 18
+   },
+   {
+    "w": "goddam",
+    "n": 105
+   },
+   {
+    "w": "chrissakes",
+    "n": 10
+   },
+   {
+    "w": "outa",
+    "n": 43
+   },
+   {
+    "w": "danged",
+    "n": 8
+   },
+   {
+    "w": "sonofabitch",
+    "n": 18
+   },
+   {
+    "w": "grandkid",
+    "n": 8
+   },
+   {
+    "w": "sloughs",
+    "n": 10
+   },
+   {
+    "w": "godawful",
+    "n": 10
+   },
+   {
+    "w": "hafta",
+    "n": 8
+   },
+   {
+    "w": "cuttin",
+    "n": 16
+   },
+   {
+    "w": "throwed",
+    "n": 10
+   },
+   {
+    "w": "barroom",
+    "n": 11
+   },
+   {
+    "w": "hollers",
+    "n": 8
+   },
+   {
+    "w": "wino",
+    "n": 8
+   },
+   {
+    "w": "pilings",
+    "n": 9
+   },
+   {
+    "w": "logger",
+    "n": 21
+   },
+   {
+    "w": "squinted",
+    "n": 11
+   },
+   {
+    "w": "hisself",
+    "n": 9
+   }
+  ],
+  "words_to_know": [
+   {
+    "w": "goddam",
+    "n": 105
+   },
+   {
+    "w": "grinning",
+    "n": 41
+   },
+   {
+    "w": "yonder",
+    "n": 36
+   },
+   {
+    "w": "someplace",
+    "n": 31
+   },
+   {
+    "w": "grinned",
+    "n": 31
+   },
+   {
+    "w": "goddammit",
+    "n": 29
+   },
+   {
+    "w": "booms",
+    "n": 27
+   },
+   {
+    "w": "snuff",
+    "n": 24
+   },
+   {
+    "w": "sighed",
+    "n": 23
+   },
+   {
+    "w": "leans",
+    "n": 22
+   },
+   {
+    "w": "hounds",
+    "n": 22
+   },
+   {
+    "w": "logger",
+    "n": 21
+   },
+   {
+    "w": "jerked",
+    "n": 21
+   },
+   {
+    "w": "holler",
+    "n": 21
+   },
+   {
+    "w": "grins",
+    "n": 21
+   },
+   {
+    "w": "planks",
+    "n": 19
+   },
+   {
+    "w": "choker",
+    "n": 19
+   },
+   {
+    "w": "thermometer",
+    "n": 18
+   },
+   {
+    "w": "sonofabitch",
+    "n": 18
+   },
+   {
+    "w": "puzzled",
+    "n": 18
+   },
+   {
+    "w": "poncho",
+    "n": 18
+   },
+   {
+    "w": "oughta",
+    "n": 18
+   },
+   {
+    "w": "hurried",
+    "n": 18
+   },
+   {
+    "w": "honking",
+    "n": 18
+   },
+   {
+    "w": "golly",
+    "n": 18
+   },
+   {
+    "w": "goddamned",
+    "n": 18
+   },
+   {
+    "w": "slough",
+    "n": 17
+   },
+   {
+    "w": "hollering",
+    "n": 17
+   },
+   {
+    "w": "panting",
+    "n": 16
+   },
+   {
+    "w": "cuttin",
+    "n": 16
+   }
+  ]
+ },
+ "arc": {
+  "points": [
+   -0.507,
+   -0.629,
+   -0.727,
+   -0.851,
+   -0.876,
+   -0.982,
+   -1.16,
+   -1.321,
+   -1.315,
+   -1.38,
+   -1.235,
+   -0.981,
+   -0.57,
+   -0.315,
+   -0.012,
+   0.296,
+   0.74,
+   1.105,
+   1.498,
+   1.724,
+   1.788,
+   1.687,
+   1.792,
+   1.846,
+   1.999,
+   1.984,
+   2.002,
+   1.9,
+   1.842,
+   1.891,
+   1.962,
+   1.83,
+   1.704,
+   1.35,
+   0.998,
+   0.559,
+   0.156,
+   -0.235,
+   -0.589,
+   -0.883,
+   -1.084,
+   -1.165,
+   -1.05,
+   -0.755,
+   -0.405,
+   0.115,
+   0.508,
+   0.75,
+   0.933,
+   1.102,
+   1.131,
+   1.01,
+   0.731,
+   0.381,
+   -0.136,
+   -0.462,
+   -0.767,
+   -1.023,
+   -1.205,
+   -1.324,
+   -1.204,
+   -1.033,
+   -0.862,
+   -0.612,
+   -0.463,
+   -0.218,
+   -0.009,
+   0.062,
+   0.132,
+   -0.026,
+   -0.224,
+   -0.204,
+   -0.262,
+   -0.266,
+   -0.329,
+   -0.386,
+   -0.344,
+   -0.286,
+   -0.055,
+   0.196,
+   0.173,
+   0.26,
+   0.206,
+   0.214,
+   0.195,
+   0.12,
+   0.055,
+   -0.076,
+   -0.225,
+   -0.379,
+   -0.608,
+   -0.616,
+   -0.754,
+   -0.834,
+   -0.877,
+   -1.037,
+   -1.146,
+   -1.26,
+   -1.23,
+   -1.154
+  ],
+  "chapter_marks": [],
+  "method": "VADER word sentiment on each page's word counts (no text), 100 equal slices, smoothed, z-scored"
+ },
+ "cast": {
+  "nodes": [
+   {
+    "id": "Hank",
+    "mentions": 1172,
+    "first_chapter": 1,
+    "by_chapter": [
+     68,
+     97,
+     161,
+     130,
+     135,
+     176,
+     53,
+     143,
+     97,
+     112
+    ]
+   },
+   {
+    "id": "Joe",
+    "mentions": 613,
+    "first_chapter": 1,
+    "by_chapter": [
+     23,
+     40,
+     79,
+     74,
+     104,
+     55,
+     30,
+     137,
+     67,
+     4
+    ]
+   },
+   {
+    "id": "Lee",
+    "mentions": 493,
+    "first_chapter": 1,
+    "by_chapter": [
+     14,
+     55,
+     84,
+     80,
+     94,
+     36,
+     23,
+     43,
+     10,
+     54
+    ]
+   },
+   {
+    "id": "Viv",
+    "mentions": 423,
+    "first_chapter": 1,
+    "by_chapter": [
+     2,
+     9,
+     46,
+     85,
+     65,
+     6,
+     37,
+     39,
+     49,
+     85
+    ]
+   },
+   {
+    "id": "Henry",
+    "mentions": 395,
+    "first_chapter": 1,
+    "by_chapter": [
+     76,
+     47,
+     39,
+     80,
+     23,
+     8,
+     2,
+     41,
+     60,
+     19
+    ]
+   },
+   {
+    "id": "Ben",
+    "mentions": 320,
+    "first_chapter": 1,
+    "by_chapter": [
+     15,
+     32,
+     44,
+     46,
+     49,
+     36,
+     19,
+     45,
+     26,
+     8
+    ]
+   },
+   {
+    "id": "Draeger",
+    "mentions": 271,
+    "first_chapter": 1,
+    "by_chapter": [
+     70,
+     7,
+     2,
+     6,
+     1,
+     99,
+     60,
+     1,
+     12,
+     13
+    ]
+   },
+   {
+    "id": "Evenwrite",
+    "mentions": 262,
+    "first_chapter": 1,
+    "by_chapter": [
+     29,
+     15,
+     8,
+     4,
+     2,
+     100,
+     67,
+     7,
+     15,
+     15
+    ]
+   },
+   {
+    "id": "Stamper",
+    "mentions": 247,
+    "first_chapter": 1,
+    "by_chapter": [
+     36,
+     16,
+     11,
+     6,
+     32,
+     35,
+     37,
+     22,
+     24,
+     28
+    ]
+   },
+   {
+    "id": "Floyd",
+    "mentions": 183,
+    "first_chapter": 1,
+    "by_chapter": [
+     25,
+     13,
+     6,
+     3,
+     1,
+     82,
+     39,
+     3,
+     7,
+     4
+    ]
+   },
+   {
+    "id": "Teddy",
+    "mentions": 155,
+    "first_chapter": 1,
+    "by_chapter": [
+     20,
+     2,
+     7,
+     6,
+     2,
+     35,
+     35,
+     3,
+     24,
+     21
+    ]
+   },
+   {
+    "id": "Andy",
+    "mentions": 114,
+    "first_chapter": 3,
+    "by_chapter": [
+     0,
+     0,
+     8,
+     4,
+     1,
+     3,
+     4,
+     34,
+     8,
+     52
+    ]
+   }
+  ],
+  "edges": [
+   {
+    "a": "Hank",
+    "b": "Joe",
+    "w": 177
+   },
+   {
+    "a": "Ben",
+    "b": "Joe",
+    "w": 175
+   },
+   {
+    "a": "Hank",
+    "b": "Lee",
+    "w": 165
+   },
+   {
+    "a": "Ben",
+    "b": "Hank",
+    "w": 157
+   },
+   {
+    "a": "Hank",
+    "b": "Viv",
+    "w": 152
+   },
+   {
+    "a": "Hank",
+    "b": "Henry",
+    "w": 130
+   },
+   {
+    "a": "Lee",
+    "b": "Viv",
+    "w": 114
+   },
+   {
+    "a": "Joe",
+    "b": "Lee",
+    "w": 106
+   },
+   {
+    "a": "Hank",
+    "b": "Stamper",
+    "w": 99
+   },
+   {
+    "a": "Ben",
+    "b": "Lee",
+    "w": 91
+   },
+   {
+    "a": "Joe",
+    "b": "Viv",
+    "w": 88
+   },
+   {
+    "a": "Ben",
+    "b": "Henry",
+    "w": 87
+   },
+   {
+    "a": "Henry",
+    "b": "Joe",
+    "w": 86
+   },
+   {
+    "a": "Evenwrite",
+    "b": "Floyd",
+    "w": 81
+   },
+   {
+    "a": "Evenwrite",
+    "b": "Hank",
+    "w": 75
+   },
+   {
+    "a": "Draeger",
+    "b": "Evenwrite",
+    "w": 74
+   },
+   {
+    "a": "Ben",
+    "b": "Viv",
+    "w": 71
+   },
+   {
+    "a": "Henry",
+    "b": "Lee",
+    "w": 67
+   },
+   {
+    "a": "Henry",
+    "b": "Viv",
+    "w": 63
+   },
+   {
+    "a": "Floyd",
+    "b": "Hank",
+    "w": 59
+   },
+   {
+    "a": "Draeger",
+    "b": "Floyd",
+    "w": 57
+   },
+   {
+    "a": "Draeger",
+    "b": "Hank",
+    "w": 51
+   },
+   {
+    "a": "Evenwrite",
+    "b": "Stamper",
+    "w": 50
+   },
+   {
+    "a": "Andy",
+    "b": "Hank",
+    "w": 50
+   },
+   {
+    "a": "Draeger",
+    "b": "Stamper",
+    "w": 43
+   },
+   {
+    "a": "Floyd",
+    "b": "Stamper",
+    "w": 43
+   },
+   {
+    "a": "Henry",
+    "b": "Stamper",
+    "w": 39
+   },
+   {
+    "a": "Evenwrite",
+    "b": "Joe",
+    "w": 37
+   },
+   {
+    "a": "Evenwrite",
+    "b": "Teddy",
+    "w": 36
+   },
+   {
+    "a": "Ben",
+    "b": "Stamper",
+    "w": 34
+   },
+   {
+    "a": "Joe",
+    "b": "Stamper",
+    "w": 33
+   },
+   {
+    "a": "Ben",
+    "b": "Evenwrite",
+    "w": 33
+   },
+   {
+    "a": "Hank",
+    "b": "Teddy",
+    "w": 32
+   },
+   {
+    "a": "Draeger",
+    "b": "Teddy",
+    "w": 32
+   },
+   {
+    "a": "Evenwrite",
+    "b": "Viv",
+    "w": 31
+   },
+   {
+    "a": "Andy",
+    "b": "Joe",
+    "w": 30
+   },
+   {
+    "a": "Floyd",
+    "b": "Teddy",
+    "w": 29
+   },
+   {
+    "a": "Andy",
+    "b": "Lee",
+    "w": 28
+   },
+   {
+    "a": "Lee",
+    "b": "Stamper",
+    "w": 27
+   },
+   {
+    "a": "Stamper",
+    "b": "Viv",
+    "w": 27
+   },
+   {
+    "a": "Stamper",
+    "b": "Teddy",
+    "w": 26
+   },
+   {
+    "a": "Andy",
+    "b": "Ben",
+    "w": 25
+   },
+   {
+    "a": "Andy",
+    "b": "Viv",
+    "w": 25
+   },
+   {
+    "a": "Evenwrite",
+    "b": "Lee",
+    "w": 22
+   },
+   {
+    "a": "Floyd",
+    "b": "Joe",
+    "w": 21
+   },
+   {
+    "a": "Floyd",
+    "b": "Viv",
+    "w": 18
+   },
+   {
+    "a": "Evenwrite",
+    "b": "Henry",
+    "w": 18
+   },
+   {
+    "a": "Draeger",
+    "b": "Joe",
+    "w": 17
+   },
+   {
+    "a": "Ben",
+    "b": "Floyd",
+    "w": 17
+   },
+   {
+    "a": "Draeger",
+    "b": "Viv",
+    "w": 15
+   },
+   {
+    "a": "Ben",
+    "b": "Draeger",
+    "w": 14
+   },
+   {
+    "a": "Draeger",
+    "b": "Lee",
+    "w": 13
+   },
+   {
+    "a": "Henry",
+    "b": "Teddy",
+    "w": 13
+   },
+   {
+    "a": "Andy",
+    "b": "Evenwrite",
+    "w": 13
+   },
+   {
+    "a": "Floyd",
+    "b": "Lee",
+    "w": 12
+   },
+   {
+    "a": "Floyd",
+    "b": "Henry",
+    "w": 12
+   },
+   {
+    "a": "Joe",
+    "b": "Teddy",
+    "w": 11
+   },
+   {
+    "a": "Ben",
+    "b": "Teddy",
+    "w": 11
+   },
+   {
+    "a": "Teddy",
+    "b": "Viv",
+    "w": 11
+   },
+   {
+    "a": "Lee",
+    "b": "Teddy",
+    "w": 8
+   },
+   {
+    "a": "Draeger",
+    "b": "Henry",
+    "w": 7
+   },
+   {
+    "a": "Andy",
+    "b": "Stamper",
+    "w": 6
+   },
+   {
+    "a": "Andy",
+    "b": "Henry",
+    "w": 5
+   },
+   {
+    "a": "Andy",
+    "b": "Teddy",
+    "w": 4
+   },
+   {
+    "a": "Andy",
+    "b": "Floyd",
+    "w": 4
+   },
+   {
+    "a": "Andy",
+    "b": "Draeger",
+    "w": 4
+   }
+  ],
+  "slices": 10,
+  "method": "The most-named proper nouns in HathiTrust's per-page word counts (can include places). Two are linked when named on the same page 3+ times. Columns are tenths of the book."
+ }
+}

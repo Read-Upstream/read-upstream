@@ -1,0 +1,826 @@
+{
+ "slug": "watchers",
+ "source": {
+  "name": "HathiTrust",
+  "id": "mdp.39015066068175",
+  "title": "Watchers /",
+  "url": "https://babel.hathitrust.org/cgi/pt?id=mdp.39015066068175",
+  "edition": "1987"
+ },
+ "method": "word-counts",
+ "auto": true,
+ "role": "page",
+ "label": null,
+ "words": 163396,
+ "sentences": 11390,
+ "pages": 349,
+ "hours_silent": 10.9,
+ "hours_aloud": 18.2,
+ "difficulty": {
+  "fk_grade": 6.1,
+  "words_per_sentence": 14.3,
+  "median_sentence": null,
+  "long_sentence_share": null,
+  "syllables_per_word": 1.36
+ },
+ "dialogue_share": null,
+ "generated": "2026-12-10",
+ "vocabulary": {
+  "unique_words": 11823,
+  "ttr_1000": 0.44,
+  "rare_share": 0.0328,
+  "distinctive": [
+   {
+    "w": "forepaws",
+    "n": 12
+   },
+   {
+    "w": "retriever",
+    "n": 234
+   },
+   {
+    "w": "wagged",
+    "n": 21
+   },
+   {
+    "w": "sycamores",
+    "n": 8
+   },
+   {
+    "w": "nuzzled",
+    "n": 8
+   },
+   {
+    "w": "distemper",
+    "n": 19
+   },
+   {
+    "w": "whined",
+    "n": 23
+   },
+   {
+    "w": "expectantly",
+    "n": 9
+   },
+   {
+    "w": "barked",
+    "n": 34
+   },
+   {
+    "w": "yawned",
+    "n": 11
+   },
+   {
+    "w": "shivered",
+    "n": 10
+   },
+   {
+    "w": "breakwater",
+    "n": 14
+   },
+   {
+    "w": "peered",
+    "n": 13
+   },
+   {
+    "w": "archway",
+    "n": 13
+   },
+   {
+    "w": "shuddered",
+    "n": 8
+   },
+   {
+    "w": "lettered",
+    "n": 13
+   },
+   {
+    "w": "sniffed",
+    "n": 17
+   },
+   {
+    "w": "leaped",
+    "n": 13
+   },
+   {
+    "w": "wagging",
+    "n": 16
+   },
+   {
+    "w": "growled",
+    "n": 9
+   },
+   {
+    "w": "pantry",
+    "n": 31
+   },
+   {
+    "w": "growling",
+    "n": 17
+   },
+   {
+    "w": "stared",
+    "n": 72
+   },
+   {
+    "w": "grinned",
+    "n": 13
+   }
+  ],
+  "words_to_know": [
+   {
+    "w": "retriever",
+    "n": 234
+   },
+   {
+    "w": "barked",
+    "n": 34
+   },
+   {
+    "w": "pantry",
+    "n": 31
+   },
+   {
+    "w": "padded",
+    "n": 25
+   },
+   {
+    "w": "glanced",
+    "n": 25
+   },
+   {
+    "w": "whined",
+    "n": 23
+   },
+   {
+    "w": "wagged",
+    "n": 21
+   },
+   {
+    "w": "hurried",
+    "n": 20
+   },
+   {
+    "w": "sighed",
+    "n": 19
+   },
+   {
+    "w": "foothills",
+    "n": 19
+   },
+   {
+    "w": "distemper",
+    "n": 19
+   },
+   {
+    "w": "sniffed",
+    "n": 17
+   },
+   {
+    "w": "growling",
+    "n": 17
+   },
+   {
+    "w": "blinked",
+    "n": 17
+   },
+   {
+    "w": "wagging",
+    "n": 16
+   },
+   {
+    "w": "petting",
+    "n": 15
+   },
+   {
+    "w": "shivering",
+    "n": 14
+   },
+   {
+    "w": "railing",
+    "n": 14
+   },
+   {
+    "w": "breakwater",
+    "n": 14
+   },
+   {
+    "w": "peered",
+    "n": 13
+   },
+   {
+    "w": "licked",
+    "n": 13
+   },
+   {
+    "w": "lettered",
+    "n": 13
+   },
+   {
+    "w": "leaped",
+    "n": 13
+   },
+   {
+    "w": "intently",
+    "n": 13
+   },
+   {
+    "w": "grinned",
+    "n": 13
+   },
+   {
+    "w": "furiously",
+    "n": 13
+   },
+   {
+    "w": "frowned",
+    "n": 13
+   },
+   {
+    "w": "drapes",
+    "n": 13
+   },
+   {
+    "w": "dashed",
+    "n": 13
+   },
+   {
+    "w": "canyons",
+    "n": 13
+   }
+  ]
+ },
+ "arc": {
+  "points": [
+   -0.586,
+   -0.575,
+   -0.478,
+   -0.361,
+   -0.256,
+   -0.092,
+   -0.031,
+   -0.024,
+   0.012,
+   0.016,
+   0.046,
+   -0.031,
+   -0.155,
+   -0.29,
+   -0.409,
+   -0.438,
+   -0.474,
+   -0.526,
+   -0.5,
+   -0.524,
+   -0.559,
+   -0.56,
+   -0.532,
+   -0.514,
+   -0.553,
+   -0.526,
+   -0.54,
+   -0.684,
+   -0.74,
+   -0.694,
+   -0.657,
+   -0.712,
+   -0.715,
+   -0.738,
+   -0.863,
+   -0.967,
+   -0.936,
+   -0.992,
+   -1.082,
+   -1.191,
+   -1.206,
+   -1.267,
+   -1.222,
+   -1.08,
+   -0.839,
+   -0.727,
+   -0.599,
+   -0.509,
+   -0.391,
+   -0.299,
+   -0.208,
+   -0.158,
+   -0.047,
+   0.008,
+   0.116,
+   0.284,
+   0.483,
+   0.622,
+   0.784,
+   0.971,
+   1.127,
+   1.139,
+   1.086,
+   1.106,
+   1.117,
+   1.174,
+   1.275,
+   1.308,
+   1.366,
+   1.424,
+   1.527,
+   1.679,
+   1.806,
+   1.891,
+   1.828,
+   1.729,
+   1.691,
+   1.575,
+   1.444,
+   1.351,
+   1.262,
+   1.119,
+   1.012,
+   1.036,
+   1.072,
+   1.034,
+   1.006,
+   0.95,
+   0.782,
+   0.499,
+   0.205,
+   -0.121,
+   -0.52,
+   -0.936,
+   -1.291,
+   -1.651,
+   -1.88,
+   -2.072,
+   -2.174,
+   -2.258
+  ],
+  "chapter_marks": [],
+  "method": "VADER word sentiment on each page's word counts (no text), 100 equal slices, smoothed, z-scored"
+ },
+ "cast": {
+  "nodes": [
+   {
+    "id": "Travis",
+    "mentions": 1186,
+    "first_chapter": 1,
+    "by_chapter": [
+     123,
+     91,
+     109,
+     64,
+     76,
+     102,
+     190,
+     125,
+     219,
+     87
+    ]
+   },
+   {
+    "id": "Nora",
+    "mentions": 741,
+    "first_chapter": 1,
+    "by_chapter": [
+     38,
+     33,
+     33,
+     67,
+     68,
+     76,
+     131,
+     70,
+     136,
+     89
+    ]
+   },
+   {
+    "id": "Einstein",
+    "mentions": 694,
+    "first_chapter": 2,
+    "by_chapter": [
+     0,
+     33,
+     72,
+     30,
+     60,
+     76,
+     93,
+     70,
+     184,
+     76
+    ]
+   },
+   {
+    "id": "Lem",
+    "mentions": 344,
+    "first_chapter": 3,
+    "by_chapter": [
+     0,
+     0,
+     66,
+     60,
+     54,
+     72,
+     18,
+     39,
+     11,
+     24
+    ]
+   },
+   {
+    "id": "Vince",
+    "mentions": 245,
+    "first_chapter": 1,
+    "by_chapter": [
+     27,
+     37,
+     53,
+     29,
+     0,
+     21,
+     4,
+     15,
+     0,
+     59
+    ]
+   },
+   {
+    "id": "Walt",
+    "mentions": 192,
+    "first_chapter": 3,
+    "by_chapter": [
+     0,
+     0,
+     61,
+     41,
+     64,
+     18,
+     2,
+     0,
+     0,
+     6
+    ]
+   },
+   {
+    "id": "Garrison",
+    "mentions": 117,
+    "first_chapter": 2,
+    "by_chapter": [
+     0,
+     2,
+     0,
+     17,
+     2,
+     7,
+     26,
+     54,
+     4,
+     5
+    ]
+   },
+   {
+    "id": "Keene",
+    "mentions": 95,
+    "first_chapter": 9,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     84,
+     11
+    ]
+   },
+   {
+    "id": "Streck",
+    "mentions": 92,
+    "first_chapter": 1,
+    "by_chapter": [
+     30,
+     32,
+     22,
+     2,
+     0,
+     4,
+     1,
+     0,
+     1,
+     0
+    ]
+   },
+   {
+    "id": "Cornell",
+    "mentions": 82,
+    "first_chapter": 1,
+    "by_chapter": [
+     5,
+     2,
+     8,
+     0,
+     0,
+     1,
+     18,
+     13,
+     3,
+     32
+    ]
+   },
+   {
+    "id": "Jim",
+    "mentions": 81,
+    "first_chapter": 1,
+    "by_chapter": [
+     1,
+     2,
+     1,
+     1,
+     1,
+     0,
+     0,
+     1,
+     53,
+     21
+    ]
+   },
+   {
+    "id": "Banodyne",
+    "mentions": 78,
+    "first_chapter": 2,
+    "by_chapter": [
+     0,
+     5,
+     24,
+     15,
+     12,
+     9,
+     1,
+     7,
+     1,
+     4
+    ]
+   }
+  ],
+  "edges": [
+   {
+    "a": "Nora",
+    "b": "Travis",
+    "w": 166
+   },
+   {
+    "a": "Einstein",
+    "b": "Travis",
+    "w": 164
+   },
+   {
+    "a": "Einstein",
+    "b": "Nora",
+    "w": 151
+   },
+   {
+    "a": "Lem",
+    "b": "Walt",
+    "w": 42
+   },
+   {
+    "a": "Keene",
+    "b": "Travis",
+    "w": 32
+   },
+   {
+    "a": "Cornell",
+    "b": "Travis",
+    "w": 31
+   },
+   {
+    "a": "Einstein",
+    "b": "Keene",
+    "w": 31
+   },
+   {
+    "a": "Nora",
+    "b": "Streck",
+    "w": 30
+   },
+   {
+    "a": "Keene",
+    "b": "Nora",
+    "w": 30
+   },
+   {
+    "a": "Garrison",
+    "b": "Nora",
+    "w": 28
+   },
+   {
+    "a": "Garrison",
+    "b": "Travis",
+    "w": 28
+   },
+   {
+    "a": "Jim",
+    "b": "Travis",
+    "w": 26
+   },
+   {
+    "a": "Banodyne",
+    "b": "Lem",
+    "w": 25
+   },
+   {
+    "a": "Jim",
+    "b": "Nora",
+    "w": 23
+   },
+   {
+    "a": "Einstein",
+    "b": "Jim",
+    "w": 23
+   },
+   {
+    "a": "Jim",
+    "b": "Keene",
+    "w": 23
+   },
+   {
+    "a": "Cornell",
+    "b": "Nora",
+    "w": 21
+   },
+   {
+    "a": "Einstein",
+    "b": "Garrison",
+    "w": 20
+   },
+   {
+    "a": "Travis",
+    "b": "Vince",
+    "w": 19
+   },
+   {
+    "a": "Cornell",
+    "b": "Einstein",
+    "w": 19
+   },
+   {
+    "a": "Banodyne",
+    "b": "Walt",
+    "w": 19
+   },
+   {
+    "a": "Lem",
+    "b": "Travis",
+    "w": 19
+   },
+   {
+    "a": "Nora",
+    "b": "Vince",
+    "w": 18
+   },
+   {
+    "a": "Lem",
+    "b": "Nora",
+    "w": 18
+   },
+   {
+    "a": "Streck",
+    "b": "Travis",
+    "w": 16
+   },
+   {
+    "a": "Einstein",
+    "b": "Streck",
+    "w": 15
+   },
+   {
+    "a": "Banodyne",
+    "b": "Nora",
+    "w": 15
+   },
+   {
+    "a": "Einstein",
+    "b": "Lem",
+    "w": 14
+   },
+   {
+    "a": "Einstein",
+    "b": "Vince",
+    "w": 13
+   },
+   {
+    "a": "Banodyne",
+    "b": "Travis",
+    "w": 13
+   },
+   {
+    "a": "Banodyne",
+    "b": "Einstein",
+    "w": 12
+   },
+   {
+    "a": "Cornell",
+    "b": "Lem",
+    "w": 11
+   },
+   {
+    "a": "Garrison",
+    "b": "Lem",
+    "w": 11
+   },
+   {
+    "a": "Cornell",
+    "b": "Vince",
+    "w": 10
+   },
+   {
+    "a": "Banodyne",
+    "b": "Vince",
+    "w": 10
+   },
+   {
+    "a": "Travis",
+    "b": "Walt",
+    "w": 8
+   },
+   {
+    "a": "Nora",
+    "b": "Walt",
+    "w": 8
+   },
+   {
+    "a": "Jim",
+    "b": "Lem",
+    "w": 7
+   },
+   {
+    "a": "Einstein",
+    "b": "Walt",
+    "w": 7
+   },
+   {
+    "a": "Banodyne",
+    "b": "Jim",
+    "w": 6
+   },
+   {
+    "a": "Cornell",
+    "b": "Garrison",
+    "w": 6
+   },
+   {
+    "a": "Cornell",
+    "b": "Jim",
+    "w": 5
+   },
+   {
+    "a": "Cornell",
+    "b": "Streck",
+    "w": 5
+   },
+   {
+    "a": "Jim",
+    "b": "Walt",
+    "w": 5
+   },
+   {
+    "a": "Streck",
+    "b": "Vince",
+    "w": 4
+   },
+   {
+    "a": "Banodyne",
+    "b": "Cornell",
+    "w": 4
+   },
+   {
+    "a": "Garrison",
+    "b": "Jim",
+    "w": 4
+   },
+   {
+    "a": "Cornell",
+    "b": "Keene",
+    "w": 4
+   },
+   {
+    "a": "Banodyne",
+    "b": "Garrison",
+    "w": 3
+   },
+   {
+    "a": "Banodyne",
+    "b": "Keene",
+    "w": 3
+   },
+   {
+    "a": "Garrison",
+    "b": "Keene",
+    "w": 3
+   }
+  ],
+  "slices": 10,
+  "method": "The most-named proper nouns in HathiTrust's per-page word counts (can include places). Two are linked when named on the same page 3+ times. Columns are tenths of the book."
+ }
+}

@@ -1,0 +1,415 @@
+{
+ "slug": "heart-of-darkness",
+ "source": {
+  "name": "Project Gutenberg",
+  "id": 219,
+  "title": "Heart of Darkness",
+  "url": "https://www.gutenberg.org/ebooks/219"
+ },
+ "method": "full-text",
+ "auto": true,
+ "role": "page",
+ "label": null,
+ "words": 38761,
+ "sentences": 2384,
+ "hours_silent": 2.6,
+ "hours_aloud": 4.3,
+ "difficulty": {
+  "fk_grade": 6.7,
+  "words_per_sentence": 16.3,
+  "median_sentence": 13.0,
+  "long_sentence_share": 0.065,
+  "syllables_per_word": 1.35
+ },
+ "sentence_hist": [
+  0.2034,
+  0.2122,
+  0.1665,
+  0.1346,
+  0.0973,
+  0.0575,
+  0.0675,
+  0.0361,
+  0.0247
+ ],
+ "dialogue_share": 0.382,
+ "generated": "2026-12-10",
+ "vocabulary": {
+  "unique_words": 5450,
+  "ttr_1000": 0.453,
+  "rare_share": 0.0388,
+  "distinctive": [
+   {
+    "w": "murmured",
+    "n": 10
+   },
+   {
+    "w": "rivets",
+    "n": 14
+   },
+   {
+    "w": "steamboat",
+    "n": 19
+   },
+   {
+    "w": "leaped",
+    "n": 9
+   },
+   {
+    "w": "sombre",
+    "n": 10
+   },
+   {
+    "w": "pilgrims",
+    "n": 31
+   },
+   {
+    "w": "murmur",
+    "n": 8
+   },
+   {
+    "w": "stillness",
+    "n": 9
+   },
+   {
+    "w": "steamer",
+    "n": 19
+   },
+   {
+    "w": "brooding",
+    "n": 9
+   },
+   {
+    "w": "chaps",
+    "n": 8
+   },
+   {
+    "w": "swayed",
+    "n": 8
+   },
+   {
+    "w": "gloom",
+    "n": 10
+   },
+   {
+    "w": "snag",
+    "n": 9
+   },
+   {
+    "w": "ivory",
+    "n": 31
+   },
+   {
+    "w": "shutter",
+    "n": 13
+   },
+   {
+    "w": "savages",
+    "n": 9
+   },
+   {
+    "w": "chap",
+    "n": 11
+   },
+   {
+    "w": "wilderness",
+    "n": 22
+   },
+   {
+    "w": "glance",
+    "n": 17
+   },
+   {
+    "w": "restraint",
+    "n": 9
+   },
+   {
+    "w": "whisper",
+    "n": 11
+   },
+   {
+    "w": "vanished",
+    "n": 10
+   },
+   {
+    "w": "sorrow",
+    "n": 10
+   }
+  ],
+  "words_to_know": [
+   {
+    "w": "steamboat",
+    "n": 19
+   },
+   {
+    "w": "rivets",
+    "n": 14
+   },
+   {
+    "w": "sombre",
+    "n": 10
+   },
+   {
+    "w": "murmured",
+    "n": 10
+   },
+   {
+    "w": "stillness",
+    "n": 9
+   },
+   {
+    "w": "leaped",
+    "n": 9
+   },
+   {
+    "w": "brooding",
+    "n": 9
+   },
+   {
+    "w": "swayed",
+    "n": 8
+   },
+   {
+    "w": "murmur",
+    "n": 8
+   },
+   {
+    "w": "chaps",
+    "n": 8
+   },
+   {
+    "w": "stretcher",
+    "n": 7
+   },
+   {
+    "w": "seaman",
+    "n": 7
+   },
+   {
+    "w": "helmsman",
+    "n": 7
+   },
+   {
+    "w": "eloquence",
+    "n": 7
+   },
+   {
+    "w": "shone",
+    "n": 6
+   },
+   {
+    "w": "inconceivable",
+    "n": 6
+   },
+   {
+    "w": "impenetrable",
+    "n": 6
+   },
+   {
+    "w": "glittering",
+    "n": 6
+   },
+   {
+    "w": "glanced",
+    "n": 6
+   },
+   {
+    "w": "frightful",
+    "n": 6
+   },
+   {
+    "w": "desolation",
+    "n": 6
+   },
+   {
+    "w": "crawled",
+    "n": 6
+   },
+   {
+    "w": "confounded",
+    "n": 6
+   },
+   {
+    "w": "strolled",
+    "n": 5
+   },
+   {
+    "w": "screech",
+    "n": 5
+   },
+   {
+    "w": "pitiless",
+    "n": 5
+   },
+   {
+    "w": "niggers",
+    "n": 5
+   },
+   {
+    "w": "muttered",
+    "n": 5
+   },
+   {
+    "w": "mournful",
+    "n": 5
+   },
+   {
+    "w": "luminous",
+    "n": 5
+   }
+  ]
+ },
+ "chapters": [
+  {
+   "n": 1,
+   "label": "I",
+   "title": null,
+   "words": 14574,
+   "aloud_min": 97,
+   "silent_min": 58
+  },
+  {
+   "n": 2,
+   "label": "II",
+   "title": null,
+   "words": 12341,
+   "aloud_min": 82,
+   "silent_min": 49
+  },
+  {
+   "n": 3,
+   "label": "III",
+   "title": null,
+   "words": 11846,
+   "aloud_min": 79,
+   "silent_min": 47
+  }
+ ],
+ "first_line": "The Nellie, a cruising yawl, swung to her anchor without a flutter of the sails, and was at rest.",
+ "arc": {
+  "points": [
+   2.546,
+   2.491,
+   2.387,
+   2.333,
+   2.37,
+   2.333,
+   2.368,
+   2.296,
+   2.066,
+   1.89,
+   1.623,
+   1.472,
+   1.224,
+   0.779,
+   0.315,
+   -0.132,
+   -0.493,
+   -0.666,
+   -0.808,
+   -0.848,
+   -1.059,
+   -1.171,
+   -1.118,
+   -1.011,
+   -0.932,
+   -0.866,
+   -0.788,
+   -0.724,
+   -0.563,
+   -0.282,
+   -0.076,
+   0.051,
+   0.174,
+   0.357,
+   0.551,
+   0.611,
+   0.669,
+   0.484,
+   0.288,
+   0.174,
+   0.078,
+   -0.129,
+   -0.376,
+   -0.561,
+   -0.692,
+   -0.935,
+   -0.944,
+   -0.979,
+   -1.029,
+   -1.1,
+   -1.006,
+   -0.962,
+   -1.077,
+   -1.121,
+   -0.922,
+   -0.791,
+   -0.695,
+   -0.655,
+   -0.487,
+   -0.347,
+   -0.088,
+   0.243,
+   0.508,
+   0.587,
+   0.563,
+   0.693,
+   0.901,
+   0.941,
+   0.808,
+   0.653,
+   0.472,
+   0.278,
+   0.12,
+   0.086,
+   -0.117,
+   -0.376,
+   -0.511,
+   -0.519,
+   -0.673,
+   -0.765,
+   -0.82,
+   -0.912,
+   -1.062,
+   -1.068,
+   -1.059,
+   -1.032,
+   -0.961,
+   -0.801,
+   -0.659,
+   -0.535,
+   -0.34,
+   -0.124,
+   -0.012,
+   0.113,
+   0.076,
+   -0.005,
+   -0.008,
+   -0.025,
+   -0.041,
+   -0.115
+  ],
+  "chapter_marks": [
+   0.0,
+   37.6,
+   69.44
+  ],
+  "method": "VADER sentence sentiment, 100 equal slices, smoothed, z-scored"
+ },
+ "cast": {
+  "nodes": [
+   {
+    "id": "Kurtz",
+    "mentions": 122,
+    "first_chapter": 1,
+    "by_chapter": [
+     22,
+     35,
+     65
+    ]
+   }
+  ],
+  "edges": [],
+  "method": "Name mentions; two characters are linked when named in the same paragraph (2+ times). Names found automatically: the most-named capitalised words, which can include places."
+ }
+}

@@ -1,0 +1,1338 @@
+{
+ "slug": "she-a-history-of-adventure",
+ "source": {
+  "name": "Project Gutenberg",
+  "id": 3155,
+  "title": "She",
+  "url": "https://www.gutenberg.org/ebooks/3155"
+ },
+ "method": "full-text",
+ "auto": true,
+ "role": "page",
+ "label": null,
+ "words": 110952,
+ "sentences": 4371,
+ "hours_silent": 7.4,
+ "hours_aloud": 12.3,
+ "difficulty": {
+  "fk_grade": 9.8,
+  "words_per_sentence": 25.4,
+  "median_sentence": 22,
+  "long_sentence_share": 0.194,
+  "syllables_per_word": 1.32
+ },
+ "sentence_hist": [
+  0.0888,
+  0.1405,
+  0.1235,
+  0.1187,
+  0.1132,
+  0.0961,
+  0.1391,
+  0.0911,
+  0.089
+ ],
+ "dialogue_share": 0.289,
+ "generated": "2026-12-10",
+ "vocabulary": {
+  "unique_words": 8675,
+  "ttr_1000": 0.429,
+  "rare_share": 0.0347,
+  "distinctive": [
+   {
+    "w": "potsherd",
+    "n": 17
+   },
+   {
+    "w": "sherd",
+    "n": 20
+   },
+   {
+    "w": "thinkest",
+    "n": 8
+   },
+   {
+    "w": "seest",
+    "n": 18
+   },
+   {
+    "w": "uncial",
+    "n": 12
+   },
+   {
+    "w": "sayest",
+    "n": 11
+   },
+   {
+    "w": "whereon",
+    "n": 12
+   },
+   {
+    "w": "perchance",
+    "n": 43
+   },
+   {
+    "w": "dhow",
+    "n": 15
+   },
+   {
+    "w": "wouldst",
+    "n": 21
+   },
+   {
+    "w": "mutes",
+    "n": 33
+   },
+   {
+    "w": "didst",
+    "n": 29
+   },
+   {
+    "w": "knowest",
+    "n": 15
+   },
+   {
+    "w": "feebly",
+    "n": 11
+   },
+   {
+    "w": "wrappings",
+    "n": 9
+   },
+   {
+    "w": "loveliness",
+    "n": 22
+   },
+   {
+    "w": "gauzy",
+    "n": 8
+   },
+   {
+    "w": "canst",
+    "n": 12
+   },
+   {
+    "w": "whither",
+    "n": 17
+   },
+   {
+    "w": "dost",
+    "n": 41
+   },
+   {
+    "w": "aught",
+    "n": 13
+   },
+   {
+    "w": "naught",
+    "n": 41
+   },
+   {
+    "w": "shrieked",
+    "n": 10
+   },
+   {
+    "w": "robed",
+    "n": 11
+   }
+  ],
+  "words_to_know": [
+   {
+    "w": "perchance",
+    "n": 43
+   },
+   {
+    "w": "naught",
+    "n": 41
+   },
+   {
+    "w": "mutes",
+    "n": 33
+   },
+   {
+    "w": "didst",
+    "n": 29
+   },
+   {
+    "w": "obeyed",
+    "n": 26
+   },
+   {
+    "w": "hither",
+    "n": 25
+   },
+   {
+    "w": "bearers",
+    "n": 24
+   },
+   {
+    "w": "loveliness",
+    "n": 22
+   },
+   {
+    "w": "crept",
+    "n": 22
+   },
+   {
+    "w": "wouldst",
+    "n": 21
+   },
+   {
+    "w": "gazed",
+    "n": 21
+   },
+   {
+    "w": "sprang",
+    "n": 20
+   },
+   {
+    "w": "whither",
+    "n": 17
+   },
+   {
+    "w": "veiled",
+    "n": 17
+   },
+   {
+    "w": "paces",
+    "n": 17
+   },
+   {
+    "w": "hollowed",
+    "n": 17
+   },
+   {
+    "w": "swamps",
+    "n": 16
+   },
+   {
+    "w": "trembling",
+    "n": 15
+   },
+   {
+    "w": "shone",
+    "n": 15
+   },
+   {
+    "w": "knowest",
+    "n": 15
+   },
+   {
+    "w": "scarab",
+    "n": 14
+   },
+   {
+    "w": "precipice",
+    "n": 14
+   },
+   {
+    "w": "countenance",
+    "n": 14
+   },
+   {
+    "w": "cavern",
+    "n": 14
+   },
+   {
+    "w": "marshes",
+    "n": 13
+   },
+   {
+    "w": "ghastly",
+    "n": 13
+   },
+   {
+    "w": "aught",
+    "n": 13
+   },
+   {
+    "w": "stair",
+    "n": 12
+   },
+   {
+    "w": "litters",
+    "n": 12
+   },
+   {
+    "w": "canst",
+    "n": 12
+   }
+  ]
+ },
+ "chapters": [
+  {
+   "n": 1,
+   "label": "XXVIII.",
+   "title": "OVER THE MOUNTAIN",
+   "words": 2642,
+   "aloud_min": 18,
+   "silent_min": 11
+  },
+  {
+   "n": 2,
+   "label": "I.",
+   "title": "MY VISITOR",
+   "words": 3383,
+   "aloud_min": 23,
+   "silent_min": 14
+  },
+  {
+   "n": 3,
+   "label": "II.",
+   "title": "THE YEARS ROLL BY",
+   "words": 2407,
+   "aloud_min": 16,
+   "silent_min": 10
+  },
+  {
+   "n": 4,
+   "label": "III.",
+   "title": "THE SHERD OF AMENARTAS",
+   "words": 4061,
+   "aloud_min": 27,
+   "silent_min": 16
+  },
+  {
+   "n": 5,
+   "label": "C.",
+   "title": "FVFIDIVS. C. F. VINDEX",
+   "words": 3229,
+   "aloud_min": 22,
+   "silent_min": 13
+  },
+  {
+   "n": 6,
+   "label": "IV.",
+   "title": "THE SQUALL",
+   "words": 3598,
+   "aloud_min": 24,
+   "silent_min": 14
+  },
+  {
+   "n": 7,
+   "label": "V.",
+   "title": "THE HEAD OF THE ETHIOPIAN",
+   "words": 4318,
+   "aloud_min": 29,
+   "silent_min": 17
+  },
+  {
+   "n": 8,
+   "label": "VI.",
+   "title": "AN EARLY CHRISTIAN CEREMONY",
+   "words": 4503,
+   "aloud_min": 30,
+   "silent_min": 18
+  },
+  {
+   "n": 9,
+   "label": "VII.",
+   "title": "USTANE SINGS",
+   "words": 4167,
+   "aloud_min": 28,
+   "silent_min": 17
+  },
+  {
+   "n": 10,
+   "label": "VIII.",
+   "title": "THE FEAST, AND AFTER!",
+   "words": 3807,
+   "aloud_min": 25,
+   "silent_min": 15
+  },
+  {
+   "n": 11,
+   "label": "IX.",
+   "title": "A LITTLE FOOT",
+   "words": 3009,
+   "aloud_min": 20,
+   "silent_min": 12
+  },
+  {
+   "n": 12,
+   "label": "X.",
+   "title": "SPECULATIONS",
+   "words": 3748,
+   "aloud_min": 25,
+   "silent_min": 15
+  },
+  {
+   "n": 13,
+   "label": "XI.",
+   "title": "THE PLAIN OF KÔR",
+   "words": 3728,
+   "aloud_min": 25,
+   "silent_min": 15
+  },
+  {
+   "n": 14,
+   "label": "XII.",
+   "title": "“SHE”",
+   "words": 4217,
+   "aloud_min": 28,
+   "silent_min": 17
+  },
+  {
+   "n": 15,
+   "label": "XIII.",
+   "title": "AYESHA UNVEILS",
+   "words": 4987,
+   "aloud_min": 33,
+   "silent_min": 20
+  },
+  {
+   "n": 16,
+   "label": "XIV.",
+   "title": "A SOUL IN HELL",
+   "words": 3348,
+   "aloud_min": 22,
+   "silent_min": 13
+  },
+  {
+   "n": 17,
+   "label": "XV.",
+   "title": "AYESHA GIVES JUDGMENT",
+   "words": 3549,
+   "aloud_min": 24,
+   "silent_min": 14
+  },
+  {
+   "n": 18,
+   "label": "XVI.",
+   "title": "THE TOMBS OF KÔR",
+   "words": 4177,
+   "aloud_min": 28,
+   "silent_min": 17
+  },
+  {
+   "n": 19,
+   "label": "XVII.",
+   "title": "THE BALANCE TURNS",
+   "words": 4836,
+   "aloud_min": 32,
+   "silent_min": 19
+  },
+  {
+   "n": 20,
+   "label": "XVIII.",
+   "title": "“GO, WOMAN!”",
+   "words": 4445,
+   "aloud_min": 30,
+   "silent_min": 18
+  },
+  {
+   "n": 21,
+   "label": "XIX.",
+   "title": "“GIVE ME A BLACK GOAT!”",
+   "words": 3385,
+   "aloud_min": 23,
+   "silent_min": 14
+  },
+  {
+   "n": 22,
+   "label": "XX.",
+   "title": "TRIUMPH",
+   "words": 4210,
+   "aloud_min": 28,
+   "silent_min": 17
+  },
+  {
+   "n": 23,
+   "label": "XXI.",
+   "title": "THE DEAD AND LIVING MEET",
+   "words": 3360,
+   "aloud_min": 22,
+   "silent_min": 13
+  },
+  {
+   "n": 24,
+   "label": "XXII.",
+   "title": "JOB HAS A PRESENTIMENT",
+   "words": 4627,
+   "aloud_min": 31,
+   "silent_min": 19
+  },
+  {
+   "n": 25,
+   "label": "XXIII.",
+   "title": "THE TEMPLE OF TRUTH",
+   "words": 3531,
+   "aloud_min": 24,
+   "silent_min": 14
+  },
+  {
+   "n": 26,
+   "label": "XXIV.",
+   "title": "WALKING THE PLANK",
+   "words": 3903,
+   "aloud_min": 26,
+   "silent_min": 16
+  },
+  {
+   "n": 27,
+   "label": "XXV.",
+   "title": "THE SPIRIT OF LIFE",
+   "words": 4950,
+   "aloud_min": 33,
+   "silent_min": 20
+  },
+  {
+   "n": 28,
+   "label": "XXVI.",
+   "title": "WHAT WE SAW",
+   "words": 3629,
+   "aloud_min": 24,
+   "silent_min": 15
+  },
+  {
+   "n": 29,
+   "label": "XXVII.",
+   "title": "WE LEAP",
+   "words": 3198,
+   "aloud_min": 21,
+   "silent_min": 13
+  }
+ ],
+ "first_line": "The next thing I recollect is a feeling of the most dreadful stiffness, and a sort of vague idea passing through my half-awakened brain that I was a carpet that had just been beaten.",
+ "arc": {
+  "points": [
+   -0.094,
+   0.064,
+   0.188,
+   0.279,
+   0.365,
+   0.484,
+   0.727,
+   0.848,
+   0.895,
+   0.941,
+   0.916,
+   0.837,
+   0.767,
+   0.672,
+   0.525,
+   0.357,
+   0.297,
+   0.316,
+   0.289,
+   0.23,
+   0.238,
+   0.296,
+   0.267,
+   0.316,
+   0.185,
+   0.019,
+   -0.198,
+   -0.357,
+   -0.421,
+   -0.493,
+   -0.707,
+   -0.726,
+   -0.733,
+   -0.488,
+   -0.259,
+   0.008,
+   0.22,
+   0.368,
+   0.528,
+   0.792,
+   0.905,
+   1.043,
+   1.02,
+   0.968,
+   0.765,
+   0.572,
+   0.372,
+   0.077,
+   -0.297,
+   -0.598,
+   -0.992,
+   -1.26,
+   -1.477,
+   -1.492,
+   -1.517,
+   -1.562,
+   -1.53,
+   -1.418,
+   -1.387,
+   -1.322,
+   -1.294,
+   -1.312,
+   -1.466,
+   -1.491,
+   -1.525,
+   -1.54,
+   -1.457,
+   -1.286,
+   -1.181,
+   -1.251,
+   -1.308,
+   -1.209,
+   -1.159,
+   -0.985,
+   -0.769,
+   -0.744,
+   -0.7,
+   -0.487,
+   -0.094,
+   0.417,
+   0.793,
+   1.027,
+   1.126,
+   1.218,
+   1.441,
+   1.692,
+   1.856,
+   1.921,
+   1.896,
+   1.815,
+   1.818,
+   1.868,
+   1.734,
+   1.451,
+   0.952,
+   0.282,
+   0.047,
+   -0.265,
+   -0.543,
+   -0.914
+  ],
+  "chapter_marks": [
+   0.0,
+   2.38,
+   5.43,
+   7.6,
+   11.26,
+   14.17,
+   17.41,
+   21.3,
+   25.36,
+   29.12,
+   32.55,
+   35.26,
+   38.64,
+   42.0,
+   45.8,
+   50.3,
+   53.31,
+   56.51,
+   60.28,
+   64.64,
+   68.64,
+   71.69,
+   75.49,
+   78.52,
+   82.69,
+   85.87,
+   89.39,
+   93.85,
+   97.12
+  ],
+  "method": "VADER sentence sentiment, 100 equal slices, smoothed, z-scored"
+ },
+ "cast": {
+  "nodes": [
+   {
+    "id": "Leo",
+    "mentions": 287,
+    "first_chapter": 1,
+    "by_chapter": [
+     9,
+     4,
+     10,
+     18,
+     9,
+     13,
+     21,
+     13,
+     8,
+     14,
+     8,
+     6,
+     8,
+     6,
+     4,
+     5,
+     4,
+     1,
+     11,
+     21,
+     14,
+     17,
+     13,
+     12,
+     4,
+     8,
+     3,
+     11,
+     12
+    ]
+   },
+   {
+    "id": "Ayesha",
+    "mentions": 175,
+    "first_chapter": 1,
+    "by_chapter": [
+     3,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     6,
+     1,
+     6,
+     12,
+     14,
+     25,
+     7,
+     17,
+     12,
+     11,
+     14,
+     19,
+     16,
+     11,
+     1
+    ]
+   },
+   {
+    "id": "Job",
+    "mentions": 165,
+    "first_chapter": 3,
+    "by_chapter": [
+     0,
+     0,
+     6,
+     9,
+     4,
+     17,
+     10,
+     9,
+     9,
+     13,
+     7,
+     4,
+     4,
+     4,
+     1,
+     0,
+     5,
+     0,
+     5,
+     3,
+     7,
+     1,
+     1,
+     16,
+     1,
+     17,
+     4,
+     7,
+     1
+    ]
+   },
+   {
+    "id": "Holly",
+    "mentions": 105,
+    "first_chapter": 2,
+    "by_chapter": [
+     0,
+     11,
+     1,
+     3,
+     0,
+     0,
+     0,
+     0,
+     1,
+     0,
+     0,
+     0,
+     0,
+     0,
+     14,
+     0,
+     7,
+     7,
+     23,
+     12,
+     1,
+     5,
+     1,
+     9,
+     3,
+     3,
+     4,
+     0,
+     0
+    ]
+   },
+   {
+    "id": "Kallikrates",
+    "mentions": 95,
+    "first_chapter": 1,
+    "by_chapter": [
+     2,
+     7,
+     0,
+     9,
+     0,
+     0,
+     1,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     1,
+     2,
+     0,
+     0,
+     6,
+     3,
+     0,
+     16,
+     9,
+     11,
+     3,
+     4,
+     16,
+     5,
+     0
+    ]
+   },
+   {
+    "id": "Billali",
+    "mentions": 93,
+    "first_chapter": 1,
+    "by_chapter": [
+     9,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     4,
+     6,
+     0,
+     7,
+     14,
+     11,
+     16,
+     1,
+     0,
+     5,
+     0,
+     2,
+     0,
+     4,
+     1,
+     0,
+     1,
+     3,
+     5,
+     0,
+     0,
+     4
+    ]
+   },
+   {
+    "id": "Ustane",
+    "mentions": 76,
+    "first_chapter": 8,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     1,
+     10,
+     4,
+     4,
+     2,
+     5,
+     2,
+     3,
+     1,
+     2,
+     0,
+     7,
+     16,
+     3,
+     10,
+     3,
+     2,
+     0,
+     0,
+     1,
+     0,
+     0
+    ]
+   },
+   {
+    "id": "Amahagger",
+    "mentions": 47,
+    "first_chapter": 1,
+    "by_chapter": [
+     4,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     3,
+     8,
+     7,
+     0,
+     2,
+     3,
+     2,
+     1,
+     0,
+     3,
+     2,
+     0,
+     3,
+     3,
+     0,
+     1,
+     1,
+     3,
+     0,
+     1,
+     0,
+     0
+    ]
+   },
+   {
+    "id": "Vincey",
+    "mentions": 38,
+    "first_chapter": 1,
+    "by_chapter": [
+     1,
+     6,
+     10,
+     8,
+     8,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     1,
+     0,
+     0,
+     0,
+     1,
+     0,
+     0,
+     0,
+     0,
+     0,
+     2,
+     1,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "id": "Mahomed",
+    "mentions": 37,
+    "first_chapter": 6,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     10,
+     2,
+     10,
+     1,
+     9,
+     4,
+     0,
+     0,
+     0,
+     1,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "id": "Greek",
+    "mentions": 31,
+    "first_chapter": 2,
+    "by_chapter": [
+     0,
+     2,
+     3,
+     13,
+     3,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     1,
+     0,
+     1,
+     0,
+     2,
+     0,
+     2,
+     2,
+     0,
+     0,
+     0,
+     1,
+     0,
+     1,
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "id": "Egyptian",
+    "mentions": 30,
+    "first_chapter": 1,
+    "by_chapter": [
+     1,
+     1,
+     0,
+     4,
+     1,
+     0,
+     3,
+     0,
+     0,
+     0,
+     1,
+     0,
+     2,
+     0,
+     2,
+     2,
+     0,
+     0,
+     0,
+     1,
+     0,
+     0,
+     1,
+     2,
+     2,
+     0,
+     6,
+     1,
+     0
+    ]
+   },
+   {
+    "id": "Arabic",
+    "mentions": 23,
+    "first_chapter": 2,
+    "by_chapter": [
+     0,
+     1,
+     1,
+     2,
+     1,
+     2,
+     0,
+     4,
+     1,
+     0,
+     0,
+     0,
+     0,
+     2,
+     2,
+     1,
+     1,
+     1,
+     1,
+     2,
+     0,
+     0,
+     0,
+     1,
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   }
+  ],
+  "edges": [
+   {
+    "a": "Job",
+    "b": "Leo",
+    "w": 59
+   },
+   {
+    "a": "Ayesha",
+    "b": "Leo",
+    "w": 43
+   },
+   {
+    "a": "Leo",
+    "b": "Ustane",
+    "w": 31
+   },
+   {
+    "a": "Billali",
+    "b": "Leo",
+    "w": 28
+   },
+   {
+    "a": "Billali",
+    "b": "Job",
+    "w": 19
+   },
+   {
+    "a": "Job",
+    "b": "Ustane",
+    "w": 19
+   },
+   {
+    "a": "Ayesha",
+    "b": "Ustane",
+    "w": 19
+   },
+   {
+    "a": "Billali",
+    "b": "Ustane",
+    "w": 18
+   },
+   {
+    "a": "Job",
+    "b": "Mahomed",
+    "w": 17
+   },
+   {
+    "a": "Ayesha",
+    "b": "Job",
+    "w": 17
+   },
+   {
+    "a": "Ayesha",
+    "b": "Holly",
+    "w": 15
+   },
+   {
+    "a": "Amahagger",
+    "b": "Leo",
+    "w": 13
+   },
+   {
+    "a": "Ayesha",
+    "b": "Billali",
+    "w": 10
+   },
+   {
+    "a": "Leo",
+    "b": "Vincey",
+    "w": 10
+   },
+   {
+    "a": "Ayesha",
+    "b": "Kallikrates",
+    "w": 10
+   },
+   {
+    "a": "Egyptian",
+    "b": "Kallikrates",
+    "w": 10
+   },
+   {
+    "a": "Leo",
+    "b": "Mahomed",
+    "w": 10
+   },
+   {
+    "a": "Amahagger",
+    "b": "Billali",
+    "w": 9
+   },
+   {
+    "a": "Holly",
+    "b": "Kallikrates",
+    "w": 9
+   },
+   {
+    "a": "Amahagger",
+    "b": "Job",
+    "w": 9
+   },
+   {
+    "a": "Greek",
+    "b": "Leo",
+    "w": 8
+   },
+   {
+    "a": "Kallikrates",
+    "b": "Leo",
+    "w": 6
+   },
+   {
+    "a": "Holly",
+    "b": "Leo",
+    "w": 6
+   },
+   {
+    "a": "Greek",
+    "b": "Vincey",
+    "w": 6
+   },
+   {
+    "a": "Arabic",
+    "b": "Leo",
+    "w": 6
+   },
+   {
+    "a": "Egyptian",
+    "b": "Leo",
+    "w": 5
+   },
+   {
+    "a": "Arabic",
+    "b": "Job",
+    "w": 5
+   },
+   {
+    "a": "Amahagger",
+    "b": "Ustane",
+    "w": 5
+   },
+   {
+    "a": "Greek",
+    "b": "Holly",
+    "w": 4
+   },
+   {
+    "a": "Egyptian",
+    "b": "Holly",
+    "w": 4
+   },
+   {
+    "a": "Greek",
+    "b": "Kallikrates",
+    "w": 4
+   },
+   {
+    "a": "Egyptian",
+    "b": "Greek",
+    "w": 4
+   },
+   {
+    "a": "Arabic",
+    "b": "Ustane",
+    "w": 4
+   },
+   {
+    "a": "Amahagger",
+    "b": "Ayesha",
+    "w": 4
+   },
+   {
+    "a": "Arabic",
+    "b": "Holly",
+    "w": 3
+   },
+   {
+    "a": "Billali",
+    "b": "Mahomed",
+    "w": 3
+   },
+   {
+    "a": "Holly",
+    "b": "Job",
+    "w": 3
+   },
+   {
+    "a": "Amahagger",
+    "b": "Holly",
+    "w": 3
+   },
+   {
+    "a": "Amahagger",
+    "b": "Mahomed",
+    "w": 3
+   },
+   {
+    "a": "Ayesha",
+    "b": "Egyptian",
+    "w": 3
+   },
+   {
+    "a": "Egyptian",
+    "b": "Job",
+    "w": 2
+   },
+   {
+    "a": "Mahomed",
+    "b": "Ustane",
+    "w": 2
+   },
+   {
+    "a": "Greek",
+    "b": "Job",
+    "w": 2
+   },
+   {
+    "a": "Amahagger",
+    "b": "Arabic",
+    "w": 2
+   },
+   {
+    "a": "Ayesha",
+    "b": "Greek",
+    "w": 2
+   },
+   {
+    "a": "Amahagger",
+    "b": "Egyptian",
+    "w": 2
+   }
+  ],
+  "method": "Name mentions; two characters are linked when named in the same paragraph (2+ times). Names found automatically: the most-named capitalised words, which can include places."
+ }
+}

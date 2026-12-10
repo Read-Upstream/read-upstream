@@ -1,0 +1,834 @@
+{
+ "slug": "ulysses",
+ "source": {
+  "name": "Project Gutenberg",
+  "id": 4300,
+  "title": "Ulysses",
+  "url": "https://www.gutenberg.org/ebooks/4300"
+ },
+ "method": "full-text",
+ "auto": true,
+ "role": "page",
+ "label": null,
+ "words": 264613,
+ "sentences": 20197,
+ "hours_silent": 17.6,
+ "hours_aloud": 29.4,
+ "difficulty": {
+  "fk_grade": 6.2,
+  "words_per_sentence": 13.1,
+  "median_sentence": 7,
+  "long_sentence_share": 0.05,
+  "syllables_per_word": 1.41
+ },
+ "sentence_hist": [
+  0.42,
+  0.2454,
+  0.1198,
+  0.066,
+  0.0435,
+  0.0253,
+  0.032,
+  0.0169,
+  0.031
+ ],
+ "dialogue_share": 0.0,
+ "generated": "2026-12-10",
+ "vocabulary": {
+  "unique_words": 29709,
+  "ttr_1000": 0.51,
+  "rare_share": 0.0735,
+  "distinctive": [
+   {
+    "w": "eightpence",
+    "n": 8
+   },
+   {
+    "w": "curbstone",
+    "n": 14
+   },
+   {
+    "w": "navvy",
+    "n": 14
+   },
+   {
+    "w": "pianola",
+    "n": 13
+   },
+   {
+    "w": "wellknown",
+    "n": 12
+   },
+   {
+    "w": "metempsychosis",
+    "n": 10
+   },
+   {
+    "w": "twopence",
+    "n": 10
+   },
+   {
+    "w": "viceregal",
+    "n": 12
+   },
+   {
+    "w": "rere",
+    "n": 8
+   },
+   {
+    "w": "gravediggers",
+    "n": 8
+   },
+   {
+    "w": "begat",
+    "n": 29
+   },
+   {
+    "w": "stripling",
+    "n": 12
+   },
+   {
+    "w": "gaily",
+    "n": 14
+   },
+   {
+    "w": "valise",
+    "n": 9
+   },
+   {
+    "w": "hoarsely",
+    "n": 8
+   },
+   {
+    "w": "hoofs",
+    "n": 12
+   },
+   {
+    "w": "newsboys",
+    "n": 9
+   },
+   {
+    "w": "brogues",
+    "n": 8
+   },
+   {
+    "w": "jingling",
+    "n": 11
+   },
+   {
+    "w": "waistcoat",
+    "n": 25
+   },
+   {
+    "w": "forefinger",
+    "n": 13
+   },
+   {
+    "w": "garters",
+    "n": 11
+   },
+   {
+    "w": "petticoats",
+    "n": 10
+   },
+   {
+    "w": "nought",
+    "n": 16
+   }
+  ],
+  "words_to_know": [
+   {
+    "w": "shillings",
+    "n": 52
+   },
+   {
+    "w": "begat",
+    "n": 29
+   },
+   {
+    "w": "waistcoat",
+    "n": 25
+   },
+   {
+    "w": "handkerchief",
+    "n": 25
+   },
+   {
+    "w": "gazed",
+    "n": 25
+   },
+   {
+    "w": "bosom",
+    "n": 24
+   },
+   {
+    "w": "moustache",
+    "n": 23
+   },
+   {
+    "w": "gravely",
+    "n": 21
+   },
+   {
+    "w": "glanced",
+    "n": 21
+   },
+   {
+    "w": "plump",
+    "n": 20
+   },
+   {
+    "w": "shilling",
+    "n": 16
+   },
+   {
+    "w": "saluted",
+    "n": 16
+   },
+   {
+    "w": "odour",
+    "n": 16
+   },
+   {
+    "w": "nought",
+    "n": 16
+   },
+   {
+    "w": "nostrils",
+    "n": 16
+   },
+   {
+    "w": "virgins",
+    "n": 15
+   },
+   {
+    "w": "petticoat",
+    "n": 15
+   },
+   {
+    "w": "murmuring",
+    "n": 15
+   },
+   {
+    "w": "railings",
+    "n": 14
+   },
+   {
+    "w": "nodding",
+    "n": 14
+   },
+   {
+    "w": "knelt",
+    "n": 14
+   },
+   {
+    "w": "gaily",
+    "n": 14
+   },
+   {
+    "w": "wagging",
+    "n": 13
+   },
+   {
+    "w": "swaying",
+    "n": 13
+   },
+   {
+    "w": "sighing",
+    "n": 13
+   },
+   {
+    "w": "sighed",
+    "n": 13
+   },
+   {
+    "w": "murmurs",
+    "n": 13
+   },
+   {
+    "w": "leaping",
+    "n": 13
+   },
+   {
+    "w": "forefinger",
+    "n": 13
+   },
+   {
+    "w": "creaking",
+    "n": 13
+   }
+  ]
+ },
+ "chapters": [
+  {
+   "n": 1,
+   "label": "Whole book",
+   "title": null,
+   "words": 264613,
+   "aloud_min": 1764,
+   "silent_min": 1058
+  }
+ ],
+ "arc": {
+  "points": [
+   -1.154,
+   -1.14,
+   -1.132,
+   -1.118,
+   -1.118,
+   -1.128,
+   -1.117,
+   -1.102,
+   -1.091,
+   -1.091,
+   -1.086,
+   -1.081,
+   -1.084,
+   -1.071,
+   -1.03,
+   -0.99,
+   -0.951,
+   -0.899,
+   -0.834,
+   -0.774,
+   -0.692,
+   -0.599,
+   -0.501,
+   -0.43,
+   -0.376,
+   -0.335,
+   -0.308,
+   -0.292,
+   -0.293,
+   -0.34,
+   -0.391,
+   -0.456,
+   -0.484,
+   -0.493,
+   -0.498,
+   -0.511,
+   -0.527,
+   -0.514,
+   -0.418,
+   -0.288,
+   -0.119,
+   -0.001,
+   0.104,
+   0.226,
+   0.364,
+   0.513,
+   0.638,
+   0.7,
+   0.671,
+   0.58,
+   0.517,
+   0.448,
+   0.366,
+   0.27,
+   0.162,
+   0.063,
+   -0.065,
+   -0.139,
+   -0.195,
+   -0.274,
+   -0.33,
+   -0.388,
+   -0.434,
+   -0.483,
+   -0.545,
+   -0.591,
+   -0.633,
+   -0.659,
+   -0.659,
+   -0.66,
+   -0.642,
+   -0.638,
+   -0.568,
+   -0.419,
+   -0.232,
+   -0.045,
+   0.135,
+   0.296,
+   0.432,
+   0.55,
+   0.728,
+   0.79,
+   0.746,
+   0.649,
+   0.528,
+   0.617,
+   0.709,
+   0.797,
+   0.871,
+   1.084,
+   1.344,
+   1.631,
+   2.01,
+   2.485,
+   2.49,
+   2.574,
+   2.71,
+   2.906,
+   2.883,
+   2.869
+  ],
+  "chapter_marks": [
+   0.0
+  ],
+  "method": "VADER sentence sentiment, 100 equal slices, smoothed, z-scored"
+ },
+ "cast": {
+  "nodes": [
+   {
+    "id": "Bloom",
+    "mentions": 705,
+    "first_chapter": 1,
+    "by_chapter": [
+     705
+    ]
+   },
+   {
+    "id": "Stephen",
+    "mentions": 480,
+    "first_chapter": 1,
+    "by_chapter": [
+     480
+    ]
+   },
+   {
+    "id": "John",
+    "mentions": 188,
+    "first_chapter": 1,
+    "by_chapter": [
+     188
+    ]
+   },
+   {
+    "id": "Dedalus",
+    "mentions": 174,
+    "first_chapter": 1,
+    "by_chapter": [
+     174
+    ]
+   },
+   {
+    "id": "Mulligan",
+    "mentions": 160,
+    "first_chapter": 1,
+    "by_chapter": [
+     160
+    ]
+   },
+   {
+    "id": "Joe",
+    "mentions": 136,
+    "first_chapter": 1,
+    "by_chapter": [
+     136
+    ]
+   },
+   {
+    "id": "Dublin",
+    "mentions": 121,
+    "first_chapter": 1,
+    "by_chapter": [
+     121
+    ]
+   },
+   {
+    "id": "Irish",
+    "mentions": 110,
+    "first_chapter": 1,
+    "by_chapter": [
+     110
+    ]
+   },
+   {
+    "id": "Martin",
+    "mentions": 106,
+    "first_chapter": 1,
+    "by_chapter": [
+     106
+    ]
+   },
+   {
+    "id": "Lenehan",
+    "mentions": 101,
+    "first_chapter": 1,
+    "by_chapter": [
+     101
+    ]
+   },
+   {
+    "id": "Ireland",
+    "mentions": 85,
+    "first_chapter": 1,
+    "by_chapter": [
+     85
+    ]
+   },
+   {
+    "id": "Cunningham",
+    "mentions": 75,
+    "first_chapter": 1,
+    "by_chapter": [
+     75
+    ]
+   },
+   {
+    "id": "Henry",
+    "mentions": 75,
+    "first_chapter": 1,
+    "by_chapter": [
+     75
+    ]
+   },
+   {
+    "id": "Conmee",
+    "mentions": 71,
+    "first_chapter": 1,
+    "by_chapter": [
+     71
+    ]
+   }
+  ],
+  "edges": [
+   {
+    "a": "Cunningham",
+    "b": "Martin",
+    "w": 73
+   },
+   {
+    "a": "Bloom",
+    "b": "Stephen",
+    "w": 51
+   },
+   {
+    "a": "Henry",
+    "b": "John",
+    "w": 27
+   },
+   {
+    "a": "Bloom",
+    "b": "Dublin",
+    "w": 24
+   },
+   {
+    "a": "Mulligan",
+    "b": "Stephen",
+    "w": 20
+   },
+   {
+    "a": "Ireland",
+    "b": "Irish",
+    "w": 19
+   },
+   {
+    "a": "Dedalus",
+    "b": "Stephen",
+    "w": 17
+   },
+   {
+    "a": "Bloom",
+    "b": "John",
+    "w": 17
+   },
+   {
+    "a": "Bloom",
+    "b": "Dedalus",
+    "w": 16
+   },
+   {
+    "a": "Bloom",
+    "b": "Irish",
+    "w": 16
+   },
+   {
+    "a": "Dublin",
+    "b": "Stephen",
+    "w": 14
+   },
+   {
+    "a": "Irish",
+    "b": "John",
+    "w": 13
+   },
+   {
+    "a": "John",
+    "b": "Martin",
+    "w": 12
+   },
+   {
+    "a": "Ireland",
+    "b": "Stephen",
+    "w": 11
+   },
+   {
+    "a": "Dublin",
+    "b": "Irish",
+    "w": 10
+   },
+   {
+    "a": "Cunningham",
+    "b": "John",
+    "w": 10
+   },
+   {
+    "a": "Bloom",
+    "b": "Martin",
+    "w": 10
+   },
+   {
+    "a": "John",
+    "b": "Stephen",
+    "w": 10
+   },
+   {
+    "a": "Bloom",
+    "b": "Henry",
+    "w": 10
+   },
+   {
+    "a": "Dublin",
+    "b": "Ireland",
+    "w": 9
+   },
+   {
+    "a": "Dedalus",
+    "b": "John",
+    "w": 9
+   },
+   {
+    "a": "Dedalus",
+    "b": "Mulligan",
+    "w": 8
+   },
+   {
+    "a": "Irish",
+    "b": "Stephen",
+    "w": 8
+   },
+   {
+    "a": "Conmee",
+    "b": "John",
+    "w": 8
+   },
+   {
+    "a": "Lenehan",
+    "b": "Stephen",
+    "w": 8
+   },
+   {
+    "a": "Dedalus",
+    "b": "Martin",
+    "w": 7
+   },
+   {
+    "a": "Dedalus",
+    "b": "Henry",
+    "w": 7
+   },
+   {
+    "a": "Bloom",
+    "b": "Lenehan",
+    "w": 7
+   },
+   {
+    "a": "Henry",
+    "b": "Irish",
+    "w": 7
+   },
+   {
+    "a": "Dublin",
+    "b": "John",
+    "w": 6
+   },
+   {
+    "a": "Bloom",
+    "b": "Cunningham",
+    "w": 6
+   },
+   {
+    "a": "Cunningham",
+    "b": "Dedalus",
+    "w": 6
+   },
+   {
+    "a": "Henry",
+    "b": "Martin",
+    "w": 6
+   },
+   {
+    "a": "Bloom",
+    "b": "Ireland",
+    "w": 6
+   },
+   {
+    "a": "John",
+    "b": "Mulligan",
+    "w": 6
+   },
+   {
+    "a": "John",
+    "b": "Lenehan",
+    "w": 6
+   },
+   {
+    "a": "Bloom",
+    "b": "Mulligan",
+    "w": 6
+   },
+   {
+    "a": "Bloom",
+    "b": "Joe",
+    "w": 6
+   },
+   {
+    "a": "Dedalus",
+    "b": "Dublin",
+    "w": 5
+   },
+   {
+    "a": "Cunningham",
+    "b": "Henry",
+    "w": 5
+   },
+   {
+    "a": "Irish",
+    "b": "Joe",
+    "w": 5
+   },
+   {
+    "a": "Ireland",
+    "b": "Joe",
+    "w": 5
+   },
+   {
+    "a": "Henry",
+    "b": "Ireland",
+    "w": 4
+   },
+   {
+    "a": "Dedalus",
+    "b": "Lenehan",
+    "w": 4
+   },
+   {
+    "a": "Dedalus",
+    "b": "Irish",
+    "w": 4
+   },
+   {
+    "a": "Ireland",
+    "b": "John",
+    "w": 4
+   },
+   {
+    "a": "Henry",
+    "b": "Lenehan",
+    "w": 4
+   },
+   {
+    "a": "Joe",
+    "b": "John",
+    "w": 4
+   },
+   {
+    "a": "Ireland",
+    "b": "Mulligan",
+    "w": 3
+   },
+   {
+    "a": "Dedalus",
+    "b": "Ireland",
+    "w": 3
+   },
+   {
+    "a": "Conmee",
+    "b": "Cunningham",
+    "w": 3
+   },
+   {
+    "a": "Dublin",
+    "b": "Joe",
+    "w": 3
+   },
+   {
+    "a": "Henry",
+    "b": "Mulligan",
+    "w": 3
+   },
+   {
+    "a": "Lenehan",
+    "b": "Mulligan",
+    "w": 3
+   },
+   {
+    "a": "Henry",
+    "b": "Joe",
+    "w": 3
+   },
+   {
+    "a": "Dublin",
+    "b": "Henry",
+    "w": 3
+   },
+   {
+    "a": "Henry",
+    "b": "Stephen",
+    "w": 3
+   },
+   {
+    "a": "Joe",
+    "b": "Martin",
+    "w": 3
+   },
+   {
+    "a": "Irish",
+    "b": "Mulligan",
+    "w": 2
+   },
+   {
+    "a": "Conmee",
+    "b": "Martin",
+    "w": 2
+   },
+   {
+    "a": "Dublin",
+    "b": "Mulligan",
+    "w": 2
+   },
+   {
+    "a": "Ireland",
+    "b": "Lenehan",
+    "w": 2
+   },
+   {
+    "a": "Dublin",
+    "b": "Lenehan",
+    "w": 2
+   },
+   {
+    "a": "Martin",
+    "b": "Stephen",
+    "w": 2
+   },
+   {
+    "a": "Cunningham",
+    "b": "Irish",
+    "w": 2
+   },
+   {
+    "a": "Irish",
+    "b": "Martin",
+    "w": 2
+   },
+   {
+    "a": "Dedalus",
+    "b": "Joe",
+    "w": 2
+   }
+  ],
+  "method": "Name mentions; two characters are linked when named in the same paragraph (2+ times). Names found automatically: the most-named capitalised words, which can include places."
+ }
+}

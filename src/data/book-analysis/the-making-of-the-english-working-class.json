@@ -1,0 +1,901 @@
+{
+ "slug": "the-making-of-the-english-working-class",
+ "source": {
+  "name": "HathiTrust",
+  "id": "dul1.ark:/13960/t1tf52m8n",
+  "title": "The making of the English working class.",
+  "url": "https://babel.hathitrust.org/cgi/pt?id=dul1.ark:/13960/t1tf52m8n",
+  "edition": "1964"
+ },
+ "method": "word-counts",
+ "auto": true,
+ "role": "page",
+ "label": null,
+ "words": 328324,
+ "sentences": 13849,
+ "pages": 842,
+ "hours_silent": 21.9,
+ "hours_aloud": 36.5,
+ "difficulty": {
+  "fk_grade": 12.2,
+  "words_per_sentence": 23.7,
+  "median_sentence": null,
+  "long_sentence_share": null,
+  "syllables_per_word": 1.58
+ },
+ "dialogue_share": null,
+ "generated": "2026-12-10",
+ "vocabulary": {
+  "unique_words": 19510,
+  "ttr_1000": 0.473,
+  "rare_share": 0.0525,
+  "distinctive": [
+   {
+    "w": "outworkers",
+    "n": 35
+   },
+   {
+    "w": "croppers",
+    "n": 81
+   },
+   {
+    "w": "unstamped",
+    "n": 13
+   },
+   {
+    "w": "workingclass",
+    "n": 11
+   },
+   {
+    "w": "combers",
+    "n": 10
+   },
+   {
+    "w": "paternalist",
+    "n": 19
+   },
+   {
+    "w": "insurrectionary",
+    "n": 44
+   },
+   {
+    "w": "placemen",
+    "n": 13
+   },
+   {
+    "w": "egalite",
+    "n": 8
+   },
+   {
+    "w": "stockinger",
+    "n": 10
+   },
+   {
+    "w": "cordwainers",
+    "n": 9
+   },
+   {
+    "w": "banditti",
+    "n": 8
+   },
+   {
+    "w": "tumults",
+    "n": 9
+   },
+   {
+    "w": "journeymen",
+    "n": 73
+   },
+   {
+    "w": "pitmen",
+    "n": 9
+   },
+   {
+    "w": "passim",
+    "n": 35
+   },
+   {
+    "w": "weavers",
+    "n": 363
+   },
+   {
+    "w": "hoys",
+    "n": 9
+   },
+   {
+    "w": "shoemakers",
+    "n": 48
+   },
+   {
+    "w": "fustian",
+    "n": 10
+   },
+   {
+    "w": "clothiers",
+    "n": 25
+   },
+   {
+    "w": "propertied",
+    "n": 11
+   },
+   {
+    "w": "cutlers",
+    "n": 14
+   },
+   {
+    "w": "demoralisation",
+    "n": 8
+   }
+  ],
+  "words_to_know": [
+   {
+    "w": "weavers",
+    "n": 363
+   },
+   {
+    "w": "reformers",
+    "n": 271
+   },
+   {
+    "w": "labourers",
+    "n": 183
+   },
+   {
+    "w": "artisans",
+    "n": 180
+   },
+   {
+    "w": "agitation",
+    "n": 141
+   },
+   {
+    "w": "labourer",
+    "n": 124
+   },
+   {
+    "w": "artisan",
+    "n": 117
+   },
+   {
+    "w": "journeymen",
+    "n": 73
+   },
+   {
+    "w": "tradesmen",
+    "n": 64
+   },
+   {
+    "w": "woollen",
+    "n": 57
+   },
+   {
+    "w": "unionism",
+    "n": 57
+   },
+   {
+    "w": "spinners",
+    "n": 56
+   },
+   {
+    "w": "gentry",
+    "n": 50
+   },
+   {
+    "w": "informer",
+    "n": 49
+   },
+   {
+    "w": "shoemakers",
+    "n": 48
+   },
+   {
+    "w": "looms",
+    "n": 47
+   },
+   {
+    "w": "unionists",
+    "n": 45
+   },
+   {
+    "w": "reformer",
+    "n": 45
+   },
+   {
+    "w": "tailors",
+    "n": 44
+   },
+   {
+    "w": "seditious",
+    "n": 44
+   },
+   {
+    "w": "preachers",
+    "n": 43
+   },
+   {
+    "w": "knitters",
+    "n": 42
+   },
+   {
+    "w": "aristocracy",
+    "n": 39
+   },
+   {
+    "w": "workmen",
+    "n": 38
+   },
+   {
+    "w": "unskilled",
+    "n": 35
+   },
+   {
+    "w": "insurrection",
+    "n": 35
+   },
+   {
+    "w": "oaths",
+    "n": 33
+   },
+   {
+    "w": "dishonourable",
+    "n": 33
+   },
+   {
+    "w": "labouring",
+    "n": 32
+   },
+   {
+    "w": "doctrines",
+    "n": 32
+   }
+  ]
+ },
+ "arc": {
+  "points": [
+   1.184,
+   1.093,
+   1.05,
+   1.024,
+   0.962,
+   0.729,
+   0.65,
+   0.582,
+   0.57,
+   0.551,
+   0.58,
+   0.561,
+   0.501,
+   0.501,
+   0.572,
+   0.617,
+   0.61,
+   0.481,
+   0.353,
+   0.255,
+   0.171,
+   0.161,
+   0.099,
+   0.005,
+   -0.118,
+   -0.145,
+   -0.031,
+   0.048,
+   0.001,
+   -0.038,
+   -0.189,
+   -0.307,
+   -0.405,
+   -0.438,
+   -0.511,
+   -0.652,
+   -0.766,
+   -0.812,
+   -0.826,
+   -0.741,
+   -0.615,
+   -0.437,
+   -0.36,
+   -0.318,
+   -0.267,
+   -0.167,
+   -0.067,
+   0.031,
+   0.117,
+   0.134,
+   0.032,
+   -0.092,
+   -0.152,
+   -0.218,
+   -0.367,
+   -0.461,
+   -0.635,
+   -0.839,
+   -1.077,
+   -1.285,
+   -1.39,
+   -1.572,
+   -1.745,
+   -1.85,
+   -1.983,
+   -1.989,
+   -1.987,
+   -1.853,
+   -1.62,
+   -1.433,
+   -1.224,
+   -0.988,
+   -0.808,
+   -0.694,
+   -0.664,
+   -0.584,
+   -0.576,
+   -0.648,
+   -0.692,
+   -0.636,
+   -0.571,
+   -0.415,
+   -0.197,
+   0.089,
+   0.342,
+   0.653,
+   1.034,
+   1.397,
+   1.628,
+   1.813,
+   1.931,
+   2.043,
+   2.058,
+   2.076,
+   1.986,
+   1.789,
+   1.691,
+   1.634,
+   1.572,
+   1.494
+  ],
+  "chapter_marks": [],
+  "method": "VADER word sentiment on each page's word counts (no text), 100 equal slices, smoothed, z-scored"
+ },
+ "cast": {
+  "nodes": [
+   {
+    "id": "London",
+    "mentions": 507,
+    "first_chapter": 1,
+    "by_chapter": [
+     65,
+     68,
+     59,
+     21,
+     10,
+     49,
+     25,
+     108,
+     44,
+     58
+    ]
+   },
+   {
+    "id": "Cobbett",
+    "mentions": 335,
+    "first_chapter": 1,
+    "by_chapter": [
+     10,
+     1,
+     16,
+     7,
+     15,
+     54,
+     1,
+     93,
+     102,
+     36
+    ]
+   },
+   {
+    "id": "John",
+    "mentions": 269,
+    "first_chapter": 1,
+    "by_chapter": [
+     35,
+     48,
+     16,
+     13,
+     23,
+     20,
+     18,
+     22,
+     19,
+     55
+    ]
+   },
+   {
+    "id": "England",
+    "mentions": 239,
+    "first_chapter": 1,
+    "by_chapter": [
+     26,
+     29,
+     27,
+     22,
+     35,
+     36,
+     7,
+     15,
+     18,
+     24
+    ]
+   },
+   {
+    "id": "Leeds",
+    "mentions": 231,
+    "first_chapter": 1,
+    "by_chapter": [
+     10,
+     15,
+     4,
+     31,
+     14,
+     27,
+     51,
+     35,
+     13,
+     31
+    ]
+   },
+   {
+    "id": "Lancashire",
+    "mentions": 216,
+    "first_chapter": 1,
+    "by_chapter": [
+     3,
+     6,
+     6,
+     32,
+     26,
+     16,
+     54,
+     48,
+     12,
+     13
+    ]
+   },
+   {
+    "id": "Nottingham",
+    "mentions": 194,
+    "first_chapter": 1,
+    "by_chapter": [
+     13,
+     7,
+     4,
+     0,
+     5,
+     26,
+     67,
+     48,
+     10,
+     14
+    ]
+   },
+   {
+    "id": "Paine",
+    "mentions": 190,
+    "first_chapter": 1,
+    "by_chapter": [
+     56,
+     83,
+     5,
+     0,
+     2,
+     7,
+     1,
+     4,
+     17,
+     15
+    ]
+   },
+   {
+    "id": "Sheffield",
+    "mentions": 183,
+    "first_chapter": 1,
+    "by_chapter": [
+     9,
+     50,
+     6,
+     14,
+     18,
+     28,
+     17,
+     22,
+     5,
+     14
+    ]
+   },
+   {
+    "id": "Yorkshire",
+    "mentions": 157,
+    "first_chapter": 1,
+    "by_chapter": [
+     13,
+     8,
+     6,
+     15,
+     4,
+     18,
+     43,
+     19,
+     11,
+     20
+    ]
+   },
+   {
+    "id": "Thomas",
+    "mentions": 154,
+    "first_chapter": 1,
+    "by_chapter": [
+     18,
+     30,
+     12,
+     2,
+     7,
+     9,
+     10,
+     25,
+     10,
+     31
+    ]
+   },
+   {
+    "id": "Hunt",
+    "mentions": 151,
+    "first_chapter": 1,
+    "by_chapter": [
+     1,
+     0,
+     2,
+     0,
+     4,
+     10,
+     0,
+     79,
+     47,
+     8
+    ]
+   }
+  ],
+  "edges": [
+   {
+    "a": "John",
+    "b": "London",
+    "w": 80
+   },
+   {
+    "a": "Cobbett",
+    "b": "London",
+    "w": 65
+   },
+   {
+    "a": "London",
+    "b": "Sheffield",
+    "w": 62
+   },
+   {
+    "a": "Lancashire",
+    "b": "London",
+    "w": 58
+   },
+   {
+    "a": "England",
+    "b": "London",
+    "w": 56
+   },
+   {
+    "a": "London",
+    "b": "Thomas",
+    "w": 55
+   },
+   {
+    "a": "Lancashire",
+    "b": "Yorkshire",
+    "w": 51
+   },
+   {
+    "a": "London",
+    "b": "Nottingham",
+    "w": 51
+   },
+   {
+    "a": "London",
+    "b": "Yorkshire",
+    "w": 47
+   },
+   {
+    "a": "Leeds",
+    "b": "London",
+    "w": 45
+   },
+   {
+    "a": "John",
+    "b": "Thomas",
+    "w": 42
+   },
+   {
+    "a": "England",
+    "b": "John",
+    "w": 42
+   },
+   {
+    "a": "Hunt",
+    "b": "London",
+    "w": 42
+   },
+   {
+    "a": "Leeds",
+    "b": "Sheffield",
+    "w": 39
+   },
+   {
+    "a": "John",
+    "b": "Lancashire",
+    "w": 38
+   },
+   {
+    "a": "Nottingham",
+    "b": "Yorkshire",
+    "w": 37
+   },
+   {
+    "a": "England",
+    "b": "Lancashire",
+    "w": 35
+   },
+   {
+    "a": "Cobbett",
+    "b": "England",
+    "w": 35
+   },
+   {
+    "a": "Cobbett",
+    "b": "Hunt",
+    "w": 35
+   },
+   {
+    "a": "Nottingham",
+    "b": "Sheffield",
+    "w": 35
+   },
+   {
+    "a": "Cobbett",
+    "b": "Lancashire",
+    "w": 34
+   },
+   {
+    "a": "Leeds",
+    "b": "Yorkshire",
+    "w": 33
+   },
+   {
+    "a": "Lancashire",
+    "b": "Leeds",
+    "w": 33
+   },
+   {
+    "a": "John",
+    "b": "Leeds",
+    "w": 32
+   },
+   {
+    "a": "Leeds",
+    "b": "Nottingham",
+    "w": 32
+   },
+   {
+    "a": "Paine",
+    "b": "Thomas",
+    "w": 31
+   },
+   {
+    "a": "John",
+    "b": "Sheffield",
+    "w": 31
+   },
+   {
+    "a": "Lancashire",
+    "b": "Sheffield",
+    "w": 31
+   },
+   {
+    "a": "John",
+    "b": "Yorkshire",
+    "w": 30
+   },
+   {
+    "a": "John",
+    "b": "Nottingham",
+    "w": 30
+   },
+   {
+    "a": "London",
+    "b": "Paine",
+    "w": 29
+   },
+   {
+    "a": "England",
+    "b": "Sheffield",
+    "w": 29
+   },
+   {
+    "a": "Lancashire",
+    "b": "Nottingham",
+    "w": 29
+   },
+   {
+    "a": "Sheffield",
+    "b": "Thomas",
+    "w": 28
+   },
+   {
+    "a": "John",
+    "b": "Paine",
+    "w": 28
+   },
+   {
+    "a": "Cobbett",
+    "b": "Leeds",
+    "w": 25
+   },
+   {
+    "a": "Nottingham",
+    "b": "Thomas",
+    "w": 24
+   },
+   {
+    "a": "Cobbett",
+    "b": "John",
+    "w": 24
+   },
+   {
+    "a": "England",
+    "b": "Yorkshire",
+    "w": 23
+   },
+   {
+    "a": "England",
+    "b": "Paine",
+    "w": 23
+   },
+   {
+    "a": "England",
+    "b": "Thomas",
+    "w": 22
+   },
+   {
+    "a": "Cobbett",
+    "b": "Paine",
+    "w": 22
+   },
+   {
+    "a": "Cobbett",
+    "b": "Thomas",
+    "w": 22
+   },
+   {
+    "a": "Lancashire",
+    "b": "Thomas",
+    "w": 21
+   },
+   {
+    "a": "Thomas",
+    "b": "Yorkshire",
+    "w": 21
+   },
+   {
+    "a": "Cobbett",
+    "b": "Nottingham",
+    "w": 21
+   },
+   {
+    "a": "England",
+    "b": "Leeds",
+    "w": 21
+   },
+   {
+    "a": "Cobbett",
+    "b": "Sheffield",
+    "w": 21
+   },
+   {
+    "a": "Leeds",
+    "b": "Thomas",
+    "w": 21
+   },
+   {
+    "a": "Hunt",
+    "b": "John",
+    "w": 20
+   },
+   {
+    "a": "Sheffield",
+    "b": "Yorkshire",
+    "w": 19
+   },
+   {
+    "a": "Hunt",
+    "b": "Lancashire",
+    "w": 19
+   },
+   {
+    "a": "Cobbett",
+    "b": "Yorkshire",
+    "w": 17
+   },
+   {
+    "a": "Paine",
+    "b": "Sheffield",
+    "w": 17
+   },
+   {
+    "a": "England",
+    "b": "Nottingham",
+    "w": 15
+   },
+   {
+    "a": "Hunt",
+    "b": "Leeds",
+    "w": 12
+   },
+   {
+    "a": "England",
+    "b": "Hunt",
+    "w": 12
+   },
+   {
+    "a": "Hunt",
+    "b": "Sheffield",
+    "w": 11
+   },
+   {
+    "a": "Hunt",
+    "b": "Nottingham",
+    "w": 11
+   },
+   {
+    "a": "Hunt",
+    "b": "Thomas",
+    "w": 10
+   },
+   {
+    "a": "Paine",
+    "b": "Yorkshire",
+    "w": 9
+   },
+   {
+    "a": "Nottingham",
+    "b": "Paine",
+    "w": 9
+   },
+   {
+    "a": "Leeds",
+    "b": "Paine",
+    "w": 9
+   },
+   {
+    "a": "Hunt",
+    "b": "Yorkshire",
+    "w": 9
+   },
+   {
+    "a": "Lancashire",
+    "b": "Paine",
+    "w": 8
+   },
+   {
+    "a": "Hunt",
+    "b": "Paine",
+    "w": 4
+   }
+  ],
+  "slices": 10,
+  "method": "The most-named proper nouns in HathiTrust's per-page word counts (can include places). Two are linked when named on the same page 3+ times. Columns are tenths of the book."
+ }
+}

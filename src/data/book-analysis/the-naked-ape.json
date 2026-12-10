@@ -1,0 +1,423 @@
+{
+ "slug": "the-naked-ape",
+ "source": {
+  "name": "HathiTrust",
+  "id": "mdp.39015004339936",
+  "title": "The naked ape; a zoologist's study of the human animal.",
+  "url": "https://babel.hathitrust.org/cgi/pt?id=mdp.39015004339936",
+  "edition": "1967"
+ },
+ "method": "word-counts",
+ "auto": true,
+ "role": "page",
+ "label": null,
+ "words": 76174,
+ "sentences": 4156,
+ "pages": 264,
+ "hours_silent": 5.1,
+ "hours_aloud": 8.5,
+ "difficulty": {
+  "fk_grade": 10.2,
+  "words_per_sentence": 18.3,
+  "median_sentence": null,
+  "long_sentence_share": null,
+  "syllables_per_word": 1.58
+ },
+ "dialogue_share": null,
+ "generated": "2026-12-10",
+ "vocabulary": {
+  "unique_words": 7580,
+  "ttr_1000": 0.44,
+  "rare_share": 0.0289,
+  "distinctive": [
+   {
+    "w": "neoteny",
+    "n": 9
+   },
+   {
+    "w": "copulatory",
+    "n": 10
+   },
+   {
+    "w": "copulation",
+    "n": 27
+   },
+   {
+    "w": "vaso",
+    "n": 8
+   },
+   {
+    "w": "primate",
+    "n": 93
+   },
+   {
+    "w": "imprinting",
+    "n": 14
+   },
+   {
+    "w": "inborn",
+    "n": 13
+   },
+   {
+    "w": "carnivore",
+    "n": 22
+   },
+   {
+    "w": "chimpanzee",
+    "n": 41
+   },
+   {
+    "w": "vocalizations",
+    "n": 9
+   },
+   {
+    "w": "primates",
+    "n": 68
+   },
+   {
+    "w": "carnivores",
+    "n": 29
+   },
+   {
+    "w": "postures",
+    "n": 18
+   },
+   {
+    "w": "zoologist",
+    "n": 10
+   },
+   {
+    "w": "chimpanzees",
+    "n": 28
+   },
+   {
+    "w": "odours",
+    "n": 8
+   },
+   {
+    "w": "grooming",
+    "n": 69
+   },
+   {
+    "w": "appeasement",
+    "n": 15
+   },
+   {
+    "w": "anthropomorphic",
+    "n": 12
+   },
+   {
+    "w": "labia",
+    "n": 11
+   },
+   {
+    "w": "arousal",
+    "n": 28
+   },
+   {
+    "w": "infantile",
+    "n": 13
+   },
+   {
+    "w": "apes",
+    "n": 53
+   },
+   {
+    "w": "exploratory",
+    "n": 27
+   }
+  ],
+  "words_to_know": [
+   {
+    "w": "primate",
+    "n": 93
+   },
+   {
+    "w": "primates",
+    "n": 68
+   },
+   {
+    "w": "chimpanzee",
+    "n": 41
+   },
+   {
+    "w": "carnivores",
+    "n": 29
+   },
+   {
+    "w": "chimpanzees",
+    "n": 28
+   },
+   {
+    "w": "arousal",
+    "n": 28
+   },
+   {
+    "w": "exploratory",
+    "n": 27
+   },
+   {
+    "w": "copulation",
+    "n": 27
+   },
+   {
+    "w": "genitals",
+    "n": 23
+   },
+   {
+    "w": "carnivore",
+    "n": 22
+   },
+   {
+    "w": "postures",
+    "n": 18
+   },
+   {
+    "w": "submissive",
+    "n": 17
+   },
+   {
+    "w": "courtship",
+    "n": 16
+   },
+   {
+    "w": "biologically",
+    "n": 16
+   },
+   {
+    "w": "appeasement",
+    "n": 15
+   },
+   {
+    "w": "imprinting",
+    "n": 14
+   },
+   {
+    "w": "mated",
+    "n": 13
+   },
+   {
+    "w": "infantile",
+    "n": 13
+   },
+   {
+    "w": "inborn",
+    "n": 13
+   },
+   {
+    "w": "stylized",
+    "n": 12
+   },
+   {
+    "w": "anthropomorphic",
+    "n": 12
+   },
+   {
+    "w": "labia",
+    "n": 11
+   },
+   {
+    "w": "zoologist",
+    "n": 10
+   },
+   {
+    "w": "smacking",
+    "n": 10
+   },
+   {
+    "w": "mammalian",
+    "n": 10
+   },
+   {
+    "w": "ejaculation",
+    "n": 10
+   },
+   {
+    "w": "vocalizations",
+    "n": 9
+   },
+   {
+    "w": "tactile",
+    "n": 9
+   },
+   {
+    "w": "rearing",
+    "n": 9
+   },
+   {
+    "w": "fleas",
+    "n": 9
+   }
+  ]
+ },
+ "arc": {
+  "points": [
+   -0.206,
+   -0.266,
+   -0.286,
+   -0.27,
+   -0.272,
+   -0.252,
+   -0.239,
+   -0.212,
+   -0.215,
+   -0.087,
+   0.045,
+   0.162,
+   0.216,
+   0.325,
+   0.394,
+   0.447,
+   0.538,
+   0.692,
+   0.784,
+   0.909,
+   1.025,
+   1.25,
+   1.413,
+   1.542,
+   1.673,
+   1.74,
+   1.738,
+   1.688,
+   1.567,
+   1.458,
+   1.207,
+   0.947,
+   0.72,
+   0.488,
+   0.341,
+   0.226,
+   0.154,
+   0.094,
+   -0.007,
+   -0.062,
+   -0.018,
+   0.066,
+   0.176,
+   0.169,
+   0.184,
+   0.216,
+   0.31,
+   0.47,
+   0.668,
+   0.747,
+   0.759,
+   0.775,
+   0.79,
+   0.683,
+   0.444,
+   0.134,
+   -0.283,
+   -0.752,
+   -1.146,
+   -1.515,
+   -1.899,
+   -2.209,
+   -2.428,
+   -2.512,
+   -2.524,
+   -2.421,
+   -2.239,
+   -2.081,
+   -1.895,
+   -1.736,
+   -1.56,
+   -1.359,
+   -1.134,
+   -0.957,
+   -0.761,
+   -0.569,
+   -0.387,
+   -0.214,
+   0.019,
+   0.223,
+   0.444,
+   0.574,
+   0.703,
+   0.758,
+   0.745,
+   0.766,
+   0.737,
+   0.658,
+   0.558,
+   0.41,
+   0.298,
+   0.183,
+   0.056,
+   -0.064,
+   -0.233,
+   -0.333,
+   -0.388,
+   -0.44,
+   -0.497,
+   -0.577
+  ],
+  "chapter_marks": [],
+  "method": "VADER word sentiment on each page's word counts (no text), 100 equal slices, smoothed, z-scored"
+ },
+ "cast": {
+  "nodes": [
+   {
+    "id": "Morris",
+    "mentions": 25,
+    "first_chapter": 1,
+    "by_chapter": [
+     3,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     22
+    ]
+   },
+   {
+    "id": "London",
+    "mentions": 16,
+    "first_chapter": 10,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     16
+    ]
+   },
+   {
+    "id": "York",
+    "mentions": 15,
+    "first_chapter": 10,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     15
+    ]
+   }
+  ],
+  "edges": [
+   {
+    "a": "London",
+    "b": "York",
+    "w": 5
+   }
+  ],
+  "slices": 10,
+  "method": "The most-named proper nouns in HathiTrust's per-page word counts (can include places). Two are linked when named on the same page 3+ times. Columns are tenths of the book."
+ }
+}

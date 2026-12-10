@@ -1,0 +1,871 @@
+{
+ "slug": "history",
+ "source": {
+  "name": "HathiTrust",
+  "id": "mdp.39015008692561",
+  "title": "History : a novel /",
+  "url": "https://babel.hathitrust.org/cgi/pt?id=mdp.39015008692561",
+  "edition": "1977"
+ },
+ "method": "word-counts",
+ "auto": true,
+ "role": "page",
+ "label": null,
+ "words": 245537,
+ "sentences": 12247,
+ "pages": 571,
+ "hours_silent": 16.4,
+ "hours_aloud": 27.3,
+ "difficulty": {
+  "fk_grade": 9.3,
+  "words_per_sentence": 20.0,
+  "median_sentence": null,
+  "long_sentence_share": null,
+  "syllables_per_word": 1.44
+ },
+ "dialogue_share": null,
+ "generated": "2026-12-10",
+ "vocabulary": {
+  "unique_words": 15017,
+  "ttr_1000": 0.466,
+  "rare_share": 0.0366,
+  "distinctive": [
+   {
+    "w": "toilsome",
+    "n": 8
+   },
+   {
+    "w": "daybed",
+    "n": 12
+   },
+   {
+    "w": "ingenuous",
+    "n": 13
+   },
+   {
+    "w": "repugnance",
+    "n": 11
+   },
+   {
+    "w": "hovels",
+    "n": 9
+   },
+   {
+    "w": "wakened",
+    "n": 10
+   },
+   {
+    "w": "wallows",
+    "n": 9
+   },
+   {
+    "w": "pallor",
+    "n": 13
+   },
+   {
+    "w": "waked",
+    "n": 11
+   },
+   {
+    "w": "heedless",
+    "n": 8
+   },
+   {
+    "w": "stupefied",
+    "n": 8
+   },
+   {
+    "w": "shepherdess",
+    "n": 9
+   },
+   {
+    "w": "ersatz",
+    "n": 12
+   },
+   {
+    "w": "stammered",
+    "n": 8
+   },
+   {
+    "w": "glimpsed",
+    "n": 26
+   },
+   {
+    "w": "convulsive",
+    "n": 8
+   },
+   {
+    "w": "grimace",
+    "n": 21
+   },
+   {
+    "w": "latrine",
+    "n": 16
+   },
+   {
+    "w": "imperceptible",
+    "n": 15
+   },
+   {
+    "w": "snickering",
+    "n": 8
+   },
+   {
+    "w": "frowning",
+    "n": 24
+   },
+   {
+    "w": "murmured",
+    "n": 16
+   },
+   {
+    "w": "insistently",
+    "n": 8
+   },
+   {
+    "w": "lire",
+    "n": 34
+   }
+  ],
+  "words_to_know": [
+   {
+    "w": "dazed",
+    "n": 36
+   },
+   {
+    "w": "comical",
+    "n": 33
+   },
+   {
+    "w": "huddled",
+    "n": 30
+   },
+   {
+    "w": "trembling",
+    "n": 29
+   },
+   {
+    "w": "glimpsed",
+    "n": 26
+   },
+   {
+    "w": "partisans",
+    "n": 25
+   },
+   {
+    "w": "incomprehensible",
+    "n": 24
+   },
+   {
+    "w": "frowning",
+    "n": 24
+   },
+   {
+    "w": "hastened",
+    "n": 23
+   },
+   {
+    "w": "feverish",
+    "n": 23
+   },
+   {
+    "w": "luminous",
+    "n": 22
+   },
+   {
+    "w": "grimace",
+    "n": 21
+   },
+   {
+    "w": "canaries",
+    "n": 21
+   },
+   {
+    "w": "concierge",
+    "n": 20
+   },
+   {
+    "w": "tormented",
+    "n": 19
+   },
+   {
+    "w": "scant",
+    "n": 19
+   },
+   {
+    "w": "swaying",
+    "n": 18
+   },
+   {
+    "w": "weariness",
+    "n": 17
+   },
+   {
+    "w": "impatience",
+    "n": 17
+   },
+   {
+    "w": "gramophone",
+    "n": 17
+   },
+   {
+    "w": "exclaimed",
+    "n": 17
+   },
+   {
+    "w": "breathless",
+    "n": 17
+   },
+   {
+    "w": "raving",
+    "n": 16
+   },
+   {
+    "w": "murmured",
+    "n": 16
+   },
+   {
+    "w": "minuscule",
+    "n": 16
+   },
+   {
+    "w": "midwife",
+    "n": 16
+   },
+   {
+    "w": "latrine",
+    "n": 16
+   },
+   {
+    "w": "inquired",
+    "n": 16
+   },
+   {
+    "w": "carefree",
+    "n": 16
+   },
+   {
+    "w": "bewildered",
+    "n": 16
+   }
+  ]
+ },
+ "arc": {
+  "points": [
+   -0.716,
+   -0.74,
+   -0.79,
+   -0.869,
+   -0.893,
+   -0.998,
+   -1.046,
+   -0.991,
+   -0.905,
+   -0.796,
+   -0.652,
+   -0.476,
+   -0.256,
+   -0.059,
+   0.153,
+   0.319,
+   0.412,
+   0.428,
+   0.448,
+   0.419,
+   0.418,
+   0.444,
+   0.513,
+   0.571,
+   0.71,
+   0.92,
+   1.104,
+   1.19,
+   1.316,
+   1.401,
+   1.439,
+   1.331,
+   1.222,
+   1.032,
+   0.668,
+   0.34,
+   0.078,
+   -0.227,
+   -0.506,
+   -0.818,
+   -1.008,
+   -1.175,
+   -1.351,
+   -1.339,
+   -1.257,
+   -1.173,
+   -1.064,
+   -1.023,
+   -0.908,
+   -0.88,
+   -0.854,
+   -0.723,
+   -0.638,
+   -0.65,
+   -0.674,
+   -0.721,
+   -0.663,
+   -0.594,
+   -0.426,
+   -0.271,
+   -0.216,
+   -0.242,
+   -0.287,
+   -0.324,
+   -0.303,
+   -0.353,
+   -0.469,
+   -0.608,
+   -0.727,
+   -0.774,
+   -0.65,
+   -0.36,
+   0.018,
+   0.392,
+   0.774,
+   1.242,
+   1.682,
+   2.106,
+   2.452,
+   2.595,
+   2.591,
+   2.39,
+   2.153,
+   1.936,
+   1.59,
+   1.216,
+   0.823,
+   0.487,
+   0.226,
+   0.029,
+   -0.059,
+   -0.241,
+   -0.461,
+   -0.616,
+   -0.732,
+   -0.82,
+   -0.889,
+   -0.96,
+   -1.088,
+   -1.264
+  ],
+  "chapter_marks": [],
+  "method": "VADER word sentiment on each page's word counts (no text), 100 equal slices, smoothed, z-scored"
+ },
+ "cast": {
+  "nodes": [
+   {
+    "id": "Useppe",
+    "mentions": 983,
+    "first_chapter": 2,
+    "by_chapter": [
+     0,
+     15,
+     126,
+     96,
+     79,
+     85,
+     95,
+     183,
+     130,
+     174
+    ]
+   },
+   {
+    "id": "Ida",
+    "mentions": 671,
+    "first_chapter": 1,
+    "by_chapter": [
+     40,
+     83,
+     73,
+     58,
+     81,
+     82,
+     78,
+     90,
+     4,
+     82
+    ]
+   },
+   {
+    "id": "Nino",
+    "mentions": 407,
+    "first_chapter": 1,
+    "by_chapter": [
+     17,
+     97,
+     55,
+     88,
+     4,
+     59,
+     72,
+     14,
+     0,
+     1
+    ]
+   },
+   {
+    "id": "Davide",
+    "mentions": 316,
+    "first_chapter": 6,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     17,
+     64,
+     60,
+     86,
+     89
+    ]
+   },
+   {
+    "id": "Bella",
+    "mentions": 297,
+    "first_chapter": 7,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     46,
+     99,
+     58,
+     94
+    ]
+   },
+   {
+    "id": "Giuseppe",
+    "mentions": 192,
+    "first_chapter": 1,
+    "by_chapter": [
+     40,
+     70,
+     32,
+     44,
+     2,
+     0,
+     0,
+     3,
+     0,
+     1
+    ]
+   },
+   {
+    "id": "Rome",
+    "mentions": 179,
+    "first_chapter": 1,
+    "by_chapter": [
+     22,
+     14,
+     33,
+     12,
+     23,
+     30,
+     18,
+     14,
+     6,
+     7
+    ]
+   },
+   {
+    "id": "Ninnuzzu",
+    "mentions": 120,
+    "first_chapter": 1,
+    "by_chapter": [
+     7,
+     14,
+     6,
+     16,
+     5,
+     13,
+     26,
+     21,
+     3,
+     9
+    ]
+   },
+   {
+    "id": "Carlo",
+    "mentions": 91,
+    "first_chapter": 3,
+    "by_chapter": [
+     0,
+     0,
+     5,
+     63,
+     3,
+     11,
+     4,
+     2,
+     1,
+     2
+    ]
+   },
+   {
+    "id": "Italy",
+    "mentions": 88,
+    "first_chapter": 1,
+    "by_chapter": [
+     25,
+     18,
+     3,
+     3,
+     6,
+     16,
+     3,
+     6,
+     3,
+     5
+    ]
+   },
+   {
+    "id": "Iduzza",
+    "mentions": 85,
+    "first_chapter": 1,
+    "by_chapter": [
+     41,
+     14,
+     6,
+     0,
+     3,
+     0,
+     3,
+     15,
+     0,
+     3
+    ]
+   },
+   {
+    "id": "Via",
+    "mentions": 76,
+    "first_chapter": 3,
+    "by_chapter": [
+     0,
+     0,
+     4,
+     2,
+     9,
+     9,
+     19,
+     17,
+     4,
+     12
+    ]
+   }
+  ],
+  "edges": [
+   {
+    "a": "Ida",
+    "b": "Useppe",
+    "w": 158
+   },
+   {
+    "a": "Ida",
+    "b": "Nino",
+    "w": 97
+   },
+   {
+    "a": "Bella",
+    "b": "Useppe",
+    "w": 93
+   },
+   {
+    "a": "Nino",
+    "b": "Useppe",
+    "w": 76
+   },
+   {
+    "a": "Ida",
+    "b": "Rome",
+    "w": 68
+   },
+   {
+    "a": "Rome",
+    "b": "Useppe",
+    "w": 58
+   },
+   {
+    "a": "Davide",
+    "b": "Useppe",
+    "w": 57
+   },
+   {
+    "a": "Ninnuzzu",
+    "b": "Useppe",
+    "w": 56
+   },
+   {
+    "a": "Giuseppe",
+    "b": "Ida",
+    "w": 53
+   },
+   {
+    "a": "Ida",
+    "b": "Ninnuzzu",
+    "w": 53
+   },
+   {
+    "a": "Ninnuzzu",
+    "b": "Nino",
+    "w": 51
+   },
+   {
+    "a": "Useppe",
+    "b": "Via",
+    "w": 51
+   },
+   {
+    "a": "Ida",
+    "b": "Via",
+    "w": 45
+   },
+   {
+    "a": "Bella",
+    "b": "Ida",
+    "w": 42
+   },
+   {
+    "a": "Nino",
+    "b": "Rome",
+    "w": 39
+   },
+   {
+    "a": "Bella",
+    "b": "Davide",
+    "w": 39
+   },
+   {
+    "a": "Ida",
+    "b": "Iduzza",
+    "w": 36
+   },
+   {
+    "a": "Giuseppe",
+    "b": "Nino",
+    "w": 36
+   },
+   {
+    "a": "Giuseppe",
+    "b": "Useppe",
+    "w": 26
+   },
+   {
+    "a": "Ninnuzzu",
+    "b": "Rome",
+    "w": 25
+   },
+   {
+    "a": "Carlo",
+    "b": "Nino",
+    "w": 23
+   },
+   {
+    "a": "Davide",
+    "b": "Ninnuzzu",
+    "w": 23
+   },
+   {
+    "a": "Italy",
+    "b": "Rome",
+    "w": 21
+   },
+   {
+    "a": "Bella",
+    "b": "Via",
+    "w": 21
+   },
+   {
+    "a": "Iduzza",
+    "b": "Useppe",
+    "w": 20
+   },
+   {
+    "a": "Carlo",
+    "b": "Ida",
+    "w": 20
+   },
+   {
+    "a": "Carlo",
+    "b": "Giuseppe",
+    "w": 20
+   },
+   {
+    "a": "Carlo",
+    "b": "Useppe",
+    "w": 20
+   },
+   {
+    "a": "Bella",
+    "b": "Ninnuzzu",
+    "w": 20
+   },
+   {
+    "a": "Ninnuzzu",
+    "b": "Via",
+    "w": 19
+   },
+   {
+    "a": "Davide",
+    "b": "Rome",
+    "w": 19
+   },
+   {
+    "a": "Nino",
+    "b": "Via",
+    "w": 18
+   },
+   {
+    "a": "Bella",
+    "b": "Rome",
+    "w": 18
+   },
+   {
+    "a": "Iduzza",
+    "b": "Nino",
+    "w": 17
+   },
+   {
+    "a": "Davide",
+    "b": "Nino",
+    "w": 17
+   },
+   {
+    "a": "Giuseppe",
+    "b": "Iduzza",
+    "w": 16
+   },
+   {
+    "a": "Giuseppe",
+    "b": "Rome",
+    "w": 16
+   },
+   {
+    "a": "Rome",
+    "b": "Via",
+    "w": 16
+   },
+   {
+    "a": "Carlo",
+    "b": "Rome",
+    "w": 16
+   },
+   {
+    "a": "Bella",
+    "b": "Nino",
+    "w": 16
+   },
+   {
+    "a": "Iduzza",
+    "b": "Rome",
+    "w": 15
+   },
+   {
+    "a": "Ida",
+    "b": "Italy",
+    "w": 15
+   },
+   {
+    "a": "Davide",
+    "b": "Ida",
+    "w": 14
+   },
+   {
+    "a": "Italy",
+    "b": "Nino",
+    "w": 13
+   },
+   {
+    "a": "Giuseppe",
+    "b": "Ninnuzzu",
+    "w": 13
+   },
+   {
+    "a": "Iduzza",
+    "b": "Ninnuzzu",
+    "w": 11
+   },
+   {
+    "a": "Davide",
+    "b": "Via",
+    "w": 11
+   },
+   {
+    "a": "Italy",
+    "b": "Useppe",
+    "w": 10
+   },
+   {
+    "a": "Carlo",
+    "b": "Ninnuzzu",
+    "w": 10
+   },
+   {
+    "a": "Italy",
+    "b": "Ninnuzzu",
+    "w": 7
+   },
+   {
+    "a": "Carlo",
+    "b": "Davide",
+    "w": 7
+   },
+   {
+    "a": "Iduzza",
+    "b": "Via",
+    "w": 7
+   },
+   {
+    "a": "Iduzza",
+    "b": "Italy",
+    "w": 6
+   },
+   {
+    "a": "Davide",
+    "b": "Italy",
+    "w": 6
+   },
+   {
+    "a": "Giuseppe",
+    "b": "Italy",
+    "w": 5
+   },
+   {
+    "a": "Carlo",
+    "b": "Italy",
+    "w": 5
+   },
+   {
+    "a": "Bella",
+    "b": "Iduzza",
+    "w": 5
+   },
+   {
+    "a": "Carlo",
+    "b": "Via",
+    "w": 4
+   },
+   {
+    "a": "Italy",
+    "b": "Via",
+    "w": 3
+   },
+   {
+    "a": "Bella",
+    "b": "Italy",
+    "w": 3
+   }
+  ],
+  "slices": 10,
+  "method": "The most-named proper nouns in HathiTrust's per-page word counts (can include places). Two are linked when named on the same page 3+ times. Columns are tenths of the book."
+ }
+}

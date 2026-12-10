@@ -1,13 +1,30 @@
 name: book-analysis
-# Downloads public domain texts from Project Gutenberg, computes reading statistics for book pages
-# (scripts/analyze_text.py) and commits the results to src/data/book-analysis/. Texts are never committed.
+# In-depth analysis for every book (see scripts/find_sources.py, analyze_text.py, analyze_features.py).
+# 1. find_sources.py matches every book to a free Project Gutenberg text (public domain) or a HathiTrust volume
+#    (everything else). Reruns only when the catalog, the overrides or the script change, so new books a club
+#    adds are matched on the next run.
+# 2. analyze_text.py reads the full text of public domain books. The text itself is never committed.
+# 3. analyze_features.py reads HathiTrust's per-page word counts for in-copyright books (no text).
+# Only books that are new or changed are analyzed; results are committed to src/data/book-analysis/.
 on:
   workflow_dispatch:
+    inputs:
+      force:
+        description: "Redo every book, not only new ones"
+        type: boolean
+        default: false
+      limit:
+        description: "At most this many HathiTrust books this run (0 = all)"
+        default: "0"
   push:
     branches-ignore: [main]
     paths:
-      - data/book-analysis/texts.json
+      - data/book-analysis/**
+      - src/data/books.json
       - scripts/analyze_text.py
+      - scripts/analyze_features.py
+      - scripts/find_sources.py
+      - scripts/book_slugs.py
 permissions:
   contents: write
 concurrency:
@@ -16,19 +33,41 @@ concurrency:
 jobs:
   analyze:
     runs-on: ubuntu-latest
+    timeout-minutes: 340
+    env:
+      FORCE: ${{ inputs.force && '--force' || '' }}
+      LIMIT: ${{ inputs.limit || '0' }}
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
       - run: pip install vaderSentiment==3.3.2 wordfreq==3.1.1
-      - run: python scripts/analyze_text.py
-      - name: Commit results
+      - run: sudo apt-get install -y rsync
+      - name: Configure git
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+      - name: Match books to sources (when the catalog changed)
+        run: |
+          h=$(cat scripts/find_sources.py scripts/book_slugs.py src/data/books.json data/book-analysis/texts.json data/book-analysis/source-overrides.json 2>/dev/null | sha256sum | cut -c1-16)
+          if [ -f data/book-analysis/sources.json ] && [ "$(cat data/book-analysis/sources.hash 2>/dev/null)" = "$h" ]; then
+            echo "Sources up to date"; exit 0
+          fi
+          python scripts/find_sources.py
+          echo "$h" > data/book-analysis/sources.hash
+          git add data/book-analysis/sources.json data/book-analysis/sources.hash
+          git commit -m "Book analysis: match books to Gutenberg and HathiTrust" || true
+          git pull --rebase && git push
+      - name: Full text analysis (public domain)
+        run: |
+          python scripts/analyze_text.py $FORCE
           git add src/data/book-analysis
-          if git diff --cached --quiet; then echo "No changes"; exit 0; fi
-          git commit -m "Book analysis: regenerate src/data/book-analysis"
-          git pull --rebase
-          git push
+          git commit -m "Book analysis: full text of public domain books" || true
+          git pull --rebase && git push
+      - name: Word counts (HathiTrust)
+        run: |
+          python scripts/analyze_features.py $FORCE
+          git add src/data/book-analysis
+          git commit -m "Book analysis: HathiTrust word counts" || true
+          git pull --rebase && git push

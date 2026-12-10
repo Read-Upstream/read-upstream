@@ -1,0 +1,814 @@
+{
+ "slug": "an-american-tragedy",
+ "source": {
+  "name": "Project Gutenberg",
+  "id": 75181,
+  "title": "An American tragedy, v. 1",
+  "url": "https://www.gutenberg.org/ebooks/75181"
+ },
+ "method": "full-text",
+ "auto": true,
+ "role": "page",
+ "label": null,
+ "words": 186654,
+ "sentences": 9619,
+ "hours_silent": 12.4,
+ "hours_aloud": 20.7,
+ "difficulty": {
+  "fk_grade": 8.0,
+  "words_per_sentence": 19.4,
+  "median_sentence": 15,
+  "long_sentence_share": 0.106,
+  "syllables_per_word": 1.35
+ },
+ "sentence_hist": [
+  0.1581,
+  0.2022,
+  0.1512,
+  0.1216,
+  0.1018,
+  0.0731,
+  0.093,
+  0.0496,
+  0.0494
+ ],
+ "dialogue_share": 0.235,
+ "generated": "2026-12-10",
+ "vocabulary": {
+  "unique_words": 10015,
+  "ttr_1000": 0.403,
+  "rare_share": 0.0271,
+  "distinctive": [
+   {
+    "w": "gayety",
+    "n": 10
+   },
+   {
+    "w": "gayly",
+    "n": 11
+   },
+   {
+    "w": "genially",
+    "n": 12
+   },
+   {
+    "w": "dubiously",
+    "n": 21
+   },
+   {
+    "w": "heem",
+    "n": 9
+   },
+   {
+    "w": "druggist",
+    "n": 15
+   },
+   {
+    "w": "overawed",
+    "n": 8
+   },
+   {
+    "w": "exclaimed",
+    "n": 78
+   },
+   {
+    "w": "dere",
+    "n": 16
+   },
+   {
+    "w": "genial",
+    "n": 27
+   },
+   {
+    "w": "briskly",
+    "n": 20
+   },
+   {
+    "w": "chanced",
+    "n": 10
+   },
+   {
+    "w": "forthwith",
+    "n": 15
+   },
+   {
+    "w": "gazed",
+    "n": 22
+   },
+   {
+    "w": "anyhow",
+    "n": 97
+   },
+   {
+    "w": "scarcely",
+    "n": 65
+   },
+   {
+    "w": "supposing",
+    "n": 25
+   },
+   {
+    "w": "decidedly",
+    "n": 51
+   },
+   {
+    "w": "inquired",
+    "n": 20
+   },
+   {
+    "w": "nervously",
+    "n": 38
+   },
+   {
+    "w": "paused",
+    "n": 48
+   },
+   {
+    "w": "coldly",
+    "n": 9
+   },
+   {
+    "w": "nondescript",
+    "n": 8
+   },
+   {
+    "w": "sensuous",
+    "n": 11
+   }
+  ],
+  "words_to_know": [
+   {
+    "w": "exclaimed",
+    "n": 78
+   },
+   {
+    "w": "nervously",
+    "n": 38
+   },
+   {
+    "w": "genial",
+    "n": 27
+   },
+   {
+    "w": "supposing",
+    "n": 25
+   },
+   {
+    "w": "brisk",
+    "n": 25
+   },
+   {
+    "w": "puzzled",
+    "n": 22
+   },
+   {
+    "w": "gazed",
+    "n": 22
+   },
+   {
+    "w": "collars",
+    "n": 22
+   },
+   {
+    "w": "dubiously",
+    "n": 21
+   },
+   {
+    "w": "inquired",
+    "n": 20
+   },
+   {
+    "w": "briskly",
+    "n": 20
+   },
+   {
+    "w": "hurried",
+    "n": 19
+   },
+   {
+    "w": "curiously",
+    "n": 19
+   },
+   {
+    "w": "predicament",
+    "n": 16
+   },
+   {
+    "w": "hesitated",
+    "n": 15
+   },
+   {
+    "w": "forthwith",
+    "n": 15
+   },
+   {
+    "w": "druggist",
+    "n": 15
+   },
+   {
+    "w": "ventured",
+    "n": 14
+   },
+   {
+    "w": "flattered",
+    "n": 14
+   },
+   {
+    "w": "plump",
+    "n": 13
+   },
+   {
+    "w": "thoroughfare",
+    "n": 12
+   },
+   {
+    "w": "weakly",
+    "n": 11
+   },
+   {
+    "w": "solemnly",
+    "n": 11
+   },
+   {
+    "w": "shrewd",
+    "n": 11
+   },
+   {
+    "w": "sensuous",
+    "n": 11
+   },
+   {
+    "w": "repressed",
+    "n": 11
+   },
+   {
+    "w": "lilies",
+    "n": 11
+   },
+   {
+    "w": "agreeable",
+    "n": 11
+   },
+   {
+    "w": "speedily",
+    "n": 10
+   },
+   {
+    "w": "hitherto",
+    "n": 10
+   }
+  ]
+ },
+ "chapters": [
+  {
+   "n": 1,
+   "label": "Whole book",
+   "title": null,
+   "words": 186654,
+   "aloud_min": 1244,
+   "silent_min": 747
+  }
+ ],
+ "arc": {
+  "points": [
+   0.616,
+   0.586,
+   0.63,
+   0.692,
+   0.745,
+   0.833,
+   0.844,
+   0.854,
+   0.861,
+   0.89,
+   0.948,
+   0.892,
+   0.772,
+   0.608,
+   0.433,
+   0.298,
+   0.143,
+   0.003,
+   -0.157,
+   -0.382,
+   -0.518,
+   -0.628,
+   -0.682,
+   -0.687,
+   -0.766,
+   -0.868,
+   -1.001,
+   -1.095,
+   -1.075,
+   -1.114,
+   -1.121,
+   -1.114,
+   -1.103,
+   -0.964,
+   -0.74,
+   -0.499,
+   -0.264,
+   -0.098,
+   0.132,
+   0.358,
+   0.547,
+   0.695,
+   0.819,
+   0.882,
+   0.965,
+   0.977,
+   1.011,
+   1.033,
+   1.042,
+   1.071,
+   1.112,
+   1.101,
+   1.13,
+   1.135,
+   1.2,
+   1.238,
+   1.223,
+   1.186,
+   1.112,
+   1.027,
+   0.908,
+   0.709,
+   0.493,
+   0.283,
+   0.091,
+   -0.042,
+   -0.119,
+   -0.168,
+   -0.21,
+   -0.154,
+   -0.001,
+   0.208,
+   0.387,
+   0.56,
+   0.694,
+   0.762,
+   0.79,
+   0.834,
+   0.825,
+   0.714,
+   0.533,
+   0.379,
+   0.175,
+   -0.095,
+   -0.349,
+   -0.532,
+   -0.757,
+   -1.042,
+   -1.27,
+   -1.474,
+   -1.716,
+   -1.881,
+   -1.925,
+   -1.968,
+   -2.093,
+   -2.239,
+   -2.256,
+   -2.279,
+   -2.289,
+   -2.256
+  ],
+  "chapter_marks": [
+   0.0
+  ],
+  "method": "VADER sentence sentiment, 100 equal slices, smoothed, z-scored"
+ },
+ "cast": {
+  "nodes": [
+   {
+    "id": "Clyde",
+    "mentions": 1242,
+    "first_chapter": 1,
+    "by_chapter": [
+     1242
+    ]
+   },
+   {
+    "id": "Roberta",
+    "mentions": 352,
+    "first_chapter": 1,
+    "by_chapter": [
+     352
+    ]
+   },
+   {
+    "id": "Griffiths",
+    "mentions": 337,
+    "first_chapter": 1,
+    "by_chapter": [
+     337
+    ]
+   },
+   {
+    "id": "Gilbert",
+    "mentions": 190,
+    "first_chapter": 1,
+    "by_chapter": [
+     190
+    ]
+   },
+   {
+    "id": "Sondra",
+    "mentions": 174,
+    "first_chapter": 1,
+    "by_chapter": [
+     174
+    ]
+   },
+   {
+    "id": "Ratterer",
+    "mentions": 136,
+    "first_chapter": 1,
+    "by_chapter": [
+     136
+    ]
+   },
+   {
+    "id": "Hortense",
+    "mentions": 134,
+    "first_chapter": 1,
+    "by_chapter": [
+     134
+    ]
+   },
+   {
+    "id": "Lycurgus",
+    "mentions": 126,
+    "first_chapter": 1,
+    "by_chapter": [
+     126
+    ]
+   },
+   {
+    "id": "Hegglund",
+    "mentions": 93,
+    "first_chapter": 1,
+    "by_chapter": [
+     93
+    ]
+   },
+   {
+    "id": "Bella",
+    "mentions": 82,
+    "first_chapter": 1,
+    "by_chapter": [
+     82
+    ]
+   },
+   {
+    "id": "Esta",
+    "mentions": 76,
+    "first_chapter": 1,
+    "by_chapter": [
+     76
+    ]
+   },
+   {
+    "id": "Kansas",
+    "mentions": 72,
+    "first_chapter": 1,
+    "by_chapter": [
+     72
+    ]
+   },
+   {
+    "id": "Sparser",
+    "mentions": 62,
+    "first_chapter": 1,
+    "by_chapter": [
+     62
+    ]
+   },
+   {
+    "id": "Rita",
+    "mentions": 53,
+    "first_chapter": 1,
+    "by_chapter": [
+     53
+    ]
+   }
+  ],
+  "edges": [
+   {
+    "a": "Clyde",
+    "b": "Griffiths",
+    "w": 141
+   },
+   {
+    "a": "Clyde",
+    "b": "Roberta",
+    "w": 126
+   },
+   {
+    "a": "Clyde",
+    "b": "Gilbert",
+    "w": 82
+   },
+   {
+    "a": "Gilbert",
+    "b": "Griffiths",
+    "w": 77
+   },
+   {
+    "a": "Clyde",
+    "b": "Sondra",
+    "w": 70
+   },
+   {
+    "a": "Clyde",
+    "b": "Ratterer",
+    "w": 60
+   },
+   {
+    "a": "Clyde",
+    "b": "Hortense",
+    "w": 60
+   },
+   {
+    "a": "Clyde",
+    "b": "Lycurgus",
+    "w": 56
+   },
+   {
+    "a": "Clyde",
+    "b": "Hegglund",
+    "w": 41
+   },
+   {
+    "a": "Griffiths",
+    "b": "Lycurgus",
+    "w": 38
+   },
+   {
+    "a": "Hegglund",
+    "b": "Ratterer",
+    "w": 36
+   },
+   {
+    "a": "Roberta",
+    "b": "Sondra",
+    "w": 36
+   },
+   {
+    "a": "Griffiths",
+    "b": "Sondra",
+    "w": 35
+   },
+   {
+    "a": "Bella",
+    "b": "Griffiths",
+    "w": 31
+   },
+   {
+    "a": "Griffiths",
+    "b": "Roberta",
+    "w": 30
+   },
+   {
+    "a": "Clyde",
+    "b": "Esta",
+    "w": 29
+   },
+   {
+    "a": "Bella",
+    "b": "Clyde",
+    "w": 28
+   },
+   {
+    "a": "Clyde",
+    "b": "Kansas",
+    "w": 26
+   },
+   {
+    "a": "Bella",
+    "b": "Sondra",
+    "w": 26
+   },
+   {
+    "a": "Bella",
+    "b": "Gilbert",
+    "w": 25
+   },
+   {
+    "a": "Clyde",
+    "b": "Rita",
+    "w": 25
+   },
+   {
+    "a": "Clyde",
+    "b": "Sparser",
+    "w": 24
+   },
+   {
+    "a": "Hortense",
+    "b": "Ratterer",
+    "w": 24
+   },
+   {
+    "a": "Gilbert",
+    "b": "Lycurgus",
+    "w": 22
+   },
+   {
+    "a": "Lycurgus",
+    "b": "Roberta",
+    "w": 21
+   },
+   {
+    "a": "Hortense",
+    "b": "Sparser",
+    "w": 19
+   },
+   {
+    "a": "Gilbert",
+    "b": "Sondra",
+    "w": 16
+   },
+   {
+    "a": "Hegglund",
+    "b": "Hortense",
+    "w": 14
+   },
+   {
+    "a": "Ratterer",
+    "b": "Sparser",
+    "w": 13
+   },
+   {
+    "a": "Gilbert",
+    "b": "Roberta",
+    "w": 13
+   },
+   {
+    "a": "Hegglund",
+    "b": "Sparser",
+    "w": 12
+   },
+   {
+    "a": "Kansas",
+    "b": "Ratterer",
+    "w": 11
+   },
+   {
+    "a": "Griffiths",
+    "b": "Kansas",
+    "w": 10
+   },
+   {
+    "a": "Esta",
+    "b": "Kansas",
+    "w": 10
+   },
+   {
+    "a": "Hortense",
+    "b": "Kansas",
+    "w": 10
+   },
+   {
+    "a": "Lycurgus",
+    "b": "Sondra",
+    "w": 10
+   },
+   {
+    "a": "Griffiths",
+    "b": "Rita",
+    "w": 10
+   },
+   {
+    "a": "Hortense",
+    "b": "Rita",
+    "w": 10
+   },
+   {
+    "a": "Kansas",
+    "b": "Lycurgus",
+    "w": 9
+   },
+   {
+    "a": "Bella",
+    "b": "Lycurgus",
+    "w": 8
+   },
+   {
+    "a": "Hortense",
+    "b": "Roberta",
+    "w": 8
+   },
+   {
+    "a": "Ratterer",
+    "b": "Roberta",
+    "w": 8
+   },
+   {
+    "a": "Hegglund",
+    "b": "Kansas",
+    "w": 7
+   },
+   {
+    "a": "Lycurgus",
+    "b": "Rita",
+    "w": 7
+   },
+   {
+    "a": "Kansas",
+    "b": "Sparser",
+    "w": 5
+   },
+   {
+    "a": "Griffiths",
+    "b": "Ratterer",
+    "w": 5
+   },
+   {
+    "a": "Gilbert",
+    "b": "Rita",
+    "w": 5
+   },
+   {
+    "a": "Bella",
+    "b": "Roberta",
+    "w": 5
+   },
+   {
+    "a": "Esta",
+    "b": "Griffiths",
+    "w": 4
+   },
+   {
+    "a": "Esta",
+    "b": "Hortense",
+    "w": 4
+   },
+   {
+    "a": "Lycurgus",
+    "b": "Ratterer",
+    "w": 4
+   },
+   {
+    "a": "Bella",
+    "b": "Rita",
+    "w": 4
+   },
+   {
+    "a": "Kansas",
+    "b": "Roberta",
+    "w": 4
+   },
+   {
+    "a": "Rita",
+    "b": "Roberta",
+    "w": 4
+   },
+   {
+    "a": "Griffiths",
+    "b": "Hegglund",
+    "w": 3
+   },
+   {
+    "a": "Hortense",
+    "b": "Lycurgus",
+    "w": 3
+   },
+   {
+    "a": "Kansas",
+    "b": "Rita",
+    "w": 3
+   },
+   {
+    "a": "Rita",
+    "b": "Sondra",
+    "w": 3
+   },
+   {
+    "a": "Hortense",
+    "b": "Sondra",
+    "w": 2
+   },
+   {
+    "a": "Hegglund",
+    "b": "Lycurgus",
+    "w": 2
+   },
+   {
+    "a": "Ratterer",
+    "b": "Rita",
+    "w": 2
+   },
+   {
+    "a": "Hegglund",
+    "b": "Roberta",
+    "w": 2
+   },
+   {
+    "a": "Ratterer",
+    "b": "Sondra",
+    "w": 2
+   }
+  ],
+  "method": "Name mentions; two characters are linked when named in the same paragraph (2+ times). Names found automatically: the most-named capitalised words, which can include places."
+ }
+}

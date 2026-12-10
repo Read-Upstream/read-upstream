@@ -1,0 +1,741 @@
+{
+ "slug": "the-curious-incident-of-the-dog-in-the-night-time",
+ "source": {
+  "name": "HathiTrust",
+  "id": "mdp.39015062063501",
+  "title": "The curious incident of the dog in the night-time /",
+  "url": "https://babel.hathitrust.org/cgi/pt?id=mdp.39015062063501",
+  "edition": "2003"
+ },
+ "method": "word-counts",
+ "auto": true,
+ "role": "page",
+ "label": null,
+ "words": 63566,
+ "sentences": 3624,
+ "pages": 276,
+ "hours_silent": 4.2,
+ "hours_aloud": 7.1,
+ "difficulty": {
+  "fk_grade": 6.0,
+  "words_per_sentence": 17.5,
+  "median_sentence": null,
+  "long_sentence_share": null,
+  "syllables_per_word": 1.25
+ },
+ "dialogue_share": null,
+ "generated": "2026-12-10",
+ "vocabulary": {
+  "unique_words": 4135,
+  "ttr_1000": 0.323,
+  "rare_share": 0.014,
+  "distinctive": [
+   {
+    "w": "groaned",
+    "n": 8
+   },
+   {
+    "w": "groaning",
+    "n": 12
+   },
+   {
+    "w": "policeman",
+    "n": 62
+   },
+   {
+    "w": "maths",
+    "n": 56
+   },
+   {
+    "w": "laces",
+    "n": 10
+   },
+   {
+    "w": "cupboard",
+    "n": 15
+   },
+   {
+    "w": "shouted",
+    "n": 32
+   },
+   {
+    "w": "frightened",
+    "n": 25
+   },
+   {
+    "w": "angled",
+    "n": 8
+   },
+   {
+    "w": "fairies",
+    "n": 8
+   },
+   {
+    "w": "timetable",
+    "n": 9
+   },
+   {
+    "w": "broccoli",
+    "n": 10
+   },
+   {
+    "w": "astronaut",
+    "n": 12
+   },
+   {
+    "w": "downstairs",
+    "n": 15
+   },
+   {
+    "w": "roaring",
+    "n": 9
+   },
+   {
+    "w": "advert",
+    "n": 8
+   },
+   {
+    "w": "smelled",
+    "n": 8
+   },
+   {
+    "w": "policemen",
+    "n": 8
+   },
+   {
+    "w": "trousers",
+    "n": 11
+   },
+   {
+    "w": "toilets",
+    "n": 10
+   },
+   {
+    "w": "screamed",
+    "n": 11
+   },
+   {
+    "w": "envelope",
+    "n": 15
+   },
+   {
+    "w": "biscuits",
+    "n": 8
+   },
+   {
+    "w": "fork",
+    "n": 21
+   }
+  ],
+  "words_to_know": [
+   {
+    "w": "groaning",
+    "n": 12
+   },
+   {
+    "w": "laces",
+    "n": 10
+   },
+   {
+    "w": "groaned",
+    "n": 8
+   },
+   {
+    "w": "angled",
+    "n": 8
+   },
+   {
+    "w": "smelt",
+    "n": 7
+   },
+   {
+    "w": "orang",
+    "n": 7
+   },
+   {
+    "w": "liquorice",
+    "n": 7
+   },
+   {
+    "w": "pyjamas",
+    "n": 6
+   },
+   {
+    "w": "milkshake",
+    "n": 6
+   },
+   {
+    "w": "homunculus",
+    "n": 6
+   },
+   {
+    "w": "dustbin",
+    "n": 6
+   },
+   {
+    "w": "calmer",
+    "n": 6
+   },
+   {
+    "w": "toolbox",
+    "n": 5
+   },
+   {
+    "w": "simile",
+    "n": 5
+   },
+   {
+    "w": "pellets",
+    "n": 5
+   },
+   {
+    "w": "multiples",
+    "n": 5
+   },
+   {
+    "w": "escalators",
+    "n": 5
+   },
+   {
+    "w": "stroked",
+    "n": 4
+   },
+   {
+    "w": "snooker",
+    "n": 4
+   },
+   {
+    "w": "policewoman",
+    "n": 4
+   },
+   {
+    "w": "mathematicians",
+    "n": 4
+   },
+   {
+    "w": "hypotenuse",
+    "n": 4
+   },
+   {
+    "w": "breaths",
+    "n": 4
+   },
+   {
+    "w": "walkie",
+    "n": 3
+   },
+   {
+    "w": "trespassing",
+    "n": 3
+   },
+   {
+    "w": "timetables",
+    "n": 3
+   },
+   {
+    "w": "talkie",
+    "n": 3
+   },
+   {
+    "w": "realy",
+    "n": 3
+   },
+   {
+    "w": "nostrils",
+    "n": 3
+   },
+   {
+    "w": "muesli",
+    "n": 3
+   }
+  ]
+ },
+ "arc": {
+  "points": [
+   -0.996,
+   -1.028,
+   -0.962,
+   -0.781,
+   -0.765,
+   -0.871,
+   -0.807,
+   -0.948,
+   -1.013,
+   -0.889,
+   -0.89,
+   -1.053,
+   -1.431,
+   -1.644,
+   -1.627,
+   -1.73,
+   -1.653,
+   -1.657,
+   -1.808,
+   -1.804,
+   -1.671,
+   -1.264,
+   -0.849,
+   -0.618,
+   -0.339,
+   -0.202,
+   0.073,
+   0.355,
+   0.503,
+   0.632,
+   0.513,
+   0.288,
+   0.17,
+   0.007,
+   -0.09,
+   -0.256,
+   -0.415,
+   -0.469,
+   -0.485,
+   -0.502,
+   -0.356,
+   -0.125,
+   0.101,
+   0.353,
+   0.599,
+   0.906,
+   1.202,
+   1.399,
+   1.729,
+   1.904,
+   1.866,
+   1.861,
+   1.687,
+   1.403,
+   0.986,
+   0.551,
+   0.189,
+   -0.225,
+   -0.554,
+   -0.761,
+   -0.914,
+   -0.85,
+   -0.512,
+   -0.073,
+   0.312,
+   0.624,
+   0.882,
+   1.068,
+   1.255,
+   1.447,
+   1.584,
+   1.432,
+   1.334,
+   1.324,
+   1.349,
+   1.404,
+   1.536,
+   1.568,
+   1.44,
+   1.189,
+   1.104,
+   0.895,
+   0.678,
+   0.447,
+   0.264,
+   0.022,
+   -0.208,
+   -0.374,
+   -0.43,
+   -0.534,
+   -0.565,
+   -0.601,
+   -0.596,
+   -0.632,
+   -0.658,
+   -0.526,
+   -0.461,
+   -0.404,
+   -0.318,
+   -0.24
+  ],
+  "chapter_marks": [],
+  "method": "VADER word sentiment on each page's word counts (no text), 100 equal slices, smoothed, z-scored"
+ },
+ "cast": {
+  "nodes": [
+   {
+    "id": "Christopher",
+    "mentions": 151,
+    "first_chapter": 1,
+    "by_chapter": [
+     10,
+     9,
+     21,
+     15,
+     17,
+     28,
+     4,
+     3,
+     19,
+     25
+    ]
+   },
+   {
+    "id": "Shears",
+    "mentions": 119,
+    "first_chapter": 1,
+    "by_chapter": [
+     6,
+     29,
+     34,
+     5,
+     0,
+     9,
+     0,
+     1,
+     18,
+     17
+    ]
+   },
+   {
+    "id": "London",
+    "mentions": 80,
+    "first_chapter": 1,
+    "by_chapter": [
+     2,
+     0,
+     0,
+     5,
+     9,
+     10,
+     17,
+     20,
+     9,
+     8
+    ]
+   },
+   {
+    "id": "Toby",
+    "mentions": 71,
+    "first_chapter": 1,
+    "by_chapter": [
+     4,
+     3,
+     5,
+     1,
+     0,
+     15,
+     12,
+     3,
+     22,
+     6
+    ]
+   },
+   {
+    "id": "Wellington",
+    "mentions": 63,
+    "first_chapter": 1,
+    "by_chapter": [
+     7,
+     27,
+     13,
+     1,
+     0,
+     3,
+     3,
+     3,
+     4,
+     2
+    ]
+   },
+   {
+    "id": "Siobhan",
+    "mentions": 60,
+    "first_chapter": 1,
+    "by_chapter": [
+     13,
+     5,
+     4,
+     11,
+     3,
+     2,
+     6,
+     0,
+     6,
+     10
+    ]
+   },
+   {
+    "id": "Alexander",
+    "mentions": 50,
+    "first_chapter": 1,
+    "by_chapter": [
+     1,
+     5,
+     29,
+     6,
+     0,
+     7,
+     2,
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "id": "Swindon",
+    "mentions": 28,
+    "first_chapter": 2,
+    "by_chapter": [
+     0,
+     1,
+     1,
+     0,
+     2,
+     2,
+     3,
+     3,
+     5,
+     11
+    ]
+   },
+   {
+    "id": "Peters",
+    "mentions": 24,
+    "first_chapter": 2,
+    "by_chapter": [
+     0,
+     10,
+     1,
+     2,
+     1,
+     0,
+     1,
+     1,
+     0,
+     8
+    ]
+   },
+   {
+    "id": "Sherlock",
+    "mentions": 23,
+    "first_chapter": 2,
+    "by_chapter": [
+     0,
+     1,
+     0,
+     20,
+     0,
+     2,
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "id": "Holmes",
+    "mentions": 23,
+    "first_chapter": 2,
+    "by_chapter": [
+     0,
+     1,
+     0,
+     20,
+     0,
+     2,
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "id": "Willesden",
+    "mentions": 21,
+    "first_chapter": 5,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     0,
+     2,
+     0,
+     0,
+     10,
+     9,
+     0
+    ]
+   }
+  ],
+  "edges": [
+   {
+    "a": "Christopher",
+    "b": "Shears",
+    "w": 30
+   },
+   {
+    "a": "Christopher",
+    "b": "Wellington",
+    "w": 23
+   },
+   {
+    "a": "Shears",
+    "b": "Wellington",
+    "w": 22
+   },
+   {
+    "a": "Christopher",
+    "b": "Toby",
+    "w": 18
+   },
+   {
+    "a": "Christopher",
+    "b": "London",
+    "w": 14
+   },
+   {
+    "a": "Alexander",
+    "b": "Christopher",
+    "w": 13
+   },
+   {
+    "a": "Shears",
+    "b": "Toby",
+    "w": 12
+   },
+   {
+    "a": "Alexander",
+    "b": "Shears",
+    "w": 11
+   },
+   {
+    "a": "London",
+    "b": "Toby",
+    "w": 11
+   },
+   {
+    "a": "Toby",
+    "b": "Wellington",
+    "w": 10
+   },
+   {
+    "a": "Christopher",
+    "b": "Swindon",
+    "w": 10
+   },
+   {
+    "a": "Christopher",
+    "b": "Siobhan",
+    "w": 9
+   },
+   {
+    "a": "Holmes",
+    "b": "Sherlock",
+    "w": 9
+   },
+   {
+    "a": "Shears",
+    "b": "Siobhan",
+    "w": 9
+   },
+   {
+    "a": "Alexander",
+    "b": "Wellington",
+    "w": 9
+   },
+   {
+    "a": "Christopher",
+    "b": "Peters",
+    "w": 7
+   },
+   {
+    "a": "London",
+    "b": "Willesden",
+    "w": 7
+   },
+   {
+    "a": "London",
+    "b": "Swindon",
+    "w": 7
+   },
+   {
+    "a": "Alexander",
+    "b": "Toby",
+    "w": 6
+   },
+   {
+    "a": "Peters",
+    "b": "Siobhan",
+    "w": 6
+   },
+   {
+    "a": "Peters",
+    "b": "Shears",
+    "w": 6
+   },
+   {
+    "a": "Shears",
+    "b": "Swindon",
+    "w": 6
+   },
+   {
+    "a": "London",
+    "b": "Shears",
+    "w": 5
+   },
+   {
+    "a": "Siobhan",
+    "b": "Wellington",
+    "w": 4
+   },
+   {
+    "a": "London",
+    "b": "Sherlock",
+    "w": 4
+   },
+   {
+    "a": "Holmes",
+    "b": "London",
+    "w": 4
+   },
+   {
+    "a": "London",
+    "b": "Siobhan",
+    "w": 4
+   },
+   {
+    "a": "Alexander",
+    "b": "London",
+    "w": 4
+   },
+   {
+    "a": "London",
+    "b": "Wellington",
+    "w": 4
+   },
+   {
+    "a": "Swindon",
+    "b": "Toby",
+    "w": 4
+   },
+   {
+    "a": "Peters",
+    "b": "Swindon",
+    "w": 3
+   },
+   {
+    "a": "Peters",
+    "b": "Toby",
+    "w": 3
+   },
+   {
+    "a": "Alexander",
+    "b": "Siobhan",
+    "w": 3
+   },
+   {
+    "a": "Siobhan",
+    "b": "Toby",
+    "w": 3
+   }
+  ],
+  "slices": 10,
+  "method": "The most-named proper nouns in HathiTrust's per-page word counts (can include places). Two are linked when named on the same page 3+ times. Columns are tenths of the book."
+ }
+}

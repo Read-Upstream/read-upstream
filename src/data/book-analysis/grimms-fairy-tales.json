@@ -1,0 +1,564 @@
+{
+ "slug": "grimms-fairy-tales",
+ "source": {
+  "name": "HathiTrust",
+  "id": "pst.000027672358",
+  "title": "Grimm's fairy tales /",
+  "url": "https://babel.hathitrust.org/cgi/pt?id=pst.000027672358",
+  "edition": "1949"
+ },
+ "method": "word-counts",
+ "auto": true,
+ "role": "page",
+ "label": null,
+ "words": 103546,
+ "sentences": 4847,
+ "pages": 365,
+ "hours_silent": 6.9,
+ "hours_aloud": 11.5,
+ "difficulty": {
+  "fk_grade": 7.0,
+  "words_per_sentence": 21.4,
+  "median_sentence": null,
+  "long_sentence_share": null,
+  "syllables_per_word": 1.21
+ },
+ "dialogue_share": null,
+ "generated": "2026-12-10",
+ "vocabulary": {
+  "unique_words": 5306,
+  "ttr_1000": 0.343,
+  "rare_share": 0.0178,
+  "distinctive": [
+   {
+    "w": "brindled",
+    "n": 10
+   },
+   {
+    "w": "homewards",
+    "n": 8
+   },
+   {
+    "w": "huntsmen",
+    "n": 33
+   },
+   {
+    "w": "huntsman",
+    "n": 97
+   },
+   {
+    "w": "innkeeper",
+    "n": 25
+   },
+   {
+    "w": "flounder",
+    "n": 21
+   },
+   {
+    "w": "whither",
+    "n": 11
+   },
+   {
+    "w": "befallen",
+    "n": 8
+   },
+   {
+    "w": "woodman",
+    "n": 18
+   },
+   {
+    "w": "sorrowful",
+    "n": 13
+   },
+   {
+    "w": "sprang",
+    "n": 34
+   },
+   {
+    "w": "grieved",
+    "n": 12
+   },
+   {
+    "w": "awoke",
+    "n": 27
+   },
+   {
+    "w": "parson",
+    "n": 12
+   },
+   {
+    "w": "rejoiced",
+    "n": 8
+   },
+   {
+    "w": "hither",
+    "n": 11
+   },
+   {
+    "w": "bridegroom",
+    "n": 10
+   },
+   {
+    "w": "tailor",
+    "n": 69
+   },
+   {
+    "w": "betrothed",
+    "n": 12
+   },
+   {
+    "w": "bagpipes",
+    "n": 9
+   },
+   {
+    "w": "journeyed",
+    "n": 10
+   },
+   {
+    "w": "whistled",
+    "n": 8
+   },
+   {
+    "w": "merrily",
+    "n": 10
+   },
+   {
+    "w": "dwarfs",
+    "n": 21
+   }
+  ],
+  "words_to_know": [
+   {
+    "w": "huntsman",
+    "n": 97
+   },
+   {
+    "w": "sprang",
+    "n": 34
+   },
+   {
+    "w": "huntsmen",
+    "n": 33
+   },
+   {
+    "w": "awoke",
+    "n": 27
+   },
+   {
+    "w": "innkeeper",
+    "n": 25
+   },
+   {
+    "w": "flounder",
+    "n": 21
+   },
+   {
+    "w": "dwarfs",
+    "n": 21
+   },
+   {
+    "w": "woodman",
+    "n": 18
+   },
+   {
+    "w": "crept",
+    "n": 16
+   },
+   {
+    "w": "draught",
+    "n": 15
+   },
+   {
+    "w": "sorrowful",
+    "n": 13
+   },
+   {
+    "w": "spindle",
+    "n": 12
+   },
+   {
+    "w": "parson",
+    "n": 12
+   },
+   {
+    "w": "grieved",
+    "n": 12
+   },
+   {
+    "w": "betrothed",
+    "n": 12
+   },
+   {
+    "w": "whither",
+    "n": 11
+   },
+   {
+    "w": "hither",
+    "n": 11
+   },
+   {
+    "w": "exclaimed",
+    "n": 11
+   },
+   {
+    "w": "spiteful",
+    "n": 10
+   },
+   {
+    "w": "plough",
+    "n": 10
+   },
+   {
+    "w": "merrily",
+    "n": 10
+   },
+   {
+    "w": "journeyed",
+    "n": 10
+   },
+   {
+    "w": "bridegroom",
+    "n": 10
+   },
+   {
+    "w": "soundly",
+    "n": 9
+   },
+   {
+    "w": "handkerchief",
+    "n": 9
+   },
+   {
+    "w": "fiddler",
+    "n": 9
+   },
+   {
+    "w": "doves",
+    "n": 9
+   },
+   {
+    "w": "countryman",
+    "n": 9
+   },
+   {
+    "w": "bagpipes",
+    "n": 9
+   },
+   {
+    "w": "whistled",
+    "n": 8
+   }
+  ]
+ },
+ "arc": {
+  "points": [
+   -0.212,
+   -0.297,
+   -0.305,
+   -0.231,
+   -0.184,
+   -0.098,
+   0.048,
+   0.094,
+   0.123,
+   0.12,
+   0.278,
+   0.378,
+   0.343,
+   0.296,
+   0.159,
+   -0.03,
+   -0.001,
+   -0.001,
+   -0.001,
+   -0.239,
+   -0.469,
+   -0.611,
+   -0.695,
+   -0.757,
+   -0.832,
+   -1.094,
+   -1.206,
+   -1.196,
+   -0.984,
+   -0.858,
+   -0.747,
+   -0.71,
+   -0.642,
+   -0.512,
+   -0.339,
+   -0.368,
+   -0.524,
+   -0.734,
+   -0.77,
+   -0.853,
+   -0.884,
+   -0.96,
+   -1.072,
+   -1.145,
+   -1.045,
+   -0.858,
+   -0.667,
+   -0.636,
+   -0.551,
+   -0.482,
+   -0.372,
+   -0.273,
+   -0.176,
+   -0.192,
+   -0.299,
+   -0.469,
+   -0.511,
+   -0.538,
+   -0.496,
+   -0.434,
+   -0.347,
+   -0.253,
+   -0.131,
+   0.082,
+   0.353,
+   0.596,
+   0.835,
+   0.988,
+   1.033,
+   1.061,
+   1.096,
+   1.115,
+   1.015,
+   0.988,
+   0.919,
+   0.799,
+   0.736,
+   0.807,
+   0.863,
+   0.856,
+   0.826,
+   0.772,
+   0.472,
+   0.235,
+   0.018,
+   -0.304,
+   -0.737,
+   -1.066,
+   -1.311,
+   -1.368,
+   -1.195,
+   -0.634,
+   -0.111,
+   0.454,
+   1.197,
+   2.173,
+   2.661,
+   3.221,
+   3.754,
+   4.254
+  ],
+  "chapter_marks": [],
+  "method": "VADER word sentiment on each page's word counts (no text), 100 equal slices, smoothed, z-scored"
+ },
+ "cast": {
+  "nodes": [
+   {
+    "id": "Hansel",
+    "mentions": 41,
+    "first_chapter": 1,
+    "by_chapter": [
+     2,
+     0,
+     39,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "id": "Grethel",
+    "mentions": 41,
+    "first_chapter": 1,
+    "by_chapter": [
+     2,
+     0,
+     39,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "id": "Tom",
+    "mentions": 30,
+    "first_chapter": 1,
+    "by_chapter": [
+     1,
+     0,
+     0,
+     19,
+     8,
+     0,
+     1,
+     0,
+     0,
+     1
+    ]
+   },
+   {
+    "id": "Rapunzel",
+    "mentions": 30,
+    "first_chapter": 1,
+    "by_chapter": [
+     5,
+     25,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "id": "Hans",
+    "mentions": 26,
+    "first_chapter": 1,
+    "by_chapter": [
+     1,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     25
+    ]
+   },
+   {
+    "id": "Cinderella",
+    "mentions": 20,
+    "first_chapter": 1,
+    "by_chapter": [
+     2,
+     0,
+     0,
+     0,
+     0,
+     2,
+     15,
+     0,
+     0,
+     1
+    ]
+   },
+   {
+    "id": "Falada",
+    "mentions": 18,
+    "first_chapter": 8,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     18,
+     0,
+     0
+    ]
+   },
+   {
+    "id": "Curdken",
+    "mentions": 17,
+    "first_chapter": 1,
+    "by_chapter": [
+     2,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     15,
+     0,
+     0
+    ]
+   },
+   {
+    "id": "Heinel",
+    "mentions": 17,
+    "first_chapter": 9,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     17,
+     0
+    ]
+   },
+   {
+    "id": "Benjamin",
+    "mentions": 16,
+    "first_chapter": 5,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     0,
+     5,
+     10,
+     1,
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "id": "Sultan",
+    "mentions": 15,
+    "first_chapter": 1,
+    "by_chapter": [
+     1,
+     0,
+     0,
+     14,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   }
+  ],
+  "edges": [
+   {
+    "a": "Grethel",
+    "b": "Hansel",
+    "w": 13
+   },
+   {
+    "a": "Curdken",
+    "b": "Falada",
+    "w": 4
+   }
+  ],
+  "slices": 10,
+  "method": "The most-named proper nouns in HathiTrust's per-page word counts (can include places). Two are linked when named on the same page 3+ times. Columns are tenths of the book."
+ }
+}

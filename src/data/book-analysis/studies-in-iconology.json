@@ -1,0 +1,881 @@
+{
+ "slug": "studies-in-iconology",
+ "source": {
+  "name": "HathiTrust",
+  "id": "uva.x002706025",
+  "title": "Studies in iconology; humanistic themes in the art of the renaissance,",
+  "url": "https://babel.hathitrust.org/cgi/pt?id=uva.x002706025",
+  "edition": "1939"
+ },
+ "method": "word-counts",
+ "auto": true,
+ "role": "page",
+ "label": null,
+ "words": 96155,
+ "sentences": 4722,
+ "pages": 394,
+ "hours_silent": 6.4,
+ "hours_aloud": 10.7,
+ "difficulty": {
+  "fk_grade": 12.6,
+  "words_per_sentence": 20.4,
+  "median_sentence": null,
+  "long_sentence_share": null,
+  "syllables_per_word": 1.72
+ },
+ "dialogue_share": null,
+ "generated": "2026-12-10",
+ "vocabulary": {
+  "unique_words": 14118,
+  "ttr_1000": 0.49,
+  "rare_share": 0.1226,
+  "distinctive": [
+   {
+    "w": "ibidem",
+    "n": 68
+   },
+   {
+    "w": "iconographical",
+    "n": 27
+   },
+   {
+    "w": "alatus",
+    "n": 10
+   },
+   {
+    "w": "bildenden",
+    "n": 9
+   },
+   {
+    "w": "classicizing",
+    "n": 9
+   },
+   {
+    "w": "personifications",
+    "n": 57
+   },
+   {
+    "w": "quoniam",
+    "n": 9
+   },
+   {
+    "w": "animi",
+    "n": 9
+   },
+   {
+    "w": "quia",
+    "n": 33
+   },
+   {
+    "w": "intellectus",
+    "n": 8
+   },
+   {
+    "w": "autem",
+    "n": 19
+   },
+   {
+    "w": "desiderio",
+    "n": 18
+   },
+   {
+    "w": "caeca",
+    "n": 9
+   },
+   {
+    "w": "symbolical",
+    "n": 19
+   },
+   {
+    "w": "fettered",
+    "n": 16
+   },
+   {
+    "w": "atque",
+    "n": 15
+   },
+   {
+    "w": "amoris",
+    "n": 13
+   },
+   {
+    "w": "nuda",
+    "n": 9
+   },
+   {
+    "w": "sicut",
+    "n": 13
+   },
+   {
+    "w": "griffons",
+    "n": 9
+   },
+   {
+    "w": "figura",
+    "n": 15
+   },
+   {
+    "w": "etiam",
+    "n": 8
+   },
+   {
+    "w": "passim",
+    "n": 15
+   },
+   {
+    "w": "quale",
+    "n": 9
+   }
+  ],
+  "words_to_know": [
+   {
+    "w": "mediaeval",
+    "n": 82
+   },
+   {
+    "w": "motifs",
+    "n": 53
+   },
+   {
+    "w": "woodcut",
+    "n": 33
+   },
+   {
+    "w": "tapestry",
+    "n": 33
+   },
+   {
+    "w": "blindfold",
+    "n": 33
+   },
+   {
+    "w": "personification",
+    "n": 32
+   },
+   {
+    "w": "iconography",
+    "n": 29
+   },
+   {
+    "w": "fresco",
+    "n": 26
+   },
+   {
+    "w": "sarcophagus",
+    "n": 24
+   },
+   {
+    "w": "reliefs",
+    "n": 22
+   },
+   {
+    "w": "divinities",
+    "n": 21
+   },
+   {
+    "w": "bandage",
+    "n": 21
+   },
+   {
+    "w": "allegorical",
+    "n": 21
+   },
+   {
+    "w": "contemplative",
+    "n": 18
+   },
+   {
+    "w": "anima",
+    "n": 18
+   },
+   {
+    "w": "symbolized",
+    "n": 17
+   },
+   {
+    "w": "beholder",
+    "n": 16
+   },
+   {
+    "w": "allegories",
+    "n": 16
+   },
+   {
+    "w": "symbolize",
+    "n": 15
+   },
+   {
+    "w": "intermediary",
+    "n": 15
+   },
+   {
+    "w": "hourglass",
+    "n": 15
+   },
+   {
+    "w": "representational",
+    "n": 14
+   },
+   {
+    "w": "delle",
+    "n": 14
+   },
+   {
+    "w": "adduced",
+    "n": 14
+   },
+   {
+    "w": "symbolizes",
+    "n": 13
+   },
+   {
+    "w": "scythe",
+    "n": 13
+   },
+   {
+    "w": "sarcophagi",
+    "n": 13
+   },
+   {
+    "w": "natura",
+    "n": 13
+   },
+   {
+    "w": "mythological",
+    "n": 13
+   },
+   {
+    "w": "metaphysical",
+    "n": 13
+   }
+  ]
+ },
+ "arc": {
+  "points": [
+   0.358,
+   0.356,
+   0.391,
+   0.411,
+   0.417,
+   0.406,
+   0.454,
+   0.477,
+   0.483,
+   0.506,
+   0.5,
+   0.443,
+   0.377,
+   0.282,
+   0.167,
+   0.048,
+   -0.037,
+   -0.102,
+   -0.189,
+   -0.235,
+   -0.234,
+   -0.196,
+   -0.103,
+   -0.016,
+   0.027,
+   0.028,
+   -0.007,
+   -0.036,
+   -0.081,
+   -0.182,
+   -0.316,
+   -0.416,
+   -0.426,
+   -0.347,
+   -0.218,
+   -0.069,
+   0.056,
+   0.168,
+   0.346,
+   0.557,
+   0.686,
+   0.683,
+   0.609,
+   0.514,
+   0.443,
+   0.422,
+   0.423,
+   0.401,
+   0.37,
+   0.407,
+   0.567,
+   0.757,
+   0.932,
+   1.077,
+   1.219,
+   1.397,
+   1.555,
+   1.656,
+   1.705,
+   1.671,
+   1.608,
+   1.529,
+   1.436,
+   1.318,
+   1.117,
+   0.909,
+   0.734,
+   0.578,
+   0.435,
+   0.3,
+   0.188,
+   0.107,
+   0.011,
+   -0.054,
+   -0.119,
+   -0.171,
+   -0.213,
+   -0.271,
+   -0.301,
+   -0.334,
+   -0.386,
+   -0.371,
+   -0.34,
+   -0.298,
+   -0.347,
+   -0.487,
+   -0.63,
+   -0.882,
+   -1.143,
+   -1.41,
+   -1.736,
+   -2.038,
+   -2.368,
+   -2.554,
+   -2.611,
+   -2.604,
+   -2.602,
+   -2.578,
+   -2.529,
+   -2.432
+  ],
+  "chapter_marks": [],
+  "method": "VADER word sentiment on each page's word counts (no text), 100 equal slices, smoothed, z-scored"
+ },
+ "cast": {
+  "nodes": [
+   {
+    "id": "Bibl",
+    "mentions": 961,
+    "first_chapter": 1,
+    "by_chapter": [
+     27,
+     100,
+     85,
+     140,
+     107,
+     134,
+     114,
+     104,
+     120,
+     30
+    ]
+   },
+   {
+    "id": "Cupid",
+    "mentions": 228,
+    "first_chapter": 1,
+    "by_chapter": [
+     25,
+     0,
+     1,
+     27,
+     77,
+     22,
+     39,
+     0,
+     4,
+     33
+    ]
+   },
+   {
+    "id": "Michelangelo",
+    "mentions": 210,
+    "first_chapter": 1,
+    "by_chapter": [
+     33,
+     1,
+     1,
+     2,
+     0,
+     1,
+     23,
+     48,
+     53,
+     48
+    ]
+   },
+   {
+    "id": "Venus",
+    "mentions": 132,
+    "first_chapter": 1,
+    "by_chapter": [
+     6,
+     3,
+     4,
+     13,
+     11,
+     25,
+     50,
+     0,
+     2,
+     18
+    ]
+   },
+   {
+    "id": "Renaissance",
+    "mentions": 104,
+    "first_chapter": 1,
+    "by_chapter": [
+     8,
+     13,
+     16,
+     7,
+     11,
+     5,
+     17,
+     7,
+     5,
+     15
+    ]
+   },
+   {
+    "id": "Saturn",
+    "mentions": 100,
+    "first_chapter": 1,
+    "by_chapter": [
+     13,
+     3,
+     6,
+     39,
+     0,
+     9,
+     0,
+     0,
+     9,
+     21
+    ]
+   },
+   {
+    "id": "Ficino",
+    "mentions": 96,
+    "first_chapter": 3,
+    "by_chapter": [
+     0,
+     0,
+     1,
+     0,
+     1,
+     70,
+     7,
+     6,
+     7,
+     4
+    ]
+   },
+   {
+    "id": "Piero",
+    "mentions": 96,
+    "first_chapter": 1,
+    "by_chapter": [
+     14,
+     17,
+     45,
+     0,
+     1,
+     0,
+     2,
+     2,
+     3,
+     12
+    ]
+   },
+   {
+    "id": "Paris",
+    "mentions": 85,
+    "first_chapter": 1,
+    "by_chapter": [
+     22,
+     1,
+     1,
+     6,
+     5,
+     1,
+     3,
+     0,
+     0,
+     46
+    ]
+   },
+   {
+    "id": "Vasari",
+    "mentions": 74,
+    "first_chapter": 1,
+    "by_chapter": [
+     1,
+     6,
+     21,
+     9,
+     0,
+     3,
+     2,
+     12,
+     4,
+     16
+    ]
+   },
+   {
+    "id": "Vulcan",
+    "mentions": 69,
+    "first_chapter": 1,
+    "by_chapter": [
+     2,
+     36,
+     22,
+     0,
+     0,
+     2,
+     2,
+     0,
+     0,
+     5
+    ]
+   },
+   {
+    "id": "Museum",
+    "mentions": 64,
+    "first_chapter": 1,
+    "by_chapter": [
+     27,
+     0,
+     7,
+     2,
+     0,
+     1,
+     3,
+     2,
+     0,
+     22
+    ]
+   }
+  ],
+  "edges": [
+   {
+    "a": "Bibl",
+    "b": "Renaissance",
+    "w": 56
+   },
+   {
+    "a": "Bibl",
+    "b": "Michelangelo",
+    "w": 49
+   },
+   {
+    "a": "Bibl",
+    "b": "Cupid",
+    "w": 46
+   },
+   {
+    "a": "Bibl",
+    "b": "Venus",
+    "w": 42
+   },
+   {
+    "a": "Bibl",
+    "b": "Ficino",
+    "w": 37
+   },
+   {
+    "a": "Cupid",
+    "b": "Venus",
+    "w": 35
+   },
+   {
+    "a": "Bibl",
+    "b": "Piero",
+    "w": 28
+   },
+   {
+    "a": "Bibl",
+    "b": "Vasari",
+    "w": 28
+   },
+   {
+    "a": "Bibl",
+    "b": "Vulcan",
+    "w": 22
+   },
+   {
+    "a": "Cupid",
+    "b": "Paris",
+    "w": 21
+   },
+   {
+    "a": "Bibl",
+    "b": "Saturn",
+    "w": 21
+   },
+   {
+    "a": "Michelangelo",
+    "b": "Renaissance",
+    "w": 20
+   },
+   {
+    "a": "Piero",
+    "b": "Vulcan",
+    "w": 19
+   },
+   {
+    "a": "Cupid",
+    "b": "Museum",
+    "w": 18
+   },
+   {
+    "a": "Bibl",
+    "b": "Paris",
+    "w": 18
+   },
+   {
+    "a": "Michelangelo",
+    "b": "Vasari",
+    "w": 17
+   },
+   {
+    "a": "Cupid",
+    "b": "Michelangelo",
+    "w": 16
+   },
+   {
+    "a": "Saturn",
+    "b": "Venus",
+    "w": 16
+   },
+   {
+    "a": "Paris",
+    "b": "Venus",
+    "w": 15
+   },
+   {
+    "a": "Museum",
+    "b": "Paris",
+    "w": 15
+   },
+   {
+    "a": "Piero",
+    "b": "Renaissance",
+    "w": 15
+   },
+   {
+    "a": "Cupid",
+    "b": "Renaissance",
+    "w": 15
+   },
+   {
+    "a": "Michelangelo",
+    "b": "Paris",
+    "w": 15
+   },
+   {
+    "a": "Bibl",
+    "b": "Museum",
+    "w": 14
+   },
+   {
+    "a": "Michelangelo",
+    "b": "Museum",
+    "w": 14
+   },
+   {
+    "a": "Michelangelo",
+    "b": "Piero",
+    "w": 13
+   },
+   {
+    "a": "Paris",
+    "b": "Renaissance",
+    "w": 13
+   },
+   {
+    "a": "Piero",
+    "b": "Vasari",
+    "w": 13
+   },
+   {
+    "a": "Cupid",
+    "b": "Saturn",
+    "w": 12
+   },
+   {
+    "a": "Renaissance",
+    "b": "Venus",
+    "w": 11
+   },
+   {
+    "a": "Ficino",
+    "b": "Michelangelo",
+    "w": 11
+   },
+   {
+    "a": "Museum",
+    "b": "Piero",
+    "w": 10
+   },
+   {
+    "a": "Museum",
+    "b": "Venus",
+    "w": 10
+   },
+   {
+    "a": "Vasari",
+    "b": "Venus",
+    "w": 10
+   },
+   {
+    "a": "Michelangelo",
+    "b": "Venus",
+    "w": 10
+   },
+   {
+    "a": "Ficino",
+    "b": "Venus",
+    "w": 10
+   },
+   {
+    "a": "Venus",
+    "b": "Vulcan",
+    "w": 9
+   },
+   {
+    "a": "Renaissance",
+    "b": "Saturn",
+    "w": 9
+   },
+   {
+    "a": "Museum",
+    "b": "Renaissance",
+    "w": 9
+   },
+   {
+    "a": "Renaissance",
+    "b": "Vulcan",
+    "w": 9
+   },
+   {
+    "a": "Vasari",
+    "b": "Vulcan",
+    "w": 9
+   },
+   {
+    "a": "Michelangelo",
+    "b": "Saturn",
+    "w": 9
+   },
+   {
+    "a": "Museum",
+    "b": "Saturn",
+    "w": 8
+   },
+   {
+    "a": "Paris",
+    "b": "Saturn",
+    "w": 8
+   },
+   {
+    "a": "Paris",
+    "b": "Piero",
+    "w": 8
+   },
+   {
+    "a": "Ficino",
+    "b": "Renaissance",
+    "w": 8
+   },
+   {
+    "a": "Cupid",
+    "b": "Vulcan",
+    "w": 7
+   },
+   {
+    "a": "Cupid",
+    "b": "Piero",
+    "w": 6
+   },
+   {
+    "a": "Piero",
+    "b": "Venus",
+    "w": 6
+   },
+   {
+    "a": "Cupid",
+    "b": "Vasari",
+    "w": 6
+   },
+   {
+    "a": "Ficino",
+    "b": "Saturn",
+    "w": 6
+   },
+   {
+    "a": "Saturn",
+    "b": "Vulcan",
+    "w": 5
+   },
+   {
+    "a": "Cupid",
+    "b": "Ficino",
+    "w": 5
+   },
+   {
+    "a": "Piero",
+    "b": "Saturn",
+    "w": 4
+   },
+   {
+    "a": "Paris",
+    "b": "Vulcan",
+    "w": 4
+   },
+   {
+    "a": "Renaissance",
+    "b": "Vasari",
+    "w": 4
+   },
+   {
+    "a": "Ficino",
+    "b": "Vulcan",
+    "w": 4
+   },
+   {
+    "a": "Ficino",
+    "b": "Museum",
+    "w": 4
+   },
+   {
+    "a": "Museum",
+    "b": "Vulcan",
+    "w": 4
+   },
+   {
+    "a": "Michelangelo",
+    "b": "Vulcan",
+    "w": 4
+   },
+   {
+    "a": "Museum",
+    "b": "Vasari",
+    "w": 4
+   },
+   {
+    "a": "Paris",
+    "b": "Vasari",
+    "w": 3
+   }
+  ],
+  "slices": 10,
+  "method": "The most-named proper nouns in HathiTrust's per-page word counts (can include places). Two are linked when named on the same page 3+ times. Columns are tenths of the book."
+ }
+}

@@ -1,0 +1,1135 @@
+{
+ "slug": "the-rainbow",
+ "source": {
+  "name": "Project Gutenberg",
+  "id": 28948,
+  "title": "The Rainbow",
+  "url": "https://www.gutenberg.org/ebooks/28948"
+ },
+ "method": "full-text",
+ "auto": true,
+ "role": "page",
+ "label": null,
+ "words": 187585,
+ "sentences": 14094,
+ "hours_silent": 12.5,
+ "hours_aloud": 20.8,
+ "difficulty": {
+  "fk_grade": 5.4,
+  "words_per_sentence": 13.3,
+  "median_sentence": 11.0,
+  "long_sentence_share": 0.023,
+  "syllables_per_word": 1.34
+ },
+ "sentence_hist": [
+  0.1514,
+  0.3392,
+  0.2188,
+  0.13,
+  0.0685,
+  0.0369,
+  0.0342,
+  0.0116,
+  0.0094
+ ],
+ "dialogue_share": 0.111,
+ "generated": "2026-12-10",
+ "vocabulary": {
+  "unique_words": 11170,
+  "ttr_1000": 0.4,
+  "rare_share": 0.0358,
+  "distinctive": [
+   {
+    "w": "unseeing",
+    "n": 13
+   },
+   {
+    "w": "quivered",
+    "n": 26
+   },
+   {
+    "w": "palpitating",
+    "n": 9
+   },
+   {
+    "w": "maddened",
+    "n": 10
+   },
+   {
+    "w": "fecund",
+    "n": 10
+   },
+   {
+    "w": "sheaves",
+    "n": 27
+   },
+   {
+    "w": "flitted",
+    "n": 10
+   },
+   {
+    "w": "unreality",
+    "n": 17
+   },
+   {
+    "w": "gleamed",
+    "n": 9
+   },
+   {
+    "w": "trembled",
+    "n": 22
+   },
+   {
+    "w": "roused",
+    "n": 25
+   },
+   {
+    "w": "vibrated",
+    "n": 11
+   },
+   {
+    "w": "fecundity",
+    "n": 11
+   },
+   {
+    "w": "blubbering",
+    "n": 8
+   },
+   {
+    "w": "glimmering",
+    "n": 9
+   },
+   {
+    "w": "expressionless",
+    "n": 9
+   },
+   {
+    "w": "inarticulate",
+    "n": 9
+   },
+   {
+    "w": "consummation",
+    "n": 14
+   },
+   {
+    "w": "uneasily",
+    "n": 9
+   },
+   {
+    "w": "quivering",
+    "n": 23
+   },
+   {
+    "w": "whither",
+    "n": 13
+   },
+   {
+    "w": "nakedness",
+    "n": 14
+   },
+   {
+    "w": "stooping",
+    "n": 11
+   },
+   {
+    "w": "stooped",
+    "n": 13
+   }
+  ],
+  "words_to_know": [
+   {
+    "w": "motionless",
+    "n": 33
+   },
+   {
+    "w": "shadowy",
+    "n": 30
+   },
+   {
+    "w": "fulfilment",
+    "n": 30
+   },
+   {
+    "w": "curiously",
+    "n": 30
+   },
+   {
+    "w": "clung",
+    "n": 29
+   },
+   {
+    "w": "shrank",
+    "n": 27
+   },
+   {
+    "w": "sheaves",
+    "n": 27
+   },
+   {
+    "w": "gleaming",
+    "n": 26
+   },
+   {
+    "w": "roused",
+    "n": 25
+   },
+   {
+    "w": "glanced",
+    "n": 25
+   },
+   {
+    "w": "yearning",
+    "n": 23
+   },
+   {
+    "w": "twinkling",
+    "n": 23
+   },
+   {
+    "w": "quivering",
+    "n": 23
+   },
+   {
+    "w": "flushed",
+    "n": 23
+   },
+   {
+    "w": "trembled",
+    "n": 22
+   },
+   {
+    "w": "shone",
+    "n": 22
+   },
+   {
+    "w": "parlour",
+    "n": 20
+   },
+   {
+    "w": "puzzled",
+    "n": 19
+   },
+   {
+    "w": "trembling",
+    "n": 18
+   },
+   {
+    "w": "stillness",
+    "n": 18
+   },
+   {
+    "w": "leapt",
+    "n": 18
+   },
+   {
+    "w": "impersonal",
+    "n": 18
+   },
+   {
+    "w": "unreality",
+    "n": 17
+   },
+   {
+    "w": "poignant",
+    "n": 17
+   },
+   {
+    "w": "colliery",
+    "n": 17
+   },
+   {
+    "w": "bitterly",
+    "n": 17
+   },
+   {
+    "w": "moustache",
+    "n": 16
+   },
+   {
+    "w": "headmaster",
+    "n": 16
+   },
+   {
+    "w": "luminous",
+    "n": 15
+   },
+   {
+    "w": "lighted",
+    "n": 15
+   }
+  ]
+ },
+ "chapters": [
+  {
+   "n": 1,
+   "label": "Chapter I.",
+   "title": "HOW TOM BRANGWEN MARRIED A POLISH LADY",
+   "words": 16762,
+   "aloud_min": 112,
+   "silent_min": 67
+  },
+  {
+   "n": 2,
+   "label": "Chapter II.",
+   "title": "THEY LIVE AT THE MARSH",
+   "words": 12319,
+   "aloud_min": 82,
+   "silent_min": 49
+  },
+  {
+   "n": 3,
+   "label": "Chapter III.",
+   "title": "CHILDHOOD OF ANNA LENSKY",
+   "words": 5729,
+   "aloud_min": 38,
+   "silent_min": 23
+  },
+  {
+   "n": 4,
+   "label": "Chapter IV.",
+   "title": "GIRLHOOD OF ANNA BRANGWEN",
+   "words": 13601,
+   "aloud_min": 91,
+   "silent_min": 54
+  },
+  {
+   "n": 5,
+   "label": "Chapter V.",
+   "title": "WEDDING AT THE MARSH",
+   "words": 3815,
+   "aloud_min": 25,
+   "silent_min": 15
+  },
+  {
+   "n": 6,
+   "label": "Chapter VI.",
+   "title": "ANNA VICTRIX",
+   "words": 21174,
+   "aloud_min": 141,
+   "silent_min": 85
+  },
+  {
+   "n": 7,
+   "label": "Chapter VII.",
+   "title": "THE CATHEDRAL",
+   "words": 5327,
+   "aloud_min": 36,
+   "silent_min": 21
+  },
+  {
+   "n": 8,
+   "label": "Chapter VIII.",
+   "title": "THE CHILD",
+   "words": 11260,
+   "aloud_min": 75,
+   "silent_min": 45
+  },
+  {
+   "n": 9,
+   "label": "Chapter IX.",
+   "title": "THE MARSH AND THE FLOOD",
+   "words": 8107,
+   "aloud_min": 54,
+   "silent_min": 32
+  },
+  {
+   "n": 10,
+   "label": "Chapter X.",
+   "title": "THE WIDENING CIRCLE",
+   "words": 8219,
+   "aloud_min": 55,
+   "silent_min": 33
+  },
+  {
+   "n": 11,
+   "label": "Chapter XI.",
+   "title": "FIRST LOVE",
+   "words": 19103,
+   "aloud_min": 127,
+   "silent_min": 76
+  },
+  {
+   "n": 12,
+   "label": "Chapter XII.",
+   "title": "SHAME",
+   "words": 7119,
+   "aloud_min": 47,
+   "silent_min": 28
+  },
+  {
+   "n": 13,
+   "label": "Chapter XIII.",
+   "title": "THE MAN’S WORLD",
+   "words": 22771,
+   "aloud_min": 152,
+   "silent_min": 91
+  },
+  {
+   "n": 14,
+   "label": "Chapter XIV.",
+   "title": "THE WIDENING CIRCLE",
+   "words": 5587,
+   "aloud_min": 37,
+   "silent_min": 22
+  },
+  {
+   "n": 15,
+   "label": "Chapter XV.",
+   "title": "THE BITTERNESS OF ECSTASY",
+   "words": 21638,
+   "aloud_min": 144,
+   "silent_min": 87
+  },
+  {
+   "n": 16,
+   "label": "Chapter XVI.",
+   "title": "THE RAINBOW",
+   "words": 5054,
+   "aloud_min": 34,
+   "silent_min": 20
+  }
+ ],
+ "first_line": "The Brangwens had lived for generations on the Marsh Farm, in the meadows where the Erewash twisted sluggishly through alder trees, separating Derbyshire from Nottinghamshire.",
+ "arc": {
+  "points": [
+   -0.373,
+   -0.485,
+   -0.544,
+   -0.564,
+   -0.626,
+   -0.726,
+   -0.848,
+   -0.929,
+   -1.038,
+   -1.138,
+   -1.096,
+   -1.1,
+   -1.13,
+   -1.035,
+   -0.951,
+   -0.74,
+   -0.573,
+   -0.373,
+   -0.174,
+   -0.058,
+   0.151,
+   0.329,
+   0.372,
+   0.373,
+   0.323,
+   0.284,
+   0.173,
+   0.052,
+   -0.109,
+   -0.395,
+   -0.592,
+   -0.668,
+   -0.635,
+   -0.61,
+   -0.537,
+   -0.416,
+   -0.349,
+   -0.168,
+   0.126,
+   0.386,
+   0.57,
+   0.607,
+   0.58,
+   0.482,
+   0.419,
+   0.43,
+   0.364,
+   0.282,
+   0.171,
+   0.017,
+   0.011,
+   0.123,
+   0.347,
+   0.573,
+   0.784,
+   1.064,
+   1.304,
+   1.531,
+   1.796,
+   2.035,
+   2.196,
+   2.203,
+   2.104,
+   1.97,
+   1.746,
+   1.47,
+   1.173,
+   0.9,
+   0.481,
+   -0.012,
+   -0.474,
+   -0.888,
+   -1.301,
+   -1.708,
+   -1.991,
+   -2.176,
+   -2.295,
+   -2.231,
+   -1.964,
+   -1.642,
+   -1.218,
+   -0.695,
+   -0.079,
+   0.426,
+   0.842,
+   1.139,
+   1.29,
+   1.277,
+   1.245,
+   1.119,
+   0.883,
+   0.569,
+   0.308,
+   0.074,
+   -0.121,
+   -0.225,
+   -0.282,
+   -0.346,
+   -0.41,
+   -0.432
+  ],
+  "chapter_marks": [
+   0.0,
+   8.94,
+   15.5,
+   18.56,
+   25.81,
+   27.84,
+   39.13,
+   41.97,
+   47.97,
+   52.29,
+   56.67,
+   66.86,
+   70.65,
+   82.79,
+   85.77,
+   97.31
+  ],
+  "method": "VADER sentence sentiment, 100 equal slices, smoothed, z-scored"
+ },
+ "cast": {
+  "nodes": [
+   {
+    "id": "Ursula",
+    "mentions": 537,
+    "first_chapter": 6,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     2,
+     2,
+     24,
+     23,
+     58,
+     106,
+     75,
+     163,
+     32,
+     50,
+     2
+    ]
+   },
+   {
+    "id": "Brangwen",
+    "mentions": 410,
+    "first_chapter": 1,
+    "by_chapter": [
+     56,
+     32,
+     37,
+     60,
+     47,
+     11,
+     16,
+     6,
+     34,
+     17,
+     23,
+     11,
+     36,
+     15,
+     9,
+     0
+    ]
+   },
+   {
+    "id": "Anna",
+    "mentions": 198,
+    "first_chapter": 1,
+    "by_chapter": [
+     2,
+     18,
+     23,
+     67,
+     12,
+     24,
+     18,
+     17,
+     11,
+     2,
+     1,
+     0,
+     2,
+     1,
+     0,
+     0
+    ]
+   },
+   {
+    "id": "Tom",
+    "mentions": 145,
+    "first_chapter": 1,
+    "by_chapter": [
+     15,
+     0,
+     6,
+     15,
+     34,
+     4,
+     4,
+     1,
+     27,
+     0,
+     21,
+     14,
+     1,
+     1,
+     2,
+     0
+    ]
+   },
+   {
+    "id": "Skrebensky",
+    "mentions": 129,
+    "first_chapter": 4,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     3,
+     0,
+     0,
+     7,
+     0,
+     0,
+     0,
+     50,
+     1,
+     5,
+     0,
+     47,
+     16
+    ]
+   },
+   {
+    "id": "Harby",
+    "mentions": 97,
+    "first_chapter": 13,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     92,
+     4,
+     1,
+     0
+    ]
+   },
+   {
+    "id": "Tilly",
+    "mentions": 70,
+    "first_chapter": 1,
+    "by_chapter": [
+     30,
+     20,
+     4,
+     3,
+     3,
+     1,
+     0,
+     0,
+     9,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "id": "Marsh",
+    "mentions": 67,
+    "first_chapter": 1,
+    "by_chapter": [
+     9,
+     3,
+     1,
+     13,
+     1,
+     5,
+     0,
+     0,
+     19,
+     3,
+     9,
+     0,
+     1,
+     1,
+     2,
+     0
+    ]
+   },
+   {
+    "id": "Cossethay",
+    "mentions": 67,
+    "first_chapter": 1,
+    "by_chapter": [
+     15,
+     1,
+     1,
+     4,
+     0,
+     4,
+     0,
+     1,
+     4,
+     3,
+     5,
+     2,
+     12,
+     13,
+     2,
+     0
+    ]
+   },
+   {
+    "id": "Winifred",
+    "mentions": 46,
+    "first_chapter": 12,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     37,
+     7,
+     0,
+     2,
+     0
+    ]
+   },
+   {
+    "id": "Gudrun",
+    "mentions": 43,
+    "first_chapter": 8,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     5,
+     1,
+     15,
+     7,
+     3,
+     4,
+     2,
+     6,
+     0
+    ]
+   },
+   {
+    "id": "Ilkeston",
+    "mentions": 40,
+    "first_chapter": 1,
+    "by_chapter": [
+     10,
+     1,
+     0,
+     9,
+     0,
+     4,
+     0,
+     1,
+     1,
+     0,
+     2,
+     0,
+     11,
+     0,
+     1,
+     0
+    ]
+   },
+   {
+    "id": "Inger",
+    "mentions": 38,
+    "first_chapter": 12,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     34,
+     3,
+     0,
+     1,
+     0
+    ]
+   },
+   {
+    "id": "Nottingham",
+    "mentions": 38,
+    "first_chapter": 1,
+    "by_chapter": [
+     3,
+     1,
+     2,
+     5,
+     1,
+     4,
+     0,
+     2,
+     2,
+     3,
+     0,
+     1,
+     2,
+     2,
+     9,
+     1
+    ]
+   }
+  ],
+  "edges": [
+   {
+    "a": "Brangwen",
+    "b": "Tom",
+    "w": 78
+   },
+   {
+    "a": "Anna",
+    "b": "Brangwen",
+    "w": 52
+   },
+   {
+    "a": "Brangwen",
+    "b": "Ursula",
+    "w": 45
+   },
+   {
+    "a": "Skrebensky",
+    "b": "Ursula",
+    "w": 37
+   },
+   {
+    "a": "Harby",
+    "b": "Ursula",
+    "w": 24
+   },
+   {
+    "a": "Gudrun",
+    "b": "Ursula",
+    "w": 18
+   },
+   {
+    "a": "Ursula",
+    "b": "Winifred",
+    "w": 18
+   },
+   {
+    "a": "Brangwen",
+    "b": "Marsh",
+    "w": 17
+   },
+   {
+    "a": "Inger",
+    "b": "Ursula",
+    "w": 16
+   },
+   {
+    "a": "Brangwen",
+    "b": "Cossethay",
+    "w": 15
+   },
+   {
+    "a": "Inger",
+    "b": "Winifred",
+    "w": 15
+   },
+   {
+    "a": "Brangwen",
+    "b": "Tilly",
+    "w": 13
+   },
+   {
+    "a": "Tom",
+    "b": "Ursula",
+    "w": 13
+   },
+   {
+    "a": "Anna",
+    "b": "Tilly",
+    "w": 11
+   },
+   {
+    "a": "Marsh",
+    "b": "Tom",
+    "w": 11
+   },
+   {
+    "a": "Brangwen",
+    "b": "Nottingham",
+    "w": 10
+   },
+   {
+    "a": "Brangwen",
+    "b": "Gudrun",
+    "w": 9
+   },
+   {
+    "a": "Cossethay",
+    "b": "Ursula",
+    "w": 9
+   },
+   {
+    "a": "Cossethay",
+    "b": "Ilkeston",
+    "w": 8
+   },
+   {
+    "a": "Anna",
+    "b": "Tom",
+    "w": 8
+   },
+   {
+    "a": "Brangwen",
+    "b": "Ilkeston",
+    "w": 8
+   },
+   {
+    "a": "Nottingham",
+    "b": "Ursula",
+    "w": 8
+   },
+   {
+    "a": "Anna",
+    "b": "Ursula",
+    "w": 7
+   },
+   {
+    "a": "Brangwen",
+    "b": "Skrebensky",
+    "w": 7
+   },
+   {
+    "a": "Marsh",
+    "b": "Ursula",
+    "w": 7
+   },
+   {
+    "a": "Ilkeston",
+    "b": "Marsh",
+    "w": 6
+   },
+   {
+    "a": "Cossethay",
+    "b": "Marsh",
+    "w": 6
+   },
+   {
+    "a": "Nottingham",
+    "b": "Tom",
+    "w": 6
+   },
+   {
+    "a": "Anna",
+    "b": "Marsh",
+    "w": 6
+   },
+   {
+    "a": "Marsh",
+    "b": "Nottingham",
+    "w": 6
+   },
+   {
+    "a": "Marsh",
+    "b": "Skrebensky",
+    "w": 6
+   },
+   {
+    "a": "Anna",
+    "b": "Cossethay",
+    "w": 5
+   },
+   {
+    "a": "Anna",
+    "b": "Skrebensky",
+    "w": 5
+   },
+   {
+    "a": "Tom",
+    "b": "Winifred",
+    "w": 5
+   },
+   {
+    "a": "Cossethay",
+    "b": "Tom",
+    "w": 4
+   },
+   {
+    "a": "Cossethay",
+    "b": "Nottingham",
+    "w": 4
+   },
+   {
+    "a": "Anna",
+    "b": "Nottingham",
+    "w": 4
+   },
+   {
+    "a": "Marsh",
+    "b": "Tilly",
+    "w": 4
+   },
+   {
+    "a": "Ilkeston",
+    "b": "Ursula",
+    "w": 4
+   },
+   {
+    "a": "Skrebensky",
+    "b": "Tom",
+    "w": 4
+   },
+   {
+    "a": "Inger",
+    "b": "Skrebensky",
+    "w": 4
+   },
+   {
+    "a": "Skrebensky",
+    "b": "Winifred",
+    "w": 4
+   },
+   {
+    "a": "Anna",
+    "b": "Ilkeston",
+    "w": 3
+   },
+   {
+    "a": "Anna",
+    "b": "Gudrun",
+    "w": 3
+   },
+   {
+    "a": "Gudrun",
+    "b": "Nottingham",
+    "w": 3
+   },
+   {
+    "a": "Cossethay",
+    "b": "Skrebensky",
+    "w": 3
+   },
+   {
+    "a": "Brangwen",
+    "b": "Winifred",
+    "w": 3
+   },
+   {
+    "a": "Brangwen",
+    "b": "Harby",
+    "w": 3
+   },
+   {
+    "a": "Ilkeston",
+    "b": "Nottingham",
+    "w": 2
+   },
+   {
+    "a": "Gudrun",
+    "b": "Marsh",
+    "w": 2
+   },
+   {
+    "a": "Tilly",
+    "b": "Ursula",
+    "w": 2
+   },
+   {
+    "a": "Cossethay",
+    "b": "Inger",
+    "w": 2
+   },
+   {
+    "a": "Cossethay",
+    "b": "Winifred",
+    "w": 2
+   },
+   {
+    "a": "Inger",
+    "b": "Tom",
+    "w": 2
+   },
+   {
+    "a": "Brangwen",
+    "b": "Inger",
+    "w": 2
+   },
+   {
+    "a": "Inger",
+    "b": "Nottingham",
+    "w": 2
+   },
+   {
+    "a": "Gudrun",
+    "b": "Ilkeston",
+    "w": 2
+   },
+   {
+    "a": "Nottingham",
+    "b": "Skrebensky",
+    "w": 2
+   }
+  ],
+  "method": "Name mentions; two characters are linked when named in the same paragraph (2+ times). Names found automatically: the most-named capitalised words, which can include places."
+ }
+}

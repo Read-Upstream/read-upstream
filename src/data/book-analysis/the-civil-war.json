@@ -1,0 +1,901 @@
+{
+ "slug": "the-civil-war",
+ "source": {
+  "name": "HathiTrust",
+  "id": "mdp.39015052308940",
+  "title": "The Civil War, a narrative /",
+  "url": "https://babel.hathitrust.org/cgi/pt?id=mdp.39015052308940",
+  "edition": "1958"
+ },
+ "method": "word-counts",
+ "auto": true,
+ "role": "page",
+ "label": null,
+ "words": 408954,
+ "sentences": 17667,
+ "pages": 855,
+ "hours_silent": 27.3,
+ "hours_aloud": 45.4,
+ "difficulty": {
+  "fk_grade": 10.7,
+  "words_per_sentence": 23.1,
+  "median_sentence": null,
+  "long_sentence_share": null,
+  "syllables_per_word": 1.46
+ },
+ "dialogue_share": null,
+ "generated": "2026-12-10",
+ "vocabulary": {
+  "unique_words": 17777,
+  "ttr_1000": 0.469,
+  "rare_share": 0.0426,
+  "distinctive": [
+   {
+    "w": "bluecoats",
+    "n": 72
+   },
+   {
+    "w": "cannoneers",
+    "n": 26
+   },
+   {
+    "w": "haversacks",
+    "n": 8
+   },
+   {
+    "w": "ironclads",
+    "n": 49
+   },
+   {
+    "w": "effectives",
+    "n": 16
+   },
+   {
+    "w": "musketry",
+    "n": 32
+   },
+   {
+    "w": "gunboats",
+    "n": 131
+   },
+   {
+    "w": "cannoneer",
+    "n": 10
+   },
+   {
+    "w": "recrossed",
+    "n": 8
+   },
+   {
+    "w": "brigadiers",
+    "n": 19
+   },
+   {
+    "w": "rashness",
+    "n": 17
+   },
+   {
+    "w": "cannonade",
+    "n": 12
+   },
+   {
+    "w": "repulse",
+    "n": 56
+   },
+   {
+    "w": "sloops",
+    "n": 16
+   },
+   {
+    "w": "skirmishers",
+    "n": 20
+   },
+   {
+    "w": "gunboat",
+    "n": 33
+   },
+   {
+    "w": "downriver",
+    "n": 33
+   },
+   {
+    "w": "stampeded",
+    "n": 9
+   },
+   {
+    "w": "outranked",
+    "n": 8
+   },
+   {
+    "w": "exultation",
+    "n": 8
+   },
+   {
+    "w": "unmolested",
+    "n": 20
+   },
+   {
+    "w": "straggling",
+    "n": 8
+   },
+   {
+    "w": "muzzles",
+    "n": 9
+   },
+   {
+    "w": "slacked",
+    "n": 10
+   }
+  ],
+  "words_to_know": [
+   {
+    "w": "gunboats",
+    "n": 131
+   },
+   {
+    "w": "brigades",
+    "n": 102
+   },
+   {
+    "w": "northward",
+    "n": 78
+   },
+   {
+    "w": "forts",
+    "n": 77
+   },
+   {
+    "w": "transports",
+    "n": 59
+   },
+   {
+    "w": "southward",
+    "n": 56
+   },
+   {
+    "w": "repulse",
+    "n": 56
+   },
+   {
+    "w": "secession",
+    "n": 55
+   },
+   {
+    "w": "eastward",
+    "n": 54
+   },
+   {
+    "w": "turnpike",
+    "n": 45
+   },
+   {
+    "w": "emancipation",
+    "n": 45
+   },
+   {
+    "w": "rations",
+    "n": 42
+   },
+   {
+    "w": "ironclad",
+    "n": 40
+   },
+   {
+    "w": "retreating",
+    "n": 39
+   },
+   {
+    "w": "flotilla",
+    "n": 37
+   },
+   {
+    "w": "whereupon",
+    "n": 36
+   },
+   {
+    "w": "elation",
+    "n": 36
+   },
+   {
+    "w": "flanks",
+    "n": 35
+   },
+   {
+    "w": "fortifications",
+    "n": 34
+   },
+   {
+    "w": "repulsed",
+    "n": 33
+   },
+   {
+    "w": "gunboat",
+    "n": 33
+   },
+   {
+    "w": "downriver",
+    "n": 33
+   },
+   {
+    "w": "astride",
+    "n": 31
+   },
+   {
+    "w": "dispositions",
+    "n": 30
+   },
+   {
+    "w": "uproar",
+    "n": 29
+   },
+   {
+    "w": "upriver",
+    "n": 29
+   },
+   {
+    "w": "massed",
+    "n": 28
+   },
+   {
+    "w": "sundown",
+    "n": 26
+   },
+   {
+    "w": "adversary",
+    "n": 26
+   },
+   {
+    "w": "nightfall",
+    "n": 23
+   }
+  ]
+ },
+ "arc": {
+  "points": [
+   2.639,
+   2.291,
+   1.993,
+   1.792,
+   1.583,
+   1.146,
+   0.816,
+   0.578,
+   0.327,
+   0.167,
+   0.239,
+   0.414,
+   0.498,
+   0.627,
+   0.729,
+   0.861,
+   0.895,
+   0.925,
+   0.913,
+   0.856,
+   0.66,
+   0.577,
+   0.471,
+   0.407,
+   0.237,
+   0.179,
+   0.065,
+   -0.063,
+   -0.259,
+   -0.32,
+   -0.408,
+   -0.453,
+   -0.498,
+   -0.532,
+   -0.638,
+   -0.678,
+   -0.733,
+   -0.721,
+   -0.815,
+   -0.963,
+   -1.101,
+   -1.218,
+   -1.231,
+   -1.237,
+   -1.254,
+   -1.221,
+   -1.23,
+   -1.179,
+   -1.04,
+   -0.972,
+   -0.921,
+   -0.968,
+   -1.021,
+   -1.098,
+   -1.175,
+   -1.216,
+   -1.254,
+   -1.4,
+   -1.48,
+   -1.503,
+   -1.409,
+   -1.206,
+   -0.956,
+   -0.704,
+   -0.492,
+   -0.303,
+   -0.069,
+   0.188,
+   0.343,
+   0.364,
+   0.277,
+   0.234,
+   0.171,
+   0.111,
+   -0.023,
+   -0.176,
+   -0.353,
+   -0.406,
+   -0.4,
+   -0.416,
+   -0.581,
+   -0.719,
+   -0.838,
+   -0.78,
+   -0.579,
+   -0.341,
+   -0.213,
+   0.008,
+   0.327,
+   0.845,
+   1.185,
+   1.518,
+   1.735,
+   1.807,
+   1.753,
+   1.765,
+   1.767,
+   1.7,
+   1.438,
+   1.343
+  ],
+  "chapter_marks": [],
+  "method": "VADER word sentiment on each page's word counts (no text), 100 equal slices, smoothed, z-scored"
+ },
+ "cast": {
+  "nodes": [
+   {
+    "id": "Lincoln",
+    "mentions": 788,
+    "first_chapter": 1,
+    "by_chapter": [
+     190,
+     101,
+     70,
+     50,
+     31,
+     32,
+     56,
+     20,
+     59,
+     179
+    ]
+   },
+   {
+    "id": "McClellan",
+    "mentions": 705,
+    "first_chapter": 1,
+    "by_chapter": [
+     6,
+     86,
+     58,
+     63,
+     55,
+     120,
+     58,
+     88,
+     83,
+     88
+    ]
+   },
+   {
+    "id": "Lee",
+    "mentions": 661,
+    "first_chapter": 1,
+    "by_chapter": [
+     4,
+     27,
+     4,
+     1,
+     31,
+     169,
+     67,
+     164,
+     115,
+     79
+    ]
+   },
+   {
+    "id": "Davis",
+    "mentions": 545,
+    "first_chapter": 1,
+    "by_chapter": [
+     123,
+     89,
+     48,
+     22,
+     41,
+     41,
+     36,
+     12,
+     21,
+     112
+    ]
+   },
+   {
+    "id": "Jackson",
+    "mentions": 537,
+    "first_chapter": 1,
+    "by_chapter": [
+     17,
+     1,
+     11,
+     26,
+     14,
+     190,
+     44,
+     139,
+     37,
+     58
+    ]
+   },
+   {
+    "id": "Johnston",
+    "mentions": 391,
+    "first_chapter": 1,
+    "by_chapter": [
+     30,
+     24,
+     101,
+     44,
+     62,
+     69,
+     1,
+     4,
+     1,
+     55
+    ]
+   },
+   {
+    "id": "Grant",
+    "mentions": 386,
+    "first_chapter": 2,
+    "by_chapter": [
+     0,
+     36,
+     110,
+     56,
+     47,
+     0,
+     42,
+     2,
+     25,
+     68
+    ]
+   },
+   {
+    "id": "Richmond",
+    "mentions": 336,
+    "first_chapter": 1,
+    "by_chapter": [
+     18,
+     31,
+     33,
+     16,
+     44,
+     69,
+     27,
+     47,
+     7,
+     44
+    ]
+   },
+   {
+    "id": "Union",
+    "mentions": 328,
+    "first_chapter": 1,
+    "by_chapter": [
+     62,
+     43,
+     19,
+     28,
+     20,
+     34,
+     34,
+     22,
+     35,
+     31
+    ]
+   },
+   {
+    "id": "Halleck",
+    "mentions": 318,
+    "first_chapter": 2,
+    "by_chapter": [
+     0,
+     24,
+     31,
+     37,
+     53,
+     2,
+     41,
+     55,
+     23,
+     52
+    ]
+   },
+   {
+    "id": "Buell",
+    "mentions": 316,
+    "first_chapter": 2,
+    "by_chapter": [
+     0,
+     22,
+     28,
+     27,
+     30,
+     0,
+     57,
+     30,
+     84,
+     38
+    ]
+   },
+   {
+    "id": "Pope",
+    "mentions": 302,
+    "first_chapter": 4,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     11,
+     32,
+     0,
+     22,
+     198,
+     6,
+     33
+    ]
+   }
+  ],
+  "edges": [
+   {
+    "a": "Lee",
+    "b": "McClellan",
+    "w": 141
+   },
+   {
+    "a": "Jackson",
+    "b": "Lee",
+    "w": 136
+   },
+   {
+    "a": "Lincoln",
+    "b": "McClellan",
+    "w": 128
+   },
+   {
+    "a": "McClellan",
+    "b": "Richmond",
+    "w": 117
+   },
+   {
+    "a": "Jackson",
+    "b": "McClellan",
+    "w": 104
+   },
+   {
+    "a": "Davis",
+    "b": "Richmond",
+    "w": 100
+   },
+   {
+    "a": "Lee",
+    "b": "Richmond",
+    "w": 96
+   },
+   {
+    "a": "Lincoln",
+    "b": "Union",
+    "w": 85
+   },
+   {
+    "a": "Johnston",
+    "b": "Richmond",
+    "w": 82
+   },
+   {
+    "a": "Jackson",
+    "b": "Richmond",
+    "w": 81
+   },
+   {
+    "a": "Lincoln",
+    "b": "Richmond",
+    "w": 79
+   },
+   {
+    "a": "Lee",
+    "b": "Union",
+    "w": 75
+   },
+   {
+    "a": "Davis",
+    "b": "Lincoln",
+    "w": 74
+   },
+   {
+    "a": "Davis",
+    "b": "Union",
+    "w": 74
+   },
+   {
+    "a": "Davis",
+    "b": "Johnston",
+    "w": 73
+   },
+   {
+    "a": "Johnston",
+    "b": "McClellan",
+    "w": 71
+   },
+   {
+    "a": "McClellan",
+    "b": "Union",
+    "w": 71
+   },
+   {
+    "a": "Davis",
+    "b": "Lee",
+    "w": 70
+   },
+   {
+    "a": "Jackson",
+    "b": "Pope",
+    "w": 69
+   },
+   {
+    "a": "Lee",
+    "b": "Pope",
+    "w": 69
+   },
+   {
+    "a": "Jackson",
+    "b": "Union",
+    "w": 67
+   },
+   {
+    "a": "Richmond",
+    "b": "Union",
+    "w": 66
+   },
+   {
+    "a": "Halleck",
+    "b": "McClellan",
+    "w": 63
+   },
+   {
+    "a": "Davis",
+    "b": "Jackson",
+    "w": 62
+   },
+   {
+    "a": "Halleck",
+    "b": "Lincoln",
+    "w": 61
+   },
+   {
+    "a": "Buell",
+    "b": "Grant",
+    "w": 60
+   },
+   {
+    "a": "Davis",
+    "b": "McClellan",
+    "w": 59
+   },
+   {
+    "a": "McClellan",
+    "b": "Pope",
+    "w": 59
+   },
+   {
+    "a": "Buell",
+    "b": "Halleck",
+    "w": 56
+   },
+   {
+    "a": "Grant",
+    "b": "Halleck",
+    "w": 56
+   },
+   {
+    "a": "Lee",
+    "b": "Lincoln",
+    "w": 53
+   },
+   {
+    "a": "Jackson",
+    "b": "Johnston",
+    "w": 53
+   },
+   {
+    "a": "Johnston",
+    "b": "Lee",
+    "w": 52
+   },
+   {
+    "a": "Halleck",
+    "b": "Pope",
+    "w": 52
+   },
+   {
+    "a": "Jackson",
+    "b": "Lincoln",
+    "w": 48
+   },
+   {
+    "a": "Johnston",
+    "b": "Lincoln",
+    "w": 46
+   },
+   {
+    "a": "Buell",
+    "b": "Lincoln",
+    "w": 46
+   },
+   {
+    "a": "Johnston",
+    "b": "Union",
+    "w": 45
+   },
+   {
+    "a": "Pope",
+    "b": "Richmond",
+    "w": 42
+   },
+   {
+    "a": "Buell",
+    "b": "McClellan",
+    "w": 40
+   },
+   {
+    "a": "Grant",
+    "b": "Lincoln",
+    "w": 38
+   },
+   {
+    "a": "Halleck",
+    "b": "Richmond",
+    "w": 37
+   },
+   {
+    "a": "Buell",
+    "b": "Richmond",
+    "w": 37
+   },
+   {
+    "a": "Halleck",
+    "b": "Lee",
+    "w": 37
+   },
+   {
+    "a": "Lincoln",
+    "b": "Pope",
+    "w": 37
+   },
+   {
+    "a": "Grant",
+    "b": "Johnston",
+    "w": 36
+   },
+   {
+    "a": "Grant",
+    "b": "McClellan",
+    "w": 34
+   },
+   {
+    "a": "Halleck",
+    "b": "Jackson",
+    "w": 33
+   },
+   {
+    "a": "Buell",
+    "b": "Johnston",
+    "w": 31
+   },
+   {
+    "a": "Halleck",
+    "b": "Johnston",
+    "w": 29
+   },
+   {
+    "a": "Pope",
+    "b": "Union",
+    "w": 28
+   },
+   {
+    "a": "Davis",
+    "b": "Grant",
+    "w": 27
+   },
+   {
+    "a": "Grant",
+    "b": "Richmond",
+    "w": 27
+   },
+   {
+    "a": "Grant",
+    "b": "Union",
+    "w": 25
+   },
+   {
+    "a": "Buell",
+    "b": "Union",
+    "w": 25
+   },
+   {
+    "a": "Davis",
+    "b": "Halleck",
+    "w": 25
+   },
+   {
+    "a": "Buell",
+    "b": "Davis",
+    "w": 25
+   },
+   {
+    "a": "Davis",
+    "b": "Pope",
+    "w": 25
+   },
+   {
+    "a": "Halleck",
+    "b": "Union",
+    "w": 24
+   },
+   {
+    "a": "Grant",
+    "b": "Jackson",
+    "w": 21
+   },
+   {
+    "a": "Grant",
+    "b": "Pope",
+    "w": 21
+   },
+   {
+    "a": "Buell",
+    "b": "Pope",
+    "w": 19
+   },
+   {
+    "a": "Johnston",
+    "b": "Pope",
+    "w": 19
+   },
+   {
+    "a": "Buell",
+    "b": "Jackson",
+    "w": 18
+   },
+   {
+    "a": "Grant",
+    "b": "Lee",
+    "w": 14
+   },
+   {
+    "a": "Buell",
+    "b": "Lee",
+    "w": 13
+   }
+  ],
+  "slices": 10,
+  "method": "The most-named proper nouns in HathiTrust's per-page word counts (can include places). Two are linked when named on the same page 3+ times. Columns are tenths of the book."
+ }
+}

@@ -1,0 +1,711 @@
+{
+ "slug": "the-recognitions",
+ "source": {
+  "name": "HathiTrust",
+  "id": "mdp.39015003682476",
+  "title": "The recognitions, a novel.",
+  "url": "https://babel.hathitrust.org/cgi/pt?id=mdp.39015003682476",
+  "edition": "1955"
+ },
+ "method": "word-counts",
+ "auto": true,
+ "role": "page",
+ "label": null,
+ "words": 420950,
+ "sentences": 27939,
+ "pages": 969,
+ "hours_silent": 28.1,
+ "hours_aloud": 46.8,
+ "difficulty": {
+  "fk_grade": 6.1,
+  "words_per_sentence": 15.1,
+  "median_sentence": null,
+  "long_sentence_share": null,
+  "syllables_per_word": 1.34
+ },
+ "dialogue_share": null,
+ "generated": "2026-12-10",
+ "vocabulary": {
+  "unique_words": 21780,
+  "ttr_1000": 0.43,
+  "rare_share": 0.0345,
+  "distinctive": [
+   {
+    "w": "savez",
+    "n": 19
+   },
+   {
+    "w": "crang",
+    "n": 9
+   },
+   {
+    "w": "palimpsests",
+    "n": 8
+   },
+   {
+    "w": "pinioned",
+    "n": 8
+   },
+   {
+    "w": "mmph",
+    "n": 8
+   },
+   {
+    "w": "unsteadily",
+    "n": 27
+   },
+   {
+    "w": "mahn",
+    "n": 17
+   },
+   {
+    "w": "quivered",
+    "n": 23
+   },
+   {
+    "w": "sharkskin",
+    "n": 8
+   },
+   {
+    "w": "importunate",
+    "n": 9
+   },
+   {
+    "w": "murmured",
+    "n": 74
+   },
+   {
+    "w": "vacantly",
+    "n": 10
+   },
+   {
+    "w": "penknife",
+    "n": 21
+   },
+   {
+    "w": "trenchcoat",
+    "n": 17
+   },
+   {
+    "w": "dully",
+    "n": 12
+   },
+   {
+    "w": "hunh",
+    "n": 8
+   },
+   {
+    "w": "peseta",
+    "n": 10
+   },
+   {
+    "w": "dumbly",
+    "n": 8
+   },
+   {
+    "w": "muttered",
+    "n": 86
+   },
+   {
+    "w": "alors",
+    "n": 10
+   },
+   {
+    "w": "perspiring",
+    "n": 14
+   },
+   {
+    "w": "unshaven",
+    "n": 22
+   },
+   {
+    "w": "necktie",
+    "n": 38
+   },
+   {
+    "w": "agreeably",
+    "n": 12
+   }
+  ],
+  "words_to_know": [
+   {
+    "w": "muttered",
+    "n": 86
+   },
+   {
+    "w": "murmured",
+    "n": 74
+   },
+   {
+    "w": "hurried",
+    "n": 56
+   },
+   {
+    "w": "muttering",
+    "n": 45
+   },
+   {
+    "w": "straightened",
+    "n": 44
+   },
+   {
+    "w": "mumbled",
+    "n": 43
+   },
+   {
+    "w": "glanced",
+    "n": 41
+   },
+   {
+    "w": "necktie",
+    "n": 38
+   },
+   {
+    "w": "quivering",
+    "n": 37
+   },
+   {
+    "w": "lilies",
+    "n": 34
+   },
+   {
+    "w": "handkerchief",
+    "n": 32
+   },
+   {
+    "w": "clutching",
+    "n": 32
+   },
+   {
+    "w": "fingertips",
+    "n": 31
+   },
+   {
+    "w": "crucifix",
+    "n": 30
+   },
+   {
+    "w": "pausing",
+    "n": 28
+   },
+   {
+    "w": "poodle",
+    "n": 27
+   },
+   {
+    "w": "motionless",
+    "n": 27
+   },
+   {
+    "w": "clasped",
+    "n": 27
+   },
+   {
+    "w": "sniffed",
+    "n": 26
+   },
+   {
+    "w": "pulpit",
+    "n": 26
+   },
+   {
+    "w": "gazing",
+    "n": 26
+   },
+   {
+    "w": "goddam",
+    "n": 24
+   },
+   {
+    "w": "stooped",
+    "n": 23
+   },
+   {
+    "w": "lighted",
+    "n": 23
+   },
+   {
+    "w": "unshaven",
+    "n": 22
+   },
+   {
+    "w": "shuddered",
+    "n": 22
+   },
+   {
+    "w": "impatiently",
+    "n": 22
+   },
+   {
+    "w": "helplessly",
+    "n": 22
+   },
+   {
+    "w": "crumpled",
+    "n": 22
+   },
+   {
+    "w": "anxiously",
+    "n": 22
+   }
+  ]
+ },
+ "arc": {
+  "points": [
+   -2.513,
+   -2.421,
+   -2.301,
+   -2.151,
+   -1.993,
+   -1.694,
+   -1.367,
+   -1.021,
+   -0.659,
+   -0.252,
+   0.101,
+   0.431,
+   0.642,
+   0.841,
+   0.929,
+   0.961,
+   0.98,
+   0.955,
+   0.85,
+   0.799,
+   0.688,
+   0.638,
+   0.53,
+   0.488,
+   0.434,
+   0.302,
+   0.178,
+   0.027,
+   -0.198,
+   -0.324,
+   -0.372,
+   -0.393,
+   -0.445,
+   -0.462,
+   -0.398,
+   -0.424,
+   -0.45,
+   -0.389,
+   -0.383,
+   -0.501,
+   -0.69,
+   -0.846,
+   -0.996,
+   -1.075,
+   -1.002,
+   -0.832,
+   -0.682,
+   -0.582,
+   -0.404,
+   -0.118,
+   0.132,
+   0.405,
+   0.564,
+   0.667,
+   0.691,
+   0.701,
+   0.784,
+   0.849,
+   0.895,
+   0.97,
+   0.958,
+   0.971,
+   0.973,
+   0.982,
+   1.031,
+   1.048,
+   1.002,
+   0.916,
+   0.768,
+   0.622,
+   0.438,
+   0.231,
+   0.036,
+   -0.219,
+   -0.475,
+   -0.665,
+   -0.853,
+   -0.987,
+   -1.043,
+   -1.073,
+   -1.111,
+   -1.115,
+   -1.107,
+   -1.126,
+   -1.09,
+   -0.978,
+   -0.819,
+   -0.646,
+   -0.372,
+   0.012,
+   0.335,
+   0.629,
+   1.02,
+   1.312,
+   1.594,
+   1.797,
+   1.936,
+   2.003,
+   1.977,
+   1.988
+  ],
+  "chapter_marks": [],
+  "method": "VADER word sentiment on each page's word counts (no text), 100 equal slices, smoothed, z-scored"
+ },
+ "cast": {
+  "nodes": [
+   {
+    "id": "Otto",
+    "mentions": 756,
+    "first_chapter": 2,
+    "by_chapter": [
+     0,
+     223,
+     101,
+     75,
+     152,
+     137,
+     45,
+     23,
+     0,
+     0
+    ]
+   },
+   {
+    "id": "Stanley",
+    "mentions": 642,
+    "first_chapter": 2,
+    "by_chapter": [
+     0,
+     25,
+     27,
+     49,
+     111,
+     69,
+     91,
+     36,
+     108,
+     126
+    ]
+   },
+   {
+    "id": "Valentine",
+    "mentions": 524,
+    "first_chapter": 3,
+    "by_chapter": [
+     0,
+     0,
+     167,
+     139,
+     0,
+     49,
+     100,
+     69,
+     0,
+     0
+    ]
+   },
+   {
+    "id": "Esther",
+    "mentions": 322,
+    "first_chapter": 1,
+    "by_chapter": [
+     32,
+     122,
+     4,
+     22,
+     0,
+     35,
+     106,
+     1,
+     0,
+     0
+    ]
+   },
+   {
+    "id": "Gwyon",
+    "mentions": 276,
+    "first_chapter": 1,
+    "by_chapter": [
+     127,
+     0,
+     0,
+     0,
+     149,
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "id": "Anselm",
+    "mentions": 273,
+    "first_chapter": 2,
+    "by_chapter": [
+     0,
+     23,
+     24,
+     6,
+     53,
+     71,
+     83,
+     5,
+     1,
+     7
+    ]
+   },
+   {
+    "id": "Basil",
+    "mentions": 217,
+    "first_chapter": 3,
+    "by_chapter": [
+     0,
+     0,
+     78,
+     48,
+     0,
+     16,
+     45,
+     30,
+     0,
+     0
+    ]
+   },
+   {
+    "id": "Max",
+    "mentions": 206,
+    "first_chapter": 2,
+    "by_chapter": [
+     0,
+     17,
+     18,
+     14,
+     89,
+     39,
+     10,
+     8,
+     0,
+     11
+    ]
+   },
+   {
+    "id": "Esme",
+    "mentions": 151,
+    "first_chapter": 3,
+    "by_chapter": [
+     0,
+     0,
+     79,
+     33,
+     37,
+     2,
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "id": "Recktall",
+    "mentions": 147,
+    "first_chapter": 2,
+    "by_chapter": [
+     0,
+     21,
+     64,
+     39,
+     2,
+     0,
+     21,
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "id": "Wyatt",
+    "mentions": 128,
+    "first_chapter": 1,
+    "by_chapter": [
+     101,
+     27,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "id": "Reverend",
+    "mentions": 118,
+    "first_chapter": 1,
+    "by_chapter": [
+     36,
+     0,
+     0,
+     12,
+     62,
+     0,
+     0,
+     8,
+     0,
+     0
+    ]
+   }
+  ],
+  "edges": [
+   {
+    "a": "Basil",
+    "b": "Valentine",
+    "w": 111
+   },
+   {
+    "a": "Anselm",
+    "b": "Stanley",
+    "w": 60
+   },
+   {
+    "a": "Otto",
+    "b": "Stanley",
+    "w": 58
+   },
+   {
+    "a": "Max",
+    "b": "Otto",
+    "w": 56
+   },
+   {
+    "a": "Anselm",
+    "b": "Otto",
+    "w": 46
+   },
+   {
+    "a": "Recktall",
+    "b": "Valentine",
+    "w": 45
+   },
+   {
+    "a": "Esther",
+    "b": "Otto",
+    "w": 44
+   },
+   {
+    "a": "Gwyon",
+    "b": "Reverend",
+    "w": 42
+   },
+   {
+    "a": "Max",
+    "b": "Stanley",
+    "w": 42
+   },
+   {
+    "a": "Esme",
+    "b": "Otto",
+    "w": 39
+   },
+   {
+    "a": "Anselm",
+    "b": "Max",
+    "w": 38
+   },
+   {
+    "a": "Basil",
+    "b": "Recktall",
+    "w": 35
+   },
+   {
+    "a": "Gwyon",
+    "b": "Wyatt",
+    "w": 25
+   },
+   {
+    "a": "Esther",
+    "b": "Wyatt",
+    "w": 23
+   },
+   {
+    "a": "Esme",
+    "b": "Stanley",
+    "w": 18
+   },
+   {
+    "a": "Anselm",
+    "b": "Esme",
+    "w": 17
+   },
+   {
+    "a": "Esme",
+    "b": "Max",
+    "w": 15
+   },
+   {
+    "a": "Esther",
+    "b": "Stanley",
+    "w": 12
+   },
+   {
+    "a": "Anselm",
+    "b": "Esther",
+    "w": 11
+   },
+   {
+    "a": "Reverend",
+    "b": "Wyatt",
+    "w": 9
+   },
+   {
+    "a": "Esther",
+    "b": "Max",
+    "w": 8
+   },
+   {
+    "a": "Esme",
+    "b": "Recktall",
+    "w": 6
+   },
+   {
+    "a": "Otto",
+    "b": "Recktall",
+    "w": 4
+   },
+   {
+    "a": "Otto",
+    "b": "Wyatt",
+    "w": 3
+   },
+   {
+    "a": "Stanley",
+    "b": "Valentine",
+    "w": 3
+   },
+   {
+    "a": "Basil",
+    "b": "Stanley",
+    "w": 3
+   },
+   {
+    "a": "Reverend",
+    "b": "Valentine",
+    "w": 3
+   },
+   {
+    "a": "Basil",
+    "b": "Reverend",
+    "w": 3
+   }
+  ],
+  "slices": 10,
+  "method": "The most-named proper nouns in HathiTrust's per-page word counts (can include places). Two are linked when named on the same page 3+ times. Columns are tenths of the book."
+ }
+}

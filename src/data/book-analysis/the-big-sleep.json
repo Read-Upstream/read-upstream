@@ -1,0 +1,871 @@
+{
+ "slug": "the-big-sleep",
+ "source": {
+  "name": "HathiTrust",
+  "id": "uc1.31822023862923",
+  "title": "The big sleep /",
+  "url": "https://babel.hathitrust.org/cgi/pt?id=uc1.31822023862923",
+  "edition": "1939"
+ },
+ "method": "word-counts",
+ "auto": true,
+ "role": "page",
+ "label": null,
+ "words": 68440,
+ "sentences": 6822,
+ "pages": 292,
+ "hours_silent": 4.6,
+ "hours_aloud": 7.6,
+ "difficulty": {
+  "fk_grade": 3.1,
+  "words_per_sentence": 10.0,
+  "median_sentence": null,
+  "long_sentence_share": null,
+  "syllables_per_word": 1.25
+ },
+ "dialogue_share": null,
+ "generated": "2026-12-10",
+ "vocabulary": {
+  "unique_words": 5728,
+  "ttr_1000": 0.407,
+  "rare_share": 0.0294,
+  "distinctive": [
+   {
+    "w": "jerkin",
+    "n": 12
+   },
+   {
+    "w": "grunted",
+    "n": 10
+   },
+   {
+    "w": "grinned",
+    "n": 18
+   },
+   {
+    "w": "giggled",
+    "n": 18
+   },
+   {
+    "w": "purring",
+    "n": 12
+   },
+   {
+    "w": "sump",
+    "n": 11
+   },
+   {
+    "w": "raincoat",
+    "n": 9
+   },
+   {
+    "w": "leaned",
+    "n": 43
+   },
+   {
+    "w": "jerked",
+    "n": 14
+   },
+   {
+    "w": "flicked",
+    "n": 12
+   },
+   {
+    "w": "hissing",
+    "n": 9
+   },
+   {
+    "w": "racket",
+    "n": 25
+   },
+   {
+    "w": "stared",
+    "n": 43
+   },
+   {
+    "w": "handkerchief",
+    "n": 16
+   },
+   {
+    "w": "nodded",
+    "n": 27
+   },
+   {
+    "w": "gaunt",
+    "n": 8
+   },
+   {
+    "w": "motionless",
+    "n": 8
+   },
+   {
+    "w": "totem",
+    "n": 10
+   },
+   {
+    "w": "chauffeur",
+    "n": 11
+   },
+   {
+    "w": "foothills",
+    "n": 10
+   },
+   {
+    "w": "swung",
+    "n": 17
+   },
+   {
+    "w": "scraped",
+    "n": 9
+   },
+   {
+    "w": "coupe",
+    "n": 12
+   },
+   {
+    "w": "cigar",
+    "n": 20
+   }
+  ],
+  "words_to_know": [
+   {
+    "w": "grinned",
+    "n": 18
+   },
+   {
+    "w": "giggled",
+    "n": 18
+   },
+   {
+    "w": "handkerchief",
+    "n": 16
+   },
+   {
+    "w": "jerked",
+    "n": 14
+   },
+   {
+    "w": "purring",
+    "n": 12
+   },
+   {
+    "w": "jerkin",
+    "n": 12
+   },
+   {
+    "w": "flicked",
+    "n": 12
+   },
+   {
+    "w": "chauffeur",
+    "n": 11
+   },
+   {
+    "w": "totem",
+    "n": 10
+   },
+   {
+    "w": "grunted",
+    "n": 10
+   },
+   {
+    "w": "foothills",
+    "n": 10
+   },
+   {
+    "w": "scraped",
+    "n": 9
+   },
+   {
+    "w": "raincoat",
+    "n": 9
+   },
+   {
+    "w": "hissing",
+    "n": 9
+   },
+   {
+    "w": "motionless",
+    "n": 8
+   },
+   {
+    "w": "licked",
+    "n": 8
+   },
+   {
+    "w": "gaunt",
+    "n": 8
+   },
+   {
+    "w": "sipped",
+    "n": 7
+   },
+   {
+    "w": "peered",
+    "n": 7
+   },
+   {
+    "w": "orchids",
+    "n": 7
+   },
+   {
+    "w": "goddamned",
+    "n": 7
+   },
+   {
+    "w": "faintly",
+    "n": 7
+   },
+   {
+    "w": "drugstore",
+    "n": 7
+   },
+   {
+    "w": "drapes",
+    "n": 7
+   },
+   {
+    "w": "dialed",
+    "n": 7
+   },
+   {
+    "w": "twitched",
+    "n": 6
+   },
+   {
+    "w": "snarled",
+    "n": 6
+   },
+   {
+    "w": "smock",
+    "n": 6
+   },
+   {
+    "w": "nickels",
+    "n": 6
+   },
+   {
+    "w": "lighted",
+    "n": 6
+   }
+  ]
+ },
+ "arc": {
+  "points": [
+   2.436,
+   2.448,
+   2.383,
+   2.393,
+   2.317,
+   2.145,
+   1.992,
+   1.766,
+   1.611,
+   1.303,
+   1.001,
+   0.706,
+   0.285,
+   -0.015,
+   -0.196,
+   -0.295,
+   -0.372,
+   -0.423,
+   -0.361,
+   -0.39,
+   -0.291,
+   -0.094,
+   0.062,
+   0.166,
+   0.176,
+   0.179,
+   0.07,
+   -0.037,
+   0.007,
+   -0.018,
+   -0.062,
+   -0.148,
+   -0.237,
+   -0.318,
+   -0.332,
+   -0.329,
+   -0.237,
+   -0.278,
+   -0.454,
+   -0.666,
+   -0.757,
+   -0.805,
+   -0.888,
+   -0.929,
+   -0.818,
+   -0.864,
+   -0.73,
+   -0.362,
+   0.076,
+   0.364,
+   0.62,
+   1.009,
+   1.218,
+   1.258,
+   1.344,
+   1.237,
+   1.074,
+   0.873,
+   0.825,
+   0.72,
+   0.472,
+   0.387,
+   0.389,
+   0.382,
+   0.474,
+   0.489,
+   0.442,
+   0.25,
+   0.078,
+   -0.014,
+   -0.196,
+   -0.447,
+   -0.683,
+   -0.883,
+   -1.077,
+   -1.205,
+   -1.229,
+   -1.156,
+   -1.082,
+   -0.954,
+   -0.813,
+   -0.648,
+   -0.515,
+   -0.344,
+   -0.166,
+   -0.019,
+   0.001,
+   0.021,
+   -0.094,
+   -0.191,
+   -0.369,
+   -0.544,
+   -0.794,
+   -1.095,
+   -1.433,
+   -1.661,
+   -1.857,
+   -1.974,
+   -2.111,
+   -2.19
+  ],
+  "chapter_marks": [],
+  "method": "VADER word sentiment on each page's word counts (no text), 100 equal slices, smoothed, z-scored"
+ },
+ "cast": {
+  "nodes": [
+   {
+    "id": "Geiger",
+    "mentions": 153,
+    "first_chapter": 1,
+    "by_chapter": [
+     10,
+     31,
+     17,
+     35,
+     33,
+     11,
+     1,
+     2,
+     1,
+     12
+    ]
+   },
+   {
+    "id": "Eddie",
+    "mentions": 124,
+    "first_chapter": 3,
+    "by_chapter": [
+     0,
+     0,
+     9,
+     12,
+     3,
+     30,
+     9,
+     20,
+     23,
+     18
+    ]
+   },
+   {
+    "id": "Regan",
+    "mentions": 115,
+    "first_chapter": 1,
+    "by_chapter": [
+     10,
+     8,
+     7,
+     5,
+     5,
+     33,
+     3,
+     17,
+     7,
+     20
+    ]
+   },
+   {
+    "id": "Brody",
+    "mentions": 108,
+    "first_chapter": 1,
+    "by_chapter": [
+     2,
+     0,
+     10,
+     58,
+     21,
+     4,
+     3,
+     6,
+     1,
+     3
+    ]
+   },
+   {
+    "id": "Mars",
+    "mentions": 94,
+    "first_chapter": 3,
+    "by_chapter": [
+     0,
+     0,
+     8,
+     11,
+     3,
+     25,
+     9,
+     18,
+     9,
+     11
+    ]
+   },
+   {
+    "id": "Ohls",
+    "mentions": 65,
+    "first_chapter": 1,
+    "by_chapter": [
+     1,
+     11,
+     10,
+     0,
+     36,
+     4,
+     0,
+     0,
+     3,
+     0
+    ]
+   },
+   {
+    "id": "Carmen",
+    "mentions": 61,
+    "first_chapter": 1,
+    "by_chapter": [
+     7,
+     4,
+     12,
+     20,
+     8,
+     1,
+     2,
+     0,
+     1,
+     6
+    ]
+   },
+   {
+    "id": "Canino",
+    "mentions": 57,
+    "first_chapter": 8,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     26,
+     26,
+     5
+    ]
+   },
+   {
+    "id": "Sternwood",
+    "mentions": 54,
+    "first_chapter": 1,
+    "by_chapter": [
+     7,
+     10,
+     6,
+     1,
+     6,
+     10,
+     3,
+     4,
+     5,
+     2
+    ]
+   },
+   {
+    "id": "Marlowe",
+    "mentions": 51,
+    "first_chapter": 1,
+    "by_chapter": [
+     9,
+     0,
+     5,
+     2,
+     12,
+     2,
+     9,
+     3,
+     7,
+     2
+    ]
+   },
+   {
+    "id": "Joe",
+    "mentions": 42,
+    "first_chapter": 1,
+    "by_chapter": [
+     2,
+     0,
+     6,
+     13,
+     1,
+     0,
+     4,
+     15,
+     1,
+     0
+    ]
+   },
+   {
+    "id": "Wilde",
+    "mentions": 41,
+    "first_chapter": 1,
+    "by_chapter": [
+     2,
+     0,
+     0,
+     0,
+     29,
+     0,
+     1,
+     0,
+     7,
+     2
+    ]
+   }
+  ],
+  "edges": [
+   {
+    "a": "Eddie",
+    "b": "Mars",
+    "w": 56
+   },
+   {
+    "a": "Brody",
+    "b": "Geiger",
+    "w": 25
+   },
+   {
+    "a": "Eddie",
+    "b": "Regan",
+    "w": 24
+   },
+   {
+    "a": "Brody",
+    "b": "Joe",
+    "w": 22
+   },
+   {
+    "a": "Mars",
+    "b": "Regan",
+    "w": 20
+   },
+   {
+    "a": "Canino",
+    "b": "Eddie",
+    "w": 18
+   },
+   {
+    "a": "Carmen",
+    "b": "Geiger",
+    "w": 17
+   },
+   {
+    "a": "Carmen",
+    "b": "Sternwood",
+    "w": 16
+   },
+   {
+    "a": "Geiger",
+    "b": "Sternwood",
+    "w": 16
+   },
+   {
+    "a": "Geiger",
+    "b": "Regan",
+    "w": 16
+   },
+   {
+    "a": "Brody",
+    "b": "Carmen",
+    "w": 15
+   },
+   {
+    "a": "Geiger",
+    "b": "Mars",
+    "w": 14
+   },
+   {
+    "a": "Ohls",
+    "b": "Wilde",
+    "w": 13
+   },
+   {
+    "a": "Eddie",
+    "b": "Geiger",
+    "w": 13
+   },
+   {
+    "a": "Canino",
+    "b": "Mars",
+    "w": 13
+   },
+   {
+    "a": "Geiger",
+    "b": "Joe",
+    "w": 12
+   },
+   {
+    "a": "Regan",
+    "b": "Sternwood",
+    "w": 12
+   },
+   {
+    "a": "Brody",
+    "b": "Eddie",
+    "w": 12
+   },
+   {
+    "a": "Brody",
+    "b": "Mars",
+    "w": 12
+   },
+   {
+    "a": "Marlowe",
+    "b": "Sternwood",
+    "w": 10
+   },
+   {
+    "a": "Marlowe",
+    "b": "Ohls",
+    "w": 10
+   },
+   {
+    "a": "Geiger",
+    "b": "Wilde",
+    "w": 10
+   },
+   {
+    "a": "Mars",
+    "b": "Sternwood",
+    "w": 10
+   },
+   {
+    "a": "Eddie",
+    "b": "Sternwood",
+    "w": 10
+   },
+   {
+    "a": "Brody",
+    "b": "Sternwood",
+    "w": 9
+   },
+   {
+    "a": "Marlowe",
+    "b": "Regan",
+    "w": 9
+   },
+   {
+    "a": "Canino",
+    "b": "Regan",
+    "w": 9
+   },
+   {
+    "a": "Carmen",
+    "b": "Marlowe",
+    "w": 8
+   },
+   {
+    "a": "Marlowe",
+    "b": "Wilde",
+    "w": 8
+   },
+   {
+    "a": "Brody",
+    "b": "Marlowe",
+    "w": 8
+   },
+   {
+    "a": "Geiger",
+    "b": "Marlowe",
+    "w": 8
+   },
+   {
+    "a": "Geiger",
+    "b": "Ohls",
+    "w": 8
+   },
+   {
+    "a": "Carmen",
+    "b": "Eddie",
+    "w": 8
+   },
+   {
+    "a": "Carmen",
+    "b": "Mars",
+    "w": 8
+   },
+   {
+    "a": "Eddie",
+    "b": "Joe",
+    "w": 8
+   },
+   {
+    "a": "Brody",
+    "b": "Regan",
+    "w": 8
+   },
+   {
+    "a": "Eddie",
+    "b": "Marlowe",
+    "w": 7
+   },
+   {
+    "a": "Joe",
+    "b": "Mars",
+    "w": 7
+   },
+   {
+    "a": "Brody",
+    "b": "Wilde",
+    "w": 7
+   },
+   {
+    "a": "Carmen",
+    "b": "Regan",
+    "w": 6
+   },
+   {
+    "a": "Ohls",
+    "b": "Sternwood",
+    "w": 6
+   },
+   {
+    "a": "Joe",
+    "b": "Sternwood",
+    "w": 6
+   },
+   {
+    "a": "Marlowe",
+    "b": "Mars",
+    "w": 6
+   },
+   {
+    "a": "Sternwood",
+    "b": "Wilde",
+    "w": 6
+   },
+   {
+    "a": "Carmen",
+    "b": "Joe",
+    "w": 5
+   },
+   {
+    "a": "Ohls",
+    "b": "Regan",
+    "w": 5
+   },
+   {
+    "a": "Brody",
+    "b": "Ohls",
+    "w": 5
+   },
+   {
+    "a": "Eddie",
+    "b": "Wilde",
+    "w": 5
+   },
+   {
+    "a": "Mars",
+    "b": "Wilde",
+    "w": 5
+   },
+   {
+    "a": "Carmen",
+    "b": "Wilde",
+    "w": 5
+   },
+   {
+    "a": "Canino",
+    "b": "Joe",
+    "w": 5
+   },
+   {
+    "a": "Regan",
+    "b": "Wilde",
+    "w": 4
+   },
+   {
+    "a": "Joe",
+    "b": "Regan",
+    "w": 4
+   },
+   {
+    "a": "Mars",
+    "b": "Ohls",
+    "w": 4
+   },
+   {
+    "a": "Brody",
+    "b": "Canino",
+    "w": 4
+   },
+   {
+    "a": "Canino",
+    "b": "Geiger",
+    "w": 4
+   },
+   {
+    "a": "Joe",
+    "b": "Marlowe",
+    "w": 3
+   },
+   {
+    "a": "Eddie",
+    "b": "Ohls",
+    "w": 3
+   },
+   {
+    "a": "Carmen",
+    "b": "Ohls",
+    "w": 3
+   },
+   {
+    "a": "Canino",
+    "b": "Sternwood",
+    "w": 3
+   }
+  ],
+  "slices": 10,
+  "method": "The most-named proper nouns in HathiTrust's per-page word counts (can include places). Two are linked when named on the same page 3+ times. Columns are tenths of the book."
+ }
+}

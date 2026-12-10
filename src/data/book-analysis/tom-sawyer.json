@@ -6,6 +6,8 @@
   "title": "The Adventures of Tom Sawyer, Complete",
   "url": "https://www.gutenberg.org/ebooks/74"
  },
+ "method": "full-text",
+ "auto": false,
  "role": "anchor",
  "label": "Tom Sawyer",
  "words": 72189,
@@ -31,7 +33,7 @@
   0.0293
  ],
  "dialogue_share": 0.324,
- "generated": "2026-12-09",
+ "generated": "2026-12-10",
  "vocabulary": {
   "unique_words": 7471,
   "ttr_1000": 0.435,

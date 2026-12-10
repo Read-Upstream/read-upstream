@@ -1,0 +1,871 @@
+{
+ "slug": "the-godfather",
+ "source": {
+  "name": "HathiTrust",
+  "id": "mdp.39015054285781",
+  "title": "The godfather /",
+  "url": "https://babel.hathitrust.org/cgi/pt?id=mdp.39015054285781",
+  "edition": "1969"
+ },
+ "method": "word-counts",
+ "auto": true,
+ "role": "page",
+ "label": null,
+ "words": 178813,
+ "sentences": 13856,
+ "pages": 465,
+ "hours_silent": 11.9,
+ "hours_aloud": 19.9,
+ "difficulty": {
+  "fk_grade": 5.5,
+  "words_per_sentence": 12.9,
+  "median_sentence": null,
+  "long_sentence_share": null,
+  "syllables_per_word": 1.36
+ },
+ "dialogue_share": null,
+ "generated": "2026-12-10",
+ "vocabulary": {
+  "unique_words": 10578,
+  "ttr_1000": 0.408,
+  "rare_share": 0.0342,
+  "distinctive": [
+   {
+    "w": "counterman",
+    "n": 10
+   },
+   {
+    "w": "wanta",
+    "n": 15
+   },
+   {
+    "w": "omerta",
+    "n": 8
+   },
+   {
+    "w": "impassive",
+    "n": 19
+   },
+   {
+    "w": "curtly",
+    "n": 13
+   },
+   {
+    "w": "grunted",
+    "n": 14
+   },
+   {
+    "w": "mafioso",
+    "n": 12
+   },
+   {
+    "w": "motioned",
+    "n": 15
+   },
+   {
+    "w": "grimaced",
+    "n": 8
+   },
+   {
+    "w": "dryly",
+    "n": 11
+   },
+   {
+    "w": "godson",
+    "n": 15
+   },
+   {
+    "w": "grinned",
+    "n": 29
+   },
+   {
+    "w": "impatiently",
+    "n": 18
+   },
+   {
+    "w": "broads",
+    "n": 17
+   },
+   {
+    "w": "nodded",
+    "n": 76
+   },
+   {
+    "w": "bookmakers",
+    "n": 14
+   },
+   {
+    "w": "shrugged",
+    "n": 62
+   },
+   {
+    "w": "coldly",
+    "n": 14
+   },
+   {
+    "w": "bodyguards",
+    "n": 34
+   },
+   {
+    "w": "murmured",
+    "n": 8
+   },
+   {
+    "w": "sighed",
+    "n": 31
+   },
+   {
+    "w": "bookmaker",
+    "n": 9
+   },
+   {
+    "w": "sipped",
+    "n": 10
+   },
+   {
+    "w": "coolly",
+    "n": 9
+   }
+  ],
+  "words_to_know": [
+   {
+    "w": "bodyguards",
+    "n": 34
+   },
+   {
+    "w": "sighed",
+    "n": 31
+   },
+   {
+    "w": "grinned",
+    "n": 29
+   },
+   {
+    "w": "shepherds",
+    "n": 21
+   },
+   {
+    "w": "impassive",
+    "n": 19
+   },
+   {
+    "w": "impatiently",
+    "n": 18
+   },
+   {
+    "w": "broads",
+    "n": 17
+   },
+   {
+    "w": "punks",
+    "n": 16
+   },
+   {
+    "w": "undertaker",
+    "n": 15
+   },
+   {
+    "w": "motioned",
+    "n": 15
+   },
+   {
+    "w": "godson",
+    "n": 15
+   },
+   {
+    "w": "limousine",
+    "n": 14
+   },
+   {
+    "w": "grunted",
+    "n": 14
+   },
+   {
+    "w": "flushed",
+    "n": 14
+   },
+   {
+    "w": "coldly",
+    "n": 14
+   },
+   {
+    "w": "bookmakers",
+    "n": 14
+   },
+   {
+    "w": "curtly",
+    "n": 13
+   },
+   {
+    "w": "thunderbolt",
+    "n": 12
+   },
+   {
+    "w": "thoughtfully",
+    "n": 12
+   },
+   {
+    "w": "tenement",
+    "n": 12
+   },
+   {
+    "w": "negotiator",
+    "n": 12
+   },
+   {
+    "w": "mafioso",
+    "n": 12
+   },
+   {
+    "w": "curiously",
+    "n": 12
+   },
+   {
+    "w": "armchair",
+    "n": 12
+   },
+   {
+    "w": "straightened",
+    "n": 11
+   },
+   {
+    "w": "glanced",
+    "n": 11
+   },
+   {
+    "w": "dryly",
+    "n": 11
+   },
+   {
+    "w": "wholesaler",
+    "n": 10
+   },
+   {
+    "w": "sipped",
+    "n": 10
+   },
+   {
+    "w": "intently",
+    "n": 10
+   }
+  ]
+ },
+ "arc": {
+  "points": [
+   1.373,
+   1.409,
+   1.433,
+   1.448,
+   1.448,
+   1.39,
+   1.366,
+   1.319,
+   1.267,
+   1.186,
+   0.975,
+   0.744,
+   0.485,
+   0.207,
+   -0.076,
+   -0.371,
+   -0.574,
+   -0.796,
+   -0.991,
+   -1.06,
+   -1.127,
+   -1.142,
+   -1.121,
+   -1.072,
+   -1.047,
+   -1.093,
+   -1.117,
+   -1.054,
+   -0.965,
+   -0.817,
+   -0.65,
+   -0.463,
+   -0.205,
+   0.15,
+   0.529,
+   0.906,
+   1.15,
+   1.289,
+   1.362,
+   1.37,
+   1.368,
+   1.249,
+   1.053,
+   0.831,
+   0.638,
+   0.472,
+   0.32,
+   0.156,
+   -0.024,
+   -0.297,
+   -0.534,
+   -0.861,
+   -1.186,
+   -1.569,
+   -1.909,
+   -2.168,
+   -2.319,
+   -2.382,
+   -2.325,
+   -2.2,
+   -1.872,
+   -1.495,
+   -1.025,
+   -0.571,
+   -0.223,
+   0.017,
+   0.234,
+   0.434,
+   0.596,
+   0.615,
+   0.577,
+   0.434,
+   0.311,
+   0.323,
+   0.428,
+   0.451,
+   0.414,
+   0.388,
+   0.422,
+   0.501,
+   0.651,
+   0.727,
+   0.719,
+   0.668,
+   0.697,
+   0.708,
+   0.654,
+   0.622,
+   0.549,
+   0.413,
+   0.305,
+   0.176,
+   0.003,
+   -0.215,
+   -0.313,
+   -0.369,
+   -0.462,
+   -0.557,
+   -0.624,
+   -0.685
+  ],
+  "chapter_marks": [],
+  "method": "VADER word sentiment on each page's word counts (no text), 100 equal slices, smoothed, z-scored"
+ },
+ "cast": {
+  "nodes": [
+   {
+    "id": "Michael",
+    "mentions": 819,
+    "first_chapter": 1,
+    "by_chapter": [
+     41,
+     30,
+     144,
+     75,
+     2,
+     16,
+     16,
+     169,
+     155,
+     171
+    ]
+   },
+   {
+    "id": "Corleone",
+    "mentions": 767,
+    "first_chapter": 1,
+    "by_chapter": [
+     145,
+     91,
+     38,
+     24,
+     122,
+     90,
+     100,
+     39,
+     52,
+     66
+    ]
+   },
+   {
+    "id": "Hagen",
+    "mentions": 599,
+    "first_chapter": 1,
+    "by_chapter": [
+     56,
+     174,
+     74,
+     58,
+     8,
+     44,
+     78,
+     1,
+     31,
+     75
+    ]
+   },
+   {
+    "id": "Sonny",
+    "mentions": 454,
+    "first_chapter": 1,
+    "by_chapter": [
+     43,
+     71,
+     125,
+     45,
+     17,
+     104,
+     25,
+     4,
+     13,
+     7
+    ]
+   },
+   {
+    "id": "Johnny",
+    "mentions": 420,
+    "first_chapter": 1,
+    "by_chapter": [
+     66,
+     31,
+     3,
+     98,
+     95,
+     0,
+     0,
+     11,
+     110,
+     6
+    ]
+   },
+   {
+    "id": "Clemenza",
+    "mentions": 297,
+    "first_chapter": 1,
+    "by_chapter": [
+     7,
+     28,
+     105,
+     23,
+     59,
+     19,
+     12,
+     1,
+     12,
+     31
+    ]
+   },
+   {
+    "id": "Kay",
+    "mentions": 256,
+    "first_chapter": 1,
+    "by_chapter": [
+     17,
+     16,
+     21,
+     0,
+     0,
+     46,
+     0,
+     28,
+     74,
+     54
+    ]
+   },
+   {
+    "id": "Sollozzo",
+    "mentions": 236,
+    "first_chapter": 1,
+    "by_chapter": [
+     3,
+     36,
+     109,
+     64,
+     0,
+     7,
+     16,
+     1,
+     0,
+     0
+    ]
+   },
+   {
+    "id": "Nino",
+    "mentions": 220,
+    "first_chapter": 1,
+    "by_chapter": [
+     19,
+     0,
+     0,
+     1,
+     92,
+     0,
+     0,
+     6,
+     98,
+     4
+    ]
+   },
+   {
+    "id": "Tom",
+    "mentions": 179,
+    "first_chapter": 1,
+    "by_chapter": [
+     15,
+     24,
+     31,
+     23,
+     3,
+     17,
+     17,
+     0,
+     25,
+     24
+    ]
+   },
+   {
+    "id": "Carlo",
+    "mentions": 165,
+    "first_chapter": 1,
+    "by_chapter": [
+     5,
+     2,
+     1,
+     0,
+     0,
+     59,
+     11,
+     0,
+     25,
+     62
+    ]
+   },
+   {
+    "id": "Tessio",
+    "mentions": 162,
+    "first_chapter": 2,
+    "by_chapter": [
+     0,
+     6,
+     45,
+     15,
+     31,
+     8,
+     9,
+     0,
+     17,
+     31
+    ]
+   }
+  ],
+  "edges": [
+   {
+    "a": "Corleone",
+    "b": "Michael",
+    "w": 123
+   },
+   {
+    "a": "Corleone",
+    "b": "Hagen",
+    "w": 121
+   },
+   {
+    "a": "Hagen",
+    "b": "Tom",
+    "w": 91
+   },
+   {
+    "a": "Corleone",
+    "b": "Sonny",
+    "w": 88
+   },
+   {
+    "a": "Hagen",
+    "b": "Michael",
+    "w": 81
+   },
+   {
+    "a": "Clemenza",
+    "b": "Corleone",
+    "w": 80
+   },
+   {
+    "a": "Hagen",
+    "b": "Sonny",
+    "w": 77
+   },
+   {
+    "a": "Corleone",
+    "b": "Tom",
+    "w": 70
+   },
+   {
+    "a": "Clemenza",
+    "b": "Tessio",
+    "w": 66
+   },
+   {
+    "a": "Clemenza",
+    "b": "Michael",
+    "w": 64
+   },
+   {
+    "a": "Michael",
+    "b": "Sonny",
+    "w": 63
+   },
+   {
+    "a": "Kay",
+    "b": "Michael",
+    "w": 61
+   },
+   {
+    "a": "Clemenza",
+    "b": "Sonny",
+    "w": 60
+   },
+   {
+    "a": "Michael",
+    "b": "Tom",
+    "w": 59
+   },
+   {
+    "a": "Clemenza",
+    "b": "Hagen",
+    "w": 58
+   },
+   {
+    "a": "Corleone",
+    "b": "Sollozzo",
+    "w": 52
+   },
+   {
+    "a": "Corleone",
+    "b": "Tessio",
+    "w": 51
+   },
+   {
+    "a": "Sonny",
+    "b": "Tom",
+    "w": 50
+   },
+   {
+    "a": "Michael",
+    "b": "Tessio",
+    "w": 50
+   },
+   {
+    "a": "Hagen",
+    "b": "Sollozzo",
+    "w": 49
+   },
+   {
+    "a": "Sollozzo",
+    "b": "Sonny",
+    "w": 48
+   },
+   {
+    "a": "Michael",
+    "b": "Sollozzo",
+    "w": 47
+   },
+   {
+    "a": "Hagen",
+    "b": "Tessio",
+    "w": 45
+   },
+   {
+    "a": "Corleone",
+    "b": "Kay",
+    "w": 44
+   },
+   {
+    "a": "Sonny",
+    "b": "Tessio",
+    "w": 41
+   },
+   {
+    "a": "Hagen",
+    "b": "Johnny",
+    "w": 40
+   },
+   {
+    "a": "Corleone",
+    "b": "Johnny",
+    "w": 39
+   },
+   {
+    "a": "Clemenza",
+    "b": "Sollozzo",
+    "w": 39
+   },
+   {
+    "a": "Clemenza",
+    "b": "Tom",
+    "w": 38
+   },
+   {
+    "a": "Johnny",
+    "b": "Nino",
+    "w": 36
+   },
+   {
+    "a": "Carlo",
+    "b": "Corleone",
+    "w": 31
+   },
+   {
+    "a": "Tessio",
+    "b": "Tom",
+    "w": 31
+   },
+   {
+    "a": "Carlo",
+    "b": "Michael",
+    "w": 29
+   },
+   {
+    "a": "Carlo",
+    "b": "Hagen",
+    "w": 29
+   },
+   {
+    "a": "Sollozzo",
+    "b": "Tessio",
+    "w": 29
+   },
+   {
+    "a": "Hagen",
+    "b": "Kay",
+    "w": 28
+   },
+   {
+    "a": "Sollozzo",
+    "b": "Tom",
+    "w": 25
+   },
+   {
+    "a": "Carlo",
+    "b": "Sonny",
+    "w": 23
+   },
+   {
+    "a": "Kay",
+    "b": "Tom",
+    "w": 22
+   },
+   {
+    "a": "Carlo",
+    "b": "Kay",
+    "w": 19
+   },
+   {
+    "a": "Carlo",
+    "b": "Tom",
+    "w": 19
+   },
+   {
+    "a": "Kay",
+    "b": "Sonny",
+    "w": 18
+   },
+   {
+    "a": "Johnny",
+    "b": "Tom",
+    "w": 17
+   },
+   {
+    "a": "Carlo",
+    "b": "Clemenza",
+    "w": 16
+   },
+   {
+    "a": "Johnny",
+    "b": "Michael",
+    "w": 16
+   },
+   {
+    "a": "Clemenza",
+    "b": "Kay",
+    "w": 16
+   },
+   {
+    "a": "Carlo",
+    "b": "Tessio",
+    "w": 16
+   },
+   {
+    "a": "Corleone",
+    "b": "Nino",
+    "w": 14
+   },
+   {
+    "a": "Kay",
+    "b": "Tessio",
+    "w": 12
+   },
+   {
+    "a": "Johnny",
+    "b": "Sonny",
+    "w": 10
+   },
+   {
+    "a": "Hagen",
+    "b": "Nino",
+    "w": 9
+   },
+   {
+    "a": "Johnny",
+    "b": "Kay",
+    "w": 8
+   },
+   {
+    "a": "Kay",
+    "b": "Sollozzo",
+    "w": 8
+   },
+   {
+    "a": "Clemenza",
+    "b": "Johnny",
+    "w": 7
+   },
+   {
+    "a": "Michael",
+    "b": "Nino",
+    "w": 7
+   },
+   {
+    "a": "Nino",
+    "b": "Tom",
+    "w": 6
+   },
+   {
+    "a": "Johnny",
+    "b": "Sollozzo",
+    "w": 5
+   },
+   {
+    "a": "Kay",
+    "b": "Nino",
+    "w": 5
+   },
+   {
+    "a": "Nino",
+    "b": "Sonny",
+    "w": 3
+   },
+   {
+    "a": "Carlo",
+    "b": "Sollozzo",
+    "w": 3
+   }
+  ],
+  "slices": 10,
+  "method": "The most-named proper nouns in HathiTrust's per-page word counts (can include places). Two are linked when named on the same page 3+ times. Columns are tenths of the book."
+ }
+}

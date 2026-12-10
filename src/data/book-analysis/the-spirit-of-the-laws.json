@@ -1,0 +1,821 @@
+{
+ "slug": "the-spirit-of-the-laws",
+ "source": {
+  "name": "HathiTrust",
+  "id": "mdp.39015055110178",
+  "title": "The spirit of the laws. /",
+  "url": "https://babel.hathitrust.org/cgi/pt?id=mdp.39015055110178",
+  "edition": "1949"
+ },
+ "method": "word-counts",
+ "auto": true,
+ "role": "page",
+ "label": null,
+ "words": 289811,
+ "sentences": 14968,
+ "pages": 766,
+ "hours_silent": 19.3,
+ "hours_aloud": 32.2,
+ "difficulty": {
+  "fk_grade": 9.8,
+  "words_per_sentence": 19.4,
+  "median_sentence": null,
+  "long_sentence_share": null,
+  "syllables_per_word": 1.51
+ },
+ "dialogue_share": null,
+ "generated": "2026-12-10",
+ "vocabulary": {
+  "unique_words": 15022,
+  "ttr_1000": 0.406,
+  "rare_share": 0.0475,
+  "distinctive": [
+   {
+    "w": "bondmen",
+    "n": 43
+   },
+   {
+    "w": "demesnes",
+    "n": 23
+   },
+   {
+    "w": "decemvirs",
+    "n": 18
+   },
+   {
+    "w": "fiefs",
+    "n": 164
+   },
+   {
+    "w": "suffrages",
+    "n": 14
+   },
+   {
+    "w": "intrusted",
+    "n": 26
+   },
+   {
+    "w": "lenity",
+    "n": 18
+   },
+   {
+    "w": "bondman",
+    "n": 19
+   },
+   {
+    "w": "consultum",
+    "n": 12
+   },
+   {
+    "w": "despotic",
+    "n": 211
+   },
+   {
+    "w": "allodial",
+    "n": 15
+   },
+   {
+    "w": "sumptuary",
+    "n": 24
+   },
+   {
+    "w": "apud",
+    "n": 33
+   },
+   {
+    "w": "neque",
+    "n": 11
+   },
+   {
+    "w": "formularies",
+    "n": 16
+   },
+   {
+    "w": "villein",
+    "n": 8
+   },
+   {
+    "w": "fief",
+    "n": 82
+   },
+   {
+    "w": "specie",
+    "n": 83
+   },
+   {
+    "w": "ordains",
+    "n": 18
+   },
+   {
+    "w": "placita",
+    "n": 8
+   },
+   {
+    "w": "employments",
+    "n": 29
+   },
+   {
+    "w": "capite",
+    "n": 8
+   },
+   {
+    "w": "conformable",
+    "n": 22
+   },
+   {
+    "w": "magistracies",
+    "n": 8
+   }
+  ],
+  "words_to_know": [
+   {
+    "w": "despotic",
+    "n": 211
+   },
+   {
+    "w": "fiefs",
+    "n": 164
+   },
+   {
+    "w": "monarchies",
+    "n": 115
+   },
+   {
+    "w": "vassals",
+    "n": 95
+   },
+   {
+    "w": "specie",
+    "n": 83
+   },
+   {
+    "w": "freemen",
+    "n": 70
+   },
+   {
+    "w": "aristocracy",
+    "n": 67
+   },
+   {
+    "w": "legislator",
+    "n": 60
+   },
+   {
+    "w": "emperors",
+    "n": 57
+   },
+   {
+    "w": "agreeable",
+    "n": 55
+   },
+   {
+    "w": "servitude",
+    "n": 54
+   },
+   {
+    "w": "subsistence",
+    "n": 52
+   },
+   {
+    "w": "barbarous",
+    "n": 52
+   },
+   {
+    "w": "thence",
+    "n": 43
+   },
+   {
+    "w": "monarchical",
+    "n": 43
+   },
+   {
+    "w": "inconveniences",
+    "n": 43
+   },
+   {
+    "w": "whence",
+    "n": 40
+   },
+   {
+    "w": "grandeur",
+    "n": 40
+   },
+   {
+    "w": "oblige",
+    "n": 39
+   },
+   {
+    "w": "conquests",
+    "n": 39
+   },
+   {
+    "w": "vassal",
+    "n": 37
+   },
+   {
+    "w": "livres",
+    "n": 37
+   },
+   {
+    "w": "ancients",
+    "n": 37
+   },
+   {
+    "w": "usury",
+    "n": 34
+   },
+   {
+    "w": "edict",
+    "n": 34
+   },
+   {
+    "w": "combats",
+    "n": 33
+   },
+   {
+    "w": "deprive",
+    "n": 32
+   },
+   {
+    "w": "prodigious",
+    "n": 31
+   },
+   {
+    "w": "conqueror",
+    "n": 31
+   },
+   {
+    "w": "patricians",
+    "n": 30
+   }
+  ]
+ },
+ "arc": {
+  "points": [
+   1.119,
+   1.084,
+   1.105,
+   1.146,
+   1.244,
+   1.383,
+   1.472,
+   1.542,
+   1.557,
+   1.555,
+   1.538,
+   1.414,
+   1.258,
+   0.963,
+   0.624,
+   0.282,
+   -0.027,
+   -0.34,
+   -0.615,
+   -0.765,
+   -0.794,
+   -0.826,
+   -0.785,
+   -0.738,
+   -0.733,
+   -0.694,
+   -0.621,
+   -0.583,
+   -0.586,
+   -0.711,
+   -0.88,
+   -1.07,
+   -1.171,
+   -1.105,
+   -1.07,
+   -1.019,
+   -0.948,
+   -0.917,
+   -0.747,
+   -0.442,
+   -0.062,
+   0.267,
+   0.479,
+   0.709,
+   0.932,
+   1.121,
+   1.313,
+   1.461,
+   1.556,
+   1.58,
+   1.583,
+   1.593,
+   1.551,
+   1.47,
+   1.473,
+   1.448,
+   1.368,
+   1.219,
+   1.071,
+   0.886,
+   0.671,
+   0.511,
+   0.368,
+   0.152,
+   -0.003,
+   -0.156,
+   -0.295,
+   -0.465,
+   -0.573,
+   -0.646,
+   -0.779,
+   -0.898,
+   -0.982,
+   -1.159,
+   -1.35,
+   -1.481,
+   -1.516,
+   -1.546,
+   -1.542,
+   -1.492,
+   -1.428,
+   -1.389,
+   -1.282,
+   -1.064,
+   -0.893,
+   -0.75,
+   -0.647,
+   -0.56,
+   -0.462,
+   -0.403,
+   -0.337,
+   -0.246,
+   -0.233,
+   -0.185,
+   -0.198,
+   -0.181,
+   -0.171,
+   -0.185,
+   -0.171,
+   -0.149
+  ],
+  "chapter_marks": [],
+  "method": "VADER word sentiment on each page's word counts (no text), 100 equal slices, smoothed, z-scored"
+ },
+ "cast": {
+  "nodes": [
+   {
+    "id": "Montesquieu",
+    "mentions": 217,
+    "first_chapter": 1,
+    "by_chapter": [
+     194,
+     8,
+     4,
+     3,
+     0,
+     3,
+     0,
+     1,
+     2,
+     2
+    ]
+   },
+   {
+    "id": "Rome",
+    "mentions": 197,
+    "first_chapter": 1,
+    "by_chapter": [
+     12,
+     22,
+     38,
+     30,
+     6,
+     28,
+     14,
+     13,
+     7,
+     27
+    ]
+   },
+   {
+    "id": "Louis",
+    "mentions": 165,
+    "first_chapter": 1,
+    "by_chapter": [
+     17,
+     1,
+     3,
+     2,
+     1,
+     0,
+     1,
+     56,
+     25,
+     59
+    ]
+   },
+   {
+    "id": "France",
+    "mentions": 159,
+    "first_chapter": 1,
+    "by_chapter": [
+     32,
+     2,
+     4,
+     3,
+     4,
+     42,
+     11,
+     15,
+     17,
+     29
+    ]
+   },
+   {
+    "id": "Franks",
+    "mentions": 145,
+    "first_chapter": 1,
+    "by_chapter": [
+     2,
+     0,
+     1,
+     0,
+     22,
+     0,
+     0,
+     37,
+     66,
+     17
+    ]
+   },
+   {
+    "id": "Europe",
+    "mentions": 139,
+    "first_chapter": 1,
+    "by_chapter": [
+     10,
+     3,
+     8,
+     22,
+     32,
+     34,
+     17,
+     1,
+     3,
+     9
+    ]
+   },
+   {
+    "id": "Charles",
+    "mentions": 117,
+    "first_chapter": 1,
+    "by_chapter": [
+     8,
+     4,
+     5,
+     0,
+     2,
+     2,
+     1,
+     8,
+     16,
+     71
+    ]
+   },
+   {
+    "id": "England",
+    "mentions": 98,
+    "first_chapter": 1,
+    "by_chapter": [
+     34,
+     2,
+     7,
+     9,
+     8,
+     13,
+     8,
+     2,
+     7,
+     8
+    ]
+   },
+   {
+    "id": "Charlemagne",
+    "mentions": 96,
+    "first_chapter": 3,
+    "by_chapter": [
+     0,
+     0,
+     2,
+     1,
+     3,
+     0,
+     1,
+     11,
+     24,
+     54
+    ]
+   },
+   {
+    "id": "China",
+    "mentions": 91,
+    "first_chapter": 2,
+    "by_chapter": [
+     0,
+     6,
+     22,
+     13,
+     31,
+     3,
+     7,
+     1,
+     1,
+     7
+    ]
+   },
+   {
+    "id": "Indies",
+    "mentions": 83,
+    "first_chapter": 3,
+    "by_chapter": [
+     0,
+     0,
+     1,
+     4,
+     8,
+     52,
+     13,
+     0,
+     0,
+     5
+    ]
+   },
+   {
+    "id": "Baluzius",
+    "mentions": 81,
+    "first_chapter": 8,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     7,
+     31,
+     43
+    ]
+   }
+  ],
+  "edges": [
+   {
+    "a": "Charles",
+    "b": "Louis",
+    "w": 32
+   },
+   {
+    "a": "Charlemagne",
+    "b": "Charles",
+    "w": 31
+   },
+   {
+    "a": "Charlemagne",
+    "b": "Louis",
+    "w": 29
+   },
+   {
+    "a": "France",
+    "b": "Louis",
+    "w": 25
+   },
+   {
+    "a": "England",
+    "b": "France",
+    "w": 25
+   },
+   {
+    "a": "Baluzius",
+    "b": "Charles",
+    "w": 25
+   },
+   {
+    "a": "Baluzius",
+    "b": "Charlemagne",
+    "w": 24
+   },
+   {
+    "a": "France",
+    "b": "Montesquieu",
+    "w": 19
+   },
+   {
+    "a": "England",
+    "b": "Montesquieu",
+    "w": 18
+   },
+   {
+    "a": "Europe",
+    "b": "France",
+    "w": 18
+   },
+   {
+    "a": "Baluzius",
+    "b": "Louis",
+    "w": 18
+   },
+   {
+    "a": "Charles",
+    "b": "France",
+    "w": 17
+   },
+   {
+    "a": "China",
+    "b": "Europe",
+    "w": 17
+   },
+   {
+    "a": "Europe",
+    "b": "Indies",
+    "w": 17
+   },
+   {
+    "a": "Franks",
+    "b": "Louis",
+    "w": 15
+   },
+   {
+    "a": "England",
+    "b": "Europe",
+    "w": 14
+   },
+   {
+    "a": "France",
+    "b": "Franks",
+    "w": 13
+   },
+   {
+    "a": "Charles",
+    "b": "Franks",
+    "w": 13
+   },
+   {
+    "a": "Charlemagne",
+    "b": "Franks",
+    "w": 13
+   },
+   {
+    "a": "Baluzius",
+    "b": "Franks",
+    "w": 13
+   },
+   {
+    "a": "France",
+    "b": "Rome",
+    "w": 12
+   },
+   {
+    "a": "Charlemagne",
+    "b": "France",
+    "w": 12
+   },
+   {
+    "a": "Charles",
+    "b": "Europe",
+    "w": 11
+   },
+   {
+    "a": "Europe",
+    "b": "Montesquieu",
+    "w": 10
+   },
+   {
+    "a": "England",
+    "b": "Rome",
+    "w": 10
+   },
+   {
+    "a": "Europe",
+    "b": "Rome",
+    "w": 10
+   },
+   {
+    "a": "Louis",
+    "b": "Rome",
+    "w": 10
+   },
+   {
+    "a": "Charles",
+    "b": "England",
+    "w": 9
+   },
+   {
+    "a": "China",
+    "b": "England",
+    "w": 9
+   },
+   {
+    "a": "Charles",
+    "b": "Montesquieu",
+    "w": 8
+   },
+   {
+    "a": "China",
+    "b": "France",
+    "w": 8
+   },
+   {
+    "a": "Indies",
+    "b": "Rome",
+    "w": 8
+   },
+   {
+    "a": "Louis",
+    "b": "Montesquieu",
+    "w": 7
+   },
+   {
+    "a": "China",
+    "b": "Indies",
+    "w": 7
+   },
+   {
+    "a": "England",
+    "b": "Louis",
+    "w": 6
+   },
+   {
+    "a": "Europe",
+    "b": "Louis",
+    "w": 6
+   },
+   {
+    "a": "China",
+    "b": "Rome",
+    "w": 6
+   },
+   {
+    "a": "Charlemagne",
+    "b": "Europe",
+    "w": 6
+   },
+   {
+    "a": "France",
+    "b": "Indies",
+    "w": 6
+   },
+   {
+    "a": "Baluzius",
+    "b": "France",
+    "w": 6
+   },
+   {
+    "a": "Montesquieu",
+    "b": "Rome",
+    "w": 5
+   },
+   {
+    "a": "Charles",
+    "b": "China",
+    "w": 4
+   },
+   {
+    "a": "England",
+    "b": "Franks",
+    "w": 4
+   },
+   {
+    "a": "Charles",
+    "b": "Indies",
+    "w": 4
+   },
+   {
+    "a": "Europe",
+    "b": "Franks",
+    "w": 4
+   },
+   {
+    "a": "Charlemagne",
+    "b": "Rome",
+    "w": 4
+   },
+   {
+    "a": "China",
+    "b": "Franks",
+    "w": 3
+   },
+   {
+    "a": "Franks",
+    "b": "Rome",
+    "w": 3
+   },
+   {
+    "a": "Charlemagne",
+    "b": "England",
+    "w": 3
+   },
+   {
+    "a": "Charles",
+    "b": "Rome",
+    "w": 3
+   }
+  ],
+  "slices": 10,
+  "method": "The most-named proper nouns in HathiTrust's per-page word counts (can include places). Two are linked when named on the same page 3+ times. Columns are tenths of the book."
+ }
+}

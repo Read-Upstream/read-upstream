@@ -1,0 +1,1334 @@
+{
+ "slug": "the-prince",
+ "source": {
+  "name": "Project Gutenberg",
+  "id": 1232,
+  "title": "The Prince",
+  "url": "https://www.gutenberg.org/ebooks/1232"
+ },
+ "method": "full-text",
+ "auto": true,
+ "role": "page",
+ "label": null,
+ "words": 44716,
+ "sentences": 1086,
+ "hours_silent": 3.0,
+ "hours_aloud": 5.0,
+ "difficulty": {
+  "fk_grade": 17.5,
+  "words_per_sentence": 41.2,
+  "median_sentence": 36.0,
+  "long_sentence_share": 0.444,
+  "syllables_per_word": 1.45
+ },
+ "sentence_hist": [
+  0.0147,
+  0.0359,
+  0.0534,
+  0.0718,
+  0.0976,
+  0.1133,
+  0.1888,
+  0.1501,
+  0.2744
+ ],
+ "dialogue_share": 0.043,
+ "generated": "2026-12-10",
+ "vocabulary": {
+  "unique_words": 4630,
+  "ttr_1000": 0.392,
+  "rare_share": 0.0422,
+  "distinctive": [
+   {
+    "w": "liberality",
+    "n": 16
+   },
+   {
+    "w": "soldiery",
+    "n": 8
+   },
+   {
+    "w": "principalities",
+    "n": 21
+   },
+   {
+    "w": "principality",
+    "n": 27
+   },
+   {
+    "w": "valour",
+    "n": 27
+   },
+   {
+    "w": "auxiliaries",
+    "n": 11
+   },
+   {
+    "w": "fortresses",
+    "n": 15
+   },
+   {
+    "w": "reproach",
+    "n": 11
+   },
+   {
+    "w": "princes",
+    "n": 54
+   },
+   {
+    "w": "nobles",
+    "n": 25
+   },
+   {
+    "w": "horsemen",
+    "n": 15
+   },
+   {
+    "w": "mercenaries",
+    "n": 15
+   },
+   {
+    "w": "hast",
+    "n": 9
+   },
+   {
+    "w": "despised",
+    "n": 10
+   },
+   {
+    "w": "injure",
+    "n": 11
+   },
+   {
+    "w": "emperors",
+    "n": 8
+   },
+   {
+    "w": "ought",
+    "n": 92
+   },
+   {
+    "w": "cavalry",
+    "n": 25
+   },
+   {
+    "w": "deceived",
+    "n": 9
+   },
+   {
+    "w": "accustomed",
+    "n": 16
+   },
+   {
+    "w": "captains",
+    "n": 15
+   },
+   {
+    "w": "prince",
+    "n": 187
+   },
+   {
+    "w": "conquered",
+    "n": 16
+   },
+   {
+    "w": "compelled",
+    "n": 18
+   }
+  ],
+  "words_to_know": [
+   {
+    "w": "valour",
+    "n": 27
+   },
+   {
+    "w": "principality",
+    "n": 27
+   },
+   {
+    "w": "principalities",
+    "n": 21
+   },
+   {
+    "w": "mercenaries",
+    "n": 15
+   },
+   {
+    "w": "horsemen",
+    "n": 15
+   },
+   {
+    "w": "fortresses",
+    "n": 15
+   },
+   {
+    "w": "reproach",
+    "n": 11
+   },
+   {
+    "w": "injure",
+    "n": 11
+   },
+   {
+    "w": "auxiliaries",
+    "n": 11
+   },
+   {
+    "w": "despised",
+    "n": 10
+   },
+   {
+    "w": "emperors",
+    "n": 8
+   },
+   {
+    "w": "whereupon",
+    "n": 7
+   },
+   {
+    "w": "renown",
+    "n": 7
+   },
+   {
+    "w": "rapacious",
+    "n": 7
+   },
+   {
+    "w": "esteemed",
+    "n": 7
+   },
+   {
+    "w": "duchy",
+    "n": 7
+   },
+   {
+    "w": "conspired",
+    "n": 7
+   },
+   {
+    "w": "barons",
+    "n": 7
+   },
+   {
+    "w": "securely",
+    "n": 6
+   },
+   {
+    "w": "rebelled",
+    "n": 6
+   },
+   {
+    "w": "prudence",
+    "n": 6
+   },
+   {
+    "w": "inasmuch",
+    "n": 6
+   },
+   {
+    "w": "imitate",
+    "n": 6
+   },
+   {
+    "w": "exterminated",
+    "n": 6
+   },
+   {
+    "w": "excelled",
+    "n": 6
+   },
+   {
+    "w": "distrusted",
+    "n": 6
+   },
+   {
+    "w": "thence",
+    "n": 5
+   },
+   {
+    "w": "recourse",
+    "n": 5
+   },
+   {
+    "w": "partisans",
+    "n": 5
+   },
+   {
+    "w": "overthrown",
+    "n": 5
+   }
+  ]
+ },
+ "chapters": [
+  {
+   "n": 1,
+   "label": "CHAPTER XXVI.",
+   "title": "AN EXHORTATION TO LIBERATE ITALY FROM THE BARBARIANS",
+   "words": 14308,
+   "aloud_min": 95,
+   "silent_min": 57
+  },
+  {
+   "n": 2,
+   "label": "CHAPTER III.",
+   "title": "CONCERNING MIXED PRINCIPALITIES",
+   "words": 3094,
+   "aloud_min": 21,
+   "silent_min": 12
+  },
+  {
+   "n": 3,
+   "label": "CHAPTER IV.",
+   "title": null,
+   "words": 961,
+   "aloud_min": 6,
+   "silent_min": 4
+  },
+  {
+   "n": 4,
+   "label": "CHAPTER V.",
+   "title": null,
+   "words": 455,
+   "aloud_min": 3,
+   "silent_min": 2
+  },
+  {
+   "n": 5,
+   "label": "CHAPTER VI.",
+   "title": null,
+   "words": 1210,
+   "aloud_min": 8,
+   "silent_min": 5
+  },
+  {
+   "n": 6,
+   "label": "CHAPTER VII.",
+   "title": null,
+   "words": 2741,
+   "aloud_min": 18,
+   "silent_min": 11
+  },
+  {
+   "n": 7,
+   "label": "CHAPTER VIII.",
+   "title": "CONCERNING THOSE WHO HAVE OBTAINED A PRINCIPALITY BY WICKEDNESS",
+   "words": 1553,
+   "aloud_min": 10,
+   "silent_min": 6
+  },
+  {
+   "n": 8,
+   "label": "CHAPTER IX.",
+   "title": "CONCERNING A CIVIL PRINCIPALITY",
+   "words": 1309,
+   "aloud_min": 9,
+   "silent_min": 5
+  },
+  {
+   "n": 9,
+   "label": "CHAPTER X.",
+   "title": null,
+   "words": 717,
+   "aloud_min": 5,
+   "silent_min": 3
+  },
+  {
+   "n": 10,
+   "label": "CHAPTER XI.",
+   "title": "CONCERNING ECCLESIASTICAL PRINCIPALITIES",
+   "words": 885,
+   "aloud_min": 6,
+   "silent_min": 4
+  },
+  {
+   "n": 11,
+   "label": "CHAPTER XII.",
+   "title": "HOW MANY KINDS OF SOLDIERY THERE ARE, AND CONCERNING MERCENARIES",
+   "words": 1970,
+   "aloud_min": 13,
+   "silent_min": 8
+  },
+  {
+   "n": 12,
+   "label": "CHAPTER XIII.",
+   "title": "CONCERNING AUXILIARIES, MIXED SOLDIERY, AND ONE’S OWN",
+   "words": 1382,
+   "aloud_min": 9,
+   "silent_min": 6
+  },
+  {
+   "n": 13,
+   "label": "CHAPTER XIV.",
+   "title": null,
+   "words": 888,
+   "aloud_min": 6,
+   "silent_min": 4
+  },
+  {
+   "n": 14,
+   "label": "CHAPTER XV.",
+   "title": null,
+   "words": 518,
+   "aloud_min": 3,
+   "silent_min": 2
+  },
+  {
+   "n": 15,
+   "label": "CHAPTER XVI.",
+   "title": "CONCERNING LIBERALITY AND MEANNESS",
+   "words": 810,
+   "aloud_min": 5,
+   "silent_min": 3
+  },
+  {
+   "n": 16,
+   "label": "CHAPTER XVII.",
+   "title": null,
+   "words": 1082,
+   "aloud_min": 7,
+   "silent_min": 4
+  },
+  {
+   "n": 17,
+   "label": "CHAPTER XVIII.",
+   "title": "[1]",
+   "words": 1268,
+   "aloud_min": 8,
+   "silent_min": 5
+  },
+  {
+   "n": 18,
+   "label": "CHAPTER XIX.",
+   "title": "THAT ONE SHOULD AVOID BEING DESPISED AND HATED",
+   "words": 3585,
+   "aloud_min": 24,
+   "silent_min": 14
+  },
+  {
+   "n": 19,
+   "label": "CHAPTER XX.",
+   "title": null,
+   "words": 1590,
+   "aloud_min": 11,
+   "silent_min": 6
+  },
+  {
+   "n": 20,
+   "label": "CHAPTER XXI.",
+   "title": null,
+   "words": 1476,
+   "aloud_min": 10,
+   "silent_min": 6
+  },
+  {
+   "n": 21,
+   "label": "CHAPTER XXII.",
+   "title": "CONCERNING THE SECRETARIES OF PRINCES",
+   "words": 456,
+   "aloud_min": 3,
+   "silent_min": 2
+  },
+  {
+   "n": 22,
+   "label": "CHAPTER XXIII.",
+   "title": "HOW FLATTERERS SHOULD BE AVOIDED",
+   "words": 733,
+   "aloud_min": 5,
+   "silent_min": 3
+  },
+  {
+   "n": 23,
+   "label": "CHAPTER XXIV.",
+   "title": "WHY THE PRINCES OF ITALY HAVE LOST THEIR STATES",
+   "words": 533,
+   "aloud_min": 4,
+   "silent_min": 2
+  },
+  {
+   "n": 24,
+   "label": "CHAPTER XXV.",
+   "title": null,
+   "words": 1192,
+   "aloud_min": 8,
+   "silent_min": 5
+  }
+ ],
+ "first_line": "Having carefully considered the subject of the above discourses, and wondering within myself whether the present times were propitious to a new prince, and whether there were elements that would give an opportunity to a wise and virtuous one to introduce a new order of things which would do honour to him and good to the people of this country, it appears to me that so many things concur to…",
+ "arc": {
+  "points": [
+   1.279,
+   1.235,
+   1.215,
+   1.269,
+   1.314,
+   1.343,
+   1.244,
+   1.078,
+   0.868,
+   0.776,
+   0.692,
+   0.564,
+   0.347,
+   0.081,
+   -0.129,
+   -0.175,
+   -0.234,
+   -0.322,
+   -0.462,
+   -0.606,
+   -0.712,
+   -0.785,
+   -0.756,
+   -0.699,
+   -0.717,
+   -0.553,
+   -0.337,
+   -0.123,
+   0.125,
+   0.371,
+   0.562,
+   0.719,
+   0.853,
+   1.087,
+   1.215,
+   1.39,
+   1.532,
+   1.635,
+   1.703,
+   1.854,
+   1.954,
+   1.984,
+   1.828,
+   1.532,
+   1.184,
+   0.808,
+   0.414,
+   0.109,
+   -0.248,
+   -0.604,
+   -0.879,
+   -1.048,
+   -1.032,
+   -1.06,
+   -0.993,
+   -0.926,
+   -0.969,
+   -1.036,
+   -1.073,
+   -1.175,
+   -1.268,
+   -1.436,
+   -1.506,
+   -1.585,
+   -1.586,
+   -1.556,
+   -1.473,
+   -1.323,
+   -1.099,
+   -0.841,
+   -0.571,
+   -0.376,
+   -0.279,
+   -0.24,
+   -0.182,
+   -0.113,
+   -0.215,
+   -0.371,
+   -0.604,
+   -0.842,
+   -1.011,
+   -1.13,
+   -1.228,
+   -1.267,
+   -1.27,
+   -1.085,
+   -0.84,
+   -0.592,
+   -0.309,
+   -0.093,
+   0.2,
+   0.492,
+   0.709,
+   0.861,
+   0.903,
+   0.872,
+   0.912,
+   0.922,
+   0.972,
+   0.932
+  ],
+  "chapter_marks": [
+   0.0,
+   32.0,
+   38.92,
+   41.07,
+   42.08,
+   44.79,
+   50.92,
+   54.39,
+   57.32,
+   58.92,
+   60.9,
+   65.31,
+   68.4,
+   70.38,
+   71.54,
+   73.35,
+   75.77,
+   78.61,
+   86.63,
+   90.18,
+   93.48,
+   94.5,
+   96.14,
+   97.33
+  ],
+  "method": "VADER sentence sentiment, 100 equal slices, smoothed, z-scored"
+ },
+ "cast": {
+  "nodes": [
+   {
+    "id": "Castruccio",
+    "mentions": 139,
+    "first_chapter": 1,
+    "by_chapter": [
+     139,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "id": "Florentines",
+    "mentions": 61,
+    "first_chapter": 1,
+    "by_chapter": [
+     49,
+     1,
+     0,
+     1,
+     0,
+     2,
+     0,
+     0,
+     0,
+     1,
+     5,
+     1,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     1,
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "id": "Italy",
+    "mentions": 51,
+    "first_chapter": 1,
+    "by_chapter": [
+     9,
+     13,
+     0,
+     0,
+     0,
+     3,
+     0,
+     0,
+     0,
+     6,
+     14,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     2,
+     1,
+     1,
+     0,
+     0,
+     1,
+     1
+    ]
+   },
+   {
+    "id": "Lucca",
+    "mentions": 44,
+    "first_chapter": 1,
+    "by_chapter": [
+     43,
+     0,
+     0,
+     0,
+     0,
+     1,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "id": "Alexander",
+    "mentions": 40,
+    "first_chapter": 1,
+    "by_chapter": [
+     1,
+     5,
+     4,
+     0,
+     0,
+     10,
+     2,
+     0,
+     0,
+     4,
+     2,
+     1,
+     2,
+     0,
+     1,
+     0,
+     2,
+     5,
+     0,
+     0,
+     0,
+     0,
+     1,
+     0
+    ]
+   },
+   {
+    "id": "France",
+    "mentions": 39,
+    "first_chapter": 1,
+    "by_chapter": [
+     2,
+     11,
+     5,
+     0,
+     0,
+     5,
+     0,
+     0,
+     0,
+     2,
+     2,
+     3,
+     0,
+     0,
+     1,
+     0,
+     0,
+     2,
+     0,
+     2,
+     0,
+     0,
+     0,
+     4
+    ]
+   },
+   {
+    "id": "Messer",
+    "mentions": 38,
+    "first_chapter": 1,
+    "by_chapter": [
+     28,
+     0,
+     0,
+     0,
+     0,
+     1,
+     0,
+     2,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     3,
+     1,
+     1,
+     1,
+     0,
+     0,
+     1
+    ]
+   },
+   {
+    "id": "Pisa",
+    "mentions": 34,
+    "first_chapter": 1,
+    "by_chapter": [
+     28,
+     0,
+     0,
+     1,
+     0,
+     2,
+     0,
+     0,
+     0,
+     0,
+     1,
+     1,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     1,
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "id": "Orsini",
+    "mentions": 29,
+    "first_chapter": 1,
+    "by_chapter": [
+     12,
+     0,
+     0,
+     0,
+     0,
+     9,
+     1,
+     0,
+     0,
+     4,
+     1,
+     2,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "id": "Rome",
+    "mentions": 28,
+    "first_chapter": 1,
+    "by_chapter": [
+     8,
+     0,
+     0,
+     0,
+     1,
+     4,
+     0,
+     1,
+     0,
+     3,
+     1,
+     0,
+     0,
+     0,
+     1,
+     0,
+     0,
+     8,
+     0,
+     0,
+     0,
+     0,
+     0,
+     1
+    ]
+   },
+   {
+    "id": "Pagolo",
+    "mentions": 25,
+    "first_chapter": 1,
+    "by_chapter": [
+     21,
+     0,
+     0,
+     0,
+     0,
+     1,
+     2,
+     0,
+     0,
+     0,
+     1,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "id": "Venetians",
+    "mentions": 24,
+    "first_chapter": 2,
+    "by_chapter": [
+     0,
+     7,
+     0,
+     0,
+     0,
+     4,
+     0,
+     0,
+     0,
+     5,
+     3,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     1,
+     1,
+     0,
+     0,
+     0,
+     3
+    ]
+   },
+   {
+    "id": "Church",
+    "mentions": 23,
+    "first_chapter": 1,
+    "by_chapter": [
+     2,
+     6,
+     0,
+     0,
+     0,
+     4,
+     0,
+     0,
+     0,
+     6,
+     4,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     1,
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "id": "Sinigalia",
+    "mentions": 21,
+    "first_chapter": 1,
+    "by_chapter": [
+     17,
+     0,
+     0,
+     0,
+     0,
+     3,
+     1,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   }
+  ],
+  "edges": [
+   {
+    "a": "Castruccio",
+    "b": "Lucca",
+    "w": 16
+   },
+   {
+    "a": "France",
+    "b": "Italy",
+    "w": 13
+   },
+   {
+    "a": "Castruccio",
+    "b": "Pisa",
+    "w": 11
+   },
+   {
+    "a": "Lucca",
+    "b": "Pisa",
+    "w": 11
+   },
+   {
+    "a": "Florentines",
+    "b": "Pisa",
+    "w": 11
+   },
+   {
+    "a": "Castruccio",
+    "b": "Florentines",
+    "w": 10
+   },
+   {
+    "a": "Italy",
+    "b": "Venetians",
+    "w": 10
+   },
+   {
+    "a": "Church",
+    "b": "Italy",
+    "w": 10
+   },
+   {
+    "a": "Orsini",
+    "b": "Sinigalia",
+    "w": 9
+   },
+   {
+    "a": "Castruccio",
+    "b": "Messer",
+    "w": 8
+   },
+   {
+    "a": "Lucca",
+    "b": "Messer",
+    "w": 8
+   },
+   {
+    "a": "Castruccio",
+    "b": "Pagolo",
+    "w": 8
+   },
+   {
+    "a": "Florentines",
+    "b": "Lucca",
+    "w": 8
+   },
+   {
+    "a": "Lucca",
+    "b": "Pagolo",
+    "w": 7
+   },
+   {
+    "a": "Alexander",
+    "b": "Italy",
+    "w": 7
+   },
+   {
+    "a": "Alexander",
+    "b": "Church",
+    "w": 7
+   },
+   {
+    "a": "France",
+    "b": "Venetians",
+    "w": 7
+   },
+   {
+    "a": "Florentines",
+    "b": "Italy",
+    "w": 6
+   },
+   {
+    "a": "Florentines",
+    "b": "Pagolo",
+    "w": 6
+   },
+   {
+    "a": "Pagolo",
+    "b": "Pisa",
+    "w": 6
+   },
+   {
+    "a": "Alexander",
+    "b": "Rome",
+    "w": 6
+   },
+   {
+    "a": "Church",
+    "b": "Venetians",
+    "w": 6
+   },
+   {
+    "a": "Church",
+    "b": "France",
+    "w": 6
+   },
+   {
+    "a": "Florentines",
+    "b": "France",
+    "w": 5
+   },
+   {
+    "a": "Orsini",
+    "b": "Pagolo",
+    "w": 5
+   },
+   {
+    "a": "Pagolo",
+    "b": "Sinigalia",
+    "w": 5
+   },
+   {
+    "a": "Orsini",
+    "b": "Rome",
+    "w": 5
+   },
+   {
+    "a": "Alexander",
+    "b": "France",
+    "w": 5
+   },
+   {
+    "a": "Florentines",
+    "b": "Orsini",
+    "w": 4
+   },
+   {
+    "a": "Italy",
+    "b": "Orsini",
+    "w": 4
+   },
+   {
+    "a": "Messer",
+    "b": "Pagolo",
+    "w": 4
+   },
+   {
+    "a": "Messer",
+    "b": "Rome",
+    "w": 4
+   },
+   {
+    "a": "Messer",
+    "b": "Pisa",
+    "w": 4
+   },
+   {
+    "a": "Italy",
+    "b": "Pisa",
+    "w": 4
+   },
+   {
+    "a": "Lucca",
+    "b": "Rome",
+    "w": 4
+   },
+   {
+    "a": "Florentines",
+    "b": "Venetians",
+    "w": 4
+   },
+   {
+    "a": "Alexander",
+    "b": "Venetians",
+    "w": 4
+   },
+   {
+    "a": "Alexander",
+    "b": "Orsini",
+    "w": 4
+   },
+   {
+    "a": "France",
+    "b": "Rome",
+    "w": 4
+   },
+   {
+    "a": "Italy",
+    "b": "Rome",
+    "w": 4
+   },
+   {
+    "a": "Florentines",
+    "b": "Messer",
+    "w": 3
+   },
+   {
+    "a": "Italy",
+    "b": "Pagolo",
+    "w": 3
+   },
+   {
+    "a": "France",
+    "b": "Orsini",
+    "w": 3
+   },
+   {
+    "a": "Pagolo",
+    "b": "Rome",
+    "w": 3
+   },
+   {
+    "a": "Florentines",
+    "b": "Rome",
+    "w": 3
+   },
+   {
+    "a": "Pisa",
+    "b": "Rome",
+    "w": 3
+   },
+   {
+    "a": "Church",
+    "b": "Orsini",
+    "w": 3
+   },
+   {
+    "a": "Orsini",
+    "b": "Venetians",
+    "w": 3
+   },
+   {
+    "a": "Church",
+    "b": "Rome",
+    "w": 3
+   },
+   {
+    "a": "Rome",
+    "b": "Venetians",
+    "w": 3
+   },
+   {
+    "a": "Italy",
+    "b": "Messer",
+    "w": 2
+   },
+   {
+    "a": "Messer",
+    "b": "Orsini",
+    "w": 2
+   },
+   {
+    "a": "Rome",
+    "b": "Sinigalia",
+    "w": 2
+   },
+   {
+    "a": "Church",
+    "b": "Lucca",
+    "w": 2
+   },
+   {
+    "a": "Castruccio",
+    "b": "Italy",
+    "w": 2
+   },
+   {
+    "a": "Castruccio",
+    "b": "Rome",
+    "w": 2
+   },
+   {
+    "a": "Alexander",
+    "b": "Lucca",
+    "w": 2
+   },
+   {
+    "a": "Church",
+    "b": "Pagolo",
+    "w": 2
+   },
+   {
+    "a": "Church",
+    "b": "Florentines",
+    "w": 2
+   },
+   {
+    "a": "Church",
+    "b": "Pisa",
+    "w": 2
+   },
+   {
+    "a": "Pisa",
+    "b": "Venetians",
+    "w": 2
+   }
+  ],
+  "method": "Name mentions; two characters are linked when named in the same paragraph (2+ times). Names found automatically: the most-named capitalised words, which can include places."
+ }
+}

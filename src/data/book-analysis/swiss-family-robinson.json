@@ -1,0 +1,1116 @@
+{
+ "slug": "swiss-family-robinson",
+ "source": {
+  "name": "Project Gutenberg",
+  "id": 3836,
+  "title": "Swiss Family Robinson",
+  "url": "https://www.gutenberg.org/ebooks/3836"
+ },
+ "method": "full-text",
+ "auto": true,
+ "role": "page",
+ "label": null,
+ "words": 126455,
+ "sentences": 3955,
+ "hours_silent": 8.4,
+ "hours_aloud": 14.1,
+ "difficulty": {
+  "fk_grade": 13.0,
+  "words_per_sentence": 32.0,
+  "median_sentence": 27,
+  "long_sentence_share": 0.269,
+  "syllables_per_word": 1.36
+ },
+ "sentence_hist": [
+  0.0382,
+  0.0786,
+  0.1059,
+  0.1173,
+  0.1219,
+  0.1168,
+  0.1654,
+  0.1039,
+  0.152
+ ],
+ "dialogue_share": 0.012,
+ "generated": "2026-12-10",
+ "vocabulary": {
+  "unique_words": 9272,
+  "ttr_1000": 0.467,
+  "rare_share": 0.0343,
+  "distinctive": [
+   {
+    "w": "caoutchouc",
+    "n": 15
+   },
+   {
+    "w": "cocoanuts",
+    "n": 13
+   },
+   {
+    "w": "pinnace",
+    "n": 24
+   },
+   {
+    "w": "onager",
+    "n": 11
+   },
+   {
+    "w": "homewards",
+    "n": 10
+   },
+   {
+    "w": "cocoanut",
+    "n": 23
+   },
+   {
+    "w": "carcase",
+    "n": 14
+   },
+   {
+    "w": "sailcloth",
+    "n": 12
+   },
+   {
+    "w": "hyaena",
+    "n": 8
+   },
+   {
+    "w": "fowls",
+    "n": 21
+   },
+   {
+    "w": "bamboos",
+    "n": 17
+   },
+   {
+    "w": "effectually",
+    "n": 10
+   },
+   {
+    "w": "bustard",
+    "n": 9
+   },
+   {
+    "w": "manioc",
+    "n": 9
+   },
+   {
+    "w": "steeds",
+    "n": 11
+   },
+   {
+    "w": "antelopes",
+    "n": 14
+   },
+   {
+    "w": "contrive",
+    "n": 9
+   },
+   {
+    "w": "calabash",
+    "n": 11
+   },
+   {
+    "w": "exclaimed",
+    "n": 66
+   },
+   {
+    "w": "casks",
+    "n": 27
+   },
+   {
+    "w": "jackal",
+    "n": 38
+   },
+   {
+    "w": "boughs",
+    "n": 12
+   },
+   {
+    "w": "speedily",
+    "n": 28
+   },
+   {
+    "w": "thicket",
+    "n": 24
+   }
+  ],
+  "words_to_know": [
+   {
+    "w": "exclaimed",
+    "n": 66
+   },
+   {
+    "w": "sprang",
+    "n": 43
+   },
+   {
+    "w": "jackal",
+    "n": 38
+   },
+   {
+    "w": "reeds",
+    "n": 34
+   },
+   {
+    "w": "ostrich",
+    "n": 29
+   },
+   {
+    "w": "speedily",
+    "n": 28
+   },
+   {
+    "w": "sledge",
+    "n": 28
+   },
+   {
+    "w": "casks",
+    "n": 27
+   },
+   {
+    "w": "thicket",
+    "n": 24
+   },
+   {
+    "w": "hastened",
+    "n": 22
+   },
+   {
+    "w": "fastened",
+    "n": 22
+   },
+   {
+    "w": "canes",
+    "n": 22
+   },
+   {
+    "w": "fowls",
+    "n": 21
+   },
+   {
+    "w": "abode",
+    "n": 21
+   },
+   {
+    "w": "inquired",
+    "n": 19
+   },
+   {
+    "w": "gourd",
+    "n": 19
+   },
+   {
+    "w": "heartily",
+    "n": 18
+   },
+   {
+    "w": "bamboos",
+    "n": 17
+   },
+   {
+    "w": "joyfully",
+    "n": 16
+   },
+   {
+    "w": "busily",
+    "n": 16
+   },
+   {
+    "w": "thither",
+    "n": 15
+   },
+   {
+    "w": "planks",
+    "n": 15
+   },
+   {
+    "w": "contrived",
+    "n": 15
+   },
+   {
+    "w": "hurried",
+    "n": 14
+   },
+   {
+    "w": "darted",
+    "n": 14
+   },
+   {
+    "w": "antelopes",
+    "n": 14
+   },
+   {
+    "w": "porcupine",
+    "n": 13
+   },
+   {
+    "w": "ostriches",
+    "n": 13
+   },
+   {
+    "w": "perceiving",
+    "n": 12
+   },
+   {
+    "w": "merrily",
+    "n": 12
+   }
+  ]
+ },
+ "chapters": [
+  {
+   "n": 1,
+   "label": "Chapter 1",
+   "title": null,
+   "words": 6867,
+   "aloud_min": 46,
+   "silent_min": 27
+  },
+  {
+   "n": 2,
+   "label": "Chapter 2",
+   "title": null,
+   "words": 10639,
+   "aloud_min": 71,
+   "silent_min": 43
+  },
+  {
+   "n": 3,
+   "label": "Chapter 3",
+   "title": null,
+   "words": 9921,
+   "aloud_min": 66,
+   "silent_min": 40
+  },
+  {
+   "n": 4,
+   "label": "Chapter 4",
+   "title": null,
+   "words": 6219,
+   "aloud_min": 41,
+   "silent_min": 25
+  },
+  {
+   "n": 5,
+   "label": "Chapter 5",
+   "title": null,
+   "words": 5450,
+   "aloud_min": 36,
+   "silent_min": 22
+  },
+  {
+   "n": 6,
+   "label": "Chapter 6",
+   "title": null,
+   "words": 6471,
+   "aloud_min": 43,
+   "silent_min": 26
+  },
+  {
+   "n": 7,
+   "label": "Chapter 7",
+   "title": null,
+   "words": 8181,
+   "aloud_min": 55,
+   "silent_min": 33
+  },
+  {
+   "n": 8,
+   "label": "Chapter 8",
+   "title": null,
+   "words": 5995,
+   "aloud_min": 40,
+   "silent_min": 24
+  },
+  {
+   "n": 9,
+   "label": "Chapter 9",
+   "title": null,
+   "words": 10511,
+   "aloud_min": 70,
+   "silent_min": 42
+  },
+  {
+   "n": 10,
+   "label": "Chapter 10",
+   "title": null,
+   "words": 7374,
+   "aloud_min": 49,
+   "silent_min": 29
+  },
+  {
+   "n": 11,
+   "label": "Chapter 11",
+   "title": null,
+   "words": 6266,
+   "aloud_min": 42,
+   "silent_min": 25
+  },
+  {
+   "n": 12,
+   "label": "Chapter 12",
+   "title": null,
+   "words": 8467,
+   "aloud_min": 56,
+   "silent_min": 34
+  },
+  {
+   "n": 13,
+   "label": "Chapter 13",
+   "title": null,
+   "words": 5273,
+   "aloud_min": 35,
+   "silent_min": 21
+  },
+  {
+   "n": 14,
+   "label": "Chapter 14",
+   "title": null,
+   "words": 4204,
+   "aloud_min": 28,
+   "silent_min": 17
+  },
+  {
+   "n": 15,
+   "label": "Chapter 15",
+   "title": null,
+   "words": 6511,
+   "aloud_min": 43,
+   "silent_min": 26
+  },
+  {
+   "n": 16,
+   "label": "Chapter 16",
+   "title": null,
+   "words": 6782,
+   "aloud_min": 45,
+   "silent_min": 27
+  },
+  {
+   "n": 17,
+   "label": "Chapter 17",
+   "title": null,
+   "words": 6631,
+   "aloud_min": 44,
+   "silent_min": 27
+  },
+  {
+   "n": 18,
+   "label": "Chapter 18",
+   "title": null,
+   "words": 4693,
+   "aloud_min": 31,
+   "silent_min": 19
+  }
+ ],
+ "first_line": "For many days we had been tempest-tossed.",
+ "arc": {
+  "points": [
+   -0.219,
+   -0.3,
+   -0.384,
+   -0.517,
+   -0.655,
+   -0.854,
+   -0.918,
+   -0.934,
+   -0.927,
+   -0.798,
+   -0.675,
+   -0.524,
+   -0.271,
+   0.038,
+   0.281,
+   0.491,
+   0.587,
+   0.624,
+   0.62,
+   0.635,
+   0.696,
+   0.717,
+   0.73,
+   0.808,
+   0.881,
+   1.001,
+   1.148,
+   1.217,
+   1.258,
+   1.185,
+   1.097,
+   0.989,
+   0.747,
+   0.369,
+   -0.038,
+   -0.449,
+   -0.787,
+   -1.13,
+   -1.437,
+   -1.779,
+   -2.102,
+   -2.23,
+   -2.19,
+   -1.996,
+   -1.695,
+   -1.384,
+   -0.964,
+   -0.545,
+   -0.085,
+   0.374,
+   0.741,
+   1.082,
+   1.226,
+   1.251,
+   1.214,
+   1.057,
+   0.853,
+   0.706,
+   0.494,
+   0.215,
+   -0.166,
+   -0.452,
+   -0.729,
+   -1.007,
+   -1.282,
+   -1.305,
+   -1.402,
+   -1.392,
+   -1.285,
+   -1.079,
+   -0.904,
+   -0.708,
+   -0.458,
+   -0.206,
+   -0.205,
+   -0.191,
+   -0.202,
+   -0.156,
+   -0.138,
+   -0.002,
+   0.204,
+   0.345,
+   0.421,
+   0.515,
+   0.745,
+   0.84,
+   0.723,
+   0.609,
+   0.274,
+   -0.156,
+   -0.342,
+   -0.222,
+   0.069,
+   0.19,
+   0.539,
+   1.163,
+   1.399,
+   1.858,
+   2.503,
+   3.048
+  ],
+  "chapter_marks": [
+   0.0,
+   5.43,
+   13.84,
+   21.69,
+   26.61,
+   30.92,
+   36.03,
+   42.5,
+   47.24,
+   55.56,
+   61.39,
+   66.34,
+   73.04,
+   77.21,
+   80.53,
+   85.68,
+   91.05,
+   96.29
+  ],
+  "method": "VADER sentence sentiment, 100 equal slices, smoothed, z-scored"
+ },
+ "cast": {
+  "nodes": [
+   {
+    "id": "Fritz",
+    "mentions": 493,
+    "first_chapter": 1,
+    "by_chapter": [
+     27,
+     92,
+     38,
+     11,
+     13,
+     15,
+     22,
+     21,
+     40,
+     17,
+     18,
+     31,
+     24,
+     12,
+     36,
+     33,
+     27,
+     16
+    ]
+   },
+   {
+    "id": "Jack",
+    "mentions": 313,
+    "first_chapter": 1,
+    "by_chapter": [
+     23,
+     15,
+     32,
+     18,
+     13,
+     16,
+     23,
+     9,
+     31,
+     12,
+     10,
+     19,
+     21,
+     5,
+     18,
+     21,
+     20,
+     7
+    ]
+   },
+   {
+    "id": "Ernest",
+    "mentions": 248,
+    "first_chapter": 1,
+    "by_chapter": [
+     22,
+     17,
+     33,
+     29,
+     8,
+     14,
+     16,
+     9,
+     18,
+     9,
+     18,
+     19,
+     4,
+     2,
+     13,
+     6,
+     9,
+     2
+    ]
+   },
+   {
+    "id": "Franz",
+    "mentions": 133,
+    "first_chapter": 1,
+    "by_chapter": [
+     9,
+     3,
+     14,
+     10,
+     3,
+     9,
+     2,
+     7,
+     9,
+     9,
+     8,
+     14,
+     13,
+     2,
+     8,
+     2,
+     7,
+     4
+    ]
+   },
+   {
+    "id": "Falconhurst",
+    "mentions": 57,
+    "first_chapter": 4,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     4,
+     2,
+     6,
+     9,
+     5,
+     14,
+     5,
+     0,
+     2,
+     1,
+     0,
+     3,
+     1,
+     3,
+     2
+    ]
+   },
+   {
+    "id": "Rockburg",
+    "mentions": 40,
+    "first_chapter": 10,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     3,
+     4,
+     2,
+     5,
+     0,
+     10,
+     5,
+     6,
+     5
+    ]
+   },
+   {
+    "id": "Knips",
+    "mentions": 35,
+    "first_chapter": 3,
+    "by_chapter": [
+     0,
+     0,
+     6,
+     3,
+     2,
+     2,
+     3,
+     5,
+     3,
+     1,
+     0,
+     7,
+     1,
+     0,
+     1,
+     1,
+     0,
+     0
+    ]
+   },
+   {
+    "id": "Juno",
+    "mentions": 30,
+    "first_chapter": 1,
+    "by_chapter": [
+     1,
+     3,
+     5,
+     5,
+     0,
+     3,
+     3,
+     1,
+     2,
+     0,
+     0,
+     3,
+     0,
+     0,
+     0,
+     3,
+     1,
+     0
+    ]
+   },
+   {
+    "id": "Turk",
+    "mentions": 29,
+    "first_chapter": 1,
+    "by_chapter": [
+     1,
+     19,
+     1,
+     4,
+     1,
+     1,
+     1,
+     0,
+     0,
+     1,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "id": "Tentholm",
+    "mentions": 25,
+    "first_chapter": 4,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     7,
+     0,
+     3,
+     6,
+     1,
+     7,
+     1,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "id": "Woodlands",
+    "mentions": 24,
+    "first_chapter": 9,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     6,
+     3,
+     0,
+     5,
+     2,
+     1,
+     4,
+     1,
+     1,
+     1
+    ]
+   },
+   {
+    "id": "Jenny",
+    "mentions": 24,
+    "first_chapter": 17,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     17,
+     7
+    ]
+   },
+   {
+    "id": "Switzerland",
+    "mentions": 20,
+    "first_chapter": 3,
+    "by_chapter": [
+     0,
+     0,
+     1,
+     1,
+     0,
+     0,
+     1,
+     1,
+     0,
+     0,
+     0,
+     0,
+     2,
+     1,
+     0,
+     1,
+     0,
+     12
+    ]
+   },
+   {
+    "id": "Grumble",
+    "mentions": 20,
+    "first_chapter": 9,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     7,
+     0,
+     2,
+     1,
+     6,
+     2,
+     1,
+     0,
+     1,
+     0
+    ]
+   }
+  ],
+  "edges": [
+   {
+    "a": "Fritz",
+    "b": "Jack",
+    "w": 87
+   },
+   {
+    "a": "Ernest",
+    "b": "Fritz",
+    "w": 62
+   },
+   {
+    "a": "Ernest",
+    "b": "Jack",
+    "w": 61
+   },
+   {
+    "a": "Franz",
+    "b": "Jack",
+    "w": 40
+   },
+   {
+    "a": "Franz",
+    "b": "Fritz",
+    "w": 34
+   },
+   {
+    "a": "Ernest",
+    "b": "Franz",
+    "w": 27
+   },
+   {
+    "a": "Grumble",
+    "b": "Jack",
+    "w": 11
+   },
+   {
+    "a": "Fritz",
+    "b": "Turk",
+    "w": 10
+   },
+   {
+    "a": "Falconhurst",
+    "b": "Tentholm",
+    "w": 9
+   },
+   {
+    "a": "Falconhurst",
+    "b": "Fritz",
+    "w": 8
+   },
+   {
+    "a": "Ernest",
+    "b": "Knips",
+    "w": 7
+   },
+   {
+    "a": "Franz",
+    "b": "Grumble",
+    "w": 7
+   },
+   {
+    "a": "Jack",
+    "b": "Juno",
+    "w": 6
+   },
+   {
+    "a": "Jack",
+    "b": "Turk",
+    "w": 6
+   },
+   {
+    "a": "Juno",
+    "b": "Turk",
+    "w": 6
+   },
+   {
+    "a": "Fritz",
+    "b": "Grumble",
+    "w": 6
+   },
+   {
+    "a": "Fritz",
+    "b": "Jenny",
+    "w": 6
+   },
+   {
+    "a": "Jack",
+    "b": "Jenny",
+    "w": 6
+   },
+   {
+    "a": "Fritz",
+    "b": "Juno",
+    "w": 5
+   },
+   {
+    "a": "Jack",
+    "b": "Knips",
+    "w": 5
+   },
+   {
+    "a": "Fritz",
+    "b": "Tentholm",
+    "w": 5
+   },
+   {
+    "a": "Falconhurst",
+    "b": "Jack",
+    "w": 5
+   },
+   {
+    "a": "Fritz",
+    "b": "Knips",
+    "w": 5
+   },
+   {
+    "a": "Falconhurst",
+    "b": "Rockburg",
+    "w": 5
+   },
+   {
+    "a": "Jack",
+    "b": "Woodlands",
+    "w": 4
+   },
+   {
+    "a": "Franz",
+    "b": "Turk",
+    "w": 3
+   },
+   {
+    "a": "Ernest",
+    "b": "Juno",
+    "w": 3
+   },
+   {
+    "a": "Franz",
+    "b": "Juno",
+    "w": 3
+   },
+   {
+    "a": "Jack",
+    "b": "Tentholm",
+    "w": 3
+   },
+   {
+    "a": "Juno",
+    "b": "Knips",
+    "w": 3
+   },
+   {
+    "a": "Falconhurst",
+    "b": "Franz",
+    "w": 3
+   },
+   {
+    "a": "Ernest",
+    "b": "Falconhurst",
+    "w": 3
+   },
+   {
+    "a": "Falconhurst",
+    "b": "Woodlands",
+    "w": 3
+   },
+   {
+    "a": "Fritz",
+    "b": "Rockburg",
+    "w": 3
+   },
+   {
+    "a": "Ernest",
+    "b": "Rockburg",
+    "w": 3
+   },
+   {
+    "a": "Ernest",
+    "b": "Jenny",
+    "w": 3
+   },
+   {
+    "a": "Jenny",
+    "b": "Rockburg",
+    "w": 3
+   },
+   {
+    "a": "Franz",
+    "b": "Knips",
+    "w": 2
+   },
+   {
+    "a": "Franz",
+    "b": "Tentholm",
+    "w": 2
+   },
+   {
+    "a": "Juno",
+    "b": "Tentholm",
+    "w": 2
+   },
+   {
+    "a": "Ernest",
+    "b": "Tentholm",
+    "w": 2
+   },
+   {
+    "a": "Fritz",
+    "b": "Woodlands",
+    "w": 2
+   },
+   {
+    "a": "Ernest",
+    "b": "Grumble",
+    "w": 2
+   },
+   {
+    "a": "Jack",
+    "b": "Rockburg",
+    "w": 2
+   },
+   {
+    "a": "Franz",
+    "b": "Jenny",
+    "w": 2
+   }
+  ],
+  "method": "Name mentions; two characters are linked when named in the same paragraph (2+ times). Names found automatically: the most-named capitalised words, which can include places."
+ }
+}

@@ -1,0 +1,841 @@
+{
+ "slug": "golden-gates",
+ "source": {
+  "name": "HathiTrust",
+  "id": "ucbk.ark:/28722/h2x34mt9m",
+  "title": "Golden gates : fighting for housing in America /",
+  "url": "https://babel.hathitrust.org/cgi/pt?id=ucbk.ark:/28722/h2x34mt9m",
+  "edition": "2020"
+ },
+ "method": "word-counts",
+ "auto": true,
+ "role": "page",
+ "label": null,
+ "words": 93319,
+ "sentences": 3827,
+ "pages": 282,
+ "hours_silent": 6.2,
+ "hours_aloud": 10.4,
+ "difficulty": {
+  "fk_grade": 12.1,
+  "words_per_sentence": 24.4,
+  "median_sentence": null,
+  "long_sentence_share": null,
+  "syllables_per_word": 1.54
+ },
+ "dialogue_share": null,
+ "generated": "2026-12-10",
+ "vocabulary": {
+  "unique_words": 12230,
+  "ttr_1000": 0.489,
+  "rare_share": 0.0408,
+  "distinctive": [
+   {
+    "w": "gentrification",
+    "n": 27
+   },
+   {
+    "w": "multifamily",
+    "n": 9
+   },
+   {
+    "w": "renters",
+    "n": 31
+   },
+   {
+    "w": "streamlining",
+    "n": 14
+   },
+   {
+    "w": "freeways",
+    "n": 13
+   },
+   {
+    "w": "sprawl",
+    "n": 17
+   },
+   {
+    "w": "environmentalism",
+    "n": 8
+   },
+   {
+    "w": "homeownership",
+    "n": 8
+   },
+   {
+    "w": "zoning",
+    "n": 46
+   },
+   {
+    "w": "subsidized",
+    "n": 29
+   },
+   {
+    "w": "rents",
+    "n": 48
+   },
+   {
+    "w": "tenants",
+    "n": 88
+   },
+   {
+    "w": "housing",
+    "n": 596
+   },
+   {
+    "w": "homelessness",
+    "n": 26
+   },
+   {
+    "w": "apartments",
+    "n": 94
+   },
+   {
+    "w": "nonprofits",
+    "n": 9
+   },
+   {
+    "w": "condos",
+    "n": 11
+   },
+   {
+    "w": "homeowners",
+    "n": 31
+   },
+   {
+    "w": "affordability",
+    "n": 12
+   },
+   {
+    "w": "affordable",
+    "n": 121
+   },
+   {
+    "w": "redevelopment",
+    "n": 19
+   },
+   {
+    "w": "neighborhoods",
+    "n": 58
+   },
+   {
+    "w": "moratorium",
+    "n": 8
+   },
+   {
+    "w": "displacement",
+    "n": 27
+   }
+  ],
+  "words_to_know": [
+   {
+    "w": "renters",
+    "n": 31
+   },
+   {
+    "w": "gentrification",
+    "n": 27
+   },
+   {
+    "w": "sprawl",
+    "n": 17
+   },
+   {
+    "w": "streamlining",
+    "n": 14
+   },
+   {
+    "w": "freeways",
+    "n": 13
+   },
+   {
+    "w": "affordability",
+    "n": 12
+   },
+   {
+    "w": "subdivisions",
+    "n": 11
+   },
+   {
+    "w": "condos",
+    "n": 11
+   },
+   {
+    "w": "nonprofits",
+    "n": 9
+   },
+   {
+    "w": "multifamily",
+    "n": 9
+   },
+   {
+    "w": "moratorium",
+    "n": 8
+   },
+   {
+    "w": "homeownership",
+    "n": 8
+   },
+   {
+    "w": "environmentalism",
+    "n": 8
+   },
+   {
+    "w": "multiplying",
+    "n": 7
+   },
+   {
+    "w": "gentrifying",
+    "n": 7
+   },
+   {
+    "w": "exclusionary",
+    "n": 7
+   },
+   {
+    "w": "yuppies",
+    "n": 6
+   },
+   {
+    "w": "renter",
+    "n": 6
+   },
+   {
+    "w": "endnotes",
+    "n": 6
+   },
+   {
+    "w": "commuting",
+    "n": 6
+   },
+   {
+    "w": "bullhorn",
+    "n": 6
+   },
+   {
+    "w": "techies",
+    "n": 5
+   },
+   {
+    "w": "subsidize",
+    "n": 5
+   },
+   {
+    "w": "sprawled",
+    "n": 5
+   },
+   {
+    "w": "shill",
+    "n": 5
+   },
+   {
+    "w": "predictably",
+    "n": 5
+   },
+   {
+    "w": "mailers",
+    "n": 5
+   },
+   {
+    "w": "lucha",
+    "n": 5
+   },
+   {
+    "w": "legislator",
+    "n": 5
+   },
+   {
+    "w": "generational",
+    "n": 5
+   }
+  ]
+ },
+ "arc": {
+  "points": [
+   -0.611,
+   -0.609,
+   -0.644,
+   -0.714,
+   -0.748,
+   -0.809,
+   -0.941,
+   -0.902,
+   -0.854,
+   -0.808,
+   -0.814,
+   -0.737,
+   -0.593,
+   -0.462,
+   -0.286,
+   -0.003,
+   0.15,
+   0.246,
+   0.295,
+   0.428,
+   0.482,
+   0.487,
+   0.444,
+   0.322,
+   0.074,
+   -0.137,
+   -0.227,
+   -0.288,
+   -0.433,
+   -0.585,
+   -0.711,
+   -0.78,
+   -0.837,
+   -0.835,
+   -0.843,
+   -0.933,
+   -1.005,
+   -1.02,
+   -0.981,
+   -0.919,
+   -0.815,
+   -0.67,
+   -0.479,
+   -0.267,
+   -0.063,
+   0.1,
+   0.193,
+   0.281,
+   0.333,
+   0.291,
+   0.164,
+   -0.122,
+   -0.472,
+   -0.777,
+   -1.0,
+   -1.107,
+   -1.249,
+   -1.312,
+   -1.334,
+   -1.24,
+   -0.978,
+   -0.619,
+   -0.26,
+   0.043,
+   0.244,
+   0.45,
+   0.514,
+   0.553,
+   0.586,
+   0.573,
+   0.438,
+   0.262,
+   0.126,
+   0.039,
+   -0.051,
+   -0.102,
+   -0.16,
+   -0.318,
+   -0.428,
+   -0.443,
+   -0.427,
+   -0.516,
+   -0.557,
+   -0.447,
+   -0.174,
+   0.191,
+   0.66,
+   1.057,
+   1.427,
+   1.807,
+   2.303,
+   2.673,
+   2.819,
+   2.768,
+   2.629,
+   2.415,
+   2.349,
+   2.267,
+   2.129,
+   1.846
+  ],
+  "chapter_marks": [],
+  "method": "VADER word sentiment on each page's word counts (no text), 100 equal slices, smoothed, z-scored"
+ },
+ "cast": {
+  "nodes": [
+   {
+    "id": "Sonja",
+    "mentions": 231,
+    "first_chapter": 1,
+    "by_chapter": [
+     42,
+     28,
+     0,
+     8,
+     33,
+     27,
+     0,
+     39,
+     51,
+     3
+    ]
+   },
+   {
+    "id": "California",
+    "mentions": 207,
+    "first_chapter": 1,
+    "by_chapter": [
+     19,
+     4,
+     28,
+     33,
+     6,
+     19,
+     17,
+     25,
+     15,
+     41
+    ]
+   },
+   {
+    "id": "San",
+    "mentions": 206,
+    "first_chapter": 1,
+    "by_chapter": [
+     22,
+     26,
+     14,
+     18,
+     42,
+     14,
+     10,
+     29,
+     11,
+     20
+    ]
+   },
+   {
+    "id": "Francisco",
+    "mentions": 185,
+    "first_chapter": 1,
+    "by_chapter": [
+     22,
+     22,
+     11,
+     15,
+     41,
+     13,
+     6,
+     27,
+     10,
+     18
+    ]
+   },
+   {
+    "id": "Wiener",
+    "mentions": 117,
+    "first_chapter": 5,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     0,
+     40,
+     38,
+     1,
+     19,
+     9,
+     10
+    ]
+   },
+   {
+    "id": "Brown",
+    "mentions": 90,
+    "first_chapter": 3,
+    "by_chapter": [
+     0,
+     0,
+     26,
+     27,
+     4,
+     21,
+     0,
+     2,
+     2,
+     8
+    ]
+   },
+   {
+    "id": "Lafayette",
+    "mentions": 80,
+    "first_chapter": 4,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     24,
+     43,
+     2,
+     0,
+     0,
+     1,
+     10
+    ]
+   },
+   {
+    "id": "Rick",
+    "mentions": 75,
+    "first_chapter": 3,
+    "by_chapter": [
+     0,
+     0,
+     5,
+     18,
+     0,
+     15,
+     35,
+     0,
+     0,
+     2
+    ]
+   },
+   {
+    "id": "Steve",
+    "mentions": 75,
+    "first_chapter": 4,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     35,
+     35,
+     2,
+     0,
+     0,
+     0,
+     3
+    ]
+   },
+   {
+    "id": "America",
+    "mentions": 57,
+    "first_chapter": 1,
+    "by_chapter": [
+     23,
+     6,
+     7,
+     1,
+     4,
+     6,
+     5,
+     2,
+     3,
+     0
+    ]
+   },
+   {
+    "id": "Laura",
+    "mentions": 57,
+    "first_chapter": 5,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     0,
+     4,
+     26,
+     0,
+     5,
+     19,
+     3
+    ]
+   },
+   {
+    "id": "Scott",
+    "mentions": 52,
+    "first_chapter": 5,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     0,
+     11,
+     21,
+     1,
+     8,
+     7,
+     4
+    ]
+   }
+  ],
+  "edges": [
+   {
+    "a": "Francisco",
+    "b": "San",
+    "w": 104
+   },
+   {
+    "a": "California",
+    "b": "San",
+    "w": 53
+   },
+   {
+    "a": "San",
+    "b": "Sonja",
+    "w": 48
+   },
+   {
+    "a": "Francisco",
+    "b": "Sonja",
+    "w": 48
+   },
+   {
+    "a": "California",
+    "b": "Francisco",
+    "w": 46
+   },
+   {
+    "a": "Scott",
+    "b": "Wiener",
+    "w": 39
+   },
+   {
+    "a": "San",
+    "b": "Wiener",
+    "w": 30
+   },
+   {
+    "a": "Francisco",
+    "b": "Wiener",
+    "w": 30
+   },
+   {
+    "a": "Brown",
+    "b": "California",
+    "w": 27
+   },
+   {
+    "a": "San",
+    "b": "Scott",
+    "w": 23
+   },
+   {
+    "a": "Francisco",
+    "b": "Scott",
+    "w": 23
+   },
+   {
+    "a": "California",
+    "b": "Wiener",
+    "w": 22
+   },
+   {
+    "a": "Laura",
+    "b": "Sonja",
+    "w": 21
+   },
+   {
+    "a": "America",
+    "b": "San",
+    "w": 20
+   },
+   {
+    "a": "Sonja",
+    "b": "Wiener",
+    "w": 20
+   },
+   {
+    "a": "America",
+    "b": "Francisco",
+    "w": 18
+   },
+   {
+    "a": "Brown",
+    "b": "San",
+    "w": 18
+   },
+   {
+    "a": "California",
+    "b": "Scott",
+    "w": 18
+   },
+   {
+    "a": "Scott",
+    "b": "Sonja",
+    "w": 18
+   },
+   {
+    "a": "California",
+    "b": "Sonja",
+    "w": 17
+   },
+   {
+    "a": "Brown",
+    "b": "Francisco",
+    "w": 17
+   },
+   {
+    "a": "Laura",
+    "b": "San",
+    "w": 17
+   },
+   {
+    "a": "America",
+    "b": "California",
+    "w": 16
+   },
+   {
+    "a": "Lafayette",
+    "b": "San",
+    "w": 16
+   },
+   {
+    "a": "Francisco",
+    "b": "Lafayette",
+    "w": 16
+   },
+   {
+    "a": "Francisco",
+    "b": "Laura",
+    "w": 16
+   },
+   {
+    "a": "Lafayette",
+    "b": "Steve",
+    "w": 15
+   },
+   {
+    "a": "Lafayette",
+    "b": "Sonja",
+    "w": 15
+   },
+   {
+    "a": "Laura",
+    "b": "Wiener",
+    "w": 15
+   },
+   {
+    "a": "America",
+    "b": "Sonja",
+    "w": 14
+   },
+   {
+    "a": "California",
+    "b": "Rick",
+    "w": 13
+   },
+   {
+    "a": "Laura",
+    "b": "Scott",
+    "w": 13
+   },
+   {
+    "a": "California",
+    "b": "Lafayette",
+    "w": 12
+   },
+   {
+    "a": "California",
+    "b": "Laura",
+    "w": 12
+   },
+   {
+    "a": "Brown",
+    "b": "Wiener",
+    "w": 10
+   },
+   {
+    "a": "Brown",
+    "b": "Scott",
+    "w": 9
+   },
+   {
+    "a": "Rick",
+    "b": "San",
+    "w": 8
+   },
+   {
+    "a": "Francisco",
+    "b": "Rick",
+    "w": 8
+   },
+   {
+    "a": "Brown",
+    "b": "Laura",
+    "w": 8
+   },
+   {
+    "a": "San",
+    "b": "Steve",
+    "w": 7
+   },
+   {
+    "a": "Francisco",
+    "b": "Steve",
+    "w": 7
+   },
+   {
+    "a": "Sonja",
+    "b": "Steve",
+    "w": 7
+   },
+   {
+    "a": "Brown",
+    "b": "Rick",
+    "w": 6
+   },
+   {
+    "a": "America",
+    "b": "Wiener",
+    "w": 6
+   },
+   {
+    "a": "Lafayette",
+    "b": "Wiener",
+    "w": 6
+   },
+   {
+    "a": "America",
+    "b": "Brown",
+    "w": 5
+   },
+   {
+    "a": "Brown",
+    "b": "Sonja",
+    "w": 5
+   },
+   {
+    "a": "California",
+    "b": "Steve",
+    "w": 5
+   },
+   {
+    "a": "America",
+    "b": "Scott",
+    "w": 5
+   },
+   {
+    "a": "Brown",
+    "b": "Steve",
+    "w": 4
+   },
+   {
+    "a": "Lafayette",
+    "b": "Laura",
+    "w": 4
+   },
+   {
+    "a": "Lafayette",
+    "b": "Scott",
+    "w": 4
+   },
+   {
+    "a": "Steve",
+    "b": "Wiener",
+    "w": 3
+   },
+   {
+    "a": "Scott",
+    "b": "Steve",
+    "w": 3
+   }
+  ],
+  "slices": 10,
+  "method": "The most-named proper nouns in HathiTrust's per-page word counts (can include places). Two are linked when named on the same page 3+ times. Columns are tenths of the book."
+ }
+}

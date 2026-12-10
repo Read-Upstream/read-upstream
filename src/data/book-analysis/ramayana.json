@@ -1,0 +1,841 @@
+{
+ "slug": "ramayana",
+ "source": {
+  "name": "HathiTrust",
+  "id": "mdp.39015005349652",
+  "title": "The Ramayana, epic of Rama, prince of India.",
+  "url": "https://babel.hathitrust.org/cgi/pt?id=mdp.39015005349652",
+  "edition": "1944"
+ },
+ "method": "word-counts",
+ "auto": true,
+ "role": "page",
+ "label": null,
+ "words": 52361,
+ "sentences": 1374,
+ "pages": 186,
+ "hours_silent": 3.5,
+ "hours_aloud": 5.8,
+ "difficulty": {
+  "fk_grade": 15.8,
+  "words_per_sentence": 38.1,
+  "median_sentence": null,
+  "long_sentence_share": null,
+  "syllables_per_word": 1.4
+ },
+ "dialogue_share": null,
+ "generated": "2026-12-10",
+ "vocabulary": {
+  "unique_words": 5526,
+  "ttr_1000": 0.455,
+  "rare_share": 0.0983,
+  "distinctive": [
+   {
+    "w": "ratha",
+    "n": 78
+   },
+   {
+    "w": "plighted",
+    "n": 15
+   },
+   {
+    "w": "pathless",
+    "n": 22
+   },
+   {
+    "w": "darksome",
+    "n": 29
+   },
+   {
+    "w": "sorrowing",
+    "n": 16
+   },
+   {
+    "w": "spake",
+    "n": 108
+   },
+   {
+    "w": "tuskers",
+    "n": 10
+   },
+   {
+    "w": "coursers",
+    "n": 12
+   },
+   {
+    "w": "girt",
+    "n": 19
+   },
+   {
+    "w": "anchorite",
+    "n": 9
+   },
+   {
+    "w": "obeisance",
+    "n": 23
+   },
+   {
+    "w": "changeless",
+    "n": 9
+   },
+   {
+    "w": "kusa",
+    "n": 13
+   },
+   {
+    "w": "limpid",
+    "n": 14
+   },
+   {
+    "w": "beauteous",
+    "n": 17
+   },
+   {
+    "w": "tusker",
+    "n": 10
+   },
+   {
+    "w": "impious",
+    "n": 16
+   },
+   {
+    "w": "pealing",
+    "n": 9
+   },
+   {
+    "w": "blest",
+    "n": 16
+   },
+   {
+    "w": "vainly",
+    "n": 25
+   },
+   {
+    "w": "heedless",
+    "n": 14
+   },
+   {
+    "w": "karna",
+    "n": 33
+   },
+   {
+    "w": "bharata",
+    "n": 12
+   },
+   {
+    "w": "steeds",
+    "n": 12
+   }
+  ],
+  "words_to_know": [
+   {
+    "w": "spake",
+    "n": 108
+   },
+   {
+    "w": "bosom",
+    "n": 78
+   },
+   {
+    "w": "hermit",
+    "n": 55
+   },
+   {
+    "w": "gallant",
+    "n": 55
+   },
+   {
+    "w": "consort",
+    "n": 52
+   },
+   {
+    "w": "valour",
+    "n": 41
+   },
+   {
+    "w": "peerless",
+    "n": 41
+   },
+   {
+    "w": "warlike",
+    "n": 36
+   },
+   {
+    "w": "karna",
+    "n": 33
+   },
+   {
+    "w": "chariot",
+    "n": 31
+   },
+   {
+    "w": "rishi",
+    "n": 27
+   },
+   {
+    "w": "feeble",
+    "n": 26
+   },
+   {
+    "w": "vainly",
+    "n": 25
+   },
+   {
+    "w": "stately",
+    "n": 25
+   },
+   {
+    "w": "wedded",
+    "n": 24
+   },
+   {
+    "w": "saintly",
+    "n": 23
+   },
+   {
+    "w": "obeisance",
+    "n": 23
+   },
+   {
+    "w": "fragrant",
+    "n": 23
+   },
+   {
+    "w": "monarchs",
+    "n": 22
+   },
+   {
+    "w": "lustre",
+    "n": 22
+   },
+   {
+    "w": "dauntless",
+    "n": 21
+   },
+   {
+    "w": "hermits",
+    "n": 20
+   },
+   {
+    "w": "princely",
+    "n": 19
+   },
+   {
+    "w": "courtiers",
+    "n": 17
+   },
+   {
+    "w": "beauteous",
+    "n": 17
+   },
+   {
+    "w": "splendour",
+    "n": 16
+   },
+   {
+    "w": "penance",
+    "n": 16
+   },
+   {
+    "w": "mansions",
+    "n": 16
+   },
+   {
+    "w": "impious",
+    "n": 16
+   },
+   {
+    "w": "hermitage",
+    "n": 16
+   }
+  ]
+ },
+ "arc": {
+  "points": [
+   1.237,
+   1.343,
+   1.438,
+   1.503,
+   1.584,
+   1.704,
+   1.771,
+   1.784,
+   1.727,
+   1.599,
+   1.397,
+   1.148,
+   0.899,
+   0.603,
+   0.369,
+   0.182,
+   0.032,
+   -0.061,
+   -0.092,
+   -0.051,
+   0.047,
+   0.174,
+   0.304,
+   0.36,
+   0.345,
+   0.304,
+   0.278,
+   0.248,
+   0.19,
+   0.084,
+   -0.092,
+   -0.239,
+   -0.285,
+   -0.222,
+   -0.094,
+   0.013,
+   0.124,
+   0.231,
+   0.362,
+   0.555,
+   0.701,
+   0.77,
+   0.73,
+   0.628,
+   0.554,
+   0.439,
+   0.304,
+   0.178,
+   0.02,
+   -0.106,
+   -0.223,
+   -0.242,
+   -0.233,
+   -0.257,
+   -0.245,
+   -0.181,
+   -0.142,
+   -0.079,
+   -0.016,
+   0.022,
+   -0.016,
+   -0.089,
+   -0.205,
+   -0.364,
+   -0.591,
+   -0.82,
+   -1.085,
+   -1.36,
+   -1.583,
+   -1.78,
+   -1.965,
+   -2.095,
+   -2.175,
+   -2.204,
+   -2.224,
+   -2.207,
+   -2.156,
+   -2.077,
+   -1.949,
+   -1.771,
+   -1.555,
+   -1.316,
+   -1.061,
+   -0.783,
+   -0.471,
+   -0.175,
+   0.04,
+   0.197,
+   0.327,
+   0.43,
+   0.498,
+   0.566,
+   0.646,
+   0.661,
+   0.68,
+   0.797,
+   0.854,
+   0.918,
+   0.977,
+   1.054
+  ],
+  "chapter_marks": [],
+  "method": "VADER word sentiment on each page's word counts (no text), 100 equal slices, smoothed, z-scored"
+ },
+ "cast": {
+  "nodes": [
+   {
+    "id": "Rama",
+    "mentions": 594,
+    "first_chapter": 1,
+    "by_chapter": [
+     46,
+     78,
+     73,
+     56,
+     50,
+     63,
+     57,
+     49,
+     78,
+     44
+    ]
+   },
+   {
+    "id": "Sita",
+    "mentions": 276,
+    "first_chapter": 1,
+    "by_chapter": [
+     22,
+     4,
+     47,
+     15,
+     45,
+     24,
+     44,
+     16,
+     33,
+     26
+    ]
+   },
+   {
+    "id": "Lakshman",
+    "mentions": 170,
+    "first_chapter": 1,
+    "by_chapter": [
+     10,
+     4,
+     32,
+     9,
+     31,
+     13,
+     3,
+     46,
+     17,
+     5
+    ]
+   },
+   {
+    "id": "Ravan",
+    "mentions": 136,
+    "first_chapter": 5,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     0,
+     4,
+     20,
+     30,
+     49,
+     29,
+     4
+    ]
+   },
+   {
+    "id": "Bharat",
+    "mentions": 94,
+    "first_chapter": 1,
+    "by_chapter": [
+     9,
+     28,
+     7,
+     26,
+     6,
+     2,
+     3,
+     0,
+     11,
+     2
+    ]
+   },
+   {
+    "id": "Dasa",
+    "mentions": 78,
+    "first_chapter": 1,
+    "by_chapter": [
+     32,
+     12,
+     8,
+     15,
+     3,
+     3,
+     3,
+     0,
+     0,
+     2
+    ]
+   },
+   {
+    "id": "Ayodhya",
+    "mentions": 64,
+    "first_chapter": 1,
+    "by_chapter": [
+     13,
+     4,
+     8,
+     14,
+     4,
+     3,
+     2,
+     1,
+     13,
+     2
+    ]
+   },
+   {
+    "id": "Sugriva",
+    "mentions": 63,
+    "first_chapter": 6,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     37,
+     15,
+     8,
+     3,
+     0
+    ]
+   },
+   {
+    "id": "Raksha",
+    "mentions": 58,
+    "first_chapter": 5,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     0,
+     10,
+     8,
+     9,
+     30,
+     1,
+     0
+    ]
+   },
+   {
+    "id": "India",
+    "mentions": 54,
+    "first_chapter": 1,
+    "by_chapter": [
+     6,
+     0,
+     2,
+     1,
+     4,
+     1,
+     2,
+     2,
+     5,
+     31
+    ]
+   },
+   {
+    "id": "Kaikeyi",
+    "mentions": 50,
+    "first_chapter": 1,
+    "by_chapter": [
+     4,
+     33,
+     4,
+     5,
+     2,
+     2,
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "id": "Lanka",
+    "mentions": 48,
+    "first_chapter": 5,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     0,
+     1,
+     3,
+     18,
+     21,
+     5,
+     0
+    ]
+   }
+  ],
+  "edges": [
+   {
+    "a": "Rama",
+    "b": "Sita",
+    "w": 88
+   },
+   {
+    "a": "Lakshman",
+    "b": "Rama",
+    "w": 72
+   },
+   {
+    "a": "Lakshman",
+    "b": "Sita",
+    "w": 50
+   },
+   {
+    "a": "Ayodhya",
+    "b": "Rama",
+    "w": 43
+   },
+   {
+    "a": "Dasa",
+    "b": "Rama",
+    "w": 38
+   },
+   {
+    "a": "Rama",
+    "b": "Ravan",
+    "w": 38
+   },
+   {
+    "a": "Bharat",
+    "b": "Rama",
+    "w": 35
+   },
+   {
+    "a": "Ayodhya",
+    "b": "Sita",
+    "w": 29
+   },
+   {
+    "a": "Ravan",
+    "b": "Sita",
+    "w": 28
+   },
+   {
+    "a": "Raksha",
+    "b": "Rama",
+    "w": 27
+   },
+   {
+    "a": "Ayodhya",
+    "b": "Dasa",
+    "w": 26
+   },
+   {
+    "a": "Lanka",
+    "b": "Rama",
+    "w": 23
+   },
+   {
+    "a": "Kaikeyi",
+    "b": "Rama",
+    "w": 22
+   },
+   {
+    "a": "Ayodhya",
+    "b": "Lakshman",
+    "w": 22
+   },
+   {
+    "a": "Raksha",
+    "b": "Ravan",
+    "w": 22
+   },
+   {
+    "a": "Lanka",
+    "b": "Ravan",
+    "w": 21
+   },
+   {
+    "a": "Rama",
+    "b": "Sugriva",
+    "w": 21
+   },
+   {
+    "a": "India",
+    "b": "Rama",
+    "w": 20
+   },
+   {
+    "a": "Dasa",
+    "b": "Sita",
+    "w": 19
+   },
+   {
+    "a": "Ayodhya",
+    "b": "Bharat",
+    "w": 19
+   },
+   {
+    "a": "Bharat",
+    "b": "Kaikeyi",
+    "w": 19
+   },
+   {
+    "a": "Lakshman",
+    "b": "Ravan",
+    "w": 19
+   },
+   {
+    "a": "Lakshman",
+    "b": "Raksha",
+    "w": 19
+   },
+   {
+    "a": "Bharat",
+    "b": "Lakshman",
+    "w": 18
+   },
+   {
+    "a": "Raksha",
+    "b": "Sita",
+    "w": 18
+   },
+   {
+    "a": "Bharat",
+    "b": "Sita",
+    "w": 17
+   },
+   {
+    "a": "Lanka",
+    "b": "Sita",
+    "w": 16
+   },
+   {
+    "a": "Dasa",
+    "b": "Lakshman",
+    "w": 15
+   },
+   {
+    "a": "India",
+    "b": "Sita",
+    "w": 14
+   },
+   {
+    "a": "Bharat",
+    "b": "Dasa",
+    "w": 14
+   },
+   {
+    "a": "Lakshman",
+    "b": "Lanka",
+    "w": 14
+   },
+   {
+    "a": "Lanka",
+    "b": "Raksha",
+    "w": 14
+   },
+   {
+    "a": "Dasa",
+    "b": "Kaikeyi",
+    "w": 13
+   },
+   {
+    "a": "Ravan",
+    "b": "Sugriva",
+    "w": 11
+   },
+   {
+    "a": "Lakshman",
+    "b": "Sugriva",
+    "w": 10
+   },
+   {
+    "a": "Kaikeyi",
+    "b": "Lakshman",
+    "w": 9
+   },
+   {
+    "a": "Sita",
+    "b": "Sugriva",
+    "w": 9
+   },
+   {
+    "a": "Ayodhya",
+    "b": "Kaikeyi",
+    "w": 8
+   },
+   {
+    "a": "Ayodhya",
+    "b": "India",
+    "w": 7
+   },
+   {
+    "a": "Kaikeyi",
+    "b": "Sita",
+    "w": 7
+   },
+   {
+    "a": "India",
+    "b": "Lakshman",
+    "w": 7
+   },
+   {
+    "a": "India",
+    "b": "Ravan",
+    "w": 7
+   },
+   {
+    "a": "Ayodhya",
+    "b": "Ravan",
+    "w": 7
+   },
+   {
+    "a": "Raksha",
+    "b": "Sugriva",
+    "w": 7
+   },
+   {
+    "a": "Lanka",
+    "b": "Sugriva",
+    "w": 6
+   },
+   {
+    "a": "Ayodhya",
+    "b": "Sugriva",
+    "w": 5
+   },
+   {
+    "a": "Ayodhya",
+    "b": "Raksha",
+    "w": 4
+   },
+   {
+    "a": "Bharat",
+    "b": "Ravan",
+    "w": 4
+   },
+   {
+    "a": "Bharat",
+    "b": "Sugriva",
+    "w": 4
+   },
+   {
+    "a": "Dasa",
+    "b": "India",
+    "w": 3
+   },
+   {
+    "a": "Bharat",
+    "b": "India",
+    "w": 3
+   },
+   {
+    "a": "India",
+    "b": "Raksha",
+    "w": 3
+   },
+   {
+    "a": "Dasa",
+    "b": "Raksha",
+    "w": 3
+   },
+   {
+    "a": "Ayodhya",
+    "b": "Lanka",
+    "w": 3
+   }
+  ],
+  "slices": 10,
+  "method": "The most-named proper nouns in HathiTrust's per-page word counts (can include places). Two are linked when named on the same page 3+ times. Columns are tenths of the book."
+ }
+}

@@ -1,0 +1,746 @@
+{
+ "slug": "a-year-down-yonder",
+ "source": {
+  "name": "HathiTrust",
+  "id": "mdp.39015049998613",
+  "title": "A year down yonder /",
+  "url": "https://babel.hathitrust.org/cgi/pt?id=mdp.39015049998613",
+  "edition": "2000"
+ },
+ "method": "word-counts",
+ "auto": true,
+ "role": "page",
+ "label": null,
+ "words": 30938,
+ "sentences": 3197,
+ "pages": 151,
+ "hours_silent": 2.1,
+ "hours_aloud": 3.4,
+ "difficulty": {
+  "fk_grade": 3.2,
+  "words_per_sentence": 9.7,
+  "median_sentence": null,
+  "long_sentence_share": null,
+  "syllables_per_word": 1.28
+ },
+ "dialogue_share": null,
+ "generated": "2026-12-10",
+ "vocabulary": {
+  "unique_words": 4280,
+  "ttr_1000": 0.424,
+  "rare_share": 0.0392,
+  "distinctive": [
+   {
+    "w": "burgoo",
+    "n": 13
+   },
+   {
+    "w": "pecans",
+    "n": 12
+   },
+   {
+    "w": "toothpick",
+    "n": 9
+   },
+   {
+    "w": "pecan",
+    "n": 11
+   },
+   {
+    "w": "tarts",
+    "n": 11
+   },
+   {
+    "w": "manger",
+    "n": 9
+   },
+   {
+    "w": "apron",
+    "n": 16
+   },
+   {
+    "w": "privy",
+    "n": 16
+   },
+   {
+    "w": "porch",
+    "n": 34
+   },
+   {
+    "w": "nodded",
+    "n": 10
+   },
+   {
+    "w": "attic",
+    "n": 14
+   },
+   {
+    "w": "leaned",
+    "n": 8
+   },
+   {
+    "w": "pies",
+    "n": 11
+   },
+   {
+    "w": "valentine",
+    "n": 17
+   },
+   {
+    "w": "waved",
+    "n": 10
+   },
+   {
+    "w": "stove",
+    "n": 14
+   },
+   {
+    "w": "stared",
+    "n": 8
+   },
+   {
+    "w": "dime",
+    "n": 8
+   },
+   {
+    "w": "glue",
+    "n": 11
+   },
+   {
+    "w": "supper",
+    "n": 9
+   },
+   {
+    "w": "barn",
+    "n": 14
+   },
+   {
+    "w": "tractor",
+    "n": 8
+   },
+   {
+    "w": "stood",
+    "n": 44
+   },
+   {
+    "w": "upstairs",
+    "n": 8
+   }
+  ],
+  "words_to_know": [
+   {
+    "w": "pecans",
+    "n": 12
+   },
+   {
+    "w": "tarts",
+    "n": 11
+   },
+   {
+    "w": "pecan",
+    "n": 11
+   },
+   {
+    "w": "toothpick",
+    "n": 9
+   },
+   {
+    "w": "manger",
+    "n": 9
+   },
+   {
+    "w": "valentines",
+    "n": 7
+   },
+   {
+    "w": "spectacles",
+    "n": 7
+   },
+   {
+    "w": "pumpkins",
+    "n": 7
+   },
+   {
+    "w": "murmured",
+    "n": 6
+   },
+   {
+    "w": "shepherds",
+    "n": 5
+   },
+   {
+    "w": "muttered",
+    "n": 5
+   },
+   {
+    "w": "hamper",
+    "n": 5
+   },
+   {
+    "w": "boomed",
+    "n": 5
+   },
+   {
+    "w": "wicker",
+    "n": 4
+   },
+   {
+    "w": "twine",
+    "n": 4
+   },
+   {
+    "w": "sighed",
+    "n": 4
+   },
+   {
+    "w": "overalls",
+    "n": 4
+   },
+   {
+    "w": "inquired",
+    "n": 4
+   },
+   {
+    "w": "hulls",
+    "n": 4
+   },
+   {
+    "w": "hollered",
+    "n": 4
+   },
+   {
+    "w": "crowbar",
+    "n": 4
+   },
+   {
+    "w": "clutched",
+    "n": 4
+   },
+   {
+    "w": "blinked",
+    "n": 4
+   },
+   {
+    "w": "bathrobe",
+    "n": 4
+   },
+   {
+    "w": "baling",
+    "n": 4
+   },
+   {
+    "w": "turkeys",
+    "n": 3
+   },
+   {
+    "w": "trudged",
+    "n": 3
+   },
+   {
+    "w": "tornadoes",
+    "n": 3
+   },
+   {
+    "w": "thumping",
+    "n": 3
+   },
+   {
+    "w": "thumped",
+    "n": 3
+   }
+  ]
+ },
+ "arc": {
+  "points": [
+   0.305,
+   0.233,
+   0.189,
+   0.197,
+   0.07,
+   -0.101,
+   -0.223,
+   -0.349,
+   -0.45,
+   -0.564,
+   -0.599,
+   -0.712,
+   -0.889,
+   -0.877,
+   -0.864,
+   -0.859,
+   -0.885,
+   -0.927,
+   -0.899,
+   -0.908,
+   -0.853,
+   -0.762,
+   -0.647,
+   -0.554,
+   -0.442,
+   -0.326,
+   -0.279,
+   -0.354,
+   -0.472,
+   -0.557,
+   -0.645,
+   -0.894,
+   -1.133,
+   -1.314,
+   -1.421,
+   -1.369,
+   -1.285,
+   -1.193,
+   -1.103,
+   -1.026,
+   -0.945,
+   -0.819,
+   -0.788,
+   -0.862,
+   -1.015,
+   -1.072,
+   -1.042,
+   -1.07,
+   -1.071,
+   -0.859,
+   -0.686,
+   -0.46,
+   -0.108,
+   0.235,
+   0.475,
+   0.65,
+   0.88,
+   1.12,
+   1.22,
+   1.327,
+   1.4,
+   1.373,
+   1.299,
+   1.231,
+   1.158,
+   1.052,
+   0.862,
+   0.591,
+   0.29,
+   -0.023,
+   -0.294,
+   -0.449,
+   -0.546,
+   -0.612,
+   -0.633,
+   -0.62,
+   -0.482,
+   -0.34,
+   -0.155,
+   0.076,
+   0.232,
+   0.35,
+   0.429,
+   0.448,
+   0.532,
+   0.593,
+   0.716,
+   0.843,
+   0.846,
+   0.842,
+   0.914,
+   1.104,
+   1.39,
+   1.657,
+   1.932,
+   2.175,
+   2.261,
+   2.453,
+   2.732,
+   3.004
+  ],
+  "chapter_marks": [],
+  "method": "VADER word sentiment on each page's word counts (no text), 100 equal slices, smoothed, z-scored"
+ },
+ "cast": {
+  "nodes": [
+   {
+    "id": "Grandma",
+    "mentions": 443,
+    "first_chapter": 1,
+    "by_chapter": [
+     40,
+     62,
+     57,
+     47,
+     44,
+     41,
+     28,
+     38,
+     41,
+     45
+    ]
+   },
+   {
+    "id": "Butler",
+    "mentions": 54,
+    "first_chapter": 1,
+    "by_chapter": [
+     10,
+     2,
+     2,
+     0,
+     9,
+     6,
+     7,
+     1,
+     15,
+     2
+    ]
+   },
+   {
+    "id": "Mildred",
+    "mentions": 46,
+    "first_chapter": 1,
+    "by_chapter": [
+     15,
+     29,
+     0,
+     1,
+     0,
+     1,
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "id": "Royce",
+    "mentions": 45,
+    "first_chapter": 7,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     10,
+     10,
+     20,
+     5
+    ]
+   },
+   {
+    "id": "Weidenbach",
+    "mentions": 41,
+    "first_chapter": 1,
+    "by_chapter": [
+     1,
+     0,
+     0,
+     5,
+     1,
+     13,
+     16,
+     5,
+     0,
+     0
+    ]
+   },
+   {
+    "id": "Rae",
+    "mentions": 41,
+    "first_chapter": 1,
+    "by_chapter": [
+     5,
+     1,
+     2,
+     0,
+     5,
+     5,
+     20,
+     0,
+     2,
+     1
+    ]
+   },
+   {
+    "id": "Ina",
+    "mentions": 41,
+    "first_chapter": 1,
+    "by_chapter": [
+     5,
+     1,
+     2,
+     0,
+     5,
+     5,
+     20,
+     0,
+     2,
+     1
+    ]
+   },
+   {
+    "id": "Bootsie",
+    "mentions": 39,
+    "first_chapter": 1,
+    "by_chapter": [
+     8,
+     15,
+     1,
+     0,
+     0,
+     0,
+     0,
+     10,
+     3,
+     2
+    ]
+   },
+   {
+    "id": "Carleen",
+    "mentions": 38,
+    "first_chapter": 3,
+    "by_chapter": [
+     0,
+     0,
+     3,
+     0,
+     5,
+     10,
+     12,
+     3,
+     2,
+     3
+    ]
+   },
+   {
+    "id": "Dowdel",
+    "mentions": 35,
+    "first_chapter": 1,
+    "by_chapter": [
+     6,
+     1,
+     6,
+     6,
+     2,
+     2,
+     6,
+     2,
+     2,
+     2
+    ]
+   },
+   {
+    "id": "Chicago",
+    "mentions": 33,
+    "first_chapter": 1,
+    "by_chapter": [
+     15,
+     1,
+     1,
+     2,
+     1,
+     1,
+     0,
+     2,
+     4,
+     6
+    ]
+   },
+   {
+    "id": "Wilcox",
+    "mentions": 26,
+    "first_chapter": 3,
+    "by_chapter": [
+     0,
+     0,
+     3,
+     0,
+     0,
+     0,
+     6,
+     7,
+     0,
+     10
+    ]
+   }
+  ],
+  "edges": [
+   {
+    "a": "Dowdel",
+    "b": "Grandma",
+    "w": 26
+   },
+   {
+    "a": "Ina",
+    "b": "Rae",
+    "w": 21
+   },
+   {
+    "a": "Chicago",
+    "b": "Grandma",
+    "w": 19
+   },
+   {
+    "a": "Butler",
+    "b": "Grandma",
+    "w": 19
+   },
+   {
+    "a": "Carleen",
+    "b": "Grandma",
+    "w": 19
+   },
+   {
+    "a": "Bootsie",
+    "b": "Grandma",
+    "w": 18
+   },
+   {
+    "a": "Grandma",
+    "b": "Weidenbach",
+    "w": 17
+   },
+   {
+    "a": "Grandma",
+    "b": "Rae",
+    "w": 14
+   },
+   {
+    "a": "Grandma",
+    "b": "Ina",
+    "w": 14
+   },
+   {
+    "a": "Butler",
+    "b": "Rae",
+    "w": 12
+   },
+   {
+    "a": "Butler",
+    "b": "Ina",
+    "w": 12
+   },
+   {
+    "a": "Carleen",
+    "b": "Rae",
+    "w": 11
+   },
+   {
+    "a": "Carleen",
+    "b": "Ina",
+    "w": 11
+   },
+   {
+    "a": "Butler",
+    "b": "Carleen",
+    "w": 11
+   },
+   {
+    "a": "Grandma",
+    "b": "Royce",
+    "w": 11
+   },
+   {
+    "a": "Grandma",
+    "b": "Mildred",
+    "w": 10
+   },
+   {
+    "a": "Carleen",
+    "b": "Royce",
+    "w": 10
+   },
+   {
+    "a": "Grandma",
+    "b": "Wilcox",
+    "w": 9
+   },
+   {
+    "a": "Chicago",
+    "b": "Dowdel",
+    "w": 7
+   },
+   {
+    "a": "Butler",
+    "b": "Chicago",
+    "w": 6
+   },
+   {
+    "a": "Butler",
+    "b": "Dowdel",
+    "w": 5
+   },
+   {
+    "a": "Butler",
+    "b": "Mildred",
+    "w": 5
+   },
+   {
+    "a": "Dowdel",
+    "b": "Weidenbach",
+    "w": 5
+   },
+   {
+    "a": "Butler",
+    "b": "Royce",
+    "w": 5
+   },
+   {
+    "a": "Mildred",
+    "b": "Rae",
+    "w": 4
+   },
+   {
+    "a": "Ina",
+    "b": "Mildred",
+    "w": 4
+   },
+   {
+    "a": "Carleen",
+    "b": "Chicago",
+    "w": 4
+   },
+   {
+    "a": "Rae",
+    "b": "Royce",
+    "w": 4
+   },
+   {
+    "a": "Ina",
+    "b": "Royce",
+    "w": 4
+   },
+   {
+    "a": "Chicago",
+    "b": "Mildred",
+    "w": 3
+   },
+   {
+    "a": "Chicago",
+    "b": "Rae",
+    "w": 3
+   },
+   {
+    "a": "Chicago",
+    "b": "Ina",
+    "w": 3
+   },
+   {
+    "a": "Carleen",
+    "b": "Weidenbach",
+    "w": 3
+   },
+   {
+    "a": "Weidenbach",
+    "b": "Wilcox",
+    "w": 3
+   },
+   {
+    "a": "Chicago",
+    "b": "Royce",
+    "w": 3
+   }
+  ],
+  "slices": 10,
+  "method": "The most-named proper nouns in HathiTrust's per-page word counts (can include places). Two are linked when named on the same page 3+ times. Columns are tenths of the book."
+ }
+}

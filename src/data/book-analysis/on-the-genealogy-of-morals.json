@@ -1,0 +1,811 @@
+{
+ "slug": "on-the-genealogy-of-morals",
+ "source": {
+  "name": "HathiTrust",
+  "id": "mdp.39076005295923",
+  "title": "On the genealogy of morals.",
+  "url": "https://babel.hathitrust.org/cgi/pt?id=mdp.39076005295923",
+  "edition": "1967"
+ },
+ "method": "word-counts",
+ "auto": true,
+ "role": "page",
+ "label": null,
+ "words": 122374,
+ "sentences": 4598,
+ "pages": 370,
+ "hours_silent": 8.2,
+ "hours_aloud": 13.6,
+ "difficulty": {
+  "fk_grade": 12.9,
+  "words_per_sentence": 26.6,
+  "median_sentence": null,
+  "long_sentence_share": null,
+  "syllables_per_word": 1.54
+ },
+ "dialogue_share": null,
+ "generated": "2026-12-10",
+ "vocabulary": {
+  "unique_words": 11183,
+  "ttr_1000": 0.446,
+  "rare_share": 0.0476,
+  "distinctive": [
+   {
+    "w": "ressentiment",
+    "n": 64
+   },
+   {
+    "w": "immoralist",
+    "n": 13
+   },
+   {
+    "w": "vengefulness",
+    "n": 17
+   },
+   {
+    "w": "dithyramb",
+    "n": 8
+   },
+   {
+    "w": "uncleanliness",
+    "n": 11
+   },
+   {
+    "w": "ascetic",
+    "n": 119
+   },
+   {
+    "w": "fati",
+    "n": 13
+   },
+   {
+    "w": "presupposition",
+    "n": 17
+   },
+   {
+    "w": "overman",
+    "n": 12
+   },
+   {
+    "w": "revaluation",
+    "n": 25
+   },
+   {
+    "w": "mendacious",
+    "n": 9
+   },
+   {
+    "w": "egoistic",
+    "n": 10
+   },
+   {
+    "w": "aphorisms",
+    "n": 15
+   },
+   {
+    "w": "nobler",
+    "n": 12
+   },
+   {
+    "w": "asceticism",
+    "n": 14
+   },
+   {
+    "w": "fatalism",
+    "n": 11
+   },
+   {
+    "w": "cheerfulness",
+    "n": 9
+   },
+   {
+    "w": "rancor",
+    "n": 14
+   },
+   {
+    "w": "aphorism",
+    "n": 13
+   },
+   {
+    "w": "idealists",
+    "n": 10
+   },
+   {
+    "w": "mores",
+    "n": 23
+   },
+   {
+    "w": "pathos",
+    "n": 23
+   },
+   {
+    "w": "forgetfulness",
+    "n": 12
+   },
+   {
+    "w": "presupposes",
+    "n": 9
+   }
+  ],
+  "words_to_know": [
+   {
+    "w": "ascetic",
+    "n": 119
+   },
+   {
+    "w": "hitherto",
+    "n": 40
+   },
+   {
+    "w": "creditor",
+    "n": 27
+   },
+   {
+    "w": "antithesis",
+    "n": 27
+   },
+   {
+    "w": "revaluation",
+    "n": 25
+   },
+   {
+    "w": "pathos",
+    "n": 23
+   },
+   {
+    "w": "mores",
+    "n": 23
+   },
+   {
+    "w": "idealism",
+    "n": 22
+   },
+   {
+    "w": "nothingness",
+    "n": 21
+   },
+   {
+    "w": "millennia",
+    "n": 21
+   },
+   {
+    "w": "decadence",
+    "n": 21
+   },
+   {
+    "w": "priestly",
+    "n": 20
+   },
+   {
+    "w": "mistrust",
+    "n": 19
+   },
+   {
+    "w": "sensuality",
+    "n": 17
+   },
+   {
+    "w": "presupposition",
+    "n": 17
+   },
+   {
+    "w": "henceforth",
+    "n": 17
+   },
+   {
+    "w": "prudence",
+    "n": 16
+   },
+   {
+    "w": "decadent",
+    "n": 16
+   },
+   {
+    "w": "footnote",
+    "n": 15
+   },
+   {
+    "w": "debtor",
+    "n": 15
+   },
+   {
+    "w": "aphorisms",
+    "n": 15
+   },
+   {
+    "w": "reverence",
+    "n": 14
+   },
+   {
+    "w": "rancor",
+    "n": 14
+   },
+   {
+    "w": "asceticism",
+    "n": 14
+   },
+   {
+    "w": "instinctive",
+    "n": 13
+   },
+   {
+    "w": "aphorism",
+    "n": 13
+   },
+   {
+    "w": "subterranean",
+    "n": 12
+   },
+   {
+    "w": "overman",
+    "n": 12
+   },
+   {
+    "w": "nobler",
+    "n": 12
+   },
+   {
+    "w": "nihilism",
+    "n": 12
+   }
+  ]
+ },
+ "arc": {
+  "points": [
+   0.863,
+   0.86,
+   0.816,
+   0.774,
+   0.696,
+   0.724,
+   0.632,
+   0.51,
+   0.359,
+   0.229,
+   0.1,
+   -0.037,
+   -0.142,
+   -0.195,
+   -0.393,
+   -0.563,
+   -0.836,
+   -1.176,
+   -1.519,
+   -1.856,
+   -2.057,
+   -2.271,
+   -2.438,
+   -2.389,
+   -2.215,
+   -1.93,
+   -1.513,
+   -1.096,
+   -0.651,
+   -0.402,
+   -0.219,
+   -0.119,
+   -0.173,
+   -0.428,
+   -0.684,
+   -0.968,
+   -1.156,
+   -1.296,
+   -1.263,
+   -1.112,
+   -0.957,
+   -0.792,
+   -0.434,
+   -0.048,
+   0.21,
+   0.301,
+   0.283,
+   0.18,
+   0.023,
+   -0.127,
+   -0.243,
+   -0.475,
+   -0.743,
+   -0.833,
+   -0.802,
+   -0.671,
+   -0.562,
+   -0.494,
+   -0.404,
+   -0.293,
+   -0.079,
+   0.138,
+   0.316,
+   0.445,
+   0.436,
+   0.548,
+   0.746,
+   0.999,
+   1.187,
+   1.25,
+   1.305,
+   1.313,
+   1.32,
+   1.433,
+   1.471,
+   1.474,
+   1.382,
+   1.356,
+   1.423,
+   1.471,
+   1.464,
+   1.528,
+   1.569,
+   1.512,
+   1.381,
+   1.27,
+   1.096,
+   0.861,
+   0.647,
+   0.489,
+   0.256,
+   0.035,
+   -0.067,
+   -0.132,
+   -0.147,
+   -0.106,
+   -0.089,
+   -0.073,
+   -0.042,
+   0.029
+  ],
+  "chapter_marks": [],
+  "method": "VADER word sentiment on each page's word counts (no text), 100 equal slices, smoothed, z-scored"
+ },
+ "cast": {
+  "nodes": [
+   {
+    "id": "Nietzsche",
+    "mentions": 549,
+    "first_chapter": 1,
+    "by_chapter": [
+     91,
+     28,
+     14,
+     15,
+     44,
+     81,
+     71,
+     77,
+     58,
+     70
+    ]
+   },
+   {
+    "id": "Wagner",
+    "mentions": 153,
+    "first_chapter": 1,
+    "by_chapter": [
+     3,
+     0,
+     15,
+     2,
+     1,
+     9,
+     32,
+     39,
+     30,
+     22
+    ]
+   },
+   {
+    "id": "Zarathustra",
+    "mentions": 146,
+    "first_chapter": 1,
+    "by_chapter": [
+     4,
+     2,
+     4,
+     2,
+     0,
+     6,
+     25,
+     18,
+     48,
+     37
+    ]
+   },
+   {
+    "id": "Ecce",
+    "mentions": 78,
+    "first_chapter": 1,
+    "by_chapter": [
+     8,
+     0,
+     1,
+     0,
+     1,
+     26,
+     17,
+     7,
+     6,
+     12
+    ]
+   },
+   {
+    "id": "Homo",
+    "mentions": 73,
+    "first_chapter": 1,
+    "by_chapter": [
+     8,
+     0,
+     1,
+     0,
+     1,
+     26,
+     13,
+     7,
+     6,
+     11
+    ]
+   },
+   {
+    "id": "Schopenhauer",
+    "mentions": 57,
+    "first_chapter": 1,
+    "by_chapter": [
+     2,
+     0,
+     6,
+     17,
+     6,
+     2,
+     1,
+     17,
+     1,
+     5
+    ]
+   },
+   {
+    "id": "Christianity",
+    "mentions": 41,
+    "first_chapter": 1,
+    "by_chapter": [
+     5,
+     1,
+     4,
+     2,
+     3,
+     3,
+     6,
+     5,
+     4,
+     8
+    ]
+   },
+   {
+    "id": "Friedrich",
+    "mentions": 40,
+    "first_chapter": 1,
+    "by_chapter": [
+     1,
+     0,
+     1,
+     2,
+     0,
+     4,
+     3,
+     5,
+     12,
+     12
+    ]
+   },
+   {
+    "id": "Europe",
+    "mentions": 34,
+    "first_chapter": 1,
+    "by_chapter": [
+     3,
+     6,
+     3,
+     1,
+     7,
+     1,
+     2,
+     1,
+     2,
+     8
+    ]
+   },
+   {
+    "id": "Germany",
+    "mentions": 34,
+    "first_chapter": 1,
+    "by_chapter": [
+     2,
+     0,
+     1,
+     2,
+     4,
+     2,
+     7,
+     4,
+     7,
+     5
+    ]
+   },
+   {
+    "id": "Podach",
+    "mentions": 34,
+    "first_chapter": 4,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     1,
+     0,
+     4,
+     9,
+     3,
+     8,
+     9
+    ]
+   },
+   {
+    "id": "Kant",
+    "mentions": 31,
+    "first_chapter": 1,
+    "by_chapter": [
+     1,
+     4,
+     0,
+     11,
+     5,
+     0,
+     0,
+     1,
+     2,
+     7
+    ]
+   }
+  ],
+  "edges": [
+   {
+    "a": "Nietzsche",
+    "b": "Wagner",
+    "w": 49
+   },
+   {
+    "a": "Nietzsche",
+    "b": "Zarathustra",
+    "w": 46
+   },
+   {
+    "a": "Ecce",
+    "b": "Homo",
+    "w": 40
+   },
+   {
+    "a": "Ecce",
+    "b": "Nietzsche",
+    "w": 39
+   },
+   {
+    "a": "Homo",
+    "b": "Nietzsche",
+    "w": 39
+   },
+   {
+    "a": "Friedrich",
+    "b": "Nietzsche",
+    "w": 27
+   },
+   {
+    "a": "Ecce",
+    "b": "Wagner",
+    "w": 21
+   },
+   {
+    "a": "Homo",
+    "b": "Wagner",
+    "w": 21
+   },
+   {
+    "a": "Nietzsche",
+    "b": "Podach",
+    "w": 19
+   },
+   {
+    "a": "Wagner",
+    "b": "Zarathustra",
+    "w": 19
+   },
+   {
+    "a": "Christianity",
+    "b": "Nietzsche",
+    "w": 18
+   },
+   {
+    "a": "Germany",
+    "b": "Nietzsche",
+    "w": 17
+   },
+   {
+    "a": "Germany",
+    "b": "Wagner",
+    "w": 13
+   },
+   {
+    "a": "Nietzsche",
+    "b": "Schopenhauer",
+    "w": 13
+   },
+   {
+    "a": "Ecce",
+    "b": "Zarathustra",
+    "w": 12
+   },
+   {
+    "a": "Homo",
+    "b": "Zarathustra",
+    "w": 12
+   },
+   {
+    "a": "Kant",
+    "b": "Nietzsche",
+    "w": 12
+   },
+   {
+    "a": "Schopenhauer",
+    "b": "Wagner",
+    "w": 12
+   },
+   {
+    "a": "Friedrich",
+    "b": "Podach",
+    "w": 12
+   },
+   {
+    "a": "Friedrich",
+    "b": "Wagner",
+    "w": 11
+   },
+   {
+    "a": "Ecce",
+    "b": "Podach",
+    "w": 10
+   },
+   {
+    "a": "Homo",
+    "b": "Podach",
+    "w": 10
+   },
+   {
+    "a": "Podach",
+    "b": "Wagner",
+    "w": 9
+   },
+   {
+    "a": "Europe",
+    "b": "Nietzsche",
+    "w": 8
+   },
+   {
+    "a": "Podach",
+    "b": "Zarathustra",
+    "w": 8
+   },
+   {
+    "a": "Friedrich",
+    "b": "Zarathustra",
+    "w": 8
+   },
+   {
+    "a": "Europe",
+    "b": "Germany",
+    "w": 7
+   },
+   {
+    "a": "Friedrich",
+    "b": "Germany",
+    "w": 7
+   },
+   {
+    "a": "Kant",
+    "b": "Schopenhauer",
+    "w": 6
+   },
+   {
+    "a": "Ecce",
+    "b": "Friedrich",
+    "w": 6
+   },
+   {
+    "a": "Friedrich",
+    "b": "Homo",
+    "w": 6
+   },
+   {
+    "a": "Christianity",
+    "b": "Ecce",
+    "w": 5
+   },
+   {
+    "a": "Christianity",
+    "b": "Homo",
+    "w": 5
+   },
+   {
+    "a": "Germany",
+    "b": "Zarathustra",
+    "w": 5
+   },
+   {
+    "a": "Schopenhauer",
+    "b": "Zarathustra",
+    "w": 5
+   },
+   {
+    "a": "Christianity",
+    "b": "Wagner",
+    "w": 4
+   },
+   {
+    "a": "Christianity",
+    "b": "Europe",
+    "w": 4
+   },
+   {
+    "a": "Christianity",
+    "b": "Schopenhauer",
+    "w": 4
+   },
+   {
+    "a": "Europe",
+    "b": "Wagner",
+    "w": 3
+   },
+   {
+    "a": "Germany",
+    "b": "Schopenhauer",
+    "w": 3
+   },
+   {
+    "a": "Ecce",
+    "b": "Germany",
+    "w": 3
+   },
+   {
+    "a": "Germany",
+    "b": "Homo",
+    "w": 3
+   },
+   {
+    "a": "Christianity",
+    "b": "Zarathustra",
+    "w": 3
+   },
+   {
+    "a": "Germany",
+    "b": "Podach",
+    "w": 3
+   },
+   {
+    "a": "Christianity",
+    "b": "Friedrich",
+    "w": 3
+   },
+   {
+    "a": "Friedrich",
+    "b": "Kant",
+    "w": 3
+   },
+   {
+    "a": "Christianity",
+    "b": "Kant",
+    "w": 3
+   },
+   {
+    "a": "Christianity",
+    "b": "Podach",
+    "w": 3
+   }
+  ],
+  "slices": 10,
+  "method": "The most-named proper nouns in HathiTrust's per-page word counts (can include places). Two are linked when named on the same page 3+ times. Columns are tenths of the book."
+ }
+}

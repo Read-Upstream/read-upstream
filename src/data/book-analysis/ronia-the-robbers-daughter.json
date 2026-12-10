@@ -1,0 +1,643 @@
+{
+ "slug": "ronia-the-robbers-daughter",
+ "source": {
+  "name": "HathiTrust",
+  "id": "mdp.39015021971133",
+  "title": "Ronia, the robber's daughter /",
+  "url": "https://babel.hathitrust.org/cgi/pt?id=mdp.39015021971133",
+  "edition": "1983"
+ },
+ "method": "word-counts",
+ "auto": true,
+ "role": "page",
+ "label": null,
+ "words": 55627,
+ "sentences": 4385,
+ "pages": 220,
+ "hours_silent": 3.7,
+ "hours_aloud": 6.2,
+ "difficulty": {
+  "fk_grade": 4.0,
+  "words_per_sentence": 12.7,
+  "median_sentence": null,
+  "long_sentence_share": null,
+  "syllables_per_word": 1.24
+ },
+ "dialogue_share": null,
+ "generated": "2026-12-10",
+ "vocabulary": {
+  "unique_words": 3622,
+  "ttr_1000": 0.368,
+  "rare_share": 0.05,
+  "distinctive": [
+   {
+    "w": "harpies",
+    "n": 79
+   },
+   {
+    "w": "robbers",
+    "n": 219
+   },
+   {
+    "w": "harpy",
+    "n": 20
+   },
+   {
+    "w": "shrieked",
+    "n": 9
+   },
+   {
+    "w": "robber",
+    "n": 97
+   },
+   {
+    "w": "hooting",
+    "n": 8
+   },
+   {
+    "w": "treetops",
+    "n": 9
+   },
+   {
+    "w": "dwarfs",
+    "n": 47
+   },
+   {
+    "w": "chieftain",
+    "n": 23
+   },
+   {
+    "w": "chasm",
+    "n": 23
+   },
+   {
+    "w": "porridge",
+    "n": 23
+   },
+   {
+    "w": "foal",
+    "n": 10
+   },
+   {
+    "w": "crept",
+    "n": 14
+   },
+   {
+    "w": "flung",
+    "n": 17
+   },
+   {
+    "w": "frightened",
+    "n": 37
+   },
+   {
+    "w": "scarcely",
+    "n": 14
+   },
+   {
+    "w": "shouted",
+    "n": 39
+   },
+   {
+    "w": "sighed",
+    "n": 8
+   },
+   {
+    "w": "silently",
+    "n": 21
+   },
+   {
+    "w": "shaggy",
+    "n": 8
+   },
+   {
+    "w": "mare",
+    "n": 21
+   },
+   {
+    "w": "cave",
+    "n": 81
+   },
+   {
+    "w": "nodded",
+    "n": 11
+   },
+   {
+    "w": "dangling",
+    "n": 8
+   }
+  ],
+  "words_to_know": [
+   {
+    "w": "harpies",
+    "n": 79
+   },
+   {
+    "w": "dwarfs",
+    "n": 47
+   },
+   {
+    "w": "porridge",
+    "n": 23
+   },
+   {
+    "w": "chieftain",
+    "n": 23
+   },
+   {
+    "w": "chasm",
+    "n": 23
+   },
+   {
+    "w": "harpy",
+    "n": 20
+   },
+   {
+    "w": "crept",
+    "n": 14
+   },
+   {
+    "w": "treetops",
+    "n": 9
+   },
+   {
+    "w": "shrieked",
+    "n": 9
+   },
+   {
+    "w": "sighed",
+    "n": 8
+   },
+   {
+    "w": "shaggy",
+    "n": 8
+   },
+   {
+    "w": "hooting",
+    "n": 8
+   },
+   {
+    "w": "dangling",
+    "n": 8
+   },
+   {
+    "w": "vaults",
+    "n": 7
+   },
+   {
+    "w": "patted",
+    "n": 7
+   },
+   {
+    "w": "parapet",
+    "n": 7
+   },
+   {
+    "w": "muttered",
+    "n": 7
+   },
+   {
+    "w": "hearth",
+    "n": 7
+   },
+   {
+    "w": "gazing",
+    "n": 7
+   },
+   {
+    "w": "furiously",
+    "n": 7
+   },
+   {
+    "w": "bellow",
+    "n": 7
+   },
+   {
+    "w": "thoughtfully",
+    "n": 6
+   },
+   {
+    "w": "thieving",
+    "n": 6
+   },
+   {
+    "w": "splashing",
+    "n": 6
+   },
+   {
+    "w": "roared",
+    "n": 6
+   },
+   {
+    "w": "muttering",
+    "n": 6
+   },
+   {
+    "w": "louse",
+    "n": 6
+   },
+   {
+    "w": "longed",
+    "n": 6
+   },
+   {
+    "w": "lilies",
+    "n": 6
+   },
+   {
+    "w": "crossbow",
+    "n": 6
+   }
+  ]
+ },
+ "arc": {
+  "points": [
+   1.034,
+   0.926,
+   0.788,
+   0.584,
+   0.394,
+   -0.063,
+   -0.555,
+   -0.883,
+   -1.142,
+   -1.323,
+   -1.405,
+   -1.369,
+   -1.211,
+   -1.014,
+   -0.662,
+   -0.291,
+   -0.082,
+   0.044,
+   0.092,
+   -0.077,
+   -0.394,
+   -0.718,
+   -1.034,
+   -1.314,
+   -1.502,
+   -1.542,
+   -1.491,
+   -1.415,
+   -1.171,
+   -0.769,
+   -0.352,
+   0.01,
+   0.319,
+   0.518,
+   0.617,
+   0.617,
+   0.576,
+   0.474,
+   0.251,
+   -0.034,
+   -0.267,
+   -0.497,
+   -0.655,
+   -0.72,
+   -0.643,
+   -0.546,
+   -0.431,
+   -0.323,
+   -0.145,
+   -0.001,
+   0.064,
+   0.033,
+   -0.045,
+   -0.252,
+   -0.359,
+   -0.48,
+   -0.492,
+   -0.554,
+   -0.566,
+   -0.433,
+   -0.17,
+   -0.0,
+   0.223,
+   0.293,
+   0.329,
+   0.328,
+   0.213,
+   0.068,
+   -0.161,
+   -0.418,
+   -0.516,
+   -0.615,
+   -0.599,
+   -0.547,
+   -0.595,
+   -0.52,
+   -0.424,
+   -0.266,
+   -0.206,
+   -0.274,
+   -0.32,
+   -0.387,
+   -0.4,
+   -0.268,
+   -0.064,
+   0.125,
+   0.273,
+   0.53,
+   0.924,
+   1.253,
+   1.563,
+   1.867,
+   2.104,
+   2.263,
+   2.452,
+   2.634,
+   2.727,
+   2.741,
+   2.813,
+   2.911
+  ],
+  "chapter_marks": [],
+  "method": "VADER word sentiment on each page's word counts (no text), 100 equal slices, smoothed, z-scored"
+ },
+ "cast": {
+  "nodes": [
+   {
+    "id": "Ronia",
+    "mentions": 636,
+    "first_chapter": 1,
+    "by_chapter": [
+     56,
+     56,
+     50,
+     50,
+     57,
+     73,
+     79,
+     90,
+     73,
+     52
+    ]
+   },
+   {
+    "id": "Matt",
+    "mentions": 607,
+    "first_chapter": 1,
+    "by_chapter": [
+     103,
+     94,
+     68,
+     57,
+     26,
+     66,
+     38,
+     17,
+     37,
+     101
+    ]
+   },
+   {
+    "id": "Birk",
+    "mentions": 370,
+    "first_chapter": 1,
+    "by_chapter": [
+     3,
+     18,
+     20,
+     18,
+     49,
+     44,
+     55,
+     56,
+     81,
+     26
+    ]
+   },
+   {
+    "id": "Borka",
+    "mentions": 227,
+    "first_chapter": 1,
+    "by_chapter": [
+     19,
+     32,
+     28,
+     32,
+     25,
+     27,
+     12,
+     1,
+     4,
+     47
+    ]
+   },
+   {
+    "id": "Lovis",
+    "mentions": 197,
+    "first_chapter": 1,
+    "by_chapter": [
+     24,
+     20,
+     14,
+     14,
+     19,
+     18,
+     24,
+     14,
+     21,
+     29
+    ]
+   },
+   {
+    "id": "Noddle",
+    "mentions": 137,
+    "first_chapter": 1,
+    "by_chapter": [
+     16,
+     11,
+     8,
+     16,
+     17,
+     7,
+     9,
+     2,
+     6,
+     45
+    ]
+   },
+   {
+    "id": "Pete",
+    "mentions": 137,
+    "first_chapter": 1,
+    "by_chapter": [
+     16,
+     11,
+     8,
+     16,
+     17,
+     7,
+     9,
+     2,
+     6,
+     45
+    ]
+   },
+   {
+    "id": "Undis",
+    "mentions": 24,
+    "first_chapter": 2,
+    "by_chapter": [
+     0,
+     2,
+     2,
+     2,
+     4,
+     3,
+     5,
+     0,
+     2,
+     4
+    ]
+   }
+  ],
+  "edges": [
+   {
+    "a": "Matt",
+    "b": "Ronia",
+    "w": 135
+   },
+   {
+    "a": "Birk",
+    "b": "Ronia",
+    "w": 112
+   },
+   {
+    "a": "Lovis",
+    "b": "Ronia",
+    "w": 77
+   },
+   {
+    "a": "Borka",
+    "b": "Ronia",
+    "w": 76
+   },
+   {
+    "a": "Lovis",
+    "b": "Matt",
+    "w": 75
+   },
+   {
+    "a": "Borka",
+    "b": "Matt",
+    "w": 75
+   },
+   {
+    "a": "Birk",
+    "b": "Matt",
+    "w": 74
+   },
+   {
+    "a": "Noddle",
+    "b": "Pete",
+    "w": 54
+   },
+   {
+    "a": "Birk",
+    "b": "Borka",
+    "w": 52
+   },
+   {
+    "a": "Matt",
+    "b": "Noddle",
+    "w": 48
+   },
+   {
+    "a": "Matt",
+    "b": "Pete",
+    "w": 48
+   },
+   {
+    "a": "Noddle",
+    "b": "Ronia",
+    "w": 46
+   },
+   {
+    "a": "Pete",
+    "b": "Ronia",
+    "w": 46
+   },
+   {
+    "a": "Birk",
+    "b": "Lovis",
+    "w": 41
+   },
+   {
+    "a": "Borka",
+    "b": "Lovis",
+    "w": 35
+   },
+   {
+    "a": "Lovis",
+    "b": "Noddle",
+    "w": 33
+   },
+   {
+    "a": "Lovis",
+    "b": "Pete",
+    "w": 33
+   },
+   {
+    "a": "Borka",
+    "b": "Noddle",
+    "w": 25
+   },
+   {
+    "a": "Borka",
+    "b": "Pete",
+    "w": 25
+   },
+   {
+    "a": "Birk",
+    "b": "Noddle",
+    "w": 20
+   },
+   {
+    "a": "Birk",
+    "b": "Pete",
+    "w": 20
+   },
+   {
+    "a": "Borka",
+    "b": "Undis",
+    "w": 16
+   },
+   {
+    "a": "Ronia",
+    "b": "Undis",
+    "w": 15
+   },
+   {
+    "a": "Birk",
+    "b": "Undis",
+    "w": 14
+   },
+   {
+    "a": "Matt",
+    "b": "Undis",
+    "w": 14
+   },
+   {
+    "a": "Lovis",
+    "b": "Undis",
+    "w": 13
+   },
+   {
+    "a": "Noddle",
+    "b": "Undis",
+    "w": 5
+   },
+   {
+    "a": "Pete",
+    "b": "Undis",
+    "w": 5
+   }
+  ],
+  "slices": 10,
+  "method": "The most-named proper nouns in HathiTrust's per-page word counts (can include places). Two are linked when named on the same page 3+ times. Columns are tenths of the book."
+ }
+}

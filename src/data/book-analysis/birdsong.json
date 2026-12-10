@@ -1,0 +1,751 @@
+{
+ "slug": "birdsong",
+ "source": {
+  "name": "HathiTrust",
+  "id": "mdp.39015042920168",
+  "title": "Birdsong /",
+  "url": "https://babel.hathitrust.org/cgi/pt?id=mdp.39015042920168",
+  "edition": "1997"
+ },
+ "method": "word-counts",
+ "auto": true,
+ "role": "page",
+ "label": null,
+ "words": 170459,
+ "sentences": 14034,
+ "pages": 500,
+ "hours_silent": 11.4,
+ "hours_aloud": 18.9,
+ "difficulty": {
+  "fk_grade": 4.7,
+  "words_per_sentence": 12.1,
+  "median_sentence": null,
+  "long_sentence_share": null,
+  "syllables_per_word": 1.32
+ },
+ "dialogue_share": null,
+ "generated": "2026-12-10",
+ "vocabulary": {
+  "unique_words": 10762,
+  "ttr_1000": 0.424,
+  "rare_share": 0.023,
+  "distinctive": [
+   {
+    "w": "duckboards",
+    "n": 13
+   },
+   {
+    "w": "tunnellers",
+    "n": 14
+   },
+   {
+    "w": "shellfire",
+    "n": 18
+   },
+   {
+    "w": "dyers",
+    "n": 14
+   },
+   {
+    "w": "sandbags",
+    "n": 21
+   },
+   {
+    "w": "dugouts",
+    "n": 8
+   },
+   {
+    "w": "dugout",
+    "n": 44
+   },
+   {
+    "w": "billets",
+    "n": 8
+   },
+   {
+    "w": "trench",
+    "n": 138
+   },
+   {
+    "w": "knelt",
+    "n": 17
+   },
+   {
+    "w": "parapet",
+    "n": 13
+   },
+   {
+    "w": "fatigues",
+    "n": 8
+   },
+   {
+    "w": "nodded",
+    "n": 60
+   },
+   {
+    "w": "waistcoat",
+    "n": 9
+   },
+   {
+    "w": "breathed",
+    "n": 30
+   },
+   {
+    "w": "bombardment",
+    "n": 34
+   },
+   {
+    "w": "stroked",
+    "n": 9
+   },
+   {
+    "w": "smiled",
+    "n": 80
+   },
+   {
+    "w": "tunnel",
+    "n": 186
+   },
+   {
+    "w": "crawled",
+    "n": 19
+   },
+   {
+    "w": "sighed",
+    "n": 13
+   },
+   {
+    "w": "coughed",
+    "n": 8
+   },
+   {
+    "w": "tunic",
+    "n": 11
+   },
+   {
+    "w": "platoon",
+    "n": 30
+   }
+  ],
+  "words_to_know": [
+   {
+    "w": "dugout",
+    "n": 44
+   },
+   {
+    "w": "breathed",
+    "n": 30
+   },
+   {
+    "w": "sandbags",
+    "n": 21
+   },
+   {
+    "w": "crawled",
+    "n": 19
+   },
+   {
+    "w": "knelt",
+    "n": 17
+   },
+   {
+    "w": "trembling",
+    "n": 16
+   },
+   {
+    "w": "stretcher",
+    "n": 15
+   },
+   {
+    "w": "dyers",
+    "n": 14
+   },
+   {
+    "w": "sighed",
+    "n": 13
+   },
+   {
+    "w": "parapet",
+    "n": 13
+   },
+   {
+    "w": "handkerchief",
+    "n": 13
+   },
+   {
+    "w": "shelling",
+    "n": 12
+   },
+   {
+    "w": "tunic",
+    "n": 11
+   },
+   {
+    "w": "tenderness",
+    "n": 10
+   },
+   {
+    "w": "recollection",
+    "n": 10
+   },
+   {
+    "w": "reassurance",
+    "n": 10
+   },
+   {
+    "w": "ragged",
+    "n": 10
+   },
+   {
+    "w": "puzzled",
+    "n": 10
+   },
+   {
+    "w": "notebooks",
+    "n": 10
+   },
+   {
+    "w": "longed",
+    "n": 10
+   },
+   {
+    "w": "crouch",
+    "n": 10
+   },
+   {
+    "w": "waistcoat",
+    "n": 9
+   },
+   {
+    "w": "stroked",
+    "n": 9
+   },
+   {
+    "w": "sentry",
+    "n": 9
+   },
+   {
+    "w": "plump",
+    "n": 9
+   },
+   {
+    "w": "bearers",
+    "n": 9
+   },
+   {
+    "w": "awoke",
+    "n": 9
+   },
+   {
+    "w": "trailed",
+    "n": 8
+   },
+   {
+    "w": "superstitious",
+    "n": 8
+   },
+   {
+    "w": "padre",
+    "n": 8
+   }
+  ]
+ },
+ "arc": {
+  "points": [
+   2.058,
+   2.027,
+   1.967,
+   1.892,
+   1.885,
+   1.861,
+   1.85,
+   1.806,
+   1.711,
+   1.613,
+   1.583,
+   1.535,
+   1.483,
+   1.402,
+   1.318,
+   1.15,
+   1.05,
+   0.949,
+   0.731,
+   0.45,
+   0.241,
+   0.059,
+   -0.222,
+   -0.474,
+   -0.646,
+   -0.817,
+   -0.997,
+   -1.098,
+   -1.189,
+   -1.321,
+   -1.41,
+   -1.364,
+   -1.396,
+   -1.441,
+   -1.518,
+   -1.528,
+   -1.41,
+   -1.221,
+   -1.075,
+   -1.068,
+   -1.182,
+   -1.189,
+   -1.18,
+   -1.184,
+   -1.195,
+   -1.271,
+   -1.384,
+   -1.358,
+   -1.108,
+   -0.743,
+   -0.487,
+   -0.259,
+   -0.054,
+   0.104,
+   0.227,
+   0.333,
+   0.357,
+   0.235,
+   0.077,
+   0.007,
+   -0.024,
+   0.037,
+   0.15,
+   0.244,
+   0.345,
+   0.472,
+   0.594,
+   0.615,
+   0.597,
+   0.518,
+   0.385,
+   0.247,
+   0.162,
+   0.096,
+   -0.013,
+   -0.071,
+   0.03,
+   0.208,
+   0.397,
+   0.587,
+   0.674,
+   0.698,
+   0.628,
+   0.56,
+   0.462,
+   0.263,
+   -0.061,
+   -0.332,
+   -0.639,
+   -0.805,
+   -0.923,
+   -0.902,
+   -0.871,
+   -0.839,
+   -0.757,
+   -0.581,
+   -0.509,
+   -0.367,
+   -0.276,
+   -0.171
+  ],
+  "chapter_marks": [],
+  "method": "VADER word sentiment on each page's word counts (no text), 100 equal slices, smoothed, z-scored"
+ },
+ "cast": {
+  "nodes": [
+   {
+    "id": "Stephen",
+    "mentions": 1185,
+    "first_chapter": 1,
+    "by_chapter": [
+     130,
+     119,
+     72,
+     161,
+     135,
+     70,
+     163,
+     141,
+     121,
+     73
+    ]
+   },
+   {
+    "id": "Jack",
+    "mentions": 399,
+    "first_chapter": 3,
+    "by_chapter": [
+     0,
+     0,
+     99,
+     46,
+     21,
+     3,
+     34,
+     11,
+     85,
+     100
+    ]
+   },
+   {
+    "id": "Weir",
+    "mentions": 304,
+    "first_chapter": 3,
+    "by_chapter": [
+     0,
+     0,
+     37,
+     45,
+     46,
+     76,
+     51,
+     40,
+     4,
+     5
+    ]
+   },
+   {
+    "id": "Isabelle",
+    "mentions": 298,
+    "first_chapter": 1,
+    "by_chapter": [
+     25,
+     112,
+     50,
+     7,
+     7,
+     1,
+     63,
+     16,
+     7,
+     10
+    ]
+   },
+   {
+    "id": "Azaire",
+    "mentions": 280,
+    "first_chapter": 1,
+    "by_chapter": [
+     163,
+     96,
+     7,
+     0,
+     2,
+     0,
+     10,
+     0,
+     1,
+     1
+    ]
+   },
+   {
+    "id": "Elizabeth",
+    "mentions": 257,
+    "first_chapter": 5,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     0,
+     28,
+     75,
+     0,
+     35,
+     51,
+     68
+    ]
+   },
+   {
+    "id": "Gray",
+    "mentions": 160,
+    "first_chapter": 3,
+    "by_chapter": [
+     0,
+     0,
+     3,
+     45,
+     23,
+     4,
+     26,
+     44,
+     14,
+     1
+    ]
+   },
+   {
+    "id": "Jeanne",
+    "mentions": 132,
+    "first_chapter": 1,
+    "by_chapter": [
+     9,
+     6,
+     8,
+     0,
+     0,
+     0,
+     40,
+     37,
+     22,
+     10
+    ]
+   },
+   {
+    "id": "Lisette",
+    "mentions": 104,
+    "first_chapter": 1,
+    "by_chapter": [
+     23,
+     68,
+     7,
+     0,
+     1,
+     0,
+     5,
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "id": "Ellis",
+    "mentions": 88,
+    "first_chapter": 6,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     33,
+     38,
+     17,
+     0,
+     0
+    ]
+   },
+   {
+    "id": "Levi",
+    "mentions": 71,
+    "first_chapter": 10,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     71
+    ]
+   },
+   {
+    "id": "Robert",
+    "mentions": 67,
+    "first_chapter": 5,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     0,
+     3,
+     21,
+     0,
+     0,
+     16,
+     27
+    ]
+   }
+  ],
+  "edges": [
+   {
+    "a": "Isabelle",
+    "b": "Stephen",
+    "w": 102
+   },
+   {
+    "a": "Azaire",
+    "b": "Stephen",
+    "w": 77
+   },
+   {
+    "a": "Stephen",
+    "b": "Weir",
+    "w": 73
+   },
+   {
+    "a": "Jack",
+    "b": "Stephen",
+    "w": 55
+   },
+   {
+    "a": "Gray",
+    "b": "Stephen",
+    "w": 45
+   },
+   {
+    "a": "Jeanne",
+    "b": "Stephen",
+    "w": 44
+   },
+   {
+    "a": "Lisette",
+    "b": "Stephen",
+    "w": 43
+   },
+   {
+    "a": "Isabelle",
+    "b": "Jeanne",
+    "w": 43
+   },
+   {
+    "a": "Azaire",
+    "b": "Isabelle",
+    "w": 42
+   },
+   {
+    "a": "Azaire",
+    "b": "Lisette",
+    "w": 34
+   },
+   {
+    "a": "Ellis",
+    "b": "Stephen",
+    "w": 34
+   },
+   {
+    "a": "Isabelle",
+    "b": "Lisette",
+    "w": 31
+   },
+   {
+    "a": "Elizabeth",
+    "b": "Robert",
+    "w": 29
+   },
+   {
+    "a": "Jack",
+    "b": "Weir",
+    "w": 28
+   },
+   {
+    "a": "Ellis",
+    "b": "Weir",
+    "w": 18
+   },
+   {
+    "a": "Gray",
+    "b": "Weir",
+    "w": 13
+   },
+   {
+    "a": "Azaire",
+    "b": "Jeanne",
+    "w": 9
+   },
+   {
+    "a": "Ellis",
+    "b": "Gray",
+    "w": 8
+   },
+   {
+    "a": "Levi",
+    "b": "Stephen",
+    "w": 8
+   },
+   {
+    "a": "Isabelle",
+    "b": "Weir",
+    "w": 7
+   },
+   {
+    "a": "Elizabeth",
+    "b": "Gray",
+    "w": 7
+   },
+   {
+    "a": "Jack",
+    "b": "Levi",
+    "w": 7
+   },
+   {
+    "a": "Ellis",
+    "b": "Isabelle",
+    "w": 6
+   },
+   {
+    "a": "Jeanne",
+    "b": "Lisette",
+    "w": 5
+   },
+   {
+    "a": "Elizabeth",
+    "b": "Jeanne",
+    "w": 5
+   },
+   {
+    "a": "Gray",
+    "b": "Isabelle",
+    "w": 4
+   },
+   {
+    "a": "Elizabeth",
+    "b": "Stephen",
+    "w": 4
+   },
+   {
+    "a": "Ellis",
+    "b": "Jeanne",
+    "w": 4
+   },
+   {
+    "a": "Jeanne",
+    "b": "Weir",
+    "w": 4
+   },
+   {
+    "a": "Gray",
+    "b": "Jeanne",
+    "w": 4
+   },
+   {
+    "a": "Jack",
+    "b": "Jeanne",
+    "w": 4
+   },
+   {
+    "a": "Levi",
+    "b": "Weir",
+    "w": 4
+   },
+   {
+    "a": "Gray",
+    "b": "Jack",
+    "w": 3
+   },
+   {
+    "a": "Isabelle",
+    "b": "Jack",
+    "w": 3
+   },
+   {
+    "a": "Jeanne",
+    "b": "Robert",
+    "w": 3
+   },
+   {
+    "a": "Elizabeth",
+    "b": "Isabelle",
+    "w": 3
+   }
+  ],
+  "slices": 10,
+  "method": "The most-named proper nouns in HathiTrust's per-page word counts (can include places). Two are linked when named on the same page 3+ times. Columns are tenths of the book."
+ }
+}

@@ -1,0 +1,1092 @@
+{
+ "slug": "sons-and-lovers",
+ "source": {
+  "name": "Project Gutenberg",
+  "id": 217,
+  "title": "Sons and Lovers",
+  "url": "https://www.gutenberg.org/ebooks/217"
+ },
+ "method": "full-text",
+ "auto": true,
+ "role": "page",
+ "label": null,
+ "words": 162103,
+ "sentences": 14988,
+ "hours_silent": 10.8,
+ "hours_aloud": 18.0,
+ "difficulty": {
+  "fk_grade": 3.7,
+  "words_per_sentence": 10.8,
+  "median_sentence": 9.0,
+  "long_sentence_share": 0.008,
+  "syllables_per_word": 1.28
+ },
+ "sentence_hist": [
+  0.2202,
+  0.384,
+  0.2044,
+  0.0951,
+  0.0498,
+  0.0226,
+  0.0169,
+  0.0053,
+  0.0017
+ ],
+ "dialogue_share": 0.399,
+ "generated": "2026-12-10",
+ "vocabulary": {
+  "unique_words": 9534,
+  "ttr_1000": 0.409,
+  "rare_share": 0.0336,
+  "distinctive": [
+   {
+    "w": "niver",
+    "n": 19
+   },
+   {
+    "w": "irritably",
+    "n": 10
+   },
+   {
+    "w": "scullery",
+    "n": 22
+   },
+   {
+    "w": "brooded",
+    "n": 12
+   },
+   {
+    "w": "chattered",
+    "n": 8
+   },
+   {
+    "w": "missis",
+    "n": 11
+   },
+   {
+    "w": "murmured",
+    "n": 35
+   },
+   {
+    "w": "colliers",
+    "n": 29
+   },
+   {
+    "w": "quivered",
+    "n": 8
+   },
+   {
+    "w": "exclaimed",
+    "n": 98
+   },
+   {
+    "w": "sandhills",
+    "n": 13
+   },
+   {
+    "w": "stile",
+    "n": 17
+   },
+   {
+    "w": "gaily",
+    "n": 9
+   },
+   {
+    "w": "roused",
+    "n": 22
+   },
+   {
+    "w": "kneeled",
+    "n": 11
+   },
+   {
+    "w": "coldly",
+    "n": 20
+   },
+   {
+    "w": "barmaid",
+    "n": 12
+   },
+   {
+    "w": "crouched",
+    "n": 23
+   },
+   {
+    "w": "fretted",
+    "n": 15
+   },
+   {
+    "w": "nowt",
+    "n": 9
+   },
+   {
+    "w": "soothed",
+    "n": 9
+   },
+   {
+    "w": "glanced",
+    "n": 43
+   },
+   {
+    "w": "trembled",
+    "n": 10
+   },
+   {
+    "w": "shillings",
+    "n": 39
+   }
+  ],
+  "words_to_know": [
+   {
+    "w": "exclaimed",
+    "n": 98
+   },
+   {
+    "w": "glanced",
+    "n": 43
+   },
+   {
+    "w": "shillings",
+    "n": 39
+   },
+   {
+    "w": "murmured",
+    "n": 35
+   },
+   {
+    "w": "colliers",
+    "n": 29
+   },
+   {
+    "w": "bitterly",
+    "n": 29
+   },
+   {
+    "w": "flushed",
+    "n": 23
+   },
+   {
+    "w": "crouched",
+    "n": 23
+   },
+   {
+    "w": "scullery",
+    "n": 22
+   },
+   {
+    "w": "roused",
+    "n": 22
+   },
+   {
+    "w": "parlour",
+    "n": 22
+   },
+   {
+    "w": "trembling",
+    "n": 20
+   },
+   {
+    "w": "coldly",
+    "n": 20
+   },
+   {
+    "w": "shrank",
+    "n": 18
+   },
+   {
+    "w": "brooding",
+    "n": 18
+   },
+   {
+    "w": "stile",
+    "n": 17
+   },
+   {
+    "w": "hurried",
+    "n": 17
+   },
+   {
+    "w": "shone",
+    "n": 16
+   },
+   {
+    "w": "moustache",
+    "n": 16
+   },
+   {
+    "w": "sighed",
+    "n": 15
+   },
+   {
+    "w": "hesitated",
+    "n": 15
+   },
+   {
+    "w": "fretted",
+    "n": 15
+   },
+   {
+    "w": "armchair",
+    "n": 15
+   },
+   {
+    "w": "resented",
+    "n": 14
+   },
+   {
+    "w": "guineas",
+    "n": 14
+   },
+   {
+    "w": "gripped",
+    "n": 14
+   },
+   {
+    "w": "despised",
+    "n": 14
+   },
+   {
+    "w": "sandhills",
+    "n": 13
+   },
+   {
+    "w": "hearth",
+    "n": 13
+   },
+   {
+    "w": "frowned",
+    "n": 13
+   }
+  ]
+ },
+ "chapters": [
+  {
+   "n": 1,
+   "label": "CHAPTER I",
+   "title": "THE EARLY MARRIED LIFE OF THE MORELS",
+   "words": 10637,
+   "aloud_min": 71,
+   "silent_min": 43
+  },
+  {
+   "n": 2,
+   "label": "CHAPTER II",
+   "title": "THE BIRTH OF PAUL, AND ANOTHER BATTLE",
+   "words": 7620,
+   "aloud_min": 51,
+   "silent_min": 30
+  },
+  {
+   "n": 3,
+   "label": "CHAPTER III",
+   "title": "THE CASTING OFF OF MOREL—THE TAKING ON OF WILLIAM",
+   "words": 4790,
+   "aloud_min": 32,
+   "silent_min": 19
+  },
+  {
+   "n": 4,
+   "label": "CHAPTER IV",
+   "title": "THE YOUNG LIFE OF PAUL",
+   "words": 10131,
+   "aloud_min": 68,
+   "silent_min": 41
+  },
+  {
+   "n": 5,
+   "label": "CHAPTER V",
+   "title": "PAUL LAUNCHES INTO LIFE",
+   "words": 12090,
+   "aloud_min": 81,
+   "silent_min": 48
+  },
+  {
+   "n": 6,
+   "label": "CHAPTER VI",
+   "title": "DEATH IN THE FAMILY",
+   "words": 10627,
+   "aloud_min": 71,
+   "silent_min": 43
+  },
+  {
+   "n": 7,
+   "label": "CHAPTER VII",
+   "title": "LAD-AND-GIRL LOVE",
+   "words": 14932,
+   "aloud_min": 100,
+   "silent_min": 60
+  },
+  {
+   "n": 8,
+   "label": "CHAPTER VIII",
+   "title": "STRIFE IN LOVE",
+   "words": 13161,
+   "aloud_min": 88,
+   "silent_min": 53
+  },
+  {
+   "n": 9,
+   "label": "CHAPTER IX",
+   "title": "DEFEAT OF MIRIAM",
+   "words": 14334,
+   "aloud_min": 96,
+   "silent_min": 57
+  },
+  {
+   "n": 10,
+   "label": "CHAPTER X",
+   "title": "CLARA",
+   "words": 9603,
+   "aloud_min": 64,
+   "silent_min": 38
+  },
+  {
+   "n": 11,
+   "label": "CHAPTER XI",
+   "title": "THE TEST ON MIRIAM",
+   "words": 9053,
+   "aloud_min": 60,
+   "silent_min": 36
+  },
+  {
+   "n": 12,
+   "label": "CHAPTER XII",
+   "title": "PASSION",
+   "words": 15352,
+   "aloud_min": 102,
+   "silent_min": 61
+  },
+  {
+   "n": 13,
+   "label": "CHAPTER XIII",
+   "title": "BAXTER DAWES",
+   "words": 14172,
+   "aloud_min": 94,
+   "silent_min": 57
+  },
+  {
+   "n": 14,
+   "label": "CHAPTER XIV",
+   "title": "THE RELEASE",
+   "words": 11194,
+   "aloud_min": 75,
+   "silent_min": 45
+  },
+  {
+   "n": 15,
+   "label": "CHAPTER XV",
+   "title": "DERELICT",
+   "words": 4407,
+   "aloud_min": 29,
+   "silent_min": 18
+  }
+ ],
+ "first_line": "“The Bottoms” succeeded to “Hell Row”.",
+ "arc": {
+  "points": [
+   -0.377,
+   -0.529,
+   -0.699,
+   -0.908,
+   -1.047,
+   -1.311,
+   -1.461,
+   -1.584,
+   -1.613,
+   -1.588,
+   -1.458,
+   -1.243,
+   -0.96,
+   -0.691,
+   -0.459,
+   -0.211,
+   0.059,
+   0.223,
+   0.382,
+   0.496,
+   0.557,
+   0.638,
+   0.752,
+   0.852,
+   0.918,
+   0.888,
+   0.879,
+   0.855,
+   0.803,
+   0.765,
+   0.688,
+   0.534,
+   0.387,
+   0.277,
+   0.282,
+   0.291,
+   0.335,
+   0.329,
+   0.341,
+   0.357,
+   0.398,
+   0.426,
+   0.359,
+   0.2,
+   0.085,
+   -0.098,
+   -0.22,
+   -0.332,
+   -0.386,
+   -0.411,
+   -0.405,
+   -0.271,
+   -0.082,
+   0.094,
+   0.328,
+   0.551,
+   0.74,
+   0.867,
+   0.985,
+   1.103,
+   1.12,
+   1.149,
+   1.119,
+   1.047,
+   1.016,
+   0.974,
+   1.01,
+   1.054,
+   1.115,
+   1.228,
+   1.251,
+   1.293,
+   1.365,
+   1.36,
+   1.358,
+   1.204,
+   1.04,
+   0.866,
+   0.652,
+   0.474,
+   0.323,
+   0.17,
+   0.029,
+   -0.116,
+   -0.141,
+   -0.247,
+   -0.436,
+   -0.636,
+   -0.777,
+   -0.981,
+   -1.197,
+   -1.416,
+   -1.623,
+   -1.855,
+   -2.026,
+   -2.156,
+   -2.202,
+   -2.304,
+   -2.359,
+   -2.425
+  ],
+  "chapter_marks": [
+   0.0,
+   6.56,
+   11.26,
+   14.22,
+   20.47,
+   27.93,
+   34.48,
+   43.69,
+   51.81,
+   60.65,
+   66.58,
+   72.16,
+   81.63,
+   90.38,
+   97.28
+  ],
+  "method": "VADER sentence sentiment, 100 equal slices, smoothed, z-scored"
+ },
+ "cast": {
+  "nodes": [
+   {
+    "id": "Paul",
+    "mentions": 787,
+    "first_chapter": 1,
+    "by_chapter": [
+     1,
+     1,
+     9,
+     74,
+     110,
+     62,
+     91,
+     83,
+     70,
+     44,
+     12,
+     30,
+     92,
+     106,
+     2
+    ]
+   },
+   {
+    "id": "Morel",
+    "mentions": 743,
+    "first_chapter": 1,
+    "by_chapter": [
+     80,
+     81,
+     64,
+     78,
+     52,
+     102,
+     33,
+     76,
+     20,
+     14,
+     4,
+     29,
+     44,
+     64,
+     2
+    ]
+   },
+   {
+    "id": "Miriam",
+    "mentions": 413,
+    "first_chapter": 6,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     8,
+     121,
+     82,
+     85,
+     21,
+     37,
+     47,
+     6,
+     2,
+     4
+    ]
+   },
+   {
+    "id": "Clara",
+    "mentions": 301,
+    "first_chapter": 8,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     5,
+     51,
+     45,
+     10,
+     115,
+     39,
+     30,
+     6
+    ]
+   },
+   {
+    "id": "Dawes",
+    "mentions": 182,
+    "first_chapter": 8,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     13,
+     6,
+     11,
+     0,
+     4,
+     68,
+     80,
+     0
+    ]
+   },
+   {
+    "id": "Annie",
+    "mentions": 178,
+    "first_chapter": 1,
+    "by_chapter": [
+     5,
+     7,
+     1,
+     19,
+     5,
+     27,
+     18,
+     23,
+     10,
+     1,
+     1,
+     1,
+     17,
+     41,
+     2
+    ]
+   },
+   {
+    "id": "William",
+    "mentions": 136,
+    "first_chapter": 1,
+    "by_chapter": [
+     6,
+     9,
+     19,
+     21,
+     14,
+     51,
+     4,
+     2,
+     1,
+     5,
+     1,
+     2,
+     0,
+     1,
+     0
+    ]
+   },
+   {
+    "id": "Nottingham",
+    "mentions": 64,
+    "first_chapter": 1,
+    "by_chapter": [
+     5,
+     0,
+     4,
+     2,
+     6,
+     7,
+     5,
+     3,
+     3,
+     3,
+     0,
+     7,
+     10,
+     8,
+     1
+    ]
+   },
+   {
+    "id": "Edgar",
+    "mentions": 61,
+    "first_chapter": 6,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     3,
+     19,
+     7,
+     29,
+     0,
+     2,
+     1,
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "id": "Arthur",
+    "mentions": 56,
+    "first_chapter": 3,
+    "by_chapter": [
+     0,
+     0,
+     2,
+     12,
+     3,
+     10,
+     3,
+     5,
+     12,
+     3,
+     0,
+     1,
+     2,
+     2,
+     1
+    ]
+   },
+   {
+    "id": "Jordan",
+    "mentions": 56,
+    "first_chapter": 5,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     0,
+     24,
+     3,
+     2,
+     4,
+     0,
+     7,
+     0,
+     2,
+     13,
+     1,
+     0
+    ]
+   },
+   {
+    "id": "London",
+    "mentions": 38,
+    "first_chapter": 1,
+    "by_chapter": [
+     1,
+     0,
+     3,
+     10,
+     6,
+     14,
+     2,
+     0,
+     0,
+     0,
+     0,
+     0,
+     2,
+     0,
+     0
+    ]
+   },
+   {
+    "id": "Beatrice",
+    "mentions": 31,
+    "first_chapter": 8,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     28,
+     2,
+     1,
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "id": "Fanny",
+    "mentions": 30,
+    "first_chapter": 5,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     0,
+     16,
+     0,
+     0,
+     0,
+     0,
+     11,
+     0,
+     0,
+     3,
+     0,
+     0
+    ]
+   }
+  ],
+  "edges": [
+   {
+    "a": "Morel",
+    "b": "Paul",
+    "w": 111
+   },
+   {
+    "a": "Miriam",
+    "b": "Paul",
+    "w": 72
+   },
+   {
+    "a": "Annie",
+    "b": "Paul",
+    "w": 55
+   },
+   {
+    "a": "Clara",
+    "b": "Paul",
+    "w": 53
+   },
+   {
+    "a": "Morel",
+    "b": "William",
+    "w": 46
+   },
+   {
+    "a": "Clara",
+    "b": "Miriam",
+    "w": 44
+   },
+   {
+    "a": "Annie",
+    "b": "Morel",
+    "w": 42
+   },
+   {
+    "a": "Dawes",
+    "b": "Paul",
+    "w": 37
+   },
+   {
+    "a": "Miriam",
+    "b": "Morel",
+    "w": 28
+   },
+   {
+    "a": "Paul",
+    "b": "William",
+    "w": 25
+   },
+   {
+    "a": "Arthur",
+    "b": "Paul",
+    "w": 24
+   },
+   {
+    "a": "Clara",
+    "b": "Dawes",
+    "w": 24
+   },
+   {
+    "a": "Arthur",
+    "b": "Morel",
+    "w": 23
+   },
+   {
+    "a": "Nottingham",
+    "b": "Paul",
+    "w": 23
+   },
+   {
+    "a": "Annie",
+    "b": "Arthur",
+    "w": 22
+   },
+   {
+    "a": "Morel",
+    "b": "Nottingham",
+    "w": 21
+   },
+   {
+    "a": "Dawes",
+    "b": "Morel",
+    "w": 21
+   },
+   {
+    "a": "Annie",
+    "b": "William",
+    "w": 19
+   },
+   {
+    "a": "Jordan",
+    "b": "Paul",
+    "w": 18
+   },
+   {
+    "a": "Edgar",
+    "b": "Miriam",
+    "w": 18
+   },
+   {
+    "a": "Clara",
+    "b": "Morel",
+    "w": 18
+   },
+   {
+    "a": "Annie",
+    "b": "Miriam",
+    "w": 16
+   },
+   {
+    "a": "Edgar",
+    "b": "Paul",
+    "w": 15
+   },
+   {
+    "a": "London",
+    "b": "William",
+    "w": 11
+   },
+   {
+    "a": "London",
+    "b": "Morel",
+    "w": 9
+   },
+   {
+    "a": "London",
+    "b": "Paul",
+    "w": 9
+   },
+   {
+    "a": "Fanny",
+    "b": "Paul",
+    "w": 9
+   },
+   {
+    "a": "Dawes",
+    "b": "Miriam",
+    "w": 9
+   },
+   {
+    "a": "Clara",
+    "b": "Nottingham",
+    "w": 9
+   },
+   {
+    "a": "Dawes",
+    "b": "Jordan",
+    "w": 6
+   },
+   {
+    "a": "Edgar",
+    "b": "Morel",
+    "w": 6
+   },
+   {
+    "a": "Beatrice",
+    "b": "Miriam",
+    "w": 6
+   },
+   {
+    "a": "Dawes",
+    "b": "Nottingham",
+    "w": 6
+   },
+   {
+    "a": "Annie",
+    "b": "Nottingham",
+    "w": 5
+   },
+   {
+    "a": "Arthur",
+    "b": "Nottingham",
+    "w": 5
+   },
+   {
+    "a": "Jordan",
+    "b": "Morel",
+    "w": 5
+   },
+   {
+    "a": "Arthur",
+    "b": "Miriam",
+    "w": 5
+   },
+   {
+    "a": "Clara",
+    "b": "Jordan",
+    "w": 5
+   },
+   {
+    "a": "Nottingham",
+    "b": "William",
+    "w": 4
+   },
+   {
+    "a": "Arthur",
+    "b": "William",
+    "w": 4
+   },
+   {
+    "a": "Annie",
+    "b": "London",
+    "w": 4
+   },
+   {
+    "a": "Jordan",
+    "b": "Nottingham",
+    "w": 4
+   },
+   {
+    "a": "Miriam",
+    "b": "Nottingham",
+    "w": 4
+   },
+   {
+    "a": "Arthur",
+    "b": "Clara",
+    "w": 4
+   },
+   {
+    "a": "Annie",
+    "b": "Clara",
+    "w": 4
+   },
+   {
+    "a": "Miriam",
+    "b": "William",
+    "w": 3
+   },
+   {
+    "a": "Clara",
+    "b": "Edgar",
+    "w": 3
+   },
+   {
+    "a": "Clara",
+    "b": "Fanny",
+    "w": 3
+   },
+   {
+    "a": "London",
+    "b": "Nottingham",
+    "w": 2
+   },
+   {
+    "a": "Arthur",
+    "b": "London",
+    "w": 2
+   },
+   {
+    "a": "Beatrice",
+    "b": "Paul",
+    "w": 2
+   },
+   {
+    "a": "Annie",
+    "b": "Beatrice",
+    "w": 2
+   },
+   {
+    "a": "Arthur",
+    "b": "Beatrice",
+    "w": 2
+   },
+   {
+    "a": "Fanny",
+    "b": "Jordan",
+    "w": 2
+   }
+  ],
+  "method": "Name mentions; two characters are linked when named in the same paragraph (2+ times). Names found automatically: the most-named capitalised words, which can include places."
+ }
+}

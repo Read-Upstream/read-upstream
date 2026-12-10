@@ -1,0 +1,610 @@
+{
+ "slug": "a-hero-aint-nothin-but-a-sandwich",
+ "source": {
+  "name": "HathiTrust",
+  "id": "mdp.39015034652878",
+  "title": "A hero ain't nothin' but a sandwich /",
+  "url": "https://babel.hathitrust.org/cgi/pt?id=mdp.39015034652878",
+  "edition": "1973"
+ },
+ "method": "word-counts",
+ "auto": true,
+ "role": "page",
+ "label": null,
+ "words": 34529,
+ "sentences": 2274,
+ "pages": 128,
+ "hours_silent": 2.3,
+ "hours_aloud": 3.8,
+ "difficulty": {
+  "fk_grade": 5.4,
+  "words_per_sentence": 15.2,
+  "median_sentence": null,
+  "long_sentence_share": null,
+  "syllables_per_word": 1.28
+ },
+ "dialogue_share": null,
+ "generated": "2026-12-10",
+ "vocabulary": {
+  "unique_words": 4179,
+  "ttr_1000": 0.421,
+  "rare_share": 0.0405,
+  "distinctive": [
+   {
+    "w": "fronta",
+    "n": 8
+   },
+   {
+    "w": "skag",
+    "n": 20
+   },
+   {
+    "w": "wanta",
+    "n": 41
+   },
+   {
+    "w": "gainst",
+    "n": 10
+   },
+   {
+    "w": "standin",
+    "n": 16
+   },
+   {
+    "w": "pushin",
+    "n": 13
+   },
+   {
+    "w": "layin",
+    "n": 12
+   },
+   {
+    "w": "hisself",
+    "n": 8
+   },
+   {
+    "w": "offa",
+    "n": 12
+   },
+   {
+    "w": "laughin",
+    "n": 13
+   },
+   {
+    "w": "wearin",
+    "n": 15
+   },
+   {
+    "w": "holdin",
+    "n": 11
+   },
+   {
+    "w": "bein",
+    "n": 41
+   },
+   {
+    "w": "oughta",
+    "n": 9
+   },
+   {
+    "w": "givin",
+    "n": 16
+   },
+   {
+    "w": "cryin",
+    "n": 13
+   },
+   {
+    "w": "shootin",
+    "n": 8
+   },
+   {
+    "w": "pushers",
+    "n": 8
+   },
+   {
+    "w": "hangin",
+    "n": 18
+   },
+   {
+    "w": "whitey",
+    "n": 18
+   },
+   {
+    "w": "seein",
+    "n": 10
+   },
+   {
+    "w": "lyin",
+    "n": 11
+   },
+   {
+    "w": "livin",
+    "n": 26
+   },
+   {
+    "w": "singin",
+    "n": 9
+   }
+  ],
+  "words_to_know": [
+   {
+    "w": "livin",
+    "n": 26
+   },
+   {
+    "w": "feelin",
+    "n": 24
+   },
+   {
+    "w": "makin",
+    "n": 23
+   },
+   {
+    "w": "junkie",
+    "n": 22
+   },
+   {
+    "w": "whitey",
+    "n": 18
+   },
+   {
+    "w": "hangin",
+    "n": 18
+   },
+   {
+    "w": "waitin",
+    "n": 17
+   },
+   {
+    "w": "standin",
+    "n": 16
+   },
+   {
+    "w": "givin",
+    "n": 16
+   },
+   {
+    "w": "wearin",
+    "n": 15
+   },
+   {
+    "w": "runnin",
+    "n": 15
+   },
+   {
+    "w": "takin",
+    "n": 13
+   },
+   {
+    "w": "sittin",
+    "n": 13
+   },
+   {
+    "w": "pushin",
+    "n": 13
+   },
+   {
+    "w": "playin",
+    "n": 13
+   },
+   {
+    "w": "mornin",
+    "n": 13
+   },
+   {
+    "w": "laughin",
+    "n": 13
+   },
+   {
+    "w": "cryin",
+    "n": 13
+   },
+   {
+    "w": "layin",
+    "n": 12
+   },
+   {
+    "w": "holdin",
+    "n": 11
+   },
+   {
+    "w": "havin",
+    "n": 11
+   },
+   {
+    "w": "tellin",
+    "n": 10
+   },
+   {
+    "w": "seein",
+    "n": 10
+   },
+   {
+    "w": "pusher",
+    "n": 10
+   },
+   {
+    "w": "lotta",
+    "n": 10
+   },
+   {
+    "w": "gainst",
+    "n": 10
+   },
+   {
+    "w": "stepfather",
+    "n": 9
+   },
+   {
+    "w": "singin",
+    "n": 9
+   },
+   {
+    "w": "oughta",
+    "n": 9
+   },
+   {
+    "w": "callin",
+    "n": 9
+   }
+  ]
+ },
+ "arc": {
+  "points": [
+   -1.065,
+   -1.301,
+   -1.436,
+   -1.357,
+   -1.313,
+   -1.422,
+   -1.465,
+   -1.493,
+   -1.485,
+   -1.423,
+   -1.143,
+   -0.995,
+   -1.016,
+   -1.097,
+   -1.091,
+   -1.015,
+   -0.846,
+   -0.682,
+   -0.623,
+   -0.666,
+   -0.507,
+   -0.4,
+   -0.152,
+   0.043,
+   0.22,
+   0.215,
+   0.137,
+   0.12,
+   0.14,
+   0.032,
+   0.104,
+   0.166,
+   0.318,
+   0.306,
+   0.393,
+   0.475,
+   0.532,
+   0.429,
+   0.33,
+   0.001,
+   -0.476,
+   -1.061,
+   -1.462,
+   -1.767,
+   -1.83,
+   -1.801,
+   -1.611,
+   -1.32,
+   -0.887,
+   -0.274,
+   0.346,
+   0.936,
+   1.363,
+   1.562,
+   1.749,
+   1.975,
+   2.128,
+   2.183,
+   2.072,
+   1.928,
+   1.689,
+   1.491,
+   1.353,
+   1.171,
+   0.877,
+   0.573,
+   0.444,
+   0.42,
+   0.339,
+   0.405,
+   0.559,
+   0.679,
+   0.726,
+   0.809,
+   0.833,
+   0.632,
+   0.357,
+   0.309,
+   0.199,
+   0.065,
+   -0.084,
+   -0.185,
+   -0.327,
+   -0.404,
+   -0.296,
+   -0.145,
+   -0.142,
+   -0.28,
+   -0.429,
+   -0.536,
+   -0.48,
+   -0.332,
+   -0.133,
+   0.012,
+   0.258,
+   0.626,
+   0.866,
+   1.141,
+   1.494,
+   1.727
+  ],
+  "chapter_marks": [],
+  "method": "VADER word sentiment on each page's word counts (no text), 100 equal slices, smoothed, z-scored"
+ },
+ "cast": {
+  "nodes": [
+   {
+    "id": "Benjie",
+    "mentions": 103,
+    "first_chapter": 1,
+    "by_chapter": [
+     12,
+     18,
+     6,
+     10,
+     0,
+     3,
+     9,
+     9,
+     14,
+     22
+    ]
+   },
+   {
+    "id": "Butler",
+    "mentions": 88,
+    "first_chapter": 1,
+    "by_chapter": [
+     5,
+     2,
+     1,
+     9,
+     0,
+     16,
+     10,
+     6,
+     22,
+     17
+    ]
+   },
+   {
+    "id": "Nigeria",
+    "mentions": 32,
+    "first_chapter": 1,
+    "by_chapter": [
+     4,
+     0,
+     14,
+     3,
+     3,
+     0,
+     5,
+     0,
+     3,
+     0
+    ]
+   },
+   {
+    "id": "Tiger",
+    "mentions": 28,
+    "first_chapter": 1,
+    "by_chapter": [
+     1,
+     0,
+     0,
+     0,
+     15,
+     11,
+     0,
+     0,
+     0,
+     1
+    ]
+   },
+   {
+    "id": "Cohen",
+    "mentions": 23,
+    "first_chapter": 1,
+    "by_chapter": [
+     2,
+     2,
+     1,
+     11,
+     4,
+     0,
+     3,
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "id": "Kenny",
+    "mentions": 20,
+    "first_chapter": 6,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     7,
+     1,
+     0,
+     7,
+     5
+    ]
+   },
+   {
+    "id": "Lee",
+    "mentions": 18,
+    "first_chapter": 1,
+    "by_chapter": [
+     7,
+     1,
+     0,
+     0,
+     0,
+     1,
+     4,
+     1,
+     0,
+     4
+    ]
+   },
+   {
+    "id": "Jimmy",
+    "mentions": 17,
+    "first_chapter": 1,
+    "by_chapter": [
+     7,
+     0,
+     0,
+     0,
+     0,
+     1,
+     4,
+     1,
+     0,
+     4
+    ]
+   },
+   {
+    "id": "Emma",
+    "mentions": 17,
+    "first_chapter": 4,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     1,
+     1,
+     0,
+     9,
+     2,
+     4,
+     0
+    ]
+   }
+  ],
+  "edges": [
+   {
+    "a": "Benjie",
+    "b": "Butler",
+    "w": 19
+   },
+   {
+    "a": "Jimmy",
+    "b": "Lee",
+    "w": 9
+   },
+   {
+    "a": "Cohen",
+    "b": "Nigeria",
+    "w": 9
+   },
+   {
+    "a": "Benjie",
+    "b": "Nigeria",
+    "w": 9
+   },
+   {
+    "a": "Benjie",
+    "b": "Emma",
+    "w": 8
+   },
+   {
+    "a": "Kenny",
+    "b": "Tiger",
+    "w": 5
+   },
+   {
+    "a": "Butler",
+    "b": "Emma",
+    "w": 5
+   },
+   {
+    "a": "Lee",
+    "b": "Nigeria",
+    "w": 4
+   },
+   {
+    "a": "Jimmy",
+    "b": "Nigeria",
+    "w": 4
+   },
+   {
+    "a": "Butler",
+    "b": "Kenny",
+    "w": 4
+   },
+   {
+    "a": "Benjie",
+    "b": "Lee",
+    "w": 3
+   },
+   {
+    "a": "Benjie",
+    "b": "Jimmy",
+    "w": 3
+   },
+   {
+    "a": "Butler",
+    "b": "Tiger",
+    "w": 3
+   },
+   {
+    "a": "Cohen",
+    "b": "Lee",
+    "w": 3
+   },
+   {
+    "a": "Cohen",
+    "b": "Jimmy",
+    "w": 3
+   },
+   {
+    "a": "Butler",
+    "b": "Nigeria",
+    "w": 3
+   },
+   {
+    "a": "Butler",
+    "b": "Lee",
+    "w": 3
+   },
+   {
+    "a": "Butler",
+    "b": "Jimmy",
+    "w": 3
+   }
+  ],
+  "slices": 10,
+  "method": "The most-named proper nouns in HathiTrust's per-page word counts (can include places). Two are linked when named on the same page 3+ times. Columns are tenths of the book."
+ }
+}

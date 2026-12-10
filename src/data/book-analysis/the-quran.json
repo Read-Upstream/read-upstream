@@ -1,0 +1,886 @@
+{
+ "slug": "the-quran",
+ "source": {
+  "name": "HathiTrust",
+  "id": "hvd.32044133772822",
+  "title": "The Qur'an /",
+  "url": "https://babel.hathitrust.org/cgi/pt?id=hvd.32044133772822",
+  "edition": "2008"
+ },
+ "method": "word-counts",
+ "auto": true,
+ "role": "page",
+ "label": null,
+ "words": 168517,
+ "sentences": 8295,
+ "pages": 480,
+ "hours_silent": 11.2,
+ "hours_aloud": 18.7,
+ "difficulty": {
+  "fk_grade": 8.4,
+  "words_per_sentence": 20.3,
+  "median_sentence": null,
+  "long_sentence_share": null,
+  "syllables_per_word": 1.36
+ },
+ "dialogue_share": null,
+ "generated": "2026-12-10",
+ "vocabulary": {
+  "unique_words": 8540,
+  "ttr_1000": 0.378,
+  "rare_share": 0.0268,
+  "distinctive": [
+   {
+    "w": "disbelievers",
+    "n": 382
+   },
+   {
+    "w": "anic",
+    "n": 11
+   },
+   {
+    "w": "evildoers",
+    "n": 82
+   },
+   {
+    "w": "suras",
+    "n": 24
+   },
+   {
+    "w": "sura",
+    "n": 135
+   },
+   {
+    "w": "idolaters",
+    "n": 39
+   },
+   {
+    "w": "forbearing",
+    "n": 11
+   },
+   {
+    "w": "polytheists",
+    "n": 21
+   },
+   {
+    "w": "xxxvii",
+    "n": 30
+   },
+   {
+    "w": "disbelieved",
+    "n": 28
+   },
+   {
+    "w": "wrongdoers",
+    "n": 35
+   },
+   {
+    "w": "disbelieve",
+    "n": 46
+   },
+   {
+    "w": "prophethood",
+    "n": 10
+   },
+   {
+    "w": "jinn",
+    "n": 39
+   },
+   {
+    "w": "messengers",
+    "n": 137
+   },
+   {
+    "w": "xxxviii",
+    "n": 9
+   },
+   {
+    "w": "believers",
+    "n": 320
+   },
+   {
+    "w": "heedless",
+    "n": 9
+   },
+   {
+    "w": "disbelieving",
+    "n": 13
+   },
+   {
+    "w": "torment",
+    "n": 152
+   },
+   {
+    "w": "merciful",
+    "n": 114
+   },
+   {
+    "w": "lawbreakers",
+    "n": 9
+   },
+   {
+    "w": "astray",
+    "n": 74
+   },
+   {
+    "w": "xxxi",
+    "n": 10
+   }
+  ],
+  "words_to_know": [
+   {
+    "w": "disbelievers",
+    "n": 382
+   },
+   {
+    "w": "messengers",
+    "n": 137
+   },
+   {
+    "w": "merciful",
+    "n": 114
+   },
+   {
+    "w": "evildoers",
+    "n": 82
+   },
+   {
+    "w": "astray",
+    "n": 74
+   },
+   {
+    "w": "wronged",
+    "n": 52
+   },
+   {
+    "w": "steadfast",
+    "n": 46
+   },
+   {
+    "w": "disbelieve",
+    "n": 46
+   },
+   {
+    "w": "hypocrites",
+    "n": 41
+   },
+   {
+    "w": "idolaters",
+    "n": 39
+   },
+   {
+    "w": "wrongdoers",
+    "n": 35
+   },
+   {
+    "w": "recited",
+    "n": 35
+   },
+   {
+    "w": "forefathers",
+    "n": 33
+   },
+   {
+    "w": "worshipped",
+    "n": 31
+   },
+   {
+    "w": "graced",
+    "n": 31
+   },
+   {
+    "w": "xxxvii",
+    "n": 30
+   },
+   {
+    "w": "recite",
+    "n": 30
+   },
+   {
+    "w": "disbelieved",
+    "n": 28
+   },
+   {
+    "w": "exalted",
+    "n": 27
+   },
+   {
+    "w": "repentance",
+    "n": 26
+   },
+   {
+    "w": "willed",
+    "n": 24
+   },
+   {
+    "w": "sorcery",
+    "n": 23
+   },
+   {
+    "w": "reckoning",
+    "n": 23
+   },
+   {
+    "w": "oaths",
+    "n": 21
+   },
+   {
+    "w": "falsehood",
+    "n": 21
+   },
+   {
+    "w": "agonizing",
+    "n": 20
+   },
+   {
+    "w": "hasten",
+    "n": 19
+   },
+   {
+    "w": "contrasted",
+    "n": 18
+   },
+   {
+    "w": "ascribe",
+    "n": 18
+   },
+   {
+    "w": "respite",
+    "n": 17
+   }
+  ]
+ },
+ "arc": {
+  "points": [
+   1.802,
+   1.553,
+   1.382,
+   1.287,
+   1.107,
+   0.976,
+   0.837,
+   0.607,
+   0.313,
+   0.117,
+   0.108,
+   0.114,
+   0.035,
+   0.155,
+   0.161,
+   0.168,
+   0.26,
+   0.317,
+   0.228,
+   0.113,
+   -0.07,
+   -0.228,
+   -0.599,
+   -0.945,
+   -1.306,
+   -1.68,
+   -1.979,
+   -2.141,
+   -2.297,
+   -2.336,
+   -2.319,
+   -2.058,
+   -1.797,
+   -1.439,
+   -1.1,
+   -0.739,
+   -0.436,
+   -0.072,
+   0.2,
+   0.453,
+   0.632,
+   0.765,
+   0.783,
+   0.812,
+   0.722,
+   0.636,
+   0.418,
+   0.279,
+   0.127,
+   -0.112,
+   -0.214,
+   -0.312,
+   -0.419,
+   -0.371,
+   -0.325,
+   -0.18,
+   -0.098,
+   0.009,
+   0.166,
+   0.256,
+   0.456,
+   0.679,
+   0.777,
+   0.873,
+   1.019,
+   1.163,
+   1.263,
+   1.208,
+   1.091,
+   0.883,
+   0.645,
+   0.474,
+   0.32,
+   0.097,
+   -0.185,
+   -0.389,
+   -0.384,
+   -0.224,
+   -0.062,
+   0.166,
+   0.427,
+   0.669,
+   0.792,
+   0.982,
+   1.104,
+   1.211,
+   1.179,
+   1.148,
+   0.964,
+   0.645,
+   0.286,
+   0.008,
+   -0.271,
+   -0.544,
+   -0.962,
+   -1.501,
+   -1.78,
+   -2.011,
+   -2.191,
+   -2.35
+  ],
+  "chapter_marks": [],
+  "method": "VADER word sentiment on each page's word counts (no text), 100 equal slices, smoothed, z-scored"
+ },
+ "cast": {
+  "nodes": [
+   {
+    "id": "Moses",
+    "mentions": 171,
+    "first_chapter": 1,
+    "by_chapter": [
+     9,
+     6,
+     9,
+     25,
+     16,
+     30,
+     43,
+     11,
+     5,
+     17
+    ]
+   },
+   {
+    "id": "Quran",
+    "mentions": 164,
+    "first_chapter": 1,
+    "by_chapter": [
+     87,
+     1,
+     7,
+     6,
+     16,
+     8,
+     8,
+     13,
+     8,
+     10
+    ]
+   },
+   {
+    "id": "Muhammad",
+    "mentions": 163,
+    "first_chapter": 1,
+    "by_chapter": [
+     43,
+     9,
+     6,
+     7,
+     9,
+     12,
+     8,
+     5,
+     5,
+     59
+    ]
+   },
+   {
+    "id": "Qur",
+    "mentions": 127,
+    "first_chapter": 1,
+    "by_chapter": [
+     88,
+     3,
+     4,
+     3,
+     7,
+     3,
+     6,
+     4,
+     7,
+     2
+    ]
+   },
+   {
+    "id": "Qur'an",
+    "mentions": 116,
+    "first_chapter": 1,
+    "by_chapter": [
+     56,
+     1,
+     0,
+     0,
+     2,
+     4,
+     2,
+     1,
+     4,
+     46
+    ]
+   },
+   {
+    "id": "Hell",
+    "mentions": 110,
+    "first_chapter": 1,
+    "by_chapter": [
+     1,
+     3,
+     9,
+     10,
+     15,
+     11,
+     5,
+     19,
+     14,
+     23
+    ]
+   },
+   {
+    "id": "Abraham",
+    "mentions": 102,
+    "first_chapter": 1,
+    "by_chapter": [
+     4,
+     31,
+     9,
+     6,
+     4,
+     13,
+     8,
+     8,
+     6,
+     13
+    ]
+   },
+   {
+    "id": "Pharaoh",
+    "mentions": 87,
+    "first_chapter": 1,
+    "by_chapter": [
+     2,
+     1,
+     0,
+     14,
+     4,
+     10,
+     21,
+     14,
+     6,
+     15
+    ]
+   },
+   {
+    "id": "Mecca",
+    "mentions": 73,
+    "first_chapter": 1,
+    "by_chapter": [
+     20,
+     7,
+     2,
+     4,
+     5,
+     4,
+     5,
+     4,
+     7,
+     15
+    ]
+   },
+   {
+    "id": "Satan",
+    "mentions": 72,
+    "first_chapter": 1,
+    "by_chapter": [
+     2,
+     7,
+     12,
+     9,
+     11,
+     10,
+     5,
+     5,
+     5,
+     6
+    ]
+   },
+   {
+    "id": "Hereafter",
+    "mentions": 67,
+    "first_chapter": 1,
+    "by_chapter": [
+     3,
+     11,
+     9,
+     6,
+     14,
+     4,
+     6,
+     7,
+     2,
+     5
+    ]
+   },
+   {
+    "id": "Razi",
+    "mentions": 67,
+    "first_chapter": 1,
+    "by_chapter": [
+     3,
+     11,
+     11,
+     3,
+     7,
+     7,
+     2,
+     2,
+     8,
+     13
+    ]
+   }
+  ],
+  "edges": [
+   {
+    "a": "Qur",
+    "b": "Quran",
+    "w": 37
+   },
+   {
+    "a": "Muhammad",
+    "b": "Qur'an",
+    "w": 35
+   },
+   {
+    "a": "Muhammad",
+    "b": "Quran",
+    "w": 25
+   },
+   {
+    "a": "Qur'an",
+    "b": "Quran",
+    "w": 25
+   },
+   {
+    "a": "Moses",
+    "b": "Pharaoh",
+    "w": 25
+   },
+   {
+    "a": "Qur",
+    "b": "Qur'an",
+    "w": 24
+   },
+   {
+    "a": "Muhammad",
+    "b": "Qur",
+    "w": 23
+   },
+   {
+    "a": "Abraham",
+    "b": "Muhammad",
+    "w": 23
+   },
+   {
+    "a": "Moses",
+    "b": "Muhammad",
+    "w": 23
+   },
+   {
+    "a": "Hell",
+    "b": "Muhammad",
+    "w": 20
+   },
+   {
+    "a": "Mecca",
+    "b": "Muhammad",
+    "w": 19
+   },
+   {
+    "a": "Abraham",
+    "b": "Moses",
+    "w": 17
+   },
+   {
+    "a": "Moses",
+    "b": "Quran",
+    "w": 16
+   },
+   {
+    "a": "Hell",
+    "b": "Satan",
+    "w": 16
+   },
+   {
+    "a": "Mecca",
+    "b": "Qur'an",
+    "w": 15
+   },
+   {
+    "a": "Hereafter",
+    "b": "Muhammad",
+    "w": 15
+   },
+   {
+    "a": "Hell",
+    "b": "Moses",
+    "w": 15
+   },
+   {
+    "a": "Hereafter",
+    "b": "Quran",
+    "w": 14
+   },
+   {
+    "a": "Muhammad",
+    "b": "Satan",
+    "w": 14
+   },
+   {
+    "a": "Abraham",
+    "b": "Mecca",
+    "w": 13
+   },
+   {
+    "a": "Hell",
+    "b": "Qur'an",
+    "w": 13
+   },
+   {
+    "a": "Moses",
+    "b": "Qur'an",
+    "w": 13
+   },
+   {
+    "a": "Abraham",
+    "b": "Qur'an",
+    "w": 12
+   },
+   {
+    "a": "Mecca",
+    "b": "Qur",
+    "w": 12
+   },
+   {
+    "a": "Abraham",
+    "b": "Hell",
+    "w": 12
+   },
+   {
+    "a": "Hereafter",
+    "b": "Razi",
+    "w": 12
+   },
+   {
+    "a": "Abraham",
+    "b": "Satan",
+    "w": 12
+   },
+   {
+    "a": "Mecca",
+    "b": "Quran",
+    "w": 11
+   },
+   {
+    "a": "Quran",
+    "b": "Razi",
+    "w": 11
+   },
+   {
+    "a": "Quran",
+    "b": "Satan",
+    "w": 11
+   },
+   {
+    "a": "Hereafter",
+    "b": "Moses",
+    "w": 11
+   },
+   {
+    "a": "Razi",
+    "b": "Satan",
+    "w": 11
+   },
+   {
+    "a": "Hell",
+    "b": "Razi",
+    "w": 11
+   },
+   {
+    "a": "Hell",
+    "b": "Quran",
+    "w": 10
+   },
+   {
+    "a": "Abraham",
+    "b": "Razi",
+    "w": 10
+   },
+   {
+    "a": "Mecca",
+    "b": "Moses",
+    "w": 10
+   },
+   {
+    "a": "Hell",
+    "b": "Pharaoh",
+    "w": 9
+   },
+   {
+    "a": "Abraham",
+    "b": "Quran",
+    "w": 8
+   },
+   {
+    "a": "Moses",
+    "b": "Qur",
+    "w": 8
+   },
+   {
+    "a": "Moses",
+    "b": "Satan",
+    "w": 8
+   },
+   {
+    "a": "Hell",
+    "b": "Hereafter",
+    "w": 8
+   },
+   {
+    "a": "Hereafter",
+    "b": "Satan",
+    "w": 8
+   },
+   {
+    "a": "Muhammad",
+    "b": "Razi",
+    "w": 8
+   },
+   {
+    "a": "Hereafter",
+    "b": "Qur'an",
+    "w": 7
+   },
+   {
+    "a": "Hereafter",
+    "b": "Qur",
+    "w": 7
+   },
+   {
+    "a": "Pharaoh",
+    "b": "Quran",
+    "w": 7
+   },
+   {
+    "a": "Moses",
+    "b": "Razi",
+    "w": 7
+   },
+   {
+    "a": "Abraham",
+    "b": "Hereafter",
+    "w": 7
+   },
+   {
+    "a": "Qur",
+    "b": "Satan",
+    "w": 7
+   },
+   {
+    "a": "Mecca",
+    "b": "Pharaoh",
+    "w": 7
+   },
+   {
+    "a": "Hell",
+    "b": "Mecca",
+    "w": 7
+   },
+   {
+    "a": "Abraham",
+    "b": "Qur",
+    "w": 6
+   },
+   {
+    "a": "Hell",
+    "b": "Qur",
+    "w": 6
+   },
+   {
+    "a": "Qur",
+    "b": "Razi",
+    "w": 6
+   },
+   {
+    "a": "Qur'an",
+    "b": "Razi",
+    "w": 6
+   },
+   {
+    "a": "Qur'an",
+    "b": "Satan",
+    "w": 6
+   },
+   {
+    "a": "Hereafter",
+    "b": "Mecca",
+    "w": 6
+   },
+   {
+    "a": "Mecca",
+    "b": "Razi",
+    "w": 6
+   },
+   {
+    "a": "Muhammad",
+    "b": "Pharaoh",
+    "w": 6
+   },
+   {
+    "a": "Pharaoh",
+    "b": "Qur'an",
+    "w": 6
+   },
+   {
+    "a": "Abraham",
+    "b": "Pharaoh",
+    "w": 5
+   },
+   {
+    "a": "Mecca",
+    "b": "Satan",
+    "w": 4
+   },
+   {
+    "a": "Pharaoh",
+    "b": "Satan",
+    "w": 3
+   }
+  ],
+  "slices": 10,
+  "method": "The most-named proper nouns in HathiTrust's per-page word counts (can include places). Two are linked when named on the same page 3+ times. Columns are tenths of the book."
+ }
+}

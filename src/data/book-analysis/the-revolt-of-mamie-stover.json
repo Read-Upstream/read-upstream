@@ -1,0 +1,846 @@
+{
+ "slug": "the-revolt-of-mamie-stover",
+ "source": {
+  "name": "HathiTrust",
+  "id": "osu.32435069208767",
+  "title": "The revolt of Mamie Stover /",
+  "url": "https://babel.hathitrust.org/cgi/pt?id=osu.32435069208767",
+  "edition": "1960"
+ },
+ "method": "word-counts",
+ "auto": true,
+ "role": "page",
+ "label": null,
+ "words": 64336,
+ "sentences": 4625,
+ "pages": 226,
+ "hours_silent": 4.3,
+ "hours_aloud": 7.1,
+ "difficulty": {
+  "fk_grade": 5.9,
+  "words_per_sentence": 13.9,
+  "median_sentence": null,
+  "long_sentence_share": null,
+  "syllables_per_word": 1.36
+ },
+ "dialogue_share": null,
+ "generated": "2026-12-10",
+ "vocabulary": {
+  "unique_words": 6560,
+  "ttr_1000": 0.407,
+  "rare_share": 0.0338,
+  "distinctive": [
+   {
+    "w": "madams",
+    "n": 24
+   },
+   {
+    "w": "juleps",
+    "n": 10
+   },
+   {
+    "w": "goddam",
+    "n": 40
+   },
+   {
+    "w": "hilltop",
+    "n": 54
+   },
+   {
+    "w": "niggers",
+    "n": 34
+   },
+   {
+    "w": "taxicab",
+    "n": 10
+   },
+   {
+    "w": "brothel",
+    "n": 35
+   },
+   {
+    "w": "tradesmen",
+    "n": 11
+   },
+   {
+    "w": "brothels",
+    "n": 15
+   },
+   {
+    "w": "whores",
+    "n": 29
+   },
+   {
+    "w": "telephoned",
+    "n": 8
+   },
+   {
+    "w": "madam",
+    "n": 19
+   },
+   {
+    "w": "tart",
+    "n": 11
+   },
+   {
+    "w": "nigger",
+    "n": 10
+   },
+   {
+    "w": "scar",
+    "n": 26
+   },
+   {
+    "w": "cheque",
+    "n": 13
+   },
+   {
+    "w": "travelling",
+    "n": 57
+   },
+   {
+    "w": "bunk",
+    "n": 11
+   },
+   {
+    "w": "curfew",
+    "n": 8
+   },
+   {
+    "w": "whisky",
+    "n": 14
+   },
+   {
+    "w": "segregated",
+    "n": 8
+   },
+   {
+    "w": "whore",
+    "n": 22
+   },
+   {
+    "w": "sailors",
+    "n": 14
+   },
+   {
+    "w": "brandy",
+    "n": 8
+   }
+  ],
+  "words_to_know": [
+   {
+    "w": "hilltop",
+    "n": 54
+   },
+   {
+    "w": "goddam",
+    "n": 40
+   },
+   {
+    "w": "brothel",
+    "n": 35
+   },
+   {
+    "w": "niggers",
+    "n": 34
+   },
+   {
+    "w": "brothels",
+    "n": 15
+   },
+   {
+    "w": "tradesmen",
+    "n": 11
+   },
+   {
+    "w": "taxicab",
+    "n": 10
+   },
+   {
+    "w": "telephoned",
+    "n": 8
+   },
+   {
+    "w": "tarts",
+    "n": 7
+   },
+   {
+    "w": "scarred",
+    "n": 7
+   },
+   {
+    "w": "lighted",
+    "n": 7
+   },
+   {
+    "w": "aeroplane",
+    "n": 7
+   },
+   {
+    "w": "aborigines",
+    "n": 7
+   },
+   {
+    "w": "saucer",
+    "n": 6
+   },
+   {
+    "w": "resented",
+    "n": 6
+   },
+   {
+    "w": "mastiff",
+    "n": 6
+   },
+   {
+    "w": "cheques",
+    "n": 6
+   },
+   {
+    "w": "chauffeur",
+    "n": 6
+   },
+   {
+    "w": "carpenters",
+    "n": 6
+   },
+   {
+    "w": "yearning",
+    "n": 5
+   },
+   {
+    "w": "harlot",
+    "n": 5
+   },
+   {
+    "w": "freighter",
+    "n": 5
+   },
+   {
+    "w": "burlesque",
+    "n": 5
+   },
+   {
+    "w": "tropics",
+    "n": 4
+   },
+   {
+    "w": "trodden",
+    "n": 4
+   },
+   {
+    "w": "stroked",
+    "n": 4
+   },
+   {
+    "w": "stratified",
+    "n": 4
+   },
+   {
+    "w": "shuddered",
+    "n": 4
+   },
+   {
+    "w": "showroom",
+    "n": 4
+   },
+   {
+    "w": "rummy",
+    "n": 4
+   }
+  ]
+ },
+ "arc": {
+  "points": [
+   -0.647,
+   -0.679,
+   -0.735,
+   -0.775,
+   -0.744,
+   -0.78,
+   -0.697,
+   -0.621,
+   -0.626,
+   -0.61,
+   -0.538,
+   -0.388,
+   -0.203,
+   -0.123,
+   -0.045,
+   -0.0,
+   0.107,
+   0.286,
+   0.445,
+   0.64,
+   0.778,
+   0.867,
+   1.033,
+   1.215,
+   1.387,
+   1.508,
+   1.614,
+   1.694,
+   1.649,
+   1.639,
+   1.601,
+   1.525,
+   1.466,
+   1.412,
+   1.329,
+   1.2,
+   1.116,
+   1.141,
+   1.124,
+   1.187,
+   1.229,
+   1.254,
+   1.239,
+   1.198,
+   1.221,
+   1.205,
+   1.179,
+   1.172,
+   1.097,
+   1.051,
+   0.978,
+   0.956,
+   1.029,
+   1.004,
+   0.91,
+   0.727,
+   0.467,
+   0.229,
+   -0.024,
+   -0.233,
+   -0.479,
+   -0.827,
+   -1.122,
+   -1.229,
+   -1.229,
+   -1.124,
+   -1.024,
+   -0.945,
+   -0.889,
+   -0.859,
+   -0.758,
+   -0.632,
+   -0.631,
+   -0.716,
+   -0.875,
+   -0.975,
+   -1.016,
+   -1.031,
+   -0.933,
+   -0.848,
+   -0.83,
+   -0.795,
+   -0.73,
+   -0.574,
+   -0.526,
+   -0.549,
+   -0.617,
+   -0.828,
+   -1.034,
+   -1.153,
+   -1.245,
+   -1.282,
+   -1.39,
+   -1.413,
+   -1.354,
+   -1.245,
+   -1.145,
+   -1.028,
+   -0.928,
+   -0.829
+  ],
+  "chapter_marks": [],
+  "method": "VADER word sentiment on each page's word counts (no text), 100 equal slices, smoothed, z-scored"
+ },
+ "cast": {
+  "nodes": [
+   {
+    "id": "Mamie",
+    "mentions": 377,
+    "first_chapter": 1,
+    "by_chapter": [
+     29,
+     23,
+     11,
+     0,
+     28,
+     43,
+     59,
+     49,
+     75,
+     60
+    ]
+   },
+   {
+    "id": "Stover",
+    "mentions": 126,
+    "first_chapter": 1,
+    "by_chapter": [
+     28,
+     22,
+     7,
+     0,
+     6,
+     12,
+     10,
+     17,
+     13,
+     11
+    ]
+   },
+   {
+    "id": "Hawaii",
+    "mentions": 124,
+    "first_chapter": 1,
+    "by_chapter": [
+     2,
+     3,
+     33,
+     27,
+     6,
+     11,
+     8,
+     11,
+     15,
+     8
+    ]
+   },
+   {
+    "id": "Bertha",
+    "mentions": 107,
+    "first_chapter": 2,
+    "by_chapter": [
+     0,
+     7,
+     13,
+     3,
+     32,
+     12,
+     12,
+     3,
+     25,
+     0
+    ]
+   },
+   {
+    "id": "Honolulu",
+    "mentions": 80,
+    "first_chapter": 1,
+    "by_chapter": [
+     2,
+     12,
+     12,
+     21,
+     1,
+     4,
+     22,
+     2,
+     2,
+     2
+    ]
+   },
+   {
+    "id": "Hollywood",
+    "mentions": 67,
+    "first_chapter": 1,
+    "by_chapter": [
+     14,
+     19,
+     3,
+     0,
+     17,
+     8,
+     2,
+     0,
+     2,
+     2
+    ]
+   },
+   {
+    "id": "Waikiki",
+    "mentions": 52,
+    "first_chapter": 3,
+    "by_chapter": [
+     0,
+     0,
+     2,
+     9,
+     0,
+     1,
+     0,
+     32,
+     4,
+     4
+    ]
+   },
+   {
+    "id": "Joe",
+    "mentions": 51,
+    "first_chapter": 9,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     28,
+     23
+    ]
+   },
+   {
+    "id": "Parchman",
+    "mentions": 48,
+    "first_chapter": 2,
+    "by_chapter": [
+     0,
+     7,
+     11,
+     3,
+     9,
+     6,
+     6,
+     1,
+     4,
+     1
+    ]
+   },
+   {
+    "id": "United",
+    "mentions": 46,
+    "first_chapter": 1,
+    "by_chapter": [
+     2,
+     0,
+     6,
+     5,
+     0,
+     1,
+     8,
+     7,
+     15,
+     2
+    ]
+   },
+   {
+    "id": "States",
+    "mentions": 44,
+    "first_chapter": 1,
+    "by_chapter": [
+     2,
+     0,
+     4,
+     5,
+     0,
+     1,
+     8,
+     7,
+     15,
+     2
+    ]
+   },
+   {
+    "id": "Jimmie",
+    "mentions": 34,
+    "first_chapter": 3,
+    "by_chapter": [
+     0,
+     0,
+     3,
+     3,
+     3,
+     3,
+     2,
+     9,
+     1,
+     10
+    ]
+   }
+  ],
+  "edges": [
+   {
+    "a": "Mamie",
+    "b": "Stover",
+    "w": 72
+   },
+   {
+    "a": "Hawaii",
+    "b": "Mamie",
+    "w": 44
+   },
+   {
+    "a": "Bertha",
+    "b": "Mamie",
+    "w": 39
+   },
+   {
+    "a": "States",
+    "b": "United",
+    "w": 35
+   },
+   {
+    "a": "Bertha",
+    "b": "Parchman",
+    "w": 32
+   },
+   {
+    "a": "Hollywood",
+    "b": "Mamie",
+    "w": 29
+   },
+   {
+    "a": "Mamie",
+    "b": "Parchman",
+    "w": 26
+   },
+   {
+    "a": "Honolulu",
+    "b": "Mamie",
+    "w": 24
+   },
+   {
+    "a": "Hawaii",
+    "b": "Stover",
+    "w": 22
+   },
+   {
+    "a": "Hawaii",
+    "b": "United",
+    "w": 21
+   },
+   {
+    "a": "Hawaii",
+    "b": "States",
+    "w": 21
+   },
+   {
+    "a": "Hawaii",
+    "b": "Honolulu",
+    "w": 20
+   },
+   {
+    "a": "Bertha",
+    "b": "Stover",
+    "w": 19
+   },
+   {
+    "a": "Mamie",
+    "b": "United",
+    "w": 18
+   },
+   {
+    "a": "Mamie",
+    "b": "States",
+    "w": 18
+   },
+   {
+    "a": "Bertha",
+    "b": "Hollywood",
+    "w": 18
+   },
+   {
+    "a": "Honolulu",
+    "b": "Stover",
+    "w": 17
+   },
+   {
+    "a": "Hollywood",
+    "b": "Stover",
+    "w": 17
+   },
+   {
+    "a": "Bertha",
+    "b": "Hawaii",
+    "w": 16
+   },
+   {
+    "a": "Jimmie",
+    "b": "Mamie",
+    "w": 16
+   },
+   {
+    "a": "Parchman",
+    "b": "Stover",
+    "w": 14
+   },
+   {
+    "a": "Bertha",
+    "b": "Honolulu",
+    "w": 14
+   },
+   {
+    "a": "Honolulu",
+    "b": "Parchman",
+    "w": 13
+   },
+   {
+    "a": "Hawaii",
+    "b": "Waikiki",
+    "w": 13
+   },
+   {
+    "a": "Mamie",
+    "b": "Waikiki",
+    "w": 13
+   },
+   {
+    "a": "Joe",
+    "b": "Mamie",
+    "w": 13
+   },
+   {
+    "a": "Hollywood",
+    "b": "Parchman",
+    "w": 11
+   },
+   {
+    "a": "Hawaii",
+    "b": "Hollywood",
+    "w": 10
+   },
+   {
+    "a": "Hollywood",
+    "b": "Honolulu",
+    "w": 9
+   },
+   {
+    "a": "Hawaii",
+    "b": "Parchman",
+    "w": 9
+   },
+   {
+    "a": "Honolulu",
+    "b": "United",
+    "w": 9
+   },
+   {
+    "a": "Honolulu",
+    "b": "States",
+    "w": 9
+   },
+   {
+    "a": "Bertha",
+    "b": "United",
+    "w": 8
+   },
+   {
+    "a": "Bertha",
+    "b": "States",
+    "w": 8
+   },
+   {
+    "a": "Stover",
+    "b": "United",
+    "w": 7
+   },
+   {
+    "a": "States",
+    "b": "Stover",
+    "w": 7
+   },
+   {
+    "a": "United",
+    "b": "Waikiki",
+    "w": 7
+   },
+   {
+    "a": "States",
+    "b": "Waikiki",
+    "w": 7
+   },
+   {
+    "a": "Bertha",
+    "b": "Jimmie",
+    "w": 6
+   },
+   {
+    "a": "Hawaii",
+    "b": "Jimmie",
+    "w": 5
+   },
+   {
+    "a": "Hollywood",
+    "b": "United",
+    "w": 5
+   },
+   {
+    "a": "Hollywood",
+    "b": "States",
+    "w": 5
+   },
+   {
+    "a": "Parchman",
+    "b": "United",
+    "w": 5
+   },
+   {
+    "a": "Parchman",
+    "b": "States",
+    "w": 5
+   },
+   {
+    "a": "Hollywood",
+    "b": "Jimmie",
+    "w": 4
+   },
+   {
+    "a": "Jimmie",
+    "b": "United",
+    "w": 4
+   },
+   {
+    "a": "Jimmie",
+    "b": "States",
+    "w": 4
+   },
+   {
+    "a": "Jimmie",
+    "b": "Stover",
+    "w": 4
+   },
+   {
+    "a": "Stover",
+    "b": "Waikiki",
+    "w": 4
+   },
+   {
+    "a": "Jimmie",
+    "b": "Waikiki",
+    "w": 4
+   },
+   {
+    "a": "Joe",
+    "b": "Stover",
+    "w": 4
+   },
+   {
+    "a": "Hawaii",
+    "b": "Joe",
+    "w": 4
+   },
+   {
+    "a": "Jimmie",
+    "b": "Parchman",
+    "w": 3
+   },
+   {
+    "a": "Honolulu",
+    "b": "Waikiki",
+    "w": 3
+   },
+   {
+    "a": "Jimmie",
+    "b": "Joe",
+    "w": 3
+   }
+  ],
+  "slices": 10,
+  "method": "The most-named proper nouns in HathiTrust's per-page word counts (can include places). Two are linked when named on the same page 3+ times. Columns are tenths of the book."
+ }
+}

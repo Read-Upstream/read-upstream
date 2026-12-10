@@ -1,0 +1,841 @@
+{
+ "slug": "neuromancer",
+ "source": {
+  "name": "HathiTrust",
+  "id": "hvd.32044135011930",
+  "title": "Neuromancer /",
+  "url": "https://babel.hathitrust.org/cgi/pt?id=hvd.32044135011930",
+  "edition": "1984"
+ },
+ "method": "word-counts",
+ "auto": true,
+ "role": "page",
+ "label": null,
+ "words": 80517,
+ "sentences": 7974,
+ "pages": 263,
+ "hours_silent": 5.4,
+ "hours_aloud": 8.9,
+ "difficulty": {
+  "fk_grade": 4.4,
+  "words_per_sentence": 10.1,
+  "median_sentence": null,
+  "long_sentence_share": null,
+  "syllables_per_word": 1.36
+ },
+ "dialogue_share": null,
+ "generated": "2026-12-10",
+ "vocabulary": {
+  "unique_words": 8849,
+  "ttr_1000": 0.479,
+  "rare_share": 0.0458,
+  "distinctive": [
+   {
+    "w": "shuriken",
+    "n": 17
+   },
+   {
+    "w": "flatlined",
+    "n": 8
+   },
+   {
+    "w": "derm",
+    "n": 10
+   },
+   {
+    "w": "shivered",
+    "n": 10
+   },
+   {
+    "w": "goddam",
+    "n": 15
+   },
+   {
+    "w": "cyberspace",
+    "n": 24
+   },
+   {
+    "w": "holograms",
+    "n": 12
+   },
+   {
+    "w": "sacs",
+    "n": 11
+   },
+   {
+    "w": "peered",
+    "n": 8
+   },
+   {
+    "w": "spindle",
+    "n": 22
+   },
+   {
+    "w": "artiste",
+    "n": 11
+   },
+   {
+    "w": "shrugged",
+    "n": 33
+   },
+   {
+    "w": "jacked",
+    "n": 29
+   },
+   {
+    "w": "nodded",
+    "n": 39
+   },
+   {
+    "w": "glanced",
+    "n": 20
+   },
+   {
+    "w": "grinned",
+    "n": 10
+   },
+   {
+    "w": "hunched",
+    "n": 8
+   },
+   {
+    "w": "blinked",
+    "n": 12
+   },
+   {
+    "w": "crumpled",
+    "n": 10
+   },
+   {
+    "w": "fumbled",
+    "n": 10
+   },
+   {
+    "w": "cheekbones",
+    "n": 8
+   },
+   {
+    "w": "cubicle",
+    "n": 12
+   },
+   {
+    "w": "flicked",
+    "n": 8
+   },
+   {
+    "w": "stared",
+    "n": 35
+   }
+  ],
+  "words_to_know": [
+   {
+    "w": "jacked",
+    "n": 29
+   },
+   {
+    "w": "cyberspace",
+    "n": 24
+   },
+   {
+    "w": "spindle",
+    "n": 22
+   },
+   {
+    "w": "glanced",
+    "n": 20
+   },
+   {
+    "w": "shuriken",
+    "n": 17
+   },
+   {
+    "w": "goddam",
+    "n": 15
+   },
+   {
+    "w": "ragged",
+    "n": 12
+   },
+   {
+    "w": "holograms",
+    "n": 12
+   },
+   {
+    "w": "cubicle",
+    "n": 12
+   },
+   {
+    "w": "blinked",
+    "n": 12
+   },
+   {
+    "w": "artiste",
+    "n": 11
+   },
+   {
+    "w": "shivered",
+    "n": 10
+   },
+   {
+    "w": "pancreas",
+    "n": 10
+   },
+   {
+    "w": "grinned",
+    "n": 10
+   },
+   {
+    "w": "fumbled",
+    "n": 10
+   },
+   {
+    "w": "crumpled",
+    "n": 10
+   },
+   {
+    "w": "hologram",
+    "n": 9
+   },
+   {
+    "w": "studded",
+    "n": 8
+   },
+   {
+    "w": "rectangle",
+    "n": 8
+   },
+   {
+    "w": "peered",
+    "n": 8
+   },
+   {
+    "w": "ornate",
+    "n": 8
+   },
+   {
+    "w": "hunched",
+    "n": 8
+   },
+   {
+    "w": "gliding",
+    "n": 8
+   },
+   {
+    "w": "flicked",
+    "n": 8
+   },
+   {
+    "w": "flatlined",
+    "n": 8
+   },
+   {
+    "w": "flask",
+    "n": 8
+   },
+   {
+    "w": "cheekbones",
+    "n": 8
+   },
+   {
+    "w": "tanned",
+    "n": 7
+   },
+   {
+    "w": "swaying",
+    "n": 7
+   },
+   {
+    "w": "shuddered",
+    "n": 7
+   }
+  ]
+ },
+ "arc": {
+  "points": [
+   0.445,
+   0.238,
+   0.072,
+   -0.038,
+   -0.104,
+   -0.212,
+   -0.401,
+   -0.572,
+   -0.626,
+   -0.591,
+   -0.451,
+   -0.29,
+   -0.158,
+   -0.002,
+   0.041,
+   0.211,
+   0.426,
+   0.566,
+   0.534,
+   0.426,
+   0.361,
+   0.318,
+   0.216,
+   0.194,
+   -0.028,
+   -0.264,
+   -0.436,
+   -0.457,
+   -0.338,
+   -0.271,
+   -0.177,
+   -0.056,
+   0.134,
+   0.503,
+   0.818,
+   1.113,
+   1.36,
+   1.473,
+   1.512,
+   1.558,
+   1.603,
+   1.562,
+   1.449,
+   1.476,
+   1.519,
+   1.557,
+   1.608,
+   1.73,
+   1.727,
+   1.708,
+   1.715,
+   1.739,
+   1.55,
+   1.295,
+   1.047,
+   0.835,
+   0.677,
+   0.627,
+   0.564,
+   0.457,
+   0.304,
+   0.285,
+   0.326,
+   0.293,
+   0.239,
+   0.137,
+   -0.011,
+   -0.179,
+   -0.345,
+   -0.446,
+   -0.589,
+   -0.768,
+   -0.923,
+   -1.052,
+   -1.211,
+   -1.346,
+   -1.363,
+   -1.322,
+   -1.304,
+   -1.318,
+   -1.37,
+   -1.333,
+   -1.335,
+   -1.317,
+   -1.322,
+   -1.446,
+   -1.599,
+   -1.736,
+   -1.769,
+   -1.704,
+   -1.677,
+   -1.546,
+   -1.389,
+   -1.157,
+   -0.887,
+   -0.599,
+   -0.418,
+   -0.258,
+   -0.11,
+   0.074
+  ],
+  "chapter_marks": [],
+  "method": "VADER word sentiment on each page's word counts (no text), 100 equal slices, smoothed, z-scored"
+ },
+ "cast": {
+  "nodes": [
+   {
+    "id": "Case",
+    "mentions": 833,
+    "first_chapter": 1,
+    "by_chapter": [
+     70,
+     100,
+     78,
+     98,
+     90,
+     84,
+     78,
+     92,
+     72,
+     71
+    ]
+   },
+   {
+    "id": "Molly",
+    "mentions": 277,
+    "first_chapter": 2,
+    "by_chapter": [
+     0,
+     29,
+     56,
+     35,
+     30,
+     18,
+     25,
+     22,
+     31,
+     31
+    ]
+   },
+   {
+    "id": "Armitage",
+    "mentions": 178,
+    "first_chapter": 2,
+    "by_chapter": [
+     0,
+     28,
+     18,
+     34,
+     24,
+     22,
+     9,
+     34,
+     5,
+     4
+    ]
+   },
+   {
+    "id": "Maelcum",
+    "mentions": 136,
+    "first_chapter": 5,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     0,
+     18,
+     4,
+     15,
+     30,
+     40,
+     29
+    ]
+   },
+   {
+    "id": "Riviera",
+    "mentions": 120,
+    "first_chapter": 3,
+    "by_chapter": [
+     0,
+     0,
+     1,
+     29,
+     15,
+     33,
+     1,
+     9,
+     10,
+     22
+    ]
+   },
+   {
+    "id": "Finn",
+    "mentions": 112,
+    "first_chapter": 2,
+    "by_chapter": [
+     0,
+     5,
+     28,
+     24,
+     1,
+     1,
+     22,
+     13,
+     13,
+     5
+    ]
+   },
+   {
+    "id": "Wintermute",
+    "mentions": 86,
+    "first_chapter": 3,
+    "by_chapter": [
+     0,
+     0,
+     4,
+     6,
+     11,
+     5,
+     12,
+     20,
+     12,
+     16
+    ]
+   },
+   {
+    "id": "Ashpool",
+    "mentions": 54,
+    "first_chapter": 3,
+    "by_chapter": [
+     0,
+     0,
+     7,
+     1,
+     5,
+     1,
+     10,
+     13,
+     7,
+     10
+    ]
+   },
+   {
+    "id": "Deane",
+    "mentions": 53,
+    "first_chapter": 1,
+    "by_chapter": [
+     13,
+     12,
+     1,
+     0,
+     23,
+     3,
+     0,
+     0,
+     0,
+     1
+    ]
+   },
+   {
+    "id": "Chiba",
+    "mentions": 47,
+    "first_chapter": 1,
+    "by_chapter": [
+     9,
+     6,
+     5,
+     5,
+     3,
+     8,
+     1,
+     2,
+     4,
+     4
+    ]
+   },
+   {
+    "id": "Corto",
+    "mentions": 47,
+    "first_chapter": 4,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     21,
+     5,
+     2,
+     0,
+     19,
+     0,
+     0
+    ]
+   },
+   {
+    "id": "Ratz",
+    "mentions": 45,
+    "first_chapter": 1,
+    "by_chapter": [
+     26,
+     8,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     8,
+     3
+    ]
+   }
+  ],
+  "edges": [
+   {
+    "a": "Case",
+    "b": "Molly",
+    "w": 117
+   },
+   {
+    "a": "Armitage",
+    "b": "Case",
+    "w": 82
+   },
+   {
+    "a": "Armitage",
+    "b": "Molly",
+    "w": 59
+   },
+   {
+    "a": "Case",
+    "b": "Wintermute",
+    "w": 49
+   },
+   {
+    "a": "Case",
+    "b": "Maelcum",
+    "w": 48
+   },
+   {
+    "a": "Case",
+    "b": "Riviera",
+    "w": 46
+   },
+   {
+    "a": "Case",
+    "b": "Finn",
+    "w": 41
+   },
+   {
+    "a": "Ashpool",
+    "b": "Case",
+    "w": 39
+   },
+   {
+    "a": "Case",
+    "b": "Chiba",
+    "w": 36
+   },
+   {
+    "a": "Molly",
+    "b": "Riviera",
+    "w": 36
+   },
+   {
+    "a": "Molly",
+    "b": "Wintermute",
+    "w": 28
+   },
+   {
+    "a": "Finn",
+    "b": "Molly",
+    "w": 25
+   },
+   {
+    "a": "Armitage",
+    "b": "Riviera",
+    "w": 25
+   },
+   {
+    "a": "Maelcum",
+    "b": "Molly",
+    "w": 25
+   },
+   {
+    "a": "Ashpool",
+    "b": "Molly",
+    "w": 24
+   },
+   {
+    "a": "Armitage",
+    "b": "Wintermute",
+    "w": 22
+   },
+   {
+    "a": "Ashpool",
+    "b": "Wintermute",
+    "w": 22
+   },
+   {
+    "a": "Chiba",
+    "b": "Molly",
+    "w": 21
+   },
+   {
+    "a": "Armitage",
+    "b": "Finn",
+    "w": 20
+   },
+   {
+    "a": "Armitage",
+    "b": "Chiba",
+    "w": 18
+   },
+   {
+    "a": "Case",
+    "b": "Corto",
+    "w": 18
+   },
+   {
+    "a": "Armitage",
+    "b": "Maelcum",
+    "w": 18
+   },
+   {
+    "a": "Case",
+    "b": "Deane",
+    "w": 17
+   },
+   {
+    "a": "Case",
+    "b": "Ratz",
+    "w": 15
+   },
+   {
+    "a": "Armitage",
+    "b": "Corto",
+    "w": 15
+   },
+   {
+    "a": "Maelcum",
+    "b": "Wintermute",
+    "w": 15
+   },
+   {
+    "a": "Armitage",
+    "b": "Ashpool",
+    "w": 14
+   },
+   {
+    "a": "Riviera",
+    "b": "Wintermute",
+    "w": 14
+   },
+   {
+    "a": "Finn",
+    "b": "Wintermute",
+    "w": 13
+   },
+   {
+    "a": "Ashpool",
+    "b": "Maelcum",
+    "w": 12
+   },
+   {
+    "a": "Finn",
+    "b": "Riviera",
+    "w": 11
+   },
+   {
+    "a": "Maelcum",
+    "b": "Riviera",
+    "w": 11
+   },
+   {
+    "a": "Ashpool",
+    "b": "Finn",
+    "w": 10
+   },
+   {
+    "a": "Corto",
+    "b": "Molly",
+    "w": 10
+   },
+   {
+    "a": "Chiba",
+    "b": "Wintermute",
+    "w": 10
+   },
+   {
+    "a": "Corto",
+    "b": "Wintermute",
+    "w": 9
+   },
+   {
+    "a": "Ashpool",
+    "b": "Riviera",
+    "w": 9
+   },
+   {
+    "a": "Chiba",
+    "b": "Deane",
+    "w": 7
+   },
+   {
+    "a": "Deane",
+    "b": "Molly",
+    "w": 7
+   },
+   {
+    "a": "Chiba",
+    "b": "Finn",
+    "w": 7
+   },
+   {
+    "a": "Chiba",
+    "b": "Riviera",
+    "w": 7
+   },
+   {
+    "a": "Armitage",
+    "b": "Deane",
+    "w": 6
+   },
+   {
+    "a": "Deane",
+    "b": "Wintermute",
+    "w": 6
+   },
+   {
+    "a": "Chiba",
+    "b": "Maelcum",
+    "w": 5
+   },
+   {
+    "a": "Finn",
+    "b": "Maelcum",
+    "w": 5
+   },
+   {
+    "a": "Chiba",
+    "b": "Ratz",
+    "w": 4
+   },
+   {
+    "a": "Chiba",
+    "b": "Corto",
+    "w": 4
+   },
+   {
+    "a": "Corto",
+    "b": "Deane",
+    "w": 4
+   },
+   {
+    "a": "Corto",
+    "b": "Maelcum",
+    "w": 4
+   },
+   {
+    "a": "Ashpool",
+    "b": "Chiba",
+    "w": 4
+   },
+   {
+    "a": "Molly",
+    "b": "Ratz",
+    "w": 3
+   },
+   {
+    "a": "Armitage",
+    "b": "Ratz",
+    "w": 3
+   },
+   {
+    "a": "Corto",
+    "b": "Riviera",
+    "w": 3
+   },
+   {
+    "a": "Ashpool",
+    "b": "Corto",
+    "w": 3
+   }
+  ],
+  "slices": 10,
+  "method": "The most-named proper nouns in HathiTrust's per-page word counts (can include places). Two are linked when named on the same page 3+ times. Columns are tenths of the book."
+ }
+}

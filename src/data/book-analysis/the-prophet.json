@@ -1,0 +1,329 @@
+{
+ "slug": "the-prophet",
+ "source": {
+  "name": "Project Gutenberg",
+  "id": 58585,
+  "title": "The Prophet",
+  "url": "https://www.gutenberg.org/ebooks/58585"
+ },
+ "method": "full-text",
+ "auto": true,
+ "role": "page",
+ "label": null,
+ "words": 12517,
+ "sentences": 566,
+ "hours_silent": 0.8,
+ "hours_aloud": 1.4,
+ "difficulty": {
+  "fk_grade": 7.8,
+  "words_per_sentence": 22.1,
+  "median_sentence": 18.0,
+  "long_sentence_share": 0.101,
+  "syllables_per_word": 1.25
+ },
+ "sentence_hist": [
+  0.0247,
+  0.1325,
+  0.242,
+  0.189,
+  0.1396,
+  0.076,
+  0.1007,
+  0.0442,
+  0.0512
+ ],
+ "dialogue_share": 0.077,
+ "generated": "2026-12-10",
+ "vocabulary": {
+  "unique_words": 1987,
+  "ttr_1000": 0.371,
+  "rare_share": 0.0272,
+  "distinctive": [
+   {
+    "w": "longing",
+    "n": 11
+   },
+   {
+    "w": "unto",
+    "n": 25
+   },
+   {
+    "w": "mist",
+    "n": 9
+   },
+   {
+    "w": "sorrow",
+    "n": 10
+   },
+   {
+    "w": "answered",
+    "n": 23
+   },
+   {
+    "w": "desires",
+    "n": 9
+   },
+   {
+    "w": "seek",
+    "n": 23
+   },
+   {
+    "w": "dawn",
+    "n": 9
+   },
+   {
+    "w": "temple",
+    "n": 12
+   },
+   {
+    "w": "spirit",
+    "n": 25
+   },
+   {
+    "w": "passion",
+    "n": 11
+   },
+   {
+    "w": "forth",
+    "n": 10
+   },
+   {
+    "w": "silence",
+    "n": 11
+   },
+   {
+    "w": "pleasure",
+    "n": 14
+   },
+   {
+    "w": "soul",
+    "n": 24
+   },
+   {
+    "w": "naked",
+    "n": 10
+   },
+   {
+    "w": "wings",
+    "n": 10
+   },
+   {
+    "w": "lips",
+    "n": 8
+   },
+   {
+    "w": "wind",
+    "n": 23
+   },
+   {
+    "w": "shadow",
+    "n": 9
+   },
+   {
+    "w": "prayer",
+    "n": 8
+   },
+   {
+    "w": "seasons",
+    "n": 10
+   },
+   {
+    "w": "breath",
+    "n": 10
+   },
+   {
+    "w": "nights",
+    "n": 8
+   }
+  ],
+  "words_to_know": [
+   {
+    "w": "boundless",
+    "n": 7
+   },
+   {
+    "w": "oftentimes",
+    "n": 6
+   },
+   {
+    "w": "aught",
+    "n": 6
+   },
+   {
+    "w": "stillness",
+    "n": 5
+   },
+   {
+    "w": "silences",
+    "n": 5
+   },
+   {
+    "w": "naught",
+    "n": 5
+   },
+   {
+    "w": "rudder",
+    "n": 4
+   },
+   {
+    "w": "giver",
+    "n": 4
+   },
+   {
+    "w": "fullness",
+    "n": 4
+   },
+   {
+    "w": "withhold",
+    "n": 3
+   },
+   {
+    "w": "trembling",
+    "n": 3
+   },
+   {
+    "w": "tenderness",
+    "n": 3
+   },
+   {
+    "w": "summits",
+    "n": 3
+   },
+   {
+    "w": "slays",
+    "n": 3
+   },
+   {
+    "w": "gazing",
+    "n": 3
+   },
+   {
+    "w": "dwells",
+    "n": 3
+   },
+   {
+    "w": "bosom",
+    "n": 3
+   }
+  ]
+ },
+ "chapters": [
+  {
+   "n": 1,
+   "label": "Whole book",
+   "title": null,
+   "words": 12517,
+   "aloud_min": 83,
+   "silent_min": 50
+  }
+ ],
+ "first_line": "“His power came from some great reservoir of spiritual life else it could not have been so universal and so potent, but the majesty and beauty of the language with which he clothed it were all his own?”",
+ "arc": {
+  "points": [
+   0.053,
+   -0.014,
+   -0.009,
+   0.0,
+   0.045,
+   0.151,
+   0.255,
+   0.352,
+   0.492,
+   0.627,
+   0.805,
+   0.962,
+   1.108,
+   1.232,
+   1.187,
+   1.212,
+   1.237,
+   1.178,
+   1.187,
+   1.22,
+   1.184,
+   1.163,
+   1.071,
+   1.103,
+   0.96,
+   0.79,
+   0.704,
+   0.463,
+   0.194,
+   -0.04,
+   -0.357,
+   -0.595,
+   -0.877,
+   -1.106,
+   -1.371,
+   -1.716,
+   -1.962,
+   -2.197,
+   -2.437,
+   -2.538,
+   -2.611,
+   -2.613,
+   -2.498,
+   -2.276,
+   -1.94,
+   -1.583,
+   -1.276,
+   -0.892,
+   -0.585,
+   -0.401,
+   -0.245,
+   -0.103,
+   -0.0,
+   0.033,
+   -0.017,
+   0.055,
+   0.027,
+   0.047,
+   0.152,
+   0.261,
+   0.314,
+   0.361,
+   0.438,
+   0.587,
+   0.619,
+   0.755,
+   0.871,
+   0.965,
+   1.039,
+   1.062,
+   1.063,
+   1.055,
+   0.979,
+   0.939,
+   0.804,
+   0.596,
+   0.442,
+   0.265,
+   0.163,
+   0.069,
+   -0.018,
+   -0.023,
+   0.024,
+   0.109,
+   0.253,
+   0.318,
+   0.392,
+   0.398,
+   0.412,
+   0.371,
+   0.262,
+   0.085,
+   -0.12,
+   -0.337,
+   -0.51,
+   -0.673,
+   -0.756,
+   -0.861,
+   -0.947,
+   -1.01
+  ],
+  "chapter_marks": [
+   0.0
+  ],
+  "method": "VADER sentence sentiment, 100 equal slices, smoothed, z-scored"
+ }
+}

@@ -1,0 +1,581 @@
+{
+ "slug": "the-trial",
+ "source": {
+  "name": "Project Gutenberg",
+  "id": 7849,
+  "title": "The Trial",
+  "url": "https://www.gutenberg.org/ebooks/7849"
+ },
+ "method": "full-text",
+ "auto": true,
+ "role": "page",
+ "label": null,
+ "words": 84261,
+ "sentences": 3707,
+ "hours_silent": 5.6,
+ "hours_aloud": 9.4,
+ "difficulty": {
+  "fk_grade": 8.9,
+  "words_per_sentence": 22.7,
+  "median_sentence": 19,
+  "long_sentence_share": 0.134,
+  "syllables_per_word": 1.32
+ },
+ "sentence_hist": [
+  0.0575,
+  0.1686,
+  0.1721,
+  0.1508,
+  0.1155,
+  0.0912,
+  0.119,
+  0.0639,
+  0.0615
+ ],
+ "dialogue_share": 0.389,
+ "generated": "2026-12-10",
+ "vocabulary": {
+  "unique_words": 4874,
+  "ttr_1000": 0.379,
+  "rare_share": 0.0135,
+  "distinctive": [
+   {
+    "w": "doorkeeper",
+    "n": 61
+   },
+   {
+    "w": "servitor",
+    "n": 12
+   },
+   {
+    "w": "servitors",
+    "n": 8
+   },
+   {
+    "w": "nightshirt",
+    "n": 9
+   },
+   {
+    "w": "leant",
+    "n": 28
+   },
+   {
+    "w": "deferment",
+    "n": 10
+   },
+   {
+    "w": "acquittal",
+    "n": 36
+   },
+   {
+    "w": "litigants",
+    "n": 9
+   },
+   {
+    "w": "joiner",
+    "n": 9
+   },
+   {
+    "w": "painter",
+    "n": 128
+   },
+   {
+    "w": "carer",
+    "n": 10
+   },
+   {
+    "w": "hurriedly",
+    "n": 8
+   },
+   {
+    "w": "usher",
+    "n": 36
+   },
+   {
+    "w": "policemen",
+    "n": 33
+   },
+   {
+    "w": "amazement",
+    "n": 9
+   },
+   {
+    "w": "nodded",
+    "n": 23
+   },
+   {
+    "w": "exclaimed",
+    "n": 10
+   },
+   {
+    "w": "businessman",
+    "n": 79
+   },
+   {
+    "w": "unwell",
+    "n": 11
+   },
+   {
+    "w": "pulpit",
+    "n": 13
+   },
+   {
+    "w": "giver",
+    "n": 11
+   },
+   {
+    "w": "doorway",
+    "n": 19
+   },
+   {
+    "w": "whispered",
+    "n": 16
+   },
+   {
+    "w": "hurried",
+    "n": 8
+   }
+  ],
+  "words_to_know": [
+   {
+    "w": "doorkeeper",
+    "n": 61
+   },
+   {
+    "w": "acquittal",
+    "n": 36
+   },
+   {
+    "w": "leant",
+    "n": 28
+   },
+   {
+    "w": "pulpit",
+    "n": 13
+   },
+   {
+    "w": "unwell",
+    "n": 11
+   },
+   {
+    "w": "giver",
+    "n": 11
+   },
+   {
+    "w": "exclaimed",
+    "n": 10
+   },
+   {
+    "w": "deferment",
+    "n": 10
+   },
+   {
+    "w": "carer",
+    "n": 10
+   },
+   {
+    "w": "litigants",
+    "n": 9
+   },
+   {
+    "w": "joiner",
+    "n": 9
+   },
+   {
+    "w": "amazement",
+    "n": 9
+   },
+   {
+    "w": "stairway",
+    "n": 8
+   },
+   {
+    "w": "hurriedly",
+    "n": 8
+   },
+   {
+    "w": "hurried",
+    "n": 8
+   },
+   {
+    "w": "glanced",
+    "n": 8
+   },
+   {
+    "w": "incomprehensible",
+    "n": 7
+   },
+   {
+    "w": "grasped",
+    "n": 7
+   },
+   {
+    "w": "frock",
+    "n": 7
+   },
+   {
+    "w": "beards",
+    "n": 7
+   },
+   {
+    "w": "impatience",
+    "n": 6
+   },
+   {
+    "w": "cassock",
+    "n": 6
+   },
+   {
+    "w": "balustrade",
+    "n": 6
+   },
+   {
+    "w": "planks",
+    "n": 5
+   },
+   {
+    "w": "moorland",
+    "n": 5
+   },
+   {
+    "w": "contemptible",
+    "n": 5
+   },
+   {
+    "w": "astonishment",
+    "n": 5
+   },
+   {
+    "w": "unyielding",
+    "n": 4
+   },
+   {
+    "w": "unpleasantness",
+    "n": 4
+   },
+   {
+    "w": "tiptoe",
+    "n": 4
+   }
+  ]
+ },
+ "chapters": [
+  {
+   "n": 1,
+   "label": "Chapter One",
+   "title": "Arrest--Conversation with Mrs. Grubach--Then Miss Bürstner",
+   "words": 11221,
+   "aloud_min": 75,
+   "silent_min": 45
+  },
+  {
+   "n": 2,
+   "label": "Chapter Two",
+   "title": "First Cross-examination",
+   "words": 6455,
+   "aloud_min": 43,
+   "silent_min": 26
+  },
+  {
+   "n": 3,
+   "label": "Chapter Three",
+   "title": "In the empty Courtroom--The Student--The Offices",
+   "words": 9512,
+   "aloud_min": 63,
+   "silent_min": 38
+  },
+  {
+   "n": 4,
+   "label": "Chapter Four",
+   "title": "Miss Bürstner's Friend",
+   "words": 2994,
+   "aloud_min": 20,
+   "silent_min": 12
+  },
+  {
+   "n": 5,
+   "label": "Chapter Five",
+   "title": "The whip-man",
+   "words": 2731,
+   "aloud_min": 18,
+   "silent_min": 11
+  },
+  {
+   "n": 6,
+   "label": "Chapter Six",
+   "title": "K.'s uncle--Leni",
+   "words": 8314,
+   "aloud_min": 55,
+   "silent_min": 33
+  },
+  {
+   "n": 7,
+   "label": "Chapter Seven",
+   "title": "Lawyer--Manufacturer--Painter",
+   "words": 19830,
+   "aloud_min": 132,
+   "silent_min": 79
+  },
+  {
+   "n": 8,
+   "label": "Chapter Eight",
+   "title": "Block, the businessman--Dismissing the lawyer",
+   "words": 11900,
+   "aloud_min": 79,
+   "silent_min": 48
+  },
+  {
+   "n": 9,
+   "label": "Chapter Nine",
+   "title": "In the Cathedral",
+   "words": 9200,
+   "aloud_min": 61,
+   "silent_min": 37
+  },
+  {
+   "n": 10,
+   "label": "Chapter Ten",
+   "title": "End",
+   "words": 2104,
+   "aloud_min": 14,
+   "silent_min": 8
+  }
+ ],
+ "first_line": "Arrest--Conversation with Mrs. Grubach--Then Miss Bürstner",
+ "arc": {
+  "points": [
+   0.949,
+   0.877,
+   0.722,
+   0.639,
+   0.577,
+   0.494,
+   0.345,
+   0.257,
+   0.085,
+   -0.078,
+   -0.173,
+   -0.173,
+   -0.218,
+   -0.319,
+   -0.441,
+   -0.4,
+   -0.337,
+   -0.298,
+   -0.36,
+   -0.348,
+   -0.295,
+   -0.293,
+   -0.07,
+   0.177,
+   0.263,
+   0.222,
+   0.266,
+   0.417,
+   0.421,
+   0.314,
+   0.264,
+   -0.076,
+   -0.354,
+   -0.679,
+   -0.818,
+   -1.007,
+   -1.211,
+   -1.174,
+   -1.035,
+   -0.814,
+   -0.47,
+   -0.319,
+   -0.054,
+   0.153,
+   0.446,
+   0.762,
+   0.83,
+   0.849,
+   0.819,
+   0.804,
+   0.898,
+   1.121,
+   1.293,
+   1.351,
+   1.368,
+   1.477,
+   1.656,
+   1.799,
+   1.957,
+   2.137,
+   2.088,
+   2.036,
+   1.994,
+   1.924,
+   1.816,
+   1.568,
+   1.32,
+   1.003,
+   0.618,
+   0.323,
+   0.034,
+   -0.192,
+   -0.353,
+   -0.461,
+   -0.466,
+   -0.539,
+   -0.656,
+   -0.701,
+   -0.81,
+   -0.873,
+   -0.894,
+   -1.049,
+   -1.236,
+   -1.474,
+   -1.586,
+   -1.557,
+   -1.519,
+   -1.363,
+   -1.292,
+   -1.369,
+   -1.31,
+   -1.23,
+   -1.141,
+   -1.063,
+   -1.064,
+   -1.081,
+   -1.166,
+   -1.207,
+   -1.146,
+   -1.122
+  ],
+  "chapter_marks": [
+   0.0,
+   13.32,
+   20.98,
+   32.27,
+   35.82,
+   39.06,
+   48.93,
+   72.46,
+   86.58,
+   97.5
+  ],
+  "method": "VADER sentence sentiment, 100 equal slices, smoothed, z-scored"
+ },
+ "cast": {
+  "nodes": [
+   {
+    "id": "Leni",
+    "mentions": 96,
+    "first_chapter": 6,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     24,
+     5,
+     63,
+     4,
+     0
+    ]
+   },
+   {
+    "id": "Italian",
+    "mentions": 34,
+    "first_chapter": 9,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     34,
+     0
+    ]
+   },
+   {
+    "id": "Montag",
+    "mentions": 28,
+    "first_chapter": 4,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     28,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "id": "Titorelli",
+    "mentions": 25,
+    "first_chapter": 7,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     25,
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "id": "Josef",
+    "mentions": 25,
+    "first_chapter": 1,
+    "by_chapter": [
+     3,
+     0,
+     0,
+     0,
+     0,
+     16,
+     0,
+     3,
+     3,
+     0
+    ]
+   },
+   {
+    "id": "Franz",
+    "mentions": 24,
+    "first_chapter": 1,
+    "by_chapter": [
+     11,
+     0,
+     0,
+     0,
+     13,
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   }
+  ],
+  "edges": [
+   {
+    "a": "Josef",
+    "b": "Leni",
+    "w": 3
+   },
+   {
+    "a": "Franz",
+    "b": "Josef",
+    "w": 2
+   }
+  ],
+  "method": "Name mentions; two characters are linked when named in the same paragraph (2+ times). Names found automatically: the most-named capitalised words, which can include places."
+ }
+}

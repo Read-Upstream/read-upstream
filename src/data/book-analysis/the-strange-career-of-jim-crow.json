@@ -1,0 +1,891 @@
+{
+ "slug": "the-strange-career-of-jim-crow",
+ "source": {
+  "name": "HathiTrust",
+  "id": "mdp.39015002452251",
+  "title": "The strange career of Jim Crow /",
+  "url": "https://babel.hathitrust.org/cgi/pt?id=mdp.39015002452251",
+  "edition": "1966"
+ },
+ "method": "word-counts",
+ "auto": true,
+ "role": "page",
+ "label": null,
+ "words": 50097,
+ "sentences": 2093,
+ "pages": 220,
+ "hours_silent": 3.3,
+ "hours_aloud": 5.6,
+ "difficulty": {
+  "fk_grade": 13.1,
+  "words_per_sentence": 23.9,
+  "median_sentence": null,
+  "long_sentence_share": null,
+  "syllables_per_word": 1.64
+ },
+ "dialogue_share": null,
+ "generated": "2026-12-10",
+ "vocabulary": {
+  "unique_words": 6527,
+  "ttr_1000": 0.45,
+  "rare_share": 0.0291,
+  "distinctive": [
+   {
+    "w": "disfranchisement",
+    "n": 45
+   },
+   {
+    "w": "desegregated",
+    "n": 16
+   },
+   {
+    "w": "carpetbaggers",
+    "n": 9
+   },
+   {
+    "w": "proscription",
+    "n": 10
+   },
+   {
+    "w": "folkways",
+    "n": 12
+   },
+   {
+    "w": "segregation",
+    "n": 184
+   },
+   {
+    "w": "freedmen",
+    "n": 14
+   },
+   {
+    "w": "desegregation",
+    "n": 19
+   },
+   {
+    "w": "subordination",
+    "n": 8
+   },
+   {
+    "w": "agitators",
+    "n": 9
+   },
+   {
+    "w": "mores",
+    "n": 11
+   },
+   {
+    "w": "segregated",
+    "n": 28
+   },
+   {
+    "w": "interracial",
+    "n": 25
+   },
+   {
+    "w": "lynching",
+    "n": 11
+   },
+   {
+    "w": "nineties",
+    "n": 13
+   },
+   {
+    "w": "supremacy",
+    "n": 32
+   },
+   {
+    "w": "seaboard",
+    "n": 8
+   },
+   {
+    "w": "mobs",
+    "n": 10
+   },
+   {
+    "w": "whites",
+    "n": 77
+   },
+   {
+    "w": "emancipation",
+    "n": 12
+   },
+   {
+    "w": "legislatures",
+    "n": 11
+   },
+   {
+    "w": "eighties",
+    "n": 10
+   },
+   {
+    "w": "demonstrators",
+    "n": 9
+   },
+   {
+    "w": "defiance",
+    "n": 14
+   }
+  ],
+  "words_to_know": [
+   {
+    "w": "desegregation",
+    "n": 19
+   },
+   {
+    "w": "desegregated",
+    "n": 16
+   },
+   {
+    "w": "freedmen",
+    "n": 14
+   },
+   {
+    "w": "nineties",
+    "n": 13
+   },
+   {
+    "w": "folkways",
+    "n": 12
+   },
+   {
+    "w": "emancipation",
+    "n": 12
+   },
+   {
+    "w": "mores",
+    "n": 11
+   },
+   {
+    "w": "lynching",
+    "n": 11
+   },
+   {
+    "w": "legislatures",
+    "n": 11
+   },
+   {
+    "w": "eighties",
+    "n": 10
+   },
+   {
+    "w": "doctrines",
+    "n": 9
+   },
+   {
+    "w": "demonstrators",
+    "n": 9
+   },
+   {
+    "w": "agitators",
+    "n": 9
+   },
+   {
+    "w": "subordination",
+    "n": 8
+   },
+   {
+    "w": "seaboard",
+    "n": 8
+   },
+   {
+    "w": "freedman",
+    "n": 7
+   },
+   {
+    "w": "conformity",
+    "n": 7
+   },
+   {
+    "w": "acquiescence",
+    "n": 7
+   },
+   {
+    "w": "thirties",
+    "n": 6
+   },
+   {
+    "w": "progressivism",
+    "n": 6
+   },
+   {
+    "w": "ostracism",
+    "n": 6
+   },
+   {
+    "w": "juries",
+    "n": 6
+   },
+   {
+    "w": "inferiority",
+    "n": 6
+   },
+   {
+    "w": "defied",
+    "n": 6
+   },
+   {
+    "w": "agitation",
+    "n": 6
+   },
+   {
+    "w": "uncompromising",
+    "n": 5
+   },
+   {
+    "w": "spokesmen",
+    "n": 5
+   },
+   {
+    "w": "saloons",
+    "n": 5
+   },
+   {
+    "w": "paternalistic",
+    "n": 5
+   },
+   {
+    "w": "momentous",
+    "n": 5
+   }
+  ]
+ },
+ "arc": {
+  "points": [
+   -0.221,
+   -0.238,
+   -0.216,
+   -0.182,
+   -0.164,
+   -0.169,
+   -0.209,
+   -0.242,
+   -0.23,
+   -0.242,
+   -0.239,
+   -0.29,
+   -0.342,
+   -0.367,
+   -0.331,
+   -0.258,
+   -0.138,
+   -0.048,
+   0.121,
+   0.272,
+   0.482,
+   0.674,
+   0.873,
+   1.046,
+   1.233,
+   1.369,
+   1.516,
+   1.606,
+   1.651,
+   1.653,
+   1.651,
+   1.605,
+   1.506,
+   1.32,
+   1.157,
+   0.961,
+   0.726,
+   0.54,
+   0.364,
+   0.22,
+   0.062,
+   -0.065,
+   -0.098,
+   -0.123,
+   -0.121,
+   -0.045,
+   0.064,
+   0.151,
+   0.179,
+   0.228,
+   0.283,
+   0.317,
+   0.278,
+   0.176,
+   0.044,
+   -0.106,
+   -0.214,
+   -0.26,
+   -0.264,
+   -0.253,
+   -0.279,
+   -0.207,
+   -0.006,
+   0.222,
+   0.397,
+   0.527,
+   0.612,
+   0.694,
+   0.773,
+   0.829,
+   0.854,
+   0.782,
+   0.687,
+   0.637,
+   0.609,
+   0.607,
+   0.556,
+   0.472,
+   0.468,
+   0.412,
+   0.334,
+   0.235,
+   0.087,
+   -0.095,
+   -0.313,
+   -0.562,
+   -0.782,
+   -1.035,
+   -1.249,
+   -1.419,
+   -1.638,
+   -1.856,
+   -2.027,
+   -2.195,
+   -2.306,
+   -2.485,
+   -2.574,
+   -2.686,
+   -2.828,
+   -2.907
+  ],
+  "chapter_marks": [],
+  "method": "VADER word sentiment on each page's word counts (no text), 100 equal slices, smoothed, z-scored"
+ },
+ "cast": {
+  "nodes": [
+   {
+    "id": "South",
+    "mentions": 313,
+    "first_chapter": 1,
+    "by_chapter": [
+     20,
+     23,
+     36,
+     32,
+     32,
+     40,
+     38,
+     39,
+     19,
+     34
+    ]
+   },
+   {
+    "id": "Southern",
+    "mentions": 190,
+    "first_chapter": 1,
+    "by_chapter": [
+     16,
+     8,
+     13,
+     29,
+     29,
+     16,
+     18,
+     23,
+     17,
+     21
+    ]
+   },
+   {
+    "id": "Jim",
+    "mentions": 116,
+    "first_chapter": 1,
+    "by_chapter": [
+     18,
+     12,
+     7,
+     17,
+     4,
+     21,
+     1,
+     7,
+     1,
+     28
+    ]
+   },
+   {
+    "id": "Crow",
+    "mentions": 108,
+    "first_chapter": 1,
+    "by_chapter": [
+     15,
+     11,
+     6,
+     17,
+     4,
+     20,
+     1,
+     7,
+     1,
+     26
+    ]
+   },
+   {
+    "id": "North",
+    "mentions": 91,
+    "first_chapter": 1,
+    "by_chapter": [
+     7,
+     10,
+     8,
+     8,
+     12,
+     11,
+     1,
+     6,
+     8,
+     20
+    ]
+   },
+   {
+    "id": "Carolina",
+    "mentions": 79,
+    "first_chapter": 2,
+    "by_chapter": [
+     0,
+     9,
+     9,
+     8,
+     17,
+     7,
+     2,
+     11,
+     8,
+     8
+    ]
+   },
+   {
+    "id": "Mississippi",
+    "mentions": 66,
+    "first_chapter": 1,
+    "by_chapter": [
+     1,
+     2,
+     8,
+     12,
+     4,
+     7,
+     1,
+     9,
+     8,
+     14
+    ]
+   },
+   {
+    "id": "Supreme",
+    "mentions": 48,
+    "first_chapter": 1,
+    "by_chapter": [
+     1,
+     0,
+     0,
+     2,
+     0,
+     1,
+     5,
+     22,
+     13,
+     4
+    ]
+   },
+   {
+    "id": "Virginia",
+    "mentions": 46,
+    "first_chapter": 1,
+    "by_chapter": [
+     2,
+     4,
+     7,
+     2,
+     7,
+     5,
+     1,
+     6,
+     6,
+     6
+    ]
+   },
+   {
+    "id": "Alabama",
+    "mentions": 40,
+    "first_chapter": 2,
+    "by_chapter": [
+     0,
+     1,
+     3,
+     1,
+     8,
+     2,
+     1,
+     7,
+     12,
+     5
+    ]
+   },
+   {
+    "id": "Georgia",
+    "mentions": 28,
+    "first_chapter": 3,
+    "by_chapter": [
+     0,
+     0,
+     1,
+     2,
+     10,
+     2,
+     2,
+     8,
+     1,
+     2
+    ]
+   },
+   {
+    "id": "John",
+    "mentions": 26,
+    "first_chapter": 1,
+    "by_chapter": [
+     1,
+     1,
+     1,
+     2,
+     4,
+     1,
+     1,
+     1,
+     1,
+     13
+    ]
+   }
+  ],
+  "edges": [
+   {
+    "a": "South",
+    "b": "Southern",
+    "w": 83
+   },
+   {
+    "a": "Crow",
+    "b": "Jim",
+    "w": 52
+   },
+   {
+    "a": "North",
+    "b": "South",
+    "w": 51
+   },
+   {
+    "a": "Carolina",
+    "b": "South",
+    "w": 46
+   },
+   {
+    "a": "Mississippi",
+    "b": "South",
+    "w": 37
+   },
+   {
+    "a": "Carolina",
+    "b": "North",
+    "w": 34
+   },
+   {
+    "a": "North",
+    "b": "Southern",
+    "w": 33
+   },
+   {
+    "a": "Jim",
+    "b": "South",
+    "w": 32
+   },
+   {
+    "a": "Crow",
+    "b": "South",
+    "w": 31
+   },
+   {
+    "a": "Mississippi",
+    "b": "Southern",
+    "w": 27
+   },
+   {
+    "a": "Carolina",
+    "b": "Southern",
+    "w": 27
+   },
+   {
+    "a": "South",
+    "b": "Virginia",
+    "w": 23
+   },
+   {
+    "a": "South",
+    "b": "Supreme",
+    "w": 23
+   },
+   {
+    "a": "Jim",
+    "b": "Southern",
+    "w": 21
+   },
+   {
+    "a": "Crow",
+    "b": "Southern",
+    "w": 20
+   },
+   {
+    "a": "Southern",
+    "b": "Supreme",
+    "w": 20
+   },
+   {
+    "a": "Mississippi",
+    "b": "North",
+    "w": 20
+   },
+   {
+    "a": "Carolina",
+    "b": "Mississippi",
+    "w": 20
+   },
+   {
+    "a": "Georgia",
+    "b": "South",
+    "w": 20
+   },
+   {
+    "a": "Jim",
+    "b": "North",
+    "w": 19
+   },
+   {
+    "a": "Crow",
+    "b": "North",
+    "w": 18
+   },
+   {
+    "a": "Carolina",
+    "b": "Virginia",
+    "w": 18
+   },
+   {
+    "a": "North",
+    "b": "Virginia",
+    "w": 17
+   },
+   {
+    "a": "Alabama",
+    "b": "South",
+    "w": 17
+   },
+   {
+    "a": "Southern",
+    "b": "Virginia",
+    "w": 16
+   },
+   {
+    "a": "John",
+    "b": "South",
+    "w": 15
+   },
+   {
+    "a": "Carolina",
+    "b": "Georgia",
+    "w": 15
+   },
+   {
+    "a": "Carolina",
+    "b": "Jim",
+    "w": 14
+   },
+   {
+    "a": "Carolina",
+    "b": "Crow",
+    "w": 14
+   },
+   {
+    "a": "Alabama",
+    "b": "Carolina",
+    "w": 14
+   },
+   {
+    "a": "Alabama",
+    "b": "North",
+    "w": 13
+   },
+   {
+    "a": "Alabama",
+    "b": "Mississippi",
+    "w": 12
+   },
+   {
+    "a": "Alabama",
+    "b": "Southern",
+    "w": 12
+   },
+   {
+    "a": "Jim",
+    "b": "Virginia",
+    "w": 11
+   },
+   {
+    "a": "Jim",
+    "b": "Mississippi",
+    "w": 11
+   },
+   {
+    "a": "Crow",
+    "b": "Mississippi",
+    "w": 11
+   },
+   {
+    "a": "Alabama",
+    "b": "Georgia",
+    "w": 11
+   },
+   {
+    "a": "Georgia",
+    "b": "Southern",
+    "w": 11
+   },
+   {
+    "a": "Carolina",
+    "b": "Supreme",
+    "w": 11
+   },
+   {
+    "a": "John",
+    "b": "North",
+    "w": 10
+   },
+   {
+    "a": "Georgia",
+    "b": "Virginia",
+    "w": 10
+   },
+   {
+    "a": "Mississippi",
+    "b": "Virginia",
+    "w": 10
+   },
+   {
+    "a": "North",
+    "b": "Supreme",
+    "w": 10
+   },
+   {
+    "a": "Alabama",
+    "b": "Virginia",
+    "w": 10
+   },
+   {
+    "a": "Georgia",
+    "b": "North",
+    "w": 10
+   },
+   {
+    "a": "Georgia",
+    "b": "Mississippi",
+    "w": 10
+   },
+   {
+    "a": "Crow",
+    "b": "Virginia",
+    "w": 9
+   },
+   {
+    "a": "Mississippi",
+    "b": "Supreme",
+    "w": 9
+   },
+   {
+    "a": "John",
+    "b": "Southern",
+    "w": 9
+   },
+   {
+    "a": "Jim",
+    "b": "Supreme",
+    "w": 8
+   },
+   {
+    "a": "Crow",
+    "b": "Supreme",
+    "w": 8
+   },
+   {
+    "a": "John",
+    "b": "Mississippi",
+    "w": 8
+   },
+   {
+    "a": "Jim",
+    "b": "John",
+    "w": 7
+   },
+   {
+    "a": "Crow",
+    "b": "John",
+    "w": 7
+   },
+   {
+    "a": "Alabama",
+    "b": "Supreme",
+    "w": 7
+   },
+   {
+    "a": "Supreme",
+    "b": "Virginia",
+    "w": 7
+   },
+   {
+    "a": "Carolina",
+    "b": "John",
+    "w": 6
+   },
+   {
+    "a": "John",
+    "b": "Virginia",
+    "w": 5
+   },
+   {
+    "a": "Georgia",
+    "b": "Supreme",
+    "w": 5
+   },
+   {
+    "a": "Alabama",
+    "b": "John",
+    "w": 4
+   },
+   {
+    "a": "Alabama",
+    "b": "Jim",
+    "w": 3
+   },
+   {
+    "a": "Georgia",
+    "b": "Jim",
+    "w": 3
+   },
+   {
+    "a": "Crow",
+    "b": "Georgia",
+    "w": 3
+   },
+   {
+    "a": "Georgia",
+    "b": "John",
+    "w": 3
+   }
+  ],
+  "slices": 10,
+  "method": "The most-named proper nouns in HathiTrust's per-page word counts (can include places). Two are linked when named on the same page 3+ times. Columns are tenths of the book."
+ }
+}

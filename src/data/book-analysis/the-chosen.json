@@ -1,0 +1,831 @@
+{
+ "slug": "the-chosen",
+ "source": {
+  "name": "HathiTrust",
+  "id": "mdp.39015002708819",
+  "title": "The chosen; a novel.",
+  "url": "https://babel.hathitrust.org/cgi/pt?id=mdp.39015002708819",
+  "edition": "1967"
+ },
+ "method": "word-counts",
+ "auto": true,
+ "role": "page",
+ "label": null,
+ "words": 97622,
+ "sentences": 8349,
+ "pages": 287,
+ "hours_silent": 6.5,
+ "hours_aloud": 10.8,
+ "difficulty": {
+  "fk_grade": 4.7,
+  "words_per_sentence": 11.7,
+  "median_sentence": null,
+  "long_sentence_share": null,
+  "syllables_per_word": 1.33
+ },
+ "dialogue_share": null,
+ "generated": "2026-12-10",
+ "vocabulary": {
+  "unique_words": 6185,
+  "ttr_1000": 0.368,
+  "rare_share": 0.0292,
+  "distinctive": [
+   {
+    "w": "tzaddik",
+    "n": 32
+   },
+   {
+    "w": "caftan",
+    "n": 15
+   },
+   {
+    "w": "skullcap",
+    "n": 20
+   },
+   {
+    "w": "tefillin",
+    "n": 10
+   },
+   {
+    "w": "yeshiva",
+    "n": 45
+   },
+   {
+    "w": "goyim",
+    "n": 11
+   },
+   {
+    "w": "sycamores",
+    "n": 8
+   },
+   {
+    "w": "lunchroom",
+    "n": 12
+   },
+   {
+    "w": "expressionless",
+    "n": 8
+   },
+   {
+    "w": "congregants",
+    "n": 8
+   },
+   {
+    "w": "abba",
+    "n": 47
+   },
+   {
+    "w": "nodded",
+    "n": 84
+   },
+   {
+    "w": "grinned",
+    "n": 22
+   },
+   {
+    "w": "hesitantly",
+    "n": 8
+   },
+   {
+    "w": "rabbinic",
+    "n": 14
+   },
+   {
+    "w": "synagogue",
+    "n": 67
+   },
+   {
+    "w": "brownstone",
+    "n": 9
+   },
+   {
+    "w": "schoolwork",
+    "n": 13
+   },
+   {
+    "w": "murmured",
+    "n": 8
+   },
+   {
+    "w": "grimly",
+    "n": 8
+   },
+   {
+    "w": "rabbi",
+    "n": 103
+   },
+   {
+    "w": "blinked",
+    "n": 19
+   },
+   {
+    "w": "coughed",
+    "n": 14
+   },
+   {
+    "w": "stared",
+    "n": 62
+   }
+  ],
+  "words_to_know": [
+   {
+    "w": "yeshiva",
+    "n": 45
+   },
+   {
+    "w": "commentaries",
+    "n": 25
+   },
+   {
+    "w": "grinning",
+    "n": 23
+   },
+   {
+    "w": "grinned",
+    "n": 22
+   },
+   {
+    "w": "glanced",
+    "n": 21
+   },
+   {
+    "w": "skullcap",
+    "n": 20
+   },
+   {
+    "w": "sighed",
+    "n": 19
+   },
+   {
+    "w": "blinked",
+    "n": 19
+   },
+   {
+    "w": "rabbis",
+    "n": 16
+   },
+   {
+    "w": "fringes",
+    "n": 15
+   },
+   {
+    "w": "faintly",
+    "n": 15
+   },
+   {
+    "w": "trembling",
+    "n": 14
+   },
+   {
+    "w": "rabbinic",
+    "n": 14
+   },
+   {
+    "w": "nervously",
+    "n": 14
+   },
+   {
+    "w": "intently",
+    "n": 14
+   },
+   {
+    "w": "coughed",
+    "n": 14
+   },
+   {
+    "w": "swaying",
+    "n": 13
+   },
+   {
+    "w": "schoolwork",
+    "n": 13
+   },
+   {
+    "w": "handkerchief",
+    "n": 13
+   },
+   {
+    "w": "spectacles",
+    "n": 12
+   },
+   {
+    "w": "psychoanalysis",
+    "n": 12
+   },
+   {
+    "w": "lunchroom",
+    "n": 12
+   },
+   {
+    "w": "brooding",
+    "n": 12
+   },
+   {
+    "w": "baseman",
+    "n": 12
+   },
+   {
+    "w": "goyim",
+    "n": 11
+   },
+   {
+    "w": "bewildered",
+    "n": 11
+   },
+   {
+    "w": "afternoons",
+    "n": 11
+   },
+   {
+    "w": "warmly",
+    "n": 10
+   },
+   {
+    "w": "parochial",
+    "n": 10
+   },
+   {
+    "w": "infield",
+    "n": 10
+   }
+  ]
+ },
+ "arc": {
+  "points": [
+   0.362,
+   0.287,
+   0.201,
+   0.124,
+   0.081,
+   -0.034,
+   -0.103,
+   -0.154,
+   -0.137,
+   -0.146,
+   -0.11,
+   -0.025,
+   0.026,
+   0.032,
+   0.068,
+   0.07,
+   0.093,
+   0.107,
+   0.151,
+   0.176,
+   0.195,
+   0.311,
+   0.494,
+   0.639,
+   0.762,
+   0.783,
+   0.815,
+   0.86,
+   0.897,
+   0.93,
+   0.918,
+   0.817,
+   0.724,
+   0.656,
+   0.742,
+   0.811,
+   0.86,
+   0.916,
+   0.964,
+   1.003,
+   1.146,
+   1.319,
+   1.505,
+   1.626,
+   1.742,
+   1.84,
+   1.902,
+   1.928,
+   1.961,
+   1.891,
+   1.778,
+   1.633,
+   1.447,
+   1.211,
+   0.981,
+   0.772,
+   0.535,
+   0.231,
+   -0.058,
+   -0.334,
+   -0.61,
+   -0.905,
+   -1.112,
+   -1.322,
+   -1.535,
+   -1.643,
+   -1.666,
+   -1.611,
+   -1.544,
+   -1.421,
+   -1.241,
+   -1.108,
+   -1.014,
+   -0.925,
+   -0.918,
+   -0.917,
+   -0.997,
+   -1.074,
+   -1.195,
+   -1.299,
+   -1.37,
+   -1.361,
+   -1.3,
+   -1.144,
+   -1.029,
+   -0.863,
+   -0.734,
+   -0.632,
+   -0.547,
+   -0.5,
+   -0.493,
+   -0.523,
+   -0.652,
+   -0.728,
+   -0.821,
+   -0.847,
+   -0.865,
+   -0.899,
+   -0.921,
+   -0.935
+  ],
+  "chapter_marks": [],
+  "method": "VADER word sentiment on each page's word counts (no text), 100 equal slices, smoothed, z-scored"
+ },
+ "cast": {
+  "nodes": [
+   {
+    "id": "Danny",
+    "mentions": 621,
+    "first_chapter": 1,
+    "by_chapter": [
+     45,
+     7,
+     55,
+     27,
+     98,
+     90,
+     85,
+     65,
+     36,
+     113
+    ]
+   },
+   {
+    "id": "Saunders",
+    "mentions": 308,
+    "first_chapter": 1,
+    "by_chapter": [
+     47,
+     12,
+     26,
+     9,
+     60,
+     45,
+     30,
+     12,
+     24,
+     43
+    ]
+   },
+   {
+    "id": "Reb",
+    "mentions": 225,
+    "first_chapter": 1,
+    "by_chapter": [
+     6,
+     4,
+     4,
+     7,
+     60,
+     44,
+     30,
+     11,
+     20,
+     39
+    ]
+   },
+   {
+    "id": "Talmud",
+    "mentions": 153,
+    "first_chapter": 1,
+    "by_chapter": [
+     5,
+     0,
+     15,
+     10,
+     11,
+     21,
+     23,
+     12,
+     41,
+     15
+    ]
+   },
+   {
+    "id": "Reuven",
+    "mentions": 132,
+    "first_chapter": 1,
+    "by_chapter": [
+     6,
+     8,
+     12,
+     22,
+     8,
+     19,
+     7,
+     10,
+     10,
+     30
+    ]
+   },
+   {
+    "id": "Galanter",
+    "mentions": 123,
+    "first_chapter": 1,
+    "by_chapter": [
+     74,
+     47,
+     0,
+     1,
+     0,
+     0,
+     1,
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "id": "Savo",
+    "mentions": 99,
+    "first_chapter": 2,
+    "by_chapter": [
+     0,
+     51,
+     35,
+     12,
+     0,
+     0,
+     1,
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "id": "Freud",
+    "mentions": 90,
+    "first_chapter": 3,
+    "by_chapter": [
+     0,
+     0,
+     1,
+     0,
+     0,
+     11,
+     40,
+     30,
+     2,
+     6
+    ]
+   },
+   {
+    "id": "Billy",
+    "mentions": 88,
+    "first_chapter": 2,
+    "by_chapter": [
+     0,
+     44,
+     24,
+     8,
+     0,
+     6,
+     6,
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "id": "Rav",
+    "mentions": 60,
+    "first_chapter": 5,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     0,
+     4,
+     0,
+     0,
+     5,
+     47,
+     4
+    ]
+   },
+   {
+    "id": "Shabbat",
+    "mentions": 58,
+    "first_chapter": 1,
+    "by_chapter": [
+     3,
+     0,
+     4,
+     9,
+     7,
+     3,
+     13,
+     5,
+     5,
+     9
+    ]
+   },
+   {
+    "id": "Gershenson",
+    "mentions": 57,
+    "first_chapter": 5,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     0,
+     3,
+     0,
+     0,
+     3,
+     47,
+     4
+    ]
+   }
+  ],
+  "edges": [
+   {
+    "a": "Danny",
+    "b": "Saunders",
+    "w": 107
+   },
+   {
+    "a": "Reb",
+    "b": "Saunders",
+    "w": 88
+   },
+   {
+    "a": "Danny",
+    "b": "Reb",
+    "w": 77
+   },
+   {
+    "a": "Danny",
+    "b": "Talmud",
+    "w": 67
+   },
+   {
+    "a": "Danny",
+    "b": "Reuven",
+    "w": 49
+   },
+   {
+    "a": "Saunders",
+    "b": "Talmud",
+    "w": 45
+   },
+   {
+    "a": "Reuven",
+    "b": "Saunders",
+    "w": 42
+   },
+   {
+    "a": "Reb",
+    "b": "Talmud",
+    "w": 39
+   },
+   {
+    "a": "Reb",
+    "b": "Reuven",
+    "w": 38
+   },
+   {
+    "a": "Danny",
+    "b": "Freud",
+    "w": 33
+   },
+   {
+    "a": "Danny",
+    "b": "Shabbat",
+    "w": 30
+   },
+   {
+    "a": "Reuven",
+    "b": "Talmud",
+    "w": 29
+   },
+   {
+    "a": "Galanter",
+    "b": "Saunders",
+    "w": 21
+   },
+   {
+    "a": "Gershenson",
+    "b": "Rav",
+    "w": 21
+   },
+   {
+    "a": "Danny",
+    "b": "Galanter",
+    "w": 19
+   },
+   {
+    "a": "Billy",
+    "b": "Savo",
+    "w": 19
+   },
+   {
+    "a": "Saunders",
+    "b": "Shabbat",
+    "w": 19
+   },
+   {
+    "a": "Shabbat",
+    "b": "Talmud",
+    "w": 18
+   },
+   {
+    "a": "Rav",
+    "b": "Talmud",
+    "w": 18
+   },
+   {
+    "a": "Reb",
+    "b": "Shabbat",
+    "w": 17
+   },
+   {
+    "a": "Gershenson",
+    "b": "Talmud",
+    "w": 17
+   },
+   {
+    "a": "Danny",
+    "b": "Rav",
+    "w": 16
+   },
+   {
+    "a": "Danny",
+    "b": "Gershenson",
+    "w": 15
+   },
+   {
+    "a": "Freud",
+    "b": "Saunders",
+    "w": 13
+   },
+   {
+    "a": "Freud",
+    "b": "Talmud",
+    "w": 13
+   },
+   {
+    "a": "Freud",
+    "b": "Reb",
+    "w": 12
+   },
+   {
+    "a": "Billy",
+    "b": "Danny",
+    "w": 8
+   },
+   {
+    "a": "Reuven",
+    "b": "Shabbat",
+    "w": 8
+   },
+   {
+    "a": "Freud",
+    "b": "Shabbat",
+    "w": 8
+   },
+   {
+    "a": "Billy",
+    "b": "Reuven",
+    "w": 7
+   },
+   {
+    "a": "Danny",
+    "b": "Savo",
+    "w": 7
+   },
+   {
+    "a": "Galanter",
+    "b": "Reb",
+    "w": 6
+   },
+   {
+    "a": "Billy",
+    "b": "Saunders",
+    "w": 6
+   },
+   {
+    "a": "Reuven",
+    "b": "Savo",
+    "w": 6
+   },
+   {
+    "a": "Rav",
+    "b": "Saunders",
+    "w": 6
+   },
+   {
+    "a": "Freud",
+    "b": "Reuven",
+    "w": 6
+   },
+   {
+    "a": "Galanter",
+    "b": "Reuven",
+    "w": 5
+   },
+   {
+    "a": "Rav",
+    "b": "Reb",
+    "w": 5
+   },
+   {
+    "a": "Rav",
+    "b": "Shabbat",
+    "w": 5
+   },
+   {
+    "a": "Gershenson",
+    "b": "Saunders",
+    "w": 5
+   },
+   {
+    "a": "Galanter",
+    "b": "Talmud",
+    "w": 4
+   },
+   {
+    "a": "Saunders",
+    "b": "Savo",
+    "w": 4
+   },
+   {
+    "a": "Billy",
+    "b": "Reb",
+    "w": 4
+   },
+   {
+    "a": "Billy",
+    "b": "Shabbat",
+    "w": 4
+   },
+   {
+    "a": "Gershenson",
+    "b": "Shabbat",
+    "w": 4
+   },
+   {
+    "a": "Gershenson",
+    "b": "Reb",
+    "w": 4
+   },
+   {
+    "a": "Rav",
+    "b": "Reuven",
+    "w": 4
+   },
+   {
+    "a": "Gershenson",
+    "b": "Reuven",
+    "w": 4
+   },
+   {
+    "a": "Reb",
+    "b": "Savo",
+    "w": 3
+   },
+   {
+    "a": "Billy",
+    "b": "Galanter",
+    "w": 3
+   },
+   {
+    "a": "Billy",
+    "b": "Talmud",
+    "w": 3
+   },
+   {
+    "a": "Savo",
+    "b": "Shabbat",
+    "w": 3
+   }
+  ],
+  "slices": 10,
+  "method": "The most-named proper nouns in HathiTrust's per-page word counts (can include places). Two are linked when named on the same page 3+ times. Columns are tenths of the book."
+ }
+}

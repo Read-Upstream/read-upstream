@@ -1,0 +1,806 @@
+{
+ "slug": "psychology-and-alchemy",
+ "source": {
+  "name": "HathiTrust",
+  "id": "uc1.31822023192875",
+  "title": "Psychology and alchemy /",
+  "url": "https://babel.hathitrust.org/cgi/pt?id=uc1.31822023192875",
+  "edition": "1953"
+ },
+ "method": "word-counts",
+ "auto": true,
+ "role": "page",
+ "label": null,
+ "words": 147128,
+ "sentences": 9603,
+ "pages": 584,
+ "hours_silent": 9.8,
+ "hours_aloud": 16.3,
+ "difficulty": {
+  "fk_grade": 9.8,
+  "words_per_sentence": 15.3,
+  "median_sentence": null,
+  "long_sentence_share": null,
+  "syllables_per_word": 1.64
+ },
+ "dialogue_share": null,
+ "generated": "2026-12-10",
+ "vocabulary": {
+  "unique_words": 15665,
+  "ttr_1000": 0.476,
+  "rare_share": 0.0892,
+  "distinctive": [
+   {
+    "w": "philosophorum",
+    "n": 101
+   },
+   {
+    "w": "alchimia",
+    "n": 31
+   },
+   {
+    "w": "hermeticum",
+    "n": 25
+   },
+   {
+    "w": "chemica",
+    "n": 42
+   },
+   {
+    "w": "lapide",
+    "n": 25
+   },
+   {
+    "w": "sapientiae",
+    "n": 14
+   },
+   {
+    "w": "artifex",
+    "n": 26
+   },
+   {
+    "w": "confusa",
+    "n": 16
+   },
+   {
+    "w": "librum",
+    "n": 10
+   },
+   {
+    "w": "pavonis",
+    "n": 9
+   },
+   {
+    "w": "curiosa",
+    "n": 16
+   },
+   {
+    "w": "filium",
+    "n": 9
+   },
+   {
+    "w": "temenos",
+    "n": 26
+   },
+   {
+    "w": "philosophica",
+    "n": 13
+   },
+   {
+    "w": "philosophicus",
+    "n": 11
+   },
+   {
+    "w": "probabilism",
+    "n": 9
+   },
+   {
+    "w": "intellectus",
+    "n": 11
+   },
+   {
+    "w": "duodecim",
+    "n": 13
+   },
+   {
+    "w": "coelum",
+    "n": 9
+   },
+   {
+    "w": "filius",
+    "n": 49
+   },
+   {
+    "w": "eius",
+    "n": 29
+   },
+   {
+    "w": "alchemical",
+    "n": 148
+   },
+   {
+    "w": "nostrae",
+    "n": 8
+   },
+   {
+    "w": "psychopomp",
+    "n": 10
+   }
+  ],
+  "words_to_know": [
+   {
+    "w": "alchemy",
+    "n": 219
+   },
+   {
+    "w": "dreamer",
+    "n": 160
+   },
+   {
+    "w": "alchemical",
+    "n": 148
+   },
+   {
+    "w": "lapis",
+    "n": 146
+   },
+   {
+    "w": "materia",
+    "n": 140
+   },
+   {
+    "w": "anima",
+    "n": 128
+   },
+   {
+    "w": "mandala",
+    "n": 96
+   },
+   {
+    "w": "alchemist",
+    "n": 68
+   },
+   {
+    "w": "alchemists",
+    "n": 67
+   },
+   {
+    "w": "opposites",
+    "n": 59
+   },
+   {
+    "w": "spiritus",
+    "n": 44
+   },
+   {
+    "w": "archetype",
+    "n": 42
+   },
+   {
+    "w": "mundi",
+    "n": 40
+   },
+   {
+    "w": "wholeness",
+    "n": 39
+   },
+   {
+    "w": "aureus",
+    "n": 38
+   },
+   {
+    "w": "ignis",
+    "n": 32
+   },
+   {
+    "w": "hermaphrodite",
+    "n": 32
+   },
+   {
+    "w": "solis",
+    "n": 31
+   },
+   {
+    "w": "redeemer",
+    "n": 31
+   },
+   {
+    "w": "aurum",
+    "n": 29
+   },
+   {
+    "w": "quicksilver",
+    "n": 24
+   },
+   {
+    "w": "dogma",
+    "n": 23
+   },
+   {
+    "w": "individuation",
+    "n": 21
+   },
+   {
+    "w": "sulphur",
+    "n": 20
+   },
+   {
+    "w": "lumen",
+    "n": 20
+   },
+   {
+    "w": "allegory",
+    "n": 20
+   },
+   {
+    "w": "xxviii",
+    "n": 19
+   },
+   {
+    "w": "vitae",
+    "n": 19
+   },
+   {
+    "w": "metaphysical",
+    "n": 19
+   },
+   {
+    "w": "totality",
+    "n": 18
+   }
+  ]
+ },
+ "arc": {
+  "points": [
+   0.237,
+   0.131,
+   0.006,
+   -0.128,
+   -0.224,
+   -0.365,
+   -0.55,
+   -0.722,
+   -0.819,
+   -0.884,
+   -0.906,
+   -0.854,
+   -0.78,
+   -0.706,
+   -0.678,
+   -0.556,
+   -0.424,
+   -0.311,
+   -0.229,
+   -0.191,
+   -0.188,
+   -0.159,
+   -0.175,
+   -0.167,
+   -0.238,
+   -0.284,
+   -0.306,
+   -0.324,
+   -0.306,
+   -0.287,
+   -0.282,
+   -0.225,
+   -0.162,
+   -0.009,
+   0.092,
+   0.141,
+   0.189,
+   0.246,
+   0.292,
+   0.378,
+   0.494,
+   0.621,
+   0.647,
+   0.714,
+   0.828,
+   0.988,
+   1.118,
+   1.286,
+   1.403,
+   1.468,
+   1.512,
+   1.559,
+   1.575,
+   1.524,
+   1.391,
+   1.26,
+   1.106,
+   0.924,
+   0.753,
+   0.546,
+   0.41,
+   0.309,
+   0.282,
+   0.378,
+   0.445,
+   0.522,
+   0.709,
+   0.879,
+   1.093,
+   1.245,
+   1.35,
+   1.375,
+   1.328,
+   1.355,
+   1.32,
+   1.14,
+   0.946,
+   0.768,
+   0.57,
+   0.37,
+   0.232,
+   0.063,
+   -0.27,
+   -0.601,
+   -0.859,
+   -1.111,
+   -1.373,
+   -1.582,
+   -1.77,
+   -1.99,
+   -2.208,
+   -2.204,
+   -2.129,
+   -2.033,
+   -1.86,
+   -1.78,
+   -1.733,
+   -1.667,
+   -1.556,
+   -1.356
+  ],
+  "chapter_marks": [],
+  "method": "VADER word sentiment on each page's word counts (no text), 100 equal slices, smoothed, z-scored"
+ },
+ "cast": {
+  "nodes": [
+   {
+    "id": "Mercurius",
+    "mentions": 174,
+    "first_chapter": 1,
+    "by_chapter": [
+     27,
+     9,
+     8,
+     9,
+     14,
+     17,
+     13,
+     27,
+     18,
+     32
+    ]
+   },
+   {
+    "id": "Jung",
+    "mentions": 95,
+    "first_chapter": 1,
+    "by_chapter": [
+     9,
+     12,
+     13,
+     8,
+     8,
+     6,
+     5,
+     2,
+     5,
+     27
+    ]
+   },
+   {
+    "id": "Hermes",
+    "mentions": 93,
+    "first_chapter": 1,
+    "by_chapter": [
+     6,
+     6,
+     14,
+     4,
+     4,
+     9,
+     20,
+     10,
+     8,
+     12
+    ]
+   },
+   {
+    "id": "London",
+    "mentions": 84,
+    "first_chapter": 1,
+    "by_chapter": [
+     2,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     13,
+     69
+    ]
+   },
+   {
+    "id": "Codex",
+    "mentions": 71,
+    "first_chapter": 1,
+    "by_chapter": [
+     12,
+     1,
+     4,
+     3,
+     2,
+     2,
+     6,
+     3,
+     28,
+     10
+    ]
+   },
+   {
+    "id": "Rosarium",
+    "mentions": 69,
+    "first_chapter": 1,
+    "by_chapter": [
+     6,
+     5,
+     11,
+     7,
+     8,
+     12,
+     6,
+     7,
+     4,
+     3
+    ]
+   },
+   {
+    "id": "Ripley",
+    "mentions": 60,
+    "first_chapter": 1,
+    "by_chapter": [
+     7,
+     1,
+     0,
+     1,
+     3,
+     1,
+     8,
+     19,
+     9,
+     11
+    ]
+   },
+   {
+    "id": "Maier",
+    "mentions": 57,
+    "first_chapter": 1,
+    "by_chapter": [
+     9,
+     2,
+     3,
+     3,
+     1,
+     9,
+     11,
+     14,
+     2,
+     3
+    ]
+   },
+   {
+    "id": "Paracelsus",
+    "mentions": 50,
+    "first_chapter": 2,
+    "by_chapter": [
+     0,
+     6,
+     3,
+     4,
+     2,
+     7,
+     6,
+     10,
+     3,
+     9
+    ]
+   },
+   {
+    "id": "Ruska",
+    "mentions": 47,
+    "first_chapter": 2,
+    "by_chapter": [
+     0,
+     2,
+     0,
+     0,
+     4,
+     2,
+     28,
+     4,
+     4,
+     3
+    ]
+   },
+   {
+    "id": "Adam",
+    "mentions": 47,
+    "first_chapter": 1,
+    "by_chapter": [
+     2,
+     0,
+     3,
+     1,
+     4,
+     3,
+     18,
+     6,
+     3,
+     7
+    ]
+   },
+   {
+    "id": "Theatrum",
+    "mentions": 44,
+    "first_chapter": 1,
+    "by_chapter": [
+     3,
+     0,
+     1,
+     0,
+     1,
+     0,
+     0,
+     0,
+     18,
+     21
+    ]
+   }
+  ],
+  "edges": [
+   {
+    "a": "Hermes",
+    "b": "Mercurius",
+    "w": 22
+   },
+   {
+    "a": "Hermes",
+    "b": "Rosarium",
+    "w": 17
+   },
+   {
+    "a": "London",
+    "b": "Theatrum",
+    "w": 16
+   },
+   {
+    "a": "Mercurius",
+    "b": "Ripley",
+    "w": 13
+   },
+   {
+    "a": "Maier",
+    "b": "Mercurius",
+    "w": 13
+   },
+   {
+    "a": "Adam",
+    "b": "Mercurius",
+    "w": 13
+   },
+   {
+    "a": "Hermes",
+    "b": "London",
+    "w": 11
+   },
+   {
+    "a": "Jung",
+    "b": "Mercurius",
+    "w": 11
+   },
+   {
+    "a": "Adam",
+    "b": "Hermes",
+    "w": 10
+   },
+   {
+    "a": "Hermes",
+    "b": "Ruska",
+    "w": 10
+   },
+   {
+    "a": "Mercurius",
+    "b": "Rosarium",
+    "w": 9
+   },
+   {
+    "a": "Codex",
+    "b": "Mercurius",
+    "w": 9
+   },
+   {
+    "a": "Hermes",
+    "b": "Maier",
+    "w": 8
+   },
+   {
+    "a": "Jung",
+    "b": "Paracelsus",
+    "w": 8
+   },
+   {
+    "a": "Hermes",
+    "b": "Paracelsus",
+    "w": 8
+   },
+   {
+    "a": "Mercurius",
+    "b": "Paracelsus",
+    "w": 8
+   },
+   {
+    "a": "Jung",
+    "b": "London",
+    "w": 7
+   },
+   {
+    "a": "Maier",
+    "b": "Rosarium",
+    "w": 7
+   },
+   {
+    "a": "Codex",
+    "b": "Ripley",
+    "w": 7
+   },
+   {
+    "a": "Maier",
+    "b": "Ripley",
+    "w": 7
+   },
+   {
+    "a": "Codex",
+    "b": "London",
+    "w": 7
+   },
+   {
+    "a": "Ripley",
+    "b": "Rosarium",
+    "w": 6
+   },
+   {
+    "a": "Hermes",
+    "b": "Theatrum",
+    "w": 6
+   },
+   {
+    "a": "Rosarium",
+    "b": "Ruska",
+    "w": 6
+   },
+   {
+    "a": "London",
+    "b": "Ripley",
+    "w": 6
+   },
+   {
+    "a": "Mercurius",
+    "b": "Theatrum",
+    "w": 5
+   },
+   {
+    "a": "Codex",
+    "b": "Hermes",
+    "w": 5
+   },
+   {
+    "a": "Codex",
+    "b": "Rosarium",
+    "w": 5
+   },
+   {
+    "a": "Codex",
+    "b": "Maier",
+    "w": 5
+   },
+   {
+    "a": "Adam",
+    "b": "Codex",
+    "w": 5
+   },
+   {
+    "a": "Adam",
+    "b": "Paracelsus",
+    "w": 5
+   },
+   {
+    "a": "Paracelsus",
+    "b": "Rosarium",
+    "w": 5
+   },
+   {
+    "a": "Maier",
+    "b": "Paracelsus",
+    "w": 5
+   },
+   {
+    "a": "Adam",
+    "b": "Ruska",
+    "w": 5
+   },
+   {
+    "a": "Hermes",
+    "b": "Ripley",
+    "w": 4
+   },
+   {
+    "a": "Mercurius",
+    "b": "Ruska",
+    "w": 4
+   },
+   {
+    "a": "Jung",
+    "b": "Ruska",
+    "w": 4
+   },
+   {
+    "a": "Jung",
+    "b": "Maier",
+    "w": 4
+   },
+   {
+    "a": "Codex",
+    "b": "Ruska",
+    "w": 4
+   },
+   {
+    "a": "London",
+    "b": "Ruska",
+    "w": 4
+   },
+   {
+    "a": "Adam",
+    "b": "Maier",
+    "w": 3
+   },
+   {
+    "a": "Jung",
+    "b": "Ripley",
+    "w": 3
+   },
+   {
+    "a": "Paracelsus",
+    "b": "Ruska",
+    "w": 3
+   },
+   {
+    "a": "Adam",
+    "b": "Jung",
+    "w": 3
+   },
+   {
+    "a": "Hermes",
+    "b": "Jung",
+    "w": 3
+   },
+   {
+    "a": "Maier",
+    "b": "Theatrum",
+    "w": 3
+   },
+   {
+    "a": "Ruska",
+    "b": "Theatrum",
+    "w": 3
+   }
+  ],
+  "slices": 10,
+  "method": "The most-named proper nouns in HathiTrust's per-page word counts (can include places). Two are linked when named on the same page 3+ times. Columns are tenths of the book."
+ }
+}

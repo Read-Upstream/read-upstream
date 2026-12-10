@@ -1,0 +1,359 @@
+{
+ "slug": "hatchet",
+ "source": {
+  "name": "HathiTrust",
+  "id": "pst.000060460424",
+  "title": "Hatchet /",
+  "url": "https://babel.hathitrust.org/cgi/pt?id=pst.000060460424",
+  "edition": "1987"
+ },
+ "method": "word-counts",
+ "auto": true,
+ "role": "page",
+ "label": null,
+ "words": 44618,
+ "sentences": 2691,
+ "pages": 193,
+ "hours_silent": 3.0,
+ "hours_aloud": 5.0,
+ "difficulty": {
+  "fk_grade": 5.3,
+  "words_per_sentence": 16.6,
+  "median_sentence": null,
+  "long_sentence_share": null,
+  "syllables_per_word": 1.22
+ },
+ "dialogue_share": null,
+ "generated": "2026-12-10",
+ "vocabulary": {
+  "unique_words": 3678,
+  "ttr_1000": 0.349,
+  "rare_share": 0.0137,
+  "distinctive": [
+   {
+    "w": "windbreaker",
+    "n": 15
+   },
+   {
+    "w": "hatchet",
+    "n": 68
+   },
+   {
+    "w": "mosquitos",
+    "n": 24
+   },
+   {
+    "w": "jerked",
+    "n": 17
+   },
+   {
+    "w": "overhang",
+    "n": 9
+   },
+   {
+    "w": "berries",
+    "n": 47
+   },
+   {
+    "w": "raspberries",
+    "n": 10
+   },
+   {
+    "w": "raft",
+    "n": 26
+   },
+   {
+    "w": "skunk",
+    "n": 11
+   },
+   {
+    "w": "spear",
+    "n": 40
+   },
+   {
+    "w": "crawled",
+    "n": 12
+   },
+   {
+    "w": "cherries",
+    "n": 11
+   },
+   {
+    "w": "awakened",
+    "n": 11
+   },
+   {
+    "w": "rudder",
+    "n": 8
+   },
+   {
+    "w": "sparks",
+    "n": 28
+   },
+   {
+    "w": "pedals",
+    "n": 8
+   },
+   {
+    "w": "shelter",
+    "n": 77
+   },
+   {
+    "w": "limbs",
+    "n": 22
+   },
+   {
+    "w": "leaned",
+    "n": 10
+   },
+   {
+    "w": "jammed",
+    "n": 8
+   },
+   {
+    "w": "headset",
+    "n": 12
+   },
+   {
+    "w": "plane",
+    "n": 177
+   },
+   {
+    "w": "pines",
+    "n": 9
+   },
+   {
+    "w": "sideways",
+    "n": 11
+   }
+  ],
+  "words_to_know": [
+   {
+    "w": "hatchet",
+    "n": 68
+   },
+   {
+    "w": "mosquitos",
+    "n": 24
+   },
+   {
+    "w": "jerked",
+    "n": 17
+   },
+   {
+    "w": "windbreaker",
+    "n": 15
+   },
+   {
+    "w": "crawled",
+    "n": 12
+   },
+   {
+    "w": "skunk",
+    "n": 11
+   },
+   {
+    "w": "cherries",
+    "n": 11
+   },
+   {
+    "w": "raspberries",
+    "n": 10
+   },
+   {
+    "w": "overhang",
+    "n": 9
+   },
+   {
+    "w": "rudder",
+    "n": 8
+   },
+   {
+    "w": "pedals",
+    "n": 8
+   },
+   {
+    "w": "formers",
+    "n": 7
+   },
+   {
+    "w": "coals",
+    "n": 7
+   },
+   {
+    "w": "willows",
+    "n": 6
+   },
+   {
+    "w": "porcupine",
+    "n": 6
+   },
+   {
+    "w": "wiggling",
+    "n": 5
+   },
+   {
+    "w": "whine",
+    "n": 5
+   },
+   {
+    "w": "tightened",
+    "n": 5
+   },
+   {
+    "w": "slithering",
+    "n": 5
+   },
+   {
+    "w": "roared",
+    "n": 5
+   },
+   {
+    "w": "ripples",
+    "n": 5
+   },
+   {
+    "w": "quills",
+    "n": 5
+   },
+   {
+    "w": "insides",
+    "n": 5
+   },
+   {
+    "w": "clawed",
+    "n": 5
+   },
+   {
+    "w": "banked",
+    "n": 5
+   },
+   {
+    "w": "aches",
+    "n": 5
+   },
+   {
+    "w": "twigs",
+    "n": 4
+   },
+   {
+    "w": "trotted",
+    "n": 4
+   },
+   {
+    "w": "shallows",
+    "n": 4
+   },
+   {
+    "w": "peeling",
+    "n": 4
+   }
+  ]
+ },
+ "arc": {
+  "points": [
+   -1.792,
+   -1.577,
+   -1.408,
+   -1.348,
+   -1.266,
+   -1.049,
+   -0.82,
+   -0.641,
+   -0.708,
+   -0.862,
+   -1.016,
+   -1.14,
+   -1.218,
+   -1.297,
+   -1.441,
+   -1.53,
+   -1.497,
+   -1.273,
+   -0.958,
+   -0.596,
+   -0.276,
+   0.087,
+   0.441,
+   0.867,
+   1.149,
+   1.295,
+   1.301,
+   1.25,
+   1.083,
+   0.882,
+   0.627,
+   0.252,
+   -0.185,
+   -0.517,
+   -0.787,
+   -0.932,
+   -1.116,
+   -1.252,
+   -1.38,
+   -1.502,
+   -1.362,
+   -1.144,
+   -0.892,
+   -0.65,
+   -0.45,
+   -0.099,
+   0.209,
+   0.566,
+   1.005,
+   1.217,
+   1.385,
+   1.46,
+   1.451,
+   1.41,
+   1.282,
+   1.121,
+   0.958,
+   0.682,
+   0.391,
+   0.108,
+   -0.151,
+   -0.263,
+   -0.339,
+   -0.448,
+   -0.407,
+   -0.483,
+   -0.554,
+   -0.51,
+   -0.526,
+   -0.489,
+   -0.504,
+   -0.487,
+   -0.486,
+   -0.614,
+   -0.631,
+   -0.522,
+   -0.382,
+   -0.159,
+   -0.032,
+   0.046,
+   0.107,
+   0.267,
+   0.43,
+   0.628,
+   0.762,
+   0.745,
+   0.739,
+   0.816,
+   0.94,
+   1.03,
+   1.053,
+   1.18,
+   1.275,
+   1.331,
+   1.497,
+   1.608,
+   1.658,
+   1.702,
+   1.78,
+   1.897
+  ],
+  "chapter_marks": [],
+  "method": "VADER word sentiment on each page's word counts (no text), 100 equal slices, smoothed, z-scored"
+ }
+}

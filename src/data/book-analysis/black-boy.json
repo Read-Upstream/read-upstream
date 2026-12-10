@@ -1,0 +1,641 @@
+{
+ "slug": "black-boy",
+ "source": {
+  "name": "HathiTrust",
+  "id": "mdp.39015066060453",
+  "title": "Black boy, a record of childhood and youth /",
+  "url": "https://babel.hathitrust.org/cgi/pt?id=mdp.39015066060453",
+  "edition": "1945"
+ },
+ "method": "word-counts",
+ "auto": true,
+ "role": "page",
+ "label": null,
+ "words": 98136,
+ "sentences": 7898,
+ "pages": 248,
+ "hours_silent": 6.5,
+ "hours_aloud": 10.9,
+ "difficulty": {
+  "fk_grade": 4.3,
+  "words_per_sentence": 12.4,
+  "median_sentence": null,
+  "long_sentence_share": null,
+  "syllables_per_word": 1.27
+ },
+ "dialogue_share": null,
+ "generated": "2026-12-10",
+ "vocabulary": {
+  "unique_words": 7143,
+  "ttr_1000": 0.394,
+  "rare_share": 0.0216,
+  "distinctive": [
+   {
+    "w": "sonofabitch",
+    "n": 10
+   },
+   {
+    "w": "whimpered",
+    "n": 8
+   },
+   {
+    "w": "ached",
+    "n": 11
+   },
+   {
+    "w": "uneasily",
+    "n": 9
+   },
+   {
+    "w": "mumbled",
+    "n": 20
+   },
+   {
+    "w": "nigger",
+    "n": 76
+   },
+   {
+    "w": "trembled",
+    "n": 8
+   },
+   {
+    "w": "niggers",
+    "n": 17
+   },
+   {
+    "w": "pail",
+    "n": 10
+   },
+   {
+    "w": "eyeglasses",
+    "n": 10
+   },
+   {
+    "w": "stared",
+    "n": 61
+   },
+   {
+    "w": "leaped",
+    "n": 9
+   },
+   {
+    "w": "jerked",
+    "n": 11
+   },
+   {
+    "w": "loomed",
+    "n": 8
+   },
+   {
+    "w": "landlady",
+    "n": 10
+   },
+   {
+    "w": "whispered",
+    "n": 31
+   },
+   {
+    "w": "blazed",
+    "n": 8
+   },
+   {
+    "w": "gasped",
+    "n": 9
+   },
+   {
+    "w": "buggy",
+    "n": 19
+   },
+   {
+    "w": "baffled",
+    "n": 19
+   },
+   {
+    "w": "peering",
+    "n": 8
+   },
+   {
+    "w": "lashed",
+    "n": 8
+   },
+   {
+    "w": "crept",
+    "n": 11
+   },
+   {
+    "w": "kitten",
+    "n": 31
+   }
+  ],
+  "words_to_know": [
+   {
+    "w": "mumbled",
+    "n": 20
+   },
+   {
+    "w": "niggers",
+    "n": 17
+   },
+   {
+    "w": "jerked",
+    "n": 11
+   },
+   {
+    "w": "crept",
+    "n": 11
+   },
+   {
+    "w": "ached",
+    "n": 11
+   },
+   {
+    "w": "trembling",
+    "n": 10
+   },
+   {
+    "w": "sonofabitch",
+    "n": 10
+   },
+   {
+    "w": "landlady",
+    "n": 10
+   },
+   {
+    "w": "eyeglasses",
+    "n": 10
+   },
+   {
+    "w": "uneasily",
+    "n": 9
+   },
+   {
+    "w": "sighed",
+    "n": 9
+   },
+   {
+    "w": "leaped",
+    "n": 9
+   },
+   {
+    "w": "gasped",
+    "n": 9
+   },
+   {
+    "w": "breathed",
+    "n": 9
+   },
+   {
+    "w": "yearning",
+    "n": 8
+   },
+   {
+    "w": "whimpered",
+    "n": 8
+   },
+   {
+    "w": "trembled",
+    "n": 8
+   },
+   {
+    "w": "speechless",
+    "n": 8
+   },
+   {
+    "w": "peering",
+    "n": 8
+   },
+   {
+    "w": "loomed",
+    "n": 8
+   },
+   {
+    "w": "longed",
+    "n": 8
+   },
+   {
+    "w": "lashed",
+    "n": 8
+   },
+   {
+    "w": "blazed",
+    "n": 8
+   },
+   {
+    "w": "puzzled",
+    "n": 7
+   },
+   {
+    "w": "molasses",
+    "n": 7
+   },
+   {
+    "w": "frantically",
+    "n": 7
+   },
+   {
+    "w": "ducked",
+    "n": 7
+   },
+   {
+    "w": "brooding",
+    "n": 7
+   },
+   {
+    "w": "baffling",
+    "n": 7
+   },
+   {
+    "w": "astonishment",
+    "n": 7
+   }
+  ]
+ },
+ "arc": {
+  "points": [
+   -1.846,
+   -1.77,
+   -1.657,
+   -1.605,
+   -1.459,
+   -1.229,
+   -0.937,
+   -0.786,
+   -0.659,
+   -0.578,
+   -0.468,
+   -0.432,
+   -0.369,
+   -0.447,
+   -0.616,
+   -0.788,
+   -0.857,
+   -0.918,
+   -0.933,
+   -1.01,
+   -1.056,
+   -1.118,
+   -1.096,
+   -0.996,
+   -0.899,
+   -0.827,
+   -0.766,
+   -0.736,
+   -0.641,
+   -0.548,
+   -0.354,
+   -0.178,
+   -0.03,
+   0.201,
+   0.44,
+   0.712,
+   0.987,
+   1.276,
+   1.605,
+   1.737,
+   1.772,
+   1.776,
+   1.611,
+   1.411,
+   1.157,
+   0.907,
+   0.587,
+   0.188,
+   -0.052,
+   -0.247,
+   -0.428,
+   -0.497,
+   -0.583,
+   -0.623,
+   -0.631,
+   -0.642,
+   -0.562,
+   -0.503,
+   -0.407,
+   -0.253,
+   -0.087,
+   0.109,
+   0.275,
+   0.342,
+   0.427,
+   0.43,
+   0.409,
+   0.358,
+   0.267,
+   0.086,
+   -0.079,
+   -0.186,
+   -0.232,
+   -0.205,
+   -0.052,
+   0.136,
+   0.411,
+   0.735,
+   1.114,
+   1.512,
+   1.829,
+   2.152,
+   2.401,
+   2.42,
+   2.322,
+   2.05,
+   1.677,
+   1.303,
+   0.87,
+   0.486,
+   0.096,
+   -0.336,
+   -0.594,
+   -0.746,
+   -0.733,
+   -0.679,
+   -0.686,
+   -0.662,
+   -0.646,
+   -0.622
+  ],
+  "chapter_marks": [],
+  "method": "VADER word sentiment on each page's word counts (no text), 100 equal slices, smoothed, z-scored"
+ },
+ "cast": {
+  "nodes": [
+   {
+    "id": "Richard",
+    "mentions": 74,
+    "first_chapter": 1,
+    "by_chapter": [
+     4,
+     11,
+     7,
+     17,
+     7,
+     4,
+     11,
+     3,
+     7,
+     3
+    ]
+   },
+   {
+    "id": "Harrison",
+    "mentions": 64,
+    "first_chapter": 10,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     64
+    ]
+   },
+   {
+    "id": "Bess",
+    "mentions": 53,
+    "first_chapter": 9,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     52,
+     1
+    ]
+   },
+   {
+    "id": "Maggie",
+    "mentions": 45,
+    "first_chapter": 2,
+    "by_chapter": [
+     0,
+     19,
+     18,
+     2,
+     0,
+     1,
+     1,
+     0,
+     0,
+     4
+    ]
+   },
+   {
+    "id": "Addie",
+    "mentions": 45,
+    "first_chapter": 4,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     25,
+     14,
+     4,
+     0,
+     0,
+     2,
+     0
+    ]
+   },
+   {
+    "id": "Negro",
+    "mentions": 44,
+    "first_chapter": 1,
+    "by_chapter": [
+     1,
+     4,
+     2,
+     0,
+     4,
+     5,
+     4,
+     10,
+     7,
+     7
+    ]
+   },
+   {
+    "id": "South",
+    "mentions": 42,
+    "first_chapter": 3,
+    "by_chapter": [
+     0,
+     0,
+     2,
+     0,
+     1,
+     0,
+     4,
+     6,
+     0,
+     29
+    ]
+   },
+   {
+    "id": "Moss",
+    "mentions": 37,
+    "first_chapter": 9,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     36,
+     1
+    ]
+   },
+   {
+    "id": "Pease",
+    "mentions": 30,
+    "first_chapter": 7,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     25,
+     5,
+     0,
+     0
+    ]
+   },
+   {
+    "id": "Shorty",
+    "mentions": 27,
+    "first_chapter": 9,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     24,
+     3
+    ]
+   },
+   {
+    "id": "Crane",
+    "mentions": 26,
+    "first_chapter": 7,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     9,
+     15,
+     1,
+     1
+    ]
+   },
+   {
+    "id": "Reynolds",
+    "mentions": 26,
+    "first_chapter": 7,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     15,
+     11,
+     0,
+     0
+    ]
+   }
+  ],
+  "edges": [
+   {
+    "a": "Bess",
+    "b": "Moss",
+    "w": 8
+   },
+   {
+    "a": "Negro",
+    "b": "Richard",
+    "w": 7
+   },
+   {
+    "a": "Crane",
+    "b": "Pease",
+    "w": 6
+   },
+   {
+    "a": "Pease",
+    "b": "Reynolds",
+    "w": 6
+   },
+   {
+    "a": "Crane",
+    "b": "Reynolds",
+    "w": 6
+   },
+   {
+    "a": "Negro",
+    "b": "South",
+    "w": 5
+   },
+   {
+    "a": "Addie",
+    "b": "Richard",
+    "w": 5
+   },
+   {
+    "a": "Crane",
+    "b": "Richard",
+    "w": 5
+   },
+   {
+    "a": "Pease",
+    "b": "Richard",
+    "w": 4
+   },
+   {
+    "a": "Reynolds",
+    "b": "Richard",
+    "w": 4
+   },
+   {
+    "a": "Addie",
+    "b": "Negro",
+    "w": 3
+   },
+   {
+    "a": "Crane",
+    "b": "Negro",
+    "w": 3
+   },
+   {
+    "a": "Bess",
+    "b": "Richard",
+    "w": 3
+   },
+   {
+    "a": "Moss",
+    "b": "Richard",
+    "w": 3
+   }
+  ],
+  "slices": 10,
+  "method": "The most-named proper nouns in HathiTrust's per-page word counts (can include places). Two are linked when named on the same page 3+ times. Columns are tenths of the book."
+ }
+}

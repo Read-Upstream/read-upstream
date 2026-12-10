@@ -1,0 +1,871 @@
+{
+ "slug": "up-a-road-slowly",
+ "source": {
+  "name": "HathiTrust",
+  "id": "mdp.39015005609683",
+  "title": "Up a road slowly.",
+  "url": "https://babel.hathitrust.org/cgi/pt?id=mdp.39015005609683",
+  "edition": "1966"
+ },
+ "method": "word-counts",
+ "auto": true,
+ "role": "page",
+ "label": null,
+ "words": 51429,
+ "sentences": 2828,
+ "pages": 198,
+ "hours_silent": 3.4,
+ "hours_aloud": 5.7,
+ "difficulty": {
+  "fk_grade": 7.5,
+  "words_per_sentence": 18.2,
+  "median_sentence": null,
+  "long_sentence_share": null,
+  "syllables_per_word": 1.35
+ },
+ "dialogue_share": null,
+ "generated": "2026-12-10",
+ "vocabulary": {
+  "unique_words": 5325,
+  "ttr_1000": 0.418,
+  "rare_share": 0.0298,
+  "distinctive": [
+   {
+    "w": "thoughtfully",
+    "n": 8
+   },
+   {
+    "w": "nodded",
+    "n": 17
+   },
+   {
+    "w": "impeccable",
+    "n": 11
+   },
+   {
+    "w": "glanced",
+    "n": 9
+   },
+   {
+    "w": "smiled",
+    "n": 23
+   },
+   {
+    "w": "whispered",
+    "n": 8
+   },
+   {
+    "w": "velvet",
+    "n": 17
+   },
+   {
+    "w": "niece",
+    "n": 14
+   },
+   {
+    "w": "slender",
+    "n": 8
+   },
+   {
+    "w": "loneliness",
+    "n": 9
+   },
+   {
+    "w": "wondered",
+    "n": 29
+   },
+   {
+    "w": "beautifully",
+    "n": 15
+   },
+   {
+    "w": "beside",
+    "n": 27
+   },
+   {
+    "w": "frightened",
+    "n": 9
+   },
+   {
+    "w": "grim",
+    "n": 8
+   },
+   {
+    "w": "commenced",
+    "n": 9
+   },
+   {
+    "w": "upstairs",
+    "n": 11
+   },
+   {
+    "w": "lightly",
+    "n": 13
+   },
+   {
+    "w": "woods",
+    "n": 40
+   },
+   {
+    "w": "smiling",
+    "n": 20
+   },
+   {
+    "w": "spite",
+    "n": 15
+   },
+   {
+    "w": "rode",
+    "n": 11
+   },
+   {
+    "w": "seated",
+    "n": 10
+   },
+   {
+    "w": "kissed",
+    "n": 11
+   }
+  ],
+  "words_to_know": [
+   {
+    "w": "impeccable",
+    "n": 11
+   },
+   {
+    "w": "glanced",
+    "n": 9
+   },
+   {
+    "w": "thoughtfully",
+    "n": 8
+   },
+   {
+    "w": "slurp",
+    "n": 6
+   },
+   {
+    "w": "sighed",
+    "n": 6
+   },
+   {
+    "w": "typewriter",
+    "n": 5
+   },
+   {
+    "w": "shoddy",
+    "n": 5
+   },
+   {
+    "w": "schoolhouse",
+    "n": 5
+   },
+   {
+    "w": "patted",
+    "n": 5
+   },
+   {
+    "w": "lighted",
+    "n": 5
+   },
+   {
+    "w": "hesitated",
+    "n": 5
+   },
+   {
+    "w": "flunk",
+    "n": 5
+   },
+   {
+    "w": "envied",
+    "n": 5
+   },
+   {
+    "w": "brightened",
+    "n": 5
+   },
+   {
+    "w": "wipers",
+    "n": 4
+   },
+   {
+    "w": "sullen",
+    "n": 4
+   },
+   {
+    "w": "stench",
+    "n": 4
+   },
+   {
+    "w": "splashed",
+    "n": 4
+   },
+   {
+    "w": "shadowy",
+    "n": 4
+   },
+   {
+    "w": "schoolwork",
+    "n": 4
+   },
+   {
+    "w": "polishing",
+    "n": 4
+   },
+   {
+    "w": "housekeeper",
+    "n": 4
+   },
+   {
+    "w": "grinned",
+    "n": 4
+   },
+   {
+    "w": "gracefully",
+    "n": 4
+   },
+   {
+    "w": "ghastly",
+    "n": 4
+   },
+   {
+    "w": "dusting",
+    "n": 4
+   },
+   {
+    "w": "desolate",
+    "n": 4
+   },
+   {
+    "w": "consternation",
+    "n": 4
+   },
+   {
+    "w": "blacked",
+    "n": 4
+   },
+   {
+    "w": "bewildered",
+    "n": 4
+   }
+  ]
+ },
+ "arc": {
+  "points": [
+   -1.241,
+   -1.295,
+   -1.219,
+   -1.23,
+   -1.191,
+   -1.145,
+   -1.018,
+   -0.844,
+   -0.732,
+   -0.608,
+   -0.301,
+   -0.083,
+   0.238,
+   0.418,
+   0.548,
+   0.72,
+   0.774,
+   0.771,
+   0.659,
+   0.44,
+   0.188,
+   -0.17,
+   -0.495,
+   -0.833,
+   -1.284,
+   -1.629,
+   -1.918,
+   -2.069,
+   -2.255,
+   -2.319,
+   -2.226,
+   -1.941,
+   -1.545,
+   -1.048,
+   -0.623,
+   -0.247,
+   0.045,
+   0.356,
+   0.509,
+   0.569,
+   0.511,
+   0.382,
+   0.202,
+   0.094,
+   0.103,
+   0.127,
+   0.227,
+   0.366,
+   0.47,
+   0.472,
+   0.33,
+   0.209,
+   0.057,
+   -0.207,
+   -0.437,
+   -0.808,
+   -1.075,
+   -1.252,
+   -1.266,
+   -0.984,
+   -0.777,
+   -0.6,
+   -0.355,
+   -0.137,
+   0.254,
+   0.546,
+   0.693,
+   0.775,
+   0.758,
+   0.893,
+   1.095,
+   1.302,
+   1.522,
+   1.533,
+   1.541,
+   1.696,
+   1.831,
+   1.809,
+   1.635,
+   1.388,
+   1.065,
+   0.683,
+   0.499,
+   0.371,
+   0.158,
+   -0.076,
+   -0.206,
+   -0.253,
+   -0.261,
+   -0.184,
+   0.009,
+   0.148,
+   0.276,
+   0.474,
+   0.729,
+   1.054,
+   1.208,
+   1.389,
+   1.565,
+   1.702
+  ],
+  "chapter_marks": [],
+  "method": "VADER word sentiment on each page's word counts (no text), 100 equal slices, smoothed, z-scored"
+ },
+ "cast": {
+  "nodes": [
+   {
+    "id": "Cordelia",
+    "mentions": 341,
+    "first_chapter": 1,
+    "by_chapter": [
+     43,
+     30,
+     38,
+     39,
+     55,
+     31,
+     14,
+     29,
+     18,
+     44
+    ]
+   },
+   {
+    "id": "Haskell",
+    "mentions": 167,
+    "first_chapter": 1,
+    "by_chapter": [
+     9,
+     29,
+     5,
+     15,
+     14,
+     28,
+     11,
+     14,
+     25,
+     17
+    ]
+   },
+   {
+    "id": "Danny",
+    "mentions": 136,
+    "first_chapter": 1,
+    "by_chapter": [
+     9,
+     17,
+     5,
+     6,
+     3,
+     3,
+     10,
+     22,
+     35,
+     26
+    ]
+   },
+   {
+    "id": "Julie",
+    "mentions": 124,
+    "first_chapter": 1,
+    "by_chapter": [
+     8,
+     10,
+     11,
+     9,
+     8,
+     7,
+     20,
+     15,
+     21,
+     15
+    ]
+   },
+   {
+    "id": "Eltwing",
+    "mentions": 120,
+    "first_chapter": 2,
+    "by_chapter": [
+     0,
+     2,
+     0,
+     39,
+     25,
+     33,
+     8,
+     3,
+     3,
+     7
+    ]
+   },
+   {
+    "id": "Laura",
+    "mentions": 109,
+    "first_chapter": 1,
+    "by_chapter": [
+     9,
+     29,
+     16,
+     5,
+     15,
+     10,
+     7,
+     6,
+     2,
+     10
+    ]
+   },
+   {
+    "id": "Alicia",
+    "mentions": 105,
+    "first_chapter": 2,
+    "by_chapter": [
+     0,
+     3,
+     7,
+     0,
+     17,
+     18,
+     31,
+     9,
+     8,
+     12
+    ]
+   },
+   {
+    "id": "Jonathan",
+    "mentions": 91,
+    "first_chapter": 2,
+    "by_chapter": [
+     0,
+     2,
+     0,
+     29,
+     14,
+     16,
+     7,
+     3,
+     6,
+     14
+    ]
+   },
+   {
+    "id": "Brett",
+    "mentions": 91,
+    "first_chapter": 7,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     49,
+     38,
+     4,
+     0
+    ]
+   },
+   {
+    "id": "Aggie",
+    "mentions": 66,
+    "first_chapter": 1,
+    "by_chapter": [
+     10,
+     10,
+     28,
+     17,
+     0,
+     0,
+     0,
+     0,
+     1,
+     0
+    ]
+   },
+   {
+    "id": "Chris",
+    "mentions": 53,
+    "first_chapter": 1,
+    "by_chapter": [
+     10,
+     17,
+     4,
+     1,
+     3,
+     1,
+     2,
+     4,
+     2,
+     9
+    ]
+   },
+   {
+    "id": "Julia",
+    "mentions": 44,
+    "first_chapter": 1,
+    "by_chapter": [
+     1,
+     2,
+     10,
+     5,
+     6,
+     6,
+     0,
+     3,
+     3,
+     8
+    ]
+   }
+  ],
+  "edges": [
+   {
+    "a": "Cordelia",
+    "b": "Julie",
+    "w": 59
+   },
+   {
+    "a": "Cordelia",
+    "b": "Haskell",
+    "w": 49
+   },
+   {
+    "a": "Cordelia",
+    "b": "Danny",
+    "w": 42
+   },
+   {
+    "a": "Cordelia",
+    "b": "Jonathan",
+    "w": 41
+   },
+   {
+    "a": "Eltwing",
+    "b": "Jonathan",
+    "w": 40
+   },
+   {
+    "a": "Cordelia",
+    "b": "Laura",
+    "w": 39
+   },
+   {
+    "a": "Cordelia",
+    "b": "Eltwing",
+    "w": 39
+   },
+   {
+    "a": "Alicia",
+    "b": "Cordelia",
+    "w": 38
+   },
+   {
+    "a": "Cordelia",
+    "b": "Julia",
+    "w": 32
+   },
+   {
+    "a": "Chris",
+    "b": "Cordelia",
+    "w": 30
+   },
+   {
+    "a": "Julie",
+    "b": "Laura",
+    "w": 28
+   },
+   {
+    "a": "Alicia",
+    "b": "Julie",
+    "w": 27
+   },
+   {
+    "a": "Alicia",
+    "b": "Laura",
+    "w": 27
+   },
+   {
+    "a": "Haskell",
+    "b": "Julie",
+    "w": 26
+   },
+   {
+    "a": "Danny",
+    "b": "Julie",
+    "w": 24
+   },
+   {
+    "a": "Eltwing",
+    "b": "Haskell",
+    "w": 24
+   },
+   {
+    "a": "Chris",
+    "b": "Danny",
+    "w": 22
+   },
+   {
+    "a": "Danny",
+    "b": "Haskell",
+    "w": 21
+   },
+   {
+    "a": "Haskell",
+    "b": "Jonathan",
+    "w": 21
+   },
+   {
+    "a": "Chris",
+    "b": "Julie",
+    "w": 20
+   },
+   {
+    "a": "Brett",
+    "b": "Cordelia",
+    "w": 18
+   },
+   {
+    "a": "Aggie",
+    "b": "Cordelia",
+    "w": 17
+   },
+   {
+    "a": "Haskell",
+    "b": "Laura",
+    "w": 17
+   },
+   {
+    "a": "Alicia",
+    "b": "Danny",
+    "w": 17
+   },
+   {
+    "a": "Alicia",
+    "b": "Brett",
+    "w": 17
+   },
+   {
+    "a": "Alicia",
+    "b": "Haskell",
+    "w": 16
+   },
+   {
+    "a": "Brett",
+    "b": "Julie",
+    "w": 16
+   },
+   {
+    "a": "Chris",
+    "b": "Laura",
+    "w": 15
+   },
+   {
+    "a": "Jonathan",
+    "b": "Julie",
+    "w": 15
+   },
+   {
+    "a": "Danny",
+    "b": "Laura",
+    "w": 14
+   },
+   {
+    "a": "Brett",
+    "b": "Danny",
+    "w": 13
+   },
+   {
+    "a": "Chris",
+    "b": "Haskell",
+    "w": 12
+   },
+   {
+    "a": "Aggie",
+    "b": "Julie",
+    "w": 12
+   },
+   {
+    "a": "Eltwing",
+    "b": "Julie",
+    "w": 12
+   },
+   {
+    "a": "Danny",
+    "b": "Jonathan",
+    "w": 12
+   },
+   {
+    "a": "Haskell",
+    "b": "Julia",
+    "w": 11
+   },
+   {
+    "a": "Alicia",
+    "b": "Chris",
+    "w": 11
+   },
+   {
+    "a": "Danny",
+    "b": "Eltwing",
+    "w": 10
+   },
+   {
+    "a": "Alicia",
+    "b": "Jonathan",
+    "w": 10
+   },
+   {
+    "a": "Julia",
+    "b": "Laura",
+    "w": 9
+   },
+   {
+    "a": "Jonathan",
+    "b": "Julia",
+    "w": 9
+   },
+   {
+    "a": "Alicia",
+    "b": "Eltwing",
+    "w": 9
+   },
+   {
+    "a": "Eltwing",
+    "b": "Julia",
+    "w": 8
+   },
+   {
+    "a": "Eltwing",
+    "b": "Laura",
+    "w": 8
+   },
+   {
+    "a": "Jonathan",
+    "b": "Laura",
+    "w": 8
+   },
+   {
+    "a": "Chris",
+    "b": "Jonathan",
+    "w": 7
+   },
+   {
+    "a": "Brett",
+    "b": "Haskell",
+    "w": 7
+   },
+   {
+    "a": "Julia",
+    "b": "Julie",
+    "w": 6
+   },
+   {
+    "a": "Aggie",
+    "b": "Danny",
+    "w": 6
+   },
+   {
+    "a": "Alicia",
+    "b": "Julia",
+    "w": 6
+   },
+   {
+    "a": "Danny",
+    "b": "Julia",
+    "w": 6
+   },
+   {
+    "a": "Aggie",
+    "b": "Julia",
+    "w": 5
+   },
+   {
+    "a": "Chris",
+    "b": "Eltwing",
+    "w": 5
+   },
+   {
+    "a": "Brett",
+    "b": "Laura",
+    "w": 5
+   },
+   {
+    "a": "Brett",
+    "b": "Chris",
+    "w": 5
+   },
+   {
+    "a": "Aggie",
+    "b": "Laura",
+    "w": 4
+   },
+   {
+    "a": "Aggie",
+    "b": "Haskell",
+    "w": 4
+   },
+   {
+    "a": "Chris",
+    "b": "Julia",
+    "w": 3
+   },
+   {
+    "a": "Aggie",
+    "b": "Chris",
+    "w": 3
+   },
+   {
+    "a": "Aggie",
+    "b": "Alicia",
+    "w": 3
+   }
+  ],
+  "slices": 10,
+  "method": "The most-named proper nouns in HathiTrust's per-page word counts (can include places). Two are linked when named on the same page 3+ times. Columns are tenths of the book."
+ }
+}

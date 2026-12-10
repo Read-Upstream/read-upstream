@@ -1,0 +1,766 @@
+{
+ "slug": "revolution-is-not-a-dinner-party",
+ "source": {
+  "name": "HathiTrust",
+  "id": "mdp.39015074235881",
+  "title": "Revolution is not a dinner party : a novel /",
+  "url": "https://babel.hathitrust.org/cgi/pt?id=mdp.39015074235881",
+  "edition": "2007"
+ },
+ "method": "word-counts",
+ "auto": true,
+ "role": "page",
+ "label": null,
+ "words": 44439,
+ "sentences": 4449,
+ "pages": 263,
+ "hours_silent": 3.0,
+ "hours_aloud": 4.9,
+ "difficulty": {
+  "fk_grade": 3.5,
+  "words_per_sentence": 10.0,
+  "median_sentence": null,
+  "long_sentence_share": null,
+  "syllables_per_word": 1.29
+ },
+ "dialogue_share": null,
+ "generated": "2026-12-10",
+ "vocabulary": {
+  "unique_words": 4264,
+  "ttr_1000": 0.44,
+  "rare_share": 0.0215,
+  "distinctive": [
+   {
+    "w": "schoolbag",
+    "n": 11
+   },
+   {
+    "w": "ponytails",
+    "n": 10
+   },
+   {
+    "w": "rationed",
+    "n": 8
+   },
+   {
+    "w": "glared",
+    "n": 9
+   },
+   {
+    "w": "peeked",
+    "n": 8
+   },
+   {
+    "w": "loudspeaker",
+    "n": 14
+   },
+   {
+    "w": "patted",
+    "n": 9
+   },
+   {
+    "w": "chopsticks",
+    "n": 12
+   },
+   {
+    "w": "courtyard",
+    "n": 60
+   },
+   {
+    "w": "spatula",
+    "n": 9
+   },
+   {
+    "w": "whispered",
+    "n": 34
+   },
+   {
+    "w": "bourgeois",
+    "n": 31
+   },
+   {
+    "w": "glanced",
+    "n": 16
+   },
+   {
+    "w": "braids",
+    "n": 11
+   },
+   {
+    "w": "ration",
+    "n": 14
+   },
+   {
+    "w": "blouse",
+    "n": 22
+   },
+   {
+    "w": "fireplace",
+    "n": 25
+   },
+   {
+    "w": "stared",
+    "n": 25
+   },
+   {
+    "w": "smelled",
+    "n": 17
+   },
+   {
+    "w": "lice",
+    "n": 8
+   },
+   {
+    "w": "cheeks",
+    "n": 27
+   },
+   {
+    "w": "waved",
+    "n": 14
+   },
+   {
+    "w": "rooster",
+    "n": 8
+   },
+   {
+    "w": "nodded",
+    "n": 10
+   }
+  ],
+  "words_to_know": [
+   {
+    "w": "glanced",
+    "n": 16
+   },
+   {
+    "w": "ration",
+    "n": 14
+   },
+   {
+    "w": "loudspeaker",
+    "n": 14
+   },
+   {
+    "w": "chopsticks",
+    "n": 12
+   },
+   {
+    "w": "braids",
+    "n": 11
+   },
+   {
+    "w": "ponytails",
+    "n": 10
+   },
+   {
+    "w": "spatula",
+    "n": 9
+   },
+   {
+    "w": "patted",
+    "n": 9
+   },
+   {
+    "w": "glared",
+    "n": 9
+   },
+   {
+    "w": "rationed",
+    "n": 8
+   },
+   {
+    "w": "peeked",
+    "n": 8
+   },
+   {
+    "w": "pasted",
+    "n": 7
+   },
+   {
+    "w": "blackboard",
+    "n": 7
+   },
+   {
+    "w": "trembled",
+    "n": 6
+   },
+   {
+    "w": "origami",
+    "n": 6
+   },
+   {
+    "w": "yanked",
+    "n": 5
+   },
+   {
+    "w": "tightened",
+    "n": 5
+   },
+   {
+    "w": "squatted",
+    "n": 5
+   },
+   {
+    "w": "shone",
+    "n": 5
+   },
+   {
+    "w": "shivering",
+    "n": 5
+   },
+   {
+    "w": "pounded",
+    "n": 5
+   },
+   {
+    "w": "hurried",
+    "n": 5
+   },
+   {
+    "w": "handkerchief",
+    "n": 5
+   },
+   {
+    "w": "gasped",
+    "n": 5
+   },
+   {
+    "w": "dumplings",
+    "n": 5
+   },
+   {
+    "w": "drummed",
+    "n": 5
+   },
+   {
+    "w": "dashed",
+    "n": 5
+   },
+   {
+    "w": "clung",
+    "n": 5
+   },
+   {
+    "w": "bandages",
+    "n": 5
+   },
+   {
+    "w": "baggy",
+    "n": 5
+   }
+  ]
+ },
+ "arc": {
+  "points": [
+   1.247,
+   1.202,
+   1.165,
+   1.157,
+   1.158,
+   1.123,
+   1.02,
+   1.022,
+   1.07,
+   1.153,
+   1.245,
+   1.351,
+   1.403,
+   1.461,
+   1.574,
+   1.676,
+   1.727,
+   1.673,
+   1.564,
+   1.437,
+   1.285,
+   1.214,
+   1.108,
+   0.944,
+   0.832,
+   0.732,
+   0.716,
+   0.742,
+   0.795,
+   0.855,
+   0.826,
+   0.809,
+   0.799,
+   0.74,
+   0.7,
+   0.677,
+   0.624,
+   0.552,
+   0.491,
+   0.485,
+   0.477,
+   0.475,
+   0.503,
+   0.492,
+   0.395,
+   0.324,
+   0.251,
+   0.173,
+   0.081,
+   -0.007,
+   -0.063,
+   -0.123,
+   -0.155,
+   -0.149,
+   -0.147,
+   -0.173,
+   -0.246,
+   -0.305,
+   -0.355,
+   -0.446,
+   -0.551,
+   -0.684,
+   -0.748,
+   -0.824,
+   -0.881,
+   -0.893,
+   -0.946,
+   -1.01,
+   -1.045,
+   -1.069,
+   -1.09,
+   -1.183,
+   -1.247,
+   -1.303,
+   -1.331,
+   -1.342,
+   -1.351,
+   -1.363,
+   -1.363,
+   -1.339,
+   -1.323,
+   -1.312,
+   -1.237,
+   -1.225,
+   -1.172,
+   -1.094,
+   -1.021,
+   -0.963,
+   -0.934,
+   -0.874,
+   -0.865,
+   -0.935,
+   -0.948,
+   -0.983,
+   -1.043,
+   -1.099,
+   -1.141,
+   -1.171,
+   -1.224,
+   -1.232
+  ],
+  "chapter_marks": [],
+  "method": "VADER word sentiment on each page's word counts (no text), 100 equal slices, smoothed, z-scored"
+ },
+ "cast": {
+  "nodes": [
+   {
+    "id": "Comrade",
+    "mentions": 186,
+    "first_chapter": 1,
+    "by_chapter": [
+     25,
+     24,
+     20,
+     19,
+     14,
+     8,
+     17,
+     18,
+     3,
+     38
+    ]
+   },
+   {
+    "id": "Mao",
+    "mentions": 128,
+    "first_chapter": 1,
+    "by_chapter": [
+     7,
+     7,
+     22,
+     14,
+     13,
+     10,
+     9,
+     7,
+     14,
+     25
+    ]
+   },
+   {
+    "id": "Niu",
+    "mentions": 122,
+    "first_chapter": 2,
+    "by_chapter": [
+     0,
+     30,
+     6,
+     11,
+     52,
+     15,
+     0,
+     0,
+     7,
+     1
+    ]
+   },
+   {
+    "id": "Wong",
+    "mentions": 115,
+    "first_chapter": 1,
+    "by_chapter": [
+     6,
+     40,
+     23,
+     27,
+     8,
+     7,
+     1,
+     1,
+     1,
+     1
+    ]
+   },
+   {
+    "id": "Gao",
+    "mentions": 79,
+    "first_chapter": 3,
+    "by_chapter": [
+     0,
+     0,
+     2,
+     1,
+     1,
+     1,
+     2,
+     25,
+     16,
+     31
+    ]
+   },
+   {
+    "id": "Ling",
+    "mentions": 42,
+    "first_chapter": 1,
+    "by_chapter": [
+     10,
+     7,
+     3,
+     3,
+     0,
+     3,
+     2,
+     3,
+     10,
+     1
+    ]
+   },
+   {
+    "id": "China",
+    "mentions": 35,
+    "first_chapter": 1,
+    "by_chapter": [
+     10,
+     4,
+     1,
+     4,
+     3,
+     1,
+     0,
+     3,
+     0,
+     9
+    ]
+   },
+   {
+    "id": "Pimple",
+    "mentions": 21,
+    "first_chapter": 4,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     5,
+     1,
+     2,
+     4,
+     3,
+     0,
+     6
+    ]
+   },
+   {
+    "id": "America",
+    "mentions": 19,
+    "first_chapter": 1,
+    "by_chapter": [
+     7,
+     1,
+     5,
+     1,
+     5,
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "id": "Qing",
+    "mentions": 17,
+    "first_chapter": 2,
+    "by_chapter": [
+     0,
+     1,
+     2,
+     0,
+     0,
+     0,
+     0,
+     2,
+     2,
+     10
+    ]
+   },
+   {
+    "id": "Jiang",
+    "mentions": 17,
+    "first_chapter": 2,
+    "by_chapter": [
+     0,
+     1,
+     2,
+     0,
+     0,
+     0,
+     0,
+     2,
+     2,
+     10
+    ]
+   },
+   {
+    "id": "Sin",
+    "mentions": 15,
+    "first_chapter": 1,
+    "by_chapter": [
+     1,
+     0,
+     0,
+     0,
+     0,
+     0,
+     2,
+     5,
+     1,
+     6
+    ]
+   }
+  ],
+  "edges": [
+   {
+    "a": "Comrade",
+    "b": "Mao",
+    "w": 29
+   },
+   {
+    "a": "Niu",
+    "b": "Wong",
+    "w": 27
+   },
+   {
+    "a": "Comrade",
+    "b": "Wong",
+    "w": 19
+   },
+   {
+    "a": "Gao",
+    "b": "Mao",
+    "w": 16
+   },
+   {
+    "a": "Comrade",
+    "b": "Gao",
+    "w": 16
+   },
+   {
+    "a": "Comrade",
+    "b": "Niu",
+    "w": 15
+   },
+   {
+    "a": "Jiang",
+    "b": "Qing",
+    "w": 14
+   },
+   {
+    "a": "Mao",
+    "b": "Niu",
+    "w": 13
+   },
+   {
+    "a": "Comrade",
+    "b": "Pimple",
+    "w": 13
+   },
+   {
+    "a": "Mao",
+    "b": "Qing",
+    "w": 11
+   },
+   {
+    "a": "Jiang",
+    "b": "Mao",
+    "w": 11
+   },
+   {
+    "a": "Comrade",
+    "b": "Sin",
+    "w": 11
+   },
+   {
+    "a": "China",
+    "b": "Mao",
+    "w": 10
+   },
+   {
+    "a": "Mao",
+    "b": "Wong",
+    "w": 10
+   },
+   {
+    "a": "China",
+    "b": "Niu",
+    "w": 9
+   },
+   {
+    "a": "Comrade",
+    "b": "Ling",
+    "w": 8
+   },
+   {
+    "a": "China",
+    "b": "Wong",
+    "w": 8
+   },
+   {
+    "a": "Mao",
+    "b": "Pimple",
+    "w": 8
+   },
+   {
+    "a": "China",
+    "b": "Comrade",
+    "w": 7
+   },
+   {
+    "a": "Ling",
+    "b": "Mao",
+    "w": 7
+   },
+   {
+    "a": "Ling",
+    "b": "Wong",
+    "w": 7
+   },
+   {
+    "a": "Comrade",
+    "b": "Qing",
+    "w": 7
+   },
+   {
+    "a": "Comrade",
+    "b": "Jiang",
+    "w": 7
+   },
+   {
+    "a": "Ling",
+    "b": "Niu",
+    "w": 6
+   },
+   {
+    "a": "Gao",
+    "b": "Sin",
+    "w": 6
+   },
+   {
+    "a": "Gao",
+    "b": "Pimple",
+    "w": 6
+   },
+   {
+    "a": "China",
+    "b": "Ling",
+    "w": 5
+   },
+   {
+    "a": "Mao",
+    "b": "Sin",
+    "w": 5
+   },
+   {
+    "a": "Gao",
+    "b": "Qing",
+    "w": 5
+   },
+   {
+    "a": "Gao",
+    "b": "Jiang",
+    "w": 5
+   },
+   {
+    "a": "Gao",
+    "b": "Ling",
+    "w": 5
+   },
+   {
+    "a": "America",
+    "b": "Comrade",
+    "w": 4
+   },
+   {
+    "a": "America",
+    "b": "Mao",
+    "w": 4
+   },
+   {
+    "a": "America",
+    "b": "China",
+    "w": 3
+   },
+   {
+    "a": "America",
+    "b": "Wong",
+    "w": 3
+   },
+   {
+    "a": "China",
+    "b": "Qing",
+    "w": 3
+   },
+   {
+    "a": "China",
+    "b": "Jiang",
+    "w": 3
+   },
+   {
+    "a": "Pimple",
+    "b": "Wong",
+    "w": 3
+   },
+   {
+    "a": "America",
+    "b": "Niu",
+    "w": 3
+   }
+  ],
+  "slices": 10,
+  "method": "The most-named proper nouns in HathiTrust's per-page word counts (can include places). Two are linked when named on the same page 3+ times. Columns are tenths of the book."
+ }
+}

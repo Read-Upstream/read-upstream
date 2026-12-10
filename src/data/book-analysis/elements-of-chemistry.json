@@ -1,0 +1,487 @@
+{
+ "slug": "elements-of-chemistry",
+ "source": {
+  "name": "HathiTrust",
+  "id": "uc1.31210003833017",
+  "title": "Elements of chemistry, in a new systematic order, containing all the modern discoveries.",
+  "url": "https://babel.hathitrust.org/cgi/pt?id=uc1.31210003833017",
+  "edition": "1945"
+ },
+ "method": "word-counts",
+ "auto": true,
+ "role": "page",
+ "label": null,
+ "words": 92418,
+ "sentences": 5431,
+ "pages": 559,
+ "hours_silent": 6.2,
+ "hours_aloud": 10.3,
+ "difficulty": {
+  "fk_grade": 9.1,
+  "words_per_sentence": 17.0,
+  "median_sentence": null,
+  "long_sentence_share": null,
+  "syllables_per_word": 1.53
+ },
+ "dialogue_share": null,
+ "generated": "2026-12-10",
+ "vocabulary": {
+  "unique_words": 5213,
+  "ttr_1000": 0.335,
+  "rare_share": 0.0464,
+  "distinctive": [
+   {
+    "w": "azote",
+    "n": 88
+   },
+   {
+    "w": "barytes",
+    "n": 66
+   },
+   {
+    "w": "falt",
+    "n": 74
+   },
+   {
+    "w": "ammoniac",
+    "n": 93
+   },
+   {
+    "w": "alkohol",
+    "n": 59
+   },
+   {
+    "w": "nitre",
+    "n": 61
+   },
+   {
+    "w": "fuch",
+    "n": 29
+   },
+   {
+    "w": "muriatic",
+    "n": 90
+   },
+   {
+    "w": "foda",
+    "n": 47
+   },
+   {
+    "w": "platina",
+    "n": 59
+   },
+   {
+    "w": "fimple",
+    "n": 17
+   },
+   {
+    "w": "deflagration",
+    "n": 24
+   },
+   {
+    "w": "acidulous",
+    "n": 8
+   },
+   {
+    "w": "cubical",
+    "n": 64
+   },
+   {
+    "w": "mephitic",
+    "n": 9
+   },
+   {
+    "w": "carbonic",
+    "n": 123
+   },
+   {
+    "w": "alkalies",
+    "n": 19
+   },
+   {
+    "w": "mephitis",
+    "n": 8
+   },
+   {
+    "w": "baloon",
+    "n": 18
+   },
+   {
+    "w": "calcination",
+    "n": 18
+   },
+   {
+    "w": "vinous",
+    "n": 20
+   },
+   {
+    "w": "caloric",
+    "n": 261
+   },
+   {
+    "w": "oxalic",
+    "n": 30
+   },
+   {
+    "w": "fome",
+    "n": 27
+   }
+  ],
+  "words_to_know": [
+   {
+    "w": "caloric",
+    "n": 261
+   },
+   {
+    "w": "carbonic",
+    "n": 123
+   },
+   {
+    "w": "phosphorus",
+    "n": 103
+   },
+   {
+    "w": "nitric",
+    "n": 88
+   },
+   {
+    "w": "retort",
+    "n": 86
+   },
+   {
+    "w": "oxygenated",
+    "n": 85
+   },
+   {
+    "w": "hitherto",
+    "n": 85
+   },
+   {
+    "w": "oxygenation",
+    "n": 71
+   },
+   {
+    "w": "nomenclature",
+    "n": 64
+   },
+   {
+    "w": "cubical",
+    "n": 64
+   },
+   {
+    "w": "antimony",
+    "n": 59
+   },
+   {
+    "w": "nitrous",
+    "n": 57
+   },
+   {
+    "w": "procured",
+    "n": 51
+   },
+   {
+    "w": "combustible",
+    "n": 49
+   },
+   {
+    "w": "thermometer",
+    "n": 42
+   },
+   {
+    "w": "barometer",
+    "n": 37
+   },
+   {
+    "w": "alkali",
+    "n": 36
+   },
+   {
+    "w": "evaporation",
+    "n": 33
+   },
+   {
+    "w": "extremity",
+    "n": 31
+   },
+   {
+    "w": "oxalic",
+    "n": 30
+   },
+   {
+    "w": "phosphoric",
+    "n": 29
+   },
+   {
+    "w": "vitriol",
+    "n": 26
+   },
+   {
+    "w": "procure",
+    "n": 26
+   },
+   {
+    "w": "gaffes",
+    "n": 25
+   },
+   {
+    "w": "earths",
+    "n": 24
+   },
+   {
+    "w": "malic",
+    "n": 23
+   },
+   {
+    "w": "determinate",
+    "n": 23
+   },
+   {
+    "w": "affinities",
+    "n": 20
+   },
+   {
+    "w": "wherefore",
+    "n": 18
+   },
+   {
+    "w": "vapours",
+    "n": 18
+   }
+  ]
+ },
+ "arc": {
+  "points": [
+   -0.847,
+   -0.951,
+   -1.016,
+   -1.024,
+   -0.985,
+   -1.067,
+   -1.097,
+   -0.946,
+   -0.68,
+   -0.39,
+   -0.088,
+   0.201,
+   0.436,
+   0.586,
+   0.752,
+   0.917,
+   0.997,
+   0.956,
+   0.852,
+   0.755,
+   0.701,
+   0.682,
+   0.718,
+   0.765,
+   0.762,
+   0.72,
+   0.771,
+   0.878,
+   0.952,
+   0.962,
+   0.939,
+   0.905,
+   0.85,
+   0.826,
+   0.839,
+   0.827,
+   0.805,
+   0.862,
+   0.982,
+   1.127,
+   1.231,
+   1.356,
+   1.472,
+   1.592,
+   1.698,
+   1.703,
+   1.622,
+   1.511,
+   1.37,
+   1.29,
+   1.175,
+   1.02,
+   0.802,
+   0.567,
+   0.491,
+   0.426,
+   0.291,
+   0.171,
+   0.054,
+   -0.022,
+   -0.056,
+   0.021,
+   0.086,
+   0.013,
+   -0.053,
+   -0.016,
+   0.002,
+   -0.038,
+   -0.102,
+   -0.154,
+   -0.31,
+   -0.404,
+   -0.444,
+   -0.471,
+   -0.568,
+   -0.606,
+   -0.606,
+   -0.598,
+   -0.642,
+   -0.678,
+   -0.834,
+   -0.983,
+   -1.155,
+   -1.258,
+   -1.394,
+   -1.541,
+   -1.759,
+   -1.884,
+   -1.936,
+   -1.887,
+   -1.835,
+   -1.673,
+   -1.573,
+   -1.513,
+   -1.475,
+   -1.287,
+   -1.202,
+   -1.142,
+   -1.087,
+   -1.014
+  ],
+  "chapter_marks": [],
+  "method": "VADER word sentiment on each page's word counts (no text), 100 equal slices, smoothed, z-scored"
+ },
+ "cast": {
+  "nodes": [
+   {
+    "id": "Salifiable",
+    "mentions": 71,
+    "first_chapter": 1,
+    "by_chapter": [
+     36,
+     0,
+     0,
+     1,
+     5,
+     25,
+     4,
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "id": "Soda",
+    "mentions": 32,
+    "first_chapter": 1,
+    "by_chapter": [
+     1,
+     0,
+     0,
+     2,
+     6,
+     20,
+     3,
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "id": "Berthollet",
+    "mentions": 21,
+    "first_chapter": 1,
+    "by_chapter": [
+     4,
+     1,
+     1,
+     4,
+     6,
+     4,
+     1,
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "id": "Morveau",
+    "mentions": 19,
+    "first_chapter": 1,
+    "by_chapter": [
+     5,
+     0,
+     2,
+     0,
+     4,
+     7,
+     1,
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "id": "Bergman",
+    "mentions": 16,
+    "first_chapter": 1,
+    "by_chapter": [
+     3,
+     0,
+     1,
+     0,
+     2,
+     6,
+     2,
+     0,
+     1,
+     1
+    ]
+   }
+  ],
+  "edges": [
+   {
+    "a": "Salifiable",
+    "b": "Soda",
+    "w": 26
+   },
+   {
+    "a": "Bergman",
+    "b": "Morveau",
+    "w": 7
+   },
+   {
+    "a": "Bergman",
+    "b": "Salifiable",
+    "w": 5
+   },
+   {
+    "a": "Bergman",
+    "b": "Soda",
+    "w": 4
+   },
+   {
+    "a": "Morveau",
+    "b": "Salifiable",
+    "w": 4
+   },
+   {
+    "a": "Berthollet",
+    "b": "Morveau",
+    "w": 3
+   },
+   {
+    "a": "Morveau",
+    "b": "Soda",
+    "w": 3
+   }
+  ],
+  "slices": 10,
+  "method": "The most-named proper nouns in HathiTrust's per-page word counts (can include places). Two are linked when named on the same page 3+ times. Columns are tenths of the book."
+ }
+}

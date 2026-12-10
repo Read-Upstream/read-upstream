@@ -1,0 +1,876 @@
+{
+ "slug": "diana-her-true-story",
+ "source": {
+  "name": "HathiTrust",
+  "id": "mdp.49015002772359",
+  "title": "Diana : her new life /",
+  "url": "https://babel.hathitrust.org/cgi/pt?id=mdp.49015002772359",
+  "edition": "1994"
+ },
+ "method": "word-counts",
+ "auto": true,
+ "role": "page",
+ "label": null,
+ "words": 62654,
+ "sentences": 2944,
+ "pages": 205,
+ "hours_silent": 4.2,
+ "hours_aloud": 7.0,
+ "difficulty": {
+  "fk_grade": 10.8,
+  "words_per_sentence": 21.3,
+  "median_sentence": null,
+  "long_sentence_share": null,
+  "syllables_per_word": 1.53
+ },
+ "dialogue_share": null,
+ "generated": "2026-12-10",
+ "vocabulary": {
+  "unique_words": 7961,
+  "ttr_1000": 0.473,
+  "rare_share": 0.0329,
+  "distinctive": [
+   {
+    "w": "courtiers",
+    "n": 21
+   },
+   {
+    "w": "cameramen",
+    "n": 9
+   },
+   {
+    "w": "bulimia",
+    "n": 11
+   },
+   {
+    "w": "princess",
+    "n": 500
+   },
+   {
+    "w": "bodyguards",
+    "n": 18
+   },
+   {
+    "w": "astrologer",
+    "n": 8
+   },
+   {
+    "w": "tabloid",
+    "n": 18
+   },
+   {
+    "w": "paparazzi",
+    "n": 16
+   },
+   {
+    "w": "estranged",
+    "n": 16
+   },
+   {
+    "w": "adultery",
+    "n": 20
+   },
+   {
+    "w": "monarchy",
+    "n": 28
+   },
+   {
+    "w": "advisers",
+    "n": 22
+   },
+   {
+    "w": "bodyguard",
+    "n": 13
+   },
+   {
+    "w": "remarked",
+    "n": 19
+   },
+   {
+    "w": "separation",
+    "n": 65
+   },
+   {
+    "w": "phoned",
+    "n": 9
+   },
+   {
+    "w": "battered",
+    "n": 11
+   },
+   {
+    "w": "royal",
+    "n": 253
+   },
+   {
+    "w": "divorce",
+    "n": 80
+   },
+   {
+    "w": "grooming",
+    "n": 9
+   },
+   {
+    "w": "nuisance",
+    "n": 10
+   },
+   {
+    "w": "photographers",
+    "n": 21
+   },
+   {
+    "w": "engagements",
+    "n": 9
+   },
+   {
+    "w": "charities",
+    "n": 20
+   }
+  ],
+  "words_to_know": [
+   {
+    "w": "courtiers",
+    "n": 21
+   },
+   {
+    "w": "tabloid",
+    "n": 18
+   },
+   {
+    "w": "bodyguards",
+    "n": 18
+   },
+   {
+    "w": "paparazzi",
+    "n": 16
+   },
+   {
+    "w": "estranged",
+    "n": 16
+   },
+   {
+    "w": "bulimia",
+    "n": 11
+   },
+   {
+    "w": "phoned",
+    "n": 9
+   },
+   {
+    "w": "cameramen",
+    "n": 9
+   },
+   {
+    "w": "astrologer",
+    "n": 8
+   },
+   {
+    "w": "astrological",
+    "n": 7
+   },
+   {
+    "w": "admirer",
+    "n": 7
+   },
+   {
+    "w": "remarry",
+    "n": 6
+   },
+   {
+    "w": "nervosa",
+    "n": 6
+   },
+   {
+    "w": "limelight",
+    "n": 6
+   },
+   {
+    "w": "chauffeur",
+    "n": 6
+   },
+   {
+    "w": "undoubted",
+    "n": 5
+   },
+   {
+    "w": "understandably",
+    "n": 5
+   },
+   {
+    "w": "serialization",
+    "n": 5
+   },
+   {
+    "w": "remarriage",
+    "n": 5
+   },
+   {
+    "w": "presumptive",
+    "n": 5
+   },
+   {
+    "w": "naivety",
+    "n": 5
+   },
+   {
+    "w": "investiture",
+    "n": 5
+   },
+   {
+    "w": "instinctively",
+    "n": 5
+   },
+   {
+    "w": "fashions",
+    "n": 5
+   },
+   {
+    "w": "cynicism",
+    "n": 5
+   },
+   {
+    "w": "courtier",
+    "n": 5
+   },
+   {
+    "w": "coolly",
+    "n": 5
+   },
+   {
+    "w": "composure",
+    "n": 5
+   },
+   {
+    "w": "columnists",
+    "n": 5
+   },
+   {
+    "w": "carting",
+    "n": 5
+   }
+  ]
+ },
+ "arc": {
+  "points": [
+   -0.476,
+   -0.462,
+   -0.519,
+   -0.569,
+   -0.546,
+   -0.489,
+   -0.53,
+   -0.547,
+   -0.593,
+   -0.727,
+   -0.829,
+   -0.829,
+   -0.827,
+   -0.94,
+   -1.069,
+   -1.136,
+   -1.348,
+   -1.493,
+   -1.528,
+   -1.597,
+   -1.714,
+   -1.8,
+   -1.745,
+   -1.608,
+   -1.459,
+   -1.145,
+   -0.893,
+   -0.694,
+   -0.419,
+   -0.136,
+   0.087,
+   0.154,
+   0.078,
+   0.005,
+   -0.169,
+   -0.313,
+   -0.427,
+   -0.601,
+   -0.79,
+   -0.914,
+   -0.926,
+   -0.779,
+   -0.648,
+   -0.463,
+   -0.263,
+   -0.141,
+   -0.035,
+   0.071,
+   0.193,
+   0.235,
+   0.136,
+   0.027,
+   -0.095,
+   -0.27,
+   -0.289,
+   -0.23,
+   -0.167,
+   -0.25,
+   -0.3,
+   -0.267,
+   -0.198,
+   -0.085,
+   0.074,
+   0.077,
+   0.053,
+   0.067,
+   0.198,
+   0.396,
+   0.614,
+   0.807,
+   0.935,
+   0.989,
+   1.093,
+   1.115,
+   1.059,
+   1.002,
+   0.831,
+   0.623,
+   0.344,
+   0.104,
+   -0.059,
+   -0.165,
+   -0.165,
+   -0.053,
+   0.084,
+   0.324,
+   0.577,
+   0.957,
+   1.321,
+   1.696,
+   1.991,
+   2.189,
+   2.287,
+   2.321,
+   2.3,
+   2.23,
+   2.179,
+   2.111,
+   1.968,
+   1.826
+  ],
+  "chapter_marks": [],
+  "method": "VADER word sentiment on each page's word counts (no text), 100 equal slices, smoothed, z-scored"
+ },
+ "cast": {
+  "nodes": [
+   {
+    "id": "Diana",
+    "mentions": 474,
+    "first_chapter": 1,
+    "by_chapter": [
+     46,
+     80,
+     63,
+     58,
+     52,
+     35,
+     47,
+     32,
+     53,
+     8
+    ]
+   },
+   {
+    "id": "Charles",
+    "mentions": 269,
+    "first_chapter": 1,
+    "by_chapter": [
+     30,
+     43,
+     30,
+     30,
+     32,
+     11,
+     24,
+     7,
+     26,
+     36
+    ]
+   },
+   {
+    "id": "Wales",
+    "mentions": 126,
+    "first_chapter": 1,
+    "by_chapter": [
+     17,
+     9,
+     13,
+     7,
+     10,
+     4,
+     7,
+     5,
+     16,
+     38
+    ]
+   },
+   {
+    "id": "Kensington",
+    "mentions": 84,
+    "first_chapter": 1,
+    "by_chapter": [
+     4,
+     9,
+     7,
+     19,
+     4,
+     14,
+     11,
+     9,
+     5,
+     2
+    ]
+   },
+   {
+    "id": "William",
+    "mentions": 59,
+    "first_chapter": 1,
+    "by_chapter": [
+     8,
+     2,
+     7,
+     5,
+     4,
+     6,
+     8,
+     8,
+     4,
+     7
+    ]
+   },
+   {
+    "id": "London",
+    "mentions": 44,
+    "first_chapter": 1,
+    "by_chapter": [
+     3,
+     4,
+     3,
+     6,
+     3,
+     3,
+     3,
+     10,
+     8,
+     1
+    ]
+   },
+   {
+    "id": "Buckingham",
+    "mentions": 39,
+    "first_chapter": 1,
+    "by_chapter": [
+     3,
+     7,
+     6,
+     3,
+     7,
+     4,
+     2,
+     4,
+     3,
+     0
+    ]
+   },
+   {
+    "id": "Harry",
+    "mentions": 38,
+    "first_chapter": 1,
+    "by_chapter": [
+     3,
+     2,
+     6,
+     2,
+     5,
+     5,
+     8,
+     3,
+     1,
+     3
+    ]
+   },
+   {
+    "id": "Camilla",
+    "mentions": 37,
+    "first_chapter": 1,
+    "by_chapter": [
+     4,
+     8,
+     7,
+     9,
+     1,
+     0,
+     3,
+     0,
+     2,
+     3
+    ]
+   },
+   {
+    "id": "James",
+    "mentions": 31,
+    "first_chapter": 2,
+    "by_chapter": [
+     0,
+     1,
+     6,
+     2,
+     5,
+     0,
+     5,
+     5,
+     2,
+     5
+    ]
+   },
+   {
+    "id": "Spencer",
+    "mentions": 30,
+    "first_chapter": 1,
+    "by_chapter": [
+     2,
+     0,
+     3,
+     13,
+     0,
+     1,
+     0,
+     4,
+     3,
+     4
+    ]
+   },
+   {
+    "id": "York",
+    "mentions": 28,
+    "first_chapter": 1,
+    "by_chapter": [
+     5,
+     6,
+     3,
+     1,
+     3,
+     1,
+     4,
+     2,
+     1,
+     2
+    ]
+   }
+  ],
+  "edges": [
+   {
+    "a": "Charles",
+    "b": "Diana",
+    "w": 105
+   },
+   {
+    "a": "Diana",
+    "b": "Wales",
+    "w": 67
+   },
+   {
+    "a": "Diana",
+    "b": "Kensington",
+    "w": 61
+   },
+   {
+    "a": "Charles",
+    "b": "Wales",
+    "w": 57
+   },
+   {
+    "a": "Buckingham",
+    "b": "Diana",
+    "w": 35
+   },
+   {
+    "a": "Charles",
+    "b": "Kensington",
+    "w": 35
+   },
+   {
+    "a": "Diana",
+    "b": "London",
+    "w": 33
+   },
+   {
+    "a": "Diana",
+    "b": "William",
+    "w": 31
+   },
+   {
+    "a": "Charles",
+    "b": "William",
+    "w": 27
+   },
+   {
+    "a": "Diana",
+    "b": "York",
+    "w": 24
+   },
+   {
+    "a": "Diana",
+    "b": "Harry",
+    "w": 24
+   },
+   {
+    "a": "Buckingham",
+    "b": "Charles",
+    "w": 23
+   },
+   {
+    "a": "Harry",
+    "b": "William",
+    "w": 23
+   },
+   {
+    "a": "Charles",
+    "b": "London",
+    "w": 22
+   },
+   {
+    "a": "Camilla",
+    "b": "Diana",
+    "w": 21
+   },
+   {
+    "a": "Camilla",
+    "b": "Charles",
+    "w": 20
+   },
+   {
+    "a": "Charles",
+    "b": "Harry",
+    "w": 20
+   },
+   {
+    "a": "Kensington",
+    "b": "Wales",
+    "w": 20
+   },
+   {
+    "a": "Diana",
+    "b": "James",
+    "w": 20
+   },
+   {
+    "a": "Charles",
+    "b": "York",
+    "w": 17
+   },
+   {
+    "a": "Diana",
+    "b": "Spencer",
+    "w": 17
+   },
+   {
+    "a": "Charles",
+    "b": "James",
+    "w": 17
+   },
+   {
+    "a": "London",
+    "b": "Wales",
+    "w": 16
+   },
+   {
+    "a": "Kensington",
+    "b": "William",
+    "w": 15
+   },
+   {
+    "a": "Wales",
+    "b": "York",
+    "w": 14
+   },
+   {
+    "a": "Buckingham",
+    "b": "Wales",
+    "w": 14
+   },
+   {
+    "a": "Charles",
+    "b": "Spencer",
+    "w": 14
+   },
+   {
+    "a": "Wales",
+    "b": "William",
+    "w": 14
+   },
+   {
+    "a": "Kensington",
+    "b": "London",
+    "w": 14
+   },
+   {
+    "a": "Buckingham",
+    "b": "Kensington",
+    "w": 13
+   },
+   {
+    "a": "Harry",
+    "b": "Kensington",
+    "w": 13
+   },
+   {
+    "a": "Camilla",
+    "b": "Wales",
+    "w": 10
+   },
+   {
+    "a": "Harry",
+    "b": "Wales",
+    "w": 9
+   },
+   {
+    "a": "London",
+    "b": "William",
+    "w": 9
+   },
+   {
+    "a": "Spencer",
+    "b": "William",
+    "w": 8
+   },
+   {
+    "a": "James",
+    "b": "Kensington",
+    "w": 8
+   },
+   {
+    "a": "James",
+    "b": "York",
+    "w": 7
+   },
+   {
+    "a": "Kensington",
+    "b": "Spencer",
+    "w": 7
+   },
+   {
+    "a": "Spencer",
+    "b": "Wales",
+    "w": 6
+   },
+   {
+    "a": "Buckingham",
+    "b": "James",
+    "w": 6
+   },
+   {
+    "a": "James",
+    "b": "William",
+    "w": 6
+   },
+   {
+    "a": "James",
+    "b": "Wales",
+    "w": 6
+   },
+   {
+    "a": "Camilla",
+    "b": "York",
+    "w": 5
+   },
+   {
+    "a": "Buckingham",
+    "b": "London",
+    "w": 5
+   },
+   {
+    "a": "Buckingham",
+    "b": "Camilla",
+    "w": 5
+   },
+   {
+    "a": "Buckingham",
+    "b": "York",
+    "w": 5
+   },
+   {
+    "a": "Camilla",
+    "b": "Kensington",
+    "w": 5
+   },
+   {
+    "a": "Kensington",
+    "b": "York",
+    "w": 5
+   },
+   {
+    "a": "London",
+    "b": "Spencer",
+    "w": 5
+   },
+   {
+    "a": "Buckingham",
+    "b": "William",
+    "w": 4
+   },
+   {
+    "a": "Buckingham",
+    "b": "Harry",
+    "w": 4
+   },
+   {
+    "a": "Harry",
+    "b": "Spencer",
+    "w": 4
+   },
+   {
+    "a": "Camilla",
+    "b": "London",
+    "w": 4
+   },
+   {
+    "a": "Harry",
+    "b": "London",
+    "w": 4
+   },
+   {
+    "a": "Camilla",
+    "b": "James",
+    "w": 4
+   },
+   {
+    "a": "London",
+    "b": "York",
+    "w": 4
+   },
+   {
+    "a": "Camilla",
+    "b": "William",
+    "w": 4
+   },
+   {
+    "a": "Harry",
+    "b": "James",
+    "w": 4
+   },
+   {
+    "a": "James",
+    "b": "London",
+    "w": 4
+   },
+   {
+    "a": "William",
+    "b": "York",
+    "w": 4
+   },
+   {
+    "a": "James",
+    "b": "Spencer",
+    "w": 3
+   }
+  ],
+  "slices": 10,
+  "method": "The most-named proper nouns in HathiTrust's per-page word counts (can include places). Two are linked when named on the same page 3+ times. Columns are tenths of the book."
+ }
+}

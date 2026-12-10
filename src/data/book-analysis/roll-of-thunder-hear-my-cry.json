@@ -1,0 +1,836 @@
+{
+ "slug": "roll-of-thunder-hear-my-cry",
+ "source": {
+  "name": "HathiTrust",
+  "id": "uva.x000652535",
+  "title": "Roll of thunder, hear my cry /",
+  "url": "https://babel.hathitrust.org/cgi/pt?id=uva.x000652535",
+  "edition": "1976"
+ },
+ "method": "word-counts",
+ "auto": true,
+ "role": "page",
+ "label": null,
+ "words": 66792,
+ "sentences": 5547,
+ "pages": 283,
+ "hours_silent": 4.5,
+ "hours_aloud": 7.4,
+ "difficulty": {
+  "fk_grade": 4.4,
+  "words_per_sentence": 12.0,
+  "median_sentence": null,
+  "long_sentence_share": null,
+  "syllables_per_word": 1.29
+ },
+ "dialogue_share": null,
+ "generated": "2026-12-10",
+ "vocabulary": {
+  "unique_words": 5273,
+  "ttr_1000": 0.402,
+  "rare_share": 0.0272,
+  "distinctive": [
+   {
+    "w": "absently",
+    "n": 10
+   },
+   {
+    "w": "stammered",
+    "n": 12
+   },
+   {
+    "w": "outa",
+    "n": 14
+   },
+   {
+    "w": "motioned",
+    "n": 10
+   },
+   {
+    "w": "exclaimed",
+    "n": 37
+   },
+   {
+    "w": "gazed",
+    "n": 20
+   },
+   {
+    "w": "betcha",
+    "n": 11
+   },
+   {
+    "w": "oughta",
+    "n": 9
+   },
+   {
+    "w": "nodded",
+    "n": 55
+   },
+   {
+    "w": "glanced",
+    "n": 28
+   },
+   {
+    "w": "sighed",
+    "n": 25
+   },
+   {
+    "w": "cornbread",
+    "n": 9
+   },
+   {
+    "w": "mumbled",
+    "n": 9
+   },
+   {
+    "w": "stared",
+    "n": 52
+   },
+   {
+    "w": "hurried",
+    "n": 17
+   },
+   {
+    "w": "nothin",
+    "n": 59
+   },
+   {
+    "w": "neared",
+    "n": 8
+   },
+   {
+    "w": "bout",
+    "n": 123
+   },
+   {
+    "w": "whispered",
+    "n": 30
+   },
+   {
+    "w": "dashed",
+    "n": 17
+   },
+   {
+    "w": "shovels",
+    "n": 8
+   },
+   {
+    "w": "crept",
+    "n": 12
+   },
+   {
+    "w": "leaned",
+    "n": 21
+   },
+   {
+    "w": "fore",
+    "n": 27
+   }
+  ],
+  "words_to_know": [
+   {
+    "w": "exclaimed",
+    "n": 37
+   },
+   {
+    "w": "glanced",
+    "n": 28
+   },
+   {
+    "w": "sighed",
+    "n": 25
+   },
+   {
+    "w": "gazed",
+    "n": 20
+   },
+   {
+    "w": "hurried",
+    "n": 17
+   },
+   {
+    "w": "dashed",
+    "n": 17
+   },
+   {
+    "w": "stammered",
+    "n": 12
+   },
+   {
+    "w": "crept",
+    "n": 12
+   },
+   {
+    "w": "betcha",
+    "n": 11
+   },
+   {
+    "w": "motioned",
+    "n": 10
+   },
+   {
+    "w": "gully",
+    "n": 10
+   },
+   {
+    "w": "frowned",
+    "n": 10
+   },
+   {
+    "w": "blackness",
+    "n": 10
+   },
+   {
+    "w": "oughta",
+    "n": 9
+   },
+   {
+    "w": "mumbled",
+    "n": 9
+   },
+   {
+    "w": "mercantile",
+    "n": 9
+   },
+   {
+    "w": "cornbread",
+    "n": 9
+   },
+   {
+    "w": "tellin",
+    "n": 8
+   },
+   {
+    "w": "spied",
+    "n": 8
+   },
+   {
+    "w": "shovels",
+    "n": 8
+   },
+   {
+    "w": "nervously",
+    "n": 8
+   },
+   {
+    "w": "neared",
+    "n": 8
+   },
+   {
+    "w": "hickory",
+    "n": 8
+   },
+   {
+    "w": "hesitated",
+    "n": 8
+   },
+   {
+    "w": "tugged",
+    "n": 7
+   },
+   {
+    "w": "suspiciously",
+    "n": 7
+   },
+   {
+    "w": "muttered",
+    "n": 7
+   },
+   {
+    "w": "murmured",
+    "n": 7
+   },
+   {
+    "w": "furrowed",
+    "n": 7
+   },
+   {
+    "w": "wearily",
+    "n": 6
+   }
+  ]
+ },
+ "arc": {
+  "points": [
+   1.556,
+   1.423,
+   1.361,
+   1.33,
+   1.362,
+   1.379,
+   1.342,
+   1.211,
+   1.011,
+   0.855,
+   0.813,
+   0.715,
+   0.599,
+   0.391,
+   0.213,
+   0.091,
+   -0.02,
+   -0.094,
+   -0.137,
+   -0.181,
+   -0.195,
+   -0.246,
+   -0.265,
+   -0.238,
+   -0.193,
+   -0.061,
+   0.117,
+   0.244,
+   0.297,
+   0.328,
+   0.434,
+   0.495,
+   0.453,
+   0.349,
+   0.147,
+   -0.079,
+   -0.342,
+   -0.52,
+   -0.623,
+   -0.767,
+   -0.81,
+   -0.749,
+   -0.608,
+   -0.411,
+   -0.219,
+   0.148,
+   0.434,
+   0.651,
+   0.866,
+   1.049,
+   1.179,
+   1.254,
+   1.344,
+   1.378,
+   1.265,
+   1.198,
+   1.16,
+   1.115,
+   1.041,
+   0.946,
+   0.897,
+   0.721,
+   0.632,
+   0.606,
+   0.573,
+   0.508,
+   0.477,
+   0.431,
+   0.383,
+   0.226,
+   0.185,
+   0.058,
+   -0.083,
+   -0.214,
+   -0.346,
+   -0.519,
+   -0.659,
+   -0.712,
+   -0.605,
+   -0.525,
+   -0.383,
+   -0.363,
+   -0.361,
+   -0.374,
+   -0.385,
+   -0.449,
+   -0.664,
+   -1.006,
+   -1.328,
+   -1.686,
+   -1.942,
+   -2.128,
+   -2.242,
+   -2.331,
+   -2.373,
+   -2.299,
+   -2.249,
+   -2.199,
+   -2.1,
+   -1.954
+  ],
+  "chapter_marks": [],
+  "method": "VADER word sentiment on each page's word counts (no text), 100 equal slices, smoothed, z-scored"
+ },
+ "cast": {
+  "nodes": [
+   {
+    "id": "Stacey",
+    "mentions": 474,
+    "first_chapter": 1,
+    "by_chapter": [
+     40,
+     40,
+     75,
+     43,
+     57,
+     47,
+     30,
+     45,
+     52,
+     45
+    ]
+   },
+   {
+    "id": "John",
+    "mentions": 174,
+    "first_chapter": 1,
+    "by_chapter": [
+     9,
+     33,
+     29,
+     12,
+     12,
+     13,
+     11,
+     20,
+     5,
+     30
+    ]
+   },
+   {
+    "id": "Morrison",
+    "mentions": 170,
+    "first_chapter": 2,
+    "by_chapter": [
+     0,
+     17,
+     12,
+     19,
+     11,
+     8,
+     6,
+     32,
+     41,
+     24
+    ]
+   },
+   {
+    "id": "Hammer",
+    "mentions": 165,
+    "first_chapter": 1,
+    "by_chapter": [
+     1,
+     1,
+     0,
+     1,
+     58,
+     54,
+     25,
+     5,
+     20,
+     0
+    ]
+   },
+   {
+    "id": "Christopher",
+    "mentions": 160,
+    "first_chapter": 1,
+    "by_chapter": [
+     9,
+     24,
+     29,
+     12,
+     12,
+     10,
+     10,
+     20,
+     5,
+     29
+    ]
+   },
+   {
+    "id": "Cassie",
+    "mentions": 143,
+    "first_chapter": 1,
+    "by_chapter": [
+     15,
+     7,
+     17,
+     7,
+     27,
+     8,
+     22,
+     14,
+     13,
+     13
+    ]
+   },
+   {
+    "id": "Granger",
+    "mentions": 96,
+    "first_chapter": 1,
+    "by_chapter": [
+     6,
+     2,
+     4,
+     14,
+     7,
+     7,
+     33,
+     3,
+     3,
+     17
+    ]
+   },
+   {
+    "id": "Jeremy",
+    "mentions": 78,
+    "first_chapter": 1,
+    "by_chapter": [
+     10,
+     3,
+     1,
+     0,
+     7,
+     23,
+     5,
+     7,
+     11,
+     11
+    ]
+   },
+   {
+    "id": "Jamison",
+    "mentions": 67,
+    "first_chapter": 4,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     14,
+     2,
+     18,
+     2,
+     7,
+     0,
+     24
+    ]
+   },
+   {
+    "id": "Lillian",
+    "mentions": 66,
+    "first_chapter": 1,
+    "by_chapter": [
+     3,
+     0,
+     0,
+     0,
+     23,
+     4,
+     34,
+     2,
+     0,
+     0
+    ]
+   },
+   {
+    "id": "Jean",
+    "mentions": 66,
+    "first_chapter": 1,
+    "by_chapter": [
+     3,
+     0,
+     0,
+     0,
+     23,
+     4,
+     34,
+     2,
+     0,
+     0
+    ]
+   },
+   {
+    "id": "Crocker",
+    "mentions": 54,
+    "first_chapter": 1,
+    "by_chapter": [
+     36,
+     9,
+     0,
+     0,
+     0,
+     0,
+     7,
+     1,
+     1,
+     0
+    ]
+   }
+  ],
+  "edges": [
+   {
+    "a": "Christopher",
+    "b": "John",
+    "w": 101
+   },
+   {
+    "a": "John",
+    "b": "Stacey",
+    "w": 88
+   },
+   {
+    "a": "Christopher",
+    "b": "Stacey",
+    "w": 87
+   },
+   {
+    "a": "Cassie",
+    "b": "Stacey",
+    "w": 61
+   },
+   {
+    "a": "Morrison",
+    "b": "Stacey",
+    "w": 46
+   },
+   {
+    "a": "John",
+    "b": "Morrison",
+    "w": 39
+   },
+   {
+    "a": "Christopher",
+    "b": "Morrison",
+    "w": 38
+   },
+   {
+    "a": "Cassie",
+    "b": "John",
+    "w": 36
+   },
+   {
+    "a": "Cassie",
+    "b": "Christopher",
+    "w": 35
+   },
+   {
+    "a": "Hammer",
+    "b": "Stacey",
+    "w": 28
+   },
+   {
+    "a": "Jean",
+    "b": "Lillian",
+    "w": 27
+   },
+   {
+    "a": "Granger",
+    "b": "Stacey",
+    "w": 26
+   },
+   {
+    "a": "Cassie",
+    "b": "Morrison",
+    "w": 25
+   },
+   {
+    "a": "Hammer",
+    "b": "John",
+    "w": 21
+   },
+   {
+    "a": "Jeremy",
+    "b": "Stacey",
+    "w": 20
+   },
+   {
+    "a": "Christopher",
+    "b": "Hammer",
+    "w": 19
+   },
+   {
+    "a": "Granger",
+    "b": "John",
+    "w": 18
+   },
+   {
+    "a": "Cassie",
+    "b": "Lillian",
+    "w": 17
+   },
+   {
+    "a": "Cassie",
+    "b": "Jean",
+    "w": 17
+   },
+   {
+    "a": "Christopher",
+    "b": "Granger",
+    "w": 16
+   },
+   {
+    "a": "Hammer",
+    "b": "Morrison",
+    "w": 16
+   },
+   {
+    "a": "Lillian",
+    "b": "Stacey",
+    "w": 15
+   },
+   {
+    "a": "Jean",
+    "b": "Stacey",
+    "w": 15
+   },
+   {
+    "a": "Jamison",
+    "b": "Stacey",
+    "w": 15
+   },
+   {
+    "a": "Granger",
+    "b": "Hammer",
+    "w": 14
+   },
+   {
+    "a": "Cassie",
+    "b": "Hammer",
+    "w": 13
+   },
+   {
+    "a": "Granger",
+    "b": "Morrison",
+    "w": 13
+   },
+   {
+    "a": "Jeremy",
+    "b": "Lillian",
+    "w": 10
+   },
+   {
+    "a": "Jean",
+    "b": "Jeremy",
+    "w": 10
+   },
+   {
+    "a": "Granger",
+    "b": "Jamison",
+    "w": 10
+   },
+   {
+    "a": "Jeremy",
+    "b": "John",
+    "w": 9
+   },
+   {
+    "a": "Christopher",
+    "b": "Jeremy",
+    "w": 9
+   },
+   {
+    "a": "Cassie",
+    "b": "Jeremy",
+    "w": 9
+   },
+   {
+    "a": "Jamison",
+    "b": "Morrison",
+    "w": 9
+   },
+   {
+    "a": "Cassie",
+    "b": "Crocker",
+    "w": 8
+   },
+   {
+    "a": "Cassie",
+    "b": "Granger",
+    "w": 7
+   },
+   {
+    "a": "Cassie",
+    "b": "Jamison",
+    "w": 7
+   },
+   {
+    "a": "Jamison",
+    "b": "John",
+    "w": 7
+   },
+   {
+    "a": "Hammer",
+    "b": "Lillian",
+    "w": 6
+   },
+   {
+    "a": "Hammer",
+    "b": "Jean",
+    "w": 6
+   },
+   {
+    "a": "Hammer",
+    "b": "Jamison",
+    "w": 5
+   },
+   {
+    "a": "Christopher",
+    "b": "Jamison",
+    "w": 5
+   },
+   {
+    "a": "John",
+    "b": "Lillian",
+    "w": 4
+   },
+   {
+    "a": "Jean",
+    "b": "John",
+    "w": 4
+   },
+   {
+    "a": "Jeremy",
+    "b": "Morrison",
+    "w": 4
+   },
+   {
+    "a": "Crocker",
+    "b": "Stacey",
+    "w": 3
+   },
+   {
+    "a": "Lillian",
+    "b": "Morrison",
+    "w": 3
+   },
+   {
+    "a": "Jean",
+    "b": "Morrison",
+    "w": 3
+   },
+   {
+    "a": "Christopher",
+    "b": "Lillian",
+    "w": 3
+   },
+   {
+    "a": "Christopher",
+    "b": "Jean",
+    "w": 3
+   },
+   {
+    "a": "Hammer",
+    "b": "Jeremy",
+    "w": 3
+   },
+   {
+    "a": "Crocker",
+    "b": "Lillian",
+    "w": 3
+   },
+   {
+    "a": "Crocker",
+    "b": "Jean",
+    "w": 3
+   }
+  ],
+  "slices": 10,
+  "method": "The most-named proper nouns in HathiTrust's per-page word counts (can include places). Two are linked when named on the same page 3+ times. Columns are tenths of the book."
+ }
+}

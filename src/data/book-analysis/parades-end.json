@@ -1,0 +1,846 @@
+{
+ "slug": "parades-end",
+ "source": {
+  "name": "HathiTrust",
+  "id": "mdp.39015002366725",
+  "title": "Parade's end.",
+  "url": "https://babel.hathitrust.org/cgi/pt?id=mdp.39015002366725",
+  "edition": "1950"
+ },
+ "method": "word-counts",
+ "auto": true,
+ "role": "page",
+ "label": null,
+ "words": 347422,
+ "sentences": 26789,
+ "pages": 857,
+ "hours_silent": 23.2,
+ "hours_aloud": 38.6,
+ "difficulty": {
+  "fk_grade": 5.7,
+  "words_per_sentence": 13.0,
+  "median_sentence": null,
+  "long_sentence_share": null,
+  "syllables_per_word": 1.38
+ },
+ "dialogue_share": null,
+ "generated": "2026-12-10",
+ "vocabulary": {
+  "unique_words": 18416,
+  "ttr_1000": 0.41,
+  "rare_share": 0.0442,
+  "distinctive": [
+   {
+    "w": "desultorily",
+    "n": 8
+   },
+   {
+    "w": "subalterns",
+    "n": 10
+   },
+   {
+    "w": "strafe",
+    "n": 44
+   },
+   {
+    "w": "beastly",
+    "n": 146
+   },
+   {
+    "w": "discreditable",
+    "n": 10
+   },
+   {
+    "w": "exclaimed",
+    "n": 214
+   },
+   {
+    "w": "skylarks",
+    "n": 10
+   },
+   {
+    "w": "gloomily",
+    "n": 8
+   },
+   {
+    "w": "subaltern",
+    "n": 19
+   },
+   {
+    "w": "bleedin",
+    "n": 13
+   },
+   {
+    "w": "drooped",
+    "n": 9
+   },
+   {
+    "w": "drily",
+    "n": 9
+   },
+   {
+    "w": "lugubrious",
+    "n": 9
+   },
+   {
+    "w": "stiffly",
+    "n": 14
+   },
+   {
+    "w": "disagreeable",
+    "n": 45
+   },
+   {
+    "w": "damnable",
+    "n": 12
+   },
+   {
+    "w": "mooning",
+    "n": 12
+   },
+   {
+    "w": "circumspect",
+    "n": 21
+   },
+   {
+    "w": "daresay",
+    "n": 22
+   },
+   {
+    "w": "ignoble",
+    "n": 12
+   },
+   {
+    "w": "contemptuously",
+    "n": 9
+   },
+   {
+    "w": "varnished",
+    "n": 15
+   },
+   {
+    "w": "hoofs",
+    "n": 9
+   },
+   {
+    "w": "portentous",
+    "n": 8
+   }
+  ],
+  "words_to_know": [
+   {
+    "w": "exclaimed",
+    "n": 214
+   },
+   {
+    "w": "beastly",
+    "n": 146
+   },
+   {
+    "w": "disagreeable",
+    "n": 45
+   },
+   {
+    "w": "strafe",
+    "n": 44
+   },
+   {
+    "w": "agreeable",
+    "n": 34
+   },
+   {
+    "w": "parades",
+    "n": 31
+   },
+   {
+    "w": "adjutant",
+    "n": 28
+   },
+   {
+    "w": "sonnet",
+    "n": 27
+   },
+   {
+    "w": "dreadfully",
+    "n": 24
+   },
+   {
+    "w": "intolerable",
+    "n": 23
+   },
+   {
+    "w": "hitherto",
+    "n": 23
+   },
+   {
+    "w": "gazing",
+    "n": 23
+   },
+   {
+    "w": "moustache",
+    "n": 22
+   },
+   {
+    "w": "daresay",
+    "n": 22
+   },
+   {
+    "w": "panting",
+    "n": 21
+   },
+   {
+    "w": "circumspect",
+    "n": 21
+   },
+   {
+    "w": "uttered",
+    "n": 20
+   },
+   {
+    "w": "untidy",
+    "n": 20
+   },
+   {
+    "w": "moors",
+    "n": 20
+   },
+   {
+    "w": "imbecile",
+    "n": 20
+   },
+   {
+    "w": "subaltern",
+    "n": 19
+   },
+   {
+    "w": "parson",
+    "n": 19
+   },
+   {
+    "w": "nostrils",
+    "n": 19
+   },
+   {
+    "w": "confounded",
+    "n": 19
+   },
+   {
+    "w": "rectory",
+    "n": 18
+   },
+   {
+    "w": "handkerchief",
+    "n": 18
+   },
+   {
+    "w": "gazed",
+    "n": 18
+   },
+   {
+    "w": "faintly",
+    "n": 18
+   },
+   {
+    "w": "tunic",
+    "n": 17
+   },
+   {
+    "w": "regimental",
+    "n": 17
+   }
+  ]
+ },
+ "arc": {
+  "points": [
+   0.678,
+   0.762,
+   0.891,
+   0.947,
+   0.983,
+   1.071,
+   1.109,
+   1.289,
+   1.349,
+   1.422,
+   1.443,
+   1.48,
+   1.547,
+   1.523,
+   1.422,
+   1.401,
+   1.264,
+   1.204,
+   1.131,
+   1.052,
+   0.841,
+   0.61,
+   0.64,
+   0.734,
+   0.827,
+   0.991,
+   1.086,
+   1.187,
+   1.29,
+   1.403,
+   1.547,
+   1.403,
+   1.234,
+   0.954,
+   0.617,
+   0.278,
+   -0.013,
+   -0.319,
+   -0.549,
+   -0.832,
+   -0.91,
+   -0.962,
+   -0.885,
+   -0.797,
+   -0.661,
+   -0.643,
+   -0.561,
+   -0.492,
+   -0.327,
+   -0.328,
+   -0.468,
+   -0.713,
+   -0.856,
+   -0.972,
+   -0.977,
+   -0.991,
+   -1.034,
+   -1.152,
+   -1.225,
+   -1.092,
+   -0.912,
+   -0.903,
+   -0.924,
+   -0.985,
+   -1.127,
+   -1.278,
+   -1.382,
+   -1.4,
+   -1.534,
+   -1.685,
+   -1.741,
+   -1.782,
+   -1.78,
+   -1.641,
+   -1.398,
+   -1.124,
+   -0.83,
+   -0.512,
+   -0.15,
+   0.225,
+   0.542,
+   0.821,
+   0.96,
+   0.972,
+   0.821,
+   0.561,
+   0.357,
+   0.151,
+   -0.065,
+   -0.23,
+   -0.427,
+   -0.586,
+   -0.673,
+   -0.553,
+   -0.398,
+   -0.309,
+   -0.28,
+   -0.254,
+   -0.237,
+   -0.161
+  ],
+  "chapter_marks": [],
+  "method": "VADER word sentiment on each page's word counts (no text), 100 equal slices, smoothed, z-scored"
+ },
+ "cast": {
+  "nodes": [
+   {
+    "id": "Tietjens",
+    "mentions": 2198,
+    "first_chapter": 1,
+    "by_chapter": [
+     365,
+     236,
+     301,
+     243,
+     218,
+     330,
+     131,
+     233,
+     66,
+     75
+    ]
+   },
+   {
+    "id": "Christopher",
+    "mentions": 658,
+    "first_chapter": 1,
+    "by_chapter": [
+     27,
+     3,
+     138,
+     28,
+     50,
+     47,
+     1,
+     4,
+     170,
+     190
+    ]
+   },
+   {
+    "id": "Sylvia",
+    "mentions": 655,
+    "first_chapter": 1,
+    "by_chapter": [
+     121,
+     51,
+     145,
+     39,
+     110,
+     48,
+     3,
+     12,
+     46,
+     80
+    ]
+   },
+   {
+    "id": "Macmaster",
+    "mentions": 511,
+    "first_chapter": 1,
+    "by_chapter": [
+     220,
+     88,
+     82,
+     50,
+     2,
+     5,
+     33,
+     10,
+     3,
+     18
+    ]
+   },
+   {
+    "id": "Valentine",
+    "mentions": 448,
+    "first_chapter": 1,
+    "by_chapter": [
+     7,
+     25,
+     36,
+     121,
+     19,
+     6,
+     91,
+     53,
+     10,
+     80
+    ]
+   },
+   {
+    "id": "Wannop",
+    "mentions": 380,
+    "first_chapter": 1,
+    "by_chapter": [
+     14,
+     102,
+     60,
+     50,
+     46,
+     19,
+     22,
+     37,
+     8,
+     22
+    ]
+   },
+   {
+    "id": "Duchemin",
+    "mentions": 266,
+    "first_chapter": 1,
+    "by_chapter": [
+     27,
+     95,
+     75,
+     60,
+     0,
+     0,
+     4,
+     2,
+     0,
+     3
+    ]
+   },
+   {
+    "id": "Groby",
+    "mentions": 252,
+    "first_chapter": 1,
+    "by_chapter": [
+     8,
+     6,
+     19,
+     1,
+     7,
+     31,
+     2,
+     17,
+     89,
+     72
+    ]
+   },
+   {
+    "id": "Levin",
+    "mentions": 154,
+    "first_chapter": 4,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     12,
+     56,
+     84,
+     0,
+     2,
+     0,
+     0
+    ]
+   },
+   {
+    "id": "McKechnie",
+    "mentions": 144,
+    "first_chapter": 1,
+    "by_chapter": [
+     2,
+     0,
+     0,
+     2,
+     27,
+     23,
+     47,
+     43,
+     0,
+     0
+    ]
+   },
+   {
+    "id": "Marie",
+    "mentions": 138,
+    "first_chapter": 1,
+    "by_chapter": [
+     5,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     54,
+     79
+    ]
+   },
+   {
+    "id": "Campion",
+    "mentions": 134,
+    "first_chapter": 1,
+    "by_chapter": [
+     8,
+     9,
+     5,
+     10,
+     26,
+     22,
+     7,
+     29,
+     5,
+     13
+    ]
+   }
+  ],
+  "edges": [
+   {
+    "a": "Sylvia",
+    "b": "Tietjens",
+    "w": 203
+   },
+   {
+    "a": "Christopher",
+    "b": "Tietjens",
+    "w": 145
+   },
+   {
+    "a": "Tietjens",
+    "b": "Wannop",
+    "w": 137
+   },
+   {
+    "a": "Macmaster",
+    "b": "Tietjens",
+    "w": 124
+   },
+   {
+    "a": "Valentine",
+    "b": "Wannop",
+    "w": 114
+   },
+   {
+    "a": "Christopher",
+    "b": "Sylvia",
+    "w": 110
+   },
+   {
+    "a": "Tietjens",
+    "b": "Valentine",
+    "w": 107
+   },
+   {
+    "a": "Groby",
+    "b": "Tietjens",
+    "w": 76
+   },
+   {
+    "a": "Campion",
+    "b": "Tietjens",
+    "w": 74
+   },
+   {
+    "a": "Christopher",
+    "b": "Groby",
+    "w": 69
+   },
+   {
+    "a": "Duchemin",
+    "b": "Tietjens",
+    "w": 67
+   },
+   {
+    "a": "Christopher",
+    "b": "Wannop",
+    "w": 65
+   },
+   {
+    "a": "Christopher",
+    "b": "Valentine",
+    "w": 64
+   },
+   {
+    "a": "Sylvia",
+    "b": "Wannop",
+    "w": 62
+   },
+   {
+    "a": "Duchemin",
+    "b": "Macmaster",
+    "w": 61
+   },
+   {
+    "a": "McKechnie",
+    "b": "Tietjens",
+    "w": 54
+   },
+   {
+    "a": "Groby",
+    "b": "Sylvia",
+    "w": 51
+   },
+   {
+    "a": "Macmaster",
+    "b": "Wannop",
+    "w": 51
+   },
+   {
+    "a": "Levin",
+    "b": "Tietjens",
+    "w": 50
+   },
+   {
+    "a": "Duchemin",
+    "b": "Wannop",
+    "w": 47
+   },
+   {
+    "a": "Macmaster",
+    "b": "Sylvia",
+    "w": 46
+   },
+   {
+    "a": "Macmaster",
+    "b": "Valentine",
+    "w": 45
+   },
+   {
+    "a": "Sylvia",
+    "b": "Valentine",
+    "w": 41
+   },
+   {
+    "a": "Christopher",
+    "b": "Marie",
+    "w": 41
+   },
+   {
+    "a": "Duchemin",
+    "b": "Valentine",
+    "w": 39
+   },
+   {
+    "a": "Campion",
+    "b": "Sylvia",
+    "w": 37
+   },
+   {
+    "a": "Christopher",
+    "b": "Macmaster",
+    "w": 33
+   },
+   {
+    "a": "Marie",
+    "b": "Tietjens",
+    "w": 31
+   },
+   {
+    "a": "Marie",
+    "b": "Valentine",
+    "w": 29
+   },
+   {
+    "a": "Groby",
+    "b": "Wannop",
+    "w": 29
+   },
+   {
+    "a": "Groby",
+    "b": "Marie",
+    "w": 29
+   },
+   {
+    "a": "Groby",
+    "b": "Valentine",
+    "w": 27
+   },
+   {
+    "a": "Marie",
+    "b": "Sylvia",
+    "w": 24
+   },
+   {
+    "a": "Campion",
+    "b": "Macmaster",
+    "w": 22
+   },
+   {
+    "a": "Duchemin",
+    "b": "Sylvia",
+    "w": 18
+   },
+   {
+    "a": "Christopher",
+    "b": "Duchemin",
+    "w": 18
+   },
+   {
+    "a": "Campion",
+    "b": "Levin",
+    "w": 17
+   },
+   {
+    "a": "Campion",
+    "b": "Wannop",
+    "w": 15
+   },
+   {
+    "a": "Campion",
+    "b": "Christopher",
+    "w": 13
+   },
+   {
+    "a": "Campion",
+    "b": "McKechnie",
+    "w": 13
+   },
+   {
+    "a": "McKechnie",
+    "b": "Sylvia",
+    "w": 12
+   },
+   {
+    "a": "Groby",
+    "b": "Macmaster",
+    "w": 12
+   },
+   {
+    "a": "Campion",
+    "b": "Groby",
+    "w": 12
+   },
+   {
+    "a": "Levin",
+    "b": "Sylvia",
+    "w": 12
+   },
+   {
+    "a": "Marie",
+    "b": "Wannop",
+    "w": 11
+   },
+   {
+    "a": "Campion",
+    "b": "Duchemin",
+    "w": 10
+   },
+   {
+    "a": "Levin",
+    "b": "McKechnie",
+    "w": 8
+   },
+   {
+    "a": "McKechnie",
+    "b": "Valentine",
+    "w": 7
+   },
+   {
+    "a": "Campion",
+    "b": "Valentine",
+    "w": 7
+   },
+   {
+    "a": "McKechnie",
+    "b": "Wannop",
+    "w": 5
+   },
+   {
+    "a": "Groby",
+    "b": "Levin",
+    "w": 5
+   },
+   {
+    "a": "Duchemin",
+    "b": "Groby",
+    "w": 4
+   },
+   {
+    "a": "Levin",
+    "b": "Wannop",
+    "w": 4
+   },
+   {
+    "a": "Macmaster",
+    "b": "McKechnie",
+    "w": 3
+   },
+   {
+    "a": "Campion",
+    "b": "Marie",
+    "w": 3
+   }
+  ],
+  "slices": 10,
+  "method": "The most-named proper nouns in HathiTrust's per-page word counts (can include places). Two are linked when named on the same page 3+ times. Columns are tenths of the book."
+ }
+}

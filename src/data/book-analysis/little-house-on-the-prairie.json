@@ -1,0 +1,816 @@
+{
+ "slug": "little-house-on-the-prairie",
+ "source": {
+  "name": "HathiTrust",
+  "id": "mdp.39076002893969",
+  "title": "Little house on the prairie /",
+  "url": "https://babel.hathitrust.org/cgi/pt?id=mdp.39076002893969",
+  "edition": "1935"
+ },
+ "method": "word-counts",
+ "auto": true,
+ "role": "page",
+ "label": null,
+ "words": 52995,
+ "sentences": 4608,
+ "pages": 212,
+ "hours_silent": 3.5,
+ "hours_aloud": 5.9,
+ "difficulty": {
+  "fk_grade": 3.3,
+  "words_per_sentence": 11.5,
+  "median_sentence": null,
+  "long_sentence_share": null,
+  "syllables_per_word": 1.22
+ },
+ "dialogue_share": null,
+ "generated": "2026-12-10",
+ "vocabulary": {
+  "unique_words": 3542,
+  "ttr_1000": 0.36,
+  "rare_share": 0.0224,
+  "distinctive": [
+   {
+    "w": "windlass",
+    "n": 11
+   },
+   {
+    "w": "papoose",
+    "n": 10
+   },
+   {
+    "w": "firelight",
+    "n": 12
+   },
+   {
+    "w": "glittered",
+    "n": 9
+   },
+   {
+    "w": "cornmeal",
+    "n": 13
+   },
+   {
+    "w": "howled",
+    "n": 12
+   },
+   {
+    "w": "prairie",
+    "n": 130
+   },
+   {
+    "w": "growled",
+    "n": 10
+   },
+   {
+    "w": "cornbread",
+    "n": 12
+   },
+   {
+    "w": "furrow",
+    "n": 8
+   },
+   {
+    "w": "wagon",
+    "n": 167
+   },
+   {
+    "w": "bluffs",
+    "n": 17
+   },
+   {
+    "w": "slabs",
+    "n": 26
+   },
+   {
+    "w": "grasses",
+    "n": 28
+   },
+   {
+    "w": "ponies",
+    "n": 28
+   },
+   {
+    "w": "latch",
+    "n": 31
+   },
+   {
+    "w": "pegged",
+    "n": 16
+   },
+   {
+    "w": "bottoms",
+    "n": 45
+   },
+   {
+    "w": "hitched",
+    "n": 10
+   },
+   {
+    "w": "blackberries",
+    "n": 8
+   },
+   {
+    "w": "smoothed",
+    "n": 9
+   },
+   {
+    "w": "plow",
+    "n": 20
+   },
+   {
+    "w": "fiddle",
+    "n": 32
+   },
+   {
+    "w": "pegs",
+    "n": 11
+   }
+  ],
+  "words_to_know": [
+   {
+    "w": "ponies",
+    "n": 28
+   },
+   {
+    "w": "grasses",
+    "n": 28
+   },
+   {
+    "w": "slabs",
+    "n": 26
+   },
+   {
+    "w": "quilt",
+    "n": 20
+   },
+   {
+    "w": "bluffs",
+    "n": 17
+   },
+   {
+    "w": "pegged",
+    "n": 16
+   },
+   {
+    "w": "whistling",
+    "n": 14
+   },
+   {
+    "w": "picket",
+    "n": 14
+   },
+   {
+    "w": "cornmeal",
+    "n": 13
+   },
+   {
+    "w": "howling",
+    "n": 12
+   },
+   {
+    "w": "howled",
+    "n": 12
+   },
+   {
+    "w": "firelight",
+    "n": 12
+   },
+   {
+    "w": "cornbread",
+    "n": 12
+   },
+   {
+    "w": "windlass",
+    "n": 11
+   },
+   {
+    "w": "shone",
+    "n": 11
+   },
+   {
+    "w": "sighed",
+    "n": 10
+   },
+   {
+    "w": "papoose",
+    "n": 10
+   },
+   {
+    "w": "hitched",
+    "n": 10
+   },
+   {
+    "w": "hearth",
+    "n": 10
+   },
+   {
+    "w": "growled",
+    "n": 10
+   },
+   {
+    "w": "smoothed",
+    "n": 9
+   },
+   {
+    "w": "rattled",
+    "n": 9
+   },
+   {
+    "w": "glittered",
+    "n": 9
+   },
+   {
+    "w": "coals",
+    "n": 9
+   },
+   {
+    "w": "clung",
+    "n": 9
+   },
+   {
+    "w": "mustangs",
+    "n": 8
+   },
+   {
+    "w": "lighted",
+    "n": 8
+   },
+   {
+    "w": "furrow",
+    "n": 8
+   },
+   {
+    "w": "fastened",
+    "n": 8
+   },
+   {
+    "w": "crawled",
+    "n": 8
+   }
+  ]
+ },
+ "arc": {
+  "points": [
+   -0.135,
+   -0.18,
+   -0.216,
+   -0.296,
+   -0.33,
+   -0.368,
+   -0.318,
+   -0.287,
+   -0.162,
+   -0.092,
+   -0.005,
+   0.15,
+   0.376,
+   0.588,
+   0.753,
+   0.893,
+   0.955,
+   0.986,
+   1.027,
+   1.089,
+   0.976,
+   0.836,
+   0.629,
+   0.378,
+   0.139,
+   -0.106,
+   -0.316,
+   -0.496,
+   -0.64,
+   -0.603,
+   -0.576,
+   -0.464,
+   -0.341,
+   -0.339,
+   -0.229,
+   -0.197,
+   -0.175,
+   -0.224,
+   -0.344,
+   -0.447,
+   -0.536,
+   -0.537,
+   -0.356,
+   -0.16,
+   0.055,
+   0.285,
+   0.611,
+   0.906,
+   1.161,
+   1.323,
+   1.421,
+   1.453,
+   1.329,
+   1.196,
+   1.054,
+   0.738,
+   0.401,
+   0.12,
+   -0.1,
+   -0.276,
+   -0.517,
+   -0.611,
+   -0.575,
+   -0.576,
+   -0.467,
+   -0.223,
+   0.088,
+   0.385,
+   0.573,
+   0.755,
+   0.819,
+   0.791,
+   0.906,
+   0.985,
+   0.97,
+   0.711,
+   0.384,
+   0.112,
+   -0.09,
+   -0.259,
+   -0.614,
+   -1.187,
+   -1.712,
+   -2.237,
+   -2.575,
+   -2.734,
+   -2.811,
+   -2.811,
+   -2.645,
+   -2.176,
+   -1.584,
+   -1.016,
+   -0.43,
+   0.232,
+   0.708,
+   1.113,
+   1.395,
+   1.585,
+   1.65,
+   1.713
+  ],
+  "chapter_marks": [],
+  "method": "VADER word sentiment on each page's word counts (no text), 100 equal slices, smoothed, z-scored"
+ },
+ "cast": {
+  "nodes": [
+   {
+    "id": "Laura",
+    "mentions": 696,
+    "first_chapter": 1,
+    "by_chapter": [
+     67,
+     74,
+     60,
+     43,
+     72,
+     92,
+     61,
+     87,
+     72,
+     68
+    ]
+   },
+   {
+    "id": "Mary",
+    "mentions": 318,
+    "first_chapter": 1,
+    "by_chapter": [
+     29,
+     28,
+     19,
+     20,
+     35,
+     45,
+     37,
+     46,
+     30,
+     29
+    ]
+   },
+   {
+    "id": "Jack",
+    "mentions": 159,
+    "first_chapter": 1,
+    "by_chapter": [
+     21,
+     16,
+     16,
+     0,
+     27,
+     16,
+     35,
+     4,
+     13,
+     11
+    ]
+   },
+   {
+    "id": "Patty",
+    "mentions": 97,
+    "first_chapter": 1,
+    "by_chapter": [
+     18,
+     13,
+     25,
+     7,
+     3,
+     4,
+     2,
+     2,
+     9,
+     14
+    ]
+   },
+   {
+    "id": "Pet",
+    "mentions": 92,
+    "first_chapter": 1,
+    "by_chapter": [
+     19,
+     12,
+     23,
+     8,
+     0,
+     2,
+     2,
+     1,
+     10,
+     15
+    ]
+   },
+   {
+    "id": "Edwards",
+    "mentions": 90,
+    "first_chapter": 2,
+    "by_chapter": [
+     0,
+     6,
+     9,
+     3,
+     0,
+     1,
+     18,
+     37,
+     5,
+     11
+    ]
+   },
+   {
+    "id": "Carrie",
+    "mentions": 80,
+    "first_chapter": 1,
+    "by_chapter": [
+     6,
+     7,
+     9,
+     8,
+     7,
+     15,
+     9,
+     3,
+     8,
+     8
+    ]
+   },
+   {
+    "id": "Scott",
+    "mentions": 69,
+    "first_chapter": 3,
+    "by_chapter": [
+     0,
+     0,
+     1,
+     0,
+     27,
+     13,
+     6,
+     4,
+     9,
+     9
+    ]
+   },
+   {
+    "id": "Charles",
+    "mentions": 58,
+    "first_chapter": 1,
+    "by_chapter": [
+     6,
+     4,
+     7,
+     5,
+     9,
+     5,
+     6,
+     6,
+     4,
+     6
+    ]
+   },
+   {
+    "id": "Caroline",
+    "mentions": 52,
+    "first_chapter": 1,
+    "by_chapter": [
+     6,
+     5,
+     9,
+     5,
+     7,
+     5,
+     2,
+     3,
+     4,
+     6
+    ]
+   },
+   {
+    "id": "Santa",
+    "mentions": 29,
+    "first_chapter": 8,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     28,
+     0,
+     1
+    ]
+   },
+   {
+    "id": "Claus",
+    "mentions": 28,
+    "first_chapter": 8,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     27,
+     0,
+     1
+    ]
+   }
+  ],
+  "edges": [
+   {
+    "a": "Laura",
+    "b": "Mary",
+    "w": 142
+   },
+   {
+    "a": "Jack",
+    "b": "Laura",
+    "w": 66
+   },
+   {
+    "a": "Jack",
+    "b": "Mary",
+    "w": 57
+   },
+   {
+    "a": "Laura",
+    "b": "Patty",
+    "w": 57
+   },
+   {
+    "a": "Carrie",
+    "b": "Laura",
+    "w": 52
+   },
+   {
+    "a": "Patty",
+    "b": "Pet",
+    "w": 51
+   },
+   {
+    "a": "Carrie",
+    "b": "Mary",
+    "w": 50
+   },
+   {
+    "a": "Laura",
+    "b": "Pet",
+    "w": 49
+   },
+   {
+    "a": "Mary",
+    "b": "Patty",
+    "w": 43
+   },
+   {
+    "a": "Charles",
+    "b": "Laura",
+    "w": 40
+   },
+   {
+    "a": "Caroline",
+    "b": "Laura",
+    "w": 37
+   },
+   {
+    "a": "Mary",
+    "b": "Pet",
+    "w": 37
+   },
+   {
+    "a": "Caroline",
+    "b": "Mary",
+    "w": 30
+   },
+   {
+    "a": "Charles",
+    "b": "Mary",
+    "w": 27
+   },
+   {
+    "a": "Edwards",
+    "b": "Laura",
+    "w": 26
+   },
+   {
+    "a": "Jack",
+    "b": "Patty",
+    "w": 25
+   },
+   {
+    "a": "Jack",
+    "b": "Pet",
+    "w": 25
+   },
+   {
+    "a": "Carrie",
+    "b": "Jack",
+    "w": 23
+   },
+   {
+    "a": "Edwards",
+    "b": "Mary",
+    "w": 23
+   },
+   {
+    "a": "Caroline",
+    "b": "Charles",
+    "w": 22
+   },
+   {
+    "a": "Carrie",
+    "b": "Patty",
+    "w": 20
+   },
+   {
+    "a": "Laura",
+    "b": "Scott",
+    "w": 20
+   },
+   {
+    "a": "Caroline",
+    "b": "Patty",
+    "w": 19
+   },
+   {
+    "a": "Carrie",
+    "b": "Pet",
+    "w": 17
+   },
+   {
+    "a": "Mary",
+    "b": "Scott",
+    "w": 17
+   },
+   {
+    "a": "Caroline",
+    "b": "Jack",
+    "w": 16
+   },
+   {
+    "a": "Caroline",
+    "b": "Pet",
+    "w": 16
+   },
+   {
+    "a": "Charles",
+    "b": "Patty",
+    "w": 15
+   },
+   {
+    "a": "Charles",
+    "b": "Jack",
+    "w": 14
+   },
+   {
+    "a": "Caroline",
+    "b": "Carrie",
+    "w": 13
+   },
+   {
+    "a": "Charles",
+    "b": "Pet",
+    "w": 11
+   },
+   {
+    "a": "Edwards",
+    "b": "Scott",
+    "w": 8
+   },
+   {
+    "a": "Laura",
+    "b": "Santa",
+    "w": 8
+   },
+   {
+    "a": "Claus",
+    "b": "Laura",
+    "w": 8
+   },
+   {
+    "a": "Mary",
+    "b": "Santa",
+    "w": 8
+   },
+   {
+    "a": "Claus",
+    "b": "Mary",
+    "w": 8
+   },
+   {
+    "a": "Claus",
+    "b": "Santa",
+    "w": 8
+   },
+   {
+    "a": "Carrie",
+    "b": "Charles",
+    "w": 7
+   },
+   {
+    "a": "Charles",
+    "b": "Edwards",
+    "w": 6
+   },
+   {
+    "a": "Jack",
+    "b": "Scott",
+    "w": 6
+   },
+   {
+    "a": "Charles",
+    "b": "Scott",
+    "w": 6
+   },
+   {
+    "a": "Edwards",
+    "b": "Jack",
+    "w": 6
+   },
+   {
+    "a": "Edwards",
+    "b": "Santa",
+    "w": 6
+   },
+   {
+    "a": "Claus",
+    "b": "Edwards",
+    "w": 6
+   },
+   {
+    "a": "Caroline",
+    "b": "Edwards",
+    "w": 5
+   },
+   {
+    "a": "Edwards",
+    "b": "Patty",
+    "w": 5
+   },
+   {
+    "a": "Edwards",
+    "b": "Pet",
+    "w": 5
+   },
+   {
+    "a": "Caroline",
+    "b": "Scott",
+    "w": 4
+   },
+   {
+    "a": "Patty",
+    "b": "Scott",
+    "w": 3
+   }
+  ],
+  "slices": 10,
+  "method": "The most-named proper nouns in HathiTrust's per-page word counts (can include places). Two are linked when named on the same page 3+ times. Columns are tenths of the book."
+ }
+}

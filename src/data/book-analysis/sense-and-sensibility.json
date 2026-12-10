@@ -1,0 +1,2052 @@
+{
+ "slug": "sense-and-sensibility",
+ "source": {
+  "name": "Project Gutenberg",
+  "id": 161,
+  "title": "Sense and Sensibility",
+  "url": "https://www.gutenberg.org/ebooks/161"
+ },
+ "method": "full-text",
+ "auto": true,
+ "role": "page",
+ "label": null,
+ "words": 119848,
+ "sentences": 4716,
+ "hours_silent": 8.0,
+ "hours_aloud": 13.3,
+ "difficulty": {
+  "fk_grade": 11.2,
+  "words_per_sentence": 25.4,
+  "median_sentence": 20.0,
+  "long_sentence_share": 0.196,
+  "syllables_per_word": 1.43
+ },
+ "sentence_hist": [
+  0.0761,
+  0.1747,
+  0.1429,
+  0.1251,
+  0.1039,
+  0.0738,
+  0.1185,
+  0.0725,
+  0.1124
+ ],
+ "dialogue_share": 0.392,
+ "generated": "2026-12-10",
+ "vocabulary": {
+  "unique_words": 6356,
+  "ttr_1000": 0.41,
+  "rare_share": 0.0333,
+  "distinctive": [
+   {
+    "w": "twelvemonth",
+    "n": 9
+   },
+   {
+    "w": "solicitude",
+    "n": 13
+   },
+   {
+    "w": "quitted",
+    "n": 16
+   },
+   {
+    "w": "imprudence",
+    "n": 11
+   },
+   {
+    "w": "cheerfulness",
+    "n": 16
+   },
+   {
+    "w": "approbation",
+    "n": 13
+   },
+   {
+    "w": "humoured",
+    "n": 9
+   },
+   {
+    "w": "endeavouring",
+    "n": 10
+   },
+   {
+    "w": "partiality",
+    "n": 10
+   },
+   {
+    "w": "countenance",
+    "n": 28
+   },
+   {
+    "w": "parsonage",
+    "n": 12
+   },
+   {
+    "w": "earnestness",
+    "n": 8
+   },
+   {
+    "w": "uneasiness",
+    "n": 9
+   },
+   {
+    "w": "exertion",
+    "n": 21
+   },
+   {
+    "w": "desirous",
+    "n": 9
+   },
+   {
+    "w": "astonishment",
+    "n": 18
+   },
+   {
+    "w": "amiable",
+    "n": 17
+   },
+   {
+    "w": "propriety",
+    "n": 14
+   },
+   {
+    "w": "calmness",
+    "n": 17
+   },
+   {
+    "w": "acquaintance",
+    "n": 64
+   },
+   {
+    "w": "earnestly",
+    "n": 13
+   },
+   {
+    "w": "continuance",
+    "n": 9
+   },
+   {
+    "w": "beaux",
+    "n": 9
+   },
+   {
+    "w": "politeness",
+    "n": 14
+   }
+  ],
+  "words_to_know": [
+   {
+    "w": "countenance",
+    "n": 28
+   },
+   {
+    "w": "agreeable",
+    "n": 25
+   },
+   {
+    "w": "exertion",
+    "n": 21
+   },
+   {
+    "w": "particulars",
+    "n": 20
+   },
+   {
+    "w": "tenderness",
+    "n": 19
+   },
+   {
+    "w": "recollection",
+    "n": 18
+   },
+   {
+    "w": "astonishment",
+    "n": 18
+   },
+   {
+    "w": "composure",
+    "n": 17
+   },
+   {
+    "w": "calmness",
+    "n": 17
+   },
+   {
+    "w": "amiable",
+    "n": 17
+   },
+   {
+    "w": "agitation",
+    "n": 17
+   },
+   {
+    "w": "quitted",
+    "n": 16
+   },
+   {
+    "w": "civility",
+    "n": 16
+   },
+   {
+    "w": "cheerfulness",
+    "n": 16
+   },
+   {
+    "w": "affliction",
+    "n": 16
+   },
+   {
+    "w": "reproach",
+    "n": 14
+   },
+   {
+    "w": "propriety",
+    "n": 14
+   },
+   {
+    "w": "politeness",
+    "n": 14
+   },
+   {
+    "w": "earnestly",
+    "n": 13
+   },
+   {
+    "w": "astonished",
+    "n": 13
+   },
+   {
+    "w": "approbation",
+    "n": 13
+   },
+   {
+    "w": "warmly",
+    "n": 12
+   },
+   {
+    "w": "procured",
+    "n": 12
+   },
+   {
+    "w": "parsonage",
+    "n": 12
+   },
+   {
+    "w": "natured",
+    "n": 12
+   },
+   {
+    "w": "heartily",
+    "n": 12
+   },
+   {
+    "w": "censure",
+    "n": 12
+   },
+   {
+    "w": "affections",
+    "n": 12
+   },
+   {
+    "w": "parlour",
+    "n": 11
+   },
+   {
+    "w": "hurried",
+    "n": 11
+   }
+  ]
+ },
+ "chapters": [
+  {
+   "n": 1,
+   "label": "CHAPTER I.",
+   "title": null,
+   "words": 1569,
+   "aloud_min": 10,
+   "silent_min": 6
+  },
+  {
+   "n": 2,
+   "label": "CHAPTER II.",
+   "title": null,
+   "words": 1968,
+   "aloud_min": 13,
+   "silent_min": 8
+  },
+  {
+   "n": 3,
+   "label": "CHAPTER III.",
+   "title": "Mrs. Dashwood remained at Norland several months; not from any",
+   "words": 1535,
+   "aloud_min": 10,
+   "silent_min": 6
+  },
+  {
+   "n": 4,
+   "label": "CHAPTER IV.",
+   "title": null,
+   "words": 1950,
+   "aloud_min": 13,
+   "silent_min": 8
+  },
+  {
+   "n": 5,
+   "label": "CHAPTER V.",
+   "title": "No sooner was her answer dispatched, than Mrs. Dashwood indulged",
+   "words": 1028,
+   "aloud_min": 7,
+   "silent_min": 4
+  },
+  {
+   "n": 6,
+   "label": "CHAPTER VI.",
+   "title": null,
+   "words": 1351,
+   "aloud_min": 9,
+   "silent_min": 5
+  },
+  {
+   "n": 7,
+   "label": "CHAPTER VII.",
+   "title": null,
+   "words": 1286,
+   "aloud_min": 9,
+   "silent_min": 5
+  },
+  {
+   "n": 8,
+   "label": "CHAPTER VIII.",
+   "title": null,
+   "words": 1254,
+   "aloud_min": 8,
+   "silent_min": 5
+  },
+  {
+   "n": 9,
+   "label": "CHAPTER IX.",
+   "title": null,
+   "words": 1862,
+   "aloud_min": 12,
+   "silent_min": 7
+  },
+  {
+   "n": 10,
+   "label": "CHAPTER X.",
+   "title": null,
+   "words": 2057,
+   "aloud_min": 14,
+   "silent_min": 8
+  },
+  {
+   "n": 11,
+   "label": "CHAPTER XI.",
+   "title": null,
+   "words": 1435,
+   "aloud_min": 10,
+   "silent_min": 6
+  },
+  {
+   "n": 12,
+   "label": "CHAPTER XII.",
+   "title": null,
+   "words": 1677,
+   "aloud_min": 11,
+   "silent_min": 7
+  },
+  {
+   "n": 13,
+   "label": "CHAPTER XIII.",
+   "title": "Their intended excursion to Whitwell turned out very different from",
+   "words": 2107,
+   "aloud_min": 14,
+   "silent_min": 8
+  },
+  {
+   "n": 14,
+   "label": "CHAPTER XIV.",
+   "title": null,
+   "words": 1506,
+   "aloud_min": 10,
+   "silent_min": 6
+  },
+  {
+   "n": 15,
+   "label": "CHAPTER XV.",
+   "title": null,
+   "words": 2522,
+   "aloud_min": 17,
+   "silent_min": 10
+  },
+  {
+   "n": 16,
+   "label": "CHAPTER XVI.",
+   "title": null,
+   "words": 1981,
+   "aloud_min": 13,
+   "silent_min": 8
+  },
+  {
+   "n": 17,
+   "label": "CHAPTER XVII.",
+   "title": null,
+   "words": 1629,
+   "aloud_min": 11,
+   "silent_min": 7
+  },
+  {
+   "n": 18,
+   "label": "CHAPTER XVIII.",
+   "title": null,
+   "words": 1518,
+   "aloud_min": 10,
+   "silent_min": 6
+  },
+  {
+   "n": 19,
+   "label": "CHAPTER XIX.",
+   "title": null,
+   "words": 2939,
+   "aloud_min": 20,
+   "silent_min": 12
+  },
+  {
+   "n": 20,
+   "label": "CHAPTER XX.",
+   "title": null,
+   "words": 2454,
+   "aloud_min": 16,
+   "silent_min": 10
+  },
+  {
+   "n": 21,
+   "label": "CHAPTER XXI.",
+   "title": null,
+   "words": 2944,
+   "aloud_min": 20,
+   "silent_min": 12
+  },
+  {
+   "n": 22,
+   "label": "CHAPTER XXII.",
+   "title": "Marianne, who had never much toleration for any thing like",
+   "words": 2833,
+   "aloud_min": 19,
+   "silent_min": 11
+  },
+  {
+   "n": 23,
+   "label": "CHAPTER XXIII.",
+   "title": null,
+   "words": 2390,
+   "aloud_min": 16,
+   "silent_min": 10
+  },
+  {
+   "n": 24,
+   "label": "CHAPTER XXIV.",
+   "title": null,
+   "words": 2115,
+   "aloud_min": 14,
+   "silent_min": 8
+  },
+  {
+   "n": 25,
+   "label": "CHAPTER XXV.",
+   "title": null,
+   "words": 1940,
+   "aloud_min": 13,
+   "silent_min": 8
+  },
+  {
+   "n": 26,
+   "label": "CHAPTER XXVI.",
+   "title": null,
+   "words": 2534,
+   "aloud_min": 17,
+   "silent_min": 10
+  },
+  {
+   "n": 27,
+   "label": "CHAPTER XXVII.",
+   "title": null,
+   "words": 2486,
+   "aloud_min": 17,
+   "silent_min": 10
+  },
+  {
+   "n": 28,
+   "label": "CHAPTER XXVIII.",
+   "title": null,
+   "words": 1449,
+   "aloud_min": 10,
+   "silent_min": 6
+  },
+  {
+   "n": 29,
+   "label": "CHAPTER XXIX.",
+   "title": null,
+   "words": 3839,
+   "aloud_min": 26,
+   "silent_min": 15
+  },
+  {
+   "n": 30,
+   "label": "CHAPTER XXX.",
+   "title": null,
+   "words": 3095,
+   "aloud_min": 21,
+   "silent_min": 12
+  },
+  {
+   "n": 31,
+   "label": "CHAPTER XXXI.",
+   "title": null,
+   "words": 3808,
+   "aloud_min": 25,
+   "silent_min": 15
+  },
+  {
+   "n": 32,
+   "label": "CHAPTER XXXII.",
+   "title": "When the particulars of this conversation were repeated by Miss",
+   "words": 2599,
+   "aloud_min": 17,
+   "silent_min": 10
+  },
+  {
+   "n": 33,
+   "label": "CHAPTER XXXIII.",
+   "title": null,
+   "words": 3065,
+   "aloud_min": 20,
+   "silent_min": 12
+  },
+  {
+   "n": 34,
+   "label": "CHAPTER XXXIV.",
+   "title": null,
+   "words": 2640,
+   "aloud_min": 18,
+   "silent_min": 11
+  },
+  {
+   "n": 35,
+   "label": "CHAPTER XXXV.",
+   "title": null,
+   "words": 2345,
+   "aloud_min": 16,
+   "silent_min": 9
+  },
+  {
+   "n": 36,
+   "label": "CHAPTER XXXVI.",
+   "title": null,
+   "words": 3096,
+   "aloud_min": 21,
+   "silent_min": 12
+  },
+  {
+   "n": 37,
+   "label": "CHAPTER XXXVII.",
+   "title": null,
+   "words": 4503,
+   "aloud_min": 30,
+   "silent_min": 18
+  },
+  {
+   "n": 38,
+   "label": "CHAPTER XXXVIII.",
+   "title": null,
+   "words": 3170,
+   "aloud_min": 21,
+   "silent_min": 13
+  },
+  {
+   "n": 39,
+   "label": "CHAPTER XXXIX.",
+   "title": null,
+   "words": 1994,
+   "aloud_min": 13,
+   "silent_min": 8
+  },
+  {
+   "n": 40,
+   "label": "CHAPTER XL.",
+   "title": null,
+   "words": 2637,
+   "aloud_min": 18,
+   "silent_min": 11
+  },
+  {
+   "n": 41,
+   "label": "CHAPTER XLI.",
+   "title": "Edward, having carried his thanks to Colonel Brandon, proceeded with",
+   "words": 2632,
+   "aloud_min": 18,
+   "silent_min": 11
+  },
+  {
+   "n": 42,
+   "label": "CHAPTER XLII.",
+   "title": null,
+   "words": 1808,
+   "aloud_min": 12,
+   "silent_min": 7
+  },
+  {
+   "n": 43,
+   "label": "CHAPTER XLIII.",
+   "title": null,
+   "words": 3403,
+   "aloud_min": 23,
+   "silent_min": 14
+  },
+  {
+   "n": 44,
+   "label": "CHAPTER XLIV.",
+   "title": null,
+   "words": 5520,
+   "aloud_min": 37,
+   "silent_min": 22
+  },
+  {
+   "n": 45,
+   "label": "CHAPTER XLV.",
+   "title": null,
+   "words": 2115,
+   "aloud_min": 14,
+   "silent_min": 8
+  },
+  {
+   "n": 46,
+   "label": "CHAPTER XLVI.",
+   "title": null,
+   "words": 2886,
+   "aloud_min": 19,
+   "silent_min": 12
+  },
+  {
+   "n": 47,
+   "label": "CHAPTER XLVII.",
+   "title": null,
+   "words": 2344,
+   "aloud_min": 16,
+   "silent_min": 9
+  },
+  {
+   "n": 48,
+   "label": "CHAPTER XLVIII.",
+   "title": "Elinor now found the difference between the expectation of an",
+   "words": 1302,
+   "aloud_min": 9,
+   "silent_min": 5
+  },
+  {
+   "n": 49,
+   "label": "CHAPTER XLIX.",
+   "title": "Unaccountable, however, as the circumstances of his release might",
+   "words": 4245,
+   "aloud_min": 28,
+   "silent_min": 17
+  },
+  {
+   "n": 50,
+   "label": "CHAPTER L.",
+   "title": null,
+   "words": 2483,
+   "aloud_min": 17,
+   "silent_min": 10
+  }
+ ],
+ "first_line": "The family of Dashwood had long been settled in Sussex.",
+ "arc": {
+  "points": [
+   1.871,
+   1.849,
+   1.862,
+   1.886,
+   1.896,
+   1.871,
+   1.822,
+   1.785,
+   1.597,
+   1.253,
+   1.029,
+   0.741,
+   0.396,
+   0.006,
+   -0.341,
+   -0.631,
+   -0.904,
+   -1.063,
+   -1.102,
+   -1.218,
+   -1.287,
+   -1.235,
+   -1.108,
+   -0.927,
+   -0.781,
+   -0.652,
+   -0.567,
+   -0.442,
+   -0.251,
+   -0.044,
+   0.085,
+   0.203,
+   0.25,
+   0.304,
+   0.35,
+   0.434,
+   0.371,
+   0.222,
+   0.017,
+   -0.277,
+   -0.602,
+   -0.939,
+   -1.238,
+   -1.508,
+   -1.795,
+   -1.985,
+   -2.1,
+   -2.125,
+   -2.031,
+   -1.877,
+   -1.671,
+   -1.416,
+   -1.126,
+   -0.778,
+   -0.411,
+   -0.059,
+   0.255,
+   0.594,
+   0.805,
+   0.972,
+   0.976,
+   0.898,
+   0.726,
+   0.524,
+   0.362,
+   0.208,
+   -0.042,
+   -0.114,
+   -0.16,
+   -0.14,
+   -0.006,
+   0.226,
+   0.405,
+   0.474,
+   0.458,
+   0.473,
+   0.339,
+   0.196,
+   0.054,
+   -0.231,
+   -0.532,
+   -0.66,
+   -0.724,
+   -0.694,
+   -0.668,
+   -0.59,
+   -0.477,
+   -0.289,
+   -0.009,
+   0.145,
+   0.193,
+   0.325,
+   0.429,
+   0.588,
+   0.838,
+   1.076,
+   1.128,
+   1.163,
+   1.338,
+   1.56
+  ],
+  "chapter_marks": [
+   0.0,
+   1.31,
+   2.95,
+   4.23,
+   5.86,
+   6.72,
+   7.84,
+   8.92,
+   9.96,
+   11.52,
+   13.23,
+   14.43,
+   15.83,
+   17.59,
+   18.84,
+   20.95,
+   22.6,
+   23.96,
+   25.23,
+   27.68,
+   29.73,
+   32.18,
+   34.55,
+   36.54,
+   38.31,
+   39.93,
+   42.04,
+   44.11,
+   45.32,
+   48.53,
+   51.11,
+   54.29,
+   56.45,
+   59.01,
+   61.22,
+   63.17,
+   65.75,
+   69.51,
+   72.16,
+   73.82,
+   76.02,
+   78.22,
+   79.73,
+   82.57,
+   87.17,
+   88.94,
+   91.34,
+   93.3,
+   94.39,
+   97.93
+  ],
+  "method": "VADER sentence sentiment, 100 equal slices, smoothed, z-scored"
+ },
+ "cast": {
+  "nodes": [
+   {
+    "id": "Elinor",
+    "mentions": 684,
+    "first_chapter": 1,
+    "by_chapter": [
+     4,
+     0,
+     9,
+     15,
+     2,
+     1,
+     2,
+     7,
+     3,
+     9,
+     12,
+     16,
+     12,
+     4,
+     13,
+     16,
+     16,
+     7,
+     8,
+     9,
+     16,
+     27,
+     14,
+     15,
+     13,
+     20,
+     25,
+     11,
+     33,
+     14,
+     20,
+     16,
+     20,
+     19,
+     18,
+     9,
+     17,
+     18,
+     14,
+     16,
+     19,
+     9,
+     24,
+     17,
+     19,
+     15,
+     21,
+     10,
+     21,
+     9
+    ]
+   },
+   {
+    "id": "Marianne",
+    "mentions": 566,
+    "first_chapter": 1,
+    "by_chapter": [
+     2,
+     0,
+     4,
+     11,
+     2,
+     1,
+     7,
+     6,
+     13,
+     18,
+     10,
+     13,
+     16,
+     5,
+     12,
+     26,
+     17,
+     18,
+     5,
+     5,
+     4,
+     1,
+     7,
+     2,
+     15,
+     20,
+     25,
+     17,
+     27,
+     14,
+     14,
+     12,
+     5,
+     8,
+     13,
+     8,
+     24,
+     7,
+     8,
+     3,
+     3,
+     9,
+     30,
+     15,
+     22,
+     21,
+     19,
+     4,
+     4,
+     14
+    ]
+   },
+   {
+    "id": "Edward",
+    "mentions": 262,
+    "first_chapter": 3,
+    "by_chapter": [
+     0,
+     0,
+     8,
+     6,
+     3,
+     0,
+     0,
+     3,
+     0,
+     2,
+     0,
+     0,
+     0,
+     0,
+     0,
+     6,
+     10,
+     14,
+     8,
+     0,
+     3,
+     12,
+     9,
+     10,
+     3,
+     0,
+     0,
+     1,
+     2,
+     0,
+     0,
+     1,
+     2,
+     6,
+     28,
+     5,
+     29,
+     11,
+     4,
+     6,
+     20,
+     2,
+     0,
+     0,
+     1,
+     0,
+     4,
+     6,
+     22,
+     15
+    ]
+   },
+   {
+    "id": "Dashwood",
+    "mentions": 252,
+    "first_chapter": 1,
+    "by_chapter": [
+     16,
+     8,
+     8,
+     1,
+     11,
+     2,
+     1,
+     3,
+     7,
+     4,
+     3,
+     2,
+     1,
+     6,
+     7,
+     4,
+     5,
+     2,
+     9,
+     2,
+     5,
+     4,
+     1,
+     6,
+     10,
+     0,
+     2,
+     1,
+     2,
+     2,
+     2,
+     9,
+     5,
+     14,
+     3,
+     9,
+     7,
+     3,
+     1,
+     2,
+     8,
+     0,
+     6,
+     8,
+     8,
+     5,
+     13,
+     3,
+     6,
+     5
+    ]
+   },
+   {
+    "id": "Willoughby",
+    "mentions": 215,
+    "first_chapter": 9,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     6,
+     13,
+     4,
+     9,
+     14,
+     7,
+     20,
+     12,
+     0,
+     4,
+     1,
+     6,
+     0,
+     0,
+     0,
+     0,
+     1,
+     8,
+     10,
+     8,
+     17,
+     9,
+     11,
+     8,
+     0,
+     0,
+     0,
+     1,
+     1,
+     0,
+     0,
+     0,
+     0,
+     3,
+     1,
+     13,
+     16,
+     7,
+     3,
+     0,
+     0,
+     2
+    ]
+   },
+   {
+    "id": "Lucy",
+    "mentions": 185,
+    "first_chapter": 21,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     7,
+     19,
+     22,
+     17,
+     2,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     5,
+     0,
+     11,
+     21,
+     8,
+     17,
+     16,
+     0,
+     5,
+     1,
+     2,
+     0,
+     0,
+     0,
+     0,
+     2,
+     5,
+     18,
+     7
+    ]
+   },
+   {
+    "id": "John",
+    "mentions": 163,
+    "first_chapter": 1,
+    "by_chapter": [
+     5,
+     3,
+     2,
+     2,
+     7,
+     3,
+     9,
+     1,
+     10,
+     2,
+     1,
+     2,
+     9,
+     1,
+     0,
+     3,
+     0,
+     4,
+     7,
+     10,
+     15,
+     2,
+     3,
+     3,
+     2,
+     0,
+     5,
+     0,
+     0,
+     4,
+     0,
+     3,
+     5,
+     9,
+     0,
+     7,
+     3,
+     2,
+     0,
+     0,
+     8,
+     1,
+     0,
+     3,
+     0,
+     2,
+     1,
+     0,
+     1,
+     3
+    ]
+   },
+   {
+    "id": "Brandon",
+    "mentions": 144,
+    "first_chapter": 7,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     3,
+     7,
+     3,
+     4,
+     2,
+     2,
+     9,
+     3,
+     0,
+     0,
+     0,
+     0,
+     2,
+     6,
+     0,
+     0,
+     0,
+     0,
+     0,
+     3,
+     5,
+     0,
+     0,
+     5,
+     4,
+     2,
+     6,
+     6,
+     0,
+     1,
+     0,
+     0,
+     4,
+     11,
+     8,
+     4,
+     8,
+     1,
+     8,
+     5,
+     2,
+     5,
+     7,
+     8
+    ]
+   },
+   {
+    "id": "Middleton",
+    "mentions": 102,
+    "first_chapter": 4,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     1,
+     2,
+     4,
+     11,
+     0,
+     1,
+     2,
+     2,
+     1,
+     3,
+     1,
+     1,
+     0,
+     0,
+     0,
+     6,
+     1,
+     10,
+     0,
+     10,
+     0,
+     2,
+     0,
+     6,
+     6,
+     2,
+     0,
+     0,
+     2,
+     4,
+     6,
+     3,
+     9,
+     0,
+     4,
+     0,
+     0,
+     0,
+     1,
+     0,
+     1,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "id": "Barton",
+    "mentions": 89,
+    "first_chapter": 4,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     3,
+     2,
+     6,
+     4,
+     2,
+     3,
+     0,
+     0,
+     2,
+     1,
+     3,
+     2,
+     4,
+     1,
+     0,
+     1,
+     3,
+     4,
+     1,
+     0,
+     1,
+     1,
+     1,
+     2,
+     0,
+     2,
+     1,
+     5,
+     5,
+     0,
+     0,
+     1,
+     0,
+     1,
+     0,
+     3,
+     1,
+     0,
+     3,
+     2,
+     1,
+     2,
+     3,
+     2,
+     1,
+     6,
+     3
+    ]
+   },
+   {
+    "id": "Norland",
+    "mentions": 53,
+    "first_chapter": 1,
+    "by_chapter": [
+     4,
+     4,
+     4,
+     3,
+     9,
+     1,
+     0,
+     2,
+     3,
+     0,
+     2,
+     1,
+     0,
+     0,
+     0,
+     4,
+     0,
+     0,
+     2,
+     0,
+     2,
+     1,
+     3,
+     1,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     3,
+     2,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     1,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     1,
+     0
+    ]
+   },
+   {
+    "id": "Fanny",
+    "mentions": 48,
+    "first_chapter": 2,
+    "by_chapter": [
+     0,
+     2,
+     1,
+     1,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     1,
+     0,
+     0,
+     0,
+     0,
+     1,
+     0,
+     0,
+     0,
+     0,
+     1,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     12,
+     5,
+     0,
+     3,
+     6,
+     0,
+     0,
+     0,
+     5,
+     1,
+     0,
+     0,
+     0,
+     1,
+     0,
+     0,
+     5,
+     3
+    ]
+   },
+   {
+    "id": "Dashwoods",
+    "mentions": 36,
+    "first_chapter": 2,
+    "by_chapter": [
+     0,
+     1,
+     0,
+     0,
+     0,
+     1,
+     2,
+     0,
+     1,
+     0,
+     1,
+     0,
+     2,
+     0,
+     0,
+     0,
+     0,
+     1,
+     0,
+     3,
+     2,
+     1,
+     0,
+     0,
+     0,
+     1,
+     2,
+     0,
+     0,
+     0,
+     0,
+     1,
+     2,
+     3,
+     0,
+     3,
+     2,
+     0,
+     2,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     2,
+     0,
+     0,
+     1,
+     2
+    ]
+   },
+   {
+    "id": "London",
+    "mentions": 35,
+    "first_chapter": 15,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     2,
+     1,
+     2,
+     0,
+     2,
+     0,
+     0,
+     0,
+     0,
+     1,
+     4,
+     3,
+     2,
+     0,
+     0,
+     0,
+     1,
+     3,
+     0,
+     0,
+     2,
+     1,
+     0,
+     0,
+     0,
+     1,
+     0,
+     1,
+     2,
+     2,
+     0,
+     0,
+     2,
+     1,
+     2,
+     0
+    ]
+   }
+  ],
+  "edges": [
+   {
+    "a": "Elinor",
+    "b": "Marianne",
+    "w": 210
+   },
+   {
+    "a": "Marianne",
+    "b": "Willoughby",
+    "w": 97
+   },
+   {
+    "a": "Edward",
+    "b": "Elinor",
+    "w": 92
+   },
+   {
+    "a": "Elinor",
+    "b": "Willoughby",
+    "w": 76
+   },
+   {
+    "a": "Dashwood",
+    "b": "Elinor",
+    "w": 71
+   },
+   {
+    "a": "Elinor",
+    "b": "Lucy",
+    "w": 63
+   },
+   {
+    "a": "Dashwood",
+    "b": "Marianne",
+    "w": 59
+   },
+   {
+    "a": "Brandon",
+    "b": "Elinor",
+    "w": 54
+   },
+   {
+    "a": "Edward",
+    "b": "Marianne",
+    "w": 52
+   },
+   {
+    "a": "Dashwood",
+    "b": "John",
+    "w": 50
+   },
+   {
+    "a": "Brandon",
+    "b": "Marianne",
+    "w": 47
+   },
+   {
+    "a": "Edward",
+    "b": "Lucy",
+    "w": 43
+   },
+   {
+    "a": "Elinor",
+    "b": "John",
+    "w": 38
+   },
+   {
+    "a": "John",
+    "b": "Middleton",
+    "w": 37
+   },
+   {
+    "a": "Dashwood",
+    "b": "Edward",
+    "w": 32
+   },
+   {
+    "a": "John",
+    "b": "Marianne",
+    "w": 31
+   },
+   {
+    "a": "Barton",
+    "b": "Elinor",
+    "w": 30
+   },
+   {
+    "a": "Elinor",
+    "b": "Middleton",
+    "w": 27
+   },
+   {
+    "a": "Dashwood",
+    "b": "Willoughby",
+    "w": 27
+   },
+   {
+    "a": "Brandon",
+    "b": "Dashwood",
+    "w": 26
+   },
+   {
+    "a": "Barton",
+    "b": "Marianne",
+    "w": 24
+   },
+   {
+    "a": "Marianne",
+    "b": "Middleton",
+    "w": 23
+   },
+   {
+    "a": "Barton",
+    "b": "Dashwood",
+    "w": 22
+   },
+   {
+    "a": "Brandon",
+    "b": "John",
+    "w": 21
+   },
+   {
+    "a": "John",
+    "b": "Willoughby",
+    "w": 21
+   },
+   {
+    "a": "Dashwood",
+    "b": "Lucy",
+    "w": 21
+   },
+   {
+    "a": "Edward",
+    "b": "John",
+    "w": 20
+   },
+   {
+    "a": "Dashwood",
+    "b": "Middleton",
+    "w": 20
+   },
+   {
+    "a": "Brandon",
+    "b": "Edward",
+    "w": 20
+   },
+   {
+    "a": "Dashwood",
+    "b": "Norland",
+    "w": 19
+   },
+   {
+    "a": "Brandon",
+    "b": "Willoughby",
+    "w": 19
+   },
+   {
+    "a": "Barton",
+    "b": "John",
+    "w": 18
+   },
+   {
+    "a": "Elinor",
+    "b": "Fanny",
+    "w": 17
+   },
+   {
+    "a": "Lucy",
+    "b": "Marianne",
+    "w": 17
+   },
+   {
+    "a": "Lucy",
+    "b": "Middleton",
+    "w": 16
+   },
+   {
+    "a": "John",
+    "b": "Norland",
+    "w": 15
+   },
+   {
+    "a": "Barton",
+    "b": "Willoughby",
+    "w": 15
+   },
+   {
+    "a": "Barton",
+    "b": "Brandon",
+    "w": 14
+   },
+   {
+    "a": "London",
+    "b": "Marianne",
+    "w": 14
+   },
+   {
+    "a": "Dashwoods",
+    "b": "John",
+    "w": 13
+   },
+   {
+    "a": "Edward",
+    "b": "Fanny",
+    "w": 13
+   },
+   {
+    "a": "Elinor",
+    "b": "Norland",
+    "w": 12
+   },
+   {
+    "a": "Barton",
+    "b": "Edward",
+    "w": 12
+   },
+   {
+    "a": "Elinor",
+    "b": "London",
+    "w": 12
+   },
+   {
+    "a": "John",
+    "b": "Lucy",
+    "w": 12
+   },
+   {
+    "a": "Dashwood",
+    "b": "Dashwoods",
+    "w": 9
+   },
+   {
+    "a": "Edward",
+    "b": "Willoughby",
+    "w": 9
+   },
+   {
+    "a": "Middleton",
+    "b": "Willoughby",
+    "w": 9
+   },
+   {
+    "a": "Dashwoods",
+    "b": "Elinor",
+    "w": 9
+   },
+   {
+    "a": "Barton",
+    "b": "Norland",
+    "w": 8
+   },
+   {
+    "a": "Edward",
+    "b": "Norland",
+    "w": 8
+   },
+   {
+    "a": "Barton",
+    "b": "Lucy",
+    "w": 8
+   },
+   {
+    "a": "Barton",
+    "b": "Middleton",
+    "w": 7
+   },
+   {
+    "a": "Dashwoods",
+    "b": "Middleton",
+    "w": 7
+   },
+   {
+    "a": "Dashwoods",
+    "b": "Marianne",
+    "w": 7
+   },
+   {
+    "a": "Edward",
+    "b": "London",
+    "w": 7
+   },
+   {
+    "a": "Dashwood",
+    "b": "Fanny",
+    "w": 7
+   },
+   {
+    "a": "Marianne",
+    "b": "Norland",
+    "w": 6
+   },
+   {
+    "a": "Brandon",
+    "b": "Middleton",
+    "w": 6
+   },
+   {
+    "a": "Fanny",
+    "b": "Lucy",
+    "w": 6
+   },
+   {
+    "a": "London",
+    "b": "Willoughby",
+    "w": 6
+   },
+   {
+    "a": "Fanny",
+    "b": "Marianne",
+    "w": 6
+   },
+   {
+    "a": "Middleton",
+    "b": "Norland",
+    "w": 5
+   },
+   {
+    "a": "Barton",
+    "b": "Dashwoods",
+    "w": 5
+   },
+   {
+    "a": "Brandon",
+    "b": "Dashwoods",
+    "w": 5
+   },
+   {
+    "a": "Dashwood",
+    "b": "London",
+    "w": 5
+   },
+   {
+    "a": "Brandon",
+    "b": "Fanny",
+    "w": 5
+   },
+   {
+    "a": "Brandon",
+    "b": "Lucy",
+    "w": 5
+   },
+   {
+    "a": "Fanny",
+    "b": "John",
+    "w": 5
+   },
+   {
+    "a": "Dashwoods",
+    "b": "Willoughby",
+    "w": 4
+   },
+   {
+    "a": "Edward",
+    "b": "Middleton",
+    "w": 4
+   },
+   {
+    "a": "John",
+    "b": "London",
+    "w": 4
+   },
+   {
+    "a": "Barton",
+    "b": "London",
+    "w": 4
+   },
+   {
+    "a": "Dashwoods",
+    "b": "Edward",
+    "w": 4
+   },
+   {
+    "a": "Fanny",
+    "b": "Norland",
+    "w": 3
+   },
+   {
+    "a": "Dashwoods",
+    "b": "Lucy",
+    "w": 3
+   },
+   {
+    "a": "London",
+    "b": "Lucy",
+    "w": 3
+   },
+   {
+    "a": "Lucy",
+    "b": "Willoughby",
+    "w": 3
+   },
+   {
+    "a": "Dashwoods",
+    "b": "Norland",
+    "w": 2
+   },
+   {
+    "a": "Norland",
+    "b": "Willoughby",
+    "w": 2
+   },
+   {
+    "a": "Lucy",
+    "b": "Norland",
+    "w": 2
+   },
+   {
+    "a": "London",
+    "b": "Middleton",
+    "w": 2
+   },
+   {
+    "a": "Fanny",
+    "b": "Middleton",
+    "w": 2
+   },
+   {
+    "a": "Brandon",
+    "b": "Norland",
+    "w": 2
+   },
+   {
+    "a": "Dashwoods",
+    "b": "Fanny",
+    "w": 2
+   }
+  ],
+  "method": "Name mentions; two characters are linked when named in the same paragraph (2+ times). Names found automatically: the most-named capitalised words, which can include places."
+ }
+}

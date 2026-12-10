@@ -1,0 +1,766 @@
+{
+ "slug": "tropic-of-cancer",
+ "source": {
+  "name": "HathiTrust",
+  "id": "uc1.31822025350711",
+  "title": "Tropic of Cancer /",
+  "url": "https://babel.hathitrust.org/cgi/pt?id=uc1.31822025350711",
+  "edition": "1960"
+ },
+ "method": "word-counts",
+ "auto": true,
+ "role": "page",
+ "label": null,
+ "words": 109075,
+ "sentences": 7540,
+ "pages": 312,
+ "hours_silent": 7.3,
+ "hours_aloud": 12.1,
+ "difficulty": {
+  "fk_grade": 5.8,
+  "words_per_sentence": 14.5,
+  "median_sentence": null,
+  "long_sentence_share": null,
+  "syllables_per_word": 1.33
+ },
+ "dialogue_share": null,
+ "generated": "2026-12-10",
+ "vocabulary": {
+  "unique_words": 10864,
+  "ttr_1000": 0.424,
+  "rare_share": 0.0397,
+  "distinctive": [
+   {
+    "w": "paff",
+    "n": 12
+   },
+   {
+    "w": "bistrot",
+    "n": 8
+   },
+   {
+    "w": "terrasse",
+    "n": 9
+   },
+   {
+    "w": "valise",
+    "n": 8
+   },
+   {
+    "w": "adagio",
+    "n": 9
+   },
+   {
+    "w": "francs",
+    "n": 85
+   },
+   {
+    "w": "bidet",
+    "n": 9
+   },
+   {
+    "w": "tickling",
+    "n": 10
+   },
+   {
+    "w": "franc",
+    "n": 15
+   },
+   {
+    "w": "cunt",
+    "n": 73
+   },
+   {
+    "w": "cunts",
+    "n": 17
+   },
+   {
+    "w": "syphilis",
+    "n": 10
+   },
+   {
+    "w": "sous",
+    "n": 8
+   },
+   {
+    "w": "lice",
+    "n": 10
+   },
+   {
+    "w": "odor",
+    "n": 18
+   },
+   {
+    "w": "grinning",
+    "n": 9
+   },
+   {
+    "w": "shutters",
+    "n": 8
+   },
+   {
+    "w": "lousy",
+    "n": 11
+   },
+   {
+    "w": "clap",
+    "n": 17
+   },
+   {
+    "w": "damned",
+    "n": 36
+   },
+   {
+    "w": "downstairs",
+    "n": 25
+   },
+   {
+    "w": "dung",
+    "n": 8
+   },
+   {
+    "w": "marvellous",
+    "n": 11
+   },
+   {
+    "w": "prick",
+    "n": 17
+   }
+  ],
+  "words_to_know": [
+   {
+    "w": "franc",
+    "n": 15
+   },
+   {
+    "w": "tickling",
+    "n": 10
+   },
+   {
+    "w": "syphilis",
+    "n": 10
+   },
+   {
+    "w": "grinning",
+    "n": 9
+   },
+   {
+    "w": "bidet",
+    "n": 9
+   },
+   {
+    "w": "adagio",
+    "n": 9
+   },
+   {
+    "w": "valise",
+    "n": 8
+   },
+   {
+    "w": "shutters",
+    "n": 8
+   },
+   {
+    "w": "withered",
+    "n": 7
+   },
+   {
+    "w": "wench",
+    "n": 7
+   },
+   {
+    "w": "typewriter",
+    "n": 7
+   },
+   {
+    "w": "nonchalantly",
+    "n": 7
+   },
+   {
+    "w": "imbecile",
+    "n": 7
+   },
+   {
+    "w": "hunchback",
+    "n": 7
+   },
+   {
+    "w": "gurgling",
+    "n": 7
+   },
+   {
+    "w": "frock",
+    "n": 7
+   },
+   {
+    "w": "delirium",
+    "n": 7
+   },
+   {
+    "w": "crumbling",
+    "n": 7
+   },
+   {
+    "w": "commences",
+    "n": 7
+   },
+   {
+    "w": "vultures",
+    "n": 6
+   },
+   {
+    "w": "undressed",
+    "n": 6
+   },
+   {
+    "w": "toads",
+    "n": 6
+   },
+   {
+    "w": "stinking",
+    "n": 6
+   },
+   {
+    "w": "refectory",
+    "n": 6
+   },
+   {
+    "w": "paunch",
+    "n": 6
+   },
+   {
+    "w": "inhuman",
+    "n": 6
+   },
+   {
+    "w": "gnawing",
+    "n": 6
+   },
+   {
+    "w": "glistening",
+    "n": 6
+   },
+   {
+    "w": "dreary",
+    "n": 6
+   },
+   {
+    "w": "dingy",
+    "n": 6
+   }
+  ]
+ },
+ "arc": {
+  "points": [
+   -2.855,
+   -2.826,
+   -2.717,
+   -2.49,
+   -2.285,
+   -1.835,
+   -1.391,
+   -0.993,
+   -0.836,
+   -0.417,
+   0.119,
+   0.446,
+   0.58,
+   0.725,
+   0.69,
+   0.602,
+   0.502,
+   0.644,
+   0.587,
+   0.406,
+   0.408,
+   0.517,
+   0.552,
+   0.615,
+   0.681,
+   0.768,
+   0.699,
+   0.59,
+   0.485,
+   0.42,
+   0.212,
+   0.011,
+   -0.09,
+   -0.182,
+   -0.258,
+   -0.418,
+   -0.518,
+   -0.646,
+   -0.932,
+   -0.94,
+   -0.916,
+   -0.965,
+   -1.017,
+   -1.095,
+   -0.964,
+   -0.777,
+   -0.49,
+   -0.103,
+   -0.011,
+   0.036,
+   0.015,
+   0.053,
+   0.13,
+   0.139,
+   0.106,
+   0.011,
+   -0.085,
+   -0.101,
+   0.067,
+   0.402,
+   0.615,
+   0.788,
+   0.953,
+   1.065,
+   1.135,
+   1.205,
+   1.379,
+   1.335,
+   1.247,
+   1.213,
+   1.128,
+   0.989,
+   0.897,
+   0.933,
+   0.872,
+   0.73,
+   0.633,
+   0.378,
+   0.116,
+   -0.075,
+   -0.218,
+   -0.378,
+   -0.741,
+   -0.984,
+   -1.218,
+   -1.372,
+   -1.308,
+   -1.193,
+   -1.019,
+   -0.851,
+   -0.656,
+   -0.223,
+   0.157,
+   0.593,
+   0.971,
+   1.242,
+   1.415,
+   1.544,
+   1.711,
+   1.925
+  ],
+  "chapter_marks": [],
+  "method": "VADER word sentiment on each page's word counts (no text), 100 equal slices, smoothed, z-scored"
+ },
+ "cast": {
+  "nodes": [
+   {
+    "id": "Fillmore",
+    "mentions": 91,
+    "first_chapter": 1,
+    "by_chapter": [
+     1,
+     0,
+     0,
+     0,
+     0,
+     0,
+     23,
+     30,
+     8,
+     29
+    ]
+   },
+   {
+    "id": "Paris",
+    "mentions": 83,
+    "first_chapter": 1,
+    "by_chapter": [
+     20,
+     5,
+     11,
+     0,
+     2,
+     24,
+     6,
+     7,
+     2,
+     6
+    ]
+   },
+   {
+    "id": "Carl",
+    "mentions": 64,
+    "first_chapter": 1,
+    "by_chapter": [
+     3,
+     18,
+     0,
+     21,
+     1,
+     4,
+     0,
+     2,
+     4,
+     11
+    ]
+   },
+   {
+    "id": "Van",
+    "mentions": 54,
+    "first_chapter": 1,
+    "by_chapter": [
+     3,
+     2,
+     0,
+     16,
+     26,
+     3,
+     0,
+     1,
+     0,
+     3
+    ]
+   },
+   {
+    "id": "Norden",
+    "mentions": 52,
+    "first_chapter": 1,
+    "by_chapter": [
+     2,
+     2,
+     0,
+     16,
+     26,
+     2,
+     0,
+     1,
+     0,
+     3
+    ]
+   },
+   {
+    "id": "Boris",
+    "mentions": 45,
+    "first_chapter": 1,
+    "by_chapter": [
+     26,
+     10,
+     0,
+     0,
+     1,
+     7,
+     0,
+     0,
+     1,
+     0
+    ]
+   },
+   {
+    "id": "Tania",
+    "mentions": 45,
+    "first_chapter": 1,
+    "by_chapter": [
+     21,
+     10,
+     0,
+     1,
+     0,
+     13,
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "id": "Rue",
+    "mentions": 45,
+    "first_chapter": 1,
+    "by_chapter": [
+     2,
+     8,
+     13,
+     0,
+     3,
+     9,
+     5,
+     0,
+     3,
+     2
+    ]
+   },
+   {
+    "id": "America",
+    "mentions": 37,
+    "first_chapter": 1,
+    "by_chapter": [
+     4,
+     2,
+     7,
+     1,
+     3,
+     5,
+     4,
+     5,
+     0,
+     6
+    ]
+   },
+   {
+    "id": "Ginette",
+    "mentions": 35,
+    "first_chapter": 10,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     35
+    ]
+   },
+   {
+    "id": "Collins",
+    "mentions": 30,
+    "first_chapter": 7,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     30,
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "id": "Sylvester",
+    "mentions": 26,
+    "first_chapter": 1,
+    "by_chapter": [
+     11,
+     12,
+     0,
+     0,
+     0,
+     3,
+     0,
+     0,
+     0,
+     0
+    ]
+   }
+  ],
+  "edges": [
+   {
+    "a": "Norden",
+    "b": "Van",
+    "w": 33
+   },
+   {
+    "a": "Fillmore",
+    "b": "Paris",
+    "w": 13
+   },
+   {
+    "a": "Paris",
+    "b": "Rue",
+    "w": 13
+   },
+   {
+    "a": "America",
+    "b": "Paris",
+    "w": 12
+   },
+   {
+    "a": "Carl",
+    "b": "Van",
+    "w": 10
+   },
+   {
+    "a": "Carl",
+    "b": "Norden",
+    "w": 10
+   },
+   {
+    "a": "Collins",
+    "b": "Fillmore",
+    "w": 10
+   },
+   {
+    "a": "Sylvester",
+    "b": "Tania",
+    "w": 9
+   },
+   {
+    "a": "Boris",
+    "b": "Tania",
+    "w": 8
+   },
+   {
+    "a": "Boris",
+    "b": "Sylvester",
+    "w": 8
+   },
+   {
+    "a": "America",
+    "b": "Fillmore",
+    "w": 7
+   },
+   {
+    "a": "Carl",
+    "b": "Paris",
+    "w": 6
+   },
+   {
+    "a": "Carl",
+    "b": "Tania",
+    "w": 6
+   },
+   {
+    "a": "Fillmore",
+    "b": "Ginette",
+    "w": 6
+   },
+   {
+    "a": "Boris",
+    "b": "Paris",
+    "w": 5
+   },
+   {
+    "a": "Carl",
+    "b": "Fillmore",
+    "w": 5
+   },
+   {
+    "a": "Paris",
+    "b": "Van",
+    "w": 4
+   },
+   {
+    "a": "Paris",
+    "b": "Tania",
+    "w": 4
+   },
+   {
+    "a": "Paris",
+    "b": "Sylvester",
+    "w": 4
+   },
+   {
+    "a": "Carl",
+    "b": "Sylvester",
+    "w": 4
+   },
+   {
+    "a": "Tania",
+    "b": "Van",
+    "w": 4
+   },
+   {
+    "a": "Norden",
+    "b": "Tania",
+    "w": 4
+   },
+   {
+    "a": "America",
+    "b": "Rue",
+    "w": 4
+   },
+   {
+    "a": "Collins",
+    "b": "Paris",
+    "w": 4
+   },
+   {
+    "a": "Fillmore",
+    "b": "Van",
+    "w": 3
+   },
+   {
+    "a": "Fillmore",
+    "b": "Norden",
+    "w": 3
+   },
+   {
+    "a": "Norden",
+    "b": "Paris",
+    "w": 3
+   },
+   {
+    "a": "Boris",
+    "b": "Carl",
+    "w": 3
+   },
+   {
+    "a": "America",
+    "b": "Carl",
+    "w": 3
+   },
+   {
+    "a": "America",
+    "b": "Van",
+    "w": 3
+   },
+   {
+    "a": "Sylvester",
+    "b": "Van",
+    "w": 3
+   },
+   {
+    "a": "America",
+    "b": "Norden",
+    "w": 3
+   },
+   {
+    "a": "Norden",
+    "b": "Sylvester",
+    "w": 3
+   },
+   {
+    "a": "America",
+    "b": "Boris",
+    "w": 3
+   },
+   {
+    "a": "America",
+    "b": "Tania",
+    "w": 3
+   },
+   {
+    "a": "America",
+    "b": "Sylvester",
+    "w": 3
+   },
+   {
+    "a": "Boris",
+    "b": "Rue",
+    "w": 3
+   },
+   {
+    "a": "Fillmore",
+    "b": "Rue",
+    "w": 3
+   },
+   {
+    "a": "Ginette",
+    "b": "Paris",
+    "w": 3
+   }
+  ],
+  "slices": 10,
+  "method": "The most-named proper nouns in HathiTrust's per-page word counts (can include places). Two are linked when named on the same page 3+ times. Columns are tenths of the book."
+ }
+}

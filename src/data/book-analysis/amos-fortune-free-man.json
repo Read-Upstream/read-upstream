@@ -1,0 +1,726 @@
+{
+ "slug": "amos-fortune-free-man",
+ "source": {
+  "name": "HathiTrust",
+  "id": "uc1.b3372490",
+  "title": "Amos Fortune, free man.",
+  "url": "https://babel.hathitrust.org/cgi/pt?id=uc1.b3372490",
+  "edition": "1950"
+ },
+ "method": "word-counts",
+ "auto": true,
+ "role": "page",
+ "label": null,
+ "words": 33763,
+ "sentences": 2019,
+ "pages": 185,
+ "hours_silent": 2.3,
+ "hours_aloud": 3.8,
+ "difficulty": {
+  "fk_grade": 6.1,
+  "words_per_sentence": 16.7,
+  "median_sentence": null,
+  "long_sentence_share": null,
+  "syllables_per_word": 1.28
+ },
+ "dialogue_share": null,
+ "generated": "2026-12-10",
+ "vocabulary": {
+  "unique_words": 3878,
+  "ttr_1000": 0.4,
+  "rare_share": 0.0248,
+  "distinctive": [
+   {
+    "w": "vendue",
+    "n": 8
+   },
+   {
+    "w": "auctioneer",
+    "n": 22
+   },
+   {
+    "w": "hearth",
+    "n": 10
+   },
+   {
+    "w": "canoes",
+    "n": 8
+   },
+   {
+    "w": "tanner",
+    "n": 27
+   },
+   {
+    "w": "tanning",
+    "n": 13
+   },
+   {
+    "w": "kettle",
+    "n": 22
+   },
+   {
+    "w": "loom",
+    "n": 13
+   },
+   {
+    "w": "captives",
+    "n": 8
+   },
+   {
+    "w": "bowed",
+    "n": 10
+   },
+   {
+    "w": "nodded",
+    "n": 12
+   },
+   {
+    "w": "lash",
+    "n": 9
+   },
+   {
+    "w": "hides",
+    "n": 17
+   },
+   {
+    "w": "wharf",
+    "n": 10
+   },
+   {
+    "w": "smiled",
+    "n": 23
+   },
+   {
+    "w": "constable",
+    "n": 16
+   },
+   {
+    "w": "canoe",
+    "n": 8
+   },
+   {
+    "w": "pits",
+    "n": 13
+   },
+   {
+    "w": "prayed",
+    "n": 11
+   },
+   {
+    "w": "apprentice",
+    "n": 11
+   },
+   {
+    "w": "brook",
+    "n": 11
+   },
+   {
+    "w": "slave",
+    "n": 33
+   },
+   {
+    "w": "cart",
+    "n": 15
+   },
+   {
+    "w": "leather",
+    "n": 35
+   }
+  ],
+  "words_to_know": [
+   {
+    "w": "auctioneer",
+    "n": 22
+   },
+   {
+    "w": "hearth",
+    "n": 10
+   },
+   {
+    "w": "captives",
+    "n": 8
+   },
+   {
+    "w": "canoes",
+    "n": 8
+   },
+   {
+    "w": "tannery",
+    "n": 7
+   },
+   {
+    "w": "flutes",
+    "n": 7
+   },
+   {
+    "w": "exclaimed",
+    "n": 7
+   },
+   {
+    "w": "chariot",
+    "n": 7
+   },
+   {
+    "w": "reverence",
+    "n": 6
+   },
+   {
+    "w": "longed",
+    "n": 6
+   },
+   {
+    "w": "slaver",
+    "n": 5
+   },
+   {
+    "w": "uttered",
+    "n": 4
+   },
+   {
+    "w": "slavers",
+    "n": 4
+   },
+   {
+    "w": "sighed",
+    "n": 4
+   },
+   {
+    "w": "shillings",
+    "n": 4
+   },
+   {
+    "w": "shackles",
+    "n": 4
+   },
+   {
+    "w": "servitude",
+    "n": 4
+   },
+   {
+    "w": "muskets",
+    "n": 4
+   },
+   {
+    "w": "manhood",
+    "n": 4
+   },
+   {
+    "w": "indenture",
+    "n": 4
+   },
+   {
+    "w": "gestured",
+    "n": 4
+   },
+   {
+    "w": "crock",
+    "n": 4
+   },
+   {
+    "w": "cobbler",
+    "n": 4
+   },
+   {
+    "w": "breeches",
+    "n": 4
+   },
+   {
+    "w": "tribesmen",
+    "n": 3
+   },
+   {
+    "w": "townspeople",
+    "n": 3
+   },
+   {
+    "w": "taverns",
+    "n": 3
+   },
+   {
+    "w": "tannin",
+    "n": 3
+   },
+   {
+    "w": "tanned",
+    "n": 3
+   },
+   {
+    "w": "stalwart",
+    "n": 3
+   }
+  ]
+ },
+ "arc": {
+  "points": [
+   -0.805,
+   -0.894,
+   -1.008,
+   -1.069,
+   -1.201,
+   -1.424,
+   -1.612,
+   -1.694,
+   -1.87,
+   -1.963,
+   -2.07,
+   -2.095,
+   -2.147,
+   -2.068,
+   -1.947,
+   -1.76,
+   -1.598,
+   -1.369,
+   -1.187,
+   -0.877,
+   -0.586,
+   -0.303,
+   -0.067,
+   0.109,
+   0.25,
+   0.345,
+   0.461,
+   0.603,
+   0.642,
+   0.663,
+   0.699,
+   0.739,
+   0.802,
+   0.797,
+   0.817,
+   0.797,
+   0.758,
+   0.748,
+   0.703,
+   0.661,
+   0.633,
+   0.661,
+   0.745,
+   0.854,
+   0.964,
+   1.048,
+   1.106,
+   1.191,
+   1.316,
+   1.411,
+   1.435,
+   1.466,
+   1.464,
+   1.467,
+   1.5,
+   1.508,
+   1.501,
+   1.431,
+   1.377,
+   1.284,
+   1.142,
+   0.995,
+   0.798,
+   0.542,
+   0.327,
+   0.137,
+   -0.055,
+   -0.291,
+   -0.431,
+   -0.511,
+   -0.565,
+   -0.532,
+   -0.439,
+   -0.336,
+   -0.275,
+   -0.242,
+   -0.169,
+   -0.176,
+   -0.24,
+   -0.316,
+   -0.445,
+   -0.596,
+   -0.77,
+   -0.866,
+   -0.813,
+   -0.709,
+   -0.571,
+   -0.444,
+   -0.329,
+   -0.194,
+   -0.012,
+   0.196,
+   0.369,
+   0.386,
+   0.332,
+   0.304,
+   0.323,
+   0.359,
+   0.396,
+   0.38
+  ],
+  "chapter_marks": [],
+  "method": "VADER word sentiment on each page's word counts (no text), 100 equal slices, smoothed, z-scored"
+ },
+ "cast": {
+  "nodes": [
+   {
+    "id": "Amos",
+    "mentions": 425,
+    "first_chapter": 1,
+    "by_chapter": [
+     5,
+     7,
+     55,
+     61,
+     55,
+     55,
+     50,
+     41,
+     46,
+     50
+    ]
+   },
+   {
+    "id": "Violet",
+    "mentions": 122,
+    "first_chapter": 5,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     0,
+     10,
+     25,
+     16,
+     32,
+     24,
+     15
+    ]
+   },
+   {
+    "id": "Celyndia",
+    "mentions": 66,
+    "first_chapter": 5,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     0,
+     7,
+     18,
+     12,
+     8,
+     17,
+     4
+    ]
+   },
+   {
+    "id": "Richardson",
+    "mentions": 40,
+    "first_chapter": 3,
+    "by_chapter": [
+     0,
+     0,
+     14,
+     24,
+     0,
+     2,
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "id": "Polly",
+    "mentions": 27,
+    "first_chapter": 7,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     2,
+     0,
+     24,
+     1
+    ]
+   },
+   {
+    "id": "Jaffrey",
+    "mentions": 26,
+    "first_chapter": 1,
+    "by_chapter": [
+     4,
+     0,
+     0,
+     0,
+     2,
+     4,
+     6,
+     1,
+     4,
+     5
+    ]
+   },
+   {
+    "id": "Lois",
+    "mentions": 26,
+    "first_chapter": 7,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     7,
+     11,
+     8,
+     0
+    ]
+   },
+   {
+    "id": "Burdoo",
+    "mentions": 22,
+    "first_chapter": 7,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     6,
+     4,
+     10,
+     2
+    ]
+   },
+   {
+    "id": "Caleb",
+    "mentions": 21,
+    "first_chapter": 2,
+    "by_chapter": [
+     0,
+     10,
+     11,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "id": "Woburn",
+    "mentions": 20,
+    "first_chapter": 1,
+    "by_chapter": [
+     1,
+     0,
+     3,
+     3,
+     5,
+     3,
+     4,
+     0,
+     0,
+     1
+    ]
+   },
+   {
+    "id": "Lydia",
+    "mentions": 18,
+    "first_chapter": 4,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     2,
+     12,
+     0,
+     0,
+     1,
+     1,
+     2
+    ]
+   },
+   {
+    "id": "Copeland",
+    "mentions": 17,
+    "first_chapter": 2,
+    "by_chapter": [
+     0,
+     2,
+     15,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   }
+  ],
+  "edges": [
+   {
+    "a": "Amos",
+    "b": "Violet",
+    "w": 61
+   },
+   {
+    "a": "Amos",
+    "b": "Celyndia",
+    "w": 39
+   },
+   {
+    "a": "Celyndia",
+    "b": "Violet",
+    "w": 39
+   },
+   {
+    "a": "Amos",
+    "b": "Jaffrey",
+    "w": 20
+   },
+   {
+    "a": "Amos",
+    "b": "Woburn",
+    "w": 17
+   },
+   {
+    "a": "Amos",
+    "b": "Burdoo",
+    "w": 17
+   },
+   {
+    "a": "Amos",
+    "b": "Richardson",
+    "w": 16
+   },
+   {
+    "a": "Amos",
+    "b": "Lois",
+    "w": 14
+   },
+   {
+    "a": "Lois",
+    "b": "Violet",
+    "w": 12
+   },
+   {
+    "a": "Amos",
+    "b": "Polly",
+    "w": 12
+   },
+   {
+    "a": "Amos",
+    "b": "Lydia",
+    "w": 11
+   },
+   {
+    "a": "Burdoo",
+    "b": "Violet",
+    "w": 11
+   },
+   {
+    "a": "Burdoo",
+    "b": "Lois",
+    "w": 11
+   },
+   {
+    "a": "Amos",
+    "b": "Copeland",
+    "w": 10
+   },
+   {
+    "a": "Polly",
+    "b": "Violet",
+    "w": 10
+   },
+   {
+    "a": "Jaffrey",
+    "b": "Violet",
+    "w": 9
+   },
+   {
+    "a": "Amos",
+    "b": "Caleb",
+    "w": 8
+   },
+   {
+    "a": "Caleb",
+    "b": "Copeland",
+    "w": 8
+   },
+   {
+    "a": "Celyndia",
+    "b": "Lois",
+    "w": 8
+   },
+   {
+    "a": "Burdoo",
+    "b": "Celyndia",
+    "w": 7
+   },
+   {
+    "a": "Celyndia",
+    "b": "Polly",
+    "w": 7
+   },
+   {
+    "a": "Jaffrey",
+    "b": "Woburn",
+    "w": 6
+   },
+   {
+    "a": "Violet",
+    "b": "Woburn",
+    "w": 6
+   },
+   {
+    "a": "Richardson",
+    "b": "Woburn",
+    "w": 5
+   },
+   {
+    "a": "Celyndia",
+    "b": "Woburn",
+    "w": 5
+   },
+   {
+    "a": "Celyndia",
+    "b": "Jaffrey",
+    "w": 5
+   },
+   {
+    "a": "Burdoo",
+    "b": "Jaffrey",
+    "w": 5
+   },
+   {
+    "a": "Burdoo",
+    "b": "Polly",
+    "w": 5
+   },
+   {
+    "a": "Lydia",
+    "b": "Violet",
+    "w": 4
+   },
+   {
+    "a": "Lois",
+    "b": "Polly",
+    "w": 4
+   },
+   {
+    "a": "Celyndia",
+    "b": "Lydia",
+    "w": 3
+   }
+  ],
+  "slices": 10,
+  "method": "The most-named proper nouns in HathiTrust's per-page word counts (can include places). Two are linked when named on the same page 3+ times. Columns are tenths of the book."
+ }
+}

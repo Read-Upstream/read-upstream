@@ -1,0 +1,766 @@
+{
+ "slug": "on-becoming-a-person",
+ "source": {
+  "name": "HathiTrust",
+  "id": "mdp.39015000882731",
+  "title": "On becoming a person ; a therapist's view of psychotherapy.",
+  "url": "https://babel.hathitrust.org/cgi/pt?id=mdp.39015000882731",
+  "edition": "1961"
+ },
+ "method": "word-counts",
+ "auto": true,
+ "role": "page",
+ "label": null,
+ "words": 140444,
+ "sentences": 7511,
+ "pages": 427,
+ "hours_silent": 9.4,
+ "hours_aloud": 15.6,
+ "difficulty": {
+  "fk_grade": 10.0,
+  "words_per_sentence": 18.7,
+  "median_sentence": null,
+  "long_sentence_share": null,
+  "syllables_per_word": 1.55
+ },
+ "dialogue_share": null,
+ "generated": "2026-12-10",
+ "vocabulary": {
+  "unique_words": 7949,
+  "ttr_1000": 0.383,
+  "rare_share": 0.0175,
+  "distinctive": [
+   {
+    "w": "concomitants",
+    "n": 10
+   },
+   {
+    "w": "organismic",
+    "n": 23
+   },
+   {
+    "w": "empathically",
+    "n": 11
+   },
+   {
+    "w": "incongruence",
+    "n": 18
+   },
+   {
+    "w": "fixity",
+    "n": 13
+   },
+   {
+    "w": "diagnostician",
+    "n": 11
+   },
+   {
+    "w": "congruence",
+    "n": 48
+   },
+   {
+    "w": "learnings",
+    "n": 36
+   },
+   {
+    "w": "actualizing",
+    "n": 8
+   },
+   {
+    "w": "defensiveness",
+    "n": 30
+   },
+   {
+    "w": "psychotherapy",
+    "n": 205
+   },
+   {
+    "w": "psychotherapeutic",
+    "n": 11
+   },
+   {
+    "w": "potentialities",
+    "n": 13
+   },
+   {
+    "w": "attitudinal",
+    "n": 10
+   },
+   {
+    "w": "endeavored",
+    "n": 19
+   },
+   {
+    "w": "operant",
+    "n": 9
+   },
+   {
+    "w": "referent",
+    "n": 12
+   },
+   {
+    "w": "subjectively",
+    "n": 26
+   },
+   {
+    "w": "evaluative",
+    "n": 11
+   },
+   {
+    "w": "empathic",
+    "n": 20
+   },
+   {
+    "w": "endeavoring",
+    "n": 10
+   },
+   {
+    "w": "congruent",
+    "n": 24
+   },
+   {
+    "w": "genuineness",
+    "n": 8
+   },
+   {
+    "w": "sensitively",
+    "n": 9
+   }
+  ],
+  "words_to_know": [
+   {
+    "w": "psychotherapy",
+    "n": 205
+   },
+   {
+    "w": "congruence",
+    "n": 48
+   },
+   {
+    "w": "hypotheses",
+    "n": 40
+   },
+   {
+    "w": "learnings",
+    "n": 36
+   },
+   {
+    "w": "defensiveness",
+    "n": 30
+   },
+   {
+    "w": "constructs",
+    "n": 27
+   },
+   {
+    "w": "subjectively",
+    "n": 26
+   },
+   {
+    "w": "congruent",
+    "n": 24
+   },
+   {
+    "w": "locus",
+    "n": 23
+   },
+   {
+    "w": "empathic",
+    "n": 20
+   },
+   {
+    "w": "endeavored",
+    "n": 19
+   },
+   {
+    "w": "impulses",
+    "n": 17
+   },
+   {
+    "w": "followup",
+    "n": 17
+   },
+   {
+    "w": "perceives",
+    "n": 16
+   },
+   {
+    "w": "objectively",
+    "n": 16
+   },
+   {
+    "w": "formulate",
+    "n": 16
+   },
+   {
+    "w": "formulations",
+    "n": 15
+   },
+   {
+    "w": "neurotic",
+    "n": 14
+   },
+   {
+    "w": "experiential",
+    "n": 14
+   },
+   {
+    "w": "creatively",
+    "n": 14
+   },
+   {
+    "w": "rigidity",
+    "n": 13
+   },
+   {
+    "w": "potentialities",
+    "n": 13
+   },
+   {
+    "w": "conformity",
+    "n": 13
+   },
+   {
+    "w": "socialized",
+    "n": 12
+   },
+   {
+    "w": "referent",
+    "n": 12
+   },
+   {
+    "w": "loosening",
+    "n": 12
+   },
+   {
+    "w": "impersonal",
+    "n": 12
+   },
+   {
+    "w": "immediacy",
+    "n": 12
+   },
+   {
+    "w": "visceral",
+    "n": 11
+   },
+   {
+    "w": "psychotherapeutic",
+    "n": 11
+   }
+  ]
+ },
+ "arc": {
+  "points": [
+   -0.107,
+   -0.111,
+   -0.086,
+   -0.028,
+   0.087,
+   0.273,
+   0.456,
+   0.655,
+   0.883,
+   1.028,
+   1.196,
+   1.308,
+   1.38,
+   1.36,
+   1.319,
+   1.191,
+   0.916,
+   0.599,
+   0.429,
+   0.188,
+   -0.095,
+   -0.455,
+   -0.851,
+   -1.281,
+   -1.542,
+   -1.716,
+   -1.87,
+   -2.151,
+   -2.343,
+   -2.383,
+   -2.29,
+   -2.104,
+   -1.94,
+   -1.871,
+   -1.71,
+   -1.513,
+   -1.23,
+   -0.919,
+   -0.706,
+   -0.534,
+   -0.367,
+   -0.092,
+   0.135,
+   0.294,
+   0.421,
+   0.576,
+   0.611,
+   0.633,
+   0.696,
+   0.691,
+   0.588,
+   0.605,
+   0.599,
+   0.627,
+   0.515,
+   0.532,
+   0.645,
+   0.703,
+   0.812,
+   0.894,
+   0.877,
+   0.867,
+   0.84,
+   0.963,
+   1.006,
+   0.934,
+   0.825,
+   0.686,
+   0.642,
+   0.562,
+   0.467,
+   0.334,
+   0.135,
+   -0.117,
+   -0.32,
+   -0.538,
+   -0.71,
+   -0.928,
+   -1.011,
+   -0.989,
+   -0.973,
+   -0.98,
+   -0.901,
+   -0.841,
+   -0.701,
+   -0.631,
+   -0.513,
+   -0.406,
+   -0.349,
+   -0.216,
+   -0.092,
+   0.034,
+   0.266,
+   0.515,
+   0.863,
+   1.12,
+   1.244,
+   1.368,
+   1.464,
+   1.654
+  ],
+  "chapter_marks": [],
+  "method": "VADER word sentiment on each page's word counts (no text), 100 equal slices, smoothed, z-scored"
+ },
+ "cast": {
+  "nodes": [
+   {
+    "id": "Rogers",
+    "mentions": 78,
+    "first_chapter": 1,
+    "by_chapter": [
+     1,
+     3,
+     1,
+     1,
+     2,
+     5,
+     6,
+     36,
+     2,
+     21
+    ]
+   },
+   {
+    "id": "York",
+    "mentions": 54,
+    "first_chapter": 1,
+    "by_chapter": [
+     1,
+     1,
+     1,
+     1,
+     2,
+     4,
+     3,
+     2,
+     1,
+     38
+    ]
+   },
+   {
+    "id": "Chicago",
+    "mentions": 40,
+    "first_chapter": 1,
+    "by_chapter": [
+     1,
+     5,
+     1,
+     0,
+     3,
+     7,
+     8,
+     3,
+     0,
+     12
+    ]
+   },
+   {
+    "id": "Press",
+    "mentions": 39,
+    "first_chapter": 2,
+    "by_chapter": [
+     0,
+     3,
+     0,
+     0,
+     5,
+     3,
+     4,
+     1,
+     1,
+     22
+    ]
+   },
+   {
+    "id": "Skinner",
+    "mentions": 33,
+    "first_chapter": 2,
+    "by_chapter": [
+     0,
+     2,
+     0,
+     0,
+     0,
+     2,
+     0,
+     2,
+     3,
+     24
+    ]
+   },
+   {
+    "id": "Amer",
+    "mentions": 28,
+    "first_chapter": 2,
+    "by_chapter": [
+     0,
+     3,
+     0,
+     0,
+     0,
+     0,
+     1,
+     1,
+     0,
+     23
+    ]
+   },
+   {
+    "id": "Smith",
+    "mentions": 24,
+    "first_chapter": 9,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     21,
+     3
+    ]
+   },
+   {
+    "id": "Jones",
+    "mentions": 20,
+    "first_chapter": 9,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     20,
+     0
+    ]
+   },
+   {
+    "id": "Dymond",
+    "mentions": 17,
+    "first_chapter": 2,
+    "by_chapter": [
+     0,
+     1,
+     0,
+     0,
+     0,
+     2,
+     4,
+     1,
+     0,
+     9
+    ]
+   },
+   {
+    "id": "Carl",
+    "mentions": 15,
+    "first_chapter": 1,
+    "by_chapter": [
+     1,
+     0,
+     0,
+     0,
+     0,
+     1,
+     0,
+     2,
+     2,
+     9
+    ]
+   },
+   {
+    "id": "Boston",
+    "mentions": 15,
+    "first_chapter": 3,
+    "by_chapter": [
+     0,
+     0,
+     1,
+     0,
+     0,
+     4,
+     0,
+     1,
+     0,
+     9
+    ]
+   },
+   {
+    "id": "Mifflin",
+    "mentions": 15,
+    "first_chapter": 3,
+    "by_chapter": [
+     0,
+     0,
+     1,
+     0,
+     0,
+     4,
+     0,
+     1,
+     0,
+     9
+    ]
+   }
+  ],
+  "edges": [
+   {
+    "a": "Press",
+    "b": "York",
+    "w": 14
+   },
+   {
+    "a": "Amer",
+    "b": "York",
+    "w": 14
+   },
+   {
+    "a": "Rogers",
+    "b": "York",
+    "w": 13
+   },
+   {
+    "a": "Chicago",
+    "b": "Rogers",
+    "w": 12
+   },
+   {
+    "a": "Chicago",
+    "b": "Press",
+    "w": 12
+   },
+   {
+    "a": "Press",
+    "b": "Rogers",
+    "w": 11
+   },
+   {
+    "a": "Amer",
+    "b": "Press",
+    "w": 11
+   },
+   {
+    "a": "Chicago",
+    "b": "York",
+    "w": 10
+   },
+   {
+    "a": "Dymond",
+    "b": "Rogers",
+    "w": 10
+   },
+   {
+    "a": "Chicago",
+    "b": "Dymond",
+    "w": 10
+   },
+   {
+    "a": "Boston",
+    "b": "York",
+    "w": 10
+   },
+   {
+    "a": "Mifflin",
+    "b": "York",
+    "w": 10
+   },
+   {
+    "a": "Boston",
+    "b": "Mifflin",
+    "w": 10
+   },
+   {
+    "a": "Dymond",
+    "b": "Press",
+    "w": 9
+   },
+   {
+    "a": "Carl",
+    "b": "Rogers",
+    "w": 7
+   },
+   {
+    "a": "Amer",
+    "b": "Chicago",
+    "w": 7
+   },
+   {
+    "a": "Amer",
+    "b": "Boston",
+    "w": 7
+   },
+   {
+    "a": "Amer",
+    "b": "Mifflin",
+    "w": 7
+   },
+   {
+    "a": "Amer",
+    "b": "Rogers",
+    "w": 6
+   },
+   {
+    "a": "Boston",
+    "b": "Rogers",
+    "w": 6
+   },
+   {
+    "a": "Mifflin",
+    "b": "Rogers",
+    "w": 6
+   },
+   {
+    "a": "Dymond",
+    "b": "York",
+    "w": 6
+   },
+   {
+    "a": "Boston",
+    "b": "Chicago",
+    "w": 6
+   },
+   {
+    "a": "Chicago",
+    "b": "Mifflin",
+    "w": 6
+   },
+   {
+    "a": "Boston",
+    "b": "Press",
+    "w": 6
+   },
+   {
+    "a": "Mifflin",
+    "b": "Press",
+    "w": 6
+   },
+   {
+    "a": "Amer",
+    "b": "Dymond",
+    "w": 5
+   },
+   {
+    "a": "Boston",
+    "b": "Dymond",
+    "w": 4
+   },
+   {
+    "a": "Dymond",
+    "b": "Mifflin",
+    "w": 4
+   },
+   {
+    "a": "Rogers",
+    "b": "Skinner",
+    "w": 4
+   },
+   {
+    "a": "Chicago",
+    "b": "Skinner",
+    "w": 4
+   },
+   {
+    "a": "Press",
+    "b": "Skinner",
+    "w": 4
+   },
+   {
+    "a": "Skinner",
+    "b": "York",
+    "w": 4
+   },
+   {
+    "a": "Carl",
+    "b": "York",
+    "w": 3
+   },
+   {
+    "a": "Dymond",
+    "b": "Skinner",
+    "w": 3
+   },
+   {
+    "a": "Jones",
+    "b": "Smith",
+    "w": 3
+   },
+   {
+    "a": "Amer",
+    "b": "Skinner",
+    "w": 3
+   },
+   {
+    "a": "Boston",
+    "b": "Skinner",
+    "w": 3
+   },
+   {
+    "a": "Mifflin",
+    "b": "Skinner",
+    "w": 3
+   }
+  ],
+  "slices": 10,
+  "method": "The most-named proper nouns in HathiTrust's per-page word counts (can include places). Two are linked when named on the same page 3+ times. Columns are tenths of the book."
+ }
+}

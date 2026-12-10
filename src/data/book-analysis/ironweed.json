@@ -1,0 +1,766 @@
+{
+ "slug": "ironweed",
+ "source": {
+  "name": "HathiTrust",
+  "id": "mdp.39015046481936",
+  "title": "Ironweed : a novel /",
+  "url": "https://babel.hathitrust.org/cgi/pt?id=mdp.39015046481936",
+  "edition": "1983"
+ },
+ "method": "word-counts",
+ "auto": true,
+ "role": "page",
+ "label": null,
+ "words": 69305,
+ "sentences": 5904,
+ "pages": 244,
+ "hours_silent": 4.6,
+ "hours_aloud": 7.7,
+ "difficulty": {
+  "fk_grade": 4.3,
+  "words_per_sentence": 11.7,
+  "median_sentence": null,
+  "long_sentence_share": null,
+  "syllables_per_word": 1.3
+ },
+ "dialogue_share": null,
+ "generated": "2026-12-10",
+ "vocabulary": {
+  "unique_words": 7305,
+  "ttr_1000": 0.414,
+  "rare_share": 0.033,
+  "distinctive": [
+   {
+    "w": "somewheres",
+    "n": 10
+   },
+   {
+    "w": "outa",
+    "n": 20
+   },
+   {
+    "w": "oughta",
+    "n": 14
+   },
+   {
+    "w": "runt",
+    "n": 8
+   },
+   {
+    "w": "anyplace",
+    "n": 8
+   },
+   {
+    "w": "bums",
+    "n": 31
+   },
+   {
+    "w": "scab",
+    "n": 8
+   },
+   {
+    "w": "weeds",
+    "n": 31
+   },
+   {
+    "w": "kimono",
+    "n": 8
+   },
+   {
+    "w": "mornin",
+    "n": 9
+   },
+   {
+    "w": "someplace",
+    "n": 10
+   },
+   {
+    "w": "fella",
+    "n": 22
+   },
+   {
+    "w": "nothin",
+    "n": 34
+   },
+   {
+    "w": "trolley",
+    "n": 19
+   },
+   {
+    "w": "runnin",
+    "n": 8
+   },
+   {
+    "w": "wagon",
+    "n": 42
+   },
+   {
+    "w": "livin",
+    "n": 8
+   },
+   {
+    "w": "nodded",
+    "n": 13
+   },
+   {
+    "w": "goddamn",
+    "n": 48
+   },
+   {
+    "w": "workin",
+    "n": 8
+   },
+   {
+    "w": "glove",
+    "n": 24
+   },
+   {
+    "w": "preacher",
+    "n": 20
+   },
+   {
+    "w": "gettin",
+    "n": 21
+   },
+   {
+    "w": "raider",
+    "n": 8
+   }
+  ],
+  "words_to_know": [
+   {
+    "w": "oughta",
+    "n": 14
+   },
+   {
+    "w": "someplace",
+    "n": 10
+   },
+   {
+    "w": "mornin",
+    "n": 9
+   },
+   {
+    "w": "workin",
+    "n": 8
+   },
+   {
+    "w": "runnin",
+    "n": 8
+   },
+   {
+    "w": "livin",
+    "n": 8
+   },
+   {
+    "w": "kimono",
+    "n": 8
+   },
+   {
+    "w": "anyplace",
+    "n": 8
+   },
+   {
+    "w": "phonograph",
+    "n": 7
+   },
+   {
+    "w": "movin",
+    "n": 7
+   },
+   {
+    "w": "frivolous",
+    "n": 7
+   },
+   {
+    "w": "barman",
+    "n": 7
+   },
+   {
+    "w": "willfully",
+    "n": 6
+   },
+   {
+    "w": "scabs",
+    "n": 6
+   },
+   {
+    "w": "leaped",
+    "n": 6
+   },
+   {
+    "w": "goddamned",
+    "n": 6
+   },
+   {
+    "w": "drunks",
+    "n": 6
+   },
+   {
+    "w": "clippings",
+    "n": 6
+   },
+   {
+    "w": "boxcar",
+    "n": 6
+   },
+   {
+    "w": "bleachers",
+    "n": 6
+   },
+   {
+    "w": "twine",
+    "n": 5
+   },
+   {
+    "w": "swells",
+    "n": 5
+   },
+   {
+    "w": "straighten",
+    "n": 5
+   },
+   {
+    "w": "spooks",
+    "n": 5
+   },
+   {
+    "w": "singin",
+    "n": 5
+   },
+   {
+    "w": "shootin",
+    "n": 5
+   },
+   {
+    "w": "shacks",
+    "n": 5
+   },
+   {
+    "w": "rinsed",
+    "n": 5
+   },
+   {
+    "w": "ragged",
+    "n": 5
+   },
+   {
+    "w": "propped",
+    "n": 5
+   }
+  ]
+ },
+ "arc": {
+  "points": [
+   -1.388,
+   -1.474,
+   -1.505,
+   -1.566,
+   -1.572,
+   -1.579,
+   -1.652,
+   -1.709,
+   -1.762,
+   -1.717,
+   -1.583,
+   -1.453,
+   -1.222,
+   -0.991,
+   -0.693,
+   -0.286,
+   0.12,
+   0.58,
+   0.895,
+   1.098,
+   1.262,
+   1.339,
+   1.344,
+   1.262,
+   1.008,
+   0.685,
+   0.283,
+   -0.032,
+   -0.287,
+   -0.54,
+   -0.792,
+   -1.024,
+   -1.225,
+   -1.303,
+   -1.338,
+   -1.357,
+   -1.376,
+   -1.318,
+   -1.164,
+   -0.95,
+   -0.707,
+   -0.427,
+   -0.187,
+   0.101,
+   0.445,
+   0.785,
+   1.033,
+   1.168,
+   1.311,
+   1.421,
+   1.47,
+   1.522,
+   1.541,
+   1.487,
+   1.371,
+   1.273,
+   1.198,
+   1.02,
+   0.874,
+   0.784,
+   0.706,
+   0.611,
+   0.561,
+   0.585,
+   0.611,
+   0.638,
+   0.75,
+   0.851,
+   0.87,
+   0.855,
+   0.848,
+   0.832,
+   0.836,
+   0.864,
+   0.883,
+   0.85,
+   0.767,
+   0.69,
+   0.614,
+   0.508,
+   0.417,
+   0.208,
+   -0.061,
+   -0.29,
+   -0.512,
+   -0.675,
+   -0.779,
+   -0.874,
+   -0.893,
+   -0.928,
+   -0.874,
+   -0.737,
+   -0.598,
+   -0.452,
+   -0.316,
+   -0.16,
+   -0.057,
+   0.018,
+   0.117,
+   0.219
+  ],
+  "chapter_marks": [],
+  "method": "VADER word sentiment on each page's word counts (no text), 100 equal slices, smoothed, z-scored"
+ },
+ "cast": {
+  "nodes": [
+   {
+    "id": "Francis",
+    "mentions": 980,
+    "first_chapter": 1,
+    "by_chapter": [
+     93,
+     104,
+     110,
+     120,
+     96,
+     38,
+     85,
+     95,
+     138,
+     101
+    ]
+   },
+   {
+    "id": "Helen",
+    "mentions": 340,
+    "first_chapter": 1,
+    "by_chapter": [
+     8,
+     22,
+     87,
+     41,
+     7,
+     124,
+     15,
+     2,
+     12,
+     22
+    ]
+   },
+   {
+    "id": "Rudy",
+    "mentions": 173,
+    "first_chapter": 1,
+    "by_chapter": [
+     38,
+     36,
+     7,
+     0,
+     0,
+     0,
+     0,
+     0,
+     48,
+     44
+    ]
+   },
+   {
+    "id": "Billy",
+    "mentions": 106,
+    "first_chapter": 1,
+    "by_chapter": [
+     6,
+     0,
+     4,
+     2,
+     6,
+     1,
+     15,
+     55,
+     10,
+     7
+    ]
+   },
+   {
+    "id": "Annie",
+    "mentions": 97,
+    "first_chapter": 3,
+    "by_chapter": [
+     0,
+     0,
+     3,
+     1,
+     0,
+     0,
+     15,
+     58,
+     12,
+     8
+    ]
+   },
+   {
+    "id": "Jack",
+    "mentions": 75,
+    "first_chapter": 2,
+    "by_chapter": [
+     0,
+     2,
+     26,
+     45,
+     0,
+     1,
+     0,
+     1,
+     0,
+     0
+    ]
+   },
+   {
+    "id": "Pee",
+    "mentions": 71,
+    "first_chapter": 2,
+    "by_chapter": [
+     0,
+     35,
+     27,
+     1,
+     1,
+     0,
+     0,
+     0,
+     7,
+     0
+    ]
+   },
+   {
+    "id": "Wee",
+    "mentions": 69,
+    "first_chapter": 2,
+    "by_chapter": [
+     0,
+     33,
+     27,
+     1,
+     1,
+     0,
+     0,
+     0,
+     7,
+     0
+    ]
+   },
+   {
+    "id": "Rosskam",
+    "mentions": 62,
+    "first_chapter": 2,
+    "by_chapter": [
+     0,
+     2,
+     0,
+     5,
+     22,
+     1,
+     32,
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "id": "Katrina",
+    "mentions": 53,
+    "first_chapter": 5,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     0,
+     44,
+     0,
+     5,
+     0,
+     3,
+     1
+    ]
+   },
+   {
+    "id": "Albany",
+    "mentions": 51,
+    "first_chapter": 1,
+    "by_chapter": [
+     14,
+     9,
+     1,
+     3,
+     4,
+     5,
+     4,
+     1,
+     7,
+     3
+    ]
+   },
+   {
+    "id": "Clara",
+    "mentions": 51,
+    "first_chapter": 2,
+    "by_chapter": [
+     0,
+     1,
+     16,
+     31,
+     0,
+     3,
+     0,
+     0,
+     0,
+     0
+    ]
+   }
+  ],
+  "edges": [
+   {
+    "a": "Francis",
+    "b": "Helen",
+    "w": 78
+   },
+   {
+    "a": "Francis",
+    "b": "Rudy",
+    "w": 65
+   },
+   {
+    "a": "Annie",
+    "b": "Francis",
+    "w": 40
+   },
+   {
+    "a": "Billy",
+    "b": "Francis",
+    "w": 36
+   },
+   {
+    "a": "Albany",
+    "b": "Francis",
+    "w": 29
+   },
+   {
+    "a": "Annie",
+    "b": "Billy",
+    "w": 25
+   },
+   {
+    "a": "Francis",
+    "b": "Pee",
+    "w": 23
+   },
+   {
+    "a": "Francis",
+    "b": "Wee",
+    "w": 23
+   },
+   {
+    "a": "Pee",
+    "b": "Wee",
+    "w": 23
+   },
+   {
+    "a": "Francis",
+    "b": "Katrina",
+    "w": 22
+   },
+   {
+    "a": "Helen",
+    "b": "Pee",
+    "w": 21
+   },
+   {
+    "a": "Helen",
+    "b": "Wee",
+    "w": 21
+   },
+   {
+    "a": "Francis",
+    "b": "Rosskam",
+    "w": 21
+   },
+   {
+    "a": "Francis",
+    "b": "Jack",
+    "w": 21
+   },
+   {
+    "a": "Helen",
+    "b": "Rudy",
+    "w": 19
+   },
+   {
+    "a": "Clara",
+    "b": "Francis",
+    "w": 17
+   },
+   {
+    "a": "Helen",
+    "b": "Jack",
+    "w": 17
+   },
+   {
+    "a": "Clara",
+    "b": "Helen",
+    "w": 16
+   },
+   {
+    "a": "Clara",
+    "b": "Jack",
+    "w": 15
+   },
+   {
+    "a": "Pee",
+    "b": "Rudy",
+    "w": 11
+   },
+   {
+    "a": "Rudy",
+    "b": "Wee",
+    "w": 11
+   },
+   {
+    "a": "Albany",
+    "b": "Rudy",
+    "w": 10
+   },
+   {
+    "a": "Albany",
+    "b": "Helen",
+    "w": 9
+   },
+   {
+    "a": "Albany",
+    "b": "Billy",
+    "w": 8
+   },
+   {
+    "a": "Billy",
+    "b": "Helen",
+    "w": 8
+   },
+   {
+    "a": "Albany",
+    "b": "Annie",
+    "w": 6
+   },
+   {
+    "a": "Annie",
+    "b": "Rudy",
+    "w": 5
+   },
+   {
+    "a": "Annie",
+    "b": "Helen",
+    "w": 5
+   },
+   {
+    "a": "Annie",
+    "b": "Katrina",
+    "w": 5
+   },
+   {
+    "a": "Billy",
+    "b": "Rudy",
+    "w": 4
+   },
+   {
+    "a": "Helen",
+    "b": "Rosskam",
+    "w": 4
+   },
+   {
+    "a": "Albany",
+    "b": "Rosskam",
+    "w": 4
+   },
+   {
+    "a": "Albany",
+    "b": "Katrina",
+    "w": 4
+   },
+   {
+    "a": "Helen",
+    "b": "Katrina",
+    "w": 4
+   },
+   {
+    "a": "Jack",
+    "b": "Pee",
+    "w": 3
+   },
+   {
+    "a": "Jack",
+    "b": "Wee",
+    "w": 3
+   },
+   {
+    "a": "Billy",
+    "b": "Rosskam",
+    "w": 3
+   },
+   {
+    "a": "Katrina",
+    "b": "Rosskam",
+    "w": 3
+   },
+   {
+    "a": "Annie",
+    "b": "Rosskam",
+    "w": 3
+   }
+  ],
+  "slices": 10,
+  "method": "The most-named proper nouns in HathiTrust's per-page word counts (can include places). Two are linked when named on the same page 3+ times. Columns are tenths of the book."
+ }
+}

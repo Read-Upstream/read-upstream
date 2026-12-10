@@ -1,0 +1,359 @@
+{
+ "slug": "the-old-man-and-the-sea",
+ "source": {
+  "name": "HathiTrust",
+  "id": "dul1.ark:/13960/t1sf7zd28",
+  "title": "The old man and the sea.",
+  "url": "https://babel.hathitrust.org/cgi/pt?id=dul1.ark:/13960/t1sf7zd28",
+  "edition": "1952"
+ },
+ "method": "word-counts",
+ "auto": true,
+ "role": "page",
+ "label": null,
+ "words": 26693,
+ "sentences": 2041,
+ "pages": 131,
+ "hours_silent": 1.8,
+ "hours_aloud": 3.0,
+ "difficulty": {
+  "fk_grade": 3.5,
+  "words_per_sentence": 13.1,
+  "median_sentence": null,
+  "long_sentence_share": null,
+  "syllables_per_word": 1.18
+ },
+ "dialogue_share": null,
+ "generated": "2026-12-10",
+ "vocabulary": {
+  "unique_words": 2546,
+  "ttr_1000": 0.343,
+  "rare_share": 0.0191,
+  "distinctive": [
+   {
+    "w": "skiff",
+    "n": 48
+   },
+   {
+    "w": "harpoon",
+    "n": 20
+   },
+   {
+    "w": "gaff",
+    "n": 11
+   },
+   {
+    "w": "baits",
+    "n": 9
+   },
+   {
+    "w": "sardines",
+    "n": 13
+   },
+   {
+    "w": "oars",
+    "n": 15
+   },
+   {
+    "w": "tiller",
+    "n": 12
+   },
+   {
+    "w": "aloud",
+    "n": 35
+   },
+   {
+    "w": "coils",
+    "n": 14
+   },
+   {
+    "w": "swam",
+    "n": 13
+   },
+   {
+    "w": "leaned",
+    "n": 15
+   },
+   {
+    "w": "dolphin",
+    "n": 27
+   },
+   {
+    "w": "circling",
+    "n": 11
+   },
+   {
+    "w": "mast",
+    "n": 17
+   },
+   {
+    "w": "jaws",
+    "n": 17
+   },
+   {
+    "w": "shack",
+    "n": 11
+   },
+   {
+    "w": "shark",
+    "n": 46
+   },
+   {
+    "w": "fishermen",
+    "n": 16
+   },
+   {
+    "w": "fish",
+    "n": 281
+   },
+   {
+    "w": "tuna",
+    "n": 15
+   },
+   {
+    "w": "swung",
+    "n": 10
+   },
+   {
+    "w": "fisherman",
+    "n": 9
+   },
+   {
+    "w": "rested",
+    "n": 10
+   },
+   {
+    "w": "bait",
+    "n": 17
+   }
+  ],
+  "words_to_know": [
+   {
+    "w": "skiff",
+    "n": 48
+   },
+   {
+    "w": "harpoon",
+    "n": 20
+   },
+   {
+    "w": "sardines",
+    "n": 13
+   },
+   {
+    "w": "tiller",
+    "n": 12
+   },
+   {
+    "w": "baits",
+    "n": 9
+   },
+   {
+    "w": "rowed",
+    "n": 7
+   },
+   {
+    "w": "fathoms",
+    "n": 7
+   },
+   {
+    "w": "cramped",
+    "n": 7
+   },
+   {
+    "w": "slant",
+    "n": 6
+   },
+   {
+    "w": "marlin",
+    "n": 6
+   },
+   {
+    "w": "cramp",
+    "n": 6
+   },
+   {
+    "w": "lashed",
+    "n": 5
+   },
+   {
+    "w": "coiled",
+    "n": 5
+   },
+   {
+    "w": "chewed",
+    "n": 5
+   },
+   {
+    "w": "braced",
+    "n": 5
+   },
+   {
+    "w": "shivering",
+    "n": 4
+   },
+   {
+    "w": "righted",
+    "n": 4
+   },
+   {
+    "w": "planking",
+    "n": 4
+   },
+   {
+    "w": "lurch",
+    "n": 4
+   },
+   {
+    "w": "lashing",
+    "n": 4
+   },
+   {
+    "w": "jerked",
+    "n": 4
+   },
+   {
+    "w": "gills",
+    "n": 4
+   },
+   {
+    "w": "filaments",
+    "n": 4
+   },
+   {
+    "w": "eastward",
+    "n": 4
+   },
+   {
+    "w": "clubbed",
+    "n": 4
+   },
+   {
+    "w": "bonito",
+    "n": 4
+   },
+   {
+    "w": "thwart",
+    "n": 3
+   },
+   {
+    "w": "steered",
+    "n": 3
+   },
+   {
+    "w": "slanting",
+    "n": 3
+   },
+   {
+    "w": "sheath",
+    "n": 3
+   }
+  ]
+ },
+ "arc": {
+  "points": [
+   -0.213,
+   -0.012,
+   0.164,
+   0.272,
+   0.363,
+   0.577,
+   0.897,
+   1.164,
+   1.395,
+   1.552,
+   1.612,
+   1.55,
+   1.54,
+   1.482,
+   1.348,
+   1.104,
+   0.862,
+   0.663,
+   0.439,
+   0.296,
+   0.345,
+   0.313,
+   0.36,
+   0.459,
+   0.554,
+   0.703,
+   0.755,
+   0.823,
+   0.782,
+   0.569,
+   0.464,
+   0.302,
+   0.088,
+   -0.004,
+   -0.156,
+   -0.236,
+   -0.276,
+   -0.203,
+   0.016,
+   0.158,
+   0.284,
+   0.443,
+   0.478,
+   0.549,
+   0.66,
+   0.712,
+   0.722,
+   0.609,
+   0.511,
+   0.456,
+   0.403,
+   0.407,
+   0.438,
+   0.415,
+   0.377,
+   0.31,
+   0.328,
+   0.383,
+   0.398,
+   0.352,
+   0.279,
+   0.176,
+   0.079,
+   0.122,
+   0.212,
+   0.263,
+   0.252,
+   0.309,
+   0.459,
+   0.606,
+   0.675,
+   0.744,
+   0.659,
+   0.502,
+   0.322,
+   0.158,
+   -0.097,
+   -0.486,
+   -0.835,
+   -1.103,
+   -1.388,
+   -1.599,
+   -1.79,
+   -1.965,
+   -2.141,
+   -2.252,
+   -2.199,
+   -2.138,
+   -2.108,
+   -2.091,
+   -2.087,
+   -2.013,
+   -1.885,
+   -1.725,
+   -1.511,
+   -1.412,
+   -1.397,
+   -1.353,
+   -1.247,
+   -1.098
+  ],
+  "chapter_marks": [],
+  "method": "VADER word sentiment on each page's word counts (no text), 100 equal slices, smoothed, z-scored"
+ }
+}

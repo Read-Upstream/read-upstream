@@ -1,0 +1,861 @@
+{
+ "slug": "kon-tiki-across-the-pacific-in-a-raft-kon-tiki-ekspedisjonen",
+ "source": {
+  "name": "HathiTrust",
+  "id": "uc1.31822013500723",
+  "title": "Kon-Tiki: across the Pacific by raft.",
+  "url": "https://babel.hathitrust.org/cgi/pt?id=uc1.31822013500723",
+  "edition": "1950"
+ },
+ "method": "word-counts",
+ "auto": true,
+ "role": "page",
+ "label": null,
+ "words": 91131,
+ "sentences": 4273,
+ "pages": 349,
+ "hours_silent": 6.1,
+ "hours_aloud": 10.1,
+ "difficulty": {
+  "fk_grade": 8.8,
+  "words_per_sentence": 21.3,
+  "median_sentence": null,
+  "long_sentence_share": null,
+  "syllables_per_word": 1.36
+ },
+ "dialogue_share": null,
+ "generated": "2026-12-10",
+ "vocabulary": {
+  "unique_words": 7466,
+  "ttr_1000": 0.425,
+  "rare_share": 0.0401,
+  "distinctive": [
+   {
+    "w": "rongo",
+    "n": 13
+   },
+   {
+    "w": "centerboard",
+    "n": 12
+   },
+   {
+    "w": "balsa",
+    "n": 78
+   },
+   {
+    "w": "astern",
+    "n": 56
+   },
+   {
+    "w": "raft",
+    "n": 444
+   },
+   {
+    "w": "remora",
+    "n": 11
+   },
+   {
+    "w": "tunny",
+    "n": 9
+   },
+   {
+    "w": "masthead",
+    "n": 35
+   },
+   {
+    "w": "plaited",
+    "n": 15
+   },
+   {
+    "w": "bamboos",
+    "n": 15
+   },
+   {
+    "w": "copra",
+    "n": 10
+   },
+   {
+    "w": "dinghy",
+    "n": 37
+   },
+   {
+    "w": "lashings",
+    "n": 9
+   },
+   {
+    "w": "wriggling",
+    "n": 14
+   },
+   {
+    "w": "rafts",
+    "n": 33
+   },
+   {
+    "w": "glided",
+    "n": 11
+   },
+   {
+    "w": "canoes",
+    "n": 33
+   },
+   {
+    "w": "plankton",
+    "n": 34
+   },
+   {
+    "w": "squids",
+    "n": 9
+   },
+   {
+    "w": "lashed",
+    "n": 27
+   },
+   {
+    "w": "hula",
+    "n": 27
+   },
+   {
+    "w": "waded",
+    "n": 10
+   },
+   {
+    "w": "reef",
+    "n": 165
+   },
+   {
+    "w": "harpoon",
+    "n": 15
+   }
+  ],
+  "words_to_know": [
+   {
+    "w": "balsa",
+    "n": 78
+   },
+   {
+    "w": "astern",
+    "n": 56
+   },
+   {
+    "w": "dinghy",
+    "n": 37
+   },
+   {
+    "w": "masthead",
+    "n": 35
+   },
+   {
+    "w": "plankton",
+    "n": 34
+   },
+   {
+    "w": "rafts",
+    "n": 33
+   },
+   {
+    "w": "canoes",
+    "n": 33
+   },
+   {
+    "w": "lashed",
+    "n": 27
+   },
+   {
+    "w": "starboard",
+    "n": 18
+   },
+   {
+    "w": "shoal",
+    "n": 17
+   },
+   {
+    "w": "schooner",
+    "n": 17
+   },
+   {
+    "w": "crept",
+    "n": 17
+   },
+   {
+    "w": "plaited",
+    "n": 15
+   },
+   {
+    "w": "harpoon",
+    "n": 15
+   },
+   {
+    "w": "coconuts",
+    "n": 15
+   },
+   {
+    "w": "bamboos",
+    "n": 15
+   },
+   {
+    "w": "wriggling",
+    "n": 14
+   },
+   {
+    "w": "southward",
+    "n": 13
+   },
+   {
+    "w": "motionless",
+    "n": 13
+   },
+   {
+    "w": "glittering",
+    "n": 13
+   },
+   {
+    "w": "foaming",
+    "n": 13
+   },
+   {
+    "w": "sprang",
+    "n": 12
+   },
+   {
+    "w": "rations",
+    "n": 12
+   },
+   {
+    "w": "dived",
+    "n": 12
+   },
+   {
+    "w": "beards",
+    "n": 12
+   },
+   {
+    "w": "sculptors",
+    "n": 11
+   },
+   {
+    "w": "glided",
+    "n": 11
+   },
+   {
+    "w": "fastened",
+    "n": 11
+   },
+   {
+    "w": "waded",
+    "n": 10
+   },
+   {
+    "w": "seaweed",
+    "n": 10
+   }
+  ]
+ },
+ "arc": {
+  "points": [
+   0.963,
+   1.004,
+   1.02,
+   1.023,
+   1.021,
+   0.995,
+   1.053,
+   1.09,
+   1.148,
+   1.119,
+   1.009,
+   0.943,
+   0.839,
+   0.736,
+   0.558,
+   0.389,
+   0.271,
+   0.11,
+   -0.013,
+   -0.081,
+   -0.257,
+   -0.34,
+   -0.448,
+   -0.536,
+   -0.666,
+   -0.801,
+   -0.897,
+   -0.987,
+   -1.014,
+   -0.895,
+   -0.863,
+   -0.79,
+   -0.677,
+   -0.502,
+   -0.337,
+   -0.188,
+   0.053,
+   0.215,
+   0.278,
+   0.374,
+   0.487,
+   0.611,
+   0.695,
+   0.811,
+   0.964,
+   0.977,
+   1.03,
+   1.104,
+   1.134,
+   1.163,
+   1.206,
+   1.252,
+   1.23,
+   1.077,
+   0.983,
+   0.925,
+   0.869,
+   0.887,
+   0.715,
+   0.414,
+   0.096,
+   -0.211,
+   -0.411,
+   -0.681,
+   -1.059,
+   -1.44,
+   -1.751,
+   -1.87,
+   -1.919,
+   -1.95,
+   -1.993,
+   -2.055,
+   -1.971,
+   -1.863,
+   -1.805,
+   -1.844,
+   -1.789,
+   -1.651,
+   -1.537,
+   -1.388,
+   -1.192,
+   -1.011,
+   -0.815,
+   -0.452,
+   -0.139,
+   0.044,
+   0.192,
+   0.359,
+   0.557,
+   0.754,
+   0.831,
+   0.894,
+   0.812,
+   0.813,
+   0.751,
+   0.6,
+   0.574,
+   0.499,
+   0.343,
+   0.225
+  ],
+  "chapter_marks": [],
+  "method": "VADER word sentiment on each page's word counts (no text), 100 equal slices, smoothed, z-scored"
+ },
+ "cast": {
+  "nodes": [
+   {
+    "id": "Tiki",
+    "mentions": 223,
+    "first_chapter": 1,
+    "by_chapter": [
+     32,
+     5,
+     19,
+     12,
+     12,
+     22,
+     17,
+     26,
+     30,
+     48
+    ]
+   },
+   {
+    "id": "Kon",
+    "mentions": 161,
+    "first_chapter": 1,
+    "by_chapter": [
+     11,
+     4,
+     19,
+     12,
+     10,
+     17,
+     14,
+     26,
+     26,
+     22
+    ]
+   },
+   {
+    "id": "Herman",
+    "mentions": 116,
+    "first_chapter": 1,
+    "by_chapter": [
+     9,
+     32,
+     15,
+     7,
+     4,
+     2,
+     19,
+     6,
+     10,
+     12
+    ]
+   },
+   {
+    "id": "Peru",
+    "mentions": 106,
+    "first_chapter": 1,
+    "by_chapter": [
+     20,
+     11,
+     23,
+     5,
+     10,
+     21,
+     4,
+     1,
+     2,
+     9
+    ]
+   },
+   {
+    "id": "Knut",
+    "mentions": 104,
+    "first_chapter": 1,
+    "by_chapter": [
+     2,
+     7,
+     5,
+     9,
+     2,
+     6,
+     11,
+     42,
+     12,
+     8
+    ]
+   },
+   {
+    "id": "Torstein",
+    "mentions": 88,
+    "first_chapter": 1,
+    "by_chapter": [
+     3,
+     8,
+     11,
+     13,
+     4,
+     0,
+     16,
+     7,
+     19,
+     7
+    ]
+   },
+   {
+    "id": "Pacific",
+    "mentions": 74,
+    "first_chapter": 1,
+    "by_chapter": [
+     25,
+     5,
+     5,
+     3,
+     8,
+     10,
+     4,
+     5,
+     2,
+     7
+    ]
+   },
+   {
+    "id": "Bengt",
+    "mentions": 71,
+    "first_chapter": 1,
+    "by_chapter": [
+     1,
+     1,
+     24,
+     8,
+     2,
+     0,
+     3,
+     6,
+     19,
+     7
+    ]
+   },
+   {
+    "id": "Erik",
+    "mentions": 60,
+    "first_chapter": 1,
+    "by_chapter": [
+     2,
+     2,
+     9,
+     5,
+     4,
+     1,
+     4,
+     12,
+     11,
+     10
+    ]
+   },
+   {
+    "id": "America",
+    "mentions": 58,
+    "first_chapter": 1,
+    "by_chapter": [
+     19,
+     6,
+     1,
+     3,
+     3,
+     13,
+     3,
+     1,
+     1,
+     8
+    ]
+   },
+   {
+    "id": "Easter",
+    "mentions": 58,
+    "first_chapter": 1,
+    "by_chapter": [
+     8,
+     0,
+     0,
+     0,
+     1,
+     43,
+     0,
+     0,
+     1,
+     5
+    ]
+   },
+   {
+    "id": "Tahiti",
+    "mentions": 48,
+    "first_chapter": 1,
+    "by_chapter": [
+     6,
+     0,
+     0,
+     0,
+     0,
+     2,
+     1,
+     1,
+     10,
+     28
+    ]
+   }
+  ],
+  "edges": [
+   {
+    "a": "Kon",
+    "b": "Tiki",
+    "w": 110
+   },
+   {
+    "a": "Peru",
+    "b": "Tiki",
+    "w": 30
+   },
+   {
+    "a": "Kon",
+    "b": "Peru",
+    "w": 27
+   },
+   {
+    "a": "Herman",
+    "b": "Torstein",
+    "w": 27
+   },
+   {
+    "a": "Pacific",
+    "b": "Peru",
+    "w": 26
+   },
+   {
+    "a": "Knut",
+    "b": "Torstein",
+    "w": 26
+   },
+   {
+    "a": "Bengt",
+    "b": "Torstein",
+    "w": 26
+   },
+   {
+    "a": "America",
+    "b": "Peru",
+    "w": 25
+   },
+   {
+    "a": "Bengt",
+    "b": "Herman",
+    "w": 24
+   },
+   {
+    "a": "Pacific",
+    "b": "Tiki",
+    "w": 24
+   },
+   {
+    "a": "Herman",
+    "b": "Tiki",
+    "w": 24
+   },
+   {
+    "a": "Erik",
+    "b": "Tiki",
+    "w": 23
+   },
+   {
+    "a": "Erik",
+    "b": "Kon",
+    "w": 23
+   },
+   {
+    "a": "Kon",
+    "b": "Pacific",
+    "w": 23
+   },
+   {
+    "a": "Herman",
+    "b": "Kon",
+    "w": 23
+   },
+   {
+    "a": "Bengt",
+    "b": "Tiki",
+    "w": 22
+   },
+   {
+    "a": "Bengt",
+    "b": "Kon",
+    "w": 22
+   },
+   {
+    "a": "Herman",
+    "b": "Knut",
+    "w": 21
+   },
+   {
+    "a": "Erik",
+    "b": "Herman",
+    "w": 21
+   },
+   {
+    "a": "Bengt",
+    "b": "Erik",
+    "w": 21
+   },
+   {
+    "a": "Erik",
+    "b": "Knut",
+    "w": 20
+   },
+   {
+    "a": "Erik",
+    "b": "Torstein",
+    "w": 20
+   },
+   {
+    "a": "America",
+    "b": "Pacific",
+    "w": 20
+   },
+   {
+    "a": "Knut",
+    "b": "Tiki",
+    "w": 19
+   },
+   {
+    "a": "Knut",
+    "b": "Kon",
+    "w": 19
+   },
+   {
+    "a": "Bengt",
+    "b": "Knut",
+    "w": 18
+   },
+   {
+    "a": "Tiki",
+    "b": "Torstein",
+    "w": 18
+   },
+   {
+    "a": "Kon",
+    "b": "Torstein",
+    "w": 18
+   },
+   {
+    "a": "Easter",
+    "b": "Peru",
+    "w": 17
+   },
+   {
+    "a": "Tahiti",
+    "b": "Tiki",
+    "w": 16
+   },
+   {
+    "a": "America",
+    "b": "Tiki",
+    "w": 16
+   },
+   {
+    "a": "Kon",
+    "b": "Tahiti",
+    "w": 15
+   },
+   {
+    "a": "Easter",
+    "b": "Tiki",
+    "w": 15
+   },
+   {
+    "a": "Herman",
+    "b": "Peru",
+    "w": 14
+   },
+   {
+    "a": "America",
+    "b": "Kon",
+    "w": 14
+   },
+   {
+    "a": "Pacific",
+    "b": "Torstein",
+    "w": 13
+   },
+   {
+    "a": "America",
+    "b": "Easter",
+    "w": 13
+   },
+   {
+    "a": "Herman",
+    "b": "Pacific",
+    "w": 12
+   },
+   {
+    "a": "Easter",
+    "b": "Kon",
+    "w": 12
+   },
+   {
+    "a": "Bengt",
+    "b": "Peru",
+    "w": 11
+   },
+   {
+    "a": "Erik",
+    "b": "Peru",
+    "w": 10
+   },
+   {
+    "a": "Erik",
+    "b": "Pacific",
+    "w": 9
+   },
+   {
+    "a": "Peru",
+    "b": "Torstein",
+    "w": 8
+   },
+   {
+    "a": "Pacific",
+    "b": "Tahiti",
+    "w": 8
+   },
+   {
+    "a": "Bengt",
+    "b": "Pacific",
+    "w": 7
+   },
+   {
+    "a": "Easter",
+    "b": "Pacific",
+    "w": 7
+   },
+   {
+    "a": "Peru",
+    "b": "Tahiti",
+    "w": 6
+   },
+   {
+    "a": "Knut",
+    "b": "Pacific",
+    "w": 6
+   },
+   {
+    "a": "America",
+    "b": "Tahiti",
+    "w": 6
+   },
+   {
+    "a": "Knut",
+    "b": "Peru",
+    "w": 5
+   },
+   {
+    "a": "Easter",
+    "b": "Tahiti",
+    "w": 4
+   },
+   {
+    "a": "America",
+    "b": "Herman",
+    "w": 4
+   },
+   {
+    "a": "America",
+    "b": "Torstein",
+    "w": 4
+   },
+   {
+    "a": "America",
+    "b": "Bengt",
+    "w": 4
+   },
+   {
+    "a": "America",
+    "b": "Erik",
+    "w": 4
+   },
+   {
+    "a": "Knut",
+    "b": "Tahiti",
+    "w": 3
+   },
+   {
+    "a": "Tahiti",
+    "b": "Torstein",
+    "w": 3
+   },
+   {
+    "a": "America",
+    "b": "Knut",
+    "w": 3
+   }
+  ],
+  "slices": 10,
+  "method": "The most-named proper nouns in HathiTrust's per-page word counts (can include places). Two are linked when named on the same page 3+ times. Columns are tenths of the book."
+ }
+}

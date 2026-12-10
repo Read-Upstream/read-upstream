@@ -1,0 +1,781 @@
+{
+ "slug": "plutarch-ten-famous-lives",
+ "source": {
+  "name": "HathiTrust",
+  "id": "uva.x002757219",
+  "title": "Plutarch : the lives of the noble Grecians and Romans /",
+  "url": "https://babel.hathitrust.org/cgi/pt?id=uva.x002757219",
+  "edition": "1992"
+ },
+ "method": "word-counts",
+ "auto": true,
+ "role": "page",
+ "label": null,
+ "words": 391337,
+ "sentences": 9678,
+ "pages": 794,
+ "hours_silent": 26.1,
+ "hours_aloud": 43.5,
+ "difficulty": {
+  "fk_grade": 17.3,
+  "words_per_sentence": 40.4,
+  "median_sentence": null,
+  "long_sentence_share": null,
+  "syllables_per_word": 1.45
+ },
+ "dialogue_share": null,
+ "generated": "2026-12-10",
+ "vocabulary": {
+  "unique_words": 16266,
+  "ttr_1000": 0.437,
+  "rare_share": 0.0536,
+  "distinctive": [
+   {
+    "w": "commonalty",
+    "n": 18
+   },
+   {
+    "w": "esteeming",
+    "n": 12
+   },
+   {
+    "w": "betook",
+    "n": 12
+   },
+   {
+    "w": "suffrages",
+    "n": 9
+   },
+   {
+    "w": "acclamations",
+    "n": 16
+   },
+   {
+    "w": "besought",
+    "n": 23
+   },
+   {
+    "w": "lictors",
+    "n": 14
+   },
+   {
+    "w": "bucklers",
+    "n": 12
+   },
+   {
+    "w": "affrighted",
+    "n": 9
+   },
+   {
+    "w": "consulship",
+    "n": 57
+   },
+   {
+    "w": "intrusted",
+    "n": 11
+   },
+   {
+    "w": "insomuch",
+    "n": 52
+   },
+   {
+    "w": "entreating",
+    "n": 15
+   },
+   {
+    "w": "suppliant",
+    "n": 9
+   },
+   {
+    "w": "vestals",
+    "n": 10
+   },
+   {
+    "w": "drachmas",
+    "n": 33
+   },
+   {
+    "w": "entreated",
+    "n": 26
+   },
+   {
+    "w": "tribunes",
+    "n": 58
+   },
+   {
+    "w": "hereupon",
+    "n": 8
+   },
+   {
+    "w": "mischiefs",
+    "n": 10
+   },
+   {
+    "w": "chiefest",
+    "n": 11
+   },
+   {
+    "w": "ambuscade",
+    "n": 11
+   },
+   {
+    "w": "calumnies",
+    "n": 10
+   },
+   {
+    "w": "waggons",
+    "n": 13
+   }
+  ],
+  "words_to_know": [
+   {
+    "w": "galleys",
+    "n": 69
+   },
+   {
+    "w": "thither",
+    "n": 62
+   },
+   {
+    "w": "perceiving",
+    "n": 61
+   },
+   {
+    "w": "consuls",
+    "n": 60
+   },
+   {
+    "w": "tribunes",
+    "n": 58
+   },
+   {
+    "w": "despatched",
+    "n": 58
+   },
+   {
+    "w": "consulship",
+    "n": 57
+   },
+   {
+    "w": "valour",
+    "n": 56
+   },
+   {
+    "w": "desirous",
+    "n": 56
+   },
+   {
+    "w": "countrymen",
+    "n": 56
+   },
+   {
+    "w": "thence",
+    "n": 52
+   },
+   {
+    "w": "insomuch",
+    "n": 52
+   },
+   {
+    "w": "endeavoured",
+    "n": 52
+   },
+   {
+    "w": "whence",
+    "n": 47
+   },
+   {
+    "w": "banishment",
+    "n": 45
+   },
+   {
+    "w": "tyrants",
+    "n": 43
+   },
+   {
+    "w": "esteemed",
+    "n": 38
+   },
+   {
+    "w": "decreed",
+    "n": 37
+   },
+   {
+    "w": "confederates",
+    "n": 36
+   },
+   {
+    "w": "warlike",
+    "n": 35
+   },
+   {
+    "w": "encamped",
+    "n": 34
+   },
+   {
+    "w": "betwixt",
+    "n": 34
+   },
+   {
+    "w": "drachmas",
+    "n": 33
+   },
+   {
+    "w": "countenance",
+    "n": 32
+   },
+   {
+    "w": "virgins",
+    "n": 31
+   },
+   {
+    "w": "desiring",
+    "n": 31
+   },
+   {
+    "w": "indignation",
+    "n": 30
+   },
+   {
+    "w": "emulation",
+    "n": 30
+   },
+   {
+    "w": "barbarian",
+    "n": 30
+   },
+   {
+    "w": "repute",
+    "n": 29
+   }
+  ]
+ },
+ "arc": {
+  "points": [
+   0.956,
+   0.797,
+   0.642,
+   0.572,
+   0.605,
+   0.578,
+   0.605,
+   0.653,
+   0.874,
+   1.116,
+   1.381,
+   1.649,
+   1.868,
+   1.948,
+   1.976,
+   1.94,
+   1.813,
+   1.556,
+   1.294,
+   1.025,
+   0.861,
+   0.721,
+   0.649,
+   0.544,
+   0.382,
+   0.287,
+   0.296,
+   0.35,
+   0.459,
+   0.388,
+   0.221,
+   0.014,
+   -0.076,
+   -0.12,
+   -0.165,
+   -0.264,
+   -0.426,
+   -0.662,
+   -0.78,
+   -0.776,
+   -0.742,
+   -0.757,
+   -0.666,
+   -0.542,
+   -0.419,
+   -0.293,
+   -0.126,
+   0.043,
+   0.145,
+   0.202,
+   0.307,
+   0.248,
+   0.14,
+   0.075,
+   0.058,
+   0.093,
+   0.16,
+   0.276,
+   0.451,
+   0.56,
+   0.792,
+   1.049,
+   1.24,
+   1.349,
+   1.337,
+   1.245,
+   1.094,
+   0.896,
+   0.676,
+   0.406,
+   0.077,
+   -0.25,
+   -0.531,
+   -0.712,
+   -0.906,
+   -1.091,
+   -1.215,
+   -1.292,
+   -1.362,
+   -1.372,
+   -1.374,
+   -1.375,
+   -1.43,
+   -1.371,
+   -1.219,
+   -1.126,
+   -1.074,
+   -1.021,
+   -0.96,
+   -0.891,
+   -0.87,
+   -0.854,
+   -0.961,
+   -1.182,
+   -1.405,
+   -1.59,
+   -1.683,
+   -1.829,
+   -2.008,
+   -2.172
+  ],
+  "chapter_marks": [],
+  "method": "VADER word sentiment on each page's word counts (no text), 100 equal slices, smoothed, z-scored"
+ },
+ "cast": {
+  "nodes": [
+   {
+    "id": "Rome",
+    "mentions": 323,
+    "first_chapter": 1,
+    "by_chapter": [
+     47,
+     38,
+     46,
+     39,
+     30,
+     28,
+     31,
+     19,
+     20,
+     25
+    ]
+   },
+   {
+    "id": "Sylla",
+    "mentions": 240,
+    "first_chapter": 1,
+    "by_chapter": [
+     1,
+     2,
+     0,
+     0,
+     0,
+     0,
+     1,
+     30,
+     189,
+     17
+    ]
+   },
+   {
+    "id": "Marius",
+    "mentions": 237,
+    "first_chapter": 1,
+    "by_chapter": [
+     2,
+     0,
+     0,
+     0,
+     0,
+     0,
+     2,
+     181,
+     47,
+     5
+    ]
+   },
+   {
+    "id": "Lucullus",
+    "mentions": 210,
+    "first_chapter": 3,
+    "by_chapter": [
+     0,
+     0,
+     1,
+     0,
+     0,
+     0,
+     2,
+     1,
+     109,
+     97
+    ]
+   },
+   {
+    "id": "Greece",
+    "mentions": 209,
+    "first_chapter": 1,
+    "by_chapter": [
+     18,
+     11,
+     32,
+     6,
+     16,
+     19,
+     63,
+     13,
+     23,
+     8
+    ]
+   },
+   {
+    "id": "Alcibiades",
+    "mentions": 209,
+    "first_chapter": 2,
+    "by_chapter": [
+     0,
+     2,
+     0,
+     156,
+     12,
+     2,
+     2,
+     10,
+     1,
+     24
+    ]
+   },
+   {
+    "id": "Athens",
+    "mentions": 198,
+    "first_chapter": 1,
+    "by_chapter": [
+     40,
+     14,
+     28,
+     32,
+     4,
+     11,
+     14,
+     8,
+     31,
+     16
+    ]
+   },
+   {
+    "id": "Themistocles",
+    "mentions": 177,
+    "first_chapter": 1,
+    "by_chapter": [
+     2,
+     0,
+     115,
+     2,
+     1,
+     22,
+     18,
+     2,
+     11,
+     4
+    ]
+   },
+   {
+    "id": "Crassus",
+    "mentions": 172,
+    "first_chapter": 4,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     2,
+     0,
+     0,
+     0,
+     0,
+     3,
+     167
+    ]
+   },
+   {
+    "id": "Hannibal",
+    "mentions": 152,
+    "first_chapter": 1,
+    "by_chapter": [
+     1,
+     0,
+     1,
+     73,
+     1,
+     47,
+     24,
+     0,
+     0,
+     5
+    ]
+   },
+   {
+    "id": "Pyrrhus",
+    "mentions": 151,
+    "first_chapter": 7,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     54,
+     96,
+     0,
+     1
+    ]
+   },
+   {
+    "id": "Nicias",
+    "mentions": 147,
+    "first_chapter": 4,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     19,
+     0,
+     7,
+     1,
+     0,
+     0,
+     120
+    ]
+   }
+  ],
+  "edges": [
+   {
+    "a": "Athens",
+    "b": "Greece",
+    "w": 46
+   },
+   {
+    "a": "Greece",
+    "b": "Rome",
+    "w": 34
+   },
+   {
+    "a": "Greece",
+    "b": "Themistocles",
+    "w": 29
+   },
+   {
+    "a": "Marius",
+    "b": "Sylla",
+    "w": 29
+   },
+   {
+    "a": "Athens",
+    "b": "Themistocles",
+    "w": 27
+   },
+   {
+    "a": "Marius",
+    "b": "Rome",
+    "w": 27
+   },
+   {
+    "a": "Hannibal",
+    "b": "Rome",
+    "w": 27
+   },
+   {
+    "a": "Rome",
+    "b": "Sylla",
+    "w": 25
+   },
+   {
+    "a": "Alcibiades",
+    "b": "Athens",
+    "w": 23
+   },
+   {
+    "a": "Alcibiades",
+    "b": "Nicias",
+    "w": 22
+   },
+   {
+    "a": "Athens",
+    "b": "Rome",
+    "w": 21
+   },
+   {
+    "a": "Crassus",
+    "b": "Rome",
+    "w": 20
+   },
+   {
+    "a": "Lucullus",
+    "b": "Sylla",
+    "w": 17
+   },
+   {
+    "a": "Athens",
+    "b": "Nicias",
+    "w": 16
+   },
+   {
+    "a": "Athens",
+    "b": "Sylla",
+    "w": 13
+   },
+   {
+    "a": "Lucullus",
+    "b": "Rome",
+    "w": 10
+   },
+   {
+    "a": "Alcibiades",
+    "b": "Greece",
+    "w": 9
+   },
+   {
+    "a": "Crassus",
+    "b": "Sylla",
+    "w": 9
+   },
+   {
+    "a": "Crassus",
+    "b": "Lucullus",
+    "w": 9
+   },
+   {
+    "a": "Greece",
+    "b": "Lucullus",
+    "w": 8
+   },
+   {
+    "a": "Alcibiades",
+    "b": "Themistocles",
+    "w": 7
+   },
+   {
+    "a": "Greece",
+    "b": "Hannibal",
+    "w": 7
+   },
+   {
+    "a": "Athens",
+    "b": "Lucullus",
+    "w": 7
+   },
+   {
+    "a": "Lucullus",
+    "b": "Marius",
+    "w": 7
+   },
+   {
+    "a": "Crassus",
+    "b": "Nicias",
+    "w": 7
+   },
+   {
+    "a": "Greece",
+    "b": "Pyrrhus",
+    "w": 6
+   },
+   {
+    "a": "Greece",
+    "b": "Sylla",
+    "w": 6
+   },
+   {
+    "a": "Crassus",
+    "b": "Marius",
+    "w": 6
+   },
+   {
+    "a": "Rome",
+    "b": "Themistocles",
+    "w": 5
+   },
+   {
+    "a": "Pyrrhus",
+    "b": "Rome",
+    "w": 5
+   },
+   {
+    "a": "Athens",
+    "b": "Marius",
+    "w": 4
+   },
+   {
+    "a": "Alcibiades",
+    "b": "Rome",
+    "w": 4
+   },
+   {
+    "a": "Crassus",
+    "b": "Hannibal",
+    "w": 4
+   },
+   {
+    "a": "Nicias",
+    "b": "Rome",
+    "w": 4
+   },
+   {
+    "a": "Greece",
+    "b": "Nicias",
+    "w": 4
+   },
+   {
+    "a": "Hannibal",
+    "b": "Pyrrhus",
+    "w": 4
+   },
+   {
+    "a": "Hannibal",
+    "b": "Lucullus",
+    "w": 4
+   },
+   {
+    "a": "Alcibiades",
+    "b": "Sylla",
+    "w": 4
+   },
+   {
+    "a": "Alcibiades",
+    "b": "Crassus",
+    "w": 4
+   },
+   {
+    "a": "Athens",
+    "b": "Hannibal",
+    "w": 3
+   },
+   {
+    "a": "Nicias",
+    "b": "Themistocles",
+    "w": 3
+   },
+   {
+    "a": "Hannibal",
+    "b": "Marius",
+    "w": 3
+   }
+  ],
+  "slices": 10,
+  "method": "The most-named proper nouns in HathiTrust's per-page word counts (can include places). Two are linked when named on the same page 3+ times. Columns are tenths of the book."
+ }
+}

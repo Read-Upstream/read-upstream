@@ -1,0 +1,511 @@
+{
+ "slug": "paul-et-virginie",
+ "source": {
+  "name": "Project Gutenberg",
+  "id": 10859,
+  "title": "Paul and Virginia from the French of J.B.H. de Saint Pierre",
+  "url": "https://www.gutenberg.org/ebooks/10859"
+ },
+ "method": "full-text",
+ "auto": true,
+ "role": "page",
+ "label": null,
+ "words": 34596,
+ "sentences": 1354,
+ "hours_silent": 2.3,
+ "hours_aloud": 3.8,
+ "difficulty": {
+  "fk_grade": 10.9,
+  "words_per_sentence": 25.6,
+  "median_sentence": 22.0,
+  "long_sentence_share": 0.162,
+  "syllables_per_word": 1.4
+ },
+ "sentence_hist": [
+  0.0391,
+  0.1004,
+  0.1477,
+  0.1625,
+  0.1322,
+  0.1137,
+  0.1507,
+  0.0849,
+  0.0687
+ ],
+ "dialogue_share": 0.463,
+ "generated": "2026-12-10",
+ "vocabulary": {
+  "unique_words": 4510,
+  "ttr_1000": 0.449,
+  "rare_share": 0.0358,
+  "distinctive": [
+   {
+    "w": "repose",
+    "n": 16
+   },
+   {
+    "w": "thither",
+    "n": 9
+   },
+   {
+    "w": "endeavoured",
+    "n": 8
+   },
+   {
+    "w": "misfortunes",
+    "n": 13
+   },
+   {
+    "w": "plantain",
+    "n": 9
+   },
+   {
+    "w": "bosom",
+    "n": 20
+   },
+   {
+    "w": "hastened",
+    "n": 9
+   },
+   {
+    "w": "amiable",
+    "n": 10
+   },
+   {
+    "w": "exclaimed",
+    "n": 13
+   },
+   {
+    "w": "negroes",
+    "n": 11
+   },
+   {
+    "w": "whence",
+    "n": 11
+   },
+   {
+    "w": "melancholy",
+    "n": 21
+   },
+   {
+    "w": "summits",
+    "n": 8
+   },
+   {
+    "w": "misfortune",
+    "n": 14
+   },
+   {
+    "w": "amidst",
+    "n": 21
+   },
+   {
+    "w": "virtuous",
+    "n": 9
+   },
+   {
+    "w": "discern",
+    "n": 8
+   },
+   {
+    "w": "soothing",
+    "n": 13
+   },
+   {
+    "w": "tenderness",
+    "n": 8
+   },
+   {
+    "w": "trembling",
+    "n": 8
+   },
+   {
+    "w": "cottages",
+    "n": 11
+   },
+   {
+    "w": "weep",
+    "n": 10
+   },
+   {
+    "w": "solitude",
+    "n": 11
+   },
+   {
+    "w": "notwithstanding",
+    "n": 12
+   }
+  ],
+  "words_to_know": [
+   {
+    "w": "bosom",
+    "n": 20
+   },
+   {
+    "w": "repose",
+    "n": 16
+   },
+   {
+    "w": "misfortunes",
+    "n": 13
+   },
+   {
+    "w": "exclaimed",
+    "n": 13
+   },
+   {
+    "w": "whence",
+    "n": 11
+   },
+   {
+    "w": "negroes",
+    "n": 11
+   },
+   {
+    "w": "amiable",
+    "n": 10
+   },
+   {
+    "w": "virtuous",
+    "n": 9
+   },
+   {
+    "w": "thither",
+    "n": 9
+   },
+   {
+    "w": "plantain",
+    "n": 9
+   },
+   {
+    "w": "hastened",
+    "n": 9
+   },
+   {
+    "w": "trembling",
+    "n": 8
+   },
+   {
+    "w": "tenderness",
+    "n": 8
+   },
+   {
+    "w": "summits",
+    "n": 8
+   },
+   {
+    "w": "endeavoured",
+    "n": 8
+   },
+   {
+    "w": "discern",
+    "n": 8
+   },
+   {
+    "w": "tidings",
+    "n": 7
+   },
+   {
+    "w": "sensations",
+    "n": 7
+   },
+   {
+    "w": "lighted",
+    "n": 7
+   },
+   {
+    "w": "freshness",
+    "n": 7
+   },
+   {
+    "w": "discerned",
+    "n": 7
+   },
+   {
+    "w": "bestow",
+    "n": 7
+   },
+   {
+    "w": "succour",
+    "n": 6
+   },
+   {
+    "w": "recourse",
+    "n": 6
+   },
+   {
+    "w": "murmurs",
+    "n": 6
+   },
+   {
+    "w": "mingled",
+    "n": 6
+   },
+   {
+    "w": "labours",
+    "n": 6
+   },
+   {
+    "w": "inquired",
+    "n": 6
+   },
+   {
+    "w": "hither",
+    "n": 6
+   },
+   {
+    "w": "gazed",
+    "n": 6
+   }
+  ]
+ },
+ "chapters": [
+  {
+   "n": 1,
+   "label": "Whole book",
+   "title": null,
+   "words": 34596,
+   "aloud_min": 231,
+   "silent_min": 138
+  }
+ ],
+ "first_line": "The following translation of \"Paul and Virginia,\" was written at Paris, amidst the horrors of Robespierre's tyranny.",
+ "arc": {
+  "points": [
+   0.191,
+   0.345,
+   0.51,
+   0.631,
+   0.698,
+   0.89,
+   1.11,
+   1.24,
+   1.374,
+   1.432,
+   1.388,
+   1.253,
+   1.096,
+   0.944,
+   0.675,
+   0.291,
+   -0.097,
+   -0.461,
+   -0.745,
+   -0.953,
+   -1.08,
+   -1.136,
+   -1.174,
+   -1.069,
+   -0.846,
+   -0.519,
+   -0.168,
+   0.118,
+   0.368,
+   0.543,
+   0.658,
+   0.776,
+   0.839,
+   0.911,
+   0.849,
+   0.701,
+   0.59,
+   0.414,
+   0.288,
+   0.209,
+   0.126,
+   0.037,
+   -0.102,
+   -0.151,
+   -0.079,
+   0.005,
+   0.224,
+   0.404,
+   0.485,
+   0.591,
+   0.665,
+   0.671,
+   0.633,
+   0.494,
+   0.3,
+   -0.003,
+   -0.212,
+   -0.305,
+   -0.388,
+   -0.402,
+   -0.293,
+   -0.119,
+   0.064,
+   0.345,
+   0.68,
+   0.886,
+   1.037,
+   1.117,
+   1.151,
+   1.13,
+   1.084,
+   1.108,
+   1.001,
+   0.831,
+   0.752,
+   0.647,
+   0.522,
+   0.286,
+   0.018,
+   -0.392,
+   -0.902,
+   -1.392,
+   -1.769,
+   -2.14,
+   -2.495,
+   -2.737,
+   -2.772,
+   -2.748,
+   -2.518,
+   -2.171,
+   -1.72,
+   -1.383,
+   -1.111,
+   -0.789,
+   -0.507,
+   -0.319,
+   -0.169,
+   -0.086,
+   -0.065,
+   -0.14
+  ],
+  "chapter_marks": [
+   0.0
+  ],
+  "method": "VADER sentence sentiment, 100 equal slices, smoothed, z-scored"
+ },
+ "cast": {
+  "nodes": [
+   {
+    "id": "Virginia",
+    "mentions": 193,
+    "first_chapter": 1,
+    "by_chapter": [
+     193
+    ]
+   },
+   {
+    "id": "Paul",
+    "mentions": 161,
+    "first_chapter": 1,
+    "by_chapter": [
+     161
+    ]
+   },
+   {
+    "id": "Tour",
+    "mentions": 99,
+    "first_chapter": 1,
+    "by_chapter": [
+     99
+    ]
+   },
+   {
+    "id": "Margaret",
+    "mentions": 43,
+    "first_chapter": 1,
+    "by_chapter": [
+     43
+    ]
+   },
+   {
+    "id": "Domingo",
+    "mentions": 36,
+    "first_chapter": 1,
+    "by_chapter": [
+     36
+    ]
+   },
+   {
+    "id": "Mary",
+    "mentions": 19,
+    "first_chapter": 1,
+    "by_chapter": [
+     19
+    ]
+   }
+  ],
+  "edges": [
+   {
+    "a": "Paul",
+    "b": "Virginia",
+    "w": 74
+   },
+   {
+    "a": "Tour",
+    "b": "Virginia",
+    "w": 34
+   },
+   {
+    "a": "Paul",
+    "b": "Tour",
+    "w": 33
+   },
+   {
+    "a": "Margaret",
+    "b": "Tour",
+    "w": 27
+   },
+   {
+    "a": "Domingo",
+    "b": "Virginia",
+    "w": 22
+   },
+   {
+    "a": "Margaret",
+    "b": "Virginia",
+    "w": 21
+   },
+   {
+    "a": "Domingo",
+    "b": "Paul",
+    "w": 19
+   },
+   {
+    "a": "Margaret",
+    "b": "Paul",
+    "w": 18
+   },
+   {
+    "a": "Domingo",
+    "b": "Mary",
+    "w": 15
+   },
+   {
+    "a": "Domingo",
+    "b": "Tour",
+    "w": 14
+   },
+   {
+    "a": "Mary",
+    "b": "Virginia",
+    "w": 13
+   },
+   {
+    "a": "Mary",
+    "b": "Tour",
+    "w": 10
+   },
+   {
+    "a": "Domingo",
+    "b": "Margaret",
+    "w": 10
+   },
+   {
+    "a": "Margaret",
+    "b": "Mary",
+    "w": 10
+   },
+   {
+    "a": "Mary",
+    "b": "Paul",
+    "w": 10
+   }
+  ],
+  "method": "Name mentions; two characters are linked when named in the same paragraph (2+ times). Names found automatically: the most-named capitalised words, which can include places."
+ }
+}

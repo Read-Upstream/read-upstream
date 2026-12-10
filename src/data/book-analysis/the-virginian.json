@@ -1,0 +1,1540 @@
+{
+ "slug": "the-virginian",
+ "source": {
+  "name": "Project Gutenberg",
+  "id": 1298,
+  "title": "The Virginian: A Horseman of the Plains",
+  "url": "https://www.gutenberg.org/ebooks/1298"
+ },
+ "method": "full-text",
+ "auto": true,
+ "role": "page",
+ "label": null,
+ "words": 129696,
+ "sentences": 9646,
+ "hours_silent": 8.6,
+ "hours_aloud": 14.4,
+ "difficulty": {
+  "fk_grade": 5.1,
+  "words_per_sentence": 13.4,
+  "median_sentence": 11.0,
+  "long_sentence_share": 0.026,
+  "syllables_per_word": 1.31
+ },
+ "sentence_hist": [
+  0.1789,
+  0.3154,
+  0.2013,
+  0.1152,
+  0.0768,
+  0.0467,
+  0.0428,
+  0.0157,
+  0.0073
+ ],
+ "dialogue_share": 0.343,
+ "generated": "2026-12-10",
+ "vocabulary": {
+  "unique_words": 9393,
+  "ttr_1000": 0.437,
+  "rare_share": 0.0393,
+  "distinctive": [
+   {
+    "w": "onced",
+    "n": 9
+   },
+   {
+    "w": "schoolmarm",
+    "n": 19
+   },
+   {
+    "w": "cottonwoods",
+    "n": 24
+   },
+   {
+    "w": "drawled",
+    "n": 13
+   },
+   {
+    "w": "haid",
+    "n": 10
+   },
+   {
+    "w": "punchers",
+    "n": 13
+   },
+   {
+    "w": "puncher",
+    "n": 37
+   },
+   {
+    "w": "knowed",
+    "n": 21
+   },
+   {
+    "w": "tenderfoot",
+    "n": 10
+   },
+   {
+    "w": "valise",
+    "n": 10
+   },
+   {
+    "w": "deary",
+    "n": 13
+   },
+   {
+    "w": "caboose",
+    "n": 35
+   },
+   {
+    "w": "murmured",
+    "n": 31
+   },
+   {
+    "w": "amiably",
+    "n": 9
+   },
+   {
+    "w": "assented",
+    "n": 11
+   },
+   {
+    "w": "inquired",
+    "n": 64
+   },
+   {
+    "w": "hoofs",
+    "n": 10
+   },
+   {
+    "w": "exclaimed",
+    "n": 52
+   },
+   {
+    "w": "retorted",
+    "n": 12
+   },
+   {
+    "w": "sorrel",
+    "n": 9
+   },
+   {
+    "w": "ridin",
+    "n": 11
+   },
+   {
+    "w": "muttered",
+    "n": 15
+   },
+   {
+    "w": "steers",
+    "n": 16
+   },
+   {
+    "w": "mirth",
+    "n": 8
+   }
+  ],
+  "words_to_know": [
+   {
+    "w": "inquired",
+    "n": 64
+   },
+   {
+    "w": "exclaimed",
+    "n": 52
+   },
+   {
+    "w": "puncher",
+    "n": 37
+   },
+   {
+    "w": "caboose",
+    "n": 35
+   },
+   {
+    "w": "murmured",
+    "n": 31
+   },
+   {
+    "w": "knowed",
+    "n": 21
+   },
+   {
+    "w": "corral",
+    "n": 18
+   },
+   {
+    "w": "steers",
+    "n": 16
+   },
+   {
+    "w": "flannel",
+    "n": 16
+   },
+   {
+    "w": "muttered",
+    "n": 15
+   },
+   {
+    "w": "handkerchief",
+    "n": 15
+   },
+   {
+    "w": "plumb",
+    "n": 14
+   },
+   {
+    "w": "deary",
+    "n": 13
+   },
+   {
+    "w": "retorted",
+    "n": 12
+   },
+   {
+    "w": "sighed",
+    "n": 11
+   },
+   {
+    "w": "runaways",
+    "n": 11
+   },
+   {
+    "w": "ridin",
+    "n": 11
+   },
+   {
+    "w": "glanced",
+    "n": 11
+   },
+   {
+    "w": "bridegroom",
+    "n": 11
+   },
+   {
+    "w": "assented",
+    "n": 11
+   },
+   {
+    "w": "valise",
+    "n": 10
+   },
+   {
+    "w": "schoolhouse",
+    "n": 10
+   },
+   {
+    "w": "hoofs",
+    "n": 10
+   },
+   {
+    "w": "grinned",
+    "n": 10
+   },
+   {
+    "w": "sundown",
+    "n": 9
+   },
+   {
+    "w": "sorrel",
+    "n": 9
+   },
+   {
+    "w": "skilful",
+    "n": 9
+   },
+   {
+    "w": "serene",
+    "n": 9
+   },
+   {
+    "w": "particulars",
+    "n": 9
+   },
+   {
+    "w": "gravely",
+    "n": 9
+   }
+  ]
+ },
+ "chapters": [
+  {
+   "n": 1,
+   "label": "I.",
+   "title": "ENTER THE MAN",
+   "words": 1909,
+   "aloud_min": 13,
+   "silent_min": 8
+  },
+  {
+   "n": 2,
+   "label": "II.",
+   "title": "“WHEN YOU CALL ME THAT, SMILE!”",
+   "words": 5531,
+   "aloud_min": 37,
+   "silent_min": 22
+  },
+  {
+   "n": 3,
+   "label": "III.",
+   "title": "STEVE TREATS",
+   "words": 3024,
+   "aloud_min": 20,
+   "silent_min": 12
+  },
+  {
+   "n": 4,
+   "label": "IV.",
+   "title": "DEEP INTO CATTLE LAND",
+   "words": 4332,
+   "aloud_min": 29,
+   "silent_min": 17
+  },
+  {
+   "n": 5,
+   "label": "V.",
+   "title": "ENTER THE WOMAN",
+   "words": 1176,
+   "aloud_min": 8,
+   "silent_min": 5
+  },
+  {
+   "n": 6,
+   "label": "VI.",
+   "title": "EM’LY",
+   "words": 5151,
+   "aloud_min": 34,
+   "silent_min": 21
+  },
+  {
+   "n": 7,
+   "label": "VII.",
+   "title": "THROUGH TWO SNOWS",
+   "words": 1076,
+   "aloud_min": 7,
+   "silent_min": 4
+  },
+  {
+   "n": 8,
+   "label": "VIII.",
+   "title": "THE SINCERE SPINSTER",
+   "words": 1473,
+   "aloud_min": 10,
+   "silent_min": 6
+  },
+  {
+   "n": 9,
+   "label": "IX.",
+   "title": "THE SPINSTER MEETS THE UNKNOWN",
+   "words": 2855,
+   "aloud_min": 19,
+   "silent_min": 11
+  },
+  {
+   "n": 10,
+   "label": "X.",
+   "title": "WHERE FANCY WAS BRED",
+   "words": 3869,
+   "aloud_min": 26,
+   "silent_min": 15
+  },
+  {
+   "n": 11,
+   "label": "XI.",
+   "title": "“YOU’RE GOING TO LOVE ME BEFORE WE GET THROUGH”",
+   "words": 3495,
+   "aloud_min": 23,
+   "silent_min": 14
+  },
+  {
+   "n": 12,
+   "label": "XII.",
+   "title": "QUALITY AND EQUALITY",
+   "words": 2497,
+   "aloud_min": 17,
+   "silent_min": 10
+  },
+  {
+   "n": 13,
+   "label": "XIII.",
+   "title": "THE GAME AND THE NATION--ACT FIRST",
+   "words": 2535,
+   "aloud_min": 17,
+   "silent_min": 10
+  },
+  {
+   "n": 14,
+   "label": "XIV.",
+   "title": "BETWEEN THE ACTS",
+   "words": 1881,
+   "aloud_min": 13,
+   "silent_min": 8
+  },
+  {
+   "n": 15,
+   "label": "XV.",
+   "title": "THE GAME AND THE NATION--ACT SECOND",
+   "words": 2191,
+   "aloud_min": 15,
+   "silent_min": 9
+  },
+  {
+   "n": 16,
+   "label": "XVI.",
+   "title": "THE GAME AND THE NATION--LAST ACT",
+   "words": 7224,
+   "aloud_min": 48,
+   "silent_min": 29
+  },
+  {
+   "n": 17,
+   "label": "XVII.",
+   "title": "SCIPIO MORALIZES",
+   "words": 1864,
+   "aloud_min": 12,
+   "silent_min": 7
+  },
+  {
+   "n": 18,
+   "label": "XVIII.",
+   "title": "“WOULD YOU BE A PARSON?”",
+   "words": 2918,
+   "aloud_min": 19,
+   "silent_min": 12
+  },
+  {
+   "n": 19,
+   "label": "XIX.",
+   "title": "DR. MACBRIDE BEGS PARDON",
+   "words": 1706,
+   "aloud_min": 11,
+   "silent_min": 7
+  },
+  {
+   "n": 20,
+   "label": "XX.",
+   "title": "THE JUDGE IGNORES PARTICULARS",
+   "words": 1484,
+   "aloud_min": 10,
+   "silent_min": 6
+  },
+  {
+   "n": 21,
+   "label": "XXI.",
+   "title": "IN A STATE OF SIN",
+   "words": 4538,
+   "aloud_min": 30,
+   "silent_min": 18
+  },
+  {
+   "n": 22,
+   "label": "XXII.",
+   "title": "“WHAT IS A RUSTLER?”",
+   "words": 2835,
+   "aloud_min": 19,
+   "silent_min": 11
+  },
+  {
+   "n": 23,
+   "label": "XXIII.",
+   "title": "VARIOUS POINTS",
+   "words": 2838,
+   "aloud_min": 19,
+   "silent_min": 11
+  },
+  {
+   "n": 24,
+   "label": "XXIV.",
+   "title": "A LETTER WITH A MORAL",
+   "words": 1548,
+   "aloud_min": 10,
+   "silent_min": 6
+  },
+  {
+   "n": 25,
+   "label": "XXV.",
+   "title": "PROGRESS OF THE LOST DOG",
+   "words": 4239,
+   "aloud_min": 28,
+   "silent_min": 17
+  },
+  {
+   "n": 26,
+   "label": "XXVI.",
+   "title": "BALAAM AND PEDRO",
+   "words": 5741,
+   "aloud_min": 38,
+   "silent_min": 23
+  },
+  {
+   "n": 27,
+   "label": "XXVII.",
+   "title": "GRANDMOTHER STARK",
+   "words": 9947,
+   "aloud_min": 66,
+   "silent_min": 40
+  },
+  {
+   "n": 28,
+   "label": "XXVIII.",
+   "title": "NO DREAM TO WAKE FROM",
+   "words": 639,
+   "aloud_min": 4,
+   "silent_min": 3
+  },
+  {
+   "n": 29,
+   "label": "XXIX.",
+   "title": "WORD TO BENNINGTON",
+   "words": 4554,
+   "aloud_min": 30,
+   "silent_min": 18
+  },
+  {
+   "n": 30,
+   "label": "XXX.",
+   "title": "A STABLE ON THE FLAT",
+   "words": 4131,
+   "aloud_min": 28,
+   "silent_min": 17
+  },
+  {
+   "n": 31,
+   "label": "XXXI.",
+   "title": "THE COTTONWOODS",
+   "words": 3107,
+   "aloud_min": 21,
+   "silent_min": 12
+  },
+  {
+   "n": 32,
+   "label": "XXXII.",
+   "title": "SUPERSTITION TRAIL",
+   "words": 5577,
+   "aloud_min": 37,
+   "silent_min": 22
+  },
+  {
+   "n": 33,
+   "label": "XXXIII.",
+   "title": "THE SPINSTER LOSES SOME SLEEP",
+   "words": 3945,
+   "aloud_min": 26,
+   "silent_min": 16
+  },
+  {
+   "n": 34,
+   "label": "XXXIV.",
+   "title": "TO FIT HER FINGER",
+   "words": 1746,
+   "aloud_min": 12,
+   "silent_min": 7
+  },
+  {
+   "n": 35,
+   "label": "XXXV.",
+   "title": "WITH MALICE AFORETHOUGHT",
+   "words": 10112,
+   "aloud_min": 67,
+   "silent_min": 40
+  },
+  {
+   "n": 36,
+   "label": "XXXVI.",
+   "title": "AT DUNBARTON",
+   "words": 6008,
+   "aloud_min": 40,
+   "silent_min": 24
+  }
+ ],
+ "first_line": "Some notable sight was drawing the passengers, both men and women, to the window; and therefore I rose and crossed the car to see what it was.",
+ "arc": {
+  "points": [
+   0.164,
+   0.196,
+   0.299,
+   0.341,
+   0.442,
+   0.437,
+   0.544,
+   0.576,
+   0.546,
+   0.578,
+   0.603,
+   0.53,
+   0.555,
+   0.444,
+   0.468,
+   0.456,
+   0.472,
+   0.564,
+   0.632,
+   0.703,
+   0.827,
+   0.851,
+   0.918,
+   0.894,
+   0.929,
+   0.987,
+   0.97,
+   0.86,
+   0.706,
+   0.503,
+   0.303,
+   0.137,
+   0.087,
+   0.01,
+   0.029,
+   0.072,
+   0.245,
+   0.447,
+   0.649,
+   0.835,
+   1.126,
+   1.334,
+   1.551,
+   1.532,
+   1.502,
+   1.4,
+   1.259,
+   1.197,
+   1.203,
+   0.997,
+   0.63,
+   0.19,
+   -0.125,
+   -0.449,
+   -0.739,
+   -1.001,
+   -1.288,
+   -1.677,
+   -1.892,
+   -1.834,
+   -1.681,
+   -1.48,
+   -1.178,
+   -0.904,
+   -0.667,
+   -0.432,
+   -0.072,
+   0.066,
+   0.069,
+   -0.025,
+   -0.181,
+   -0.503,
+   -0.809,
+   -1.092,
+   -1.484,
+   -1.906,
+   -2.119,
+   -2.327,
+   -2.454,
+   -2.377,
+   -2.149,
+   -1.921,
+   -1.603,
+   -1.178,
+   -0.793,
+   -0.533,
+   -0.264,
+   0.069,
+   0.057,
+   -0.004,
+   -0.072,
+   -0.122,
+   -0.153,
+   -0.101,
+   0.166,
+   0.587,
+   0.586,
+   0.793,
+   1.05,
+   1.412
+  ],
+  "chapter_marks": [
+   0.0,
+   1.47,
+   5.74,
+   8.07,
+   11.41,
+   12.31,
+   16.29,
+   17.12,
+   18.25,
+   20.45,
+   23.44,
+   26.13,
+   28.06,
+   30.01,
+   31.46,
+   33.15,
+   38.72,
+   40.16,
+   42.41,
+   43.72,
+   44.87,
+   48.37,
+   50.55,
+   52.74,
+   53.93,
+   57.2,
+   61.63,
+   69.3,
+   69.79,
+   73.3,
+   76.49,
+   78.88,
+   83.18,
+   86.22,
+   87.57,
+   95.37
+  ],
+  "method": "VADER sentence sentiment, 100 equal slices, smoothed, z-scored"
+ },
+ "cast": {
+  "nodes": [
+   {
+    "id": "Virginian",
+    "mentions": 662,
+    "first_chapter": 2,
+    "by_chapter": [
+     0,
+     48,
+     23,
+     29,
+     9,
+     23,
+     6,
+     1,
+     7,
+     27,
+     14,
+     6,
+     16,
+     14,
+     14,
+     59,
+     12,
+     19,
+     2,
+     16,
+     34,
+     8,
+     38,
+     4,
+     29,
+     45,
+     15,
+     1,
+     13,
+     14,
+     10,
+     31,
+     1,
+     10,
+     57,
+     7
+    ]
+   },
+   {
+    "id": "Trampas",
+    "mentions": 221,
+    "first_chapter": 2,
+    "by_chapter": [
+     0,
+     9,
+     3,
+     4,
+     0,
+     0,
+     0,
+     0,
+     0,
+     12,
+     0,
+     0,
+     1,
+     0,
+     11,
+     39,
+     16,
+     15,
+     0,
+     7,
+     16,
+     2,
+     19,
+     0,
+     2,
+     0,
+     6,
+     0,
+     0,
+     10,
+     3,
+     0,
+     0,
+     0,
+     46,
+     0
+    ]
+   },
+   {
+    "id": "Molly",
+    "mentions": 195,
+    "first_chapter": 5,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     0,
+     1,
+     0,
+     0,
+     16,
+     3,
+     4,
+     8,
+     13,
+     1,
+     0,
+     0,
+     0,
+     0,
+     1,
+     2,
+     0,
+     3,
+     24,
+     0,
+     5,
+     0,
+     0,
+     61,
+     0,
+     14,
+     0,
+     0,
+     0,
+     14,
+     2,
+     14,
+     9
+    ]
+   },
+   {
+    "id": "Shorty",
+    "mentions": 162,
+    "first_chapter": 14,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     10,
+     10,
+     9,
+     2,
+     0,
+     0,
+     0,
+     0,
+     0,
+     30,
+     0,
+     61,
+     5,
+     0,
+     0,
+     0,
+     9,
+     10,
+     8,
+     1,
+     2,
+     5,
+     0
+    ]
+   },
+   {
+    "id": "Balaam",
+    "mentions": 150,
+    "first_chapter": 4,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     3,
+     5,
+     2,
+     2,
+     2,
+     0,
+     0,
+     0,
+     3,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     61,
+     72,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "id": "Scipio",
+    "mentions": 149,
+    "first_chapter": 14,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     20,
+     21,
+     31,
+     14,
+     0,
+     0,
+     0,
+     21,
+     0,
+     21,
+     2,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     19,
+     0
+    ]
+   },
+   {
+    "id": "Taylor",
+    "mentions": 130,
+    "first_chapter": 4,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     10,
+     12,
+     1,
+     0,
+     1,
+     1,
+     9,
+     6,
+     7,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     2,
+     0,
+     3,
+     1,
+     0,
+     42,
+     0,
+     15,
+     0,
+     0,
+     0,
+     16,
+     0,
+     4,
+     0
+    ]
+   },
+   {
+    "id": "Steve",
+    "mentions": 110,
+    "first_chapter": 2,
+    "by_chapter": [
+     0,
+     23,
+     11,
+     2,
+     0,
+     0,
+     5,
+     0,
+     0,
+     0,
+     0,
+     0,
+     1,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     4,
+     0,
+     0,
+     22,
+     20,
+     15,
+     5,
+     2,
+     0,
+     0
+    ]
+   },
+   {
+    "id": "Henry",
+    "mentions": 79,
+    "first_chapter": 1,
+    "by_chapter": [
+     1,
+     1,
+     1,
+     0,
+     1,
+     7,
+     5,
+     0,
+     0,
+     0,
+     1,
+     2,
+     2,
+     1,
+     0,
+     1,
+     0,
+     4,
+     11,
+     3,
+     1,
+     3,
+     4,
+     1,
+     2,
+     2,
+     3,
+     0,
+     4,
+     0,
+     1,
+     0,
+     8,
+     7,
+     1,
+     1
+    ]
+   },
+   {
+    "id": "Sunk",
+    "mentions": 66,
+    "first_chapter": 1,
+    "by_chapter": [
+     1,
+     1,
+     1,
+     1,
+     1,
+     8,
+     4,
+     0,
+     1,
+     0,
+     2,
+     1,
+     2,
+     1,
+     2,
+     3,
+     2,
+     2,
+     0,
+     0,
+     1,
+     2,
+     2,
+     0,
+     5,
+     11,
+     5,
+     0,
+     0,
+     3,
+     0,
+     0,
+     2,
+     1,
+     0,
+     1
+    ]
+   },
+   {
+    "id": "Pedro",
+    "mentions": 64,
+    "first_chapter": 23,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     2,
+     0,
+     29,
+     33,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "id": "Southerner",
+    "mentions": 45,
+    "first_chapter": 1,
+    "by_chapter": [
+     2,
+     3,
+     0,
+     1,
+     0,
+     0,
+     0,
+     0,
+     0,
+     8,
+     3,
+     0,
+     1,
+     3,
+     4,
+     8,
+     1,
+     0,
+     0,
+     2,
+     0,
+     0,
+     0,
+     0,
+     4,
+     3,
+     1,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     1,
+     0
+    ]
+   },
+   {
+    "id": "Bennington",
+    "mentions": 44,
+    "first_chapter": 5,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     0,
+     1,
+     0,
+     1,
+     2,
+     2,
+     0,
+     0,
+     1,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     4,
+     1,
+     0,
+     0,
+     0,
+     6,
+     0,
+     13,
+     0,
+     0,
+     0,
+     1,
+     2,
+     0,
+     10
+    ]
+   },
+   {
+    "id": "Lin",
+    "mentions": 37,
+    "first_chapter": 7,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     1,
+     0,
+     1,
+     22,
+     7,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     3,
+     0,
+     0,
+     0,
+     0,
+     0,
+     3,
+     0
+    ]
+   }
+  ],
+  "edges": [
+   {
+    "a": "Trampas",
+    "b": "Virginian",
+    "w": 56
+   },
+   {
+    "a": "Balaam",
+    "b": "Virginian",
+    "w": 36
+   },
+   {
+    "a": "Shorty",
+    "b": "Virginian",
+    "w": 32
+   },
+   {
+    "a": "Scipio",
+    "b": "Virginian",
+    "w": 32
+   },
+   {
+    "a": "Sunk",
+    "b": "Virginian",
+    "w": 26
+   },
+   {
+    "a": "Balaam",
+    "b": "Pedro",
+    "w": 26
+   },
+   {
+    "a": "Molly",
+    "b": "Virginian",
+    "w": 24
+   },
+   {
+    "a": "Steve",
+    "b": "Virginian",
+    "w": 23
+   },
+   {
+    "a": "Scipio",
+    "b": "Trampas",
+    "w": 23
+   },
+   {
+    "a": "Shorty",
+    "b": "Trampas",
+    "w": 21
+   },
+   {
+    "a": "Balaam",
+    "b": "Shorty",
+    "w": 21
+   },
+   {
+    "a": "Henry",
+    "b": "Virginian",
+    "w": 18
+   },
+   {
+    "a": "Molly",
+    "b": "Taylor",
+    "w": 18
+   },
+   {
+    "a": "Pedro",
+    "b": "Virginian",
+    "w": 17
+   },
+   {
+    "a": "Pedro",
+    "b": "Shorty",
+    "w": 17
+   },
+   {
+    "a": "Henry",
+    "b": "Sunk",
+    "w": 14
+   },
+   {
+    "a": "Taylor",
+    "b": "Virginian",
+    "w": 14
+   },
+   {
+    "a": "Bennington",
+    "b": "Molly",
+    "w": 14
+   },
+   {
+    "a": "Southerner",
+    "b": "Virginian",
+    "w": 11
+   },
+   {
+    "a": "Scipio",
+    "b": "Shorty",
+    "w": 11
+   },
+   {
+    "a": "Shorty",
+    "b": "Steve",
+    "w": 10
+   },
+   {
+    "a": "Steve",
+    "b": "Trampas",
+    "w": 9
+   },
+   {
+    "a": "Lin",
+    "b": "Virginian",
+    "w": 9
+   },
+   {
+    "a": "Shorty",
+    "b": "Sunk",
+    "w": 9
+   },
+   {
+    "a": "Henry",
+    "b": "Molly",
+    "w": 8
+   },
+   {
+    "a": "Balaam",
+    "b": "Sunk",
+    "w": 8
+   },
+   {
+    "a": "Sunk",
+    "b": "Trampas",
+    "w": 6
+   },
+   {
+    "a": "Molly",
+    "b": "Trampas",
+    "w": 6
+   },
+   {
+    "a": "Bennington",
+    "b": "Taylor",
+    "w": 5
+   },
+   {
+    "a": "Molly",
+    "b": "Sunk",
+    "w": 5
+   },
+   {
+    "a": "Balaam",
+    "b": "Henry",
+    "w": 4
+   },
+   {
+    "a": "Lin",
+    "b": "Taylor",
+    "w": 4
+   },
+   {
+    "a": "Henry",
+    "b": "Taylor",
+    "w": 4
+   },
+   {
+    "a": "Bennington",
+    "b": "Virginian",
+    "w": 3
+   },
+   {
+    "a": "Henry",
+    "b": "Shorty",
+    "w": 3
+   },
+   {
+    "a": "Scipio",
+    "b": "Southerner",
+    "w": 3
+   },
+   {
+    "a": "Southerner",
+    "b": "Trampas",
+    "w": 3
+   },
+   {
+    "a": "Sunk",
+    "b": "Taylor",
+    "w": 3
+   },
+   {
+    "a": "Pedro",
+    "b": "Trampas",
+    "w": 3
+   },
+   {
+    "a": "Balaam",
+    "b": "Southerner",
+    "w": 3
+   },
+   {
+    "a": "Steve",
+    "b": "Sunk",
+    "w": 2
+   },
+   {
+    "a": "Balaam",
+    "b": "Taylor",
+    "w": 2
+   },
+   {
+    "a": "Balaam",
+    "b": "Bennington",
+    "w": 2
+   },
+   {
+    "a": "Lin",
+    "b": "Southerner",
+    "w": 2
+   },
+   {
+    "a": "Scipio",
+    "b": "Sunk",
+    "w": 2
+   },
+   {
+    "a": "Henry",
+    "b": "Trampas",
+    "w": 2
+   },
+   {
+    "a": "Shorty",
+    "b": "Southerner",
+    "w": 2
+   }
+  ],
+  "method": "Name mentions; two characters are linked when named in the same paragraph (2+ times). Names found automatically: the most-named capitalised words, which can include places."
+ }
+}

@@ -1,0 +1,620 @@
+{
+ "slug": "the-twenty-one-balloons",
+ "source": {
+  "name": "HathiTrust",
+  "id": "uva.x000875143",
+  "title": "The twenty-one balloons,",
+  "url": "https://babel.hathitrust.org/cgi/pt?id=uva.x000875143",
+  "edition": "1950"
+ },
+ "method": "word-counts",
+ "auto": true,
+ "role": "page",
+ "label": null,
+ "words": 34097,
+ "sentences": 2042,
+ "pages": 183,
+ "hours_silent": 2.3,
+ "hours_aloud": 3.8,
+ "difficulty": {
+  "fk_grade": 7.0,
+  "words_per_sentence": 16.7,
+  "median_sentence": null,
+  "long_sentence_share": null,
+  "syllables_per_word": 1.37
+ },
+ "dialogue_share": null,
+ "generated": "2026-12-10",
+ "vocabulary": {
+  "unique_words": 4105,
+  "ttr_1000": 0.405,
+  "rare_share": 0.0218,
+  "distinctive": [
+   {
+    "w": "balloonist",
+    "n": 9
+   },
+   {
+    "w": "livingroom",
+    "n": 8
+   },
+   {
+    "w": "balustrade",
+    "n": 13
+   },
+   {
+    "w": "balloon",
+    "n": 167
+   },
+   {
+    "w": "cupola",
+    "n": 9
+   },
+   {
+    "w": "balloons",
+    "n": 85
+   },
+   {
+    "w": "hoses",
+    "n": 15
+   },
+   {
+    "w": "gulls",
+    "n": 9
+   },
+   {
+    "w": "freighter",
+    "n": 9
+   },
+   {
+    "w": "exclaimed",
+    "n": 8
+   },
+   {
+    "w": "shack",
+    "n": 10
+   },
+   {
+    "w": "overboard",
+    "n": 10
+   },
+   {
+    "w": "sighted",
+    "n": 12
+   },
+   {
+    "w": "diamonds",
+    "n": 36
+   },
+   {
+    "w": "inventions",
+    "n": 12
+   },
+   {
+    "w": "hydrogen",
+    "n": 31
+   },
+   {
+    "w": "parachute",
+    "n": 9
+   },
+   {
+    "w": "cellar",
+    "n": 11
+   },
+   {
+    "w": "ropes",
+    "n": 11
+   },
+   {
+    "w": "mines",
+    "n": 35
+   },
+   {
+    "w": "eighty",
+    "n": 13
+   },
+   {
+    "w": "crater",
+    "n": 8
+   },
+   {
+    "w": "volcanic",
+    "n": 11
+   },
+   {
+    "w": "furnished",
+    "n": 9
+   }
+  ],
+  "words_to_know": [
+   {
+    "w": "hoses",
+    "n": 15
+   },
+   {
+    "w": "balustrade",
+    "n": 13
+   },
+   {
+    "w": "gulls",
+    "n": 9
+   },
+   {
+    "w": "freighter",
+    "n": 9
+   },
+   {
+    "w": "cupola",
+    "n": 9
+   },
+   {
+    "w": "livingroom",
+    "n": 8
+   },
+   {
+    "w": "exclaimed",
+    "n": 8
+   },
+   {
+    "w": "ballast",
+    "n": 7
+   },
+   {
+    "w": "tiller",
+    "n": 6
+   },
+   {
+    "w": "rumbling",
+    "n": 6
+   },
+   {
+    "w": "underbrush",
+    "n": 5
+   },
+   {
+    "w": "parachutes",
+    "n": 5
+   },
+   {
+    "w": "clapped",
+    "n": 5
+   },
+   {
+    "w": "waded",
+    "n": 4
+   },
+   {
+    "w": "uninhabited",
+    "n": 4
+   },
+   {
+    "w": "spokes",
+    "n": 4
+   },
+   {
+    "w": "rumblings",
+    "n": 4
+   },
+   {
+    "w": "propped",
+    "n": 4
+   },
+   {
+    "w": "masts",
+    "n": 4
+   },
+   {
+    "w": "inventive",
+    "n": 4
+   },
+   {
+    "w": "intermission",
+    "n": 4
+   },
+   {
+    "w": "deflated",
+    "n": 4
+   },
+   {
+    "w": "wreckage",
+    "n": 3
+   },
+   {
+    "w": "workmen",
+    "n": 3
+   },
+   {
+    "w": "unscrewed",
+    "n": 3
+   },
+   {
+    "w": "thunderous",
+    "n": 3
+   },
+   {
+    "w": "sulphurous",
+    "n": 3
+   },
+   {
+    "w": "starched",
+    "n": 3
+   },
+   {
+    "w": "skylights",
+    "n": 3
+   },
+   {
+    "w": "sideboard",
+    "n": 3
+   }
+  ]
+ },
+ "arc": {
+  "points": [
+   -0.26,
+   -0.171,
+   -0.051,
+   -0.011,
+   0.008,
+   -0.059,
+   -0.064,
+   -0.074,
+   -0.054,
+   -0.151,
+   -0.285,
+   -0.457,
+   -0.534,
+   -0.63,
+   -0.446,
+   -0.212,
+   0.059,
+   0.323,
+   0.641,
+   0.987,
+   1.245,
+   1.431,
+   1.596,
+   1.42,
+   1.134,
+   0.783,
+   0.406,
+   -0.01,
+   -0.515,
+   -0.874,
+   -1.228,
+   -1.478,
+   -1.537,
+   -1.513,
+   -1.479,
+   -1.368,
+   -1.201,
+   -0.901,
+   -0.696,
+   -0.371,
+   -0.045,
+   0.327,
+   0.584,
+   0.823,
+   0.968,
+   1.116,
+   1.21,
+   1.321,
+   1.304,
+   1.237,
+   0.996,
+   0.822,
+   0.642,
+   0.541,
+   0.484,
+   0.46,
+   0.501,
+   0.558,
+   0.622,
+   0.805,
+   1.08,
+   1.378,
+   1.522,
+   1.573,
+   1.535,
+   1.401,
+   1.298,
+   1.184,
+   1.04,
+   0.739,
+   0.503,
+   0.403,
+   0.285,
+   0.225,
+   0.187,
+   0.038,
+   -0.128,
+   -0.336,
+   -0.374,
+   -0.387,
+   -0.383,
+   -0.285,
+   -0.303,
+   -0.299,
+   -0.178,
+   -0.116,
+   -0.052,
+   -0.139,
+   -0.374,
+   -0.694,
+   -1.159,
+   -1.399,
+   -1.642,
+   -1.907,
+   -2.065,
+   -2.128,
+   -2.22,
+   -2.251,
+   -2.23,
+   -2.019
+  ],
+  "chapter_marks": [],
+  "method": "VADER word sentiment on each page's word counts (no text), 100 equal slices, smoothed, z-scored"
+ },
+ "cast": {
+  "nodes": [
+   {
+    "id": "Krakatoa",
+    "mentions": 86,
+    "first_chapter": 1,
+    "by_chapter": [
+     4,
+     0,
+     0,
+     23,
+     23,
+     6,
+     6,
+     11,
+     5,
+     8
+    ]
+   },
+   {
+    "id": "Sherman",
+    "mentions": 72,
+    "first_chapter": 1,
+    "by_chapter": [
+     30,
+     17,
+     3,
+     2,
+     1,
+     2,
+     7,
+     0,
+     2,
+     8
+    ]
+   },
+   {
+    "id": "Francisco",
+    "mentions": 49,
+    "first_chapter": 1,
+    "by_chapter": [
+     15,
+     18,
+     5,
+     1,
+     2,
+     0,
+     2,
+     1,
+     5,
+     0
+    ]
+   },
+   {
+    "id": "San",
+    "mentions": 49,
+    "first_chapter": 1,
+    "by_chapter": [
+     15,
+     18,
+     5,
+     1,
+     2,
+     0,
+     2,
+     1,
+     5,
+     0
+    ]
+   },
+   {
+    "id": "Mayor",
+    "mentions": 36,
+    "first_chapter": 1,
+    "by_chapter": [
+     3,
+     22,
+     1,
+     0,
+     0,
+     0,
+     9,
+     0,
+     0,
+     1
+    ]
+   },
+   {
+    "id": "Merry",
+    "mentions": 35,
+    "first_chapter": 7,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     21,
+     9,
+     4,
+     1
+    ]
+   },
+   {
+    "id": "Pacific",
+    "mentions": 23,
+    "first_chapter": 1,
+    "by_chapter": [
+     5,
+     0,
+     6,
+     6,
+     1,
+     0,
+     0,
+     5,
+     0,
+     0
+    ]
+   },
+   {
+    "id": "Globe",
+    "mentions": 18,
+    "first_chapter": 1,
+    "by_chapter": [
+     1,
+     0,
+     7,
+     4,
+     1,
+     0,
+     1,
+     2,
+     1,
+     1
+    ]
+   },
+   {
+    "id": "York",
+    "mentions": 17,
+    "first_chapter": 1,
+    "by_chapter": [
+     13,
+     3,
+     0,
+     1,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   }
+  ],
+  "edges": [
+   {
+    "a": "Francisco",
+    "b": "San",
+    "w": 29
+   },
+   {
+    "a": "Francisco",
+    "b": "Sherman",
+    "w": 17
+   },
+   {
+    "a": "San",
+    "b": "Sherman",
+    "w": 17
+   },
+   {
+    "a": "Mayor",
+    "b": "Sherman",
+    "w": 13
+   },
+   {
+    "a": "Francisco",
+    "b": "Mayor",
+    "w": 9
+   },
+   {
+    "a": "Mayor",
+    "b": "San",
+    "w": 9
+   },
+   {
+    "a": "Krakatoa",
+    "b": "Merry",
+    "w": 9
+   },
+   {
+    "a": "Krakatoa",
+    "b": "Sherman",
+    "w": 8
+   },
+   {
+    "a": "Krakatoa",
+    "b": "Pacific",
+    "w": 8
+   },
+   {
+    "a": "Pacific",
+    "b": "Sherman",
+    "w": 6
+   },
+   {
+    "a": "Francisco",
+    "b": "York",
+    "w": 6
+   },
+   {
+    "a": "San",
+    "b": "York",
+    "w": 6
+   },
+   {
+    "a": "Sherman",
+    "b": "York",
+    "w": 5
+   },
+   {
+    "a": "Francisco",
+    "b": "Krakatoa",
+    "w": 5
+   },
+   {
+    "a": "Krakatoa",
+    "b": "San",
+    "w": 5
+   },
+   {
+    "a": "Globe",
+    "b": "Krakatoa",
+    "w": 4
+   },
+   {
+    "a": "Francisco",
+    "b": "Pacific",
+    "w": 4
+   },
+   {
+    "a": "Pacific",
+    "b": "San",
+    "w": 4
+   },
+   {
+    "a": "Globe",
+    "b": "Pacific",
+    "w": 4
+   },
+   {
+    "a": "Pacific",
+    "b": "York",
+    "w": 3
+   }
+  ],
+  "slices": 10,
+  "method": "The most-named proper nouns in HathiTrust's per-page word counts (can include places). Two are linked when named on the same page 3+ times. Columns are tenths of the book."
+ }
+}

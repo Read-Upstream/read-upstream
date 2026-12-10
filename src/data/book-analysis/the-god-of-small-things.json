@@ -1,0 +1,901 @@
+{
+ "slug": "the-god-of-small-things",
+ "source": {
+  "name": "HathiTrust",
+  "id": "mdp.39015054074037",
+  "title": "The god of small things /",
+  "url": "https://babel.hathitrust.org/cgi/pt?id=mdp.39015054074037",
+  "edition": "1997"
+ },
+ "method": "word-counts",
+ "auto": true,
+ "role": "page",
+ "label": null,
+ "words": 97307,
+ "sentences": 9658,
+ "pages": 333,
+ "hours_silent": 6.5,
+ "hours_aloud": 10.8,
+ "difficulty": {
+  "fk_grade": 4.9,
+  "words_per_sentence": 10.1,
+  "median_sentence": null,
+  "long_sentence_share": null,
+  "syllables_per_word": 1.4
+ },
+ "dialogue_share": null,
+ "generated": "2026-12-10",
+ "vocabulary": {
+  "unique_words": 10550,
+  "ttr_1000": 0.458,
+  "rare_share": 0.0582,
+  "distinctive": [
+   {
+    "w": "skyblue",
+    "n": 20
+   },
+   {
+    "w": "grandaunt",
+    "n": 8
+   },
+   {
+    "w": "mundu",
+    "n": 13
+   },
+   {
+    "w": "kathakali",
+    "n": 14
+   },
+   {
+    "w": "millstones",
+    "n": 9
+   },
+   {
+    "w": "verandah",
+    "n": 35
+   },
+   {
+    "w": "slanting",
+    "n": 8
+   },
+   {
+    "w": "saris",
+    "n": 10
+   },
+   {
+    "w": "quietness",
+    "n": 8
+   },
+   {
+    "w": "thimble",
+    "n": 8
+   },
+   {
+    "w": "seeped",
+    "n": 8
+   },
+   {
+    "w": "dimples",
+    "n": 9
+   },
+   {
+    "w": "mangoes",
+    "n": 9
+   },
+   {
+    "w": "frock",
+    "n": 11
+   },
+   {
+    "w": "squashed",
+    "n": 14
+   },
+   {
+    "w": "knickers",
+    "n": 11
+   },
+   {
+    "w": "sari",
+    "n": 14
+   },
+   {
+    "w": "vomited",
+    "n": 9
+   },
+   {
+    "w": "pointy",
+    "n": 15
+   },
+   {
+    "w": "gauze",
+    "n": 9
+   },
+   {
+    "w": "cupboards",
+    "n": 9
+   },
+   {
+    "w": "armpits",
+    "n": 8
+   },
+   {
+    "w": "tangerine",
+    "n": 9
+   },
+   {
+    "w": "pickle",
+    "n": 25
+   }
+  ],
+  "words_to_know": [
+   {
+    "w": "verandah",
+    "n": 35
+   },
+   {
+    "w": "pointy",
+    "n": 15
+   },
+   {
+    "w": "squashed",
+    "n": 14
+   },
+   {
+    "w": "shone",
+    "n": 12
+   },
+   {
+    "w": "footprints",
+    "n": 12
+   },
+   {
+    "w": "oiled",
+    "n": 11
+   },
+   {
+    "w": "knickers",
+    "n": 11
+   },
+   {
+    "w": "frock",
+    "n": 11
+   },
+   {
+    "w": "saris",
+    "n": 10
+   },
+   {
+    "w": "wrinkled",
+    "n": 9
+   },
+   {
+    "w": "vomited",
+    "n": 9
+   },
+   {
+    "w": "tangerine",
+    "n": 9
+   },
+   {
+    "w": "puzzled",
+    "n": 9
+   },
+   {
+    "w": "millstones",
+    "n": 9
+   },
+   {
+    "w": "mangoes",
+    "n": 9
+   },
+   {
+    "w": "gauze",
+    "n": 9
+   },
+   {
+    "w": "dimples",
+    "n": 9
+   },
+   {
+    "w": "cupboards",
+    "n": 9
+   },
+   {
+    "w": "thimble",
+    "n": 8
+   },
+   {
+    "w": "slanting",
+    "n": 8
+   },
+   {
+    "w": "seeped",
+    "n": 8
+   },
+   {
+    "w": "quietness",
+    "n": 8
+   },
+   {
+    "w": "luminous",
+    "n": 8
+   },
+   {
+    "w": "goosebumps",
+    "n": 8
+   },
+   {
+    "w": "crept",
+    "n": 8
+   },
+   {
+    "w": "armpits",
+    "n": 8
+   },
+   {
+    "w": "swelled",
+    "n": 7
+   },
+   {
+    "w": "railing",
+    "n": 7
+   },
+   {
+    "w": "nostrils",
+    "n": 7
+   },
+   {
+    "w": "laterite",
+    "n": 7
+   }
+  ]
+ },
+ "arc": {
+  "points": [
+   -1.428,
+   -1.462,
+   -1.416,
+   -1.258,
+   -1.118,
+   -0.908,
+   -0.589,
+   -0.327,
+   -0.237,
+   -0.221,
+   -0.085,
+   0.0,
+   -0.052,
+   -0.115,
+   -0.205,
+   -0.336,
+   -0.479,
+   -0.438,
+   -0.341,
+   -0.318,
+   -0.284,
+   -0.203,
+   -0.085,
+   0.062,
+   0.24,
+   0.529,
+   0.676,
+   0.841,
+   1.102,
+   1.37,
+   1.625,
+   1.781,
+   1.862,
+   1.858,
+   1.74,
+   1.748,
+   1.756,
+   1.723,
+   1.651,
+   1.556,
+   1.483,
+   1.532,
+   1.572,
+   1.636,
+   1.606,
+   1.574,
+   1.539,
+   1.472,
+   1.384,
+   1.333,
+   1.203,
+   1.11,
+   0.959,
+   0.754,
+   0.424,
+   0.099,
+   -0.135,
+   -0.286,
+   -0.403,
+   -0.571,
+   -0.7,
+   -0.736,
+   -0.787,
+   -0.661,
+   -0.484,
+   -0.316,
+   -0.223,
+   -0.206,
+   -0.14,
+   -0.181,
+   -0.324,
+   -0.349,
+   -0.439,
+   -0.569,
+   -0.724,
+   -0.834,
+   -0.93,
+   -0.999,
+   -0.942,
+   -0.812,
+   -0.615,
+   -0.437,
+   -0.347,
+   -0.414,
+   -0.564,
+   -0.65,
+   -0.759,
+   -0.917,
+   -1.034,
+   -1.279,
+   -1.516,
+   -1.651,
+   -1.562,
+   -1.356,
+   -1.112,
+   -0.842,
+   -0.727,
+   -0.638,
+   -0.476,
+   -0.244
+  ],
+  "chapter_marks": [],
+  "method": "VADER word sentiment on each page's word counts (no text), 100 equal slices, smoothed, z-scored"
+ },
+ "cast": {
+  "nodes": [
+   {
+    "id": "Rahel",
+    "mentions": 488,
+    "first_chapter": 1,
+    "by_chapter": [
+     62,
+     41,
+     72,
+     66,
+     105,
+     56,
+     45,
+     7,
+     11,
+     23
+    ]
+   },
+   {
+    "id": "Ammu",
+    "mentions": 477,
+    "first_chapter": 1,
+    "by_chapter": [
+     21,
+     73,
+     52,
+     74,
+     95,
+     35,
+     44,
+     17,
+     11,
+     55
+    ]
+   },
+   {
+    "id": "Estha",
+    "mentions": 450,
+    "first_chapter": 1,
+    "by_chapter": [
+     57,
+     37,
+     47,
+     81,
+     81,
+     38,
+     42,
+     13,
+     18,
+     36
+    ]
+   },
+   {
+    "id": "Kochamma",
+    "mentions": 364,
+    "first_chapter": 1,
+    "by_chapter": [
+     49,
+     25,
+     40,
+     29,
+     41,
+     43,
+     2,
+     85,
+     17,
+     33
+    ]
+   },
+   {
+    "id": "Chacko",
+    "mentions": 335,
+    "first_chapter": 1,
+    "by_chapter": [
+     10,
+     55,
+     28,
+     46,
+     43,
+     29,
+     8,
+     53,
+     58,
+     5
+    ]
+   },
+   {
+    "id": "Mammachi",
+    "mentions": 189,
+    "first_chapter": 1,
+    "by_chapter": [
+     11,
+     31,
+     19,
+     7,
+     5,
+     64,
+     2,
+     35,
+     12,
+     3
+    ]
+   },
+   {
+    "id": "Mol",
+    "mentions": 186,
+    "first_chapter": 1,
+    "by_chapter": [
+     20,
+     12,
+     1,
+     16,
+     56,
+     35,
+     3,
+     20,
+     11,
+     12
+    ]
+   },
+   {
+    "id": "Sophie",
+    "mentions": 176,
+    "first_chapter": 1,
+    "by_chapter": [
+     20,
+     9,
+     0,
+     12,
+     57,
+     36,
+     1,
+     21,
+     11,
+     9
+    ]
+   },
+   {
+    "id": "Velutha",
+    "mentions": 158,
+    "first_chapter": 1,
+    "by_chapter": [
+     3,
+     1,
+     43,
+     6,
+     5,
+     28,
+     22,
+     13,
+     20,
+     17
+    ]
+   },
+   {
+    "id": "Pillai",
+    "mentions": 131,
+    "first_chapter": 1,
+    "by_chapter": [
+     9,
+     4,
+     0,
+     24,
+     9,
+     1,
+     0,
+     12,
+     70,
+     2
+    ]
+   },
+   {
+    "id": "Ayemenem",
+    "mentions": 118,
+    "first_chapter": 1,
+    "by_chapter": [
+     29,
+     27,
+     8,
+     9,
+     8,
+     8,
+     6,
+     15,
+     7,
+     1
+    ]
+   },
+   {
+    "id": "Margaret",
+    "mentions": 116,
+    "first_chapter": 1,
+    "by_chapter": [
+     2,
+     7,
+     0,
+     4,
+     21,
+     24,
+     0,
+     56,
+     0,
+     2
+    ]
+   }
+  ],
+  "edges": [
+   {
+    "a": "Estha",
+    "b": "Rahel",
+    "w": 127
+   },
+   {
+    "a": "Ammu",
+    "b": "Rahel",
+    "w": 103
+   },
+   {
+    "a": "Ammu",
+    "b": "Estha",
+    "w": 94
+   },
+   {
+    "a": "Kochamma",
+    "b": "Rahel",
+    "w": 82
+   },
+   {
+    "a": "Mol",
+    "b": "Sophie",
+    "w": 74
+   },
+   {
+    "a": "Estha",
+    "b": "Kochamma",
+    "w": 70
+   },
+   {
+    "a": "Ammu",
+    "b": "Kochamma",
+    "w": 66
+   },
+   {
+    "a": "Ammu",
+    "b": "Chacko",
+    "w": 65
+   },
+   {
+    "a": "Chacko",
+    "b": "Kochamma",
+    "w": 65
+   },
+   {
+    "a": "Chacko",
+    "b": "Rahel",
+    "w": 61
+   },
+   {
+    "a": "Mol",
+    "b": "Rahel",
+    "w": 55
+   },
+   {
+    "a": "Chacko",
+    "b": "Estha",
+    "w": 53
+   },
+   {
+    "a": "Kochamma",
+    "b": "Mol",
+    "w": 51
+   },
+   {
+    "a": "Estha",
+    "b": "Mol",
+    "w": 48
+   },
+   {
+    "a": "Ayemenem",
+    "b": "Kochamma",
+    "w": 46
+   },
+   {
+    "a": "Rahel",
+    "b": "Sophie",
+    "w": 46
+   },
+   {
+    "a": "Chacko",
+    "b": "Mol",
+    "w": 45
+   },
+   {
+    "a": "Kochamma",
+    "b": "Sophie",
+    "w": 44
+   },
+   {
+    "a": "Chacko",
+    "b": "Sophie",
+    "w": 43
+   },
+   {
+    "a": "Chacko",
+    "b": "Mammachi",
+    "w": 43
+   },
+   {
+    "a": "Ayemenem",
+    "b": "Rahel",
+    "w": 42
+   },
+   {
+    "a": "Ammu",
+    "b": "Mol",
+    "w": 41
+   },
+   {
+    "a": "Kochamma",
+    "b": "Margaret",
+    "w": 41
+   },
+   {
+    "a": "Estha",
+    "b": "Sophie",
+    "w": 40
+   },
+   {
+    "a": "Rahel",
+    "b": "Velutha",
+    "w": 40
+   },
+   {
+    "a": "Ammu",
+    "b": "Mammachi",
+    "w": 39
+   },
+   {
+    "a": "Kochamma",
+    "b": "Mammachi",
+    "w": 38
+   },
+   {
+    "a": "Chacko",
+    "b": "Margaret",
+    "w": 38
+   },
+   {
+    "a": "Ayemenem",
+    "b": "Estha",
+    "w": 37
+   },
+   {
+    "a": "Ammu",
+    "b": "Sophie",
+    "w": 37
+   },
+   {
+    "a": "Mammachi",
+    "b": "Rahel",
+    "w": 35
+   },
+   {
+    "a": "Ammu",
+    "b": "Velutha",
+    "w": 35
+   },
+   {
+    "a": "Ayemenem",
+    "b": "Chacko",
+    "w": 33
+   },
+   {
+    "a": "Ammu",
+    "b": "Ayemenem",
+    "w": 32
+   },
+   {
+    "a": "Kochamma",
+    "b": "Velutha",
+    "w": 31
+   },
+   {
+    "a": "Estha",
+    "b": "Mammachi",
+    "w": 29
+   },
+   {
+    "a": "Margaret",
+    "b": "Mol",
+    "w": 29
+   },
+   {
+    "a": "Margaret",
+    "b": "Sophie",
+    "w": 29
+   },
+   {
+    "a": "Ayemenem",
+    "b": "Mammachi",
+    "w": 29
+   },
+   {
+    "a": "Estha",
+    "b": "Velutha",
+    "w": 29
+   },
+   {
+    "a": "Ayemenem",
+    "b": "Mol",
+    "w": 26
+   },
+   {
+    "a": "Mammachi",
+    "b": "Mol",
+    "w": 26
+   },
+   {
+    "a": "Mammachi",
+    "b": "Sophie",
+    "w": 26
+   },
+   {
+    "a": "Chacko",
+    "b": "Pillai",
+    "w": 24
+   },
+   {
+    "a": "Ayemenem",
+    "b": "Sophie",
+    "w": 23
+   },
+   {
+    "a": "Mol",
+    "b": "Velutha",
+    "w": 20
+   },
+   {
+    "a": "Mammachi",
+    "b": "Velutha",
+    "w": 20
+   },
+   {
+    "a": "Sophie",
+    "b": "Velutha",
+    "w": 18
+   },
+   {
+    "a": "Margaret",
+    "b": "Rahel",
+    "w": 17
+   },
+   {
+    "a": "Chacko",
+    "b": "Velutha",
+    "w": 17
+   },
+   {
+    "a": "Ammu",
+    "b": "Margaret",
+    "w": 16
+   },
+   {
+    "a": "Mammachi",
+    "b": "Margaret",
+    "w": 16
+   },
+   {
+    "a": "Estha",
+    "b": "Margaret",
+    "w": 15
+   },
+   {
+    "a": "Ayemenem",
+    "b": "Margaret",
+    "w": 14
+   },
+   {
+    "a": "Pillai",
+    "b": "Rahel",
+    "w": 13
+   },
+   {
+    "a": "Kochamma",
+    "b": "Pillai",
+    "w": 13
+   },
+   {
+    "a": "Ayemenem",
+    "b": "Velutha",
+    "w": 12
+   },
+   {
+    "a": "Estha",
+    "b": "Pillai",
+    "w": 11
+   },
+   {
+    "a": "Ayemenem",
+    "b": "Pillai",
+    "w": 11
+   },
+   {
+    "a": "Mol",
+    "b": "Pillai",
+    "w": 10
+   },
+   {
+    "a": "Ammu",
+    "b": "Pillai",
+    "w": 10
+   },
+   {
+    "a": "Mammachi",
+    "b": "Pillai",
+    "w": 9
+   },
+   {
+    "a": "Pillai",
+    "b": "Velutha",
+    "w": 9
+   },
+   {
+    "a": "Pillai",
+    "b": "Sophie",
+    "w": 8
+   },
+   {
+    "a": "Margaret",
+    "b": "Velutha",
+    "w": 5
+   },
+   {
+    "a": "Margaret",
+    "b": "Pillai",
+    "w": 3
+   }
+  ],
+  "slices": 10,
+  "method": "The most-named proper nouns in HathiTrust's per-page word counts (can include places). Two are linked when named on the same page 3+ times. Columns are tenths of the book."
+ }
+}

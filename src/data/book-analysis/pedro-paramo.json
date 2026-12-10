@@ -1,0 +1,722 @@
+{
+ "slug": "pedro-paramo",
+ "source": {
+  "name": "HathiTrust",
+  "id": "mdp.39015049704359",
+  "title": "Pedro Páramo /",
+  "url": "https://babel.hathitrust.org/cgi/pt?id=mdp.39015049704359",
+  "edition": "1959"
+ },
+ "method": "word-counts",
+ "auto": true,
+ "role": "page",
+ "label": null,
+ "words": 33937,
+ "sentences": 3699,
+ "pages": 129,
+ "hours_silent": 2.3,
+ "hours_aloud": 3.8,
+ "difficulty": {
+  "fk_grade": 2.7,
+  "words_per_sentence": 9.2,
+  "median_sentence": null,
+  "long_sentence_share": null,
+  "syllables_per_word": 1.25
+ },
+ "dialogue_share": null,
+ "generated": "2026-12-10",
+ "vocabulary": {
+  "unique_words": 3181,
+  "ttr_1000": 0.363,
+  "rare_share": 0.0209,
+  "distinctive": [
+   {
+    "w": "burros",
+    "n": 9
+   },
+   {
+    "w": "daybreak",
+    "n": 10
+   },
+   {
+    "w": "trembling",
+    "n": 9
+   },
+   {
+    "w": "patio",
+    "n": 10
+   },
+   {
+    "w": "leaned",
+    "n": 8
+   },
+   {
+    "w": "frightened",
+    "n": 13
+   },
+   {
+    "w": "footsteps",
+    "n": 8
+   },
+   {
+    "w": "farther",
+    "n": 11
+   },
+   {
+    "w": "confess",
+    "n": 8
+   },
+   {
+    "w": "shadows",
+    "n": 13
+   },
+   {
+    "w": "grief",
+    "n": 13
+   },
+   {
+    "w": "plaza",
+    "n": 8
+   },
+   {
+    "w": "drank",
+    "n": 8
+   },
+   {
+    "w": "shook",
+    "n": 10
+   },
+   {
+    "w": "shoulders",
+    "n": 13
+   },
+   {
+    "w": "shining",
+    "n": 8
+   },
+   {
+    "w": "waited",
+    "n": 15
+   },
+   {
+    "w": "darkness",
+    "n": 16
+   },
+   {
+    "w": "asleep",
+    "n": 18
+   },
+   {
+    "w": "corn",
+    "n": 12
+   },
+   {
+    "w": "anybody",
+    "n": 28
+   },
+   {
+    "w": "souls",
+    "n": 12
+   },
+   {
+    "w": "shout",
+    "n": 8
+   },
+   {
+    "w": "clouds",
+    "n": 10
+   }
+  ],
+  "words_to_know": [
+   {
+    "w": "daybreak",
+    "n": 10
+   },
+   {
+    "w": "trembling",
+    "n": 9
+   },
+   {
+    "w": "burros",
+    "n": 9
+   },
+   {
+    "w": "pesos",
+    "n": 6
+   },
+   {
+    "w": "murmurs",
+    "n": 5
+   },
+   {
+    "w": "murmur",
+    "n": 5
+   },
+   {
+    "w": "sighing",
+    "n": 4
+   },
+   {
+    "w": "furrows",
+    "n": 4
+   },
+   {
+    "w": "eyelids",
+    "n": 4
+   },
+   {
+    "w": "trembled",
+    "n": 3
+   },
+   {
+    "w": "sprinkled",
+    "n": 3
+   },
+   {
+    "w": "sparrows",
+    "n": 3
+   },
+   {
+    "w": "rustling",
+    "n": 3
+   },
+   {
+    "w": "mules",
+    "n": 3
+   },
+   {
+    "w": "moaned",
+    "n": 3
+   },
+   {
+    "w": "knelt",
+    "n": 3
+   },
+   {
+    "w": "flocks",
+    "n": 3
+   },
+   {
+    "w": "dampness",
+    "n": 3
+   },
+   {
+    "w": "creak",
+    "n": 3
+   }
+  ]
+ },
+ "arc": {
+  "points": [
+   1.467,
+   1.555,
+   1.628,
+   1.688,
+   1.705,
+   1.789,
+   1.843,
+   1.825,
+   1.692,
+   1.455,
+   1.164,
+   0.829,
+   0.45,
+   0.103,
+   -0.288,
+   -0.633,
+   -0.903,
+   -1.066,
+   -1.065,
+   -1.0,
+   -0.796,
+   -0.509,
+   -0.196,
+   0.121,
+   0.373,
+   0.637,
+   0.884,
+   1.023,
+   1.105,
+   0.929,
+   0.667,
+   0.369,
+   0.135,
+   -0.065,
+   -0.337,
+   -0.631,
+   -0.849,
+   -1.017,
+   -0.956,
+   -0.792,
+   -0.646,
+   -0.538,
+   -0.425,
+   -0.244,
+   -0.135,
+   -0.116,
+   -0.103,
+   -0.176,
+   -0.355,
+   -0.491,
+   -0.663,
+   -0.839,
+   -1.055,
+   -1.168,
+   -1.208,
+   -1.314,
+   -1.38,
+   -1.391,
+   -1.404,
+   -1.271,
+   -1.1,
+   -0.931,
+   -0.715,
+   -0.549,
+   -0.266,
+   -0.056,
+   0.162,
+   0.401,
+   0.523,
+   0.646,
+   0.868,
+   0.966,
+   1.109,
+   1.212,
+   1.381,
+   1.518,
+   1.562,
+   1.611,
+   1.548,
+   1.367,
+   1.19,
+   1.033,
+   0.811,
+   0.441,
+   0.059,
+   -0.239,
+   -0.526,
+   -0.729,
+   -0.945,
+   -1.062,
+   -1.257,
+   -1.407,
+   -1.314,
+   -1.176,
+   -1.092,
+   -1.018,
+   -0.992,
+   -0.897,
+   -0.845,
+   -0.703
+  ],
+  "chapter_marks": [],
+  "method": "VADER word sentiment on each page's word counts (no text), 100 equal slices, smoothed, z-scored"
+ },
+ "cast": {
+  "nodes": [
+   {
+    "id": "Pedro",
+    "mentions": 127,
+    "first_chapter": 1,
+    "by_chapter": [
+     11,
+     13,
+     16,
+     4,
+     3,
+     15,
+     14,
+     14,
+     25,
+     12
+    ]
+   },
+   {
+    "id": "Susana",
+    "mentions": 61,
+    "first_chapter": 1,
+    "by_chapter": [
+     4,
+     2,
+     0,
+     0,
+     0,
+     0,
+     11,
+     19,
+     16,
+     9
+    ]
+   },
+   {
+    "id": "Fulgor",
+    "mentions": 51,
+    "first_chapter": 2,
+    "by_chapter": [
+     0,
+     1,
+     19,
+     4,
+     7,
+     8,
+     7,
+     5,
+     0,
+     0
+    ]
+   },
+   {
+    "id": "Luna",
+    "mentions": 37,
+    "first_chapter": 1,
+    "by_chapter": [
+     1,
+     8,
+     6,
+     4,
+     2,
+     2,
+     3,
+     2,
+     6,
+     3
+    ]
+   },
+   {
+    "id": "Media",
+    "mentions": 37,
+    "first_chapter": 1,
+    "by_chapter": [
+     1,
+     8,
+     6,
+     4,
+     2,
+     2,
+     3,
+     2,
+     6,
+     3
+    ]
+   },
+   {
+    "id": "Comala",
+    "mentions": 29,
+    "first_chapter": 1,
+    "by_chapter": [
+     11,
+     1,
+     2,
+     0,
+     0,
+     3,
+     2,
+     2,
+     2,
+     6
+    ]
+   },
+   {
+    "id": "Miguel",
+    "mentions": 29,
+    "first_chapter": 2,
+    "by_chapter": [
+     0,
+     14,
+     2,
+     0,
+     7,
+     4,
+     0,
+     0,
+     2,
+     0
+    ]
+   },
+   {
+    "id": "Juan",
+    "mentions": 29,
+    "first_chapter": 4,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     1,
+     1,
+     2,
+     9,
+     6,
+     5,
+     5
+    ]
+   },
+   {
+    "id": "Damiana",
+    "mentions": 26,
+    "first_chapter": 3,
+    "by_chapter": [
+     0,
+     0,
+     3,
+     7,
+     3,
+     1,
+     0,
+     0,
+     6,
+     6
+    ]
+   },
+   {
+    "id": "Justina",
+    "mentions": 23,
+    "first_chapter": 6,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     1,
+     8,
+     6,
+     7,
+     1
+    ]
+   },
+   {
+    "id": "San",
+    "mentions": 22,
+    "first_chapter": 7,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     9,
+     4,
+     6,
+     3
+    ]
+   },
+   {
+    "id": "Abundio",
+    "mentions": 17,
+    "first_chapter": 1,
+    "by_chapter": [
+     4,
+     2,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     11
+    ]
+   }
+  ],
+  "edges": [
+   {
+    "a": "Luna",
+    "b": "Media",
+    "w": 30
+   },
+   {
+    "a": "Luna",
+    "b": "Pedro",
+    "w": 21
+   },
+   {
+    "a": "Media",
+    "b": "Pedro",
+    "w": 21
+   },
+   {
+    "a": "Pedro",
+    "b": "Susana",
+    "w": 17
+   },
+   {
+    "a": "Fulgor",
+    "b": "Pedro",
+    "w": 17
+   },
+   {
+    "a": "Juan",
+    "b": "Susana",
+    "w": 14
+   },
+   {
+    "a": "Pedro",
+    "b": "San",
+    "w": 13
+   },
+   {
+    "a": "Juan",
+    "b": "San",
+    "w": 13
+   },
+   {
+    "a": "Comala",
+    "b": "Pedro",
+    "w": 12
+   },
+   {
+    "a": "Juan",
+    "b": "Pedro",
+    "w": 12
+   },
+   {
+    "a": "San",
+    "b": "Susana",
+    "w": 12
+   },
+   {
+    "a": "Miguel",
+    "b": "Pedro",
+    "w": 11
+   },
+   {
+    "a": "Fulgor",
+    "b": "Luna",
+    "w": 10
+   },
+   {
+    "a": "Fulgor",
+    "b": "Media",
+    "w": 10
+   },
+   {
+    "a": "Damiana",
+    "b": "Pedro",
+    "w": 9
+   },
+   {
+    "a": "Justina",
+    "b": "Susana",
+    "w": 9
+   },
+   {
+    "a": "Justina",
+    "b": "Pedro",
+    "w": 7
+   },
+   {
+    "a": "Juan",
+    "b": "Justina",
+    "w": 7
+   },
+   {
+    "a": "Justina",
+    "b": "San",
+    "w": 7
+   },
+   {
+    "a": "Abundio",
+    "b": "Pedro",
+    "w": 6
+   },
+   {
+    "a": "Luna",
+    "b": "Susana",
+    "w": 5
+   },
+   {
+    "a": "Media",
+    "b": "Susana",
+    "w": 5
+   },
+   {
+    "a": "Luna",
+    "b": "Miguel",
+    "w": 5
+   },
+   {
+    "a": "Media",
+    "b": "Miguel",
+    "w": 5
+   },
+   {
+    "a": "Fulgor",
+    "b": "Miguel",
+    "w": 5
+   },
+   {
+    "a": "Comala",
+    "b": "Luna",
+    "w": 4
+   },
+   {
+    "a": "Comala",
+    "b": "Media",
+    "w": 4
+   },
+   {
+    "a": "Damiana",
+    "b": "Luna",
+    "w": 4
+   },
+   {
+    "a": "Damiana",
+    "b": "Media",
+    "w": 4
+   },
+   {
+    "a": "Damiana",
+    "b": "Fulgor",
+    "w": 4
+   },
+   {
+    "a": "Juan",
+    "b": "Luna",
+    "w": 4
+   },
+   {
+    "a": "Luna",
+    "b": "San",
+    "w": 4
+   },
+   {
+    "a": "Juan",
+    "b": "Media",
+    "w": 4
+   },
+   {
+    "a": "Media",
+    "b": "San",
+    "w": 4
+   },
+   {
+    "a": "Comala",
+    "b": "Fulgor",
+    "w": 3
+   },
+   {
+    "a": "Damiana",
+    "b": "Miguel",
+    "w": 3
+   },
+   {
+    "a": "Fulgor",
+    "b": "San",
+    "w": 3
+   },
+   {
+    "a": "Fulgor",
+    "b": "Susana",
+    "w": 3
+   },
+   {
+    "a": "Abundio",
+    "b": "Damiana",
+    "w": 3
+   }
+  ],
+  "slices": 10,
+  "method": "The most-named proper nouns in HathiTrust's per-page word counts (can include places). Two are linked when named on the same page 3+ times. Columns are tenths of the book."
+ }
+}

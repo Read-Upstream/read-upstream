@@ -1,0 +1,433 @@
+{
+ "slug": "thus-spoke-zarathustra",
+ "source": {
+  "name": "HathiTrust",
+  "id": "pst.000059707141",
+  "title": "Thus spoke Zarathustra : a book for everyone and no one /",
+  "url": "https://babel.hathitrust.org/cgi/pt?id=pst.000059707141",
+  "edition": "1969"
+ },
+ "method": "word-counts",
+ "auto": true,
+ "role": "page",
+ "label": null,
+ "words": 104325,
+ "sentences": 6825,
+ "pages": 351,
+ "hours_silent": 7.0,
+ "hours_aloud": 11.6,
+ "difficulty": {
+  "fk_grade": 6.3,
+  "words_per_sentence": 15.3,
+  "median_sentence": null,
+  "long_sentence_share": null,
+  "syllables_per_word": 1.35
+ },
+ "dialogue_share": null,
+ "generated": "2026-12-10",
+ "vocabulary": {
+  "unique_words": 7954,
+  "ttr_1000": 0.382,
+  "rare_share": 0.0378,
+  "distinctive": [
+   {
+    "w": "noontide",
+    "n": 32
+   },
+   {
+    "w": "despisers",
+    "n": 15
+   },
+   {
+    "w": "brayed",
+    "n": 8
+   },
+   {
+    "w": "wantonness",
+    "n": 12
+   },
+   {
+    "w": "unutterable",
+    "n": 9
+   },
+   {
+    "w": "abysses",
+    "n": 9
+   },
+   {
+    "w": "divined",
+    "n": 11
+   },
+   {
+    "w": "straightway",
+    "n": 9
+   },
+   {
+    "w": "exhort",
+    "n": 9
+   },
+   {
+    "w": "hermits",
+    "n": 13
+   },
+   {
+    "w": "weariness",
+    "n": 19
+   },
+   {
+    "w": "unlearned",
+    "n": 9
+   },
+   {
+    "w": "whither",
+    "n": 14
+   },
+   {
+    "w": "bestowing",
+    "n": 12
+   },
+   {
+    "w": "lustful",
+    "n": 15
+   },
+   {
+    "w": "rabble",
+    "n": 27
+   },
+   {
+    "w": "ugliest",
+    "n": 24
+   },
+   {
+    "w": "blissful",
+    "n": 25
+   },
+   {
+    "w": "gazed",
+    "n": 16
+   },
+   {
+    "w": "godless",
+    "n": 14
+   },
+   {
+    "w": "wanderer",
+    "n": 22
+   },
+   {
+    "w": "solitude",
+    "n": 54
+   },
+   {
+    "w": "sorcerer",
+    "n": 28
+   },
+   {
+    "w": "convalescent",
+    "n": 8
+   }
+  ],
+  "words_to_know": [
+   {
+    "w": "sorcerer",
+    "n": 28
+   },
+   {
+    "w": "rabble",
+    "n": 27
+   },
+   {
+    "w": "recurrence",
+    "n": 25
+   },
+   {
+    "w": "blissful",
+    "n": 25
+   },
+   {
+    "w": "ugliest",
+    "n": 24
+   },
+   {
+    "w": "wanderer",
+    "n": 22
+   },
+   {
+    "w": "affliction",
+    "n": 22
+   },
+   {
+    "w": "weariness",
+    "n": 19
+   },
+   {
+    "w": "shatter",
+    "n": 19
+   },
+   {
+    "w": "preachers",
+    "n": 18
+   },
+   {
+    "w": "odour",
+    "n": 18
+   },
+   {
+    "w": "wickedness",
+    "n": 17
+   },
+   {
+    "w": "virtuous",
+    "n": 17
+   },
+   {
+    "w": "beggar",
+    "n": 17
+   },
+   {
+    "w": "yonder",
+    "n": 16
+   },
+   {
+    "w": "gazed",
+    "n": 16
+   },
+   {
+    "w": "sprang",
+    "n": 15
+   },
+   {
+    "w": "motley",
+    "n": 15
+   },
+   {
+    "w": "lustful",
+    "n": 15
+   },
+   {
+    "w": "exalted",
+    "n": 15
+   },
+   {
+    "w": "wisest",
+    "n": 14
+   },
+   {
+    "w": "whither",
+    "n": 14
+   },
+   {
+    "w": "mistrust",
+    "n": 14
+   },
+   {
+    "w": "godless",
+    "n": 14
+   },
+   {
+    "w": "eternally",
+    "n": 14
+   },
+   {
+    "w": "conscientious",
+    "n": 14
+   },
+   {
+    "w": "selfishness",
+    "n": 13
+   },
+   {
+    "w": "prudence",
+    "n": 13
+   },
+   {
+    "w": "hitherto",
+    "n": 13
+   },
+   {
+    "w": "hermits",
+    "n": 13
+   }
+  ]
+ },
+ "arc": {
+  "points": [
+   0.369,
+   0.744,
+   1.025,
+   1.295,
+   1.387,
+   1.692,
+   1.965,
+   2.074,
+   1.931,
+   1.756,
+   1.286,
+   0.82,
+   0.168,
+   -0.288,
+   -0.675,
+   -1.127,
+   -1.467,
+   -1.741,
+   -1.917,
+   -1.837,
+   -1.757,
+   -1.421,
+   -1.113,
+   -0.714,
+   -0.369,
+   -0.128,
+   0.187,
+   0.448,
+   0.662,
+   0.924,
+   1.016,
+   1.025,
+   0.936,
+   1.015,
+   1.153,
+   1.256,
+   1.402,
+   1.38,
+   1.255,
+   1.064,
+   0.896,
+   0.638,
+   0.242,
+   -0.296,
+   -0.811,
+   -1.333,
+   -1.593,
+   -1.769,
+   -1.737,
+   -1.688,
+   -1.521,
+   -1.309,
+   -0.868,
+   -0.456,
+   -0.115,
+   0.108,
+   0.18,
+   0.153,
+   0.105,
+   0.095,
+   0.065,
+   -0.088,
+   -0.241,
+   -0.274,
+   -0.307,
+   -0.153,
+   -0.038,
+   0.039,
+   -0.01,
+   -0.03,
+   -0.013,
+   0.026,
+   -0.139,
+   -0.45,
+   -0.837,
+   -1.141,
+   -1.289,
+   -1.326,
+   -1.292,
+   -1.315,
+   -1.35,
+   -1.126,
+   -0.757,
+   -0.411,
+   -0.066,
+   0.102,
+   0.219,
+   0.26,
+   0.413,
+   0.54,
+   0.484,
+   0.479,
+   0.509,
+   0.498,
+   0.603,
+   0.684,
+   0.746,
+   0.734,
+   0.759,
+   0.895
+  ],
+  "chapter_marks": [],
+  "method": "VADER word sentiment on each page's word counts (no text), 100 equal slices, smoothed, z-scored"
+ },
+ "cast": {
+  "nodes": [
+   {
+    "id": "Zarathustra",
+    "mentions": 642,
+    "first_chapter": 1,
+    "by_chapter": [
+     67,
+     86,
+     40,
+     29,
+     67,
+     54,
+     31,
+     102,
+     94,
+     72
+    ]
+   },
+   {
+    "id": "Superman",
+    "mentions": 68,
+    "first_chapter": 1,
+    "by_chapter": [
+     20,
+     17,
+     11,
+     6,
+     7,
+     0,
+     3,
+     0,
+     4,
+     0
+    ]
+   },
+   {
+    "id": "Nietzsche",
+    "mentions": 50,
+    "first_chapter": 1,
+    "by_chapter": [
+     41,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     9
+    ]
+   }
+  ],
+  "edges": [
+   {
+    "a": "Superman",
+    "b": "Zarathustra",
+    "w": 29
+   },
+   {
+    "a": "Nietzsche",
+    "b": "Zarathustra",
+    "w": 17
+   },
+   {
+    "a": "Nietzsche",
+    "b": "Superman",
+    "w": 5
+   }
+  ],
+  "slices": 10,
+  "method": "The most-named proper nouns in HathiTrust's per-page word counts (can include places). Two are linked when named on the same page 3+ times. Columns are tenths of the book."
+ }
+}

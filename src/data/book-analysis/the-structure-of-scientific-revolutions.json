@@ -1,0 +1,736 @@
+{
+ "slug": "the-structure-of-scientific-revolutions",
+ "source": {
+  "name": "HathiTrust",
+  "id": "mdp.39015066440804",
+  "title": "The structure of scientific revolutions.",
+  "url": "https://babel.hathitrust.org/cgi/pt?id=mdp.39015066440804",
+  "edition": "1962"
+ },
+ "method": "word-counts",
+ "auto": true,
+ "role": "page",
+ "label": null,
+ "words": 62775,
+ "sentences": 2820,
+ "pages": 186,
+ "hours_silent": 4.2,
+ "hours_aloud": 7.0,
+ "difficulty": {
+  "fk_grade": 13.1,
+  "words_per_sentence": 22.3,
+  "median_sentence": null,
+  "long_sentence_share": null,
+  "syllables_per_word": 1.7
+ },
+ "dialogue_share": null,
+ "generated": "2026-12-10",
+ "vocabulary": {
+  "unique_words": 5725,
+  "ttr_1000": 0.43,
+  "rare_share": 0.0324,
+  "distinctive": [
+   {
+    "w": "phlogiston",
+    "n": 34
+   },
+   {
+    "w": "corpuscular",
+    "n": 13
+   },
+   {
+    "w": "paradigms",
+    "n": 109
+   },
+   {
+    "w": "paradigm",
+    "n": 360
+   },
+   {
+    "w": "corpuscles",
+    "n": 8
+   },
+   {
+    "w": "regularities",
+    "n": 8
+   },
+   {
+    "w": "pendulums",
+    "n": 9
+   },
+   {
+    "w": "gestalt",
+    "n": 13
+   },
+   {
+    "w": "novelties",
+    "n": 12
+   },
+   {
+    "w": "falsification",
+    "n": 9
+   },
+   {
+    "w": "revolutions",
+    "n": 63
+   },
+   {
+    "w": "electricians",
+    "n": 16
+   },
+   {
+    "w": "anomalous",
+    "n": 20
+   },
+   {
+    "w": "repulsion",
+    "n": 9
+   },
+   {
+    "w": "articulation",
+    "n": 26
+   },
+   {
+    "w": "chemists",
+    "n": 35
+   },
+   {
+    "w": "anomaly",
+    "n": 43
+   },
+   {
+    "w": "pendulum",
+    "n": 26
+   },
+   {
+    "w": "seventeenth",
+    "n": 30
+   },
+   {
+    "w": "manipulations",
+    "n": 9
+   },
+   {
+    "w": "chaps",
+    "n": 15
+   },
+   {
+    "w": "perceptual",
+    "n": 9
+   },
+   {
+    "w": "assimilation",
+    "n": 16
+   },
+   {
+    "w": "unequivocal",
+    "n": 8
+   }
+  ],
+  "words_to_know": [
+   {
+    "w": "paradigms",
+    "n": 109
+   },
+   {
+    "w": "chemists",
+    "n": 35
+   },
+   {
+    "w": "pendulum",
+    "n": 26
+   },
+   {
+    "w": "articulation",
+    "n": 26
+   },
+   {
+    "w": "anomalous",
+    "n": 20
+   },
+   {
+    "w": "anomalies",
+    "n": 17
+   },
+   {
+    "w": "electricians",
+    "n": 16
+   },
+   {
+    "w": "assimilation",
+    "n": 16
+   },
+   {
+    "w": "chaps",
+    "n": 15
+   },
+   {
+    "w": "ordinarily",
+    "n": 14
+   },
+   {
+    "w": "gestalt",
+    "n": 13
+   },
+   {
+    "w": "novelties",
+    "n": 12
+   },
+   {
+    "w": "esoteric",
+    "n": 12
+   },
+   {
+    "w": "impetus",
+    "n": 10
+   },
+   {
+    "w": "unequivocally",
+    "n": 9
+   },
+   {
+    "w": "repulsion",
+    "n": 9
+   },
+   {
+    "w": "recourse",
+    "n": 9
+   },
+   {
+    "w": "pneumatic",
+    "n": 9
+   },
+   {
+    "w": "perceptual",
+    "n": 9
+   },
+   {
+    "w": "pendulums",
+    "n": 9
+   },
+   {
+    "w": "methodological",
+    "n": 9
+   },
+   {
+    "w": "manipulations",
+    "n": 9
+   },
+   {
+    "w": "falsification",
+    "n": 9
+   },
+   {
+    "w": "caloric",
+    "n": 9
+   },
+   {
+    "w": "unequivocal",
+    "n": 8
+   },
+   {
+    "w": "specialization",
+    "n": 8
+   },
+   {
+    "w": "retinal",
+    "n": 8
+   },
+   {
+    "w": "relativistic",
+    "n": 7
+   },
+   {
+    "w": "parallelism",
+    "n": 7
+   },
+   {
+    "w": "observational",
+    "n": 7
+   }
+  ]
+ },
+ "arc": {
+  "points": [
+   0.158,
+   0.139,
+   0.155,
+   0.184,
+   0.236,
+   0.26,
+   0.328,
+   0.428,
+   0.574,
+   0.745,
+   0.908,
+   1.044,
+   1.163,
+   1.241,
+   1.313,
+   1.361,
+   1.372,
+   1.313,
+   1.247,
+   1.177,
+   1.105,
+   1.04,
+   0.98,
+   0.954,
+   0.935,
+   0.936,
+   0.957,
+   0.948,
+   0.893,
+   0.832,
+   0.766,
+   0.699,
+   0.575,
+   0.438,
+   0.253,
+   0.054,
+   -0.17,
+   -0.328,
+   -0.511,
+   -0.731,
+   -0.992,
+   -1.23,
+   -1.494,
+   -1.718,
+   -1.915,
+   -2.056,
+   -2.186,
+   -2.292,
+   -2.334,
+   -2.283,
+   -2.205,
+   -2.076,
+   -1.933,
+   -1.776,
+   -1.632,
+   -1.495,
+   -1.294,
+   -1.106,
+   -0.952,
+   -0.784,
+   -0.582,
+   -0.409,
+   -0.242,
+   -0.059,
+   0.138,
+   0.281,
+   0.435,
+   0.569,
+   0.624,
+   0.638,
+   0.669,
+   0.688,
+   0.695,
+   0.651,
+   0.588,
+   0.465,
+   0.35,
+   0.26,
+   0.13,
+   -0.018,
+   -0.169,
+   -0.329,
+   -0.465,
+   -0.557,
+   -0.588,
+   -0.593,
+   -0.529,
+   -0.404,
+   -0.237,
+   -0.053,
+   0.148,
+   0.33,
+   0.489,
+   0.608,
+   0.687,
+   0.712,
+   0.738,
+   0.736,
+   0.718,
+   0.666
+  ],
+  "chapter_marks": [],
+  "method": "VADER word sentiment on each page's word counts (no text), 100 equal slices, smoothed, z-scored"
+ },
+ "cast": {
+  "nodes": [
+   {
+    "id": "Newton",
+    "mentions": 89,
+    "first_chapter": 1,
+    "by_chapter": [
+     3,
+     9,
+     20,
+     4,
+     18,
+     9,
+     11,
+     6,
+     8,
+     1
+    ]
+   },
+   {
+    "id": "Lavoisier",
+    "mentions": 57,
+    "first_chapter": 1,
+    "by_chapter": [
+     2,
+     1,
+     1,
+     22,
+     7,
+     3,
+     8,
+     1,
+     11,
+     1
+    ]
+   },
+   {
+    "id": "Galileo",
+    "mentions": 48,
+    "first_chapter": 1,
+    "by_chapter": [
+     1,
+     1,
+     0,
+     1,
+     2,
+     1,
+     15,
+     24,
+     0,
+     3
+    ]
+   },
+   {
+    "id": "Priestley",
+    "mentions": 37,
+    "first_chapter": 2,
+    "by_chapter": [
+     0,
+     2,
+     0,
+     17,
+     2,
+     8,
+     4,
+     0,
+     3,
+     1
+    ]
+   },
+   {
+    "id": "Einstein",
+    "mentions": 34,
+    "first_chapter": 1,
+    "by_chapter": [
+     2,
+     2,
+     1,
+     0,
+     5,
+     10,
+     1,
+     0,
+     10,
+     3
+    ]
+   },
+   {
+    "id": "Copernicus",
+    "mentions": 32,
+    "first_chapter": 1,
+    "by_chapter": [
+     2,
+     0,
+     0,
+     0,
+     16,
+     2,
+     3,
+     0,
+     8,
+     1
+    ]
+   },
+   {
+    "id": "London",
+    "mentions": 31,
+    "first_chapter": 1,
+    "by_chapter": [
+     1,
+     2,
+     2,
+     4,
+     11,
+     5,
+     2,
+     1,
+     3,
+     0
+    ]
+   },
+   {
+    "id": "Cambridge",
+    "mentions": 30,
+    "first_chapter": 1,
+    "by_chapter": [
+     3,
+     4,
+     1,
+     4,
+     6,
+     2,
+     4,
+     2,
+     3,
+     1
+    ]
+   },
+   {
+    "id": "Dalton",
+    "mentions": 27,
+    "first_chapter": 5,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     0,
+     2,
+     0,
+     1,
+     23,
+     1,
+     0
+    ]
+   },
+   {
+    "id": "Franklin",
+    "mentions": 26,
+    "first_chapter": 1,
+    "by_chapter": [
+     1,
+     13,
+     2,
+     3,
+     0,
+     0,
+     4,
+     1,
+     2,
+     0
+    ]
+   },
+   {
+    "id": "Maxwell",
+    "mentions": 23,
+    "first_chapter": 1,
+    "by_chapter": [
+     1,
+     1,
+     2,
+     6,
+     8,
+     0,
+     5,
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "id": "Boyle",
+    "mentions": 22,
+    "first_chapter": 2,
+    "by_chapter": [
+     0,
+     3,
+     5,
+     1,
+     0,
+     0,
+     0,
+     0,
+     13,
+     0
+    ]
+   }
+  ],
+  "edges": [
+   {
+    "a": "Lavoisier",
+    "b": "Priestley",
+    "w": 15
+   },
+   {
+    "a": "London",
+    "b": "Newton",
+    "w": 13
+   },
+   {
+    "a": "Lavoisier",
+    "b": "Newton",
+    "w": 12
+   },
+   {
+    "a": "Einstein",
+    "b": "Newton",
+    "w": 12
+   },
+   {
+    "a": "Cambridge",
+    "b": "Newton",
+    "w": 10
+   },
+   {
+    "a": "Copernicus",
+    "b": "Newton",
+    "w": 10
+   },
+   {
+    "a": "Einstein",
+    "b": "Lavoisier",
+    "w": 8
+   },
+   {
+    "a": "Copernicus",
+    "b": "Lavoisier",
+    "w": 8
+   },
+   {
+    "a": "Copernicus",
+    "b": "Einstein",
+    "w": 8
+   },
+   {
+    "a": "Franklin",
+    "b": "Newton",
+    "w": 8
+   },
+   {
+    "a": "Cambridge",
+    "b": "Copernicus",
+    "w": 7
+   },
+   {
+    "a": "London",
+    "b": "Priestley",
+    "w": 7
+   },
+   {
+    "a": "Einstein",
+    "b": "London",
+    "w": 6
+   },
+   {
+    "a": "Maxwell",
+    "b": "Newton",
+    "w": 6
+   },
+   {
+    "a": "Cambridge",
+    "b": "London",
+    "w": 5
+   },
+   {
+    "a": "Einstein",
+    "b": "Priestley",
+    "w": 5
+   },
+   {
+    "a": "Lavoisier",
+    "b": "Maxwell",
+    "w": 5
+   },
+   {
+    "a": "Cambridge",
+    "b": "Galileo",
+    "w": 5
+   },
+   {
+    "a": "Cambridge",
+    "b": "Lavoisier",
+    "w": 5
+   },
+   {
+    "a": "Lavoisier",
+    "b": "London",
+    "w": 5
+   },
+   {
+    "a": "Copernicus",
+    "b": "London",
+    "w": 5
+   },
+   {
+    "a": "Boyle",
+    "b": "Cambridge",
+    "w": 4
+   },
+   {
+    "a": "Dalton",
+    "b": "Newton",
+    "w": 4
+   },
+   {
+    "a": "Einstein",
+    "b": "Maxwell",
+    "w": 3
+   },
+   {
+    "a": "Franklin",
+    "b": "Lavoisier",
+    "w": 3
+   },
+   {
+    "a": "Newton",
+    "b": "Priestley",
+    "w": 3
+   },
+   {
+    "a": "Boyle",
+    "b": "Newton",
+    "w": 3
+   },
+   {
+    "a": "Franklin",
+    "b": "Priestley",
+    "w": 3
+   },
+   {
+    "a": "Galileo",
+    "b": "Newton",
+    "w": 3
+   },
+   {
+    "a": "Galileo",
+    "b": "London",
+    "w": 3
+   },
+   {
+    "a": "London",
+    "b": "Maxwell",
+    "w": 3
+   },
+   {
+    "a": "Galileo",
+    "b": "Lavoisier",
+    "w": 3
+   },
+   {
+    "a": "Galileo",
+    "b": "Priestley",
+    "w": 3
+   }
+  ],
+  "slices": 10,
+  "method": "The most-named proper nouns in HathiTrust's per-page word counts (can include places). Two are linked when named on the same page 3+ times. Columns are tenths of the book."
+ }
+}

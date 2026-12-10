@@ -1,0 +1,771 @@
+{
+ "slug": "rainbow-boys",
+ "source": {
+  "name": "HathiTrust",
+  "id": "txu.059173016343984",
+  "title": "Rainbow boys /",
+  "url": "https://babel.hathitrust.org/cgi/pt?id=txu.059173016343984",
+  "edition": "2001"
+ },
+ "method": "word-counts",
+ "auto": true,
+ "role": "page",
+ "label": null,
+ "words": 66535,
+ "sentences": 8534,
+ "pages": 274,
+ "hours_silent": 4.4,
+ "hours_aloud": 7.4,
+ "difficulty": {
+  "fk_grade": 3.0,
+  "words_per_sentence": 7.8,
+  "median_sentence": null,
+  "long_sentence_share": null,
+  "syllables_per_word": 1.31
+ },
+ "dialogue_share": null,
+ "generated": "2026-12-10",
+ "vocabulary": {
+  "unique_words": 5622,
+  "ttr_1000": 0.41,
+  "rare_share": 0.0213,
+  "distinctive": [
+   {
+    "w": "armrest",
+    "n": 10
+   },
+   {
+    "w": "glanced",
+    "n": 66
+   },
+   {
+    "w": "motioned",
+    "n": 8
+   },
+   {
+    "w": "grinned",
+    "n": 20
+   },
+   {
+    "w": "patted",
+    "n": 17
+   },
+   {
+    "w": "leaned",
+    "n": 63
+   },
+   {
+    "w": "homeroom",
+    "n": 8
+   },
+   {
+    "w": "stared",
+    "n": 85
+   },
+   {
+    "w": "nodded",
+    "n": 51
+   },
+   {
+    "w": "nightstand",
+    "n": 10
+   },
+   {
+    "w": "fingernail",
+    "n": 9
+   },
+   {
+    "w": "sighed",
+    "n": 21
+   },
+   {
+    "w": "shrugged",
+    "n": 30
+   },
+   {
+    "w": "gazed",
+    "n": 9
+   },
+   {
+    "w": "hesitated",
+    "n": 15
+   },
+   {
+    "w": "whispered",
+    "n": 34
+   },
+   {
+    "w": "leapt",
+    "n": 11
+   },
+   {
+    "w": "yanked",
+    "n": 8
+   },
+   {
+    "w": "sprang",
+    "n": 11
+   },
+   {
+    "w": "hurried",
+    "n": 10
+   },
+   {
+    "w": "slid",
+    "n": 25
+   },
+   {
+    "w": "phoned",
+    "n": 12
+   },
+   {
+    "w": "dresser",
+    "n": 14
+   },
+   {
+    "w": "queer",
+    "n": 30
+   }
+  ],
+  "words_to_know": [
+   {
+    "w": "glanced",
+    "n": 66
+   },
+   {
+    "w": "sighed",
+    "n": 21
+   },
+   {
+    "w": "grinned",
+    "n": 20
+   },
+   {
+    "w": "patted",
+    "n": 17
+   },
+   {
+    "w": "hesitated",
+    "n": 15
+   },
+   {
+    "w": "phoned",
+    "n": 12
+   },
+   {
+    "w": "sprang",
+    "n": 11
+   },
+   {
+    "w": "leapt",
+    "n": 11
+   },
+   {
+    "w": "nightstand",
+    "n": 10
+   },
+   {
+    "w": "hurried",
+    "n": 10
+   },
+   {
+    "w": "armrest",
+    "n": 10
+   },
+   {
+    "w": "gazed",
+    "n": 9
+   },
+   {
+    "w": "fingernail",
+    "n": 9
+   },
+   {
+    "w": "yanked",
+    "n": 8
+   },
+   {
+    "w": "motioned",
+    "n": 8
+   },
+   {
+    "w": "homeroom",
+    "n": 8
+   },
+   {
+    "w": "fingertips",
+    "n": 8
+   },
+   {
+    "w": "loudspeaker",
+    "n": 7
+   },
+   {
+    "w": "jabbed",
+    "n": 7
+   },
+   {
+    "w": "frowned",
+    "n": 7
+   },
+   {
+    "w": "flicked",
+    "n": 7
+   },
+   {
+    "w": "facilitator",
+    "n": 7
+   },
+   {
+    "w": "blinked",
+    "n": 7
+   },
+   {
+    "w": "winced",
+    "n": 6
+   },
+   {
+    "w": "twirled",
+    "n": 6
+   },
+   {
+    "w": "tugged",
+    "n": 6
+   },
+   {
+    "w": "trembling",
+    "n": 6
+   },
+   {
+    "w": "transgendered",
+    "n": 6
+   },
+   {
+    "w": "quivering",
+    "n": 6
+   },
+   {
+    "w": "pounded",
+    "n": 6
+   }
+  ]
+ },
+ "arc": {
+  "points": [
+   0.31,
+   0.208,
+   0.127,
+   0.061,
+   0.005,
+   -0.089,
+   -0.237,
+   -0.44,
+   -0.566,
+   -0.576,
+   -0.543,
+   -0.475,
+   -0.373,
+   -0.217,
+   -0.082,
+   0.171,
+   0.495,
+   0.82,
+   1.032,
+   1.18,
+   1.274,
+   1.294,
+   1.208,
+   1.135,
+   1.049,
+   0.946,
+   0.764,
+   0.573,
+   0.463,
+   0.374,
+   0.401,
+   0.517,
+   0.636,
+   0.682,
+   0.655,
+   0.699,
+   0.818,
+   0.943,
+   1.05,
+   1.004,
+   0.817,
+   0.562,
+   0.336,
+   0.264,
+   0.135,
+   -0.031,
+   -0.27,
+   -0.464,
+   -0.574,
+   -0.467,
+   -0.202,
+   0.05,
+   0.08,
+   0.205,
+   0.253,
+   0.316,
+   0.299,
+   0.264,
+   0.064,
+   -0.33,
+   -0.713,
+   -0.951,
+   -1.292,
+   -1.539,
+   -1.775,
+   -1.916,
+   -2.029,
+   -2.092,
+   -2.002,
+   -1.854,
+   -1.799,
+   -1.642,
+   -1.499,
+   -1.315,
+   -1.203,
+   -1.069,
+   -0.848,
+   -0.72,
+   -0.652,
+   -0.583,
+   -0.555,
+   -0.538,
+   -0.569,
+   -0.58,
+   -0.607,
+   -0.753,
+   -0.818,
+   -0.791,
+   -0.533,
+   -0.281,
+   -0.03,
+   0.269,
+   0.656,
+   1.045,
+   1.477,
+   1.946,
+   2.196,
+   2.305,
+   2.435,
+   2.622
+  ],
+  "chapter_marks": [],
+  "method": "VADER word sentiment on each page's word counts (no text), 100 equal slices, smoothed, z-scored"
+ },
+ "cast": {
+  "nodes": [
+   {
+    "id": "Kyle",
+    "mentions": 1109,
+    "first_chapter": 1,
+    "by_chapter": [
+     112,
+     126,
+     123,
+     171,
+     70,
+     113,
+     106,
+     80,
+     109,
+     99
+    ]
+   },
+   {
+    "id": "Jason",
+    "mentions": 812,
+    "first_chapter": 1,
+    "by_chapter": [
+     87,
+     72,
+     83,
+     77,
+     37,
+     101,
+     72,
+     93,
+     84,
+     106
+    ]
+   },
+   {
+    "id": "Nelson",
+    "mentions": 809,
+    "first_chapter": 1,
+    "by_chapter": [
+     99,
+     96,
+     47,
+     73,
+     89,
+     99,
+     83,
+     100,
+     88,
+     35
+    ]
+   },
+   {
+    "id": "Debra",
+    "mentions": 93,
+    "first_chapter": 1,
+    "by_chapter": [
+     12,
+     29,
+     26,
+     1,
+     10,
+     2,
+     6,
+     2,
+     0,
+     5
+    ]
+   },
+   {
+    "id": "Jeremy",
+    "mentions": 76,
+    "first_chapter": 4,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     4,
+     8,
+     0,
+     0,
+     29,
+     35,
+     0
+    ]
+   },
+   {
+    "id": "Shea",
+    "mentions": 67,
+    "first_chapter": 1,
+    "by_chapter": [
+     14,
+     7,
+     1,
+     13,
+     14,
+     7,
+     4,
+     0,
+     7,
+     0
+    ]
+   },
+   {
+    "id": "Blake",
+    "mentions": 64,
+    "first_chapter": 1,
+    "by_chapter": [
+     3,
+     0,
+     0,
+     1,
+     54,
+     5,
+     0,
+     0,
+     1,
+     0
+    ]
+   },
+   {
+    "id": "Corey",
+    "mentions": 62,
+    "first_chapter": 1,
+    "by_chapter": [
+     2,
+     7,
+     9,
+     9,
+     0,
+     0,
+     28,
+     2,
+     0,
+     5
+    ]
+   },
+   {
+    "id": "Jack",
+    "mentions": 53,
+    "first_chapter": 1,
+    "by_chapter": [
+     5,
+     18,
+     0,
+     0,
+     0,
+     4,
+     1,
+     20,
+     3,
+     2
+    ]
+   },
+   {
+    "id": "Mueller",
+    "mentions": 45,
+    "first_chapter": 1,
+    "by_chapter": [
+     1,
+     20,
+     3,
+     0,
+     3,
+     2,
+     3,
+     3,
+     6,
+     4
+    ]
+   },
+   {
+    "id": "Melissa",
+    "mentions": 36,
+    "first_chapter": 2,
+    "by_chapter": [
+     0,
+     6,
+     1,
+     2,
+     2,
+     3,
+     8,
+     5,
+     2,
+     7
+    ]
+   },
+   {
+    "id": "Caitlin",
+    "mentions": 32,
+    "first_chapter": 1,
+    "by_chapter": [
+     5,
+     3,
+     0,
+     10,
+     3,
+     5,
+     2,
+     0,
+     4,
+     0
+    ]
+   }
+  ],
+  "edges": [
+   {
+    "a": "Jason",
+    "b": "Kyle",
+    "w": 138
+   },
+   {
+    "a": "Kyle",
+    "b": "Nelson",
+    "w": 121
+   },
+   {
+    "a": "Jason",
+    "b": "Nelson",
+    "w": 85
+   },
+   {
+    "a": "Debra",
+    "b": "Jason",
+    "w": 39
+   },
+   {
+    "a": "Nelson",
+    "b": "Shea",
+    "w": 28
+   },
+   {
+    "a": "Debra",
+    "b": "Kyle",
+    "w": 24
+   },
+   {
+    "a": "Corey",
+    "b": "Jason",
+    "w": 21
+   },
+   {
+    "a": "Kyle",
+    "b": "Shea",
+    "w": 21
+   },
+   {
+    "a": "Caitlin",
+    "b": "Nelson",
+    "w": 20
+   },
+   {
+    "a": "Jack",
+    "b": "Nelson",
+    "w": 20
+   },
+   {
+    "a": "Caitlin",
+    "b": "Shea",
+    "w": 19
+   },
+   {
+    "a": "Jack",
+    "b": "Kyle",
+    "w": 19
+   },
+   {
+    "a": "Kyle",
+    "b": "Mueller",
+    "w": 19
+   },
+   {
+    "a": "Jeremy",
+    "b": "Nelson",
+    "w": 18
+   },
+   {
+    "a": "Mueller",
+    "b": "Nelson",
+    "w": 17
+   },
+   {
+    "a": "Jason",
+    "b": "Melissa",
+    "w": 17
+   },
+   {
+    "a": "Debra",
+    "b": "Nelson",
+    "w": 16
+   },
+   {
+    "a": "Blake",
+    "b": "Nelson",
+    "w": 16
+   },
+   {
+    "a": "Kyle",
+    "b": "Melissa",
+    "w": 15
+   },
+   {
+    "a": "Caitlin",
+    "b": "Kyle",
+    "w": 14
+   },
+   {
+    "a": "Jack",
+    "b": "Jason",
+    "w": 14
+   },
+   {
+    "a": "Jason",
+    "b": "Shea",
+    "w": 13
+   },
+   {
+    "a": "Corey",
+    "b": "Debra",
+    "w": 12
+   },
+   {
+    "a": "Corey",
+    "b": "Kyle",
+    "w": 11
+   },
+   {
+    "a": "Caitlin",
+    "b": "Jason",
+    "w": 10
+   },
+   {
+    "a": "Jeremy",
+    "b": "Kyle",
+    "w": 10
+   },
+   {
+    "a": "Corey",
+    "b": "Nelson",
+    "w": 9
+   },
+   {
+    "a": "Blake",
+    "b": "Kyle",
+    "w": 8
+   },
+   {
+    "a": "Jason",
+    "b": "Mueller",
+    "w": 8
+   },
+   {
+    "a": "Jack",
+    "b": "Mueller",
+    "w": 7
+   },
+   {
+    "a": "Blake",
+    "b": "Shea",
+    "w": 6
+   },
+   {
+    "a": "Blake",
+    "b": "Caitlin",
+    "w": 6
+   },
+   {
+    "a": "Jeremy",
+    "b": "Shea",
+    "w": 6
+   },
+   {
+    "a": "Jason",
+    "b": "Jeremy",
+    "w": 6
+   },
+   {
+    "a": "Caitlin",
+    "b": "Jeremy",
+    "w": 5
+   },
+   {
+    "a": "Blake",
+    "b": "Jason",
+    "w": 4
+   },
+   {
+    "a": "Debra",
+    "b": "Melissa",
+    "w": 4
+   },
+   {
+    "a": "Corey",
+    "b": "Jack",
+    "w": 3
+   },
+   {
+    "a": "Blake",
+    "b": "Jeremy",
+    "w": 3
+   },
+   {
+    "a": "Corey",
+    "b": "Melissa",
+    "w": 3
+   }
+  ],
+  "slices": 10,
+  "method": "The most-named proper nouns in HathiTrust's per-page word counts (can include places). Two are linked when named on the same page 3+ times. Columns are tenths of the book."
+ }
+}

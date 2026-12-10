@@ -1,0 +1,896 @@
+{
+ "slug": "melbourne",
+ "source": {
+  "name": "HathiTrust",
+  "id": "inu.30000053293415",
+  "title": "Melbourne.",
+  "url": "https://babel.hathitrust.org/cgi/pt?id=inu.30000053293415",
+  "edition": "1965"
+ },
+ "method": "word-counts",
+ "auto": true,
+ "role": "page",
+ "label": null,
+ "words": 153847,
+ "sentences": 8245,
+ "pages": 582,
+ "hours_silent": 10.3,
+ "hours_aloud": 17.1,
+ "difficulty": {
+  "fk_grade": 9.4,
+  "words_per_sentence": 18.7,
+  "median_sentence": null,
+  "long_sentence_share": null,
+  "syllables_per_word": 1.5
+ },
+ "dialogue_share": null,
+ "generated": "2026-12-10",
+ "vocabulary": {
+  "unique_words": 11637,
+  "ttr_1000": 0.461,
+  "rare_share": 0.0382,
+  "distinctive": [
+   {
+    "w": "ironical",
+    "n": 17
+   },
+   {
+    "w": "doctrinaire",
+    "n": 9
+   },
+   {
+    "w": "egotism",
+    "n": 12
+   },
+   {
+    "w": "quarrelled",
+    "n": 8
+   },
+   {
+    "w": "discontented",
+    "n": 13
+   },
+   {
+    "w": "candour",
+    "n": 11
+   },
+   {
+    "w": "ignominious",
+    "n": 8
+   },
+   {
+    "w": "disagreeable",
+    "n": 19
+   },
+   {
+    "w": "roused",
+    "n": 13
+   },
+   {
+    "w": "preoccupations",
+    "n": 8
+   },
+   {
+    "w": "soothed",
+    "n": 8
+   },
+   {
+    "w": "sympathized",
+    "n": 8
+   },
+   {
+    "w": "peculiarly",
+    "n": 11
+   },
+   {
+    "w": "gaiety",
+    "n": 10
+   },
+   {
+    "w": "frankness",
+    "n": 8
+   },
+   {
+    "w": "unnaturally",
+    "n": 9
+   },
+   {
+    "w": "exclaimed",
+    "n": 22
+   },
+   {
+    "w": "statesmen",
+    "n": 14
+   },
+   {
+    "w": "agreeable",
+    "n": 28
+   },
+   {
+    "w": "firmness",
+    "n": 11
+   },
+   {
+    "w": "tranquillity",
+    "n": 10
+   },
+   {
+    "w": "strove",
+    "n": 8
+   },
+   {
+    "w": "labourers",
+    "n": 25
+   },
+   {
+    "w": "quarrels",
+    "n": 10
+   }
+  ],
+  "words_to_know": [
+   {
+    "w": "agreeable",
+    "n": 28
+   },
+   {
+    "w": "labourers",
+    "n": 25
+   },
+   {
+    "w": "agitation",
+    "n": 23
+   },
+   {
+    "w": "exclaimed",
+    "n": 22
+   },
+   {
+    "w": "aristocratic",
+    "n": 20
+   },
+   {
+    "w": "emancipation",
+    "n": 19
+   },
+   {
+    "w": "disagreeable",
+    "n": 19
+   },
+   {
+    "w": "ironical",
+    "n": 17
+   },
+   {
+    "w": "statesmen",
+    "n": 14
+   },
+   {
+    "w": "scepticism",
+    "n": 13
+   },
+   {
+    "w": "roused",
+    "n": 13
+   },
+   {
+    "w": "discontented",
+    "n": 13
+   },
+   {
+    "w": "sensibility",
+    "n": 12
+   },
+   {
+    "w": "egotism",
+    "n": 12
+   },
+   {
+    "w": "contrived",
+    "n": 12
+   },
+   {
+    "w": "vigour",
+    "n": 11
+   },
+   {
+    "w": "tiresome",
+    "n": 11
+   },
+   {
+    "w": "shrank",
+    "n": 11
+   },
+   {
+    "w": "sceptical",
+    "n": 11
+   },
+   {
+    "w": "resigns",
+    "n": 11
+   },
+   {
+    "w": "peculiarly",
+    "n": 11
+   },
+   {
+    "w": "mingled",
+    "n": 11
+   },
+   {
+    "w": "instinctive",
+    "n": 11
+   },
+   {
+    "w": "firmness",
+    "n": 11
+   },
+   {
+    "w": "distressing",
+    "n": 11
+   },
+   {
+    "w": "cynicism",
+    "n": 11
+   },
+   {
+    "w": "candour",
+    "n": 11
+   },
+   {
+    "w": "tranquillity",
+    "n": 10
+   },
+   {
+    "w": "sordid",
+    "n": 10
+   },
+   {
+    "w": "quarrels",
+    "n": 10
+   }
+  ]
+ },
+ "arc": {
+  "points": [
+   2.948,
+   2.953,
+   2.914,
+   2.836,
+   2.767,
+   2.663,
+   2.559,
+   2.433,
+   2.234,
+   1.993,
+   1.714,
+   1.48,
+   1.302,
+   1.093,
+   0.908,
+   0.732,
+   0.553,
+   0.417,
+   0.31,
+   0.221,
+   0.088,
+   -0.085,
+   -0.188,
+   -0.294,
+   -0.426,
+   -0.53,
+   -0.612,
+   -0.698,
+   -0.685,
+   -0.62,
+   -0.524,
+   -0.464,
+   -0.421,
+   -0.368,
+   -0.308,
+   -0.285,
+   -0.252,
+   -0.362,
+   -0.488,
+   -0.6,
+   -0.696,
+   -0.776,
+   -0.809,
+   -0.835,
+   -0.772,
+   -0.703,
+   -0.563,
+   -0.447,
+   -0.362,
+   -0.309,
+   -0.266,
+   -0.272,
+   -0.261,
+   -0.31,
+   -0.345,
+   -0.389,
+   -0.413,
+   -0.446,
+   -0.457,
+   -0.454,
+   -0.444,
+   -0.444,
+   -0.43,
+   -0.42,
+   -0.385,
+   -0.323,
+   -0.202,
+   -0.081,
+   0.018,
+   0.115,
+   0.135,
+   0.095,
+   0.015,
+   -0.062,
+   -0.175,
+   -0.369,
+   -0.568,
+   -0.717,
+   -0.79,
+   -0.803,
+   -0.764,
+   -0.705,
+   -0.687,
+   -0.648,
+   -0.536,
+   -0.42,
+   -0.335,
+   -0.365,
+   -0.364,
+   -0.389,
+   -0.393,
+   -0.396,
+   -0.418,
+   -0.484,
+   -0.566,
+   -0.683,
+   -0.687,
+   -0.734,
+   -0.768,
+   -0.839
+  ],
+  "chapter_marks": [],
+  "method": "VADER word sentiment on each page's word counts (no text), 100 equal slices, smoothed, z-scored"
+ },
+ "cast": {
+  "nodes": [
+   {
+    "id": "Melbourne",
+    "mentions": 988,
+    "first_chapter": 1,
+    "by_chapter": [
+     72,
+     36,
+     48,
+     10,
+     95,
+     145,
+     114,
+     151,
+     176,
+     141
+    ]
+   },
+   {
+    "id": "William",
+    "mentions": 390,
+    "first_chapter": 1,
+    "by_chapter": [
+     52,
+     88,
+     70,
+     79,
+     27,
+     9,
+     16,
+     8,
+     1,
+     40
+    ]
+   },
+   {
+    "id": "Caroline",
+    "mentions": 351,
+    "first_chapter": 1,
+    "by_chapter": [
+     6,
+     52,
+     140,
+     63,
+     27,
+     0,
+     31,
+     3,
+     1,
+     28
+    ]
+   },
+   {
+    "id": "Byron",
+    "mentions": 120,
+    "first_chapter": 1,
+    "by_chapter": [
+     1,
+     0,
+     92,
+     10,
+     0,
+     0,
+     0,
+     4,
+     0,
+     13
+    ]
+   },
+   {
+    "id": "Whig",
+    "mentions": 99,
+    "first_chapter": 1,
+    "by_chapter": [
+     18,
+     19,
+     5,
+     7,
+     10,
+     13,
+     8,
+     1,
+     9,
+     9
+    ]
+   },
+   {
+    "id": "Holland",
+    "mentions": 96,
+    "first_chapter": 1,
+    "by_chapter": [
+     20,
+     8,
+     16,
+     2,
+     5,
+     7,
+     8,
+     5,
+     15,
+     10
+    ]
+   },
+   {
+    "id": "England",
+    "mentions": 95,
+    "first_chapter": 1,
+    "by_chapter": [
+     4,
+     7,
+     4,
+     6,
+     12,
+     22,
+     7,
+     8,
+     15,
+     10
+    ]
+   },
+   {
+    "id": "Lamb",
+    "mentions": 93,
+    "first_chapter": 1,
+    "by_chapter": [
+     16,
+     8,
+     12,
+     19,
+     5,
+     1,
+     4,
+     1,
+     1,
+     26
+    ]
+   },
+   {
+    "id": "John",
+    "mentions": 90,
+    "first_chapter": 1,
+    "by_chapter": [
+     4,
+     0,
+     2,
+     0,
+     0,
+     27,
+     16,
+     10,
+     15,
+     16
+    ]
+   },
+   {
+    "id": "Norton",
+    "mentions": 86,
+    "first_chapter": 1,
+    "by_chapter": [
+     3,
+     0,
+     0,
+     0,
+     26,
+     3,
+     33,
+     0,
+     0,
+     21
+    ]
+   },
+   {
+    "id": "Duke",
+    "mentions": 80,
+    "first_chapter": 1,
+    "by_chapter": [
+     9,
+     5,
+     4,
+     4,
+     16,
+     3,
+     3,
+     6,
+     18,
+     12
+    ]
+   },
+   {
+    "id": "Palmerston",
+    "mentions": 79,
+    "first_chapter": 1,
+    "by_chapter": [
+     1,
+     0,
+     0,
+     2,
+     6,
+     12,
+     1,
+     1,
+     40,
+     16
+    ]
+   }
+  ],
+  "edges": [
+   {
+    "a": "Melbourne",
+    "b": "William",
+    "w": 89
+   },
+   {
+    "a": "Caroline",
+    "b": "William",
+    "w": 82
+   },
+   {
+    "a": "Caroline",
+    "b": "Melbourne",
+    "w": 71
+   },
+   {
+    "a": "John",
+    "b": "Melbourne",
+    "w": 45
+   },
+   {
+    "a": "England",
+    "b": "Melbourne",
+    "w": 44
+   },
+   {
+    "a": "Holland",
+    "b": "Melbourne",
+    "w": 43
+   },
+   {
+    "a": "Lamb",
+    "b": "William",
+    "w": 42
+   },
+   {
+    "a": "Byron",
+    "b": "Caroline",
+    "w": 41
+   },
+   {
+    "a": "Melbourne",
+    "b": "Whig",
+    "w": 40
+   },
+   {
+    "a": "Duke",
+    "b": "Melbourne",
+    "w": 39
+   },
+   {
+    "a": "Melbourne",
+    "b": "Norton",
+    "w": 36
+   },
+   {
+    "a": "Whig",
+    "b": "William",
+    "w": 35
+   },
+   {
+    "a": "Caroline",
+    "b": "Lamb",
+    "w": 31
+   },
+   {
+    "a": "Caroline",
+    "b": "Norton",
+    "w": 30
+   },
+   {
+    "a": "Melbourne",
+    "b": "Palmerston",
+    "w": 29
+   },
+   {
+    "a": "Lamb",
+    "b": "Melbourne",
+    "w": 26
+   },
+   {
+    "a": "England",
+    "b": "William",
+    "w": 26
+   },
+   {
+    "a": "Duke",
+    "b": "William",
+    "w": 26
+   },
+   {
+    "a": "Byron",
+    "b": "Melbourne",
+    "w": 25
+   },
+   {
+    "a": "Byron",
+    "b": "William",
+    "w": 22
+   },
+   {
+    "a": "Holland",
+    "b": "William",
+    "w": 21
+   },
+   {
+    "a": "John",
+    "b": "William",
+    "w": 18
+   },
+   {
+    "a": "England",
+    "b": "Whig",
+    "w": 15
+   },
+   {
+    "a": "Caroline",
+    "b": "Holland",
+    "w": 15
+   },
+   {
+    "a": "Caroline",
+    "b": "Duke",
+    "w": 15
+   },
+   {
+    "a": "John",
+    "b": "Whig",
+    "w": 15
+   },
+   {
+    "a": "Duke",
+    "b": "Whig",
+    "w": 14
+   },
+   {
+    "a": "Holland",
+    "b": "Whig",
+    "w": 14
+   },
+   {
+    "a": "Palmerston",
+    "b": "William",
+    "w": 14
+   },
+   {
+    "a": "Duke",
+    "b": "England",
+    "w": 14
+   },
+   {
+    "a": "England",
+    "b": "John",
+    "w": 14
+   },
+   {
+    "a": "England",
+    "b": "Palmerston",
+    "w": 14
+   },
+   {
+    "a": "John",
+    "b": "Palmerston",
+    "w": 13
+   },
+   {
+    "a": "Duke",
+    "b": "John",
+    "w": 12
+   },
+   {
+    "a": "Norton",
+    "b": "William",
+    "w": 11
+   },
+   {
+    "a": "Byron",
+    "b": "Lamb",
+    "w": 11
+   },
+   {
+    "a": "Caroline",
+    "b": "England",
+    "w": 11
+   },
+   {
+    "a": "Caroline",
+    "b": "Whig",
+    "w": 10
+   },
+   {
+    "a": "Duke",
+    "b": "Palmerston",
+    "w": 10
+   },
+   {
+    "a": "Holland",
+    "b": "Palmerston",
+    "w": 10
+   },
+   {
+    "a": "Lamb",
+    "b": "Whig",
+    "w": 9
+   },
+   {
+    "a": "Duke",
+    "b": "Holland",
+    "w": 9
+   },
+   {
+    "a": "Holland",
+    "b": "Lamb",
+    "w": 9
+   },
+   {
+    "a": "England",
+    "b": "Holland",
+    "w": 9
+   },
+   {
+    "a": "Holland",
+    "b": "John",
+    "w": 9
+   },
+   {
+    "a": "Lamb",
+    "b": "Norton",
+    "w": 8
+   },
+   {
+    "a": "Duke",
+    "b": "Lamb",
+    "w": 8
+   },
+   {
+    "a": "Lamb",
+    "b": "Palmerston",
+    "w": 8
+   },
+   {
+    "a": "Norton",
+    "b": "Whig",
+    "w": 8
+   },
+   {
+    "a": "Caroline",
+    "b": "John",
+    "w": 7
+   },
+   {
+    "a": "Palmerston",
+    "b": "Whig",
+    "w": 7
+   },
+   {
+    "a": "England",
+    "b": "Norton",
+    "w": 7
+   },
+   {
+    "a": "Holland",
+    "b": "Norton",
+    "w": 7
+   },
+   {
+    "a": "Caroline",
+    "b": "Palmerston",
+    "w": 7
+   },
+   {
+    "a": "England",
+    "b": "Lamb",
+    "w": 6
+   },
+   {
+    "a": "Byron",
+    "b": "Holland",
+    "w": 5
+   },
+   {
+    "a": "John",
+    "b": "Lamb",
+    "w": 5
+   },
+   {
+    "a": "Duke",
+    "b": "Norton",
+    "w": 5
+   },
+   {
+    "a": "Byron",
+    "b": "Norton",
+    "w": 4
+   },
+   {
+    "a": "Byron",
+    "b": "England",
+    "w": 4
+   },
+   {
+    "a": "John",
+    "b": "Norton",
+    "w": 4
+   },
+   {
+    "a": "Byron",
+    "b": "Palmerston",
+    "w": 4
+   },
+   {
+    "a": "Byron",
+    "b": "John",
+    "w": 3
+   },
+   {
+    "a": "Byron",
+    "b": "Whig",
+    "w": 3
+   },
+   {
+    "a": "Norton",
+    "b": "Palmerston",
+    "w": 3
+   }
+  ],
+  "slices": 10,
+  "method": "The most-named proper nouns in HathiTrust's per-page word counts (can include places). Two are linked when named on the same page 3+ times. Columns are tenths of the book."
+ }
+}

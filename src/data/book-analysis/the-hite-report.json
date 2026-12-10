@@ -1,0 +1,539 @@
+{
+ "slug": "the-hite-report",
+ "source": {
+  "name": "HathiTrust",
+  "id": "uva.x000330341",
+  "title": "The Hite report : a nationwide study on female sexuality /",
+  "url": "https://babel.hathitrust.org/cgi/pt?id=uva.x000330341",
+  "edition": "1976"
+ },
+ "method": "word-counts",
+ "auto": true,
+ "role": "page",
+ "label": null,
+ "words": 187292,
+ "sentences": 11155,
+ "pages": 475,
+ "hours_silent": 12.5,
+ "hours_aloud": 20.8,
+ "difficulty": {
+  "fk_grade": 8.4,
+  "words_per_sentence": 16.8,
+  "median_sentence": null,
+  "long_sentence_share": null,
+  "syllables_per_word": 1.48
+ },
+ "dialogue_share": null,
+ "generated": "2026-12-10",
+ "vocabulary": {
+  "unique_words": 9217,
+  "ttr_1000": 0.373,
+  "rare_share": 0.0216,
+  "distinctive": [
+   {
+    "w": "clitoral",
+    "n": 431
+   },
+   {
+    "w": "clitoris",
+    "n": 491
+   },
+   {
+    "w": "orgasmed",
+    "n": 28
+   },
+   {
+    "w": "vulval",
+    "n": 13
+   },
+   {
+    "w": "cunnilingus",
+    "n": 90
+   },
+   {
+    "w": "orgasm",
+    "n": 1692
+   },
+   {
+    "w": "orgasms",
+    "n": 523
+   },
+   {
+    "w": "hangups",
+    "n": 11
+   },
+   {
+    "w": "intercourse",
+    "n": 913
+   },
+   {
+    "w": "masturbated",
+    "n": 52
+   },
+   {
+    "w": "masturbate",
+    "n": 222
+   },
+   {
+    "w": "hangup",
+    "n": 8
+   },
+   {
+    "w": "vaginally",
+    "n": 12
+   },
+   {
+    "w": "masturbation",
+    "n": 318
+   },
+   {
+    "w": "arousal",
+    "n": 138
+   },
+   {
+    "w": "stimulation",
+    "n": 497
+   },
+   {
+    "w": "minora",
+    "n": 9
+   },
+   {
+    "w": "labia",
+    "n": 45
+   },
+   {
+    "w": "lovemaking",
+    "n": 31
+   },
+   {
+    "w": "vaginal",
+    "n": 223
+   },
+   {
+    "w": "fellatio",
+    "n": 25
+   },
+   {
+    "w": "coitus",
+    "n": 24
+   },
+   {
+    "w": "foreplay",
+    "n": 80
+   },
+   {
+    "w": "vibrator",
+    "n": 97
+   }
+  ],
+  "words_to_know": [
+   {
+    "w": "orgasms",
+    "n": 523
+   },
+   {
+    "w": "clitoris",
+    "n": 491
+   },
+   {
+    "w": "clitoral",
+    "n": 431
+   },
+   {
+    "w": "masturbate",
+    "n": 222
+   },
+   {
+    "w": "arousal",
+    "n": 138
+   },
+   {
+    "w": "vibrator",
+    "n": 97
+   },
+   {
+    "w": "cunnilingus",
+    "n": 90
+   },
+   {
+    "w": "foreplay",
+    "n": 80
+   },
+   {
+    "w": "genitals",
+    "n": 67
+   },
+   {
+    "w": "thrusting",
+    "n": 62
+   },
+   {
+    "w": "pubic",
+    "n": 61
+   },
+   {
+    "w": "contractions",
+    "n": 58
+   },
+   {
+    "w": "masturbated",
+    "n": 52
+   },
+   {
+    "w": "closeness",
+    "n": 51
+   },
+   {
+    "w": "labia",
+    "n": 45
+   },
+   {
+    "w": "sensations",
+    "n": 40
+   },
+   {
+    "w": "pleasurable",
+    "n": 34
+   },
+   {
+    "w": "pelvis",
+    "n": 33
+   },
+   {
+    "w": "questionnaires",
+    "n": 32
+   },
+   {
+    "w": "lovemaking",
+    "n": 31
+   },
+   {
+    "w": "stroking",
+    "n": 25
+   },
+   {
+    "w": "orgasmic",
+    "n": 25
+   },
+   {
+    "w": "fellatio",
+    "n": 25
+   },
+   {
+    "w": "caress",
+    "n": 25
+   },
+   {
+    "w": "fantasize",
+    "n": 24
+   },
+   {
+    "w": "coitus",
+    "n": 24
+   },
+   {
+    "w": "caressing",
+    "n": 23
+   },
+   {
+    "w": "petting",
+    "n": 22
+   },
+   {
+    "w": "rhythmically",
+    "n": 21
+   },
+   {
+    "w": "massaging",
+    "n": 21
+   }
+  ]
+ },
+ "arc": {
+  "points": [
+   0.475,
+   0.391,
+   0.355,
+   0.345,
+   0.352,
+   0.221,
+   0.244,
+   0.348,
+   0.48,
+   0.565,
+   0.632,
+   0.677,
+   0.622,
+   0.502,
+   0.334,
+   0.133,
+   -0.095,
+   -0.284,
+   -0.468,
+   -0.6,
+   -0.754,
+   -0.752,
+   -0.706,
+   -0.578,
+   -0.467,
+   -0.368,
+   -0.324,
+   -0.263,
+   -0.23,
+   -0.205,
+   -0.263,
+   -0.331,
+   -0.482,
+   -0.688,
+   -0.874,
+   -1.035,
+   -1.19,
+   -1.295,
+   -1.347,
+   -1.392,
+   -1.354,
+   -1.187,
+   -0.929,
+   -0.694,
+   -0.499,
+   -0.334,
+   -0.241,
+   -0.154,
+   -0.044,
+   -0.015,
+   -0.066,
+   -0.149,
+   -0.257,
+   -0.309,
+   -0.364,
+   -0.331,
+   -0.258,
+   -0.182,
+   -0.059,
+   0.114,
+   0.333,
+   0.61,
+   0.863,
+   1.176,
+   1.402,
+   1.452,
+   1.364,
+   1.163,
+   0.792,
+   0.299,
+   -0.261,
+   -0.802,
+   -1.385,
+   -1.902,
+   -2.213,
+   -2.321,
+   -2.271,
+   -2.036,
+   -1.71,
+   -1.26,
+   -0.821,
+   -0.337,
+   0.148,
+   0.564,
+   0.933,
+   1.248,
+   1.518,
+   1.785,
+   1.924,
+   2.016,
+   2.03,
+   1.982,
+   1.899,
+   1.718,
+   1.474,
+   1.188,
+   1.01,
+   0.843,
+   0.685,
+   0.528
+  ],
+  "chapter_marks": [],
+  "method": "VADER word sentiment on each page's word counts (no text), 100 equal slices, smoothed, z-scored"
+ },
+ "cast": {
+  "nodes": [
+   {
+    "id": "Johnson",
+    "mentions": 47,
+    "first_chapter": 1,
+    "by_chapter": [
+     2,
+     0,
+     9,
+     11,
+     15,
+     1,
+     1,
+     0,
+     2,
+     6
+    ]
+   },
+   {
+    "id": "York",
+    "mentions": 40,
+    "first_chapter": 1,
+    "by_chapter": [
+     7,
+     0,
+     0,
+     0,
+     0,
+     1,
+     0,
+     4,
+     2,
+     26
+    ]
+   },
+   {
+    "id": "Kinsey",
+    "mentions": 38,
+    "first_chapter": 1,
+    "by_chapter": [
+     1,
+     0,
+     1,
+     16,
+     1,
+     0,
+     6,
+     3,
+     0,
+     10
+    ]
+   },
+   {
+    "id": "Sherfey",
+    "mentions": 30,
+    "first_chapter": 1,
+    "by_chapter": [
+     1,
+     0,
+     10,
+     4,
+     4,
+     0,
+     1,
+     0,
+     1,
+     9
+    ]
+   },
+   {
+    "id": "Fisher",
+    "mentions": 23,
+    "first_chapter": 1,
+    "by_chapter": [
+     2,
+     0,
+     2,
+     11,
+     0,
+     0,
+     4,
+     0,
+     0,
+     4
+    ]
+   },
+   {
+    "id": "Kaplan",
+    "mentions": 15,
+    "first_chapter": 1,
+    "by_chapter": [
+     1,
+     0,
+     4,
+     3,
+     0,
+     0,
+     1,
+     0,
+     1,
+     5
+    ]
+   }
+  ],
+  "edges": [
+   {
+    "a": "Johnson",
+    "b": "Sherfey",
+    "w": 9
+   },
+   {
+    "a": "Kinsey",
+    "b": "York",
+    "w": 5
+   },
+   {
+    "a": "Fisher",
+    "b": "Kinsey",
+    "w": 5
+   },
+   {
+    "a": "Kaplan",
+    "b": "Kinsey",
+    "w": 5
+   },
+   {
+    "a": "Fisher",
+    "b": "Sherfey",
+    "w": 5
+   },
+   {
+    "a": "Kaplan",
+    "b": "Sherfey",
+    "w": 5
+   },
+   {
+    "a": "Fisher",
+    "b": "Kaplan",
+    "w": 5
+   },
+   {
+    "a": "Johnson",
+    "b": "Kinsey",
+    "w": 5
+   },
+   {
+    "a": "Sherfey",
+    "b": "York",
+    "w": 4
+   },
+   {
+    "a": "Kaplan",
+    "b": "York",
+    "w": 4
+   },
+   {
+    "a": "Kinsey",
+    "b": "Sherfey",
+    "w": 4
+   },
+   {
+    "a": "Fisher",
+    "b": "York",
+    "w": 3
+   },
+   {
+    "a": "Johnson",
+    "b": "Kaplan",
+    "w": 3
+   },
+   {
+    "a": "Fisher",
+    "b": "Johnson",
+    "w": 3
+   }
+  ],
+  "slices": 10,
+  "method": "The most-named proper nouns in HathiTrust's per-page word counts (can include places). Two are linked when named on the same page 3+ times. Columns are tenths of the book."
+ }
+}

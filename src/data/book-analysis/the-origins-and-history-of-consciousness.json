@@ -1,0 +1,756 @@
+{
+ "slug": "the-origins-and-history-of-consciousness",
+ "source": {
+  "name": "HathiTrust",
+  "id": "mdp.49015000622804",
+  "title": "The origins and history of consciousness /",
+  "url": "https://babel.hathitrust.org/cgi/pt?id=mdp.49015000622804",
+  "edition": "1954"
+ },
+ "method": "word-counts",
+ "auto": true,
+ "role": "page",
+ "label": null,
+ "words": 159273,
+ "sentences": 7200,
+ "pages": 539,
+ "hours_silent": 10.6,
+ "hours_aloud": 17.7,
+ "difficulty": {
+  "fk_grade": 12.7,
+  "words_per_sentence": 22.1,
+  "median_sentence": null,
+  "long_sentence_share": null,
+  "syllables_per_word": 1.67
+ },
+ "dialogue_share": null,
+ "generated": "2026-12-10",
+ "vocabulary": {
+  "unique_words": 11320,
+  "ttr_1000": 0.417,
+  "rare_share": 0.0556,
+  "distinctive": [
+   {
+    "w": "uroboros",
+    "n": 209
+   },
+   {
+    "w": "personalistic",
+    "n": 34
+   },
+   {
+    "w": "djed",
+    "n": 45
+   },
+   {
+    "w": "transpersonal",
+    "n": 157
+   },
+   {
+    "w": "introjection",
+    "n": 14
+   },
+   {
+    "w": "stadial",
+    "n": 11
+   },
+   {
+    "w": "autarchy",
+    "n": 13
+   },
+   {
+    "w": "mythologically",
+    "n": 21
+   },
+   {
+    "w": "totemism",
+    "n": 13
+   },
+   {
+    "w": "chthonic",
+    "n": 24
+   },
+   {
+    "w": "matriarchal",
+    "n": 85
+   },
+   {
+    "w": "illus",
+    "n": 150
+   },
+   {
+    "w": "cabala",
+    "n": 12
+   },
+   {
+    "w": "pleroma",
+    "n": 9
+   },
+   {
+    "w": "phallus",
+    "n": 97
+   },
+   {
+    "w": "orgiastic",
+    "n": 20
+   },
+   {
+    "w": "symbolical",
+    "n": 16
+   },
+   {
+    "w": "individuation",
+    "n": 25
+   },
+   {
+    "w": "archetypal",
+    "n": 161
+   },
+   {
+    "w": "psychophysical",
+    "n": 14
+   },
+   {
+    "w": "emotionality",
+    "n": 20
+   },
+   {
+    "w": "ontogenetic",
+    "n": 12
+   },
+   {
+    "w": "castration",
+    "n": 116
+   },
+   {
+    "w": "hermaphroditic",
+    "n": 15
+   }
+  ],
+  "words_to_know": [
+   {
+    "w": "archetypal",
+    "n": 161
+   },
+   {
+    "w": "transpersonal",
+    "n": 157
+   },
+   {
+    "w": "illus",
+    "n": 150
+   },
+   {
+    "w": "archetype",
+    "n": 128
+   },
+   {
+    "w": "castration",
+    "n": 116
+   },
+   {
+    "w": "archetypes",
+    "n": 98
+   },
+   {
+    "w": "phallus",
+    "n": 97
+   },
+   {
+    "w": "mythological",
+    "n": 93
+   },
+   {
+    "w": "libido",
+    "n": 90
+   },
+   {
+    "w": "patriarchal",
+    "n": 89
+   },
+   {
+    "w": "matriarchal",
+    "n": 85
+   },
+   {
+    "w": "primordial",
+    "n": 68
+   },
+   {
+    "w": "opposites",
+    "n": 65
+   },
+   {
+    "w": "phallic",
+    "n": 57
+   },
+   {
+    "w": "anima",
+    "n": 52
+   },
+   {
+    "w": "wholeness",
+    "n": 51
+   },
+   {
+    "w": "personalization",
+    "n": 43
+   },
+   {
+    "w": "dismemberment",
+    "n": 43
+   },
+   {
+    "w": "totem",
+    "n": 36
+   },
+   {
+    "w": "assimilation",
+    "n": 34
+   },
+   {
+    "w": "devouring",
+    "n": 33
+   },
+   {
+    "w": "patriarchate",
+    "n": 32
+   },
+   {
+    "w": "totality",
+    "n": 30
+   },
+   {
+    "w": "slaying",
+    "n": 30
+   },
+   {
+    "w": "instinctive",
+    "n": 30
+   },
+   {
+    "w": "symbolized",
+    "n": 28
+   },
+   {
+    "w": "mystique",
+    "n": 28
+   },
+   {
+    "w": "infantile",
+    "n": 28
+   },
+   {
+    "w": "individuality",
+    "n": 28
+   },
+   {
+    "w": "goddesses",
+    "n": 27
+   }
+  ]
+ },
+ "arc": {
+  "points": [
+   2.08,
+   2.04,
+   1.948,
+   1.853,
+   1.781,
+   1.696,
+   1.585,
+   1.375,
+   1.154,
+   0.907,
+   0.621,
+   0.409,
+   0.22,
+   -0.004,
+   -0.281,
+   -0.542,
+   -0.783,
+   -1.036,
+   -1.191,
+   -1.278,
+   -1.471,
+   -1.725,
+   -1.944,
+   -2.057,
+   -2.072,
+   -1.974,
+   -1.71,
+   -1.48,
+   -1.281,
+   -0.938,
+   -0.469,
+   -0.033,
+   0.274,
+   0.445,
+   0.487,
+   0.295,
+   0.103,
+   -0.02,
+   -0.216,
+   -0.424,
+   -0.55,
+   -0.597,
+   -0.607,
+   -0.572,
+   -0.39,
+   -0.196,
+   -0.074,
+   0.055,
+   0.093,
+   0.059,
+   0.055,
+   0.1,
+   0.242,
+   0.342,
+   0.337,
+   0.377,
+   0.431,
+   0.514,
+   0.612,
+   0.657,
+   0.705,
+   0.643,
+   0.569,
+   0.568,
+   0.486,
+   0.434,
+   0.424,
+   0.455,
+   0.434,
+   0.36,
+   0.362,
+   0.432,
+   0.563,
+   0.782,
+   0.923,
+   0.962,
+   0.917,
+   0.91,
+   0.932,
+   0.879,
+   0.747,
+   0.552,
+   0.33,
+   0.207,
+   0.192,
+   0.257,
+   0.302,
+   0.222,
+   0.096,
+   -0.01,
+   -0.093,
+   -0.226,
+   -0.518,
+   -0.876,
+   -1.328,
+   -1.675,
+   -1.835,
+   -1.941,
+   -2.077,
+   -2.296
+  ],
+  "chapter_marks": [],
+  "method": "VADER word sentiment on each page's word counts (no text), 100 equal slices, smoothed, z-scored"
+ },
+ "cast": {
+  "nodes": [
+   {
+    "id": "Osiris",
+    "mentions": 310,
+    "first_chapter": 1,
+    "by_chapter": [
+     5,
+     45,
+     9,
+     6,
+     6,
+     203,
+     0,
+     1,
+     3,
+     32
+    ]
+   },
+   {
+    "id": "Horus",
+    "mentions": 118,
+    "first_chapter": 1,
+    "by_chapter": [
+     2,
+     31,
+     0,
+     6,
+     5,
+     67,
+     0,
+     1,
+     1,
+     5
+    ]
+   },
+   {
+    "id": "Isis",
+    "mentions": 112,
+    "first_chapter": 1,
+    "by_chapter": [
+     3,
+     63,
+     5,
+     4,
+     3,
+     27,
+     0,
+     0,
+     0,
+     7
+    ]
+   },
+   {
+    "id": "Jung",
+    "mentions": 106,
+    "first_chapter": 1,
+    "by_chapter": [
+     13,
+     4,
+     5,
+     17,
+     10,
+     6,
+     8,
+     13,
+     17,
+     13
+    ]
+   },
+   {
+    "id": "Egypt",
+    "mentions": 89,
+    "first_chapter": 1,
+    "by_chapter": [
+     12,
+     24,
+     12,
+     4,
+     0,
+     28,
+     0,
+     1,
+     0,
+     8
+    ]
+   },
+   {
+    "id": "London",
+    "mentions": 62,
+    "first_chapter": 1,
+    "by_chapter": [
+     6,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     56
+    ]
+   },
+   {
+    "id": "York",
+    "mentions": 57,
+    "first_chapter": 1,
+    "by_chapter": [
+     9,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     48
+    ]
+   },
+   {
+    "id": "Perseus",
+    "mentions": 37,
+    "first_chapter": 1,
+    "by_chapter": [
+     5,
+     0,
+     2,
+     3,
+     21,
+     1,
+     0,
+     0,
+     0,
+     5
+    ]
+   },
+   {
+    "id": "Aphrodite",
+    "mentions": 32,
+    "first_chapter": 1,
+    "by_chapter": [
+     1,
+     7,
+     19,
+     0,
+     4,
+     0,
+     0,
+     0,
+     0,
+     1
+    ]
+   },
+   {
+    "id": "Bata",
+    "mentions": 29,
+    "first_chapter": 2,
+    "by_chapter": [
+     0,
+     22,
+     2,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     5
+    ]
+   },
+   {
+    "id": "Oedipus",
+    "mentions": 29,
+    "first_chapter": 1,
+    "by_chapter": [
+     1,
+     0,
+     3,
+     15,
+     3,
+     0,
+     0,
+     3,
+     1,
+     3
+    ]
+   },
+   {
+    "id": "Zeus",
+    "mentions": 26,
+    "first_chapter": 1,
+    "by_chapter": [
+     1,
+     9,
+     5,
+     4,
+     5,
+     0,
+     0,
+     0,
+     0,
+     2
+    ]
+   }
+  ],
+  "edges": [
+   {
+    "a": "Isis",
+    "b": "Osiris",
+    "w": 38
+   },
+   {
+    "a": "Horus",
+    "b": "Osiris",
+    "w": 37
+   },
+   {
+    "a": "Egypt",
+    "b": "Osiris",
+    "w": 26
+   },
+   {
+    "a": "Horus",
+    "b": "Isis",
+    "w": 24
+   },
+   {
+    "a": "Egypt",
+    "b": "Isis",
+    "w": 19
+   },
+   {
+    "a": "London",
+    "b": "York",
+    "w": 18
+   },
+   {
+    "a": "Egypt",
+    "b": "Horus",
+    "w": 14
+   },
+   {
+    "a": "Bata",
+    "b": "Osiris",
+    "w": 9
+   },
+   {
+    "a": "Bata",
+    "b": "Isis",
+    "w": 8
+   },
+   {
+    "a": "Aphrodite",
+    "b": "Egypt",
+    "w": 7
+   },
+   {
+    "a": "Osiris",
+    "b": "Perseus",
+    "w": 7
+   },
+   {
+    "a": "Jung",
+    "b": "York",
+    "w": 7
+   },
+   {
+    "a": "Aphrodite",
+    "b": "Osiris",
+    "w": 6
+   },
+   {
+    "a": "Jung",
+    "b": "London",
+    "w": 6
+   },
+   {
+    "a": "Isis",
+    "b": "Perseus",
+    "w": 5
+   },
+   {
+    "a": "Isis",
+    "b": "Zeus",
+    "w": 5
+   },
+   {
+    "a": "Jung",
+    "b": "Osiris",
+    "w": 5
+   },
+   {
+    "a": "Egypt",
+    "b": "London",
+    "w": 4
+   },
+   {
+    "a": "Egypt",
+    "b": "York",
+    "w": 4
+   },
+   {
+    "a": "Horus",
+    "b": "Perseus",
+    "w": 4
+   },
+   {
+    "a": "Egypt",
+    "b": "Zeus",
+    "w": 4
+   },
+   {
+    "a": "Perseus",
+    "b": "Zeus",
+    "w": 4
+   },
+   {
+    "a": "Horus",
+    "b": "Jung",
+    "w": 4
+   },
+   {
+    "a": "London",
+    "b": "Osiris",
+    "w": 3
+   },
+   {
+    "a": "Osiris",
+    "b": "York",
+    "w": 3
+   },
+   {
+    "a": "Egypt",
+    "b": "Jung",
+    "w": 3
+   },
+   {
+    "a": "Horus",
+    "b": "Zeus",
+    "w": 3
+   },
+   {
+    "a": "Bata",
+    "b": "Egypt",
+    "w": 3
+   },
+   {
+    "a": "Aphrodite",
+    "b": "Isis",
+    "w": 3
+   },
+   {
+    "a": "Aphrodite",
+    "b": "Zeus",
+    "w": 3
+   },
+   {
+    "a": "Osiris",
+    "b": "Zeus",
+    "w": 3
+   },
+   {
+    "a": "Aphrodite",
+    "b": "Oedipus",
+    "w": 3
+   },
+   {
+    "a": "Jung",
+    "b": "Oedipus",
+    "w": 3
+   },
+   {
+    "a": "Oedipus",
+    "b": "Osiris",
+    "w": 3
+   },
+   {
+    "a": "Horus",
+    "b": "Oedipus",
+    "w": 3
+   },
+   {
+    "a": "Isis",
+    "b": "Oedipus",
+    "w": 3
+   },
+   {
+    "a": "Isis",
+    "b": "Jung",
+    "w": 3
+   }
+  ],
+  "slices": 10,
+  "method": "The most-named proper nouns in HathiTrust's per-page word counts (can include places). Two are linked when named on the same page 3+ times. Columns are tenths of the book."
+ }
+}

@@ -1,0 +1,704 @@
+{
+ "slug": "darkness-at-noon",
+ "source": {
+  "name": "HathiTrust",
+  "id": "mdp.39015000674427",
+  "title": "Darkness at noon /",
+  "url": "https://babel.hathitrust.org/cgi/pt?id=mdp.39015000674427",
+  "edition": "1941"
+ },
+ "method": "word-counts",
+ "auto": true,
+ "role": "page",
+ "label": null,
+ "words": 80437,
+ "sentences": 5131,
+ "pages": 292,
+ "hours_silent": 5.4,
+ "hours_aloud": 8.9,
+ "difficulty": {
+  "fk_grade": 7.5,
+  "words_per_sentence": 15.7,
+  "median_sentence": null,
+  "long_sentence_share": null,
+  "syllables_per_word": 1.44
+ },
+ "dialogue_share": null,
+ "generated": "2026-12-10",
+ "vocabulary": {
+  "unique_words": 6965,
+  "ttr_1000": 0.423,
+  "rare_share": 0.0303,
+  "distinctive": [
+   {
+    "w": "pince",
+    "n": 67
+   },
+   {
+    "w": "warder",
+    "n": 54
+   },
+   {
+    "w": "smilingly",
+    "n": 8
+   },
+   {
+    "w": "expressionless",
+    "n": 24
+   },
+   {
+    "w": "creaked",
+    "n": 8
+   },
+   {
+    "w": "stiffly",
+    "n": 12
+   },
+   {
+    "w": "oppositional",
+    "n": 19
+   },
+   {
+    "w": "leant",
+    "n": 11
+   },
+   {
+    "w": "saboteurs",
+    "n": 11
+   },
+   {
+    "w": "scapegoats",
+    "n": 11
+   },
+   {
+    "w": "whimpering",
+    "n": 11
+   },
+   {
+    "w": "legation",
+    "n": 12
+   },
+   {
+    "w": "stenographer",
+    "n": 9
+   },
+   {
+    "w": "uneasiness",
+    "n": 8
+   },
+   {
+    "w": "murmured",
+    "n": 8
+   },
+   {
+    "w": "toothache",
+    "n": 13
+   },
+   {
+    "w": "instigation",
+    "n": 9
+   },
+   {
+    "w": "tapped",
+    "n": 75
+   },
+   {
+    "w": "bunk",
+    "n": 43
+   },
+   {
+    "w": "blinked",
+    "n": 13
+   },
+   {
+    "w": "dictating",
+    "n": 11
+   },
+   {
+    "w": "whitewashed",
+    "n": 8
+   },
+   {
+    "w": "cynic",
+    "n": 8
+   },
+   {
+    "w": "shaven",
+    "n": 8
+   }
+  ],
+  "words_to_know": [
+   {
+    "w": "warder",
+    "n": 54
+   },
+   {
+    "w": "expressionless",
+    "n": 24
+   },
+   {
+    "w": "oppositional",
+    "n": 19
+   },
+   {
+    "w": "cuffs",
+    "n": 17
+   },
+   {
+    "w": "drumming",
+    "n": 16
+   },
+   {
+    "w": "toothache",
+    "n": 13
+   },
+   {
+    "w": "blinked",
+    "n": 13
+   },
+   {
+    "w": "stiffly",
+    "n": 12
+   },
+   {
+    "w": "legation",
+    "n": 12
+   },
+   {
+    "w": "whimpering",
+    "n": 11
+   },
+   {
+    "w": "uniformed",
+    "n": 11
+   },
+   {
+    "w": "scapegoats",
+    "n": 11
+   },
+   {
+    "w": "saboteurs",
+    "n": 11
+   },
+   {
+    "w": "leant",
+    "n": 11
+   },
+   {
+    "w": "dictating",
+    "n": 11
+   },
+   {
+    "w": "breathed",
+    "n": 11
+   },
+   {
+    "w": "absurdity",
+    "n": 11
+   },
+   {
+    "w": "humming",
+    "n": 10
+   },
+   {
+    "w": "hammering",
+    "n": 10
+   },
+   {
+    "w": "stenographer",
+    "n": 9
+   },
+   {
+    "w": "pamphlets",
+    "n": 9
+   },
+   {
+    "w": "instigation",
+    "n": 9
+   },
+   {
+    "w": "whitewashed",
+    "n": 8
+   },
+   {
+    "w": "uneasiness",
+    "n": 8
+   },
+   {
+    "w": "shaven",
+    "n": 8
+   },
+   {
+    "w": "reflector",
+    "n": 8
+   },
+   {
+    "w": "murmured",
+    "n": 8
+   },
+   {
+    "w": "inflamed",
+    "n": 8
+   },
+   {
+    "w": "grasped",
+    "n": 8
+   },
+   {
+    "w": "cynic",
+    "n": 8
+   }
+  ]
+ },
+ "arc": {
+  "points": [
+   -0.983,
+   -1.055,
+   -1.149,
+   -1.105,
+   -1.096,
+   -1.083,
+   -0.993,
+   -0.782,
+   -0.499,
+   -0.31,
+   -0.034,
+   0.257,
+   0.439,
+   0.653,
+   0.786,
+   0.964,
+   1.057,
+   1.052,
+   1.157,
+   1.164,
+   1.257,
+   1.33,
+   1.425,
+   1.486,
+   1.456,
+   1.49,
+   1.51,
+   1.525,
+   1.55,
+   1.461,
+   1.392,
+   1.318,
+   1.248,
+   1.149,
+   0.943,
+   0.842,
+   0.711,
+   0.631,
+   0.614,
+   0.557,
+   0.365,
+   0.181,
+   0.038,
+   -0.018,
+   -0.194,
+   -0.373,
+   -0.589,
+   -0.868,
+   -1.085,
+   -1.213,
+   -1.293,
+   -1.377,
+   -1.416,
+   -1.411,
+   -1.361,
+   -1.322,
+   -1.222,
+   -1.159,
+   -1.03,
+   -1.012,
+   -0.945,
+   -1.009,
+   -1.078,
+   -1.203,
+   -1.278,
+   -1.288,
+   -1.231,
+   -1.221,
+   -1.152,
+   -1.16,
+   -1.104,
+   -0.902,
+   -0.713,
+   -0.526,
+   -0.478,
+   -0.467,
+   -0.379,
+   -0.207,
+   0.058,
+   0.448,
+   0.644,
+   0.877,
+   1.09,
+   1.348,
+   1.526,
+   1.566,
+   1.543,
+   1.405,
+   1.021,
+   0.694,
+   0.384,
+   0.099,
+   -0.165,
+   -0.309,
+   -0.33,
+   -0.38,
+   -0.437,
+   -0.357,
+   -0.239,
+   -0.123
+  ],
+  "chapter_marks": [],
+  "method": "VADER word sentiment on each page's word counts (no text), 100 equal slices, smoothed, z-scored"
+ },
+ "cast": {
+  "nodes": [
+   {
+    "id": "Rubashov",
+    "mentions": 1050,
+    "first_chapter": 1,
+    "by_chapter": [
+     108,
+     128,
+     97,
+     71,
+     148,
+     56,
+     115,
+     149,
+     119,
+     59
+    ]
+   },
+   {
+    "id": "Gletkin",
+    "mentions": 310,
+    "first_chapter": 4,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     21,
+     1,
+     14,
+     75,
+     102,
+     86,
+     11
+    ]
+   },
+   {
+    "id": "Ivanov",
+    "mentions": 219,
+    "first_chapter": 3,
+    "by_chapter": [
+     0,
+     0,
+     32,
+     62,
+     4,
+     64,
+     24,
+     0,
+     30,
+     3
+    ]
+   },
+   {
+    "id": "Party",
+    "mentions": 179,
+    "first_chapter": 1,
+    "by_chapter": [
+     4,
+     32,
+     46,
+     9,
+     6,
+     5,
+     13,
+     20,
+     23,
+     21
+    ]
+   },
+   {
+    "id": "Richard",
+    "mentions": 80,
+    "first_chapter": 2,
+    "by_chapter": [
+     0,
+     68,
+     3,
+     4,
+     0,
+     3,
+     0,
+     0,
+     0,
+     2
+    ]
+   },
+   {
+    "id": "Arlova",
+    "mentions": 58,
+    "first_chapter": 4,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     9,
+     22,
+     17,
+     6,
+     0,
+     1,
+     3
+    ]
+   },
+   {
+    "id": "Loewy",
+    "mentions": 53,
+    "first_chapter": 3,
+    "by_chapter": [
+     0,
+     0,
+     44,
+     7,
+     0,
+     2,
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "id": "Bogrov",
+    "mentions": 34,
+    "first_chapter": 5,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     0,
+     2,
+     30,
+     2,
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "id": "Wassilij",
+    "mentions": 20,
+    "first_chapter": 10,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     20
+    ]
+   },
+   {
+    "id": "Winkle",
+    "mentions": 19,
+    "first_chapter": 5,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     0,
+     16,
+     2,
+     0,
+     0,
+     0,
+     1
+    ]
+   },
+   {
+    "id": "Kieffer",
+    "mentions": 19,
+    "first_chapter": 8,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     15,
+     0,
+     4
+    ]
+   }
+  ],
+  "edges": [
+   {
+    "a": "Party",
+    "b": "Rubashov",
+    "w": 84
+   },
+   {
+    "a": "Gletkin",
+    "b": "Rubashov",
+    "w": 84
+   },
+   {
+    "a": "Ivanov",
+    "b": "Rubashov",
+    "w": 63
+   },
+   {
+    "a": "Gletkin",
+    "b": "Party",
+    "w": 31
+   },
+   {
+    "a": "Arlova",
+    "b": "Rubashov",
+    "w": 30
+   },
+   {
+    "a": "Richard",
+    "b": "Rubashov",
+    "w": 28
+   },
+   {
+    "a": "Gletkin",
+    "b": "Ivanov",
+    "w": 27
+   },
+   {
+    "a": "Ivanov",
+    "b": "Party",
+    "w": 22
+   },
+   {
+    "a": "Loewy",
+    "b": "Rubashov",
+    "w": 18
+   },
+   {
+    "a": "Bogrov",
+    "b": "Rubashov",
+    "w": 18
+   },
+   {
+    "a": "Party",
+    "b": "Richard",
+    "w": 16
+   },
+   {
+    "a": "Arlova",
+    "b": "Ivanov",
+    "w": 15
+   },
+   {
+    "a": "Bogrov",
+    "b": "Ivanov",
+    "w": 13
+   },
+   {
+    "a": "Arlova",
+    "b": "Party",
+    "w": 12
+   },
+   {
+    "a": "Loewy",
+    "b": "Party",
+    "w": 11
+   },
+   {
+    "a": "Rubashov",
+    "b": "Winkle",
+    "w": 11
+   },
+   {
+    "a": "Arlova",
+    "b": "Bogrov",
+    "w": 11
+   },
+   {
+    "a": "Kieffer",
+    "b": "Rubashov",
+    "w": 11
+   },
+   {
+    "a": "Gletkin",
+    "b": "Kieffer",
+    "w": 9
+   },
+   {
+    "a": "Rubashov",
+    "b": "Wassilij",
+    "w": 7
+   },
+   {
+    "a": "Loewy",
+    "b": "Richard",
+    "w": 6
+   },
+   {
+    "a": "Ivanov",
+    "b": "Richard",
+    "w": 6
+   },
+   {
+    "a": "Arlova",
+    "b": "Loewy",
+    "w": 5
+   },
+   {
+    "a": "Arlova",
+    "b": "Gletkin",
+    "w": 5
+   },
+   {
+    "a": "Kieffer",
+    "b": "Party",
+    "w": 5
+   },
+   {
+    "a": "Ivanov",
+    "b": "Loewy",
+    "w": 4
+   },
+   {
+    "a": "Arlova",
+    "b": "Richard",
+    "w": 4
+   },
+   {
+    "a": "Party",
+    "b": "Wassilij",
+    "w": 4
+   },
+   {
+    "a": "Ivanov",
+    "b": "Winkle",
+    "w": 3
+   },
+   {
+    "a": "Bogrov",
+    "b": "Party",
+    "w": 3
+   }
+  ],
+  "slices": 10,
+  "method": "The most-named proper nouns in HathiTrust's per-page word counts (can include places). Two are linked when named on the same page 3+ times. Columns are tenths of the book."
+ }
+}

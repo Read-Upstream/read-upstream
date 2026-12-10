@@ -1,0 +1,485 @@
+{
+ "slug": "bostan",
+ "source": {
+  "name": "Project Gutenberg",
+  "id": 60471,
+  "title": "The Bustān of Sadi",
+  "url": "https://www.gutenberg.org/ebooks/60471"
+ },
+ "method": "full-text",
+ "auto": true,
+ "role": "page",
+ "label": null,
+ "words": 22544,
+ "sentences": 1330,
+ "hours_silent": 1.5,
+ "hours_aloud": 2.5,
+ "difficulty": {
+  "fk_grade": 6.6,
+  "words_per_sentence": 17.0,
+  "median_sentence": 16.0,
+  "long_sentence_share": 0.017,
+  "syllables_per_word": 1.32
+ },
+ "sentence_hist": [
+  0.0684,
+  0.1323,
+  0.2549,
+  0.291,
+  0.1421,
+  0.0474,
+  0.0504,
+  0.0098,
+  0.0038
+ ],
+ "dialogue_share": 0.419,
+ "generated": "2026-12-10",
+ "vocabulary": {
+  "unique_words": 3664,
+  "ttr_1000": 0.428,
+  "rare_share": 0.0441,
+  "distinctive": [
+   {
+    "w": "seest",
+    "n": 9
+   },
+   {
+    "w": "knowest",
+    "n": 10
+   },
+   {
+    "w": "didst",
+    "n": 19
+   },
+   {
+    "w": "hast",
+    "n": 43
+   },
+   {
+    "w": "thyself",
+    "n": 21
+   },
+   {
+    "w": "dost",
+    "n": 22
+   },
+   {
+    "w": "avarice",
+    "n": 8
+   },
+   {
+    "w": "thou",
+    "n": 287
+   },
+   {
+    "w": "wilt",
+    "n": 25
+   },
+   {
+    "w": "thine",
+    "n": 29
+   },
+   {
+    "w": "beggar",
+    "n": 14
+   },
+   {
+    "w": "devotee",
+    "n": 8
+   },
+   {
+    "w": "pious",
+    "n": 17
+   },
+   {
+    "w": "thee",
+    "n": 85
+   },
+   {
+    "w": "slander",
+    "n": 10
+   },
+   {
+    "w": "angered",
+    "n": 8
+   },
+   {
+    "w": "morrow",
+    "n": 10
+   },
+   {
+    "w": "weep",
+    "n": 8
+   },
+   {
+    "w": "distressed",
+    "n": 11
+   },
+   {
+    "w": "riches",
+    "n": 10
+   },
+   {
+    "w": "remarked",
+    "n": 9
+   },
+   {
+    "w": "generosity",
+    "n": 9
+   },
+   {
+    "w": "faults",
+    "n": 10
+   },
+   {
+    "w": "helpless",
+    "n": 8
+   }
+  ],
+  "words_to_know": [
+   {
+    "w": "thyself",
+    "n": 21
+   },
+   {
+    "w": "didst",
+    "n": 19
+   },
+   {
+    "w": "beggar",
+    "n": 14
+   },
+   {
+    "w": "knowest",
+    "n": 10
+   },
+   {
+    "w": "devotee",
+    "n": 8
+   },
+   {
+    "w": "avarice",
+    "n": 8
+   },
+   {
+    "w": "angered",
+    "n": 8
+   },
+   {
+    "w": "exclaimed",
+    "n": 7
+   },
+   {
+    "w": "envious",
+    "n": 7
+   },
+   {
+    "w": "worshipper",
+    "n": 6
+   },
+   {
+    "w": "watchman",
+    "n": 6
+   },
+   {
+    "w": "villager",
+    "n": 6
+   },
+   {
+    "w": "turban",
+    "n": 6
+   },
+   {
+    "w": "afflicted",
+    "n": 6
+   },
+   {
+    "w": "wouldst",
+    "n": 5
+   },
+   {
+    "w": "wailing",
+    "n": 5
+   },
+   {
+    "w": "vulture",
+    "n": 5
+   },
+   {
+    "w": "uttered",
+    "n": 5
+   },
+   {
+    "w": "repentance",
+    "n": 5
+   },
+   {
+    "w": "inquired",
+    "n": 5
+   },
+   {
+    "w": "affliction",
+    "n": 5
+   },
+   {
+    "w": "tarry",
+    "n": 4
+   },
+   {
+    "w": "piety",
+    "n": 4
+   },
+   {
+    "w": "loins",
+    "n": 4
+   },
+   {
+    "w": "lament",
+    "n": 4
+   },
+   {
+    "w": "herdsman",
+    "n": 4
+   },
+   {
+    "w": "countenance",
+    "n": 4
+   },
+   {
+    "w": "bosom",
+    "n": 4
+   },
+   {
+    "w": "benevolence",
+    "n": 4
+   },
+   {
+    "w": "astonished",
+    "n": 4
+   }
+  ]
+ },
+ "chapters": [
+  {
+   "n": 1,
+   "label": "CHAPTER I",
+   "title": "CONCERNING JUSTICE, COUNSEL, AND THE ADMINISTRATION OF GOVERNMENT",
+   "words": 2507,
+   "aloud_min": 17,
+   "silent_min": 10
+  },
+  {
+   "n": 2,
+   "label": "CHAPTER II",
+   "title": "CONCERNING BENEVOLENCE",
+   "words": 2761,
+   "aloud_min": 18,
+   "silent_min": 11
+  },
+  {
+   "n": 3,
+   "label": "CHAPTER III",
+   "title": "CONCERNING LOVE",
+   "words": 1657,
+   "aloud_min": 11,
+   "silent_min": 7
+  },
+  {
+   "n": 4,
+   "label": "CHAPTER IV",
+   "title": "CONCERNING HUMILITY",
+   "words": 3623,
+   "aloud_min": 24,
+   "silent_min": 14
+  },
+  {
+   "n": 5,
+   "label": "CHAPTER V",
+   "title": "CONCERNING RESIGNATION",
+   "words": 1523,
+   "aloud_min": 10,
+   "silent_min": 6
+  },
+  {
+   "n": 6,
+   "label": "CHAPTER VI",
+   "title": "CONCERNING CONTENTMENT",
+   "words": 1468,
+   "aloud_min": 10,
+   "silent_min": 6
+  },
+  {
+   "n": 7,
+   "label": "CHAPTER VII",
+   "title": "CONCERNING EDUCATION",
+   "words": 2476,
+   "aloud_min": 17,
+   "silent_min": 10
+  },
+  {
+   "n": 8,
+   "label": "CHAPTER VIII",
+   "title": "CONCERNING GRATITUDE",
+   "words": 2107,
+   "aloud_min": 14,
+   "silent_min": 8
+  },
+  {
+   "n": 9,
+   "label": "CHAPTER IX",
+   "title": "CONCERNING REPENTANCE",
+   "words": 2185,
+   "aloud_min": 15,
+   "silent_min": 9
+  },
+  {
+   "n": 10,
+   "label": "CHAPTER X",
+   "title": "CONCERNING PRAYER",
+   "words": 2237,
+   "aloud_min": 15,
+   "silent_min": 9
+  }
+ ],
+ "first_line": "The goodness of God surpasseth imagination; what service can the tongue of praise perform?",
+ "arc": {
+  "points": [
+   1.206,
+   1.089,
+   0.975,
+   0.862,
+   0.862,
+   0.757,
+   0.695,
+   0.665,
+   0.6,
+   0.589,
+   0.607,
+   0.661,
+   0.772,
+   0.743,
+   0.754,
+   0.705,
+   0.64,
+   0.605,
+   0.517,
+   0.455,
+   0.409,
+   0.337,
+   0.331,
+   0.359,
+   0.409,
+   0.446,
+   0.469,
+   0.494,
+   0.536,
+   0.463,
+   0.251,
+   0.022,
+   -0.238,
+   -0.519,
+   -0.841,
+   -1.188,
+   -1.485,
+   -1.791,
+   -1.925,
+   -1.842,
+   -1.769,
+   -1.664,
+   -1.61,
+   -1.516,
+   -1.398,
+   -1.321,
+   -1.231,
+   -1.278,
+   -1.437,
+   -1.596,
+   -1.725,
+   -1.648,
+   -1.52,
+   -1.316,
+   -1.112,
+   -0.936,
+   -0.645,
+   -0.308,
+   -0.007,
+   0.192,
+   0.198,
+   0.196,
+   0.088,
+   0.01,
+   -0.027,
+   -0.119,
+   -0.199,
+   -0.174,
+   -0.031,
+   0.178,
+   0.349,
+   0.633,
+   0.874,
+   1.092,
+   1.233,
+   1.275,
+   1.256,
+   1.113,
+   0.974,
+   0.776,
+   0.428,
+   0.069,
+   -0.359,
+   -0.73,
+   -0.971,
+   -1.154,
+   -1.173,
+   -1.137,
+   -0.968,
+   -0.718,
+   -0.422,
+   0.012,
+   0.513,
+   0.962,
+   1.363,
+   1.537,
+   1.681,
+   1.783,
+   1.91,
+   2.064
+  ],
+  "chapter_marks": [
+   0.0,
+   11.12,
+   23.37,
+   30.72,
+   46.79,
+   53.54,
+   60.06,
+   71.04,
+   80.39,
+   90.08
+  ],
+  "method": "VADER sentence sentiment, 100 equal slices, smoothed, z-scored"
+ },
+ "cast": {
+  "nodes": [
+   {
+    "id": "Introduction",
+    "mentions": 19,
+    "first_chapter": 10,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     19
+    ]
+   }
+  ],
+  "edges": [],
+  "method": "Name mentions; two characters are linked when named in the same paragraph (2+ times). Names found automatically: the most-named capitalised words, which can include places."
+ }
+}

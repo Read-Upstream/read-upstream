@@ -1,0 +1,601 @@
+{
+ "slug": "asimov-on-numbers",
+ "source": {
+  "name": "HathiTrust",
+  "id": "mdp.49015001035964",
+  "title": "Asimov on numbers /",
+  "url": "https://babel.hathitrust.org/cgi/pt?id=mdp.49015001035964",
+  "edition": "1977"
+ },
+ "method": "word-counts",
+ "auto": true,
+ "role": "page",
+ "label": null,
+ "words": 79258,
+ "sentences": 4601,
+ "pages": 265,
+ "hours_silent": 5.3,
+ "hours_aloud": 8.8,
+ "difficulty": {
+  "fk_grade": 8.5,
+  "words_per_sentence": 17.2,
+  "median_sentence": null,
+  "long_sentence_share": null,
+  "syllables_per_word": 1.47
+ },
+ "dialogue_share": null,
+ "generated": "2026-12-10",
+ "vocabulary": {
+  "unique_words": 7095,
+  "ttr_1000": 0.37,
+  "rare_share": 0.031,
+  "distinctive": [
+   {
+    "w": "googol",
+    "n": 29
+   },
+   {
+    "w": "endlessness",
+    "n": 18
+   },
+   {
+    "w": "googolplex",
+    "n": 8
+   },
+   {
+    "w": "straightedge",
+    "n": 29
+   },
+   {
+    "w": "transfinite",
+    "n": 13
+   },
+   {
+    "w": "nucleons",
+    "n": 13
+   },
+   {
+    "w": "parsecs",
+    "n": 15
+   },
+   {
+    "w": "integers",
+    "n": 88
+   },
+   {
+    "w": "aleph",
+    "n": 16
+   },
+   {
+    "w": "logarithms",
+    "n": 10
+   },
+   {
+    "w": "vernal",
+    "n": 17
+   },
+   {
+    "w": "subatomic",
+    "n": 17
+   },
+   {
+    "w": "numerals",
+    "n": 43
+   },
+   {
+    "w": "logarithm",
+    "n": 13
+   },
+   {
+    "w": "factorial",
+    "n": 13
+   },
+   {
+    "w": "amoeba",
+    "n": 15
+   },
+   {
+    "w": "primes",
+    "n": 24
+   },
+   {
+    "w": "shrew",
+    "n": 17
+   },
+   {
+    "w": "equinox",
+    "n": 24
+   },
+   {
+    "w": "mathematician",
+    "n": 37
+   },
+   {
+    "w": "protons",
+    "n": 22
+   },
+   {
+    "w": "decimal",
+    "n": 37
+   },
+   {
+    "w": "divisible",
+    "n": 9
+   },
+   {
+    "w": "prefixes",
+    "n": 9
+   }
+  ],
+  "words_to_know": [
+   {
+    "w": "integers",
+    "n": 88
+   },
+   {
+    "w": "numerals",
+    "n": 43
+   },
+   {
+    "w": "mathematician",
+    "n": 37
+   },
+   {
+    "w": "decimal",
+    "n": 37
+   },
+   {
+    "w": "primes",
+    "n": 24
+   },
+   {
+    "w": "equinox",
+    "n": 24
+   },
+   {
+    "w": "protons",
+    "n": 22
+   },
+   {
+    "w": "mathematicians",
+    "n": 21
+   },
+   {
+    "w": "circumference",
+    "n": 21
+   },
+   {
+    "w": "algebraic",
+    "n": 21
+   },
+   {
+    "w": "vernal",
+    "n": 17
+   },
+   {
+    "w": "subatomic",
+    "n": 17
+   },
+   {
+    "w": "shrew",
+    "n": 17
+   },
+   {
+    "w": "unending",
+    "n": 16
+   },
+   {
+    "w": "aleph",
+    "n": 16
+   },
+   {
+    "w": "parsecs",
+    "n": 15
+   },
+   {
+    "w": "neutrons",
+    "n": 15
+   },
+   {
+    "w": "amoeba",
+    "n": 15
+   },
+   {
+    "w": "centimeters",
+    "n": 14
+   },
+   {
+    "w": "solstice",
+    "n": 13
+   },
+   {
+    "w": "polynomial",
+    "n": 13
+   },
+   {
+    "w": "logarithm",
+    "n": 13
+   },
+   {
+    "w": "factorial",
+    "n": 13
+   },
+   {
+    "w": "zeros",
+    "n": 11
+   },
+   {
+    "w": "transcendental",
+    "n": 11
+   },
+   {
+    "w": "multiplication",
+    "n": 11
+   },
+   {
+    "w": "equator",
+    "n": 11
+   },
+   {
+    "w": "logarithms",
+    "n": 10
+   },
+   {
+    "w": "conceivable",
+    "n": 10
+   },
+   {
+    "w": "receding",
+    "n": 9
+   }
+  ]
+ },
+ "arc": {
+  "points": [
+   1.484,
+   1.17,
+   0.846,
+   0.523,
+   0.323,
+   -0.19,
+   -0.747,
+   -1.144,
+   -1.582,
+   -1.691,
+   -1.768,
+   -1.664,
+   -1.438,
+   -1.249,
+   -0.808,
+   -0.395,
+   -0.046,
+   0.463,
+   0.792,
+   1.073,
+   1.131,
+   1.117,
+   0.907,
+   0.509,
+   0.178,
+   -0.243,
+   -0.655,
+   -1.092,
+   -1.502,
+   -1.7,
+   -1.878,
+   -1.781,
+   -1.513,
+   -1.268,
+   -0.981,
+   -0.789,
+   -0.579,
+   -0.34,
+   -0.235,
+   -0.115,
+   -0.07,
+   -0.191,
+   -0.258,
+   -0.231,
+   -0.235,
+   -0.22,
+   -0.207,
+   -0.14,
+   -0.049,
+   0.006,
+   0.089,
+   0.148,
+   0.156,
+   0.259,
+   0.43,
+   0.627,
+   0.844,
+   0.955,
+   1.159,
+   1.422,
+   1.716,
+   1.992,
+   2.093,
+   2.053,
+   1.888,
+   1.635,
+   1.36,
+   0.951,
+   0.48,
+   -0.105,
+   -0.658,
+   -1.03,
+   -1.342,
+   -1.447,
+   -1.533,
+   -1.471,
+   -1.262,
+   -1.012,
+   -0.8,
+   -0.586,
+   -0.397,
+   -0.205,
+   -0.135,
+   0.017,
+   0.186,
+   0.214,
+   0.207,
+   0.314,
+   0.373,
+   0.417,
+   0.539,
+   0.651,
+   0.719,
+   0.707,
+   0.73,
+   0.897,
+   0.945,
+   1.036,
+   1.125,
+   1.124
+  ],
+  "chapter_marks": [],
+  "method": "VADER word sentiment on each page's word counts (no text), 100 equal slices, smoothed, z-scored"
+ },
+ "cast": {
+  "nodes": [
+   {
+    "id": "Mount",
+    "mentions": 58,
+    "first_chapter": 8,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     1,
+     15,
+     42
+    ]
+   },
+   {
+    "id": "Archimedes",
+    "mentions": 39,
+    "first_chapter": 1,
+    "by_chapter": [
+     1,
+     0,
+     3,
+     11,
+     0,
+     0,
+     0,
+     18,
+     5,
+     1
+    ]
+   },
+   {
+    "id": "Julian",
+    "mentions": 28,
+    "first_chapter": 6,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     3,
+     24,
+     0,
+     0,
+     1
+    ]
+   },
+   {
+    "id": "Everest",
+    "mentions": 28,
+    "first_chapter": 9,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     12,
+     16
+    ]
+   },
+   {
+    "id": "Mersenne",
+    "mentions": 26,
+    "first_chapter": 3,
+    "by_chapter": [
+     0,
+     0,
+     24,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     2
+    ]
+   },
+   {
+    "id": "Europe",
+    "mentions": 23,
+    "first_chapter": 2,
+    "by_chapter": [
+     0,
+     1,
+     2,
+     1,
+     1,
+     1,
+     3,
+     0,
+     1,
+     13
+    ]
+   },
+   {
+    "id": "Asia",
+    "mentions": 23,
+    "first_chapter": 8,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     2,
+     5,
+     16
+    ]
+   },
+   {
+    "id": "United",
+    "mentions": 22,
+    "first_chapter": 2,
+    "by_chapter": [
+     0,
+     1,
+     5,
+     0,
+     1,
+     9,
+     0,
+     0,
+     2,
+     4
+    ]
+   },
+   {
+    "id": "Pacific",
+    "mentions": 21,
+    "first_chapter": 1,
+    "by_chapter": [
+     1,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     16,
+     4
+    ]
+   },
+   {
+    "id": "Asimov",
+    "mentions": 20,
+    "first_chapter": 1,
+    "by_chapter": [
+     13,
+     6,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     1
+    ]
+   },
+   {
+    "id": "Hubble",
+    "mentions": 20,
+    "first_chapter": 8,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     12,
+     4,
+     4
+    ]
+   },
+   {
+    "id": "Granger",
+    "mentions": 19,
+    "first_chapter": 1,
+    "by_chapter": [
+     2,
+     3,
+     3,
+     2,
+     2,
+     4,
+     1,
+     1,
+     1,
+     0
+    ]
+   }
+  ],
+  "edges": [
+   {
+    "a": "Everest",
+    "b": "Mount",
+    "w": 9
+   },
+   {
+    "a": "Asia",
+    "b": "Mount",
+    "w": 5
+   },
+   {
+    "a": "Asia",
+    "b": "Europe",
+    "w": 5
+   },
+   {
+    "a": "Asia",
+    "b": "Everest",
+    "w": 4
+   },
+   {
+    "a": "Archimedes",
+    "b": "Hubble",
+    "w": 3
+   },
+   {
+    "a": "Asia",
+    "b": "United",
+    "w": 3
+   }
+  ],
+  "slices": 10,
+  "method": "The most-named proper nouns in HathiTrust's per-page word counts (can include places). Two are linked when named on the same page 3+ times. Columns are tenths of the book."
+ }
+}

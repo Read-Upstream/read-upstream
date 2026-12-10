@@ -1,0 +1,886 @@
+{
+ "slug": "salvage-the-bones",
+ "source": {
+  "name": "HathiTrust",
+  "id": "mdp.39015089676657",
+  "title": "Salvage the bones : a novel /",
+  "url": "https://babel.hathitrust.org/cgi/pt?id=mdp.39015089676657",
+  "edition": "2011"
+ },
+ "method": "word-counts",
+ "auto": true,
+ "role": "page",
+ "label": null,
+ "words": 86812,
+ "sentences": 7192,
+ "pages": 275,
+ "hours_silent": 5.8,
+ "hours_aloud": 9.6,
+ "difficulty": {
+  "fk_grade": 3.8,
+  "words_per_sentence": 12.1,
+  "median_sentence": null,
+  "long_sentence_share": null,
+  "syllables_per_word": 1.24
+ },
+ "dialogue_share": null,
+ "generated": "2026-12-10",
+ "vocabulary": {
+  "unique_words": 6279,
+  "ttr_1000": 0.41,
+  "rare_share": 0.0294,
+  "distinctive": [
+   {
+    "w": "parvo",
+    "n": 8
+   },
+   {
+    "w": "crouches",
+    "n": 8
+   },
+   {
+    "w": "kneels",
+    "n": 15
+   },
+   {
+    "w": "clothesline",
+    "n": 9
+   },
+   {
+    "w": "shoves",
+    "n": 13
+   },
+   {
+    "w": "growls",
+    "n": 14
+   },
+   {
+    "w": "barks",
+    "n": 25
+   },
+   {
+    "w": "flings",
+    "n": 11
+   },
+   {
+    "w": "yells",
+    "n": 62
+   },
+   {
+    "w": "licks",
+    "n": 21
+   },
+   {
+    "w": "leans",
+    "n": 29
+   },
+   {
+    "w": "blinks",
+    "n": 9
+   },
+   {
+    "w": "jugs",
+    "n": 13
+   },
+   {
+    "w": "puppies",
+    "n": 70
+   },
+   {
+    "w": "yanks",
+    "n": 16
+   },
+   {
+    "w": "bleachers",
+    "n": 12
+   },
+   {
+    "w": "breathes",
+    "n": 29
+   },
+   {
+    "w": "shrugs",
+    "n": 15
+   },
+   {
+    "w": "rubs",
+    "n": 24
+   },
+   {
+    "w": "grins",
+    "n": 9
+   },
+   {
+    "w": "forearms",
+    "n": 8
+   },
+   {
+    "w": "glances",
+    "n": 12
+   },
+   {
+    "w": "spits",
+    "n": 12
+   },
+   {
+    "w": "bends",
+    "n": 21
+   }
+  ],
+  "words_to_know": [
+   {
+    "w": "leans",
+    "n": 29
+   },
+   {
+    "w": "barks",
+    "n": 25
+   },
+   {
+    "w": "licks",
+    "n": 21
+   },
+   {
+    "w": "yanks",
+    "n": 16
+   },
+   {
+    "w": "shrugs",
+    "n": 15
+   },
+   {
+    "w": "kneels",
+    "n": 15
+   },
+   {
+    "w": "growls",
+    "n": 14
+   },
+   {
+    "w": "swallows",
+    "n": 13
+   },
+   {
+    "w": "shoves",
+    "n": 13
+   },
+   {
+    "w": "plywood",
+    "n": 13
+   },
+   {
+    "w": "jerks",
+    "n": 13
+   },
+   {
+    "w": "spits",
+    "n": 12
+   },
+   {
+    "w": "glances",
+    "n": 12
+   },
+   {
+    "w": "bleachers",
+    "n": 12
+   },
+   {
+    "w": "slaps",
+    "n": 11
+   },
+   {
+    "w": "flings",
+    "n": 11
+   },
+   {
+    "w": "bayou",
+    "n": 11
+   },
+   {
+    "w": "drags",
+    "n": 10
+   },
+   {
+    "w": "growl",
+    "n": 9
+   },
+   {
+    "w": "grins",
+    "n": 9
+   },
+   {
+    "w": "grinning",
+    "n": 9
+   },
+   {
+    "w": "clothesline",
+    "n": 9
+   },
+   {
+    "w": "blinks",
+    "n": 9
+   },
+   {
+    "w": "sniffing",
+    "n": 8
+   },
+   {
+    "w": "moans",
+    "n": 8
+   },
+   {
+    "w": "gleaming",
+    "n": 8
+   },
+   {
+    "w": "forearms",
+    "n": 8
+   },
+   {
+    "w": "crouches",
+    "n": 8
+   },
+   {
+    "w": "crouch",
+    "n": 8
+   },
+   {
+    "w": "toolbox",
+    "n": 7
+   }
+  ]
+ },
+ "arc": {
+  "points": [
+   0.282,
+   0.361,
+   0.505,
+   0.693,
+   0.823,
+   1.029,
+   1.351,
+   1.511,
+   1.603,
+   1.588,
+   1.577,
+   1.453,
+   1.174,
+   0.904,
+   0.643,
+   0.301,
+   0.091,
+   -0.085,
+   -0.087,
+   -0.077,
+   0.004,
+   0.276,
+   0.52,
+   0.662,
+   0.834,
+   0.958,
+   1.166,
+   1.209,
+   1.178,
+   1.128,
+   0.934,
+   0.788,
+   0.722,
+   0.587,
+   0.433,
+   0.219,
+   0.101,
+   0.011,
+   -0.069,
+   -0.079,
+   -0.12,
+   -0.156,
+   -0.057,
+   0.128,
+   0.306,
+   0.471,
+   0.708,
+   0.914,
+   1.029,
+   1.117,
+   1.089,
+   0.972,
+   0.68,
+   0.355,
+   -0.017,
+   -0.469,
+   -0.99,
+   -1.464,
+   -1.808,
+   -1.994,
+   -2.161,
+   -2.182,
+   -2.157,
+   -2.091,
+   -1.942,
+   -1.691,
+   -1.411,
+   -1.303,
+   -1.201,
+   -1.05,
+   -0.986,
+   -0.982,
+   -1.029,
+   -1.179,
+   -1.253,
+   -1.366,
+   -1.318,
+   -1.337,
+   -1.43,
+   -1.373,
+   -1.262,
+   -1.035,
+   -0.69,
+   -0.511,
+   -0.261,
+   -0.134,
+   0.013,
+   0.195,
+   0.222,
+   0.278,
+   0.239,
+   0.21,
+   0.267,
+   0.272,
+   0.38,
+   0.512,
+   0.541,
+   0.65,
+   0.739,
+   0.9
+  ],
+  "chapter_marks": [],
+  "method": "VADER word sentiment on each page's word counts (no text), 100 equal slices, smoothed, z-scored"
+ },
+ "cast": {
+  "nodes": [
+   {
+    "id": "Skeetah",
+    "mentions": 660,
+    "first_chapter": 1,
+    "by_chapter": [
+     50,
+     85,
+     78,
+     72,
+     71,
+     64,
+     77,
+     43,
+     79,
+     41
+    ]
+   },
+   {
+    "id": "Randall",
+    "mentions": 525,
+    "first_chapter": 1,
+    "by_chapter": [
+     35,
+     28,
+     41,
+     26,
+     55,
+     48,
+     51,
+     105,
+     80,
+     56
+    ]
+   },
+   {
+    "id": "China",
+    "mentions": 424,
+    "first_chapter": 1,
+    "by_chapter": [
+     43,
+     27,
+     12,
+     37,
+     71,
+     36,
+     93,
+     33,
+     52,
+     20
+    ]
+   },
+   {
+    "id": "Junior",
+    "mentions": 407,
+    "first_chapter": 1,
+    "by_chapter": [
+     44,
+     29,
+     22,
+     52,
+     59,
+     32,
+     14,
+     78,
+     45,
+     32
+    ]
+   },
+   {
+    "id": "Henry",
+    "mentions": 212,
+    "first_chapter": 1,
+    "by_chapter": [
+     8,
+     46,
+     16,
+     11,
+     31,
+     35,
+     11,
+     8,
+     0,
+     46
+    ]
+   },
+   {
+    "id": "Manny",
+    "mentions": 205,
+    "first_chapter": 1,
+    "by_chapter": [
+     35,
+     4,
+     25,
+     41,
+     32,
+     26,
+     15,
+     19,
+     2,
+     6
+    ]
+   },
+   {
+    "id": "Skeet",
+    "mentions": 142,
+    "first_chapter": 1,
+    "by_chapter": [
+     5,
+     32,
+     18,
+     14,
+     14,
+     11,
+     6,
+     16,
+     15,
+     11
+    ]
+   },
+   {
+    "id": "Kilo",
+    "mentions": 110,
+    "first_chapter": 3,
+    "by_chapter": [
+     0,
+     0,
+     1,
+     8,
+     1,
+     5,
+     95,
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "id": "Rico",
+    "mentions": 106,
+    "first_chapter": 1,
+    "by_chapter": [
+     2,
+     0,
+     3,
+     7,
+     2,
+     26,
+     63,
+     2,
+     0,
+     1
+    ]
+   },
+   {
+    "id": "Marquise",
+    "mentions": 97,
+    "first_chapter": 1,
+    "by_chapter": [
+     14,
+     7,
+     13,
+     1,
+     6,
+     16,
+     28,
+     1,
+     0,
+     11
+    ]
+   },
+   {
+    "id": "Esch",
+    "mentions": 63,
+    "first_chapter": 1,
+    "by_chapter": [
+     4,
+     4,
+     12,
+     8,
+     5,
+     9,
+     3,
+     7,
+     9,
+     2
+    ]
+   },
+   {
+    "id": "Jerome",
+    "mentions": 32,
+    "first_chapter": 7,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     32,
+     0,
+     0,
+     0
+    ]
+   }
+  ],
+  "edges": [
+   {
+    "a": "China",
+    "b": "Skeetah",
+    "w": 137
+   },
+   {
+    "a": "Randall",
+    "b": "Skeetah",
+    "w": 134
+   },
+   {
+    "a": "Junior",
+    "b": "Randall",
+    "w": 113
+   },
+   {
+    "a": "Junior",
+    "b": "Skeetah",
+    "w": 107
+   },
+   {
+    "a": "China",
+    "b": "Randall",
+    "w": 103
+   },
+   {
+    "a": "China",
+    "b": "Junior",
+    "w": 83
+   },
+   {
+    "a": "Skeet",
+    "b": "Skeetah",
+    "w": 81
+   },
+   {
+    "a": "Henry",
+    "b": "Skeetah",
+    "w": 72
+   },
+   {
+    "a": "China",
+    "b": "Skeet",
+    "w": 66
+   },
+   {
+    "a": "Randall",
+    "b": "Skeet",
+    "w": 66
+   },
+   {
+    "a": "Henry",
+    "b": "Randall",
+    "w": 66
+   },
+   {
+    "a": "Manny",
+    "b": "Skeetah",
+    "w": 54
+   },
+   {
+    "a": "China",
+    "b": "Henry",
+    "w": 51
+   },
+   {
+    "a": "Henry",
+    "b": "Junior",
+    "w": 51
+   },
+   {
+    "a": "Junior",
+    "b": "Skeet",
+    "w": 49
+   },
+   {
+    "a": "Manny",
+    "b": "Randall",
+    "w": 48
+   },
+   {
+    "a": "China",
+    "b": "Manny",
+    "w": 45
+   },
+   {
+    "a": "Marquise",
+    "b": "Skeetah",
+    "w": 40
+   },
+   {
+    "a": "Junior",
+    "b": "Manny",
+    "w": 38
+   },
+   {
+    "a": "Marquise",
+    "b": "Randall",
+    "w": 34
+   },
+   {
+    "a": "Henry",
+    "b": "Manny",
+    "w": 33
+   },
+   {
+    "a": "Henry",
+    "b": "Marquise",
+    "w": 33
+   },
+   {
+    "a": "Esch",
+    "b": "Skeetah",
+    "w": 32
+   },
+   {
+    "a": "Esch",
+    "b": "Randall",
+    "w": 32
+   },
+   {
+    "a": "Henry",
+    "b": "Skeet",
+    "w": 31
+   },
+   {
+    "a": "Rico",
+    "b": "Skeetah",
+    "w": 29
+   },
+   {
+    "a": "China",
+    "b": "Marquise",
+    "w": 29
+   },
+   {
+    "a": "Esch",
+    "b": "Junior",
+    "w": 27
+   },
+   {
+    "a": "Manny",
+    "b": "Marquise",
+    "w": 27
+   },
+   {
+    "a": "Manny",
+    "b": "Skeet",
+    "w": 27
+   },
+   {
+    "a": "China",
+    "b": "Rico",
+    "w": 25
+   },
+   {
+    "a": "Junior",
+    "b": "Marquise",
+    "w": 24
+   },
+   {
+    "a": "Kilo",
+    "b": "Skeetah",
+    "w": 23
+   },
+   {
+    "a": "Esch",
+    "b": "Skeet",
+    "w": 22
+   },
+   {
+    "a": "China",
+    "b": "Kilo",
+    "w": 22
+   },
+   {
+    "a": "China",
+    "b": "Esch",
+    "w": 21
+   },
+   {
+    "a": "Esch",
+    "b": "Manny",
+    "w": 20
+   },
+   {
+    "a": "Manny",
+    "b": "Rico",
+    "w": 19
+   },
+   {
+    "a": "Kilo",
+    "b": "Rico",
+    "w": 19
+   },
+   {
+    "a": "Marquise",
+    "b": "Skeet",
+    "w": 17
+   },
+   {
+    "a": "Randall",
+    "b": "Rico",
+    "w": 15
+   },
+   {
+    "a": "Esch",
+    "b": "Henry",
+    "w": 14
+   },
+   {
+    "a": "Junior",
+    "b": "Rico",
+    "w": 13
+   },
+   {
+    "a": "Marquise",
+    "b": "Rico",
+    "w": 13
+   },
+   {
+    "a": "Kilo",
+    "b": "Randall",
+    "w": 13
+   },
+   {
+    "a": "Kilo",
+    "b": "Manny",
+    "w": 13
+   },
+   {
+    "a": "Kilo",
+    "b": "Marquise",
+    "w": 13
+   },
+   {
+    "a": "Junior",
+    "b": "Kilo",
+    "w": 11
+   },
+   {
+    "a": "Rico",
+    "b": "Skeet",
+    "w": 10
+   },
+   {
+    "a": "Henry",
+    "b": "Kilo",
+    "w": 10
+   },
+   {
+    "a": "Henry",
+    "b": "Rico",
+    "w": 10
+   },
+   {
+    "a": "Jerome",
+    "b": "Kilo",
+    "w": 10
+   },
+   {
+    "a": "Jerome",
+    "b": "Rico",
+    "w": 9
+   },
+   {
+    "a": "Jerome",
+    "b": "Marquise",
+    "w": 8
+   },
+   {
+    "a": "Kilo",
+    "b": "Skeet",
+    "w": 7
+   },
+   {
+    "a": "China",
+    "b": "Jerome",
+    "w": 7
+   },
+   {
+    "a": "Jerome",
+    "b": "Skeetah",
+    "w": 7
+   },
+   {
+    "a": "Esch",
+    "b": "Marquise",
+    "w": 6
+   },
+   {
+    "a": "Jerome",
+    "b": "Randall",
+    "w": 6
+   },
+   {
+    "a": "Jerome",
+    "b": "Manny",
+    "w": 5
+   },
+   {
+    "a": "Jerome",
+    "b": "Junior",
+    "w": 5
+   },
+   {
+    "a": "Esch",
+    "b": "Rico",
+    "w": 4
+   },
+   {
+    "a": "Henry",
+    "b": "Jerome",
+    "w": 4
+   }
+  ],
+  "slices": 10,
+  "method": "The most-named proper nouns in HathiTrust's per-page word counts (can include places). Two are linked when named on the same page 3+ times. Columns are tenths of the book."
+ }
+}

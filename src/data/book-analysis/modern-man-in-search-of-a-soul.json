@@ -1,0 +1,450 @@
+{
+ "slug": "modern-man-in-search-of-a-soul",
+ "source": {
+  "name": "HathiTrust",
+  "id": "uga1.32108049182739",
+  "title": "Modern man in search of a soul,",
+  "url": "https://babel.hathitrust.org/cgi/pt?id=uga1.32108049182739",
+  "edition": "1933"
+ },
+ "method": "word-counts",
+ "auto": true,
+ "role": "page",
+ "label": null,
+ "words": 87675,
+ "sentences": 3973,
+ "pages": 288,
+ "hours_silent": 5.8,
+ "hours_aloud": 9.7,
+ "difficulty": {
+  "fk_grade": 11.1,
+  "words_per_sentence": 22.1,
+  "median_sentence": null,
+  "long_sentence_share": null,
+  "syllables_per_word": 1.53
+ },
+ "dialogue_share": null,
+ "generated": "2026-12-10",
+ "vocabulary": {
+  "unique_words": 7699,
+  "ttr_1000": 0.42,
+  "rare_share": 0.0255,
+  "distinctive": [
+   {
+    "w": "extraverted",
+    "n": 8
+   },
+   {
+    "w": "neurosis",
+    "n": 58
+   },
+   {
+    "w": "neuroses",
+    "n": 27
+   },
+   {
+    "w": "psyche",
+    "n": 168
+   },
+   {
+    "w": "presuppositions",
+    "n": 11
+   },
+   {
+    "w": "psychic",
+    "n": 305
+   },
+   {
+    "w": "catharsis",
+    "n": 18
+   },
+   {
+    "w": "psychotherapist",
+    "n": 18
+   },
+   {
+    "w": "transference",
+    "n": 16
+   },
+   {
+    "w": "neurotic",
+    "n": 34
+   },
+   {
+    "w": "happenings",
+    "n": 30
+   },
+   {
+    "w": "unconscious",
+    "n": 192
+   },
+   {
+    "w": "underlies",
+    "n": 9
+   },
+   {
+    "w": "primitive",
+    "n": 115
+   },
+   {
+    "w": "unconsciousness",
+    "n": 8
+   },
+   {
+    "w": "resistances",
+    "n": 8
+   },
+   {
+    "w": "infantile",
+    "n": 10
+   },
+   {
+    "w": "clergyman",
+    "n": 20
+   },
+   {
+    "w": "archaic",
+    "n": 30
+   },
+   {
+    "w": "psychoanalysis",
+    "n": 15
+   },
+   {
+    "w": "primordial",
+    "n": 14
+   },
+   {
+    "w": "inferiority",
+    "n": 10
+   },
+   {
+    "w": "consciousness",
+    "n": 137
+   },
+   {
+    "w": "psychotherapy",
+    "n": 18
+   }
+  ],
+  "words_to_know": [
+   {
+    "w": "neurosis",
+    "n": 58
+   },
+   {
+    "w": "neurotic",
+    "n": 34
+   },
+   {
+    "w": "happenings",
+    "n": 30
+   },
+   {
+    "w": "neuroses",
+    "n": 27
+   },
+   {
+    "w": "clergyman",
+    "n": 20
+   },
+   {
+    "w": "psychotherapy",
+    "n": 18
+   },
+   {
+    "w": "psychotherapist",
+    "n": 18
+   },
+   {
+    "w": "occurrences",
+    "n": 18
+   },
+   {
+    "w": "catharsis",
+    "n": 18
+   },
+   {
+    "w": "transference",
+    "n": 16
+   },
+   {
+    "w": "psychoanalysis",
+    "n": 15
+   },
+   {
+    "w": "manifestations",
+    "n": 15
+   },
+   {
+    "w": "dreamer",
+    "n": 15
+   },
+   {
+    "w": "primordial",
+    "n": 14
+   },
+   {
+    "w": "repressed",
+    "n": 13
+   },
+   {
+    "w": "sorcerer",
+    "n": 11
+   },
+   {
+    "w": "presuppositions",
+    "n": 11
+   },
+   {
+    "w": "inferiority",
+    "n": 10
+   },
+   {
+    "w": "infantile",
+    "n": 10
+   },
+   {
+    "w": "underlies",
+    "n": 9
+   },
+   {
+    "w": "habitual",
+    "n": 9
+   },
+   {
+    "w": "causation",
+    "n": 9
+   },
+   {
+    "w": "unconsciousness",
+    "n": 8
+   },
+   {
+    "w": "superstition",
+    "n": 8
+   },
+   {
+    "w": "resistances",
+    "n": 8
+   },
+   {
+    "w": "obscurity",
+    "n": 8
+   },
+   {
+    "w": "nocturnal",
+    "n": 8
+   },
+   {
+    "w": "metaphysics",
+    "n": 8
+   },
+   {
+    "w": "layman",
+    "n": 8
+   },
+   {
+    "w": "unequivocal",
+    "n": 7
+   }
+  ]
+ },
+ "arc": {
+  "points": [
+   1.365,
+   1.297,
+   1.235,
+   1.163,
+   1.107,
+   1.0,
+   0.746,
+   0.328,
+   0.044,
+   -0.224,
+   -0.45,
+   -0.698,
+   -0.883,
+   -1.106,
+   -1.202,
+   -1.14,
+   -0.992,
+   -0.893,
+   -0.745,
+   -0.634,
+   -0.436,
+   -0.217,
+   0.123,
+   0.461,
+   0.711,
+   0.987,
+   1.235,
+   1.451,
+   1.7,
+   1.869,
+   1.884,
+   1.723,
+   1.423,
+   1.076,
+   0.735,
+   0.389,
+   0.01,
+   -0.419,
+   -0.826,
+   -1.088,
+   -1.186,
+   -1.118,
+   -0.922,
+   -0.796,
+   -0.657,
+   -0.513,
+   -0.353,
+   -0.187,
+   -0.198,
+   -0.335,
+   -0.56,
+   -0.783,
+   -0.929,
+   -1.007,
+   -0.954,
+   -0.855,
+   -0.763,
+   -0.428,
+   -0.012,
+   0.433,
+   0.785,
+   1.139,
+   1.429,
+   1.542,
+   1.602,
+   1.683,
+   1.63,
+   1.583,
+   1.527,
+   1.426,
+   1.227,
+   1.028,
+   0.889,
+   0.705,
+   0.429,
+   0.114,
+   -0.262,
+   -0.611,
+   -0.803,
+   -0.916,
+   -1.003,
+   -1.086,
+   -1.057,
+   -0.893,
+   -0.629,
+   -0.316,
+   -0.112,
+   -0.038,
+   -0.017,
+   -0.056,
+   -0.166,
+   -0.264,
+   -0.449,
+   -0.728,
+   -1.105,
+   -1.393,
+   -1.537,
+   -1.673,
+   -1.791,
+   -1.821
+  ],
+  "chapter_marks": [],
+  "method": "VADER word sentiment on each page's word counts (no text), 100 equal slices, smoothed, z-scored"
+ },
+ "cast": {
+  "nodes": [
+   {
+    "id": "Freud",
+    "mentions": 84,
+    "first_chapter": 1,
+    "by_chapter": [
+     5,
+     20,
+     11,
+     2,
+     23,
+     5,
+     5,
+     1,
+     6,
+     6
+    ]
+   },
+   {
+    "id": "Freudian",
+    "mentions": 25,
+    "first_chapter": 1,
+    "by_chapter": [
+     5,
+     5,
+     3,
+     0,
+     2,
+     0,
+     5,
+     0,
+     2,
+     3
+    ]
+   },
+   {
+    "id": "Adler",
+    "mentions": 21,
+    "first_chapter": 2,
+    "by_chapter": [
+     0,
+     13,
+     3,
+     0,
+     1,
+     0,
+     0,
+     0,
+     0,
+     4
+    ]
+   },
+   {
+    "id": "Faust",
+    "mentions": 18,
+    "first_chapter": 5,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     0,
+     1,
+     0,
+     16,
+     0,
+     0,
+     1
+    ]
+   }
+  ],
+  "edges": [
+   {
+    "a": "Freud",
+    "b": "Freudian",
+    "w": 15
+   },
+   {
+    "a": "Adler",
+    "b": "Freud",
+    "w": 10
+   },
+   {
+    "a": "Adler",
+    "b": "Freudian",
+    "w": 4
+   }
+  ],
+  "slices": 10,
+  "method": "The most-named proper nouns in HathiTrust's per-page word counts (can include places). Two are linked when named on the same page 3+ times. Columns are tenths of the book."
+ }
+}

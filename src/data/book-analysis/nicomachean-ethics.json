@@ -1,0 +1,359 @@
+{
+ "slug": "nicomachean-ethics",
+ "source": {
+  "name": "HathiTrust",
+  "id": "uc1.32106007392985",
+  "title": "The Nicomachean ethics.",
+  "url": "https://babel.hathitrust.org/cgi/pt?id=uc1.32106007392985",
+  "edition": "1959"
+ },
+ "method": "word-counts",
+ "auto": true,
+ "role": "page",
+ "label": null,
+ "words": 98145,
+ "sentences": 3915,
+ "pages": 314,
+ "hours_silent": 6.5,
+ "hours_aloud": 10.9,
+ "difficulty": {
+  "fk_grade": 11.1,
+  "words_per_sentence": 25.1,
+  "median_sentence": null,
+  "long_sentence_share": null,
+  "syllables_per_word": 1.43
+ },
+ "dialogue_share": null,
+ "generated": "2026-12-10",
+ "vocabulary": {
+  "unique_words": 5057,
+  "ttr_1000": 0.318,
+  "rare_share": 0.0231,
+  "distinctive": [
+   {
+    "w": "premiss",
+    "n": 20
+   },
+   {
+    "w": "prodigality",
+    "n": 11
+   },
+   {
+    "w": "premisses",
+    "n": 9
+   },
+   {
+    "w": "contraries",
+    "n": 10
+   },
+   {
+    "w": "incontinently",
+    "n": 8
+   },
+   {
+    "w": "incontinent",
+    "n": 80
+   },
+   {
+    "w": "continence",
+    "n": 32
+   },
+   {
+    "w": "liberality",
+    "n": 23
+   },
+   {
+    "w": "insensibility",
+    "n": 8
+   },
+   {
+    "w": "deliberates",
+    "n": 11
+   },
+   {
+    "w": "pleasantness",
+    "n": 14
+   },
+   {
+    "w": "rashness",
+    "n": 8
+   },
+   {
+    "w": "philosophic",
+    "n": 28
+   },
+   {
+    "w": "incontinence",
+    "n": 78
+   },
+   {
+    "w": "unjustly",
+    "n": 72
+   },
+   {
+    "w": "syllogism",
+    "n": 10
+   },
+   {
+    "w": "habituation",
+    "n": 10
+   },
+   {
+    "w": "arithmetical",
+    "n": 8
+   },
+   {
+    "w": "deliberation",
+    "n": 56
+   },
+   {
+    "w": "badness",
+    "n": 14
+   },
+   {
+    "w": "pleasures",
+    "n": 146
+   },
+   {
+    "w": "indulgent",
+    "n": 50
+   },
+   {
+    "w": "brutish",
+    "n": 15
+   },
+   {
+    "w": "justly",
+    "n": 26
+   }
+  ],
+  "words_to_know": [
+   {
+    "w": "incontinent",
+    "n": 80
+   },
+   {
+    "w": "incontinence",
+    "n": 78
+   },
+   {
+    "w": "unjustly",
+    "n": 72
+   },
+   {
+    "w": "deliberation",
+    "n": 56
+   },
+   {
+    "w": "indulgent",
+    "n": 50
+   },
+   {
+    "w": "virtuous",
+    "n": 47
+   },
+   {
+    "w": "continence",
+    "n": 32
+   },
+   {
+    "w": "temperance",
+    "n": 31
+   },
+   {
+    "w": "philosophic",
+    "n": 28
+   },
+   {
+    "w": "pained",
+    "n": 28
+   },
+   {
+    "w": "indulgence",
+    "n": 27
+   },
+   {
+    "w": "justly",
+    "n": 26
+   },
+   {
+    "w": "appetites",
+    "n": 25
+   },
+   {
+    "w": "wickedness",
+    "n": 24
+   },
+   {
+    "w": "contemplative",
+    "n": 22
+   },
+   {
+    "w": "vices",
+    "n": 21
+   },
+   {
+    "w": "contemplation",
+    "n": 20
+   },
+   {
+    "w": "reciprocity",
+    "n": 19
+   },
+   {
+    "w": "compulsion",
+    "n": 18
+   },
+   {
+    "w": "lovable",
+    "n": 17
+   },
+   {
+    "w": "whence",
+    "n": 16
+   },
+   {
+    "w": "cowardice",
+    "n": 15
+   },
+   {
+    "w": "brutish",
+    "n": 15
+   },
+   {
+    "w": "supremely",
+    "n": 14
+   },
+   {
+    "w": "pursues",
+    "n": 14
+   },
+   {
+    "w": "excesses",
+    "n": 14
+   },
+   {
+    "w": "badness",
+    "n": 14
+   },
+   {
+    "w": "softness",
+    "n": 13
+   },
+   {
+    "w": "inasmuch",
+    "n": 13
+   },
+   {
+    "w": "prodigal",
+    "n": 12
+   }
+  ]
+ },
+ "arc": {
+  "points": [
+   0.644,
+   0.651,
+   0.698,
+   0.746,
+   0.794,
+   0.9,
+   0.982,
+   1.07,
+   1.13,
+   1.18,
+   1.199,
+   1.158,
+   1.068,
+   0.944,
+   0.742,
+   0.531,
+   0.25,
+   -0.04,
+   -0.304,
+   -0.549,
+   -0.786,
+   -0.983,
+   -1.177,
+   -1.3,
+   -1.381,
+   -1.364,
+   -1.317,
+   -1.291,
+   -1.173,
+   -0.988,
+   -0.787,
+   -0.571,
+   -0.409,
+   -0.265,
+   -0.179,
+   -0.117,
+   -0.074,
+   -0.159,
+   -0.329,
+   -0.544,
+   -0.744,
+   -0.956,
+   -1.222,
+   -1.446,
+   -1.689,
+   -1.858,
+   -1.942,
+   -1.965,
+   -1.917,
+   -1.838,
+   -1.635,
+   -1.315,
+   -1.033,
+   -0.697,
+   -0.417,
+   -0.203,
+   -0.083,
+   -0.064,
+   -0.131,
+   -0.29,
+   -0.527,
+   -0.733,
+   -0.931,
+   -1.088,
+   -1.163,
+   -1.085,
+   -0.87,
+   -0.573,
+   -0.261,
+   0.085,
+   0.429,
+   0.757,
+   1.04,
+   1.247,
+   1.351,
+   1.351,
+   1.307,
+   1.281,
+   1.224,
+   1.165,
+   1.086,
+   1.011,
+   0.965,
+   0.938,
+   0.966,
+   0.988,
+   0.981,
+   0.981,
+   0.968,
+   0.956,
+   0.957,
+   0.965,
+   0.97,
+   0.929,
+   0.901,
+   0.874,
+   0.863,
+   0.852,
+   0.848,
+   0.839
+  ],
+  "chapter_marks": [],
+  "method": "VADER word sentiment on each page's word counts (no text), 100 equal slices, smoothed, z-scored"
+ }
+}

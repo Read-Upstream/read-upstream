@@ -1,0 +1,861 @@
+{
+ "slug": "the-lion-the-witch-and-the-wardrobe",
+ "source": {
+  "name": "HathiTrust",
+  "id": "pst.000028266402",
+  "title": "The lion, the witch, and the wardrobe : a story for children /",
+  "url": "https://babel.hathitrust.org/cgi/pt?id=pst.000028266402",
+  "edition": "1950"
+ },
+ "method": "word-counts",
+ "auto": true,
+ "role": "page",
+ "label": null,
+ "words": 37802,
+ "sentences": 2732,
+ "pages": 157,
+ "hours_silent": 2.5,
+ "hours_aloud": 4.2,
+ "difficulty": {
+  "fk_grade": 4.6,
+  "words_per_sentence": 13.8,
+  "median_sentence": null,
+  "long_sentence_share": null,
+  "syllables_per_word": 1.25
+ },
+ "dialogue_share": null,
+ "generated": "2026-12-10",
+ "vocabulary": {
+  "unique_words": 3339,
+  "ttr_1000": 0.378,
+  "rare_share": 0.0245,
+  "distinctive": [
+   {
+    "w": "hoofs",
+    "n": 8
+   },
+   {
+    "w": "centaurs",
+    "n": 11
+   },
+   {
+    "w": "sledge",
+    "n": 35
+   },
+   {
+    "w": "wardrobe",
+    "n": 48
+   },
+   {
+    "w": "reindeer",
+    "n": 15
+   },
+   {
+    "w": "dwarfs",
+    "n": 10
+   },
+   {
+    "w": "mane",
+    "n": 11
+   },
+   {
+    "w": "paws",
+    "n": 12
+   },
+   {
+    "w": "wand",
+    "n": 13
+   },
+   {
+    "w": "whispered",
+    "n": 12
+   },
+   {
+    "w": "coats",
+    "n": 21
+   },
+   {
+    "w": "presently",
+    "n": 20
+   },
+   {
+    "w": "nearer",
+    "n": 8
+   },
+   {
+    "w": "stump",
+    "n": 9
+   },
+   {
+    "w": "lion",
+    "n": 45
+   },
+   {
+    "w": "statues",
+    "n": 11
+   },
+   {
+    "w": "courtyard",
+    "n": 11
+   },
+   {
+    "w": "bushes",
+    "n": 9
+   },
+   {
+    "w": "dreadful",
+    "n": 10
+   },
+   {
+    "w": "roar",
+    "n": 10
+   },
+   {
+    "w": "moonlight",
+    "n": 8
+   },
+   {
+    "w": "shouted",
+    "n": 9
+   },
+   {
+    "w": "daylight",
+    "n": 10
+   },
+   {
+    "w": "lamp",
+    "n": 16
+   }
+  ],
+  "words_to_know": [
+   {
+    "w": "sledge",
+    "n": 35
+   },
+   {
+    "w": "centaurs",
+    "n": 11
+   },
+   {
+    "w": "dwarfs",
+    "n": 10
+   },
+   {
+    "w": "hoofs",
+    "n": 8
+   },
+   {
+    "w": "chattering",
+    "n": 7
+   },
+   {
+    "w": "leopards",
+    "n": 6
+   },
+   {
+    "w": "stooped",
+    "n": 5
+   },
+   {
+    "w": "satyrs",
+    "n": 5
+   },
+   {
+    "w": "jeering",
+    "n": 5
+   },
+   {
+    "w": "horrid",
+    "n": 5
+   },
+   {
+    "w": "handkerchief",
+    "n": 5
+   },
+   {
+    "w": "unicorns",
+    "n": 4
+   },
+   {
+    "w": "roared",
+    "n": 4
+   },
+   {
+    "w": "panting",
+    "n": 4
+   },
+   {
+    "w": "crept",
+    "n": 4
+   },
+   {
+    "w": "clapped",
+    "n": 4
+   },
+   {
+    "w": "breathed",
+    "n": 4
+   },
+   {
+    "w": "whizz",
+    "n": 3
+   },
+   {
+    "w": "whiskers",
+    "n": 3
+   },
+   {
+    "w": "ventured",
+    "n": 3
+   },
+   {
+    "w": "vanishing",
+    "n": 3
+   },
+   {
+    "w": "thickets",
+    "n": 3
+   },
+   {
+    "w": "thicket",
+    "n": 3
+   },
+   {
+    "w": "stooping",
+    "n": 3
+   },
+   {
+    "w": "stools",
+    "n": 3
+   },
+   {
+    "w": "spiteful",
+    "n": 3
+   },
+   {
+    "w": "sobbed",
+    "n": 3
+   },
+   {
+    "w": "shears",
+    "n": 3
+   },
+   {
+    "w": "rabble",
+    "n": 3
+   },
+   {
+    "w": "inquisitive",
+    "n": 3
+   }
+  ]
+ },
+ "arc": {
+  "points": [
+   1.092,
+   0.992,
+   0.883,
+   0.793,
+   0.729,
+   0.609,
+   0.46,
+   0.276,
+   0.15,
+   0.186,
+   0.28,
+   0.463,
+   0.645,
+   0.806,
+   0.988,
+   1.189,
+   1.375,
+   1.552,
+   1.575,
+   1.5,
+   1.297,
+   1.063,
+   0.83,
+   0.608,
+   0.378,
+   0.144,
+   -0.117,
+   -0.313,
+   -0.457,
+   -0.478,
+   -0.429,
+   -0.29,
+   -0.216,
+   -0.151,
+   -0.051,
+   0.002,
+   0.028,
+   0.046,
+   -0.017,
+   -0.114,
+   -0.288,
+   -0.305,
+   -0.264,
+   -0.181,
+   0.017,
+   0.21,
+   0.463,
+   0.748,
+   1.054,
+   1.346,
+   1.426,
+   1.464,
+   1.375,
+   1.181,
+   1.036,
+   0.815,
+   0.531,
+   0.25,
+   -0.023,
+   -0.081,
+   -0.172,
+   -0.183,
+   -0.166,
+   -0.225,
+   -0.246,
+   -0.167,
+   -0.201,
+   -0.249,
+   -0.481,
+   -0.686,
+   -0.882,
+   -1.086,
+   -1.253,
+   -1.497,
+   -1.844,
+   -2.08,
+   -2.321,
+   -2.439,
+   -2.477,
+   -2.56,
+   -2.477,
+   -2.368,
+   -2.106,
+   -1.684,
+   -1.301,
+   -0.939,
+   -0.664,
+   -0.456,
+   -0.187,
+   -0.057,
+   0.11,
+   0.151,
+   0.064,
+   0.057,
+   0.219,
+   0.552,
+   0.655,
+   0.749,
+   0.872,
+   0.945
+  ],
+  "chapter_marks": [],
+  "method": "VADER word sentiment on each page's word counts (no text), 100 equal slices, smoothed, z-scored"
+ },
+ "cast": {
+  "nodes": [
+   {
+    "id": "Lucy",
+    "mentions": 216,
+    "first_chapter": 1,
+    "by_chapter": [
+     49,
+     28,
+     34,
+     19,
+     7,
+     15,
+     6,
+     13,
+     21,
+     24
+    ]
+   },
+   {
+    "id": "Edmund",
+    "mentions": 189,
+    "first_chapter": 1,
+    "by_chapter": [
+     8,
+     42,
+     33,
+     15,
+     23,
+     20,
+     18,
+     15,
+     1,
+     14
+    ]
+   },
+   {
+    "id": "Aslan",
+    "mentions": 161,
+    "first_chapter": 1,
+    "by_chapter": [
+     1,
+     0,
+     0,
+     11,
+     16,
+     3,
+     22,
+     46,
+     33,
+     29
+    ]
+   },
+   {
+    "id": "Peter",
+    "mentions": 146,
+    "first_chapter": 1,
+    "by_chapter": [
+     7,
+     6,
+     34,
+     25,
+     14,
+     11,
+     23,
+     10,
+     0,
+     16
+    ]
+   },
+   {
+    "id": "Beaver",
+    "mentions": 136,
+    "first_chapter": 4,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     47,
+     31,
+     43,
+     7,
+     6,
+     0,
+     2
+    ]
+   },
+   {
+    "id": "Susan",
+    "mentions": 113,
+    "first_chapter": 1,
+    "by_chapter": [
+     5,
+     5,
+     28,
+     16,
+     3,
+     6,
+     8,
+     13,
+     19,
+     10
+    ]
+   },
+   {
+    "id": "Narnia",
+    "mentions": 52,
+    "first_chapter": 1,
+    "by_chapter": [
+     5,
+     6,
+     6,
+     2,
+     5,
+     4,
+     5,
+     4,
+     4,
+     11
+    ]
+   },
+   {
+    "id": "Faun",
+    "mentions": 51,
+    "first_chapter": 1,
+    "by_chapter": [
+     28,
+     6,
+     7,
+     5,
+     0,
+     1,
+     0,
+     0,
+     0,
+     4
+    ]
+   },
+   {
+    "id": "Tumnus",
+    "mentions": 46,
+    "first_chapter": 1,
+    "by_chapter": [
+     24,
+     4,
+     5,
+     6,
+     1,
+     1,
+     0,
+     0,
+     0,
+     5
+    ]
+   },
+   {
+    "id": "Adam",
+    "mentions": 29,
+    "first_chapter": 1,
+    "by_chapter": [
+     2,
+     4,
+     0,
+     4,
+     9,
+     3,
+     5,
+     1,
+     0,
+     1
+    ]
+   },
+   {
+    "id": "Eve",
+    "mentions": 24,
+    "first_chapter": 1,
+    "by_chapter": [
+     9,
+     3,
+     0,
+     3,
+     2,
+     3,
+     2,
+     0,
+     0,
+     2
+    ]
+   },
+   {
+    "id": "Majesty",
+    "mentions": 20,
+    "first_chapter": 2,
+    "by_chapter": [
+     0,
+     9,
+     2,
+     0,
+     0,
+     6,
+     3,
+     0,
+     0,
+     0
+    ]
+   }
+  ],
+  "edges": [
+   {
+    "a": "Lucy",
+    "b": "Susan",
+    "w": 53
+   },
+   {
+    "a": "Lucy",
+    "b": "Peter",
+    "w": 49
+   },
+   {
+    "a": "Peter",
+    "b": "Susan",
+    "w": 42
+   },
+   {
+    "a": "Edmund",
+    "b": "Lucy",
+    "w": 40
+   },
+   {
+    "a": "Edmund",
+    "b": "Peter",
+    "w": 38
+   },
+   {
+    "a": "Aslan",
+    "b": "Lucy",
+    "w": 35
+   },
+   {
+    "a": "Edmund",
+    "b": "Susan",
+    "w": 30
+   },
+   {
+    "a": "Faun",
+    "b": "Lucy",
+    "w": 28
+   },
+   {
+    "a": "Aslan",
+    "b": "Susan",
+    "w": 25
+   },
+   {
+    "a": "Lucy",
+    "b": "Tumnus",
+    "w": 23
+   },
+   {
+    "a": "Aslan",
+    "b": "Edmund",
+    "w": 22
+   },
+   {
+    "a": "Aslan",
+    "b": "Peter",
+    "w": 22
+   },
+   {
+    "a": "Beaver",
+    "b": "Lucy",
+    "w": 22
+   },
+   {
+    "a": "Lucy",
+    "b": "Narnia",
+    "w": 21
+   },
+   {
+    "a": "Beaver",
+    "b": "Peter",
+    "w": 21
+   },
+   {
+    "a": "Aslan",
+    "b": "Beaver",
+    "w": 19
+   },
+   {
+    "a": "Eve",
+    "b": "Lucy",
+    "w": 18
+   },
+   {
+    "a": "Faun",
+    "b": "Tumnus",
+    "w": 17
+   },
+   {
+    "a": "Narnia",
+    "b": "Peter",
+    "w": 17
+   },
+   {
+    "a": "Beaver",
+    "b": "Edmund",
+    "w": 17
+   },
+   {
+    "a": "Narnia",
+    "b": "Susan",
+    "w": 15
+   },
+   {
+    "a": "Edmund",
+    "b": "Narnia",
+    "w": 15
+   },
+   {
+    "a": "Edmund",
+    "b": "Faun",
+    "w": 15
+   },
+   {
+    "a": "Beaver",
+    "b": "Susan",
+    "w": 15
+   },
+   {
+    "a": "Aslan",
+    "b": "Narnia",
+    "w": 14
+   },
+   {
+    "a": "Adam",
+    "b": "Lucy",
+    "w": 12
+   },
+   {
+    "a": "Adam",
+    "b": "Eve",
+    "w": 12
+   },
+   {
+    "a": "Faun",
+    "b": "Narnia",
+    "w": 12
+   },
+   {
+    "a": "Faun",
+    "b": "Peter",
+    "w": 12
+   },
+   {
+    "a": "Faun",
+    "b": "Susan",
+    "w": 11
+   },
+   {
+    "a": "Adam",
+    "b": "Edmund",
+    "w": 11
+   },
+   {
+    "a": "Peter",
+    "b": "Tumnus",
+    "w": 11
+   },
+   {
+    "a": "Susan",
+    "b": "Tumnus",
+    "w": 11
+   },
+   {
+    "a": "Adam",
+    "b": "Peter",
+    "w": 11
+   },
+   {
+    "a": "Adam",
+    "b": "Beaver",
+    "w": 11
+   },
+   {
+    "a": "Beaver",
+    "b": "Eve",
+    "w": 11
+   },
+   {
+    "a": "Edmund",
+    "b": "Majesty",
+    "w": 10
+   },
+   {
+    "a": "Edmund",
+    "b": "Tumnus",
+    "w": 10
+   },
+   {
+    "a": "Beaver",
+    "b": "Narnia",
+    "w": 10
+   },
+   {
+    "a": "Eve",
+    "b": "Faun",
+    "w": 9
+   },
+   {
+    "a": "Adam",
+    "b": "Aslan",
+    "w": 9
+   },
+   {
+    "a": "Narnia",
+    "b": "Tumnus",
+    "w": 8
+   },
+   {
+    "a": "Eve",
+    "b": "Tumnus",
+    "w": 8
+   },
+   {
+    "a": "Eve",
+    "b": "Peter",
+    "w": 8
+   },
+   {
+    "a": "Adam",
+    "b": "Narnia",
+    "w": 7
+   },
+   {
+    "a": "Beaver",
+    "b": "Tumnus",
+    "w": 7
+   },
+   {
+    "a": "Aslan",
+    "b": "Eve",
+    "w": 7
+   },
+   {
+    "a": "Adam",
+    "b": "Faun",
+    "w": 6
+   },
+   {
+    "a": "Eve",
+    "b": "Narnia",
+    "w": 6
+   },
+   {
+    "a": "Majesty",
+    "b": "Narnia",
+    "w": 5
+   },
+   {
+    "a": "Edmund",
+    "b": "Eve",
+    "w": 5
+   },
+   {
+    "a": "Aslan",
+    "b": "Tumnus",
+    "w": 5
+   },
+   {
+    "a": "Adam",
+    "b": "Susan",
+    "w": 5
+   },
+   {
+    "a": "Adam",
+    "b": "Tumnus",
+    "w": 4
+   },
+   {
+    "a": "Adam",
+    "b": "Majesty",
+    "w": 4
+   },
+   {
+    "a": "Eve",
+    "b": "Susan",
+    "w": 4
+   },
+   {
+    "a": "Faun",
+    "b": "Majesty",
+    "w": 3
+   },
+   {
+    "a": "Aslan",
+    "b": "Faun",
+    "w": 3
+   }
+  ],
+  "slices": 10,
+  "method": "The most-named proper nouns in HathiTrust's per-page word counts (can include places). Two are linked when named on the same page 3+ times. Columns are tenths of the book."
+ }
+}

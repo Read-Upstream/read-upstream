@@ -1,0 +1,836 @@
+{
+ "slug": "santa-evita",
+ "source": {
+  "name": "HathiTrust",
+  "id": "mdp.39015036060781",
+  "title": "Santa Evita /",
+  "url": "https://babel.hathitrust.org/cgi/pt?id=mdp.39015036060781",
+  "edition": "1996"
+ },
+ "method": "word-counts",
+ "auto": true,
+ "role": "page",
+ "label": null,
+ "words": 132872,
+ "sentences": 9774,
+ "pages": 379,
+ "hours_silent": 8.9,
+ "hours_aloud": 14.8,
+ "difficulty": {
+  "fk_grade": 6.1,
+  "words_per_sentence": 13.6,
+  "median_sentence": null,
+  "long_sentence_share": null,
+  "syllables_per_word": 1.39
+ },
+ "dialogue_share": null,
+ "generated": "2026-12-10",
+ "vocabulary": {
+  "unique_words": 11406,
+  "ttr_1000": 0.443,
+  "rare_share": 0.0406,
+  "distinctive": [
+   {
+    "w": "embalmer",
+    "n": 54
+   },
+   {
+    "w": "chignon",
+    "n": 10
+   },
+   {
+    "w": "newsreels",
+    "n": 9
+   },
+   {
+    "w": "avenida",
+    "n": 15
+   },
+   {
+    "w": "embalmed",
+    "n": 12
+   },
+   {
+    "w": "calle",
+    "n": 29
+   },
+   {
+    "w": "murmured",
+    "n": 8
+   },
+   {
+    "w": "misfortunes",
+    "n": 12
+   },
+   {
+    "w": "nape",
+    "n": 8
+   },
+   {
+    "w": "hoarse",
+    "n": 8
+   },
+   {
+    "w": "hairdresser",
+    "n": 24
+   },
+   {
+    "w": "corpse",
+    "n": 75
+   },
+   {
+    "w": "lighted",
+    "n": 17
+   },
+   {
+    "w": "spied",
+    "n": 13
+   },
+   {
+    "w": "coffin",
+    "n": 68
+   },
+   {
+    "w": "motionless",
+    "n": 10
+   },
+   {
+    "w": "panes",
+    "n": 8
+   },
+   {
+    "w": "shroud",
+    "n": 15
+   },
+   {
+    "w": "watchman",
+    "n": 10
+   },
+   {
+    "w": "balconies",
+    "n": 9
+   },
+   {
+    "w": "crutches",
+    "n": 10
+   },
+   {
+    "w": "recounted",
+    "n": 12
+   },
+   {
+    "w": "sensed",
+    "n": 15
+   },
+   {
+    "w": "weeping",
+    "n": 16
+   }
+  ],
+  "words_to_know": [
+   {
+    "w": "calle",
+    "n": 29
+   },
+   {
+    "w": "hairdresser",
+    "n": 24
+   },
+   {
+    "w": "lighted",
+    "n": 17
+   },
+   {
+    "w": "shroud",
+    "n": 15
+   },
+   {
+    "w": "avenida",
+    "n": 15
+   },
+   {
+    "w": "spied",
+    "n": 13
+   },
+   {
+    "w": "recounted",
+    "n": 12
+   },
+   {
+    "w": "misfortunes",
+    "n": 12
+   },
+   {
+    "w": "embalmed",
+    "n": 12
+   },
+   {
+    "w": "trembling",
+    "n": 11
+   },
+   {
+    "w": "watchman",
+    "n": 10
+   },
+   {
+    "w": "motionless",
+    "n": 10
+   },
+   {
+    "w": "crutches",
+    "n": 10
+   },
+   {
+    "w": "trident",
+    "n": 9
+   },
+   {
+    "w": "pesos",
+    "n": 9
+   },
+   {
+    "w": "notebooks",
+    "n": 9
+   },
+   {
+    "w": "newsreels",
+    "n": 9
+   },
+   {
+    "w": "balconies",
+    "n": 9
+   },
+   {
+    "w": "tormented",
+    "n": 8
+   },
+   {
+    "w": "torches",
+    "n": 8
+   },
+   {
+    "w": "rosary",
+    "n": 8
+   },
+   {
+    "w": "recited",
+    "n": 8
+   },
+   {
+    "w": "panes",
+    "n": 8
+   },
+   {
+    "w": "murmured",
+    "n": 8
+   },
+   {
+    "w": "hoarse",
+    "n": 8
+   },
+   {
+    "w": "handkerchief",
+    "n": 8
+   },
+   {
+    "w": "armchair",
+    "n": 8
+   },
+   {
+    "w": "widower",
+    "n": 7
+   },
+   {
+    "w": "varicose",
+    "n": 7
+   },
+   {
+    "w": "syllables",
+    "n": 7
+   }
+  ]
+ },
+ "arc": {
+  "points": [
+   1.032,
+   1.165,
+   1.118,
+   1.061,
+   0.981,
+   0.735,
+   0.479,
+   0.3,
+   0.167,
+   -0.068,
+   -0.478,
+   -0.688,
+   -0.882,
+   -1.034,
+   -0.919,
+   -0.712,
+   -0.537,
+   -0.287,
+   -0.02,
+   0.323,
+   0.557,
+   0.776,
+   1.017,
+   1.024,
+   1.005,
+   0.943,
+   0.756,
+   0.598,
+   0.434,
+   0.324,
+   0.233,
+   0.101,
+   0.128,
+   0.072,
+   0.008,
+   -0.036,
+   -0.116,
+   -0.078,
+   0.023,
+   0.224,
+   0.431,
+   0.544,
+   0.673,
+   0.858,
+   1.135,
+   1.567,
+   1.912,
+   2.006,
+   1.879,
+   1.782,
+   1.756,
+   1.81,
+   1.806,
+   1.724,
+   1.437,
+   1.043,
+   0.833,
+   0.761,
+   0.684,
+   0.407,
+   0.072,
+   -0.191,
+   -0.458,
+   -0.702,
+   -0.766,
+   -0.887,
+   -0.983,
+   -1.163,
+   -1.135,
+   -0.996,
+   -0.819,
+   -0.604,
+   -0.293,
+   -0.163,
+   -0.094,
+   -0.138,
+   -0.095,
+   -0.084,
+   -0.209,
+   -0.428,
+   -0.788,
+   -1.215,
+   -1.538,
+   -1.653,
+   -1.658,
+   -1.715,
+   -1.838,
+   -1.943,
+   -2.009,
+   -1.843,
+   -1.637,
+   -1.384,
+   -1.263,
+   -1.186,
+   -1.016,
+   -0.718,
+   -0.548,
+   -0.343,
+   -0.239,
+   -0.11
+  ],
+  "chapter_marks": [],
+  "method": "VADER word sentiment on each page's word counts (no text), 100 equal slices, smoothed, z-scored"
+ },
+ "cast": {
+  "nodes": [
+   {
+    "id": "Evita",
+    "mentions": 625,
+    "first_chapter": 1,
+    "by_chapter": [
+     46,
+     99,
+     93,
+     44,
+     115,
+     66,
+     39,
+     57,
+     25,
+     41
+    ]
+   },
+   {
+    "id": "Galarza",
+    "mentions": 85,
+    "first_chapter": 4,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     14,
+     6,
+     4,
+     11,
+     5,
+     44,
+     1
+    ]
+   },
+   {
+    "id": "Moori",
+    "mentions": 79,
+    "first_chapter": 1,
+    "by_chapter": [
+     1,
+     2,
+     1,
+     17,
+     5,
+     3,
+     15,
+     10,
+     6,
+     19
+    ]
+   },
+   {
+    "id": "Eva",
+    "mentions": 68,
+    "first_chapter": 1,
+    "by_chapter": [
+     7,
+     11,
+     7,
+     8,
+     13,
+     2,
+     11,
+     2,
+     1,
+     6
+    ]
+   },
+   {
+    "id": "Aires",
+    "mentions": 67,
+    "first_chapter": 1,
+    "by_chapter": [
+     6,
+     13,
+     7,
+     8,
+     3,
+     1,
+     3,
+     7,
+     6,
+     13
+    ]
+   },
+   {
+    "id": "Buenos",
+    "mentions": 67,
+    "first_chapter": 1,
+    "by_chapter": [
+     6,
+     13,
+     7,
+     8,
+     3,
+     1,
+     3,
+     7,
+     6,
+     13
+    ]
+   },
+   {
+    "id": "Fesquet",
+    "mentions": 67,
+    "first_chapter": 4,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     11,
+     5,
+     1,
+     5,
+     3,
+     39,
+     3
+    ]
+   },
+   {
+    "id": "Cifuentes",
+    "mentions": 66,
+    "first_chapter": 4,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     18,
+     2,
+     1,
+     9,
+     7,
+     0,
+     29
+    ]
+   },
+   {
+    "id": "Koenig",
+    "mentions": 59,
+    "first_chapter": 1,
+    "by_chapter": [
+     3,
+     2,
+     1,
+     16,
+     3,
+     2,
+     13,
+     6,
+     6,
+     7
+    ]
+   },
+   {
+    "id": "Magaldi",
+    "mentions": 56,
+    "first_chapter": 1,
+    "by_chapter": [
+     1,
+     0,
+     0,
+     1,
+     4,
+     0,
+     0,
+     34,
+     16,
+     0
+    ]
+   },
+   {
+    "id": "Emilio",
+    "mentions": 54,
+    "first_chapter": 6,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     13,
+     38,
+     1,
+     0,
+     2
+    ]
+   },
+   {
+    "id": "Arancibia",
+    "mentions": 53,
+    "first_chapter": 4,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     11,
+     4,
+     8,
+     26,
+     1,
+     1,
+     2
+    ]
+   }
+  ],
+  "edges": [
+   {
+    "a": "Aires",
+    "b": "Buenos",
+    "w": 53
+   },
+   {
+    "a": "Eva",
+    "b": "Evita",
+    "w": 43
+   },
+   {
+    "a": "Aires",
+    "b": "Evita",
+    "w": 39
+   },
+   {
+    "a": "Buenos",
+    "b": "Evita",
+    "w": 39
+   },
+   {
+    "a": "Koenig",
+    "b": "Moori",
+    "w": 39
+   },
+   {
+    "a": "Evita",
+    "b": "Moori",
+    "w": 21
+   },
+   {
+    "a": "Cifuentes",
+    "b": "Moori",
+    "w": 17
+   },
+   {
+    "a": "Evita",
+    "b": "Koenig",
+    "w": 16
+   },
+   {
+    "a": "Cifuentes",
+    "b": "Evita",
+    "w": 16
+   },
+   {
+    "a": "Fesquet",
+    "b": "Galarza",
+    "w": 16
+   },
+   {
+    "a": "Arancibia",
+    "b": "Evita",
+    "w": 14
+   },
+   {
+    "a": "Evita",
+    "b": "Magaldi",
+    "w": 14
+   },
+   {
+    "a": "Emilio",
+    "b": "Evita",
+    "w": 14
+   },
+   {
+    "a": "Arancibia",
+    "b": "Galarza",
+    "w": 12
+   },
+   {
+    "a": "Galarza",
+    "b": "Moori",
+    "w": 12
+   },
+   {
+    "a": "Cifuentes",
+    "b": "Koenig",
+    "w": 11
+   },
+   {
+    "a": "Galarza",
+    "b": "Koenig",
+    "w": 11
+   },
+   {
+    "a": "Fesquet",
+    "b": "Moori",
+    "w": 11
+   },
+   {
+    "a": "Arancibia",
+    "b": "Moori",
+    "w": 11
+   },
+   {
+    "a": "Aires",
+    "b": "Eva",
+    "w": 10
+   },
+   {
+    "a": "Buenos",
+    "b": "Eva",
+    "w": 10
+   },
+   {
+    "a": "Fesquet",
+    "b": "Koenig",
+    "w": 9
+   },
+   {
+    "a": "Arancibia",
+    "b": "Koenig",
+    "w": 9
+   },
+   {
+    "a": "Evita",
+    "b": "Galarza",
+    "w": 9
+   },
+   {
+    "a": "Evita",
+    "b": "Fesquet",
+    "w": 8
+   },
+   {
+    "a": "Aires",
+    "b": "Magaldi",
+    "w": 7
+   },
+   {
+    "a": "Buenos",
+    "b": "Magaldi",
+    "w": 7
+   },
+   {
+    "a": "Aires",
+    "b": "Cifuentes",
+    "w": 7
+   },
+   {
+    "a": "Buenos",
+    "b": "Cifuentes",
+    "w": 7
+   },
+   {
+    "a": "Aires",
+    "b": "Fesquet",
+    "w": 7
+   },
+   {
+    "a": "Buenos",
+    "b": "Fesquet",
+    "w": 7
+   },
+   {
+    "a": "Arancibia",
+    "b": "Fesquet",
+    "w": 7
+   },
+   {
+    "a": "Emilio",
+    "b": "Eva",
+    "w": 7
+   },
+   {
+    "a": "Aires",
+    "b": "Moori",
+    "w": 6
+   },
+   {
+    "a": "Buenos",
+    "b": "Moori",
+    "w": 6
+   },
+   {
+    "a": "Arancibia",
+    "b": "Eva",
+    "w": 6
+   },
+   {
+    "a": "Cifuentes",
+    "b": "Galarza",
+    "w": 5
+   },
+   {
+    "a": "Arancibia",
+    "b": "Cifuentes",
+    "w": 5
+   },
+   {
+    "a": "Eva",
+    "b": "Moori",
+    "w": 5
+   },
+   {
+    "a": "Eva",
+    "b": "Koenig",
+    "w": 4
+   },
+   {
+    "a": "Aires",
+    "b": "Galarza",
+    "w": 4
+   },
+   {
+    "a": "Buenos",
+    "b": "Galarza",
+    "w": 4
+   },
+   {
+    "a": "Cifuentes",
+    "b": "Fesquet",
+    "w": 4
+   },
+   {
+    "a": "Eva",
+    "b": "Magaldi",
+    "w": 3
+   },
+   {
+    "a": "Aires",
+    "b": "Koenig",
+    "w": 3
+   },
+   {
+    "a": "Buenos",
+    "b": "Koenig",
+    "w": 3
+   },
+   {
+    "a": "Aires",
+    "b": "Arancibia",
+    "w": 3
+   },
+   {
+    "a": "Arancibia",
+    "b": "Buenos",
+    "w": 3
+   },
+   {
+    "a": "Aires",
+    "b": "Emilio",
+    "w": 3
+   },
+   {
+    "a": "Buenos",
+    "b": "Emilio",
+    "w": 3
+   },
+   {
+    "a": "Arancibia",
+    "b": "Emilio",
+    "w": 3
+   },
+   {
+    "a": "Cifuentes",
+    "b": "Eva",
+    "w": 3
+   },
+   {
+    "a": "Eva",
+    "b": "Galarza",
+    "w": 3
+   }
+  ],
+  "slices": 10,
+  "method": "The most-named proper nouns in HathiTrust's per-page word counts (can include places). Two are linked when named on the same page 3+ times. Columns are tenths of the book."
+ }
+}

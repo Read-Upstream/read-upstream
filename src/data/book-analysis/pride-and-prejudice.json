@@ -6,6 +6,8 @@
   "title": "Pride and Prejudice",
   "url": "https://www.gutenberg.org/ebooks/1342"
  },
+ "method": "full-text",
+ "auto": false,
  "role": "anchor",
  "label": "Pride and Prejudice",
  "words": 127864,
@@ -31,7 +33,7 @@
   0.0673
  ],
  "dialogue_share": 0.395,
- "generated": "2026-12-09",
+ "generated": "2026-12-10",
  "vocabulary": {
   "unique_words": 6821,
   "ttr_1000": 0.418,

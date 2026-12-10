@@ -1,0 +1,866 @@
+{
+ "slug": "evicted",
+ "source": {
+  "name": "HathiTrust",
+  "id": "ucbk.ark:/28722/h2tb0xx5q",
+  "title": "Evicted : poverty and profit in the American city /",
+  "url": "https://babel.hathitrust.org/cgi/pt?id=ucbk.ark:/28722/h2tb0xx5q",
+  "edition": "2016"
+ },
+ "method": "word-counts",
+ "auto": true,
+ "role": "page",
+ "label": null,
+ "words": 139042,
+ "sentences": 9925,
+ "pages": 429,
+ "hours_silent": 9.3,
+ "hours_aloud": 15.4,
+ "difficulty": {
+  "fk_grade": 7.4,
+  "words_per_sentence": 14.0,
+  "median_sentence": null,
+  "long_sentence_share": null,
+  "syllables_per_word": 1.48
+ },
+ "dialogue_share": null,
+ "generated": "2026-12-10",
+ "vocabulary": {
+  "unique_words": 11535,
+  "ttr_1000": 0.465,
+  "rare_share": 0.0305,
+  "distinctive": [
+   {
+    "w": "evictions",
+    "n": 86
+   },
+   {
+    "w": "eviction",
+    "n": 370
+   },
+   {
+    "w": "renters",
+    "n": 149
+   },
+   {
+    "w": "hypes",
+    "n": 9
+   },
+   {
+    "w": "caseworker",
+    "n": 17
+   },
+   {
+    "w": "landlords",
+    "n": 214
+   },
+   {
+    "w": "evicting",
+    "n": 14
+   },
+   {
+    "w": "layaway",
+    "n": 9
+   },
+   {
+    "w": "rooming",
+    "n": 17
+   },
+   {
+    "w": "renter",
+    "n": 29
+   },
+   {
+    "w": "evicted",
+    "n": 98
+   },
+   {
+    "w": "tenants",
+    "n": 264
+   },
+   {
+    "w": "methadone",
+    "n": 29
+   },
+   {
+    "w": "tenements",
+    "n": 12
+   },
+   {
+    "w": "landlord",
+    "n": 194
+   },
+   {
+    "w": "ethnography",
+    "n": 16
+   },
+   {
+    "w": "voucher",
+    "n": 71
+   },
+   {
+    "w": "movers",
+    "n": 38
+   },
+   {
+    "w": "evict",
+    "n": 21
+   },
+   {
+    "w": "tenant",
+    "n": 130
+   },
+   {
+    "w": "foreclosures",
+    "n": 13
+   },
+   {
+    "w": "dialed",
+    "n": 21
+   },
+   {
+    "w": "stipulation",
+    "n": 13
+   },
+   {
+    "w": "nuisance",
+    "n": 47
+   }
+  ],
+  "words_to_know": [
+   {
+    "w": "renters",
+    "n": 149
+   },
+   {
+    "w": "evictions",
+    "n": 86
+   },
+   {
+    "w": "movers",
+    "n": 38
+   },
+   {
+    "w": "renter",
+    "n": 29
+   },
+   {
+    "w": "methadone",
+    "n": 29
+   },
+   {
+    "w": "evict",
+    "n": 21
+   },
+   {
+    "w": "dialed",
+    "n": 21
+   },
+   {
+    "w": "rooming",
+    "n": 17
+   },
+   {
+    "w": "caseworker",
+    "n": 17
+   },
+   {
+    "w": "pantry",
+    "n": 16
+   },
+   {
+    "w": "ethnography",
+    "n": 16
+   },
+   {
+    "w": "evicting",
+    "n": 14
+   },
+   {
+    "w": "stipulation",
+    "n": 13
+   },
+   {
+    "w": "slums",
+    "n": 13
+   },
+   {
+    "w": "foreclosures",
+    "n": 13
+   },
+   {
+    "w": "tenements",
+    "n": 12
+   },
+   {
+    "w": "spades",
+    "n": 10
+   },
+   {
+    "w": "sighed",
+    "n": 10
+   },
+   {
+    "w": "substandard",
+    "n": 9
+   },
+   {
+    "w": "sheriffs",
+    "n": 9
+   },
+   {
+    "w": "roaches",
+    "n": 9
+   },
+   {
+    "w": "ordinances",
+    "n": 9
+   },
+   {
+    "w": "mattresses",
+    "n": 9
+   },
+   {
+    "w": "layaway",
+    "n": 9
+   },
+   {
+    "w": "hypes",
+    "n": 9
+   },
+   {
+    "w": "reconstructed",
+    "n": 8
+   },
+   {
+    "w": "policymakers",
+    "n": 8
+   },
+   {
+    "w": "filings",
+    "n": 8
+   },
+   {
+    "w": "fieldwork",
+    "n": 8
+   },
+   {
+    "w": "duplex",
+    "n": 8
+   }
+  ]
+ },
+ "arc": {
+  "points": [
+   0.337,
+   0.285,
+   0.298,
+   0.277,
+   0.306,
+   0.332,
+   0.397,
+   0.394,
+   0.428,
+   0.482,
+   0.542,
+   0.551,
+   0.587,
+   0.572,
+   0.501,
+   0.39,
+   0.337,
+   0.269,
+   0.186,
+   0.123,
+   0.079,
+   0.034,
+   0.008,
+   0.054,
+   0.167,
+   0.271,
+   0.412,
+   0.584,
+   0.743,
+   0.858,
+   0.983,
+   1.075,
+   1.067,
+   0.971,
+   0.788,
+   0.524,
+   0.247,
+   -0.082,
+   -0.383,
+   -0.67,
+   -0.93,
+   -1.058,
+   -1.094,
+   -1.026,
+   -0.841,
+   -0.643,
+   -0.345,
+   -0.012,
+   0.311,
+   0.613,
+   0.822,
+   0.972,
+   1.095,
+   1.147,
+   1.113,
+   1.057,
+   0.983,
+   0.871,
+   0.82,
+   0.749,
+   0.729,
+   0.699,
+   0.691,
+   0.785,
+   0.841,
+   0.908,
+   1.025,
+   0.994,
+   1.075,
+   1.171,
+   1.215,
+   1.219,
+   1.134,
+   0.987,
+   0.771,
+   0.449,
+   0.246,
+   -0.038,
+   -0.445,
+   -0.761,
+   -1.126,
+   -1.435,
+   -1.678,
+   -1.826,
+   -1.859,
+   -1.909,
+   -1.998,
+   -2.058,
+   -2.151,
+   -2.082,
+   -1.993,
+   -1.851,
+   -1.788,
+   -1.747,
+   -1.697,
+   -1.522,
+   -1.399,
+   -1.238,
+   -1.162,
+   -1.1
+  ],
+  "chapter_marks": [],
+  "method": "VADER word sentiment on each page's word counts (no text), 100 equal slices, smoothed, z-scored"
+ },
+ "cast": {
+  "nodes": [
+   {
+    "id": "Arleen",
+    "mentions": 492,
+    "first_chapter": 1,
+    "by_chapter": [
+     19,
+     80,
+     42,
+     70,
+     104,
+     57,
+     81,
+     17,
+     6,
+     16
+    ]
+   },
+   {
+    "id": "Sherrena",
+    "mentions": 454,
+    "first_chapter": 1,
+    "by_chapter": [
+     93,
+     60,
+     60,
+     115,
+     74,
+     7,
+     2,
+     15,
+     16,
+     12
+    ]
+   },
+   {
+    "id": "Milwaukee",
+    "mentions": 312,
+    "first_chapter": 1,
+    "by_chapter": [
+     32,
+     11,
+     16,
+     8,
+     17,
+     6,
+     11,
+     70,
+     86,
+     55
+    ]
+   },
+   {
+    "id": "Scott",
+    "mentions": 270,
+    "first_chapter": 2,
+    "by_chapter": [
+     0,
+     76,
+     20,
+     1,
+     45,
+     0,
+     97,
+     9,
+     4,
+     18
+    ]
+   },
+   {
+    "id": "Larraine",
+    "mentions": 256,
+    "first_chapter": 1,
+    "by_chapter": [
+     27,
+     0,
+     83,
+     21,
+     59,
+     33,
+     2,
+     6,
+     11,
+     14
+    ]
+   },
+   {
+    "id": "Crystal",
+    "mentions": 246,
+    "first_chapter": 4,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     44,
+     71,
+     97,
+     11,
+     7,
+     4,
+     12
+    ]
+   },
+   {
+    "id": "Tobin",
+    "mentions": 173,
+    "first_chapter": 1,
+    "by_chapter": [
+     49,
+     26,
+     23,
+     29,
+     17,
+     1,
+     0,
+     13,
+     13,
+     2
+    ]
+   },
+   {
+    "id": "Lamar",
+    "mentions": 162,
+    "first_chapter": 1,
+    "by_chapter": [
+     72,
+     5,
+     0,
+     51,
+     19,
+     1,
+     0,
+     9,
+     2,
+     3
+    ]
+   },
+   {
+    "id": "Vanetta",
+    "mentions": 142,
+    "first_chapter": 6,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     98,
+     13,
+     20,
+     0,
+     11
+    ]
+   },
+   {
+    "id": "Pam",
+    "mentions": 139,
+    "first_chapter": 1,
+    "by_chapter": [
+     2,
+     65,
+     0,
+     1,
+     4,
+     56,
+     0,
+     8,
+     0,
+     3
+    ]
+   },
+   {
+    "id": "University",
+    "mentions": 138,
+    "first_chapter": 2,
+    "by_chapter": [
+     0,
+     1,
+     0,
+     1,
+     0,
+     0,
+     0,
+     43,
+     37,
+     56
+    ]
+   },
+   {
+    "id": "York",
+    "mentions": 132,
+    "first_chapter": 1,
+    "by_chapter": [
+     3,
+     1,
+     0,
+     1,
+     1,
+     0,
+     2,
+     16,
+     48,
+     60
+    ]
+   }
+  ],
+  "edges": [
+   {
+    "a": "Arleen",
+    "b": "Sherrena",
+    "w": 47
+   },
+   {
+    "a": "Milwaukee",
+    "b": "Sherrena",
+    "w": 44
+   },
+   {
+    "a": "Milwaukee",
+    "b": "York",
+    "w": 38
+   },
+   {
+    "a": "Lamar",
+    "b": "Sherrena",
+    "w": 36
+   },
+   {
+    "a": "Milwaukee",
+    "b": "University",
+    "w": 36
+   },
+   {
+    "a": "Arleen",
+    "b": "Crystal",
+    "w": 36
+   },
+   {
+    "a": "University",
+    "b": "York",
+    "w": 35
+   },
+   {
+    "a": "Arleen",
+    "b": "Milwaukee",
+    "w": 33
+   },
+   {
+    "a": "Larraine",
+    "b": "Milwaukee",
+    "w": 21
+   },
+   {
+    "a": "Crystal",
+    "b": "Vanetta",
+    "w": 21
+   },
+   {
+    "a": "Milwaukee",
+    "b": "Scott",
+    "w": 19
+   },
+   {
+    "a": "Crystal",
+    "b": "Sherrena",
+    "w": 18
+   },
+   {
+    "a": "Crystal",
+    "b": "Milwaukee",
+    "w": 18
+   },
+   {
+    "a": "Larraine",
+    "b": "Tobin",
+    "w": 16
+   },
+   {
+    "a": "Lamar",
+    "b": "Milwaukee",
+    "w": 15
+   },
+   {
+    "a": "Milwaukee",
+    "b": "Tobin",
+    "w": 15
+   },
+   {
+    "a": "Scott",
+    "b": "Tobin",
+    "w": 14
+   },
+   {
+    "a": "Arleen",
+    "b": "York",
+    "w": 14
+   },
+   {
+    "a": "Pam",
+    "b": "Tobin",
+    "w": 13
+   },
+   {
+    "a": "Arleen",
+    "b": "Vanetta",
+    "w": 12
+   },
+   {
+    "a": "Pam",
+    "b": "Scott",
+    "w": 11
+   },
+   {
+    "a": "Sherrena",
+    "b": "York",
+    "w": 11
+   },
+   {
+    "a": "Larraine",
+    "b": "York",
+    "w": 11
+   },
+   {
+    "a": "Milwaukee",
+    "b": "Pam",
+    "w": 10
+   },
+   {
+    "a": "Scott",
+    "b": "York",
+    "w": 10
+   },
+   {
+    "a": "Sherrena",
+    "b": "University",
+    "w": 10
+   },
+   {
+    "a": "Scott",
+    "b": "University",
+    "w": 9
+   },
+   {
+    "a": "Arleen",
+    "b": "University",
+    "w": 9
+   },
+   {
+    "a": "Arleen",
+    "b": "Lamar",
+    "w": 8
+   },
+   {
+    "a": "Milwaukee",
+    "b": "Vanetta",
+    "w": 8
+   },
+   {
+    "a": "Arleen",
+    "b": "Larraine",
+    "w": 8
+   },
+   {
+    "a": "Crystal",
+    "b": "Larraine",
+    "w": 8
+   },
+   {
+    "a": "Crystal",
+    "b": "York",
+    "w": 8
+   },
+   {
+    "a": "Arleen",
+    "b": "Scott",
+    "w": 7
+   },
+   {
+    "a": "Larraine",
+    "b": "Sherrena",
+    "w": 7
+   },
+   {
+    "a": "Larraine",
+    "b": "Pam",
+    "w": 6
+   },
+   {
+    "a": "Larraine",
+    "b": "Scott",
+    "w": 6
+   },
+   {
+    "a": "Arleen",
+    "b": "Pam",
+    "w": 6
+   },
+   {
+    "a": "Crystal",
+    "b": "University",
+    "w": 6
+   },
+   {
+    "a": "Larraine",
+    "b": "University",
+    "w": 6
+   },
+   {
+    "a": "Scott",
+    "b": "Vanetta",
+    "w": 5
+   },
+   {
+    "a": "Scott",
+    "b": "Sherrena",
+    "w": 5
+   },
+   {
+    "a": "Sherrena",
+    "b": "Tobin",
+    "w": 5
+   },
+   {
+    "a": "Sherrena",
+    "b": "Vanetta",
+    "w": 5
+   },
+   {
+    "a": "Tobin",
+    "b": "University",
+    "w": 4
+   },
+   {
+    "a": "Pam",
+    "b": "Sherrena",
+    "w": 4
+   },
+   {
+    "a": "Arleen",
+    "b": "Tobin",
+    "w": 4
+   },
+   {
+    "a": "Crystal",
+    "b": "Lamar",
+    "w": 4
+   },
+   {
+    "a": "Lamar",
+    "b": "Vanetta",
+    "w": 4
+   },
+   {
+    "a": "Larraine",
+    "b": "Vanetta",
+    "w": 4
+   },
+   {
+    "a": "Crystal",
+    "b": "Pam",
+    "w": 4
+   },
+   {
+    "a": "Lamar",
+    "b": "York",
+    "w": 4
+   },
+   {
+    "a": "Crystal",
+    "b": "Tobin",
+    "w": 3
+   },
+   {
+    "a": "Lamar",
+    "b": "Tobin",
+    "w": 3
+   },
+   {
+    "a": "Tobin",
+    "b": "Vanetta",
+    "w": 3
+   },
+   {
+    "a": "Lamar",
+    "b": "Larraine",
+    "w": 3
+   },
+   {
+    "a": "Pam",
+    "b": "Vanetta",
+    "w": 3
+   },
+   {
+    "a": "Lamar",
+    "b": "University",
+    "w": 3
+   },
+   {
+    "a": "Tobin",
+    "b": "York",
+    "w": 3
+   }
+  ],
+  "slices": 10,
+  "method": "The most-named proper nouns in HathiTrust's per-page word counts (can include places). Two are linked when named on the same page 3+ times. Columns are tenths of the book."
+ }
+}

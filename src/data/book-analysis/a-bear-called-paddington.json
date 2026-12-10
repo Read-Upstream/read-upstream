@@ -1,0 +1,494 @@
+{
+ "slug": "a-bear-called-paddington",
+ "source": {
+  "name": "HathiTrust",
+  "id": "mdp.39015010544107",
+  "title": "A bear called Paddington /",
+  "url": "https://babel.hathitrust.org/cgi/pt?id=mdp.39015010544107",
+  "edition": "1958"
+ },
+ "method": "word-counts",
+ "auto": true,
+ "role": "page",
+ "label": null,
+ "words": 15782,
+ "sentences": 1531,
+ "pages": 126,
+ "hours_silent": 1.1,
+ "hours_aloud": 1.8,
+ "difficulty": {
+  "fk_grade": 3.9,
+  "words_per_sentence": 10.3,
+  "median_sentence": null,
+  "long_sentence_share": null,
+  "syllables_per_word": 1.31
+ },
+ "dialogue_share": null,
+ "generated": "2026-12-10",
+ "vocabulary": {
+  "unique_words": 2373,
+  "ttr_1000": 0.406,
+  "rare_share": 0.0261,
+  "distinctive": [
+   {
+    "w": "marmalade",
+    "n": 16
+   },
+   {
+    "w": "sixpence",
+    "n": 8
+   },
+   {
+    "w": "shillings",
+    "n": 8
+   },
+   {
+    "w": "waved",
+    "n": 15
+   },
+   {
+    "w": "paws",
+    "n": 9
+   },
+   {
+    "w": "suitcase",
+    "n": 10
+   },
+   {
+    "w": "seaside",
+    "n": 8
+   },
+   {
+    "w": "bear",
+    "n": 48
+   },
+   {
+    "w": "bears",
+    "n": 16
+   },
+   {
+    "w": "inspector",
+    "n": 13
+   },
+   {
+    "w": "looked",
+    "n": 77
+   },
+   {
+    "w": "coat",
+    "n": 13
+   },
+   {
+    "w": "cried",
+    "n": 8
+   },
+   {
+    "w": "theatre",
+    "n": 17
+   },
+   {
+    "w": "jumped",
+    "n": 9
+   },
+   {
+    "w": "detective",
+    "n": 8
+   },
+   {
+    "w": "trick",
+    "n": 13
+   },
+   {
+    "w": "carefully",
+    "n": 11
+   },
+   {
+    "w": "glasses",
+    "n": 8
+   },
+   {
+    "w": "sand",
+    "n": 10
+   },
+   {
+    "w": "ought",
+    "n": 8
+   },
+   {
+    "w": "ears",
+    "n": 8
+   },
+   {
+    "w": "bath",
+    "n": 9
+   },
+   {
+    "w": "seemed",
+    "n": 20
+   }
+  ],
+  "words_to_know": [
+   {
+    "w": "marmalade",
+    "n": 16
+   },
+   {
+    "w": "sixpence",
+    "n": 8
+   },
+   {
+    "w": "shillings",
+    "n": 8
+   },
+   {
+    "w": "hurried",
+    "n": 7
+   },
+   {
+    "w": "exclaimed",
+    "n": 7
+   },
+   {
+    "w": "duffle",
+    "n": 7
+   },
+   {
+    "w": "poked",
+    "n": 5
+   },
+   {
+    "w": "handkerchief",
+    "n": 5
+   },
+   {
+    "w": "escalator",
+    "n": 5
+   },
+   {
+    "w": "sighed",
+    "n": 4
+   },
+   {
+    "w": "whiskers",
+    "n": 3
+   },
+   {
+    "w": "tiptoe",
+    "n": 3
+   },
+   {
+    "w": "thoughtfully",
+    "n": 3
+   },
+   {
+    "w": "sternly",
+    "n": 3
+   },
+   {
+    "w": "sniffed",
+    "n": 3
+   },
+   {
+    "w": "scrapbook",
+    "n": 3
+   },
+   {
+    "w": "puzzled",
+    "n": 3
+   },
+   {
+    "w": "lifesaving",
+    "n": 3
+   },
+   {
+    "w": "emigrated",
+    "n": 3
+   },
+   {
+    "w": "coughed",
+    "n": 3
+   },
+   {
+    "w": "clung",
+    "n": 3
+   },
+   {
+    "w": "cloakroom",
+    "n": 3
+   },
+   {
+    "w": "boomed",
+    "n": 3
+   },
+   {
+    "w": "beret",
+    "n": 3
+   },
+   {
+    "w": "anxiously",
+    "n": 3
+   }
+  ]
+ },
+ "arc": {
+  "points": [
+   0.768,
+   0.813,
+   0.645,
+   0.358,
+   0.097,
+   -0.032,
+   -0.103,
+   -0.233,
+   -0.475,
+   -0.866,
+   -1.176,
+   -1.306,
+   -1.231,
+   -1.046,
+   -0.981,
+   -0.98,
+   -1.06,
+   -1.233,
+   -1.099,
+   -0.987,
+   -0.926,
+   -0.945,
+   -1.059,
+   -1.188,
+   -1.213,
+   -1.157,
+   -0.906,
+   -0.735,
+   -0.596,
+   -0.43,
+   -0.133,
+   0.207,
+   0.621,
+   0.91,
+   1.017,
+   1.038,
+   0.922,
+   0.757,
+   0.669,
+   0.441,
+   0.197,
+   -0.035,
+   -0.291,
+   -0.313,
+   -0.327,
+   -0.282,
+   -0.101,
+   -0.129,
+   -0.138,
+   -0.011,
+   -0.036,
+   0.081,
+   0.1,
+   0.232,
+   0.447,
+   0.556,
+   0.898,
+   1.255,
+   1.23,
+   1.282,
+   1.235,
+   1.097,
+   0.65,
+   0.243,
+   -0.129,
+   -0.456,
+   -0.646,
+   -0.539,
+   -0.316,
+   -0.082,
+   0.232,
+   0.865,
+   1.402,
+   2.011,
+   2.377,
+   2.419,
+   2.49,
+   2.3,
+   2.05,
+   1.819,
+   1.513,
+   1.15,
+   0.711,
+   0.275,
+   0.096,
+   -0.279,
+   -0.364,
+   -0.262,
+   -0.31,
+   -0.558,
+   -0.802,
+   -0.973,
+   -1.018,
+   -1.15,
+   -1.094,
+   -1.304,
+   -1.56,
+   -1.699,
+   -1.658,
+   -1.521
+  ],
+  "chapter_marks": [],
+  "method": "VADER word sentiment on each page's word counts (no text), 100 equal slices, smoothed, z-scored"
+ },
+ "cast": {
+  "nodes": [
+   {
+    "id": "Paddington",
+    "mentions": 262,
+    "first_chapter": 1,
+    "by_chapter": [
+     15,
+     15,
+     30,
+     41,
+     29,
+     21,
+     32,
+     30,
+     17,
+     32
+    ]
+   },
+   {
+    "id": "Brown",
+    "mentions": 161,
+    "first_chapter": 1,
+    "by_chapter": [
+     24,
+     23,
+     9,
+     17,
+     17,
+     17,
+     13,
+     12,
+     15,
+     14
+    ]
+   },
+   {
+    "id": "Judy",
+    "mentions": 55,
+    "first_chapter": 1,
+    "by_chapter": [
+     1,
+     15,
+     10,
+     10,
+     5,
+     3,
+     2,
+     4,
+     4,
+     1
+    ]
+   },
+   {
+    "id": "Gruber",
+    "mentions": 29,
+    "first_chapter": 5,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     0,
+     9,
+     8,
+     4,
+     0,
+     2,
+     6
+    ]
+   },
+   {
+    "id": "Sealy",
+    "mentions": 22,
+    "first_chapter": 7,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     9,
+     13,
+     0,
+     0
+    ]
+   },
+   {
+    "id": "Jonathan",
+    "mentions": 16,
+    "first_chapter": 2,
+    "by_chapter": [
+     0,
+     2,
+     3,
+     0,
+     0,
+     1,
+     1,
+     3,
+     5,
+     1
+    ]
+   }
+  ],
+  "edges": [
+   {
+    "a": "Brown",
+    "b": "Paddington",
+    "w": 57
+   },
+   {
+    "a": "Judy",
+    "b": "Paddington",
+    "w": 33
+   },
+   {
+    "a": "Brown",
+    "b": "Judy",
+    "w": 26
+   },
+   {
+    "a": "Jonathan",
+    "b": "Judy",
+    "w": 11
+   },
+   {
+    "a": "Jonathan",
+    "b": "Paddington",
+    "w": 11
+   },
+   {
+    "a": "Brown",
+    "b": "Jonathan",
+    "w": 11
+   },
+   {
+    "a": "Gruber",
+    "b": "Paddington",
+    "w": 10
+   },
+   {
+    "a": "Brown",
+    "b": "Gruber",
+    "w": 8
+   },
+   {
+    "a": "Paddington",
+    "b": "Sealy",
+    "w": 8
+   }
+  ],
+  "slices": 10,
+  "method": "The most-named proper nouns in HathiTrust's per-page word counts (can include places). Two are linked when named on the same page 3+ times. Columns are tenths of the book."
+ }
+}

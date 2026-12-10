@@ -1,0 +1,1506 @@
+{
+ "slug": "etiquette",
+ "source": {
+  "name": "Project Gutenberg",
+  "id": 14314,
+  "title": "Etiquette",
+  "url": "https://www.gutenberg.org/ebooks/14314"
+ },
+ "method": "full-text",
+ "auto": true,
+ "role": "page",
+ "label": null,
+ "words": 201893,
+ "sentences": 7588,
+ "hours_silent": 13.5,
+ "hours_aloud": 22.4,
+ "difficulty": {
+  "fk_grade": 11.6,
+  "words_per_sentence": 26.6,
+  "median_sentence": 22.0,
+  "long_sentence_share": 0.197,
+  "syllables_per_word": 1.42
+ },
+ "sentence_hist": [
+  0.0862,
+  0.0944,
+  0.1322,
+  0.1397,
+  0.1172,
+  0.1017,
+  0.1452,
+  0.0822,
+  0.1012
+ ],
+ "dialogue_share": 0.067,
+ "generated": "2026-12-10",
+ "vocabulary": {
+  "unique_words": 11068,
+  "ttr_1000": 0.402,
+  "rare_share": 0.0252,
+  "distinctive": [
+   {
+    "w": "chaperon",
+    "n": 54
+   },
+   {
+    "w": "fianc",
+    "n": 16
+   },
+   {
+    "w": "entr",
+    "n": 8
+   },
+   {
+    "w": "footmen",
+    "n": 28
+   },
+   {
+    "w": "trousseau",
+    "n": 24
+   },
+   {
+    "w": "ushers",
+    "n": 84
+   },
+   {
+    "w": "punctilious",
+    "n": 9
+   },
+   {
+    "w": "hostess",
+    "n": 337
+   },
+   {
+    "w": "luncheons",
+    "n": 17
+   },
+   {
+    "w": "hostesses",
+    "n": 27
+   },
+   {
+    "w": "squab",
+    "n": 8
+   },
+   {
+    "w": "especial",
+    "n": 43
+   },
+   {
+    "w": "footman",
+    "n": 24
+   },
+   {
+    "w": "aspic",
+    "n": 9
+   },
+   {
+    "w": "chaperoned",
+    "n": 8
+   },
+   {
+    "w": "cotillion",
+    "n": 9
+   },
+   {
+    "w": "cerise",
+    "n": 8
+   },
+   {
+    "w": "bridesmaids",
+    "n": 79
+   },
+   {
+    "w": "invitations",
+    "n": 152
+   },
+   {
+    "w": "liveries",
+    "n": 10
+   },
+   {
+    "w": "housemaid",
+    "n": 17
+   },
+   {
+    "w": "waistcoat",
+    "n": 24
+   },
+   {
+    "w": "etiquette",
+    "n": 130
+   },
+   {
+    "w": "chambermaid",
+    "n": 8
+   }
+  ],
+  "words_to_know": [
+   {
+    "w": "ushers",
+    "n": 84
+   },
+   {
+    "w": "bridesmaids",
+    "n": 79
+   },
+   {
+    "w": "chaperon",
+    "n": 54
+   },
+   {
+    "w": "especial",
+    "n": 43
+   },
+   {
+    "w": "clergyman",
+    "n": 39
+   },
+   {
+    "w": "napkin",
+    "n": 38
+   },
+   {
+    "w": "maids",
+    "n": 29
+   },
+   {
+    "w": "footmen",
+    "n": 28
+   },
+   {
+    "w": "hostesses",
+    "n": 27
+   },
+   {
+    "w": "valet",
+    "n": 25
+   },
+   {
+    "w": "crepe",
+    "n": 25
+   },
+   {
+    "w": "chancel",
+    "n": 25
+   },
+   {
+    "w": "waistcoat",
+    "n": 24
+   },
+   {
+    "w": "trousseau",
+    "n": 24
+   },
+   {
+    "w": "pantry",
+    "n": 24
+   },
+   {
+    "w": "footman",
+    "n": 24
+   },
+   {
+    "w": "christening",
+    "n": 23
+   },
+   {
+    "w": "faithfully",
+    "n": 22
+   },
+   {
+    "w": "entertainments",
+    "n": 22
+   },
+   {
+    "w": "agreeable",
+    "n": 22
+   },
+   {
+    "w": "tablecloth",
+    "n": 20
+   },
+   {
+    "w": "excepting",
+    "n": 20
+   },
+   {
+    "w": "dignified",
+    "n": 19
+   },
+   {
+    "w": "bridesmaid",
+    "n": 19
+   },
+   {
+    "w": "bouquets",
+    "n": 19
+   },
+   {
+    "w": "chauffeur",
+    "n": 18
+   },
+   {
+    "w": "rudeness",
+    "n": 17
+   },
+   {
+    "w": "napkins",
+    "n": 17
+   },
+   {
+    "w": "luncheons",
+    "n": 17
+   },
+   {
+    "w": "housemaid",
+    "n": 17
+   }
+  ]
+ },
+ "chapters": [
+  {
+   "n": 1,
+   "label": "CHAPTER I",
+   "title": "WHAT IS BEST SOCIETY?",
+   "words": 821,
+   "aloud_min": 5,
+   "silent_min": 3
+  },
+  {
+   "n": 2,
+   "label": "CHAPTER II",
+   "title": "INTRODUCTIONS",
+   "words": 4486,
+   "aloud_min": 30,
+   "silent_min": 18
+  },
+  {
+   "n": 3,
+   "label": "CHAPTER III",
+   "title": "GREETINGS",
+   "words": 1246,
+   "aloud_min": 8,
+   "silent_min": 5
+  },
+  {
+   "n": 4,
+   "label": "CHAPTER IV",
+   "title": "SALUTATIONS OF COURTESY",
+   "words": 1805,
+   "aloud_min": 12,
+   "silent_min": 7
+  },
+  {
+   "n": 5,
+   "label": "CHAPTER V",
+   "title": "ON THE STREET AND IN PUBLIC",
+   "words": 2283,
+   "aloud_min": 15,
+   "silent_min": 9
+  },
+  {
+   "n": 6,
+   "label": "CHAPTER VI",
+   "title": "AT THE OPERA, THE THEATER, AND OTHER PUBLIC GATHERINGS",
+   "words": 4166,
+   "aloud_min": 28,
+   "silent_min": 17
+  },
+  {
+   "n": 7,
+   "label": "CHAPTER VII",
+   "title": "CONVERSATION",
+   "words": 3211,
+   "aloud_min": 21,
+   "silent_min": 13
+  },
+  {
+   "n": 8,
+   "label": "CHAPTER VIII",
+   "title": "WORDS, PHRASES AND PRONUNCIATION",
+   "words": 2072,
+   "aloud_min": 14,
+   "silent_min": 8
+  },
+  {
+   "n": 9,
+   "label": "CHAPTER IX",
+   "title": "ONE'S POSITION IN THE COMMUNITY",
+   "words": 2682,
+   "aloud_min": 18,
+   "silent_min": 11
+  },
+  {
+   "n": 10,
+   "label": "CHAPTER X",
+   "title": "CARDS AND VISITS",
+   "words": 8194,
+   "aloud_min": 55,
+   "silent_min": 33
+  },
+  {
+   "n": 11,
+   "label": "CHAPTER XI",
+   "title": "INVITATIONS, ACCEPTANCES AND REGRETS",
+   "words": 4728,
+   "aloud_min": 32,
+   "silent_min": 19
+  },
+  {
+   "n": 12,
+   "label": "CHAPTER XII",
+   "title": "THE WELL-APPOINTED HOUSE",
+   "words": 12116,
+   "aloud_min": 81,
+   "silent_min": 48
+  },
+  {
+   "n": 13,
+   "label": "CHAPTER XIII",
+   "title": "TEAS AND OTHER AFTERNOON PARTIES",
+   "words": 4150,
+   "aloud_min": 28,
+   "silent_min": 17
+  },
+  {
+   "n": 14,
+   "label": "CHAPTER XIV",
+   "title": "FORMAL DINNERS",
+   "words": 19801,
+   "aloud_min": 132,
+   "silent_min": 79
+  },
+  {
+   "n": 15,
+   "label": "CHAPTER XV",
+   "title": "DINNER GIVING WITH LIMITED EQUIPMENT",
+   "words": 2046,
+   "aloud_min": 14,
+   "silent_min": 8
+  },
+  {
+   "n": 16,
+   "label": "CHAPTER XVI",
+   "title": "LUNCHEONS, BREAKFASTS AND SUPPERS",
+   "words": 3957,
+   "aloud_min": 26,
+   "silent_min": 16
+  },
+  {
+   "n": 17,
+   "label": "CHAPTER XVII",
+   "title": "BALLS AND DANCES",
+   "words": 9001,
+   "aloud_min": 60,
+   "silent_min": 36
+  },
+  {
+   "n": 18,
+   "label": "CHAPTER XVIII",
+   "title": "THE DÉBUTANTE",
+   "words": 4188,
+   "aloud_min": 28,
+   "silent_min": 17
+  },
+  {
+   "n": 19,
+   "label": "CHAPTER XIX",
+   "title": "THE CHAPERON AND OTHER CONVENTIONS",
+   "words": 3387,
+   "aloud_min": 23,
+   "silent_min": 14
+  },
+  {
+   "n": 20,
+   "label": "CHAPTER XX",
+   "title": "ENGAGEMENTS",
+   "words": 4370,
+   "aloud_min": 29,
+   "silent_min": 17
+  },
+  {
+   "n": 21,
+   "label": "CHAPTER XXI",
+   "title": "FIRST PREPARATIONS BEFORE A WEDDING",
+   "words": 11244,
+   "aloud_min": 75,
+   "silent_min": 45
+  },
+  {
+   "n": 22,
+   "label": "CHAPTER XXII",
+   "title": "THE DAY OF THE WEDDING",
+   "words": 12454,
+   "aloud_min": 83,
+   "silent_min": 50
+  },
+  {
+   "n": 23,
+   "label": "CHAPTER XXIII",
+   "title": "CHRISTENINGS",
+   "words": 2110,
+   "aloud_min": 14,
+   "silent_min": 8
+  },
+  {
+   "n": 24,
+   "label": "CHAPTER XXIV",
+   "title": "FUNERALS",
+   "words": 7528,
+   "aloud_min": 50,
+   "silent_min": 30
+  },
+  {
+   "n": 25,
+   "label": "CHAPTER XXV",
+   "title": "THE COUNTRY HOUSE AND ITS HOSPITALITY",
+   "words": 10850,
+   "aloud_min": 72,
+   "silent_min": 43
+  },
+  {
+   "n": 26,
+   "label": "CHAPTER XXVI",
+   "title": "THE HOUSE PARTY IN CAMP",
+   "words": 2560,
+   "aloud_min": 17,
+   "silent_min": 10
+  },
+  {
+   "n": 27,
+   "label": "CHAPTER XXVII",
+   "title": "NOTES AND SHORTER LETTERS",
+   "words": 10678,
+   "aloud_min": 71,
+   "silent_min": 43
+  },
+  {
+   "n": 28,
+   "label": "CHAPTER XXVIII",
+   "title": "LONGER LETTERS",
+   "words": 4616,
+   "aloud_min": 31,
+   "silent_min": 18
+  },
+  {
+   "n": 29,
+   "label": "CHAPTER XXIX",
+   "title": "THE FUNDAMENTALS OF GOOD BEHAVIOR",
+   "words": 1562,
+   "aloud_min": 10,
+   "silent_min": 6
+  },
+  {
+   "n": 30,
+   "label": "CHAPTER XXX",
+   "title": "CLUBS AND CLUB ETIQUETTE",
+   "words": 4261,
+   "aloud_min": 28,
+   "silent_min": 17
+  },
+  {
+   "n": 31,
+   "label": "CHAPTER XXXI",
+   "title": "GAMES AND SPORTS",
+   "words": 2026,
+   "aloud_min": 14,
+   "silent_min": 8
+  },
+  {
+   "n": 32,
+   "label": "CHAPTER XXXII",
+   "title": "ETIQUETTE IN BUSINESS AND POLITICS",
+   "words": 3353,
+   "aloud_min": 22,
+   "silent_min": 13
+  },
+  {
+   "n": 33,
+   "label": "CHAPTER XXXIII",
+   "title": "DRESS",
+   "words": 7720,
+   "aloud_min": 51,
+   "silent_min": 31
+  },
+  {
+   "n": 34,
+   "label": "CHAPTER XXXIV",
+   "title": "THE CLOTHES OF A GENTLEMAN",
+   "words": 2689,
+   "aloud_min": 18,
+   "silent_min": 11
+  },
+  {
+   "n": 35,
+   "label": "CHAPTER XXXV",
+   "title": "THE KINDERGARTEN OF ETIQUETTE",
+   "words": 5697,
+   "aloud_min": 38,
+   "silent_min": 23
+  },
+  {
+   "n": 36,
+   "label": "CHAPTER XXXVI",
+   "title": "EVERY-DAY MANNERS AT HOME",
+   "words": 2052,
+   "aloud_min": 14,
+   "silent_min": 8
+  },
+  {
+   "n": 37,
+   "label": "CHAPTER XXXVII",
+   "title": "TRAVELING AT HOME AND ABROAD",
+   "words": 8202,
+   "aloud_min": 55,
+   "silent_min": 33
+  },
+  {
+   "n": 38,
+   "label": "CHAPTER XXXVIII",
+   "title": "GROWTH OF GOOD TASTE IN AMERICA",
+   "words": 3581,
+   "aloud_min": 24,
+   "silent_min": 14
+  }
+ ],
+ "first_line": "\"Society\" is an ambiguous term; it may mean much or nothing.",
+ "arc": {
+  "points": [
+   -0.696,
+   -0.688,
+   -0.607,
+   -0.573,
+   -0.592,
+   -0.549,
+   -0.499,
+   -0.445,
+   -0.432,
+   -0.322,
+   -0.191,
+   -0.131,
+   -0.036,
+   0.15,
+   0.304,
+   0.438,
+   0.548,
+   0.631,
+   0.582,
+   0.517,
+   0.477,
+   0.418,
+   0.309,
+   0.204,
+   0.116,
+   -0.003,
+   -0.116,
+   -0.162,
+   -0.213,
+   -0.323,
+   -0.35,
+   -0.357,
+   -0.369,
+   -0.373,
+   -0.31,
+   -0.195,
+   -0.024,
+   0.138,
+   0.371,
+   0.535,
+   0.698,
+   0.889,
+   1.056,
+   1.192,
+   1.297,
+   1.328,
+   1.404,
+   1.453,
+   1.436,
+   1.43,
+   1.382,
+   1.341,
+   1.335,
+   1.256,
+   1.112,
+   0.837,
+   0.494,
+   0.224,
+   -0.123,
+   -0.39,
+   -0.696,
+   -1.043,
+   -1.249,
+   -1.32,
+   -1.259,
+   -1.043,
+   -0.744,
+   -0.343,
+   0.005,
+   0.478,
+   0.908,
+   1.215,
+   1.466,
+   1.744,
+   1.915,
+   1.86,
+   1.661,
+   1.43,
+   1.061,
+   0.779,
+   0.551,
+   0.285,
+   -0.095,
+   -0.461,
+   -0.687,
+   -0.819,
+   -0.997,
+   -1.094,
+   -1.246,
+   -1.404,
+   -1.514,
+   -1.596,
+   -1.664,
+   -1.75,
+   -1.847,
+   -1.824,
+   -1.853,
+   -1.863,
+   -1.874,
+   -1.906
+  ],
+  "chapter_marks": [
+   0.0,
+   0.41,
+   2.63,
+   3.25,
+   4.14,
+   5.27,
+   7.33,
+   8.92,
+   9.95,
+   11.28,
+   15.34,
+   17.68,
+   23.68,
+   25.74,
+   35.54,
+   36.56,
+   38.52,
+   42.98,
+   45.05,
+   46.73,
+   48.89,
+   54.46,
+   60.63,
+   61.68,
+   65.4,
+   70.78,
+   72.05,
+   77.34,
+   79.62,
+   80.4,
+   82.51,
+   83.51,
+   85.17,
+   88.99,
+   90.33,
+   93.15,
+   94.16,
+   98.23
+  ],
+  "method": "VADER sentence sentiment, 100 equal slices, smoothed, z-scored"
+ },
+ "cast": {
+  "nodes": [
+   {
+    "id": "Smith",
+    "mentions": 152,
+    "first_chapter": 2,
+    "by_chapter": [
+     0,
+     25,
+     0,
+     1,
+     0,
+     0,
+     0,
+     0,
+     0,
+     24,
+     26,
+     1,
+     0,
+     4,
+     1,
+     0,
+     1,
+     0,
+     0,
+     4,
+     6,
+     0,
+     0,
+     1,
+     0,
+     0,
+     42,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     4,
+     0,
+     12,
+     0
+    ]
+   },
+   {
+    "id": "York",
+    "mentions": 126,
+    "first_chapter": 1,
+    "by_chapter": [
+     2,
+     6,
+     0,
+     0,
+     1,
+     4,
+     0,
+     3,
+     5,
+     9,
+     7,
+     3,
+     3,
+     10,
+     0,
+     3,
+     15,
+     2,
+     3,
+     2,
+     11,
+     1,
+     0,
+     0,
+     4,
+     0,
+     16,
+     0,
+     0,
+     8,
+     0,
+     0,
+     4,
+     0,
+     0,
+     0,
+     4,
+     0
+    ]
+   },
+   {
+    "id": "Jones",
+    "mentions": 96,
+    "first_chapter": 2,
+    "by_chapter": [
+     0,
+     42,
+     1,
+     0,
+     0,
+     3,
+     0,
+     0,
+     0,
+     7,
+     13,
+     9,
+     2,
+     7,
+     0,
+     0,
+     0,
+     0,
+     0,
+     1,
+     2,
+     0,
+     0,
+     0,
+     0,
+     0,
+     7,
+     0,
+     0,
+     1,
+     0,
+     0,
+     0,
+     0,
+     1,
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "id": "Mary",
+    "mentions": 77,
+    "first_chapter": 2,
+    "by_chapter": [
+     0,
+     5,
+     2,
+     0,
+     0,
+     2,
+     0,
+     0,
+     0,
+     2,
+     5,
+     1,
+     0,
+     2,
+     0,
+     0,
+     3,
+     0,
+     0,
+     13,
+     2,
+     8,
+     1,
+     0,
+     0,
+     0,
+     16,
+     13,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     2,
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "id": "Gilding",
+    "mentions": 73,
+    "first_chapter": 6,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     8,
+     1,
+     0,
+     1,
+     16,
+     4,
+     11,
+     0,
+     11,
+     0,
+     2,
+     3,
+     0,
+     0,
+     0,
+     1,
+     0,
+     6,
+     0,
+     2,
+     0,
+     2,
+     0,
+     2,
+     0,
+     0,
+     0,
+     2,
+     0,
+     0,
+     0,
+     1,
+     0
+    ]
+   },
+   {
+    "id": "America",
+    "mentions": 39,
+    "first_chapter": 1,
+    "by_chapter": [
+     3,
+     0,
+     0,
+     0,
+     1,
+     0,
+     1,
+     0,
+     0,
+     2,
+     0,
+     0,
+     0,
+     3,
+     0,
+     0,
+     2,
+     0,
+     0,
+     0,
+     1,
+     1,
+     1,
+     0,
+     2,
+     0,
+     7,
+     0,
+     0,
+     1,
+     0,
+     0,
+     3,
+     3,
+     0,
+     0,
+     6,
+     2
+    ]
+   },
+   {
+    "id": "Jim",
+    "mentions": 34,
+    "first_chapter": 10,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     2,
+     2,
+     1,
+     0,
+     1,
+     0,
+     0,
+     3,
+     0,
+     0,
+     5,
+     3,
+     6,
+     0,
+     0,
+     0,
+     1,
+     8,
+     0,
+     0,
+     2,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "id": "Europe",
+    "mentions": 29,
+    "first_chapter": 10,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     1,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     1,
+     0,
+     0,
+     0,
+     3,
+     0,
+     5,
+     0,
+     0,
+     0,
+     0,
+     0,
+     2,
+     1,
+     0,
+     0,
+     15,
+     1
+    ]
+   },
+   {
+    "id": "Gildings",
+    "mentions": 25,
+    "first_chapter": 6,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     1,
+     0,
+     0,
+     0,
+     3,
+     0,
+     6,
+     0,
+     4,
+     1,
+     2,
+     2,
+     1,
+     0,
+     0,
+     0,
+     0,
+     0,
+     1,
+     3,
+     1,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "id": "Smartlington",
+    "mentions": 24,
+    "first_chapter": 2,
+    "by_chapter": [
+     0,
+     1,
+     0,
+     0,
+     0,
+     1,
+     0,
+     0,
+     0,
+     1,
+     2,
+     0,
+     0,
+     0,
+     0,
+     0,
+     1,
+     0,
+     0,
+     3,
+     3,
+     1,
+     0,
+     0,
+     0,
+     1,
+     1,
+     0,
+     0,
+     9,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "id": "United",
+    "mentions": 21,
+    "first_chapter": 2,
+    "by_chapter": [
+     0,
+     2,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     1,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     2,
+     0,
+     7,
+     1,
+     0,
+     1,
+     0,
+     1,
+     0,
+     0,
+     0,
+     0,
+     3,
+     3
+    ]
+   },
+   {
+    "id": "States",
+    "mentions": 21,
+    "first_chapter": 2,
+    "by_chapter": [
+     0,
+     2,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     1,
+     0,
+     0,
+     0,
+     0,
+     0,
+     1,
+     0,
+     1,
+     0,
+     0,
+     2,
+     0,
+     7,
+     1,
+     0,
+     1,
+     0,
+     1,
+     0,
+     0,
+     0,
+     0,
+     1,
+     3
+    ]
+   },
+   {
+    "id": "Paris",
+    "mentions": 20,
+    "first_chapter": 1,
+    "by_chapter": [
+     1,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     1,
+     0,
+     0,
+     0,
+     0,
+     0,
+     1,
+     0,
+     0,
+     0,
+     4,
+     0,
+     0,
+     2,
+     0,
+     0,
+     5,
+     2,
+     1,
+     0,
+     2,
+     1
+    ]
+   },
+   {
+    "id": "Worldlys",
+    "mentions": 20,
+    "first_chapter": 12,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     3,
+     0,
+     5,
+     0,
+     1,
+     1,
+     1,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     2,
+     4,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     3,
+     0
+    ]
+   }
+  ],
+  "edges": [
+   {
+    "a": "Jones",
+    "b": "Smith",
+    "w": 19
+   },
+   {
+    "a": "States",
+    "b": "United",
+    "w": 16
+   },
+   {
+    "a": "Mary",
+    "b": "Smith",
+    "w": 16
+   },
+   {
+    "a": "Jim",
+    "b": "Mary",
+    "w": 13
+   },
+   {
+    "a": "Mary",
+    "b": "Smartlington",
+    "w": 11
+   },
+   {
+    "a": "Smith",
+    "b": "York",
+    "w": 10
+   },
+   {
+    "a": "Gildings",
+    "b": "Worldlys",
+    "w": 10
+   },
+   {
+    "a": "America",
+    "b": "Europe",
+    "w": 9
+   },
+   {
+    "a": "Smartlington",
+    "b": "Smith",
+    "w": 8
+   },
+   {
+    "a": "America",
+    "b": "York",
+    "w": 7
+   },
+   {
+    "a": "Jim",
+    "b": "Smartlington",
+    "w": 7
+   },
+   {
+    "a": "Paris",
+    "b": "York",
+    "w": 6
+   },
+   {
+    "a": "Gilding",
+    "b": "Gildings",
+    "w": 6
+   },
+   {
+    "a": "Gilding",
+    "b": "York",
+    "w": 4
+   },
+   {
+    "a": "Jim",
+    "b": "Smith",
+    "w": 4
+   },
+   {
+    "a": "Gilding",
+    "b": "Jones",
+    "w": 3
+   },
+   {
+    "a": "Gildings",
+    "b": "York",
+    "w": 3
+   },
+   {
+    "a": "Europe",
+    "b": "York",
+    "w": 3
+   },
+   {
+    "a": "America",
+    "b": "United",
+    "w": 3
+   },
+   {
+    "a": "America",
+    "b": "States",
+    "w": 3
+   },
+   {
+    "a": "Gilding",
+    "b": "Mary",
+    "w": 2
+   },
+   {
+    "a": "Gilding",
+    "b": "Smith",
+    "w": 2
+   },
+   {
+    "a": "Jones",
+    "b": "Smartlington",
+    "w": 2
+   },
+   {
+    "a": "Europe",
+    "b": "United",
+    "w": 2
+   },
+   {
+    "a": "Europe",
+    "b": "States",
+    "w": 2
+   },
+   {
+    "a": "America",
+    "b": "Smith",
+    "w": 2
+   },
+   {
+    "a": "United",
+    "b": "York",
+    "w": 2
+   },
+   {
+    "a": "States",
+    "b": "York",
+    "w": 2
+   },
+   {
+    "a": "Paris",
+    "b": "United",
+    "w": 2
+   },
+   {
+    "a": "Paris",
+    "b": "States",
+    "w": 2
+   },
+   {
+    "a": "America",
+    "b": "Paris",
+    "w": 2
+   }
+  ],
+  "method": "Name mentions; two characters are linked when named in the same paragraph (2+ times). Names found automatically: the most-named capitalised words, which can include places."
+ }
+}

@@ -1,0 +1,687 @@
+{
+ "slug": "mort",
+ "source": {
+  "name": "HathiTrust",
+  "id": "uva.x006004322",
+  "title": "Mort /",
+  "url": "https://babel.hathitrust.org/cgi/pt?id=uva.x006004322",
+  "edition": "1987"
+ },
+ "method": "word-counts",
+ "auto": true,
+ "role": "page",
+ "label": null,
+ "words": 75147,
+ "sentences": 7152,
+ "pages": 240,
+ "hours_silent": 5.0,
+ "hours_aloud": 8.3,
+ "difficulty": {
+  "fk_grade": 4.1,
+  "words_per_sentence": 10.5,
+  "median_sentence": null,
+  "long_sentence_share": null,
+  "syllables_per_word": 1.32
+ },
+ "dialogue_share": null,
+ "generated": "2026-12-10",
+ "vocabulary": {
+  "unique_words": 7882,
+  "ttr_1000": 0.442,
+  "rare_share": 0.0376,
+  "distinctive": [
+   {
+    "w": "hourglasses",
+    "n": 13
+   },
+   {
+    "w": "doubtfully",
+    "n": 8
+   },
+   {
+    "w": "uncertainly",
+    "n": 10
+   },
+   {
+    "w": "scythe",
+    "n": 30
+   },
+   {
+    "w": "peered",
+    "n": 20
+   },
+   {
+    "w": "knocker",
+    "n": 8
+   },
+   {
+    "w": "cobbles",
+    "n": 10
+   },
+   {
+    "w": "hourglass",
+    "n": 20
+   },
+   {
+    "w": "muttered",
+    "n": 16
+   },
+   {
+    "w": "trotted",
+    "n": 8
+   },
+   {
+    "w": "sniffed",
+    "n": 11
+   },
+   {
+    "w": "patted",
+    "n": 9
+   },
+   {
+    "w": "glanced",
+    "n": 20
+   },
+   {
+    "w": "sighed",
+    "n": 18
+   },
+   {
+    "w": "hooves",
+    "n": 11
+   },
+   {
+    "w": "hurriedly",
+    "n": 8
+   },
+   {
+    "w": "grinned",
+    "n": 9
+   },
+   {
+    "w": "fumbled",
+    "n": 11
+   },
+   {
+    "w": "stared",
+    "n": 45
+   },
+   {
+    "w": "nodded",
+    "n": 29
+   },
+   {
+    "w": "wizard",
+    "n": 94
+   },
+   {
+    "w": "hesitated",
+    "n": 13
+   },
+   {
+    "w": "wizards",
+    "n": 40
+   },
+   {
+    "w": "hurried",
+    "n": 12
+   }
+  ],
+  "words_to_know": [
+   {
+    "w": "scythe",
+    "n": 30
+   },
+   {
+    "w": "peered",
+    "n": 20
+   },
+   {
+    "w": "hourglass",
+    "n": 20
+   },
+   {
+    "w": "glanced",
+    "n": 20
+   },
+   {
+    "w": "sighed",
+    "n": 18
+   },
+   {
+    "w": "muttered",
+    "n": 16
+   },
+   {
+    "w": "hesitated",
+    "n": 13
+   },
+   {
+    "w": "hurried",
+    "n": 12
+   },
+   {
+    "w": "sniffed",
+    "n": 11
+   },
+   {
+    "w": "hooves",
+    "n": 11
+   },
+   {
+    "w": "fumbled",
+    "n": 11
+   },
+   {
+    "w": "uncertainly",
+    "n": 10
+   },
+   {
+    "w": "cobbles",
+    "n": 10
+   },
+   {
+    "w": "stalked",
+    "n": 9
+   },
+   {
+    "w": "patted",
+    "n": 9
+   },
+   {
+    "w": "muffled",
+    "n": 9
+   },
+   {
+    "w": "grinning",
+    "n": 9
+   },
+   {
+    "w": "grinned",
+    "n": 9
+   },
+   {
+    "w": "trotted",
+    "n": 8
+   },
+   {
+    "w": "thoughtfully",
+    "n": 8
+   },
+   {
+    "w": "knocker",
+    "n": 8
+   },
+   {
+    "w": "hurriedly",
+    "n": 8
+   },
+   {
+    "w": "crossbow",
+    "n": 8
+   },
+   {
+    "w": "crept",
+    "n": 8
+   },
+   {
+    "w": "candlelight",
+    "n": 8
+   },
+   {
+    "w": "shadowy",
+    "n": 7
+   },
+   {
+    "w": "poked",
+    "n": 7
+   },
+   {
+    "w": "handkerchief",
+    "n": 7
+   },
+   {
+    "w": "frowned",
+    "n": 7
+   },
+   {
+    "w": "flared",
+    "n": 7
+   }
+  ]
+ },
+ "arc": {
+  "points": [
+   1.482,
+   1.204,
+   1.001,
+   0.845,
+   0.701,
+   0.187,
+   -0.125,
+   -0.491,
+   -0.854,
+   -1.155,
+   -1.389,
+   -1.615,
+   -1.799,
+   -1.987,
+   -2.002,
+   -2.042,
+   -1.821,
+   -1.474,
+   -1.045,
+   -0.614,
+   -0.216,
+   0.164,
+   0.582,
+   0.999,
+   1.393,
+   1.46,
+   1.351,
+   1.092,
+   0.862,
+   0.728,
+   0.542,
+   0.357,
+   0.098,
+   -0.225,
+   -0.344,
+   -0.33,
+   -0.271,
+   -0.255,
+   -0.313,
+   -0.382,
+   -0.423,
+   -0.43,
+   -0.304,
+   -0.301,
+   -0.397,
+   -0.397,
+   -0.337,
+   -0.294,
+   -0.189,
+   -0.081,
+   0.035,
+   0.064,
+   0.286,
+   0.529,
+   0.716,
+   0.873,
+   1.033,
+   1.132,
+   1.112,
+   1.064,
+   0.936,
+   0.6,
+   0.369,
+   0.185,
+   0.012,
+   -0.098,
+   -0.127,
+   -0.038,
+   0.104,
+   0.398,
+   0.926,
+   1.36,
+   1.578,
+   1.77,
+   1.9,
+   1.904,
+   1.8,
+   1.666,
+   1.489,
+   1.091,
+   0.634,
+   0.344,
+   0.055,
+   -0.238,
+   -0.401,
+   -0.518,
+   -0.713,
+   -1.032,
+   -1.254,
+   -1.36,
+   -1.407,
+   -1.426,
+   -1.424,
+   -1.468,
+   -1.454,
+   -1.164,
+   -0.997,
+   -0.815,
+   -0.641,
+   -0.534
+  ],
+  "chapter_marks": [],
+  "method": "VADER word sentiment on each page's word counts (no text), 100 equal slices, smoothed, z-scored"
+ },
+ "cast": {
+  "nodes": [
+   {
+    "id": "Mort",
+    "mentions": 863,
+    "first_chapter": 1,
+    "by_chapter": [
+     90,
+     143,
+     112,
+     60,
+     91,
+     67,
+     91,
+     57,
+     45,
+     107
+    ]
+   },
+   {
+    "id": "Cutwell",
+    "mentions": 193,
+    "first_chapter": 3,
+    "by_chapter": [
+     0,
+     0,
+     15,
+     19,
+     8,
+     43,
+     10,
+     35,
+     17,
+     46
+    ]
+   },
+   {
+    "id": "Albert",
+    "mentions": 165,
+    "first_chapter": 2,
+    "by_chapter": [
+     0,
+     30,
+     9,
+     18,
+     2,
+     0,
+     32,
+     37,
+     30,
+     7
+    ]
+   },
+   {
+    "id": "Ysabell",
+    "mentions": 155,
+    "first_chapter": 2,
+    "by_chapter": [
+     0,
+     6,
+     0,
+     3,
+     15,
+     1,
+     38,
+     25,
+     23,
+     44
+    ]
+   },
+   {
+    "id": "Keli",
+    "mentions": 114,
+    "first_chapter": 1,
+    "by_chapter": [
+     2,
+     0,
+     2,
+     48,
+     9,
+     12,
+     7,
+     10,
+     4,
+     20
+    ]
+   },
+   {
+    "id": "Binky",
+    "mentions": 66,
+    "first_chapter": 2,
+    "by_chapter": [
+     0,
+     6,
+     12,
+     10,
+     8,
+     5,
+     1,
+     8,
+     10,
+     6
+    ]
+   },
+   {
+    "id": "Lezek",
+    "mentions": 44,
+    "first_chapter": 1,
+    "by_chapter": [
+     44,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "id": "Rincewind",
+    "mentions": 43,
+    "first_chapter": 1,
+    "by_chapter": [
+     3,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     21,
+     19
+    ]
+   },
+   {
+    "id": "Sto",
+    "mentions": 38,
+    "first_chapter": 2,
+    "by_chapter": [
+     0,
+     3,
+     5,
+     7,
+     6,
+     4,
+     0,
+     3,
+     4,
+     6
+    ]
+   },
+   {
+    "id": "Lat",
+    "mentions": 25,
+    "first_chapter": 2,
+    "by_chapter": [
+     0,
+     1,
+     4,
+     5,
+     5,
+     4,
+     0,
+     2,
+     1,
+     3
+    ]
+   }
+  ],
+  "edges": [
+   {
+    "a": "Mort",
+    "b": "Ysabell",
+    "w": 71
+   },
+   {
+    "a": "Cutwell",
+    "b": "Mort",
+    "w": 43
+   },
+   {
+    "a": "Albert",
+    "b": "Mort",
+    "w": 42
+   },
+   {
+    "a": "Binky",
+    "b": "Mort",
+    "w": 39
+   },
+   {
+    "a": "Albert",
+    "b": "Ysabell",
+    "w": 35
+   },
+   {
+    "a": "Cutwell",
+    "b": "Keli",
+    "w": 35
+   },
+   {
+    "a": "Keli",
+    "b": "Mort",
+    "w": 28
+   },
+   {
+    "a": "Lat",
+    "b": "Sto",
+    "w": 22
+   },
+   {
+    "a": "Mort",
+    "b": "Sto",
+    "w": 21
+   },
+   {
+    "a": "Lat",
+    "b": "Mort",
+    "w": 18
+   },
+   {
+    "a": "Cutwell",
+    "b": "Ysabell",
+    "w": 18
+   },
+   {
+    "a": "Binky",
+    "b": "Ysabell",
+    "w": 14
+   },
+   {
+    "a": "Lezek",
+    "b": "Mort",
+    "w": 13
+   },
+   {
+    "a": "Keli",
+    "b": "Ysabell",
+    "w": 13
+   },
+   {
+    "a": "Keli",
+    "b": "Sto",
+    "w": 12
+   },
+   {
+    "a": "Cutwell",
+    "b": "Sto",
+    "w": 12
+   },
+   {
+    "a": "Binky",
+    "b": "Keli",
+    "w": 10
+   },
+   {
+    "a": "Keli",
+    "b": "Lat",
+    "w": 10
+   },
+   {
+    "a": "Binky",
+    "b": "Sto",
+    "w": 9
+   },
+   {
+    "a": "Binky",
+    "b": "Lat",
+    "w": 9
+   },
+   {
+    "a": "Binky",
+    "b": "Cutwell",
+    "w": 9
+   },
+   {
+    "a": "Cutwell",
+    "b": "Lat",
+    "w": 9
+   },
+   {
+    "a": "Albert",
+    "b": "Binky",
+    "w": 8
+   },
+   {
+    "a": "Albert",
+    "b": "Keli",
+    "w": 8
+   },
+   {
+    "a": "Albert",
+    "b": "Rincewind",
+    "w": 7
+   },
+   {
+    "a": "Albert",
+    "b": "Cutwell",
+    "w": 6
+   },
+   {
+    "a": "Sto",
+    "b": "Ysabell",
+    "w": 6
+   },
+   {
+    "a": "Lat",
+    "b": "Ysabell",
+    "w": 5
+   },
+   {
+    "a": "Mort",
+    "b": "Rincewind",
+    "w": 4
+   },
+   {
+    "a": "Albert",
+    "b": "Sto",
+    "w": 3
+   }
+  ],
+  "slices": 10,
+  "method": "The most-named proper nouns in HathiTrust's per-page word counts (can include places). Two are linked when named on the same page 3+ times. Columns are tenths of the book."
+ }
+}

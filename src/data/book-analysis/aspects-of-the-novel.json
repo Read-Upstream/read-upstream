@@ -1,0 +1,529 @@
+{
+ "slug": "aspects-of-the-novel",
+ "source": {
+  "name": "Project Gutenberg",
+  "id": 70492,
+  "title": "Aspects of the novel",
+  "url": "https://www.gutenberg.org/ebooks/70492"
+ },
+ "method": "full-text",
+ "auto": true,
+ "role": "page",
+ "label": null,
+ "words": 45672,
+ "sentences": 2102,
+ "hours_silent": 3.0,
+ "hours_aloud": 5.1,
+ "difficulty": {
+  "fk_grade": 9.8,
+  "words_per_sentence": 21.7,
+  "median_sentence": 18.0,
+  "long_sentence_share": 0.119,
+  "syllables_per_word": 1.43
+ },
+ "sentence_hist": [
+  0.0904,
+  0.1775,
+  0.1522,
+  0.1361,
+  0.1227,
+  0.0852,
+  0.1232,
+  0.0566,
+  0.0561
+ ],
+ "dialogue_share": 0.07,
+ "generated": "2026-12-10",
+ "vocabulary": {
+  "unique_words": 6385,
+  "ttr_1000": 0.438,
+  "rare_share": 0.0355,
+  "distinctive": [
+   {
+    "w": "novelists",
+    "n": 24
+   },
+   {
+    "w": "novelist",
+    "n": 69
+   },
+   {
+    "w": "muddle",
+    "n": 8
+   },
+   {
+    "w": "novels",
+    "n": 46
+   },
+   {
+    "w": "enquiry",
+    "n": 8
+   },
+   {
+    "w": "novel",
+    "n": 124
+   },
+   {
+    "w": "pseudo",
+    "n": 11
+   },
+   {
+    "w": "prophecy",
+    "n": 13
+   },
+   {
+    "w": "exquisite",
+    "n": 10
+   },
+   {
+    "w": "seldom",
+    "n": 9
+   },
+   {
+    "w": "mythology",
+    "n": 9
+   },
+   {
+    "w": "plot",
+    "n": 75
+   },
+   {
+    "w": "rhythm",
+    "n": 22
+   },
+   {
+    "w": "beings",
+    "n": 25
+   },
+   {
+    "w": "prophet",
+    "n": 15
+   },
+   {
+    "w": "fiction",
+    "n": 43
+   },
+   {
+    "w": "vague",
+    "n": 11
+   },
+   {
+    "w": "characters",
+    "n": 111
+   },
+   {
+    "w": "pity",
+    "n": 13
+   },
+   {
+    "w": "humour",
+    "n": 9
+   },
+   {
+    "w": "misery",
+    "n": 10
+   },
+   {
+    "w": "reader",
+    "n": 27
+   },
+   {
+    "w": "decay",
+    "n": 8
+   },
+   {
+    "w": "sincere",
+    "n": 8
+   }
+  ],
+  "words_to_know": [
+   {
+    "w": "novelists",
+    "n": 24
+   },
+   {
+    "w": "muddle",
+    "n": 8
+   },
+   {
+    "w": "visualize",
+    "n": 6
+   },
+   {
+    "w": "prophetic",
+    "n": 6
+   },
+   {
+    "w": "omniscient",
+    "n": 6
+   },
+   {
+    "w": "chronology",
+    "n": 6
+   },
+   {
+    "w": "parlour",
+    "n": 5
+   },
+   {
+    "w": "fictitious",
+    "n": 5
+   },
+   {
+    "w": "fantasist",
+    "n": 5
+   },
+   {
+    "w": "sonata",
+    "n": 4
+   },
+   {
+    "w": "roughness",
+    "n": 4
+   },
+   {
+    "w": "pictorial",
+    "n": 4
+   },
+   {
+    "w": "perfunctory",
+    "n": 4
+   },
+   {
+    "w": "mended",
+    "n": 4
+   },
+   {
+    "w": "justly",
+    "n": 4
+   },
+   {
+    "w": "generalize",
+    "n": 4
+   },
+   {
+    "w": "feeble",
+    "n": 4
+   },
+   {
+    "w": "ceases",
+    "n": 4
+   },
+   {
+    "w": "causality",
+    "n": 4
+   },
+   {
+    "w": "beggar",
+    "n": 4
+   },
+   {
+    "w": "whither",
+    "n": 3
+   },
+   {
+    "w": "unintelligible",
+    "n": 3
+   },
+   {
+    "w": "unduly",
+    "n": 3
+   },
+   {
+    "w": "truer",
+    "n": 3
+   },
+   {
+    "w": "trembled",
+    "n": 3
+   },
+   {
+    "w": "tethered",
+    "n": 3
+   },
+   {
+    "w": "speculations",
+    "n": 3
+   },
+   {
+    "w": "sentimentality",
+    "n": 3
+   },
+   {
+    "w": "sensations",
+    "n": 3
+   },
+   {
+    "w": "reconciled",
+    "n": 3
+   }
+  ]
+ },
+ "chapters": [
+  {
+   "n": 1,
+   "label": "I",
+   "title": "INTRODUCTORY",
+   "words": 6069,
+   "aloud_min": 40,
+   "silent_min": 24
+  },
+  {
+   "n": 2,
+   "label": "II",
+   "title": "THE STORY",
+   "words": 4895,
+   "aloud_min": 33,
+   "silent_min": 20
+  },
+  {
+   "n": 3,
+   "label": "III",
+   "title": "PEOPLE",
+   "words": 6007,
+   "aloud_min": 40,
+   "silent_min": 24
+  },
+  {
+   "n": 4,
+   "label": "IV",
+   "title": "PEOPLE (_continued_)",
+   "words": 4907,
+   "aloud_min": 33,
+   "silent_min": 20
+  },
+  {
+   "n": 5,
+   "label": "V",
+   "title": "THE PLOT",
+   "words": 5638,
+   "aloud_min": 38,
+   "silent_min": 23
+  },
+  {
+   "n": 6,
+   "label": "VI",
+   "title": "FANTASY",
+   "words": 5047,
+   "aloud_min": 34,
+   "silent_min": 20
+  },
+  {
+   "n": 7,
+   "label": "VII",
+   "title": "PROPHECY",
+   "words": 6373,
+   "aloud_min": 42,
+   "silent_min": 25
+  },
+  {
+   "n": 8,
+   "label": "VIII",
+   "title": "PATTERN AND RHYTHM",
+   "words": 5783,
+   "aloud_min": 39,
+   "silent_min": 23
+  },
+  {
+   "n": 9,
+   "label": "IX",
+   "title": "CONCLUSION",
+   "words": 953,
+   "aloud_min": 6,
+   "silent_min": 4
+  }
+ ],
+ "first_line": "This lectureship is connected with the name of William George Clark, a fellow of Trinity.",
+ "arc": {
+  "points": [
+   -0.101,
+   -0.052,
+   -0.034,
+   0.041,
+   0.032,
+   0.055,
+   -0.003,
+   0.044,
+   0.088,
+   0.101,
+   0.034,
+   -0.028,
+   -0.215,
+   -0.305,
+   -0.459,
+   -0.501,
+   -0.467,
+   -0.426,
+   -0.434,
+   -0.37,
+   -0.175,
+   0.086,
+   0.335,
+   0.639,
+   0.926,
+   1.167,
+   1.337,
+   1.523,
+   1.751,
+   1.748,
+   1.779,
+   1.838,
+   1.813,
+   1.708,
+   1.384,
+   1.19,
+   0.991,
+   0.684,
+   0.542,
+   0.407,
+   0.155,
+   -0.068,
+   -0.277,
+   -0.268,
+   -0.391,
+   -0.49,
+   -0.489,
+   -0.684,
+   -0.863,
+   -0.992,
+   -1.068,
+   -1.1,
+   -1.201,
+   -1.216,
+   -1.162,
+   -1.227,
+   -1.037,
+   -0.96,
+   -0.853,
+   -0.719,
+   -0.641,
+   -0.447,
+   -0.301,
+   -0.279,
+   -0.162,
+   -0.225,
+   -0.252,
+   -0.342,
+   -0.483,
+   -0.534,
+   -0.717,
+   -0.894,
+   -0.975,
+   -1.182,
+   -1.346,
+   -1.486,
+   -1.518,
+   -1.569,
+   -1.663,
+   -1.644,
+   -1.455,
+   -1.325,
+   -0.936,
+   -0.441,
+   0.112,
+   0.656,
+   1.216,
+   1.696,
+   2.014,
+   2.082,
+   2.167,
+   2.029,
+   1.782,
+   1.45,
+   1.033,
+   0.585,
+   0.332,
+   0.119,
+   -0.015,
+   -0.2
+  ],
+  "chapter_marks": [
+   0.0,
+   13.29,
+   24.01,
+   37.16,
+   47.9,
+   60.25,
+   71.3,
+   85.25,
+   97.91
+  ],
+  "method": "VADER sentence sentiment, 100 equal slices, smoothed, z-scored"
+ },
+ "cast": {
+  "nodes": [
+   {
+    "id": "James",
+    "mentions": 28,
+    "first_chapter": 1,
+    "by_chapter": [
+     2,
+     0,
+     2,
+     0,
+     0,
+     2,
+     0,
+     20,
+     2
+    ]
+   },
+   {
+    "id": "Scott",
+    "mentions": 20,
+    "first_chapter": 2,
+    "by_chapter": [
+     0,
+     14,
+     3,
+     1,
+     0,
+     0,
+     0,
+     1,
+     1
+    ]
+   },
+   {
+    "id": "Dickens",
+    "mentions": 18,
+    "first_chapter": 1,
+    "by_chapter": [
+     2,
+     0,
+     1,
+     13,
+     1,
+     0,
+     0,
+     0,
+     1
+    ]
+   },
+   {
+    "id": "Chad",
+    "mentions": 17,
+    "first_chapter": 8,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     17,
+     0
+    ]
+   }
+  ],
+  "edges": [
+   {
+    "a": "Chad",
+    "b": "James",
+    "w": 3
+   }
+  ],
+  "method": "Name mentions; two characters are linked when named in the same paragraph (2+ times). Names found automatically: the most-named capitalised words, which can include places."
+ }
+}

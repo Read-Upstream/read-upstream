@@ -1,0 +1,886 @@
+{
+ "slug": "the-hiding-place",
+ "source": {
+  "name": "HathiTrust",
+  "id": "pst.000047087729",
+  "title": "The hiding place /",
+  "url": "https://babel.hathitrust.org/cgi/pt?id=pst.000047087729",
+  "edition": "1971"
+ },
+ "method": "word-counts",
+ "auto": true,
+ "role": "page",
+ "label": null,
+ "words": 84649,
+ "sentences": 6654,
+ "pages": 274,
+ "hours_silent": 5.6,
+ "hours_aloud": 9.4,
+ "difficulty": {
+  "fk_grade": 5.0,
+  "words_per_sentence": 12.7,
+  "median_sentence": null,
+  "long_sentence_share": null,
+  "syllables_per_word": 1.33
+ },
+ "dialogue_share": null,
+ "generated": "2026-12-10",
+ "vocabulary": {
+  "unique_words": 7436,
+  "ttr_1000": 0.446,
+  "rare_share": 0.0402,
+  "distinctive": [
+   {
+    "w": "workbench",
+    "n": 10
+   },
+   {
+    "w": "watchmaker",
+    "n": 10
+   },
+   {
+    "w": "pillowcase",
+    "n": 8
+   },
+   {
+    "w": "stooped",
+    "n": 8
+   },
+   {
+    "w": "ration",
+    "n": 28
+   },
+   {
+    "w": "matron",
+    "n": 19
+   },
+   {
+    "w": "glanced",
+    "n": 22
+   },
+   {
+    "w": "barracks",
+    "n": 64
+   },
+   {
+    "w": "hurried",
+    "n": 15
+   },
+   {
+    "w": "wedged",
+    "n": 8
+   },
+   {
+    "w": "doorbell",
+    "n": 11
+   },
+   {
+    "w": "jerked",
+    "n": 8
+   },
+   {
+    "w": "stared",
+    "n": 32
+   },
+   {
+    "w": "trusty",
+    "n": 8
+   },
+   {
+    "w": "leaned",
+    "n": 19
+   },
+   {
+    "w": "whispered",
+    "n": 20
+   },
+   {
+    "w": "fleas",
+    "n": 9
+   },
+   {
+    "w": "dormitory",
+    "n": 9
+   },
+   {
+    "w": "corridor",
+    "n": 38
+   },
+   {
+    "w": "aunts",
+    "n": 8
+   },
+   {
+    "w": "barbed",
+    "n": 9
+   },
+   {
+    "w": "curfew",
+    "n": 11
+   },
+   {
+    "w": "scarcely",
+    "n": 10
+   },
+   {
+    "w": "stairs",
+    "n": 64
+   }
+  ],
+  "words_to_know": [
+   {
+    "w": "ration",
+    "n": 28
+   },
+   {
+    "w": "glanced",
+    "n": 22
+   },
+   {
+    "w": "matron",
+    "n": 19
+   },
+   {
+    "w": "hurried",
+    "n": 15
+   },
+   {
+    "w": "doorbell",
+    "n": 11
+   },
+   {
+    "w": "workbench",
+    "n": 10
+   },
+   {
+    "w": "watchmaker",
+    "n": 10
+   },
+   {
+    "w": "fleas",
+    "n": 9
+   },
+   {
+    "w": "dormitory",
+    "n": 9
+   },
+   {
+    "w": "barbed",
+    "n": 9
+   },
+   {
+    "w": "wedged",
+    "n": 8
+   },
+   {
+    "w": "trusty",
+    "n": 8
+   },
+   {
+    "w": "stooped",
+    "n": 8
+   },
+   {
+    "w": "pillowcase",
+    "n": 8
+   },
+   {
+    "w": "jerked",
+    "n": 8
+   },
+   {
+    "w": "crawled",
+    "n": 8
+   },
+   {
+    "w": "aunts",
+    "n": 8
+   },
+   {
+    "w": "sprang",
+    "n": 7
+   },
+   {
+    "w": "rations",
+    "n": 7
+   },
+   {
+    "w": "overalls",
+    "n": 7
+   },
+   {
+    "w": "feeble",
+    "n": 7
+   },
+   {
+    "w": "dashed",
+    "n": 7
+   },
+   {
+    "w": "crept",
+    "n": 7
+   },
+   {
+    "w": "cramped",
+    "n": 7
+   },
+   {
+    "w": "clutching",
+    "n": 7
+   },
+   {
+    "w": "workroom",
+    "n": 6
+   },
+   {
+    "w": "uniformed",
+    "n": 6
+   },
+   {
+    "w": "strode",
+    "n": 6
+   },
+   {
+    "w": "straightened",
+    "n": 6
+   },
+   {
+    "w": "sideboard",
+    "n": 6
+   }
+  ]
+ },
+ "arc": {
+  "points": [
+   2.129,
+   2.078,
+   2.012,
+   1.924,
+   1.845,
+   1.697,
+   1.51,
+   1.375,
+   1.266,
+   1.205,
+   1.125,
+   1.077,
+   1.122,
+   1.181,
+   1.245,
+   1.407,
+   1.486,
+   1.527,
+   1.51,
+   1.492,
+   1.432,
+   1.246,
+   1.039,
+   0.82,
+   0.531,
+   0.284,
+   0.111,
+   0.021,
+   -0.039,
+   -0.06,
+   -0.01,
+   0.058,
+   0.143,
+   0.244,
+   0.418,
+   0.548,
+   0.601,
+   0.611,
+   0.652,
+   0.682,
+   0.716,
+   0.706,
+   0.698,
+   0.582,
+   0.413,
+   0.25,
+   0.07,
+   -0.191,
+   -0.453,
+   -0.753,
+   -1.0,
+   -1.249,
+   -1.439,
+   -1.569,
+   -1.623,
+   -1.58,
+   -1.467,
+   -1.329,
+   -1.155,
+   -0.982,
+   -0.781,
+   -0.606,
+   -0.438,
+   -0.354,
+   -0.355,
+   -0.378,
+   -0.466,
+   -0.556,
+   -0.662,
+   -0.811,
+   -0.955,
+   -1.053,
+   -1.114,
+   -1.152,
+   -1.205,
+   -1.172,
+   -1.142,
+   -1.105,
+   -1.014,
+   -0.877,
+   -0.818,
+   -0.782,
+   -0.732,
+   -0.697,
+   -0.704,
+   -0.69,
+   -0.663,
+   -0.695,
+   -0.761,
+   -0.795,
+   -0.777,
+   -0.758,
+   -0.681,
+   -0.588,
+   -0.496,
+   -0.414,
+   -0.356,
+   -0.287,
+   -0.187,
+   -0.111
+  ],
+  "chapter_marks": [],
+  "method": "VADER word sentiment on each page's word counts (no text), 100 equal slices, smoothed, z-scored"
+ },
+ "cast": {
+  "nodes": [
+   {
+    "id": "Betsie",
+    "mentions": 421,
+    "first_chapter": 1,
+    "by_chapter": [
+     50,
+     20,
+     62,
+     22,
+     35,
+     28,
+     23,
+     58,
+     88,
+     35
+    ]
+   },
+   {
+    "id": "Tante",
+    "mentions": 127,
+    "first_chapter": 1,
+    "by_chapter": [
+     49,
+     39,
+     17,
+     5,
+     5,
+     8,
+     0,
+     1,
+     1,
+     2
+    ]
+   },
+   {
+    "id": "Corrie",
+    "mentions": 126,
+    "first_chapter": 1,
+    "by_chapter": [
+     17,
+     32,
+     12,
+     6,
+     13,
+     4,
+     5,
+     5,
+     18,
+     14
+    ]
+   },
+   {
+    "id": "Nollie",
+    "mentions": 125,
+    "first_chapter": 1,
+    "by_chapter": [
+     30,
+     17,
+     12,
+     11,
+     22,
+     8,
+     15,
+     4,
+     1,
+     5
+    ]
+   },
+   {
+    "id": "Willem",
+    "mentions": 116,
+    "first_chapter": 1,
+    "by_chapter": [
+     23,
+     27,
+     12,
+     14,
+     6,
+     14,
+     10,
+     1,
+     0,
+     9
+    ]
+   },
+   {
+    "id": "Mama",
+    "mentions": 88,
+    "first_chapter": 1,
+    "by_chapter": [
+     23,
+     37,
+     20,
+     0,
+     0,
+     2,
+     2,
+     2,
+     1,
+     1
+    ]
+   },
+   {
+    "id": "Jans",
+    "mentions": 81,
+    "first_chapter": 1,
+    "by_chapter": [
+     31,
+     25,
+     10,
+     3,
+     3,
+     6,
+     0,
+     1,
+     1,
+     1
+    ]
+   },
+   {
+    "id": "Haarlem",
+    "mentions": 80,
+    "first_chapter": 1,
+    "by_chapter": [
+     16,
+     9,
+     9,
+     9,
+     7,
+     11,
+     5,
+     3,
+     1,
+     10
+    ]
+   },
+   {
+    "id": "Beje",
+    "mentions": 78,
+    "first_chapter": 1,
+    "by_chapter": [
+     11,
+     8,
+     5,
+     16,
+     12,
+     11,
+     5,
+     1,
+     2,
+     7
+    ]
+   },
+   {
+    "id": "Holland",
+    "mentions": 56,
+    "first_chapter": 1,
+    "by_chapter": [
+     7,
+     6,
+     14,
+     5,
+     3,
+     1,
+     1,
+     2,
+     4,
+     13
+    ]
+   },
+   {
+    "id": "Bible",
+    "mentions": 52,
+    "first_chapter": 1,
+    "by_chapter": [
+     2,
+     2,
+     4,
+     1,
+     3,
+     5,
+     9,
+     8,
+     15,
+     3
+    ]
+   },
+   {
+    "id": "Peter",
+    "mentions": 49,
+    "first_chapter": 1,
+    "by_chapter": [
+     8,
+     0,
+     10,
+     21,
+     0,
+     7,
+     1,
+     0,
+     0,
+     2
+    ]
+   }
+  ],
+  "edges": [
+   {
+    "a": "Betsie",
+    "b": "Corrie",
+    "w": 54
+   },
+   {
+    "a": "Betsie",
+    "b": "Tante",
+    "w": 44
+   },
+   {
+    "a": "Betsie",
+    "b": "Nollie",
+    "w": 44
+   },
+   {
+    "a": "Betsie",
+    "b": "Haarlem",
+    "w": 44
+   },
+   {
+    "a": "Jans",
+    "b": "Tante",
+    "w": 44
+   },
+   {
+    "a": "Beje",
+    "b": "Betsie",
+    "w": 40
+   },
+   {
+    "a": "Betsie",
+    "b": "Jans",
+    "w": 35
+   },
+   {
+    "a": "Betsie",
+    "b": "Willem",
+    "w": 32
+   },
+   {
+    "a": "Betsie",
+    "b": "Bible",
+    "w": 30
+   },
+   {
+    "a": "Betsie",
+    "b": "Holland",
+    "w": 26
+   },
+   {
+    "a": "Nollie",
+    "b": "Tante",
+    "w": 25
+   },
+   {
+    "a": "Corrie",
+    "b": "Tante",
+    "w": 25
+   },
+   {
+    "a": "Betsie",
+    "b": "Mama",
+    "w": 24
+   },
+   {
+    "a": "Tante",
+    "b": "Willem",
+    "w": 22
+   },
+   {
+    "a": "Mama",
+    "b": "Tante",
+    "w": 22
+   },
+   {
+    "a": "Corrie",
+    "b": "Willem",
+    "w": 22
+   },
+   {
+    "a": "Nollie",
+    "b": "Willem",
+    "w": 21
+   },
+   {
+    "a": "Beje",
+    "b": "Nollie",
+    "w": 21
+   },
+   {
+    "a": "Corrie",
+    "b": "Haarlem",
+    "w": 20
+   },
+   {
+    "a": "Beje",
+    "b": "Haarlem",
+    "w": 20
+   },
+   {
+    "a": "Beje",
+    "b": "Tante",
+    "w": 20
+   },
+   {
+    "a": "Jans",
+    "b": "Nollie",
+    "w": 20
+   },
+   {
+    "a": "Corrie",
+    "b": "Nollie",
+    "w": 18
+   },
+   {
+    "a": "Haarlem",
+    "b": "Nollie",
+    "w": 18
+   },
+   {
+    "a": "Beje",
+    "b": "Corrie",
+    "w": 18
+   },
+   {
+    "a": "Haarlem",
+    "b": "Holland",
+    "w": 17
+   },
+   {
+    "a": "Beje",
+    "b": "Willem",
+    "w": 17
+   },
+   {
+    "a": "Haarlem",
+    "b": "Tante",
+    "w": 16
+   },
+   {
+    "a": "Mama",
+    "b": "Nollie",
+    "w": 16
+   },
+   {
+    "a": "Beje",
+    "b": "Jans",
+    "w": 16
+   },
+   {
+    "a": "Jans",
+    "b": "Willem",
+    "w": 16
+   },
+   {
+    "a": "Betsie",
+    "b": "Peter",
+    "w": 16
+   },
+   {
+    "a": "Haarlem",
+    "b": "Willem",
+    "w": 15
+   },
+   {
+    "a": "Jans",
+    "b": "Mama",
+    "w": 14
+   },
+   {
+    "a": "Nollie",
+    "b": "Peter",
+    "w": 14
+   },
+   {
+    "a": "Holland",
+    "b": "Tante",
+    "w": 13
+   },
+   {
+    "a": "Corrie",
+    "b": "Mama",
+    "w": 13
+   },
+   {
+    "a": "Corrie",
+    "b": "Jans",
+    "w": 13
+   },
+   {
+    "a": "Corrie",
+    "b": "Holland",
+    "w": 12
+   },
+   {
+    "a": "Peter",
+    "b": "Willem",
+    "w": 11
+   },
+   {
+    "a": "Holland",
+    "b": "Willem",
+    "w": 10
+   },
+   {
+    "a": "Haarlem",
+    "b": "Jans",
+    "w": 10
+   },
+   {
+    "a": "Mama",
+    "b": "Willem",
+    "w": 9
+   },
+   {
+    "a": "Haarlem",
+    "b": "Mama",
+    "w": 9
+   },
+   {
+    "a": "Beje",
+    "b": "Holland",
+    "w": 9
+   },
+   {
+    "a": "Holland",
+    "b": "Jans",
+    "w": 9
+   },
+   {
+    "a": "Holland",
+    "b": "Mama",
+    "w": 8
+   },
+   {
+    "a": "Beje",
+    "b": "Bible",
+    "w": 8
+   },
+   {
+    "a": "Corrie",
+    "b": "Peter",
+    "w": 8
+   },
+   {
+    "a": "Beje",
+    "b": "Peter",
+    "w": 8
+   },
+   {
+    "a": "Peter",
+    "b": "Tante",
+    "w": 8
+   },
+   {
+    "a": "Holland",
+    "b": "Nollie",
+    "w": 7
+   },
+   {
+    "a": "Bible",
+    "b": "Haarlem",
+    "w": 7
+   },
+   {
+    "a": "Bible",
+    "b": "Corrie",
+    "w": 7
+   },
+   {
+    "a": "Haarlem",
+    "b": "Peter",
+    "w": 6
+   },
+   {
+    "a": "Jans",
+    "b": "Peter",
+    "w": 6
+   },
+   {
+    "a": "Bible",
+    "b": "Tante",
+    "w": 6
+   },
+   {
+    "a": "Bible",
+    "b": "Nollie",
+    "w": 6
+   },
+   {
+    "a": "Bible",
+    "b": "Willem",
+    "w": 6
+   },
+   {
+    "a": "Beje",
+    "b": "Mama",
+    "w": 5
+   },
+   {
+    "a": "Bible",
+    "b": "Jans",
+    "w": 5
+   },
+   {
+    "a": "Bible",
+    "b": "Holland",
+    "w": 4
+   },
+   {
+    "a": "Holland",
+    "b": "Peter",
+    "w": 3
+   }
+  ],
+  "slices": 10,
+  "method": "The most-named proper nouns in HathiTrust's per-page word counts (can include places). Two are linked when named on the same page 3+ times. Columns are tenths of the book."
+ }
+}

@@ -1,0 +1,901 @@
+{
+ "slug": "the-clan-of-the-cave-bear",
+ "source": {
+  "name": "HathiTrust",
+  "id": "mdp.39015020746072",
+  "title": "The clan of the cave bear : a novel /",
+  "url": "https://babel.hathitrust.org/cgi/pt?id=mdp.39015020746072",
+  "edition": "1980"
+ },
+ "method": "word-counts",
+ "auto": true,
+ "role": "page",
+ "label": null,
+ "words": 212106,
+ "sentences": 15390,
+ "pages": 475,
+ "hours_silent": 14.1,
+ "hours_aloud": 23.6,
+ "difficulty": {
+  "fk_grade": 5.3,
+  "words_per_sentence": 13.8,
+  "median_sentence": null,
+  "long_sentence_share": null,
+  "syllables_per_word": 1.31
+ },
+ "dialogue_share": null,
+ "generated": "2026-12-10",
+ "vocabulary": {
+  "unique_words": 10272,
+  "ttr_1000": 0.408,
+  "rare_share": 0.0522,
+  "distinctive": [
+   {
+    "w": "motioned",
+    "n": 177
+   },
+   {
+    "w": "birchbark",
+    "n": 10
+   },
+   {
+    "w": "gestured",
+    "n": 108
+   },
+   {
+    "w": "aurochs",
+    "n": 15
+   },
+   {
+    "w": "totem",
+    "n": 290
+   },
+   {
+    "w": "totems",
+    "n": 55
+   },
+   {
+    "w": "toolmaker",
+    "n": 9
+   },
+   {
+    "w": "hearth",
+    "n": 192
+   },
+   {
+    "w": "steppes",
+    "n": 45
+   },
+   {
+    "w": "clan",
+    "n": 984
+   },
+   {
+    "w": "bearskin",
+    "n": 12
+   },
+   {
+    "w": "datura",
+    "n": 12
+   },
+   {
+    "w": "ptarmigan",
+    "n": 9
+   },
+   {
+    "w": "sinew",
+    "n": 17
+   },
+   {
+    "w": "acolyte",
+    "n": 19
+   },
+   {
+    "w": "poultice",
+    "n": 11
+   },
+   {
+    "w": "sling",
+    "n": 155
+   },
+   {
+    "w": "leafed",
+    "n": 12
+   },
+   {
+    "w": "hyena",
+    "n": 38
+   },
+   {
+    "w": "hearths",
+    "n": 9
+   },
+   {
+    "w": "cave",
+    "n": 833
+   },
+   {
+    "w": "squirmed",
+    "n": 8
+   },
+   {
+    "w": "mated",
+    "n": 37
+   },
+   {
+    "w": "deformed",
+    "n": 69
+   }
+  ],
+  "words_to_know": [
+   {
+    "w": "totem",
+    "n": 290
+   },
+   {
+    "w": "hearth",
+    "n": 192
+   },
+   {
+    "w": "motioned",
+    "n": 177
+   },
+   {
+    "w": "gestured",
+    "n": 108
+   },
+   {
+    "w": "deformed",
+    "n": 69
+   },
+   {
+    "w": "totems",
+    "n": 55
+   },
+   {
+    "w": "steppes",
+    "n": 45
+   },
+   {
+    "w": "signaled",
+    "n": 44
+   },
+   {
+    "w": "bison",
+    "n": 44
+   },
+   {
+    "w": "amulet",
+    "n": 39
+   },
+   {
+    "w": "hyena",
+    "n": 38
+   },
+   {
+    "w": "mated",
+    "n": 37
+   },
+   {
+    "w": "glanced",
+    "n": 33
+   },
+   {
+    "w": "manhood",
+    "n": 30
+   },
+   {
+    "w": "hurried",
+    "n": 28
+   },
+   {
+    "w": "coverings",
+    "n": 23
+   },
+   {
+    "w": "shaggy",
+    "n": 20
+   },
+   {
+    "w": "acolyte",
+    "n": 19
+   },
+   {
+    "w": "insolent",
+    "n": 18
+   },
+   {
+    "w": "crawled",
+    "n": 18
+   },
+   {
+    "w": "anxiously",
+    "n": 18
+   },
+   {
+    "w": "tusks",
+    "n": 17
+   },
+   {
+    "w": "sinew",
+    "n": 17
+   },
+   {
+    "w": "ochre",
+    "n": 17
+   },
+   {
+    "w": "magicians",
+    "n": 17
+   },
+   {
+    "w": "eased",
+    "n": 17
+   },
+   {
+    "w": "torches",
+    "n": 16
+   },
+   {
+    "w": "thong",
+    "n": 16
+   },
+   {
+    "w": "pebbles",
+    "n": 16
+   },
+   {
+    "w": "woolly",
+    "n": 15
+   }
+  ]
+ },
+ "arc": {
+  "points": [
+   -1.191,
+   -1.007,
+   -0.78,
+   -0.523,
+   -0.314,
+   0.101,
+   0.39,
+   0.724,
+   1.032,
+   1.284,
+   1.466,
+   1.55,
+   1.545,
+   1.514,
+   1.459,
+   1.425,
+   1.313,
+   1.209,
+   1.085,
+   0.961,
+   0.874,
+   0.811,
+   0.737,
+   0.647,
+   0.58,
+   0.437,
+   0.264,
+   0.112,
+   -0.006,
+   -0.131,
+   -0.306,
+   -0.409,
+   -0.519,
+   -0.681,
+   -0.682,
+   -0.704,
+   -0.578,
+   -0.436,
+   -0.258,
+   0.001,
+   0.187,
+   0.403,
+   0.653,
+   0.795,
+   0.981,
+   0.93,
+   0.745,
+   0.43,
+   0.004,
+   -0.39,
+   -0.792,
+   -1.167,
+   -1.465,
+   -1.75,
+   -1.879,
+   -1.872,
+   -1.724,
+   -1.455,
+   -1.179,
+   -0.924,
+   -0.713,
+   -0.596,
+   -0.535,
+   -0.566,
+   -0.636,
+   -0.809,
+   -1.029,
+   -1.229,
+   -1.336,
+   -1.361,
+   -1.293,
+   -1.12,
+   -0.827,
+   -0.45,
+   0.002,
+   0.432,
+   0.873,
+   1.203,
+   1.441,
+   1.678,
+   1.78,
+   1.806,
+   1.711,
+   1.513,
+   1.301,
+   1.041,
+   0.824,
+   0.638,
+   0.384,
+   0.204,
+   -0.069,
+   -0.325,
+   -0.452,
+   -0.539,
+   -0.702,
+   -0.935,
+   -1.048,
+   -1.149,
+   -1.301,
+   -1.34
+  ],
+  "chapter_marks": [],
+  "method": "VADER word sentiment on each page's word counts (no text), 100 equal slices, smoothed, z-scored"
+ },
+ "cast": {
+  "nodes": [
+   {
+    "id": "Ayla",
+    "mentions": 1530,
+    "first_chapter": 1,
+    "by_chapter": [
+     8,
+     53,
+     157,
+     160,
+     151,
+     147,
+     285,
+     175,
+     154,
+     240
+    ]
+   },
+   {
+    "id": "Iza",
+    "mentions": 1106,
+    "first_chapter": 1,
+    "by_chapter": [
+     142,
+     142,
+     184,
+     131,
+     51,
+     69,
+     183,
+     58,
+     80,
+     66
+    ]
+   },
+   {
+    "id": "Brun",
+    "mentions": 843,
+    "first_chapter": 1,
+    "by_chapter": [
+     62,
+     101,
+     48,
+     82,
+     67,
+     128,
+     64,
+     127,
+     86,
+     78
+    ]
+   },
+   {
+    "id": "Broud",
+    "mentions": 677,
+    "first_chapter": 2,
+    "by_chapter": [
+     0,
+     63,
+     25,
+     148,
+     37,
+     57,
+     62,
+     75,
+     71,
+     139
+    ]
+   },
+   {
+    "id": "Creb",
+    "mentions": 668,
+    "first_chapter": 1,
+    "by_chapter": [
+     42,
+     58,
+     151,
+     74,
+     16,
+     63,
+     58,
+     48,
+     36,
+     122
+    ]
+   },
+   {
+    "id": "Uba",
+    "mentions": 297,
+    "first_chapter": 3,
+    "by_chapter": [
+     0,
+     0,
+     27,
+     15,
+     23,
+     18,
+     44,
+     46,
+     41,
+     83
+    ]
+   },
+   {
+    "id": "Durc",
+    "mentions": 225,
+    "first_chapter": 3,
+    "by_chapter": [
+     0,
+     0,
+     13,
+     2,
+     0,
+     0,
+     0,
+     53,
+     21,
+     136
+    ]
+   },
+   {
+    "id": "Zoug",
+    "mentions": 145,
+    "first_chapter": 2,
+    "by_chapter": [
+     0,
+     10,
+     0,
+     61,
+     20,
+     30,
+     7,
+     6,
+     7,
+     4
+    ]
+   },
+   {
+    "id": "Goov",
+    "mentions": 138,
+    "first_chapter": 1,
+    "by_chapter": [
+     7,
+     13,
+     19,
+     10,
+     20,
+     12,
+     6,
+     6,
+     11,
+     34
+    ]
+   },
+   {
+    "id": "Oga",
+    "mentions": 134,
+    "first_chapter": 2,
+    "by_chapter": [
+     0,
+     23,
+     25,
+     6,
+     22,
+     12,
+     6,
+     7,
+     7,
+     26
+    ]
+   },
+   {
+    "id": "Droog",
+    "mentions": 118,
+    "first_chapter": 2,
+    "by_chapter": [
+     0,
+     12,
+     10,
+     4,
+     59,
+     13,
+     4,
+     7,
+     7,
+     2
+    ]
+   },
+   {
+    "id": "Vorn",
+    "mentions": 117,
+    "first_chapter": 2,
+    "by_chapter": [
+     0,
+     20,
+     8,
+     33,
+     11,
+     10,
+     4,
+     3,
+     3,
+     25
+    ]
+   }
+  ],
+  "edges": [
+   {
+    "a": "Ayla",
+    "b": "Iza",
+    "w": 238
+   },
+   {
+    "a": "Ayla",
+    "b": "Brun",
+    "w": 200
+   },
+   {
+    "a": "Ayla",
+    "b": "Creb",
+    "w": 197
+   },
+   {
+    "a": "Creb",
+    "b": "Iza",
+    "w": 174
+   },
+   {
+    "a": "Brun",
+    "b": "Iza",
+    "w": 155
+   },
+   {
+    "a": "Brun",
+    "b": "Creb",
+    "w": 134
+   },
+   {
+    "a": "Ayla",
+    "b": "Broud",
+    "w": 131
+   },
+   {
+    "a": "Broud",
+    "b": "Brun",
+    "w": 119
+   },
+   {
+    "a": "Ayla",
+    "b": "Uba",
+    "w": 119
+   },
+   {
+    "a": "Iza",
+    "b": "Uba",
+    "w": 92
+   },
+   {
+    "a": "Broud",
+    "b": "Iza",
+    "w": 85
+   },
+   {
+    "a": "Creb",
+    "b": "Uba",
+    "w": 78
+   },
+   {
+    "a": "Broud",
+    "b": "Creb",
+    "w": 71
+   },
+   {
+    "a": "Brun",
+    "b": "Uba",
+    "w": 71
+   },
+   {
+    "a": "Ayla",
+    "b": "Durc",
+    "w": 61
+   },
+   {
+    "a": "Ayla",
+    "b": "Oga",
+    "w": 56
+   },
+   {
+    "a": "Ayla",
+    "b": "Goov",
+    "w": 50
+   },
+   {
+    "a": "Brun",
+    "b": "Goov",
+    "w": 47
+   },
+   {
+    "a": "Ayla",
+    "b": "Zoug",
+    "w": 45
+   },
+   {
+    "a": "Ayla",
+    "b": "Vorn",
+    "w": 44
+   },
+   {
+    "a": "Broud",
+    "b": "Uba",
+    "w": 43
+   },
+   {
+    "a": "Ayla",
+    "b": "Droog",
+    "w": 42
+   },
+   {
+    "a": "Creb",
+    "b": "Durc",
+    "w": 42
+   },
+   {
+    "a": "Brun",
+    "b": "Droog",
+    "w": 41
+   },
+   {
+    "a": "Iza",
+    "b": "Oga",
+    "w": 40
+   },
+   {
+    "a": "Durc",
+    "b": "Uba",
+    "w": 40
+   },
+   {
+    "a": "Brun",
+    "b": "Zoug",
+    "w": 39
+   },
+   {
+    "a": "Brun",
+    "b": "Durc",
+    "w": 39
+   },
+   {
+    "a": "Broud",
+    "b": "Oga",
+    "w": 38
+   },
+   {
+    "a": "Broud",
+    "b": "Goov",
+    "w": 37
+   },
+   {
+    "a": "Creb",
+    "b": "Oga",
+    "w": 36
+   },
+   {
+    "a": "Brun",
+    "b": "Oga",
+    "w": 34
+   },
+   {
+    "a": "Goov",
+    "b": "Iza",
+    "w": 33
+   },
+   {
+    "a": "Droog",
+    "b": "Iza",
+    "w": 33
+   },
+   {
+    "a": "Brun",
+    "b": "Vorn",
+    "w": 32
+   },
+   {
+    "a": "Broud",
+    "b": "Vorn",
+    "w": 32
+   },
+   {
+    "a": "Broud",
+    "b": "Zoug",
+    "w": 31
+   },
+   {
+    "a": "Creb",
+    "b": "Goov",
+    "w": 30
+   },
+   {
+    "a": "Durc",
+    "b": "Iza",
+    "w": 29
+   },
+   {
+    "a": "Broud",
+    "b": "Durc",
+    "w": 26
+   },
+   {
+    "a": "Iza",
+    "b": "Zoug",
+    "w": 25
+   },
+   {
+    "a": "Iza",
+    "b": "Vorn",
+    "w": 24
+   },
+   {
+    "a": "Vorn",
+    "b": "Zoug",
+    "w": 23
+   },
+   {
+    "a": "Broud",
+    "b": "Droog",
+    "w": 23
+   },
+   {
+    "a": "Creb",
+    "b": "Droog",
+    "w": 21
+   },
+   {
+    "a": "Oga",
+    "b": "Uba",
+    "w": 21
+   },
+   {
+    "a": "Droog",
+    "b": "Goov",
+    "w": 20
+   },
+   {
+    "a": "Creb",
+    "b": "Vorn",
+    "w": 18
+   },
+   {
+    "a": "Goov",
+    "b": "Uba",
+    "w": 18
+   },
+   {
+    "a": "Durc",
+    "b": "Oga",
+    "w": 16
+   },
+   {
+    "a": "Goov",
+    "b": "Vorn",
+    "w": 15
+   },
+   {
+    "a": "Creb",
+    "b": "Zoug",
+    "w": 15
+   },
+   {
+    "a": "Uba",
+    "b": "Vorn",
+    "w": 13
+   },
+   {
+    "a": "Droog",
+    "b": "Zoug",
+    "w": 12
+   },
+   {
+    "a": "Oga",
+    "b": "Vorn",
+    "w": 12
+   },
+   {
+    "a": "Goov",
+    "b": "Zoug",
+    "w": 11
+   },
+   {
+    "a": "Goov",
+    "b": "Oga",
+    "w": 11
+   },
+   {
+    "a": "Droog",
+    "b": "Oga",
+    "w": 11
+   },
+   {
+    "a": "Droog",
+    "b": "Uba",
+    "w": 11
+   },
+   {
+    "a": "Droog",
+    "b": "Vorn",
+    "w": 10
+   },
+   {
+    "a": "Durc",
+    "b": "Vorn",
+    "w": 10
+   },
+   {
+    "a": "Uba",
+    "b": "Zoug",
+    "w": 10
+   },
+   {
+    "a": "Durc",
+    "b": "Goov",
+    "w": 8
+   },
+   {
+    "a": "Oga",
+    "b": "Zoug",
+    "w": 5
+   },
+   {
+    "a": "Droog",
+    "b": "Durc",
+    "w": 4
+   },
+   {
+    "a": "Durc",
+    "b": "Zoug",
+    "w": 4
+   }
+  ],
+  "slices": 10,
+  "method": "The most-named proper nouns in HathiTrust's per-page word counts (can include places). Two are linked when named on the same page 3+ times. Columns are tenths of the book."
+ }
+}

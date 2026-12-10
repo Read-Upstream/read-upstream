@@ -1,0 +1,826 @@
+{
+ "slug": "the-naked-and-the-dead",
+ "source": {
+  "name": "HathiTrust",
+  "id": "uc1.31158001379592",
+  "title": "The naked and the dead.",
+  "url": "https://babel.hathitrust.org/cgi/pt?id=uc1.31158001379592",
+  "edition": "1948"
+ },
+ "method": "word-counts",
+ "auto": true,
+ "role": "page",
+ "label": null,
+ "words": 271683,
+ "sentences": 20828,
+ "pages": 733,
+ "hours_silent": 18.1,
+ "hours_aloud": 30.2,
+ "difficulty": {
+  "fk_grade": 5.2,
+  "words_per_sentence": 13.0,
+  "median_sentence": null,
+  "long_sentence_share": null,
+  "syllables_per_word": 1.33
+ },
+ "dialogue_share": null,
+ "generated": "2026-12-10",
+ "vocabulary": {
+  "unique_words": 14279,
+  "ttr_1000": 0.421,
+  "rare_share": 0.0393,
+  "distinctive": [
+   {
+    "w": "noncom",
+    "n": 26
+   },
+   {
+    "w": "fuggin",
+    "n": 102
+   },
+   {
+    "w": "noncoms",
+    "n": 12
+   },
+   {
+    "w": "ridgepole",
+    "n": 12
+   },
+   {
+    "w": "looey",
+    "n": 9
+   },
+   {
+    "w": "numbly",
+    "n": 23
+   },
+   {
+    "w": "sonofabitch",
+    "n": 73
+   },
+   {
+    "w": "goddam",
+    "n": 288
+   },
+   {
+    "w": "emptily",
+    "n": 11
+   },
+   {
+    "w": "bivouac",
+    "n": 98
+   },
+   {
+    "w": "figger",
+    "n": 10
+   },
+   {
+    "w": "bivouacs",
+    "n": 11
+   },
+   {
+    "w": "kunai",
+    "n": 20
+   },
+   {
+    "w": "dumbly",
+    "n": 17
+   },
+   {
+    "w": "sullenly",
+    "n": 16
+   },
+   {
+    "w": "dully",
+    "n": 21
+   },
+   {
+    "w": "moodily",
+    "n": 9
+   },
+   {
+    "w": "awright",
+    "n": 10
+   },
+   {
+    "w": "guffawed",
+    "n": 11
+   },
+   {
+    "w": "quivered",
+    "n": 19
+   },
+   {
+    "w": "reflectively",
+    "n": 8
+   },
+   {
+    "w": "drawled",
+    "n": 9
+   },
+   {
+    "w": "tensely",
+    "n": 10
+   },
+   {
+    "w": "muttered",
+    "n": 99
+   }
+  ],
+  "words_to_know": [
+   {
+    "w": "goddam",
+    "n": 288
+   },
+   {
+    "w": "muttered",
+    "n": 99
+   },
+   {
+    "w": "bivouac",
+    "n": 98
+   },
+   {
+    "w": "sighed",
+    "n": 83
+   },
+   {
+    "w": "sonofabitch",
+    "n": 73
+   },
+   {
+    "w": "recon",
+    "n": 55
+   },
+   {
+    "w": "grinned",
+    "n": 40
+   },
+   {
+    "w": "stretcher",
+    "n": 36
+   },
+   {
+    "w": "mumbled",
+    "n": 34
+   },
+   {
+    "w": "ration",
+    "n": 31
+   },
+   {
+    "w": "sullen",
+    "n": 29
+   },
+   {
+    "w": "snorted",
+    "n": 29
+   },
+   {
+    "w": "motionless",
+    "n": 29
+   },
+   {
+    "w": "fingered",
+    "n": 28
+   },
+   {
+    "w": "gazed",
+    "n": 27
+   },
+   {
+    "w": "shivered",
+    "n": 26
+   },
+   {
+    "w": "lashed",
+    "n": 25
+   },
+   {
+    "w": "canteen",
+    "n": 24
+   },
+   {
+    "w": "weakly",
+    "n": 23
+   },
+   {
+    "w": "shuddered",
+    "n": 23
+   },
+   {
+    "w": "perspiration",
+    "n": 23
+   },
+   {
+    "w": "trembling",
+    "n": 22
+   },
+   {
+    "w": "roused",
+    "n": 22
+   },
+   {
+    "w": "instinctively",
+    "n": 22
+   },
+   {
+    "w": "grunted",
+    "n": 22
+   },
+   {
+    "w": "giggled",
+    "n": 22
+   },
+   {
+    "w": "sprawled",
+    "n": 21
+   },
+   {
+    "w": "barbed",
+    "n": 21
+   },
+   {
+    "w": "rations",
+    "n": 20
+   },
+   {
+    "w": "leaden",
+    "n": 20
+   }
+  ]
+ },
+ "arc": {
+  "points": [
+   1.061,
+   1.059,
+   1.07,
+   1.087,
+   1.097,
+   1.137,
+   1.206,
+   1.239,
+   1.182,
+   1.018,
+   0.887,
+   0.699,
+   0.466,
+   0.187,
+   -0.158,
+   -0.491,
+   -0.79,
+   -0.991,
+   -1.11,
+   -1.207,
+   -1.221,
+   -1.192,
+   -1.126,
+   -1.02,
+   -0.91,
+   -0.782,
+   -0.716,
+   -0.617,
+   -0.481,
+   -0.404,
+   -0.278,
+   -0.123,
+   0.06,
+   0.226,
+   0.303,
+   0.398,
+   0.446,
+   0.43,
+   0.463,
+   0.448,
+   0.484,
+   0.514,
+   0.529,
+   0.602,
+   0.662,
+   0.745,
+   0.846,
+   0.911,
+   0.955,
+   0.946,
+   0.916,
+   0.929,
+   0.964,
+   1.005,
+   1.047,
+   1.081,
+   1.144,
+   1.201,
+   1.194,
+   1.189,
+   1.149,
+   1.088,
+   1.055,
+   0.961,
+   0.828,
+   0.643,
+   0.453,
+   0.337,
+   0.251,
+   0.184,
+   0.119,
+   0.038,
+   -0.002,
+   0.053,
+   0.131,
+   0.239,
+   0.284,
+   0.268,
+   0.204,
+   0.074,
+   -0.072,
+   -0.233,
+   -0.46,
+   -0.674,
+   -0.916,
+   -1.146,
+   -1.381,
+   -1.595,
+   -1.724,
+   -1.845,
+   -1.919,
+   -1.964,
+   -2.011,
+   -2.022,
+   -1.978,
+   -1.883,
+   -1.823,
+   -1.776,
+   -1.702,
+   -1.652
+  ],
+  "chapter_marks": [],
+  "method": "VADER word sentiment on each page's word counts (no text), 100 equal slices, smoothed, z-scored"
+ },
+ "cast": {
+  "nodes": [
+   {
+    "id": "Croft",
+    "mentions": 773,
+    "first_chapter": 1,
+    "by_chapter": [
+     85,
+     58,
+     168,
+     21,
+     18,
+     5,
+     133,
+     90,
+     105,
+     90
+    ]
+   },
+   {
+    "id": "Hearn",
+    "mentions": 651,
+    "first_chapter": 1,
+    "by_chapter": [
+     31,
+     65,
+     84,
+     27,
+     183,
+     82,
+     71,
+     46,
+     49,
+     13
+    ]
+   },
+   {
+    "id": "Wilson",
+    "mentions": 509,
+    "first_chapter": 1,
+    "by_chapter": [
+     41,
+     33,
+     86,
+     39,
+     3,
+     13,
+     24,
+     109,
+     76,
+     85
+    ]
+   },
+   {
+    "id": "Gallagher",
+    "mentions": 342,
+    "first_chapter": 1,
+    "by_chapter": [
+     45,
+     43,
+     68,
+     68,
+     10,
+     3,
+     37,
+     13,
+     17,
+     38
+    ]
+   },
+   {
+    "id": "Goldstein",
+    "mentions": 335,
+    "first_chapter": 1,
+    "by_chapter": [
+     47,
+     62,
+     28,
+     10,
+     5,
+     0,
+     64,
+     30,
+     26,
+     63
+    ]
+   },
+   {
+    "id": "Cummings",
+    "mentions": 278,
+    "first_chapter": 1,
+    "by_chapter": [
+     8,
+     20,
+     19,
+     4,
+     61,
+     113,
+     13,
+     19,
+     12,
+     9
+    ]
+   },
+   {
+    "id": "Martinez",
+    "mentions": 268,
+    "first_chapter": 1,
+    "by_chapter": [
+     59,
+     10,
+     13,
+     8,
+     1,
+     0,
+     42,
+     15,
+     72,
+     48
+    ]
+   },
+   {
+    "id": "Minetta",
+    "mentions": 227,
+    "first_chapter": 1,
+    "by_chapter": [
+     23,
+     15,
+     5,
+     0,
+     34,
+     72,
+     45,
+     8,
+     11,
+     14
+    ]
+   },
+   {
+    "id": "Stanley",
+    "mentions": 213,
+    "first_chapter": 1,
+    "by_chapter": [
+     42,
+     8,
+     3,
+     0,
+     35,
+     1,
+     51,
+     28,
+     38,
+     7
+    ]
+   },
+   {
+    "id": "Roth",
+    "mentions": 213,
+    "first_chapter": 1,
+    "by_chapter": [
+     49,
+     26,
+     0,
+     0,
+     13,
+     0,
+     28,
+     27,
+     35,
+     35
+    ]
+   },
+   {
+    "id": "Polack",
+    "mentions": 170,
+    "first_chapter": 1,
+    "by_chapter": [
+     21,
+     1,
+     4,
+     0,
+     19,
+     7,
+     30,
+     8,
+     59,
+     21
+    ]
+   },
+   {
+    "id": "Dalleson",
+    "mentions": 152,
+    "first_chapter": 1,
+    "by_chapter": [
+     12,
+     16,
+     0,
+     23,
+     2,
+     68,
+     4,
+     0,
+     0,
+     27
+    ]
+   }
+  ],
+  "edges": [
+   {
+    "a": "Croft",
+    "b": "Gallagher",
+    "w": 79
+   },
+   {
+    "a": "Croft",
+    "b": "Wilson",
+    "w": 76
+   },
+   {
+    "a": "Croft",
+    "b": "Martinez",
+    "w": 70
+   },
+   {
+    "a": "Gallagher",
+    "b": "Wilson",
+    "w": 64
+   },
+   {
+    "a": "Croft",
+    "b": "Hearn",
+    "w": 63
+   },
+   {
+    "a": "Cummings",
+    "b": "Hearn",
+    "w": 62
+   },
+   {
+    "a": "Goldstein",
+    "b": "Wilson",
+    "w": 57
+   },
+   {
+    "a": "Gallagher",
+    "b": "Martinez",
+    "w": 41
+   },
+   {
+    "a": "Croft",
+    "b": "Roth",
+    "w": 41
+   },
+   {
+    "a": "Croft",
+    "b": "Goldstein",
+    "w": 41
+   },
+   {
+    "a": "Stanley",
+    "b": "Wilson",
+    "w": 36
+   },
+   {
+    "a": "Croft",
+    "b": "Stanley",
+    "w": 35
+   },
+   {
+    "a": "Dalleson",
+    "b": "Hearn",
+    "w": 34
+   },
+   {
+    "a": "Martinez",
+    "b": "Wilson",
+    "w": 32
+   },
+   {
+    "a": "Croft",
+    "b": "Minetta",
+    "w": 28
+   },
+   {
+    "a": "Goldstein",
+    "b": "Roth",
+    "w": 26
+   },
+   {
+    "a": "Hearn",
+    "b": "Martinez",
+    "w": 26
+   },
+   {
+    "a": "Gallagher",
+    "b": "Goldstein",
+    "w": 25
+   },
+   {
+    "a": "Minetta",
+    "b": "Polack",
+    "w": 24
+   },
+   {
+    "a": "Goldstein",
+    "b": "Stanley",
+    "w": 24
+   },
+   {
+    "a": "Croft",
+    "b": "Polack",
+    "w": 24
+   },
+   {
+    "a": "Minetta",
+    "b": "Roth",
+    "w": 23
+   },
+   {
+    "a": "Gallagher",
+    "b": "Stanley",
+    "w": 20
+   },
+   {
+    "a": "Hearn",
+    "b": "Wilson",
+    "w": 20
+   },
+   {
+    "a": "Cummings",
+    "b": "Dalleson",
+    "w": 18
+   },
+   {
+    "a": "Gallagher",
+    "b": "Roth",
+    "w": 17
+   },
+   {
+    "a": "Goldstein",
+    "b": "Martinez",
+    "w": 17
+   },
+   {
+    "a": "Roth",
+    "b": "Wilson",
+    "w": 15
+   },
+   {
+    "a": "Goldstein",
+    "b": "Minetta",
+    "w": 14
+   },
+   {
+    "a": "Gallagher",
+    "b": "Polack",
+    "w": 13
+   },
+   {
+    "a": "Gallagher",
+    "b": "Hearn",
+    "w": 13
+   },
+   {
+    "a": "Martinez",
+    "b": "Stanley",
+    "w": 12
+   },
+   {
+    "a": "Gallagher",
+    "b": "Minetta",
+    "w": 12
+   },
+   {
+    "a": "Minetta",
+    "b": "Stanley",
+    "w": 12
+   },
+   {
+    "a": "Hearn",
+    "b": "Roth",
+    "w": 12
+   },
+   {
+    "a": "Croft",
+    "b": "Cummings",
+    "w": 11
+   },
+   {
+    "a": "Polack",
+    "b": "Roth",
+    "w": 11
+   },
+   {
+    "a": "Martinez",
+    "b": "Roth",
+    "w": 11
+   },
+   {
+    "a": "Hearn",
+    "b": "Minetta",
+    "w": 11
+   },
+   {
+    "a": "Hearn",
+    "b": "Stanley",
+    "w": 11
+   },
+   {
+    "a": "Martinez",
+    "b": "Polack",
+    "w": 11
+   },
+   {
+    "a": "Minetta",
+    "b": "Wilson",
+    "w": 9
+   },
+   {
+    "a": "Hearn",
+    "b": "Polack",
+    "w": 9
+   },
+   {
+    "a": "Polack",
+    "b": "Stanley",
+    "w": 8
+   },
+   {
+    "a": "Goldstein",
+    "b": "Hearn",
+    "w": 8
+   },
+   {
+    "a": "Martinez",
+    "b": "Minetta",
+    "w": 7
+   },
+   {
+    "a": "Roth",
+    "b": "Stanley",
+    "w": 7
+   },
+   {
+    "a": "Polack",
+    "b": "Wilson",
+    "w": 6
+   },
+   {
+    "a": "Cummings",
+    "b": "Wilson",
+    "w": 4
+   },
+   {
+    "a": "Goldstein",
+    "b": "Polack",
+    "w": 3
+   },
+   {
+    "a": "Cummings",
+    "b": "Martinez",
+    "w": 3
+   }
+  ],
+  "slices": 10,
+  "method": "The most-named proper nouns in HathiTrust's per-page word counts (can include places). Two are linked when named on the same page 3+ times. Columns are tenths of the book."
+ }
+}

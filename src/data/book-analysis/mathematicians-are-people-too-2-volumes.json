@@ -1,0 +1,676 @@
+{
+ "slug": "mathematicians-are-people-too-2-volumes",
+ "source": {
+  "name": "HathiTrust",
+  "id": "pst.000032800135",
+  "title": "Mathematicians are people, too :  stories from the lives of great mathematicians /",
+  "url": "https://babel.hathitrust.org/cgi/pt?id=pst.000032800135",
+  "edition": "1990"
+ },
+ "method": "word-counts",
+ "auto": true,
+ "role": "page",
+ "label": null,
+ "words": 31720,
+ "sentences": 2696,
+ "pages": 155,
+ "hours_silent": 2.1,
+ "hours_aloud": 3.5,
+ "difficulty": {
+  "fk_grade": 6.6,
+  "words_per_sentence": 11.8,
+  "median_sentence": null,
+  "long_sentence_share": null,
+  "syllables_per_word": 1.49
+ },
+ "dialogue_share": null,
+ "generated": "2026-12-10",
+ "vocabulary": {
+  "unique_words": 4503,
+  "ttr_1000": 0.444,
+  "rare_share": 0.0374,
+  "distinctive": [
+   {
+    "w": "mathematicians",
+    "n": 45
+   },
+   {
+    "w": "mathematician",
+    "n": 43
+   },
+   {
+    "w": "mathematics",
+    "n": 148
+   },
+   {
+    "w": "discoveries",
+    "n": 29
+   },
+   {
+    "w": "rooster",
+    "n": 11
+   },
+   {
+    "w": "arithmetic",
+    "n": 11
+   },
+   {
+    "w": "mathematical",
+    "n": 45
+   },
+   {
+    "w": "astronomy",
+    "n": 13
+   },
+   {
+    "w": "geometry",
+    "n": 20
+   },
+   {
+    "w": "slate",
+    "n": 16
+   },
+   {
+    "w": "algebra",
+    "n": 14
+   },
+   {
+    "w": "pyramid",
+    "n": 13
+   },
+   {
+    "w": "fascinated",
+    "n": 9
+   },
+   {
+    "w": "traveler",
+    "n": 8
+   },
+   {
+    "w": "baron",
+    "n": 12
+   },
+   {
+    "w": "triangle",
+    "n": 13
+   },
+   {
+    "w": "smiled",
+    "n": 9
+   },
+   {
+    "w": "calculations",
+    "n": 9
+   },
+   {
+    "w": "professors",
+    "n": 9
+   },
+   {
+    "w": "scholars",
+    "n": 14
+   },
+   {
+    "w": "farmer",
+    "n": 14
+   },
+   {
+    "w": "planets",
+    "n": 9
+   },
+   {
+    "w": "spite",
+    "n": 8
+   },
+   {
+    "w": "invention",
+    "n": 8
+   }
+  ],
+  "words_to_know": [
+   {
+    "w": "mathematicians",
+    "n": 45
+   },
+   {
+    "w": "mathematician",
+    "n": 43
+   },
+   {
+    "w": "donkeys",
+    "n": 7
+   },
+   {
+    "w": "trigonometry",
+    "n": 6
+   },
+   {
+    "w": "hypotenuse",
+    "n": 6
+   },
+   {
+    "w": "computations",
+    "n": 6
+   },
+   {
+    "w": "circumference",
+    "n": 6
+   },
+   {
+    "w": "toothache",
+    "n": 5
+   },
+   {
+    "w": "polygon",
+    "n": 5
+   },
+   {
+    "w": "multiplication",
+    "n": 5
+   },
+   {
+    "w": "logarithm",
+    "n": 5
+   },
+   {
+    "w": "integers",
+    "n": 5
+   },
+   {
+    "w": "decimal",
+    "n": 5
+   },
+   {
+    "w": "astronomer",
+    "n": 5
+   },
+   {
+    "w": "topology",
+    "n": 4
+   },
+   {
+    "w": "telescopes",
+    "n": 4
+   },
+   {
+    "w": "patted",
+    "n": 4
+   },
+   {
+    "w": "multiplied",
+    "n": 4
+   },
+   {
+    "w": "exponent",
+    "n": 4
+   },
+   {
+    "w": "buoyancy",
+    "n": 4
+   },
+   {
+    "w": "townspeople",
+    "n": 3
+   },
+   {
+    "w": "stammered",
+    "n": 3
+   },
+   {
+    "w": "scolded",
+    "n": 3
+   },
+   {
+    "w": "pendulum",
+    "n": 3
+   },
+   {
+    "w": "partitions",
+    "n": 3
+   },
+   {
+    "w": "logarithms",
+    "n": 3
+   },
+   {
+    "w": "joked",
+    "n": 3
+   },
+   {
+    "w": "housekeeper",
+    "n": 3
+   },
+   {
+    "w": "grieved",
+    "n": 3
+   },
+   {
+    "w": "gravitation",
+    "n": 3
+   }
+  ]
+ },
+ "arc": {
+  "points": [
+   1.037,
+   0.769,
+   0.544,
+   0.467,
+   0.302,
+   -0.089,
+   -0.498,
+   -0.758,
+   -0.838,
+   -0.85,
+   -0.72,
+   -0.643,
+   -0.769,
+   -0.704,
+   -0.46,
+   -0.095,
+   0.158,
+   0.144,
+   0.013,
+   -0.259,
+   -0.413,
+   -0.413,
+   -0.49,
+   -0.771,
+   -1.21,
+   -1.573,
+   -1.717,
+   -1.625,
+   -1.471,
+   -1.359,
+   -1.244,
+   -1.118,
+   -0.849,
+   -0.428,
+   -0.069,
+   0.21,
+   0.22,
+   0.271,
+   0.278,
+   0.186,
+   0.076,
+   -0.117,
+   -0.457,
+   -0.802,
+   -1.102,
+   -1.23,
+   -1.453,
+   -1.534,
+   -1.51,
+   -1.538,
+   -1.55,
+   -1.494,
+   -1.3,
+   -1.058,
+   -0.888,
+   -0.506,
+   -0.2,
+   0.046,
+   0.325,
+   0.684,
+   1.031,
+   1.286,
+   1.395,
+   1.51,
+   1.472,
+   1.424,
+   1.514,
+   1.577,
+   1.463,
+   1.309,
+   1.057,
+   0.894,
+   0.664,
+   0.38,
+   0.036,
+   -0.452,
+   -0.84,
+   -0.948,
+   -0.944,
+   -0.773,
+   -0.611,
+   -0.324,
+   0.02,
+   0.4,
+   0.774,
+   1.018,
+   1.038,
+   1.143,
+   1.114,
+   1.099,
+   1.05,
+   0.993,
+   0.981,
+   1.014,
+   1.24,
+   1.547,
+   1.57,
+   1.669,
+   1.77,
+   1.881
+  ],
+  "chapter_marks": [],
+  "method": "VADER word sentiment on each page's word counts (no text), 100 equal slices, smoothed, z-scored"
+ },
+ "cast": {
+  "nodes": [
+   {
+    "id": "Archimedes",
+    "mentions": 71,
+    "first_chapter": 1,
+    "by_chapter": [
+     5,
+     43,
+     10,
+     0,
+     0,
+     0,
+     11,
+     1,
+     0,
+     1
+    ]
+   },
+   {
+    "id": "Ramanujan",
+    "mentions": 66,
+    "first_chapter": 1,
+    "by_chapter": [
+     3,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     19,
+     44
+    ]
+   },
+   {
+    "id": "Galois",
+    "mentions": 57,
+    "first_chapter": 1,
+    "by_chapter": [
+     4,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     36,
+     16,
+     1
+    ]
+   },
+   {
+    "id": "Sophie",
+    "mentions": 57,
+    "first_chapter": 1,
+    "by_chapter": [
+     2,
+     0,
+     0,
+     0,
+     0,
+     0,
+     54,
+     0,
+     0,
+     1
+    ]
+   },
+   {
+    "id": "Euler",
+    "mentions": 50,
+    "first_chapter": 1,
+    "by_chapter": [
+     4,
+     0,
+     0,
+     0,
+     0,
+     45,
+     1,
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "id": "Lagrange",
+    "mentions": 49,
+    "first_chapter": 1,
+    "by_chapter": [
+     4,
+     0,
+     0,
+     0,
+     0,
+     5,
+     40,
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "id": "Thales",
+    "mentions": 45,
+    "first_chapter": 1,
+    "by_chapter": [
+     44,
+     1,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "id": "Galileo",
+    "mentions": 45,
+    "first_chapter": 1,
+    "by_chapter": [
+     2,
+     0,
+     0,
+     41,
+     0,
+     0,
+     0,
+     0,
+     0,
+     2
+    ]
+   },
+   {
+    "id": "Isaac",
+    "mentions": 41,
+    "first_chapter": 1,
+    "by_chapter": [
+     2,
+     0,
+     0,
+     0,
+     34,
+     3,
+     0,
+     0,
+     0,
+     2
+    ]
+   },
+   {
+    "id": "Carl",
+    "mentions": 40,
+    "first_chapter": 1,
+    "by_chapter": [
+     1,
+     0,
+     0,
+     0,
+     0,
+     0,
+     2,
+     36,
+     0,
+     1
+    ]
+   },
+   {
+    "id": "Newton",
+    "mentions": 37,
+    "first_chapter": 1,
+    "by_chapter": [
+     4,
+     0,
+     0,
+     0,
+     11,
+     16,
+     0,
+     1,
+     0,
+     5
+    ]
+   },
+   {
+    "id": "Hypatia",
+    "mentions": 37,
+    "first_chapter": 1,
+    "by_chapter": [
+     4,
+     0,
+     33,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   }
+  ],
+  "edges": [
+   {
+    "a": "Isaac",
+    "b": "Newton",
+    "w": 10
+   },
+   {
+    "a": "Lagrange",
+    "b": "Sophie",
+    "w": 5
+   },
+   {
+    "a": "Archimedes",
+    "b": "Sophie",
+    "w": 4
+   },
+   {
+    "a": "Archimedes",
+    "b": "Newton",
+    "w": 4
+   },
+   {
+    "a": "Galois",
+    "b": "Newton",
+    "w": 4
+   },
+   {
+    "a": "Galileo",
+    "b": "Newton",
+    "w": 4
+   },
+   {
+    "a": "Archimedes",
+    "b": "Ramanujan",
+    "w": 3
+   },
+   {
+    "a": "Archimedes",
+    "b": "Lagrange",
+    "w": 3
+   },
+   {
+    "a": "Newton",
+    "b": "Ramanujan",
+    "w": 3
+   },
+   {
+    "a": "Galois",
+    "b": "Sophie",
+    "w": 3
+   },
+   {
+    "a": "Euler",
+    "b": "Galois",
+    "w": 3
+   },
+   {
+    "a": "Galois",
+    "b": "Isaac",
+    "w": 3
+   },
+   {
+    "a": "Galois",
+    "b": "Hypatia",
+    "w": 3
+   },
+   {
+    "a": "Euler",
+    "b": "Sophie",
+    "w": 3
+   },
+   {
+    "a": "Isaac",
+    "b": "Sophie",
+    "w": 3
+   },
+   {
+    "a": "Carl",
+    "b": "Sophie",
+    "w": 3
+   },
+   {
+    "a": "Newton",
+    "b": "Sophie",
+    "w": 3
+   },
+   {
+    "a": "Euler",
+    "b": "Lagrange",
+    "w": 3
+   },
+   {
+    "a": "Euler",
+    "b": "Newton",
+    "w": 3
+   },
+   {
+    "a": "Euler",
+    "b": "Hypatia",
+    "w": 3
+   },
+   {
+    "a": "Hypatia",
+    "b": "Newton",
+    "w": 3
+   }
+  ],
+  "slices": 10,
+  "method": "The most-named proper nouns in HathiTrust's per-page word counts (can include places). Two are linked when named on the same page 3+ times. Columns are tenths of the book."
+ }
+}

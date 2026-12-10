@@ -1,0 +1,900 @@
+{
+ "slug": "the-story-of-mankind",
+ "source": {
+  "name": "Project Gutenberg",
+  "id": 754,
+  "title": "The Story of Mankind",
+  "url": "https://www.gutenberg.org/ebooks/754"
+ },
+ "method": "full-text",
+ "auto": true,
+ "role": "page",
+ "label": null,
+ "words": 129793,
+ "sentences": 5990,
+ "hours_silent": 8.7,
+ "hours_aloud": 14.4,
+ "difficulty": {
+  "fk_grade": 10.1,
+  "words_per_sentence": 21.7,
+  "median_sentence": 18.0,
+  "long_sentence_share": 0.109,
+  "syllables_per_word": 1.46
+ },
+ "sentence_hist": [
+  0.0626,
+  0.1679,
+  0.1786,
+  0.1666,
+  0.1159,
+  0.088,
+  0.117,
+  0.0523,
+  0.0511
+ ],
+ "dialogue_share": 0.028,
+ "generated": "2026-12-10",
+ "vocabulary": {
+  "unique_words": 10066,
+  "ttr_1000": 0.451,
+  "rare_share": 0.0283,
+  "distinctive": [
+   {
+    "w": "heathenish",
+    "n": 8
+   },
+   {
+    "w": "illust",
+    "n": 16
+   },
+   {
+    "w": "mediaeval",
+    "n": 39
+   },
+   {
+    "w": "duchies",
+    "n": 8
+   },
+   {
+    "w": "burghers",
+    "n": 10
+   },
+   {
+    "w": "freemen",
+    "n": 12
+   },
+   {
+    "w": "heresies",
+    "n": 9
+   },
+   {
+    "w": "thereupon",
+    "n": 9
+   },
+   {
+    "w": "civilisation",
+    "n": 57
+   },
+   {
+    "w": "serfs",
+    "n": 12
+   },
+   {
+    "w": "noblemen",
+    "n": 9
+   },
+   {
+    "w": "workmen",
+    "n": 15
+   },
+   {
+    "w": "dreary",
+    "n": 19
+   },
+   {
+    "w": "quarrels",
+    "n": 9
+   },
+   {
+    "w": "grandfathers",
+    "n": 9
+   },
+   {
+    "w": "navigators",
+    "n": 8
+   },
+   {
+    "w": "chieftain",
+    "n": 9
+   },
+   {
+    "w": "civilised",
+    "n": 14
+   },
+   {
+    "w": "olden",
+    "n": 8
+   },
+   {
+    "w": "sixteenth",
+    "n": 26
+   },
+   {
+    "w": "seventeenth",
+    "n": 24
+   },
+   {
+    "w": "feudal",
+    "n": 24
+   },
+   {
+    "w": "thirteenth",
+    "n": 20
+   },
+   {
+    "w": "obeyed",
+    "n": 9
+   }
+  ],
+  "words_to_know": [
+   {
+    "w": "mediaeval",
+    "n": 39
+   },
+   {
+    "w": "dreary",
+    "n": 19
+   },
+   {
+    "w": "workmen",
+    "n": 15
+   },
+   {
+    "w": "doctrines",
+    "n": 15
+   },
+   {
+    "w": "civilised",
+    "n": 14
+   },
+   {
+    "w": "shepherds",
+    "n": 12
+   },
+   {
+    "w": "serfs",
+    "n": 12
+   },
+   {
+    "w": "freemen",
+    "n": 12
+   },
+   {
+    "w": "palaces",
+    "n": 10
+   },
+   {
+    "w": "monasteries",
+    "n": 10
+   },
+   {
+    "w": "dukes",
+    "n": 10
+   },
+   {
+    "w": "despised",
+    "n": 10
+   },
+   {
+    "w": "burghers",
+    "n": 10
+   },
+   {
+    "w": "thereupon",
+    "n": 9
+   },
+   {
+    "w": "southward",
+    "n": 9
+   },
+   {
+    "w": "shrewd",
+    "n": 9
+   },
+   {
+    "w": "quarrels",
+    "n": 9
+   },
+   {
+    "w": "obeyed",
+    "n": 9
+   },
+   {
+    "w": "noblemen",
+    "n": 9
+   },
+   {
+    "w": "heresies",
+    "n": 9
+   },
+   {
+    "w": "guilds",
+    "n": 9
+   },
+   {
+    "w": "grandfathers",
+    "n": 9
+   },
+   {
+    "w": "eastward",
+    "n": 9
+   },
+   {
+    "w": "chieftain",
+    "n": 9
+   },
+   {
+    "w": "voyages",
+    "n": 8
+   },
+   {
+    "w": "olden",
+    "n": 8
+   },
+   {
+    "w": "navigators",
+    "n": 8
+   },
+   {
+    "w": "migrations",
+    "n": 8
+   },
+   {
+    "w": "frontiers",
+    "n": 8
+   },
+   {
+    "w": "duchies",
+    "n": 8
+   }
+  ]
+ },
+ "chapters": [
+  {
+   "n": 1,
+   "label": "Whole book",
+   "title": null,
+   "words": 129793,
+   "aloud_min": 865,
+   "silent_min": 519
+  }
+ ],
+ "first_line": "Professor of the Social Sciences in Antioch College.",
+ "arc": {
+  "points": [
+   -0.369,
+   -0.318,
+   -0.266,
+   -0.273,
+   -0.141,
+   0.146,
+   0.349,
+   0.534,
+   0.693,
+   0.791,
+   0.869,
+   0.855,
+   0.836,
+   0.561,
+   0.217,
+   -0.148,
+   -0.496,
+   -0.842,
+   -1.133,
+   -1.295,
+   -1.372,
+   -1.32,
+   -1.141,
+   -1.056,
+   -0.831,
+   -0.662,
+   -0.504,
+   -0.384,
+   -0.337,
+   -0.201,
+   -0.152,
+   -0.072,
+   0.18,
+   0.335,
+   0.511,
+   0.741,
+   0.991,
+   1.165,
+   1.138,
+   1.052,
+   0.94,
+   0.742,
+   0.561,
+   0.393,
+   0.144,
+   -0.202,
+   -0.543,
+   -0.761,
+   -0.842,
+   -1.007,
+   -1.183,
+   -1.334,
+   -1.454,
+   -1.593,
+   -1.61,
+   -1.46,
+   -1.266,
+   -1.209,
+   -1.023,
+   -0.853,
+   -0.8,
+   -0.794,
+   -0.719,
+   -0.704,
+   -0.845,
+   -1.004,
+   -1.092,
+   -1.246,
+   -1.308,
+   -1.203,
+   -1.062,
+   -0.937,
+   -0.737,
+   -0.463,
+   -0.305,
+   -0.145,
+   0.03,
+   0.177,
+   0.178,
+   0.259,
+   0.375,
+   0.484,
+   0.6,
+   0.882,
+   1.157,
+   1.454,
+   1.641,
+   1.898,
+   1.965,
+   1.996,
+   2.014,
+   2.022,
+   1.865,
+   1.706,
+   1.462,
+   1.336,
+   1.23,
+   1.215,
+   1.198,
+   1.126
+  ],
+  "chapter_marks": [
+   0.0
+  ],
+  "method": "VADER sentence sentiment, 100 equal slices, smoothed, z-scored"
+ },
+ "cast": {
+  "nodes": [
+   {
+    "id": "Europe",
+    "mentions": 189,
+    "first_chapter": 1,
+    "by_chapter": [
+     189
+    ]
+   },
+   {
+    "id": "Roman",
+    "mentions": 146,
+    "first_chapter": 1,
+    "by_chapter": [
+     146
+    ]
+   },
+   {
+    "id": "Rome",
+    "mentions": 137,
+    "first_chapter": 1,
+    "by_chapter": [
+     137
+    ]
+   },
+   {
+    "id": "England",
+    "mentions": 126,
+    "first_chapter": 1,
+    "by_chapter": [
+     126
+    ]
+   },
+   {
+    "id": "Greek",
+    "mentions": 116,
+    "first_chapter": 1,
+    "by_chapter": [
+     116
+    ]
+   },
+   {
+    "id": "France",
+    "mentions": 108,
+    "first_chapter": 1,
+    "by_chapter": [
+     108
+    ]
+   },
+   {
+    "id": "Greeks",
+    "mentions": 80,
+    "first_chapter": 1,
+    "by_chapter": [
+     80
+    ]
+   },
+   {
+    "id": "Pope",
+    "mentions": 71,
+    "first_chapter": 1,
+    "by_chapter": [
+     71
+    ]
+   },
+   {
+    "id": "Napoleon",
+    "mentions": 71,
+    "first_chapter": 1,
+    "by_chapter": [
+     71
+    ]
+   },
+   {
+    "id": "European",
+    "mentions": 65,
+    "first_chapter": 1,
+    "by_chapter": [
+     65
+    ]
+   },
+   {
+    "id": "Asia",
+    "mentions": 65,
+    "first_chapter": 1,
+    "by_chapter": [
+     65
+    ]
+   },
+   {
+    "id": "Romans",
+    "mentions": 61,
+    "first_chapter": 1,
+    "by_chapter": [
+     61
+    ]
+   },
+   {
+    "id": "Italy",
+    "mentions": 60,
+    "first_chapter": 1,
+    "by_chapter": [
+     60
+    ]
+   },
+   {
+    "id": "Egypt",
+    "mentions": 50,
+    "first_chapter": 1,
+    "by_chapter": [
+     50
+    ]
+   }
+  ],
+  "edges": [
+   {
+    "a": "Roman",
+    "b": "Rome",
+    "w": 37
+   },
+   {
+    "a": "England",
+    "b": "France",
+    "w": 28
+   },
+   {
+    "a": "Europe",
+    "b": "France",
+    "w": 23
+   },
+   {
+    "a": "Europe",
+    "b": "Rome",
+    "w": 22
+   },
+   {
+    "a": "Greek",
+    "b": "Roman",
+    "w": 22
+   },
+   {
+    "a": "England",
+    "b": "Europe",
+    "w": 22
+   },
+   {
+    "a": "Greeks",
+    "b": "Romans",
+    "w": 21
+   },
+   {
+    "a": "Roman",
+    "b": "Romans",
+    "w": 20
+   },
+   {
+    "a": "Italy",
+    "b": "Rome",
+    "w": 18
+   },
+   {
+    "a": "Greek",
+    "b": "Greeks",
+    "w": 17
+   },
+   {
+    "a": "Europe",
+    "b": "Pope",
+    "w": 17
+   },
+   {
+    "a": "Europe",
+    "b": "Roman",
+    "w": 16
+   },
+   {
+    "a": "Pope",
+    "b": "Rome",
+    "w": 16
+   },
+   {
+    "a": "Romans",
+    "b": "Rome",
+    "w": 15
+   },
+   {
+    "a": "Asia",
+    "b": "Europe",
+    "w": 14
+   },
+   {
+    "a": "France",
+    "b": "Italy",
+    "w": 14
+   },
+   {
+    "a": "Europe",
+    "b": "Napoleon",
+    "w": 14
+   },
+   {
+    "a": "Asia",
+    "b": "Roman",
+    "w": 13
+   },
+   {
+    "a": "Egypt",
+    "b": "Greek",
+    "w": 12
+   },
+   {
+    "a": "Asia",
+    "b": "Egypt",
+    "w": 12
+   },
+   {
+    "a": "Europe",
+    "b": "Italy",
+    "w": 12
+   },
+   {
+    "a": "Asia",
+    "b": "Greek",
+    "w": 11
+   },
+   {
+    "a": "Asia",
+    "b": "Rome",
+    "w": 11
+   },
+   {
+    "a": "England",
+    "b": "European",
+    "w": 11
+   },
+   {
+    "a": "England",
+    "b": "Napoleon",
+    "w": 11
+   },
+   {
+    "a": "Europe",
+    "b": "European",
+    "w": 10
+   },
+   {
+    "a": "France",
+    "b": "Rome",
+    "w": 10
+   },
+   {
+    "a": "Egypt",
+    "b": "Roman",
+    "w": 9
+   },
+   {
+    "a": "Europe",
+    "b": "Greeks",
+    "w": 9
+   },
+   {
+    "a": "Europe",
+    "b": "Greek",
+    "w": 9
+   },
+   {
+    "a": "Greeks",
+    "b": "Roman",
+    "w": 9
+   },
+   {
+    "a": "Asia",
+    "b": "Greeks",
+    "w": 9
+   },
+   {
+    "a": "Pope",
+    "b": "Roman",
+    "w": 9
+   },
+   {
+    "a": "France",
+    "b": "Napoleon",
+    "w": 9
+   },
+   {
+    "a": "Greek",
+    "b": "Romans",
+    "w": 8
+   },
+   {
+    "a": "Greek",
+    "b": "Rome",
+    "w": 8
+   },
+   {
+    "a": "Egypt",
+    "b": "Rome",
+    "w": 8
+   },
+   {
+    "a": "France",
+    "b": "Roman",
+    "w": 8
+   },
+   {
+    "a": "England",
+    "b": "Italy",
+    "w": 8
+   },
+   {
+    "a": "France",
+    "b": "Pope",
+    "w": 8
+   },
+   {
+    "a": "Egypt",
+    "b": "European",
+    "w": 7
+   },
+   {
+    "a": "Egypt",
+    "b": "Romans",
+    "w": 7
+   },
+   {
+    "a": "Asia",
+    "b": "Romans",
+    "w": 7
+   },
+   {
+    "a": "European",
+    "b": "Greek",
+    "w": 7
+   },
+   {
+    "a": "European",
+    "b": "Italy",
+    "w": 7
+   },
+   {
+    "a": "Italy",
+    "b": "Roman",
+    "w": 7
+   },
+   {
+    "a": "Italy",
+    "b": "Napoleon",
+    "w": 7
+   },
+   {
+    "a": "Egypt",
+    "b": "Europe",
+    "w": 6
+   },
+   {
+    "a": "Asia",
+    "b": "European",
+    "w": 6
+   },
+   {
+    "a": "Greeks",
+    "b": "Rome",
+    "w": 6
+   },
+   {
+    "a": "European",
+    "b": "Roman",
+    "w": 6
+   },
+   {
+    "a": "England",
+    "b": "Rome",
+    "w": 6
+   },
+   {
+    "a": "England",
+    "b": "Pope",
+    "w": 6
+   },
+   {
+    "a": "Italy",
+    "b": "Pope",
+    "w": 6
+   },
+   {
+    "a": "European",
+    "b": "France",
+    "w": 6
+   },
+   {
+    "a": "Europe",
+    "b": "Romans",
+    "w": 5
+   },
+   {
+    "a": "European",
+    "b": "Greeks",
+    "w": 5
+   },
+   {
+    "a": "Egypt",
+    "b": "Greeks",
+    "w": 5
+   },
+   {
+    "a": "England",
+    "b": "Roman",
+    "w": 5
+   },
+   {
+    "a": "Napoleon",
+    "b": "Pope",
+    "w": 5
+   },
+   {
+    "a": "Greeks",
+    "b": "Italy",
+    "w": 4
+   },
+   {
+    "a": "Italy",
+    "b": "Romans",
+    "w": 4
+   },
+   {
+    "a": "European",
+    "b": "Romans",
+    "w": 4
+   },
+   {
+    "a": "European",
+    "b": "Rome",
+    "w": 4
+   },
+   {
+    "a": "Asia",
+    "b": "Italy",
+    "w": 4
+   },
+   {
+    "a": "Egypt",
+    "b": "France",
+    "w": 4
+   },
+   {
+    "a": "Egypt",
+    "b": "Italy",
+    "w": 4
+   },
+   {
+    "a": "Greek",
+    "b": "Pope",
+    "w": 4
+   },
+   {
+    "a": "European",
+    "b": "Napoleon",
+    "w": 4
+   },
+   {
+    "a": "Egypt",
+    "b": "England",
+    "w": 3
+   },
+   {
+    "a": "European",
+    "b": "Pope",
+    "w": 3
+   },
+   {
+    "a": "Napoleon",
+    "b": "Rome",
+    "w": 3
+   },
+   {
+    "a": "Asia",
+    "b": "France",
+    "w": 3
+   },
+   {
+    "a": "France",
+    "b": "Greek",
+    "w": 3
+   },
+   {
+    "a": "Egypt",
+    "b": "Napoleon",
+    "w": 3
+   },
+   {
+    "a": "Asia",
+    "b": "Pope",
+    "w": 2
+   },
+   {
+    "a": "Napoleon",
+    "b": "Roman",
+    "w": 2
+   },
+   {
+    "a": "England",
+    "b": "Greek",
+    "w": 2
+   },
+   {
+    "a": "Asia",
+    "b": "England",
+    "w": 2
+   },
+   {
+    "a": "France",
+    "b": "Greeks",
+    "w": 2
+   }
+  ],
+  "method": "Name mentions; two characters are linked when named in the same paragraph (2+ times). Names found automatically: the most-named capitalised words, which can include places."
+ }
+}

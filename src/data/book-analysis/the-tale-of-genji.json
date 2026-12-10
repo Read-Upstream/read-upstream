@@ -1,0 +1,801 @@
+{
+ "slug": "the-tale-of-genji",
+ "source": {
+  "name": "HathiTrust",
+  "id": "mdp.39015005741742",
+  "title": "The tale of Genji /",
+  "url": "https://babel.hathitrust.org/cgi/pt?id=mdp.39015005741742",
+  "edition": "1955"
+ },
+ "method": "word-counts",
+ "auto": true,
+ "role": "page",
+ "label": null,
+ "words": 102086,
+ "sentences": 4889,
+ "pages": 276,
+ "hours_silent": 6.8,
+ "hours_aloud": 11.3,
+ "difficulty": {
+  "fk_grade": 8.7,
+  "words_per_sentence": 20.9,
+  "median_sentence": null,
+  "long_sentence_share": null,
+  "syllables_per_word": 1.36
+ },
+ "dialogue_share": null,
+ "generated": "2026-12-10",
+ "vocabulary": {
+  "unique_words": 7637,
+  "ttr_1000": 0.425,
+  "rare_share": 0.0358,
+  "distinctive": [
+   {
+    "w": "gentlewomen",
+    "n": 21
+   },
+   {
+    "w": "henceforward",
+    "n": 8
+   },
+   {
+    "w": "acrostic",
+    "n": 8
+   },
+   {
+    "w": "bade",
+    "n": 11
+   },
+   {
+    "w": "recited",
+    "n": 27
+   },
+   {
+    "w": "vexed",
+    "n": 12
+   },
+   {
+    "w": "tenderly",
+    "n": 11
+   },
+   {
+    "w": "courtiers",
+    "n": 10
+   },
+   {
+    "w": "noblemen",
+    "n": 8
+   },
+   {
+    "w": "longed",
+    "n": 17
+   },
+   {
+    "w": "tiresome",
+    "n": 14
+   },
+   {
+    "w": "allusion",
+    "n": 10
+   },
+   {
+    "w": "mingled",
+    "n": 8
+   },
+   {
+    "w": "splendour",
+    "n": 9
+   },
+   {
+    "w": "unkind",
+    "n": 10
+   },
+   {
+    "w": "desolate",
+    "n": 15
+   },
+   {
+    "w": "whispered",
+    "n": 25
+   },
+   {
+    "w": "attendants",
+    "n": 18
+   },
+   {
+    "w": "weeping",
+    "n": 22
+   },
+   {
+    "w": "agreeable",
+    "n": 13
+   },
+   {
+    "w": "maids",
+    "n": 14
+   },
+   {
+    "w": "mistress",
+    "n": 56
+   },
+   {
+    "w": "bitterly",
+    "n": 15
+   },
+   {
+    "w": "affections",
+    "n": 9
+   }
+  ],
+  "words_to_know": [
+   {
+    "w": "recited",
+    "n": 27
+   },
+   {
+    "w": "longed",
+    "n": 17
+   },
+   {
+    "w": "desolate",
+    "n": 15
+   },
+   {
+    "w": "bitterly",
+    "n": 15
+   },
+   {
+    "w": "tiresome",
+    "n": 14
+   },
+   {
+    "w": "maids",
+    "n": 14
+   },
+   {
+    "w": "puzzled",
+    "n": 13
+   },
+   {
+    "w": "agreeable",
+    "n": 13
+   },
+   {
+    "w": "vexed",
+    "n": 12
+   },
+   {
+    "w": "tenderly",
+    "n": 11
+   },
+   {
+    "w": "recollection",
+    "n": 11
+   },
+   {
+    "w": "hermit",
+    "n": 11
+   },
+   {
+    "w": "astonished",
+    "n": 11
+   },
+   {
+    "w": "unkind",
+    "n": 10
+   },
+   {
+    "w": "tenderness",
+    "n": 10
+   },
+   {
+    "w": "courtiers",
+    "n": 10
+   },
+   {
+    "w": "allusion",
+    "n": 10
+   },
+   {
+    "w": "splendour",
+    "n": 9
+   },
+   {
+    "w": "shutters",
+    "n": 9
+   },
+   {
+    "w": "amuse",
+    "n": 9
+   },
+   {
+    "w": "affections",
+    "n": 9
+   },
+   {
+    "w": "sorely",
+    "n": 8
+   },
+   {
+    "w": "noblemen",
+    "n": 8
+   },
+   {
+    "w": "mingled",
+    "n": 8
+   },
+   {
+    "w": "gazing",
+    "n": 8
+   },
+   {
+    "w": "frivolous",
+    "n": 8
+   },
+   {
+    "w": "astray",
+    "n": 8
+   },
+   {
+    "w": "acrostic",
+    "n": 8
+   },
+   {
+    "w": "strove",
+    "n": 7
+   },
+   {
+    "w": "portico",
+    "n": 7
+   }
+  ]
+ },
+ "arc": {
+  "points": [
+   0.494,
+   0.352,
+   0.254,
+   0.236,
+   0.262,
+   0.173,
+   0.206,
+   0.25,
+   0.412,
+   0.615,
+   0.874,
+   1.067,
+   1.177,
+   1.213,
+   1.199,
+   1.073,
+   0.967,
+   0.757,
+   0.538,
+   0.271,
+   0.084,
+   -0.119,
+   -0.299,
+   -0.371,
+   -0.376,
+   -0.348,
+   -0.287,
+   -0.2,
+   -0.122,
+   -0.079,
+   -0.048,
+   -0.089,
+   -0.281,
+   -0.504,
+   -0.855,
+   -1.243,
+   -1.669,
+   -2.063,
+   -2.366,
+   -2.508,
+   -2.554,
+   -2.452,
+   -2.257,
+   -1.912,
+   -1.448,
+   -0.969,
+   -0.511,
+   -0.19,
+   -0.005,
+   0.148,
+   0.205,
+   0.187,
+   0.089,
+   -0.102,
+   -0.244,
+   -0.428,
+   -0.496,
+   -0.502,
+   -0.46,
+   -0.332,
+   -0.24,
+   -0.129,
+   0.012,
+   0.139,
+   0.366,
+   0.535,
+   0.695,
+   0.861,
+   0.985,
+   1.156,
+   1.264,
+   1.321,
+   1.361,
+   1.369,
+   1.416,
+   1.479,
+   1.461,
+   1.45,
+   1.427,
+   1.49,
+   1.559,
+   1.484,
+   1.309,
+   1.036,
+   0.644,
+   0.318,
+   -0.045,
+   -0.43,
+   -0.869,
+   -1.194,
+   -1.325,
+   -1.337,
+   -1.265,
+   -1.045,
+   -0.826,
+   -0.557,
+   -0.391,
+   -0.149,
+   0.048,
+   0.203
+  ],
+  "chapter_marks": [],
+  "method": "VADER word sentiment on each page's word counts (no text), 100 equal slices, smoothed, z-scored"
+ },
+ "cast": {
+  "nodes": [
+   {
+    "id": "Genji",
+    "mentions": 662,
+    "first_chapter": 1,
+    "by_chapter": [
+     28,
+     33,
+     96,
+     72,
+     70,
+     74,
+     71,
+     87,
+     67,
+     64
+    ]
+   },
+   {
+    "id": "Emperor",
+    "mentions": 150,
+    "first_chapter": 1,
+    "by_chapter": [
+     44,
+     26,
+     2,
+     5,
+     5,
+     7,
+     5,
+     27,
+     24,
+     5
+    ]
+   },
+   {
+    "id": "Chujo",
+    "mentions": 113,
+    "first_chapter": 1,
+    "by_chapter": [
+     1,
+     16,
+     10,
+     8,
+     9,
+     2,
+     23,
+     28,
+     6,
+     10
+    ]
+   },
+   {
+    "id": "Koremitsu",
+    "mentions": 83,
+    "first_chapter": 4,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     35,
+     14,
+     22,
+     1,
+     1,
+     2,
+     8
+    ]
+   },
+   {
+    "id": "Aoi",
+    "mentions": 71,
+    "first_chapter": 1,
+    "by_chapter": [
+     2,
+     3,
+     3,
+     0,
+     0,
+     6,
+     2,
+     7,
+     24,
+     24
+    ]
+   },
+   {
+    "id": "Murasaki",
+    "mentions": 68,
+    "first_chapter": 1,
+    "by_chapter": [
+     33,
+     2,
+     1,
+     0,
+     0,
+     4,
+     2,
+     11,
+     4,
+     11
+    ]
+   },
+   {
+    "id": "Kami",
+    "mentions": 52,
+    "first_chapter": 1,
+    "by_chapter": [
+     2,
+     14,
+     31,
+     2,
+     0,
+     0,
+     0,
+     2,
+     1,
+     0
+    ]
+   },
+   {
+    "id": "Shonagon",
+    "mentions": 50,
+    "first_chapter": 1,
+    "by_chapter": [
+     5,
+     1,
+     0,
+     0,
+     1,
+     33,
+     0,
+     4,
+     2,
+     4
+    ]
+   },
+   {
+    "id": "Myobu",
+    "mentions": 48,
+    "first_chapter": 7,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     48,
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "id": "Fujitsubo",
+    "mentions": 42,
+    "first_chapter": 1,
+    "by_chapter": [
+     3,
+     3,
+     1,
+     0,
+     2,
+     6,
+     0,
+     15,
+     10,
+     2
+    ]
+   },
+   {
+    "id": "Hall",
+    "mentions": 41,
+    "first_chapter": 2,
+    "by_chapter": [
+     0,
+     3,
+     3,
+     5,
+     2,
+     4,
+     6,
+     5,
+     3,
+     10
+    ]
+   },
+   {
+    "id": "Kokiden",
+    "mentions": 35,
+    "first_chapter": 1,
+    "by_chapter": [
+     8,
+     4,
+     0,
+     0,
+     0,
+     0,
+     0,
+     3,
+     17,
+     3
+    ]
+   }
+  ],
+  "edges": [
+   {
+    "a": "Emperor",
+    "b": "Genji",
+    "w": 59
+   },
+   {
+    "a": "Chujo",
+    "b": "Genji",
+    "w": 44
+   },
+   {
+    "a": "Aoi",
+    "b": "Genji",
+    "w": 41
+   },
+   {
+    "a": "Genji",
+    "b": "Hall",
+    "w": 34
+   },
+   {
+    "a": "Genji",
+    "b": "Koremitsu",
+    "w": 34
+   },
+   {
+    "a": "Genji",
+    "b": "Murasaki",
+    "w": 32
+   },
+   {
+    "a": "Fujitsubo",
+    "b": "Genji",
+    "w": 28
+   },
+   {
+    "a": "Genji",
+    "b": "Kami",
+    "w": 22
+   },
+   {
+    "a": "Genji",
+    "b": "Shonagon",
+    "w": 22
+   },
+   {
+    "a": "Emperor",
+    "b": "Fujitsubo",
+    "w": 20
+   },
+   {
+    "a": "Emperor",
+    "b": "Kokiden",
+    "w": 20
+   },
+   {
+    "a": "Genji",
+    "b": "Kokiden",
+    "w": 18
+   },
+   {
+    "a": "Aoi",
+    "b": "Hall",
+    "w": 17
+   },
+   {
+    "a": "Emperor",
+    "b": "Murasaki",
+    "w": 15
+   },
+   {
+    "a": "Genji",
+    "b": "Myobu",
+    "w": 15
+   },
+   {
+    "a": "Emperor",
+    "b": "Hall",
+    "w": 12
+   },
+   {
+    "a": "Chujo",
+    "b": "Emperor",
+    "w": 12
+   },
+   {
+    "a": "Aoi",
+    "b": "Emperor",
+    "w": 11
+   },
+   {
+    "a": "Fujitsubo",
+    "b": "Kokiden",
+    "w": 11
+   },
+   {
+    "a": "Murasaki",
+    "b": "Shonagon",
+    "w": 11
+   },
+   {
+    "a": "Chujo",
+    "b": "Hall",
+    "w": 10
+   },
+   {
+    "a": "Fujitsubo",
+    "b": "Murasaki",
+    "w": 9
+   },
+   {
+    "a": "Chujo",
+    "b": "Kami",
+    "w": 8
+   },
+   {
+    "a": "Koremitsu",
+    "b": "Shonagon",
+    "w": 8
+   },
+   {
+    "a": "Aoi",
+    "b": "Murasaki",
+    "w": 7
+   },
+   {
+    "a": "Hall",
+    "b": "Murasaki",
+    "w": 7
+   },
+   {
+    "a": "Aoi",
+    "b": "Chujo",
+    "w": 7
+   },
+   {
+    "a": "Hall",
+    "b": "Koremitsu",
+    "w": 6
+   },
+   {
+    "a": "Emperor",
+    "b": "Kami",
+    "w": 5
+   },
+   {
+    "a": "Aoi",
+    "b": "Fujitsubo",
+    "w": 5
+   },
+   {
+    "a": "Aoi",
+    "b": "Shonagon",
+    "w": 5
+   },
+   {
+    "a": "Hall",
+    "b": "Shonagon",
+    "w": 5
+   },
+   {
+    "a": "Chujo",
+    "b": "Koremitsu",
+    "w": 5
+   },
+   {
+    "a": "Emperor",
+    "b": "Koremitsu",
+    "w": 5
+   },
+   {
+    "a": "Emperor",
+    "b": "Myobu",
+    "w": 5
+   },
+   {
+    "a": "Chujo",
+    "b": "Fujitsubo",
+    "w": 5
+   },
+   {
+    "a": "Chujo",
+    "b": "Murasaki",
+    "w": 4
+   },
+   {
+    "a": "Fujitsubo",
+    "b": "Hall",
+    "w": 4
+   },
+   {
+    "a": "Chujo",
+    "b": "Kokiden",
+    "w": 4
+   },
+   {
+    "a": "Koremitsu",
+    "b": "Murasaki",
+    "w": 4
+   },
+   {
+    "a": "Kami",
+    "b": "Murasaki",
+    "w": 3
+   },
+   {
+    "a": "Aoi",
+    "b": "Kami",
+    "w": 3
+   },
+   {
+    "a": "Aoi",
+    "b": "Kokiden",
+    "w": 3
+   },
+   {
+    "a": "Emperor",
+    "b": "Shonagon",
+    "w": 3
+   },
+   {
+    "a": "Hall",
+    "b": "Kami",
+    "w": 3
+   },
+   {
+    "a": "Fujitsubo",
+    "b": "Shonagon",
+    "w": 3
+   }
+  ],
+  "slices": 10,
+  "method": "The most-named proper nouns in HathiTrust's per-page word counts (can include places). Two are linked when named on the same page 3+ times. Columns are tenths of the book."
+ }
+}

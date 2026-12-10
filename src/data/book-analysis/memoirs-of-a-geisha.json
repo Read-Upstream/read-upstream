@@ -1,0 +1,866 @@
+{
+ "slug": "memoirs-of-a-geisha",
+ "source": {
+  "name": "HathiTrust",
+  "id": "mdp.39015046375104",
+  "title": "Memoirs of a geisha : a novel /",
+  "url": "https://babel.hathitrust.org/cgi/pt?id=mdp.39015046375104",
+  "edition": "1997"
+ },
+ "method": "word-counts",
+ "auto": true,
+ "role": "page",
+ "label": null,
+ "words": 192359,
+ "sentences": 11399,
+ "pages": 440,
+ "hours_silent": 12.8,
+ "hours_aloud": 21.4,
+ "difficulty": {
+  "fk_grade": 6.7,
+  "words_per_sentence": 16.9,
+  "median_sentence": null,
+  "long_sentence_share": null,
+  "syllables_per_word": 1.33
+ },
+ "dialogue_share": null,
+ "generated": "2026-12-10",
+ "vocabulary": {
+  "unique_words": 8443,
+  "ttr_1000": 0.393,
+  "rare_share": 0.0285,
+  "distinctive": [
+   {
+    "w": "okiya",
+    "n": 252
+   },
+   {
+    "w": "shamisen",
+    "n": 56
+   },
+   {
+    "w": "danna",
+    "n": 88
+   },
+   {
+    "w": "geisha",
+    "n": 472
+   },
+   {
+    "w": "teahouses",
+    "n": 22
+   },
+   {
+    "w": "zori",
+    "n": 11
+   },
+   {
+    "w": "teahouse",
+    "n": 101
+   },
+   {
+    "w": "kimono",
+    "n": 243
+   },
+   {
+    "w": "tatami",
+    "n": 36
+   },
+   {
+    "w": "futons",
+    "n": 9
+   },
+   {
+    "w": "entryway",
+    "n": 38
+   },
+   {
+    "w": "futon",
+    "n": 32
+   },
+   {
+    "w": "knelt",
+    "n": 45
+   },
+   {
+    "w": "lacquered",
+    "n": 16
+   },
+   {
+    "w": "maids",
+    "n": 84
+   },
+   {
+    "w": "ohana",
+    "n": 8
+   },
+   {
+    "w": "peered",
+    "n": 16
+   },
+   {
+    "w": "tipsy",
+    "n": 20
+   },
+   {
+    "w": "sumo",
+    "n": 30
+   },
+   {
+    "w": "alleyway",
+    "n": 14
+   },
+   {
+    "w": "bowed",
+    "n": 53
+   },
+   {
+    "w": "robe",
+    "n": 78
+   },
+   {
+    "w": "rickshaw",
+    "n": 16
+   },
+   {
+    "w": "alcove",
+    "n": 9
+   }
+  ],
+  "words_to_know": [
+   {
+    "w": "geisha",
+    "n": 472
+   },
+   {
+    "w": "kimono",
+    "n": 243
+   },
+   {
+    "w": "teahouse",
+    "n": 101
+   },
+   {
+    "w": "danna",
+    "n": 88
+   },
+   {
+    "w": "maids",
+    "n": 84
+   },
+   {
+    "w": "knelt",
+    "n": 45
+   },
+   {
+    "w": "entryway",
+    "n": 38
+   },
+   {
+    "w": "tatami",
+    "n": 36
+   },
+   {
+    "w": "futon",
+    "n": 32
+   },
+   {
+    "w": "handkerchief",
+    "n": 31
+   },
+   {
+    "w": "walkway",
+    "n": 27
+   },
+   {
+    "w": "tipsy",
+    "n": 20
+   },
+   {
+    "w": "peering",
+    "n": 20
+   },
+   {
+    "w": "puzzled",
+    "n": 17
+   },
+   {
+    "w": "brooch",
+    "n": 17
+   },
+   {
+    "w": "rickshaw",
+    "n": 16
+   },
+   {
+    "w": "peered",
+    "n": 16
+   },
+   {
+    "w": "lacquered",
+    "n": 16
+   },
+   {
+    "w": "gazing",
+    "n": 16
+   },
+   {
+    "w": "trembling",
+    "n": 14
+   },
+   {
+    "w": "glanced",
+    "n": 14
+   },
+   {
+    "w": "alleyway",
+    "n": 14
+   },
+   {
+    "w": "strolling",
+    "n": 13
+   },
+   {
+    "w": "almanac",
+    "n": 13
+   },
+   {
+    "w": "kneel",
+    "n": 12
+   },
+   {
+    "w": "sighed",
+    "n": 10
+   },
+   {
+    "w": "repaid",
+    "n": 10
+   },
+   {
+    "w": "fingertips",
+    "n": 10
+   },
+   {
+    "w": "bowing",
+    "n": 10
+   },
+   {
+    "w": "astonishment",
+    "n": 10
+   }
+  ]
+ },
+ "arc": {
+  "points": [
+   -0.691,
+   -0.783,
+   -0.882,
+   -0.933,
+   -1.004,
+   -1.092,
+   -1.144,
+   -1.173,
+   -1.107,
+   -1.139,
+   -1.11,
+   -1.053,
+   -1.046,
+   -1.037,
+   -1.141,
+   -1.311,
+   -1.499,
+   -1.742,
+   -1.866,
+   -1.988,
+   -2.087,
+   -2.078,
+   -1.971,
+   -1.73,
+   -1.415,
+   -1.04,
+   -0.619,
+   -0.18,
+   0.257,
+   0.656,
+   0.945,
+   1.185,
+   1.386,
+   1.527,
+   1.602,
+   1.632,
+   1.584,
+   1.479,
+   1.401,
+   1.372,
+   1.282,
+   1.153,
+   1.03,
+   0.962,
+   0.861,
+   0.773,
+   0.737,
+   0.687,
+   0.616,
+   0.615,
+   0.666,
+   0.77,
+   0.754,
+   0.785,
+   0.803,
+   0.795,
+   0.813,
+   0.797,
+   0.776,
+   0.722,
+   0.623,
+   0.696,
+   0.768,
+   0.849,
+   0.935,
+   0.954,
+   1.004,
+   0.993,
+   0.942,
+   0.85,
+   0.621,
+   0.356,
+   0.058,
+   -0.203,
+   -0.402,
+   -0.557,
+   -0.68,
+   -0.755,
+   -0.747,
+   -0.697,
+   -0.63,
+   -0.499,
+   -0.405,
+   -0.342,
+   -0.322,
+   -0.344,
+   -0.397,
+   -0.456,
+   -0.49,
+   -0.489,
+   -0.472,
+   -0.385,
+   -0.274,
+   -0.166,
+   0.064,
+   0.382,
+   0.519,
+   0.676,
+   0.846,
+   1.009
+  ],
+  "chapter_marks": [],
+  "method": "VADER word sentiment on each page's word counts (no text), 100 equal slices, smoothed, z-scored"
+ },
+ "cast": {
+  "nodes": [
+   {
+    "id": "Mameha",
+    "mentions": 804,
+    "first_chapter": 2,
+    "by_chapter": [
+     0,
+     11,
+     45,
+     158,
+     184,
+     151,
+     123,
+     45,
+     52,
+     35
+    ]
+   },
+   {
+    "id": "Hatsumomo",
+    "mentions": 614,
+    "first_chapter": 1,
+    "by_chapter": [
+     10,
+     137,
+     82,
+     65,
+     89,
+     84,
+     33,
+     102,
+     7,
+     5
+    ]
+   },
+   {
+    "id": "Nobu",
+    "mentions": 560,
+    "first_chapter": 5,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     0,
+     89,
+     59,
+     71,
+     93,
+     154,
+     94
+    ]
+   },
+   {
+    "id": "Chairman",
+    "mentions": 373,
+    "first_chapter": 3,
+    "by_chapter": [
+     0,
+     0,
+     19,
+     6,
+     59,
+     36,
+     21,
+     21,
+     82,
+     129
+    ]
+   },
+   {
+    "id": "Gion",
+    "mentions": 308,
+    "first_chapter": 1,
+    "by_chapter": [
+     5,
+     21,
+     36,
+     41,
+     36,
+     31,
+     23,
+     42,
+     44,
+     29
+    ]
+   },
+   {
+    "id": "Sayuri",
+    "mentions": 220,
+    "first_chapter": 1,
+    "by_chapter": [
+     21,
+     0,
+     0,
+     7,
+     29,
+     44,
+     43,
+     28,
+     22,
+     26
+    ]
+   },
+   {
+    "id": "Baron",
+    "mentions": 176,
+    "first_chapter": 5,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     0,
+     25,
+     100,
+     45,
+     6,
+     0,
+     0
+    ]
+   },
+   {
+    "id": "Auntie",
+    "mentions": 174,
+    "first_chapter": 1,
+    "by_chapter": [
+     24,
+     38,
+     45,
+     25,
+     7,
+     4,
+     9,
+     5,
+     12,
+     5
+    ]
+   },
+   {
+    "id": "Minister",
+    "mentions": 166,
+    "first_chapter": 5,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     0,
+     1,
+     0,
+     2,
+     0,
+     111,
+     52
+    ]
+   },
+   {
+    "id": "Satsu",
+    "mentions": 132,
+    "first_chapter": 1,
+    "by_chapter": [
+     78,
+     33,
+     13,
+     0,
+     0,
+     1,
+     0,
+     0,
+     6,
+     1
+    ]
+   },
+   {
+    "id": "Tanaka",
+    "mentions": 125,
+    "first_chapter": 1,
+    "by_chapter": [
+     91,
+     5,
+     15,
+     0,
+     9,
+     0,
+     0,
+     0,
+     1,
+     4
+    ]
+   },
+   {
+    "id": "Kyoto",
+    "mentions": 96,
+    "first_chapter": 1,
+    "by_chapter": [
+     13,
+     7,
+     15,
+     4,
+     10,
+     8,
+     5,
+     7,
+     10,
+     17
+    ]
+   }
+  ],
+  "edges": [
+   {
+    "a": "Gion",
+    "b": "Mameha",
+    "w": 107
+   },
+   {
+    "a": "Hatsumomo",
+    "b": "Mameha",
+    "w": 89
+   },
+   {
+    "a": "Chairman",
+    "b": "Nobu",
+    "w": 84
+   },
+   {
+    "a": "Mameha",
+    "b": "Nobu",
+    "w": 83
+   },
+   {
+    "a": "Gion",
+    "b": "Hatsumomo",
+    "w": 75
+   },
+   {
+    "a": "Mameha",
+    "b": "Sayuri",
+    "w": 73
+   },
+   {
+    "a": "Chairman",
+    "b": "Mameha",
+    "w": 70
+   },
+   {
+    "a": "Nobu",
+    "b": "Sayuri",
+    "w": 62
+   },
+   {
+    "a": "Auntie",
+    "b": "Hatsumomo",
+    "w": 52
+   },
+   {
+    "a": "Gion",
+    "b": "Nobu",
+    "w": 50
+   },
+   {
+    "a": "Gion",
+    "b": "Sayuri",
+    "w": 48
+   },
+   {
+    "a": "Chairman",
+    "b": "Sayuri",
+    "w": 45
+   },
+   {
+    "a": "Minister",
+    "b": "Nobu",
+    "w": 42
+   },
+   {
+    "a": "Auntie",
+    "b": "Mameha",
+    "w": 41
+   },
+   {
+    "a": "Chairman",
+    "b": "Gion",
+    "w": 41
+   },
+   {
+    "a": "Auntie",
+    "b": "Gion",
+    "w": 37
+   },
+   {
+    "a": "Gion",
+    "b": "Kyoto",
+    "w": 33
+   },
+   {
+    "a": "Baron",
+    "b": "Mameha",
+    "w": 32
+   },
+   {
+    "a": "Chairman",
+    "b": "Minister",
+    "w": 32
+   },
+   {
+    "a": "Hatsumomo",
+    "b": "Sayuri",
+    "w": 31
+   },
+   {
+    "a": "Kyoto",
+    "b": "Mameha",
+    "w": 28
+   },
+   {
+    "a": "Hatsumomo",
+    "b": "Nobu",
+    "w": 26
+   },
+   {
+    "a": "Chairman",
+    "b": "Hatsumomo",
+    "w": 25
+   },
+   {
+    "a": "Mameha",
+    "b": "Minister",
+    "w": 24
+   },
+   {
+    "a": "Satsu",
+    "b": "Tanaka",
+    "w": 21
+   },
+   {
+    "a": "Chairman",
+    "b": "Kyoto",
+    "w": 21
+   },
+   {
+    "a": "Kyoto",
+    "b": "Nobu",
+    "w": 19
+   },
+   {
+    "a": "Minister",
+    "b": "Sayuri",
+    "w": 19
+   },
+   {
+    "a": "Baron",
+    "b": "Nobu",
+    "w": 18
+   },
+   {
+    "a": "Kyoto",
+    "b": "Sayuri",
+    "w": 17
+   },
+   {
+    "a": "Gion",
+    "b": "Satsu",
+    "w": 17
+   },
+   {
+    "a": "Hatsumomo",
+    "b": "Kyoto",
+    "w": 17
+   },
+   {
+    "a": "Auntie",
+    "b": "Kyoto",
+    "w": 17
+   },
+   {
+    "a": "Hatsumomo",
+    "b": "Satsu",
+    "w": 16
+   },
+   {
+    "a": "Auntie",
+    "b": "Satsu",
+    "w": 15
+   },
+   {
+    "a": "Baron",
+    "b": "Chairman",
+    "w": 15
+   },
+   {
+    "a": "Auntie",
+    "b": "Nobu",
+    "w": 15
+   },
+   {
+    "a": "Auntie",
+    "b": "Chairman",
+    "w": 14
+   },
+   {
+    "a": "Gion",
+    "b": "Minister",
+    "w": 14
+   },
+   {
+    "a": "Baron",
+    "b": "Sayuri",
+    "w": 14
+   },
+   {
+    "a": "Kyoto",
+    "b": "Satsu",
+    "w": 13
+   },
+   {
+    "a": "Baron",
+    "b": "Kyoto",
+    "w": 11
+   },
+   {
+    "a": "Baron",
+    "b": "Gion",
+    "w": 10
+   },
+   {
+    "a": "Kyoto",
+    "b": "Tanaka",
+    "w": 9
+   },
+   {
+    "a": "Gion",
+    "b": "Tanaka",
+    "w": 9
+   },
+   {
+    "a": "Auntie",
+    "b": "Sayuri",
+    "w": 9
+   },
+   {
+    "a": "Hatsumomo",
+    "b": "Tanaka",
+    "w": 7
+   },
+   {
+    "a": "Auntie",
+    "b": "Tanaka",
+    "w": 6
+   },
+   {
+    "a": "Mameha",
+    "b": "Satsu",
+    "w": 6
+   },
+   {
+    "a": "Chairman",
+    "b": "Tanaka",
+    "w": 6
+   },
+   {
+    "a": "Mameha",
+    "b": "Tanaka",
+    "w": 6
+   },
+   {
+    "a": "Baron",
+    "b": "Hatsumomo",
+    "w": 5
+   },
+   {
+    "a": "Hatsumomo",
+    "b": "Minister",
+    "w": 5
+   },
+   {
+    "a": "Kyoto",
+    "b": "Minister",
+    "w": 4
+   },
+   {
+    "a": "Nobu",
+    "b": "Tanaka",
+    "w": 4
+   },
+   {
+    "a": "Auntie",
+    "b": "Baron",
+    "w": 4
+   },
+   {
+    "a": "Chairman",
+    "b": "Satsu",
+    "w": 4
+   },
+   {
+    "a": "Auntie",
+    "b": "Minister",
+    "w": 4
+   },
+   {
+    "a": "Sayuri",
+    "b": "Tanaka",
+    "w": 3
+   }
+  ],
+  "slices": 10,
+  "method": "The most-named proper nouns in HathiTrust's per-page word counts (can include places). Two are linked when named on the same page 3+ times. Columns are tenths of the book."
+ }
+}

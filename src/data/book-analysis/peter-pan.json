@@ -6,6 +6,8 @@
   "title": "Peter Pan",
   "url": "https://www.gutenberg.org/ebooks/16"
  },
+ "method": "full-text",
+ "auto": false,
  "role": "anchor",
  "label": "Peter Pan",
  "words": 47519,
@@ -31,7 +33,7 @@
   0.0168
  ],
  "dialogue_share": 0.207,
- "generated": "2026-12-09",
+ "generated": "2026-12-10",
  "vocabulary": {
   "unique_words": 4884,
   "ttr_1000": 0.4,

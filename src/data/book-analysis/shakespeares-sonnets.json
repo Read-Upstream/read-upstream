@@ -1,0 +1,395 @@
+{
+ "slug": "shakespeares-sonnets",
+ "source": {
+  "name": "Project Gutenberg",
+  "id": 1041,
+  "title": "Shakespeare's Sonnets",
+  "url": "https://www.gutenberg.org/ebooks/1041"
+ },
+ "method": "full-text",
+ "auto": true,
+ "role": "page",
+ "label": null,
+ "words": 17762,
+ "sentences": 488,
+ "hours_silent": 1.2,
+ "hours_aloud": 2.0,
+ "difficulty": {
+  "fk_grade": 13.3,
+  "words_per_sentence": 36.4,
+  "median_sentence": 32.0,
+  "long_sentence_share": 0.283,
+  "syllables_per_word": 1.24
+ },
+ "sentence_hist": [
+  0.0061,
+  0.0389,
+  0.0369,
+  0.2623,
+  0.0205,
+  0.0594,
+  0.2971,
+  0.0738,
+  0.2049
+ ],
+ "dialogue_share": 0.0,
+ "generated": "2026-12-10",
+ "vocabulary": {
+  "unique_words": 3352,
+  "ttr_1000": 0.461,
+  "rare_share": 0.0482,
+  "distinctive": [
+   {
+    "w": "mayst",
+    "n": 12
+   },
+   {
+    "w": "beauteous",
+    "n": 9
+   },
+   {
+    "w": "doth",
+    "n": 88
+   },
+   {
+    "w": "dost",
+    "n": 29
+   },
+   {
+    "w": "thyself",
+    "n": 21
+   },
+   {
+    "w": "thine",
+    "n": 44
+   },
+   {
+    "w": "thou",
+    "n": 235
+   },
+   {
+    "w": "thee",
+    "n": 162
+   },
+   {
+    "w": "hast",
+    "n": 17
+   },
+   {
+    "w": "hath",
+    "n": 43
+   },
+   {
+    "w": "wilt",
+    "n": 14
+   },
+   {
+    "w": "thence",
+    "n": 8
+   },
+   {
+    "w": "shalt",
+    "n": 11
+   },
+   {
+    "w": "brow",
+    "n": 8
+   },
+   {
+    "w": "faults",
+    "n": 8
+   },
+   {
+    "w": "deeds",
+    "n": 10
+   },
+   {
+    "w": "disgrace",
+    "n": 8
+   },
+   {
+    "w": "praise",
+    "n": 28
+   },
+   {
+    "w": "decay",
+    "n": 9
+   },
+   {
+    "w": "mistress",
+    "n": 9
+   },
+   {
+    "w": "verse",
+    "n": 15
+   },
+   {
+    "w": "gentle",
+    "n": 14
+   },
+   {
+    "w": "pity",
+    "n": 9
+   },
+   {
+    "w": "beauty",
+    "n": 52
+   }
+  ],
+  "words_to_know": [
+   {
+    "w": "thyself",
+    "n": 21
+   },
+   {
+    "w": "beauteous",
+    "n": 9
+   },
+   {
+    "w": "thence",
+    "n": 8
+   },
+   {
+    "w": "canst",
+    "n": 7
+   },
+   {
+    "w": "gainst",
+    "n": 6
+   },
+   {
+    "w": "graces",
+    "n": 5
+   },
+   {
+    "w": "fairest",
+    "n": 5
+   },
+   {
+    "w": "chide",
+    "n": 5
+   },
+   {
+    "w": "canker",
+    "n": 5
+   },
+   {
+    "w": "wherefore",
+    "n": 4
+   },
+   {
+    "w": "scythe",
+    "n": 4
+   },
+   {
+    "w": "rehearse",
+    "n": 4
+   },
+   {
+    "w": "pluck",
+    "n": 4
+   },
+   {
+    "w": "oaths",
+    "n": 4
+   },
+   {
+    "w": "methinks",
+    "n": 4
+   },
+   {
+    "w": "groan",
+    "n": 4
+   },
+   {
+    "w": "contented",
+    "n": 4
+   },
+   {
+    "w": "wouldst",
+    "n": 3
+   },
+   {
+    "w": "whence",
+    "n": 3
+   },
+   {
+    "w": "virtuous",
+    "n": 3
+   },
+   {
+    "w": "unkind",
+    "n": 3
+   },
+   {
+    "w": "thrice",
+    "n": 3
+   },
+   {
+    "w": "thorns",
+    "n": 3
+   },
+   {
+    "w": "posterity",
+    "n": 3
+   },
+   {
+    "w": "outlive",
+    "n": 3
+   },
+   {
+    "w": "odour",
+    "n": 3
+   },
+   {
+    "w": "nought",
+    "n": 3
+   },
+   {
+    "w": "frown",
+    "n": 3
+   },
+   {
+    "w": "flattery",
+    "n": 3
+   },
+   {
+    "w": "flatter",
+    "n": 3
+   }
+  ]
+ },
+ "chapters": [
+  {
+   "n": 1,
+   "label": "Whole book",
+   "title": null,
+   "words": 17762,
+   "aloud_min": 118,
+   "silent_min": 71
+  }
+ ],
+ "first_line": "From fairest creatures we desire increase, That thereby beauty’s rose might never die, But as the riper should by time decease, His tender heir might bear his memory: But thou, contracted to thine own bright eyes, Feed’st thy light’s flame with self-substantial fuel, Making a famine where abundance lies, Thyself thy foe, to thy sweet self too cruel: Thou that art now the world’s fresh ornament, And only herald to…",
+ "arc": {
+  "points": [
+   -0.247,
+   -0.096,
+   -0.005,
+   0.113,
+   0.212,
+   0.291,
+   0.677,
+   0.968,
+   1.16,
+   1.315,
+   1.383,
+   1.492,
+   1.529,
+   1.567,
+   1.515,
+   1.416,
+   1.365,
+   1.235,
+   1.217,
+   1.327,
+   1.312,
+   1.306,
+   1.337,
+   1.572,
+   1.605,
+   1.622,
+   1.734,
+   1.671,
+   1.506,
+   1.465,
+   1.432,
+   1.235,
+   0.914,
+   0.776,
+   0.583,
+   0.313,
+   0.213,
+   0.064,
+   -0.072,
+   -0.233,
+   -0.258,
+   -0.359,
+   -0.469,
+   -0.523,
+   -0.492,
+   -0.606,
+   -0.558,
+   -0.538,
+   -0.46,
+   -0.48,
+   -0.431,
+   -0.438,
+   -0.383,
+   -0.354,
+   -0.259,
+   -0.334,
+   -0.452,
+   -0.609,
+   -0.582,
+   -0.553,
+   -0.455,
+   -0.465,
+   -0.415,
+   -0.336,
+   -0.189,
+   0.026,
+   0.254,
+   0.389,
+   0.479,
+   0.391,
+   0.322,
+   0.1,
+   -0.206,
+   -0.516,
+   -0.916,
+   -1.32,
+   -1.686,
+   -1.938,
+   -2.007,
+   -2.011,
+   -1.885,
+   -1.639,
+   -1.396,
+   -1.011,
+   -0.6,
+   -0.348,
+   -0.275,
+   -0.255,
+   -0.3,
+   -0.359,
+   -0.476,
+   -0.583,
+   -0.865,
+   -1.2,
+   -1.354,
+   -1.279,
+   -1.301,
+   -1.298,
+   -1.333,
+   -1.396
+  ],
+  "chapter_marks": [
+   0.0
+  ],
+  "method": "VADER sentence sentiment, 100 equal slices, smoothed, z-scored"
+ },
+ "cast": {
+  "nodes": [
+   {
+    "id": "Muse",
+    "mentions": 16,
+    "first_chapter": 1,
+    "by_chapter": [
+     16
+    ]
+   }
+  ],
+  "edges": [],
+  "method": "Name mentions; two characters are linked when named in the same paragraph (2+ times). Names found automatically: the most-named capitalised words, which can include places."
+ }
+}

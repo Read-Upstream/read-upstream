@@ -1,0 +1,826 @@
+{
+ "slug": "ella-enchanted",
+ "source": {
+  "name": "HathiTrust",
+  "id": "mdp.39015040032487",
+  "title": "Ella enchanted /",
+  "url": "https://babel.hathitrust.org/cgi/pt?id=mdp.39015040032487",
+  "edition": "1997"
+ },
+ "method": "word-counts",
+ "auto": true,
+ "role": "page",
+ "label": null,
+ "words": 54760,
+ "sentences": 6375,
+ "pages": 247,
+ "hours_silent": 3.7,
+ "hours_aloud": 6.1,
+ "difficulty": {
+  "fk_grade": 3.1,
+  "words_per_sentence": 8.6,
+  "median_sentence": null,
+  "long_sentence_share": null,
+  "syllables_per_word": 1.3
+ },
+ "dialogue_share": null,
+ "generated": "2026-12-10",
+ "vocabulary": {
+  "unique_words": 5740,
+  "ttr_1000": 0.424,
+  "rare_share": 0.0336,
+  "distinctive": [
+   {
+    "w": "curtsied",
+    "n": 15
+   },
+   {
+    "w": "carpetbag",
+    "n": 10
+   },
+   {
+    "w": "ogres",
+    "n": 70
+   },
+   {
+    "w": "scullery",
+    "n": 10
+   },
+   {
+    "w": "coachman",
+    "n": 13
+   },
+   {
+    "w": "gnomes",
+    "n": 16
+   },
+   {
+    "w": "ogre",
+    "n": 29
+   },
+   {
+    "w": "centaur",
+    "n": 13
+   },
+   {
+    "w": "godmother",
+    "n": 13
+   },
+   {
+    "w": "obedient",
+    "n": 23
+   },
+   {
+    "w": "elves",
+    "n": 33
+   },
+   {
+    "w": "lass",
+    "n": 14
+   },
+   {
+    "w": "nodded",
+    "n": 22
+   },
+   {
+    "w": "fairies",
+    "n": 17
+   },
+   {
+    "w": "stair",
+    "n": 13
+   },
+   {
+    "w": "bowed",
+    "n": 15
+   },
+   {
+    "w": "fairy",
+    "n": 84
+   },
+   {
+    "w": "stared",
+    "n": 23
+   },
+   {
+    "w": "gown",
+    "n": 32
+   },
+   {
+    "w": "gnome",
+    "n": 9
+   },
+   {
+    "w": "slippers",
+    "n": 12
+   },
+   {
+    "w": "obedience",
+    "n": 15
+   },
+   {
+    "w": "frowned",
+    "n": 8
+   },
+   {
+    "w": "apron",
+    "n": 10
+   }
+  ],
+  "words_to_know": [
+   {
+    "w": "ogres",
+    "n": 70
+   },
+   {
+    "w": "obedient",
+    "n": 23
+   },
+   {
+    "w": "gnomes",
+    "n": 16
+   },
+   {
+    "w": "stair",
+    "n": 13
+   },
+   {
+    "w": "godmother",
+    "n": 13
+   },
+   {
+    "w": "coachman",
+    "n": 13
+   },
+   {
+    "w": "centaur",
+    "n": 13
+   },
+   {
+    "w": "scullery",
+    "n": 10
+   },
+   {
+    "w": "gnome",
+    "n": 9
+   },
+   {
+    "w": "frowned",
+    "n": 8
+   },
+   {
+    "w": "slipper",
+    "n": 7
+   },
+   {
+    "w": "napkin",
+    "n": 7
+   },
+   {
+    "w": "menagerie",
+    "n": 7
+   },
+   {
+    "w": "hurried",
+    "n": 7
+   },
+   {
+    "w": "chuckled",
+    "n": 7
+   },
+   {
+    "w": "wench",
+    "n": 6
+   },
+   {
+    "w": "tiara",
+    "n": 6
+   },
+   {
+    "w": "shoemaker",
+    "n": 6
+   },
+   {
+    "w": "patted",
+    "n": 6
+   },
+   {
+    "w": "mistresses",
+    "n": 6
+   },
+   {
+    "w": "grinned",
+    "n": 6
+   },
+   {
+    "w": "elvish",
+    "n": 6
+   },
+   {
+    "w": "sighed",
+    "n": 5
+   },
+   {
+    "w": "quail",
+    "n": 5
+   },
+   {
+    "w": "porridge",
+    "n": 5
+   },
+   {
+    "w": "obeying",
+    "n": 5
+   },
+   {
+    "w": "mutton",
+    "n": 5
+   },
+   {
+    "w": "manservant",
+    "n": 5
+   },
+   {
+    "w": "maidens",
+    "n": 5
+   },
+   {
+    "w": "gowns",
+    "n": 5
+   }
+  ]
+ },
+ "arc": {
+  "points": [
+   -2.132,
+   -2.052,
+   -2.002,
+   -2.006,
+   -1.96,
+   -1.818,
+   -1.764,
+   -1.632,
+   -1.521,
+   -1.382,
+   -1.236,
+   -1.074,
+   -0.808,
+   -0.659,
+   -0.602,
+   -0.427,
+   -0.35,
+   -0.331,
+   -0.416,
+   -0.534,
+   -0.609,
+   -0.777,
+   -0.866,
+   -0.895,
+   -0.982,
+   -1.034,
+   -1.064,
+   -1.043,
+   -0.954,
+   -0.939,
+   -0.79,
+   -0.61,
+   -0.458,
+   -0.371,
+   -0.22,
+   -0.099,
+   0.016,
+   0.054,
+   0.099,
+   -0.011,
+   -0.221,
+   -0.353,
+   -0.274,
+   -0.261,
+   -0.196,
+   -0.051,
+   0.231,
+   0.574,
+   0.918,
+   1.276,
+   1.589,
+   1.708,
+   1.837,
+   1.926,
+   1.906,
+   1.688,
+   1.436,
+   1.259,
+   1.088,
+   0.847,
+   0.638,
+   0.461,
+   0.28,
+   0.139,
+   0.122,
+   0.074,
+   -0.013,
+   0.042,
+   0.106,
+   0.219,
+   0.187,
+   0.17,
+   0.126,
+   0.063,
+   -0.042,
+   -0.125,
+   -0.333,
+   -0.401,
+   -0.516,
+   -0.41,
+   -0.236,
+   -0.013,
+   0.182,
+   0.474,
+   0.814,
+   1.138,
+   1.335,
+   1.495,
+   1.513,
+   1.416,
+   1.286,
+   1.267,
+   1.223,
+   1.046,
+   0.959,
+   0.901,
+   0.866,
+   0.867,
+   0.945,
+   1.069
+  ],
+  "chapter_marks": [],
+  "method": "VADER word sentiment on each page's word counts (no text), 100 equal slices, smoothed, z-scored"
+ },
+ "cast": {
+  "nodes": [
+   {
+    "id": "Char",
+    "mentions": 210,
+    "first_chapter": 1,
+    "by_chapter": [
+     8,
+     21,
+     5,
+     5,
+     35,
+     1,
+     27,
+     25,
+     35,
+     48
+    ]
+   },
+   {
+    "id": "Mandy",
+    "mentions": 194,
+    "first_chapter": 1,
+    "by_chapter": [
+     44,
+     23,
+     12,
+     4,
+     0,
+     24,
+     9,
+     27,
+     40,
+     11
+    ]
+   },
+   {
+    "id": "Hattie",
+    "mentions": 164,
+    "first_chapter": 1,
+    "by_chapter": [
+     13,
+     1,
+     42,
+     22,
+     5,
+     2,
+     22,
+     12,
+     17,
+     28
+    ]
+   },
+   {
+    "id": "Ella",
+    "mentions": 124,
+    "first_chapter": 1,
+    "by_chapter": [
+     14,
+     8,
+     25,
+     5,
+     10,
+     9,
+     15,
+     10,
+     13,
+     15
+    ]
+   },
+   {
+    "id": "Lucinda",
+    "mentions": 101,
+    "first_chapter": 1,
+    "by_chapter": [
+     11,
+     7,
+     1,
+     4,
+     2,
+     22,
+     13,
+     5,
+     27,
+     9
+    ]
+   },
+   {
+    "id": "Olive",
+    "mentions": 96,
+    "first_chapter": 1,
+    "by_chapter": [
+     14,
+     1,
+     33,
+     2,
+     3,
+     0,
+     15,
+     10,
+     7,
+     11
+    ]
+   },
+   {
+    "id": "Olga",
+    "mentions": 95,
+    "first_chapter": 1,
+    "by_chapter": [
+     5,
+     3,
+     4,
+     6,
+     0,
+     2,
+     35,
+     21,
+     13,
+     6
+    ]
+   },
+   {
+    "id": "Mum",
+    "mentions": 69,
+    "first_chapter": 7,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     32,
+     20,
+     12,
+     5
+    ]
+   },
+   {
+    "id": "Frell",
+    "mentions": 37,
+    "first_chapter": 1,
+    "by_chapter": [
+     4,
+     0,
+     5,
+     4,
+     6,
+     1,
+     2,
+     6,
+     5,
+     4
+    ]
+   },
+   {
+    "id": "Areida",
+    "mentions": 32,
+    "first_chapter": 3,
+    "by_chapter": [
+     0,
+     0,
+     11,
+     15,
+     0,
+     0,
+     1,
+     1,
+     3,
+     1
+    ]
+   },
+   {
+    "id": "Stephan",
+    "mentions": 27,
+    "first_chapter": 5,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     0,
+     23,
+     1,
+     1,
+     0,
+     0,
+     2
+    ]
+   },
+   {
+    "id": "Eleanor",
+    "mentions": 22,
+    "first_chapter": 1,
+    "by_chapter": [
+     8,
+     6,
+     2,
+     1,
+     0,
+     4,
+     0,
+     0,
+     0,
+     1
+    ]
+   }
+  ],
+  "edges": [
+   {
+    "a": "Hattie",
+    "b": "Olive",
+    "w": 48
+   },
+   {
+    "a": "Char",
+    "b": "Hattie",
+    "w": 40
+   },
+   {
+    "a": "Ella",
+    "b": "Mandy",
+    "w": 39
+   },
+   {
+    "a": "Ella",
+    "b": "Hattie",
+    "w": 38
+   },
+   {
+    "a": "Hattie",
+    "b": "Olga",
+    "w": 37
+   },
+   {
+    "a": "Mum",
+    "b": "Olga",
+    "w": 35
+   },
+   {
+    "a": "Char",
+    "b": "Mandy",
+    "w": 33
+   },
+   {
+    "a": "Hattie",
+    "b": "Mandy",
+    "w": 33
+   },
+   {
+    "a": "Char",
+    "b": "Ella",
+    "w": 32
+   },
+   {
+    "a": "Lucinda",
+    "b": "Mandy",
+    "w": 31
+   },
+   {
+    "a": "Olga",
+    "b": "Olive",
+    "w": 31
+   },
+   {
+    "a": "Char",
+    "b": "Olga",
+    "w": 29
+   },
+   {
+    "a": "Hattie",
+    "b": "Mum",
+    "w": 29
+   },
+   {
+    "a": "Ella",
+    "b": "Olive",
+    "w": 27
+   },
+   {
+    "a": "Mandy",
+    "b": "Olga",
+    "w": 25
+   },
+   {
+    "a": "Mum",
+    "b": "Olive",
+    "w": 25
+   },
+   {
+    "a": "Char",
+    "b": "Mum",
+    "w": 24
+   },
+   {
+    "a": "Mandy",
+    "b": "Olive",
+    "w": 22
+   },
+   {
+    "a": "Char",
+    "b": "Lucinda",
+    "w": 22
+   },
+   {
+    "a": "Char",
+    "b": "Olive",
+    "w": 21
+   },
+   {
+    "a": "Char",
+    "b": "Frell",
+    "w": 20
+   },
+   {
+    "a": "Ella",
+    "b": "Olga",
+    "w": 20
+   },
+   {
+    "a": "Mandy",
+    "b": "Mum",
+    "w": 19
+   },
+   {
+    "a": "Ella",
+    "b": "Mum",
+    "w": 15
+   },
+   {
+    "a": "Ella",
+    "b": "Lucinda",
+    "w": 14
+   },
+   {
+    "a": "Hattie",
+    "b": "Lucinda",
+    "w": 14
+   },
+   {
+    "a": "Frell",
+    "b": "Hattie",
+    "w": 13
+   },
+   {
+    "a": "Lucinda",
+    "b": "Olga",
+    "w": 13
+   },
+   {
+    "a": "Lucinda",
+    "b": "Olive",
+    "w": 12
+   },
+   {
+    "a": "Lucinda",
+    "b": "Mum",
+    "w": 12
+   },
+   {
+    "a": "Eleanor",
+    "b": "Mandy",
+    "w": 11
+   },
+   {
+    "a": "Ella",
+    "b": "Frell",
+    "w": 9
+   },
+   {
+    "a": "Eleanor",
+    "b": "Ella",
+    "w": 9
+   },
+   {
+    "a": "Areida",
+    "b": "Ella",
+    "w": 9
+   },
+   {
+    "a": "Char",
+    "b": "Stephan",
+    "w": 9
+   },
+   {
+    "a": "Frell",
+    "b": "Mandy",
+    "w": 8
+   },
+   {
+    "a": "Areida",
+    "b": "Hattie",
+    "w": 8
+   },
+   {
+    "a": "Areida",
+    "b": "Char",
+    "w": 7
+   },
+   {
+    "a": "Areida",
+    "b": "Mandy",
+    "w": 6
+   },
+   {
+    "a": "Ella",
+    "b": "Stephan",
+    "w": 6
+   },
+   {
+    "a": "Frell",
+    "b": "Lucinda",
+    "w": 5
+   },
+   {
+    "a": "Char",
+    "b": "Eleanor",
+    "w": 5
+   },
+   {
+    "a": "Eleanor",
+    "b": "Hattie",
+    "w": 5
+   },
+   {
+    "a": "Eleanor",
+    "b": "Olga",
+    "w": 5
+   },
+   {
+    "a": "Frell",
+    "b": "Stephan",
+    "w": 5
+   },
+   {
+    "a": "Eleanor",
+    "b": "Olive",
+    "w": 4
+   },
+   {
+    "a": "Areida",
+    "b": "Frell",
+    "w": 4
+   },
+   {
+    "a": "Lucinda",
+    "b": "Stephan",
+    "w": 3
+   },
+   {
+    "a": "Frell",
+    "b": "Olga",
+    "w": 3
+   },
+   {
+    "a": "Frell",
+    "b": "Mum",
+    "w": 3
+   },
+   {
+    "a": "Hattie",
+    "b": "Stephan",
+    "w": 3
+   }
+  ],
+  "slices": 10,
+  "method": "The most-named proper nouns in HathiTrust's per-page word counts (can include places). Two are linked when named on the same page 3+ times. Columns are tenths of the book."
+ }
+}

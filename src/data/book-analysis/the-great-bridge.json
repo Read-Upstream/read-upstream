@@ -1,0 +1,901 @@
+{
+ "slug": "the-great-bridge",
+ "source": {
+  "name": "HathiTrust",
+  "id": "mdp.39015009788210",
+  "title": "The Great Bridge /",
+  "url": "https://babel.hathitrust.org/cgi/pt?id=mdp.39015009788210",
+  "edition": "1972"
+ },
+ "method": "word-counts",
+ "auto": true,
+ "role": "page",
+ "label": null,
+ "words": 233756,
+ "sentences": 10905,
+ "pages": 631,
+ "hours_silent": 15.6,
+ "hours_aloud": 26.0,
+ "difficulty": {
+  "fk_grade": 9.9,
+  "words_per_sentence": 21.4,
+  "median_sentence": null,
+  "long_sentence_share": null,
+  "syllables_per_word": 1.46
+ },
+ "dialogue_share": null,
+ "generated": "2026-12-10",
+ "vocabulary": {
+  "unique_words": 13398,
+  "ttr_1000": 0.434,
+  "rare_share": 0.0351,
+  "distinctive": [
+   {
+    "w": "caisson",
+    "n": 459
+   },
+   {
+    "w": "caissons",
+    "n": 58
+   },
+   {
+    "w": "housetops",
+    "n": 8
+   },
+   {
+    "w": "anchorages",
+    "n": 27
+   },
+   {
+    "w": "derricks",
+    "n": 22
+   },
+   {
+    "w": "footbridge",
+    "n": 50
+   },
+   {
+    "w": "ferrule",
+    "n": 9
+   },
+   {
+    "w": "scow",
+    "n": 8
+   },
+   {
+    "w": "suspenders",
+    "n": 28
+   },
+   {
+    "w": "planking",
+    "n": 14
+   },
+   {
+    "w": "anchorage",
+    "n": 109
+   },
+   {
+    "w": "hoisting",
+    "n": 19
+   },
+   {
+    "w": "clamshell",
+    "n": 8
+   },
+   {
+    "w": "cradles",
+    "n": 11
+   },
+   {
+    "w": "superstructure",
+    "n": 27
+   },
+   {
+    "w": "pulleys",
+    "n": 14
+   },
+   {
+    "w": "riverbed",
+    "n": 13
+   },
+   {
+    "w": "stonework",
+    "n": 11
+   },
+   {
+    "w": "bridge",
+    "n": 1878
+   },
+   {
+    "w": "shafts",
+    "n": 60
+   },
+   {
+    "w": "workmen",
+    "n": 22
+   },
+   {
+    "w": "wharves",
+    "n": 9
+   },
+   {
+    "w": "boulders",
+    "n": 37
+   },
+   {
+    "w": "bends",
+    "n": 53
+   }
+  ],
+  "words_to_know": [
+   {
+    "w": "caisson",
+    "n": 459
+   },
+   {
+    "w": "shafts",
+    "n": 60
+   },
+   {
+    "w": "caissons",
+    "n": 58
+   },
+   {
+    "w": "footbridge",
+    "n": 50
+   },
+   {
+    "w": "boulders",
+    "n": 37
+   },
+   {
+    "w": "promenade",
+    "n": 35
+   },
+   {
+    "w": "suspenders",
+    "n": 28
+   },
+   {
+    "w": "pneumatic",
+    "n": 28
+   },
+   {
+    "w": "superstructure",
+    "n": 27
+   },
+   {
+    "w": "anchorages",
+    "n": 27
+   },
+   {
+    "w": "ferries",
+    "n": 26
+   },
+   {
+    "w": "crucible",
+    "n": 25
+   },
+   {
+    "w": "truss",
+    "n": 23
+   },
+   {
+    "w": "workmen",
+    "n": 22
+   },
+   {
+    "w": "derricks",
+    "n": 22
+   },
+   {
+    "w": "stockholders",
+    "n": 21
+   },
+   {
+    "w": "hoisting",
+    "n": 19
+   },
+   {
+    "w": "doubtless",
+    "n": 19
+   },
+   {
+    "w": "aqueduct",
+    "n": 18
+   },
+   {
+    "w": "scrapbook",
+    "n": 17
+   },
+   {
+    "w": "timbers",
+    "n": 16
+   },
+   {
+    "w": "undated",
+    "n": 14
+   },
+   {
+    "w": "stairway",
+    "n": 14
+   },
+   {
+    "w": "pulleys",
+    "n": 14
+   },
+   {
+    "w": "planking",
+    "n": 14
+   },
+   {
+    "w": "bedrock",
+    "n": 14
+   },
+   {
+    "w": "riverbed",
+    "n": 13
+   },
+   {
+    "w": "innumerable",
+    "n": 13
+   },
+   {
+    "w": "dredging",
+    "n": 12
+   },
+   {
+    "w": "compressors",
+    "n": 12
+   }
+  ]
+ },
+ "arc": {
+  "points": [
+   1.636,
+   1.567,
+   1.504,
+   1.439,
+   1.381,
+   1.239,
+   1.109,
+   1.019,
+   0.98,
+   0.938,
+   0.922,
+   0.922,
+   0.957,
+   0.989,
+   1.068,
+   1.164,
+   1.197,
+   1.156,
+   1.101,
+   1.045,
+   0.989,
+   0.881,
+   0.774,
+   0.619,
+   0.418,
+   0.256,
+   0.131,
+   -0.006,
+   -0.177,
+   -0.402,
+   -0.559,
+   -0.718,
+   -0.851,
+   -0.922,
+   -0.963,
+   -0.979,
+   -0.942,
+   -0.836,
+   -0.662,
+   -0.569,
+   -0.489,
+   -0.415,
+   -0.415,
+   -0.477,
+   -0.541,
+   -0.658,
+   -0.841,
+   -1.049,
+   -1.155,
+   -1.175,
+   -1.127,
+   -0.978,
+   -0.761,
+   -0.561,
+   -0.311,
+   -0.007,
+   0.307,
+   0.539,
+   0.678,
+   0.723,
+   0.699,
+   0.603,
+   0.478,
+   0.337,
+   0.203,
+   0.073,
+   -0.035,
+   -0.094,
+   -0.103,
+   -0.1,
+   -0.045,
+   0.067,
+   0.154,
+   0.185,
+   0.215,
+   0.264,
+   0.301,
+   0.353,
+   0.444,
+   0.537,
+   0.624,
+   0.706,
+   0.819,
+   0.904,
+   0.919,
+   0.854,
+   0.657,
+   0.366,
+   0.041,
+   -0.344,
+   -0.736,
+   -1.15,
+   -1.589,
+   -1.966,
+   -2.233,
+   -2.343,
+   -2.433,
+   -2.525,
+   -2.583,
+   -2.622
+  ],
+  "chapter_marks": [],
+  "method": "VADER word sentiment on each page's word counts (no text), 100 equal slices, smoothed, z-scored"
+ },
+ "cast": {
+  "nodes": [
+   {
+    "id": "Roebling",
+    "mentions": 1396,
+    "first_chapter": 1,
+    "by_chapter": [
+     179,
+     142,
+     141,
+     114,
+     59,
+     116,
+     137,
+     162,
+     113,
+     233
+    ]
+   },
+   {
+    "id": "Brooklyn",
+    "mentions": 1074,
+    "first_chapter": 1,
+    "by_chapter": [
+     74,
+     142,
+     34,
+     49,
+     88,
+     90,
+     73,
+     61,
+     108,
+     355
+    ]
+   },
+   {
+    "id": "York",
+    "mentions": 865,
+    "first_chapter": 1,
+    "by_chapter": [
+     42,
+     67,
+     32,
+     41,
+     46,
+     65,
+     47,
+     53,
+     77,
+     395
+    ]
+   },
+   {
+    "id": "Tweed",
+    "mentions": 345,
+    "first_chapter": 1,
+    "by_chapter": [
+     1,
+     63,
+     81,
+     49,
+     60,
+     5,
+     19,
+     2,
+     4,
+     61
+    ]
+   },
+   {
+    "id": "Kingsley",
+    "mentions": 305,
+    "first_chapter": 1,
+    "by_chapter": [
+     4,
+     38,
+     34,
+     10,
+     104,
+     3,
+     4,
+     46,
+     25,
+     37
+    ]
+   },
+   {
+    "id": "Murphy",
+    "mentions": 277,
+    "first_chapter": 1,
+    "by_chapter": [
+     2,
+     70,
+     24,
+     1,
+     14,
+     12,
+     65,
+     57,
+     14,
+     18
+    ]
+   },
+   {
+    "id": "John",
+    "mentions": 262,
+    "first_chapter": 1,
+    "by_chapter": [
+     28,
+     33,
+     19,
+     8,
+     8,
+     9,
+     14,
+     13,
+     17,
+     113
+    ]
+   },
+   {
+    "id": "Washington",
+    "mentions": 233,
+    "first_chapter": 1,
+    "by_chapter": [
+     34,
+     35,
+     31,
+     9,
+     6,
+     11,
+     11,
+     19,
+     17,
+     60
+    ]
+   },
+   {
+    "id": "Eagle",
+    "mentions": 212,
+    "first_chapter": 1,
+    "by_chapter": [
+     4,
+     19,
+     1,
+     10,
+     12,
+     5,
+     14,
+     10,
+     2,
+     135
+    ]
+   },
+   {
+    "id": "Henry",
+    "mentions": 167,
+    "first_chapter": 1,
+    "by_chapter": [
+     4,
+     29,
+     7,
+     5,
+     8,
+     6,
+     27,
+     25,
+     20,
+     36
+    ]
+   },
+   {
+    "id": "William",
+    "mentions": 152,
+    "first_chapter": 1,
+    "by_chapter": [
+     7,
+     11,
+     10,
+     13,
+     14,
+     6,
+     9,
+     16,
+     19,
+     47
+    ]
+   },
+   {
+    "id": "Hewitt",
+    "mentions": 137,
+    "first_chapter": 1,
+    "by_chapter": [
+     4,
+     1,
+     1,
+     3,
+     22,
+     3,
+     59,
+     2,
+     27,
+     15
+    ]
+   }
+  ],
+  "edges": [
+   {
+    "a": "Brooklyn",
+    "b": "York",
+    "w": 253
+   },
+   {
+    "a": "Brooklyn",
+    "b": "Roebling",
+    "w": 244
+   },
+   {
+    "a": "Roebling",
+    "b": "York",
+    "w": 207
+   },
+   {
+    "a": "John",
+    "b": "Roebling",
+    "w": 140
+   },
+   {
+    "a": "Roebling",
+    "b": "Washington",
+    "w": 138
+   },
+   {
+    "a": "Brooklyn",
+    "b": "John",
+    "w": 100
+   },
+   {
+    "a": "Brooklyn",
+    "b": "Henry",
+    "w": 97
+   },
+   {
+    "a": "Brooklyn",
+    "b": "Murphy",
+    "w": 95
+   },
+   {
+    "a": "Brooklyn",
+    "b": "Washington",
+    "w": 93
+   },
+   {
+    "a": "Henry",
+    "b": "Roebling",
+    "w": 92
+   },
+   {
+    "a": "Brooklyn",
+    "b": "Kingsley",
+    "w": 91
+   },
+   {
+    "a": "Brooklyn",
+    "b": "William",
+    "w": 90
+   },
+   {
+    "a": "Murphy",
+    "b": "Roebling",
+    "w": 89
+   },
+   {
+    "a": "William",
+    "b": "York",
+    "w": 88
+   },
+   {
+    "a": "John",
+    "b": "York",
+    "w": 85
+   },
+   {
+    "a": "Roebling",
+    "b": "William",
+    "w": 82
+   },
+   {
+    "a": "Henry",
+    "b": "York",
+    "w": 80
+   },
+   {
+    "a": "Kingsley",
+    "b": "York",
+    "w": 78
+   },
+   {
+    "a": "Kingsley",
+    "b": "Roebling",
+    "w": 75
+   },
+   {
+    "a": "Brooklyn",
+    "b": "Eagle",
+    "w": 75
+   },
+   {
+    "a": "Henry",
+    "b": "Murphy",
+    "w": 75
+   },
+   {
+    "a": "Murphy",
+    "b": "York",
+    "w": 73
+   },
+   {
+    "a": "Washington",
+    "b": "York",
+    "w": 72
+   },
+   {
+    "a": "John",
+    "b": "Washington",
+    "w": 70
+   },
+   {
+    "a": "Tweed",
+    "b": "York",
+    "w": 69
+   },
+   {
+    "a": "Brooklyn",
+    "b": "Tweed",
+    "w": 65
+   },
+   {
+    "a": "Kingsley",
+    "b": "William",
+    "w": 62
+   },
+   {
+    "a": "Eagle",
+    "b": "York",
+    "w": 61
+   },
+   {
+    "a": "Eagle",
+    "b": "Roebling",
+    "w": 59
+   },
+   {
+    "a": "Kingsley",
+    "b": "Murphy",
+    "w": 57
+   },
+   {
+    "a": "Henry",
+    "b": "William",
+    "w": 47
+   },
+   {
+    "a": "Henry",
+    "b": "Kingsley",
+    "w": 46
+   },
+   {
+    "a": "Roebling",
+    "b": "Tweed",
+    "w": 46
+   },
+   {
+    "a": "Henry",
+    "b": "John",
+    "w": 45
+   },
+   {
+    "a": "Tweed",
+    "b": "William",
+    "w": 44
+   },
+   {
+    "a": "John",
+    "b": "William",
+    "w": 43
+   },
+   {
+    "a": "Kingsley",
+    "b": "Tweed",
+    "w": 43
+   },
+   {
+    "a": "John",
+    "b": "Kingsley",
+    "w": 40
+   },
+   {
+    "a": "Hewitt",
+    "b": "Roebling",
+    "w": 40
+   },
+   {
+    "a": "John",
+    "b": "Murphy",
+    "w": 38
+   },
+   {
+    "a": "Murphy",
+    "b": "William",
+    "w": 38
+   },
+   {
+    "a": "Murphy",
+    "b": "Tweed",
+    "w": 34
+   },
+   {
+    "a": "Henry",
+    "b": "Washington",
+    "w": 33
+   },
+   {
+    "a": "Henry",
+    "b": "Tweed",
+    "w": 33
+   },
+   {
+    "a": "Washington",
+    "b": "William",
+    "w": 31
+   },
+   {
+    "a": "Brooklyn",
+    "b": "Hewitt",
+    "w": 31
+   },
+   {
+    "a": "John",
+    "b": "Tweed",
+    "w": 30
+   },
+   {
+    "a": "Hewitt",
+    "b": "York",
+    "w": 28
+   },
+   {
+    "a": "Eagle",
+    "b": "Kingsley",
+    "w": 26
+   },
+   {
+    "a": "Eagle",
+    "b": "Murphy",
+    "w": 25
+   },
+   {
+    "a": "Eagle",
+    "b": "Henry",
+    "w": 22
+   },
+   {
+    "a": "Eagle",
+    "b": "Washington",
+    "w": 22
+   },
+   {
+    "a": "Hewitt",
+    "b": "Kingsley",
+    "w": 22
+   },
+   {
+    "a": "Henry",
+    "b": "Hewitt",
+    "w": 21
+   },
+   {
+    "a": "Kingsley",
+    "b": "Washington",
+    "w": 20
+   },
+   {
+    "a": "Murphy",
+    "b": "Washington",
+    "w": 20
+   },
+   {
+    "a": "Eagle",
+    "b": "William",
+    "w": 19
+   },
+   {
+    "a": "Hewitt",
+    "b": "William",
+    "w": 19
+   },
+   {
+    "a": "Eagle",
+    "b": "John",
+    "w": 18
+   },
+   {
+    "a": "Hewitt",
+    "b": "Murphy",
+    "w": 18
+   },
+   {
+    "a": "Eagle",
+    "b": "Tweed",
+    "w": 17
+   },
+   {
+    "a": "Tweed",
+    "b": "Washington",
+    "w": 17
+   },
+   {
+    "a": "Hewitt",
+    "b": "Washington",
+    "w": 16
+   },
+   {
+    "a": "Hewitt",
+    "b": "John",
+    "w": 16
+   },
+   {
+    "a": "Hewitt",
+    "b": "Tweed",
+    "w": 13
+   },
+   {
+    "a": "Eagle",
+    "b": "Hewitt",
+    "w": 9
+   }
+  ],
+  "slices": 10,
+  "method": "The most-named proper nouns in HathiTrust's per-page word counts (can include places). Two are linked when named on the same page 3+ times. Columns are tenths of the book."
+ }
+}

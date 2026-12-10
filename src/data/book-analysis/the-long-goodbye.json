@@ -1,0 +1,811 @@
+{
+ "slug": "the-long-goodbye",
+ "source": {
+  "name": "HathiTrust",
+  "id": "iau.31858019993058",
+  "title": "The long goodbye.",
+  "url": "https://babel.hathitrust.org/cgi/pt?id=iau.31858019993058",
+  "edition": "1953"
+ },
+ "method": "word-counts",
+ "auto": true,
+ "role": "page",
+ "label": null,
+ "words": 121705,
+ "sentences": 12856,
+ "pages": 252,
+ "hours_silent": 8.1,
+ "hours_aloud": 13.5,
+ "difficulty": {
+  "fk_grade": 3.0,
+  "words_per_sentence": 9.5,
+  "median_sentence": null,
+  "long_sentence_share": null,
+  "syllables_per_word": 1.26
+ },
+ "dialogue_share": null,
+ "generated": "2026-12-10",
+ "vocabulary": {
+  "unique_words": 7709,
+  "ttr_1000": 0.4,
+  "rare_share": 0.0219,
+  "distinctive": [
+   {
+    "w": "cheapie",
+    "n": 23
+   },
+   {
+    "w": "photostat",
+    "n": 14
+   },
+   {
+    "w": "demerol",
+    "n": 9
+   },
+   {
+    "w": "houseboy",
+    "n": 8
+   },
+   {
+    "w": "gimlet",
+    "n": 15
+   },
+   {
+    "w": "wastebasket",
+    "n": 10
+   },
+   {
+    "w": "contemptuously",
+    "n": 9
+   },
+   {
+    "w": "grinned",
+    "n": 42
+   },
+   {
+    "w": "pigskin",
+    "n": 8
+   },
+   {
+    "w": "speedboat",
+    "n": 14
+   },
+   {
+    "w": "goddam",
+    "n": 20
+   },
+   {
+    "w": "sneered",
+    "n": 9
+   },
+   {
+    "w": "shamus",
+    "n": 8
+   },
+   {
+    "w": "coldly",
+    "n": 16
+   },
+   {
+    "w": "chum",
+    "n": 25
+   },
+   {
+    "w": "leaned",
+    "n": 62
+   },
+   {
+    "w": "jerked",
+    "n": 16
+   },
+   {
+    "w": "frowning",
+    "n": 9
+   },
+   {
+    "w": "nodded",
+    "n": 38
+   },
+   {
+    "w": "handkerchief",
+    "n": 20
+   },
+   {
+    "w": "patted",
+    "n": 8
+   },
+   {
+    "w": "crumpled",
+    "n": 10
+   },
+   {
+    "w": "stared",
+    "n": 44
+   },
+   {
+    "w": "slacks",
+    "n": 8
+   }
+  ],
+  "words_to_know": [
+   {
+    "w": "grinned",
+    "n": 42
+   },
+   {
+    "w": "handkerchief",
+    "n": 20
+   },
+   {
+    "w": "goddam",
+    "n": 20
+   },
+   {
+    "w": "jerked",
+    "n": 16
+   },
+   {
+    "w": "frowned",
+    "n": 16
+   },
+   {
+    "w": "coldly",
+    "n": 16
+   },
+   {
+    "w": "gimlet",
+    "n": 15
+   },
+   {
+    "w": "speedboat",
+    "n": 14
+   },
+   {
+    "w": "straightened",
+    "n": 13
+   },
+   {
+    "w": "glanced",
+    "n": 13
+   },
+   {
+    "w": "typewriter",
+    "n": 12
+   },
+   {
+    "w": "inquest",
+    "n": 12
+   },
+   {
+    "w": "wastebasket",
+    "n": 10
+   },
+   {
+    "w": "crumpled",
+    "n": 10
+   },
+   {
+    "w": "whistling",
+    "n": 9
+   },
+   {
+    "w": "sneered",
+    "n": 9
+   },
+   {
+    "w": "frowning",
+    "n": 9
+   },
+   {
+    "w": "frown",
+    "n": 9
+   },
+   {
+    "w": "faintly",
+    "n": 9
+   },
+   {
+    "w": "cuffs",
+    "n": 9
+   },
+   {
+    "w": "contemptuously",
+    "n": 9
+   },
+   {
+    "w": "slacks",
+    "n": 8
+   },
+   {
+    "w": "shamus",
+    "n": 8
+   },
+   {
+    "w": "redwood",
+    "n": 8
+   },
+   {
+    "w": "puzzled",
+    "n": 8
+   },
+   {
+    "w": "pigskin",
+    "n": 8
+   },
+   {
+    "w": "patted",
+    "n": 8
+   },
+   {
+    "w": "tramp",
+    "n": 7
+   },
+   {
+    "w": "surfboard",
+    "n": 7
+   },
+   {
+    "w": "sipped",
+    "n": 7
+   }
+  ]
+ },
+ "arc": {
+  "points": [
+   1.513,
+   1.339,
+   1.195,
+   1.059,
+   0.886,
+   0.574,
+   0.257,
+   -0.074,
+   -0.218,
+   -0.352,
+   -0.459,
+   -0.504,
+   -0.539,
+   -0.469,
+   -0.342,
+   -0.231,
+   -0.034,
+   0.096,
+   0.231,
+   0.452,
+   0.622,
+   0.775,
+   0.938,
+   1.065,
+   1.208,
+   1.359,
+   1.433,
+   1.486,
+   1.471,
+   1.405,
+   1.388,
+   1.309,
+   1.197,
+   1.052,
+   0.902,
+   0.772,
+   0.623,
+   0.518,
+   0.493,
+   0.497,
+   0.515,
+   0.666,
+   0.788,
+   0.796,
+   0.861,
+   0.895,
+   0.828,
+   0.726,
+   0.539,
+   0.384,
+   0.15,
+   -0.008,
+   -0.075,
+   -0.215,
+   -0.219,
+   -0.153,
+   -0.027,
+   0.099,
+   0.162,
+   0.179,
+   0.18,
+   0.121,
+   0.174,
+   0.149,
+   0.043,
+   -0.145,
+   -0.307,
+   -0.427,
+   -0.438,
+   -0.515,
+   -0.49,
+   -0.611,
+   -0.796,
+   -0.878,
+   -0.975,
+   -1.032,
+   -1.201,
+   -1.48,
+   -1.671,
+   -1.991,
+   -2.228,
+   -2.308,
+   -2.385,
+   -2.385,
+   -2.411,
+   -2.27,
+   -2.054,
+   -1.834,
+   -1.512,
+   -1.105,
+   -0.845,
+   -0.6,
+   -0.357,
+   -0.077,
+   0.152,
+   0.363,
+   0.479,
+   0.584,
+   0.593,
+   0.703
+  ],
+  "chapter_marks": [],
+  "method": "VADER word sentiment on each page's word counts (no text), 100 equal slices, smoothed, z-scored"
+ },
+ "cast": {
+  "nodes": [
+   {
+    "id": "Wade",
+    "mentions": 264,
+    "first_chapter": 3,
+    "by_chapter": [
+     0,
+     0,
+     25,
+     60,
+     38,
+     32,
+     41,
+     38,
+     29,
+     1
+    ]
+   },
+   {
+    "id": "Marlowe",
+    "mentions": 197,
+    "first_chapter": 1,
+    "by_chapter": [
+     15,
+     21,
+     19,
+     30,
+     29,
+     11,
+     20,
+     19,
+     18,
+     15
+    ]
+   },
+   {
+    "id": "Lennox",
+    "mentions": 140,
+    "first_chapter": 1,
+    "by_chapter": [
+     18,
+     44,
+     9,
+     5,
+     9,
+     1,
+     12,
+     6,
+     17,
+     19
+    ]
+   },
+   {
+    "id": "Terry",
+    "mentions": 110,
+    "first_chapter": 1,
+    "by_chapter": [
+     28,
+     18,
+     7,
+     0,
+     19,
+     5,
+     11,
+     5,
+     4,
+     13
+    ]
+   },
+   {
+    "id": "Spencer",
+    "mentions": 108,
+    "first_chapter": 3,
+    "by_chapter": [
+     0,
+     0,
+     24,
+     0,
+     0,
+     0,
+     1,
+     36,
+     47,
+     0
+    ]
+   },
+   {
+    "id": "Loring",
+    "mentions": 94,
+    "first_chapter": 5,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     0,
+     38,
+     20,
+     13,
+     0,
+     15,
+     8
+    ]
+   },
+   {
+    "id": "Roger",
+    "mentions": 93,
+    "first_chapter": 3,
+    "by_chapter": [
+     0,
+     0,
+     13,
+     3,
+     9,
+     12,
+     9,
+     17,
+     30,
+     0
+    ]
+   },
+   {
+    "id": "Ohls",
+    "mentions": 77,
+    "first_chapter": 7,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     20,
+     24,
+     14,
+     19
+    ]
+   },
+   {
+    "id": "Verringer",
+    "mentions": 70,
+    "first_chapter": 4,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     56,
+     5,
+     8,
+     0,
+     0,
+     1,
+     0
+    ]
+   },
+   {
+    "id": "Eileen",
+    "mentions": 69,
+    "first_chapter": 3,
+    "by_chapter": [
+     0,
+     0,
+     4,
+     2,
+     6,
+     17,
+     6,
+     24,
+     10,
+     0
+    ]
+   },
+   {
+    "id": "Potter",
+    "mentions": 52,
+    "first_chapter": 1,
+    "by_chapter": [
+     6,
+     6,
+     2,
+     0,
+     5,
+     0,
+     19,
+     3,
+     5,
+     6
+    ]
+   },
+   {
+    "id": "Earl",
+    "mentions": 51,
+    "first_chapter": 4,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     51,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   }
+  ],
+  "edges": [
+   {
+    "a": "Marlowe",
+    "b": "Wade",
+    "w": 53
+   },
+   {
+    "a": "Roger",
+    "b": "Wade",
+    "w": 41
+   },
+   {
+    "a": "Lennox",
+    "b": "Terry",
+    "w": 40
+   },
+   {
+    "a": "Eileen",
+    "b": "Wade",
+    "w": 38
+   },
+   {
+    "a": "Lennox",
+    "b": "Marlowe",
+    "w": 37
+   },
+   {
+    "a": "Marlowe",
+    "b": "Terry",
+    "w": 32
+   },
+   {
+    "a": "Marlowe",
+    "b": "Roger",
+    "w": 32
+   },
+   {
+    "a": "Eileen",
+    "b": "Roger",
+    "w": 28
+   },
+   {
+    "a": "Marlowe",
+    "b": "Spencer",
+    "w": 26
+   },
+   {
+    "a": "Roger",
+    "b": "Spencer",
+    "w": 26
+   },
+   {
+    "a": "Eileen",
+    "b": "Marlowe",
+    "w": 23
+   },
+   {
+    "a": "Spencer",
+    "b": "Wade",
+    "w": 22
+   },
+   {
+    "a": "Loring",
+    "b": "Wade",
+    "w": 21
+   },
+   {
+    "a": "Eileen",
+    "b": "Spencer",
+    "w": 19
+   },
+   {
+    "a": "Lennox",
+    "b": "Wade",
+    "w": 18
+   },
+   {
+    "a": "Ohls",
+    "b": "Wade",
+    "w": 18
+   },
+   {
+    "a": "Loring",
+    "b": "Marlowe",
+    "w": 17
+   },
+   {
+    "a": "Verringer",
+    "b": "Wade",
+    "w": 15
+   },
+   {
+    "a": "Lennox",
+    "b": "Potter",
+    "w": 14
+   },
+   {
+    "a": "Potter",
+    "b": "Terry",
+    "w": 14
+   },
+   {
+    "a": "Lennox",
+    "b": "Roger",
+    "w": 12
+   },
+   {
+    "a": "Eileen",
+    "b": "Loring",
+    "w": 12
+   },
+   {
+    "a": "Marlowe",
+    "b": "Potter",
+    "w": 11
+   },
+   {
+    "a": "Earl",
+    "b": "Verringer",
+    "w": 11
+   },
+   {
+    "a": "Terry",
+    "b": "Wade",
+    "w": 10
+   },
+   {
+    "a": "Earl",
+    "b": "Wade",
+    "w": 10
+   },
+   {
+    "a": "Marlowe",
+    "b": "Verringer",
+    "w": 10
+   },
+   {
+    "a": "Loring",
+    "b": "Terry",
+    "w": 10
+   },
+   {
+    "a": "Roger",
+    "b": "Terry",
+    "w": 9
+   },
+   {
+    "a": "Loring",
+    "b": "Roger",
+    "w": 9
+   },
+   {
+    "a": "Marlowe",
+    "b": "Ohls",
+    "w": 9
+   },
+   {
+    "a": "Lennox",
+    "b": "Spencer",
+    "w": 8
+   },
+   {
+    "a": "Eileen",
+    "b": "Lennox",
+    "w": 8
+   },
+   {
+    "a": "Lennox",
+    "b": "Ohls",
+    "w": 8
+   },
+   {
+    "a": "Loring",
+    "b": "Potter",
+    "w": 7
+   },
+   {
+    "a": "Lennox",
+    "b": "Loring",
+    "w": 6
+   },
+   {
+    "a": "Ohls",
+    "b": "Spencer",
+    "w": 6
+   },
+   {
+    "a": "Earl",
+    "b": "Marlowe",
+    "w": 5
+   },
+   {
+    "a": "Roger",
+    "b": "Verringer",
+    "w": 5
+   },
+   {
+    "a": "Eileen",
+    "b": "Terry",
+    "w": 5
+   },
+   {
+    "a": "Loring",
+    "b": "Ohls",
+    "w": 5
+   },
+   {
+    "a": "Ohls",
+    "b": "Roger",
+    "w": 5
+   },
+   {
+    "a": "Spencer",
+    "b": "Terry",
+    "w": 4
+   },
+   {
+    "a": "Lennox",
+    "b": "Verringer",
+    "w": 4
+   },
+   {
+    "a": "Eileen",
+    "b": "Ohls",
+    "w": 4
+   },
+   {
+    "a": "Eileen",
+    "b": "Verringer",
+    "w": 3
+   },
+   {
+    "a": "Potter",
+    "b": "Wade",
+    "w": 3
+   },
+   {
+    "a": "Loring",
+    "b": "Spencer",
+    "w": 3
+   }
+  ],
+  "slices": 10,
+  "method": "The most-named proper nouns in HathiTrust's per-page word counts (can include places). Two are linked when named on the same page 3+ times. Columns are tenths of the book."
+ }
+}

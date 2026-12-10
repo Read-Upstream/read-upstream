@@ -1,0 +1,697 @@
+{
+ "slug": "the-call-of-the-wild",
+ "source": {
+  "name": "Project Gutenberg",
+  "id": 215,
+  "title": "The call of the wild",
+  "url": "https://www.gutenberg.org/ebooks/215"
+ },
+ "method": "full-text",
+ "auto": true,
+ "role": "page",
+ "label": null,
+ "words": 32122,
+ "sentences": 1671,
+ "hours_silent": 2.1,
+ "hours_aloud": 3.6,
+ "difficulty": {
+  "fk_grade": 7.3,
+  "words_per_sentence": 19.2,
+  "median_sentence": 17,
+  "long_sentence_share": 0.066,
+  "syllables_per_word": 1.3
+ },
+ "sentence_hist": [
+  0.0975,
+  0.1712,
+  0.167,
+  0.1855,
+  0.1281,
+  0.1011,
+  0.0934,
+  0.0371,
+  0.0192
+ ],
+ "dialogue_share": 0.039,
+ "generated": "2026-12-10",
+ "vocabulary": {
+  "unique_words": 4768,
+  "ttr_1000": 0.436,
+  "rare_share": 0.0484,
+  "distinctive": [
+   {
+    "w": "leks",
+    "n": 28
+   },
+   {
+    "w": "heem",
+    "n": 11
+   },
+   {
+    "w": "sled",
+    "n": 63
+   },
+   {
+    "w": "bristling",
+    "n": 9
+   },
+   {
+    "w": "snarling",
+    "n": 11
+   },
+   {
+    "w": "sprang",
+    "n": 26
+   },
+   {
+    "w": "growled",
+    "n": 8
+   },
+   {
+    "w": "toil",
+    "n": 15
+   },
+   {
+    "w": "huskies",
+    "n": 18
+   },
+   {
+    "w": "husky",
+    "n": 12
+   },
+   {
+    "w": "staggered",
+    "n": 9
+   },
+   {
+    "w": "ration",
+    "n": 8
+   },
+   {
+    "w": "circled",
+    "n": 8
+   },
+   {
+    "w": "lash",
+    "n": 10
+   },
+   {
+    "w": "cunning",
+    "n": 11
+   },
+   {
+    "w": "fang",
+    "n": 8
+   },
+   {
+    "w": "fore",
+    "n": 12
+   },
+   {
+    "w": "traces",
+    "n": 28
+   },
+   {
+    "w": "harness",
+    "n": 15
+   },
+   {
+    "w": "saloon",
+    "n": 8
+   },
+   {
+    "w": "swung",
+    "n": 8
+   },
+   {
+    "w": "crate",
+    "n": 8
+   },
+   {
+    "w": "moose",
+    "n": 10
+   },
+   {
+    "w": "mates",
+    "n": 22
+   }
+  ],
+  "words_to_know": [
+   {
+    "w": "sprang",
+    "n": 26
+   },
+   {
+    "w": "huskies",
+    "n": 18
+   },
+   {
+    "w": "husky",
+    "n": 12
+   },
+   {
+    "w": "snarling",
+    "n": 11
+   },
+   {
+    "w": "staggered",
+    "n": 9
+   },
+   {
+    "w": "bristling",
+    "n": 9
+   },
+   {
+    "w": "ration",
+    "n": 8
+   },
+   {
+    "w": "growled",
+    "n": 8
+   },
+   {
+    "w": "circled",
+    "n": 8
+   },
+   {
+    "w": "natured",
+    "n": 7
+   },
+   {
+    "w": "howling",
+    "n": 7
+   },
+   {
+    "w": "firewood",
+    "n": 7
+   },
+   {
+    "w": "straining",
+    "n": 6
+   },
+   {
+    "w": "snarl",
+    "n": 6
+   },
+   {
+    "w": "slashed",
+    "n": 6
+   },
+   {
+    "w": "primordial",
+    "n": 6
+   },
+   {
+    "w": "leaped",
+    "n": 6
+   },
+   {
+    "w": "bristled",
+    "n": 6
+   },
+   {
+    "w": "breaths",
+    "n": 6
+   },
+   {
+    "w": "yelping",
+    "n": 5
+   },
+   {
+    "w": "whined",
+    "n": 5
+   },
+   {
+    "w": "waxed",
+    "n": 5
+   },
+   {
+    "w": "sleds",
+    "n": 5
+   },
+   {
+    "w": "panting",
+    "n": 5
+   },
+   {
+    "w": "limping",
+    "n": 5
+   },
+   {
+    "w": "jerked",
+    "n": 5
+   },
+   {
+    "w": "hurled",
+    "n": 5
+   },
+   {
+    "w": "howled",
+    "n": 5
+   },
+   {
+    "w": "ached",
+    "n": 5
+   },
+   {
+    "w": "whirled",
+    "n": 4
+   }
+  ]
+ },
+ "chapters": [
+  {
+   "n": 1,
+   "label": "Chapter I.",
+   "title": "Into the Primitive",
+   "words": 3777,
+   "aloud_min": 25,
+   "silent_min": 15
+  },
+  {
+   "n": 2,
+   "label": "Chapter II.",
+   "title": "The Law of Club and Fang",
+   "words": 3353,
+   "aloud_min": 22,
+   "silent_min": 13
+  },
+  {
+   "n": 3,
+   "label": "Chapter III.",
+   "title": "The Dominant Primordial Beast",
+   "words": 5228,
+   "aloud_min": 35,
+   "silent_min": 21
+  },
+  {
+   "n": 4,
+   "label": "Chapter IV.",
+   "title": "Who Has Won to Mastership",
+   "words": 3289,
+   "aloud_min": 22,
+   "silent_min": 13
+  },
+  {
+   "n": 5,
+   "label": "Chapter V.",
+   "title": "The Toil of Trace and Trail",
+   "words": 5407,
+   "aloud_min": 36,
+   "silent_min": 22
+  },
+  {
+   "n": 6,
+   "label": "Chapter VI.",
+   "title": "For the Love of a Man",
+   "words": 4785,
+   "aloud_min": 32,
+   "silent_min": 19
+  },
+  {
+   "n": 7,
+   "label": "Chapter VII.",
+   "title": "The Sounding of the Call",
+   "words": 6283,
+   "aloud_min": 42,
+   "silent_min": 25
+  }
+ ],
+ "first_line": "“Old longings nomadic leap, Chafing at custom’s chain; Again from its brumal sleep Wakens the ferine strain.”",
+ "arc": {
+  "points": [
+   1.694,
+   1.542,
+   1.418,
+   1.314,
+   1.247,
+   1.035,
+   0.879,
+   0.723,
+   0.7,
+   0.675,
+   0.733,
+   0.736,
+   0.714,
+   0.627,
+   0.546,
+   0.44,
+   0.347,
+   0.134,
+   -0.177,
+   -0.558,
+   -0.869,
+   -1.159,
+   -1.355,
+   -1.51,
+   -1.624,
+   -1.75,
+   -1.755,
+   -1.594,
+   -1.382,
+   -1.192,
+   -0.965,
+   -0.797,
+   -0.602,
+   -0.37,
+   -0.084,
+   0.117,
+   0.227,
+   0.271,
+   0.314,
+   0.294,
+   0.295,
+   0.185,
+   0.003,
+   -0.226,
+   -0.488,
+   -0.74,
+   -0.928,
+   -1.05,
+   -1.099,
+   -1.187,
+   -1.217,
+   -1.235,
+   -1.273,
+   -1.221,
+   -1.148,
+   -1.095,
+   -1.122,
+   -1.164,
+   -1.057,
+   -0.798,
+   -0.49,
+   -0.2,
+   0.087,
+   0.382,
+   0.676,
+   1.029,
+   1.346,
+   1.487,
+   1.347,
+   1.171,
+   1.138,
+   1.024,
+   0.87,
+   0.78,
+   0.666,
+   0.58,
+   0.593,
+   0.743,
+   0.932,
+   0.991,
+   1.135,
+   1.343,
+   1.431,
+   1.47,
+   1.468,
+   1.394,
+   1.281,
+   1.028,
+   0.749,
+   0.38,
+   -0.069,
+   -0.411,
+   -0.648,
+   -0.838,
+   -1.044,
+   -1.212,
+   -1.289,
+   -1.314,
+   -1.274,
+   -1.153
+  ],
+  "chapter_marks": [
+   0.0,
+   11.76,
+   22.2,
+   38.47,
+   48.71,
+   65.54,
+   80.44
+  ],
+  "method": "VADER sentence sentiment, 100 equal slices, smoothed, z-scored"
+ },
+ "cast": {
+  "nodes": [
+   {
+    "id": "Buck",
+    "mentions": 360,
+    "first_chapter": 1,
+    "by_chapter": [
+     43,
+     33,
+     77,
+     36,
+     32,
+     76,
+     63
+    ]
+   },
+   {
+    "id": "Thornton",
+    "mentions": 102,
+    "first_chapter": 5,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     0,
+     15,
+     68,
+     19
+    ]
+   },
+   {
+    "id": "Spitz",
+    "mentions": 65,
+    "first_chapter": 2,
+    "by_chapter": [
+     0,
+     9,
+     46,
+     9,
+     0,
+     1,
+     0
+    ]
+   },
+   {
+    "id": "John",
+    "mentions": 40,
+    "first_chapter": 5,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     0,
+     9,
+     17,
+     14
+    ]
+   },
+   {
+    "id": "Perrault",
+    "mentions": 39,
+    "first_chapter": 1,
+    "by_chapter": [
+     6,
+     10,
+     12,
+     9,
+     1,
+     1,
+     0
+    ]
+   },
+   {
+    "id": "Hal",
+    "mentions": 37,
+    "first_chapter": 5,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     0,
+     37,
+     0,
+     0
+    ]
+   },
+   {
+    "id": "Sol",
+    "mentions": 30,
+    "first_chapter": 2,
+    "by_chapter": [
+     0,
+     6,
+     4,
+     16,
+     4,
+     0,
+     0
+    ]
+   },
+   {
+    "id": "Dawson",
+    "mentions": 20,
+    "first_chapter": 3,
+    "by_chapter": [
+     0,
+     0,
+     5,
+     2,
+     7,
+     5,
+     1
+    ]
+   },
+   {
+    "id": "Judge",
+    "mentions": 18,
+    "first_chapter": 1,
+    "by_chapter": [
+     12,
+     1,
+     0,
+     1,
+     0,
+     4,
+     0
+    ]
+   },
+   {
+    "id": "Pete",
+    "mentions": 16,
+    "first_chapter": 6,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     13,
+     3
+    ]
+   }
+  ],
+  "edges": [
+   {
+    "a": "Buck",
+    "b": "Thornton",
+    "w": 48
+   },
+   {
+    "a": "Buck",
+    "b": "Spitz",
+    "w": 36
+   },
+   {
+    "a": "John",
+    "b": "Thornton",
+    "w": 34
+   },
+   {
+    "a": "Buck",
+    "b": "John",
+    "w": 24
+   },
+   {
+    "a": "Buck",
+    "b": "Perrault",
+    "w": 22
+   },
+   {
+    "a": "Buck",
+    "b": "Sol",
+    "w": 19
+   },
+   {
+    "a": "Buck",
+    "b": "Hal",
+    "w": 14
+   },
+   {
+    "a": "Buck",
+    "b": "Pete",
+    "w": 12
+   },
+   {
+    "a": "Pete",
+    "b": "Thornton",
+    "w": 12
+   },
+   {
+    "a": "Buck",
+    "b": "Dawson",
+    "w": 11
+   },
+   {
+    "a": "Buck",
+    "b": "Judge",
+    "w": 8
+   },
+   {
+    "a": "Perrault",
+    "b": "Spitz",
+    "w": 8
+   },
+   {
+    "a": "Sol",
+    "b": "Spitz",
+    "w": 8
+   },
+   {
+    "a": "Dawson",
+    "b": "Thornton",
+    "w": 6
+   },
+   {
+    "a": "Hal",
+    "b": "Thornton",
+    "w": 5
+   },
+   {
+    "a": "Perrault",
+    "b": "Sol",
+    "w": 4
+   },
+   {
+    "a": "Dawson",
+    "b": "Hal",
+    "w": 4
+   },
+   {
+    "a": "Dawson",
+    "b": "John",
+    "w": 4
+   },
+   {
+    "a": "John",
+    "b": "Pete",
+    "w": 4
+   },
+   {
+    "a": "Dawson",
+    "b": "Sol",
+    "w": 2
+   },
+   {
+    "a": "Hal",
+    "b": "Sol",
+    "w": 2
+   },
+   {
+    "a": "Hal",
+    "b": "John",
+    "w": 2
+   },
+   {
+    "a": "Dawson",
+    "b": "Pete",
+    "w": 2
+   }
+  ],
+  "method": "Name mentions; two characters are linked when named in the same paragraph (2+ times). Names found automatically: the most-named capitalised words, which can include places."
+ }
+}

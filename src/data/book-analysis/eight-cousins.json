@@ -1,0 +1,1304 @@
+{
+ "slug": "eight-cousins",
+ "source": {
+  "name": "Project Gutenberg",
+  "id": 2726,
+  "title": "Eight Cousins",
+  "url": "https://www.gutenberg.org/ebooks/2726"
+ },
+ "method": "full-text",
+ "auto": true,
+ "role": "page",
+ "label": null,
+ "words": 73245,
+ "sentences": 2929,
+ "hours_silent": 4.9,
+ "hours_aloud": 8.1,
+ "difficulty": {
+  "fk_grade": 9.4,
+  "words_per_sentence": 25.0,
+  "median_sentence": 23,
+  "long_sentence_share": 0.164,
+  "syllables_per_word": 1.29
+ },
+ "sentence_hist": [
+  0.0895,
+  0.1038,
+  0.1151,
+  0.1321,
+  0.1338,
+  0.1113,
+  0.1629,
+  0.0847,
+  0.0669
+ ],
+ "dialogue_share": 0.462,
+ "generated": "2026-12-10",
+ "vocabulary": {
+  "unique_words": 6804,
+  "ttr_1000": 0.449,
+  "rare_share": 0.0313,
+  "distinctive": [
+   {
+    "w": "aunts",
+    "n": 26
+   },
+   {
+    "w": "mistletoe",
+    "n": 10
+   },
+   {
+    "w": "heartily",
+    "n": 10
+   },
+   {
+    "w": "auntie",
+    "n": 23
+   },
+   {
+    "w": "sighed",
+    "n": 14
+   },
+   {
+    "w": "solemnly",
+    "n": 9
+   },
+   {
+    "w": "obeyed",
+    "n": 8
+   },
+   {
+    "w": "spoilt",
+    "n": 9
+   },
+   {
+    "w": "longed",
+    "n": 8
+   },
+   {
+    "w": "anxiously",
+    "n": 8
+   },
+   {
+    "w": "lads",
+    "n": 47
+   },
+   {
+    "w": "apron",
+    "n": 14
+   },
+   {
+    "w": "mamma",
+    "n": 12
+   },
+   {
+    "w": "surveying",
+    "n": 12
+   },
+   {
+    "w": "astonished",
+    "n": 10
+   },
+   {
+    "w": "morrow",
+    "n": 14
+   },
+   {
+    "w": "flannel",
+    "n": 8
+   },
+   {
+    "w": "answered",
+    "n": 110
+   },
+   {
+    "w": "startled",
+    "n": 10
+   },
+   {
+    "w": "parlor",
+    "n": 10
+   },
+   {
+    "w": "hastily",
+    "n": 9
+   },
+   {
+    "w": "hearty",
+    "n": 10
+   },
+   {
+    "w": "evidently",
+    "n": 16
+   },
+   {
+    "w": "cried",
+    "n": 59
+   }
+  ],
+  "words_to_know": [
+   {
+    "w": "aunts",
+    "n": 26
+   },
+   {
+    "w": "sighed",
+    "n": 14
+   },
+   {
+    "w": "mistletoe",
+    "n": 10
+   },
+   {
+    "w": "heartily",
+    "n": 10
+   },
+   {
+    "w": "astonished",
+    "n": 10
+   },
+   {
+    "w": "spoilt",
+    "n": 9
+   },
+   {
+    "w": "solemnly",
+    "n": 9
+   },
+   {
+    "w": "obeyed",
+    "n": 8
+   },
+   {
+    "w": "longed",
+    "n": 8
+   },
+   {
+    "w": "flannel",
+    "n": 8
+   },
+   {
+    "w": "anxiously",
+    "n": 8
+   },
+   {
+    "w": "shone",
+    "n": 7
+   },
+   {
+    "w": "peering",
+    "n": 7
+   },
+   {
+    "w": "peeped",
+    "n": 7
+   },
+   {
+    "w": "dismay",
+    "n": 7
+   },
+   {
+    "w": "comical",
+    "n": 7
+   },
+   {
+    "w": "beaming",
+    "n": 7
+   },
+   {
+    "w": "afflicted",
+    "n": 7
+   },
+   {
+    "w": "wistfully",
+    "n": 6
+   },
+   {
+    "w": "tumbled",
+    "n": 6
+   },
+   {
+    "w": "prettily",
+    "n": 6
+   },
+   {
+    "w": "murmur",
+    "n": 6
+   },
+   {
+    "w": "motherly",
+    "n": 6
+   },
+   {
+    "w": "meekly",
+    "n": 6
+   },
+   {
+    "w": "manfully",
+    "n": 6
+   },
+   {
+    "w": "growled",
+    "n": 6
+   },
+   {
+    "w": "clapped",
+    "n": 6
+   },
+   {
+    "w": "brisk",
+    "n": 6
+   },
+   {
+    "w": "amuse",
+    "n": 6
+   },
+   {
+    "w": "ached",
+    "n": 6
+   }
+  ]
+ },
+ "chapters": [
+  {
+   "n": 1,
+   "label": "Chapter 1",
+   "title": "--Two Girls",
+   "words": 2456,
+   "aloud_min": 16,
+   "silent_min": 10
+  },
+  {
+   "n": 2,
+   "label": "Chapter 2",
+   "title": "--The Clan",
+   "words": 2877,
+   "aloud_min": 19,
+   "silent_min": 12
+  },
+  {
+   "n": 3,
+   "label": "Chapter 3",
+   "title": "--Uncles",
+   "words": 3718,
+   "aloud_min": 25,
+   "silent_min": 15
+  },
+  {
+   "n": 4,
+   "label": "Chapter 4",
+   "title": "--Aunts",
+   "words": 2611,
+   "aloud_min": 17,
+   "silent_min": 10
+  },
+  {
+   "n": 5,
+   "label": "Chapter 5",
+   "title": "--A Belt and a Box",
+   "words": 3082,
+   "aloud_min": 21,
+   "silent_min": 12
+  },
+  {
+   "n": 6,
+   "label": "Chapter 6",
+   "title": "--Uncle Alec's Room",
+   "words": 2914,
+   "aloud_min": 19,
+   "silent_min": 12
+  },
+  {
+   "n": 7,
+   "label": "Chapter 7",
+   "title": "--A Trip to China",
+   "words": 2913,
+   "aloud_min": 19,
+   "silent_min": 12
+  },
+  {
+   "n": 8,
+   "label": "Chapter 8",
+   "title": "--And what came of it",
+   "words": 2413,
+   "aloud_min": 16,
+   "silent_min": 10
+  },
+  {
+   "n": 9,
+   "label": "Chapter 9",
+   "title": "--Phebe's Secret",
+   "words": 3764,
+   "aloud_min": 25,
+   "silent_min": 15
+  },
+  {
+   "n": 10,
+   "label": "Chapter 10",
+   "title": "--Rose's Sacrifice",
+   "words": 2320,
+   "aloud_min": 15,
+   "silent_min": 9
+  },
+  {
+   "n": 11,
+   "label": "Chapter 11",
+   "title": "--Poor Mac",
+   "words": 2649,
+   "aloud_min": 18,
+   "silent_min": 11
+  },
+  {
+   "n": 12,
+   "label": "Chapter 12",
+   "title": "--“The Other Fellows”",
+   "words": 2799,
+   "aloud_min": 19,
+   "silent_min": 11
+  },
+  {
+   "n": 13,
+   "label": "Chapter 13",
+   "title": "--Cosey Corner",
+   "words": 2112,
+   "aloud_min": 14,
+   "silent_min": 8
+  },
+  {
+   "n": 14,
+   "label": "Chapter 14",
+   "title": "--A Happy Birthday",
+   "words": 4162,
+   "aloud_min": 28,
+   "silent_min": 17
+  },
+  {
+   "n": 15,
+   "label": "Chapter 15",
+   "title": "--Ear-Rings",
+   "words": 3418,
+   "aloud_min": 23,
+   "silent_min": 14
+  },
+  {
+   "n": 16,
+   "label": "Chapter 16",
+   "title": "--Bread and Button-Holes",
+   "words": 3070,
+   "aloud_min": 20,
+   "silent_min": 12
+  },
+  {
+   "n": 17,
+   "label": "Chapter 17",
+   "title": "--Good Bargains",
+   "words": 3315,
+   "aloud_min": 22,
+   "silent_min": 13
+  },
+  {
+   "n": 18,
+   "label": "Chapter 18",
+   "title": "--Fashion and Physiology",
+   "words": 3314,
+   "aloud_min": 22,
+   "silent_min": 13
+  },
+  {
+   "n": 19,
+   "label": "Chapter 19",
+   "title": "--Brother Bones",
+   "words": 2759,
+   "aloud_min": 18,
+   "silent_min": 11
+  },
+  {
+   "n": 20,
+   "label": "Chapter 20",
+   "title": "--Under The Mistletoe",
+   "words": 3610,
+   "aloud_min": 24,
+   "silent_min": 14
+  },
+  {
+   "n": 21,
+   "label": "Chapter 21",
+   "title": "--A Scare",
+   "words": 2910,
+   "aloud_min": 19,
+   "silent_min": 12
+  },
+  {
+   "n": 22,
+   "label": "Chapter 22",
+   "title": "--Something to do",
+   "words": 3360,
+   "aloud_min": 22,
+   "silent_min": 13
+  },
+  {
+   "n": 23,
+   "label": "Chapter 23",
+   "title": "--Peace-Making",
+   "words": 3532,
+   "aloud_min": 24,
+   "silent_min": 14
+  },
+  {
+   "n": 24,
+   "label": "Chapter 24",
+   "title": "--Which?",
+   "words": 3167,
+   "aloud_min": 21,
+   "silent_min": 13
+  }
+ ],
+ "first_line": "Rose sat all alone in the big best parlor, with her little handkerchief laid ready to catch the first tear, for she was thinking of her troubles, and a shower was expected.",
+ "arc": {
+  "points": [
+   -1.354,
+   -1.374,
+   -1.398,
+   -1.35,
+   -1.194,
+   -0.915,
+   -0.768,
+   -0.572,
+   -0.514,
+   -0.387,
+   -0.114,
+   0.219,
+   0.538,
+   0.677,
+   0.776,
+   1.053,
+   1.176,
+   1.446,
+   1.811,
+   2.003,
+   2.069,
+   2.029,
+   2.038,
+   2.07,
+   1.876,
+   1.727,
+   1.45,
+   0.968,
+   0.584,
+   0.319,
+   0.171,
+   0.066,
+   -0.023,
+   -0.108,
+   -0.197,
+   -0.166,
+   -0.143,
+   -0.157,
+   -0.135,
+   -0.088,
+   -0.124,
+   -0.209,
+   -0.09,
+   0.233,
+   0.375,
+   0.634,
+   0.911,
+   1.018,
+   0.925,
+   0.841,
+   0.739,
+   0.412,
+   -0.061,
+   -0.283,
+   -0.506,
+   -0.705,
+   -0.773,
+   -0.771,
+   -0.704,
+   -0.576,
+   -0.224,
+   0.064,
+   0.111,
+   0.129,
+   0.087,
+   0.007,
+   0.022,
+   0.063,
+   0.045,
+   -0.049,
+   -0.07,
+   0.071,
+   0.224,
+   0.338,
+   0.344,
+   0.265,
+   -0.033,
+   -0.33,
+   -0.712,
+   -1.139,
+   -1.567,
+   -1.991,
+   -2.254,
+   -2.366,
+   -2.425,
+   -2.22,
+   -1.876,
+   -1.501,
+   -1.083,
+   -0.766,
+   -0.464,
+   -0.243,
+   -0.046,
+   0.192,
+   0.433,
+   0.581,
+   0.628,
+   0.661,
+   0.774,
+   0.928
+  ],
+  "chapter_marks": [
+   0.0,
+   3.35,
+   7.28,
+   12.36,
+   15.92,
+   20.13,
+   24.11,
+   28.09,
+   31.38,
+   36.52,
+   39.69,
+   43.3,
+   47.12,
+   50.01,
+   55.69,
+   60.36,
+   64.55,
+   69.07,
+   73.6,
+   77.37,
+   82.29,
+   86.27,
+   90.85,
+   95.68
+  ],
+  "method": "VADER sentence sentiment, 100 equal slices, smoothed, z-scored"
+ },
+ "cast": {
+  "nodes": [
+   {
+    "id": "Alec",
+    "mentions": 225,
+    "first_chapter": 1,
+    "by_chapter": [
+     1,
+     2,
+     24,
+     14,
+     16,
+     14,
+     12,
+     12,
+     16,
+     5,
+     2,
+     1,
+     2,
+     12,
+     8,
+     14,
+     7,
+     11,
+     8,
+     6,
+     11,
+     7,
+     0,
+     20
+    ]
+   },
+   {
+    "id": "Phebe",
+    "mentions": 157,
+    "first_chapter": 1,
+    "by_chapter": [
+     11,
+     2,
+     7,
+     2,
+     20,
+     4,
+     0,
+     0,
+     17,
+     13,
+     0,
+     0,
+     0,
+     1,
+     2,
+     2,
+     0,
+     5,
+     0,
+     15,
+     14,
+     39,
+     0,
+     3
+    ]
+   },
+   {
+    "id": "Mac",
+    "mentions": 150,
+    "first_chapter": 2,
+    "by_chapter": [
+     0,
+     6,
+     5,
+     4,
+     0,
+     0,
+     5,
+     3,
+     2,
+     6,
+     19,
+     17,
+     10,
+     20,
+     6,
+     0,
+     0,
+     0,
+     11,
+     10,
+     18,
+     0,
+     2,
+     6
+    ]
+   },
+   {
+    "id": "Charlie",
+    "mentions": 107,
+    "first_chapter": 2,
+    "by_chapter": [
+     0,
+     7,
+     1,
+     0,
+     0,
+     1,
+     4,
+     0,
+     4,
+     5,
+     0,
+     14,
+     0,
+     0,
+     3,
+     0,
+     9,
+     0,
+     3,
+     11,
+     9,
+     1,
+     27,
+     8
+    ]
+   },
+   {
+    "id": "Archie",
+    "mentions": 88,
+    "first_chapter": 2,
+    "by_chapter": [
+     0,
+     11,
+     1,
+     0,
+     0,
+     4,
+     1,
+     0,
+     3,
+     4,
+     1,
+     13,
+     0,
+     0,
+     3,
+     0,
+     16,
+     0,
+     2,
+     10,
+     0,
+     0,
+     16,
+     3
+    ]
+   },
+   {
+    "id": "Jessie",
+    "mentions": 64,
+    "first_chapter": 3,
+    "by_chapter": [
+     0,
+     0,
+     2,
+     4,
+     0,
+     11,
+     0,
+     0,
+     6,
+     4,
+     0,
+     0,
+     2,
+     6,
+     0,
+     1,
+     13,
+     6,
+     1,
+     5,
+     1,
+     0,
+     0,
+     2
+    ]
+   },
+   {
+    "id": "Jamie",
+    "mentions": 53,
+    "first_chapter": 2,
+    "by_chapter": [
+     0,
+     9,
+     1,
+     0,
+     0,
+     10,
+     0,
+     0,
+     3,
+     3,
+     0,
+     3,
+     7,
+     3,
+     5,
+     0,
+     1,
+     1,
+     0,
+     5,
+     0,
+     0,
+     0,
+     2
+    ]
+   },
+   {
+    "id": "Steve",
+    "mentions": 53,
+    "first_chapter": 2,
+    "by_chapter": [
+     0,
+     7,
+     2,
+     0,
+     0,
+     0,
+     0,
+     0,
+     2,
+     1,
+     0,
+     11,
+     0,
+     0,
+     3,
+     0,
+     0,
+     0,
+     1,
+     3,
+     3,
+     0,
+     17,
+     3
+    ]
+   },
+   {
+    "id": "Myra",
+    "mentions": 44,
+    "first_chapter": 1,
+    "by_chapter": [
+     2,
+     0,
+     5,
+     7,
+     1,
+     2,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     9,
+     3,
+     9,
+     1,
+     0,
+     5
+    ]
+   },
+   {
+    "id": "Clara",
+    "mentions": 41,
+    "first_chapter": 2,
+    "by_chapter": [
+     0,
+     1,
+     1,
+     3,
+     0,
+     1,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     1,
+     0,
+     21,
+     0,
+     1,
+     0,
+     0,
+     3,
+     9
+    ]
+   },
+   {
+    "id": "Pokey",
+    "mentions": 27,
+    "first_chapter": 6,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     6,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     6,
+     6,
+     8,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     1
+    ]
+   },
+   {
+    "id": "Geordie",
+    "mentions": 27,
+    "first_chapter": 2,
+    "by_chapter": [
+     0,
+     6,
+     0,
+     0,
+     0,
+     1,
+     0,
+     0,
+     3,
+     0,
+     0,
+     1,
+     0,
+     0,
+     2,
+     0,
+     10,
+     0,
+     2,
+     1,
+     0,
+     0,
+     0,
+     1
+    ]
+   },
+   {
+    "id": "Jane",
+    "mentions": 27,
+    "first_chapter": 2,
+    "by_chapter": [
+     0,
+     1,
+     1,
+     9,
+     0,
+     1,
+     1,
+     4,
+     0,
+     0,
+     3,
+     3,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     1,
+     1,
+     0,
+     0,
+     2
+    ]
+   },
+   {
+    "id": "Ariadne",
+    "mentions": 24,
+    "first_chapter": 1,
+    "by_chapter": [
+     2,
+     0,
+     1,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     1,
+     19,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     1,
+     0
+    ]
+   }
+  ],
+  "edges": [
+   {
+    "a": "Archie",
+    "b": "Charlie",
+    "w": 26
+   },
+   {
+    "a": "Mac",
+    "b": "Steve",
+    "w": 17
+   },
+   {
+    "a": "Alec",
+    "b": "Phebe",
+    "w": 17
+   },
+   {
+    "a": "Alec",
+    "b": "Mac",
+    "w": 15
+   },
+   {
+    "a": "Alec",
+    "b": "Jessie",
+    "w": 13
+   },
+   {
+    "a": "Jamie",
+    "b": "Pokey",
+    "w": 13
+   },
+   {
+    "a": "Charlie",
+    "b": "Steve",
+    "w": 12
+   },
+   {
+    "a": "Alec",
+    "b": "Clara",
+    "w": 12
+   },
+   {
+    "a": "Charlie",
+    "b": "Mac",
+    "w": 11
+   },
+   {
+    "a": "Jane",
+    "b": "Mac",
+    "w": 9
+   },
+   {
+    "a": "Archie",
+    "b": "Steve",
+    "w": 9
+   },
+   {
+    "a": "Alec",
+    "b": "Myra",
+    "w": 9
+   },
+   {
+    "a": "Jamie",
+    "b": "Jessie",
+    "w": 8
+   },
+   {
+    "a": "Jamie",
+    "b": "Mac",
+    "w": 7
+   },
+   {
+    "a": "Archie",
+    "b": "Mac",
+    "w": 7
+   },
+   {
+    "a": "Charlie",
+    "b": "Clara",
+    "w": 6
+   },
+   {
+    "a": "Archie",
+    "b": "Jamie",
+    "w": 6
+   },
+   {
+    "a": "Alec",
+    "b": "Jane",
+    "w": 6
+   },
+   {
+    "a": "Archie",
+    "b": "Jessie",
+    "w": 6
+   },
+   {
+    "a": "Alec",
+    "b": "Charlie",
+    "w": 6
+   },
+   {
+    "a": "Charlie",
+    "b": "Phebe",
+    "w": 6
+   },
+   {
+    "a": "Charlie",
+    "b": "Jamie",
+    "w": 5
+   },
+   {
+    "a": "Clara",
+    "b": "Jessie",
+    "w": 5
+   },
+   {
+    "a": "Geordie",
+    "b": "Mac",
+    "w": 4
+   },
+   {
+    "a": "Charlie",
+    "b": "Geordie",
+    "w": 4
+   },
+   {
+    "a": "Jamie",
+    "b": "Steve",
+    "w": 4
+   },
+   {
+    "a": "Geordie",
+    "b": "Jamie",
+    "w": 4
+   },
+   {
+    "a": "Jane",
+    "b": "Steve",
+    "w": 4
+   },
+   {
+    "a": "Jessie",
+    "b": "Mac",
+    "w": 4
+   },
+   {
+    "a": "Alec",
+    "b": "Jamie",
+    "w": 4
+   },
+   {
+    "a": "Charlie",
+    "b": "Jessie",
+    "w": 4
+   },
+   {
+    "a": "Clara",
+    "b": "Mac",
+    "w": 3
+   },
+   {
+    "a": "Clara",
+    "b": "Steve",
+    "w": 3
+   },
+   {
+    "a": "Clara",
+    "b": "Jane",
+    "w": 3
+   },
+   {
+    "a": "Archie",
+    "b": "Geordie",
+    "w": 3
+   },
+   {
+    "a": "Jane",
+    "b": "Myra",
+    "w": 3
+   },
+   {
+    "a": "Archie",
+    "b": "Phebe",
+    "w": 3
+   },
+   {
+    "a": "Alec",
+    "b": "Ariadne",
+    "w": 3
+   },
+   {
+    "a": "Mac",
+    "b": "Phebe",
+    "w": 3
+   },
+   {
+    "a": "Alec",
+    "b": "Archie",
+    "w": 3
+   },
+   {
+    "a": "Charlie",
+    "b": "Jane",
+    "w": 2
+   },
+   {
+    "a": "Jamie",
+    "b": "Jane",
+    "w": 2
+   },
+   {
+    "a": "Geordie",
+    "b": "Steve",
+    "w": 2
+   },
+   {
+    "a": "Jessie",
+    "b": "Steve",
+    "w": 2
+   },
+   {
+    "a": "Jessie",
+    "b": "Myra",
+    "w": 2
+   },
+   {
+    "a": "Clara",
+    "b": "Myra",
+    "w": 2
+   },
+   {
+    "a": "Phebe",
+    "b": "Pokey",
+    "w": 2
+   },
+   {
+    "a": "Jessie",
+    "b": "Phebe",
+    "w": 2
+   },
+   {
+    "a": "Archie",
+    "b": "Jane",
+    "w": 2
+   },
+   {
+    "a": "Alec",
+    "b": "Pokey",
+    "w": 2
+   },
+   {
+    "a": "Ariadne",
+    "b": "Mac",
+    "w": 2
+   },
+   {
+    "a": "Geordie",
+    "b": "Jessie",
+    "w": 2
+   },
+   {
+    "a": "Myra",
+    "b": "Phebe",
+    "w": 2
+   },
+   {
+    "a": "Charlie",
+    "b": "Myra",
+    "w": 2
+   },
+   {
+    "a": "Archie",
+    "b": "Myra",
+    "w": 2
+   }
+  ],
+  "method": "Name mentions; two characters are linked when named in the same paragraph (2+ times). Names found automatically: the most-named capitalised words, which can include places."
+ }
+}

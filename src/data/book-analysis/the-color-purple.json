@@ -1,0 +1,791 @@
+{
+ "slug": "the-color-purple",
+ "source": {
+  "name": "HathiTrust",
+  "id": "uc1.32106016182757",
+  "title": "The color purple /",
+  "url": "https://babel.hathitrust.org/cgi/pt?id=uc1.32106016182757",
+  "edition": "1982"
+ },
+ "method": "word-counts",
+ "auto": true,
+ "role": "page",
+ "label": null,
+ "words": 68153,
+ "sentences": 7404,
+ "pages": 260,
+ "hours_silent": 4.5,
+ "hours_aloud": 7.6,
+ "difficulty": {
+  "fk_grade": 2.7,
+  "words_per_sentence": 9.2,
+  "median_sentence": null,
+  "long_sentence_share": null,
+  "syllables_per_word": 1.25
+ },
+ "dialogue_share": null,
+ "generated": "2026-12-10",
+ "vocabulary": {
+  "unique_words": 5000,
+  "ttr_1000": 0.368,
+  "rare_share": 0.0298,
+  "distinctive": [
+   {
+    "w": "gitting",
+    "n": 15
+   },
+   {
+    "w": "teef",
+    "n": 11
+   },
+   {
+    "w": "spose",
+    "n": 10
+   },
+   {
+    "w": "prizefighter",
+    "n": 14
+   },
+   {
+    "w": "gainst",
+    "n": 9
+   },
+   {
+    "w": "knowed",
+    "n": 8
+   },
+   {
+    "w": "mammy",
+    "n": 15
+   },
+   {
+    "w": "tween",
+    "n": 18
+   },
+   {
+    "w": "yams",
+    "n": 9
+   },
+   {
+    "w": "bout",
+    "n": 155
+   },
+   {
+    "w": "yall",
+    "n": 12
+   },
+   {
+    "w": "clam",
+    "n": 11
+   },
+   {
+    "w": "quilt",
+    "n": 10
+   },
+   {
+    "w": "porch",
+    "n": 39
+   },
+   {
+    "w": "mens",
+    "n": 15
+   },
+   {
+    "w": "frown",
+    "n": 9
+   },
+   {
+    "w": "huts",
+    "n": 9
+   },
+   {
+    "w": "missionaries",
+    "n": 20
+   },
+   {
+    "w": "humming",
+    "n": 8
+   },
+   {
+    "w": "mama",
+    "n": 76
+   },
+   {
+    "w": "missionary",
+    "n": 27
+   },
+   {
+    "w": "daddy",
+    "n": 85
+   },
+   {
+    "w": "comb",
+    "n": 10
+   },
+   {
+    "w": "stout",
+    "n": 8
+   }
+  ],
+  "words_to_know": [
+   {
+    "w": "tween",
+    "n": 18
+   },
+   {
+    "w": "mammy",
+    "n": 15
+   },
+   {
+    "w": "prizefighter",
+    "n": 14
+   },
+   {
+    "w": "quilt",
+    "n": 10
+   },
+   {
+    "w": "gainst",
+    "n": 9
+   },
+   {
+    "w": "frown",
+    "n": 9
+   },
+   {
+    "w": "knowed",
+    "n": 8
+   },
+   {
+    "w": "humming",
+    "n": 8
+   },
+   {
+    "w": "titties",
+    "n": 7
+   },
+   {
+    "w": "reefer",
+    "n": 7
+   },
+   {
+    "w": "railing",
+    "n": 7
+   },
+   {
+    "w": "throwed",
+    "n": 6
+   },
+   {
+    "w": "niggers",
+    "n": 6
+   },
+   {
+    "w": "cassava",
+    "n": 6
+   },
+   {
+    "w": "polices",
+    "n": 5
+   },
+   {
+    "w": "plump",
+    "n": 5
+   },
+   {
+    "w": "planters",
+    "n": 5
+   },
+   {
+    "w": "pitiful",
+    "n": 5
+   },
+   {
+    "w": "patting",
+    "n": 5
+   },
+   {
+    "w": "mutter",
+    "n": 5
+   },
+   {
+    "w": "millet",
+    "n": 5
+   },
+   {
+    "w": "lightening",
+    "n": 5
+   },
+   {
+    "w": "ironing",
+    "n": 5
+   },
+   {
+    "w": "thump",
+    "n": 4
+   },
+   {
+    "w": "spect",
+    "n": 4
+   },
+   {
+    "w": "sorta",
+    "n": 4
+   },
+   {
+    "w": "sicker",
+    "n": 4
+   },
+   {
+    "w": "quilts",
+    "n": 4
+   },
+   {
+    "w": "plowing",
+    "n": 4
+   },
+   {
+    "w": "nother",
+    "n": 4
+   }
+  ]
+ },
+ "arc": {
+  "points": [
+   -0.369,
+   -0.468,
+   -0.439,
+   -0.42,
+   -0.441,
+   -0.519,
+   -0.709,
+   -0.966,
+   -1.174,
+   -1.222,
+   -1.189,
+   -1.275,
+   -1.361,
+   -1.305,
+   -1.16,
+   -0.964,
+   -0.567,
+   -0.101,
+   0.189,
+   0.249,
+   0.308,
+   0.376,
+   0.296,
+   0.229,
+   0.109,
+   -0.164,
+   -0.616,
+   -0.947,
+   -0.977,
+   -0.928,
+   -0.851,
+   -0.709,
+   -0.577,
+   -0.285,
+   0.035,
+   0.484,
+   0.857,
+   1.003,
+   1.139,
+   1.188,
+   1.172,
+   1.116,
+   0.936,
+   0.627,
+   0.29,
+   0.006,
+   -0.213,
+   -0.472,
+   -0.714,
+   -0.79,
+   -0.828,
+   -0.974,
+   -1.043,
+   -1.129,
+   -1.191,
+   -1.114,
+   -1.06,
+   -0.926,
+   -0.987,
+   -1.101,
+   -1.023,
+   -0.777,
+   -0.413,
+   -0.115,
+   0.005,
+   0.169,
+   0.218,
+   0.334,
+   0.576,
+   0.679,
+   0.595,
+   0.378,
+   0.148,
+   -0.11,
+   -0.275,
+   -0.305,
+   -0.334,
+   -0.461,
+   -0.508,
+   -0.486,
+   -0.466,
+   -0.363,
+   -0.065,
+   0.093,
+   0.236,
+   0.349,
+   0.432,
+   0.563,
+   0.735,
+   0.989,
+   1.194,
+   1.366,
+   1.557,
+   1.687,
+   1.979,
+   2.47,
+   2.65,
+   2.816,
+   2.961,
+   3.159
+  ],
+  "chapter_marks": [],
+  "method": "VADER word sentiment on each page's word counts (no text), 100 equal slices, smoothed, z-scored"
+ },
+ "cast": {
+  "nodes": [
+   {
+    "id": "Shug",
+    "mentions": 307,
+    "first_chapter": 1,
+    "by_chapter": [
+     19,
+     23,
+     42,
+     69,
+     8,
+     16,
+     48,
+     10,
+     34,
+     38
+    ]
+   },
+   {
+    "id": "Sofia",
+    "mentions": 285,
+    "first_chapter": 1,
+    "by_chapter": [
+     1,
+     32,
+     81,
+     30,
+     1,
+     0,
+     36,
+     38,
+     38,
+     28
+    ]
+   },
+   {
+    "id": "Harpo",
+    "mentions": 210,
+    "first_chapter": 1,
+    "by_chapter": [
+     25,
+     53,
+     62,
+     11,
+     0,
+     0,
+     18,
+     26,
+     4,
+     11
+    ]
+   },
+   {
+    "id": "Celie",
+    "mentions": 190,
+    "first_chapter": 1,
+    "by_chapter": [
+     14,
+     15,
+     16,
+     11,
+     35,
+     23,
+     18,
+     17,
+     26,
+     15
+    ]
+   },
+   {
+    "id": "Nettie",
+    "mentions": 121,
+    "first_chapter": 1,
+    "by_chapter": [
+     32,
+     0,
+     2,
+     22,
+     8,
+     11,
+     13,
+     3,
+     13,
+     17
+    ]
+   },
+   {
+    "id": "Samuel",
+    "mentions": 98,
+    "first_chapter": 4,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     5,
+     20,
+     29,
+     13,
+     20,
+     6,
+     5
+    ]
+   },
+   {
+    "id": "Corrine",
+    "mentions": 76,
+    "first_chapter": 4,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     4,
+     20,
+     27,
+     5,
+     19,
+     1,
+     0
+    ]
+   },
+   {
+    "id": "Squeak",
+    "mentions": 71,
+    "first_chapter": 3,
+    "by_chapter": [
+     0,
+     0,
+     38,
+     7,
+     0,
+     0,
+     26,
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "id": "Olivia",
+    "mentions": 68,
+    "first_chapter": 1,
+    "by_chapter": [
+     8,
+     1,
+     0,
+     2,
+     12,
+     20,
+     6,
+     7,
+     8,
+     4
+    ]
+   },
+   {
+    "id": "Tashi",
+    "mentions": 63,
+    "first_chapter": 5,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     0,
+     5,
+     21,
+     2,
+     2,
+     16,
+     17
+    ]
+   },
+   {
+    "id": "Olinka",
+    "mentions": 62,
+    "first_chapter": 5,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     0,
+     7,
+     24,
+     4,
+     16,
+     3,
+     8
+    ]
+   },
+   {
+    "id": "Albert",
+    "mentions": 59,
+    "first_chapter": 2,
+    "by_chapter": [
+     0,
+     4,
+     7,
+     27,
+     4,
+     0,
+     2,
+     0,
+     0,
+     15
+    ]
+   }
+  ],
+  "edges": [
+   {
+    "a": "Harpo",
+    "b": "Sofia",
+    "w": 60
+   },
+   {
+    "a": "Celie",
+    "b": "Shug",
+    "w": 48
+   },
+   {
+    "a": "Harpo",
+    "b": "Shug",
+    "w": 41
+   },
+   {
+    "a": "Shug",
+    "b": "Sofia",
+    "w": 39
+   },
+   {
+    "a": "Celie",
+    "b": "Nettie",
+    "w": 38
+   },
+   {
+    "a": "Nettie",
+    "b": "Shug",
+    "w": 37
+   },
+   {
+    "a": "Celie",
+    "b": "Samuel",
+    "w": 31
+   },
+   {
+    "a": "Corrine",
+    "b": "Samuel",
+    "w": 30
+   },
+   {
+    "a": "Celie",
+    "b": "Harpo",
+    "w": 28
+   },
+   {
+    "a": "Celie",
+    "b": "Sofia",
+    "w": 23
+   },
+   {
+    "a": "Albert",
+    "b": "Shug",
+    "w": 22
+   },
+   {
+    "a": "Celie",
+    "b": "Olivia",
+    "w": 21
+   },
+   {
+    "a": "Celie",
+    "b": "Corrine",
+    "w": 21
+   },
+   {
+    "a": "Olivia",
+    "b": "Samuel",
+    "w": 20
+   },
+   {
+    "a": "Harpo",
+    "b": "Squeak",
+    "w": 18
+   },
+   {
+    "a": "Olivia",
+    "b": "Tashi",
+    "w": 17
+   },
+   {
+    "a": "Albert",
+    "b": "Celie",
+    "w": 16
+   },
+   {
+    "a": "Sofia",
+    "b": "Squeak",
+    "w": 16
+   },
+   {
+    "a": "Corrine",
+    "b": "Olivia",
+    "w": 16
+   },
+   {
+    "a": "Celie",
+    "b": "Olinka",
+    "w": 16
+   },
+   {
+    "a": "Olinka",
+    "b": "Samuel",
+    "w": 16
+   },
+   {
+    "a": "Shug",
+    "b": "Squeak",
+    "w": 15
+   },
+   {
+    "a": "Nettie",
+    "b": "Sofia",
+    "w": 14
+   },
+   {
+    "a": "Nettie",
+    "b": "Samuel",
+    "w": 14
+   },
+   {
+    "a": "Samuel",
+    "b": "Tashi",
+    "w": 14
+   },
+   {
+    "a": "Celie",
+    "b": "Tashi",
+    "w": 13
+   },
+   {
+    "a": "Corrine",
+    "b": "Olinka",
+    "w": 13
+   },
+   {
+    "a": "Albert",
+    "b": "Harpo",
+    "w": 12
+   },
+   {
+    "a": "Harpo",
+    "b": "Nettie",
+    "w": 12
+   },
+   {
+    "a": "Albert",
+    "b": "Nettie",
+    "w": 12
+   },
+   {
+    "a": "Nettie",
+    "b": "Olivia",
+    "w": 11
+   },
+   {
+    "a": "Olinka",
+    "b": "Olivia",
+    "w": 11
+   },
+   {
+    "a": "Corrine",
+    "b": "Nettie",
+    "w": 10
+   },
+   {
+    "a": "Olinka",
+    "b": "Tashi",
+    "w": 10
+   },
+   {
+    "a": "Nettie",
+    "b": "Olinka",
+    "w": 8
+   },
+   {
+    "a": "Nettie",
+    "b": "Tashi",
+    "w": 8
+   },
+   {
+    "a": "Corrine",
+    "b": "Tashi",
+    "w": 8
+   },
+   {
+    "a": "Albert",
+    "b": "Sofia",
+    "w": 7
+   },
+   {
+    "a": "Albert",
+    "b": "Samuel",
+    "w": 5
+   },
+   {
+    "a": "Celie",
+    "b": "Squeak",
+    "w": 4
+   },
+   {
+    "a": "Nettie",
+    "b": "Squeak",
+    "w": 4
+   },
+   {
+    "a": "Olivia",
+    "b": "Shug",
+    "w": 3
+   },
+   {
+    "a": "Albert",
+    "b": "Olivia",
+    "w": 3
+   },
+   {
+    "a": "Albert",
+    "b": "Corrine",
+    "w": 3
+   }
+  ],
+  "slices": 10,
+  "method": "The most-named proper nouns in HathiTrust's per-page word counts (can include places). Two are linked when named on the same page 3+ times. Columns are tenths of the book."
+ }
+}

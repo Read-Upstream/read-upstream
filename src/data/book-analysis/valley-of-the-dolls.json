@@ -1,0 +1,861 @@
+{
+ "slug": "valley-of-the-dolls",
+ "source": {
+  "name": "HathiTrust",
+  "id": "uc1.32106006283888",
+  "title": "Valley of the dolls, a novel.",
+  "url": "https://babel.hathitrust.org/cgi/pt?id=uc1.32106006283888",
+  "edition": "1966"
+ },
+ "method": "word-counts",
+ "auto": true,
+ "role": "page",
+ "label": null,
+ "words": 164033,
+ "sentences": 19000,
+ "pages": 457,
+ "hours_silent": 10.9,
+ "hours_aloud": 18.2,
+ "difficulty": {
+  "fk_grade": 3.1,
+  "words_per_sentence": 8.6,
+  "median_sentence": null,
+  "long_sentence_share": null,
+  "syllables_per_word": 1.3
+ },
+ "dialogue_share": null,
+ "generated": "2026-12-10",
+ "vocabulary": {
+  "unique_words": 8874,
+  "ttr_1000": 0.402,
+  "rare_share": 0.0238,
+  "distinctive": [
+   {
+    "w": "naturedly",
+    "n": 8
+   },
+   {
+    "w": "sonofabitch",
+    "n": 9
+   },
+   {
+    "w": "wearily",
+    "n": 13
+   },
+   {
+    "w": "shrieked",
+    "n": 12
+   },
+   {
+    "w": "starlets",
+    "n": 9
+   },
+   {
+    "w": "motioned",
+    "n": 13
+   },
+   {
+    "w": "sipped",
+    "n": 21
+   },
+   {
+    "w": "goddam",
+    "n": 19
+   },
+   {
+    "w": "leaped",
+    "n": 17
+   },
+   {
+    "w": "sobbed",
+    "n": 18
+   },
+   {
+    "w": "louse",
+    "n": 11
+   },
+   {
+    "w": "stroked",
+    "n": 20
+   },
+   {
+    "w": "grinned",
+    "n": 20
+   },
+   {
+    "w": "sighed",
+    "n": 33
+   },
+   {
+    "w": "waistline",
+    "n": 12
+   },
+   {
+    "w": "cinch",
+    "n": 10
+   },
+   {
+    "w": "nodded",
+    "n": 55
+   },
+   {
+    "w": "matinee",
+    "n": 14
+   },
+   {
+    "w": "smiled",
+    "n": 150
+   },
+   {
+    "w": "snuggled",
+    "n": 9
+   },
+   {
+    "w": "shrugged",
+    "n": 41
+   },
+   {
+    "w": "scribbled",
+    "n": 11
+   },
+   {
+    "w": "mink",
+    "n": 26
+   },
+   {
+    "w": "doorman",
+    "n": 11
+   }
+  ],
+  "words_to_know": [
+   {
+    "w": "sighed",
+    "n": 33
+   },
+   {
+    "w": "sipped",
+    "n": 21
+   },
+   {
+    "w": "stroked",
+    "n": 20
+   },
+   {
+    "w": "grinned",
+    "n": 20
+   },
+   {
+    "w": "goddam",
+    "n": 19
+   },
+   {
+    "w": "sobbed",
+    "n": 18
+   },
+   {
+    "w": "leaped",
+    "n": 17
+   },
+   {
+    "w": "matinee",
+    "n": 14
+   },
+   {
+    "w": "wearily",
+    "n": 13
+   },
+   {
+    "w": "motioned",
+    "n": 13
+   },
+   {
+    "w": "waistline",
+    "n": 12
+   },
+   {
+    "w": "shrieked",
+    "n": 12
+   },
+   {
+    "w": "dashed",
+    "n": 12
+   },
+   {
+    "w": "scribbled",
+    "n": 11
+   },
+   {
+    "w": "louse",
+    "n": 11
+   },
+   {
+    "w": "doorman",
+    "n": 11
+   },
+   {
+    "w": "dialed",
+    "n": 11
+   },
+   {
+    "w": "weakly",
+    "n": 10
+   },
+   {
+    "w": "vaudeville",
+    "n": 10
+   },
+   {
+    "w": "stinking",
+    "n": 10
+   },
+   {
+    "w": "cinch",
+    "n": 10
+   },
+   {
+    "w": "cheerfully",
+    "n": 10
+   },
+   {
+    "w": "winked",
+    "n": 9
+   },
+   {
+    "w": "undressed",
+    "n": 9
+   },
+   {
+    "w": "typewriter",
+    "n": 9
+   },
+   {
+    "w": "starlets",
+    "n": 9
+   },
+   {
+    "w": "sonofabitch",
+    "n": 9
+   },
+   {
+    "w": "snuggled",
+    "n": 9
+   },
+   {
+    "w": "patted",
+    "n": 9
+   },
+   {
+    "w": "faintly",
+    "n": 9
+   }
+  ]
+ },
+ "arc": {
+  "points": [
+   1.69,
+   1.631,
+   1.561,
+   1.557,
+   1.543,
+   1.481,
+   1.311,
+   1.214,
+   1.155,
+   1.087,
+   1.064,
+   1.048,
+   0.975,
+   0.9,
+   0.864,
+   0.942,
+   0.926,
+   0.859,
+   0.811,
+   0.754,
+   0.751,
+   0.755,
+   0.736,
+   0.734,
+   0.708,
+   0.729,
+   0.77,
+   0.82,
+   0.822,
+   0.772,
+   0.683,
+   0.671,
+   0.604,
+   0.578,
+   0.588,
+   0.626,
+   0.602,
+   0.586,
+   0.544,
+   0.582,
+   0.543,
+   0.555,
+   0.473,
+   0.351,
+   0.188,
+   0.083,
+   0.051,
+   0.129,
+   0.133,
+   0.17,
+   0.061,
+   -0.006,
+   -0.092,
+   -0.149,
+   -0.219,
+   -0.378,
+   -0.634,
+   -0.786,
+   -0.923,
+   -0.907,
+   -0.907,
+   -0.866,
+   -0.748,
+   -0.646,
+   -0.489,
+   -0.339,
+   -0.316,
+   -0.34,
+   -0.378,
+   -0.399,
+   -0.497,
+   -0.774,
+   -1.034,
+   -1.37,
+   -1.749,
+   -2.015,
+   -2.185,
+   -2.393,
+   -2.528,
+   -2.531,
+   -2.397,
+   -2.237,
+   -1.961,
+   -1.505,
+   -1.127,
+   -0.803,
+   -0.469,
+   -0.257,
+   -0.125,
+   -0.057,
+   0.015,
+   0.028,
+   -0.086,
+   -0.16,
+   -0.273,
+   -0.332,
+   -0.353,
+   -0.365,
+   -0.344,
+   -0.369
+  ],
+  "chapter_marks": [],
+  "method": "VADER word sentiment on each page's word counts (no text), 100 equal slices, smoothed, z-scored"
+ },
+ "cast": {
+  "nodes": [
+   {
+    "id": "Anne",
+    "mentions": 1073,
+    "first_chapter": 1,
+    "by_chapter": [
+     131,
+     161,
+     123,
+     97,
+     78,
+     56,
+     75,
+     156,
+     85,
+     111
+    ]
+   },
+   {
+    "id": "Lyon",
+    "mentions": 702,
+    "first_chapter": 1,
+    "by_chapter": [
+     67,
+     63,
+     65,
+     116,
+     58,
+     19,
+     5,
+     4,
+     108,
+     197
+    ]
+   },
+   {
+    "id": "Helen",
+    "mentions": 472,
+    "first_chapter": 1,
+    "by_chapter": [
+     15,
+     130,
+     154,
+     89,
+     9,
+     10,
+     55,
+     5,
+     2,
+     3
+    ]
+   },
+   {
+    "id": "Jennifer",
+    "mentions": 432,
+    "first_chapter": 2,
+    "by_chapter": [
+     0,
+     29,
+     16,
+     82,
+     70,
+     107,
+     22,
+     92,
+     3,
+     11
+    ]
+   },
+   {
+    "id": "Henry",
+    "mentions": 407,
+    "first_chapter": 1,
+    "by_chapter": [
+     61,
+     54,
+     71,
+     77,
+     34,
+     31,
+     0,
+     6,
+     34,
+     39
+    ]
+   },
+   {
+    "id": "Allen",
+    "mentions": 271,
+    "first_chapter": 1,
+    "by_chapter": [
+     103,
+     76,
+     37,
+     40,
+     2,
+     1,
+     9,
+     2,
+     1,
+     0
+    ]
+   },
+   {
+    "id": "Tony",
+    "mentions": 219,
+    "first_chapter": 2,
+    "by_chapter": [
+     0,
+     11,
+     16,
+     17,
+     106,
+     60,
+     1,
+     4,
+     4,
+     0
+    ]
+   },
+   {
+    "id": "Kevin",
+    "mentions": 214,
+    "first_chapter": 6,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     10,
+     61,
+     51,
+     90,
+     2
+    ]
+   },
+   {
+    "id": "Gino",
+    "mentions": 150,
+    "first_chapter": 1,
+    "by_chapter": [
+     54,
+     33,
+     37,
+     19,
+     1,
+     0,
+     6,
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "id": "York",
+    "mentions": 145,
+    "first_chapter": 1,
+    "by_chapter": [
+     18,
+     8,
+     14,
+     28,
+     27,
+     11,
+     8,
+     6,
+     10,
+     15
+    ]
+   },
+   {
+    "id": "George",
+    "mentions": 114,
+    "first_chapter": 1,
+    "by_chapter": [
+     21,
+     2,
+     2,
+     2,
+     4,
+     0,
+     0,
+     0,
+     29,
+     54
+    ]
+   },
+   {
+    "id": "Miriam",
+    "mentions": 114,
+    "first_chapter": 4,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     3,
+     53,
+     58,
+     0,
+     0,
+     0,
+     0
+    ]
+   }
+  ],
+  "edges": [
+   {
+    "a": "Anne",
+    "b": "Lyon",
+    "w": 165
+   },
+   {
+    "a": "Anne",
+    "b": "Henry",
+    "w": 117
+   },
+   {
+    "a": "Henry",
+    "b": "Lyon",
+    "w": 97
+   },
+   {
+    "a": "Anne",
+    "b": "Helen",
+    "w": 95
+   },
+   {
+    "a": "Anne",
+    "b": "Jennifer",
+    "w": 91
+   },
+   {
+    "a": "Allen",
+    "b": "Anne",
+    "w": 80
+   },
+   {
+    "a": "Anne",
+    "b": "York",
+    "w": 71
+   },
+   {
+    "a": "Anne",
+    "b": "Kevin",
+    "w": 63
+   },
+   {
+    "a": "Lyon",
+    "b": "York",
+    "w": 54
+   },
+   {
+    "a": "Jennifer",
+    "b": "Lyon",
+    "w": 53
+   },
+   {
+    "a": "Helen",
+    "b": "Henry",
+    "w": 49
+   },
+   {
+    "a": "Jennifer",
+    "b": "Tony",
+    "w": 49
+   },
+   {
+    "a": "Helen",
+    "b": "Lyon",
+    "w": 48
+   },
+   {
+    "a": "Henry",
+    "b": "Jennifer",
+    "w": 48
+   },
+   {
+    "a": "Allen",
+    "b": "Lyon",
+    "w": 47
+   },
+   {
+    "a": "Anne",
+    "b": "Gino",
+    "w": 46
+   },
+   {
+    "a": "Allen",
+    "b": "Gino",
+    "w": 42
+   },
+   {
+    "a": "Anne",
+    "b": "George",
+    "w": 41
+   },
+   {
+    "a": "George",
+    "b": "Lyon",
+    "w": 39
+   },
+   {
+    "a": "Allen",
+    "b": "Henry",
+    "w": 39
+   },
+   {
+    "a": "Allen",
+    "b": "Helen",
+    "w": 39
+   },
+   {
+    "a": "Anne",
+    "b": "Tony",
+    "w": 38
+   },
+   {
+    "a": "Henry",
+    "b": "York",
+    "w": 37
+   },
+   {
+    "a": "Gino",
+    "b": "Helen",
+    "w": 33
+   },
+   {
+    "a": "Jennifer",
+    "b": "York",
+    "w": 33
+   },
+   {
+    "a": "Helen",
+    "b": "York",
+    "w": 29
+   },
+   {
+    "a": "Miriam",
+    "b": "Tony",
+    "w": 27
+   },
+   {
+    "a": "Helen",
+    "b": "Jennifer",
+    "w": 25
+   },
+   {
+    "a": "Kevin",
+    "b": "Lyon",
+    "w": 25
+   },
+   {
+    "a": "George",
+    "b": "Henry",
+    "w": 23
+   },
+   {
+    "a": "Henry",
+    "b": "Tony",
+    "w": 22
+   },
+   {
+    "a": "Allen",
+    "b": "York",
+    "w": 21
+   },
+   {
+    "a": "Lyon",
+    "b": "Tony",
+    "w": 21
+   },
+   {
+    "a": "Jennifer",
+    "b": "Miriam",
+    "w": 21
+   },
+   {
+    "a": "Jennifer",
+    "b": "Kevin",
+    "w": 20
+   },
+   {
+    "a": "Gino",
+    "b": "Lyon",
+    "w": 19
+   },
+   {
+    "a": "Gino",
+    "b": "Henry",
+    "w": 18
+   },
+   {
+    "a": "George",
+    "b": "York",
+    "w": 14
+   },
+   {
+    "a": "Allen",
+    "b": "Jennifer",
+    "w": 13
+   },
+   {
+    "a": "Helen",
+    "b": "Tony",
+    "w": 11
+   },
+   {
+    "a": "Tony",
+    "b": "York",
+    "w": 11
+   },
+   {
+    "a": "Henry",
+    "b": "Kevin",
+    "w": 11
+   },
+   {
+    "a": "Gino",
+    "b": "York",
+    "w": 10
+   },
+   {
+    "a": "Helen",
+    "b": "Kevin",
+    "w": 10
+   },
+   {
+    "a": "Kevin",
+    "b": "York",
+    "w": 10
+   },
+   {
+    "a": "Allen",
+    "b": "George",
+    "w": 9
+   },
+   {
+    "a": "Anne",
+    "b": "Miriam",
+    "w": 9
+   },
+   {
+    "a": "George",
+    "b": "Helen",
+    "w": 8
+   },
+   {
+    "a": "Allen",
+    "b": "Tony",
+    "w": 8
+   },
+   {
+    "a": "Gino",
+    "b": "Tony",
+    "w": 8
+   },
+   {
+    "a": "George",
+    "b": "Jennifer",
+    "w": 8
+   },
+   {
+    "a": "Gino",
+    "b": "Jennifer",
+    "w": 7
+   },
+   {
+    "a": "Henry",
+    "b": "Miriam",
+    "w": 7
+   },
+   {
+    "a": "Miriam",
+    "b": "York",
+    "w": 5
+   },
+   {
+    "a": "Lyon",
+    "b": "Miriam",
+    "w": 4
+   },
+   {
+    "a": "Allen",
+    "b": "Kevin",
+    "w": 4
+   },
+   {
+    "a": "George",
+    "b": "Gino",
+    "w": 3
+   },
+   {
+    "a": "George",
+    "b": "Tony",
+    "w": 3
+   }
+  ],
+  "slices": 10,
+  "method": "The most-named proper nouns in HathiTrust's per-page word counts (can include places). Two are linked when named on the same page 3+ times. Columns are tenths of the book."
+ }
+}

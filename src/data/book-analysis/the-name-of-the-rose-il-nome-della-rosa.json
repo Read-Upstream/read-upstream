@@ -1,0 +1,861 @@
+{
+ "slug": "the-name-of-the-rose-il-nome-della-rosa",
+ "source": {
+  "name": "HathiTrust",
+  "id": "wu.89085145860",
+  "title": "The name of the rose /",
+  "url": "https://babel.hathitrust.org/cgi/pt?id=wu.89085145860",
+  "edition": "1984"
+ },
+ "method": "word-counts",
+ "auto": true,
+ "role": "page",
+ "label": null,
+ "words": 186793,
+ "sentences": 9686,
+ "pages": 516,
+ "hours_silent": 12.5,
+ "hours_aloud": 20.8,
+ "difficulty": {
+  "fk_grade": 8.6,
+  "words_per_sentence": 19.3,
+  "median_sentence": null,
+  "long_sentence_share": null,
+  "syllables_per_word": 1.41
+ },
+ "dialogue_share": null,
+ "generated": "2026-12-10",
+ "vocabulary": {
+  "unique_words": 12968,
+  "ttr_1000": 0.427,
+  "rare_share": 0.0433,
+  "distinctive": [
+   {
+    "w": "cellarer",
+    "n": 133
+   },
+   {
+    "w": "scriptorium",
+    "n": 92
+   },
+   {
+    "w": "heptagonal",
+    "n": 23
+   },
+   {
+    "w": "swineherds",
+    "n": 10
+   },
+   {
+    "w": "heresiarch",
+    "n": 9
+   },
+   {
+    "w": "compline",
+    "n": 26
+   },
+   {
+    "w": "quatuor",
+    "n": 14
+   },
+   {
+    "w": "refectory",
+    "n": 40
+   },
+   {
+    "w": "finis",
+    "n": 39
+   },
+   {
+    "w": "reliquaries",
+    "n": 9
+   },
+   {
+    "w": "matins",
+    "n": 15
+   },
+   {
+    "w": "parchments",
+    "n": 11
+   },
+   {
+    "w": "cowls",
+    "n": 8
+   },
+   {
+    "w": "abbot",
+    "n": 319
+   },
+   {
+    "w": "syllogism",
+    "n": 11
+   },
+   {
+    "w": "herbalist",
+    "n": 17
+   },
+   {
+    "w": "tympanum",
+    "n": 10
+   },
+   {
+    "w": "penitence",
+    "n": 13
+   },
+   {
+    "w": "murmured",
+    "n": 23
+   },
+   {
+    "w": "sainted",
+    "n": 10
+   },
+   {
+    "w": "inquisitors",
+    "n": 17
+   },
+   {
+    "w": "abbots",
+    "n": 17
+   },
+   {
+    "w": "abbeys",
+    "n": 11
+   },
+   {
+    "w": "heretics",
+    "n": 63
+   }
+  ],
+  "words_to_know": [
+   {
+    "w": "heretics",
+    "n": 63
+   },
+   {
+    "w": "refectory",
+    "n": 40
+   },
+   {
+    "w": "finis",
+    "n": 39
+   },
+   {
+    "w": "heretic",
+    "n": 37
+   },
+   {
+    "w": "inquisitor",
+    "n": 35
+   },
+   {
+    "w": "archers",
+    "n": 33
+   },
+   {
+    "w": "shepherds",
+    "n": 32
+   },
+   {
+    "w": "parchment",
+    "n": 30
+   },
+   {
+    "w": "heretical",
+    "n": 29
+   },
+   {
+    "w": "novices",
+    "n": 27
+   },
+   {
+    "w": "diabolical",
+    "n": 27
+   },
+   {
+    "w": "cloister",
+    "n": 26
+   },
+   {
+    "w": "venerable",
+    "n": 23
+   },
+   {
+    "w": "murmured",
+    "n": 23
+   },
+   {
+    "w": "infidels",
+    "n": 23
+   },
+   {
+    "w": "crypt",
+    "n": 23
+   },
+   {
+    "w": "wondrous",
+    "n": 21
+   },
+   {
+    "w": "trembling",
+    "n": 21
+   },
+   {
+    "w": "penance",
+    "n": 21
+   },
+   {
+    "w": "dormitory",
+    "n": 20
+   },
+   {
+    "w": "glimpsed",
+    "n": 19
+   },
+   {
+    "w": "virtuous",
+    "n": 18
+   },
+   {
+    "w": "uttered",
+    "n": 18
+   },
+   {
+    "w": "preachers",
+    "n": 18
+   },
+   {
+    "w": "perverse",
+    "n": 18
+   },
+   {
+    "w": "lepers",
+    "n": 17
+   },
+   {
+    "w": "inquisitors",
+    "n": 17
+   },
+   {
+    "w": "herbalist",
+    "n": 17
+   },
+   {
+    "w": "carnal",
+    "n": 17
+   },
+   {
+    "w": "abbots",
+    "n": 17
+   }
+  ]
+ },
+ "arc": {
+  "points": [
+   2.509,
+   2.395,
+   2.294,
+   2.183,
+   2.042,
+   1.781,
+   1.773,
+   1.8,
+   1.728,
+   1.697,
+   1.704,
+   1.741,
+   1.748,
+   1.792,
+   1.721,
+   1.417,
+   1.054,
+   0.755,
+   0.462,
+   0.18,
+   -0.075,
+   -0.229,
+   -0.386,
+   -0.434,
+   -0.341,
+   -0.2,
+   -0.091,
+   0.027,
+   0.068,
+   -0.016,
+   -0.127,
+   -0.19,
+   -0.209,
+   -0.256,
+   -0.298,
+   -0.326,
+   -0.413,
+   -0.367,
+   -0.265,
+   -0.175,
+   -0.117,
+   -0.106,
+   -0.083,
+   -0.125,
+   -0.198,
+   -0.215,
+   -0.323,
+   -0.349,
+   -0.348,
+   -0.352,
+   -0.391,
+   -0.473,
+   -0.467,
+   -0.369,
+   -0.262,
+   -0.092,
+   0.021,
+   0.089,
+   0.165,
+   0.259,
+   0.383,
+   0.456,
+   0.503,
+   0.476,
+   0.323,
+   0.126,
+   -0.067,
+   -0.295,
+   -0.554,
+   -0.843,
+   -1.127,
+   -1.453,
+   -1.699,
+   -1.799,
+   -1.821,
+   -1.817,
+   -1.72,
+   -1.546,
+   -1.301,
+   -0.991,
+   -0.697,
+   -0.412,
+   -0.204,
+   -0.031,
+   0.135,
+   0.214,
+   0.226,
+   0.171,
+   -0.007,
+   -0.161,
+   -0.364,
+   -0.51,
+   -0.667,
+   -0.837,
+   -0.976,
+   -1.092,
+   -1.175,
+   -1.192,
+   -1.209,
+   -1.177
+  ],
+  "chapter_marks": [],
+  "method": "VADER word sentiment on each page's word counts (no text), 100 equal slices, smoothed, z-scored"
+ },
+ "cast": {
+  "nodes": [
+   {
+    "id": "William",
+    "mentions": 792,
+    "first_chapter": 1,
+    "by_chapter": [
+     59,
+     101,
+     121,
+     67,
+     35,
+     72,
+     82,
+     100,
+     62,
+     93
+    ]
+   },
+   {
+    "id": "Malachi",
+    "mentions": 180,
+    "first_chapter": 2,
+    "by_chapter": [
+     0,
+     20,
+     14,
+     15,
+     1,
+     12,
+     5,
+     48,
+     51,
+     14
+    ]
+   },
+   {
+    "id": "Berengar",
+    "mentions": 158,
+    "first_chapter": 2,
+    "by_chapter": [
+     0,
+     12,
+     63,
+     12,
+     4,
+     31,
+     8,
+     4,
+     11,
+     13
+    ]
+   },
+   {
+    "id": "Jorge",
+    "mentions": 152,
+    "first_chapter": 2,
+    "by_chapter": [
+     0,
+     18,
+     38,
+     4,
+     0,
+     0,
+     6,
+     6,
+     26,
+     54
+    ]
+   },
+   {
+    "id": "Ubertino",
+    "mentions": 144,
+    "first_chapter": 1,
+    "by_chapter": [
+     11,
+     39,
+     6,
+     7,
+     20,
+     25,
+     14,
+     14,
+     8,
+     0
+    ]
+   },
+   {
+    "id": "Bernard",
+    "mentions": 136,
+    "first_chapter": 2,
+    "by_chapter": [
+     0,
+     1,
+     1,
+     1,
+     12,
+     0,
+     38,
+     67,
+     15,
+     1
+    ]
+   },
+   {
+    "id": "Severinus",
+    "mentions": 130,
+    "first_chapter": 1,
+    "by_chapter": [
+     1,
+     17,
+     13,
+     1,
+     2,
+     26,
+     11,
+     44,
+     3,
+     12
+    ]
+   },
+   {
+    "id": "Venantius",
+    "mentions": 127,
+    "first_chapter": 2,
+    "by_chapter": [
+     0,
+     9,
+     41,
+     21,
+     7,
+     21,
+     9,
+     4,
+     4,
+     11
+    ]
+   },
+   {
+    "id": "Benno",
+    "mentions": 117,
+    "first_chapter": 2,
+    "by_chapter": [
+     0,
+     2,
+     42,
+     9,
+     0,
+     1,
+     0,
+     37,
+     18,
+     8
+    ]
+   },
+   {
+    "id": "Michael",
+    "mentions": 116,
+    "first_chapter": 1,
+    "by_chapter": [
+     1,
+     6,
+     5,
+     1,
+     34,
+     20,
+     24,
+     17,
+     7,
+     1
+    ]
+   },
+   {
+    "id": "Adso",
+    "mentions": 109,
+    "first_chapter": 1,
+    "by_chapter": [
+     23,
+     6,
+     10,
+     12,
+     8,
+     18,
+     8,
+     7,
+     6,
+     11
+    ]
+   },
+   {
+    "id": "Salvatore",
+    "mentions": 102,
+    "first_chapter": 1,
+    "by_chapter": [
+     7,
+     4,
+     6,
+     22,
+     5,
+     19,
+     13,
+     15,
+     10,
+     1
+    ]
+   }
+  ],
+  "edges": [
+   {
+    "a": "Venantius",
+    "b": "William",
+    "w": 55
+   },
+   {
+    "a": "Adso",
+    "b": "William",
+    "w": 53
+   },
+   {
+    "a": "Berengar",
+    "b": "William",
+    "w": 51
+   },
+   {
+    "a": "Jorge",
+    "b": "William",
+    "w": 51
+   },
+   {
+    "a": "Ubertino",
+    "b": "William",
+    "w": 48
+   },
+   {
+    "a": "Malachi",
+    "b": "William",
+    "w": 47
+   },
+   {
+    "a": "Severinus",
+    "b": "William",
+    "w": 45
+   },
+   {
+    "a": "Bernard",
+    "b": "William",
+    "w": 42
+   },
+   {
+    "a": "Benno",
+    "b": "William",
+    "w": 37
+   },
+   {
+    "a": "Michael",
+    "b": "William",
+    "w": 35
+   },
+   {
+    "a": "Salvatore",
+    "b": "William",
+    "w": 35
+   },
+   {
+    "a": "Berengar",
+    "b": "Venantius",
+    "w": 35
+   },
+   {
+    "a": "Berengar",
+    "b": "Malachi",
+    "w": 29
+   },
+   {
+    "a": "Michael",
+    "b": "Ubertino",
+    "w": 26
+   },
+   {
+    "a": "Malachi",
+    "b": "Venantius",
+    "w": 25
+   },
+   {
+    "a": "Benno",
+    "b": "Malachi",
+    "w": 25
+   },
+   {
+    "a": "Severinus",
+    "b": "Venantius",
+    "w": 20
+   },
+   {
+    "a": "Benno",
+    "b": "Berengar",
+    "w": 20
+   },
+   {
+    "a": "Berengar",
+    "b": "Severinus",
+    "w": 19
+   },
+   {
+    "a": "Benno",
+    "b": "Venantius",
+    "w": 19
+   },
+   {
+    "a": "Jorge",
+    "b": "Malachi",
+    "w": 17
+   },
+   {
+    "a": "Benno",
+    "b": "Jorge",
+    "w": 17
+   },
+   {
+    "a": "Adso",
+    "b": "Venantius",
+    "w": 16
+   },
+   {
+    "a": "Malachi",
+    "b": "Severinus",
+    "w": 16
+   },
+   {
+    "a": "Salvatore",
+    "b": "Ubertino",
+    "w": 15
+   },
+   {
+    "a": "Jorge",
+    "b": "Venantius",
+    "w": 15
+   },
+   {
+    "a": "Adso",
+    "b": "Berengar",
+    "w": 15
+   },
+   {
+    "a": "Bernard",
+    "b": "Salvatore",
+    "w": 15
+   },
+   {
+    "a": "Berengar",
+    "b": "Jorge",
+    "w": 14
+   },
+   {
+    "a": "Bernard",
+    "b": "Michael",
+    "w": 14
+   },
+   {
+    "a": "Bernard",
+    "b": "Ubertino",
+    "w": 13
+   },
+   {
+    "a": "Adso",
+    "b": "Severinus",
+    "w": 11
+   },
+   {
+    "a": "Benno",
+    "b": "Severinus",
+    "w": 11
+   },
+   {
+    "a": "Bernard",
+    "b": "Malachi",
+    "w": 11
+   },
+   {
+    "a": "Adso",
+    "b": "Ubertino",
+    "w": 10
+   },
+   {
+    "a": "Jorge",
+    "b": "Severinus",
+    "w": 10
+   },
+   {
+    "a": "Adso",
+    "b": "Malachi",
+    "w": 10
+   },
+   {
+    "a": "Adso",
+    "b": "Jorge",
+    "w": 10
+   },
+   {
+    "a": "Adso",
+    "b": "Salvatore",
+    "w": 10
+   },
+   {
+    "a": "Bernard",
+    "b": "Severinus",
+    "w": 10
+   },
+   {
+    "a": "Salvatore",
+    "b": "Venantius",
+    "w": 9
+   },
+   {
+    "a": "Adso",
+    "b": "Bernard",
+    "w": 9
+   },
+   {
+    "a": "Adso",
+    "b": "Benno",
+    "w": 8
+   },
+   {
+    "a": "Malachi",
+    "b": "Salvatore",
+    "w": 8
+   },
+   {
+    "a": "Berengar",
+    "b": "Salvatore",
+    "w": 7
+   },
+   {
+    "a": "Benno",
+    "b": "Bernard",
+    "w": 7
+   },
+   {
+    "a": "Berengar",
+    "b": "Michael",
+    "w": 6
+   },
+   {
+    "a": "Berengar",
+    "b": "Ubertino",
+    "w": 6
+   },
+   {
+    "a": "Bernard",
+    "b": "Jorge",
+    "w": 6
+   },
+   {
+    "a": "Michael",
+    "b": "Salvatore",
+    "w": 6
+   },
+   {
+    "a": "Berengar",
+    "b": "Bernard",
+    "w": 5
+   },
+   {
+    "a": "Bernard",
+    "b": "Venantius",
+    "w": 5
+   },
+   {
+    "a": "Ubertino",
+    "b": "Venantius",
+    "w": 4
+   },
+   {
+    "a": "Benno",
+    "b": "Ubertino",
+    "w": 3
+   },
+   {
+    "a": "Benno",
+    "b": "Salvatore",
+    "w": 3
+   },
+   {
+    "a": "Michael",
+    "b": "Venantius",
+    "w": 3
+   },
+   {
+    "a": "Adso",
+    "b": "Michael",
+    "w": 3
+   },
+   {
+    "a": "Salvatore",
+    "b": "Severinus",
+    "w": 3
+   }
+  ],
+  "slices": 10,
+  "method": "The most-named proper nouns in HathiTrust's per-page word counts (can include places). Two are linked when named on the same page 3+ times. Columns are tenths of the book."
+ }
+}

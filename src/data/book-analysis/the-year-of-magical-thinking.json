@@ -1,0 +1,826 @@
+{
+ "slug": "the-year-of-magical-thinking",
+ "source": {
+  "name": "HathiTrust",
+  "id": "mdp.39015062555282",
+  "title": "The year of magical thinking /",
+  "url": "https://babel.hathitrust.org/cgi/pt?id=mdp.39015062555282",
+  "edition": "2005"
+ },
+ "method": "word-counts",
+ "auto": true,
+ "role": "page",
+ "label": null,
+ "words": 51009,
+ "sentences": 3207,
+ "pages": 235,
+ "hours_silent": 3.4,
+ "hours_aloud": 5.7,
+ "difficulty": {
+  "fk_grade": 7.2,
+  "words_per_sentence": 15.9,
+  "median_sentence": null,
+  "long_sentence_share": null,
+  "syllables_per_word": 1.4
+ },
+ "dialogue_share": null,
+ "generated": "2026-12-10",
+ "vocabulary": {
+  "unique_words": 6068,
+  "ttr_1000": 0.411,
+  "rare_share": 0.0288,
+  "distinctive": [
+   {
+    "w": "trach",
+    "n": 17
+   },
+   {
+    "w": "gardenias",
+    "n": 8
+   },
+   {
+    "w": "leis",
+    "n": 8
+   },
+   {
+    "w": "bereaved",
+    "n": 8
+   },
+   {
+    "w": "bereavement",
+    "n": 8
+   },
+   {
+    "w": "autopsy",
+    "n": 24
+   },
+   {
+    "w": "paramedics",
+    "n": 10
+   },
+   {
+    "w": "vortex",
+    "n": 10
+   },
+   {
+    "w": "grief",
+    "n": 40
+   },
+   {
+    "w": "whispered",
+    "n": 9
+   },
+   {
+    "w": "mourning",
+    "n": 16
+   },
+   {
+    "w": "cardiac",
+    "n": 19
+   },
+   {
+    "w": "artery",
+    "n": 12
+   },
+   {
+    "w": "ambulance",
+    "n": 29
+   },
+   {
+    "w": "pity",
+    "n": 18
+   },
+   {
+    "w": "pneumonia",
+    "n": 10
+   },
+   {
+    "w": "candles",
+    "n": 11
+   },
+   {
+    "w": "altar",
+    "n": 10
+   },
+   {
+    "w": "remembered",
+    "n": 29
+   },
+   {
+    "w": "faint",
+    "n": 8
+   },
+   {
+    "w": "seemed",
+    "n": 85
+   },
+   {
+    "w": "elevator",
+    "n": 11
+   },
+   {
+    "w": "dinner",
+    "n": 70
+   },
+   {
+    "w": "flew",
+    "n": 14
+   }
+  ],
+  "words_to_know": [
+   {
+    "w": "bereavement",
+    "n": 8
+   },
+   {
+    "w": "bereaved",
+    "n": 8
+   },
+   {
+    "w": "sepsis",
+    "n": 7
+   },
+   {
+    "w": "neuro",
+    "n": 7
+   },
+   {
+    "w": "escalator",
+    "n": 7
+   },
+   {
+    "w": "undertaker",
+    "n": 6
+   },
+   {
+    "w": "reread",
+    "n": 6
+   },
+   {
+    "w": "floes",
+    "n": 6
+   },
+   {
+    "w": "ventricular",
+    "n": 5
+   },
+   {
+    "w": "tarmac",
+    "n": 5
+   },
+   {
+    "w": "reconstruct",
+    "n": 5
+   },
+   {
+    "w": "peacocks",
+    "n": 5
+   },
+   {
+    "w": "impenetrable",
+    "n": 5
+   },
+   {
+    "w": "gurney",
+    "n": 5
+   },
+   {
+    "w": "edema",
+    "n": 5
+   },
+   {
+    "w": "dilated",
+    "n": 5
+   },
+   {
+    "w": "cubicle",
+    "n": 5
+   },
+   {
+    "w": "braided",
+    "n": 5
+   },
+   {
+    "w": "apprehension",
+    "n": 5
+   },
+   {
+    "w": "truckers",
+    "n": 4
+   },
+   {
+    "w": "syringes",
+    "n": 4
+   },
+   {
+    "w": "scrubs",
+    "n": 4
+   },
+   {
+    "w": "retrospect",
+    "n": 4
+   },
+   {
+    "w": "pacemaker",
+    "n": 4
+   },
+   {
+    "w": "motherless",
+    "n": 4
+   },
+   {
+    "w": "morph",
+    "n": 4
+   },
+   {
+    "w": "intubated",
+    "n": 4
+   },
+   {
+    "w": "fretted",
+    "n": 4
+   },
+   {
+    "w": "epinephrine",
+    "n": 4
+   },
+   {
+    "w": "doormen",
+    "n": 4
+   }
+  ]
+ },
+ "arc": {
+  "points": [
+   -0.001,
+   0.072,
+   0.061,
+   0.019,
+   0.029,
+   0.171,
+   0.179,
+   0.071,
+   -0.112,
+   -0.31,
+   -0.496,
+   -0.581,
+   -0.601,
+   -0.765,
+   -0.951,
+   -1.003,
+   -1.056,
+   -1.076,
+   -1.115,
+   -1.177,
+   -1.249,
+   -1.331,
+   -1.182,
+   -0.951,
+   -0.786,
+   -0.571,
+   -0.302,
+   -0.04,
+   0.25,
+   0.517,
+   0.723,
+   0.679,
+   0.572,
+   0.518,
+   0.465,
+   0.267,
+   0.224,
+   0.255,
+   0.243,
+   0.326,
+   0.558,
+   0.677,
+   0.725,
+   0.79,
+   1.008,
+   1.168,
+   1.222,
+   1.244,
+   1.159,
+   1.094,
+   1.148,
+   1.228,
+   1.242,
+   1.18,
+   1.015,
+   0.883,
+   0.848,
+   0.867,
+   0.786,
+   0.683,
+   0.485,
+   0.364,
+   0.207,
+   -0.025,
+   -0.228,
+   -0.506,
+   -0.746,
+   -0.865,
+   -0.98,
+   -0.895,
+   -0.932,
+   -0.839,
+   -0.578,
+   -0.344,
+   -0.085,
+   0.052,
+   0.059,
+   0.037,
+   -0.153,
+   -0.297,
+   -0.65,
+   -1.045,
+   -1.49,
+   -1.862,
+   -2.06,
+   -2.156,
+   -2.128,
+   -2.024,
+   -1.744,
+   -1.204,
+   -0.662,
+   -0.01,
+   0.573,
+   1.028,
+   1.487,
+   1.77,
+   2.053,
+   2.24,
+   2.292,
+   2.349
+  ],
+  "chapter_marks": [],
+  "method": "VADER word sentiment on each page's word counts (no text), 100 equal slices, smoothed, z-scored"
+ },
+ "cast": {
+  "nodes": [
+   {
+    "id": "John",
+    "mentions": 252,
+    "first_chapter": 1,
+    "by_chapter": [
+     24,
+     27,
+     14,
+     26,
+     14,
+     19,
+     31,
+     39,
+     18,
+     40
+    ]
+   },
+   {
+    "id": "Quintana",
+    "mentions": 141,
+    "first_chapter": 1,
+    "by_chapter": [
+     8,
+     10,
+     11,
+     21,
+     19,
+     20,
+     12,
+     24,
+     4,
+     12
+    ]
+   },
+   {
+    "id": "York",
+    "mentions": 75,
+    "first_chapter": 1,
+    "by_chapter": [
+     13,
+     7,
+     3,
+     10,
+     10,
+     13,
+     4,
+     6,
+     3,
+     6
+    ]
+   },
+   {
+    "id": "Israel",
+    "mentions": 45,
+    "first_chapter": 1,
+    "by_chapter": [
+     6,
+     2,
+     6,
+     10,
+     9,
+     4,
+     0,
+     3,
+     0,
+     5
+    ]
+   },
+   {
+    "id": "Beth",
+    "mentions": 44,
+    "first_chapter": 1,
+    "by_chapter": [
+     6,
+     2,
+     6,
+     10,
+     9,
+     4,
+     0,
+     3,
+     0,
+     4
+    ]
+   },
+   {
+    "id": "North",
+    "mentions": 40,
+    "first_chapter": 1,
+    "by_chapter": [
+     5,
+     2,
+     5,
+     8,
+     8,
+     4,
+     0,
+     3,
+     0,
+     5
+    ]
+   },
+   {
+    "id": "Los",
+    "mentions": 40,
+    "first_chapter": 2,
+    "by_chapter": [
+     0,
+     6,
+     2,
+     1,
+     18,
+     6,
+     3,
+     3,
+     0,
+     1
+    ]
+   },
+   {
+    "id": "Angeles",
+    "mentions": 40,
+    "first_chapter": 2,
+    "by_chapter": [
+     0,
+     6,
+     2,
+     1,
+     18,
+     6,
+     3,
+     3,
+     0,
+     1
+    ]
+   },
+   {
+    "id": "Gerry",
+    "mentions": 36,
+    "first_chapter": 2,
+    "by_chapter": [
+     0,
+     2,
+     5,
+     14,
+     7,
+     1,
+     3,
+     1,
+     0,
+     3
+    ]
+   },
+   {
+    "id": "California",
+    "mentions": 28,
+    "first_chapter": 1,
+    "by_chapter": [
+     2,
+     1,
+     4,
+     10,
+     2,
+     1,
+     2,
+     3,
+     2,
+     1
+    ]
+   },
+   {
+    "id": "Honolulu",
+    "mentions": 25,
+    "first_chapter": 1,
+    "by_chapter": [
+     1,
+     0,
+     1,
+     5,
+     5,
+     0,
+     1,
+     5,
+     0,
+     7
+    ]
+   },
+   {
+    "id": "Malibu",
+    "mentions": 23,
+    "first_chapter": 4,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     11,
+     2,
+     2,
+     1,
+     1,
+     0,
+     6
+    ]
+   }
+  ],
+  "edges": [
+   {
+    "a": "John",
+    "b": "Quintana",
+    "w": 69
+   },
+   {
+    "a": "John",
+    "b": "York",
+    "w": 34
+   },
+   {
+    "a": "Beth",
+    "b": "Israel",
+    "w": 33
+   },
+   {
+    "a": "Israel",
+    "b": "North",
+    "w": 30
+   },
+   {
+    "a": "Beth",
+    "b": "North",
+    "w": 30
+   },
+   {
+    "a": "Israel",
+    "b": "John",
+    "w": 23
+   },
+   {
+    "a": "Israel",
+    "b": "Quintana",
+    "w": 23
+   },
+   {
+    "a": "Angeles",
+    "b": "Los",
+    "w": 23
+   },
+   {
+    "a": "Beth",
+    "b": "John",
+    "w": 22
+   },
+   {
+    "a": "Quintana",
+    "b": "York",
+    "w": 22
+   },
+   {
+    "a": "Beth",
+    "b": "Quintana",
+    "w": 22
+   },
+   {
+    "a": "John",
+    "b": "North",
+    "w": 21
+   },
+   {
+    "a": "North",
+    "b": "Quintana",
+    "w": 21
+   },
+   {
+    "a": "California",
+    "b": "John",
+    "w": 16
+   },
+   {
+    "a": "John",
+    "b": "Los",
+    "w": 15
+   },
+   {
+    "a": "Angeles",
+    "b": "John",
+    "w": 15
+   },
+   {
+    "a": "Gerry",
+    "b": "Quintana",
+    "w": 14
+   },
+   {
+    "a": "Gerry",
+    "b": "John",
+    "w": 13
+   },
+   {
+    "a": "California",
+    "b": "Quintana",
+    "w": 13
+   },
+   {
+    "a": "Honolulu",
+    "b": "John",
+    "w": 13
+   },
+   {
+    "a": "Los",
+    "b": "York",
+    "w": 11
+   },
+   {
+    "a": "Angeles",
+    "b": "York",
+    "w": 11
+   },
+   {
+    "a": "Los",
+    "b": "Quintana",
+    "w": 10
+   },
+   {
+    "a": "Angeles",
+    "b": "Quintana",
+    "w": 10
+   },
+   {
+    "a": "John",
+    "b": "Malibu",
+    "w": 10
+   },
+   {
+    "a": "Malibu",
+    "b": "Quintana",
+    "w": 9
+   },
+   {
+    "a": "Israel",
+    "b": "York",
+    "w": 8
+   },
+   {
+    "a": "Beth",
+    "b": "York",
+    "w": 8
+   },
+   {
+    "a": "Honolulu",
+    "b": "Quintana",
+    "w": 8
+   },
+   {
+    "a": "Honolulu",
+    "b": "York",
+    "w": 7
+   },
+   {
+    "a": "North",
+    "b": "York",
+    "w": 7
+   },
+   {
+    "a": "Gerry",
+    "b": "Israel",
+    "w": 7
+   },
+   {
+    "a": "Beth",
+    "b": "Gerry",
+    "w": 7
+   },
+   {
+    "a": "Gerry",
+    "b": "North",
+    "w": 7
+   },
+   {
+    "a": "California",
+    "b": "Israel",
+    "w": 6
+   },
+   {
+    "a": "Beth",
+    "b": "California",
+    "w": 6
+   },
+   {
+    "a": "California",
+    "b": "North",
+    "w": 6
+   },
+   {
+    "a": "Gerry",
+    "b": "York",
+    "w": 6
+   },
+   {
+    "a": "California",
+    "b": "York",
+    "w": 6
+   },
+   {
+    "a": "Honolulu",
+    "b": "Israel",
+    "w": 5
+   },
+   {
+    "a": "Beth",
+    "b": "Honolulu",
+    "w": 5
+   },
+   {
+    "a": "Honolulu",
+    "b": "North",
+    "w": 4
+   },
+   {
+    "a": "California",
+    "b": "Gerry",
+    "w": 4
+   },
+   {
+    "a": "Malibu",
+    "b": "York",
+    "w": 4
+   },
+   {
+    "a": "California",
+    "b": "Malibu",
+    "w": 4
+   },
+   {
+    "a": "Gerry",
+    "b": "Los",
+    "w": 4
+   },
+   {
+    "a": "Angeles",
+    "b": "Gerry",
+    "w": 4
+   },
+   {
+    "a": "California",
+    "b": "Los",
+    "w": 3
+   },
+   {
+    "a": "Angeles",
+    "b": "California",
+    "w": 3
+   },
+   {
+    "a": "California",
+    "b": "Honolulu",
+    "w": 3
+   },
+   {
+    "a": "Honolulu",
+    "b": "Malibu",
+    "w": 3
+   }
+  ],
+  "slices": 10,
+  "method": "The most-named proper nouns in HathiTrust's per-page word counts (can include places). Two are linked when named on the same page 3+ times. Columns are tenths of the book."
+ }
+}

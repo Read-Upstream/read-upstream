@@ -1,0 +1,656 @@
+{
+ "slug": "erasure",
+ "source": {
+  "name": "HathiTrust",
+  "id": "mdp.39015053402908",
+  "title": "Erasure : a novel /",
+  "url": "https://babel.hathitrust.org/cgi/pt?id=mdp.39015053402908",
+  "edition": "2001"
+ },
+ "method": "word-counts",
+ "auto": true,
+ "role": "page",
+ "label": null,
+ "words": 87322,
+ "sentences": 8894,
+ "pages": 277,
+ "hours_silent": 5.8,
+ "hours_aloud": 9.7,
+ "difficulty": {
+  "fk_grade": 3.4,
+  "words_per_sentence": 9.8,
+  "median_sentence": null,
+  "long_sentence_share": null,
+  "syllables_per_word": 1.28
+ },
+ "dialogue_share": null,
+ "generated": "2026-12-10",
+ "vocabulary": {
+  "unique_words": 7492,
+  "ttr_1000": 0.39,
+  "rare_share": 0.0268,
+  "distinctive": [
+   {
+    "w": "sumpin",
+    "n": 24
+   },
+   {
+    "w": "nuffin",
+    "n": 38
+   },
+   {
+    "w": "muthafucka",
+    "n": 46
+   },
+   {
+    "w": "pointin",
+    "n": 9
+   },
+   {
+    "w": "awright",
+    "n": 11
+   },
+   {
+    "w": "coupla",
+    "n": 11
+   },
+   {
+    "w": "laughin",
+    "n": 28
+   },
+   {
+    "w": "starin",
+    "n": 10
+   },
+   {
+    "w": "standin",
+    "n": 16
+   },
+   {
+    "w": "gots",
+    "n": 32
+   },
+   {
+    "w": "nigger",
+    "n": 103
+   },
+   {
+    "w": "screamin",
+    "n": 10
+   },
+   {
+    "w": "wearin",
+    "n": 11
+   },
+   {
+    "w": "cryin",
+    "n": 14
+   },
+   {
+    "w": "drivin",
+    "n": 8
+   },
+   {
+    "w": "sittin",
+    "n": 17
+   },
+   {
+    "w": "niggers",
+    "n": 15
+   },
+   {
+    "w": "callin",
+    "n": 10
+   },
+   {
+    "w": "runnin",
+    "n": 17
+   },
+   {
+    "w": "nodded",
+    "n": 29
+   },
+   {
+    "w": "smokin",
+    "n": 8
+   },
+   {
+    "w": "walkin",
+    "n": 9
+   },
+   {
+    "w": "buddhists",
+    "n": 11
+   },
+   {
+    "w": "lookin",
+    "n": 40
+   }
+  ],
+  "words_to_know": [
+   {
+    "w": "muthafucka",
+    "n": 46
+   },
+   {
+    "w": "laughin",
+    "n": 28
+   },
+   {
+    "w": "sittin",
+    "n": 17
+   },
+   {
+    "w": "runnin",
+    "n": 17
+   },
+   {
+    "w": "standin",
+    "n": 16
+   },
+   {
+    "w": "niggers",
+    "n": 15
+   },
+   {
+    "w": "cryin",
+    "n": 14
+   },
+   {
+    "w": "wearin",
+    "n": 11
+   },
+   {
+    "w": "buddhists",
+    "n": 11
+   },
+   {
+    "w": "starin",
+    "n": 10
+   },
+   {
+    "w": "screamin",
+    "n": 10
+   },
+   {
+    "w": "callin",
+    "n": 10
+   },
+   {
+    "w": "walkin",
+    "n": 9
+   },
+   {
+    "w": "receptionist",
+    "n": 9
+   },
+   {
+    "w": "makin",
+    "n": 9
+   },
+   {
+    "w": "workin",
+    "n": 8
+   },
+   {
+    "w": "smokin",
+    "n": 8
+   },
+   {
+    "w": "feelin",
+    "n": 8
+   },
+   {
+    "w": "drivin",
+    "n": 8
+   },
+   {
+    "w": "junkie",
+    "n": 7
+   },
+   {
+    "w": "titties",
+    "n": 6
+   },
+   {
+    "w": "tellin",
+    "n": 6
+   },
+   {
+    "w": "someplace",
+    "n": 6
+   },
+   {
+    "w": "slough",
+    "n": 6
+   },
+   {
+    "w": "playin",
+    "n": 6
+   },
+   {
+    "w": "mornin",
+    "n": 6
+   },
+   {
+    "w": "hangin",
+    "n": 6
+   },
+   {
+    "w": "glanced",
+    "n": 6
+   },
+   {
+    "w": "beatin",
+    "n": 6
+   },
+   {
+    "w": "wonderin",
+    "n": 5
+   }
+  ]
+ },
+ "arc": {
+  "points": [
+   0.893,
+   0.869,
+   0.883,
+   0.907,
+   0.921,
+   0.932,
+   0.957,
+   0.984,
+   0.976,
+   1.01,
+   1.011,
+   0.951,
+   0.844,
+   0.733,
+   0.616,
+   0.497,
+   0.349,
+   0.213,
+   0.042,
+   -0.122,
+   -0.274,
+   -0.412,
+   -0.562,
+   -0.772,
+   -1.031,
+   -1.239,
+   -1.438,
+   -1.626,
+   -1.805,
+   -1.941,
+   -2.043,
+   -2.091,
+   -2.056,
+   -1.977,
+   -1.911,
+   -1.813,
+   -1.683,
+   -1.517,
+   -1.376,
+   -1.253,
+   -1.201,
+   -1.201,
+   -1.193,
+   -1.185,
+   -1.185,
+   -1.206,
+   -1.25,
+   -1.255,
+   -1.22,
+   -1.076,
+   -0.871,
+   -0.657,
+   -0.414,
+   -0.198,
+   0.027,
+   0.272,
+   0.492,
+   0.675,
+   0.778,
+   0.863,
+   0.917,
+   0.895,
+   0.908,
+   0.924,
+   0.92,
+   0.928,
+   0.926,
+   0.927,
+   0.904,
+   0.933,
+   1.011,
+   1.059,
+   1.081,
+   1.105,
+   1.072,
+   1.039,
+   1.005,
+   0.993,
+   0.943,
+   0.863,
+   0.783,
+   0.713,
+   0.615,
+   0.541,
+   0.471,
+   0.443,
+   0.359,
+   0.259,
+   0.172,
+   0.083,
+   0.011,
+   0.008,
+   0.04,
+   0.087,
+   0.082,
+   0.15,
+   0.187,
+   0.243,
+   0.329,
+   0.426
+  ],
+  "chapter_marks": [],
+  "method": "VADER word sentiment on each page's word counts (no text), 100 equal slices, smoothed, z-scored"
+ },
+ "cast": {
+  "nodes": [
+   {
+    "id": "Lorraine",
+    "mentions": 149,
+    "first_chapter": 1,
+    "by_chapter": [
+     2,
+     23,
+     16,
+     0,
+     0,
+     12,
+     42,
+     54,
+     0,
+     0
+    ]
+   },
+   {
+    "id": "Bill",
+    "mentions": 109,
+    "first_chapter": 1,
+    "by_chapter": [
+     4,
+     8,
+     12,
+     0,
+     0,
+     17,
+     18,
+     39,
+     6,
+     5
+    ]
+   },
+   {
+    "id": "Stagg",
+    "mentions": 106,
+    "first_chapter": 3,
+    "by_chapter": [
+     0,
+     0,
+     1,
+     0,
+     0,
+     2,
+     5,
+     0,
+     58,
+     40
+    ]
+   },
+   {
+    "id": "Lisa",
+    "mentions": 94,
+    "first_chapter": 1,
+    "by_chapter": [
+     23,
+     32,
+     13,
+     0,
+     0,
+     7,
+     4,
+     12,
+     3,
+     0
+    ]
+   },
+   {
+    "id": "Tito",
+    "mentions": 81,
+    "first_chapter": 3,
+    "by_chapter": [
+     0,
+     0,
+     28,
+     39,
+     13,
+     0,
+     0,
+     0,
+     0,
+     1
+    ]
+   },
+   {
+    "id": "Tom",
+    "mentions": 71,
+    "first_chapter": 7,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     68,
+     0,
+     3,
+     0
+    ]
+   },
+   {
+    "id": "Van",
+    "mentions": 50,
+    "first_chapter": 3,
+    "by_chapter": [
+     0,
+     0,
+     1,
+     22,
+     21,
+     2,
+     1,
+     0,
+     0,
+     3
+    ]
+   },
+   {
+    "id": "Penelope",
+    "mentions": 49,
+    "first_chapter": 4,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     13,
+     36,
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "id": "Monk",
+    "mentions": 48,
+    "first_chapter": 1,
+    "by_chapter": [
+     2,
+     9,
+     4,
+     0,
+     0,
+     13,
+     9,
+     4,
+     6,
+     1
+    ]
+   },
+   {
+    "id": "Leigh",
+    "mentions": 45,
+    "first_chapter": 3,
+    "by_chapter": [
+     0,
+     0,
+     1,
+     0,
+     0,
+     4,
+     3,
+     0,
+     16,
+     21
+    ]
+   },
+   {
+    "id": "Cane",
+    "mentions": 44,
+    "first_chapter": 1,
+    "by_chapter": [
+     1,
+     0,
+     0,
+     1,
+     42,
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "id": "Snookie",
+    "mentions": 43,
+    "first_chapter": 4,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     1,
+     42,
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   }
+  ],
+  "edges": [
+   {
+    "a": "Leigh",
+    "b": "Stagg",
+    "w": 24
+   },
+   {
+    "a": "Bill",
+    "b": "Lisa",
+    "w": 22
+   },
+   {
+    "a": "Lorraine",
+    "b": "Monk",
+    "w": 17
+   },
+   {
+    "a": "Lisa",
+    "b": "Lorraine",
+    "w": 16
+   },
+   {
+    "a": "Bill",
+    "b": "Lorraine",
+    "w": 16
+   },
+   {
+    "a": "Bill",
+    "b": "Monk",
+    "w": 13
+   },
+   {
+    "a": "Lisa",
+    "b": "Monk",
+    "w": 12
+   },
+   {
+    "a": "Cane",
+    "b": "Snookie",
+    "w": 11
+   },
+   {
+    "a": "Penelope",
+    "b": "Van",
+    "w": 7
+   },
+   {
+    "a": "Cane",
+    "b": "Van",
+    "w": 6
+   },
+   {
+    "a": "Snookie",
+    "b": "Van",
+    "w": 6
+   },
+   {
+    "a": "Monk",
+    "b": "Stagg",
+    "w": 6
+   },
+   {
+    "a": "Leigh",
+    "b": "Monk",
+    "w": 4
+   },
+   {
+    "a": "Bill",
+    "b": "Stagg",
+    "w": 4
+   },
+   {
+    "a": "Tito",
+    "b": "Van",
+    "w": 3
+   },
+   {
+    "a": "Lorraine",
+    "b": "Stagg",
+    "w": 3
+   },
+   {
+    "a": "Bill",
+    "b": "Leigh",
+    "w": 3
+   }
+  ],
+  "slices": 10,
+  "method": "The most-named proper nouns in HathiTrust's per-page word counts (can include places). Two are linked when named on the same page 3+ times. Columns are tenths of the book."
+ }
+}

@@ -1,0 +1,1197 @@
+{
+ "slug": "kim",
+ "source": {
+  "name": "Project Gutenberg",
+  "id": 2226,
+  "title": "Kim",
+  "url": "https://www.gutenberg.org/ebooks/2226"
+ },
+ "method": "full-text",
+ "auto": true,
+ "role": "page",
+ "label": null,
+ "words": 107499,
+ "sentences": 7888,
+ "hours_silent": 7.2,
+ "hours_aloud": 11.9,
+ "difficulty": {
+  "fk_grade": 5.2,
+  "words_per_sentence": 13.6,
+  "median_sentence": 10.0,
+  "long_sentence_share": 0.038,
+  "syllables_per_word": 1.31
+ },
+ "sentence_hist": [
+  0.221,
+  0.2878,
+  0.1779,
+  0.1168,
+  0.0744,
+  0.044,
+  0.043,
+  0.0198,
+  0.0155
+ ],
+ "dialogue_share": 0.459,
+ "generated": "2026-12-10",
+ "vocabulary": {
+  "unique_words": 9583,
+  "ttr_1000": 0.455,
+  "rare_share": 0.0482,
+  "distinctive": [
+   {
+    "w": "chela",
+    "n": 75
+   },
+   {
+    "w": "oilskin",
+    "n": 10
+   },
+   {
+    "w": "thatt",
+    "n": 12
+   },
+   {
+    "w": "serai",
+    "n": 12
+   },
+   {
+    "w": "coolies",
+    "n": 19
+   },
+   {
+    "w": "sweetmeats",
+    "n": 9
+   },
+   {
+    "w": "lama",
+    "n": 371
+   },
+   {
+    "w": "knowest",
+    "n": 15
+   },
+   {
+    "w": "didst",
+    "n": 26
+   },
+   {
+    "w": "bazar",
+    "n": 30
+   },
+   {
+    "w": "annas",
+    "n": 12
+   },
+   {
+    "w": "canst",
+    "n": 16
+   },
+   {
+    "w": "wearied",
+    "n": 9
+   },
+   {
+    "w": "wast",
+    "n": 18
+   },
+   {
+    "w": "hast",
+    "n": 78
+   },
+   {
+    "w": "yess",
+    "n": 10
+   },
+   {
+    "w": "squatted",
+    "n": 15
+   },
+   {
+    "w": "whither",
+    "n": 15
+   },
+   {
+    "w": "bullocks",
+    "n": 9
+   },
+   {
+    "w": "grunted",
+    "n": 8
+   },
+   {
+    "w": "hakim",
+    "n": 26
+   },
+   {
+    "w": "dost",
+    "n": 31
+   },
+   {
+    "w": "loosed",
+    "n": 8
+   },
+   {
+    "w": "headman",
+    "n": 8
+   }
+  ],
+  "words_to_know": [
+   {
+    "w": "rosary",
+    "n": 31
+   },
+   {
+    "w": "bazar",
+    "n": 30
+   },
+   {
+    "w": "hakim",
+    "n": 26
+   },
+   {
+    "w": "didst",
+    "n": 26
+   },
+   {
+    "w": "veranda",
+    "n": 25
+   },
+   {
+    "w": "beggar",
+    "n": 20
+   },
+   {
+    "w": "coolies",
+    "n": 19
+   },
+   {
+    "w": "vernacular",
+    "n": 18
+   },
+   {
+    "w": "bosom",
+    "n": 18
+   },
+   {
+    "w": "stallion",
+    "n": 17
+   },
+   {
+    "w": "muttered",
+    "n": 17
+   },
+   {
+    "w": "amulet",
+    "n": 17
+   },
+   {
+    "w": "thrice",
+    "n": 16
+   },
+   {
+    "w": "canst",
+    "n": 16
+   },
+   {
+    "w": "whither",
+    "n": 15
+   },
+   {
+    "w": "squatted",
+    "n": 15
+   },
+   {
+    "w": "knowest",
+    "n": 15
+   },
+   {
+    "w": "hillman",
+    "n": 15
+   },
+   {
+    "w": "yonder",
+    "n": 14
+   },
+   {
+    "w": "annas",
+    "n": 12
+   },
+   {
+    "w": "wayside",
+    "n": 11
+   },
+   {
+    "w": "turban",
+    "n": 11
+   },
+   {
+    "w": "strode",
+    "n": 11
+   },
+   {
+    "w": "virtuous",
+    "n": 10
+   },
+   {
+    "w": "snuff",
+    "n": 10
+   },
+   {
+    "w": "snows",
+    "n": 10
+   },
+   {
+    "w": "proverb",
+    "n": 10
+   },
+   {
+    "w": "gravely",
+    "n": 10
+   },
+   {
+    "w": "chuckled",
+    "n": 10
+   },
+   {
+    "w": "beggars",
+    "n": 10
+   }
+  ]
+ },
+ "chapters": [
+  {
+   "n": 1,
+   "label": "CHAPTER I",
+   "title": "O ye who tread the Narrow Way",
+   "words": 9325,
+   "aloud_min": 62,
+   "silent_min": 37
+  },
+  {
+   "n": 2,
+   "label": "CHAPTER II",
+   "title": null,
+   "words": 5461,
+   "aloud_min": 36,
+   "silent_min": 22
+  },
+  {
+   "n": 3,
+   "label": "CHAPTER III",
+   "title": "Yea, voice of every Soul that clung",
+   "words": 6188,
+   "aloud_min": 41,
+   "silent_min": 25
+  },
+  {
+   "n": 4,
+   "label": "CHAPTER IV",
+   "title": null,
+   "words": 6989,
+   "aloud_min": 47,
+   "silent_min": 28
+  },
+  {
+   "n": 5,
+   "label": "CHAPTER V",
+   "title": "Here come I to my own again",
+   "words": 6994,
+   "aloud_min": 47,
+   "silent_min": 28
+  },
+  {
+   "n": 6,
+   "label": "CHAPTER VI",
+   "title": "Now I remember comrades—",
+   "words": 6614,
+   "aloud_min": 44,
+   "silent_min": 26
+  },
+  {
+   "n": 7,
+   "label": "CHAPTER VII",
+   "title": "Unto whose use the pregnant suns are poised",
+   "words": 5920,
+   "aloud_min": 39,
+   "silent_min": 24
+  },
+  {
+   "n": 8,
+   "label": "CHAPTER VIII",
+   "title": "Something I owe to the soil that grew—",
+   "words": 6310,
+   "aloud_min": 42,
+   "silent_min": 25
+  },
+  {
+   "n": 9,
+   "label": "CHAPTER IX",
+   "title": "S’ doaks was son of Yelth the wise—",
+   "words": 7713,
+   "aloud_min": 51,
+   "silent_min": 31
+  },
+  {
+   "n": 10,
+   "label": "CHAPTER X",
+   "title": "Your tiercel’s too long at hack, Sire. He’s no eyass",
+   "words": 6348,
+   "aloud_min": 42,
+   "silent_min": 25
+  },
+  {
+   "n": 11,
+   "label": "CHAPTER XI",
+   "title": "Give the man who is not made",
+   "words": 8071,
+   "aloud_min": 54,
+   "silent_min": 32
+  },
+  {
+   "n": 12,
+   "label": "CHAPTER XII",
+   "title": null,
+   "words": 8666,
+   "aloud_min": 58,
+   "silent_min": 35
+  },
+  {
+   "n": 13,
+   "label": "CHAPTER XIII",
+   "title": "Who hath desired the Sea—the immense and contemptuous surges?",
+   "words": 7825,
+   "aloud_min": 52,
+   "silent_min": 31
+  },
+  {
+   "n": 14,
+   "label": "CHAPTER XIV",
+   "title": "My brother kneels (so saith Kabir)",
+   "words": 6083,
+   "aloud_min": 41,
+   "silent_min": 24
+  },
+  {
+   "n": 15,
+   "label": "CHAPTER XV",
+   "title": "I’d not give room for an Emperor—",
+   "words": 8992,
+   "aloud_min": 60,
+   "silent_min": 36
+  }
+ ],
+ "first_line": "O ye who tread the Narrow Way By Tophet-flare to Judgment Day, Be gentle when “the heathen” pray To Buddha at Kamakura!",
+ "arc": {
+  "points": [
+   0.099,
+   0.021,
+   0.019,
+   0.062,
+   0.046,
+   -0.082,
+   -0.216,
+   -0.251,
+   -0.254,
+   -0.19,
+   -0.117,
+   -0.129,
+   -0.155,
+   -0.068,
+   0.087,
+   0.245,
+   0.42,
+   0.52,
+   0.613,
+   0.688,
+   0.754,
+   0.729,
+   0.572,
+   0.394,
+   0.157,
+   -0.238,
+   -0.562,
+   -0.918,
+   -1.325,
+   -1.588,
+   -1.783,
+   -1.905,
+   -1.972,
+   -1.878,
+   -1.665,
+   -1.436,
+   -1.073,
+   -0.629,
+   -0.366,
+   -0.145,
+   0.1,
+   0.26,
+   0.242,
+   0.214,
+   0.079,
+   -0.199,
+   -0.435,
+   -0.426,
+   -0.202,
+   0.031,
+   0.343,
+   0.776,
+   1.267,
+   1.779,
+   2.275,
+   2.625,
+   2.736,
+   2.573,
+   2.313,
+   1.989,
+   1.545,
+   0.966,
+   0.474,
+   0.052,
+   -0.263,
+   -0.482,
+   -0.623,
+   -0.677,
+   -0.732,
+   -0.568,
+   -0.237,
+   0.153,
+   0.535,
+   0.804,
+   1.077,
+   1.242,
+   1.288,
+   1.349,
+   1.15,
+   0.784,
+   0.284,
+   -0.256,
+   -0.739,
+   -1.225,
+   -1.438,
+   -1.502,
+   -1.511,
+   -1.381,
+   -1.191,
+   -1.011,
+   -0.744,
+   -0.433,
+   -0.176,
+   -0.128,
+   -0.133,
+   -0.176,
+   -0.208,
+   -0.234,
+   -0.203,
+   -0.26
+  ],
+  "chapter_marks": [
+   0.0,
+   8.67,
+   13.75,
+   19.51,
+   26.01,
+   32.52,
+   38.67,
+   44.18,
+   50.05,
+   57.22,
+   63.13,
+   70.64,
+   78.7,
+   85.98,
+   91.64
+  ],
+  "method": "VADER sentence sentiment, 100 equal slices, smoothed, z-scored"
+ },
+ "cast": {
+  "nodes": [
+   {
+    "id": "Kim",
+    "mentions": 886,
+    "first_chapter": 1,
+    "by_chapter": [
+     88,
+     55,
+     53,
+     71,
+     72,
+     58,
+     56,
+     54,
+     79,
+     44,
+     80,
+     60,
+     39,
+     48,
+     29
+    ]
+   },
+   {
+    "id": "Mahbub",
+    "mentions": 267,
+    "first_chapter": 1,
+    "by_chapter": [
+     39,
+     10,
+     0,
+     0,
+     0,
+     39,
+     24,
+     69,
+     8,
+     50,
+     2,
+     4,
+     4,
+     1,
+     17
+    ]
+   },
+   {
+    "id": "Sahib",
+    "mentions": 227,
+    "first_chapter": 1,
+    "by_chapter": [
+     3,
+     3,
+     2,
+     0,
+     10,
+     14,
+     23,
+     38,
+     59,
+     15,
+     9,
+     14,
+     17,
+     11,
+     9
+    ]
+   },
+   {
+    "id": "Ali",
+    "mentions": 108,
+    "first_chapter": 1,
+    "by_chapter": [
+     19,
+     10,
+     0,
+     0,
+     0,
+     24,
+     13,
+     24,
+     7,
+     3,
+     0,
+     3,
+     1,
+     1,
+     3
+    ]
+   },
+   {
+    "id": "Babu",
+    "mentions": 94,
+    "first_chapter": 2,
+    "by_chapter": [
+     0,
+     2,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     10,
+     22,
+     0,
+     15,
+     25,
+     8,
+     12
+    ]
+   },
+   {
+    "id": "Sahibs",
+    "mentions": 86,
+    "first_chapter": 3,
+    "by_chapter": [
+     0,
+     0,
+     3,
+     0,
+     7,
+     4,
+     7,
+     9,
+     1,
+     1,
+     4,
+     6,
+     25,
+     17,
+     2
+    ]
+   },
+   {
+    "id": "Lurgan",
+    "mentions": 86,
+    "first_chapter": 8,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     4,
+     52,
+     20,
+     4,
+     1,
+     1,
+     0,
+     4
+    ]
+   },
+   {
+    "id": "Umballa",
+    "mentions": 74,
+    "first_chapter": 1,
+    "by_chapter": [
+     8,
+     13,
+     5,
+     0,
+     10,
+     13,
+     9,
+     8,
+     3,
+     0,
+     0,
+     2,
+     1,
+     0,
+     2
+    ]
+   },
+   {
+    "id": "Hurree",
+    "mentions": 69,
+    "first_chapter": 9,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     4,
+     21,
+     0,
+     15,
+     23,
+     3,
+     3
+    ]
+   },
+   {
+    "id": "Gods",
+    "mentions": 67,
+    "first_chapter": 2,
+    "by_chapter": [
+     0,
+     10,
+     7,
+     6,
+     0,
+     1,
+     2,
+     0,
+     0,
+     0,
+     21,
+     8,
+     4,
+     5,
+     3
+    ]
+   },
+   {
+    "id": "Benares",
+    "mentions": 56,
+    "first_chapter": 1,
+    "by_chapter": [
+     10,
+     8,
+     4,
+     0,
+     0,
+     11,
+     7,
+     1,
+     2,
+     3,
+     9,
+     1,
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "id": "Creighton",
+    "mentions": 51,
+    "first_chapter": 2,
+    "by_chapter": [
+     0,
+     1,
+     0,
+     0,
+     0,
+     4,
+     9,
+     6,
+     5,
+     19,
+     1,
+     4,
+     1,
+     1,
+     0
+    ]
+   },
+   {
+    "id": "India",
+    "mentions": 49,
+    "first_chapter": 1,
+    "by_chapter": [
+     8,
+     2,
+     3,
+     6,
+     4,
+     2,
+     6,
+     2,
+     5,
+     1,
+     2,
+     2,
+     3,
+     1,
+     2
+    ]
+   },
+   {
+    "id": "Victor",
+    "mentions": 44,
+    "first_chapter": 5,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     0,
+     25,
+     12,
+     4,
+     0,
+     2,
+     0,
+     1,
+     0,
+     0,
+     0,
+     0
+    ]
+   }
+  ],
+  "edges": [
+   {
+    "a": "Ali",
+    "b": "Mahbub",
+    "w": 98
+   },
+   {
+    "a": "Kim",
+    "b": "Mahbub",
+    "w": 79
+   },
+   {
+    "a": "Kim",
+    "b": "Sahib",
+    "w": 56
+   },
+   {
+    "a": "Lurgan",
+    "b": "Sahib",
+    "w": 51
+   },
+   {
+    "a": "Ali",
+    "b": "Kim",
+    "w": 42
+   },
+   {
+    "a": "Babu",
+    "b": "Hurree",
+    "w": 36
+   },
+   {
+    "a": "Kim",
+    "b": "Umballa",
+    "w": 32
+   },
+   {
+    "a": "Mahbub",
+    "b": "Sahib",
+    "w": 31
+   },
+   {
+    "a": "Kim",
+    "b": "Lurgan",
+    "w": 26
+   },
+   {
+    "a": "India",
+    "b": "Kim",
+    "w": 21
+   },
+   {
+    "a": "Mahbub",
+    "b": "Umballa",
+    "w": 20
+   },
+   {
+    "a": "Babu",
+    "b": "Kim",
+    "w": 20
+   },
+   {
+    "a": "Kim",
+    "b": "Victor",
+    "w": 20
+   },
+   {
+    "a": "Ali",
+    "b": "Sahib",
+    "w": 20
+   },
+   {
+    "a": "Kim",
+    "b": "Sahibs",
+    "w": 19
+   },
+   {
+    "a": "Creighton",
+    "b": "Mahbub",
+    "w": 18
+   },
+   {
+    "a": "Creighton",
+    "b": "Sahib",
+    "w": 16
+   },
+   {
+    "a": "Lurgan",
+    "b": "Mahbub",
+    "w": 16
+   },
+   {
+    "a": "Gods",
+    "b": "Kim",
+    "w": 15
+   },
+   {
+    "a": "Sahib",
+    "b": "Sahibs",
+    "w": 15
+   },
+   {
+    "a": "Creighton",
+    "b": "Kim",
+    "w": 15
+   },
+   {
+    "a": "Hurree",
+    "b": "Kim",
+    "w": 15
+   },
+   {
+    "a": "Ali",
+    "b": "Umballa",
+    "w": 11
+   },
+   {
+    "a": "Babu",
+    "b": "Mahbub",
+    "w": 11
+   },
+   {
+    "a": "Ali",
+    "b": "Creighton",
+    "w": 10
+   },
+   {
+    "a": "Babu",
+    "b": "Sahibs",
+    "w": 9
+   },
+   {
+    "a": "Benares",
+    "b": "Kim",
+    "w": 8
+   },
+   {
+    "a": "Sahib",
+    "b": "Umballa",
+    "w": 8
+   },
+   {
+    "a": "Mahbub",
+    "b": "Sahibs",
+    "w": 8
+   },
+   {
+    "a": "Creighton",
+    "b": "Lurgan",
+    "w": 8
+   },
+   {
+    "a": "Benares",
+    "b": "Mahbub",
+    "w": 7
+   },
+   {
+    "a": "India",
+    "b": "Mahbub",
+    "w": 7
+   },
+   {
+    "a": "Ali",
+    "b": "Lurgan",
+    "w": 7
+   },
+   {
+    "a": "Babu",
+    "b": "Lurgan",
+    "w": 7
+   },
+   {
+    "a": "Hurree",
+    "b": "Mahbub",
+    "w": 7
+   },
+   {
+    "a": "Benares",
+    "b": "Umballa",
+    "w": 6
+   },
+   {
+    "a": "Gods",
+    "b": "Sahibs",
+    "w": 6
+   },
+   {
+    "a": "Babu",
+    "b": "Sahib",
+    "w": 6
+   },
+   {
+    "a": "Creighton",
+    "b": "Hurree",
+    "w": 6
+   },
+   {
+    "a": "Benares",
+    "b": "Gods",
+    "w": 5
+   },
+   {
+    "a": "India",
+    "b": "Sahib",
+    "w": 5
+   },
+   {
+    "a": "Babu",
+    "b": "Creighton",
+    "w": 5
+   },
+   {
+    "a": "Ali",
+    "b": "India",
+    "w": 4
+   },
+   {
+    "a": "Gods",
+    "b": "Sahib",
+    "w": 4
+   },
+   {
+    "a": "Creighton",
+    "b": "Umballa",
+    "w": 4
+   },
+   {
+    "a": "India",
+    "b": "Sahibs",
+    "w": 4
+   },
+   {
+    "a": "Ali",
+    "b": "Sahibs",
+    "w": 4
+   },
+   {
+    "a": "Babu",
+    "b": "Gods",
+    "w": 4
+   },
+   {
+    "a": "Ali",
+    "b": "Benares",
+    "w": 3
+   },
+   {
+    "a": "India",
+    "b": "Victor",
+    "w": 3
+   },
+   {
+    "a": "Umballa",
+    "b": "Victor",
+    "w": 3
+   },
+   {
+    "a": "Creighton",
+    "b": "Victor",
+    "w": 3
+   },
+   {
+    "a": "Ali",
+    "b": "Babu",
+    "w": 3
+   },
+   {
+    "a": "Babu",
+    "b": "India",
+    "w": 3
+   },
+   {
+    "a": "Hurree",
+    "b": "Sahib",
+    "w": 3
+   },
+   {
+    "a": "Hurree",
+    "b": "Lurgan",
+    "w": 3
+   },
+   {
+    "a": "Gods",
+    "b": "Hurree",
+    "w": 3
+   },
+   {
+    "a": "Babu",
+    "b": "Umballa",
+    "w": 2
+   },
+   {
+    "a": "Gods",
+    "b": "India",
+    "w": 2
+   },
+   {
+    "a": "Mahbub",
+    "b": "Victor",
+    "w": 2
+   },
+   {
+    "a": "Ali",
+    "b": "Victor",
+    "w": 2
+   },
+   {
+    "a": "Benares",
+    "b": "India",
+    "w": 2
+   },
+   {
+    "a": "Benares",
+    "b": "Sahib",
+    "w": 2
+   },
+   {
+    "a": "Gods",
+    "b": "Victor",
+    "w": 2
+   },
+   {
+    "a": "Creighton",
+    "b": "Gods",
+    "w": 2
+   },
+   {
+    "a": "Creighton",
+    "b": "India",
+    "w": 2
+   },
+   {
+    "a": "India",
+    "b": "Umballa",
+    "w": 2
+   },
+   {
+    "a": "India",
+    "b": "Lurgan",
+    "w": 2
+   },
+   {
+    "a": "Lurgan",
+    "b": "Umballa",
+    "w": 2
+   },
+   {
+    "a": "Hurree",
+    "b": "Umballa",
+    "w": 2
+   },
+   {
+    "a": "Sahibs",
+    "b": "Victor",
+    "w": 2
+   },
+   {
+    "a": "Creighton",
+    "b": "Sahibs",
+    "w": 2
+   },
+   {
+    "a": "Lurgan",
+    "b": "Sahibs",
+    "w": 2
+   },
+   {
+    "a": "Hurree",
+    "b": "Sahibs",
+    "w": 2
+   },
+   {
+    "a": "Hurree",
+    "b": "India",
+    "w": 2
+   }
+  ],
+  "method": "Name mentions; two characters are linked when named in the same paragraph (2+ times). Names found automatically: the most-named capitalised words, which can include places."
+ }
+}

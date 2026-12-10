@@ -1,0 +1,886 @@
+{
+ "slug": "the-grapes-of-wrath",
+ "source": {
+  "name": "HathiTrust",
+  "id": "mdp.39015000579329",
+  "title": "The grapes of wrath /",
+  "url": "https://babel.hathitrust.org/cgi/pt?id=mdp.39015000579329",
+  "edition": "1939"
+ },
+ "method": "word-counts",
+ "auto": true,
+ "role": "page",
+ "label": null,
+ "words": 181905,
+ "sentences": 20117,
+ "pages": 617,
+ "hours_silent": 12.1,
+ "hours_aloud": 20.2,
+ "difficulty": {
+  "fk_grade": 2.3,
+  "words_per_sentence": 9.0,
+  "median_sentence": null,
+  "long_sentence_share": null,
+  "syllables_per_word": 1.21
+ },
+ "dialogue_share": null,
+ "generated": "2026-12-10",
+ "vocabulary": {
+  "unique_words": 8769,
+  "ttr_1000": 0.383,
+  "rare_share": 0.0418,
+  "distinctive": [
+   {
+    "w": "fambly",
+    "n": 31
+   },
+   {
+    "w": "awright",
+    "n": 85
+   },
+   {
+    "w": "aroun",
+    "n": 128
+   },
+   {
+    "w": "figger",
+    "n": 37
+   },
+   {
+    "w": "yaself",
+    "n": 21
+   },
+   {
+    "w": "thousan",
+    "n": 27
+   },
+   {
+    "w": "wanta",
+    "n": 87
+   },
+   {
+    "w": "jalopies",
+    "n": 9
+   },
+   {
+    "w": "purty",
+    "n": 64
+   },
+   {
+    "w": "groun",
+    "n": 18
+   },
+   {
+    "w": "idear",
+    "n": 10
+   },
+   {
+    "w": "fust",
+    "n": 21
+   },
+   {
+    "w": "knowed",
+    "n": 67
+   },
+   {
+    "w": "yourn",
+    "n": 8
+   },
+   {
+    "w": "thout",
+    "n": 16
+   },
+   {
+    "w": "dooryard",
+    "n": 9
+   },
+   {
+    "w": "poun",
+    "n": 8
+   },
+   {
+    "w": "preachin",
+    "n": 17
+   },
+   {
+    "w": "bolls",
+    "n": 8
+   },
+   {
+    "w": "ruther",
+    "n": 10
+   },
+   {
+    "w": "outa",
+    "n": 81
+   },
+   {
+    "w": "brang",
+    "n": 8
+   },
+   {
+    "w": "growed",
+    "n": 16
+   },
+   {
+    "w": "roun",
+    "n": 12
+   }
+  ],
+  "words_to_know": [
+   {
+    "w": "knowed",
+    "n": 67
+   },
+   {
+    "w": "wouldn",
+    "n": 64
+   },
+   {
+    "w": "purty",
+    "n": 64
+   },
+   {
+    "w": "couldn",
+    "n": 62
+   },
+   {
+    "w": "squatted",
+    "n": 45
+   },
+   {
+    "w": "crawled",
+    "n": 41
+   },
+   {
+    "w": "oughta",
+    "n": 40
+   },
+   {
+    "w": "mornin",
+    "n": 39
+   },
+   {
+    "w": "crept",
+    "n": 39
+   },
+   {
+    "w": "sighed",
+    "n": 38
+   },
+   {
+    "w": "workin",
+    "n": 36
+   },
+   {
+    "w": "willows",
+    "n": 34
+   },
+   {
+    "w": "ragged",
+    "n": 34
+   },
+   {
+    "w": "tarpaulin",
+    "n": 33
+   },
+   {
+    "w": "feelin",
+    "n": 30
+   },
+   {
+    "w": "pickin",
+    "n": 27
+   },
+   {
+    "w": "lighted",
+    "n": 25
+   },
+   {
+    "w": "meetin",
+    "n": 24
+   },
+   {
+    "w": "movin",
+    "n": 22
+   },
+   {
+    "w": "grinned",
+    "n": 22
+   },
+   {
+    "w": "walkin",
+    "n": 21
+   },
+   {
+    "w": "takin",
+    "n": 21
+   },
+   {
+    "w": "shone",
+    "n": 21
+   },
+   {
+    "w": "layin",
+    "n": 20
+   },
+   {
+    "w": "yellin",
+    "n": 19
+   },
+   {
+    "w": "settin",
+    "n": 19
+   },
+   {
+    "w": "pickers",
+    "n": 19
+   },
+   {
+    "w": "overalls",
+    "n": 19
+   },
+   {
+    "w": "jerked",
+    "n": 19
+   },
+   {
+    "w": "eatin",
+    "n": 19
+   }
+  ]
+ },
+ "arc": {
+  "points": [
+   0.145,
+   -0.039,
+   -0.239,
+   -0.397,
+   -0.553,
+   -0.842,
+   -1.104,
+   -1.385,
+   -1.52,
+   -1.671,
+   -1.679,
+   -1.522,
+   -1.351,
+   -1.02,
+   -0.698,
+   -0.361,
+   0.036,
+   0.313,
+   0.713,
+   1.016,
+   1.115,
+   1.189,
+   1.103,
+   1.116,
+   1.058,
+   0.944,
+   0.813,
+   0.606,
+   0.412,
+   0.356,
+   0.342,
+   0.296,
+   0.139,
+   -0.004,
+   -0.093,
+   -0.096,
+   -0.132,
+   -0.137,
+   -0.211,
+   -0.349,
+   -0.348,
+   -0.209,
+   -0.015,
+   0.116,
+   0.186,
+   0.218,
+   0.16,
+   0.062,
+   0.008,
+   -0.143,
+   -0.426,
+   -0.757,
+   -1.108,
+   -1.434,
+   -1.612,
+   -1.745,
+   -1.651,
+   -1.554,
+   -1.43,
+   -1.236,
+   -0.943,
+   -0.555,
+   -0.092,
+   0.335,
+   0.879,
+   1.2,
+   1.519,
+   1.844,
+   2.148,
+   2.235,
+   2.336,
+   2.291,
+   2.161,
+   1.904,
+   1.683,
+   1.491,
+   1.28,
+   1.026,
+   0.888,
+   0.609,
+   0.393,
+   0.271,
+   0.174,
+   0.06,
+   -0.116,
+   -0.276,
+   -0.343,
+   -0.433,
+   -0.374,
+   -0.327,
+   -0.363,
+   -0.441,
+   -0.452,
+   -0.469,
+   -0.546,
+   -0.727,
+   -0.745,
+   -0.854,
+   -0.973,
+   -1.084
+  ],
+  "chapter_marks": [],
+  "method": "VADER word sentiment on each page's word counts (no text), 100 equal slices, smoothed, z-scored"
+ },
+ "cast": {
+  "nodes": [
+   {
+    "id": "Tom",
+    "mentions": 1065,
+    "first_chapter": 1,
+    "by_chapter": [
+     20,
+     81,
+     86,
+     99,
+     146,
+     140,
+     166,
+     53,
+     234,
+     40
+    ]
+   },
+   {
+    "id": "John",
+    "mentions": 258,
+    "first_chapter": 1,
+    "by_chapter": [
+     9,
+     21,
+     24,
+     25,
+     9,
+     30,
+     51,
+     22,
+     28,
+     39
+    ]
+   },
+   {
+    "id": "Joad",
+    "mentions": 256,
+    "first_chapter": 1,
+    "by_chapter": [
+     123,
+     72,
+     0,
+     3,
+     3,
+     5,
+     17,
+     17,
+     7,
+     9
+    ]
+   },
+   {
+    "id": "Casy",
+    "mentions": 244,
+    "first_chapter": 1,
+    "by_chapter": [
+     37,
+     33,
+     14,
+     50,
+     19,
+     28,
+     22,
+     0,
+     35,
+     6
+    ]
+   },
+   {
+    "id": "Ruthie",
+    "mentions": 225,
+    "first_chapter": 2,
+    "by_chapter": [
+     0,
+     2,
+     23,
+     11,
+     12,
+     23,
+     42,
+     20,
+     26,
+     66
+    ]
+   },
+   {
+    "id": "Sharon",
+    "mentions": 183,
+    "first_chapter": 3,
+    "by_chapter": [
+     0,
+     0,
+     22,
+     13,
+     13,
+     13,
+     35,
+     24,
+     15,
+     48
+    ]
+   },
+   {
+    "id": "Winfield",
+    "mentions": 143,
+    "first_chapter": 2,
+    "by_chapter": [
+     0,
+     4,
+     21,
+     8,
+     7,
+     17,
+     28,
+     12,
+     15,
+     31
+    ]
+   },
+   {
+    "id": "Granma",
+    "mentions": 139,
+    "first_chapter": 1,
+    "by_chapter": [
+     5,
+     19,
+     23,
+     38,
+     31,
+     18,
+     0,
+     4,
+     1,
+     0
+    ]
+   },
+   {
+    "id": "Muley",
+    "mentions": 93,
+    "first_chapter": 1,
+    "by_chapter": [
+     8,
+     65,
+     20,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "id": "Connie",
+    "mentions": 85,
+    "first_chapter": 2,
+    "by_chapter": [
+     0,
+     3,
+     18,
+     18,
+     7,
+     11,
+     18,
+     7,
+     3,
+     0
+    ]
+   },
+   {
+    "id": "California",
+    "mentions": 82,
+    "first_chapter": 1,
+    "by_chapter": [
+     1,
+     11,
+     24,
+     18,
+     16,
+     7,
+     0,
+     3,
+     0,
+     2
+    ]
+   },
+   {
+    "id": "Noah",
+    "mentions": 74,
+    "first_chapter": 1,
+    "by_chapter": [
+     1,
+     17,
+     30,
+     9,
+     10,
+     0,
+     0,
+     7,
+     0,
+     0
+    ]
+   }
+  ],
+  "edges": [
+   {
+    "a": "John",
+    "b": "Tom",
+    "w": 84
+   },
+   {
+    "a": "Ruthie",
+    "b": "Winfield",
+    "w": 72
+   },
+   {
+    "a": "Casy",
+    "b": "Tom",
+    "w": 70
+   },
+   {
+    "a": "Ruthie",
+    "b": "Tom",
+    "w": 65
+   },
+   {
+    "a": "Joad",
+    "b": "Tom",
+    "w": 57
+   },
+   {
+    "a": "Tom",
+    "b": "Winfield",
+    "w": 53
+   },
+   {
+    "a": "John",
+    "b": "Ruthie",
+    "w": 48
+   },
+   {
+    "a": "Granma",
+    "b": "Tom",
+    "w": 46
+   },
+   {
+    "a": "Sharon",
+    "b": "Tom",
+    "w": 38
+   },
+   {
+    "a": "John",
+    "b": "Winfield",
+    "w": 37
+   },
+   {
+    "a": "John",
+    "b": "Sharon",
+    "w": 37
+   },
+   {
+    "a": "Ruthie",
+    "b": "Sharon",
+    "w": 37
+   },
+   {
+    "a": "Connie",
+    "b": "Tom",
+    "w": 36
+   },
+   {
+    "a": "Casy",
+    "b": "Joad",
+    "w": 35
+   },
+   {
+    "a": "California",
+    "b": "Tom",
+    "w": 32
+   },
+   {
+    "a": "Connie",
+    "b": "Sharon",
+    "w": 32
+   },
+   {
+    "a": "Sharon",
+    "b": "Winfield",
+    "w": 28
+   },
+   {
+    "a": "Noah",
+    "b": "Tom",
+    "w": 27
+   },
+   {
+    "a": "Connie",
+    "b": "John",
+    "w": 26
+   },
+   {
+    "a": "Casy",
+    "b": "John",
+    "w": 24
+   },
+   {
+    "a": "Granma",
+    "b": "John",
+    "w": 23
+   },
+   {
+    "a": "Casy",
+    "b": "Granma",
+    "w": 21
+   },
+   {
+    "a": "Joad",
+    "b": "Muley",
+    "w": 21
+   },
+   {
+    "a": "John",
+    "b": "Noah",
+    "w": 21
+   },
+   {
+    "a": "Joad",
+    "b": "John",
+    "w": 20
+   },
+   {
+    "a": "Granma",
+    "b": "Ruthie",
+    "w": 18
+   },
+   {
+    "a": "Casy",
+    "b": "Muley",
+    "w": 17
+   },
+   {
+    "a": "Connie",
+    "b": "Ruthie",
+    "w": 17
+   },
+   {
+    "a": "Granma",
+    "b": "Winfield",
+    "w": 16
+   },
+   {
+    "a": "Granma",
+    "b": "Noah",
+    "w": 16
+   },
+   {
+    "a": "Connie",
+    "b": "Winfield",
+    "w": 15
+   },
+   {
+    "a": "Granma",
+    "b": "Sharon",
+    "w": 15
+   },
+   {
+    "a": "Muley",
+    "b": "Tom",
+    "w": 14
+   },
+   {
+    "a": "Connie",
+    "b": "Granma",
+    "w": 14
+   },
+   {
+    "a": "Joad",
+    "b": "Sharon",
+    "w": 13
+   },
+   {
+    "a": "Connie",
+    "b": "Noah",
+    "w": 12
+   },
+   {
+    "a": "Joad",
+    "b": "Winfield",
+    "w": 12
+   },
+   {
+    "a": "California",
+    "b": "John",
+    "w": 11
+   },
+   {
+    "a": "California",
+    "b": "Granma",
+    "w": 11
+   },
+   {
+    "a": "Joad",
+    "b": "Ruthie",
+    "w": 11
+   },
+   {
+    "a": "Casy",
+    "b": "Ruthie",
+    "w": 10
+   },
+   {
+    "a": "John",
+    "b": "Muley",
+    "w": 9
+   },
+   {
+    "a": "Casy",
+    "b": "Connie",
+    "w": 9
+   },
+   {
+    "a": "Noah",
+    "b": "Ruthie",
+    "w": 9
+   },
+   {
+    "a": "Noah",
+    "b": "Sharon",
+    "w": 8
+   },
+   {
+    "a": "Noah",
+    "b": "Winfield",
+    "w": 8
+   },
+   {
+    "a": "California",
+    "b": "Noah",
+    "w": 8
+   },
+   {
+    "a": "Casy",
+    "b": "Sharon",
+    "w": 8
+   },
+   {
+    "a": "Casy",
+    "b": "Noah",
+    "w": 7
+   },
+   {
+    "a": "Granma",
+    "b": "Muley",
+    "w": 7
+   },
+   {
+    "a": "California",
+    "b": "Ruthie",
+    "w": 7
+   },
+   {
+    "a": "Granma",
+    "b": "Joad",
+    "w": 6
+   },
+   {
+    "a": "Joad",
+    "b": "Noah",
+    "w": 6
+   },
+   {
+    "a": "Muley",
+    "b": "Noah",
+    "w": 6
+   },
+   {
+    "a": "California",
+    "b": "Joad",
+    "w": 6
+   },
+   {
+    "a": "California",
+    "b": "Casy",
+    "w": 6
+   },
+   {
+    "a": "California",
+    "b": "Winfield",
+    "w": 6
+   },
+   {
+    "a": "California",
+    "b": "Connie",
+    "w": 6
+   },
+   {
+    "a": "Casy",
+    "b": "Winfield",
+    "w": 5
+   },
+   {
+    "a": "Connie",
+    "b": "Joad",
+    "w": 5
+   },
+   {
+    "a": "California",
+    "b": "Muley",
+    "w": 4
+   },
+   {
+    "a": "Muley",
+    "b": "Ruthie",
+    "w": 4
+   },
+   {
+    "a": "Muley",
+    "b": "Winfield",
+    "w": 4
+   }
+  ],
+  "slices": 10,
+  "method": "The most-named proper nouns in HathiTrust's per-page word counts (can include places). Two are linked when named on the same page 3+ times. Columns are tenths of the book."
+ }
+}

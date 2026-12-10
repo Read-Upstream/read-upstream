@@ -1,0 +1,742 @@
+{
+ "slug": "a-portrait-of-the-artist-as-a-young-man",
+ "source": {
+  "name": "Project Gutenberg",
+  "id": 4217,
+  "title": "A Portrait of the Artist as a Young Man",
+  "url": "https://www.gutenberg.org/ebooks/4217"
+ },
+ "method": "full-text",
+ "auto": true,
+ "role": "page",
+ "label": null,
+ "words": 84898,
+ "sentences": 4374,
+ "hours_silent": 5.7,
+ "hours_aloud": 9.4,
+ "difficulty": {
+  "fk_grade": 7.8,
+  "words_per_sentence": 19.4,
+  "median_sentence": 15.0,
+  "long_sentence_share": 0.103,
+  "syllables_per_word": 1.34
+ },
+ "sentence_hist": [
+  0.1596,
+  0.1975,
+  0.1642,
+  0.128,
+  0.0949,
+  0.0729,
+  0.0844,
+  0.0464,
+  0.0521
+ ],
+ "dialogue_share": 0.001,
+ "generated": "2026-12-10",
+ "vocabulary": {
+  "unique_words": 9150,
+  "ttr_1000": 0.424,
+  "rare_share": 0.0462,
+  "distinctive": [
+   {
+    "w": "soutane",
+    "n": 11
+   },
+   {
+    "w": "esthetic",
+    "n": 30
+   },
+   {
+    "w": "refectory",
+    "n": 12
+   },
+   {
+    "w": "gaily",
+    "n": 8
+   },
+   {
+    "w": "knelt",
+    "n": 26
+   },
+   {
+    "w": "murmured",
+    "n": 13
+   },
+   {
+    "w": "prefect",
+    "n": 46
+   },
+   {
+    "w": "thither",
+    "n": 11
+   },
+   {
+    "w": "trembled",
+    "n": 9
+   },
+   {
+    "w": "weariness",
+    "n": 10
+   },
+   {
+    "w": "rector",
+    "n": 44
+   },
+   {
+    "w": "gazed",
+    "n": 12
+   },
+   {
+    "w": "hither",
+    "n": 10
+   },
+   {
+    "w": "odour",
+    "n": 14
+   },
+   {
+    "w": "murmur",
+    "n": 12
+   },
+   {
+    "w": "faintly",
+    "n": 14
+   },
+   {
+    "w": "rudely",
+    "n": 9
+   },
+   {
+    "w": "sinned",
+    "n": 13
+   },
+   {
+    "w": "glancing",
+    "n": 10
+   },
+   {
+    "w": "fellows",
+    "n": 64
+   },
+   {
+    "w": "trembling",
+    "n": 16
+   },
+   {
+    "w": "gravely",
+    "n": 10
+   },
+   {
+    "w": "jesuits",
+    "n": 9
+   },
+   {
+    "w": "gazing",
+    "n": 12
+   }
+  ],
+  "words_to_know": [
+   {
+    "w": "prefect",
+    "n": 46
+   },
+   {
+    "w": "esthetic",
+    "n": 30
+   },
+   {
+    "w": "knelt",
+    "n": 26
+   },
+   {
+    "w": "trembling",
+    "n": 16
+   },
+   {
+    "w": "odour",
+    "n": 14
+   },
+   {
+    "w": "faintly",
+    "n": 14
+   },
+   {
+    "w": "sinned",
+    "n": 13
+   },
+   {
+    "w": "murmured",
+    "n": 13
+   },
+   {
+    "w": "refectory",
+    "n": 12
+   },
+   {
+    "w": "murmur",
+    "n": 12
+   },
+   {
+    "w": "jesuit",
+    "n": 12
+   },
+   {
+    "w": "gazing",
+    "n": 12
+   },
+   {
+    "w": "gazed",
+    "n": 12
+   },
+   {
+    "w": "ardent",
+    "n": 12
+   },
+   {
+    "w": "thither",
+    "n": 11
+   },
+   {
+    "w": "frail",
+    "n": 11
+   },
+   {
+    "w": "weariness",
+    "n": 10
+   },
+   {
+    "w": "hither",
+    "n": 10
+   },
+   {
+    "w": "gravely",
+    "n": 10
+   },
+   {
+    "w": "glancing",
+    "n": 10
+   },
+   {
+    "w": "trembled",
+    "n": 9
+   },
+   {
+    "w": "rudely",
+    "n": 9
+   },
+   {
+    "w": "plump",
+    "n": 9
+   },
+   {
+    "w": "piety",
+    "n": 9
+   },
+   {
+    "w": "jesuits",
+    "n": 9
+   },
+   {
+    "w": "swaying",
+    "n": 8
+   },
+   {
+    "w": "playgrounds",
+    "n": 8
+   },
+   {
+    "w": "incense",
+    "n": 8
+   },
+   {
+    "w": "gaily",
+    "n": 8
+   },
+   {
+    "w": "apprehension",
+    "n": 8
+   }
+  ]
+ },
+ "chapters": [
+  {
+   "n": 1,
+   "label": "Chapter I",
+   "title": null,
+   "words": 17707,
+   "aloud_min": 118,
+   "silent_min": 71
+  },
+  {
+   "n": 2,
+   "label": "Chapter II",
+   "title": null,
+   "words": 14666,
+   "aloud_min": 98,
+   "silent_min": 59
+  },
+  {
+   "n": 3,
+   "label": "Chapter III",
+   "title": null,
+   "words": 16583,
+   "aloud_min": 111,
+   "silent_min": 66
+  },
+  {
+   "n": 4,
+   "label": "Chapter IV",
+   "title": null,
+   "words": 9571,
+   "aloud_min": 64,
+   "silent_min": 38
+  },
+  {
+   "n": 5,
+   "label": "Chapter V",
+   "title": null,
+   "words": 26371,
+   "aloud_min": 176,
+   "silent_min": 105
+  }
+ ],
+ "first_line": "Once upon a time and a very good time it was there was a moocow coming down along the road and this moocow that was coming down along the road met a nicens little boy named baby tuckoo....",
+ "arc": {
+  "points": [
+   0.427,
+   0.458,
+   0.459,
+   0.448,
+   0.405,
+   0.371,
+   0.321,
+   0.3,
+   0.232,
+   0.057,
+   -0.137,
+   -0.298,
+   -0.45,
+   -0.506,
+   -0.548,
+   -0.612,
+   -0.635,
+   -0.597,
+   -0.383,
+   -0.099,
+   0.155,
+   0.422,
+   0.629,
+   0.811,
+   1.014,
+   1.134,
+   1.216,
+   1.185,
+   1.099,
+   1.016,
+   0.89,
+   0.719,
+   0.582,
+   0.501,
+   0.423,
+   0.347,
+   0.288,
+   0.174,
+   -0.04,
+   -0.289,
+   -0.5,
+   -0.75,
+   -1.161,
+   -1.566,
+   -1.994,
+   -2.432,
+   -2.797,
+   -2.934,
+   -2.925,
+   -2.88,
+   -2.75,
+   -2.495,
+   -2.166,
+   -1.767,
+   -1.315,
+   -0.867,
+   -0.53,
+   -0.259,
+   -0.021,
+   0.071,
+   0.195,
+   0.286,
+   0.357,
+   0.355,
+   0.364,
+   0.356,
+   0.354,
+   0.364,
+   0.449,
+   0.471,
+   0.51,
+   0.536,
+   0.593,
+   0.604,
+   0.634,
+   0.666,
+   0.684,
+   0.718,
+   0.795,
+   0.805,
+   0.829,
+   0.845,
+   0.921,
+   0.97,
+   0.954,
+   0.906,
+   0.835,
+   0.714,
+   0.653,
+   0.567,
+   0.484,
+   0.357,
+   0.246,
+   0.182,
+   0.177,
+   0.169,
+   0.18,
+   0.16,
+   0.152,
+   0.15
+  ],
+  "chapter_marks": [
+   0.0,
+   20.86,
+   38.13,
+   57.66,
+   68.94
+  ],
+  "method": "VADER sentence sentiment, 100 equal slices, smoothed, z-scored"
+ },
+ "cast": {
+  "nodes": [
+   {
+    "id": "Stephen",
+    "mentions": 433,
+    "first_chapter": 1,
+    "by_chapter": [
+     72,
+     99,
+     11,
+     22,
+     229
+    ]
+   },
+   {
+    "id": "Cranly",
+    "mentions": 140,
+    "first_chapter": 5,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     0,
+     140
+    ]
+   },
+   {
+    "id": "Dedalus",
+    "mentions": 124,
+    "first_chapter": 1,
+    "by_chapter": [
+     61,
+     53,
+     2,
+     3,
+     5
+    ]
+   },
+   {
+    "id": "Dante",
+    "mentions": 51,
+    "first_chapter": 1,
+    "by_chapter": [
+     49,
+     1,
+     0,
+     0,
+     1
+    ]
+   },
+   {
+    "id": "Lynch",
+    "mentions": 51,
+    "first_chapter": 5,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     0,
+     51
+    ]
+   },
+   {
+    "id": "Casey",
+    "mentions": 37,
+    "first_chapter": 1,
+    "by_chapter": [
+     37,
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "id": "Heron",
+    "mentions": 36,
+    "first_chapter": 2,
+    "by_chapter": [
+     0,
+     33,
+     3,
+     0,
+     0
+    ]
+   },
+   {
+    "id": "Davin",
+    "mentions": 33,
+    "first_chapter": 5,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     0,
+     33
+    ]
+   },
+   {
+    "id": "Fleming",
+    "mentions": 32,
+    "first_chapter": 1,
+    "by_chapter": [
+     32,
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "id": "Charles",
+    "mentions": 31,
+    "first_chapter": 1,
+    "by_chapter": [
+     19,
+     12,
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "id": "Simon",
+    "mentions": 30,
+    "first_chapter": 1,
+    "by_chapter": [
+     17,
+     12,
+     0,
+     1,
+     0
+    ]
+   },
+   {
+    "id": "Arnall",
+    "mentions": 26,
+    "first_chapter": 1,
+    "by_chapter": [
+     25,
+     0,
+     1,
+     0,
+     0
+    ]
+   },
+   {
+    "id": "Ireland",
+    "mentions": 26,
+    "first_chapter": 1,
+    "by_chapter": [
+     9,
+     2,
+     0,
+     1,
+     14
+    ]
+   },
+   {
+    "id": "Irish",
+    "mentions": 21,
+    "first_chapter": 2,
+    "by_chapter": [
+     0,
+     3,
+     0,
+     1,
+     17
+    ]
+   }
+  ],
+  "edges": [
+   {
+    "a": "Cranly",
+    "b": "Stephen",
+    "w": 23
+   },
+   {
+    "a": "Dedalus",
+    "b": "Stephen",
+    "w": 21
+   },
+   {
+    "a": "Charles",
+    "b": "Stephen",
+    "w": 10
+   },
+   {
+    "a": "Heron",
+    "b": "Stephen",
+    "w": 10
+   },
+   {
+    "a": "Lynch",
+    "b": "Stephen",
+    "w": 10
+   },
+   {
+    "a": "Davin",
+    "b": "Stephen",
+    "w": 8
+   },
+   {
+    "a": "Ireland",
+    "b": "Stephen",
+    "w": 7
+   },
+   {
+    "a": "Charles",
+    "b": "Dante",
+    "w": 6
+   },
+   {
+    "a": "Arnall",
+    "b": "Stephen",
+    "w": 6
+   },
+   {
+    "a": "Casey",
+    "b": "Dante",
+    "w": 6
+   },
+   {
+    "a": "Charles",
+    "b": "Dedalus",
+    "w": 6
+   },
+   {
+    "a": "Irish",
+    "b": "Stephen",
+    "w": 6
+   },
+   {
+    "a": "Davin",
+    "b": "Irish",
+    "w": 6
+   },
+   {
+    "a": "Dante",
+    "b": "Dedalus",
+    "w": 5
+   },
+   {
+    "a": "Arnall",
+    "b": "Fleming",
+    "w": 5
+   },
+   {
+    "a": "Fleming",
+    "b": "Stephen",
+    "w": 5
+   },
+   {
+    "a": "Dedalus",
+    "b": "Ireland",
+    "w": 4
+   },
+   {
+    "a": "Casey",
+    "b": "Charles",
+    "w": 4
+   },
+   {
+    "a": "Casey",
+    "b": "Stephen",
+    "w": 4
+   },
+   {
+    "a": "Casey",
+    "b": "Dedalus",
+    "w": 4
+   },
+   {
+    "a": "Simon",
+    "b": "Stephen",
+    "w": 4
+   },
+   {
+    "a": "Ireland",
+    "b": "Irish",
+    "w": 4
+   },
+   {
+    "a": "Cranly",
+    "b": "Davin",
+    "w": 4
+   },
+   {
+    "a": "Dante",
+    "b": "Stephen",
+    "w": 3
+   },
+   {
+    "a": "Dedalus",
+    "b": "Simon",
+    "w": 3
+   },
+   {
+    "a": "Dante",
+    "b": "Ireland",
+    "w": 3
+   },
+   {
+    "a": "Dedalus",
+    "b": "Heron",
+    "w": 3
+   },
+   {
+    "a": "Cranly",
+    "b": "Lynch",
+    "w": 3
+   },
+   {
+    "a": "Charles",
+    "b": "Simon",
+    "w": 2
+   },
+   {
+    "a": "Cranly",
+    "b": "Irish",
+    "w": 2
+   }
+  ],
+  "method": "Name mentions; two characters are linked when named in the same paragraph (2+ times). Names found automatically: the most-named capitalised words, which can include places."
+ }
+}

@@ -1,0 +1,1460 @@
+{
+ "slug": "women-in-love",
+ "source": {
+  "name": "Project Gutenberg",
+  "id": 4240,
+  "title": "Women in Love",
+  "url": "https://www.gutenberg.org/ebooks/4240"
+ },
+ "method": "full-text",
+ "auto": true,
+ "role": "page",
+ "label": null,
+ "words": 182742,
+ "sentences": 14821,
+ "hours_silent": 12.2,
+ "hours_aloud": 20.3,
+ "difficulty": {
+  "fk_grade": 5.3,
+  "words_per_sentence": 12.3,
+  "median_sentence": 10,
+  "long_sentence_share": 0.016,
+  "syllables_per_word": 1.36
+ },
+ "sentence_hist": [
+  0.1974,
+  0.3299,
+  0.2152,
+  0.118,
+  0.0625,
+  0.0335,
+  0.0286,
+  0.0076,
+  0.0071
+ ],
+ "dialogue_share": 0.315,
+ "generated": "2026-12-10",
+ "vocabulary": {
+  "unique_words": 11247,
+  "ttr_1000": 0.404,
+  "rare_share": 0.0431,
+  "distinctive": [
+   {
+    "w": "dige",
+    "n": 9
+   },
+   {
+    "w": "unutterable",
+    "n": 8
+   },
+   {
+    "w": "quivered",
+    "n": 8
+   },
+   {
+    "w": "mystically",
+    "n": 8
+   },
+   {
+    "w": "inchoate",
+    "n": 9
+   },
+   {
+    "w": "roused",
+    "n": 30
+   },
+   {
+    "w": "murmured",
+    "n": 23
+   },
+   {
+    "w": "coldly",
+    "n": 31
+   },
+   {
+    "w": "ironical",
+    "n": 8
+   },
+   {
+    "w": "colliers",
+    "n": 19
+   },
+   {
+    "w": "convulsion",
+    "n": 8
+   },
+   {
+    "w": "gaily",
+    "n": 9
+   },
+   {
+    "w": "recoiled",
+    "n": 10
+   },
+   {
+    "w": "singleness",
+    "n": 8
+   },
+   {
+    "w": "flickered",
+    "n": 12
+   },
+   {
+    "w": "convulsed",
+    "n": 9
+   },
+   {
+    "w": "glimmering",
+    "n": 8
+   },
+   {
+    "w": "sardonic",
+    "n": 17
+   },
+   {
+    "w": "jeering",
+    "n": 12
+   },
+   {
+    "w": "expressionless",
+    "n": 8
+   },
+   {
+    "w": "loins",
+    "n": 21
+   },
+   {
+    "w": "impassive",
+    "n": 8
+   },
+   {
+    "w": "pallid",
+    "n": 9
+   },
+   {
+    "w": "uneasily",
+    "n": 8
+   }
+  ],
+  "words_to_know": [
+   {
+    "w": "glanced",
+    "n": 43
+   },
+   {
+    "w": "flushed",
+    "n": 37
+   },
+   {
+    "w": "coldly",
+    "n": 31
+   },
+   {
+    "w": "roused",
+    "n": 30
+   },
+   {
+    "w": "motionless",
+    "n": 29
+   },
+   {
+    "w": "exclaimed",
+    "n": 28
+   },
+   {
+    "w": "unconsciously",
+    "n": 25
+   },
+   {
+    "w": "inhuman",
+    "n": 25
+   },
+   {
+    "w": "murmured",
+    "n": 23
+   },
+   {
+    "w": "stillness",
+    "n": 21
+   },
+   {
+    "w": "loins",
+    "n": 21
+   },
+   {
+    "w": "colliers",
+    "n": 19
+   },
+   {
+    "w": "lighted",
+    "n": 18
+   },
+   {
+    "w": "lanterns",
+    "n": 18
+   },
+   {
+    "w": "sardonic",
+    "n": 17
+   },
+   {
+    "w": "mockery",
+    "n": 17
+   },
+   {
+    "w": "mindless",
+    "n": 17
+   },
+   {
+    "w": "luminous",
+    "n": 17
+   },
+   {
+    "w": "intolerable",
+    "n": 17
+   },
+   {
+    "w": "sordid",
+    "n": 16
+   },
+   {
+    "w": "faintly",
+    "n": 16
+   },
+   {
+    "w": "curiously",
+    "n": 16
+   },
+   {
+    "w": "sledge",
+    "n": 15
+   },
+   {
+    "w": "nothingness",
+    "n": 15
+   },
+   {
+    "w": "glistening",
+    "n": 15
+   },
+   {
+    "w": "glancing",
+    "n": 15
+   },
+   {
+    "w": "darkened",
+    "n": 15
+   },
+   {
+    "w": "ruddy",
+    "n": 14
+   },
+   {
+    "w": "fulfilment",
+    "n": 14
+   },
+   {
+    "w": "colliery",
+    "n": 14
+   }
+  ]
+ },
+ "chapters": [
+  {
+   "n": 1,
+   "label": "CHAPTER I.",
+   "title": "SISTERS",
+   "words": 6311,
+   "aloud_min": 42,
+   "silent_min": 25
+  },
+  {
+   "n": 2,
+   "label": "CHAPTER II.",
+   "title": "SHORTLANDS",
+   "words": 4235,
+   "aloud_min": 28,
+   "silent_min": 17
+  },
+  {
+   "n": 3,
+   "label": "CHAPTER III.",
+   "title": "CLASS-ROOM",
+   "words": 3943,
+   "aloud_min": 26,
+   "silent_min": 16
+  },
+  {
+   "n": 4,
+   "label": "CHAPTER IV.",
+   "title": "DIVER",
+   "words": 2434,
+   "aloud_min": 16,
+   "silent_min": 10
+  },
+  {
+   "n": 5,
+   "label": "CHAPTER V.",
+   "title": "IN THE TRAIN",
+   "words": 3144,
+   "aloud_min": 21,
+   "silent_min": 13
+  },
+  {
+   "n": 6,
+   "label": "CHAPTER VI.",
+   "title": "CRÈME DE MENTHE",
+   "words": 5599,
+   "aloud_min": 37,
+   "silent_min": 22
+  },
+  {
+   "n": 7,
+   "label": "CHAPTER VII.",
+   "title": "FETISH",
+   "words": 1879,
+   "aloud_min": 13,
+   "silent_min": 8
+  },
+  {
+   "n": 8,
+   "label": "CHAPTER VIII.",
+   "title": "BREADALBY",
+   "words": 10743,
+   "aloud_min": 72,
+   "silent_min": 43
+  },
+  {
+   "n": 9,
+   "label": "CHAPTER IX.",
+   "title": "COAL-DUST",
+   "words": 3581,
+   "aloud_min": 24,
+   "silent_min": 14
+  },
+  {
+   "n": 10,
+   "label": "CHAPTER X.",
+   "title": "SKETCH-BOOK",
+   "words": 1507,
+   "aloud_min": 10,
+   "silent_min": 6
+  },
+  {
+   "n": 11,
+   "label": "CHAPTER XI.",
+   "title": "AN ISLAND",
+   "words": 4013,
+   "aloud_min": 27,
+   "silent_min": 16
+  },
+  {
+   "n": 12,
+   "label": "CHAPTER XII.",
+   "title": "CARPETING",
+   "words": 3694,
+   "aloud_min": 25,
+   "silent_min": 15
+  },
+  {
+   "n": 13,
+   "label": "CHAPTER XIII.",
+   "title": "MINO",
+   "words": 4179,
+   "aloud_min": 28,
+   "silent_min": 17
+  },
+  {
+   "n": 14,
+   "label": "CHAPTER XIV.",
+   "title": "WATER-PARTY",
+   "words": 14075,
+   "aloud_min": 94,
+   "silent_min": 56
+  },
+  {
+   "n": 15,
+   "label": "CHAPTER XV.",
+   "title": "SUNDAY EVENING",
+   "words": 3109,
+   "aloud_min": 21,
+   "silent_min": 12
+  },
+  {
+   "n": 16,
+   "label": "CHAPTER XVI.",
+   "title": "MAN TO MAN",
+   "words": 4609,
+   "aloud_min": 31,
+   "silent_min": 18
+  },
+  {
+   "n": 17,
+   "label": "CHAPTER XVII.",
+   "title": "THE INDUSTRIAL MAGNATE",
+   "words": 9971,
+   "aloud_min": 66,
+   "silent_min": 40
+  },
+  {
+   "n": 18,
+   "label": "CHAPTER XVIII.",
+   "title": "RABBIT",
+   "words": 3776,
+   "aloud_min": 25,
+   "silent_min": 15
+  },
+  {
+   "n": 19,
+   "label": "CHAPTER XIX.",
+   "title": "MOONY",
+   "words": 8687,
+   "aloud_min": 58,
+   "silent_min": 35
+  },
+  {
+   "n": 20,
+   "label": "CHAPTER XX.",
+   "title": "GLADIATORIAL",
+   "words": 3870,
+   "aloud_min": 26,
+   "silent_min": 15
+  },
+  {
+   "n": 21,
+   "label": "CHAPTER XXI.",
+   "title": "THRESHOLD",
+   "words": 5599,
+   "aloud_min": 37,
+   "silent_min": 22
+  },
+  {
+   "n": 22,
+   "label": "CHAPTER XXII.",
+   "title": "WOMAN TO WOMAN",
+   "words": 3935,
+   "aloud_min": 26,
+   "silent_min": 16
+  },
+  {
+   "n": 23,
+   "label": "CHAPTER XXIII.",
+   "title": "EXCURSE",
+   "words": 7676,
+   "aloud_min": 51,
+   "silent_min": 31
+  },
+  {
+   "n": 24,
+   "label": "CHAPTER XXIV.",
+   "title": "DEATH AND LOVE",
+   "words": 11900,
+   "aloud_min": 79,
+   "silent_min": 48
+  },
+  {
+   "n": 25,
+   "label": "CHAPTER XXV.",
+   "title": "MARRIAGE OR NOT",
+   "words": 1193,
+   "aloud_min": 8,
+   "silent_min": 5
+  },
+  {
+   "n": 26,
+   "label": "CHAPTER XXVI.",
+   "title": "A CHAIR",
+   "words": 3662,
+   "aloud_min": 24,
+   "silent_min": 15
+  },
+  {
+   "n": 27,
+   "label": "CHAPTER XXVII.",
+   "title": "FLITTING",
+   "words": 5679,
+   "aloud_min": 38,
+   "silent_min": 23
+  },
+  {
+   "n": 28,
+   "label": "CHAPTER XXVIII.",
+   "title": "GUDRUN IN THE POMPADOUR",
+   "words": 2259,
+   "aloud_min": 15,
+   "silent_min": 9
+  },
+  {
+   "n": 29,
+   "label": "CHAPTER XXIX.",
+   "title": "CONTINENTAL",
+   "words": 21157,
+   "aloud_min": 141,
+   "silent_min": 85
+  },
+  {
+   "n": 30,
+   "label": "CHAPTER XXX.",
+   "title": "SNOWED UP",
+   "words": 13665,
+   "aloud_min": 91,
+   "silent_min": 55
+  },
+  {
+   "n": 31,
+   "label": "CHAPTER XXXI.",
+   "title": "EXEUNT",
+   "words": 2658,
+   "aloud_min": 18,
+   "silent_min": 11
+  }
+ ],
+ "first_line": "Ursula and Gudrun Brangwen sat one morning in the window-bay of their father’s house in Beldover, working and talking.",
+ "arc": {
+  "points": [
+   -0.341,
+   -0.411,
+   -0.479,
+   -0.524,
+   -0.596,
+   -0.693,
+   -0.811,
+   -0.842,
+   -0.768,
+   -0.626,
+   -0.485,
+   -0.368,
+   -0.241,
+   -0.092,
+   0.015,
+   0.169,
+   0.154,
+   0.111,
+   0.067,
+   -0.056,
+   -0.118,
+   -0.161,
+   -0.111,
+   0.028,
+   0.189,
+   0.404,
+   0.63,
+   0.758,
+   0.889,
+   0.973,
+   0.871,
+   0.564,
+   0.086,
+   -0.453,
+   -0.933,
+   -1.517,
+   -1.988,
+   -2.316,
+   -2.566,
+   -2.513,
+   -2.198,
+   -1.851,
+   -1.515,
+   -1.131,
+   -0.629,
+   -0.252,
+   0.028,
+   0.262,
+   0.368,
+   0.355,
+   0.445,
+   0.612,
+   0.634,
+   0.603,
+   0.699,
+   0.813,
+   0.987,
+   1.089,
+   1.017,
+   0.963,
+   0.803,
+   0.692,
+   0.618,
+   0.543,
+   0.467,
+   0.199,
+   -0.013,
+   -0.053,
+   -0.16,
+   -0.169,
+   -0.062,
+   0.068,
+   0.132,
+   0.214,
+   0.466,
+   0.742,
+   1.064,
+   1.363,
+   1.713,
+   1.91,
+   1.962,
+   2.03,
+   2.035,
+   1.919,
+   1.661,
+   1.378,
+   1.114,
+   0.629,
+   0.182,
+   -0.074,
+   -0.412,
+   -0.716,
+   -0.923,
+   -0.968,
+   -1.112,
+   -1.28,
+   -1.274,
+   -1.24,
+   -1.334,
+   -1.309
+  ],
+  "chapter_marks": [
+   0.0,
+   3.45,
+   5.77,
+   7.93,
+   9.26,
+   10.98,
+   14.04,
+   15.07,
+   20.95,
+   22.91,
+   23.74,
+   25.93,
+   27.95,
+   30.24,
+   37.94,
+   39.64,
+   42.17,
+   47.62,
+   49.69,
+   54.44,
+   56.56,
+   59.62,
+   61.78,
+   65.98,
+   72.49,
+   73.14,
+   75.15,
+   78.25,
+   79.49,
+   91.07,
+   98.55
+  ],
+  "method": "VADER sentence sentiment, 100 equal slices, smoothed, z-scored"
+ },
+ "cast": {
+  "nodes": [
+   {
+    "id": "Gerald",
+    "mentions": 925,
+    "first_chapter": 1,
+    "by_chapter": [
+     3,
+     49,
+     0,
+     3,
+     65,
+     61,
+     32,
+     65,
+     9,
+     13,
+     1,
+     26,
+     1,
+     70,
+     1,
+     57,
+     44,
+     12,
+     1,
+     72,
+     34,
+     1,
+     1,
+     52,
+     21,
+     3,
+     18,
+     21,
+     97,
+     69,
+     23
+    ]
+   },
+   {
+    "id": "Gudrun",
+    "mentions": 750,
+    "first_chapter": 1,
+    "by_chapter": [
+     56,
+     0,
+     0,
+     35,
+     0,
+     0,
+     0,
+     30,
+     30,
+     20,
+     0,
+     1,
+     5,
+     106,
+     4,
+     9,
+     14,
+     45,
+     16,
+     0,
+     72,
+     5,
+     1,
+     34,
+     4,
+     1,
+     56,
+     13,
+     138,
+     43,
+     12
+    ]
+   },
+   {
+    "id": "Ursula",
+    "mentions": 723,
+    "first_chapter": 1,
+    "by_chapter": [
+     64,
+     0,
+     32,
+     41,
+     0,
+     0,
+     0,
+     35,
+     14,
+     2,
+     21,
+     37,
+     16,
+     94,
+     16,
+     4,
+     4,
+     0,
+     30,
+     4,
+     1,
+     41,
+     16,
+     7,
+     2,
+     33,
+     69,
+     2,
+     118,
+     4,
+     16
+    ]
+   },
+   {
+    "id": "Birkin",
+    "mentions": 698,
+    "first_chapter": 1,
+    "by_chapter": [
+     14,
+     42,
+     12,
+     0,
+     53,
+     31,
+     12,
+     55,
+     0,
+     0,
+     2,
+     24,
+     12,
+     48,
+     13,
+     54,
+     5,
+     1,
+     56,
+     63,
+     10,
+     16,
+     4,
+     6,
+     19,
+     22,
+     19,
+     8,
+     73,
+     3,
+     21
+    ]
+   },
+   {
+    "id": "Hermione",
+    "mentions": 287,
+    "first_chapter": 1,
+    "by_chapter": [
+     6,
+     12,
+     26,
+     4,
+     0,
+     0,
+     0,
+     80,
+     0,
+     20,
+     2,
+     45,
+     1,
+     6,
+     0,
+     4,
+     0,
+     1,
+     0,
+     0,
+     0,
+     64,
+     15,
+     0,
+     0,
+     1,
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "id": "Winifred",
+    "mentions": 105,
+    "first_chapter": 2,
+    "by_chapter": [
+     0,
+     2,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     2,
+     0,
+     4,
+     8,
+     35,
+     0,
+     0,
+     40,
+     1,
+     0,
+     13,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "id": "Loerke",
+    "mentions": 94,
+    "first_chapter": 29,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     39,
+     51,
+     4
+    ]
+   },
+   {
+    "id": "Rupert",
+    "mentions": 79,
+    "first_chapter": 1,
+    "by_chapter": [
+     5,
+     3,
+     5,
+     0,
+     1,
+     1,
+     2,
+     7,
+     0,
+     0,
+     0,
+     7,
+     0,
+     10,
+     0,
+     1,
+     0,
+     1,
+     1,
+     1,
+     10,
+     6,
+     0,
+     1,
+     2,
+     0,
+     8,
+     2,
+     5,
+     0,
+     0
+    ]
+   },
+   {
+    "id": "Crich",
+    "mentions": 78,
+    "first_chapter": 1,
+    "by_chapter": [
+     8,
+     9,
+     0,
+     3,
+     1,
+     1,
+     0,
+     3,
+     2,
+     1,
+     1,
+     1,
+     1,
+     5,
+     0,
+     0,
+     17,
+     2,
+     0,
+     0,
+     6,
+     1,
+     0,
+     8,
+     0,
+     0,
+     1,
+     1,
+     2,
+     3,
+     1
+    ]
+   },
+   {
+    "id": "Brangwen",
+    "mentions": 71,
+    "first_chapter": 1,
+    "by_chapter": [
+     2,
+     0,
+     1,
+     0,
+     0,
+     0,
+     0,
+     2,
+     2,
+     0,
+     0,
+     1,
+     0,
+     13,
+     3,
+     2,
+     2,
+     4,
+     20,
+     1,
+     9,
+     0,
+     1,
+     7,
+     1,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "id": "Halliday",
+    "mentions": 69,
+    "first_chapter": 5,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     0,
+     2,
+     32,
+     18,
+     2,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     1,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     14,
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "id": "Pussum",
+    "mentions": 63,
+    "first_chapter": 6,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     30,
+     8,
+     9,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     1,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     15,
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "id": "London",
+    "mentions": 38,
+    "first_chapter": 1,
+    "by_chapter": [
+     2,
+     0,
+     0,
+     0,
+     9,
+     3,
+     0,
+     5,
+     1,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     4,
+     1,
+     0,
+     0,
+     3,
+     0,
+     0,
+     1,
+     0,
+     0,
+     0,
+     3,
+     5,
+     1,
+     0
+    ]
+   },
+   {
+    "id": "Shortlands",
+    "mentions": 31,
+    "first_chapter": 2,
+    "by_chapter": [
+     0,
+     2,
+     0,
+     1,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     1,
+     0,
+     4,
+     1,
+     0,
+     4,
+     4,
+     0,
+     1,
+     5,
+     0,
+     3,
+     1,
+     0,
+     0,
+     2,
+     0,
+     1,
+     1,
+     0
+    ]
+   }
+  ],
+  "edges": [
+   {
+    "a": "Birkin",
+    "b": "Gerald",
+    "w": 150
+   },
+   {
+    "a": "Gudrun",
+    "b": "Ursula",
+    "w": 135
+   },
+   {
+    "a": "Gerald",
+    "b": "Gudrun",
+    "w": 124
+   },
+   {
+    "a": "Birkin",
+    "b": "Ursula",
+    "w": 95
+   },
+   {
+    "a": "Hermione",
+    "b": "Ursula",
+    "w": 63
+   },
+   {
+    "a": "Birkin",
+    "b": "Gudrun",
+    "w": 59
+   },
+   {
+    "a": "Gerald",
+    "b": "Ursula",
+    "w": 47
+   },
+   {
+    "a": "Birkin",
+    "b": "Hermione",
+    "w": 35
+   },
+   {
+    "a": "Gudrun",
+    "b": "Winifred",
+    "w": 32
+   },
+   {
+    "a": "Gerald",
+    "b": "Hermione",
+    "w": 29
+   },
+   {
+    "a": "Crich",
+    "b": "Gerald",
+    "w": 25
+   },
+   {
+    "a": "Gudrun",
+    "b": "Hermione",
+    "w": 25
+   },
+   {
+    "a": "Gudrun",
+    "b": "Loerke",
+    "w": 25
+   },
+   {
+    "a": "Gerald",
+    "b": "Loerke",
+    "w": 23
+   },
+   {
+    "a": "Gerald",
+    "b": "Pussum",
+    "w": 22
+   },
+   {
+    "a": "Crich",
+    "b": "Gudrun",
+    "w": 17
+   },
+   {
+    "a": "Gerald",
+    "b": "Halliday",
+    "w": 15
+   },
+   {
+    "a": "Gerald",
+    "b": "Rupert",
+    "w": 14
+   },
+   {
+    "a": "Birkin",
+    "b": "Halliday",
+    "w": 13
+   },
+   {
+    "a": "Halliday",
+    "b": "Pussum",
+    "w": 13
+   },
+   {
+    "a": "Gerald",
+    "b": "Winifred",
+    "w": 13
+   },
+   {
+    "a": "Hermione",
+    "b": "Rupert",
+    "w": 12
+   },
+   {
+    "a": "Birkin",
+    "b": "Rupert",
+    "w": 11
+   },
+   {
+    "a": "Birkin",
+    "b": "Pussum",
+    "w": 11
+   },
+   {
+    "a": "Birkin",
+    "b": "Crich",
+    "w": 10
+   },
+   {
+    "a": "Brangwen",
+    "b": "Gudrun",
+    "w": 9
+   },
+   {
+    "a": "Gerald",
+    "b": "Shortlands",
+    "w": 9
+   },
+   {
+    "a": "Rupert",
+    "b": "Ursula",
+    "w": 8
+   },
+   {
+    "a": "Birkin",
+    "b": "Brangwen",
+    "w": 8
+   },
+   {
+    "a": "Brangwen",
+    "b": "Ursula",
+    "w": 7
+   },
+   {
+    "a": "Birkin",
+    "b": "London",
+    "w": 7
+   },
+   {
+    "a": "Crich",
+    "b": "Ursula",
+    "w": 7
+   },
+   {
+    "a": "Gudrun",
+    "b": "Shortlands",
+    "w": 7
+   },
+   {
+    "a": "Gudrun",
+    "b": "London",
+    "w": 6
+   },
+   {
+    "a": "Gudrun",
+    "b": "Rupert",
+    "w": 6
+   },
+   {
+    "a": "Gerald",
+    "b": "London",
+    "w": 6
+   },
+   {
+    "a": "Loerke",
+    "b": "Ursula",
+    "w": 6
+   },
+   {
+    "a": "Brangwen",
+    "b": "Winifred",
+    "w": 5
+   },
+   {
+    "a": "London",
+    "b": "Ursula",
+    "w": 4
+   },
+   {
+    "a": "Crich",
+    "b": "Hermione",
+    "w": 4
+   },
+   {
+    "a": "Brangwen",
+    "b": "Gerald",
+    "w": 4
+   },
+   {
+    "a": "Hermione",
+    "b": "London",
+    "w": 3
+   },
+   {
+    "a": "Brangwen",
+    "b": "Hermione",
+    "w": 3
+   },
+   {
+    "a": "Shortlands",
+    "b": "Ursula",
+    "w": 3
+   },
+   {
+    "a": "Birkin",
+    "b": "Shortlands",
+    "w": 3
+   },
+   {
+    "a": "Crich",
+    "b": "Winifred",
+    "w": 3
+   },
+   {
+    "a": "London",
+    "b": "Winifred",
+    "w": 3
+   },
+   {
+    "a": "Shortlands",
+    "b": "Winifred",
+    "w": 3
+   },
+   {
+    "a": "Brangwen",
+    "b": "Crich",
+    "w": 2
+   },
+   {
+    "a": "London",
+    "b": "Shortlands",
+    "w": 2
+   },
+   {
+    "a": "Birkin",
+    "b": "Winifred",
+    "w": 2
+   },
+   {
+    "a": "Gudrun",
+    "b": "Halliday",
+    "w": 2
+   },
+   {
+    "a": "Gudrun",
+    "b": "Pussum",
+    "w": 2
+   },
+   {
+    "a": "Crich",
+    "b": "Loerke",
+    "w": 2
+   }
+  ],
+  "method": "Name mentions; two characters are linked when named in the same paragraph (2+ times). Names found automatically: the most-named capitalised words, which can include places."
+ }
+}

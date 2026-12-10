@@ -1,0 +1,811 @@
+{
+ "slug": "the-picture-of-dorian-gray",
+ "source": {
+  "name": "Project Gutenberg",
+  "id": 4078,
+  "title": "The Picture of Dorian Gray",
+  "url": "https://www.gutenberg.org/ebooks/4078"
+ },
+ "method": "full-text",
+ "auto": true,
+ "role": "page",
+ "label": null,
+ "words": 55096,
+ "sentences": 4086,
+ "hours_silent": 3.7,
+ "hours_aloud": 6.1,
+ "difficulty": {
+  "fk_grade": 5.3,
+  "words_per_sentence": 13.5,
+  "median_sentence": 10.0,
+  "long_sentence_share": 0.031,
+  "syllables_per_word": 1.33
+ },
+ "sentence_hist": [
+  0.1811,
+  0.3421,
+  0.2063,
+  0.1077,
+  0.0592,
+  0.0382,
+  0.035,
+  0.0154,
+  0.0149
+ ],
+ "dialogue_share": 0.39,
+ "generated": "2026-12-10",
+ "vocabulary": {
+  "unique_words": 5464,
+  "ttr_1000": 0.417,
+  "rare_share": 0.0292,
+  "distinctive": [
+   {
+    "w": "murmured",
+    "n": 38
+   },
+   {
+    "w": "jewelled",
+    "n": 8
+   },
+   {
+    "w": "pallid",
+    "n": 8
+   },
+   {
+    "w": "crept",
+    "n": 14
+   },
+   {
+    "w": "marred",
+    "n": 10
+   },
+   {
+    "w": "gilt",
+    "n": 10
+   },
+   {
+    "w": "boyhood",
+    "n": 10
+   },
+   {
+    "w": "valet",
+    "n": 12
+   },
+   {
+    "w": "wrinkled",
+    "n": 8
+   },
+   {
+    "w": "flung",
+    "n": 16
+   },
+   {
+    "w": "glanced",
+    "n": 11
+   },
+   {
+    "w": "horrid",
+    "n": 14
+   },
+   {
+    "w": "monstrous",
+    "n": 17
+   },
+   {
+    "w": "dreadful",
+    "n": 30
+   },
+   {
+    "w": "hideous",
+    "n": 18
+   },
+   {
+    "w": "passions",
+    "n": 22
+   },
+   {
+    "w": "worshipped",
+    "n": 11
+   },
+   {
+    "w": "exquisite",
+    "n": 23
+   },
+   {
+    "w": "gazing",
+    "n": 9
+   },
+   {
+    "w": "horribly",
+    "n": 16
+   },
+   {
+    "w": "embroidered",
+    "n": 11
+   },
+   {
+    "w": "marvellous",
+    "n": 12
+   },
+   {
+    "w": "stirred",
+    "n": 14
+   },
+   {
+    "w": "blossoms",
+    "n": 9
+   }
+  ],
+  "words_to_know": [
+   {
+    "w": "murmured",
+    "n": 38
+   },
+   {
+    "w": "horrid",
+    "n": 14
+   },
+   {
+    "w": "crept",
+    "n": 14
+   },
+   {
+    "w": "valet",
+    "n": 12
+   },
+   {
+    "w": "worshipped",
+    "n": 11
+   },
+   {
+    "w": "glanced",
+    "n": 11
+   },
+   {
+    "w": "marred",
+    "n": 10
+   },
+   {
+    "w": "boyhood",
+    "n": 10
+   },
+   {
+    "w": "gazing",
+    "n": 9
+   },
+   {
+    "w": "wrinkled",
+    "n": 8
+   },
+   {
+    "w": "pallid",
+    "n": 8
+   },
+   {
+    "w": "jewelled",
+    "n": 8
+   },
+   {
+    "w": "muttered",
+    "n": 7
+   },
+   {
+    "w": "sorrows",
+    "n": 6
+   },
+   {
+    "w": "inquest",
+    "n": 6
+   },
+   {
+    "w": "exclaimed",
+    "n": 6
+   },
+   {
+    "w": "dreadfully",
+    "n": 6
+   },
+   {
+    "w": "charmed",
+    "n": 6
+   },
+   {
+    "w": "boyish",
+    "n": 6
+   },
+   {
+    "w": "bitterly",
+    "n": 6
+   },
+   {
+    "w": "amazement",
+    "n": 6
+   },
+   {
+    "w": "tremulous",
+    "n": 5
+   },
+   {
+    "w": "tragedies",
+    "n": 5
+   },
+   {
+    "w": "tarnished",
+    "n": 5
+   },
+   {
+    "w": "sordid",
+    "n": 5
+   },
+   {
+    "w": "sighed",
+    "n": 5
+   },
+   {
+    "w": "shuddered",
+    "n": 5
+   },
+   {
+    "w": "shrill",
+    "n": 5
+   },
+   {
+    "w": "sensations",
+    "n": 5
+   },
+   {
+    "w": "misshapen",
+    "n": 5
+   }
+  ]
+ },
+ "chapters": [
+  {
+   "n": 1,
+   "label": "CHAPTER I",
+   "title": null,
+   "words": 4952,
+   "aloud_min": 33,
+   "silent_min": 20
+  },
+  {
+   "n": 2,
+   "label": "CHAPTER II",
+   "title": null,
+   "words": 5593,
+   "aloud_min": 37,
+   "silent_min": 22
+  },
+  {
+   "n": 3,
+   "label": "CHAPTER III",
+   "title": null,
+   "words": 5499,
+   "aloud_min": 37,
+   "silent_min": 22
+  },
+  {
+   "n": 4,
+   "label": "CHAPTER IV",
+   "title": null,
+   "words": 2166,
+   "aloud_min": 14,
+   "silent_min": 9
+  },
+  {
+   "n": 5,
+   "label": "CHAPTER V",
+   "title": null,
+   "words": 4144,
+   "aloud_min": 28,
+   "silent_min": 17
+  },
+  {
+   "n": 6,
+   "label": "CHAPTER VI",
+   "title": null,
+   "words": 5194,
+   "aloud_min": 35,
+   "silent_min": 21
+  },
+  {
+   "n": 7,
+   "label": "CHAPTER VII",
+   "title": null,
+   "words": 3696,
+   "aloud_min": 25,
+   "silent_min": 15
+  },
+  {
+   "n": 8,
+   "label": "CHAPTER VIII",
+   "title": "[...58] When his servant entered, he looked at him steadfastly, and",
+   "words": 3516,
+   "aloud_min": 23,
+   "silent_min": 14
+  },
+  {
+   "n": 9,
+   "label": "CHAPTER IX",
+   "title": null,
+   "words": 7312,
+   "aloud_min": 49,
+   "silent_min": 29
+  },
+  {
+   "n": 10,
+   "label": "CHAPTER X",
+   "title": null,
+   "words": 2449,
+   "aloud_min": 16,
+   "silent_min": 10
+  },
+  {
+   "n": 11,
+   "label": "CHAPTER XI",
+   "title": null,
+   "words": 2415,
+   "aloud_min": 16,
+   "silent_min": 10
+  },
+  {
+   "n": 12,
+   "label": "CHAPTER XII",
+   "title": null,
+   "words": 4261,
+   "aloud_min": 28,
+   "silent_min": 17
+  },
+  {
+   "n": 13,
+   "label": "CHAPTER XIII",
+   "title": null,
+   "words": 3899,
+   "aloud_min": 26,
+   "silent_min": 16
+  }
+ ],
+ "first_line": "From the corner of the divan of Persian saddle-bags on which he was lying, smoking, as usual, innumerable cigarettes, Lord Henry Wotton could just catch the gleam of the honey-sweet and honey-colored blossoms of the laburnum, whose tremulous branches seemed hardly able to bear the burden of a beauty so flame-like as theirs; and now and then the fantastic shadows of birds in flight flitted across the long tussore-silk curtains…",
+ "arc": {
+  "points": [
+   1.404,
+   1.381,
+   1.279,
+   1.178,
+   1.121,
+   0.993,
+   0.942,
+   0.892,
+   0.819,
+   0.677,
+   0.538,
+   0.513,
+   0.555,
+   0.583,
+   0.588,
+   0.615,
+   0.591,
+   0.619,
+   0.717,
+   0.883,
+   0.957,
+   0.994,
+   1.037,
+   1.111,
+   1.17,
+   1.286,
+   1.379,
+   1.426,
+   1.365,
+   1.372,
+   1.327,
+   1.181,
+   1.017,
+   0.828,
+   0.568,
+   0.274,
+   -0.053,
+   -0.326,
+   -0.629,
+   -0.863,
+   -0.97,
+   -1.069,
+   -1.158,
+   -1.195,
+   -1.172,
+   -1.066,
+   -0.921,
+   -0.754,
+   -0.626,
+   -0.532,
+   -0.44,
+   -0.312,
+   -0.181,
+   -0.147,
+   -0.157,
+   -0.185,
+   -0.177,
+   -0.179,
+   -0.205,
+   -0.19,
+   -0.139,
+   -0.061,
+   0.146,
+   0.407,
+   0.639,
+   0.775,
+   0.954,
+   1.185,
+   1.311,
+   1.288,
+   1.204,
+   1.037,
+   0.793,
+   0.548,
+   0.305,
+   0.01,
+   -0.371,
+   -0.666,
+   -0.876,
+   -0.978,
+   -1.101,
+   -1.222,
+   -1.352,
+   -1.431,
+   -1.475,
+   -1.392,
+   -1.387,
+   -1.385,
+   -1.487,
+   -1.518,
+   -1.501,
+   -1.459,
+   -1.436,
+   -1.389,
+   -1.48,
+   -1.46,
+   -1.457,
+   -1.419,
+   -1.41,
+   -1.421
+  ],
+  "chapter_marks": [
+   0.0,
+   8.99,
+   19.14,
+   29.12,
+   33.05,
+   40.57,
+   50.0,
+   56.71,
+   63.09,
+   76.36,
+   80.81,
+   85.19,
+   92.92
+  ],
+  "method": "VADER sentence sentiment, 100 equal slices, smoothed, z-scored"
+ },
+ "cast": {
+  "nodes": [
+   {
+    "id": "Dorian",
+    "mentions": 319,
+    "first_chapter": 1,
+    "by_chapter": [
+     23,
+     44,
+     24,
+     24,
+     25,
+     30,
+     28,
+     23,
+     10,
+     22,
+     15,
+     26,
+     25
+    ]
+   },
+   {
+    "id": "Basil",
+    "mentions": 144,
+    "first_chapter": 1,
+    "by_chapter": [
+     23,
+     26,
+     7,
+     8,
+     8,
+     3,
+     28,
+     5,
+     3,
+     4,
+     8,
+     5,
+     16
+    ]
+   },
+   {
+    "id": "Henry",
+    "mentions": 143,
+    "first_chapter": 1,
+    "by_chapter": [
+     18,
+     39,
+     17,
+     11,
+     12,
+     14,
+     1,
+     8,
+     9,
+     2,
+     0,
+     2,
+     10
+    ]
+   },
+   {
+    "id": "Harry",
+    "mentions": 126,
+    "first_chapter": 1,
+    "by_chapter": [
+     23,
+     13,
+     26,
+     12,
+     3,
+     16,
+     17,
+     2,
+     0,
+     2,
+     0,
+     1,
+     11
+    ]
+   },
+   {
+    "id": "Hallward",
+    "mentions": 110,
+    "first_chapter": 1,
+    "by_chapter": [
+     17,
+     28,
+     1,
+     9,
+     7,
+     2,
+     15,
+     1,
+     3,
+     9,
+     11,
+     3,
+     4
+    ]
+   },
+   {
+    "id": "Sibyl",
+    "mentions": 53,
+    "first_chapter": 3,
+    "by_chapter": [
+     0,
+     0,
+     15,
+     6,
+     8,
+     16,
+     3,
+     3,
+     0,
+     0,
+     0,
+     0,
+     2
+    ]
+   },
+   {
+    "id": "Vane",
+    "mentions": 39,
+    "first_chapter": 3,
+    "by_chapter": [
+     0,
+     0,
+     10,
+     3,
+     9,
+     11,
+     2,
+     3,
+     0,
+     0,
+     0,
+     0,
+     1
+    ]
+   },
+   {
+    "id": "Alan",
+    "mentions": 32,
+    "first_chapter": 11,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     1,
+     28,
+     3
+    ]
+   },
+   {
+    "id": "Campbell",
+    "mentions": 29,
+    "first_chapter": 11,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     1,
+     25,
+     3
+    ]
+   }
+  ],
+  "edges": [
+   {
+    "a": "Dorian",
+    "b": "Henry",
+    "w": 46
+   },
+   {
+    "a": "Dorian",
+    "b": "Hallward",
+    "w": 43
+   },
+   {
+    "a": "Basil",
+    "b": "Dorian",
+    "w": 41
+   },
+   {
+    "a": "Basil",
+    "b": "Hallward",
+    "w": 40
+   },
+   {
+    "a": "Dorian",
+    "b": "Harry",
+    "w": 40
+   },
+   {
+    "a": "Sibyl",
+    "b": "Vane",
+    "w": 36
+   },
+   {
+    "a": "Basil",
+    "b": "Henry",
+    "w": 32
+   },
+   {
+    "a": "Dorian",
+    "b": "Sibyl",
+    "w": 21
+   },
+   {
+    "a": "Hallward",
+    "b": "Harry",
+    "w": 18
+   },
+   {
+    "a": "Dorian",
+    "b": "Vane",
+    "w": 18
+   },
+   {
+    "a": "Hallward",
+    "b": "Henry",
+    "w": 16
+   },
+   {
+    "a": "Basil",
+    "b": "Harry",
+    "w": 13
+   },
+   {
+    "a": "Harry",
+    "b": "Sibyl",
+    "w": 11
+   },
+   {
+    "a": "Alan",
+    "b": "Campbell",
+    "w": 10
+   },
+   {
+    "a": "Basil",
+    "b": "Sibyl",
+    "w": 8
+   },
+   {
+    "a": "Campbell",
+    "b": "Dorian",
+    "w": 8
+   },
+   {
+    "a": "Harry",
+    "b": "Henry",
+    "w": 7
+   },
+   {
+    "a": "Henry",
+    "b": "Sibyl",
+    "w": 7
+   },
+   {
+    "a": "Alan",
+    "b": "Dorian",
+    "w": 7
+   },
+   {
+    "a": "Harry",
+    "b": "Vane",
+    "w": 6
+   },
+   {
+    "a": "Hallward",
+    "b": "Vane",
+    "w": 6
+   },
+   {
+    "a": "Henry",
+    "b": "Vane",
+    "w": 6
+   },
+   {
+    "a": "Basil",
+    "b": "Vane",
+    "w": 6
+   },
+   {
+    "a": "Hallward",
+    "b": "Sibyl",
+    "w": 5
+   },
+   {
+    "a": "Basil",
+    "b": "Campbell",
+    "w": 3
+   },
+   {
+    "a": "Campbell",
+    "b": "Hallward",
+    "w": 2
+   },
+   {
+    "a": "Alan",
+    "b": "Basil",
+    "w": 2
+   }
+  ],
+  "method": "Name mentions; two characters are linked when named in the same paragraph (2+ times). Names found automatically: the most-named capitalised words, which can include places."
+ }
+}

@@ -1,0 +1,886 @@
+{
+ "slug": "absalom-absalom",
+ "source": {
+  "name": "HathiTrust",
+  "id": "mdp.39015066053276",
+  "title": "Absalom, Absalom!",
+  "url": "https://babel.hathitrust.org/cgi/pt?id=mdp.39015066053276",
+  "edition": "1936"
+ },
+ "method": "word-counts",
+ "auto": true,
+ "role": "page",
+ "label": null,
+ "words": 134324,
+ "sentences": 3675,
+ "pages": 379,
+ "hours_silent": 9.0,
+ "hours_aloud": 14.9,
+ "difficulty": {
+  "fk_grade": 14.4,
+  "words_per_sentence": 36.6,
+  "median_sentence": null,
+  "long_sentence_share": null,
+  "syllables_per_word": 1.33
+ },
+ "dialogue_share": null,
+ "generated": "2026-12-10",
+ "vocabulary": {
+  "unique_words": 9911,
+  "ttr_1000": 0.399,
+  "rare_share": 0.0322,
+  "distinctive": [
+   {
+    "w": "octoroon",
+    "n": 21
+   },
+   {
+    "w": "unsleeping",
+    "n": 9
+   },
+   {
+    "w": "negress",
+    "n": 15
+   },
+   {
+    "w": "broadcloth",
+    "n": 9
+   },
+   {
+    "w": "shrewdness",
+    "n": 19
+   },
+   {
+    "w": "waked",
+    "n": 10
+   },
+   {
+    "w": "niggers",
+    "n": 75
+   },
+   {
+    "w": "quitted",
+    "n": 8
+   },
+   {
+    "w": "doubtless",
+    "n": 66
+   },
+   {
+    "w": "negroes",
+    "n": 48
+   },
+   {
+    "w": "indolent",
+    "n": 8
+   },
+   {
+    "w": "implacable",
+    "n": 15
+   },
+   {
+    "w": "nigger",
+    "n": 76
+   },
+   {
+    "w": "shapeless",
+    "n": 8
+   },
+   {
+    "w": "sherbet",
+    "n": 9
+   },
+   {
+    "w": "scythe",
+    "n": 17
+   },
+   {
+    "w": "sullen",
+    "n": 13
+   },
+   {
+    "w": "inscrutable",
+    "n": 9
+   },
+   {
+    "w": "irrevocable",
+    "n": 14
+   },
+   {
+    "w": "repudiated",
+    "n": 10
+   },
+   {
+    "w": "gaunt",
+    "n": 19
+   },
+   {
+    "w": "panting",
+    "n": 22
+   },
+   {
+    "w": "sardonic",
+    "n": 8
+   },
+   {
+    "w": "aghast",
+    "n": 9
+   }
+  ],
+  "words_to_know": [
+   {
+    "w": "niggers",
+    "n": 75
+   },
+   {
+    "w": "doubtless",
+    "n": 66
+   },
+   {
+    "w": "negroes",
+    "n": 48
+   },
+   {
+    "w": "breathed",
+    "n": 25
+   },
+   {
+    "w": "panting",
+    "n": 22
+   },
+   {
+    "w": "serene",
+    "n": 19
+   },
+   {
+    "w": "gaunt",
+    "n": 19
+   },
+   {
+    "w": "pallet",
+    "n": 18
+   },
+   {
+    "w": "scythe",
+    "n": 17
+   },
+   {
+    "w": "implacable",
+    "n": 15
+   },
+   {
+    "w": "irrevocable",
+    "n": 14
+   },
+   {
+    "w": "sullen",
+    "n": 13
+   },
+   {
+    "w": "amazement",
+    "n": 13
+   },
+   {
+    "w": "steamboat",
+    "n": 12
+   },
+   {
+    "w": "stallion",
+    "n": 12
+   },
+   {
+    "w": "shadowy",
+    "n": 12
+   },
+   {
+    "w": "seduced",
+    "n": 12
+   },
+   {
+    "w": "puritan",
+    "n": 12
+   },
+   {
+    "w": "planter",
+    "n": 12
+   },
+   {
+    "w": "indomitable",
+    "n": 12
+   },
+   {
+    "w": "impotent",
+    "n": 12
+   },
+   {
+    "w": "shawl",
+    "n": 11
+   },
+   {
+    "w": "respectability",
+    "n": 11
+   },
+   {
+    "w": "impenetrable",
+    "n": 11
+   },
+   {
+    "w": "waked",
+    "n": 10
+   },
+   {
+    "w": "repudiated",
+    "n": 10
+   },
+   {
+    "w": "inexplicable",
+    "n": 10
+   },
+   {
+    "w": "impervious",
+    "n": 10
+   },
+   {
+    "w": "immobile",
+    "n": 10
+   },
+   {
+    "w": "hatchet",
+    "n": 10
+   }
+  ]
+ },
+ "arc": {
+  "points": [
+   -0.044,
+   0.055,
+   0.186,
+   0.287,
+   0.382,
+   0.539,
+   0.652,
+   0.706,
+   0.745,
+   0.79,
+   0.768,
+   0.673,
+   0.575,
+   0.489,
+   0.45,
+   0.437,
+   0.477,
+   0.557,
+   0.616,
+   0.737,
+   0.912,
+   1.083,
+   1.173,
+   1.249,
+   1.251,
+   1.17,
+   1.01,
+   0.836,
+   0.682,
+   0.517,
+   0.371,
+   0.273,
+   0.125,
+   0.077,
+   0.094,
+   0.117,
+   0.145,
+   0.045,
+   -0.158,
+   -0.412,
+   -0.661,
+   -0.863,
+   -1.137,
+   -1.428,
+   -1.675,
+   -1.905,
+   -2.03,
+   -2.004,
+   -1.922,
+   -1.808,
+   -1.645,
+   -1.462,
+   -1.251,
+   -1.045,
+   -0.803,
+   -0.576,
+   -0.429,
+   -0.333,
+   -0.294,
+   -0.328,
+   -0.288,
+   -0.288,
+   -0.275,
+   -0.332,
+   -0.429,
+   -0.477,
+   -0.471,
+   -0.386,
+   -0.277,
+   -0.226,
+   -0.101,
+   0.029,
+   0.203,
+   0.455,
+   0.687,
+   0.902,
+   1.05,
+   1.208,
+   1.377,
+   1.5,
+   1.59,
+   1.678,
+   1.653,
+   1.574,
+   1.46,
+   1.323,
+   1.139,
+   0.887,
+   0.59,
+   0.282,
+   -0.085,
+   -0.426,
+   -0.751,
+   -1.042,
+   -1.321,
+   -1.616,
+   -1.755,
+   -1.89,
+   -2.035,
+   -2.149
+  ],
+  "chapter_marks": [],
+  "method": "VADER word sentiment on each page's word counts (no text), 100 equal slices, smoothed, z-scored"
+ },
+ "cast": {
+  "nodes": [
+   {
+    "id": "Henry",
+    "mentions": 422,
+    "first_chapter": 1,
+    "by_chapter": [
+     13,
+     24,
+     150,
+     28,
+     1,
+     3,
+     25,
+     19,
+     79,
+     80
+    ]
+   },
+   {
+    "id": "Sutpen",
+    "mentions": 403,
+    "first_chapter": 1,
+    "by_chapter": [
+     55,
+     59,
+     50,
+     27,
+     16,
+     18,
+     38,
+     54,
+     23,
+     63
+    ]
+   },
+   {
+    "id": "Bon",
+    "mentions": 304,
+    "first_chapter": 2,
+    "by_chapter": [
+     0,
+     19,
+     109,
+     6,
+     5,
+     6,
+     18,
+     24,
+     62,
+     55
+    ]
+   },
+   {
+    "id": "Judith",
+    "mentions": 279,
+    "first_chapter": 1,
+    "by_chapter": [
+     22,
+     30,
+     60,
+     51,
+     27,
+     28,
+     8,
+     16,
+     21,
+     16
+    ]
+   },
+   {
+    "id": "Ellen",
+    "mentions": 181,
+    "first_chapter": 1,
+    "by_chapter": [
+     50,
+     62,
+     22,
+     24,
+     8,
+     1,
+     0,
+     2,
+     2,
+     10
+    ]
+   },
+   {
+    "id": "Quentin",
+    "mentions": 177,
+    "first_chapter": 1,
+    "by_chapter": [
+     37,
+     2,
+     6,
+     4,
+     24,
+     15,
+     15,
+     16,
+     18,
+     40
+    ]
+   },
+   {
+    "id": "Coldfield",
+    "mentions": 139,
+    "first_chapter": 1,
+    "by_chapter": [
+     28,
+     39,
+     4,
+     4,
+     15,
+     6,
+     10,
+     3,
+     0,
+     30
+    ]
+   },
+   {
+    "id": "Rosa",
+    "mentions": 131,
+    "first_chapter": 1,
+    "by_chapter": [
+     5,
+     54,
+     7,
+     19,
+     13,
+     4,
+     1,
+     9,
+     2,
+     17
+    ]
+   },
+   {
+    "id": "Clytie",
+    "mentions": 107,
+    "first_chapter": 2,
+    "by_chapter": [
+     0,
+     6,
+     3,
+     23,
+     21,
+     22,
+     0,
+     9,
+     0,
+     23
+    ]
+   },
+   {
+    "id": "Shreve",
+    "mentions": 99,
+    "first_chapter": 5,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     0,
+     6,
+     14,
+     20,
+     22,
+     20,
+     17
+    ]
+   },
+   {
+    "id": "Jones",
+    "mentions": 64,
+    "first_chapter": 1,
+    "by_chapter": [
+     1,
+     1,
+     2,
+     11,
+     27,
+     0,
+     0,
+     13,
+     0,
+     9
+    ]
+   },
+   {
+    "id": "Compson",
+    "mentions": 53,
+    "first_chapter": 1,
+    "by_chapter": [
+     26,
+     1,
+     4,
+     3,
+     8,
+     2,
+     0,
+     4,
+     4,
+     1
+    ]
+   }
+  ],
+  "edges": [
+   {
+    "a": "Bon",
+    "b": "Henry",
+    "w": 87
+   },
+   {
+    "a": "Henry",
+    "b": "Judith",
+    "w": 83
+   },
+   {
+    "a": "Judith",
+    "b": "Sutpen",
+    "w": 67
+   },
+   {
+    "a": "Henry",
+    "b": "Sutpen",
+    "w": 65
+   },
+   {
+    "a": "Bon",
+    "b": "Judith",
+    "w": 61
+   },
+   {
+    "a": "Bon",
+    "b": "Sutpen",
+    "w": 57
+   },
+   {
+    "a": "Ellen",
+    "b": "Sutpen",
+    "w": 56
+   },
+   {
+    "a": "Coldfield",
+    "b": "Sutpen",
+    "w": 46
+   },
+   {
+    "a": "Ellen",
+    "b": "Judith",
+    "w": 45
+   },
+   {
+    "a": "Clytie",
+    "b": "Judith",
+    "w": 43
+   },
+   {
+    "a": "Ellen",
+    "b": "Henry",
+    "w": 42
+   },
+   {
+    "a": "Quentin",
+    "b": "Shreve",
+    "w": 42
+   },
+   {
+    "a": "Rosa",
+    "b": "Sutpen",
+    "w": 36
+   },
+   {
+    "a": "Ellen",
+    "b": "Rosa",
+    "w": 35
+   },
+   {
+    "a": "Judith",
+    "b": "Rosa",
+    "w": 35
+   },
+   {
+    "a": "Quentin",
+    "b": "Sutpen",
+    "w": 32
+   },
+   {
+    "a": "Coldfield",
+    "b": "Quentin",
+    "w": 31
+   },
+   {
+    "a": "Clytie",
+    "b": "Sutpen",
+    "w": 31
+   },
+   {
+    "a": "Coldfield",
+    "b": "Ellen",
+    "w": 30
+   },
+   {
+    "a": "Henry",
+    "b": "Rosa",
+    "w": 30
+   },
+   {
+    "a": "Coldfield",
+    "b": "Rosa",
+    "w": 29
+   },
+   {
+    "a": "Clytie",
+    "b": "Henry",
+    "w": 26
+   },
+   {
+    "a": "Bon",
+    "b": "Ellen",
+    "w": 25
+   },
+   {
+    "a": "Compson",
+    "b": "Quentin",
+    "w": 24
+   },
+   {
+    "a": "Henry",
+    "b": "Quentin",
+    "w": 24
+   },
+   {
+    "a": "Bon",
+    "b": "Rosa",
+    "w": 24
+   },
+   {
+    "a": "Bon",
+    "b": "Quentin",
+    "w": 22
+   },
+   {
+    "a": "Henry",
+    "b": "Shreve",
+    "w": 22
+   },
+   {
+    "a": "Shreve",
+    "b": "Sutpen",
+    "w": 22
+   },
+   {
+    "a": "Judith",
+    "b": "Quentin",
+    "w": 21
+   },
+   {
+    "a": "Bon",
+    "b": "Shreve",
+    "w": 20
+   },
+   {
+    "a": "Coldfield",
+    "b": "Judith",
+    "w": 19
+   },
+   {
+    "a": "Bon",
+    "b": "Clytie",
+    "w": 19
+   },
+   {
+    "a": "Clytie",
+    "b": "Quentin",
+    "w": 17
+   },
+   {
+    "a": "Clytie",
+    "b": "Rosa",
+    "w": 17
+   },
+   {
+    "a": "Compson",
+    "b": "Sutpen",
+    "w": 16
+   },
+   {
+    "a": "Quentin",
+    "b": "Rosa",
+    "w": 15
+   },
+   {
+    "a": "Jones",
+    "b": "Sutpen",
+    "w": 15
+   },
+   {
+    "a": "Clytie",
+    "b": "Jones",
+    "w": 15
+   },
+   {
+    "a": "Jones",
+    "b": "Judith",
+    "w": 14
+   },
+   {
+    "a": "Clytie",
+    "b": "Coldfield",
+    "w": 14
+   },
+   {
+    "a": "Coldfield",
+    "b": "Compson",
+    "w": 13
+   },
+   {
+    "a": "Bon",
+    "b": "Coldfield",
+    "w": 13
+   },
+   {
+    "a": "Clytie",
+    "b": "Ellen",
+    "w": 12
+   },
+   {
+    "a": "Coldfield",
+    "b": "Henry",
+    "w": 12
+   },
+   {
+    "a": "Judith",
+    "b": "Shreve",
+    "w": 11
+   },
+   {
+    "a": "Ellen",
+    "b": "Jones",
+    "w": 10
+   },
+   {
+    "a": "Jones",
+    "b": "Rosa",
+    "w": 10
+   },
+   {
+    "a": "Ellen",
+    "b": "Quentin",
+    "w": 9
+   },
+   {
+    "a": "Henry",
+    "b": "Jones",
+    "w": 9
+   },
+   {
+    "a": "Coldfield",
+    "b": "Jones",
+    "w": 9
+   },
+   {
+    "a": "Compson",
+    "b": "Judith",
+    "w": 8
+   },
+   {
+    "a": "Clytie",
+    "b": "Compson",
+    "w": 8
+   },
+   {
+    "a": "Coldfield",
+    "b": "Shreve",
+    "w": 8
+   },
+   {
+    "a": "Bon",
+    "b": "Jones",
+    "w": 7
+   },
+   {
+    "a": "Rosa",
+    "b": "Shreve",
+    "w": 7
+   },
+   {
+    "a": "Clytie",
+    "b": "Shreve",
+    "w": 7
+   },
+   {
+    "a": "Compson",
+    "b": "Rosa",
+    "w": 6
+   },
+   {
+    "a": "Compson",
+    "b": "Henry",
+    "w": 6
+   },
+   {
+    "a": "Jones",
+    "b": "Quentin",
+    "w": 6
+   },
+   {
+    "a": "Compson",
+    "b": "Shreve",
+    "w": 6
+   },
+   {
+    "a": "Bon",
+    "b": "Compson",
+    "w": 5
+   },
+   {
+    "a": "Jones",
+    "b": "Shreve",
+    "w": 4
+   }
+  ],
+  "slices": 10,
+  "method": "The most-named proper nouns in HathiTrust's per-page word counts (can include places). Two are linked when named on the same page 3+ times. Columns are tenths of the book."
+ }
+}

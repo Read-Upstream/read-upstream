@@ -1,0 +1,1226 @@
+{
+ "slug": "the-frontier-in-american-history",
+ "source": {
+  "name": "Project Gutenberg",
+  "id": 22994,
+  "title": "The Frontier in American History",
+  "url": "https://www.gutenberg.org/ebooks/22994"
+ },
+ "method": "full-text",
+ "auto": true,
+ "role": "page",
+ "label": null,
+ "words": 113299,
+ "sentences": 3819,
+ "hours_silent": 7.6,
+ "hours_aloud": 12.6,
+ "difficulty": {
+  "fk_grade": 14.9,
+  "words_per_sentence": 29.7,
+  "median_sentence": 25,
+  "long_sentence_share": 0.229,
+  "syllables_per_word": 1.6
+ },
+ "sentence_hist": [
+  0.0655,
+  0.0749,
+  0.1215,
+  0.1354,
+  0.1259,
+  0.1008,
+  0.1574,
+  0.0906,
+  0.128
+ ],
+ "dialogue_share": 0.079,
+ "generated": "2026-12-10",
+ "vocabulary": {
+  "unique_words": 9237,
+  "ttr_1000": 0.438,
+  "rare_share": 0.0296,
+  "distinctive": [
+   {
+    "w": "backwoodsmen",
+    "n": 15
+   },
+   {
+    "w": "sectionalism",
+    "n": 19
+   },
+   {
+    "w": "backwoodsman",
+    "n": 9
+   },
+   {
+    "w": "frontiersmen",
+    "n": 28
+   },
+   {
+    "w": "haue",
+    "n": 8
+   },
+   {
+    "w": "frontiersman",
+    "n": 9
+   },
+   {
+    "w": "prairies",
+    "n": 43
+   },
+   {
+    "w": "frontier",
+    "n": 446
+   },
+   {
+    "w": "proprietors",
+    "n": 40
+   },
+   {
+    "w": "clearings",
+    "n": 8
+   },
+   {
+    "w": "rapidity",
+    "n": 9
+   },
+   {
+    "w": "individualism",
+    "n": 36
+   },
+   {
+    "w": "landholders",
+    "n": 8
+   },
+   {
+    "w": "tidewater",
+    "n": 13
+   },
+   {
+    "w": "backwoods",
+    "n": 17
+   },
+   {
+    "w": "seaboard",
+    "n": 31
+   },
+   {
+    "w": "apportionment",
+    "n": 8
+   },
+   {
+    "w": "ideals",
+    "n": 154
+   },
+   {
+    "w": "uplands",
+    "n": 15
+   },
+   {
+    "w": "squatter",
+    "n": 9
+   },
+   {
+    "w": "pioneers",
+    "n": 88
+   },
+   {
+    "w": "pioneer",
+    "n": 175
+   },
+   {
+    "w": "frontiers",
+    "n": 39
+   },
+   {
+    "w": "parentage",
+    "n": 14
+   }
+  ],
+  "words_to_know": [
+   {
+    "w": "prairies",
+    "n": 43
+   },
+   {
+    "w": "proprietors",
+    "n": 40
+   },
+   {
+    "w": "frontiers",
+    "n": 39
+   },
+   {
+    "w": "individualism",
+    "n": 36
+   },
+   {
+    "w": "seaboard",
+    "n": 31
+   },
+   {
+    "w": "aristocracy",
+    "n": 25
+   },
+   {
+    "w": "planters",
+    "n": 21
+   },
+   {
+    "w": "tracts",
+    "n": 17
+   },
+   {
+    "w": "sects",
+    "n": 17
+   },
+   {
+    "w": "backwoods",
+    "n": 17
+   },
+   {
+    "w": "emigrants",
+    "n": 16
+   },
+   {
+    "w": "uplands",
+    "n": 15
+   },
+   {
+    "w": "townships",
+    "n": 15
+   },
+   {
+    "w": "restraints",
+    "n": 14
+   },
+   {
+    "w": "parentage",
+    "n": 14
+   },
+   {
+    "w": "tributaries",
+    "n": 13
+   },
+   {
+    "w": "tidewater",
+    "n": 13
+   },
+   {
+    "w": "lowlands",
+    "n": 13
+   },
+   {
+    "w": "furnish",
+    "n": 11
+   },
+   {
+    "w": "forties",
+    "n": 11
+   },
+   {
+    "w": "lowland",
+    "n": 10
+   },
+   {
+    "w": "herds",
+    "n": 10
+   },
+   {
+    "w": "evidences",
+    "n": 10
+   },
+   {
+    "w": "doctrines",
+    "n": 10
+   },
+   {
+    "w": "absentee",
+    "n": 10
+   },
+   {
+    "w": "unoccupied",
+    "n": 9
+   },
+   {
+    "w": "squatter",
+    "n": 9
+   },
+   {
+    "w": "settler",
+    "n": 9
+   },
+   {
+    "w": "rapidity",
+    "n": 9
+   },
+   {
+    "w": "frontiersman",
+    "n": 9
+   }
+  ]
+ },
+ "chapters": [
+  {
+   "n": 1,
+   "label": "I",
+   "title": "THE SIGNIFICANCE OF THE FRONTIER IN AMERICAN HISTORY[1:1]",
+   "words": 11796,
+   "aloud_min": 79,
+   "silent_min": 47
+  },
+  {
+   "n": 2,
+   "label": "II",
+   "title": "THE FIRST OFFICIAL FRONTIER OF THE MASSACHUSETTS BAY[39:1]",
+   "words": 8463,
+   "aloud_min": 56,
+   "silent_min": 34
+  },
+  {
+   "n": 3,
+   "label": "III",
+   "title": "THE OLD WEST[67:1]",
+   "words": 17882,
+   "aloud_min": 119,
+   "silent_min": 72
+  },
+  {
+   "n": 4,
+   "label": "IV",
+   "title": "THE MIDDLE WEST[126:1]",
+   "words": 9743,
+   "aloud_min": 65,
+   "silent_min": 39
+  },
+  {
+   "n": 5,
+   "label": "V",
+   "title": "THE OHIO VALLEY IN AMERICAN HISTORY[157:1]",
+   "words": 6095,
+   "aloud_min": 41,
+   "silent_min": 24
+  },
+  {
+   "n": 6,
+   "label": "VI",
+   "title": "THE SIGNIFICANCE OF THE MISSISSIPPI VALLEY IN AMERICAN HISTORY[177:1]",
+   "words": 8194,
+   "aloud_min": 55,
+   "silent_min": 33
+  },
+  {
+   "n": 7,
+   "label": "VII",
+   "title": "THE PROBLEM OF THE WEST[205:1]",
+   "words": 5406,
+   "aloud_min": 36,
+   "silent_min": 22
+  },
+  {
+   "n": 8,
+   "label": "VIII",
+   "title": "DOMINANT FORCES IN WESTERN LIFE[222:1]",
+   "words": 6402,
+   "aloud_min": 43,
+   "silent_min": 26
+  },
+  {
+   "n": 9,
+   "label": "IX",
+   "title": "CONTRIBUTIONS OF THE WEST TO AMERICAN DEMOCRACY[243:1]",
+   "words": 8197,
+   "aloud_min": 55,
+   "silent_min": 33
+  },
+  {
+   "n": 10,
+   "label": "X",
+   "title": "PIONEER IDEALS AND THE STATE UNIVERSITY[269:1]",
+   "words": 6258,
+   "aloud_min": 42,
+   "silent_min": 25
+  },
+  {
+   "n": 11,
+   "label": "XI",
+   "title": "THE WEST AND AMERICAN IDEALS[290:1]",
+   "words": 6501,
+   "aloud_min": 43,
+   "silent_min": 26
+  },
+  {
+   "n": 12,
+   "label": "XII",
+   "title": "SOCIAL FORCES IN AMERICAN HISTORY[311:1]",
+   "words": 7371,
+   "aloud_min": 49,
+   "silent_min": 29
+  },
+  {
+   "n": 13,
+   "label": "XIII",
+   "title": "MIDDLE WESTERN PIONEER DEMOCRACY[335:1]",
+   "words": 10991,
+   "aloud_min": 73,
+   "silent_min": 44
+  }
+ ],
+ "first_line": "In a recent bulletin of the Superintendent of the Census for 1890 appear these significant words: \"Up to and including 1880 the country had a frontier of settlement, but at present the unsettled area has been so broken into by isolated bodies of settlement that there can hardly be said to be a frontier line.",
+ "arc": {
+  "points": [
+   -0.884,
+   -0.902,
+   -0.93,
+   -1.03,
+   -1.132,
+   -1.261,
+   -1.335,
+   -1.349,
+   -1.371,
+   -1.418,
+   -1.457,
+   -1.446,
+   -1.286,
+   -1.066,
+   -0.85,
+   -0.669,
+   -0.57,
+   -0.413,
+   -0.243,
+   -0.088,
+   -0.018,
+   -0.088,
+   -0.211,
+   -0.351,
+   -0.555,
+   -0.752,
+   -0.999,
+   -1.221,
+   -1.401,
+   -1.525,
+   -1.532,
+   -1.525,
+   -1.463,
+   -1.29,
+   -1.084,
+   -0.866,
+   -0.656,
+   -0.489,
+   -0.291,
+   -0.127,
+   0.087,
+   0.244,
+   0.315,
+   0.405,
+   0.475,
+   0.52,
+   0.62,
+   0.637,
+   0.63,
+   0.542,
+   0.449,
+   0.374,
+   0.245,
+   0.103,
+   -0.01,
+   -0.174,
+   -0.291,
+   -0.405,
+   -0.507,
+   -0.583,
+   -0.622,
+   -0.605,
+   -0.541,
+   -0.459,
+   -0.384,
+   -0.297,
+   -0.201,
+   -0.05,
+   0.122,
+   0.308,
+   0.48,
+   0.616,
+   0.7,
+   0.849,
+   1.011,
+   1.188,
+   1.337,
+   1.463,
+   1.546,
+   1.594,
+   1.685,
+   1.765,
+   1.796,
+   1.823,
+   1.83,
+   1.831,
+   1.812,
+   1.77,
+   1.766,
+   1.681,
+   1.617,
+   1.493,
+   1.279,
+   1.021,
+   0.735,
+   0.44,
+   0.308,
+   0.117,
+   -0.063,
+   -0.294
+  ],
+  "chapter_marks": [
+   0.0,
+   10.41,
+   17.88,
+   33.66,
+   42.26,
+   47.64,
+   54.88,
+   59.65,
+   65.3,
+   72.53,
+   78.06,
+   83.79,
+   90.3
+  ],
+  "method": "VADER sentence sentiment, 100 equal slices, smoothed, z-scored"
+ },
+ "cast": {
+  "nodes": [
+   {
+    "id": "England",
+    "mentions": 254,
+    "first_chapter": 1,
+    "by_chapter": [
+     13,
+     39,
+     49,
+     26,
+     9,
+     19,
+     11,
+     30,
+     7,
+     0,
+     6,
+     3,
+     42
+    ]
+   },
+   {
+    "id": "Mississippi",
+    "mentions": 223,
+    "first_chapter": 1,
+    "by_chapter": [
+     16,
+     2,
+     8,
+     23,
+     9,
+     106,
+     8,
+     6,
+     3,
+     2,
+     4,
+     2,
+     34
+    ]
+   },
+   {
+    "id": "Ohio",
+    "mentions": 215,
+    "first_chapter": 1,
+    "by_chapter": [
+     9,
+     1,
+     6,
+     37,
+     79,
+     8,
+     4,
+     31,
+     2,
+     0,
+     4,
+     2,
+     32
+    ]
+   },
+   {
+    "id": "Virginia",
+    "mentions": 160,
+    "first_chapter": 1,
+    "by_chapter": [
+     16,
+     14,
+     81,
+     7,
+     3,
+     8,
+     0,
+     5,
+     6,
+     1,
+     5,
+     0,
+     14
+    ]
+   },
+   {
+    "id": "York",
+    "mentions": 129,
+    "first_chapter": 1,
+    "by_chapter": [
+     15,
+     6,
+     32,
+     14,
+     4,
+     10,
+     3,
+     26,
+     4,
+     0,
+     1,
+     1,
+     13
+    ]
+   },
+   {
+    "id": "America",
+    "mentions": 96,
+    "first_chapter": 1,
+    "by_chapter": [
+     21,
+     1,
+     7,
+     5,
+     6,
+     12,
+     4,
+     3,
+     3,
+     5,
+     9,
+     4,
+     16
+    ]
+   },
+   {
+    "id": "Pennsylvania",
+    "mentions": 94,
+    "first_chapter": 1,
+    "by_chapter": [
+     13,
+     1,
+     49,
+     3,
+     6,
+     1,
+     0,
+     8,
+     2,
+     1,
+     2,
+     1,
+     7
+    ]
+   },
+   {
+    "id": "Carolina",
+    "mentions": 92,
+    "first_chapter": 1,
+    "by_chapter": [
+     13,
+     0,
+     59,
+     3,
+     3,
+     4,
+     0,
+     3,
+     0,
+     1,
+     0,
+     0,
+     6
+    ]
+   },
+   {
+    "id": "Wisconsin",
+    "mentions": 89,
+    "first_chapter": 1,
+    "by_chapter": [
+     14,
+     1,
+     2,
+     15,
+     0,
+     2,
+     2,
+     34,
+     0,
+     0,
+     1,
+     0,
+     18
+    ]
+   },
+   {
+    "id": "Massachusetts",
+    "mentions": 87,
+    "first_chapter": 1,
+    "by_chapter": [
+     1,
+     49,
+     14,
+     5,
+     0,
+     1,
+     1,
+     6,
+     4,
+     0,
+     0,
+     0,
+     6
+    ]
+   },
+   {
+    "id": "Illinois",
+    "mentions": 71,
+    "first_chapter": 1,
+    "by_chapter": [
+     4,
+     1,
+     2,
+     26,
+     2,
+     6,
+     1,
+     20,
+     2,
+     0,
+     0,
+     0,
+     7
+    ]
+   },
+   {
+    "id": "Atlantic",
+    "mentions": 67,
+    "first_chapter": 1,
+    "by_chapter": [
+     10,
+     1,
+     3,
+     8,
+     1,
+     17,
+     6,
+     2,
+     1,
+     0,
+     6,
+     2,
+     10
+    ]
+   },
+   {
+    "id": "Europe",
+    "mentions": 60,
+    "first_chapter": 1,
+    "by_chapter": [
+     10,
+     1,
+     3,
+     8,
+     3,
+     6,
+     3,
+     1,
+     6,
+     2,
+     5,
+     4,
+     8
+    ]
+   },
+   {
+    "id": "Irish",
+    "mentions": 57,
+    "first_chapter": 1,
+    "by_chapter": [
+     3,
+     1,
+     33,
+     1,
+     2,
+     1,
+     1,
+     3,
+     1,
+     0,
+     2,
+     0,
+     9
+    ]
+   }
+  ],
+  "edges": [
+   {
+    "a": "England",
+    "b": "York",
+    "w": 45
+   },
+   {
+    "a": "Mississippi",
+    "b": "Ohio",
+    "w": 43
+   },
+   {
+    "a": "England",
+    "b": "Ohio",
+    "w": 39
+   },
+   {
+    "a": "England",
+    "b": "Mississippi",
+    "w": 37
+   },
+   {
+    "a": "Illinois",
+    "b": "Ohio",
+    "w": 30
+   },
+   {
+    "a": "England",
+    "b": "Virginia",
+    "w": 27
+   },
+   {
+    "a": "Ohio",
+    "b": "York",
+    "w": 27
+   },
+   {
+    "a": "Pennsylvania",
+    "b": "Virginia",
+    "w": 26
+   },
+   {
+    "a": "Carolina",
+    "b": "Virginia",
+    "w": 25
+   },
+   {
+    "a": "England",
+    "b": "Pennsylvania",
+    "w": 22
+   },
+   {
+    "a": "Illinois",
+    "b": "Mississippi",
+    "w": 22
+   },
+   {
+    "a": "Ohio",
+    "b": "Pennsylvania",
+    "w": 21
+   },
+   {
+    "a": "America",
+    "b": "Mississippi",
+    "w": 21
+   },
+   {
+    "a": "Ohio",
+    "b": "Wisconsin",
+    "w": 21
+   },
+   {
+    "a": "Wisconsin",
+    "b": "York",
+    "w": 20
+   },
+   {
+    "a": "Atlantic",
+    "b": "Mississippi",
+    "w": 20
+   },
+   {
+    "a": "Ohio",
+    "b": "Virginia",
+    "w": 19
+   },
+   {
+    "a": "Pennsylvania",
+    "b": "York",
+    "w": 19
+   },
+   {
+    "a": "Illinois",
+    "b": "Wisconsin",
+    "w": 19
+   },
+   {
+    "a": "England",
+    "b": "Massachusetts",
+    "w": 17
+   },
+   {
+    "a": "America",
+    "b": "England",
+    "w": 17
+   },
+   {
+    "a": "Virginia",
+    "b": "York",
+    "w": 16
+   },
+   {
+    "a": "Mississippi",
+    "b": "Virginia",
+    "w": 16
+   },
+   {
+    "a": "America",
+    "b": "Ohio",
+    "w": 16
+   },
+   {
+    "a": "England",
+    "b": "Illinois",
+    "w": 15
+   },
+   {
+    "a": "Mississippi",
+    "b": "York",
+    "w": 15
+   },
+   {
+    "a": "Atlantic",
+    "b": "Ohio",
+    "w": 14
+   },
+   {
+    "a": "Carolina",
+    "b": "Pennsylvania",
+    "w": 14
+   },
+   {
+    "a": "America",
+    "b": "Atlantic",
+    "w": 13
+   },
+   {
+    "a": "Atlantic",
+    "b": "Europe",
+    "w": 13
+   },
+   {
+    "a": "Irish",
+    "b": "Virginia",
+    "w": 13
+   },
+   {
+    "a": "England",
+    "b": "Wisconsin",
+    "w": 13
+   },
+   {
+    "a": "Irish",
+    "b": "Pennsylvania",
+    "w": 12
+   },
+   {
+    "a": "America",
+    "b": "Europe",
+    "w": 11
+   },
+   {
+    "a": "Massachusetts",
+    "b": "York",
+    "w": 11
+   },
+   {
+    "a": "Europe",
+    "b": "Mississippi",
+    "w": 11
+   },
+   {
+    "a": "England",
+    "b": "Europe",
+    "w": 10
+   },
+   {
+    "a": "Illinois",
+    "b": "Virginia",
+    "w": 10
+   },
+   {
+    "a": "Mississippi",
+    "b": "Wisconsin",
+    "w": 10
+   },
+   {
+    "a": "Atlantic",
+    "b": "England",
+    "w": 9
+   },
+   {
+    "a": "Atlantic",
+    "b": "York",
+    "w": 9
+   },
+   {
+    "a": "Carolina",
+    "b": "Ohio",
+    "w": 9
+   },
+   {
+    "a": "Carolina",
+    "b": "York",
+    "w": 9
+   },
+   {
+    "a": "America",
+    "b": "Virginia",
+    "w": 9
+   },
+   {
+    "a": "America",
+    "b": "Pennsylvania",
+    "w": 9
+   },
+   {
+    "a": "Carolina",
+    "b": "Mississippi",
+    "w": 9
+   },
+   {
+    "a": "Massachusetts",
+    "b": "Virginia",
+    "w": 9
+   },
+   {
+    "a": "Illinois",
+    "b": "York",
+    "w": 9
+   },
+   {
+    "a": "England",
+    "b": "Irish",
+    "w": 8
+   },
+   {
+    "a": "Atlantic",
+    "b": "Virginia",
+    "w": 8
+   },
+   {
+    "a": "America",
+    "b": "Irish",
+    "w": 8
+   },
+   {
+    "a": "America",
+    "b": "York",
+    "w": 8
+   },
+   {
+    "a": "Europe",
+    "b": "Ohio",
+    "w": 8
+   },
+   {
+    "a": "Irish",
+    "b": "Ohio",
+    "w": 7
+   },
+   {
+    "a": "Atlantic",
+    "b": "Irish",
+    "w": 7
+   },
+   {
+    "a": "Carolina",
+    "b": "England",
+    "w": 7
+   },
+   {
+    "a": "Mississippi",
+    "b": "Pennsylvania",
+    "w": 7
+   },
+   {
+    "a": "Massachusetts",
+    "b": "Ohio",
+    "w": 7
+   },
+   {
+    "a": "Atlantic",
+    "b": "Pennsylvania",
+    "w": 6
+   },
+   {
+    "a": "Atlantic",
+    "b": "Illinois",
+    "w": 6
+   },
+   {
+    "a": "America",
+    "b": "Wisconsin",
+    "w": 6
+   },
+   {
+    "a": "Illinois",
+    "b": "Pennsylvania",
+    "w": 6
+   },
+   {
+    "a": "Atlantic",
+    "b": "Wisconsin",
+    "w": 5
+   },
+   {
+    "a": "Massachusetts",
+    "b": "Pennsylvania",
+    "w": 5
+   },
+   {
+    "a": "Pennsylvania",
+    "b": "Wisconsin",
+    "w": 5
+   },
+   {
+    "a": "Europe",
+    "b": "York",
+    "w": 5
+   },
+   {
+    "a": "America",
+    "b": "Illinois",
+    "w": 5
+   },
+   {
+    "a": "Massachusetts",
+    "b": "Mississippi",
+    "w": 5
+   },
+   {
+    "a": "Europe",
+    "b": "Wisconsin",
+    "w": 4
+   },
+   {
+    "a": "Carolina",
+    "b": "Massachusetts",
+    "w": 4
+   },
+   {
+    "a": "Europe",
+    "b": "Pennsylvania",
+    "w": 4
+   },
+   {
+    "a": "America",
+    "b": "Carolina",
+    "w": 4
+   },
+   {
+    "a": "Carolina",
+    "b": "Irish",
+    "w": 4
+   },
+   {
+    "a": "Europe",
+    "b": "Virginia",
+    "w": 4
+   },
+   {
+    "a": "Carolina",
+    "b": "Illinois",
+    "w": 4
+   },
+   {
+    "a": "Europe",
+    "b": "Illinois",
+    "w": 4
+   },
+   {
+    "a": "Illinois",
+    "b": "Massachusetts",
+    "w": 4
+   },
+   {
+    "a": "Atlantic",
+    "b": "Massachusetts",
+    "w": 4
+   },
+   {
+    "a": "Irish",
+    "b": "Mississippi",
+    "w": 4
+   },
+   {
+    "a": "Irish",
+    "b": "York",
+    "w": 3
+   },
+   {
+    "a": "Virginia",
+    "b": "Wisconsin",
+    "w": 3
+   },
+   {
+    "a": "Irish",
+    "b": "Wisconsin",
+    "w": 3
+   },
+   {
+    "a": "Europe",
+    "b": "Irish",
+    "w": 3
+   },
+   {
+    "a": "Massachusetts",
+    "b": "Wisconsin",
+    "w": 3
+   },
+   {
+    "a": "Atlantic",
+    "b": "Carolina",
+    "w": 3
+   },
+   {
+    "a": "Illinois",
+    "b": "Irish",
+    "w": 3
+   },
+   {
+    "a": "Carolina",
+    "b": "Wisconsin",
+    "w": 2
+   },
+   {
+    "a": "America",
+    "b": "Massachusetts",
+    "w": 2
+   },
+   {
+    "a": "Irish",
+    "b": "Massachusetts",
+    "w": 2
+   },
+   {
+    "a": "Carolina",
+    "b": "Europe",
+    "w": 2
+   }
+  ],
+  "method": "Name mentions; two characters are linked when named in the same paragraph (2+ times). Names found automatically: the most-named capitalised words, which can include places."
+ }
+}

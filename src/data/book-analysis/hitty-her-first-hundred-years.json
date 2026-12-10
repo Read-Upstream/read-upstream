@@ -1,0 +1,756 @@
+{
+ "slug": "hitty-her-first-hundred-years",
+ "source": {
+  "name": "HathiTrust",
+  "id": "mdp.39015031941597",
+  "title": "Hitty, her first hundred years /",
+  "url": "https://babel.hathitrust.org/cgi/pt?id=mdp.39015031941597",
+  "edition": "1929"
+ },
+ "method": "word-counts",
+ "auto": true,
+ "role": "page",
+ "label": null,
+ "words": 68391,
+ "sentences": 3597,
+ "pages": 224,
+ "hours_silent": 4.6,
+ "hours_aloud": 7.6,
+ "difficulty": {
+  "fk_grade": 7.1,
+  "words_per_sentence": 19.0,
+  "median_sentence": null,
+  "long_sentence_share": null,
+  "syllables_per_word": 1.29
+ },
+ "dialogue_share": null,
+ "generated": "2026-12-10",
+ "vocabulary": {
+  "unique_words": 6107,
+  "ttr_1000": 0.424,
+  "rare_share": 0.0293,
+  "distinctive": [
+   {
+    "w": "chemise",
+    "n": 15
+   },
+   {
+    "w": "horsehair",
+    "n": 8
+   },
+   {
+    "w": "petticoats",
+    "n": 11
+   },
+   {
+    "w": "forefinger",
+    "n": 8
+   },
+   {
+    "w": "muslin",
+    "n": 8
+   },
+   {
+    "w": "muff",
+    "n": 9
+   },
+   {
+    "w": "pegs",
+    "n": 14
+   },
+   {
+    "w": "calico",
+    "n": 9
+   },
+   {
+    "w": "scarcely",
+    "n": 20
+   },
+   {
+    "w": "peering",
+    "n": 9
+   },
+   {
+    "w": "hoisted",
+    "n": 8
+   },
+   {
+    "w": "oars",
+    "n": 8
+   },
+   {
+    "w": "doll",
+    "n": 86
+   },
+   {
+    "w": "crows",
+    "n": 20
+   },
+   {
+    "w": "shawl",
+    "n": 10
+   },
+   {
+    "w": "handkerchief",
+    "n": 10
+   },
+   {
+    "w": "sighed",
+    "n": 8
+   },
+   {
+    "w": "nearer",
+    "n": 14
+   },
+   {
+    "w": "curls",
+    "n": 14
+   },
+   {
+    "w": "parlor",
+    "n": 10
+   },
+   {
+    "w": "whaling",
+    "n": 8
+   },
+   {
+    "w": "dolls",
+    "n": 27
+   },
+   {
+    "w": "queer",
+    "n": 24
+   },
+   {
+    "w": "savages",
+    "n": 10
+   }
+  ],
+  "words_to_know": [
+   {
+    "w": "chemise",
+    "n": 15
+   },
+   {
+    "w": "petticoats",
+    "n": 11
+   },
+   {
+    "w": "shawl",
+    "n": 10
+   },
+   {
+    "w": "handkerchief",
+    "n": 10
+   },
+   {
+    "w": "peering",
+    "n": 9
+   },
+   {
+    "w": "calico",
+    "n": 9
+   },
+   {
+    "w": "whaling",
+    "n": 8
+   },
+   {
+    "w": "sighed",
+    "n": 8
+   },
+   {
+    "w": "muslin",
+    "n": 8
+   },
+   {
+    "w": "horsehair",
+    "n": 8
+   },
+   {
+    "w": "hoisted",
+    "n": 8
+   },
+   {
+    "w": "forefinger",
+    "n": 8
+   },
+   {
+    "w": "tropic",
+    "n": 7
+   },
+   {
+    "w": "blubber",
+    "n": 7
+   },
+   {
+    "w": "tumbled",
+    "n": 6
+   },
+   {
+    "w": "ruffles",
+    "n": 6
+   },
+   {
+    "w": "raspberries",
+    "n": 6
+   },
+   {
+    "w": "quill",
+    "n": 6
+   },
+   {
+    "w": "peered",
+    "n": 6
+   },
+   {
+    "w": "mantelpiece",
+    "n": 6
+   },
+   {
+    "w": "heathen",
+    "n": 6
+   },
+   {
+    "w": "fastened",
+    "n": 6
+   },
+   {
+    "w": "daguerreotype",
+    "n": 6
+   },
+   {
+    "w": "complexion",
+    "n": 6
+   },
+   {
+    "w": "wharves",
+    "n": 5
+   },
+   {
+    "w": "twigs",
+    "n": 5
+   },
+   {
+    "w": "swayed",
+    "n": 5
+   },
+   {
+    "w": "sleigh",
+    "n": 5
+   },
+   {
+    "w": "shutters",
+    "n": 5
+   },
+   {
+    "w": "sampler",
+    "n": 5
+   }
+  ]
+ },
+ "arc": {
+  "points": [
+   0.85,
+   0.678,
+   0.538,
+   0.322,
+   0.137,
+   -0.141,
+   -0.372,
+   -0.595,
+   -0.778,
+   -0.868,
+   -0.945,
+   -1.028,
+   -0.992,
+   -0.937,
+   -0.868,
+   -0.843,
+   -0.938,
+   -1.088,
+   -1.344,
+   -1.448,
+   -1.487,
+   -1.516,
+   -1.539,
+   -1.532,
+   -1.482,
+   -1.295,
+   -1.055,
+   -0.779,
+   -0.615,
+   -0.543,
+   -0.542,
+   -0.522,
+   -0.609,
+   -0.792,
+   -0.973,
+   -1.165,
+   -1.26,
+   -1.29,
+   -1.193,
+   -0.982,
+   -0.789,
+   -0.493,
+   -0.139,
+   0.239,
+   0.685,
+   1.053,
+   1.378,
+   1.608,
+   1.735,
+   1.829,
+   1.927,
+   2.162,
+   2.301,
+   2.227,
+   2.068,
+   1.846,
+   1.601,
+   1.352,
+   1.168,
+   0.935,
+   0.499,
+   0.028,
+   -0.247,
+   -0.42,
+   -0.541,
+   -0.585,
+   -0.583,
+   -0.599,
+   -0.662,
+   -0.597,
+   -0.374,
+   -0.209,
+   -0.05,
+   0.106,
+   0.144,
+   0.19,
+   0.136,
+   0.184,
+   0.165,
+   0.032,
+   -0.108,
+   -0.219,
+   -0.26,
+   -0.202,
+   -0.157,
+   -0.021,
+   0.102,
+   0.241,
+   0.444,
+   0.687,
+   0.822,
+   0.875,
+   0.959,
+   1.034,
+   1.085,
+   1.067,
+   1.088,
+   1.071,
+   1.0,
+   1.009
+  ],
+  "chapter_marks": [],
+  "method": "VADER word sentiment on each page's word counts (no text), 100 equal slices, smoothed, z-scored"
+ },
+ "cast": {
+  "nodes": [
+   {
+    "id": "Phoebe",
+    "mentions": 178,
+    "first_chapter": 1,
+    "by_chapter": [
+     46,
+     47,
+     33,
+     35,
+     14,
+     0,
+     0,
+     0,
+     0,
+     3
+    ]
+   },
+   {
+    "id": "Preble",
+    "mentions": 130,
+    "first_chapter": 1,
+    "by_chapter": [
+     27,
+     29,
+     33,
+     25,
+     6,
+     0,
+     1,
+     1,
+     0,
+     8
+    ]
+   },
+   {
+    "id": "Clarissa",
+    "mentions": 86,
+    "first_chapter": 1,
+    "by_chapter": [
+     1,
+     0,
+     0,
+     0,
+     0,
+     62,
+     23,
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "id": "Andy",
+    "mentions": 86,
+    "first_chapter": 1,
+    "by_chapter": [
+     24,
+     25,
+     17,
+     18,
+     2,
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "id": "Isabella",
+    "mentions": 43,
+    "first_chapter": 1,
+    "by_chapter": [
+     1,
+     0,
+     0,
+     0,
+     0,
+     0,
+     42,
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "id": "Bill",
+    "mentions": 42,
+    "first_chapter": 2,
+    "by_chapter": [
+     0,
+     7,
+     9,
+     19,
+     7,
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "id": "Hitty",
+    "mentions": 34,
+    "first_chapter": 1,
+    "by_chapter": [
+     10,
+     3,
+     0,
+     4,
+     0,
+     4,
+     6,
+     0,
+     2,
+     5
+    ]
+   },
+   {
+    "id": "Jeremy",
+    "mentions": 33,
+    "first_chapter": 2,
+    "by_chapter": [
+     0,
+     3,
+     15,
+     14,
+     1,
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "id": "Kate",
+    "mentions": 27,
+    "first_chapter": 1,
+    "by_chapter": [
+     1,
+     10,
+     10,
+     5,
+     0,
+     0,
+     0,
+     0,
+     1,
+     0
+    ]
+   },
+   {
+    "id": "Buckle",
+    "mentions": 27,
+    "first_chapter": 2,
+    "by_chapter": [
+     0,
+     5,
+     7,
+     12,
+     3,
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "id": "Diana",
+    "mentions": 24,
+    "first_chapter": 1,
+    "by_chapter": [
+     1,
+     10,
+     7,
+     5,
+     0,
+     0,
+     0,
+     0,
+     1,
+     0
+    ]
+   },
+   {
+    "id": "Katie",
+    "mentions": 22,
+    "first_chapter": 7,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     3,
+     19,
+     0,
+     0
+    ]
+   }
+  ],
+  "edges": [
+   {
+    "a": "Phoebe",
+    "b": "Preble",
+    "w": 62
+   },
+   {
+    "a": "Andy",
+    "b": "Phoebe",
+    "w": 40
+   },
+   {
+    "a": "Andy",
+    "b": "Preble",
+    "w": 37
+   },
+   {
+    "a": "Kate",
+    "b": "Phoebe",
+    "w": 21
+   },
+   {
+    "a": "Kate",
+    "b": "Preble",
+    "w": 20
+   },
+   {
+    "a": "Bill",
+    "b": "Phoebe",
+    "w": 20
+   },
+   {
+    "a": "Jeremy",
+    "b": "Phoebe",
+    "w": 20
+   },
+   {
+    "a": "Diana",
+    "b": "Kate",
+    "w": 19
+   },
+   {
+    "a": "Bill",
+    "b": "Buckle",
+    "w": 19
+   },
+   {
+    "a": "Diana",
+    "b": "Phoebe",
+    "w": 18
+   },
+   {
+    "a": "Diana",
+    "b": "Preble",
+    "w": 18
+   },
+   {
+    "a": "Bill",
+    "b": "Preble",
+    "w": 18
+   },
+   {
+    "a": "Buckle",
+    "b": "Phoebe",
+    "w": 18
+   },
+   {
+    "a": "Jeremy",
+    "b": "Preble",
+    "w": 18
+   },
+   {
+    "a": "Buckle",
+    "b": "Preble",
+    "w": 16
+   },
+   {
+    "a": "Andy",
+    "b": "Jeremy",
+    "w": 15
+   },
+   {
+    "a": "Bill",
+    "b": "Jeremy",
+    "w": 15
+   },
+   {
+    "a": "Buckle",
+    "b": "Jeremy",
+    "w": 14
+   },
+   {
+    "a": "Andy",
+    "b": "Bill",
+    "w": 12
+   },
+   {
+    "a": "Hitty",
+    "b": "Phoebe",
+    "w": 10
+   },
+   {
+    "a": "Hitty",
+    "b": "Preble",
+    "w": 10
+   },
+   {
+    "a": "Andy",
+    "b": "Kate",
+    "w": 10
+   },
+   {
+    "a": "Andy",
+    "b": "Buckle",
+    "w": 10
+   },
+   {
+    "a": "Andy",
+    "b": "Diana",
+    "w": 8
+   },
+   {
+    "a": "Bill",
+    "b": "Kate",
+    "w": 7
+   },
+   {
+    "a": "Jeremy",
+    "b": "Kate",
+    "w": 7
+   },
+   {
+    "a": "Buckle",
+    "b": "Kate",
+    "w": 7
+   },
+   {
+    "a": "Bill",
+    "b": "Diana",
+    "w": 6
+   },
+   {
+    "a": "Diana",
+    "b": "Jeremy",
+    "w": 6
+   },
+   {
+    "a": "Buckle",
+    "b": "Diana",
+    "w": 6
+   },
+   {
+    "a": "Clarissa",
+    "b": "Hitty",
+    "w": 6
+   },
+   {
+    "a": "Hitty",
+    "b": "Kate",
+    "w": 4
+   },
+   {
+    "a": "Bill",
+    "b": "Hitty",
+    "w": 4
+   },
+   {
+    "a": "Buckle",
+    "b": "Hitty",
+    "w": 4
+   },
+   {
+    "a": "Clarissa",
+    "b": "Isabella",
+    "w": 3
+   },
+   {
+    "a": "Diana",
+    "b": "Hitty",
+    "w": 3
+   },
+   {
+    "a": "Hitty",
+    "b": "Jeremy",
+    "w": 3
+   }
+  ],
+  "slices": 10,
+  "method": "The most-named proper nouns in HathiTrust's per-page word counts (can include places). Two are linked when named on the same page 3+ times. Columns are tenths of the book."
+ }
+}

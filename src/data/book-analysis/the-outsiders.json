@@ -1,0 +1,866 @@
+{
+ "slug": "the-outsiders",
+ "source": {
+  "name": "HathiTrust",
+  "id": "mdp.39015066088678",
+  "title": "The outsiders /",
+  "url": "https://babel.hathitrust.org/cgi/pt?id=mdp.39015066088678",
+  "edition": "1967"
+ },
+ "method": "word-counts",
+ "auto": true,
+ "role": "page",
+ "label": null,
+ "words": 50243,
+ "sentences": 4732,
+ "pages": 185,
+ "hours_silent": 3.3,
+ "hours_aloud": 5.6,
+ "difficulty": {
+  "fk_grade": 3.3,
+  "words_per_sentence": 10.6,
+  "median_sentence": null,
+  "long_sentence_share": null,
+  "syllables_per_word": 1.25
+ },
+ "dialogue_share": null,
+ "generated": "2026-12-10",
+ "vocabulary": {
+  "unique_words": 3839,
+  "ttr_1000": 0.383,
+  "rare_share": 0.0333,
+  "distinctive": [
+   {
+    "w": "greasers",
+    "n": 35
+   },
+   {
+    "w": "greaser",
+    "n": 32
+   },
+   {
+    "w": "switchblade",
+    "n": 13
+   },
+   {
+    "w": "outa",
+    "n": 10
+   },
+   {
+    "w": "grinned",
+    "n": 27
+   },
+   {
+    "w": "tuff",
+    "n": 21
+   },
+   {
+    "w": "rumble",
+    "n": 39
+   },
+   {
+    "w": "leaped",
+    "n": 8
+   },
+   {
+    "w": "sighed",
+    "n": 16
+   },
+   {
+    "w": "fuzz",
+    "n": 11
+   },
+   {
+    "w": "blinked",
+    "n": 8
+   },
+   {
+    "w": "hoods",
+    "n": 10
+   },
+   {
+    "w": "grin",
+    "n": 30
+   },
+   {
+    "w": "shrugged",
+    "n": 12
+   },
+   {
+    "w": "trembling",
+    "n": 10
+   },
+   {
+    "w": "leaned",
+    "n": 13
+   },
+   {
+    "w": "lousy",
+    "n": 10
+   },
+   {
+    "w": "startled",
+    "n": 9
+   },
+   {
+    "w": "stared",
+    "n": 17
+   },
+   {
+    "w": "nodded",
+    "n": 10
+   },
+   {
+    "w": "madras",
+    "n": 9
+   },
+   {
+    "w": "cigarette",
+    "n": 36
+   },
+   {
+    "w": "swallowed",
+    "n": 12
+   },
+   {
+    "w": "grease",
+    "n": 14
+   }
+  ],
+  "words_to_know": [
+   {
+    "w": "greaser",
+    "n": 32
+   },
+   {
+    "w": "grinned",
+    "n": 27
+   },
+   {
+    "w": "sighed",
+    "n": 16
+   },
+   {
+    "w": "switchblade",
+    "n": 13
+   },
+   {
+    "w": "trembling",
+    "n": 10
+   },
+   {
+    "w": "hoods",
+    "n": 10
+   },
+   {
+    "w": "leaped",
+    "n": 8
+   },
+   {
+    "w": "blinked",
+    "n": 8
+   },
+   {
+    "w": "sunsets",
+    "n": 7
+   },
+   {
+    "w": "rodeos",
+    "n": 7
+   },
+   {
+    "w": "baloney",
+    "n": 7
+   },
+   {
+    "w": "redhead",
+    "n": 6
+   },
+   {
+    "w": "holler",
+    "n": 6
+   },
+   {
+    "w": "grinning",
+    "n": 6
+   },
+   {
+    "w": "yawned",
+    "n": 5
+   },
+   {
+    "w": "weakly",
+    "n": 5
+   },
+   {
+    "w": "hollered",
+    "n": 5
+   },
+   {
+    "w": "gasped",
+    "n": 5
+   },
+   {
+    "w": "gallant",
+    "n": 5
+   },
+   {
+    "w": "editorials",
+    "n": 5
+   },
+   {
+    "w": "cussed",
+    "n": 5
+   },
+   {
+    "w": "combed",
+    "n": 5
+   },
+   {
+    "w": "bugging",
+    "n": 5
+   },
+   {
+    "w": "bugged",
+    "n": 5
+   },
+   {
+    "w": "belted",
+    "n": 5
+   },
+   {
+    "w": "bawled",
+    "n": 5
+   },
+   {
+    "w": "armchair",
+    "n": 5
+   },
+   {
+    "w": "sleepily",
+    "n": 4
+   },
+   {
+    "w": "sideburns",
+    "n": 4
+   },
+   {
+    "w": "quivering",
+    "n": 4
+   }
+  ]
+ },
+ "arc": {
+  "points": [
+   0.887,
+   0.956,
+   1.08,
+   1.157,
+   1.199,
+   1.376,
+   1.413,
+   1.573,
+   1.727,
+   1.832,
+   1.807,
+   1.627,
+   1.544,
+   1.549,
+   1.497,
+   1.455,
+   1.295,
+   1.056,
+   0.826,
+   0.767,
+   0.86,
+   0.843,
+   0.669,
+   0.426,
+   0.232,
+   0.12,
+   0.127,
+   0.119,
+   0.034,
+   -0.045,
+   -0.156,
+   -0.123,
+   0.046,
+   0.093,
+   0.132,
+   0.248,
+   0.353,
+   0.503,
+   0.539,
+   0.657,
+   0.669,
+   0.601,
+   0.684,
+   0.631,
+   0.381,
+   0.193,
+   -0.045,
+   -0.202,
+   -0.439,
+   -0.603,
+   -0.625,
+   -0.686,
+   -0.612,
+   -0.511,
+   -0.471,
+   -0.378,
+   -0.341,
+   -0.176,
+   -0.059,
+   -0.155,
+   -0.28,
+   -0.372,
+   -0.392,
+   -0.394,
+   -0.324,
+   -0.172,
+   -0.118,
+   -0.051,
+   0.149,
+   0.367,
+   0.457,
+   0.5,
+   0.549,
+   0.37,
+   0.062,
+   -0.277,
+   -0.604,
+   -1.021,
+   -1.488,
+   -1.922,
+   -2.232,
+   -2.461,
+   -2.544,
+   -2.541,
+   -2.387,
+   -2.183,
+   -1.894,
+   -1.498,
+   -1.06,
+   -0.761,
+   -0.626,
+   -0.475,
+   -0.318,
+   -0.306,
+   -0.388,
+   -0.496,
+   -0.593,
+   -0.731,
+   -0.846,
+   -0.853
+  ],
+  "chapter_marks": [],
+  "method": "VADER word sentiment on each page's word counts (no text), 100 equal slices, smoothed, z-scored"
+ },
+ "cast": {
+  "nodes": [
+   {
+    "id": "Johnny",
+    "mentions": 397,
+    "first_chapter": 1,
+    "by_chapter": [
+     12,
+     51,
+     52,
+     79,
+     74,
+     31,
+     32,
+     11,
+     38,
+     17
+    ]
+   },
+   {
+    "id": "Darry",
+    "mentions": 287,
+    "first_chapter": 1,
+    "by_chapter": [
+     42,
+     11,
+     24,
+     16,
+     15,
+     35,
+     21,
+     57,
+     28,
+     38
+    ]
+   },
+   {
+    "id": "Dally",
+    "mentions": 249,
+    "first_chapter": 1,
+    "by_chapter": [
+     9,
+     42,
+     6,
+     36,
+     53,
+     27,
+     19,
+     2,
+     47,
+     8
+    ]
+   },
+   {
+    "id": "Soda",
+    "mentions": 235,
+    "first_chapter": 1,
+    "by_chapter": [
+     37,
+     23,
+     29,
+     10,
+     10,
+     21,
+     17,
+     32,
+     26,
+     30
+    ]
+   },
+   {
+    "id": "Steve",
+    "mentions": 78,
+    "first_chapter": 1,
+    "by_chapter": [
+     15,
+     8,
+     3,
+     4,
+     3,
+     7,
+     12,
+     15,
+     5,
+     6
+    ]
+   },
+   {
+    "id": "Ponyboy",
+    "mentions": 75,
+    "first_chapter": 1,
+    "by_chapter": [
+     4,
+     7,
+     10,
+     5,
+     10,
+     9,
+     3,
+     6,
+     8,
+     13
+    ]
+   },
+   {
+    "id": "Cherry",
+    "mentions": 72,
+    "first_chapter": 2,
+    "by_chapter": [
+     0,
+     27,
+     19,
+     2,
+     8,
+     1,
+     2,
+     8,
+     3,
+     2
+    ]
+   },
+   {
+    "id": "Sodapop",
+    "mentions": 63,
+    "first_chapter": 1,
+    "by_chapter": [
+     8,
+     4,
+     10,
+     7,
+     6,
+     10,
+     8,
+     5,
+     3,
+     2
+    ]
+   },
+   {
+    "id": "Dallas",
+    "mentions": 50,
+    "first_chapter": 1,
+    "by_chapter": [
+     6,
+     10,
+     5,
+     2,
+     2,
+     7,
+     4,
+     3,
+     6,
+     5
+    ]
+   },
+   {
+    "id": "Bob",
+    "mentions": 38,
+    "first_chapter": 3,
+    "by_chapter": [
+     0,
+     0,
+     3,
+     8,
+     1,
+     2,
+     2,
+     9,
+     6,
+     7
+    ]
+   },
+   {
+    "id": "Shepard",
+    "mentions": 35,
+    "first_chapter": 1,
+    "by_chapter": [
+     1,
+     3,
+     2,
+     4,
+     2,
+     3,
+     5,
+     6,
+     7,
+     2
+    ]
+   },
+   {
+    "id": "Randy",
+    "mentions": 35,
+    "first_chapter": 3,
+    "by_chapter": [
+     0,
+     0,
+     1,
+     2,
+     0,
+     1,
+     11,
+     6,
+     5,
+     9
+    ]
+   }
+  ],
+  "edges": [
+   {
+    "a": "Darry",
+    "b": "Soda",
+    "w": 75
+   },
+   {
+    "a": "Dally",
+    "b": "Johnny",
+    "w": 65
+   },
+   {
+    "a": "Johnny",
+    "b": "Soda",
+    "w": 61
+   },
+   {
+    "a": "Darry",
+    "b": "Johnny",
+    "w": 58
+   },
+   {
+    "a": "Johnny",
+    "b": "Ponyboy",
+    "w": 45
+   },
+   {
+    "a": "Darry",
+    "b": "Sodapop",
+    "w": 40
+   },
+   {
+    "a": "Darry",
+    "b": "Ponyboy",
+    "w": 37
+   },
+   {
+    "a": "Soda",
+    "b": "Sodapop",
+    "w": 35
+   },
+   {
+    "a": "Dally",
+    "b": "Darry",
+    "w": 35
+   },
+   {
+    "a": "Soda",
+    "b": "Steve",
+    "w": 34
+   },
+   {
+    "a": "Darry",
+    "b": "Steve",
+    "w": 33
+   },
+   {
+    "a": "Dally",
+    "b": "Soda",
+    "w": 33
+   },
+   {
+    "a": "Ponyboy",
+    "b": "Soda",
+    "w": 32
+   },
+   {
+    "a": "Dallas",
+    "b": "Johnny",
+    "w": 32
+   },
+   {
+    "a": "Cherry",
+    "b": "Johnny",
+    "w": 27
+   },
+   {
+    "a": "Johnny",
+    "b": "Steve",
+    "w": 26
+   },
+   {
+    "a": "Dallas",
+    "b": "Dally",
+    "w": 26
+   },
+   {
+    "a": "Dally",
+    "b": "Ponyboy",
+    "w": 26
+   },
+   {
+    "a": "Johnny",
+    "b": "Sodapop",
+    "w": 26
+   },
+   {
+    "a": "Dally",
+    "b": "Shepard",
+    "w": 19
+   },
+   {
+    "a": "Dallas",
+    "b": "Soda",
+    "w": 19
+   },
+   {
+    "a": "Johnny",
+    "b": "Shepard",
+    "w": 18
+   },
+   {
+    "a": "Dally",
+    "b": "Steve",
+    "w": 18
+   },
+   {
+    "a": "Bob",
+    "b": "Johnny",
+    "w": 18
+   },
+   {
+    "a": "Dally",
+    "b": "Sodapop",
+    "w": 17
+   },
+   {
+    "a": "Cherry",
+    "b": "Dally",
+    "w": 17
+   },
+   {
+    "a": "Sodapop",
+    "b": "Steve",
+    "w": 16
+   },
+   {
+    "a": "Dallas",
+    "b": "Darry",
+    "w": 16
+   },
+   {
+    "a": "Cherry",
+    "b": "Soda",
+    "w": 16
+   },
+   {
+    "a": "Ponyboy",
+    "b": "Sodapop",
+    "w": 15
+   },
+   {
+    "a": "Ponyboy",
+    "b": "Steve",
+    "w": 14
+   },
+   {
+    "a": "Cherry",
+    "b": "Ponyboy",
+    "w": 13
+   },
+   {
+    "a": "Dallas",
+    "b": "Ponyboy",
+    "w": 13
+   },
+   {
+    "a": "Dallas",
+    "b": "Steve",
+    "w": 12
+   },
+   {
+    "a": "Cherry",
+    "b": "Dallas",
+    "w": 12
+   },
+   {
+    "a": "Darry",
+    "b": "Shepard",
+    "w": 12
+   },
+   {
+    "a": "Cherry",
+    "b": "Darry",
+    "w": 11
+   },
+   {
+    "a": "Johnny",
+    "b": "Randy",
+    "w": 11
+   },
+   {
+    "a": "Cherry",
+    "b": "Randy",
+    "w": 10
+   },
+   {
+    "a": "Bob",
+    "b": "Soda",
+    "w": 10
+   },
+   {
+    "a": "Shepard",
+    "b": "Soda",
+    "w": 10
+   },
+   {
+    "a": "Bob",
+    "b": "Ponyboy",
+    "w": 9
+   },
+   {
+    "a": "Bob",
+    "b": "Cherry",
+    "w": 9
+   },
+   {
+    "a": "Bob",
+    "b": "Randy",
+    "w": 9
+   },
+   {
+    "a": "Bob",
+    "b": "Darry",
+    "w": 8
+   },
+   {
+    "a": "Darry",
+    "b": "Randy",
+    "w": 8
+   },
+   {
+    "a": "Dallas",
+    "b": "Shepard",
+    "w": 7
+   },
+   {
+    "a": "Cherry",
+    "b": "Sodapop",
+    "w": 7
+   },
+   {
+    "a": "Cherry",
+    "b": "Steve",
+    "w": 7
+   },
+   {
+    "a": "Ponyboy",
+    "b": "Randy",
+    "w": 7
+   },
+   {
+    "a": "Shepard",
+    "b": "Steve",
+    "w": 7
+   },
+   {
+    "a": "Randy",
+    "b": "Soda",
+    "w": 7
+   },
+   {
+    "a": "Ponyboy",
+    "b": "Shepard",
+    "w": 6
+   },
+   {
+    "a": "Dallas",
+    "b": "Sodapop",
+    "w": 4
+   },
+   {
+    "a": "Cherry",
+    "b": "Shepard",
+    "w": 4
+   },
+   {
+    "a": "Shepard",
+    "b": "Sodapop",
+    "w": 4
+   },
+   {
+    "a": "Bob",
+    "b": "Dally",
+    "w": 4
+   },
+   {
+    "a": "Bob",
+    "b": "Steve",
+    "w": 3
+   },
+   {
+    "a": "Dally",
+    "b": "Randy",
+    "w": 3
+   }
+  ],
+  "slices": 10,
+  "method": "The most-named proper nouns in HathiTrust's per-page word counts (can include places). Two are linked when named on the same page 3+ times. Columns are tenths of the book."
+ }
+}

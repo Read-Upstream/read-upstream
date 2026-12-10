@@ -1,0 +1,1355 @@
+{
+ "slug": "journey-to-the-center-of-the-earth",
+ "source": {
+  "name": "Project Gutenberg",
+  "id": 18857,
+  "title": "A Journey to the Centre of the Earth",
+  "url": "https://www.gutenberg.org/ebooks/18857"
+ },
+ "method": "full-text",
+ "auto": true,
+ "role": "page",
+ "label": null,
+ "words": 86023,
+ "sentences": 5225,
+ "hours_silent": 5.7,
+ "hours_aloud": 9.6,
+ "difficulty": {
+  "fk_grade": 7.8,
+  "words_per_sentence": 16.5,
+  "median_sentence": 14,
+  "long_sentence_share": 0.04,
+  "syllables_per_word": 1.44
+ },
+ "sentence_hist": [
+  0.1183,
+  0.2205,
+  0.2218,
+  0.1512,
+  0.1135,
+  0.0695,
+  0.0697,
+  0.0241,
+  0.0115
+ ],
+ "dialogue_share": 0.21,
+ "generated": "2026-12-10",
+ "vocabulary": {
+  "unique_words": 7691,
+  "ttr_1000": 0.452,
+  "rare_share": 0.0315,
+  "distinctive": [
+   {
+    "w": "stupefaction",
+    "n": 8
+   },
+   {
+    "w": "manometer",
+    "n": 8
+   },
+   {
+    "w": "imperturbable",
+    "n": 14
+   },
+   {
+    "w": "eider",
+    "n": 21
+   },
+   {
+    "w": "antediluvian",
+    "n": 14
+   },
+   {
+    "w": "repast",
+    "n": 9
+   },
+   {
+    "w": "rapidity",
+    "n": 18
+   },
+   {
+    "w": "eruptive",
+    "n": 12
+   },
+   {
+    "w": "granitic",
+    "n": 9
+   },
+   {
+    "w": "chronometer",
+    "n": 10
+   },
+   {
+    "w": "raft",
+    "n": 87
+   },
+   {
+    "w": "fathoms",
+    "n": 9
+   },
+   {
+    "w": "fissures",
+    "n": 12
+   },
+   {
+    "w": "astonishment",
+    "n": 16
+   },
+   {
+    "w": "scarcely",
+    "n": 47
+   },
+   {
+    "w": "subterranean",
+    "n": 28
+   },
+   {
+    "w": "roused",
+    "n": 9
+   },
+   {
+    "w": "vapors",
+    "n": 12
+   },
+   {
+    "w": "fissure",
+    "n": 13
+   },
+   {
+    "w": "crowbar",
+    "n": 10
+   },
+   {
+    "w": "stupendous",
+    "n": 11
+   },
+   {
+    "w": "gazed",
+    "n": 12
+   },
+   {
+    "w": "uncle",
+    "n": 484
+   },
+   {
+    "w": "prodigious",
+    "n": 14
+   }
+  ],
+  "words_to_know": [
+   {
+    "w": "subterranean",
+    "n": 28
+   },
+   {
+    "w": "wondrous",
+    "n": 22
+   },
+   {
+    "w": "eider",
+    "n": 21
+   },
+   {
+    "w": "doubtless",
+    "n": 19
+   },
+   {
+    "w": "rapidity",
+    "n": 18
+   },
+   {
+    "w": "strata",
+    "n": 17
+   },
+   {
+    "w": "cavern",
+    "n": 17
+   },
+   {
+    "w": "astonishment",
+    "n": 16
+   },
+   {
+    "w": "sufferings",
+    "n": 14
+   },
+   {
+    "w": "prodigious",
+    "n": 14
+   },
+   {
+    "w": "awoke",
+    "n": 14
+   },
+   {
+    "w": "antediluvian",
+    "n": 14
+   },
+   {
+    "w": "parchment",
+    "n": 13
+   },
+   {
+    "w": "fissure",
+    "n": 13
+   },
+   {
+    "w": "exclaimed",
+    "n": 13
+   },
+   {
+    "w": "downwards",
+    "n": 13
+   },
+   {
+    "w": "bowels",
+    "n": 13
+   },
+   {
+    "w": "vapors",
+    "n": 12
+   },
+   {
+    "w": "tempest",
+    "n": 12
+   },
+   {
+    "w": "motionless",
+    "n": 12
+   },
+   {
+    "w": "luminous",
+    "n": 12
+   },
+   {
+    "w": "gazed",
+    "n": 12
+   },
+   {
+    "w": "fissures",
+    "n": 12
+   },
+   {
+    "w": "eruptive",
+    "n": 12
+   },
+   {
+    "w": "thermometer",
+    "n": 11
+   },
+   {
+    "w": "stupendous",
+    "n": 11
+   },
+   {
+    "w": "impatience",
+    "n": 10
+   },
+   {
+    "w": "crowbar",
+    "n": 10
+   },
+   {
+    "w": "countenance",
+    "n": 10
+   },
+   {
+    "w": "chronometer",
+    "n": 10
+   }
+  ]
+ },
+ "chapters": [
+  {
+   "n": 1,
+   "label": "CHAPTER 1",
+   "title": "MY UNCLE MAKES A GREAT DISCOVERY",
+   "words": 2016,
+   "aloud_min": 13,
+   "silent_min": 8
+  },
+  {
+   "n": 2,
+   "label": "CHAPTER 2",
+   "title": "THE MYSTERIOUS PARCHMENT",
+   "words": 1161,
+   "aloud_min": 8,
+   "silent_min": 5
+  },
+  {
+   "n": 3,
+   "label": "CHAPTER 3",
+   "title": "AN ASTOUNDING DISCOVERY",
+   "words": 2463,
+   "aloud_min": 16,
+   "silent_min": 10
+  },
+  {
+   "n": 4,
+   "label": "CHAPTER 4",
+   "title": "WE START ON THE JOURNEY",
+   "words": 1223,
+   "aloud_min": 8,
+   "silent_min": 5
+  },
+  {
+   "n": 5,
+   "label": "CHAPTER 5",
+   "title": "First Lessons in Climbing",
+   "words": 1254,
+   "aloud_min": 8,
+   "silent_min": 5
+  },
+  {
+   "n": 6,
+   "label": "CHAPTER 6",
+   "title": "Our Voyage to Iceland",
+   "words": 2187,
+   "aloud_min": 15,
+   "silent_min": 9
+  },
+  {
+   "n": 7,
+   "label": "CHAPTER 7",
+   "title": "Conversation and Discovery",
+   "words": 1233,
+   "aloud_min": 8,
+   "silent_min": 5
+  },
+  {
+   "n": 8,
+   "label": "CHAPTER 8",
+   "title": "THE EIDER-DOWN HUNTER--OFF AT LAST",
+   "words": 2366,
+   "aloud_min": 16,
+   "silent_min": 9
+  },
+  {
+   "n": 9,
+   "label": "CHAPTER 9",
+   "title": "OUR START--WE MEET WITH ADVENTURES BY THE WAY",
+   "words": 2014,
+   "aloud_min": 13,
+   "silent_min": 8
+  },
+  {
+   "n": 10,
+   "label": "CHAPTER 10",
+   "title": "TRAVELING IN ICELAND",
+   "words": 1926,
+   "aloud_min": 13,
+   "silent_min": 8
+  },
+  {
+   "n": 11,
+   "label": "CHAPTER 11",
+   "title": "WE REACH MOUNT SNEFFELS--THE \"REYKIR\"",
+   "words": 2160,
+   "aloud_min": 14,
+   "silent_min": 9
+  },
+  {
+   "n": 12,
+   "label": "CHAPTER 12",
+   "title": "THE ASCENT OF MOUNT SNEFFELS",
+   "words": 2597,
+   "aloud_min": 17,
+   "silent_min": 10
+  },
+  {
+   "n": 13,
+   "label": "CHAPTER 13",
+   "title": "THE SHADOW OF SCARTARIS",
+   "words": 2415,
+   "aloud_min": 16,
+   "silent_min": 10
+  },
+  {
+   "n": 14,
+   "label": "CHAPTER 14",
+   "title": "THE REAL JOURNEY COMMENCES",
+   "words": 1993,
+   "aloud_min": 13,
+   "silent_min": 8
+  },
+  {
+   "n": 15,
+   "label": "CHAPTER 15",
+   "title": "WE CONTINUE OUR DESCENT",
+   "words": 1809,
+   "aloud_min": 12,
+   "silent_min": 7
+  },
+  {
+   "n": 16,
+   "label": "CHAPTER 16",
+   "title": "THE EASTERN TUNNEL",
+   "words": 1961,
+   "aloud_min": 13,
+   "silent_min": 8
+  },
+  {
+   "n": 17,
+   "label": "CHAPTER 17",
+   "title": "DEEPER AND DEEPER--THE COAL MINE",
+   "words": 1954,
+   "aloud_min": 13,
+   "silent_min": 8
+  },
+  {
+   "n": 18,
+   "label": "CHAPTER 18",
+   "title": "THE WRONG ROAD!",
+   "words": 1799,
+   "aloud_min": 12,
+   "silent_min": 7
+  },
+  {
+   "n": 19,
+   "label": "CHAPTER 19",
+   "title": "THE WESTERN GALLERY--A NEW ROUTE",
+   "words": 1151,
+   "aloud_min": 8,
+   "silent_min": 5
+  },
+  {
+   "n": 20,
+   "label": "CHAPTER 20",
+   "title": "WATER, WHERE IS IT? A BITTER DISAPPOINTMENT",
+   "words": 1872,
+   "aloud_min": 12,
+   "silent_min": 7
+  },
+  {
+   "n": 21,
+   "label": "CHAPTER 21",
+   "title": "UNDER THE OCEAN",
+   "words": 1360,
+   "aloud_min": 9,
+   "silent_min": 5
+  },
+  {
+   "n": 22,
+   "label": "CHAPTER 22",
+   "title": "SUNDAY BELOW GROUND",
+   "words": 1713,
+   "aloud_min": 11,
+   "silent_min": 7
+  },
+  {
+   "n": 23,
+   "label": "CHAPTER 23",
+   "title": "ALONE",
+   "words": 1201,
+   "aloud_min": 8,
+   "silent_min": 5
+  },
+  {
+   "n": 24,
+   "label": "CHAPTER 24",
+   "title": "LOST!",
+   "words": 1596,
+   "aloud_min": 11,
+   "silent_min": 6
+  },
+  {
+   "n": 25,
+   "label": "CHAPTER 25",
+   "title": "THE WHISPERING GALLERY",
+   "words": 2132,
+   "aloud_min": 14,
+   "silent_min": 9
+  },
+  {
+   "n": 26,
+   "label": "CHAPTER 26",
+   "title": "A RAPID RECOVERY",
+   "words": 1510,
+   "aloud_min": 10,
+   "silent_min": 6
+  },
+  {
+   "n": 27,
+   "label": "CHAPTER 27",
+   "title": "THE CENTRAL SEA",
+   "words": 2606,
+   "aloud_min": 17,
+   "silent_min": 10
+  },
+  {
+   "n": 28,
+   "label": "CHAPTER 28",
+   "title": "LAUNCHING THE RAFT",
+   "words": 2021,
+   "aloud_min": 13,
+   "silent_min": 8
+  },
+  {
+   "n": 29,
+   "label": "CHAPTER 29",
+   "title": "ON THE WATERS--A RAFT VOYAGE",
+   "words": 2860,
+   "aloud_min": 19,
+   "silent_min": 11
+  },
+  {
+   "n": 30,
+   "label": "CHAPTER 30",
+   "title": "TERRIFIC SAURIAN COMBAT",
+   "words": 3076,
+   "aloud_min": 21,
+   "silent_min": 12
+  },
+  {
+   "n": 31,
+   "label": "CHAPTER 31",
+   "title": "THE SEA MONSTER",
+   "words": 1828,
+   "aloud_min": 12,
+   "silent_min": 7
+  },
+  {
+   "n": 32,
+   "label": "CHAPTER 32",
+   "title": "THE BATTLE OF THE ELEMENTS",
+   "words": 2281,
+   "aloud_min": 15,
+   "silent_min": 9
+  },
+  {
+   "n": 33,
+   "label": "CHAPTER 33",
+   "title": "OUR ROUTE REVERSED",
+   "words": 2620,
+   "aloud_min": 17,
+   "silent_min": 10
+  },
+  {
+   "n": 34,
+   "label": "CHAPTER 34",
+   "title": "A VOYAGE OF DISCOVERY",
+   "words": 1791,
+   "aloud_min": 12,
+   "silent_min": 7
+  },
+  {
+   "n": 35,
+   "label": "CHAPTER 35",
+   "title": "DISCOVERY UPON DISCOVERY",
+   "words": 2243,
+   "aloud_min": 15,
+   "silent_min": 9
+  },
+  {
+   "n": 36,
+   "label": "CHAPTER 36",
+   "title": "WHAT IS IT?",
+   "words": 1355,
+   "aloud_min": 9,
+   "silent_min": 5
+  },
+  {
+   "n": 37,
+   "label": "CHAPTER 37",
+   "title": "THE MYSTERIOUS DAGGER",
+   "words": 1256,
+   "aloud_min": 8,
+   "silent_min": 5
+  },
+  {
+   "n": 38,
+   "label": "CHAPTER 38",
+   "title": "NO OUTLET--BLASTING THE ROCK",
+   "words": 2214,
+   "aloud_min": 15,
+   "silent_min": 9
+  },
+  {
+   "n": 39,
+   "label": "CHAPTER 39",
+   "title": "THE EXPLOSION AND ITS RESULTS",
+   "words": 2166,
+   "aloud_min": 14,
+   "silent_min": 9
+  },
+  {
+   "n": 40,
+   "label": "CHAPTER 40",
+   "title": "THE APE GIGANS",
+   "words": 2189,
+   "aloud_min": 15,
+   "silent_min": 9
+  },
+  {
+   "n": 41,
+   "label": "CHAPTER 41",
+   "title": "HUNGER",
+   "words": 2318,
+   "aloud_min": 15,
+   "silent_min": 9
+  },
+  {
+   "n": 42,
+   "label": "CHAPTER 42",
+   "title": "THE VOLCANIC SHAFT",
+   "words": 3084,
+   "aloud_min": 21,
+   "silent_min": 12
+  },
+  {
+   "n": 43,
+   "label": "CHAPTER 43",
+   "title": "DAYLIGHT AT LAST",
+   "words": 1983,
+   "aloud_min": 13,
+   "silent_min": 8
+  },
+  {
+   "n": 44,
+   "label": "CHAPTER 44",
+   "title": "THE JOURNEY ENDED",
+   "words": 1066,
+   "aloud_min": 7,
+   "silent_min": 4
+  }
+ ],
+ "first_line": "Looking back to all that has occurred to me since that eventful day, I am scarcely able to believe in the reality of my adventures.",
+ "arc": {
+  "points": [
+   1.271,
+   1.139,
+   0.939,
+   0.763,
+   0.669,
+   0.524,
+   0.46,
+   0.459,
+   0.489,
+   0.496,
+   0.583,
+   0.79,
+   1.028,
+   1.181,
+   1.223,
+   1.259,
+   1.241,
+   1.199,
+   1.18,
+   1.138,
+   1.053,
+   0.968,
+   0.911,
+   0.935,
+   0.883,
+   0.841,
+   0.794,
+   0.721,
+   0.659,
+   0.59,
+   0.487,
+   0.383,
+   0.206,
+   0.057,
+   -0.107,
+   -0.247,
+   -0.364,
+   -0.454,
+   -0.541,
+   -0.603,
+   -0.671,
+   -0.676,
+   -0.691,
+   -0.69,
+   -0.69,
+   -0.664,
+   -0.694,
+   -0.694,
+   -0.638,
+   -0.508,
+   -0.343,
+   -0.035,
+   0.342,
+   0.681,
+   0.984,
+   1.3,
+   1.582,
+   1.72,
+   1.743,
+   1.636,
+   1.342,
+   0.868,
+   0.394,
+   -0.163,
+   -0.697,
+   -1.213,
+   -1.581,
+   -1.868,
+   -2.048,
+   -2.07,
+   -1.917,
+   -1.673,
+   -1.287,
+   -0.907,
+   -0.513,
+   -0.131,
+   0.203,
+   0.492,
+   0.613,
+   0.675,
+   0.598,
+   0.466,
+   0.328,
+   0.076,
+   -0.254,
+   -0.548,
+   -0.898,
+   -1.169,
+   -1.442,
+   -1.579,
+   -1.685,
+   -1.744,
+   -1.658,
+   -1.56,
+   -1.434,
+   -1.153,
+   -1.017,
+   -0.833,
+   -0.682,
+   -0.526
+  ],
+  "chapter_marks": [
+   0.0,
+   2.34,
+   3.69,
+   6.56,
+   7.98,
+   9.44,
+   11.98,
+   13.41,
+   16.16,
+   18.5,
+   20.74,
+   23.25,
+   26.27,
+   29.08,
+   31.4,
+   33.5,
+   35.78,
+   38.05,
+   40.14,
+   41.48,
+   43.66,
+   45.24,
+   47.23,
+   48.62,
+   50.48,
+   52.96,
+   54.71,
+   57.74,
+   60.09,
+   63.42,
+   66.99,
+   69.12,
+   71.77,
+   74.81,
+   76.9,
+   79.5,
+   81.08,
+   82.54,
+   85.11,
+   87.63,
+   90.18,
+   92.87,
+   96.46,
+   98.76
+  ],
+  "method": "VADER sentence sentiment, 100 equal slices, smoothed, z-scored"
+ },
+ "cast": {
+  "nodes": [
+   {
+    "id": "Hans",
+    "mentions": 171,
+    "first_chapter": 8,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     5,
+     7,
+     4,
+     8,
+     6,
+     12,
+     8,
+     5,
+     2,
+     2,
+     6,
+     6,
+     13,
+     3,
+     1,
+     3,
+     0,
+     1,
+     5,
+     0,
+     4,
+     5,
+     8,
+     10,
+     5,
+     7,
+     3,
+     0,
+     0,
+     4,
+     5,
+     4,
+     2,
+     4,
+     4,
+     7,
+     2
+    ]
+   },
+   {
+    "id": "Harry",
+    "mentions": 50,
+    "first_chapter": 1,
+    "by_chapter": [
+     4,
+     1,
+     0,
+     0,
+     0,
+     1,
+     0,
+     0,
+     0,
+     0,
+     3,
+     0,
+     2,
+     1,
+     3,
+     0,
+     0,
+     4,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     4,
+     4,
+     2,
+     2,
+     1,
+     0,
+     0,
+     0,
+     5,
+     2,
+     0,
+     0,
+     4,
+     3,
+     0,
+     1,
+     0,
+     2,
+     0,
+     1
+    ]
+   },
+   {
+    "id": "Sneffels",
+    "mentions": 48,
+    "first_chapter": 3,
+    "by_chapter": [
+     0,
+     0,
+     3,
+     5,
+     0,
+     3,
+     6,
+     1,
+     1,
+     1,
+     4,
+     6,
+     5,
+     0,
+     1,
+     2,
+     0,
+     2,
+     0,
+     0,
+     3,
+     1,
+     0,
+     2,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     1,
+     1,
+     0
+    ]
+   },
+   {
+    "id": "Iceland",
+    "mentions": 46,
+    "first_chapter": 1,
+    "by_chapter": [
+     2,
+     0,
+     2,
+     1,
+     3,
+     5,
+     3,
+     3,
+     2,
+     3,
+     0,
+     4,
+     3,
+     0,
+     1,
+     1,
+     0,
+     0,
+     0,
+     0,
+     2,
+     1,
+     1,
+     1,
+     0,
+     0,
+     0,
+     1,
+     0,
+     0,
+     2,
+     0,
+     1,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     1,
+     3,
+     0
+    ]
+   },
+   {
+    "id": "Hardwigg",
+    "mentions": 41,
+    "first_chapter": 1,
+    "by_chapter": [
+     6,
+     2,
+     2,
+     2,
+     0,
+     3,
+     2,
+     1,
+     0,
+     0,
+     1,
+     2,
+     2,
+     0,
+     0,
+     2,
+     1,
+     1,
+     0,
+     0,
+     0,
+     2,
+     0,
+     0,
+     1,
+     0,
+     0,
+     0,
+     0,
+     0,
+     1,
+     0,
+     0,
+     3,
+     5,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     2
+    ]
+   },
+   {
+    "id": "Saknussemm",
+    "mentions": 40,
+    "first_chapter": 2,
+    "by_chapter": [
+     0,
+     3,
+     3,
+     3,
+     0,
+     1,
+     5,
+     0,
+     1,
+     0,
+     1,
+     1,
+     2,
+     0,
+     0,
+     0,
+     1,
+     0,
+     0,
+     0,
+     0,
+     2,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     2,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     2,
+     8,
+     1,
+     1,
+     0,
+     1,
+     0,
+     2
+    ]
+   },
+   {
+    "id": "Icelandic",
+    "mentions": 32,
+    "first_chapter": 1,
+    "by_chapter": [
+     3,
+     2,
+     0,
+     1,
+     0,
+     2,
+     3,
+     3,
+     3,
+     4,
+     2,
+     3,
+     1,
+     0,
+     0,
+     0,
+     0,
+     1,
+     0,
+     0,
+     1,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     1,
+     0,
+     0,
+     2
+    ]
+   },
+   {
+    "id": "Gretchen",
+    "mentions": 23,
+    "first_chapter": 1,
+    "by_chapter": [
+     1,
+     1,
+     1,
+     3,
+     0,
+     0,
+     0,
+     0,
+     0,
+     1,
+     0,
+     0,
+     1,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     1,
+     0,
+     0,
+     0,
+     0,
+     4,
+     0,
+     1,
+     0,
+     2,
+     1,
+     0,
+     1,
+     2,
+     1,
+     0,
+     0,
+     0,
+     1,
+     0,
+     1
+    ]
+   },
+   {
+    "id": "Reykjavik",
+    "mentions": 19,
+    "first_chapter": 4,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     1,
+     1,
+     6,
+     2,
+     2,
+     4,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     1,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     1,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     1
+    ]
+   },
+   {
+    "id": "Danish",
+    "mentions": 18,
+    "first_chapter": 5,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     0,
+     2,
+     3,
+     2,
+     2,
+     3,
+     0,
+     2,
+     1,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     1,
+     0,
+     0,
+     0,
+     0,
+     1,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     1,
+     0,
+     0,
+     0,
+     0
+    ]
+   }
+  ],
+  "edges": [
+   {
+    "a": "Iceland",
+    "b": "Reykjavik",
+    "w": 5
+   },
+   {
+    "a": "Hans",
+    "b": "Sneffels",
+    "w": 5
+   },
+   {
+    "a": "Danish",
+    "b": "Iceland",
+    "w": 4
+   },
+   {
+    "a": "Saknussemm",
+    "b": "Sneffels",
+    "w": 3
+   },
+   {
+    "a": "Hardwigg",
+    "b": "Iceland",
+    "w": 3
+   },
+   {
+    "a": "Hans",
+    "b": "Hardwigg",
+    "w": 3
+   },
+   {
+    "a": "Iceland",
+    "b": "Sneffels",
+    "w": 3
+   },
+   {
+    "a": "Hans",
+    "b": "Icelandic",
+    "w": 3
+   },
+   {
+    "a": "Hans",
+    "b": "Harry",
+    "w": 3
+   },
+   {
+    "a": "Iceland",
+    "b": "Icelandic",
+    "w": 2
+   },
+   {
+    "a": "Icelandic",
+    "b": "Saknussemm",
+    "w": 2
+   },
+   {
+    "a": "Danish",
+    "b": "Reykjavik",
+    "w": 2
+   },
+   {
+    "a": "Danish",
+    "b": "Icelandic",
+    "w": 2
+   },
+   {
+    "a": "Icelandic",
+    "b": "Sneffels",
+    "w": 2
+   }
+  ],
+  "method": "Name mentions; two characters are linked when named in the same paragraph (2+ times). Names found automatically: the most-named capitalised words, which can include places."
+ }
+}

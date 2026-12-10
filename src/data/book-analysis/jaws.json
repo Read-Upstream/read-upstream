@@ -1,0 +1,816 @@
+{
+ "slug": "jaws",
+ "source": {
+  "name": "HathiTrust",
+  "id": "mdp.39015046412964",
+  "title": "Jaws.",
+  "url": "https://babel.hathitrust.org/cgi/pt?id=mdp.39015046412964",
+  "edition": "1974"
+ },
+ "method": "word-counts",
+ "auto": true,
+ "role": "page",
+ "label": null,
+ "words": 84602,
+ "sentences": 9127,
+ "pages": 303,
+ "hours_silent": 5.6,
+ "hours_aloud": 9.4,
+ "difficulty": {
+  "fk_grade": 3.1,
+  "words_per_sentence": 9.3,
+  "median_sentence": null,
+  "long_sentence_share": null,
+  "syllables_per_word": 1.28
+ },
+ "dialogue_share": null,
+ "generated": "2026-12-10",
+ "vocabulary": {
+  "unique_words": 6822,
+  "ttr_1000": 0.397,
+  "rare_share": 0.0262,
+  "distinctive": [
+   {
+    "w": "gunwale",
+    "n": 29
+   },
+   {
+    "w": "transom",
+    "n": 37
+   },
+   {
+    "w": "cleat",
+    "n": 19
+   },
+   {
+    "w": "harpoon",
+    "n": 45
+   },
+   {
+    "w": "sonofabitch",
+    "n": 8
+   },
+   {
+    "w": "selectmen",
+    "n": 13
+   },
+   {
+    "w": "porpoise",
+    "n": 20
+   },
+   {
+    "w": "goddam",
+    "n": 11
+   },
+   {
+    "w": "gaff",
+    "n": 10
+   },
+   {
+    "w": "ladle",
+    "n": 9
+   },
+   {
+    "w": "chum",
+    "n": 17
+   },
+   {
+    "w": "talkie",
+    "n": 10
+   },
+   {
+    "w": "walkie",
+    "n": 10
+   },
+   {
+    "w": "shark",
+    "n": 171
+   },
+   {
+    "w": "overboard",
+    "n": 33
+   },
+   {
+    "w": "twine",
+    "n": 8
+   },
+   {
+    "w": "mouthpiece",
+    "n": 12
+   },
+   {
+    "w": "leaned",
+    "n": 23
+   },
+   {
+    "w": "nodded",
+    "n": 22
+   },
+   {
+    "w": "starboard",
+    "n": 12
+   },
+   {
+    "w": "beaches",
+    "n": 72
+   },
+   {
+    "w": "snout",
+    "n": 8
+   },
+   {
+    "w": "waitress",
+    "n": 24
+   },
+   {
+    "w": "squid",
+    "n": 16
+   }
+  ],
+  "words_to_know": [
+   {
+    "w": "harpoon",
+    "n": 45
+   },
+   {
+    "w": "transom",
+    "n": 37
+   },
+   {
+    "w": "porpoise",
+    "n": 20
+   },
+   {
+    "w": "cleat",
+    "n": 19
+   },
+   {
+    "w": "selectmen",
+    "n": 13
+   },
+   {
+    "w": "starboard",
+    "n": 12
+   },
+   {
+    "w": "mouthpiece",
+    "n": 12
+   },
+   {
+    "w": "goddam",
+    "n": 11
+   },
+   {
+    "w": "walkie",
+    "n": 10
+   },
+   {
+    "w": "talkie",
+    "n": 10
+   },
+   {
+    "w": "ladle",
+    "n": 9
+   },
+   {
+    "w": "twine",
+    "n": 8
+   },
+   {
+    "w": "sonofabitch",
+    "n": 8
+   },
+   {
+    "w": "snout",
+    "n": 8
+   },
+   {
+    "w": "sighed",
+    "n": 7
+   },
+   {
+    "w": "dialed",
+    "n": 7
+   },
+   {
+    "w": "clenched",
+    "n": 7
+   },
+   {
+    "w": "cleats",
+    "n": 7
+   },
+   {
+    "w": "winch",
+    "n": 6
+   },
+   {
+    "w": "swells",
+    "n": 6
+   },
+   {
+    "w": "sheath",
+    "n": 6
+   },
+   {
+    "w": "scallops",
+    "n": 6
+   },
+   {
+    "w": "pectoral",
+    "n": 6
+   },
+   {
+    "w": "megalodon",
+    "n": 6
+   },
+   {
+    "w": "glanced",
+    "n": 6
+   },
+   {
+    "w": "gazed",
+    "n": 6
+   },
+   {
+    "w": "floater",
+    "n": 6
+   },
+   {
+    "w": "eased",
+    "n": 6
+   },
+   {
+    "w": "clutched",
+    "n": 6
+   },
+   {
+    "w": "bluefish",
+    "n": 6
+   }
+  ]
+ },
+ "arc": {
+  "points": [
+   0.158,
+   0.08,
+   0.103,
+   0.127,
+   0.123,
+   0.148,
+   0.085,
+   0.032,
+   0.046,
+   0.041,
+   0.073,
+   -0.027,
+   -0.162,
+   -0.293,
+   -0.454,
+   -0.612,
+   -0.807,
+   -1.054,
+   -1.25,
+   -1.404,
+   -1.455,
+   -1.445,
+   -1.403,
+   -1.354,
+   -1.245,
+   -1.079,
+   -0.862,
+   -0.684,
+   -0.514,
+   -0.318,
+   -0.104,
+   0.134,
+   0.451,
+   0.766,
+   1.041,
+   1.302,
+   1.604,
+   1.868,
+   2.075,
+   2.155,
+   2.21,
+   2.188,
+   2.138,
+   2.096,
+   2.047,
+   1.928,
+   1.775,
+   1.566,
+   1.49,
+   1.354,
+   1.198,
+   1.03,
+   0.823,
+   0.579,
+   0.386,
+   0.226,
+   0.133,
+   -0.013,
+   -0.107,
+   -0.122,
+   -0.187,
+   -0.218,
+   -0.21,
+   -0.209,
+   -0.18,
+   -0.159,
+   -0.168,
+   -0.191,
+   -0.272,
+   -0.246,
+   -0.196,
+   -0.162,
+   -0.148,
+   -0.156,
+   -0.164,
+   -0.091,
+   -0.004,
+   0.087,
+   0.114,
+   0.104,
+   0.097,
+   0.109,
+   0.1,
+   0.1,
+   -0.025,
+   -0.178,
+   -0.327,
+   -0.45,
+   -0.583,
+   -0.723,
+   -0.876,
+   -1.032,
+   -1.24,
+   -1.369,
+   -1.462,
+   -1.532,
+   -1.602,
+   -1.659,
+   -1.717,
+   -1.784
+  ],
+  "chapter_marks": [],
+  "method": "VADER word sentiment on each page's word counts (no text), 100 equal slices, smoothed, z-scored"
+ },
+ "cast": {
+  "nodes": [
+   {
+    "id": "Brody",
+    "mentions": 893,
+    "first_chapter": 1,
+    "by_chapter": [
+     72,
+     82,
+     112,
+     61,
+     97,
+     39,
+     128,
+     92,
+     96,
+     114
+    ]
+   },
+   {
+    "id": "Hooper",
+    "mentions": 395,
+    "first_chapter": 2,
+    "by_chapter": [
+     0,
+     4,
+     16,
+     40,
+     61,
+     52,
+     38,
+     63,
+     72,
+     49
+    ]
+   },
+   {
+    "id": "Quint",
+    "mentions": 326,
+    "first_chapter": 3,
+    "by_chapter": [
+     0,
+     0,
+     1,
+     1,
+     0,
+     0,
+     5,
+     112,
+     98,
+     109
+    ]
+   },
+   {
+    "id": "Ellen",
+    "mentions": 260,
+    "first_chapter": 1,
+    "by_chapter": [
+     23,
+     15,
+     2,
+     54,
+     77,
+     53,
+     10,
+     1,
+     16,
+     9
+    ]
+   },
+   {
+    "id": "Vaughan",
+    "mentions": 122,
+    "first_chapter": 2,
+    "by_chapter": [
+     0,
+     29,
+     8,
+     9,
+     0,
+     44,
+     12,
+     6,
+     12,
+     2
+    ]
+   },
+   {
+    "id": "Meadows",
+    "mentions": 121,
+    "first_chapter": 1,
+    "by_chapter": [
+     12,
+     28,
+     25,
+     11,
+     30,
+     4,
+     7,
+     2,
+     0,
+     2
+    ]
+   },
+   {
+    "id": "Amity",
+    "mentions": 107,
+    "first_chapter": 1,
+    "by_chapter": [
+     35,
+     11,
+     13,
+     13,
+     2,
+     8,
+     11,
+     0,
+     7,
+     7
+    ]
+   },
+   {
+    "id": "Martin",
+    "mentions": 86,
+    "first_chapter": 1,
+    "by_chapter": [
+     3,
+     14,
+     11,
+     10,
+     22,
+     11,
+     8,
+     4,
+     2,
+     1
+    ]
+   },
+   {
+    "id": "Hendricks",
+    "mentions": 85,
+    "first_chapter": 1,
+    "by_chapter": [
+     33,
+     3,
+     43,
+     0,
+     0,
+     0,
+     4,
+     1,
+     0,
+     1
+    ]
+   },
+   {
+    "id": "Larry",
+    "mentions": 59,
+    "first_chapter": 2,
+    "by_chapter": [
+     0,
+     14,
+     8,
+     13,
+     0,
+     11,
+     3,
+     2,
+     7,
+     1
+    ]
+   },
+   {
+    "id": "Harry",
+    "mentions": 53,
+    "first_chapter": 1,
+    "by_chapter": [
+     1,
+     19,
+     12,
+     4,
+     5,
+     5,
+     5,
+     0,
+     0,
+     2
+    ]
+   },
+   {
+    "id": "Middleton",
+    "mentions": 41,
+    "first_chapter": 7,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     41,
+     0,
+     0,
+     0
+    ]
+   }
+  ],
+  "edges": [
+   {
+    "a": "Brody",
+    "b": "Hooper",
+    "w": 116
+   },
+   {
+    "a": "Brody",
+    "b": "Quint",
+    "w": 74
+   },
+   {
+    "a": "Brody",
+    "b": "Ellen",
+    "w": 65
+   },
+   {
+    "a": "Ellen",
+    "b": "Hooper",
+    "w": 59
+   },
+   {
+    "a": "Hooper",
+    "b": "Quint",
+    "w": 52
+   },
+   {
+    "a": "Brody",
+    "b": "Meadows",
+    "w": 51
+   },
+   {
+    "a": "Amity",
+    "b": "Brody",
+    "w": 50
+   },
+   {
+    "a": "Brody",
+    "b": "Martin",
+    "w": 48
+   },
+   {
+    "a": "Brody",
+    "b": "Vaughan",
+    "w": 39
+   },
+   {
+    "a": "Brody",
+    "b": "Harry",
+    "w": 34
+   },
+   {
+    "a": "Hooper",
+    "b": "Meadows",
+    "w": 31
+   },
+   {
+    "a": "Hooper",
+    "b": "Martin",
+    "w": 31
+   },
+   {
+    "a": "Harry",
+    "b": "Meadows",
+    "w": 30
+   },
+   {
+    "a": "Larry",
+    "b": "Vaughan",
+    "w": 30
+   },
+   {
+    "a": "Brody",
+    "b": "Hendricks",
+    "w": 27
+   },
+   {
+    "a": "Ellen",
+    "b": "Martin",
+    "w": 25
+   },
+   {
+    "a": "Brody",
+    "b": "Larry",
+    "w": 25
+   },
+   {
+    "a": "Martin",
+    "b": "Vaughan",
+    "w": 25
+   },
+   {
+    "a": "Amity",
+    "b": "Hooper",
+    "w": 22
+   },
+   {
+    "a": "Ellen",
+    "b": "Meadows",
+    "w": 21
+   },
+   {
+    "a": "Amity",
+    "b": "Ellen",
+    "w": 19
+   },
+   {
+    "a": "Harry",
+    "b": "Hooper",
+    "w": 19
+   },
+   {
+    "a": "Martin",
+    "b": "Meadows",
+    "w": 19
+   },
+   {
+    "a": "Larry",
+    "b": "Martin",
+    "w": 19
+   },
+   {
+    "a": "Hooper",
+    "b": "Vaughan",
+    "w": 19
+   },
+   {
+    "a": "Amity",
+    "b": "Martin",
+    "w": 16
+   },
+   {
+    "a": "Harry",
+    "b": "Martin",
+    "w": 16
+   },
+   {
+    "a": "Meadows",
+    "b": "Vaughan",
+    "w": 16
+   },
+   {
+    "a": "Amity",
+    "b": "Meadows",
+    "w": 15
+   },
+   {
+    "a": "Amity",
+    "b": "Harry",
+    "w": 15
+   },
+   {
+    "a": "Amity",
+    "b": "Vaughan",
+    "w": 15
+   },
+   {
+    "a": "Harry",
+    "b": "Vaughan",
+    "w": 13
+   },
+   {
+    "a": "Harry",
+    "b": "Larry",
+    "w": 12
+   },
+   {
+    "a": "Hooper",
+    "b": "Larry",
+    "w": 12
+   },
+   {
+    "a": "Brody",
+    "b": "Middleton",
+    "w": 12
+   },
+   {
+    "a": "Ellen",
+    "b": "Harry",
+    "w": 11
+   },
+   {
+    "a": "Amity",
+    "b": "Larry",
+    "w": 11
+   },
+   {
+    "a": "Larry",
+    "b": "Meadows",
+    "w": 11
+   },
+   {
+    "a": "Amity",
+    "b": "Hendricks",
+    "w": 9
+   },
+   {
+    "a": "Ellen",
+    "b": "Vaughan",
+    "w": 9
+   },
+   {
+    "a": "Amity",
+    "b": "Quint",
+    "w": 9
+   },
+   {
+    "a": "Ellen",
+    "b": "Quint",
+    "w": 9
+   },
+   {
+    "a": "Ellen",
+    "b": "Larry",
+    "w": 8
+   },
+   {
+    "a": "Hendricks",
+    "b": "Hooper",
+    "w": 5
+   },
+   {
+    "a": "Hooper",
+    "b": "Middleton",
+    "w": 4
+   },
+   {
+    "a": "Hendricks",
+    "b": "Meadows",
+    "w": 3
+   },
+   {
+    "a": "Quint",
+    "b": "Vaughan",
+    "w": 3
+   },
+   {
+    "a": "Larry",
+    "b": "Quint",
+    "w": 3
+   },
+   {
+    "a": "Harry",
+    "b": "Quint",
+    "w": 3
+   }
+  ],
+  "slices": 10,
+  "method": "The most-named proper nouns in HathiTrust's per-page word counts (can include places). Two are linked when named on the same page 3+ times. Columns are tenths of the book."
+ }
+}

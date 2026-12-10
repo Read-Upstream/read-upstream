@@ -1,0 +1,435 @@
+{
+ "slug": "on-liberty",
+ "source": {
+  "name": "Project Gutenberg",
+  "id": 34901,
+  "title": "On Liberty",
+  "url": "https://www.gutenberg.org/ebooks/34901"
+ },
+ "method": "full-text",
+ "auto": true,
+ "role": "page",
+ "label": null,
+ "words": 47970,
+ "sentences": 1235,
+ "hours_silent": 3.2,
+ "hours_aloud": 5.3,
+ "difficulty": {
+  "fk_grade": 18.1,
+  "words_per_sentence": 38.8,
+  "median_sentence": 34,
+  "long_sentence_share": 0.409,
+  "syllables_per_word": 1.57
+ },
+ "sentence_hist": [
+  0.0121,
+  0.0356,
+  0.0785,
+  0.081,
+  0.1117,
+  0.1239,
+  0.1644,
+  0.1409,
+  0.2518
+ ],
+ "dialogue_share": 0.013,
+ "generated": "2026-12-10",
+ "vocabulary": {
+  "unique_words": 5313,
+  "ttr_1000": 0.415,
+  "rare_share": 0.0275,
+  "distinctive": [
+   {
+    "w": "despotism",
+    "n": 12
+   },
+   {
+    "w": "infallibility",
+    "n": 11
+   },
+   {
+    "w": "salutary",
+    "n": 8
+   },
+   {
+    "w": "toleration",
+    "n": 9
+   },
+   {
+    "w": "individuality",
+    "n": 31
+   },
+   {
+    "w": "inclinations",
+    "n": 9
+   },
+   {
+    "w": "doctrines",
+    "n": 28
+   },
+   {
+    "w": "profess",
+    "n": 8
+   },
+   {
+    "w": "mankind",
+    "n": 67
+   },
+   {
+    "w": "impulses",
+    "n": 14
+   },
+   {
+    "w": "faculties",
+    "n": 16
+   },
+   {
+    "w": "indispensable",
+    "n": 13
+   },
+   {
+    "w": "justifiable",
+    "n": 8
+   },
+   {
+    "w": "originality",
+    "n": 10
+   },
+   {
+    "w": "evils",
+    "n": 10
+   },
+   {
+    "w": "truths",
+    "n": 21
+   },
+   {
+    "w": "chiefly",
+    "n": 11
+   },
+   {
+    "w": "incur",
+    "n": 8
+   },
+   {
+    "w": "opinions",
+    "n": 101
+   },
+   {
+    "w": "liberty",
+    "n": 85
+   },
+   {
+    "w": "intellect",
+    "n": 12
+   },
+   {
+    "w": "doctrine",
+    "n": 37
+   },
+   {
+    "w": "civilisation",
+    "n": 9
+   },
+   {
+    "w": "tyranny",
+    "n": 12
+   }
+  ],
+  "words_to_know": [
+   {
+    "w": "individuality",
+    "n": 31
+   },
+   {
+    "w": "doctrines",
+    "n": 28
+   },
+   {
+    "w": "impulses",
+    "n": 14
+   },
+   {
+    "w": "despotism",
+    "n": 12
+   },
+   {
+    "w": "infallibility",
+    "n": 11
+   },
+   {
+    "w": "toleration",
+    "n": 9
+   },
+   {
+    "w": "inclinations",
+    "n": 9
+   },
+   {
+    "w": "salutary",
+    "n": 8
+   },
+   {
+    "w": "profess",
+    "n": 8
+   },
+   {
+    "w": "justifiable",
+    "n": 8
+   },
+   {
+    "w": "sects",
+    "n": 7
+   },
+   {
+    "w": "maxims",
+    "n": 7
+   },
+   {
+    "w": "justly",
+    "n": 7
+   },
+   {
+    "w": "injurious",
+    "n": 7
+   },
+   {
+    "w": "heretics",
+    "n": 7
+   },
+   {
+    "w": "restraints",
+    "n": 6
+   },
+   {
+    "w": "pernicious",
+    "n": 6
+   },
+   {
+    "w": "infallible",
+    "n": 6
+   },
+   {
+    "w": "hitherto",
+    "n": 6
+   },
+   {
+    "w": "compel",
+    "n": 6
+   },
+   {
+    "w": "civilised",
+    "n": 6
+   },
+   {
+    "w": "amenable",
+    "n": 6
+   },
+   {
+    "w": "abstinence",
+    "n": 6
+   },
+   {
+    "w": "tacit",
+    "n": 5
+   },
+   {
+    "w": "spontaneity",
+    "n": 5
+   },
+   {
+    "w": "silencing",
+    "n": 5
+   },
+   {
+    "w": "rightfully",
+    "n": 5
+   },
+   {
+    "w": "professed",
+    "n": 5
+   },
+   {
+    "w": "pecuniary",
+    "n": 5
+   },
+   {
+    "w": "noxious",
+    "n": 5
+   }
+  ]
+ },
+ "chapters": [
+  {
+   "n": 1,
+   "label": "CHAPTER I.",
+   "title": null,
+   "words": 5624,
+   "aloud_min": 37,
+   "silent_min": 22
+  },
+  {
+   "n": 2,
+   "label": "CHAPTER II.",
+   "title": null,
+   "words": 16743,
+   "aloud_min": 112,
+   "silent_min": 67
+  },
+  {
+   "n": 3,
+   "label": "CHAPTER III.",
+   "title": null,
+   "words": 8176,
+   "aloud_min": 55,
+   "silent_min": 33
+  },
+  {
+   "n": 4,
+   "label": "CHAPTER IV.",
+   "title": null,
+   "words": 8048,
+   "aloud_min": 54,
+   "silent_min": 32
+  },
+  {
+   "n": 5,
+   "label": "CHAPTER V.",
+   "title": null,
+   "words": 9379,
+   "aloud_min": 63,
+   "silent_min": 38
+  }
+ ],
+ "first_line": "The subject of this Essay is not the so-called Liberty of the Will, so unfortunately opposed to the misnamed doctrine of Philosophical Necessity; but Civil, or Social Liberty: the nature and limits of the power which can be legitimately exercised by society over the individual.",
+ "arc": {
+  "points": [
+   -0.145,
+   -0.003,
+   0.127,
+   0.267,
+   0.367,
+   0.524,
+   0.592,
+   0.629,
+   0.725,
+   0.826,
+   0.752,
+   0.56,
+   0.31,
+   0.109,
+   -0.034,
+   -0.191,
+   -0.363,
+   -0.601,
+   -0.859,
+   -0.972,
+   -0.982,
+   -0.977,
+   -1.007,
+   -1.049,
+   -1.007,
+   -0.877,
+   -0.718,
+   -0.574,
+   -0.514,
+   -0.388,
+   -0.186,
+   0.014,
+   0.192,
+   0.376,
+   0.463,
+   0.503,
+   0.515,
+   0.544,
+   0.491,
+   0.326,
+   0.172,
+   0.041,
+   -0.112,
+   -0.203,
+   -0.239,
+   -0.184,
+   -0.02,
+   0.149,
+   0.346,
+   0.523,
+   0.677,
+   0.818,
+   0.981,
+   1.161,
+   1.298,
+   1.293,
+   1.278,
+   1.272,
+   1.218,
+   1.149,
+   0.998,
+   0.739,
+   0.374,
+   -0.07,
+   -0.489,
+   -0.945,
+   -1.407,
+   -1.802,
+   -2.152,
+   -2.319,
+   -2.389,
+   -2.347,
+   -2.197,
+   -1.957,
+   -1.691,
+   -1.477,
+   -1.283,
+   -1.076,
+   -1.03,
+   -0.955,
+   -0.903,
+   -0.78,
+   -0.701,
+   -0.535,
+   -0.223,
+   0.108,
+   0.406,
+   0.799,
+   1.086,
+   1.336,
+   1.461,
+   1.526,
+   1.535,
+   1.467,
+   1.41,
+   1.361,
+   1.265,
+   1.206,
+   1.153,
+   1.119
+  ],
+  "chapter_marks": [
+   0.0,
+   11.72,
+   46.63,
+   63.67,
+   80.45
+  ],
+  "method": "VADER sentence sentiment, 100 equal slices, smoothed, z-scored"
+ },
+ "cast": {
+  "nodes": [
+   {
+    "id": "Christianity",
+    "mentions": 20,
+    "first_chapter": 2,
+    "by_chapter": [
+     0,
+     18,
+     1,
+     0,
+     1
+    ]
+   }
+  ],
+  "edges": [],
+  "method": "Name mentions; two characters are linked when named in the same paragraph (2+ times). Names found automatically: the most-named capitalised words, which can include places."
+ }
+}

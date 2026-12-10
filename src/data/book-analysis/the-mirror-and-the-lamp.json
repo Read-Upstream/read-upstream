@@ -1,0 +1,901 @@
+{
+ "slug": "the-mirror-and-the-lamp",
+ "source": {
+  "name": "HathiTrust",
+  "id": "uc1.32106015348516",
+  "title": "The mirror and the lamp: romantic theory and the critical tradition",
+  "url": "https://babel.hathitrust.org/cgi/pt?id=uc1.32106015348516",
+  "edition": "1953"
+ },
+ "method": "word-counts",
+ "auto": true,
+ "role": "page",
+ "label": null,
+ "words": 171418,
+ "sentences": 8015,
+ "pages": 422,
+ "hours_silent": 11.4,
+ "hours_aloud": 19.0,
+ "difficulty": {
+  "fk_grade": 12.3,
+  "words_per_sentence": 21.4,
+  "median_sentence": null,
+  "long_sentence_share": null,
+  "syllables_per_word": 1.66
+ },
+ "dialogue_share": null,
+ "generated": "2026-12-10",
+ "vocabulary": {
+  "unique_words": 12651,
+  "ttr_1000": 0.446,
+  "rare_share": 0.0551,
+  "distinctive": [
+   {
+    "w": "poesis",
+    "n": 14
+   },
+   {
+    "w": "flere",
+    "n": 9
+   },
+   {
+    "w": "contraries",
+    "n": 10
+   },
+   {
+    "w": "pictura",
+    "n": 9
+   },
+   {
+    "w": "mimetic",
+    "n": 37
+   },
+   {
+    "w": "sublimity",
+    "n": 19
+   },
+   {
+    "w": "passim",
+    "n": 19
+   },
+   {
+    "w": "poetical",
+    "n": 58
+   },
+   {
+    "w": "atomism",
+    "n": 8
+   },
+   {
+    "w": "imitative",
+    "n": 16
+   },
+   {
+    "w": "vrai",
+    "n": 8
+   },
+   {
+    "w": "inmost",
+    "n": 10
+   },
+   {
+    "w": "particularity",
+    "n": 17
+   },
+   {
+    "w": "analogical",
+    "n": 9
+   },
+   {
+    "w": "primitivism",
+    "n": 10
+   },
+   {
+    "w": "mimesis",
+    "n": 9
+   },
+   {
+    "w": "poetic",
+    "n": 374
+   },
+   {
+    "w": "imitation",
+    "n": 182
+   },
+   {
+    "w": "quoi",
+    "n": 11
+   },
+   {
+    "w": "poetry",
+    "n": 1477
+   },
+   {
+    "w": "eighteenth",
+    "n": 163
+   },
+   {
+    "w": "diction",
+    "n": 27
+   },
+   {
+    "w": "chimeras",
+    "n": 8
+   },
+   {
+    "w": "odes",
+    "n": 15
+   }
+  ],
+  "words_to_know": [
+   {
+    "w": "metaphors",
+    "n": 60
+   },
+   {
+    "w": "poetical",
+    "n": 58
+   },
+   {
+    "w": "figurative",
+    "n": 40
+   },
+   {
+    "w": "analogue",
+    "n": 40
+   },
+   {
+    "w": "mimetic",
+    "n": 37
+   },
+   {
+    "w": "imitate",
+    "n": 36
+   },
+   {
+    "w": "diction",
+    "n": 27
+   },
+   {
+    "w": "personification",
+    "n": 26
+   },
+   {
+    "w": "doctrines",
+    "n": 26
+   },
+   {
+    "w": "antithesis",
+    "n": 26
+   },
+   {
+    "w": "metaphysical",
+    "n": 23
+   },
+   {
+    "w": "spontaneity",
+    "n": 21
+   },
+   {
+    "w": "sensibility",
+    "n": 21
+   },
+   {
+    "w": "speculations",
+    "n": 20
+   },
+   {
+    "w": "emotive",
+    "n": 20
+   },
+   {
+    "w": "associative",
+    "n": 20
+   },
+   {
+    "w": "utterance",
+    "n": 19
+   },
+   {
+    "w": "uniformity",
+    "n": 18
+   },
+   {
+    "w": "sonnets",
+    "n": 18
+   },
+   {
+    "w": "imitates",
+    "n": 18
+   },
+   {
+    "w": "particularity",
+    "n": 17
+   },
+   {
+    "w": "recourse",
+    "n": 16
+   },
+   {
+    "w": "imitative",
+    "n": 16
+   },
+   {
+    "w": "imitated",
+    "n": 16
+   },
+   {
+    "w": "fictions",
+    "n": 16
+   },
+   {
+    "w": "artful",
+    "n": 16
+   },
+   {
+    "w": "subjectivity",
+    "n": 15
+   },
+   {
+    "w": "instinctive",
+    "n": 15
+   },
+   {
+    "w": "inanimate",
+    "n": 15
+   },
+   {
+    "w": "fable",
+    "n": 15
+   }
+  ]
+ },
+ "arc": {
+  "points": [
+   -0.892,
+   -0.853,
+   -0.76,
+   -0.63,
+   -0.515,
+   -0.369,
+   -0.228,
+   -0.036,
+   0.291,
+   0.541,
+   0.802,
+   1.005,
+   1.135,
+   1.246,
+   1.35,
+   1.414,
+   1.403,
+   1.284,
+   1.186,
+   1.029,
+   0.849,
+   0.661,
+   0.496,
+   0.338,
+   0.194,
+   0.101,
+   0.033,
+   -0.031,
+   -0.074,
+   -0.085,
+   -0.081,
+   -0.143,
+   -0.229,
+   -0.309,
+   -0.472,
+   -0.627,
+   -0.779,
+   -0.917,
+   -1.024,
+   -1.055,
+   -0.975,
+   -0.806,
+   -0.585,
+   -0.271,
+   0.053,
+   0.364,
+   0.693,
+   0.988,
+   1.187,
+   1.275,
+   1.272,
+   1.176,
+   1.068,
+   0.938,
+   0.818,
+   0.688,
+   0.569,
+   0.503,
+   0.501,
+   0.523,
+   0.62,
+   0.71,
+   0.799,
+   0.877,
+   0.98,
+   1.025,
+   1.032,
+   1.019,
+   1.0,
+   0.899,
+   0.79,
+   0.72,
+   0.669,
+   0.548,
+   0.503,
+   0.489,
+   0.434,
+   0.339,
+   0.297,
+   0.151,
+   -0.14,
+   -0.462,
+   -0.743,
+   -1.078,
+   -1.504,
+   -1.874,
+   -2.131,
+   -2.347,
+   -2.423,
+   -2.339,
+   -2.197,
+   -2.072,
+   -1.932,
+   -1.658,
+   -1.367,
+   -1.163,
+   -1.04,
+   -0.939,
+   -0.873,
+   -0.846
+  ],
+  "chapter_marks": [],
+  "method": "VADER word sentiment on each page's word counts (no text), 100 equal slices, smoothed, z-scored"
+ },
+ "cast": {
+  "nodes": [
+   {
+    "id": "Coleridge",
+    "mentions": 461,
+    "first_chapter": 1,
+    "by_chapter": [
+     10,
+     33,
+     44,
+     41,
+     99,
+     40,
+     23,
+     33,
+     61,
+     77
+    ]
+   },
+   {
+    "id": "Wordsworth",
+    "mentions": 396,
+    "first_chapter": 1,
+    "by_chapter": [
+     16,
+     36,
+     113,
+     34,
+     21,
+     3,
+     3,
+     42,
+     76,
+     52
+    ]
+   },
+   {
+    "id": "Shakespeare",
+    "mentions": 252,
+    "first_chapter": 1,
+    "by_chapter": [
+     17,
+     5,
+     4,
+     6,
+     15,
+     39,
+     80,
+     10,
+     20,
+     56
+    ]
+   },
+   {
+    "id": "London",
+    "mentions": 192,
+    "first_chapter": 1,
+    "by_chapter": [
+     1,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     85,
+     106
+    ]
+   },
+   {
+    "id": "John",
+    "mentions": 159,
+    "first_chapter": 1,
+    "by_chapter": [
+     6,
+     10,
+     10,
+     7,
+     3,
+     0,
+     13,
+     13,
+     31,
+     66
+    ]
+   },
+   {
+    "id": "Johnson",
+    "mentions": 146,
+    "first_chapter": 1,
+    "by_chapter": [
+     28,
+     14,
+     17,
+     9,
+     2,
+     18,
+     4,
+     1,
+     32,
+     21
+    ]
+   },
+   {
+    "id": "Shelley",
+    "mentions": 136,
+    "first_chapter": 1,
+    "by_chapter": [
+     5,
+     9,
+     3,
+     28,
+     7,
+     4,
+     8,
+     6,
+     45,
+     21
+    ]
+   },
+   {
+    "id": "Milton",
+    "mentions": 116,
+    "first_chapter": 1,
+    "by_chapter": [
+     1,
+     1,
+     2,
+     6,
+     5,
+     3,
+     69,
+     5,
+     9,
+     15
+    ]
+   },
+   {
+    "id": "Mill",
+    "mentions": 116,
+    "first_chapter": 1,
+    "by_chapter": [
+     16,
+     5,
+     7,
+     7,
+     7,
+     0,
+     1,
+     14,
+     35,
+     24
+    ]
+   },
+   {
+    "id": "Aristotle",
+    "mentions": 114,
+    "first_chapter": 1,
+    "by_chapter": [
+     34,
+     12,
+     13,
+     7,
+     9,
+     2,
+     4,
+     4,
+     15,
+     14
+    ]
+   },
+   {
+    "id": "Keble",
+    "mentions": 109,
+    "first_chapter": 1,
+    "by_chapter": [
+     2,
+     6,
+     3,
+     33,
+     0,
+     0,
+     39,
+     2,
+     10,
+     14
+    ]
+   },
+   {
+    "id": "William",
+    "mentions": 82,
+    "first_chapter": 1,
+    "by_chapter": [
+     1,
+     0,
+     8,
+     5,
+     1,
+     2,
+     3,
+     4,
+     18,
+     40
+    ]
+   }
+  ],
+  "edges": [
+   {
+    "a": "Coleridge",
+    "b": "Wordsworth",
+    "w": 78
+   },
+   {
+    "a": "Coleridge",
+    "b": "Shakespeare",
+    "w": 46
+   },
+   {
+    "a": "Coleridge",
+    "b": "John",
+    "w": 45
+   },
+   {
+    "a": "John",
+    "b": "Wordsworth",
+    "w": 44
+   },
+   {
+    "a": "Shelley",
+    "b": "Wordsworth",
+    "w": 38
+   },
+   {
+    "a": "John",
+    "b": "Mill",
+    "w": 37
+   },
+   {
+    "a": "Coleridge",
+    "b": "Shelley",
+    "w": 36
+   },
+   {
+    "a": "John",
+    "b": "London",
+    "w": 36
+   },
+   {
+    "a": "John",
+    "b": "Shakespeare",
+    "w": 32
+   },
+   {
+    "a": "Coleridge",
+    "b": "London",
+    "w": 31
+   },
+   {
+    "a": "Shakespeare",
+    "b": "Wordsworth",
+    "w": 29
+   },
+   {
+    "a": "Milton",
+    "b": "Shakespeare",
+    "w": 29
+   },
+   {
+    "a": "Mill",
+    "b": "Wordsworth",
+    "w": 29
+   },
+   {
+    "a": "William",
+    "b": "Wordsworth",
+    "w": 29
+   },
+   {
+    "a": "John",
+    "b": "William",
+    "w": 29
+   },
+   {
+    "a": "Coleridge",
+    "b": "William",
+    "w": 29
+   },
+   {
+    "a": "Aristotle",
+    "b": "John",
+    "w": 28
+   },
+   {
+    "a": "Coleridge",
+    "b": "Mill",
+    "w": 27
+   },
+   {
+    "a": "John",
+    "b": "Keble",
+    "w": 26
+   },
+   {
+    "a": "Johnson",
+    "b": "Shakespeare",
+    "w": 26
+   },
+   {
+    "a": "Coleridge",
+    "b": "Milton",
+    "w": 23
+   },
+   {
+    "a": "John",
+    "b": "Shelley",
+    "w": 23
+   },
+   {
+    "a": "London",
+    "b": "William",
+    "w": 23
+   },
+   {
+    "a": "John",
+    "b": "Milton",
+    "w": 22
+   },
+   {
+    "a": "Johnson",
+    "b": "Wordsworth",
+    "w": 22
+   },
+   {
+    "a": "Shakespeare",
+    "b": "William",
+    "w": 22
+   },
+   {
+    "a": "Aristotle",
+    "b": "Wordsworth",
+    "w": 21
+   },
+   {
+    "a": "London",
+    "b": "Wordsworth",
+    "w": 21
+   },
+   {
+    "a": "Aristotle",
+    "b": "Coleridge",
+    "w": 20
+   },
+   {
+    "a": "John",
+    "b": "Johnson",
+    "w": 20
+   },
+   {
+    "a": "Shelley",
+    "b": "William",
+    "w": 20
+   },
+   {
+    "a": "London",
+    "b": "Shakespeare",
+    "w": 20
+   },
+   {
+    "a": "Keble",
+    "b": "Wordsworth",
+    "w": 19
+   },
+   {
+    "a": "Johnson",
+    "b": "London",
+    "w": 19
+   },
+   {
+    "a": "Coleridge",
+    "b": "Johnson",
+    "w": 18
+   },
+   {
+    "a": "Shakespeare",
+    "b": "Shelley",
+    "w": 18
+   },
+   {
+    "a": "Milton",
+    "b": "Wordsworth",
+    "w": 17
+   },
+   {
+    "a": "London",
+    "b": "Shelley",
+    "w": 17
+   },
+   {
+    "a": "Keble",
+    "b": "Shakespeare",
+    "w": 16
+   },
+   {
+    "a": "Mill",
+    "b": "Shelley",
+    "w": 15
+   },
+   {
+    "a": "Milton",
+    "b": "William",
+    "w": 15
+   },
+   {
+    "a": "Aristotle",
+    "b": "London",
+    "w": 15
+   },
+   {
+    "a": "Milton",
+    "b": "Shelley",
+    "w": 14
+   },
+   {
+    "a": "Mill",
+    "b": "Shakespeare",
+    "w": 14
+   },
+   {
+    "a": "Coleridge",
+    "b": "Keble",
+    "w": 13
+   },
+   {
+    "a": "Aristotle",
+    "b": "Johnson",
+    "w": 13
+   },
+   {
+    "a": "Aristotle",
+    "b": "William",
+    "w": 13
+   },
+   {
+    "a": "Aristotle",
+    "b": "Shakespeare",
+    "w": 12
+   },
+   {
+    "a": "Johnson",
+    "b": "Shelley",
+    "w": 11
+   },
+   {
+    "a": "Keble",
+    "b": "Mill",
+    "w": 11
+   },
+   {
+    "a": "Mill",
+    "b": "William",
+    "w": 11
+   },
+   {
+    "a": "Johnson",
+    "b": "William",
+    "w": 11
+   },
+   {
+    "a": "London",
+    "b": "Mill",
+    "w": 11
+   },
+   {
+    "a": "London",
+    "b": "Milton",
+    "w": 11
+   },
+   {
+    "a": "Keble",
+    "b": "Shelley",
+    "w": 10
+   },
+   {
+    "a": "Aristotle",
+    "b": "Mill",
+    "w": 10
+   },
+   {
+    "a": "Johnson",
+    "b": "Milton",
+    "w": 10
+   },
+   {
+    "a": "Keble",
+    "b": "Milton",
+    "w": 9
+   },
+   {
+    "a": "Aristotle",
+    "b": "Shelley",
+    "w": 9
+   },
+   {
+    "a": "Keble",
+    "b": "London",
+    "w": 9
+   },
+   {
+    "a": "Johnson",
+    "b": "Mill",
+    "w": 8
+   },
+   {
+    "a": "Johnson",
+    "b": "Keble",
+    "w": 7
+   },
+   {
+    "a": "Aristotle",
+    "b": "Keble",
+    "w": 7
+   },
+   {
+    "a": "Aristotle",
+    "b": "Milton",
+    "w": 7
+   },
+   {
+    "a": "Keble",
+    "b": "William",
+    "w": 7
+   },
+   {
+    "a": "Mill",
+    "b": "Milton",
+    "w": 6
+   }
+  ],
+  "slices": 10,
+  "method": "The most-named proper nouns in HathiTrust's per-page word counts (can include places). Two are linked when named on the same page 3+ times. Columns are tenths of the book."
+ }
+}

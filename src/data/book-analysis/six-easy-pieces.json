@@ -1,0 +1,445 @@
+{
+ "slug": "six-easy-pieces",
+ "source": {
+  "name": "HathiTrust",
+  "id": "mdp.39015034522352",
+  "title": "Six easy pieces : essentials of physics, explained by its most brilliant teacher /",
+  "url": "https://babel.hathitrust.org/cgi/pt?id=mdp.39015034522352",
+  "edition": "1995"
+ },
+ "method": "word-counts",
+ "auto": true,
+ "role": "page",
+ "label": null,
+ "words": 50866,
+ "sentences": 2551,
+ "pages": 174,
+ "hours_silent": 3.4,
+ "hours_aloud": 5.7,
+ "difficulty": {
+  "fk_grade": 9.9,
+  "words_per_sentence": 19.9,
+  "median_sentence": null,
+  "long_sentence_share": null,
+  "syllables_per_word": 1.5
+ },
+ "dialogue_share": null,
+ "generated": "2026-12-10",
+ "vocabulary": {
+  "unique_words": 4353,
+  "ttr_1000": 0.356,
+  "rare_share": 0.0223,
+  "distinctive": [
+   {
+    "w": "baryons",
+    "n": 15
+   },
+   {
+    "w": "gravitation",
+    "n": 67
+   },
+   {
+    "w": "mesons",
+    "n": 12
+   },
+   {
+    "w": "leptons",
+    "n": 8
+   },
+   {
+    "w": "electrodynamics",
+    "n": 16
+   },
+   {
+    "w": "meson",
+    "n": 10
+   },
+   {
+    "w": "jiggling",
+    "n": 17
+   },
+   {
+    "w": "xxvi",
+    "n": 12
+   },
+   {
+    "w": "backstop",
+    "n": 18
+   },
+   {
+    "w": "ellipse",
+    "n": 15
+   },
+   {
+    "w": "atoms",
+    "n": 143
+   },
+   {
+    "w": "electrons",
+    "n": 91
+   },
+   {
+    "w": "inversely",
+    "n": 14
+   },
+   {
+    "w": "repulsion",
+    "n": 8
+   },
+   {
+    "w": "deduce",
+    "n": 16
+   },
+   {
+    "w": "electron",
+    "n": 88
+   },
+   {
+    "w": "protons",
+    "n": 14
+   },
+   {
+    "w": "reversible",
+    "n": 26
+   },
+   {
+    "w": "neutrons",
+    "n": 12
+   },
+   {
+    "w": "lumps",
+    "n": 18
+   },
+   {
+    "w": "nuclei",
+    "n": 16
+   },
+   {
+    "w": "photons",
+    "n": 15
+   },
+   {
+    "w": "gravitational",
+    "n": 29
+   },
+   {
+    "w": "detector",
+    "n": 47
+   }
+  ],
+  "words_to_know": [
+   {
+    "w": "gravitation",
+    "n": 67
+   },
+   {
+    "w": "lumps",
+    "n": 18
+   },
+   {
+    "w": "backstop",
+    "n": 18
+   },
+   {
+    "w": "jiggling",
+    "n": 17
+   },
+   {
+    "w": "nuclei",
+    "n": 16
+   },
+   {
+    "w": "electrodynamics",
+    "n": 16
+   },
+   {
+    "w": "deduce",
+    "n": 16
+   },
+   {
+    "w": "photons",
+    "n": 15
+   },
+   {
+    "w": "ellipse",
+    "n": 15
+   },
+   {
+    "w": "protons",
+    "n": 14
+   },
+   {
+    "w": "inversely",
+    "n": 14
+   },
+   {
+    "w": "neutrons",
+    "n": 12
+   },
+   {
+    "w": "mesons",
+    "n": 12
+   },
+   {
+    "w": "meson",
+    "n": 10
+   },
+   {
+    "w": "magnetism",
+    "n": 9
+   },
+   {
+    "w": "repulsion",
+    "n": 8
+   },
+   {
+    "w": "inertia",
+    "n": 8
+   },
+   {
+    "w": "jiggle",
+    "n": 7
+   },
+   {
+    "w": "inorganic",
+    "n": 7
+   },
+   {
+    "w": "electrically",
+    "n": 7
+   },
+   {
+    "w": "dissolving",
+    "n": 7
+   },
+   {
+    "w": "amplitude",
+    "n": 7
+   },
+   {
+    "w": "strangeness",
+    "n": 6
+   },
+   {
+    "w": "probabilities",
+    "n": 6
+   },
+   {
+    "w": "monoxide",
+    "n": 6
+   },
+   {
+    "w": "magnified",
+    "n": 6
+   },
+   {
+    "w": "isotopes",
+    "n": 6
+   },
+   {
+    "w": "blobs",
+    "n": 6
+   },
+   {
+    "w": "behaves",
+    "n": 6
+   },
+   {
+    "w": "violets",
+    "n": 5
+   }
+  ]
+ },
+ "arc": {
+  "points": [
+   0.737,
+   0.707,
+   0.743,
+   0.816,
+   0.919,
+   1.035,
+   1.139,
+   1.213,
+   1.195,
+   1.162,
+   1.161,
+   1.084,
+   0.914,
+   0.655,
+   0.402,
+   0.202,
+   0.067,
+   -0.009,
+   -0.036,
+   0.005,
+   0.1,
+   0.275,
+   0.496,
+   0.75,
+   0.897,
+   0.958,
+   0.943,
+   0.787,
+   0.524,
+   0.242,
+   -0.074,
+   -0.405,
+   -0.747,
+   -1.025,
+   -1.246,
+   -1.337,
+   -1.258,
+   -1.095,
+   -0.918,
+   -0.676,
+   -0.411,
+   -0.126,
+   0.245,
+   0.649,
+   0.967,
+   1.19,
+   1.411,
+   1.531,
+   1.556,
+   1.529,
+   1.44,
+   1.186,
+   0.843,
+   0.504,
+   0.227,
+   -0.086,
+   -0.283,
+   -0.425,
+   -0.475,
+   -0.507,
+   -0.367,
+   -0.162,
+   0.082,
+   0.277,
+   0.394,
+   0.464,
+   0.454,
+   0.381,
+   0.359,
+   0.228,
+   0.084,
+   -0.067,
+   -0.179,
+   -0.105,
+   -0.004,
+   0.188,
+   0.358,
+   0.476,
+   0.557,
+   0.578,
+   0.557,
+   0.489,
+   0.279,
+   -0.002,
+   -0.372,
+   -0.721,
+   -1.097,
+   -1.414,
+   -1.695,
+   -1.923,
+   -2.146,
+   -2.278,
+   -2.322,
+   -2.258,
+   -2.148,
+   -2.018,
+   -1.96,
+   -1.859,
+   -1.766,
+   -1.607
+  ],
+  "chapter_marks": [],
+  "method": "VADER word sentiment on each page's word counts (no text), 100 equal slices, smoothed, z-scored"
+ },
+ "cast": {
+  "nodes": [
+   {
+    "id": "Feynman",
+    "mentions": 110,
+    "first_chapter": 1,
+    "by_chapter": [
+     85,
+     8,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     17
+    ]
+   },
+   {
+    "id": "Richard",
+    "mentions": 17,
+    "first_chapter": 1,
+    "by_chapter": [
+     9,
+     1,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     7
+    ]
+   },
+   {
+    "id": "Kepler",
+    "mentions": 17,
+    "first_chapter": 1,
+    "by_chapter": [
+     3,
+     0,
+     0,
+     0,
+     0,
+     0,
+     9,
+     3,
+     0,
+     2
+    ]
+   },
+   {
+    "id": "Jupiter",
+    "mentions": 15,
+    "first_chapter": 6,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     1,
+     0,
+     13,
+     0,
+     1
+    ]
+   }
+  ],
+  "edges": [
+   {
+    "a": "Feynman",
+    "b": "Richard",
+    "w": 10
+   },
+   {
+    "a": "Feynman",
+    "b": "Kepler",
+    "w": 3
+   }
+  ],
+  "slices": 10,
+  "method": "The most-named proper nouns in HathiTrust's per-page word counts (can include places). Two are linked when named on the same page 3+ times. Columns are tenths of the book."
+ }
+}

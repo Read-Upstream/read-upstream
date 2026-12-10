@@ -1,0 +1,778 @@
+{
+ "slug": "forever",
+ "source": {
+  "name": "HathiTrust",
+  "id": "mdp.39015000566847",
+  "title": "Forever... : a novel /",
+  "url": "https://babel.hathitrust.org/cgi/pt?id=mdp.39015000566847",
+  "edition": "1975"
+ },
+ "method": "word-counts",
+ "auto": true,
+ "role": "page",
+ "label": null,
+ "words": 39436,
+ "sentences": 4865,
+ "pages": 217,
+ "hours_silent": 2.6,
+ "hours_aloud": 4.4,
+ "difficulty": {
+  "fk_grade": 2.5,
+  "words_per_sentence": 8.1,
+  "median_sentence": null,
+  "long_sentence_share": null,
+  "syllables_per_word": 1.26
+ },
+ "dialogue_share": null,
+ "generated": "2026-12-10",
+ "vocabulary": {
+  "unique_words": 3405,
+  "ttr_1000": 0.382,
+  "rare_share": 0.0136,
+  "distinctive": [
+   {
+    "w": "whispered",
+    "n": 17
+   },
+   {
+    "w": "kissed",
+    "n": 46
+   },
+   {
+    "w": "nodded",
+    "n": 13
+   },
+   {
+    "w": "leaned",
+    "n": 8
+   },
+   {
+    "w": "goodnight",
+    "n": 13
+   },
+   {
+    "w": "upstairs",
+    "n": 21
+   },
+   {
+    "w": "downstairs",
+    "n": 14
+   },
+   {
+    "w": "skiing",
+    "n": 12
+   },
+   {
+    "w": "sweater",
+    "n": 10
+   },
+   {
+    "w": "counselor",
+    "n": 10
+   },
+   {
+    "w": "rang",
+    "n": 8
+   },
+   {
+    "w": "smiled",
+    "n": 11
+   },
+   {
+    "w": "laughed",
+    "n": 25
+   },
+   {
+    "w": "eighteen",
+    "n": 9
+   },
+   {
+    "w": "shook",
+    "n": 15
+   },
+   {
+    "w": "kissing",
+    "n": 10
+   },
+   {
+    "w": "towel",
+    "n": 9
+   },
+   {
+    "w": "answered",
+    "n": 21
+   },
+   {
+    "w": "cheek",
+    "n": 9
+   },
+   {
+    "w": "graduation",
+    "n": 11
+   },
+   {
+    "w": "jeans",
+    "n": 11
+   },
+   {
+    "w": "tennis",
+    "n": 18
+   },
+   {
+    "w": "bathroom",
+    "n": 25
+   },
+   {
+    "w": "waited",
+    "n": 11
+   }
+  ],
+  "words_to_know": [
+   {
+    "w": "underpants",
+    "n": 6
+   },
+   {
+    "w": "nightgown",
+    "n": 6
+   },
+   {
+    "w": "unbuttoned",
+    "n": 5
+   },
+   {
+    "w": "backgammon",
+    "n": 5
+   },
+   {
+    "w": "sniffing",
+    "n": 4
+   },
+   {
+    "w": "raisins",
+    "n": 4
+   },
+   {
+    "w": "napkin",
+    "n": 4
+   },
+   {
+    "w": "campers",
+    "n": 4
+   },
+   {
+    "w": "sighed",
+    "n": 3
+   },
+   {
+    "w": "quilt",
+    "n": 3
+   },
+   {
+    "w": "pocketbook",
+    "n": 3
+   },
+   {
+    "w": "pajama",
+    "n": 3
+   },
+   {
+    "w": "insides",
+    "n": 3
+   },
+   {
+    "w": "hotdogs",
+    "n": 3
+   },
+   {
+    "w": "hotdog",
+    "n": 3
+   },
+   {
+    "w": "hamburgers",
+    "n": 3
+   },
+   {
+    "w": "groaned",
+    "n": 3
+   },
+   {
+    "w": "gonorrhea",
+    "n": 3
+   },
+   {
+    "w": "geriatrics",
+    "n": 3
+   },
+   {
+    "w": "flushed",
+    "n": 3
+   },
+   {
+    "w": "deodorant",
+    "n": 3
+   },
+   {
+    "w": "daisies",
+    "n": 3
+   },
+   {
+    "w": "chairlift",
+    "n": 3
+   }
+  ]
+ },
+ "arc": {
+  "points": [
+   1.287,
+   1.316,
+   1.363,
+   1.362,
+   1.393,
+   1.41,
+   1.412,
+   1.352,
+   1.249,
+   1.098,
+   0.967,
+   0.838,
+   0.682,
+   0.459,
+   0.408,
+   0.343,
+   0.261,
+   0.265,
+   0.247,
+   0.261,
+   0.254,
+   0.334,
+   0.493,
+   0.502,
+   0.491,
+   0.506,
+   0.444,
+   0.379,
+   0.295,
+   0.245,
+   0.202,
+   0.08,
+   0.026,
+   0.03,
+   0.031,
+   0.038,
+   0.138,
+   0.179,
+   0.154,
+   0.091,
+   0.082,
+   0.009,
+   -0.09,
+   -0.179,
+   -0.233,
+   -0.372,
+   -0.389,
+   -0.392,
+   -0.421,
+   -0.452,
+   -0.37,
+   -0.232,
+   -0.111,
+   0.009,
+   0.154,
+   0.207,
+   0.258,
+   0.406,
+   0.529,
+   0.573,
+   0.503,
+   0.501,
+   0.486,
+   0.455,
+   0.43,
+   0.441,
+   0.341,
+   0.153,
+   -0.044,
+   -0.185,
+   -0.461,
+   -0.706,
+   -0.886,
+   -0.953,
+   -0.989,
+   -0.919,
+   -0.722,
+   -0.497,
+   -0.221,
+   0.193,
+   0.535,
+   0.842,
+   1.0,
+   1.051,
+   0.943,
+   0.809,
+   0.643,
+   0.298,
+   -0.108,
+   -0.535,
+   -1.082,
+   -1.519,
+   -1.912,
+   -2.198,
+   -2.49,
+   -2.797,
+   -2.918,
+   -3.066,
+   -3.171,
+   -3.117
+  ],
+  "chapter_marks": [],
+  "method": "VADER word sentiment on each page's word counts (no text), 100 equal slices, smoothed, z-scored"
+ },
+ "cast": {
+  "nodes": [
+   {
+    "id": "Michael",
+    "mentions": 381,
+    "first_chapter": 1,
+    "by_chapter": [
+     39,
+     38,
+     52,
+     66,
+     41,
+     19,
+     35,
+     34,
+     31,
+     26
+    ]
+   },
+   {
+    "id": "Erica",
+    "mentions": 141,
+    "first_chapter": 1,
+    "by_chapter": [
+     20,
+     25,
+     15,
+     0,
+     15,
+     12,
+     3,
+     26,
+     21,
+     4
+    ]
+   },
+   {
+    "id": "Jamie",
+    "mentions": 84,
+    "first_chapter": 1,
+    "by_chapter": [
+     13,
+     14,
+     9,
+     3,
+     3,
+     5,
+     4,
+     13,
+     10,
+     10
+    ]
+   },
+   {
+    "id": "Artie",
+    "mentions": 82,
+    "first_chapter": 2,
+    "by_chapter": [
+     0,
+     17,
+     21,
+     0,
+     12,
+     1,
+     1,
+     22,
+     7,
+     1
+    ]
+   },
+   {
+    "id": "Kath",
+    "mentions": 76,
+    "first_chapter": 2,
+    "by_chapter": [
+     0,
+     4,
+     9,
+     11,
+     9,
+     9,
+     2,
+     8,
+     12,
+     12
+    ]
+   },
+   {
+    "id": "Mom",
+    "mentions": 64,
+    "first_chapter": 1,
+    "by_chapter": [
+     6,
+     2,
+     11,
+     5,
+     9,
+     6,
+     3,
+     13,
+     2,
+     7
+    ]
+   },
+   {
+    "id": "Sharon",
+    "mentions": 44,
+    "first_chapter": 3,
+    "by_chapter": [
+     0,
+     0,
+     13,
+     19,
+     3,
+     0,
+     4,
+     1,
+     4,
+     0
+    ]
+   },
+   {
+    "id": "Grandma",
+    "mentions": 42,
+    "first_chapter": 2,
+    "by_chapter": [
+     0,
+     13,
+     0,
+     0,
+     2,
+     12,
+     3,
+     2,
+     2,
+     8
+    ]
+   },
+   {
+    "id": "Sybil",
+    "mentions": 39,
+    "first_chapter": 1,
+    "by_chapter": [
+     19,
+     0,
+     4,
+     1,
+     0,
+     0,
+     2,
+     2,
+     11,
+     0
+    ]
+   },
+   {
+    "id": "Dad",
+    "mentions": 36,
+    "first_chapter": 1,
+    "by_chapter": [
+     1,
+     2,
+     9,
+     5,
+     3,
+     2,
+     1,
+     9,
+     2,
+     2
+    ]
+   },
+   {
+    "id": "Ike",
+    "mentions": 30,
+    "first_chapter": 3,
+    "by_chapter": [
+     0,
+     0,
+     7,
+     15,
+     2,
+     0,
+     1,
+     0,
+     5,
+     0
+    ]
+   },
+   {
+    "id": "Katherine",
+    "mentions": 27,
+    "first_chapter": 1,
+    "by_chapter": [
+     5,
+     1,
+     2,
+     5,
+     1,
+     5,
+     4,
+     0,
+     3,
+     1
+    ]
+   }
+  ],
+  "edges": [
+   {
+    "a": "Kath",
+    "b": "Michael",
+    "w": 48
+   },
+   {
+    "a": "Erica",
+    "b": "Michael",
+    "w": 47
+   },
+   {
+    "a": "Jamie",
+    "b": "Michael",
+    "w": 39
+   },
+   {
+    "a": "Artie",
+    "b": "Erica",
+    "w": 33
+   },
+   {
+    "a": "Artie",
+    "b": "Michael",
+    "w": 31
+   },
+   {
+    "a": "Michael",
+    "b": "Mom",
+    "w": 23
+   },
+   {
+    "a": "Dad",
+    "b": "Mom",
+    "w": 22
+   },
+   {
+    "a": "Jamie",
+    "b": "Kath",
+    "w": 22
+   },
+   {
+    "a": "Michael",
+    "b": "Sharon",
+    "w": 21
+   },
+   {
+    "a": "Jamie",
+    "b": "Mom",
+    "w": 19
+   },
+   {
+    "a": "Kath",
+    "b": "Mom",
+    "w": 18
+   },
+   {
+    "a": "Dad",
+    "b": "Michael",
+    "w": 17
+   },
+   {
+    "a": "Erica",
+    "b": "Kath",
+    "w": 16
+   },
+   {
+    "a": "Michael",
+    "b": "Sybil",
+    "w": 15
+   },
+   {
+    "a": "Katherine",
+    "b": "Michael",
+    "w": 15
+   },
+   {
+    "a": "Dad",
+    "b": "Jamie",
+    "w": 15
+   },
+   {
+    "a": "Dad",
+    "b": "Kath",
+    "w": 15
+   },
+   {
+    "a": "Ike",
+    "b": "Michael",
+    "w": 15
+   },
+   {
+    "a": "Ike",
+    "b": "Sharon",
+    "w": 15
+   },
+   {
+    "a": "Erica",
+    "b": "Sybil",
+    "w": 14
+   },
+   {
+    "a": "Grandma",
+    "b": "Michael",
+    "w": 12
+   },
+   {
+    "a": "Erica",
+    "b": "Mom",
+    "w": 12
+   },
+   {
+    "a": "Grandma",
+    "b": "Jamie",
+    "w": 11
+   },
+   {
+    "a": "Artie",
+    "b": "Mom",
+    "w": 8
+   },
+   {
+    "a": "Artie",
+    "b": "Kath",
+    "w": 8
+   },
+   {
+    "a": "Grandma",
+    "b": "Kath",
+    "w": 8
+   },
+   {
+    "a": "Erica",
+    "b": "Jamie",
+    "w": 7
+   },
+   {
+    "a": "Dad",
+    "b": "Erica",
+    "w": 7
+   },
+   {
+    "a": "Grandma",
+    "b": "Mom",
+    "w": 7
+   },
+   {
+    "a": "Artie",
+    "b": "Sybil",
+    "w": 7
+   },
+   {
+    "a": "Artie",
+    "b": "Jamie",
+    "w": 5
+   },
+   {
+    "a": "Dad",
+    "b": "Grandma",
+    "w": 5
+   },
+   {
+    "a": "Kath",
+    "b": "Sharon",
+    "w": 5
+   },
+   {
+    "a": "Erica",
+    "b": "Katherine",
+    "w": 4
+   },
+   {
+    "a": "Mom",
+    "b": "Sybil",
+    "w": 4
+   },
+   {
+    "a": "Erica",
+    "b": "Grandma",
+    "w": 4
+   },
+   {
+    "a": "Artie",
+    "b": "Grandma",
+    "w": 4
+   },
+   {
+    "a": "Artie",
+    "b": "Dad",
+    "w": 4
+   },
+   {
+    "a": "Kath",
+    "b": "Katherine",
+    "w": 4
+   },
+   {
+    "a": "Kath",
+    "b": "Sybil",
+    "w": 4
+   },
+   {
+    "a": "Mom",
+    "b": "Sharon",
+    "w": 4
+   },
+   {
+    "a": "Sharon",
+    "b": "Sybil",
+    "w": 4
+   },
+   {
+    "a": "Artie",
+    "b": "Sharon",
+    "w": 4
+   },
+   {
+    "a": "Katherine",
+    "b": "Sybil",
+    "w": 3
+   },
+   {
+    "a": "Dad",
+    "b": "Sharon",
+    "w": 3
+   },
+   {
+    "a": "Katherine",
+    "b": "Sharon",
+    "w": 3
+   },
+   {
+    "a": "Ike",
+    "b": "Katherine",
+    "w": 3
+   }
+  ],
+  "slices": 10,
+  "method": "The most-named proper nouns in HathiTrust's per-page word counts (can include places). Two are linked when named on the same page 3+ times. Columns are tenths of the book."
+ }
+}

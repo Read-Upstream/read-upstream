@@ -1,0 +1,766 @@
+{
+ "slug": "play-it-as-it-lays",
+ "source": {
+  "name": "HathiTrust",
+  "id": "uva.x000422750",
+  "title": "Play it as it lays /",
+  "url": "https://babel.hathitrust.org/cgi/pt?id=uva.x000422750",
+  "edition": "1973"
+ },
+ "method": "word-counts",
+ "auto": true,
+ "role": "page",
+ "label": null,
+ "words": 34274,
+ "sentences": 2882,
+ "pages": 175,
+ "hours_silent": 2.3,
+ "hours_aloud": 3.8,
+ "difficulty": {
+  "fk_grade": 4.7,
+  "words_per_sentence": 11.9,
+  "median_sentence": null,
+  "long_sentence_share": null,
+  "syllables_per_word": 1.33
+ },
+ "dialogue_share": null,
+ "generated": "2026-12-10",
+ "vocabulary": {
+  "unique_words": 4197,
+  "ttr_1000": 0.396,
+  "rare_share": 0.0305,
+  "distinctive": [
+   {
+    "w": "masseur",
+    "n": 8
+   },
+   {
+    "w": "rattlesnake",
+    "n": 8
+   },
+   {
+    "w": "motel",
+    "n": 21
+   },
+   {
+    "w": "shrugged",
+    "n": 11
+   },
+   {
+    "w": "freeway",
+    "n": 15
+   },
+   {
+    "w": "paused",
+    "n": 8
+   },
+   {
+    "w": "whispered",
+    "n": 8
+   },
+   {
+    "w": "stared",
+    "n": 8
+   },
+   {
+    "w": "telephone",
+    "n": 40
+   },
+   {
+    "w": "smiled",
+    "n": 9
+   },
+   {
+    "w": "cigarette",
+    "n": 13
+   },
+   {
+    "w": "desert",
+    "n": 28
+   },
+   {
+    "w": "drove",
+    "n": 19
+   },
+   {
+    "w": "waited",
+    "n": 13
+   },
+   {
+    "w": "seemed",
+    "n": 47
+   },
+   {
+    "w": "cried",
+    "n": 11
+   },
+   {
+    "w": "sheets",
+    "n": 10
+   },
+   {
+    "w": "slept",
+    "n": 10
+   },
+   {
+    "w": "instant",
+    "n": 14
+   },
+   {
+    "w": "walked",
+    "n": 28
+   },
+   {
+    "w": "bare",
+    "n": 9
+   },
+   {
+    "w": "thirty",
+    "n": 14
+   },
+   {
+    "w": "laughed",
+    "n": 10
+   },
+   {
+    "w": "stood",
+    "n": 20
+   }
+  ],
+  "words_to_know": [
+   {
+    "w": "rattlesnake",
+    "n": 8
+   },
+   {
+    "w": "masseur",
+    "n": 8
+   },
+   {
+    "w": "hypnotist",
+    "n": 7
+   },
+   {
+    "w": "bathhouse",
+    "n": 5
+   },
+   {
+    "w": "tightened",
+    "n": 4
+   },
+   {
+    "w": "receptionist",
+    "n": 4
+   },
+   {
+    "w": "lemons",
+    "n": 4
+   },
+   {
+    "w": "hummingbird",
+    "n": 4
+   },
+   {
+    "w": "hairdresser",
+    "n": 4
+   },
+   {
+    "w": "giggled",
+    "n": 4
+   },
+   {
+    "w": "flushed",
+    "n": 4
+   },
+   {
+    "w": "chaise",
+    "n": 4
+   },
+   {
+    "w": "unspeakable",
+    "n": 3
+   },
+   {
+    "w": "tanned",
+    "n": 3
+   },
+   {
+    "w": "straighten",
+    "n": 3
+   },
+   {
+    "w": "smoothed",
+    "n": 3
+   },
+   {
+    "w": "sedation",
+    "n": 3
+   },
+   {
+    "w": "scraped",
+    "n": 3
+   },
+   {
+    "w": "sauna",
+    "n": 3
+   },
+   {
+    "w": "rattan",
+    "n": 3
+   },
+   {
+    "w": "piped",
+    "n": 3
+   },
+   {
+    "w": "paralysed",
+    "n": 3
+   },
+   {
+    "w": "nickels",
+    "n": 3
+   },
+   {
+    "w": "mussels",
+    "n": 3
+   },
+   {
+    "w": "murmured",
+    "n": 3
+   },
+   {
+    "w": "dailies",
+    "n": 3
+   },
+   {
+    "w": "clutched",
+    "n": 3
+   },
+   {
+    "w": "clung",
+    "n": 3
+   },
+   {
+    "w": "cinematographer",
+    "n": 3
+   },
+   {
+    "w": "carelessness",
+    "n": 3
+   }
+  ]
+ },
+ "arc": {
+  "points": [
+   0.179,
+   0.106,
+   0.003,
+   -0.128,
+   -0.322,
+   -0.608,
+   -0.73,
+   -0.653,
+   -0.561,
+   -0.533,
+   -0.539,
+   -0.554,
+   -0.476,
+   -0.262,
+   -0.231,
+   -0.201,
+   -0.297,
+   -0.475,
+   -0.632,
+   -0.582,
+   -0.459,
+   -0.333,
+   -0.194,
+   0.075,
+   0.234,
+   0.383,
+   0.546,
+   0.757,
+   0.712,
+   0.677,
+   0.561,
+   0.353,
+   0.16,
+   0.048,
+   0.098,
+   0.197,
+   0.302,
+   0.506,
+   0.743,
+   0.94,
+   1.056,
+   1.166,
+   1.189,
+   1.138,
+   1.051,
+   0.88,
+   0.834,
+   0.65,
+   0.598,
+   0.782,
+   0.89,
+   0.928,
+   0.848,
+   0.681,
+   0.432,
+   -0.029,
+   -0.371,
+   -0.871,
+   -1.518,
+   -2.127,
+   -2.451,
+   -2.585,
+   -2.502,
+   -2.123,
+   -1.615,
+   -1.215,
+   -0.579,
+   0.076,
+   0.779,
+   1.215,
+   1.375,
+   1.456,
+   1.328,
+   1.19,
+   1.234,
+   1.003,
+   0.78,
+   0.473,
+   0.213,
+   0.152,
+   -0.065,
+   -0.234,
+   -0.501,
+   -0.999,
+   -1.326,
+   -1.579,
+   -1.69,
+   -1.673,
+   -1.653,
+   -1.443,
+   -1.26,
+   -0.868,
+   -0.345,
+   0.233,
+   0.699,
+   1.073,
+   1.281,
+   1.495,
+   1.674,
+   1.956
+  ],
+  "chapter_marks": [],
+  "method": "VADER word sentiment on each page's word counts (no text), 100 equal slices, smoothed, z-scored"
+ },
+ "cast": {
+  "nodes": [
+   {
+    "id": "Maria",
+    "mentions": 416,
+    "first_chapter": 1,
+    "by_chapter": [
+     23,
+     58,
+     38,
+     43,
+     44,
+     49,
+     36,
+     49,
+     48,
+     28
+    ]
+   },
+   {
+    "id": "Carter",
+    "mentions": 193,
+    "first_chapter": 1,
+    "by_chapter": [
+     14,
+     34,
+     26,
+     11,
+     10,
+     22,
+     9,
+     5,
+     40,
+     22
+    ]
+   },
+   {
+    "id": "Helene",
+    "mentions": 146,
+    "first_chapter": 1,
+    "by_chapter": [
+     3,
+     13,
+     23,
+     5,
+     1,
+     28,
+     4,
+     30,
+     15,
+     24
+    ]
+   },
+   {
+    "id": "Kate",
+    "mentions": 48,
+    "first_chapter": 1,
+    "by_chapter": [
+     8,
+     4,
+     8,
+     6,
+     4,
+     5,
+     9,
+     0,
+     0,
+     4
+    ]
+   },
+   {
+    "id": "Freddy",
+    "mentions": 42,
+    "first_chapter": 2,
+    "by_chapter": [
+     0,
+     7,
+     4,
+     0,
+     3,
+     0,
+     4,
+     21,
+     2,
+     1
+    ]
+   },
+   {
+    "id": "Benny",
+    "mentions": 39,
+    "first_chapter": 1,
+    "by_chapter": [
+     9,
+     0,
+     0,
+     1,
+     6,
+     0,
+     15,
+     7,
+     0,
+     1
+    ]
+   },
+   {
+    "id": "York",
+    "mentions": 37,
+    "first_chapter": 1,
+    "by_chapter": [
+     6,
+     4,
+     2,
+     8,
+     5,
+     9,
+     1,
+     1,
+     0,
+     1
+    ]
+   },
+   {
+    "id": "Les",
+    "mentions": 27,
+    "first_chapter": 2,
+    "by_chapter": [
+     0,
+     5,
+     2,
+     8,
+     5,
+     3,
+     1,
+     2,
+     1,
+     0
+    ]
+   },
+   {
+    "id": "Goodwin",
+    "mentions": 25,
+    "first_chapter": 2,
+    "by_chapter": [
+     0,
+     4,
+     2,
+     7,
+     4,
+     3,
+     2,
+     2,
+     1,
+     0
+    ]
+   },
+   {
+    "id": "Kulik",
+    "mentions": 25,
+    "first_chapter": 2,
+    "by_chapter": [
+     0,
+     4,
+     9,
+     0,
+     2,
+     2,
+     8,
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "id": "Larry",
+    "mentions": 24,
+    "first_chapter": 2,
+    "by_chapter": [
+     0,
+     3,
+     9,
+     0,
+     2,
+     2,
+     8,
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "id": "Vegas",
+    "mentions": 22,
+    "first_chapter": 1,
+    "by_chapter": [
+     4,
+     2,
+     0,
+     3,
+     1,
+     0,
+     0,
+     7,
+     2,
+     3
+    ]
+   }
+  ],
+  "edges": [
+   {
+    "a": "Carter",
+    "b": "Maria",
+    "w": 63
+   },
+   {
+    "a": "Helene",
+    "b": "Maria",
+    "w": 41
+   },
+   {
+    "a": "Carter",
+    "b": "Helene",
+    "w": 37
+   },
+   {
+    "a": "Maria",
+    "b": "York",
+    "w": 19
+   },
+   {
+    "a": "Goodwin",
+    "b": "Les",
+    "w": 18
+   },
+   {
+    "a": "Goodwin",
+    "b": "Maria",
+    "w": 16
+   },
+   {
+    "a": "Les",
+    "b": "Maria",
+    "w": 15
+   },
+   {
+    "a": "Carter",
+    "b": "York",
+    "w": 14
+   },
+   {
+    "a": "Freddy",
+    "b": "Maria",
+    "w": 14
+   },
+   {
+    "a": "Kate",
+    "b": "Maria",
+    "w": 13
+   },
+   {
+    "a": "Carter",
+    "b": "Kate",
+    "w": 12
+   },
+   {
+    "a": "Maria",
+    "b": "Vegas",
+    "w": 11
+   },
+   {
+    "a": "Carter",
+    "b": "Freddy",
+    "w": 10
+   },
+   {
+    "a": "Kulik",
+    "b": "Maria",
+    "w": 10
+   },
+   {
+    "a": "Larry",
+    "b": "Maria",
+    "w": 10
+   },
+   {
+    "a": "Kulik",
+    "b": "Larry",
+    "w": 10
+   },
+   {
+    "a": "Benny",
+    "b": "Maria",
+    "w": 8
+   },
+   {
+    "a": "Carter",
+    "b": "Les",
+    "w": 8
+   },
+   {
+    "a": "Carter",
+    "b": "Goodwin",
+    "w": 8
+   },
+   {
+    "a": "Les",
+    "b": "York",
+    "w": 7
+   },
+   {
+    "a": "Goodwin",
+    "b": "York",
+    "w": 7
+   },
+   {
+    "a": "Helene",
+    "b": "York",
+    "w": 6
+   },
+   {
+    "a": "Kate",
+    "b": "Les",
+    "w": 5
+   },
+   {
+    "a": "Carter",
+    "b": "Vegas",
+    "w": 5
+   },
+   {
+    "a": "Helene",
+    "b": "Vegas",
+    "w": 5
+   },
+   {
+    "a": "Benny",
+    "b": "Vegas",
+    "w": 4
+   },
+   {
+    "a": "Goodwin",
+    "b": "Helene",
+    "w": 4
+   },
+   {
+    "a": "Goodwin",
+    "b": "Kate",
+    "w": 4
+   },
+   {
+    "a": "Kulik",
+    "b": "Les",
+    "w": 4
+   },
+   {
+    "a": "Larry",
+    "b": "Les",
+    "w": 4
+   },
+   {
+    "a": "Goodwin",
+    "b": "Kulik",
+    "w": 4
+   },
+   {
+    "a": "Goodwin",
+    "b": "Larry",
+    "w": 4
+   },
+   {
+    "a": "Freddy",
+    "b": "Helene",
+    "w": 4
+   },
+   {
+    "a": "Benny",
+    "b": "Carter",
+    "w": 3
+   },
+   {
+    "a": "Helene",
+    "b": "Les",
+    "w": 3
+   },
+   {
+    "a": "Helene",
+    "b": "Kate",
+    "w": 3
+   },
+   {
+    "a": "Freddy",
+    "b": "York",
+    "w": 3
+   },
+   {
+    "a": "Kate",
+    "b": "York",
+    "w": 3
+   },
+   {
+    "a": "Benny",
+    "b": "Helene",
+    "w": 3
+   }
+  ],
+  "slices": 10,
+  "method": "The most-named proper nouns in HathiTrust's per-page word counts (can include places). Two are linked when named on the same page 3+ times. Columns are tenths of the book."
+ }
+}

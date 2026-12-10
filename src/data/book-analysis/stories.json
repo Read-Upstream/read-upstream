@@ -1,0 +1,661 @@
+{
+ "slug": "stories",
+ "source": {
+  "name": "HathiTrust",
+  "id": "ucbk.ark:/28722/h25q4s08t",
+  "title": "Stories /",
+  "url": "https://babel.hathitrust.org/cgi/pt?id=ucbk.ark:/28722/h25q4s08t",
+  "edition": "2000"
+ },
+ "method": "word-counts",
+ "auto": true,
+ "role": "page",
+ "label": null,
+ "words": 182280,
+ "sentences": 11183,
+ "pages": 495,
+ "hours_silent": 12.2,
+ "hours_aloud": 20.3,
+ "difficulty": {
+  "fk_grade": 7.1,
+  "words_per_sentence": 16.3,
+  "median_sentence": null,
+  "long_sentence_share": null,
+  "syllables_per_word": 1.39
+ },
+ "dialogue_share": null,
+ "generated": "2026-12-10",
+ "vocabulary": {
+  "unique_words": 11634,
+  "ttr_1000": 0.435,
+  "rare_share": 0.0371,
+  "distinctive": [
+   {
+    "w": "zemstvo",
+    "n": 39
+   },
+   {
+    "w": "unhurriedly",
+    "n": 15
+   },
+   {
+    "w": "kopeck",
+    "n": 12
+   },
+   {
+    "w": "kopecks",
+    "n": 20
+   },
+   {
+    "w": "samovar",
+    "n": 27
+   },
+   {
+    "w": "galoshes",
+    "n": 22
+   },
+   {
+    "w": "tailcoat",
+    "n": 9
+   },
+   {
+    "w": "vexation",
+    "n": 22
+   },
+   {
+    "w": "roubles",
+    "n": 62
+   },
+   {
+    "w": "tush",
+    "n": 21
+   },
+   {
+    "w": "kasha",
+    "n": 12
+   },
+   {
+    "w": "rouble",
+    "n": 13
+   },
+   {
+    "w": "gooseberries",
+    "n": 13
+   },
+   {
+    "w": "unscrewing",
+    "n": 8
+   },
+   {
+    "w": "perplexity",
+    "n": 10
+   },
+   {
+    "w": "greedily",
+    "n": 16
+   },
+   {
+    "w": "boatmen",
+    "n": 9
+   },
+   {
+    "w": "trembled",
+    "n": 21
+   },
+   {
+    "w": "trifles",
+    "n": 13
+   },
+   {
+    "w": "dacha",
+    "n": 8
+   },
+   {
+    "w": "beadle",
+    "n": 18
+   },
+   {
+    "w": "timidly",
+    "n": 12
+   },
+   {
+    "w": "headman",
+    "n": 12
+   },
+   {
+    "w": "murmured",
+    "n": 16
+   }
+  ],
+  "words_to_know": [
+   {
+    "w": "roubles",
+    "n": 62
+   },
+   {
+    "w": "sighed",
+    "n": 40
+   },
+   {
+    "w": "motionless",
+    "n": 27
+   },
+   {
+    "w": "trembling",
+    "n": 24
+   },
+   {
+    "w": "incomprehensible",
+    "n": 24
+   },
+   {
+    "w": "trembled",
+    "n": 21
+   },
+   {
+    "w": "tenderly",
+    "n": 21
+   },
+   {
+    "w": "tenderness",
+    "n": 19
+   },
+   {
+    "w": "frock",
+    "n": 19
+   },
+   {
+    "w": "scorn",
+    "n": 18
+   },
+   {
+    "w": "bitterly",
+    "n": 18
+   },
+   {
+    "w": "beadle",
+    "n": 18
+   },
+   {
+    "w": "gazing",
+    "n": 17
+   },
+   {
+    "w": "gazed",
+    "n": 17
+   },
+   {
+    "w": "timid",
+    "n": 16
+   },
+   {
+    "w": "shopkeeper",
+    "n": 16
+   },
+   {
+    "w": "shone",
+    "n": 16
+   },
+   {
+    "w": "murmured",
+    "n": 16
+   },
+   {
+    "w": "greedily",
+    "n": 16
+   },
+   {
+    "w": "watchman",
+    "n": 15
+   },
+   {
+    "w": "veterinarian",
+    "n": 15
+   },
+   {
+    "w": "strolled",
+    "n": 15
+   },
+   {
+    "w": "howling",
+    "n": 15
+   },
+   {
+    "w": "armchair",
+    "n": 15
+   },
+   {
+    "w": "sleigh",
+    "n": 14
+   },
+   {
+    "w": "landowner",
+    "n": 14
+   },
+   {
+    "w": "trifles",
+    "n": 13
+   },
+   {
+    "w": "sighing",
+    "n": 13
+   },
+   {
+    "w": "rouble",
+    "n": 13
+   },
+   {
+    "w": "gooseberries",
+    "n": 13
+   }
+  ]
+ },
+ "arc": {
+  "points": [
+   -0.514,
+   -0.487,
+   -0.523,
+   -0.574,
+   -0.564,
+   -0.551,
+   -0.523,
+   -0.315,
+   -0.057,
+   0.145,
+   0.236,
+   0.352,
+   0.472,
+   0.59,
+   0.632,
+   0.597,
+   0.444,
+   0.125,
+   -0.159,
+   -0.421,
+   -0.617,
+   -0.829,
+   -1.12,
+   -1.244,
+   -1.239,
+   -1.212,
+   -1.102,
+   -1.007,
+   -0.764,
+   -0.612,
+   -0.403,
+   -0.262,
+   -0.428,
+   -0.731,
+   -1.015,
+   -1.281,
+   -1.457,
+   -1.722,
+   -1.964,
+   -2.179,
+   -2.262,
+   -2.001,
+   -1.621,
+   -1.267,
+   -0.764,
+   -0.346,
+   -0.034,
+   0.292,
+   0.468,
+   0.567,
+   0.41,
+   0.125,
+   -0.069,
+   -0.445,
+   -0.764,
+   -0.923,
+   -1.014,
+   -0.897,
+   -0.651,
+   -0.278,
+   0.152,
+   0.427,
+   0.669,
+   0.86,
+   1.05,
+   1.151,
+   1.127,
+   0.978,
+   0.717,
+   0.447,
+   0.276,
+   0.262,
+   0.244,
+   0.184,
+   0.14,
+   0.144,
+   0.213,
+   0.402,
+   0.685,
+   0.913,
+   0.926,
+   0.905,
+   0.858,
+   0.799,
+   0.703,
+   0.632,
+   0.492,
+   0.252,
+   0.066,
+   0.11,
+   0.279,
+   0.536,
+   0.867,
+   1.249,
+   1.573,
+   1.952,
+   2.214,
+   2.521,
+   2.779,
+   2.997
+  ],
+  "chapter_marks": [],
+  "method": "VADER word sentiment on each page's word counts (no text), 100 equal slices, smoothed, z-scored"
+ },
+ "cast": {
+  "nodes": [
+   {
+    "id": "Andrei",
+    "mentions": 195,
+    "first_chapter": 1,
+    "by_chapter": [
+     15,
+     0,
+     0,
+     4,
+     132,
+     0,
+     0,
+     0,
+     10,
+     34
+    ]
+   },
+   {
+    "id": "Yefimych",
+    "mentions": 137,
+    "first_chapter": 1,
+    "by_chapter": [
+     1,
+     0,
+     0,
+     4,
+     132,
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "id": "Ivan",
+    "mentions": 116,
+    "first_chapter": 1,
+    "by_chapter": [
+     4,
+     1,
+     0,
+     20,
+     51,
+     3,
+     31,
+     1,
+     1,
+     4
+    ]
+   },
+   {
+    "id": "Ivanovna",
+    "mentions": 108,
+    "first_chapter": 4,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     80,
+     0,
+     0,
+     2,
+     0,
+     0,
+     26
+    ]
+   },
+   {
+    "id": "Chekhov",
+    "mentions": 99,
+    "first_chapter": 1,
+    "by_chapter": [
+     94,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     5
+    ]
+   },
+   {
+    "id": "Kovrin",
+    "mentions": 91,
+    "first_chapter": 5,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     0,
+     17,
+     73,
+     0,
+     0,
+     0,
+     1
+    ]
+   },
+   {
+    "id": "Olga",
+    "mentions": 89,
+    "first_chapter": 1,
+    "by_chapter": [
+     1,
+     3,
+     0,
+     81,
+     0,
+     0,
+     0,
+     4,
+     0,
+     0
+    ]
+   },
+   {
+    "id": "Yegor",
+    "mentions": 86,
+    "first_chapter": 1,
+    "by_chapter": [
+     28,
+     5,
+     2,
+     0,
+     6,
+     30,
+     0,
+     0,
+     14,
+     1
+    ]
+   },
+   {
+    "id": "Tanya",
+    "mentions": 77,
+    "first_chapter": 5,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     0,
+     15,
+     62,
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "id": "Katya",
+    "mentions": 74,
+    "first_chapter": 2,
+    "by_chapter": [
+     0,
+     32,
+     30,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     12
+    ]
+   },
+   {
+    "id": "Dmitrich",
+    "mentions": 73,
+    "first_chapter": 1,
+    "by_chapter": [
+     1,
+     0,
+     0,
+     19,
+     50,
+     0,
+     0,
+     2,
+     1,
+     0
+    ]
+   },
+   {
+    "id": "Mikhail",
+    "mentions": 69,
+    "first_chapter": 1,
+    "by_chapter": [
+     2,
+     2,
+     13,
+     0,
+     48,
+     0,
+     3,
+     0,
+     0,
+     1
+    ]
+   }
+  ],
+  "edges": [
+   {
+    "a": "Andrei",
+    "b": "Yefimych",
+    "w": 43
+   },
+   {
+    "a": "Dmitrich",
+    "b": "Ivan",
+    "w": 27
+   },
+   {
+    "a": "Kovrin",
+    "b": "Tanya",
+    "w": 24
+   },
+   {
+    "a": "Ivanovna",
+    "b": "Olga",
+    "w": 23
+   },
+   {
+    "a": "Andrei",
+    "b": "Ivan",
+    "w": 20
+   },
+   {
+    "a": "Andrei",
+    "b": "Dmitrich",
+    "w": 20
+   },
+   {
+    "a": "Ivan",
+    "b": "Yefimych",
+    "w": 20
+   },
+   {
+    "a": "Dmitrich",
+    "b": "Yefimych",
+    "w": 20
+   },
+   {
+    "a": "Andrei",
+    "b": "Mikhail",
+    "w": 18
+   },
+   {
+    "a": "Mikhail",
+    "b": "Yefimych",
+    "w": 18
+   },
+   {
+    "a": "Kovrin",
+    "b": "Yegor",
+    "w": 15
+   },
+   {
+    "a": "Tanya",
+    "b": "Yegor",
+    "w": 13
+   },
+   {
+    "a": "Katya",
+    "b": "Mikhail",
+    "w": 8
+   },
+   {
+    "a": "Ivan",
+    "b": "Mikhail",
+    "w": 6
+   },
+   {
+    "a": "Andrei",
+    "b": "Ivanovna",
+    "w": 6
+   },
+   {
+    "a": "Dmitrich",
+    "b": "Mikhail",
+    "w": 5
+   },
+   {
+    "a": "Katya",
+    "b": "Yegor",
+    "w": 4
+   },
+   {
+    "a": "Chekhov",
+    "b": "Mikhail",
+    "w": 3
+   }
+  ],
+  "slices": 10,
+  "method": "The most-named proper nouns in HathiTrust's per-page word counts (can include places). Two are linked when named on the same page 3+ times. Columns are tenths of the book."
+ }
+}

@@ -1,0 +1,543 @@
+{
+ "slug": "double-act",
+ "source": {
+  "name": "HathiTrust",
+  "id": "mdp.49015002468024",
+  "title": "Double act /",
+  "url": "https://babel.hathitrust.org/cgi/pt?id=mdp.49015002468024",
+  "edition": "1998"
+ },
+ "method": "word-counts",
+ "auto": true,
+ "role": "page",
+ "label": null,
+ "words": 26407,
+ "sentences": 2852,
+ "pages": 188,
+ "hours_silent": 1.8,
+ "hours_aloud": 2.9,
+ "difficulty": {
+  "fk_grade": 2.8,
+  "words_per_sentence": 9.3,
+  "median_sentence": null,
+  "long_sentence_share": null,
+  "syllables_per_word": 1.25
+ },
+ "dialogue_share": null,
+ "generated": "2026-12-10",
+ "vocabulary": {
+  "unique_words": 3067,
+  "ttr_1000": 0.367,
+  "rare_share": 0.0199,
+  "distinctive": [
+   {
+    "w": "yuck",
+    "n": 12
+   },
+   {
+    "w": "bookshop",
+    "n": 8
+   },
+   {
+    "w": "twins",
+    "n": 69
+   },
+   {
+    "w": "flea",
+    "n": 12
+   },
+   {
+    "w": "giraffe",
+    "n": 8
+   },
+   {
+    "w": "audition",
+    "n": 19
+   },
+   {
+    "w": "twin",
+    "n": 63
+   },
+   {
+    "w": "stared",
+    "n": 10
+   },
+   {
+    "w": "boarding",
+    "n": 12
+   },
+   {
+    "w": "scholarship",
+    "n": 14
+   },
+   {
+    "w": "doll",
+    "n": 9
+   },
+   {
+    "w": "boring",
+    "n": 19
+   },
+   {
+    "w": "garbage",
+    "n": 10
+   },
+   {
+    "w": "awful",
+    "n": 17
+   },
+   {
+    "w": "sheep",
+    "n": 9
+   },
+   {
+    "w": "silly",
+    "n": 13
+   },
+   {
+    "w": "laughed",
+    "n": 9
+   },
+   {
+    "w": "taxi",
+    "n": 8
+   },
+   {
+    "w": "ages",
+    "n": 17
+   },
+   {
+    "w": "horrible",
+    "n": 12
+   },
+   {
+    "w": "stuck",
+    "n": 17
+   },
+   {
+    "w": "crying",
+    "n": 12
+   },
+   {
+    "w": "stupid",
+    "n": 27
+   },
+   {
+    "w": "write",
+    "n": 33
+   }
+  ],
+  "words_to_know": [
+   {
+    "w": "bookshop",
+    "n": 8
+   },
+   {
+    "w": "wailed",
+    "n": 6
+   },
+   {
+    "w": "splat",
+    "n": 5
+   },
+   {
+    "w": "phoned",
+    "n": 5
+   },
+   {
+    "w": "spoiling",
+    "n": 4
+   },
+   {
+    "w": "sniffed",
+    "n": 4
+   },
+   {
+    "w": "sighed",
+    "n": 4
+   },
+   {
+    "w": "scribbling",
+    "n": 4
+   },
+   {
+    "w": "giraffes",
+    "n": 4
+   },
+   {
+    "w": "braids",
+    "n": 4
+   },
+   {
+    "w": "yucky",
+    "n": 3
+   },
+   {
+    "w": "tickled",
+    "n": 3
+   },
+   {
+    "w": "staggered",
+    "n": 3
+   },
+   {
+    "w": "squeak",
+    "n": 3
+   },
+   {
+    "w": "soggy",
+    "n": 3
+   },
+   {
+    "w": "smelly",
+    "n": 3
+   },
+   {
+    "w": "scrubbing",
+    "n": 3
+   },
+   {
+    "w": "munch",
+    "n": 3
+   },
+   {
+    "w": "mumbled",
+    "n": 3
+   },
+   {
+    "w": "lisle",
+    "n": 3
+   },
+   {
+    "w": "hoots",
+    "n": 3
+   },
+   {
+    "w": "gowns",
+    "n": 3
+   },
+   {
+    "w": "gobble",
+    "n": 3
+   },
+   {
+    "w": "flowery",
+    "n": 3
+   },
+   {
+    "w": "flashy",
+    "n": 3
+   },
+   {
+    "w": "dressmaking",
+    "n": 3
+   },
+   {
+    "w": "dinky",
+    "n": 3
+   },
+   {
+    "w": "crept",
+    "n": 3
+   }
+  ]
+ },
+ "arc": {
+  "points": [
+   1.446,
+   1.45,
+   1.47,
+   1.446,
+   1.411,
+   1.37,
+   1.191,
+   1.015,
+   0.781,
+   0.545,
+   0.363,
+   0.114,
+   -0.164,
+   -0.449,
+   -0.692,
+   -0.917,
+   -1.126,
+   -1.298,
+   -1.391,
+   -1.531,
+   -1.617,
+   -1.6,
+   -1.512,
+   -1.392,
+   -1.196,
+   -0.983,
+   -0.813,
+   -0.691,
+   -0.55,
+   -0.388,
+   -0.203,
+   -0.059,
+   0.112,
+   0.268,
+   0.422,
+   0.72,
+   1.027,
+   1.248,
+   1.412,
+   1.516,
+   1.637,
+   1.726,
+   1.775,
+   1.716,
+   1.569,
+   1.379,
+   1.297,
+   1.198,
+   1.076,
+   0.903,
+   0.709,
+   0.507,
+   0.412,
+   0.224,
+   0.059,
+   -0.187,
+   -0.352,
+   -0.547,
+   -0.727,
+   -0.807,
+   -0.883,
+   -0.99,
+   -0.992,
+   -0.954,
+   -0.817,
+   -0.636,
+   -0.288,
+   0.052,
+   0.277,
+   0.568,
+   0.816,
+   1.007,
+   1.109,
+   1.076,
+   0.938,
+   0.635,
+   0.402,
+   0.219,
+   -0.062,
+   -0.282,
+   -0.529,
+   -0.732,
+   -0.83,
+   -0.889,
+   -0.984,
+   -1.142,
+   -1.32,
+   -1.419,
+   -1.515,
+   -1.497,
+   -1.413,
+   -1.306,
+   -1.186,
+   -0.898,
+   -0.575,
+   -0.251,
+   -0.069,
+   0.145,
+   0.353,
+   0.543
+  ],
+  "chapter_marks": [],
+  "method": "VADER word sentiment on each page's word counts (no text), 100 equal slices, smoothed, z-scored"
+ },
+ "cast": {
+  "nodes": [
+   {
+    "id": "Ruby",
+    "mentions": 217,
+    "first_chapter": 1,
+    "by_chapter": [
+     13,
+     23,
+     9,
+     25,
+     31,
+     25,
+     18,
+     29,
+     38,
+     6
+    ]
+   },
+   {
+    "id": "Garnet",
+    "mentions": 175,
+    "first_chapter": 1,
+    "by_chapter": [
+     27,
+     19,
+     11,
+     7,
+     29,
+     13,
+     12,
+     16,
+     14,
+     27
+    ]
+   },
+   {
+    "id": "Rose",
+    "mentions": 107,
+    "first_chapter": 2,
+    "by_chapter": [
+     0,
+     18,
+     26,
+     8,
+     20,
+     1,
+     6,
+     6,
+     10,
+     12
+    ]
+   },
+   {
+    "id": "Gran",
+    "mentions": 72,
+    "first_chapter": 1,
+    "by_chapter": [
+     14,
+     26,
+     9,
+     3,
+     1,
+     6,
+     2,
+     0,
+     11,
+     0
+    ]
+   },
+   {
+    "id": "Marnock",
+    "mentions": 21,
+    "first_chapter": 7,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     2,
+     14,
+     2,
+     3
+    ]
+   },
+   {
+    "id": "Heights",
+    "mentions": 21,
+    "first_chapter": 7,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     2,
+     14,
+     2,
+     3
+    ]
+   },
+   {
+    "id": "Debenham",
+    "mentions": 17,
+    "first_chapter": 4,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     8,
+     6,
+     0,
+     1,
+     1,
+     0,
+     1
+    ]
+   }
+  ],
+  "edges": [
+   {
+    "a": "Garnet",
+    "b": "Ruby",
+    "w": 43
+   },
+   {
+    "a": "Garnet",
+    "b": "Rose",
+    "w": 34
+   },
+   {
+    "a": "Rose",
+    "b": "Ruby",
+    "w": 28
+   },
+   {
+    "a": "Garnet",
+    "b": "Gran",
+    "w": 24
+   },
+   {
+    "a": "Gran",
+    "b": "Ruby",
+    "w": 18
+   },
+   {
+    "a": "Gran",
+    "b": "Rose",
+    "w": 17
+   },
+   {
+    "a": "Heights",
+    "b": "Marnock",
+    "w": 16
+   },
+   {
+    "a": "Garnet",
+    "b": "Marnock",
+    "w": 12
+   },
+   {
+    "a": "Garnet",
+    "b": "Heights",
+    "w": 12
+   },
+   {
+    "a": "Marnock",
+    "b": "Ruby",
+    "w": 9
+   },
+   {
+    "a": "Heights",
+    "b": "Ruby",
+    "w": 9
+   },
+   {
+    "a": "Debenham",
+    "b": "Garnet",
+    "w": 6
+   },
+   {
+    "a": "Debenham",
+    "b": "Ruby",
+    "w": 4
+   }
+  ],
+  "slices": 10,
+  "method": "The most-named proper nouns in HathiTrust's per-page word counts (can include places). Two are linked when named on the same page 3+ times. Columns are tenths of the book."
+ }
+}

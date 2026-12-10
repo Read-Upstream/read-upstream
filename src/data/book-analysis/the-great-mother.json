@@ -1,0 +1,841 @@
+{
+ "slug": "the-great-mother",
+ "source": {
+  "name": "HathiTrust",
+  "id": "inu.30000007200144",
+  "title": "The great mother; an analysis of the archetype.",
+  "url": "https://babel.hathitrust.org/cgi/pt?id=inu.30000007200144",
+  "edition": "1955"
+ },
+ "method": "word-counts",
+ "auto": true,
+ "role": "page",
+ "label": null,
+ "words": 122289,
+ "sentences": 6388,
+ "pages": 609,
+ "hours_silent": 8.2,
+ "hours_aloud": 13.6,
+ "difficulty": {
+  "fk_grade": 11.1,
+  "words_per_sentence": 19.1,
+  "median_sentence": null,
+  "long_sentence_share": null,
+  "syllables_per_word": 1.63
+ },
+ "dialogue_share": null,
+ "generated": "2026-12-10",
+ "vocabulary": {
+  "unique_words": 10464,
+  "ttr_1000": 0.419,
+  "rare_share": 0.066,
+  "distinctive": [
+   {
+    "w": "uroboros",
+    "n": 43
+   },
+   {
+    "w": "matriarchal",
+    "n": 156
+   },
+   {
+    "w": "numinous",
+    "n": 53
+   },
+   {
+    "w": "upraised",
+    "n": 26
+   },
+   {
+    "w": "djed",
+    "n": 12
+   },
+   {
+    "w": "caldron",
+    "n": 19
+   },
+   {
+    "w": "mythologically",
+    "n": 8
+   },
+   {
+    "w": "archetypal",
+    "n": 237
+   },
+   {
+    "w": "predynastic",
+    "n": 8
+   },
+   {
+    "w": "exogamy",
+    "n": 8
+   },
+   {
+    "w": "archetype",
+    "n": 174
+   },
+   {
+    "w": "transpersonal",
+    "n": 20
+   },
+   {
+    "w": "apperception",
+    "n": 9
+   },
+   {
+    "w": "primordial",
+    "n": 177
+   },
+   {
+    "w": "ensnaring",
+    "n": 10
+   },
+   {
+    "w": "alten",
+    "n": 16
+   },
+   {
+    "w": "intoxicant",
+    "n": 8
+   },
+   {
+    "w": "orgiastic",
+    "n": 8
+   },
+   {
+    "w": "intoxicants",
+    "n": 13
+   },
+   {
+    "w": "accentuation",
+    "n": 8
+   },
+   {
+    "w": "sacral",
+    "n": 33
+   },
+   {
+    "w": "transformative",
+    "n": 133
+   },
+   {
+    "w": "anima",
+    "n": 52
+   },
+   {
+    "w": "priestesses",
+    "n": 16
+   }
+  ],
+  "words_to_know": [
+   {
+    "w": "archetypal",
+    "n": 237
+   },
+   {
+    "w": "primordial",
+    "n": 177
+   },
+   {
+    "w": "archetype",
+    "n": 174
+   },
+   {
+    "w": "matriarchal",
+    "n": 156
+   },
+   {
+    "w": "transformative",
+    "n": 133
+   },
+   {
+    "w": "goddesses",
+    "n": 85
+   },
+   {
+    "w": "patriarchal",
+    "n": 74
+   },
+   {
+    "w": "schema",
+    "n": 66
+   },
+   {
+    "w": "cotta",
+    "n": 59
+   },
+   {
+    "w": "numinous",
+    "n": 53
+   },
+   {
+    "w": "anima",
+    "n": 52
+   },
+   {
+    "w": "devouring",
+    "n": 49
+   },
+   {
+    "w": "luminous",
+    "n": 42
+   },
+   {
+    "w": "sacral",
+    "n": 33
+   },
+   {
+    "w": "primeval",
+    "n": 32
+   },
+   {
+    "w": "stratum",
+    "n": 30
+   },
+   {
+    "w": "phallic",
+    "n": 30
+   },
+   {
+    "w": "godhead",
+    "n": 30
+   },
+   {
+    "w": "childbearing",
+    "n": 30
+   },
+   {
+    "w": "nocturnal",
+    "n": 29
+   },
+   {
+    "w": "archetypes",
+    "n": 26
+   },
+   {
+    "w": "nourishing",
+    "n": 25
+   },
+   {
+    "w": "worshiped",
+    "n": 24
+   },
+   {
+    "w": "signifies",
+    "n": 24
+   },
+   {
+    "w": "obsidian",
+    "n": 24
+   },
+   {
+    "w": "mythological",
+    "n": 24
+   },
+   {
+    "w": "opposites",
+    "n": 23
+   },
+   {
+    "w": "phallus",
+    "n": 22
+   },
+   {
+    "w": "papyrus",
+    "n": 22
+   },
+   {
+    "w": "nourishment",
+    "n": 22
+   }
+  ]
+ },
+ "arc": {
+  "points": [
+   0.199,
+   0.233,
+   0.321,
+   0.412,
+   0.48,
+   0.545,
+   0.674,
+   0.781,
+   0.896,
+   1.009,
+   1.086,
+   1.112,
+   1.106,
+   1.093,
+   1.109,
+   1.096,
+   1.087,
+   1.025,
+   0.886,
+   0.774,
+   0.626,
+   0.495,
+   0.372,
+   0.262,
+   0.129,
+   0.001,
+   -0.071,
+   -0.046,
+   0.024,
+   0.142,
+   0.276,
+   0.434,
+   0.564,
+   0.7,
+   0.83,
+   0.914,
+   0.911,
+   0.813,
+   0.667,
+   0.428,
+   0.063,
+   -0.347,
+   -0.833,
+   -1.29,
+   -1.708,
+   -2.071,
+   -2.399,
+   -2.651,
+   -2.781,
+   -2.752,
+   -2.649,
+   -2.398,
+   -2.123,
+   -1.809,
+   -1.467,
+   -1.049,
+   -0.65,
+   -0.322,
+   -0.088,
+   0.148,
+   0.337,
+   0.454,
+   0.499,
+   0.542,
+   0.511,
+   0.452,
+   0.438,
+   0.499,
+   0.519,
+   0.514,
+   0.517,
+   0.592,
+   0.623,
+   0.658,
+   0.684,
+   0.653,
+   0.591,
+   0.559,
+   0.502,
+   0.447,
+   0.351,
+   0.295,
+   0.281,
+   0.304,
+   0.396,
+   0.428,
+   0.332,
+   0.26,
+   0.263,
+   0.209,
+   0.074,
+   -0.141,
+   -0.429,
+   -0.771,
+   -1.046,
+   -1.082,
+   -1.158,
+   -1.328,
+   -1.473,
+   -1.578
+  ],
+  "chapter_marks": [],
+  "method": "VADER word sentiment on each page's word counts (no text), 100 equal slices, smoothed, z-scored"
+ },
+ "cast": {
+  "nodes": [
+   {
+    "id": "Museum",
+    "mentions": 158,
+    "first_chapter": 1,
+    "by_chapter": [
+     152,
+     0,
+     0,
+     1,
+     1,
+     1,
+     0,
+     0,
+     0,
+     3
+    ]
+   },
+   {
+    "id": "Egypt",
+    "mentions": 114,
+    "first_chapter": 1,
+    "by_chapter": [
+     29,
+     1,
+     4,
+     9,
+     14,
+     10,
+     14,
+     5,
+     7,
+     21
+    ]
+   },
+   {
+    "id": "London",
+    "mentions": 95,
+    "first_chapter": 1,
+    "by_chapter": [
+     24,
+     0,
+     0,
+     0,
+     0,
+     0,
+     1,
+     0,
+     0,
+     70
+    ]
+   },
+   {
+    "id": "York",
+    "mentions": 70,
+    "first_chapter": 1,
+    "by_chapter": [
+     21,
+     0,
+     0,
+     1,
+     0,
+     0,
+     0,
+     0,
+     0,
+     48
+    ]
+   },
+   {
+    "id": "Mexico",
+    "mentions": 66,
+    "first_chapter": 1,
+    "by_chapter": [
+     12,
+     1,
+     0,
+     2,
+     7,
+     21,
+     4,
+     2,
+     3,
+     14
+    ]
+   },
+   {
+    "id": "India",
+    "mentions": 65,
+    "first_chapter": 1,
+    "by_chapter": [
+     11,
+     2,
+     3,
+     6,
+     10,
+     3,
+     7,
+     4,
+     0,
+     19
+    ]
+   },
+   {
+    "id": "Berlin",
+    "mentions": 61,
+    "first_chapter": 1,
+    "by_chapter": [
+     37,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     24
+    ]
+   },
+   {
+    "id": "Greece",
+    "mentions": 59,
+    "first_chapter": 1,
+    "by_chapter": [
+     10,
+     0,
+     4,
+     5,
+     7,
+     0,
+     2,
+     4,
+     4,
+     23
+    ]
+   },
+   {
+    "id": "Jung",
+    "mentions": 55,
+    "first_chapter": 1,
+    "by_chapter": [
+     20,
+     7,
+     1,
+     3,
+     3,
+     3,
+     2,
+     1,
+     6,
+     9
+    ]
+   },
+   {
+    "id": "Crete",
+    "mentions": 49,
+    "first_chapter": 1,
+    "by_chapter": [
+     11,
+     0,
+     0,
+     6,
+     9,
+     2,
+     0,
+     4,
+     3,
+     14
+    ]
+   },
+   {
+    "id": "Isis",
+    "mentions": 47,
+    "first_chapter": 1,
+    "by_chapter": [
+     8,
+     4,
+     2,
+     5,
+     10,
+     2,
+     9,
+     4,
+     2,
+     1
+    ]
+   },
+   {
+    "id": "Demeter",
+    "mentions": 47,
+    "first_chapter": 1,
+    "by_chapter": [
+     5,
+     0,
+     2,
+     0,
+     6,
+     2,
+     0,
+     7,
+     23,
+     2
+    ]
+   }
+  ],
+  "edges": [
+   {
+    "a": "Egypt",
+    "b": "India",
+    "w": 24
+   },
+   {
+    "a": "Berlin",
+    "b": "York",
+    "w": 21
+   },
+   {
+    "a": "London",
+    "b": "York",
+    "w": 19
+   },
+   {
+    "a": "Berlin",
+    "b": "Museum",
+    "w": 19
+   },
+   {
+    "a": "Berlin",
+    "b": "London",
+    "w": 18
+   },
+   {
+    "a": "Egypt",
+    "b": "Greece",
+    "w": 18
+   },
+   {
+    "a": "Egypt",
+    "b": "Mexico",
+    "w": 16
+   },
+   {
+    "a": "Egypt",
+    "b": "Isis",
+    "w": 14
+   },
+   {
+    "a": "Crete",
+    "b": "Egypt",
+    "w": 14
+   },
+   {
+    "a": "Museum",
+    "b": "York",
+    "w": 14
+   },
+   {
+    "a": "Greece",
+    "b": "India",
+    "w": 13
+   },
+   {
+    "a": "Berlin",
+    "b": "Egypt",
+    "w": 12
+   },
+   {
+    "a": "Crete",
+    "b": "India",
+    "w": 12
+   },
+   {
+    "a": "Egypt",
+    "b": "Museum",
+    "w": 11
+   },
+   {
+    "a": "London",
+    "b": "Museum",
+    "w": 10
+   },
+   {
+    "a": "Egypt",
+    "b": "London",
+    "w": 10
+   },
+   {
+    "a": "India",
+    "b": "Mexico",
+    "w": 10
+   },
+   {
+    "a": "India",
+    "b": "Isis",
+    "w": 10
+   },
+   {
+    "a": "India",
+    "b": "London",
+    "w": 8
+   },
+   {
+    "a": "Greece",
+    "b": "Mexico",
+    "w": 8
+   },
+   {
+    "a": "Egypt",
+    "b": "York",
+    "w": 8
+   },
+   {
+    "a": "Egypt",
+    "b": "Jung",
+    "w": 8
+   },
+   {
+    "a": "Berlin",
+    "b": "India",
+    "w": 7
+   },
+   {
+    "a": "Isis",
+    "b": "Mexico",
+    "w": 7
+   },
+   {
+    "a": "Crete",
+    "b": "Museum",
+    "w": 7
+   },
+   {
+    "a": "Berlin",
+    "b": "Crete",
+    "w": 7
+   },
+   {
+    "a": "Mexico",
+    "b": "Museum",
+    "w": 7
+   },
+   {
+    "a": "Greece",
+    "b": "York",
+    "w": 7
+   },
+   {
+    "a": "Crete",
+    "b": "Greece",
+    "w": 7
+   },
+   {
+    "a": "Demeter",
+    "b": "India",
+    "w": 7
+   },
+   {
+    "a": "Demeter",
+    "b": "Greece",
+    "w": 7
+   },
+   {
+    "a": "Demeter",
+    "b": "Egypt",
+    "w": 7
+   },
+   {
+    "a": "India",
+    "b": "York",
+    "w": 6
+   },
+   {
+    "a": "India",
+    "b": "Museum",
+    "w": 6
+   },
+   {
+    "a": "Greece",
+    "b": "Museum",
+    "w": 6
+   },
+   {
+    "a": "Mexico",
+    "b": "York",
+    "w": 6
+   },
+   {
+    "a": "Berlin",
+    "b": "Mexico",
+    "w": 6
+   },
+   {
+    "a": "Berlin",
+    "b": "Greece",
+    "w": 6
+   },
+   {
+    "a": "Demeter",
+    "b": "Isis",
+    "w": 6
+   },
+   {
+    "a": "Greece",
+    "b": "Isis",
+    "w": 5
+   },
+   {
+    "a": "Demeter",
+    "b": "Mexico",
+    "w": 5
+   },
+   {
+    "a": "Isis",
+    "b": "Museum",
+    "w": 4
+   },
+   {
+    "a": "Isis",
+    "b": "London",
+    "w": 3
+   },
+   {
+    "a": "Crete",
+    "b": "Mexico",
+    "w": 3
+   },
+   {
+    "a": "London",
+    "b": "Mexico",
+    "w": 3
+   },
+   {
+    "a": "Demeter",
+    "b": "Museum",
+    "w": 3
+   },
+   {
+    "a": "Demeter",
+    "b": "York",
+    "w": 3
+   },
+   {
+    "a": "Greece",
+    "b": "London",
+    "w": 3
+   },
+   {
+    "a": "Crete",
+    "b": "London",
+    "w": 3
+   },
+   {
+    "a": "India",
+    "b": "Jung",
+    "w": 3
+   },
+   {
+    "a": "Crete",
+    "b": "Demeter",
+    "w": 3
+   },
+   {
+    "a": "Isis",
+    "b": "Jung",
+    "w": 3
+   },
+   {
+    "a": "Jung",
+    "b": "London",
+    "w": 3
+   },
+   {
+    "a": "Jung",
+    "b": "York",
+    "w": 3
+   }
+  ],
+  "slices": 10,
+  "method": "The most-named proper nouns in HathiTrust's per-page word counts (can include places). Two are linked when named on the same page 3+ times. Columns are tenths of the book."
+ }
+}

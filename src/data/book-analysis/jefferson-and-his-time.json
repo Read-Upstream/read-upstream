@@ -1,0 +1,901 @@
+{
+ "slug": "jefferson-and-his-time",
+ "source": {
+  "name": "HathiTrust",
+  "id": "uc1.32106007689505",
+  "title": "Jefferson and his time.",
+  "url": "https://babel.hathitrust.org/cgi/pt?id=uc1.32106007689505",
+  "edition": "1981"
+ },
+ "method": "word-counts",
+ "auto": true,
+ "role": "page",
+ "label": null,
+ "words": 228788,
+ "sentences": 9374,
+ "pages": 585,
+ "hours_silent": 15.3,
+ "hours_aloud": 25.4,
+ "difficulty": {
+  "fk_grade": 12.6,
+  "words_per_sentence": 24.4,
+  "median_sentence": null,
+  "long_sentence_share": null,
+  "syllables_per_word": 1.59
+ },
+ "dialogue_share": null,
+ "generated": "2026-12-10",
+ "vocabulary": {
+  "unique_words": 12640,
+  "ttr_1000": 0.44,
+  "rare_share": 0.0348,
+  "distinctive": [
+   {
+    "w": "moldboard",
+    "n": 18
+   },
+   {
+    "w": "secretaryship",
+    "n": 15
+   },
+   {
+    "w": "treasonable",
+    "n": 12
+   },
+   {
+    "w": "republicanism",
+    "n": 40
+   },
+   {
+    "w": "monarchical",
+    "n": 17
+   },
+   {
+    "w": "inveterate",
+    "n": 13
+   },
+   {
+    "w": "privateers",
+    "n": 15
+   },
+   {
+    "w": "ardor",
+    "n": 10
+   },
+   {
+    "w": "despotism",
+    "n": 12
+   },
+   {
+    "w": "approbation",
+    "n": 8
+   },
+   {
+    "w": "seditious",
+    "n": 15
+   },
+   {
+    "w": "resolutions",
+    "n": 163
+   },
+   {
+    "w": "nullification",
+    "n": 12
+   },
+   {
+    "w": "utterances",
+    "n": 14
+   },
+   {
+    "w": "intimates",
+    "n": 9
+   },
+   {
+    "w": "occasioned",
+    "n": 12
+   },
+   {
+    "w": "avowed",
+    "n": 14
+   },
+   {
+    "w": "memoranda",
+    "n": 9
+   },
+   {
+    "w": "propriety",
+    "n": 18
+   },
+   {
+    "w": "electors",
+    "n": 53
+   },
+   {
+    "w": "threshing",
+    "n": 8
+   },
+   {
+    "w": "indiscretion",
+    "n": 11
+   },
+   {
+    "w": "distrusted",
+    "n": 8
+   },
+   {
+    "w": "unnaturally",
+    "n": 10
+   }
+  ],
+  "words_to_know": [
+   {
+    "w": "electors",
+    "n": 53
+   },
+   {
+    "w": "republicanism",
+    "n": 40
+   },
+   {
+    "w": "unquestionably",
+    "n": 37
+   },
+   {
+    "w": "legislatures",
+    "n": 27
+   },
+   {
+    "w": "pamphlets",
+    "n": 21
+   },
+   {
+    "w": "partisans",
+    "n": 20
+   },
+   {
+    "w": "unfavorable",
+    "n": 19
+   },
+   {
+    "w": "dispatches",
+    "n": 19
+   },
+   {
+    "w": "propriety",
+    "n": 18
+   },
+   {
+    "w": "partisanship",
+    "n": 17
+   },
+   {
+    "w": "monarchical",
+    "n": 17
+   },
+   {
+    "w": "manifested",
+    "n": 17
+   },
+   {
+    "w": "envoys",
+    "n": 17
+   },
+   {
+    "w": "recourse",
+    "n": 16
+   },
+   {
+    "w": "ardent",
+    "n": 16
+   },
+   {
+    "w": "seditious",
+    "n": 15
+   },
+   {
+    "w": "privateers",
+    "n": 15
+   },
+   {
+    "w": "juncture",
+    "n": 15
+   },
+   {
+    "w": "countrymen",
+    "n": 15
+   },
+   {
+    "w": "utterances",
+    "n": 14
+   },
+   {
+    "w": "indebted",
+    "n": 14
+   },
+   {
+    "w": "firmness",
+    "n": 14
+   },
+   {
+    "w": "avowed",
+    "n": 14
+   },
+   {
+    "w": "vindication",
+    "n": 13
+   },
+   {
+    "w": "italics",
+    "n": 13
+   },
+   {
+    "w": "inveterate",
+    "n": 13
+   },
+   {
+    "w": "friendliness",
+    "n": 13
+   },
+   {
+    "w": "excesses",
+    "n": 13
+   },
+   {
+    "w": "disagreeable",
+    "n": 13
+   },
+   {
+    "w": "occasioned",
+    "n": 12
+   }
+  ]
+ },
+ "arc": {
+  "points": [
+   -0.53,
+   -0.563,
+   -0.566,
+   -0.528,
+   -0.487,
+   -0.476,
+   -0.419,
+   -0.37,
+   -0.267,
+   -0.24,
+   -0.145,
+   -0.016,
+   0.062,
+   0.103,
+   0.145,
+   0.116,
+   0.124,
+   0.194,
+   0.32,
+   0.313,
+   0.149,
+   0.004,
+   -0.105,
+   -0.169,
+   -0.134,
+   -0.138,
+   -0.298,
+   -0.457,
+   -0.475,
+   -0.272,
+   -0.038,
+   0.196,
+   0.394,
+   0.585,
+   0.834,
+   1.278,
+   1.72,
+   2.106,
+   2.313,
+   2.475,
+   2.586,
+   2.609,
+   2.546,
+   2.426,
+   2.07,
+   1.672,
+   1.276,
+   0.955,
+   0.608,
+   0.306,
+   0.096,
+   -0.08,
+   -0.243,
+   -0.295,
+   -0.33,
+   -0.36,
+   -0.375,
+   -0.399,
+   -0.429,
+   -0.483,
+   -0.562,
+   -0.676,
+   -0.766,
+   -0.858,
+   -1.036,
+   -1.317,
+   -1.493,
+   -1.659,
+   -1.787,
+   -1.876,
+   -1.897,
+   -1.924,
+   -1.881,
+   -1.703,
+   -1.432,
+   -1.24,
+   -1.023,
+   -0.807,
+   -0.582,
+   -0.413,
+   -0.238,
+   -0.158,
+   -0.1,
+   -0.063,
+   0.025,
+   0.052,
+   0.016,
+   0.049,
+   0.196,
+   0.32,
+   0.446,
+   0.451,
+   0.474,
+   0.442,
+   0.459,
+   0.484,
+   0.484,
+   0.371,
+   0.227,
+   0.099
+  ],
+  "chapter_marks": [],
+  "method": "VADER word sentiment on each page's word counts (no text), 100 equal slices, smoothed, z-scored"
+ },
+ "cast": {
+  "nodes": [
+   {
+    "id": "Jefferson",
+    "mentions": 1600,
+    "first_chapter": 1,
+    "by_chapter": [
+     149,
+     163,
+     197,
+     160,
+     145,
+     153,
+     163,
+     127,
+     161,
+     182
+    ]
+   },
+   {
+    "id": "Hamilton",
+    "mentions": 583,
+    "first_chapter": 1,
+    "by_chapter": [
+     113,
+     81,
+     95,
+     38,
+     24,
+     30,
+     51,
+     27,
+     30,
+     94
+    ]
+   },
+   {
+    "id": "Madison",
+    "mentions": 502,
+    "first_chapter": 1,
+    "by_chapter": [
+     57,
+     37,
+     47,
+     54,
+     49,
+     62,
+     44,
+     90,
+     17,
+     45
+    ]
+   },
+   {
+    "id": "Washington",
+    "mentions": 482,
+    "first_chapter": 1,
+    "by_chapter": [
+     65,
+     58,
+     84,
+     34,
+     32,
+     89,
+     12,
+     26,
+     26,
+     56
+    ]
+   },
+   {
+    "id": "Ford",
+    "mentions": 463,
+    "first_chapter": 1,
+    "by_chapter": [
+     28,
+     76,
+     75,
+     36,
+     36,
+     51,
+     47,
+     51,
+     40,
+     23
+    ]
+   },
+   {
+    "id": "Adams",
+    "mentions": 426,
+    "first_chapter": 1,
+    "by_chapter": [
+     34,
+     13,
+     19,
+     17,
+     10,
+     94,
+     41,
+     37,
+     85,
+     76
+    ]
+   },
+   {
+    "id": "Virginia",
+    "mentions": 333,
+    "first_chapter": 1,
+    "by_chapter": [
+     45,
+     5,
+     6,
+     21,
+     19,
+     22,
+     25,
+     73,
+     28,
+     89
+    ]
+   },
+   {
+    "id": "France",
+    "mentions": 310,
+    "first_chapter": 1,
+    "by_chapter": [
+     35,
+     72,
+     46,
+     21,
+     11,
+     26,
+     28,
+     14,
+     19,
+     38
+    ]
+   },
+   {
+    "id": "Genet",
+    "mentions": 304,
+    "first_chapter": 1,
+    "by_chapter": [
+     14,
+     57,
+     190,
+     9,
+     2,
+     5,
+     0,
+     0,
+     0,
+     27
+    ]
+   },
+   {
+    "id": "John",
+    "mentions": 297,
+    "first_chapter": 1,
+    "by_chapter": [
+     31,
+     13,
+     15,
+     31,
+     21,
+     30,
+     26,
+     41,
+     19,
+     70
+    ]
+   },
+   {
+    "id": "Philadelphia",
+    "mentions": 270,
+    "first_chapter": 1,
+    "by_chapter": [
+     34,
+     28,
+     32,
+     21,
+     25,
+     27,
+     17,
+     24,
+     32,
+     30
+    ]
+   },
+   {
+    "id": "Congress",
+    "mentions": 268,
+    "first_chapter": 1,
+    "by_chapter": [
+     41,
+     14,
+     38,
+     25,
+     13,
+     19,
+     31,
+     29,
+     20,
+     38
+    ]
+   }
+  ],
+  "edges": [
+   {
+    "a": "Ford",
+    "b": "Jefferson",
+    "w": 255
+   },
+   {
+    "a": "Jefferson",
+    "b": "Washington",
+    "w": 203
+   },
+   {
+    "a": "Hamilton",
+    "b": "Jefferson",
+    "w": 197
+   },
+   {
+    "a": "Jefferson",
+    "b": "Madison",
+    "w": 197
+   },
+   {
+    "a": "Jefferson",
+    "b": "John",
+    "w": 175
+   },
+   {
+    "a": "France",
+    "b": "Jefferson",
+    "w": 161
+   },
+   {
+    "a": "Jefferson",
+    "b": "Philadelphia",
+    "w": 157
+   },
+   {
+    "a": "Jefferson",
+    "b": "Virginia",
+    "w": 151
+   },
+   {
+    "a": "Congress",
+    "b": "Jefferson",
+    "w": 150
+   },
+   {
+    "a": "Adams",
+    "b": "Jefferson",
+    "w": 143
+   },
+   {
+    "a": "Ford",
+    "b": "Madison",
+    "w": 134
+   },
+   {
+    "a": "Hamilton",
+    "b": "Washington",
+    "w": 124
+   },
+   {
+    "a": "Hamilton",
+    "b": "Madison",
+    "w": 111
+   },
+   {
+    "a": "Ford",
+    "b": "Washington",
+    "w": 111
+   },
+   {
+    "a": "Ford",
+    "b": "Hamilton",
+    "w": 110
+   },
+   {
+    "a": "Adams",
+    "b": "John",
+    "w": 106
+   },
+   {
+    "a": "France",
+    "b": "Washington",
+    "w": 95
+   },
+   {
+    "a": "Congress",
+    "b": "Madison",
+    "w": 94
+   },
+   {
+    "a": "Ford",
+    "b": "France",
+    "w": 94
+   },
+   {
+    "a": "Congress",
+    "b": "Ford",
+    "w": 93
+   },
+   {
+    "a": "Madison",
+    "b": "Washington",
+    "w": 92
+   },
+   {
+    "a": "France",
+    "b": "Hamilton",
+    "w": 91
+   },
+   {
+    "a": "Congress",
+    "b": "Hamilton",
+    "w": 90
+   },
+   {
+    "a": "Genet",
+    "b": "Jefferson",
+    "w": 87
+   },
+   {
+    "a": "Ford",
+    "b": "Philadelphia",
+    "w": 87
+   },
+   {
+    "a": "John",
+    "b": "Washington",
+    "w": 84
+   },
+   {
+    "a": "Hamilton",
+    "b": "John",
+    "w": 84
+   },
+   {
+    "a": "Congress",
+    "b": "Washington",
+    "w": 83
+   },
+   {
+    "a": "John",
+    "b": "Madison",
+    "w": 82
+   },
+   {
+    "a": "Ford",
+    "b": "John",
+    "w": 82
+   },
+   {
+    "a": "Adams",
+    "b": "Washington",
+    "w": 79
+   },
+   {
+    "a": "Adams",
+    "b": "Hamilton",
+    "w": 78
+   },
+   {
+    "a": "Madison",
+    "b": "Virginia",
+    "w": 76
+   },
+   {
+    "a": "John",
+    "b": "Virginia",
+    "w": 76
+   },
+   {
+    "a": "France",
+    "b": "Madison",
+    "w": 76
+   },
+   {
+    "a": "Adams",
+    "b": "Madison",
+    "w": 75
+   },
+   {
+    "a": "Congress",
+    "b": "John",
+    "w": 75
+   },
+   {
+    "a": "Adams",
+    "b": "Ford",
+    "w": 75
+   },
+   {
+    "a": "Madison",
+    "b": "Philadelphia",
+    "w": 73
+   },
+   {
+    "a": "Philadelphia",
+    "b": "Washington",
+    "w": 73
+   },
+   {
+    "a": "France",
+    "b": "John",
+    "w": 71
+   },
+   {
+    "a": "John",
+    "b": "Philadelphia",
+    "w": 70
+   },
+   {
+    "a": "Hamilton",
+    "b": "Philadelphia",
+    "w": 69
+   },
+   {
+    "a": "Genet",
+    "b": "Washington",
+    "w": 68
+   },
+   {
+    "a": "Adams",
+    "b": "France",
+    "w": 66
+   },
+   {
+    "a": "Genet",
+    "b": "Hamilton",
+    "w": 66
+   },
+   {
+    "a": "Ford",
+    "b": "Virginia",
+    "w": 65
+   },
+   {
+    "a": "Virginia",
+    "b": "Washington",
+    "w": 63
+   },
+   {
+    "a": "Adams",
+    "b": "Philadelphia",
+    "w": 63
+   },
+   {
+    "a": "Hamilton",
+    "b": "Virginia",
+    "w": 61
+   },
+   {
+    "a": "France",
+    "b": "Genet",
+    "w": 60
+   },
+   {
+    "a": "France",
+    "b": "Philadelphia",
+    "w": 60
+   },
+   {
+    "a": "Adams",
+    "b": "Congress",
+    "w": 59
+   },
+   {
+    "a": "Philadelphia",
+    "b": "Virginia",
+    "w": 59
+   },
+   {
+    "a": "Congress",
+    "b": "France",
+    "w": 58
+   },
+   {
+    "a": "Congress",
+    "b": "Philadelphia",
+    "w": 58
+   },
+   {
+    "a": "Ford",
+    "b": "Genet",
+    "w": 55
+   },
+   {
+    "a": "Adams",
+    "b": "Virginia",
+    "w": 54
+   },
+   {
+    "a": "Congress",
+    "b": "Virginia",
+    "w": 53
+   },
+   {
+    "a": "Genet",
+    "b": "Madison",
+    "w": 46
+   },
+   {
+    "a": "France",
+    "b": "Virginia",
+    "w": 42
+   },
+   {
+    "a": "Genet",
+    "b": "Philadelphia",
+    "w": 41
+   },
+   {
+    "a": "Congress",
+    "b": "Genet",
+    "w": 35
+   },
+   {
+    "a": "Genet",
+    "b": "John",
+    "w": 31
+   },
+   {
+    "a": "Adams",
+    "b": "Genet",
+    "w": 23
+   },
+   {
+    "a": "Genet",
+    "b": "Virginia",
+    "w": 22
+   }
+  ],
+  "slices": 10,
+  "method": "The most-named proper nouns in HathiTrust's per-page word counts (can include places). Two are linked when named on the same page 3+ times. Columns are tenths of the book."
+ }
+}

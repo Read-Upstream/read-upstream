@@ -1,0 +1,719 @@
+{
+ "slug": "vicky-angel",
+ "source": {
+  "name": "HathiTrust",
+  "id": "pst.000050223220",
+  "title": "Vicky angel /",
+  "url": "https://babel.hathitrust.org/cgi/pt?id=pst.000050223220",
+  "edition": "2001"
+ },
+ "method": "word-counts",
+ "auto": true,
+ "role": "page",
+ "label": null,
+ "words": 39023,
+ "sentences": 4558,
+ "pages": 183,
+ "hours_silent": 2.6,
+ "hours_aloud": 4.3,
+ "difficulty": {
+  "fk_grade": 2.6,
+  "words_per_sentence": 8.6,
+  "median_sentence": null,
+  "long_sentence_share": null,
+  "syllables_per_word": 1.26
+ },
+ "dialogue_share": null,
+ "generated": "2026-12-10",
+ "vocabulary": {
+  "unique_words": 4113,
+  "ttr_1000": 0.393,
+  "rare_share": 0.0242,
+  "distinctive": [
+   {
+    "w": "schoolbag",
+    "n": 9
+   },
+   {
+    "w": "lilies",
+    "n": 10
+   },
+   {
+    "w": "inquest",
+    "n": 9
+   },
+   {
+    "w": "whispers",
+    "n": 14
+   },
+   {
+    "w": "giggles",
+    "n": 8
+   },
+   {
+    "w": "whisper",
+    "n": 18
+   },
+   {
+    "w": "daft",
+    "n": 9
+   },
+   {
+    "w": "grieving",
+    "n": 8
+   },
+   {
+    "w": "pavement",
+    "n": 10
+   },
+   {
+    "w": "beside",
+    "n": 31
+   },
+   {
+    "w": "trousers",
+    "n": 10
+   },
+   {
+    "w": "staring",
+    "n": 23
+   },
+   {
+    "w": "stare",
+    "n": 13
+   },
+   {
+    "w": "blink",
+    "n": 8
+   },
+   {
+    "w": "corridor",
+    "n": 10
+   },
+   {
+    "w": "ambulance",
+    "n": 15
+   },
+   {
+    "w": "counseling",
+    "n": 10
+   },
+   {
+    "w": "sofa",
+    "n": 8
+   },
+   {
+    "w": "ghosts",
+    "n": 9
+   },
+   {
+    "w": "scream",
+    "n": 16
+   },
+   {
+    "w": "swallow",
+    "n": 8
+   },
+   {
+    "w": "laughs",
+    "n": 11
+   },
+   {
+    "w": "funeral",
+    "n": 20
+   },
+   {
+    "w": "skinny",
+    "n": 8
+   }
+  ],
+  "words_to_know": [
+   {
+    "w": "lilies",
+    "n": 10
+   },
+   {
+    "w": "inquest",
+    "n": 9
+   },
+   {
+    "w": "tracksuit",
+    "n": 7
+   },
+   {
+    "w": "wriggle",
+    "n": 6
+   },
+   {
+    "w": "teddies",
+    "n": 6
+   },
+   {
+    "w": "squeal",
+    "n": 6
+   },
+   {
+    "w": "pauses",
+    "n": 6
+   },
+   {
+    "w": "grins",
+    "n": 6
+   },
+   {
+    "w": "lovie",
+    "n": 5
+   },
+   {
+    "w": "girly",
+    "n": 5
+   },
+   {
+    "w": "flowery",
+    "n": 5
+   },
+   {
+    "w": "anxiously",
+    "n": 5
+   },
+   {
+    "w": "toads",
+    "n": 4
+   },
+   {
+    "w": "stoat",
+    "n": 4
+   },
+   {
+    "w": "snort",
+    "n": 4
+   },
+   {
+    "w": "puffs",
+    "n": 4
+   },
+   {
+    "w": "nudge",
+    "n": 4
+   },
+   {
+    "w": "nagging",
+    "n": 4
+   },
+   {
+    "w": "mutter",
+    "n": 4
+   },
+   {
+    "w": "mumbles",
+    "n": 4
+   },
+   {
+    "w": "mumble",
+    "n": 4
+   },
+   {
+    "w": "mouthful",
+    "n": 4
+   },
+   {
+    "w": "meaner",
+    "n": 4
+   },
+   {
+    "w": "grinning",
+    "n": 4
+   },
+   {
+    "w": "gleam",
+    "n": 4
+   },
+   {
+    "w": "gasps",
+    "n": 4
+   },
+   {
+    "w": "crumpled",
+    "n": 4
+   },
+   {
+    "w": "whirls",
+    "n": 3
+   },
+   {
+    "w": "whips",
+    "n": 3
+   },
+   {
+    "w": "weirdly",
+    "n": 3
+   }
+  ]
+ },
+ "arc": {
+  "points": [
+   2.532,
+   2.405,
+   2.234,
+   2.042,
+   1.891,
+   1.463,
+   0.991,
+   0.565,
+   0.163,
+   -0.194,
+   -0.533,
+   -0.909,
+   -1.255,
+   -1.612,
+   -1.741,
+   -1.75,
+   -1.763,
+   -1.724,
+   -1.755,
+   -1.837,
+   -1.733,
+   -1.537,
+   -1.31,
+   -1.136,
+   -1.03,
+   -0.866,
+   -0.686,
+   -0.433,
+   -0.058,
+   0.246,
+   0.475,
+   0.68,
+   0.946,
+   1.21,
+   1.415,
+   1.518,
+   1.53,
+   1.417,
+   1.297,
+   1.184,
+   1.081,
+   0.833,
+   0.619,
+   0.41,
+   0.172,
+   0.015,
+   -0.039,
+   -0.139,
+   -0.24,
+   -0.299,
+   -0.341,
+   -0.397,
+   -0.429,
+   -0.326,
+   -0.22,
+   -0.09,
+   0.112,
+   0.323,
+   0.414,
+   0.549,
+   0.686,
+   0.752,
+   0.833,
+   0.861,
+   0.658,
+   0.374,
+   0.026,
+   -0.188,
+   -0.421,
+   -0.666,
+   -0.876,
+   -1.173,
+   -1.364,
+   -1.216,
+   -1.003,
+   -0.684,
+   -0.495,
+   -0.264,
+   0.039,
+   0.355,
+   0.678,
+   0.868,
+   0.791,
+   0.726,
+   0.626,
+   0.625,
+   0.565,
+   0.331,
+   0.089,
+   -0.177,
+   -0.374,
+   -0.375,
+   -0.455,
+   -0.537,
+   -0.683,
+   -0.742,
+   -0.729,
+   -0.698,
+   -0.607,
+   -0.501
+  ],
+  "chapter_marks": [],
+  "method": "VADER word sentiment on each page's word counts (no text), 100 equal slices, smoothed, z-scored"
+ },
+ "cast": {
+  "nodes": [
+   {
+    "id": "Vicky",
+    "mentions": 606,
+    "first_chapter": 1,
+    "by_chapter": [
+     107,
+     72,
+     81,
+     55,
+     52,
+     57,
+     35,
+     49,
+     59,
+     39
+    ]
+   },
+   {
+    "id": "Jade",
+    "mentions": 194,
+    "first_chapter": 1,
+    "by_chapter": [
+     17,
+     14,
+     13,
+     10,
+     15,
+     21,
+     38,
+     26,
+     19,
+     21
+    ]
+   },
+   {
+    "id": "Sam",
+    "mentions": 114,
+    "first_chapter": 1,
+    "by_chapter": [
+     1,
+     0,
+     8,
+     1,
+     22,
+     19,
+     18,
+     11,
+     32,
+     2
+    ]
+   },
+   {
+    "id": "Cambridge",
+    "mentions": 72,
+    "first_chapter": 3,
+    "by_chapter": [
+     0,
+     0,
+     8,
+     3,
+     1,
+     14,
+     32,
+     9,
+     0,
+     5
+    ]
+   },
+   {
+    "id": "Fatboy",
+    "mentions": 37,
+    "first_chapter": 1,
+    "by_chapter": [
+     1,
+     0,
+     6,
+     1,
+     8,
+     12,
+     3,
+     0,
+     5,
+     1
+    ]
+   },
+   {
+    "id": "Waters",
+    "mentions": 34,
+    "first_chapter": 2,
+    "by_chapter": [
+     0,
+     19,
+     1,
+     6,
+     4,
+     0,
+     0,
+     0,
+     0,
+     4
+    ]
+   },
+   {
+    "id": "Lorrimer",
+    "mentions": 34,
+    "first_chapter": 3,
+    "by_chapter": [
+     0,
+     0,
+     2,
+     1,
+     13,
+     8,
+     2,
+     5,
+     3,
+     0
+    ]
+   },
+   {
+    "id": "Wainwright",
+    "mentions": 29,
+    "first_chapter": 8,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     14,
+     11,
+     4
+    ]
+   },
+   {
+    "id": "Gilmore",
+    "mentions": 20,
+    "first_chapter": 1,
+    "by_chapter": [
+     6,
+     0,
+     0,
+     1,
+     0,
+     6,
+     0,
+     0,
+     7,
+     0
+    ]
+   },
+   {
+    "id": "Madeleine",
+    "mentions": 19,
+    "first_chapter": 3,
+    "by_chapter": [
+     0,
+     0,
+     2,
+     0,
+     0,
+     5,
+     1,
+     1,
+     8,
+     2
+    ]
+   },
+   {
+    "id": "London",
+    "mentions": 15,
+    "first_chapter": 3,
+    "by_chapter": [
+     0,
+     0,
+     4,
+     3,
+     1,
+     0,
+     3,
+     1,
+     1,
+     2
+    ]
+   }
+  ],
+  "edges": [
+   {
+    "a": "Jade",
+    "b": "Vicky",
+    "w": 89
+   },
+   {
+    "a": "Sam",
+    "b": "Vicky",
+    "w": 32
+   },
+   {
+    "a": "Jade",
+    "b": "Sam",
+    "w": 29
+   },
+   {
+    "a": "Fatboy",
+    "b": "Sam",
+    "w": 25
+   },
+   {
+    "a": "Fatboy",
+    "b": "Vicky",
+    "w": 23
+   },
+   {
+    "a": "Cambridge",
+    "b": "Jade",
+    "w": 21
+   },
+   {
+    "a": "Fatboy",
+    "b": "Jade",
+    "w": 20
+   },
+   {
+    "a": "Cambridge",
+    "b": "Vicky",
+    "w": 19
+   },
+   {
+    "a": "Vicky",
+    "b": "Waters",
+    "w": 15
+   },
+   {
+    "a": "Jade",
+    "b": "Wainwright",
+    "w": 15
+   },
+   {
+    "a": "Vicky",
+    "b": "Wainwright",
+    "w": 14
+   },
+   {
+    "a": "Jade",
+    "b": "Lorrimer",
+    "w": 12
+   },
+   {
+    "a": "Madeleine",
+    "b": "Vicky",
+    "w": 12
+   },
+   {
+    "a": "Lorrimer",
+    "b": "Sam",
+    "w": 11
+   },
+   {
+    "a": "Gilmore",
+    "b": "Jade",
+    "w": 10
+   },
+   {
+    "a": "Lorrimer",
+    "b": "Vicky",
+    "w": 10
+   },
+   {
+    "a": "Jade",
+    "b": "Madeleine",
+    "w": 10
+   },
+   {
+    "a": "Gilmore",
+    "b": "Vicky",
+    "w": 9
+   },
+   {
+    "a": "Jade",
+    "b": "Waters",
+    "w": 9
+   },
+   {
+    "a": "Madeleine",
+    "b": "Sam",
+    "w": 9
+   },
+   {
+    "a": "London",
+    "b": "Vicky",
+    "w": 9
+   },
+   {
+    "a": "Fatboy",
+    "b": "Lorrimer",
+    "w": 8
+   },
+   {
+    "a": "Gilmore",
+    "b": "Sam",
+    "w": 6
+   },
+   {
+    "a": "Cambridge",
+    "b": "Sam",
+    "w": 5
+   },
+   {
+    "a": "Fatboy",
+    "b": "Madeleine",
+    "w": 5
+   },
+   {
+    "a": "Jade",
+    "b": "London",
+    "w": 5
+   },
+   {
+    "a": "Cambridge",
+    "b": "Wainwright",
+    "w": 5
+   },
+   {
+    "a": "Cambridge",
+    "b": "Fatboy",
+    "w": 4
+   },
+   {
+    "a": "Sam",
+    "b": "Wainwright",
+    "w": 4
+   },
+   {
+    "a": "Fatboy",
+    "b": "Gilmore",
+    "w": 3
+   },
+   {
+    "a": "Sam",
+    "b": "Waters",
+    "w": 3
+   },
+   {
+    "a": "Fatboy",
+    "b": "Waters",
+    "w": 3
+   },
+   {
+    "a": "Madeleine",
+    "b": "Wainwright",
+    "w": 3
+   }
+  ],
+  "slices": 10,
+  "method": "The most-named proper nouns in HathiTrust's per-page word counts (can include places). Two are linked when named on the same page 3+ times. Columns are tenths of the book."
+ }
+}

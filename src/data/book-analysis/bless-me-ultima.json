@@ -1,0 +1,846 @@
+{
+ "slug": "bless-me-ultima",
+ "source": {
+  "name": "HathiTrust",
+  "id": "txu.059173023653020",
+  "title": "Bless me, Ultima; a novel",
+  "url": "https://babel.hathitrust.org/cgi/pt?id=txu.059173023653020",
+  "edition": "1972"
+ },
+ "method": "word-counts",
+ "auto": true,
+ "role": "page",
+ "label": null,
+ "words": 89307,
+ "sentences": 7817,
+ "pages": 260,
+ "hours_silent": 6.0,
+ "hours_aloud": 9.9,
+ "difficulty": {
+  "fk_grade": 3.8,
+  "words_per_sentence": 11.4,
+  "median_sentence": null,
+  "long_sentence_share": null,
+  "syllables_per_word": 1.27
+ },
+ "dialogue_share": null,
+ "generated": "2026-12-10",
+ "vocabulary": {
+  "unique_words": 6131,
+  "ttr_1000": 0.391,
+  "rare_share": 0.0351,
+  "distinctive": [
+   {
+    "w": "curandera",
+    "n": 22
+   },
+   {
+    "w": "atole",
+    "n": 10
+   },
+   {
+    "w": "brujas",
+    "n": 15
+   },
+   {
+    "w": "llano",
+    "n": 86
+   },
+   {
+    "w": "bruja",
+    "n": 25
+   },
+   {
+    "w": "vaqueros",
+    "n": 10
+   },
+   {
+    "w": "carp",
+    "n": 114
+   },
+   {
+    "w": "shivered",
+    "n": 12
+   },
+   {
+    "w": "nodded",
+    "n": 106
+   },
+   {
+    "w": "groaned",
+    "n": 17
+   },
+   {
+    "w": "knelt",
+    "n": 18
+   },
+   {
+    "w": "whispered",
+    "n": 70
+   },
+   {
+    "w": "catechism",
+    "n": 20
+   },
+   {
+    "w": "growled",
+    "n": 10
+   },
+   {
+    "w": "moaned",
+    "n": 14
+   },
+   {
+    "w": "juniper",
+    "n": 31
+   },
+   {
+    "w": "gasped",
+    "n": 18
+   },
+   {
+    "w": "uncles",
+    "n": 45
+   },
+   {
+    "w": "peered",
+    "n": 9
+   },
+   {
+    "w": "swirled",
+    "n": 9
+   },
+   {
+    "w": "muttered",
+    "n": 13
+   },
+   {
+    "w": "hombre",
+    "n": 10
+   },
+   {
+    "w": "sinned",
+    "n": 21
+   },
+   {
+    "w": "shouted",
+    "n": 105
+   }
+  ],
+  "words_to_know": [
+   {
+    "w": "llano",
+    "n": 86
+   },
+   {
+    "w": "juniper",
+    "n": 31
+   },
+   {
+    "w": "sinned",
+    "n": 21
+   },
+   {
+    "w": "glanced",
+    "n": 20
+   },
+   {
+    "w": "catechism",
+    "n": 20
+   },
+   {
+    "w": "exclaimed",
+    "n": 19
+   },
+   {
+    "w": "knelt",
+    "n": 18
+   },
+   {
+    "w": "gasped",
+    "n": 18
+   },
+   {
+    "w": "nervously",
+    "n": 17
+   },
+   {
+    "w": "incense",
+    "n": 17
+   },
+   {
+    "w": "groaned",
+    "n": 17
+   },
+   {
+    "w": "moaned",
+    "n": 14
+   },
+   {
+    "w": "penance",
+    "n": 13
+   },
+   {
+    "w": "muttered",
+    "n": 13
+   },
+   {
+    "w": "trembling",
+    "n": 12
+   },
+   {
+    "w": "torches",
+    "n": 12
+   },
+   {
+    "w": "shivered",
+    "n": 12
+   },
+   {
+    "w": "vaqueros",
+    "n": 10
+   },
+   {
+    "w": "swirling",
+    "n": 10
+   },
+   {
+    "w": "rosary",
+    "n": 10
+   },
+   {
+    "w": "roared",
+    "n": 10
+   },
+   {
+    "w": "hurried",
+    "n": 10
+   },
+   {
+    "w": "huddled",
+    "n": 10
+   },
+   {
+    "w": "hombre",
+    "n": 10
+   },
+   {
+    "w": "growled",
+    "n": 10
+   },
+   {
+    "w": "grinned",
+    "n": 10
+   },
+   {
+    "w": "swirled",
+    "n": 9
+   },
+   {
+    "w": "railing",
+    "n": 9
+   },
+   {
+    "w": "peered",
+    "n": 9
+   },
+   {
+    "w": "kneel",
+    "n": 9
+   }
+  ]
+ },
+ "arc": {
+  "points": [
+   2.801,
+   2.382,
+   2.001,
+   1.685,
+   1.406,
+   0.703,
+   -0.001,
+   -0.496,
+   -0.742,
+   -0.88,
+   -0.822,
+   -0.699,
+   -0.484,
+   -0.255,
+   0.156,
+   0.656,
+   1.068,
+   1.343,
+   1.49,
+   1.532,
+   1.665,
+   1.666,
+   1.701,
+   1.675,
+   1.494,
+   1.316,
+   1.121,
+   0.923,
+   0.727,
+   0.335,
+   -0.041,
+   -0.449,
+   -0.855,
+   -1.045,
+   -1.122,
+   -1.127,
+   -1.03,
+   -0.926,
+   -0.627,
+   -0.208,
+   0.186,
+   0.483,
+   0.596,
+   0.515,
+   0.391,
+   0.218,
+   0.07,
+   -0.196,
+   -0.516,
+   -0.719,
+   -0.752,
+   -0.639,
+   -0.387,
+   -0.245,
+   -0.095,
+   -0.051,
+   -0.027,
+   -0.106,
+   -0.297,
+   -0.528,
+   -0.777,
+   -1.049,
+   -1.173,
+   -1.36,
+   -1.414,
+   -1.423,
+   -1.323,
+   -1.173,
+   -1.107,
+   -1.164,
+   -1.278,
+   -1.394,
+   -1.386,
+   -1.432,
+   -1.408,
+   -1.372,
+   -1.309,
+   -1.188,
+   -0.908,
+   -0.66,
+   -0.439,
+   -0.207,
+   0.083,
+   0.236,
+   0.378,
+   0.505,
+   0.717,
+   0.777,
+   0.905,
+   1.016,
+   0.955,
+   0.848,
+   0.87,
+   0.821,
+   0.68,
+   0.293,
+   0.182,
+   0.044,
+   -0.122,
+   -0.18
+  ],
+  "chapter_marks": [],
+  "method": "VADER word sentiment on each page's word counts (no text), 100 equal slices, smoothed, z-scored"
+ },
+ "cast": {
+  "nodes": [
+   {
+    "id": "Ultima",
+    "mentions": 408,
+    "first_chapter": 1,
+    "by_chapter": [
+     41,
+     39,
+     21,
+     95,
+     38,
+     36,
+     34,
+     11,
+     42,
+     51
+    ]
+   },
+   {
+    "id": "Narciso",
+    "mentions": 168,
+    "first_chapter": 1,
+    "by_chapter": [
+     14,
+     1,
+     0,
+     0,
+     36,
+     21,
+     70,
+     14,
+     6,
+     6
+    ]
+   },
+   {
+    "id": "Tenorio",
+    "mentions": 155,
+    "first_chapter": 2,
+    "by_chapter": [
+     0,
+     1,
+     0,
+     20,
+     21,
+     31,
+     37,
+     9,
+     6,
+     30
+    ]
+   },
+   {
+    "id": "Florence",
+    "mentions": 113,
+    "first_chapter": 2,
+    "by_chapter": [
+     0,
+     7,
+     0,
+     0,
+     1,
+     13,
+     1,
+     42,
+     25,
+     24
+    ]
+   },
+   {
+    "id": "Andrew",
+    "mentions": 104,
+    "first_chapter": 2,
+    "by_chapter": [
+     0,
+     4,
+     33,
+     1,
+     3,
+     17,
+     38,
+     6,
+     1,
+     1
+    ]
+   },
+   {
+    "id": "Cico",
+    "mentions": 91,
+    "first_chapter": 3,
+    "by_chapter": [
+     0,
+     0,
+     1,
+     3,
+     62,
+     1,
+     0,
+     1,
+     7,
+     16
+    ]
+   },
+   {
+    "id": "Tony",
+    "mentions": 88,
+    "first_chapter": 2,
+    "by_chapter": [
+     0,
+     4,
+     18,
+     2,
+     17,
+     17,
+     6,
+     14,
+     7,
+     3
+    ]
+   },
+   {
+    "id": "Antonio",
+    "mentions": 60,
+    "first_chapter": 1,
+    "by_chapter": [
+     8,
+     9,
+     6,
+     9,
+     6,
+     4,
+     5,
+     1,
+     1,
+     11
+    ]
+   },
+   {
+    "id": "Lupito",
+    "mentions": 59,
+    "first_chapter": 1,
+    "by_chapter": [
+     22,
+     20,
+     2,
+     0,
+     2,
+     0,
+     6,
+     0,
+     4,
+     3
+    ]
+   },
+   {
+    "id": "Samuel",
+    "mentions": 50,
+    "first_chapter": 2,
+    "by_chapter": [
+     0,
+     1,
+     12,
+     9,
+     6,
+     16,
+     0,
+     5,
+     1,
+     0
+    ]
+   },
+   {
+    "id": "Puerto",
+    "mentions": 47,
+    "first_chapter": 1,
+    "by_chapter": [
+     3,
+     11,
+     0,
+     8,
+     8,
+     6,
+     3,
+     1,
+     3,
+     4
+    ]
+   },
+   {
+    "id": "Deborah",
+    "mentions": 46,
+    "first_chapter": 1,
+    "by_chapter": [
+     15,
+     7,
+     9,
+     2,
+     4,
+     3,
+     4,
+     0,
+     0,
+     2
+    ]
+   }
+  ],
+  "edges": [
+   {
+    "a": "Tenorio",
+    "b": "Ultima",
+    "w": 49
+   },
+   {
+    "a": "Narciso",
+    "b": "Ultima",
+    "w": 36
+   },
+   {
+    "a": "Antonio",
+    "b": "Ultima",
+    "w": 35
+   },
+   {
+    "a": "Puerto",
+    "b": "Ultima",
+    "w": 32
+   },
+   {
+    "a": "Narciso",
+    "b": "Tenorio",
+    "w": 29
+   },
+   {
+    "a": "Deborah",
+    "b": "Ultima",
+    "w": 27
+   },
+   {
+    "a": "Andrew",
+    "b": "Ultima",
+    "w": 26
+   },
+   {
+    "a": "Tony",
+    "b": "Ultima",
+    "w": 25
+   },
+   {
+    "a": "Lupito",
+    "b": "Ultima",
+    "w": 21
+   },
+   {
+    "a": "Andrew",
+    "b": "Narciso",
+    "w": 17
+   },
+   {
+    "a": "Lupito",
+    "b": "Narciso",
+    "w": 15
+   },
+   {
+    "a": "Antonio",
+    "b": "Puerto",
+    "w": 14
+   },
+   {
+    "a": "Andrew",
+    "b": "Tony",
+    "w": 14
+   },
+   {
+    "a": "Samuel",
+    "b": "Ultima",
+    "w": 14
+   },
+   {
+    "a": "Cico",
+    "b": "Ultima",
+    "w": 14
+   },
+   {
+    "a": "Florence",
+    "b": "Tony",
+    "w": 14
+   },
+   {
+    "a": "Andrew",
+    "b": "Tenorio",
+    "w": 13
+   },
+   {
+    "a": "Antonio",
+    "b": "Deborah",
+    "w": 12
+   },
+   {
+    "a": "Puerto",
+    "b": "Tenorio",
+    "w": 12
+   },
+   {
+    "a": "Cico",
+    "b": "Tony",
+    "w": 12
+   },
+   {
+    "a": "Antonio",
+    "b": "Tenorio",
+    "w": 12
+   },
+   {
+    "a": "Florence",
+    "b": "Ultima",
+    "w": 10
+   },
+   {
+    "a": "Narciso",
+    "b": "Tony",
+    "w": 10
+   },
+   {
+    "a": "Narciso",
+    "b": "Puerto",
+    "w": 10
+   },
+   {
+    "a": "Deborah",
+    "b": "Tony",
+    "w": 9
+   },
+   {
+    "a": "Cico",
+    "b": "Samuel",
+    "w": 9
+   },
+   {
+    "a": "Samuel",
+    "b": "Tony",
+    "w": 9
+   },
+   {
+    "a": "Florence",
+    "b": "Narciso",
+    "w": 9
+   },
+   {
+    "a": "Deborah",
+    "b": "Puerto",
+    "w": 8
+   },
+   {
+    "a": "Cico",
+    "b": "Narciso",
+    "w": 8
+   },
+   {
+    "a": "Florence",
+    "b": "Samuel",
+    "w": 8
+   },
+   {
+    "a": "Antonio",
+    "b": "Narciso",
+    "w": 8
+   },
+   {
+    "a": "Antonio",
+    "b": "Lupito",
+    "w": 7
+   },
+   {
+    "a": "Narciso",
+    "b": "Samuel",
+    "w": 7
+   },
+   {
+    "a": "Lupito",
+    "b": "Tony",
+    "w": 6
+   },
+   {
+    "a": "Andrew",
+    "b": "Samuel",
+    "w": 6
+   },
+   {
+    "a": "Cico",
+    "b": "Florence",
+    "w": 6
+   },
+   {
+    "a": "Deborah",
+    "b": "Lupito",
+    "w": 5
+   },
+   {
+    "a": "Florence",
+    "b": "Lupito",
+    "w": 5
+   },
+   {
+    "a": "Andrew",
+    "b": "Lupito",
+    "w": 5
+   },
+   {
+    "a": "Deborah",
+    "b": "Tenorio",
+    "w": 5
+   },
+   {
+    "a": "Andrew",
+    "b": "Deborah",
+    "w": 5
+   },
+   {
+    "a": "Deborah",
+    "b": "Narciso",
+    "w": 5
+   },
+   {
+    "a": "Tenorio",
+    "b": "Tony",
+    "w": 5
+   },
+   {
+    "a": "Antonio",
+    "b": "Tony",
+    "w": 4
+   },
+   {
+    "a": "Lupito",
+    "b": "Puerto",
+    "w": 4
+   },
+   {
+    "a": "Andrew",
+    "b": "Puerto",
+    "w": 4
+   },
+   {
+    "a": "Antonio",
+    "b": "Cico",
+    "w": 4
+   },
+   {
+    "a": "Florence",
+    "b": "Tenorio",
+    "w": 4
+   },
+   {
+    "a": "Samuel",
+    "b": "Tenorio",
+    "w": 4
+   },
+   {
+    "a": "Lupito",
+    "b": "Tenorio",
+    "w": 4
+   },
+   {
+    "a": "Andrew",
+    "b": "Florence",
+    "w": 3
+   },
+   {
+    "a": "Andrew",
+    "b": "Antonio",
+    "w": 3
+   },
+   {
+    "a": "Cico",
+    "b": "Puerto",
+    "w": 3
+   },
+   {
+    "a": "Cico",
+    "b": "Tenorio",
+    "w": 3
+   }
+  ],
+  "slices": 10,
+  "method": "The most-named proper nouns in HathiTrust's per-page word counts (can include places). Two are linked when named on the same page 3+ times. Columns are tenths of the book."
+ }
+}

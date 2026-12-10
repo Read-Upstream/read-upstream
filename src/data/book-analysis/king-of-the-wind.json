@@ -1,0 +1,776 @@
+{
+ "slug": "king-of-the-wind",
+ "source": {
+  "name": "HathiTrust",
+  "id": "ufl.31262046395066",
+  "title": "King of the Wind /",
+  "url": "https://babel.hathitrust.org/cgi/pt?id=ufl.31262046395066",
+  "edition": "1948"
+ },
+ "method": "word-counts",
+ "auto": true,
+ "role": "page",
+ "label": null,
+ "words": 33717,
+ "sentences": 2972,
+ "pages": 165,
+ "hours_silent": 2.2,
+ "hours_aloud": 3.7,
+ "difficulty": {
+  "fk_grade": 4.1,
+  "words_per_sentence": 11.3,
+  "median_sentence": null,
+  "long_sentence_share": null,
+  "syllables_per_word": 1.29
+ },
+ "dialogue_share": null,
+ "generated": "2026-12-10",
+ "vocabulary": {
+  "unique_words": 4760,
+  "ttr_1000": 0.432,
+  "rare_share": 0.0645,
+  "distinctive": [
+   {
+    "w": "whinny",
+    "n": 10
+   },
+   {
+    "w": "clop",
+    "n": 11
+   },
+   {
+    "w": "warder",
+    "n": 13
+   },
+   {
+    "w": "plop",
+    "n": 16
+   },
+   {
+    "w": "stallions",
+    "n": 15
+   },
+   {
+    "w": "amulets",
+    "n": 9
+   },
+   {
+    "w": "silken",
+    "n": 9
+   },
+   {
+    "w": "foal",
+    "n": 14
+   },
+   {
+    "w": "leaped",
+    "n": 11
+   },
+   {
+    "w": "hooves",
+    "n": 11
+   },
+   {
+    "w": "stables",
+    "n": 33
+   },
+   {
+    "w": "grooms",
+    "n": 8
+   },
+   {
+    "w": "turban",
+    "n": 10
+   },
+   {
+    "w": "groom",
+    "n": 47
+   },
+   {
+    "w": "mare",
+    "n": 40
+   },
+   {
+    "w": "withers",
+    "n": 8
+   },
+   {
+    "w": "stallion",
+    "n": 14
+   },
+   {
+    "w": "stall",
+    "n": 49
+   },
+   {
+    "w": "paddock",
+    "n": 10
+   },
+   {
+    "w": "nodded",
+    "n": 16
+   },
+   {
+    "w": "colt",
+    "n": 23
+   },
+   {
+    "w": "pedigree",
+    "n": 13
+   },
+   {
+    "w": "bowed",
+    "n": 11
+   },
+   {
+    "w": "camel",
+    "n": 21
+   }
+  ],
+  "words_to_know": [
+   {
+    "w": "stallions",
+    "n": 15
+   },
+   {
+    "w": "stallion",
+    "n": 14
+   },
+   {
+    "w": "warder",
+    "n": 13
+   },
+   {
+    "w": "leaped",
+    "n": 11
+   },
+   {
+    "w": "hooves",
+    "n": 11
+   },
+   {
+    "w": "turban",
+    "n": 10
+   },
+   {
+    "w": "paddock",
+    "n": 10
+   },
+   {
+    "w": "silken",
+    "n": 9
+   },
+   {
+    "w": "amulets",
+    "n": 9
+   },
+   {
+    "w": "withers",
+    "n": 8
+   },
+   {
+    "w": "lordship",
+    "n": 8
+   },
+   {
+    "w": "grooms",
+    "n": 8
+   },
+   {
+    "w": "shrill",
+    "n": 7
+   },
+   {
+    "w": "hooded",
+    "n": 6
+   },
+   {
+    "w": "hamper",
+    "n": 6
+   },
+   {
+    "w": "streaked",
+    "n": 5
+   },
+   {
+    "w": "snorted",
+    "n": 5
+   },
+   {
+    "w": "scribe",
+    "n": 5
+   },
+   {
+    "w": "nostrils",
+    "n": 5
+   },
+   {
+    "w": "noblemen",
+    "n": 5
+   },
+   {
+    "w": "longed",
+    "n": 5
+   },
+   {
+    "w": "galloping",
+    "n": 5
+   },
+   {
+    "w": "flicker",
+    "n": 5
+   },
+   {
+    "w": "exclaimed",
+    "n": 5
+   },
+   {
+    "w": "brood",
+    "n": 5
+   },
+   {
+    "w": "thyself",
+    "n": 4
+   },
+   {
+    "w": "tarts",
+    "n": 4
+   },
+   {
+    "w": "stillness",
+    "n": 4
+   },
+   {
+    "w": "snuff",
+    "n": 4
+   },
+   {
+    "w": "saber",
+    "n": 4
+   }
+  ]
+ },
+ "arc": {
+  "points": [
+   -0.037,
+   -0.064,
+   -0.061,
+   -0.127,
+   -0.182,
+   -0.384,
+   -0.616,
+   -0.774,
+   -1.018,
+   -1.27,
+   -1.449,
+   -1.594,
+   -1.639,
+   -1.68,
+   -1.537,
+   -1.253,
+   -0.963,
+   -0.577,
+   -0.127,
+   0.241,
+   0.483,
+   0.734,
+   0.963,
+   1.107,
+   1.214,
+   1.276,
+   1.233,
+   1.109,
+   1.086,
+   1.144,
+   1.141,
+   1.22,
+   1.286,
+   1.205,
+   1.025,
+   0.917,
+   0.762,
+   0.479,
+   0.233,
+   -0.096,
+   -0.581,
+   -1.014,
+   -1.273,
+   -1.382,
+   -1.508,
+   -1.568,
+   -1.533,
+   -1.528,
+   -1.373,
+   -1.062,
+   -0.79,
+   -0.675,
+   -0.668,
+   -0.786,
+   -0.864,
+   -0.938,
+   -0.995,
+   -1.089,
+   -1.23,
+   -1.322,
+   -1.272,
+   -1.114,
+   -0.705,
+   -0.336,
+   -0.007,
+   0.253,
+   0.454,
+   0.596,
+   0.729,
+   0.744,
+   0.684,
+   0.41,
+   0.144,
+   -0.146,
+   -0.415,
+   -0.565,
+   -0.568,
+   -0.586,
+   -0.474,
+   -0.39,
+   -0.141,
+   0.163,
+   0.499,
+   0.854,
+   1.173,
+   1.33,
+   1.462,
+   1.456,
+   1.624,
+   1.6,
+   1.486,
+   1.427,
+   1.373,
+   1.215,
+   1.114,
+   1.007,
+   1.026,
+   0.889,
+   0.87,
+   0.9
+  ],
+  "chapter_marks": [],
+  "method": "VADER word sentiment on each page's word counts (no text), 100 equal slices, smoothed, z-scored"
+ },
+ "cast": {
+  "nodes": [
+   {
+    "id": "Agba",
+    "mentions": 381,
+    "first_chapter": 1,
+    "by_chapter": [
+     31,
+     41,
+     49,
+     21,
+     35,
+     34,
+     37,
+     51,
+     50,
+     32
+    ]
+   },
+   {
+    "id": "Sham",
+    "mentions": 248,
+    "first_chapter": 1,
+    "by_chapter": [
+     1,
+     23,
+     18,
+     20,
+     35,
+     33,
+     14,
+     40,
+     34,
+     30
+    ]
+   },
+   {
+    "id": "Earl",
+    "mentions": 87,
+    "first_chapter": 7,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     10,
+     29,
+     24,
+     24
+    ]
+   },
+   {
+    "id": "Sultan",
+    "mentions": 67,
+    "first_chapter": 1,
+    "by_chapter": [
+     3,
+     3,
+     43,
+     10,
+     2,
+     1,
+     1,
+     3,
+     0,
+     1
+    ]
+   },
+   {
+    "id": "Signor",
+    "mentions": 64,
+    "first_chapter": 1,
+    "by_chapter": [
+     11,
+     17,
+     25,
+     10,
+     1,
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "id": "Mister",
+    "mentions": 53,
+    "first_chapter": 6,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     36,
+     5,
+     5,
+     6,
+     1
+    ]
+   },
+   {
+    "id": "Godolphin",
+    "mentions": 43,
+    "first_chapter": 1,
+    "by_chapter": [
+     3,
+     0,
+     0,
+     0,
+     0,
+     0,
+     5,
+     10,
+     5,
+     20
+    ]
+   },
+   {
+    "id": "Grimalkin",
+    "mentions": 42,
+    "first_chapter": 5,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     0,
+     3,
+     14,
+     14,
+     4,
+     7,
+     0
+    ]
+   },
+   {
+    "id": "Achmet",
+    "mentions": 41,
+    "first_chapter": 1,
+    "by_chapter": [
+     6,
+     12,
+     16,
+     6,
+     1,
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "id": "Hobgoblin",
+    "mentions": 40,
+    "first_chapter": 8,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     37,
+     3,
+     0
+    ]
+   },
+   {
+    "id": "Twickerham",
+    "mentions": 37,
+    "first_chapter": 8,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     19,
+     16,
+     2
+    ]
+   },
+   {
+    "id": "Coke",
+    "mentions": 30,
+    "first_chapter": 5,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     0,
+     3,
+     26,
+     1,
+     0,
+     0,
+     0
+    ]
+   }
+  ],
+  "edges": [
+   {
+    "a": "Agba",
+    "b": "Sham",
+    "w": 77
+   },
+   {
+    "a": "Achmet",
+    "b": "Signor",
+    "w": 30
+   },
+   {
+    "a": "Agba",
+    "b": "Signor",
+    "w": 28
+   },
+   {
+    "a": "Agba",
+    "b": "Earl",
+    "w": 28
+   },
+   {
+    "a": "Achmet",
+    "b": "Agba",
+    "w": 27
+   },
+   {
+    "a": "Agba",
+    "b": "Grimalkin",
+    "w": 27
+   },
+   {
+    "a": "Agba",
+    "b": "Sultan",
+    "w": 26
+   },
+   {
+    "a": "Earl",
+    "b": "Godolphin",
+    "w": 24
+   },
+   {
+    "a": "Earl",
+    "b": "Sham",
+    "w": 24
+   },
+   {
+    "a": "Grimalkin",
+    "b": "Sham",
+    "w": 22
+   },
+   {
+    "a": "Agba",
+    "b": "Mister",
+    "w": 20
+   },
+   {
+    "a": "Agba",
+    "b": "Twickerham",
+    "w": 20
+   },
+   {
+    "a": "Agba",
+    "b": "Godolphin",
+    "w": 19
+   },
+   {
+    "a": "Godolphin",
+    "b": "Sham",
+    "w": 18
+   },
+   {
+    "a": "Sham",
+    "b": "Twickerham",
+    "w": 17
+   },
+   {
+    "a": "Mister",
+    "b": "Sham",
+    "w": 16
+   },
+   {
+    "a": "Earl",
+    "b": "Twickerham",
+    "w": 15
+   },
+   {
+    "a": "Signor",
+    "b": "Sultan",
+    "w": 14
+   },
+   {
+    "a": "Sham",
+    "b": "Signor",
+    "w": 14
+   },
+   {
+    "a": "Achmet",
+    "b": "Sultan",
+    "w": 13
+   },
+   {
+    "a": "Achmet",
+    "b": "Sham",
+    "w": 13
+   },
+   {
+    "a": "Sham",
+    "b": "Sultan",
+    "w": 13
+   },
+   {
+    "a": "Agba",
+    "b": "Hobgoblin",
+    "w": 11
+   },
+   {
+    "a": "Grimalkin",
+    "b": "Mister",
+    "w": 9
+   },
+   {
+    "a": "Hobgoblin",
+    "b": "Sham",
+    "w": 9
+   },
+   {
+    "a": "Coke",
+    "b": "Sham",
+    "w": 8
+   },
+   {
+    "a": "Agba",
+    "b": "Coke",
+    "w": 8
+   },
+   {
+    "a": "Coke",
+    "b": "Mister",
+    "w": 8
+   },
+   {
+    "a": "Earl",
+    "b": "Mister",
+    "w": 8
+   },
+   {
+    "a": "Mister",
+    "b": "Twickerham",
+    "w": 8
+   },
+   {
+    "a": "Godolphin",
+    "b": "Twickerham",
+    "w": 8
+   },
+   {
+    "a": "Hobgoblin",
+    "b": "Twickerham",
+    "w": 8
+   },
+   {
+    "a": "Earl",
+    "b": "Hobgoblin",
+    "w": 8
+   },
+   {
+    "a": "Earl",
+    "b": "Grimalkin",
+    "w": 7
+   },
+   {
+    "a": "Grimalkin",
+    "b": "Twickerham",
+    "w": 6
+   },
+   {
+    "a": "Godolphin",
+    "b": "Hobgoblin",
+    "w": 6
+   },
+   {
+    "a": "Godolphin",
+    "b": "Grimalkin",
+    "w": 5
+   },
+   {
+    "a": "Coke",
+    "b": "Grimalkin",
+    "w": 4
+   },
+   {
+    "a": "Grimalkin",
+    "b": "Sultan",
+    "w": 4
+   },
+   {
+    "a": "Godolphin",
+    "b": "Mister",
+    "w": 4
+   },
+   {
+    "a": "Godolphin",
+    "b": "Sultan",
+    "w": 3
+   }
+  ],
+  "slices": 10,
+  "method": "The most-named proper nouns in HathiTrust's per-page word counts (can include places). Two are linked when named on the same page 3+ times. Columns are tenths of the book."
+ }
+}

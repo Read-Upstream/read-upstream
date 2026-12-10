@@ -1,0 +1,593 @@
+{
+ "slug": "where-the-red-fern-grows",
+ "source": {
+  "name": "HathiTrust",
+  "id": "mdp.39076001959555",
+  "title": "Where the red fern grows : the story of two dogs and a boy /",
+  "url": "https://babel.hathitrust.org/cgi/pt?id=mdp.39076001959555",
+  "edition": "1996"
+ },
+ "method": "word-counts",
+ "auto": true,
+ "role": "page",
+ "label": null,
+ "words": 78701,
+ "sentences": 7299,
+ "pages": 215,
+ "hours_silent": 5.2,
+ "hours_aloud": 8.7,
+ "difficulty": {
+  "fk_grade": 2.8,
+  "words_per_sentence": 10.8,
+  "median_sentence": null,
+  "long_sentence_share": null,
+  "syllables_per_word": 1.2
+ },
+ "dialogue_share": null,
+ "generated": "2026-12-10",
+ "vocabulary": {
+  "unique_words": 4487,
+  "ttr_1000": 0.363,
+  "rare_share": 0.0216,
+  "distinctive": [
+   {
+    "w": "treed",
+    "n": 41
+   },
+   {
+    "w": "canebrake",
+    "n": 8
+   },
+   {
+    "w": "ringtail",
+    "n": 14
+   },
+   {
+    "w": "coon",
+    "n": 328
+   },
+   {
+    "w": "sycamores",
+    "n": 10
+   },
+   {
+    "w": "coons",
+    "n": 32
+   },
+   {
+    "w": "stationmaster",
+    "n": 8
+   },
+   {
+    "w": "bawled",
+    "n": 19
+   },
+   {
+    "w": "bawl",
+    "n": 18
+   },
+   {
+    "w": "bawling",
+    "n": 49
+   },
+   {
+    "w": "underbrush",
+    "n": 12
+   },
+   {
+    "w": "hounds",
+    "n": 85
+   },
+   {
+    "w": "sycamore",
+    "n": 45
+   },
+   {
+    "w": "gunny",
+    "n": 10
+   },
+   {
+    "w": "whooped",
+    "n": 15
+   },
+   {
+    "w": "baying",
+    "n": 8
+   },
+   {
+    "w": "doghouse",
+    "n": 13
+   },
+   {
+    "w": "downriver",
+    "n": 10
+   },
+   {
+    "w": "hollered",
+    "n": 9
+   },
+   {
+    "w": "hound",
+    "n": 84
+   },
+   {
+    "w": "pups",
+    "n": 58
+   },
+   {
+    "w": "whimpering",
+    "n": 10
+   },
+   {
+    "w": "whined",
+    "n": 10
+   },
+   {
+    "w": "knelt",
+    "n": 16
+   }
+  ],
+  "words_to_know": [
+   {
+    "w": "hounds",
+    "n": 85
+   },
+   {
+    "w": "bawling",
+    "n": 49
+   },
+   {
+    "w": "sycamore",
+    "n": 45
+   },
+   {
+    "w": "coons",
+    "n": 32
+   },
+   {
+    "w": "hurried",
+    "n": 19
+   },
+   {
+    "w": "bawled",
+    "n": 19
+   },
+   {
+    "w": "reared",
+    "n": 17
+   },
+   {
+    "w": "knelt",
+    "n": 16
+   },
+   {
+    "w": "whooped",
+    "n": 15
+   },
+   {
+    "w": "sleet",
+    "n": 14
+   },
+   {
+    "w": "glanced",
+    "n": 14
+   },
+   {
+    "w": "whooping",
+    "n": 13
+   },
+   {
+    "w": "doghouse",
+    "n": 13
+   },
+   {
+    "w": "collars",
+    "n": 13
+   },
+   {
+    "w": "underbrush",
+    "n": 12
+   },
+   {
+    "w": "sniffing",
+    "n": 12
+   },
+   {
+    "w": "overalls",
+    "n": 12
+   },
+   {
+    "w": "growling",
+    "n": 12
+   },
+   {
+    "w": "growled",
+    "n": 11
+   },
+   {
+    "w": "whined",
+    "n": 10
+   },
+   {
+    "w": "whimpering",
+    "n": 10
+   },
+   {
+    "w": "riverbank",
+    "n": 10
+   },
+   {
+    "w": "gunny",
+    "n": 10
+   },
+   {
+    "w": "downriver",
+    "n": 10
+   },
+   {
+    "w": "slashing",
+    "n": 9
+   },
+   {
+    "w": "hollered",
+    "n": 9
+   },
+   {
+    "w": "crawled",
+    "n": 9
+   },
+   {
+    "w": "whoop",
+    "n": 8
+   },
+   {
+    "w": "waded",
+    "n": 8
+   },
+   {
+    "w": "trotted",
+    "n": 8
+   }
+  ]
+ },
+ "arc": {
+  "points": [
+   1.234,
+   1.301,
+   1.35,
+   1.368,
+   1.371,
+   1.386,
+   1.463,
+   1.492,
+   1.471,
+   1.359,
+   1.196,
+   1.054,
+   0.931,
+   0.8,
+   0.671,
+   0.48,
+   0.35,
+   0.168,
+   0.094,
+   0.113,
+   0.11,
+   0.083,
+   0.068,
+   0.019,
+   0.011,
+   0.023,
+   0.155,
+   0.243,
+   0.253,
+   0.24,
+   0.273,
+   0.287,
+   0.321,
+   0.347,
+   0.359,
+   0.281,
+   0.191,
+   0.116,
+   0.022,
+   -0.118,
+   -0.207,
+   -0.288,
+   -0.33,
+   -0.416,
+   -0.455,
+   -0.459,
+   -0.478,
+   -0.454,
+   -0.394,
+   -0.396,
+   -0.447,
+   -0.647,
+   -0.857,
+   -1.1,
+   -1.395,
+   -1.639,
+   -1.814,
+   -1.963,
+   -1.984,
+   -1.915,
+   -1.656,
+   -1.301,
+   -0.88,
+   -0.347,
+   0.177,
+   0.633,
+   1.037,
+   1.296,
+   1.536,
+   1.735,
+   1.862,
+   1.89,
+   1.774,
+   1.599,
+   1.351,
+   1.064,
+   0.834,
+   0.553,
+   0.196,
+   -0.114,
+   -0.342,
+   -0.556,
+   -0.761,
+   -0.904,
+   -0.996,
+   -1.113,
+   -1.174,
+   -1.257,
+   -1.378,
+   -1.519,
+   -1.539,
+   -1.461,
+   -1.331,
+   -1.166,
+   -0.936,
+   -0.77,
+   -0.633,
+   -0.452,
+   -0.223,
+   -0.024
+  ],
+  "chapter_marks": [],
+  "method": "VADER word sentiment on each page's word counts (no text), 100 equal slices, smoothed, z-scored"
+ },
+ "cast": {
+  "nodes": [
+   {
+    "id": "Dan",
+    "mentions": 222,
+    "first_chapter": 2,
+    "by_chapter": [
+     0,
+     4,
+     11,
+     26,
+     50,
+     34,
+     16,
+     23,
+     28,
+     30
+    ]
+   },
+   {
+    "id": "Ann",
+    "mentions": 213,
+    "first_chapter": 1,
+    "by_chapter": [
+     1,
+     5,
+     10,
+     25,
+     50,
+     34,
+     15,
+     28,
+     20,
+     25
+    ]
+   },
+   {
+    "id": "Mama",
+    "mentions": 195,
+    "first_chapter": 1,
+    "by_chapter": [
+     21,
+     9,
+     40,
+     22,
+     10,
+     3,
+     15,
+     0,
+     18,
+     57
+    ]
+   },
+   {
+    "id": "Rubin",
+    "mentions": 100,
+    "first_chapter": 6,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     84,
+     15,
+     0,
+     0,
+     1
+    ]
+   },
+   {
+    "id": "Billy",
+    "mentions": 67,
+    "first_chapter": 1,
+    "by_chapter": [
+     8,
+     2,
+     8,
+     11,
+     1,
+     1,
+     8,
+     2,
+     0,
+     26
+    ]
+   },
+   {
+    "id": "Rainie",
+    "mentions": 58,
+    "first_chapter": 6,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     53,
+     5,
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "id": "Pritchard",
+    "mentions": 16,
+    "first_chapter": 6,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     7,
+     8,
+     0,
+     0,
+     1
+    ]
+   },
+   {
+    "id": "Samie",
+    "mentions": 15,
+    "first_chapter": 1,
+    "by_chapter": [
+     12,
+     0,
+     1,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     2
+    ]
+   }
+  ],
+  "edges": [
+   {
+    "a": "Ann",
+    "b": "Dan",
+    "w": 90
+   },
+   {
+    "a": "Billy",
+    "b": "Mama",
+    "w": 31
+   },
+   {
+    "a": "Ann",
+    "b": "Mama",
+    "w": 31
+   },
+   {
+    "a": "Dan",
+    "b": "Mama",
+    "w": 28
+   },
+   {
+    "a": "Billy",
+    "b": "Dan",
+    "w": 20
+   },
+   {
+    "a": "Ann",
+    "b": "Billy",
+    "w": 19
+   },
+   {
+    "a": "Rainie",
+    "b": "Rubin",
+    "w": 19
+   },
+   {
+    "a": "Dan",
+    "b": "Rubin",
+    "w": 19
+   },
+   {
+    "a": "Ann",
+    "b": "Rubin",
+    "w": 16
+   },
+   {
+    "a": "Dan",
+    "b": "Rainie",
+    "w": 13
+   },
+   {
+    "a": "Ann",
+    "b": "Rainie",
+    "w": 12
+   },
+   {
+    "a": "Pritchard",
+    "b": "Rubin",
+    "w": 8
+   },
+   {
+    "a": "Mama",
+    "b": "Samie",
+    "w": 5
+   },
+   {
+    "a": "Pritchard",
+    "b": "Rainie",
+    "w": 5
+   },
+   {
+    "a": "Dan",
+    "b": "Pritchard",
+    "w": 5
+   },
+   {
+    "a": "Ann",
+    "b": "Pritchard",
+    "w": 4
+   },
+   {
+    "a": "Mama",
+    "b": "Rubin",
+    "w": 3
+   },
+   {
+    "a": "Billy",
+    "b": "Rubin",
+    "w": 3
+   }
+  ],
+  "slices": 10,
+  "method": "The most-named proper nouns in HathiTrust's per-page word counts (can include places). Two are linked when named on the same page 3+ times. Columns are tenths of the book."
+ }
+}

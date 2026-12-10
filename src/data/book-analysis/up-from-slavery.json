@@ -1,0 +1,1173 @@
+{
+ "slug": "up-from-slavery",
+ "source": {
+  "name": "Project Gutenberg",
+  "id": 2376,
+  "title": "Up from Slavery: An Autobiography",
+  "url": "https://www.gutenberg.org/ebooks/2376"
+ },
+ "method": "full-text",
+ "auto": true,
+ "role": "page",
+ "label": null,
+ "words": 73960,
+ "sentences": 2865,
+ "hours_silent": 4.9,
+ "hours_aloud": 8.2,
+ "difficulty": {
+  "fk_grade": 10.9,
+  "words_per_sentence": 25.8,
+  "median_sentence": 23,
+  "long_sentence_share": 0.155,
+  "syllables_per_word": 1.39
+ },
+ "sentence_hist": [
+  0.0394,
+  0.0876,
+  0.1382,
+  0.1557,
+  0.1574,
+  0.1134,
+  0.1609,
+  0.081,
+  0.0663
+ ],
+ "dialogue_share": 0.021,
+ "generated": "2026-12-10",
+ "vocabulary": {
+  "unique_words": 5559,
+  "ttr_1000": 0.393,
+  "rare_share": 0.0126,
+  "distinctive": [
+   {
+    "w": "coloured",
+    "n": 137
+   },
+   {
+    "w": "plantation",
+    "n": 42
+   },
+   {
+    "w": "kiln",
+    "n": 9
+   },
+   {
+    "w": "consented",
+    "n": 9
+   },
+   {
+    "w": "cabins",
+    "n": 14
+   },
+   {
+    "w": "earnest",
+    "n": 20
+   },
+   {
+    "w": "instructors",
+    "n": 13
+   },
+   {
+    "w": "bricks",
+    "n": 22
+   },
+   {
+    "w": "mastered",
+    "n": 12
+   },
+   {
+    "w": "invitations",
+    "n": 8
+   },
+   {
+    "w": "slaves",
+    "n": 47
+   },
+   {
+    "w": "wholly",
+    "n": 18
+   },
+   {
+    "w": "cabin",
+    "n": 35
+   },
+   {
+    "w": "securing",
+    "n": 22
+   },
+   {
+    "w": "midst",
+    "n": 19
+   },
+   {
+    "w": "satisfactory",
+    "n": 9
+   },
+   {
+    "w": "slavery",
+    "n": 39
+   },
+   {
+    "w": "furnace",
+    "n": 10
+   },
+   {
+    "w": "thanked",
+    "n": 10
+   },
+   {
+    "w": "learns",
+    "n": 12
+   },
+   {
+    "w": "proportion",
+    "n": 28
+   },
+   {
+    "w": "institution",
+    "n": 52
+   },
+   {
+    "w": "honorary",
+    "n": 9
+   },
+   {
+    "w": "invitation",
+    "n": 27
+   }
+  ],
+  "words_to_know": [
+   {
+    "w": "consented",
+    "n": 9
+   },
+   {
+    "w": "stepfather",
+    "n": 7
+   },
+   {
+    "w": "molasses",
+    "n": 7
+   },
+   {
+    "w": "cordial",
+    "n": 7
+   },
+   {
+    "w": "sympathized",
+    "n": 6
+   },
+   {
+    "w": "shanty",
+    "n": 6
+   },
+   {
+    "w": "schoolhouse",
+    "n": 6
+   },
+   {
+    "w": "orator",
+    "n": 6
+   },
+   {
+    "w": "unselfish",
+    "n": 5
+   },
+   {
+    "w": "satchel",
+    "n": 5
+   },
+   {
+    "w": "rejoicing",
+    "n": 5
+   },
+   {
+    "w": "janitor",
+    "n": 5
+   },
+   {
+    "w": "earnestness",
+    "n": 5
+   },
+   {
+    "w": "earnestly",
+    "n": 5
+   },
+   {
+    "w": "boyhood",
+    "n": 5
+   },
+   {
+    "w": "temptations",
+    "n": 4
+   },
+   {
+    "w": "schoolhouses",
+    "n": 4
+   },
+   {
+    "w": "recitation",
+    "n": 4
+   },
+   {
+    "w": "mistresses",
+    "n": 4
+   },
+   {
+    "w": "lighted",
+    "n": 4
+   },
+   {
+    "w": "keenest",
+    "n": 4
+   },
+   {
+    "w": "heartily",
+    "n": 4
+   },
+   {
+    "w": "especial",
+    "n": 4
+   },
+   {
+    "w": "discouraging",
+    "n": 4
+   },
+   {
+    "w": "confine",
+    "n": 4
+   },
+   {
+    "w": "agitation",
+    "n": 4
+   },
+   {
+    "w": "veranda",
+    "n": 3
+   },
+   {
+    "w": "utterances",
+    "n": 3
+   },
+   {
+    "w": "thoroughness",
+    "n": 3
+   },
+   {
+    "w": "telegraphed",
+    "n": 3
+   }
+  ]
+ },
+ "chapters": [
+  {
+   "n": 1,
+   "label": "Chapter XVII.",
+   "title": "Last Words",
+   "words": 6298,
+   "aloud_min": 42,
+   "silent_min": 25
+  },
+  {
+   "n": 2,
+   "label": "Chapter I.",
+   "title": "A Slave Among Slaves",
+   "words": 5235,
+   "aloud_min": 35,
+   "silent_min": 21
+  },
+  {
+   "n": 3,
+   "label": "Chapter II.",
+   "title": "Boyhood Days",
+   "words": 4402,
+   "aloud_min": 29,
+   "silent_min": 18
+  },
+  {
+   "n": 4,
+   "label": "Chapter III.",
+   "title": "The Struggle For An Education",
+   "words": 5058,
+   "aloud_min": 34,
+   "silent_min": 20
+  },
+  {
+   "n": 5,
+   "label": "Chapter IV.",
+   "title": "Helping Others",
+   "words": 3925,
+   "aloud_min": 26,
+   "silent_min": 16
+  },
+  {
+   "n": 6,
+   "label": "Chapter V.",
+   "title": "The Reconstruction Period",
+   "words": 2655,
+   "aloud_min": 18,
+   "silent_min": 11
+  },
+  {
+   "n": 7,
+   "label": "Chapter VI.",
+   "title": "Black Race And Red Race",
+   "words": 3236,
+   "aloud_min": 22,
+   "silent_min": 13
+  },
+  {
+   "n": 8,
+   "label": "Chapter VII.",
+   "title": "Early Days At Tuskegee",
+   "words": 2736,
+   "aloud_min": 18,
+   "silent_min": 11
+  },
+  {
+   "n": 9,
+   "label": "Chapter VIII.",
+   "title": "Teaching School In A Stable And A Hen-House",
+   "words": 3509,
+   "aloud_min": 23,
+   "silent_min": 14
+  },
+  {
+   "n": 10,
+   "label": "Chapter IX.",
+   "title": "Anxious Days And Sleepless Nights",
+   "words": 3369,
+   "aloud_min": 22,
+   "silent_min": 13
+  },
+  {
+   "n": 11,
+   "label": "Chapter X.",
+   "title": "A Harder Task Than Making Bricks Without Straw",
+   "words": 3478,
+   "aloud_min": 23,
+   "silent_min": 14
+  },
+  {
+   "n": 12,
+   "label": "Chapter XI.",
+   "title": "Making Their Beds Before They Could Lie On Them",
+   "words": 3196,
+   "aloud_min": 21,
+   "silent_min": 13
+  },
+  {
+   "n": 13,
+   "label": "Chapter XII.",
+   "title": "Raising Money",
+   "words": 4394,
+   "aloud_min": 29,
+   "silent_min": 18
+  },
+  {
+   "n": 14,
+   "label": "Chapter XIII.",
+   "title": "Two Thousand Miles For A Five-Minute Speech",
+   "words": 4748,
+   "aloud_min": 32,
+   "silent_min": 19
+  },
+  {
+   "n": 15,
+   "label": "Chapter XIV.",
+   "title": "The Atlanta Exposition Address",
+   "words": 4758,
+   "aloud_min": 32,
+   "silent_min": 19
+  },
+  {
+   "n": 16,
+   "label": "Chapter XV.",
+   "title": "The Secret Of Success In Public Speaking",
+   "words": 7077,
+   "aloud_min": 47,
+   "silent_min": 28
+  },
+  {
+   "n": 17,
+   "label": "Chapter XVI.",
+   "title": "Europe",
+   "words": 5886,
+   "aloud_min": 39,
+   "silent_min": 24
+  }
+ ],
+ "first_line": "Before going to Europe some events came into my life which were great surprises to me.",
+ "arc": {
+  "points": [
+   1.841,
+   1.651,
+   1.422,
+   1.163,
+   0.881,
+   0.448,
+   -0.033,
+   -0.478,
+   -0.977,
+   -1.401,
+   -1.718,
+   -1.914,
+   -2.043,
+   -2.014,
+   -1.895,
+   -1.809,
+   -1.724,
+   -1.524,
+   -1.343,
+   -1.198,
+   -1.12,
+   -0.955,
+   -0.922,
+   -0.861,
+   -0.674,
+   -0.565,
+   -0.527,
+   -0.5,
+   -0.439,
+   -0.347,
+   -0.315,
+   -0.21,
+   -0.227,
+   -0.29,
+   -0.264,
+   -0.22,
+   -0.185,
+   -0.201,
+   -0.254,
+   -0.372,
+   -0.496,
+   -0.516,
+   -0.606,
+   -0.676,
+   -0.709,
+   -0.709,
+   -0.697,
+   -0.697,
+   -0.616,
+   -0.538,
+   -0.541,
+   -0.448,
+   -0.477,
+   -0.581,
+   -0.688,
+   -0.817,
+   -0.82,
+   -0.807,
+   -0.804,
+   -0.721,
+   -0.694,
+   -0.539,
+   -0.317,
+   -0.054,
+   0.288,
+   0.547,
+   0.697,
+   0.839,
+   0.974,
+   1.115,
+   1.225,
+   1.326,
+   1.341,
+   1.299,
+   1.211,
+   1.211,
+   1.24,
+   1.221,
+   1.232,
+   1.217,
+   1.108,
+   1.033,
+   0.959,
+   0.949,
+   0.895,
+   0.794,
+   0.721,
+   0.597,
+   0.536,
+   0.619,
+   0.73,
+   0.814,
+   0.865,
+   0.953,
+   1.092,
+   1.243,
+   1.37,
+   1.466,
+   1.488,
+   1.471
+  ],
+  "chapter_marks": [
+   0.0,
+   8.52,
+   15.59,
+   21.55,
+   28.38,
+   33.69,
+   37.28,
+   41.66,
+   45.36,
+   50.1,
+   54.66,
+   59.36,
+   63.68,
+   69.62,
+   76.04,
+   82.47,
+   92.04
+  ],
+  "method": "VADER sentence sentiment, 100 equal slices, smoothed, z-scored"
+ },
+ "cast": {
+  "nodes": [
+   {
+    "id": "Tuskegee",
+    "mentions": 166,
+    "first_chapter": 1,
+    "by_chapter": [
+     31,
+     0,
+     1,
+     2,
+     2,
+     0,
+     1,
+     13,
+     12,
+     24,
+     7,
+     9,
+     16,
+     15,
+     7,
+     11,
+     15
+    ]
+   },
+   {
+    "id": "Hampton",
+    "mentions": 132,
+    "first_chapter": 1,
+    "by_chapter": [
+     2,
+     0,
+     1,
+     41,
+     32,
+     7,
+     22,
+     3,
+     5,
+     1,
+     2,
+     6,
+     7,
+     2,
+     0,
+     0,
+     1
+    ]
+   },
+   {
+    "id": "Negro",
+    "mentions": 125,
+    "first_chapter": 1,
+    "by_chapter": [
+     9,
+     4,
+     10,
+     2,
+     0,
+     6,
+     8,
+     1,
+     3,
+     1,
+     2,
+     5,
+     7,
+     18,
+     23,
+     17,
+     9
+    ]
+   },
+   {
+    "id": "South",
+    "mentions": 105,
+    "first_chapter": 1,
+    "by_chapter": [
+     12,
+     6,
+     1,
+     3,
+     4,
+     7,
+     1,
+     2,
+     4,
+     5,
+     6,
+     11,
+     2,
+     15,
+     16,
+     9,
+     1
+    ]
+   },
+   {
+    "id": "Washington",
+    "mentions": 75,
+    "first_chapter": 1,
+    "by_chapter": [
+     18,
+     0,
+     3,
+     0,
+     0,
+     6,
+     8,
+     1,
+     0,
+     2,
+     0,
+     0,
+     3,
+     5,
+     4,
+     13,
+     12
+    ]
+   },
+   {
+    "id": "President",
+    "mentions": 63,
+    "first_chapter": 1,
+    "by_chapter": [
+     38,
+     0,
+     1,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     1,
+     1,
+     8,
+     8,
+     6
+    ]
+   },
+   {
+    "id": "Southern",
+    "mentions": 51,
+    "first_chapter": 1,
+    "by_chapter": [
+     5,
+     1,
+     0,
+     2,
+     0,
+     4,
+     1,
+     0,
+     1,
+     2,
+     0,
+     8,
+     2,
+     8,
+     9,
+     5,
+     3
+    ]
+   },
+   {
+    "id": "Armstrong",
+    "mentions": 51,
+    "first_chapter": 1,
+    "by_chapter": [
+     5,
+     0,
+     0,
+     12,
+     1,
+     0,
+     8,
+     3,
+     2,
+     3,
+     0,
+     10,
+     6,
+     1,
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "id": "Atlanta",
+    "mentions": 48,
+    "first_chapter": 1,
+    "by_chapter": [
+     5,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     1,
+     0,
+     19,
+     16,
+     6,
+     1
+    ]
+   },
+   {
+    "id": "Boston",
+    "mentions": 40,
+    "first_chapter": 1,
+    "by_chapter": [
+     3,
+     0,
+     0,
+     0,
+     0,
+     0,
+     1,
+     0,
+     1,
+     4,
+     0,
+     1,
+     6,
+     8,
+     1,
+     9,
+     6
+    ]
+   },
+   {
+    "id": "Virginia",
+    "mentions": 34,
+    "first_chapter": 1,
+    "by_chapter": [
+     1,
+     6,
+     9,
+     6,
+     1,
+     2,
+     4,
+     2,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     3
+    ]
+   },
+   {
+    "id": "Exposition",
+    "mentions": 31,
+    "first_chapter": 14,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     13,
+     15,
+     3,
+     0
+    ]
+   },
+   {
+    "id": "North",
+    "mentions": 29,
+    "first_chapter": 1,
+    "by_chapter": [
+     1,
+     1,
+     0,
+     1,
+     1,
+     1,
+     0,
+     0,
+     0,
+     4,
+     3,
+     1,
+     8,
+     7,
+     0,
+     1,
+     0
+    ]
+   },
+   {
+    "id": "Davidson",
+    "mentions": 26,
+    "first_chapter": 9,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     11,
+     9,
+     1,
+     0,
+     1,
+     2,
+     0,
+     1,
+     1
+    ]
+   }
+  ],
+  "edges": [
+   {
+    "a": "Negro",
+    "b": "South",
+    "w": 21
+   },
+   {
+    "a": "South",
+    "b": "Tuskegee",
+    "w": 20
+   },
+   {
+    "a": "Armstrong",
+    "b": "Hampton",
+    "w": 19
+   },
+   {
+    "a": "Tuskegee",
+    "b": "Washington",
+    "w": 19
+   },
+   {
+    "a": "Armstrong",
+    "b": "Tuskegee",
+    "w": 14
+   },
+   {
+    "a": "South",
+    "b": "Southern",
+    "w": 14
+   },
+   {
+    "a": "Atlanta",
+    "b": "Exposition",
+    "w": 14
+   },
+   {
+    "a": "President",
+    "b": "Tuskegee",
+    "w": 13
+   },
+   {
+    "a": "Southern",
+    "b": "Tuskegee",
+    "w": 13
+   },
+   {
+    "a": "Hampton",
+    "b": "Tuskegee",
+    "w": 13
+   },
+   {
+    "a": "Negro",
+    "b": "Tuskegee",
+    "w": 11
+   },
+   {
+    "a": "President",
+    "b": "Washington",
+    "w": 11
+   },
+   {
+    "a": "South",
+    "b": "Washington",
+    "w": 11
+   },
+   {
+    "a": "Negro",
+    "b": "Southern",
+    "w": 11
+   },
+   {
+    "a": "Atlanta",
+    "b": "Tuskegee",
+    "w": 10
+   },
+   {
+    "a": "North",
+    "b": "Tuskegee",
+    "w": 10
+   },
+   {
+    "a": "Davidson",
+    "b": "Tuskegee",
+    "w": 10
+   },
+   {
+    "a": "Atlanta",
+    "b": "Southern",
+    "w": 10
+   },
+   {
+    "a": "Exposition",
+    "b": "Negro",
+    "w": 10
+   },
+   {
+    "a": "Atlanta",
+    "b": "President",
+    "w": 8
+   },
+   {
+    "a": "Atlanta",
+    "b": "Washington",
+    "w": 8
+   },
+   {
+    "a": "Negro",
+    "b": "President",
+    "w": 8
+   },
+   {
+    "a": "Negro",
+    "b": "Washington",
+    "w": 8
+   },
+   {
+    "a": "Hampton",
+    "b": "Virginia",
+    "w": 8
+   },
+   {
+    "a": "Boston",
+    "b": "Tuskegee",
+    "w": 8
+   },
+   {
+    "a": "Atlanta",
+    "b": "South",
+    "w": 8
+   },
+   {
+    "a": "Boston",
+    "b": "Washington",
+    "w": 8
+   },
+   {
+    "a": "Exposition",
+    "b": "South",
+    "w": 8
+   },
+   {
+    "a": "North",
+    "b": "South",
+    "w": 6
+   },
+   {
+    "a": "Armstrong",
+    "b": "Southern",
+    "w": 6
+   },
+   {
+    "a": "Boston",
+    "b": "South",
+    "w": 6
+   },
+   {
+    "a": "Southern",
+    "b": "Washington",
+    "w": 5
+   },
+   {
+    "a": "North",
+    "b": "Southern",
+    "w": 5
+   },
+   {
+    "a": "Hampton",
+    "b": "South",
+    "w": 5
+   },
+   {
+    "a": "Hampton",
+    "b": "Negro",
+    "w": 5
+   },
+   {
+    "a": "Atlanta",
+    "b": "Negro",
+    "w": 5
+   },
+   {
+    "a": "Exposition",
+    "b": "President",
+    "w": 5
+   },
+   {
+    "a": "Armstrong",
+    "b": "South",
+    "w": 4
+   },
+   {
+    "a": "Hampton",
+    "b": "Southern",
+    "w": 4
+   },
+   {
+    "a": "Hampton",
+    "b": "North",
+    "w": 4
+   },
+   {
+    "a": "Armstrong",
+    "b": "North",
+    "w": 4
+   },
+   {
+    "a": "Davidson",
+    "b": "North",
+    "w": 4
+   },
+   {
+    "a": "Atlanta",
+    "b": "Boston",
+    "w": 4
+   },
+   {
+    "a": "Armstrong",
+    "b": "Negro",
+    "w": 3
+   },
+   {
+    "a": "President",
+    "b": "South",
+    "w": 3
+   },
+   {
+    "a": "Boston",
+    "b": "Negro",
+    "w": 3
+   },
+   {
+    "a": "Hampton",
+    "b": "Washington",
+    "w": 3
+   },
+   {
+    "a": "Boston",
+    "b": "Hampton",
+    "w": 3
+   },
+   {
+    "a": "Davidson",
+    "b": "South",
+    "w": 3
+   },
+   {
+    "a": "Boston",
+    "b": "Davidson",
+    "w": 3
+   },
+   {
+    "a": "Exposition",
+    "b": "Washington",
+    "w": 3
+   },
+   {
+    "a": "Exposition",
+    "b": "Southern",
+    "w": 3
+   },
+   {
+    "a": "Armstrong",
+    "b": "President",
+    "w": 2
+   },
+   {
+    "a": "Virginia",
+    "b": "Washington",
+    "w": 2
+   },
+   {
+    "a": "Negro",
+    "b": "North",
+    "w": 2
+   },
+   {
+    "a": "Armstrong",
+    "b": "Boston",
+    "w": 2
+   },
+   {
+    "a": "Armstrong",
+    "b": "Virginia",
+    "w": 2
+   },
+   {
+    "a": "Boston",
+    "b": "Southern",
+    "w": 2
+   },
+   {
+    "a": "North",
+    "b": "President",
+    "w": 2
+   },
+   {
+    "a": "Boston",
+    "b": "Exposition",
+    "w": 2
+   },
+   {
+    "a": "Exposition",
+    "b": "Tuskegee",
+    "w": 2
+   }
+  ],
+  "method": "Name mentions; two characters are linked when named in the same paragraph (2+ times). Names found automatically: the most-named capitalised words, which can include places."
+ }
+}

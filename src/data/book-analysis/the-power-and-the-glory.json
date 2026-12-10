@@ -1,0 +1,584 @@
+{
+ "slug": "the-power-and-the-glory",
+ "source": {
+  "name": "HathiTrust",
+  "id": "uiug.30112000561248",
+  "title": "The power and the glory /",
+  "url": "https://babel.hathitrust.org/cgi/pt?id=uiug.30112000561248",
+  "edition": "1940"
+ },
+ "method": "word-counts",
+ "auto": true,
+ "role": "page",
+ "label": null,
+ "words": 77977,
+ "sentences": 6277,
+ "pages": 278,
+ "hours_silent": 5.2,
+ "hours_aloud": 8.7,
+ "difficulty": {
+  "fk_grade": 4.6,
+  "words_per_sentence": 12.4,
+  "median_sentence": null,
+  "long_sentence_share": null,
+  "syllables_per_word": 1.3
+ },
+ "dialogue_share": null,
+ "generated": "2026-12-10",
+ "vocabulary": {
+  "unique_words": 6344,
+  "ttr_1000": 0.408,
+  "rare_share": 0.0275,
+  "distinctive": [
+   {
+    "w": "jefe",
+    "n": 48
+   },
+   {
+    "w": "mestizo",
+    "n": 28
+   },
+   {
+    "w": "centavos",
+    "n": 9
+   },
+   {
+    "w": "leant",
+    "n": 24
+   },
+   {
+    "w": "wearily",
+    "n": 10
+   },
+   {
+    "w": "gringo",
+    "n": 15
+   },
+   {
+    "w": "uneasily",
+    "n": 8
+   },
+   {
+    "w": "stirrup",
+    "n": 9
+   },
+   {
+    "w": "contrition",
+    "n": 12
+   },
+   {
+    "w": "mule",
+    "n": 77
+   },
+   {
+    "w": "pommel",
+    "n": 8
+   },
+   {
+    "w": "brandy",
+    "n": 83
+   },
+   {
+    "w": "beggar",
+    "n": 37
+   },
+   {
+    "w": "hammocks",
+    "n": 10
+   },
+   {
+    "w": "pesos",
+    "n": 39
+   },
+   {
+    "w": "marshy",
+    "n": 10
+   },
+   {
+    "w": "giggled",
+    "n": 17
+   },
+   {
+    "w": "knelt",
+    "n": 13
+   },
+   {
+    "w": "priest",
+    "n": 386
+   },
+   {
+    "w": "caste",
+    "n": 71
+   },
+   {
+    "w": "impatiently",
+    "n": 9
+   },
+   {
+    "w": "pail",
+    "n": 10
+   },
+   {
+    "w": "veranda",
+    "n": 12
+   },
+   {
+    "w": "huts",
+    "n": 27
+   }
+  ],
+  "words_to_know": [
+   {
+    "w": "pesos",
+    "n": 39
+   },
+   {
+    "w": "beggar",
+    "n": 37
+   },
+   {
+    "w": "mestizo",
+    "n": 28
+   },
+   {
+    "w": "leant",
+    "n": 24
+   },
+   {
+    "w": "giggled",
+    "n": 17
+   },
+   {
+    "w": "mules",
+    "n": 15
+   },
+   {
+    "w": "holster",
+    "n": 15
+   },
+   {
+    "w": "gringo",
+    "n": 15
+   },
+   {
+    "w": "furiously",
+    "n": 15
+   },
+   {
+    "w": "knelt",
+    "n": 13
+   },
+   {
+    "w": "hopelessly",
+    "n": 13
+   },
+   {
+    "w": "handkerchief",
+    "n": 13
+   },
+   {
+    "w": "veranda",
+    "n": 12
+   },
+   {
+    "w": "hammock",
+    "n": 12
+   },
+   {
+    "w": "contrition",
+    "n": 12
+   },
+   {
+    "w": "wearily",
+    "n": 10
+   },
+   {
+    "w": "plump",
+    "n": 10
+   },
+   {
+    "w": "marshy",
+    "n": 10
+   },
+   {
+    "w": "hammocks",
+    "n": 10
+   },
+   {
+    "w": "stirrup",
+    "n": 9
+   },
+   {
+    "w": "impatiently",
+    "n": 9
+   },
+   {
+    "w": "whitewashed",
+    "n": 8
+   },
+   {
+    "w": "uneasily",
+    "n": 8
+   },
+   {
+    "w": "pommel",
+    "n": 8
+   },
+   {
+    "w": "piety",
+    "n": 8
+   },
+   {
+    "w": "buzzard",
+    "n": 8
+   },
+   {
+    "w": "wailed",
+    "n": 7
+   },
+   {
+    "w": "sentry",
+    "n": 7
+   },
+   {
+    "w": "bitterly",
+    "n": 7
+   },
+   {
+    "w": "winked",
+    "n": 6
+   }
+  ]
+ },
+ "arc": {
+  "points": [
+   0.938,
+   0.845,
+   0.701,
+   0.64,
+   0.567,
+   0.405,
+   0.226,
+   0.157,
+   0.06,
+   0.002,
+   -0.076,
+   -0.075,
+   -0.142,
+   -0.171,
+   -0.194,
+   -0.151,
+   -0.143,
+   -0.127,
+   -0.041,
+   0.023,
+   0.103,
+   0.191,
+   0.231,
+   0.258,
+   0.203,
+   0.153,
+   0.093,
+   0.075,
+   0.121,
+   0.137,
+   0.161,
+   0.232,
+   0.417,
+   0.703,
+   0.925,
+   1.076,
+   1.11,
+   1.066,
+   1.069,
+   1.173,
+   1.324,
+   1.344,
+   1.238,
+   1.318,
+   1.505,
+   1.66,
+   1.897,
+   1.964,
+   1.833,
+   1.577,
+   1.271,
+   0.997,
+   0.482,
+   -0.048,
+   -0.48,
+   -0.963,
+   -1.349,
+   -1.591,
+   -1.79,
+   -1.919,
+   -2.022,
+   -2.034,
+   -2.102,
+   -2.242,
+   -2.251,
+   -2.165,
+   -2.064,
+   -1.828,
+   -1.53,
+   -1.211,
+   -0.813,
+   -0.329,
+   0.188,
+   0.536,
+   0.775,
+   0.88,
+   0.767,
+   0.587,
+   0.394,
+   0.092,
+   -0.289,
+   -0.613,
+   -0.857,
+   -1.011,
+   -1.042,
+   -0.958,
+   -0.889,
+   -0.764,
+   -0.545,
+   -0.309,
+   -0.125,
+   -0.008,
+   0.048,
+   0.029,
+   0.05,
+   0.144,
+   0.149,
+   0.102,
+   0.06,
+   -0.01
+  ],
+  "chapter_marks": [],
+  "method": "VADER word sentiment on each page's word counts (no text), 100 equal slices, smoothed, z-scored"
+ },
+ "cast": {
+  "nodes": [
+   {
+    "id": "Tench",
+    "mentions": 90,
+    "first_chapter": 1,
+    "by_chapter": [
+     70,
+     3,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     17
+    ]
+   },
+   {
+    "id": "Lehr",
+    "mentions": 78,
+    "first_chapter": 8,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     68,
+     10,
+     0
+    ]
+   },
+   {
+    "id": "Padre",
+    "mentions": 52,
+    "first_chapter": 1,
+    "by_chapter": [
+     2,
+     12,
+     1,
+     0,
+     7,
+     7,
+     0,
+     0,
+     0,
+     23
+    ]
+   },
+   {
+    "id": "Governor",
+    "mentions": 36,
+    "first_chapter": 1,
+    "by_chapter": [
+     4,
+     1,
+     2,
+     0,
+     19,
+     7,
+     2,
+     0,
+     0,
+     1
+    ]
+   },
+   {
+    "id": "Mass",
+    "mentions": 29,
+    "first_chapter": 2,
+    "by_chapter": [
+     0,
+     1,
+     6,
+     3,
+     0,
+     2,
+     3,
+     11,
+     2,
+     1
+    ]
+   },
+   {
+    "id": "Carmen",
+    "mentions": 27,
+    "first_chapter": 1,
+    "by_chapter": [
+     1,
+     0,
+     0,
+     17,
+     9,
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "id": "Juan",
+    "mentions": 23,
+    "first_chapter": 1,
+    "by_chapter": [
+     13,
+     0,
+     3,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     7
+    ]
+   },
+   {
+    "id": "Maria",
+    "mentions": 23,
+    "first_chapter": 3,
+    "by_chapter": [
+     0,
+     0,
+     6,
+     13,
+     2,
+     1,
+     0,
+     1,
+     0,
+     0
+    ]
+   },
+   {
+    "id": "Montez",
+    "mentions": 18,
+    "first_chapter": 3,
+    "by_chapter": [
+     0,
+     0,
+     1,
+     3,
+     4,
+     6,
+     4,
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "id": "Las",
+    "mentions": 15,
+    "first_chapter": 4,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     1,
+     0,
+     0,
+     0,
+     12,
+     2,
+     0
+    ]
+   },
+   {
+    "id": "Casas",
+    "mentions": 15,
+    "first_chapter": 4,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     1,
+     0,
+     0,
+     0,
+     12,
+     2,
+     0
+    ]
+   }
+  ],
+  "edges": [
+   {
+    "a": "Casas",
+    "b": "Las",
+    "w": 12
+   },
+   {
+    "a": "Lehr",
+    "b": "Mass",
+    "w": 9
+   },
+   {
+    "a": "Las",
+    "b": "Lehr",
+    "w": 7
+   },
+   {
+    "a": "Casas",
+    "b": "Lehr",
+    "w": 7
+   },
+   {
+    "a": "Las",
+    "b": "Mass",
+    "w": 6
+   },
+   {
+    "a": "Casas",
+    "b": "Mass",
+    "w": 6
+   }
+  ],
+  "slices": 10,
+  "method": "The most-named proper nouns in HathiTrust's per-page word counts (can include places). Two are linked when named on the same page 3+ times. Columns are tenths of the book."
+ }
+}

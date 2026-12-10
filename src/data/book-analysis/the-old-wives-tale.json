@@ -1,0 +1,874 @@
+{
+ "slug": "the-old-wives-tale",
+ "source": {
+  "name": "Project Gutenberg",
+  "id": 5247,
+  "title": "The Old Wives' Tale",
+  "url": "https://www.gutenberg.org/ebooks/5247"
+ },
+ "method": "full-text",
+ "auto": true,
+ "role": "page",
+ "label": null,
+ "words": 216816,
+ "sentences": 15529,
+ "hours_silent": 14.5,
+ "hours_aloud": 24.1,
+ "difficulty": {
+  "fk_grade": 6.5,
+  "words_per_sentence": 14.0,
+  "median_sentence": 11,
+  "long_sentence_share": 0.033,
+  "syllables_per_word": 1.41
+ },
+ "sentence_hist": [
+  0.2168,
+  0.2738,
+  0.173,
+  0.1207,
+  0.0809,
+  0.053,
+  0.0522,
+  0.0176,
+  0.0119
+ ],
+ "dialogue_share": 0.191,
+ "generated": "2026-12-10",
+ "vocabulary": {
+  "unique_words": 13592,
+  "ttr_1000": 0.449,
+  "rare_share": 0.0444,
+  "distinctive": [
+   {
+    "w": "counterpane",
+    "n": 9
+   },
+   {
+    "w": "cabman",
+    "n": 13
+   },
+   {
+    "w": "portress",
+    "n": 8
+   },
+   {
+    "w": "boneshaker",
+    "n": 8
+   },
+   {
+    "w": "charwoman",
+    "n": 16
+   },
+   {
+    "w": "fiacre",
+    "n": 10
+   },
+   {
+    "w": "murmured",
+    "n": 83
+   },
+   {
+    "w": "missis",
+    "n": 17
+   },
+   {
+    "w": "signboard",
+    "n": 15
+   },
+   {
+    "w": "crape",
+    "n": 9
+   },
+   {
+    "w": "wakened",
+    "n": 10
+   },
+   {
+    "w": "sciatica",
+    "n": 37
+   },
+   {
+    "w": "obstinately",
+    "n": 13
+   },
+   {
+    "w": "harmonium",
+    "n": 17
+   },
+   {
+    "w": "overcoats",
+    "n": 12
+   },
+   {
+    "w": "stammered",
+    "n": 12
+   },
+   {
+    "w": "curtly",
+    "n": 11
+   },
+   {
+    "w": "parlour",
+    "n": 102
+   },
+   {
+    "w": "exclaimed",
+    "n": 71
+   },
+   {
+    "w": "millinery",
+    "n": 12
+   },
+   {
+    "w": "comprehended",
+    "n": 13
+   },
+   {
+    "w": "commonsense",
+    "n": 24
+   },
+   {
+    "w": "obstinacy",
+    "n": 9
+   },
+   {
+    "w": "laudanum",
+    "n": 9
+   }
+  ],
+  "words_to_know": [
+   {
+    "w": "parlour",
+    "n": 102
+   },
+   {
+    "w": "murmured",
+    "n": 83
+   },
+   {
+    "w": "exclaimed",
+    "n": 71
+   },
+   {
+    "w": "glanced",
+    "n": 46
+   },
+   {
+    "w": "sciatica",
+    "n": 37
+   },
+   {
+    "w": "showroom",
+    "n": 32
+   },
+   {
+    "w": "gazed",
+    "n": 32
+   },
+   {
+    "w": "assuredly",
+    "n": 28
+   },
+   {
+    "w": "sprang",
+    "n": 25
+   },
+   {
+    "w": "muttered",
+    "n": 24
+   },
+   {
+    "w": "lighted",
+    "n": 24
+   },
+   {
+    "w": "inquired",
+    "n": 24
+   },
+   {
+    "w": "commonsense",
+    "n": 24
+   },
+   {
+    "w": "trembling",
+    "n": 22
+   },
+   {
+    "w": "hesitated",
+    "n": 22
+   },
+   {
+    "w": "demeanour",
+    "n": 22
+   },
+   {
+    "w": "overcoat",
+    "n": 21
+   },
+   {
+    "w": "landlady",
+    "n": 21
+   },
+   {
+    "w": "hurried",
+    "n": 21
+   },
+   {
+    "w": "flattered",
+    "n": 20
+   },
+   {
+    "w": "coldly",
+    "n": 19
+   },
+   {
+    "w": "supposing",
+    "n": 18
+   },
+   {
+    "w": "obeyed",
+    "n": 18
+   },
+   {
+    "w": "blushed",
+    "n": 18
+   },
+   {
+    "w": "auctioneer",
+    "n": 18
+   },
+   {
+    "w": "agreeable",
+    "n": 18
+   },
+   {
+    "w": "sighed",
+    "n": 17
+   },
+   {
+    "w": "mysteriously",
+    "n": 17
+   },
+   {
+    "w": "harmonium",
+    "n": 17
+   },
+   {
+    "w": "concierge",
+    "n": 16
+   }
+  ]
+ },
+ "chapters": [
+  {
+   "n": 1,
+   "label": "BOOK I",
+   "title": "MRS. BAINES",
+   "words": 49267,
+   "aloud_min": 328,
+   "silent_min": 197
+  },
+  {
+   "n": 2,
+   "label": "BOOK II",
+   "title": "CONSTANCE",
+   "words": 52938,
+   "aloud_min": 353,
+   "silent_min": 212
+  },
+  {
+   "n": 3,
+   "label": "BOOK III",
+   "title": "SOPHIA",
+   "words": 55498,
+   "aloud_min": 370,
+   "silent_min": 222
+  },
+  {
+   "n": 4,
+   "label": "BOOK IV",
+   "title": "WHAT LIFE IS",
+   "words": 59113,
+   "aloud_min": 394,
+   "silent_min": 236
+  }
+ ],
+ "first_line": "Those two girls, Constance and Sophia Baines, paid no heed to the manifold interest of their situation, of which, indeed, they had never been conscious.",
+ "arc": {
+  "points": [
+   0.678,
+   0.563,
+   0.558,
+   0.605,
+   0.627,
+   0.624,
+   0.603,
+   0.58,
+   0.615,
+   0.731,
+   0.915,
+   0.982,
+   0.977,
+   1.012,
+   1.09,
+   1.136,
+   1.21,
+   1.202,
+   1.119,
+   1.074,
+   1.133,
+   1.165,
+   1.186,
+   1.164,
+   1.214,
+   1.278,
+   1.321,
+   1.298,
+   1.128,
+   0.834,
+   0.605,
+   0.298,
+   0.002,
+   -0.392,
+   -0.849,
+   -1.22,
+   -1.464,
+   -1.502,
+   -1.435,
+   -1.375,
+   -1.255,
+   -1.01,
+   -0.708,
+   -0.423,
+   -0.16,
+   0.058,
+   0.074,
+   0.041,
+   -0.016,
+   -0.046,
+   -0.251,
+   -0.503,
+   -0.733,
+   -1.016,
+   -1.264,
+   -1.352,
+   -1.414,
+   -1.375,
+   -1.305,
+   -1.162,
+   -0.949,
+   -0.673,
+   -0.371,
+   -0.096,
+   0.131,
+   0.411,
+   0.598,
+   0.683,
+   0.76,
+   0.799,
+   0.822,
+   0.901,
+   0.968,
+   0.956,
+   0.864,
+   0.733,
+   0.673,
+   0.66,
+   0.649,
+   0.617,
+   0.542,
+   0.416,
+   0.373,
+   0.292,
+   0.291,
+   0.182,
+   -0.005,
+   -0.184,
+   -0.378,
+   -0.66,
+   -0.892,
+   -1.17,
+   -1.379,
+   -1.651,
+   -1.801,
+   -1.93,
+   -2.042,
+   -2.166,
+   -2.202,
+   -2.24
+  ],
+  "chapter_marks": [
+   0.0,
+   22.72,
+   47.14,
+   72.74
+  ],
+  "method": "VADER sentence sentiment, 100 equal slices, smoothed, z-scored"
+ },
+ "cast": {
+  "nodes": [
+   {
+    "id": "Sophia",
+    "mentions": 1475,
+    "first_chapter": 1,
+    "by_chapter": [
+     440,
+     20,
+     442,
+     573
+    ]
+   },
+   {
+    "id": "Constance",
+    "mentions": 1354,
+    "first_chapter": 1,
+    "by_chapter": [
+     325,
+     389,
+     8,
+     632
+    ]
+   },
+   {
+    "id": "Povey",
+    "mentions": 568,
+    "first_chapter": 1,
+    "by_chapter": [
+     247,
+     237,
+     0,
+     84
+    ]
+   },
+   {
+    "id": "Baines",
+    "mentions": 483,
+    "first_chapter": 1,
+    "by_chapter": [
+     378,
+     73,
+     3,
+     29
+    ]
+   },
+   {
+    "id": "Cyril",
+    "mentions": 384,
+    "first_chapter": 2,
+    "by_chapter": [
+     0,
+     251,
+     0,
+     133
+    ]
+   },
+   {
+    "id": "Gerald",
+    "mentions": 283,
+    "first_chapter": 1,
+    "by_chapter": [
+     23,
+     0,
+     232,
+     28
+    ]
+   },
+   {
+    "id": "Samuel",
+    "mentions": 268,
+    "first_chapter": 2,
+    "by_chapter": [
+     0,
+     248,
+     0,
+     20
+    ]
+   },
+   {
+    "id": "Chirac",
+    "mentions": 203,
+    "first_chapter": 3,
+    "by_chapter": [
+     0,
+     0,
+     201,
+     2
+    ]
+   },
+   {
+    "id": "Amy",
+    "mentions": 194,
+    "first_chapter": 2,
+    "by_chapter": [
+     0,
+     56,
+     0,
+     138
+    ]
+   },
+   {
+    "id": "Bursley",
+    "mentions": 172,
+    "first_chapter": 1,
+    "by_chapter": [
+     28,
+     44,
+     4,
+     96
+    ]
+   },
+   {
+    "id": "Foucault",
+    "mentions": 131,
+    "first_chapter": 3,
+    "by_chapter": [
+     0,
+     0,
+     131,
+     0
+    ]
+   },
+   {
+    "id": "Daniel",
+    "mentions": 128,
+    "first_chapter": 2,
+    "by_chapter": [
+     0,
+     127,
+     0,
+     1
+    ]
+   },
+   {
+    "id": "Paris",
+    "mentions": 120,
+    "first_chapter": 1,
+    "by_chapter": [
+     6,
+     4,
+     57,
+     53
+    ]
+   },
+   {
+    "id": "Maggie",
+    "mentions": 120,
+    "first_chapter": 1,
+    "by_chapter": [
+     61,
+     50,
+     0,
+     9
+    ]
+   }
+  ],
+  "edges": [
+   {
+    "a": "Constance",
+    "b": "Sophia",
+    "w": 273
+   },
+   {
+    "a": "Constance",
+    "b": "Povey",
+    "w": 140
+   },
+   {
+    "a": "Baines",
+    "b": "Constance",
+    "w": 104
+   },
+   {
+    "a": "Baines",
+    "b": "Sophia",
+    "w": 99
+   },
+   {
+    "a": "Constance",
+    "b": "Cyril",
+    "w": 94
+   },
+   {
+    "a": "Gerald",
+    "b": "Sophia",
+    "w": 85
+   },
+   {
+    "a": "Baines",
+    "b": "Povey",
+    "w": 76
+   },
+   {
+    "a": "Constance",
+    "b": "Samuel",
+    "w": 72
+   },
+   {
+    "a": "Povey",
+    "b": "Sophia",
+    "w": 63
+   },
+   {
+    "a": "Amy",
+    "b": "Constance",
+    "w": 55
+   },
+   {
+    "a": "Bursley",
+    "b": "Constance",
+    "w": 53
+   },
+   {
+    "a": "Povey",
+    "b": "Samuel",
+    "w": 51
+   },
+   {
+    "a": "Chirac",
+    "b": "Sophia",
+    "w": 49
+   },
+   {
+    "a": "Foucault",
+    "b": "Sophia",
+    "w": 47
+   },
+   {
+    "a": "Paris",
+    "b": "Sophia",
+    "w": 41
+   },
+   {
+    "a": "Cyril",
+    "b": "Povey",
+    "w": 38
+   },
+   {
+    "a": "Bursley",
+    "b": "Sophia",
+    "w": 36
+   },
+   {
+    "a": "Cyril",
+    "b": "Sophia",
+    "w": 36
+   },
+   {
+    "a": "Cyril",
+    "b": "Samuel",
+    "w": 36
+   },
+   {
+    "a": "Daniel",
+    "b": "Povey",
+    "w": 35
+   },
+   {
+    "a": "Amy",
+    "b": "Sophia",
+    "w": 34
+   },
+   {
+    "a": "Daniel",
+    "b": "Samuel",
+    "w": 29
+   },
+   {
+    "a": "Constance",
+    "b": "Maggie",
+    "w": 27
+   },
+   {
+    "a": "Chirac",
+    "b": "Gerald",
+    "w": 27
+   },
+   {
+    "a": "Amy",
+    "b": "Cyril",
+    "w": 25
+   },
+   {
+    "a": "Bursley",
+    "b": "Povey",
+    "w": 21
+   },
+   {
+    "a": "Baines",
+    "b": "Bursley",
+    "w": 20
+   },
+   {
+    "a": "Maggie",
+    "b": "Sophia",
+    "w": 19
+   },
+   {
+    "a": "Baines",
+    "b": "Samuel",
+    "w": 18
+   },
+   {
+    "a": "Baines",
+    "b": "Maggie",
+    "w": 17
+   },
+   {
+    "a": "Maggie",
+    "b": "Povey",
+    "w": 17
+   },
+   {
+    "a": "Constance",
+    "b": "Gerald",
+    "w": 16
+   },
+   {
+    "a": "Constance",
+    "b": "Paris",
+    "w": 15
+   },
+   {
+    "a": "Gerald",
+    "b": "Paris",
+    "w": 15
+   },
+   {
+    "a": "Bursley",
+    "b": "Samuel",
+    "w": 13
+   },
+   {
+    "a": "Samuel",
+    "b": "Sophia",
+    "w": 13
+   },
+   {
+    "a": "Bursley",
+    "b": "Cyril",
+    "w": 13
+   },
+   {
+    "a": "Baines",
+    "b": "Gerald",
+    "w": 12
+   },
+   {
+    "a": "Amy",
+    "b": "Samuel",
+    "w": 11
+   },
+   {
+    "a": "Bursley",
+    "b": "Gerald",
+    "w": 10
+   },
+   {
+    "a": "Constance",
+    "b": "Daniel",
+    "w": 10
+   },
+   {
+    "a": "Baines",
+    "b": "Cyril",
+    "w": 10
+   },
+   {
+    "a": "Chirac",
+    "b": "Paris",
+    "w": 10
+   },
+   {
+    "a": "Bursley",
+    "b": "Daniel",
+    "w": 8
+   },
+   {
+    "a": "Cyril",
+    "b": "Daniel",
+    "w": 8
+   },
+   {
+    "a": "Amy",
+    "b": "Povey",
+    "w": 7
+   },
+   {
+    "a": "Baines",
+    "b": "Paris",
+    "w": 6
+   },
+   {
+    "a": "Bursley",
+    "b": "Paris",
+    "w": 6
+   },
+   {
+    "a": "Chirac",
+    "b": "Foucault",
+    "w": 5
+   },
+   {
+    "a": "Amy",
+    "b": "Bursley",
+    "w": 5
+   },
+   {
+    "a": "Gerald",
+    "b": "Povey",
+    "w": 4
+   },
+   {
+    "a": "Maggie",
+    "b": "Samuel",
+    "w": 4
+   },
+   {
+    "a": "Paris",
+    "b": "Povey",
+    "w": 4
+   },
+   {
+    "a": "Paris",
+    "b": "Samuel",
+    "w": 3
+   },
+   {
+    "a": "Baines",
+    "b": "Daniel",
+    "w": 3
+   },
+   {
+    "a": "Amy",
+    "b": "Maggie",
+    "w": 3
+   },
+   {
+    "a": "Cyril",
+    "b": "Paris",
+    "w": 3
+   },
+   {
+    "a": "Bursley",
+    "b": "Maggie",
+    "w": 2
+   },
+   {
+    "a": "Cyril",
+    "b": "Maggie",
+    "w": 2
+   },
+   {
+    "a": "Foucault",
+    "b": "Paris",
+    "w": 2
+   },
+   {
+    "a": "Foucault",
+    "b": "Gerald",
+    "w": 2
+   }
+  ],
+  "method": "Name mentions; two characters are linked when named in the same paragraph (2+ times). Names found automatically: the most-named capitalised words, which can include places."
+ }
+}

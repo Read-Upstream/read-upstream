@@ -1,0 +1,1822 @@
+{
+ "slug": "lord-jim",
+ "source": {
+  "name": "Project Gutenberg",
+  "id": 5658,
+  "title": "Lord Jim",
+  "url": "https://www.gutenberg.org/ebooks/5658"
+ },
+ "method": "full-text",
+ "auto": true,
+ "role": "page",
+ "label": null,
+ "words": 130208,
+ "sentences": 7506,
+ "hours_silent": 8.7,
+ "hours_aloud": 14.5,
+ "difficulty": {
+  "fk_grade": 7.0,
+  "words_per_sentence": 17.3,
+  "median_sentence": 13.0,
+  "long_sentence_share": 0.084,
+  "syllables_per_word": 1.34
+ },
+ "sentence_hist": [
+  0.2134,
+  0.1996,
+  0.1515,
+  0.1246,
+  0.0871,
+  0.0658,
+  0.0782,
+  0.0405,
+  0.0393
+ ],
+ "dialogue_share": 0.248,
+ "generated": "2026-12-10",
+ "vocabulary": {
+  "unique_words": 10570,
+  "ttr_1000": 0.454,
+  "rare_share": 0.0401,
+  "distinctive": [
+   {
+    "w": "stockade",
+    "n": 34
+   },
+   {
+    "w": "immobility",
+    "n": 16
+   },
+   {
+    "w": "certitude",
+    "n": 8
+   },
+   {
+    "w": "murmured",
+    "n": 22
+   },
+   {
+    "w": "verandah",
+    "n": 26
+   },
+   {
+    "w": "gleams",
+    "n": 8
+   },
+   {
+    "w": "stammered",
+    "n": 8
+   },
+   {
+    "w": "immensity",
+    "n": 10
+   },
+   {
+    "w": "sombre",
+    "n": 28
+   },
+   {
+    "w": "clasped",
+    "n": 12
+   },
+   {
+    "w": "muttered",
+    "n": 20
+   },
+   {
+    "w": "confounded",
+    "n": 19
+   },
+   {
+    "w": "mumbled",
+    "n": 15
+   },
+   {
+    "w": "leaped",
+    "n": 14
+   },
+   {
+    "w": "darted",
+    "n": 9
+   },
+   {
+    "w": "squall",
+    "n": 11
+   },
+   {
+    "w": "glared",
+    "n": 9
+   },
+   {
+    "w": "stillness",
+    "n": 22
+   },
+   {
+    "w": "murmur",
+    "n": 19
+   },
+   {
+    "w": "schooner",
+    "n": 22
+   },
+   {
+    "w": "motionless",
+    "n": 19
+   },
+   {
+    "w": "confound",
+    "n": 9
+   },
+   {
+    "w": "bally",
+    "n": 10
+   },
+   {
+    "w": "infernal",
+    "n": 18
+   }
+  ],
+  "words_to_know": [
+   {
+    "w": "stockade",
+    "n": 34
+   },
+   {
+    "w": "sombre",
+    "n": 28
+   },
+   {
+    "w": "verandah",
+    "n": 26
+   },
+   {
+    "w": "stillness",
+    "n": 22
+   },
+   {
+    "w": "schooner",
+    "n": 22
+   },
+   {
+    "w": "murmured",
+    "n": 22
+   },
+   {
+    "w": "muttered",
+    "n": 20
+   },
+   {
+    "w": "murmur",
+    "n": 19
+   },
+   {
+    "w": "motionless",
+    "n": 19
+   },
+   {
+    "w": "confounded",
+    "n": 19
+   },
+   {
+    "w": "infernal",
+    "n": 18
+   },
+   {
+    "w": "immobility",
+    "n": 16
+   },
+   {
+    "w": "glances",
+    "n": 16
+   },
+   {
+    "w": "mumbled",
+    "n": 15
+   },
+   {
+    "w": "leaped",
+    "n": 14
+   },
+   {
+    "w": "exclaimed",
+    "n": 12
+   },
+   {
+    "w": "clasped",
+    "n": 12
+   },
+   {
+    "w": "squall",
+    "n": 11
+   },
+   {
+    "w": "muffled",
+    "n": 11
+   },
+   {
+    "w": "earnestly",
+    "n": 11
+   },
+   {
+    "w": "pitiful",
+    "n": 10
+   },
+   {
+    "w": "immensity",
+    "n": 10
+   },
+   {
+    "w": "faintly",
+    "n": 10
+   },
+   {
+    "w": "eyelids",
+    "n": 10
+   },
+   {
+    "w": "darkened",
+    "n": 10
+   },
+   {
+    "w": "bally",
+    "n": 10
+   },
+   {
+    "w": "abject",
+    "n": 10
+   },
+   {
+    "w": "tiller",
+    "n": 9
+   },
+   {
+    "w": "swayed",
+    "n": 9
+   },
+   {
+    "w": "sighed",
+    "n": 9
+   }
+  ]
+ },
+ "chapters": [
+  {
+   "n": 1,
+   "label": "CHAPTER 1",
+   "title": null,
+   "words": 2101,
+   "aloud_min": 14,
+   "silent_min": 8
+  },
+  {
+   "n": 2,
+   "label": "CHAPTER 2",
+   "title": null,
+   "words": 2109,
+   "aloud_min": 14,
+   "silent_min": 8
+  },
+  {
+   "n": 3,
+   "label": "CHAPTER 3",
+   "title": null,
+   "words": 3270,
+   "aloud_min": 22,
+   "silent_min": 13
+  },
+  {
+   "n": 4,
+   "label": "CHAPTER 4",
+   "title": null,
+   "words": 1884,
+   "aloud_min": 13,
+   "silent_min": 8
+  },
+  {
+   "n": 5,
+   "label": "CHAPTER 5",
+   "title": null,
+   "words": 7228,
+   "aloud_min": 48,
+   "silent_min": 29
+  },
+  {
+   "n": 6,
+   "label": "CHAPTER 6",
+   "title": null,
+   "words": 6851,
+   "aloud_min": 46,
+   "silent_min": 27
+  },
+  {
+   "n": 7,
+   "label": "CHAPTER 7",
+   "title": null,
+   "words": 3767,
+   "aloud_min": 25,
+   "silent_min": 15
+  },
+  {
+   "n": 8,
+   "label": "CHAPTER 8",
+   "title": null,
+   "words": 3773,
+   "aloud_min": 25,
+   "silent_min": 15
+  },
+  {
+   "n": 9,
+   "label": "CHAPTER 9",
+   "title": null,
+   "words": 3467,
+   "aloud_min": 23,
+   "silent_min": 14
+  },
+  {
+   "n": 10,
+   "label": "CHAPTER 10",
+   "title": null,
+   "words": 4899,
+   "aloud_min": 33,
+   "silent_min": 20
+  },
+  {
+   "n": 11,
+   "label": "CHAPTER 11",
+   "title": null,
+   "words": 1596,
+   "aloud_min": 11,
+   "silent_min": 6
+  },
+  {
+   "n": 12,
+   "label": "CHAPTER 12",
+   "title": null,
+   "words": 3035,
+   "aloud_min": 20,
+   "silent_min": 12
+  },
+  {
+   "n": 13,
+   "label": "CHAPTER 13",
+   "title": null,
+   "words": 4157,
+   "aloud_min": 28,
+   "silent_min": 17
+  },
+  {
+   "n": 14,
+   "label": "CHAPTER 14",
+   "title": null,
+   "words": 4375,
+   "aloud_min": 29,
+   "silent_min": 18
+  },
+  {
+   "n": 15,
+   "label": "CHAPTER 15",
+   "title": null,
+   "words": 1639,
+   "aloud_min": 11,
+   "silent_min": 7
+  },
+  {
+   "n": 16,
+   "label": "CHAPTER 16",
+   "title": null,
+   "words": 2155,
+   "aloud_min": 14,
+   "silent_min": 9
+  },
+  {
+   "n": 17,
+   "label": "CHAPTER 17",
+   "title": null,
+   "words": 1308,
+   "aloud_min": 9,
+   "silent_min": 5
+  },
+  {
+   "n": 18,
+   "label": "CHAPTER 18",
+   "title": null,
+   "words": 3252,
+   "aloud_min": 22,
+   "silent_min": 13
+  },
+  {
+   "n": 19,
+   "label": "CHAPTER 19",
+   "title": null,
+   "words": 2280,
+   "aloud_min": 15,
+   "silent_min": 9
+  },
+  {
+   "n": 20,
+   "label": "CHAPTER 20",
+   "title": null,
+   "words": 4477,
+   "aloud_min": 30,
+   "silent_min": 18
+  },
+  {
+   "n": 21,
+   "label": "CHAPTER 21",
+   "title": null,
+   "words": 2630,
+   "aloud_min": 18,
+   "silent_min": 11
+  },
+  {
+   "n": 22,
+   "label": "CHAPTER 22",
+   "title": null,
+   "words": 2151,
+   "aloud_min": 14,
+   "silent_min": 9
+  },
+  {
+   "n": 23,
+   "label": "CHAPTER 23",
+   "title": null,
+   "words": 2925,
+   "aloud_min": 20,
+   "silent_min": 12
+  },
+  {
+   "n": 24,
+   "label": "CHAPTER 24",
+   "title": null,
+   "words": 2181,
+   "aloud_min": 15,
+   "silent_min": 9
+  },
+  {
+   "n": 25,
+   "label": "CHAPTER 25",
+   "title": null,
+   "words": 3056,
+   "aloud_min": 20,
+   "silent_min": 12
+  },
+  {
+   "n": 26,
+   "label": "CHAPTER 26",
+   "title": null,
+   "words": 2119,
+   "aloud_min": 14,
+   "silent_min": 8
+  },
+  {
+   "n": 27,
+   "label": "CHAPTER 27",
+   "title": null,
+   "words": 2256,
+   "aloud_min": 15,
+   "silent_min": 9
+  },
+  {
+   "n": 28,
+   "label": "CHAPTER 28",
+   "title": null,
+   "words": 2714,
+   "aloud_min": 18,
+   "silent_min": 11
+  },
+  {
+   "n": 29,
+   "label": "CHAPTER 29",
+   "title": null,
+   "words": 1937,
+   "aloud_min": 13,
+   "silent_min": 8
+  },
+  {
+   "n": 30,
+   "label": "CHAPTER 30",
+   "title": null,
+   "words": 2065,
+   "aloud_min": 14,
+   "silent_min": 8
+  },
+  {
+   "n": 31,
+   "label": "CHAPTER 31",
+   "title": null,
+   "words": 2556,
+   "aloud_min": 17,
+   "silent_min": 10
+  },
+  {
+   "n": 32,
+   "label": "CHAPTER 32",
+   "title": null,
+   "words": 1950,
+   "aloud_min": 13,
+   "silent_min": 8
+  },
+  {
+   "n": 33,
+   "label": "CHAPTER 33",
+   "title": null,
+   "words": 3376,
+   "aloud_min": 23,
+   "silent_min": 14
+  },
+  {
+   "n": 34,
+   "label": "CHAPTER 34",
+   "title": null,
+   "words": 3204,
+   "aloud_min": 21,
+   "silent_min": 13
+  },
+  {
+   "n": 35,
+   "label": "CHAPTER 35",
+   "title": null,
+   "words": 2185,
+   "aloud_min": 15,
+   "silent_min": 9
+  },
+  {
+   "n": 36,
+   "label": "CHAPTER 36",
+   "title": null,
+   "words": 2173,
+   "aloud_min": 14,
+   "silent_min": 9
+  },
+  {
+   "n": 37,
+   "label": "CHAPTER 37",
+   "title": null,
+   "words": 2563,
+   "aloud_min": 17,
+   "silent_min": 10
+  },
+  {
+   "n": 38,
+   "label": "CHAPTER 38",
+   "title": null,
+   "words": 2991,
+   "aloud_min": 20,
+   "silent_min": 12
+  },
+  {
+   "n": 39,
+   "label": "CHAPTER 39",
+   "title": null,
+   "words": 2506,
+   "aloud_min": 17,
+   "silent_min": 10
+  },
+  {
+   "n": 40,
+   "label": "CHAPTER 40",
+   "title": null,
+   "words": 3066,
+   "aloud_min": 20,
+   "silent_min": 12
+  },
+  {
+   "n": 41,
+   "label": "CHAPTER 41",
+   "title": null,
+   "words": 2032,
+   "aloud_min": 14,
+   "silent_min": 8
+  },
+  {
+   "n": 42,
+   "label": "CHAPTER 42",
+   "title": null,
+   "words": 2566,
+   "aloud_min": 17,
+   "silent_min": 10
+  },
+  {
+   "n": 43,
+   "label": "CHAPTER 43",
+   "title": null,
+   "words": 2432,
+   "aloud_min": 16,
+   "silent_min": 10
+  },
+  {
+   "n": 44,
+   "label": "CHAPTER 44",
+   "title": null,
+   "words": 1697,
+   "aloud_min": 11,
+   "silent_min": 7
+  },
+  {
+   "n": 45,
+   "label": "CHAPTER 45",
+   "title": null,
+   "words": 3254,
+   "aloud_min": 22,
+   "silent_min": 13
+  }
+ ],
+ "first_line": "He was an inch, perhaps two, under six feet, powerfully built, and he advanced straight at you with a slight stoop of the shoulders, head forward, and a fixed from-under stare which made you think of a charging bull.",
+ "arc": {
+  "points": [
+   1.887,
+   1.789,
+   1.695,
+   1.599,
+   1.461,
+   1.232,
+   1.005,
+   0.812,
+   0.604,
+   0.358,
+   0.138,
+   -0.031,
+   -0.208,
+   -0.305,
+   -0.414,
+   -0.502,
+   -0.642,
+   -0.739,
+   -0.807,
+   -0.876,
+   -1.013,
+   -1.061,
+   -1.114,
+   -1.12,
+   -1.14,
+   -1.067,
+   -0.951,
+   -0.781,
+   -0.622,
+   -0.465,
+   -0.386,
+   -0.35,
+   -0.349,
+   -0.319,
+   -0.336,
+   -0.453,
+   -0.617,
+   -0.737,
+   -0.756,
+   -0.766,
+   -0.693,
+   -0.555,
+   -0.412,
+   -0.225,
+   0.041,
+   0.321,
+   0.612,
+   0.853,
+   1.139,
+   1.36,
+   1.485,
+   1.581,
+   1.61,
+   1.608,
+   1.629,
+   1.625,
+   1.588,
+   1.493,
+   1.404,
+   1.456,
+   1.466,
+   1.484,
+   1.508,
+   1.414,
+   1.28,
+   1.143,
+   1.014,
+   0.849,
+   0.518,
+   0.243,
+   0.004,
+   -0.222,
+   -0.33,
+   -0.352,
+   -0.361,
+   -0.341,
+   -0.295,
+   -0.196,
+   -0.118,
+   -0.071,
+   -0.078,
+   -0.178,
+   -0.412,
+   -0.618,
+   -0.839,
+   -1.0,
+   -1.126,
+   -1.226,
+   -1.293,
+   -1.375,
+   -1.385,
+   -1.288,
+   -1.216,
+   -1.134,
+   -1.125,
+   -1.164,
+   -1.177,
+   -1.214,
+   -1.186,
+   -1.174
+  ],
+  "chapter_marks": [
+   0.0,
+   1.61,
+   3.23,
+   5.74,
+   7.19,
+   12.74,
+   18.0,
+   20.9,
+   23.8,
+   26.46,
+   30.22,
+   31.45,
+   33.78,
+   36.97,
+   40.33,
+   41.59,
+   43.24,
+   44.25,
+   46.75,
+   48.5,
+   51.93,
+   53.95,
+   55.61,
+   57.85,
+   59.53,
+   61.87,
+   63.5,
+   65.23,
+   67.32,
+   68.81,
+   70.39,
+   72.36,
+   73.85,
+   76.45,
+   78.91,
+   80.58,
+   82.25,
+   84.22,
+   86.52,
+   88.44,
+   90.8,
+   92.36,
+   94.33,
+   96.2,
+   97.5
+  ],
+  "method": "VADER sentence sentiment, 100 equal slices, smoothed, z-scored"
+ },
+ "cast": {
+  "nodes": [
+   {
+    "id": "Jim",
+    "mentions": 358,
+    "first_chapter": 1,
+    "by_chapter": [
+     12,
+     4,
+     9,
+     8,
+     3,
+     10,
+     6,
+     3,
+     6,
+     3,
+     0,
+     1,
+     6,
+     8,
+     3,
+     1,
+     0,
+     15,
+     7,
+     3,
+     7,
+     5,
+     6,
+     4,
+     11,
+     7,
+     12,
+     9,
+     12,
+     15,
+     20,
+     9,
+     11,
+     13,
+     8,
+     1,
+     5,
+     2,
+     21,
+     2,
+     8,
+     20,
+     18,
+     1,
+     23
+    ]
+   },
+   {
+    "id": "Stein",
+    "mentions": 94,
+    "first_chapter": 19,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     4,
+     15,
+     11,
+     9,
+     14,
+     4,
+     0,
+     2,
+     1,
+     3,
+     6,
+     4,
+     1,
+     0,
+     1,
+     0,
+     1,
+     1,
+     10,
+     0,
+     1,
+     0,
+     0,
+     0,
+     4,
+     0,
+     2
+    ]
+   },
+   {
+    "id": "Cornelius",
+    "mentions": 93,
+    "first_chapter": 21,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     1,
+     0,
+     2,
+     0,
+     0,
+     0,
+     0,
+     1,
+     6,
+     16,
+     7,
+     0,
+     5,
+     4,
+     1,
+     0,
+     1,
+     0,
+     11,
+     11,
+     1,
+     3,
+     17,
+     6,
+     0
+    ]
+   },
+   {
+    "id": "Itam",
+    "mentions": 80,
+    "first_chapter": 27,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     1,
+     0,
+     3,
+     0,
+     0,
+     2,
+     0,
+     2,
+     1,
+     0,
+     5,
+     0,
+     0,
+     0,
+     0,
+     5,
+     12,
+     17,
+     32
+    ]
+   },
+   {
+    "id": "Tamb",
+    "mentions": 79,
+    "first_chapter": 27,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     1,
+     0,
+     3,
+     0,
+     0,
+     2,
+     0,
+     2,
+     1,
+     0,
+     5,
+     0,
+     0,
+     0,
+     0,
+     5,
+     12,
+     16,
+     32
+    ]
+   },
+   {
+    "id": "Patusan",
+    "mentions": 78,
+    "first_chapter": 21,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     10,
+     6,
+     3,
+     2,
+     7,
+     0,
+     4,
+     9,
+     0,
+     3,
+     1,
+     1,
+     1,
+     1,
+     1,
+     3,
+     2,
+     2,
+     6,
+     4,
+     1,
+     4,
+     3,
+     1,
+     3
+    ]
+   },
+   {
+    "id": "Doramin",
+    "mentions": 60,
+    "first_chapter": 23,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     3,
+     0,
+     9,
+     5,
+     1,
+     3,
+     3,
+     1,
+     3,
+     0,
+     1,
+     0,
+     1,
+     1,
+     0,
+     1,
+     6,
+     2,
+     0,
+     6,
+     1,
+     1,
+     12
+    ]
+   },
+   {
+    "id": "Rajah",
+    "mentions": 53,
+    "first_chapter": 22,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     2,
+     3,
+     4,
+     12,
+     1,
+     1,
+     1,
+     1,
+     0,
+     2,
+     0,
+     0,
+     0,
+     2,
+     0,
+     0,
+     4,
+     8,
+     5,
+     0,
+     1,
+     6,
+     0,
+     0
+    ]
+   },
+   {
+    "id": "Waris",
+    "mentions": 39,
+    "first_chapter": 26,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     4,
+     5,
+     1,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     1,
+     0,
+     0,
+     0,
+     7,
+     1,
+     0,
+     2,
+     4,
+     7,
+     7
+    ]
+   },
+   {
+    "id": "Brierly",
+    "mentions": 38,
+    "first_chapter": 6,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     28,
+     2,
+     2,
+     0,
+     0,
+     0,
+     1,
+     1,
+     2,
+     0,
+     0,
+     0,
+     0,
+     1,
+     0,
+     1,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "id": "Dain",
+    "mentions": 38,
+    "first_chapter": 26,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     4,
+     5,
+     1,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     1,
+     0,
+     0,
+     0,
+     6,
+     1,
+     0,
+     2,
+     4,
+     7,
+     7
+    ]
+   },
+   {
+    "id": "Patna",
+    "mentions": 34,
+    "first_chapter": 2,
+    "by_chapter": [
+     0,
+     4,
+     3,
+     0,
+     8,
+     4,
+     1,
+     1,
+     1,
+     0,
+     0,
+     3,
+     2,
+     0,
+     0,
+     0,
+     1,
+     5,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     1,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "id": "Marlow",
+    "mentions": 31,
+    "first_chapter": 4,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     2,
+     1,
+     8,
+     0,
+     3,
+     0,
+     1,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     1,
+     0,
+     0,
+     1,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     8,
+     0,
+     4,
+     1,
+     1,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "id": "Bugis",
+    "mentions": 28,
+    "first_chapter": 25,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     2,
+     1,
+     2,
+     1,
+     1,
+     1,
+     2,
+     0,
+     0,
+     0,
+     0,
+     0,
+     2,
+     0,
+     3,
+     4,
+     0,
+     3,
+     3,
+     2,
+     1
+    ]
+   }
+  ],
+  "edges": [
+   {
+    "a": "Itam",
+    "b": "Tamb",
+    "w": 38
+   },
+   {
+    "a": "Jim",
+    "b": "Patusan",
+    "w": 32
+   },
+   {
+    "a": "Doramin",
+    "b": "Jim",
+    "w": 27
+   },
+   {
+    "a": "Jim",
+    "b": "Stein",
+    "w": 26
+   },
+   {
+    "a": "Cornelius",
+    "b": "Jim",
+    "w": 24
+   },
+   {
+    "a": "Itam",
+    "b": "Jim",
+    "w": 24
+   },
+   {
+    "a": "Jim",
+    "b": "Tamb",
+    "w": 24
+   },
+   {
+    "a": "Dain",
+    "b": "Waris",
+    "w": 23
+   },
+   {
+    "a": "Jim",
+    "b": "Rajah",
+    "w": 20
+   },
+   {
+    "a": "Bugis",
+    "b": "Jim",
+    "w": 16
+   },
+   {
+    "a": "Jim",
+    "b": "Waris",
+    "w": 15
+   },
+   {
+    "a": "Dain",
+    "b": "Jim",
+    "w": 15
+   },
+   {
+    "a": "Patusan",
+    "b": "Rajah",
+    "w": 14
+   },
+   {
+    "a": "Patusan",
+    "b": "Stein",
+    "w": 13
+   },
+   {
+    "a": "Cornelius",
+    "b": "Patusan",
+    "w": 12
+   },
+   {
+    "a": "Doramin",
+    "b": "Patusan",
+    "w": 12
+   },
+   {
+    "a": "Doramin",
+    "b": "Waris",
+    "w": 12
+   },
+   {
+    "a": "Dain",
+    "b": "Doramin",
+    "w": 12
+   },
+   {
+    "a": "Bugis",
+    "b": "Doramin",
+    "w": 11
+   },
+   {
+    "a": "Itam",
+    "b": "Waris",
+    "w": 11
+   },
+   {
+    "a": "Dain",
+    "b": "Itam",
+    "w": 11
+   },
+   {
+    "a": "Tamb",
+    "b": "Waris",
+    "w": 11
+   },
+   {
+    "a": "Dain",
+    "b": "Tamb",
+    "w": 11
+   },
+   {
+    "a": "Bugis",
+    "b": "Patusan",
+    "w": 10
+   },
+   {
+    "a": "Doramin",
+    "b": "Stein",
+    "w": 9
+   },
+   {
+    "a": "Cornelius",
+    "b": "Rajah",
+    "w": 9
+   },
+   {
+    "a": "Doramin",
+    "b": "Rajah",
+    "w": 9
+   },
+   {
+    "a": "Bugis",
+    "b": "Rajah",
+    "w": 9
+   },
+   {
+    "a": "Bugis",
+    "b": "Cornelius",
+    "w": 9
+   },
+   {
+    "a": "Jim",
+    "b": "Patna",
+    "w": 8
+   },
+   {
+    "a": "Brierly",
+    "b": "Jim",
+    "w": 8
+   },
+   {
+    "a": "Cornelius",
+    "b": "Stein",
+    "w": 8
+   },
+   {
+    "a": "Patusan",
+    "b": "Waris",
+    "w": 8
+   },
+   {
+    "a": "Dain",
+    "b": "Patusan",
+    "w": 8
+   },
+   {
+    "a": "Jim",
+    "b": "Marlow",
+    "w": 7
+   },
+   {
+    "a": "Bugis",
+    "b": "Waris",
+    "w": 7
+   },
+   {
+    "a": "Bugis",
+    "b": "Dain",
+    "w": 7
+   },
+   {
+    "a": "Itam",
+    "b": "Patusan",
+    "w": 7
+   },
+   {
+    "a": "Patusan",
+    "b": "Tamb",
+    "w": 7
+   },
+   {
+    "a": "Cornelius",
+    "b": "Doramin",
+    "w": 7
+   },
+   {
+    "a": "Doramin",
+    "b": "Itam",
+    "w": 7
+   },
+   {
+    "a": "Doramin",
+    "b": "Tamb",
+    "w": 7
+   },
+   {
+    "a": "Rajah",
+    "b": "Stein",
+    "w": 6
+   },
+   {
+    "a": "Bugis",
+    "b": "Stein",
+    "w": 6
+   },
+   {
+    "a": "Stein",
+    "b": "Waris",
+    "w": 5
+   },
+   {
+    "a": "Dain",
+    "b": "Stein",
+    "w": 5
+   },
+   {
+    "a": "Rajah",
+    "b": "Waris",
+    "w": 5
+   },
+   {
+    "a": "Dain",
+    "b": "Rajah",
+    "w": 5
+   },
+   {
+    "a": "Itam",
+    "b": "Stein",
+    "w": 5
+   },
+   {
+    "a": "Bugis",
+    "b": "Itam",
+    "w": 5
+   },
+   {
+    "a": "Stein",
+    "b": "Tamb",
+    "w": 5
+   },
+   {
+    "a": "Bugis",
+    "b": "Tamb",
+    "w": 5
+   },
+   {
+    "a": "Brierly",
+    "b": "Marlow",
+    "w": 4
+   },
+   {
+    "a": "Cornelius",
+    "b": "Itam",
+    "w": 4
+   },
+   {
+    "a": "Cornelius",
+    "b": "Tamb",
+    "w": 4
+   },
+   {
+    "a": "Brierly",
+    "b": "Patna",
+    "w": 2
+   },
+   {
+    "a": "Marlow",
+    "b": "Patna",
+    "w": 2
+   },
+   {
+    "a": "Brierly",
+    "b": "Stein",
+    "w": 2
+   },
+   {
+    "a": "Itam",
+    "b": "Rajah",
+    "w": 2
+   },
+   {
+    "a": "Rajah",
+    "b": "Tamb",
+    "w": 2
+   },
+   {
+    "a": "Cornelius",
+    "b": "Waris",
+    "w": 2
+   },
+   {
+    "a": "Cornelius",
+    "b": "Dain",
+    "w": 2
+   }
+  ],
+  "method": "Name mentions; two characters are linked when named in the same paragraph (2+ times). Names found automatically: the most-named capitalised words, which can include places."
+ }
+}

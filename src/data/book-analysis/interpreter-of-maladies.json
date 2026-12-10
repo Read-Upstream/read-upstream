@@ -1,0 +1,591 @@
+{
+ "slug": "interpreter-of-maladies",
+ "source": {
+  "name": "HathiTrust",
+  "id": "hvd.32044121217780",
+  "title": "Interpreter of maladies : stories /",
+  "url": "https://babel.hathitrust.org/cgi/pt?id=hvd.32044121217780",
+  "edition": "1999"
+ },
+ "method": "word-counts",
+ "auto": true,
+ "role": "page",
+ "label": null,
+ "words": 61864,
+ "sentences": 4241,
+ "pages": 207,
+ "hours_silent": 4.1,
+ "hours_aloud": 6.9,
+ "difficulty": {
+  "fk_grade": 6.1,
+  "words_per_sentence": 14.6,
+  "median_sentence": null,
+  "long_sentence_share": null,
+  "syllables_per_word": 1.36
+ },
+ "dialogue_share": null,
+ "generated": "2026-12-10",
+ "vocabulary": {
+  "unique_words": 7307,
+  "ttr_1000": 0.457,
+  "rare_share": 0.0335,
+  "distinctive": [
+   {
+    "w": "saleswoman",
+    "n": 8
+   },
+   {
+    "w": "sari",
+    "n": 33
+   },
+   {
+    "w": "stairwell",
+    "n": 15
+   },
+   {
+    "w": "quilts",
+    "n": 11
+   },
+   {
+    "w": "puffed",
+    "n": 9
+   },
+   {
+    "w": "mantel",
+    "n": 9
+   },
+   {
+    "w": "nodded",
+    "n": 21
+   },
+   {
+    "w": "draped",
+    "n": 11
+   },
+   {
+    "w": "glanced",
+    "n": 9
+   },
+   {
+    "w": "parlor",
+    "n": 11
+   },
+   {
+    "w": "paused",
+    "n": 12
+   },
+   {
+    "w": "shrugged",
+    "n": 10
+   },
+   {
+    "w": "drawers",
+    "n": 11
+   },
+   {
+    "w": "sneakers",
+    "n": 14
+   },
+   {
+    "w": "startled",
+    "n": 8
+   },
+   {
+    "w": "knuckles",
+    "n": 8
+   },
+   {
+    "w": "broom",
+    "n": 10
+   },
+   {
+    "w": "downstairs",
+    "n": 19
+   },
+   {
+    "w": "evenings",
+    "n": 15
+   },
+   {
+    "w": "staircase",
+    "n": 13
+   },
+   {
+    "w": "slippers",
+    "n": 8
+   },
+   {
+    "w": "bracelets",
+    "n": 8
+   },
+   {
+    "w": "leaned",
+    "n": 8
+   },
+   {
+    "w": "stared",
+    "n": 12
+   }
+  ],
+  "words_to_know": [
+   {
+    "w": "stairwell",
+    "n": 15
+   },
+   {
+    "w": "quilts",
+    "n": 11
+   },
+   {
+    "w": "draped",
+    "n": 11
+   },
+   {
+    "w": "puffed",
+    "n": 9
+   },
+   {
+    "w": "mantel",
+    "n": 9
+   },
+   {
+    "w": "glanced",
+    "n": 9
+   },
+   {
+    "w": "saleswoman",
+    "n": 8
+   },
+   {
+    "w": "vermilion",
+    "n": 7
+   },
+   {
+    "w": "saris",
+    "n": 7
+   },
+   {
+    "w": "samosas",
+    "n": 7
+   },
+   {
+    "w": "cornflakes",
+    "n": 7
+   },
+   {
+    "w": "collapsible",
+    "n": 7
+   },
+   {
+    "w": "basins",
+    "n": 7
+   },
+   {
+    "w": "sweatpants",
+    "n": 6
+   },
+   {
+    "w": "prickly",
+    "n": 6
+   },
+   {
+    "w": "peels",
+    "n": 6
+   },
+   {
+    "w": "lentils",
+    "n": 6
+   },
+   {
+    "w": "hollered",
+    "n": 6
+   },
+   {
+    "w": "hanger",
+    "n": 6
+   },
+   {
+    "w": "gazed",
+    "n": 6
+   },
+   {
+    "w": "crammed",
+    "n": 6
+   },
+   {
+    "w": "banister",
+    "n": 6
+   },
+   {
+    "w": "sweaters",
+    "n": 5
+   },
+   {
+    "w": "shutters",
+    "n": 5
+   },
+   {
+    "w": "shaded",
+    "n": 5
+   },
+   {
+    "w": "rearview",
+    "n": 5
+   },
+   {
+    "w": "overcoat",
+    "n": 5
+   },
+   {
+    "w": "memorize",
+    "n": 5
+   },
+   {
+    "w": "guidebook",
+    "n": 5
+   },
+   {
+    "w": "glancing",
+    "n": 5
+   }
+  ]
+ },
+ "arc": {
+  "points": [
+   0.856,
+   0.7,
+   0.36,
+   0.124,
+   -0.037,
+   -0.371,
+   -0.558,
+   -0.748,
+   -0.942,
+   -1.247,
+   -1.38,
+   -1.21,
+   -1.069,
+   -1.007,
+   -0.904,
+   -0.863,
+   -0.829,
+   -0.771,
+   -0.611,
+   -0.5,
+   -0.488,
+   -0.438,
+   -0.17,
+   0.051,
+   0.316,
+   0.557,
+   0.639,
+   0.691,
+   0.717,
+   0.639,
+   0.526,
+   0.197,
+   -0.08,
+   -0.429,
+   -0.704,
+   -0.7,
+   -0.671,
+   -0.61,
+   -0.338,
+   -0.03,
+   0.313,
+   0.678,
+   1.162,
+   1.594,
+   1.773,
+   1.95,
+   2.13,
+   2.116,
+   2.088,
+   2.038,
+   1.938,
+   1.686,
+   1.356,
+   1.186,
+   0.968,
+   0.714,
+   0.541,
+   0.331,
+   0.086,
+   -0.225,
+   -0.419,
+   -0.468,
+   -0.649,
+   -0.787,
+   -0.845,
+   -0.96,
+   -0.971,
+   -0.805,
+   -0.357,
+   0.074,
+   0.451,
+   0.921,
+   1.279,
+   1.524,
+   1.766,
+   1.8,
+   1.671,
+   1.181,
+   0.599,
+   0.12,
+   -0.366,
+   -0.643,
+   -0.816,
+   -0.888,
+   -0.836,
+   -0.78,
+   -0.623,
+   -0.395,
+   -0.39,
+   -0.397,
+   -0.567,
+   -0.741,
+   -1.031,
+   -1.342,
+   -1.415,
+   -1.345,
+   -1.452,
+   -1.443,
+   -1.427,
+   -1.323
+  ],
+  "chapter_marks": [],
+  "method": "VADER word sentiment on each page's word counts (no text), 100 equal slices, smoothed, z-scored"
+ },
+ "cast": {
+  "nodes": [
+   {
+    "id": "Sen",
+    "mentions": 143,
+    "first_chapter": 1,
+    "by_chapter": [
+     2,
+     0,
+     0,
+     0,
+     0,
+     38,
+     103,
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "id": "Das",
+    "mentions": 112,
+    "first_chapter": 3,
+    "by_chapter": [
+     0,
+     0,
+     64,
+     48,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "id": "Eliot",
+    "mentions": 108,
+    "first_chapter": 6,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     48,
+     60,
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "id": "Kapasi",
+    "mentions": 104,
+    "first_chapter": 3,
+    "by_chapter": [
+     0,
+     0,
+     65,
+     39,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "id": "Miranda",
+    "mentions": 102,
+    "first_chapter": 5,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     0,
+     64,
+     38,
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "id": "Shoba",
+    "mentions": 69,
+    "first_chapter": 1,
+    "by_chapter": [
+     58,
+     11,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "id": "Pirzada",
+    "mentions": 67,
+    "first_chapter": 1,
+    "by_chapter": [
+     2,
+     46,
+     19,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "id": "Twinkle",
+    "mentions": 61,
+    "first_chapter": 7,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     13,
+     48,
+     0,
+     0
+    ]
+   },
+   {
+    "id": "Boori",
+    "mentions": 60,
+    "first_chapter": 4,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     45,
+     15,
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "id": "Shukumar",
+    "mentions": 55,
+    "first_chapter": 1,
+    "by_chapter": [
+     45,
+     10,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "id": "Bibi",
+    "mentions": 49,
+    "first_chapter": 1,
+    "by_chapter": [
+     2,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     6,
+     41,
+     0
+    ]
+   },
+   {
+    "id": "Sanjeev",
+    "mentions": 49,
+    "first_chapter": 7,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     9,
+     40,
+     0,
+     0
+    ]
+   }
+  ],
+  "edges": [
+   {
+    "a": "Das",
+    "b": "Kapasi",
+    "w": 25
+   },
+   {
+    "a": "Eliot",
+    "b": "Sen",
+    "w": 25
+   },
+   {
+    "a": "Shoba",
+    "b": "Shukumar",
+    "w": 20
+   },
+   {
+    "a": "Sanjeev",
+    "b": "Twinkle",
+    "w": 19
+   }
+  ],
+  "slices": 10,
+  "method": "The most-named proper nouns in HathiTrust's per-page word counts (can include places). Two are linked when named on the same page 3+ times. Columns are tenths of the book."
+ }
+}

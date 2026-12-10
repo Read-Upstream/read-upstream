@@ -1,0 +1,671 @@
+{
+ "slug": "the-art-of-the-soluble",
+ "source": {
+  "name": "HathiTrust",
+  "id": "uc1.b3258546",
+  "title": "The art of the soluble",
+  "url": "https://babel.hathitrust.org/cgi/pt?id=uc1.b3258546",
+  "edition": "1967"
+ },
+ "method": "word-counts",
+ "auto": true,
+ "role": "page",
+ "label": null,
+ "words": 44657,
+ "sentences": 1715,
+ "pages": 156,
+ "hours_silent": 3.0,
+ "hours_aloud": 5.0,
+ "difficulty": {
+  "fk_grade": 14.0,
+  "words_per_sentence": 26.0,
+  "median_sentence": null,
+  "long_sentence_share": null,
+  "syllables_per_word": 1.64
+ },
+ "dialogue_share": null,
+ "generated": "2026-12-10",
+ "vocabulary": {
+  "unique_words": 6193,
+  "ttr_1000": 0.445,
+  "rare_share": 0.0457,
+  "distinctive": [
+   {
+    "w": "behaviourism",
+    "n": 10
+   },
+   {
+    "w": "genetical",
+    "n": 14
+   },
+   {
+    "w": "orderliness",
+    "n": 9
+   },
+   {
+    "w": "improbability",
+    "n": 9
+   },
+   {
+    "w": "philosophic",
+    "n": 16
+   },
+   {
+    "w": "embryology",
+    "n": 14
+   },
+   {
+    "w": "deductive",
+    "n": 20
+   },
+   {
+    "w": "hypotheses",
+    "n": 61
+   },
+   {
+    "w": "inductive",
+    "n": 24
+   },
+   {
+    "w": "heredity",
+    "n": 8
+   },
+   {
+    "w": "thermodynamic",
+    "n": 13
+   },
+   {
+    "w": "psychosocial",
+    "n": 10
+   },
+   {
+    "w": "connotation",
+    "n": 8
+   },
+   {
+    "w": "hypothesis",
+    "n": 67
+   },
+   {
+    "w": "entropy",
+    "n": 16
+   },
+   {
+    "w": "biologists",
+    "n": 13
+   },
+   {
+    "w": "imaginative",
+    "n": 21
+   },
+   {
+    "w": "induction",
+    "n": 32
+   },
+   {
+    "w": "conception",
+    "n": 34
+   },
+   {
+    "w": "evolution",
+    "n": 154
+   },
+   {
+    "w": "anatomical",
+    "n": 8
+   },
+   {
+    "w": "biologist",
+    "n": 11
+   },
+   {
+    "w": "deduction",
+    "n": 14
+   },
+   {
+    "w": "discoveries",
+    "n": 24
+   }
+  ],
+  "words_to_know": [
+   {
+    "w": "hypotheses",
+    "n": 61
+   },
+   {
+    "w": "inductive",
+    "n": 24
+   },
+   {
+    "w": "deductive",
+    "n": 20
+   },
+   {
+    "w": "philosophic",
+    "n": 16
+   },
+   {
+    "w": "entropy",
+    "n": 16
+   },
+   {
+    "w": "embryology",
+    "n": 14
+   },
+   {
+    "w": "thermodynamic",
+    "n": 13
+   },
+   {
+    "w": "biologists",
+    "n": 13
+   },
+   {
+    "w": "psychosocial",
+    "n": 10
+   },
+   {
+    "w": "improbability",
+    "n": 9
+   },
+   {
+    "w": "heredity",
+    "n": 8
+   },
+   {
+    "w": "connotation",
+    "n": 8
+   },
+   {
+    "w": "anatomical",
+    "n": 8
+   },
+   {
+    "w": "nucleic",
+    "n": 7
+   },
+   {
+    "w": "neurotic",
+    "n": 7
+   },
+   {
+    "w": "methodological",
+    "n": 7
+   },
+   {
+    "w": "matrices",
+    "n": 7
+   },
+   {
+    "w": "unconsciously",
+    "n": 6
+   },
+   {
+    "w": "supposition",
+    "n": 6
+   },
+   {
+    "w": "obscurity",
+    "n": 6
+   },
+   {
+    "w": "manifestations",
+    "n": 6
+   },
+   {
+    "w": "intelligible",
+    "n": 6
+   },
+   {
+    "w": "improbable",
+    "n": 6
+   },
+   {
+    "w": "embryos",
+    "n": 6
+   },
+   {
+    "w": "embryonic",
+    "n": 6
+   },
+   {
+    "w": "earthworm",
+    "n": 6
+   },
+   {
+    "w": "contrived",
+    "n": 6
+   },
+   {
+    "w": "anatomist",
+    "n": 6
+   },
+   {
+    "w": "zoology",
+    "n": 5
+   },
+   {
+    "w": "reverence",
+    "n": 5
+   }
+  ]
+ },
+ "arc": {
+  "points": [
+   -0.241,
+   -0.064,
+   0.033,
+   0.111,
+   0.119,
+   0.181,
+   0.309,
+   0.364,
+   0.5,
+   0.526,
+   0.538,
+   0.61,
+   0.755,
+   1.016,
+   1.33,
+   1.533,
+   1.797,
+   1.873,
+   1.983,
+   2.025,
+   1.983,
+   1.77,
+   1.43,
+   1.02,
+   0.638,
+   0.265,
+   0.077,
+   -0.18,
+   -0.471,
+   -0.716,
+   -0.858,
+   -0.963,
+   -1.07,
+   -1.194,
+   -1.336,
+   -1.551,
+   -1.692,
+   -1.731,
+   -1.778,
+   -1.785,
+   -1.764,
+   -1.664,
+   -1.557,
+   -1.52,
+   -1.453,
+   -1.372,
+   -1.314,
+   -1.234,
+   -1.231,
+   -1.136,
+   -1.081,
+   -0.976,
+   -0.754,
+   -0.542,
+   -0.367,
+   -0.178,
+   0.034,
+   0.331,
+   0.531,
+   0.744,
+   0.936,
+   1.057,
+   1.161,
+   1.295,
+   1.41,
+   1.457,
+   1.342,
+   1.225,
+   1.081,
+   0.978,
+   0.879,
+   0.794,
+   0.694,
+   0.532,
+   0.403,
+   0.386,
+   0.321,
+   0.249,
+   0.095,
+   -0.064,
+   -0.281,
+   -0.51,
+   -0.632,
+   -0.74,
+   -0.824,
+   -0.78,
+   -0.698,
+   -0.607,
+   -0.512,
+   -0.366,
+   -0.218,
+   -0.129,
+   -0.028,
+   0.044,
+   -0.008,
+   -0.089,
+   -0.107,
+   -0.118,
+   -0.135,
+   -0.144
+  ],
+  "chapter_marks": [],
+  "method": "VADER word sentiment on each page's word counts (no text), 100 equal slices, smoothed, z-scored"
+ },
+ "cast": {
+  "nodes": [
+   {
+    "id": "D'Arcy",
+    "mentions": 70,
+    "first_chapter": 1,
+    "by_chapter": [
+     15,
+     53,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     2
+    ]
+   },
+   {
+    "id": "Darwin",
+    "mentions": 63,
+    "first_chapter": 1,
+    "by_chapter": [
+     3,
+     0,
+     1,
+     39,
+     6,
+     0,
+     1,
+     2,
+     6,
+     5
+    ]
+   },
+   {
+    "id": "Spencer",
+    "mentions": 54,
+    "first_chapter": 1,
+    "by_chapter": [
+     8,
+     1,
+     38,
+     6,
+     0,
+     0,
+     0,
+     0,
+     0,
+     1
+    ]
+   },
+   {
+    "id": "Koestler",
+    "mentions": 53,
+    "first_chapter": 1,
+    "by_chapter": [
+     2,
+     0,
+     0,
+     0,
+     4,
+     45,
+     0,
+     0,
+     0,
+     2
+    ]
+   },
+   {
+    "id": "Teilhard",
+    "mentions": 44,
+    "first_chapter": 1,
+    "by_chapter": [
+     3,
+     0,
+     3,
+     1,
+     33,
+     0,
+     0,
+     0,
+     0,
+     4
+    ]
+   },
+   {
+    "id": "London",
+    "mentions": 41,
+    "first_chapter": 1,
+    "by_chapter": [
+     2,
+     0,
+     7,
+     2,
+     2,
+     3,
+     1,
+     3,
+     16,
+     5
+    ]
+   },
+   {
+    "id": "Whewell",
+    "mentions": 29,
+    "first_chapter": 9,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     10,
+     19
+    ]
+   },
+   {
+    "id": "Mill",
+    "mentions": 28,
+    "first_chapter": 8,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     2,
+     18,
+     8
+    ]
+   },
+   {
+    "id": "Bacon",
+    "mentions": 25,
+    "first_chapter": 1,
+    "by_chapter": [
+     3,
+     1,
+     0,
+     0,
+     0,
+     0,
+     0,
+     8,
+     9,
+     4
+    ]
+   },
+   {
+    "id": "Thompson",
+    "mentions": 18,
+    "first_chapter": 1,
+    "by_chapter": [
+     8,
+     7,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     3
+    ]
+   },
+   {
+    "id": "Thomas",
+    "mentions": 18,
+    "first_chapter": 1,
+    "by_chapter": [
+     4,
+     0,
+     0,
+     0,
+     0,
+     1,
+     1,
+     2,
+     5,
+     5
+    ]
+   },
+   {
+    "id": "John",
+    "mentions": 17,
+    "first_chapter": 1,
+    "by_chapter": [
+     3,
+     0,
+     0,
+     0,
+     1,
+     0,
+     0,
+     1,
+     8,
+     4
+    ]
+   }
+  ],
+  "edges": [
+   {
+    "a": "D'Arcy",
+    "b": "Thompson",
+    "w": 10
+   },
+   {
+    "a": "Bacon",
+    "b": "London",
+    "w": 8
+   },
+   {
+    "a": "Bacon",
+    "b": "John",
+    "w": 6
+   },
+   {
+    "a": "Bacon",
+    "b": "Thomas",
+    "w": 6
+   },
+   {
+    "a": "John",
+    "b": "London",
+    "w": 6
+   },
+   {
+    "a": "London",
+    "b": "Thomas",
+    "w": 5
+   },
+   {
+    "a": "Darwin",
+    "b": "London",
+    "w": 5
+   },
+   {
+    "a": "John",
+    "b": "Mill",
+    "w": 5
+   },
+   {
+    "a": "Spencer",
+    "b": "Teilhard",
+    "w": 4
+   },
+   {
+    "a": "John",
+    "b": "Teilhard",
+    "w": 4
+   },
+   {
+    "a": "Bacon",
+    "b": "Darwin",
+    "w": 4
+   },
+   {
+    "a": "London",
+    "b": "Spencer",
+    "w": 4
+   },
+   {
+    "a": "Bacon",
+    "b": "Mill",
+    "w": 4
+   },
+   {
+    "a": "London",
+    "b": "Mill",
+    "w": 4
+   },
+   {
+    "a": "John",
+    "b": "Thomas",
+    "w": 4
+   },
+   {
+    "a": "Bacon",
+    "b": "D'Arcy",
+    "w": 3
+   },
+   {
+    "a": "Koestler",
+    "b": "Thomas",
+    "w": 3
+   },
+   {
+    "a": "London",
+    "b": "Whewell",
+    "w": 3
+   },
+   {
+    "a": "Bacon",
+    "b": "Whewell",
+    "w": 3
+   },
+   {
+    "a": "Mill",
+    "b": "Whewell",
+    "w": 3
+   }
+  ],
+  "slices": 10,
+  "method": "The most-named proper nouns in HathiTrust's per-page word counts (can include places). Two are linked when named on the same page 3+ times. Columns are tenths of the book."
+ }
+}

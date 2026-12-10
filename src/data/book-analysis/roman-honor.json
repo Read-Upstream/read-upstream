@@ -1,0 +1,901 @@
+{
+ "slug": "roman-honor",
+ "source": {
+  "name": "HathiTrust",
+  "id": "hvd.32044066207168",
+  "title": "Roman honor : the fire in the bones /",
+  "url": "https://babel.hathitrust.org/cgi/pt?id=hvd.32044066207168",
+  "edition": "2001"
+ },
+ "method": "word-counts",
+ "auto": true,
+ "role": "page",
+ "label": null,
+ "words": 159344,
+ "sentences": 8628,
+ "pages": 333,
+ "hours_silent": 10.6,
+ "hours_aloud": 17.7,
+ "difficulty": {
+  "fk_grade": 11.6,
+  "words_per_sentence": 18.5,
+  "median_sentence": null,
+  "long_sentence_share": null,
+  "syllables_per_word": 1.69
+ },
+ "dialogue_share": null,
+ "generated": "2026-12-10",
+ "vocabulary": {
+  "unique_words": 21719,
+  "ttr_1000": 0.53,
+  "rare_share": 0.1075,
+  "distinctive": [
+   {
+    "w": "virtutis",
+    "n": 20
+   },
+   {
+    "w": "animi",
+    "n": 32
+   },
+   {
+    "w": "esset",
+    "n": 19
+   },
+   {
+    "w": "quidem",
+    "n": 33
+   },
+   {
+    "w": "neque",
+    "n": 38
+   },
+   {
+    "w": "etiam",
+    "n": 54
+   },
+   {
+    "w": "suppliant",
+    "n": 32
+   },
+   {
+    "w": "exempla",
+    "n": 17
+   },
+   {
+    "w": "officiis",
+    "n": 26
+   },
+   {
+    "w": "exemplum",
+    "n": 13
+   },
+   {
+    "w": "oratoria",
+    "n": 22
+   },
+   {
+    "w": "gloriosus",
+    "n": 11
+   },
+   {
+    "w": "tamen",
+    "n": 28
+   },
+   {
+    "w": "quisque",
+    "n": 12
+   },
+   {
+    "w": "providentia",
+    "n": 11
+   },
+   {
+    "w": "potestas",
+    "n": 32
+   },
+   {
+    "w": "multo",
+    "n": 11
+   },
+   {
+    "w": "ipsi",
+    "n": 9
+   },
+   {
+    "w": "otium",
+    "n": 20
+   },
+   {
+    "w": "atque",
+    "n": 47
+   },
+   {
+    "w": "oratore",
+    "n": 13
+   },
+   {
+    "w": "patres",
+    "n": 8
+   },
+   {
+    "w": "potest",
+    "n": 18
+   },
+   {
+    "w": "confessio",
+    "n": 22
+   }
+  ],
+  "words_to_know": [
+   {
+    "w": "virtus",
+    "n": 95
+   },
+   {
+    "w": "fides",
+    "n": 62
+   },
+   {
+    "w": "animus",
+    "n": 59
+   },
+   {
+    "w": "blushing",
+    "n": 58
+   },
+   {
+    "w": "dishonor",
+    "n": 48
+   },
+   {
+    "w": "nihil",
+    "n": 43
+   },
+   {
+    "w": "pater",
+    "n": 40
+   },
+   {
+    "w": "shamed",
+    "n": 38
+   },
+   {
+    "w": "supplication",
+    "n": 35
+   },
+   {
+    "w": "indulgence",
+    "n": 35
+   },
+   {
+    "w": "vitae",
+    "n": 32
+   },
+   {
+    "w": "modesty",
+    "n": 31
+   },
+   {
+    "w": "omnia",
+    "n": 29
+   },
+   {
+    "w": "dignitas",
+    "n": 28
+   },
+   {
+    "w": "decorum",
+    "n": 28
+   },
+   {
+    "w": "omnium",
+    "n": 27
+   },
+   {
+    "w": "orator",
+    "n": 24
+   },
+   {
+    "w": "inadequacy",
+    "n": 23
+   },
+   {
+    "w": "emperors",
+    "n": 23
+   },
+   {
+    "w": "formalized",
+    "n": 22
+   },
+   {
+    "w": "confesses",
+    "n": 22
+   },
+   {
+    "w": "paradoxically",
+    "n": 21
+   },
+   {
+    "w": "natura",
+    "n": 21
+   },
+   {
+    "w": "maior",
+    "n": 21
+   },
+   {
+    "w": "animo",
+    "n": 21
+   },
+   {
+    "w": "plebs",
+    "n": 20
+   },
+   {
+    "w": "aristocratic",
+    "n": 20
+   },
+   {
+    "w": "republica",
+    "n": 19
+   },
+   {
+    "w": "nulla",
+    "n": 19
+   },
+   {
+    "w": "clemency",
+    "n": 19
+   }
+  ]
+ },
+ "arc": {
+  "points": [
+   1.314,
+   1.256,
+   1.265,
+   1.295,
+   1.31,
+   1.256,
+   1.198,
+   1.203,
+   1.275,
+   1.289,
+   1.337,
+   1.31,
+   1.244,
+   1.205,
+   1.236,
+   1.283,
+   1.303,
+   1.29,
+   1.292,
+   1.306,
+   1.326,
+   1.344,
+   1.282,
+   1.15,
+   1.008,
+   0.909,
+   0.831,
+   0.752,
+   0.595,
+   0.463,
+   0.368,
+   0.345,
+   0.334,
+   0.316,
+   0.249,
+   0.16,
+   0.061,
+   -0.0,
+   -0.057,
+   -0.176,
+   -0.306,
+   -0.387,
+   -0.457,
+   -0.486,
+   -0.476,
+   -0.402,
+   -0.319,
+   -0.203,
+   0.024,
+   0.28,
+   0.462,
+   0.587,
+   0.624,
+   0.637,
+   0.571,
+   0.495,
+   0.358,
+   0.11,
+   -0.201,
+   -0.464,
+   -0.653,
+   -0.753,
+   -0.824,
+   -0.858,
+   -0.865,
+   -0.854,
+   -0.791,
+   -0.659,
+   -0.548,
+   -0.486,
+   -0.531,
+   -0.663,
+   -0.842,
+   -1.052,
+   -1.261,
+   -1.486,
+   -1.819,
+   -2.112,
+   -2.317,
+   -2.396,
+   -2.35,
+   -2.178,
+   -1.954,
+   -1.7,
+   -1.403,
+   -0.976,
+   -0.592,
+   -0.318,
+   -0.11,
+   -0.016,
+   -0.038,
+   -0.061,
+   -0.096,
+   -0.186,
+   -0.343,
+   -0.508,
+   -0.583,
+   -0.655,
+   -0.68,
+   -0.655
+  ],
+  "chapter_marks": [],
+  "method": "VADER word sentiment on each page's word counts (no text), 100 equal slices, smoothed, z-scored"
+ },
+ "cast": {
+  "nodes": [
+   {
+    "id": "Roman",
+    "mentions": 837,
+    "first_chapter": 1,
+    "by_chapter": [
+     133,
+     107,
+     100,
+     61,
+     63,
+     65,
+     69,
+     47,
+     62,
+     130
+    ]
+   },
+   {
+    "id": "Cicero",
+    "mentions": 422,
+    "first_chapter": 1,
+    "by_chapter": [
+     20,
+     59,
+     51,
+     40,
+     68,
+     43,
+     59,
+     29,
+     40,
+     13
+    ]
+   },
+   {
+    "id": "Rome",
+    "mentions": 301,
+    "first_chapter": 1,
+    "by_chapter": [
+     28,
+     31,
+     31,
+     28,
+     23,
+     20,
+     27,
+     24,
+     30,
+     59
+    ]
+   },
+   {
+    "id": "Seneca",
+    "mentions": 262,
+    "first_chapter": 1,
+    "by_chapter": [
+     10,
+     30,
+     36,
+     39,
+     43,
+     34,
+     21,
+     26,
+     18,
+     5
+    ]
+   },
+   {
+    "id": "Livy",
+    "mentions": 241,
+    "first_chapter": 1,
+    "by_chapter": [
+     10,
+     61,
+     34,
+     13,
+     39,
+     20,
+     17,
+     22,
+     19,
+     6
+    ]
+   },
+   {
+    "id": "York",
+    "mentions": 223,
+    "first_chapter": 1,
+    "by_chapter": [
+     25,
+     8,
+     9,
+     16,
+     7,
+     6,
+     10,
+     17,
+     16,
+     109
+    ]
+   },
+   {
+    "id": "Plautus",
+    "mentions": 141,
+    "first_chapter": 1,
+    "by_chapter": [
+     7,
+     16,
+     21,
+     10,
+     22,
+     12,
+     16,
+     14,
+     21,
+     2
+    ]
+   },
+   {
+    "id": "Tacitus",
+    "mentions": 138,
+    "first_chapter": 1,
+    "by_chapter": [
+     3,
+     16,
+     12,
+     41,
+     13,
+     24,
+     9,
+     5,
+     9,
+     6
+    ]
+   },
+   {
+    "id": "Cambridge",
+    "mentions": 127,
+    "first_chapter": 1,
+    "by_chapter": [
+     16,
+     7,
+     10,
+     3,
+     9,
+     7,
+     5,
+     11,
+     11,
+     48
+    ]
+   },
+   {
+    "id": "Caesar",
+    "mentions": 126,
+    "first_chapter": 1,
+    "by_chapter": [
+     1,
+     8,
+     3,
+     36,
+     15,
+     24,
+     10,
+     10,
+     13,
+     6
+    ]
+   },
+   {
+    "id": "Epistulae",
+    "mentions": 121,
+    "first_chapter": 1,
+    "by_chapter": [
+     4,
+     21,
+     19,
+     15,
+     19,
+     9,
+     14,
+     15,
+     5,
+     0
+    ]
+   },
+   {
+    "id": "Journal",
+    "mentions": 97,
+    "first_chapter": 1,
+    "by_chapter": [
+     3,
+     5,
+     3,
+     5,
+     5,
+     4,
+     10,
+     4,
+     8,
+     50
+    ]
+   }
+  ],
+  "edges": [
+   {
+    "a": "Cicero",
+    "b": "Roman",
+    "w": 151
+   },
+   {
+    "a": "Roman",
+    "b": "Rome",
+    "w": 143
+   },
+   {
+    "a": "Roman",
+    "b": "Seneca",
+    "w": 115
+   },
+   {
+    "a": "Cicero",
+    "b": "Rome",
+    "w": 104
+   },
+   {
+    "a": "Livy",
+    "b": "Roman",
+    "w": 104
+   },
+   {
+    "a": "Cicero",
+    "b": "Seneca",
+    "w": 101
+   },
+   {
+    "a": "Cicero",
+    "b": "Livy",
+    "w": 94
+   },
+   {
+    "a": "Roman",
+    "b": "York",
+    "w": 92
+   },
+   {
+    "a": "Cambridge",
+    "b": "Roman",
+    "w": 77
+   },
+   {
+    "a": "Livy",
+    "b": "Rome",
+    "w": 73
+   },
+   {
+    "a": "Roman",
+    "b": "Tacitus",
+    "w": 72
+   },
+   {
+    "a": "Rome",
+    "b": "Seneca",
+    "w": 70
+   },
+   {
+    "a": "Livy",
+    "b": "Seneca",
+    "w": 68
+   },
+   {
+    "a": "Epistulae",
+    "b": "Roman",
+    "w": 64
+   },
+   {
+    "a": "Cicero",
+    "b": "Epistulae",
+    "w": 62
+   },
+   {
+    "a": "Plautus",
+    "b": "Roman",
+    "w": 62
+   },
+   {
+    "a": "Epistulae",
+    "b": "Seneca",
+    "w": 61
+   },
+   {
+    "a": "Cicero",
+    "b": "Tacitus",
+    "w": 61
+   },
+   {
+    "a": "Cicero",
+    "b": "Plautus",
+    "w": 58
+   },
+   {
+    "a": "Cambridge",
+    "b": "Rome",
+    "w": 56
+   },
+   {
+    "a": "Cicero",
+    "b": "York",
+    "w": 56
+   },
+   {
+    "a": "Caesar",
+    "b": "Cicero",
+    "w": 54
+   },
+   {
+    "a": "Cambridge",
+    "b": "Cicero",
+    "w": 54
+   },
+   {
+    "a": "Rome",
+    "b": "York",
+    "w": 52
+   },
+   {
+    "a": "Seneca",
+    "b": "Tacitus",
+    "w": 52
+   },
+   {
+    "a": "Rome",
+    "b": "Tacitus",
+    "w": 51
+   },
+   {
+    "a": "Caesar",
+    "b": "Roman",
+    "w": 51
+   },
+   {
+    "a": "Journal",
+    "b": "Roman",
+    "w": 49
+   },
+   {
+    "a": "Livy",
+    "b": "Plautus",
+    "w": 49
+   },
+   {
+    "a": "Cambridge",
+    "b": "York",
+    "w": 48
+   },
+   {
+    "a": "Journal",
+    "b": "Rome",
+    "w": 45
+   },
+   {
+    "a": "Plautus",
+    "b": "Seneca",
+    "w": 44
+   },
+   {
+    "a": "Livy",
+    "b": "Tacitus",
+    "w": 42
+   },
+   {
+    "a": "Epistulae",
+    "b": "Rome",
+    "w": 41
+   },
+   {
+    "a": "Plautus",
+    "b": "Rome",
+    "w": 40
+   },
+   {
+    "a": "Epistulae",
+    "b": "Plautus",
+    "w": 40
+   },
+   {
+    "a": "Epistulae",
+    "b": "Livy",
+    "w": 39
+   },
+   {
+    "a": "Caesar",
+    "b": "Seneca",
+    "w": 37
+   },
+   {
+    "a": "Caesar",
+    "b": "Rome",
+    "w": 37
+   },
+   {
+    "a": "Caesar",
+    "b": "Livy",
+    "w": 36
+   },
+   {
+    "a": "Cicero",
+    "b": "Journal",
+    "w": 36
+   },
+   {
+    "a": "Livy",
+    "b": "York",
+    "w": 36
+   },
+   {
+    "a": "Seneca",
+    "b": "York",
+    "w": 36
+   },
+   {
+    "a": "Journal",
+    "b": "York",
+    "w": 34
+   },
+   {
+    "a": "Cambridge",
+    "b": "Seneca",
+    "w": 32
+   },
+   {
+    "a": "Cambridge",
+    "b": "Journal",
+    "w": 31
+   },
+   {
+    "a": "Cambridge",
+    "b": "Livy",
+    "w": 30
+   },
+   {
+    "a": "Tacitus",
+    "b": "York",
+    "w": 30
+   },
+   {
+    "a": "Epistulae",
+    "b": "Tacitus",
+    "w": 30
+   },
+   {
+    "a": "Plautus",
+    "b": "Tacitus",
+    "w": 27
+   },
+   {
+    "a": "Caesar",
+    "b": "Tacitus",
+    "w": 25
+   },
+   {
+    "a": "Journal",
+    "b": "Livy",
+    "w": 23
+   },
+   {
+    "a": "Plautus",
+    "b": "York",
+    "w": 23
+   },
+   {
+    "a": "Caesar",
+    "b": "Epistulae",
+    "w": 21
+   },
+   {
+    "a": "Cambridge",
+    "b": "Plautus",
+    "w": 21
+   },
+   {
+    "a": "Cambridge",
+    "b": "Tacitus",
+    "w": 19
+   },
+   {
+    "a": "Caesar",
+    "b": "Plautus",
+    "w": 19
+   },
+   {
+    "a": "Epistulae",
+    "b": "York",
+    "w": 18
+   },
+   {
+    "a": "Journal",
+    "b": "Tacitus",
+    "w": 18
+   },
+   {
+    "a": "Journal",
+    "b": "Seneca",
+    "w": 17
+   },
+   {
+    "a": "Cambridge",
+    "b": "Epistulae",
+    "w": 17
+   },
+   {
+    "a": "Journal",
+    "b": "Plautus",
+    "w": 16
+   },
+   {
+    "a": "Caesar",
+    "b": "York",
+    "w": 16
+   },
+   {
+    "a": "Caesar",
+    "b": "Cambridge",
+    "w": 13
+   },
+   {
+    "a": "Epistulae",
+    "b": "Journal",
+    "w": 9
+   },
+   {
+    "a": "Caesar",
+    "b": "Journal",
+    "w": 9
+   }
+  ],
+  "slices": 10,
+  "method": "The most-named proper nouns in HathiTrust's per-page word counts (can include places). Two are linked when named on the same page 3+ times. Columns are tenths of the book."
+ }
+}

@@ -1,0 +1,881 @@
+{
+ "slug": "the-new-jim-crow",
+ "source": {
+  "name": "HathiTrust",
+  "id": "hvd.32044126840461",
+  "title": "The new Jim Crow : mass incarceration in the age of colorblindness /",
+  "url": "https://babel.hathitrust.org/cgi/pt?id=hvd.32044126840461",
+  "edition": "2011"
+ },
+ "method": "word-counts",
+ "auto": true,
+ "role": "page",
+ "label": null,
+ "words": 121928,
+ "sentences": 5513,
+ "pages": 328,
+ "hours_silent": 8.1,
+ "hours_aloud": 13.5,
+ "difficulty": {
+  "fk_grade": 12.6,
+  "words_per_sentence": 22.1,
+  "median_sentence": null,
+  "long_sentence_share": null,
+  "syllables_per_word": 1.65
+ },
+ "dialogue_share": null,
+ "generated": "2026-12-10",
+ "vocabulary": {
+  "unique_words": 9720,
+  "ttr_1000": 0.45,
+  "rare_share": 0.0238,
+  "distinctive": [
+   {
+    "w": "colorblindness",
+    "n": 39
+   },
+   {
+    "w": "antidrug",
+    "n": 12
+   },
+   {
+    "w": "racialized",
+    "n": 27
+   },
+   {
+    "w": "colorblind",
+    "n": 30
+   },
+   {
+    "w": "disenfranchisement",
+    "n": 37
+   },
+   {
+    "w": "incarceration",
+    "n": 267
+   },
+   {
+    "w": "segregationists",
+    "n": 8
+   },
+   {
+    "w": "peremptory",
+    "n": 9
+   },
+   {
+    "w": "joblessness",
+    "n": 11
+   },
+   {
+    "w": "caste",
+    "n": 168
+   },
+   {
+    "w": "ghettos",
+    "n": 23
+   },
+   {
+    "w": "racial",
+    "n": 694
+   },
+   {
+    "w": "stigmatized",
+    "n": 18
+   },
+   {
+    "w": "forfeiture",
+    "n": 33
+   },
+   {
+    "w": "desegregation",
+    "n": 17
+   },
+   {
+    "w": "felons",
+    "n": 27
+   },
+   {
+    "w": "racially",
+    "n": 66
+   },
+   {
+    "w": "interdiction",
+    "n": 11
+   },
+   {
+    "w": "sentencing",
+    "n": 112
+   },
+   {
+    "w": "minstrel",
+    "n": 16
+   },
+   {
+    "w": "criminality",
+    "n": 23
+   },
+   {
+    "w": "prosecutorial",
+    "n": 9
+   },
+   {
+    "w": "disparities",
+    "n": 34
+   },
+   {
+    "w": "felon",
+    "n": 32
+   }
+  ],
+  "words_to_know": [
+   {
+    "w": "disenfranchisement",
+    "n": 37
+   },
+   {
+    "w": "disparities",
+    "n": 34
+   },
+   {
+    "w": "forfeiture",
+    "n": 33
+   },
+   {
+    "w": "felon",
+    "n": 32
+   },
+   {
+    "w": "incarcerated",
+    "n": 30
+   },
+   {
+    "w": "colorblind",
+    "n": 30
+   },
+   {
+    "w": "racialized",
+    "n": 27
+   },
+   {
+    "w": "felons",
+    "n": 27
+   },
+   {
+    "w": "ghettos",
+    "n": 23
+   },
+   {
+    "w": "criminality",
+    "n": 23
+   },
+   {
+    "w": "juries",
+    "n": 22
+   },
+   {
+    "w": "pretext",
+    "n": 19
+   },
+   {
+    "w": "motorists",
+    "n": 19
+   },
+   {
+    "w": "stigmatized",
+    "n": 18
+   },
+   {
+    "w": "gangsta",
+    "n": 17
+   },
+   {
+    "w": "desegregation",
+    "n": 17
+   },
+   {
+    "w": "minstrel",
+    "n": 16
+   },
+   {
+    "w": "legalized",
+    "n": 16
+   },
+   {
+    "w": "nonviolent",
+    "n": 14
+   },
+   {
+    "w": "jails",
+    "n": 14
+   },
+   {
+    "w": "frisk",
+    "n": 14
+   },
+   {
+    "w": "waged",
+    "n": 13
+   },
+   {
+    "w": "planter",
+    "n": 13
+   },
+   {
+    "w": "dismantling",
+    "n": 13
+   },
+   {
+    "w": "reformers",
+    "n": 11
+   },
+   {
+    "w": "joblessness",
+    "n": 11
+   },
+   {
+    "w": "interdiction",
+    "n": 11
+   },
+   {
+    "w": "discretionary",
+    "n": 11
+   },
+   {
+    "w": "scorn",
+    "n": 10
+   },
+   {
+    "w": "respectability",
+    "n": 10
+   }
+  ]
+ },
+ "arc": {
+  "points": [
+   2.5,
+   2.389,
+   2.269,
+   2.047,
+   1.894,
+   1.708,
+   1.456,
+   1.226,
+   0.976,
+   0.732,
+   0.481,
+   0.22,
+   0.105,
+   -0.058,
+   -0.254,
+   -0.397,
+   -0.478,
+   -0.514,
+   -0.591,
+   -0.577,
+   -0.471,
+   -0.391,
+   -0.26,
+   -0.15,
+   -0.093,
+   -0.117,
+   -0.21,
+   -0.236,
+   -0.332,
+   -0.489,
+   -0.68,
+   -0.887,
+   -1.063,
+   -1.134,
+   -1.118,
+   -1.032,
+   -0.941,
+   -0.804,
+   -0.685,
+   -0.507,
+   -0.374,
+   -0.272,
+   -0.299,
+   -0.396,
+   -0.491,
+   -0.634,
+   -0.792,
+   -0.912,
+   -1.074,
+   -1.166,
+   -1.21,
+   -1.151,
+   -1.008,
+   -0.874,
+   -0.681,
+   -0.519,
+   -0.367,
+   -0.187,
+   -0.092,
+   -0.065,
+   -0.094,
+   -0.253,
+   -0.456,
+   -0.695,
+   -0.864,
+   -1.001,
+   -1.197,
+   -1.25,
+   -1.205,
+   -1.087,
+   -0.844,
+   -0.539,
+   -0.242,
+   0.022,
+   0.314,
+   0.721,
+   1.033,
+   1.263,
+   1.436,
+   1.582,
+   1.746,
+   1.901,
+   1.998,
+   1.969,
+   1.824,
+   1.669,
+   1.52,
+   1.315,
+   1.062,
+   0.706,
+   0.373,
+   0.111,
+   -0.08,
+   -0.229,
+   -0.398,
+   -0.546,
+   -0.611,
+   -0.665,
+   -0.647,
+   -0.635
+  ],
+  "chapter_marks": [],
+  "method": "VADER word sentiment on each page's word counts (no text), 100 equal slices, smoothed, z-scored"
+ },
+ "cast": {
+  "nodes": [
+   {
+    "id": "African",
+    "mentions": 243,
+    "first_chapter": 1,
+    "by_chapter": [
+     27,
+     30,
+     5,
+     24,
+     33,
+     16,
+     29,
+     40,
+     29,
+     10
+    ]
+   },
+   {
+    "id": "Jim",
+    "mentions": 204,
+    "first_chapter": 1,
+    "by_chapter": [
+     54,
+     21,
+     5,
+     0,
+     3,
+     10,
+     57,
+     25,
+     16,
+     13
+    ]
+   },
+   {
+    "id": "Crow",
+    "mentions": 202,
+    "first_chapter": 1,
+    "by_chapter": [
+     54,
+     21,
+     5,
+     0,
+     3,
+     10,
+     56,
+     24,
+     16,
+     13
+    ]
+   },
+   {
+    "id": "York",
+    "mentions": 172,
+    "first_chapter": 1,
+    "by_chapter": [
+     4,
+     3,
+     5,
+     0,
+     5,
+     3,
+     3,
+     0,
+     29,
+     120
+    ]
+   },
+   {
+    "id": "America",
+    "mentions": 132,
+    "first_chapter": 1,
+    "by_chapter": [
+     24,
+     3,
+     2,
+     5,
+     3,
+     1,
+     11,
+     14,
+     31,
+     38
+    ]
+   },
+   {
+    "id": "United",
+    "mentions": 130,
+    "first_chapter": 1,
+    "by_chapter": [
+     30,
+     10,
+     8,
+     8,
+     3,
+     12,
+     15,
+     9,
+     12,
+     23
+    ]
+   },
+   {
+    "id": "Supreme",
+    "mentions": 96,
+    "first_chapter": 1,
+    "by_chapter": [
+     2,
+     6,
+     19,
+     16,
+     28,
+     1,
+     6,
+     1,
+     3,
+     14
+    ]
+   },
+   {
+    "id": "University",
+    "mentions": 82,
+    "first_chapter": 1,
+    "by_chapter": [
+     4,
+     0,
+     0,
+     2,
+     2,
+     0,
+     1,
+     0,
+     11,
+     62
+    ]
+   },
+   {
+    "id": "Washington",
+    "mentions": 77,
+    "first_chapter": 1,
+    "by_chapter": [
+     1,
+     6,
+     1,
+     1,
+     2,
+     2,
+     2,
+     8,
+     6,
+     48
+    ]
+   },
+   {
+    "id": "Amendment",
+    "mentions": 67,
+    "first_chapter": 2,
+    "by_chapter": [
+     0,
+     5,
+     20,
+     15,
+     7,
+     0,
+     6,
+     1,
+     0,
+     13
+    ]
+   },
+   {
+    "id": "Chicago",
+    "mentions": 65,
+    "first_chapter": 1,
+    "by_chapter": [
+     1,
+     1,
+     0,
+     2,
+     2,
+     2,
+     19,
+     1,
+     6,
+     31
+    ]
+   },
+   {
+    "id": "South",
+    "mentions": 65,
+    "first_chapter": 1,
+    "by_chapter": [
+     3,
+     36,
+     2,
+     0,
+     2,
+     2,
+     1,
+     8,
+     4,
+     7
+    ]
+   }
+  ],
+  "edges": [
+   {
+    "a": "Crow",
+    "b": "Jim",
+    "w": 97
+   },
+   {
+    "a": "African",
+    "b": "Jim",
+    "w": 52
+   },
+   {
+    "a": "African",
+    "b": "Crow",
+    "w": 52
+   },
+   {
+    "a": "African",
+    "b": "United",
+    "w": 39
+   },
+   {
+    "a": "African",
+    "b": "America",
+    "w": 37
+   },
+   {
+    "a": "America",
+    "b": "United",
+    "w": 32
+   },
+   {
+    "a": "America",
+    "b": "York",
+    "w": 31
+   },
+   {
+    "a": "America",
+    "b": "Jim",
+    "w": 30
+   },
+   {
+    "a": "America",
+    "b": "Crow",
+    "w": 30
+   },
+   {
+    "a": "Jim",
+    "b": "United",
+    "w": 28
+   },
+   {
+    "a": "Crow",
+    "b": "United",
+    "w": 28
+   },
+   {
+    "a": "University",
+    "b": "York",
+    "w": 28
+   },
+   {
+    "a": "America",
+    "b": "University",
+    "w": 27
+   },
+   {
+    "a": "America",
+    "b": "Washington",
+    "w": 24
+   },
+   {
+    "a": "African",
+    "b": "South",
+    "w": 23
+   },
+   {
+    "a": "Amendment",
+    "b": "Supreme",
+    "w": 22
+   },
+   {
+    "a": "Washington",
+    "b": "York",
+    "w": 22
+   },
+   {
+    "a": "University",
+    "b": "Washington",
+    "w": 21
+   },
+   {
+    "a": "African",
+    "b": "York",
+    "w": 18
+   },
+   {
+    "a": "Jim",
+    "b": "South",
+    "w": 18
+   },
+   {
+    "a": "Crow",
+    "b": "South",
+    "w": 18
+   },
+   {
+    "a": "African",
+    "b": "Supreme",
+    "w": 16
+   },
+   {
+    "a": "Chicago",
+    "b": "University",
+    "w": 16
+   },
+   {
+    "a": "America",
+    "b": "Chicago",
+    "w": 16
+   },
+   {
+    "a": "African",
+    "b": "Washington",
+    "w": 15
+   },
+   {
+    "a": "Jim",
+    "b": "Supreme",
+    "w": 14
+   },
+   {
+    "a": "Crow",
+    "b": "Supreme",
+    "w": 14
+   },
+   {
+    "a": "United",
+    "b": "York",
+    "w": 14
+   },
+   {
+    "a": "Chicago",
+    "b": "Washington",
+    "w": 14
+   },
+   {
+    "a": "Chicago",
+    "b": "York",
+    "w": 14
+   },
+   {
+    "a": "United",
+    "b": "Washington",
+    "w": 13
+   },
+   {
+    "a": "South",
+    "b": "United",
+    "w": 13
+   },
+   {
+    "a": "Jim",
+    "b": "York",
+    "w": 12
+   },
+   {
+    "a": "Crow",
+    "b": "York",
+    "w": 12
+   },
+   {
+    "a": "African",
+    "b": "Amendment",
+    "w": 12
+   },
+   {
+    "a": "South",
+    "b": "Supreme",
+    "w": 12
+   },
+   {
+    "a": "Supreme",
+    "b": "United",
+    "w": 12
+   },
+   {
+    "a": "America",
+    "b": "South",
+    "w": 11
+   },
+   {
+    "a": "United",
+    "b": "University",
+    "w": 11
+   },
+   {
+    "a": "South",
+    "b": "Washington",
+    "w": 9
+   },
+   {
+    "a": "Jim",
+    "b": "Washington",
+    "w": 9
+   },
+   {
+    "a": "Crow",
+    "b": "Washington",
+    "w": 9
+   },
+   {
+    "a": "South",
+    "b": "York",
+    "w": 9
+   },
+   {
+    "a": "African",
+    "b": "University",
+    "w": 9
+   },
+   {
+    "a": "Chicago",
+    "b": "United",
+    "w": 9
+   },
+   {
+    "a": "Amendment",
+    "b": "Jim",
+    "w": 8
+   },
+   {
+    "a": "Amendment",
+    "b": "Crow",
+    "w": 8
+   },
+   {
+    "a": "Amendment",
+    "b": "United",
+    "w": 8
+   },
+   {
+    "a": "South",
+    "b": "University",
+    "w": 8
+   },
+   {
+    "a": "Supreme",
+    "b": "University",
+    "w": 7
+   },
+   {
+    "a": "African",
+    "b": "Chicago",
+    "w": 7
+   },
+   {
+    "a": "Chicago",
+    "b": "Jim",
+    "w": 6
+   },
+   {
+    "a": "Chicago",
+    "b": "Crow",
+    "w": 6
+   },
+   {
+    "a": "Jim",
+    "b": "University",
+    "w": 6
+   },
+   {
+    "a": "Crow",
+    "b": "University",
+    "w": 6
+   },
+   {
+    "a": "America",
+    "b": "Supreme",
+    "w": 6
+   },
+   {
+    "a": "Chicago",
+    "b": "South",
+    "w": 6
+   },
+   {
+    "a": "Supreme",
+    "b": "York",
+    "w": 6
+   },
+   {
+    "a": "Amendment",
+    "b": "South",
+    "w": 5
+   },
+   {
+    "a": "Supreme",
+    "b": "Washington",
+    "w": 5
+   },
+   {
+    "a": "Amendment",
+    "b": "America",
+    "w": 4
+   },
+   {
+    "a": "Chicago",
+    "b": "Supreme",
+    "w": 3
+   }
+  ],
+  "slices": 10,
+  "method": "The most-named proper nouns in HathiTrust's per-page word counts (can include places). Two are linked when named on the same page 3+ times. Columns are tenths of the book."
+ }
+}

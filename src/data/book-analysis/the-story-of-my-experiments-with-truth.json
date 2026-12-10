@@ -1,0 +1,801 @@
+{
+ "slug": "the-story-of-my-experiments-with-truth",
+ "source": {
+  "name": "HathiTrust",
+  "id": "mdp.39015002137969",
+  "title": "The story of my experiments with truth.",
+  "url": "https://babel.hathitrust.org/cgi/pt?id=mdp.39015002137969",
+  "edition": "1929"
+ },
+ "method": "word-counts",
+ "auto": true,
+ "role": "page",
+ "label": null,
+ "words": 88639,
+ "sentences": 5879,
+ "pages": 612,
+ "hours_silent": 5.9,
+ "hours_aloud": 9.8,
+ "difficulty": {
+  "fk_grade": 7.6,
+  "words_per_sentence": 15.1,
+  "median_sentence": null,
+  "long_sentence_share": null,
+  "syllables_per_word": 1.46
+ },
+ "dialogue_share": null,
+ "generated": "2026-12-10",
+ "vocabulary": {
+  "unique_words": 7592,
+  "ttr_1000": 0.411,
+  "rare_share": 0.0383,
+  "distinctive": [
+   {
+    "w": "himsa",
+    "n": 8
+   },
+   {
+    "w": "brahmacharya",
+    "n": 24
+   },
+   {
+    "w": "hartal",
+    "n": 12
+   },
+   {
+    "w": "shikha",
+    "n": 10
+   },
+   {
+    "w": "untouchability",
+    "n": 9
+   },
+   {
+    "w": "annas",
+    "n": 11
+   },
+   {
+    "w": "deputation",
+    "n": 15
+   },
+   {
+    "w": "slivers",
+    "n": 13
+   },
+   {
+    "w": "dietetic",
+    "n": 9
+   },
+   {
+    "w": "untouchables",
+    "n": 11
+   },
+   {
+    "w": "recollect",
+    "n": 15
+   },
+   {
+    "w": "proscribed",
+    "n": 8
+   },
+   {
+    "w": "indentured",
+    "n": 11
+   },
+   {
+    "w": "planters",
+    "n": 20
+   },
+   {
+    "w": "disobedience",
+    "n": 28
+   },
+   {
+    "w": "labourers",
+    "n": 22
+   },
+   {
+    "w": "inasmuch",
+    "n": 8
+   },
+   {
+    "w": "fasting",
+    "n": 40
+   },
+   {
+    "w": "agitation",
+    "n": 15
+   },
+   {
+    "w": "penance",
+    "n": 13
+   },
+   {
+    "w": "pained",
+    "n": 8
+   },
+   {
+    "w": "restraint",
+    "n": 37
+   },
+   {
+    "w": "untouchable",
+    "n": 9
+   },
+   {
+    "w": "redress",
+    "n": 9
+   }
+  ],
+  "words_to_know": [
+   {
+    "w": "disobedience",
+    "n": 28
+   },
+   {
+    "w": "labourers",
+    "n": 22
+   },
+   {
+    "w": "planters",
+    "n": 20
+   },
+   {
+    "w": "recollect",
+    "n": 15
+   },
+   {
+    "w": "deputation",
+    "n": 15
+   },
+   {
+    "w": "agitation",
+    "n": 15
+   },
+   {
+    "w": "slivers",
+    "n": 13
+   },
+   {
+    "w": "penance",
+    "n": 13
+   },
+   {
+    "w": "untouchables",
+    "n": 11
+   },
+   {
+    "w": "purification",
+    "n": 11
+   },
+   {
+    "w": "indentured",
+    "n": 11
+   },
+   {
+    "w": "annas",
+    "n": 11
+   },
+   {
+    "w": "untouchable",
+    "n": 9
+   },
+   {
+    "w": "redress",
+    "n": 9
+   },
+   {
+    "w": "dietetic",
+    "n": 9
+   },
+   {
+    "w": "proscribed",
+    "n": 8
+   },
+   {
+    "w": "pained",
+    "n": 8
+   },
+   {
+    "w": "observance",
+    "n": 8
+   },
+   {
+    "w": "inasmuch",
+    "n": 8
+   },
+   {
+    "w": "weavers",
+    "n": 7
+   },
+   {
+    "w": "vegetarianism",
+    "n": 7
+   },
+   {
+    "w": "reminiscences",
+    "n": 7
+   },
+   {
+    "w": "recollection",
+    "n": 7
+   },
+   {
+    "w": "realisation",
+    "n": 7
+   },
+   {
+    "w": "intimately",
+    "n": 7
+   },
+   {
+    "w": "fasts",
+    "n": 7
+   },
+   {
+    "w": "cleanliness",
+    "n": 7
+   },
+   {
+    "w": "carpenters",
+    "n": 7
+   },
+   {
+    "w": "sorrows",
+    "n": 6
+   },
+   {
+    "w": "pleurisy",
+    "n": 6
+   }
+  ]
+ },
+ "arc": {
+  "points": [
+   -0.421,
+   -0.465,
+   -0.505,
+   -0.433,
+   -0.402,
+   -0.495,
+   -0.621,
+   -0.724,
+   -0.769,
+   -0.633,
+   -0.518,
+   -0.381,
+   -0.272,
+   -0.029,
+   0.319,
+   0.73,
+   1.033,
+   1.394,
+   1.56,
+   1.638,
+   1.7,
+   1.663,
+   1.587,
+   1.602,
+   1.647,
+   1.7,
+   1.598,
+   1.558,
+   1.613,
+   1.609,
+   1.526,
+   1.123,
+   0.557,
+   -0.091,
+   -0.596,
+   -0.98,
+   -1.361,
+   -1.714,
+   -1.832,
+   -1.854,
+   -1.492,
+   -1.103,
+   -0.721,
+   -0.514,
+   -0.335,
+   -0.172,
+   -0.058,
+   -0.204,
+   -0.262,
+   -0.55,
+   -0.716,
+   -0.848,
+   -0.843,
+   -0.846,
+   -0.793,
+   -0.725,
+   -0.599,
+   -0.46,
+   -0.188,
+   -0.066,
+   0.041,
+   0.088,
+   0.156,
+   0.231,
+   0.244,
+   0.288,
+   0.277,
+   0.211,
+   0.236,
+   0.294,
+   0.386,
+   0.488,
+   0.467,
+   0.445,
+   0.324,
+   0.045,
+   -0.237,
+   -0.5,
+   -0.818,
+   -1.158,
+   -1.559,
+   -1.848,
+   -1.97,
+   -1.906,
+   -1.626,
+   -1.322,
+   -1.008,
+   -0.671,
+   -0.246,
+   0.253,
+   0.679,
+   0.907,
+   1.049,
+   1.101,
+   1.201,
+   1.227,
+   1.279,
+   1.237,
+   1.12,
+   1.027
+  ],
+  "chapter_marks": [],
+  "method": "VADER word sentiment on each page's word counts (no text), 100 equal slices, smoothed, z-scored"
+ },
+ "cast": {
+  "nodes": [
+   {
+    "id": "Satyagraha",
+    "mentions": 109,
+    "first_chapter": 1,
+    "by_chapter": [
+     3,
+     5,
+     11,
+     10,
+     8,
+     5,
+     5,
+     24,
+     19,
+     19
+    ]
+   },
+   {
+    "id": "India",
+    "mentions": 104,
+    "first_chapter": 1,
+    "by_chapter": [
+     8,
+     6,
+     6,
+     3,
+     15,
+     15,
+     6,
+     17,
+     11,
+     17
+    ]
+   },
+   {
+    "id": "South",
+    "mentions": 88,
+    "first_chapter": 1,
+    "by_chapter": [
+     18,
+     12,
+     11,
+     9,
+     12,
+     7,
+     1,
+     8,
+     0,
+     10
+    ]
+   },
+   {
+    "id": "Sjt",
+    "mentions": 84,
+    "first_chapter": 2,
+    "by_chapter": [
+     0,
+     11,
+     1,
+     0,
+     3,
+     3,
+     11,
+     17,
+     5,
+     33
+    ]
+   },
+   {
+    "id": "Congress",
+    "mentions": 79,
+    "first_chapter": 6,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     4,
+     11,
+     3,
+     13,
+     48
+    ]
+   },
+   {
+    "id": "Ashram",
+    "mentions": 78,
+    "first_chapter": 4,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     1,
+     10,
+     27,
+     13,
+     6,
+     1,
+     20
+    ]
+   },
+   {
+    "id": "Africa",
+    "mentions": 75,
+    "first_chapter": 1,
+    "by_chapter": [
+     17,
+     9,
+     10,
+     8,
+     10,
+     7,
+     1,
+     3,
+     0,
+     10
+    ]
+   },
+   {
+    "id": "Phoenix",
+    "mentions": 50,
+    "first_chapter": 2,
+    "by_chapter": [
+     0,
+     12,
+     15,
+     4,
+     11,
+     3,
+     1,
+     0,
+     0,
+     4
+    ]
+   },
+   {
+    "id": "Champaran",
+    "mentions": 50,
+    "first_chapter": 6,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     13,
+     29,
+     2,
+     0,
+     6
+    ]
+   },
+   {
+    "id": "Bombay",
+    "mentions": 49,
+    "first_chapter": 1,
+    "by_chapter": [
+     1,
+     0,
+     0,
+     0,
+     12,
+     5,
+     3,
+     4,
+     12,
+     12
+    ]
+   },
+   {
+    "id": "Punjab",
+    "mentions": 45,
+    "first_chapter": 9,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     39,
+     6
+    ]
+   },
+   {
+    "id": "Johannesburg",
+    "mentions": 42,
+    "first_chapter": 1,
+    "by_chapter": [
+     7,
+     13,
+     12,
+     4,
+     1,
+     0,
+     0,
+     0,
+     0,
+     5
+    ]
+   }
+  ],
+  "edges": [
+   {
+    "a": "Africa",
+    "b": "South",
+    "w": 60
+   },
+   {
+    "a": "India",
+    "b": "South",
+    "w": 26
+   },
+   {
+    "a": "Africa",
+    "b": "India",
+    "w": 21
+   },
+   {
+    "a": "India",
+    "b": "Satyagraha",
+    "w": 19
+   },
+   {
+    "a": "Satyagraha",
+    "b": "South",
+    "w": 17
+   },
+   {
+    "a": "Africa",
+    "b": "Satyagraha",
+    "w": 16
+   },
+   {
+    "a": "Satyagraha",
+    "b": "Sjt",
+    "w": 15
+   },
+   {
+    "a": "Bombay",
+    "b": "India",
+    "w": 12
+   },
+   {
+    "a": "Bombay",
+    "b": "Satyagraha",
+    "w": 12
+   },
+   {
+    "a": "India",
+    "b": "Sjt",
+    "w": 11
+   },
+   {
+    "a": "Bombay",
+    "b": "Sjt",
+    "w": 11
+   },
+   {
+    "a": "Ashram",
+    "b": "Satyagraha",
+    "w": 10
+   },
+   {
+    "a": "Sjt",
+    "b": "South",
+    "w": 9
+   },
+   {
+    "a": "Ashram",
+    "b": "India",
+    "w": 9
+   },
+   {
+    "a": "Ashram",
+    "b": "Sjt",
+    "w": 9
+   },
+   {
+    "a": "Ashram",
+    "b": "South",
+    "w": 8
+   },
+   {
+    "a": "Africa",
+    "b": "Ashram",
+    "w": 8
+   },
+   {
+    "a": "Congress",
+    "b": "Punjab",
+    "w": 8
+   },
+   {
+    "a": "Congress",
+    "b": "India",
+    "w": 7
+   },
+   {
+    "a": "Johannesburg",
+    "b": "South",
+    "w": 6
+   },
+   {
+    "a": "Africa",
+    "b": "Johannesburg",
+    "w": 6
+   },
+   {
+    "a": "Johannesburg",
+    "b": "Satyagraha",
+    "w": 6
+   },
+   {
+    "a": "Ashram",
+    "b": "Phoenix",
+    "w": 6
+   },
+   {
+    "a": "Ashram",
+    "b": "Bombay",
+    "w": 6
+   },
+   {
+    "a": "Bombay",
+    "b": "Congress",
+    "w": 6
+   },
+   {
+    "a": "Congress",
+    "b": "Sjt",
+    "w": 6
+   },
+   {
+    "a": "Johannesburg",
+    "b": "Sjt",
+    "w": 5
+   },
+   {
+    "a": "India",
+    "b": "Phoenix",
+    "w": 5
+   },
+   {
+    "a": "Johannesburg",
+    "b": "Phoenix",
+    "w": 5
+   },
+   {
+    "a": "Africa",
+    "b": "Sjt",
+    "w": 5
+   },
+   {
+    "a": "Bombay",
+    "b": "South",
+    "w": 5
+   },
+   {
+    "a": "Champaran",
+    "b": "Congress",
+    "w": 5
+   },
+   {
+    "a": "Bombay",
+    "b": "Punjab",
+    "w": 5
+   },
+   {
+    "a": "Punjab",
+    "b": "Satyagraha",
+    "w": 5
+   },
+   {
+    "a": "Punjab",
+    "b": "Sjt",
+    "w": 5
+   },
+   {
+    "a": "India",
+    "b": "Johannesburg",
+    "w": 4
+   },
+   {
+    "a": "Phoenix",
+    "b": "Satyagraha",
+    "w": 4
+   },
+   {
+    "a": "Africa",
+    "b": "Bombay",
+    "w": 4
+   },
+   {
+    "a": "Ashram",
+    "b": "Champaran",
+    "w": 4
+   },
+   {
+    "a": "Champaran",
+    "b": "Satyagraha",
+    "w": 4
+   },
+   {
+    "a": "Champaran",
+    "b": "Sjt",
+    "w": 4
+   },
+   {
+    "a": "Champaran",
+    "b": "India",
+    "w": 4
+   },
+   {
+    "a": "India",
+    "b": "Punjab",
+    "w": 4
+   },
+   {
+    "a": "Phoenix",
+    "b": "South",
+    "w": 3
+   },
+   {
+    "a": "Bombay",
+    "b": "Champaran",
+    "w": 3
+   },
+   {
+    "a": "Champaran",
+    "b": "Punjab",
+    "w": 3
+   }
+  ],
+  "slices": 10,
+  "method": "The most-named proper nouns in HathiTrust's per-page word counts (can include places). Two are linked when named on the same page 3+ times. Columns are tenths of the book."
+ }
+}

@@ -1,0 +1,761 @@
+{
+ "slug": "bud-not-buddy",
+ "source": {
+  "name": "HathiTrust",
+  "id": "mdp.39015048584240",
+  "title": "Bud, not Buddy /",
+  "url": "https://babel.hathitrust.org/cgi/pt?id=mdp.39015048584240",
+  "edition": "1999"
+ },
+ "method": "word-counts",
+ "auto": true,
+ "role": "page",
+ "label": null,
+ "words": 55104,
+ "sentences": 3622,
+ "pages": 263,
+ "hours_silent": 3.7,
+ "hours_aloud": 6.1,
+ "difficulty": {
+  "fk_grade": 4.8,
+  "words_per_sentence": 15.2,
+  "median_sentence": null,
+  "long_sentence_share": null,
+  "syllables_per_word": 1.23
+ },
+ "dialogue_share": null,
+ "generated": "2026-12-10",
+ "vocabulary": {
+  "unique_words": 3953,
+  "ttr_1000": 0.365,
+  "rare_share": 0.019,
+  "distinctive": [
+   {
+    "w": "zoop",
+    "n": 8
+   },
+   {
+    "w": "doggone",
+    "n": 30
+   },
+   {
+    "w": "woop",
+    "n": 8
+   },
+   {
+    "w": "suitcase",
+    "n": 72
+   },
+   {
+    "w": "twine",
+    "n": 11
+   },
+   {
+    "w": "sloop",
+    "n": 8
+   },
+   {
+    "w": "saxophone",
+    "n": 13
+   },
+   {
+    "w": "backseat",
+    "n": 8
+   },
+   {
+    "w": "flyer",
+    "n": 17
+   },
+   {
+    "w": "fiddle",
+    "n": 11
+   },
+   {
+    "w": "writ",
+    "n": 8
+   },
+   {
+    "w": "roach",
+    "n": 10
+   },
+   {
+    "w": "flyers",
+    "n": 16
+   },
+   {
+    "w": "smiled",
+    "n": 23
+   },
+   {
+    "w": "librarian",
+    "n": 12
+   },
+   {
+    "w": "busting",
+    "n": 8
+   },
+   {
+    "w": "rubbed",
+    "n": 9
+   },
+   {
+    "w": "blanket",
+    "n": 28
+   },
+   {
+    "w": "slapped",
+    "n": 11
+   },
+   {
+    "w": "teasing",
+    "n": 8
+   },
+   {
+    "w": "slid",
+    "n": 8
+   },
+   {
+    "w": "bushes",
+    "n": 8
+   },
+   {
+    "w": "supper",
+    "n": 11
+   },
+   {
+    "w": "cardboard",
+    "n": 9
+   }
+  ],
+  "words_to_know": [
+   {
+    "w": "doggone",
+    "n": 30
+   },
+   {
+    "w": "saxophone",
+    "n": 13
+   },
+   {
+    "w": "twine",
+    "n": 11
+   },
+   {
+    "w": "sloop",
+    "n": 8
+   },
+   {
+    "w": "backseat",
+    "n": 8
+   },
+   {
+    "w": "crick",
+    "n": 7
+   },
+   {
+    "w": "humming",
+    "n": 6
+   },
+   {
+    "w": "splashing",
+    "n": 5
+   },
+   {
+    "w": "poked",
+    "n": 5
+   },
+   {
+    "w": "patted",
+    "n": 5
+   },
+   {
+    "w": "librarians",
+    "n": 5
+   },
+   {
+    "w": "hornets",
+    "n": 5
+   },
+   {
+    "w": "grandkids",
+    "n": 5
+   },
+   {
+    "w": "granddad",
+    "n": 5
+   },
+   {
+    "w": "exclamation",
+    "n": 5
+   },
+   {
+    "w": "doorknob",
+    "n": 5
+   },
+   {
+    "w": "breaths",
+    "n": 5
+   },
+   {
+    "w": "toothpick",
+    "n": 4
+   },
+   {
+    "w": "squatted",
+    "n": 4
+   },
+   {
+    "w": "sneaked",
+    "n": 4
+   },
+   {
+    "w": "raggedy",
+    "n": 4
+   },
+   {
+    "w": "puffing",
+    "n": 4
+   },
+   {
+    "w": "napkin",
+    "n": 4
+   },
+   {
+    "w": "hornet",
+    "n": 4
+   },
+   {
+    "w": "ducked",
+    "n": 4
+   },
+   {
+    "w": "dimple",
+    "n": 4
+   },
+   {
+    "w": "crawled",
+    "n": 4
+   },
+   {
+    "w": "clump",
+    "n": 4
+   },
+   {
+    "w": "blinked",
+    "n": 4
+   },
+   {
+    "w": "untied",
+    "n": 3
+   }
+  ]
+ },
+ "arc": {
+  "points": [
+   0.509,
+   0.442,
+   0.327,
+   0.233,
+   0.149,
+   -0.018,
+   -0.216,
+   -0.553,
+   -0.852,
+   -1.217,
+   -1.456,
+   -1.735,
+   -2.034,
+   -2.194,
+   -2.231,
+   -2.188,
+   -2.102,
+   -2.03,
+   -1.801,
+   -1.725,
+   -1.457,
+   -1.109,
+   -0.963,
+   -0.822,
+   -0.692,
+   -0.544,
+   -0.383,
+   -0.41,
+   -0.374,
+   -0.42,
+   -0.475,
+   -0.532,
+   -0.636,
+   -0.761,
+   -0.879,
+   -0.926,
+   -0.731,
+   -0.44,
+   -0.181,
+   -0.063,
+   0.275,
+   0.558,
+   0.918,
+   1.301,
+   1.541,
+   1.609,
+   1.565,
+   1.565,
+   1.707,
+   1.644,
+   1.705,
+   1.659,
+   1.498,
+   1.464,
+   1.37,
+   1.348,
+   1.236,
+   1.065,
+   0.836,
+   0.585,
+   0.35,
+   0.237,
+   0.077,
+   0.085,
+   0.009,
+   -0.018,
+   -0.099,
+   -0.024,
+   -0.08,
+   -0.107,
+   -0.126,
+   -0.12,
+   -0.152,
+   -0.099,
+   0.011,
+   0.207,
+   0.417,
+   0.751,
+   1.066,
+   1.287,
+   1.388,
+   1.367,
+   1.21,
+   0.999,
+   0.798,
+   0.582,
+   0.342,
+   0.06,
+   -0.208,
+   -0.371,
+   -0.525,
+   -0.418,
+   -0.293,
+   -0.194,
+   -0.147,
+   -0.189,
+   -0.16,
+   -0.086,
+   -0.012,
+   0.223
+  ],
+  "chapter_marks": [],
+  "method": "VADER word sentiment on each page's word counts (no text), 100 equal slices, smoothed, z-scored"
+ },
+ "cast": {
+  "nodes": [
+   {
+    "id": "Bud",
+    "mentions": 174,
+    "first_chapter": 1,
+    "by_chapter": [
+     16,
+     7,
+     5,
+     9,
+     26,
+     31,
+     27,
+     15,
+     19,
+     19
+    ]
+   },
+   {
+    "id": "Herman",
+    "mentions": 124,
+    "first_chapter": 1,
+    "by_chapter": [
+     4,
+     0,
+     0,
+     4,
+     7,
+     3,
+     27,
+     18,
+     41,
+     20
+    ]
+   },
+   {
+    "id": "Calloway",
+    "mentions": 121,
+    "first_chapter": 1,
+    "by_chapter": [
+     3,
+     0,
+     0,
+     5,
+     6,
+     3,
+     27,
+     27,
+     37,
+     13
+    ]
+   },
+   {
+    "id": "Thomas",
+    "mentions": 95,
+    "first_chapter": 1,
+    "by_chapter": [
+     1,
+     0,
+     0,
+     0,
+     1,
+     0,
+     16,
+     34,
+     22,
+     21
+    ]
+   },
+   {
+    "id": "Lewis",
+    "mentions": 85,
+    "first_chapter": 1,
+    "by_chapter": [
+     2,
+     0,
+     0,
+     0,
+     11,
+     64,
+     2,
+     0,
+     0,
+     6
+    ]
+   },
+   {
+    "id": "Jimmy",
+    "mentions": 81,
+    "first_chapter": 7,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     27,
+     6,
+     38,
+     10
+    ]
+   },
+   {
+    "id": "Lefty",
+    "mentions": 67,
+    "first_chapter": 5,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     0,
+     9,
+     51,
+     2,
+     0,
+     0,
+     5
+    ]
+   },
+   {
+    "id": "Eddie",
+    "mentions": 52,
+    "first_chapter": 7,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     17,
+     9,
+     13,
+     13
+    ]
+   },
+   {
+    "id": "Todd",
+    "mentions": 50,
+    "first_chapter": 1,
+    "by_chapter": [
+     39,
+     9,
+     0,
+     0,
+     0,
+     0,
+     2,
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "id": "Grand",
+    "mentions": 47,
+    "first_chapter": 1,
+    "by_chapter": [
+     2,
+     0,
+     0,
+     5,
+     13,
+     9,
+     3,
+     4,
+     6,
+     5
+    ]
+   },
+   {
+    "id": "Amos",
+    "mentions": 43,
+    "first_chapter": 1,
+    "by_chapter": [
+     31,
+     9,
+     0,
+     0,
+     0,
+     0,
+     3,
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "id": "Doo",
+    "mentions": 32,
+    "first_chapter": 7,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     14,
+     0,
+     12,
+     6
+    ]
+   }
+  ],
+  "edges": [
+   {
+    "a": "Calloway",
+    "b": "Herman",
+    "w": 57
+   },
+   {
+    "a": "Calloway",
+    "b": "Thomas",
+    "w": 34
+   },
+   {
+    "a": "Bud",
+    "b": "Calloway",
+    "w": 33
+   },
+   {
+    "a": "Lefty",
+    "b": "Lewis",
+    "w": 31
+   },
+   {
+    "a": "Calloway",
+    "b": "Jimmy",
+    "w": 31
+   },
+   {
+    "a": "Bud",
+    "b": "Herman",
+    "w": 30
+   },
+   {
+    "a": "Herman",
+    "b": "Thomas",
+    "w": 29
+   },
+   {
+    "a": "Herman",
+    "b": "Jimmy",
+    "w": 29
+   },
+   {
+    "a": "Bud",
+    "b": "Lewis",
+    "w": 25
+   },
+   {
+    "a": "Bud",
+    "b": "Thomas",
+    "w": 25
+   },
+   {
+    "a": "Bud",
+    "b": "Jimmy",
+    "w": 24
+   },
+   {
+    "a": "Jimmy",
+    "b": "Thomas",
+    "w": 23
+   },
+   {
+    "a": "Bud",
+    "b": "Lefty",
+    "w": 22
+   },
+   {
+    "a": "Bud",
+    "b": "Grand",
+    "w": 20
+   },
+   {
+    "a": "Calloway",
+    "b": "Eddie",
+    "w": 16
+   },
+   {
+    "a": "Eddie",
+    "b": "Herman",
+    "w": 15
+   },
+   {
+    "a": "Bud",
+    "b": "Eddie",
+    "w": 15
+   },
+   {
+    "a": "Amos",
+    "b": "Todd",
+    "w": 13
+   },
+   {
+    "a": "Calloway",
+    "b": "Grand",
+    "w": 12
+   },
+   {
+    "a": "Grand",
+    "b": "Lewis",
+    "w": 12
+   },
+   {
+    "a": "Eddie",
+    "b": "Jimmy",
+    "w": 12
+   },
+   {
+    "a": "Grand",
+    "b": "Lefty",
+    "w": 11
+   },
+   {
+    "a": "Eddie",
+    "b": "Thomas",
+    "w": 11
+   },
+   {
+    "a": "Herman",
+    "b": "Lewis",
+    "w": 9
+   },
+   {
+    "a": "Grand",
+    "b": "Herman",
+    "w": 9
+   },
+   {
+    "a": "Doo",
+    "b": "Eddie",
+    "w": 9
+   },
+   {
+    "a": "Herman",
+    "b": "Lefty",
+    "w": 8
+   },
+   {
+    "a": "Grand",
+    "b": "Jimmy",
+    "w": 8
+   },
+   {
+    "a": "Amos",
+    "b": "Bud",
+    "w": 7
+   },
+   {
+    "a": "Grand",
+    "b": "Thomas",
+    "w": 7
+   },
+   {
+    "a": "Calloway",
+    "b": "Lewis",
+    "w": 6
+   },
+   {
+    "a": "Calloway",
+    "b": "Lefty",
+    "w": 6
+   },
+   {
+    "a": "Doo",
+    "b": "Jimmy",
+    "w": 6
+   },
+   {
+    "a": "Bud",
+    "b": "Todd",
+    "w": 4
+   },
+   {
+    "a": "Doo",
+    "b": "Herman",
+    "w": 4
+   },
+   {
+    "a": "Calloway",
+    "b": "Doo",
+    "w": 4
+   },
+   {
+    "a": "Eddie",
+    "b": "Grand",
+    "w": 4
+   },
+   {
+    "a": "Doo",
+    "b": "Thomas",
+    "w": 3
+   }
+  ],
+  "slices": 10,
+  "method": "The most-named proper nouns in HathiTrust's per-page word counts (can include places). Two are linked when named on the same page 3+ times. Columns are tenths of the book."
+ }
+}

@@ -1,0 +1,846 @@
+{
+ "slug": "the-death-of-the-heart",
+ "source": {
+  "name": "HathiTrust",
+  "id": "uc1.31822025348996",
+  "title": "The death of the heart,",
+  "url": "https://babel.hathitrust.org/cgi/pt?id=uc1.31822025348996",
+  "edition": "1938"
+ },
+ "method": "word-counts",
+ "auto": true,
+ "role": "page",
+ "label": null,
+ "words": 119813,
+ "sentences": 9189,
+ "pages": 456,
+ "hours_silent": 8.0,
+ "hours_aloud": 13.3,
+ "difficulty": {
+  "fk_grade": 4.8,
+  "words_per_sentence": 13.0,
+  "median_sentence": null,
+  "long_sentence_share": null,
+  "syllables_per_word": 1.3
+ },
+ "dialogue_share": null,
+ "generated": "2026-12-10",
+ "vocabulary": {
+  "unique_words": 8320,
+  "ttr_1000": 0.4,
+  "rare_share": 0.034,
+  "distinctive": [
+   {
+    "w": "diningroom",
+    "n": 18
+   },
+   {
+    "w": "eiderdown",
+    "n": 9
+   },
+   {
+    "w": "hullo",
+    "n": 15
+   },
+   {
+    "w": "daresay",
+    "n": 26
+   },
+   {
+    "w": "esplanade",
+    "n": 29
+   },
+   {
+    "w": "mantelpiece",
+    "n": 12
+   },
+   {
+    "w": "settee",
+    "n": 10
+   },
+   {
+    "w": "sternly",
+    "n": 9
+   },
+   {
+    "w": "carnations",
+    "n": 9
+   },
+   {
+    "w": "gramophone",
+    "n": 11
+   },
+   {
+    "w": "violets",
+    "n": 10
+   },
+   {
+    "w": "glanced",
+    "n": 14
+   },
+   {
+    "w": "handkerchief",
+    "n": 14
+   },
+   {
+    "w": "tulips",
+    "n": 8
+   },
+   {
+    "w": "shingle",
+    "n": 8
+   },
+   {
+    "w": "anxiously",
+    "n": 9
+   },
+   {
+    "w": "lighted",
+    "n": 10
+   },
+   {
+    "w": "armchair",
+    "n": 11
+   },
+   {
+    "w": "dusk",
+    "n": 18
+   },
+   {
+    "w": "crept",
+    "n": 9
+   },
+   {
+    "w": "seaside",
+    "n": 24
+   },
+   {
+    "w": "boldly",
+    "n": 12
+   },
+   {
+    "w": "darling",
+    "n": 73
+   },
+   {
+    "w": "leaned",
+    "n": 15
+   }
+  ],
+  "words_to_know": [
+   {
+    "w": "esplanade",
+    "n": 29
+   },
+   {
+    "w": "daresay",
+    "n": 26
+   },
+   {
+    "w": "hullo",
+    "n": 15
+   },
+   {
+    "w": "handkerchief",
+    "n": 14
+   },
+   {
+    "w": "glanced",
+    "n": 14
+   },
+   {
+    "w": "mantelpiece",
+    "n": 12
+   },
+   {
+    "w": "boldly",
+    "n": 12
+   },
+   {
+    "w": "gramophone",
+    "n": 11
+   },
+   {
+    "w": "armchair",
+    "n": 11
+   },
+   {
+    "w": "violets",
+    "n": 10
+   },
+   {
+    "w": "settee",
+    "n": 10
+   },
+   {
+    "w": "lighted",
+    "n": 10
+   },
+   {
+    "w": "sternly",
+    "n": 9
+   },
+   {
+    "w": "frowned",
+    "n": 9
+   },
+   {
+    "w": "crept",
+    "n": 9
+   },
+   {
+    "w": "carnations",
+    "n": 9
+   },
+   {
+    "w": "anxiously",
+    "n": 9
+   },
+   {
+    "w": "tulips",
+    "n": 8
+   },
+   {
+    "w": "shone",
+    "n": 8
+   },
+   {
+    "w": "shingle",
+    "n": 8
+   },
+   {
+    "w": "shillings",
+    "n": 8
+   },
+   {
+    "w": "varnish",
+    "n": 7
+   },
+   {
+    "w": "unkind",
+    "n": 7
+   },
+   {
+    "w": "sighing",
+    "n": 7
+   },
+   {
+    "w": "knelt",
+    "n": 7
+   },
+   {
+    "w": "foyer",
+    "n": 7
+   },
+   {
+    "w": "draught",
+    "n": 7
+   },
+   {
+    "w": "darkening",
+    "n": 7
+   },
+   {
+    "w": "breathed",
+    "n": 7
+   },
+   {
+    "w": "bookcase",
+    "n": 7
+   }
+  ]
+ },
+ "arc": {
+  "points": [
+   -1.553,
+   -1.557,
+   -1.438,
+   -1.339,
+   -1.271,
+   -1.127,
+   -1.004,
+   -0.847,
+   -0.751,
+   -0.662,
+   -0.496,
+   -0.463,
+   -0.349,
+   -0.258,
+   -0.14,
+   -0.085,
+   -0.04,
+   0.084,
+   0.275,
+   0.408,
+   0.583,
+   0.615,
+   0.699,
+   0.678,
+   0.732,
+   0.754,
+   0.751,
+   0.647,
+   0.611,
+   0.586,
+   0.604,
+   0.656,
+   0.8,
+   0.938,
+   1.071,
+   1.146,
+   1.256,
+   1.249,
+   1.174,
+   1.182,
+   1.174,
+   1.158,
+   1.109,
+   1.079,
+   1.065,
+   1.102,
+   1.25,
+   1.538,
+   1.649,
+   1.651,
+   1.623,
+   1.608,
+   1.537,
+   1.51,
+   1.359,
+   1.119,
+   0.711,
+   0.458,
+   0.209,
+   -0.034,
+   -0.293,
+   -0.451,
+   -0.599,
+   -0.693,
+   -0.761,
+   -0.66,
+   -0.57,
+   -0.356,
+   -0.185,
+   -0.004,
+   0.12,
+   0.168,
+   0.26,
+   0.378,
+   0.39,
+   0.338,
+   0.182,
+   0.105,
+   0.024,
+   -0.033,
+   -0.076,
+   -0.166,
+   -0.339,
+   -0.581,
+   -0.81,
+   -0.967,
+   -1.181,
+   -1.36,
+   -1.593,
+   -1.777,
+   -1.929,
+   -1.932,
+   -1.806,
+   -1.705,
+   -1.606,
+   -1.489,
+   -1.44,
+   -1.328,
+   -1.209,
+   -1.06
+  ],
+  "chapter_marks": [],
+  "method": "VADER word sentiment on each page's word counts (no text), 100 equal slices, smoothed, z-scored"
+ },
+ "cast": {
+  "nodes": [
+   {
+    "id": "Portia",
+    "mentions": 614,
+    "first_chapter": 1,
+    "by_chapter": [
+     56,
+     84,
+     50,
+     40,
+     79,
+     77,
+     63,
+     73,
+     47,
+     45
+    ]
+   },
+   {
+    "id": "Anna",
+    "mentions": 551,
+    "first_chapter": 1,
+    "by_chapter": [
+     74,
+     98,
+     44,
+     103,
+     52,
+     13,
+     7,
+     66,
+     32,
+     62
+    ]
+   },
+   {
+    "id": "Eddie",
+    "mentions": 436,
+    "first_chapter": 1,
+    "by_chapter": [
+     2,
+     57,
+     48,
+     56,
+     8,
+     61,
+     92,
+     38,
+     51,
+     23
+    ]
+   },
+   {
+    "id": "Thomas",
+    "mentions": 418,
+    "first_chapter": 1,
+    "by_chapter": [
+     73,
+     54,
+     99,
+     37,
+     20,
+     6,
+     2,
+     47,
+     9,
+     71
+    ]
+   },
+   {
+    "id": "Daphne",
+    "mentions": 230,
+    "first_chapter": 4,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     4,
+     84,
+     83,
+     55,
+     4,
+     0,
+     0
+    ]
+   },
+   {
+    "id": "Matchett",
+    "mentions": 210,
+    "first_chapter": 1,
+    "by_chapter": [
+     24,
+     23,
+     52,
+     32,
+     8,
+     1,
+     1,
+     29,
+     2,
+     38
+    ]
+   },
+   {
+    "id": "Heccomb",
+    "mentions": 203,
+    "first_chapter": 4,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     34,
+     94,
+     36,
+     20,
+     17,
+     1,
+     1
+    ]
+   },
+   {
+    "id": "Dickie",
+    "mentions": 150,
+    "first_chapter": 4,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     3,
+     35,
+     45,
+     49,
+     18,
+     0,
+     0
+    ]
+   },
+   {
+    "id": "Quentin",
+    "mentions": 133,
+    "first_chapter": 1,
+    "by_chapter": [
+     55,
+     3,
+     1,
+     1,
+     1,
+     0,
+     0,
+     21,
+     5,
+     46
+    ]
+   },
+   {
+    "id": "Brutt",
+    "mentions": 132,
+    "first_chapter": 2,
+    "by_chapter": [
+     0,
+     27,
+     36,
+     7,
+     3,
+     2,
+     2,
+     9,
+     22,
+     24
+    ]
+   },
+   {
+    "id": "Quayne",
+    "mentions": 102,
+    "first_chapter": 1,
+    "by_chapter": [
+     43,
+     15,
+     27,
+     1,
+     1,
+     3,
+     0,
+     3,
+     4,
+     5
+    ]
+   },
+   {
+    "id": "Cecil",
+    "mentions": 94,
+    "first_chapter": 5,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     0,
+     7,
+     51,
+     28,
+     8,
+     0,
+     0
+    ]
+   }
+  ],
+  "edges": [
+   {
+    "a": "Anna",
+    "b": "Portia",
+    "w": 143
+   },
+   {
+    "a": "Anna",
+    "b": "Thomas",
+    "w": 120
+   },
+   {
+    "a": "Eddie",
+    "b": "Portia",
+    "w": 119
+   },
+   {
+    "a": "Portia",
+    "b": "Thomas",
+    "w": 101
+   },
+   {
+    "a": "Anna",
+    "b": "Eddie",
+    "w": 93
+   },
+   {
+    "a": "Heccomb",
+    "b": "Portia",
+    "w": 71
+   },
+   {
+    "a": "Daphne",
+    "b": "Portia",
+    "w": 65
+   },
+   {
+    "a": "Matchett",
+    "b": "Portia",
+    "w": 60
+   },
+   {
+    "a": "Anna",
+    "b": "Quentin",
+    "w": 56
+   },
+   {
+    "a": "Daphne",
+    "b": "Dickie",
+    "w": 55
+   },
+   {
+    "a": "Matchett",
+    "b": "Thomas",
+    "w": 53
+   },
+   {
+    "a": "Anna",
+    "b": "Matchett",
+    "w": 52
+   },
+   {
+    "a": "Brutt",
+    "b": "Portia",
+    "w": 52
+   },
+   {
+    "a": "Eddie",
+    "b": "Thomas",
+    "w": 51
+   },
+   {
+    "a": "Dickie",
+    "b": "Portia",
+    "w": 50
+   },
+   {
+    "a": "Anna",
+    "b": "Brutt",
+    "w": 47
+   },
+   {
+    "a": "Daphne",
+    "b": "Heccomb",
+    "w": 47
+   },
+   {
+    "a": "Brutt",
+    "b": "Thomas",
+    "w": 45
+   },
+   {
+    "a": "Portia",
+    "b": "Quentin",
+    "w": 43
+   },
+   {
+    "a": "Dickie",
+    "b": "Heccomb",
+    "w": 40
+   },
+   {
+    "a": "Quentin",
+    "b": "Thomas",
+    "w": 39
+   },
+   {
+    "a": "Daphne",
+    "b": "Eddie",
+    "w": 39
+   },
+   {
+    "a": "Quayne",
+    "b": "Thomas",
+    "w": 38
+   },
+   {
+    "a": "Anna",
+    "b": "Heccomb",
+    "w": 38
+   },
+   {
+    "a": "Dickie",
+    "b": "Eddie",
+    "w": 38
+   },
+   {
+    "a": "Eddie",
+    "b": "Matchett",
+    "w": 31
+   },
+   {
+    "a": "Eddie",
+    "b": "Heccomb",
+    "w": 31
+   },
+   {
+    "a": "Cecil",
+    "b": "Daphne",
+    "w": 28
+   },
+   {
+    "a": "Portia",
+    "b": "Quayne",
+    "w": 27
+   },
+   {
+    "a": "Cecil",
+    "b": "Portia",
+    "w": 26
+   },
+   {
+    "a": "Cecil",
+    "b": "Dickie",
+    "w": 25
+   },
+   {
+    "a": "Brutt",
+    "b": "Eddie",
+    "w": 24
+   },
+   {
+    "a": "Anna",
+    "b": "Quayne",
+    "w": 23
+   },
+   {
+    "a": "Eddie",
+    "b": "Quentin",
+    "w": 18
+   },
+   {
+    "a": "Anna",
+    "b": "Daphne",
+    "w": 18
+   },
+   {
+    "a": "Anna",
+    "b": "Dickie",
+    "w": 18
+   },
+   {
+    "a": "Heccomb",
+    "b": "Thomas",
+    "w": 17
+   },
+   {
+    "a": "Cecil",
+    "b": "Eddie",
+    "w": 17
+   },
+   {
+    "a": "Matchett",
+    "b": "Quayne",
+    "w": 16
+   },
+   {
+    "a": "Brutt",
+    "b": "Matchett",
+    "w": 15
+   },
+   {
+    "a": "Cecil",
+    "b": "Heccomb",
+    "w": 14
+   },
+   {
+    "a": "Matchett",
+    "b": "Quentin",
+    "w": 13
+   },
+   {
+    "a": "Eddie",
+    "b": "Quayne",
+    "w": 12
+   },
+   {
+    "a": "Quayne",
+    "b": "Quentin",
+    "w": 10
+   },
+   {
+    "a": "Heccomb",
+    "b": "Matchett",
+    "w": 10
+   },
+   {
+    "a": "Daphne",
+    "b": "Thomas",
+    "w": 9
+   },
+   {
+    "a": "Dickie",
+    "b": "Thomas",
+    "w": 9
+   },
+   {
+    "a": "Brutt",
+    "b": "Heccomb",
+    "w": 8
+   },
+   {
+    "a": "Brutt",
+    "b": "Quentin",
+    "w": 7
+   },
+   {
+    "a": "Daphne",
+    "b": "Matchett",
+    "w": 6
+   },
+   {
+    "a": "Anna",
+    "b": "Cecil",
+    "w": 6
+   },
+   {
+    "a": "Brutt",
+    "b": "Quayne",
+    "w": 5
+   },
+   {
+    "a": "Brutt",
+    "b": "Daphne",
+    "w": 5
+   },
+   {
+    "a": "Heccomb",
+    "b": "Quentin",
+    "w": 3
+   },
+   {
+    "a": "Brutt",
+    "b": "Dickie",
+    "w": 3
+   }
+  ],
+  "slices": 10,
+  "method": "The most-named proper nouns in HathiTrust's per-page word counts (can include places). Two are linked when named on the same page 3+ times. Columns are tenths of the book."
+ }
+}

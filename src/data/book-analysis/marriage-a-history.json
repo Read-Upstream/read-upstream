@@ -1,0 +1,901 @@
+{
+ "slug": "marriage-a-history",
+ "source": {
+  "name": "HathiTrust",
+  "id": "uc1.32106018638442",
+  "title": "Marriage, a history : from obedience to intimacy, or how love conquered marriage /",
+  "url": "https://babel.hathitrust.org/cgi/pt?id=uc1.32106018638442",
+  "edition": "2005"
+ },
+ "method": "word-counts",
+ "auto": true,
+ "role": "page",
+ "label": null,
+ "words": 168563,
+ "sentences": 8157,
+ "pages": 454,
+ "hours_silent": 11.2,
+ "hours_aloud": 18.7,
+ "difficulty": {
+  "fk_grade": 12.0,
+  "words_per_sentence": 20.7,
+  "median_sentence": null,
+  "long_sentence_share": null,
+  "syllables_per_word": 1.66
+ },
+ "dialogue_share": null,
+ "generated": "2026-12-10",
+ "vocabulary": {
+  "unique_words": 13836,
+  "ttr_1000": 0.46,
+  "rare_share": 0.0397,
+  "distinctive": [
+   {
+    "w": "bridewealth",
+    "n": 10
+   },
+   {
+    "w": "nonmarital",
+    "n": 13
+   },
+   {
+    "w": "stepfamilies",
+    "n": 9
+   },
+   {
+    "w": "breadwinner",
+    "n": 96
+   },
+   {
+    "w": "domesticity",
+    "n": 38
+   },
+   {
+    "w": "birthrates",
+    "n": 16
+   },
+   {
+    "w": "homemaking",
+    "n": 19
+   },
+   {
+    "w": "homemakers",
+    "n": 13
+   },
+   {
+    "w": "dowries",
+    "n": 9
+   },
+   {
+    "w": "illegitimacy",
+    "n": 13
+   },
+   {
+    "w": "childbearing",
+    "n": 31
+   },
+   {
+    "w": "cohabiting",
+    "n": 15
+   },
+   {
+    "w": "wedlock",
+    "n": 44
+   },
+   {
+    "w": "unwed",
+    "n": 19
+   },
+   {
+    "w": "remarriage",
+    "n": 18
+   },
+   {
+    "w": "concubines",
+    "n": 20
+   },
+   {
+    "w": "birthrate",
+    "n": 9
+   },
+   {
+    "w": "marital",
+    "n": 179
+   },
+   {
+    "w": "homemaker",
+    "n": 28
+   },
+   {
+    "w": "premarital",
+    "n": 22
+   },
+   {
+    "w": "remarry",
+    "n": 17
+   },
+   {
+    "w": "chap",
+    "n": 151
+   },
+   {
+    "w": "marriages",
+    "n": 281
+   },
+   {
+    "w": "rearing",
+    "n": 38
+   }
+  ],
+  "words_to_know": [
+   {
+    "w": "breadwinner",
+    "n": 96
+   },
+   {
+    "w": "wedlock",
+    "n": 44
+   },
+   {
+    "w": "rearing",
+    "n": 38
+   },
+   {
+    "w": "domesticity",
+    "n": 38
+   },
+   {
+    "w": "dowry",
+    "n": 37
+   },
+   {
+    "w": "aristocratic",
+    "n": 34
+   },
+   {
+    "w": "childbearing",
+    "n": 31
+   },
+   {
+    "w": "homemaker",
+    "n": 28
+   },
+   {
+    "w": "egalitarian",
+    "n": 28
+   },
+   {
+    "w": "anthropologist",
+    "n": 28
+   },
+   {
+    "w": "reformers",
+    "n": 26
+   },
+   {
+    "w": "aristocracy",
+    "n": 26
+   },
+   {
+    "w": "earner",
+    "n": 24
+   },
+   {
+    "w": "aristocrats",
+    "n": 24
+   },
+   {
+    "w": "sociologist",
+    "n": 23
+   },
+   {
+    "w": "patriarchal",
+    "n": 23
+   },
+   {
+    "w": "housework",
+    "n": 23
+   },
+   {
+    "w": "premarital",
+    "n": 22
+   },
+   {
+    "w": "foraging",
+    "n": 21
+   },
+   {
+    "w": "concubines",
+    "n": 20
+   },
+   {
+    "w": "unwed",
+    "n": 19
+   },
+   {
+    "w": "homemaking",
+    "n": 19
+   },
+   {
+    "w": "remarriage",
+    "n": 18
+   },
+   {
+    "w": "industrialization",
+    "n": 18
+   },
+   {
+    "w": "courtship",
+    "n": 18
+   },
+   {
+    "w": "companionship",
+    "n": 18
+   },
+   {
+    "w": "remarry",
+    "n": 17
+   },
+   {
+    "w": "eugenics",
+    "n": 17
+   },
+   {
+    "w": "polygamy",
+    "n": 16
+   },
+   {
+    "w": "birthrates",
+    "n": 16
+   }
+  ]
+ },
+ "arc": {
+  "points": [
+   2.455,
+   2.311,
+   2.268,
+   2.14,
+   2.008,
+   1.791,
+   1.435,
+   1.009,
+   0.697,
+   0.365,
+   0.061,
+   -0.313,
+   -0.584,
+   -0.81,
+   -1.032,
+   -1.195,
+   -1.317,
+   -1.449,
+   -1.559,
+   -1.618,
+   -1.648,
+   -1.664,
+   -1.713,
+   -1.611,
+   -1.443,
+   -1.227,
+   -1.048,
+   -0.823,
+   -0.582,
+   -0.351,
+   -0.174,
+   0.07,
+   0.259,
+   0.446,
+   0.564,
+   0.732,
+   0.832,
+   0.932,
+   1.041,
+   1.156,
+   1.197,
+   1.121,
+   0.981,
+   0.901,
+   0.731,
+   0.542,
+   0.212,
+   -0.132,
+   -0.421,
+   -0.676,
+   -0.799,
+   -0.923,
+   -1.096,
+   -1.234,
+   -1.281,
+   -1.2,
+   -1.117,
+   -1.075,
+   -1.055,
+   -1.092,
+   -1.073,
+   -0.992,
+   -0.88,
+   -0.819,
+   -0.776,
+   -0.705,
+   -0.626,
+   -0.486,
+   -0.341,
+   -0.143,
+   0.038,
+   0.226,
+   0.44,
+   0.628,
+   0.779,
+   0.936,
+   1.024,
+   1.125,
+   1.064,
+   0.922,
+   0.826,
+   0.682,
+   0.609,
+   0.547,
+   0.483,
+   0.449,
+   0.376,
+   0.404,
+   0.472,
+   0.429,
+   0.447,
+   0.357,
+   0.311,
+   0.196,
+   0.046,
+   -0.053,
+   -0.132,
+   -0.207,
+   -0.237,
+   -0.342
+  ],
+  "chapter_marks": [],
+  "method": "VADER word sentiment on each page's word counts (no text), 100 equal slices, smoothed, z-scored"
+ },
+ "cast": {
+  "nodes": [
+   {
+    "id": "Press",
+    "mentions": 530,
+    "first_chapter": 8,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     83,
+     314,
+     133
+    ]
+   },
+   {
+    "id": "University",
+    "mentions": 512,
+    "first_chapter": 1,
+    "by_chapter": [
+     39,
+     0,
+     0,
+     0,
+     1,
+     2,
+     0,
+     62,
+     271,
+     137
+    ]
+   },
+   {
+    "id": "York",
+    "mentions": 453,
+    "first_chapter": 1,
+    "by_chapter": [
+     2,
+     0,
+     1,
+     1,
+     4,
+     1,
+     4,
+     65,
+     214,
+     161
+    ]
+   },
+   {
+    "id": "Europe",
+    "mentions": 229,
+    "first_chapter": 1,
+    "by_chapter": [
+     23,
+     5,
+     19,
+     44,
+     24,
+     20,
+     16,
+     9,
+     34,
+     35
+    ]
+   },
+   {
+    "id": "America",
+    "mentions": 214,
+    "first_chapter": 1,
+    "by_chapter": [
+     20,
+     5,
+     0,
+     13,
+     23,
+     16,
+     22,
+     11,
+     64,
+     40
+    ]
+   },
+   {
+    "id": "Journal",
+    "mentions": 162,
+    "first_chapter": 5,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     0,
+     4,
+     4,
+     3,
+     12,
+     41,
+     98
+    ]
+   },
+   {
+    "id": "United",
+    "mentions": 151,
+    "first_chapter": 1,
+    "by_chapter": [
+     8,
+     2,
+     0,
+     8,
+     21,
+     28,
+     23,
+     10,
+     10,
+     41
+    ]
+   },
+   {
+    "id": "England",
+    "mentions": 143,
+    "first_chapter": 1,
+    "by_chapter": [
+     4,
+     2,
+     18,
+     23,
+     17,
+     1,
+     0,
+     2,
+     67,
+     9
+    ]
+   },
+   {
+    "id": "Cambridge",
+    "mentions": 137,
+    "first_chapter": 8,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     23,
+     90,
+     24
+    ]
+   },
+   {
+    "id": "Oxford",
+    "mentions": 107,
+    "first_chapter": 8,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     17,
+     57,
+     33
+    ]
+   },
+   {
+    "id": "John",
+    "mentions": 88,
+    "first_chapter": 1,
+    "by_chapter": [
+     2,
+     0,
+     2,
+     5,
+     3,
+     6,
+     1,
+     4,
+     30,
+     35
+    ]
+   },
+   {
+    "id": "France",
+    "mentions": 81,
+    "first_chapter": 1,
+    "by_chapter": [
+     3,
+     1,
+     8,
+     15,
+     5,
+     4,
+     5,
+     4,
+     28,
+     8
+    ]
+   }
+  ],
+  "edges": [
+   {
+    "a": "Press",
+    "b": "York",
+    "w": 93
+   },
+   {
+    "a": "Press",
+    "b": "University",
+    "w": 92
+   },
+   {
+    "a": "University",
+    "b": "York",
+    "w": 91
+   },
+   {
+    "a": "America",
+    "b": "Europe",
+    "w": 72
+   },
+   {
+    "a": "Oxford",
+    "b": "Press",
+    "w": 63
+   },
+   {
+    "a": "Oxford",
+    "b": "York",
+    "w": 62
+   },
+   {
+    "a": "Journal",
+    "b": "York",
+    "w": 61
+   },
+   {
+    "a": "Journal",
+    "b": "Press",
+    "w": 60
+   },
+   {
+    "a": "Cambridge",
+    "b": "Press",
+    "w": 60
+   },
+   {
+    "a": "Cambridge",
+    "b": "University",
+    "w": 60
+   },
+   {
+    "a": "Oxford",
+    "b": "University",
+    "w": 60
+   },
+   {
+    "a": "Journal",
+    "b": "University",
+    "w": 59
+   },
+   {
+    "a": "Cambridge",
+    "b": "York",
+    "w": 58
+   },
+   {
+    "a": "America",
+    "b": "United",
+    "w": 53
+   },
+   {
+    "a": "America",
+    "b": "York",
+    "w": 52
+   },
+   {
+    "a": "Europe",
+    "b": "United",
+    "w": 49
+   },
+   {
+    "a": "America",
+    "b": "University",
+    "w": 47
+   },
+   {
+    "a": "America",
+    "b": "Press",
+    "w": 47
+   },
+   {
+    "a": "John",
+    "b": "York",
+    "w": 42
+   },
+   {
+    "a": "John",
+    "b": "University",
+    "w": 41
+   },
+   {
+    "a": "Europe",
+    "b": "University",
+    "w": 41
+   },
+   {
+    "a": "Journal",
+    "b": "Oxford",
+    "w": 41
+   },
+   {
+    "a": "Europe",
+    "b": "York",
+    "w": 40
+   },
+   {
+    "a": "John",
+    "b": "Press",
+    "w": 40
+   },
+   {
+    "a": "Cambridge",
+    "b": "Oxford",
+    "w": 40
+   },
+   {
+    "a": "America",
+    "b": "Journal",
+    "w": 39
+   },
+   {
+    "a": "Europe",
+    "b": "Press",
+    "w": 39
+   },
+   {
+    "a": "Cambridge",
+    "b": "Journal",
+    "w": 39
+   },
+   {
+    "a": "England",
+    "b": "Europe",
+    "w": 34
+   },
+   {
+    "a": "United",
+    "b": "York",
+    "w": 33
+   },
+   {
+    "a": "England",
+    "b": "York",
+    "w": 33
+   },
+   {
+    "a": "America",
+    "b": "England",
+    "w": 33
+   },
+   {
+    "a": "England",
+    "b": "University",
+    "w": 32
+   },
+   {
+    "a": "United",
+    "b": "University",
+    "w": 32
+   },
+   {
+    "a": "America",
+    "b": "Oxford",
+    "w": 32
+   },
+   {
+    "a": "Press",
+    "b": "United",
+    "w": 31
+   },
+   {
+    "a": "England",
+    "b": "Press",
+    "w": 31
+   },
+   {
+    "a": "Europe",
+    "b": "France",
+    "w": 30
+   },
+   {
+    "a": "John",
+    "b": "United",
+    "w": 30
+   },
+   {
+    "a": "America",
+    "b": "John",
+    "w": 30
+   },
+   {
+    "a": "Cambridge",
+    "b": "Europe",
+    "w": 29
+   },
+   {
+    "a": "England",
+    "b": "France",
+    "w": 28
+   },
+   {
+    "a": "John",
+    "b": "Journal",
+    "w": 28
+   },
+   {
+    "a": "John",
+    "b": "Oxford",
+    "w": 28
+   },
+   {
+    "a": "Europe",
+    "b": "Journal",
+    "w": 27
+   },
+   {
+    "a": "Journal",
+    "b": "United",
+    "w": 27
+   },
+   {
+    "a": "America",
+    "b": "Cambridge",
+    "w": 27
+   },
+   {
+    "a": "America",
+    "b": "France",
+    "w": 26
+   },
+   {
+    "a": "Europe",
+    "b": "Oxford",
+    "w": 26
+   },
+   {
+    "a": "Europe",
+    "b": "John",
+    "w": 25
+   },
+   {
+    "a": "France",
+    "b": "Press",
+    "w": 24
+   },
+   {
+    "a": "France",
+    "b": "University",
+    "w": 24
+   },
+   {
+    "a": "Cambridge",
+    "b": "England",
+    "w": 23
+   },
+   {
+    "a": "Cambridge",
+    "b": "John",
+    "w": 23
+   },
+   {
+    "a": "France",
+    "b": "United",
+    "w": 22
+   },
+   {
+    "a": "England",
+    "b": "United",
+    "w": 21
+   },
+   {
+    "a": "France",
+    "b": "York",
+    "w": 21
+   },
+   {
+    "a": "Oxford",
+    "b": "United",
+    "w": 21
+   },
+   {
+    "a": "England",
+    "b": "Journal",
+    "w": 20
+   },
+   {
+    "a": "England",
+    "b": "Oxford",
+    "w": 20
+   },
+   {
+    "a": "France",
+    "b": "Journal",
+    "w": 18
+   },
+   {
+    "a": "Cambridge",
+    "b": "France",
+    "w": 18
+   },
+   {
+    "a": "England",
+    "b": "John",
+    "w": 17
+   },
+   {
+    "a": "Cambridge",
+    "b": "United",
+    "w": 17
+   },
+   {
+    "a": "France",
+    "b": "Oxford",
+    "w": 15
+   },
+   {
+    "a": "France",
+    "b": "John",
+    "w": 8
+   }
+  ],
+  "slices": 10,
+  "method": "The most-named proper nouns in HathiTrust's per-page word counts (can include places). Two are linked when named on the same page 3+ times. Columns are tenths of the book."
+ }
+}

@@ -1,0 +1,601 @@
+{
+ "slug": "the-autobiography-of-benjamin-franklin",
+ "source": {
+  "name": "Project Gutenberg",
+  "id": 22016,
+  "title": "Vie de Benjamin Franklin, écrite par lui-même - Tome 2",
+  "url": "https://www.gutenberg.org/ebooks/22016"
+ },
+ "method": "full-text",
+ "auto": true,
+ "role": "page",
+ "label": null,
+ "words": 69354,
+ "sentences": 1963,
+ "hours_silent": 4.6,
+ "hours_aloud": 7.7,
+ "difficulty": {
+  "fk_grade": 15.4,
+  "words_per_sentence": 35.3,
+  "median_sentence": 27,
+  "long_sentence_share": 0.314,
+  "syllables_per_word": 1.46
+ },
+ "sentence_hist": [
+  0.0963,
+  0.0851,
+  0.1039,
+  0.0993,
+  0.0891,
+  0.0891,
+  0.133,
+  0.0942,
+  0.2099
+ ],
+ "dialogue_share": 0.0,
+ "generated": "2026-12-10",
+ "vocabulary": {
+  "unique_words": 7594,
+  "ttr_1000": 0.443,
+  "rare_share": 0.2636,
+  "distinctive": [
+   {
+    "w": "rique",
+    "n": 103
+   },
+   {
+    "w": "commissaires",
+    "n": 74
+   },
+   {
+    "w": "peuvent",
+    "n": 57
+   },
+   {
+    "w": "loix",
+    "n": 38
+   },
+   {
+    "w": "aucune",
+    "n": 36
+   },
+   {
+    "w": "lorsque",
+    "n": 34
+   },
+   {
+    "w": "seront",
+    "n": 26
+   },
+   {
+    "w": "ouvriers",
+    "n": 26
+   },
+   {
+    "w": "souvent",
+    "n": 38
+   },
+   {
+    "w": "leur",
+    "n": 322
+   },
+   {
+    "w": "rivi",
+    "n": 28
+   },
+   {
+    "w": "sujets",
+    "n": 33
+   },
+   {
+    "w": "fluide",
+    "n": 28
+   },
+   {
+    "w": "rable",
+    "n": 23
+   },
+   {
+    "w": "semble",
+    "n": 26
+   },
+   {
+    "w": "disent",
+    "n": 21
+   },
+   {
+    "w": "seulement",
+    "n": 45
+   },
+   {
+    "w": "assez",
+    "n": 52
+   },
+   {
+    "w": "lequel",
+    "n": 21
+   },
+   {
+    "w": "esclaves",
+    "n": 21
+   },
+   {
+    "w": "septentrionale",
+    "n": 25
+   },
+   {
+    "w": "rendre",
+    "n": 26
+   },
+   {
+    "w": "terres",
+    "n": 88
+   },
+   {
+    "w": "aucun",
+    "n": 28
+   }
+  ],
+  "words_to_know": [
+   {
+    "w": "faire",
+    "n": 192
+   },
+   {
+    "w": "cette",
+    "n": 188
+   },
+   {
+    "w": "comme",
+    "n": 167
+   },
+   {
+    "w": "leurs",
+    "n": 150
+   },
+   {
+    "w": "beaucoup",
+    "n": 126
+   },
+   {
+    "w": "votre",
+    "n": 124
+   },
+   {
+    "w": "aussi",
+    "n": 110
+   },
+   {
+    "w": "quand",
+    "n": 96
+   },
+   {
+    "w": "autres",
+    "n": 89
+   },
+   {
+    "w": "quelques",
+    "n": 87
+   },
+   {
+    "w": "avoir",
+    "n": 86
+   },
+   {
+    "w": "toutes",
+    "n": 80
+   },
+   {
+    "w": "partie",
+    "n": 79
+   },
+   {
+    "w": "travail",
+    "n": 72
+   },
+   {
+    "w": "anglais",
+    "n": 58
+   },
+   {
+    "w": "rapport",
+    "n": 57
+   },
+   {
+    "w": "terre",
+    "n": 56
+   },
+   {
+    "w": "depuis",
+    "n": 56
+   },
+   {
+    "w": "elles",
+    "n": 54
+   },
+   {
+    "w": "toujours",
+    "n": 53
+   },
+   {
+    "w": "jamais",
+    "n": 52
+   },
+   {
+    "w": "toute",
+    "n": 51
+   },
+   {
+    "w": "homme",
+    "n": 51
+   },
+   {
+    "w": "entre",
+    "n": 50
+   },
+   {
+    "w": "donner",
+    "n": 48
+   },
+   {
+    "w": "nombre",
+    "n": 45
+   },
+   {
+    "w": "guerre",
+    "n": 44
+   },
+   {
+    "w": "hommes",
+    "n": 42
+   },
+   {
+    "w": "celle",
+    "n": 40
+   },
+   {
+    "w": "choses",
+    "n": 39
+   }
+  ]
+ },
+ "chapters": [
+  {
+   "n": 1,
+   "label": "Whole book",
+   "title": null,
+   "words": 69354,
+   "aloud_min": 462,
+   "silent_min": 277
+  }
+ ],
+ "first_line": "Produced by Carlo Traverso, Laurent Vogel and the Online Distributed Proofreading Team at https://www.pgdp.net (This file was produced from images generously made available by the Bibliothèque nationale de France (BnF/Gallica) at http://gallica.bnf.fr)",
+ "arc": {
+  "points": [
+   -0.164,
+   -0.259,
+   -0.453,
+   -0.573,
+   -0.71,
+   -0.983,
+   -1.159,
+   -1.363,
+   -1.462,
+   -1.578,
+   -1.676,
+   -1.611,
+   -1.7,
+   -1.74,
+   -1.775,
+   -1.816,
+   -1.757,
+   -1.779,
+   -1.788,
+   -1.834,
+   -1.963,
+   -1.9,
+   -1.797,
+   -1.625,
+   -1.481,
+   -1.365,
+   -1.156,
+   -0.885,
+   -0.553,
+   -0.139,
+   0.265,
+   0.595,
+   0.817,
+   1.016,
+   1.238,
+   1.331,
+   1.353,
+   1.378,
+   1.29,
+   1.149,
+   1.037,
+   0.937,
+   0.867,
+   0.778,
+   0.83,
+   0.912,
+   0.928,
+   1.068,
+   1.188,
+   1.24,
+   1.288,
+   1.332,
+   1.305,
+   1.172,
+   0.97,
+   0.796,
+   0.479,
+   0.206,
+   0.107,
+   0.04,
+   0.052,
+   0.069,
+   0.055,
+   0.136,
+   0.192,
+   0.327,
+   0.42,
+   0.35,
+   0.357,
+   0.296,
+   0.323,
+   0.456,
+   0.517,
+   0.601,
+   0.663,
+   0.718,
+   0.799,
+   0.716,
+   0.548,
+   0.328,
+   0.017,
+   -0.265,
+   -0.448,
+   -0.56,
+   -0.589,
+   -0.54,
+   -0.411,
+   -0.197,
+   0.044,
+   0.33,
+   0.608,
+   0.753,
+   0.794,
+   0.763,
+   0.655,
+   0.593,
+   0.554,
+   0.481,
+   0.379,
+   0.247
+  ],
+  "chapter_marks": [
+   0.0
+  ],
+  "method": "VADER sentence sentiment, 100 equal slices, smoothed, z-scored"
+ },
+ "cast": {
+  "nodes": [
+   {
+    "id": "Angleterre",
+    "mentions": 78,
+    "first_chapter": 1,
+    "by_chapter": [
+     78
+    ]
+   },
+   {
+    "id": "Ohio",
+    "mentions": 72,
+    "first_chapter": 1,
+    "by_chapter": [
+     72
+    ]
+   },
+   {
+    "id": "Europe",
+    "mentions": 56,
+    "first_chapter": 1,
+    "by_chapter": [
+     56
+    ]
+   },
+   {
+    "id": "Virginie",
+    "mentions": 41,
+    "first_chapter": 1,
+    "by_chapter": [
+     41
+    ]
+   },
+   {
+    "id": "Richard",
+    "mentions": 32,
+    "first_chapter": 1,
+    "by_chapter": [
+     32
+    ]
+   },
+   {
+    "id": "Pensylvanie",
+    "mentions": 29,
+    "first_chapter": 1,
+    "by_chapter": [
+     29
+    ]
+   },
+   {
+    "id": "Franklin",
+    "mentions": 27,
+    "first_chapter": 1,
+    "by_chapter": [
+     27
+    ]
+   },
+   {
+    "id": "France",
+    "mentions": 25,
+    "first_chapter": 1,
+    "by_chapter": [
+     25
+    ]
+   },
+   {
+    "id": "Londres",
+    "mentions": 20,
+    "first_chapter": 1,
+    "by_chapter": [
+     20
+    ]
+   },
+   {
+    "id": "Allegany",
+    "mentions": 19,
+    "first_chapter": 1,
+    "by_chapter": [
+     19
+    ]
+   },
+   {
+    "id": "Bretagne",
+    "mentions": 18,
+    "first_chapter": 1,
+    "by_chapter": [
+     18
+    ]
+   }
+  ],
+  "edges": [
+   {
+    "a": "Ohio",
+    "b": "Pensylvanie",
+    "w": 12
+   },
+   {
+    "a": "Pensylvanie",
+    "b": "Virginie",
+    "w": 11
+   },
+   {
+    "a": "Angleterre",
+    "b": "Ohio",
+    "w": 10
+   },
+   {
+    "a": "Ohio",
+    "b": "Virginie",
+    "w": 10
+   },
+   {
+    "a": "Allegany",
+    "b": "Ohio",
+    "w": 8
+   },
+   {
+    "a": "Angleterre",
+    "b": "Europe",
+    "w": 7
+   },
+   {
+    "a": "Angleterre",
+    "b": "France",
+    "w": 6
+   },
+   {
+    "a": "France",
+    "b": "Ohio",
+    "w": 6
+   },
+   {
+    "a": "Allegany",
+    "b": "Virginie",
+    "w": 5
+   },
+   {
+    "a": "Bretagne",
+    "b": "France",
+    "w": 5
+   },
+   {
+    "a": "Angleterre",
+    "b": "Franklin",
+    "w": 4
+   },
+   {
+    "a": "Angleterre",
+    "b": "Virginie",
+    "w": 4
+   },
+   {
+    "a": "Angleterre",
+    "b": "Bretagne",
+    "w": 4
+   },
+   {
+    "a": "Londres",
+    "b": "Ohio",
+    "w": 4
+   },
+   {
+    "a": "Angleterre",
+    "b": "Pensylvanie",
+    "w": 3
+   },
+   {
+    "a": "Allegany",
+    "b": "Pensylvanie",
+    "w": 3
+   },
+   {
+    "a": "Angleterre",
+    "b": "Londres",
+    "w": 3
+   },
+   {
+    "a": "Europe",
+    "b": "France",
+    "w": 2
+   },
+   {
+    "a": "Europe",
+    "b": "Londres",
+    "w": 2
+   },
+   {
+    "a": "Allegany",
+    "b": "Angleterre",
+    "w": 2
+   },
+   {
+    "a": "Bretagne",
+    "b": "Ohio",
+    "w": 2
+   },
+   {
+    "a": "Franklin",
+    "b": "Pensylvanie",
+    "w": 2
+   },
+   {
+    "a": "Londres",
+    "b": "Pensylvanie",
+    "w": 2
+   },
+   {
+    "a": "Franklin",
+    "b": "Londres",
+    "w": 2
+   },
+   {
+    "a": "Allegany",
+    "b": "Londres",
+    "w": 2
+   }
+  ],
+  "method": "Name mentions; two characters are linked when named in the same paragraph (2+ times). Names found automatically: the most-named capitalised words, which can include places."
+ }
+}

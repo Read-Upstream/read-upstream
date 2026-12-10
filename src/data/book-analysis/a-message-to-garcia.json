@@ -1,0 +1,203 @@
+{
+ "slug": "a-message-to-garcia",
+ "source": {
+  "name": "Project Gutenberg",
+  "id": 17195,
+  "title": "A Message to Garcia",
+  "url": "https://www.gutenberg.org/ebooks/17195"
+ },
+ "method": "full-text",
+ "auto": true,
+ "role": "page",
+ "label": null,
+ "words": 2711,
+ "sentences": 120,
+ "hours_silent": 0.2,
+ "hours_aloud": 0.3,
+ "difficulty": {
+  "fk_grade": 9.9,
+  "words_per_sentence": 22.6,
+  "median_sentence": 20.0,
+  "long_sentence_share": 0.142,
+  "syllables_per_word": 1.41
+ },
+ "sentence_hist": [
+  0.0917,
+  0.125,
+  0.175,
+  0.1417,
+  0.1667,
+  0.0583,
+  0.1083,
+  0.0667,
+  0.0667
+ ],
+ "dialogue_share": 0.07,
+ "generated": "2026-12-10",
+ "vocabulary": {
+  "unique_words": 896,
+  "ttr_1000": 0.42,
+  "rare_share": 0.0391,
+  "distinctive": [
+   {
+    "w": "needed",
+    "n": 8
+   },
+   {
+    "w": "every",
+    "n": 9
+   },
+   {
+    "w": "work",
+    "n": 11
+   }
+  ],
+  "words_to_know": [
+   {
+    "w": "disparage",
+    "n": 3
+   }
+  ]
+ },
+ "chapters": [
+  {
+   "n": 1,
+   "label": "Whole book",
+   "title": null,
+   "words": 2711,
+   "aloud_min": 18,
+   "silent_min": 11
+  }
+ ],
+ "first_line": "E-text prepared by Suzanne Shell, S.",
+ "arc": {
+  "points": [
+   -0.251,
+   -0.324,
+   -0.303,
+   -0.287,
+   -0.349,
+   -0.407,
+   -0.542,
+   -0.483,
+   -0.396,
+   -0.307,
+   -0.212,
+   -0.22,
+   -0.228,
+   -0.133,
+   -0.132,
+   -0.094,
+   -0.097,
+   -0.148,
+   -0.198,
+   -0.302,
+   -0.425,
+   -0.549,
+   -0.702,
+   -0.738,
+   -0.712,
+   -0.758,
+   -0.837,
+   -0.914,
+   -0.885,
+   -0.731,
+   -0.578,
+   -0.462,
+   -0.488,
+   -0.6,
+   -0.677,
+   -0.566,
+   -0.493,
+   -0.548,
+   -0.661,
+   -0.788,
+   -0.837,
+   -0.787,
+   -0.729,
+   -0.671,
+   -0.837,
+   -0.931,
+   -0.844,
+   -0.758,
+   -0.663,
+   -0.532,
+   -0.457,
+   -0.421,
+   -0.343,
+   -0.185,
+   -0.061,
+   -0.037,
+   0.055,
+   0.19,
+   0.228,
+   0.295,
+   0.475,
+   0.574,
+   0.754,
+   0.883,
+   0.971,
+   0.864,
+   0.702,
+   0.502,
+   0.288,
+   0.039,
+   -0.17,
+   -0.569,
+   -0.867,
+   -1.06,
+   -0.983,
+   -0.889,
+   -0.736,
+   -0.631,
+   -0.517,
+   -0.403,
+   -0.091,
+   0.17,
+   0.303,
+   0.172,
+   0.118,
+   0.063,
+   0.22,
+   0.346,
+   0.541,
+   0.677,
+   0.894,
+   1.195,
+   1.708,
+   2.118,
+   2.607,
+   2.913,
+   3.127,
+   3.313,
+   3.532,
+   3.694
+  ],
+  "chapter_marks": [
+   0.0
+  ],
+  "method": "VADER sentence sentiment, 100 equal slices, smoothed, z-scored"
+ },
+ "cast": {
+  "nodes": [
+   {
+    "id": "Sidenote",
+    "mentions": 24,
+    "first_chapter": 1,
+    "by_chapter": [
+     24
+    ]
+   },
+   {
+    "id": "Garcia",
+    "mentions": 21,
+    "first_chapter": 1,
+    "by_chapter": [
+     21
+    ]
+   }
+  ],
+  "edges": [],
+  "method": "Name mentions; two characters are linked when named in the same paragraph (2+ times). Names found automatically: the most-named capitalised words, which can include places."
+ }
+}

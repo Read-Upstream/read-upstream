@@ -1,0 +1,856 @@
+{
+ "slug": "independent-people",
+ "source": {
+  "name": "HathiTrust",
+  "id": "uc1.32106002251830",
+  "title": "Independent people, an epic",
+  "url": "https://babel.hathitrust.org/cgi/pt?id=uc1.32106002251830",
+  "edition": "1946"
+ },
+ "method": "word-counts",
+ "auto": true,
+ "role": "page",
+ "label": null,
+ "words": 208966,
+ "sentences": 10066,
+ "pages": 478,
+ "hours_silent": 13.9,
+ "hours_aloud": 23.2,
+ "difficulty": {
+  "fk_grade": 8.3,
+  "words_per_sentence": 20.8,
+  "median_sentence": null,
+  "long_sentence_share": null,
+  "syllables_per_word": 1.34
+ },
+ "dialogue_share": null,
+ "generated": "2026-12-10",
+ "vocabulary": {
+  "unique_words": 11782,
+  "ttr_1000": 0.425,
+  "rare_share": 0.0323,
+  "distinctive": [
+   {
+    "w": "crofter",
+    "n": 59
+   },
+   {
+    "w": "hatchway",
+    "n": 18
+   },
+   {
+    "w": "poetess",
+    "n": 22
+   },
+   {
+    "w": "coverlet",
+    "n": 13
+   },
+   {
+    "w": "bigging",
+    "n": 8
+   },
+   {
+    "w": "snowdrift",
+    "n": 13
+   },
+   {
+    "w": "ewes",
+    "n": 44
+   },
+   {
+    "w": "crofters",
+    "n": 21
+   },
+   {
+    "w": "womenfolk",
+    "n": 15
+   },
+   {
+    "w": "brushwood",
+    "n": 9
+   },
+   {
+    "w": "croft",
+    "n": 152
+   },
+   {
+    "w": "bedclothes",
+    "n": 8
+   },
+   {
+    "w": "spectres",
+    "n": 16
+   },
+   {
+    "w": "hoofs",
+    "n": 13
+   },
+   {
+    "w": "mangers",
+    "n": 8
+   },
+   {
+    "w": "waked",
+    "n": 9
+   },
+   {
+    "w": "creaked",
+    "n": 8
+   },
+   {
+    "w": "marshes",
+    "n": 86
+   },
+   {
+    "w": "bleat",
+    "n": 8
+   },
+   {
+    "w": "moors",
+    "n": 82
+   },
+   {
+    "w": "gazed",
+    "n": 34
+   },
+   {
+    "w": "trapdoor",
+    "n": 14
+   },
+   {
+    "w": "moorland",
+    "n": 21
+   },
+   {
+    "w": "bleating",
+    "n": 10
+   }
+  ],
+  "words_to_know": [
+   {
+    "w": "croft",
+    "n": 152
+   },
+   {
+    "w": "marshes",
+    "n": 86
+   },
+   {
+    "w": "moors",
+    "n": 82
+   },
+   {
+    "w": "lambs",
+    "n": 60
+   },
+   {
+    "w": "gazing",
+    "n": 35
+   },
+   {
+    "w": "gazed",
+    "n": 34
+   },
+   {
+    "w": "snuff",
+    "n": 30
+   },
+   {
+    "w": "inquired",
+    "n": 27
+   },
+   {
+    "w": "porridge",
+    "n": 24
+   },
+   {
+    "w": "bosom",
+    "n": 23
+   },
+   {
+    "w": "poetess",
+    "n": 22
+   },
+   {
+    "w": "moorland",
+    "n": 21
+   },
+   {
+    "w": "housekeeper",
+    "n": 21
+   },
+   {
+    "w": "crofters",
+    "n": 21
+   },
+   {
+    "w": "handkerchief",
+    "n": 20
+   },
+   {
+    "w": "gully",
+    "n": 20
+   },
+   {
+    "w": "nostrils",
+    "n": 19
+   },
+   {
+    "w": "withered",
+    "n": 16
+   },
+   {
+    "w": "spectres",
+    "n": 16
+   },
+   {
+    "w": "snorted",
+    "n": 16
+   },
+   {
+    "w": "retorted",
+    "n": 16
+   },
+   {
+    "w": "feeble",
+    "n": 16
+   },
+   {
+    "w": "womenfolk",
+    "n": 15
+   },
+   {
+    "w": "trifle",
+    "n": 15
+   },
+   {
+    "w": "shivering",
+    "n": 15
+   },
+   {
+    "w": "gripped",
+    "n": 15
+   },
+   {
+    "w": "fragrant",
+    "n": 15
+   },
+   {
+    "w": "trapdoor",
+    "n": 14
+   },
+   {
+    "w": "recited",
+    "n": 14
+   },
+   {
+    "w": "ballads",
+    "n": 14
+   }
+  ]
+ },
+ "arc": {
+  "points": [
+   0.306,
+   0.294,
+   0.389,
+   0.426,
+   0.413,
+   0.225,
+   0.042,
+   0.0,
+   -0.004,
+   0.027,
+   0.008,
+   -0.202,
+   -0.39,
+   -0.534,
+   -0.556,
+   -0.428,
+   -0.411,
+   -0.472,
+   -0.52,
+   -0.584,
+   -0.519,
+   -0.453,
+   -0.376,
+   -0.32,
+   -0.447,
+   -0.541,
+   -0.631,
+   -0.741,
+   -0.793,
+   -0.785,
+   -0.698,
+   -0.581,
+   -0.398,
+   -0.102,
+   0.158,
+   0.419,
+   0.624,
+   0.755,
+   0.773,
+   0.733,
+   0.609,
+   0.418,
+   0.209,
+   0.038,
+   -0.096,
+   -0.164,
+   -0.236,
+   -0.299,
+   -0.511,
+   -0.708,
+   -0.939,
+   -1.233,
+   -1.499,
+   -1.776,
+   -2.047,
+   -2.159,
+   -2.167,
+   -1.942,
+   -1.627,
+   -1.248,
+   -0.744,
+   -0.304,
+   0.158,
+   0.61,
+   0.877,
+   1.049,
+   1.12,
+   1.007,
+   0.875,
+   0.57,
+   0.343,
+   0.123,
+   -0.059,
+   -0.185,
+   -0.279,
+   -0.311,
+   -0.153,
+   0.039,
+   0.409,
+   0.8,
+   1.195,
+   1.515,
+   1.873,
+   2.162,
+   2.336,
+   2.417,
+   2.445,
+   2.342,
+   2.102,
+   1.757,
+   1.408,
+   0.956,
+   0.544,
+   0.159,
+   -0.225,
+   -0.688,
+   -0.935,
+   -1.158,
+   -1.342,
+   -1.538
+  ],
+  "chapter_marks": [],
+  "method": "VADER word sentiment on each page's word counts (no text), 100 equal slices, smoothed, z-scored"
+ },
+ "cast": {
+  "nodes": [
+   {
+    "id": "Bjartur",
+    "mentions": 659,
+    "first_chapter": 1,
+    "by_chapter": [
+     68,
+     89,
+     99,
+     76,
+     67,
+     60,
+     12,
+     65,
+     26,
+     97
+    ]
+   },
+   {
+    "id": "Asta",
+    "mentions": 189,
+    "first_chapter": 3,
+    "by_chapter": [
+     0,
+     0,
+     3,
+     41,
+     48,
+     20,
+     38,
+     13,
+     6,
+     20
+    ]
+   },
+   {
+    "id": "Sollilja",
+    "mentions": 180,
+    "first_chapter": 3,
+    "by_chapter": [
+     0,
+     0,
+     3,
+     41,
+     44,
+     17,
+     38,
+     13,
+     6,
+     18
+    ]
+   },
+   {
+    "id": "Summerhouses",
+    "mentions": 158,
+    "first_chapter": 1,
+    "by_chapter": [
+     16,
+     15,
+     17,
+     14,
+     12,
+     14,
+     6,
+     11,
+     32,
+     21
+    ]
+   },
+   {
+    "id": "Rauthsmyri",
+    "mentions": 95,
+    "first_chapter": 1,
+    "by_chapter": [
+     20,
+     1,
+     16,
+     15,
+     12,
+     2,
+     1,
+     16,
+     9,
+     3
+    ]
+   },
+   {
+    "id": "Ingolfur",
+    "mentions": 80,
+    "first_chapter": 1,
+    "by_chapter": [
+     4,
+     6,
+     0,
+     7,
+     7,
+     1,
+     6,
+     7,
+     28,
+     14
+    ]
+   },
+   {
+    "id": "America",
+    "mentions": 73,
+    "first_chapter": 1,
+    "by_chapter": [
+     3,
+     1,
+     0,
+     0,
+     1,
+     0,
+     0,
+     6,
+     58,
+     4
+    ]
+   },
+   {
+    "id": "Nonni",
+    "mentions": 68,
+    "first_chapter": 3,
+    "by_chapter": [
+     0,
+     0,
+     1,
+     7,
+     13,
+     24,
+     15,
+     6,
+     2,
+     0
+    ]
+   },
+   {
+    "id": "Arnarson",
+    "mentions": 66,
+    "first_chapter": 1,
+    "by_chapter": [
+     4,
+     6,
+     0,
+     5,
+     7,
+     0,
+     6,
+     7,
+     20,
+     11
+    ]
+   },
+   {
+    "id": "Gvendur",
+    "mentions": 64,
+    "first_chapter": 3,
+    "by_chapter": [
+     0,
+     0,
+     1,
+     0,
+     2,
+     6,
+     11,
+     5,
+     26,
+     13
+    ]
+   },
+   {
+    "id": "Rosa",
+    "mentions": 63,
+    "first_chapter": 1,
+    "by_chapter": [
+     24,
+     27,
+     10,
+     1,
+     0,
+     0,
+     0,
+     1,
+     0,
+     0
+    ]
+   },
+   {
+    "id": "Myri",
+    "mentions": 61,
+    "first_chapter": 1,
+    "by_chapter": [
+     11,
+     12,
+     5,
+     5,
+     5,
+     8,
+     0,
+     3,
+     7,
+     5
+    ]
+   }
+  ],
+  "edges": [
+   {
+    "a": "Asta",
+    "b": "Sollilja",
+    "w": 111
+   },
+   {
+    "a": "Bjartur",
+    "b": "Summerhouses",
+    "w": 98
+   },
+   {
+    "a": "Asta",
+    "b": "Bjartur",
+    "w": 64
+   },
+   {
+    "a": "Bjartur",
+    "b": "Sollilja",
+    "w": 61
+   },
+   {
+    "a": "Arnarson",
+    "b": "Ingolfur",
+    "w": 44
+   },
+   {
+    "a": "Bjartur",
+    "b": "Rauthsmyri",
+    "w": 43
+   },
+   {
+    "a": "Bjartur",
+    "b": "Rosa",
+    "w": 37
+   },
+   {
+    "a": "Bjartur",
+    "b": "Myri",
+    "w": 34
+   },
+   {
+    "a": "Asta",
+    "b": "Nonni",
+    "w": 28
+   },
+   {
+    "a": "Bjartur",
+    "b": "Ingolfur",
+    "w": 27
+   },
+   {
+    "a": "Nonni",
+    "b": "Sollilja",
+    "w": 27
+   },
+   {
+    "a": "Asta",
+    "b": "Summerhouses",
+    "w": 26
+   },
+   {
+    "a": "Sollilja",
+    "b": "Summerhouses",
+    "w": 25
+   },
+   {
+    "a": "Arnarson",
+    "b": "Bjartur",
+    "w": 23
+   },
+   {
+    "a": "Rauthsmyri",
+    "b": "Summerhouses",
+    "w": 21
+   },
+   {
+    "a": "Asta",
+    "b": "Gvendur",
+    "w": 21
+   },
+   {
+    "a": "Gvendur",
+    "b": "Sollilja",
+    "w": 20
+   },
+   {
+    "a": "Ingolfur",
+    "b": "Summerhouses",
+    "w": 19
+   },
+   {
+    "a": "Arnarson",
+    "b": "Summerhouses",
+    "w": 19
+   },
+   {
+    "a": "Gvendur",
+    "b": "Summerhouses",
+    "w": 19
+   },
+   {
+    "a": "Bjartur",
+    "b": "Gvendur",
+    "w": 19
+   },
+   {
+    "a": "Bjartur",
+    "b": "Nonni",
+    "w": 15
+   },
+   {
+    "a": "Asta",
+    "b": "Rauthsmyri",
+    "w": 14
+   },
+   {
+    "a": "America",
+    "b": "Summerhouses",
+    "w": 14
+   },
+   {
+    "a": "Rosa",
+    "b": "Summerhouses",
+    "w": 13
+   },
+   {
+    "a": "Rauthsmyri",
+    "b": "Sollilja",
+    "w": 13
+   },
+   {
+    "a": "America",
+    "b": "Gvendur",
+    "w": 13
+   },
+   {
+    "a": "America",
+    "b": "Bjartur",
+    "w": 12
+   },
+   {
+    "a": "Myri",
+    "b": "Summerhouses",
+    "w": 12
+   },
+   {
+    "a": "Gvendur",
+    "b": "Nonni",
+    "w": 12
+   },
+   {
+    "a": "Asta",
+    "b": "Myri",
+    "w": 10
+   },
+   {
+    "a": "Myri",
+    "b": "Sollilja",
+    "w": 10
+   },
+   {
+    "a": "Myri",
+    "b": "Rauthsmyri",
+    "w": 8
+   },
+   {
+    "a": "Ingolfur",
+    "b": "Rauthsmyri",
+    "w": 8
+   },
+   {
+    "a": "Arnarson",
+    "b": "Rauthsmyri",
+    "w": 8
+   },
+   {
+    "a": "Rauthsmyri",
+    "b": "Rosa",
+    "w": 8
+   },
+   {
+    "a": "Ingolfur",
+    "b": "Myri",
+    "w": 8
+   },
+   {
+    "a": "Myri",
+    "b": "Rosa",
+    "w": 8
+   },
+   {
+    "a": "Nonni",
+    "b": "Summerhouses",
+    "w": 8
+   },
+   {
+    "a": "America",
+    "b": "Asta",
+    "w": 8
+   },
+   {
+    "a": "America",
+    "b": "Sollilja",
+    "w": 8
+   },
+   {
+    "a": "Arnarson",
+    "b": "Myri",
+    "w": 7
+   },
+   {
+    "a": "Nonni",
+    "b": "Rauthsmyri",
+    "w": 7
+   },
+   {
+    "a": "Asta",
+    "b": "Ingolfur",
+    "w": 6
+   },
+   {
+    "a": "America",
+    "b": "Rauthsmyri",
+    "w": 6
+   },
+   {
+    "a": "Ingolfur",
+    "b": "Sollilja",
+    "w": 5
+   },
+   {
+    "a": "Gvendur",
+    "b": "Ingolfur",
+    "w": 5
+   },
+   {
+    "a": "Arnarson",
+    "b": "Gvendur",
+    "w": 5
+   },
+   {
+    "a": "Ingolfur",
+    "b": "Rosa",
+    "w": 4
+   },
+   {
+    "a": "Arnarson",
+    "b": "Rosa",
+    "w": 4
+   },
+   {
+    "a": "Arnarson",
+    "b": "Asta",
+    "w": 4
+   },
+   {
+    "a": "Gvendur",
+    "b": "Myri",
+    "w": 4
+   },
+   {
+    "a": "Gvendur",
+    "b": "Rauthsmyri",
+    "w": 4
+   },
+   {
+    "a": "America",
+    "b": "Nonni",
+    "w": 4
+   },
+   {
+    "a": "America",
+    "b": "Ingolfur",
+    "w": 4
+   },
+   {
+    "a": "America",
+    "b": "Arnarson",
+    "w": 4
+   },
+   {
+    "a": "Arnarson",
+    "b": "Sollilja",
+    "w": 3
+   }
+  ],
+  "slices": 10,
+  "method": "The most-named proper nouns in HathiTrust's per-page word counts (can include places). Two are linked when named on the same page 3+ times. Columns are tenths of the book."
+ }
+}

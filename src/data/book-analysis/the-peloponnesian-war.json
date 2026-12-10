@@ -1,0 +1,861 @@
+{
+ "slug": "the-peloponnesian-war",
+ "source": {
+  "name": "HathiTrust",
+  "id": "umn.319510023724876",
+  "title": "The Peloponnesian War.",
+  "url": "https://babel.hathitrust.org/cgi/pt?id=umn.319510023724876",
+  "edition": "1962"
+ },
+ "method": "word-counts",
+ "auto": true,
+ "role": "page",
+ "label": null,
+ "words": 240780,
+ "sentences": 8283,
+ "pages": 553,
+ "hours_silent": 16.1,
+ "hours_aloud": 26.8,
+ "difficulty": {
+  "fk_grade": 12.6,
+  "words_per_sentence": 29.1,
+  "median_sentence": null,
+  "long_sentence_share": null,
+  "syllables_per_word": 1.43
+ },
+ "dialogue_share": null,
+ "generated": "2026-12-10",
+ "vocabulary": {
+  "unique_words": 8796,
+  "ttr_1000": 0.379,
+  "rare_share": 0.0387,
+  "distinctive": [
+   {
+    "w": "hoplites",
+    "n": 191
+   },
+   {
+    "w": "peltasts",
+    "n": 15
+   },
+   {
+    "w": "triremes",
+    "n": 39
+   },
+   {
+    "w": "ephors",
+    "n": 19
+   },
+   {
+    "w": "suppliants",
+    "n": 13
+   },
+   {
+    "w": "helots",
+    "n": 29
+   },
+   {
+    "w": "trireme",
+    "n": 24
+   },
+   {
+    "w": "unfortified",
+    "n": 9
+   },
+   {
+    "w": "oligarchical",
+    "n": 12
+   },
+   {
+    "w": "contingents",
+    "n": 23
+   },
+   {
+    "w": "javelins",
+    "n": 14
+   },
+   {
+    "w": "blockading",
+    "n": 21
+   },
+   {
+    "w": "fortifications",
+    "n": 84
+   },
+   {
+    "w": "slingers",
+    "n": 8
+   },
+   {
+    "w": "connexion",
+    "n": 18
+   },
+   {
+    "w": "isthmus",
+    "n": 38
+   },
+   {
+    "w": "revolted",
+    "n": 36
+   },
+   {
+    "w": "garrisoned",
+    "n": 11
+   },
+   {
+    "w": "oligarchy",
+    "n": 33
+   },
+   {
+    "w": "kinsmen",
+    "n": 14
+   },
+   {
+    "w": "unobserved",
+    "n": 9
+   },
+   {
+    "w": "sailed",
+    "n": 231
+   },
+   {
+    "w": "fortification",
+    "n": 31
+   },
+   {
+    "w": "throwers",
+    "n": 18
+   }
+  ],
+  "words_to_know": [
+   {
+    "w": "fortifications",
+    "n": 84
+   },
+   {
+    "w": "armistice",
+    "n": 50
+   },
+   {
+    "w": "isthmus",
+    "n": 38
+   },
+   {
+    "w": "revolted",
+    "n": 36
+   },
+   {
+    "w": "oligarchy",
+    "n": 33
+   },
+   {
+    "w": "fortification",
+    "n": 31
+   },
+   {
+    "w": "exiles",
+    "n": 31
+   },
+   {
+    "w": "archers",
+    "n": 31
+   },
+   {
+    "w": "oaths",
+    "n": 29
+   },
+   {
+    "w": "mercenaries",
+    "n": 28
+   },
+   {
+    "w": "contingents",
+    "n": 23
+   },
+   {
+    "w": "sufferings",
+    "n": 22
+   },
+   {
+    "w": "blockading",
+    "n": 21
+   },
+   {
+    "w": "camped",
+    "n": 19
+   },
+   {
+    "w": "throwers",
+    "n": 18
+   },
+   {
+    "w": "javelin",
+    "n": 18
+   },
+   {
+    "w": "connexion",
+    "n": 18
+   },
+   {
+    "w": "messengers",
+    "n": 17
+   },
+   {
+    "w": "hurriedly",
+    "n": 16
+   },
+   {
+    "w": "blockaded",
+    "n": 15
+   },
+   {
+    "w": "stockade",
+    "n": 14
+   },
+   {
+    "w": "kinsmen",
+    "n": 14
+   },
+   {
+    "w": "javelins",
+    "n": 14
+   },
+   {
+    "w": "hurried",
+    "n": 14
+   },
+   {
+    "w": "treachery",
+    "n": 13
+   },
+   {
+    "w": "misfortunes",
+    "n": 13
+   },
+   {
+    "w": "headland",
+    "n": 13
+   },
+   {
+    "w": "expeditionary",
+    "n": 13
+   },
+   {
+    "w": "harbours",
+    "n": 12
+   },
+   {
+    "w": "enslave",
+    "n": 12
+   }
+  ]
+ },
+ "arc": {
+  "points": [
+   1.922,
+   1.688,
+   1.485,
+   1.25,
+   1.042,
+   0.631,
+   0.248,
+   0.042,
+   -0.085,
+   -0.247,
+   -0.39,
+   -0.575,
+   -0.57,
+   -0.521,
+   -0.475,
+   -0.427,
+   -0.455,
+   -0.488,
+   -0.499,
+   -0.421,
+   -0.324,
+   -0.335,
+   -0.376,
+   -0.367,
+   -0.375,
+   -0.36,
+   -0.319,
+   -0.321,
+   -0.358,
+   -0.275,
+   -0.312,
+   -0.321,
+   -0.434,
+   -0.546,
+   -0.604,
+   -0.715,
+   -0.788,
+   -0.909,
+   -1.139,
+   -1.183,
+   -1.213,
+   -1.08,
+   -0.934,
+   -0.929,
+   -0.916,
+   -0.782,
+   -0.548,
+   -0.246,
+   -0.085,
+   0.026,
+   -0.006,
+   0.026,
+   0.178,
+   0.311,
+   0.223,
+   0.12,
+   0.023,
+   0.068,
+   0.125,
+   0.335,
+   0.5,
+   0.633,
+   0.912,
+   1.383,
+   1.762,
+   2.113,
+   2.346,
+   2.596,
+   2.639,
+   2.563,
+   2.437,
+   2.114,
+   1.573,
+   1.113,
+   0.569,
+   0.032,
+   -0.543,
+   -0.952,
+   -1.239,
+   -1.515,
+   -1.7,
+   -1.68,
+   -1.698,
+   -1.581,
+   -1.341,
+   -1.069,
+   -0.844,
+   -0.659,
+   -0.383,
+   -0.117,
+   0.061,
+   0.246,
+   0.384,
+   0.382,
+   0.381,
+   0.271,
+   0.293,
+   0.245,
+   0.177,
+   0.104
+  ],
+  "chapter_marks": [],
+  "method": "VADER word sentiment on each page's word counts (no text), 100 equal slices, smoothed, z-scored"
+ },
+ "cast": {
+  "nodes": [
+   {
+    "id": "Athens",
+    "mentions": 633,
+    "first_chapter": 1,
+    "by_chapter": [
+     67,
+     94,
+     54,
+     66,
+     56,
+     104,
+     44,
+     60,
+     38,
+     50
+    ]
+   },
+   {
+    "id": "Sparta",
+    "mentions": 331,
+    "first_chapter": 1,
+    "by_chapter": [
+     21,
+     44,
+     9,
+     19,
+     25,
+     103,
+     49,
+     15,
+     17,
+     29
+    ]
+   },
+   {
+    "id": "Sicily",
+    "mentions": 199,
+    "first_chapter": 1,
+    "by_chapter": [
+     6,
+     1,
+     1,
+     7,
+     30,
+     4,
+     41,
+     66,
+     38,
+     5
+    ]
+   },
+   {
+    "id": "Peloponnese",
+    "mentions": 164,
+    "first_chapter": 1,
+    "by_chapter": [
+     26,
+     25,
+     15,
+     13,
+     13,
+     15,
+     19,
+     20,
+     10,
+     8
+    ]
+   },
+   {
+    "id": "Brasidas",
+    "mentions": 141,
+    "first_chapter": 1,
+    "by_chapter": [
+     2,
+     1,
+     3,
+     5,
+     33,
+     93,
+     4,
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "id": "Argos",
+    "mentions": 140,
+    "first_chapter": 1,
+    "by_chapter": [
+     1,
+     6,
+     11,
+     12,
+     3,
+     44,
+     49,
+     9,
+     0,
+     5
+    ]
+   },
+   {
+    "id": "Corinth",
+    "mentions": 123,
+    "first_chapter": 1,
+    "by_chapter": [
+     53,
+     4,
+     11,
+     4,
+     7,
+     15,
+     9,
+     7,
+     9,
+     4
+    ]
+   },
+   {
+    "id": "Nicias",
+    "mentions": 113,
+    "first_chapter": 1,
+    "by_chapter": [
+     4,
+     0,
+     2,
+     4,
+     10,
+     13,
+     17,
+     23,
+     40,
+     0
+    ]
+   },
+   {
+    "id": "Samos",
+    "mentions": 111,
+    "first_chapter": 1,
+    "by_chapter": [
+     4,
+     9,
+     0,
+     1,
+     3,
+     0,
+     0,
+     0,
+     5,
+     89
+    ]
+   },
+   {
+    "id": "Hellas",
+    "mentions": 110,
+    "first_chapter": 1,
+    "by_chapter": [
+     32,
+     17,
+     2,
+     18,
+     4,
+     6,
+     7,
+     16,
+     7,
+     1
+    ]
+   },
+   {
+    "id": "Syracuse",
+    "mentions": 105,
+    "first_chapter": 4,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     4,
+     1,
+     3,
+     17,
+     51,
+     24,
+     5
+    ]
+   },
+   {
+    "id": "Corcyra",
+    "mentions": 94,
+    "first_chapter": 1,
+    "by_chapter": [
+     50,
+     7,
+     0,
+     18,
+     9,
+     0,
+     3,
+     3,
+     4,
+     0
+    ]
+   }
+  ],
+  "edges": [
+   {
+    "a": "Athens",
+    "b": "Sparta",
+    "w": 119
+   },
+   {
+    "a": "Athens",
+    "b": "Peloponnese",
+    "w": 81
+   },
+   {
+    "a": "Athens",
+    "b": "Sicily",
+    "w": 66
+   },
+   {
+    "a": "Peloponnese",
+    "b": "Sparta",
+    "w": 52
+   },
+   {
+    "a": "Sicily",
+    "b": "Syracuse",
+    "w": 46
+   },
+   {
+    "a": "Athens",
+    "b": "Hellas",
+    "w": 44
+   },
+   {
+    "a": "Argos",
+    "b": "Athens",
+    "w": 43
+   },
+   {
+    "a": "Argos",
+    "b": "Sparta",
+    "w": 41
+   },
+   {
+    "a": "Athens",
+    "b": "Corinth",
+    "w": 39
+   },
+   {
+    "a": "Athens",
+    "b": "Nicias",
+    "w": 37
+   },
+   {
+    "a": "Corinth",
+    "b": "Sparta",
+    "w": 36
+   },
+   {
+    "a": "Athens",
+    "b": "Brasidas",
+    "w": 33
+   },
+   {
+    "a": "Athens",
+    "b": "Syracuse",
+    "w": 29
+   },
+   {
+    "a": "Peloponnese",
+    "b": "Sicily",
+    "w": 28
+   },
+   {
+    "a": "Athens",
+    "b": "Samos",
+    "w": 28
+   },
+   {
+    "a": "Athens",
+    "b": "Corcyra",
+    "w": 26
+   },
+   {
+    "a": "Sicily",
+    "b": "Sparta",
+    "w": 25
+   },
+   {
+    "a": "Nicias",
+    "b": "Sicily",
+    "w": 24
+   },
+   {
+    "a": "Corinth",
+    "b": "Peloponnese",
+    "w": 24
+   },
+   {
+    "a": "Hellas",
+    "b": "Sparta",
+    "w": 24
+   },
+   {
+    "a": "Argos",
+    "b": "Peloponnese",
+    "w": 23
+   },
+   {
+    "a": "Hellas",
+    "b": "Peloponnese",
+    "w": 20
+   },
+   {
+    "a": "Corcyra",
+    "b": "Corinth",
+    "w": 19
+   },
+   {
+    "a": "Corinth",
+    "b": "Sicily",
+    "w": 18
+   },
+   {
+    "a": "Hellas",
+    "b": "Sicily",
+    "w": 18
+   },
+   {
+    "a": "Nicias",
+    "b": "Sparta",
+    "w": 18
+   },
+   {
+    "a": "Corcyra",
+    "b": "Sparta",
+    "w": 17
+   },
+   {
+    "a": "Brasidas",
+    "b": "Sparta",
+    "w": 17
+   },
+   {
+    "a": "Samos",
+    "b": "Sparta",
+    "w": 16
+   },
+   {
+    "a": "Argos",
+    "b": "Corinth",
+    "w": 16
+   },
+   {
+    "a": "Nicias",
+    "b": "Syracuse",
+    "w": 16
+   },
+   {
+    "a": "Corcyra",
+    "b": "Peloponnese",
+    "w": 15
+   },
+   {
+    "a": "Peloponnese",
+    "b": "Syracuse",
+    "w": 14
+   },
+   {
+    "a": "Corcyra",
+    "b": "Sicily",
+    "w": 13
+   },
+   {
+    "a": "Nicias",
+    "b": "Peloponnese",
+    "w": 13
+   },
+   {
+    "a": "Sparta",
+    "b": "Syracuse",
+    "w": 12
+   },
+   {
+    "a": "Corinth",
+    "b": "Hellas",
+    "w": 11
+   },
+   {
+    "a": "Peloponnese",
+    "b": "Samos",
+    "w": 9
+   },
+   {
+    "a": "Brasidas",
+    "b": "Peloponnese",
+    "w": 9
+   },
+   {
+    "a": "Corinth",
+    "b": "Syracuse",
+    "w": 9
+   },
+   {
+    "a": "Hellas",
+    "b": "Syracuse",
+    "w": 9
+   },
+   {
+    "a": "Corcyra",
+    "b": "Hellas",
+    "w": 8
+   },
+   {
+    "a": "Argos",
+    "b": "Nicias",
+    "w": 8
+   },
+   {
+    "a": "Argos",
+    "b": "Sicily",
+    "w": 6
+   },
+   {
+    "a": "Samos",
+    "b": "Sicily",
+    "w": 5
+   },
+   {
+    "a": "Brasidas",
+    "b": "Nicias",
+    "w": 5
+   },
+   {
+    "a": "Corinth",
+    "b": "Nicias",
+    "w": 5
+   },
+   {
+    "a": "Corinth",
+    "b": "Samos",
+    "w": 4
+   },
+   {
+    "a": "Brasidas",
+    "b": "Corcyra",
+    "w": 4
+   },
+   {
+    "a": "Brasidas",
+    "b": "Corinth",
+    "w": 4
+   },
+   {
+    "a": "Hellas",
+    "b": "Nicias",
+    "w": 4
+   },
+   {
+    "a": "Samos",
+    "b": "Syracuse",
+    "w": 4
+   },
+   {
+    "a": "Brasidas",
+    "b": "Hellas",
+    "w": 4
+   },
+   {
+    "a": "Argos",
+    "b": "Brasidas",
+    "w": 4
+   },
+   {
+    "a": "Corcyra",
+    "b": "Nicias",
+    "w": 3
+   },
+   {
+    "a": "Argos",
+    "b": "Samos",
+    "w": 3
+   },
+   {
+    "a": "Argos",
+    "b": "Syracuse",
+    "w": 3
+   },
+   {
+    "a": "Corcyra",
+    "b": "Syracuse",
+    "w": 3
+   }
+  ],
+  "slices": 10,
+  "method": "The most-named proper nouns in HathiTrust's per-page word counts (can include places). Two are linked when named on the same page 3+ times. Columns are tenths of the book."
+ }
+}

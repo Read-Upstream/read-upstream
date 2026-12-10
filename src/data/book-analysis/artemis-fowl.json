@@ -1,0 +1,801 @@
+{
+ "slug": "artemis-fowl",
+ "source": {
+  "name": "HathiTrust",
+  "id": "mdp.39015051816901",
+  "title": "Artemis Fowl /",
+  "url": "https://babel.hathitrust.org/cgi/pt?id=mdp.39015051816901",
+  "edition": "2002"
+ },
+ "method": "word-counts",
+ "auto": true,
+ "role": "page",
+ "label": null,
+ "words": 59337,
+ "sentences": 7695,
+ "pages": 307,
+ "hours_silent": 4.0,
+ "hours_aloud": 6.6,
+ "difficulty": {
+  "fk_grade": 4.0,
+  "words_per_sentence": 7.7,
+  "median_sentence": null,
+  "long_sentence_share": null,
+  "syllables_per_word": 1.4
+ },
+ "dialogue_share": null,
+ "generated": "2026-12-10",
+ "vocabulary": {
+  "unique_words": 8007,
+  "ttr_1000": 0.478,
+  "rare_share": 0.0412,
+  "distinctive": [
+   {
+    "w": "manservant",
+    "n": 27
+   },
+   {
+    "w": "grunted",
+    "n": 11
+   },
+   {
+    "w": "centaur",
+    "n": 31
+   },
+   {
+    "w": "mesmer",
+    "n": 8
+   },
+   {
+    "w": "muttered",
+    "n": 16
+   },
+   {
+    "w": "nodded",
+    "n": 57
+   },
+   {
+    "w": "glared",
+    "n": 8
+   },
+   {
+    "w": "snorted",
+    "n": 14
+   },
+   {
+    "w": "locator",
+    "n": 21
+   },
+   {
+    "w": "troll",
+    "n": 103
+   },
+   {
+    "w": "sighed",
+    "n": 24
+   },
+   {
+    "w": "groaned",
+    "n": 8
+   },
+   {
+    "w": "sprites",
+    "n": 11
+   },
+   {
+    "w": "fairies",
+    "n": 32
+   },
+   {
+    "w": "visor",
+    "n": 13
+   },
+   {
+    "w": "sprite",
+    "n": 20
+   },
+   {
+    "w": "tusks",
+    "n": 8
+   },
+   {
+    "w": "grinned",
+    "n": 9
+   },
+   {
+    "w": "dwarf",
+    "n": 65
+   },
+   {
+    "w": "glanced",
+    "n": 17
+   },
+   {
+    "w": "goblin",
+    "n": 23
+   },
+   {
+    "w": "blinked",
+    "n": 10
+   },
+   {
+    "w": "fairy",
+    "n": 113
+   },
+   {
+    "w": "frowned",
+    "n": 15
+   }
+  ],
+  "words_to_know": [
+   {
+    "w": "centaur",
+    "n": 31
+   },
+   {
+    "w": "manservant",
+    "n": 27
+   },
+   {
+    "w": "sighed",
+    "n": 24
+   },
+   {
+    "w": "locator",
+    "n": 21
+   },
+   {
+    "w": "sprite",
+    "n": 20
+   },
+   {
+    "w": "glanced",
+    "n": 17
+   },
+   {
+    "w": "muttered",
+    "n": 16
+   },
+   {
+    "w": "frowned",
+    "n": 15
+   },
+   {
+    "w": "snorted",
+    "n": 14
+   },
+   {
+    "w": "visor",
+    "n": 13
+   },
+   {
+    "w": "breathed",
+    "n": 12
+   },
+   {
+    "w": "sprites",
+    "n": 11
+   },
+   {
+    "w": "grunted",
+    "n": 11
+   },
+   {
+    "w": "blinked",
+    "n": 10
+   },
+   {
+    "w": "grinned",
+    "n": 9
+   },
+   {
+    "w": "fireball",
+    "n": 9
+   },
+   {
+    "w": "chuckled",
+    "n": 9
+   },
+   {
+    "w": "tusks",
+    "n": 8
+   },
+   {
+    "w": "shaggy",
+    "n": 8
+   },
+   {
+    "w": "mesmer",
+    "n": 8
+   },
+   {
+    "w": "groaned",
+    "n": 8
+   },
+   {
+    "w": "goblins",
+    "n": 8
+   },
+   {
+    "w": "glared",
+    "n": 8
+   },
+   {
+    "w": "dwarfs",
+    "n": 8
+   },
+   {
+    "w": "shuddered",
+    "n": 7
+   },
+   {
+    "w": "shielded",
+    "n": 7
+   },
+   {
+    "w": "gasped",
+    "n": 7
+   },
+   {
+    "w": "flicked",
+    "n": 7
+   },
+   {
+    "w": "centimeter",
+    "n": 7
+   },
+   {
+    "w": "blaster",
+    "n": 7
+   }
+  ]
+ },
+ "arc": {
+  "points": [
+   1.445,
+   1.51,
+   1.472,
+   1.498,
+   1.565,
+   1.567,
+   1.512,
+   1.416,
+   1.357,
+   1.186,
+   0.913,
+   0.644,
+   0.275,
+   -0.203,
+   -0.475,
+   -0.693,
+   -0.852,
+   -1.142,
+   -1.334,
+   -1.367,
+   -1.279,
+   -1.056,
+   -0.718,
+   -0.525,
+   -0.494,
+   -0.509,
+   -0.393,
+   -0.242,
+   -0.169,
+   -0.176,
+   -0.324,
+   -0.483,
+   -0.557,
+   -0.476,
+   -0.371,
+   -0.272,
+   -0.318,
+   -0.33,
+   -0.276,
+   -0.22,
+   -0.27,
+   -0.485,
+   -0.718,
+   -0.897,
+   -1.064,
+   -1.117,
+   -1.237,
+   -1.402,
+   -1.399,
+   -1.317,
+   -1.059,
+   -0.807,
+   -0.52,
+   -0.316,
+   -0.107,
+   0.247,
+   0.507,
+   0.643,
+   0.744,
+   0.883,
+   1.012,
+   1.008,
+   1.052,
+   1.091,
+   0.966,
+   1.101,
+   1.276,
+   1.485,
+   1.504,
+   1.463,
+   1.376,
+   1.218,
+   0.97,
+   0.773,
+   0.373,
+   -0.179,
+   -0.793,
+   -1.235,
+   -1.578,
+   -1.784,
+   -1.837,
+   -1.744,
+   -1.707,
+   -1.636,
+   -1.338,
+   -0.985,
+   -0.699,
+   -0.44,
+   -0.115,
+   0.152,
+   0.26,
+   0.468,
+   0.652,
+   0.699,
+   0.825,
+   0.954,
+   1.041,
+   1.015,
+   0.941,
+   0.98
+  ],
+  "chapter_marks": [],
+  "method": "VADER word sentiment on each page's word counts (no text), 100 equal slices, smoothed, z-scored"
+ },
+ "cast": {
+  "nodes": [
+   {
+    "id": "Artemis",
+    "mentions": 389,
+    "first_chapter": 1,
+    "by_chapter": [
+     103,
+     0,
+     35,
+     38,
+     44,
+     24,
+     22,
+     16,
+     38,
+     69
+    ]
+   },
+   {
+    "id": "Holly",
+    "mentions": 342,
+    "first_chapter": 2,
+    "by_chapter": [
+     0,
+     106,
+     49,
+     25,
+     31,
+     3,
+     17,
+     35,
+     40,
+     36
+    ]
+   },
+   {
+    "id": "Root",
+    "mentions": 301,
+    "first_chapter": 2,
+    "by_chapter": [
+     0,
+     34,
+     38,
+     61,
+     15,
+     67,
+     11,
+     29,
+     28,
+     18
+    ]
+   },
+   {
+    "id": "Butler",
+    "mentions": 260,
+    "first_chapter": 1,
+    "by_chapter": [
+     39,
+     0,
+     30,
+     16,
+     37,
+     2,
+     18,
+     34,
+     53,
+     31
+    ]
+   },
+   {
+    "id": "Foaly",
+    "mentions": 203,
+    "first_chapter": 2,
+    "by_chapter": [
+     0,
+     23,
+     24,
+     20,
+     11,
+     36,
+     10,
+     28,
+     32,
+     19
+    ]
+   },
+   {
+    "id": "Mulch",
+    "mentions": 136,
+    "first_chapter": 2,
+    "by_chapter": [
+     0,
+     3,
+     0,
+     0,
+     0,
+     46,
+     74,
+     8,
+     0,
+     5
+    ]
+   },
+   {
+    "id": "Fowl",
+    "mentions": 116,
+    "first_chapter": 1,
+    "by_chapter": [
+     22,
+     0,
+     0,
+     9,
+     17,
+     13,
+     11,
+     13,
+     9,
+     22
+    ]
+   },
+   {
+    "id": "Juliet",
+    "mentions": 92,
+    "first_chapter": 1,
+    "by_chapter": [
+     9,
+     0,
+     10,
+     12,
+     9,
+     0,
+     23,
+     12,
+     9,
+     8
+    ]
+   },
+   {
+    "id": "Cudgeon",
+    "mentions": 50,
+    "first_chapter": 5,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     0,
+     5,
+     5,
+     0,
+     28,
+     12,
+     0
+    ]
+   },
+   {
+    "id": "Julius",
+    "mentions": 26,
+    "first_chapter": 5,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     0,
+     2,
+     5,
+     5,
+     11,
+     2,
+     1
+    ]
+   },
+   {
+    "id": "Angeline",
+    "mentions": 20,
+    "first_chapter": 1,
+    "by_chapter": [
+     8,
+     0,
+     0,
+     0,
+     6,
+     1,
+     0,
+     0,
+     0,
+     5
+    ]
+   },
+   {
+    "id": "Nguyen",
+    "mentions": 18,
+    "first_chapter": 1,
+    "by_chapter": [
+     18,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   }
+  ],
+  "edges": [
+   {
+    "a": "Artemis",
+    "b": "Butler",
+    "w": 71
+   },
+   {
+    "a": "Artemis",
+    "b": "Fowl",
+    "w": 65
+   },
+   {
+    "a": "Foaly",
+    "b": "Root",
+    "w": 62
+   },
+   {
+    "a": "Holly",
+    "b": "Root",
+    "w": 51
+   },
+   {
+    "a": "Artemis",
+    "b": "Holly",
+    "w": 43
+   },
+   {
+    "a": "Artemis",
+    "b": "Juliet",
+    "w": 37
+   },
+   {
+    "a": "Foaly",
+    "b": "Holly",
+    "w": 37
+   },
+   {
+    "a": "Butler",
+    "b": "Juliet",
+    "w": 34
+   },
+   {
+    "a": "Fowl",
+    "b": "Root",
+    "w": 34
+   },
+   {
+    "a": "Artemis",
+    "b": "Root",
+    "w": 33
+   },
+   {
+    "a": "Fowl",
+    "b": "Holly",
+    "w": 31
+   },
+   {
+    "a": "Butler",
+    "b": "Fowl",
+    "w": 28
+   },
+   {
+    "a": "Butler",
+    "b": "Holly",
+    "w": 28
+   },
+   {
+    "a": "Foaly",
+    "b": "Fowl",
+    "w": 24
+   },
+   {
+    "a": "Artemis",
+    "b": "Foaly",
+    "w": 23
+   },
+   {
+    "a": "Holly",
+    "b": "Juliet",
+    "w": 21
+   },
+   {
+    "a": "Fowl",
+    "b": "Juliet",
+    "w": 16
+   },
+   {
+    "a": "Mulch",
+    "b": "Root",
+    "w": 16
+   },
+   {
+    "a": "Butler",
+    "b": "Root",
+    "w": 15
+   },
+   {
+    "a": "Julius",
+    "b": "Root",
+    "w": 15
+   },
+   {
+    "a": "Cudgeon",
+    "b": "Root",
+    "w": 14
+   },
+   {
+    "a": "Angeline",
+    "b": "Artemis",
+    "w": 11
+   },
+   {
+    "a": "Cudgeon",
+    "b": "Foaly",
+    "w": 11
+   },
+   {
+    "a": "Foaly",
+    "b": "Mulch",
+    "w": 11
+   },
+   {
+    "a": "Julius",
+    "b": "Mulch",
+    "w": 11
+   },
+   {
+    "a": "Butler",
+    "b": "Foaly",
+    "w": 11
+   },
+   {
+    "a": "Fowl",
+    "b": "Mulch",
+    "w": 9
+   },
+   {
+    "a": "Foaly",
+    "b": "Julius",
+    "w": 9
+   },
+   {
+    "a": "Artemis",
+    "b": "Nguyen",
+    "w": 8
+   },
+   {
+    "a": "Butler",
+    "b": "Nguyen",
+    "w": 8
+   },
+   {
+    "a": "Angeline",
+    "b": "Fowl",
+    "w": 8
+   },
+   {
+    "a": "Cudgeon",
+    "b": "Julius",
+    "w": 8
+   },
+   {
+    "a": "Artemis",
+    "b": "Cudgeon",
+    "w": 8
+   },
+   {
+    "a": "Cudgeon",
+    "b": "Fowl",
+    "w": 8
+   },
+   {
+    "a": "Cudgeon",
+    "b": "Holly",
+    "w": 7
+   },
+   {
+    "a": "Angeline",
+    "b": "Juliet",
+    "w": 6
+   },
+   {
+    "a": "Holly",
+    "b": "Mulch",
+    "w": 6
+   },
+   {
+    "a": "Artemis",
+    "b": "Mulch",
+    "w": 6
+   },
+   {
+    "a": "Fowl",
+    "b": "Nguyen",
+    "w": 4
+   },
+   {
+    "a": "Juliet",
+    "b": "Root",
+    "w": 4
+   },
+   {
+    "a": "Butler",
+    "b": "Cudgeon",
+    "w": 4
+   },
+   {
+    "a": "Foaly",
+    "b": "Juliet",
+    "w": 4
+   },
+   {
+    "a": "Angeline",
+    "b": "Butler",
+    "w": 3
+   },
+   {
+    "a": "Angeline",
+    "b": "Holly",
+    "w": 3
+   },
+   {
+    "a": "Artemis",
+    "b": "Julius",
+    "w": 3
+   },
+   {
+    "a": "Butler",
+    "b": "Mulch",
+    "w": 3
+   }
+  ],
+  "slices": 10,
+  "method": "The most-named proper nouns in HathiTrust's per-page word counts (can include places). Two are linked when named on the same page 3+ times. Columns are tenths of the book."
+ }
+}

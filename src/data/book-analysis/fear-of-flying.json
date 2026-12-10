@@ -1,0 +1,786 @@
+{
+ "slug": "fear-of-flying",
+ "source": {
+  "name": "HathiTrust",
+  "id": "mdp.39015011702308",
+  "title": "Fear of flying; a novel.",
+  "url": "https://babel.hathitrust.org/cgi/pt?id=mdp.39015011702308",
+  "edition": "1973"
+ },
+ "method": "word-counts",
+ "auto": true,
+ "role": "page",
+ "label": null,
+ "words": 107318,
+ "sentences": 8625,
+ "pages": 363,
+ "hours_silent": 7.2,
+ "hours_aloud": 11.9,
+ "difficulty": {
+  "fk_grade": 5.6,
+  "words_per_sentence": 12.4,
+  "median_sentence": null,
+  "long_sentence_share": null,
+  "syllables_per_word": 1.39
+ },
+ "dialogue_share": null,
+ "generated": "2026-12-10",
+ "vocabulary": {
+  "unique_words": 11576,
+  "ttr_1000": 0.444,
+  "rare_share": 0.036,
+  "distinctive": [
+   {
+    "w": "goddamned",
+    "n": 21
+   },
+   {
+    "w": "psychoanalytic",
+    "n": 10
+   },
+   {
+    "w": "amphitheater",
+    "n": 9
+   },
+   {
+    "w": "diaphragm",
+    "n": 16
+   },
+   {
+    "w": "longed",
+    "n": 14
+   },
+   {
+    "w": "suitcase",
+    "n": 33
+   },
+   {
+    "w": "shrinks",
+    "n": 10
+   },
+   {
+    "w": "blond",
+    "n": 24
+   },
+   {
+    "w": "fantasies",
+    "n": 28
+   },
+   {
+    "w": "scarcely",
+    "n": 12
+   },
+   {
+    "w": "jargon",
+    "n": 9
+   },
+   {
+    "w": "analysts",
+    "n": 30
+   },
+   {
+    "w": "sensed",
+    "n": 9
+   },
+   {
+    "w": "analyst",
+    "n": 45
+   },
+   {
+    "w": "housewife",
+    "n": 10
+   },
+   {
+    "w": "cunt",
+    "n": 29
+   },
+   {
+    "w": "prick",
+    "n": 15
+   },
+   {
+    "w": "phony",
+    "n": 8
+   },
+   {
+    "w": "adolescence",
+    "n": 8
+   },
+   {
+    "w": "poems",
+    "n": 44
+   },
+   {
+    "w": "toilets",
+    "n": 15
+   },
+   {
+    "w": "thighs",
+    "n": 15
+   },
+   {
+    "w": "screamed",
+    "n": 16
+   },
+   {
+    "w": "limp",
+    "n": 8
+   }
+  ],
+  "words_to_know": [
+   {
+    "w": "goddamned",
+    "n": 21
+   },
+   {
+    "w": "diaphragm",
+    "n": 16
+   },
+   {
+    "w": "longed",
+    "n": 14
+   },
+   {
+    "w": "shrinks",
+    "n": 10
+   },
+   {
+    "w": "psychoanalytic",
+    "n": 10
+   },
+   {
+    "w": "jargon",
+    "n": 9
+   },
+   {
+    "w": "amphitheater",
+    "n": 9
+   },
+   {
+    "w": "psychoanalysis",
+    "n": 7
+   },
+   {
+    "w": "despised",
+    "n": 7
+   },
+   {
+    "w": "antidote",
+    "n": 7
+   },
+   {
+    "w": "trembling",
+    "n": 6
+   },
+   {
+    "w": "thump",
+    "n": 6
+   },
+   {
+    "w": "psychoanalysts",
+    "n": 6
+   },
+   {
+    "w": "nervously",
+    "n": 6
+   },
+   {
+    "w": "masochistic",
+    "n": 6
+   },
+   {
+    "w": "longings",
+    "n": 6
+   },
+   {
+    "w": "itinerary",
+    "n": 6
+   },
+   {
+    "w": "gleaming",
+    "n": 6
+   },
+   {
+    "w": "existentialism",
+    "n": 6
+   },
+   {
+    "w": "compulsive",
+    "n": 6
+   },
+   {
+    "w": "toenails",
+    "n": 5
+   },
+   {
+    "w": "syllables",
+    "n": 5
+   },
+   {
+    "w": "superego",
+    "n": 5
+   },
+   {
+    "w": "stroking",
+    "n": 5
+   },
+   {
+    "w": "snoring",
+    "n": 5
+   },
+   {
+    "w": "seesaw",
+    "n": 5
+   },
+   {
+    "w": "seduce",
+    "n": 5
+   },
+   {
+    "w": "psychoanalyst",
+    "n": 5
+   },
+   {
+    "w": "penance",
+    "n": 5
+   },
+   {
+    "w": "neurotic",
+    "n": 5
+   }
+  ]
+ },
+ "arc": {
+  "points": [
+   1.618,
+   1.436,
+   1.314,
+   1.179,
+   0.999,
+   0.669,
+   0.448,
+   0.267,
+   0.219,
+   0.157,
+   0.09,
+   -0.049,
+   -0.12,
+   -0.065,
+   -0.13,
+   -0.127,
+   -0.007,
+   -0.014,
+   0.077,
+   0.205,
+   0.391,
+   0.555,
+   0.742,
+   1.016,
+   1.217,
+   1.125,
+   1.018,
+   0.808,
+   0.555,
+   0.314,
+   0.092,
+   -0.246,
+   -0.649,
+   -1.122,
+   -1.338,
+   -1.448,
+   -1.474,
+   -1.402,
+   -1.303,
+   -1.308,
+   -1.24,
+   -1.034,
+   -0.624,
+   -0.191,
+   0.136,
+   0.451,
+   0.739,
+   0.985,
+   1.357,
+   1.582,
+   1.736,
+   1.699,
+   1.564,
+   1.629,
+   1.544,
+   1.431,
+   1.367,
+   1.21,
+   1.205,
+   1.131,
+   1.063,
+   0.905,
+   0.541,
+   0.438,
+   0.322,
+   0.122,
+   -0.096,
+   -0.348,
+   -0.554,
+   -0.712,
+   -0.738,
+   -0.74,
+   -0.931,
+   -1.087,
+   -1.16,
+   -1.051,
+   -0.975,
+   -0.867,
+   -0.636,
+   -0.442,
+   -0.337,
+   -0.257,
+   -0.232,
+   -0.289,
+   -0.575,
+   -0.798,
+   -1.08,
+   -1.554,
+   -1.968,
+   -2.117,
+   -2.038,
+   -1.91,
+   -1.718,
+   -1.328,
+   -0.905,
+   -0.377,
+   -0.004,
+   0.4,
+   0.731,
+   0.916
+  ],
+  "chapter_marks": [],
+  "method": "VADER word sentiment on each page's word counts (no text), 100 equal slices, smoothed, z-scored"
+ },
+ "cast": {
+  "nodes": [
+   {
+    "id": "Adrian",
+    "mentions": 250,
+    "first_chapter": 1,
+    "by_chapter": [
+     5,
+     9,
+     59,
+     17,
+     58,
+     34,
+     0,
+     0,
+     54,
+     14
+    ]
+   },
+   {
+    "id": "Bennett",
+    "mentions": 228,
+    "first_chapter": 1,
+    "by_chapter": [
+     14,
+     37,
+     29,
+     27,
+     58,
+     24,
+     0,
+     2,
+     19,
+     18
+    ]
+   },
+   {
+    "id": "Brian",
+    "mentions": 134,
+    "first_chapter": 2,
+    "by_chapter": [
+     0,
+     10,
+     5,
+     0,
+     0,
+     2,
+     99,
+     7,
+     2,
+     9
+    ]
+   },
+   {
+    "id": "Charlie",
+    "mentions": 65,
+    "first_chapter": 3,
+    "by_chapter": [
+     0,
+     0,
+     1,
+     0,
+     0,
+     0,
+     15,
+     44,
+     5,
+     0
+    ]
+   },
+   {
+    "id": "Isadora",
+    "mentions": 61,
+    "first_chapter": 1,
+    "by_chapter": [
+     2,
+     11,
+     13,
+     0,
+     4,
+     0,
+     1,
+     1,
+     22,
+     7
+    ]
+   },
+   {
+    "id": "York",
+    "mentions": 56,
+    "first_chapter": 1,
+    "by_chapter": [
+     11,
+     6,
+     3,
+     3,
+     8,
+     7,
+     3,
+     3,
+     10,
+     2
+    ]
+   },
+   {
+    "id": "Paris",
+    "mentions": 56,
+    "first_chapter": 1,
+    "by_chapter": [
+     3,
+     5,
+     0,
+     13,
+     2,
+     3,
+     0,
+     9,
+     15,
+     6
+    ]
+   },
+   {
+    "id": "Pierre",
+    "mentions": 55,
+    "first_chapter": 2,
+    "by_chapter": [
+     0,
+     7,
+     0,
+     1,
+     0,
+     0,
+     0,
+     45,
+     2,
+     0
+    ]
+   },
+   {
+    "id": "Randy",
+    "mentions": 53,
+    "first_chapter": 2,
+    "by_chapter": [
+     0,
+     19,
+     0,
+     0,
+     3,
+     2,
+     1,
+     23,
+     1,
+     4
+    ]
+   },
+   {
+    "id": "Vienna",
+    "mentions": 44,
+    "first_chapter": 1,
+    "by_chapter": [
+     17,
+     0,
+     3,
+     2,
+     6,
+     10,
+     0,
+     0,
+     5,
+     1
+    ]
+   },
+   {
+    "id": "Heidelberg",
+    "mentions": 40,
+    "first_chapter": 1,
+    "by_chapter": [
+     4,
+     7,
+     14,
+     6,
+     0,
+     6,
+     0,
+     0,
+     0,
+     3
+    ]
+   },
+   {
+    "id": "London",
+    "mentions": 39,
+    "first_chapter": 1,
+    "by_chapter": [
+     3,
+     0,
+     7,
+     3,
+     1,
+     8,
+     0,
+     0,
+     5,
+     12
+    ]
+   }
+  ],
+  "edges": [
+   {
+    "a": "Adrian",
+    "b": "Bennett",
+    "w": 62
+   },
+   {
+    "a": "Bennett",
+    "b": "York",
+    "w": 24
+   },
+   {
+    "a": "Pierre",
+    "b": "Randy",
+    "w": 17
+   },
+   {
+    "a": "Adrian",
+    "b": "Vienna",
+    "w": 17
+   },
+   {
+    "a": "Bennett",
+    "b": "Vienna",
+    "w": 16
+   },
+   {
+    "a": "Bennett",
+    "b": "London",
+    "w": 15
+   },
+   {
+    "a": "Adrian",
+    "b": "London",
+    "w": 15
+   },
+   {
+    "a": "Adrian",
+    "b": "York",
+    "w": 15
+   },
+   {
+    "a": "Adrian",
+    "b": "Paris",
+    "w": 14
+   },
+   {
+    "a": "Vienna",
+    "b": "York",
+    "w": 13
+   },
+   {
+    "a": "Adrian",
+    "b": "Isadora",
+    "w": 12
+   },
+   {
+    "a": "Bennett",
+    "b": "Paris",
+    "w": 11
+   },
+   {
+    "a": "Bennett",
+    "b": "Heidelberg",
+    "w": 10
+   },
+   {
+    "a": "Bennett",
+    "b": "Isadora",
+    "w": 8
+   },
+   {
+    "a": "London",
+    "b": "York",
+    "w": 7
+   },
+   {
+    "a": "Paris",
+    "b": "York",
+    "w": 7
+   },
+   {
+    "a": "Randy",
+    "b": "York",
+    "w": 7
+   },
+   {
+    "a": "Brian",
+    "b": "Charlie",
+    "w": 7
+   },
+   {
+    "a": "Adrian",
+    "b": "Heidelberg",
+    "w": 7
+   },
+   {
+    "a": "Charlie",
+    "b": "Paris",
+    "w": 7
+   },
+   {
+    "a": "Charlie",
+    "b": "Randy",
+    "w": 7
+   },
+   {
+    "a": "London",
+    "b": "Vienna",
+    "w": 6
+   },
+   {
+    "a": "Isadora",
+    "b": "York",
+    "w": 6
+   },
+   {
+    "a": "Isadora",
+    "b": "Vienna",
+    "w": 6
+   },
+   {
+    "a": "Pierre",
+    "b": "York",
+    "w": 6
+   },
+   {
+    "a": "Charlie",
+    "b": "Pierre",
+    "w": 6
+   },
+   {
+    "a": "Brian",
+    "b": "York",
+    "w": 5
+   },
+   {
+    "a": "Paris",
+    "b": "Vienna",
+    "w": 4
+   },
+   {
+    "a": "Bennett",
+    "b": "Brian",
+    "w": 4
+   },
+   {
+    "a": "Brian",
+    "b": "Paris",
+    "w": 4
+   },
+   {
+    "a": "Bennett",
+    "b": "Randy",
+    "w": 4
+   },
+   {
+    "a": "Isadora",
+    "b": "Pierre",
+    "w": 4
+   },
+   {
+    "a": "Isadora",
+    "b": "Randy",
+    "w": 4
+   },
+   {
+    "a": "Isadora",
+    "b": "London",
+    "w": 4
+   },
+   {
+    "a": "London",
+    "b": "Paris",
+    "w": 4
+   },
+   {
+    "a": "Charlie",
+    "b": "York",
+    "w": 4
+   },
+   {
+    "a": "Heidelberg",
+    "b": "York",
+    "w": 3
+   },
+   {
+    "a": "Isadora",
+    "b": "Paris",
+    "w": 3
+   },
+   {
+    "a": "Bennett",
+    "b": "Pierre",
+    "w": 3
+   },
+   {
+    "a": "Adrian",
+    "b": "Brian",
+    "w": 3
+   },
+   {
+    "a": "Heidelberg",
+    "b": "Paris",
+    "w": 3
+   },
+   {
+    "a": "Heidelberg",
+    "b": "London",
+    "w": 3
+   },
+   {
+    "a": "Brian",
+    "b": "Randy",
+    "w": 3
+   }
+  ],
+  "slices": 10,
+  "method": "The most-named proper nouns in HathiTrust's per-page word counts (can include places). Two are linked when named on the same page 3+ times. Columns are tenths of the book."
+ }
+}

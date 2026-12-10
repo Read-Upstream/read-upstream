@@ -1,0 +1,1144 @@
+{
+ "slug": "the-sun-also-rises",
+ "source": {
+  "name": "Project Gutenberg",
+  "id": 67138,
+  "title": "The Sun Also Rises",
+  "url": "https://www.gutenberg.org/ebooks/67138"
+ },
+ "method": "full-text",
+ "auto": true,
+ "role": "page",
+ "label": null,
+ "words": 68390,
+ "sentences": 7963,
+ "hours_silent": 4.6,
+ "hours_aloud": 7.6,
+ "difficulty": {
+  "fk_grade": 2.3,
+  "words_per_sentence": 8.6,
+  "median_sentence": 6,
+  "long_sentence_share": 0.01,
+  "syllables_per_word": 1.23
+ },
+ "sentence_hist": [
+  0.425,
+  0.3298,
+  0.1219,
+  0.0558,
+  0.0293,
+  0.0144,
+  0.0143,
+  0.0049,
+  0.0046
+ ],
+ "dialogue_share": 0.357,
+ "generated": "2026-12-10",
+ "vocabulary": {
+  "unique_words": 4824,
+  "ttr_1000": 0.363,
+  "rare_share": 0.0212,
+  "distinctive": [
+   {
+    "w": "muleta",
+    "n": 8
+   },
+   {
+    "w": "riau",
+    "n": 8
+   },
+   {
+    "w": "corrals",
+    "n": 10
+   },
+   {
+    "w": "pesetas",
+    "n": 14
+   },
+   {
+    "w": "barrera",
+    "n": 12
+   },
+   {
+    "w": "daunted",
+    "n": 8
+   },
+   {
+    "w": "fiesta",
+    "n": 47
+   },
+   {
+    "w": "absinthe",
+    "n": 10
+   },
+   {
+    "w": "steers",
+    "n": 13
+   },
+   {
+    "w": "chaps",
+    "n": 20
+   },
+   {
+    "w": "concierge",
+    "n": 15
+   },
+   {
+    "w": "bull",
+    "n": 232
+   },
+   {
+    "w": "corral",
+    "n": 12
+   },
+   {
+    "w": "leaned",
+    "n": 26
+   },
+   {
+    "w": "waiter",
+    "n": 40
+   },
+   {
+    "w": "wicker",
+    "n": 8
+   },
+   {
+    "w": "bulls",
+    "n": 70
+   },
+   {
+    "w": "chauffeur",
+    "n": 11
+   },
+   {
+    "w": "morrow",
+    "n": 18
+   },
+   {
+    "w": "nigger",
+    "n": 15
+   },
+   {
+    "w": "damned",
+    "n": 48
+   },
+   {
+    "w": "waved",
+    "n": 22
+   },
+   {
+    "w": "chap",
+    "n": 24
+   },
+   {
+    "w": "awfully",
+    "n": 15
+   }
+  ],
+  "words_to_know": [
+   {
+    "w": "chaps",
+    "n": 20
+   },
+   {
+    "w": "concierge",
+    "n": 15
+   },
+   {
+    "w": "pesetas",
+    "n": 14
+   },
+   {
+    "w": "steers",
+    "n": 13
+   },
+   {
+    "w": "corral",
+    "n": 12
+   },
+   {
+    "w": "barrera",
+    "n": 12
+   },
+   {
+    "w": "chauffeur",
+    "n": 11
+   },
+   {
+    "w": "corrals",
+    "n": 10
+   },
+   {
+    "w": "absinthe",
+    "n": 10
+   },
+   {
+    "w": "wicker",
+    "n": 8
+   },
+   {
+    "w": "waiters",
+    "n": 8
+   },
+   {
+    "w": "daunted",
+    "n": 8
+   },
+   {
+    "w": "planks",
+    "n": 7
+   },
+   {
+    "w": "mules",
+    "n": 7
+   },
+   {
+    "w": "frightfully",
+    "n": 7
+   },
+   {
+    "w": "barman",
+    "n": 7
+   },
+   {
+    "w": "pernod",
+    "n": 6
+   },
+   {
+    "w": "matadors",
+    "n": 6
+   },
+   {
+    "w": "aficionado",
+    "n": 6
+   },
+   {
+    "w": "undressed",
+    "n": 5
+   },
+   {
+    "w": "spectacles",
+    "n": 5
+   },
+   {
+    "w": "sallow",
+    "n": 5
+   },
+   {
+    "w": "picador",
+    "n": 5
+   },
+   {
+    "w": "grinned",
+    "n": 5
+   },
+   {
+    "w": "flannel",
+    "n": 5
+   },
+   {
+    "w": "festa",
+    "n": 5
+   },
+   {
+    "w": "ferns",
+    "n": 5
+   },
+   {
+    "w": "dined",
+    "n": 5
+   },
+   {
+    "w": "capes",
+    "n": 5
+   },
+   {
+    "w": "apiece",
+    "n": 5
+   }
+  ]
+ },
+ "chapters": [
+  {
+   "n": 1,
+   "label": "1",
+   "title": null,
+   "words": 1356,
+   "aloud_min": 9,
+   "silent_min": 5
+  },
+  {
+   "n": 2,
+   "label": "2",
+   "title": null,
+   "words": 1522,
+   "aloud_min": 10,
+   "silent_min": 6
+  },
+  {
+   "n": 3,
+   "label": "3",
+   "title": null,
+   "words": 2842,
+   "aloud_min": 19,
+   "silent_min": 11
+  },
+  {
+   "n": 4,
+   "label": "4",
+   "title": null,
+   "words": 2941,
+   "aloud_min": 20,
+   "silent_min": 12
+  },
+  {
+   "n": 5,
+   "label": "5",
+   "title": null,
+   "words": 1319,
+   "aloud_min": 9,
+   "silent_min": 5
+  },
+  {
+   "n": 6,
+   "label": "6",
+   "title": null,
+   "words": 3389,
+   "aloud_min": 23,
+   "silent_min": 14
+  },
+  {
+   "n": 7,
+   "label": "7",
+   "title": null,
+   "words": 3548,
+   "aloud_min": 24,
+   "silent_min": 14
+  },
+  {
+   "n": 8,
+   "label": "8",
+   "title": null,
+   "words": 3063,
+   "aloud_min": 20,
+   "silent_min": 12
+  },
+  {
+   "n": 9,
+   "label": "9",
+   "title": null,
+   "words": 2305,
+   "aloud_min": 15,
+   "silent_min": 9
+  },
+  {
+   "n": 10,
+   "label": "10",
+   "title": null,
+   "words": 4395,
+   "aloud_min": 29,
+   "silent_min": 18
+  },
+  {
+   "n": 11,
+   "label": "11",
+   "title": null,
+   "words": 2602,
+   "aloud_min": 17,
+   "silent_min": 10
+  },
+  {
+   "n": 12,
+   "label": "12",
+   "title": null,
+   "words": 3983,
+   "aloud_min": 27,
+   "silent_min": 16
+  },
+  {
+   "n": 13,
+   "label": "13",
+   "title": null,
+   "words": 5907,
+   "aloud_min": 39,
+   "silent_min": 24
+  },
+  {
+   "n": 14,
+   "label": "14",
+   "title": null,
+   "words": 1473,
+   "aloud_min": 10,
+   "silent_min": 6
+  },
+  {
+   "n": 15,
+   "label": "15",
+   "title": null,
+   "words": 5393,
+   "aloud_min": 36,
+   "silent_min": 22
+  },
+  {
+   "n": 16,
+   "label": "16",
+   "title": null,
+   "words": 4778,
+   "aloud_min": 32,
+   "silent_min": 19
+  },
+  {
+   "n": 17,
+   "label": "17",
+   "title": null,
+   "words": 4918,
+   "aloud_min": 33,
+   "silent_min": 20
+  },
+  {
+   "n": 18,
+   "label": "18",
+   "title": null,
+   "words": 6259,
+   "aloud_min": 42,
+   "silent_min": 25
+  },
+  {
+   "n": 19,
+   "label": "19",
+   "title": null,
+   "words": 6397,
+   "aloud_min": 43,
+   "silent_min": 26
+  }
+ ],
+ "first_line": "Robert Cohn was once middleweight boxing champion of Princeton.",
+ "arc": {
+  "points": [
+   0.821,
+   0.808,
+   0.748,
+   0.681,
+   0.684,
+   0.73,
+   0.682,
+   0.629,
+   0.607,
+   0.588,
+   0.597,
+   0.696,
+   0.844,
+   0.912,
+   0.96,
+   1.158,
+   1.407,
+   1.536,
+   1.644,
+   1.73,
+   1.738,
+   1.718,
+   1.713,
+   1.662,
+   1.507,
+   1.324,
+   1.232,
+   1.127,
+   1.024,
+   0.928,
+   0.804,
+   0.736,
+   0.673,
+   0.588,
+   0.439,
+   0.243,
+   0.05,
+   -0.117,
+   -0.25,
+   -0.348,
+   -0.53,
+   -0.642,
+   -0.65,
+   -0.591,
+   -0.486,
+   -0.33,
+   -0.199,
+   -0.141,
+   -0.082,
+   0.042,
+   0.074,
+   0.06,
+   0.091,
+   0.1,
+   0.08,
+   0.055,
+   0.121,
+   0.18,
+   0.164,
+   0.19,
+   0.138,
+   -0.028,
+   -0.154,
+   -0.288,
+   -0.422,
+   -0.581,
+   -0.756,
+   -0.926,
+   -1.093,
+   -1.202,
+   -1.268,
+   -1.365,
+   -1.484,
+   -1.59,
+   -1.729,
+   -1.847,
+   -1.881,
+   -1.868,
+   -1.84,
+   -1.795,
+   -1.822,
+   -1.774,
+   -1.707,
+   -1.617,
+   -1.516,
+   -1.37,
+   -1.245,
+   -1.108,
+   -0.965,
+   -0.686,
+   -0.46,
+   -0.213,
+   0.059,
+   0.336,
+   0.424,
+   0.462,
+   0.533,
+   0.613,
+   0.622,
+   0.654
+  ],
+  "chapter_marks": [
+   0.0,
+   1.98,
+   4.21,
+   8.36,
+   12.66,
+   14.59,
+   19.55,
+   24.74,
+   29.21,
+   32.59,
+   39.01,
+   42.82,
+   48.64,
+   57.28,
+   59.43,
+   67.32,
+   74.3,
+   81.49,
+   90.65
+  ],
+  "method": "VADER sentence sentiment, 100 equal slices, smoothed, z-scored"
+ },
+ "cast": {
+  "nodes": [
+   {
+    "id": "Brett",
+    "mentions": 429,
+    "first_chapter": 3,
+    "by_chapter": [
+     0,
+     0,
+     18,
+     31,
+     5,
+     6,
+     59,
+     30,
+     16,
+     11,
+     0,
+     2,
+     48,
+     9,
+     43,
+     43,
+     27,
+     56,
+     25
+    ]
+   },
+   {
+    "id": "Mike",
+    "mentions": 251,
+    "first_chapter": 4,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     1,
+     2,
+     0,
+     0,
+     12,
+     8,
+     5,
+     0,
+     1,
+     42,
+     5,
+     30,
+     37,
+     61,
+     20,
+     27
+    ]
+   },
+   {
+    "id": "Cohn",
+    "mentions": 228,
+    "first_chapter": 1,
+    "by_chapter": [
+     17,
+     6,
+     12,
+     1,
+     5,
+     22,
+     0,
+     3,
+     5,
+     31,
+     2,
+     3,
+     28,
+     8,
+     31,
+     16,
+     29,
+     7,
+     2
+    ]
+   },
+   {
+    "id": "Jake",
+    "mentions": 121,
+    "first_chapter": 1,
+    "by_chapter": [
+     2,
+     3,
+     4,
+     0,
+     6,
+     19,
+     12,
+     15,
+     8,
+     2,
+     0,
+     1,
+     4,
+     0,
+     3,
+     7,
+     17,
+     10,
+     8
+    ]
+   },
+   {
+    "id": "Romero",
+    "mentions": 113,
+    "first_chapter": 15,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     20,
+     36,
+     3,
+     54,
+     0
+    ]
+   },
+   {
+    "id": "Robert",
+    "mentions": 110,
+    "first_chapter": 1,
+    "by_chapter": [
+     9,
+     6,
+     5,
+     0,
+     1,
+     27,
+     0,
+     1,
+     5,
+     17,
+     4,
+     2,
+     20,
+     2,
+     9,
+     0,
+     2,
+     0,
+     0
+    ]
+   },
+   {
+    "id": "Montoya",
+    "mentions": 54,
+    "first_chapter": 9,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     1,
+     4,
+     0,
+     0,
+     20,
+     0,
+     11,
+     11,
+     2,
+     1,
+     4
+    ]
+   },
+   {
+    "id": "San",
+    "mentions": 43,
+    "first_chapter": 7,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     1,
+     1,
+     2,
+     9,
+     0,
+     0,
+     7,
+     0,
+     4,
+     2,
+     2,
+     2,
+     13
+    ]
+   },
+   {
+    "id": "Paris",
+    "mentions": 37,
+    "first_chapter": 1,
+    "by_chapter": [
+     1,
+     5,
+     5,
+     2,
+     0,
+     5,
+     1,
+     6,
+     1,
+     1,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     1,
+     9
+    ]
+   },
+   {
+    "id": "Sebastian",
+    "mentions": 34,
+    "first_chapter": 7,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     1,
+     1,
+     2,
+     9,
+     0,
+     0,
+     6,
+     0,
+     0,
+     1,
+     1,
+     1,
+     12
+    ]
+   },
+   {
+    "id": "Harris",
+    "mentions": 32,
+    "first_chapter": 12,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     1,
+     29,
+     2,
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "id": "Spanish",
+    "mentions": 26,
+    "first_chapter": 2,
+    "by_chapter": [
+     0,
+     1,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     5,
+     1,
+     2,
+     3,
+     1,
+     1,
+     10,
+     0,
+     0,
+     2
+    ]
+   },
+   {
+    "id": "Edna",
+    "mentions": 25,
+    "first_chapter": 17,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     24,
+     1,
+     0
+    ]
+   },
+   {
+    "id": "Pamplona",
+    "mentions": 24,
+    "first_chapter": 8,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     1,
+     4,
+     3,
+     2,
+     0,
+     7,
+     1,
+     0,
+     0,
+     2,
+     0,
+     4
+    ]
+   }
+  ],
+  "edges": [
+   {
+    "a": "Cohn",
+    "b": "Robert",
+    "w": 58
+   },
+   {
+    "a": "Brett",
+    "b": "Cohn",
+    "w": 39
+   },
+   {
+    "a": "Brett",
+    "b": "Mike",
+    "w": 38
+   },
+   {
+    "a": "San",
+    "b": "Sebastian",
+    "w": 32
+   },
+   {
+    "a": "Cohn",
+    "b": "Mike",
+    "w": 31
+   },
+   {
+    "a": "Brett",
+    "b": "Jake",
+    "w": 27
+   },
+   {
+    "a": "Brett",
+    "b": "Robert",
+    "w": 18
+   },
+   {
+    "a": "Mike",
+    "b": "Robert",
+    "w": 15
+   },
+   {
+    "a": "Brett",
+    "b": "Romero",
+    "w": 15
+   },
+   {
+    "a": "Jake",
+    "b": "Mike",
+    "w": 10
+   },
+   {
+    "a": "Jake",
+    "b": "Robert",
+    "w": 9
+   },
+   {
+    "a": "Cohn",
+    "b": "Jake",
+    "w": 8
+   },
+   {
+    "a": "Brett",
+    "b": "San",
+    "w": 8
+   },
+   {
+    "a": "Brett",
+    "b": "Sebastian",
+    "w": 7
+   },
+   {
+    "a": "Montoya",
+    "b": "Pamplona",
+    "w": 6
+   },
+   {
+    "a": "Montoya",
+    "b": "Romero",
+    "w": 6
+   },
+   {
+    "a": "Cohn",
+    "b": "Paris",
+    "w": 5
+   },
+   {
+    "a": "Brett",
+    "b": "Paris",
+    "w": 5
+   },
+   {
+    "a": "Brett",
+    "b": "Pamplona",
+    "w": 5
+   },
+   {
+    "a": "Cohn",
+    "b": "Spanish",
+    "w": 5
+   },
+   {
+    "a": "Robert",
+    "b": "San",
+    "w": 5
+   },
+   {
+    "a": "Robert",
+    "b": "Sebastian",
+    "w": 5
+   },
+   {
+    "a": "Edna",
+    "b": "Mike",
+    "w": 5
+   },
+   {
+    "a": "Cohn",
+    "b": "Pamplona",
+    "w": 4
+   },
+   {
+    "a": "Pamplona",
+    "b": "Paris",
+    "w": 4
+   },
+   {
+    "a": "Robert",
+    "b": "Spanish",
+    "w": 4
+   },
+   {
+    "a": "Brett",
+    "b": "Montoya",
+    "w": 4
+   },
+   {
+    "a": "Mike",
+    "b": "Spanish",
+    "w": 4
+   },
+   {
+    "a": "Romero",
+    "b": "Spanish",
+    "w": 4
+   },
+   {
+    "a": "Mike",
+    "b": "Montoya",
+    "w": 4
+   },
+   {
+    "a": "Montoya",
+    "b": "San",
+    "w": 3
+   },
+   {
+    "a": "Pamplona",
+    "b": "San",
+    "w": 3
+   },
+   {
+    "a": "Montoya",
+    "b": "Sebastian",
+    "w": 3
+   },
+   {
+    "a": "Cohn",
+    "b": "San",
+    "w": 3
+   },
+   {
+    "a": "Cohn",
+    "b": "Sebastian",
+    "w": 3
+   },
+   {
+    "a": "Harris",
+    "b": "Mike",
+    "w": 3
+   },
+   {
+    "a": "Brett",
+    "b": "Spanish",
+    "w": 3
+   },
+   {
+    "a": "Mike",
+    "b": "Romero",
+    "w": 3
+   },
+   {
+    "a": "Cohn",
+    "b": "Romero",
+    "w": 3
+   },
+   {
+    "a": "Paris",
+    "b": "Robert",
+    "w": 2
+   },
+   {
+    "a": "Pamplona",
+    "b": "Sebastian",
+    "w": 2
+   },
+   {
+    "a": "Pamplona",
+    "b": "Robert",
+    "w": 2
+   },
+   {
+    "a": "Mike",
+    "b": "San",
+    "w": 2
+   },
+   {
+    "a": "Mike",
+    "b": "Sebastian",
+    "w": 2
+   },
+   {
+    "a": "Brett",
+    "b": "Harris",
+    "w": 2
+   },
+   {
+    "a": "Cohn",
+    "b": "Harris",
+    "w": 2
+   }
+  ],
+  "method": "Name mentions; two characters are linked when named in the same paragraph (2+ times). Names found automatically: the most-named capitalised words, which can include places."
+ }
+}

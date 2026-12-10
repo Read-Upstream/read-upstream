@@ -1,0 +1,876 @@
+{
+ "slug": "henderson-the-rain-king",
+ "source": {
+  "name": "HathiTrust",
+  "id": "mdp.39015002261041",
+  "title": "Henderson, the rain king : a novel /",
+  "url": "https://babel.hathitrust.org/cgi/pt?id=mdp.39015002261041",
+  "edition": "1959"
+ },
+ "method": "word-counts",
+ "auto": true,
+ "role": "page",
+ "label": null,
+ "words": 128063,
+ "sentences": 9865,
+ "pages": 343,
+ "hours_silent": 8.5,
+ "hours_aloud": 14.2,
+ "difficulty": {
+  "fk_grade": 4.9,
+  "words_per_sentence": 13.0,
+  "median_sentence": null,
+  "long_sentence_share": null,
+  "syllables_per_word": 1.31
+ },
+ "dialogue_share": null,
+ "generated": "2026-12-10",
+ "vocabulary": {
+  "unique_words": 10121,
+  "ttr_1000": 0.428,
+  "rare_share": 0.0257,
+  "distinctive": [
+   {
+    "w": "grun",
+    "n": 25
+   },
+   {
+    "w": "amazons",
+    "n": 45
+   },
+   {
+    "w": "cistern",
+    "n": 33
+   },
+   {
+    "w": "lioness",
+    "n": 27
+   },
+   {
+    "w": "thatch",
+    "n": 20
+   },
+   {
+    "w": "beaters",
+    "n": 17
+   },
+   {
+    "w": "wrinkled",
+    "n": 23
+   },
+   {
+    "w": "hammock",
+    "n": 24
+   },
+   {
+    "w": "strangeness",
+    "n": 8
+   },
+   {
+    "w": "frogs",
+    "n": 53
+   },
+   {
+    "w": "swelled",
+    "n": 13
+   },
+   {
+    "w": "umbrellas",
+    "n": 15
+   },
+   {
+    "w": "ravine",
+    "n": 15
+   },
+   {
+    "w": "pulley",
+    "n": 8
+   },
+   {
+    "w": "nostrils",
+    "n": 12
+   },
+   {
+    "w": "whiskers",
+    "n": 9
+   },
+   {
+    "w": "lion",
+    "n": 138
+   },
+   {
+    "w": "examiner",
+    "n": 25
+   },
+   {
+    "w": "skulls",
+    "n": 18
+   },
+   {
+    "w": "swayed",
+    "n": 10
+   },
+   {
+    "w": "astonished",
+    "n": 11
+   },
+   {
+    "w": "gums",
+    "n": 9
+   },
+   {
+    "w": "weeping",
+    "n": 14
+   },
+   {
+    "w": "trembling",
+    "n": 10
+   }
+  ],
+  "words_to_know": [
+   {
+    "w": "amazons",
+    "n": 45
+   },
+   {
+    "w": "cistern",
+    "n": 33
+   },
+   {
+    "w": "lioness",
+    "n": 27
+   },
+   {
+    "w": "hammock",
+    "n": 24
+   },
+   {
+    "w": "wrinkled",
+    "n": 23
+   },
+   {
+    "w": "thatch",
+    "n": 20
+   },
+   {
+    "w": "beaters",
+    "n": 17
+   },
+   {
+    "w": "umbrellas",
+    "n": 15
+   },
+   {
+    "w": "ravine",
+    "n": 15
+   },
+   {
+    "w": "swelled",
+    "n": 13
+   },
+   {
+    "w": "nostrils",
+    "n": 12
+   },
+   {
+    "w": "astonished",
+    "n": 11
+   },
+   {
+    "w": "trembling",
+    "n": 10
+   },
+   {
+    "w": "swayed",
+    "n": 10
+   },
+   {
+    "w": "whiskers",
+    "n": 9
+   },
+   {
+    "w": "shone",
+    "n": 9
+   },
+   {
+    "w": "strangeness",
+    "n": 8
+   },
+   {
+    "w": "pulley",
+    "n": 8
+   },
+   {
+    "w": "wrinkling",
+    "n": 7
+   },
+   {
+    "w": "whips",
+    "n": 7
+   },
+   {
+    "w": "trestle",
+    "n": 7
+   },
+   {
+    "w": "shoelace",
+    "n": 7
+   },
+   {
+    "w": "licked",
+    "n": 7
+   },
+   {
+    "w": "groaning",
+    "n": 7
+   },
+   {
+    "w": "gaudy",
+    "n": 7
+   },
+   {
+    "w": "forefinger",
+    "n": 7
+   },
+   {
+    "w": "crouching",
+    "n": 7
+   },
+   {
+    "w": "thorns",
+    "n": 6
+   },
+   {
+    "w": "strangled",
+    "n": 6
+   },
+   {
+    "w": "sprang",
+    "n": 6
+   }
+  ]
+ },
+ "arc": {
+  "points": [
+   -1.079,
+   -1.092,
+   -1.128,
+   -1.181,
+   -1.202,
+   -1.242,
+   -1.309,
+   -1.301,
+   -1.307,
+   -1.313,
+   -1.298,
+   -1.216,
+   -1.025,
+   -0.866,
+   -0.639,
+   -0.318,
+   -0.042,
+   0.241,
+   0.488,
+   0.731,
+   0.973,
+   1.055,
+   1.156,
+   1.094,
+   0.886,
+   0.678,
+   0.466,
+   0.347,
+   0.202,
+   -0.038,
+   -0.222,
+   -0.526,
+   -0.759,
+   -0.934,
+   -1.095,
+   -1.216,
+   -1.328,
+   -1.458,
+   -1.5,
+   -1.464,
+   -1.194,
+   -0.82,
+   -0.411,
+   0.011,
+   0.387,
+   0.697,
+   1.05,
+   1.354,
+   1.597,
+   1.636,
+   1.578,
+   1.469,
+   1.337,
+   1.215,
+   1.058,
+   0.887,
+   0.703,
+   0.494,
+   0.466,
+   0.475,
+   0.53,
+   0.558,
+   0.611,
+   0.733,
+   0.831,
+   0.934,
+   1.08,
+   1.071,
+   1.059,
+   1.029,
+   1.033,
+   1.017,
+   0.937,
+   0.888,
+   0.897,
+   0.883,
+   0.969,
+   0.998,
+   0.995,
+   0.963,
+   0.898,
+   0.847,
+   0.728,
+   0.482,
+   0.208,
+   -0.182,
+   -0.519,
+   -0.839,
+   -1.147,
+   -1.37,
+   -1.556,
+   -1.645,
+   -1.581,
+   -1.47,
+   -1.26,
+   -1.054,
+   -0.932,
+   -0.763,
+   -0.624,
+   -0.453
+  ],
+  "chapter_marks": [],
+  "method": "VADER word sentiment on each page's word counts (no text), 100 equal slices, smoothed, z-scored"
+ },
+ "cast": {
+  "nodes": [
+   {
+    "id": "Romilayu",
+    "mentions": 281,
+    "first_chapter": 2,
+    "by_chapter": [
+     0,
+     30,
+     28,
+     70,
+     28,
+     13,
+     2,
+     16,
+     24,
+     70
+    ]
+   },
+   {
+    "id": "Lily",
+    "mentions": 180,
+    "first_chapter": 1,
+    "by_chapter": [
+     89,
+     14,
+     19,
+     14,
+     7,
+     4,
+     5,
+     6,
+     15,
+     7
+    ]
+   },
+   {
+    "id": "Henderson",
+    "mentions": 170,
+    "first_chapter": 1,
+    "by_chapter": [
+     6,
+     6,
+     11,
+     14,
+     13,
+     22,
+     41,
+     23,
+     26,
+     8
+    ]
+   },
+   {
+    "id": "Dahfu",
+    "mentions": 113,
+    "first_chapter": 2,
+    "by_chapter": [
+     0,
+     2,
+     0,
+     4,
+     15,
+     21,
+     10,
+     22,
+     19,
+     20
+    ]
+   },
+   {
+    "id": "Itelo",
+    "mentions": 97,
+    "first_chapter": 2,
+    "by_chapter": [
+     0,
+     26,
+     29,
+     19,
+     14,
+     3,
+     5,
+     0,
+     1,
+     0
+    ]
+   },
+   {
+    "id": "Sungo",
+    "mentions": 86,
+    "first_chapter": 6,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     12,
+     30,
+     27,
+     8,
+     9
+    ]
+   },
+   {
+    "id": "Bunam",
+    "mentions": 83,
+    "first_chapter": 5,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     0,
+     4,
+     12,
+     11,
+     18,
+     18,
+     20
+    ]
+   },
+   {
+    "id": "Horko",
+    "mentions": 57,
+    "first_chapter": 5,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     0,
+     22,
+     3,
+     8,
+     12,
+     6,
+     6
+    ]
+   },
+   {
+    "id": "Africa",
+    "mentions": 49,
+    "first_chapter": 1,
+    "by_chapter": [
+     7,
+     10,
+     4,
+     3,
+     5,
+     6,
+     0,
+     3,
+     9,
+     2
+    ]
+   },
+   {
+    "id": "Mummah",
+    "mentions": 44,
+    "first_chapter": 6,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     23,
+     8,
+     6,
+     4,
+     3
+    ]
+   },
+   {
+    "id": "Arnewi",
+    "mentions": 43,
+    "first_chapter": 2,
+    "by_chapter": [
+     0,
+     9,
+     11,
+     8,
+     6,
+     4,
+     5,
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "id": "Wariri",
+    "mentions": 41,
+    "first_chapter": 2,
+    "by_chapter": [
+     0,
+     3,
+     0,
+     13,
+     9,
+     7,
+     4,
+     3,
+     2,
+     0
+    ]
+   }
+  ],
+  "edges": [
+   {
+    "a": "Dahfu",
+    "b": "Henderson",
+    "w": 37
+   },
+   {
+    "a": "Henderson",
+    "b": "Sungo",
+    "w": 34
+   },
+   {
+    "a": "Dahfu",
+    "b": "Romilayu",
+    "w": 32
+   },
+   {
+    "a": "Itelo",
+    "b": "Romilayu",
+    "w": 26
+   },
+   {
+    "a": "Bunam",
+    "b": "Dahfu",
+    "w": 26
+   },
+   {
+    "a": "Henderson",
+    "b": "Itelo",
+    "w": 24
+   },
+   {
+    "a": "Henderson",
+    "b": "Lily",
+    "w": 22
+   },
+   {
+    "a": "Henderson",
+    "b": "Romilayu",
+    "w": 21
+   },
+   {
+    "a": "Lily",
+    "b": "Romilayu",
+    "w": 19
+   },
+   {
+    "a": "Bunam",
+    "b": "Henderson",
+    "w": 18
+   },
+   {
+    "a": "Dahfu",
+    "b": "Sungo",
+    "w": 16
+   },
+   {
+    "a": "Dahfu",
+    "b": "Horko",
+    "w": 15
+   },
+   {
+    "a": "Bunam",
+    "b": "Horko",
+    "w": 15
+   },
+   {
+    "a": "Bunam",
+    "b": "Romilayu",
+    "w": 15
+   },
+   {
+    "a": "Bunam",
+    "b": "Sungo",
+    "w": 15
+   },
+   {
+    "a": "Dahfu",
+    "b": "Itelo",
+    "w": 14
+   },
+   {
+    "a": "Africa",
+    "b": "Romilayu",
+    "w": 14
+   },
+   {
+    "a": "Dahfu",
+    "b": "Lily",
+    "w": 14
+   },
+   {
+    "a": "Henderson",
+    "b": "Mummah",
+    "w": 14
+   },
+   {
+    "a": "Dahfu",
+    "b": "Wariri",
+    "w": 13
+   },
+   {
+    "a": "Dahfu",
+    "b": "Mummah",
+    "w": 13
+   },
+   {
+    "a": "Romilayu",
+    "b": "Wariri",
+    "w": 12
+   },
+   {
+    "a": "Arnewi",
+    "b": "Henderson",
+    "w": 12
+   },
+   {
+    "a": "Horko",
+    "b": "Romilayu",
+    "w": 12
+   },
+   {
+    "a": "Henderson",
+    "b": "Wariri",
+    "w": 12
+   },
+   {
+    "a": "Africa",
+    "b": "Lily",
+    "w": 11
+   },
+   {
+    "a": "Africa",
+    "b": "Henderson",
+    "w": 11
+   },
+   {
+    "a": "Itelo",
+    "b": "Wariri",
+    "w": 11
+   },
+   {
+    "a": "Henderson",
+    "b": "Horko",
+    "w": 11
+   },
+   {
+    "a": "Mummah",
+    "b": "Sungo",
+    "w": 11
+   },
+   {
+    "a": "Horko",
+    "b": "Sungo",
+    "w": 11
+   },
+   {
+    "a": "Arnewi",
+    "b": "Romilayu",
+    "w": 10
+   },
+   {
+    "a": "Arnewi",
+    "b": "Itelo",
+    "w": 10
+   },
+   {
+    "a": "Africa",
+    "b": "Dahfu",
+    "w": 10
+   },
+   {
+    "a": "Bunam",
+    "b": "Mummah",
+    "w": 9
+   },
+   {
+    "a": "Mummah",
+    "b": "Romilayu",
+    "w": 9
+   },
+   {
+    "a": "Romilayu",
+    "b": "Sungo",
+    "w": 9
+   },
+   {
+    "a": "Africa",
+    "b": "Itelo",
+    "w": 8
+   },
+   {
+    "a": "Arnewi",
+    "b": "Lily",
+    "w": 7
+   },
+   {
+    "a": "Horko",
+    "b": "Mummah",
+    "w": 7
+   },
+   {
+    "a": "Bunam",
+    "b": "Lily",
+    "w": 7
+   },
+   {
+    "a": "Horko",
+    "b": "Wariri",
+    "w": 6
+   },
+   {
+    "a": "Africa",
+    "b": "Wariri",
+    "w": 5
+   },
+   {
+    "a": "Itelo",
+    "b": "Lily",
+    "w": 5
+   },
+   {
+    "a": "Arnewi",
+    "b": "Wariri",
+    "w": 5
+   },
+   {
+    "a": "Arnewi",
+    "b": "Dahfu",
+    "w": 5
+   },
+   {
+    "a": "Mummah",
+    "b": "Wariri",
+    "w": 5
+   },
+   {
+    "a": "Lily",
+    "b": "Wariri",
+    "w": 4
+   },
+   {
+    "a": "Horko",
+    "b": "Itelo",
+    "w": 4
+   },
+   {
+    "a": "Horko",
+    "b": "Lily",
+    "w": 4
+   },
+   {
+    "a": "Bunam",
+    "b": "Wariri",
+    "w": 4
+   },
+   {
+    "a": "Africa",
+    "b": "Bunam",
+    "w": 4
+   },
+   {
+    "a": "Africa",
+    "b": "Sungo",
+    "w": 4
+   },
+   {
+    "a": "Sungo",
+    "b": "Wariri",
+    "w": 4
+   },
+   {
+    "a": "Africa",
+    "b": "Arnewi",
+    "w": 3
+   },
+   {
+    "a": "Africa",
+    "b": "Horko",
+    "w": 3
+   },
+   {
+    "a": "Arnewi",
+    "b": "Horko",
+    "w": 3
+   },
+   {
+    "a": "Africa",
+    "b": "Mummah",
+    "w": 3
+   },
+   {
+    "a": "Lily",
+    "b": "Mummah",
+    "w": 3
+   },
+   {
+    "a": "Itelo",
+    "b": "Sungo",
+    "w": 3
+   },
+   {
+    "a": "Arnewi",
+    "b": "Sungo",
+    "w": 3
+   }
+  ],
+  "slices": 10,
+  "method": "The most-named proper nouns in HathiTrust's per-page word counts (can include places). Two are linked when named on the same page 3+ times. Columns are tenths of the book."
+ }
+}

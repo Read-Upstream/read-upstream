@@ -1,0 +1,935 @@
+{
+ "slug": "the-ambassadors",
+ "source": {
+  "name": "Project Gutenberg",
+  "id": 432,
+  "title": "The Ambassadors",
+  "url": "https://www.gutenberg.org/ebooks/432"
+ },
+ "method": "full-text",
+ "auto": true,
+ "role": "page",
+ "label": null,
+ "words": 165099,
+ "sentences": 8968,
+ "hours_silent": 11.0,
+ "hours_aloud": 18.3,
+ "difficulty": {
+  "fk_grade": 7.6,
+  "words_per_sentence": 18.4,
+  "median_sentence": 13.0,
+  "long_sentence_share": 0.107,
+  "syllables_per_word": 1.35
+ },
+ "sentence_hist": [
+  0.1859,
+  0.2363,
+  0.1409,
+  0.1033,
+  0.0811,
+  0.0651,
+  0.0868,
+  0.0521,
+  0.0486
+ ],
+ "dialogue_share": 0.284,
+ "generated": "2026-12-10",
+ "vocabulary": {
+  "unique_words": 8941,
+  "ttr_1000": 0.412,
+  "rare_share": 0.0273,
+  "distinctive": [
+   {
+    "w": "unmistakeably",
+    "n": 13
+   },
+   {
+    "w": "reflexion",
+    "n": 14
+   },
+   {
+    "w": "scruple",
+    "n": 15
+   },
+   {
+    "w": "connexion",
+    "n": 34
+   },
+   {
+    "w": "connexions",
+    "n": 8
+   },
+   {
+    "w": "gaily",
+    "n": 13
+   },
+   {
+    "w": "enquired",
+    "n": 14
+   },
+   {
+    "w": "personage",
+    "n": 10
+   },
+   {
+    "w": "lucidity",
+    "n": 11
+   },
+   {
+    "w": "droll",
+    "n": 13
+   },
+   {
+    "w": "doubtless",
+    "n": 42
+   },
+   {
+    "w": "missive",
+    "n": 8
+   },
+   {
+    "w": "candour",
+    "n": 9
+   },
+   {
+    "w": "abounded",
+    "n": 8
+   },
+   {
+    "w": "mused",
+    "n": 14
+   },
+   {
+    "w": "afresh",
+    "n": 18
+   },
+   {
+    "w": "vagueness",
+    "n": 9
+   },
+   {
+    "w": "murmured",
+    "n": 8
+   },
+   {
+    "w": "gaiety",
+    "n": 8
+   },
+   {
+    "w": "oddest",
+    "n": 8
+   },
+   {
+    "w": "hesitated",
+    "n": 23
+   },
+   {
+    "w": "upshot",
+    "n": 9
+   },
+   {
+    "w": "handsomely",
+    "n": 14
+   },
+   {
+    "w": "verily",
+    "n": 11
+   }
+  ],
+  "words_to_know": [
+   {
+    "w": "doubtless",
+    "n": 42
+   },
+   {
+    "w": "connexion",
+    "n": 34
+   },
+   {
+    "w": "hesitated",
+    "n": 23
+   },
+   {
+    "w": "afresh",
+    "n": 18
+   },
+   {
+    "w": "sighed",
+    "n": 16
+   },
+   {
+    "w": "virtuous",
+    "n": 15
+   },
+   {
+    "w": "exclaimed",
+    "n": 15
+   },
+   {
+    "w": "mused",
+    "n": 14
+   },
+   {
+    "w": "lighted",
+    "n": 14
+   },
+   {
+    "w": "handsomely",
+    "n": 14
+   },
+   {
+    "w": "enquired",
+    "n": 14
+   },
+   {
+    "w": "gaily",
+    "n": 13
+   },
+   {
+    "w": "droll",
+    "n": 13
+   },
+   {
+    "w": "trifle",
+    "n": 12
+   },
+   {
+    "w": "momentary",
+    "n": 12
+   },
+   {
+    "w": "verily",
+    "n": 11
+   },
+   {
+    "w": "sprang",
+    "n": 11
+   },
+   {
+    "w": "lucidity",
+    "n": 11
+   },
+   {
+    "w": "impatience",
+    "n": 11
+   },
+   {
+    "w": "gravely",
+    "n": 11
+   },
+   {
+    "w": "vividly",
+    "n": 10
+   },
+   {
+    "w": "sharper",
+    "n": 10
+   },
+   {
+    "w": "personage",
+    "n": 10
+   },
+   {
+    "w": "lingered",
+    "n": 10
+   },
+   {
+    "w": "deepened",
+    "n": 10
+   },
+   {
+    "w": "breathed",
+    "n": 10
+   },
+   {
+    "w": "vagueness",
+    "n": 9
+   },
+   {
+    "w": "uttered",
+    "n": 9
+   },
+   {
+    "w": "upshot",
+    "n": 9
+   },
+   {
+    "w": "suggestive",
+    "n": 9
+   }
+  ]
+ },
+ "chapters": [
+  {
+   "n": 1,
+   "label": "Whole book",
+   "title": null,
+   "words": 165099,
+   "aloud_min": 1101,
+   "silent_min": 660
+  }
+ ],
+ "first_line": "Preface Book First Book Second Book Third Book Fourth Book Fifth Book Sixth",
+ "arc": {
+  "points": [
+   4.224,
+   3.828,
+   3.384,
+   2.915,
+   2.437,
+   1.516,
+   0.591,
+   -0.203,
+   -0.804,
+   -1.285,
+   -1.604,
+   -1.705,
+   -1.716,
+   -1.575,
+   -1.319,
+   -0.968,
+   -0.656,
+   -0.424,
+   -0.233,
+   -0.174,
+   -0.284,
+   -0.309,
+   -0.409,
+   -0.483,
+   -0.579,
+   -0.611,
+   -0.571,
+   -0.55,
+   -0.493,
+   -0.324,
+   -0.168,
+   0.055,
+   0.253,
+   0.444,
+   0.604,
+   0.636,
+   0.748,
+   0.827,
+   0.847,
+   0.745,
+   0.639,
+   0.615,
+   0.555,
+   0.466,
+   0.439,
+   0.283,
+   0.143,
+   0.024,
+   -0.021,
+   -0.097,
+   -0.329,
+   -0.501,
+   -0.595,
+   -0.713,
+   -0.736,
+   -0.637,
+   -0.523,
+   -0.344,
+   -0.189,
+   0.006,
+   0.152,
+   0.181,
+   0.231,
+   0.336,
+   0.316,
+   0.328,
+   0.231,
+   0.15,
+   0.132,
+   0.171,
+   0.3,
+   0.41,
+   0.361,
+   0.347,
+   0.23,
+   0.139,
+   0.05,
+   -0.104,
+   -0.392,
+   -0.591,
+   -0.681,
+   -0.661,
+   -0.688,
+   -0.621,
+   -0.479,
+   -0.328,
+   -0.095,
+   0.289,
+   0.454,
+   0.461,
+   0.393,
+   0.287,
+   0.115,
+   -0.146,
+   -0.384,
+   -0.73,
+   -1.008,
+   -1.229,
+   -1.417,
+   -1.601
+  ],
+  "chapter_marks": [
+   0.0
+  ],
+  "method": "VADER sentence sentiment, 100 equal slices, smoothed, z-scored"
+ },
+ "cast": {
+  "nodes": [
+   {
+    "id": "Strether",
+    "mentions": 1062,
+    "first_chapter": 1,
+    "by_chapter": [
+     1062
+    ]
+   },
+   {
+    "id": "Chad",
+    "mentions": 620,
+    "first_chapter": 1,
+    "by_chapter": [
+     620
+    ]
+   },
+   {
+    "id": "Waymarsh",
+    "mentions": 250,
+    "first_chapter": 1,
+    "by_chapter": [
+     250
+    ]
+   },
+   {
+    "id": "Gostrey",
+    "mentions": 188,
+    "first_chapter": 1,
+    "by_chapter": [
+     188
+    ]
+   },
+   {
+    "id": "Vionnet",
+    "mentions": 172,
+    "first_chapter": 1,
+    "by_chapter": [
+     172
+    ]
+   },
+   {
+    "id": "Bilham",
+    "mentions": 157,
+    "first_chapter": 1,
+    "by_chapter": [
+     157
+    ]
+   },
+   {
+    "id": "Sarah",
+    "mentions": 152,
+    "first_chapter": 1,
+    "by_chapter": [
+     152
+    ]
+   },
+   {
+    "id": "Woollett",
+    "mentions": 114,
+    "first_chapter": 1,
+    "by_chapter": [
+     114
+    ]
+   },
+   {
+    "id": "Paris",
+    "mentions": 94,
+    "first_chapter": 1,
+    "by_chapter": [
+     94
+    ]
+   },
+   {
+    "id": "Maria",
+    "mentions": 86,
+    "first_chapter": 1,
+    "by_chapter": [
+     86
+    ]
+   },
+   {
+    "id": "Jim",
+    "mentions": 81,
+    "first_chapter": 1,
+    "by_chapter": [
+     81
+    ]
+   },
+   {
+    "id": "Mamie",
+    "mentions": 70,
+    "first_chapter": 1,
+    "by_chapter": [
+     70
+    ]
+   },
+   {
+    "id": "Barrace",
+    "mentions": 64,
+    "first_chapter": 1,
+    "by_chapter": [
+     64
+    ]
+   },
+   {
+    "id": "Jeanne",
+    "mentions": 35,
+    "first_chapter": 1,
+    "by_chapter": [
+     35
+    ]
+   }
+  ],
+  "edges": [
+   {
+    "a": "Chad",
+    "b": "Strether",
+    "w": 176
+   },
+   {
+    "a": "Strether",
+    "b": "Waymarsh",
+    "w": 91
+   },
+   {
+    "a": "Strether",
+    "b": "Vionnet",
+    "w": 76
+   },
+   {
+    "a": "Gostrey",
+    "b": "Strether",
+    "w": 65
+   },
+   {
+    "a": "Strether",
+    "b": "Woollett",
+    "w": 60
+   },
+   {
+    "a": "Sarah",
+    "b": "Strether",
+    "w": 60
+   },
+   {
+    "a": "Chad",
+    "b": "Vionnet",
+    "w": 56
+   },
+   {
+    "a": "Paris",
+    "b": "Strether",
+    "w": 50
+   },
+   {
+    "a": "Bilham",
+    "b": "Strether",
+    "w": 47
+   },
+   {
+    "a": "Bilham",
+    "b": "Chad",
+    "w": 43
+   },
+   {
+    "a": "Chad",
+    "b": "Gostrey",
+    "w": 42
+   },
+   {
+    "a": "Chad",
+    "b": "Sarah",
+    "w": 38
+   },
+   {
+    "a": "Chad",
+    "b": "Woollett",
+    "w": 37
+   },
+   {
+    "a": "Chad",
+    "b": "Paris",
+    "w": 34
+   },
+   {
+    "a": "Gostrey",
+    "b": "Waymarsh",
+    "w": 32
+   },
+   {
+    "a": "Gostrey",
+    "b": "Maria",
+    "w": 32
+   },
+   {
+    "a": "Chad",
+    "b": "Waymarsh",
+    "w": 32
+   },
+   {
+    "a": "Mamie",
+    "b": "Strether",
+    "w": 28
+   },
+   {
+    "a": "Jim",
+    "b": "Strether",
+    "w": 24
+   },
+   {
+    "a": "Gostrey",
+    "b": "Vionnet",
+    "w": 23
+   },
+   {
+    "a": "Sarah",
+    "b": "Waymarsh",
+    "w": 23
+   },
+   {
+    "a": "Maria",
+    "b": "Strether",
+    "w": 22
+   },
+   {
+    "a": "Gostrey",
+    "b": "Woollett",
+    "w": 20
+   },
+   {
+    "a": "Paris",
+    "b": "Waymarsh",
+    "w": 20
+   },
+   {
+    "a": "Barrace",
+    "b": "Strether",
+    "w": 20
+   },
+   {
+    "a": "Sarah",
+    "b": "Vionnet",
+    "w": 20
+   },
+   {
+    "a": "Jeanne",
+    "b": "Vionnet",
+    "w": 19
+   },
+   {
+    "a": "Chad",
+    "b": "Mamie",
+    "w": 18
+   },
+   {
+    "a": "Chad",
+    "b": "Jim",
+    "w": 18
+   },
+   {
+    "a": "Chad",
+    "b": "Maria",
+    "w": 17
+   },
+   {
+    "a": "Vionnet",
+    "b": "Woollett",
+    "w": 16
+   },
+   {
+    "a": "Jeanne",
+    "b": "Strether",
+    "w": 16
+   },
+   {
+    "a": "Paris",
+    "b": "Woollett",
+    "w": 15
+   },
+   {
+    "a": "Jim",
+    "b": "Sarah",
+    "w": 15
+   },
+   {
+    "a": "Bilham",
+    "b": "Gostrey",
+    "w": 15
+   },
+   {
+    "a": "Maria",
+    "b": "Vionnet",
+    "w": 15
+   },
+   {
+    "a": "Vionnet",
+    "b": "Waymarsh",
+    "w": 15
+   },
+   {
+    "a": "Mamie",
+    "b": "Sarah",
+    "w": 15
+   },
+   {
+    "a": "Paris",
+    "b": "Sarah",
+    "w": 15
+   },
+   {
+    "a": "Sarah",
+    "b": "Woollett",
+    "w": 14
+   },
+   {
+    "a": "Bilham",
+    "b": "Waymarsh",
+    "w": 14
+   },
+   {
+    "a": "Paris",
+    "b": "Vionnet",
+    "w": 14
+   },
+   {
+    "a": "Chad",
+    "b": "Jeanne",
+    "w": 14
+   },
+   {
+    "a": "Barrace",
+    "b": "Chad",
+    "w": 13
+   },
+   {
+    "a": "Waymarsh",
+    "b": "Woollett",
+    "w": 12
+   },
+   {
+    "a": "Barrace",
+    "b": "Waymarsh",
+    "w": 12
+   },
+   {
+    "a": "Gostrey",
+    "b": "Paris",
+    "w": 11
+   },
+   {
+    "a": "Maria",
+    "b": "Paris",
+    "w": 11
+   },
+   {
+    "a": "Bilham",
+    "b": "Vionnet",
+    "w": 11
+   },
+   {
+    "a": "Gostrey",
+    "b": "Sarah",
+    "w": 11
+   },
+   {
+    "a": "Jim",
+    "b": "Mamie",
+    "w": 10
+   },
+   {
+    "a": "Maria",
+    "b": "Sarah",
+    "w": 10
+   },
+   {
+    "a": "Barrace",
+    "b": "Bilham",
+    "w": 9
+   },
+   {
+    "a": "Bilham",
+    "b": "Woollett",
+    "w": 9
+   },
+   {
+    "a": "Jim",
+    "b": "Woollett",
+    "w": 9
+   },
+   {
+    "a": "Maria",
+    "b": "Waymarsh",
+    "w": 8
+   },
+   {
+    "a": "Bilham",
+    "b": "Paris",
+    "w": 8
+   },
+   {
+    "a": "Maria",
+    "b": "Woollett",
+    "w": 8
+   },
+   {
+    "a": "Mamie",
+    "b": "Woollett",
+    "w": 8
+   },
+   {
+    "a": "Mamie",
+    "b": "Paris",
+    "w": 7
+   },
+   {
+    "a": "Barrace",
+    "b": "Vionnet",
+    "w": 7
+   },
+   {
+    "a": "Bilham",
+    "b": "Mamie",
+    "w": 6
+   },
+   {
+    "a": "Gostrey",
+    "b": "Jim",
+    "w": 5
+   },
+   {
+    "a": "Barrace",
+    "b": "Gostrey",
+    "w": 5
+   },
+   {
+    "a": "Bilham",
+    "b": "Maria",
+    "w": 5
+   },
+   {
+    "a": "Gostrey",
+    "b": "Jeanne",
+    "w": 5
+   },
+   {
+    "a": "Bilham",
+    "b": "Jeanne",
+    "w": 5
+   },
+   {
+    "a": "Jeanne",
+    "b": "Woollett",
+    "w": 5
+   },
+   {
+    "a": "Mamie",
+    "b": "Vionnet",
+    "w": 5
+   },
+   {
+    "a": "Jim",
+    "b": "Vionnet",
+    "w": 5
+   },
+   {
+    "a": "Bilham",
+    "b": "Sarah",
+    "w": 5
+   },
+   {
+    "a": "Jim",
+    "b": "Waymarsh",
+    "w": 5
+   },
+   {
+    "a": "Mamie",
+    "b": "Waymarsh",
+    "w": 5
+   },
+   {
+    "a": "Barrace",
+    "b": "Paris",
+    "w": 4
+   },
+   {
+    "a": "Jeanne",
+    "b": "Waymarsh",
+    "w": 4
+   },
+   {
+    "a": "Mamie",
+    "b": "Maria",
+    "w": 4
+   },
+   {
+    "a": "Jeanne",
+    "b": "Mamie",
+    "w": 4
+   },
+   {
+    "a": "Jeanne",
+    "b": "Sarah",
+    "w": 4
+   },
+   {
+    "a": "Jim",
+    "b": "Paris",
+    "w": 4
+   },
+   {
+    "a": "Jeanne",
+    "b": "Maria",
+    "w": 3
+   },
+   {
+    "a": "Barrace",
+    "b": "Maria",
+    "w": 3
+   },
+   {
+    "a": "Gostrey",
+    "b": "Mamie",
+    "w": 3
+   },
+   {
+    "a": "Jim",
+    "b": "Maria",
+    "w": 3
+   },
+   {
+    "a": "Barrace",
+    "b": "Jeanne",
+    "w": 2
+   },
+   {
+    "a": "Bilham",
+    "b": "Jim",
+    "w": 2
+   },
+   {
+    "a": "Jeanne",
+    "b": "Jim",
+    "w": 2
+   },
+   {
+    "a": "Barrace",
+    "b": "Sarah",
+    "w": 2
+   }
+  ],
+  "method": "Name mentions; two characters are linked when named in the same paragraph (2+ times). Names found automatically: the most-named capitalised words, which can include places."
+ }
+}

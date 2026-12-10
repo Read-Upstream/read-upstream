@@ -1,0 +1,741 @@
+{
+ "slug": "ragtime",
+ "source": {
+  "name": "HathiTrust",
+  "id": "mdp.39015062115814",
+  "title": "Ragtime /",
+  "url": "https://babel.hathitrust.org/cgi/pt?id=mdp.39015062115814",
+  "edition": "1975"
+ },
+ "method": "word-counts",
+ "auto": true,
+ "role": "page",
+ "label": null,
+ "words": 81307,
+ "sentences": 6077,
+ "pages": 277,
+ "hours_silent": 5.4,
+ "hours_aloud": 9.0,
+ "difficulty": {
+  "fk_grade": 6.1,
+  "words_per_sentence": 13.4,
+  "median_sentence": null,
+  "long_sentence_share": null,
+  "syllables_per_word": 1.39
+ },
+ "dialogue_share": null,
+ "generated": "2026-12-10",
+ "vocabulary": {
+  "unique_words": 9648,
+  "ttr_1000": 0.46,
+  "rare_share": 0.0379,
+  "distinctive": [
+   {
+    "w": "sledges",
+    "n": 8
+   },
+   {
+    "w": "brownstone",
+    "n": 18
+   },
+   {
+    "w": "firehouse",
+    "n": 23
+   },
+   {
+    "w": "gazed",
+    "n": 16
+   },
+   {
+    "w": "streetcar",
+    "n": 18
+   },
+   {
+    "w": "parlor",
+    "n": 23
+   },
+   {
+    "w": "boardwalk",
+    "n": 13
+   },
+   {
+    "w": "chauffeur",
+    "n": 10
+   },
+   {
+    "w": "firemen",
+    "n": 8
+   },
+   {
+    "w": "nodded",
+    "n": 15
+   },
+   {
+    "w": "trolley",
+    "n": 16
+   },
+   {
+    "w": "anarchist",
+    "n": 13
+   },
+   {
+    "w": "shawl",
+    "n": 8
+   },
+   {
+    "w": "silhouette",
+    "n": 11
+   },
+   {
+    "w": "stared",
+    "n": 21
+   },
+   {
+    "w": "waved",
+    "n": 18
+   },
+   {
+    "w": "despised",
+    "n": 8
+   },
+   {
+    "w": "policemen",
+    "n": 14
+   },
+   {
+    "w": "leaned",
+    "n": 10
+   },
+   {
+    "w": "swung",
+    "n": 11
+   },
+   {
+    "w": "flattened",
+    "n": 8
+   },
+   {
+    "w": "wore",
+    "n": 66
+   },
+   {
+    "w": "wagons",
+    "n": 9
+   },
+   {
+    "w": "solemn",
+    "n": 8
+   }
+  ],
+  "words_to_know": [
+   {
+    "w": "firehouse",
+    "n": 23
+   },
+   {
+    "w": "streetcar",
+    "n": 18
+   },
+   {
+    "w": "brownstone",
+    "n": 18
+   },
+   {
+    "w": "gazed",
+    "n": 16
+   },
+   {
+    "w": "boardwalk",
+    "n": 13
+   },
+   {
+    "w": "chauffeur",
+    "n": 10
+   },
+   {
+    "w": "sledges",
+    "n": 8
+   },
+   {
+    "w": "shawl",
+    "n": 8
+   },
+   {
+    "w": "firemen",
+    "n": 8
+   },
+   {
+    "w": "despised",
+    "n": 8
+   },
+   {
+    "w": "tenements",
+    "n": 7
+   },
+   {
+    "w": "strode",
+    "n": 7
+   },
+   {
+    "w": "shone",
+    "n": 7
+   },
+   {
+    "w": "pinafore",
+    "n": 7
+   },
+   {
+    "w": "silhouettes",
+    "n": 6
+   },
+   {
+    "w": "moustaches",
+    "n": 6
+   },
+   {
+    "w": "moustache",
+    "n": 6
+   },
+   {
+    "w": "motorcar",
+    "n": 6
+   },
+   {
+    "w": "knelt",
+    "n": 6
+   },
+   {
+    "w": "handkerchief",
+    "n": 6
+   },
+   {
+    "w": "gulls",
+    "n": 6
+   },
+   {
+    "w": "dined",
+    "n": 6
+   },
+   {
+    "w": "collars",
+    "n": 6
+   },
+   {
+    "w": "burly",
+    "n": 6
+   },
+   {
+    "w": "wicker",
+    "n": 5
+   },
+   {
+    "w": "vaudeville",
+    "n": 5
+   },
+   {
+    "w": "stately",
+    "n": 5
+   },
+   {
+    "w": "resolute",
+    "n": 5
+   },
+   {
+    "w": "palaces",
+    "n": 5
+   },
+   {
+    "w": "overcast",
+    "n": 5
+   }
+  ]
+ },
+ "arc": {
+  "points": [
+   -0.505,
+   -0.538,
+   -0.492,
+   -0.451,
+   -0.441,
+   -0.448,
+   -0.387,
+   -0.267,
+   -0.205,
+   -0.071,
+   -0.01,
+   -0.023,
+   -0.031,
+   -0.023,
+   -0.0,
+   -0.017,
+   -0.039,
+   0.041,
+   0.104,
+   0.259,
+   0.405,
+   0.563,
+   0.749,
+   0.927,
+   1.114,
+   1.237,
+   1.269,
+   1.262,
+   1.243,
+   1.238,
+   1.195,
+   1.116,
+   0.981,
+   0.831,
+   0.742,
+   0.717,
+   0.758,
+   0.801,
+   0.907,
+   1.03,
+   1.172,
+   1.379,
+   1.579,
+   1.749,
+   1.86,
+   1.892,
+   1.852,
+   1.707,
+   1.529,
+   1.346,
+   1.129,
+   0.935,
+   0.696,
+   0.459,
+   0.178,
+   -0.035,
+   -0.224,
+   -0.407,
+   -0.625,
+   -0.889,
+   -1.254,
+   -1.546,
+   -1.802,
+   -1.922,
+   -2.02,
+   -2.066,
+   -2.071,
+   -1.997,
+   -1.851,
+   -1.544,
+   -1.242,
+   -0.927,
+   -0.641,
+   -0.393,
+   -0.149,
+   0.081,
+   0.239,
+   0.376,
+   0.414,
+   0.406,
+   0.322,
+   0.155,
+   -0.028,
+   -0.212,
+   -0.435,
+   -0.598,
+   -0.745,
+   -0.889,
+   -0.963,
+   -0.997,
+   -0.981,
+   -0.958,
+   -0.968,
+   -0.864,
+   -0.83,
+   -0.813,
+   -0.775,
+   -0.782,
+   -0.779,
+   -0.772
+  ],
+  "chapter_marks": [],
+  "method": "VADER word sentiment on each page's word counts (no text), 100 equal slices, smoothed, z-scored"
+ },
+ "cast": {
+  "nodes": [
+   {
+    "id": "Coalhouse",
+    "mentions": 166,
+    "first_chapter": 5,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     0,
+     6,
+     41,
+     25,
+     29,
+     33,
+     32
+    ]
+   },
+   {
+    "id": "Evelyn",
+    "mentions": 120,
+    "first_chapter": 1,
+    "by_chapter": [
+     17,
+     82,
+     18,
+     2,
+     0,
+     0,
+     0,
+     0,
+     0,
+     1
+    ]
+   },
+   {
+    "id": "Houdini",
+    "mentions": 114,
+    "first_chapter": 1,
+    "by_chapter": [
+     44,
+     7,
+     0,
+     31,
+     0,
+     0,
+     20,
+     0,
+     0,
+     12
+    ]
+   },
+   {
+    "id": "Tateh",
+    "mentions": 96,
+    "first_chapter": 1,
+    "by_chapter": [
+     7,
+     23,
+     17,
+     26,
+     12,
+     0,
+     0,
+     0,
+     8,
+     3
+    ]
+   },
+   {
+    "id": "Morgan",
+    "mentions": 90,
+    "first_chapter": 2,
+    "by_chapter": [
+     0,
+     1,
+     1,
+     0,
+     39,
+     0,
+     1,
+     0,
+     24,
+     24
+    ]
+   },
+   {
+    "id": "Goldman",
+    "mentions": 83,
+    "first_chapter": 1,
+    "by_chapter": [
+     3,
+     50,
+     7,
+     1,
+     0,
+     14,
+     0,
+     0,
+     7,
+     1
+    ]
+   },
+   {
+    "id": "York",
+    "mentions": 80,
+    "first_chapter": 1,
+    "by_chapter": [
+     8,
+     3,
+     7,
+     10,
+     6,
+     5,
+     13,
+     11,
+     10,
+     7
+    ]
+   },
+   {
+    "id": "Walker",
+    "mentions": 66,
+    "first_chapter": 5,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     0,
+     7,
+     29,
+     8,
+     7,
+     10,
+     5
+    ]
+   },
+   {
+    "id": "Sarah",
+    "mentions": 59,
+    "first_chapter": 5,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     0,
+     12,
+     20,
+     16,
+     8,
+     2,
+     1
+    ]
+   },
+   {
+    "id": "Ford",
+    "mentions": 52,
+    "first_chapter": 3,
+    "by_chapter": [
+     0,
+     0,
+     1,
+     0,
+     33,
+     3,
+     2,
+     2,
+     0,
+     11
+    ]
+   },
+   {
+    "id": "Whitman",
+    "mentions": 49,
+    "first_chapter": 9,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     34,
+     15
+    ]
+   },
+   {
+    "id": "Harry",
+    "mentions": 40,
+    "first_chapter": 1,
+    "by_chapter": [
+     19,
+     2,
+     12,
+     3,
+     0,
+     0,
+     1,
+     0,
+     0,
+     3
+    ]
+   }
+  ],
+  "edges": [
+   {
+    "a": "Coalhouse",
+    "b": "Walker",
+    "w": 41
+   },
+   {
+    "a": "Coalhouse",
+    "b": "Sarah",
+    "w": 23
+   },
+   {
+    "a": "Sarah",
+    "b": "Walker",
+    "w": 16
+   },
+   {
+    "a": "Coalhouse",
+    "b": "York",
+    "w": 16
+   },
+   {
+    "a": "Evelyn",
+    "b": "Goldman",
+    "w": 15
+   },
+   {
+    "a": "Ford",
+    "b": "Morgan",
+    "w": 15
+   },
+   {
+    "a": "Coalhouse",
+    "b": "Morgan",
+    "w": 14
+   },
+   {
+    "a": "Morgan",
+    "b": "York",
+    "w": 12
+   },
+   {
+    "a": "Coalhouse",
+    "b": "Whitman",
+    "w": 12
+   },
+   {
+    "a": "Walker",
+    "b": "York",
+    "w": 11
+   },
+   {
+    "a": "Evelyn",
+    "b": "Harry",
+    "w": 10
+   },
+   {
+    "a": "Evelyn",
+    "b": "Tateh",
+    "w": 10
+   },
+   {
+    "a": "Morgan",
+    "b": "Whitman",
+    "w": 9
+   },
+   {
+    "a": "Tateh",
+    "b": "York",
+    "w": 8
+   },
+   {
+    "a": "Coalhouse",
+    "b": "Ford",
+    "w": 8
+   },
+   {
+    "a": "Harry",
+    "b": "Houdini",
+    "w": 7
+   },
+   {
+    "a": "Ford",
+    "b": "York",
+    "w": 7
+   },
+   {
+    "a": "Walker",
+    "b": "Whitman",
+    "w": 7
+   },
+   {
+    "a": "Morgan",
+    "b": "Walker",
+    "w": 7
+   },
+   {
+    "a": "Houdini",
+    "b": "York",
+    "w": 6
+   },
+   {
+    "a": "Evelyn",
+    "b": "York",
+    "w": 5
+   },
+   {
+    "a": "Goldman",
+    "b": "Tateh",
+    "w": 5
+   },
+   {
+    "a": "Sarah",
+    "b": "York",
+    "w": 5
+   },
+   {
+    "a": "Whitman",
+    "b": "York",
+    "w": 5
+   },
+   {
+    "a": "Harry",
+    "b": "York",
+    "w": 4
+   },
+   {
+    "a": "Ford",
+    "b": "Walker",
+    "w": 4
+   },
+   {
+    "a": "Goldman",
+    "b": "Harry",
+    "w": 3
+   },
+   {
+    "a": "Goldman",
+    "b": "Morgan",
+    "w": 3
+   },
+   {
+    "a": "Goldman",
+    "b": "York",
+    "w": 3
+   },
+   {
+    "a": "Ford",
+    "b": "Sarah",
+    "w": 3
+   },
+   {
+    "a": "Coalhouse",
+    "b": "Goldman",
+    "w": 3
+   },
+   {
+    "a": "Morgan",
+    "b": "Sarah",
+    "w": 3
+   },
+   {
+    "a": "Goldman",
+    "b": "Walker",
+    "w": 3
+   },
+   {
+    "a": "Sarah",
+    "b": "Whitman",
+    "w": 3
+   }
+  ],
+  "slices": 10,
+  "method": "The most-named proper nouns in HathiTrust's per-page word counts (can include places). Two are linked when named on the same page 3+ times. Columns are tenths of the book."
+ }
+}

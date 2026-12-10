@@ -1,0 +1,896 @@
+{
+ "slug": "cadillac-desert",
+ "source": {
+  "name": "HathiTrust",
+  "id": "uc1.32106015844373",
+  "title": "Cadillac desert : the American West and its disappearing water /",
+  "url": "https://babel.hathitrust.org/cgi/pt?id=uc1.32106015844373",
+  "edition": "1987"
+ },
+ "method": "word-counts",
+ "auto": true,
+ "role": "page",
+ "label": null,
+ "words": 241160,
+ "sentences": 12288,
+ "pages": 618,
+ "hours_silent": 16.1,
+ "hours_aloud": 26.8,
+ "difficulty": {
+  "fk_grade": 10.4,
+  "words_per_sentence": 19.6,
+  "median_sentence": null,
+  "long_sentence_share": null,
+  "syllables_per_word": 1.56
+ },
+ "dialogue_share": null,
+ "generated": "2026-12-10",
+ "vocabulary": {
+  "unique_words": 16422,
+  "ttr_1000": 0.457,
+  "rare_share": 0.041,
+  "distinctive": [
+   {
+    "w": "irrigators",
+    "n": 18
+   },
+   {
+    "w": "tidelands",
+    "n": 10
+   },
+   {
+    "w": "aqueduct",
+    "n": 137
+   },
+   {
+    "w": "irrigable",
+    "n": 8
+   },
+   {
+    "w": "irrigated",
+    "n": 95
+   },
+   {
+    "w": "hydroelectricity",
+    "n": 12
+   },
+   {
+    "w": "irrigating",
+    "n": 19
+   },
+   {
+    "w": "dams",
+    "n": 361
+   },
+   {
+    "w": "silting",
+    "n": 11
+   },
+   {
+    "w": "silted",
+    "n": 8
+   },
+   {
+    "w": "grouting",
+    "n": 12
+   },
+   {
+    "w": "irrigate",
+    "n": 34
+   },
+   {
+    "w": "abutment",
+    "n": 19
+   },
+   {
+    "w": "passim",
+    "n": 8
+   },
+   {
+    "w": "siphons",
+    "n": 11
+   },
+   {
+    "w": "irrigation",
+    "n": 371
+   },
+   {
+    "w": "kilowatts",
+    "n": 21
+   },
+   {
+    "w": "dryland",
+    "n": 13
+   },
+   {
+    "w": "aqueducts",
+    "n": 18
+   },
+   {
+    "w": "hydrologic",
+    "n": 16
+   },
+   {
+    "w": "aquifer",
+    "n": 46
+   },
+   {
+    "w": "damming",
+    "n": 11
+   },
+   {
+    "w": "conservationists",
+    "n": 30
+   },
+   {
+    "w": "silt",
+    "n": 43
+   }
+  ],
+  "words_to_know": [
+   {
+    "w": "aqueduct",
+    "n": 137
+   },
+   {
+    "w": "irrigated",
+    "n": 95
+   },
+   {
+    "w": "acreage",
+    "n": 47
+   },
+   {
+    "w": "aquifer",
+    "n": 46
+   },
+   {
+    "w": "salinity",
+    "n": 41
+   },
+   {
+    "w": "hydroelectric",
+    "n": 36
+   },
+   {
+    "w": "undated",
+    "n": 34
+   },
+   {
+    "w": "irrigate",
+    "n": 34
+   },
+   {
+    "w": "conservationists",
+    "n": 30
+   },
+   {
+    "w": "tributaries",
+    "n": 26
+   },
+   {
+    "w": "geologic",
+    "n": 22
+   },
+   {
+    "w": "overdraft",
+    "n": 21
+   },
+   {
+    "w": "kilowatts",
+    "n": 21
+   },
+   {
+    "w": "canyons",
+    "n": 21
+   },
+   {
+    "w": "irrigating",
+    "n": 19
+   },
+   {
+    "w": "goddamned",
+    "n": 19
+   },
+   {
+    "w": "environmentalists",
+    "n": 19
+   },
+   {
+    "w": "bedrock",
+    "n": 19
+   },
+   {
+    "w": "basins",
+    "n": 19
+   },
+   {
+    "w": "abutment",
+    "n": 19
+   },
+   {
+    "w": "ranchers",
+    "n": 18
+   },
+   {
+    "w": "aqueducts",
+    "n": 18
+   },
+   {
+    "w": "waterfowl",
+    "n": 16
+   },
+   {
+    "w": "hydrologic",
+    "n": 16
+   },
+   {
+    "w": "hundredth",
+    "n": 15
+   },
+   {
+    "w": "grout",
+    "n": 14
+   },
+   {
+    "w": "alfalfa",
+    "n": 14
+   },
+   {
+    "w": "spillway",
+    "n": 13
+   },
+   {
+    "w": "southward",
+    "n": 13
+   },
+   {
+    "w": "preeminent",
+    "n": 13
+   }
+  ]
+ },
+ "arc": {
+  "points": [
+   1.542,
+   1.518,
+   1.542,
+   1.568,
+   1.536,
+   1.342,
+   1.254,
+   1.227,
+   1.182,
+   1.066,
+   0.803,
+   0.454,
+   0.044,
+   -0.346,
+   -0.585,
+   -0.849,
+   -1.105,
+   -1.328,
+   -1.407,
+   -1.211,
+   -0.983,
+   -0.641,
+   -0.23,
+   0.129,
+   0.442,
+   0.713,
+   0.903,
+   1.036,
+   0.966,
+   0.908,
+   0.768,
+   0.576,
+   0.296,
+   -0.006,
+   -0.305,
+   -0.589,
+   -0.879,
+   -1.159,
+   -1.381,
+   -1.556,
+   -1.704,
+   -1.771,
+   -1.72,
+   -1.539,
+   -1.307,
+   -1.072,
+   -0.774,
+   -0.558,
+   -0.387,
+   -0.232,
+   -0.075,
+   0.033,
+   -0.017,
+   -0.099,
+   -0.186,
+   -0.224,
+   -0.167,
+   -0.077,
+   0.079,
+   0.269,
+   0.426,
+   0.653,
+   1.001,
+   1.301,
+   1.532,
+   1.662,
+   1.724,
+   1.653,
+   1.421,
+   1.151,
+   0.816,
+   0.306,
+   -0.169,
+   -0.666,
+   -1.117,
+   -1.409,
+   -1.64,
+   -1.7,
+   -1.653,
+   -1.594,
+   -1.434,
+   -1.227,
+   -1.006,
+   -0.777,
+   -0.706,
+   -0.455,
+   -0.224,
+   -0.023,
+   0.245,
+   0.399,
+   0.548,
+   0.704,
+   0.838,
+   1.03,
+   0.838,
+   0.58,
+   0.498,
+   0.348,
+   0.277,
+   0.124
+  ],
+  "chapter_marks": [],
+  "method": "VADER word sentiment on each page's word counts (no text), 100 equal slices, smoothed, z-scored"
+ },
+ "cast": {
+  "nodes": [
+   {
+    "id": "Bureau",
+    "mentions": 756,
+    "first_chapter": 1,
+    "by_chapter": [
+     14,
+     5,
+     76,
+     148,
+     120,
+     76,
+     33,
+     113,
+     72,
+     99
+    ]
+   },
+   {
+    "id": "California",
+    "mentions": 606,
+    "first_chapter": 1,
+    "by_chapter": [
+     40,
+     25,
+     57,
+     37,
+     40,
+     63,
+     136,
+     32,
+     20,
+     156
+    ]
+   },
+   {
+    "id": "Dominy",
+    "mentions": 412,
+    "first_chapter": 1,
+    "by_chapter": [
+     1,
+     0,
+     3,
+     26,
+     249,
+     44,
+     6,
+     6,
+     7,
+     70
+    ]
+   },
+   {
+    "id": "Colorado",
+    "mentions": 407,
+    "first_chapter": 1,
+    "by_chapter": [
+     49,
+     14,
+     74,
+     7,
+     31,
+     81,
+     11,
+     31,
+     36,
+     73
+    ]
+   },
+   {
+    "id": "Los",
+    "mentions": 299,
+    "first_chapter": 1,
+    "by_chapter": [
+     7,
+     150,
+     8,
+     14,
+     13,
+     16,
+     29,
+     8,
+     7,
+     47
+    ]
+   },
+   {
+    "id": "Angeles",
+    "mentions": 289,
+    "first_chapter": 1,
+    "by_chapter": [
+     7,
+     145,
+     7,
+     13,
+     13,
+     16,
+     29,
+     7,
+     6,
+     46
+    ]
+   },
+   {
+    "id": "San",
+    "mentions": 277,
+    "first_chapter": 1,
+    "by_chapter": [
+     18,
+     70,
+     15,
+     17,
+     5,
+     9,
+     57,
+     9,
+     22,
+     55
+    ]
+   },
+   {
+    "id": "Corps",
+    "mentions": 268,
+    "first_chapter": 1,
+    "by_chapter": [
+     3,
+     0,
+     10,
+     166,
+     18,
+     17,
+     15,
+     9,
+     4,
+     26
+    ]
+   },
+   {
+    "id": "Arizona",
+    "mentions": 261,
+    "first_chapter": 1,
+    "by_chapter": [
+     14,
+     4,
+     18,
+     1,
+     61,
+     74,
+     14,
+     2,
+     10,
+     63
+    ]
+   },
+   {
+    "id": "Congress",
+    "mentions": 231,
+    "first_chapter": 1,
+    "by_chapter": [
+     12,
+     5,
+     37,
+     28,
+     48,
+     46,
+     20,
+     6,
+     8,
+     21
+    ]
+   },
+   {
+    "id": "Carter",
+    "mentions": 147,
+    "first_chapter": 1,
+    "by_chapter": [
+     4,
+     0,
+     1,
+     3,
+     4,
+     59,
+     44,
+     1,
+     2,
+     29
+    ]
+   },
+   {
+    "id": "Powell",
+    "mentions": 139,
+    "first_chapter": 1,
+    "by_chapter": [
+     92,
+     8,
+     14,
+     2,
+     8,
+     3,
+     0,
+     0,
+     1,
+     11
+    ]
+   }
+  ],
+  "edges": [
+   {
+    "a": "Angeles",
+    "b": "Los",
+    "w": 138
+   },
+   {
+    "a": "Bureau",
+    "b": "California",
+    "w": 109
+   },
+   {
+    "a": "Bureau",
+    "b": "Colorado",
+    "w": 105
+   },
+   {
+    "a": "California",
+    "b": "San",
+    "w": 99
+   },
+   {
+    "a": "Bureau",
+    "b": "Dominy",
+    "w": 97
+   },
+   {
+    "a": "California",
+    "b": "Colorado",
+    "w": 92
+   },
+   {
+    "a": "Bureau",
+    "b": "Corps",
+    "w": 85
+   },
+   {
+    "a": "California",
+    "b": "Los",
+    "w": 84
+   },
+   {
+    "a": "Angeles",
+    "b": "California",
+    "w": 83
+   },
+   {
+    "a": "Bureau",
+    "b": "Congress",
+    "w": 82
+   },
+   {
+    "a": "Arizona",
+    "b": "California",
+    "w": 73
+   },
+   {
+    "a": "Los",
+    "b": "San",
+    "w": 71
+   },
+   {
+    "a": "Angeles",
+    "b": "San",
+    "w": 70
+   },
+   {
+    "a": "Arizona",
+    "b": "Colorado",
+    "w": 64
+   },
+   {
+    "a": "Arizona",
+    "b": "Bureau",
+    "w": 56
+   },
+   {
+    "a": "California",
+    "b": "Congress",
+    "w": 55
+   },
+   {
+    "a": "Bureau",
+    "b": "San",
+    "w": 50
+   },
+   {
+    "a": "Colorado",
+    "b": "San",
+    "w": 48
+   },
+   {
+    "a": "California",
+    "b": "Dominy",
+    "w": 48
+   },
+   {
+    "a": "Colorado",
+    "b": "Los",
+    "w": 46
+   },
+   {
+    "a": "Bureau",
+    "b": "Los",
+    "w": 46
+   },
+   {
+    "a": "Angeles",
+    "b": "Colorado",
+    "w": 45
+   },
+   {
+    "a": "Congress",
+    "b": "Dominy",
+    "w": 45
+   },
+   {
+    "a": "Angeles",
+    "b": "Bureau",
+    "w": 44
+   },
+   {
+    "a": "California",
+    "b": "Corps",
+    "w": 42
+   },
+   {
+    "a": "Colorado",
+    "b": "Congress",
+    "w": 41
+   },
+   {
+    "a": "Colorado",
+    "b": "Dominy",
+    "w": 36
+   },
+   {
+    "a": "Corps",
+    "b": "Dominy",
+    "w": 36
+   },
+   {
+    "a": "Arizona",
+    "b": "Los",
+    "w": 35
+   },
+   {
+    "a": "Angeles",
+    "b": "Arizona",
+    "w": 35
+   },
+   {
+    "a": "Congress",
+    "b": "Corps",
+    "w": 33
+   },
+   {
+    "a": "Arizona",
+    "b": "Congress",
+    "w": 32
+   },
+   {
+    "a": "Colorado",
+    "b": "Powell",
+    "w": 29
+   },
+   {
+    "a": "Arizona",
+    "b": "San",
+    "w": 29
+   },
+   {
+    "a": "Arizona",
+    "b": "Dominy",
+    "w": 29
+   },
+   {
+    "a": "Colorado",
+    "b": "Corps",
+    "w": 25
+   },
+   {
+    "a": "Carter",
+    "b": "Congress",
+    "w": 24
+   },
+   {
+    "a": "California",
+    "b": "Carter",
+    "w": 23
+   },
+   {
+    "a": "Angeles",
+    "b": "Congress",
+    "w": 21
+   },
+   {
+    "a": "Bureau",
+    "b": "Carter",
+    "w": 21
+   },
+   {
+    "a": "California",
+    "b": "Powell",
+    "w": 20
+   },
+   {
+    "a": "Congress",
+    "b": "Los",
+    "w": 20
+   },
+   {
+    "a": "Congress",
+    "b": "San",
+    "w": 19
+   },
+   {
+    "a": "Dominy",
+    "b": "Los",
+    "w": 18
+   },
+   {
+    "a": "Angeles",
+    "b": "Dominy",
+    "w": 18
+   },
+   {
+    "a": "Carter",
+    "b": "Corps",
+    "w": 16
+   },
+   {
+    "a": "Bureau",
+    "b": "Powell",
+    "w": 15
+   },
+   {
+    "a": "Dominy",
+    "b": "San",
+    "w": 15
+   },
+   {
+    "a": "Carter",
+    "b": "Colorado",
+    "w": 14
+   },
+   {
+    "a": "Arizona",
+    "b": "Carter",
+    "w": 14
+   },
+   {
+    "a": "Corps",
+    "b": "San",
+    "w": 13
+   },
+   {
+    "a": "Congress",
+    "b": "Powell",
+    "w": 13
+   },
+   {
+    "a": "Arizona",
+    "b": "Corps",
+    "w": 12
+   },
+   {
+    "a": "Corps",
+    "b": "Los",
+    "w": 11
+   },
+   {
+    "a": "Angeles",
+    "b": "Corps",
+    "w": 11
+   },
+   {
+    "a": "Powell",
+    "b": "San",
+    "w": 10
+   },
+   {
+    "a": "Carter",
+    "b": "Dominy",
+    "w": 10
+   },
+   {
+    "a": "Arizona",
+    "b": "Powell",
+    "w": 8
+   },
+   {
+    "a": "Dominy",
+    "b": "Powell",
+    "w": 7
+   },
+   {
+    "a": "Los",
+    "b": "Powell",
+    "w": 6
+   },
+   {
+    "a": "Angeles",
+    "b": "Powell",
+    "w": 6
+   },
+   {
+    "a": "Corps",
+    "b": "Powell",
+    "w": 6
+   },
+   {
+    "a": "Carter",
+    "b": "San",
+    "w": 6
+   },
+   {
+    "a": "Carter",
+    "b": "Los",
+    "w": 5
+   },
+   {
+    "a": "Angeles",
+    "b": "Carter",
+    "w": 5
+   }
+  ],
+  "slices": 10,
+  "method": "The most-named proper nouns in HathiTrust's per-page word counts (can include places). Two are linked when named on the same page 3+ times. Columns are tenths of the book."
+ }
+}

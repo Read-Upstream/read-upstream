@@ -1,0 +1,786 @@
+{
+ "slug": "wide-sargasso-sea",
+ "source": {
+  "name": "HathiTrust",
+  "id": "txu.059173018684396",
+  "title": "Wide Sargasso Sea;",
+  "url": "https://babel.hathitrust.org/cgi/pt?id=txu.059173018684396",
+  "edition": "1968"
+ },
+ "method": "word-counts",
+ "auto": true,
+ "role": "page",
+ "label": null,
+ "words": 50360,
+ "sentences": 4596,
+ "pages": 190,
+ "hours_silent": 3.4,
+ "hours_aloud": 5.6,
+ "difficulty": {
+  "fk_grade": 3.4,
+  "words_per_sentence": 11.0,
+  "median_sentence": null,
+  "long_sentence_share": null,
+  "syllables_per_word": 1.25
+ },
+ "dialogue_share": null,
+ "generated": "2026-12-10",
+ "vocabulary": {
+  "unique_words": 4238,
+  "ttr_1000": 0.385,
+  "rare_share": 0.021,
+  "distinctive": [
+   {
+    "w": "glacis",
+    "n": 12
+   },
+   {
+    "w": "doudou",
+    "n": 8
+   },
+   {
+    "w": "obeah",
+    "n": 9
+   },
+   {
+    "w": "bamboos",
+    "n": 8
+   },
+   {
+    "w": "patois",
+    "n": 9
+   },
+   {
+    "w": "veranda",
+    "n": 30
+   },
+   {
+    "w": "foolishness",
+    "n": 13
+   },
+   {
+    "w": "handkerchief",
+    "n": 15
+   },
+   {
+    "w": "machete",
+    "n": 9
+   },
+   {
+    "w": "cockroach",
+    "n": 9
+   },
+   {
+    "w": "ferns",
+    "n": 8
+   },
+   {
+    "w": "stepfather",
+    "n": 10
+   },
+   {
+    "w": "nigger",
+    "n": 10
+   },
+   {
+    "w": "frightened",
+    "n": 23
+   },
+   {
+    "w": "stared",
+    "n": 13
+   },
+   {
+    "w": "candles",
+    "n": 21
+   },
+   {
+    "w": "smiled",
+    "n": 20
+   },
+   {
+    "w": "convent",
+    "n": 8
+   },
+   {
+    "w": "coloured",
+    "n": 18
+   },
+   {
+    "w": "loudly",
+    "n": 13
+   },
+   {
+    "w": "drank",
+    "n": 18
+   },
+   {
+    "w": "laughed",
+    "n": 35
+   },
+   {
+    "w": "honeymoon",
+    "n": 9
+   },
+   {
+    "w": "scent",
+    "n": 12
+   }
+  ],
+  "words_to_know": [
+   {
+    "w": "veranda",
+    "n": 30
+   },
+   {
+    "w": "handkerchief",
+    "n": 15
+   },
+   {
+    "w": "foolishness",
+    "n": 13
+   },
+   {
+    "w": "stepfather",
+    "n": 10
+   },
+   {
+    "w": "patois",
+    "n": 9
+   },
+   {
+    "w": "machete",
+    "n": 9
+   },
+   {
+    "w": "cockroach",
+    "n": 9
+   },
+   {
+    "w": "ferns",
+    "n": 8
+   },
+   {
+    "w": "bamboos",
+    "n": 8
+   },
+   {
+    "w": "shivering",
+    "n": 6
+   },
+   {
+    "w": "shabby",
+    "n": 6
+   },
+   {
+    "w": "muttered",
+    "n": 6
+   },
+   {
+    "w": "decanter",
+    "n": 6
+   },
+   {
+    "w": "coldly",
+    "n": 6
+   },
+   {
+    "w": "plaits",
+    "n": 5
+   },
+   {
+    "w": "hammock",
+    "n": 5
+   },
+   {
+    "w": "giddy",
+    "n": 5
+   },
+   {
+    "w": "dismounted",
+    "n": 5
+   },
+   {
+    "w": "chemise",
+    "n": 5
+   },
+   {
+    "w": "unwillingly",
+    "n": 4
+   },
+   {
+    "w": "tablecloth",
+    "n": 4
+   },
+   {
+    "w": "stiffly",
+    "n": 4
+   },
+   {
+    "w": "sideboard",
+    "n": 4
+   },
+   {
+    "w": "patchwork",
+    "n": 4
+   },
+   {
+    "w": "niggers",
+    "n": 4
+   },
+   {
+    "w": "negroes",
+    "n": 4
+   },
+   {
+    "w": "muslin",
+    "n": 4
+   },
+   {
+    "w": "meddle",
+    "n": 4
+   },
+   {
+    "w": "indifferently",
+    "n": 4
+   },
+   {
+    "w": "breathed",
+    "n": 4
+   }
+  ]
+ },
+ "arc": {
+  "points": [
+   1.579,
+   1.433,
+   1.34,
+   1.18,
+   1.056,
+   0.791,
+   0.571,
+   0.342,
+   0.139,
+   -0.12,
+   -0.327,
+   -0.557,
+   -0.789,
+   -1.017,
+   -1.157,
+   -1.321,
+   -1.541,
+   -1.818,
+   -1.97,
+   -2.029,
+   -2.05,
+   -1.88,
+   -1.77,
+   -1.663,
+   -1.459,
+   -1.138,
+   -0.723,
+   -0.364,
+   -0.042,
+   0.285,
+   0.517,
+   0.923,
+   1.232,
+   1.563,
+   1.859,
+   2.063,
+   2.175,
+   2.225,
+   2.215,
+   2.186,
+   1.914,
+   1.726,
+   1.373,
+   1.001,
+   0.675,
+   0.388,
+   0.094,
+   -0.181,
+   -0.502,
+   -0.651,
+   -0.768,
+   -0.807,
+   -0.824,
+   -0.807,
+   -0.698,
+   -0.475,
+   -0.249,
+   0.064,
+   0.298,
+   0.386,
+   0.46,
+   0.413,
+   0.342,
+   0.187,
+   -0.078,
+   -0.284,
+   -0.547,
+   -0.728,
+   -0.791,
+   -0.845,
+   -0.758,
+   -0.718,
+   -0.625,
+   -0.438,
+   -0.381,
+   -0.24,
+   -0.155,
+   -0.049,
+   0.091,
+   0.201,
+   0.315,
+   0.425,
+   0.39,
+   0.403,
+   0.308,
+   0.252,
+   0.099,
+   -0.059,
+   -0.227,
+   -0.346,
+   -0.499,
+   -0.492,
+   -0.375,
+   -0.221,
+   -0.14,
+   0.03,
+   0.116,
+   0.222,
+   0.331,
+   0.51
+  ],
+  "chapter_marks": [],
+  "method": "VADER word sentiment on each page's word counts (no text), 100 equal slices, smoothed, z-scored"
+ },
+ "cast": {
+  "nodes": [
+   {
+    "id": "Christophine",
+    "mentions": 103,
+    "first_chapter": 1,
+    "by_chapter": [
+     9,
+     18,
+     6,
+     4,
+     12,
+     21,
+     7,
+     17,
+     8,
+     1
+    ]
+   },
+   {
+    "id": "Antoinette",
+    "mentions": 79,
+    "first_chapter": 1,
+    "by_chapter": [
+     3,
+     0,
+     5,
+     19,
+     5,
+     18,
+     7,
+     11,
+     9,
+     2
+    ]
+   },
+   {
+    "id": "Mason",
+    "mentions": 51,
+    "first_chapter": 2,
+    "by_chapter": [
+     0,
+     23,
+     7,
+     4,
+     10,
+     3,
+     2,
+     1,
+     1,
+     0
+    ]
+   },
+   {
+    "id": "England",
+    "mentions": 43,
+    "first_chapter": 1,
+    "by_chapter": [
+     6,
+     4,
+     2,
+     6,
+     3,
+     9,
+     0,
+     2,
+     2,
+     9
+    ]
+   },
+   {
+    "id": "Cora",
+    "mentions": 39,
+    "first_chapter": 2,
+    "by_chapter": [
+     0,
+     21,
+     10,
+     0,
+     1,
+     1,
+     3,
+     1,
+     0,
+     2
+    ]
+   },
+   {
+    "id": "Baptiste",
+    "mentions": 36,
+    "first_chapter": 4,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     4,
+     5,
+     3,
+     1,
+     13,
+     5,
+     5
+    ]
+   },
+   {
+    "id": "Jamaica",
+    "mentions": 29,
+    "first_chapter": 1,
+    "by_chapter": [
+     4,
+     0,
+     2,
+     6,
+     5,
+     1,
+     3,
+     1,
+     6,
+     1
+    ]
+   },
+   {
+    "id": "Coulibri",
+    "mentions": 25,
+    "first_chapter": 1,
+    "by_chapter": [
+     2,
+     7,
+     4,
+     1,
+     6,
+     2,
+     2,
+     0,
+     0,
+     1
+    ]
+   },
+   {
+    "id": "Pierre",
+    "mentions": 23,
+    "first_chapter": 1,
+    "by_chapter": [
+     3,
+     14,
+     2,
+     2,
+     0,
+     0,
+     1,
+     1,
+     0,
+     0
+    ]
+   },
+   {
+    "id": "Richard",
+    "mentions": 22,
+    "first_chapter": 2,
+    "by_chapter": [
+     0,
+     2,
+     1,
+     5,
+     3,
+     5,
+     0,
+     0,
+     2,
+     4
+    ]
+   },
+   {
+    "id": "Spanish",
+    "mentions": 22,
+    "first_chapter": 1,
+    "by_chapter": [
+     4,
+     2,
+     2,
+     4,
+     1,
+     0,
+     5,
+     0,
+     4,
+     0
+    ]
+   },
+   {
+    "id": "Hilda",
+    "mentions": 20,
+    "first_chapter": 4,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     2,
+     2,
+     2,
+     3,
+     7,
+     4,
+     0
+    ]
+   }
+  ],
+  "edges": [
+   {
+    "a": "Christophine",
+    "b": "Mason",
+    "w": 17
+   },
+   {
+    "a": "Christophine",
+    "b": "Cora",
+    "w": 14
+   },
+   {
+    "a": "Antoinette",
+    "b": "Christophine",
+    "w": 14
+   },
+   {
+    "a": "Christophine",
+    "b": "Coulibri",
+    "w": 12
+   },
+   {
+    "a": "Jamaica",
+    "b": "Spanish",
+    "w": 12
+   },
+   {
+    "a": "Cora",
+    "b": "Mason",
+    "w": 12
+   },
+   {
+    "a": "Christophine",
+    "b": "Pierre",
+    "w": 11
+   },
+   {
+    "a": "Cora",
+    "b": "Pierre",
+    "w": 11
+   },
+   {
+    "a": "Antoinette",
+    "b": "Jamaica",
+    "w": 10
+   },
+   {
+    "a": "Mason",
+    "b": "Pierre",
+    "w": 10
+   },
+   {
+    "a": "Jamaica",
+    "b": "Mason",
+    "w": 10
+   },
+   {
+    "a": "Baptiste",
+    "b": "Christophine",
+    "w": 9
+   },
+   {
+    "a": "Christophine",
+    "b": "England",
+    "w": 8
+   },
+   {
+    "a": "Christophine",
+    "b": "Spanish",
+    "w": 8
+   },
+   {
+    "a": "Christophine",
+    "b": "Jamaica",
+    "w": 8
+   },
+   {
+    "a": "Mason",
+    "b": "Spanish",
+    "w": 8
+   },
+   {
+    "a": "Antoinette",
+    "b": "Baptiste",
+    "w": 8
+   },
+   {
+    "a": "Antoinette",
+    "b": "England",
+    "w": 7
+   },
+   {
+    "a": "Coulibri",
+    "b": "Mason",
+    "w": 7
+   },
+   {
+    "a": "Antoinette",
+    "b": "Mason",
+    "w": 7
+   },
+   {
+    "a": "Antoinette",
+    "b": "Hilda",
+    "w": 7
+   },
+   {
+    "a": "Baptiste",
+    "b": "Hilda",
+    "w": 7
+   },
+   {
+    "a": "Mason",
+    "b": "Richard",
+    "w": 6
+   },
+   {
+    "a": "Antoinette",
+    "b": "Spanish",
+    "w": 6
+   },
+   {
+    "a": "Coulibri",
+    "b": "Spanish",
+    "w": 5
+   },
+   {
+    "a": "England",
+    "b": "Mason",
+    "w": 5
+   },
+   {
+    "a": "Cora",
+    "b": "Coulibri",
+    "w": 5
+   },
+   {
+    "a": "England",
+    "b": "Richard",
+    "w": 5
+   },
+   {
+    "a": "Antoinette",
+    "b": "Richard",
+    "w": 5
+   },
+   {
+    "a": "Jamaica",
+    "b": "Richard",
+    "w": 5
+   },
+   {
+    "a": "England",
+    "b": "Spanish",
+    "w": 4
+   },
+   {
+    "a": "Cora",
+    "b": "England",
+    "w": 4
+   },
+   {
+    "a": "Christophine",
+    "b": "Hilda",
+    "w": 4
+   },
+   {
+    "a": "Baptiste",
+    "b": "Mason",
+    "w": 4
+   },
+   {
+    "a": "Christophine",
+    "b": "Richard",
+    "w": 4
+   },
+   {
+    "a": "Coulibri",
+    "b": "England",
+    "w": 3
+   },
+   {
+    "a": "Coulibri",
+    "b": "Pierre",
+    "w": 3
+   },
+   {
+    "a": "Pierre",
+    "b": "Spanish",
+    "w": 3
+   },
+   {
+    "a": "England",
+    "b": "Pierre",
+    "w": 3
+   },
+   {
+    "a": "Antoinette",
+    "b": "Coulibri",
+    "w": 3
+   },
+   {
+    "a": "England",
+    "b": "Jamaica",
+    "w": 3
+   },
+   {
+    "a": "Baptiste",
+    "b": "Jamaica",
+    "w": 3
+   },
+   {
+    "a": "Hilda",
+    "b": "Jamaica",
+    "w": 3
+   }
+  ],
+  "slices": 10,
+  "method": "The most-named proper nouns in HathiTrust's per-page word counts (can include places). Two are linked when named on the same page 3+ times. Columns are tenths of the book."
+ }
+}

@@ -1,0 +1,671 @@
+{
+ "slug": "a-preface-to-morals",
+ "source": {
+  "name": "Project Gutenberg",
+  "id": 77019,
+  "title": "A preface to morals",
+  "url": "https://www.gutenberg.org/ebooks/77019"
+ },
+ "method": "full-text",
+ "auto": true,
+ "role": "page",
+ "label": null,
+ "words": 93814,
+ "sentences": 3765,
+ "hours_silent": 6.3,
+ "hours_aloud": 10.4,
+ "difficulty": {
+  "fk_grade": 12.5,
+  "words_per_sentence": 24.9,
+  "median_sentence": 22,
+  "long_sentence_share": 0.139,
+  "syllables_per_word": 1.55
+ },
+ "sentence_hist": [
+  0.055,
+  0.1031,
+  0.1437,
+  0.1625,
+  0.1386,
+  0.1182,
+  0.149,
+  0.0648,
+  0.0651
+ ],
+ "dialogue_share": 0.07,
+ "generated": "2026-12-10",
+ "vocabulary": {
+  "unique_words": 8605,
+  "ttr_1000": 0.42,
+  "rare_share": 0.0332,
+  "distinctive": [
+   {
+    "w": "disinterestedness",
+    "n": 17
+   },
+   {
+    "w": "moralists",
+    "n": 26
+   },
+   {
+    "w": "unregenerate",
+    "n": 11
+   },
+   {
+    "w": "moralist",
+    "n": 35
+   },
+   {
+    "w": "churchmen",
+    "n": 29
+   },
+   {
+    "w": "acquisitive",
+    "n": 12
+   },
+   {
+    "w": "satisfactions",
+    "n": 8
+   },
+   {
+    "w": "asceticism",
+    "n": 18
+   },
+   {
+    "w": "theocratic",
+    "n": 13
+   },
+   {
+    "w": "modernists",
+    "n": 9
+   },
+   {
+    "w": "naively",
+    "n": 15
+   },
+   {
+    "w": "omnipotence",
+    "n": 9
+   },
+   {
+    "w": "disinterested",
+    "n": 24
+   },
+   {
+    "w": "lusts",
+    "n": 9
+   },
+   {
+    "w": "medi",
+    "n": 20
+   },
+   {
+    "w": "unbelief",
+    "n": 9
+   },
+   {
+    "w": "toleration",
+    "n": 9
+   },
+   {
+    "w": "fundamentalists",
+    "n": 17
+   },
+   {
+    "w": "creeds",
+    "n": 9
+   },
+   {
+    "w": "renunciation",
+    "n": 9
+   },
+   {
+    "w": "commonsense",
+    "n": 9
+   },
+   {
+    "w": "humanism",
+    "n": 19
+   },
+   {
+    "w": "ascetic",
+    "n": 12
+   },
+   {
+    "w": "emancipated",
+    "n": 9
+   }
+  ],
+  "words_to_know": [
+   {
+    "w": "moralist",
+    "n": 35
+   },
+   {
+    "w": "modernity",
+    "n": 32
+   },
+   {
+    "w": "impulses",
+    "n": 32
+   },
+   {
+    "w": "churchmen",
+    "n": 29
+   },
+   {
+    "w": "disinterested",
+    "n": 24
+   },
+   {
+    "w": "insofar",
+    "n": 19
+   },
+   {
+    "w": "humanism",
+    "n": 19
+   },
+   {
+    "w": "asceticism",
+    "n": 18
+   },
+   {
+    "w": "fundamentalists",
+    "n": 17
+   },
+   {
+    "w": "reformers",
+    "n": 16
+   },
+   {
+    "w": "naively",
+    "n": 15
+   },
+   {
+    "w": "dogma",
+    "n": 15
+   },
+   {
+    "w": "theocratic",
+    "n": 13
+   },
+   {
+    "w": "sages",
+    "n": 13
+   },
+   {
+    "w": "ascetic",
+    "n": 12
+   },
+   {
+    "w": "acquisitive",
+    "n": 12
+   },
+   {
+    "w": "sects",
+    "n": 11
+   },
+   {
+    "w": "governs",
+    "n": 11
+   },
+   {
+    "w": "orthodoxy",
+    "n": 10
+   },
+   {
+    "w": "loyalties",
+    "n": 10
+   },
+   {
+    "w": "contraception",
+    "n": 10
+   },
+   {
+    "w": "allegory",
+    "n": 10
+   },
+   {
+    "w": "unbelief",
+    "n": 9
+   },
+   {
+    "w": "toleration",
+    "n": 9
+   },
+   {
+    "w": "renunciation",
+    "n": 9
+   },
+   {
+    "w": "philosophies",
+    "n": 9
+   },
+   {
+    "w": "omnipotence",
+    "n": 9
+   },
+   {
+    "w": "modernists",
+    "n": 9
+   },
+   {
+    "w": "lusts",
+    "n": 9
+   },
+   {
+    "w": "incomprehensible",
+    "n": 9
+   }
+  ]
+ },
+ "chapters": [
+  {
+   "n": 1,
+   "label": "CHAPTER I",
+   "title": "THE PROBLEM OF UNBELIEF",
+   "words": 5024,
+   "aloud_min": 33,
+   "silent_min": 20
+  },
+  {
+   "n": 2,
+   "label": "CHAPTER II",
+   "title": "[p021]",
+   "words": 4432,
+   "aloud_min": 30,
+   "silent_min": 18
+  },
+  {
+   "n": 3,
+   "label": "CHAPTER III",
+   "title": "[p037]",
+   "words": 3871,
+   "aloud_min": 26,
+   "silent_min": 15
+  },
+  {
+   "n": 4,
+   "label": "CHAPTER IV",
+   "title": "[p051]",
+   "words": 4602,
+   "aloud_min": 31,
+   "silent_min": 18
+  },
+  {
+   "n": 5,
+   "label": "CHAPTER V",
+   "title": "[p068]",
+   "words": 4291,
+   "aloud_min": 29,
+   "silent_min": 17
+  },
+  {
+   "n": 6,
+   "label": "CHAPTER VI",
+   "title": "[p084]",
+   "words": 7996,
+   "aloud_min": 53,
+   "silent_min": 32
+  },
+  {
+   "n": 7,
+   "label": "CHAPTER VII",
+   "title": "[p112]",
+   "words": 8291,
+   "aloud_min": 55,
+   "silent_min": 33
+  },
+  {
+   "n": 8,
+   "label": "CHAPTER VIII",
+   "title": "[p145]",
+   "words": 2099,
+   "aloud_min": 14,
+   "silent_min": 8
+  },
+  {
+   "n": 9,
+   "label": "CHAPTER IX",
+   "title": "[p152]",
+   "words": 12148,
+   "aloud_min": 81,
+   "silent_min": 49
+  },
+  {
+   "n": 10,
+   "label": "CHAPTER X",
+   "title": "[p194]",
+   "words": 4702,
+   "aloud_min": 31,
+   "silent_min": 19
+  },
+  {
+   "n": 11,
+   "label": "CHAPTER XI",
+   "title": "[p213]",
+   "words": 5456,
+   "aloud_min": 36,
+   "silent_min": 22
+  },
+  {
+   "n": 12,
+   "label": "CHAPTER XII",
+   "title": "[p232]",
+   "words": 7512,
+   "aloud_min": 50,
+   "silent_min": 30
+  },
+  {
+   "n": 13,
+   "label": "CHAPTER XIII",
+   "title": "[p260]",
+   "words": 6825,
+   "aloud_min": 46,
+   "silent_min": 27
+  },
+  {
+   "n": 14,
+   "label": "CHAPTER XIV",
+   "title": "[p284]",
+   "words": 8323,
+   "aloud_min": 55,
+   "silent_min": 33
+  },
+  {
+   "n": 15,
+   "label": "CHAPTER XV",
+   "title": "[p314]",
+   "words": 8242,
+   "aloud_min": 55,
+   "silent_min": 33
+  }
+ ],
+ "first_line": "Among those who no longer believe in the religion of their fathers, some are proudly defiant, and many are indifferent.",
+ "arc": {
+  "points": [
+   -1.687,
+   -1.486,
+   -1.372,
+   -1.318,
+   -1.18,
+   -0.757,
+   -0.386,
+   -0.076,
+   0.196,
+   0.441,
+   0.539,
+   0.774,
+   1.198,
+   1.46,
+   1.586,
+   1.515,
+   1.451,
+   1.333,
+   1.21,
+   1.263,
+   1.095,
+   0.702,
+   0.298,
+   -0.081,
+   -0.257,
+   -0.372,
+   -0.331,
+   -0.275,
+   -0.175,
+   0.03,
+   0.252,
+   0.658,
+   1.046,
+   1.405,
+   1.543,
+   1.582,
+   1.564,
+   1.304,
+   1.138,
+   1.031,
+   0.77,
+   0.576,
+   0.334,
+   0.289,
+   0.238,
+   0.166,
+   0.096,
+   -0.24,
+   -0.398,
+   -0.451,
+   -0.54,
+   -0.639,
+   -0.849,
+   -1.141,
+   -1.409,
+   -1.459,
+   -1.221,
+   -1.319,
+   -1.523,
+   -1.74,
+   -1.838,
+   -1.712,
+   -1.422,
+   -0.961,
+   -0.665,
+   -0.586,
+   -0.352,
+   0.059,
+   0.472,
+   0.691,
+   0.704,
+   0.574,
+   0.303,
+   0.218,
+   0.288,
+   0.248,
+   -0.097,
+   -0.285,
+   -0.386,
+   -0.38,
+   -0.167,
+   0.156,
+   0.443,
+   0.597,
+   0.822,
+   1.237,
+   1.309,
+   1.457,
+   1.456,
+   1.153,
+   0.681,
+   0.076,
+   -0.399,
+   -0.775,
+   -1.14,
+   -1.29,
+   -1.555,
+   -1.774,
+   -1.818,
+   -1.744
+  ],
+  "chapter_marks": [
+   0.0,
+   5.36,
+   10.08,
+   14.21,
+   19.11,
+   23.69,
+   32.21,
+   41.05,
+   43.28,
+   56.23,
+   61.24,
+   67.06,
+   75.07,
+   82.34,
+   91.21
+  ],
+  "method": "VADER sentence sentiment, 100 equal slices, smoothed, z-scored"
+ },
+ "cast": {
+  "nodes": [
+   {
+    "id": "James",
+    "mentions": 27,
+    "first_chapter": 1,
+    "by_chapter": [
+     2,
+     8,
+     0,
+     0,
+     1,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     2,
+     0,
+     2,
+     12
+    ]
+   },
+   {
+    "id": "Luther",
+    "mentions": 24,
+    "first_chapter": 1,
+    "by_chapter": [
+     7,
+     0,
+     3,
+     5,
+     6,
+     0,
+     0,
+     0,
+     0,
+     1,
+     0,
+     0,
+     0,
+     0,
+     2
+    ]
+   },
+   {
+    "id": "Pope",
+    "mentions": 24,
+    "first_chapter": 1,
+    "by_chapter": [
+     2,
+     0,
+     0,
+     1,
+     11,
+     2,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     2,
+     0,
+     6
+    ]
+   },
+   {
+    "id": "Roman",
+    "mentions": 20,
+    "first_chapter": 1,
+    "by_chapter": [
+     1,
+     2,
+     0,
+     0,
+     4,
+     1,
+     0,
+     0,
+     0,
+     2,
+     0,
+     4,
+     0,
+     1,
+     5
+    ]
+   },
+   {
+    "id": "John",
+    "mentions": 20,
+    "first_chapter": 3,
+    "by_chapter": [
+     0,
+     0,
+     2,
+     1,
+     1,
+     3,
+     0,
+     1,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     12
+    ]
+   },
+   {
+    "id": "Vol",
+    "mentions": 15,
+    "first_chapter": 15,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     15
+    ]
+   }
+  ],
+  "edges": [
+   {
+    "a": "Luther",
+    "b": "Pope",
+    "w": 4
+   },
+   {
+    "a": "Luther",
+    "b": "Roman",
+    "w": 3
+   },
+   {
+    "a": "Pope",
+    "b": "Roman",
+    "w": 2
+   },
+   {
+    "a": "John",
+    "b": "Roman",
+    "w": 2
+   },
+   {
+    "a": "James",
+    "b": "Vol",
+    "w": 2
+   }
+  ],
+  "method": "Name mentions; two characters are linked when named in the same paragraph (2+ times). Names found automatically: the most-named capitalised words, which can include places."
+ }
+}

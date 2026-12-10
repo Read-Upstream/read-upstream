@@ -1,0 +1,896 @@
+{
+ "slug": "the-lord-of-the-rings",
+ "source": {
+  "name": "HathiTrust",
+  "id": "pst.000045256417",
+  "title": "The lord of the rings /",
+  "url": "https://babel.hathitrust.org/cgi/pt?id=pst.000045256417",
+  "edition": "2001"
+ },
+ "method": "word-counts",
+ "auto": true,
+ "role": "page",
+ "label": null,
+ "words": 536433,
+ "sentences": 38815,
+ "pages": 1171,
+ "hours_silent": 35.8,
+ "hours_aloud": 59.6,
+ "difficulty": {
+  "fk_grade": 4.7,
+  "words_per_sentence": 13.8,
+  "median_sentence": null,
+  "long_sentence_share": null,
+  "syllables_per_word": 1.27
+ },
+ "dialogue_share": null,
+ "generated": "2026-12-10",
+ "vocabulary": {
+  "unique_words": 14430,
+  "ttr_1000": 0.402,
+  "rare_share": 0.0503,
+  "distinctive": [
+   {
+    "w": "coomb",
+    "n": 27
+   },
+   {
+    "w": "hoom",
+    "n": 30
+   },
+   {
+    "w": "galad",
+    "n": 30
+   },
+   {
+    "w": "hobbits",
+    "n": 623
+   },
+   {
+    "w": "lembas",
+    "n": 23
+   },
+   {
+    "w": "flet",
+    "n": 14
+   },
+   {
+    "w": "unlooked",
+    "n": 16
+   },
+   {
+    "w": "westering",
+    "n": 11
+   },
+   {
+    "w": "wains",
+    "n": 13
+   },
+   {
+    "w": "turves",
+    "n": 8
+   },
+   {
+    "w": "glinted",
+    "n": 22
+   },
+   {
+    "w": "passim",
+    "n": 38
+   },
+   {
+    "w": "hauberk",
+    "n": 8
+   },
+   {
+    "w": "gleamed",
+    "n": 42
+   },
+   {
+    "w": "glimmered",
+    "n": 12
+   },
+   {
+    "w": "elven",
+    "n": 151
+   },
+   {
+    "w": "uruks",
+    "n": 8
+   },
+   {
+    "w": "carven",
+    "n": 18
+   },
+   {
+    "w": "phial",
+    "n": 23
+   },
+   {
+    "w": "mithril",
+    "n": 26
+   },
+   {
+    "w": "battlement",
+    "n": 15
+   },
+   {
+    "w": "devilry",
+    "n": 12
+   },
+   {
+    "w": "hewed",
+    "n": 18
+   },
+   {
+    "w": "ruffians",
+    "n": 48
+   }
+  ],
+  "words_to_know": [
+   {
+    "w": "hobbits",
+    "n": 623
+   },
+   {
+    "w": "elven",
+    "n": 151
+   },
+   {
+    "w": "sprang",
+    "n": 136
+   },
+   {
+    "w": "eastward",
+    "n": 103
+   },
+   {
+    "w": "dwelt",
+    "n": 92
+   },
+   {
+    "w": "stair",
+    "n": 83
+   },
+   {
+    "w": "tidings",
+    "n": 77
+   },
+   {
+    "w": "shone",
+    "n": 72
+   },
+   {
+    "w": "errand",
+    "n": 71
+   },
+   {
+    "w": "muttered",
+    "n": 66
+   },
+   {
+    "w": "crept",
+    "n": 64
+   },
+   {
+    "w": "leaped",
+    "n": 63
+   },
+   {
+    "w": "sighed",
+    "n": 59
+   },
+   {
+    "w": "gazed",
+    "n": 59
+   },
+   {
+    "w": "reckoning",
+    "n": 56
+   },
+   {
+    "w": "northward",
+    "n": 55
+   },
+   {
+    "w": "weariness",
+    "n": 50
+   },
+   {
+    "w": "horsemen",
+    "n": 50
+   },
+   {
+    "w": "southwards",
+    "n": 49
+   },
+   {
+    "w": "ponies",
+    "n": 49
+   },
+   {
+    "w": "ruffians",
+    "n": 48
+   },
+   {
+    "w": "gleam",
+    "n": 47
+   },
+   {
+    "w": "southward",
+    "n": 46
+   },
+   {
+    "w": "crawled",
+    "n": 46
+   },
+   {
+    "w": "hither",
+    "n": 44
+   },
+   {
+    "w": "loomed",
+    "n": 43
+   },
+   {
+    "w": "perilous",
+    "n": 42
+   },
+   {
+    "w": "mists",
+    "n": 42
+   },
+   {
+    "w": "gleamed",
+    "n": 42
+   },
+   {
+    "w": "stooped",
+    "n": 39
+   }
+  ]
+ },
+ "arc": {
+  "points": [
+   1.726,
+   1.771,
+   1.801,
+   1.819,
+   1.813,
+   1.808,
+   1.894,
+   1.951,
+   1.954,
+   1.944,
+   1.831,
+   1.718,
+   1.607,
+   1.464,
+   1.249,
+   0.984,
+   0.757,
+   0.54,
+   0.363,
+   0.252,
+   0.062,
+   -0.156,
+   -0.268,
+   -0.33,
+   -0.337,
+   -0.376,
+   -0.364,
+   -0.366,
+   -0.373,
+   -0.242,
+   -0.121,
+   -0.058,
+   0.027,
+   0.073,
+   0.159,
+   0.206,
+   0.304,
+   0.419,
+   0.447,
+   0.527,
+   0.62,
+   0.659,
+   0.651,
+   0.595,
+   0.569,
+   0.46,
+   0.286,
+   0.16,
+   0.037,
+   -0.145,
+   -0.303,
+   -0.409,
+   -0.51,
+   -0.601,
+   -0.662,
+   -0.695,
+   -0.73,
+   -0.74,
+   -0.654,
+   -0.59,
+   -0.567,
+   -0.475,
+   -0.442,
+   -0.433,
+   -0.387,
+   -0.413,
+   -0.542,
+   -0.731,
+   -0.912,
+   -1.084,
+   -1.356,
+   -1.595,
+   -1.783,
+   -2.015,
+   -2.139,
+   -2.162,
+   -2.123,
+   -2.006,
+   -1.809,
+   -1.518,
+   -1.227,
+   -0.867,
+   -0.437,
+   -0.089,
+   0.23,
+   0.44,
+   0.526,
+   0.483,
+   0.414,
+   0.43,
+   0.296,
+   0.11,
+   -0.027,
+   -0.215,
+   -0.325,
+   -0.356,
+   -0.321,
+   -0.292,
+   -0.375,
+   -0.384
+  ],
+  "chapter_marks": [],
+  "method": "VADER word sentiment on each page's word counts (no text), 100 equal slices, smoothed, z-scored"
+ },
+ "cast": {
+  "nodes": [
+   {
+    "id": "Frodo",
+    "mentions": 2042,
+    "first_chapter": 1,
+    "by_chapter": [
+     354,
+     330,
+     227,
+     211,
+     3,
+     313,
+     169,
+     111,
+     272,
+     52
+    ]
+   },
+   {
+    "id": "Sam",
+    "mentions": 1300,
+    "first_chapter": 1,
+    "by_chapter": [
+     112,
+     111,
+     89,
+     104,
+     4,
+     253,
+     157,
+     151,
+     307,
+     12
+    ]
+   },
+   {
+    "id": "Gandalf",
+    "mentions": 1195,
+    "first_chapter": 1,
+    "by_chapter": [
+     140,
+     72,
+     231,
+     42,
+     221,
+     107,
+     86,
+     135,
+     88,
+     73
+    ]
+   },
+   {
+    "id": "Aragorn",
+    "mentions": 813,
+    "first_chapter": 1,
+    "by_chapter": [
+     2,
+     8,
+     115,
+     200,
+     141,
+     30,
+     80,
+     95,
+     52,
+     90
+    ]
+   },
+   {
+    "id": "Pippin",
+    "mentions": 692,
+    "first_chapter": 1,
+    "by_chapter": [
+     83,
+     71,
+     40,
+     84,
+     71,
+     54,
+     132,
+     98,
+     52,
+     7
+    ]
+   },
+   {
+    "id": "Gondor",
+    "mentions": 468,
+    "first_chapter": 1,
+    "by_chapter": [
+     11,
+     0,
+     26,
+     22,
+     12,
+     42,
+     56,
+     65,
+     40,
+     194
+    ]
+   },
+   {
+    "id": "Shire",
+    "mentions": 422,
+    "first_chapter": 1,
+    "by_chapter": [
+     129,
+     53,
+     33,
+     12,
+     6,
+     9,
+     19,
+     7,
+     58,
+     96
+    ]
+   },
+   {
+    "id": "Gimli",
+    "mentions": 404,
+    "first_chapter": 3,
+    "by_chapter": [
+     0,
+     0,
+     78,
+     114,
+     111,
+     10,
+     39,
+     20,
+     19,
+     13
+    ]
+   },
+   {
+    "id": "Bilbo",
+    "mentions": 389,
+    "first_chapter": 1,
+    "by_chapter": [
+     213,
+     22,
+     85,
+     8,
+     0,
+     3,
+     3,
+     2,
+     32,
+     21
+    ]
+   },
+   {
+    "id": "Legolas",
+    "mentions": 350,
+    "first_chapter": 3,
+    "by_chapter": [
+     0,
+     0,
+     58,
+     101,
+     108,
+     6,
+     33,
+     25,
+     9,
+     10
+    ]
+   },
+   {
+    "id": "Faramir",
+    "mentions": 318,
+    "first_chapter": 1,
+    "by_chapter": [
+     1,
+     0,
+     0,
+     0,
+     0,
+     114,
+     28,
+     106,
+     48,
+     21
+    ]
+   },
+   {
+    "id": "Saruman",
+    "mentions": 315,
+    "first_chapter": 1,
+    "by_chapter": [
+     6,
+     0,
+     46,
+     21,
+     104,
+     63,
+     3,
+     4,
+     35,
+     33
+    ]
+   }
+  ],
+  "edges": [
+   {
+    "a": "Frodo",
+    "b": "Sam",
+    "w": 358
+   },
+   {
+    "a": "Frodo",
+    "b": "Gandalf",
+    "w": 213
+   },
+   {
+    "a": "Aragorn",
+    "b": "Gandalf",
+    "w": 163
+   },
+   {
+    "a": "Frodo",
+    "b": "Shire",
+    "w": 156
+   },
+   {
+    "a": "Gandalf",
+    "b": "Pippin",
+    "w": 151
+   },
+   {
+    "a": "Frodo",
+    "b": "Pippin",
+    "w": 147
+   },
+   {
+    "a": "Aragorn",
+    "b": "Gimli",
+    "w": 138
+   },
+   {
+    "a": "Gimli",
+    "b": "Legolas",
+    "w": 136
+   },
+   {
+    "a": "Aragorn",
+    "b": "Legolas",
+    "w": 134
+   },
+   {
+    "a": "Bilbo",
+    "b": "Frodo",
+    "w": 127
+   },
+   {
+    "a": "Pippin",
+    "b": "Sam",
+    "w": 118
+   },
+   {
+    "a": "Gandalf",
+    "b": "Sam",
+    "w": 117
+   },
+   {
+    "a": "Aragorn",
+    "b": "Frodo",
+    "w": 113
+   },
+   {
+    "a": "Gandalf",
+    "b": "Shire",
+    "w": 103
+   },
+   {
+    "a": "Gandalf",
+    "b": "Gimli",
+    "w": 98
+   },
+   {
+    "a": "Sam",
+    "b": "Shire",
+    "w": 97
+   },
+   {
+    "a": "Gandalf",
+    "b": "Saruman",
+    "w": 97
+   },
+   {
+    "a": "Gandalf",
+    "b": "Gondor",
+    "w": 94
+   },
+   {
+    "a": "Aragorn",
+    "b": "Gondor",
+    "w": 93
+   },
+   {
+    "a": "Bilbo",
+    "b": "Gandalf",
+    "w": 85
+   },
+   {
+    "a": "Gandalf",
+    "b": "Legolas",
+    "w": 84
+   },
+   {
+    "a": "Bilbo",
+    "b": "Shire",
+    "w": 77
+   },
+   {
+    "a": "Aragorn",
+    "b": "Pippin",
+    "w": 77
+   },
+   {
+    "a": "Aragorn",
+    "b": "Sam",
+    "w": 70
+   },
+   {
+    "a": "Bilbo",
+    "b": "Sam",
+    "w": 68
+   },
+   {
+    "a": "Pippin",
+    "b": "Shire",
+    "w": 68
+   },
+   {
+    "a": "Frodo",
+    "b": "Gimli",
+    "w": 66
+   },
+   {
+    "a": "Aragorn",
+    "b": "Saruman",
+    "w": 61
+   },
+   {
+    "a": "Frodo",
+    "b": "Gondor",
+    "w": 60
+   },
+   {
+    "a": "Faramir",
+    "b": "Gondor",
+    "w": 56
+   },
+   {
+    "a": "Frodo",
+    "b": "Legolas",
+    "w": 55
+   },
+   {
+    "a": "Faramir",
+    "b": "Frodo",
+    "w": 54
+   },
+   {
+    "a": "Gimli",
+    "b": "Pippin",
+    "w": 54
+   },
+   {
+    "a": "Faramir",
+    "b": "Gandalf",
+    "w": 54
+   },
+   {
+    "a": "Legolas",
+    "b": "Pippin",
+    "w": 47
+   },
+   {
+    "a": "Gondor",
+    "b": "Pippin",
+    "w": 47
+   },
+   {
+    "a": "Aragorn",
+    "b": "Shire",
+    "w": 44
+   },
+   {
+    "a": "Gimli",
+    "b": "Sam",
+    "w": 44
+   },
+   {
+    "a": "Pippin",
+    "b": "Saruman",
+    "w": 44
+   },
+   {
+    "a": "Gondor",
+    "b": "Shire",
+    "w": 41
+   },
+   {
+    "a": "Bilbo",
+    "b": "Pippin",
+    "w": 38
+   },
+   {
+    "a": "Legolas",
+    "b": "Sam",
+    "w": 38
+   },
+   {
+    "a": "Gondor",
+    "b": "Legolas",
+    "w": 36
+   },
+   {
+    "a": "Gondor",
+    "b": "Saruman",
+    "w": 33
+   },
+   {
+    "a": "Gimli",
+    "b": "Gondor",
+    "w": 33
+   },
+   {
+    "a": "Gondor",
+    "b": "Sam",
+    "w": 33
+   },
+   {
+    "a": "Faramir",
+    "b": "Sam",
+    "w": 33
+   },
+   {
+    "a": "Aragorn",
+    "b": "Faramir",
+    "w": 32
+   },
+   {
+    "a": "Gimli",
+    "b": "Saruman",
+    "w": 32
+   },
+   {
+    "a": "Legolas",
+    "b": "Saruman",
+    "w": 31
+   },
+   {
+    "a": "Faramir",
+    "b": "Pippin",
+    "w": 29
+   },
+   {
+    "a": "Aragorn",
+    "b": "Bilbo",
+    "w": 27
+   },
+   {
+    "a": "Saruman",
+    "b": "Shire",
+    "w": 24
+   },
+   {
+    "a": "Frodo",
+    "b": "Saruman",
+    "w": 23
+   },
+   {
+    "a": "Bilbo",
+    "b": "Gondor",
+    "w": 19
+   },
+   {
+    "a": "Bilbo",
+    "b": "Gimli",
+    "w": 16
+   },
+   {
+    "a": "Legolas",
+    "b": "Shire",
+    "w": 14
+   },
+   {
+    "a": "Gimli",
+    "b": "Shire",
+    "w": 14
+   },
+   {
+    "a": "Faramir",
+    "b": "Shire",
+    "w": 12
+   },
+   {
+    "a": "Bilbo",
+    "b": "Saruman",
+    "w": 10
+   },
+   {
+    "a": "Sam",
+    "b": "Saruman",
+    "w": 10
+   },
+   {
+    "a": "Bilbo",
+    "b": "Legolas",
+    "w": 10
+   },
+   {
+    "a": "Bilbo",
+    "b": "Faramir",
+    "w": 9
+   },
+   {
+    "a": "Faramir",
+    "b": "Gimli",
+    "w": 4
+   },
+   {
+    "a": "Faramir",
+    "b": "Saruman",
+    "w": 4
+   }
+  ],
+  "slices": 10,
+  "method": "The most-named proper nouns in HathiTrust's per-page word counts (can include places). Two are linked when named on the same page 3+ times. Columns are tenths of the book."
+ }
+}

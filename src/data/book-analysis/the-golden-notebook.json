@@ -1,0 +1,751 @@
+{
+ "slug": "the-golden-notebook",
+ "source": {
+  "name": "HathiTrust",
+  "id": "osu.32435004094967",
+  "title": "The golden notebook",
+  "url": "https://babel.hathitrust.org/cgi/pt?id=osu.32435004094967",
+  "edition": "1972"
+ },
+ "method": "word-counts",
+ "auto": true,
+ "role": "page",
+ "label": null,
+ "words": 253472,
+ "sentences": 17709,
+ "pages": 560,
+ "hours_silent": 16.9,
+ "hours_aloud": 28.2,
+ "difficulty": {
+  "fk_grade": 5.9,
+  "words_per_sentence": 14.3,
+  "median_sentence": null,
+  "long_sentence_share": null,
+  "syllables_per_word": 1.35
+ },
+ "dialogue_share": null,
+ "generated": "2026-12-10",
+ "vocabulary": {
+  "unique_words": 11509,
+  "ttr_1000": 0.392,
+  "rare_share": 0.0195,
+  "distinctive": [
+   {
+    "w": "kopjes",
+    "n": 8
+   },
+   {
+    "w": "sullenness",
+    "n": 8
+   },
+   {
+    "w": "kopje",
+    "n": 10
+   },
+   {
+    "w": "ironical",
+    "n": 25
+   },
+   {
+    "w": "drily",
+    "n": 18
+   },
+   {
+    "w": "humoured",
+    "n": 20
+   },
+   {
+    "w": "projectionist",
+    "n": 19
+   },
+   {
+    "w": "enquired",
+    "n": 23
+   },
+   {
+    "w": "rueful",
+    "n": 10
+   },
+   {
+    "w": "grimaced",
+    "n": 9
+   },
+   {
+    "w": "frowning",
+    "n": 26
+   },
+   {
+    "w": "verandah",
+    "n": 21
+   },
+   {
+    "w": "sullen",
+    "n": 22
+   },
+   {
+    "w": "telephoned",
+    "n": 34
+   },
+   {
+    "w": "furtive",
+    "n": 12
+   },
+   {
+    "w": "grimace",
+    "n": 13
+   },
+   {
+    "w": "notebooks",
+    "n": 54
+   },
+   {
+    "w": "naivety",
+    "n": 12
+   },
+   {
+    "w": "trestle",
+    "n": 12
+   },
+   {
+    "w": "shrill",
+    "n": 20
+   },
+   {
+    "w": "frightens",
+    "n": 10
+   },
+   {
+    "w": "sardonic",
+    "n": 9
+   },
+   {
+    "w": "listless",
+    "n": 8
+   },
+   {
+    "w": "tactful",
+    "n": 9
+   }
+  ],
+  "words_to_know": [
+   {
+    "w": "notebooks",
+    "n": 54
+   },
+   {
+    "w": "telephoned",
+    "n": 34
+   },
+   {
+    "w": "frowning",
+    "n": 26
+   },
+   {
+    "w": "ironical",
+    "n": 25
+   },
+   {
+    "w": "enquired",
+    "n": 23
+   },
+   {
+    "w": "sullen",
+    "n": 22
+   },
+   {
+    "w": "shrewd",
+    "n": 22
+   },
+   {
+    "w": "verandah",
+    "n": 21
+   },
+   {
+    "w": "glances",
+    "n": 21
+   },
+   {
+    "w": "shrill",
+    "n": 20
+   },
+   {
+    "w": "humoured",
+    "n": 20
+   },
+   {
+    "w": "grinning",
+    "n": 20
+   },
+   {
+    "w": "projectionist",
+    "n": 19
+   },
+   {
+    "w": "hesitated",
+    "n": 19
+   },
+   {
+    "w": "instinctively",
+    "n": 18
+   },
+   {
+    "w": "spiteful",
+    "n": 17
+   },
+   {
+    "w": "glistening",
+    "n": 17
+   },
+   {
+    "w": "exclaimed",
+    "n": 15
+   },
+   {
+    "w": "cuttings",
+    "n": 15
+   },
+   {
+    "w": "whimsical",
+    "n": 14
+   },
+   {
+    "w": "resented",
+    "n": 14
+   },
+   {
+    "w": "frowned",
+    "n": 14
+   },
+   {
+    "w": "clenched",
+    "n": 14
+   },
+   {
+    "w": "neurotic",
+    "n": 13
+   },
+   {
+    "w": "grimace",
+    "n": 13
+   },
+   {
+    "w": "glittering",
+    "n": 13
+   },
+   {
+    "w": "glanced",
+    "n": 13
+   },
+   {
+    "w": "frown",
+    "n": 13
+   },
+   {
+    "w": "trestle",
+    "n": 12
+   },
+   {
+    "w": "trembling",
+    "n": 12
+   }
+  ]
+ },
+ "arc": {
+  "points": [
+   0.423,
+   0.36,
+   0.319,
+   0.251,
+   0.247,
+   0.182,
+   0.228,
+   0.321,
+   0.409,
+   0.524,
+   0.634,
+   0.7,
+   0.791,
+   0.741,
+   0.654,
+   0.439,
+   0.111,
+   -0.15,
+   -0.399,
+   -0.636,
+   -0.806,
+   -0.931,
+   -0.852,
+   -0.702,
+   -0.467,
+   -0.107,
+   0.149,
+   0.437,
+   0.706,
+   0.894,
+   1.04,
+   1.006,
+   0.948,
+   0.867,
+   0.706,
+   0.646,
+   0.513,
+   0.455,
+   0.557,
+   0.668,
+   0.943,
+   1.22,
+   1.479,
+   1.718,
+   1.878,
+   2.074,
+   2.166,
+   2.061,
+   1.889,
+   1.551,
+   1.147,
+   0.786,
+   0.471,
+   0.159,
+   -0.212,
+   -0.559,
+   -0.763,
+   -0.843,
+   -0.885,
+   -0.83,
+   -0.789,
+   -0.735,
+   -0.579,
+   -0.359,
+   -0.144,
+   0.034,
+   0.107,
+   0.277,
+   0.352,
+   0.353,
+   0.32,
+   0.215,
+   0.126,
+   0.12,
+   0.078,
+   0.095,
+   0.004,
+   -0.0,
+   0.066,
+   0.136,
+   0.118,
+   -0.003,
+   -0.263,
+   -0.472,
+   -0.72,
+   -0.972,
+   -1.28,
+   -1.641,
+   -1.981,
+   -2.207,
+   -2.275,
+   -2.175,
+   -2.151,
+   -2.068,
+   -1.902,
+   -1.726,
+   -1.579,
+   -1.406,
+   -1.21,
+   -1.089
+  ],
+  "chapter_marks": [],
+  "method": "VADER word sentiment on each page's word counts (no text), 100 equal slices, smoothed, z-scored"
+ },
+ "cast": {
+  "nodes": [
+   {
+    "id": "Anna",
+    "mentions": 1016,
+    "first_chapter": 1,
+    "by_chapter": [
+     223,
+     23,
+     16,
+     73,
+     78,
+     173,
+     90,
+     146,
+     45,
+     149
+    ]
+   },
+   {
+    "id": "Paul",
+    "mentions": 478,
+    "first_chapter": 1,
+    "by_chapter": [
+     2,
+     145,
+     68,
+     91,
+     28,
+     0,
+     129,
+     1,
+     0,
+     14
+    ]
+   },
+   {
+    "id": "Molly",
+    "mentions": 459,
+    "first_chapter": 1,
+    "by_chapter": [
+     239,
+     0,
+     14,
+     32,
+     13,
+     76,
+     6,
+     41,
+     15,
+     23
+    ]
+   },
+   {
+    "id": "Ella",
+    "mentions": 427,
+    "first_chapter": 3,
+    "by_chapter": [
+     0,
+     0,
+     93,
+     126,
+     97,
+     0,
+     95,
+     3,
+     0,
+     13
+    ]
+   },
+   {
+    "id": "Tommy",
+    "mentions": 315,
+    "first_chapter": 1,
+    "by_chapter": [
+     72,
+     0,
+     0,
+     62,
+     14,
+     81,
+     25,
+     41,
+     6,
+     14
+    ]
+   },
+   {
+    "id": "Richard",
+    "mentions": 275,
+    "first_chapter": 1,
+    "by_chapter": [
+     134,
+     0,
+     0,
+     14,
+     14,
+     68,
+     4,
+     31,
+     0,
+     10
+    ]
+   },
+   {
+    "id": "Marion",
+    "mentions": 250,
+    "first_chapter": 1,
+    "by_chapter": [
+     38,
+     0,
+     0,
+     9,
+     37,
+     60,
+     30,
+     71,
+     0,
+     5
+    ]
+   },
+   {
+    "id": "Willi",
+    "mentions": 244,
+    "first_chapter": 1,
+    "by_chapter": [
+     11,
+     161,
+     23,
+     2,
+     0,
+     0,
+     43,
+     0,
+     2,
+     2
+    ]
+   },
+   {
+    "id": "Janet",
+    "mentions": 203,
+    "first_chapter": 1,
+    "by_chapter": [
+     3,
+     0,
+     0,
+     34,
+     11,
+     76,
+     13,
+     19,
+     30,
+     17
+    ]
+   },
+   {
+    "id": "George",
+    "mentions": 185,
+    "first_chapter": 1,
+    "by_chapter": [
+     1,
+     120,
+     53,
+     1,
+     7,
+     0,
+     1,
+     0,
+     0,
+     2
+    ]
+   },
+   {
+    "id": "Jimmy",
+    "mentions": 151,
+    "first_chapter": 1,
+    "by_chapter": [
+     1,
+     49,
+     26,
+     0,
+     0,
+     0,
+     63,
+     11,
+     0,
+     1
+    ]
+   },
+   {
+    "id": "Julia",
+    "mentions": 142,
+    "first_chapter": 3,
+    "by_chapter": [
+     0,
+     0,
+     57,
+     28,
+     12,
+     0,
+     42,
+     1,
+     0,
+     2
+    ]
+   }
+  ],
+  "edges": [
+   {
+    "a": "Anna",
+    "b": "Molly",
+    "w": 107
+   },
+   {
+    "a": "Anna",
+    "b": "Tommy",
+    "w": 89
+   },
+   {
+    "a": "Anna",
+    "b": "Richard",
+    "w": 69
+   },
+   {
+    "a": "Molly",
+    "b": "Tommy",
+    "w": 66
+   },
+   {
+    "a": "Anna",
+    "b": "Janet",
+    "w": 62
+   },
+   {
+    "a": "Paul",
+    "b": "Willi",
+    "w": 61
+   },
+   {
+    "a": "Molly",
+    "b": "Richard",
+    "w": 57
+   },
+   {
+    "a": "Ella",
+    "b": "Paul",
+    "w": 56
+   },
+   {
+    "a": "Anna",
+    "b": "Marion",
+    "w": 55
+   },
+   {
+    "a": "Richard",
+    "b": "Tommy",
+    "w": 53
+   },
+   {
+    "a": "Jimmy",
+    "b": "Paul",
+    "w": 45
+   },
+   {
+    "a": "Marion",
+    "b": "Tommy",
+    "w": 44
+   },
+   {
+    "a": "Marion",
+    "b": "Richard",
+    "w": 42
+   },
+   {
+    "a": "Ella",
+    "b": "Julia",
+    "w": 41
+   },
+   {
+    "a": "Marion",
+    "b": "Molly",
+    "w": 38
+   },
+   {
+    "a": "Jimmy",
+    "b": "Willi",
+    "w": 37
+   },
+   {
+    "a": "Janet",
+    "b": "Molly",
+    "w": 36
+   },
+   {
+    "a": "Janet",
+    "b": "Tommy",
+    "w": 33
+   },
+   {
+    "a": "George",
+    "b": "Paul",
+    "w": 31
+   },
+   {
+    "a": "George",
+    "b": "Willi",
+    "w": 31
+   },
+   {
+    "a": "Anna",
+    "b": "Paul",
+    "w": 27
+   },
+   {
+    "a": "Julia",
+    "b": "Paul",
+    "w": 27
+   },
+   {
+    "a": "George",
+    "b": "Jimmy",
+    "w": 18
+   },
+   {
+    "a": "Janet",
+    "b": "Richard",
+    "w": 18
+   },
+   {
+    "a": "Anna",
+    "b": "Willi",
+    "w": 15
+   },
+   {
+    "a": "Janet",
+    "b": "Marion",
+    "w": 15
+   },
+   {
+    "a": "Anna",
+    "b": "George",
+    "w": 13
+   },
+   {
+    "a": "Anna",
+    "b": "Jimmy",
+    "w": 13
+   },
+   {
+    "a": "Anna",
+    "b": "Ella",
+    "w": 12
+   },
+   {
+    "a": "Molly",
+    "b": "Paul",
+    "w": 6
+   },
+   {
+    "a": "Ella",
+    "b": "George",
+    "w": 6
+   },
+   {
+    "a": "Anna",
+    "b": "Julia",
+    "w": 5
+   },
+   {
+    "a": "Ella",
+    "b": "Molly",
+    "w": 5
+   },
+   {
+    "a": "Paul",
+    "b": "Tommy",
+    "w": 4
+   },
+   {
+    "a": "Molly",
+    "b": "Willi",
+    "w": 3
+   },
+   {
+    "a": "Ella",
+    "b": "Tommy",
+    "w": 3
+   }
+  ],
+  "slices": 10,
+  "method": "The most-named proper nouns in HathiTrust's per-page word counts (can include places). Two are linked when named on the same page 3+ times. Columns are tenths of the book."
+ }
+}

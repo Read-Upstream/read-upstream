@@ -1,0 +1,846 @@
+{
+ "slug": "all-the-kings-men",
+ "source": {
+  "name": "HathiTrust",
+  "id": "mdp.39015008621032",
+  "title": "All the king's men /",
+  "url": "https://babel.hathitrust.org/cgi/pt?id=mdp.39015008621032",
+  "edition": "1946"
+ },
+ "method": "word-counts",
+ "auto": true,
+ "role": "page",
+ "label": null,
+ "words": 220194,
+ "sentences": 13825,
+ "pages": 462,
+ "hours_silent": 14.7,
+ "hours_aloud": 24.5,
+ "difficulty": {
+  "fk_grade": 5.4,
+  "words_per_sentence": 15.9,
+  "median_sentence": null,
+  "long_sentence_share": null,
+  "syllables_per_word": 1.26
+ },
+ "dialogue_share": null,
+ "generated": "2026-12-10",
+ "vocabulary": {
+  "unique_words": 11473,
+  "ttr_1000": 0.371,
+  "rare_share": 0.0231,
+  "distinctive": [
+   {
+    "w": "forelock",
+    "n": 10
+   },
+   {
+    "w": "foulness",
+    "n": 11
+   },
+   {
+    "w": "dully",
+    "n": 9
+   },
+   {
+    "w": "seersucker",
+    "n": 10
+   },
+   {
+    "w": "heaved",
+    "n": 22
+   },
+   {
+    "w": "summerhouse",
+    "n": 9
+   },
+   {
+    "w": "forefinger",
+    "n": 14
+   },
+   {
+    "w": "firelight",
+    "n": 8
+   },
+   {
+    "w": "flickered",
+    "n": 11
+   },
+   {
+    "w": "boughs",
+    "n": 10
+   },
+   {
+    "w": "hick",
+    "n": 18
+   },
+   {
+    "w": "schoolhouse",
+    "n": 28
+   },
+   {
+    "w": "leaned",
+    "n": 85
+   },
+   {
+    "w": "grinned",
+    "n": 22
+   },
+   {
+    "w": "jerked",
+    "n": 25
+   },
+   {
+    "w": "bemused",
+    "n": 9
+   },
+   {
+    "w": "roadster",
+    "n": 16
+   },
+   {
+    "w": "grimly",
+    "n": 8
+   },
+   {
+    "w": "streaked",
+    "n": 12
+   },
+   {
+    "w": "bosom",
+    "n": 22
+   },
+   {
+    "w": "hunched",
+    "n": 12
+   },
+   {
+    "w": "savagely",
+    "n": 10
+   },
+   {
+    "w": "perspiration",
+    "n": 8
+   },
+   {
+    "w": "cocked",
+    "n": 14
+   }
+  ],
+  "words_to_know": [
+   {
+    "w": "schoolhouse",
+    "n": 28
+   },
+   {
+    "w": "jerked",
+    "n": 25
+   },
+   {
+    "w": "heaved",
+    "n": 22
+   },
+   {
+    "w": "grinned",
+    "n": 22
+   },
+   {
+    "w": "glittering",
+    "n": 22
+   },
+   {
+    "w": "bosom",
+    "n": 22
+   },
+   {
+    "w": "breathed",
+    "n": 21
+   },
+   {
+    "w": "lighted",
+    "n": 20
+   },
+   {
+    "w": "grinning",
+    "n": 18
+   },
+   {
+    "w": "exclaimed",
+    "n": 18
+   },
+   {
+    "w": "flicker",
+    "n": 17
+   },
+   {
+    "w": "roadster",
+    "n": 16
+   },
+   {
+    "w": "blackness",
+    "n": 16
+   },
+   {
+    "w": "yonder",
+    "n": 15
+   },
+   {
+    "w": "shadowy",
+    "n": 14
+   },
+   {
+    "w": "propped",
+    "n": 14
+   },
+   {
+    "w": "hearth",
+    "n": 14
+   },
+   {
+    "w": "forefinger",
+    "n": 14
+   },
+   {
+    "w": "cocked",
+    "n": 14
+   },
+   {
+    "w": "clutching",
+    "n": 14
+   },
+   {
+    "w": "clenched",
+    "n": 13
+   },
+   {
+    "w": "streaked",
+    "n": 12
+   },
+   {
+    "w": "hunched",
+    "n": 12
+   },
+   {
+    "w": "hesitated",
+    "n": 12
+   },
+   {
+    "w": "drugstore",
+    "n": 12
+   },
+   {
+    "w": "bugger",
+    "n": 12
+   },
+   {
+    "w": "flickered",
+    "n": 11
+   },
+   {
+    "w": "serge",
+    "n": 10
+   },
+   {
+    "w": "savagely",
+    "n": 10
+   },
+   {
+    "w": "reckoned",
+    "n": 10
+   }
+  ]
+ },
+ "arc": {
+  "points": [
+   1.409,
+   1.373,
+   1.303,
+   1.17,
+   0.995,
+   0.819,
+   0.658,
+   0.485,
+   0.267,
+   0.049,
+   -0.177,
+   -0.358,
+   -0.426,
+   -0.461,
+   -0.484,
+   -0.529,
+   -0.548,
+   -0.455,
+   -0.287,
+   -0.062,
+   0.158,
+   0.38,
+   0.701,
+   0.897,
+   1.064,
+   1.14,
+   1.075,
+   0.931,
+   0.676,
+   0.398,
+   0.084,
+   -0.305,
+   -0.599,
+   -0.853,
+   -1.02,
+   -1.134,
+   -1.207,
+   -1.166,
+   -1.117,
+   -1.042,
+   -0.893,
+   -0.727,
+   -0.597,
+   -0.498,
+   -0.389,
+   -0.28,
+   -0.218,
+   -0.14,
+   -0.161,
+   -0.296,
+   -0.455,
+   -0.59,
+   -0.612,
+   -0.528,
+   -0.529,
+   -0.46,
+   -0.329,
+   -0.139,
+   0.136,
+   0.382,
+   0.725,
+   1.002,
+   1.154,
+   1.402,
+   1.579,
+   1.661,
+   1.753,
+   1.785,
+   1.916,
+   1.954,
+   1.938,
+   1.928,
+   1.829,
+   1.631,
+   1.41,
+   1.155,
+   0.947,
+   0.6,
+   0.212,
+   -0.187,
+   -0.548,
+   -0.843,
+   -0.975,
+   -1.044,
+   -1.119,
+   -1.275,
+   -1.355,
+   -1.408,
+   -1.398,
+   -1.403,
+   -1.358,
+   -1.398,
+   -1.452,
+   -1.406,
+   -1.245,
+   -1.098,
+   -1.011,
+   -0.933,
+   -0.827,
+   -0.782
+  ],
+  "chapter_marks": [],
+  "method": "VADER word sentiment on each page's word counts (no text), 100 equal slices, smoothed, z-scored"
+ },
+ "cast": {
+  "nodes": [
+   {
+    "id": "Boss",
+    "mentions": 669,
+    "first_chapter": 1,
+    "by_chapter": [
+     164,
+     42,
+     11,
+     82,
+     20,
+     69,
+     5,
+     61,
+     160,
+     55
+    ]
+   },
+   {
+    "id": "Willie",
+    "mentions": 353,
+    "first_chapter": 1,
+    "by_chapter": [
+     83,
+     109,
+     76,
+     29,
+     0,
+     17,
+     0,
+     11,
+     8,
+     20
+    ]
+   },
+   {
+    "id": "Adam",
+    "mentions": 303,
+    "first_chapter": 1,
+    "by_chapter": [
+     9,
+     2,
+     24,
+     4,
+     22,
+     81,
+     31,
+     48,
+     41,
+     41
+    ]
+   },
+   {
+    "id": "Anne",
+    "mentions": 228,
+    "first_chapter": 1,
+    "by_chapter": [
+     10,
+     1,
+     28,
+     2,
+     15,
+     29,
+     81,
+     35,
+     6,
+     21
+    ]
+   },
+   {
+    "id": "Jack",
+    "mentions": 222,
+    "first_chapter": 1,
+    "by_chapter": [
+     17,
+     11,
+     13,
+     36,
+     23,
+     24,
+     20,
+     23,
+     16,
+     39
+    ]
+   },
+   {
+    "id": "Stark",
+    "mentions": 204,
+    "first_chapter": 1,
+    "by_chapter": [
+     45,
+     16,
+     12,
+     19,
+     13,
+     18,
+     0,
+     26,
+     31,
+     24
+    ]
+   },
+   {
+    "id": "Stanton",
+    "mentions": 195,
+    "first_chapter": 1,
+    "by_chapter": [
+     4,
+     2,
+     14,
+     2,
+     12,
+     53,
+     39,
+     18,
+     19,
+     32
+    ]
+   },
+   {
+    "id": "Duffy",
+    "mentions": 175,
+    "first_chapter": 1,
+    "by_chapter": [
+     57,
+     14,
+     29,
+     9,
+     6,
+     2,
+     0,
+     3,
+     20,
+     35
+    ]
+   },
+   {
+    "id": "Lucy",
+    "mentions": 149,
+    "first_chapter": 1,
+    "by_chapter": [
+     24,
+     32,
+     3,
+     27,
+     3,
+     2,
+     1,
+     10,
+     23,
+     24
+    ]
+   },
+   {
+    "id": "Irwin",
+    "mentions": 133,
+    "first_chapter": 1,
+    "by_chapter": [
+     4,
+     13,
+     8,
+     3,
+     32,
+     23,
+     3,
+     13,
+     22,
+     12
+    ]
+   },
+   {
+    "id": "Cass",
+    "mentions": 133,
+    "first_chapter": 4,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     57,
+     70,
+     0,
+     2,
+     0,
+     0,
+     4
+    ]
+   },
+   {
+    "id": "Sadie",
+    "mentions": 132,
+    "first_chapter": 1,
+    "by_chapter": [
+     19,
+     30,
+     14,
+     15,
+     2,
+     0,
+     9,
+     7,
+     14,
+     22
+    ]
+   }
+  ],
+  "edges": [
+   {
+    "a": "Anne",
+    "b": "Stanton",
+    "w": 68
+   },
+   {
+    "a": "Adam",
+    "b": "Stanton",
+    "w": 62
+   },
+   {
+    "a": "Boss",
+    "b": "Stark",
+    "w": 59
+   },
+   {
+    "a": "Stark",
+    "b": "Willie",
+    "w": 56
+   },
+   {
+    "a": "Adam",
+    "b": "Anne",
+    "w": 54
+   },
+   {
+    "a": "Adam",
+    "b": "Boss",
+    "w": 45
+   },
+   {
+    "a": "Boss",
+    "b": "Duffy",
+    "w": 39
+   },
+   {
+    "a": "Lucy",
+    "b": "Stark",
+    "w": 39
+   },
+   {
+    "a": "Boss",
+    "b": "Stanton",
+    "w": 37
+   },
+   {
+    "a": "Boss",
+    "b": "Willie",
+    "w": 36
+   },
+   {
+    "a": "Boss",
+    "b": "Jack",
+    "w": 35
+   },
+   {
+    "a": "Adam",
+    "b": "Stark",
+    "w": 33
+   },
+   {
+    "a": "Jack",
+    "b": "Stanton",
+    "w": 33
+   },
+   {
+    "a": "Boss",
+    "b": "Sadie",
+    "w": 32
+   },
+   {
+    "a": "Boss",
+    "b": "Lucy",
+    "w": 31
+   },
+   {
+    "a": "Duffy",
+    "b": "Willie",
+    "w": 30
+   },
+   {
+    "a": "Adam",
+    "b": "Jack",
+    "w": 30
+   },
+   {
+    "a": "Jack",
+    "b": "Stark",
+    "w": 29
+   },
+   {
+    "a": "Lucy",
+    "b": "Willie",
+    "w": 28
+   },
+   {
+    "a": "Anne",
+    "b": "Jack",
+    "w": 27
+   },
+   {
+    "a": "Stanton",
+    "b": "Stark",
+    "w": 27
+   },
+   {
+    "a": "Boss",
+    "b": "Irwin",
+    "w": 26
+   },
+   {
+    "a": "Sadie",
+    "b": "Willie",
+    "w": 25
+   },
+   {
+    "a": "Anne",
+    "b": "Boss",
+    "w": 24
+   },
+   {
+    "a": "Duffy",
+    "b": "Stark",
+    "w": 22
+   },
+   {
+    "a": "Anne",
+    "b": "Stark",
+    "w": 22
+   },
+   {
+    "a": "Adam",
+    "b": "Willie",
+    "w": 21
+   },
+   {
+    "a": "Duffy",
+    "b": "Sadie",
+    "w": 20
+   },
+   {
+    "a": "Jack",
+    "b": "Willie",
+    "w": 20
+   },
+   {
+    "a": "Sadie",
+    "b": "Stark",
+    "w": 19
+   },
+   {
+    "a": "Irwin",
+    "b": "Stanton",
+    "w": 19
+   },
+   {
+    "a": "Stanton",
+    "b": "Willie",
+    "w": 19
+   },
+   {
+    "a": "Lucy",
+    "b": "Sadie",
+    "w": 16
+   },
+   {
+    "a": "Adam",
+    "b": "Irwin",
+    "w": 16
+   },
+   {
+    "a": "Anne",
+    "b": "Irwin",
+    "w": 16
+   },
+   {
+    "a": "Irwin",
+    "b": "Jack",
+    "w": 16
+   },
+   {
+    "a": "Anne",
+    "b": "Willie",
+    "w": 15
+   },
+   {
+    "a": "Sadie",
+    "b": "Stanton",
+    "w": 14
+   },
+   {
+    "a": "Jack",
+    "b": "Lucy",
+    "w": 13
+   },
+   {
+    "a": "Jack",
+    "b": "Sadie",
+    "w": 12
+   },
+   {
+    "a": "Duffy",
+    "b": "Lucy",
+    "w": 10
+   },
+   {
+    "a": "Irwin",
+    "b": "Stark",
+    "w": 10
+   },
+   {
+    "a": "Anne",
+    "b": "Sadie",
+    "w": 10
+   },
+   {
+    "a": "Adam",
+    "b": "Lucy",
+    "w": 10
+   },
+   {
+    "a": "Adam",
+    "b": "Sadie",
+    "w": 10
+   },
+   {
+    "a": "Lucy",
+    "b": "Stanton",
+    "w": 9
+   },
+   {
+    "a": "Adam",
+    "b": "Duffy",
+    "w": 8
+   },
+   {
+    "a": "Cass",
+    "b": "Jack",
+    "w": 8
+   },
+   {
+    "a": "Duffy",
+    "b": "Stanton",
+    "w": 8
+   },
+   {
+    "a": "Duffy",
+    "b": "Jack",
+    "w": 7
+   },
+   {
+    "a": "Anne",
+    "b": "Lucy",
+    "w": 6
+   },
+   {
+    "a": "Anne",
+    "b": "Duffy",
+    "w": 6
+   },
+   {
+    "a": "Irwin",
+    "b": "Sadie",
+    "w": 5
+   },
+   {
+    "a": "Irwin",
+    "b": "Willie",
+    "w": 5
+   },
+   {
+    "a": "Anne",
+    "b": "Cass",
+    "w": 3
+   }
+  ],
+  "slices": 10,
+  "method": "The most-named proper nouns in HathiTrust's per-page word counts (can include places). Two are linked when named on the same page 3+ times. Columns are tenths of the book."
+ }
+}

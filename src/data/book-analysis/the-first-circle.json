@@ -1,0 +1,781 @@
+{
+ "slug": "the-first-circle",
+ "source": {
+  "name": "HathiTrust",
+  "id": "mdp.39015002327834",
+  "title": "The first circle",
+  "url": "https://babel.hathitrust.org/cgi/pt?id=mdp.39015002327834",
+  "edition": "1968"
+ },
+ "method": "word-counts",
+ "auto": true,
+ "role": "page",
+ "label": null,
+ "words": 254571,
+ "sentences": 18149,
+ "pages": 606,
+ "hours_silent": 17.0,
+ "hours_aloud": 28.3,
+ "difficulty": {
+  "fk_grade": 6.8,
+  "words_per_sentence": 14.0,
+  "median_sentence": null,
+  "long_sentence_share": null,
+  "syllables_per_word": 1.44
+ },
+ "dialogue_share": null,
+ "generated": "2026-12-10",
+ "vocabulary": {
+  "unique_words": 15088,
+  "ttr_1000": 0.448,
+  "rare_share": 0.034,
+  "distinctive": [
+   {
+    "w": "lindens",
+    "n": 15
+   },
+   {
+    "w": "kopeck",
+    "n": 12
+   },
+   {
+    "w": "overshoes",
+    "n": 11
+   },
+   {
+    "w": "charwoman",
+    "n": 11
+   },
+   {
+    "w": "coveralls",
+    "n": 39
+   },
+   {
+    "w": "vocoder",
+    "n": 16
+   },
+   {
+    "w": "pince",
+    "n": 10
+   },
+   {
+    "w": "patronymic",
+    "n": 13
+   },
+   {
+    "w": "peephole",
+    "n": 20
+   },
+   {
+    "w": "guardhouse",
+    "n": 15
+   },
+   {
+    "w": "indignantly",
+    "n": 12
+   },
+   {
+    "w": "reveille",
+    "n": 14
+   },
+   {
+    "w": "bunks",
+    "n": 29
+   },
+   {
+    "w": "lathe",
+    "n": 54
+   },
+   {
+    "w": "informers",
+    "n": 25
+   },
+   {
+    "w": "swarthy",
+    "n": 8
+   },
+   {
+    "w": "dialectics",
+    "n": 11
+   },
+   {
+    "w": "jailers",
+    "n": 9
+   },
+   {
+    "w": "denunciations",
+    "n": 12
+   },
+   {
+    "w": "semicircular",
+    "n": 18
+   },
+   {
+    "w": "latrine",
+    "n": 15
+   },
+   {
+    "w": "trembled",
+    "n": 16
+   },
+   {
+    "w": "gratings",
+    "n": 11
+   },
+   {
+    "w": "undershirt",
+    "n": 8
+   }
+  ],
+  "words_to_know": [
+   {
+    "w": "lathe",
+    "n": 54
+   },
+   {
+    "w": "rubles",
+    "n": 43
+   },
+   {
+    "w": "coveralls",
+    "n": 39
+   },
+   {
+    "w": "informer",
+    "n": 33
+   },
+   {
+    "w": "sighed",
+    "n": 31
+   },
+   {
+    "w": "bunks",
+    "n": 29
+   },
+   {
+    "w": "armchair",
+    "n": 26
+   },
+   {
+    "w": "informers",
+    "n": 25
+   },
+   {
+    "w": "overcoat",
+    "n": 24
+   },
+   {
+    "w": "janitor",
+    "n": 24
+   },
+   {
+    "w": "exclaimed",
+    "n": 24
+   },
+   {
+    "w": "padded",
+    "n": 23
+   },
+   {
+    "w": "frowned",
+    "n": 21
+   },
+   {
+    "w": "barbed",
+    "n": 21
+   },
+   {
+    "w": "peephole",
+    "n": 20
+   },
+   {
+    "w": "trembling",
+    "n": 19
+   },
+   {
+    "w": "negation",
+    "n": 19
+   },
+   {
+    "w": "shone",
+    "n": 18
+   },
+   {
+    "w": "semicircular",
+    "n": 18
+   },
+   {
+    "w": "hurrying",
+    "n": 18
+   },
+   {
+    "w": "stairway",
+    "n": 17
+   },
+   {
+    "w": "shawl",
+    "n": 17
+   },
+   {
+    "w": "trembled",
+    "n": 16
+   },
+   {
+    "w": "gleaming",
+    "n": 16
+   },
+   {
+    "w": "glanced",
+    "n": 16
+   },
+   {
+    "w": "engraver",
+    "n": 16
+   },
+   {
+    "w": "taiga",
+    "n": 15
+   },
+   {
+    "w": "straightened",
+    "n": 15
+   },
+   {
+    "w": "latrine",
+    "n": 15
+   },
+   {
+    "w": "hurried",
+    "n": 15
+   }
+  ]
+ },
+ "arc": {
+  "points": [
+   0.925,
+   0.968,
+   1.007,
+   1.045,
+   1.075,
+   1.191,
+   1.23,
+   1.245,
+   1.262,
+   1.299,
+   1.295,
+   1.272,
+   1.202,
+   1.15,
+   1.042,
+   1.018,
+   0.995,
+   0.921,
+   0.756,
+   0.614,
+   0.434,
+   0.341,
+   0.258,
+   0.218,
+   0.113,
+   -0.016,
+   -0.084,
+   -0.058,
+   -0.041,
+   0.069,
+   0.128,
+   0.13,
+   0.15,
+   0.149,
+   0.205,
+   0.258,
+   0.387,
+   0.559,
+   0.671,
+   0.77,
+   0.848,
+   0.833,
+   0.855,
+   0.877,
+   0.858,
+   0.677,
+   0.45,
+   0.284,
+   0.137,
+   0.04,
+   0.005,
+   -0.023,
+   -0.068,
+   -0.017,
+   0.139,
+   0.287,
+   0.346,
+   0.4,
+   0.513,
+   0.64,
+   0.705,
+   0.676,
+   0.504,
+   0.243,
+   0.038,
+   -0.1,
+   -0.269,
+   -0.506,
+   -0.801,
+   -0.926,
+   -0.921,
+   -0.793,
+   -0.591,
+   -0.431,
+   -0.324,
+   -0.178,
+   -0.053,
+   0.089,
+   0.084,
+   0.038,
+   -0.07,
+   -0.208,
+   -0.354,
+   -0.489,
+   -0.651,
+   -0.796,
+   -0.944,
+   -1.073,
+   -1.256,
+   -1.441,
+   -1.659,
+   -1.883,
+   -2.08,
+   -2.237,
+   -2.395,
+   -2.498,
+   -2.594,
+   -2.657,
+   -2.714,
+   -2.723
+  ],
+  "chapter_marks": [],
+  "method": "VADER word sentiment on each page's word counts (no text), 100 equal slices, smoothed, z-scored"
+ },
+ "cast": {
+  "nodes": [
+   {
+    "id": "Nerzhin",
+    "mentions": 462,
+    "first_chapter": 1,
+    "by_chapter": [
+     74,
+     19,
+     71,
+     74,
+     31,
+     44,
+     48,
+     5,
+     25,
+     71
+    ]
+   },
+   {
+    "id": "Rubin",
+    "mentions": 374,
+    "first_chapter": 1,
+    "by_chapter": [
+     90,
+     0,
+     20,
+     49,
+     5,
+     54,
+     39,
+     64,
+     41,
+     12
+    ]
+   },
+   {
+    "id": "Innokenty",
+    "mentions": 322,
+    "first_chapter": 1,
+    "by_chapter": [
+     21,
+     0,
+     0,
+     0,
+     6,
+     32,
+     26,
+     6,
+     19,
+     212
+    ]
+   },
+   {
+    "id": "Sologdin",
+    "mentions": 263,
+    "first_chapter": 1,
+    "by_chapter": [
+     1,
+     0,
+     60,
+     54,
+     3,
+     23,
+     37,
+     68,
+     6,
+     11
+    ]
+   },
+   {
+    "id": "Yakonov",
+    "mentions": 239,
+    "first_chapter": 1,
+    "by_chapter": [
+     47,
+     23,
+     57,
+     15,
+     1,
+     1,
+     0,
+     68,
+     25,
+     2
+    ]
+   },
+   {
+    "id": "Spiridon",
+    "mentions": 204,
+    "first_chapter": 1,
+    "by_chapter": [
+     3,
+     0,
+     25,
+     2,
+     1,
+     6,
+     89,
+     34,
+     26,
+     18
+    ]
+   },
+   {
+    "id": "Stalin",
+    "mentions": 196,
+    "first_chapter": 1,
+    "by_chapter": [
+     6,
+     155,
+     4,
+     3,
+     0,
+     7,
+     11,
+     6,
+     2,
+     2
+    ]
+   },
+   {
+    "id": "Shikin",
+    "mentions": 173,
+    "first_chapter": 1,
+    "by_chapter": [
+     8,
+     1,
+     1,
+     8,
+     16,
+     0,
+     2,
+     68,
+     49,
+     20
+    ]
+   },
+   {
+    "id": "Nadya",
+    "mentions": 155,
+    "first_chapter": 3,
+    "by_chapter": [
+     0,
+     0,
+     2,
+     74,
+     65,
+     13,
+     0,
+     0,
+     1,
+     0
+    ]
+   },
+   {
+    "id": "Clara",
+    "mentions": 147,
+    "first_chapter": 1,
+    "by_chapter": [
+     1,
+     2,
+     1,
+     10,
+     88,
+     6,
+     31,
+     1,
+     5,
+     2
+    ]
+   },
+   {
+    "id": "Moscow",
+    "mentions": 132,
+    "first_chapter": 1,
+    "by_chapter": [
+     18,
+     12,
+     18,
+     26,
+     22,
+     11,
+     13,
+     4,
+     3,
+     5
+    ]
+   },
+   {
+    "id": "Abakumov",
+    "mentions": 132,
+    "first_chapter": 1,
+    "by_chapter": [
+     4,
+     115,
+     7,
+     3,
+     0,
+     0,
+     0,
+     1,
+     1,
+     1
+    ]
+   }
+  ],
+  "edges": [
+   {
+    "a": "Nerzhin",
+    "b": "Rubin",
+    "w": 46
+   },
+   {
+    "a": "Rubin",
+    "b": "Sologdin",
+    "w": 36
+   },
+   {
+    "a": "Nerzhin",
+    "b": "Spiridon",
+    "w": 26
+   },
+   {
+    "a": "Nerzhin",
+    "b": "Sologdin",
+    "w": 25
+   },
+   {
+    "a": "Moscow",
+    "b": "Nerzhin",
+    "w": 23
+   },
+   {
+    "a": "Abakumov",
+    "b": "Stalin",
+    "w": 21
+   },
+   {
+    "a": "Nadya",
+    "b": "Nerzhin",
+    "w": 21
+   },
+   {
+    "a": "Nerzhin",
+    "b": "Yakonov",
+    "w": 18
+   },
+   {
+    "a": "Moscow",
+    "b": "Yakonov",
+    "w": 17
+   },
+   {
+    "a": "Sologdin",
+    "b": "Yakonov",
+    "w": 17
+   },
+   {
+    "a": "Moscow",
+    "b": "Nadya",
+    "w": 16
+   },
+   {
+    "a": "Shikin",
+    "b": "Yakonov",
+    "w": 15
+   },
+   {
+    "a": "Abakumov",
+    "b": "Yakonov",
+    "w": 15
+   },
+   {
+    "a": "Sologdin",
+    "b": "Spiridon",
+    "w": 12
+   },
+   {
+    "a": "Clara",
+    "b": "Moscow",
+    "w": 12
+   },
+   {
+    "a": "Innokenty",
+    "b": "Moscow",
+    "w": 11
+   },
+   {
+    "a": "Rubin",
+    "b": "Yakonov",
+    "w": 11
+   },
+   {
+    "a": "Shikin",
+    "b": "Spiridon",
+    "w": 11
+   },
+   {
+    "a": "Moscow",
+    "b": "Rubin",
+    "w": 10
+   },
+   {
+    "a": "Rubin",
+    "b": "Shikin",
+    "w": 10
+   },
+   {
+    "a": "Rubin",
+    "b": "Spiridon",
+    "w": 10
+   },
+   {
+    "a": "Nerzhin",
+    "b": "Shikin",
+    "w": 10
+   },
+   {
+    "a": "Stalin",
+    "b": "Yakonov",
+    "w": 9
+   },
+   {
+    "a": "Moscow",
+    "b": "Stalin",
+    "w": 8
+   },
+   {
+    "a": "Clara",
+    "b": "Shikin",
+    "w": 8
+   },
+   {
+    "a": "Spiridon",
+    "b": "Yakonov",
+    "w": 7
+   },
+   {
+    "a": "Clara",
+    "b": "Nerzhin",
+    "w": 7
+   },
+   {
+    "a": "Clara",
+    "b": "Innokenty",
+    "w": 7
+   },
+   {
+    "a": "Moscow",
+    "b": "Shikin",
+    "w": 6
+   },
+   {
+    "a": "Moscow",
+    "b": "Sologdin",
+    "w": 6
+   },
+   {
+    "a": "Shikin",
+    "b": "Sologdin",
+    "w": 6
+   },
+   {
+    "a": "Abakumov",
+    "b": "Moscow",
+    "w": 5
+   },
+   {
+    "a": "Abakumov",
+    "b": "Nerzhin",
+    "w": 5
+   },
+   {
+    "a": "Abakumov",
+    "b": "Rubin",
+    "w": 5
+   },
+   {
+    "a": "Abakumov",
+    "b": "Sologdin",
+    "w": 5
+   },
+   {
+    "a": "Nadya",
+    "b": "Sologdin",
+    "w": 5
+   },
+   {
+    "a": "Nerzhin",
+    "b": "Stalin",
+    "w": 4
+   },
+   {
+    "a": "Clara",
+    "b": "Stalin",
+    "w": 4
+   },
+   {
+    "a": "Clara",
+    "b": "Rubin",
+    "w": 4
+   },
+   {
+    "a": "Innokenty",
+    "b": "Stalin",
+    "w": 4
+   },
+   {
+    "a": "Shikin",
+    "b": "Stalin",
+    "w": 3
+   },
+   {
+    "a": "Clara",
+    "b": "Yakonov",
+    "w": 3
+   }
+  ],
+  "slices": 10,
+  "method": "The most-named proper nouns in HathiTrust's per-page word counts (can include places). Two are linked when named on the same page 3+ times. Columns are tenths of the book."
+ }
+}

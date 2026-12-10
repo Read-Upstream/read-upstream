@@ -1,0 +1,686 @@
+{
+ "slug": "austerlitz",
+ "source": {
+  "name": "HathiTrust",
+  "id": "mdp.39015056671111",
+  "title": "Austerlitz /",
+  "url": "https://babel.hathitrust.org/cgi/pt?id=mdp.39015056671111",
+  "edition": "2001"
+ },
+ "method": "word-counts",
+ "auto": true,
+ "role": "page",
+ "label": null,
+ "words": 80472,
+ "sentences": 2013,
+ "pages": 310,
+ "hours_silent": 5.4,
+ "hours_aloud": 8.9,
+ "difficulty": {
+  "fk_grade": 17.0,
+  "words_per_sentence": 40.0,
+  "median_sentence": null,
+  "long_sentence_share": null,
+  "syllables_per_word": 1.44
+ },
+ "dialogue_share": null,
+ "generated": "2026-12-10",
+ "vocabulary": {
+  "unique_words": 9838,
+  "ttr_1000": 0.483,
+  "rare_share": 0.0459,
+  "distinctive": [
+   {
+    "w": "manse",
+    "n": 13
+   },
+   {
+    "w": "rucksack",
+    "n": 14
+   },
+   {
+    "w": "recollect",
+    "n": 12
+   },
+   {
+    "w": "gare",
+    "n": 9
+   },
+   {
+    "w": "motionless",
+    "n": 16
+   },
+   {
+    "w": "curiously",
+    "n": 16
+   },
+   {
+    "w": "fortifications",
+    "n": 11
+   },
+   {
+    "w": "scarcely",
+    "n": 19
+   },
+   {
+    "w": "moths",
+    "n": 13
+   },
+   {
+    "w": "extinguished",
+    "n": 12
+   },
+   {
+    "w": "gleaming",
+    "n": 8
+   },
+   {
+    "w": "towering",
+    "n": 11
+   },
+   {
+    "w": "nocturnal",
+    "n": 8
+   },
+   {
+    "w": "dusk",
+    "n": 12
+   },
+   {
+    "w": "illuminated",
+    "n": 13
+   },
+   {
+    "w": "brightly",
+    "n": 11
+   },
+   {
+    "w": "drawers",
+    "n": 10
+   },
+   {
+    "w": "ghetto",
+    "n": 18
+   },
+   {
+    "w": "pigeons",
+    "n": 8
+   },
+   {
+    "w": "corridors",
+    "n": 9
+   },
+   {
+    "w": "fortified",
+    "n": 8
+   },
+   {
+    "w": "bushes",
+    "n": 11
+   },
+   {
+    "w": "faint",
+    "n": 17
+   },
+   {
+    "w": "meadows",
+    "n": 11
+   }
+  ],
+  "words_to_know": [
+   {
+    "w": "motionless",
+    "n": 16
+   },
+   {
+    "w": "curiously",
+    "n": 16
+   },
+   {
+    "w": "rucksack",
+    "n": 14
+   },
+   {
+    "w": "moths",
+    "n": 13
+   },
+   {
+    "w": "manse",
+    "n": 13
+   },
+   {
+    "w": "recollect",
+    "n": 12
+   },
+   {
+    "w": "extinguished",
+    "n": 12
+   },
+   {
+    "w": "towering",
+    "n": 11
+   },
+   {
+    "w": "fortifications",
+    "n": 11
+   },
+   {
+    "w": "nocturnal",
+    "n": 8
+   },
+   {
+    "w": "gleaming",
+    "n": 8
+   },
+   {
+    "w": "shone",
+    "n": 7
+   },
+   {
+    "w": "panes",
+    "n": 7
+   },
+   {
+    "w": "incomprehensible",
+    "n": 7
+   },
+   {
+    "w": "foyer",
+    "n": 7
+   },
+   {
+    "w": "flickering",
+    "n": 7
+   },
+   {
+    "w": "excursions",
+    "n": 7
+   },
+   {
+    "w": "blackened",
+    "n": 7
+   },
+   {
+    "w": "swaying",
+    "n": 6
+   },
+   {
+    "w": "promenade",
+    "n": 6
+   },
+   {
+    "w": "floorboards",
+    "n": 6
+   },
+   {
+    "w": "estuary",
+    "n": 6
+   },
+   {
+    "w": "dwelt",
+    "n": 6
+   },
+   {
+    "w": "curving",
+    "n": 6
+   },
+   {
+    "w": "crowding",
+    "n": 6
+   },
+   {
+    "w": "chimneys",
+    "n": 6
+   },
+   {
+    "w": "billiards",
+    "n": 6
+   },
+   {
+    "w": "whereupon",
+    "n": 5
+   },
+   {
+    "w": "weariness",
+    "n": 5
+   },
+   {
+    "w": "wanderings",
+    "n": 5
+   }
+  ]
+ },
+ "arc": {
+  "points": [
+   1.171,
+   0.984,
+   0.821,
+   0.593,
+   0.396,
+   -0.031,
+   -0.147,
+   -0.189,
+   -0.275,
+   -0.226,
+   -0.278,
+   -0.303,
+   -0.235,
+   -0.158,
+   -0.167,
+   -0.441,
+   -0.704,
+   -0.951,
+   -1.227,
+   -1.272,
+   -1.253,
+   -1.168,
+   -1.062,
+   -0.688,
+   -0.246,
+   0.22,
+   0.792,
+   1.348,
+   1.741,
+   1.963,
+   2.034,
+   2.175,
+   1.961,
+   1.764,
+   1.418,
+   0.906,
+   0.47,
+   -0.023,
+   -0.401,
+   -0.708,
+   -1.137,
+   -1.285,
+   -1.436,
+   -1.441,
+   -1.31,
+   -1.24,
+   -0.85,
+   -0.421,
+   0.09,
+   0.628,
+   1.025,
+   1.431,
+   1.846,
+   2.086,
+   2.255,
+   2.026,
+   1.676,
+   1.165,
+   0.726,
+   0.288,
+   -0.107,
+   -0.585,
+   -0.853,
+   -1.097,
+   -1.121,
+   -1.036,
+   -0.83,
+   -0.733,
+   -0.546,
+   -0.426,
+   -0.339,
+   -0.393,
+   -0.447,
+   -0.618,
+   -0.797,
+   -0.936,
+   -1.032,
+   -1.148,
+   -1.236,
+   -1.195,
+   -0.998,
+   -0.721,
+   -0.36,
+   -0.028,
+   0.272,
+   0.568,
+   0.735,
+   0.864,
+   0.961,
+   0.862,
+   0.617,
+   0.497,
+   0.335,
+   0.067,
+   -0.214,
+   -0.382,
+   -0.464,
+   -0.611,
+   -0.669,
+   -0.581
+  ],
+  "chapter_marks": [],
+  "method": "VADER word sentiment on each page's word counts (no text), 100 equal slices, smoothed, z-scored"
+ },
+ "cast": {
+  "nodes": [
+   {
+    "id": "Austerlitz",
+    "mentions": 478,
+    "first_chapter": 1,
+    "by_chapter": [
+     49,
+     41,
+     52,
+     52,
+     45,
+     46,
+     32,
+     52,
+     49,
+     60
+    ]
+   },
+   {
+    "id": "Vera",
+    "mentions": 115,
+    "first_chapter": 6,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     57,
+     42,
+     11,
+     4,
+     1
+    ]
+   },
+   {
+    "id": "Gerald",
+    "mentions": 44,
+    "first_chapter": 3,
+    "by_chapter": [
+     0,
+     0,
+     21,
+     22,
+     1,
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "id": "Prague",
+    "mentions": 41,
+    "first_chapter": 5,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     0,
+     3,
+     11,
+     13,
+     8,
+     6,
+     0
+    ]
+   },
+   {
+    "id": "Marie",
+    "mentions": 40,
+    "first_chapter": 5,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     0,
+     1,
+     0,
+     0,
+     23,
+     9,
+     7
+    ]
+   },
+   {
+    "id": "Paris",
+    "mentions": 39,
+    "first_chapter": 1,
+    "by_chapter": [
+     1,
+     1,
+     1,
+     2,
+     3,
+     3,
+     2,
+     1,
+     10,
+     15
+    ]
+   },
+   {
+    "id": "Elias",
+    "mentions": 34,
+    "first_chapter": 2,
+    "by_chapter": [
+     0,
+     19,
+     13,
+     0,
+     1,
+     0,
+     0,
+     1,
+     0,
+     0
+    ]
+   },
+   {
+    "id": "London",
+    "mentions": 29,
+    "first_chapter": 1,
+    "by_chapter": [
+     1,
+     9,
+     1,
+     2,
+     8,
+     0,
+     2,
+     2,
+     1,
+     3
+    ]
+   },
+   {
+    "id": "Maximilian",
+    "mentions": 29,
+    "first_chapter": 6,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     21,
+     3,
+     1,
+     3,
+     1
+    ]
+   },
+   {
+    "id": "Hilary",
+    "mentions": 27,
+    "first_chapter": 3,
+    "by_chapter": [
+     0,
+     0,
+     22,
+     3,
+     1,
+     1,
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "id": "Antwerp",
+    "mentions": 26,
+    "first_chapter": 1,
+    "by_chapter": [
+     20,
+     2,
+     1,
+     0,
+     2,
+     0,
+     0,
+     0,
+     0,
+     1
+    ]
+   },
+   {
+    "id": "Alphonso",
+    "mentions": 25,
+    "first_chapter": 3,
+    "by_chapter": [
+     0,
+     0,
+     1,
+     24,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   }
+  ],
+  "edges": [
+   {
+    "a": "Austerlitz",
+    "b": "Vera",
+    "w": 37
+   },
+   {
+    "a": "Austerlitz",
+    "b": "Paris",
+    "w": 32
+   },
+   {
+    "a": "Austerlitz",
+    "b": "Prague",
+    "w": 31
+   },
+   {
+    "a": "Austerlitz",
+    "b": "Marie",
+    "w": 20
+   },
+   {
+    "a": "Austerlitz",
+    "b": "London",
+    "w": 19
+   },
+   {
+    "a": "Prague",
+    "b": "Vera",
+    "w": 19
+   },
+   {
+    "a": "Antwerp",
+    "b": "Austerlitz",
+    "w": 17
+   },
+   {
+    "a": "Austerlitz",
+    "b": "Gerald",
+    "w": 17
+   },
+   {
+    "a": "Austerlitz",
+    "b": "Maximilian",
+    "w": 15
+   },
+   {
+    "a": "Maximilian",
+    "b": "Vera",
+    "w": 13
+   },
+   {
+    "a": "Austerlitz",
+    "b": "Elias",
+    "w": 12
+   },
+   {
+    "a": "Austerlitz",
+    "b": "Hilary",
+    "w": 8
+   },
+   {
+    "a": "Maximilian",
+    "b": "Prague",
+    "w": 8
+   },
+   {
+    "a": "Paris",
+    "b": "Vera",
+    "w": 8
+   },
+   {
+    "a": "Alphonso",
+    "b": "Austerlitz",
+    "w": 7
+   },
+   {
+    "a": "Maximilian",
+    "b": "Paris",
+    "w": 7
+   },
+   {
+    "a": "Paris",
+    "b": "Prague",
+    "w": 6
+   },
+   {
+    "a": "Marie",
+    "b": "Paris",
+    "w": 5
+   },
+   {
+    "a": "London",
+    "b": "Prague",
+    "w": 5
+   },
+   {
+    "a": "Antwerp",
+    "b": "Paris",
+    "w": 4
+   },
+   {
+    "a": "Alphonso",
+    "b": "Gerald",
+    "w": 4
+   },
+   {
+    "a": "London",
+    "b": "Paris",
+    "w": 3
+   },
+   {
+    "a": "Marie",
+    "b": "Prague",
+    "w": 3
+   }
+  ],
+  "slices": 10,
+  "method": "The most-named proper nouns in HathiTrust's per-page word counts (can include places). Two are linked when named on the same page 3+ times. Columns are tenths of the book."
+ }
+}

@@ -1,0 +1,826 @@
+{
+ "slug": "the-second-shift",
+ "source": {
+  "name": "HathiTrust",
+  "id": "mdp.39015039060663",
+  "title": "The second shift : working parents and the revolution at home /",
+  "url": "https://babel.hathitrust.org/cgi/pt?id=mdp.39015039060663",
+  "edition": "1989"
+ },
+ "method": "word-counts",
+ "auto": true,
+ "role": "page",
+ "label": null,
+ "words": 112010,
+ "sentences": 6581,
+ "pages": 335,
+ "hours_silent": 7.5,
+ "hours_aloud": 12.4,
+ "difficulty": {
+  "fk_grade": 8.4,
+  "words_per_sentence": 17.0,
+  "median_sentence": null,
+  "long_sentence_share": null,
+  "syllables_per_word": 1.47
+ },
+ "dialogue_share": null,
+ "generated": "2026-12-10",
+ "vocabulary": {
+  "unique_words": 8319,
+  "ttr_1000": 0.413,
+  "rare_share": 0.0204,
+  "distinctive": [
+   {
+    "w": "supermom",
+    "n": 38
+   },
+   {
+    "w": "nurturance",
+    "n": 8
+   },
+   {
+    "w": "childrearing",
+    "n": 9
+   },
+   {
+    "w": "housework",
+    "n": 139
+   },
+   {
+    "w": "egalitarian",
+    "n": 63
+   },
+   {
+    "w": "traditionalism",
+    "n": 10
+   },
+   {
+    "w": "uninvolved",
+    "n": 10
+   },
+   {
+    "w": "womanhood",
+    "n": 25
+   },
+   {
+    "w": "sitters",
+    "n": 17
+   },
+   {
+    "w": "mothering",
+    "n": 13
+   },
+   {
+    "w": "daycare",
+    "n": 59
+   },
+   {
+    "w": "husbands",
+    "n": 155
+   },
+   {
+    "w": "manhood",
+    "n": 38
+   },
+   {
+    "w": "childcare",
+    "n": 57
+   },
+   {
+    "w": "fatherhood",
+    "n": 17
+   },
+   {
+    "w": "pocketbook",
+    "n": 10
+   },
+   {
+    "w": "sitter",
+    "n": 33
+   },
+   {
+    "w": "wives",
+    "n": 202
+   },
+   {
+    "w": "housewives",
+    "n": 41
+   },
+   {
+    "w": "housewife",
+    "n": 39
+   },
+   {
+    "w": "marital",
+    "n": 58
+   },
+   {
+    "w": "homemaker",
+    "n": 9
+   },
+   {
+    "w": "cautionary",
+    "n": 12
+   },
+   {
+    "w": "devaluation",
+    "n": 9
+   }
+  ],
+  "words_to_know": [
+   {
+    "w": "housework",
+    "n": 139
+   },
+   {
+    "w": "egalitarian",
+    "n": 63
+   },
+   {
+    "w": "manhood",
+    "n": 38
+   },
+   {
+    "w": "sitter",
+    "n": 33
+   },
+   {
+    "w": "womanhood",
+    "n": 25
+   },
+   {
+    "w": "sitters",
+    "n": 17
+   },
+   {
+    "w": "fatherhood",
+    "n": 17
+   },
+   {
+    "w": "housekeeper",
+    "n": 16
+   },
+   {
+    "w": "resented",
+    "n": 13
+   },
+   {
+    "w": "mothering",
+    "n": 13
+   },
+   {
+    "w": "cautionary",
+    "n": 12
+   },
+   {
+    "w": "briefcase",
+    "n": 12
+   },
+   {
+    "w": "uninvolved",
+    "n": 10
+   },
+   {
+    "w": "unconsciously",
+    "n": 10
+   },
+   {
+    "w": "traditionalism",
+    "n": 10
+   },
+   {
+    "w": "pocketbook",
+    "n": 10
+   },
+   {
+    "w": "differed",
+    "n": 10
+   },
+   {
+    "w": "curiously",
+    "n": 10
+   },
+   {
+    "w": "sociologist",
+    "n": 9
+   },
+   {
+    "w": "homemaker",
+    "n": 9
+   },
+   {
+    "w": "devaluation",
+    "n": 9
+   },
+   {
+    "w": "maids",
+    "n": 8
+   },
+   {
+    "w": "industrialization",
+    "n": 8
+   },
+   {
+    "w": "divorces",
+    "n": 8
+   },
+   {
+    "w": "submissive",
+    "n": 7
+   },
+   {
+    "w": "obscured",
+    "n": 7
+   },
+   {
+    "w": "mowing",
+    "n": 7
+   },
+   {
+    "w": "devalued",
+    "n": 7
+   },
+   {
+    "w": "contradictions",
+    "n": 7
+   },
+   {
+    "w": "tending",
+    "n": 6
+   }
+  ]
+ },
+ "arc": {
+  "points": [
+   3.247,
+   2.907,
+   2.67,
+   2.426,
+   2.124,
+   1.561,
+   1.11,
+   0.926,
+   0.798,
+   0.505,
+   0.318,
+   0.185,
+   0.194,
+   0.213,
+   0.166,
+   0.162,
+   0.05,
+   -0.12,
+   -0.061,
+   -0.022,
+   -0.09,
+   -0.272,
+   -0.273,
+   -0.211,
+   -0.2,
+   -0.073,
+   0.075,
+   0.128,
+   0.292,
+   0.515,
+   0.733,
+   0.883,
+   0.894,
+   0.887,
+   0.715,
+   0.58,
+   0.429,
+   0.215,
+   -0.129,
+   -0.472,
+   -0.898,
+   -1.231,
+   -1.476,
+   -1.57,
+   -1.71,
+   -1.753,
+   -1.78,
+   -1.56,
+   -1.318,
+   -1.096,
+   -0.912,
+   -0.782,
+   -0.708,
+   -0.583,
+   -0.509,
+   -0.435,
+   -0.459,
+   -0.491,
+   -0.294,
+   -0.016,
+   0.232,
+   0.444,
+   0.61,
+   0.726,
+   0.614,
+   0.427,
+   0.279,
+   -0.059,
+   -0.443,
+   -0.739,
+   -1.017,
+   -1.268,
+   -1.509,
+   -1.337,
+   -1.164,
+   -1.014,
+   -0.797,
+   -0.513,
+   -0.371,
+   -0.212,
+   -0.113,
+   -0.049,
+   -0.209,
+   -0.368,
+   -0.514,
+   -0.57,
+   -0.826,
+   -0.866,
+   -0.888,
+   -0.715,
+   -0.435,
+   -0.242,
+   0.069,
+   0.415,
+   0.627,
+   1.151,
+   1.352,
+   1.57,
+   1.651,
+   1.664
+  ],
+  "chapter_marks": [],
+  "method": "VADER word sentiment on each page's word counts (no text), 100 equal slices, smoothed, z-scored"
+ },
+ "cast": {
+  "nodes": [
+   {
+    "id": "Nancy",
+    "mentions": 261,
+    "first_chapter": 1,
+    "by_chapter": [
+     5,
+     123,
+     69,
+     8,
+     7,
+     3,
+     16,
+     5,
+     17,
+     8
+    ]
+   },
+   {
+    "id": "Evan",
+    "mentions": 236,
+    "first_chapter": 1,
+    "by_chapter": [
+     7,
+     127,
+     62,
+     5,
+     3,
+     4,
+     13,
+     7,
+     4,
+     4
+    ]
+   },
+   {
+    "id": "Nina",
+    "mentions": 181,
+    "first_chapter": 1,
+    "by_chapter": [
+     2,
+     0,
+     45,
+     107,
+     2,
+     3,
+     8,
+     4,
+     10,
+     0
+    ]
+   },
+   {
+    "id": "Greg",
+    "mentions": 138,
+    "first_chapter": 1,
+    "by_chapter": [
+     2,
+     0,
+     0,
+     0,
+     1,
+     127,
+     1,
+     1,
+     0,
+     6
+    ]
+   },
+   {
+    "id": "Carol",
+    "mentions": 134,
+    "first_chapter": 1,
+    "by_chapter": [
+     2,
+     1,
+     0,
+     0,
+     2,
+     112,
+     9,
+     0,
+     7,
+     1
+    ]
+   },
+   {
+    "id": "Carmen",
+    "mentions": 132,
+    "first_chapter": 1,
+    "by_chapter": [
+     2,
+     0,
+     107,
+     5,
+     1,
+     4,
+     5,
+     3,
+     5,
+     0
+    ]
+   },
+   {
+    "id": "Peter",
+    "mentions": 130,
+    "first_chapter": 1,
+    "by_chapter": [
+     4,
+     0,
+     30,
+     75,
+     5,
+     3,
+     7,
+     4,
+     2,
+     0
+    ]
+   },
+   {
+    "id": "Ann",
+    "mentions": 127,
+    "first_chapter": 1,
+    "by_chapter": [
+     6,
+     0,
+     0,
+     84,
+     0,
+     3,
+     10,
+     4,
+     13,
+     7
+    ]
+   },
+   {
+    "id": "Seth",
+    "mentions": 126,
+    "first_chapter": 1,
+    "by_chapter": [
+     3,
+     0,
+     0,
+     7,
+     93,
+     2,
+     8,
+     6,
+     7,
+     0
+    ]
+   },
+   {
+    "id": "John",
+    "mentions": 113,
+    "first_chapter": 1,
+    "by_chapter": [
+     4,
+     0,
+     0,
+     0,
+     0,
+     74,
+     15,
+     5,
+     1,
+     14
+    ]
+   },
+   {
+    "id": "Barbara",
+    "mentions": 112,
+    "first_chapter": 1,
+    "by_chapter": [
+     3,
+     1,
+     0,
+     0,
+     0,
+     84,
+     9,
+     2,
+     3,
+     10
+    ]
+   },
+   {
+    "id": "Frank",
+    "mentions": 108,
+    "first_chapter": 1,
+    "by_chapter": [
+     4,
+     0,
+     85,
+     1,
+     0,
+     1,
+     5,
+     2,
+     1,
+     9
+    ]
+   }
+  ],
+  "edges": [
+   {
+    "a": "Evan",
+    "b": "Nancy",
+    "w": 54
+   },
+   {
+    "a": "Nina",
+    "b": "Peter",
+    "w": 29
+   },
+   {
+    "a": "Carmen",
+    "b": "Frank",
+    "w": 25
+   },
+   {
+    "a": "Nancy",
+    "b": "Nina",
+    "w": 22
+   },
+   {
+    "a": "Barbara",
+    "b": "John",
+    "w": 21
+   },
+   {
+    "a": "Evan",
+    "b": "Peter",
+    "w": 19
+   },
+   {
+    "a": "Carol",
+    "b": "Greg",
+    "w": 19
+   },
+   {
+    "a": "Ann",
+    "b": "Nancy",
+    "w": 17
+   },
+   {
+    "a": "Carmen",
+    "b": "Nancy",
+    "w": 16
+   },
+   {
+    "a": "Nancy",
+    "b": "Peter",
+    "w": 16
+   },
+   {
+    "a": "Evan",
+    "b": "Seth",
+    "w": 15
+   },
+   {
+    "a": "Evan",
+    "b": "Nina",
+    "w": 13
+   },
+   {
+    "a": "Carmen",
+    "b": "Evan",
+    "w": 13
+   },
+   {
+    "a": "Ann",
+    "b": "Evan",
+    "w": 13
+   },
+   {
+    "a": "Ann",
+    "b": "Nina",
+    "w": 13
+   },
+   {
+    "a": "Peter",
+    "b": "Seth",
+    "w": 13
+   },
+   {
+    "a": "Evan",
+    "b": "Frank",
+    "w": 12
+   },
+   {
+    "a": "Frank",
+    "b": "Nancy",
+    "w": 11
+   },
+   {
+    "a": "Nancy",
+    "b": "Seth",
+    "w": 10
+   },
+   {
+    "a": "Carmen",
+    "b": "Nina",
+    "w": 10
+   },
+   {
+    "a": "Frank",
+    "b": "Peter",
+    "w": 9
+   },
+   {
+    "a": "Nina",
+    "b": "Seth",
+    "w": 8
+   },
+   {
+    "a": "Ann",
+    "b": "Carmen",
+    "w": 8
+   },
+   {
+    "a": "Carol",
+    "b": "Nina",
+    "w": 8
+   },
+   {
+    "a": "Barbara",
+    "b": "Nancy",
+    "w": 8
+   },
+   {
+    "a": "Carmen",
+    "b": "Peter",
+    "w": 7
+   },
+   {
+    "a": "Ann",
+    "b": "John",
+    "w": 7
+   },
+   {
+    "a": "John",
+    "b": "Nancy",
+    "w": 7
+   },
+   {
+    "a": "Frank",
+    "b": "Nina",
+    "w": 6
+   },
+   {
+    "a": "Carmen",
+    "b": "Seth",
+    "w": 6
+   },
+   {
+    "a": "Ann",
+    "b": "Seth",
+    "w": 6
+   },
+   {
+    "a": "Ann",
+    "b": "Frank",
+    "w": 6
+   },
+   {
+    "a": "Carol",
+    "b": "Nancy",
+    "w": 6
+   },
+   {
+    "a": "Ann",
+    "b": "Carol",
+    "w": 6
+   },
+   {
+    "a": "Ann",
+    "b": "Peter",
+    "w": 5
+   },
+   {
+    "a": "Greg",
+    "b": "John",
+    "w": 5
+   },
+   {
+    "a": "Barbara",
+    "b": "Greg",
+    "w": 5
+   },
+   {
+    "a": "Carol",
+    "b": "Evan",
+    "w": 5
+   },
+   {
+    "a": "Ann",
+    "b": "Barbara",
+    "w": 5
+   },
+   {
+    "a": "Frank",
+    "b": "Seth",
+    "w": 4
+   },
+   {
+    "a": "Barbara",
+    "b": "Carol",
+    "w": 4
+   },
+   {
+    "a": "Carmen",
+    "b": "Carol",
+    "w": 4
+   },
+   {
+    "a": "Greg",
+    "b": "Nancy",
+    "w": 4
+   },
+   {
+    "a": "Evan",
+    "b": "John",
+    "w": 4
+   },
+   {
+    "a": "Carol",
+    "b": "John",
+    "w": 3
+   },
+   {
+    "a": "Greg",
+    "b": "Nina",
+    "w": 3
+   },
+   {
+    "a": "Carmen",
+    "b": "Greg",
+    "w": 3
+   },
+   {
+    "a": "Evan",
+    "b": "Greg",
+    "w": 3
+   },
+   {
+    "a": "Frank",
+    "b": "Greg",
+    "w": 3
+   },
+   {
+    "a": "Ann",
+    "b": "Greg",
+    "w": 3
+   },
+   {
+    "a": "Barbara",
+    "b": "Nina",
+    "w": 3
+   }
+  ],
+  "slices": 10,
+  "method": "The most-named proper nouns in HathiTrust's per-page word counts (can include places). Two are linked when named on the same page 3+ times. Columns are tenths of the book."
+ }
+}

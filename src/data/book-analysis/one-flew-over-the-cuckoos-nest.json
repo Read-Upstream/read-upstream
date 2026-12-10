@@ -1,0 +1,836 @@
+{
+ "slug": "one-flew-over-the-cuckoos-nest",
+ "source": {
+  "name": "HathiTrust",
+  "id": "mdp.39015031589412",
+  "title": "One flew over the cuckoo's nest /",
+  "url": "https://babel.hathitrust.org/cgi/pt?id=mdp.39015031589412",
+  "edition": "1962"
+ },
+ "method": "word-counts",
+ "auto": true,
+ "role": "page",
+ "label": null,
+ "words": 115479,
+ "sentences": 7174,
+ "pages": 277,
+ "hours_silent": 7.7,
+ "hours_aloud": 12.8,
+ "difficulty": {
+  "fk_grade": 5.5,
+  "words_per_sentence": 16.1,
+  "median_sentence": null,
+  "long_sentence_share": null,
+  "syllables_per_word": 1.26
+ },
+ "dialogue_share": null,
+ "generated": "2026-12-10",
+ "vocabulary": {
+  "unique_words": 8344,
+  "ttr_1000": 0.405,
+  "rare_share": 0.0312,
+  "distinctive": [
+   {
+    "w": "latrine",
+    "n": 34
+   },
+   {
+    "w": "outa",
+    "n": 20
+   },
+   {
+    "w": "cagey",
+    "n": 9
+   },
+   {
+    "w": "grinned",
+    "n": 20
+   },
+   {
+    "w": "glares",
+    "n": 8
+   },
+   {
+    "w": "grins",
+    "n": 16
+   },
+   {
+    "w": "grinning",
+    "n": 31
+   },
+   {
+    "w": "hollering",
+    "n": 10
+   },
+   {
+    "w": "loony",
+    "n": 12
+   },
+   {
+    "w": "dorm",
+    "n": 61
+   },
+   {
+    "w": "leans",
+    "n": 29
+   },
+   {
+    "w": "winked",
+    "n": 9
+   },
+   {
+    "w": "loafers",
+    "n": 10
+   },
+   {
+    "w": "lifeguard",
+    "n": 14
+   },
+   {
+    "w": "buzzard",
+    "n": 8
+   },
+   {
+    "w": "hushed",
+    "n": 10
+   },
+   {
+    "w": "someplace",
+    "n": 16
+   },
+   {
+    "w": "nurse",
+    "n": 267
+   },
+   {
+    "w": "jerked",
+    "n": 9
+   },
+   {
+    "w": "nods",
+    "n": 21
+   },
+   {
+    "w": "squeak",
+    "n": 8
+   },
+   {
+    "w": "goddamned",
+    "n": 8
+   },
+   {
+    "w": "grin",
+    "n": 34
+   },
+   {
+    "w": "aides",
+    "n": 21
+   }
+  ],
+  "words_to_know": [
+   {
+    "w": "latrine",
+    "n": 34
+   },
+   {
+    "w": "grinning",
+    "n": 31
+   },
+   {
+    "w": "leans",
+    "n": 29
+   },
+   {
+    "w": "grinned",
+    "n": 20
+   },
+   {
+    "w": "someplace",
+    "n": 16
+   },
+   {
+    "w": "grins",
+    "n": 16
+   },
+   {
+    "w": "lifeguard",
+    "n": 14
+   },
+   {
+    "w": "giggling",
+    "n": 14
+   },
+   {
+    "w": "loony",
+    "n": 12
+   },
+   {
+    "w": "thermometer",
+    "n": 11
+   },
+   {
+    "w": "loafers",
+    "n": 10
+   },
+   {
+    "w": "jerking",
+    "n": 10
+   },
+   {
+    "w": "hushed",
+    "n": 10
+   },
+   {
+    "w": "hollering",
+    "n": 10
+   },
+   {
+    "w": "blackjack",
+    "n": 10
+   },
+   {
+    "w": "winked",
+    "n": 9
+   },
+   {
+    "w": "jerked",
+    "n": 9
+   },
+   {
+    "w": "cagey",
+    "n": 9
+   },
+   {
+    "w": "wicker",
+    "n": 8
+   },
+   {
+    "w": "squeak",
+    "n": 8
+   },
+   {
+    "w": "puzzled",
+    "n": 8
+   },
+   {
+    "w": "jerks",
+    "n": 8
+   },
+   {
+    "w": "goddamned",
+    "n": 8
+   },
+   {
+    "w": "glares",
+    "n": 8
+   },
+   {
+    "w": "gambler",
+    "n": 8
+   },
+   {
+    "w": "buzzard",
+    "n": 8
+   },
+   {
+    "w": "winks",
+    "n": 7
+   },
+   {
+    "w": "twitching",
+    "n": 7
+   },
+   {
+    "w": "swells",
+    "n": 7
+   },
+   {
+    "w": "stutter",
+    "n": 7
+   }
+  ]
+ },
+ "arc": {
+  "points": [
+   -0.298,
+   -0.222,
+   -0.08,
+   0.204,
+   0.427,
+   0.846,
+   1.194,
+   1.415,
+   1.52,
+   1.581,
+   1.676,
+   1.702,
+   1.433,
+   0.948,
+   0.534,
+   0.072,
+   -0.356,
+   -0.607,
+   -0.771,
+   -0.934,
+   -1.106,
+   -1.027,
+   -0.637,
+   -0.312,
+   0.028,
+   0.459,
+   0.826,
+   1.161,
+   1.477,
+   1.762,
+   1.832,
+   1.825,
+   1.714,
+   1.57,
+   1.173,
+   0.645,
+   0.061,
+   -0.567,
+   -1.133,
+   -1.63,
+   -2.106,
+   -2.377,
+   -2.545,
+   -2.429,
+   -2.18,
+   -1.892,
+   -1.53,
+   -1.066,
+   -0.507,
+   -0.041,
+   0.223,
+   0.357,
+   0.338,
+   0.337,
+   0.359,
+   0.433,
+   0.391,
+   0.326,
+   0.284,
+   0.354,
+   0.49,
+   0.607,
+   0.637,
+   0.672,
+   0.551,
+   0.353,
+   0.094,
+   -0.041,
+   -0.23,
+   -0.336,
+   -0.328,
+   -0.24,
+   -0.177,
+   0.081,
+   0.414,
+   0.659,
+   0.707,
+   0.834,
+   0.814,
+   0.736,
+   0.472,
+   0.201,
+   -0.142,
+   -0.498,
+   -0.695,
+   -0.712,
+   -0.772,
+   -0.725,
+   -0.658,
+   -0.487,
+   -0.348,
+   -0.33,
+   -0.346,
+   -0.4,
+   -0.57,
+   -0.764,
+   -0.889,
+   -1.069,
+   -1.252,
+   -1.444
+  ],
+  "chapter_marks": [],
+  "method": "VADER word sentiment on each page's word counts (no text), 100 equal slices, smoothed, z-scored"
+ },
+ "cast": {
+  "nodes": [
+   {
+    "id": "McMurphy",
+    "mentions": 646,
+    "first_chapter": 1,
+    "by_chapter": [
+     21,
+     42,
+     65,
+     83,
+     68,
+     87,
+     52,
+     77,
+     84,
+     67
+    ]
+   },
+   {
+    "id": "Harding",
+    "mentions": 239,
+    "first_chapter": 1,
+    "by_chapter": [
+     18,
+     35,
+     26,
+     18,
+     8,
+     49,
+     6,
+     13,
+     12,
+     54
+    ]
+   },
+   {
+    "id": "Billy",
+    "mentions": 179,
+    "first_chapter": 1,
+    "by_chapter": [
+     20,
+     2,
+     6,
+     19,
+     14,
+     6,
+     3,
+     31,
+     27,
+     51
+    ]
+   },
+   {
+    "id": "George",
+    "mentions": 84,
+    "first_chapter": 1,
+    "by_chapter": [
+     1,
+     0,
+     1,
+     0,
+     1,
+     0,
+     24,
+     36,
+     20,
+     1
+    ]
+   },
+   {
+    "id": "Acutes",
+    "mentions": 75,
+    "first_chapter": 1,
+    "by_chapter": [
+     19,
+     12,
+     10,
+     7,
+     4,
+     12,
+     3,
+     6,
+     0,
+     2
+    ]
+   },
+   {
+    "id": "Chief",
+    "mentions": 66,
+    "first_chapter": 1,
+    "by_chapter": [
+     11,
+     0,
+     7,
+     0,
+     8,
+     0,
+     21,
+     4,
+     10,
+     5
+    ]
+   },
+   {
+    "id": "Cheswick",
+    "mentions": 66,
+    "first_chapter": 1,
+    "by_chapter": [
+     4,
+     1,
+     15,
+     26,
+     6,
+     13,
+     0,
+     0,
+     0,
+     1
+    ]
+   },
+   {
+    "id": "Turkle",
+    "mentions": 61,
+    "first_chapter": 3,
+    "by_chapter": [
+     0,
+     0,
+     1,
+     0,
+     1,
+     0,
+     0,
+     0,
+     0,
+     59
+    ]
+   },
+   {
+    "id": "Scanlon",
+    "mentions": 61,
+    "first_chapter": 1,
+    "by_chapter": [
+     1,
+     0,
+     3,
+     6,
+     4,
+     8,
+     5,
+     8,
+     8,
+     18
+    ]
+   },
+   {
+    "id": "Sefelt",
+    "mentions": 56,
+    "first_chapter": 1,
+    "by_chapter": [
+     1,
+     0,
+     0,
+     3,
+     2,
+     19,
+     4,
+     9,
+     2,
+     16
+    ]
+   },
+   {
+    "id": "Ratched",
+    "mentions": 47,
+    "first_chapter": 1,
+    "by_chapter": [
+     4,
+     12,
+     2,
+     6,
+     5,
+     6,
+     3,
+     0,
+     4,
+     5
+    ]
+   },
+   {
+    "id": "Fredrickson",
+    "mentions": 45,
+    "first_chapter": 3,
+    "by_chapter": [
+     0,
+     0,
+     2,
+     10,
+     1,
+     16,
+     4,
+     2,
+     4,
+     6
+    ]
+   }
+  ],
+  "edges": [
+   {
+    "a": "Harding",
+    "b": "McMurphy",
+    "w": 92
+   },
+   {
+    "a": "Billy",
+    "b": "McMurphy",
+    "w": 62
+   },
+   {
+    "a": "Acutes",
+    "b": "McMurphy",
+    "w": 45
+   },
+   {
+    "a": "Billy",
+    "b": "Harding",
+    "w": 44
+   },
+   {
+    "a": "McMurphy",
+    "b": "Scanlon",
+    "w": 39
+   },
+   {
+    "a": "McMurphy",
+    "b": "Ratched",
+    "w": 34
+   },
+   {
+    "a": "Harding",
+    "b": "Scanlon",
+    "w": 29
+   },
+   {
+    "a": "Cheswick",
+    "b": "McMurphy",
+    "w": 29
+   },
+   {
+    "a": "Chief",
+    "b": "McMurphy",
+    "w": 27
+   },
+   {
+    "a": "McMurphy",
+    "b": "Sefelt",
+    "w": 25
+   },
+   {
+    "a": "Acutes",
+    "b": "Harding",
+    "w": 24
+   },
+   {
+    "a": "Fredrickson",
+    "b": "McMurphy",
+    "w": 23
+   },
+   {
+    "a": "Harding",
+    "b": "Ratched",
+    "w": 22
+   },
+   {
+    "a": "Billy",
+    "b": "Scanlon",
+    "w": 22
+   },
+   {
+    "a": "Fredrickson",
+    "b": "Harding",
+    "w": 21
+   },
+   {
+    "a": "George",
+    "b": "McMurphy",
+    "w": 20
+   },
+   {
+    "a": "Harding",
+    "b": "Sefelt",
+    "w": 20
+   },
+   {
+    "a": "Cheswick",
+    "b": "Harding",
+    "w": 20
+   },
+   {
+    "a": "Acutes",
+    "b": "Billy",
+    "w": 17
+   },
+   {
+    "a": "Acutes",
+    "b": "Cheswick",
+    "w": 15
+   },
+   {
+    "a": "Scanlon",
+    "b": "Sefelt",
+    "w": 15
+   },
+   {
+    "a": "Billy",
+    "b": "Fredrickson",
+    "w": 15
+   },
+   {
+    "a": "Billy",
+    "b": "Sefelt",
+    "w": 15
+   },
+   {
+    "a": "Fredrickson",
+    "b": "Sefelt",
+    "w": 14
+   },
+   {
+    "a": "McMurphy",
+    "b": "Turkle",
+    "w": 14
+   },
+   {
+    "a": "Billy",
+    "b": "Cheswick",
+    "w": 11
+   },
+   {
+    "a": "Billy",
+    "b": "Ratched",
+    "w": 11
+   },
+   {
+    "a": "George",
+    "b": "Harding",
+    "w": 11
+   },
+   {
+    "a": "Harding",
+    "b": "Turkle",
+    "w": 11
+   },
+   {
+    "a": "Chief",
+    "b": "Harding",
+    "w": 10
+   },
+   {
+    "a": "Acutes",
+    "b": "Scanlon",
+    "w": 10
+   },
+   {
+    "a": "Acutes",
+    "b": "Ratched",
+    "w": 10
+   },
+   {
+    "a": "Fredrickson",
+    "b": "Scanlon",
+    "w": 10
+   },
+   {
+    "a": "George",
+    "b": "Scanlon",
+    "w": 10
+   },
+   {
+    "a": "Ratched",
+    "b": "Scanlon",
+    "w": 9
+   },
+   {
+    "a": "Billy",
+    "b": "George",
+    "w": 9
+   },
+   {
+    "a": "Billy",
+    "b": "Chief",
+    "w": 8
+   },
+   {
+    "a": "Cheswick",
+    "b": "Ratched",
+    "w": 8
+   },
+   {
+    "a": "Cheswick",
+    "b": "Scanlon",
+    "w": 8
+   },
+   {
+    "a": "Billy",
+    "b": "Turkle",
+    "w": 8
+   },
+   {
+    "a": "Cheswick",
+    "b": "Fredrickson",
+    "w": 7
+   },
+   {
+    "a": "Acutes",
+    "b": "Fredrickson",
+    "w": 6
+   },
+   {
+    "a": "Fredrickson",
+    "b": "Ratched",
+    "w": 6
+   },
+   {
+    "a": "Chief",
+    "b": "Scanlon",
+    "w": 6
+   },
+   {
+    "a": "George",
+    "b": "Sefelt",
+    "w": 6
+   },
+   {
+    "a": "Sefelt",
+    "b": "Turkle",
+    "w": 6
+   },
+   {
+    "a": "Acutes",
+    "b": "Chief",
+    "w": 5
+   },
+   {
+    "a": "Acutes",
+    "b": "Sefelt",
+    "w": 5
+   },
+   {
+    "a": "Ratched",
+    "b": "Sefelt",
+    "w": 4
+   },
+   {
+    "a": "Scanlon",
+    "b": "Turkle",
+    "w": 4
+   },
+   {
+    "a": "Cheswick",
+    "b": "Sefelt",
+    "w": 3
+   },
+   {
+    "a": "Fredrickson",
+    "b": "George",
+    "w": 3
+   },
+   {
+    "a": "Fredrickson",
+    "b": "Turkle",
+    "w": 3
+   }
+  ],
+  "slices": 10,
+  "method": "The most-named proper nouns in HathiTrust's per-page word counts (can include places). Two are linked when named on the same page 3+ times. Columns are tenths of the book."
+ }
+}

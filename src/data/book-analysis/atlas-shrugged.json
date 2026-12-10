@@ -1,0 +1,886 @@
+{
+ "slug": "atlas-shrugged",
+ "source": {
+  "name": "HathiTrust",
+  "id": "mdp.39015058014633",
+  "title": "Atlas shrugged /",
+  "url": "https://babel.hathitrust.org/cgi/pt?id=mdp.39015058014633",
+  "edition": "1992"
+ },
+ "method": "word-counts",
+ "auto": true,
+ "role": "page",
+ "label": null,
+ "words": 575378,
+ "sentences": 38488,
+ "pages": 1184,
+ "hours_silent": 38.4,
+ "hours_aloud": 63.9,
+ "difficulty": {
+  "fk_grade": 6.0,
+  "words_per_sentence": 14.9,
+  "median_sentence": null,
+  "long_sentence_share": null,
+  "syllables_per_word": 1.34
+ },
+ "dialogue_share": null,
+ "generated": "2026-12-10",
+ "vocabulary": {
+  "unique_words": 15343,
+  "ttr_1000": 0.397,
+  "rare_share": 0.0269,
+  "distinctive": [
+   {
+    "w": "causeless",
+    "n": 28
+   },
+   {
+    "w": "trainmaster",
+    "n": 16
+   },
+   {
+    "w": "unconfessed",
+    "n": 8
+   },
+   {
+    "w": "soundlessly",
+    "n": 14
+   },
+   {
+    "w": "unlighted",
+    "n": 9
+   },
+   {
+    "w": "tensely",
+    "n": 20
+   },
+   {
+    "w": "anteroom",
+    "n": 24
+   },
+   {
+    "w": "pleadingly",
+    "n": 8
+   },
+   {
+    "w": "abruptness",
+    "n": 12
+   },
+   {
+    "w": "sullenly",
+    "n": 13
+   },
+   {
+    "w": "indifferently",
+    "n": 32
+   },
+   {
+    "w": "sidewise",
+    "n": 9
+   },
+   {
+    "w": "flatcar",
+    "n": 9
+   },
+   {
+    "w": "drawled",
+    "n": 10
+   },
+   {
+    "w": "gaily",
+    "n": 31
+   },
+   {
+    "w": "whirled",
+    "n": 32
+   },
+   {
+    "w": "looter",
+    "n": 19
+   },
+   {
+    "w": "sunrays",
+    "n": 8
+   },
+   {
+    "w": "brusquely",
+    "n": 9
+   },
+   {
+    "w": "incredulously",
+    "n": 24
+   },
+   {
+    "w": "inviolate",
+    "n": 12
+   },
+   {
+    "w": "impassively",
+    "n": 12
+   },
+   {
+    "w": "looters",
+    "n": 96
+   },
+   {
+    "w": "glanced",
+    "n": 203
+   }
+  ],
+  "words_to_know": [
+   {
+    "w": "glanced",
+    "n": 203
+   },
+   {
+    "w": "looters",
+    "n": 96
+   },
+   {
+    "w": "chuckled",
+    "n": 93
+   },
+   {
+    "w": "astonishment",
+    "n": 89
+   },
+   {
+    "w": "astonished",
+    "n": 74
+   },
+   {
+    "w": "lighted",
+    "n": 71
+   },
+   {
+    "w": "jerked",
+    "n": 59
+   },
+   {
+    "w": "stillness",
+    "n": 54
+   },
+   {
+    "w": "trembling",
+    "n": 51
+   },
+   {
+    "w": "mystics",
+    "n": 51
+   },
+   {
+    "w": "faintly",
+    "n": 48
+   },
+   {
+    "w": "unearned",
+    "n": 44
+   },
+   {
+    "w": "shudder",
+    "n": 44
+   },
+   {
+    "w": "mockery",
+    "n": 43
+   },
+   {
+    "w": "furnaces",
+    "n": 42
+   },
+   {
+    "w": "eagerness",
+    "n": 42
+   },
+   {
+    "w": "motionless",
+    "n": 41
+   },
+   {
+    "w": "gasped",
+    "n": 41
+   },
+   {
+    "w": "leaped",
+    "n": 40
+   },
+   {
+    "w": "impersonal",
+    "n": 38
+   },
+   {
+    "w": "grasped",
+    "n": 38
+   },
+   {
+    "w": "vanishing",
+    "n": 37
+   },
+   {
+    "w": "reproach",
+    "n": 35
+   },
+   {
+    "w": "bewilderment",
+    "n": 33
+   },
+   {
+    "w": "whirled",
+    "n": 32
+   },
+   {
+    "w": "indignation",
+    "n": 32
+   },
+   {
+    "w": "indifferently",
+    "n": 32
+   },
+   {
+    "w": "armchair",
+    "n": 32
+   },
+   {
+    "w": "incredulous",
+    "n": 31
+   },
+   {
+    "w": "glittering",
+    "n": 31
+   }
+  ]
+ },
+ "arc": {
+  "points": [
+   0.806,
+   0.781,
+   0.811,
+   0.866,
+   0.898,
+   0.94,
+   0.989,
+   1.073,
+   1.174,
+   1.202,
+   1.286,
+   1.335,
+   1.348,
+   1.388,
+   1.43,
+   1.483,
+   1.507,
+   1.484,
+   1.511,
+   1.518,
+   1.482,
+   1.441,
+   1.364,
+   1.269,
+   1.15,
+   1.062,
+   1.04,
+   0.998,
+   0.957,
+   0.953,
+   0.961,
+   0.97,
+   0.962,
+   0.958,
+   0.874,
+   0.732,
+   0.6,
+   0.442,
+   0.287,
+   0.124,
+   0.006,
+   -0.097,
+   -0.229,
+   -0.307,
+   -0.373,
+   -0.46,
+   -0.529,
+   -0.595,
+   -0.649,
+   -0.763,
+   -0.866,
+   -0.936,
+   -0.959,
+   -0.922,
+   -0.845,
+   -0.734,
+   -0.615,
+   -0.488,
+   -0.301,
+   -0.118,
+   0.078,
+   0.219,
+   0.275,
+   0.285,
+   0.265,
+   0.251,
+   0.214,
+   0.136,
+   0.072,
+   -0.039,
+   -0.173,
+   -0.279,
+   -0.357,
+   -0.43,
+   -0.555,
+   -0.684,
+   -0.816,
+   -1.0,
+   -1.118,
+   -1.176,
+   -1.172,
+   -1.169,
+   -1.219,
+   -1.221,
+   -1.231,
+   -1.229,
+   -1.127,
+   -1.077,
+   -1.058,
+   -1.141,
+   -1.251,
+   -1.298,
+   -1.38,
+   -1.409,
+   -1.429,
+   -1.571,
+   -1.639,
+   -1.72,
+   -1.754,
+   -1.75
+  ],
+  "chapter_marks": [],
+  "method": "VADER word sentiment on each page's word counts (no text), 100 equal slices, smoothed, z-scored"
+ },
+ "cast": {
+  "nodes": [
+   {
+    "id": "Rearden",
+    "mentions": 1446,
+    "first_chapter": 1,
+    "by_chapter": [
+     107,
+     300,
+     96,
+     297,
+     275,
+     44,
+     17,
+     96,
+     165,
+     49
+    ]
+   },
+   {
+    "id": "Taggart",
+    "mentions": 1284,
+    "first_chapter": 1,
+    "by_chapter": [
+     254,
+     158,
+     112,
+     103,
+     150,
+     133,
+     112,
+     101,
+     62,
+     99
+    ]
+   },
+   {
+    "id": "Dagny",
+    "mentions": 607,
+    "first_chapter": 1,
+    "by_chapter": [
+     100,
+     89,
+     56,
+     64,
+     45,
+     55,
+     46,
+     82,
+     13,
+     57
+    ]
+   },
+   {
+    "id": "Galt",
+    "mentions": 560,
+    "first_chapter": 1,
+    "by_chapter": [
+     16,
+     57,
+     28,
+     8,
+     16,
+     24,
+     155,
+     6,
+     15,
+     235
+    ]
+   },
+   {
+    "id": "Francisco",
+    "mentions": 526,
+    "first_chapter": 1,
+    "by_chapter": [
+     110,
+     52,
+     5,
+     115,
+     47,
+     54,
+     68,
+     10,
+     13,
+     52
+    ]
+   },
+   {
+    "id": "Jim",
+    "mentions": 331,
+    "first_chapter": 1,
+    "by_chapter": [
+     76,
+     33,
+     14,
+     39,
+     40,
+     5,
+     0,
+     106,
+     8,
+     10
+    ]
+   },
+   {
+    "id": "Eddie",
+    "mentions": 279,
+    "first_chapter": 1,
+    "by_chapter": [
+     96,
+     39,
+     8,
+     4,
+     13,
+     37,
+     1,
+     36,
+     7,
+     38
+    ]
+   },
+   {
+    "id": "John",
+    "mentions": 274,
+    "first_chapter": 1,
+    "by_chapter": [
+     9,
+     56,
+     28,
+     8,
+     16,
+     11,
+     52,
+     6,
+     15,
+     73
+    ]
+   },
+   {
+    "id": "Ferris",
+    "mentions": 272,
+    "first_chapter": 2,
+    "by_chapter": [
+     0,
+     5,
+     34,
+     35,
+     60,
+     0,
+     35,
+     24,
+     17,
+     62
+    ]
+   },
+   {
+    "id": "Hank",
+    "mentions": 244,
+    "first_chapter": 1,
+    "by_chapter": [
+     27,
+     38,
+     30,
+     31,
+     18,
+     17,
+     16,
+     37,
+     17,
+     13
+    ]
+   },
+   {
+    "id": "Stadler",
+    "mentions": 231,
+    "first_chapter": 1,
+    "by_chapter": [
+     1,
+     19,
+     56,
+     14,
+     0,
+     2,
+     42,
+     48,
+     8,
+     41
+    ]
+   },
+   {
+    "id": "Thompson",
+    "mentions": 217,
+    "first_chapter": 5,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     0,
+     10,
+     0,
+     5,
+     11,
+     46,
+     145
+    ]
+   }
+  ],
+  "edges": [
+   {
+    "a": "Dagny",
+    "b": "Taggart",
+    "w": 188
+   },
+   {
+    "a": "Rearden",
+    "b": "Taggart",
+    "w": 170
+   },
+   {
+    "a": "Galt",
+    "b": "John",
+    "w": 152
+   },
+   {
+    "a": "Hank",
+    "b": "Rearden",
+    "w": 126
+   },
+   {
+    "a": "Jim",
+    "b": "Taggart",
+    "w": 123
+   },
+   {
+    "a": "Dagny",
+    "b": "Rearden",
+    "w": 116
+   },
+   {
+    "a": "Galt",
+    "b": "Taggart",
+    "w": 114
+   },
+   {
+    "a": "Dagny",
+    "b": "Galt",
+    "w": 89
+   },
+   {
+    "a": "Francisco",
+    "b": "Taggart",
+    "w": 85
+   },
+   {
+    "a": "Dagny",
+    "b": "Francisco",
+    "w": 79
+   },
+   {
+    "a": "John",
+    "b": "Taggart",
+    "w": 77
+   },
+   {
+    "a": "Francisco",
+    "b": "Rearden",
+    "w": 77
+   },
+   {
+    "a": "Eddie",
+    "b": "Taggart",
+    "w": 71
+   },
+   {
+    "a": "Dagny",
+    "b": "John",
+    "w": 67
+   },
+   {
+    "a": "Galt",
+    "b": "Rearden",
+    "w": 67
+   },
+   {
+    "a": "Dagny",
+    "b": "Jim",
+    "w": 58
+   },
+   {
+    "a": "John",
+    "b": "Rearden",
+    "w": 56
+   },
+   {
+    "a": "Dagny",
+    "b": "Hank",
+    "w": 54
+   },
+   {
+    "a": "Jim",
+    "b": "Rearden",
+    "w": 53
+   },
+   {
+    "a": "Hank",
+    "b": "Taggart",
+    "w": 53
+   },
+   {
+    "a": "Dagny",
+    "b": "Eddie",
+    "w": 52
+   },
+   {
+    "a": "Francisco",
+    "b": "Galt",
+    "w": 46
+   },
+   {
+    "a": "Ferris",
+    "b": "Taggart",
+    "w": 41
+   },
+   {
+    "a": "Eddie",
+    "b": "Jim",
+    "w": 36
+   },
+   {
+    "a": "Francisco",
+    "b": "John",
+    "w": 35
+   },
+   {
+    "a": "Eddie",
+    "b": "Rearden",
+    "w": 32
+   },
+   {
+    "a": "Ferris",
+    "b": "Stadler",
+    "w": 31
+   },
+   {
+    "a": "Galt",
+    "b": "Thompson",
+    "w": 31
+   },
+   {
+    "a": "Stadler",
+    "b": "Taggart",
+    "w": 30
+   },
+   {
+    "a": "Galt",
+    "b": "Hank",
+    "w": 30
+   },
+   {
+    "a": "Ferris",
+    "b": "Rearden",
+    "w": 29
+   },
+   {
+    "a": "Francisco",
+    "b": "Jim",
+    "w": 26
+   },
+   {
+    "a": "Taggart",
+    "b": "Thompson",
+    "w": 25
+   },
+   {
+    "a": "Hank",
+    "b": "John",
+    "w": 24
+   },
+   {
+    "a": "Galt",
+    "b": "Jim",
+    "w": 23
+   },
+   {
+    "a": "Francisco",
+    "b": "Hank",
+    "w": 21
+   },
+   {
+    "a": "Eddie",
+    "b": "Galt",
+    "w": 20
+   },
+   {
+    "a": "Dagny",
+    "b": "Stadler",
+    "w": 19
+   },
+   {
+    "a": "Eddie",
+    "b": "John",
+    "w": 19
+   },
+   {
+    "a": "Ferris",
+    "b": "Thompson",
+    "w": 19
+   },
+   {
+    "a": "Eddie",
+    "b": "Francisco",
+    "w": 18
+   },
+   {
+    "a": "Galt",
+    "b": "Stadler",
+    "w": 17
+   },
+   {
+    "a": "Jim",
+    "b": "John",
+    "w": 17
+   },
+   {
+    "a": "Dagny",
+    "b": "Thompson",
+    "w": 17
+   },
+   {
+    "a": "Ferris",
+    "b": "Jim",
+    "w": 16
+   },
+   {
+    "a": "Stadler",
+    "b": "Thompson",
+    "w": 16
+   },
+   {
+    "a": "Ferris",
+    "b": "Galt",
+    "w": 14
+   },
+   {
+    "a": "John",
+    "b": "Thompson",
+    "w": 14
+   },
+   {
+    "a": "Hank",
+    "b": "Jim",
+    "w": 13
+   },
+   {
+    "a": "Dagny",
+    "b": "Ferris",
+    "w": 13
+   },
+   {
+    "a": "Eddie",
+    "b": "Hank",
+    "w": 12
+   },
+   {
+    "a": "John",
+    "b": "Stadler",
+    "w": 11
+   },
+   {
+    "a": "Francisco",
+    "b": "Stadler",
+    "w": 9
+   },
+   {
+    "a": "Ferris",
+    "b": "Francisco",
+    "w": 9
+   },
+   {
+    "a": "Rearden",
+    "b": "Stadler",
+    "w": 8
+   },
+   {
+    "a": "Jim",
+    "b": "Thompson",
+    "w": 7
+   },
+   {
+    "a": "Eddie",
+    "b": "Thompson",
+    "w": 6
+   },
+   {
+    "a": "Eddie",
+    "b": "Stadler",
+    "w": 5
+   },
+   {
+    "a": "Jim",
+    "b": "Stadler",
+    "w": 4
+   },
+   {
+    "a": "Ferris",
+    "b": "John",
+    "w": 4
+   },
+   {
+    "a": "Rearden",
+    "b": "Thompson",
+    "w": 4
+   },
+   {
+    "a": "Ferris",
+    "b": "Hank",
+    "w": 4
+   },
+   {
+    "a": "Hank",
+    "b": "Thompson",
+    "w": 3
+   }
+  ],
+  "slices": 10,
+  "method": "The most-named proper nouns in HathiTrust's per-page word counts (can include places). Two are linked when named on the same page 3+ times. Columns are tenths of the book."
+ }
+}

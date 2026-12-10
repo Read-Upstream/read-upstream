@@ -1,0 +1,821 @@
+{
+ "slug": "magnificent-obsession",
+ "source": {
+  "name": "HathiTrust",
+  "id": "uva.x000273237",
+  "title": "Magnificent obsession,",
+  "url": "https://babel.hathitrust.org/cgi/pt?id=uva.x000273237",
+  "edition": "1933"
+ },
+ "method": "word-counts",
+ "auto": true,
+ "role": "page",
+ "label": null,
+ "words": 87744,
+ "sentences": 7121,
+ "pages": 334,
+ "hours_silent": 5.8,
+ "hours_aloud": 9.7,
+ "difficulty": {
+  "fk_grade": 6.0,
+  "words_per_sentence": 12.3,
+  "median_sentence": null,
+  "long_sentence_share": null,
+  "syllables_per_word": 1.42
+ },
+ "dialogue_share": null,
+ "generated": "2026-12-10",
+ "vocabulary": {
+  "unique_words": 9618,
+  "ttr_1000": 0.461,
+  "rare_share": 0.0404,
+  "distinctive": [
+   {
+    "w": "soberly",
+    "n": 9
+   },
+   {
+    "w": "comradeship",
+    "n": 9
+   },
+   {
+    "w": "inquired",
+    "n": 34
+   },
+   {
+    "w": "murmured",
+    "n": 11
+   },
+   {
+    "w": "shyly",
+    "n": 8
+   },
+   {
+    "w": "growled",
+    "n": 11
+   },
+   {
+    "w": "muttered",
+    "n": 15
+   },
+   {
+    "w": "strolled",
+    "n": 11
+   },
+   {
+    "w": "mumbled",
+    "n": 8
+   },
+   {
+    "w": "grinned",
+    "n": 11
+   },
+   {
+    "w": "glanced",
+    "n": 17
+   },
+   {
+    "w": "nodded",
+    "n": 28
+   },
+   {
+    "w": "hesitated",
+    "n": 13
+   },
+   {
+    "w": "amazement",
+    "n": 10
+   },
+   {
+    "w": "exclaimed",
+    "n": 11
+   },
+   {
+    "w": "fumbled",
+    "n": 8
+   },
+   {
+    "w": "perplexed",
+    "n": 9
+   },
+   {
+    "w": "unquestionably",
+    "n": 10
+   },
+   {
+    "w": "flushed",
+    "n": 12
+   },
+   {
+    "w": "luncheon",
+    "n": 12
+   },
+   {
+    "w": "inquire",
+    "n": 12
+   },
+   {
+    "w": "bandage",
+    "n": 8
+   },
+   {
+    "w": "smiled",
+    "n": 32
+   },
+   {
+    "w": "audacity",
+    "n": 8
+   }
+  ],
+  "words_to_know": [
+   {
+    "w": "inquired",
+    "n": 34
+   },
+   {
+    "w": "glanced",
+    "n": 17
+   },
+   {
+    "w": "muttered",
+    "n": 15
+   },
+   {
+    "w": "hesitated",
+    "n": 13
+   },
+   {
+    "w": "flushed",
+    "n": 12
+   },
+   {
+    "w": "strolled",
+    "n": 11
+   },
+   {
+    "w": "murmured",
+    "n": 11
+   },
+   {
+    "w": "growled",
+    "n": 11
+   },
+   {
+    "w": "grinned",
+    "n": 11
+   },
+   {
+    "w": "exclaimed",
+    "n": 11
+   },
+   {
+    "w": "unquestionably",
+    "n": 10
+   },
+   {
+    "w": "amazement",
+    "n": 10
+   },
+   {
+    "w": "soberly",
+    "n": 9
+   },
+   {
+    "w": "perplexed",
+    "n": 9
+   },
+   {
+    "w": "comradeship",
+    "n": 9
+   },
+   {
+    "w": "shyly",
+    "n": 8
+   },
+   {
+    "w": "mumbled",
+    "n": 8
+   },
+   {
+    "w": "fumbled",
+    "n": 8
+   },
+   {
+    "w": "bitterly",
+    "n": 8
+   },
+   {
+    "w": "bandage",
+    "n": 8
+   },
+   {
+    "w": "audacity",
+    "n": 8
+   },
+   {
+    "w": "youngster",
+    "n": 7
+   },
+   {
+    "w": "savagely",
+    "n": 7
+   },
+   {
+    "w": "momentary",
+    "n": 7
+   },
+   {
+    "w": "lingered",
+    "n": 7
+   },
+   {
+    "w": "impatiently",
+    "n": 7
+   },
+   {
+    "w": "errand",
+    "n": 7
+   },
+   {
+    "w": "clutched",
+    "n": 7
+   },
+   {
+    "w": "vocation",
+    "n": 6
+   },
+   {
+    "w": "ventured",
+    "n": 6
+   }
+  ]
+ },
+ "arc": {
+  "points": [
+   -0.568,
+   -0.65,
+   -0.775,
+   -0.923,
+   -1.075,
+   -1.364,
+   -1.709,
+   -2.021,
+   -2.176,
+   -2.175,
+   -2.165,
+   -2.074,
+   -1.859,
+   -1.623,
+   -1.371,
+   -1.056,
+   -0.692,
+   -0.438,
+   -0.312,
+   -0.247,
+   -0.137,
+   -0.114,
+   -0.125,
+   -0.032,
+   0.02,
+   -0.022,
+   -0.086,
+   -0.114,
+   -0.081,
+   -0.167,
+   -0.223,
+   -0.22,
+   -0.283,
+   -0.315,
+   -0.287,
+   -0.183,
+   -0.103,
+   -0.021,
+   0.156,
+   0.342,
+   0.537,
+   0.702,
+   0.839,
+   0.846,
+   0.737,
+   0.606,
+   0.34,
+   0.001,
+   -0.359,
+   -0.7,
+   -0.972,
+   -1.235,
+   -1.185,
+   -1.093,
+   -0.859,
+   -0.504,
+   -0.157,
+   0.084,
+   0.27,
+   0.399,
+   0.563,
+   0.373,
+   0.309,
+   0.034,
+   -0.279,
+   -0.556,
+   -0.656,
+   -0.664,
+   -0.613,
+   -0.585,
+   -0.45,
+   -0.447,
+   -0.237,
+   -0.013,
+   0.289,
+   0.507,
+   0.588,
+   0.543,
+   0.562,
+   0.743,
+   0.979,
+   1.03,
+   1.143,
+   1.139,
+   1.126,
+   1.183,
+   1.355,
+   1.405,
+   1.398,
+   1.352,
+   1.425,
+   1.413,
+   1.46,
+   1.525,
+   1.615,
+   1.748,
+   1.839,
+   1.878,
+   1.955,
+   1.997
+  ],
+  "chapter_marks": [],
+  "method": "VADER word sentiment on each page's word counts (no text), 100 equal slices, smoothed, z-scored"
+ },
+ "cast": {
+  "nodes": [
+   {
+    "id": "Bobby",
+    "mentions": 381,
+    "first_chapter": 1,
+    "by_chapter": [
+     4,
+     48,
+     59,
+     44,
+     35,
+     45,
+     18,
+     39,
+     32,
+     57
+    ]
+   },
+   {
+    "id": "Hudson",
+    "mentions": 200,
+    "first_chapter": 1,
+    "by_chapter": [
+     51,
+     25,
+     29,
+     34,
+     11,
+     8,
+     17,
+     13,
+     4,
+     8
+    ]
+   },
+   {
+    "id": "Joyce",
+    "mentions": 166,
+    "first_chapter": 1,
+    "by_chapter": [
+     13,
+     14,
+     25,
+     14,
+     8,
+     15,
+     4,
+     26,
+     35,
+     12
+    ]
+   },
+   {
+    "id": "Merrick",
+    "mentions": 165,
+    "first_chapter": 1,
+    "by_chapter": [
+     14,
+     11,
+     9,
+     9,
+     7,
+     17,
+     33,
+     16,
+     21,
+     28
+    ]
+   },
+   {
+    "id": "Helen",
+    "mentions": 147,
+    "first_chapter": 1,
+    "by_chapter": [
+     3,
+     15,
+     17,
+     5,
+     0,
+     5,
+     19,
+     26,
+     34,
+     23
+    ]
+   },
+   {
+    "id": "Nancy",
+    "mentions": 142,
+    "first_chapter": 1,
+    "by_chapter": [
+     4,
+     7,
+     23,
+     36,
+     17,
+     7,
+     5,
+     11,
+     30,
+     2
+    ]
+   },
+   {
+    "id": "Pyle",
+    "mentions": 63,
+    "first_chapter": 1,
+    "by_chapter": [
+     48,
+     0,
+     0,
+     0,
+     0,
+     0,
+     4,
+     10,
+     1,
+     0
+    ]
+   },
+   {
+    "id": "Ashford",
+    "mentions": 57,
+    "first_chapter": 1,
+    "by_chapter": [
+     10,
+     12,
+     5,
+     4,
+     2,
+     5,
+     3,
+     11,
+     4,
+     1
+    ]
+   },
+   {
+    "id": "Nicholas",
+    "mentions": 57,
+    "first_chapter": 1,
+    "by_chapter": [
+     1,
+     3,
+     18,
+     1,
+     12,
+     1,
+     3,
+     16,
+     2,
+     0
+    ]
+   },
+   {
+    "id": "Masterson",
+    "mentions": 57,
+    "first_chapter": 1,
+    "by_chapter": [
+     2,
+     23,
+     2,
+     0,
+     21,
+     6,
+     0,
+     1,
+     0,
+     2
+    ]
+   },
+   {
+    "id": "Tony",
+    "mentions": 52,
+    "first_chapter": 4,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     52,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "id": "Brightwood",
+    "mentions": 46,
+    "first_chapter": 1,
+    "by_chapter": [
+     9,
+     2,
+     4,
+     1,
+     0,
+     4,
+     6,
+     11,
+     6,
+     3
+    ]
+   }
+  ],
+  "edges": [
+   {
+    "a": "Bobby",
+    "b": "Merrick",
+    "w": 67
+   },
+   {
+    "a": "Bobby",
+    "b": "Nancy",
+    "w": 52
+   },
+   {
+    "a": "Bobby",
+    "b": "Hudson",
+    "w": 48
+   },
+   {
+    "a": "Helen",
+    "b": "Joyce",
+    "w": 38
+   },
+   {
+    "a": "Bobby",
+    "b": "Helen",
+    "w": 38
+   },
+   {
+    "a": "Hudson",
+    "b": "Nancy",
+    "w": 32
+   },
+   {
+    "a": "Hudson",
+    "b": "Merrick",
+    "w": 31
+   },
+   {
+    "a": "Bobby",
+    "b": "Joyce",
+    "w": 31
+   },
+   {
+    "a": "Ashford",
+    "b": "Nancy",
+    "w": 29
+   },
+   {
+    "a": "Hudson",
+    "b": "Joyce",
+    "w": 29
+   },
+   {
+    "a": "Helen",
+    "b": "Hudson",
+    "w": 29
+   },
+   {
+    "a": "Joyce",
+    "b": "Nancy",
+    "w": 25
+   },
+   {
+    "a": "Helen",
+    "b": "Merrick",
+    "w": 25
+   },
+   {
+    "a": "Ashford",
+    "b": "Bobby",
+    "w": 23
+   },
+   {
+    "a": "Merrick",
+    "b": "Nancy",
+    "w": 23
+   },
+   {
+    "a": "Helen",
+    "b": "Nancy",
+    "w": 23
+   },
+   {
+    "a": "Bobby",
+    "b": "Nicholas",
+    "w": 20
+   },
+   {
+    "a": "Bobby",
+    "b": "Masterson",
+    "w": 19
+   },
+   {
+    "a": "Bobby",
+    "b": "Brightwood",
+    "w": 18
+   },
+   {
+    "a": "Ashford",
+    "b": "Hudson",
+    "w": 17
+   },
+   {
+    "a": "Joyce",
+    "b": "Masterson",
+    "w": 17
+   },
+   {
+    "a": "Brightwood",
+    "b": "Hudson",
+    "w": 16
+   },
+   {
+    "a": "Ashford",
+    "b": "Merrick",
+    "w": 15
+   },
+   {
+    "a": "Ashford",
+    "b": "Joyce",
+    "w": 14
+   },
+   {
+    "a": "Brightwood",
+    "b": "Nancy",
+    "w": 14
+   },
+   {
+    "a": "Ashford",
+    "b": "Brightwood",
+    "w": 14
+   },
+   {
+    "a": "Hudson",
+    "b": "Pyle",
+    "w": 13
+   },
+   {
+    "a": "Joyce",
+    "b": "Merrick",
+    "w": 13
+   },
+   {
+    "a": "Brightwood",
+    "b": "Merrick",
+    "w": 13
+   },
+   {
+    "a": "Hudson",
+    "b": "Masterson",
+    "w": 13
+   },
+   {
+    "a": "Brightwood",
+    "b": "Joyce",
+    "w": 11
+   },
+   {
+    "a": "Helen",
+    "b": "Masterson",
+    "w": 11
+   },
+   {
+    "a": "Brightwood",
+    "b": "Helen",
+    "w": 11
+   },
+   {
+    "a": "Ashford",
+    "b": "Helen",
+    "w": 10
+   },
+   {
+    "a": "Ashford",
+    "b": "Pyle",
+    "w": 8
+   },
+   {
+    "a": "Joyce",
+    "b": "Pyle",
+    "w": 8
+   },
+   {
+    "a": "Merrick",
+    "b": "Nicholas",
+    "w": 8
+   },
+   {
+    "a": "Masterson",
+    "b": "Merrick",
+    "w": 7
+   },
+   {
+    "a": "Bobby",
+    "b": "Tony",
+    "w": 7
+   },
+   {
+    "a": "Brightwood",
+    "b": "Pyle",
+    "w": 6
+   },
+   {
+    "a": "Merrick",
+    "b": "Pyle",
+    "w": 6
+   },
+   {
+    "a": "Masterson",
+    "b": "Nancy",
+    "w": 6
+   },
+   {
+    "a": "Masterson",
+    "b": "Nicholas",
+    "w": 6
+   },
+   {
+    "a": "Nancy",
+    "b": "Pyle",
+    "w": 5
+   },
+   {
+    "a": "Hudson",
+    "b": "Tony",
+    "w": 5
+   },
+   {
+    "a": "Bobby",
+    "b": "Pyle",
+    "w": 5
+   },
+   {
+    "a": "Ashford",
+    "b": "Masterson",
+    "w": 3
+   },
+   {
+    "a": "Brightwood",
+    "b": "Masterson",
+    "w": 3
+   },
+   {
+    "a": "Nancy",
+    "b": "Nicholas",
+    "w": 3
+   },
+   {
+    "a": "Merrick",
+    "b": "Tony",
+    "w": 3
+   }
+  ],
+  "slices": 10,
+  "method": "The most-named proper nouns in HathiTrust's per-page word counts (can include places). Two are linked when named on the same page 3+ times. Columns are tenths of the book."
+ }
+}

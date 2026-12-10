@@ -1,0 +1,748 @@
+{
+ "slug": "all-quiet-on-the-western-front",
+ "source": {
+  "name": "Project Gutenberg",
+  "id": 75011,
+  "title": "All quiet on the Western Front",
+  "url": "https://www.gutenberg.org/ebooks/75011"
+ },
+ "method": "full-text",
+ "auto": true,
+ "role": "page",
+ "label": null,
+ "words": 63607,
+ "sentences": 4661,
+ "hours_silent": 4.2,
+ "hours_aloud": 7.1,
+ "difficulty": {
+  "fk_grade": 5.0,
+  "words_per_sentence": 13.6,
+  "median_sentence": 11,
+  "long_sentence_share": 0.031,
+  "syllables_per_word": 1.3
+ },
+ "sentence_hist": [
+  0.1811,
+  0.3019,
+  0.2075,
+  0.1347,
+  0.0723,
+  0.0397,
+  0.0337,
+  0.0133,
+  0.0159
+ ],
+ "dialogue_share": 0.134,
+ "generated": "2026-12-10",
+ "vocabulary": {
+  "unique_words": 6286,
+  "ttr_1000": 0.432,
+  "rare_share": 0.0314,
+  "distinctive": [
+   {
+    "w": "ller",
+    "n": 61
+   },
+   {
+    "w": "poplars",
+    "n": 8
+   },
+   {
+    "w": "latrine",
+    "n": 8
+   },
+   {
+    "w": "lorries",
+    "n": 16
+   },
+   {
+    "w": "growls",
+    "n": 10
+   },
+   {
+    "w": "groans",
+    "n": 15
+   },
+   {
+    "w": "splinters",
+    "n": 9
+   },
+   {
+    "w": "grins",
+    "n": 8
+   },
+   {
+    "w": "turnip",
+    "n": 8
+   },
+   {
+    "w": "tunic",
+    "n": 12
+   },
+   {
+    "w": "roars",
+    "n": 8
+   },
+   {
+    "w": "bombardment",
+    "n": 21
+   },
+   {
+    "w": "tins",
+    "n": 9
+   },
+   {
+    "w": "craters",
+    "n": 8
+   },
+   {
+    "w": "paces",
+    "n": 11
+   },
+   {
+    "w": "tremble",
+    "n": 8
+   },
+   {
+    "w": "orderly",
+    "n": 20
+   },
+   {
+    "w": "trenches",
+    "n": 23
+   },
+   {
+    "w": "shelling",
+    "n": 10
+   },
+   {
+    "w": "bayonet",
+    "n": 9
+   },
+   {
+    "w": "trench",
+    "n": 30
+   },
+   {
+    "w": "stretcher",
+    "n": 10
+   },
+   {
+    "w": "nearer",
+    "n": 13
+   },
+   {
+    "w": "canteen",
+    "n": 8
+   }
+  ],
+  "words_to_know": [
+   {
+    "w": "lorries",
+    "n": 16
+   },
+   {
+    "w": "groans",
+    "n": 15
+   },
+   {
+    "w": "tunic",
+    "n": 12
+   },
+   {
+    "w": "paces",
+    "n": 11
+   },
+   {
+    "w": "stretcher",
+    "n": 10
+   },
+   {
+    "w": "shelling",
+    "n": 10
+   },
+   {
+    "w": "growls",
+    "n": 10
+   },
+   {
+    "w": "splinters",
+    "n": 9
+   },
+   {
+    "w": "bayonet",
+    "n": 9
+   },
+   {
+    "w": "turnip",
+    "n": 8
+   },
+   {
+    "w": "tremble",
+    "n": 8
+   },
+   {
+    "w": "roars",
+    "n": 8
+   },
+   {
+    "w": "poplars",
+    "n": 8
+   },
+   {
+    "w": "latrine",
+    "n": 8
+   },
+   {
+    "w": "grins",
+    "n": 8
+   },
+   {
+    "w": "feeble",
+    "n": 8
+   },
+   {
+    "w": "craters",
+    "n": 8
+   },
+   {
+    "w": "canteen",
+    "n": 8
+   },
+   {
+    "w": "bandage",
+    "n": 8
+   },
+   {
+    "w": "stagger",
+    "n": 7
+   },
+   {
+    "w": "rations",
+    "n": 7
+   },
+   {
+    "w": "gleam",
+    "n": 7
+   },
+   {
+    "w": "billets",
+    "n": 7
+   },
+   {
+    "w": "retorts",
+    "n": 6
+   },
+   {
+    "w": "munition",
+    "n": 6
+   },
+   {
+    "w": "muffled",
+    "n": 6
+   },
+   {
+    "w": "gurgling",
+    "n": 6
+   },
+   {
+    "w": "bellies",
+    "n": 6
+   },
+   {
+    "w": "barbed",
+    "n": 6
+   },
+   {
+    "w": "bandages",
+    "n": 6
+   }
+  ]
+ },
+ "chapters": [
+  {
+   "n": 1,
+   "label": "CHAPTER I",
+   "title": null,
+   "words": 3941,
+   "aloud_min": 26,
+   "silent_min": 16
+  },
+  {
+   "n": 2,
+   "label": "CHAPTER II",
+   "title": null,
+   "words": 3314,
+   "aloud_min": 22,
+   "silent_min": 13
+  },
+  {
+   "n": 3,
+   "label": "CHAPTER III",
+   "title": "Reinforcements have arrived.  The vacancies have been filled and the",
+   "words": 3292,
+   "aloud_min": 22,
+   "silent_min": 13
+  },
+  {
+   "n": 4,
+   "label": "CHAPTER IV",
+   "title": null,
+   "words": 5316,
+   "aloud_min": 35,
+   "silent_min": 21
+  },
+  {
+   "n": 5,
+   "label": "CHAPTER V",
+   "title": null,
+   "words": 4705,
+   "aloud_min": 31,
+   "silent_min": 19
+  },
+  {
+   "n": 6,
+   "label": "CHAPTER VI",
+   "title": null,
+   "words": 8700,
+   "aloud_min": 58,
+   "silent_min": 35
+  },
+  {
+   "n": 7,
+   "label": "CHAPTER VII",
+   "title": null,
+   "words": 11101,
+   "aloud_min": 74,
+   "silent_min": 44
+  },
+  {
+   "n": 8,
+   "label": "CHAPTER VIII",
+   "title": null,
+   "words": 2546,
+   "aloud_min": 17,
+   "silent_min": 10
+  },
+  {
+   "n": 9,
+   "label": "CHAPTER IX",
+   "title": null,
+   "words": 7001,
+   "aloud_min": 47,
+   "silent_min": 28
+  },
+  {
+   "n": 10,
+   "label": "CHAPTER X",
+   "title": null,
+   "words": 8550,
+   "aloud_min": 57,
+   "silent_min": 34
+  },
+  {
+   "n": 11,
+   "label": "CHAPTER XI",
+   "title": null,
+   "words": 4553,
+   "aloud_min": 30,
+   "silent_min": 18
+  },
+  {
+   "n": 12,
+   "label": "CHAPTER XII",
+   "title": null,
+   "words": 588,
+   "aloud_min": 4,
+   "silent_min": 2
+  }
+ ],
+ "first_line": "We are at rest five miles behind the front.",
+ "arc": {
+  "points": [
+   1.953,
+   1.86,
+   1.736,
+   1.602,
+   1.49,
+   1.319,
+   1.131,
+   0.984,
+   0.877,
+   0.827,
+   0.76,
+   0.779,
+   0.794,
+   0.794,
+   0.748,
+   0.711,
+   0.629,
+   0.523,
+   0.418,
+   0.351,
+   0.229,
+   0.166,
+   0.136,
+   0.158,
+   0.204,
+   0.308,
+   0.386,
+   0.414,
+   0.396,
+   0.349,
+   0.195,
+   0.036,
+   -0.143,
+   -0.386,
+   -0.626,
+   -0.902,
+   -1.169,
+   -1.404,
+   -1.544,
+   -1.474,
+   -1.392,
+   -1.301,
+   -1.081,
+   -0.882,
+   -0.526,
+   -0.126,
+   0.323,
+   0.715,
+   0.957,
+   1.17,
+   1.383,
+   1.473,
+   1.534,
+   1.473,
+   1.388,
+   1.265,
+   1.123,
+   0.955,
+   0.805,
+   0.618,
+   0.486,
+   0.36,
+   0.254,
+   0.076,
+   -0.15,
+   -0.352,
+   -0.468,
+   -0.623,
+   -0.736,
+   -0.914,
+   -1.055,
+   -1.163,
+   -1.123,
+   -1.032,
+   -0.933,
+   -0.831,
+   -0.673,
+   -0.513,
+   -0.257,
+   -0.024,
+   0.169,
+   0.24,
+   0.318,
+   0.408,
+   0.386,
+   0.322,
+   0.185,
+   -0.054,
+   -0.352,
+   -0.639,
+   -0.854,
+   -1.098,
+   -1.407,
+   -1.606,
+   -1.822,
+   -1.935,
+   -2.002,
+   -2.008,
+   -2.007,
+   -2.057
+  ],
+  "chapter_marks": [
+   0.0,
+   6.2,
+   11.41,
+   16.58,
+   24.94,
+   32.34,
+   46.01,
+   63.47,
+   67.47,
+   78.48,
+   91.92,
+   99.08
+  ],
+  "method": "VADER sentence sentiment, 100 equal slices, smoothed, z-scored"
+ },
+ "cast": {
+  "nodes": [
+   {
+    "id": "Kat",
+    "mentions": 163,
+    "first_chapter": 1,
+    "by_chapter": [
+     1,
+     0,
+     18,
+     27,
+     24,
+     15,
+     7,
+     0,
+     29,
+     10,
+     32,
+     0
+    ]
+   },
+   {
+    "id": "Tjaden",
+    "mentions": 104,
+    "first_chapter": 1,
+    "by_chapter": [
+     10,
+     2,
+     11,
+     1,
+     32,
+     9,
+     11,
+     1,
+     18,
+     7,
+     2,
+     0
+    ]
+   },
+   {
+    "id": "Kropp",
+    "mentions": 99,
+    "first_chapter": 1,
+    "by_chapter": [
+     14,
+     8,
+     12,
+     6,
+     27,
+     6,
+     5,
+     0,
+     8,
+     13,
+     0,
+     0
+    ]
+   },
+   {
+    "id": "Albert",
+    "mentions": 69,
+    "first_chapter": 1,
+    "by_chapter": [
+     1,
+     0,
+     1,
+     1,
+     13,
+     2,
+     7,
+     0,
+     14,
+     30,
+     0,
+     0
+    ]
+   },
+   {
+    "id": "Himmelstoss",
+    "mentions": 66,
+    "first_chapter": 1,
+    "by_chapter": [
+     1,
+     13,
+     20,
+     0,
+     24,
+     4,
+     3,
+     1,
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "id": "Haie",
+    "mentions": 46,
+    "first_chapter": 1,
+    "by_chapter": [
+     1,
+     0,
+     13,
+     0,
+     18,
+     9,
+     3,
+     0,
+     1,
+     1,
+     0,
+     0
+    ]
+   },
+   {
+    "id": "Kemmerich",
+    "mentions": 43,
+    "first_chapter": 1,
+    "by_chapter": [
+     18,
+     16,
+     0,
+     2,
+     0,
+     0,
+     4,
+     0,
+     1,
+     1,
+     1,
+     0
+    ]
+   },
+   {
+    "id": "Kantorek",
+    "mentions": 33,
+    "first_chapter": 1,
+    "by_chapter": [
+     5,
+     3,
+     0,
+     0,
+     2,
+     0,
+     22,
+     0,
+     1,
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "id": "Franz",
+    "mentions": 23,
+    "first_chapter": 1,
+    "by_chapter": [
+     5,
+     12,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     6,
+     0,
+     0
+    ]
+   }
+  ],
+  "edges": [
+   {
+    "a": "Himmelstoss",
+    "b": "Tjaden",
+    "w": 17
+   },
+   {
+    "a": "Albert",
+    "b": "Kat",
+    "w": 17
+   },
+   {
+    "a": "Kat",
+    "b": "Kropp",
+    "w": 15
+   },
+   {
+    "a": "Kat",
+    "b": "Tjaden",
+    "w": 13
+   },
+   {
+    "a": "Kropp",
+    "b": "Tjaden",
+    "w": 11
+   },
+   {
+    "a": "Albert",
+    "b": "Kropp",
+    "w": 9
+   },
+   {
+    "a": "Himmelstoss",
+    "b": "Kropp",
+    "w": 9
+   },
+   {
+    "a": "Haie",
+    "b": "Tjaden",
+    "w": 8
+   },
+   {
+    "a": "Haie",
+    "b": "Himmelstoss",
+    "w": 7
+   },
+   {
+    "a": "Albert",
+    "b": "Tjaden",
+    "w": 6
+   },
+   {
+    "a": "Haie",
+    "b": "Kat",
+    "w": 5
+   },
+   {
+    "a": "Franz",
+    "b": "Kemmerich",
+    "w": 4
+   },
+   {
+    "a": "Albert",
+    "b": "Haie",
+    "w": 4
+   },
+   {
+    "a": "Kemmerich",
+    "b": "Kropp",
+    "w": 3
+   },
+   {
+    "a": "Haie",
+    "b": "Kropp",
+    "w": 3
+   },
+   {
+    "a": "Kantorek",
+    "b": "Kropp",
+    "w": 2
+   },
+   {
+    "a": "Albert",
+    "b": "Himmelstoss",
+    "w": 2
+   },
+   {
+    "a": "Haie",
+    "b": "Kemmerich",
+    "w": 2
+   }
+  ],
+  "method": "Name mentions; two characters are linked when named in the same paragraph (2+ times). Names found automatically: the most-named capitalised words, which can include places."
+ }
+}

@@ -1,0 +1,550 @@
+{
+ "slug": "a-clockwork-orange",
+ "source": {
+  "name": "HathiTrust",
+  "id": "mdp.39015004857200",
+  "title": "A clockwork orange.",
+  "url": "https://babel.hathitrust.org/cgi/pt?id=mdp.39015004857200",
+  "edition": "1962"
+ },
+ "method": "word-counts",
+ "auto": true,
+ "role": "page",
+ "label": null,
+ "words": 59345,
+ "sentences": 3386,
+ "pages": 204,
+ "hours_silent": 4.0,
+ "hours_aloud": 6.6,
+ "difficulty": {
+  "fk_grade": 6.3,
+  "words_per_sentence": 17.5,
+  "median_sentence": null,
+  "long_sentence_share": null,
+  "syllables_per_word": 1.28
+ },
+ "dialogue_share": null,
+ "generated": "2026-12-10",
+ "vocabulary": {
+  "unique_words": 5265,
+  "ttr_1000": 0.381,
+  "rare_share": 0.0381,
+  "distinctive": [
+   {
+    "w": "veck",
+    "n": 151
+   },
+   {
+    "w": "horrorshow",
+    "n": 110
+   },
+   {
+    "w": "viddy",
+    "n": 132
+   },
+   {
+    "w": "vonny",
+    "n": 35
+   },
+   {
+    "w": "bolshy",
+    "n": 51
+   },
+   {
+    "w": "devotchka",
+    "n": 32
+   },
+   {
+    "w": "gazetta",
+    "n": 18
+   },
+   {
+    "w": "shoom",
+    "n": 17
+   },
+   {
+    "w": "droogs",
+    "n": 40
+   },
+   {
+    "w": "mesto",
+    "n": 28
+   },
+   {
+    "w": "kots",
+    "n": 10
+   },
+   {
+    "w": "droog",
+    "n": 24
+   },
+   {
+    "w": "moloko",
+    "n": 20
+   },
+   {
+    "w": "plott",
+    "n": 25
+   },
+   {
+    "w": "oddy",
+    "n": 19
+   },
+   {
+    "w": "rozz",
+    "n": 11
+   },
+   {
+    "w": "rooker",
+    "n": 42
+   },
+   {
+    "w": "gloopy",
+    "n": 15
+   },
+   {
+    "w": "noga",
+    "n": 10
+   },
+   {
+    "w": "slovo",
+    "n": 16
+   },
+   {
+    "w": "gulliver",
+    "n": 65
+   },
+   {
+    "w": "starry",
+    "n": 104
+   },
+   {
+    "w": "creech",
+    "n": 12
+   },
+   {
+    "w": "cally",
+    "n": 20
+   }
+  ],
+  "words_to_know": [
+   {
+    "w": "starry",
+    "n": 104
+   },
+   {
+    "w": "gulliver",
+    "n": 65
+   },
+   {
+    "w": "rooker",
+    "n": 42
+   },
+   {
+    "w": "stinking",
+    "n": 23
+   },
+   {
+    "w": "cally",
+    "n": 20
+   },
+   {
+    "w": "millicent",
+    "n": 19
+   },
+   {
+    "w": "howling",
+    "n": 12
+   },
+   {
+    "w": "creech",
+    "n": 12
+   },
+   {
+    "w": "panting",
+    "n": 11
+   },
+   {
+    "w": "grinning",
+    "n": 11
+   },
+   {
+    "w": "boastful",
+    "n": 11
+   },
+   {
+    "w": "snuff",
+    "n": 8
+   },
+   {
+    "w": "carman",
+    "n": 8
+   },
+   {
+    "w": "weepy",
+    "n": 7
+   },
+   {
+    "w": "warders",
+    "n": 7
+   },
+   {
+    "w": "frowning",
+    "n": 7
+   },
+   {
+    "w": "trembling",
+    "n": 6
+   },
+   {
+    "w": "snoring",
+    "n": 6
+   },
+   {
+    "w": "sharps",
+    "n": 6
+   },
+   {
+    "w": "shagged",
+    "n": 6
+   },
+   {
+    "w": "puzzled",
+    "n": 6
+   },
+   {
+    "w": "perverts",
+    "n": 6
+   },
+   {
+    "w": "giggled",
+    "n": 6
+   },
+   {
+    "w": "fisted",
+    "n": 6
+   },
+   {
+    "w": "clack",
+    "n": 6
+   },
+   {
+    "w": "throb",
+    "n": 5
+   },
+   {
+    "w": "pyjamas",
+    "n": 5
+   },
+   {
+    "w": "hooligans",
+    "n": 5
+   },
+   {
+    "w": "ghastly",
+    "n": 5
+   },
+   {
+    "w": "doggie",
+    "n": 5
+   }
+  ]
+ },
+ "arc": {
+  "points": [
+   -0.215,
+   -0.264,
+   -0.279,
+   -0.325,
+   -0.336,
+   -0.412,
+   -0.397,
+   -0.405,
+   -0.324,
+   -0.192,
+   -0.001,
+   0.171,
+   0.367,
+   0.554,
+   0.818,
+   1.0,
+   1.245,
+   1.436,
+   1.573,
+   1.659,
+   1.725,
+   1.825,
+   1.914,
+   1.903,
+   1.917,
+   1.861,
+   1.772,
+   1.657,
+   1.48,
+   1.322,
+   1.124,
+   0.887,
+   0.618,
+   0.322,
+   0.057,
+   -0.164,
+   -0.37,
+   -0.594,
+   -0.807,
+   -1.048,
+   -1.285,
+   -1.388,
+   -1.443,
+   -1.467,
+   -1.465,
+   -1.387,
+   -1.169,
+   -0.991,
+   -0.743,
+   -0.409,
+   -0.142,
+   0.043,
+   0.135,
+   0.118,
+   -0.014,
+   -0.201,
+   -0.299,
+   -0.451,
+   -0.672,
+   -0.886,
+   -0.976,
+   -1.01,
+   -0.943,
+   -0.778,
+   -0.658,
+   -0.587,
+   -0.506,
+   -0.446,
+   -0.435,
+   -0.56,
+   -0.681,
+   -0.807,
+   -0.971,
+   -1.073,
+   -1.203,
+   -1.31,
+   -1.351,
+   -1.334,
+   -1.204,
+   -1.076,
+   -0.959,
+   -0.843,
+   -0.748,
+   -0.601,
+   -0.425,
+   -0.24,
+   -0.06,
+   0.102,
+   0.271,
+   0.422,
+   0.638,
+   0.863,
+   1.038,
+   1.172,
+   1.25,
+   1.32,
+   1.366,
+   1.415,
+   1.49,
+   1.484
+  ],
+  "chapter_marks": [],
+  "method": "VADER word sentiment on each page's word counts (no text), 100 equal slices, smoothed, z-scored"
+ },
+ "cast": {
+  "nodes": [
+   {
+    "id": "Georgie",
+    "mentions": 64,
+    "first_chapter": 1,
+    "by_chapter": [
+     9,
+     15,
+     23,
+     12,
+     2,
+     0,
+     0,
+     1,
+     0,
+     2
+    ]
+   },
+   {
+    "id": "Pete",
+    "mentions": 55,
+    "first_chapter": 1,
+    "by_chapter": [
+     13,
+     7,
+     10,
+     5,
+     0,
+     1,
+     0,
+     4,
+     0,
+     15
+    ]
+   },
+   {
+    "id": "Alex",
+    "mentions": 40,
+    "first_chapter": 1,
+    "by_chapter": [
+     3,
+     3,
+     8,
+     7,
+     0,
+     2,
+     0,
+     3,
+     2,
+     12
+    ]
+   },
+   {
+    "id": "Brodsky",
+    "mentions": 39,
+    "first_chapter": 5,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     0,
+     3,
+     17,
+     18,
+     1,
+     0,
+     0
+    ]
+   },
+   {
+    "id": "Billyboy",
+    "mentions": 25,
+    "first_chapter": 1,
+    "by_chapter": [
+     12,
+     1,
+     0,
+     0,
+     0,
+     0,
+     0,
+     11,
+     1,
+     0
+    ]
+   },
+   {
+    "id": "Branom",
+    "mentions": 22,
+    "first_chapter": 6,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     15,
+     6,
+     1,
+     0,
+     0
+    ]
+   },
+   {
+    "id": "Governor",
+    "mentions": 19,
+    "first_chapter": 5,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     0,
+     16,
+     0,
+     3,
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "id": "Joe",
+    "mentions": 17,
+    "first_chapter": 1,
+    "by_chapter": [
+     1,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     15,
+     0,
+     1
+    ]
+   },
+   {
+    "id": "Deltoid",
+    "mentions": 15,
+    "first_chapter": 2,
+    "by_chapter": [
+     0,
+     3,
+     6,
+     6,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   }
+  ],
+  "edges": [
+   {
+    "a": "Georgie",
+    "b": "Pete",
+    "w": 22
+   },
+   {
+    "a": "Branom",
+    "b": "Brodsky",
+    "w": 10
+   },
+   {
+    "a": "Alex",
+    "b": "Pete",
+    "w": 9
+   },
+   {
+    "a": "Alex",
+    "b": "Georgie",
+    "w": 6
+   },
+   {
+    "a": "Alex",
+    "b": "Deltoid",
+    "w": 5
+   },
+   {
+    "a": "Brodsky",
+    "b": "Governor",
+    "w": 5
+   }
+  ],
+  "slices": 10,
+  "method": "The most-named proper nouns in HathiTrust's per-page word counts (can include places). Two are linked when named on the same page 3+ times. Columns are tenths of the book."
+ }
+}

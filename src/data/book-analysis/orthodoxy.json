@@ -1,0 +1,552 @@
+{
+ "slug": "orthodoxy",
+ "source": {
+  "name": "Project Gutenberg",
+  "id": 16769,
+  "title": "Orthodoxy",
+  "url": "https://www.gutenberg.org/ebooks/16769"
+ },
+ "method": "full-text",
+ "auto": true,
+ "role": "page",
+ "label": null,
+ "words": 63845,
+ "sentences": 3109,
+ "hours_silent": 4.3,
+ "hours_aloud": 7.1,
+ "difficulty": {
+  "fk_grade": 9.5,
+  "words_per_sentence": 20.5,
+  "median_sentence": 19,
+  "long_sentence_share": 0.052,
+  "syllables_per_word": 1.45
+ },
+ "sentence_hist": [
+  0.0187,
+  0.1232,
+  0.2216,
+  0.2139,
+  0.1586,
+  0.1164,
+  0.0994,
+  0.0338,
+  0.0145
+ ],
+ "dialogue_share": 0.05,
+ "generated": "2026-12-10",
+ "vocabulary": {
+  "unique_words": 6607,
+  "ttr_1000": 0.402,
+  "rare_share": 0.0293,
+  "distinctive": [
+   {
+    "w": "moderns",
+    "n": 11
+   },
+   {
+    "w": "pantheism",
+    "n": 8
+   },
+   {
+    "w": "fairyland",
+    "n": 14
+   },
+   {
+    "w": "sceptic",
+    "n": 17
+   },
+   {
+    "w": "pessimist",
+    "n": 22
+   },
+   {
+    "w": "materialist",
+    "n": 18
+   },
+   {
+    "w": "sceptics",
+    "n": 8
+   },
+   {
+    "w": "creeds",
+    "n": 12
+   },
+   {
+    "w": "rationalist",
+    "n": 9
+   },
+   {
+    "w": "agnostic",
+    "n": 22
+   },
+   {
+    "w": "optimist",
+    "n": 20
+   },
+   {
+    "w": "pessimism",
+    "n": 15
+   },
+   {
+    "w": "medi",
+    "n": 10
+   },
+   {
+    "w": "materialism",
+    "n": 13
+   },
+   {
+    "w": "madman",
+    "n": 17
+   },
+   {
+    "w": "orthodoxy",
+    "n": 18
+   },
+   {
+    "w": "cosmos",
+    "n": 30
+   },
+   {
+    "w": "aristocracy",
+    "n": 14
+   },
+   {
+    "w": "boyhood",
+    "n": 8
+   },
+   {
+    "w": "dogma",
+    "n": 12
+   },
+   {
+    "w": "miracles",
+    "n": 36
+   },
+   {
+    "w": "creed",
+    "n": 29
+   },
+   {
+    "w": "sane",
+    "n": 26
+   },
+   {
+    "w": "pagan",
+    "n": 20
+   }
+  ],
+  "words_to_know": [
+   {
+    "w": "pessimist",
+    "n": 22
+   },
+   {
+    "w": "agnostic",
+    "n": 22
+   },
+   {
+    "w": "optimist",
+    "n": 20
+   },
+   {
+    "w": "orthodoxy",
+    "n": 18
+   },
+   {
+    "w": "materialist",
+    "n": 18
+   },
+   {
+    "w": "sceptic",
+    "n": 17
+   },
+   {
+    "w": "madman",
+    "n": 17
+   },
+   {
+    "w": "pessimism",
+    "n": 15
+   },
+   {
+    "w": "fairyland",
+    "n": 14
+   },
+   {
+    "w": "aristocracy",
+    "n": 14
+   },
+   {
+    "w": "materialism",
+    "n": 13
+   },
+   {
+    "w": "dogma",
+    "n": 12
+   },
+   {
+    "w": "creeds",
+    "n": 12
+   },
+   {
+    "w": "moderns",
+    "n": 11
+   },
+   {
+    "w": "morbid",
+    "n": 10
+   },
+   {
+    "w": "rationalist",
+    "n": 9
+   },
+   {
+    "w": "sceptics",
+    "n": 8
+   },
+   {
+    "w": "philosophies",
+    "n": 8
+   },
+   {
+    "w": "pessimistic",
+    "n": 8
+   },
+   {
+    "w": "pantheism",
+    "n": 8
+   },
+   {
+    "w": "boyhood",
+    "n": 8
+   },
+   {
+    "w": "worshippers",
+    "n": 7
+   },
+   {
+    "w": "scepticism",
+    "n": 7
+   },
+   {
+    "w": "philosophic",
+    "n": 7
+   },
+   {
+    "w": "mysticism",
+    "n": 7
+   },
+   {
+    "w": "imitate",
+    "n": 7
+   },
+   {
+    "w": "dogmas",
+    "n": 7
+   },
+   {
+    "w": "doctrines",
+    "n": 7
+   },
+   {
+    "w": "wildest",
+    "n": 6
+   },
+   {
+    "w": "vices",
+    "n": 6
+   }
+  ]
+ },
+ "chapters": [
+  {
+   "n": 1,
+   "label": "CHAPTER I.",
+   "title": "--_Introduction in Defence of Everything Else_",
+   "words": 1900,
+   "aloud_min": 13,
+   "silent_min": 8
+  },
+  {
+   "n": 2,
+   "label": "CHAPTER II.",
+   "title": "--_The Maniac_",
+   "words": 6764,
+   "aloud_min": 45,
+   "silent_min": 27
+  },
+  {
+   "n": 3,
+   "label": "CHAPTER III.",
+   "title": "--_The Suicide of Thought_",
+   "words": 6399,
+   "aloud_min": 43,
+   "silent_min": 26
+  },
+  {
+   "n": 4,
+   "label": "CHAPTER IV",
+   "title": "--_The Ethics of Elfland_",
+   "words": 8558,
+   "aloud_min": 57,
+   "silent_min": 34
+  },
+  {
+   "n": 5,
+   "label": "CHAPTER V.",
+   "title": "--_The Flag of the World_",
+   "words": 6528,
+   "aloud_min": 44,
+   "silent_min": 26
+  },
+  {
+   "n": 6,
+   "label": "CHAPTER VI.",
+   "title": "--_The Paradoxes of Christianity_",
+   "words": 1917,
+   "aloud_min": 13,
+   "silent_min": 8
+  },
+  {
+   "n": 7,
+   "label": "Chapter II.",
+   "title": ", they began to prove to me that it was a great deal too",
+   "words": 6879,
+   "aloud_min": 46,
+   "silent_min": 28
+  },
+  {
+   "n": 8,
+   "label": "CHAPTER VII.",
+   "title": "--_The Eternal Revolution_",
+   "words": 9416,
+   "aloud_min": 63,
+   "silent_min": 38
+  },
+  {
+   "n": 9,
+   "label": "CHAPTER VIII.",
+   "title": "--_The Romance of Orthodoxy_",
+   "words": 6899,
+   "aloud_min": 46,
+   "silent_min": 28
+  },
+  {
+   "n": 10,
+   "label": "CHAPTER IX.",
+   "title": "--_Authority and the Adventurer_",
+   "words": 8585,
+   "aloud_min": 57,
+   "silent_min": 34
+  }
+ ],
+ "first_line": "The only possible excuse for this book is that it is an answer to a challenge.",
+ "arc": {
+  "points": [
+   -0.252,
+   -0.383,
+   -0.508,
+   -0.616,
+   -0.677,
+   -0.795,
+   -0.881,
+   -0.93,
+   -1.06,
+   -1.139,
+   -1.168,
+   -1.13,
+   -1.047,
+   -1.08,
+   -1.159,
+   -1.249,
+   -1.255,
+   -1.163,
+   -1.134,
+   -1.033,
+   -0.997,
+   -0.954,
+   -0.714,
+   -0.452,
+   -0.169,
+   0.033,
+   0.178,
+   0.361,
+   0.502,
+   0.666,
+   0.755,
+   0.736,
+   0.76,
+   0.701,
+   0.584,
+   0.528,
+   0.451,
+   0.325,
+   0.22,
+   0.14,
+   0.071,
+   -0.135,
+   -0.229,
+   -0.223,
+   -0.301,
+   -0.451,
+   -0.609,
+   -0.845,
+   -1.085,
+   -1.347,
+   -1.49,
+   -1.633,
+   -1.771,
+   -1.833,
+   -1.757,
+   -1.567,
+   -1.276,
+   -0.95,
+   -0.601,
+   -0.286,
+   -0.009,
+   0.254,
+   0.491,
+   0.652,
+   0.732,
+   0.764,
+   0.796,
+   0.862,
+   0.96,
+   1.032,
+   1.113,
+   1.219,
+   1.358,
+   1.551,
+   1.735,
+   1.877,
+   1.945,
+   1.952,
+   1.989,
+   1.997,
+   1.955,
+   1.884,
+   1.666,
+   1.42,
+   1.185,
+   0.916,
+   0.688,
+   0.473,
+   0.247,
+   0.024,
+   -0.18,
+   -0.258,
+   -0.268,
+   -0.26,
+   -0.138,
+   0.02,
+   0.051,
+   0.105,
+   0.201,
+   0.32
+  ],
+  "chapter_marks": [
+   0.0,
+   2.98,
+   13.57,
+   23.59,
+   37.0,
+   47.22,
+   50.22,
+   61.0,
+   75.75,
+   86.55
+  ],
+  "method": "VADER sentence sentiment, 100 equal slices, smoothed, z-scored"
+ },
+ "cast": {
+  "nodes": [
+   {
+    "id": "Christianity",
+    "mentions": 159,
+    "first_chapter": 2,
+    "by_chapter": [
+     0,
+     2,
+     2,
+     1,
+     24,
+     12,
+     53,
+     16,
+     19,
+     30
+    ]
+   },
+   {
+    "id": "England",
+    "mentions": 20,
+    "first_chapter": 1,
+    "by_chapter": [
+     4,
+     3,
+     2,
+     0,
+     6,
+     0,
+     1,
+     3,
+     0,
+     1
+    ]
+   },
+   {
+    "id": "Europe",
+    "mentions": 17,
+    "first_chapter": 1,
+    "by_chapter": [
+     1,
+     0,
+     1,
+     0,
+     0,
+     0,
+     4,
+     3,
+     3,
+     5
+    ]
+   },
+   {
+    "id": "Christians",
+    "mentions": 16,
+    "first_chapter": 1,
+    "by_chapter": [
+     1,
+     1,
+     0,
+     0,
+     2,
+     0,
+     8,
+     0,
+     0,
+     4
+    ]
+   }
+  ],
+  "edges": [
+   {
+    "a": "Christianity",
+    "b": "Christians",
+    "w": 7
+   },
+   {
+    "a": "Christianity",
+    "b": "Europe",
+    "w": 6
+   },
+   {
+    "a": "England",
+    "b": "Europe",
+    "w": 2
+   }
+  ],
+  "method": "Name mentions; two characters are linked when named in the same paragraph (2+ times). Names found automatically: the most-named capitalised words, which can include places."
+ }
+}

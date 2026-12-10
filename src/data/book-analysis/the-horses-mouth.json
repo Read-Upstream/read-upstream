@@ -1,0 +1,826 @@
+{
+ "slug": "the-horses-mouth",
+ "source": {
+  "name": "HathiTrust",
+  "id": "mdp.49015000927336",
+  "title": "The horse's mouth, a novel / by Joyce Cary.",
+  "url": "https://babel.hathitrust.org/cgi/pt?id=mdp.49015000927336",
+  "edition": "1944"
+ },
+ "method": "word-counts",
+ "auto": true,
+ "role": "page",
+ "label": null,
+ "words": 141224,
+ "sentences": 13199,
+ "pages": 316,
+ "hours_silent": 9.4,
+ "hours_aloud": 15.7,
+ "difficulty": {
+  "fk_grade": 3.5,
+  "words_per_sentence": 10.7,
+  "median_sentence": null,
+  "long_sentence_share": null,
+  "syllables_per_word": 1.27
+ },
+ "dialogue_share": null,
+ "generated": "2026-12-10",
+ "vocabulary": {
+  "unique_words": 8700,
+  "ttr_1000": 0.397,
+  "rare_share": 0.0296,
+  "distinctive": [
+   {
+    "w": "frypan",
+    "n": 12
+   },
+   {
+    "w": "blackguard",
+    "n": 12
+   },
+   {
+    "w": "scullery",
+    "n": 13
+   },
+   {
+    "w": "ladyship",
+    "n": 26
+   },
+   {
+    "w": "daresay",
+    "n": 17
+   },
+   {
+    "w": "sixpence",
+    "n": 23
+   },
+   {
+    "w": "dustbin",
+    "n": 12
+   },
+   {
+    "w": "overcoat",
+    "n": 15
+   },
+   {
+    "w": "guineas",
+    "n": 44
+   },
+   {
+    "w": "waistcoat",
+    "n": 10
+   },
+   {
+    "w": "chap",
+    "n": 80
+   },
+   {
+    "w": "canvases",
+    "n": 14
+   },
+   {
+    "w": "chaps",
+    "n": 15
+   },
+   {
+    "w": "shilling",
+    "n": 16
+   },
+   {
+    "w": "reproductions",
+    "n": 9
+   },
+   {
+    "w": "spectacles",
+    "n": 11
+   },
+   {
+    "w": "rascal",
+    "n": 10
+   },
+   {
+    "w": "indignation",
+    "n": 10
+   },
+   {
+    "w": "willows",
+    "n": 8
+   },
+   {
+    "w": "panting",
+    "n": 8
+   },
+   {
+    "w": "millionaires",
+    "n": 17
+   },
+   {
+    "w": "bosom",
+    "n": 8
+   },
+   {
+    "w": "mustache",
+    "n": 17
+   },
+   {
+    "w": "canvas",
+    "n": 58
+   }
+  ],
+  "words_to_know": [
+   {
+    "w": "guineas",
+    "n": 44
+   },
+   {
+    "w": "ladyship",
+    "n": 26
+   },
+   {
+    "w": "sixpence",
+    "n": 23
+   },
+   {
+    "w": "daresay",
+    "n": 17
+   },
+   {
+    "w": "shilling",
+    "n": 16
+   },
+   {
+    "w": "overcoat",
+    "n": 15
+   },
+   {
+    "w": "chaps",
+    "n": 15
+   },
+   {
+    "w": "canvases",
+    "n": 14
+   },
+   {
+    "w": "scullery",
+    "n": 13
+   },
+   {
+    "w": "dustbin",
+    "n": 12
+   },
+   {
+    "w": "blackguard",
+    "n": 12
+   },
+   {
+    "w": "spectacles",
+    "n": 11
+   },
+   {
+    "w": "waistcoat",
+    "n": 10
+   },
+   {
+    "w": "trembling",
+    "n": 10
+   },
+   {
+    "w": "rascal",
+    "n": 10
+   },
+   {
+    "w": "ladders",
+    "n": 10
+   },
+   {
+    "w": "indignation",
+    "n": 10
+   },
+   {
+    "w": "reproductions",
+    "n": 9
+   },
+   {
+    "w": "willows",
+    "n": 8
+   },
+   {
+    "w": "shillings",
+    "n": 8
+   },
+   {
+    "w": "panting",
+    "n": 8
+   },
+   {
+    "w": "grievance",
+    "n": 8
+   },
+   {
+    "w": "bosom",
+    "n": 8
+   },
+   {
+    "w": "telephoning",
+    "n": 7
+   },
+   {
+    "w": "propped",
+    "n": 7
+   },
+   {
+    "w": "whistling",
+    "n": 6
+   },
+   {
+    "w": "walruses",
+    "n": 6
+   },
+   {
+    "w": "walrus",
+    "n": 6
+   },
+   {
+    "w": "teapot",
+    "n": 6
+   },
+   {
+    "w": "snuff",
+    "n": 6
+   }
+  ]
+ },
+ "arc": {
+  "points": [
+   -0.101,
+   -0.107,
+   -0.071,
+   -0.032,
+   0.037,
+   0.158,
+   0.302,
+   0.313,
+   0.349,
+   0.32,
+   0.248,
+   0.118,
+   -0.001,
+   -0.197,
+   -0.48,
+   -0.719,
+   -0.798,
+   -0.913,
+   -0.831,
+   -0.616,
+   -0.391,
+   -0.172,
+   0.105,
+   0.573,
+   1.03,
+   1.423,
+   1.74,
+   1.878,
+   1.967,
+   2.052,
+   2.133,
+   2.164,
+   2.052,
+   1.727,
+   1.372,
+   1.105,
+   0.856,
+   0.614,
+   0.489,
+   0.335,
+   0.297,
+   0.344,
+   0.656,
+   0.989,
+   1.284,
+   1.575,
+   1.779,
+   1.741,
+   1.716,
+   1.542,
+   1.204,
+   0.766,
+   0.333,
+   -0.098,
+   -0.456,
+   -0.601,
+   -0.558,
+   -0.525,
+   -0.49,
+   -0.308,
+   -0.154,
+   0.002,
+   0.113,
+   0.146,
+   -0.164,
+   -0.491,
+   -0.806,
+   -1.077,
+   -1.343,
+   -1.562,
+   -1.798,
+   -1.939,
+   -1.953,
+   -1.747,
+   -1.571,
+   -1.286,
+   -0.968,
+   -0.848,
+   -0.741,
+   -0.541,
+   -0.407,
+   -0.472,
+   -0.462,
+   -0.446,
+   -0.497,
+   -0.521,
+   -0.404,
+   -0.354,
+   -0.493,
+   -0.591,
+   -0.451,
+   -0.416,
+   -0.406,
+   -0.567,
+   -0.835,
+   -0.989,
+   -1.063,
+   -1.013,
+   -0.971,
+   -1.139
+  ],
+  "chapter_marks": [],
+  "method": "VADER word sentiment on each page's word counts (no text), 100 equal slices, smoothed, z-scored"
+ },
+ "cast": {
+  "nodes": [
+   {
+    "id": "Sara",
+    "mentions": 360,
+    "first_chapter": 1,
+    "by_chapter": [
+     63,
+     28,
+     71,
+     13,
+     1,
+     31,
+     37,
+     1,
+     91,
+     24
+    ]
+   },
+   {
+    "id": "Jimson",
+    "mentions": 312,
+    "first_chapter": 1,
+    "by_chapter": [
+     55,
+     36,
+     20,
+     35,
+     38,
+     30,
+     25,
+     24,
+     19,
+     30
+    ]
+   },
+   {
+    "id": "Coker",
+    "mentions": 270,
+    "first_chapter": 1,
+    "by_chapter": [
+     108,
+     17,
+     42,
+     66,
+     6,
+     10,
+     0,
+     15,
+     3,
+     3
+    ]
+   },
+   {
+    "id": "Nosy",
+    "mentions": 210,
+    "first_chapter": 1,
+    "by_chapter": [
+     3,
+     9,
+     0,
+     1,
+     1,
+     62,
+     10,
+     54,
+     38,
+     32
+    ]
+   },
+   {
+    "id": "Gulley",
+    "mentions": 183,
+    "first_chapter": 1,
+    "by_chapter": [
+     18,
+     14,
+     32,
+     16,
+     7,
+     11,
+     32,
+     5,
+     27,
+     21
+    ]
+   },
+   {
+    "id": "Hickson",
+    "mentions": 139,
+    "first_chapter": 1,
+    "by_chapter": [
+     16,
+     14,
+     13,
+     49,
+     11,
+     6,
+     4,
+     2,
+     21,
+     3
+    ]
+   },
+   {
+    "id": "Cokey",
+    "mentions": 137,
+    "first_chapter": 1,
+    "by_chapter": [
+     1,
+     9,
+     16,
+     25,
+     0,
+     15,
+     0,
+     30,
+     9,
+     32
+    ]
+   },
+   {
+    "id": "Plant",
+    "mentions": 130,
+    "first_chapter": 1,
+    "by_chapter": [
+     7,
+     9,
+     12,
+     24,
+     59,
+     2,
+     3,
+     13,
+     1,
+     0
+    ]
+   },
+   {
+    "id": "Rozzie",
+    "mentions": 125,
+    "first_chapter": 3,
+    "by_chapter": [
+     0,
+     0,
+     19,
+     0,
+     0,
+     1,
+     3,
+     0,
+     101,
+     1
+    ]
+   },
+   {
+    "id": "Plantie",
+    "mentions": 102,
+    "first_chapter": 2,
+    "by_chapter": [
+     0,
+     25,
+     48,
+     1,
+     4,
+     0,
+     3,
+     21,
+     0,
+     0
+    ]
+   },
+   {
+    "id": "William",
+    "mentions": 98,
+    "first_chapter": 1,
+    "by_chapter": [
+     4,
+     0,
+     0,
+     0,
+     34,
+     17,
+     18,
+     18,
+     4,
+     3
+    ]
+   },
+   {
+    "id": "Lolie",
+    "mentions": 70,
+    "first_chapter": 7,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     67,
+     2,
+     1,
+     0
+    ]
+   }
+  ],
+  "edges": [
+   {
+    "a": "Gulley",
+    "b": "Sara",
+    "w": 49
+   },
+   {
+    "a": "Gulley",
+    "b": "Jimson",
+    "w": 40
+   },
+   {
+    "a": "Hickson",
+    "b": "Jimson",
+    "w": 40
+   },
+   {
+    "a": "Coker",
+    "b": "Jimson",
+    "w": 39
+   },
+   {
+    "a": "Jimson",
+    "b": "Nosy",
+    "w": 32
+   },
+   {
+    "a": "Jimson",
+    "b": "Plant",
+    "w": 31
+   },
+   {
+    "a": "Jimson",
+    "b": "Sara",
+    "w": 28
+   },
+   {
+    "a": "Coker",
+    "b": "Sara",
+    "w": 26
+   },
+   {
+    "a": "Coker",
+    "b": "Hickson",
+    "w": 26
+   },
+   {
+    "a": "Hickson",
+    "b": "Sara",
+    "w": 25
+   },
+   {
+    "a": "Cokey",
+    "b": "Jimson",
+    "w": 25
+   },
+   {
+    "a": "Coker",
+    "b": "Cokey",
+    "w": 25
+   },
+   {
+    "a": "Gulley",
+    "b": "Hickson",
+    "w": 22
+   },
+   {
+    "a": "Rozzie",
+    "b": "Sara",
+    "w": 21
+   },
+   {
+    "a": "Jimson",
+    "b": "William",
+    "w": 21
+   },
+   {
+    "a": "Jimson",
+    "b": "Plantie",
+    "w": 20
+   },
+   {
+    "a": "Gulley",
+    "b": "Rozzie",
+    "w": 18
+   },
+   {
+    "a": "Coker",
+    "b": "Gulley",
+    "w": 17
+   },
+   {
+    "a": "Plant",
+    "b": "Plantie",
+    "w": 16
+   },
+   {
+    "a": "Nosy",
+    "b": "William",
+    "w": 16
+   },
+   {
+    "a": "Cokey",
+    "b": "Sara",
+    "w": 12
+   },
+   {
+    "a": "Cokey",
+    "b": "Hickson",
+    "w": 11
+   },
+   {
+    "a": "Cokey",
+    "b": "Nosy",
+    "w": 11
+   },
+   {
+    "a": "Coker",
+    "b": "Plant",
+    "w": 10
+   },
+   {
+    "a": "Gulley",
+    "b": "Nosy",
+    "w": 9
+   },
+   {
+    "a": "Gulley",
+    "b": "William",
+    "w": 7
+   },
+   {
+    "a": "Hickson",
+    "b": "Plant",
+    "w": 7
+   },
+   {
+    "a": "Hickson",
+    "b": "William",
+    "w": 7
+   },
+   {
+    "a": "Jimson",
+    "b": "Lolie",
+    "w": 7
+   },
+   {
+    "a": "Coker",
+    "b": "William",
+    "w": 6
+   },
+   {
+    "a": "Coker",
+    "b": "Nosy",
+    "w": 6
+   },
+   {
+    "a": "Cokey",
+    "b": "Plant",
+    "w": 6
+   },
+   {
+    "a": "Cokey",
+    "b": "Gulley",
+    "w": 5
+   },
+   {
+    "a": "Coker",
+    "b": "Plantie",
+    "w": 5
+   },
+   {
+    "a": "Plantie",
+    "b": "Sara",
+    "w": 5
+   },
+   {
+    "a": "Plant",
+    "b": "Sara",
+    "w": 5
+   },
+   {
+    "a": "Lolie",
+    "b": "Nosy",
+    "w": 5
+   },
+   {
+    "a": "Sara",
+    "b": "William",
+    "w": 4
+   },
+   {
+    "a": "Nosy",
+    "b": "Plant",
+    "w": 4
+   },
+   {
+    "a": "Hickson",
+    "b": "Plantie",
+    "w": 4
+   },
+   {
+    "a": "Gulley",
+    "b": "Plantie",
+    "w": 4
+   },
+   {
+    "a": "Gulley",
+    "b": "Plant",
+    "w": 4
+   },
+   {
+    "a": "Hickson",
+    "b": "Nosy",
+    "w": 4
+   },
+   {
+    "a": "Hickson",
+    "b": "Rozzie",
+    "w": 4
+   },
+   {
+    "a": "Lolie",
+    "b": "William",
+    "w": 4
+   },
+   {
+    "a": "Nosy",
+    "b": "Sara",
+    "w": 4
+   },
+   {
+    "a": "Nosy",
+    "b": "Plantie",
+    "w": 3
+   },
+   {
+    "a": "Plantie",
+    "b": "William",
+    "w": 3
+   },
+   {
+    "a": "Lolie",
+    "b": "Sara",
+    "w": 3
+   },
+   {
+    "a": "Lolie",
+    "b": "Plantie",
+    "w": 3
+   },
+   {
+    "a": "Cokey",
+    "b": "Plantie",
+    "w": 3
+   }
+  ],
+  "slices": 10,
+  "method": "The most-named proper nouns in HathiTrust's per-page word counts (can include places). Two are linked when named on the same page 3+ times. Columns are tenths of the book."
+ }
+}

@@ -1,0 +1,886 @@
+{
+ "slug": "rebecca",
+ "source": {
+  "name": "HathiTrust",
+  "id": "uc1.32106007991901",
+  "title": "Rebecca.",
+  "url": "https://babel.hathitrust.org/cgi/pt?id=uc1.32106007991901",
+  "edition": "1938"
+ },
+ "method": "word-counts",
+ "auto": true,
+ "role": "page",
+ "label": null,
+ "words": 156255,
+ "sentences": 13476,
+ "pages": 365,
+ "hours_silent": 10.4,
+ "hours_aloud": 17.4,
+ "difficulty": {
+  "fk_grade": 4.0,
+  "words_per_sentence": 11.6,
+  "median_sentence": null,
+  "long_sentence_share": null,
+  "syllables_per_word": 1.28
+ },
+ "dialogue_share": null,
+ "generated": "2026-12-10",
+ "vocabulary": {
+  "unique_words": 7947,
+  "ttr_1000": 0.385,
+  "rare_share": 0.0246,
+  "distinctive": [
+   {
+    "w": "lorgnette",
+    "n": 8
+   },
+   {
+    "w": "leant",
+    "n": 30
+   },
+   {
+    "w": "nightdress",
+    "n": 10
+   },
+   {
+    "w": "rhododendrons",
+    "n": 14
+   },
+   {
+    "w": "mantelpiece",
+    "n": 18
+   },
+   {
+    "w": "slanting",
+    "n": 10
+   },
+   {
+    "w": "bluebells",
+    "n": 9
+   },
+   {
+    "w": "azaleas",
+    "n": 10
+   },
+   {
+    "w": "glanced",
+    "n": 60
+   },
+   {
+    "w": "minstrels",
+    "n": 10
+   },
+   {
+    "w": "lawns",
+    "n": 53
+   },
+   {
+    "w": "headland",
+    "n": 16
+   },
+   {
+    "w": "furtive",
+    "n": 10
+   },
+   {
+    "w": "archway",
+    "n": 13
+   },
+   {
+    "w": "hesitated",
+    "n": 29
+   },
+   {
+    "w": "knelt",
+    "n": 15
+   },
+   {
+    "w": "frock",
+    "n": 18
+   },
+   {
+    "w": "shingle",
+    "n": 18
+   },
+   {
+    "w": "glancing",
+    "n": 19
+   },
+   {
+    "w": "handkerchief",
+    "n": 27
+   },
+   {
+    "w": "shyness",
+    "n": 11
+   },
+   {
+    "w": "frightful",
+    "n": 9
+   },
+   {
+    "w": "bracken",
+    "n": 8
+   },
+   {
+    "w": "scones",
+    "n": 9
+   }
+  ],
+  "words_to_know": [
+   {
+    "w": "glanced",
+    "n": 60
+   },
+   {
+    "w": "lawns",
+    "n": 53
+   },
+   {
+    "w": "leant",
+    "n": 30
+   },
+   {
+    "w": "hesitated",
+    "n": 29
+   },
+   {
+    "w": "handkerchief",
+    "n": 27
+   },
+   {
+    "w": "glancing",
+    "n": 19
+   },
+   {
+    "w": "shingle",
+    "n": 18
+   },
+   {
+    "w": "mantelpiece",
+    "n": 18
+   },
+   {
+    "w": "inquest",
+    "n": 18
+   },
+   {
+    "w": "frock",
+    "n": 18
+   },
+   {
+    "w": "headland",
+    "n": 16
+   },
+   {
+    "w": "knelt",
+    "n": 15
+   },
+   {
+    "w": "rhododendrons",
+    "n": 14
+   },
+   {
+    "w": "cupid",
+    "n": 14
+   },
+   {
+    "w": "shutters",
+    "n": 13
+   },
+   {
+    "w": "lilac",
+    "n": 13
+   },
+   {
+    "w": "crypt",
+    "n": 13
+   },
+   {
+    "w": "archway",
+    "n": 13
+   },
+   {
+    "w": "flushed",
+    "n": 12
+   },
+   {
+    "w": "whistling",
+    "n": 11
+   },
+   {
+    "w": "shyness",
+    "n": 11
+   },
+   {
+    "w": "gardeners",
+    "n": 11
+   },
+   {
+    "w": "curiously",
+    "n": 11
+   },
+   {
+    "w": "trembling",
+    "n": 10
+   },
+   {
+    "w": "slanting",
+    "n": 10
+   },
+   {
+    "w": "shone",
+    "n": 10
+   },
+   {
+    "w": "peering",
+    "n": 10
+   },
+   {
+    "w": "murmur",
+    "n": 10
+   },
+   {
+    "w": "minstrels",
+    "n": 10
+   },
+   {
+    "w": "mackintosh",
+    "n": 10
+   }
+  ]
+ },
+ "arc": {
+  "points": [
+   -0.329,
+   -0.268,
+   -0.203,
+   -0.148,
+   -0.122,
+   -0.076,
+   0.001,
+   0.098,
+   0.225,
+   0.361,
+   0.501,
+   0.645,
+   0.813,
+   1.042,
+   1.277,
+   1.393,
+   1.491,
+   1.558,
+   1.59,
+   1.574,
+   1.534,
+   1.377,
+   1.11,
+   0.833,
+   0.707,
+   0.544,
+   0.328,
+   0.152,
+   -0.025,
+   -0.218,
+   -0.25,
+   -0.18,
+   -0.056,
+   -0.062,
+   -0.062,
+   -0.003,
+   0.001,
+   -0.03,
+   -0.029,
+   -0.05,
+   -0.087,
+   -0.147,
+   -0.119,
+   -0.04,
+   0.068,
+   0.255,
+   0.554,
+   0.876,
+   1.069,
+   1.232,
+   1.423,
+   1.573,
+   1.693,
+   1.762,
+   1.745,
+   1.63,
+   1.419,
+   1.303,
+   1.138,
+   0.929,
+   0.708,
+   0.425,
+   0.125,
+   -0.119,
+   -0.282,
+   -0.369,
+   -0.515,
+   -0.601,
+   -0.718,
+   -0.8,
+   -0.798,
+   -0.73,
+   -0.7,
+   -0.749,
+   -0.851,
+   -0.915,
+   -0.962,
+   -0.971,
+   -1.045,
+   -1.156,
+   -1.36,
+   -1.555,
+   -1.704,
+   -1.794,
+   -1.832,
+   -1.905,
+   -1.987,
+   -2.002,
+   -1.967,
+   -1.804,
+   -1.61,
+   -1.377,
+   -1.148,
+   -0.959,
+   -0.724,
+   -0.42,
+   -0.255,
+   -0.089,
+   0.032,
+   0.168
+  ],
+  "chapter_marks": [],
+  "method": "VADER word sentiment on each page's word counts (no text), 100 equal slices, smoothed, z-scored"
+ },
+ "cast": {
+  "nodes": [
+   {
+    "id": "Maxim",
+    "mentions": 779,
+    "first_chapter": 2,
+    "by_chapter": [
+     0,
+     35,
+     110,
+     85,
+     52,
+     90,
+     69,
+     102,
+     108,
+     128
+    ]
+   },
+   {
+    "id": "Frank",
+    "mentions": 312,
+    "first_chapter": 3,
+    "by_chapter": [
+     0,
+     0,
+     6,
+     32,
+     5,
+     61,
+     49,
+     52,
+     71,
+     36
+    ]
+   },
+   {
+    "id": "Danvers",
+    "mentions": 249,
+    "first_chapter": 1,
+    "by_chapter": [
+     3,
+     18,
+     30,
+     31,
+     37,
+     19,
+     25,
+     16,
+     32,
+     38
+    ]
+   },
+   {
+    "id": "Manderley",
+    "mentions": 246,
+    "first_chapter": 1,
+    "by_chapter": [
+     33,
+     40,
+     20,
+     23,
+     27,
+     20,
+     23,
+     29,
+     16,
+     15
+    ]
+   },
+   {
+    "id": "Rebecca",
+    "mentions": 222,
+    "first_chapter": 1,
+    "by_chapter": [
+     4,
+     3,
+     6,
+     29,
+     16,
+     13,
+     32,
+     71,
+     37,
+     11
+    ]
+   },
+   {
+    "id": "Beatrice",
+    "mentions": 185,
+    "first_chapter": 3,
+    "by_chapter": [
+     0,
+     0,
+     50,
+     14,
+     54,
+     43,
+     11,
+     6,
+     2,
+     5
+    ]
+   },
+   {
+    "id": "Julyan",
+    "mentions": 184,
+    "first_chapter": 8,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     39,
+     64,
+     81
+    ]
+   },
+   {
+    "id": "Favell",
+    "mentions": 173,
+    "first_chapter": 1,
+    "by_chapter": [
+     1,
+     0,
+     0,
+     0,
+     12,
+     5,
+     0,
+     4,
+     101,
+     50
+    ]
+   },
+   {
+    "id": "Frith",
+    "mentions": 159,
+    "first_chapter": 2,
+    "by_chapter": [
+     0,
+     10,
+     23,
+     26,
+     16,
+     10,
+     23,
+     28,
+     14,
+     9
+    ]
+   },
+   {
+    "id": "Jasper",
+    "mentions": 152,
+    "first_chapter": 1,
+    "by_chapter": [
+     6,
+     1,
+     55,
+     22,
+     31,
+     8,
+     7,
+     12,
+     4,
+     6
+    ]
+   },
+   {
+    "id": "Robert",
+    "mentions": 119,
+    "first_chapter": 3,
+    "by_chapter": [
+     0,
+     0,
+     11,
+     21,
+     13,
+     8,
+     20,
+     18,
+     22,
+     6
+    ]
+   },
+   {
+    "id": "Giles",
+    "mentions": 94,
+    "first_chapter": 3,
+    "by_chapter": [
+     0,
+     0,
+     26,
+     0,
+     14,
+     33,
+     9,
+     8,
+     0,
+     4
+    ]
+   }
+  ],
+  "edges": [
+   {
+    "a": "Manderley",
+    "b": "Maxim",
+    "w": 106
+   },
+   {
+    "a": "Frank",
+    "b": "Maxim",
+    "w": 98
+   },
+   {
+    "a": "Danvers",
+    "b": "Maxim",
+    "w": 82
+   },
+   {
+    "a": "Maxim",
+    "b": "Rebecca",
+    "w": 75
+   },
+   {
+    "a": "Beatrice",
+    "b": "Maxim",
+    "w": 68
+   },
+   {
+    "a": "Frith",
+    "b": "Maxim",
+    "w": 62
+   },
+   {
+    "a": "Jasper",
+    "b": "Maxim",
+    "w": 54
+   },
+   {
+    "a": "Julyan",
+    "b": "Maxim",
+    "w": 53
+   },
+   {
+    "a": "Favell",
+    "b": "Maxim",
+    "w": 50
+   },
+   {
+    "a": "Maxim",
+    "b": "Robert",
+    "w": 48
+   },
+   {
+    "a": "Giles",
+    "b": "Maxim",
+    "w": 43
+   },
+   {
+    "a": "Danvers",
+    "b": "Manderley",
+    "w": 42
+   },
+   {
+    "a": "Frank",
+    "b": "Manderley",
+    "w": 42
+   },
+   {
+    "a": "Beatrice",
+    "b": "Giles",
+    "w": 41
+   },
+   {
+    "a": "Danvers",
+    "b": "Frank",
+    "w": 39
+   },
+   {
+    "a": "Manderley",
+    "b": "Rebecca",
+    "w": 38
+   },
+   {
+    "a": "Beatrice",
+    "b": "Manderley",
+    "w": 38
+   },
+   {
+    "a": "Danvers",
+    "b": "Frith",
+    "w": 37
+   },
+   {
+    "a": "Frank",
+    "b": "Rebecca",
+    "w": 36
+   },
+   {
+    "a": "Frank",
+    "b": "Julyan",
+    "w": 36
+   },
+   {
+    "a": "Frith",
+    "b": "Robert",
+    "w": 35
+   },
+   {
+    "a": "Favell",
+    "b": "Julyan",
+    "w": 35
+   },
+   {
+    "a": "Beatrice",
+    "b": "Frank",
+    "w": 31
+   },
+   {
+    "a": "Favell",
+    "b": "Frank",
+    "w": 31
+   },
+   {
+    "a": "Danvers",
+    "b": "Rebecca",
+    "w": 30
+   },
+   {
+    "a": "Frith",
+    "b": "Manderley",
+    "w": 30
+   },
+   {
+    "a": "Danvers",
+    "b": "Robert",
+    "w": 29
+   },
+   {
+    "a": "Danvers",
+    "b": "Favell",
+    "w": 27
+   },
+   {
+    "a": "Frank",
+    "b": "Giles",
+    "w": 26
+   },
+   {
+    "a": "Favell",
+    "b": "Rebecca",
+    "w": 25
+   },
+   {
+    "a": "Frank",
+    "b": "Frith",
+    "w": 24
+   },
+   {
+    "a": "Jasper",
+    "b": "Manderley",
+    "w": 23
+   },
+   {
+    "a": "Manderley",
+    "b": "Robert",
+    "w": 23
+   },
+   {
+    "a": "Danvers",
+    "b": "Jasper",
+    "w": 22
+   },
+   {
+    "a": "Frith",
+    "b": "Jasper",
+    "w": 22
+   },
+   {
+    "a": "Beatrice",
+    "b": "Danvers",
+    "w": 22
+   },
+   {
+    "a": "Giles",
+    "b": "Manderley",
+    "w": 22
+   },
+   {
+    "a": "Beatrice",
+    "b": "Rebecca",
+    "w": 20
+   },
+   {
+    "a": "Beatrice",
+    "b": "Frith",
+    "w": 20
+   },
+   {
+    "a": "Frank",
+    "b": "Robert",
+    "w": 20
+   },
+   {
+    "a": "Frank",
+    "b": "Jasper",
+    "w": 20
+   },
+   {
+    "a": "Frith",
+    "b": "Rebecca",
+    "w": 19
+   },
+   {
+    "a": "Jasper",
+    "b": "Robert",
+    "w": 19
+   },
+   {
+    "a": "Danvers",
+    "b": "Julyan",
+    "w": 19
+   },
+   {
+    "a": "Julyan",
+    "b": "Rebecca",
+    "w": 19
+   },
+   {
+    "a": "Beatrice",
+    "b": "Jasper",
+    "w": 18
+   },
+   {
+    "a": "Rebecca",
+    "b": "Robert",
+    "w": 17
+   },
+   {
+    "a": "Favell",
+    "b": "Manderley",
+    "w": 16
+   },
+   {
+    "a": "Jasper",
+    "b": "Rebecca",
+    "w": 14
+   },
+   {
+    "a": "Beatrice",
+    "b": "Robert",
+    "w": 14
+   },
+   {
+    "a": "Danvers",
+    "b": "Giles",
+    "w": 13
+   },
+   {
+    "a": "Frith",
+    "b": "Giles",
+    "w": 12
+   },
+   {
+    "a": "Julyan",
+    "b": "Manderley",
+    "w": 12
+   },
+   {
+    "a": "Favell",
+    "b": "Frith",
+    "w": 11
+   },
+   {
+    "a": "Giles",
+    "b": "Jasper",
+    "w": 10
+   },
+   {
+    "a": "Giles",
+    "b": "Rebecca",
+    "w": 10
+   },
+   {
+    "a": "Julyan",
+    "b": "Robert",
+    "w": 9
+   },
+   {
+    "a": "Giles",
+    "b": "Robert",
+    "w": 8
+   },
+   {
+    "a": "Favell",
+    "b": "Robert",
+    "w": 8
+   },
+   {
+    "a": "Frith",
+    "b": "Julyan",
+    "w": 8
+   },
+   {
+    "a": "Favell",
+    "b": "Jasper",
+    "w": 6
+   },
+   {
+    "a": "Jasper",
+    "b": "Julyan",
+    "w": 5
+   },
+   {
+    "a": "Beatrice",
+    "b": "Favell",
+    "w": 3
+   }
+  ],
+  "slices": 10,
+  "method": "The most-named proper nouns in HathiTrust's per-page word counts (can include places). Two are linked when named on the same page 3+ times. Columns are tenths of the book."
+ }
+}

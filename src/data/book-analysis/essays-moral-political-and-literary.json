@@ -1,0 +1,811 @@
+{
+ "slug": "essays-moral-political-and-literary",
+ "source": {
+  "name": "HathiTrust",
+  "id": "uc1.32106000043866",
+  "title": "Essays, moral, political and literary.",
+  "url": "https://babel.hathitrust.org/cgi/pt?id=uc1.32106000043866",
+  "edition": "1963"
+ },
+ "method": "word-counts",
+ "auto": true,
+ "role": "page",
+ "label": null,
+ "words": 197827,
+ "sentences": 7013,
+ "pages": 652,
+ "hours_silent": 13.2,
+ "hours_aloud": 22.0,
+ "difficulty": {
+  "fk_grade": 13.8,
+  "words_per_sentence": 28.2,
+  "median_sentence": null,
+  "long_sentence_share": null,
+  "syllables_per_word": 1.56
+ },
+ "dialogue_share": null,
+ "generated": "2026-12-10",
+ "vocabulary": {
+  "unique_words": 10584,
+  "ttr_1000": 0.422,
+  "rare_share": 0.0373,
+  "distinctive": [
+   {
+    "w": "reasoners",
+    "n": 13
+   },
+   {
+    "w": "contrariety",
+    "n": 8
+   },
+   {
+    "w": "factious",
+    "n": 9
+   },
+   {
+    "w": "comitia",
+    "n": 10
+   },
+   {
+    "w": "reasonings",
+    "n": 28
+   },
+   {
+    "w": "enjoyments",
+    "n": 12
+   },
+   {
+    "w": "conformable",
+    "n": 16
+   },
+   {
+    "w": "indolence",
+    "n": 24
+   },
+   {
+    "w": "maxims",
+    "n": 41
+   },
+   {
+    "w": "barbarous",
+    "n": 46
+   },
+   {
+    "w": "necessaries",
+    "n": 13
+   },
+   {
+    "w": "monarchical",
+    "n": 26
+   },
+   {
+    "w": "beget",
+    "n": 29
+   },
+   {
+    "w": "orators",
+    "n": 22
+   },
+   {
+    "w": "approbation",
+    "n": 23
+   },
+   {
+    "w": "betwixt",
+    "n": 27
+   },
+   {
+    "w": "eloquence",
+    "n": 74
+   },
+   {
+    "w": "commonwealths",
+    "n": 13
+   },
+   {
+    "w": "forbear",
+    "n": 10
+   },
+   {
+    "w": "disproportion",
+    "n": 8
+   },
+   {
+    "w": "insensible",
+    "n": 12
+   },
+   {
+    "w": "exactness",
+    "n": 9
+   },
+   {
+    "w": "usurpation",
+    "n": 19
+   },
+   {
+    "w": "inconsiderable",
+    "n": 10
+   }
+  ],
+  "words_to_know": [
+   {
+    "w": "eloquence",
+    "n": 74
+   },
+   {
+    "w": "requisite",
+    "n": 65
+   },
+   {
+    "w": "esteemed",
+    "n": 55
+   },
+   {
+    "w": "agreeable",
+    "n": 54
+   },
+   {
+    "w": "justly",
+    "n": 48
+   },
+   {
+    "w": "barbarous",
+    "n": 46
+   },
+   {
+    "w": "pernicious",
+    "n": 45
+   },
+   {
+    "w": "superstition",
+    "n": 43
+   },
+   {
+    "w": "refinement",
+    "n": 42
+   },
+   {
+    "w": "maxims",
+    "n": 41
+   },
+   {
+    "w": "posterity",
+    "n": 38
+   },
+   {
+    "w": "ancients",
+    "n": 38
+   },
+   {
+    "w": "delicacy",
+    "n": 37
+   },
+   {
+    "w": "ascribed",
+    "n": 32
+   },
+   {
+    "w": "virtuous",
+    "n": 29
+   },
+   {
+    "w": "prudence",
+    "n": 29
+   },
+   {
+    "w": "expedient",
+    "n": 29
+   },
+   {
+    "w": "beget",
+    "n": 29
+   },
+   {
+    "w": "reasonings",
+    "n": 28
+   },
+   {
+    "w": "betwixt",
+    "n": 27
+   },
+   {
+    "w": "affections",
+    "n": 27
+   },
+   {
+    "w": "prejudices",
+    "n": 26
+   },
+   {
+    "w": "monarchical",
+    "n": 26
+   },
+   {
+    "w": "affirm",
+    "n": 26
+   },
+   {
+    "w": "dominions",
+    "n": 25
+   },
+   {
+    "w": "vices",
+    "n": 24
+   },
+   {
+    "w": "indolence",
+    "n": 24
+   },
+   {
+    "w": "avarice",
+    "n": 24
+   },
+   {
+    "w": "frugality",
+    "n": 23
+   },
+   {
+    "w": "falsehood",
+    "n": 23
+   }
+  ]
+ },
+ "arc": {
+  "points": [
+   1.198,
+   1.178,
+   1.163,
+   1.145,
+   1.141,
+   1.15,
+   1.148,
+   1.086,
+   1.02,
+   0.962,
+   0.913,
+   0.878,
+   0.866,
+   0.875,
+   0.863,
+   0.87,
+   0.977,
+   1.11,
+   1.273,
+   1.408,
+   1.506,
+   1.562,
+   1.564,
+   1.525,
+   1.463,
+   1.329,
+   1.153,
+   0.911,
+   0.697,
+   0.549,
+   0.427,
+   0.301,
+   0.248,
+   0.261,
+   0.294,
+   0.34,
+   0.453,
+   0.596,
+   0.668,
+   0.778,
+   0.936,
+   1.015,
+   1.028,
+   1.007,
+   1.002,
+   0.947,
+   0.804,
+   0.663,
+   0.408,
+   0.113,
+   -0.106,
+   -0.353,
+   -0.55,
+   -0.782,
+   -1.015,
+   -1.215,
+   -1.351,
+   -1.396,
+   -1.416,
+   -1.455,
+   -1.434,
+   -1.465,
+   -1.436,
+   -1.355,
+   -1.204,
+   -1.127,
+   -1.071,
+   -1.016,
+   -0.955,
+   -0.92,
+   -0.855,
+   -0.827,
+   -0.818,
+   -0.87,
+   -0.883,
+   -0.924,
+   -0.966,
+   -1.031,
+   -1.063,
+   -1.058,
+   -1.027,
+   -1.026,
+   -0.979,
+   -0.877,
+   -0.71,
+   -0.545,
+   -0.318,
+   -0.152,
+   -0.089,
+   -0.1,
+   -0.091,
+   -0.144,
+   -0.308,
+   -0.51,
+   -0.745,
+   -1.128,
+   -1.313,
+   -1.463,
+   -1.58,
+   -1.745
+  ],
+  "chapter_marks": [],
+  "method": "VADER word sentiment on each page's word counts (no text), 100 equal slices, smoothed, z-scored"
+ },
+ "cast": {
+  "nodes": [
+   {
+    "id": "Rome",
+    "mentions": 101,
+    "first_chapter": 1,
+    "by_chapter": [
+     8,
+     9,
+     3,
+     3,
+     8,
+     10,
+     52,
+     2,
+     4,
+     2
+    ]
+   },
+   {
+    "id": "England",
+    "mentions": 79,
+    "first_chapter": 1,
+    "by_chapter": [
+     9,
+     13,
+     1,
+     3,
+     16,
+     13,
+     4,
+     8,
+     4,
+     8
+    ]
+   },
+   {
+    "id": "Europe",
+    "mentions": 76,
+    "first_chapter": 2,
+    "by_chapter": [
+     0,
+     13,
+     3,
+     4,
+     16,
+     15,
+     16,
+     0,
+     9,
+     0
+    ]
+   },
+   {
+    "id": "France",
+    "mentions": 65,
+    "first_chapter": 1,
+    "by_chapter": [
+     4,
+     6,
+     1,
+     6,
+     13,
+     11,
+     7,
+     5,
+     7,
+     5
+    ]
+   },
+   {
+    "id": "Greece",
+    "mentions": 56,
+    "first_chapter": 2,
+    "by_chapter": [
+     0,
+     7,
+     2,
+     3,
+     0,
+     6,
+     32,
+     5,
+     0,
+     1
+    ]
+   },
+   {
+    "id": "Italy",
+    "mentions": 50,
+    "first_chapter": 1,
+    "by_chapter": [
+     3,
+     2,
+     0,
+     4,
+     6,
+     4,
+     26,
+     3,
+     0,
+     2
+    ]
+   },
+   {
+    "id": "Athens",
+    "mentions": 49,
+    "first_chapter": 1,
+    "by_chapter": [
+     2,
+     3,
+     2,
+     4,
+     2,
+     10,
+     23,
+     2,
+     1,
+     0
+    ]
+   },
+   {
+    "id": "Britain",
+    "mentions": 36,
+    "first_chapter": 1,
+    "by_chapter": [
+     12,
+     2,
+     0,
+     2,
+     6,
+     5,
+     3,
+     2,
+     4,
+     0
+    ]
+   },
+   {
+    "id": "Plutarch",
+    "mentions": 36,
+    "first_chapter": 3,
+    "by_chapter": [
+     0,
+     0,
+     4,
+     1,
+     0,
+     2,
+     12,
+     13,
+     3,
+     1
+    ]
+   },
+   {
+    "id": "Cicero",
+    "mentions": 32,
+    "first_chapter": 1,
+    "by_chapter": [
+     5,
+     10,
+     2,
+     4,
+     1,
+     3,
+     5,
+     1,
+     0,
+     1
+    ]
+   },
+   {
+    "id": "Spain",
+    "mentions": 29,
+    "first_chapter": 1,
+    "by_chapter": [
+     1,
+     1,
+     3,
+     3,
+     8,
+     2,
+     7,
+     3,
+     1,
+     0
+    ]
+   },
+   {
+    "id": "Alexander",
+    "mentions": 29,
+    "first_chapter": 1,
+    "by_chapter": [
+     4,
+     3,
+     1,
+     1,
+     0,
+     4,
+     6,
+     2,
+     6,
+     2
+    ]
+   }
+  ],
+  "edges": [
+   {
+    "a": "England",
+    "b": "France",
+    "w": 19
+   },
+   {
+    "a": "Italy",
+    "b": "Rome",
+    "w": 15
+   },
+   {
+    "a": "Europe",
+    "b": "France",
+    "w": 14
+   },
+   {
+    "a": "Greece",
+    "b": "Italy",
+    "w": 13
+   },
+   {
+    "a": "France",
+    "b": "Italy",
+    "w": 12
+   },
+   {
+    "a": "Greece",
+    "b": "Rome",
+    "w": 12
+   },
+   {
+    "a": "France",
+    "b": "Spain",
+    "w": 11
+   },
+   {
+    "a": "Athens",
+    "b": "Rome",
+    "w": 11
+   },
+   {
+    "a": "Athens",
+    "b": "Greece",
+    "w": 10
+   },
+   {
+    "a": "Europe",
+    "b": "Greece",
+    "w": 9
+   },
+   {
+    "a": "Europe",
+    "b": "Italy",
+    "w": 9
+   },
+   {
+    "a": "Britain",
+    "b": "England",
+    "w": 8
+   },
+   {
+    "a": "Cicero",
+    "b": "Rome",
+    "w": 8
+   },
+   {
+    "a": "England",
+    "b": "Europe",
+    "w": 8
+   },
+   {
+    "a": "Europe",
+    "b": "Spain",
+    "w": 8
+   },
+   {
+    "a": "Italy",
+    "b": "Spain",
+    "w": 8
+   },
+   {
+    "a": "Greece",
+    "b": "Plutarch",
+    "w": 8
+   },
+   {
+    "a": "England",
+    "b": "Rome",
+    "w": 7
+   },
+   {
+    "a": "Britain",
+    "b": "Rome",
+    "w": 7
+   },
+   {
+    "a": "Britain",
+    "b": "Europe",
+    "w": 7
+   },
+   {
+    "a": "Plutarch",
+    "b": "Rome",
+    "w": 7
+   },
+   {
+    "a": "Britain",
+    "b": "France",
+    "w": 6
+   },
+   {
+    "a": "Europe",
+    "b": "Rome",
+    "w": 6
+   },
+   {
+    "a": "England",
+    "b": "Spain",
+    "w": 6
+   },
+   {
+    "a": "England",
+    "b": "Italy",
+    "w": 5
+   },
+   {
+    "a": "Alexander",
+    "b": "Italy",
+    "w": 5
+   },
+   {
+    "a": "Alexander",
+    "b": "Rome",
+    "w": 5
+   },
+   {
+    "a": "Athens",
+    "b": "England",
+    "w": 5
+   },
+   {
+    "a": "England",
+    "b": "Greece",
+    "w": 5
+   },
+   {
+    "a": "Athens",
+    "b": "Cicero",
+    "w": 5
+   },
+   {
+    "a": "Athens",
+    "b": "Italy",
+    "w": 5
+   },
+   {
+    "a": "Britain",
+    "b": "Italy",
+    "w": 5
+   },
+   {
+    "a": "France",
+    "b": "Rome",
+    "w": 5
+   },
+   {
+    "a": "Italy",
+    "b": "Plutarch",
+    "w": 5
+   },
+   {
+    "a": "Alexander",
+    "b": "France",
+    "w": 4
+   },
+   {
+    "a": "Athens",
+    "b": "Europe",
+    "w": 4
+   },
+   {
+    "a": "Athens",
+    "b": "France",
+    "w": 4
+   },
+   {
+    "a": "Cicero",
+    "b": "England",
+    "w": 4
+   },
+   {
+    "a": "Cicero",
+    "b": "France",
+    "w": 4
+   },
+   {
+    "a": "Alexander",
+    "b": "Athens",
+    "w": 4
+   },
+   {
+    "a": "Greece",
+    "b": "Spain",
+    "w": 4
+   },
+   {
+    "a": "Britain",
+    "b": "Greece",
+    "w": 3
+   },
+   {
+    "a": "Cicero",
+    "b": "Plutarch",
+    "w": 3
+   },
+   {
+    "a": "Athens",
+    "b": "Plutarch",
+    "w": 3
+   },
+   {
+    "a": "France",
+    "b": "Greece",
+    "w": 3
+   },
+   {
+    "a": "Alexander",
+    "b": "Europe",
+    "w": 3
+   },
+   {
+    "a": "Alexander",
+    "b": "Plutarch",
+    "w": 3
+   },
+   {
+    "a": "Plutarch",
+    "b": "Spain",
+    "w": 3
+   }
+  ],
+  "slices": 10,
+  "method": "The most-named proper nouns in HathiTrust's per-page word counts (can include places). Two are linked when named on the same page 3+ times. Columns are tenths of the book."
+ }
+}

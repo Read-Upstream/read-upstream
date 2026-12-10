@@ -1,0 +1,528 @@
+{
+ "slug": "between-the-world-and-me",
+ "source": {
+  "name": "HathiTrust",
+  "id": "ucbk.ark:/28722/h2kk94t3j",
+  "title": "Between the world and me /",
+  "url": "https://babel.hathitrust.org/cgi/pt?id=ucbk.ark:/28722/h2kk94t3j",
+  "edition": "2015"
+ },
+ "method": "word-counts",
+ "auto": true,
+ "role": "page",
+ "label": null,
+ "words": 36864,
+ "sentences": 2261,
+ "pages": 162,
+ "hours_silent": 2.5,
+ "hours_aloud": 4.1,
+ "difficulty": {
+  "fk_grade": 7.0,
+  "words_per_sentence": 16.3,
+  "median_sentence": null,
+  "long_sentence_share": null,
+  "syllables_per_word": 1.38
+ },
+ "dialogue_share": null,
+ "generated": "2026-12-10",
+ "vocabulary": {
+  "unique_words": 5482,
+  "ttr_1000": 0.427,
+  "rare_share": 0.0256,
+  "distinctive": [
+   {
+    "w": "ghettos",
+    "n": 11
+   },
+   {
+    "w": "plunder",
+    "n": 22
+   },
+   {
+    "w": "enslavement",
+    "n": 9
+   },
+   {
+    "w": "enslaved",
+    "n": 13
+   },
+   {
+    "w": "bodies",
+    "n": 72
+   },
+   {
+    "w": "poets",
+    "n": 9
+   },
+   {
+    "w": "civilization",
+    "n": 12
+   },
+   {
+    "w": "ancestors",
+    "n": 10
+   },
+   {
+    "w": "streets",
+    "n": 45
+   },
+   {
+    "w": "grandmother",
+    "n": 13
+   },
+   {
+    "w": "galaxy",
+    "n": 14
+   },
+   {
+    "w": "black",
+    "n": 200
+   },
+   {
+    "w": "grandfather",
+    "n": 11
+   },
+   {
+    "w": "struggle",
+    "n": 26
+   },
+   {
+    "w": "aunt",
+    "n": 9
+   },
+   {
+    "w": "fear",
+    "n": 55
+   },
+   {
+    "w": "precisely",
+    "n": 9
+   },
+   {
+    "w": "destruction",
+    "n": 13
+   },
+   {
+    "w": "wondered",
+    "n": 8
+   },
+   {
+    "w": "felt",
+    "n": 68
+   },
+   {
+    "w": "wisdom",
+    "n": 10
+   },
+   {
+    "w": "spectrum",
+    "n": 9
+   },
+   {
+    "w": "knew",
+    "n": 78
+   },
+   {
+    "w": "worlds",
+    "n": 8
+   }
+  ],
+  "words_to_know": [
+   {
+    "w": "plunder",
+    "n": 22
+   },
+   {
+    "w": "ghettos",
+    "n": 11
+   },
+   {
+    "w": "enslavement",
+    "n": 9
+   },
+   {
+    "w": "dreads",
+    "n": 7
+   },
+   {
+    "w": "plundered",
+    "n": 6
+   },
+   {
+    "w": "sprawling",
+    "n": 5
+   },
+   {
+    "w": "dispatches",
+    "n": 5
+   },
+   {
+    "w": "shatter",
+    "n": 4
+   },
+   {
+    "w": "breakable",
+    "n": 4
+   },
+   {
+    "w": "unceasing",
+    "n": 3
+   },
+   {
+    "w": "softness",
+    "n": 3
+   },
+   {
+    "w": "scarves",
+    "n": 3
+   },
+   {
+    "w": "sanctity",
+    "n": 3
+   },
+   {
+    "w": "regularity",
+    "n": 3
+   },
+   {
+    "w": "powerfully",
+    "n": 3
+   },
+   {
+    "w": "jails",
+    "n": 3
+   },
+   {
+    "w": "emancipation",
+    "n": 3
+   },
+   {
+    "w": "destroyers",
+    "n": 3
+   },
+   {
+    "w": "contort",
+    "n": 3
+   },
+   {
+    "w": "conjured",
+    "n": 3
+   },
+   {
+    "w": "backyards",
+    "n": 3
+   },
+   {
+    "w": "aunts",
+    "n": 3
+   },
+   {
+    "w": "aimless",
+    "n": 3
+   }
+  ]
+ },
+ "arc": {
+  "points": [
+   -1.501,
+   -1.525,
+   -1.545,
+   -1.512,
+   -1.48,
+   -1.427,
+   -1.393,
+   -1.343,
+   -1.228,
+   -1.148,
+   -1.018,
+   -0.852,
+   -0.763,
+   -0.635,
+   -0.514,
+   -0.46,
+   -0.333,
+   -0.229,
+   -0.012,
+   0.127,
+   0.262,
+   0.465,
+   0.655,
+   0.892,
+   1.154,
+   1.328,
+   1.433,
+   1.466,
+   1.537,
+   1.497,
+   1.428,
+   1.297,
+   1.133,
+   1.071,
+   0.991,
+   1.009,
+   1.0,
+   0.997,
+   1.125,
+   1.19,
+   1.254,
+   1.283,
+   1.115,
+   0.965,
+   0.751,
+   0.512,
+   0.289,
+   -0.056,
+   -0.289,
+   -0.489,
+   -0.637,
+   -0.608,
+   -0.545,
+   -0.507,
+   -0.463,
+   -0.521,
+   -0.493,
+   -0.54,
+   -0.593,
+   -0.644,
+   -0.801,
+   -1.032,
+   -1.201,
+   -1.297,
+   -1.339,
+   -1.428,
+   -1.49,
+   -1.555,
+   -1.675,
+   -1.672,
+   -1.57,
+   -1.391,
+   -1.216,
+   -0.942,
+   -0.539,
+   -0.088,
+   0.368,
+   0.822,
+   1.153,
+   1.364,
+   1.38,
+   1.37,
+   1.246,
+   1.027,
+   0.778,
+   0.536,
+   0.327,
+   0.161,
+   0.107,
+   0.2,
+   0.279,
+   0.412,
+   0.514,
+   0.538,
+   0.569,
+   0.604,
+   0.663,
+   0.68,
+   0.632,
+   0.583
+  ],
+  "chapter_marks": [],
+  "method": "VADER word sentiment on each page's word counts (no text), 100 equal slices, smoothed, z-scored"
+ },
+ "cast": {
+  "nodes": [
+   {
+    "id": "Jones",
+    "mentions": 52,
+    "first_chapter": 5,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     0,
+     6,
+     14,
+     1,
+     5,
+     5,
+     21
+    ]
+   },
+   {
+    "id": "Mecca",
+    "mentions": 39,
+    "first_chapter": 3,
+    "by_chapter": [
+     0,
+     0,
+     10,
+     6,
+     4,
+     4,
+     2,
+     4,
+     2,
+     7
+    ]
+   },
+   {
+    "id": "America",
+    "mentions": 34,
+    "first_chapter": 1,
+    "by_chapter": [
+     10,
+     1,
+     3,
+     3,
+     1,
+     2,
+     5,
+     2,
+     4,
+     3
+    ]
+   },
+   {
+    "id": "Howard",
+    "mentions": 32,
+    "first_chapter": 2,
+    "by_chapter": [
+     0,
+     1,
+     12,
+     9,
+     3,
+     1,
+     0,
+     0,
+     0,
+     6
+    ]
+   },
+   {
+    "id": "Malcolm",
+    "mentions": 22,
+    "first_chapter": 1,
+    "by_chapter": [
+     1,
+     0,
+     16,
+     3,
+     0,
+     0,
+     1,
+     0,
+     0,
+     1
+    ]
+   },
+   {
+    "id": "Baltimore",
+    "mentions": 22,
+    "first_chapter": 1,
+    "by_chapter": [
+     1,
+     7,
+     0,
+     1,
+     2,
+     2,
+     3,
+     4,
+     2,
+     0
+    ]
+   },
+   {
+    "id": "York",
+    "mentions": 17,
+    "first_chapter": 1,
+    "by_chapter": [
+     1,
+     0,
+     0,
+     0,
+     0,
+     9,
+     1,
+     3,
+     2,
+     1
+    ]
+   }
+  ],
+  "edges": [
+   {
+    "a": "Howard",
+    "b": "Mecca",
+    "w": 12
+   },
+   {
+    "a": "Jones",
+    "b": "Mecca",
+    "w": 9
+   },
+   {
+    "a": "Mecca",
+    "b": "York",
+    "w": 6
+   },
+   {
+    "a": "Howard",
+    "b": "Malcolm",
+    "w": 5
+   },
+   {
+    "a": "Baltimore",
+    "b": "Mecca",
+    "w": 5
+   },
+   {
+    "a": "Malcolm",
+    "b": "Mecca",
+    "w": 4
+   },
+   {
+    "a": "Howard",
+    "b": "Jones",
+    "w": 4
+   },
+   {
+    "a": "America",
+    "b": "Mecca",
+    "w": 4
+   },
+   {
+    "a": "America",
+    "b": "Malcolm",
+    "w": 3
+   },
+   {
+    "a": "America",
+    "b": "York",
+    "w": 3
+   },
+   {
+    "a": "America",
+    "b": "Howard",
+    "w": 3
+   },
+   {
+    "a": "America",
+    "b": "Jones",
+    "w": 3
+   },
+   {
+    "a": "Baltimore",
+    "b": "Jones",
+    "w": 3
+   },
+   {
+    "a": "Baltimore",
+    "b": "York",
+    "w": 3
+   }
+  ],
+  "slices": 10,
+  "method": "The most-named proper nouns in HathiTrust's per-page word counts (can include places). Two are linked when named on the same page 3+ times. Columns are tenths of the book."
+ }
+}

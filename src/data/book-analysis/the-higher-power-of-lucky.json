@@ -1,0 +1,529 @@
+{
+ "slug": "the-higher-power-of-lucky",
+ "source": {
+  "name": "HathiTrust",
+  "id": "pst.000065793503",
+  "title": "The higher power of Lucky /",
+  "url": "https://babel.hathitrust.org/cgi/pt?id=pst.000065793503",
+  "edition": "2006"
+ },
+ "method": "word-counts",
+ "auto": true,
+ "role": "page",
+ "label": null,
+ "words": 33935,
+ "sentences": 2538,
+ "pages": 161,
+ "hours_silent": 2.3,
+ "hours_aloud": 3.8,
+ "difficulty": {
+  "fk_grade": 5.2,
+  "words_per_sentence": 13.4,
+  "median_sentence": null,
+  "long_sentence_share": null,
+  "syllables_per_word": 1.32
+ },
+ "dialogue_share": null,
+ "generated": "2026-12-10",
+ "vocabulary": {
+  "unique_words": 3966,
+  "ttr_1000": 0.422,
+  "rare_share": 0.0307,
+  "distinctive": [
+   {
+    "w": "cholla",
+    "n": 10
+   },
+   {
+    "w": "dugouts",
+    "n": 11
+   },
+   {
+    "w": "burro",
+    "n": 13
+   },
+   {
+    "w": "parsley",
+    "n": 25
+   },
+   {
+    "w": "dugout",
+    "n": 12
+   },
+   {
+    "w": "sighed",
+    "n": 14
+   },
+   {
+    "w": "knot",
+    "n": 34
+   },
+   {
+    "w": "dryer",
+    "n": 22
+   },
+   {
+    "w": "wasp",
+    "n": 12
+   },
+   {
+    "w": "burr",
+    "n": 12
+   },
+   {
+    "w": "shrugged",
+    "n": 8
+   },
+   {
+    "w": "backpack",
+    "n": 21
+   },
+   {
+    "w": "trailers",
+    "n": 14
+   },
+   {
+    "w": "ketchup",
+    "n": 9
+   },
+   {
+    "w": "leaned",
+    "n": 8
+   },
+   {
+    "w": "canned",
+    "n": 12
+   },
+   {
+    "w": "smelled",
+    "n": 9
+   },
+   {
+    "w": "smokers",
+    "n": 8
+   },
+   {
+    "w": "knots",
+    "n": 10
+   },
+   {
+    "w": "noises",
+    "n": 13
+   },
+   {
+    "w": "ants",
+    "n": 12
+   },
+   {
+    "w": "suitcase",
+    "n": 8
+   },
+   {
+    "w": "duct",
+    "n": 8
+   },
+   {
+    "w": "towel",
+    "n": 17
+   }
+  ],
+  "words_to_know": [
+   {
+    "w": "parsley",
+    "n": 25
+   },
+   {
+    "w": "sighed",
+    "n": 14
+   },
+   {
+    "w": "burro",
+    "n": 13
+   },
+   {
+    "w": "dugout",
+    "n": 12
+   },
+   {
+    "w": "dugouts",
+    "n": 11
+   },
+   {
+    "w": "cholla",
+    "n": 10
+   },
+   {
+    "w": "frowned",
+    "n": 7
+   },
+   {
+    "w": "brooch",
+    "n": 7
+   },
+   {
+    "w": "scrotum",
+    "n": 6
+   },
+   {
+    "w": "rattlesnake",
+    "n": 6
+   },
+   {
+    "w": "burros",
+    "n": 6
+   },
+   {
+    "w": "remover",
+    "n": 5
+   },
+   {
+    "w": "pliers",
+    "n": 5
+   },
+   {
+    "w": "meanness",
+    "n": 5
+   },
+   {
+    "w": "silky",
+    "n": 4
+   },
+   {
+    "w": "screwdriver",
+    "n": 4
+   },
+   {
+    "w": "peering",
+    "n": 4
+   },
+   {
+    "w": "peered",
+    "n": 4
+   },
+   {
+    "w": "knotting",
+    "n": 4
+   },
+   {
+    "w": "hamburgers",
+    "n": 4
+   },
+   {
+    "w": "glistening",
+    "n": 4
+   },
+   {
+    "w": "geologists",
+    "n": 4
+   },
+   {
+    "w": "gamblers",
+    "n": 4
+   },
+   {
+    "w": "droppings",
+    "n": 4
+   },
+   {
+    "w": "crevices",
+    "n": 4
+   },
+   {
+    "w": "crevice",
+    "n": 4
+   },
+   {
+    "w": "crematory",
+    "n": 4
+   },
+   {
+    "w": "carton",
+    "n": 4
+   },
+   {
+    "w": "zillions",
+    "n": 3
+   },
+   {
+    "w": "yanked",
+    "n": 3
+   }
+  ]
+ },
+ "arc": {
+  "points": [
+   -2.654,
+   -2.33,
+   -2.054,
+   -1.734,
+   -1.483,
+   -0.911,
+   -0.363,
+   0.094,
+   0.424,
+   0.543,
+   0.681,
+   0.756,
+   0.733,
+   0.808,
+   0.753,
+   0.643,
+   0.505,
+   0.477,
+   0.619,
+   0.665,
+   0.701,
+   0.781,
+   0.726,
+   0.759,
+   0.88,
+   0.938,
+   0.942,
+   0.943,
+   0.954,
+   0.977,
+   0.861,
+   0.75,
+   0.625,
+   0.41,
+   0.363,
+   0.308,
+   0.177,
+   0.069,
+   0.052,
+   0.206,
+   0.415,
+   0.6,
+   0.84,
+   0.879,
+   0.877,
+   0.898,
+   0.872,
+   0.801,
+   0.555,
+   0.289,
+   0.029,
+   -0.289,
+   -0.456,
+   -0.58,
+   -0.709,
+   -0.738,
+   -0.749,
+   -0.52,
+   -0.347,
+   -0.162,
+   0.095,
+   0.275,
+   0.473,
+   0.755,
+   0.908,
+   0.923,
+   0.659,
+   0.412,
+   0.165,
+   -0.187,
+   -0.5,
+   -0.804,
+   -1.243,
+   -1.604,
+   -1.819,
+   -1.953,
+   -2.07,
+   -2.182,
+   -2.164,
+   -2.123,
+   -2.047,
+   -1.833,
+   -1.561,
+   -1.237,
+   -0.753,
+   -0.233,
+   0.192,
+   0.539,
+   0.918,
+   1.206,
+   1.307,
+   1.315,
+   1.141,
+   0.829,
+   0.544,
+   0.436,
+   0.329,
+   0.12,
+   -0.107,
+   -0.219
+  ],
+  "chapter_marks": [],
+  "method": "VADER word sentiment on each page's word counts (no text), 100 equal slices, smoothed, z-scored"
+ },
+ "cast": {
+  "nodes": [
+   {
+    "id": "Lucky",
+    "mentions": 615,
+    "first_chapter": 1,
+    "by_chapter": [
+     46,
+     70,
+     55,
+     71,
+     57,
+     79,
+     68,
+     58,
+     67,
+     44
+    ]
+   },
+   {
+    "id": "Brigitte",
+    "mentions": 247,
+    "first_chapter": 1,
+    "by_chapter": [
+     24,
+     16,
+     27,
+     50,
+     13,
+     53,
+     15,
+     11,
+     22,
+     16
+    ]
+   },
+   {
+    "id": "Lincoln",
+    "mentions": 131,
+    "first_chapter": 2,
+    "by_chapter": [
+     0,
+     29,
+     0,
+     11,
+     33,
+     0,
+     14,
+     7,
+     8,
+     29
+    ]
+   },
+   {
+    "id": "Sammy",
+    "mentions": 78,
+    "first_chapter": 1,
+    "by_chapter": [
+     18,
+     0,
+     5,
+     10,
+     31,
+     1,
+     4,
+     1,
+     4,
+     4
+    ]
+   },
+   {
+    "id": "France",
+    "mentions": 32,
+    "first_chapter": 1,
+    "by_chapter": [
+     5,
+     3,
+     3,
+     6,
+     5,
+     7,
+     1,
+     0,
+     1,
+     1
+    ]
+   },
+   {
+    "id": "Chesterfield",
+    "mentions": 21,
+    "first_chapter": 3,
+    "by_chapter": [
+     0,
+     0,
+     12,
+     0,
+     0,
+     0,
+     4,
+     1,
+     4,
+     0
+    ]
+   }
+  ],
+  "edges": [
+   {
+    "a": "Brigitte",
+    "b": "Lucky",
+    "w": 77
+   },
+   {
+    "a": "Lincoln",
+    "b": "Lucky",
+    "w": 49
+   },
+   {
+    "a": "Lucky",
+    "b": "Sammy",
+    "w": 34
+   },
+   {
+    "a": "France",
+    "b": "Lucky",
+    "w": 26
+   },
+   {
+    "a": "Brigitte",
+    "b": "France",
+    "w": 22
+   },
+   {
+    "a": "Brigitte",
+    "b": "Lincoln",
+    "w": 22
+   },
+   {
+    "a": "Brigitte",
+    "b": "Sammy",
+    "w": 21
+   },
+   {
+    "a": "Lincoln",
+    "b": "Sammy",
+    "w": 17
+   },
+   {
+    "a": "Chesterfield",
+    "b": "Lucky",
+    "w": 12
+   },
+   {
+    "a": "France",
+    "b": "Sammy",
+    "w": 8
+   },
+   {
+    "a": "France",
+    "b": "Lincoln",
+    "w": 3
+   },
+   {
+    "a": "Chesterfield",
+    "b": "Lincoln",
+    "w": 3
+   }
+  ],
+  "slices": 10,
+  "method": "The most-named proper nouns in HathiTrust's per-page word counts (can include places). Two are linked when named on the same page 3+ times. Columns are tenths of the book."
+ }
+}

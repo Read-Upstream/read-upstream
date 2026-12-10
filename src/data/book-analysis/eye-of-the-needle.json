@@ -1,0 +1,791 @@
+{
+ "slug": "eye-of-the-needle",
+ "source": {
+  "name": "HathiTrust",
+  "id": "mdp.39015046419035",
+  "title": "Eye of the needle : a novel /",
+  "url": "https://babel.hathitrust.org/cgi/pt?id=mdp.39015046419035",
+  "edition": "1978"
+ },
+ "method": "word-counts",
+ "auto": true,
+ "role": "page",
+ "label": null,
+ "words": 104951,
+ "sentences": 8956,
+ "pages": 317,
+ "hours_silent": 7.0,
+ "hours_aloud": 11.7,
+ "difficulty": {
+  "fk_grade": 4.7,
+  "words_per_sentence": 11.7,
+  "median_sentence": null,
+  "long_sentence_share": null,
+  "syllables_per_word": 1.33
+ },
+ "dialogue_share": null,
+ "generated": "2026-12-10",
+ "vocabulary": {
+  "unique_words": 8876,
+  "ttr_1000": 0.431,
+  "rare_share": 0.0306,
+  "distinctive": [
+   {
+    "w": "oilskin",
+    "n": 13
+   },
+   {
+    "w": "stiletto",
+    "n": 45
+   },
+   {
+    "w": "peered",
+    "n": 9
+   },
+   {
+    "w": "raincoat",
+    "n": 9
+   },
+   {
+    "w": "knelt",
+    "n": 11
+   },
+   {
+    "w": "jetty",
+    "n": 17
+   },
+   {
+    "w": "jeep",
+    "n": 76
+   },
+   {
+    "w": "muttered",
+    "n": 9
+   },
+   {
+    "w": "nodded",
+    "n": 31
+   },
+   {
+    "w": "rendezvous",
+    "n": 24
+   },
+   {
+    "w": "overalls",
+    "n": 9
+   },
+   {
+    "w": "shrugged",
+    "n": 18
+   },
+   {
+    "w": "hesitated",
+    "n": 10
+   },
+   {
+    "w": "wheeled",
+    "n": 18
+   },
+   {
+    "w": "moustache",
+    "n": 13
+   },
+   {
+    "w": "frowned",
+    "n": 13
+   },
+   {
+    "w": "faintly",
+    "n": 8
+   },
+   {
+    "w": "trousers",
+    "n": 31
+   },
+   {
+    "w": "sighed",
+    "n": 8
+   },
+   {
+    "w": "stared",
+    "n": 23
+   },
+   {
+    "w": "flashlight",
+    "n": 16
+   },
+   {
+    "w": "leaned",
+    "n": 14
+   },
+   {
+    "w": "spies",
+    "n": 27
+   },
+   {
+    "w": "doorway",
+    "n": 17
+   }
+  ],
+  "words_to_know": [
+   {
+    "w": "stiletto",
+    "n": 45
+   },
+   {
+    "w": "jetty",
+    "n": 17
+   },
+   {
+    "w": "moustache",
+    "n": 13
+   },
+   {
+    "w": "frowned",
+    "n": 13
+   },
+   {
+    "w": "knelt",
+    "n": 11
+   },
+   {
+    "w": "hesitated",
+    "n": 10
+   },
+   {
+    "w": "raincoat",
+    "n": 9
+   },
+   {
+    "w": "peered",
+    "n": 9
+   },
+   {
+    "w": "overalls",
+    "n": 9
+   },
+   {
+    "w": "muttered",
+    "n": 9
+   },
+   {
+    "w": "airfield",
+    "n": 9
+   },
+   {
+    "w": "sighed",
+    "n": 8
+   },
+   {
+    "w": "shone",
+    "n": 8
+   },
+   {
+    "w": "faintly",
+    "n": 8
+   },
+   {
+    "w": "undressed",
+    "n": 7
+   },
+   {
+    "w": "steered",
+    "n": 7
+   },
+   {
+    "w": "sheath",
+    "n": 7
+   },
+   {
+    "w": "panzers",
+    "n": 7
+   },
+   {
+    "w": "jerked",
+    "n": 7
+   },
+   {
+    "w": "hurried",
+    "n": 7
+   },
+   {
+    "w": "glanced",
+    "n": 7
+   },
+   {
+    "w": "crept",
+    "n": 7
+   },
+   {
+    "w": "tugged",
+    "n": 6
+   },
+   {
+    "w": "sipped",
+    "n": 6
+   },
+   {
+    "w": "rationing",
+    "n": 6
+   },
+   {
+    "w": "ration",
+    "n": 6
+   },
+   {
+    "w": "piazza",
+    "n": 6
+   },
+   {
+    "w": "panzer",
+    "n": 6
+   },
+   {
+    "w": "gripped",
+    "n": 6
+   },
+   {
+    "w": "grinned",
+    "n": 6
+   }
+  ]
+ },
+ "arc": {
+  "points": [
+   -0.794,
+   -0.544,
+   -0.347,
+   -0.136,
+   0.113,
+   0.485,
+   0.999,
+   1.356,
+   1.547,
+   1.603,
+   1.655,
+   1.691,
+   1.673,
+   1.525,
+   1.247,
+   0.957,
+   0.68,
+   0.379,
+   0.146,
+   -0.109,
+   -0.41,
+   -0.726,
+   -0.889,
+   -0.818,
+   -0.88,
+   -0.96,
+   -0.933,
+   -0.907,
+   -0.8,
+   -0.63,
+   -0.451,
+   -0.445,
+   -0.454,
+   -0.438,
+   -0.268,
+   -0.229,
+   -0.195,
+   -0.227,
+   -0.26,
+   -0.257,
+   -0.181,
+   -0.176,
+   -0.062,
+   -0.055,
+   0.093,
+   0.248,
+   0.332,
+   0.378,
+   0.378,
+   0.406,
+   0.392,
+   0.295,
+   0.21,
+   0.066,
+   -0.026,
+   0.012,
+   0.054,
+   0.117,
+   0.098,
+   0.243,
+   0.413,
+   0.636,
+   0.942,
+   1.136,
+   1.262,
+   1.467,
+   1.651,
+   1.938,
+   2.0,
+   1.959,
+   1.775,
+   1.534,
+   1.378,
+   1.152,
+   0.845,
+   0.576,
+   0.167,
+   -0.067,
+   -0.254,
+   -0.364,
+   -0.506,
+   -0.632,
+   -0.619,
+   -0.716,
+   -0.855,
+   -0.923,
+   -1.114,
+   -1.209,
+   -1.307,
+   -1.44,
+   -1.618,
+   -1.849,
+   -1.848,
+   -1.853,
+   -1.804,
+   -1.615,
+   -1.608,
+   -1.59,
+   -1.483,
+   -1.326
+  ],
+  "chapter_marks": [],
+  "method": "VADER word sentiment on each page's word counts (no text), 100 equal slices, smoothed, z-scored"
+ },
+ "cast": {
+  "nodes": [
+   {
+    "id": "Faber",
+    "mentions": 545,
+    "first_chapter": 1,
+    "by_chapter": [
+     28,
+     55,
+     20,
+     110,
+     91,
+     51,
+     45,
+     116,
+     12,
+     17
+    ]
+   },
+   {
+    "id": "Bloggs",
+    "mentions": 304,
+    "first_chapter": 2,
+    "by_chapter": [
+     0,
+     18,
+     75,
+     33,
+     69,
+     0,
+     38,
+     16,
+     25,
+     30
+    ]
+   },
+   {
+    "id": "David",
+    "mentions": 269,
+    "first_chapter": 1,
+    "by_chapter": [
+     39,
+     36,
+     14,
+     0,
+     0,
+     30,
+     19,
+     99,
+     19,
+     13
+    ]
+   },
+   {
+    "id": "Lucy",
+    "mentions": 243,
+    "first_chapter": 1,
+    "by_chapter": [
+     30,
+     34,
+     22,
+     0,
+     0,
+     43,
+     18,
+     16,
+     36,
+     44
+    ]
+   },
+   {
+    "id": "Godliman",
+    "mentions": 236,
+    "first_chapter": 1,
+    "by_chapter": [
+     34,
+     18,
+     28,
+     20,
+     34,
+     8,
+     23,
+     38,
+     10,
+     23
+    ]
+   },
+   {
+    "id": "Tom",
+    "mentions": 108,
+    "first_chapter": 2,
+    "by_chapter": [
+     0,
+     27,
+     6,
+     0,
+     0,
+     4,
+     7,
+     25,
+     9,
+     30
+    ]
+   },
+   {
+    "id": "Henry",
+    "mentions": 80,
+    "first_chapter": 1,
+    "by_chapter": [
+     2,
+     0,
+     1,
+     0,
+     2,
+     1,
+     9,
+     2,
+     38,
+     25
+    ]
+   },
+   {
+    "id": "London",
+    "mentions": 59,
+    "first_chapter": 1,
+    "by_chapter": [
+     8,
+     4,
+     9,
+     12,
+     4,
+     7,
+     6,
+     2,
+     4,
+     3
+    ]
+   },
+   {
+    "id": "Terry",
+    "mentions": 56,
+    "first_chapter": 1,
+    "by_chapter": [
+     23,
+     8,
+     0,
+     6,
+     3,
+     0,
+     1,
+     9,
+     3,
+     3
+    ]
+   },
+   {
+    "id": "Hitler",
+    "mentions": 46,
+    "first_chapter": 1,
+    "by_chapter": [
+     6,
+     2,
+     4,
+     12,
+     0,
+     0,
+     0,
+     3,
+     15,
+     4
+    ]
+   },
+   {
+    "id": "Aberdeen",
+    "mentions": 45,
+    "first_chapter": 2,
+    "by_chapter": [
+     0,
+     4,
+     2,
+     0,
+     3,
+     5,
+     17,
+     7,
+     3,
+     4
+    ]
+   },
+   {
+    "id": "Nadel",
+    "mentions": 39,
+    "first_chapter": 2,
+    "by_chapter": [
+     0,
+     8,
+     7,
+     6,
+     7,
+     0,
+     2,
+     3,
+     3,
+     3
+    ]
+   }
+  ],
+  "edges": [
+   {
+    "a": "David",
+    "b": "Lucy",
+    "w": 56
+   },
+   {
+    "a": "Bloggs",
+    "b": "Godliman",
+    "w": 37
+   },
+   {
+    "a": "Henry",
+    "b": "Lucy",
+    "w": 28
+   },
+   {
+    "a": "Lucy",
+    "b": "Tom",
+    "w": 28
+   },
+   {
+    "a": "David",
+    "b": "Tom",
+    "w": 27
+   },
+   {
+    "a": "Faber",
+    "b": "London",
+    "w": 25
+   },
+   {
+    "a": "David",
+    "b": "Faber",
+    "w": 25
+   },
+   {
+    "a": "Bloggs",
+    "b": "Faber",
+    "w": 23
+   },
+   {
+    "a": "Faber",
+    "b": "Lucy",
+    "w": 23
+   },
+   {
+    "a": "Godliman",
+    "b": "Terry",
+    "w": 22
+   },
+   {
+    "a": "Godliman",
+    "b": "London",
+    "w": 21
+   },
+   {
+    "a": "David",
+    "b": "Henry",
+    "w": 18
+   },
+   {
+    "a": "Bloggs",
+    "b": "London",
+    "w": 18
+   },
+   {
+    "a": "Faber",
+    "b": "Godliman",
+    "w": 18
+   },
+   {
+    "a": "Aberdeen",
+    "b": "Faber",
+    "w": 16
+   },
+   {
+    "a": "Faber",
+    "b": "Henry",
+    "w": 14
+   },
+   {
+    "a": "Bloggs",
+    "b": "Nadel",
+    "w": 14
+   },
+   {
+    "a": "Henry",
+    "b": "Tom",
+    "w": 13
+   },
+   {
+    "a": "Godliman",
+    "b": "Nadel",
+    "w": 12
+   },
+   {
+    "a": "Aberdeen",
+    "b": "Bloggs",
+    "w": 11
+   },
+   {
+    "a": "Bloggs",
+    "b": "Terry",
+    "w": 10
+   },
+   {
+    "a": "Faber",
+    "b": "Tom",
+    "w": 10
+   },
+   {
+    "a": "Aberdeen",
+    "b": "Godliman",
+    "w": 9
+   },
+   {
+    "a": "Godliman",
+    "b": "Hitler",
+    "w": 8
+   },
+   {
+    "a": "Hitler",
+    "b": "Nadel",
+    "w": 8
+   },
+   {
+    "a": "Henry",
+    "b": "London",
+    "w": 7
+   },
+   {
+    "a": "Faber",
+    "b": "Nadel",
+    "w": 7
+   },
+   {
+    "a": "London",
+    "b": "Lucy",
+    "w": 6
+   },
+   {
+    "a": "David",
+    "b": "London",
+    "w": 5
+   },
+   {
+    "a": "Bloggs",
+    "b": "Hitler",
+    "w": 5
+   },
+   {
+    "a": "Aberdeen",
+    "b": "Tom",
+    "w": 5
+   },
+   {
+    "a": "Aberdeen",
+    "b": "Terry",
+    "w": 5
+   },
+   {
+    "a": "Hitler",
+    "b": "London",
+    "w": 4
+   },
+   {
+    "a": "Hitler",
+    "b": "Terry",
+    "w": 4
+   },
+   {
+    "a": "London",
+    "b": "Nadel",
+    "w": 4
+   },
+   {
+    "a": "Faber",
+    "b": "Terry",
+    "w": 4
+   },
+   {
+    "a": "Aberdeen",
+    "b": "London",
+    "w": 4
+   },
+   {
+    "a": "London",
+    "b": "Terry",
+    "w": 3
+   },
+   {
+    "a": "Aberdeen",
+    "b": "David",
+    "w": 3
+   },
+   {
+    "a": "Aberdeen",
+    "b": "Lucy",
+    "w": 3
+   },
+   {
+    "a": "Bloggs",
+    "b": "Henry",
+    "w": 3
+   },
+   {
+    "a": "Faber",
+    "b": "Hitler",
+    "w": 3
+   },
+   {
+    "a": "Godliman",
+    "b": "Henry",
+    "w": 3
+   },
+   {
+    "a": "Nadel",
+    "b": "Terry",
+    "w": 3
+   }
+  ],
+  "slices": 10,
+  "method": "The most-named proper nouns in HathiTrust's per-page word counts (can include places). Two are linked when named on the same page 3+ times. Columns are tenths of the book."
+ }
+}

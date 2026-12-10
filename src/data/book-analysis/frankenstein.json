@@ -6,6 +6,8 @@
   "title": "Frankenstein; or, The modern Prometheus",
   "url": "https://www.gutenberg.org/ebooks/84"
  },
+ "method": "full-text",
+ "auto": false,
  "role": "anchor",
  "label": "Frankenstein",
  "words": 75232,
@@ -31,7 +33,7 @@
   0.0459
  ],
  "dialogue_share": 0.277,
- "generated": "2026-12-09",
+ "generated": "2026-12-10",
  "vocabulary": {
   "unique_words": 7019,
   "ttr_1000": 0.443,

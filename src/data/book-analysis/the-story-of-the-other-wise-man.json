@@ -1,0 +1,298 @@
+{
+ "slug": "the-story-of-the-other-wise-man",
+ "source": {
+  "name": "Project Gutenberg",
+  "id": 10679,
+  "title": "The Story of the Other Wise Man",
+  "url": "https://www.gutenberg.org/ebooks/10679"
+ },
+ "method": "full-text",
+ "auto": true,
+ "role": "page",
+ "label": null,
+ "words": 9016,
+ "sentences": 401,
+ "hours_silent": 0.6,
+ "hours_aloud": 1.0,
+ "difficulty": {
+  "fk_grade": 8.7,
+  "words_per_sentence": 22.5,
+  "median_sentence": 19,
+  "long_sentence_share": 0.107,
+  "syllables_per_word": 1.32
+ },
+ "sentence_hist": [
+  0.0798,
+  0.1521,
+  0.1596,
+  0.1596,
+  0.1272,
+  0.0873,
+  0.1322,
+  0.0574,
+  0.0449
+ ],
+ "dialogue_share": 0.304,
+ "generated": "2026-12-10",
+ "vocabulary": {
+  "unique_words": 2091,
+  "ttr_1000": 0.453,
+  "rare_share": 0.0385,
+  "distinctive": [
+   {
+    "w": "thee",
+    "n": 22
+   },
+   {
+    "w": "thou",
+    "n": 13
+   },
+   {
+    "w": "pearl",
+    "n": 8
+   },
+   {
+    "w": "wise",
+    "n": 17
+   },
+   {
+    "w": "darkness",
+    "n": 9
+   },
+   {
+    "w": "lips",
+    "n": 8
+   },
+   {
+    "w": "temple",
+    "n": 8
+   },
+   {
+    "w": "journey",
+    "n": 12
+   },
+   {
+    "w": "stood",
+    "n": 8
+   },
+   {
+    "w": "seemed",
+    "n": 11
+   },
+   {
+    "w": "stars",
+    "n": 10
+   },
+   {
+    "w": "light",
+    "n": 22
+   },
+   {
+    "w": "truth",
+    "n": 10
+   },
+   {
+    "w": "among",
+    "n": 17
+   },
+   {
+    "w": "sign",
+    "n": 10
+   },
+   {
+    "w": "dark",
+    "n": 9
+   },
+   {
+    "w": "waiting",
+    "n": 8
+   },
+   {
+    "w": "voice",
+    "n": 8
+   },
+   {
+    "w": "turned",
+    "n": 8
+   },
+   {
+    "w": "born",
+    "n": 8
+   },
+   {
+    "w": "looked",
+    "n": 8
+   },
+   {
+    "w": "words",
+    "n": 11
+   },
+   {
+    "w": "child",
+    "n": 12
+   },
+   {
+    "w": "heart",
+    "n": 12
+   }
+  ],
+  "words_to_know": [
+   {
+    "w": "splendour",
+    "n": 3
+   },
+   {
+    "w": "radiance",
+    "n": 3
+   },
+   {
+    "w": "parchment",
+    "n": 3
+   },
+   {
+    "w": "innumerable",
+    "n": 3
+   },
+   {
+    "w": "girdle",
+    "n": 3
+   },
+   {
+    "w": "bosom",
+    "n": 3
+   }
+  ]
+ },
+ "chapters": [
+  {
+   "n": 1,
+   "label": "Whole book",
+   "title": null,
+   "words": 9016,
+   "aloud_min": 60,
+   "silent_min": 36
+  }
+ ],
+ "arc": {
+  "points": [
+   2.848,
+   2.729,
+   2.644,
+   2.498,
+   2.382,
+   2.151,
+   1.975,
+   1.793,
+   1.622,
+   1.395,
+   1.215,
+   0.994,
+   0.862,
+   0.753,
+   0.615,
+   0.478,
+   0.351,
+   0.244,
+   0.259,
+   0.252,
+   0.27,
+   0.259,
+   0.194,
+   0.211,
+   0.204,
+   0.248,
+   0.317,
+   0.3,
+   0.304,
+   0.391,
+   0.557,
+   0.781,
+   0.96,
+   1.098,
+   1.17,
+   1.153,
+   1.18,
+   1.153,
+   0.971,
+   0.649,
+   0.236,
+   -0.199,
+   -0.529,
+   -0.813,
+   -1.018,
+   -1.218,
+   -1.351,
+   -1.313,
+   -1.198,
+   -0.999,
+   -0.75,
+   -0.555,
+   -0.415,
+   -0.313,
+   -0.226,
+   -0.166,
+   -0.243,
+   -0.336,
+   -0.38,
+   -0.463,
+   -0.519,
+   -0.552,
+   -0.561,
+   -0.57,
+   -0.577,
+   -0.479,
+   -0.354,
+   -0.309,
+   -0.298,
+   -0.343,
+   -0.29,
+   -0.256,
+   -0.325,
+   -0.403,
+   -0.582,
+   -0.736,
+   -0.919,
+   -0.996,
+   -0.999,
+   -1.127,
+   -1.247,
+   -1.211,
+   -1.145,
+   -1.046,
+   -0.999,
+   -0.87,
+   -0.831,
+   -0.821,
+   -0.769,
+   -0.739,
+   -0.772,
+   -0.77,
+   -0.739,
+   -0.719,
+   -0.762,
+   -0.738,
+   -0.738,
+   -0.736,
+   -0.698,
+   -0.634
+  ],
+  "chapter_marks": [
+   0.0
+  ],
+  "method": "VADER sentence sentiment, 100 equal slices, smoothed, z-scored"
+ },
+ "cast": {
+  "nodes": [
+   {
+    "id": "Artaban",
+    "mentions": 41,
+    "first_chapter": 1,
+    "by_chapter": [
+     41
+    ]
+   }
+  ],
+  "edges": [],
+  "method": "Name mentions; two characters are linked when named in the same paragraph (2+ times). Names found automatically: the most-named capitalised words, which can include places."
+ }
+}

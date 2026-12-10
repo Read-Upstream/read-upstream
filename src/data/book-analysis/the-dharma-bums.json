@@ -1,0 +1,851 @@
+{
+ "slug": "the-dharma-bums",
+ "source": {
+  "name": "HathiTrust",
+  "id": "mdp.49015002792605",
+  "title": "The Dharma bums /",
+  "url": "https://babel.hathitrust.org/cgi/pt?id=mdp.49015002792605",
+  "edition": "1986"
+ },
+ "method": "word-counts",
+ "auto": true,
+ "role": "page",
+ "label": null,
+ "words": 75214,
+ "sentences": 3491,
+ "pages": 187,
+ "hours_silent": 5.0,
+ "hours_aloud": 8.4,
+ "difficulty": {
+  "fk_grade": 8.4,
+  "words_per_sentence": 21.5,
+  "median_sentence": null,
+  "long_sentence_share": null,
+  "syllables_per_word": 1.32
+ },
+ "dialogue_share": null,
+ "generated": "2026-12-10",
+ "vocabulary": {
+  "unique_words": 7437,
+  "ttr_1000": 0.436,
+  "rare_share": 0.0324,
+  "distinctive": [
+   {
+    "w": "woodfire",
+    "n": 8
+   },
+   {
+    "w": "upsidedown",
+    "n": 11
+   },
+   {
+    "w": "wanta",
+    "n": 16
+   },
+   {
+    "w": "rucksacks",
+    "n": 8
+   },
+   {
+    "w": "rucksack",
+    "n": 32
+   },
+   {
+    "w": "barefooted",
+    "n": 8
+   },
+   {
+    "w": "scree",
+    "n": 9
+   },
+   {
+    "w": "knapsack",
+    "n": 9
+   },
+   {
+    "w": "meditated",
+    "n": 11
+   },
+   {
+    "w": "hitchhiking",
+    "n": 12
+   },
+   {
+    "w": "boulders",
+    "n": 35
+   },
+   {
+    "w": "chomp",
+    "n": 8
+   },
+   {
+    "w": "shack",
+    "n": 58
+   },
+   {
+    "w": "poncho",
+    "n": 11
+   },
+   {
+    "w": "meditating",
+    "n": 17
+   },
+   {
+    "w": "goddammit",
+    "n": 14
+   },
+   {
+    "w": "leaped",
+    "n": 8
+   },
+   {
+    "w": "hark",
+    "n": 8
+   },
+   {
+    "w": "bums",
+    "n": 17
+   },
+   {
+    "w": "sutra",
+    "n": 9
+   },
+   {
+    "w": "hiked",
+    "n": 9
+   },
+   {
+    "w": "emptiness",
+    "n": 18
+   },
+   {
+    "w": "yelled",
+    "n": 48
+   },
+   {
+    "w": "meditate",
+    "n": 15
+   }
+  ],
+  "words_to_know": [
+   {
+    "w": "boulders",
+    "n": 35
+   },
+   {
+    "w": "rucksack",
+    "n": 32
+   },
+   {
+    "w": "emptiness",
+    "n": 18
+   },
+   {
+    "w": "meditating",
+    "n": 17
+   },
+   {
+    "w": "meditate",
+    "n": 15
+   },
+   {
+    "w": "goddammit",
+    "n": 14
+   },
+   {
+    "w": "hitchhiking",
+    "n": 12
+   },
+   {
+    "w": "poncho",
+    "n": 11
+   },
+   {
+    "w": "meditated",
+    "n": 11
+   },
+   {
+    "w": "sutra",
+    "n": 9
+   },
+   {
+    "w": "scree",
+    "n": 9
+   },
+   {
+    "w": "raisins",
+    "n": 9
+   },
+   {
+    "w": "knapsack",
+    "n": 9
+   },
+   {
+    "w": "hiked",
+    "n": 9
+   },
+   {
+    "w": "dreamy",
+    "n": 9
+   },
+   {
+    "w": "sentient",
+    "n": 8
+   },
+   {
+    "w": "pitiful",
+    "n": 8
+   },
+   {
+    "w": "leaped",
+    "n": 8
+   },
+   {
+    "w": "chomp",
+    "n": 8
+   },
+   {
+    "w": "barefooted",
+    "n": 8
+   },
+   {
+    "w": "yodel",
+    "n": 7
+   },
+   {
+    "w": "whistling",
+    "n": 7
+   },
+   {
+    "w": "thickets",
+    "n": 7
+   },
+   {
+    "w": "oughta",
+    "n": 7
+   },
+   {
+    "w": "meditations",
+    "n": 7
+   },
+   {
+    "w": "lumberjack",
+    "n": 7
+   },
+   {
+    "w": "huddled",
+    "n": 7
+   },
+   {
+    "w": "hitchhike",
+    "n": 7
+   },
+   {
+    "w": "haiku",
+    "n": 7
+   },
+   {
+    "w": "creeks",
+    "n": 7
+   }
+  ]
+ },
+ "arc": {
+  "points": [
+   2.354,
+   2.184,
+   2.074,
+   1.991,
+   1.789,
+   1.593,
+   1.321,
+   1.024,
+   0.81,
+   0.528,
+   0.364,
+   0.209,
+   0.052,
+   0.058,
+   0.045,
+   0.079,
+   0.173,
+   0.291,
+   0.529,
+   0.765,
+   0.916,
+   1.133,
+   1.41,
+   1.557,
+   1.674,
+   1.732,
+   1.685,
+   1.545,
+   1.354,
+   1.295,
+   1.144,
+   0.878,
+   0.699,
+   0.517,
+   0.365,
+   0.222,
+   0.056,
+   -0.012,
+   -0.193,
+   -0.42,
+   -0.664,
+   -0.863,
+   -1.069,
+   -1.25,
+   -1.37,
+   -1.283,
+   -1.372,
+   -1.415,
+   -1.346,
+   -1.265,
+   -1.217,
+   -1.073,
+   -1.002,
+   -0.96,
+   -1.145,
+   -1.177,
+   -1.268,
+   -1.307,
+   -1.227,
+   -1.101,
+   -1.066,
+   -1.023,
+   -0.94,
+   -0.762,
+   -0.587,
+   -0.203,
+   0.017,
+   0.096,
+   0.107,
+   0.102,
+   0.139,
+   0.106,
+   0.057,
+   -0.125,
+   -0.511,
+   -0.847,
+   -1.071,
+   -1.202,
+   -1.203,
+   -1.209,
+   -1.197,
+   -1.168,
+   -1.027,
+   -0.804,
+   -0.626,
+   -0.445,
+   -0.376,
+   -0.364,
+   -0.273,
+   -0.124,
+   -0.038,
+   0.065,
+   0.102,
+   0.315,
+   0.409,
+   0.538,
+   0.644,
+   0.676,
+   0.664,
+   0.739
+  ],
+  "chapter_marks": [],
+  "method": "VADER word sentiment on each page's word counts (no text), 100 equal slices, smoothed, z-scored"
+ },
+ "cast": {
+  "nodes": [
+   {
+    "id": "Japhy",
+    "mentions": 375,
+    "first_chapter": 1,
+    "by_chapter": [
+     36,
+     53,
+     43,
+     52,
+     22,
+     6,
+     28,
+     58,
+     48,
+     29
+    ]
+   },
+   {
+    "id": "Morley",
+    "mentions": 86,
+    "first_chapter": 1,
+    "by_chapter": [
+     1,
+     39,
+     11,
+     31,
+     3,
+     0,
+     0,
+     1,
+     0,
+     0
+    ]
+   },
+   {
+    "id": "Alvah",
+    "mentions": 61,
+    "first_chapter": 1,
+    "by_chapter": [
+     12,
+     17,
+     2,
+     10,
+     10,
+     1,
+     0,
+     5,
+     4,
+     0
+    ]
+   },
+   {
+    "id": "Ray",
+    "mentions": 53,
+    "first_chapter": 1,
+    "by_chapter": [
+     7,
+     4,
+     5,
+     9,
+     5,
+     0,
+     4,
+     5,
+     13,
+     1
+    ]
+   },
+   {
+    "id": "Buddha",
+    "mentions": 48,
+    "first_chapter": 1,
+    "by_chapter": [
+     2,
+     0,
+     5,
+     3,
+     8,
+     10,
+     2,
+     11,
+     6,
+     1
+    ]
+   },
+   {
+    "id": "Sean",
+    "mentions": 44,
+    "first_chapter": 2,
+    "by_chapter": [
+     0,
+     2,
+     0,
+     0,
+     0,
+     0,
+     19,
+     15,
+     6,
+     2
+    ]
+   },
+   {
+    "id": "Smith",
+    "mentions": 40,
+    "first_chapter": 1,
+    "by_chapter": [
+     4,
+     9,
+     8,
+     8,
+     3,
+     0,
+     2,
+     4,
+     1,
+     1
+    ]
+   },
+   {
+    "id": "Coughlin",
+    "mentions": 40,
+    "first_chapter": 1,
+    "by_chapter": [
+     14,
+     0,
+     0,
+     10,
+     5,
+     2,
+     0,
+     6,
+     3,
+     0
+    ]
+   },
+   {
+    "id": "Dharma",
+    "mentions": 32,
+    "first_chapter": 1,
+    "by_chapter": [
+     6,
+     0,
+     0,
+     5,
+     5,
+     4,
+     3,
+     3,
+     6,
+     0
+    ]
+   },
+   {
+    "id": "Buddhism",
+    "mentions": 30,
+    "first_chapter": 1,
+    "by_chapter": [
+     5,
+     8,
+     0,
+     1,
+     4,
+     4,
+     1,
+     4,
+     2,
+     1
+    ]
+   },
+   {
+    "id": "California",
+    "mentions": 29,
+    "first_chapter": 1,
+    "by_chapter": [
+     4,
+     1,
+     3,
+     4,
+     4,
+     1,
+     6,
+     2,
+     4,
+     0
+    ]
+   },
+   {
+    "id": "Zen",
+    "mentions": 28,
+    "first_chapter": 1,
+    "by_chapter": [
+     10,
+     1,
+     4,
+     5,
+     4,
+     1,
+     1,
+     2,
+     0,
+     0
+    ]
+   }
+  ],
+  "edges": [
+   {
+    "a": "Japhy",
+    "b": "Ray",
+    "w": 35
+   },
+   {
+    "a": "Japhy",
+    "b": "Morley",
+    "w": 35
+   },
+   {
+    "a": "Alvah",
+    "b": "Japhy",
+    "w": 33
+   },
+   {
+    "a": "Japhy",
+    "b": "Smith",
+    "w": 29
+   },
+   {
+    "a": "Coughlin",
+    "b": "Japhy",
+    "w": 21
+   },
+   {
+    "a": "Japhy",
+    "b": "Sean",
+    "w": 21
+   },
+   {
+    "a": "California",
+    "b": "Japhy",
+    "w": 20
+   },
+   {
+    "a": "Buddha",
+    "b": "Japhy",
+    "w": 18
+   },
+   {
+    "a": "Alvah",
+    "b": "Coughlin",
+    "w": 18
+   },
+   {
+    "a": "Buddhism",
+    "b": "Japhy",
+    "w": 17
+   },
+   {
+    "a": "Dharma",
+    "b": "Japhy",
+    "w": 15
+   },
+   {
+    "a": "Japhy",
+    "b": "Zen",
+    "w": 14
+   },
+   {
+    "a": "Alvah",
+    "b": "Ray",
+    "w": 14
+   },
+   {
+    "a": "Alvah",
+    "b": "Smith",
+    "w": 13
+   },
+   {
+    "a": "Ray",
+    "b": "Smith",
+    "w": 10
+   },
+   {
+    "a": "Coughlin",
+    "b": "Ray",
+    "w": 10
+   },
+   {
+    "a": "Morley",
+    "b": "Ray",
+    "w": 9
+   },
+   {
+    "a": "Alvah",
+    "b": "Zen",
+    "w": 8
+   },
+   {
+    "a": "Smith",
+    "b": "Zen",
+    "w": 8
+   },
+   {
+    "a": "Morley",
+    "b": "Smith",
+    "w": 8
+   },
+   {
+    "a": "Buddha",
+    "b": "Ray",
+    "w": 8
+   },
+   {
+    "a": "Alvah",
+    "b": "Dharma",
+    "w": 8
+   },
+   {
+    "a": "Dharma",
+    "b": "Ray",
+    "w": 8
+   },
+   {
+    "a": "Buddha",
+    "b": "California",
+    "w": 7
+   },
+   {
+    "a": "Buddhism",
+    "b": "Ray",
+    "w": 7
+   },
+   {
+    "a": "Buddha",
+    "b": "Dharma",
+    "w": 6
+   },
+   {
+    "a": "Dharma",
+    "b": "Zen",
+    "w": 6
+   },
+   {
+    "a": "Alvah",
+    "b": "Buddhism",
+    "w": 6
+   },
+   {
+    "a": "Alvah",
+    "b": "California",
+    "w": 6
+   },
+   {
+    "a": "Buddha",
+    "b": "Zen",
+    "w": 6
+   },
+   {
+    "a": "California",
+    "b": "Ray",
+    "w": 6
+   },
+   {
+    "a": "Buddha",
+    "b": "Smith",
+    "w": 6
+   },
+   {
+    "a": "Ray",
+    "b": "Sean",
+    "w": 6
+   },
+   {
+    "a": "Coughlin",
+    "b": "Smith",
+    "w": 5
+   },
+   {
+    "a": "Buddha",
+    "b": "Buddhism",
+    "w": 5
+   },
+   {
+    "a": "Buddhism",
+    "b": "Zen",
+    "w": 5
+   },
+   {
+    "a": "California",
+    "b": "Coughlin",
+    "w": 5
+   },
+   {
+    "a": "Alvah",
+    "b": "Morley",
+    "w": 5
+   },
+   {
+    "a": "Ray",
+    "b": "Zen",
+    "w": 5
+   },
+   {
+    "a": "Coughlin",
+    "b": "Dharma",
+    "w": 5
+   },
+   {
+    "a": "Buddha",
+    "b": "Sean",
+    "w": 5
+   },
+   {
+    "a": "Alvah",
+    "b": "Sean",
+    "w": 5
+   },
+   {
+    "a": "Coughlin",
+    "b": "Zen",
+    "w": 4
+   },
+   {
+    "a": "California",
+    "b": "Morley",
+    "w": 4
+   },
+   {
+    "a": "Buddhism",
+    "b": "Dharma",
+    "w": 4
+   },
+   {
+    "a": "Coughlin",
+    "b": "Sean",
+    "w": 4
+   },
+   {
+    "a": "Alvah",
+    "b": "Buddha",
+    "w": 3
+   },
+   {
+    "a": "Buddhism",
+    "b": "California",
+    "w": 3
+   },
+   {
+    "a": "California",
+    "b": "Zen",
+    "w": 3
+   },
+   {
+    "a": "Buddhism",
+    "b": "Smith",
+    "w": 3
+   },
+   {
+    "a": "Coughlin",
+    "b": "Morley",
+    "w": 3
+   },
+   {
+    "a": "Dharma",
+    "b": "Smith",
+    "w": 3
+   },
+   {
+    "a": "California",
+    "b": "Sean",
+    "w": 3
+   },
+   {
+    "a": "Dharma",
+    "b": "Sean",
+    "w": 3
+   },
+   {
+    "a": "Buddhism",
+    "b": "Sean",
+    "w": 3
+   },
+   {
+    "a": "California",
+    "b": "Dharma",
+    "w": 3
+   }
+  ],
+  "slices": 10,
+  "method": "The most-named proper nouns in HathiTrust's per-page word counts (can include places). Two are linked when named on the same page 3+ times. Columns are tenths of the book."
+ }
+}

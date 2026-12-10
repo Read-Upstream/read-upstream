@@ -1,0 +1,255 @@
+{
+ "slug": "thoughts-on-government",
+ "source": {
+  "name": "HathiTrust",
+  "id": "chi.40832257",
+  "title": "Thoughts on government : applicable to the present state of the American colonies : in a letter from a gentleman to his friend.",
+  "url": "https://babel.hathitrust.org/cgi/pt?id=chi.40832257",
+  "edition": "1776"
+ },
+ "method": "word-counts",
+ "auto": true,
+ "role": "page",
+ "label": null,
+ "words": 6786,
+ "sentences": 269,
+ "pages": 35,
+ "hours_silent": 0.5,
+ "hours_aloud": 0.8,
+ "difficulty": {
+  "fk_grade": 12.7,
+  "words_per_sentence": 25.2,
+  "median_sentence": null,
+  "long_sentence_share": null,
+  "syllables_per_word": 1.56
+ },
+ "dialogue_share": null,
+ "generated": "2026-12-10",
+ "vocabulary": {
+  "unique_words": 1477,
+  "ttr_1000": 0.42,
+  "rare_share": 0.0265,
+  "distinctive": [
+   {
+    "w": "colony",
+    "n": 19
+   },
+   {
+    "w": "virtue",
+    "n": 9
+   },
+   {
+    "w": "assembly",
+    "n": 34
+   },
+   {
+    "w": "legislative",
+    "n": 16
+   },
+   {
+    "w": "ought",
+    "n": 13
+   },
+   {
+    "w": "legislature",
+    "n": 8
+   },
+   {
+    "w": "happiness",
+    "n": 14
+   },
+   {
+    "w": "governor",
+    "n": 22
+   },
+   {
+    "w": "governments",
+    "n": 10
+   },
+   {
+    "w": "constitution",
+    "n": 12
+   },
+   {
+    "w": "representative",
+    "n": 12
+   },
+   {
+    "w": "equal",
+    "n": 13
+   },
+   {
+    "w": "representatives",
+    "n": 9
+   },
+   {
+    "w": "laws",
+    "n": 20
+   },
+   {
+    "w": "chosen",
+    "n": 9
+   },
+   {
+    "w": "powers",
+    "n": 10
+   },
+   {
+    "w": "exercise",
+    "n": 9
+   },
+   {
+    "w": "executive",
+    "n": 13
+   },
+   {
+    "w": "elections",
+    "n": 8
+   },
+   {
+    "w": "government",
+    "n": 56
+   },
+   {
+    "w": "council",
+    "n": 14
+   },
+   {
+    "w": "necessary",
+    "n": 8
+   },
+   {
+    "w": "present",
+    "n": 13
+   },
+   {
+    "w": "power",
+    "n": 28
+   }
+  ],
+  "words_to_know": [
+   {
+    "w": "counsellors",
+    "n": 4
+   },
+   {
+    "w": "foregoing",
+    "n": 3
+   },
+   {
+    "w": "constituting",
+    "n": 3
+   },
+   {
+    "w": "civility",
+    "n": 3
+   }
+  ]
+ },
+ "arc": {
+  "points": [
+   1.356,
+   1.524,
+   1.644,
+   1.464,
+   1.325,
+   1.452,
+   1.651,
+   1.901,
+   1.474,
+   1.119,
+   0.906,
+   0.694,
+   0.721,
+   0.747,
+   0.332,
+   -0.082,
+   -0.457,
+   -0.496,
+   -0.534,
+   -0.858,
+   -1.182,
+   -1.505,
+   -1.66,
+   -1.594,
+   -1.527,
+   -1.54,
+   -1.554,
+   -1.345,
+   -0.994,
+   -0.643,
+   -0.292,
+   -0.279,
+   -0.266,
+   0.015,
+   0.335,
+   0.656,
+   0.533,
+   0.41,
+   0.574,
+   0.738,
+   1.071,
+   1.404,
+   1.201,
+   0.998,
+   0.973,
+   1.169,
+   1.366,
+   0.99,
+   0.613,
+   0.237,
+   -0.139,
+   -0.067,
+   0.005,
+   -0.28,
+   -0.565,
+   -0.85,
+   -0.848,
+   -0.847,
+   -0.543,
+   -0.239,
+   -0.295,
+   -0.352,
+   -0.23,
+   -0.108,
+   0.287,
+   0.682,
+   1.077,
+   0.868,
+   0.659,
+   0.832,
+   1.005,
+   1.178,
+   1.352,
+   0.979,
+   0.606,
+   0.22,
+   0.136,
+   0.053,
+   -0.436,
+   -0.924,
+   -1.413,
+   -1.756,
+   -1.826,
+   -1.897,
+   -1.94,
+   -1.984,
+   -1.801,
+   -1.415,
+   -1.03,
+   -0.645,
+   -0.515,
+   -0.386,
+   -0.224,
+   -0.033,
+   0.213,
+   -0.096,
+   -0.174,
+   -0.275,
+   -0.408,
+   -0.397
+  ],
+  "chapter_marks": [],
+  "method": "VADER word sentiment on each page's word counts (no text), 100 equal slices, smoothed, z-scored"
+ }
+}

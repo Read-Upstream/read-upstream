@@ -1,0 +1,881 @@
+{
+ "slug": "the-strange-death-of-liberal-england",
+ "source": {
+  "name": "HathiTrust",
+  "id": "mdp.39015005214708",
+  "title": "The strange death of Liberal England /",
+  "url": "https://babel.hathitrust.org/cgi/pt?id=mdp.39015005214708",
+  "edition": "1935"
+ },
+ "method": "word-counts",
+ "auto": true,
+ "role": "page",
+ "label": null,
+ "words": 141988,
+ "sentences": 6486,
+ "pages": 469,
+ "hours_silent": 9.5,
+ "hours_aloud": 15.8,
+ "difficulty": {
+  "fk_grade": 10.8,
+  "words_per_sentence": 21.9,
+  "median_sentence": null,
+  "long_sentence_share": null,
+  "syllables_per_word": 1.52
+ },
+ "dialogue_share": null,
+ "generated": "2026-12-10",
+ "vocabulary": {
+  "unique_words": 12417,
+  "ttr_1000": 0.462,
+  "rare_share": 0.0437,
+  "distinctive": [
+   {
+    "w": "railwaymen",
+    "n": 18
+   },
+   {
+    "w": "suffragettes",
+    "n": 36
+   },
+   {
+    "w": "suffragette",
+    "n": 42
+   },
+   {
+    "w": "lordships",
+    "n": 30
+   },
+   {
+    "w": "clew",
+    "n": 8
+   },
+   {
+    "w": "deputation",
+    "n": 24
+   },
+   {
+    "w": "syndicalist",
+    "n": 13
+   },
+   {
+    "w": "dockers",
+    "n": 24
+   },
+   {
+    "w": "carters",
+    "n": 12
+   },
+   {
+    "w": "militancy",
+    "n": 15
+   },
+   {
+    "w": "scarcely",
+    "n": 59
+   },
+   {
+    "w": "suffrage",
+    "n": 57
+   },
+   {
+    "w": "forcible",
+    "n": 15
+   },
+   {
+    "w": "hastened",
+    "n": 12
+   },
+   {
+    "w": "respectability",
+    "n": 14
+   },
+   {
+    "w": "weariness",
+    "n": 9
+   },
+   {
+    "w": "airship",
+    "n": 16
+   },
+   {
+    "w": "peculiarly",
+    "n": 8
+   },
+   {
+    "w": "mingled",
+    "n": 12
+   },
+   {
+    "w": "bluffing",
+    "n": 8
+   },
+   {
+    "w": "oratory",
+    "n": 11
+   },
+   {
+    "w": "consternation",
+    "n": 8
+   },
+   {
+    "w": "womanhood",
+    "n": 9
+   },
+   {
+    "w": "hurled",
+    "n": 14
+   }
+  ],
+  "words_to_know": [
+   {
+    "w": "suffragette",
+    "n": 42
+   },
+   {
+    "w": "suffragettes",
+    "n": 36
+   },
+   {
+    "w": "lordships",
+    "n": 30
+   },
+   {
+    "w": "dockers",
+    "n": 24
+   },
+   {
+    "w": "deputation",
+    "n": 24
+   },
+   {
+    "w": "mutiny",
+    "n": 18
+   },
+   {
+    "w": "airship",
+    "n": 16
+   },
+   {
+    "w": "stoppage",
+    "n": 15
+   },
+   {
+    "w": "militancy",
+    "n": 15
+   },
+   {
+    "w": "forcible",
+    "n": 15
+   },
+   {
+    "w": "respectability",
+    "n": 14
+   },
+   {
+    "w": "hurled",
+    "n": 14
+   },
+   {
+    "w": "syndicalist",
+    "n": 13
+   },
+   {
+    "w": "doubtless",
+    "n": 13
+   },
+   {
+    "w": "venerable",
+    "n": 12
+   },
+   {
+    "w": "mingled",
+    "n": 12
+   },
+   {
+    "w": "hurried",
+    "n": 12
+   },
+   {
+    "w": "hastened",
+    "n": 12
+   },
+   {
+    "w": "carters",
+    "n": 12
+   },
+   {
+    "w": "bloodshed",
+    "n": 12
+   },
+   {
+    "w": "aristocracy",
+    "n": 12
+   },
+   {
+    "w": "rioting",
+    "n": 11
+   },
+   {
+    "w": "prerogative",
+    "n": 11
+   },
+   {
+    "w": "oratory",
+    "n": 11
+   },
+   {
+    "w": "hitherto",
+    "n": 11
+   },
+   {
+    "w": "deliberations",
+    "n": 11
+   },
+   {
+    "w": "seamen",
+    "n": 10
+   },
+   {
+    "w": "contrived",
+    "n": 10
+   },
+   {
+    "w": "womanhood",
+    "n": 9
+   },
+   {
+    "w": "weariness",
+    "n": 9
+   }
+  ]
+ },
+ "arc": {
+  "points": [
+   -0.675,
+   -0.557,
+   -0.373,
+   -0.207,
+   -0.065,
+   0.038,
+   0.175,
+   0.421,
+   0.65,
+   0.77,
+   0.858,
+   0.832,
+   0.739,
+   0.587,
+   0.536,
+   0.492,
+   0.487,
+   0.472,
+   0.493,
+   0.483,
+   0.487,
+   0.564,
+   0.664,
+   0.66,
+   0.626,
+   0.498,
+   0.353,
+   0.18,
+   0.035,
+   -0.049,
+   -0.139,
+   -0.242,
+   -0.304,
+   -0.349,
+   -0.341,
+   -0.374,
+   -0.308,
+   -0.361,
+   -0.542,
+   -0.769,
+   -0.866,
+   -0.926,
+   -0.91,
+   -0.991,
+   -1.006,
+   -1.057,
+   -0.959,
+   -0.725,
+   -0.495,
+   -0.402,
+   -0.299,
+   -0.278,
+   -0.202,
+   -0.093,
+   -0.066,
+   -0.028,
+   -0.039,
+   -0.018,
+   0.087,
+   0.178,
+   0.258,
+   0.346,
+   0.342,
+   0.443,
+   0.471,
+   0.471,
+   0.467,
+   0.379,
+   0.199,
+   0.002,
+   -0.179,
+   -0.271,
+   -0.458,
+   -0.617,
+   -0.716,
+   -0.849,
+   -0.982,
+   -1.076,
+   -1.138,
+   -1.158,
+   -1.292,
+   -1.372,
+   -1.493,
+   -1.619,
+   -1.65,
+   -1.577,
+   -1.424,
+   -1.213,
+   -1.021,
+   -0.647,
+   -0.198,
+   0.369,
+   0.935,
+   1.452,
+   1.958,
+   2.52,
+   2.81,
+   3.136,
+   3.406,
+   3.635
+  ],
+  "chapter_marks": [],
+  "method": "VADER word sentiment on each page's word counts (no text), 100 equal slices, smoothed, z-scored"
+ },
+ "cast": {
+  "nodes": [
+   {
+    "id": "Asquith",
+    "mentions": 278,
+    "first_chapter": 1,
+    "by_chapter": [
+     58,
+     24,
+     18,
+     38,
+     15,
+     1,
+     35,
+     32,
+     22,
+     35
+    ]
+   },
+   {
+    "id": "George",
+    "mentions": 240,
+    "first_chapter": 1,
+    "by_chapter": [
+     47,
+     14,
+     22,
+     13,
+     12,
+     9,
+     47,
+     25,
+     18,
+     33
+    ]
+   },
+   {
+    "id": "Ulster",
+    "mentions": 220,
+    "first_chapter": 2,
+    "by_chapter": [
+     0,
+     45,
+     91,
+     8,
+     0,
+     2,
+     0,
+     40,
+     17,
+     17
+    ]
+   },
+   {
+    "id": "England",
+    "mentions": 201,
+    "first_chapter": 1,
+    "by_chapter": [
+     30,
+     26,
+     18,
+     9,
+     24,
+     13,
+     14,
+     16,
+     20,
+     31
+    ]
+   },
+   {
+    "id": "Bill",
+    "mentions": 170,
+    "first_chapter": 1,
+    "by_chapter": [
+     21,
+     26,
+     25,
+     38,
+     16,
+     3,
+     8,
+     11,
+     10,
+     12
+    ]
+   },
+   {
+    "id": "Edward",
+    "mentions": 164,
+    "first_chapter": 1,
+    "by_chapter": [
+     14,
+     21,
+     51,
+     7,
+     4,
+     0,
+     8,
+     19,
+     13,
+     27
+    ]
+   },
+   {
+    "id": "Pankhurst",
+    "mentions": 122,
+    "first_chapter": 4,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     57,
+     37,
+     0,
+     0,
+     2,
+     21,
+     5
+    ]
+   },
+   {
+    "id": "London",
+    "mentions": 118,
+    "first_chapter": 1,
+    "by_chapter": [
+     8,
+     12,
+     7,
+     7,
+     7,
+     24,
+     11,
+     12,
+     22,
+     8
+    ]
+   },
+   {
+    "id": "Ireland",
+    "mentions": 118,
+    "first_chapter": 1,
+    "by_chapter": [
+     2,
+     28,
+     30,
+     0,
+     0,
+     0,
+     0,
+     18,
+     7,
+     33
+    ]
+   },
+   {
+    "id": "Redmond",
+    "mentions": 109,
+    "first_chapter": 2,
+    "by_chapter": [
+     0,
+     7,
+     34,
+     0,
+     0,
+     0,
+     0,
+     17,
+     12,
+     39
+    ]
+   },
+   {
+    "id": "Lloyd",
+    "mentions": 102,
+    "first_chapter": 1,
+    "by_chapter": [
+     25,
+     7,
+     12,
+     5,
+     6,
+     1,
+     23,
+     8,
+     4,
+     11
+    ]
+   },
+   {
+    "id": "Churchill",
+    "mentions": 98,
+    "first_chapter": 1,
+    "by_chapter": [
+     3,
+     17,
+     39,
+     4,
+     1,
+     12,
+     6,
+     10,
+     1,
+     5
+    ]
+   }
+  ],
+  "edges": [
+   {
+    "a": "George",
+    "b": "Lloyd",
+    "w": 67
+   },
+   {
+    "a": "Asquith",
+    "b": "George",
+    "w": 61
+   },
+   {
+    "a": "Edward",
+    "b": "Ulster",
+    "w": 49
+   },
+   {
+    "a": "Asquith",
+    "b": "Bill",
+    "w": 46
+   },
+   {
+    "a": "Asquith",
+    "b": "Edward",
+    "w": 44
+   },
+   {
+    "a": "Asquith",
+    "b": "Lloyd",
+    "w": 40
+   },
+   {
+    "a": "Ireland",
+    "b": "Ulster",
+    "w": 40
+   },
+   {
+    "a": "Edward",
+    "b": "George",
+    "w": 39
+   },
+   {
+    "a": "Asquith",
+    "b": "England",
+    "w": 34
+   },
+   {
+    "a": "Ireland",
+    "b": "Redmond",
+    "w": 34
+   },
+   {
+    "a": "Asquith",
+    "b": "Ulster",
+    "w": 34
+   },
+   {
+    "a": "Bill",
+    "b": "George",
+    "w": 32
+   },
+   {
+    "a": "Redmond",
+    "b": "Ulster",
+    "w": 32
+   },
+   {
+    "a": "England",
+    "b": "George",
+    "w": 31
+   },
+   {
+    "a": "Edward",
+    "b": "Ireland",
+    "w": 31
+   },
+   {
+    "a": "Edward",
+    "b": "Redmond",
+    "w": 29
+   },
+   {
+    "a": "Asquith",
+    "b": "London",
+    "w": 28
+   },
+   {
+    "a": "England",
+    "b": "London",
+    "w": 27
+   },
+   {
+    "a": "Asquith",
+    "b": "Redmond",
+    "w": 27
+   },
+   {
+    "a": "Asquith",
+    "b": "Ireland",
+    "w": 26
+   },
+   {
+    "a": "Asquith",
+    "b": "Pankhurst",
+    "w": 26
+   },
+   {
+    "a": "George",
+    "b": "London",
+    "w": 25
+   },
+   {
+    "a": "Bill",
+    "b": "Edward",
+    "w": 25
+   },
+   {
+    "a": "England",
+    "b": "Ulster",
+    "w": 25
+   },
+   {
+    "a": "Churchill",
+    "b": "Ulster",
+    "w": 25
+   },
+   {
+    "a": "Bill",
+    "b": "Ulster",
+    "w": 24
+   },
+   {
+    "a": "Edward",
+    "b": "England",
+    "w": 23
+   },
+   {
+    "a": "George",
+    "b": "Ulster",
+    "w": 23
+   },
+   {
+    "a": "George",
+    "b": "Redmond",
+    "w": 22
+   },
+   {
+    "a": "Edward",
+    "b": "London",
+    "w": 21
+   },
+   {
+    "a": "Bill",
+    "b": "Lloyd",
+    "w": 21
+   },
+   {
+    "a": "Asquith",
+    "b": "Churchill",
+    "w": 20
+   },
+   {
+    "a": "Bill",
+    "b": "Ireland",
+    "w": 20
+   },
+   {
+    "a": "Churchill",
+    "b": "George",
+    "w": 19
+   },
+   {
+    "a": "Edward",
+    "b": "Lloyd",
+    "w": 19
+   },
+   {
+    "a": "Bill",
+    "b": "England",
+    "w": 18
+   },
+   {
+    "a": "England",
+    "b": "Lloyd",
+    "w": 18
+   },
+   {
+    "a": "England",
+    "b": "Ireland",
+    "w": 18
+   },
+   {
+    "a": "Bill",
+    "b": "Redmond",
+    "w": 18
+   },
+   {
+    "a": "George",
+    "b": "Ireland",
+    "w": 17
+   },
+   {
+    "a": "Churchill",
+    "b": "Lloyd",
+    "w": 16
+   },
+   {
+    "a": "George",
+    "b": "Pankhurst",
+    "w": 16
+   },
+   {
+    "a": "London",
+    "b": "Pankhurst",
+    "w": 16
+   },
+   {
+    "a": "London",
+    "b": "Ulster",
+    "w": 15
+   },
+   {
+    "a": "Churchill",
+    "b": "Ireland",
+    "w": 13
+   },
+   {
+    "a": "Churchill",
+    "b": "England",
+    "w": 13
+   },
+   {
+    "a": "Churchill",
+    "b": "Edward",
+    "w": 13
+   },
+   {
+    "a": "Bill",
+    "b": "Pankhurst",
+    "w": 13
+   },
+   {
+    "a": "Lloyd",
+    "b": "Ulster",
+    "w": 12
+   },
+   {
+    "a": "Lloyd",
+    "b": "Redmond",
+    "w": 12
+   },
+   {
+    "a": "England",
+    "b": "Redmond",
+    "w": 11
+   },
+   {
+    "a": "Churchill",
+    "b": "Redmond",
+    "w": 11
+   },
+   {
+    "a": "Lloyd",
+    "b": "London",
+    "w": 10
+   },
+   {
+    "a": "Ireland",
+    "b": "Lloyd",
+    "w": 10
+   },
+   {
+    "a": "Bill",
+    "b": "Churchill",
+    "w": 10
+   },
+   {
+    "a": "England",
+    "b": "Pankhurst",
+    "w": 10
+   },
+   {
+    "a": "Lloyd",
+    "b": "Pankhurst",
+    "w": 10
+   },
+   {
+    "a": "Bill",
+    "b": "London",
+    "w": 8
+   },
+   {
+    "a": "Edward",
+    "b": "Pankhurst",
+    "w": 8
+   },
+   {
+    "a": "Ireland",
+    "b": "London",
+    "w": 7
+   },
+   {
+    "a": "Churchill",
+    "b": "London",
+    "w": 7
+   },
+   {
+    "a": "London",
+    "b": "Redmond",
+    "w": 5
+   }
+  ],
+  "slices": 10,
+  "method": "The most-named proper nouns in HathiTrust's per-page word counts (can include places). Two are linked when named on the same page 3+ times. Columns are tenths of the book."
+ }
+}

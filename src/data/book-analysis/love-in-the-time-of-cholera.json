@@ -1,0 +1,856 @@
+{
+ "slug": "love-in-the-time-of-cholera",
+ "source": {
+  "name": "HathiTrust",
+  "id": "mdp.39015027237281",
+  "title": "Love in the time of cholera /",
+  "url": "https://babel.hathitrust.org/cgi/pt?id=mdp.39015027237281",
+  "edition": "1988"
+ },
+ "method": "word-counts",
+ "auto": true,
+ "role": "page",
+ "label": null,
+ "words": 149608,
+ "sentences": 5173,
+ "pages": 358,
+ "hours_silent": 10.0,
+ "hours_aloud": 16.6,
+ "difficulty": {
+  "fk_grade": 12.4,
+  "words_per_sentence": 28.9,
+  "median_sentence": null,
+  "long_sentence_share": null,
+  "syllables_per_word": 1.42
+ },
+ "dialogue_share": null,
+ "generated": "2026-12-10",
+ "vocabulary": {
+  "unique_words": 10979,
+  "ttr_1000": 0.433,
+  "rare_share": 0.0464,
+  "distinctive": [
+   {
+    "w": "anisette",
+    "n": 21
+   },
+   {
+    "w": "riverboats",
+    "n": 13
+   },
+   {
+    "w": "gardenias",
+    "n": 8
+   },
+   {
+    "w": "siesta",
+    "n": 26
+   },
+   {
+    "w": "coachman",
+    "n": 16
+   },
+   {
+    "w": "impertinence",
+    "n": 8
+   },
+   {
+    "w": "waltzes",
+    "n": 9
+   },
+   {
+    "w": "galleon",
+    "n": 12
+   },
+   {
+    "w": "perfumed",
+    "n": 14
+   },
+   {
+    "w": "rancor",
+    "n": 9
+   },
+   {
+    "w": "riverboat",
+    "n": 8
+   },
+   {
+    "w": "camellia",
+    "n": 8
+   },
+   {
+    "w": "baldness",
+    "n": 11
+   },
+   {
+    "w": "perspiration",
+    "n": 11
+   },
+   {
+    "w": "cholera",
+    "n": 44
+   },
+   {
+    "w": "awoke",
+    "n": 28
+   },
+   {
+    "w": "hammocks",
+    "n": 8
+   },
+   {
+    "w": "conjugal",
+    "n": 8
+   },
+   {
+    "w": "tolling",
+    "n": 8
+   },
+   {
+    "w": "feverish",
+    "n": 11
+   },
+   {
+    "w": "eyeglasses",
+    "n": 10
+   },
+   {
+    "w": "patio",
+    "n": 44
+   },
+   {
+    "w": "frock",
+    "n": 11
+   },
+   {
+    "w": "schooner",
+    "n": 15
+   }
+  ],
+  "words_to_know": [
+   {
+    "w": "cholera",
+    "n": 44
+   },
+   {
+    "w": "awoke",
+    "n": 28
+   },
+   {
+    "w": "siesta",
+    "n": 26
+   },
+   {
+    "w": "afternoons",
+    "n": 22
+   },
+   {
+    "w": "hurried",
+    "n": 18
+   },
+   {
+    "w": "coachman",
+    "n": 16
+   },
+   {
+    "w": "schooner",
+    "n": 15
+   },
+   {
+    "w": "perfumed",
+    "n": 14
+   },
+   {
+    "w": "longed",
+    "n": 13
+   },
+   {
+    "w": "bathed",
+    "n": 13
+   },
+   {
+    "w": "wicker",
+    "n": 12
+   },
+   {
+    "w": "uproar",
+    "n": 12
+   },
+   {
+    "w": "hammock",
+    "n": 12
+   },
+   {
+    "w": "galleon",
+    "n": 12
+   },
+   {
+    "w": "undressed",
+    "n": 11
+   },
+   {
+    "w": "swamps",
+    "n": 11
+   },
+   {
+    "w": "perspiration",
+    "n": 11
+   },
+   {
+    "w": "handkerchief",
+    "n": 11
+   },
+   {
+    "w": "frock",
+    "n": 11
+   },
+   {
+    "w": "feverish",
+    "n": 11
+   },
+   {
+    "w": "braid",
+    "n": 11
+   },
+   {
+    "w": "baldness",
+    "n": 11
+   },
+   {
+    "w": "stench",
+    "n": 10
+   },
+   {
+    "w": "roosters",
+    "n": 10
+   },
+   {
+    "w": "eyeglasses",
+    "n": 10
+   },
+   {
+    "w": "eggplant",
+    "n": 10
+   },
+   {
+    "w": "waltzes",
+    "n": 9
+   },
+   {
+    "w": "tremble",
+    "n": 9
+   },
+   {
+    "w": "tenderness",
+    "n": 9
+   },
+   {
+    "w": "sunken",
+    "n": 9
+   }
+  ]
+ },
+ "arc": {
+  "points": [
+   -0.779,
+   -0.899,
+   -0.954,
+   -0.976,
+   -1.021,
+   -1.115,
+   -1.245,
+   -1.295,
+   -1.263,
+   -1.136,
+   -0.925,
+   -0.799,
+   -0.639,
+   -0.372,
+   -0.119,
+   0.132,
+   0.348,
+   0.539,
+   0.635,
+   0.698,
+   0.886,
+   0.98,
+   0.93,
+   0.888,
+   0.904,
+   0.807,
+   0.638,
+   0.44,
+   0.228,
+   -0.033,
+   -0.259,
+   -0.441,
+   -0.571,
+   -0.675,
+   -0.676,
+   -0.59,
+   -0.441,
+   -0.238,
+   -0.072,
+   0.116,
+   0.443,
+   0.794,
+   1.139,
+   1.442,
+   1.701,
+   1.925,
+   2.079,
+   2.286,
+   2.498,
+   2.508,
+   2.37,
+   2.103,
+   1.865,
+   1.669,
+   1.494,
+   1.303,
+   1.071,
+   0.788,
+   0.575,
+   0.455,
+   0.454,
+   0.445,
+   0.345,
+   0.148,
+   0.049,
+   -0.068,
+   -0.171,
+   -0.249,
+   -0.367,
+   -0.487,
+   -0.628,
+   -0.751,
+   -0.782,
+   -0.956,
+   -1.111,
+   -1.205,
+   -1.289,
+   -1.273,
+   -1.351,
+   -1.424,
+   -1.377,
+   -1.282,
+   -1.059,
+   -0.828,
+   -0.67,
+   -0.503,
+   -0.469,
+   -0.364,
+   -0.261,
+   -0.234,
+   -0.256,
+   -0.32,
+   -0.374,
+   -0.388,
+   -0.49,
+   -0.508,
+   -0.523,
+   -0.521,
+   -0.521,
+   -0.527
+  ],
+  "chapter_marks": [],
+  "method": "VADER word sentiment on each page's word counts (no text), 100 equal slices, smoothed, z-scored"
+ },
+ "cast": {
+  "nodes": [
+   {
+    "id": "Ariza",
+    "mentions": 616,
+    "first_chapter": 2,
+    "by_chapter": [
+     0,
+     71,
+     85,
+     28,
+     72,
+     83,
+     53,
+     61,
+     71,
+     92
+    ]
+   },
+   {
+    "id": "Florentino",
+    "mentions": 578,
+    "first_chapter": 2,
+    "by_chapter": [
+     0,
+     63,
+     74,
+     26,
+     61,
+     83,
+     51,
+     58,
+     69,
+     93
+    ]
+   },
+   {
+    "id": "Daza",
+    "mentions": 529,
+    "first_chapter": 1,
+    "by_chapter": [
+     13,
+     62,
+     76,
+     77,
+     30,
+     43,
+     51,
+     34,
+     49,
+     94
+    ]
+   },
+   {
+    "id": "Fermina",
+    "mentions": 456,
+    "first_chapter": 1,
+    "by_chapter": [
+     14,
+     51,
+     50,
+     77,
+     30,
+     38,
+     48,
+     34,
+     41,
+     73
+    ]
+   },
+   {
+    "id": "Urbino",
+    "mentions": 302,
+    "first_chapter": 1,
+    "by_chapter": [
+     70,
+     30,
+     5,
+     62,
+     11,
+     26,
+     43,
+     13,
+     21,
+     21
+    ]
+   },
+   {
+    "id": "Juvenal",
+    "mentions": 144,
+    "first_chapter": 1,
+    "by_chapter": [
+     18,
+     7,
+     4,
+     46,
+     6,
+     16,
+     28,
+     8,
+     5,
+     6
+    ]
+   },
+   {
+    "id": "Lorenzo",
+    "mentions": 75,
+    "first_chapter": 2,
+    "by_chapter": [
+     0,
+     6,
+     28,
+     21,
+     1,
+     4,
+     4,
+     0,
+     0,
+     11
+    ]
+   },
+   {
+    "id": "Hildebranda",
+    "mentions": 62,
+    "first_chapter": 3,
+    "by_chapter": [
+     0,
+     0,
+     7,
+     32,
+     1,
+     6,
+     4,
+     5,
+     6,
+     1
+    ]
+   },
+   {
+    "id": "Leo",
+    "mentions": 47,
+    "first_chapter": 3,
+    "by_chapter": [
+     0,
+     0,
+     1,
+     2,
+     16,
+     13,
+     4,
+     10,
+     1,
+     0
+    ]
+   },
+   {
+    "id": "Leona",
+    "mentions": 42,
+    "first_chapter": 6,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     18,
+     0,
+     12,
+     6,
+     6
+    ]
+   },
+   {
+    "id": "Cassiani",
+    "mentions": 39,
+    "first_chapter": 6,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     17,
+     0,
+     10,
+     6,
+     6
+    ]
+   },
+   {
+    "id": "Jeremiah",
+    "mentions": 38,
+    "first_chapter": 1,
+    "by_chapter": [
+     27,
+     5,
+     0,
+     0,
+     0,
+     0,
+     1,
+     5,
+     0,
+     0
+    ]
+   }
+  ],
+  "edges": [
+   {
+    "a": "Ariza",
+    "b": "Florentino",
+    "w": 225
+   },
+   {
+    "a": "Daza",
+    "b": "Fermina",
+    "w": 220
+   },
+   {
+    "a": "Ariza",
+    "b": "Daza",
+    "w": 162
+   },
+   {
+    "a": "Ariza",
+    "b": "Fermina",
+    "w": 161
+   },
+   {
+    "a": "Daza",
+    "b": "Florentino",
+    "w": 161
+   },
+   {
+    "a": "Fermina",
+    "b": "Florentino",
+    "w": 160
+   },
+   {
+    "a": "Juvenal",
+    "b": "Urbino",
+    "w": 92
+   },
+   {
+    "a": "Daza",
+    "b": "Urbino",
+    "w": 86
+   },
+   {
+    "a": "Fermina",
+    "b": "Urbino",
+    "w": 84
+   },
+   {
+    "a": "Daza",
+    "b": "Juvenal",
+    "w": 60
+   },
+   {
+    "a": "Fermina",
+    "b": "Juvenal",
+    "w": 60
+   },
+   {
+    "a": "Ariza",
+    "b": "Urbino",
+    "w": 49
+   },
+   {
+    "a": "Florentino",
+    "b": "Urbino",
+    "w": 49
+   },
+   {
+    "a": "Daza",
+    "b": "Lorenzo",
+    "w": 36
+   },
+   {
+    "a": "Fermina",
+    "b": "Lorenzo",
+    "w": 35
+   },
+   {
+    "a": "Ariza",
+    "b": "Juvenal",
+    "w": 35
+   },
+   {
+    "a": "Florentino",
+    "b": "Juvenal",
+    "w": 35
+   },
+   {
+    "a": "Ariza",
+    "b": "Leo",
+    "w": 27
+   },
+   {
+    "a": "Florentino",
+    "b": "Leo",
+    "w": 27
+   },
+   {
+    "a": "Fermina",
+    "b": "Hildebranda",
+    "w": 26
+   },
+   {
+    "a": "Ariza",
+    "b": "Lorenzo",
+    "w": 24
+   },
+   {
+    "a": "Florentino",
+    "b": "Lorenzo",
+    "w": 24
+   },
+   {
+    "a": "Daza",
+    "b": "Hildebranda",
+    "w": 24
+   },
+   {
+    "a": "Ariza",
+    "b": "Leona",
+    "w": 24
+   },
+   {
+    "a": "Florentino",
+    "b": "Leona",
+    "w": 24
+   },
+   {
+    "a": "Cassiani",
+    "b": "Leona",
+    "w": 23
+   },
+   {
+    "a": "Ariza",
+    "b": "Cassiani",
+    "w": 22
+   },
+   {
+    "a": "Cassiani",
+    "b": "Florentino",
+    "w": 22
+   },
+   {
+    "a": "Ariza",
+    "b": "Hildebranda",
+    "w": 20
+   },
+   {
+    "a": "Florentino",
+    "b": "Hildebranda",
+    "w": 20
+   },
+   {
+    "a": "Jeremiah",
+    "b": "Urbino",
+    "w": 19
+   },
+   {
+    "a": "Daza",
+    "b": "Leona",
+    "w": 16
+   },
+   {
+    "a": "Fermina",
+    "b": "Leona",
+    "w": 16
+   },
+   {
+    "a": "Lorenzo",
+    "b": "Urbino",
+    "w": 15
+   },
+   {
+    "a": "Cassiani",
+    "b": "Daza",
+    "w": 15
+   },
+   {
+    "a": "Cassiani",
+    "b": "Fermina",
+    "w": 15
+   },
+   {
+    "a": "Juvenal",
+    "b": "Lorenzo",
+    "w": 12
+   },
+   {
+    "a": "Hildebranda",
+    "b": "Urbino",
+    "w": 12
+   },
+   {
+    "a": "Jeremiah",
+    "b": "Juvenal",
+    "w": 11
+   },
+   {
+    "a": "Daza",
+    "b": "Leo",
+    "w": 11
+   },
+   {
+    "a": "Fermina",
+    "b": "Leo",
+    "w": 11
+   },
+   {
+    "a": "Hildebranda",
+    "b": "Juvenal",
+    "w": 10
+   },
+   {
+    "a": "Daza",
+    "b": "Jeremiah",
+    "w": 7
+   },
+   {
+    "a": "Fermina",
+    "b": "Jeremiah",
+    "w": 7
+   },
+   {
+    "a": "Hildebranda",
+    "b": "Lorenzo",
+    "w": 7
+   },
+   {
+    "a": "Leo",
+    "b": "Urbino",
+    "w": 7
+   },
+   {
+    "a": "Leo",
+    "b": "Leona",
+    "w": 7
+   },
+   {
+    "a": "Juvenal",
+    "b": "Leo",
+    "w": 6
+   },
+   {
+    "a": "Ariza",
+    "b": "Jeremiah",
+    "w": 5
+   },
+   {
+    "a": "Florentino",
+    "b": "Jeremiah",
+    "w": 5
+   },
+   {
+    "a": "Cassiani",
+    "b": "Leo",
+    "w": 5
+   },
+   {
+    "a": "Leona",
+    "b": "Urbino",
+    "w": 5
+   },
+   {
+    "a": "Cassiani",
+    "b": "Urbino",
+    "w": 5
+   },
+   {
+    "a": "Juvenal",
+    "b": "Leona",
+    "w": 5
+   },
+   {
+    "a": "Cassiani",
+    "b": "Juvenal",
+    "w": 5
+   },
+   {
+    "a": "Hildebranda",
+    "b": "Leona",
+    "w": 3
+   },
+   {
+    "a": "Cassiani",
+    "b": "Hildebranda",
+    "w": 3
+   }
+  ],
+  "slices": 10,
+  "method": "The most-named proper nouns in HathiTrust's per-page word counts (can include places). Two are linked when named on the same page 3+ times. Columns are tenths of the book."
+ }
+}

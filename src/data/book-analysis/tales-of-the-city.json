@@ -1,0 +1,871 @@
+{
+ "slug": "tales-of-the-city",
+ "source": {
+  "name": "HathiTrust",
+  "id": "pst.000055919845",
+  "title": "Tales of the city /",
+  "url": "https://babel.hathitrust.org/cgi/pt?id=pst.000055919845",
+  "edition": "1978"
+ },
+ "method": "word-counts",
+ "auto": true,
+ "role": "page",
+ "label": null,
+ "words": 73103,
+ "sentences": 10145,
+ "pages": 274,
+ "hours_silent": 4.9,
+ "hours_aloud": 8.1,
+ "difficulty": {
+  "fk_grade": 3.0,
+  "words_per_sentence": 7.2,
+  "median_sentence": null,
+  "long_sentence_share": null,
+  "syllables_per_word": 1.34
+ },
+ "dialogue_share": null,
+ "generated": "2026-12-10",
+ "vocabulary": {
+  "unique_words": 8511,
+  "ttr_1000": 0.452,
+  "rare_share": 0.0464,
+  "distinctive": [
+   {
+    "w": "grinned",
+    "n": 48
+   },
+   {
+    "w": "landlady",
+    "n": 28
+   },
+   {
+    "w": "goddammit",
+    "n": 31
+   },
+   {
+    "w": "nodded",
+    "n": 66
+   },
+   {
+    "w": "winked",
+    "n": 15
+   },
+   {
+    "w": "sipped",
+    "n": 9
+   },
+   {
+    "w": "giggled",
+    "n": 13
+   },
+   {
+    "w": "groaned",
+    "n": 8
+   },
+   {
+    "w": "chuckled",
+    "n": 18
+   },
+   {
+    "w": "whistled",
+    "n": 8
+   },
+   {
+    "w": "shrugged",
+    "n": 29
+   },
+   {
+    "w": "smiled",
+    "n": 97
+   },
+   {
+    "w": "gynecologist",
+    "n": 8
+   },
+   {
+    "w": "pantyhose",
+    "n": 8
+   },
+   {
+    "w": "tubs",
+    "n": 12
+   },
+   {
+    "w": "crotch",
+    "n": 17
+   },
+   {
+    "w": "beamed",
+    "n": 8
+   },
+   {
+    "w": "dialed",
+    "n": 8
+   },
+   {
+    "w": "stared",
+    "n": 23
+   },
+   {
+    "w": "stairway",
+    "n": 8
+   },
+   {
+    "w": "goddamn",
+    "n": 39
+   },
+   {
+    "w": "waiter",
+    "n": 15
+   },
+   {
+    "w": "blond",
+    "n": 13
+   },
+   {
+    "w": "shook",
+    "n": 40
+   }
+  ],
+  "words_to_know": [
+   {
+    "w": "grinned",
+    "n": 48
+   },
+   {
+    "w": "goddammit",
+    "n": 31
+   },
+   {
+    "w": "landlady",
+    "n": 28
+   },
+   {
+    "w": "chuckled",
+    "n": 18
+   },
+   {
+    "w": "crotch",
+    "n": 17
+   },
+   {
+    "w": "winked",
+    "n": 15
+   },
+   {
+    "w": "giggled",
+    "n": 13
+   },
+   {
+    "w": "sipped",
+    "n": 9
+   },
+   {
+    "w": "whistled",
+    "n": 8
+   },
+   {
+    "w": "stairway",
+    "n": 8
+   },
+   {
+    "w": "pantyhose",
+    "n": 8
+   },
+   {
+    "w": "gynecologist",
+    "n": 8
+   },
+   {
+    "w": "groaned",
+    "n": 8
+   },
+   {
+    "w": "dialed",
+    "n": 8
+   },
+   {
+    "w": "beamed",
+    "n": 8
+   },
+   {
+    "w": "smirked",
+    "n": 7
+   },
+   {
+    "w": "sighed",
+    "n": 7
+   },
+   {
+    "w": "patted",
+    "n": 7
+   },
+   {
+    "w": "napkin",
+    "n": 7
+   },
+   {
+    "w": "glared",
+    "n": 7
+   },
+   {
+    "w": "frowned",
+    "n": 7
+   },
+   {
+    "w": "forefinger",
+    "n": 7
+   },
+   {
+    "w": "feebly",
+    "n": 7
+   },
+   {
+    "w": "chimp",
+    "n": 7
+   },
+   {
+    "w": "readjusted",
+    "n": 6
+   },
+   {
+    "w": "nervously",
+    "n": 6
+   },
+   {
+    "w": "grunted",
+    "n": 6
+   },
+   {
+    "w": "grinning",
+    "n": 6
+   },
+   {
+    "w": "chatted",
+    "n": 6
+   },
+   {
+    "w": "tugged",
+    "n": 5
+   }
+  ]
+ },
+ "arc": {
+  "points": [
+   1.51,
+   1.6,
+   1.628,
+   1.674,
+   1.617,
+   1.441,
+   1.258,
+   1.311,
+   1.453,
+   1.494,
+   1.286,
+   1.145,
+   0.952,
+   0.989,
+   1.058,
+   1.137,
+   1.146,
+   0.928,
+   0.865,
+   0.894,
+   0.829,
+   0.764,
+   0.415,
+   0.058,
+   -0.286,
+   -0.783,
+   -1.076,
+   -1.431,
+   -1.699,
+   -1.84,
+   -1.893,
+   -1.75,
+   -1.616,
+   -1.508,
+   -1.274,
+   -1.003,
+   -0.8,
+   -0.588,
+   -0.474,
+   -0.467,
+   -0.508,
+   -0.456,
+   -0.373,
+   -0.249,
+   -0.283,
+   -0.25,
+   -0.317,
+   -0.308,
+   -0.161,
+   0.045,
+   0.185,
+   0.337,
+   0.442,
+   0.602,
+   0.712,
+   0.858,
+   0.945,
+   0.866,
+   0.72,
+   0.604,
+   0.453,
+   0.265,
+   0.109,
+   0.07,
+   0.1,
+   0.124,
+   0.252,
+   0.344,
+   0.347,
+   0.369,
+   0.456,
+   0.544,
+   0.556,
+   0.517,
+   0.461,
+   0.408,
+   0.394,
+   0.445,
+   0.491,
+   0.486,
+   0.453,
+   0.318,
+   0.141,
+   0.015,
+   -0.252,
+   -0.533,
+   -0.733,
+   -1.001,
+   -1.397,
+   -1.733,
+   -1.882,
+   -1.868,
+   -1.896,
+   -1.739,
+   -1.545,
+   -1.516,
+   -1.468,
+   -1.217,
+   -0.957,
+   -0.754
+  ],
+  "chapter_marks": [],
+  "method": "VADER word sentiment on each page's word counts (no text), 100 equal slices, smoothed, z-scored"
+ },
+ "cast": {
+  "nodes": [
+   {
+    "id": "Mary",
+    "mentions": 326,
+    "first_chapter": 1,
+    "by_chapter": [
+     110,
+     40,
+     23,
+     6,
+     49,
+     27,
+     29,
+     9,
+     15,
+     18
+    ]
+   },
+   {
+    "id": "Ann",
+    "mentions": 319,
+    "first_chapter": 1,
+    "by_chapter": [
+     108,
+     40,
+     22,
+     3,
+     49,
+     28,
+     28,
+     9,
+     14,
+     18
+    ]
+   },
+   {
+    "id": "Michael",
+    "mentions": 254,
+    "first_chapter": 1,
+    "by_chapter": [
+     7,
+     1,
+     20,
+     49,
+     37,
+     32,
+     27,
+     24,
+     32,
+     25
+    ]
+   },
+   {
+    "id": "Mona",
+    "mentions": 247,
+    "first_chapter": 1,
+    "by_chapter": [
+     9,
+     20,
+     31,
+     43,
+     28,
+     26,
+     24,
+     12,
+     24,
+     30
+    ]
+   },
+   {
+    "id": "Beauchamp",
+    "mentions": 173,
+    "first_chapter": 1,
+    "by_chapter": [
+     5,
+     36,
+     35,
+     10,
+     12,
+     25,
+     1,
+     23,
+     13,
+     13
+    ]
+   },
+   {
+    "id": "DeDe",
+    "mentions": 155,
+    "first_chapter": 1,
+    "by_chapter": [
+     3,
+     17,
+     18,
+     34,
+     12,
+     32,
+     9,
+     19,
+     2,
+     9
+    ]
+   },
+   {
+    "id": "Edgar",
+    "mentions": 130,
+    "first_chapter": 1,
+    "by_chapter": [
+     2,
+     48,
+     5,
+     11,
+     19,
+     6,
+     8,
+     0,
+     11,
+     20
+    ]
+   },
+   {
+    "id": "Brian",
+    "mentions": 115,
+    "first_chapter": 2,
+    "by_chapter": [
+     0,
+     5,
+     21,
+     11,
+     2,
+     15,
+     12,
+     16,
+     19,
+     14
+    ]
+   },
+   {
+    "id": "Norman",
+    "mentions": 103,
+    "first_chapter": 6,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     15,
+     21,
+     21,
+     16,
+     30
+    ]
+   },
+   {
+    "id": "Anna",
+    "mentions": 83,
+    "first_chapter": 1,
+    "by_chapter": [
+     1,
+     3,
+     8,
+     2,
+     23,
+     4,
+     12,
+     1,
+     11,
+     18
+    ]
+   },
+   {
+    "id": "Madrigal",
+    "mentions": 79,
+    "first_chapter": 1,
+    "by_chapter": [
+     7,
+     23,
+     1,
+     7,
+     14,
+     3,
+     2,
+     9,
+     2,
+     11
+    ]
+   },
+   {
+    "id": "Halcyon",
+    "mentions": 69,
+    "first_chapter": 1,
+    "by_chapter": [
+     11,
+     22,
+     4,
+     10,
+     2,
+     5,
+     3,
+     4,
+     3,
+     5
+    ]
+   }
+  ],
+  "edges": [
+   {
+    "a": "Ann",
+    "b": "Mary",
+    "w": 111
+   },
+   {
+    "a": "Michael",
+    "b": "Mona",
+    "w": 52
+   },
+   {
+    "a": "Beauchamp",
+    "b": "DeDe",
+    "w": 42
+   },
+   {
+    "a": "Mary",
+    "b": "Mona",
+    "w": 34
+   },
+   {
+    "a": "Mary",
+    "b": "Michael",
+    "w": 32
+   },
+   {
+    "a": "Ann",
+    "b": "Mona",
+    "w": 31
+   },
+   {
+    "a": "Madrigal",
+    "b": "Mona",
+    "w": 31
+   },
+   {
+    "a": "Ann",
+    "b": "Michael",
+    "w": 29
+   },
+   {
+    "a": "Madrigal",
+    "b": "Mary",
+    "w": 27
+   },
+   {
+    "a": "Ann",
+    "b": "Madrigal",
+    "w": 26
+   },
+   {
+    "a": "Edgar",
+    "b": "Halcyon",
+    "w": 25
+   },
+   {
+    "a": "Mary",
+    "b": "Norman",
+    "w": 25
+   },
+   {
+    "a": "Ann",
+    "b": "Norman",
+    "w": 25
+   },
+   {
+    "a": "Beauchamp",
+    "b": "Mary",
+    "w": 24
+   },
+   {
+    "a": "Ann",
+    "b": "Beauchamp",
+    "w": 24
+   },
+   {
+    "a": "Beauchamp",
+    "b": "Halcyon",
+    "w": 24
+   },
+   {
+    "a": "Madrigal",
+    "b": "Michael",
+    "w": 24
+   },
+   {
+    "a": "Anna",
+    "b": "Edgar",
+    "w": 23
+   },
+   {
+    "a": "Ann",
+    "b": "Edgar",
+    "w": 19
+   },
+   {
+    "a": "Beauchamp",
+    "b": "Edgar",
+    "w": 19
+   },
+   {
+    "a": "Brian",
+    "b": "Michael",
+    "w": 19
+   },
+   {
+    "a": "Edgar",
+    "b": "Mary",
+    "w": 18
+   },
+   {
+    "a": "Halcyon",
+    "b": "Mary",
+    "w": 18
+   },
+   {
+    "a": "Ann",
+    "b": "Halcyon",
+    "w": 18
+   },
+   {
+    "a": "DeDe",
+    "b": "Halcyon",
+    "w": 18
+   },
+   {
+    "a": "Halcyon",
+    "b": "Mona",
+    "w": 16
+   },
+   {
+    "a": "DeDe",
+    "b": "Edgar",
+    "w": 15
+   },
+   {
+    "a": "DeDe",
+    "b": "Mary",
+    "w": 14
+   },
+   {
+    "a": "Ann",
+    "b": "DeDe",
+    "w": 14
+   },
+   {
+    "a": "Brian",
+    "b": "Mary",
+    "w": 14
+   },
+   {
+    "a": "Ann",
+    "b": "Brian",
+    "w": 14
+   },
+   {
+    "a": "Anna",
+    "b": "Mary",
+    "w": 13
+   },
+   {
+    "a": "Ann",
+    "b": "Anna",
+    "w": 13
+   },
+   {
+    "a": "Edgar",
+    "b": "Mona",
+    "w": 13
+   },
+   {
+    "a": "Beauchamp",
+    "b": "Mona",
+    "w": 13
+   },
+   {
+    "a": "Edgar",
+    "b": "Madrigal",
+    "w": 10
+   },
+   {
+    "a": "DeDe",
+    "b": "Mona",
+    "w": 10
+   },
+   {
+    "a": "Brian",
+    "b": "Mona",
+    "w": 10
+   },
+   {
+    "a": "Beauchamp",
+    "b": "Michael",
+    "w": 10
+   },
+   {
+    "a": "Mona",
+    "b": "Norman",
+    "w": 10
+   },
+   {
+    "a": "Michael",
+    "b": "Norman",
+    "w": 10
+   },
+   {
+    "a": "Anna",
+    "b": "Madrigal",
+    "w": 9
+   },
+   {
+    "a": "Halcyon",
+    "b": "Michael",
+    "w": 9
+   },
+   {
+    "a": "DeDe",
+    "b": "Michael",
+    "w": 9
+   },
+   {
+    "a": "Halcyon",
+    "b": "Madrigal",
+    "w": 8
+   },
+   {
+    "a": "DeDe",
+    "b": "Madrigal",
+    "w": 8
+   },
+   {
+    "a": "Anna",
+    "b": "Mona",
+    "w": 7
+   },
+   {
+    "a": "Beauchamp",
+    "b": "Madrigal",
+    "w": 7
+   },
+   {
+    "a": "Brian",
+    "b": "Madrigal",
+    "w": 7
+   },
+   {
+    "a": "Anna",
+    "b": "Halcyon",
+    "w": 7
+   },
+   {
+    "a": "Brian",
+    "b": "Norman",
+    "w": 7
+   },
+   {
+    "a": "Beauchamp",
+    "b": "Brian",
+    "w": 6
+   },
+   {
+    "a": "Madrigal",
+    "b": "Norman",
+    "w": 6
+   },
+   {
+    "a": "Brian",
+    "b": "DeDe",
+    "w": 5
+   },
+   {
+    "a": "Anna",
+    "b": "DeDe",
+    "w": 5
+   },
+   {
+    "a": "Anna",
+    "b": "Beauchamp",
+    "w": 4
+   },
+   {
+    "a": "Edgar",
+    "b": "Michael",
+    "w": 4
+   },
+   {
+    "a": "Anna",
+    "b": "Michael",
+    "w": 4
+   },
+   {
+    "a": "Anna",
+    "b": "Norman",
+    "w": 3
+   },
+   {
+    "a": "Beauchamp",
+    "b": "Norman",
+    "w": 3
+   }
+  ],
+  "slices": 10,
+  "method": "The most-named proper nouns in HathiTrust's per-page word counts (can include places). Two are linked when named on the same page 3+ times. Columns are tenths of the book."
+ }
+}

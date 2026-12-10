@@ -1,0 +1,811 @@
+{
+ "slug": "roller-skates",
+ "source": {
+  "name": "HathiTrust",
+  "id": "mdp.39015024090949",
+  "title": "Roller skates.",
+  "url": "https://babel.hathitrust.org/cgi/pt?id=mdp.39015024090949",
+  "edition": "1936"
+ },
+ "method": "word-counts",
+ "auto": true,
+ "role": "page",
+ "label": null,
+ "words": 47938,
+ "sentences": 3668,
+ "pages": 199,
+ "hours_silent": 3.2,
+ "hours_aloud": 5.3,
+ "difficulty": {
+  "fk_grade": 5.4,
+  "words_per_sentence": 13.1,
+  "median_sentence": null,
+  "long_sentence_share": null,
+  "syllables_per_word": 1.35
+ },
+ "dialogue_share": null,
+ "generated": "2026-12-10",
+ "vocabulary": {
+  "unique_words": 5290,
+  "ttr_1000": 0.424,
+  "rare_share": 0.0532,
+  "distinctive": [
+   {
+    "w": "hansom",
+    "n": 12
+   },
+   {
+    "w": "pinafore",
+    "n": 9
+   },
+   {
+    "w": "gazelles",
+    "n": 11
+   },
+   {
+    "w": "bambino",
+    "n": 14
+   },
+   {
+    "w": "skated",
+    "n": 30
+   },
+   {
+    "w": "griddle",
+    "n": 11
+   },
+   {
+    "w": "skates",
+    "n": 52
+   },
+   {
+    "w": "parlor",
+    "n": 25
+   },
+   {
+    "w": "gull",
+    "n": 10
+   },
+   {
+    "w": "clump",
+    "n": 8
+   },
+   {
+    "w": "tantrums",
+    "n": 8
+   },
+   {
+    "w": "supper",
+    "n": 33
+   },
+   {
+    "w": "sled",
+    "n": 10
+   },
+   {
+    "w": "awfully",
+    "n": 10
+   },
+   {
+    "w": "sewing",
+    "n": 19
+   },
+   {
+    "w": "roller",
+    "n": 33
+   },
+   {
+    "w": "grin",
+    "n": 12
+   },
+   {
+    "w": "stockings",
+    "n": 9
+   },
+   {
+    "w": "elegant",
+    "n": 27
+   },
+   {
+    "w": "downstairs",
+    "n": 15
+   },
+   {
+    "w": "skate",
+    "n": 15
+   },
+   {
+    "w": "shouted",
+    "n": 16
+   },
+   {
+    "w": "folding",
+    "n": 13
+   },
+   {
+    "w": "scenery",
+    "n": 12
+   }
+  ],
+  "words_to_know": [
+   {
+    "w": "skates",
+    "n": 52
+   },
+   {
+    "w": "skated",
+    "n": 30
+   },
+   {
+    "w": "bambino",
+    "n": 14
+   },
+   {
+    "w": "hansom",
+    "n": 12
+   },
+   {
+    "w": "griddle",
+    "n": 11
+   },
+   {
+    "w": "gazelles",
+    "n": 11
+   },
+   {
+    "w": "pinafore",
+    "n": 9
+   },
+   {
+    "w": "tantrums",
+    "n": 8
+   },
+   {
+    "w": "clump",
+    "n": 8
+   },
+   {
+    "w": "stubby",
+    "n": 7
+   },
+   {
+    "w": "loveliest",
+    "n": 7
+   },
+   {
+    "w": "lighted",
+    "n": 7
+   },
+   {
+    "w": "docile",
+    "n": 7
+   },
+   {
+    "w": "dangling",
+    "n": 7
+   },
+   {
+    "w": "buttoned",
+    "n": 7
+   },
+   {
+    "w": "sewed",
+    "n": 6
+   },
+   {
+    "w": "patted",
+    "n": 6
+   },
+   {
+    "w": "godmother",
+    "n": 6
+   },
+   {
+    "w": "christened",
+    "n": 6
+   },
+   {
+    "w": "stoop",
+    "n": 5
+   },
+   {
+    "w": "splendor",
+    "n": 5
+   },
+   {
+    "w": "solemnly",
+    "n": 5
+   },
+   {
+    "w": "reefer",
+    "n": 5
+   },
+   {
+    "w": "puzzled",
+    "n": 5
+   },
+   {
+    "w": "mittens",
+    "n": 5
+   },
+   {
+    "w": "dreadfully",
+    "n": 5
+   },
+   {
+    "w": "cushions",
+    "n": 5
+   },
+   {
+    "w": "currants",
+    "n": 5
+   },
+   {
+    "w": "contraption",
+    "n": 5
+   },
+   {
+    "w": "coaxed",
+    "n": 5
+   }
+  ]
+ },
+ "arc": {
+  "points": [
+   -0.77,
+   -0.766,
+   -0.685,
+   -0.642,
+   -0.601,
+   -0.599,
+   -0.638,
+   -0.597,
+   -0.573,
+   -0.536,
+   -0.515,
+   -0.546,
+   -0.503,
+   -0.445,
+   -0.351,
+   -0.236,
+   -0.194,
+   -0.229,
+   -0.361,
+   -0.435,
+   -0.525,
+   -0.692,
+   -0.812,
+   -0.838,
+   -0.795,
+   -0.717,
+   -0.541,
+   -0.219,
+   0.027,
+   0.278,
+   0.527,
+   0.644,
+   0.706,
+   0.666,
+   0.625,
+   0.623,
+   0.593,
+   0.618,
+   0.611,
+   0.606,
+   0.698,
+   0.774,
+   0.92,
+   0.988,
+   0.98,
+   0.896,
+   0.761,
+   0.719,
+   0.792,
+   0.801,
+   0.836,
+   0.791,
+   0.824,
+   0.918,
+   1.083,
+   1.317,
+   1.465,
+   1.394,
+   1.376,
+   1.31,
+   1.264,
+   1.14,
+   0.811,
+   0.346,
+   -0.135,
+   -0.591,
+   -0.87,
+   -1.144,
+   -1.371,
+   -1.538,
+   -1.59,
+   -1.449,
+   -1.128,
+   -0.818,
+   -0.553,
+   -0.395,
+   -0.344,
+   -0.433,
+   -0.514,
+   -0.673,
+   -0.83,
+   -1.145,
+   -1.464,
+   -1.722,
+   -1.837,
+   -1.851,
+   -1.645,
+   -1.435,
+   -1.137,
+   -0.875,
+   -0.484,
+   -0.018,
+   0.498,
+   0.929,
+   1.387,
+   1.759,
+   1.964,
+   2.137,
+   2.361,
+   2.584
+  ],
+  "chapter_marks": [],
+  "method": "VADER word sentiment on each page's word counts (no text), 100 equal slices, smoothed, z-scored"
+ },
+ "cast": {
+  "nodes": [
+   {
+    "id": "Lucinda",
+    "mentions": 728,
+    "first_chapter": 1,
+    "by_chapter": [
+     86,
+     93,
+     74,
+     59,
+     62,
+     67,
+     78,
+     74,
+     69,
+     66
+    ]
+   },
+   {
+    "id": "Trinket",
+    "mentions": 144,
+    "first_chapter": 1,
+    "by_chapter": [
+     1,
+     3,
+     0,
+     31,
+     5,
+     19,
+     13,
+     27,
+     36,
+     9
+    ]
+   },
+   {
+    "id": "Tony",
+    "mentions": 110,
+    "first_chapter": 1,
+    "by_chapter": [
+     2,
+     9,
+     10,
+     20,
+     6,
+     6,
+     24,
+     12,
+     5,
+     16
+    ]
+   },
+   {
+    "id": "Emily",
+    "mentions": 100,
+    "first_chapter": 1,
+    "by_chapter": [
+     14,
+     11,
+     40,
+     3,
+     14,
+     2,
+     5,
+     1,
+     6,
+     4
+    ]
+   },
+   {
+    "id": "Peters",
+    "mentions": 95,
+    "first_chapter": 1,
+    "by_chapter": [
+     16,
+     26,
+     6,
+     9,
+     7,
+     6,
+     10,
+     3,
+     7,
+     5
+    ]
+   },
+   {
+    "id": "Earle",
+    "mentions": 88,
+    "first_chapter": 3,
+    "by_chapter": [
+     0,
+     0,
+     14,
+     3,
+     21,
+     2,
+     19,
+     7,
+     14,
+     8
+    ]
+   },
+   {
+    "id": "Gilligan",
+    "mentions": 79,
+    "first_chapter": 1,
+    "by_chapter": [
+     23,
+     6,
+     0,
+     1,
+     22,
+     1,
+     8,
+     10,
+     0,
+     8
+    ]
+   },
+   {
+    "id": "Nettie",
+    "mentions": 62,
+    "first_chapter": 1,
+    "by_chapter": [
+     7,
+     7,
+     2,
+     3,
+     6,
+     6,
+     14,
+     2,
+     3,
+     12
+    ]
+   },
+   {
+    "id": "Johanna",
+    "mentions": 29,
+    "first_chapter": 1,
+    "by_chapter": [
+     4,
+     3,
+     3,
+     0,
+     8,
+     2,
+     4,
+     1,
+     0,
+     4
+    ]
+   },
+   {
+    "id": "Hitchcock",
+    "mentions": 27,
+    "first_chapter": 1,
+    "by_chapter": [
+     1,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     2,
+     23,
+     1
+    ]
+   },
+   {
+    "id": "Brackett",
+    "mentions": 27,
+    "first_chapter": 2,
+    "by_chapter": [
+     0,
+     3,
+     5,
+     1,
+     0,
+     0,
+     13,
+     4,
+     0,
+     1
+    ]
+   },
+   {
+    "id": "Spindler",
+    "mentions": 26,
+    "first_chapter": 1,
+    "by_chapter": [
+     2,
+     0,
+     0,
+     3,
+     3,
+     3,
+     2,
+     13,
+     0,
+     0
+    ]
+   }
+  ],
+  "edges": [
+   {
+    "a": "Lucinda",
+    "b": "Peters",
+    "w": 53
+   },
+   {
+    "a": "Lucinda",
+    "b": "Tony",
+    "w": 46
+   },
+   {
+    "a": "Lucinda",
+    "b": "Trinket",
+    "w": 44
+   },
+   {
+    "a": "Emily",
+    "b": "Lucinda",
+    "w": 40
+   },
+   {
+    "a": "Earle",
+    "b": "Lucinda",
+    "w": 39
+   },
+   {
+    "a": "Lucinda",
+    "b": "Nettie",
+    "w": 37
+   },
+   {
+    "a": "Nettie",
+    "b": "Peters",
+    "w": 28
+   },
+   {
+    "a": "Gilligan",
+    "b": "Lucinda",
+    "w": 24
+   },
+   {
+    "a": "Earle",
+    "b": "Emily",
+    "w": 24
+   },
+   {
+    "a": "Johanna",
+    "b": "Lucinda",
+    "w": 21
+   },
+   {
+    "a": "Peters",
+    "b": "Tony",
+    "w": 20
+   },
+   {
+    "a": "Emily",
+    "b": "Peters",
+    "w": 19
+   },
+   {
+    "a": "Earle",
+    "b": "Tony",
+    "w": 18
+   },
+   {
+    "a": "Earle",
+    "b": "Peters",
+    "w": 17
+   },
+   {
+    "a": "Emily",
+    "b": "Tony",
+    "w": 15
+   },
+   {
+    "a": "Earle",
+    "b": "Trinket",
+    "w": 15
+   },
+   {
+    "a": "Peters",
+    "b": "Trinket",
+    "w": 14
+   },
+   {
+    "a": "Hitchcock",
+    "b": "Lucinda",
+    "w": 13
+   },
+   {
+    "a": "Earle",
+    "b": "Nettie",
+    "w": 13
+   },
+   {
+    "a": "Gilligan",
+    "b": "Peters",
+    "w": 12
+   },
+   {
+    "a": "Emily",
+    "b": "Nettie",
+    "w": 12
+   },
+   {
+    "a": "Brackett",
+    "b": "Lucinda",
+    "w": 12
+   },
+   {
+    "a": "Nettie",
+    "b": "Trinket",
+    "w": 12
+   },
+   {
+    "a": "Lucinda",
+    "b": "Spindler",
+    "w": 11
+   },
+   {
+    "a": "Hitchcock",
+    "b": "Trinket",
+    "w": 11
+   },
+   {
+    "a": "Gilligan",
+    "b": "Johanna",
+    "w": 10
+   },
+   {
+    "a": "Nettie",
+    "b": "Tony",
+    "w": 10
+   },
+   {
+    "a": "Johanna",
+    "b": "Peters",
+    "w": 9
+   },
+   {
+    "a": "Gilligan",
+    "b": "Nettie",
+    "w": 9
+   },
+   {
+    "a": "Emily",
+    "b": "Trinket",
+    "w": 9
+   },
+   {
+    "a": "Tony",
+    "b": "Trinket",
+    "w": 9
+   },
+   {
+    "a": "Johanna",
+    "b": "Nettie",
+    "w": 8
+   },
+   {
+    "a": "Emily",
+    "b": "Gilligan",
+    "w": 7
+   },
+   {
+    "a": "Earle",
+    "b": "Johanna",
+    "w": 7
+   },
+   {
+    "a": "Gilligan",
+    "b": "Tony",
+    "w": 6
+   },
+   {
+    "a": "Johanna",
+    "b": "Trinket",
+    "w": 6
+   },
+   {
+    "a": "Emily",
+    "b": "Johanna",
+    "w": 5
+   },
+   {
+    "a": "Earle",
+    "b": "Gilligan",
+    "w": 5
+   },
+   {
+    "a": "Hitchcock",
+    "b": "Peters",
+    "w": 4
+   },
+   {
+    "a": "Johanna",
+    "b": "Tony",
+    "w": 4
+   },
+   {
+    "a": "Brackett",
+    "b": "Emily",
+    "w": 3
+   },
+   {
+    "a": "Brackett",
+    "b": "Earle",
+    "w": 3
+   },
+   {
+    "a": "Brackett",
+    "b": "Peters",
+    "w": 3
+   },
+   {
+    "a": "Emily",
+    "b": "Spindler",
+    "w": 3
+   },
+   {
+    "a": "Gilligan",
+    "b": "Spindler",
+    "w": 3
+   },
+   {
+    "a": "Johanna",
+    "b": "Spindler",
+    "w": 3
+   },
+   {
+    "a": "Gilligan",
+    "b": "Trinket",
+    "w": 3
+   },
+   {
+    "a": "Earle",
+    "b": "Hitchcock",
+    "w": 3
+   }
+  ],
+  "slices": 10,
+  "method": "The most-named proper nouns in HathiTrust's per-page word counts (can include places). Two are linked when named on the same page 3+ times. Columns are tenths of the book."
+ }
+}

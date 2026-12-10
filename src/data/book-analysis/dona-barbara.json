@@ -1,0 +1,851 @@
+{
+ "slug": "dona-barbara",
+ "source": {
+  "name": "HathiTrust",
+  "id": "uc1.b4278910",
+  "title": "Doña Barbara, by Romulo Gallegos, translated by Robert Malloy.",
+  "url": "https://babel.hathitrust.org/cgi/pt?id=uc1.b4278910",
+  "edition": "1931"
+ },
+ "method": "word-counts",
+ "auto": true,
+ "role": "page",
+ "label": null,
+ "words": 99119,
+ "sentences": 5661,
+ "pages": 442,
+ "hours_silent": 6.6,
+ "hours_aloud": 11.0,
+ "difficulty": {
+  "fk_grade": 7.6,
+  "words_per_sentence": 17.5,
+  "median_sentence": null,
+  "long_sentence_share": null,
+  "syllables_per_word": 1.39
+ },
+ "dialogue_share": null,
+ "generated": "2026-12-10",
+ "vocabulary": {
+  "unique_words": 8125,
+  "ttr_1000": 0.428,
+  "rare_share": 0.0412,
+  "distinctive": [
+   {
+    "w": "peons",
+    "n": 68
+   },
+   {
+    "w": "ogress",
+    "n": 9
+   },
+   {
+    "w": "pirogue",
+    "n": 9
+   },
+   {
+    "w": "savannahs",
+    "n": 18
+   },
+   {
+    "w": "corrals",
+    "n": 22
+   },
+   {
+    "w": "peon",
+    "n": 31
+   },
+   {
+    "w": "boatmen",
+    "n": 20
+   },
+   {
+    "w": "hoofs",
+    "n": 13
+   },
+   {
+    "w": "exclaimed",
+    "n": 58
+   },
+   {
+    "w": "thicket",
+    "n": 25
+   },
+   {
+    "w": "chaparral",
+    "n": 15
+   },
+   {
+    "w": "thickets",
+    "n": 13
+   },
+   {
+    "w": "murmured",
+    "n": 14
+   },
+   {
+    "w": "palisade",
+    "n": 10
+   },
+   {
+    "w": "furies",
+    "n": 10
+   },
+   {
+    "w": "steers",
+    "n": 23
+   },
+   {
+    "w": "herons",
+    "n": 10
+   },
+   {
+    "w": "inquired",
+    "n": 24
+   },
+   {
+    "w": "alligators",
+    "n": 19
+   },
+   {
+    "w": "disagreeable",
+    "n": 13
+   },
+   {
+    "w": "sorrel",
+    "n": 9
+   },
+   {
+    "w": "strays",
+    "n": 16
+   },
+   {
+    "w": "quagmire",
+    "n": 13
+   },
+   {
+    "w": "overseers",
+    "n": 9
+   }
+  ],
+  "words_to_know": [
+   {
+    "w": "peons",
+    "n": 68
+   },
+   {
+    "w": "exclaimed",
+    "n": 58
+   },
+   {
+    "w": "herds",
+    "n": 34
+   },
+   {
+    "w": "thicket",
+    "n": 25
+   },
+   {
+    "w": "inquired",
+    "n": 24
+   },
+   {
+    "w": "hammock",
+    "n": 24
+   },
+   {
+    "w": "steers",
+    "n": 23
+   },
+   {
+    "w": "corral",
+    "n": 23
+   },
+   {
+    "w": "corrals",
+    "n": 22
+   },
+   {
+    "w": "boatmen",
+    "n": 20
+   },
+   {
+    "w": "alligators",
+    "n": 19
+   },
+   {
+    "w": "gleam",
+    "n": 18
+   },
+   {
+    "w": "strays",
+    "n": 16
+   },
+   {
+    "w": "overseer",
+    "n": 16
+   },
+   {
+    "w": "chaparral",
+    "n": 15
+   },
+   {
+    "w": "murmured",
+    "n": 14
+   },
+   {
+    "w": "thickets",
+    "n": 13
+   },
+   {
+    "w": "quagmire",
+    "n": 13
+   },
+   {
+    "w": "hoofs",
+    "n": 13
+   },
+   {
+    "w": "glances",
+    "n": 13
+   },
+   {
+    "w": "disagreeable",
+    "n": 13
+   },
+   {
+    "w": "plumes",
+    "n": 12
+   },
+   {
+    "w": "horseman",
+    "n": 12
+   },
+   {
+    "w": "heron",
+    "n": 12
+   },
+   {
+    "w": "centaur",
+    "n": 12
+   },
+   {
+    "w": "ranches",
+    "n": 11
+   },
+   {
+    "w": "muttered",
+    "n": 11
+   },
+   {
+    "w": "lighted",
+    "n": 11
+   },
+   {
+    "w": "flocks",
+    "n": 11
+   },
+   {
+    "w": "trembling",
+    "n": 10
+   }
+  ]
+ },
+ "arc": {
+  "points": [
+   -1.263,
+   -1.21,
+   -1.159,
+   -1.113,
+   -1.068,
+   -0.842,
+   -0.653,
+   -0.482,
+   -0.235,
+   0.07,
+   0.321,
+   0.564,
+   0.769,
+   0.966,
+   1.01,
+   1.081,
+   1.1,
+   1.071,
+   1.03,
+   0.929,
+   0.814,
+   0.76,
+   0.707,
+   0.688,
+   0.548,
+   0.517,
+   0.471,
+   0.391,
+   0.399,
+   0.444,
+   0.446,
+   0.425,
+   0.37,
+   0.463,
+   0.539,
+   0.62,
+   0.728,
+   0.825,
+   0.918,
+   1.006,
+   1.073,
+   1.192,
+   1.243,
+   1.26,
+   1.299,
+   1.286,
+   1.265,
+   1.116,
+   0.941,
+   0.855,
+   0.726,
+   0.609,
+   0.432,
+   0.287,
+   0.242,
+   0.218,
+   0.381,
+   0.598,
+   0.763,
+   0.94,
+   1.066,
+   1.218,
+   1.304,
+   1.256,
+   1.097,
+   0.777,
+   0.477,
+   0.159,
+   -0.157,
+   -0.451,
+   -0.707,
+   -0.921,
+   -1.05,
+   -1.095,
+   -1.012,
+   -0.968,
+   -0.841,
+   -0.743,
+   -0.653,
+   -0.597,
+   -0.603,
+   -0.656,
+   -0.732,
+   -0.9,
+   -1.066,
+   -1.383,
+   -1.643,
+   -1.808,
+   -1.91,
+   -1.958,
+   -1.967,
+   -1.961,
+   -1.88,
+   -1.783,
+   -1.523,
+   -1.348,
+   -1.266,
+   -1.212,
+   -1.155,
+   -1.094
+  ],
+  "chapter_marks": [],
+  "method": "VADER word sentiment on each page's word counts (no text), 100 equal slices, smoothed, z-scored"
+ },
+ "cast": {
+  "nodes": [
+   {
+    "id": "Santos",
+    "mentions": 330,
+    "first_chapter": 1,
+    "by_chapter": [
+     22,
+     41,
+     53,
+     38,
+     36,
+     30,
+     28,
+     43,
+     24,
+     15
+    ]
+   },
+   {
+    "id": "Luzardo",
+    "mentions": 289,
+    "first_chapter": 1,
+    "by_chapter": [
+     28,
+     24,
+     37,
+     45,
+     34,
+     26,
+     10,
+     25,
+     35,
+     25
+    ]
+   },
+   {
+    "id": "Barbara",
+    "mentions": 222,
+    "first_chapter": 1,
+    "by_chapter": [
+     17,
+     27,
+     12,
+     33,
+     35,
+     13,
+     10,
+     18,
+     19,
+     38
+    ]
+   },
+   {
+    "id": "Marisela",
+    "mentions": 176,
+    "first_chapter": 3,
+    "by_chapter": [
+     0,
+     0,
+     8,
+     5,
+     32,
+     11,
+     52,
+     13,
+     34,
+     21
+    ]
+   },
+   {
+    "id": "Balbino",
+    "mentions": 161,
+    "first_chapter": 1,
+    "by_chapter": [
+     2,
+     25,
+     24,
+     3,
+     12,
+     5,
+     1,
+     22,
+     39,
+     28
+    ]
+   },
+   {
+    "id": "Altamira",
+    "mentions": 156,
+    "first_chapter": 1,
+    "by_chapter": [
+     21,
+     25,
+     14,
+     18,
+     17,
+     18,
+     8,
+     10,
+     16,
+     9
+    ]
+   },
+   {
+    "id": "Antonio",
+    "mentions": 150,
+    "first_chapter": 2,
+    "by_chapter": [
+     0,
+     48,
+     18,
+     15,
+     18,
+     13,
+     11,
+     5,
+     18,
+     4
+    ]
+   },
+   {
+    "id": "Pajarote",
+    "mentions": 142,
+    "first_chapter": 2,
+    "by_chapter": [
+     0,
+     24,
+     14,
+     0,
+     15,
+     19,
+     29,
+     3,
+     15,
+     23
+    ]
+   },
+   {
+    "id": "Lorenzo",
+    "mentions": 103,
+    "first_chapter": 1,
+    "by_chapter": [
+     11,
+     2,
+     28,
+     14,
+     4,
+     6,
+     8,
+     7,
+     12,
+     11
+    ]
+   },
+   {
+    "id": "Miedo",
+    "mentions": 80,
+    "first_chapter": 1,
+    "by_chapter": [
+     6,
+     7,
+     5,
+     9,
+     17,
+     12,
+     4,
+     10,
+     7,
+     3
+    ]
+   },
+   {
+    "id": "Carmelito",
+    "mentions": 71,
+    "first_chapter": 2,
+    "by_chapter": [
+     0,
+     21,
+     8,
+     0,
+     24,
+     6,
+     0,
+     10,
+     0,
+     2
+    ]
+   },
+   {
+    "id": "Mujiquita",
+    "mentions": 62,
+    "first_chapter": 4,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     25,
+     2,
+     0,
+     0,
+     33,
+     0,
+     2
+    ]
+   }
+  ],
+  "edges": [
+   {
+    "a": "Luzardo",
+    "b": "Santos",
+    "w": 118
+   },
+   {
+    "a": "Barbara",
+    "b": "Luzardo",
+    "w": 91
+   },
+   {
+    "a": "Altamira",
+    "b": "Luzardo",
+    "w": 65
+   },
+   {
+    "a": "Altamira",
+    "b": "Santos",
+    "w": 60
+   },
+   {
+    "a": "Antonio",
+    "b": "Santos",
+    "w": 59
+   },
+   {
+    "a": "Barbara",
+    "b": "Santos",
+    "w": 58
+   },
+   {
+    "a": "Marisela",
+    "b": "Santos",
+    "w": 56
+   },
+   {
+    "a": "Altamira",
+    "b": "Barbara",
+    "w": 53
+   },
+   {
+    "a": "Balbino",
+    "b": "Barbara",
+    "w": 47
+   },
+   {
+    "a": "Altamira",
+    "b": "Antonio",
+    "w": 46
+   },
+   {
+    "a": "Antonio",
+    "b": "Luzardo",
+    "w": 45
+   },
+   {
+    "a": "Balbino",
+    "b": "Luzardo",
+    "w": 42
+   },
+   {
+    "a": "Barbara",
+    "b": "Miedo",
+    "w": 40
+   },
+   {
+    "a": "Lorenzo",
+    "b": "Santos",
+    "w": 39
+   },
+   {
+    "a": "Luzardo",
+    "b": "Miedo",
+    "w": 38
+   },
+   {
+    "a": "Antonio",
+    "b": "Pajarote",
+    "w": 33
+   },
+   {
+    "a": "Pajarote",
+    "b": "Santos",
+    "w": 31
+   },
+   {
+    "a": "Luzardo",
+    "b": "Pajarote",
+    "w": 31
+   },
+   {
+    "a": "Lorenzo",
+    "b": "Luzardo",
+    "w": 30
+   },
+   {
+    "a": "Luzardo",
+    "b": "Marisela",
+    "w": 29
+   },
+   {
+    "a": "Lorenzo",
+    "b": "Marisela",
+    "w": 29
+   },
+   {
+    "a": "Antonio",
+    "b": "Carmelito",
+    "w": 28
+   },
+   {
+    "a": "Carmelito",
+    "b": "Santos",
+    "w": 27
+   },
+   {
+    "a": "Miedo",
+    "b": "Santos",
+    "w": 25
+   },
+   {
+    "a": "Altamira",
+    "b": "Balbino",
+    "w": 25
+   },
+   {
+    "a": "Antonio",
+    "b": "Barbara",
+    "w": 24
+   },
+   {
+    "a": "Carmelito",
+    "b": "Luzardo",
+    "w": 22
+   },
+   {
+    "a": "Balbino",
+    "b": "Santos",
+    "w": 21
+   },
+   {
+    "a": "Balbino",
+    "b": "Miedo",
+    "w": 21
+   },
+   {
+    "a": "Altamira",
+    "b": "Miedo",
+    "w": 21
+   },
+   {
+    "a": "Antonio",
+    "b": "Miedo",
+    "w": 20
+   },
+   {
+    "a": "Carmelito",
+    "b": "Pajarote",
+    "w": 20
+   },
+   {
+    "a": "Barbara",
+    "b": "Marisela",
+    "w": 20
+   },
+   {
+    "a": "Altamira",
+    "b": "Lorenzo",
+    "w": 19
+   },
+   {
+    "a": "Mujiquita",
+    "b": "Santos",
+    "w": 19
+   },
+   {
+    "a": "Miedo",
+    "b": "Pajarote",
+    "w": 18
+   },
+   {
+    "a": "Altamira",
+    "b": "Pajarote",
+    "w": 18
+   },
+   {
+    "a": "Antonio",
+    "b": "Balbino",
+    "w": 17
+   },
+   {
+    "a": "Barbara",
+    "b": "Pajarote",
+    "w": 17
+   },
+   {
+    "a": "Altamira",
+    "b": "Marisela",
+    "w": 17
+   },
+   {
+    "a": "Altamira",
+    "b": "Carmelito",
+    "w": 16
+   },
+   {
+    "a": "Luzardo",
+    "b": "Mujiquita",
+    "w": 16
+   },
+   {
+    "a": "Barbara",
+    "b": "Lorenzo",
+    "w": 15
+   },
+   {
+    "a": "Marisela",
+    "b": "Pajarote",
+    "w": 14
+   },
+   {
+    "a": "Balbino",
+    "b": "Pajarote",
+    "w": 13
+   },
+   {
+    "a": "Antonio",
+    "b": "Marisela",
+    "w": 13
+   },
+   {
+    "a": "Balbino",
+    "b": "Carmelito",
+    "w": 12
+   },
+   {
+    "a": "Barbara",
+    "b": "Carmelito",
+    "w": 11
+   },
+   {
+    "a": "Barbara",
+    "b": "Mujiquita",
+    "w": 9
+   },
+   {
+    "a": "Marisela",
+    "b": "Miedo",
+    "w": 9
+   },
+   {
+    "a": "Lorenzo",
+    "b": "Miedo",
+    "w": 8
+   },
+   {
+    "a": "Antonio",
+    "b": "Lorenzo",
+    "w": 8
+   },
+   {
+    "a": "Carmelito",
+    "b": "Miedo",
+    "w": 7
+   },
+   {
+    "a": "Carmelito",
+    "b": "Marisela",
+    "w": 6
+   },
+   {
+    "a": "Lorenzo",
+    "b": "Pajarote",
+    "w": 5
+   },
+   {
+    "a": "Carmelito",
+    "b": "Mujiquita",
+    "w": 3
+   }
+  ],
+  "slices": 10,
+  "method": "The most-named proper nouns in HathiTrust's per-page word counts (can include places). Two are linked when named on the same page 3+ times. Columns are tenths of the book."
+ }
+}

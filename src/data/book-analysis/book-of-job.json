@@ -1,0 +1,359 @@
+{
+ "slug": "book-of-job",
+ "source": {
+  "name": "HathiTrust",
+  "id": "rul.39030006364238",
+  "title": "The Book of Job",
+  "url": "https://babel.hathitrust.org/cgi/pt?id=rul.39030006364238",
+  "edition": "1916"
+ },
+ "method": "word-counts",
+ "auto": true,
+ "role": "page",
+ "label": null,
+ "words": 24436,
+ "sentences": 1453,
+ "pages": 160,
+ "hours_silent": 1.6,
+ "hours_aloud": 2.7,
+ "difficulty": {
+  "fk_grade": 6.8,
+  "words_per_sentence": 16.8,
+  "median_sentence": null,
+  "long_sentence_share": null,
+  "syllables_per_word": 1.34
+ },
+ "dialogue_share": null,
+ "generated": "2026-12-10",
+ "vocabulary": {
+  "unique_words": 3409,
+  "ttr_1000": 0.38,
+  "rare_share": 0.0408,
+  "distinctive": [
+   {
+    "w": "seeth",
+    "n": 8
+   },
+   {
+    "w": "knoweth",
+    "n": 12
+   },
+   {
+    "w": "knowest",
+    "n": 10
+   },
+   {
+    "w": "iniquity",
+    "n": 27
+   },
+   {
+    "w": "hearken",
+    "n": 9
+   },
+   {
+    "w": "maketh",
+    "n": 12
+   },
+   {
+    "w": "hast",
+    "n": 50
+   },
+   {
+    "w": "taketh",
+    "n": 8
+   },
+   {
+    "w": "giveth",
+    "n": 9
+   },
+   {
+    "w": "cometh",
+    "n": 16
+   },
+   {
+    "w": "hath",
+    "n": 92
+   },
+   {
+    "w": "thine",
+    "n": 35
+   },
+   {
+    "w": "thou",
+    "n": 238
+   },
+   {
+    "w": "shalt",
+    "n": 36
+   },
+   {
+    "w": "doth",
+    "n": 21
+   },
+   {
+    "w": "dost",
+    "n": 12
+   },
+   {
+    "w": "wilt",
+    "n": 21
+   },
+   {
+    "w": "unto",
+    "n": 105
+   },
+   {
+    "w": "wickedness",
+    "n": 9
+   },
+   {
+    "w": "thee",
+    "n": 98
+   },
+   {
+    "w": "optimist",
+    "n": 9
+   },
+   {
+    "w": "tabernacle",
+    "n": 9
+   },
+   {
+    "w": "perish",
+    "n": 13
+   },
+   {
+    "w": "thereof",
+    "n": 34
+   }
+  ],
+  "words_to_know": [
+   {
+    "w": "iniquity",
+    "n": 27
+   },
+   {
+    "w": "cometh",
+    "n": 16
+   },
+   {
+    "w": "maketh",
+    "n": 12
+   },
+   {
+    "w": "knoweth",
+    "n": 12
+   },
+   {
+    "w": "knowest",
+    "n": 10
+   },
+   {
+    "w": "wickedness",
+    "n": 9
+   },
+   {
+    "w": "tabernacle",
+    "n": 9
+   },
+   {
+    "w": "optimist",
+    "n": 9
+   },
+   {
+    "w": "hearken",
+    "n": 9
+   },
+   {
+    "w": "giveth",
+    "n": 9
+   },
+   {
+    "w": "taketh",
+    "n": 8
+   },
+   {
+    "w": "thyself",
+    "n": 7
+   },
+   {
+    "w": "goeth",
+    "n": 7
+   },
+   {
+    "w": "fatherless",
+    "n": 7
+   },
+   {
+    "w": "desolate",
+    "n": 7
+   },
+   {
+    "w": "comforters",
+    "n": 7
+   },
+   {
+    "w": "affliction",
+    "n": 7
+   },
+   {
+    "w": "transgression",
+    "n": 6
+   },
+   {
+    "w": "terrors",
+    "n": 6
+   },
+   {
+    "w": "spake",
+    "n": 6
+   },
+   {
+    "w": "sinned",
+    "n": 6
+   },
+   {
+    "w": "saith",
+    "n": 6
+   },
+   {
+    "w": "loins",
+    "n": 6
+   },
+   {
+    "w": "kindled",
+    "n": 6
+   },
+   {
+    "w": "whirlwind",
+    "n": 5
+   },
+   {
+    "w": "whence",
+    "n": 5
+   },
+   {
+    "w": "doeth",
+    "n": 5
+   },
+   {
+    "w": "clothed",
+    "n": 5
+   },
+   {
+    "w": "astonished",
+    "n": 5
+   },
+   {
+    "w": "tabernacles",
+    "n": 4
+   }
+  ]
+ },
+ "arc": {
+  "points": [
+   1.105,
+   1.061,
+   1.06,
+   1.07,
+   1.103,
+   1.137,
+   1.217,
+   1.234,
+   1.247,
+   1.213,
+   1.227,
+   1.227,
+   1.21,
+   1.157,
+   1.095,
+   1.017,
+   0.91,
+   0.761,
+   0.591,
+   0.412,
+   0.18,
+   -0.082,
+   -0.334,
+   -0.59,
+   -0.849,
+   -1.022,
+   -1.073,
+   -1.054,
+   -1.012,
+   -0.962,
+   -0.873,
+   -0.809,
+   -0.728,
+   -0.633,
+   -0.547,
+   -0.575,
+   -0.683,
+   -0.764,
+   -0.793,
+   -0.816,
+   -0.827,
+   -0.842,
+   -0.883,
+   -1.012,
+   -1.101,
+   -1.088,
+   -1.132,
+   -1.198,
+   -1.248,
+   -1.258,
+   -1.285,
+   -1.248,
+   -1.092,
+   -0.978,
+   -0.957,
+   -0.935,
+   -0.87,
+   -0.848,
+   -0.822,
+   -0.789,
+   -0.829,
+   -0.998,
+   -1.098,
+   -1.152,
+   -1.159,
+   -1.204,
+   -1.185,
+   -1.176,
+   -1.16,
+   -1.039,
+   -0.828,
+   -0.602,
+   -0.341,
+   -0.154,
+   0.087,
+   0.327,
+   0.541,
+   0.714,
+   0.786,
+   0.889,
+   0.955,
+   0.972,
+   1.122,
+   1.169,
+   1.108,
+   1.037,
+   0.981,
+   0.965,
+   0.882,
+   0.865,
+   0.946,
+   0.895,
+   0.916,
+   1.012,
+   1.128,
+   1.377,
+   1.482,
+   1.642,
+   1.754,
+   1.753
+  ],
+  "chapter_marks": [],
+  "method": "VADER word sentiment on each page's word counts (no text), 100 equal slices, smoothed, z-scored"
+ }
+}

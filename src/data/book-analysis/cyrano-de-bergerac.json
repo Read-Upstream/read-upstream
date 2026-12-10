@@ -1,0 +1,537 @@
+{
+ "slug": "cyrano-de-bergerac",
+ "source": {
+  "name": "Project Gutenberg",
+  "id": 1254,
+  "title": "Cyrano de Bergerac",
+  "url": "https://www.gutenberg.org/ebooks/1254"
+ },
+ "method": "full-text",
+ "auto": true,
+ "role": "page",
+ "label": null,
+ "words": 35674,
+ "sentences": 3967,
+ "hours_silent": 2.4,
+ "hours_aloud": 4.0,
+ "difficulty": {
+  "fk_grade": 4.0,
+  "words_per_sentence": 9.0,
+  "median_sentence": 7,
+  "long_sentence_share": 0.012,
+  "syllables_per_word": 1.36
+ },
+ "sentence_hist": [
+  0.4127,
+  0.3058,
+  0.1389,
+  0.065,
+  0.0335,
+  0.0184,
+  0.0149,
+  0.0045,
+  0.0063
+ ],
+ "dialogue_share": 0.0,
+ "generated": "2026-12-10",
+ "vocabulary": {
+  "unique_words": 4964,
+  "ttr_1000": 0.433,
+  "rare_share": 0.0947,
+  "distinctive": [
+   {
+    "w": "marquises",
+    "n": 11
+   },
+   {
+    "w": "twere",
+    "n": 9
+   },
+   {
+    "w": "musketeer",
+    "n": 18
+   },
+   {
+    "w": "doublet",
+    "n": 12
+   },
+   {
+    "w": "violinists",
+    "n": 8
+   },
+   {
+    "w": "cadets",
+    "n": 70
+   },
+   {
+    "w": "fain",
+    "n": 11
+   },
+   {
+    "w": "perchance",
+    "n": 9
+   },
+   {
+    "w": "shrugging",
+    "n": 8
+   },
+   {
+    "w": "naught",
+    "n": 17
+   },
+   {
+    "w": "bowing",
+    "n": 22
+   },
+   {
+    "w": "rampart",
+    "n": 9
+   },
+   {
+    "w": "hurriedly",
+    "n": 8
+   },
+   {
+    "w": "methinks",
+    "n": 8
+   },
+   {
+    "w": "buffet",
+    "n": 21
+   },
+   {
+    "w": "pastry",
+    "n": 18
+   },
+   {
+    "w": "balcony",
+    "n": 22
+   },
+   {
+    "w": "mustache",
+    "n": 8
+   },
+   {
+    "w": "carriage",
+    "n": 18
+   },
+   {
+    "w": "cloak",
+    "n": 8
+   },
+   {
+    "w": "whisper",
+    "n": 10
+   },
+   {
+    "w": "curtain",
+    "n": 13
+   },
+   {
+    "w": "poets",
+    "n": 12
+   },
+   {
+    "w": "cakes",
+    "n": 12
+   }
+  ],
+  "words_to_know": [
+   {
+    "w": "bowing",
+    "n": 22
+   },
+   {
+    "w": "musketeer",
+    "n": 18
+   },
+   {
+    "w": "naught",
+    "n": 17
+   },
+   {
+    "w": "doublet",
+    "n": 12
+   },
+   {
+    "w": "rampart",
+    "n": 9
+   },
+   {
+    "w": "perchance",
+    "n": 9
+   },
+   {
+    "w": "violinists",
+    "n": 8
+   },
+   {
+    "w": "shrugging",
+    "n": 8
+   },
+   {
+    "w": "methinks",
+    "n": 8
+   },
+   {
+    "w": "hurriedly",
+    "n": 8
+   },
+   {
+    "w": "neath",
+    "n": 7
+   },
+   {
+    "w": "gainst",
+    "n": 7
+   },
+   {
+    "w": "dares",
+    "n": 7
+   },
+   {
+    "w": "lackeys",
+    "n": 6
+   },
+   {
+    "w": "handkerchief",
+    "n": 6
+   },
+   {
+    "w": "foreground",
+    "n": 6
+   },
+   {
+    "w": "astonished",
+    "n": 6
+   },
+   {
+    "w": "valor",
+    "n": 5
+   },
+   {
+    "w": "trifle",
+    "n": 5
+   },
+   {
+    "w": "tremble",
+    "n": 5
+   },
+   {
+    "w": "tapestry",
+    "n": 5
+   },
+   {
+    "w": "reciting",
+    "n": 5
+   },
+   {
+    "w": "lutes",
+    "n": 5
+   },
+   {
+    "w": "lighted",
+    "n": 5
+   },
+   {
+    "w": "fairest",
+    "n": 5
+   },
+   {
+    "w": "cuffs",
+    "n": 5
+   },
+   {
+    "w": "yonder",
+    "n": 4
+   },
+   {
+    "w": "trembling",
+    "n": 4
+   },
+   {
+    "w": "timid",
+    "n": 4
+   },
+   {
+    "w": "tenderly",
+    "n": 4
+   }
+  ]
+ },
+ "chapters": [
+  {
+   "n": 1,
+   "label": "Whole book",
+   "title": null,
+   "words": 35674,
+   "aloud_min": 238,
+   "silent_min": 143
+  }
+ ],
+ "first_line": "Translated from the French by Gladys Thomas and Mary F.",
+ "arc": {
+  "points": [
+   0.283,
+   0.366,
+   0.401,
+   0.376,
+   0.331,
+   0.262,
+   0.111,
+   -0.068,
+   -0.289,
+   -0.565,
+   -0.817,
+   -0.995,
+   -1.081,
+   -1.061,
+   -0.932,
+   -0.712,
+   -0.504,
+   -0.263,
+   0.054,
+   0.29,
+   0.378,
+   0.406,
+   0.322,
+   0.213,
+   0.187,
+   0.179,
+   0.235,
+   0.223,
+   0.266,
+   0.497,
+   0.747,
+   1.009,
+   1.272,
+   1.341,
+   1.354,
+   1.291,
+   1.295,
+   1.257,
+   1.077,
+   0.954,
+   0.908,
+   0.776,
+   0.824,
+   0.942,
+   1.076,
+   1.131,
+   1.2,
+   1.391,
+   1.507,
+   1.492,
+   1.655,
+   1.666,
+   1.636,
+   1.568,
+   1.54,
+   1.483,
+   1.334,
+   1.159,
+   1.018,
+   0.622,
+   0.272,
+   -0.055,
+   -0.318,
+   -0.611,
+   -0.846,
+   -1.1,
+   -1.391,
+   -1.579,
+   -1.564,
+   -1.476,
+   -1.375,
+   -1.331,
+   -1.229,
+   -1.133,
+   -0.915,
+   -0.538,
+   -0.238,
+   -0.022,
+   0.096,
+   0.116,
+   0.161,
+   0.184,
+   0.157,
+   -0.043,
+   -0.381,
+   -0.731,
+   -1.04,
+   -1.288,
+   -1.397,
+   -1.452,
+   -1.489,
+   -1.564,
+   -1.546,
+   -1.469,
+   -1.359,
+   -1.271,
+   -1.19,
+   -1.167,
+   -1.201,
+   -1.292
+  ],
+  "chapter_marks": [
+   0.0
+  ],
+  "method": "VADER sentence sentiment, 100 equal slices, smoothed, z-scored"
+ },
+ "cast": {
+  "nodes": [
+   {
+    "id": "Cyrano",
+    "mentions": 157,
+    "first_chapter": 1,
+    "by_chapter": [
+     157
+    ]
+   },
+   {
+    "id": "Roxane",
+    "mentions": 120,
+    "first_chapter": 1,
+    "by_chapter": [
+     120
+    ]
+   },
+   {
+    "id": "Ragueneau",
+    "mentions": 59,
+    "first_chapter": 1,
+    "by_chapter": [
+     59
+    ]
+   },
+   {
+    "id": "Guiche",
+    "mentions": 54,
+    "first_chapter": 1,
+    "by_chapter": [
+     54
+    ]
+   },
+   {
+    "id": "Bret",
+    "mentions": 46,
+    "first_chapter": 1,
+    "by_chapter": [
+     46
+    ]
+   },
+   {
+    "id": "Montfleury",
+    "mentions": 24,
+    "first_chapter": 1,
+    "by_chapter": [
+     24
+    ]
+   },
+   {
+    "id": "Carbon",
+    "mentions": 23,
+    "first_chapter": 1,
+    "by_chapter": [
+     23
+    ]
+   },
+   {
+    "id": "Gascon",
+    "mentions": 17,
+    "first_chapter": 1,
+    "by_chapter": [
+     17
+    ]
+   }
+  ],
+  "edges": [
+   {
+    "a": "Cyrano",
+    "b": "Roxane",
+    "w": 19
+   },
+   {
+    "a": "Cyrano",
+    "b": "Ragueneau",
+    "w": 13
+   },
+   {
+    "a": "Guiche",
+    "b": "Roxane",
+    "w": 12
+   },
+   {
+    "a": "Bret",
+    "b": "Cyrano",
+    "w": 12
+   },
+   {
+    "a": "Bret",
+    "b": "Ragueneau",
+    "w": 11
+   },
+   {
+    "a": "Cyrano",
+    "b": "Guiche",
+    "w": 11
+   },
+   {
+    "a": "Carbon",
+    "b": "Cyrano",
+    "w": 8
+   },
+   {
+    "a": "Ragueneau",
+    "b": "Roxane",
+    "w": 8
+   },
+   {
+    "a": "Guiche",
+    "b": "Ragueneau",
+    "w": 6
+   },
+   {
+    "a": "Carbon",
+    "b": "Guiche",
+    "w": 6
+   },
+   {
+    "a": "Carbon",
+    "b": "Roxane",
+    "w": 5
+   },
+   {
+    "a": "Bret",
+    "b": "Roxane",
+    "w": 5
+   },
+   {
+    "a": "Bret",
+    "b": "Guiche",
+    "w": 4
+   },
+   {
+    "a": "Cyrano",
+    "b": "Montfleury",
+    "w": 3
+   },
+   {
+    "a": "Carbon",
+    "b": "Ragueneau",
+    "w": 3
+   },
+   {
+    "a": "Bret",
+    "b": "Carbon",
+    "w": 3
+   },
+   {
+    "a": "Guiche",
+    "b": "Montfleury",
+    "w": 2
+   }
+  ],
+  "method": "Name mentions; two characters are linked when named in the same paragraph (2+ times). Names found automatically: the most-named capitalised words, which can include places."
+ }
+}

@@ -1,0 +1,583 @@
+{
+ "slug": "a-mercy",
+ "source": {
+  "name": "HathiTrust",
+  "id": "mdp.39076002787351",
+  "title": "A mercy /",
+  "url": "https://babel.hathitrust.org/cgi/pt?id=mdp.39076002787351",
+  "edition": "2008"
+ },
+ "method": "word-counts",
+ "auto": true,
+ "role": "page",
+ "label": null,
+ "words": 45984,
+ "sentences": 3744,
+ "pages": 182,
+ "hours_silent": 3.1,
+ "hours_aloud": 5.1,
+ "difficulty": {
+  "fk_grade": 5.0,
+  "words_per_sentence": 12.3,
+  "median_sentence": null,
+  "long_sentence_share": null,
+  "syllables_per_word": 1.34
+ },
+ "dialogue_share": null,
+ "generated": "2026-12-10",
+ "vocabulary": {
+  "unique_words": 6456,
+  "ttr_1000": 0.466,
+  "rare_share": 0.0356,
+  "distinctive": [
+   {
+    "w": "minha",
+    "n": 12
+   },
+   {
+    "w": "smithy",
+    "n": 19
+   },
+   {
+    "w": "blacksmith",
+    "n": 35
+   },
+   {
+    "w": "hammock",
+    "n": 10
+   },
+   {
+    "w": "boils",
+    "n": 8
+   },
+   {
+    "w": "housewife",
+    "n": 8
+   },
+   {
+    "w": "fireplace",
+    "n": 11
+   },
+   {
+    "w": "odor",
+    "n": 9
+   },
+   {
+    "w": "sawyer",
+    "n": 10
+   },
+   {
+    "w": "tavern",
+    "n": 8
+   },
+   {
+    "w": "meadow",
+    "n": 8
+   },
+   {
+    "w": "wagon",
+    "n": 14
+   },
+   {
+    "w": "smiled",
+    "n": 11
+   },
+   {
+    "w": "screams",
+    "n": 10
+   },
+   {
+    "w": "cloth",
+    "n": 14
+   },
+   {
+    "w": "sober",
+    "n": 10
+   },
+   {
+    "w": "infant",
+    "n": 10
+   },
+   {
+    "w": "tobacco",
+    "n": 15
+   },
+   {
+    "w": "shout",
+    "n": 11
+   },
+   {
+    "w": "blanket",
+    "n": 11
+   },
+   {
+    "w": "slept",
+    "n": 14
+   },
+   {
+    "w": "remembering",
+    "n": 8
+   },
+   {
+    "w": "lamp",
+    "n": 10
+   },
+   {
+    "w": "knees",
+    "n": 13
+   }
+  ],
+  "words_to_know": [
+   {
+    "w": "blacksmith",
+    "n": 35
+   },
+   {
+    "w": "smithy",
+    "n": 19
+   },
+   {
+    "w": "minha",
+    "n": 12
+   },
+   {
+    "w": "hammock",
+    "n": 10
+   },
+   {
+    "w": "boils",
+    "n": 8
+   },
+   {
+    "w": "gentry",
+    "n": 7
+   },
+   {
+    "w": "shipmates",
+    "n": 5
+   },
+   {
+    "w": "riverbank",
+    "n": 5
+   },
+   {
+    "w": "pallet",
+    "n": 5
+   },
+   {
+    "w": "knelt",
+    "n": 5
+   },
+   {
+    "w": "glanced",
+    "n": 5
+   },
+   {
+    "w": "errand",
+    "n": 5
+   },
+   {
+    "w": "whips",
+    "n": 4
+   },
+   {
+    "w": "tremble",
+    "n": 4
+   },
+   {
+    "w": "soles",
+    "n": 4
+   },
+   {
+    "w": "softened",
+    "n": 4
+   },
+   {
+    "w": "relished",
+    "n": 4
+   },
+   {
+    "w": "planks",
+    "n": 4
+   },
+   {
+    "w": "molasses",
+    "n": 4
+   },
+   {
+    "w": "minion",
+    "n": 4
+   },
+   {
+    "w": "heathen",
+    "n": 4
+   },
+   {
+    "w": "hammocks",
+    "n": 4
+   },
+   {
+    "w": "gazed",
+    "n": 4
+   },
+   {
+    "w": "frown",
+    "n": 4
+   },
+   {
+    "w": "drenched",
+    "n": 4
+   },
+   {
+    "w": "curate",
+    "n": 4
+   },
+   {
+    "w": "creaking",
+    "n": 4
+   },
+   {
+    "w": "chore",
+    "n": 4
+   },
+   {
+    "w": "beech",
+    "n": 4
+   },
+   {
+    "w": "wintergreen",
+    "n": 3
+   }
+  ]
+ },
+ "arc": {
+  "points": [
+   0.057,
+   0.077,
+   0.118,
+   0.191,
+   0.256,
+   0.353,
+   0.415,
+   0.526,
+   0.675,
+   0.666,
+   0.7,
+   0.686,
+   0.601,
+   0.506,
+   0.427,
+   0.349,
+   0.184,
+   0.007,
+   -0.034,
+   -0.088,
+   -0.14,
+   -0.205,
+   -0.257,
+   -0.352,
+   -0.45,
+   -0.528,
+   -0.631,
+   -0.767,
+   -0.89,
+   -0.949,
+   -0.885,
+   -0.83,
+   -0.736,
+   -0.587,
+   -0.374,
+   -0.102,
+   0.126,
+   0.341,
+   0.51,
+   0.59,
+   0.639,
+   0.706,
+   0.754,
+   0.762,
+   0.722,
+   0.715,
+   0.714,
+   0.767,
+   0.824,
+   0.964,
+   1.083,
+   1.083,
+   1.131,
+   1.195,
+   1.219,
+   1.239,
+   1.141,
+   1.034,
+   0.864,
+   0.721,
+   0.742,
+   0.653,
+   0.511,
+   0.426,
+   0.298,
+   0.219,
+   0.083,
+   -0.107,
+   -0.42,
+   -0.856,
+   -1.246,
+   -1.6,
+   -1.957,
+   -2.274,
+   -2.495,
+   -2.616,
+   -2.668,
+   -2.603,
+   -2.457,
+   -2.27,
+   -2.016,
+   -1.686,
+   -1.284,
+   -0.971,
+   -0.676,
+   -0.344,
+   -0.067,
+   0.165,
+   0.422,
+   0.593,
+   0.616,
+   0.629,
+   0.66,
+   0.729,
+   0.787,
+   0.947,
+   0.998,
+   1.006,
+   1.06,
+   1.238
+  ],
+  "chapter_marks": [],
+  "method": "VADER word sentiment on each page's word counts (no text), 100 equal slices, smoothed, z-scored"
+ },
+ "cast": {
+  "nodes": [
+   {
+    "id": "Lina",
+    "mentions": 221,
+    "first_chapter": 1,
+    "by_chapter": [
+     16,
+     1,
+     24,
+     71,
+     24,
+     22,
+     5,
+     41,
+     3,
+     14
+    ]
+   },
+   {
+    "id": "Jacob",
+    "mentions": 91,
+    "first_chapter": 1,
+    "by_chapter": [
+     15,
+     43,
+     0,
+     1,
+     6,
+     22,
+     0,
+     0,
+     3,
+     1
+    ]
+   },
+   {
+    "id": "Florens",
+    "mentions": 67,
+    "first_chapter": 1,
+    "by_chapter": [
+     4,
+     0,
+     5,
+     22,
+     0,
+     8,
+     0,
+     16,
+     4,
+     8
+    ]
+   },
+   {
+    "id": "Rebekka",
+    "mentions": 62,
+    "first_chapter": 1,
+    "by_chapter": [
+     1,
+     7,
+     0,
+     1,
+     22,
+     29,
+     2,
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "id": "Scully",
+    "mentions": 46,
+    "first_chapter": 1,
+    "by_chapter": [
+     2,
+     0,
+     3,
+     4,
+     1,
+     0,
+     0,
+     2,
+     18,
+     16
+    ]
+   },
+   {
+    "id": "Willard",
+    "mentions": 42,
+    "first_chapter": 3,
+    "by_chapter": [
+     0,
+     0,
+     1,
+     5,
+     0,
+     0,
+     0,
+     0,
+     21,
+     15
+    ]
+   },
+   {
+    "id": "Vaark",
+    "mentions": 21,
+    "first_chapter": 1,
+    "by_chapter": [
+     3,
+     1,
+     1,
+     0,
+     0,
+     1,
+     2,
+     0,
+     10,
+     3
+    ]
+   },
+   {
+    "id": "Jane",
+    "mentions": 20,
+    "first_chapter": 7,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     18,
+     0,
+     1,
+     1
+    ]
+   }
+  ],
+  "edges": [
+   {
+    "a": "Florens",
+    "b": "Lina",
+    "w": 28
+   },
+   {
+    "a": "Lina",
+    "b": "Rebekka",
+    "w": 15
+   },
+   {
+    "a": "Scully",
+    "b": "Willard",
+    "w": 15
+   },
+   {
+    "a": "Jacob",
+    "b": "Rebekka",
+    "w": 14
+   },
+   {
+    "a": "Jacob",
+    "b": "Lina",
+    "w": 11
+   },
+   {
+    "a": "Lina",
+    "b": "Scully",
+    "w": 11
+   },
+   {
+    "a": "Lina",
+    "b": "Willard",
+    "w": 9
+   },
+   {
+    "a": "Florens",
+    "b": "Willard",
+    "w": 8
+   },
+   {
+    "a": "Jacob",
+    "b": "Vaark",
+    "w": 7
+   },
+   {
+    "a": "Vaark",
+    "b": "Willard",
+    "w": 7
+   },
+   {
+    "a": "Scully",
+    "b": "Vaark",
+    "w": 6
+   },
+   {
+    "a": "Florens",
+    "b": "Scully",
+    "w": 5
+   },
+   {
+    "a": "Florens",
+    "b": "Jacob",
+    "w": 4
+   },
+   {
+    "a": "Florens",
+    "b": "Rebekka",
+    "w": 3
+   },
+   {
+    "a": "Jacob",
+    "b": "Scully",
+    "w": 3
+   },
+   {
+    "a": "Jacob",
+    "b": "Willard",
+    "w": 3
+   }
+  ],
+  "slices": 10,
+  "method": "The most-named proper nouns in HathiTrust's per-page word counts (can include places). Two are linked when named on the same page 3+ times. Columns are tenths of the book."
+ }
+}

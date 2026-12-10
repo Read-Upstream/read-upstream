@@ -1,0 +1,891 @@
+{
+ "slug": "the-decline-and-fall-of-the-roman-empire",
+ "source": {
+  "name": "HathiTrust",
+  "id": "wu.89035805910",
+  "title": "The decline and fall of the Roman empire /",
+  "url": "https://babel.hathitrust.org/cgi/pt?id=wu.89035805910",
+  "edition": "1901"
+ },
+ "method": "word-counts",
+ "auto": true,
+ "role": "page",
+ "label": null,
+ "words": 248160,
+ "sentences": 12221,
+ "pages": 673,
+ "hours_silent": 16.5,
+ "hours_aloud": 27.6,
+ "difficulty": {
+  "fk_grade": 10.7,
+  "words_per_sentence": 20.3,
+  "median_sentence": null,
+  "long_sentence_share": null,
+  "syllables_per_word": 1.55
+ },
+ "dialogue_share": null,
+ "generated": "2026-12-10",
+ "vocabulary": {
+  "unique_words": 17813,
+  "ttr_1000": 0.487,
+  "rare_share": 0.0735,
+  "distinctive": [
+   {
+    "w": "rapine",
+    "n": 35
+   },
+   {
+    "w": "xvth",
+    "n": 16
+   },
+   {
+    "w": "sectaries",
+    "n": 12
+   },
+   {
+    "w": "xivth",
+    "n": 13
+   },
+   {
+    "w": "intrusted",
+    "n": 18
+   },
+   {
+    "w": "xiith",
+    "n": 11
+   },
+   {
+    "w": "suppliant",
+    "n": 16
+   },
+   {
+    "w": "acclamations",
+    "n": 17
+   },
+   {
+    "w": "apud",
+    "n": 33
+   },
+   {
+    "w": "ivth",
+    "n": 8
+   },
+   {
+    "w": "votaries",
+    "n": 9
+   },
+   {
+    "w": "decad",
+    "n": 8
+   },
+   {
+    "w": "expiated",
+    "n": 9
+   },
+   {
+    "w": "overspread",
+    "n": 12
+   },
+   {
+    "w": "emirs",
+    "n": 31
+   },
+   {
+    "w": "clamors",
+    "n": 9
+   },
+   {
+    "w": "viziers",
+    "n": 10
+   },
+   {
+    "w": "urbis",
+    "n": 16
+   },
+   {
+    "w": "succor",
+    "n": 34
+   },
+   {
+    "w": "pontiffs",
+    "n": 20
+   },
+   {
+    "w": "mischiefs",
+    "n": 8
+   },
+   {
+    "w": "fourscore",
+    "n": 8
+   },
+   {
+    "w": "filioque",
+    "n": 9
+   },
+   {
+    "w": "atque",
+    "n": 12
+   }
+  ],
+  "words_to_know": [
+   {
+    "w": "popes",
+    "n": 86
+   },
+   {
+    "w": "valor",
+    "n": 76
+   },
+   {
+    "w": "barons",
+    "n": 73
+   },
+   {
+    "w": "emperors",
+    "n": 71
+   },
+   {
+    "w": "crusades",
+    "n": 66
+   },
+   {
+    "w": "conquests",
+    "n": 58
+   },
+   {
+    "w": "galleys",
+    "n": 57
+   },
+   {
+    "w": "schism",
+    "n": 56
+   },
+   {
+    "w": "conqueror",
+    "n": 56
+   },
+   {
+    "w": "deliverance",
+    "n": 52
+   },
+   {
+    "w": "pontiff",
+    "n": 49
+   },
+   {
+    "w": "avarice",
+    "n": 48
+   },
+   {
+    "w": "sepulchre",
+    "n": 47
+   },
+   {
+    "w": "eloquence",
+    "n": 45
+   },
+   {
+    "w": "vices",
+    "n": 44
+   },
+   {
+    "w": "superstition",
+    "n": 44
+   },
+   {
+    "w": "servitude",
+    "n": 42
+   },
+   {
+    "w": "legate",
+    "n": 38
+   },
+   {
+    "w": "reigned",
+    "n": 36
+   },
+   {
+    "w": "infidels",
+    "n": 35
+   },
+   {
+    "w": "succor",
+    "n": 34
+   },
+   {
+    "w": "successively",
+    "n": 34
+   },
+   {
+    "w": "feeble",
+    "n": 34
+   },
+   {
+    "w": "captives",
+    "n": 34
+   },
+   {
+    "w": "solicited",
+    "n": 32
+   },
+   {
+    "w": "ascribed",
+    "n": 32
+   },
+   {
+    "w": "appellation",
+    "n": 32
+   },
+   {
+    "w": "vassals",
+    "n": 31
+   },
+   {
+    "w": "prudence",
+    "n": 31
+   },
+   {
+    "w": "profane",
+    "n": 31
+   }
+  ]
+ },
+ "arc": {
+  "points": [
+   -1.039,
+   -0.837,
+   -0.712,
+   -0.616,
+   -0.604,
+   -0.541,
+   -0.555,
+   -0.615,
+   -0.63,
+   -0.638,
+   -0.767,
+   -0.913,
+   -1.065,
+   -1.102,
+   -1.036,
+   -0.924,
+   -0.813,
+   -0.771,
+   -0.686,
+   -0.574,
+   -0.408,
+   -0.252,
+   -0.186,
+   -0.185,
+   -0.195,
+   -0.164,
+   0.001,
+   0.162,
+   0.214,
+   0.204,
+   0.225,
+   0.262,
+   0.255,
+   0.236,
+   0.156,
+   -0.096,
+   -0.38,
+   -0.596,
+   -0.746,
+   -0.883,
+   -0.98,
+   -1.021,
+   -1.105,
+   -1.143,
+   -1.084,
+   -1.057,
+   -1.008,
+   -0.952,
+   -0.911,
+   -0.874,
+   -0.803,
+   -0.67,
+   -0.531,
+   -0.319,
+   -0.052,
+   0.247,
+   0.554,
+   0.893,
+   1.244,
+   1.575,
+   1.854,
+   2.104,
+   2.287,
+   2.444,
+   2.48,
+   2.396,
+   2.187,
+   1.887,
+   1.524,
+   1.231,
+   0.917,
+   0.535,
+   0.139,
+   -0.184,
+   -0.37,
+   -0.484,
+   -0.497,
+   -0.416,
+   -0.32,
+   -0.115,
+   0.169,
+   0.492,
+   0.792,
+   0.973,
+   1.226,
+   1.446,
+   1.584,
+   1.561,
+   1.379,
+   1.132,
+   0.918,
+   0.616,
+   0.37,
+   -0.007,
+   -0.436,
+   -0.877,
+   -1.06,
+   -1.188,
+   -1.31,
+   -1.569
+  ],
+  "chapter_marks": [],
+  "method": "VADER word sentiment on each page's word counts (no text), 100 equal slices, smoothed, z-scored"
+ },
+ "cast": {
+  "nodes": [
+   {
+    "id": "Constantinople",
+    "mentions": 396,
+    "first_chapter": 1,
+    "by_chapter": [
+     45,
+     13,
+     59,
+     56,
+     40,
+     36,
+     44,
+     62,
+     0,
+     41
+    ]
+   },
+   {
+    "id": "Rome",
+    "mentions": 322,
+    "first_chapter": 1,
+    "by_chapter": [
+     26,
+     9,
+     7,
+     12,
+     3,
+     6,
+     31,
+     21,
+     91,
+     116
+    ]
+   },
+   {
+    "id": "France",
+    "mentions": 185,
+    "first_chapter": 1,
+    "by_chapter": [
+     39,
+     25,
+     21,
+     28,
+     10,
+     16,
+     12,
+     2,
+     12,
+     20
+    ]
+   },
+   {
+    "id": "John",
+    "mentions": 179,
+    "first_chapter": 1,
+    "by_chapter": [
+     21,
+     10,
+     13,
+     27,
+     21,
+     19,
+     18,
+     6,
+     10,
+     34
+    ]
+   },
+   {
+    "id": "Hist",
+    "mentions": 170,
+    "first_chapter": 1,
+    "by_chapter": [
+     9,
+     32,
+     26,
+     15,
+     22,
+     21,
+     11,
+     5,
+     19,
+     10
+    ]
+   },
+   {
+    "id": "Europe",
+    "mentions": 169,
+    "first_chapter": 1,
+    "by_chapter": [
+     23,
+     18,
+     11,
+     12,
+     27,
+     36,
+     16,
+     16,
+     4,
+     6
+    ]
+   },
+   {
+    "id": "Italy",
+    "mentions": 152,
+    "first_chapter": 1,
+    "by_chapter": [
+     9,
+     3,
+     8,
+     11,
+     5,
+     11,
+     29,
+     16,
+     30,
+     30
+    ]
+   },
+   {
+    "id": "Jerusalem",
+    "mentions": 132,
+    "first_chapter": 1,
+    "by_chapter": [
+     32,
+     64,
+     10,
+     7,
+     3,
+     2,
+     4,
+     0,
+     0,
+     10
+    ]
+   },
+   {
+    "id": "Timour",
+    "mentions": 122,
+    "first_chapter": 1,
+    "by_chapter": [
+     3,
+     0,
+     0,
+     0,
+     2,
+     101,
+     1,
+     2,
+     0,
+     13
+    ]
+   },
+   {
+    "id": "Asia",
+    "mentions": 118,
+    "first_chapter": 1,
+    "by_chapter": [
+     22,
+     14,
+     5,
+     11,
+     28,
+     20,
+     7,
+     10,
+     0,
+     1
+    ]
+   },
+   {
+    "id": "Peter",
+    "mentions": 115,
+    "first_chapter": 1,
+    "by_chapter": [
+     17,
+     6,
+     5,
+     20,
+     1,
+     1,
+     9,
+     6,
+     27,
+     23
+    ]
+   },
+   {
+    "id": "Mahomet",
+    "mentions": 114,
+    "first_chapter": 1,
+    "by_chapter": [
+     10,
+     6,
+     0,
+     1,
+     10,
+     15,
+     6,
+     61,
+     0,
+     5
+    ]
+   }
+  ],
+  "edges": [
+   {
+    "a": "Constantinople",
+    "b": "John",
+    "w": 65
+   },
+   {
+    "a": "Italy",
+    "b": "Rome",
+    "w": 65
+   },
+   {
+    "a": "Constantinople",
+    "b": "Europe",
+    "w": 63
+   },
+   {
+    "a": "Asia",
+    "b": "Europe",
+    "w": 62
+   },
+   {
+    "a": "Constantinople",
+    "b": "France",
+    "w": 53
+   },
+   {
+    "a": "Peter",
+    "b": "Rome",
+    "w": 50
+   },
+   {
+    "a": "Constantinople",
+    "b": "Italy",
+    "w": 48
+   },
+   {
+    "a": "Constantinople",
+    "b": "Rome",
+    "w": 43
+   },
+   {
+    "a": "Constantinople",
+    "b": "Hist",
+    "w": 43
+   },
+   {
+    "a": "Constantinople",
+    "b": "Mahomet",
+    "w": 41
+   },
+   {
+    "a": "Asia",
+    "b": "Constantinople",
+    "w": 40
+   },
+   {
+    "a": "France",
+    "b": "Rome",
+    "w": 40
+   },
+   {
+    "a": "France",
+    "b": "Italy",
+    "w": 38
+   },
+   {
+    "a": "John",
+    "b": "Rome",
+    "w": 36
+   },
+   {
+    "a": "Hist",
+    "b": "Rome",
+    "w": 35
+   },
+   {
+    "a": "Constantinople",
+    "b": "Jerusalem",
+    "w": 31
+   },
+   {
+    "a": "France",
+    "b": "Peter",
+    "w": 30
+   },
+   {
+    "a": "Europe",
+    "b": "John",
+    "w": 30
+   },
+   {
+    "a": "France",
+    "b": "Hist",
+    "w": 30
+   },
+   {
+    "a": "Europe",
+    "b": "Hist",
+    "w": 29
+   },
+   {
+    "a": "Hist",
+    "b": "Italy",
+    "w": 28
+   },
+   {
+    "a": "Constantinople",
+    "b": "Peter",
+    "w": 27
+   },
+   {
+    "a": "Hist",
+    "b": "Jerusalem",
+    "w": 27
+   },
+   {
+    "a": "France",
+    "b": "John",
+    "w": 26
+   },
+   {
+    "a": "Europe",
+    "b": "France",
+    "w": 25
+   },
+   {
+    "a": "Italy",
+    "b": "Peter",
+    "w": 25
+   },
+   {
+    "a": "France",
+    "b": "Jerusalem",
+    "w": 24
+   },
+   {
+    "a": "Europe",
+    "b": "Italy",
+    "w": 23
+   },
+   {
+    "a": "Europe",
+    "b": "Mahomet",
+    "w": 21
+   },
+   {
+    "a": "Italy",
+    "b": "John",
+    "w": 21
+   },
+   {
+    "a": "Europe",
+    "b": "Jerusalem",
+    "w": 21
+   },
+   {
+    "a": "Europe",
+    "b": "Rome",
+    "w": 20
+   },
+   {
+    "a": "Hist",
+    "b": "John",
+    "w": 20
+   },
+   {
+    "a": "John",
+    "b": "Peter",
+    "w": 19
+   },
+   {
+    "a": "Asia",
+    "b": "France",
+    "w": 19
+   },
+   {
+    "a": "Hist",
+    "b": "Peter",
+    "w": 18
+   },
+   {
+    "a": "Europe",
+    "b": "Timour",
+    "w": 17
+   },
+   {
+    "a": "Asia",
+    "b": "John",
+    "w": 17
+   },
+   {
+    "a": "Asia",
+    "b": "Jerusalem",
+    "w": 16
+   },
+   {
+    "a": "Constantinople",
+    "b": "Timour",
+    "w": 16
+   },
+   {
+    "a": "Jerusalem",
+    "b": "John",
+    "w": 15
+   },
+   {
+    "a": "Asia",
+    "b": "Hist",
+    "w": 14
+   },
+   {
+    "a": "Hist",
+    "b": "Mahomet",
+    "w": 13
+   },
+   {
+    "a": "Mahomet",
+    "b": "Timour",
+    "w": 12
+   },
+   {
+    "a": "Europe",
+    "b": "Peter",
+    "w": 12
+   },
+   {
+    "a": "Asia",
+    "b": "Mahomet",
+    "w": 12
+   },
+   {
+    "a": "Jerusalem",
+    "b": "Rome",
+    "w": 12
+   },
+   {
+    "a": "Asia",
+    "b": "Timour",
+    "w": 12
+   },
+   {
+    "a": "John",
+    "b": "Mahomet",
+    "w": 11
+   },
+   {
+    "a": "Jerusalem",
+    "b": "Peter",
+    "w": 10
+   },
+   {
+    "a": "Italy",
+    "b": "Jerusalem",
+    "w": 10
+   },
+   {
+    "a": "Asia",
+    "b": "Italy",
+    "w": 10
+   },
+   {
+    "a": "Jerusalem",
+    "b": "Mahomet",
+    "w": 10
+   },
+   {
+    "a": "Hist",
+    "b": "Timour",
+    "w": 10
+   },
+   {
+    "a": "Mahomet",
+    "b": "Rome",
+    "w": 9
+   },
+   {
+    "a": "Italy",
+    "b": "Mahomet",
+    "w": 9
+   },
+   {
+    "a": "John",
+    "b": "Timour",
+    "w": 8
+   },
+   {
+    "a": "Asia",
+    "b": "Rome",
+    "w": 8
+   },
+   {
+    "a": "France",
+    "b": "Mahomet",
+    "w": 8
+   },
+   {
+    "a": "Asia",
+    "b": "Peter",
+    "w": 5
+   },
+   {
+    "a": "Rome",
+    "b": "Timour",
+    "w": 5
+   },
+   {
+    "a": "Jerusalem",
+    "b": "Timour",
+    "w": 5
+   },
+   {
+    "a": "France",
+    "b": "Timour",
+    "w": 4
+   },
+   {
+    "a": "Mahomet",
+    "b": "Peter",
+    "w": 3
+   }
+  ],
+  "slices": 10,
+  "method": "The most-named proper nouns in HathiTrust's per-page word counts (can include places). Two are linked when named on the same page 3+ times. Columns are tenths of the book."
+ }
+}

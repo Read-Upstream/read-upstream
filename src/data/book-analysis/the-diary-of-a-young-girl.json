@@ -1,0 +1,901 @@
+{
+ "slug": "the-diary-of-a-young-girl",
+ "source": {
+  "name": "HathiTrust",
+  "id": "ucbk.ark:/28722/h2599z849",
+  "title": "The diary of a young girl /",
+  "url": "https://babel.hathitrust.org/cgi/pt?id=ucbk.ark:/28722/h2599z849",
+  "edition": "1952"
+ },
+ "method": "word-counts",
+ "auto": true,
+ "role": "page",
+ "label": null,
+ "words": 89772,
+ "sentences": 5158,
+ "pages": 276,
+ "hours_silent": 6.0,
+ "hours_aloud": 10.0,
+ "difficulty": {
+  "fk_grade": 7.1,
+  "words_per_sentence": 17.4,
+  "median_sentence": null,
+  "long_sentence_share": null,
+  "syllables_per_word": 1.35
+ },
+ "dialogue_share": null,
+ "generated": "2026-12-10",
+ "vocabulary": {
+  "unique_words": 7441,
+  "ttr_1000": 0.425,
+  "rare_share": 0.0257,
+  "distinctive": [
+   {
+    "w": "florins",
+    "n": 12
+   },
+   {
+    "w": "divan",
+    "n": 15
+   },
+   {
+    "w": "frightfully",
+    "n": 10
+   },
+   {
+    "w": "grownups",
+    "n": 13
+   },
+   {
+    "w": "frightful",
+    "n": 11
+   },
+   {
+    "w": "lavatory",
+    "n": 13
+   },
+   {
+    "w": "quarrels",
+    "n": 10
+   },
+   {
+    "w": "burglars",
+    "n": 14
+   },
+   {
+    "w": "downstairs",
+    "n": 65
+   },
+   {
+    "w": "upstairs",
+    "n": 87
+   },
+   {
+    "w": "attic",
+    "n": 48
+   },
+   {
+    "w": "cupboard",
+    "n": 28
+   },
+   {
+    "w": "confide",
+    "n": 8
+   },
+   {
+    "w": "quarrel",
+    "n": 17
+   },
+   {
+    "w": "porridge",
+    "n": 8
+   },
+   {
+    "w": "chatter",
+    "n": 14
+   },
+   {
+    "w": "ration",
+    "n": 8
+   },
+   {
+    "w": "longing",
+    "n": 17
+   },
+   {
+    "w": "diary",
+    "n": 61
+   },
+   {
+    "w": "afternoons",
+    "n": 9
+   },
+   {
+    "w": "strawberries",
+    "n": 16
+   },
+   {
+    "w": "awfully",
+    "n": 11
+   },
+   {
+    "w": "wretched",
+    "n": 9
+   },
+   {
+    "w": "potatoes",
+    "n": 38
+   }
+  ],
+  "words_to_know": [
+   {
+    "w": "divan",
+    "n": 15
+   },
+   {
+    "w": "burglars",
+    "n": 14
+   },
+   {
+    "w": "lavatory",
+    "n": 13
+   },
+   {
+    "w": "grownups",
+    "n": 13
+   },
+   {
+    "w": "florins",
+    "n": 12
+   },
+   {
+    "w": "frightful",
+    "n": 11
+   },
+   {
+    "w": "quarrels",
+    "n": 10
+   },
+   {
+    "w": "frightfully",
+    "n": 10
+   },
+   {
+    "w": "afternoons",
+    "n": 9
+   },
+   {
+    "w": "ration",
+    "n": 8
+   },
+   {
+    "w": "porridge",
+    "n": 8
+   },
+   {
+    "w": "confide",
+    "n": 8
+   },
+   {
+    "w": "tidied",
+    "n": 6
+   },
+   {
+    "w": "shorthand",
+    "n": 6
+   },
+   {
+    "w": "unpleasantness",
+    "n": 5
+   },
+   {
+    "w": "typewriters",
+    "n": 5
+   },
+   {
+    "w": "tranquillity",
+    "n": 5
+   },
+   {
+    "w": "tiresome",
+    "n": 5
+   },
+   {
+    "w": "sufferings",
+    "n": 5
+   },
+   {
+    "w": "shone",
+    "n": 5
+   },
+   {
+    "w": "satchel",
+    "n": 5
+   },
+   {
+    "w": "rations",
+    "n": 5
+   },
+   {
+    "w": "oclock",
+    "n": 5
+   },
+   {
+    "w": "mealtimes",
+    "n": 5
+   },
+   {
+    "w": "industrious",
+    "n": 5
+   },
+   {
+    "w": "hurried",
+    "n": 5
+   },
+   {
+    "w": "gassed",
+    "n": 5
+   },
+   {
+    "w": "clandestine",
+    "n": 5
+   },
+   {
+    "w": "cheerfulness",
+    "n": 5
+   },
+   {
+    "w": "umpteenth",
+    "n": 4
+   }
+  ]
+ },
+ "arc": {
+  "points": [
+   1.191,
+   1.133,
+   1.047,
+   0.967,
+   0.86,
+   0.692,
+   0.49,
+   0.298,
+   0.121,
+   -0.036,
+   -0.184,
+   -0.239,
+   -0.293,
+   -0.282,
+   -0.243,
+   -0.259,
+   -0.233,
+   -0.285,
+   -0.381,
+   -0.477,
+   -0.692,
+   -0.907,
+   -1.138,
+   -1.373,
+   -1.515,
+   -1.669,
+   -1.735,
+   -1.743,
+   -1.687,
+   -1.527,
+   -1.333,
+   -1.138,
+   -0.934,
+   -0.736,
+   -0.551,
+   -0.358,
+   -0.198,
+   -0.144,
+   -0.144,
+   -0.098,
+   -0.03,
+   0.04,
+   0.074,
+   0.163,
+   0.231,
+   0.314,
+   0.45,
+   0.616,
+   0.704,
+   0.733,
+   0.823,
+   0.969,
+   1.073,
+   1.124,
+   1.152,
+   1.24,
+   1.325,
+   1.447,
+   1.613,
+   1.649,
+   1.615,
+   1.541,
+   1.579,
+   1.555,
+   1.404,
+   1.192,
+   0.898,
+   0.638,
+   0.46,
+   0.346,
+   0.295,
+   0.112,
+   0.068,
+   0.185,
+   0.361,
+   0.581,
+   0.689,
+   0.746,
+   0.74,
+   0.654,
+   0.656,
+   0.609,
+   0.417,
+   0.19,
+   -0.024,
+   -0.143,
+   -0.206,
+   -0.27,
+   -0.33,
+   -0.441,
+   -0.637,
+   -0.804,
+   -0.969,
+   -1.174,
+   -1.47,
+   -1.845,
+   -2.03,
+   -2.211,
+   -2.407,
+   -2.553
+  ],
+  "chapter_marks": [],
+  "method": "VADER word sentiment on each page's word counts (no text), 100 equal slices, smoothed, z-scored"
+ },
+ "cast": {
+  "nodes": [
+   {
+    "id": "Anne",
+    "mentions": 323,
+    "first_chapter": 1,
+    "by_chapter": [
+     36,
+     31,
+     25,
+     28,
+     28,
+     27,
+     26,
+     28,
+     35,
+     59
+    ]
+   },
+   {
+    "id": "Peter",
+    "mentions": 286,
+    "first_chapter": 1,
+    "by_chapter": [
+     6,
+     27,
+     15,
+     14,
+     27,
+     60,
+     49,
+     51,
+     21,
+     16
+    ]
+   },
+   {
+    "id": "Van",
+    "mentions": 283,
+    "first_chapter": 1,
+    "by_chapter": [
+     24,
+     47,
+     43,
+     45,
+     21,
+     19,
+     14,
+     31,
+     30,
+     9
+    ]
+   },
+   {
+    "id": "Daan",
+    "mentions": 250,
+    "first_chapter": 1,
+    "by_chapter": [
+     16,
+     40,
+     39,
+     43,
+     17,
+     16,
+     13,
+     30,
+     28,
+     8
+    ]
+   },
+   {
+    "id": "Mummy",
+    "mentions": 201,
+    "first_chapter": 1,
+    "by_chapter": [
+     26,
+     38,
+     27,
+     18,
+     34,
+     15,
+     18,
+     11,
+     11,
+     3
+    ]
+   },
+   {
+    "id": "Kitty",
+    "mentions": 185,
+    "first_chapter": 1,
+    "by_chapter": [
+     16,
+     19,
+     23,
+     19,
+     17,
+     21,
+     20,
+     18,
+     28,
+     4
+    ]
+   },
+   {
+    "id": "Margot",
+    "mentions": 182,
+    "first_chapter": 1,
+    "by_chapter": [
+     22,
+     39,
+     22,
+     21,
+     21,
+     11,
+     17,
+     10,
+     11,
+     8
+    ]
+   },
+   {
+    "id": "Yours",
+    "mentions": 172,
+    "first_chapter": 1,
+    "by_chapter": [
+     12,
+     17,
+     22,
+     19,
+     20,
+     20,
+     16,
+     15,
+     26,
+     5
+    ]
+   },
+   {
+    "id": "Dussel",
+    "mentions": 110,
+    "first_chapter": 2,
+    "by_chapter": [
+     0,
+     15,
+     17,
+     44,
+     6,
+     6,
+     3,
+     10,
+     6,
+     3
+    ]
+   },
+   {
+    "id": "Miep",
+    "mentions": 75,
+    "first_chapter": 1,
+    "by_chapter": [
+     12,
+     17,
+     4,
+     6,
+     5,
+     2,
+     5,
+     5,
+     13,
+     6
+    ]
+   },
+   {
+    "id": "Elli",
+    "mentions": 64,
+    "first_chapter": 1,
+    "by_chapter": [
+     4,
+     6,
+     4,
+     13,
+     5,
+     6,
+     7,
+     6,
+     7,
+     6
+    ]
+   },
+   {
+    "id": "Koophuis",
+    "mentions": 63,
+    "first_chapter": 1,
+    "by_chapter": [
+     5,
+     9,
+     5,
+     10,
+     8,
+     5,
+     4,
+     4,
+     6,
+     7
+    ]
+   }
+  ],
+  "edges": [
+   {
+    "a": "Anne",
+    "b": "Yours",
+    "w": 158
+   },
+   {
+    "a": "Anne",
+    "b": "Kitty",
+    "w": 141
+   },
+   {
+    "a": "Kitty",
+    "b": "Yours",
+    "w": 137
+   },
+   {
+    "a": "Daan",
+    "b": "Van",
+    "w": 103
+   },
+   {
+    "a": "Anne",
+    "b": "Van",
+    "w": 86
+   },
+   {
+    "a": "Anne",
+    "b": "Mummy",
+    "w": 83
+   },
+   {
+    "a": "Anne",
+    "b": "Peter",
+    "w": 83
+   },
+   {
+    "a": "Anne",
+    "b": "Margot",
+    "w": 78
+   },
+   {
+    "a": "Kitty",
+    "b": "Mummy",
+    "w": 77
+   },
+   {
+    "a": "Anne",
+    "b": "Daan",
+    "w": 77
+   },
+   {
+    "a": "Kitty",
+    "b": "Van",
+    "w": 76
+   },
+   {
+    "a": "Van",
+    "b": "Yours",
+    "w": 75
+   },
+   {
+    "a": "Mummy",
+    "b": "Yours",
+    "w": 73
+   },
+   {
+    "a": "Kitty",
+    "b": "Peter",
+    "w": 71
+   },
+   {
+    "a": "Peter",
+    "b": "Yours",
+    "w": 70
+   },
+   {
+    "a": "Daan",
+    "b": "Kitty",
+    "w": 69
+   },
+   {
+    "a": "Kitty",
+    "b": "Margot",
+    "w": 67
+   },
+   {
+    "a": "Daan",
+    "b": "Yours",
+    "w": 67
+   },
+   {
+    "a": "Margot",
+    "b": "Mummy",
+    "w": 65
+   },
+   {
+    "a": "Margot",
+    "b": "Yours",
+    "w": 63
+   },
+   {
+    "a": "Mummy",
+    "b": "Van",
+    "w": 63
+   },
+   {
+    "a": "Peter",
+    "b": "Van",
+    "w": 60
+   },
+   {
+    "a": "Daan",
+    "b": "Mummy",
+    "w": 57
+   },
+   {
+    "a": "Daan",
+    "b": "Peter",
+    "w": 57
+   },
+   {
+    "a": "Margot",
+    "b": "Van",
+    "w": 55
+   },
+   {
+    "a": "Margot",
+    "b": "Peter",
+    "w": 52
+   },
+   {
+    "a": "Daan",
+    "b": "Margot",
+    "w": 50
+   },
+   {
+    "a": "Mummy",
+    "b": "Peter",
+    "w": 46
+   },
+   {
+    "a": "Anne",
+    "b": "Dussel",
+    "w": 43
+   },
+   {
+    "a": "Dussel",
+    "b": "Van",
+    "w": 43
+   },
+   {
+    "a": "Daan",
+    "b": "Dussel",
+    "w": 41
+   },
+   {
+    "a": "Dussel",
+    "b": "Yours",
+    "w": 39
+   },
+   {
+    "a": "Dussel",
+    "b": "Kitty",
+    "w": 38
+   },
+   {
+    "a": "Anne",
+    "b": "Elli",
+    "w": 33
+   },
+   {
+    "a": "Anne",
+    "b": "Koophuis",
+    "w": 32
+   },
+   {
+    "a": "Koophuis",
+    "b": "Van",
+    "w": 30
+   },
+   {
+    "a": "Elli",
+    "b": "Yours",
+    "w": 30
+   },
+   {
+    "a": "Koophuis",
+    "b": "Yours",
+    "w": 28
+   },
+   {
+    "a": "Elli",
+    "b": "Van",
+    "w": 28
+   },
+   {
+    "a": "Elli",
+    "b": "Kitty",
+    "w": 28
+   },
+   {
+    "a": "Kitty",
+    "b": "Koophuis",
+    "w": 27
+   },
+   {
+    "a": "Daan",
+    "b": "Koophuis",
+    "w": 26
+   },
+   {
+    "a": "Dussel",
+    "b": "Mummy",
+    "w": 26
+   },
+   {
+    "a": "Anne",
+    "b": "Miep",
+    "w": 25
+   },
+   {
+    "a": "Daan",
+    "b": "Elli",
+    "w": 25
+   },
+   {
+    "a": "Elli",
+    "b": "Miep",
+    "w": 25
+   },
+   {
+    "a": "Dussel",
+    "b": "Margot",
+    "w": 25
+   },
+   {
+    "a": "Miep",
+    "b": "Van",
+    "w": 24
+   },
+   {
+    "a": "Koophuis",
+    "b": "Miep",
+    "w": 24
+   },
+   {
+    "a": "Kitty",
+    "b": "Miep",
+    "w": 23
+   },
+   {
+    "a": "Dussel",
+    "b": "Peter",
+    "w": 23
+   },
+   {
+    "a": "Miep",
+    "b": "Yours",
+    "w": 21
+   },
+   {
+    "a": "Daan",
+    "b": "Miep",
+    "w": 21
+   },
+   {
+    "a": "Elli",
+    "b": "Koophuis",
+    "w": 20
+   },
+   {
+    "a": "Elli",
+    "b": "Mummy",
+    "w": 20
+   },
+   {
+    "a": "Elli",
+    "b": "Margot",
+    "w": 20
+   },
+   {
+    "a": "Elli",
+    "b": "Peter",
+    "w": 20
+   },
+   {
+    "a": "Koophuis",
+    "b": "Margot",
+    "w": 18
+   },
+   {
+    "a": "Miep",
+    "b": "Mummy",
+    "w": 18
+   },
+   {
+    "a": "Koophuis",
+    "b": "Mummy",
+    "w": 17
+   },
+   {
+    "a": "Margot",
+    "b": "Miep",
+    "w": 17
+   },
+   {
+    "a": "Koophuis",
+    "b": "Peter",
+    "w": 14
+   },
+   {
+    "a": "Dussel",
+    "b": "Miep",
+    "w": 14
+   },
+   {
+    "a": "Dussel",
+    "b": "Koophuis",
+    "w": 12
+   },
+   {
+    "a": "Dussel",
+    "b": "Elli",
+    "w": 12
+   },
+   {
+    "a": "Miep",
+    "b": "Peter",
+    "w": 10
+   }
+  ],
+  "slices": 10,
+  "method": "The most-named proper nouns in HathiTrust's per-page word counts (can include places). Two are linked when named on the same page 3+ times. Columns are tenths of the book."
+ }
+}

@@ -1,0 +1,846 @@
+{
+ "slug": "harry-potter-and-the-sorcerers-stone",
+ "source": {
+  "name": "HathiTrust",
+  "id": "ucbk.ark:/28722/h2qb9vm0x",
+  "title": "Harry Potter and the sorcerer's stone /",
+  "url": "https://babel.hathitrust.org/cgi/pt?id=ucbk.ark:/28722/h2qb9vm0x",
+  "edition": "1997"
+ },
+ "method": "word-counts",
+ "auto": true,
+ "role": "page",
+ "label": null,
+ "words": 80134,
+ "sentences": 6846,
+ "pages": 316,
+ "hours_silent": 5.3,
+ "hours_aloud": 8.9,
+ "difficulty": {
+  "fk_grade": 4.5,
+  "words_per_sentence": 11.7,
+  "median_sentence": null,
+  "long_sentence_share": null,
+  "syllables_per_word": 1.31
+ },
+ "dialogue_share": null,
+ "generated": "2026-12-10",
+ "vocabulary": {
+  "unique_words": 6545,
+  "ttr_1000": 0.431,
+  "rare_share": 0.0522,
+  "distinctive": [
+   {
+    "w": "chessmen",
+    "n": 8
+   },
+   {
+    "w": "broomstick",
+    "n": 27
+   },
+   {
+    "w": "anythin",
+    "n": 13
+   },
+   {
+    "w": "broomsticks",
+    "n": 9
+   },
+   {
+    "w": "trapdoor",
+    "n": 10
+   },
+   {
+    "w": "muttered",
+    "n": 21
+   },
+   {
+    "w": "brooms",
+    "n": 13
+   },
+   {
+    "w": "youd",
+    "n": 16
+   },
+   {
+    "w": "couldn",
+    "n": 13
+   },
+   {
+    "w": "snarled",
+    "n": 8
+   },
+   {
+    "w": "gasped",
+    "n": 20
+   },
+   {
+    "w": "wand",
+    "n": 63
+   },
+   {
+    "w": "wands",
+    "n": 12
+   },
+   {
+    "w": "turban",
+    "n": 14
+   },
+   {
+    "w": "invisibility",
+    "n": 14
+   },
+   {
+    "w": "cloak",
+    "n": 58
+   },
+   {
+    "w": "centaur",
+    "n": 8
+   },
+   {
+    "w": "broom",
+    "n": 34
+   },
+   {
+    "w": "whispered",
+    "n": 35
+   },
+   {
+    "w": "leapt",
+    "n": 14
+   },
+   {
+    "w": "jerked",
+    "n": 10
+   },
+   {
+    "w": "robes",
+    "n": 26
+   },
+   {
+    "w": "passageway",
+    "n": 8
+   },
+   {
+    "w": "hurried",
+    "n": 14
+   }
+  ],
+  "words_to_know": [
+   {
+    "w": "broomstick",
+    "n": 27
+   },
+   {
+    "w": "muttered",
+    "n": 21
+   },
+   {
+    "w": "gasped",
+    "n": 20
+   },
+   {
+    "w": "turban",
+    "n": 14
+   },
+   {
+    "w": "leapt",
+    "n": 14
+   },
+   {
+    "w": "invisibility",
+    "n": 14
+   },
+   {
+    "w": "hurried",
+    "n": 14
+   },
+   {
+    "w": "couldn",
+    "n": 13
+   },
+   {
+    "w": "brooms",
+    "n": 13
+   },
+   {
+    "w": "anythin",
+    "n": 13
+   },
+   {
+    "w": "wands",
+    "n": 12
+   },
+   {
+    "w": "nervously",
+    "n": 11
+   },
+   {
+    "w": "furiously",
+    "n": 11
+   },
+   {
+    "w": "crept",
+    "n": 11
+   },
+   {
+    "w": "clapped",
+    "n": 11
+   },
+   {
+    "w": "trapdoor",
+    "n": 10
+   },
+   {
+    "w": "prefect",
+    "n": 10
+   },
+   {
+    "w": "jerked",
+    "n": 10
+   },
+   {
+    "w": "dormitory",
+    "n": 10
+   },
+   {
+    "w": "parchment",
+    "n": 9
+   },
+   {
+    "w": "broomsticks",
+    "n": 9
+   },
+   {
+    "w": "trembling",
+    "n": 8
+   },
+   {
+    "w": "snarled",
+    "n": 8
+   },
+   {
+    "w": "sighed",
+    "n": 8
+   },
+   {
+    "w": "passageway",
+    "n": 8
+   },
+   {
+    "w": "nostrils",
+    "n": 8
+   },
+   {
+    "w": "centaur",
+    "n": 8
+   },
+   {
+    "w": "theyd",
+    "n": 7
+   },
+   {
+    "w": "swooped",
+    "n": 7
+   },
+   {
+    "w": "strode",
+    "n": 7
+   }
+  ]
+ },
+ "arc": {
+  "points": [
+   0.872,
+   0.762,
+   0.622,
+   0.481,
+   0.311,
+   0.079,
+   -0.187,
+   -0.518,
+   -0.799,
+   -1.051,
+   -1.28,
+   -1.458,
+   -1.591,
+   -1.636,
+   -1.558,
+   -1.462,
+   -1.327,
+   -1.186,
+   -1.031,
+   -0.765,
+   -0.427,
+   -0.119,
+   0.169,
+   0.349,
+   0.57,
+   0.823,
+   1.09,
+   1.359,
+   1.506,
+   1.573,
+   1.737,
+   1.904,
+   2.059,
+   2.13,
+   2.101,
+   2.045,
+   1.97,
+   1.872,
+   1.731,
+   1.433,
+   1.09,
+   0.808,
+   0.588,
+   0.412,
+   0.213,
+   0.012,
+   -0.074,
+   -0.09,
+   -0.051,
+   0.022,
+   0.011,
+   0.018,
+   0.072,
+   0.132,
+   0.126,
+   0.057,
+   0.015,
+   0.052,
+   0.085,
+   0.145,
+   0.127,
+   0.123,
+   0.149,
+   0.274,
+   0.398,
+   0.446,
+   0.424,
+   0.432,
+   0.468,
+   0.554,
+   0.506,
+   0.438,
+   0.293,
+   0.061,
+   -0.168,
+   -0.415,
+   -0.731,
+   -1.068,
+   -1.373,
+   -1.539,
+   -1.703,
+   -1.804,
+   -1.722,
+   -1.636,
+   -1.48,
+   -1.296,
+   -1.115,
+   -1.023,
+   -0.967,
+   -0.871,
+   -0.71,
+   -0.65,
+   -0.549,
+   -0.497,
+   -0.376,
+   -0.211,
+   -0.088,
+   0.057,
+   0.199,
+   0.246
+  ],
+  "chapter_marks": [],
+  "method": "VADER word sentiment on each page's word counts (no text), 100 equal slices, smoothed, z-scored"
+ },
+ "cast": {
+  "nodes": [
+   {
+    "id": "Harry",
+    "mentions": 1321,
+    "first_chapter": 1,
+    "by_chapter": [
+     89,
+     122,
+     170,
+     132,
+     112,
+     149,
+     140,
+     130,
+     136,
+     141
+    ]
+   },
+   {
+    "id": "Ron",
+    "mentions": 429,
+    "first_chapter": 4,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     81,
+     41,
+     76,
+     64,
+     78,
+     41,
+     48
+    ]
+   },
+   {
+    "id": "Hagrid",
+    "mentions": 368,
+    "first_chapter": 1,
+    "by_chapter": [
+     14,
+     35,
+     108,
+     14,
+     31,
+     2,
+     38,
+     52,
+     62,
+     12
+    ]
+   },
+   {
+    "id": "Hermione",
+    "mentions": 271,
+    "first_chapter": 4,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     12,
+     15,
+     53,
+     22,
+     71,
+     57,
+     41
+    ]
+   },
+   {
+    "id": "Snape",
+    "mentions": 170,
+    "first_chapter": 5,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     0,
+     27,
+     23,
+     28,
+     47,
+     23,
+     22
+    ]
+   },
+   {
+    "id": "Dumbledore",
+    "mentions": 155,
+    "first_chapter": 1,
+    "by_chapter": [
+     37,
+     6,
+     7,
+     11,
+     11,
+     4,
+     13,
+     14,
+     18,
+     34
+    ]
+   },
+   {
+    "id": "Dudley",
+    "mentions": 139,
+    "first_chapter": 1,
+    "by_chapter": [
+     58,
+     64,
+     11,
+     2,
+     2,
+     0,
+     0,
+     0,
+     0,
+     2
+    ]
+   },
+   {
+    "id": "Malfoy",
+    "mentions": 127,
+    "first_chapter": 4,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     10,
+     38,
+     18,
+     11,
+     32,
+     15,
+     3
+    ]
+   },
+   {
+    "id": "Neville",
+    "mentions": 117,
+    "first_chapter": 4,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     11,
+     21,
+     20,
+     2,
+     27,
+     32,
+     4
+    ]
+   },
+   {
+    "id": "Vernon",
+    "mentions": 116,
+    "first_chapter": 1,
+    "by_chapter": [
+     18,
+     78,
+     16,
+     0,
+     0,
+     0,
+     1,
+     0,
+     0,
+     3
+    ]
+   },
+   {
+    "id": "Quirrell",
+    "mentions": 112,
+    "first_chapter": 3,
+    "by_chapter": [
+     0,
+     0,
+     9,
+     1,
+     11,
+     4,
+     2,
+     20,
+     0,
+     65
+    ]
+   },
+   {
+    "id": "Potter",
+    "mentions": 102,
+    "first_chapter": 1,
+    "by_chapter": [
+     13,
+     12,
+     14,
+     12,
+     15,
+     7,
+     0,
+     10,
+     10,
+     9
+    ]
+   }
+  ],
+  "edges": [
+   {
+    "a": "Harry",
+    "b": "Ron",
+    "w": 145
+   },
+   {
+    "a": "Harry",
+    "b": "Hermione",
+    "w": 116
+   },
+   {
+    "a": "Hermione",
+    "b": "Ron",
+    "w": 101
+   },
+   {
+    "a": "Hagrid",
+    "b": "Harry",
+    "w": 99
+   },
+   {
+    "a": "Harry",
+    "b": "Snape",
+    "w": 66
+   },
+   {
+    "a": "Dumbledore",
+    "b": "Harry",
+    "w": 65
+   },
+   {
+    "a": "Harry",
+    "b": "Potter",
+    "w": 62
+   },
+   {
+    "a": "Ron",
+    "b": "Snape",
+    "w": 51
+   },
+   {
+    "a": "Harry",
+    "b": "Neville",
+    "w": 50
+   },
+   {
+    "a": "Harry",
+    "b": "Malfoy",
+    "w": 49
+   },
+   {
+    "a": "Dudley",
+    "b": "Harry",
+    "w": 43
+   },
+   {
+    "a": "Hagrid",
+    "b": "Ron",
+    "w": 43
+   },
+   {
+    "a": "Hermione",
+    "b": "Snape",
+    "w": 43
+   },
+   {
+    "a": "Hermione",
+    "b": "Neville",
+    "w": 41
+   },
+   {
+    "a": "Harry",
+    "b": "Vernon",
+    "w": 40
+   },
+   {
+    "a": "Neville",
+    "b": "Ron",
+    "w": 40
+   },
+   {
+    "a": "Malfoy",
+    "b": "Ron",
+    "w": 38
+   },
+   {
+    "a": "Hagrid",
+    "b": "Hermione",
+    "w": 36
+   },
+   {
+    "a": "Harry",
+    "b": "Quirrell",
+    "w": 33
+   },
+   {
+    "a": "Dumbledore",
+    "b": "Ron",
+    "w": 33
+   },
+   {
+    "a": "Hermione",
+    "b": "Malfoy",
+    "w": 33
+   },
+   {
+    "a": "Dudley",
+    "b": "Vernon",
+    "w": 30
+   },
+   {
+    "a": "Dumbledore",
+    "b": "Hermione",
+    "w": 28
+   },
+   {
+    "a": "Dumbledore",
+    "b": "Hagrid",
+    "w": 26
+   },
+   {
+    "a": "Potter",
+    "b": "Ron",
+    "w": 25
+   },
+   {
+    "a": "Malfoy",
+    "b": "Neville",
+    "w": 22
+   },
+   {
+    "a": "Dumbledore",
+    "b": "Snape",
+    "w": 22
+   },
+   {
+    "a": "Hagrid",
+    "b": "Snape",
+    "w": 21
+   },
+   {
+    "a": "Hermione",
+    "b": "Potter",
+    "w": 20
+   },
+   {
+    "a": "Hagrid",
+    "b": "Potter",
+    "w": 18
+   },
+   {
+    "a": "Hagrid",
+    "b": "Malfoy",
+    "w": 17
+   },
+   {
+    "a": "Quirrell",
+    "b": "Snape",
+    "w": 17
+   },
+   {
+    "a": "Neville",
+    "b": "Snape",
+    "w": 16
+   },
+   {
+    "a": "Malfoy",
+    "b": "Potter",
+    "w": 15
+   },
+   {
+    "a": "Dumbledore",
+    "b": "Quirrell",
+    "w": 15
+   },
+   {
+    "a": "Quirrell",
+    "b": "Ron",
+    "w": 14
+   },
+   {
+    "a": "Potter",
+    "b": "Snape",
+    "w": 14
+   },
+   {
+    "a": "Dumbledore",
+    "b": "Potter",
+    "w": 13
+   },
+   {
+    "a": "Hagrid",
+    "b": "Vernon",
+    "w": 13
+   },
+   {
+    "a": "Malfoy",
+    "b": "Snape",
+    "w": 13
+   },
+   {
+    "a": "Hermione",
+    "b": "Quirrell",
+    "w": 13
+   },
+   {
+    "a": "Hagrid",
+    "b": "Quirrell",
+    "w": 10
+   },
+   {
+    "a": "Neville",
+    "b": "Potter",
+    "w": 10
+   },
+   {
+    "a": "Hagrid",
+    "b": "Neville",
+    "w": 10
+   },
+   {
+    "a": "Dudley",
+    "b": "Potter",
+    "w": 8
+   },
+   {
+    "a": "Dudley",
+    "b": "Hagrid",
+    "w": 8
+   },
+   {
+    "a": "Dumbledore",
+    "b": "Neville",
+    "w": 8
+   },
+   {
+    "a": "Dumbledore",
+    "b": "Malfoy",
+    "w": 8
+   },
+   {
+    "a": "Potter",
+    "b": "Vernon",
+    "w": 6
+   },
+   {
+    "a": "Potter",
+    "b": "Quirrell",
+    "w": 6
+   },
+   {
+    "a": "Dumbledore",
+    "b": "Vernon",
+    "w": 5
+   },
+   {
+    "a": "Malfoy",
+    "b": "Quirrell",
+    "w": 5
+   },
+   {
+    "a": "Neville",
+    "b": "Quirrell",
+    "w": 5
+   },
+   {
+    "a": "Dudley",
+    "b": "Ron",
+    "w": 4
+   },
+   {
+    "a": "Ron",
+    "b": "Vernon",
+    "w": 3
+   }
+  ],
+  "slices": 10,
+  "method": "The most-named proper nouns in HathiTrust's per-page word counts (can include places). Two are linked when named on the same page 3+ times. Columns are tenths of the book."
+ }
+}

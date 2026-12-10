@@ -1,0 +1,2008 @@
+{
+ "slug": "leviathan",
+ "source": {
+  "name": "Project Gutenberg",
+  "id": 3207,
+  "title": "Leviathan",
+  "url": "https://www.gutenberg.org/ebooks/3207"
+ },
+ "method": "full-text",
+ "auto": true,
+ "role": "page",
+ "label": null,
+ "words": 210659,
+ "sentences": 4992,
+ "hours_silent": 14.0,
+ "hours_aloud": 23.4,
+ "difficulty": {
+  "fk_grade": 17.9,
+  "words_per_sentence": 42.2,
+  "median_sentence": 36.0,
+  "long_sentence_share": 0.442,
+  "syllables_per_word": 1.45
+ },
+ "sentence_hist": [
+  0.024,
+  0.0495,
+  0.0701,
+  0.0809,
+  0.0944,
+  0.0871,
+  0.1689,
+  0.1228,
+  0.3023
+ ],
+ "dialogue_share": 0.093,
+ "generated": "2026-12-10",
+ "vocabulary": {
+  "unique_words": 9461,
+  "ttr_1000": 0.346,
+  "rare_share": 0.0489,
+  "distinctive": [
+   {
+    "w": "naturall",
+    "n": 228
+   },
+   {
+    "w": "onely",
+    "n": 410
+   },
+   {
+    "w": "evill",
+    "n": 125
+   },
+   {
+    "w": "wealths",
+    "n": 79
+   },
+   {
+    "w": "lawfull",
+    "n": 77
+   },
+   {
+    "w": "equall",
+    "n": 54
+   },
+   {
+    "w": "lesse",
+    "n": 87
+   },
+   {
+    "w": "feare",
+    "n": 80
+   },
+   {
+    "w": "businesse",
+    "n": 40
+   },
+   {
+    "w": "severall",
+    "n": 51
+   },
+   {
+    "w": "originall",
+    "n": 31
+   },
+   {
+    "w": "commandeth",
+    "n": 30
+   },
+   {
+    "w": "speciall",
+    "n": 32
+   },
+   {
+    "w": "selfe",
+    "n": 89
+   },
+   {
+    "w": "belongeth",
+    "n": 33
+   },
+   {
+    "w": "generall",
+    "n": 80
+   },
+   {
+    "w": "signes",
+    "n": 71
+   },
+   {
+    "w": "ariseth",
+    "n": 21
+   },
+   {
+    "w": "voyd",
+    "n": 19
+   },
+   {
+    "w": "appeareth",
+    "n": 23
+   },
+   {
+    "w": "followeth",
+    "n": 38
+   },
+   {
+    "w": "seemeth",
+    "n": 31
+   },
+   {
+    "w": "proceedeth",
+    "n": 25
+   },
+   {
+    "w": "againe",
+    "n": 20
+   }
+  ],
+  "words_to_know": [
+   {
+    "w": "saith",
+    "n": 146
+   },
+   {
+    "w": "whereof",
+    "n": 119
+   },
+   {
+    "w": "spake",
+    "n": 58
+   },
+   {
+    "w": "maketh",
+    "n": 53
+   },
+   {
+    "w": "passe",
+    "n": 47
+   },
+   {
+    "w": "signe",
+    "n": 44
+   },
+   {
+    "w": "thence",
+    "n": 41
+   },
+   {
+    "w": "signification",
+    "n": 41
+   },
+   {
+    "w": "whence",
+    "n": 36
+   },
+   {
+    "w": "speaketh",
+    "n": 36
+   },
+   {
+    "w": "whosoever",
+    "n": 33
+   },
+   {
+    "w": "giveth",
+    "n": 32
+   },
+   {
+    "w": "lawfully",
+    "n": 31
+   },
+   {
+    "w": "subjection",
+    "n": 27
+   },
+   {
+    "w": "faithfull",
+    "n": 27
+   },
+   {
+    "w": "consequent",
+    "n": 26
+   },
+   {
+    "w": "signified",
+    "n": 25
+   },
+   {
+    "w": "forme",
+    "n": 25
+   },
+   {
+    "w": "reall",
+    "n": 24
+   },
+   {
+    "w": "comming",
+    "n": 24
+   },
+   {
+    "w": "signifies",
+    "n": 23
+   },
+   {
+    "w": "supernaturally",
+    "n": 21
+   },
+   {
+    "w": "oblige",
+    "n": 20
+   },
+   {
+    "w": "worshipped",
+    "n": 19
+   },
+   {
+    "w": "taketh",
+    "n": 19
+   },
+   {
+    "w": "supposing",
+    "n": 19
+   },
+   {
+    "w": "pretence",
+    "n": 19
+   },
+   {
+    "w": "eternally",
+    "n": 19
+   },
+   {
+    "w": "esteemed",
+    "n": 19
+   },
+   {
+    "w": "insomuch",
+    "n": 18
+   }
+  ]
+ },
+ "chapters": [
+  {
+   "n": 1,
+   "label": "CHAPTER I.",
+   "title": "OF SENSE",
+   "words": 690,
+   "aloud_min": 5,
+   "silent_min": 3
+  },
+  {
+   "n": 2,
+   "label": "CHAPTER II.",
+   "title": "OF IMAGINATION",
+   "words": 2229,
+   "aloud_min": 15,
+   "silent_min": 9
+  },
+  {
+   "n": 3,
+   "label": "CHAPTER III.",
+   "title": "OF THE CONSEQUENCE OR TRAYNE OF IMAGINATIONS",
+   "words": 1874,
+   "aloud_min": 12,
+   "silent_min": 7
+  },
+  {
+   "n": 4,
+   "label": "CHAPTER IV.",
+   "title": "OF SPEECH",
+   "words": 3263,
+   "aloud_min": 22,
+   "silent_min": 13
+  },
+  {
+   "n": 5,
+   "label": "CHAPTER V.",
+   "title": null,
+   "words": 2604,
+   "aloud_min": 17,
+   "silent_min": 10
+  },
+  {
+   "n": 6,
+   "label": "CHAPTER VI.",
+   "title": "OF THE INTERIOUR BEGINNINGS OF VOLUNTARY MOTIONS",
+   "words": 3677,
+   "aloud_min": 25,
+   "silent_min": 15
+  },
+  {
+   "n": 7,
+   "label": "CHAPTER VII.",
+   "title": "OF THE ENDS OR RESOLUTIONS OF DISCOURSE",
+   "words": 1241,
+   "aloud_min": 8,
+   "silent_min": 5
+  },
+  {
+   "n": 8,
+   "label": "CHAPTER VIII.",
+   "title": "OF THE VERTUES COMMONLY CALLED INTELLECTUAL; AND THEIR",
+   "words": 4235,
+   "aloud_min": 28,
+   "silent_min": 17
+  },
+  {
+   "n": 9,
+   "label": "CHAPTER IX.",
+   "title": "OF THE SEVERALL SUBJECTS OF KNOWLEDGE",
+   "words": 609,
+   "aloud_min": 4,
+   "silent_min": 2
+  },
+  {
+   "n": 10,
+   "label": "CHAPTER X.",
+   "title": "OF POWER, WORTH, DIGNITY, HONOUR AND WORTHINESS",
+   "words": 3068,
+   "aloud_min": 20,
+   "silent_min": 12
+  },
+  {
+   "n": 11,
+   "label": "CHAPTER XI.",
+   "title": "OF THE DIFFERENCE OF MANNERS",
+   "words": 2722,
+   "aloud_min": 18,
+   "silent_min": 11
+  },
+  {
+   "n": 12,
+   "label": "CHAPTER XII.",
+   "title": "OF RELIGION",
+   "words": 4657,
+   "aloud_min": 31,
+   "silent_min": 19
+  },
+  {
+   "n": 13,
+   "label": "CHAPTER XIII.",
+   "title": null,
+   "words": 1836,
+   "aloud_min": 12,
+   "silent_min": 7
+  },
+  {
+   "n": 14,
+   "label": "CHAPTER XIV.",
+   "title": "OF THE FIRST AND SECOND NATURALL LAWES, AND OF CONTRACTS",
+   "words": 4370,
+   "aloud_min": 29,
+   "silent_min": 17
+  },
+  {
+   "n": 15,
+   "label": "CHAPTER XV.",
+   "title": "OF OTHER LAWES OF NATURE",
+   "words": 5188,
+   "aloud_min": 35,
+   "silent_min": 21
+  },
+  {
+   "n": 16,
+   "label": "CHAPTER XVI.",
+   "title": "OF PERSONS, AUTHORS, AND THINGS PERSONATED",
+   "words": 1649,
+   "aloud_min": 11,
+   "silent_min": 7
+  },
+  {
+   "n": 17,
+   "label": "CHAPTER XVII.",
+   "title": "OF THE CAUSES, GENERATION, AND DEFINITION OF A",
+   "words": 1798,
+   "aloud_min": 12,
+   "silent_min": 7
+  },
+  {
+   "n": 18,
+   "label": "CHAPTER XVIII.",
+   "title": "OF THE RIGHTS OF SOVERAIGNES BY INSTITUTION",
+   "words": 3585,
+   "aloud_min": 24,
+   "silent_min": 14
+  },
+  {
+   "n": 19,
+   "label": "CHAPTER XIX.",
+   "title": null,
+   "words": 3986,
+   "aloud_min": 27,
+   "silent_min": 16
+  },
+  {
+   "n": 20,
+   "label": "CHAPTER XX.",
+   "title": "OF DOMINION PATERNALL AND DESPOTICALL",
+   "words": 3312,
+   "aloud_min": 22,
+   "silent_min": 13
+  },
+  {
+   "n": 21,
+   "label": "CHAPTER XXI.",
+   "title": "OF THE LIBERTY OF SUBJECTS",
+   "words": 4241,
+   "aloud_min": 28,
+   "silent_min": 17
+  },
+  {
+   "n": 22,
+   "label": "CHAPTER XXII.",
+   "title": "OF SYSTEMES SUBJECT, POLITICALL, AND PRIVATE",
+   "words": 4766,
+   "aloud_min": 32,
+   "silent_min": 19
+  },
+  {
+   "n": 23,
+   "label": "CHAPTER XXIII.",
+   "title": "OF THE PUBLIQUE MINISTERS OF SOVERAIGN POWER",
+   "words": 1753,
+   "aloud_min": 12,
+   "silent_min": 7
+  },
+  {
+   "n": 24,
+   "label": "CHAPTER XXIV.",
+   "title": "OF THE NUTRITION, AND PROCREATION OF A COMMON-WEALTH",
+   "words": 2433,
+   "aloud_min": 16,
+   "silent_min": 10
+  },
+  {
+   "n": 25,
+   "label": "CHAPTER XXV.",
+   "title": "OF COUNSELL",
+   "words": 2922,
+   "aloud_min": 19,
+   "silent_min": 12
+  },
+  {
+   "n": 26,
+   "label": "CHAPTER XXVI.",
+   "title": "OF CIVILL LAWES",
+   "words": 8097,
+   "aloud_min": 54,
+   "silent_min": 32
+  },
+  {
+   "n": 27,
+   "label": "CHAPTER XXVII.",
+   "title": "OF CRIMES, EXCUSES, AND EXTENUATIONS",
+   "words": 5790,
+   "aloud_min": 39,
+   "silent_min": 23
+  },
+  {
+   "n": 28,
+   "label": "CHAPTER XXVIII.",
+   "title": "OF PUNISHMENTS, AND REWARDS",
+   "words": 3238,
+   "aloud_min": 22,
+   "silent_min": 13
+  },
+  {
+   "n": 29,
+   "label": "CHAPTER XXIX.",
+   "title": null,
+   "words": 4156,
+   "aloud_min": 28,
+   "silent_min": 17
+  },
+  {
+   "n": 30,
+   "label": "CHAPTER XXX.",
+   "title": "OF THE OFFICE OF THE SOVERAIGN REPRESENTATIVE",
+   "words": 6203,
+   "aloud_min": 41,
+   "silent_min": 25
+  },
+  {
+   "n": 31,
+   "label": "CHAPTER XXXI.",
+   "title": "OF THE KINGDOME OF GOD BY NATURE",
+   "words": 4319,
+   "aloud_min": 29,
+   "silent_min": 17
+  },
+  {
+   "n": 32,
+   "label": "CHAPTER XXXII.",
+   "title": "OF THE PRINCIPLES OF CHRISTIAN POLITIQUES",
+   "words": 1989,
+   "aloud_min": 13,
+   "silent_min": 8
+  },
+  {
+   "n": 33,
+   "label": "CHAPTER XXXIII.",
+   "title": "OF THE NUMBER, ANTIQUITY, SCOPE, AUTHORITY, AND",
+   "words": 4224,
+   "aloud_min": 28,
+   "silent_min": 17
+  },
+  {
+   "n": 34,
+   "label": "CHAPTER XXXIV.",
+   "title": "OF THE SIGNIFICATION OF SPIRIT, ANGEL, AND INSPIRATION IN",
+   "words": 4728,
+   "aloud_min": 32,
+   "silent_min": 19
+  },
+  {
+   "n": 35,
+   "label": "CHAPTER XXXV.",
+   "title": "OF THE SIGNIFICATION IN SCRIPTURE OF KINGDOME OF GOD, OF",
+   "words": 3032,
+   "aloud_min": 20,
+   "silent_min": 12
+  },
+  {
+   "n": 36,
+   "label": "CHAPTER XXXVI.",
+   "title": "OF THE WORD OF GOD, AND OF PROPHETS",
+   "words": 6177,
+   "aloud_min": 41,
+   "silent_min": 25
+  },
+  {
+   "n": 37,
+   "label": "CHAPTER XXXVII.",
+   "title": "OF MIRACLES, AND THEIR USE",
+   "words": 3005,
+   "aloud_min": 20,
+   "silent_min": 12
+  },
+  {
+   "n": 38,
+   "label": "CHAPTER XXXVIII.",
+   "title": null,
+   "words": 6190,
+   "aloud_min": 41,
+   "silent_min": 25
+  },
+  {
+   "n": 39,
+   "label": "CHAPTER XXXIX.",
+   "title": "OF THE SIGNIFICATION IN SCRIPTURE OF THE WORD CHURCH",
+   "words": 977,
+   "aloud_min": 7,
+   "silent_min": 4
+  },
+  {
+   "n": 40,
+   "label": "CHAPTER XL",
+   "title": null,
+   "words": 4281,
+   "aloud_min": 29,
+   "silent_min": 17
+  },
+  {
+   "n": 41,
+   "label": "CHAPTER XLI.",
+   "title": "OF THE OFFICE OF OUR BLESSED SAVIOUR",
+   "words": 3090,
+   "aloud_min": 21,
+   "silent_min": 12
+  },
+  {
+   "n": 42,
+   "label": "CHAPTER XLII.",
+   "title": "OF POWER ECCLESIASTICALL",
+   "words": 29336,
+   "aloud_min": 196,
+   "silent_min": 117
+  },
+  {
+   "n": 43,
+   "label": "CHAPTER XLIII.",
+   "title": "OF WHAT IS NECESSARY FOR A MANS RECEPTION INTO THE",
+   "words": 5947,
+   "aloud_min": 40,
+   "silent_min": 24
+  },
+  {
+   "n": 44,
+   "label": "CHAPTER XLIV.",
+   "title": "OF SPIRITUALL DARKNESSE FROM MISINTERPRETATION OF",
+   "words": 10278,
+   "aloud_min": 69,
+   "silent_min": 41
+  },
+  {
+   "n": 45,
+   "label": "CHAPTER XLV.",
+   "title": "OF DAEMONOLOGY, AND OTHER RELIQUES OF THE RELIGION OF THE",
+   "words": 8157,
+   "aloud_min": 54,
+   "silent_min": 33
+  },
+  {
+   "n": 46,
+   "label": "CHAPTER XLVI.",
+   "title": "OF DARKNESSE FROM VAIN PHILOSOPHY, AND FABULOUS TRADITIONS",
+   "words": 7263,
+   "aloud_min": 48,
+   "silent_min": 29
+  },
+  {
+   "n": 47,
+   "label": "CHAPTER XLVII.",
+   "title": "OF THE BENEFIT THAT PROCEEDETH FROM SUCH DARKNESSE, AND",
+   "words": 7474,
+   "aloud_min": 50,
+   "silent_min": 30
+  }
+ ],
+ "first_line": "Concerning the Thoughts of man, I will consider them first Singly, and afterwards in Trayne, or dependance upon one another.",
+ "arc": {
+  "points": [
+   -0.477,
+   -0.376,
+   -0.249,
+   -0.103,
+   0.076,
+   0.386,
+   0.65,
+   0.88,
+   1.047,
+   1.176,
+   1.286,
+   1.312,
+   1.26,
+   1.123,
+   0.972,
+   0.828,
+   0.699,
+   0.56,
+   0.474,
+   0.406,
+   0.357,
+   0.322,
+   0.281,
+   0.19,
+   0.082,
+   0.001,
+   -0.042,
+   -0.109,
+   -0.238,
+   -0.314,
+   -0.401,
+   -0.537,
+   -0.683,
+   -0.909,
+   -1.193,
+   -1.505,
+   -1.797,
+   -2.023,
+   -2.278,
+   -2.407,
+   -2.319,
+   -2.083,
+   -1.661,
+   -1.197,
+   -0.675,
+   -0.129,
+   0.413,
+   0.979,
+   1.43,
+   1.719,
+   1.898,
+   2.002,
+   2.117,
+   2.144,
+   2.028,
+   1.861,
+   1.666,
+   1.475,
+   1.267,
+   1.055,
+   0.801,
+   0.48,
+   0.189,
+   0.082,
+   -0.006,
+   -0.123,
+   -0.233,
+   -0.31,
+   -0.375,
+   -0.428,
+   -0.407,
+   -0.335,
+   -0.366,
+   -0.393,
+   -0.358,
+   -0.308,
+   -0.275,
+   -0.279,
+   -0.262,
+   -0.322,
+   -0.483,
+   -0.639,
+   -0.731,
+   -0.845,
+   -0.936,
+   -0.989,
+   -0.983,
+   -1.009,
+   -0.927,
+   -0.714,
+   -0.459,
+   -0.297,
+   -0.161,
+   -0.11,
+   -0.079,
+   -0.058,
+   0.022,
+   0.05,
+   -0.009,
+   -0.135
+  ],
+  "chapter_marks": [
+   0.0,
+   0.33,
+   1.39,
+   2.28,
+   3.82,
+   5.06,
+   6.81,
+   7.39,
+   9.41,
+   9.69,
+   11.15,
+   12.44,
+   14.65,
+   15.53,
+   17.6,
+   20.06,
+   20.85,
+   21.7,
+   23.4,
+   25.29,
+   26.86,
+   28.88,
+   31.14,
+   31.97,
+   33.13,
+   34.51,
+   38.36,
+   41.11,
+   42.64,
+   44.62,
+   47.56,
+   49.61,
+   50.56,
+   52.56,
+   54.81,
+   56.24,
+   59.18,
+   60.6,
+   63.54,
+   64.01,
+   66.04,
+   67.5,
+   81.43,
+   84.25,
+   89.13,
+   93.0,
+   96.45
+  ],
+  "method": "VADER sentence sentiment, 100 equal slices, smoothed, z-scored"
+ },
+ "cast": {
+  "nodes": [
+   {
+    "id": "Soveraign",
+    "mentions": 492,
+    "first_chapter": 9,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     1,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     25,
+     19,
+     14,
+     30,
+     30,
+     21,
+     21,
+     2,
+     49,
+     21,
+     10,
+     22,
+     54,
+     9,
+     1,
+     5,
+     0,
+     4,
+     10,
+     2,
+     4,
+     4,
+     14,
+     1,
+     81,
+     14,
+     2,
+     8,
+     4,
+     10
+    ]
+   },
+   {
+    "id": "Kingdome",
+    "mentions": 271,
+    "first_chapter": 12,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     9,
+     0,
+     0,
+     3,
+     1,
+     0,
+     0,
+     1,
+     1,
+     0,
+     0,
+     1,
+     0,
+     0,
+     0,
+     0,
+     0,
+     6,
+     3,
+     9,
+     0,
+     4,
+     0,
+     42,
+     5,
+     0,
+     20,
+     0,
+     11,
+     28,
+     53,
+     13,
+     37,
+     4,
+     2,
+     18
+    ]
+   },
+   {
+    "id": "Moses",
+    "mentions": 241,
+    "first_chapter": 8,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     2,
+     0,
+     0,
+     0,
+     3,
+     0,
+     0,
+     0,
+     2,
+     0,
+     0,
+     0,
+     3,
+     0,
+     0,
+     0,
+     0,
+     0,
+     3,
+     0,
+     0,
+     0,
+     1,
+     0,
+     2,
+     16,
+     8,
+     7,
+     33,
+     13,
+     6,
+     0,
+     45,
+     20,
+     46,
+     4,
+     7,
+     10,
+     1,
+     9
+    ]
+   },
+   {
+    "id": "Church",
+    "mentions": 240,
+    "first_chapter": 7,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     1,
+     0,
+     0,
+     0,
+     0,
+     3,
+     0,
+     0,
+     0,
+     1,
+     0,
+     0,
+     0,
+     0,
+     0,
+     2,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     1,
+     0,
+     0,
+     1,
+     14,
+     1,
+     0,
+     1,
+     5,
+     1,
+     24,
+     1,
+     1,
+     105,
+     14,
+     26,
+     18,
+     7,
+     13
+    ]
+   },
+   {
+    "id": "Gods",
+    "mentions": 216,
+    "first_chapter": 7,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     1,
+     1,
+     0,
+     1,
+     2,
+     18,
+     0,
+     0,
+     0,
+     5,
+     0,
+     2,
+     0,
+     4,
+     2,
+     0,
+     0,
+     1,
+     2,
+     7,
+     0,
+     0,
+     0,
+     4,
+     12,
+     5,
+     8,
+     12,
+     23,
+     16,
+     7,
+     8,
+     2,
+     10,
+     0,
+     21,
+     4,
+     10,
+     20,
+     2,
+     6
+    ]
+   },
+   {
+    "id": "Saviour",
+    "mentions": 185,
+    "first_chapter": 4,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     1,
+     0,
+     0,
+     0,
+     5,
+     0,
+     0,
+     0,
+     1,
+     0,
+     0,
+     0,
+     1,
+     0,
+     0,
+     0,
+     1,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     1,
+     3,
+     2,
+     4,
+     2,
+     5,
+     4,
+     16,
+     0,
+     1,
+     18,
+     71,
+     17,
+     16,
+     12,
+     3,
+     1
+    ]
+   },
+   {
+    "id": "Assembly",
+    "mentions": 172,
+    "first_chapter": 17,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     4,
+     10,
+     31,
+     2,
+     3,
+     48,
+     7,
+     3,
+     12,
+     6,
+     3,
+     0,
+     4,
+     7,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     3,
+     1,
+     0,
+     23,
+     1,
+     1,
+     0,
+     1,
+     2
+    ]
+   },
+   {
+    "id": "Scripture",
+    "mentions": 172,
+    "first_chapter": 4,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     2,
+     0,
+     0,
+     0,
+     4,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     3,
+     0,
+     0,
+     0,
+     0,
+     1,
+     1,
+     0,
+     0,
+     1,
+     1,
+     1,
+     5,
+     10,
+     11,
+     2,
+     10,
+     4,
+     21,
+     2,
+     2,
+     3,
+     27,
+     10,
+     28,
+     14,
+     3,
+     6
+    ]
+   },
+   {
+    "id": "Apostles",
+    "mentions": 150,
+    "first_chapter": 12,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     1,
+     0,
+     0,
+     0,
+     1,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     1,
+     8,
+     2,
+     1,
+     3,
+     2,
+     1,
+     0,
+     0,
+     3,
+     104,
+     9,
+     7,
+     6,
+     0,
+     1
+    ]
+   },
+   {
+    "id": "Kings",
+    "mentions": 138,
+    "first_chapter": 8,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     1,
+     0,
+     6,
+     1,
+     1,
+     1,
+     1,
+     0,
+     0,
+     0,
+     1,
+     6,
+     4,
+     0,
+     0,
+     1,
+     0,
+     0,
+     1,
+     0,
+     0,
+     2,
+     5,
+     0,
+     3,
+     12,
+     2,
+     4,
+     6,
+     0,
+     2,
+     0,
+     12,
+     2,
+     50,
+     1,
+     5,
+     3,
+     2,
+     3
+    ]
+   },
+   {
+    "id": "Religion",
+    "mentions": 129,
+    "first_chapter": 2,
+    "by_chapter": [
+     0,
+     2,
+     0,
+     0,
+     0,
+     2,
+     0,
+     0,
+     0,
+     0,
+     3,
+     34,
+     0,
+     2,
+     0,
+     0,
+     0,
+     1,
+     0,
+     0,
+     0,
+     2,
+     0,
+     0,
+     0,
+     2,
+     3,
+     1,
+     0,
+     1,
+     1,
+     4,
+     1,
+     0,
+     0,
+     3,
+     2,
+     2,
+     3,
+     25,
+     1,
+     12,
+     0,
+     5,
+     8,
+     7,
+     2
+    ]
+   },
+   {
+    "id": "Pope",
+    "mentions": 109,
+    "first_chapter": 12,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     3,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     1,
+     1,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     69,
+     1,
+     15,
+     4,
+     1,
+     14
+    ]
+   },
+   {
+    "id": "Testament",
+    "mentions": 104,
+    "first_chapter": 8,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     2,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     6,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     16,
+     8,
+     10,
+     19,
+     0,
+     2,
+     0,
+     1,
+     1,
+     22,
+     6,
+     7,
+     1,
+     0,
+     3
+    ]
+   },
+   {
+    "id": "Prophets",
+    "mentions": 104,
+    "first_chapter": 8,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     3,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     1,
+     8,
+     8,
+     2,
+     3,
+     42,
+     4,
+     1,
+     0,
+     3,
+     1,
+     15,
+     5,
+     1,
+     2,
+     3,
+     2
+    ]
+   }
+  ],
+  "edges": [
+   {
+    "a": "Assembly",
+    "b": "Soveraign",
+    "w": 52
+   },
+   {
+    "a": "Apostles",
+    "b": "Saviour",
+    "w": 46
+   },
+   {
+    "a": "Gods",
+    "b": "Kingdome",
+    "w": 43
+   },
+   {
+    "a": "Kingdome",
+    "b": "Saviour",
+    "w": 43
+   },
+   {
+    "a": "Gods",
+    "b": "Moses",
+    "w": 38
+   },
+   {
+    "a": "Kingdome",
+    "b": "Moses",
+    "w": 37
+   },
+   {
+    "a": "Gods",
+    "b": "Scripture",
+    "w": 36
+   },
+   {
+    "a": "Apostles",
+    "b": "Church",
+    "w": 34
+   },
+   {
+    "a": "Moses",
+    "b": "Scripture",
+    "w": 32
+   },
+   {
+    "a": "Kingdome",
+    "b": "Scripture",
+    "w": 32
+   },
+   {
+    "a": "Moses",
+    "b": "Saviour",
+    "w": 30
+   },
+   {
+    "a": "Church",
+    "b": "Kingdome",
+    "w": 30
+   },
+   {
+    "a": "Gods",
+    "b": "Soveraign",
+    "w": 30
+   },
+   {
+    "a": "Kings",
+    "b": "Soveraign",
+    "w": 30
+   },
+   {
+    "a": "Church",
+    "b": "Saviour",
+    "w": 29
+   },
+   {
+    "a": "Gods",
+    "b": "Saviour",
+    "w": 28
+   },
+   {
+    "a": "Saviour",
+    "b": "Scripture",
+    "w": 28
+   },
+   {
+    "a": "Apostles",
+    "b": "Kingdome",
+    "w": 28
+   },
+   {
+    "a": "Church",
+    "b": "Gods",
+    "w": 26
+   },
+   {
+    "a": "Gods",
+    "b": "Kings",
+    "w": 26
+   },
+   {
+    "a": "Kingdome",
+    "b": "Soveraign",
+    "w": 26
+   },
+   {
+    "a": "Church",
+    "b": "Scripture",
+    "w": 26
+   },
+   {
+    "a": "Moses",
+    "b": "Prophets",
+    "w": 24
+   },
+   {
+    "a": "Gods",
+    "b": "Prophets",
+    "w": 24
+   },
+   {
+    "a": "Kingdome",
+    "b": "Kings",
+    "w": 24
+   },
+   {
+    "a": "Church",
+    "b": "Soveraign",
+    "w": 24
+   },
+   {
+    "a": "Moses",
+    "b": "Soveraign",
+    "w": 24
+   },
+   {
+    "a": "Kings",
+    "b": "Saviour",
+    "w": 23
+   },
+   {
+    "a": "Saviour",
+    "b": "Testament",
+    "w": 23
+   },
+   {
+    "a": "Church",
+    "b": "Kings",
+    "w": 23
+   },
+   {
+    "a": "Kings",
+    "b": "Moses",
+    "w": 22
+   },
+   {
+    "a": "Gods",
+    "b": "Testament",
+    "w": 22
+   },
+   {
+    "a": "Gods",
+    "b": "Religion",
+    "w": 22
+   },
+   {
+    "a": "Church",
+    "b": "Pope",
+    "w": 22
+   },
+   {
+    "a": "Apostles",
+    "b": "Kings",
+    "w": 21
+   },
+   {
+    "a": "Religion",
+    "b": "Soveraign",
+    "w": 20
+   },
+   {
+    "a": "Kingdome",
+    "b": "Testament",
+    "w": 20
+   },
+   {
+    "a": "Scripture",
+    "b": "Soveraign",
+    "w": 20
+   },
+   {
+    "a": "Pope",
+    "b": "Soveraign",
+    "w": 19
+   },
+   {
+    "a": "Kings",
+    "b": "Pope",
+    "w": 19
+   },
+   {
+    "a": "Scripture",
+    "b": "Testament",
+    "w": 19
+   },
+   {
+    "a": "Kings",
+    "b": "Scripture",
+    "w": 18
+   },
+   {
+    "a": "Saviour",
+    "b": "Soveraign",
+    "w": 18
+   },
+   {
+    "a": "Prophets",
+    "b": "Saviour",
+    "w": 17
+   },
+   {
+    "a": "Kingdome",
+    "b": "Religion",
+    "w": 17
+   },
+   {
+    "a": "Church",
+    "b": "Religion",
+    "w": 17
+   },
+   {
+    "a": "Moses",
+    "b": "Testament",
+    "w": 16
+   },
+   {
+    "a": "Prophets",
+    "b": "Testament",
+    "w": 16
+   },
+   {
+    "a": "Church",
+    "b": "Prophets",
+    "w": 16
+   },
+   {
+    "a": "Apostles",
+    "b": "Scripture",
+    "w": 16
+   },
+   {
+    "a": "Apostles",
+    "b": "Testament",
+    "w": 16
+   },
+   {
+    "a": "Kings",
+    "b": "Prophets",
+    "w": 15
+   },
+   {
+    "a": "Apostles",
+    "b": "Gods",
+    "w": 15
+   },
+   {
+    "a": "Prophets",
+    "b": "Scripture",
+    "w": 15
+   },
+   {
+    "a": "Moses",
+    "b": "Religion",
+    "w": 14
+   },
+   {
+    "a": "Apostles",
+    "b": "Moses",
+    "w": 14
+   },
+   {
+    "a": "Church",
+    "b": "Moses",
+    "w": 14
+   },
+   {
+    "a": "Church",
+    "b": "Testament",
+    "w": 14
+   },
+   {
+    "a": "Apostles",
+    "b": "Soveraign",
+    "w": 14
+   },
+   {
+    "a": "Kings",
+    "b": "Religion",
+    "w": 13
+   },
+   {
+    "a": "Kingdome",
+    "b": "Pope",
+    "w": 13
+   },
+   {
+    "a": "Soveraign",
+    "b": "Testament",
+    "w": 13
+   },
+   {
+    "a": "Assembly",
+    "b": "Church",
+    "w": 13
+   },
+   {
+    "a": "Assembly",
+    "b": "Kings",
+    "w": 12
+   },
+   {
+    "a": "Religion",
+    "b": "Scripture",
+    "w": 12
+   },
+   {
+    "a": "Apostles",
+    "b": "Prophets",
+    "w": 12
+   },
+   {
+    "a": "Pope",
+    "b": "Saviour",
+    "w": 12
+   },
+   {
+    "a": "Pope",
+    "b": "Scripture",
+    "w": 12
+   },
+   {
+    "a": "Kings",
+    "b": "Testament",
+    "w": 11
+   },
+   {
+    "a": "Religion",
+    "b": "Saviour",
+    "w": 11
+   },
+   {
+    "a": "Kingdome",
+    "b": "Prophets",
+    "w": 10
+   },
+   {
+    "a": "Apostles",
+    "b": "Pope",
+    "w": 10
+   },
+   {
+    "a": "Assembly",
+    "b": "Kingdome",
+    "w": 9
+   },
+   {
+    "a": "Prophets",
+    "b": "Soveraign",
+    "w": 8
+   },
+   {
+    "a": "Gods",
+    "b": "Pope",
+    "w": 8
+   },
+   {
+    "a": "Pope",
+    "b": "Religion",
+    "w": 7
+   },
+   {
+    "a": "Assembly",
+    "b": "Gods",
+    "w": 6
+   },
+   {
+    "a": "Apostles",
+    "b": "Assembly",
+    "w": 6
+   },
+   {
+    "a": "Assembly",
+    "b": "Religion",
+    "w": 5
+   },
+   {
+    "a": "Prophets",
+    "b": "Religion",
+    "w": 5
+   },
+   {
+    "a": "Assembly",
+    "b": "Saviour",
+    "w": 5
+   },
+   {
+    "a": "Apostles",
+    "b": "Religion",
+    "w": 4
+   },
+   {
+    "a": "Pope",
+    "b": "Prophets",
+    "w": 4
+   },
+   {
+    "a": "Moses",
+    "b": "Pope",
+    "w": 4
+   },
+   {
+    "a": "Assembly",
+    "b": "Scripture",
+    "w": 3
+   },
+   {
+    "a": "Assembly",
+    "b": "Moses",
+    "w": 3
+   },
+   {
+    "a": "Religion",
+    "b": "Testament",
+    "w": 3
+   },
+   {
+    "a": "Assembly",
+    "b": "Pope",
+    "w": 3
+   },
+   {
+    "a": "Pope",
+    "b": "Testament",
+    "w": 3
+   },
+   {
+    "a": "Assembly",
+    "b": "Testament",
+    "w": 2
+   }
+  ],
+  "method": "Name mentions; two characters are linked when named in the same paragraph (2+ times). Names found automatically: the most-named capitalised words, which can include places."
+ }
+}

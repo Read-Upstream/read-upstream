@@ -1,0 +1,1071 @@
+{
+ "slug": "the-promise-of-american-life",
+ "source": {
+  "name": "Project Gutenberg",
+  "id": 14422,
+  "title": "The Promise of American Life",
+  "url": "https://www.gutenberg.org/ebooks/14422"
+ },
+ "method": "full-text",
+ "auto": true,
+ "role": "page",
+ "label": null,
+ "words": 176768,
+ "sentences": 6082,
+ "hours_silent": 11.8,
+ "hours_aloud": 19.6,
+ "difficulty": {
+  "fk_grade": 16.5,
+  "words_per_sentence": 29.1,
+  "median_sentence": 27.0,
+  "long_sentence_share": 0.219,
+  "syllables_per_word": 1.76
+ },
+ "sentence_hist": [
+  0.0224,
+  0.061,
+  0.101,
+  0.1335,
+  0.1342,
+  0.1379,
+  0.2088,
+  0.1184,
+  0.0829
+ ],
+ "dialogue_share": 0.012,
+ "generated": "2026-12-10",
+ "vocabulary": {
+  "unique_words": 8616,
+  "ttr_1000": 0.404,
+  "rare_share": 0.0226,
+  "distinctive": [
+   {
+    "w": "gime",
+    "n": 8
+   },
+   {
+    "w": "disinterestedness",
+    "n": 9
+   },
+   {
+    "w": "amelioration",
+    "n": 40
+   },
+   {
+    "w": "factious",
+    "n": 10
+   },
+   {
+    "w": "unscrupulously",
+    "n": 8
+   },
+   {
+    "w": "completer",
+    "n": 8
+   },
+   {
+    "w": "inimical",
+    "n": 25
+   },
+   {
+    "w": "aggrandizement",
+    "n": 24
+   },
+   {
+    "w": "discriminations",
+    "n": 12
+   },
+   {
+    "w": "scruple",
+    "n": 8
+   },
+   {
+    "w": "edifying",
+    "n": 28
+   },
+   {
+    "w": "nationalizing",
+    "n": 11
+   },
+   {
+    "w": "perpetuation",
+    "n": 20
+   },
+   {
+    "w": "peculiarly",
+    "n": 33
+   },
+   {
+    "w": "tolerably",
+    "n": 8
+   },
+   {
+    "w": "irresponsibility",
+    "n": 29
+   },
+   {
+    "w": "disinterested",
+    "n": 51
+   },
+   {
+    "w": "reformers",
+    "n": 83
+   },
+   {
+    "w": "nationalized",
+    "n": 33
+   },
+   {
+    "w": "baleful",
+    "n": 8
+   },
+   {
+    "w": "socialistic",
+    "n": 11
+   },
+   {
+    "w": "centralization",
+    "n": 25
+   },
+   {
+    "w": "statesmanship",
+    "n": 8
+   },
+   {
+    "w": "emancipate",
+    "n": 8
+   }
+  ],
+  "words_to_know": [
+   {
+    "w": "reformers",
+    "n": 83
+   },
+   {
+    "w": "individuality",
+    "n": 59
+   },
+   {
+    "w": "disinterested",
+    "n": 51
+   },
+   {
+    "w": "countrymen",
+    "n": 49
+   },
+   {
+    "w": "agitation",
+    "n": 47
+   },
+   {
+    "w": "foregoing",
+    "n": 41
+   },
+   {
+    "w": "amelioration",
+    "n": 40
+   },
+   {
+    "w": "formative",
+    "n": 38
+   },
+   {
+    "w": "reformer",
+    "n": 34
+   },
+   {
+    "w": "peculiarly",
+    "n": 33
+   },
+   {
+    "w": "nationalized",
+    "n": 33
+   },
+   {
+    "w": "individualism",
+    "n": 31
+   },
+   {
+    "w": "laborer",
+    "n": 30
+   },
+   {
+    "w": "irresponsibility",
+    "n": 29
+   },
+   {
+    "w": "inequalities",
+    "n": 29
+   },
+   {
+    "w": "emancipation",
+    "n": 29
+   },
+   {
+    "w": "edifying",
+    "n": 28
+   },
+   {
+    "w": "cohesion",
+    "n": 28
+   },
+   {
+    "w": "legislatures",
+    "n": 26
+   },
+   {
+    "w": "inimical",
+    "n": 25
+   },
+   {
+    "w": "centralization",
+    "n": 25
+   },
+   {
+    "w": "assuredly",
+    "n": 25
+   },
+   {
+    "w": "unscrupulous",
+    "n": 24
+   },
+   {
+    "w": "hitherto",
+    "n": 24
+   },
+   {
+    "w": "aggrandizement",
+    "n": 24
+   },
+   {
+    "w": "statesmen",
+    "n": 23
+   },
+   {
+    "w": "reforming",
+    "n": 23
+   },
+   {
+    "w": "aristocracy",
+    "n": 22
+   },
+   {
+    "w": "unquestionably",
+    "n": 20
+   },
+   {
+    "w": "perpetuation",
+    "n": 20
+   }
+  ]
+ },
+ "chapters": [
+  {
+   "n": 1,
+   "label": "CHAPTER I",
+   "title": "I",
+   "words": 9850,
+   "aloud_min": 66,
+   "silent_min": 39
+  },
+  {
+   "n": 2,
+   "label": "CHAPTER II",
+   "title": "I",
+   "words": 9449,
+   "aloud_min": 63,
+   "silent_min": 38
+  },
+  {
+   "n": 3,
+   "label": "CHAPTER III",
+   "title": "I",
+   "words": 7500,
+   "aloud_min": 50,
+   "silent_min": 30
+  },
+  {
+   "n": 4,
+   "label": "CHAPTER IV",
+   "title": "I",
+   "words": 10640,
+   "aloud_min": 71,
+   "silent_min": 43
+  },
+  {
+   "n": 5,
+   "label": "CHAPTER V",
+   "title": "I",
+   "words": 15067,
+   "aloud_min": 100,
+   "silent_min": 60
+  },
+  {
+   "n": 6,
+   "label": "CHAPTER VI",
+   "title": "I",
+   "words": 13270,
+   "aloud_min": 88,
+   "silent_min": 53
+  },
+  {
+   "n": 7,
+   "label": "CHAPTER VII",
+   "title": "I",
+   "words": 14744,
+   "aloud_min": 98,
+   "silent_min": 59
+  },
+  {
+   "n": 8,
+   "label": "CHAPTER VIII",
+   "title": "I",
+   "words": 18822,
+   "aloud_min": 125,
+   "silent_min": 75
+  },
+  {
+   "n": 9,
+   "label": "CHAPTER IX",
+   "title": "I",
+   "words": 8780,
+   "aloud_min": 59,
+   "silent_min": 35
+  },
+  {
+   "n": 10,
+   "label": "CHAPTER X",
+   "title": "I",
+   "words": 9534,
+   "aloud_min": 64,
+   "silent_min": 38
+  },
+  {
+   "n": 11,
+   "label": "CHAPTER XI",
+   "title": "PROBLEMS OF RECONSTRUCTION",
+   "words": 13638,
+   "aloud_min": 91,
+   "silent_min": 55
+  },
+  {
+   "n": 12,
+   "label": "CHAPTER XII",
+   "title": "PROBLEMS OF RECONSTRUCTION--(_continued_)",
+   "words": 18415,
+   "aloud_min": 123,
+   "silent_min": 74
+  },
+  {
+   "n": 13,
+   "label": "CHAPTER XIII",
+   "title": "CONCLUSIONS--THE INDIVIDUAL AND THE NATIONAL PURPOSES",
+   "words": 27059,
+   "aloud_min": 180,
+   "silent_min": 108
+  }
+ ],
+ "first_line": "The average American is nothing if not patriotic.",
+ "arc": {
+  "points": [
+   1.799,
+   1.706,
+   1.561,
+   1.353,
+   1.16,
+   0.847,
+   0.669,
+   0.448,
+   0.225,
+   -0.107,
+   -0.488,
+   -0.783,
+   -0.98,
+   -1.175,
+   -1.416,
+   -1.673,
+   -1.802,
+   -1.865,
+   -1.769,
+   -1.561,
+   -1.394,
+   -1.252,
+   -1.056,
+   -0.877,
+   -0.709,
+   -0.65,
+   -0.667,
+   -0.762,
+   -0.883,
+   -0.976,
+   -1.004,
+   -1.079,
+   -1.094,
+   -1.074,
+   -0.927,
+   -0.686,
+   -0.389,
+   -0.097,
+   0.16,
+   0.315,
+   0.532,
+   0.742,
+   0.869,
+   0.86,
+   0.812,
+   0.711,
+   0.567,
+   0.403,
+   0.327,
+   0.187,
+   -0.03,
+   -0.194,
+   -0.308,
+   -0.442,
+   -0.61,
+   -0.7,
+   -0.651,
+   -0.639,
+   -0.587,
+   -0.514,
+   -0.498,
+   -0.446,
+   -0.414,
+   -0.317,
+   -0.289,
+   -0.402,
+   -0.526,
+   -0.677,
+   -0.73,
+   -0.7,
+   -0.701,
+   -0.651,
+   -0.582,
+   -0.44,
+   -0.291,
+   -0.106,
+   0.112,
+   0.289,
+   0.465,
+   0.625,
+   0.799,
+   0.941,
+   1.031,
+   1.238,
+   1.448,
+   1.653,
+   1.832,
+   1.952,
+   2.08,
+   2.086,
+   2.051,
+   1.952,
+   1.712,
+   1.429,
+   1.063,
+   0.605,
+   0.389,
+   0.118,
+   -0.114,
+   -0.37
+  ],
+  "chapter_marks": [
+   0.0,
+   5.57,
+   10.92,
+   15.16,
+   21.18,
+   29.7,
+   37.21,
+   45.55,
+   56.2,
+   61.17,
+   66.56,
+   74.27,
+   84.69
+  ],
+  "method": "VADER sentence sentiment, 100 equal slices, smoothed, z-scored"
+ },
+ "cast": {
+  "nodes": [
+   {
+    "id": "European",
+    "mentions": 210,
+    "first_chapter": 1,
+    "by_chapter": [
+     19,
+     1,
+     1,
+     0,
+     7,
+     0,
+     5,
+     65,
+     7,
+     88,
+     0,
+     0,
+     17
+    ]
+   },
+   {
+    "id": "Federal",
+    "mentions": 151,
+    "first_chapter": 2,
+    "by_chapter": [
+     0,
+     21,
+     11,
+     2,
+     17,
+     10,
+     10,
+     0,
+     21,
+     1,
+     17,
+     29,
+     12
+    ]
+   },
+   {
+    "id": "Europe",
+    "mentions": 106,
+    "first_chapter": 1,
+    "by_chapter": [
+     4,
+     0,
+     0,
+     0,
+     5,
+     0,
+     0,
+     55,
+     4,
+     29,
+     0,
+     2,
+     7
+    ]
+   },
+   {
+    "id": "France",
+    "mentions": 105,
+    "first_chapter": 1,
+    "by_chapter": [
+     5,
+     1,
+     1,
+     0,
+     0,
+     0,
+     6,
+     70,
+     2,
+     5,
+     0,
+     0,
+     15
+    ]
+   },
+   {
+    "id": "Jefferson",
+    "mentions": 75,
+    "first_chapter": 2,
+    "by_chapter": [
+     0,
+     32,
+     14,
+     1,
+     0,
+     6,
+     7,
+     0,
+     0,
+     1,
+     0,
+     0,
+     14
+    ]
+   },
+   {
+    "id": "Hamilton",
+    "mentions": 73,
+    "first_chapter": 2,
+    "by_chapter": [
+     0,
+     33,
+     6,
+     0,
+     0,
+     1,
+     7,
+     0,
+     0,
+     8,
+     0,
+     0,
+     18
+    ]
+   },
+   {
+    "id": "Lincoln",
+    "mentions": 61,
+    "first_chapter": 3,
+    "by_chapter": [
+     0,
+     0,
+     1,
+     41,
+     0,
+     3,
+     2,
+     0,
+     0,
+     0,
+     0,
+     0,
+     14
+    ]
+   },
+   {
+    "id": "Britain",
+    "mentions": 59,
+    "first_chapter": 1,
+    "by_chapter": [
+     5,
+     0,
+     2,
+     0,
+     1,
+     0,
+     1,
+     25,
+     0,
+     16,
+     0,
+     0,
+     9
+    ]
+   },
+   {
+    "id": "America",
+    "mentions": 57,
+    "first_chapter": 1,
+    "by_chapter": [
+     23,
+     0,
+     0,
+     1,
+     0,
+     0,
+     0,
+     1,
+     0,
+     22,
+     0,
+     0,
+     10
+    ]
+   },
+   {
+    "id": "Germany",
+    "mentions": 55,
+    "first_chapter": 1,
+    "by_chapter": [
+     1,
+     0,
+     0,
+     0,
+     0,
+     0,
+     1,
+     43,
+     0,
+     0,
+     0,
+     0,
+     10
+    ]
+   },
+   {
+    "id": "Jeffersonian",
+    "mentions": 53,
+    "first_chapter": 2,
+    "by_chapter": [
+     0,
+     5,
+     6,
+     2,
+     0,
+     19,
+     6,
+     1,
+     1,
+     2,
+     0,
+     0,
+     11
+    ]
+   },
+   {
+    "id": "Western",
+    "mentions": 49,
+    "first_chapter": 3,
+    "by_chapter": [
+     0,
+     0,
+     15,
+     12,
+     1,
+     2,
+     0,
+     3,
+     0,
+     6,
+     0,
+     2,
+     8
+    ]
+   },
+   {
+    "id": "England",
+    "mentions": 47,
+    "first_chapter": 1,
+    "by_chapter": [
+     2,
+     1,
+     3,
+     0,
+     1,
+     1,
+     4,
+     20,
+     0,
+     2,
+     0,
+     0,
+     13
+    ]
+   },
+   {
+    "id": "South",
+    "mentions": 46,
+    "first_chapter": 3,
+    "by_chapter": [
+     0,
+     0,
+     2,
+     16,
+     3,
+     0,
+     1,
+     0,
+     1,
+     19,
+     2,
+     0,
+     2
+    ]
+   }
+  ],
+  "edges": [
+   {
+    "a": "Europe",
+    "b": "European",
+    "w": 46
+   },
+   {
+    "a": "European",
+    "b": "France",
+    "w": 31
+   },
+   {
+    "a": "Europe",
+    "b": "France",
+    "w": 28
+   },
+   {
+    "a": "France",
+    "b": "Germany",
+    "w": 22
+   },
+   {
+    "a": "Hamilton",
+    "b": "Jefferson",
+    "w": 21
+   },
+   {
+    "a": "England",
+    "b": "France",
+    "w": 20
+   },
+   {
+    "a": "Britain",
+    "b": "European",
+    "w": 19
+   },
+   {
+    "a": "European",
+    "b": "Germany",
+    "w": 19
+   },
+   {
+    "a": "Europe",
+    "b": "Germany",
+    "w": 17
+   },
+   {
+    "a": "America",
+    "b": "European",
+    "w": 16
+   },
+   {
+    "a": "England",
+    "b": "European",
+    "w": 15
+   },
+   {
+    "a": "Jefferson",
+    "b": "Jeffersonian",
+    "w": 15
+   },
+   {
+    "a": "Britain",
+    "b": "France",
+    "w": 14
+   },
+   {
+    "a": "Britain",
+    "b": "Germany",
+    "w": 13
+   },
+   {
+    "a": "Britain",
+    "b": "England",
+    "w": 13
+   },
+   {
+    "a": "Britain",
+    "b": "Europe",
+    "w": 11
+   },
+   {
+    "a": "England",
+    "b": "Germany",
+    "w": 11
+   },
+   {
+    "a": "America",
+    "b": "Europe",
+    "w": 11
+   },
+   {
+    "a": "Hamilton",
+    "b": "Jeffersonian",
+    "w": 11
+   },
+   {
+    "a": "Federal",
+    "b": "Hamilton",
+    "w": 10
+   },
+   {
+    "a": "Lincoln",
+    "b": "Western",
+    "w": 9
+   },
+   {
+    "a": "England",
+    "b": "Europe",
+    "w": 8
+   },
+   {
+    "a": "America",
+    "b": "South",
+    "w": 8
+   },
+   {
+    "a": "Federal",
+    "b": "Jeffersonian",
+    "w": 7
+   },
+   {
+    "a": "Jefferson",
+    "b": "Western",
+    "w": 7
+   },
+   {
+    "a": "Federal",
+    "b": "Jefferson",
+    "w": 6
+   },
+   {
+    "a": "Jefferson",
+    "b": "Lincoln",
+    "w": 6
+   },
+   {
+    "a": "Europe",
+    "b": "South",
+    "w": 6
+   },
+   {
+    "a": "European",
+    "b": "South",
+    "w": 6
+   },
+   {
+    "a": "Europe",
+    "b": "Western",
+    "w": 5
+   },
+   {
+    "a": "America",
+    "b": "France",
+    "w": 5
+   },
+   {
+    "a": "England",
+    "b": "Jefferson",
+    "w": 4
+   },
+   {
+    "a": "Hamilton",
+    "b": "Western",
+    "w": 4
+   },
+   {
+    "a": "England",
+    "b": "Western",
+    "w": 4
+   },
+   {
+    "a": "Federal",
+    "b": "South",
+    "w": 4
+   },
+   {
+    "a": "America",
+    "b": "Western",
+    "w": 4
+   },
+   {
+    "a": "Lincoln",
+    "b": "South",
+    "w": 4
+   },
+   {
+    "a": "Hamilton",
+    "b": "Lincoln",
+    "w": 4
+   },
+   {
+    "a": "America",
+    "b": "England",
+    "w": 4
+   },
+   {
+    "a": "America",
+    "b": "Britain",
+    "w": 3
+   },
+   {
+    "a": "Federal",
+    "b": "France",
+    "w": 3
+   },
+   {
+    "a": "England",
+    "b": "Hamilton",
+    "w": 3
+   },
+   {
+    "a": "Jeffersonian",
+    "b": "Western",
+    "w": 3
+   },
+   {
+    "a": "European",
+    "b": "Western",
+    "w": 3
+   },
+   {
+    "a": "Britain",
+    "b": "Western",
+    "w": 3
+   },
+   {
+    "a": "Britain",
+    "b": "Federal",
+    "w": 3
+   },
+   {
+    "a": "Federal",
+    "b": "Lincoln",
+    "w": 3
+   },
+   {
+    "a": "South",
+    "b": "Western",
+    "w": 3
+   },
+   {
+    "a": "France",
+    "b": "Jeffersonian",
+    "w": 3
+   },
+   {
+    "a": "Britain",
+    "b": "South",
+    "w": 3
+   },
+   {
+    "a": "Federal",
+    "b": "Western",
+    "w": 2
+   },
+   {
+    "a": "Jeffersonian",
+    "b": "Lincoln",
+    "w": 2
+   },
+   {
+    "a": "European",
+    "b": "Jeffersonian",
+    "w": 2
+   },
+   {
+    "a": "England",
+    "b": "Jeffersonian",
+    "w": 2
+   },
+   {
+    "a": "European",
+    "b": "Hamilton",
+    "w": 2
+   },
+   {
+    "a": "France",
+    "b": "Hamilton",
+    "w": 2
+   },
+   {
+    "a": "America",
+    "b": "Jeffersonian",
+    "w": 2
+   },
+   {
+    "a": "England",
+    "b": "Lincoln",
+    "w": 2
+   },
+   {
+    "a": "America",
+    "b": "Germany",
+    "w": 2
+   }
+  ],
+  "method": "Name mentions; two characters are linked when named in the same paragraph (2+ times). Names found automatically: the most-named capitalised words, which can include places."
+ }
+}

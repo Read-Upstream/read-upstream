@@ -1,0 +1,914 @@
+{
+ "slug": "war-and-peace",
+ "source": {
+  "name": "Project Gutenberg",
+  "id": 2600,
+  "title": "War and Peace",
+  "url": "https://www.gutenberg.org/ebooks/2600"
+ },
+ "method": "full-text",
+ "auto": true,
+ "role": "page",
+ "label": null,
+ "words": 576802,
+ "sentences": 30013,
+ "hours_silent": 38.5,
+ "hours_aloud": 64.1,
+ "difficulty": {
+  "fk_grade": 8.2,
+  "words_per_sentence": 19.2,
+  "median_sentence": 15,
+  "long_sentence_share": 0.098,
+  "syllables_per_word": 1.38
+ },
+ "sentence_hist": [
+  0.1486,
+  0.2003,
+  0.1618,
+  0.1318,
+  0.0991,
+  0.0739,
+  0.0936,
+  0.0454,
+  0.0455
+ ],
+ "dialogue_share": 0.254,
+ "generated": "2026-12-10",
+ "vocabulary": {
+  "unique_words": 17930,
+  "ttr_1000": 0.416,
+  "rare_share": 0.0385,
+  "distinctive": [
+   {
+    "w": "inquiringly",
+    "n": 33
+   },
+   {
+    "w": "tenka",
+    "n": 14
+   },
+   {
+    "w": "snuffbox",
+    "n": 25
+   },
+   {
+    "w": "reproachfully",
+    "n": 15
+   },
+   {
+    "w": "adjutants",
+    "n": 38
+   },
+   {
+    "w": "lych",
+    "n": 8
+   },
+   {
+    "w": "shakos",
+    "n": 8
+   },
+   {
+    "w": "hussar",
+    "n": 80
+   },
+   {
+    "w": "khon",
+    "n": 79
+   },
+   {
+    "w": "highroad",
+    "n": 23
+   },
+   {
+    "w": "clavichord",
+    "n": 22
+   },
+   {
+    "w": "anteroom",
+    "n": 35
+   },
+   {
+    "w": "smilingly",
+    "n": 23
+   },
+   {
+    "w": "greatcoats",
+    "n": 10
+   },
+   {
+    "w": "galloped",
+    "n": 100
+   },
+   {
+    "w": "borzoi",
+    "n": 17
+   },
+   {
+    "w": "hussars",
+    "n": 106
+   },
+   {
+    "w": "greatcoat",
+    "n": 14
+   },
+   {
+    "w": "trich",
+    "n": 14
+   },
+   {
+    "w": "nich",
+    "n": 18
+   },
+   {
+    "w": "vely",
+    "n": 8
+   },
+   {
+    "w": "khin",
+    "n": 29
+   },
+   {
+    "w": "diplomatist",
+    "n": 9
+   },
+   {
+    "w": "knapsacks",
+    "n": 8
+   }
+  ],
+  "words_to_know": [
+   {
+    "w": "adjutant",
+    "n": 159
+   },
+   {
+    "w": "glanced",
+    "n": 153
+   },
+   {
+    "w": "hussars",
+    "n": 106
+   },
+   {
+    "w": "galloped",
+    "n": 100
+   },
+   {
+    "w": "gazed",
+    "n": 88
+   },
+   {
+    "w": "exclaimed",
+    "n": 84
+   },
+   {
+    "w": "hussar",
+    "n": 80
+   },
+   {
+    "w": "serfs",
+    "n": 77
+   },
+   {
+    "w": "involuntarily",
+    "n": 76
+   },
+   {
+    "w": "glancing",
+    "n": 73
+   },
+   {
+    "w": "rubles",
+    "n": 71
+   },
+   {
+    "w": "muttered",
+    "n": 69
+   },
+   {
+    "w": "hurriedly",
+    "n": 68
+   },
+   {
+    "w": "flushed",
+    "n": 67
+   },
+   {
+    "w": "gazing",
+    "n": 60
+   },
+   {
+    "w": "sighed",
+    "n": 55
+   },
+   {
+    "w": "inevitability",
+    "n": 51
+   },
+   {
+    "w": "uttered",
+    "n": 48
+   },
+   {
+    "w": "regimental",
+    "n": 48
+   },
+   {
+    "w": "frowning",
+    "n": 48
+   },
+   {
+    "w": "footman",
+    "n": 47
+   },
+   {
+    "w": "blushed",
+    "n": 47
+   },
+   {
+    "w": "trembling",
+    "n": 43
+   },
+   {
+    "w": "frowned",
+    "n": 43
+   },
+   {
+    "w": "saber",
+    "n": 42
+   },
+   {
+    "w": "vicomte",
+    "n": 41
+   },
+   {
+    "w": "valet",
+    "n": 41
+   },
+   {
+    "w": "knoll",
+    "n": 41
+   },
+   {
+    "w": "coachman",
+    "n": 41
+   },
+   {
+    "w": "agitation",
+    "n": 41
+   }
+  ]
+ },
+ "chapters": [
+  {
+   "n": 1,
+   "label": "Whole book",
+   "title": null,
+   "words": 576802,
+   "aloud_min": 3845,
+   "silent_min": 2307
+  }
+ ],
+ "arc": {
+  "points": [
+   1.59,
+   1.513,
+   1.412,
+   1.309,
+   1.209,
+   1.018,
+   0.785,
+   0.566,
+   0.37,
+   0.195,
+   0.065,
+   0.006,
+   -0.013,
+   -0.031,
+   -0.035,
+   0.037,
+   0.184,
+   0.253,
+   0.309,
+   0.325,
+   0.306,
+   0.299,
+   0.331,
+   0.429,
+   0.49,
+   0.46,
+   0.53,
+   0.6,
+   0.719,
+   0.86,
+   0.972,
+   1.085,
+   1.128,
+   1.219,
+   1.352,
+   1.422,
+   1.461,
+   1.459,
+   1.428,
+   1.366,
+   1.249,
+   1.156,
+   1.028,
+   0.878,
+   0.736,
+   0.639,
+   0.598,
+   0.524,
+   0.451,
+   0.393,
+   0.304,
+   0.185,
+   0.072,
+   -0.031,
+   -0.167,
+   -0.402,
+   -0.607,
+   -0.778,
+   -0.934,
+   -1.097,
+   -1.22,
+   -1.332,
+   -1.452,
+   -1.52,
+   -1.555,
+   -1.625,
+   -1.668,
+   -1.657,
+   -1.593,
+   -1.502,
+   -1.389,
+   -1.293,
+   -1.228,
+   -1.13,
+   -0.962,
+   -0.849,
+   -0.82,
+   -0.798,
+   -0.839,
+   -0.949,
+   -1.053,
+   -1.197,
+   -1.32,
+   -1.439,
+   -1.488,
+   -1.473,
+   -1.442,
+   -1.353,
+   -1.185,
+   -0.972,
+   -0.671,
+   -0.328,
+   0.001,
+   0.268,
+   0.532,
+   0.775,
+   0.922,
+   1.067,
+   1.217,
+   1.345
+  ],
+  "chapter_marks": [
+   0.0
+  ],
+  "method": "VADER sentence sentiment, 100 equal slices, smoothed, z-scored"
+ },
+ "cast": {
+  "nodes": [
+   {
+    "id": "Pierre",
+    "mentions": 1963,
+    "first_chapter": 1,
+    "by_chapter": [
+     1963
+    ]
+   },
+   {
+    "id": "Andrew",
+    "mentions": 1143,
+    "first_chapter": 1,
+    "by_chapter": [
+     1143
+    ]
+   },
+   {
+    "id": "Moscow",
+    "mentions": 720,
+    "first_chapter": 1,
+    "by_chapter": [
+     720
+    ]
+   },
+   {
+    "id": "Mary",
+    "mentions": 666,
+    "first_chapter": 1,
+    "by_chapter": [
+     666
+    ]
+   },
+   {
+    "id": "Nicholas",
+    "mentions": 633,
+    "first_chapter": 1,
+    "by_chapter": [
+     633
+    ]
+   },
+   {
+    "id": "Emperor",
+    "mentions": 625,
+    "first_chapter": 1,
+    "by_chapter": [
+     625
+    ]
+   },
+   {
+    "id": "Napoleon",
+    "mentions": 575,
+    "first_chapter": 1,
+    "by_chapter": [
+     575
+    ]
+   },
+   {
+    "id": "Russian",
+    "mentions": 456,
+    "first_chapter": 1,
+    "by_chapter": [
+     456
+    ]
+   },
+   {
+    "id": "Anna",
+    "mentions": 293,
+    "first_chapter": 1,
+    "by_chapter": [
+     293
+    ]
+   },
+   {
+    "id": "Petersburg",
+    "mentions": 245,
+    "first_chapter": 1,
+    "by_chapter": [
+     245
+    ]
+   },
+   {
+    "id": "Anatole",
+    "mentions": 222,
+    "first_chapter": 1,
+    "by_chapter": [
+     222
+    ]
+   },
+   {
+    "id": "Russia",
+    "mentions": 173,
+    "first_chapter": 1,
+    "by_chapter": [
+     173
+    ]
+   },
+   {
+    "id": "Russians",
+    "mentions": 146,
+    "first_chapter": 1,
+    "by_chapter": [
+     146
+    ]
+   },
+   {
+    "id": "Alexander",
+    "mentions": 139,
+    "first_chapter": 1,
+    "by_chapter": [
+     139
+    ]
+   }
+  ],
+  "edges": [
+   {
+    "a": "Andrew",
+    "b": "Pierre",
+    "w": 116
+   },
+   {
+    "a": "Moscow",
+    "b": "Pierre",
+    "w": 102
+   },
+   {
+    "a": "Andrew",
+    "b": "Mary",
+    "w": 95
+   },
+   {
+    "a": "Moscow",
+    "b": "Napoleon",
+    "w": 74
+   },
+   {
+    "a": "Mary",
+    "b": "Nicholas",
+    "w": 72
+   },
+   {
+    "a": "Napoleon",
+    "b": "Russian",
+    "w": 67
+   },
+   {
+    "a": "Mary",
+    "b": "Pierre",
+    "w": 65
+   },
+   {
+    "a": "Emperor",
+    "b": "Napoleon",
+    "w": 65
+   },
+   {
+    "a": "Petersburg",
+    "b": "Pierre",
+    "w": 64
+   },
+   {
+    "a": "Moscow",
+    "b": "Russian",
+    "w": 62
+   },
+   {
+    "a": "Anna",
+    "b": "Pierre",
+    "w": 60
+   },
+   {
+    "a": "Alexander",
+    "b": "Napoleon",
+    "w": 55
+   },
+   {
+    "a": "Alexander",
+    "b": "Emperor",
+    "w": 53
+   },
+   {
+    "a": "Moscow",
+    "b": "Petersburg",
+    "w": 48
+   },
+   {
+    "a": "Emperor",
+    "b": "Russian",
+    "w": 48
+   },
+   {
+    "a": "Emperor",
+    "b": "Moscow",
+    "w": 45
+   },
+   {
+    "a": "Andrew",
+    "b": "Emperor",
+    "w": 43
+   },
+   {
+    "a": "Anatole",
+    "b": "Pierre",
+    "w": 43
+   },
+   {
+    "a": "Nicholas",
+    "b": "Pierre",
+    "w": 42
+   },
+   {
+    "a": "Napoleon",
+    "b": "Russia",
+    "w": 42
+   },
+   {
+    "a": "Andrew",
+    "b": "Nicholas",
+    "w": 39
+   },
+   {
+    "a": "Andrew",
+    "b": "Moscow",
+    "w": 38
+   },
+   {
+    "a": "Napoleon",
+    "b": "Russians",
+    "w": 37
+   },
+   {
+    "a": "Moscow",
+    "b": "Nicholas",
+    "w": 36
+   },
+   {
+    "a": "Mary",
+    "b": "Moscow",
+    "w": 35
+   },
+   {
+    "a": "Russian",
+    "b": "Russians",
+    "w": 35
+   },
+   {
+    "a": "Andrew",
+    "b": "Russian",
+    "w": 34
+   },
+   {
+    "a": "Moscow",
+    "b": "Russians",
+    "w": 33
+   },
+   {
+    "a": "Moscow",
+    "b": "Russia",
+    "w": 32
+   },
+   {
+    "a": "Emperor",
+    "b": "Pierre",
+    "w": 32
+   },
+   {
+    "a": "Russia",
+    "b": "Russian",
+    "w": 31
+   },
+   {
+    "a": "Andrew",
+    "b": "Petersburg",
+    "w": 31
+   },
+   {
+    "a": "Emperor",
+    "b": "Petersburg",
+    "w": 31
+   },
+   {
+    "a": "Pierre",
+    "b": "Russian",
+    "w": 29
+   },
+   {
+    "a": "Emperor",
+    "b": "Russia",
+    "w": 26
+   },
+   {
+    "a": "Anna",
+    "b": "Petersburg",
+    "w": 23
+   },
+   {
+    "a": "Petersburg",
+    "b": "Russian",
+    "w": 19
+   },
+   {
+    "a": "Andrew",
+    "b": "Napoleon",
+    "w": 16
+   },
+   {
+    "a": "Napoleon",
+    "b": "Pierre",
+    "w": 16
+   },
+   {
+    "a": "Andrew",
+    "b": "Russia",
+    "w": 16
+   },
+   {
+    "a": "Anatole",
+    "b": "Andrew",
+    "w": 15
+   },
+   {
+    "a": "Anatole",
+    "b": "Moscow",
+    "w": 15
+   },
+   {
+    "a": "Napoleon",
+    "b": "Petersburg",
+    "w": 15
+   },
+   {
+    "a": "Alexander",
+    "b": "Russia",
+    "w": 13
+   },
+   {
+    "a": "Anatole",
+    "b": "Mary",
+    "w": 13
+   },
+   {
+    "a": "Petersburg",
+    "b": "Russia",
+    "w": 13
+   },
+   {
+    "a": "Emperor",
+    "b": "Russians",
+    "w": 13
+   },
+   {
+    "a": "Alexander",
+    "b": "Russian",
+    "w": 13
+   },
+   {
+    "a": "Alexander",
+    "b": "Moscow",
+    "w": 13
+   },
+   {
+    "a": "Pierre",
+    "b": "Russia",
+    "w": 12
+   },
+   {
+    "a": "Nicholas",
+    "b": "Petersburg",
+    "w": 12
+   },
+   {
+    "a": "Mary",
+    "b": "Petersburg",
+    "w": 12
+   },
+   {
+    "a": "Pierre",
+    "b": "Russians",
+    "w": 12
+   },
+   {
+    "a": "Anna",
+    "b": "Moscow",
+    "w": 11
+   },
+   {
+    "a": "Anna",
+    "b": "Emperor",
+    "w": 11
+   },
+   {
+    "a": "Emperor",
+    "b": "Nicholas",
+    "w": 10
+   },
+   {
+    "a": "Russia",
+    "b": "Russians",
+    "w": 10
+   },
+   {
+    "a": "Mary",
+    "b": "Russian",
+    "w": 9
+   },
+   {
+    "a": "Anatole",
+    "b": "Petersburg",
+    "w": 8
+   },
+   {
+    "a": "Mary",
+    "b": "Russia",
+    "w": 8
+   },
+   {
+    "a": "Nicholas",
+    "b": "Russian",
+    "w": 8
+   },
+   {
+    "a": "Anna",
+    "b": "Nicholas",
+    "w": 7
+   },
+   {
+    "a": "Alexander",
+    "b": "Petersburg",
+    "w": 7
+   },
+   {
+    "a": "Andrew",
+    "b": "Anna",
+    "w": 6
+   },
+   {
+    "a": "Emperor",
+    "b": "Mary",
+    "w": 6
+   },
+   {
+    "a": "Nicholas",
+    "b": "Russia",
+    "w": 6
+   },
+   {
+    "a": "Anna",
+    "b": "Russian",
+    "w": 5
+   },
+   {
+    "a": "Anna",
+    "b": "Russia",
+    "w": 4
+   },
+   {
+    "a": "Anatole",
+    "b": "Anna",
+    "w": 4
+   },
+   {
+    "a": "Andrew",
+    "b": "Russians",
+    "w": 4
+   },
+   {
+    "a": "Alexander",
+    "b": "Pierre",
+    "w": 4
+   },
+   {
+    "a": "Petersburg",
+    "b": "Russians",
+    "w": 4
+   },
+   {
+    "a": "Nicholas",
+    "b": "Russians",
+    "w": 3
+   },
+   {
+    "a": "Alexander",
+    "b": "Russians",
+    "w": 3
+   },
+   {
+    "a": "Anatole",
+    "b": "Nicholas",
+    "w": 3
+   },
+   {
+    "a": "Anna",
+    "b": "Mary",
+    "w": 3
+   },
+   {
+    "a": "Napoleon",
+    "b": "Nicholas",
+    "w": 3
+   },
+   {
+    "a": "Anna",
+    "b": "Napoleon",
+    "w": 3
+   },
+   {
+    "a": "Alexander",
+    "b": "Andrew",
+    "w": 3
+   },
+   {
+    "a": "Alexander",
+    "b": "Nicholas",
+    "w": 3
+   },
+   {
+    "a": "Alexander",
+    "b": "Anna",
+    "w": 2
+   },
+   {
+    "a": "Alexander",
+    "b": "Mary",
+    "w": 2
+   },
+   {
+    "a": "Mary",
+    "b": "Napoleon",
+    "w": 2
+   }
+  ],
+  "method": "Name mentions; two characters are linked when named in the same paragraph (2+ times). Names found automatically: the most-named capitalised words, which can include places."
+ }
+}

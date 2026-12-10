@@ -1,0 +1,901 @@
+{
+ "slug": "science-and-civilisation-in-china",
+ "source": {
+  "name": "HathiTrust",
+  "id": "uva.x004353477",
+  "title": "Science and civilisation in China /",
+  "url": "https://babel.hathitrust.org/cgi/pt?id=uva.x004353477",
+  "edition": "1954"
+ },
+ "method": "word-counts",
+ "auto": true,
+ "role": "page",
+ "label": null,
+ "words": 152259,
+ "sentences": 10446,
+ "pages": 376,
+ "hours_silent": 10.2,
+ "hours_aloud": 16.9,
+ "difficulty": {
+  "fk_grade": 8.7,
+  "words_per_sentence": 14.6,
+  "median_sentence": null,
+  "long_sentence_share": null,
+  "syllables_per_word": 1.58
+ },
+ "dialogue_share": null,
+ "generated": "2026-12-10",
+ "vocabulary": {
+  "unique_words": 13770,
+  "ttr_1000": 0.474,
+  "rare_share": 0.0845,
+  "distinctive": [
+   {
+    "w": "byssus",
+    "n": 13
+   },
+   {
+    "w": "sinologists",
+    "n": 14
+   },
+   {
+    "w": "clepsydra",
+    "n": 9
+   },
+   {
+    "w": "storax",
+    "n": 12
+   },
+   {
+    "w": "mtns",
+    "n": 23
+   },
+   {
+    "w": "sinologist",
+    "n": 9
+   },
+   {
+    "w": "auct",
+    "n": 12
+   },
+   {
+    "w": "pharmaceutics",
+    "n": 12
+   },
+   {
+    "w": "encyclopaedias",
+    "n": 9
+   },
+   {
+    "w": "loess",
+    "n": 31
+   },
+   {
+    "w": "determinative",
+    "n": 11
+   },
+   {
+    "w": "alten",
+    "n": 9
+   },
+   {
+    "w": "pictographs",
+    "n": 8
+   },
+   {
+    "w": "dynasties",
+    "n": 58
+   },
+   {
+    "w": "junks",
+    "n": 9
+   },
+   {
+    "w": "jugglers",
+    "n": 11
+   },
+   {
+    "w": "civilisations",
+    "n": 20
+   },
+   {
+    "w": "bibliographical",
+    "n": 12
+   },
+   {
+    "w": "bibliographies",
+    "n": 16
+   },
+   {
+    "w": "cartography",
+    "n": 17
+   },
+   {
+    "w": "civilisation",
+    "n": 85
+   },
+   {
+    "w": "pronunciations",
+    "n": 11
+   },
+   {
+    "w": "massif",
+    "n": 13
+   },
+   {
+    "w": "dynasty",
+    "n": 239
+   }
+  ],
+  "words_to_know": [
+   {
+    "w": "dynasties",
+    "n": 58
+   },
+   {
+    "w": "chiang",
+    "n": 47
+   },
+   {
+    "w": "loess",
+    "n": 31
+   },
+   {
+    "w": "monographs",
+    "n": 22
+   },
+   {
+    "w": "astronomer",
+    "n": 22
+   },
+   {
+    "w": "phonetic",
+    "n": 20
+   },
+   {
+    "w": "nomadic",
+    "n": 20
+   },
+   {
+    "w": "mathematician",
+    "n": 20
+   },
+   {
+    "w": "civilisations",
+    "n": 20
+   },
+   {
+    "w": "alchemy",
+    "n": 20
+   },
+   {
+    "w": "embassies",
+    "n": 19
+   },
+   {
+    "w": "emperors",
+    "n": 18
+   },
+   {
+    "w": "cartography",
+    "n": 17
+   },
+   {
+    "w": "inventors",
+    "n": 16
+   },
+   {
+    "w": "divination",
+    "n": 16
+   },
+   {
+    "w": "bibliographies",
+    "n": 16
+   },
+   {
+    "w": "barbarian",
+    "n": 16
+   },
+   {
+    "w": "proto",
+    "n": 15
+   },
+   {
+    "w": "gunpowder",
+    "n": 15
+   },
+   {
+    "w": "feudalism",
+    "n": 15
+   },
+   {
+    "w": "sceptical",
+    "n": 13
+   },
+   {
+    "w": "quotations",
+    "n": 13
+   },
+   {
+    "w": "overland",
+    "n": 13
+   },
+   {
+    "w": "migrations",
+    "n": 13
+   },
+   {
+    "w": "massif",
+    "n": 13
+   },
+   {
+    "w": "invasions",
+    "n": 13
+   },
+   {
+    "w": "dictionaries",
+    "n": 13
+   },
+   {
+    "w": "bibliographical",
+    "n": 12
+   },
+   {
+    "w": "alchemist",
+    "n": 12
+   },
+   {
+    "w": "pronunciations",
+    "n": 11
+   }
+  ]
+ },
+ "arc": {
+  "points": [
+   0.652,
+   0.683,
+   0.684,
+   0.689,
+   0.719,
+   0.775,
+   0.832,
+   0.902,
+   0.915,
+   0.874,
+   0.851,
+   0.859,
+   0.893,
+   0.91,
+   0.889,
+   0.903,
+   0.914,
+   0.97,
+   1.019,
+   1.089,
+   1.13,
+   1.121,
+   1.086,
+   1.092,
+   1.069,
+   1.034,
+   0.968,
+   0.939,
+   0.849,
+   0.741,
+   0.616,
+   0.534,
+   0.416,
+   0.287,
+   0.127,
+   -0.012,
+   -0.184,
+   -0.298,
+   -0.333,
+   -0.314,
+   -0.314,
+   -0.29,
+   -0.234,
+   -0.162,
+   -0.06,
+   0.061,
+   0.175,
+   0.198,
+   0.191,
+   0.183,
+   0.155,
+   0.084,
+   0.072,
+   0.029,
+   -0.013,
+   -0.107,
+   -0.126,
+   -0.115,
+   -0.14,
+   -0.127,
+   -0.051,
+   -0.013,
+   0.013,
+   0.076,
+   0.223,
+   0.327,
+   0.42,
+   0.555,
+   0.664,
+   0.694,
+   0.723,
+   0.734,
+   0.658,
+   0.568,
+   0.509,
+   0.374,
+   0.212,
+   0.018,
+   -0.069,
+   -0.166,
+   -0.283,
+   -0.344,
+   -0.441,
+   -0.682,
+   -0.889,
+   -1.088,
+   -1.262,
+   -1.547,
+   -1.796,
+   -1.969,
+   -2.206,
+   -2.481,
+   -2.563,
+   -2.511,
+   -2.436,
+   -2.347,
+   -2.295,
+   -2.263,
+   -2.26,
+   -2.151
+  ],
+  "chapter_marks": [],
+  "method": "VADER word sentiment on each page's word counts (no text), 100 equal slices, smoothed, z-scored"
+ },
+ "cast": {
+  "nodes": [
+   {
+    "id": "China",
+    "mentions": 567,
+    "first_chapter": 1,
+    "by_chapter": [
+     56,
+     29,
+     54,
+     36,
+     50,
+     58,
+     56,
+     58,
+     114,
+     56
+    ]
+   },
+   {
+    "id": "Han",
+    "mentions": 343,
+    "first_chapter": 1,
+    "by_chapter": [
+     30,
+     9,
+     23,
+     76,
+     19,
+     14,
+     18,
+     11,
+     67,
+     76
+    ]
+   },
+   {
+    "id": "Thang",
+    "mentions": 222,
+    "first_chapter": 1,
+    "by_chapter": [
+     14,
+     7,
+     9,
+     4,
+     38,
+     3,
+     28,
+     7,
+     58,
+     54
+    ]
+   },
+   {
+    "id": "Sung",
+    "mentions": 190,
+    "first_chapter": 1,
+    "by_chapter": [
+     22,
+     10,
+     8,
+     10,
+     41,
+     4,
+     12,
+     1,
+     65,
+     17
+    ]
+   },
+   {
+    "id": "Chou",
+    "mentions": 169,
+    "first_chapter": 1,
+    "by_chapter": [
+     6,
+     13,
+     17,
+     27,
+     9,
+     8,
+     3,
+     0,
+     57,
+     29
+    ]
+   },
+   {
+    "id": "Ching",
+    "mentions": 163,
+    "first_chapter": 1,
+    "by_chapter": [
+     4,
+     11,
+     7,
+     9,
+     11,
+     4,
+     9,
+     8,
+     40,
+     60
+    ]
+   },
+   {
+    "id": "London",
+    "mentions": 160,
+    "first_chapter": 1,
+    "by_chapter": [
+     16,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     70,
+     74
+    ]
+   },
+   {
+    "id": "Chhin",
+    "mentions": 144,
+    "first_chapter": 1,
+    "by_chapter": [
+     7,
+     4,
+     5,
+     43,
+     3,
+     7,
+     29,
+     11,
+     17,
+     18
+    ]
+   },
+   {
+    "id": "Chhien",
+    "mentions": 144,
+    "first_chapter": 1,
+    "by_chapter": [
+     2,
+     6,
+     6,
+     24,
+     7,
+     29,
+     9,
+     11,
+     12,
+     38
+    ]
+   },
+   {
+    "id": "India",
+    "mentions": 131,
+    "first_chapter": 1,
+    "by_chapter": [
+     1,
+     0,
+     5,
+     5,
+     3,
+     25,
+     38,
+     9,
+     12,
+     33
+    ]
+   },
+   {
+    "id": "Wang",
+    "mentions": 125,
+    "first_chapter": 1,
+    "by_chapter": [
+     19,
+     6,
+     6,
+     11,
+     19,
+     4,
+     7,
+     3,
+     24,
+     26
+    ]
+   },
+   {
+    "id": "Yin",
+    "mentions": 110,
+    "first_chapter": 1,
+    "by_chapter": [
+     1,
+     5,
+     3,
+     2,
+     9,
+     5,
+     5,
+     1,
+     65,
+     14
+    ]
+   }
+  ],
+  "edges": [
+   {
+    "a": "China",
+    "b": "Han",
+    "w": 94
+   },
+   {
+    "a": "China",
+    "b": "Thang",
+    "w": 64
+   },
+   {
+    "a": "China",
+    "b": "India",
+    "w": 61
+   },
+   {
+    "a": "China",
+    "b": "Ching",
+    "w": 57
+   },
+   {
+    "a": "Han",
+    "b": "Thang",
+    "w": 55
+   },
+   {
+    "a": "Chhien",
+    "b": "Han",
+    "w": 53
+   },
+   {
+    "a": "China",
+    "b": "Sung",
+    "w": 51
+   },
+   {
+    "a": "Han",
+    "b": "Sung",
+    "w": 49
+   },
+   {
+    "a": "China",
+    "b": "Chou",
+    "w": 49
+   },
+   {
+    "a": "Sung",
+    "b": "Thang",
+    "w": 49
+   },
+   {
+    "a": "Chhin",
+    "b": "China",
+    "w": 48
+   },
+   {
+    "a": "Chhin",
+    "b": "Han",
+    "w": 48
+   },
+   {
+    "a": "Ching",
+    "b": "Han",
+    "w": 48
+   },
+   {
+    "a": "Ching",
+    "b": "Chou",
+    "w": 44
+   },
+   {
+    "a": "China",
+    "b": "Wang",
+    "w": 43
+   },
+   {
+    "a": "Chhien",
+    "b": "China",
+    "w": 43
+   },
+   {
+    "a": "Chou",
+    "b": "Han",
+    "w": 42
+   },
+   {
+    "a": "Ching",
+    "b": "Thang",
+    "w": 39
+   },
+   {
+    "a": "Han",
+    "b": "Wang",
+    "w": 35
+   },
+   {
+    "a": "Chou",
+    "b": "Sung",
+    "w": 35
+   },
+   {
+    "a": "Chou",
+    "b": "Thang",
+    "w": 35
+   },
+   {
+    "a": "Ching",
+    "b": "Sung",
+    "w": 33
+   },
+   {
+    "a": "Ching",
+    "b": "Wang",
+    "w": 31
+   },
+   {
+    "a": "China",
+    "b": "London",
+    "w": 31
+   },
+   {
+    "a": "Chhin",
+    "b": "Thang",
+    "w": 30
+   },
+   {
+    "a": "Ching",
+    "b": "Yin",
+    "w": 29
+   },
+   {
+    "a": "Sung",
+    "b": "Wang",
+    "w": 27
+   },
+   {
+    "a": "Chhin",
+    "b": "Chou",
+    "w": 26
+   },
+   {
+    "a": "Chhien",
+    "b": "Chhin",
+    "w": 26
+   },
+   {
+    "a": "Chhin",
+    "b": "Ching",
+    "w": 26
+   },
+   {
+    "a": "Ching",
+    "b": "India",
+    "w": 26
+   },
+   {
+    "a": "Chhin",
+    "b": "Sung",
+    "w": 25
+   },
+   {
+    "a": "Han",
+    "b": "Yin",
+    "w": 25
+   },
+   {
+    "a": "Thang",
+    "b": "Wang",
+    "w": 25
+   },
+   {
+    "a": "Chhien",
+    "b": "Thang",
+    "w": 25
+   },
+   {
+    "a": "Han",
+    "b": "India",
+    "w": 25
+   },
+   {
+    "a": "Chhien",
+    "b": "Ching",
+    "w": 23
+   },
+   {
+    "a": "India",
+    "b": "Thang",
+    "w": 23
+   },
+   {
+    "a": "Chou",
+    "b": "Wang",
+    "w": 22
+   },
+   {
+    "a": "China",
+    "b": "Yin",
+    "w": 22
+   },
+   {
+    "a": "Chou",
+    "b": "Yin",
+    "w": 22
+   },
+   {
+    "a": "Thang",
+    "b": "Yin",
+    "w": 21
+   },
+   {
+    "a": "Chhien",
+    "b": "Chou",
+    "w": 19
+   },
+   {
+    "a": "Chhin",
+    "b": "India",
+    "w": 19
+   },
+   {
+    "a": "Sung",
+    "b": "Yin",
+    "w": 18
+   },
+   {
+    "a": "India",
+    "b": "London",
+    "w": 18
+   },
+   {
+    "a": "Chhien",
+    "b": "India",
+    "w": 17
+   },
+   {
+    "a": "Han",
+    "b": "London",
+    "w": 16
+   },
+   {
+    "a": "Chou",
+    "b": "India",
+    "w": 16
+   },
+   {
+    "a": "Wang",
+    "b": "Yin",
+    "w": 15
+   },
+   {
+    "a": "Chhien",
+    "b": "Sung",
+    "w": 14
+   },
+   {
+    "a": "Chhien",
+    "b": "Wang",
+    "w": 13
+   },
+   {
+    "a": "India",
+    "b": "Sung",
+    "w": 13
+   },
+   {
+    "a": "Ching",
+    "b": "London",
+    "w": 13
+   },
+   {
+    "a": "Chhin",
+    "b": "Yin",
+    "w": 12
+   },
+   {
+    "a": "Chhien",
+    "b": "Yin",
+    "w": 10
+   },
+   {
+    "a": "India",
+    "b": "Wang",
+    "w": 10
+   },
+   {
+    "a": "Chou",
+    "b": "London",
+    "w": 8
+   },
+   {
+    "a": "Chhin",
+    "b": "Wang",
+    "w": 8
+   },
+   {
+    "a": "India",
+    "b": "Yin",
+    "w": 8
+   },
+   {
+    "a": "London",
+    "b": "Thang",
+    "w": 8
+   },
+   {
+    "a": "Chhien",
+    "b": "London",
+    "w": 8
+   },
+   {
+    "a": "London",
+    "b": "Wang",
+    "w": 7
+   },
+   {
+    "a": "London",
+    "b": "Sung",
+    "w": 6
+   },
+   {
+    "a": "Chhin",
+    "b": "London",
+    "w": 6
+   },
+   {
+    "a": "London",
+    "b": "Yin",
+    "w": 4
+   }
+  ],
+  "slices": 10,
+  "method": "The most-named proper nouns in HathiTrust's per-page word counts (can include places). Two are linked when named on the same page 3+ times. Columns are tenths of the book."
+ }
+}

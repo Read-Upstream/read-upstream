@@ -1,0 +1,1525 @@
+{
+ "slug": "the-jungle",
+ "source": {
+  "name": "Project Gutenberg",
+  "id": 140,
+  "title": "The Jungle",
+  "url": "https://www.gutenberg.org/ebooks/140"
+ },
+ "method": "full-text",
+ "auto": true,
+ "role": "page",
+ "label": null,
+ "words": 151255,
+ "sentences": 6362,
+ "hours_silent": 10.1,
+ "hours_aloud": 16.8,
+ "difficulty": {
+  "fk_grade": 9.2,
+  "words_per_sentence": 23.8,
+  "median_sentence": 21.0,
+  "long_sentence_share": 0.155,
+  "syllables_per_word": 1.31
+ },
+ "sentence_hist": [
+  0.1019,
+  0.1336,
+  0.119,
+  0.1331,
+  0.1196,
+  0.1041,
+  0.1448,
+  0.0781,
+  0.0659
+ ],
+ "dialogue_share": 0.121,
+ "generated": "2026-12-10",
+ "vocabulary": {
+  "unique_words": 10020,
+  "ttr_1000": 0.407,
+  "rare_share": 0.0364,
+  "distinctive": [
+   {
+    "w": "workingmen",
+    "n": 18
+   },
+   {
+    "w": "thass",
+    "n": 11
+   },
+   {
+    "w": "workingman",
+    "n": 20
+   },
+   {
+    "w": "stockyards",
+    "n": 41
+   },
+   {
+    "w": "panted",
+    "n": 12
+   },
+   {
+    "w": "perplexity",
+    "n": 11
+   },
+   {
+    "w": "chanced",
+    "n": 17
+   },
+   {
+    "w": "chappie",
+    "n": 12
+   },
+   {
+    "w": "saloons",
+    "n": 25
+   },
+   {
+    "w": "vill",
+    "n": 11
+   },
+   {
+    "w": "waken",
+    "n": 9
+   },
+   {
+    "w": "personage",
+    "n": 8
+   },
+   {
+    "w": "fren",
+    "n": 10
+   },
+   {
+    "w": "delicatessen",
+    "n": 9
+   },
+   {
+    "w": "throng",
+    "n": 18
+   },
+   {
+    "w": "lard",
+    "n": 25
+   },
+   {
+    "w": "garret",
+    "n": 18
+   },
+   {
+    "w": "overcoat",
+    "n": 13
+   },
+   {
+    "w": "leaped",
+    "n": 13
+   },
+   {
+    "w": "saloon",
+    "n": 59
+   },
+   {
+    "w": "hams",
+    "n": 16
+   },
+   {
+    "w": "hogs",
+    "n": 30
+   },
+   {
+    "w": "dingy",
+    "n": 13
+   },
+   {
+    "w": "gasped",
+    "n": 17
+   }
+  ],
+  "words_to_know": [
+   {
+    "w": "stockyards",
+    "n": 41
+   },
+   {
+    "w": "saloons",
+    "n": 25
+   },
+   {
+    "w": "exclaimed",
+    "n": 19
+   },
+   {
+    "w": "trembling",
+    "n": 18
+   },
+   {
+    "w": "throng",
+    "n": 18
+   },
+   {
+    "w": "garret",
+    "n": 18
+   },
+   {
+    "w": "gasped",
+    "n": 17
+   },
+   {
+    "w": "chanced",
+    "n": 17
+   },
+   {
+    "w": "sprang",
+    "n": 16
+   },
+   {
+    "w": "inquired",
+    "n": 15
+   },
+   {
+    "w": "gazing",
+    "n": 15
+   },
+   {
+    "w": "clenched",
+    "n": 15
+   },
+   {
+    "w": "shivering",
+    "n": 14
+   },
+   {
+    "w": "overcoat",
+    "n": 13
+   },
+   {
+    "w": "leaped",
+    "n": 13
+   },
+   {
+    "w": "gazed",
+    "n": 13
+   },
+   {
+    "w": "dingy",
+    "n": 13
+   },
+   {
+    "w": "carcass",
+    "n": 13
+   },
+   {
+    "w": "breathless",
+    "n": 13
+   },
+   {
+    "w": "dismay",
+    "n": 12
+   },
+   {
+    "w": "chappie",
+    "n": 12
+   },
+   {
+    "w": "cellars",
+    "n": 12
+   },
+   {
+    "w": "uproar",
+    "n": 11
+   },
+   {
+    "w": "staggered",
+    "n": 11
+   },
+   {
+    "w": "perplexity",
+    "n": 11
+   },
+   {
+    "w": "haggard",
+    "n": 11
+   },
+   {
+    "w": "carcasses",
+    "n": 11
+   },
+   {
+    "w": "wailing",
+    "n": 10
+   },
+   {
+    "w": "stench",
+    "n": 10
+   },
+   {
+    "w": "innumerable",
+    "n": 10
+   }
+  ]
+ },
+ "chapters": [
+  {
+   "n": 1,
+   "label": "CHAPTER I",
+   "title": null,
+   "words": 8542,
+   "aloud_min": 57,
+   "silent_min": 34
+  },
+  {
+   "n": 2,
+   "label": "CHAPTER II",
+   "title": null,
+   "words": 4340,
+   "aloud_min": 29,
+   "silent_min": 17
+  },
+  {
+   "n": 3,
+   "label": "CHAPTER III",
+   "title": "In his capacity as delicatessen vender, Jokubas Szedvilas had many",
+   "words": 4956,
+   "aloud_min": 33,
+   "silent_min": 20
+  },
+  {
+   "n": 4,
+   "label": "CHAPTER IV",
+   "title": null,
+   "words": 5382,
+   "aloud_min": 36,
+   "silent_min": 22
+  },
+  {
+   "n": 5,
+   "label": "CHAPTER V",
+   "title": null,
+   "words": 4734,
+   "aloud_min": 32,
+   "silent_min": 19
+  },
+  {
+   "n": 6,
+   "label": "CHAPTER VI",
+   "title": null,
+   "words": 4197,
+   "aloud_min": 28,
+   "silent_min": 17
+  },
+  {
+   "n": 7,
+   "label": "CHAPTER VII",
+   "title": null,
+   "words": 4786,
+   "aloud_min": 32,
+   "silent_min": 19
+  },
+  {
+   "n": 8,
+   "label": "CHAPTER VIII",
+   "title": null,
+   "words": 3345,
+   "aloud_min": 22,
+   "silent_min": 13
+  },
+  {
+   "n": 9,
+   "label": "CHAPTER IX",
+   "title": null,
+   "words": 3949,
+   "aloud_min": 26,
+   "silent_min": 16
+  },
+  {
+   "n": 10,
+   "label": "CHAPTER X",
+   "title": null,
+   "words": 4346,
+   "aloud_min": 29,
+   "silent_min": 17
+  },
+  {
+   "n": 11,
+   "label": "CHAPTER XI",
+   "title": null,
+   "words": 4253,
+   "aloud_min": 28,
+   "silent_min": 17
+  },
+  {
+   "n": 12,
+   "label": "CHAPTER XII",
+   "title": null,
+   "words": 3295,
+   "aloud_min": 22,
+   "silent_min": 13
+  },
+  {
+   "n": 13,
+   "label": "CHAPTER XIII",
+   "title": null,
+   "words": 3591,
+   "aloud_min": 24,
+   "silent_min": 14
+  },
+  {
+   "n": 14,
+   "label": "CHAPTER XIV",
+   "title": null,
+   "words": 3165,
+   "aloud_min": 21,
+   "silent_min": 13
+  },
+  {
+   "n": 15,
+   "label": "CHAPTER XV",
+   "title": null,
+   "words": 5275,
+   "aloud_min": 35,
+   "silent_min": 21
+  },
+  {
+   "n": 16,
+   "label": "CHAPTER XVI",
+   "title": null,
+   "words": 3742,
+   "aloud_min": 25,
+   "silent_min": 15
+  },
+  {
+   "n": 17,
+   "label": "CHAPTER XVII",
+   "title": null,
+   "words": 3958,
+   "aloud_min": 26,
+   "silent_min": 16
+  },
+  {
+   "n": 18,
+   "label": "CHAPTER XVIII",
+   "title": null,
+   "words": 4288,
+   "aloud_min": 29,
+   "silent_min": 17
+  },
+  {
+   "n": 19,
+   "label": "CHAPTER XIX",
+   "title": null,
+   "words": 3881,
+   "aloud_min": 26,
+   "silent_min": 16
+  },
+  {
+   "n": 20,
+   "label": "CHAPTER XX",
+   "title": null,
+   "words": 4314,
+   "aloud_min": 29,
+   "silent_min": 17
+  },
+  {
+   "n": 21,
+   "label": "CHAPTER XXI",
+   "title": null,
+   "words": 4224,
+   "aloud_min": 28,
+   "silent_min": 17
+  },
+  {
+   "n": 22,
+   "label": "CHAPTER XXII",
+   "title": null,
+   "words": 4763,
+   "aloud_min": 32,
+   "silent_min": 19
+  },
+  {
+   "n": 23,
+   "label": "CHAPTER XXIII",
+   "title": null,
+   "words": 4341,
+   "aloud_min": 29,
+   "silent_min": 17
+  },
+  {
+   "n": 24,
+   "label": "CHAPTER XXIV",
+   "title": null,
+   "words": 4933,
+   "aloud_min": 33,
+   "silent_min": 20
+  },
+  {
+   "n": 25,
+   "label": "CHAPTER XXV",
+   "title": null,
+   "words": 8492,
+   "aloud_min": 57,
+   "silent_min": 34
+  },
+  {
+   "n": 26,
+   "label": "CHAPTER XXVI",
+   "title": null,
+   "words": 7149,
+   "aloud_min": 48,
+   "silent_min": 29
+  },
+  {
+   "n": 27,
+   "label": "CHAPTER XXVII",
+   "title": null,
+   "words": 5874,
+   "aloud_min": 39,
+   "silent_min": 23
+  },
+  {
+   "n": 28,
+   "label": "CHAPTER XXVIII",
+   "title": null,
+   "words": 6496,
+   "aloud_min": 43,
+   "silent_min": 26
+  },
+  {
+   "n": 29,
+   "label": "CHAPTER XXIX",
+   "title": null,
+   "words": 3842,
+   "aloud_min": 26,
+   "silent_min": 15
+  },
+  {
+   "n": 30,
+   "label": "CHAPTER XXX",
+   "title": null,
+   "words": 5534,
+   "aloud_min": 37,
+   "silent_min": 22
+  },
+  {
+   "n": 31,
+   "label": "CHAPTER XXXI",
+   "title": null,
+   "words": 7268,
+   "aloud_min": 48,
+   "silent_min": 29
+  }
+ ],
+ "first_line": "It was four o’clock when the ceremony was over and the carriages began to arrive.",
+ "arc": {
+  "points": [
+   1.695,
+   1.642,
+   1.578,
+   1.529,
+   1.539,
+   1.506,
+   1.48,
+   1.463,
+   1.429,
+   1.38,
+   1.344,
+   1.294,
+   1.229,
+   1.048,
+   0.825,
+   0.609,
+   0.388,
+   0.185,
+   0.004,
+   -0.135,
+   -0.258,
+   -0.402,
+   -0.486,
+   -0.484,
+   -0.475,
+   -0.537,
+   -0.577,
+   -0.682,
+   -0.836,
+   -0.976,
+   -1.046,
+   -1.092,
+   -1.215,
+   -1.365,
+   -1.419,
+   -1.517,
+   -1.545,
+   -1.588,
+   -1.611,
+   -1.672,
+   -1.754,
+   -1.777,
+   -1.739,
+   -1.732,
+   -1.685,
+   -1.653,
+   -1.539,
+   -1.466,
+   -1.379,
+   -1.221,
+   -1.062,
+   -0.927,
+   -0.749,
+   -0.575,
+   -0.368,
+   -0.171,
+   0.089,
+   0.311,
+   0.388,
+   0.443,
+   0.514,
+   0.536,
+   0.566,
+   0.538,
+   0.479,
+   0.392,
+   0.411,
+   0.565,
+   0.73,
+   0.861,
+   0.976,
+   1.027,
+   1.077,
+   1.076,
+   1.059,
+   0.921,
+   0.695,
+   0.454,
+   0.203,
+   -0.045,
+   -0.241,
+   -0.39,
+   -0.445,
+   -0.481,
+   -0.471,
+   -0.413,
+   -0.349,
+   -0.258,
+   -0.119,
+   0.046,
+   0.215,
+   0.342,
+   0.439,
+   0.554,
+   0.649,
+   0.736,
+   0.808,
+   0.866,
+   0.9,
+   0.896
+  ],
+  "chapter_marks": [
+   0.0,
+   5.65,
+   8.52,
+   11.79,
+   15.35,
+   18.48,
+   21.26,
+   24.42,
+   26.63,
+   29.24,
+   32.12,
+   34.93,
+   37.11,
+   39.48,
+   41.57,
+   45.06,
+   47.53,
+   50.15,
+   52.99,
+   55.55,
+   58.4,
+   61.2,
+   64.35,
+   67.22,
+   70.48,
+   76.09,
+   80.82,
+   84.7,
+   89.0,
+   91.54,
+   95.19
+  ],
+  "method": "VADER sentence sentiment, 100 equal slices, smoothed, z-scored"
+ },
+ "cast": {
+  "nodes": [
+   {
+    "id": "Jurgis",
+    "mentions": 1117,
+    "first_chapter": 1,
+    "by_chapter": [
+     16,
+     22,
+     11,
+     39,
+     37,
+     12,
+     14,
+     22,
+     19,
+     23,
+     33,
+     20,
+     19,
+     12,
+     60,
+     25,
+     66,
+     56,
+     41,
+     37,
+     35,
+     43,
+     28,
+     73,
+     117,
+     67,
+     54,
+     32,
+     34,
+     32,
+     18
+    ]
+   },
+   {
+    "id": "Ona",
+    "mentions": 225,
+    "first_chapter": 1,
+    "by_chapter": [
+     17,
+     15,
+     0,
+     12,
+     7,
+     18,
+     12,
+     0,
+     2,
+     21,
+     12,
+     9,
+     2,
+     12,
+     31,
+     10,
+     6,
+     10,
+     8,
+     10,
+     5,
+     2,
+     0,
+     0,
+     0,
+     0,
+     4,
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "id": "Marija",
+    "mentions": 213,
+    "first_chapter": 1,
+    "by_chapter": [
+     28,
+     3,
+     0,
+     12,
+     6,
+     4,
+     0,
+     22,
+     1,
+     28,
+     17,
+     3,
+     1,
+     0,
+     4,
+     2,
+     3,
+     12,
+     7,
+     7,
+     6,
+     3,
+     0,
+     0,
+     0,
+     0,
+     26,
+     15,
+     0,
+     0,
+     3
+    ]
+   },
+   {
+    "id": "Elzbieta",
+    "mentions": 119,
+    "first_chapter": 1,
+    "by_chapter": [
+     8,
+     4,
+     1,
+     11,
+     3,
+     10,
+     3,
+     1,
+     0,
+     4,
+     7,
+     0,
+     8,
+     3,
+     10,
+     2,
+     4,
+     1,
+     1,
+     8,
+     11,
+     1,
+     0,
+     0,
+     0,
+     1,
+     4,
+     5,
+     0,
+     6,
+     2
+    ]
+   },
+   {
+    "id": "Packingtown",
+    "mentions": 82,
+    "first_chapter": 2,
+    "by_chapter": [
+     0,
+     3,
+     3,
+     2,
+     6,
+     7,
+     2,
+     2,
+     4,
+     8,
+     3,
+     2,
+     2,
+     2,
+     0,
+     3,
+     0,
+     0,
+     1,
+     3,
+     0,
+     1,
+     1,
+     0,
+     5,
+     10,
+     3,
+     0,
+     5,
+     3,
+     1
+    ]
+   },
+   {
+    "id": "Chicago",
+    "mentions": 70,
+    "first_chapter": 1,
+    "by_chapter": [
+     3,
+     5,
+     0,
+     0,
+     1,
+     0,
+     0,
+     0,
+     3,
+     0,
+     1,
+     0,
+     1,
+     0,
+     0,
+     3,
+     0,
+     2,
+     0,
+     2,
+     1,
+     1,
+     5,
+     0,
+     7,
+     5,
+     6,
+     3,
+     5,
+     8,
+     8
+    ]
+   },
+   {
+    "id": "Antanas",
+    "mentions": 57,
+    "first_chapter": 1,
+    "by_chapter": [
+     5,
+     2,
+     1,
+     2,
+     8,
+     2,
+     4,
+     0,
+     1,
+     1,
+     5,
+     0,
+     0,
+     5,
+     0,
+     0,
+     0,
+     3,
+     0,
+     4,
+     11,
+     2,
+     0,
+     0,
+     0,
+     0,
+     1,
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "id": "Durham",
+    "mentions": 53,
+    "first_chapter": 1,
+    "by_chapter": [
+     3,
+     0,
+     10,
+     1,
+     5,
+     5,
+     3,
+     0,
+     6,
+     2,
+     3,
+     2,
+     2,
+     0,
+     0,
+     2,
+     0,
+     1,
+     0,
+     3,
+     0,
+     0,
+     0,
+     0,
+     1,
+     4,
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "id": "Scully",
+    "mentions": 51,
+    "first_chapter": 9,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     10,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     1,
+     0,
+     0,
+     0,
+     0,
+     1,
+     0,
+     0,
+     0,
+     21,
+     15,
+     1,
+     0,
+     0,
+     2,
+     0
+    ]
+   },
+   {
+    "id": "Teta",
+    "mentions": 46,
+    "first_chapter": 1,
+    "by_chapter": [
+     8,
+     4,
+     1,
+     10,
+     2,
+     6,
+     3,
+     1,
+     0,
+     2,
+     3,
+     0,
+     2,
+     0,
+     1,
+     1,
+     1,
+     0,
+     0,
+     1,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "id": "Stanislovas",
+    "mentions": 41,
+    "first_chapter": 4,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     2,
+     0,
+     10,
+     5,
+     0,
+     0,
+     0,
+     3,
+     4,
+     0,
+     0,
+     1,
+     1,
+     11,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     4,
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "id": "Tamoszius",
+    "mentions": 38,
+    "first_chapter": 1,
+    "by_chapter": [
+     14,
+     0,
+     0,
+     0,
+     3,
+     0,
+     0,
+     11,
+     0,
+     3,
+     1,
+     2,
+     0,
+     0,
+     0,
+     1,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     2,
+     0,
+     1,
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "id": "America",
+    "mentions": 35,
+    "first_chapter": 1,
+    "by_chapter": [
+     1,
+     7,
+     0,
+     4,
+     1,
+     1,
+     0,
+     1,
+     2,
+     0,
+     2,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     2,
+     1,
+     0,
+     0,
+     1,
+     1,
+     1,
+     5,
+     3,
+     2
+    ]
+   },
+   {
+    "id": "Jonas",
+    "mentions": 33,
+    "first_chapter": 2,
+    "by_chapter": [
+     0,
+     6,
+     1,
+     6,
+     5,
+     1,
+     1,
+     0,
+     2,
+     0,
+     3,
+     4,
+     0,
+     3,
+     0,
+     0,
+     0,
+     0,
+     0,
+     1,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   }
+  ],
+  "edges": [
+   {
+    "a": "Jurgis",
+    "b": "Ona",
+    "w": 89
+   },
+   {
+    "a": "Jurgis",
+    "b": "Marija",
+    "w": 71
+   },
+   {
+    "a": "Elzbieta",
+    "b": "Jurgis",
+    "w": 57
+   },
+   {
+    "a": "Elzbieta",
+    "b": "Teta",
+    "w": 42
+   },
+   {
+    "a": "Elzbieta",
+    "b": "Ona",
+    "w": 40
+   },
+   {
+    "a": "Marija",
+    "b": "Ona",
+    "w": 36
+   },
+   {
+    "a": "Jurgis",
+    "b": "Packingtown",
+    "w": 36
+   },
+   {
+    "a": "Chicago",
+    "b": "Jurgis",
+    "w": 33
+   },
+   {
+    "a": "Elzbieta",
+    "b": "Marija",
+    "w": 31
+   },
+   {
+    "a": "Jurgis",
+    "b": "Teta",
+    "w": 25
+   },
+   {
+    "a": "Antanas",
+    "b": "Jurgis",
+    "w": 22
+   },
+   {
+    "a": "Ona",
+    "b": "Teta",
+    "w": 21
+   },
+   {
+    "a": "Jonas",
+    "b": "Jurgis",
+    "w": 19
+   },
+   {
+    "a": "Durham",
+    "b": "Jurgis",
+    "w": 17
+   },
+   {
+    "a": "America",
+    "b": "Jurgis",
+    "w": 17
+   },
+   {
+    "a": "Jurgis",
+    "b": "Stanislovas",
+    "w": 17
+   },
+   {
+    "a": "Jurgis",
+    "b": "Scully",
+    "w": 15
+   },
+   {
+    "a": "Antanas",
+    "b": "Ona",
+    "w": 14
+   },
+   {
+    "a": "Jonas",
+    "b": "Ona",
+    "w": 13
+   },
+   {
+    "a": "Ona",
+    "b": "Stanislovas",
+    "w": 13
+   },
+   {
+    "a": "Marija",
+    "b": "Teta",
+    "w": 11
+   },
+   {
+    "a": "Antanas",
+    "b": "Elzbieta",
+    "w": 11
+   },
+   {
+    "a": "Marija",
+    "b": "Packingtown",
+    "w": 11
+   },
+   {
+    "a": "Jonas",
+    "b": "Marija",
+    "w": 11
+   },
+   {
+    "a": "Marija",
+    "b": "Tamoszius",
+    "w": 10
+   },
+   {
+    "a": "Ona",
+    "b": "Packingtown",
+    "w": 10
+   },
+   {
+    "a": "Jurgis",
+    "b": "Tamoszius",
+    "w": 8
+   },
+   {
+    "a": "Antanas",
+    "b": "Marija",
+    "w": 8
+   },
+   {
+    "a": "Marija",
+    "b": "Stanislovas",
+    "w": 8
+   },
+   {
+    "a": "Antanas",
+    "b": "Durham",
+    "w": 7
+   },
+   {
+    "a": "America",
+    "b": "Ona",
+    "w": 7
+   },
+   {
+    "a": "Durham",
+    "b": "Packingtown",
+    "w": 7
+   },
+   {
+    "a": "Chicago",
+    "b": "Scully",
+    "w": 7
+   },
+   {
+    "a": "Chicago",
+    "b": "Ona",
+    "w": 6
+   },
+   {
+    "a": "Elzbieta",
+    "b": "Jonas",
+    "w": 6
+   },
+   {
+    "a": "Elzbieta",
+    "b": "Stanislovas",
+    "w": 6
+   },
+   {
+    "a": "Antanas",
+    "b": "Teta",
+    "w": 5
+   },
+   {
+    "a": "Durham",
+    "b": "Ona",
+    "w": 5
+   },
+   {
+    "a": "Jonas",
+    "b": "Teta",
+    "w": 5
+   },
+   {
+    "a": "Jonas",
+    "b": "Packingtown",
+    "w": 5
+   },
+   {
+    "a": "Jonas",
+    "b": "Stanislovas",
+    "w": 5
+   },
+   {
+    "a": "Chicago",
+    "b": "Packingtown",
+    "w": 5
+   },
+   {
+    "a": "Packingtown",
+    "b": "Scully",
+    "w": 5
+   },
+   {
+    "a": "America",
+    "b": "Jonas",
+    "w": 4
+   },
+   {
+    "a": "Antanas",
+    "b": "Jonas",
+    "w": 4
+   },
+   {
+    "a": "Durham",
+    "b": "Jonas",
+    "w": 4
+   },
+   {
+    "a": "Stanislovas",
+    "b": "Teta",
+    "w": 4
+   },
+   {
+    "a": "America",
+    "b": "Chicago",
+    "w": 4
+   },
+   {
+    "a": "Durham",
+    "b": "Marija",
+    "w": 4
+   },
+   {
+    "a": "Elzbieta",
+    "b": "Tamoszius",
+    "w": 3
+   },
+   {
+    "a": "Tamoszius",
+    "b": "Teta",
+    "w": 3
+   },
+   {
+    "a": "America",
+    "b": "Elzbieta",
+    "w": 3
+   },
+   {
+    "a": "America",
+    "b": "Teta",
+    "w": 3
+   },
+   {
+    "a": "America",
+    "b": "Marija",
+    "w": 3
+   },
+   {
+    "a": "Antanas",
+    "b": "Packingtown",
+    "w": 3
+   },
+   {
+    "a": "America",
+    "b": "Packingtown",
+    "w": 3
+   },
+   {
+    "a": "Chicago",
+    "b": "Marija",
+    "w": 3
+   },
+   {
+    "a": "Ona",
+    "b": "Tamoszius",
+    "w": 2
+   },
+   {
+    "a": "America",
+    "b": "Antanas",
+    "w": 2
+   },
+   {
+    "a": "America",
+    "b": "Durham",
+    "w": 2
+   },
+   {
+    "a": "America",
+    "b": "Stanislovas",
+    "w": 2
+   },
+   {
+    "a": "Elzbieta",
+    "b": "Packingtown",
+    "w": 2
+   },
+   {
+    "a": "Durham",
+    "b": "Elzbieta",
+    "w": 2
+   },
+   {
+    "a": "Ona",
+    "b": "Scully",
+    "w": 2
+   },
+   {
+    "a": "Packingtown",
+    "b": "Tamoszius",
+    "w": 2
+   },
+   {
+    "a": "Chicago",
+    "b": "Elzbieta",
+    "w": 2
+   },
+   {
+    "a": "Chicago",
+    "b": "Durham",
+    "w": 2
+   }
+  ],
+  "method": "Name mentions; two characters are linked when named in the same paragraph (2+ times). Names found automatically: the most-named capitalised words, which can include places."
+ }
+}

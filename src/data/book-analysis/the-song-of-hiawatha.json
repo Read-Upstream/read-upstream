@@ -1,0 +1,1143 @@
+{
+ "slug": "the-song-of-hiawatha",
+ "source": {
+  "name": "Project Gutenberg",
+  "id": 19,
+  "title": "The Song of Hiawatha",
+  "url": "https://www.gutenberg.org/ebooks/19"
+ },
+ "method": "full-text",
+ "auto": true,
+ "role": "page",
+ "label": null,
+ "words": 31840,
+ "sentences": 963,
+ "hours_silent": 2.1,
+ "hours_aloud": 3.5,
+ "difficulty": {
+  "fk_grade": 13.3,
+  "words_per_sentence": 33.1,
+  "median_sentence": 30,
+  "long_sentence_share": 0.332,
+  "syllables_per_word": 1.35
+ },
+ "sentence_hist": [
+  0.0519,
+  0.0779,
+  0.0831,
+  0.0582,
+  0.1288,
+  0.1101,
+  0.1796,
+  0.1329,
+  0.1776
+ ],
+ "dialogue_share": 0.515,
+ "generated": "2026-12-10",
+ "vocabulary": {
+  "unique_words": 3795,
+  "ttr_1000": 0.405,
+  "rare_share": 0.0683,
+  "distinctive": [
+   {
+    "w": "shuh",
+    "n": 20
+   },
+   {
+    "w": "gayly",
+    "n": 12
+   },
+   {
+    "w": "wigwam",
+    "n": 67
+   },
+   {
+    "w": "wampum",
+    "n": 29
+   },
+   {
+    "w": "pinions",
+    "n": 10
+   },
+   {
+    "w": "straightway",
+    "n": 10
+   },
+   {
+    "w": "cornfields",
+    "n": 17
+   },
+   {
+    "w": "spake",
+    "n": 24
+   },
+   {
+    "w": "tresses",
+    "n": 20
+   },
+   {
+    "w": "boughs",
+    "n": 9
+   },
+   {
+    "w": "ermine",
+    "n": 10
+   },
+   {
+    "w": "beheld",
+    "n": 11
+   },
+   {
+    "w": "lamentation",
+    "n": 8
+   },
+   {
+    "w": "leaped",
+    "n": 18
+   },
+   {
+    "w": "quills",
+    "n": 8
+   },
+   {
+    "w": "asunder",
+    "n": 10
+   },
+   {
+    "w": "wawa",
+    "n": 9
+   },
+   {
+    "w": "serpents",
+    "n": 12
+   },
+   {
+    "w": "mittens",
+    "n": 11
+   },
+   {
+    "w": "plumage",
+    "n": 12
+   },
+   {
+    "w": "gazed",
+    "n": 9
+   },
+   {
+    "w": "beavers",
+    "n": 14
+   },
+   {
+    "w": "gulls",
+    "n": 12
+   },
+   {
+    "w": "bluebird",
+    "n": 9
+   }
+  ],
+  "words_to_know": [
+   {
+    "w": "wigwam",
+    "n": 67
+   },
+   {
+    "w": "wampum",
+    "n": 29
+   },
+   {
+    "w": "spake",
+    "n": 24
+   },
+   {
+    "w": "tresses",
+    "n": 20
+   },
+   {
+    "w": "leaped",
+    "n": 18
+   },
+   {
+    "w": "cornfields",
+    "n": 17
+   },
+   {
+    "w": "bison",
+    "n": 14
+   },
+   {
+    "w": "beavers",
+    "n": 14
+   },
+   {
+    "w": "heron",
+    "n": 13
+   },
+   {
+    "w": "serpents",
+    "n": 12
+   },
+   {
+    "w": "plumage",
+    "n": 12
+   },
+   {
+    "w": "lilies",
+    "n": 12
+   },
+   {
+    "w": "gulls",
+    "n": 12
+   },
+   {
+    "w": "bosom",
+    "n": 12
+   },
+   {
+    "w": "starlight",
+    "n": 11
+   },
+   {
+    "w": "mittens",
+    "n": 11
+   },
+   {
+    "w": "beheld",
+    "n": 11
+   },
+   {
+    "w": "splendor",
+    "n": 10
+   },
+   {
+    "w": "ermine",
+    "n": 10
+   },
+   {
+    "w": "asunder",
+    "n": 10
+   },
+   {
+    "w": "wrestled",
+    "n": 9
+   },
+   {
+    "w": "plumes",
+    "n": 9
+   },
+   {
+    "w": "grasses",
+    "n": 9
+   },
+   {
+    "w": "gazed",
+    "n": 9
+   },
+   {
+    "w": "dreamy",
+    "n": 9
+   },
+   {
+    "w": "boughs",
+    "n": 9
+   },
+   {
+    "w": "bluebird",
+    "n": 9
+   },
+   {
+    "w": "uttered",
+    "n": 8
+   },
+   {
+    "w": "quills",
+    "n": 8
+   },
+   {
+    "w": "lamentation",
+    "n": 8
+   }
+  ]
+ },
+ "chapters": [
+  {
+   "n": 1,
+   "label": "I",
+   "title": "The Peace-Pipe",
+   "words": 983,
+   "aloud_min": 7,
+   "silent_min": 4
+  },
+  {
+   "n": 2,
+   "label": "II",
+   "title": "The Four Winds",
+   "words": 1799,
+   "aloud_min": 12,
+   "silent_min": 7
+  },
+  {
+   "n": 3,
+   "label": "III",
+   "title": "Hiawatha’s Childhood",
+   "words": 1388,
+   "aloud_min": 9,
+   "silent_min": 6
+  },
+  {
+   "n": 4,
+   "label": "IV",
+   "title": "Hiawatha and Mudjekeewis",
+   "words": 1707,
+   "aloud_min": 11,
+   "silent_min": 7
+  },
+  {
+   "n": 5,
+   "label": "V",
+   "title": "Hiawatha’s Fasting",
+   "words": 1694,
+   "aloud_min": 11,
+   "silent_min": 7
+  },
+  {
+   "n": 6,
+   "label": "VI",
+   "title": "Hiawatha’s Friends",
+   "words": 1031,
+   "aloud_min": 7,
+   "silent_min": 4
+  },
+  {
+   "n": 7,
+   "label": "VII",
+   "title": "Hiawatha’s Sailing",
+   "words": 875,
+   "aloud_min": 6,
+   "silent_min": 4
+  },
+  {
+   "n": 8,
+   "label": "VIII",
+   "title": "Hiawatha’s Fishing",
+   "words": 1387,
+   "aloud_min": 9,
+   "silent_min": 6
+  },
+  {
+   "n": 9,
+   "label": "IX",
+   "title": "Hiawatha and the Pearl-Feather",
+   "words": 1725,
+   "aloud_min": 12,
+   "silent_min": 7
+  },
+  {
+   "n": 10,
+   "label": "X",
+   "title": "Hiawatha’s Wooing",
+   "words": 1613,
+   "aloud_min": 11,
+   "silent_min": 6
+  },
+  {
+   "n": 11,
+   "label": "XI",
+   "title": "Hiawatha’s Wedding-Feast",
+   "words": 1433,
+   "aloud_min": 10,
+   "silent_min": 6
+  },
+  {
+   "n": 12,
+   "label": "XII",
+   "title": "The Son of the Evening Star",
+   "words": 2204,
+   "aloud_min": 15,
+   "silent_min": 9
+  },
+  {
+   "n": 13,
+   "label": "XIII",
+   "title": "Blessing the Cornfields",
+   "words": 1380,
+   "aloud_min": 9,
+   "silent_min": 6
+  },
+  {
+   "n": 14,
+   "label": "XIV",
+   "title": "Picture-Writing",
+   "words": 1084,
+   "aloud_min": 7,
+   "silent_min": 4
+  },
+  {
+   "n": 15,
+   "label": "XV",
+   "title": "Hiawatha’s Lamentation",
+   "words": 1243,
+   "aloud_min": 8,
+   "silent_min": 5
+  },
+  {
+   "n": 16,
+   "label": "XVI",
+   "title": "Pau-Puk-Keewis",
+   "words": 1539,
+   "aloud_min": 10,
+   "silent_min": 6
+  },
+  {
+   "n": 17,
+   "label": "XVII",
+   "title": "The Hunting of Pau-Puk-Keewis",
+   "words": 2197,
+   "aloud_min": 15,
+   "silent_min": 9
+  },
+  {
+   "n": 18,
+   "label": "XVIII",
+   "title": "The Death of Kwasind",
+   "words": 696,
+   "aloud_min": 5,
+   "silent_min": 3
+  },
+  {
+   "n": 19,
+   "label": "XIX",
+   "title": "The Ghosts",
+   "words": 1310,
+   "aloud_min": 9,
+   "silent_min": 5
+  },
+  {
+   "n": 20,
+   "label": "XX",
+   "title": "The Famine",
+   "words": 1037,
+   "aloud_min": 7,
+   "silent_min": 4
+  },
+  {
+   "n": 21,
+   "label": "XXI",
+   "title": "The White Man’s Foot",
+   "words": 1412,
+   "aloud_min": 9,
+   "silent_min": 6
+  },
+  {
+   "n": 22,
+   "label": "XXII",
+   "title": "Hiawatha’s Departure",
+   "words": 2103,
+   "aloud_min": 14,
+   "silent_min": 8
+  }
+ ],
+ "first_line": "On the Mountains of the Prairie, On the great Red Pipe-stone Quarry, Gitche Manito, the mighty, He the Master of Life, descending, On the red crags of the quarry Stood erect, and called the nations, Called the tribes of men together.",
+ "arc": {
+  "points": [
+   -0.191,
+   -0.279,
+   -0.342,
+   -0.373,
+   -0.379,
+   -0.372,
+   -0.391,
+   -0.344,
+   -0.329,
+   -0.308,
+   -0.193,
+   -0.078,
+   0.017,
+   0.079,
+   0.057,
+   0.077,
+   0.096,
+   0.143,
+   0.182,
+   0.164,
+   0.132,
+   0.132,
+   0.149,
+   0.234,
+   0.196,
+   0.095,
+   -0.036,
+   -0.162,
+   -0.286,
+   -0.398,
+   -0.56,
+   -0.692,
+   -0.811,
+   -0.793,
+   -0.685,
+   -0.487,
+   -0.231,
+   0.095,
+   0.487,
+   0.917,
+   1.312,
+   1.674,
+   1.971,
+   2.18,
+   2.276,
+   2.289,
+   2.236,
+   2.125,
+   1.973,
+   1.812,
+   1.609,
+   1.446,
+   1.291,
+   1.174,
+   1.038,
+   0.89,
+   0.657,
+   0.423,
+   0.18,
+   -0.007,
+   -0.262,
+   -0.438,
+   -0.579,
+   -0.675,
+   -0.783,
+   -0.755,
+   -0.681,
+   -0.605,
+   -0.507,
+   -0.405,
+   -0.408,
+   -0.475,
+   -0.535,
+   -0.61,
+   -0.76,
+   -0.926,
+   -1.081,
+   -1.323,
+   -1.527,
+   -1.693,
+   -1.797,
+   -1.913,
+   -1.908,
+   -1.855,
+   -1.808,
+   -1.683,
+   -1.448,
+   -1.143,
+   -0.786,
+   -0.434,
+   0.001,
+   0.252,
+   0.475,
+   0.69,
+   0.831,
+   0.909,
+   0.949,
+   0.95,
+   0.926,
+   0.744
+  ],
+  "chapter_marks": [
+   0.0,
+   3.09,
+   8.74,
+   13.1,
+   18.46,
+   23.78,
+   27.02,
+   29.76,
+   34.12,
+   39.54,
+   44.6,
+   49.1,
+   56.03,
+   60.36,
+   63.77,
+   67.67,
+   72.5,
+   79.4,
+   81.59,
+   85.7,
+   88.96,
+   93.4
+  ],
+  "method": "VADER sentence sentiment, 100 equal slices, smoothed, z-scored"
+ },
+ "cast": {
+  "nodes": [
+   {
+    "id": "Hiawatha",
+    "mentions": 254,
+    "first_chapter": 3,
+    "by_chapter": [
+     0,
+     0,
+     19,
+     25,
+     20,
+     6,
+     9,
+     23,
+     22,
+     21,
+     8,
+     2,
+     10,
+     4,
+     12,
+     9,
+     16,
+     0,
+     11,
+     10,
+     2,
+     25
+    ]
+   },
+   {
+    "id": "Nokomis",
+    "mentions": 74,
+    "first_chapter": 3,
+    "by_chapter": [
+     0,
+     0,
+     23,
+     5,
+     5,
+     0,
+     0,
+     5,
+     5,
+     7,
+     5,
+     0,
+     2,
+     0,
+     0,
+     2,
+     0,
+     0,
+     5,
+     5,
+     0,
+     5
+    ]
+   },
+   {
+    "id": "Pau",
+    "mentions": 68,
+    "first_chapter": 11,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     7,
+     1,
+     0,
+     0,
+     0,
+     17,
+     41,
+     0,
+     0,
+     0,
+     0,
+     2
+    ]
+   },
+   {
+    "id": "Keewis",
+    "mentions": 66,
+    "first_chapter": 11,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     7,
+     1,
+     0,
+     0,
+     0,
+     17,
+     41,
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "id": "Kwasind",
+    "mentions": 39,
+    "first_chapter": 6,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     14,
+     4,
+     0,
+     1,
+     1,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     19,
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "id": "Minnehaha",
+    "mentions": 38,
+    "first_chapter": 4,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     4,
+     0,
+     0,
+     0,
+     0,
+     0,
+     12,
+     0,
+     1,
+     3,
+     0,
+     0,
+     1,
+     0,
+     0,
+     3,
+     14,
+     0,
+     0
+    ]
+   },
+   {
+    "id": "Chibiabos",
+    "mentions": 33,
+    "first_chapter": 6,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     8,
+     0,
+     0,
+     1,
+     1,
+     5,
+     2,
+     0,
+     0,
+     15,
+     0,
+     0,
+     0,
+     1,
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "id": "Mudjekeewis",
+    "mentions": 31,
+    "first_chapter": 2,
+    "by_chapter": [
+     0,
+     10,
+     3,
+     17,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     1
+    ]
+   },
+   {
+    "id": "Osseo",
+    "mentions": 30,
+    "first_chapter": 11,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     1,
+     28,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     1
+    ]
+   },
+   {
+    "id": "Iagoo",
+    "mentions": 28,
+    "first_chapter": 3,
+    "by_chapter": [
+     0,
+     0,
+     2,
+     0,
+     1,
+     0,
+     0,
+     0,
+     0,
+     0,
+     9,
+     3,
+     0,
+     0,
+     0,
+     8,
+     1,
+     0,
+     0,
+     0,
+     4,
+     0
+    ]
+   },
+   {
+    "id": "Nahma",
+    "mentions": 23,
+    "first_chapter": 5,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     0,
+     1,
+     0,
+     0,
+     18,
+     2,
+     0,
+     1,
+     0,
+     0,
+     0,
+     1,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "id": "Mondamin",
+    "mentions": 23,
+    "first_chapter": 5,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     0,
+     14,
+     0,
+     0,
+     0,
+     0,
+     0,
+     1,
+     0,
+     8,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "id": "West",
+    "mentions": 17,
+    "first_chapter": 2,
+    "by_chapter": [
+     0,
+     4,
+     4,
+     7,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     2
+    ]
+   },
+   {
+    "id": "Dacotahs",
+    "mentions": 16,
+    "first_chapter": 1,
+    "by_chapter": [
+     1,
+     0,
+     0,
+     2,
+     0,
+     0,
+     0,
+     0,
+     0,
+     10,
+     0,
+     0,
+     0,
+     0,
+     1,
+     0,
+     0,
+     0,
+     0,
+     2,
+     0,
+     0
+    ]
+   }
+  ],
+  "edges": [
+   {
+    "a": "Keewis",
+    "b": "Pau",
+    "w": 55
+   },
+   {
+    "a": "Hiawatha",
+    "b": "Nokomis",
+    "w": 31
+   },
+   {
+    "a": "Hiawatha",
+    "b": "Pau",
+    "w": 19
+   },
+   {
+    "a": "Hiawatha",
+    "b": "Keewis",
+    "w": 18
+   },
+   {
+    "a": "Chibiabos",
+    "b": "Hiawatha",
+    "w": 14
+   },
+   {
+    "a": "Hiawatha",
+    "b": "Mondamin",
+    "w": 12
+   },
+   {
+    "a": "Hiawatha",
+    "b": "Minnehaha",
+    "w": 11
+   },
+   {
+    "a": "Mudjekeewis",
+    "b": "West",
+    "w": 10
+   },
+   {
+    "a": "Hiawatha",
+    "b": "Mudjekeewis",
+    "w": 10
+   },
+   {
+    "a": "Dacotahs",
+    "b": "Hiawatha",
+    "w": 10
+   },
+   {
+    "a": "Hiawatha",
+    "b": "Nahma",
+    "w": 10
+   },
+   {
+    "a": "Hiawatha",
+    "b": "Iagoo",
+    "w": 8
+   },
+   {
+    "a": "Minnehaha",
+    "b": "Nokomis",
+    "w": 8
+   },
+   {
+    "a": "Mudjekeewis",
+    "b": "Nokomis",
+    "w": 7
+   },
+   {
+    "a": "Dacotahs",
+    "b": "Minnehaha",
+    "w": 7
+   },
+   {
+    "a": "Iagoo",
+    "b": "Keewis",
+    "w": 7
+   },
+   {
+    "a": "Iagoo",
+    "b": "Pau",
+    "w": 7
+   },
+   {
+    "a": "Hiawatha",
+    "b": "West",
+    "w": 6
+   },
+   {
+    "a": "Hiawatha",
+    "b": "Kwasind",
+    "w": 6
+   },
+   {
+    "a": "Nokomis",
+    "b": "West",
+    "w": 5
+   },
+   {
+    "a": "Iagoo",
+    "b": "Nokomis",
+    "w": 4
+   },
+   {
+    "a": "Chibiabos",
+    "b": "Kwasind",
+    "w": 4
+   },
+   {
+    "a": "Nahma",
+    "b": "Nokomis",
+    "w": 4
+   },
+   {
+    "a": "Mondamin",
+    "b": "Nokomis",
+    "w": 3
+   },
+   {
+    "a": "Chibiabos",
+    "b": "Nokomis",
+    "w": 3
+   },
+   {
+    "a": "Dacotahs",
+    "b": "Nokomis",
+    "w": 3
+   },
+   {
+    "a": "Chibiabos",
+    "b": "Iagoo",
+    "w": 3
+   },
+   {
+    "a": "Iagoo",
+    "b": "Osseo",
+    "w": 3
+   },
+   {
+    "a": "Kwasind",
+    "b": "Nokomis",
+    "w": 2
+   },
+   {
+    "a": "Chibiabos",
+    "b": "Keewis",
+    "w": 2
+   },
+   {
+    "a": "Chibiabos",
+    "b": "Pau",
+    "w": 2
+   },
+   {
+    "a": "Nokomis",
+    "b": "Pau",
+    "w": 2
+   }
+  ],
+  "method": "Name mentions; two characters are linked when named in the same paragraph (2+ times). Names found automatically: the most-named capitalised words, which can include places."
+ }
+}

@@ -1,0 +1,992 @@
+{
+ "slug": "leaves-of-grass",
+ "source": {
+  "name": "Project Gutenberg",
+  "id": 1322,
+  "title": "Leaves of Grass",
+  "url": "https://www.gutenberg.org/ebooks/1322"
+ },
+ "method": "full-text",
+ "auto": true,
+ "role": "page",
+ "label": null,
+ "words": 123891,
+ "sentences": 3037,
+ "hours_silent": 8.3,
+ "hours_aloud": 13.8,
+ "difficulty": {
+  "fk_grade": 16.4,
+  "words_per_sentence": 40.8,
+  "median_sentence": 23,
+  "long_sentence_share": 0.306,
+  "syllables_per_word": 1.37
+ },
+ "sentence_hist": [
+  0.0869,
+  0.1531,
+  0.1287,
+  0.0817,
+  0.0787,
+  0.0744,
+  0.0978,
+  0.0675,
+  0.2311
+ ],
+ "dialogue_share": 0.002,
+ "generated": "2026-12-10",
+ "vocabulary": {
+  "unique_words": 12834,
+  "ttr_1000": 0.472,
+  "rare_share": 0.0526,
+  "distinctive": [
+   {
+    "w": "eidolons",
+    "n": 21
+   },
+   {
+    "w": "dropt",
+    "n": 12
+   },
+   {
+    "w": "measureless",
+    "n": 18
+   },
+   {
+    "w": "drest",
+    "n": 10
+   },
+   {
+    "w": "plenteous",
+    "n": 10
+   },
+   {
+    "w": "haply",
+    "n": 24
+   },
+   {
+    "w": "impalpable",
+    "n": 12
+   },
+   {
+    "w": "forenoon",
+    "n": 15
+   },
+   {
+    "w": "myriads",
+    "n": 20
+   },
+   {
+    "w": "fathomless",
+    "n": 8
+   },
+   {
+    "w": "inure",
+    "n": 8
+   },
+   {
+    "w": "tremulous",
+    "n": 9
+   },
+   {
+    "w": "noiseless",
+    "n": 9
+   },
+   {
+    "w": "numberless",
+    "n": 9
+   },
+   {
+    "w": "wafted",
+    "n": 13
+   },
+   {
+    "w": "bugles",
+    "n": 12
+   },
+   {
+    "w": "impassive",
+    "n": 15
+   },
+   {
+    "w": "warble",
+    "n": 8
+   },
+   {
+    "w": "convulsive",
+    "n": 9
+   },
+   {
+    "w": "fitful",
+    "n": 9
+   },
+   {
+    "w": "pennants",
+    "n": 11
+   },
+   {
+    "w": "pensive",
+    "n": 20
+   },
+   {
+    "w": "ceaseless",
+    "n": 17
+   },
+   {
+    "w": "wharves",
+    "n": 15
+   }
+  ],
+  "words_to_know": [
+   {
+    "w": "henceforth",
+    "n": 32
+   },
+   {
+    "w": "prairies",
+    "n": 25
+   },
+   {
+    "w": "teeming",
+    "n": 22
+   },
+   {
+    "w": "pensive",
+    "n": 20
+   },
+   {
+    "w": "myriads",
+    "n": 20
+   },
+   {
+    "w": "limitless",
+    "n": 20
+   },
+   {
+    "w": "bards",
+    "n": 20
+   },
+   {
+    "w": "latent",
+    "n": 19
+   },
+   {
+    "w": "thyself",
+    "n": 18
+   },
+   {
+    "w": "whence",
+    "n": 17
+   },
+   {
+    "w": "thence",
+    "n": 17
+   },
+   {
+    "w": "pennant",
+    "n": 17
+   },
+   {
+    "w": "ceaseless",
+    "n": 17
+   },
+   {
+    "w": "workmen",
+    "n": 16
+   },
+   {
+    "w": "flapping",
+    "n": 16
+   },
+   {
+    "w": "brood",
+    "n": 16
+   },
+   {
+    "w": "wondrous",
+    "n": 15
+   },
+   {
+    "w": "wharves",
+    "n": 15
+   },
+   {
+    "w": "stately",
+    "n": 15
+   },
+   {
+    "w": "lilac",
+    "n": 15
+   },
+   {
+    "w": "impassive",
+    "n": 15
+   },
+   {
+    "w": "hither",
+    "n": 15
+   },
+   {
+    "w": "yearning",
+    "n": 14
+   },
+   {
+    "w": "warlike",
+    "n": 14
+   },
+   {
+    "w": "daybreak",
+    "n": 14
+   },
+   {
+    "w": "wafted",
+    "n": 13
+   },
+   {
+    "w": "growths",
+    "n": 13
+   },
+   {
+    "w": "aloft",
+    "n": 13
+   },
+   {
+    "w": "sleepers",
+    "n": 12
+   },
+   {
+    "w": "orchards",
+    "n": 12
+   }
+  ]
+ },
+ "chapters": [
+  {
+   "n": 1,
+   "label": "BOOK I.",
+   "title": "INSCRIPTIONS",
+   "words": 2559,
+   "aloud_min": 17,
+   "silent_min": 10
+  },
+  {
+   "n": 2,
+   "label": "BOOK II",
+   "title": "Starting from Paumanok",
+   "words": 3140,
+   "aloud_min": 21,
+   "silent_min": 13
+  },
+  {
+   "n": 3,
+   "label": "BOOK III",
+   "title": "Song of Myself",
+   "words": 16058,
+   "aloud_min": 107,
+   "silent_min": 64
+  },
+  {
+   "n": 4,
+   "label": "BOOK IV.",
+   "title": "CHILDREN OF ADAM",
+   "words": 5488,
+   "aloud_min": 37,
+   "silent_min": 22
+  },
+  {
+   "n": 5,
+   "label": "BOOK V.",
+   "title": "CALAMUS",
+   "words": 5339,
+   "aloud_min": 36,
+   "silent_min": 21
+  },
+  {
+   "n": 6,
+   "label": "BOOK VI",
+   "title": "Salut au Monde!",
+   "words": 2726,
+   "aloud_min": 18,
+   "silent_min": 11
+  },
+  {
+   "n": 7,
+   "label": "BOOK VII",
+   "title": "Song of the Open Road",
+   "words": 2716,
+   "aloud_min": 18,
+   "silent_min": 11
+  },
+  {
+   "n": 8,
+   "label": "BOOK VIII",
+   "title": "Crossing Brooklyn Ferry",
+   "words": 1804,
+   "aloud_min": 12,
+   "silent_min": 7
+  },
+  {
+   "n": 9,
+   "label": "BOOK IX",
+   "title": "Song of the Answerer",
+   "words": 1201,
+   "aloud_min": 8,
+   "silent_min": 5
+  },
+  {
+   "n": 10,
+   "label": "BOOK X",
+   "title": "Our Old Feuillage",
+   "words": 1549,
+   "aloud_min": 10,
+   "silent_min": 6
+  },
+  {
+   "n": 11,
+   "label": "BOOK XI",
+   "title": "A Song of Joys",
+   "words": 1991,
+   "aloud_min": 13,
+   "silent_min": 8
+  },
+  {
+   "n": 12,
+   "label": "BOOK XII",
+   "title": "Song of the Broad-Axe",
+   "words": 2947,
+   "aloud_min": 20,
+   "silent_min": 12
+  },
+  {
+   "n": 13,
+   "label": "BOOK XIII",
+   "title": "Song of the Exposition",
+   "words": 2385,
+   "aloud_min": 16,
+   "silent_min": 10
+  },
+  {
+   "n": 14,
+   "label": "BOOK XIV",
+   "title": "Song of the Redwood-Tree",
+   "words": 1076,
+   "aloud_min": 7,
+   "silent_min": 4
+  },
+  {
+   "n": 15,
+   "label": "BOOK XV",
+   "title": "A Song for Occupations",
+   "words": 2212,
+   "aloud_min": 15,
+   "silent_min": 9
+  },
+  {
+   "n": 16,
+   "label": "BOOK XVI",
+   "title": "A Song of the Rolling Earth",
+   "words": 1546,
+   "aloud_min": 10,
+   "silent_min": 6
+  },
+  {
+   "n": 17,
+   "label": "BOOK XVII.",
+   "title": "BIRDS OF PASSAGE",
+   "words": 3535,
+   "aloud_min": 24,
+   "silent_min": 14
+  },
+  {
+   "n": 18,
+   "label": "BOOK XVIII",
+   "title": "A Broadway Pageant",
+   "words": 944,
+   "aloud_min": 6,
+   "silent_min": 4
+  },
+  {
+   "n": 19,
+   "label": "BOOK XIX.",
+   "title": "SEA-DRIFT",
+   "words": 3857,
+   "aloud_min": 26,
+   "silent_min": 15
+  },
+  {
+   "n": 20,
+   "label": "BOOK XX.",
+   "title": "BY THE ROADSIDE",
+   "words": 2575,
+   "aloud_min": 17,
+   "silent_min": 10
+  },
+  {
+   "n": 21,
+   "label": "BOOK XXI.",
+   "title": "DRUM-TAPS",
+   "words": 11068,
+   "aloud_min": 74,
+   "silent_min": 44
+  },
+  {
+   "n": 22,
+   "label": "BOOK XXII.",
+   "title": "MEMORIES OF PRESIDENT LINCOLN",
+   "words": 2560,
+   "aloud_min": 17,
+   "silent_min": 10
+  },
+  {
+   "n": 23,
+   "label": "BOOK XXIII",
+   "title": "By Blue Ontario’s Shore",
+   "words": 4013,
+   "aloud_min": 27,
+   "silent_min": 16
+  },
+  {
+   "n": 24,
+   "label": "BOOK XXIV.",
+   "title": "AUTUMN RIVULETS",
+   "words": 10032,
+   "aloud_min": 67,
+   "silent_min": 40
+  },
+  {
+   "n": 25,
+   "label": "BOOK XXV",
+   "title": "Proud Music of the Storm",
+   "words": 1507,
+   "aloud_min": 10,
+   "silent_min": 6
+  },
+  {
+   "n": 26,
+   "label": "BOOK XXVI",
+   "title": "Passage to India",
+   "words": 2273,
+   "aloud_min": 15,
+   "silent_min": 9
+  },
+  {
+   "n": 27,
+   "label": "BOOK XXVII",
+   "title": "Prayer of Columbus",
+   "words": 579,
+   "aloud_min": 4,
+   "silent_min": 2
+  },
+  {
+   "n": 28,
+   "label": "BOOK XXVIII",
+   "title": "The Sleepers",
+   "words": 2456,
+   "aloud_min": 16,
+   "silent_min": 10
+  },
+  {
+   "n": 29,
+   "label": "BOOK XXIX",
+   "title": "To Think of Time",
+   "words": 1574,
+   "aloud_min": 10,
+   "silent_min": 6
+  },
+  {
+   "n": 30,
+   "label": "BOOK XXX.",
+   "title": "WHISPERS OF HEAVENLY DEATH",
+   "words": 2605,
+   "aloud_min": 17,
+   "silent_min": 10
+  },
+  {
+   "n": 31,
+   "label": "BOOK XXXI",
+   "title": "Thou Mother with Thy Equal Brood",
+   "words": 1571,
+   "aloud_min": 10,
+   "silent_min": 6
+  },
+  {
+   "n": 32,
+   "label": "BOOK XXXII.",
+   "title": "FROM NOON TO STARRY NIGHT",
+   "words": 5397,
+   "aloud_min": 36,
+   "silent_min": 22
+  },
+  {
+   "n": 33,
+   "label": "BOOK XXXIII.",
+   "title": "SONGS OF PARTING",
+   "words": 3762,
+   "aloud_min": 25,
+   "silent_min": 15
+  },
+  {
+   "n": 34,
+   "label": "BOOK XXXIV.",
+   "title": "SANDS AT SEVENTY",
+   "words": 8846,
+   "aloud_min": 59,
+   "silent_min": 35
+  }
+ ],
+ "first_line": "One’s-self I sing, a simple separate person, Yet utter the word Democratic, the word En-Masse.",
+ "arc": {
+  "points": [
+   0.451,
+   0.436,
+   0.409,
+   0.373,
+   0.308,
+   0.144,
+   -0.044,
+   -0.332,
+   -0.591,
+   -0.841,
+   -1.003,
+   -1.11,
+   -1.178,
+   -1.155,
+   -0.958,
+   -0.701,
+   -0.314,
+   0.1,
+   0.544,
+   0.813,
+   1.003,
+   1.176,
+   1.264,
+   1.299,
+   1.348,
+   1.286,
+   1.148,
+   0.989,
+   1.014,
+   1.077,
+   1.14,
+   1.27,
+   1.398,
+   1.433,
+   1.497,
+   1.611,
+   1.697,
+   1.617,
+   1.543,
+   1.459,
+   1.29,
+   1.032,
+   0.8,
+   0.519,
+   0.168,
+   -0.156,
+   -0.376,
+   -0.604,
+   -0.917,
+   -1.209,
+   -1.389,
+   -1.552,
+   -1.639,
+   -1.721,
+   -1.782,
+   -1.878,
+   -1.947,
+   -1.882,
+   -1.76,
+   -1.702,
+   -1.603,
+   -1.536,
+   -1.366,
+   -1.245,
+   -1.106,
+   -0.948,
+   -0.831,
+   -0.683,
+   -0.446,
+   -0.272,
+   -0.105,
+   0.017,
+   0.197,
+   0.365,
+   0.408,
+   0.439,
+   0.396,
+   0.264,
+   0.179,
+   0.187,
+   0.194,
+   0.141,
+   0.116,
+   0.223,
+   0.353,
+   0.468,
+   0.655,
+   0.769,
+   0.748,
+   0.712,
+   0.683,
+   0.579,
+   0.383,
+   0.149,
+   -0.068,
+   -0.386,
+   -0.534,
+   -0.651,
+   -0.798,
+   -0.963
+  ],
+  "chapter_marks": [
+   0.0,
+   2.07,
+   4.6,
+   17.56,
+   21.99,
+   26.3,
+   28.5,
+   30.69,
+   32.15,
+   33.12,
+   34.37,
+   35.98,
+   38.35,
+   40.28,
+   41.15,
+   42.93,
+   44.18,
+   47.03,
+   47.8,
+   50.91,
+   52.99,
+   61.92,
+   63.99,
+   67.23,
+   75.33,
+   76.54,
+   78.38,
+   78.84,
+   80.83,
+   82.1,
+   84.2,
+   85.47,
+   89.82,
+   92.86
+  ],
+  "method": "VADER sentence sentiment, 100 equal slices, smoothed, z-scored"
+ },
+ "cast": {
+  "nodes": [
+   {
+    "id": "America",
+    "mentions": 78,
+    "first_chapter": 1,
+    "by_chapter": [
+     4,
+     3,
+     0,
+     1,
+     3,
+     3,
+     0,
+     0,
+     0,
+     1,
+     2,
+     2,
+     4,
+     2,
+     0,
+     0,
+     4,
+     1,
+     1,
+     1,
+     3,
+     0,
+     13,
+     6,
+     0,
+     2,
+     0,
+     0,
+     0,
+     0,
+     2,
+     0,
+     9,
+     11
+    ]
+   },
+   {
+    "id": "Nature",
+    "mentions": 60,
+    "first_chapter": 1,
+    "by_chapter": [
+     1,
+     1,
+     1,
+     7,
+     0,
+     0,
+     2,
+     0,
+     0,
+     0,
+     0,
+     2,
+     0,
+     5,
+     0,
+     0,
+     4,
+     0,
+     2,
+     3,
+     4,
+     0,
+     3,
+     5,
+     3,
+     3,
+     0,
+     0,
+     0,
+     0,
+     1,
+     3,
+     3,
+     7
+    ]
+   },
+   {
+    "id": "Manhattan",
+    "mentions": 28,
+    "first_chapter": 3,
+    "by_chapter": [
+     0,
+     0,
+     2,
+     0,
+     1,
+     0,
+     0,
+     3,
+     0,
+     0,
+     0,
+     1,
+     0,
+     0,
+     0,
+     0,
+     2,
+     3,
+     0,
+     0,
+     12,
+     1,
+     1,
+     2,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "id": "President",
+    "mentions": 20,
+    "first_chapter": 2,
+    "by_chapter": [
+     0,
+     1,
+     2,
+     0,
+     1,
+     0,
+     0,
+     0,
+     1,
+     0,
+     0,
+     1,
+     0,
+     0,
+     3,
+     0,
+     0,
+     0,
+     0,
+     5,
+     0,
+     0,
+     0,
+     1,
+     0,
+     0,
+     0,
+     0,
+     2,
+     1,
+     0,
+     1,
+     1,
+     0
+    ]
+   },
+   {
+    "id": "Asia",
+    "mentions": 19,
+    "first_chapter": 4,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     1,
+     0,
+     4,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     1,
+     1,
+     0,
+     0,
+     0,
+     2,
+     0,
+     0,
+     0,
+     0,
+     1,
+     0,
+     1,
+     4,
+     0,
+     0,
+     1,
+     0,
+     1,
+     1,
+     0,
+     1
+    ]
+   },
+   {
+    "id": "Paumanok",
+    "mentions": 19,
+    "first_chapter": 2,
+    "by_chapter": [
+     0,
+     3,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     1,
+     2,
+     1,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     7,
+     0,
+     2,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     1,
+     0,
+     0,
+     2
+    ]
+   },
+   {
+    "id": "California",
+    "mentions": 17,
+    "first_chapter": 2,
+    "by_chapter": [
+     0,
+     1,
+     1,
+     2,
+     2,
+     0,
+     0,
+     0,
+     0,
+     3,
+     0,
+     0,
+     1,
+     2,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     2,
+     0,
+     1,
+     1,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     1
+    ]
+   }
+  ],
+  "edges": [
+   {
+    "a": "California",
+    "b": "Paumanok",
+    "w": 3
+   },
+   {
+    "a": "America",
+    "b": "Asia",
+    "w": 3
+   },
+   {
+    "a": "America",
+    "b": "California",
+    "w": 2
+   },
+   {
+    "a": "America",
+    "b": "Nature",
+    "w": 2
+   }
+  ],
+  "method": "Name mentions; two characters are linked when named in the same paragraph (2+ times). Names found automatically: the most-named capitalised words, which can include places."
+ }
+}

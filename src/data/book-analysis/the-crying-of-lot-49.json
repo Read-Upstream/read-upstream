@@ -1,0 +1,786 @@
+{
+ "slug": "the-crying-of-lot-49",
+ "source": {
+  "name": "HathiTrust",
+  "id": "mdp.39015035329427",
+  "title": "The crying of lot 49.",
+  "url": "https://babel.hathitrust.org/cgi/pt?id=mdp.39015035329427",
+  "edition": "1966"
+ },
+ "method": "word-counts",
+ "auto": true,
+ "role": "page",
+ "label": null,
+ "words": 47086,
+ "sentences": 3397,
+ "pages": 180,
+ "hours_silent": 3.1,
+ "hours_aloud": 5.2,
+ "difficulty": {
+  "fk_grade": 6.6,
+  "words_per_sentence": 13.9,
+  "median_sentence": null,
+  "long_sentence_share": null,
+  "syllables_per_word": 1.42
+ },
+ "dialogue_share": null,
+ "generated": "2026-12-10",
+ "vocabulary": {
+  "unique_words": 7393,
+  "ttr_1000": 0.478,
+  "rare_share": 0.0487,
+  "distinctive": [
+   {
+    "w": "inquired",
+    "n": 9
+   },
+   {
+    "w": "smog",
+    "n": 8
+   },
+   {
+    "w": "shrugged",
+    "n": 9
+   },
+   {
+    "w": "freeway",
+    "n": 16
+   },
+   {
+    "w": "muted",
+    "n": 9
+   },
+   {
+    "w": "paperback",
+    "n": 11
+   },
+   {
+    "w": "stared",
+    "n": 10
+   },
+   {
+    "w": "horn",
+    "n": 32
+   },
+   {
+    "w": "presently",
+    "n": 11
+   },
+   {
+    "w": "yelled",
+    "n": 11
+   },
+   {
+    "w": "sailor",
+    "n": 11
+   },
+   {
+    "w": "smiled",
+    "n": 13
+   },
+   {
+    "w": "stamp",
+    "n": 23
+   },
+   {
+    "w": "shrink",
+    "n": 9
+   },
+   {
+    "w": "metaphor",
+    "n": 8
+   },
+   {
+    "w": "stamps",
+    "n": 10
+   },
+   {
+    "w": "postal",
+    "n": 10
+   },
+   {
+    "w": "awhile",
+    "n": 8
+   },
+   {
+    "w": "wondered",
+    "n": 16
+   },
+   {
+    "w": "shades",
+    "n": 10
+   },
+   {
+    "w": "hung",
+    "n": 15
+   },
+   {
+    "w": "someday",
+    "n": 10
+   },
+   {
+    "w": "bones",
+    "n": 18
+   },
+   {
+    "w": "miracle",
+    "n": 11
+   }
+  ],
+  "words_to_know": [
+   {
+    "w": "inquired",
+    "n": 9
+   },
+   {
+    "w": "couriers",
+    "n": 6
+   },
+   {
+    "w": "nymph",
+    "n": 5
+   },
+   {
+    "w": "gazing",
+    "n": 5
+   },
+   {
+    "w": "entropy",
+    "n": 5
+   },
+   {
+    "w": "doodling",
+    "n": 5
+   },
+   {
+    "w": "broads",
+    "n": 5
+   },
+   {
+    "w": "virtuous",
+    "n": 4
+   },
+   {
+    "w": "tryst",
+    "n": 4
+   },
+   {
+    "w": "skein",
+    "n": 4
+   },
+   {
+    "w": "probate",
+    "n": 4
+   },
+   {
+    "w": "hopelessly",
+    "n": 4
+   },
+   {
+    "w": "hallowed",
+    "n": 4
+   },
+   {
+    "w": "earring",
+    "n": 4
+   },
+   {
+    "w": "couplet",
+    "n": 4
+   },
+   {
+    "w": "watermark",
+    "n": 3
+   },
+   {
+    "w": "transistor",
+    "n": 3
+   },
+   {
+    "w": "teeming",
+    "n": 3
+   },
+   {
+    "w": "tapestry",
+    "n": 3
+   },
+   {
+    "w": "swivel",
+    "n": 3
+   },
+   {
+    "w": "spectra",
+    "n": 3
+   },
+   {
+    "w": "someplace",
+    "n": 3
+   },
+   {
+    "w": "slacks",
+    "n": 3
+   },
+   {
+    "w": "roared",
+    "n": 3
+   },
+   {
+    "w": "puzzled",
+    "n": 3
+   },
+   {
+    "w": "pornographic",
+    "n": 3
+   },
+   {
+    "w": "pondered",
+    "n": 3
+   },
+   {
+    "w": "plugging",
+    "n": 3
+   },
+   {
+    "w": "nodding",
+    "n": 3
+   },
+   {
+    "w": "mohair",
+    "n": 3
+   }
+  ]
+ },
+ "arc": {
+  "points": [
+   -2.369,
+   -2.218,
+   -2.012,
+   -1.795,
+   -1.466,
+   -0.848,
+   -0.383,
+   -0.156,
+   0.143,
+   0.378,
+   0.594,
+   0.672,
+   0.597,
+   0.214,
+   -0.313,
+   -0.814,
+   -1.142,
+   -1.547,
+   -1.72,
+   -1.821,
+   -1.841,
+   -1.75,
+   -1.473,
+   -1.052,
+   -0.669,
+   -0.471,
+   -0.274,
+   -0.283,
+   -0.452,
+   -0.642,
+   -0.768,
+   -0.939,
+   -1.063,
+   -1.079,
+   -0.946,
+   -0.657,
+   -0.361,
+   -0.043,
+   0.267,
+   0.407,
+   0.602,
+   0.715,
+   0.72,
+   0.709,
+   0.464,
+   0.151,
+   0.01,
+   -0.102,
+   -0.006,
+   -0.019,
+   -0.149,
+   -0.215,
+   -0.258,
+   -0.182,
+   0.09,
+   0.164,
+   0.259,
+   0.235,
+   0.315,
+   0.638,
+   0.93,
+   1.118,
+   1.282,
+   1.308,
+   1.434,
+   1.491,
+   1.465,
+   1.388,
+   1.219,
+   1.106,
+   1.097,
+   1.169,
+   1.258,
+   1.249,
+   1.292,
+   1.43,
+   1.672,
+   1.77,
+   1.754,
+   1.659,
+   1.422,
+   1.191,
+   1.027,
+   0.855,
+   0.665,
+   0.277,
+   -0.093,
+   -0.343,
+   -0.57,
+   -0.709,
+   -0.726,
+   -0.71,
+   -0.761,
+   -0.752,
+   -0.65,
+   -0.464,
+   -0.375,
+   -0.246,
+   -0.098,
+   -0.077
+  ],
+  "chapter_marks": [],
+  "method": "VADER word sentiment on each page's word counts (no text), 100 equal slices, smoothed, z-scored"
+ },
+ "cast": {
+  "nodes": [
+   {
+    "id": "Oedipa",
+    "mentions": 311,
+    "first_chapter": 1,
+    "by_chapter": [
+     18,
+     47,
+     36,
+     17,
+     35,
+     31,
+     25,
+     51,
+     29,
+     22
+    ]
+   },
+   {
+    "id": "Metzger",
+    "mentions": 144,
+    "first_chapter": 1,
+    "by_chapter": [
+     5,
+     55,
+     49,
+     17,
+     8,
+     1,
+     0,
+     5,
+     1,
+     3
+    ]
+   },
+   {
+    "id": "Mucho",
+    "mentions": 58,
+    "first_chapter": 1,
+    "by_chapter": [
+     21,
+     0,
+     5,
+     0,
+     1,
+     6,
+     1,
+     21,
+     1,
+     2
+    ]
+   },
+   {
+    "id": "San",
+    "mentions": 49,
+    "first_chapter": 1,
+    "by_chapter": [
+     5,
+     2,
+     8,
+     1,
+     3,
+     9,
+     1,
+     3,
+     0,
+     17
+    ]
+   },
+   {
+    "id": "Bortz",
+    "mentions": 45,
+    "first_chapter": 6,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     3,
+     0,
+     2,
+     33,
+     7
+    ]
+   },
+   {
+    "id": "Tristero",
+    "mentions": 45,
+    "first_chapter": 2,
+    "by_chapter": [
+     0,
+     2,
+     2,
+     0,
+     1,
+     0,
+     0,
+     0,
+     15,
+     25
+    ]
+   },
+   {
+    "id": "Inverarity",
+    "mentions": 36,
+    "first_chapter": 1,
+    "by_chapter": [
+     3,
+     7,
+     8,
+     1,
+     4,
+     0,
+     1,
+     0,
+     0,
+     12
+    ]
+   },
+   {
+    "id": "Hilarius",
+    "mentions": 35,
+    "first_chapter": 1,
+    "by_chapter": [
+     5,
+     0,
+     0,
+     0,
+     1,
+     0,
+     1,
+     26,
+     1,
+     1
+    ]
+   },
+   {
+    "id": "Narciso",
+    "mentions": 32,
+    "first_chapter": 1,
+    "by_chapter": [
+     5,
+     2,
+     3,
+     1,
+     2,
+     5,
+     1,
+     2,
+     0,
+     11
+    ]
+   },
+   {
+    "id": "Presso",
+    "mentions": 32,
+    "first_chapter": 2,
+    "by_chapter": [
+     0,
+     1,
+     28,
+     3,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "id": "Thurn",
+    "mentions": 32,
+    "first_chapter": 4,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     5,
+     3,
+     4,
+     1,
+     0,
+     17,
+     2
+    ]
+   },
+   {
+    "id": "Pierce",
+    "mentions": 31,
+    "first_chapter": 1,
+    "by_chapter": [
+     16,
+     1,
+     2,
+     1,
+     1,
+     0,
+     4,
+     0,
+     0,
+     6
+    ]
+   }
+  ],
+  "edges": [
+   {
+    "a": "Metzger",
+    "b": "Oedipa",
+    "w": 48
+   },
+   {
+    "a": "Narciso",
+    "b": "San",
+    "w": 26
+   },
+   {
+    "a": "Oedipa",
+    "b": "San",
+    "w": 25
+   },
+   {
+    "a": "Inverarity",
+    "b": "Oedipa",
+    "w": 22
+   },
+   {
+    "a": "Narciso",
+    "b": "Oedipa",
+    "w": 18
+   },
+   {
+    "a": "Bortz",
+    "b": "Oedipa",
+    "w": 18
+   },
+   {
+    "a": "Inverarity",
+    "b": "Metzger",
+    "w": 17
+   },
+   {
+    "a": "Mucho",
+    "b": "Oedipa",
+    "w": 16
+   },
+   {
+    "a": "Hilarius",
+    "b": "Oedipa",
+    "w": 13
+   },
+   {
+    "a": "Metzger",
+    "b": "San",
+    "w": 13
+   },
+   {
+    "a": "Oedipa",
+    "b": "Thurn",
+    "w": 13
+   },
+   {
+    "a": "Oedipa",
+    "b": "Pierce",
+    "w": 12
+   },
+   {
+    "a": "Metzger",
+    "b": "Pierce",
+    "w": 11
+   },
+   {
+    "a": "Metzger",
+    "b": "Narciso",
+    "w": 11
+   },
+   {
+    "a": "Inverarity",
+    "b": "San",
+    "w": 11
+   },
+   {
+    "a": "Inverarity",
+    "b": "Narciso",
+    "w": 11
+   },
+   {
+    "a": "Metzger",
+    "b": "Mucho",
+    "w": 10
+   },
+   {
+    "a": "Oedipa",
+    "b": "Tristero",
+    "w": 10
+   },
+   {
+    "a": "Inverarity",
+    "b": "Pierce",
+    "w": 9
+   },
+   {
+    "a": "Metzger",
+    "b": "Presso",
+    "w": 9
+   },
+   {
+    "a": "Bortz",
+    "b": "Tristero",
+    "w": 9
+   },
+   {
+    "a": "Mucho",
+    "b": "San",
+    "w": 8
+   },
+   {
+    "a": "Oedipa",
+    "b": "Presso",
+    "w": 8
+   },
+   {
+    "a": "San",
+    "b": "Tristero",
+    "w": 8
+   },
+   {
+    "a": "Bortz",
+    "b": "Thurn",
+    "w": 8
+   },
+   {
+    "a": "Mucho",
+    "b": "Pierce",
+    "w": 7
+   },
+   {
+    "a": "Hilarius",
+    "b": "Mucho",
+    "w": 7
+   },
+   {
+    "a": "Mucho",
+    "b": "Narciso",
+    "w": 7
+   },
+   {
+    "a": "Pierce",
+    "b": "San",
+    "w": 7
+   },
+   {
+    "a": "Narciso",
+    "b": "Pierce",
+    "w": 7
+   },
+   {
+    "a": "Narciso",
+    "b": "Tristero",
+    "w": 7
+   },
+   {
+    "a": "Thurn",
+    "b": "Tristero",
+    "w": 6
+   },
+   {
+    "a": "Inverarity",
+    "b": "Tristero",
+    "w": 6
+   },
+   {
+    "a": "Inverarity",
+    "b": "Presso",
+    "w": 5
+   },
+   {
+    "a": "Metzger",
+    "b": "Tristero",
+    "w": 5
+   },
+   {
+    "a": "Hilarius",
+    "b": "Metzger",
+    "w": 4
+   },
+   {
+    "a": "Hilarius",
+    "b": "Pierce",
+    "w": 3
+   },
+   {
+    "a": "Mucho",
+    "b": "Thurn",
+    "w": 3
+   },
+   {
+    "a": "Pierce",
+    "b": "Tristero",
+    "w": 3
+   },
+   {
+    "a": "Bortz",
+    "b": "San",
+    "w": 3
+   },
+   {
+    "a": "Bortz",
+    "b": "Narciso",
+    "w": 3
+   },
+   {
+    "a": "Bortz",
+    "b": "Metzger",
+    "w": 3
+   },
+   {
+    "a": "Bortz",
+    "b": "Inverarity",
+    "w": 3
+   }
+  ],
+  "slices": 10,
+  "method": "The most-named proper nouns in HathiTrust's per-page word counts (can include places). Two are linked when named on the same page 3+ times. Columns are tenths of the book."
+ }
+}

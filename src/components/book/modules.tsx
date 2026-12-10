@@ -257,7 +257,9 @@ export function FitModule({ ctx }: ModuleProps) {
   const { estimated, readHours } = wordsOf(ctx);
   const rows: [string, string | null][] = [
     ["Length", an
-      ? `${an.words.toLocaleString()} words in ${an.chapters?.length ?? "?"} chapters`
+      ? an.chapters?.length
+        ? `${an.words.toLocaleString()} words in ${an.chapters.length} chapters`
+        : `About ${an.words.toLocaleString()} words${an.pages ? ` on ${an.pages.toLocaleString()} pages` : ""}`
       : g?.facts
         ? `${g.facts.pages} pages (${g.facts.edition}), ${g.facts.chapters} chapters${g.facts.parts ? `. ${g.facts.parts}` : ""}`
         : ctx.enrich?.pages
@@ -304,7 +306,8 @@ export function DifficultyModule({ ctx }: ModuleProps) {
     <div>
       <Heading>How hard is the prose?</Heading>
       <p className="mt-2 max-w-2xl text-fg-muted">
-        {an.difficulty.words_per_sentence.toFixed(0)} words per sentence on average, {Math.round(an.dialogue_share * 100)}% of the book in dialogue, and{" "}
+        {an.difficulty.words_per_sentence.toFixed(0)} words per sentence on average,{" "}
+        {an.dialogue_share !== null ? `${Math.round(an.dialogue_share * 100)}% of the book in dialogue, ` : ""}and{" "}
         {(an.vocabulary.rare_share * 100).toFixed(1)}% of words rare in today&rsquo;s English.
       </p>
       <div className="mt-4">
@@ -505,10 +508,14 @@ export function MoodArcModule({ ctx, open = false }: ModuleProps & { open?: bool
     <details className="card p-5" open={open}>
       <summary className="cursor-pointer font-semibold">The mood of the story, first page to last (spoilers)</summary>
       <div className="mt-4">
-        <MoodArc points={arc.points} marks={arc.chapter_marks} />
+        <MoodArc points={arc.points} marks={arc.chapter_marks} byPage={ctx.analysis?.method === "word-counts"} />
       </div>
     </details>
   );
+}
+
+function ordinalTenth(n: number | null) {
+  return n ? ["1st", "2nd", "3rd"][n - 1] ?? `${n}th` : "?";
 }
 
 export function CastModule({ ctx }: ModuleProps) {
@@ -518,7 +525,7 @@ export function CastModule({ ctx }: ModuleProps) {
     <div>
       <Heading>Who&rsquo;s who</Heading>
       <div className="mt-4 grid gap-8 lg:grid-cols-[3fr_2fr]">
-        <CastNetwork nodes={cast.nodes} edges={cast.edges} />
+        <CastNetwork nodes={cast.nodes} edges={cast.edges} unit={cast.slices ? "pages" : "paragraphs"} />
         <table className="w-full self-start text-sm">
           <caption className="sr-only">Characters by how often they are named</caption>
           <thead>
@@ -533,12 +540,15 @@ export function CastModule({ ctx }: ModuleProps) {
               <tr key={n.id} className="border-b border-line">
                 <td className="py-1.5">{n.id}</td>
                 <td className="py-1.5 text-right tabular-nums">{n.mentions}</td>
-                <td className="py-1.5 text-right tabular-nums">ch. {n.first_chapter}</td>
+                <td className="py-1.5 text-right tabular-nums">{cast.slices ? `${ordinalTenth(n.first_chapter)} tenth` : `ch. ${n.first_chapter}`}</td>
               </tr>
             ))}
           </tbody>
         </table>
       </div>
+      {(ctx.analysis?.auto || cast.slices) && (
+        <p className="mt-3 text-sm text-fg-muted">Names found automatically, so a place can slip in. {cast.slices ? "Linked when named on the same page." : "Linked when named in the same paragraph."}</p>
+      )}
       {ctx.b.slug === "the-great-gatsby" && (
         <p className="mt-3 text-sm text-fg-muted">Nick tells the story, so he is mostly &ldquo;I&rdquo; and looks smaller here than he is.</p>
       )}
@@ -576,8 +586,10 @@ export function VocabSheetLink({ ctx }: ModuleProps) {
 export function PresenceModule({ ctx }: ModuleProps) {
   const an = ctx.analysis;
   const nodes = an?.cast?.nodes.slice(0, 10);
-  const chapters = an?.chapters;
+  const slices = an?.cast?.slices;
+  const chapters = an?.chapters?.length ? an.chapters : slices ? Array.from({ length: slices }, (_, i) => ({ n: i + 1 })) : null;
   if (!nodes || nodes.length < 3 || !chapters) return null;
+  const unit = slices && !an?.chapters?.length ? "tenth of the book" : "chapter";
   const max = Math.max(...nodes.flatMap((n) => n.by_chapter));
   const cell = Math.max(10, Math.min(22, Math.floor(560 / chapters.length)));
   const L = 120;
@@ -585,7 +597,7 @@ export function PresenceModule({ ctx }: ModuleProps) {
   const H = nodes.length * 20 + 24;
   return (
     <div>
-      <Heading sub="Darker squares: named more often in that chapter. Spoils who comes and goes.">Who appears when</Heading>
+      <Heading sub={`Darker squares: named more often in that ${unit === "chapter" ? "chapter" : "part"}. Spoils who comes and goes.`}>Who appears when</Heading>
       <figure className="mt-4 overflow-x-auto">
         <svg viewBox={`0 0 ${W} ${H}`} width={W} height={H} role="img" aria-label="Character presence by chapter">
           {nodes.map((n, r) => (
@@ -602,7 +614,7 @@ export function PresenceModule({ ctx }: ModuleProps) {
                   fill={v ? "var(--accent)" : "var(--line)"}
                   opacity={v ? 0.2 + 0.8 * Math.sqrt(v / max) : 0.5}
                 >
-                  <title>{`${n.id}, chapter ${c + 1}: named ${v} times`}</title>
+                  <title>{`${n.id}, ${unit} ${c + 1}: named ${v} times`}</title>
                 </rect>
               ))}
             </g>
@@ -613,7 +625,7 @@ export function PresenceModule({ ctx }: ModuleProps) {
             ) : null,
           )}
         </svg>
-        <figcaption className="text-xs text-fg-muted">Rows: the ten most-named characters. Columns: chapters.</figcaption>
+        <figcaption className="text-xs text-fg-muted">Rows: the ten most-named characters. Columns: {unit === "chapter" ? "chapters" : "tenths of the book"}.</figcaption>
       </figure>
     </div>
   );
@@ -734,7 +746,8 @@ export function AboutModule({ ctx }: ModuleProps) {
               <li>Rare words: share of words used less than once per million words of modern English (wordfreq).</li>
               {an.arc && <li>Mood: {an.arc.method}.</li>}
               {an.cast && <li>Characters: {an.cast.method}</li>}
-              <li>Code: <a className="link" href={`${SITE.repo}/blob/main/scripts/analyze_text.py`}>scripts/analyze_text.py</a>. We store numbers, never the text.</li>
+              {an.method === "word-counts" && <li>Source: HathiTrust&rsquo;s per-page word counts for a scanned edition. We never see the text.</li>}
+              <li>Code: <a className="link" href={`${SITE.repo}/blob/main/scripts/${an.method === "word-counts" ? "analyze_features" : "analyze_text"}.py`}>scripts/{an.method === "word-counts" ? "analyze_features" : "analyze_text"}.py</a>. We store numbers, never the text.</li>
             </ul>
           </>
         )}

@@ -1,0 +1,726 @@
+{
+ "slug": "the-book-of-disquiet",
+ "source": {
+  "name": "HathiTrust",
+  "id": "mdp.49015001275040",
+  "title": "The book of disquiet /",
+  "url": "https://babel.hathitrust.org/cgi/pt?id=mdp.49015001275040",
+  "edition": "1991"
+ },
+ "method": "word-counts",
+ "auto": true,
+ "role": "page",
+ "label": null,
+ "words": 111650,
+ "sentences": 5784,
+ "pages": 312,
+ "hours_silent": 7.4,
+ "hours_aloud": 12.4,
+ "difficulty": {
+  "fk_grade": 8.9,
+  "words_per_sentence": 19.3,
+  "median_sentence": null,
+  "long_sentence_share": null,
+  "syllables_per_word": 1.43
+ },
+ "dialogue_share": null,
+ "generated": "2026-12-10",
+ "vocabulary": {
+  "unique_words": 9047,
+  "ttr_1000": 0.413,
+  "rare_share": 0.0327,
+  "distinctive": [
+   {
+    "w": "gilds",
+    "n": 8
+   },
+   {
+    "w": "tedium",
+    "n": 72
+   },
+   {
+    "w": "prolix",
+    "n": 9
+   },
+   {
+    "w": "tremulous",
+    "n": 12
+   },
+   {
+    "w": "torpor",
+    "n": 14
+   },
+   {
+    "w": "unreality",
+    "n": 10
+   },
+   {
+    "w": "banality",
+    "n": 13
+   },
+   {
+    "w": "quotidian",
+    "n": 8
+   },
+   {
+    "w": "monotony",
+    "n": 26
+   },
+   {
+    "w": "disillusion",
+    "n": 11
+   },
+   {
+    "w": "sensations",
+    "n": 70
+   },
+   {
+    "w": "brusque",
+    "n": 8
+   },
+   {
+    "w": "renunciation",
+    "n": 12
+   },
+   {
+    "w": "bookkeeper",
+    "n": 19
+   },
+   {
+    "w": "unhappily",
+    "n": 8
+   },
+   {
+    "w": "sleepiness",
+    "n": 8
+   },
+   {
+    "w": "sensibility",
+    "n": 34
+   },
+   {
+    "w": "repose",
+    "n": 12
+   },
+   {
+    "w": "anguished",
+    "n": 8
+   },
+   {
+    "w": "unconsciousness",
+    "n": 10
+   },
+   {
+    "w": "anguish",
+    "n": 44
+   },
+   {
+    "w": "banal",
+    "n": 14
+   },
+   {
+    "w": "monotonous",
+    "n": 14
+   },
+   {
+    "w": "tenderness",
+    "n": 27
+   }
+  ],
+  "words_to_know": [
+   {
+    "w": "tedium",
+    "n": 72
+   },
+   {
+    "w": "sensations",
+    "n": 70
+   },
+   {
+    "w": "sensibility",
+    "n": 34
+   },
+   {
+    "w": "tenderness",
+    "n": 27
+   },
+   {
+    "w": "monotony",
+    "n": 26
+   },
+   {
+    "w": "bookkeeper",
+    "n": 19
+   },
+   {
+    "w": "dreamer",
+    "n": 17
+   },
+   {
+    "w": "metaphysical",
+    "n": 16
+   },
+   {
+    "w": "nonexistent",
+    "n": 15
+   },
+   {
+    "w": "metaphysics",
+    "n": 15
+   },
+   {
+    "w": "amuse",
+    "n": 15
+   },
+   {
+    "w": "torpor",
+    "n": 14
+   },
+   {
+    "w": "monotonous",
+    "n": 14
+   },
+   {
+    "w": "inert",
+    "n": 14
+   },
+   {
+    "w": "banal",
+    "n": 14
+   },
+   {
+    "w": "tranquility",
+    "n": 13
+   },
+   {
+    "w": "nocturnal",
+    "n": 13
+   },
+   {
+    "w": "contemplation",
+    "n": 13
+   },
+   {
+    "w": "banality",
+    "n": 13
+   },
+   {
+    "w": "tremulous",
+    "n": 12
+   },
+   {
+    "w": "repose",
+    "n": 12
+   },
+   {
+    "w": "renunciation",
+    "n": 12
+   },
+   {
+    "w": "reeds",
+    "n": 11
+   },
+   {
+    "w": "disillusion",
+    "n": 11
+   },
+   {
+    "w": "unreality",
+    "n": 10
+   },
+   {
+    "w": "unconsciousness",
+    "n": 10
+   },
+   {
+    "w": "reread",
+    "n": 10
+   },
+   {
+    "w": "nothingness",
+    "n": 10
+   },
+   {
+    "w": "lucid",
+    "n": 10
+   },
+   {
+    "w": "inertia",
+    "n": 10
+   }
+  ]
+ },
+ "arc": {
+  "points": [
+   0.041,
+   0.06,
+   0.15,
+   0.175,
+   0.176,
+   0.16,
+   0.219,
+   0.487,
+   0.706,
+   0.871,
+   0.938,
+   0.909,
+   0.946,
+   0.981,
+   0.899,
+   0.811,
+   0.596,
+   0.543,
+   0.469,
+   0.475,
+   0.439,
+   0.33,
+   0.27,
+   0.312,
+   0.402,
+   0.48,
+   0.429,
+   0.406,
+   0.394,
+   0.528,
+   0.731,
+   0.893,
+   0.896,
+   0.758,
+   0.721,
+   0.734,
+   0.747,
+   0.674,
+   0.479,
+   0.218,
+   -0.032,
+   -0.194,
+   -0.249,
+   -0.457,
+   -0.732,
+   -1.013,
+   -1.195,
+   -1.299,
+   -1.324,
+   -1.346,
+   -1.348,
+   -1.403,
+   -1.383,
+   -1.315,
+   -1.245,
+   -1.227,
+   -1.208,
+   -1.264,
+   -1.291,
+   -1.28,
+   -1.196,
+   -1.114,
+   -0.976,
+   -0.799,
+   -0.498,
+   -0.105,
+   0.36,
+   0.782,
+   1.195,
+   1.523,
+   1.92,
+   2.228,
+   2.467,
+   2.481,
+   2.286,
+   2.002,
+   1.651,
+   1.205,
+   0.801,
+   0.327,
+   -0.078,
+   -0.487,
+   -0.749,
+   -0.974,
+   -1.142,
+   -1.17,
+   -1.119,
+   -1.06,
+   -1.005,
+   -1.065,
+   -1.038,
+   -1.027,
+   -0.942,
+   -0.839,
+   -0.808,
+   -0.777,
+   -0.797,
+   -0.798,
+   -0.689,
+   -0.621
+  ],
+  "chapter_marks": [],
+  "method": "VADER word sentiment on each page's word counts (no text), 100 equal slices, smoothed, z-scored"
+ },
+ "cast": {
+  "nodes": [
+   {
+    "id": "Pessoa",
+    "mentions": 175,
+    "first_chapter": 1,
+    "by_chapter": [
+     155,
+     2,
+     3,
+     0,
+     4,
+     1,
+     2,
+     3,
+     1,
+     4
+    ]
+   },
+   {
+    "id": "Lisbon",
+    "mentions": 57,
+    "first_chapter": 1,
+    "by_chapter": [
+     28,
+     8,
+     6,
+     7,
+     1,
+     0,
+     2,
+     0,
+     0,
+     5
+    ]
+   },
+   {
+    "id": "Rua",
+    "mentions": 39,
+    "first_chapter": 1,
+    "by_chapter": [
+     5,
+     5,
+     18,
+     5,
+     4,
+     1,
+     0,
+     0,
+     0,
+     1
+    ]
+   },
+   {
+    "id": "Fernando",
+    "mentions": 35,
+    "first_chapter": 1,
+    "by_chapter": [
+     25,
+     0,
+     1,
+     0,
+     4,
+     1,
+     1,
+     1,
+     0,
+     2
+    ]
+   },
+   {
+    "id": "Douradores",
+    "mentions": 24,
+    "first_chapter": 2,
+    "by_chapter": [
+     0,
+     2,
+     12,
+     5,
+     4,
+     0,
+     0,
+     0,
+     0,
+     1
+    ]
+   },
+   {
+    "id": "Campos",
+    "mentions": 21,
+    "first_chapter": 1,
+    "by_chapter": [
+     19,
+     0,
+     1,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     1
+    ]
+   },
+   {
+    "id": "Soares",
+    "mentions": 20,
+    "first_chapter": 1,
+    "by_chapter": [
+     8,
+     0,
+     1,
+     1,
+     5,
+     1,
+     0,
+     1,
+     1,
+     2
+    ]
+   },
+   {
+    "id": "Moreira",
+    "mentions": 20,
+    "first_chapter": 2,
+    "by_chapter": [
+     0,
+     5,
+     3,
+     6,
+     6,
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "id": "Portugal",
+    "mentions": 19,
+    "first_chapter": 1,
+    "by_chapter": [
+     17,
+     0,
+     0,
+     0,
+     1,
+     0,
+     0,
+     0,
+     0,
+     1
+    ]
+   },
+   {
+    "id": "Caeiro",
+    "mentions": 18,
+    "first_chapter": 1,
+    "by_chapter": [
+     16,
+     0,
+     0,
+     1,
+     0,
+     0,
+     0,
+     0,
+     0,
+     1
+    ]
+   },
+   {
+    "id": "Alvaro",
+    "mentions": 18,
+    "first_chapter": 1,
+    "by_chapter": [
+     16,
+     0,
+     1,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     1
+    ]
+   },
+   {
+    "id": "Tagus",
+    "mentions": 17,
+    "first_chapter": 1,
+    "by_chapter": [
+     8,
+     3,
+     0,
+     3,
+     1,
+     2,
+     0,
+     0,
+     0,
+     0
+    ]
+   }
+  ],
+  "edges": [
+   {
+    "a": "Fernando",
+    "b": "Pessoa",
+    "w": 25
+   },
+   {
+    "a": "Lisbon",
+    "b": "Pessoa",
+    "w": 19
+   },
+   {
+    "a": "Douradores",
+    "b": "Rua",
+    "w": 16
+   },
+   {
+    "a": "Pessoa",
+    "b": "Soares",
+    "w": 15
+   },
+   {
+    "a": "Pessoa",
+    "b": "Portugal",
+    "w": 12
+   },
+   {
+    "a": "Fernando",
+    "b": "Soares",
+    "w": 11
+   },
+   {
+    "a": "Campos",
+    "b": "Pessoa",
+    "w": 11
+   },
+   {
+    "a": "Alvaro",
+    "b": "Pessoa",
+    "w": 11
+   },
+   {
+    "a": "Alvaro",
+    "b": "Campos",
+    "w": 11
+   },
+   {
+    "a": "Fernando",
+    "b": "Lisbon",
+    "w": 9
+   },
+   {
+    "a": "Caeiro",
+    "b": "Pessoa",
+    "w": 9
+   },
+   {
+    "a": "Lisbon",
+    "b": "Portugal",
+    "w": 8
+   },
+   {
+    "a": "Caeiro",
+    "b": "Campos",
+    "w": 8
+   },
+   {
+    "a": "Alvaro",
+    "b": "Caeiro",
+    "w": 8
+   },
+   {
+    "a": "Lisbon",
+    "b": "Rua",
+    "w": 8
+   },
+   {
+    "a": "Campos",
+    "b": "Lisbon",
+    "w": 6
+   },
+   {
+    "a": "Alvaro",
+    "b": "Lisbon",
+    "w": 6
+   },
+   {
+    "a": "Pessoa",
+    "b": "Rua",
+    "w": 6
+   },
+   {
+    "a": "Moreira",
+    "b": "Rua",
+    "w": 6
+   },
+   {
+    "a": "Caeiro",
+    "b": "Lisbon",
+    "w": 5
+   },
+   {
+    "a": "Campos",
+    "b": "Portugal",
+    "w": 5
+   },
+   {
+    "a": "Alvaro",
+    "b": "Portugal",
+    "w": 5
+   },
+   {
+    "a": "Douradores",
+    "b": "Lisbon",
+    "w": 5
+   },
+   {
+    "a": "Lisbon",
+    "b": "Moreira",
+    "w": 5
+   },
+   {
+    "a": "Douradores",
+    "b": "Moreira",
+    "w": 5
+   },
+   {
+    "a": "Fernando",
+    "b": "Portugal",
+    "w": 4
+   },
+   {
+    "a": "Lisbon",
+    "b": "Soares",
+    "w": 4
+   },
+   {
+    "a": "Campos",
+    "b": "Rua",
+    "w": 4
+   },
+   {
+    "a": "Alvaro",
+    "b": "Rua",
+    "w": 4
+   },
+   {
+    "a": "Caeiro",
+    "b": "Portugal",
+    "w": 3
+   },
+   {
+    "a": "Lisbon",
+    "b": "Tagus",
+    "w": 3
+   }
+  ],
+  "slices": 10,
+  "method": "The most-named proper nouns in HathiTrust's per-page word counts (can include places). Two are linked when named on the same page 3+ times. Columns are tenths of the book."
+ }
+}

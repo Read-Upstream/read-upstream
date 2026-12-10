@@ -1,0 +1,761 @@
+{
+ "slug": "children-of-crisis",
+ "source": {
+  "name": "HathiTrust",
+  "id": "mdp.39015000685878",
+  "title": "Children of crisis; a study of courage and fear.",
+  "url": "https://babel.hathitrust.org/cgi/pt?id=mdp.39015000685878",
+  "edition": "1967"
+ },
+ "method": "word-counts",
+ "auto": true,
+ "role": "page",
+ "label": null,
+ "words": 145333,
+ "sentences": 7727,
+ "pages": 420,
+ "hours_silent": 9.7,
+ "hours_aloud": 16.1,
+ "difficulty": {
+  "fk_grade": 8.3,
+  "words_per_sentence": 18.8,
+  "median_sentence": null,
+  "long_sentence_share": null,
+  "syllables_per_word": 1.41
+ },
+ "dialogue_share": null,
+ "generated": "2026-12-10",
+ "vocabulary": {
+  "unique_words": 9228,
+  "ttr_1000": 0.42,
+  "rare_share": 0.0165,
+  "distinctive": [
+   {
+    "w": "segregationists",
+    "n": 35
+   },
+   {
+    "w": "integrationist",
+    "n": 13
+   },
+   {
+    "w": "desegregated",
+    "n": 27
+   },
+   {
+    "w": "segregationist",
+    "n": 35
+   },
+   {
+    "w": "desegregation",
+    "n": 91
+   },
+   {
+    "w": "nigra",
+    "n": 23
+   },
+   {
+    "w": "sharecroppers",
+    "n": 10
+   },
+   {
+    "w": "niggers",
+    "n": 38
+   },
+   {
+    "w": "mobs",
+    "n": 47
+   },
+   {
+    "w": "psychoanalytic",
+    "n": 14
+   },
+   {
+    "w": "crayons",
+    "n": 17
+   },
+   {
+    "w": "nigger",
+    "n": 37
+   },
+   {
+    "w": "apathetic",
+    "n": 9
+   },
+   {
+    "w": "delinquency",
+    "n": 10
+   },
+   {
+    "w": "youths",
+    "n": 43
+   },
+   {
+    "w": "psychiatrists",
+    "n": 19
+   },
+   {
+    "w": "nonviolent",
+    "n": 11
+   },
+   {
+    "w": "clinician",
+    "n": 9
+   },
+   {
+    "w": "whites",
+    "n": 95
+   },
+   {
+    "w": "segregation",
+    "n": 31
+   },
+   {
+    "w": "apathy",
+    "n": 14
+   },
+   {
+    "w": "nervousness",
+    "n": 8
+   },
+   {
+    "w": "psychiatrist",
+    "n": 36
+   },
+   {
+    "w": "fearful",
+    "n": 25
+   }
+  ],
+  "words_to_know": [
+   {
+    "w": "desegregation",
+    "n": 91
+   },
+   {
+    "w": "niggers",
+    "n": 38
+   },
+   {
+    "w": "segregationist",
+    "n": 35
+   },
+   {
+    "w": "desegregated",
+    "n": 27
+   },
+   {
+    "w": "nigra",
+    "n": 23
+   },
+   {
+    "w": "psychiatrists",
+    "n": 19
+   },
+   {
+    "w": "crayons",
+    "n": 17
+   },
+   {
+    "w": "psychoanalytic",
+    "n": 14
+   },
+   {
+    "w": "apathy",
+    "n": 14
+   },
+   {
+    "w": "nonviolent",
+    "n": 11
+   },
+   {
+    "w": "sharecroppers",
+    "n": 10
+   },
+   {
+    "w": "delinquency",
+    "n": 10
+   },
+   {
+    "w": "sheriffs",
+    "n": 9
+   },
+   {
+    "w": "clinician",
+    "n": 9
+   },
+   {
+    "w": "apathetic",
+    "n": 9
+   },
+   {
+    "w": "scorn",
+    "n": 8
+   },
+   {
+    "w": "nervousness",
+    "n": 8
+   },
+   {
+    "w": "timid",
+    "n": 7
+   },
+   {
+    "w": "thirties",
+    "n": 7
+   },
+   {
+    "w": "schoolchildren",
+    "n": 7
+   },
+   {
+    "w": "nonviolence",
+    "n": 7
+   },
+   {
+    "w": "demonstrators",
+    "n": 7
+   },
+   {
+    "w": "delinquent",
+    "n": 7
+   },
+   {
+    "w": "bigot",
+    "n": 7
+   },
+   {
+    "w": "unfriendly",
+    "n": 6
+   },
+   {
+    "w": "sociologists",
+    "n": 6
+   },
+   {
+    "w": "psychopathology",
+    "n": 6
+   },
+   {
+    "w": "picketing",
+    "n": 6
+   },
+   {
+    "w": "picket",
+    "n": 6
+   },
+   {
+    "w": "marshals",
+    "n": 6
+   }
+  ]
+ },
+ "arc": {
+  "points": [
+   -0.168,
+   -0.109,
+   0.004,
+   0.115,
+   0.195,
+   0.328,
+   0.529,
+   0.813,
+   1.052,
+   1.266,
+   1.406,
+   1.4,
+   1.283,
+   1.132,
+   0.924,
+   0.665,
+   0.375,
+   0.131,
+   -0.086,
+   -0.256,
+   -0.306,
+   -0.194,
+   -0.028,
+   0.139,
+   0.304,
+   0.446,
+   0.573,
+   0.711,
+   0.843,
+   0.924,
+   0.931,
+   0.949,
+   1.016,
+   1.057,
+   1.101,
+   1.087,
+   1.029,
+   1.024,
+   1.084,
+   1.144,
+   1.181,
+   1.167,
+   1.175,
+   1.132,
+   1.129,
+   1.11,
+   1.069,
+   0.975,
+   0.886,
+   0.789,
+   0.721,
+   0.631,
+   0.592,
+   0.538,
+   0.525,
+   0.403,
+   0.317,
+   0.206,
+   0.101,
+   -0.057,
+   -0.125,
+   -0.141,
+   -0.136,
+   -0.139,
+   -0.035,
+   -0.047,
+   -0.06,
+   -0.117,
+   -0.133,
+   -0.285,
+   -0.507,
+   -0.71,
+   -0.928,
+   -1.238,
+   -1.414,
+   -1.506,
+   -1.54,
+   -1.548,
+   -1.427,
+   -1.288,
+   -1.184,
+   -1.047,
+   -0.807,
+   -0.634,
+   -0.572,
+   -0.491,
+   -0.48,
+   -0.559,
+   -0.661,
+   -0.794,
+   -0.948,
+   -1.183,
+   -1.412,
+   -1.584,
+   -1.865,
+   -2.133,
+   -2.258,
+   -2.385,
+   -2.485,
+   -2.615
+  ],
+  "chapter_marks": [],
+  "method": "VADER word sentiment on each page's word counts (no text), 100 equal slices, smoothed, z-scored"
+ },
+ "cast": {
+  "nodes": [
+   {
+    "id": "Negro",
+    "mentions": 490,
+    "first_chapter": 1,
+    "by_chapter": [
+     30,
+     50,
+     31,
+     52,
+     44,
+     23,
+     35,
+     31,
+     93,
+     101
+    ]
+   },
+   {
+    "id": "South",
+    "mentions": 229,
+    "first_chapter": 1,
+    "by_chapter": [
+     59,
+     12,
+     8,
+     13,
+     14,
+     28,
+     41,
+     11,
+     15,
+     28
+    ]
+   },
+   {
+    "id": "John",
+    "mentions": 140,
+    "first_chapter": 1,
+    "by_chapter": [
+     1,
+     0,
+     70,
+     20,
+     0,
+     0,
+     0,
+     24,
+     8,
+     17
+    ]
+   },
+   {
+    "id": "Ruby",
+    "mentions": 135,
+    "first_chapter": 2,
+    "by_chapter": [
+     0,
+     106,
+     23,
+     0,
+     0,
+     0,
+     0,
+     1,
+     1,
+     4
+    ]
+   },
+   {
+    "id": "Mississippi",
+    "mentions": 100,
+    "first_chapter": 1,
+    "by_chapter": [
+     14,
+     9,
+     5,
+     1,
+     17,
+     15,
+     8,
+     5,
+     8,
+     18
+    ]
+   },
+   {
+    "id": "York",
+    "mentions": 86,
+    "first_chapter": 1,
+    "by_chapter": [
+     2,
+     0,
+     1,
+     5,
+     1,
+     2,
+     1,
+     6,
+     1,
+     67
+    ]
+   },
+   {
+    "id": "Orleans",
+    "mentions": 82,
+    "first_chapter": 1,
+    "by_chapter": [
+     18,
+     15,
+     9,
+     2,
+     3,
+     0,
+     1,
+     10,
+     6,
+     18
+    ]
+   },
+   {
+    "id": "Atlanta",
+    "mentions": 68,
+    "first_chapter": 1,
+    "by_chapter": [
+     10,
+     2,
+     13,
+     10,
+     15,
+     3,
+     0,
+     4,
+     5,
+     6
+    ]
+   },
+   {
+    "id": "Tessie",
+    "mentions": 66,
+    "first_chapter": 1,
+    "by_chapter": [
+     1,
+     0,
+     65,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "id": "Jimmie",
+    "mentions": 57,
+    "first_chapter": 2,
+    "by_chapter": [
+     0,
+     53,
+     0,
+     0,
+     0,
+     0,
+     3,
+     0,
+     1,
+     0
+    ]
+   },
+   {
+    "id": "George",
+    "mentions": 47,
+    "first_chapter": 1,
+    "by_chapter": [
+     2,
+     0,
+     0,
+     39,
+     1,
+     1,
+     1,
+     0,
+     0,
+     3
+    ]
+   },
+   {
+    "id": "Lois",
+    "mentions": 46,
+    "first_chapter": 1,
+    "by_chapter": [
+     2,
+     0,
+     0,
+     44,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   }
+  ],
+  "edges": [
+   {
+    "a": "Negro",
+    "b": "South",
+    "w": 66
+   },
+   {
+    "a": "Mississippi",
+    "b": "Negro",
+    "w": 42
+   },
+   {
+    "a": "Mississippi",
+    "b": "South",
+    "w": 39
+   },
+   {
+    "a": "Negro",
+    "b": "Orleans",
+    "w": 36
+   },
+   {
+    "a": "Atlanta",
+    "b": "Negro",
+    "w": 33
+   },
+   {
+    "a": "John",
+    "b": "Negro",
+    "w": 27
+   },
+   {
+    "a": "Orleans",
+    "b": "South",
+    "w": 21
+   },
+   {
+    "a": "Negro",
+    "b": "Ruby",
+    "w": 20
+   },
+   {
+    "a": "Atlanta",
+    "b": "South",
+    "w": 18
+   },
+   {
+    "a": "John",
+    "b": "South",
+    "w": 17
+   },
+   {
+    "a": "Atlanta",
+    "b": "Orleans",
+    "w": 16
+   },
+   {
+    "a": "George",
+    "b": "Negro",
+    "w": 15
+   },
+   {
+    "a": "Mississippi",
+    "b": "Orleans",
+    "w": 15
+   },
+   {
+    "a": "South",
+    "b": "York",
+    "w": 14
+   },
+   {
+    "a": "George",
+    "b": "Lois",
+    "w": 12
+   },
+   {
+    "a": "Jimmie",
+    "b": "Ruby",
+    "w": 12
+   },
+   {
+    "a": "John",
+    "b": "Orleans",
+    "w": 12
+   },
+   {
+    "a": "Negro",
+    "b": "York",
+    "w": 12
+   },
+   {
+    "a": "Atlanta",
+    "b": "John",
+    "w": 11
+   },
+   {
+    "a": "Orleans",
+    "b": "Ruby",
+    "w": 10
+   },
+   {
+    "a": "George",
+    "b": "South",
+    "w": 9
+   },
+   {
+    "a": "Atlanta",
+    "b": "Mississippi",
+    "w": 9
+   },
+   {
+    "a": "Jimmie",
+    "b": "Negro",
+    "w": 9
+   },
+   {
+    "a": "John",
+    "b": "York",
+    "w": 9
+   },
+   {
+    "a": "John",
+    "b": "Mississippi",
+    "w": 8
+   },
+   {
+    "a": "Orleans",
+    "b": "York",
+    "w": 6
+   },
+   {
+    "a": "Lois",
+    "b": "Negro",
+    "w": 6
+   },
+   {
+    "a": "Lois",
+    "b": "South",
+    "w": 5
+   },
+   {
+    "a": "Negro",
+    "b": "Tessie",
+    "w": 5
+   },
+   {
+    "a": "Mississippi",
+    "b": "Ruby",
+    "w": 5
+   },
+   {
+    "a": "Orleans",
+    "b": "Tessie",
+    "w": 5
+   },
+   {
+    "a": "Mississippi",
+    "b": "York",
+    "w": 5
+   },
+   {
+    "a": "George",
+    "b": "John",
+    "w": 4
+   },
+   {
+    "a": "Atlanta",
+    "b": "York",
+    "w": 4
+   },
+   {
+    "a": "Jimmie",
+    "b": "Orleans",
+    "w": 4
+   },
+   {
+    "a": "George",
+    "b": "York",
+    "w": 4
+   },
+   {
+    "a": "Jimmie",
+    "b": "South",
+    "w": 3
+   },
+   {
+    "a": "Mississippi",
+    "b": "Tessie",
+    "w": 3
+   }
+  ],
+  "slices": 10,
+  "method": "The most-named proper nouns in HathiTrust's per-page word counts (can include places). Two are linked when named on the same page 3+ times. Columns are tenths of the book."
+ }
+}

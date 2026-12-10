@@ -1,0 +1,359 @@
+{
+ "slug": "the-denial-of-death",
+ "source": {
+  "name": "HathiTrust",
+  "id": "mdp.39015057711601",
+  "title": "The denial of death.",
+  "url": "https://babel.hathitrust.org/cgi/pt?id=mdp.39015057711601",
+  "edition": "1973"
+ },
+ "method": "word-counts",
+ "auto": true,
+ "role": "page",
+ "label": null,
+ "words": 28871,
+ "sentences": 2001,
+ "pages": 173,
+ "hours_silent": 1.9,
+ "hours_aloud": 3.2,
+ "difficulty": {
+  "fk_grade": 7.4,
+  "words_per_sentence": 14.4,
+  "median_sentence": null,
+  "long_sentence_share": null,
+  "syllables_per_word": 1.47
+ },
+ "dialogue_share": null,
+ "generated": "2026-12-10",
+ "vocabulary": {
+  "unique_words": 3795,
+  "ttr_1000": 0.397,
+  "rare_share": 0.0179,
+  "distinctive": [
+   {
+    "w": "orgastic",
+    "n": 10
+   },
+   {
+    "w": "unlived",
+    "n": 10
+   },
+   {
+    "w": "helplessness",
+    "n": 19
+   },
+   {
+    "w": "excitation",
+    "n": 24
+   },
+   {
+    "w": "dying",
+    "n": 426
+   },
+   {
+    "w": "sensations",
+    "n": 18
+   },
+   {
+    "w": "surrendering",
+    "n": 9
+   },
+   {
+    "w": "dialogues",
+    "n": 11
+   },
+   {
+    "w": "mourning",
+    "n": 30
+   },
+   {
+    "w": "endings",
+    "n": 21
+   },
+   {
+    "w": "organism",
+    "n": 21
+   },
+   {
+    "w": "morbid",
+    "n": 8
+   },
+   {
+    "w": "contraction",
+    "n": 11
+   },
+   {
+    "w": "involuntary",
+    "n": 8
+   },
+   {
+    "w": "inhibit",
+    "n": 8
+   },
+   {
+    "w": "mythology",
+    "n": 15
+   },
+   {
+    "w": "selves",
+    "n": 9
+   },
+   {
+    "w": "shrinking",
+    "n": 8
+   },
+   {
+    "w": "continuity",
+    "n": 16
+   },
+   {
+    "w": "perceptions",
+    "n": 12
+   },
+   {
+    "w": "helpless",
+    "n": 12
+   },
+   {
+    "w": "sadness",
+    "n": 16
+   },
+   {
+    "w": "willingness",
+    "n": 13
+   },
+   {
+    "w": "myth",
+    "n": 21
+   }
+  ],
+  "words_to_know": [
+   {
+    "w": "excitation",
+    "n": 24
+   },
+   {
+    "w": "helplessness",
+    "n": 19
+   },
+   {
+    "w": "sensations",
+    "n": 18
+   },
+   {
+    "w": "dialogues",
+    "n": 11
+   },
+   {
+    "w": "surrendering",
+    "n": 9
+   },
+   {
+    "w": "morbid",
+    "n": 8
+   },
+   {
+    "w": "eruptive",
+    "n": 7
+   },
+   {
+    "w": "visceral",
+    "n": 5
+   },
+   {
+    "w": "evoke",
+    "n": 5
+   },
+   {
+    "w": "contractions",
+    "n": 5
+   },
+   {
+    "w": "connectedness",
+    "n": 5
+   },
+   {
+    "w": "affirmation",
+    "n": 5
+   },
+   {
+    "w": "socialized",
+    "n": 4
+   },
+   {
+    "w": "mobilizes",
+    "n": 4
+   },
+   {
+    "w": "inhibits",
+    "n": 4
+   },
+   {
+    "w": "gathers",
+    "n": 4
+   },
+   {
+    "w": "formative",
+    "n": 4
+   },
+   {
+    "w": "evokes",
+    "n": 4
+   },
+   {
+    "w": "discontinuity",
+    "n": 4
+   },
+   {
+    "w": "bravely",
+    "n": 4
+   },
+   {
+    "w": "bargains",
+    "n": 4
+   },
+   {
+    "w": "alienated",
+    "n": 4
+   },
+   {
+    "w": "unspoken",
+    "n": 3
+   },
+   {
+    "w": "unprepared",
+    "n": 3
+   },
+   {
+    "w": "unknowns",
+    "n": 3
+   },
+   {
+    "w": "unexpressed",
+    "n": 3
+   },
+   {
+    "w": "unbounded",
+    "n": 3
+   },
+   {
+    "w": "solidifying",
+    "n": 3
+   },
+   {
+    "w": "pulsation",
+    "n": 3
+   },
+   {
+    "w": "mythologies",
+    "n": 3
+   }
+  ]
+ },
+ "arc": {
+  "points": [
+   1.008,
+   0.849,
+   0.723,
+   0.618,
+   0.582,
+   0.47,
+   0.27,
+   0.054,
+   -0.147,
+   -0.288,
+   -0.341,
+   -0.378,
+   -0.419,
+   -0.509,
+   -0.545,
+   -0.527,
+   -0.49,
+   -0.525,
+   -0.565,
+   -0.631,
+   -0.708,
+   -0.789,
+   -0.892,
+   -1.025,
+   -1.17,
+   -1.37,
+   -1.489,
+   -1.566,
+   -1.619,
+   -1.651,
+   -1.658,
+   -1.644,
+   -1.539,
+   -1.432,
+   -1.202,
+   -0.968,
+   -0.765,
+   -0.531,
+   -0.341,
+   -0.13,
+   0.102,
+   0.25,
+   0.433,
+   0.53,
+   0.599,
+   0.616,
+   0.555,
+   0.54,
+   0.487,
+   0.443,
+   0.39,
+   0.276,
+   0.095,
+   -0.146,
+   -0.355,
+   -0.556,
+   -0.759,
+   -0.963,
+   -1.229,
+   -1.452,
+   -1.615,
+   -1.671,
+   -1.595,
+   -1.467,
+   -1.258,
+   -1.043,
+   -0.744,
+   -0.362,
+   0.077,
+   0.461,
+   0.803,
+   1.094,
+   1.348,
+   1.534,
+   1.663,
+   1.68,
+   1.659,
+   1.583,
+   1.564,
+   1.569,
+   1.536,
+   1.49,
+   1.468,
+   1.496,
+   1.518,
+   1.491,
+   1.384,
+   1.213,
+   1.024,
+   0.83,
+   0.642,
+   0.499,
+   0.348,
+   0.272,
+   0.269,
+   0.39,
+   0.43,
+   0.488,
+   0.6,
+   0.756
+  ],
+  "chapter_marks": [],
+  "method": "VADER word sentiment on each page's word counts (no text), 100 equal slices, smoothed, z-scored"
+ }
+}

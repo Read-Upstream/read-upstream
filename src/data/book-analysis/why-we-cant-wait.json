@@ -1,0 +1,806 @@
+{
+ "slug": "why-we-cant-wait",
+ "source": {
+  "name": "HathiTrust",
+  "id": "mdp.39015050141731",
+  "title": "Why we can't wait /",
+  "url": "https://babel.hathitrust.org/cgi/pt?id=mdp.39015050141731",
+  "edition": "1964"
+ },
+ "method": "word-counts",
+ "auto": true,
+ "role": "page",
+ "label": null,
+ "words": 49092,
+ "sentences": 2503,
+ "pages": 172,
+ "hours_silent": 3.3,
+ "hours_aloud": 5.5,
+ "difficulty": {
+  "fk_grade": 10.5,
+  "words_per_sentence": 19.6,
+  "median_sentence": null,
+  "long_sentence_share": null,
+  "syllables_per_word": 1.57
+ },
+ "dialogue_share": null,
+ "generated": "2026-12-10",
+ "vocabulary": {
+  "unique_words": 6798,
+  "ttr_1000": 0.467,
+  "rare_share": 0.0259,
+  "distinctive": [
+   {
+    "w": "segregationists",
+    "n": 12
+   },
+   {
+    "w": "tokenism",
+    "n": 11
+   },
+   {
+    "w": "segregationist",
+    "n": 11
+   },
+   {
+    "w": "nonviolence",
+    "n": 30
+   },
+   {
+    "w": "nonviolent",
+    "n": 62
+   },
+   {
+    "w": "desegregation",
+    "n": 16
+   },
+   {
+    "w": "segregation",
+    "n": 73
+   },
+   {
+    "w": "demonstrators",
+    "n": 25
+   },
+   {
+    "w": "hoses",
+    "n": 9
+   },
+   {
+    "w": "unjust",
+    "n": 23
+   },
+   {
+    "w": "jails",
+    "n": 13
+   },
+   {
+    "w": "emancipation",
+    "n": 14
+   },
+   {
+    "w": "demonstrations",
+    "n": 41
+   },
+   {
+    "w": "injustice",
+    "n": 32
+   },
+   {
+    "w": "disobedience",
+    "n": 9
+   },
+   {
+    "w": "segregated",
+    "n": 10
+   },
+   {
+    "w": "counters",
+    "n": 14
+   },
+   {
+    "w": "brutality",
+    "n": 16
+   },
+   {
+    "w": "crusade",
+    "n": 14
+   },
+   {
+    "w": "youngsters",
+    "n": 13
+   },
+   {
+    "w": "extremists",
+    "n": 10
+   },
+   {
+    "w": "extremist",
+    "n": 9
+   },
+   {
+    "w": "policemen",
+    "n": 10
+   },
+   {
+    "w": "bombings",
+    "n": 9
+   }
+  ],
+  "words_to_know": [
+   {
+    "w": "nonviolent",
+    "n": 62
+   },
+   {
+    "w": "nonviolence",
+    "n": 30
+   },
+   {
+    "w": "demonstrators",
+    "n": 25
+   },
+   {
+    "w": "desegregation",
+    "n": 16
+   },
+   {
+    "w": "emancipation",
+    "n": 14
+   },
+   {
+    "w": "jails",
+    "n": 13
+   },
+   {
+    "w": "tokenism",
+    "n": 11
+   },
+   {
+    "w": "segregationist",
+    "n": 11
+   },
+   {
+    "w": "hoses",
+    "n": 9
+   },
+   {
+    "w": "disobedience",
+    "n": 9
+   },
+   {
+    "w": "ghettos",
+    "n": 7
+   },
+   {
+    "w": "moderates",
+    "n": 6
+   },
+   {
+    "w": "inferiority",
+    "n": 6
+   },
+   {
+    "w": "atonement",
+    "n": 6
+   },
+   {
+    "w": "thirties",
+    "n": 5
+   },
+   {
+    "w": "servitude",
+    "n": 5
+   },
+   {
+    "w": "oppressor",
+    "n": 5
+   },
+   {
+    "w": "marchers",
+    "n": 5
+   },
+   {
+    "w": "injustices",
+    "n": 5
+   },
+   {
+    "w": "impatience",
+    "n": 5
+   },
+   {
+    "w": "burnings",
+    "n": 5
+   },
+   {
+    "w": "unwise",
+    "n": 4
+   },
+   {
+    "w": "untouchables",
+    "n": 4
+   },
+   {
+    "w": "ordinances",
+    "n": 4
+   },
+   {
+    "w": "oppressors",
+    "n": 4
+   },
+   {
+    "w": "moratorium",
+    "n": 4
+   },
+   {
+    "w": "militancy",
+    "n": 4
+   },
+   {
+    "w": "fountains",
+    "n": 4
+   },
+   {
+    "w": "fangs",
+    "n": 4
+   },
+   {
+    "w": "creatively",
+    "n": 4
+   }
+  ]
+ },
+ "arc": {
+  "points": [
+   -0.748,
+   -0.675,
+   -0.453,
+   -0.328,
+   -0.381,
+   -0.269,
+   -0.161,
+   -0.172,
+   -0.202,
+   -0.297,
+   -0.363,
+   -0.693,
+   -0.931,
+   -0.966,
+   -1.003,
+   -1.098,
+   -1.105,
+   -1.052,
+   -1.05,
+   -1.135,
+   -1.058,
+   -1.025,
+   -1.012,
+   -1.067,
+   -1.017,
+   -0.949,
+   -0.911,
+   -0.694,
+   -0.307,
+   0.055,
+   0.382,
+   0.684,
+   1.034,
+   1.22,
+   1.284,
+   1.179,
+   1.119,
+   0.959,
+   0.764,
+   0.59,
+   0.371,
+   0.006,
+   -0.297,
+   -0.522,
+   -0.563,
+   -0.887,
+   -1.216,
+   -1.458,
+   -1.645,
+   -1.793,
+   -1.709,
+   -1.45,
+   -1.157,
+   -0.877,
+   -0.479,
+   -0.183,
+   -0.017,
+   0.14,
+   0.223,
+   0.248,
+   0.103,
+   -0.157,
+   -0.452,
+   -0.672,
+   -0.748,
+   -0.622,
+   -0.647,
+   -0.511,
+   -0.508,
+   -0.412,
+   -0.119,
+   0.212,
+   0.441,
+   0.661,
+   0.698,
+   0.928,
+   1.104,
+   1.362,
+   1.495,
+   1.348,
+   1.156,
+   1.074,
+   1.009,
+   0.874,
+   0.607,
+   0.333,
+   0.081,
+   -0.06,
+   -0.005,
+   0.091,
+   0.2,
+   0.309,
+   0.669,
+   1.131,
+   1.585,
+   2.01,
+   2.242,
+   2.487,
+   2.773,
+   3.048
+  ],
+  "chapter_marks": [],
+  "method": "VADER word sentiment on each page's word counts (no text), 100 equal slices, smoothed, z-scored"
+ },
+ "cast": {
+  "nodes": [
+   {
+    "id": "Negro",
+    "mentions": 346,
+    "first_chapter": 1,
+    "by_chapter": [
+     50,
+     52,
+     35,
+     25,
+     12,
+     19,
+     24,
+     42,
+     47,
+     40
+    ]
+   },
+   {
+    "id": "Birmingham",
+    "mentions": 211,
+    "first_chapter": 1,
+    "by_chapter": [
+     9,
+     5,
+     44,
+     37,
+     25,
+     7,
+     38,
+     12,
+     1,
+     33
+    ]
+   },
+   {
+    "id": "Connor",
+    "mentions": 57,
+    "first_chapter": 1,
+    "by_chapter": [
+     2,
+     0,
+     15,
+     17,
+     8,
+     1,
+     12,
+     0,
+     1,
+     1
+    ]
+   },
+   {
+    "id": "Alabama",
+    "mentions": 56,
+    "first_chapter": 1,
+    "by_chapter": [
+     2,
+     0,
+     2,
+     4,
+     8,
+     5,
+     3,
+     1,
+     0,
+     31
+    ]
+   },
+   {
+    "id": "Bull",
+    "mentions": 35,
+    "first_chapter": 1,
+    "by_chapter": [
+     2,
+     0,
+     11,
+     9,
+     3,
+     0,
+     8,
+     0,
+     1,
+     1
+    ]
+   },
+   {
+    "id": "America",
+    "mentions": 33,
+    "first_chapter": 1,
+    "by_chapter": [
+     5,
+     3,
+     2,
+     2,
+     1,
+     4,
+     2,
+     6,
+     7,
+     1
+    ]
+   },
+   {
+    "id": "Kennedy",
+    "mentions": 30,
+    "first_chapter": 1,
+    "by_chapter": [
+     5,
+     1,
+     0,
+     1,
+     3,
+     0,
+     0,
+     0,
+     1,
+     19
+    ]
+   },
+   {
+    "id": "Shuttlesworth",
+    "mentions": 26,
+    "first_chapter": 3,
+    "by_chapter": [
+     0,
+     0,
+     11,
+     11,
+     1,
+     0,
+     2,
+     0,
+     0,
+     1
+    ]
+   },
+   {
+    "id": "Montgomery",
+    "mentions": 25,
+    "first_chapter": 1,
+    "by_chapter": [
+     2,
+     6,
+     5,
+     2,
+     2,
+     2,
+     1,
+     0,
+     0,
+     5
+    ]
+   },
+   {
+    "id": "Albany",
+    "mentions": 24,
+    "first_chapter": 3,
+    "by_chapter": [
+     0,
+     0,
+     16,
+     2,
+     3,
+     2,
+     0,
+     0,
+     0,
+     1
+    ]
+   },
+   {
+    "id": "Washington",
+    "mentions": 22,
+    "first_chapter": 1,
+    "by_chapter": [
+     3,
+     2,
+     0,
+     2,
+     0,
+     0,
+     0,
+     6,
+     3,
+     6
+    ]
+   },
+   {
+    "id": "Georgia",
+    "mentions": 22,
+    "first_chapter": 1,
+    "by_chapter": [
+     1,
+     0,
+     6,
+     2,
+     4,
+     2,
+     0,
+     1,
+     0,
+     6
+    ]
+   }
+  ],
+  "edges": [
+   {
+    "a": "Birmingham",
+    "b": "Negro",
+    "w": 57
+   },
+   {
+    "a": "Birmingham",
+    "b": "Connor",
+    "w": 28
+   },
+   {
+    "a": "America",
+    "b": "Negro",
+    "w": 26
+   },
+   {
+    "a": "Alabama",
+    "b": "Negro",
+    "w": 25
+   },
+   {
+    "a": "Alabama",
+    "b": "Birmingham",
+    "w": 25
+   },
+   {
+    "a": "Birmingham",
+    "b": "Bull",
+    "w": 23
+   },
+   {
+    "a": "Bull",
+    "b": "Connor",
+    "w": 23
+   },
+   {
+    "a": "Connor",
+    "b": "Negro",
+    "w": 22
+   },
+   {
+    "a": "Montgomery",
+    "b": "Negro",
+    "w": 20
+   },
+   {
+    "a": "Bull",
+    "b": "Negro",
+    "w": 18
+   },
+   {
+    "a": "Birmingham",
+    "b": "Montgomery",
+    "w": 17
+   },
+   {
+    "a": "Birmingham",
+    "b": "Shuttlesworth",
+    "w": 14
+   },
+   {
+    "a": "Kennedy",
+    "b": "Negro",
+    "w": 12
+   },
+   {
+    "a": "America",
+    "b": "Birmingham",
+    "w": 12
+   },
+   {
+    "a": "Negro",
+    "b": "Washington",
+    "w": 12
+   },
+   {
+    "a": "Birmingham",
+    "b": "Georgia",
+    "w": 12
+   },
+   {
+    "a": "Albany",
+    "b": "Negro",
+    "w": 11
+   },
+   {
+    "a": "Georgia",
+    "b": "Negro",
+    "w": 11
+   },
+   {
+    "a": "Albany",
+    "b": "Birmingham",
+    "w": 10
+   },
+   {
+    "a": "Alabama",
+    "b": "Connor",
+    "w": 9
+   },
+   {
+    "a": "Albany",
+    "b": "Georgia",
+    "w": 9
+   },
+   {
+    "a": "Alabama",
+    "b": "Montgomery",
+    "w": 9
+   },
+   {
+    "a": "Alabama",
+    "b": "Bull",
+    "w": 8
+   },
+   {
+    "a": "Georgia",
+    "b": "Montgomery",
+    "w": 8
+   },
+   {
+    "a": "Negro",
+    "b": "Shuttlesworth",
+    "w": 8
+   },
+   {
+    "a": "Birmingham",
+    "b": "Kennedy",
+    "w": 7
+   },
+   {
+    "a": "Connor",
+    "b": "Shuttlesworth",
+    "w": 7
+   },
+   {
+    "a": "Alabama",
+    "b": "Georgia",
+    "w": 7
+   },
+   {
+    "a": "America",
+    "b": "Connor",
+    "w": 6
+   },
+   {
+    "a": "America",
+    "b": "Bull",
+    "w": 6
+   },
+   {
+    "a": "Albany",
+    "b": "Montgomery",
+    "w": 6
+   },
+   {
+    "a": "Bull",
+    "b": "Shuttlesworth",
+    "w": 6
+   },
+   {
+    "a": "Birmingham",
+    "b": "Washington",
+    "w": 5
+   },
+   {
+    "a": "Connor",
+    "b": "Montgomery",
+    "w": 5
+   },
+   {
+    "a": "Alabama",
+    "b": "Shuttlesworth",
+    "w": 5
+   },
+   {
+    "a": "Alabama",
+    "b": "America",
+    "w": 4
+   },
+   {
+    "a": "Alabama",
+    "b": "Kennedy",
+    "w": 4
+   },
+   {
+    "a": "Bull",
+    "b": "Montgomery",
+    "w": 4
+   },
+   {
+    "a": "Albany",
+    "b": "Connor",
+    "w": 4
+   },
+   {
+    "a": "Connor",
+    "b": "Kennedy",
+    "w": 3
+   },
+   {
+    "a": "Bull",
+    "b": "Kennedy",
+    "w": 3
+   },
+   {
+    "a": "America",
+    "b": "Washington",
+    "w": 3
+   },
+   {
+    "a": "Connor",
+    "b": "Georgia",
+    "w": 3
+   },
+   {
+    "a": "America",
+    "b": "Georgia",
+    "w": 3
+   },
+   {
+    "a": "Alabama",
+    "b": "Albany",
+    "w": 3
+   },
+   {
+    "a": "Kennedy",
+    "b": "Montgomery",
+    "w": 3
+   },
+   {
+    "a": "Alabama",
+    "b": "Washington",
+    "w": 3
+   }
+  ],
+  "slices": 10,
+  "method": "The most-named proper nouns in HathiTrust's per-page word counts (can include places). Two are linked when named on the same page 3+ times. Columns are tenths of the book."
+ }
+}

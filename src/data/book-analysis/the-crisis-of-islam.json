@@ -1,0 +1,896 @@
+{
+ "slug": "the-crisis-of-islam",
+ "source": {
+  "name": "HathiTrust",
+  "id": "mdp.39015056269494",
+  "title": "The crisis of Islam : holy war and unholy terror /",
+  "url": "https://babel.hathitrust.org/cgi/pt?id=mdp.39015056269494",
+  "edition": "2003"
+ },
+ "method": "word-counts",
+ "auto": true,
+ "role": "page",
+ "label": null,
+ "words": 44141,
+ "sentences": 1892,
+ "pages": 220,
+ "hours_silent": 2.9,
+ "hours_aloud": 4.9,
+ "difficulty": {
+  "fk_grade": 13.0,
+  "words_per_sentence": 23.3,
+  "median_sentence": null,
+  "long_sentence_share": null,
+  "syllables_per_word": 1.66
+ },
+ "dialogue_share": null,
+ "generated": "2026-12-10",
+ "vocabulary": {
+  "unique_words": 6022,
+  "ttr_1000": 0.446,
+  "rare_share": 0.0395,
+  "distinctive": [
+   {
+    "w": "xxxii",
+    "n": 12
+   },
+   {
+    "w": "caliphs",
+    "n": 12
+   },
+   {
+    "w": "ulema",
+    "n": 8
+   },
+   {
+    "w": "xxviii",
+    "n": 11
+   },
+   {
+    "w": "xxvii",
+    "n": 8
+   },
+   {
+    "w": "fundamentalists",
+    "n": 22
+   },
+   {
+    "w": "xxiv",
+    "n": 9
+   },
+   {
+    "w": "jurists",
+    "n": 16
+   },
+   {
+    "w": "fatwa",
+    "n": 12
+   },
+   {
+    "w": "imperialists",
+    "n": 8
+   },
+   {
+    "w": "jihad",
+    "n": 66
+   },
+   {
+    "w": "infidels",
+    "n": 16
+   },
+   {
+    "w": "caliph",
+    "n": 16
+   },
+   {
+    "w": "infidel",
+    "n": 11
+   },
+   {
+    "w": "xxii",
+    "n": 8
+   },
+   {
+    "w": "mufti",
+    "n": 10
+   },
+   {
+    "w": "fundamentalism",
+    "n": 11
+   },
+   {
+    "w": "imperialism",
+    "n": 26
+   },
+   {
+    "w": "caliphate",
+    "n": 17
+   },
+   {
+    "w": "tyrants",
+    "n": 9
+   },
+   {
+    "w": "rulers",
+    "n": 41
+   },
+   {
+    "w": "fundamentalist",
+    "n": 11
+   },
+   {
+    "w": "overthrown",
+    "n": 8
+   },
+   {
+    "w": "empires",
+    "n": 11
+   }
+  ],
+  "words_to_know": [
+   {
+    "w": "fundamentalists",
+    "n": 22
+   },
+   {
+    "w": "caliphate",
+    "n": 17
+   },
+   {
+    "w": "jurists",
+    "n": 16
+   },
+   {
+    "w": "infidels",
+    "n": 16
+   },
+   {
+    "w": "caliph",
+    "n": 16
+   },
+   {
+    "w": "xxxii",
+    "n": 12
+   },
+   {
+    "w": "fatwa",
+    "n": 12
+   },
+   {
+    "w": "caliphs",
+    "n": 12
+   },
+   {
+    "w": "xxviii",
+    "n": 11
+   },
+   {
+    "w": "infidel",
+    "n": 11
+   },
+   {
+    "w": "fundamentalist",
+    "n": 11
+   },
+   {
+    "w": "fundamentalism",
+    "n": 11
+   },
+   {
+    "w": "mufti",
+    "n": 10
+   },
+   {
+    "w": "tyrants",
+    "n": 9
+   },
+   {
+    "w": "xxvii",
+    "n": 8
+   },
+   {
+    "w": "ulema",
+    "n": 8
+   },
+   {
+    "w": "overthrown",
+    "n": 8
+   },
+   {
+    "w": "imperialists",
+    "n": 8
+   },
+   {
+    "w": "waged",
+    "n": 7
+   },
+   {
+    "w": "unbelievers",
+    "n": 7
+   },
+   {
+    "w": "apostates",
+    "n": 7
+   },
+   {
+    "w": "xxiii",
+    "n": 6
+   },
+   {
+    "w": "polity",
+    "n": 6
+   },
+   {
+    "w": "evoked",
+    "n": 6
+   },
+   {
+    "w": "complicity",
+    "n": 6
+   },
+   {
+    "w": "apostasy",
+    "n": 6
+   },
+   {
+    "w": "xviii",
+    "n": 5
+   },
+   {
+    "w": "variously",
+    "n": 5
+   },
+   {
+    "w": "religiously",
+    "n": 5
+   },
+   {
+    "w": "modernity",
+    "n": 5
+   }
+  ]
+ },
+ "arc": {
+  "points": [
+   0.252,
+   0.319,
+   0.256,
+   0.224,
+   0.223,
+   0.242,
+   0.158,
+   0.199,
+   0.307,
+   0.473,
+   0.582,
+   0.793,
+   1.069,
+   1.265,
+   1.41,
+   1.557,
+   1.59,
+   1.555,
+   1.502,
+   1.358,
+   1.173,
+   0.815,
+   0.485,
+   0.202,
+   -0.028,
+   -0.203,
+   -0.351,
+   -0.505,
+   -0.559,
+   -0.571,
+   -0.472,
+   -0.29,
+   -0.129,
+   -0.002,
+   0.117,
+   0.203,
+   0.334,
+   0.443,
+   0.571,
+   0.71,
+   0.818,
+   0.91,
+   1.024,
+   1.087,
+   1.196,
+   1.237,
+   1.202,
+   1.096,
+   0.946,
+   0.74,
+   0.608,
+   0.477,
+   0.444,
+   0.368,
+   0.306,
+   0.317,
+   0.352,
+   0.399,
+   0.451,
+   0.462,
+   0.397,
+   0.271,
+   0.178,
+   0.133,
+   0.08,
+   0.069,
+   0.076,
+   0.147,
+   0.207,
+   0.317,
+   0.433,
+   0.509,
+   0.538,
+   0.526,
+   0.38,
+   0.165,
+   -0.161,
+   -0.511,
+   -0.795,
+   -1.111,
+   -1.447,
+   -1.823,
+   -2.172,
+   -2.346,
+   -2.434,
+   -2.388,
+   -2.244,
+   -2.157,
+   -2.031,
+   -1.836,
+   -1.637,
+   -1.402,
+   -1.242,
+   -1.118,
+   -1.077,
+   -1.192,
+   -1.206,
+   -1.228,
+   -1.288,
+   -1.292
+  ],
+  "chapter_marks": [],
+  "method": "VADER word sentiment on each page's word counts (no text), 100 equal slices, smoothed, z-scored"
+ },
+ "cast": {
+  "nodes": [
+   {
+    "id": "Islam",
+    "mentions": 162,
+    "first_chapter": 1,
+    "by_chapter": [
+     22,
+     32,
+     26,
+     18,
+     3,
+     10,
+     2,
+     15,
+     11,
+     23
+    ]
+   },
+   {
+    "id": "Middle",
+    "mentions": 98,
+    "first_chapter": 1,
+    "by_chapter": [
+     17,
+     4,
+     3,
+     10,
+     9,
+     12,
+     15,
+     7,
+     3,
+     18
+    ]
+   },
+   {
+    "id": "United",
+    "mentions": 83,
+    "first_chapter": 1,
+    "by_chapter": [
+     5,
+     2,
+     2,
+     0,
+     19,
+     19,
+     26,
+     2,
+     0,
+     8
+    ]
+   },
+   {
+    "id": "America",
+    "mentions": 81,
+    "first_chapter": 1,
+    "by_chapter": [
+     1,
+     1,
+     1,
+     0,
+     20,
+     28,
+     8,
+     3,
+     1,
+     18
+    ]
+   },
+   {
+    "id": "Arabia",
+    "mentions": 68,
+    "first_chapter": 1,
+    "by_chapter": [
+     16,
+     9,
+     1,
+     5,
+     4,
+     2,
+     6,
+     10,
+     0,
+     15
+    ]
+   },
+   {
+    "id": "East",
+    "mentions": 66,
+    "first_chapter": 1,
+    "by_chapter": [
+     11,
+     5,
+     5,
+     6,
+     3,
+     4,
+     11,
+     4,
+     3,
+     14
+    ]
+   },
+   {
+    "id": "Israel",
+    "mentions": 65,
+    "first_chapter": 1,
+    "by_chapter": [
+     2,
+     1,
+     1,
+     0,
+     4,
+     19,
+     20,
+     5,
+     5,
+     8
+    ]
+   },
+   {
+    "id": "Iran",
+    "mentions": 54,
+    "first_chapter": 1,
+    "by_chapter": [
+     4,
+     5,
+     7,
+     0,
+     7,
+     17,
+     3,
+     2,
+     3,
+     6
+    ]
+   },
+   {
+    "id": "Iraq",
+    "mentions": 48,
+    "first_chapter": 1,
+    "by_chapter": [
+     12,
+     3,
+     0,
+     1,
+     6,
+     6,
+     9,
+     4,
+     1,
+     6
+    ]
+   },
+   {
+    "id": "Egypt",
+    "mentions": 45,
+    "first_chapter": 1,
+    "by_chapter": [
+     2,
+     1,
+     11,
+     3,
+     9,
+     3,
+     6,
+     6,
+     2,
+     2
+    ]
+   },
+   {
+    "id": "Turkey",
+    "mentions": 36,
+    "first_chapter": 1,
+    "by_chapter": [
+     5,
+     5,
+     3,
+     1,
+     4,
+     3,
+     5,
+     4,
+     2,
+     4
+    ]
+   },
+   {
+    "id": "Union",
+    "mentions": 35,
+    "first_chapter": 2,
+    "by_chapter": [
+     0,
+     1,
+     3,
+     0,
+     9,
+     9,
+     3,
+     2,
+     1,
+     7
+    ]
+   }
+  ],
+  "edges": [
+   {
+    "a": "East",
+    "b": "Middle",
+    "w": 40
+   },
+   {
+    "a": "Islam",
+    "b": "Middle",
+    "w": 25
+   },
+   {
+    "a": "East",
+    "b": "Islam",
+    "w": 22
+   },
+   {
+    "a": "Arabia",
+    "b": "Islam",
+    "w": 22
+   },
+   {
+    "a": "America",
+    "b": "Islam",
+    "w": 18
+   },
+   {
+    "a": "America",
+    "b": "United",
+    "w": 17
+   },
+   {
+    "a": "Middle",
+    "b": "United",
+    "w": 16
+   },
+   {
+    "a": "Iran",
+    "b": "Iraq",
+    "w": 16
+   },
+   {
+    "a": "Islam",
+    "b": "United",
+    "w": 15
+   },
+   {
+    "a": "Arabia",
+    "b": "Middle",
+    "w": 14
+   },
+   {
+    "a": "Iraq",
+    "b": "Middle",
+    "w": 14
+   },
+   {
+    "a": "Egypt",
+    "b": "Israel",
+    "w": 14
+   },
+   {
+    "a": "Israel",
+    "b": "Middle",
+    "w": 14
+   },
+   {
+    "a": "Iran",
+    "b": "Middle",
+    "w": 13
+   },
+   {
+    "a": "Arabia",
+    "b": "East",
+    "w": 13
+   },
+   {
+    "a": "Iran",
+    "b": "Islam",
+    "w": 13
+   },
+   {
+    "a": "Israel",
+    "b": "United",
+    "w": 13
+   },
+   {
+    "a": "Iraq",
+    "b": "Islam",
+    "w": 12
+   },
+   {
+    "a": "Egypt",
+    "b": "Middle",
+    "w": 12
+   },
+   {
+    "a": "Egypt",
+    "b": "Iraq",
+    "w": 12
+   },
+   {
+    "a": "Egypt",
+    "b": "Islam",
+    "w": 12
+   },
+   {
+    "a": "Egypt",
+    "b": "United",
+    "w": 12
+   },
+   {
+    "a": "America",
+    "b": "Middle",
+    "w": 12
+   },
+   {
+    "a": "Arabia",
+    "b": "Egypt",
+    "w": 11
+   },
+   {
+    "a": "Middle",
+    "b": "Union",
+    "w": 11
+   },
+   {
+    "a": "Arabia",
+    "b": "Iraq",
+    "w": 10
+   },
+   {
+    "a": "Arabia",
+    "b": "United",
+    "w": 10
+   },
+   {
+    "a": "Iraq",
+    "b": "Israel",
+    "w": 10
+   },
+   {
+    "a": "East",
+    "b": "United",
+    "w": 10
+   },
+   {
+    "a": "East",
+    "b": "Union",
+    "w": 10
+   },
+   {
+    "a": "Arabia",
+    "b": "Israel",
+    "w": 9
+   },
+   {
+    "a": "Egypt",
+    "b": "Iran",
+    "w": 9
+   },
+   {
+    "a": "Union",
+    "b": "United",
+    "w": 9
+   },
+   {
+    "a": "America",
+    "b": "Israel",
+    "w": 9
+   },
+   {
+    "a": "Iran",
+    "b": "United",
+    "w": 9
+   },
+   {
+    "a": "Iraq",
+    "b": "United",
+    "w": 9
+   },
+   {
+    "a": "Islam",
+    "b": "Turkey",
+    "w": 8
+   },
+   {
+    "a": "East",
+    "b": "Israel",
+    "w": 8
+   },
+   {
+    "a": "East",
+    "b": "Egypt",
+    "w": 8
+   },
+   {
+    "a": "Iran",
+    "b": "Israel",
+    "w": 8
+   },
+   {
+    "a": "Islam",
+    "b": "Union",
+    "w": 8
+   },
+   {
+    "a": "America",
+    "b": "Egypt",
+    "w": 8
+   },
+   {
+    "a": "America",
+    "b": "Union",
+    "w": 8
+   },
+   {
+    "a": "Israel",
+    "b": "Union",
+    "w": 8
+   },
+   {
+    "a": "Islam",
+    "b": "Israel",
+    "w": 8
+   },
+   {
+    "a": "Middle",
+    "b": "Turkey",
+    "w": 7
+   },
+   {
+    "a": "East",
+    "b": "Iran",
+    "w": 7
+   },
+   {
+    "a": "Iran",
+    "b": "Turkey",
+    "w": 7
+   },
+   {
+    "a": "America",
+    "b": "Iraq",
+    "w": 7
+   },
+   {
+    "a": "Arabia",
+    "b": "Iran",
+    "w": 6
+   },
+   {
+    "a": "America",
+    "b": "Arabia",
+    "w": 6
+   },
+   {
+    "a": "Egypt",
+    "b": "Union",
+    "w": 6
+   },
+   {
+    "a": "Turkey",
+    "b": "United",
+    "w": 6
+   },
+   {
+    "a": "America",
+    "b": "East",
+    "w": 6
+   },
+   {
+    "a": "America",
+    "b": "Iran",
+    "w": 6
+   },
+   {
+    "a": "East",
+    "b": "Iraq",
+    "w": 5
+   },
+   {
+    "a": "Iraq",
+    "b": "Turkey",
+    "w": 5
+   },
+   {
+    "a": "Arabia",
+    "b": "Turkey",
+    "w": 5
+   },
+   {
+    "a": "Egypt",
+    "b": "Turkey",
+    "w": 5
+   },
+   {
+    "a": "Iran",
+    "b": "Union",
+    "w": 5
+   },
+   {
+    "a": "America",
+    "b": "Turkey",
+    "w": 5
+   },
+   {
+    "a": "East",
+    "b": "Turkey",
+    "w": 4
+   },
+   {
+    "a": "Turkey",
+    "b": "Union",
+    "w": 4
+   },
+   {
+    "a": "Iraq",
+    "b": "Union",
+    "w": 4
+   },
+   {
+    "a": "Arabia",
+    "b": "Union",
+    "w": 4
+   }
+  ],
+  "slices": 10,
+  "method": "The most-named proper nouns in HathiTrust's per-page word counts (can include places). Two are linked when named on the same page 3+ times. Columns are tenths of the book."
+ }
+}

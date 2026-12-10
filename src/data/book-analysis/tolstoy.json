@@ -1,0 +1,896 @@
+{
+ "slug": "tolstoy",
+ "source": {
+  "name": "HathiTrust",
+  "id": "uc1.32106005850356",
+  "title": "Tolstoy.",
+  "url": "https://babel.hathitrust.org/cgi/pt?id=uc1.32106005850356",
+  "edition": "1967"
+ },
+ "method": "word-counts",
+ "auto": true,
+ "role": "page",
+ "label": null,
+ "words": 346499,
+ "sentences": 20687,
+ "pages": 808,
+ "hours_silent": 23.1,
+ "hours_aloud": 38.5,
+ "difficulty": {
+  "fk_grade": 8.3,
+  "words_per_sentence": 16.7,
+  "median_sentence": null,
+  "long_sentence_share": null,
+  "syllables_per_word": 1.47
+ },
+ "dialogue_share": null,
+ "generated": "2026-12-10",
+ "vocabulary": {
+  "unique_words": 19321,
+  "ttr_1000": 0.475,
+  "rare_share": 0.0463,
+  "distinctive": [
+   {
+    "w": "muzhik",
+    "n": 71
+   },
+   {
+    "w": "isba",
+    "n": 21
+   },
+   {
+    "w": "babushka",
+    "n": 22
+   },
+   {
+    "w": "coquetry",
+    "n": 8
+   },
+   {
+    "w": "sectarians",
+    "n": 8
+   },
+   {
+    "w": "kopecks",
+    "n": 9
+   },
+   {
+    "w": "samovar",
+    "n": 11
+   },
+   {
+    "w": "entreated",
+    "n": 9
+   },
+   {
+    "w": "serfs",
+    "n": 46
+   },
+   {
+    "w": "rubles",
+    "n": 99
+   },
+   {
+    "w": "stationmaster",
+    "n": 8
+   },
+   {
+    "w": "faut",
+    "n": 13
+   },
+   {
+    "w": "murmured",
+    "n": 27
+   },
+   {
+    "w": "serf",
+    "n": 19
+   },
+   {
+    "w": "tsar",
+    "n": 102
+   },
+   {
+    "w": "chambermaid",
+    "n": 9
+   },
+   {
+    "w": "reproached",
+    "n": 8
+   },
+   {
+    "w": "manservant",
+    "n": 9
+   },
+   {
+    "w": "serfdom",
+    "n": 16
+   },
+   {
+    "w": "fumed",
+    "n": 9
+   },
+   {
+    "w": "quarreled",
+    "n": 11
+   },
+   {
+    "w": "idleness",
+    "n": 15
+   },
+   {
+    "w": "coachman",
+    "n": 17
+   },
+   {
+    "w": "diary",
+    "n": 454
+   }
+  ],
+  "words_to_know": [
+   {
+    "w": "rubles",
+    "n": 99
+   },
+   {
+    "w": "serfs",
+    "n": 46
+   },
+   {
+    "w": "lighted",
+    "n": 31
+   },
+   {
+    "w": "notebooks",
+    "n": 28
+   },
+   {
+    "w": "murmured",
+    "n": 27
+   },
+   {
+    "w": "landowner",
+    "n": 25
+   },
+   {
+    "w": "emancipation",
+    "n": 24
+   },
+   {
+    "w": "trembling",
+    "n": 23
+   },
+   {
+    "w": "tenderness",
+    "n": 23
+   },
+   {
+    "w": "gypsies",
+    "n": 22
+   },
+   {
+    "w": "awoke",
+    "n": 22
+   },
+   {
+    "w": "tormented",
+    "n": 21
+   },
+   {
+    "w": "sufferings",
+    "n": 21
+   },
+   {
+    "w": "indignation",
+    "n": 21
+   },
+   {
+    "w": "pretext",
+    "n": 19
+   },
+   {
+    "w": "loathing",
+    "n": 19
+   },
+   {
+    "w": "selfishness",
+    "n": 18
+   },
+   {
+    "w": "pitiful",
+    "n": 17
+   },
+   {
+    "w": "coachman",
+    "n": 17
+   },
+   {
+    "w": "unconsciously",
+    "n": 16
+   },
+   {
+    "w": "sighed",
+    "n": 16
+   },
+   {
+    "w": "serfdom",
+    "n": 16
+   },
+   {
+    "w": "revolutionaries",
+    "n": 16
+   },
+   {
+    "w": "quarrels",
+    "n": 15
+   },
+   {
+    "w": "periodical",
+    "n": 15
+   },
+   {
+    "w": "muttered",
+    "n": 15
+   },
+   {
+    "w": "morbid",
+    "n": 15
+   },
+   {
+    "w": "idleness",
+    "n": 15
+   },
+   {
+    "w": "growled",
+    "n": 15
+   },
+   {
+    "w": "armchair",
+    "n": 15
+   }
+  ]
+ },
+ "arc": {
+  "points": [
+   1.636,
+   1.648,
+   1.63,
+   1.6,
+   1.593,
+   1.584,
+   1.554,
+   1.498,
+   1.419,
+   1.277,
+   1.133,
+   1.004,
+   0.903,
+   0.813,
+   0.724,
+   0.685,
+   0.693,
+   0.784,
+   0.922,
+   1.052,
+   1.178,
+   1.269,
+   1.307,
+   1.34,
+   1.329,
+   1.329,
+   1.227,
+   1.12,
+   1.024,
+   0.955,
+   0.935,
+   0.91,
+   0.865,
+   0.816,
+   0.745,
+   0.706,
+   0.66,
+   0.627,
+   0.559,
+   0.395,
+   0.271,
+   0.171,
+   0.091,
+   -0.001,
+   -0.042,
+   -0.069,
+   -0.097,
+   -0.143,
+   -0.075,
+   -0.027,
+   0.001,
+   0.024,
+   0.02,
+   -0.044,
+   -0.15,
+   -0.298,
+   -0.371,
+   -0.515,
+   -0.639,
+   -0.731,
+   -0.825,
+   -0.882,
+   -0.912,
+   -0.909,
+   -0.842,
+   -0.813,
+   -0.769,
+   -0.73,
+   -0.701,
+   -0.65,
+   -0.59,
+   -0.524,
+   -0.484,
+   -0.508,
+   -0.538,
+   -0.569,
+   -0.592,
+   -0.647,
+   -0.73,
+   -0.836,
+   -0.985,
+   -1.099,
+   -1.183,
+   -1.264,
+   -1.301,
+   -1.36,
+   -1.392,
+   -1.448,
+   -1.447,
+   -1.416,
+   -1.39,
+   -1.357,
+   -1.326,
+   -1.351,
+   -1.382,
+   -1.417,
+   -1.388,
+   -1.403,
+   -1.418,
+   -1.45
+  ],
+  "chapter_marks": [],
+  "method": "VADER word sentiment on each page's word counts (no text), 100 equal slices, smoothed, z-scored"
+ },
+ "cast": {
+  "nodes": [
+   {
+    "id": "Tolstoy",
+    "mentions": 2790,
+    "first_chapter": 1,
+    "by_chapter": [
+     148,
+     224,
+     213,
+     211,
+     225,
+     226,
+     185,
+     193,
+     241,
+     924
+    ]
+   },
+   {
+    "id": "Sonya",
+    "mentions": 744,
+    "first_chapter": 1,
+    "by_chapter": [
+     5,
+     4,
+     0,
+     154,
+     66,
+     67,
+     130,
+     74,
+     149,
+     95
+    ]
+   },
+   {
+    "id": "Leo",
+    "mentions": 448,
+    "first_chapter": 1,
+    "by_chapter": [
+     126,
+     29,
+     25,
+     32,
+     25,
+     26,
+     27,
+     30,
+     46,
+     82
+    ]
+   },
+   {
+    "id": "Yasnaya",
+    "mentions": 418,
+    "first_chapter": 1,
+    "by_chapter": [
+     52,
+     31,
+     33,
+     46,
+     30,
+     39,
+     32,
+     28,
+     68,
+     59
+    ]
+   },
+   {
+    "id": "Polyana",
+    "mentions": 408,
+    "first_chapter": 1,
+    "by_chapter": [
+     50,
+     27,
+     33,
+     44,
+     30,
+     39,
+     32,
+     28,
+     68,
+     57
+    ]
+   },
+   {
+    "id": "Moscow",
+    "mentions": 343,
+    "first_chapter": 1,
+    "by_chapter": [
+     29,
+     15,
+     30,
+     45,
+     37,
+     42,
+     39,
+     17,
+     14,
+     75
+    ]
+   },
+   {
+    "id": "Chertkov",
+    "mentions": 285,
+    "first_chapter": 1,
+    "by_chapter": [
+     3,
+     0,
+     0,
+     0,
+     0,
+     3,
+     41,
+     24,
+     149,
+     65
+    ]
+   },
+   {
+    "id": "Nicholas",
+    "mentions": 254,
+    "first_chapter": 1,
+    "by_chapter": [
+     81,
+     37,
+     29,
+     10,
+     15,
+     10,
+     4,
+     35,
+     5,
+     28
+    ]
+   },
+   {
+    "id": "Sergey",
+    "mentions": 249,
+    "first_chapter": 1,
+    "by_chapter": [
+     33,
+     17,
+     20,
+     15,
+     21,
+     14,
+     16,
+     34,
+     16,
+     63
+    ]
+   },
+   {
+    "id": "Turgenev",
+    "mentions": 243,
+    "first_chapter": 1,
+    "by_chapter": [
+     3,
+     55,
+     78,
+     4,
+     6,
+     63,
+     1,
+     1,
+     0,
+     32
+    ]
+   },
+   {
+    "id": "Sasha",
+    "mentions": 215,
+    "first_chapter": 1,
+    "by_chapter": [
+     1,
+     0,
+     4,
+     1,
+     0,
+     0,
+     4,
+     17,
+     93,
+     95
+    ]
+   },
+   {
+    "id": "Tanya",
+    "mentions": 207,
+    "first_chapter": 4,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     58,
+     27,
+     15,
+     40,
+     20,
+     17,
+     30
+    ]
+   }
+  ],
+  "edges": [
+   {
+    "a": "Sonya",
+    "b": "Tolstoy",
+    "w": 305
+   },
+   {
+    "a": "Polyana",
+    "b": "Yasnaya",
+    "w": 288
+   },
+   {
+    "a": "Tolstoy",
+    "b": "Yasnaya",
+    "w": 267
+   },
+   {
+    "a": "Polyana",
+    "b": "Tolstoy",
+    "w": 266
+   },
+   {
+    "a": "Leo",
+    "b": "Tolstoy",
+    "w": 260
+   },
+   {
+    "a": "Moscow",
+    "b": "Tolstoy",
+    "w": 198
+   },
+   {
+    "a": "Sergey",
+    "b": "Tolstoy",
+    "w": 161
+   },
+   {
+    "a": "Sonya",
+    "b": "Yasnaya",
+    "w": 140
+   },
+   {
+    "a": "Polyana",
+    "b": "Sonya",
+    "w": 139
+   },
+   {
+    "a": "Nicholas",
+    "b": "Tolstoy",
+    "w": 134
+   },
+   {
+    "a": "Leo",
+    "b": "Sonya",
+    "w": 116
+   },
+   {
+    "a": "Leo",
+    "b": "Yasnaya",
+    "w": 115
+   },
+   {
+    "a": "Chertkov",
+    "b": "Tolstoy",
+    "w": 114
+   },
+   {
+    "a": "Leo",
+    "b": "Polyana",
+    "w": 114
+   },
+   {
+    "a": "Tanya",
+    "b": "Tolstoy",
+    "w": 111
+   },
+   {
+    "a": "Moscow",
+    "b": "Yasnaya",
+    "w": 107
+   },
+   {
+    "a": "Moscow",
+    "b": "Polyana",
+    "w": 107
+   },
+   {
+    "a": "Moscow",
+    "b": "Sonya",
+    "w": 106
+   },
+   {
+    "a": "Sonya",
+    "b": "Tanya",
+    "w": 103
+   },
+   {
+    "a": "Sasha",
+    "b": "Tolstoy",
+    "w": 96
+   },
+   {
+    "a": "Chertkov",
+    "b": "Sonya",
+    "w": 93
+   },
+   {
+    "a": "Tolstoy",
+    "b": "Turgenev",
+    "w": 93
+   },
+   {
+    "a": "Leo",
+    "b": "Sergey",
+    "w": 86
+   },
+   {
+    "a": "Sergey",
+    "b": "Yasnaya",
+    "w": 83
+   },
+   {
+    "a": "Polyana",
+    "b": "Sergey",
+    "w": 82
+   },
+   {
+    "a": "Sergey",
+    "b": "Sonya",
+    "w": 81
+   },
+   {
+    "a": "Sasha",
+    "b": "Sonya",
+    "w": 77
+   },
+   {
+    "a": "Leo",
+    "b": "Moscow",
+    "w": 69
+   },
+   {
+    "a": "Leo",
+    "b": "Nicholas",
+    "w": 64
+   },
+   {
+    "a": "Chertkov",
+    "b": "Yasnaya",
+    "w": 62
+   },
+   {
+    "a": "Chertkov",
+    "b": "Polyana",
+    "w": 62
+   },
+   {
+    "a": "Chertkov",
+    "b": "Sasha",
+    "w": 57
+   },
+   {
+    "a": "Chertkov",
+    "b": "Leo",
+    "w": 52
+   },
+   {
+    "a": "Tanya",
+    "b": "Yasnaya",
+    "w": 52
+   },
+   {
+    "a": "Nicholas",
+    "b": "Yasnaya",
+    "w": 51
+   },
+   {
+    "a": "Nicholas",
+    "b": "Polyana",
+    "w": 51
+   },
+   {
+    "a": "Leo",
+    "b": "Tanya",
+    "w": 51
+   },
+   {
+    "a": "Polyana",
+    "b": "Tanya",
+    "w": 51
+   },
+   {
+    "a": "Sasha",
+    "b": "Yasnaya",
+    "w": 50
+   },
+   {
+    "a": "Polyana",
+    "b": "Sasha",
+    "w": 50
+   },
+   {
+    "a": "Nicholas",
+    "b": "Sergey",
+    "w": 49
+   },
+   {
+    "a": "Moscow",
+    "b": "Sergey",
+    "w": 47
+   },
+   {
+    "a": "Moscow",
+    "b": "Nicholas",
+    "w": 42
+   },
+   {
+    "a": "Sergey",
+    "b": "Tanya",
+    "w": 41
+   },
+   {
+    "a": "Moscow",
+    "b": "Tanya",
+    "w": 40
+   },
+   {
+    "a": "Turgenev",
+    "b": "Yasnaya",
+    "w": 39
+   },
+   {
+    "a": "Polyana",
+    "b": "Turgenev",
+    "w": 39
+   },
+   {
+    "a": "Leo",
+    "b": "Sasha",
+    "w": 39
+   },
+   {
+    "a": "Chertkov",
+    "b": "Tanya",
+    "w": 37
+   },
+   {
+    "a": "Nicholas",
+    "b": "Sonya",
+    "w": 36
+   },
+   {
+    "a": "Leo",
+    "b": "Turgenev",
+    "w": 35
+   },
+   {
+    "a": "Sasha",
+    "b": "Tanya",
+    "w": 30
+   },
+   {
+    "a": "Chertkov",
+    "b": "Sergey",
+    "w": 29
+   },
+   {
+    "a": "Sasha",
+    "b": "Sergey",
+    "w": 26
+   },
+   {
+    "a": "Chertkov",
+    "b": "Moscow",
+    "w": 25
+   },
+   {
+    "a": "Moscow",
+    "b": "Turgenev",
+    "w": 24
+   },
+   {
+    "a": "Sergey",
+    "b": "Turgenev",
+    "w": 22
+   },
+   {
+    "a": "Sonya",
+    "b": "Turgenev",
+    "w": 21
+   },
+   {
+    "a": "Moscow",
+    "b": "Sasha",
+    "w": 20
+   },
+   {
+    "a": "Nicholas",
+    "b": "Turgenev",
+    "w": 19
+   },
+   {
+    "a": "Nicholas",
+    "b": "Tanya",
+    "w": 13
+   },
+   {
+    "a": "Chertkov",
+    "b": "Nicholas",
+    "w": 9
+   },
+   {
+    "a": "Tanya",
+    "b": "Turgenev",
+    "w": 7
+   },
+   {
+    "a": "Chertkov",
+    "b": "Turgenev",
+    "w": 6
+   },
+   {
+    "a": "Nicholas",
+    "b": "Sasha",
+    "w": 6
+   }
+  ],
+  "slices": 10,
+  "method": "The most-named proper nouns in HathiTrust's per-page word counts (can include places). Two are linked when named on the same page 3+ times. Columns are tenths of the book."
+ }
+}

@@ -1,0 +1,1733 @@
+{
+ "slug": "a-passage-to-india",
+ "source": {
+  "name": "Project Gutenberg",
+  "id": 61221,
+  "title": "A passage to India",
+  "url": "https://www.gutenberg.org/ebooks/61221"
+ },
+ "method": "full-text",
+ "auto": true,
+ "role": "page",
+ "label": null,
+ "words": 102358,
+ "sentences": 7016,
+ "hours_silent": 6.8,
+ "hours_aloud": 11.4,
+ "difficulty": {
+  "fk_grade": 6.4,
+  "words_per_sentence": 14.6,
+  "median_sentence": 11.0,
+  "long_sentence_share": 0.036,
+  "syllables_per_word": 1.38
+ },
+ "sentence_hist": [
+  0.1812,
+  0.2863,
+  0.1797,
+  0.1194,
+  0.0831,
+  0.056,
+  0.061,
+  0.0214,
+  0.0118
+ ],
+ "dialogue_share": 0.41,
+ "generated": "2026-12-10",
+ "vocabulary": {
+  "unique_words": 9223,
+  "ttr_1000": 0.459,
+  "rare_share": 0.0377,
+  "distinctive": [
+   {
+    "w": "purdah",
+    "n": 21
+   },
+   {
+    "w": "subaltern",
+    "n": 9
+   },
+   {
+    "w": "bazaars",
+    "n": 14
+   },
+   {
+    "w": "enquired",
+    "n": 15
+   },
+   {
+    "w": "verandah",
+    "n": 16
+   },
+   {
+    "w": "murmured",
+    "n": 13
+   },
+   {
+    "w": "enquire",
+    "n": 14
+   },
+   {
+    "w": "bungalow",
+    "n": 37
+   },
+   {
+    "w": "muddle",
+    "n": 10
+   },
+   {
+    "w": "mangoes",
+    "n": 10
+   },
+   {
+    "w": "caves",
+    "n": 66
+   },
+   {
+    "w": "hyena",
+    "n": 8
+   },
+   {
+    "w": "gazed",
+    "n": 8
+   },
+   {
+    "w": "exclaimed",
+    "n": 13
+   },
+   {
+    "w": "scarcely",
+    "n": 23
+   },
+   {
+    "w": "remark",
+    "n": 44
+   },
+   {
+    "w": "murmur",
+    "n": 8
+   },
+   {
+    "w": "sighed",
+    "n": 11
+   },
+   {
+    "w": "tonga",
+    "n": 10
+   },
+   {
+    "w": "anyhow",
+    "n": 21
+   },
+   {
+    "w": "feeble",
+    "n": 9
+   },
+   {
+    "w": "procession",
+    "n": 20
+   },
+   {
+    "w": "mosque",
+    "n": 40
+   },
+   {
+    "w": "flung",
+    "n": 11
+   }
+  ],
+  "words_to_know": [
+   {
+    "w": "purdah",
+    "n": 21
+   },
+   {
+    "w": "verandah",
+    "n": 16
+   },
+   {
+    "w": "enquired",
+    "n": 15
+   },
+   {
+    "w": "enquire",
+    "n": 14
+   },
+   {
+    "w": "bazaars",
+    "n": 14
+   },
+   {
+    "w": "murmured",
+    "n": 13
+   },
+   {
+    "w": "exclaimed",
+    "n": 13
+   },
+   {
+    "w": "sighed",
+    "n": 11
+   },
+   {
+    "w": "tonga",
+    "n": 10
+   },
+   {
+    "w": "muddle",
+    "n": 10
+   },
+   {
+    "w": "mangoes",
+    "n": 10
+   },
+   {
+    "w": "subaltern",
+    "n": 9
+   },
+   {
+    "w": "feeble",
+    "n": 9
+   },
+   {
+    "w": "dignified",
+    "n": 9
+   },
+   {
+    "w": "murmur",
+    "n": 8
+   },
+   {
+    "w": "hyena",
+    "n": 8
+   },
+   {
+    "w": "gazed",
+    "n": 8
+   },
+   {
+    "w": "tenderness",
+    "n": 7
+   },
+   {
+    "w": "shrieked",
+    "n": 7
+   },
+   {
+    "w": "pathos",
+    "n": 7
+   },
+   {
+    "w": "muttered",
+    "n": 7
+   },
+   {
+    "w": "longed",
+    "n": 7
+   },
+   {
+    "w": "glanced",
+    "n": 7
+   },
+   {
+    "w": "cholera",
+    "n": 7
+   },
+   {
+    "w": "chauffeur",
+    "n": 7
+   },
+   {
+    "w": "unkind",
+    "n": 6
+   },
+   {
+    "w": "sprang",
+    "n": 6
+   },
+   {
+    "w": "puzzled",
+    "n": 6
+   },
+   {
+    "w": "politeness",
+    "n": 6
+   },
+   {
+    "w": "leapt",
+    "n": 6
+   }
+  ]
+ },
+ "chapters": [
+  {
+   "n": 1,
+   "label": "CHAPTER I",
+   "title": null,
+   "words": 784,
+   "aloud_min": 5,
+   "silent_min": 3
+  },
+  {
+   "n": 2,
+   "label": "CHAPTER II",
+   "title": "Abandoning his bicycle, which fell before a servant could catch",
+   "words": 4552,
+   "aloud_min": 30,
+   "silent_min": 18
+  },
+  {
+   "n": 3,
+   "label": "CHAPTER III",
+   "title": null,
+   "words": 3648,
+   "aloud_min": 24,
+   "silent_min": 15
+  },
+  {
+   "n": 4,
+   "label": "CHAPTER IV",
+   "title": null,
+   "words": 973,
+   "aloud_min": 6,
+   "silent_min": 4
+  },
+  {
+   "n": 5,
+   "label": "CHAPTER V",
+   "title": null,
+   "words": 4704,
+   "aloud_min": 31,
+   "silent_min": 19
+  },
+  {
+   "n": 6,
+   "label": "CHAPTER VI",
+   "title": null,
+   "words": 2769,
+   "aloud_min": 18,
+   "silent_min": 11
+  },
+  {
+   "n": 7,
+   "label": "CHAPTER VII",
+   "title": null,
+   "words": 6103,
+   "aloud_min": 41,
+   "silent_min": 24
+  },
+  {
+   "n": 8,
+   "label": "CHAPTER VIII",
+   "title": null,
+   "words": 6387,
+   "aloud_min": 43,
+   "silent_min": 26
+  },
+  {
+   "n": 9,
+   "label": "CHAPTER IX",
+   "title": null,
+   "words": 4130,
+   "aloud_min": 28,
+   "silent_min": 17
+  },
+  {
+   "n": 10,
+   "label": "CHAPTER X",
+   "title": null,
+   "words": 428,
+   "aloud_min": 3,
+   "silent_min": 2
+  },
+  {
+   "n": 11,
+   "label": "CHAPTER XI",
+   "title": null,
+   "words": 2331,
+   "aloud_min": 16,
+   "silent_min": 9
+  },
+  {
+   "n": 12,
+   "label": "CHAPTER XII",
+   "title": null,
+   "words": 993,
+   "aloud_min": 7,
+   "silent_min": 4
+  },
+  {
+   "n": 13,
+   "label": "CHAPTER XIII",
+   "title": "These hills look romantic in certain lights and at suitable",
+   "words": 2113,
+   "aloud_min": 14,
+   "silent_min": 8
+  },
+  {
+   "n": 14,
+   "label": "CHAPTER XIV",
+   "title": null,
+   "words": 6072,
+   "aloud_min": 40,
+   "silent_min": 24
+  },
+  {
+   "n": 15,
+   "label": "CHAPTER XV",
+   "title": null,
+   "words": 984,
+   "aloud_min": 7,
+   "silent_min": 4
+  },
+  {
+   "n": 16,
+   "label": "CHAPTER XVI",
+   "title": null,
+   "words": 2839,
+   "aloud_min": 19,
+   "silent_min": 11
+  },
+  {
+   "n": 17,
+   "label": "CHAPTER XVII",
+   "title": null,
+   "words": 1184,
+   "aloud_min": 8,
+   "silent_min": 5
+  },
+  {
+   "n": 18,
+   "label": "CHAPTER XVIII",
+   "title": "Mr. McBryde, the District Superintendent of Police, was the most",
+   "words": 1910,
+   "aloud_min": 13,
+   "silent_min": 8
+  },
+  {
+   "n": 19,
+   "label": "CHAPTER XIX",
+   "title": "Hamidullah was the next stage. He was waiting outside the",
+   "words": 2292,
+   "aloud_min": 15,
+   "silent_min": 9
+  },
+  {
+   "n": 20,
+   "label": "CHAPTER XX",
+   "title": null,
+   "words": 3803,
+   "aloud_min": 25,
+   "silent_min": 15
+  },
+  {
+   "n": 21,
+   "label": "CHAPTER XXI",
+   "title": null,
+   "words": 358,
+   "aloud_min": 2,
+   "silent_min": 1
+  },
+  {
+   "n": 22,
+   "label": "CHAPTER XXII",
+   "title": null,
+   "words": 4627,
+   "aloud_min": 31,
+   "silent_min": 19
+  },
+  {
+   "n": 23,
+   "label": "CHAPTER XXIII",
+   "title": null,
+   "words": 1266,
+   "aloud_min": 8,
+   "silent_min": 5
+  },
+  {
+   "n": 24,
+   "label": "CHAPTER XXIV",
+   "title": "Making sudden changes of gear, the heat accelerated its advance",
+   "words": 6548,
+   "aloud_min": 44,
+   "silent_min": 26
+  },
+  {
+   "n": 25,
+   "label": "CHAPTER XXV",
+   "title": null,
+   "words": 2161,
+   "aloud_min": 14,
+   "silent_min": 9
+  },
+  {
+   "n": 26,
+   "label": "CHAPTER XXVI",
+   "title": null,
+   "words": 3678,
+   "aloud_min": 25,
+   "silent_min": 15
+  },
+  {
+   "n": 27,
+   "label": "CHAPTER XXVII",
+   "title": "“Aziz, are you awake?”",
+   "words": 1838,
+   "aloud_min": 12,
+   "silent_min": 7
+  },
+  {
+   "n": 28,
+   "label": "CHAPTER XXVIII",
+   "title": null,
+   "words": 840,
+   "aloud_min": 6,
+   "silent_min": 3
+  },
+  {
+   "n": 29,
+   "label": "CHAPTER XXIX",
+   "title": null,
+   "words": 2708,
+   "aloud_min": 18,
+   "silent_min": 11
+  },
+  {
+   "n": 30,
+   "label": "CHAPTER XXX",
+   "title": null,
+   "words": 1604,
+   "aloud_min": 11,
+   "silent_min": 6
+  },
+  {
+   "n": 31,
+   "label": "CHAPTER XXXI",
+   "title": null,
+   "words": 3195,
+   "aloud_min": 21,
+   "silent_min": 13
+  },
+  {
+   "n": 32,
+   "label": "CHAPTER XXXII",
+   "title": null,
+   "words": 381,
+   "aloud_min": 3,
+   "silent_min": 2
+  },
+  {
+   "n": 33,
+   "label": "CHAPTER XXXIII",
+   "title": null,
+   "words": 2693,
+   "aloud_min": 18,
+   "silent_min": 11
+  },
+  {
+   "n": 34,
+   "label": "CHAPTER XXXIV",
+   "title": null,
+   "words": 1541,
+   "aloud_min": 10,
+   "silent_min": 6
+  },
+  {
+   "n": 35,
+   "label": "CHAPTER XXXV",
+   "title": "Long before he discovered Mau, another young Mohammedan had retired",
+   "words": 2415,
+   "aloud_min": 16,
+   "silent_min": 10
+  },
+  {
+   "n": 36,
+   "label": "CHAPTER XXXVI",
+   "title": null,
+   "words": 4330,
+   "aloud_min": 29,
+   "silent_min": 17
+  },
+  {
+   "n": 37,
+   "label": "CHAPTER XXXVII",
+   "title": null,
+   "words": 3176,
+   "aloud_min": 21,
+   "silent_min": 13
+  }
+ ],
+ "first_line": "Except for the Marabar Caves—and they are twenty miles off—the city of Chandrapore presents nothing extraordinary.",
+ "arc": {
+  "points": [
+   0.252,
+   0.362,
+   0.436,
+   0.531,
+   0.647,
+   0.912,
+   1.077,
+   1.174,
+   1.263,
+   1.336,
+   1.351,
+   1.386,
+   1.373,
+   1.287,
+   1.143,
+   0.941,
+   0.765,
+   0.58,
+   0.387,
+   0.255,
+   0.098,
+   -0.067,
+   -0.192,
+   -0.271,
+   -0.213,
+   -0.161,
+   -0.088,
+   0.032,
+   0.045,
+   0.066,
+   0.129,
+   0.219,
+   0.298,
+   0.268,
+   0.277,
+   0.255,
+   0.19,
+   0.235,
+   0.282,
+   0.294,
+   0.208,
+   0.126,
+   0.09,
+   -0.027,
+   -0.09,
+   -0.148,
+   -0.298,
+   -0.444,
+   -0.6,
+   -0.669,
+   -0.821,
+   -0.964,
+   -1.047,
+   -1.173,
+   -1.247,
+   -1.27,
+   -1.318,
+   -1.322,
+   -1.397,
+   -1.34,
+   -1.296,
+   -1.295,
+   -1.287,
+   -1.376,
+   -1.445,
+   -1.467,
+   -1.507,
+   -1.478,
+   -1.443,
+   -1.458,
+   -1.454,
+   -1.412,
+   -1.258,
+   -1.113,
+   -1.012,
+   -0.942,
+   -0.875,
+   -0.913,
+   -0.791,
+   -0.593,
+   -0.39,
+   -0.256,
+   -0.169,
+   -0.054,
+   0.107,
+   0.305,
+   0.562,
+   0.68,
+   0.713,
+   0.713,
+   0.744,
+   0.945,
+   1.17,
+   1.428,
+   1.612,
+   1.829,
+   1.947,
+   2.122,
+   2.356,
+   2.65
+  ],
+  "chapter_marks": [
+   0.0,
+   0.77,
+   5.21,
+   8.78,
+   9.73,
+   14.32,
+   17.03,
+   22.99,
+   29.23,
+   33.27,
+   33.68,
+   35.96,
+   36.93,
+   39.0,
+   44.93,
+   45.89,
+   48.66,
+   49.82,
+   51.69,
+   53.92,
+   57.64,
+   57.99,
+   62.51,
+   63.75,
+   70.14,
+   72.26,
+   75.85,
+   77.64,
+   78.46,
+   81.11,
+   82.68,
+   85.8,
+   86.17,
+   88.8,
+   90.31,
+   92.67,
+   96.9
+  ],
+  "method": "VADER sentence sentiment, 100 equal slices, smoothed, z-scored"
+ },
+ "cast": {
+  "nodes": [
+   {
+    "id": "Aziz",
+    "mentions": 339,
+    "first_chapter": 2,
+    "by_chapter": [
+     0,
+     22,
+     6,
+     0,
+     1,
+     17,
+     33,
+     10,
+     28,
+     1,
+     11,
+     0,
+     12,
+     18,
+     5,
+     19,
+     5,
+     6,
+     11,
+     6,
+     0,
+     10,
+     0,
+     12,
+     9,
+     9,
+     6,
+     2,
+     8,
+     6,
+     14,
+     0,
+     1,
+     10,
+     10,
+     20,
+     11
+    ]
+   },
+   {
+    "id": "Fielding",
+    "mentions": 269,
+    "first_chapter": 2,
+    "by_chapter": [
+     0,
+     1,
+     4,
+     0,
+     5,
+     2,
+     37,
+     5,
+     12,
+     0,
+     14,
+     0,
+     17,
+     3,
+     0,
+     20,
+     5,
+     6,
+     15,
+     19,
+     0,
+     7,
+     0,
+     8,
+     6,
+     23,
+     7,
+     1,
+     11,
+     3,
+     12,
+     1,
+     0,
+     6,
+     6,
+     4,
+     9
+    ]
+   },
+   {
+    "id": "Quested",
+    "mentions": 182,
+    "first_chapter": 3,
+    "by_chapter": [
+     0,
+     0,
+     16,
+     0,
+     7,
+     0,
+     18,
+     8,
+     0,
+     0,
+     2,
+     0,
+     5,
+     11,
+     2,
+     11,
+     3,
+     5,
+     4,
+     8,
+     1,
+     3,
+     0,
+     17,
+     4,
+     16,
+     7,
+     0,
+     5,
+     2,
+     8,
+     0,
+     0,
+     3,
+     6,
+     5,
+     5
+    ]
+   },
+   {
+    "id": "India",
+    "mentions": 155,
+    "first_chapter": 1,
+    "by_chapter": [
+     1,
+     10,
+     8,
+     0,
+     17,
+     0,
+     18,
+     15,
+     9,
+     3,
+     4,
+     4,
+     0,
+     10,
+     1,
+     2,
+     1,
+     1,
+     2,
+     3,
+     0,
+     4,
+     3,
+     2,
+     0,
+     2,
+     2,
+     2,
+     3,
+     2,
+     5,
+     1,
+     3,
+     4,
+     0,
+     8,
+     5
+    ]
+   },
+   {
+    "id": "Ronny",
+    "mentions": 133,
+    "first_chapter": 2,
+    "by_chapter": [
+     0,
+     1,
+     12,
+     0,
+     8,
+     0,
+     10,
+     32,
+     0,
+     0,
+     0,
+     0,
+     2,
+     7,
+     4,
+     1,
+     1,
+     0,
+     0,
+     3,
+     0,
+     23,
+     1,
+     12,
+     0,
+     7,
+     0,
+     2,
+     5,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     2,
+     0
+    ]
+   },
+   {
+    "id": "Adela",
+    "mentions": 95,
+    "first_chapter": 3,
+    "by_chapter": [
+     0,
+     0,
+     7,
+     0,
+     13,
+     0,
+     6,
+     15,
+     0,
+     0,
+     0,
+     0,
+     0,
+     8,
+     1,
+     1,
+     0,
+     0,
+     0,
+     2,
+     0,
+     16,
+     2,
+     9,
+     0,
+     4,
+     0,
+     4,
+     4,
+     0,
+     1,
+     0,
+     0,
+     0,
+     0,
+     2,
+     0
+    ]
+   },
+   {
+    "id": "Hamidullah",
+    "mentions": 88,
+    "first_chapter": 2,
+    "by_chapter": [
+     0,
+     16,
+     0,
+     0,
+     1,
+     6,
+     0,
+     0,
+     15,
+     0,
+     6,
+     0,
+     1,
+     3,
+     0,
+     0,
+     0,
+     1,
+     8,
+     1,
+     1,
+     0,
+     0,
+     2,
+     3,
+     16,
+     1,
+     0,
+     1,
+     4,
+     2,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "id": "Chandrapore",
+    "mentions": 75,
+    "first_chapter": 1,
+    "by_chapter": [
+     4,
+     4,
+     3,
+     0,
+     2,
+     0,
+     5,
+     5,
+     3,
+     0,
+     0,
+     1,
+     1,
+     3,
+     2,
+     6,
+     4,
+     2,
+     2,
+     0,
+     0,
+     1,
+     2,
+     4,
+     2,
+     3,
+     1,
+     1,
+     1,
+     1,
+     4,
+     0,
+     1,
+     3,
+     1,
+     2,
+     1
+    ]
+   },
+   {
+    "id": "Godbole",
+    "mentions": 64,
+    "first_chapter": 7,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     17,
+     3,
+     4,
+     0,
+     0,
+     0,
+     7,
+     4,
+     0,
+     0,
+     0,
+     0,
+     4,
+     2,
+     1,
+     0,
+     0,
+     0,
+     0,
+     1,
+     0,
+     0,
+     0,
+     1,
+     0,
+     0,
+     8,
+     6,
+     1,
+     3,
+     2
+    ]
+   },
+   {
+    "id": "Marabar",
+    "mentions": 61,
+    "first_chapter": 1,
+    "by_chapter": [
+     2,
+     1,
+     0,
+     0,
+     1,
+     0,
+     7,
+     6,
+     0,
+     0,
+     2,
+     2,
+     3,
+     5,
+     0,
+     3,
+     1,
+     1,
+     4,
+     2,
+     0,
+     2,
+     2,
+     5,
+     1,
+     2,
+     0,
+     0,
+     2,
+     1,
+     1,
+     0,
+     1,
+     0,
+     0,
+     1,
+     3
+    ]
+   },
+   {
+    "id": "England",
+    "mentions": 55,
+    "first_chapter": 2,
+    "by_chapter": [
+     0,
+     4,
+     4,
+     0,
+     2,
+     0,
+     7,
+     1,
+     5,
+     2,
+     4,
+     0,
+     0,
+     2,
+     0,
+     1,
+     2,
+     0,
+     0,
+     0,
+     0,
+     3,
+     2,
+     1,
+     0,
+     0,
+     0,
+     0,
+     6,
+     1,
+     5,
+     0,
+     0,
+     0,
+     0,
+     1,
+     2
+    ]
+   },
+   {
+    "id": "Ali",
+    "mentions": 53,
+    "first_chapter": 2,
+    "by_chapter": [
+     0,
+     10,
+     1,
+     3,
+     2,
+     2,
+     0,
+     0,
+     1,
+     0,
+     0,
+     0,
+     2,
+     4,
+     0,
+     0,
+     0,
+     1,
+     0,
+     0,
+     1,
+     0,
+     0,
+     12,
+     4,
+     1,
+     0,
+     0,
+     1,
+     1,
+     1,
+     0,
+     0,
+     2,
+     4,
+     0,
+     0
+    ]
+   },
+   {
+    "id": "Nawab",
+    "mentions": 47,
+    "first_chapter": 4,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     5,
+     2,
+     1,
+     2,
+     17,
+     0,
+     0,
+     0,
+     0,
+     0,
+     1,
+     1,
+     0,
+     0,
+     0,
+     1,
+     1,
+     2,
+     1,
+     0,
+     4,
+     5,
+     1,
+     2,
+     1,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "id": "Collector",
+    "mentions": 43,
+    "first_chapter": 3,
+    "by_chapter": [
+     0,
+     0,
+     4,
+     2,
+     3,
+     4,
+     0,
+     1,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     6,
+     0,
+     0,
+     13,
+     0,
+     0,
+     0,
+     6,
+     2,
+     1,
+     0,
+     0,
+     0,
+     0,
+     1,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   }
+  ],
+  "edges": [
+   {
+    "a": "Aziz",
+    "b": "Fielding",
+    "w": 64
+   },
+   {
+    "a": "Fielding",
+    "b": "Quested",
+    "w": 49
+   },
+   {
+    "a": "Aziz",
+    "b": "Quested",
+    "w": 41
+   },
+   {
+    "a": "Fielding",
+    "b": "India",
+    "w": 32
+   },
+   {
+    "a": "Aziz",
+    "b": "India",
+    "w": 28
+   },
+   {
+    "a": "Aziz",
+    "b": "Godbole",
+    "w": 26
+   },
+   {
+    "a": "India",
+    "b": "Ronny",
+    "w": 23
+   },
+   {
+    "a": "Adela",
+    "b": "Ronny",
+    "w": 23
+   },
+   {
+    "a": "Aziz",
+    "b": "Hamidullah",
+    "w": 22
+   },
+   {
+    "a": "India",
+    "b": "Quested",
+    "w": 22
+   },
+   {
+    "a": "Chandrapore",
+    "b": "Fielding",
+    "w": 22
+   },
+   {
+    "a": "Quested",
+    "b": "Ronny",
+    "w": 20
+   },
+   {
+    "a": "Fielding",
+    "b": "Ronny",
+    "w": 19
+   },
+   {
+    "a": "Aziz",
+    "b": "Ronny",
+    "w": 19
+   },
+   {
+    "a": "Aziz",
+    "b": "Chandrapore",
+    "w": 18
+   },
+   {
+    "a": "Aziz",
+    "b": "Marabar",
+    "w": 18
+   },
+   {
+    "a": "Fielding",
+    "b": "Hamidullah",
+    "w": 18
+   },
+   {
+    "a": "Chandrapore",
+    "b": "Quested",
+    "w": 17
+   },
+   {
+    "a": "Chandrapore",
+    "b": "India",
+    "w": 15
+   },
+   {
+    "a": "England",
+    "b": "India",
+    "w": 15
+   },
+   {
+    "a": "Adela",
+    "b": "Aziz",
+    "w": 15
+   },
+   {
+    "a": "Adela",
+    "b": "India",
+    "w": 14
+   },
+   {
+    "a": "Ali",
+    "b": "Aziz",
+    "w": 13
+   },
+   {
+    "a": "Fielding",
+    "b": "Marabar",
+    "w": 13
+   },
+   {
+    "a": "England",
+    "b": "Fielding",
+    "w": 12
+   },
+   {
+    "a": "Fielding",
+    "b": "Godbole",
+    "w": 11
+   },
+   {
+    "a": "Ali",
+    "b": "Hamidullah",
+    "w": 10
+   },
+   {
+    "a": "Hamidullah",
+    "b": "India",
+    "w": 10
+   },
+   {
+    "a": "Adela",
+    "b": "Fielding",
+    "w": 10
+   },
+   {
+    "a": "Godbole",
+    "b": "Quested",
+    "w": 10
+   },
+   {
+    "a": "Hamidullah",
+    "b": "Quested",
+    "w": 10
+   },
+   {
+    "a": "India",
+    "b": "Marabar",
+    "w": 9
+   },
+   {
+    "a": "Chandrapore",
+    "b": "Hamidullah",
+    "w": 9
+   },
+   {
+    "a": "Aziz",
+    "b": "Nawab",
+    "w": 9
+   },
+   {
+    "a": "Ali",
+    "b": "Quested",
+    "w": 9
+   },
+   {
+    "a": "Aziz",
+    "b": "England",
+    "w": 8
+   },
+   {
+    "a": "England",
+    "b": "Ronny",
+    "w": 8
+   },
+   {
+    "a": "Collector",
+    "b": "Quested",
+    "w": 8
+   },
+   {
+    "a": "Chandrapore",
+    "b": "Ronny",
+    "w": 8
+   },
+   {
+    "a": "Fielding",
+    "b": "Nawab",
+    "w": 8
+   },
+   {
+    "a": "Godbole",
+    "b": "Marabar",
+    "w": 8
+   },
+   {
+    "a": "Ali",
+    "b": "Fielding",
+    "w": 8
+   },
+   {
+    "a": "Collector",
+    "b": "Fielding",
+    "w": 8
+   },
+   {
+    "a": "Chandrapore",
+    "b": "Marabar",
+    "w": 7
+   },
+   {
+    "a": "Adela",
+    "b": "Quested",
+    "w": 7
+   },
+   {
+    "a": "England",
+    "b": "Quested",
+    "w": 7
+   },
+   {
+    "a": "Chandrapore",
+    "b": "England",
+    "w": 7
+   },
+   {
+    "a": "Marabar",
+    "b": "Ronny",
+    "w": 7
+   },
+   {
+    "a": "Nawab",
+    "b": "Quested",
+    "w": 7
+   },
+   {
+    "a": "Marabar",
+    "b": "Quested",
+    "w": 7
+   },
+   {
+    "a": "England",
+    "b": "Hamidullah",
+    "w": 6
+   },
+   {
+    "a": "Ali",
+    "b": "India",
+    "w": 6
+   },
+   {
+    "a": "Adela",
+    "b": "England",
+    "w": 6
+   },
+   {
+    "a": "Ali",
+    "b": "Ronny",
+    "w": 6
+   },
+   {
+    "a": "Adela",
+    "b": "Chandrapore",
+    "w": 6
+   },
+   {
+    "a": "Aziz",
+    "b": "Collector",
+    "w": 6
+   },
+   {
+    "a": "Godbole",
+    "b": "India",
+    "w": 6
+   },
+   {
+    "a": "Adela",
+    "b": "Marabar",
+    "w": 6
+   },
+   {
+    "a": "Ali",
+    "b": "Chandrapore",
+    "w": 5
+   },
+   {
+    "a": "Collector",
+    "b": "Nawab",
+    "w": 5
+   },
+   {
+    "a": "Hamidullah",
+    "b": "Nawab",
+    "w": 5
+   },
+   {
+    "a": "Ali",
+    "b": "Nawab",
+    "w": 5
+   },
+   {
+    "a": "Nawab",
+    "b": "Ronny",
+    "w": 5
+   },
+   {
+    "a": "Chandrapore",
+    "b": "Collector",
+    "w": 5
+   },
+   {
+    "a": "Ali",
+    "b": "Marabar",
+    "w": 5
+   },
+   {
+    "a": "Collector",
+    "b": "Ronny",
+    "w": 4
+   },
+   {
+    "a": "Adela",
+    "b": "Godbole",
+    "w": 4
+   },
+   {
+    "a": "Collector",
+    "b": "Hamidullah",
+    "w": 3
+   },
+   {
+    "a": "Chandrapore",
+    "b": "Nawab",
+    "w": 3
+   },
+   {
+    "a": "Godbole",
+    "b": "Ronny",
+    "w": 3
+   },
+   {
+    "a": "Collector",
+    "b": "India",
+    "w": 3
+   },
+   {
+    "a": "Ali",
+    "b": "Godbole",
+    "w": 3
+   },
+   {
+    "a": "Chandrapore",
+    "b": "Godbole",
+    "w": 3
+   },
+   {
+    "a": "Hamidullah",
+    "b": "Ronny",
+    "w": 3
+   },
+   {
+    "a": "Ali",
+    "b": "Collector",
+    "w": 2
+   },
+   {
+    "a": "England",
+    "b": "Godbole",
+    "w": 2
+   },
+   {
+    "a": "India",
+    "b": "Nawab",
+    "w": 2
+   },
+   {
+    "a": "Adela",
+    "b": "Nawab",
+    "w": 2
+   },
+   {
+    "a": "Godbole",
+    "b": "Hamidullah",
+    "w": 2
+   },
+   {
+    "a": "Marabar",
+    "b": "Nawab",
+    "w": 2
+   },
+   {
+    "a": "Hamidullah",
+    "b": "Marabar",
+    "w": 2
+   }
+  ],
+  "method": "Name mentions; two characters are linked when named in the same paragraph (2+ times). Names found automatically: the most-named capitalised words, which can include places."
+ }
+}

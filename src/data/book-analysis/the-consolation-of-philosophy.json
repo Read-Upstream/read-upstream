@@ -1,0 +1,435 @@
+{
+ "slug": "the-consolation-of-philosophy",
+ "source": {
+  "name": "Project Gutenberg",
+  "id": 14328,
+  "title": "The Consolation of Philosophy",
+  "url": "https://www.gutenberg.org/ebooks/14328"
+ },
+ "method": "full-text",
+ "auto": true,
+ "role": "page",
+ "label": null,
+ "words": 39994,
+ "sentences": 1750,
+ "hours_silent": 2.7,
+ "hours_aloud": 4.4,
+ "difficulty": {
+  "fk_grade": 9.7,
+  "words_per_sentence": 22.9,
+  "median_sentence": 20.0,
+  "long_sentence_share": 0.133,
+  "syllables_per_word": 1.39
+ },
+ "sentence_hist": [
+  0.1389,
+  0.0851,
+  0.1469,
+  0.1354,
+  0.1263,
+  0.1057,
+  0.1394,
+  0.064,
+  0.0583
+ ],
+ "dialogue_share": 0.01,
+ "generated": "2026-12-10",
+ "vocabulary": {
+  "unique_words": 5427,
+  "ttr_1000": 0.441,
+  "rare_share": 0.0505,
+  "distinctive": [
+   {
+    "w": "thinkest",
+    "n": 13
+   },
+   {
+    "w": "mayst",
+    "n": 12
+   },
+   {
+    "w": "shouldst",
+    "n": 9
+   },
+   {
+    "w": "seest",
+    "n": 12
+   },
+   {
+    "w": "didst",
+    "n": 36
+   },
+   {
+    "w": "wouldst",
+    "n": 20
+   },
+   {
+    "w": "foreknowledge",
+    "n": 22
+   },
+   {
+    "w": "canst",
+    "n": 18
+   },
+   {
+    "w": "reasonings",
+    "n": 9
+   },
+   {
+    "w": "blest",
+    "n": 9
+   },
+   {
+    "w": "dost",
+    "n": 39
+   },
+   {
+    "w": "hast",
+    "n": 60
+   },
+   {
+    "w": "wert",
+    "n": 9
+   },
+   {
+    "w": "fain",
+    "n": 12
+   },
+   {
+    "w": "thyself",
+    "n": 24
+   },
+   {
+    "w": "aught",
+    "n": 8
+   },
+   {
+    "w": "thou",
+    "n": 405
+   },
+   {
+    "w": "doth",
+    "n": 26
+   },
+   {
+    "w": "wilt",
+    "n": 30
+   },
+   {
+    "w": "manifestly",
+    "n": 8
+   },
+   {
+    "w": "renown",
+    "n": 21
+   },
+   {
+    "w": "thine",
+    "n": 30
+   },
+   {
+    "w": "splendour",
+    "n": 12
+   },
+   {
+    "w": "foreseen",
+    "n": 12
+   }
+  ],
+  "words_to_know": [
+   {
+    "w": "didst",
+    "n": 36
+   },
+   {
+    "w": "thyself",
+    "n": 24
+   },
+   {
+    "w": "foreknowledge",
+    "n": 22
+   },
+   {
+    "w": "renown",
+    "n": 21
+   },
+   {
+    "w": "wouldst",
+    "n": 20
+   },
+   {
+    "w": "reverence",
+    "n": 19
+   },
+   {
+    "w": "canst",
+    "n": 18
+   },
+   {
+    "w": "splendour",
+    "n": 12
+   },
+   {
+    "w": "foreseen",
+    "n": 12
+   },
+   {
+    "w": "ceases",
+    "n": 12
+   },
+   {
+    "w": "wickedness",
+    "n": 11
+   },
+   {
+    "w": "reasonings",
+    "n": 9
+   },
+   {
+    "w": "blest",
+    "n": 9
+   },
+   {
+    "w": "methinks",
+    "n": 8
+   },
+   {
+    "w": "manifestly",
+    "n": 8
+   },
+   {
+    "w": "feeble",
+    "n": 8
+   },
+   {
+    "w": "aught",
+    "n": 8
+   },
+   {
+    "w": "starry",
+    "n": 7
+   },
+   {
+    "w": "severally",
+    "n": 7
+   },
+   {
+    "w": "knowest",
+    "n": 7
+   },
+   {
+    "w": "assailed",
+    "n": 7
+   },
+   {
+    "w": "wretchedness",
+    "n": 6
+   },
+   {
+    "w": "wondrous",
+    "n": 6
+   },
+   {
+    "w": "unrighteous",
+    "n": 6
+   },
+   {
+    "w": "disposes",
+    "n": 6
+   },
+   {
+    "w": "dignities",
+    "n": 6
+   },
+   {
+    "w": "bestow",
+    "n": 6
+   },
+   {
+    "w": "accusers",
+    "n": 6
+   },
+   {
+    "w": "wretches",
+    "n": 5
+   },
+   {
+    "w": "whither",
+    "n": 5
+   }
+  ]
+ },
+ "chapters": [
+  {
+   "n": 1,
+   "label": "BOOK I.",
+   "title": null,
+   "words": 5628,
+   "aloud_min": 38,
+   "silent_min": 23
+  },
+  {
+   "n": 2,
+   "label": "BOOK II.",
+   "title": null,
+   "words": 7282,
+   "aloud_min": 49,
+   "silent_min": 29
+  },
+  {
+   "n": 3,
+   "label": "BOOK III.",
+   "title": null,
+   "words": 10666,
+   "aloud_min": 71,
+   "silent_min": 43
+  },
+  {
+   "n": 4,
+   "label": "BOOK IV.",
+   "title": null,
+   "words": 9167,
+   "aloud_min": 61,
+   "silent_min": 37
+  },
+  {
+   "n": 5,
+   "label": "BOOK V.",
+   "title": null,
+   "words": 7251,
+   "aloud_min": 48,
+   "silent_min": 29
+  }
+ ],
+ "first_line": "Who wrought my studious numbers Smoothly once in happier days, Now perforce in tears and sadness Learn a mournful strain to raise.",
+ "arc": {
+  "points": [
+   -1.918,
+   -1.816,
+   -1.739,
+   -1.674,
+   -1.611,
+   -1.425,
+   -1.27,
+   -1.129,
+   -1.021,
+   -0.964,
+   -0.892,
+   -0.803,
+   -0.729,
+   -0.642,
+   -0.616,
+   -0.56,
+   -0.475,
+   -0.401,
+   -0.308,
+   -0.273,
+   -0.261,
+   -0.193,
+   -0.158,
+   -0.085,
+   -0.043,
+   0.016,
+   0.15,
+   0.309,
+   0.529,
+   0.769,
+   0.917,
+   1.066,
+   1.175,
+   1.286,
+   1.324,
+   1.272,
+   1.179,
+   1.041,
+   0.914,
+   0.864,
+   0.889,
+   0.969,
+   1.057,
+   1.197,
+   1.335,
+   1.496,
+   1.677,
+   1.794,
+   1.868,
+   1.825,
+   1.683,
+   1.492,
+   1.246,
+   1.055,
+   0.856,
+   0.612,
+   0.397,
+   0.174,
+   -0.02,
+   -0.162,
+   -0.296,
+   -0.447,
+   -0.665,
+   -0.955,
+   -1.186,
+   -1.398,
+   -1.561,
+   -1.688,
+   -1.766,
+   -1.799,
+   -1.746,
+   -1.62,
+   -1.347,
+   -1.098,
+   -0.863,
+   -0.687,
+   -0.515,
+   -0.381,
+   -0.231,
+   -0.071,
+   0.051,
+   0.084,
+   0.122,
+   0.146,
+   0.191,
+   0.241,
+   0.297,
+   0.3,
+   0.256,
+   0.244,
+   0.286,
+   0.313,
+   0.384,
+   0.469,
+   0.514,
+   0.535,
+   0.585,
+   0.651,
+   0.703,
+   0.705
+  ],
+  "chapter_marks": [
+   0.0,
+   14.07,
+   32.28,
+   58.95,
+   81.87
+  ],
+  "method": "VADER sentence sentiment, 100 equal slices, smoothed, z-scored"
+ },
+ "cast": {
+  "nodes": [
+   {
+    "id": "Plato",
+    "mentions": 20,
+    "first_chapter": 1,
+    "by_chapter": [
+     2,
+     0,
+     6,
+     2,
+     10
+    ]
+   }
+  ],
+  "edges": [],
+  "method": "Name mentions; two characters are linked when named in the same paragraph (2+ times). Names found automatically: the most-named capitalised words, which can include places."
+ }
+}

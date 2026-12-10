@@ -1,0 +1,820 @@
+{
+ "slug": "othello",
+ "source": {
+  "name": "Project Gutenberg",
+  "id": 2267,
+  "title": "Othello",
+  "url": "https://www.gutenberg.org/ebooks/2267"
+ },
+ "method": "full-text",
+ "auto": true,
+ "role": "page",
+ "label": null,
+ "words": 28100,
+ "sentences": 2644,
+ "hours_silent": 1.9,
+ "hours_aloud": 3.1,
+ "difficulty": {
+  "fk_grade": 4.0,
+  "words_per_sentence": 10.6,
+  "median_sentence": 6.0,
+  "long_sentence_share": 0.024,
+  "syllables_per_word": 1.31
+ },
+ "sentence_hist": [
+  0.4444,
+  0.2042,
+  0.1059,
+  0.0908,
+  0.0514,
+  0.0424,
+  0.0382,
+  0.0098,
+  0.0129
+ ],
+ "dialogue_share": 0.0,
+ "generated": "2026-12-10",
+ "vocabulary": {
+  "unique_words": 4187,
+  "ttr_1000": 0.419,
+  "rare_share": 0.1296,
+  "distinctive": [
+   {
+    "w": "haue",
+    "n": 202
+   },
+   {
+    "w": "thinke",
+    "n": 63
+   },
+   {
+    "w": "loue",
+    "n": 78
+   },
+   {
+    "w": "vpon",
+    "n": 52
+   },
+   {
+    "w": "againe",
+    "n": 37
+   },
+   {
+    "w": "euer",
+    "n": 30
+   },
+   {
+    "w": "selfe",
+    "n": 62
+   },
+   {
+    "w": "keepe",
+    "n": 15
+   },
+   {
+    "w": "aemilia",
+    "n": 26
+   },
+   {
+    "w": "foule",
+    "n": 16
+   },
+   {
+    "w": "seene",
+    "n": 13
+   },
+   {
+    "w": "speake",
+    "n": 50
+   },
+   {
+    "w": "businesse",
+    "n": 12
+   },
+   {
+    "w": "heare",
+    "n": 23
+   },
+   {
+    "w": "feare",
+    "n": 20
+   },
+   {
+    "w": "looke",
+    "n": 35
+   },
+   {
+    "w": "heere",
+    "n": 55
+   },
+   {
+    "w": "gaue",
+    "n": 17
+   },
+   {
+    "w": "helpe",
+    "n": 22
+   },
+   {
+    "w": "owne",
+    "n": 29
+   },
+   {
+    "w": "blacke",
+    "n": 8
+   },
+   {
+    "w": "finde",
+    "n": 15
+   },
+   {
+    "w": "villany",
+    "n": 8
+   },
+   {
+    "w": "kinde",
+    "n": 9
+   }
+  ],
+  "words_to_know": [
+   {
+    "w": "neuer",
+    "n": 41
+   },
+   {
+    "w": "faire",
+    "n": 22
+   },
+   {
+    "w": "poore",
+    "n": 19
+   },
+   {
+    "w": "deere",
+    "n": 17
+   },
+   {
+    "w": "beseech",
+    "n": 13
+   },
+   {
+    "w": "downe",
+    "n": 12
+   },
+   {
+    "w": "hither",
+    "n": 11
+   },
+   {
+    "w": "marke",
+    "n": 9
+   },
+   {
+    "w": "truely",
+    "n": 7
+   },
+   {
+    "w": "humbly",
+    "n": 7
+   },
+   {
+    "w": "grosse",
+    "n": 6
+   },
+   {
+    "w": "beene",
+    "n": 6
+   },
+   {
+    "w": "slaine",
+    "n": 5
+   },
+   {
+    "w": "obedient",
+    "n": 5
+   },
+   {
+    "w": "folio",
+    "n": 5
+   },
+   {
+    "w": "wretch",
+    "n": 4
+   },
+   {
+    "w": "wherefore",
+    "n": 4
+   },
+   {
+    "w": "weare",
+    "n": 4
+   },
+   {
+    "w": "vouch",
+    "n": 4
+   },
+   {
+    "w": "twill",
+    "n": 4
+   },
+   {
+    "w": "thence",
+    "n": 4
+   },
+   {
+    "w": "subdue",
+    "n": 4
+   },
+   {
+    "w": "sence",
+    "n": 4
+   },
+   {
+    "w": "pitty",
+    "n": 4
+   },
+   {
+    "w": "displeasure",
+    "n": 4
+   },
+   {
+    "w": "didst",
+    "n": 4
+   },
+   {
+    "w": "canst",
+    "n": 4
+   },
+   {
+    "w": "beate",
+    "n": 4
+   },
+   {
+    "w": "whereof",
+    "n": 3
+   },
+   {
+    "w": "whence",
+    "n": 3
+   }
+  ]
+ },
+ "chapters": [
+  {
+   "n": 1,
+   "label": "Whole book",
+   "title": null,
+   "words": 28100,
+   "aloud_min": 187,
+   "silent_min": 112
+  }
+ ],
+ "first_line": "In addition to the notes below, and so you will *NOT* think all the spelling errors introduced by the printers of the time have been corrected, here are the first few lines of Hamlet, as they are presented herein:",
+ "arc": {
+  "points": [
+   -0.453,
+   -0.378,
+   -0.396,
+   -0.417,
+   -0.476,
+   -0.446,
+   -0.493,
+   -0.421,
+   -0.31,
+   -0.25,
+   -0.145,
+   0.099,
+   0.321,
+   0.554,
+   0.614,
+   0.8,
+   0.956,
+   1.051,
+   1.114,
+   1.086,
+   1.013,
+   1.015,
+   1.098,
+   1.346,
+   1.529,
+   1.645,
+   1.702,
+   1.824,
+   1.932,
+   1.889,
+   1.8,
+   1.63,
+   1.318,
+   1.059,
+   0.873,
+   0.731,
+   0.529,
+   0.449,
+   0.504,
+   0.54,
+   0.64,
+   0.802,
+   0.797,
+   0.742,
+   0.824,
+   0.892,
+   0.792,
+   0.68,
+   0.622,
+   0.528,
+   0.458,
+   0.479,
+   0.512,
+   0.338,
+   0.225,
+   0.227,
+   0.204,
+   0.14,
+   0.065,
+   -0.019,
+   -0.079,
+   -0.147,
+   -0.164,
+   -0.152,
+   -0.158,
+   -0.158,
+   -0.194,
+   -0.236,
+   -0.339,
+   -0.422,
+   -0.497,
+   -0.505,
+   -0.581,
+   -0.668,
+   -0.743,
+   -0.776,
+   -0.72,
+   -0.624,
+   -0.605,
+   -0.577,
+   -0.609,
+   -0.636,
+   -0.678,
+   -0.729,
+   -0.784,
+   -0.926,
+   -1.102,
+   -1.181,
+   -1.28,
+   -1.353,
+   -1.47,
+   -1.584,
+   -1.703,
+   -1.811,
+   -1.945,
+   -1.974,
+   -2.051,
+   -2.13,
+   -2.23,
+   -2.263
+  ],
+  "chapter_marks": [
+   0.0
+  ],
+  "method": "VADER sentence sentiment, 100 equal slices, smoothed, z-scored"
+ },
+ "cast": {
+  "nodes": [
+   {
+    "id": "Iago",
+    "mentions": 341,
+    "first_chapter": 1,
+    "by_chapter": [
+     341
+    ]
+   },
+   {
+    "id": "Cassio",
+    "mentions": 194,
+    "first_chapter": 1,
+    "by_chapter": [
+     194
+    ]
+   },
+   {
+    "id": "Othello",
+    "mentions": 62,
+    "first_chapter": 1,
+    "by_chapter": [
+     62
+    ]
+   },
+   {
+    "id": "Moore",
+    "mentions": 58,
+    "first_chapter": 1,
+    "by_chapter": [
+     58
+    ]
+   },
+   {
+    "id": "Ile",
+    "mentions": 53,
+    "first_chapter": 1,
+    "by_chapter": [
+     53
+    ]
+   },
+   {
+    "id": "Desdemona",
+    "mentions": 49,
+    "first_chapter": 1,
+    "by_chapter": [
+     49
+    ]
+   },
+   {
+    "id": "Rodorigo",
+    "mentions": 40,
+    "first_chapter": 1,
+    "by_chapter": [
+     40
+    ]
+   },
+   {
+    "id": "Lieutenant",
+    "mentions": 30,
+    "first_chapter": 1,
+    "by_chapter": [
+     30
+    ]
+   },
+   {
+    "id": "Handkerchiefe",
+    "mentions": 27,
+    "first_chapter": 1,
+    "by_chapter": [
+     27
+    ]
+   },
+   {
+    "id": "Cyprus",
+    "mentions": 23,
+    "first_chapter": 1,
+    "by_chapter": [
+     23
+    ]
+   },
+   {
+    "id": "Noble",
+    "mentions": 21,
+    "first_chapter": 1,
+    "by_chapter": [
+     21
+    ]
+   },
+   {
+    "id": "Venice",
+    "mentions": 19,
+    "first_chapter": 1,
+    "by_chapter": [
+     19
+    ]
+   },
+   {
+    "id": "Mistris",
+    "mentions": 19,
+    "first_chapter": 1,
+    "by_chapter": [
+     19
+    ]
+   },
+   {
+    "id": "State",
+    "mentions": 16,
+    "first_chapter": 1,
+    "by_chapter": [
+     16
+    ]
+   }
+  ],
+  "edges": [
+   {
+    "a": "Cassio",
+    "b": "Iago",
+    "w": 63
+   },
+   {
+    "a": "Iago",
+    "b": "Rodorigo",
+    "w": 23
+   },
+   {
+    "a": "Desdemona",
+    "b": "Iago",
+    "w": 22
+   },
+   {
+    "a": "Iago",
+    "b": "Moore",
+    "w": 19
+   },
+   {
+    "a": "Iago",
+    "b": "Othello",
+    "w": 19
+   },
+   {
+    "a": "Iago",
+    "b": "Ile",
+    "w": 19
+   },
+   {
+    "a": "Cassio",
+    "b": "Othello",
+    "w": 17
+   },
+   {
+    "a": "Cassio",
+    "b": "Rodorigo",
+    "w": 15
+   },
+   {
+    "a": "Cassio",
+    "b": "Desdemona",
+    "w": 15
+   },
+   {
+    "a": "Iago",
+    "b": "Lieutenant",
+    "w": 14
+   },
+   {
+    "a": "Cassio",
+    "b": "Lieutenant",
+    "w": 11
+   },
+   {
+    "a": "Cassio",
+    "b": "Moore",
+    "w": 11
+   },
+   {
+    "a": "Cassio",
+    "b": "Ile",
+    "w": 11
+   },
+   {
+    "a": "Desdemona",
+    "b": "Moore",
+    "w": 9
+   },
+   {
+    "a": "Iago",
+    "b": "Noble",
+    "w": 9
+   },
+   {
+    "a": "Cassio",
+    "b": "Mistris",
+    "w": 9
+   },
+   {
+    "a": "Iago",
+    "b": "Mistris",
+    "w": 9
+   },
+   {
+    "a": "Handkerchiefe",
+    "b": "Iago",
+    "w": 9
+   },
+   {
+    "a": "Desdemona",
+    "b": "Othello",
+    "w": 8
+   },
+   {
+    "a": "Moore",
+    "b": "Othello",
+    "w": 7
+   },
+   {
+    "a": "Cassio",
+    "b": "Cyprus",
+    "w": 7
+   },
+   {
+    "a": "Iago",
+    "b": "Venice",
+    "w": 7
+   },
+   {
+    "a": "Cyprus",
+    "b": "Othello",
+    "w": 6
+   },
+   {
+    "a": "Moore",
+    "b": "Noble",
+    "w": 6
+   },
+   {
+    "a": "Desdemona",
+    "b": "Rodorigo",
+    "w": 6
+   },
+   {
+    "a": "Cyprus",
+    "b": "Iago",
+    "w": 6
+   },
+   {
+    "a": "Cassio",
+    "b": "Venice",
+    "w": 6
+   },
+   {
+    "a": "Ile",
+    "b": "Moore",
+    "w": 6
+   },
+   {
+    "a": "Cassio",
+    "b": "Handkerchiefe",
+    "w": 6
+   },
+   {
+    "a": "Othello",
+    "b": "Venice",
+    "w": 5
+   },
+   {
+    "a": "Moore",
+    "b": "Rodorigo",
+    "w": 5
+   },
+   {
+    "a": "Moore",
+    "b": "State",
+    "w": 5
+   },
+   {
+    "a": "Ile",
+    "b": "Rodorigo",
+    "w": 5
+   },
+   {
+    "a": "Lieutenant",
+    "b": "Othello",
+    "w": 5
+   },
+   {
+    "a": "Cyprus",
+    "b": "Moore",
+    "w": 4
+   },
+   {
+    "a": "Cyprus",
+    "b": "State",
+    "w": 4
+   },
+   {
+    "a": "Noble",
+    "b": "Venice",
+    "w": 4
+   },
+   {
+    "a": "Cyprus",
+    "b": "Lieutenant",
+    "w": 4
+   },
+   {
+    "a": "Cassio",
+    "b": "Noble",
+    "w": 4
+   },
+   {
+    "a": "Moore",
+    "b": "Venice",
+    "w": 3
+   },
+   {
+    "a": "Lieutenant",
+    "b": "Moore",
+    "w": 3
+   },
+   {
+    "a": "Cyprus",
+    "b": "Desdemona",
+    "w": 3
+   },
+   {
+    "a": "Desdemona",
+    "b": "Lieutenant",
+    "w": 3
+   },
+   {
+    "a": "Rodorigo",
+    "b": "Venice",
+    "w": 3
+   },
+   {
+    "a": "Ile",
+    "b": "Venice",
+    "w": 3
+   },
+   {
+    "a": "Desdemona",
+    "b": "Ile",
+    "w": 3
+   },
+   {
+    "a": "Desdemona",
+    "b": "Noble",
+    "w": 3
+   },
+   {
+    "a": "Desdemona",
+    "b": "Venice",
+    "w": 3
+   },
+   {
+    "a": "Noble",
+    "b": "Othello",
+    "w": 3
+   },
+   {
+    "a": "Cyprus",
+    "b": "Noble",
+    "w": 3
+   },
+   {
+    "a": "Mistris",
+    "b": "Rodorigo",
+    "w": 3
+   },
+   {
+    "a": "Ile",
+    "b": "Mistris",
+    "w": 3
+   },
+   {
+    "a": "Cyprus",
+    "b": "Venice",
+    "w": 3
+   },
+   {
+    "a": "Othello",
+    "b": "Rodorigo",
+    "w": 2
+   },
+   {
+    "a": "Mistris",
+    "b": "Moore",
+    "w": 2
+   },
+   {
+    "a": "Mistris",
+    "b": "Noble",
+    "w": 2
+   },
+   {
+    "a": "Mistris",
+    "b": "Othello",
+    "w": 2
+   },
+   {
+    "a": "Cyprus",
+    "b": "Mistris",
+    "w": 2
+   },
+   {
+    "a": "Desdemona",
+    "b": "Mistris",
+    "w": 2
+   },
+   {
+    "a": "Cyprus",
+    "b": "Rodorigo",
+    "w": 2
+   },
+   {
+    "a": "Noble",
+    "b": "Rodorigo",
+    "w": 2
+   },
+   {
+    "a": "Ile",
+    "b": "Lieutenant",
+    "w": 2
+   },
+   {
+    "a": "Lieutenant",
+    "b": "Rodorigo",
+    "w": 2
+   },
+   {
+    "a": "Handkerchiefe",
+    "b": "Moore",
+    "w": 2
+   }
+  ],
+  "method": "Name mentions; two characters are linked when named in the same paragraph (2+ times). Names found automatically: the most-named capitalised words, which can include places."
+ }
+}

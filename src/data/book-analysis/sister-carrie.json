@@ -1,0 +1,1748 @@
+{
+ "slug": "sister-carrie",
+ "source": {
+  "name": "Project Gutenberg",
+  "id": 5267,
+  "title": "Sister Carrie",
+  "url": "https://www.gutenberg.org/ebooks/5267"
+ },
+ "method": "full-text",
+ "auto": true,
+ "role": "page",
+ "label": null,
+ "words": 157552,
+ "sentences": 12139,
+ "hours_silent": 10.5,
+ "hours_aloud": 17.5,
+ "difficulty": {
+  "fk_grade": 5.5,
+  "words_per_sentence": 13.0,
+  "median_sentence": 11,
+  "long_sentence_share": 0.014,
+  "syllables_per_word": 1.35
+ },
+ "sentence_hist": [
+  0.158,
+  0.3165,
+  0.2338,
+  0.1356,
+  0.0739,
+  0.0381,
+  0.0316,
+  0.0085,
+  0.004
+ ],
+ "dialogue_share": 0.3,
+ "generated": "2026-12-10",
+ "vocabulary": {
+  "unique_words": 9699,
+  "ttr_1000": 0.427,
+  "rare_share": 0.0313,
+  "distinctive": [
+   {
+    "w": "genially",
+    "n": 9
+   },
+   {
+    "w": "blandly",
+    "n": 10
+   },
+   {
+    "w": "indifferently",
+    "n": 11
+   },
+   {
+    "w": "exclaimed",
+    "n": 57
+   },
+   {
+    "w": "inquired",
+    "n": 41
+   },
+   {
+    "w": "gazed",
+    "n": 28
+   },
+   {
+    "w": "portly",
+    "n": 10
+   },
+   {
+    "w": "disagreeable",
+    "n": 20
+   },
+   {
+    "w": "trembled",
+    "n": 12
+   },
+   {
+    "w": "finery",
+    "n": 9
+   },
+   {
+    "w": "arrayed",
+    "n": 11
+   },
+   {
+    "w": "strolled",
+    "n": 18
+   },
+   {
+    "w": "weariness",
+    "n": 10
+   },
+   {
+    "w": "scarcely",
+    "n": 49
+   },
+   {
+    "w": "demeanour",
+    "n": 12
+   },
+   {
+    "w": "grimly",
+    "n": 8
+   },
+   {
+    "w": "hastened",
+    "n": 11
+   },
+   {
+    "w": "amusements",
+    "n": 8
+   },
+   {
+    "w": "tenderly",
+    "n": 12
+   },
+   {
+    "w": "genial",
+    "n": 10
+   },
+   {
+    "w": "exceedingly",
+    "n": 40
+   },
+   {
+    "w": "showy",
+    "n": 11
+   },
+   {
+    "w": "mingled",
+    "n": 13
+   },
+   {
+    "w": "hurrying",
+    "n": 9
+   }
+  ],
+  "words_to_know": [
+   {
+    "w": "exclaimed",
+    "n": 57
+   },
+   {
+    "w": "inquired",
+    "n": 41
+   },
+   {
+    "w": "gazed",
+    "n": 28
+   },
+   {
+    "w": "hurried",
+    "n": 21
+   },
+   {
+    "w": "lighted",
+    "n": 20
+   },
+   {
+    "w": "disagreeable",
+    "n": 20
+   },
+   {
+    "w": "weakly",
+    "n": 19
+   },
+   {
+    "w": "strolled",
+    "n": 18
+   },
+   {
+    "w": "parlour",
+    "n": 17
+   },
+   {
+    "w": "nervously",
+    "n": 16
+   },
+   {
+    "w": "longed",
+    "n": 15
+   },
+   {
+    "w": "natured",
+    "n": 13
+   },
+   {
+    "w": "mingled",
+    "n": 13
+   },
+   {
+    "w": "ventured",
+    "n": 12
+   },
+   {
+    "w": "trembled",
+    "n": 12
+   },
+   {
+    "w": "tenderly",
+    "n": 12
+   },
+   {
+    "w": "demeanour",
+    "n": 12
+   },
+   {
+    "w": "showy",
+    "n": 11
+   },
+   {
+    "w": "indifferently",
+    "n": 11
+   },
+   {
+    "w": "hastened",
+    "n": 11
+   },
+   {
+    "w": "gazing",
+    "n": 11
+   },
+   {
+    "w": "astonished",
+    "n": 11
+   },
+   {
+    "w": "arrayed",
+    "n": 11
+   },
+   {
+    "w": "agreeable",
+    "n": 11
+   },
+   {
+    "w": "weariness",
+    "n": 10
+   },
+   {
+    "w": "throng",
+    "n": 10
+   },
+   {
+    "w": "shone",
+    "n": 10
+   },
+   {
+    "w": "portly",
+    "n": 10
+   },
+   {
+    "w": "matinee",
+    "n": 10
+   },
+   {
+    "w": "lounging",
+    "n": 10
+   }
+  ]
+ },
+ "chapters": [
+  {
+   "n": 1,
+   "label": "CHAPTER I",
+   "title": "THE MAGNET ATTRACTING: A WAIF AMID FORCES",
+   "words": 3244,
+   "aloud_min": 22,
+   "silent_min": 13
+  },
+  {
+   "n": 2,
+   "label": "CHAPTER II",
+   "title": "WHAT POVERTY THREATENED: OF GRANITE AND BRASS",
+   "words": 2151,
+   "aloud_min": 14,
+   "silent_min": 9
+  },
+  {
+   "n": 3,
+   "label": "CHAPTER III",
+   "title": "WE QUESTION OF FORTUNE: FOUR-FIFTY A WEEK",
+   "words": 3663,
+   "aloud_min": 24,
+   "silent_min": 15
+  },
+  {
+   "n": 4,
+   "label": "CHAPTER IV",
+   "title": "THE SPENDINGS OF FANCY: FACTS ANSWER WITH SNEERS",
+   "words": 4407,
+   "aloud_min": 29,
+   "silent_min": 18
+  },
+  {
+   "n": 5,
+   "label": "CHAPTER V",
+   "title": "A GLITTERING NIGHT FLOWER: THE USE OF A NAME",
+   "words": 2450,
+   "aloud_min": 16,
+   "silent_min": 10
+  },
+  {
+   "n": 6,
+   "label": "CHAPTER VI",
+   "title": "THE MACHINE AND THE MAIDEN: A KNIGHT OF TO-DAY",
+   "words": 4232,
+   "aloud_min": 28,
+   "silent_min": 17
+  },
+  {
+   "n": 7,
+   "label": "CHAPTER VII",
+   "title": "THE LURE OF THE MATERIAL: BEAUTY SPEAKS FOR ITSELF",
+   "words": 3968,
+   "aloud_min": 26,
+   "silent_min": 16
+  },
+  {
+   "n": 8,
+   "label": "CHAPTER VIII",
+   "title": "INTIMATIONS BY WINTER: AN AMBASSADOR SUMMONED",
+   "words": 2597,
+   "aloud_min": 17,
+   "silent_min": 10
+  },
+  {
+   "n": 9,
+   "label": "CHAPTER IX",
+   "title": "CONVENTION'S OWN TINDER-BOX: THE EYE THAT IS GREEN",
+   "words": 2470,
+   "aloud_min": 16,
+   "silent_min": 10
+  },
+  {
+   "n": 10,
+   "label": "CHAPTER X",
+   "title": "THE COUNSEL OF WINTER: FORTUNE'S AMBASSADOR CALLS",
+   "words": 2949,
+   "aloud_min": 20,
+   "silent_min": 12
+  },
+  {
+   "n": 11,
+   "label": "CHAPTER XI",
+   "title": "THE PERSUASION OF FASHION: FEELING GUARDS O'ER ITS OWN",
+   "words": 3495,
+   "aloud_min": 23,
+   "silent_min": 14
+  },
+  {
+   "n": 12,
+   "label": "CHAPTER XII",
+   "title": "OF THE LAMPS OF THE MANSIONS: THE AMBASSADOR'S PLEA",
+   "words": 3147,
+   "aloud_min": 21,
+   "silent_min": 13
+  },
+  {
+   "n": 13,
+   "label": "CHAPTER XIII",
+   "title": "HIS CREDENTIALS ACCEPTED: A BABEL OF TONGUES",
+   "words": 3317,
+   "aloud_min": 22,
+   "silent_min": 13
+  },
+  {
+   "n": 14,
+   "label": "CHAPTER XIV",
+   "title": "WITH EYES AND NOT SEEING: ONE INFLUENCE WANES",
+   "words": 2484,
+   "aloud_min": 17,
+   "silent_min": 10
+  },
+  {
+   "n": 15,
+   "label": "CHAPTER XV",
+   "title": "THE IRK OF THE OLD TIES: THE MAGIC OF YOUTH",
+   "words": 4001,
+   "aloud_min": 27,
+   "silent_min": 16
+  },
+  {
+   "n": 16,
+   "label": "CHAPTER XVI",
+   "title": "A WITLESS ALADDIN: THE GATE TO THE WORLD",
+   "words": 2876,
+   "aloud_min": 19,
+   "silent_min": 12
+  },
+  {
+   "n": 17,
+   "label": "CHAPTER XVII",
+   "title": "A GLIMPSE THROUGH THE GATEWAY: HOPE LIGHTENS THE EYE",
+   "words": 2744,
+   "aloud_min": 18,
+   "silent_min": 11
+  },
+  {
+   "n": 18,
+   "label": "CHAPTER XVIII",
+   "title": "JUST OVER THE BORDER: A HAIL AND FAREWELL",
+   "words": 1919,
+   "aloud_min": 13,
+   "silent_min": 8
+  },
+  {
+   "n": 19,
+   "label": "CHAPTER XIX",
+   "title": "AN HOUR IN ELFLAND: A CLAMOUR HALF HEARD",
+   "words": 4469,
+   "aloud_min": 30,
+   "silent_min": 18
+  },
+  {
+   "n": 20,
+   "label": "CHAPTER XX",
+   "title": "THE LURE OF THE SPIRIT: THE FLESH IN PURSUIT",
+   "words": 2623,
+   "aloud_min": 17,
+   "silent_min": 10
+  },
+  {
+   "n": 21,
+   "label": "CHAPTER XXI",
+   "title": "THE LURE OF THE SPIRIT: THE FLESH IN PURSUIT",
+   "words": 1417,
+   "aloud_min": 9,
+   "silent_min": 6
+  },
+  {
+   "n": 22,
+   "label": "CHAPTER XXII",
+   "title": "THE BLAZE OF THE TINDER: FLESH WARS WITH THE FLESH",
+   "words": 4001,
+   "aloud_min": 27,
+   "silent_min": 16
+  },
+  {
+   "n": 23,
+   "label": "CHAPTER XXIII",
+   "title": "A SPIRIT IN TRAVAIL: ONE RUNG PUT BEHIND",
+   "words": 3835,
+   "aloud_min": 26,
+   "silent_min": 15
+  },
+  {
+   "n": 24,
+   "label": "CHAPTER XXIV",
+   "title": "ASHES OF TINDER: A FACE AT THE WINDOW",
+   "words": 1831,
+   "aloud_min": 12,
+   "silent_min": 7
+  },
+  {
+   "n": 25,
+   "label": "CHAPTER XXV",
+   "title": "ASHES OF TINDER: THE LOOSING OF STAYS",
+   "words": 1802,
+   "aloud_min": 12,
+   "silent_min": 7
+  },
+  {
+   "n": 26,
+   "label": "CHAPTER XXVI",
+   "title": "THE AMBASSADOR FALLEN: A SEARCH FOR THE GATE",
+   "words": 4094,
+   "aloud_min": 27,
+   "silent_min": 16
+  },
+  {
+   "n": 27,
+   "label": "CHAPTER XXVII",
+   "title": "WHEN WATERS ENGULF US WE REACH FOR A STAR",
+   "words": 3808,
+   "aloud_min": 25,
+   "silent_min": 15
+  },
+  {
+   "n": 28,
+   "label": "CHAPTER XXVIII",
+   "title": "A PILGRIM, AN OUTLAW: THE SPIRIT DETAINED",
+   "words": 3723,
+   "aloud_min": 25,
+   "silent_min": 15
+  },
+  {
+   "n": 29,
+   "label": "CHAPTER XXIX",
+   "title": "THE SOLACE OF TRAVEL: THE BOATS OF THE SEA",
+   "words": 4397,
+   "aloud_min": 29,
+   "silent_min": 18
+  },
+  {
+   "n": 30,
+   "label": "CHAPTER XXX",
+   "title": "THE KINGDOM OF GREATNESS: THE PILGRIM ADREAM",
+   "words": 2850,
+   "aloud_min": 19,
+   "silent_min": 11
+  },
+  {
+   "n": 31,
+   "label": "CHAPTER XXXI",
+   "title": "A PET OF GOOD FORTUNE: BROADWAY FLAUNTS ITS JOYS",
+   "words": 3391,
+   "aloud_min": 23,
+   "silent_min": 14
+  },
+  {
+   "n": 32,
+   "label": "CHAPTER XXXII",
+   "title": "THE FEAST OF BELSHAZZAR: A SEER TO TRANSLATE",
+   "words": 4915,
+   "aloud_min": 33,
+   "silent_min": 20
+  },
+  {
+   "n": 33,
+   "label": "CHAPTER XXXIII",
+   "title": "WITHOUT THE WALLED CITY: THE SLOPE OF THE YEARS",
+   "words": 3052,
+   "aloud_min": 20,
+   "silent_min": 12
+  },
+  {
+   "n": 34,
+   "label": "CHAPTER XXXIV",
+   "title": "THE GRIND OF THE MILLSTONES: A SAMPLE OF CHAFF",
+   "words": 3038,
+   "aloud_min": 20,
+   "silent_min": 12
+  },
+  {
+   "n": 35,
+   "label": "CHAPTER XXXV",
+   "title": "THE PASSING OF EFFORT: THE VISAGE OF CARE",
+   "words": 3532,
+   "aloud_min": 24,
+   "silent_min": 14
+  },
+  {
+   "n": 36,
+   "label": "CHAPTER XXXVI",
+   "title": "A GRIM RETROGRESSION: THE PHANTOM OF CHANCE",
+   "words": 3533,
+   "aloud_min": 24,
+   "silent_min": 14
+  },
+  {
+   "n": 37,
+   "label": "CHAPTER XXXVII",
+   "title": "THE SPIRIT AWAKENS: NEW SEARCH FOR THE GATE",
+   "words": 2491,
+   "aloud_min": 17,
+   "silent_min": 10
+  },
+  {
+   "n": 38,
+   "label": "CHAPTER XXXVIII",
+   "title": "IN ELF LAND DISPORTING: THE GRIM WORLD WITHOUT",
+   "words": 3172,
+   "aloud_min": 21,
+   "silent_min": 13
+  },
+  {
+   "n": 39,
+   "label": "CHAPTER XXXIX",
+   "title": "OF LIGHTS AND OF SHADOWS: THE PARTING OF WORLDS",
+   "words": 3742,
+   "aloud_min": 25,
+   "silent_min": 15
+  },
+  {
+   "n": 40,
+   "label": "CHAPTER XL",
+   "title": "A PUBLIC DISSENSION: A FINAL APPEAL",
+   "words": 2696,
+   "aloud_min": 18,
+   "silent_min": 11
+  },
+  {
+   "n": 41,
+   "label": "CHAPTER XLI",
+   "title": "THE STRIKE",
+   "words": 5453,
+   "aloud_min": 36,
+   "silent_min": 22
+  },
+  {
+   "n": 42,
+   "label": "CHAPTER XLII",
+   "title": "A TOUCH OF SPRING: THE EMPTY SHELL",
+   "words": 3286,
+   "aloud_min": 22,
+   "silent_min": 13
+  },
+  {
+   "n": 43,
+   "label": "CHAPTER XLIII",
+   "title": "THE WORLD TURNS FLATTERER: AN EYE IN THE DARK",
+   "words": 2795,
+   "aloud_min": 19,
+   "silent_min": 11
+  },
+  {
+   "n": 44,
+   "label": "CHAPTER XLIV",
+   "title": null,
+   "words": 3247,
+   "aloud_min": 22,
+   "silent_min": 13
+  },
+  {
+   "n": 45,
+   "label": "CHAPTER XLV",
+   "title": "CURIOUS SHIFTS OF THE POOR",
+   "words": 5149,
+   "aloud_min": 34,
+   "silent_min": 21
+  },
+  {
+   "n": 46,
+   "label": "CHAPTER XLVI",
+   "title": "STIRRING TROUBLED WATERS",
+   "words": 3471,
+   "aloud_min": 23,
+   "silent_min": 14
+  },
+  {
+   "n": 47,
+   "label": "CHAPTER XLVII",
+   "title": "THE WAY OF THE BEATEN: A HARP IN THE WIND",
+   "words": 5625,
+   "aloud_min": 38,
+   "silent_min": 22
+  }
+ ],
+ "first_line": "When Caroline Meeber boarded the afternoon train for Chicago, her total outfit consisted of a small trunk, a cheap imitation alligator-skin satchel, a small lunch in a paper box, and a yellow leather snap purse, containing her ticket, a scrap of paper with her sister's address in Van Buren Street, and four dollars in money.",
+ "arc": {
+  "points": [
+   0.811,
+   0.826,
+   0.796,
+   0.771,
+   0.75,
+   0.698,
+   0.635,
+   0.578,
+   0.579,
+   0.535,
+   0.433,
+   0.391,
+   0.418,
+   0.446,
+   0.491,
+   0.578,
+   0.696,
+   0.853,
+   1.019,
+   1.237,
+   1.424,
+   1.522,
+   1.639,
+   1.748,
+   1.823,
+   1.837,
+   1.806,
+   1.773,
+   1.715,
+   1.658,
+   1.592,
+   1.475,
+   1.353,
+   1.181,
+   1.082,
+   0.913,
+   0.725,
+   0.519,
+   0.277,
+   0.043,
+   -0.163,
+   -0.366,
+   -0.52,
+   -0.732,
+   -0.872,
+   -0.978,
+   -1.074,
+   -1.099,
+   -1.087,
+   -1.067,
+   -1.053,
+   -1.01,
+   -0.905,
+   -0.779,
+   -0.583,
+   -0.325,
+   -0.064,
+   0.197,
+   0.443,
+   0.643,
+   0.793,
+   0.847,
+   0.808,
+   0.607,
+   0.343,
+   -0.0,
+   -0.38,
+   -0.747,
+   -1.032,
+   -1.266,
+   -1.439,
+   -1.516,
+   -1.503,
+   -1.478,
+   -1.423,
+   -1.376,
+   -1.339,
+   -1.317,
+   -1.336,
+   -1.329,
+   -1.338,
+   -1.311,
+   -1.227,
+   -1.123,
+   -0.945,
+   -0.753,
+   -0.596,
+   -0.399,
+   -0.274,
+   -0.213,
+   -0.207,
+   -0.277,
+   -0.35,
+   -0.469,
+   -0.575,
+   -0.665,
+   -0.769,
+   -0.853,
+   -0.897,
+   -0.924
+  ],
+  "chapter_marks": [
+   0.0,
+   2.06,
+   3.42,
+   5.75,
+   8.55,
+   10.1,
+   12.79,
+   15.31,
+   16.95,
+   18.52,
+   20.39,
+   22.61,
+   24.61,
+   26.71,
+   28.29,
+   30.83,
+   32.66,
+   34.4,
+   35.62,
+   38.45,
+   40.12,
+   41.02,
+   43.56,
+   45.99,
+   47.15,
+   48.3,
+   50.89,
+   53.31,
+   55.67,
+   58.47,
+   60.27,
+   62.43,
+   65.55,
+   67.48,
+   69.41,
+   71.65,
+   73.9,
+   75.48,
+   77.49,
+   79.87,
+   81.58,
+   85.04,
+   87.12,
+   88.9,
+   90.96,
+   94.23,
+   96.43
+  ],
+  "method": "VADER sentence sentiment, 100 equal slices, smoothed, z-scored"
+ },
+ "cast": {
+  "nodes": [
+   {
+    "id": "Carrie",
+    "mentions": 1346,
+    "first_chapter": 1,
+    "by_chapter": [
+     13,
+     12,
+     18,
+     45,
+     2,
+     57,
+     44,
+     35,
+     0,
+     41,
+     35,
+     13,
+     19,
+     27,
+     16,
+     24,
+     22,
+     3,
+     53,
+     13,
+     19,
+     7,
+     53,
+     6,
+     7,
+     24,
+     18,
+     52,
+     46,
+     16,
+     60,
+     69,
+     22,
+     21,
+     28,
+     41,
+     36,
+     43,
+     63,
+     24,
+     3,
+     37,
+     44,
+     43,
+     8,
+     48,
+     16
+    ]
+   },
+   {
+    "id": "Hurstwood",
+    "mentions": 755,
+    "first_chapter": 5,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     0,
+     22,
+     0,
+     0,
+     5,
+     29,
+     19,
+     18,
+     17,
+     12,
+     28,
+     22,
+     0,
+     14,
+     13,
+     31,
+     11,
+     5,
+     36,
+     20,
+     6,
+     7,
+     6,
+     21,
+     23,
+     36,
+     25,
+     19,
+     10,
+     21,
+     15,
+     22,
+     29,
+     11,
+     16,
+     32,
+     18,
+     62,
+     16,
+     3,
+     1,
+     28,
+     7,
+     19
+    ]
+   },
+   {
+    "id": "Drouet",
+    "mentions": 404,
+    "first_chapter": 1,
+    "by_chapter": [
+     5,
+     3,
+     1,
+     2,
+     30,
+     17,
+     23,
+     20,
+     0,
+     36,
+     38,
+     11,
+     5,
+     25,
+     6,
+     27,
+     10,
+     3,
+     37,
+     12,
+     4,
+     0,
+     30,
+     2,
+     1,
+     9,
+     13,
+     1,
+     0,
+     1,
+     0,
+     2,
+     0,
+     1,
+     0,
+     0,
+     0,
+     2,
+     1,
+     0,
+     0,
+     1,
+     1,
+     0,
+     0,
+     17,
+     7
+    ]
+   },
+   {
+    "id": "Chicago",
+    "mentions": 96,
+    "first_chapter": 1,
+    "by_chapter": [
+     14,
+     4,
+     4,
+     0,
+     1,
+     0,
+     3,
+     0,
+     0,
+     1,
+     1,
+     0,
+     0,
+     0,
+     2,
+     2,
+     0,
+     0,
+     0,
+     0,
+     0,
+     1,
+     0,
+     0,
+     0,
+     5,
+     0,
+     6,
+     11,
+     9,
+     3,
+     3,
+     2,
+     2,
+     3,
+     1,
+     5,
+     2,
+     0,
+     0,
+     1,
+     1,
+     0,
+     1,
+     3,
+     2,
+     3
+    ]
+   },
+   {
+    "id": "Minnie",
+    "mentions": 80,
+    "first_chapter": 2,
+    "by_chapter": [
+     0,
+     12,
+     2,
+     19,
+     0,
+     23,
+     15,
+     9,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "id": "York",
+    "mentions": 50,
+    "first_chapter": 1,
+    "by_chapter": [
+     1,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     1,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     3,
+     0,
+     3,
+     8,
+     4,
+     5,
+     6,
+     1,
+     2,
+     0,
+     2,
+     2,
+     0,
+     2,
+     1,
+     3,
+     0,
+     1,
+     0,
+     0,
+     3,
+     2
+    ]
+   },
+   {
+    "id": "Lola",
+    "mentions": 49,
+    "first_chapter": 39,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     5,
+     0,
+     0,
+     10,
+     14,
+     15,
+     0,
+     1,
+     4
+    ]
+   },
+   {
+    "id": "George",
+    "mentions": 49,
+    "first_chapter": 5,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     0,
+     3,
+     1,
+     1,
+     1,
+     5,
+     0,
+     1,
+     2,
+     1,
+     1,
+     3,
+     1,
+     1,
+     3,
+     1,
+     4,
+     0,
+     4,
+     1,
+     0,
+     0,
+     0,
+     3,
+     0,
+     1,
+     0,
+     1,
+     0,
+     0,
+     1,
+     1,
+     0,
+     3,
+     1,
+     0,
+     0,
+     1,
+     1,
+     1,
+     0,
+     0,
+     1,
+     0
+    ]
+   },
+   {
+    "id": "Hanson",
+    "mentions": 46,
+    "first_chapter": 1,
+    "by_chapter": [
+     1,
+     7,
+     0,
+     9,
+     0,
+     17,
+     8,
+     4,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "id": "Avenue",
+    "mentions": 44,
+    "first_chapter": 3,
+    "by_chapter": [
+     0,
+     0,
+     1,
+     3,
+     0,
+     1,
+     1,
+     1,
+     0,
+     0,
+     0,
+     0,
+     0,
+     1,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     1,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     1,
+     0,
+     2,
+     2,
+     1,
+     1,
+     2,
+     0,
+     1,
+     3,
+     1,
+     1,
+     2,
+     0,
+     2,
+     12,
+     0,
+     4
+    ]
+   },
+   {
+    "id": "Broadway",
+    "mentions": 44,
+    "first_chapter": 17,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     1,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     1,
+     5,
+     2,
+     0,
+     1,
+     6,
+     0,
+     3,
+     0,
+     3,
+     0,
+     0,
+     0,
+     2,
+     5,
+     8,
+     1,
+     6
+    ]
+   },
+   {
+    "id": "Jessica",
+    "mentions": 41,
+    "first_chapter": 9,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     14,
+     0,
+     0,
+     0,
+     0,
+     0,
+     8,
+     0,
+     0,
+     0,
+     0,
+     3,
+     0,
+     12,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     1,
+     0,
+     0,
+     0,
+     0,
+     0,
+     3
+    ]
+   },
+   {
+    "id": "Madenda",
+    "mentions": 27,
+    "first_chapter": 16,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     2,
+     3,
+     0,
+     1,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     5,
+     4,
+     0,
+     0,
+     0,
+     5,
+     2,
+     1,
+     1,
+     3
+    ]
+   },
+   {
+    "id": "Moy",
+    "mentions": 25,
+    "first_chapter": 5,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     0,
+     4,
+     0,
+     1,
+     1,
+     1,
+     1,
+     0,
+     1,
+     1,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     1,
+     0,
+     2,
+     0,
+     0,
+     1,
+     1,
+     4,
+     3,
+     0,
+     0,
+     0,
+     1,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     2,
+     0,
+     0
+    ]
+   }
+  ],
+  "edges": [
+   {
+    "a": "Carrie",
+    "b": "Hurstwood",
+    "w": 186
+   },
+   {
+    "a": "Carrie",
+    "b": "Drouet",
+    "w": 122
+   },
+   {
+    "a": "Drouet",
+    "b": "Hurstwood",
+    "w": 83
+   },
+   {
+    "a": "Carrie",
+    "b": "Chicago",
+    "w": 30
+   },
+   {
+    "a": "Carrie",
+    "b": "Minnie",
+    "w": 29
+   },
+   {
+    "a": "Chicago",
+    "b": "Hurstwood",
+    "w": 22
+   },
+   {
+    "a": "Carrie",
+    "b": "Hanson",
+    "w": 20
+   },
+   {
+    "a": "Hanson",
+    "b": "Minnie",
+    "w": 18
+   },
+   {
+    "a": "Carrie",
+    "b": "York",
+    "w": 14
+   },
+   {
+    "a": "Hurstwood",
+    "b": "York",
+    "w": 14
+   },
+   {
+    "a": "Avenue",
+    "b": "Carrie",
+    "w": 13
+   },
+   {
+    "a": "George",
+    "b": "Hurstwood",
+    "w": 12
+   },
+   {
+    "a": "Hurstwood",
+    "b": "Jessica",
+    "w": 12
+   },
+   {
+    "a": "Chicago",
+    "b": "Drouet",
+    "w": 11
+   },
+   {
+    "a": "Carrie",
+    "b": "Lola",
+    "w": 11
+   },
+   {
+    "a": "Hurstwood",
+    "b": "Moy",
+    "w": 10
+   },
+   {
+    "a": "Carrie",
+    "b": "Madenda",
+    "w": 10
+   },
+   {
+    "a": "Avenue",
+    "b": "Hurstwood",
+    "w": 9
+   },
+   {
+    "a": "Drouet",
+    "b": "George",
+    "w": 8
+   },
+   {
+    "a": "Carrie",
+    "b": "George",
+    "w": 8
+   },
+   {
+    "a": "Chicago",
+    "b": "York",
+    "w": 8
+   },
+   {
+    "a": "Broadway",
+    "b": "Carrie",
+    "w": 8
+   },
+   {
+    "a": "Drouet",
+    "b": "Minnie",
+    "w": 7
+   },
+   {
+    "a": "Broadway",
+    "b": "Hurstwood",
+    "w": 7
+   },
+   {
+    "a": "Chicago",
+    "b": "Moy",
+    "w": 6
+   },
+   {
+    "a": "George",
+    "b": "Jessica",
+    "w": 5
+   },
+   {
+    "a": "Carrie",
+    "b": "Moy",
+    "w": 4
+   },
+   {
+    "a": "Drouet",
+    "b": "Moy",
+    "w": 4
+   },
+   {
+    "a": "Drouet",
+    "b": "Hanson",
+    "w": 3
+   },
+   {
+    "a": "Chicago",
+    "b": "Minnie",
+    "w": 3
+   },
+   {
+    "a": "George",
+    "b": "Moy",
+    "w": 3
+   },
+   {
+    "a": "Broadway",
+    "b": "Lola",
+    "w": 3
+   },
+   {
+    "a": "Avenue",
+    "b": "Broadway",
+    "w": 3
+   },
+   {
+    "a": "Chicago",
+    "b": "Hanson",
+    "w": 2
+   },
+   {
+    "a": "Avenue",
+    "b": "Drouet",
+    "w": 2
+   },
+   {
+    "a": "Lola",
+    "b": "York",
+    "w": 2
+   },
+   {
+    "a": "Broadway",
+    "b": "Madenda",
+    "w": 2
+   },
+   {
+    "a": "Broadway",
+    "b": "Drouet",
+    "w": 2
+   }
+  ],
+  "method": "Name mentions; two characters are linked when named in the same paragraph (2+ times). Names found automatically: the most-named capitalised words, which can include places."
+ }
+}

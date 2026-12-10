@@ -1,0 +1,619 @@
+{
+ "slug": "the-will-to-power",
+ "source": {
+  "name": "Project Gutenberg",
+  "id": 52914,
+  "title": "The Will to Power: An Attempted Transvaluation of All Values. Book I and II",
+  "url": "https://www.gutenberg.org/ebooks/52914"
+ },
+ "method": "full-text",
+ "auto": true,
+ "role": "page",
+ "label": null,
+ "words": 86454,
+ "sentences": 2562,
+ "hours_silent": 5.8,
+ "hours_aloud": 9.6,
+ "difficulty": {
+  "fk_grade": 16.1,
+  "words_per_sentence": 33.7,
+  "median_sentence": 26.0,
+  "long_sentence_share": 0.296,
+  "syllables_per_word": 1.57
+ },
+ "sentence_hist": [
+  0.0613,
+  0.0964,
+  0.1136,
+  0.1128,
+  0.1046,
+  0.0816,
+  0.144,
+  0.1027,
+  0.1831
+ ],
+ "dialogue_share": 0.088,
+ "generated": "2026-12-10",
+ "vocabulary": {
+  "unique_words": 7831,
+  "ttr_1000": 0.432,
+  "rare_share": 0.0419,
+  "distinctive": [
+   {
+    "w": "enfeeblement",
+    "n": 8
+   },
+   {
+    "w": "intellectuality",
+    "n": 18
+   },
+   {
+    "w": "disinterestedness",
+    "n": 11
+   },
+   {
+    "w": "gloominess",
+    "n": 11
+   },
+   {
+    "w": "desiderata",
+    "n": 12
+   },
+   {
+    "w": "nonentity",
+    "n": 12
+   },
+   {
+    "w": "blessedness",
+    "n": 12
+   },
+   {
+    "w": "uprightness",
+    "n": 9
+   },
+   {
+    "w": "dialectics",
+    "n": 19
+   },
+   {
+    "w": "moralists",
+    "n": 8
+   },
+   {
+    "w": "egoism",
+    "n": 20
+   },
+   {
+    "w": "decadence",
+    "n": 57
+   },
+   {
+    "w": "bungled",
+    "n": 17
+   },
+   {
+    "w": "moralist",
+    "n": 9
+   },
+   {
+    "w": "gregarious",
+    "n": 27
+   },
+   {
+    "w": "immorality",
+    "n": 28
+   },
+   {
+    "w": "fain",
+    "n": 13
+   },
+   {
+    "w": "morality",
+    "n": 266
+   },
+   {
+    "w": "truthfulness",
+    "n": 14
+   },
+   {
+    "w": "preservative",
+    "n": 21
+   },
+   {
+    "w": "hitherto",
+    "n": 48
+   },
+   {
+    "w": "valuations",
+    "n": 44
+   },
+   {
+    "w": "heretofore",
+    "n": 12
+   },
+   {
+    "w": "plebeian",
+    "n": 8
+   }
+  ],
+  "words_to_know": [
+   {
+    "w": "decadence",
+    "n": 57
+   },
+   {
+    "w": "hitherto",
+    "n": 48
+   },
+   {
+    "w": "valuations",
+    "n": 44
+   },
+   {
+    "w": "immorality",
+    "n": 28
+   },
+   {
+    "w": "gregarious",
+    "n": 27
+   },
+   {
+    "w": "botched",
+    "n": 25
+   },
+   {
+    "w": "mistrust",
+    "n": 24
+   },
+   {
+    "w": "preservative",
+    "n": 21
+   },
+   {
+    "w": "morbid",
+    "n": 21
+   },
+   {
+    "w": "egoism",
+    "n": 20
+   },
+   {
+    "w": "romanticism",
+    "n": 19
+   },
+   {
+    "w": "dialectics",
+    "n": 19
+   },
+   {
+    "w": "decadent",
+    "n": 19
+   },
+   {
+    "w": "natures",
+    "n": 17
+   },
+   {
+    "w": "bungled",
+    "n": 17
+   },
+   {
+    "w": "whence",
+    "n": 16
+   },
+   {
+    "w": "scepticism",
+    "n": 16
+   },
+   {
+    "w": "truthfulness",
+    "n": 14
+   },
+   {
+    "w": "virtuous",
+    "n": 13
+   },
+   {
+    "w": "heretofore",
+    "n": 12
+   },
+   {
+    "w": "degeneration",
+    "n": 12
+   },
+   {
+    "w": "valuing",
+    "n": 11
+   },
+   {
+    "w": "sensuality",
+    "n": 11
+   },
+   {
+    "w": "priestly",
+    "n": 11
+   },
+   {
+    "w": "modesty",
+    "n": 11
+   },
+   {
+    "w": "instinctive",
+    "n": 11
+   },
+   {
+    "w": "impulses",
+    "n": 11
+   },
+   {
+    "w": "emancipation",
+    "n": 11
+   },
+   {
+    "w": "altruism",
+    "n": 11
+   },
+   {
+    "w": "subtlety",
+    "n": 10
+   }
+  ]
+ },
+ "chapters": [
+  {
+   "n": 1,
+   "label": "Whole book",
+   "title": null,
+   "words": 86454,
+   "aloud_min": 576,
+   "silent_min": 346
+  }
+ ],
+ "arc": {
+  "points": [
+   -0.256,
+   -0.291,
+   -0.459,
+   -0.658,
+   -0.821,
+   -1.062,
+   -1.347,
+   -1.726,
+   -2.033,
+   -2.301,
+   -2.542,
+   -2.597,
+   -2.511,
+   -2.348,
+   -2.151,
+   -1.794,
+   -1.323,
+   -0.873,
+   -0.429,
+   -0.011,
+   0.323,
+   0.573,
+   0.736,
+   0.969,
+   1.056,
+   1.057,
+   1.007,
+   0.895,
+   0.777,
+   0.685,
+   0.56,
+   0.394,
+   0.144,
+   -0.049,
+   -0.2,
+   -0.222,
+   -0.158,
+   -0.106,
+   -0.057,
+   0.033,
+   0.207,
+   0.276,
+   0.23,
+   0.135,
+   -0.12,
+   -0.427,
+   -0.677,
+   -0.958,
+   -1.252,
+   -1.531,
+   -1.634,
+   -1.516,
+   -1.333,
+   -1.033,
+   -0.767,
+   -0.544,
+   -0.253,
+   0.14,
+   0.467,
+   0.774,
+   0.848,
+   0.907,
+   0.898,
+   1.014,
+   1.086,
+   0.998,
+   0.755,
+   0.579,
+   0.333,
+   0.206,
+   0.136,
+   0.112,
+   0.028,
+   0.03,
+   0.218,
+   0.444,
+   0.572,
+   0.718,
+   0.93,
+   1.026,
+   1.046,
+   0.964,
+   0.874,
+   0.723,
+   0.659,
+   0.688,
+   0.711,
+   0.63,
+   0.606,
+   0.675,
+   0.826,
+   0.945,
+   1.018,
+   1.021,
+   0.95,
+   0.948,
+   0.97,
+   0.989,
+   0.953,
+   0.901
+  ],
+  "chapter_marks": [
+   0.0
+  ],
+  "method": "VADER sentence sentiment, 100 equal slices, smoothed, z-scored"
+ },
+ "cast": {
+  "nodes": [
+   {
+    "id": "Christianity",
+    "mentions": 126,
+    "first_chapter": 1,
+    "by_chapter": [
+     126
+    ]
+   },
+   {
+    "id": "Nihilism",
+    "mentions": 70,
+    "first_chapter": 1,
+    "by_chapter": [
+     70
+    ]
+   },
+   {
+    "id": "Greek",
+    "mentions": 32,
+    "first_chapter": 1,
+    "by_chapter": [
+     32
+    ]
+   },
+   {
+    "id": "Schopenhauer",
+    "mentions": 25,
+    "first_chapter": 1,
+    "by_chapter": [
+     25
+    ]
+   },
+   {
+    "id": "Kant",
+    "mentions": 25,
+    "first_chapter": 1,
+    "by_chapter": [
+     25
+    ]
+   },
+   {
+    "id": "Rousseau",
+    "mentions": 24,
+    "first_chapter": 1,
+    "by_chapter": [
+     24
+    ]
+   },
+   {
+    "id": "Plato",
+    "mentions": 24,
+    "first_chapter": 1,
+    "by_chapter": [
+     24
+    ]
+   },
+   {
+    "id": "Europe",
+    "mentions": 22,
+    "first_chapter": 1,
+    "by_chapter": [
+     22
+    ]
+   },
+   {
+    "id": "Socrates",
+    "mentions": 20,
+    "first_chapter": 1,
+    "by_chapter": [
+     20
+    ]
+   },
+   {
+    "id": "Nietzsche",
+    "mentions": 20,
+    "first_chapter": 1,
+    "by_chapter": [
+     20
+    ]
+   },
+   {
+    "id": "European",
+    "mentions": 19,
+    "first_chapter": 1,
+    "by_chapter": [
+     19
+    ]
+   },
+   {
+    "id": "Goethe",
+    "mentions": 19,
+    "first_chapter": 1,
+    "by_chapter": [
+     19
+    ]
+   },
+   {
+    "id": "Jewish",
+    "mentions": 18,
+    "first_chapter": 1,
+    "by_chapter": [
+     18
+    ]
+   },
+   {
+    "id": "Footnote",
+    "mentions": 17,
+    "first_chapter": 1,
+    "by_chapter": [
+     17
+    ]
+   }
+  ],
+  "edges": [
+   {
+    "a": "Christianity",
+    "b": "Jewish",
+    "w": 6
+   },
+   {
+    "a": "Greek",
+    "b": "Plato",
+    "w": 6
+   },
+   {
+    "a": "Greek",
+    "b": "Socrates",
+    "w": 6
+   },
+   {
+    "a": "Europe",
+    "b": "Nihilism",
+    "w": 4
+   },
+   {
+    "a": "Footnote",
+    "b": "Nietzsche",
+    "w": 4
+   },
+   {
+    "a": "Plato",
+    "b": "Socrates",
+    "w": 4
+   },
+   {
+    "a": "European",
+    "b": "Nihilism",
+    "w": 3
+   },
+   {
+    "a": "Footnote",
+    "b": "Kant",
+    "w": 3
+   },
+   {
+    "a": "Greek",
+    "b": "Kant",
+    "w": 3
+   },
+   {
+    "a": "Christianity",
+    "b": "Europe",
+    "w": 3
+   },
+   {
+    "a": "Kant",
+    "b": "Schopenhauer",
+    "w": 3
+   },
+   {
+    "a": "Christianity",
+    "b": "Nietzsche",
+    "w": 2
+   },
+   {
+    "a": "Christianity",
+    "b": "Goethe",
+    "w": 2
+   },
+   {
+    "a": "Goethe",
+    "b": "Nietzsche",
+    "w": 2
+   },
+   {
+    "a": "Christianity",
+    "b": "European",
+    "w": 2
+   },
+   {
+    "a": "Europe",
+    "b": "Kant",
+    "w": 2
+   },
+   {
+    "a": "Christianity",
+    "b": "Schopenhauer",
+    "w": 2
+   },
+   {
+    "a": "Christianity",
+    "b": "Greek",
+    "w": 2
+   },
+   {
+    "a": "Greek",
+    "b": "Jewish",
+    "w": 2
+   },
+   {
+    "a": "Europe",
+    "b": "Schopenhauer",
+    "w": 2
+   },
+   {
+    "a": "Greek",
+    "b": "Schopenhauer",
+    "w": 2
+   },
+   {
+    "a": "Goethe",
+    "b": "Kant",
+    "w": 2
+   },
+   {
+    "a": "Footnote",
+    "b": "Goethe",
+    "w": 2
+   },
+   {
+    "a": "Kant",
+    "b": "Plato",
+    "w": 2
+   }
+  ],
+  "method": "Name mentions; two characters are linked when named in the same paragraph (2+ times). Names found automatically: the most-named capitalised words, which can include places."
+ }
+}

@@ -1,0 +1,856 @@
+{
+ "slug": "the-gospel-according-to-peanuts",
+ "source": {
+  "name": "HathiTrust",
+  "id": "mdp.39015001403354",
+  "title": "The gospel according to Peanuts /",
+  "url": "https://babel.hathitrust.org/cgi/pt?id=mdp.39015001403354",
+  "edition": "1965"
+ },
+ "method": "word-counts",
+ "auto": true,
+ "role": "page",
+ "label": null,
+ "words": 30322,
+ "sentences": 2083,
+ "pages": 132,
+ "hours_silent": 2.0,
+ "hours_aloud": 3.4,
+ "difficulty": {
+  "fk_grade": 6.5,
+  "words_per_sentence": 14.6,
+  "median_sentence": null,
+  "long_sentence_share": null,
+  "syllables_per_word": 1.39
+ },
+ "dialogue_share": null,
+ "generated": "2026-12-10",
+ "vocabulary": {
+  "unique_words": 4097,
+  "ttr_1000": 0.406,
+  "rare_share": 0.0246,
+  "distinctive": [
+   {
+    "w": "crabby",
+    "n": 10
+   },
+   {
+    "w": "parables",
+    "n": 16
+   },
+   {
+    "w": "doghouse",
+    "n": 9
+   },
+   {
+    "w": "tongues",
+    "n": 13
+   },
+   {
+    "w": "weeds",
+    "n": 14
+   },
+   {
+    "w": "kite",
+    "n": 14
+   },
+   {
+    "w": "cartoon",
+    "n": 27
+   },
+   {
+    "w": "blanket",
+    "n": 23
+   },
+   {
+    "w": "behold",
+    "n": 8
+   },
+   {
+    "w": "gospel",
+    "n": 18
+   },
+   {
+    "w": "doctrine",
+    "n": 11
+   },
+   {
+    "w": "unto",
+    "n": 8
+   },
+   {
+    "w": "faith",
+    "n": 53
+   },
+   {
+    "w": "humble",
+    "n": 10
+   },
+   {
+    "w": "thou",
+    "n": 11
+   },
+   {
+    "w": "cheer",
+    "n": 8
+   },
+   {
+    "w": "asks",
+    "n": 19
+   },
+   {
+    "w": "symbol",
+    "n": 13
+   },
+   {
+    "w": "patch",
+    "n": 10
+   },
+   {
+    "w": "hence",
+    "n": 15
+   },
+   {
+    "w": "mercy",
+    "n": 11
+   },
+   {
+    "w": "interpretation",
+    "n": 10
+   },
+   {
+    "w": "precisely",
+    "n": 9
+   },
+   {
+    "w": "flesh",
+    "n": 9
+   }
+  ],
+  "words_to_know": [
+   {
+    "w": "parables",
+    "n": 16
+   },
+   {
+    "w": "crabby",
+    "n": 10
+   },
+   {
+    "w": "doghouse",
+    "n": 9
+   },
+   {
+    "w": "parable",
+    "n": 7
+   },
+   {
+    "w": "sinfulness",
+    "n": 6
+   },
+   {
+    "w": "hardness",
+    "n": 5
+   },
+   {
+    "w": "foolishness",
+    "n": 5
+   },
+   {
+    "w": "claustrophobia",
+    "n": 5
+   },
+   {
+    "w": "sufferings",
+    "n": 4
+   },
+   {
+    "w": "prophetic",
+    "n": 4
+   },
+   {
+    "w": "predicament",
+    "n": 4
+   },
+   {
+    "w": "paradoxical",
+    "n": 4
+   },
+   {
+    "w": "interpreters",
+    "n": 4
+   },
+   {
+    "w": "impatience",
+    "n": 4
+   },
+   {
+    "w": "eased",
+    "n": 4
+   },
+   {
+    "w": "dwells",
+    "n": 4
+   },
+   {
+    "w": "crucified",
+    "n": 4
+   },
+   {
+    "w": "contrite",
+    "n": 4
+   },
+   {
+    "w": "boasting",
+    "n": 4
+   },
+   {
+    "w": "astray",
+    "n": 4
+   },
+   {
+    "w": "worshiping",
+    "n": 3
+   },
+   {
+    "w": "theologians",
+    "n": 3
+   },
+   {
+    "w": "rudely",
+    "n": 3
+   },
+   {
+    "w": "reverses",
+    "n": 3
+   },
+   {
+    "w": "psalmist",
+    "n": 3
+   },
+   {
+    "w": "paganism",
+    "n": 3
+   },
+   {
+    "w": "nothingness",
+    "n": 3
+   },
+   {
+    "w": "nameless",
+    "n": 3
+   },
+   {
+    "w": "kites",
+    "n": 3
+   },
+   {
+    "w": "iniquity",
+    "n": 3
+   }
+  ]
+ },
+ "arc": {
+  "points": [
+   0.887,
+   0.897,
+   0.869,
+   0.855,
+   0.833,
+   0.785,
+   0.74,
+   0.721,
+   0.683,
+   0.674,
+   0.697,
+   0.768,
+   0.837,
+   0.896,
+   1.005,
+   1.084,
+   1.191,
+   1.253,
+   1.279,
+   1.16,
+   0.952,
+   0.753,
+   0.531,
+   0.3,
+   0.097,
+   -0.129,
+   -0.308,
+   -0.498,
+   -0.516,
+   -0.415,
+   -0.329,
+   -0.131,
+   0.001,
+   0.131,
+   0.228,
+   0.345,
+   0.468,
+   0.531,
+   0.508,
+   0.51,
+   0.409,
+   0.285,
+   0.171,
+   0.092,
+   -0.012,
+   -0.105,
+   -0.233,
+   -0.319,
+   -0.429,
+   -0.517,
+   -0.505,
+   -0.539,
+   -0.618,
+   -0.777,
+   -0.926,
+   -1.059,
+   -1.207,
+   -1.396,
+   -1.601,
+   -1.853,
+   -1.998,
+   -2.106,
+   -2.089,
+   -2.086,
+   -2.072,
+   -2.022,
+   -1.91,
+   -1.752,
+   -1.539,
+   -1.395,
+   -1.224,
+   -1.042,
+   -0.891,
+   -0.724,
+   -0.527,
+   -0.379,
+   -0.265,
+   -0.255,
+   -0.264,
+   -0.296,
+   -0.375,
+   -0.366,
+   -0.33,
+   -0.392,
+   -0.316,
+   -0.172,
+   0.075,
+   0.395,
+   0.75,
+   1.094,
+   1.33,
+   1.484,
+   1.68,
+   1.691,
+   1.644,
+   1.552,
+   1.487,
+   1.356,
+   1.19,
+   1.054
+  ],
+  "chapter_marks": [],
+  "method": "VADER word sentiment on each page's word counts (no text), 100 equal slices, smoothed, z-scored"
+ },
+ "cast": {
+  "nodes": [
+   {
+    "id": "Charlie",
+    "mentions": 71,
+    "first_chapter": 1,
+    "by_chapter": [
+     4,
+     4,
+     4,
+     7,
+     4,
+     13,
+     9,
+     13,
+     3,
+     10
+    ]
+   },
+   {
+    "id": "Brown",
+    "mentions": 64,
+    "first_chapter": 1,
+    "by_chapter": [
+     5,
+     4,
+     4,
+     7,
+     4,
+     12,
+     10,
+     11,
+     3,
+     4
+    ]
+   },
+   {
+    "id": "Linus",
+    "mentions": 60,
+    "first_chapter": 1,
+    "by_chapter": [
+     6,
+     2,
+     0,
+     9,
+     13,
+     11,
+     1,
+     10,
+     7,
+     1
+    ]
+   },
+   {
+    "id": "Schulz",
+    "mentions": 55,
+    "first_chapter": 1,
+    "by_chapter": [
+     6,
+     2,
+     6,
+     2,
+     7,
+     5,
+     4,
+     3,
+     3,
+     17
+    ]
+   },
+   {
+    "id": "Snoopy",
+    "mentions": 53,
+    "first_chapter": 1,
+    "by_chapter": [
+     1,
+     1,
+     1,
+     2,
+     0,
+     0,
+     7,
+     3,
+     34,
+     4
+    ]
+   },
+   {
+    "id": "Lucy",
+    "mentions": 50,
+    "first_chapter": 1,
+    "by_chapter": [
+     5,
+     1,
+     4,
+     8,
+     3,
+     4,
+     10,
+     6,
+     9,
+     0
+    ]
+   },
+   {
+    "id": "Peanuts",
+    "mentions": 48,
+    "first_chapter": 1,
+    "by_chapter": [
+     5,
+     1,
+     11,
+     4,
+     8,
+     3,
+     3,
+     4,
+     5,
+     4
+    ]
+   },
+   {
+    "id": "Paul",
+    "mentions": 41,
+    "first_chapter": 1,
+    "by_chapter": [
+     3,
+     6,
+     3,
+     6,
+     4,
+     0,
+     5,
+     7,
+     2,
+     5
+    ]
+   },
+   {
+    "id": "John",
+    "mentions": 25,
+    "first_chapter": 1,
+    "by_chapter": [
+     3,
+     1,
+     2,
+     5,
+     4,
+     0,
+     0,
+     1,
+     6,
+     3
+    ]
+   },
+   {
+    "id": "York",
+    "mentions": 25,
+    "first_chapter": 10,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     25
+    ]
+   },
+   {
+    "id": "Matt",
+    "mentions": 24,
+    "first_chapter": 1,
+    "by_chapter": [
+     2,
+     5,
+     2,
+     0,
+     3,
+     1,
+     3,
+     4,
+     3,
+     1
+    ]
+   },
+   {
+    "id": "Cor",
+    "mentions": 23,
+    "first_chapter": 1,
+    "by_chapter": [
+     1,
+     4,
+     3,
+     1,
+     0,
+     0,
+     1,
+     6,
+     3,
+     4
+    ]
+   }
+  ],
+  "edges": [
+   {
+    "a": "Brown",
+    "b": "Charlie",
+    "w": 45
+   },
+   {
+    "a": "Charlie",
+    "b": "Peanuts",
+    "w": 19
+   },
+   {
+    "a": "Brown",
+    "b": "Peanuts",
+    "w": 19
+   },
+   {
+    "a": "Charlie",
+    "b": "Schulz",
+    "w": 18
+   },
+   {
+    "a": "Charlie",
+    "b": "Lucy",
+    "w": 18
+   },
+   {
+    "a": "Brown",
+    "b": "Lucy",
+    "w": 18
+   },
+   {
+    "a": "Linus",
+    "b": "Lucy",
+    "w": 18
+   },
+   {
+    "a": "Brown",
+    "b": "Schulz",
+    "w": 16
+   },
+   {
+    "a": "Charlie",
+    "b": "Linus",
+    "w": 14
+   },
+   {
+    "a": "Brown",
+    "b": "Linus",
+    "w": 14
+   },
+   {
+    "a": "Peanuts",
+    "b": "Schulz",
+    "w": 14
+   },
+   {
+    "a": "Linus",
+    "b": "Schulz",
+    "w": 11
+   },
+   {
+    "a": "Linus",
+    "b": "Peanuts",
+    "w": 11
+   },
+   {
+    "a": "Lucy",
+    "b": "Peanuts",
+    "w": 11
+   },
+   {
+    "a": "Linus",
+    "b": "Paul",
+    "w": 11
+   },
+   {
+    "a": "Charlie",
+    "b": "Snoopy",
+    "w": 10
+   },
+   {
+    "a": "Brown",
+    "b": "Snoopy",
+    "w": 10
+   },
+   {
+    "a": "Cor",
+    "b": "Paul",
+    "w": 10
+   },
+   {
+    "a": "Lucy",
+    "b": "Snoopy",
+    "w": 9
+   },
+   {
+    "a": "Charlie",
+    "b": "Paul",
+    "w": 9
+   },
+   {
+    "a": "Brown",
+    "b": "Paul",
+    "w": 9
+   },
+   {
+    "a": "Paul",
+    "b": "Schulz",
+    "w": 9
+   },
+   {
+    "a": "Schulz",
+    "b": "Snoopy",
+    "w": 8
+   },
+   {
+    "a": "Lucy",
+    "b": "Schulz",
+    "w": 8
+   },
+   {
+    "a": "Paul",
+    "b": "Peanuts",
+    "w": 8
+   },
+   {
+    "a": "Lucy",
+    "b": "Paul",
+    "w": 8
+   },
+   {
+    "a": "John",
+    "b": "Matt",
+    "w": 8
+   },
+   {
+    "a": "John",
+    "b": "Snoopy",
+    "w": 8
+   },
+   {
+    "a": "Linus",
+    "b": "Snoopy",
+    "w": 7
+   },
+   {
+    "a": "Peanuts",
+    "b": "Snoopy",
+    "w": 7
+   },
+   {
+    "a": "John",
+    "b": "Lucy",
+    "w": 7
+   },
+   {
+    "a": "John",
+    "b": "Linus",
+    "w": 7
+   },
+   {
+    "a": "Lucy",
+    "b": "Matt",
+    "w": 7
+   },
+   {
+    "a": "John",
+    "b": "Paul",
+    "w": 6
+   },
+   {
+    "a": "Cor",
+    "b": "Matt",
+    "w": 6
+   },
+   {
+    "a": "Matt",
+    "b": "Snoopy",
+    "w": 6
+   },
+   {
+    "a": "Charlie",
+    "b": "Cor",
+    "w": 6
+   },
+   {
+    "a": "Brown",
+    "b": "Cor",
+    "w": 6
+   },
+   {
+    "a": "Matt",
+    "b": "Paul",
+    "w": 5
+   },
+   {
+    "a": "Cor",
+    "b": "John",
+    "w": 5
+   },
+   {
+    "a": "Cor",
+    "b": "Linus",
+    "w": 5
+   },
+   {
+    "a": "Charlie",
+    "b": "John",
+    "w": 5
+   },
+   {
+    "a": "Cor",
+    "b": "Lucy",
+    "w": 5
+   },
+   {
+    "a": "John",
+    "b": "Schulz",
+    "w": 5
+   },
+   {
+    "a": "Linus",
+    "b": "Matt",
+    "w": 5
+   },
+   {
+    "a": "Matt",
+    "b": "Schulz",
+    "w": 5
+   },
+   {
+    "a": "Charlie",
+    "b": "Matt",
+    "w": 5
+   },
+   {
+    "a": "Brown",
+    "b": "Matt",
+    "w": 5
+   },
+   {
+    "a": "John",
+    "b": "Peanuts",
+    "w": 5
+   },
+   {
+    "a": "Cor",
+    "b": "Peanuts",
+    "w": 4
+   },
+   {
+    "a": "Paul",
+    "b": "Snoopy",
+    "w": 4
+   },
+   {
+    "a": "Cor",
+    "b": "Snoopy",
+    "w": 4
+   },
+   {
+    "a": "Brown",
+    "b": "John",
+    "w": 4
+   },
+   {
+    "a": "Matt",
+    "b": "Peanuts",
+    "w": 3
+   },
+   {
+    "a": "Cor",
+    "b": "Schulz",
+    "w": 3
+   },
+   {
+    "a": "Charlie",
+    "b": "York",
+    "w": 3
+   },
+   {
+    "a": "Schulz",
+    "b": "York",
+    "w": 3
+   }
+  ],
+  "slices": 10,
+  "method": "The most-named proper nouns in HathiTrust's per-page word counts (can include places). Two are linked when named on the same page 3+ times. Columns are tenths of the book."
+ }
+}

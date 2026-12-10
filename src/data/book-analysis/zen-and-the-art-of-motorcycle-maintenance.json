@@ -1,0 +1,731 @@
+{
+ "slug": "zen-and-the-art-of-motorcycle-maintenance",
+ "source": {
+  "name": "HathiTrust",
+  "id": "mdp.39015006767191",
+  "title": "Zen and the art of motorcycle maintenance: an inquiry into values /",
+  "url": "https://babel.hathitrust.org/cgi/pt?id=mdp.39015006767191",
+  "edition": "1974"
+ },
+ "method": "word-counts",
+ "auto": true,
+ "role": "page",
+ "label": null,
+ "words": 140846,
+ "sentences": 9938,
+ "pages": 411,
+ "hours_silent": 9.4,
+ "hours_aloud": 15.6,
+ "difficulty": {
+  "fk_grade": 6.5,
+  "words_per_sentence": 14.2,
+  "median_sentence": null,
+  "long_sentence_share": null,
+  "syllables_per_word": 1.4
+ },
+ "dialogue_share": null,
+ "generated": "2026-12-10",
+ "vocabulary": {
+  "unique_words": 9894,
+  "ttr_1000": 0.401,
+  "rare_share": 0.0253,
+  "distinctive": [
+   {
+    "w": "squareness",
+    "n": 11
+   },
+   {
+    "w": "tappet",
+    "n": 12
+   },
+   {
+    "w": "gumption",
+    "n": 63
+   },
+   {
+    "w": "arete",
+    "n": 17
+   },
+   {
+    "w": "snowfields",
+    "n": 8
+   },
+   {
+    "w": "rhetoricians",
+    "n": 8
+   },
+   {
+    "w": "dualistic",
+    "n": 17
+   },
+   {
+    "w": "dialectic",
+    "n": 38
+   },
+   {
+    "w": "reassembly",
+    "n": 8
+   },
+   {
+    "w": "mythos",
+    "n": 37
+   },
+   {
+    "w": "underbrush",
+    "n": 9
+   },
+   {
+    "w": "timberline",
+    "n": 9
+   },
+   {
+    "w": "esthetic",
+    "n": 10
+   },
+   {
+    "w": "priori",
+    "n": 25
+   },
+   {
+    "w": "philosophic",
+    "n": 10
+   },
+   {
+    "w": "rotisserie",
+    "n": 10
+   },
+   {
+    "w": "crystallization",
+    "n": 12
+   },
+   {
+    "w": "analogues",
+    "n": 14
+   },
+   {
+    "w": "rationality",
+    "n": 32
+   },
+   {
+    "w": "dialectical",
+    "n": 12
+   },
+   {
+    "w": "shim",
+    "n": 12
+   },
+   {
+    "w": "postulate",
+    "n": 8
+   },
+   {
+    "w": "hypotheses",
+    "n": 30
+   },
+   {
+    "w": "ugliness",
+    "n": 17
+   }
+  ],
+  "words_to_know": [
+   {
+    "w": "gumption",
+    "n": 63
+   },
+   {
+    "w": "dialectic",
+    "n": 38
+   },
+   {
+    "w": "mythos",
+    "n": 37
+   },
+   {
+    "w": "rationality",
+    "n": 32
+   },
+   {
+    "w": "hypotheses",
+    "n": 30
+   },
+   {
+    "w": "priori",
+    "n": 25
+   },
+   {
+    "w": "metaphysical",
+    "n": 19
+   },
+   {
+    "w": "unimportant",
+    "n": 17
+   },
+   {
+    "w": "ugliness",
+    "n": 17
+   },
+   {
+    "w": "dualistic",
+    "n": 17
+   },
+   {
+    "w": "puzzled",
+    "n": 16
+   },
+   {
+    "w": "objectivity",
+    "n": 16
+   },
+   {
+    "w": "analogues",
+    "n": 14
+   },
+   {
+    "w": "faucet",
+    "n": 13
+   },
+   {
+    "w": "undefined",
+    "n": 12
+   },
+   {
+    "w": "rigidity",
+    "n": 12
+   },
+   {
+    "w": "metaphysics",
+    "n": 12
+   },
+   {
+    "w": "machete",
+    "n": 12
+   },
+   {
+    "w": "dialectical",
+    "n": 12
+   },
+   {
+    "w": "crystallization",
+    "n": 12
+   },
+   {
+    "w": "stylized",
+    "n": 11
+   },
+   {
+    "w": "presumption",
+    "n": 11
+   },
+   {
+    "w": "axioms",
+    "n": 11
+   },
+   {
+    "w": "rotisserie",
+    "n": 10
+   },
+   {
+    "w": "philosophic",
+    "n": 10
+   },
+   {
+    "w": "holler",
+    "n": 10
+   },
+   {
+    "w": "esthetic",
+    "n": 10
+   },
+   {
+    "w": "duality",
+    "n": 10
+   },
+   {
+    "w": "underbrush",
+    "n": 9
+   },
+   {
+    "w": "timberline",
+    "n": 9
+   }
+  ]
+ },
+ "arc": {
+  "points": [
+   0.364,
+   0.286,
+   0.21,
+   0.087,
+   0.205,
+   0.153,
+   0.139,
+   0.191,
+   0.17,
+   0.131,
+   0.056,
+   -0.061,
+   -0.079,
+   -0.427,
+   -0.589,
+   -0.649,
+   -0.842,
+   -0.94,
+   -1.026,
+   -0.912,
+   -0.636,
+   -0.438,
+   -0.131,
+   0.043,
+   0.148,
+   0.519,
+   0.677,
+   0.818,
+   0.81,
+   0.729,
+   0.743,
+   0.835,
+   0.915,
+   0.917,
+   0.727,
+   0.745,
+   0.89,
+   0.962,
+   0.85,
+   0.608,
+   0.171,
+   -0.152,
+   -0.435,
+   -0.6,
+   -0.831,
+   -1.183,
+   -1.406,
+   -1.403,
+   -1.29,
+   -0.983,
+   -0.758,
+   -0.471,
+   -0.217,
+   0.104,
+   0.335,
+   0.631,
+   0.89,
+   1.201,
+   1.378,
+   1.538,
+   1.658,
+   1.595,
+   1.522,
+   1.699,
+   1.696,
+   1.533,
+   1.193,
+   0.986,
+   0.76,
+   0.573,
+   0.506,
+   0.219,
+   -0.291,
+   -0.718,
+   -0.931,
+   -0.968,
+   -1.048,
+   -1.02,
+   -1.065,
+   -1.053,
+   -0.714,
+   -0.34,
+   0.08,
+   0.395,
+   0.63,
+   0.783,
+   0.889,
+   0.954,
+   0.929,
+   0.691,
+   0.429,
+   0.082,
+   -0.304,
+   -0.819,
+   -1.332,
+   -1.989,
+   -2.276,
+   -2.574,
+   -2.882,
+   -3.195
+  ],
+  "chapter_marks": [],
+  "method": "VADER word sentiment on each page's word counts (no text), 100 equal slices, smoothed, z-scored"
+ },
+ "cast": {
+  "nodes": [
+   {
+    "id": "Phaedrus",
+    "mentions": 362,
+    "first_chapter": 1,
+    "by_chapter": [
+     3,
+     19,
+     30,
+     46,
+     20,
+     24,
+     27,
+     15,
+     87,
+     91
+    ]
+   },
+   {
+    "id": "Chris",
+    "mentions": 312,
+    "first_chapter": 1,
+    "by_chapter": [
+     38,
+     37,
+     11,
+     25,
+     25,
+     47,
+     29,
+     36,
+     23,
+     41
+    ]
+   },
+   {
+    "id": "John",
+    "mentions": 168,
+    "first_chapter": 1,
+    "by_chapter": [
+     50,
+     53,
+     22,
+     28,
+     6,
+     3,
+     0,
+     6,
+     0,
+     0
+    ]
+   },
+   {
+    "id": "Sylvia",
+    "mentions": 104,
+    "first_chapter": 1,
+    "by_chapter": [
+     29,
+     41,
+     12,
+     13,
+     5,
+     2,
+     1,
+     1,
+     0,
+     0
+    ]
+   },
+   {
+    "id": "DeWeese",
+    "mentions": 89,
+    "first_chapter": 4,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     78,
+     9,
+     2,
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "id": "Aristotle",
+    "mentions": 54,
+    "first_chapter": 3,
+    "by_chapter": [
+     0,
+     0,
+     1,
+     0,
+     0,
+     0,
+     0,
+     0,
+     44,
+     9
+    ]
+   },
+   {
+    "id": "Plato",
+    "mentions": 53,
+    "first_chapter": 1,
+    "by_chapter": [
+     1,
+     0,
+     0,
+     0,
+     2,
+     0,
+     0,
+     0,
+     26,
+     24
+    ]
+   },
+   {
+    "id": "Socrates",
+    "mentions": 46,
+    "first_chapter": 3,
+    "by_chapter": [
+     0,
+     0,
+     1,
+     2,
+     0,
+     1,
+     0,
+     1,
+     19,
+     22
+    ]
+   },
+   {
+    "id": "Chautauqua",
+    "mentions": 44,
+    "first_chapter": 1,
+    "by_chapter": [
+     5,
+     5,
+     1,
+     6,
+     4,
+     6,
+     7,
+     8,
+     1,
+     1
+    ]
+   },
+   {
+    "id": "Montana",
+    "mentions": 28,
+    "first_chapter": 1,
+    "by_chapter": [
+     3,
+     1,
+     5,
+     7,
+     2,
+     2,
+     0,
+     1,
+     4,
+     3
+    ]
+   },
+   {
+    "id": "Kant",
+    "mentions": 28,
+    "first_chapter": 4,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     24,
+     0,
+     3,
+     1,
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "id": "Bozeman",
+    "mentions": 26,
+    "first_chapter": 3,
+    "by_chapter": [
+     0,
+     0,
+     5,
+     4,
+     8,
+     2,
+     3,
+     1,
+     3,
+     0
+    ]
+   }
+  ],
+  "edges": [
+   {
+    "a": "John",
+    "b": "Sylvia",
+    "w": 55
+   },
+   {
+    "a": "Chris",
+    "b": "John",
+    "w": 49
+   },
+   {
+    "a": "Chris",
+    "b": "Sylvia",
+    "w": 41
+   },
+   {
+    "a": "Chris",
+    "b": "Phaedrus",
+    "w": 40
+   },
+   {
+    "a": "Chautauqua",
+    "b": "Chris",
+    "w": 19
+   },
+   {
+    "a": "Aristotle",
+    "b": "Phaedrus",
+    "w": 19
+   },
+   {
+    "a": "Phaedrus",
+    "b": "Socrates",
+    "w": 16
+   },
+   {
+    "a": "Phaedrus",
+    "b": "Plato",
+    "w": 16
+   },
+   {
+    "a": "Phaedrus",
+    "b": "Sylvia",
+    "w": 15
+   },
+   {
+    "a": "Chautauqua",
+    "b": "Phaedrus",
+    "w": 15
+   },
+   {
+    "a": "John",
+    "b": "Phaedrus",
+    "w": 14
+   },
+   {
+    "a": "Chris",
+    "b": "DeWeese",
+    "w": 13
+   },
+   {
+    "a": "Chautauqua",
+    "b": "John",
+    "w": 11
+   },
+   {
+    "a": "DeWeese",
+    "b": "John",
+    "w": 11
+   },
+   {
+    "a": "Chris",
+    "b": "Montana",
+    "w": 10
+   },
+   {
+    "a": "Bozeman",
+    "b": "Chris",
+    "w": 10
+   },
+   {
+    "a": "Montana",
+    "b": "Phaedrus",
+    "w": 9
+   },
+   {
+    "a": "DeWeese",
+    "b": "Phaedrus",
+    "w": 9
+   },
+   {
+    "a": "Chautauqua",
+    "b": "Sylvia",
+    "w": 8
+   },
+   {
+    "a": "John",
+    "b": "Montana",
+    "w": 8
+   },
+   {
+    "a": "DeWeese",
+    "b": "Sylvia",
+    "w": 8
+   },
+   {
+    "a": "Aristotle",
+    "b": "Plato",
+    "w": 8
+   },
+   {
+    "a": "Bozeman",
+    "b": "Phaedrus",
+    "w": 7
+   },
+   {
+    "a": "Plato",
+    "b": "Socrates",
+    "w": 7
+   },
+   {
+    "a": "Bozeman",
+    "b": "Montana",
+    "w": 6
+   },
+   {
+    "a": "Bozeman",
+    "b": "Chautauqua",
+    "w": 6
+   },
+   {
+    "a": "Montana",
+    "b": "Sylvia",
+    "w": 5
+   },
+   {
+    "a": "Bozeman",
+    "b": "John",
+    "w": 5
+   },
+   {
+    "a": "Aristotle",
+    "b": "Socrates",
+    "w": 5
+   },
+   {
+    "a": "Bozeman",
+    "b": "Sylvia",
+    "w": 3
+   },
+   {
+    "a": "Kant",
+    "b": "Phaedrus",
+    "w": 3
+   },
+   {
+    "a": "Chris",
+    "b": "Plato",
+    "w": 3
+   }
+  ],
+  "slices": 10,
+  "method": "The most-named proper nouns in HathiTrust's per-page word counts (can include places). Two are linked when named on the same page 3+ times. Columns are tenths of the book."
+ }
+}

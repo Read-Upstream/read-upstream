@@ -1,0 +1,706 @@
+{
+ "slug": "the-moviegoer",
+ "source": {
+  "name": "HathiTrust",
+  "id": "mdp.39015000667934",
+  "title": "The moviegoer /",
+  "url": "https://babel.hathitrust.org/cgi/pt?id=mdp.39015000667934",
+  "edition": "1961"
+ },
+ "method": "word-counts",
+ "auto": true,
+ "role": "page",
+ "label": null,
+ "words": 69976,
+ "sentences": 5593,
+ "pages": 257,
+ "hours_silent": 4.7,
+ "hours_aloud": 7.8,
+ "difficulty": {
+  "fk_grade": 5.1,
+  "words_per_sentence": 12.5,
+  "median_sentence": null,
+  "long_sentence_share": null,
+  "syllables_per_word": 1.34
+ },
+ "dialogue_share": null,
+ "generated": "2026-12-10",
+ "vocabulary": {
+  "unique_words": 8251,
+  "ttr_1000": 0.443,
+  "rare_share": 0.0364,
+  "distinctive": [
+   {
+    "w": "everydayness",
+    "n": 10
+   },
+   {
+    "w": "chep",
+    "n": 9
+   },
+   {
+    "w": "krewe",
+    "n": 14
+   },
+   {
+    "w": "malaise",
+    "n": 26
+   },
+   {
+    "w": "cellophane",
+    "n": 8
+   },
+   {
+    "w": "stepmother",
+    "n": 16
+   },
+   {
+    "w": "propped",
+    "n": 12
+   },
+   {
+    "w": "bayou",
+    "n": 13
+   },
+   {
+    "w": "aunt",
+    "n": 124
+   },
+   {
+    "w": "streetcar",
+    "n": 8
+   },
+   {
+    "w": "nods",
+    "n": 13
+   },
+   {
+    "w": "gazing",
+    "n": 9
+   },
+   {
+    "w": "leans",
+    "n": 9
+   },
+   {
+    "w": "genie",
+    "n": 11
+   },
+   {
+    "w": "anyhow",
+    "n": 12
+   },
+   {
+    "w": "peculiar",
+    "n": 17
+   },
+   {
+    "w": "presses",
+    "n": 12
+   },
+   {
+    "w": "uneasy",
+    "n": 10
+   },
+   {
+    "w": "fraternity",
+    "n": 11
+   },
+   {
+    "w": "repetition",
+    "n": 8
+   },
+   {
+    "w": "swamp",
+    "n": 18
+   },
+   {
+    "w": "despair",
+    "n": 16
+   },
+   {
+    "w": "porch",
+    "n": 16
+   },
+   {
+    "w": "fellows",
+    "n": 14
+   }
+  ],
+  "words_to_know": [
+   {
+    "w": "malaise",
+    "n": 26
+   },
+   {
+    "w": "stepmother",
+    "n": 16
+   },
+   {
+    "w": "bayou",
+    "n": 13
+   },
+   {
+    "w": "propped",
+    "n": 12
+   },
+   {
+    "w": "leans",
+    "n": 9
+   },
+   {
+    "w": "gazing",
+    "n": 9
+   },
+   {
+    "w": "streetcar",
+    "n": 8
+   },
+   {
+    "w": "cellophane",
+    "n": 8
+   },
+   {
+    "w": "handkerchief",
+    "n": 6
+   },
+   {
+    "w": "gazes",
+    "n": 6
+   },
+   {
+    "w": "camphor",
+    "n": 6
+   },
+   {
+    "w": "thumbnail",
+    "n": 5
+   },
+   {
+    "w": "swamps",
+    "n": 5
+   },
+   {
+    "w": "silences",
+    "n": 5
+   },
+   {
+    "w": "nodding",
+    "n": 5
+   },
+   {
+    "w": "levee",
+    "n": 5
+   },
+   {
+    "w": "dialectic",
+    "n": 5
+   },
+   {
+    "w": "astonishment",
+    "n": 5
+   },
+   {
+    "w": "wicker",
+    "n": 4
+   },
+   {
+    "w": "unselfish",
+    "n": 4
+   },
+   {
+    "w": "uneasily",
+    "n": 4
+   },
+   {
+    "w": "underfoot",
+    "n": 4
+   },
+   {
+    "w": "twinkling",
+    "n": 4
+   },
+   {
+    "w": "truthfully",
+    "n": 4
+   },
+   {
+    "w": "swims",
+    "n": 4
+   },
+   {
+    "w": "slaps",
+    "n": 4
+   },
+   {
+    "w": "signifies",
+    "n": 4
+   },
+   {
+    "w": "shutters",
+    "n": 4
+   },
+   {
+    "w": "shivering",
+    "n": 4
+   },
+   {
+    "w": "serene",
+    "n": 4
+   }
+  ]
+ },
+ "arc": {
+  "points": [
+   -2.679,
+   -2.21,
+   -1.923,
+   -1.882,
+   -1.768,
+   -1.463,
+   -0.953,
+   -0.158,
+   0.557,
+   1.038,
+   1.296,
+   1.558,
+   2.072,
+   2.375,
+   2.426,
+   2.265,
+   1.759,
+   1.156,
+   0.518,
+   0.009,
+   -0.289,
+   -0.731,
+   -0.966,
+   -1.184,
+   -1.404,
+   -1.311,
+   -1.135,
+   -0.848,
+   -0.775,
+   -0.955,
+   -1.033,
+   -1.135,
+   -0.966,
+   -0.804,
+   -0.887,
+   -0.851,
+   -0.731,
+   -0.406,
+   -0.055,
+   0.038,
+   0.057,
+   -0.091,
+   -0.116,
+   0.088,
+   0.065,
+   -0.114,
+   -0.279,
+   -0.393,
+   -0.046,
+   0.272,
+   0.484,
+   0.65,
+   0.49,
+   0.614,
+   0.988,
+   1.078,
+   1.193,
+   0.978,
+   0.795,
+   0.818,
+   0.838,
+   1.174,
+   1.387,
+   1.186,
+   1.276,
+   1.291,
+   1.322,
+   1.324,
+   1.183,
+   0.951,
+   0.643,
+   0.229,
+   0.089,
+   -0.077,
+   -0.198,
+   -0.294,
+   -0.433,
+   -0.505,
+   -0.331,
+   -0.196,
+   -0.065,
+   0.126,
+   0.055,
+   -0.066,
+   -0.091,
+   0.074,
+   0.124,
+   -0.133,
+   -0.367,
+   -0.464,
+   -0.791,
+   -0.827,
+   -0.737,
+   -0.689,
+   -0.723,
+   -0.538,
+   -0.414,
+   -0.291,
+   -0.231,
+   0.091
+  ],
+  "chapter_marks": [],
+  "method": "VADER word sentiment on each page's word counts (no text), 100 equal slices, smoothed, z-scored"
+ },
+ "cast": {
+  "nodes": [
+   {
+    "id": "Kate",
+    "mentions": 203,
+    "first_chapter": 1,
+    "by_chapter": [
+     10,
+     34,
+     26,
+     7,
+     16,
+     0,
+     2,
+     41,
+     33,
+     34
+    ]
+   },
+   {
+    "id": "Sharon",
+    "mentions": 82,
+    "first_chapter": 1,
+    "by_chapter": [
+     4,
+     0,
+     11,
+     8,
+     19,
+     22,
+     10,
+     0,
+     1,
+     7
+    ]
+   },
+   {
+    "id": "Sam",
+    "mentions": 69,
+    "first_chapter": 2,
+    "by_chapter": [
+     0,
+     6,
+     7,
+     0,
+     1,
+     0,
+     13,
+     37,
+     4,
+     1
+    ]
+   },
+   {
+    "id": "Walter",
+    "mentions": 60,
+    "first_chapter": 1,
+    "by_chapter": [
+     1,
+     47,
+     10,
+     1,
+     1,
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "id": "Jules",
+    "mentions": 53,
+    "first_chapter": 1,
+    "by_chapter": [
+     1,
+     21,
+     8,
+     1,
+     12,
+     0,
+     0,
+     6,
+     0,
+     4
+    ]
+   },
+   {
+    "id": "Lonnie",
+    "mentions": 44,
+    "first_chapter": 6,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     18,
+     19,
+     0,
+     0,
+     7
+    ]
+   },
+   {
+    "id": "Harold",
+    "mentions": 37,
+    "first_chapter": 4,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     7,
+     0,
+     0,
+     0,
+     0,
+     30,
+     0
+    ]
+   },
+   {
+    "id": "Mercer",
+    "mentions": 37,
+    "first_chapter": 1,
+    "by_chapter": [
+     16,
+     4,
+     7,
+     0,
+     1,
+     0,
+     3,
+     3,
+     0,
+     3
+    ]
+   },
+   {
+    "id": "Orleans",
+    "mentions": 33,
+    "first_chapter": 1,
+    "by_chapter": [
+     8,
+     4,
+     5,
+     1,
+     3,
+     1,
+     3,
+     3,
+     4,
+     1
+    ]
+   },
+   {
+    "id": "Gentilly",
+    "mentions": 31,
+    "first_chapter": 1,
+    "by_chapter": [
+     11,
+     4,
+     1,
+     5,
+     2,
+     2,
+     0,
+     2,
+     2,
+     2
+    ]
+   },
+   {
+    "id": "Eddie",
+    "mentions": 26,
+    "first_chapter": 1,
+    "by_chapter": [
+     19,
+     3,
+     0,
+     0,
+     3,
+     0,
+     0,
+     0,
+     1,
+     0
+    ]
+   },
+   {
+    "id": "Jack",
+    "mentions": 24,
+    "first_chapter": 1,
+    "by_chapter": [
+     3,
+     2,
+     2,
+     0,
+     1,
+     8,
+     5,
+     2,
+     0,
+     1
+    ]
+   }
+  ],
+  "edges": [
+   {
+    "a": "Jules",
+    "b": "Kate",
+    "w": 21
+   },
+   {
+    "a": "Kate",
+    "b": "Walter",
+    "w": 17
+   },
+   {
+    "a": "Kate",
+    "b": "Sam",
+    "w": 17
+   },
+   {
+    "a": "Kate",
+    "b": "Sharon",
+    "w": 14
+   },
+   {
+    "a": "Kate",
+    "b": "Orleans",
+    "w": 12
+   },
+   {
+    "a": "Kate",
+    "b": "Mercer",
+    "w": 11
+   },
+   {
+    "a": "Jules",
+    "b": "Walter",
+    "w": 9
+   },
+   {
+    "a": "Lonnie",
+    "b": "Sharon",
+    "w": 8
+   },
+   {
+    "a": "Jules",
+    "b": "Sam",
+    "w": 7
+   },
+   {
+    "a": "Gentilly",
+    "b": "Orleans",
+    "w": 6
+   },
+   {
+    "a": "Gentilly",
+    "b": "Kate",
+    "w": 6
+   },
+   {
+    "a": "Jules",
+    "b": "Mercer",
+    "w": 5
+   },
+   {
+    "a": "Jack",
+    "b": "Sharon",
+    "w": 5
+   },
+   {
+    "a": "Kate",
+    "b": "Lonnie",
+    "w": 5
+   },
+   {
+    "a": "Eddie",
+    "b": "Kate",
+    "w": 4
+   },
+   {
+    "a": "Jack",
+    "b": "Kate",
+    "w": 4
+   },
+   {
+    "a": "Mercer",
+    "b": "Walter",
+    "w": 4
+   },
+   {
+    "a": "Mercer",
+    "b": "Orleans",
+    "w": 4
+   },
+   {
+    "a": "Gentilly",
+    "b": "Jules",
+    "w": 4
+   },
+   {
+    "a": "Jules",
+    "b": "Orleans",
+    "w": 4
+   },
+   {
+    "a": "Mercer",
+    "b": "Sam",
+    "w": 4
+   },
+   {
+    "a": "Orleans",
+    "b": "Sam",
+    "w": 4
+   },
+   {
+    "a": "Harold",
+    "b": "Kate",
+    "w": 4
+   },
+   {
+    "a": "Gentilly",
+    "b": "Sharon",
+    "w": 3
+   },
+   {
+    "a": "Jack",
+    "b": "Mercer",
+    "w": 3
+   },
+   {
+    "a": "Orleans",
+    "b": "Walter",
+    "w": 3
+   },
+   {
+    "a": "Jack",
+    "b": "Lonnie",
+    "w": 3
+   }
+  ],
+  "slices": 10,
+  "method": "The most-named proper nouns in HathiTrust's per-page word counts (can include places). Two are linked when named on the same page 3+ times. Columns are tenths of the book."
+ }
+}

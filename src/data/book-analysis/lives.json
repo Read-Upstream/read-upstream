@@ -1,0 +1,686 @@
+{
+ "slug": "lives",
+ "source": {
+  "name": "HathiTrust",
+  "id": "hvd.hn3jb8",
+  "title": "Lives. Clough's translation.",
+  "url": "https://babel.hathitrust.org/cgi/pt?id=hvd.hn3jb8",
+  "edition": "1904"
+ },
+ "method": "word-counts",
+ "auto": true,
+ "role": "page",
+ "label": null,
+ "words": 101658,
+ "sentences": 2899,
+ "pages": 362,
+ "hours_silent": 6.8,
+ "hours_aloud": 11.3,
+ "difficulty": {
+  "fk_grade": 15.0,
+  "words_per_sentence": 35.1,
+  "median_sentence": null,
+  "long_sentence_share": null,
+  "syllables_per_word": 1.43
+ },
+ "dialogue_share": null,
+ "generated": "2026-12-10",
+ "vocabulary": {
+  "unique_words": 9663,
+  "ttr_1000": 0.439,
+  "rare_share": 0.0512,
+  "distinctive": [
+   {
+    "w": "lictors",
+    "n": 8
+   },
+   {
+    "w": "patricians",
+    "n": 27
+   },
+   {
+    "w": "consulship",
+    "n": 18
+   },
+   {
+    "w": "plebeians",
+    "n": 20
+   },
+   {
+    "w": "tribunes",
+    "n": 22
+   },
+   {
+    "w": "consuls",
+    "n": 31
+   },
+   {
+    "w": "encamped",
+    "n": 15
+   },
+   {
+    "w": "desirous",
+    "n": 14
+   },
+   {
+    "w": "barbarous",
+    "n": 13
+   },
+   {
+    "w": "thither",
+    "n": 12
+   },
+   {
+    "w": "warlike",
+    "n": 15
+   },
+   {
+    "w": "endeavored",
+    "n": 8
+   },
+   {
+    "w": "bade",
+    "n": 14
+   },
+   {
+    "w": "repute",
+    "n": 11
+   },
+   {
+    "w": "perceiving",
+    "n": 15
+   },
+   {
+    "w": "galleys",
+    "n": 8
+   },
+   {
+    "w": "despatch",
+    "n": 8
+   },
+   {
+    "w": "barbarians",
+    "n": 30
+   },
+   {
+    "w": "pretence",
+    "n": 8
+   },
+   {
+    "w": "isthmus",
+    "n": 9
+   },
+   {
+    "w": "tion",
+    "n": 8
+   },
+   {
+    "w": "countenance",
+    "n": 10
+   },
+   {
+    "w": "vigor",
+    "n": 13
+   },
+   {
+    "w": "consul",
+    "n": 48
+   }
+  ],
+  "words_to_know": [
+   {
+    "w": "consuls",
+    "n": 31
+   },
+   {
+    "w": "patricians",
+    "n": 27
+   },
+   {
+    "w": "tribunes",
+    "n": 22
+   },
+   {
+    "w": "plebeians",
+    "n": 20
+   },
+   {
+    "w": "consulship",
+    "n": 18
+   },
+   {
+    "w": "warlike",
+    "n": 15
+   },
+   {
+    "w": "perceiving",
+    "n": 15
+   },
+   {
+    "w": "encamped",
+    "n": 15
+   },
+   {
+    "w": "desirous",
+    "n": 14
+   },
+   {
+    "w": "vigor",
+    "n": 13
+   },
+   {
+    "w": "valor",
+    "n": 13
+   },
+   {
+    "w": "barbarous",
+    "n": 13
+   },
+   {
+    "w": "thither",
+    "n": 12
+   },
+   {
+    "w": "thence",
+    "n": 11
+   },
+   {
+    "w": "repute",
+    "n": 11
+   },
+   {
+    "w": "legions",
+    "n": 11
+   },
+   {
+    "w": "countrymen",
+    "n": 11
+   },
+   {
+    "w": "hindered",
+    "n": 10
+   },
+   {
+    "w": "countenance",
+    "n": 10
+   },
+   {
+    "w": "confederates",
+    "n": 10
+   },
+   {
+    "w": "isthmus",
+    "n": 9
+   },
+   {
+    "w": "hitherto",
+    "n": 9
+   },
+   {
+    "w": "flourishing",
+    "n": 9
+   },
+   {
+    "w": "enmity",
+    "n": 9
+   },
+   {
+    "w": "desiring",
+    "n": 9
+   },
+   {
+    "w": "clemency",
+    "n": 9
+   },
+   {
+    "w": "chariot",
+    "n": 9
+   },
+   {
+    "w": "boldness",
+    "n": 9
+   },
+   {
+    "w": "whence",
+    "n": 8
+   },
+   {
+    "w": "tenderness",
+    "n": 8
+   }
+  ]
+ },
+ "arc": {
+  "points": [
+   2.651,
+   2.475,
+   2.288,
+   2.129,
+   1.995,
+   1.692,
+   1.485,
+   1.338,
+   1.251,
+   1.25,
+   1.317,
+   1.429,
+   1.492,
+   1.506,
+   1.541,
+   1.552,
+   1.497,
+   1.403,
+   1.262,
+   0.997,
+   0.774,
+   0.64,
+   0.594,
+   0.503,
+   0.356,
+   0.223,
+   0.102,
+   -0.035,
+   -0.069,
+   -0.092,
+   -0.08,
+   -0.136,
+   -0.144,
+   -0.149,
+   -0.092,
+   -0.038,
+   0.036,
+   0.049,
+   -0.063,
+   -0.31,
+   -0.515,
+   -0.76,
+   -0.874,
+   -1.022,
+   -1.118,
+   -1.238,
+   -1.289,
+   -1.237,
+   -1.136,
+   -1.038,
+   -0.903,
+   -0.903,
+   -0.897,
+   -0.93,
+   -0.871,
+   -0.788,
+   -0.784,
+   -0.712,
+   -0.617,
+   -0.546,
+   -0.409,
+   -0.265,
+   -0.137,
+   -0.133,
+   -0.218,
+   -0.222,
+   -0.203,
+   -0.213,
+   -0.21,
+   -0.219,
+   -0.198,
+   -0.152,
+   -0.012,
+   0.17,
+   0.324,
+   0.36,
+   0.381,
+   0.438,
+   0.428,
+   0.288,
+   0.091,
+   -0.2,
+   -0.488,
+   -0.786,
+   -1.054,
+   -1.278,
+   -1.548,
+   -1.699,
+   -1.741,
+   -1.697,
+   -1.588,
+   -1.412,
+   -1.197,
+   -0.926,
+   -0.64,
+   -0.328,
+   -0.182,
+   -0.024,
+   0.13,
+   0.327
+  ],
+  "chapter_marks": [],
+  "method": "VADER word sentiment on each page's word counts (no text), 100 equal slices, smoothed, z-scored"
+ },
+ "cast": {
+  "nodes": [
+   {
+    "id": "Rome",
+    "mentions": 153,
+    "first_chapter": 1,
+    "by_chapter": [
+     6,
+     0,
+     0,
+     17,
+     14,
+     31,
+     31,
+     23,
+     20,
+     11
+    ]
+   },
+   {
+    "id": "Pompey",
+    "mentions": 124,
+    "first_chapter": 7,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     2,
+     34,
+     53,
+     35
+    ]
+   },
+   {
+    "id": "Sertorius",
+    "mentions": 98,
+    "first_chapter": 7,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     28,
+     68,
+     0,
+     2
+    ]
+   },
+   {
+    "id": "Marcius",
+    "mentions": 91,
+    "first_chapter": 4,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     10,
+     69,
+     12,
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "id": "Hannibal",
+    "mentions": 82,
+    "first_chapter": 6,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     46,
+     35,
+     1,
+     0,
+     0
+    ]
+   },
+   {
+    "id": "Fabius",
+    "mentions": 80,
+    "first_chapter": 6,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     43,
+     35,
+     0,
+     0,
+     2
+    ]
+   },
+   {
+    "id": "Themistocles",
+    "mentions": 76,
+    "first_chapter": 1,
+    "by_chapter": [
+     39,
+     33,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     4
+    ]
+   },
+   {
+    "id": "Italy",
+    "mentions": 73,
+    "first_chapter": 1,
+    "by_chapter": [
+     1,
+     1,
+     1,
+     6,
+     3,
+     23,
+     17,
+     6,
+     9,
+     6
+    ]
+   },
+   {
+    "id": "Alexander",
+    "mentions": 68,
+    "first_chapter": 3,
+    "by_chapter": [
+     0,
+     0,
+     40,
+     25,
+     0,
+     0,
+     0,
+     2,
+     0,
+     1
+    ]
+   },
+   {
+    "id": "Greece",
+    "mentions": 51,
+    "first_chapter": 1,
+    "by_chapter": [
+     26,
+     8,
+     11,
+     0,
+     0,
+     2,
+     1,
+     2,
+     0,
+     1
+    ]
+   },
+   {
+    "id": "Athens",
+    "mentions": 49,
+    "first_chapter": 1,
+    "by_chapter": [
+     24,
+     19,
+     4,
+     0,
+     1,
+     0,
+     0,
+     0,
+     0,
+     1
+    ]
+   },
+   {
+    "id": "Marius",
+    "mentions": 43,
+    "first_chapter": 7,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     25,
+     16,
+     2,
+     0
+    ]
+   }
+  ],
+  "edges": [
+   {
+    "a": "Italy",
+    "b": "Rome",
+    "w": 33
+   },
+   {
+    "a": "Fabius",
+    "b": "Hannibal",
+    "w": 26
+   },
+   {
+    "a": "Pompey",
+    "b": "Rome",
+    "w": 26
+   },
+   {
+    "a": "Marcius",
+    "b": "Rome",
+    "w": 23
+   },
+   {
+    "a": "Athens",
+    "b": "Themistocles",
+    "w": 18
+   },
+   {
+    "a": "Fabius",
+    "b": "Rome",
+    "w": 16
+   },
+   {
+    "a": "Greece",
+    "b": "Themistocles",
+    "w": 15
+   },
+   {
+    "a": "Hannibal",
+    "b": "Rome",
+    "w": 15
+   },
+   {
+    "a": "Hannibal",
+    "b": "Italy",
+    "w": 13
+   },
+   {
+    "a": "Fabius",
+    "b": "Italy",
+    "w": 12
+   },
+   {
+    "a": "Rome",
+    "b": "Sertorius",
+    "w": 12
+   },
+   {
+    "a": "Athens",
+    "b": "Greece",
+    "w": 10
+   },
+   {
+    "a": "Pompey",
+    "b": "Sertorius",
+    "w": 10
+   },
+   {
+    "a": "Italy",
+    "b": "Pompey",
+    "w": 10
+   },
+   {
+    "a": "Marius",
+    "b": "Rome",
+    "w": 9
+   },
+   {
+    "a": "Greece",
+    "b": "Rome",
+    "w": 8
+   },
+   {
+    "a": "Marius",
+    "b": "Sertorius",
+    "w": 8
+   },
+   {
+    "a": "Italy",
+    "b": "Sertorius",
+    "w": 6
+   },
+   {
+    "a": "Italy",
+    "b": "Marius",
+    "w": 5
+   },
+   {
+    "a": "Greece",
+    "b": "Italy",
+    "w": 4
+   },
+   {
+    "a": "Italy",
+    "b": "Marcius",
+    "w": 4
+   },
+   {
+    "a": "Athens",
+    "b": "Rome",
+    "w": 3
+   },
+   {
+    "a": "Alexander",
+    "b": "Greece",
+    "w": 3
+   }
+  ],
+  "slices": 10,
+  "method": "The most-named proper nouns in HathiTrust's per-page word counts (can include places). Two are linked when named on the same page 3+ times. Columns are tenths of the book."
+ }
+}

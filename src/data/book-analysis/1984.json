@@ -1,0 +1,791 @@
+{
+ "slug": "1984",
+ "source": {
+  "name": "HathiTrust",
+  "id": "uva.x006063309",
+  "title": "1984 : a novel  /",
+  "url": "https://babel.hathitrust.org/cgi/pt?id=uva.x006063309",
+  "edition": "1983"
+ },
+ "method": "word-counts",
+ "auto": true,
+ "role": "page",
+ "label": null,
+ "words": 110651,
+ "sentences": 7188,
+ "pages": 272,
+ "hours_silent": 7.4,
+ "hours_aloud": 12.3,
+ "difficulty": {
+  "fk_grade": 7.2,
+  "words_per_sentence": 15.4,
+  "median_sentence": null,
+  "long_sentence_share": null,
+  "syllables_per_word": 1.43
+ },
+ "dialogue_share": null,
+ "generated": "2026-12-10",
+ "vocabulary": {
+  "unique_words": 9766,
+  "ttr_1000": 0.434,
+  "rare_share": 0.0315,
+  "distinctive": [
+   {
+    "w": "telescreen",
+    "n": 87
+   },
+   {
+    "w": "telescreens",
+    "n": 17
+   },
+   {
+    "w": "doublethink",
+    "n": 41
+   },
+   {
+    "w": "proles",
+    "n": 47
+   },
+   {
+    "w": "thoughtcrime",
+    "n": 12
+   },
+   {
+    "w": "chinless",
+    "n": 10
+   },
+   {
+    "w": "prole",
+    "n": 8
+   },
+   {
+    "w": "flitted",
+    "n": 8
+   },
+   {
+    "w": "utopias",
+    "n": 13
+   },
+   {
+    "w": "paperweight",
+    "n": 14
+   },
+   {
+    "w": "expressionless",
+    "n": 8
+   },
+   {
+    "w": "vaporized",
+    "n": 15
+   },
+   {
+    "w": "murmured",
+    "n": 10
+   },
+   {
+    "w": "overalls",
+    "n": 28
+   },
+   {
+    "w": "varicose",
+    "n": 9
+   },
+   {
+    "w": "saccharine",
+    "n": 8
+   },
+   {
+    "w": "thermonuclear",
+    "n": 9
+   },
+   {
+    "w": "gazed",
+    "n": 13
+   },
+   {
+    "w": "spectacles",
+    "n": 22
+   },
+   {
+    "w": "purges",
+    "n": 9
+   },
+   {
+    "w": "heretical",
+    "n": 9
+   },
+   {
+    "w": "lavatory",
+    "n": 9
+   },
+   {
+    "w": "curiously",
+    "n": 15
+   },
+   {
+    "w": "clung",
+    "n": 8
+   }
+  ],
+  "words_to_know": [
+   {
+    "w": "overalls",
+    "n": 28
+   },
+   {
+    "w": "spectacles",
+    "n": 22
+   },
+   {
+    "w": "vaporized",
+    "n": 15
+   },
+   {
+    "w": "curiously",
+    "n": 15
+   },
+   {
+    "w": "paperweight",
+    "n": 14
+   },
+   {
+    "w": "utopias",
+    "n": 13
+   },
+   {
+    "w": "gazed",
+    "n": 13
+   },
+   {
+    "w": "uttered",
+    "n": 12
+   },
+   {
+    "w": "ration",
+    "n": 12
+   },
+   {
+    "w": "orthodoxy",
+    "n": 12
+   },
+   {
+    "w": "canteen",
+    "n": 12
+   },
+   {
+    "w": "murmured",
+    "n": 10
+   },
+   {
+    "w": "varicose",
+    "n": 9
+   },
+   {
+    "w": "thermonuclear",
+    "n": 9
+   },
+   {
+    "w": "purges",
+    "n": 9
+   },
+   {
+    "w": "momentary",
+    "n": 9
+   },
+   {
+    "w": "lemons",
+    "n": 9
+   },
+   {
+    "w": "lavatory",
+    "n": 9
+   },
+   {
+    "w": "heretical",
+    "n": 9
+   },
+   {
+    "w": "cubicle",
+    "n": 9
+   },
+   {
+    "w": "ulcer",
+    "n": 8
+   },
+   {
+    "w": "saccharine",
+    "n": 8
+   },
+   {
+    "w": "pneumatic",
+    "n": 8
+   },
+   {
+    "w": "gazing",
+    "n": 8
+   },
+   {
+    "w": "frontiers",
+    "n": 8
+   },
+   {
+    "w": "flitted",
+    "n": 8
+   },
+   {
+    "w": "expressionless",
+    "n": 8
+   },
+   {
+    "w": "clung",
+    "n": 8
+   },
+   {
+    "w": "unmistakable",
+    "n": 7
+   },
+   {
+    "w": "tramp",
+    "n": 7
+   }
+  ]
+ },
+ "arc": {
+  "points": [
+   -0.267,
+   -0.309,
+   -0.4,
+   -0.459,
+   -0.513,
+   -0.605,
+   -0.599,
+   -0.48,
+   -0.276,
+   -0.07,
+   0.142,
+   0.398,
+   0.621,
+   0.875,
+   1.04,
+   1.155,
+   1.147,
+   1.023,
+   0.902,
+   0.775,
+   0.756,
+   0.799,
+   0.833,
+   0.827,
+   0.797,
+   0.869,
+   0.99,
+   1.045,
+   1.108,
+   1.06,
+   0.976,
+   0.857,
+   0.892,
+   0.987,
+   1.086,
+   1.208,
+   1.434,
+   1.593,
+   1.675,
+   1.677,
+   1.729,
+   1.642,
+   1.523,
+   1.322,
+   1.085,
+   0.788,
+   0.56,
+   0.367,
+   0.256,
+   0.002,
+   -0.186,
+   -0.374,
+   -0.577,
+   -0.824,
+   -1.038,
+   -1.286,
+   -1.362,
+   -1.407,
+   -1.287,
+   -1.124,
+   -0.998,
+   -0.817,
+   -0.574,
+   -0.385,
+   -0.175,
+   -0.181,
+   -0.29,
+   -0.448,
+   -0.712,
+   -0.933,
+   -1.114,
+   -1.319,
+   -1.479,
+   -1.641,
+   -1.684,
+   -1.664,
+   -1.602,
+   -1.497,
+   -1.367,
+   -1.311,
+   -1.292,
+   -1.345,
+   -1.412,
+   -1.423,
+   -1.316,
+   -1.216,
+   -1.071,
+   -0.899,
+   -0.718,
+   -0.435,
+   -0.034,
+   0.381,
+   0.665,
+   0.774,
+   0.8,
+   0.706,
+   0.703,
+   0.731,
+   0.691,
+   0.526
+  ],
+  "chapter_marks": [],
+  "method": "VADER word sentiment on each page's word counts (no text), 100 equal slices, smoothed, z-scored"
+ },
+ "cast": {
+  "nodes": [
+   {
+    "id": "Winston",
+    "mentions": 520,
+    "first_chapter": 1,
+    "by_chapter": [
+     55,
+     83,
+     49,
+     59,
+     46,
+     41,
+     18,
+     98,
+     65,
+     6
+    ]
+   },
+   {
+    "id": "Party",
+    "mentions": 291,
+    "first_chapter": 1,
+    "by_chapter": [
+     24,
+     25,
+     49,
+     19,
+     34,
+     25,
+     51,
+     23,
+     25,
+     16
+    ]
+   },
+   {
+    "id": "O'Brien",
+    "mentions": 205,
+    "first_chapter": 1,
+    "by_chapter": [
+     18,
+     1,
+     5,
+     4,
+     13,
+     32,
+     0,
+     76,
+     56,
+     0
+    ]
+   },
+   {
+    "id": "Julia",
+    "mentions": 101,
+    "first_chapter": 4,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     13,
+     33,
+     15,
+     19,
+     6,
+     14,
+     1
+    ]
+   },
+   {
+    "id": "Newspeak",
+    "mentions": 83,
+    "first_chapter": 1,
+    "by_chapter": [
+     10,
+     20,
+     2,
+     0,
+     6,
+     2,
+     7,
+     0,
+     1,
+     35
+    ]
+   },
+   {
+    "id": "Ministry",
+    "mentions": 65,
+    "first_chapter": 1,
+    "by_chapter": [
+     16,
+     14,
+     2,
+     1,
+     5,
+     6,
+     7,
+     2,
+     5,
+     7
+    ]
+   },
+   {
+    "id": "Oceania",
+    "mentions": 61,
+    "first_chapter": 1,
+    "by_chapter": [
+     6,
+     9,
+     3,
+     2,
+     2,
+     11,
+     13,
+     8,
+     7,
+     0
+    ]
+   },
+   {
+    "id": "Orwell",
+    "mentions": 52,
+    "first_chapter": 1,
+    "by_chapter": [
+     9,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     43
+    ]
+   },
+   {
+    "id": "Parsons",
+    "mentions": 40,
+    "first_chapter": 1,
+    "by_chapter": [
+     11,
+     15,
+     2,
+     2,
+     3,
+     0,
+     0,
+     7,
+     0,
+     0
+    ]
+   },
+   {
+    "id": "Eurasia",
+    "mentions": 38,
+    "first_chapter": 1,
+    "by_chapter": [
+     2,
+     6,
+     3,
+     1,
+     4,
+     11,
+     6,
+     2,
+     3,
+     0
+    ]
+   },
+   {
+    "id": "Goldstein",
+    "mentions": 35,
+    "first_chapter": 1,
+    "by_chapter": [
+     16,
+     2,
+     1,
+     0,
+     5,
+     7,
+     1,
+     1,
+     2,
+     0
+    ]
+   },
+   {
+    "id": "Ingsoc",
+    "mentions": 35,
+    "first_chapter": 1,
+    "by_chapter": [
+     2,
+     8,
+     0,
+     1,
+     1,
+     2,
+     8,
+     1,
+     0,
+     12
+    ]
+   }
+  ],
+  "edges": [
+   {
+    "a": "Party",
+    "b": "Winston",
+    "w": 92
+   },
+   {
+    "a": "O'Brien",
+    "b": "Winston",
+    "w": 54
+   },
+   {
+    "a": "Julia",
+    "b": "Winston",
+    "w": 48
+   },
+   {
+    "a": "O'Brien",
+    "b": "Party",
+    "w": 33
+   },
+   {
+    "a": "Ministry",
+    "b": "Winston",
+    "w": 31
+   },
+   {
+    "a": "Newspeak",
+    "b": "Winston",
+    "w": 26
+   },
+   {
+    "a": "Newspeak",
+    "b": "Party",
+    "w": 26
+   },
+   {
+    "a": "Oceania",
+    "b": "Winston",
+    "w": 24
+   },
+   {
+    "a": "Oceania",
+    "b": "Party",
+    "w": 23
+   },
+   {
+    "a": "Julia",
+    "b": "Party",
+    "w": 23
+   },
+   {
+    "a": "Julia",
+    "b": "O'Brien",
+    "w": 20
+   },
+   {
+    "a": "Eurasia",
+    "b": "Oceania",
+    "w": 19
+   },
+   {
+    "a": "Goldstein",
+    "b": "Winston",
+    "w": 18
+   },
+   {
+    "a": "Ministry",
+    "b": "Party",
+    "w": 17
+   },
+   {
+    "a": "Eurasia",
+    "b": "Winston",
+    "w": 16
+   },
+   {
+    "a": "Eurasia",
+    "b": "Party",
+    "w": 16
+   },
+   {
+    "a": "Ingsoc",
+    "b": "Party",
+    "w": 15
+   },
+   {
+    "a": "Parsons",
+    "b": "Winston",
+    "w": 14
+   },
+   {
+    "a": "Ingsoc",
+    "b": "Newspeak",
+    "w": 14
+   },
+   {
+    "a": "Goldstein",
+    "b": "Party",
+    "w": 13
+   },
+   {
+    "a": "Ministry",
+    "b": "Newspeak",
+    "w": 12
+   },
+   {
+    "a": "Julia",
+    "b": "Ministry",
+    "w": 10
+   },
+   {
+    "a": "Newspeak",
+    "b": "Oceania",
+    "w": 9
+   },
+   {
+    "a": "Ministry",
+    "b": "Oceania",
+    "w": 9
+   },
+   {
+    "a": "Ministry",
+    "b": "O'Brien",
+    "w": 9
+   },
+   {
+    "a": "Goldstein",
+    "b": "O'Brien",
+    "w": 9
+   },
+   {
+    "a": "Parsons",
+    "b": "Party",
+    "w": 9
+   },
+   {
+    "a": "Ingsoc",
+    "b": "Winston",
+    "w": 8
+   },
+   {
+    "a": "Ingsoc",
+    "b": "Oceania",
+    "w": 7
+   },
+   {
+    "a": "Goldstein",
+    "b": "Julia",
+    "w": 7
+   },
+   {
+    "a": "Newspeak",
+    "b": "O'Brien",
+    "w": 6
+   },
+   {
+    "a": "O'Brien",
+    "b": "Oceania",
+    "w": 6
+   },
+   {
+    "a": "Eurasia",
+    "b": "Goldstein",
+    "w": 5
+   },
+   {
+    "a": "Julia",
+    "b": "Newspeak",
+    "w": 5
+   },
+   {
+    "a": "Eurasia",
+    "b": "Newspeak",
+    "w": 4
+   },
+   {
+    "a": "Eurasia",
+    "b": "O'Brien",
+    "w": 4
+   },
+   {
+    "a": "Ingsoc",
+    "b": "Ministry",
+    "w": 4
+   },
+   {
+    "a": "Goldstein",
+    "b": "Newspeak",
+    "w": 3
+   },
+   {
+    "a": "Goldstein",
+    "b": "Oceania",
+    "w": 3
+   },
+   {
+    "a": "Ministry",
+    "b": "Parsons",
+    "w": 3
+   },
+   {
+    "a": "Julia",
+    "b": "Oceania",
+    "w": 3
+   },
+   {
+    "a": "Eurasia",
+    "b": "Julia",
+    "w": 3
+   },
+   {
+    "a": "Eurasia",
+    "b": "Ministry",
+    "w": 3
+   },
+   {
+    "a": "Orwell",
+    "b": "Party",
+    "w": 3
+   }
+  ],
+  "slices": 10,
+  "method": "The most-named proper nouns in HathiTrust's per-page word counts (can include places). Two are linked when named on the same page 3+ times. Columns are tenths of the book."
+ }
+}

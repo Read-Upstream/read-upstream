@@ -1,0 +1,901 @@
+{
+ "slug": "i-capture-the-castle",
+ "source": {
+  "name": "HathiTrust",
+  "id": "mdp.39015011432674",
+  "title": "I capture the castle /",
+  "url": "https://babel.hathitrust.org/cgi/pt?id=mdp.39015011432674",
+  "edition": "1948"
+ },
+ "method": "word-counts",
+ "auto": true,
+ "role": "page",
+ "label": null,
+ "words": 126970,
+ "sentences": 8711,
+ "pages": 348,
+ "hours_silent": 8.5,
+ "hours_aloud": 14.1,
+ "difficulty": {
+  "fk_grade": 5.2,
+  "words_per_sentence": 14.6,
+  "median_sentence": null,
+  "long_sentence_share": null,
+  "syllables_per_word": 1.28
+ },
+ "dialogue_share": null,
+ "generated": "2026-12-10",
+ "vocabulary": {
+  "unique_words": 7235,
+  "ttr_1000": 0.398,
+  "rare_share": 0.0222,
+  "distinctive": [
+   {
+    "w": "bedstead",
+    "n": 10
+   },
+   {
+    "w": "gatehouse",
+    "n": 71
+   },
+   {
+    "w": "stationmaster",
+    "n": 9
+   },
+   {
+    "w": "trousseau",
+    "n": 13
+   },
+   {
+    "w": "bluebells",
+    "n": 9
+   },
+   {
+    "w": "gramophone",
+    "n": 19
+   },
+   {
+    "w": "moat",
+    "n": 39
+   },
+   {
+    "w": "tactful",
+    "n": 11
+   },
+   {
+    "w": "furs",
+    "n": 26
+   },
+   {
+    "w": "daresay",
+    "n": 8
+   },
+   {
+    "w": "dreadfully",
+    "n": 9
+   },
+   {
+    "w": "gasped",
+    "n": 14
+   },
+   {
+    "w": "faintest",
+    "n": 9
+   },
+   {
+    "w": "astonishment",
+    "n": 11
+   },
+   {
+    "w": "lute",
+    "n": 10
+   },
+   {
+    "w": "mound",
+    "n": 51
+   },
+   {
+    "w": "whispered",
+    "n": 33
+   },
+   {
+    "w": "shillings",
+    "n": 14
+   },
+   {
+    "w": "astonished",
+    "n": 18
+   },
+   {
+    "w": "dashed",
+    "n": 18
+   },
+   {
+    "w": "candlelight",
+    "n": 9
+   },
+   {
+    "w": "madeira",
+    "n": 8
+   },
+   {
+    "w": "guineas",
+    "n": 16
+   },
+   {
+    "w": "lantern",
+    "n": 35
+   }
+  ],
+  "words_to_know": [
+   {
+    "w": "gatehouse",
+    "n": 71
+   },
+   {
+    "w": "gramophone",
+    "n": 19
+   },
+   {
+    "w": "dashed",
+    "n": 18
+   },
+   {
+    "w": "astonished",
+    "n": 18
+   },
+   {
+    "w": "guineas",
+    "n": 16
+   },
+   {
+    "w": "shillings",
+    "n": 14
+   },
+   {
+    "w": "gasped",
+    "n": 14
+   },
+   {
+    "w": "trousseau",
+    "n": 13
+   },
+   {
+    "w": "tactful",
+    "n": 11
+   },
+   {
+    "w": "brisk",
+    "n": 11
+   },
+   {
+    "w": "astonishment",
+    "n": 11
+   },
+   {
+    "w": "hurried",
+    "n": 10
+   },
+   {
+    "w": "bathe",
+    "n": 10
+   },
+   {
+    "w": "longed",
+    "n": 9
+   },
+   {
+    "w": "hedges",
+    "n": 9
+   },
+   {
+    "w": "faintest",
+    "n": 9
+   },
+   {
+    "w": "dreadfully",
+    "n": 9
+   },
+   {
+    "w": "candlelight",
+    "n": 9
+   },
+   {
+    "w": "bluebells",
+    "n": 9
+   },
+   {
+    "w": "smelt",
+    "n": 8
+   },
+   {
+    "w": "shone",
+    "n": 8
+   },
+   {
+    "w": "madeira",
+    "n": 8
+   },
+   {
+    "w": "handkerchief",
+    "n": 8
+   },
+   {
+    "w": "daresay",
+    "n": 8
+   },
+   {
+    "w": "vicarage",
+    "n": 7
+   },
+   {
+    "w": "shilling",
+    "n": 7
+   },
+   {
+    "w": "jerked",
+    "n": 7
+   },
+   {
+    "w": "haddock",
+    "n": 7
+   },
+   {
+    "w": "faintly",
+    "n": 7
+   },
+   {
+    "w": "crossword",
+    "n": 7
+   }
+  ]
+ },
+ "arc": {
+  "points": [
+   -0.423,
+   -0.323,
+   -0.253,
+   -0.227,
+   -0.239,
+   -0.165,
+   -0.122,
+   -0.123,
+   -0.197,
+   -0.179,
+   -0.28,
+   -0.413,
+   -0.549,
+   -0.638,
+   -0.808,
+   -0.936,
+   -1.139,
+   -1.369,
+   -1.702,
+   -1.909,
+   -2.031,
+   -2.111,
+   -2.167,
+   -2.092,
+   -2.0,
+   -1.695,
+   -1.263,
+   -0.826,
+   -0.461,
+   -0.166,
+   0.125,
+   0.358,
+   0.47,
+   0.534,
+   0.527,
+   0.458,
+   0.409,
+   0.408,
+   0.43,
+   0.489,
+   0.629,
+   0.808,
+   0.975,
+   1.074,
+   1.164,
+   1.3,
+   1.413,
+   1.498,
+   1.518,
+   1.415,
+   1.386,
+   1.384,
+   1.345,
+   1.259,
+   1.179,
+   1.088,
+   1.049,
+   1.051,
+   1.103,
+   1.055,
+   0.996,
+   0.989,
+   1.054,
+   1.057,
+   1.03,
+   0.894,
+   0.713,
+   0.543,
+   0.397,
+   0.282,
+   0.244,
+   0.193,
+   0.129,
+   0.062,
+   0.097,
+   0.091,
+   0.07,
+   0.039,
+   -0.047,
+   -0.284,
+   -0.552,
+   -0.775,
+   -0.97,
+   -1.172,
+   -1.266,
+   -1.375,
+   -1.485,
+   -1.533,
+   -1.431,
+   -1.268,
+   -1.059,
+   -0.783,
+   -0.514,
+   -0.264,
+   0.095,
+   0.518,
+   0.743,
+   0.945,
+   1.153,
+   1.347
+  ],
+  "chapter_marks": [],
+  "method": "VADER word sentiment on each page's word counts (no text), 100 equal slices, smoothed, z-scored"
+ },
+ "cast": {
+  "nodes": [
+   {
+    "id": "Rose",
+    "mentions": 639,
+    "first_chapter": 1,
+    "by_chapter": [
+     82,
+     78,
+     110,
+     67,
+     59,
+     70,
+     46,
+     65,
+     27,
+     35
+    ]
+   },
+   {
+    "id": "Simon",
+    "mentions": 456,
+    "first_chapter": 2,
+    "by_chapter": [
+     0,
+     34,
+     30,
+     42,
+     65,
+     35,
+     81,
+     57,
+     33,
+     79
+    ]
+   },
+   {
+    "id": "Topaz",
+    "mentions": 309,
+    "first_chapter": 1,
+    "by_chapter": [
+     46,
+     47,
+     48,
+     51,
+     33,
+     25,
+     4,
+     19,
+     5,
+     31
+    ]
+   },
+   {
+    "id": "Stephen",
+    "mentions": 273,
+    "first_chapter": 1,
+    "by_chapter": [
+     34,
+     34,
+     37,
+     40,
+     22,
+     16,
+     5,
+     45,
+     30,
+     10
+    ]
+   },
+   {
+    "id": "Neil",
+    "mentions": 224,
+    "first_chapter": 2,
+    "by_chapter": [
+     0,
+     13,
+     37,
+     43,
+     51,
+     34,
+     7,
+     15,
+     3,
+     21
+    ]
+   },
+   {
+    "id": "Thomas",
+    "mentions": 216,
+    "first_chapter": 1,
+    "by_chapter": [
+     22,
+     23,
+     6,
+     13,
+     20,
+     10,
+     4,
+     14,
+     30,
+     74
+    ]
+   },
+   {
+    "id": "Cotton",
+    "mentions": 182,
+    "first_chapter": 1,
+    "by_chapter": [
+     1,
+     22,
+     34,
+     63,
+     13,
+     17,
+     5,
+     20,
+     2,
+     5
+    ]
+   },
+   {
+    "id": "Scoatney",
+    "mentions": 101,
+    "first_chapter": 1,
+    "by_chapter": [
+     6,
+     9,
+     11,
+     16,
+     17,
+     3,
+     12,
+     11,
+     9,
+     7
+    ]
+   },
+   {
+    "id": "Marcy",
+    "mentions": 90,
+    "first_chapter": 1,
+    "by_chapter": [
+     45,
+     4,
+     8,
+     2,
+     9,
+     2,
+     9,
+     10,
+     1,
+     0
+    ]
+   },
+   {
+    "id": "London",
+    "mentions": 90,
+    "first_chapter": 1,
+    "by_chapter": [
+     9,
+     5,
+     12,
+     8,
+     9,
+     11,
+     2,
+     19,
+     10,
+     5
+    ]
+   },
+   {
+    "id": "Cassandra",
+    "mentions": 83,
+    "first_chapter": 1,
+    "by_chapter": [
+     9,
+     11,
+     11,
+     8,
+     5,
+     6,
+     5,
+     8,
+     9,
+     11
+    ]
+   },
+   {
+    "id": "Fox",
+    "mentions": 64,
+    "first_chapter": 4,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     30,
+     7,
+     5,
+     4,
+     11,
+     5,
+     2
+    ]
+   }
+  ],
+  "edges": [
+   {
+    "a": "Rose",
+    "b": "Simon",
+    "w": 129
+   },
+   {
+    "a": "Rose",
+    "b": "Topaz",
+    "w": 117
+   },
+   {
+    "a": "Rose",
+    "b": "Stephen",
+    "w": 85
+   },
+   {
+    "a": "Cotton",
+    "b": "Rose",
+    "w": 77
+   },
+   {
+    "a": "Simon",
+    "b": "Topaz",
+    "w": 77
+   },
+   {
+    "a": "Neil",
+    "b": "Rose",
+    "w": 73
+   },
+   {
+    "a": "Neil",
+    "b": "Simon",
+    "w": 71
+   },
+   {
+    "a": "Cotton",
+    "b": "Simon",
+    "w": 67
+   },
+   {
+    "a": "Rose",
+    "b": "Thomas",
+    "w": 59
+   },
+   {
+    "a": "Cotton",
+    "b": "Topaz",
+    "w": 59
+   },
+   {
+    "a": "Rose",
+    "b": "Scoatney",
+    "w": 57
+   },
+   {
+    "a": "London",
+    "b": "Rose",
+    "w": 56
+   },
+   {
+    "a": "Stephen",
+    "b": "Topaz",
+    "w": 54
+   },
+   {
+    "a": "Cotton",
+    "b": "Neil",
+    "w": 48
+   },
+   {
+    "a": "Thomas",
+    "b": "Topaz",
+    "w": 47
+   },
+   {
+    "a": "Simon",
+    "b": "Stephen",
+    "w": 46
+   },
+   {
+    "a": "Cassandra",
+    "b": "Rose",
+    "w": 43
+   },
+   {
+    "a": "Scoatney",
+    "b": "Simon",
+    "w": 43
+   },
+   {
+    "a": "Stephen",
+    "b": "Thomas",
+    "w": 42
+   },
+   {
+    "a": "Neil",
+    "b": "Topaz",
+    "w": 42
+   },
+   {
+    "a": "Simon",
+    "b": "Thomas",
+    "w": 41
+   },
+   {
+    "a": "London",
+    "b": "Stephen",
+    "w": 39
+   },
+   {
+    "a": "Cotton",
+    "b": "Stephen",
+    "w": 39
+   },
+   {
+    "a": "Cassandra",
+    "b": "Simon",
+    "w": 39
+   },
+   {
+    "a": "Scoatney",
+    "b": "Topaz",
+    "w": 36
+   },
+   {
+    "a": "London",
+    "b": "Topaz",
+    "w": 35
+   },
+   {
+    "a": "Cassandra",
+    "b": "Topaz",
+    "w": 31
+   },
+   {
+    "a": "London",
+    "b": "Simon",
+    "w": 30
+   },
+   {
+    "a": "Scoatney",
+    "b": "Stephen",
+    "w": 29
+   },
+   {
+    "a": "Marcy",
+    "b": "Rose",
+    "w": 28
+   },
+   {
+    "a": "Cotton",
+    "b": "Scoatney",
+    "w": 28
+   },
+   {
+    "a": "Neil",
+    "b": "Stephen",
+    "w": 28
+   },
+   {
+    "a": "Cotton",
+    "b": "Fox",
+    "w": 28
+   },
+   {
+    "a": "Cassandra",
+    "b": "Stephen",
+    "w": 27
+   },
+   {
+    "a": "Cassandra",
+    "b": "Thomas",
+    "w": 27
+   },
+   {
+    "a": "Fox",
+    "b": "Rose",
+    "w": 27
+   },
+   {
+    "a": "Cotton",
+    "b": "Thomas",
+    "w": 25
+   },
+   {
+    "a": "London",
+    "b": "Scoatney",
+    "w": 24
+   },
+   {
+    "a": "Cotton",
+    "b": "London",
+    "w": 22
+   },
+   {
+    "a": "Cassandra",
+    "b": "Cotton",
+    "w": 22
+   },
+   {
+    "a": "Cassandra",
+    "b": "Neil",
+    "w": 22
+   },
+   {
+    "a": "Scoatney",
+    "b": "Thomas",
+    "w": 21
+   },
+   {
+    "a": "Marcy",
+    "b": "Topaz",
+    "w": 21
+   },
+   {
+    "a": "Neil",
+    "b": "Scoatney",
+    "w": 21
+   },
+   {
+    "a": "Fox",
+    "b": "Stephen",
+    "w": 20
+   },
+   {
+    "a": "Neil",
+    "b": "Thomas",
+    "w": 19
+   },
+   {
+    "a": "Fox",
+    "b": "Simon",
+    "w": 19
+   },
+   {
+    "a": "Fox",
+    "b": "Topaz",
+    "w": 19
+   },
+   {
+    "a": "London",
+    "b": "Thomas",
+    "w": 18
+   },
+   {
+    "a": "Marcy",
+    "b": "Stephen",
+    "w": 17
+   },
+   {
+    "a": "Fox",
+    "b": "London",
+    "w": 15
+   },
+   {
+    "a": "London",
+    "b": "Neil",
+    "w": 14
+   },
+   {
+    "a": "Fox",
+    "b": "Neil",
+    "w": 14
+   },
+   {
+    "a": "London",
+    "b": "Marcy",
+    "w": 13
+   },
+   {
+    "a": "Cassandra",
+    "b": "Scoatney",
+    "w": 13
+   },
+   {
+    "a": "Marcy",
+    "b": "Scoatney",
+    "w": 10
+   },
+   {
+    "a": "Fox",
+    "b": "Thomas",
+    "w": 10
+   },
+   {
+    "a": "Cassandra",
+    "b": "Fox",
+    "w": 9
+   },
+   {
+    "a": "Marcy",
+    "b": "Thomas",
+    "w": 8
+   },
+   {
+    "a": "Cassandra",
+    "b": "London",
+    "w": 8
+   },
+   {
+    "a": "Marcy",
+    "b": "Simon",
+    "w": 8
+   },
+   {
+    "a": "Cassandra",
+    "b": "Marcy",
+    "w": 7
+   },
+   {
+    "a": "Cotton",
+    "b": "Marcy",
+    "w": 7
+   },
+   {
+    "a": "Fox",
+    "b": "Scoatney",
+    "w": 6
+   },
+   {
+    "a": "Marcy",
+    "b": "Neil",
+    "w": 5
+   },
+   {
+    "a": "Fox",
+    "b": "Marcy",
+    "w": 4
+   }
+  ],
+  "slices": 10,
+  "method": "The most-named proper nouns in HathiTrust's per-page word counts (can include places). Two are linked when named on the same page 3+ times. Columns are tenths of the book."
+ }
+}

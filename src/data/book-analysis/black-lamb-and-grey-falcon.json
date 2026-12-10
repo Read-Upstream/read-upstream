@@ -1,0 +1,901 @@
+{
+ "slug": "black-lamb-and-grey-falcon",
+ "source": {
+  "name": "HathiTrust",
+  "id": "uc1.32106011905160",
+  "title": "Black lamb and grey falcon; a journey through Yugoslavia,",
+  "url": "https://babel.hathitrust.org/cgi/pt?id=uc1.32106011905160",
+  "edition": "1968"
+ },
+ "method": "word-counts",
+ "auto": true,
+ "role": "page",
+ "label": null,
+ "words": 533373,
+ "sentences": 21961,
+ "pages": 1205,
+ "hours_silent": 35.6,
+ "hours_aloud": 59.3,
+ "difficulty": {
+  "fk_grade": 10.7,
+  "words_per_sentence": 24.3,
+  "median_sentence": null,
+  "long_sentence_share": null,
+  "syllables_per_word": 1.43
+ },
+ "dialogue_share": null,
+ "generated": "2026-12-10",
+ "vocabulary": {
+  "unique_words": 22910,
+  "ttr_1000": 0.446,
+  "rare_share": 0.0383,
+  "distinctive": [
+   {
+    "w": "attentat",
+    "n": 31
+   },
+   {
+    "w": "iconostasis",
+    "n": 31
+   },
+   {
+    "w": "gipsies",
+    "n": 43
+   },
+   {
+    "w": "misgovernment",
+    "n": 13
+   },
+   {
+    "w": "voluptuousness",
+    "n": 10
+   },
+   {
+    "w": "pinewoods",
+    "n": 9
+   },
+   {
+    "w": "handsomeness",
+    "n": 18
+   },
+   {
+    "w": "poplars",
+    "n": 30
+   },
+   {
+    "w": "barrenness",
+    "n": 13
+   },
+   {
+    "w": "pashas",
+    "n": 10
+   },
+   {
+    "w": "embroideries",
+    "n": 20
+   },
+   {
+    "w": "pleasantness",
+    "n": 11
+   },
+   {
+    "w": "blankness",
+    "n": 8
+   },
+   {
+    "w": "gaped",
+    "n": 13
+   },
+   {
+    "w": "cypresses",
+    "n": 11
+   },
+   {
+    "w": "frescoes",
+    "n": 70
+   },
+   {
+    "w": "obstinately",
+    "n": 11
+   },
+   {
+    "w": "disagreeable",
+    "n": 47
+   },
+   {
+    "w": "confraternity",
+    "n": 8
+   },
+   {
+    "w": "gendarmes",
+    "n": 25
+   },
+   {
+    "w": "minarets",
+    "n": 18
+   },
+   {
+    "w": "kolo",
+    "n": 24
+   },
+   {
+    "w": "chambermaid",
+    "n": 13
+   },
+   {
+    "w": "grossness",
+    "n": 8
+   }
+  ],
+  "words_to_know": [
+   {
+    "w": "chauffeur",
+    "n": 78
+   },
+   {
+    "w": "frescoes",
+    "n": 70
+   },
+   {
+    "w": "agreeable",
+    "n": 62
+   },
+   {
+    "w": "exclaimed",
+    "n": 54
+   },
+   {
+    "w": "disagreeable",
+    "n": 47
+   },
+   {
+    "w": "conspirators",
+    "n": 45
+   },
+   {
+    "w": "palaces",
+    "n": 39
+   },
+   {
+    "w": "veiled",
+    "n": 37
+   },
+   {
+    "w": "fresco",
+    "n": 37
+   },
+   {
+    "w": "shone",
+    "n": 33
+   },
+   {
+    "w": "treachery",
+    "n": 32
+   },
+   {
+    "w": "mausoleum",
+    "n": 32
+   },
+   {
+    "w": "gipsy",
+    "n": 32
+   },
+   {
+    "w": "poplars",
+    "n": 30
+   },
+   {
+    "w": "terraces",
+    "n": 29
+   },
+   {
+    "w": "monasteries",
+    "n": 26
+   },
+   {
+    "w": "imbecile",
+    "n": 26
+   },
+   {
+    "w": "gendarmes",
+    "n": 25
+   },
+   {
+    "w": "perpetually",
+    "n": 24
+   },
+   {
+    "w": "barbarian",
+    "n": 23
+   },
+   {
+    "w": "orchards",
+    "n": 22
+   },
+   {
+    "w": "nostrils",
+    "n": 22
+   },
+   {
+    "w": "hurried",
+    "n": 22
+   },
+   {
+    "w": "curiously",
+    "n": 22
+   },
+   {
+    "w": "richness",
+    "n": 21
+   },
+   {
+    "w": "plump",
+    "n": 21
+   },
+   {
+    "w": "magnificence",
+    "n": 21
+   },
+   {
+    "w": "frontiers",
+    "n": 21
+   },
+   {
+    "w": "connexion",
+    "n": 21
+   },
+   {
+    "w": "astonished",
+    "n": 21
+   }
+  ]
+ },
+ "arc": {
+  "points": [
+   -0.408,
+   -0.319,
+   -0.173,
+   -0.08,
+   -0.044,
+   0.155,
+   0.267,
+   0.282,
+   0.263,
+   0.319,
+   0.376,
+   0.413,
+   0.45,
+   0.542,
+   0.556,
+   0.611,
+   0.719,
+   0.845,
+   0.928,
+   0.954,
+   0.841,
+   0.697,
+   0.452,
+   0.183,
+   -0.042,
+   -0.269,
+   -0.515,
+   -0.843,
+   -1.118,
+   -1.199,
+   -1.143,
+   -0.907,
+   -0.529,
+   -0.255,
+   -0.025,
+   0.22,
+   0.514,
+   0.743,
+   0.796,
+   0.67,
+   0.404,
+   -0.008,
+   -0.396,
+   -0.795,
+   -1.191,
+   -1.515,
+   -1.744,
+   -1.847,
+   -1.794,
+   -1.648,
+   -1.365,
+   -0.963,
+   -0.46,
+   0.054,
+   0.495,
+   0.873,
+   1.161,
+   1.328,
+   1.465,
+   1.51,
+   1.432,
+   1.298,
+   1.086,
+   0.849,
+   0.59,
+   0.425,
+   0.342,
+   0.211,
+   0.07,
+   -0.045,
+   -0.175,
+   -0.204,
+   -0.147,
+   -0.021,
+   0.055,
+   0.143,
+   0.257,
+   0.449,
+   0.666,
+   0.864,
+   1.059,
+   1.212,
+   1.302,
+   1.368,
+   1.34,
+   1.295,
+   1.129,
+   0.869,
+   0.611,
+   0.244,
+   -0.143,
+   -0.546,
+   -0.966,
+   -1.369,
+   -1.773,
+   -2.119,
+   -2.29,
+   -2.475,
+   -2.614,
+   -2.773
+  ],
+  "chapter_marks": [],
+  "method": "VADER word sentiment on each page's word counts (no text), 100 equal slices, smoothed, z-scored"
+ },
+ "cast": {
+  "nodes": [
+   {
+    "id": "Constantine",
+    "mentions": 773,
+    "first_chapter": 1,
+    "by_chapter": [
+     79,
+     4,
+     38,
+     100,
+     52,
+     125,
+     100,
+     72,
+     160,
+     43
+    ]
+   },
+   {
+    "id": "Serbia",
+    "mentions": 335,
+    "first_chapter": 1,
+    "by_chapter": [
+     33,
+     11,
+     25,
+     26,
+     129,
+     16,
+     7,
+     42,
+     8,
+     38
+    ]
+   },
+   {
+    "id": "Slav",
+    "mentions": 298,
+    "first_chapter": 1,
+    "by_chapter": [
+     60,
+     36,
+     38,
+     27,
+     34,
+     23,
+     11,
+     24,
+     14,
+     31
+    ]
+   },
+   {
+    "id": "Yugoslavia",
+    "mentions": 295,
+    "first_chapter": 1,
+    "by_chapter": [
+     72,
+     18,
+     16,
+     12,
+     22,
+     40,
+     23,
+     9,
+     22,
+     61
+    ]
+   },
+   {
+    "id": "Belgrade",
+    "mentions": 271,
+    "first_chapter": 1,
+    "by_chapter": [
+     21,
+     13,
+     11,
+     37,
+     86,
+     29,
+     19,
+     2,
+     21,
+     32
+    ]
+   },
+   {
+    "id": "Alexander",
+    "mentions": 227,
+    "first_chapter": 1,
+    "by_chapter": [
+     16,
+     4,
+     7,
+     6,
+     112,
+     27,
+     15,
+     1,
+     6,
+     33
+    ]
+   },
+   {
+    "id": "Europe",
+    "mentions": 216,
+    "first_chapter": 1,
+    "by_chapter": [
+     24,
+     31,
+     20,
+     13,
+     24,
+     20,
+     16,
+     24,
+     8,
+     36
+    ]
+   },
+   {
+    "id": "Austria",
+    "mentions": 186,
+    "first_chapter": 1,
+    "by_chapter": [
+     29,
+     21,
+     20,
+     19,
+     48,
+     5,
+     1,
+     0,
+     7,
+     36
+    ]
+   },
+   {
+    "id": "Stephen",
+    "mentions": 185,
+    "first_chapter": 1,
+    "by_chapter": [
+     1,
+     2,
+     0,
+     4,
+     17,
+     1,
+     1,
+     104,
+     28,
+     27
+    ]
+   },
+   {
+    "id": "Gerda",
+    "mentions": 184,
+    "first_chapter": 4,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     11,
+     22,
+     64,
+     70,
+     5,
+     6,
+     6
+    ]
+   },
+   {
+    "id": "Franz",
+    "mentions": 182,
+    "first_chapter": 1,
+    "by_chapter": [
+     17,
+     1,
+     96,
+     37,
+     9,
+     3,
+     4,
+     1,
+     1,
+     13
+    ]
+   },
+   {
+    "id": "Sarajevo",
+    "mentions": 181,
+    "first_chapter": 1,
+    "by_chapter": [
+     7,
+     1,
+     69,
+     63,
+     9,
+     3,
+     7,
+     1,
+     1,
+     20
+    ]
+   }
+  ],
+  "edges": [
+   {
+    "a": "Constantine",
+    "b": "Gerda",
+    "w": 74
+   },
+   {
+    "a": "Belgrade",
+    "b": "Serbia",
+    "w": 67
+   },
+   {
+    "a": "Constantine",
+    "b": "Yugoslavia",
+    "w": 66
+   },
+   {
+    "a": "Alexander",
+    "b": "Serbia",
+    "w": 65
+   },
+   {
+    "a": "Serbia",
+    "b": "Slav",
+    "w": 62
+   },
+   {
+    "a": "Austria",
+    "b": "Serbia",
+    "w": 62
+   },
+   {
+    "a": "Constantine",
+    "b": "Slav",
+    "w": 62
+   },
+   {
+    "a": "Belgrade",
+    "b": "Constantine",
+    "w": 60
+   },
+   {
+    "a": "Europe",
+    "b": "Slav",
+    "w": 52
+   },
+   {
+    "a": "Serbia",
+    "b": "Yugoslavia",
+    "w": 50
+   },
+   {
+    "a": "Slav",
+    "b": "Yugoslavia",
+    "w": 47
+   },
+   {
+    "a": "Belgrade",
+    "b": "Yugoslavia",
+    "w": 46
+   },
+   {
+    "a": "Alexander",
+    "b": "Belgrade",
+    "w": 45
+   },
+   {
+    "a": "Franz",
+    "b": "Sarajevo",
+    "w": 44
+   },
+   {
+    "a": "Europe",
+    "b": "Serbia",
+    "w": 43
+   },
+   {
+    "a": "Alexander",
+    "b": "Yugoslavia",
+    "w": 42
+   },
+   {
+    "a": "Austria",
+    "b": "Europe",
+    "w": 39
+   },
+   {
+    "a": "Austria",
+    "b": "Slav",
+    "w": 39
+   },
+   {
+    "a": "Austria",
+    "b": "Belgrade",
+    "w": 37
+   },
+   {
+    "a": "Constantine",
+    "b": "Serbia",
+    "w": 37
+   },
+   {
+    "a": "Constantine",
+    "b": "Sarajevo",
+    "w": 37
+   },
+   {
+    "a": "Europe",
+    "b": "Yugoslavia",
+    "w": 36
+   },
+   {
+    "a": "Constantine",
+    "b": "Europe",
+    "w": 35
+   },
+   {
+    "a": "Sarajevo",
+    "b": "Slav",
+    "w": 33
+   },
+   {
+    "a": "Franz",
+    "b": "Serbia",
+    "w": 33
+   },
+   {
+    "a": "Alexander",
+    "b": "Austria",
+    "w": 33
+   },
+   {
+    "a": "Austria",
+    "b": "Franz",
+    "w": 32
+   },
+   {
+    "a": "Belgrade",
+    "b": "Slav",
+    "w": 30
+   },
+   {
+    "a": "Franz",
+    "b": "Slav",
+    "w": 29
+   },
+   {
+    "a": "Alexander",
+    "b": "Slav",
+    "w": 29
+   },
+   {
+    "a": "Serbia",
+    "b": "Stephen",
+    "w": 29
+   },
+   {
+    "a": "Belgrade",
+    "b": "Europe",
+    "w": 27
+   },
+   {
+    "a": "Alexander",
+    "b": "Europe",
+    "w": 26
+   },
+   {
+    "a": "Belgrade",
+    "b": "Gerda",
+    "w": 26
+   },
+   {
+    "a": "Sarajevo",
+    "b": "Serbia",
+    "w": 25
+   },
+   {
+    "a": "Austria",
+    "b": "Yugoslavia",
+    "w": 25
+   },
+   {
+    "a": "Slav",
+    "b": "Stephen",
+    "w": 21
+   },
+   {
+    "a": "Alexander",
+    "b": "Constantine",
+    "w": 20
+   },
+   {
+    "a": "Gerda",
+    "b": "Slav",
+    "w": 20
+   },
+   {
+    "a": "Belgrade",
+    "b": "Sarajevo",
+    "w": 19
+   },
+   {
+    "a": "Austria",
+    "b": "Sarajevo",
+    "w": 19
+   },
+   {
+    "a": "Constantine",
+    "b": "Stephen",
+    "w": 19
+   },
+   {
+    "a": "Europe",
+    "b": "Franz",
+    "w": 18
+   },
+   {
+    "a": "Alexander",
+    "b": "Franz",
+    "w": 18
+   },
+   {
+    "a": "Europe",
+    "b": "Sarajevo",
+    "w": 18
+   },
+   {
+    "a": "Europe",
+    "b": "Gerda",
+    "w": 18
+   },
+   {
+    "a": "Alexander",
+    "b": "Sarajevo",
+    "w": 17
+   },
+   {
+    "a": "Austria",
+    "b": "Constantine",
+    "w": 17
+   },
+   {
+    "a": "Gerda",
+    "b": "Yugoslavia",
+    "w": 17
+   },
+   {
+    "a": "Sarajevo",
+    "b": "Yugoslavia",
+    "w": 16
+   },
+   {
+    "a": "Constantine",
+    "b": "Franz",
+    "w": 16
+   },
+   {
+    "a": "Belgrade",
+    "b": "Franz",
+    "w": 13
+   },
+   {
+    "a": "Alexander",
+    "b": "Stephen",
+    "w": 13
+   },
+   {
+    "a": "Europe",
+    "b": "Stephen",
+    "w": 13
+   },
+   {
+    "a": "Gerda",
+    "b": "Serbia",
+    "w": 13
+   },
+   {
+    "a": "Franz",
+    "b": "Yugoslavia",
+    "w": 10
+   },
+   {
+    "a": "Belgrade",
+    "b": "Stephen",
+    "w": 10
+   },
+   {
+    "a": "Austria",
+    "b": "Stephen",
+    "w": 10
+   },
+   {
+    "a": "Stephen",
+    "b": "Yugoslavia",
+    "w": 9
+   },
+   {
+    "a": "Sarajevo",
+    "b": "Stephen",
+    "w": 8
+   },
+   {
+    "a": "Franz",
+    "b": "Stephen",
+    "w": 7
+   },
+   {
+    "a": "Alexander",
+    "b": "Gerda",
+    "w": 7
+   },
+   {
+    "a": "Austria",
+    "b": "Gerda",
+    "w": 7
+   },
+   {
+    "a": "Gerda",
+    "b": "Sarajevo",
+    "w": 4
+   },
+   {
+    "a": "Franz",
+    "b": "Gerda",
+    "w": 4
+   },
+   {
+    "a": "Gerda",
+    "b": "Stephen",
+    "w": 3
+   }
+  ],
+  "slices": 10,
+  "method": "The most-named proper nouns in HathiTrust's per-page word counts (can include places). Two are linked when named on the same page 3+ times. Columns are tenths of the book."
+ }
+}

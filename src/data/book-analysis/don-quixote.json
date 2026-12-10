@@ -1,0 +1,750 @@
+{
+ "slug": "don-quixote",
+ "source": {
+  "name": "Project Gutenberg",
+  "id": 996,
+  "title": "Don Quixote",
+  "url": "https://www.gutenberg.org/ebooks/996"
+ },
+ "method": "full-text",
+ "auto": true,
+ "role": "page",
+ "label": null,
+ "words": 430835,
+ "sentences": 8690,
+ "hours_silent": 28.7,
+ "hours_aloud": 47.9,
+ "difficulty": {
+  "fk_grade": 19.4,
+  "words_per_sentence": 49.6,
+  "median_sentence": 40.0,
+  "long_sentence_share": 0.507,
+  "syllables_per_word": 1.33
+ },
+ "sentence_hist": [
+  0.0204,
+  0.0472,
+  0.0534,
+  0.0731,
+  0.0802,
+  0.0877,
+  0.1441,
+  0.1204,
+  0.3736
+ ],
+ "dialogue_share": 0.379,
+ "generated": "2026-12-10",
+ "vocabulary": {
+  "unique_words": 15918,
+  "ttr_1000": 0.41,
+  "rare_share": 0.0499,
+  "distinctive": [
+   {
+    "w": "errantry",
+    "n": 64
+   },
+   {
+    "w": "duenna",
+    "n": 68
+   },
+   {
+    "w": "enchanters",
+    "n": 62
+   },
+   {
+    "w": "goatherds",
+    "n": 18
+   },
+   {
+    "w": "maravedis",
+    "n": 12
+   },
+   {
+    "w": "goatherd",
+    "n": 45
+   },
+   {
+    "w": "brayed",
+    "n": 10
+   },
+   {
+    "w": "unexampled",
+    "n": 13
+   },
+   {
+    "w": "caparison",
+    "n": 12
+   },
+   {
+    "w": "veracious",
+    "n": 15
+   },
+   {
+    "w": "muleteer",
+    "n": 9
+   },
+   {
+    "w": "maledictions",
+    "n": 8
+   },
+   {
+    "w": "majordomo",
+    "n": 37
+   },
+   {
+    "w": "shouldst",
+    "n": 25
+   },
+   {
+    "w": "betook",
+    "n": 9
+   },
+   {
+    "w": "whoreson",
+    "n": 11
+   },
+   {
+    "w": "licentiate",
+    "n": 55
+   },
+   {
+    "w": "thinkest",
+    "n": 10
+   },
+   {
+    "w": "shepherdesses",
+    "n": 10
+   },
+   {
+    "w": "mayest",
+    "n": 36
+   },
+   {
+    "w": "girths",
+    "n": 9
+   },
+   {
+    "w": "sayest",
+    "n": 25
+   },
+   {
+    "w": "errant",
+    "n": 292
+   },
+   {
+    "w": "whereat",
+    "n": 13
+   }
+  ],
+  "words_to_know": [
+   {
+    "w": "curate",
+    "n": 302
+   },
+   {
+    "w": "errant",
+    "n": 292
+   },
+   {
+    "w": "squire",
+    "n": 236
+   },
+   {
+    "w": "chivalry",
+    "n": 161
+   },
+   {
+    "w": "thyself",
+    "n": 100
+   },
+   {
+    "w": "exclaimed",
+    "n": 99
+   },
+   {
+    "w": "damsel",
+    "n": 86
+   },
+   {
+    "w": "squires",
+    "n": 67
+   },
+   {
+    "w": "housekeeper",
+    "n": 67
+   },
+   {
+    "w": "renegade",
+    "n": 61
+   },
+   {
+    "w": "vanquished",
+    "n": 59
+   },
+   {
+    "w": "madman",
+    "n": 57
+   },
+   {
+    "w": "licentiate",
+    "n": 55
+   },
+   {
+    "w": "damsels",
+    "n": 55
+   },
+   {
+    "w": "wouldst",
+    "n": 49
+   },
+   {
+    "w": "galley",
+    "n": 48
+   },
+   {
+    "w": "enchantment",
+    "n": 48
+   },
+   {
+    "w": "reals",
+    "n": 47
+   },
+   {
+    "w": "knowest",
+    "n": 46
+   },
+   {
+    "w": "virtuous",
+    "n": 44
+   },
+   {
+    "w": "valour",
+    "n": 43
+   },
+   {
+    "w": "gallant",
+    "n": 43
+   },
+   {
+    "w": "canst",
+    "n": 43
+   },
+   {
+    "w": "shepherds",
+    "n": 41
+   },
+   {
+    "w": "misfortunes",
+    "n": 41
+   },
+   {
+    "w": "entreat",
+    "n": 41
+   },
+   {
+    "w": "uttered",
+    "n": 39
+   },
+   {
+    "w": "galleys",
+    "n": 38
+   },
+   {
+    "w": "bosom",
+    "n": 38
+   },
+   {
+    "w": "amazement",
+    "n": 38
+   }
+  ]
+ },
+ "chapters": [
+  {
+   "n": 1,
+   "label": "Whole book",
+   "title": null,
+   "words": 430835,
+   "aloud_min": 2872,
+   "silent_min": 1723
+  }
+ ],
+ "first_line": "The book cover and spine above and the images which follow were not part of the original Ormsby translation—they are taken from the 1880 edition of J.",
+ "arc": {
+  "points": [
+   -0.578,
+   -0.678,
+   -0.65,
+   -0.546,
+   -0.502,
+   -0.517,
+   -0.633,
+   -0.819,
+   -0.931,
+   -1.111,
+   -1.191,
+   -1.377,
+   -1.749,
+   -2.038,
+   -2.094,
+   -2.006,
+   -1.91,
+   -1.832,
+   -1.605,
+   -1.425,
+   -1.211,
+   -0.834,
+   -0.497,
+   -0.403,
+   -0.284,
+   -0.054,
+   0.19,
+   0.382,
+   0.538,
+   0.709,
+   0.864,
+   1.023,
+   1.281,
+   1.355,
+   1.362,
+   1.433,
+   1.42,
+   1.446,
+   1.401,
+   1.342,
+   1.346,
+   1.364,
+   1.476,
+   1.482,
+   1.373,
+   1.37,
+   1.386,
+   1.493,
+   1.554,
+   1.445,
+   1.241,
+   1.046,
+   0.923,
+   0.861,
+   0.735,
+   0.605,
+   0.433,
+   0.284,
+   0.263,
+   0.315,
+   0.402,
+   0.496,
+   0.524,
+   0.638,
+   0.671,
+   0.693,
+   0.68,
+   0.628,
+   0.556,
+   0.396,
+   0.326,
+   0.301,
+   0.164,
+   0.084,
+   -0.015,
+   -0.08,
+   -0.082,
+   -0.021,
+   0.06,
+   -0.013,
+   -0.111,
+   -0.15,
+   -0.171,
+   -0.177,
+   -0.193,
+   -0.314,
+   -0.533,
+   -0.671,
+   -0.755,
+   -0.795,
+   -0.841,
+   -0.958,
+   -1.049,
+   -1.121,
+   -1.143,
+   -1.1,
+   -1.117,
+   -1.12,
+   -1.15,
+   -1.206
+  ],
+  "chapter_marks": [
+   0.0
+  ],
+  "method": "VADER sentence sentiment, 100 equal slices, smoothed, z-scored"
+ },
+ "cast": {
+  "nodes": [
+   {
+    "id": "Quixote",
+    "mentions": 2188,
+    "first_chapter": 1,
+    "by_chapter": [
+     2188
+    ]
+   },
+   {
+    "id": "Sancho",
+    "mentions": 2145,
+    "first_chapter": 1,
+    "by_chapter": [
+     2145
+    ]
+   },
+   {
+    "id": "Dulcinea",
+    "mentions": 283,
+    "first_chapter": 1,
+    "by_chapter": [
+     283
+    ]
+   },
+   {
+    "id": "Panza",
+    "mentions": 237,
+    "first_chapter": 1,
+    "by_chapter": [
+     237
+    ]
+   },
+   {
+    "id": "Rocinante",
+    "mentions": 208,
+    "first_chapter": 1,
+    "by_chapter": [
+     208
+    ]
+   },
+   {
+    "id": "Toboso",
+    "mentions": 149,
+    "first_chapter": 1,
+    "by_chapter": [
+     149
+    ]
+   },
+   {
+    "id": "Mancha",
+    "mentions": 142,
+    "first_chapter": 1,
+    "by_chapter": [
+     142
+    ]
+   },
+   {
+    "id": "Camilla",
+    "mentions": 140,
+    "first_chapter": 1,
+    "by_chapter": [
+     140
+    ]
+   },
+   {
+    "id": "Lothario",
+    "mentions": 137,
+    "first_chapter": 1,
+    "by_chapter": [
+     137
+    ]
+   },
+   {
+    "id": "Anselmo",
+    "mentions": 136,
+    "first_chapter": 1,
+    "by_chapter": [
+     136
+    ]
+   },
+   {
+    "id": "Fernando",
+    "mentions": 133,
+    "first_chapter": 1,
+    "by_chapter": [
+     133
+    ]
+   },
+   {
+    "id": "Dapple",
+    "mentions": 118,
+    "first_chapter": 1,
+    "by_chapter": [
+     118
+    ]
+   },
+   {
+    "id": "Cervantes",
+    "mentions": 118,
+    "first_chapter": 1,
+    "by_chapter": [
+     118
+    ]
+   },
+   {
+    "id": "Spain",
+    "mentions": 103,
+    "first_chapter": 1,
+    "by_chapter": [
+     103
+    ]
+   }
+  ],
+  "edges": [
+   {
+    "a": "Quixote",
+    "b": "Sancho",
+    "w": 705
+   },
+   {
+    "a": "Panza",
+    "b": "Sancho",
+    "w": 198
+   },
+   {
+    "a": "Dulcinea",
+    "b": "Quixote",
+    "w": 155
+   },
+   {
+    "a": "Dulcinea",
+    "b": "Sancho",
+    "w": 131
+   },
+   {
+    "a": "Panza",
+    "b": "Quixote",
+    "w": 128
+   },
+   {
+    "a": "Mancha",
+    "b": "Quixote",
+    "w": 122
+   },
+   {
+    "a": "Quixote",
+    "b": "Rocinante",
+    "w": 118
+   },
+   {
+    "a": "Rocinante",
+    "b": "Sancho",
+    "w": 114
+   },
+   {
+    "a": "Dulcinea",
+    "b": "Toboso",
+    "w": 111
+   },
+   {
+    "a": "Quixote",
+    "b": "Toboso",
+    "w": 83
+   },
+   {
+    "a": "Dapple",
+    "b": "Sancho",
+    "w": 83
+   },
+   {
+    "a": "Sancho",
+    "b": "Toboso",
+    "w": 63
+   },
+   {
+    "a": "Dapple",
+    "b": "Quixote",
+    "w": 54
+   },
+   {
+    "a": "Anselmo",
+    "b": "Lothario",
+    "w": 45
+   },
+   {
+    "a": "Anselmo",
+    "b": "Camilla",
+    "w": 45
+   },
+   {
+    "a": "Mancha",
+    "b": "Sancho",
+    "w": 42
+   },
+   {
+    "a": "Camilla",
+    "b": "Lothario",
+    "w": 41
+   },
+   {
+    "a": "Cervantes",
+    "b": "Quixote",
+    "w": 36
+   },
+   {
+    "a": "Quixote",
+    "b": "Spain",
+    "w": 28
+   },
+   {
+    "a": "Dapple",
+    "b": "Rocinante",
+    "w": 28
+   },
+   {
+    "a": "Dulcinea",
+    "b": "Panza",
+    "w": 27
+   },
+   {
+    "a": "Dulcinea",
+    "b": "Mancha",
+    "w": 26
+   },
+   {
+    "a": "Fernando",
+    "b": "Quixote",
+    "w": 26
+   },
+   {
+    "a": "Mancha",
+    "b": "Toboso",
+    "w": 22
+   },
+   {
+    "a": "Mancha",
+    "b": "Panza",
+    "w": 21
+   },
+   {
+    "a": "Dulcinea",
+    "b": "Rocinante",
+    "w": 21
+   },
+   {
+    "a": "Panza",
+    "b": "Rocinante",
+    "w": 20
+   },
+   {
+    "a": "Cervantes",
+    "b": "Spain",
+    "w": 17
+   },
+   {
+    "a": "Sancho",
+    "b": "Spain",
+    "w": 17
+   },
+   {
+    "a": "Panza",
+    "b": "Toboso",
+    "w": 15
+   },
+   {
+    "a": "Dapple",
+    "b": "Panza",
+    "w": 15
+   },
+   {
+    "a": "Mancha",
+    "b": "Rocinante",
+    "w": 13
+   },
+   {
+    "a": "Fernando",
+    "b": "Sancho",
+    "w": 13
+   },
+   {
+    "a": "Rocinante",
+    "b": "Toboso",
+    "w": 11
+   },
+   {
+    "a": "Cervantes",
+    "b": "Sancho",
+    "w": 10
+   },
+   {
+    "a": "Mancha",
+    "b": "Spain",
+    "w": 9
+   },
+   {
+    "a": "Cervantes",
+    "b": "Panza",
+    "w": 7
+   },
+   {
+    "a": "Dapple",
+    "b": "Dulcinea",
+    "w": 7
+   },
+   {
+    "a": "Dapple",
+    "b": "Mancha",
+    "w": 6
+   },
+   {
+    "a": "Dulcinea",
+    "b": "Spain",
+    "w": 5
+   },
+   {
+    "a": "Fernando",
+    "b": "Panza",
+    "w": 4
+   },
+   {
+    "a": "Dapple",
+    "b": "Toboso",
+    "w": 4
+   },
+   {
+    "a": "Cervantes",
+    "b": "Dulcinea",
+    "w": 3
+   },
+   {
+    "a": "Dapple",
+    "b": "Spain",
+    "w": 3
+   },
+   {
+    "a": "Panza",
+    "b": "Spain",
+    "w": 3
+   },
+   {
+    "a": "Fernando",
+    "b": "Rocinante",
+    "w": 3
+   },
+   {
+    "a": "Spain",
+    "b": "Toboso",
+    "w": 3
+   },
+   {
+    "a": "Cervantes",
+    "b": "Mancha",
+    "w": 2
+   },
+   {
+    "a": "Fernando",
+    "b": "Spain",
+    "w": 2
+   },
+   {
+    "a": "Rocinante",
+    "b": "Spain",
+    "w": 2
+   }
+  ],
+  "method": "Name mentions; two characters are linked when named in the same paragraph (2+ times). Names found automatically: the most-named capitalised words, which can include places."
+ }
+}

@@ -1,0 +1,945 @@
+{
+ "slug": "the-house-of-mirth",
+ "source": {
+  "name": "Project Gutenberg",
+  "id": 284,
+  "title": "The House of Mirth",
+  "url": "https://www.gutenberg.org/ebooks/284"
+ },
+ "method": "full-text",
+ "auto": true,
+ "role": "page",
+ "label": null,
+ "words": 131229,
+ "sentences": 5673,
+ "hours_silent": 8.7,
+ "hours_aloud": 14.6,
+ "difficulty": {
+  "fk_grade": 9.9,
+  "words_per_sentence": 23.1,
+  "median_sentence": 20,
+  "long_sentence_share": 0.144,
+  "syllables_per_word": 1.4
+ },
+ "sentence_hist": [
+  0.0714,
+  0.1509,
+  0.1558,
+  0.1364,
+  0.1181,
+  0.092,
+  0.1408,
+  0.0758,
+  0.0587
+ ],
+ "dialogue_share": 0.259,
+ "generated": "2026-12-10",
+ "vocabulary": {
+  "unique_words": 10471,
+  "ttr_1000": 0.455,
+  "rare_share": 0.0448,
+  "distinctive": [
+   {
+    "w": "unwonted",
+    "n": 9
+   },
+   {
+    "w": "dulness",
+    "n": 10
+   },
+   {
+    "w": "spangles",
+    "n": 8
+   },
+   {
+    "w": "hansom",
+    "n": 12
+   },
+   {
+    "w": "nearness",
+    "n": 11
+   },
+   {
+    "w": "interposed",
+    "n": 8
+   },
+   {
+    "w": "confidences",
+    "n": 8
+   },
+   {
+    "w": "murmured",
+    "n": 15
+   },
+   {
+    "w": "roused",
+    "n": 16
+   },
+   {
+    "w": "exclaimed",
+    "n": 37
+   },
+   {
+    "w": "daresay",
+    "n": 10
+   },
+   {
+    "w": "weariness",
+    "n": 12
+   },
+   {
+    "w": "paused",
+    "n": 62
+   },
+   {
+    "w": "throng",
+    "n": 13
+   },
+   {
+    "w": "lingered",
+    "n": 16
+   },
+   {
+    "w": "shrank",
+    "n": 14
+   },
+   {
+    "w": "odious",
+    "n": 9
+   },
+   {
+    "w": "dingy",
+    "n": 10
+   },
+   {
+    "w": "murmur",
+    "n": 12
+   },
+   {
+    "w": "rejoined",
+    "n": 15
+   },
+   {
+    "w": "countenance",
+    "n": 11
+   },
+   {
+    "w": "glanced",
+    "n": 20
+   },
+   {
+    "w": "leaned",
+    "n": 33
+   },
+   {
+    "w": "tinge",
+    "n": 8
+   }
+  ],
+  "words_to_know": [
+   {
+    "w": "exclaimed",
+    "n": 37
+   },
+   {
+    "w": "glanced",
+    "n": 20
+   },
+   {
+    "w": "agreeable",
+    "n": 17
+   },
+   {
+    "w": "shabby",
+    "n": 16
+   },
+   {
+    "w": "roused",
+    "n": 16
+   },
+   {
+    "w": "lingered",
+    "n": 16
+   },
+   {
+    "w": "rejoined",
+    "n": 15
+   },
+   {
+    "w": "murmured",
+    "n": 15
+   },
+   {
+    "w": "flushed",
+    "n": 15
+   },
+   {
+    "w": "shrank",
+    "n": 14
+   },
+   {
+    "w": "momentary",
+    "n": 14
+   },
+   {
+    "w": "hitherto",
+    "n": 14
+   },
+   {
+    "w": "fancied",
+    "n": 14
+   },
+   {
+    "w": "throng",
+    "n": 13
+   },
+   {
+    "w": "puzzled",
+    "n": 13
+   },
+   {
+    "w": "hearth",
+    "n": 13
+   },
+   {
+    "w": "dreary",
+    "n": 13
+   },
+   {
+    "w": "weariness",
+    "n": 12
+   },
+   {
+    "w": "murmur",
+    "n": 12
+   },
+   {
+    "w": "hansom",
+    "n": 12
+   },
+   {
+    "w": "ugliness",
+    "n": 11
+   },
+   {
+    "w": "nearness",
+    "n": 11
+   },
+   {
+    "w": "horrid",
+    "n": 11
+   },
+   {
+    "w": "countenance",
+    "n": 11
+   },
+   {
+    "w": "sleepless",
+    "n": 10
+   },
+   {
+    "w": "shone",
+    "n": 10
+   },
+   {
+    "w": "omnibus",
+    "n": 10
+   },
+   {
+    "w": "instinctive",
+    "n": 10
+   },
+   {
+    "w": "gazing",
+    "n": 10
+   },
+   {
+    "w": "dingy",
+    "n": 10
+   }
+  ]
+ },
+ "chapters": [
+  {
+   "n": 1,
+   "label": "Whole book",
+   "title": null,
+   "words": 131229,
+   "aloud_min": 875,
+   "silent_min": 525
+  }
+ ],
+ "first_line": "Selden paused in surprise.",
+ "arc": {
+  "points": [
+   1.076,
+   0.903,
+   0.747,
+   0.596,
+   0.473,
+   0.28,
+   0.055,
+   -0.144,
+   -0.262,
+   -0.307,
+   -0.18,
+   -0.002,
+   0.225,
+   0.46,
+   0.67,
+   0.841,
+   1.046,
+   1.279,
+   1.511,
+   1.613,
+   1.65,
+   1.66,
+   1.645,
+   1.634,
+   1.644,
+   1.708,
+   1.631,
+   1.458,
+   1.279,
+   1.139,
+   0.962,
+   0.893,
+   0.976,
+   1.104,
+   1.058,
+   1.037,
+   0.979,
+   1.043,
+   1.143,
+   1.321,
+   1.377,
+   1.149,
+   0.825,
+   0.518,
+   0.269,
+   0.207,
+   -0.071,
+   -0.407,
+   -0.757,
+   -1.114,
+   -1.201,
+   -1.176,
+   -1.078,
+   -0.992,
+   -1.079,
+   -1.067,
+   -1.02,
+   -1.017,
+   -0.972,
+   -1.096,
+   -1.28,
+   -1.348,
+   -1.348,
+   -1.17,
+   -0.906,
+   -0.709,
+   -0.481,
+   -0.23,
+   0.117,
+   0.5,
+   0.69,
+   0.68,
+   0.487,
+   0.208,
+   0.017,
+   -0.148,
+   -0.376,
+   -0.614,
+   -0.901,
+   -1.113,
+   -1.149,
+   -1.076,
+   -1.018,
+   -1.027,
+   -1.103,
+   -1.127,
+   -1.245,
+   -1.273,
+   -1.231,
+   -1.262,
+   -1.326,
+   -1.307,
+   -1.236,
+   -1.113,
+   -0.967,
+   -0.716,
+   -0.619,
+   -0.582,
+   -0.49,
+   -0.354
+  ],
+  "chapter_marks": [
+   0.0
+  ],
+  "method": "VADER sentence sentiment, 100 equal slices, smoothed, z-scored"
+ },
+ "cast": {
+  "nodes": [
+   {
+    "id": "Lily",
+    "mentions": 807,
+    "first_chapter": 1,
+    "by_chapter": [
+     807
+    ]
+   },
+   {
+    "id": "Selden",
+    "mentions": 318,
+    "first_chapter": 1,
+    "by_chapter": [
+     318
+    ]
+   },
+   {
+    "id": "Bart",
+    "mentions": 281,
+    "first_chapter": 1,
+    "by_chapter": [
+     281
+    ]
+   },
+   {
+    "id": "Gerty",
+    "mentions": 204,
+    "first_chapter": 1,
+    "by_chapter": [
+     204
+    ]
+   },
+   {
+    "id": "Trenor",
+    "mentions": 194,
+    "first_chapter": 1,
+    "by_chapter": [
+     194
+    ]
+   },
+   {
+    "id": "Dorset",
+    "mentions": 162,
+    "first_chapter": 1,
+    "by_chapter": [
+     162
+    ]
+   },
+   {
+    "id": "Rosedale",
+    "mentions": 144,
+    "first_chapter": 1,
+    "by_chapter": [
+     144
+    ]
+   },
+   {
+    "id": "Bertha",
+    "mentions": 111,
+    "first_chapter": 1,
+    "by_chapter": [
+     111
+    ]
+   },
+   {
+    "id": "Stepney",
+    "mentions": 89,
+    "first_chapter": 1,
+    "by_chapter": [
+     89
+    ]
+   },
+   {
+    "id": "Van",
+    "mentions": 88,
+    "first_chapter": 1,
+    "by_chapter": [
+     88
+    ]
+   },
+   {
+    "id": "Farish",
+    "mentions": 71,
+    "first_chapter": 1,
+    "by_chapter": [
+     71
+    ]
+   },
+   {
+    "id": "Judy",
+    "mentions": 64,
+    "first_chapter": 1,
+    "by_chapter": [
+     64
+    ]
+   },
+   {
+    "id": "Bellomont",
+    "mentions": 63,
+    "first_chapter": 1,
+    "by_chapter": [
+     63
+    ]
+   },
+   {
+    "id": "Gus",
+    "mentions": 52,
+    "first_chapter": 1,
+    "by_chapter": [
+     52
+    ]
+   }
+  ],
+  "edges": [
+   {
+    "a": "Bart",
+    "b": "Lily",
+    "w": 106
+   },
+   {
+    "a": "Lily",
+    "b": "Selden",
+    "w": 75
+   },
+   {
+    "a": "Gerty",
+    "b": "Lily",
+    "w": 70
+   },
+   {
+    "a": "Lily",
+    "b": "Trenor",
+    "w": 65
+   },
+   {
+    "a": "Bart",
+    "b": "Selden",
+    "w": 55
+   },
+   {
+    "a": "Dorset",
+    "b": "Lily",
+    "w": 55
+   },
+   {
+    "a": "Lily",
+    "b": "Rosedale",
+    "w": 47
+   },
+   {
+    "a": "Bertha",
+    "b": "Dorset",
+    "w": 42
+   },
+   {
+    "a": "Farish",
+    "b": "Gerty",
+    "w": 40
+   },
+   {
+    "a": "Lily",
+    "b": "Stepney",
+    "w": 40
+   },
+   {
+    "a": "Farish",
+    "b": "Lily",
+    "w": 38
+   },
+   {
+    "a": "Lily",
+    "b": "Van",
+    "w": 34
+   },
+   {
+    "a": "Bertha",
+    "b": "Lily",
+    "w": 34
+   },
+   {
+    "a": "Gus",
+    "b": "Trenor",
+    "w": 33
+   },
+   {
+    "a": "Gerty",
+    "b": "Selden",
+    "w": 33
+   },
+   {
+    "a": "Bart",
+    "b": "Gerty",
+    "w": 32
+   },
+   {
+    "a": "Dorset",
+    "b": "Selden",
+    "w": 31
+   },
+   {
+    "a": "Bart",
+    "b": "Trenor",
+    "w": 30
+   },
+   {
+    "a": "Judy",
+    "b": "Trenor",
+    "w": 30
+   },
+   {
+    "a": "Judy",
+    "b": "Lily",
+    "w": 28
+   },
+   {
+    "a": "Bart",
+    "b": "Dorset",
+    "w": 25
+   },
+   {
+    "a": "Bellomont",
+    "b": "Lily",
+    "w": 22
+   },
+   {
+    "a": "Rosedale",
+    "b": "Trenor",
+    "w": 22
+   },
+   {
+    "a": "Bart",
+    "b": "Rosedale",
+    "w": 18
+   },
+   {
+    "a": "Bertha",
+    "b": "Selden",
+    "w": 18
+   },
+   {
+    "a": "Gus",
+    "b": "Lily",
+    "w": 17
+   },
+   {
+    "a": "Selden",
+    "b": "Trenor",
+    "w": 16
+   },
+   {
+    "a": "Rosedale",
+    "b": "Selden",
+    "w": 16
+   },
+   {
+    "a": "Bellomont",
+    "b": "Trenor",
+    "w": 16
+   },
+   {
+    "a": "Dorset",
+    "b": "Trenor",
+    "w": 16
+   },
+   {
+    "a": "Bart",
+    "b": "Van",
+    "w": 15
+   },
+   {
+    "a": "Stepney",
+    "b": "Van",
+    "w": 15
+   },
+   {
+    "a": "Bart",
+    "b": "Farish",
+    "w": 13
+   },
+   {
+    "a": "Bart",
+    "b": "Bellomont",
+    "w": 12
+   },
+   {
+    "a": "Trenor",
+    "b": "Van",
+    "w": 12
+   },
+   {
+    "a": "Bellomont",
+    "b": "Judy",
+    "w": 12
+   },
+   {
+    "a": "Bart",
+    "b": "Bertha",
+    "w": 12
+   },
+   {
+    "a": "Gerty",
+    "b": "Trenor",
+    "w": 11
+   },
+   {
+    "a": "Dorset",
+    "b": "Rosedale",
+    "w": 11
+   },
+   {
+    "a": "Bellomont",
+    "b": "Selden",
+    "w": 10
+   },
+   {
+    "a": "Bart",
+    "b": "Stepney",
+    "w": 10
+   },
+   {
+    "a": "Rosedale",
+    "b": "Van",
+    "w": 10
+   },
+   {
+    "a": "Selden",
+    "b": "Van",
+    "w": 10
+   },
+   {
+    "a": "Farish",
+    "b": "Selden",
+    "w": 10
+   },
+   {
+    "a": "Bertha",
+    "b": "Trenor",
+    "w": 9
+   },
+   {
+    "a": "Bart",
+    "b": "Judy",
+    "w": 9
+   },
+   {
+    "a": "Bellomont",
+    "b": "Rosedale",
+    "w": 8
+   },
+   {
+    "a": "Rosedale",
+    "b": "Stepney",
+    "w": 8
+   },
+   {
+    "a": "Stepney",
+    "b": "Trenor",
+    "w": 8
+   },
+   {
+    "a": "Dorset",
+    "b": "Judy",
+    "w": 8
+   },
+   {
+    "a": "Gus",
+    "b": "Van",
+    "w": 7
+   },
+   {
+    "a": "Farish",
+    "b": "Stepney",
+    "w": 7
+   },
+   {
+    "a": "Judy",
+    "b": "Rosedale",
+    "w": 6
+   },
+   {
+    "a": "Farish",
+    "b": "Trenor",
+    "w": 6
+   },
+   {
+    "a": "Gerty",
+    "b": "Stepney",
+    "w": 6
+   },
+   {
+    "a": "Bertha",
+    "b": "Rosedale",
+    "w": 6
+   },
+   {
+    "a": "Judy",
+    "b": "Van",
+    "w": 5
+   },
+   {
+    "a": "Judy",
+    "b": "Stepney",
+    "w": 5
+   },
+   {
+    "a": "Bertha",
+    "b": "Judy",
+    "w": 5
+   },
+   {
+    "a": "Gus",
+    "b": "Stepney",
+    "w": 5
+   },
+   {
+    "a": "Dorset",
+    "b": "Van",
+    "w": 5
+   },
+   {
+    "a": "Bellomont",
+    "b": "Dorset",
+    "w": 5
+   },
+   {
+    "a": "Gus",
+    "b": "Judy",
+    "w": 5
+   },
+   {
+    "a": "Bellomont",
+    "b": "Van",
+    "w": 4
+   },
+   {
+    "a": "Dorset",
+    "b": "Stepney",
+    "w": 4
+   },
+   {
+    "a": "Bellomont",
+    "b": "Stepney",
+    "w": 4
+   },
+   {
+    "a": "Selden",
+    "b": "Stepney",
+    "w": 4
+   },
+   {
+    "a": "Farish",
+    "b": "Van",
+    "w": 4
+   },
+   {
+    "a": "Bellomont",
+    "b": "Gus",
+    "w": 3
+   },
+   {
+    "a": "Bertha",
+    "b": "Gus",
+    "w": 3
+   },
+   {
+    "a": "Bellomont",
+    "b": "Bertha",
+    "w": 3
+   },
+   {
+    "a": "Gerty",
+    "b": "Van",
+    "w": 3
+   },
+   {
+    "a": "Gerty",
+    "b": "Gus",
+    "w": 3
+   },
+   {
+    "a": "Gus",
+    "b": "Rosedale",
+    "w": 3
+   },
+   {
+    "a": "Bart",
+    "b": "Gus",
+    "w": 3
+   },
+   {
+    "a": "Dorset",
+    "b": "Gus",
+    "w": 3
+   },
+   {
+    "a": "Bellomont",
+    "b": "Gerty",
+    "w": 3
+   },
+   {
+    "a": "Gerty",
+    "b": "Rosedale",
+    "w": 3
+   },
+   {
+    "a": "Bertha",
+    "b": "Van",
+    "w": 2
+   },
+   {
+    "a": "Bertha",
+    "b": "Stepney",
+    "w": 2
+   },
+   {
+    "a": "Farish",
+    "b": "Gus",
+    "w": 2
+   },
+   {
+    "a": "Farish",
+    "b": "Rosedale",
+    "w": 2
+   },
+   {
+    "a": "Gus",
+    "b": "Selden",
+    "w": 2
+   },
+   {
+    "a": "Bellomont",
+    "b": "Farish",
+    "w": 2
+   },
+   {
+    "a": "Dorset",
+    "b": "Gerty",
+    "w": 2
+   },
+   {
+    "a": "Bertha",
+    "b": "Farish",
+    "w": 2
+   },
+   {
+    "a": "Dorset",
+    "b": "Farish",
+    "w": 2
+   },
+   {
+    "a": "Gerty",
+    "b": "Judy",
+    "w": 2
+   },
+   {
+    "a": "Farish",
+    "b": "Judy",
+    "w": 2
+   }
+  ],
+  "method": "Name mentions; two characters are linked when named in the same paragraph (2+ times). Names found automatically: the most-named capitalised words, which can include places."
+ }
+}

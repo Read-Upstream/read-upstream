@@ -1,0 +1,318 @@
+{
+ "slug": "mercy-watson-to-the-rescue-mercy-watson-book-1",
+ "source": {
+  "name": "HathiTrust",
+  "id": "mdp.39015063285079",
+  "title": "Mercy Watson to the rescue /",
+  "url": "https://babel.hathitrust.org/cgi/pt?id=mdp.39015063285079",
+  "edition": "2005"
+ },
+ "method": "word-counts",
+ "auto": true,
+ "role": "page",
+ "label": null,
+ "words": 2468,
+ "sentences": 404,
+ "pages": 81,
+ "hours_silent": 0.2,
+ "hours_aloud": 0.3,
+ "difficulty": {
+  "fk_grade": 3.1,
+  "words_per_sentence": 6.1,
+  "median_sentence": null,
+  "long_sentence_share": null,
+  "syllables_per_word": 1.38
+ },
+ "dialogue_share": null,
+ "generated": "2026-12-10",
+ "vocabulary": {
+  "unique_words": 688,
+  "ttr_1000": 0.347,
+  "rare_share": 0.0531,
+  "distinctive": [
+   {
+    "w": "shouted",
+    "n": 12
+   },
+   {
+    "w": "toast",
+    "n": 18
+   },
+   {
+    "w": "pigs",
+    "n": 8
+   },
+   {
+    "w": "opinion",
+    "n": 8
+   },
+   {
+    "w": "fire",
+    "n": 9
+   }
+  ],
+  "words_to_know": [
+   {
+    "w": "porcine",
+    "n": 4
+   },
+   {
+    "w": "buttered",
+    "n": 4
+   },
+   {
+    "w": "sniffed",
+    "n": 3
+   }
+  ]
+ },
+ "arc": {
+  "points": [
+   -1.072,
+   -0.792,
+   -0.592,
+   -0.395,
+   -0.173,
+   0.341,
+   0.86,
+   1.175,
+   1.394,
+   1.723,
+   1.942,
+   2.212,
+   2.379,
+   2.499,
+   2.433,
+   2.379,
+   2.254,
+   2.058,
+   1.706,
+   1.284,
+   0.809,
+   0.441,
+   -0.039,
+   -0.432,
+   -0.787,
+   -0.962,
+   -0.96,
+   -0.879,
+   -0.716,
+   -0.521,
+   -0.418,
+   -0.149,
+   0.133,
+   0.305,
+   0.331,
+   0.158,
+   -0.016,
+   -0.161,
+   -0.414,
+   -0.535,
+   -0.84,
+   -1.15,
+   -1.322,
+   -1.432,
+   -1.3,
+   -1.14,
+   -1.036,
+   -0.929,
+   -0.99,
+   -0.913,
+   -0.835,
+   -0.871,
+   -0.806,
+   -0.975,
+   -1.149,
+   -1.206,
+   -1.112,
+   -0.9,
+   -0.72,
+   -0.539,
+   -0.436,
+   -0.445,
+   -0.351,
+   -0.287,
+   -0.401,
+   -0.561,
+   -0.73,
+   -0.899,
+   -0.974,
+   -0.771,
+   -0.575,
+   -0.379,
+   -0.131,
+   0.206,
+   0.495,
+   0.784,
+   1.072,
+   1.253,
+   1.172,
+   1.15,
+   1.127,
+   0.966,
+   0.908,
+   0.858,
+   0.687,
+   0.515,
+   0.374,
+   0.328,
+   0.166,
+   0.005,
+   0.021,
+   -0.167,
+   -0.323,
+   -0.354,
+   -0.346,
+   -0.471,
+   -0.536,
+   -0.513,
+   -0.482,
+   -0.594
+  ],
+  "chapter_marks": [],
+  "method": "VADER word sentiment on each page's word counts (no text), 100 equal slices, smoothed, z-scored"
+ },
+ "cast": {
+  "nodes": [
+   {
+    "id": "Watson",
+    "mentions": 71,
+    "first_chapter": 1,
+    "by_chapter": [
+     5,
+     13,
+     15,
+     2,
+     0,
+     0,
+     10,
+     8,
+     14,
+     4
+    ]
+   },
+   {
+    "id": "Baby",
+    "mentions": 37,
+    "first_chapter": 4,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     14,
+     9,
+     10,
+     1,
+     3,
+     0,
+     0
+    ]
+   },
+   {
+    "id": "Eugenia",
+    "mentions": 34,
+    "first_chapter": 4,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     4,
+     13,
+     9,
+     4,
+     3,
+     1,
+     0
+    ]
+   },
+   {
+    "id": "Lorenzo",
+    "mentions": 18,
+    "first_chapter": 6,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     9,
+     6,
+     2,
+     1,
+     0
+    ]
+   },
+   {
+    "id": "Ned",
+    "mentions": 15,
+    "first_chapter": 6,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     7,
+     5,
+     2,
+     1,
+     0
+    ]
+   }
+  ],
+  "edges": [
+   {
+    "a": "Baby",
+    "b": "Eugenia",
+    "w": 12
+   },
+   {
+    "a": "Lorenzo",
+    "b": "Ned",
+    "w": 10
+   },
+   {
+    "a": "Eugenia",
+    "b": "Lorenzo",
+    "w": 6
+   },
+   {
+    "a": "Lorenzo",
+    "b": "Watson",
+    "w": 6
+   },
+   {
+    "a": "Eugenia",
+    "b": "Ned",
+    "w": 5
+   },
+   {
+    "a": "Ned",
+    "b": "Watson",
+    "w": 5
+   },
+   {
+    "a": "Eugenia",
+    "b": "Watson",
+    "w": 5
+   },
+   {
+    "a": "Baby",
+    "b": "Lorenzo",
+    "w": 4
+   },
+   {
+    "a": "Baby",
+    "b": "Ned",
+    "w": 4
+   },
+   {
+    "a": "Baby",
+    "b": "Watson",
+    "w": 3
+   }
+  ],
+  "slices": 10,
+  "method": "The most-named proper nouns in HathiTrust's per-page word counts (can include places). Two are linked when named on the same page 3+ times. Columns are tenths of the book."
+ }
+}

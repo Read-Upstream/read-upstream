@@ -1,0 +1,771 @@
+{
+ "slug": "goodbye-to-all-that",
+ "source": {
+  "name": "HathiTrust",
+  "id": "mdp.39015008187141",
+  "title": "Goodbye to all that.",
+  "url": "https://babel.hathitrust.org/cgi/pt?id=mdp.39015008187141",
+  "edition": "1957"
+ },
+ "method": "word-counts",
+ "auto": true,
+ "role": "page",
+ "label": null,
+ "words": 122996,
+ "sentences": 6726,
+ "pages": 331,
+ "hours_silent": 8.2,
+ "hours_aloud": 13.7,
+ "difficulty": {
+  "fk_grade": 8.3,
+  "words_per_sentence": 18.3,
+  "median_sentence": null,
+  "long_sentence_share": null,
+  "syllables_per_word": 1.42
+ },
+ "dialogue_share": null,
+ "generated": "2026-12-10",
+ "vocabulary": {
+  "unique_words": 11227,
+  "ttr_1000": 0.464,
+  "rare_share": 0.032,
+  "distinctive": [
+   {
+    "w": "musketry",
+    "n": 9
+   },
+   {
+    "w": "billets",
+    "n": 27
+   },
+   {
+    "w": "housemaster",
+    "n": 8
+   },
+   {
+    "w": "billeted",
+    "n": 16
+   },
+   {
+    "w": "demobilization",
+    "n": 12
+   },
+   {
+    "w": "regimental",
+    "n": 46
+   },
+   {
+    "w": "battalion",
+    "n": 279
+   },
+   {
+    "w": "trenches",
+    "n": 126
+   },
+   {
+    "w": "battalions",
+    "n": 50
+   },
+   {
+    "w": "sentries",
+    "n": 18
+   },
+   {
+    "w": "adjutant",
+    "n": 42
+   },
+   {
+    "w": "trench",
+    "n": 156
+   },
+   {
+    "w": "parapet",
+    "n": 17
+   },
+   {
+    "w": "billet",
+    "n": 17
+   },
+   {
+    "w": "saluted",
+    "n": 13
+   },
+   {
+    "w": "bloods",
+    "n": 20
+   },
+   {
+    "w": "gramophone",
+    "n": 9
+   },
+   {
+    "w": "platoon",
+    "n": 50
+   },
+   {
+    "w": "peacetime",
+    "n": 15
+   },
+   {
+    "w": "traverses",
+    "n": 8
+   },
+   {
+    "w": "headmaster",
+    "n": 26
+   },
+   {
+    "w": "stretcher",
+    "n": 22
+   },
+   {
+    "w": "sentry",
+    "n": 14
+   },
+   {
+    "w": "shelling",
+    "n": 17
+   }
+  ],
+  "words_to_know": [
+   {
+    "w": "battalions",
+    "n": 50
+   },
+   {
+    "w": "regimental",
+    "n": 46
+   },
+   {
+    "w": "adjutant",
+    "n": 42
+   },
+   {
+    "w": "billets",
+    "n": 27
+   },
+   {
+    "w": "headmaster",
+    "n": 26
+   },
+   {
+    "w": "stretcher",
+    "n": 22
+   },
+   {
+    "w": "bloods",
+    "n": 20
+   },
+   {
+    "w": "sentries",
+    "n": 18
+   },
+   {
+    "w": "shelling",
+    "n": 17
+   },
+   {
+    "w": "parapet",
+    "n": 17
+   },
+   {
+    "w": "billet",
+    "n": 17
+   },
+   {
+    "w": "billeted",
+    "n": 16
+   },
+   {
+    "w": "rations",
+    "n": 15
+   },
+   {
+    "w": "peacetime",
+    "n": 15
+   },
+   {
+    "w": "sentry",
+    "n": 14
+   },
+   {
+    "w": "saluted",
+    "n": 13
+   },
+   {
+    "w": "shillings",
+    "n": 12
+   },
+   {
+    "w": "ration",
+    "n": 12
+   },
+   {
+    "w": "divisional",
+    "n": 12
+   },
+   {
+    "w": "demobilization",
+    "n": 12
+   },
+   {
+    "w": "barbed",
+    "n": 12
+   },
+   {
+    "w": "quartermaster",
+    "n": 11
+   },
+   {
+    "w": "hurried",
+    "n": 10
+   },
+   {
+    "w": "chaps",
+    "n": 10
+   },
+   {
+    "w": "bayonet",
+    "n": 10
+   },
+   {
+    "w": "tunic",
+    "n": 9
+   },
+   {
+    "w": "sniping",
+    "n": 9
+   },
+   {
+    "w": "mortars",
+    "n": 9
+   },
+   {
+    "w": "hitherto",
+    "n": 9
+   },
+   {
+    "w": "gramophone",
+    "n": 9
+   }
+  ]
+ },
+ "arc": {
+  "points": [
+   1.074,
+   1.102,
+   1.142,
+   1.18,
+   1.173,
+   1.121,
+   1.113,
+   1.175,
+   1.175,
+   1.152,
+   1.092,
+   0.98,
+   0.838,
+   0.762,
+   0.71,
+   0.596,
+   0.41,
+   0.21,
+   0.007,
+   -0.141,
+   -0.283,
+   -0.424,
+   -0.619,
+   -0.818,
+   -0.995,
+   -1.107,
+   -1.179,
+   -1.227,
+   -1.31,
+   -1.318,
+   -1.293,
+   -1.249,
+   -1.195,
+   -1.093,
+   -1.017,
+   -0.912,
+   -0.834,
+   -0.76,
+   -0.77,
+   -0.823,
+   -0.885,
+   -0.941,
+   -1.056,
+   -1.149,
+   -1.234,
+   -1.274,
+   -1.325,
+   -1.295,
+   -1.199,
+   -1.083,
+   -0.967,
+   -0.803,
+   -0.676,
+   -0.641,
+   -0.643,
+   -0.589,
+   -0.596,
+   -0.65,
+   -0.687,
+   -0.687,
+   -0.704,
+   -0.734,
+   -0.711,
+   -0.646,
+   -0.596,
+   -0.495,
+   -0.367,
+   -0.267,
+   -0.242,
+   -0.248,
+   -0.136,
+   0.0,
+   0.085,
+   0.133,
+   0.123,
+   0.103,
+   0.084,
+   0.108,
+   0.208,
+   0.2,
+   0.182,
+   0.213,
+   0.261,
+   0.375,
+   0.474,
+   0.614,
+   0.781,
+   0.887,
+   1.046,
+   1.21,
+   1.345,
+   1.5,
+   1.61,
+   1.771,
+   1.911,
+   2.01,
+   2.082,
+   2.136,
+   2.18,
+   2.249
+  ],
+  "chapter_marks": [],
+  "method": "VADER word sentiment on each page's word counts (no text), 100 equal slices, smoothed, z-scored"
+ },
+ "cast": {
+  "nodes": [
+   {
+    "id": "France",
+    "mentions": 92,
+    "first_chapter": 1,
+    "by_chapter": [
+     2,
+     2,
+     18,
+     7,
+     5,
+     4,
+     12,
+     31,
+     10,
+     1
+    ]
+   },
+   {
+    "id": "Siegfried",
+    "mentions": 91,
+    "first_chapter": 1,
+    "by_chapter": [
+     4,
+     0,
+     0,
+     0,
+     0,
+     9,
+     22,
+     38,
+     16,
+     2
+    ]
+   },
+   {
+    "id": "Nancy",
+    "mentions": 85,
+    "first_chapter": 8,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     18,
+     46,
+     21
+    ]
+   },
+   {
+    "id": "Welch",
+    "mentions": 84,
+    "first_chapter": 1,
+    "by_chapter": [
+     3,
+     0,
+     26,
+     14,
+     17,
+     0,
+     14,
+     5,
+     3,
+     2
+    ]
+   },
+   {
+    "id": "Graves",
+    "mentions": 61,
+    "first_chapter": 1,
+    "by_chapter": [
+     26,
+     9,
+     2,
+     3,
+     3,
+     2,
+     6,
+     1,
+     6,
+     3
+    ]
+   },
+   {
+    "id": "Oxford",
+    "mentions": 57,
+    "first_chapter": 1,
+    "by_chapter": [
+     4,
+     4,
+     1,
+     0,
+     1,
+     0,
+     0,
+     12,
+     22,
+     13
+    ]
+   },
+   {
+    "id": "Welsh",
+    "mentions": 56,
+    "first_chapter": 2,
+    "by_chapter": [
+     0,
+     4,
+     14,
+     14,
+     6,
+     7,
+     4,
+     3,
+     4,
+     0
+    ]
+   },
+   {
+    "id": "England",
+    "mentions": 51,
+    "first_chapter": 1,
+    "by_chapter": [
+     11,
+     1,
+     3,
+     1,
+     2,
+     4,
+     7,
+     11,
+     6,
+     5
+    ]
+   },
+   {
+    "id": "Charterhouse",
+    "mentions": 48,
+    "first_chapter": 1,
+    "by_chapter": [
+     8,
+     28,
+     3,
+     3,
+     0,
+     1,
+     0,
+     1,
+     1,
+     3
+    ]
+   },
+   {
+    "id": "Thomas",
+    "mentions": 41,
+    "first_chapter": 1,
+    "by_chapter": [
+     4,
+     0,
+     2,
+     3,
+     21,
+     3,
+     1,
+     3,
+     3,
+     1
+    ]
+   },
+   {
+    "id": "Lawrence",
+    "mentions": 40,
+    "first_chapter": 1,
+    "by_chapter": [
+     2,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     34,
+     4
+    ]
+   },
+   {
+    "id": "Egypt",
+    "mentions": 35,
+    "first_chapter": 3,
+    "by_chapter": [
+     0,
+     0,
+     3,
+     0,
+     0,
+     0,
+     0,
+     2,
+     2,
+     28
+    ]
+   }
+  ],
+  "edges": [
+   {
+    "a": "France",
+    "b": "Welsh",
+    "w": 17
+   },
+   {
+    "a": "France",
+    "b": "Siegfried",
+    "w": 16
+   },
+   {
+    "a": "France",
+    "b": "Welch",
+    "w": 15
+   },
+   {
+    "a": "Welch",
+    "b": "Welsh",
+    "w": 10
+   },
+   {
+    "a": "England",
+    "b": "France",
+    "w": 10
+   },
+   {
+    "a": "Nancy",
+    "b": "Oxford",
+    "w": 10
+   },
+   {
+    "a": "France",
+    "b": "Graves",
+    "w": 9
+   },
+   {
+    "a": "England",
+    "b": "Oxford",
+    "w": 8
+   },
+   {
+    "a": "England",
+    "b": "Siegfried",
+    "w": 8
+   },
+   {
+    "a": "Thomas",
+    "b": "Welch",
+    "w": 7
+   },
+   {
+    "a": "France",
+    "b": "Nancy",
+    "w": 7
+   },
+   {
+    "a": "Lawrence",
+    "b": "Oxford",
+    "w": 7
+   },
+   {
+    "a": "Charterhouse",
+    "b": "Oxford",
+    "w": 6
+   },
+   {
+    "a": "Oxford",
+    "b": "Siegfried",
+    "w": 6
+   },
+   {
+    "a": "England",
+    "b": "Nancy",
+    "w": 6
+   },
+   {
+    "a": "Nancy",
+    "b": "Siegfried",
+    "w": 6
+   },
+   {
+    "a": "Charterhouse",
+    "b": "Graves",
+    "w": 5
+   },
+   {
+    "a": "France",
+    "b": "Oxford",
+    "w": 5
+   },
+   {
+    "a": "Siegfried",
+    "b": "Thomas",
+    "w": 5
+   },
+   {
+    "a": "Egypt",
+    "b": "Nancy",
+    "w": 5
+   },
+   {
+    "a": "Egypt",
+    "b": "Lawrence",
+    "w": 5
+   },
+   {
+    "a": "Graves",
+    "b": "Welch",
+    "w": 4
+   },
+   {
+    "a": "England",
+    "b": "Graves",
+    "w": 4
+   },
+   {
+    "a": "Graves",
+    "b": "Thomas",
+    "w": 4
+   },
+   {
+    "a": "Charterhouse",
+    "b": "England",
+    "w": 4
+   },
+   {
+    "a": "Egypt",
+    "b": "France",
+    "w": 4
+   },
+   {
+    "a": "England",
+    "b": "Welch",
+    "w": 4
+   },
+   {
+    "a": "Thomas",
+    "b": "Welsh",
+    "w": 4
+   },
+   {
+    "a": "Siegfried",
+    "b": "Welch",
+    "w": 4
+   },
+   {
+    "a": "Graves",
+    "b": "Nancy",
+    "w": 4
+   },
+   {
+    "a": "Egypt",
+    "b": "Graves",
+    "w": 4
+   },
+   {
+    "a": "Egypt",
+    "b": "Oxford",
+    "w": 4
+   },
+   {
+    "a": "England",
+    "b": "Lawrence",
+    "w": 3
+   },
+   {
+    "a": "France",
+    "b": "Thomas",
+    "w": 3
+   },
+   {
+    "a": "Graves",
+    "b": "Welsh",
+    "w": 3
+   },
+   {
+    "a": "Graves",
+    "b": "Siegfried",
+    "w": 3
+   },
+   {
+    "a": "Oxford",
+    "b": "Thomas",
+    "w": 3
+   },
+   {
+    "a": "Charterhouse",
+    "b": "Nancy",
+    "w": 3
+   },
+   {
+    "a": "Graves",
+    "b": "Lawrence",
+    "w": 3
+   },
+   {
+    "a": "Egypt",
+    "b": "England",
+    "w": 3
+   }
+  ],
+  "slices": 10,
+  "method": "The most-named proper nouns in HathiTrust's per-page word counts (can include places). Two are linked when named on the same page 3+ times. Columns are tenths of the book."
+ }
+}

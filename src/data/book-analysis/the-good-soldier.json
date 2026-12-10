@@ -1,0 +1,894 @@
+{
+ "slug": "the-good-soldier",
+ "source": {
+  "name": "Project Gutenberg",
+  "id": 2775,
+  "title": "The Good Soldier",
+  "url": "https://www.gutenberg.org/ebooks/2775"
+ },
+ "method": "full-text",
+ "auto": true,
+ "role": "page",
+ "label": null,
+ "words": 76203,
+ "sentences": 4074,
+ "hours_silent": 5.1,
+ "hours_aloud": 8.5,
+ "difficulty": {
+  "fk_grade": 7.7,
+  "words_per_sentence": 18.7,
+  "median_sentence": 16.0,
+  "long_sentence_share": 0.063,
+  "syllables_per_word": 1.36
+ },
+ "sentence_hist": [
+  0.0808,
+  0.2062,
+  0.1912,
+  0.163,
+  0.1198,
+  0.0911,
+  0.0901,
+  0.0378,
+  0.0201
+ ],
+ "dialogue_share": 0.052,
+ "generated": "2026-12-10",
+ "vocabulary": {
+  "unique_words": 6859,
+  "ttr_1000": 0.395,
+  "rare_share": 0.0352,
+  "distinctive": [
+   {
+    "w": "daresay",
+    "n": 23
+   },
+   {
+    "w": "convent",
+    "n": 25
+   },
+   {
+    "w": "extraordinarily",
+    "n": 15
+   },
+   {
+    "w": "queer",
+    "n": 30
+   },
+   {
+    "w": "fortnight",
+    "n": 12
+   },
+   {
+    "w": "sentimental",
+    "n": 14
+   },
+   {
+    "w": "agony",
+    "n": 16
+   },
+   {
+    "w": "remorse",
+    "n": 11
+   },
+   {
+    "w": "mistress",
+    "n": 25
+   },
+   {
+    "w": "imagined",
+    "n": 40
+   },
+   {
+    "w": "telegram",
+    "n": 12
+   },
+   {
+    "w": "intimacy",
+    "n": 14
+   },
+   {
+    "w": "tenants",
+    "n": 22
+   },
+   {
+    "w": "steward",
+    "n": 8
+   },
+   {
+    "w": "chap",
+    "n": 11
+   },
+   {
+    "w": "passions",
+    "n": 10
+   },
+   {
+    "w": "admiration",
+    "n": 9
+   },
+   {
+    "w": "frightened",
+    "n": 11
+   },
+   {
+    "w": "gaze",
+    "n": 10
+   },
+   {
+    "w": "splendid",
+    "n": 11
+   },
+   {
+    "w": "perceive",
+    "n": 10
+   },
+   {
+    "w": "immense",
+    "n": 14
+   },
+   {
+    "w": "baths",
+    "n": 8
+   },
+   {
+    "w": "maid",
+    "n": 12
+   }
+  ],
+  "words_to_know": [
+   {
+    "w": "daresay",
+    "n": 23
+   },
+   {
+    "w": "unfaithful",
+    "n": 7
+   },
+   {
+    "w": "recollection",
+    "n": 7
+   },
+   {
+    "w": "mournful",
+    "n": 7
+   },
+   {
+    "w": "minuet",
+    "n": 7
+   },
+   {
+    "w": "imbecile",
+    "n": 7
+   },
+   {
+    "w": "virtuous",
+    "n": 6
+   },
+   {
+    "w": "tranquil",
+    "n": 6
+   },
+   {
+    "w": "sufferers",
+    "n": 6
+   },
+   {
+    "w": "saddest",
+    "n": 6
+   },
+   {
+    "w": "nitrate",
+    "n": 6
+   },
+   {
+    "w": "gaiety",
+    "n": 6
+   },
+   {
+    "w": "frightful",
+    "n": 6
+   },
+   {
+    "w": "agonized",
+    "n": 6
+   },
+   {
+    "w": "wretch",
+    "n": 5
+   },
+   {
+    "w": "uttered",
+    "n": 5
+   },
+   {
+    "w": "tenderness",
+    "n": 5
+   },
+   {
+    "w": "sighed",
+    "n": 5
+   },
+   {
+    "w": "outburst",
+    "n": 5
+   },
+   {
+    "w": "hounds",
+    "n": 5
+   },
+   {
+    "w": "complexion",
+    "n": 5
+   },
+   {
+    "w": "coldly",
+    "n": 5
+   },
+   {
+    "w": "blackmailer",
+    "n": 5
+   },
+   {
+    "w": "atrocious",
+    "n": 5
+   },
+   {
+    "w": "agonies",
+    "n": 5
+   },
+   {
+    "w": "withering",
+    "n": 4
+   },
+   {
+    "w": "wavered",
+    "n": 4
+   },
+   {
+    "w": "vitals",
+    "n": 4
+   },
+   {
+    "w": "unthinkable",
+    "n": 4
+   },
+   {
+    "w": "terrors",
+    "n": 4
+   }
+  ]
+ },
+ "chapters": [
+  {
+   "n": 1,
+   "label": "PART I",
+   "title": "I",
+   "words": 22572,
+   "aloud_min": 150,
+   "silent_min": 90
+  },
+  {
+   "n": 2,
+   "label": "PART II",
+   "title": "I",
+   "words": 7848,
+   "aloud_min": 52,
+   "silent_min": 31
+  },
+  {
+   "n": 3,
+   "label": "PART III",
+   "title": "I",
+   "words": 24072,
+   "aloud_min": 160,
+   "silent_min": 96
+  },
+  {
+   "n": 4,
+   "label": "PART IV",
+   "title": "I",
+   "words": 21711,
+   "aloud_min": 145,
+   "silent_min": 87
+  }
+ ],
+ "first_line": "This is the saddest story I have ever heard.",
+ "arc": {
+  "points": [
+   0.914,
+   1.053,
+   1.184,
+   1.281,
+   1.425,
+   1.634,
+   1.843,
+   2.01,
+   2.145,
+   2.252,
+   2.233,
+   2.116,
+   1.966,
+   1.714,
+   1.473,
+   1.179,
+   0.876,
+   0.553,
+   0.295,
+   0.05,
+   -0.114,
+   -0.235,
+   -0.327,
+   -0.468,
+   -0.537,
+   -0.581,
+   -0.543,
+   -0.534,
+   -0.401,
+   -0.264,
+   -0.144,
+   -0.028,
+   0.132,
+   0.236,
+   0.304,
+   0.352,
+   0.453,
+   0.432,
+   0.398,
+   0.34,
+   0.273,
+   0.208,
+   0.196,
+   0.222,
+   0.193,
+   0.048,
+   -0.068,
+   -0.154,
+   -0.255,
+   -0.356,
+   -0.461,
+   -0.543,
+   -0.576,
+   -0.558,
+   -0.396,
+   -0.225,
+   -0.134,
+   0.04,
+   0.301,
+   0.555,
+   0.697,
+   0.708,
+   0.65,
+   0.434,
+   0.213,
+   0.103,
+   -0.023,
+   -0.265,
+   -0.497,
+   -0.653,
+   -0.736,
+   -0.771,
+   -0.769,
+   -0.807,
+   -0.984,
+   -1.169,
+   -1.32,
+   -1.489,
+   -1.681,
+   -1.837,
+   -1.951,
+   -2.018,
+   -1.988,
+   -1.874,
+   -1.752,
+   -1.655,
+   -1.5,
+   -1.284,
+   -1.066,
+   -0.879,
+   -0.716,
+   -0.57,
+   -0.372,
+   -0.207,
+   0.078,
+   0.375,
+   0.483,
+   0.576,
+   0.685,
+   0.858
+  ],
+  "chapter_marks": [
+   0.0,
+   29.62,
+   39.92,
+   71.51
+  ],
+  "method": "VADER sentence sentiment, 100 equal slices, smoothed, z-scored"
+ },
+ "cast": {
+  "nodes": [
+   {
+    "id": "Edward",
+    "mentions": 539,
+    "first_chapter": 1,
+    "by_chapter": [
+     75,
+     18,
+     207,
+     239
+    ]
+   },
+   {
+    "id": "Leonora",
+    "mentions": 494,
+    "first_chapter": 1,
+    "by_chapter": [
+     112,
+     23,
+     153,
+     206
+    ]
+   },
+   {
+    "id": "Florence",
+    "mentions": 294,
+    "first_chapter": 1,
+    "by_chapter": [
+     112,
+     69,
+     45,
+     68
+    ]
+   },
+   {
+    "id": "Nancy",
+    "mentions": 135,
+    "first_chapter": 2,
+    "by_chapter": [
+     0,
+     1,
+     26,
+     108
+    ]
+   },
+   {
+    "id": "Ashburnham",
+    "mentions": 104,
+    "first_chapter": 1,
+    "by_chapter": [
+     53,
+     3,
+     34,
+     14
+    ]
+   },
+   {
+    "id": "Maidan",
+    "mentions": 66,
+    "first_chapter": 1,
+    "by_chapter": [
+     35,
+     3,
+     20,
+     8
+    ]
+   },
+   {
+    "id": "Maisie",
+    "mentions": 63,
+    "first_chapter": 1,
+    "by_chapter": [
+     23,
+     1,
+     23,
+     16
+    ]
+   },
+   {
+    "id": "Branshaw",
+    "mentions": 47,
+    "first_chapter": 1,
+    "by_chapter": [
+     9,
+     3,
+     21,
+     14
+    ]
+   },
+   {
+    "id": "Hurlbird",
+    "mentions": 44,
+    "first_chapter": 1,
+    "by_chapter": [
+     4,
+     15,
+     1,
+     24
+    ]
+   },
+   {
+    "id": "Rufford",
+    "mentions": 36,
+    "first_chapter": 2,
+    "by_chapter": [
+     0,
+     1,
+     10,
+     25
+    ]
+   },
+   {
+    "id": "Basil",
+    "mentions": 32,
+    "first_chapter": 3,
+    "by_chapter": [
+     0,
+     0,
+     27,
+     5
+    ]
+   },
+   {
+    "id": "Nauheim",
+    "mentions": 31,
+    "first_chapter": 1,
+    "by_chapter": [
+     14,
+     2,
+     8,
+     7
+    ]
+   },
+   {
+    "id": "Ashburnhams",
+    "mentions": 25,
+    "first_chapter": 1,
+    "by_chapter": [
+     9,
+     2,
+     10,
+     4
+    ]
+   },
+   {
+    "id": "Powys",
+    "mentions": 21,
+    "first_chapter": 1,
+    "by_chapter": [
+     4,
+     0,
+     17,
+     0
+    ]
+   }
+  ],
+  "edges": [
+   {
+    "a": "Edward",
+    "b": "Leonora",
+    "w": 170
+   },
+   {
+    "a": "Florence",
+    "b": "Leonora",
+    "w": 64
+   },
+   {
+    "a": "Edward",
+    "b": "Florence",
+    "w": 64
+   },
+   {
+    "a": "Ashburnham",
+    "b": "Edward",
+    "w": 51
+   },
+   {
+    "a": "Leonora",
+    "b": "Nancy",
+    "w": 50
+   },
+   {
+    "a": "Edward",
+    "b": "Nancy",
+    "w": 48
+   },
+   {
+    "a": "Ashburnham",
+    "b": "Leonora",
+    "w": 40
+   },
+   {
+    "a": "Maidan",
+    "b": "Maisie",
+    "w": 30
+   },
+   {
+    "a": "Edward",
+    "b": "Maisie",
+    "w": 29
+   },
+   {
+    "a": "Branshaw",
+    "b": "Leonora",
+    "w": 28
+   },
+   {
+    "a": "Leonora",
+    "b": "Maidan",
+    "w": 28
+   },
+   {
+    "a": "Ashburnham",
+    "b": "Florence",
+    "w": 26
+   },
+   {
+    "a": "Branshaw",
+    "b": "Edward",
+    "w": 26
+   },
+   {
+    "a": "Edward",
+    "b": "Maidan",
+    "w": 26
+   },
+   {
+    "a": "Leonora",
+    "b": "Maisie",
+    "w": 25
+   },
+   {
+    "a": "Nancy",
+    "b": "Rufford",
+    "w": 21
+   },
+   {
+    "a": "Florence",
+    "b": "Maidan",
+    "w": 19
+   },
+   {
+    "a": "Basil",
+    "b": "Edward",
+    "w": 18
+   },
+   {
+    "a": "Leonora",
+    "b": "Rufford",
+    "w": 17
+   },
+   {
+    "a": "Ashburnhams",
+    "b": "Leonora",
+    "w": 15
+   },
+   {
+    "a": "Florence",
+    "b": "Hurlbird",
+    "w": 15
+   },
+   {
+    "a": "Edward",
+    "b": "Nauheim",
+    "w": 15
+   },
+   {
+    "a": "Florence",
+    "b": "Nauheim",
+    "w": 13
+   },
+   {
+    "a": "Leonora",
+    "b": "Nauheim",
+    "w": 13
+   },
+   {
+    "a": "Ashburnhams",
+    "b": "Edward",
+    "w": 13
+   },
+   {
+    "a": "Florence",
+    "b": "Maisie",
+    "w": 13
+   },
+   {
+    "a": "Edward",
+    "b": "Rufford",
+    "w": 12
+   },
+   {
+    "a": "Basil",
+    "b": "Leonora",
+    "w": 11
+   },
+   {
+    "a": "Ashburnham",
+    "b": "Ashburnhams",
+    "w": 10
+   },
+   {
+    "a": "Ashburnhams",
+    "b": "Florence",
+    "w": 10
+   },
+   {
+    "a": "Ashburnham",
+    "b": "Powys",
+    "w": 9
+   },
+   {
+    "a": "Ashburnham",
+    "b": "Branshaw",
+    "w": 9
+   },
+   {
+    "a": "Branshaw",
+    "b": "Florence",
+    "w": 8
+   },
+   {
+    "a": "Edward",
+    "b": "Powys",
+    "w": 8
+   },
+   {
+    "a": "Ashburnhams",
+    "b": "Branshaw",
+    "w": 7
+   },
+   {
+    "a": "Leonora",
+    "b": "Powys",
+    "w": 7
+   },
+   {
+    "a": "Branshaw",
+    "b": "Maidan",
+    "w": 7
+   },
+   {
+    "a": "Basil",
+    "b": "Maidan",
+    "w": 7
+   },
+   {
+    "a": "Florence",
+    "b": "Nancy",
+    "w": 7
+   },
+   {
+    "a": "Nancy",
+    "b": "Nauheim",
+    "w": 7
+   },
+   {
+    "a": "Branshaw",
+    "b": "Nancy",
+    "w": 7
+   },
+   {
+    "a": "Basil",
+    "b": "Maisie",
+    "w": 7
+   },
+   {
+    "a": "Ashburnham",
+    "b": "Nancy",
+    "w": 7
+   },
+   {
+    "a": "Ashburnham",
+    "b": "Nauheim",
+    "w": 6
+   },
+   {
+    "a": "Ashburnham",
+    "b": "Maidan",
+    "w": 6
+   },
+   {
+    "a": "Branshaw",
+    "b": "Maisie",
+    "w": 6
+   },
+   {
+    "a": "Ashburnham",
+    "b": "Rufford",
+    "w": 6
+   },
+   {
+    "a": "Maidan",
+    "b": "Nauheim",
+    "w": 5
+   },
+   {
+    "a": "Basil",
+    "b": "Florence",
+    "w": 5
+   },
+   {
+    "a": "Maisie",
+    "b": "Nauheim",
+    "w": 4
+   },
+   {
+    "a": "Hurlbird",
+    "b": "Leonora",
+    "w": 4
+   },
+   {
+    "a": "Edward",
+    "b": "Hurlbird",
+    "w": 4
+   },
+   {
+    "a": "Florence",
+    "b": "Rufford",
+    "w": 4
+   },
+   {
+    "a": "Branshaw",
+    "b": "Rufford",
+    "w": 4
+   },
+   {
+    "a": "Ashburnhams",
+    "b": "Nauheim",
+    "w": 3
+   },
+   {
+    "a": "Ashburnham",
+    "b": "Hurlbird",
+    "w": 3
+   },
+   {
+    "a": "Ashburnhams",
+    "b": "Powys",
+    "w": 3
+   },
+   {
+    "a": "Ashburnhams",
+    "b": "Maidan",
+    "w": 3
+   },
+   {
+    "a": "Ashburnhams",
+    "b": "Maisie",
+    "w": 3
+   },
+   {
+    "a": "Florence",
+    "b": "Powys",
+    "w": 2
+   },
+   {
+    "a": "Ashburnhams",
+    "b": "Hurlbird",
+    "w": 2
+   },
+   {
+    "a": "Ashburnhams",
+    "b": "Nancy",
+    "w": 2
+   },
+   {
+    "a": "Ashburnham",
+    "b": "Basil",
+    "w": 2
+   },
+   {
+    "a": "Ashburnham",
+    "b": "Maisie",
+    "w": 2
+   },
+   {
+    "a": "Branshaw",
+    "b": "Hurlbird",
+    "w": 2
+   }
+  ],
+  "method": "Name mentions; two characters are linked when named in the same paragraph (2+ times). Names found automatically: the most-named capitalised words, which can include places."
+ }
+}

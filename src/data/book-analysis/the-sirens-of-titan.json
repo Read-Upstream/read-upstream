@@ -1,0 +1,846 @@
+{
+ "slug": "the-sirens-of-titan",
+ "source": {
+  "name": "HathiTrust",
+  "id": "pst.000029136407",
+  "title": "The sirens of Titan.",
+  "url": "https://babel.hathitrust.org/cgi/pt?id=pst.000029136407",
+  "edition": "1959"
+ },
+ "method": "word-counts",
+ "auto": true,
+ "role": "page",
+ "label": null,
+ "words": 76407,
+ "sentences": 6088,
+ "pages": 316,
+ "hours_silent": 5.1,
+ "hours_aloud": 8.5,
+ "difficulty": {
+  "fk_grade": 5.7,
+  "words_per_sentence": 12.6,
+  "median_sentence": null,
+  "long_sentence_share": null,
+  "syllables_per_word": 1.39
+ },
+ "dialogue_share": null,
+ "generated": "2026-12-10",
+ "vocabulary": {
+  "unique_words": 8153,
+  "ttr_1000": 0.409,
+  "rare_share": 0.0511,
+  "distinctive": [
+   {
+    "w": "harmoniums",
+    "n": 34
+   },
+   {
+    "w": "squadmates",
+    "n": 12
+   },
+   {
+    "w": "infundibulum",
+    "n": 9
+   },
+   {
+    "w": "materialization",
+    "n": 18
+   },
+   {
+    "w": "treetop",
+    "n": 24
+   },
+   {
+    "w": "goofballs",
+    "n": 14
+   },
+   {
+    "w": "harmonium",
+    "n": 19
+   },
+   {
+    "w": "concessionaires",
+    "n": 9
+   },
+   {
+    "w": "porthole",
+    "n": 9
+   },
+   {
+    "w": "barrack",
+    "n": 20
+   },
+   {
+    "w": "airlock",
+    "n": 11
+   },
+   {
+    "w": "bluebirds",
+    "n": 8
+   },
+   {
+    "w": "aquamarine",
+    "n": 8
+   },
+   {
+    "w": "materialized",
+    "n": 13
+   },
+   {
+    "w": "punctual",
+    "n": 11
+   },
+   {
+    "w": "whispered",
+    "n": 33
+   },
+   {
+    "w": "navigator",
+    "n": 23
+   },
+   {
+    "w": "limousine",
+    "n": 13
+   },
+   {
+    "w": "snare",
+    "n": 12
+   },
+   {
+    "w": "nostrils",
+    "n": 8
+   },
+   {
+    "w": "chauffeur",
+    "n": 9
+   },
+   {
+    "w": "booths",
+    "n": 11
+   },
+   {
+    "w": "peat",
+    "n": 11
+   },
+   {
+    "w": "gilded",
+    "n": 11
+   }
+  ],
+  "words_to_know": [
+   {
+    "w": "treetop",
+    "n": 24
+   },
+   {
+    "w": "navigator",
+    "n": 23
+   },
+   {
+    "w": "barrack",
+    "n": 20
+   },
+   {
+    "w": "harmonium",
+    "n": 19
+   },
+   {
+    "w": "materialized",
+    "n": 13
+   },
+   {
+    "w": "limousine",
+    "n": 13
+   },
+   {
+    "w": "snare",
+    "n": 12
+   },
+   {
+    "w": "punctual",
+    "n": 11
+   },
+   {
+    "w": "booths",
+    "n": 11
+   },
+   {
+    "w": "airlock",
+    "n": 11
+   },
+   {
+    "w": "porthole",
+    "n": 9
+   },
+   {
+    "w": "chauffeur",
+    "n": 9
+   },
+   {
+    "w": "nostrils",
+    "n": 8
+   },
+   {
+    "w": "bluebirds",
+    "n": 8
+   },
+   {
+    "w": "aquamarine",
+    "n": 8
+   },
+   {
+    "w": "stateroom",
+    "n": 7
+   },
+   {
+    "w": "nothingness",
+    "n": 7
+   },
+   {
+    "w": "groaned",
+    "n": 7
+   },
+   {
+    "w": "foyer",
+    "n": 7
+   },
+   {
+    "w": "cocoon",
+    "n": 7
+   },
+   {
+    "w": "baloney",
+    "n": 7
+   },
+   {
+    "w": "thereupon",
+    "n": 6
+   },
+   {
+    "w": "strangled",
+    "n": 6
+   },
+   {
+    "w": "shuddered",
+    "n": 6
+   },
+   {
+    "w": "rattled",
+    "n": 6
+   },
+   {
+    "w": "murmured",
+    "n": 6
+   },
+   {
+    "w": "handicaps",
+    "n": 6
+   },
+   {
+    "w": "groan",
+    "n": 6
+   },
+   {
+    "w": "fielders",
+    "n": 6
+   },
+   {
+    "w": "churchyard",
+    "n": 6
+   }
+  ]
+ },
+ "arc": {
+  "points": [
+   2.28,
+   2.227,
+   2.244,
+   2.255,
+   2.182,
+   2.056,
+   1.91,
+   1.731,
+   1.531,
+   1.278,
+   1.025,
+   0.686,
+   0.335,
+   0.14,
+   -0.017,
+   -0.128,
+   -0.175,
+   -0.191,
+   -0.134,
+   -0.025,
+   0.159,
+   0.333,
+   0.421,
+   0.424,
+   0.454,
+   0.383,
+   0.219,
+   0.014,
+   -0.181,
+   -0.453,
+   -0.72,
+   -1.022,
+   -1.131,
+   -1.369,
+   -1.509,
+   -1.472,
+   -1.352,
+   -1.308,
+   -1.194,
+   -1.017,
+   -0.816,
+   -0.772,
+   -0.578,
+   -0.457,
+   -0.506,
+   -0.663,
+   -0.812,
+   -1.016,
+   -1.261,
+   -1.458,
+   -1.594,
+   -1.76,
+   -1.874,
+   -1.823,
+   -1.69,
+   -1.458,
+   -1.179,
+   -0.898,
+   -0.619,
+   -0.413,
+   -0.222,
+   -0.053,
+   0.028,
+   0.058,
+   0.027,
+   0.006,
+   -0.028,
+   -0.115,
+   -0.111,
+   -0.071,
+   0.03,
+   0.114,
+   0.257,
+   0.411,
+   0.568,
+   0.753,
+   0.985,
+   1.169,
+   1.29,
+   1.304,
+   1.322,
+   1.25,
+   1.145,
+   0.957,
+   0.689,
+   0.404,
+   0.167,
+   -0.08,
+   -0.243,
+   -0.34,
+   -0.392,
+   -0.415,
+   -0.372,
+   -0.235,
+   -0.092,
+   -0.025,
+   0.067,
+   0.147,
+   0.179,
+   0.229
+  ],
+  "chapter_marks": [],
+  "method": "VADER word sentiment on each page's word counts (no text), 100 equal slices, smoothed, z-scored"
+ },
+ "cast": {
+  "nodes": [
+   {
+    "id": "Unk",
+    "mentions": 532,
+    "first_chapter": 3,
+    "by_chapter": [
+     0,
+     0,
+     15,
+     184,
+     107,
+     64,
+     116,
+     38,
+     0,
+     8
+    ]
+   },
+   {
+    "id": "Rumfoord",
+    "mentions": 531,
+    "first_chapter": 1,
+    "by_chapter": [
+     88,
+     71,
+     7,
+     0,
+     20,
+     66,
+     15,
+     83,
+     127,
+     54
+    ]
+   },
+   {
+    "id": "Boaz",
+    "mentions": 286,
+    "first_chapter": 4,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     96,
+     9,
+     56,
+     123,
+     0,
+     1,
+     1
+    ]
+   },
+   {
+    "id": "Salo",
+    "mentions": 200,
+    "first_chapter": 5,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     0,
+     4,
+     9,
+     0,
+     0,
+     115,
+     72
+    ]
+   },
+   {
+    "id": "Beatrice",
+    "mentions": 154,
+    "first_chapter": 2,
+    "by_chapter": [
+     0,
+     63,
+     20,
+     0,
+     0,
+     0,
+     2,
+     0,
+     18,
+     51
+    ]
+   },
+   {
+    "id": "Mars",
+    "mentions": 147,
+    "first_chapter": 1,
+    "by_chapter": [
+     11,
+     8,
+     9,
+     25,
+     30,
+     34,
+     11,
+     9,
+     8,
+     2
+    ]
+   },
+   {
+    "id": "Malachi",
+    "mentions": 138,
+    "first_chapter": 1,
+    "by_chapter": [
+     13,
+     22,
+     30,
+     0,
+     0,
+     2,
+     5,
+     23,
+     23,
+     20
+    ]
+   },
+   {
+    "id": "Winston",
+    "mentions": 83,
+    "first_chapter": 1,
+    "by_chapter": [
+     14,
+     6,
+     0,
+     0,
+     8,
+     5,
+     8,
+     10,
+     22,
+     10
+    ]
+   },
+   {
+    "id": "Wanderer",
+    "mentions": 83,
+    "first_chapter": 7,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     8,
+     68,
+     0,
+     7
+    ]
+   },
+   {
+    "id": "Bee",
+    "mentions": 73,
+    "first_chapter": 5,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     0,
+     24,
+     5,
+     1,
+     41,
+     2,
+     0
+    ]
+   },
+   {
+    "id": "Stony",
+    "mentions": 69,
+    "first_chapter": 4,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     23,
+     12,
+     1,
+     13,
+     5,
+     5,
+     10
+    ]
+   },
+   {
+    "id": "Niles",
+    "mentions": 68,
+    "first_chapter": 1,
+    "by_chapter": [
+     13,
+     6,
+     0,
+     0,
+     8,
+     5,
+     8,
+     10,
+     12,
+     6
+    ]
+   }
+  ],
+  "edges": [
+   {
+    "a": "Rumfoord",
+    "b": "Winston",
+    "w": 54
+   },
+   {
+    "a": "Mars",
+    "b": "Rumfoord",
+    "w": 52
+   },
+   {
+    "a": "Boaz",
+    "b": "Unk",
+    "w": 51
+   },
+   {
+    "a": "Malachi",
+    "b": "Rumfoord",
+    "w": 49
+   },
+   {
+    "a": "Niles",
+    "b": "Rumfoord",
+    "w": 47
+   },
+   {
+    "a": "Niles",
+    "b": "Winston",
+    "w": 47
+   },
+   {
+    "a": "Beatrice",
+    "b": "Rumfoord",
+    "w": 45
+   },
+   {
+    "a": "Mars",
+    "b": "Unk",
+    "w": 37
+   },
+   {
+    "a": "Rumfoord",
+    "b": "Salo",
+    "w": 31
+   },
+   {
+    "a": "Beatrice",
+    "b": "Malachi",
+    "w": 29
+   },
+   {
+    "a": "Mars",
+    "b": "Winston",
+    "w": 26
+   },
+   {
+    "a": "Mars",
+    "b": "Niles",
+    "w": 25
+   },
+   {
+    "a": "Malachi",
+    "b": "Winston",
+    "w": 22
+   },
+   {
+    "a": "Boaz",
+    "b": "Mars",
+    "w": 22
+   },
+   {
+    "a": "Rumfoord",
+    "b": "Unk",
+    "w": 22
+   },
+   {
+    "a": "Rumfoord",
+    "b": "Wanderer",
+    "w": 22
+   },
+   {
+    "a": "Malachi",
+    "b": "Mars",
+    "w": 19
+   },
+   {
+    "a": "Beatrice",
+    "b": "Winston",
+    "w": 19
+   },
+   {
+    "a": "Malachi",
+    "b": "Niles",
+    "w": 17
+   },
+   {
+    "a": "Stony",
+    "b": "Unk",
+    "w": 17
+   },
+   {
+    "a": "Beatrice",
+    "b": "Salo",
+    "w": 17
+   },
+   {
+    "a": "Bee",
+    "b": "Rumfoord",
+    "w": 16
+   },
+   {
+    "a": "Beatrice",
+    "b": "Niles",
+    "w": 14
+   },
+   {
+    "a": "Salo",
+    "b": "Winston",
+    "w": 14
+   },
+   {
+    "a": "Malachi",
+    "b": "Salo",
+    "w": 14
+   },
+   {
+    "a": "Bee",
+    "b": "Unk",
+    "w": 13
+   },
+   {
+    "a": "Boaz",
+    "b": "Rumfoord",
+    "w": 13
+   },
+   {
+    "a": "Beatrice",
+    "b": "Mars",
+    "w": 12
+   },
+   {
+    "a": "Bee",
+    "b": "Mars",
+    "w": 12
+   },
+   {
+    "a": "Malachi",
+    "b": "Wanderer",
+    "w": 11
+   },
+   {
+    "a": "Mars",
+    "b": "Stony",
+    "w": 10
+   },
+   {
+    "a": "Unk",
+    "b": "Winston",
+    "w": 10
+   },
+   {
+    "a": "Niles",
+    "b": "Unk",
+    "w": 10
+   },
+   {
+    "a": "Niles",
+    "b": "Salo",
+    "w": 10
+   },
+   {
+    "a": "Mars",
+    "b": "Salo",
+    "w": 9
+   },
+   {
+    "a": "Malachi",
+    "b": "Unk",
+    "w": 9
+   },
+   {
+    "a": "Bee",
+    "b": "Malachi",
+    "w": 9
+   },
+   {
+    "a": "Unk",
+    "b": "Wanderer",
+    "w": 9
+   },
+   {
+    "a": "Bee",
+    "b": "Wanderer",
+    "w": 9
+   },
+   {
+    "a": "Boaz",
+    "b": "Stony",
+    "w": 8
+   },
+   {
+    "a": "Bee",
+    "b": "Winston",
+    "w": 6
+   },
+   {
+    "a": "Bee",
+    "b": "Niles",
+    "w": 6
+   },
+   {
+    "a": "Mars",
+    "b": "Wanderer",
+    "w": 6
+   },
+   {
+    "a": "Wanderer",
+    "b": "Winston",
+    "w": 6
+   },
+   {
+    "a": "Niles",
+    "b": "Wanderer",
+    "w": 6
+   },
+   {
+    "a": "Salo",
+    "b": "Unk",
+    "w": 5
+   },
+   {
+    "a": "Boaz",
+    "b": "Winston",
+    "w": 5
+   },
+   {
+    "a": "Boaz",
+    "b": "Niles",
+    "w": 5
+   },
+   {
+    "a": "Malachi",
+    "b": "Stony",
+    "w": 5
+   },
+   {
+    "a": "Rumfoord",
+    "b": "Stony",
+    "w": 4
+   },
+   {
+    "a": "Bee",
+    "b": "Stony",
+    "w": 4
+   },
+   {
+    "a": "Beatrice",
+    "b": "Unk",
+    "w": 4
+   },
+   {
+    "a": "Beatrice",
+    "b": "Boaz",
+    "w": 3
+   },
+   {
+    "a": "Beatrice",
+    "b": "Stony",
+    "w": 3
+   },
+   {
+    "a": "Beatrice",
+    "b": "Wanderer",
+    "w": 3
+   }
+  ],
+  "slices": 10,
+  "method": "The most-named proper nouns in HathiTrust's per-page word counts (can include places). Two are linked when named on the same page 3+ times. Columns are tenths of the book."
+ }
+}

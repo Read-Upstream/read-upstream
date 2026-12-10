@@ -1,0 +1,706 @@
+{
+ "slug": "rhetoric",
+ "source": {
+  "name": "HathiTrust",
+  "id": "uc1.32106001650149",
+  "title": "Rhetoric;",
+  "url": "https://babel.hathitrust.org/cgi/pt?id=uc1.32106001650149",
+  "edition": "1954"
+ },
+ "method": "word-counts",
+ "auto": true,
+ "role": "page",
+ "label": null,
+ "words": 106566,
+ "sentences": 5783,
+ "pages": 319,
+ "hours_silent": 7.1,
+ "hours_aloud": 11.8,
+ "difficulty": {
+  "fk_grade": 9.1,
+  "words_per_sentence": 18.4,
+  "median_sentence": null,
+  "long_sentence_share": null,
+  "syllables_per_word": 1.49
+ },
+ "dialogue_share": null,
+ "generated": "2026-12-10",
+ "vocabulary": {
+  "unique_words": 8316,
+  "ttr_1000": 0.389,
+  "rare_share": 0.0405,
+  "distinctive": [
+   {
+    "w": "epideictic",
+    "n": 9
+   },
+   {
+    "w": "dithyrambic",
+    "n": 12
+   },
+   {
+    "w": "premisses",
+    "n": 11
+   },
+   {
+    "w": "syllogisms",
+    "n": 22
+   },
+   {
+    "w": "tragedian",
+    "n": 18
+   },
+   {
+    "w": "excellences",
+    "n": 11
+   },
+   {
+    "w": "contraries",
+    "n": 8
+   },
+   {
+    "w": "peroration",
+    "n": 8
+   },
+   {
+    "w": "syllogism",
+    "n": 39
+   },
+   {
+    "w": "hearers",
+    "n": 44
+   },
+   {
+    "w": "slighting",
+    "n": 12
+   },
+   {
+    "w": "hearer",
+    "n": 27
+   },
+   {
+    "w": "trochaic",
+    "n": 8
+   },
+   {
+    "w": "rhetorician",
+    "n": 15
+   },
+   {
+    "w": "sophist",
+    "n": 18
+   },
+   {
+    "w": "similes",
+    "n": 17
+   },
+   {
+    "w": "maxims",
+    "n": 24
+   },
+   {
+    "w": "oratory",
+    "n": 76
+   },
+   {
+    "w": "iambic",
+    "n": 19
+   },
+   {
+    "w": "orator",
+    "n": 60
+   },
+   {
+    "w": "orators",
+    "n": 13
+   },
+   {
+    "w": "dialectic",
+    "n": 33
+   },
+   {
+    "w": "oratorical",
+    "n": 9
+   },
+   {
+    "w": "personages",
+    "n": 15
+   }
+  ],
+  "words_to_know": [
+   {
+    "w": "oratory",
+    "n": 76
+   },
+   {
+    "w": "orator",
+    "n": 60
+   },
+   {
+    "w": "hearers",
+    "n": 44
+   },
+   {
+    "w": "syllogism",
+    "n": 39
+   },
+   {
+    "w": "dialectic",
+    "n": 33
+   },
+   {
+    "w": "metaphors",
+    "n": 32
+   },
+   {
+    "w": "tragedies",
+    "n": 29
+   },
+   {
+    "w": "propositions",
+    "n": 27
+   },
+   {
+    "w": "hearer",
+    "n": 27
+   },
+   {
+    "w": "wronged",
+    "n": 24
+   },
+   {
+    "w": "maxims",
+    "n": 24
+   },
+   {
+    "w": "opposites",
+    "n": 21
+   },
+   {
+    "w": "indignation",
+    "n": 19
+   },
+   {
+    "w": "iambic",
+    "n": 19
+   },
+   {
+    "w": "sophist",
+    "n": 18
+   },
+   {
+    "w": "similes",
+    "n": 17
+   },
+   {
+    "w": "improbable",
+    "n": 16
+   },
+   {
+    "w": "demonstrative",
+    "n": 16
+   },
+   {
+    "w": "personages",
+    "n": 15
+   },
+   {
+    "w": "metaphorical",
+    "n": 15
+   },
+   {
+    "w": "excite",
+    "n": 15
+   },
+   {
+    "w": "badness",
+    "n": 15
+   },
+   {
+    "w": "probabilities",
+    "n": 14
+   },
+   {
+    "w": "insolence",
+    "n": 14
+   },
+   {
+    "w": "fable",
+    "n": 14
+   },
+   {
+    "w": "censure",
+    "n": 14
+   },
+   {
+    "w": "poetical",
+    "n": 13
+   },
+   {
+    "w": "orators",
+    "n": 13
+   },
+   {
+    "w": "simile",
+    "n": 12
+   },
+   {
+    "w": "sayings",
+    "n": 12
+   }
+  ]
+ },
+ "arc": {
+  "points": [
+   0.132,
+   0.145,
+   0.147,
+   0.196,
+   0.252,
+   0.374,
+   0.429,
+   0.507,
+   0.571,
+   0.713,
+   0.87,
+   1.057,
+   1.204,
+   1.346,
+   1.456,
+   1.634,
+   1.838,
+   2.094,
+   2.204,
+   2.272,
+   2.341,
+   2.351,
+   2.279,
+   2.136,
+   1.857,
+   1.508,
+   1.066,
+   0.715,
+   0.341,
+   -0.134,
+   -0.547,
+   -0.887,
+   -1.181,
+   -1.354,
+   -1.494,
+   -1.577,
+   -1.709,
+   -1.781,
+   -1.733,
+   -1.668,
+   -1.561,
+   -1.369,
+   -1.196,
+   -1.003,
+   -0.799,
+   -0.522,
+   -0.299,
+   -0.141,
+   -0.017,
+   0.015,
+   -0.017,
+   -0.067,
+   -0.132,
+   -0.206,
+   -0.316,
+   -0.37,
+   -0.414,
+   -0.45,
+   -0.426,
+   -0.396,
+   -0.332,
+   -0.283,
+   -0.249,
+   -0.222,
+   -0.202,
+   -0.145,
+   -0.096,
+   -0.075,
+   -0.061,
+   -0.076,
+   -0.083,
+   -0.063,
+   -0.032,
+   -0.049,
+   -0.105,
+   -0.137,
+   -0.178,
+   -0.247,
+   -0.318,
+   -0.397,
+   -0.515,
+   -0.657,
+   -0.769,
+   -0.875,
+   -0.993,
+   -1.079,
+   -1.086,
+   -1.064,
+   -0.994,
+   -0.9,
+   -0.752,
+   -0.549,
+   -0.329,
+   -0.08,
+   0.205,
+   0.44,
+   0.565,
+   0.683,
+   0.833,
+   0.981
+  ],
+  "chapter_marks": [],
+  "method": "VADER word sentiment on each page's word counts (no text), 100 equal slices, smoothed, z-scored"
+ },
+ "cast": {
+  "nodes": [
+   {
+    "id": "Aristotle",
+    "mentions": 121,
+    "first_chapter": 1,
+    "by_chapter": [
+     83,
+     6,
+     4,
+     0,
+     1,
+     5,
+     4,
+     4,
+     6,
+     8
+    ]
+   },
+   {
+    "id": "Plato",
+    "mentions": 56,
+    "first_chapter": 1,
+    "by_chapter": [
+     25,
+     1,
+     2,
+     3,
+     0,
+     7,
+     6,
+     6,
+     0,
+     6
+    ]
+   },
+   {
+    "id": "Euripides",
+    "mentions": 48,
+    "first_chapter": 1,
+    "by_chapter": [
+     1,
+     0,
+     3,
+     0,
+     2,
+     9,
+     5,
+     8,
+     15,
+     5
+    ]
+   },
+   {
+    "id": "Sophocles",
+    "mentions": 47,
+    "first_chapter": 1,
+    "by_chapter": [
+     5,
+     0,
+     0,
+     5,
+     0,
+     4,
+     1,
+     14,
+     10,
+     8
+    ]
+   },
+   {
+    "id": "Homer",
+    "mentions": 42,
+    "first_chapter": 1,
+    "by_chapter": [
+     4,
+     2,
+     3,
+     1,
+     0,
+     1,
+     1,
+     8,
+     6,
+     16
+    ]
+   },
+   {
+    "id": "Iliad",
+    "mentions": 42,
+    "first_chapter": 2,
+    "by_chapter": [
+     0,
+     3,
+     3,
+     5,
+     2,
+     2,
+     7,
+     5,
+     5,
+     10
+    ]
+   },
+   {
+    "id": "Socrates",
+    "mentions": 26,
+    "first_chapter": 1,
+    "by_chapter": [
+     4,
+     3,
+     1,
+     1,
+     1,
+     7,
+     0,
+     5,
+     0,
+     4
+    ]
+   },
+   {
+    "id": "Orestes",
+    "mentions": 21,
+    "first_chapter": 3,
+    "by_chapter": [
+     0,
+     0,
+     1,
+     0,
+     0,
+     2,
+     1,
+     0,
+     10,
+     7
+    ]
+   },
+   {
+    "id": "Achilles",
+    "mentions": 20,
+    "first_chapter": 2,
+    "by_chapter": [
+     0,
+     2,
+     0,
+     2,
+     0,
+     6,
+     2,
+     2,
+     1,
+     5
+    ]
+   },
+   {
+    "id": "Athens",
+    "mentions": 19,
+    "first_chapter": 2,
+    "by_chapter": [
+     0,
+     2,
+     0,
+     0,
+     0,
+     6,
+     4,
+     1,
+     0,
+     6
+    ]
+   },
+   {
+    "id": "Gorgias",
+    "mentions": 15,
+    "first_chapter": 1,
+    "by_chapter": [
+     2,
+     1,
+     0,
+     0,
+     0,
+     1,
+     6,
+     4,
+     0,
+     1
+    ]
+   },
+   {
+    "id": "Dionysius",
+    "mentions": 15,
+    "first_chapter": 2,
+    "by_chapter": [
+     0,
+     2,
+     0,
+     1,
+     3,
+     1,
+     1,
+     2,
+     0,
+     5
+    ]
+   }
+  ],
+  "edges": [
+   {
+    "a": "Aristotle",
+    "b": "Plato",
+    "w": 17
+   },
+   {
+    "a": "Aristotle",
+    "b": "Sophocles",
+    "w": 13
+   },
+   {
+    "a": "Euripides",
+    "b": "Sophocles",
+    "w": 12
+   },
+   {
+    "a": "Aristotle",
+    "b": "Homer",
+    "w": 9
+   },
+   {
+    "a": "Homer",
+    "b": "Iliad",
+    "w": 9
+   },
+   {
+    "a": "Plato",
+    "b": "Sophocles",
+    "w": 8
+   },
+   {
+    "a": "Aristotle",
+    "b": "Euripides",
+    "w": 8
+   },
+   {
+    "a": "Plato",
+    "b": "Socrates",
+    "w": 7
+   },
+   {
+    "a": "Homer",
+    "b": "Plato",
+    "w": 7
+   },
+   {
+    "a": "Homer",
+    "b": "Sophocles",
+    "w": 7
+   },
+   {
+    "a": "Achilles",
+    "b": "Iliad",
+    "w": 6
+   },
+   {
+    "a": "Euripides",
+    "b": "Orestes",
+    "w": 6
+   },
+   {
+    "a": "Aristotle",
+    "b": "Socrates",
+    "w": 5
+   },
+   {
+    "a": "Gorgias",
+    "b": "Plato",
+    "w": 5
+   },
+   {
+    "a": "Achilles",
+    "b": "Homer",
+    "w": 4
+   },
+   {
+    "a": "Athens",
+    "b": "Socrates",
+    "w": 4
+   },
+   {
+    "a": "Euripides",
+    "b": "Plato",
+    "w": 4
+   },
+   {
+    "a": "Euripides",
+    "b": "Homer",
+    "w": 4
+   },
+   {
+    "a": "Iliad",
+    "b": "Sophocles",
+    "w": 4
+   },
+   {
+    "a": "Euripides",
+    "b": "Iliad",
+    "w": 4
+   },
+   {
+    "a": "Athens",
+    "b": "Dionysius",
+    "w": 3
+   },
+   {
+    "a": "Aristotle",
+    "b": "Athens",
+    "w": 3
+   },
+   {
+    "a": "Athens",
+    "b": "Sophocles",
+    "w": 3
+   },
+   {
+    "a": "Athens",
+    "b": "Euripides",
+    "w": 3
+   },
+   {
+    "a": "Socrates",
+    "b": "Sophocles",
+    "w": 3
+   },
+   {
+    "a": "Orestes",
+    "b": "Sophocles",
+    "w": 3
+   },
+   {
+    "a": "Aristotle",
+    "b": "Orestes",
+    "w": 3
+   }
+  ],
+  "slices": 10,
+  "method": "The most-named proper nouns in HathiTrust's per-page word counts (can include places). Two are linked when named on the same page 3+ times. Columns are tenths of the book."
+ }
+}

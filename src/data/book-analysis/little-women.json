@@ -1,0 +1,1888 @@
+{
+ "slug": "little-women",
+ "source": {
+  "name": "Project Gutenberg",
+  "id": 514,
+  "title": "Little Women",
+  "url": "https://www.gutenberg.org/ebooks/514"
+ },
+ "method": "full-text",
+ "auto": true,
+ "role": "page",
+ "label": null,
+ "words": 186507,
+ "sentences": 8989,
+ "hours_silent": 12.4,
+ "hours_aloud": 20.7,
+ "difficulty": {
+  "fk_grade": 8.0,
+  "words_per_sentence": 20.7,
+  "median_sentence": 18,
+  "long_sentence_share": 0.1,
+  "syllables_per_word": 1.31
+ },
+ "sentence_hist": [
+  0.1328,
+  0.1422,
+  0.1413,
+  0.1412,
+  0.1221,
+  0.1013,
+  0.1286,
+  0.0534,
+  0.037
+ ],
+ "dialogue_share": 0.363,
+ "generated": "2026-12-10",
+ "vocabulary": {
+  "unique_words": 10937,
+  "ttr_1000": 0.452,
+  "rare_share": 0.032,
+  "distinctive": [
+   {
+    "w": "soberly",
+    "n": 15
+   },
+   {
+    "w": "trifles",
+    "n": 17
+   },
+   {
+    "w": "prettily",
+    "n": 9
+   },
+   {
+    "w": "pinafore",
+    "n": 8
+   },
+   {
+    "w": "peeped",
+    "n": 13
+   },
+   {
+    "w": "tenderly",
+    "n": 26
+   },
+   {
+    "w": "motherly",
+    "n": 22
+   },
+   {
+    "w": "quenched",
+    "n": 11
+   },
+   {
+    "w": "confiding",
+    "n": 8
+   },
+   {
+    "w": "bashful",
+    "n": 12
+   },
+   {
+    "w": "womanly",
+    "n": 11
+   },
+   {
+    "w": "girlish",
+    "n": 10
+   },
+   {
+    "w": "gratefully",
+    "n": 16
+   },
+   {
+    "w": "croak",
+    "n": 8
+   },
+   {
+    "w": "merriment",
+    "n": 10
+   },
+   {
+    "w": "dreadfully",
+    "n": 15
+   },
+   {
+    "w": "droll",
+    "n": 11
+   },
+   {
+    "w": "wistfully",
+    "n": 9
+   },
+   {
+    "w": "heartily",
+    "n": 23
+   },
+   {
+    "w": "meekly",
+    "n": 9
+   },
+   {
+    "w": "boyish",
+    "n": 16
+   },
+   {
+    "w": "pensive",
+    "n": 11
+   },
+   {
+    "w": "cheerfully",
+    "n": 24
+   },
+   {
+    "w": "sighed",
+    "n": 33
+   }
+  ],
+  "words_to_know": [
+   {
+    "w": "sighed",
+    "n": 33
+   },
+   {
+    "w": "longed",
+    "n": 27
+   },
+   {
+    "w": "tenderly",
+    "n": 26
+   },
+   {
+    "w": "exclaimed",
+    "n": 25
+   },
+   {
+    "w": "cheerfully",
+    "n": 24
+   },
+   {
+    "w": "amuse",
+    "n": 24
+   },
+   {
+    "w": "heartily",
+    "n": 23
+   },
+   {
+    "w": "motherly",
+    "n": 22
+   },
+   {
+    "w": "agreeable",
+    "n": 22
+   },
+   {
+    "w": "trifle",
+    "n": 19
+   },
+   {
+    "w": "glanced",
+    "n": 19
+   },
+   {
+    "w": "fancied",
+    "n": 19
+   },
+   {
+    "w": "comical",
+    "n": 18
+   },
+   {
+    "w": "trifles",
+    "n": 17
+   },
+   {
+    "w": "hurried",
+    "n": 17
+   },
+   {
+    "w": "contented",
+    "n": 17
+   },
+   {
+    "w": "gravely",
+    "n": 16
+   },
+   {
+    "w": "gratefully",
+    "n": 16
+   },
+   {
+    "w": "boyish",
+    "n": 16
+   },
+   {
+    "w": "soberly",
+    "n": 15
+   },
+   {
+    "w": "handkerchief",
+    "n": 15
+   },
+   {
+    "w": "dreadfully",
+    "n": 15
+   },
+   {
+    "w": "countenance",
+    "n": 15
+   },
+   {
+    "w": "rapture",
+    "n": 14
+   },
+   {
+    "w": "feeble",
+    "n": 14
+   },
+   {
+    "w": "dismay",
+    "n": 14
+   },
+   {
+    "w": "comforted",
+    "n": 14
+   },
+   {
+    "w": "peeped",
+    "n": 13
+   },
+   {
+    "w": "muttered",
+    "n": 13
+   },
+   {
+    "w": "garret",
+    "n": 13
+   }
+  ]
+ },
+ "chapters": [
+  {
+   "n": 1,
+   "label": "CHAPTER ONE",
+   "title": "PLAYING PILGRIMS",
+   "words": 4120,
+   "aloud_min": 27,
+   "silent_min": 16
+  },
+  {
+   "n": 2,
+   "label": "CHAPTER TWO",
+   "title": "A MERRY CHRISTMAS",
+   "words": 4067,
+   "aloud_min": 27,
+   "silent_min": 16
+  },
+  {
+   "n": 3,
+   "label": "CHAPTER THREE",
+   "title": "THE LAURENCE BOY",
+   "words": 3898,
+   "aloud_min": 26,
+   "silent_min": 16
+  },
+  {
+   "n": 4,
+   "label": "CHAPTER FOUR",
+   "title": "BURDENS",
+   "words": 4781,
+   "aloud_min": 32,
+   "silent_min": 19
+  },
+  {
+   "n": 5,
+   "label": "CHAPTER FIVE",
+   "title": "BEING NEIGHBORLY",
+   "words": 4443,
+   "aloud_min": 30,
+   "silent_min": 18
+  },
+  {
+   "n": 6,
+   "label": "CHAPTER SIX",
+   "title": "BETH FINDS THE PALACE BEAUTIFUL",
+   "words": 2702,
+   "aloud_min": 18,
+   "silent_min": 11
+  },
+  {
+   "n": 7,
+   "label": "CHAPTER SEVEN",
+   "title": "AMY’S VALLEY OF HUMILIATION",
+   "words": 2626,
+   "aloud_min": 18,
+   "silent_min": 11
+  },
+  {
+   "n": 8,
+   "label": "CHAPTER EIGHT",
+   "title": "JO MEETS APOLLYON",
+   "words": 4280,
+   "aloud_min": 29,
+   "silent_min": 17
+  },
+  {
+   "n": 9,
+   "label": "CHAPTER NINE",
+   "title": "MEG GOES TO VANITY FAIR",
+   "words": 6285,
+   "aloud_min": 42,
+   "silent_min": 25
+  },
+  {
+   "n": 10,
+   "label": "CHAPTER TEN",
+   "title": null,
+   "words": 3346,
+   "aloud_min": 22,
+   "silent_min": 13
+  },
+  {
+   "n": 11,
+   "label": "CHAPTER ELEVEN",
+   "title": "EXPERIMENTS",
+   "words": 4228,
+   "aloud_min": 28,
+   "silent_min": 17
+  },
+  {
+   "n": 12,
+   "label": "CHAPTER TWELVE",
+   "title": "CAMP LAURENCE",
+   "words": 7315,
+   "aloud_min": 49,
+   "silent_min": 29
+  },
+  {
+   "n": 13,
+   "label": "CHAPTER THIRTEEN",
+   "title": "CASTLES IN THE AIR",
+   "words": 3549,
+   "aloud_min": 24,
+   "silent_min": 14
+  },
+  {
+   "n": 14,
+   "label": "CHAPTER FOURTEEN",
+   "title": "SECRETS",
+   "words": 3318,
+   "aloud_min": 22,
+   "silent_min": 13
+  },
+  {
+   "n": 15,
+   "label": "CHAPTER FIFTEEN",
+   "title": "A TELEGRAM",
+   "words": 3308,
+   "aloud_min": 22,
+   "silent_min": 13
+  },
+  {
+   "n": 16,
+   "label": "CHAPTER SIXTEEN",
+   "title": "LETTERS",
+   "words": 2891,
+   "aloud_min": 19,
+   "silent_min": 12
+  },
+  {
+   "n": 17,
+   "label": "CHAPTER SEVENTEEN",
+   "title": "LITTLE FAITHFUL",
+   "words": 2630,
+   "aloud_min": 18,
+   "silent_min": 11
+  },
+  {
+   "n": 18,
+   "label": "CHAPTER EIGHTEEN",
+   "title": "DARK DAYS",
+   "words": 3275,
+   "aloud_min": 22,
+   "silent_min": 13
+  },
+  {
+   "n": 19,
+   "label": "CHAPTER NINETEEN",
+   "title": "AMY’S WILL",
+   "words": 3276,
+   "aloud_min": 22,
+   "silent_min": 13
+  },
+  {
+   "n": 20,
+   "label": "CHAPTER TWENTY",
+   "title": "CONFIDENTIAL",
+   "words": 2726,
+   "aloud_min": 18,
+   "silent_min": 11
+  },
+  {
+   "n": 21,
+   "label": "CHAPTER TWENTY-ONE",
+   "title": "LAURIE MAKES MISCHIEF, AND JO MAKES PEACE",
+   "words": 4432,
+   "aloud_min": 30,
+   "silent_min": 18
+  },
+  {
+   "n": 22,
+   "label": "CHAPTER TWENTY-TWO",
+   "title": "PLEASANT MEADOWS",
+   "words": 2505,
+   "aloud_min": 17,
+   "silent_min": 10
+  },
+  {
+   "n": 23,
+   "label": "CHAPTER TWENTY-THREE",
+   "title": "AUNT MARCH SETTLES THE QUESTION",
+   "words": 4330,
+   "aloud_min": 29,
+   "silent_min": 17
+  },
+  {
+   "n": 24,
+   "label": "CHAPTER TWENTY-FOUR",
+   "title": "GOSSIP",
+   "words": 4392,
+   "aloud_min": 29,
+   "silent_min": 18
+  },
+  {
+   "n": 25,
+   "label": "CHAPTER TWENTY-FIVE",
+   "title": "THE FIRST WEDDING",
+   "words": 2491,
+   "aloud_min": 17,
+   "silent_min": 10
+  },
+  {
+   "n": 26,
+   "label": "CHAPTER TWENTY-SIX",
+   "title": "ARTISTIC ATTEMPTS",
+   "words": 3911,
+   "aloud_min": 26,
+   "silent_min": 16
+  },
+  {
+   "n": 27,
+   "label": "CHAPTER TWENTY-SEVEN",
+   "title": "LITERARY LESSONS",
+   "words": 2891,
+   "aloud_min": 19,
+   "silent_min": 12
+  },
+  {
+   "n": 28,
+   "label": "CHAPTER TWENTY-EIGHT",
+   "title": "DOMESTIC EXPERIENCES",
+   "words": 5771,
+   "aloud_min": 38,
+   "silent_min": 23
+  },
+  {
+   "n": 29,
+   "label": "CHAPTER TWENTY-NINE",
+   "title": "CALLS",
+   "words": 4872,
+   "aloud_min": 32,
+   "silent_min": 19
+  },
+  {
+   "n": 30,
+   "label": "CHAPTER THIRTY",
+   "title": "CONSEQUENCES",
+   "words": 4434,
+   "aloud_min": 30,
+   "silent_min": 18
+  },
+  {
+   "n": 31,
+   "label": "CHAPTER THIRTY-ONE",
+   "title": "OUR FOREIGN CORRESPONDENT",
+   "words": 3942,
+   "aloud_min": 26,
+   "silent_min": 16
+  },
+  {
+   "n": 32,
+   "label": "CHAPTER THIRTY-TWO",
+   "title": "TENDER TROUBLES",
+   "words": 4321,
+   "aloud_min": 29,
+   "silent_min": 17
+  },
+  {
+   "n": 33,
+   "label": "CHAPTER THIRTY-THREE",
+   "title": "JO’S JOURNAL",
+   "words": 5052,
+   "aloud_min": 34,
+   "silent_min": 20
+  },
+  {
+   "n": 34,
+   "label": "CHAPTER THIRTY-FOUR",
+   "title": "FRIEND",
+   "words": 5938,
+   "aloud_min": 40,
+   "silent_min": 24
+  },
+  {
+   "n": 35,
+   "label": "CHAPTER THIRTY-FIVE",
+   "title": "HEARTACHE",
+   "words": 4039,
+   "aloud_min": 27,
+   "silent_min": 16
+  },
+  {
+   "n": 36,
+   "label": "CHAPTER THIRTY-SIX",
+   "title": "BETH’S SECRET",
+   "words": 2224,
+   "aloud_min": 15,
+   "silent_min": 9
+  },
+  {
+   "n": 37,
+   "label": "CHAPTER THIRTY-SEVEN",
+   "title": "NEW IMPRESSIONS",
+   "words": 4236,
+   "aloud_min": 28,
+   "silent_min": 17
+  },
+  {
+   "n": 38,
+   "label": "CHAPTER THIRTY-EIGHT",
+   "title": "ON THE SHELF",
+   "words": 4830,
+   "aloud_min": 32,
+   "silent_min": 19
+  },
+  {
+   "n": 39,
+   "label": "CHAPTER THIRTY-NINE",
+   "title": "LAZY LAURENCE",
+   "words": 5114,
+   "aloud_min": 34,
+   "silent_min": 20
+  },
+  {
+   "n": 40,
+   "label": "CHAPTER FORTY",
+   "title": "THE VALLEY OF THE SHADOW",
+   "words": 2078,
+   "aloud_min": 14,
+   "silent_min": 8
+  },
+  {
+   "n": 41,
+   "label": "CHAPTER FORTY-ONE",
+   "title": "LEARNING TO FORGET",
+   "words": 4918,
+   "aloud_min": 33,
+   "silent_min": 20
+  },
+  {
+   "n": 42,
+   "label": "CHAPTER FORTY-TWO",
+   "title": "ALL ALONE",
+   "words": 3156,
+   "aloud_min": 21,
+   "silent_min": 13
+  },
+  {
+   "n": 43,
+   "label": "CHAPTER FORTY-THREE",
+   "title": "SURPRISES",
+   "words": 6210,
+   "aloud_min": 41,
+   "silent_min": 25
+  },
+  {
+   "n": 44,
+   "label": "CHAPTER FORTY-FOUR",
+   "title": "MY LORD AND LADY",
+   "words": 1925,
+   "aloud_min": 13,
+   "silent_min": 8
+  },
+  {
+   "n": 45,
+   "label": "CHAPTER FORTY-FIVE",
+   "title": "DAISY AND DEMI",
+   "words": 2213,
+   "aloud_min": 15,
+   "silent_min": 9
+  },
+  {
+   "n": 46,
+   "label": "CHAPTER FORTY-SIX",
+   "title": "UNDER THE UMBRELLA",
+   "words": 5069,
+   "aloud_min": 34,
+   "silent_min": 20
+  },
+  {
+   "n": 47,
+   "label": "CHAPTER FORTY-SEVEN",
+   "title": "HARVEST TIME",
+   "words": 4149,
+   "aloud_min": 28,
+   "silent_min": 17
+  }
+ ],
+ "first_line": "“Christmas won’t be Christmas without any presents,” grumbled Jo, lying on the rug.",
+ "arc": {
+  "points": [
+   -1.126,
+   -1.071,
+   -1.0,
+   -0.917,
+   -0.831,
+   -0.792,
+   -0.738,
+   -0.698,
+   -0.733,
+   -0.723,
+   -0.729,
+   -0.764,
+   -0.851,
+   -0.983,
+   -1.037,
+   -1.06,
+   -0.99,
+   -0.945,
+   -0.989,
+   -1.044,
+   -1.095,
+   -1.098,
+   -1.1,
+   -1.087,
+   -1.083,
+   -1.153,
+   -1.143,
+   -1.117,
+   -1.114,
+   -1.133,
+   -1.161,
+   -1.119,
+   -1.092,
+   -1.063,
+   -1.091,
+   -1.202,
+   -1.171,
+   -1.068,
+   -0.935,
+   -0.782,
+   -0.654,
+   -0.548,
+   -0.398,
+   -0.105,
+   0.244,
+   0.484,
+   0.717,
+   0.907,
+   0.979,
+   0.954,
+   0.936,
+   0.825,
+   0.62,
+   0.418,
+   0.215,
+   -0.034,
+   -0.192,
+   -0.246,
+   -0.208,
+   -0.159,
+   -0.052,
+   0.083,
+   0.185,
+   0.302,
+   0.404,
+   0.43,
+   0.423,
+   0.403,
+   0.356,
+   0.346,
+   0.325,
+   0.277,
+   0.178,
+   0.137,
+   0.099,
+   0.096,
+   0.141,
+   0.233,
+   0.215,
+   0.208,
+   0.322,
+   0.517,
+   0.68,
+   0.892,
+   1.107,
+   1.269,
+   1.415,
+   1.597,
+   1.73,
+   1.76,
+   1.778,
+   1.843,
+   1.889,
+   1.921,
+   1.923,
+   1.872,
+   1.862,
+   1.895,
+   1.974,
+   2.038
+  ],
+  "chapter_marks": [
+   0.0,
+   2.21,
+   4.39,
+   6.48,
+   9.04,
+   11.43,
+   12.87,
+   14.28,
+   16.58,
+   19.95,
+   21.74,
+   24.01,
+   27.93,
+   29.83,
+   31.61,
+   33.39,
+   34.94,
+   36.35,
+   38.1,
+   39.86,
+   41.32,
+   43.7,
+   45.04,
+   47.36,
+   49.72,
+   51.05,
+   53.15,
+   54.7,
+   57.79,
+   60.4,
+   62.78,
+   64.9,
+   67.21,
+   69.92,
+   73.11,
+   75.27,
+   76.46,
+   78.73,
+   81.32,
+   84.07,
+   85.18,
+   87.82,
+   89.51,
+   92.84,
+   93.87,
+   95.06,
+   97.78
+  ],
+  "method": "VADER sentence sentiment, 100 equal slices, smoothed, z-scored"
+ },
+ "cast": {
+  "nodes": [
+   {
+    "id": "Meg",
+    "mentions": 683,
+    "first_chapter": 1,
+    "by_chapter": [
+     26,
+     20,
+     36,
+     17,
+     13,
+     5,
+     5,
+     16,
+     71,
+     4,
+     24,
+     41,
+     21,
+     21,
+     18,
+     14,
+     21,
+     14,
+     1,
+     25,
+     31,
+     9,
+     56,
+     29,
+     15,
+     5,
+     2,
+     51,
+     2,
+     0,
+     1,
+     3,
+     1,
+     0,
+     2,
+     3,
+     0,
+     40,
+     1,
+     1,
+     0,
+     3,
+     3,
+     0,
+     2,
+     4,
+     6
+    ]
+   },
+   {
+    "id": "Amy",
+    "mentions": 645,
+    "first_chapter": 1,
+    "by_chapter": [
+     23,
+     13,
+     2,
+     14,
+     6,
+     6,
+     27,
+     48,
+     3,
+     5,
+     17,
+     11,
+     8,
+     6,
+     8,
+     7,
+     19,
+     3,
+     30,
+     9,
+     2,
+     9,
+     7,
+     15,
+     7,
+     37,
+     3,
+     3,
+     46,
+     57,
+     5,
+     7,
+     5,
+     0,
+     0,
+     3,
+     31,
+     0,
+     45,
+     1,
+     33,
+     7,
+     31,
+     13,
+     1,
+     2,
+     10
+    ]
+   },
+   {
+    "id": "Laurie",
+    "mentions": 596,
+    "first_chapter": 3,
+    "by_chapter": [
+     0,
+     0,
+     16,
+     0,
+     35,
+     9,
+     7,
+     17,
+     24,
+     4,
+     11,
+     31,
+     27,
+     21,
+     8,
+     9,
+     12,
+     22,
+     16,
+     5,
+     26,
+     8,
+     11,
+     20,
+     11,
+     5,
+     0,
+     11,
+     3,
+     12,
+     3,
+     21,
+     1,
+     2,
+     34,
+     3,
+     26,
+     0,
+     33,
+     0,
+     34,
+     4,
+     29,
+     10,
+     0,
+     2,
+     13
+    ]
+   },
+   {
+    "id": "Beth",
+    "mentions": 459,
+    "first_chapter": 1,
+    "by_chapter": [
+     26,
+     12,
+     2,
+     16,
+     14,
+     28,
+     5,
+     9,
+     5,
+     5,
+     19,
+     20,
+     13,
+     5,
+     12,
+     9,
+     29,
+     29,
+     7,
+     7,
+     1,
+     15,
+     6,
+     9,
+     6,
+     5,
+     4,
+     0,
+     1,
+     5,
+     3,
+     31,
+     6,
+     2,
+     3,
+     37,
+     1,
+     0,
+     1,
+     21,
+     7,
+     9,
+     8,
+     0,
+     2,
+     1,
+     3
+    ]
+   },
+   {
+    "id": "John",
+    "mentions": 163,
+    "first_chapter": 5,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     0,
+     1,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     1,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     12,
+     4,
+     0,
+     17,
+     11,
+     6,
+     0,
+     0,
+     58,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     1,
+     1,
+     1,
+     45,
+     0,
+     1,
+     0,
+     0,
+     1,
+     0,
+     0,
+     0,
+     3
+    ]
+   },
+   {
+    "id": "Hannah",
+    "mentions": 125,
+    "first_chapter": 1,
+    "by_chapter": [
+     1,
+     5,
+     6,
+     5,
+     0,
+     3,
+     1,
+     1,
+     1,
+     3,
+     6,
+     0,
+     1,
+     1,
+     6,
+     13,
+     11,
+     18,
+     1,
+     2,
+     0,
+     4,
+     1,
+     4,
+     1,
+     8,
+     0,
+     5,
+     1,
+     0,
+     0,
+     0,
+     2,
+     1,
+     1,
+     0,
+     1,
+     3,
+     0,
+     1,
+     0,
+     1,
+     4,
+     0,
+     2,
+     0,
+     0
+    ]
+   },
+   {
+    "id": "Brooke",
+    "mentions": 108,
+    "first_chapter": 5,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     0,
+     2,
+     1,
+     0,
+     0,
+     0,
+     0,
+     0,
+     26,
+     7,
+     1,
+     4,
+     6,
+     0,
+     1,
+     0,
+     4,
+     9,
+     6,
+     22,
+     5,
+     2,
+     0,
+     0,
+     8,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     1,
+     0,
+     0,
+     3,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "id": "Teddy",
+    "mentions": 64,
+    "first_chapter": 13,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     2,
+     1,
+     0,
+     1,
+     0,
+     3,
+     0,
+     3,
+     6,
+     0,
+     1,
+     3,
+     1,
+     0,
+     0,
+     3,
+     1,
+     4,
+     0,
+     2,
+     2,
+     1,
+     7,
+     0,
+     0,
+     0,
+     2,
+     0,
+     0,
+     2,
+     10,
+     1,
+     0,
+     1,
+     7
+    ]
+   },
+   {
+    "id": "Fred",
+    "mentions": 52,
+    "first_chapter": 12,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     21,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     22,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     4,
+     0,
+     4,
+     1,
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "id": "Demi",
+    "mentions": 52,
+    "first_chapter": 28,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     3,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     22,
+     0,
+     0,
+     0,
+     1,
+     3,
+     0,
+     21,
+     0,
+     2
+    ]
+   },
+   {
+    "id": "Sallie",
+    "mentions": 49,
+    "first_chapter": 3,
+    "by_chapter": [
+     0,
+     0,
+     4,
+     0,
+     0,
+     0,
+     0,
+     0,
+     10,
+     0,
+     2,
+     14,
+     0,
+     1,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     5,
+     1,
+     0,
+     0,
+     10,
+     1,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     1,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "id": "Marmee",
+    "mentions": 48,
+    "first_chapter": 1,
+    "by_chapter": [
+     3,
+     4,
+     3,
+     5,
+     2,
+     0,
+     1,
+     1,
+     3,
+     0,
+     4,
+     2,
+     0,
+     0,
+     2,
+     1,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     2,
+     0,
+     0,
+     0,
+     0,
+     1,
+     1,
+     2,
+     4,
+     0,
+     0,
+     1,
+     0,
+     1,
+     0,
+     0,
+     0,
+     2,
+     0,
+     0,
+     0,
+     1,
+     2
+    ]
+   },
+   {
+    "id": "Moffat",
+    "mentions": 35,
+    "first_chapter": 3,
+    "by_chapter": [
+     0,
+     0,
+     1,
+     0,
+     0,
+     0,
+     0,
+     0,
+     17,
+     0,
+     1,
+     2,
+     0,
+     2,
+     0,
+     0,
+     0,
+     0,
+     0,
+     1,
+     0,
+     0,
+     1,
+     2,
+     2,
+     0,
+     0,
+     3,
+     0,
+     0,
+     0,
+     1,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     2,
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "id": "Kate",
+    "mentions": 30,
+    "first_chapter": 12,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     27,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     3,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   }
+  ],
+  "edges": [
+   {
+    "a": "Amy",
+    "b": "Laurie",
+    "w": 132
+   },
+   {
+    "a": "Amy",
+    "b": "Beth",
+    "w": 110
+   },
+   {
+    "a": "Beth",
+    "b": "Meg",
+    "w": 100
+   },
+   {
+    "a": "Amy",
+    "b": "Meg",
+    "w": 97
+   },
+   {
+    "a": "Laurie",
+    "b": "Meg",
+    "w": 81
+   },
+   {
+    "a": "John",
+    "b": "Meg",
+    "w": 78
+   },
+   {
+    "a": "Beth",
+    "b": "Laurie",
+    "w": 59
+   },
+   {
+    "a": "Brooke",
+    "b": "Meg",
+    "w": 50
+   },
+   {
+    "a": "Beth",
+    "b": "Hannah",
+    "w": 44
+   },
+   {
+    "a": "Hannah",
+    "b": "Meg",
+    "w": 40
+   },
+   {
+    "a": "Brooke",
+    "b": "Laurie",
+    "w": 32
+   },
+   {
+    "a": "Amy",
+    "b": "Hannah",
+    "w": 30
+   },
+   {
+    "a": "Hannah",
+    "b": "Laurie",
+    "w": 23
+   },
+   {
+    "a": "Meg",
+    "b": "Sallie",
+    "w": 21
+   },
+   {
+    "a": "Brooke",
+    "b": "John",
+    "w": 17
+   },
+   {
+    "a": "Marmee",
+    "b": "Meg",
+    "w": 15
+   },
+   {
+    "a": "Meg",
+    "b": "Moffat",
+    "w": 15
+   },
+   {
+    "a": "Beth",
+    "b": "Brooke",
+    "w": 13
+   },
+   {
+    "a": "Beth",
+    "b": "Marmee",
+    "w": 11
+   },
+   {
+    "a": "John",
+    "b": "Laurie",
+    "w": 11
+   },
+   {
+    "a": "Laurie",
+    "b": "Teddy",
+    "w": 11
+   },
+   {
+    "a": "Demi",
+    "b": "Meg",
+    "w": 11
+   },
+   {
+    "a": "Fred",
+    "b": "Laurie",
+    "w": 10
+   },
+   {
+    "a": "John",
+    "b": "Sallie",
+    "w": 9
+   },
+   {
+    "a": "Amy",
+    "b": "John",
+    "w": 9
+   },
+   {
+    "a": "Beth",
+    "b": "John",
+    "w": 9
+   },
+   {
+    "a": "Laurie",
+    "b": "Moffat",
+    "w": 8
+   },
+   {
+    "a": "Fred",
+    "b": "Kate",
+    "w": 8
+   },
+   {
+    "a": "Kate",
+    "b": "Meg",
+    "w": 8
+   },
+   {
+    "a": "Amy",
+    "b": "Brooke",
+    "w": 8
+   },
+   {
+    "a": "Hannah",
+    "b": "John",
+    "w": 8
+   },
+   {
+    "a": "Moffat",
+    "b": "Sallie",
+    "w": 7
+   },
+   {
+    "a": "Brooke",
+    "b": "Kate",
+    "w": 7
+   },
+   {
+    "a": "Amy",
+    "b": "Teddy",
+    "w": 7
+   },
+   {
+    "a": "Meg",
+    "b": "Teddy",
+    "w": 7
+   },
+   {
+    "a": "Demi",
+    "b": "John",
+    "w": 7
+   },
+   {
+    "a": "Amy",
+    "b": "Marmee",
+    "w": 6
+   },
+   {
+    "a": "Laurie",
+    "b": "Marmee",
+    "w": 6
+   },
+   {
+    "a": "Kate",
+    "b": "Laurie",
+    "w": 6
+   },
+   {
+    "a": "Brooke",
+    "b": "Hannah",
+    "w": 6
+   },
+   {
+    "a": "Fred",
+    "b": "Meg",
+    "w": 5
+   },
+   {
+    "a": "Fred",
+    "b": "Sallie",
+    "w": 5
+   },
+   {
+    "a": "Amy",
+    "b": "Sallie",
+    "w": 5
+   },
+   {
+    "a": "Beth",
+    "b": "Teddy",
+    "w": 5
+   },
+   {
+    "a": "Beth",
+    "b": "Moffat",
+    "w": 4
+   },
+   {
+    "a": "Amy",
+    "b": "Moffat",
+    "w": 4
+   },
+   {
+    "a": "Beth",
+    "b": "Kate",
+    "w": 4
+   },
+   {
+    "a": "Brooke",
+    "b": "Fred",
+    "w": 4
+   },
+   {
+    "a": "Beth",
+    "b": "Fred",
+    "w": 4
+   },
+   {
+    "a": "Brooke",
+    "b": "Sallie",
+    "w": 4
+   },
+   {
+    "a": "Amy",
+    "b": "Fred",
+    "w": 4
+   },
+   {
+    "a": "Laurie",
+    "b": "Sallie",
+    "w": 4
+   },
+   {
+    "a": "John",
+    "b": "Moffat",
+    "w": 4
+   },
+   {
+    "a": "Demi",
+    "b": "Hannah",
+    "w": 4
+   },
+   {
+    "a": "Beth",
+    "b": "Sallie",
+    "w": 3
+   },
+   {
+    "a": "Hannah",
+    "b": "Marmee",
+    "w": 3
+   },
+   {
+    "a": "Demi",
+    "b": "Teddy",
+    "w": 3
+   },
+   {
+    "a": "Hannah",
+    "b": "Sallie",
+    "w": 2
+   },
+   {
+    "a": "Hannah",
+    "b": "Moffat",
+    "w": 2
+   },
+   {
+    "a": "Amy",
+    "b": "Kate",
+    "w": 2
+   },
+   {
+    "a": "Kate",
+    "b": "Sallie",
+    "w": 2
+   },
+   {
+    "a": "Brooke",
+    "b": "Teddy",
+    "w": 2
+   },
+   {
+    "a": "John",
+    "b": "Marmee",
+    "w": 2
+   },
+   {
+    "a": "Demi",
+    "b": "Laurie",
+    "w": 2
+   },
+   {
+    "a": "Amy",
+    "b": "Demi",
+    "w": 2
+   },
+   {
+    "a": "Beth",
+    "b": "Demi",
+    "w": 2
+   }
+  ],
+  "method": "Name mentions; two characters are linked when named in the same paragraph (2+ times). Names found automatically: the most-named capitalised words, which can include places."
+ }
+}

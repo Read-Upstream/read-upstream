@@ -1,0 +1,359 @@
+{
+ "slug": "the-road",
+ "source": {
+  "name": "HathiTrust",
+  "id": "mdp.49015003688786",
+  "title": "The road /",
+  "url": "https://babel.hathitrust.org/cgi/pt?id=mdp.49015003688786",
+  "edition": "2006"
+ },
+ "method": "word-counts",
+ "auto": true,
+ "role": "page",
+ "label": null,
+ "words": 59328,
+ "sentences": 6746,
+ "pages": 246,
+ "hours_silent": 4.0,
+ "hours_aloud": 6.6,
+ "difficulty": {
+  "fk_grade": 2.0,
+  "words_per_sentence": 8.8,
+  "median_sentence": null,
+  "long_sentence_share": null,
+  "syllables_per_word": 1.2
+ },
+ "dialogue_share": null,
+ "generated": "2026-12-10",
+ "vocabulary": {
+  "unique_words": 4846,
+  "ttr_1000": 0.37,
+  "rare_share": 0.0275,
+  "distinctive": [
+   {
+    "w": "knapsack",
+    "n": 16
+   },
+   {
+    "w": "squatted",
+    "n": 20
+   },
+   {
+    "w": "tarp",
+    "n": 59
+   },
+   {
+    "w": "murk",
+    "n": 9
+   },
+   {
+    "w": "blacktop",
+    "n": 9
+   },
+   {
+    "w": "trudged",
+    "n": 9
+   },
+   {
+    "w": "knelt",
+    "n": 20
+   },
+   {
+    "w": "parka",
+    "n": 15
+   },
+   {
+    "w": "crouched",
+    "n": 15
+   },
+   {
+    "w": "blankets",
+    "n": 95
+   },
+   {
+    "w": "shivering",
+    "n": 23
+   },
+   {
+    "w": "blackened",
+    "n": 16
+   },
+   {
+    "w": "coals",
+    "n": 15
+   },
+   {
+    "w": "darkening",
+    "n": 8
+   },
+   {
+    "w": "cart",
+    "n": 125
+   },
+   {
+    "w": "whispered",
+    "n": 35
+   },
+   {
+    "w": "pliers",
+    "n": 10
+   },
+   {
+    "w": "piled",
+    "n": 29
+   },
+   {
+    "w": "blackness",
+    "n": 12
+   },
+   {
+    "w": "couldnt",
+    "n": 26
+   },
+   {
+    "w": "drifts",
+    "n": 9
+   },
+   {
+    "w": "charred",
+    "n": 11
+   },
+   {
+    "w": "shrouded",
+    "n": 9
+   },
+   {
+    "w": "wouldnt",
+    "n": 27
+   }
+  ],
+  "words_to_know": [
+   {
+    "w": "shivering",
+    "n": 23
+   },
+   {
+    "w": "squatted",
+    "n": 20
+   },
+   {
+    "w": "knelt",
+    "n": 20
+   },
+   {
+    "w": "knapsack",
+    "n": 16
+   },
+   {
+    "w": "blackened",
+    "n": 16
+   },
+   {
+    "w": "parka",
+    "n": 15
+   },
+   {
+    "w": "crouched",
+    "n": 15
+   },
+   {
+    "w": "coals",
+    "n": 15
+   },
+   {
+    "w": "blackness",
+    "n": 12
+   },
+   {
+    "w": "charred",
+    "n": 11
+   },
+   {
+    "w": "camped",
+    "n": 11
+   },
+   {
+    "w": "plywood",
+    "n": 10
+   },
+   {
+    "w": "pliers",
+    "n": 10
+   },
+   {
+    "w": "trudged",
+    "n": 9
+   },
+   {
+    "w": "shrouded",
+    "n": 9
+   },
+   {
+    "w": "drifts",
+    "n": 9
+   },
+   {
+    "w": "blacktop",
+    "n": 9
+   },
+   {
+    "w": "scooped",
+    "n": 8
+   },
+   {
+    "w": "pears",
+    "n": 8
+   },
+   {
+    "w": "darkening",
+    "n": 8
+   },
+   {
+    "w": "binoculars",
+    "n": 8
+   },
+   {
+    "w": "shouldnt",
+    "n": 7
+   },
+   {
+    "w": "propped",
+    "n": 7
+   },
+   {
+    "w": "huddled",
+    "n": 7
+   },
+   {
+    "w": "galley",
+    "n": 7
+   },
+   {
+    "w": "coughed",
+    "n": 7
+   },
+   {
+    "w": "cocked",
+    "n": 7
+   },
+   {
+    "w": "clung",
+    "n": 7
+   },
+   {
+    "w": "werent",
+    "n": 6
+   },
+   {
+    "w": "unscrewed",
+    "n": 6
+   }
+  ]
+ },
+ "arc": {
+  "points": [
+   0.914,
+   0.863,
+   0.871,
+   0.816,
+   0.751,
+   0.666,
+   0.656,
+   0.564,
+   0.455,
+   0.421,
+   0.39,
+   0.327,
+   0.419,
+   0.544,
+   0.602,
+   0.537,
+   0.478,
+   0.384,
+   0.251,
+   0.13,
+   -0.009,
+   -0.337,
+   -0.747,
+   -1.069,
+   -1.313,
+   -1.542,
+   -1.714,
+   -1.864,
+   -2.036,
+   -2.148,
+   -2.137,
+   -2.009,
+   -1.86,
+   -1.769,
+   -1.619,
+   -1.395,
+   -1.159,
+   -0.911,
+   -0.769,
+   -0.681,
+   -0.614,
+   -0.518,
+   -0.251,
+   -0.011,
+   0.164,
+   0.341,
+   0.541,
+   0.873,
+   1.276,
+   1.612,
+   1.854,
+   1.931,
+   2.036,
+   2.107,
+   2.107,
+   2.014,
+   1.82,
+   1.503,
+   1.246,
+   1.019,
+   0.813,
+   0.535,
+   0.221,
+   0.039,
+   -0.008,
+   -0.073,
+   -0.018,
+   0.041,
+   0.048,
+   0.061,
+   0.087,
+   0.215,
+   0.195,
+   0.119,
+   0.115,
+   0.054,
+   -0.036,
+   -0.027,
+   0.038,
+   0.124,
+   0.132,
+   0.171,
+   0.114,
+   -0.016,
+   -0.175,
+   -0.306,
+   -0.481,
+   -0.745,
+   -1.015,
+   -1.222,
+   -1.318,
+   -1.224,
+   -1.032,
+   -0.726,
+   -0.49,
+   -0.288,
+   -0.105,
+   0.133,
+   0.402,
+   0.644
+  ],
+  "chapter_marks": [],
+  "method": "VADER word sentiment on each page's word counts (no text), 100 equal slices, smoothed, z-scored"
+ }
+}

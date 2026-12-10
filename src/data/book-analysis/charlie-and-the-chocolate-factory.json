@@ -1,0 +1,861 @@
+{
+ "slug": "charlie-and-the-chocolate-factory",
+ "source": {
+  "name": "HathiTrust",
+  "id": "pst.000060223920",
+  "title": "Charlie and the chocolate factory /",
+  "url": "https://babel.hathitrust.org/cgi/pt?id=pst.000060223920",
+  "edition": "2001"
+ },
+ "method": "word-counts",
+ "auto": true,
+ "role": "page",
+ "label": null,
+ "words": 33352,
+ "sentences": 3395,
+ "pages": 178,
+ "hours_silent": 2.2,
+ "hours_aloud": 3.7,
+ "difficulty": {
+  "fk_grade": 4.0,
+  "words_per_sentence": 9.8,
+  "median_sentence": null,
+  "long_sentence_share": null,
+  "syllables_per_word": 1.34
+ },
+ "dialogue_share": null,
+ "generated": "2026-12-10",
+ "vocabulary": {
+  "unique_words": 3447,
+  "ttr_1000": 0.39,
+  "rare_share": 0.0365,
+  "distinctive": [
+   {
+    "w": "shrieked",
+    "n": 11
+   },
+   {
+    "w": "whizzing",
+    "n": 10
+   },
+   {
+    "w": "grownups",
+    "n": 8
+   },
+   {
+    "w": "cacao",
+    "n": 15
+   },
+   {
+    "w": "shouted",
+    "n": 77
+   },
+   {
+    "w": "candies",
+    "n": 16
+   },
+   {
+    "w": "shopkeeper",
+    "n": 8
+   },
+   {
+    "w": "chewing",
+    "n": 41
+   },
+   {
+    "w": "cried",
+    "n": 124
+   },
+   {
+    "w": "wrapper",
+    "n": 11
+   },
+   {
+    "w": "whispered",
+    "n": 19
+   },
+   {
+    "w": "fudge",
+    "n": 14
+   },
+   {
+    "w": "blueberry",
+    "n": 13
+   },
+   {
+    "w": "chute",
+    "n": 10
+   },
+   {
+    "w": "squirrels",
+    "n": 15
+   },
+   {
+    "w": "elevator",
+    "n": 49
+   },
+   {
+    "w": "screamed",
+    "n": 22
+   },
+   {
+    "w": "stared",
+    "n": 16
+   },
+   {
+    "w": "marvelous",
+    "n": 13
+   },
+   {
+    "w": "squirrel",
+    "n": 17
+   },
+   {
+    "w": "chocolate",
+    "n": 107
+   },
+   {
+    "w": "candy",
+    "n": 57
+   },
+   {
+    "w": "vitamin",
+    "n": 28
+   },
+   {
+    "w": "yelled",
+    "n": 14
+   }
+  ],
+  "words_to_know": [
+   {
+    "w": "candies",
+    "n": 16
+   },
+   {
+    "w": "cacao",
+    "n": 15
+   },
+   {
+    "w": "wrapper",
+    "n": 11
+   },
+   {
+    "w": "shrieked",
+    "n": 11
+   },
+   {
+    "w": "whizzing",
+    "n": 10
+   },
+   {
+    "w": "chute",
+    "n": 10
+   },
+   {
+    "w": "shopkeeper",
+    "n": 8
+   },
+   {
+    "w": "grownups",
+    "n": 8
+   },
+   {
+    "w": "walnuts",
+    "n": 6
+   },
+   {
+    "w": "chewed",
+    "n": 6
+   },
+   {
+    "w": "caterpillars",
+    "n": 6
+   },
+   {
+    "w": "whips",
+    "n": 5
+   },
+   {
+    "w": "shelling",
+    "n": 5
+   },
+   {
+    "w": "peering",
+    "n": 5
+   },
+   {
+    "w": "hurried",
+    "n": 5
+   },
+   {
+    "w": "grinning",
+    "n": 5
+   },
+   {
+    "w": "gazing",
+    "n": 5
+   },
+   {
+    "w": "finder",
+    "n": 5
+   },
+   {
+    "w": "twinkling",
+    "n": 4
+   },
+   {
+    "w": "sighed",
+    "n": 4
+   },
+   {
+    "w": "runny",
+    "n": 4
+   },
+   {
+    "w": "riverbank",
+    "n": 4
+   },
+   {
+    "w": "revolting",
+    "n": 4
+   },
+   {
+    "w": "paces",
+    "n": 4
+   },
+   {
+    "w": "giggling",
+    "n": 4
+   },
+   {
+    "w": "gasped",
+    "n": 4
+   },
+   {
+    "w": "gangsters",
+    "n": 4
+   },
+   {
+    "w": "excitedly",
+    "n": 4
+   },
+   {
+    "w": "anxiously",
+    "n": 4
+   },
+   {
+    "w": "wrappers",
+    "n": 3
+   }
+  ]
+ },
+ "arc": {
+  "points": [
+   0.787,
+   0.745,
+   0.615,
+   0.613,
+   0.628,
+   0.72,
+   0.721,
+   0.631,
+   0.556,
+   0.497,
+   0.498,
+   0.616,
+   0.67,
+   0.667,
+   0.647,
+   0.643,
+   0.682,
+   0.691,
+   0.715,
+   0.756,
+   0.795,
+   0.796,
+   0.882,
+   0.965,
+   1.096,
+   1.275,
+   1.531,
+   1.671,
+   1.797,
+   1.881,
+   2.017,
+   2.099,
+   2.108,
+   2.059,
+   1.931,
+   1.649,
+   1.529,
+   1.321,
+   1.069,
+   0.734,
+   0.396,
+   0.125,
+   -0.099,
+   -0.227,
+   -0.194,
+   -0.307,
+   -0.347,
+   -0.35,
+   -0.321,
+   -0.32,
+   -0.335,
+   -0.378,
+   -0.543,
+   -0.76,
+   -0.893,
+   -1.049,
+   -1.19,
+   -1.316,
+   -1.386,
+   -1.402,
+   -1.488,
+   -1.507,
+   -1.544,
+   -1.55,
+   -1.535,
+   -1.502,
+   -1.471,
+   -1.423,
+   -1.484,
+   -1.443,
+   -1.316,
+   -1.169,
+   -1.05,
+   -0.916,
+   -0.829,
+   -0.748,
+   -0.703,
+   -0.552,
+   -0.415,
+   -0.39,
+   -0.375,
+   -0.42,
+   -0.457,
+   -0.411,
+   -0.33,
+   -0.321,
+   -0.357,
+   -0.403,
+   -0.446,
+   -0.446,
+   -0.436,
+   -0.407,
+   -0.485,
+   -0.592,
+   -0.553,
+   -0.436,
+   -0.423,
+   -0.38,
+   -0.378,
+   -0.315
+  ],
+  "chapter_marks": [],
+  "method": "VADER word sentiment on each page's word counts (no text), 100 equal slices, smoothed, z-scored"
+ },
+ "cast": {
+  "nodes": [
+   {
+    "id": "Wonka",
+    "mentions": 319,
+    "first_chapter": 1,
+    "by_chapter": [
+     27,
+     22,
+     6,
+     20,
+     29,
+     43,
+     50,
+     41,
+     52,
+     29
+    ]
+   },
+   {
+    "id": "Charlie",
+    "mentions": 253,
+    "first_chapter": 1,
+    "by_chapter": [
+     53,
+     33,
+     35,
+     25,
+     9,
+     14,
+     13,
+     17,
+     23,
+     31
+    ]
+   },
+   {
+    "id": "Grandpa",
+    "mentions": 160,
+    "first_chapter": 1,
+    "by_chapter": [
+     31,
+     23,
+     14,
+     16,
+     12,
+     8,
+     7,
+     10,
+     21,
+     18
+    ]
+   },
+   {
+    "id": "Joe",
+    "mentions": 127,
+    "first_chapter": 1,
+    "by_chapter": [
+     24,
+     14,
+     9,
+     15,
+     7,
+     7,
+     5,
+     10,
+     21,
+     15
+    ]
+   },
+   {
+    "id": "Teavee",
+    "mentions": 90,
+    "first_chapter": 1,
+    "by_chapter": [
+     1,
+     0,
+     4,
+     2,
+     0,
+     4,
+     7,
+     26,
+     45,
+     1
+    ]
+   },
+   {
+    "id": "Bucket",
+    "mentions": 75,
+    "first_chapter": 1,
+    "by_chapter": [
+     15,
+     11,
+     12,
+     19,
+     1,
+     3,
+     4,
+     2,
+     1,
+     7
+    ]
+   },
+   {
+    "id": "Gloop",
+    "mentions": 62,
+    "first_chapter": 1,
+    "by_chapter": [
+     1,
+     2,
+     0,
+     3,
+     54,
+     1,
+     0,
+     0,
+     0,
+     1
+    ]
+   },
+   {
+    "id": "Oompa",
+    "mentions": 60,
+    "first_chapter": 1,
+    "by_chapter": [
+     1,
+     0,
+     0,
+     0,
+     24,
+     11,
+     9,
+     10,
+     4,
+     1
+    ]
+   },
+   {
+    "id": "Salt",
+    "mentions": 52,
+    "first_chapter": 2,
+    "by_chapter": [
+     0,
+     2,
+     0,
+     4,
+     4,
+     4,
+     20,
+     15,
+     0,
+     3
+    ]
+   },
+   {
+    "id": "Mike",
+    "mentions": 46,
+    "first_chapter": 1,
+    "by_chapter": [
+     1,
+     0,
+     3,
+     2,
+     0,
+     4,
+     6,
+     13,
+     16,
+     1
+    ]
+   },
+   {
+    "id": "Veruca",
+    "mentions": 46,
+    "first_chapter": 1,
+    "by_chapter": [
+     1,
+     4,
+     0,
+     3,
+     4,
+     4,
+     21,
+     8,
+     0,
+     1
+    ]
+   },
+   {
+    "id": "Augustus",
+    "mentions": 45,
+    "first_chapter": 1,
+    "by_chapter": [
+     1,
+     3,
+     0,
+     5,
+     34,
+     1,
+     0,
+     0,
+     0,
+     1
+    ]
+   }
+  ],
+  "edges": [
+   {
+    "a": "Charlie",
+    "b": "Wonka",
+    "w": 72
+   },
+   {
+    "a": "Grandpa",
+    "b": "Joe",
+    "w": 70
+   },
+   {
+    "a": "Charlie",
+    "b": "Grandpa",
+    "w": 69
+   },
+   {
+    "a": "Charlie",
+    "b": "Joe",
+    "w": 65
+   },
+   {
+    "a": "Grandpa",
+    "b": "Wonka",
+    "w": 59
+   },
+   {
+    "a": "Joe",
+    "b": "Wonka",
+    "w": 56
+   },
+   {
+    "a": "Bucket",
+    "b": "Charlie",
+    "w": 42
+   },
+   {
+    "a": "Teavee",
+    "b": "Wonka",
+    "w": 33
+   },
+   {
+    "a": "Bucket",
+    "b": "Grandpa",
+    "w": 31
+   },
+   {
+    "a": "Oompa",
+    "b": "Wonka",
+    "w": 30
+   },
+   {
+    "a": "Mike",
+    "b": "Teavee",
+    "w": 30
+   },
+   {
+    "a": "Bucket",
+    "b": "Joe",
+    "w": 29
+   },
+   {
+    "a": "Bucket",
+    "b": "Wonka",
+    "w": 27
+   },
+   {
+    "a": "Mike",
+    "b": "Wonka",
+    "w": 25
+   },
+   {
+    "a": "Salt",
+    "b": "Veruca",
+    "w": 21
+   },
+   {
+    "a": "Charlie",
+    "b": "Teavee",
+    "w": 20
+   },
+   {
+    "a": "Salt",
+    "b": "Wonka",
+    "w": 20
+   },
+   {
+    "a": "Charlie",
+    "b": "Oompa",
+    "w": 19
+   },
+   {
+    "a": "Augustus",
+    "b": "Gloop",
+    "w": 17
+   },
+   {
+    "a": "Veruca",
+    "b": "Wonka",
+    "w": 17
+   },
+   {
+    "a": "Grandpa",
+    "b": "Oompa",
+    "w": 15
+   },
+   {
+    "a": "Joe",
+    "b": "Oompa",
+    "w": 15
+   },
+   {
+    "a": "Charlie",
+    "b": "Mike",
+    "w": 15
+   },
+   {
+    "a": "Augustus",
+    "b": "Wonka",
+    "w": 13
+   },
+   {
+    "a": "Charlie",
+    "b": "Salt",
+    "w": 13
+   },
+   {
+    "a": "Grandpa",
+    "b": "Teavee",
+    "w": 13
+   },
+   {
+    "a": "Gloop",
+    "b": "Wonka",
+    "w": 12
+   },
+   {
+    "a": "Charlie",
+    "b": "Veruca",
+    "w": 12
+   },
+   {
+    "a": "Joe",
+    "b": "Teavee",
+    "w": 11
+   },
+   {
+    "a": "Oompa",
+    "b": "Teavee",
+    "w": 10
+   },
+   {
+    "a": "Teavee",
+    "b": "Veruca",
+    "w": 9
+   },
+   {
+    "a": "Grandpa",
+    "b": "Mike",
+    "w": 9
+   },
+   {
+    "a": "Salt",
+    "b": "Teavee",
+    "w": 9
+   },
+   {
+    "a": "Charlie",
+    "b": "Gloop",
+    "w": 8
+   },
+   {
+    "a": "Augustus",
+    "b": "Charlie",
+    "w": 8
+   },
+   {
+    "a": "Mike",
+    "b": "Veruca",
+    "w": 8
+   },
+   {
+    "a": "Grandpa",
+    "b": "Salt",
+    "w": 8
+   },
+   {
+    "a": "Grandpa",
+    "b": "Veruca",
+    "w": 8
+   },
+   {
+    "a": "Joe",
+    "b": "Mike",
+    "w": 8
+   },
+   {
+    "a": "Mike",
+    "b": "Salt",
+    "w": 8
+   },
+   {
+    "a": "Bucket",
+    "b": "Teavee",
+    "w": 7
+   },
+   {
+    "a": "Bucket",
+    "b": "Mike",
+    "w": 7
+   },
+   {
+    "a": "Oompa",
+    "b": "Salt",
+    "w": 7
+   },
+   {
+    "a": "Gloop",
+    "b": "Grandpa",
+    "w": 6
+   },
+   {
+    "a": "Augustus",
+    "b": "Grandpa",
+    "w": 6
+   },
+   {
+    "a": "Gloop",
+    "b": "Joe",
+    "w": 6
+   },
+   {
+    "a": "Augustus",
+    "b": "Joe",
+    "w": 6
+   },
+   {
+    "a": "Gloop",
+    "b": "Oompa",
+    "w": 6
+   },
+   {
+    "a": "Augustus",
+    "b": "Oompa",
+    "w": 6
+   },
+   {
+    "a": "Joe",
+    "b": "Salt",
+    "w": 6
+   },
+   {
+    "a": "Joe",
+    "b": "Veruca",
+    "w": 6
+   },
+   {
+    "a": "Oompa",
+    "b": "Veruca",
+    "w": 6
+   },
+   {
+    "a": "Mike",
+    "b": "Oompa",
+    "w": 6
+   },
+   {
+    "a": "Bucket",
+    "b": "Salt",
+    "w": 5
+   },
+   {
+    "a": "Bucket",
+    "b": "Gloop",
+    "w": 4
+   },
+   {
+    "a": "Augustus",
+    "b": "Bucket",
+    "w": 4
+   },
+   {
+    "a": "Bucket",
+    "b": "Veruca",
+    "w": 4
+   },
+   {
+    "a": "Bucket",
+    "b": "Oompa",
+    "w": 3
+   }
+  ],
+  "slices": 10,
+  "method": "The most-named proper nouns in HathiTrust's per-page word counts (can include places). Two are linked when named on the same page 3+ times. Columns are tenths of the book."
+ }
+}

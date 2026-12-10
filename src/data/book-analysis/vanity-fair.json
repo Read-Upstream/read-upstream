@@ -1,0 +1,2408 @@
+{
+ "slug": "vanity-fair",
+ "source": {
+  "name": "Project Gutenberg",
+  "id": 599,
+  "title": "Vanity Fair",
+  "url": "https://www.gutenberg.org/ebooks/599"
+ },
+ "method": "full-text",
+ "auto": true,
+ "role": "page",
+ "label": null,
+ "words": 305675,
+ "sentences": 12590,
+ "hours_silent": 20.4,
+ "hours_aloud": 34.0,
+ "difficulty": {
+  "fk_grade": 10.2,
+  "words_per_sentence": 24.3,
+  "median_sentence": 19.0,
+  "long_sentence_share": 0.17,
+  "syllables_per_word": 1.39
+ },
+ "sentence_hist": [
+  0.0836,
+  0.1743,
+  0.1593,
+  0.127,
+  0.1044,
+  0.081,
+  0.1081,
+  0.0629,
+  0.0994
+ ],
+ "dialogue_share": 0.226,
+ "generated": "2026-12-10",
+ "vocabulary": {
+  "unique_words": 16148,
+  "ttr_1000": 0.452,
+  "rare_share": 0.0497,
+  "distinctive": [
+   {
+    "w": "dammy",
+    "n": 14
+   },
+   {
+    "w": "bethought",
+    "n": 10
+   },
+   {
+    "w": "barouche",
+    "n": 12
+   },
+   {
+    "w": "dulness",
+    "n": 11
+   },
+   {
+    "w": "diplomatist",
+    "n": 17
+   },
+   {
+    "w": "assiduity",
+    "n": 8
+   },
+   {
+    "w": "besought",
+    "n": 14
+   },
+   {
+    "w": "grandpapa",
+    "n": 15
+   },
+   {
+    "w": "curtsey",
+    "n": 23
+   },
+   {
+    "w": "artless",
+    "n": 22
+   },
+   {
+    "w": "quitted",
+    "n": 24
+   },
+   {
+    "w": "interposed",
+    "n": 29
+   },
+   {
+    "w": "discomfiture",
+    "n": 8
+   },
+   {
+    "w": "condescended",
+    "n": 12
+   },
+   {
+    "w": "tenderest",
+    "n": 8
+   },
+   {
+    "w": "naturedly",
+    "n": 11
+   },
+   {
+    "w": "whither",
+    "n": 43
+   },
+   {
+    "w": "colloquy",
+    "n": 10
+   },
+   {
+    "w": "dandies",
+    "n": 12
+   },
+   {
+    "w": "prodigiously",
+    "n": 16
+   },
+   {
+    "w": "humoured",
+    "n": 17
+   },
+   {
+    "w": "domestics",
+    "n": 20
+   },
+   {
+    "w": "cordiality",
+    "n": 10
+   },
+   {
+    "w": "sate",
+    "n": 43
+   }
+  ],
+  "words_to_know": [
+   {
+    "w": "natured",
+    "n": 69
+   },
+   {
+    "w": "governess",
+    "n": 51
+   },
+   {
+    "w": "whither",
+    "n": 43
+   },
+   {
+    "w": "odious",
+    "n": 41
+   },
+   {
+    "w": "parlour",
+    "n": 39
+   },
+   {
+    "w": "blushed",
+    "n": 37
+   },
+   {
+    "w": "shawl",
+    "n": 36
+   },
+   {
+    "w": "countenance",
+    "n": 36
+   },
+   {
+    "w": "trembling",
+    "n": 34
+   },
+   {
+    "w": "agreeable",
+    "n": 34
+   },
+   {
+    "w": "timid",
+    "n": 33
+   },
+   {
+    "w": "genteel",
+    "n": 32
+   },
+   {
+    "w": "coachman",
+    "n": 32
+   },
+   {
+    "w": "lodgings",
+    "n": 31
+   },
+   {
+    "w": "prodigious",
+    "n": 30
+   },
+   {
+    "w": "gallant",
+    "n": 30
+   },
+   {
+    "w": "amiable",
+    "n": 30
+   },
+   {
+    "w": "interposed",
+    "n": 29
+   },
+   {
+    "w": "dismal",
+    "n": 28
+   },
+   {
+    "w": "wretch",
+    "n": 27
+   },
+   {
+    "w": "horrid",
+    "n": 27
+   },
+   {
+    "w": "charmed",
+    "n": 27
+   },
+   {
+    "w": "splendour",
+    "n": 26
+   },
+   {
+    "w": "spinster",
+    "n": 26
+   },
+   {
+    "w": "handkerchief",
+    "n": 26
+   },
+   {
+    "w": "astonished",
+    "n": 26
+   },
+   {
+    "w": "pompous",
+    "n": 25
+   },
+   {
+    "w": "guineas",
+    "n": 25
+   },
+   {
+    "w": "footman",
+    "n": 25
+   },
+   {
+    "w": "dined",
+    "n": 25
+   }
+  ]
+ },
+ "chapters": [
+  {
+   "n": 1,
+   "label": "CHAPTER I",
+   "title": "Chiswick Mall",
+   "words": 2715,
+   "aloud_min": 18,
+   "silent_min": 11
+  },
+  {
+   "n": 2,
+   "label": "CHAPTER II",
+   "title": null,
+   "words": 3924,
+   "aloud_min": 26,
+   "silent_min": 16
+  },
+  {
+   "n": 3,
+   "label": "CHAPTER III",
+   "title": "Rebecca Is in Presence of the Enemy",
+   "words": 2962,
+   "aloud_min": 20,
+   "silent_min": 12
+  },
+  {
+   "n": 4,
+   "label": "CHAPTER IV",
+   "title": "The Green Silk Purse",
+   "words": 5280,
+   "aloud_min": 35,
+   "silent_min": 21
+  },
+  {
+   "n": 5,
+   "label": "CHAPTER V",
+   "title": "Dobbin of Ours",
+   "words": 4398,
+   "aloud_min": 29,
+   "silent_min": 18
+  },
+  {
+   "n": 6,
+   "label": "CHAPTER VI",
+   "title": "Vauxhall",
+   "words": 5159,
+   "aloud_min": 34,
+   "silent_min": 21
+  },
+  {
+   "n": 7,
+   "label": "CHAPTER VII",
+   "title": "Crawley of Queen's Crawley",
+   "words": 3246,
+   "aloud_min": 22,
+   "silent_min": 13
+  },
+  {
+   "n": 8,
+   "label": "CHAPTER VIII",
+   "title": "Private and Confidential",
+   "words": 3880,
+   "aloud_min": 26,
+   "silent_min": 16
+  },
+  {
+   "n": 9,
+   "label": "CHAPTER IX",
+   "title": "Family Portraits",
+   "words": 3003,
+   "aloud_min": 20,
+   "silent_min": 12
+  },
+  {
+   "n": 10,
+   "label": "CHAPTER X",
+   "title": "Miss Sharp Begins to Make Friends",
+   "words": 2504,
+   "aloud_min": 17,
+   "silent_min": 10
+  },
+  {
+   "n": 11,
+   "label": "CHAPTER XI",
+   "title": "Arcadian Simplicity",
+   "words": 6206,
+   "aloud_min": 41,
+   "silent_min": 25
+  },
+  {
+   "n": 12,
+   "label": "CHAPTER XII",
+   "title": "Quite a Sentimental Chapter",
+   "words": 3523,
+   "aloud_min": 23,
+   "silent_min": 14
+  },
+  {
+   "n": 13,
+   "label": "CHAPTER XIII",
+   "title": "Sentimental and Otherwise",
+   "words": 4964,
+   "aloud_min": 33,
+   "silent_min": 20
+  },
+  {
+   "n": 14,
+   "label": "CHAPTER XIV",
+   "title": "Miss Crawley at Home",
+   "words": 7531,
+   "aloud_min": 50,
+   "silent_min": 30
+  },
+  {
+   "n": 15,
+   "label": "CHAPTER XV",
+   "title": "In Which Rebecca's Husband Appears for a Short Time",
+   "words": 3542,
+   "aloud_min": 24,
+   "silent_min": 14
+  },
+  {
+   "n": 16,
+   "label": "CHAPTER XVI",
+   "title": "The Letter on the Pincushion",
+   "words": 3547,
+   "aloud_min": 24,
+   "silent_min": 14
+  },
+  {
+   "n": 17,
+   "label": "CHAPTER XVII",
+   "title": "How Captain Dobbin Bought a Piano",
+   "words": 3466,
+   "aloud_min": 23,
+   "silent_min": 14
+  },
+  {
+   "n": 18,
+   "label": "CHAPTER XVIII",
+   "title": "Who Played on the Piano Captain Dobbin Bought",
+   "words": 5116,
+   "aloud_min": 34,
+   "silent_min": 20
+  },
+  {
+   "n": 19,
+   "label": "CHAPTER XIX",
+   "title": "Miss Crawley at Nurse",
+   "words": 4396,
+   "aloud_min": 29,
+   "silent_min": 18
+  },
+  {
+   "n": 20,
+   "label": "CHAPTER XX",
+   "title": "In Which Captain Dobbin Acts as the Messenger of Hymen",
+   "words": 4234,
+   "aloud_min": 28,
+   "silent_min": 17
+  },
+  {
+   "n": 21,
+   "label": "CHAPTER XXI",
+   "title": "A Quarrel About an Heiress",
+   "words": 3863,
+   "aloud_min": 26,
+   "silent_min": 15
+  },
+  {
+   "n": 22,
+   "label": "CHAPTER XXII",
+   "title": "A Marriage and Part of a Honeymoon",
+   "words": 3686,
+   "aloud_min": 25,
+   "silent_min": 15
+  },
+  {
+   "n": 23,
+   "label": "CHAPTER XXIII",
+   "title": "Captain Dobbin Proceeds on His Canvass",
+   "words": 2641,
+   "aloud_min": 18,
+   "silent_min": 11
+  },
+  {
+   "n": 24,
+   "label": "CHAPTER XXIV",
+   "title": "In Which Mr. Osborne Takes Down the Family Bible",
+   "words": 5727,
+   "aloud_min": 38,
+   "silent_min": 23
+  },
+  {
+   "n": 25,
+   "label": "CHAPTER XXV",
+   "title": null,
+   "words": 8189,
+   "aloud_min": 55,
+   "silent_min": 33
+  },
+  {
+   "n": 26,
+   "label": "CHAPTER XXVI",
+   "title": "Between London and Chatham",
+   "words": 3327,
+   "aloud_min": 22,
+   "silent_min": 13
+  },
+  {
+   "n": 27,
+   "label": "CHAPTER XXVII",
+   "title": "In Which Amelia Joins Her Regiment",
+   "words": 2701,
+   "aloud_min": 18,
+   "silent_min": 11
+  },
+  {
+   "n": 28,
+   "label": "CHAPTER XXVIII",
+   "title": "In Which Amelia Invades the Low Countries",
+   "words": 3937,
+   "aloud_min": 26,
+   "silent_min": 16
+  },
+  {
+   "n": 29,
+   "label": "CHAPTER XXIX",
+   "title": "Brussels",
+   "words": 5579,
+   "aloud_min": 37,
+   "silent_min": 22
+  },
+  {
+   "n": 30,
+   "label": "CHAPTER XXX",
+   "title": "\"The Girl I Left Behind Me\"",
+   "words": 4168,
+   "aloud_min": 28,
+   "silent_min": 17
+  },
+  {
+   "n": 31,
+   "label": "CHAPTER XXXI",
+   "title": "In Which Jos Sedley Takes Care of His Sister",
+   "words": 4921,
+   "aloud_min": 33,
+   "silent_min": 20
+  },
+  {
+   "n": 32,
+   "label": "CHAPTER XXXII",
+   "title": null,
+   "words": 6968,
+   "aloud_min": 46,
+   "silent_min": 28
+  },
+  {
+   "n": 33,
+   "label": "CHAPTER XXXIII",
+   "title": "In Which Miss Crawley's Relations Are Very Anxious About Her",
+   "words": 4397,
+   "aloud_min": 29,
+   "silent_min": 18
+  },
+  {
+   "n": 34,
+   "label": "CHAPTER XXXIV",
+   "title": "James Crawley's Pipe Is Put Out",
+   "words": 7161,
+   "aloud_min": 48,
+   "silent_min": 29
+  },
+  {
+   "n": 35,
+   "label": "CHAPTER XXXV",
+   "title": "Widow and Mother",
+   "words": 4684,
+   "aloud_min": 31,
+   "silent_min": 19
+  },
+  {
+   "n": 36,
+   "label": "CHAPTER XXXVI",
+   "title": "How to Live Well on Nothing a Year",
+   "words": 3633,
+   "aloud_min": 24,
+   "silent_min": 15
+  },
+  {
+   "n": 37,
+   "label": "CHAPTER XXXVII",
+   "title": "The Subject Continued",
+   "words": 6366,
+   "aloud_min": 42,
+   "silent_min": 25
+  },
+  {
+   "n": 38,
+   "label": "CHAPTER XXXVIII",
+   "title": "A Family in a Very Small Way",
+   "words": 6248,
+   "aloud_min": 42,
+   "silent_min": 25
+  },
+  {
+   "n": 39,
+   "label": "CHAPTER XXXIX",
+   "title": "A Cynical Chapter",
+   "words": 3915,
+   "aloud_min": 26,
+   "silent_min": 16
+  },
+  {
+   "n": 40,
+   "label": "CHAPTER XL",
+   "title": "In Which Becky Is Recognized by the Family",
+   "words": 3620,
+   "aloud_min": 24,
+   "silent_min": 14
+  },
+  {
+   "n": 41,
+   "label": "CHAPTER XLI",
+   "title": "In Which Becky Revisits the Halls of Her Ancestors",
+   "words": 5037,
+   "aloud_min": 34,
+   "silent_min": 20
+  },
+  {
+   "n": 42,
+   "label": "CHAPTER XLII",
+   "title": "Which Treats of the Osborne Family",
+   "words": 3178,
+   "aloud_min": 21,
+   "silent_min": 13
+  },
+  {
+   "n": 43,
+   "label": "CHAPTER XLIII",
+   "title": "In Which the Reader Has to Double the Cape",
+   "words": 4068,
+   "aloud_min": 27,
+   "silent_min": 16
+  },
+  {
+   "n": 44,
+   "label": "CHAPTER XLIV",
+   "title": "A Round-about Chapter between London and Hampshire",
+   "words": 4450,
+   "aloud_min": 30,
+   "silent_min": 18
+  },
+  {
+   "n": 45,
+   "label": "CHAPTER XLV",
+   "title": "Between Hampshire and London",
+   "words": 3871,
+   "aloud_min": 26,
+   "silent_min": 15
+  },
+  {
+   "n": 46,
+   "label": "CHAPTER XLVI",
+   "title": "Struggles and Trials",
+   "words": 3558,
+   "aloud_min": 24,
+   "silent_min": 14
+  },
+  {
+   "n": 47,
+   "label": "CHAPTER XLVII",
+   "title": "Gaunt House",
+   "words": 3682,
+   "aloud_min": 25,
+   "silent_min": 15
+  },
+  {
+   "n": 48,
+   "label": "CHAPTER XLVIII",
+   "title": null,
+   "words": 4857,
+   "aloud_min": 32,
+   "silent_min": 19
+  },
+  {
+   "n": 49,
+   "label": "CHAPTER XLIX",
+   "title": "In Which We Enjoy Three Courses and a Dessert",
+   "words": 3174,
+   "aloud_min": 21,
+   "silent_min": 13
+  },
+  {
+   "n": 50,
+   "label": "CHAPTER L",
+   "title": "Contains a Vulgar Incident",
+   "words": 3888,
+   "aloud_min": 26,
+   "silent_min": 16
+  },
+  {
+   "n": 51,
+   "label": "CHAPTER LI",
+   "title": null,
+   "words": 7732,
+   "aloud_min": 52,
+   "silent_min": 31
+  },
+  {
+   "n": 52,
+   "label": "CHAPTER LII",
+   "title": null,
+   "words": 4366,
+   "aloud_min": 29,
+   "silent_min": 17
+  },
+  {
+   "n": 53,
+   "label": "CHAPTER LIII",
+   "title": "A Rescue and a Catastrophe",
+   "words": 3826,
+   "aloud_min": 26,
+   "silent_min": 15
+  },
+  {
+   "n": 54,
+   "label": "CHAPTER LIV",
+   "title": "Sunday After the Battle",
+   "words": 3801,
+   "aloud_min": 25,
+   "silent_min": 15
+  },
+  {
+   "n": 55,
+   "label": "CHAPTER LV",
+   "title": "In Which the Same Subject is Pursued",
+   "words": 6430,
+   "aloud_min": 43,
+   "silent_min": 26
+  },
+  {
+   "n": 56,
+   "label": "CHAPTER LVI",
+   "title": "Georgy is Made a Gentleman",
+   "words": 5115,
+   "aloud_min": 34,
+   "silent_min": 20
+  },
+  {
+   "n": 57,
+   "label": "CHAPTER LVII",
+   "title": "Eothen",
+   "words": 3597,
+   "aloud_min": 24,
+   "silent_min": 14
+  },
+  {
+   "n": 58,
+   "label": "CHAPTER LVIII",
+   "title": "Our Friend the Major",
+   "words": 4926,
+   "aloud_min": 33,
+   "silent_min": 20
+  },
+  {
+   "n": 59,
+   "label": "CHAPTER LIX",
+   "title": "The Old Piano",
+   "words": 4655,
+   "aloud_min": 31,
+   "silent_min": 19
+  },
+  {
+   "n": 60,
+   "label": "CHAPTER LX",
+   "title": "Returns to the Genteel World",
+   "words": 2517,
+   "aloud_min": 17,
+   "silent_min": 10
+  },
+  {
+   "n": 61,
+   "label": "CHAPTER LXI",
+   "title": "In Which Two Lights are Put Out",
+   "words": 5982,
+   "aloud_min": 40,
+   "silent_min": 24
+  },
+  {
+   "n": 62,
+   "label": "CHAPTER LXII",
+   "title": "Am Rhein",
+   "words": 4467,
+   "aloud_min": 30,
+   "silent_min": 18
+  },
+  {
+   "n": 63,
+   "label": "CHAPTER LXIII",
+   "title": "In Which We Meet an Old Acquaintance",
+   "words": 4993,
+   "aloud_min": 33,
+   "silent_min": 20
+  },
+  {
+   "n": 64,
+   "label": "CHAPTER LXIV",
+   "title": "A Vagabond Chapter",
+   "words": 6906,
+   "aloud_min": 46,
+   "silent_min": 28
+  },
+  {
+   "n": 65,
+   "label": "CHAPTER LXV",
+   "title": "Full of Business and Pleasure",
+   "words": 3402,
+   "aloud_min": 23,
+   "silent_min": 14
+  },
+  {
+   "n": 66,
+   "label": "CHAPTER LXVI",
+   "title": "Amantium Irae",
+   "words": 6464,
+   "aloud_min": 43,
+   "silent_min": 26
+  },
+  {
+   "n": 67,
+   "label": "CHAPTER LXVII",
+   "title": "Which Contains Births, Marriages, and Deaths",
+   "words": 7406,
+   "aloud_min": 49,
+   "silent_min": 30
+  }
+ ],
+ "first_line": "While the present century was in its teens, and on one sunshiny morning in June, there drove up to the great iron gate of Miss Pinkerton's academy for young ladies, on Chiswick Mall, a large family coach, with two fat horses in blazing harness, driven by a fat coachman in a three-cornered hat and wig, at the rate of four miles an hour.",
+ "arc": {
+  "points": [
+   -0.075,
+   -0.088,
+   -0.102,
+   -0.085,
+   -0.002,
+   0.05,
+   0.25,
+   0.353,
+   0.442,
+   0.497,
+   0.623,
+   0.748,
+   0.828,
+   0.738,
+   0.708,
+   0.488,
+   0.267,
+   0.037,
+   -0.126,
+   -0.285,
+   -0.473,
+   -0.647,
+   -0.719,
+   -0.94,
+   -0.963,
+   -0.942,
+   -0.842,
+   -0.759,
+   -0.761,
+   -0.61,
+   -0.422,
+   -0.199,
+   0.201,
+   0.5,
+   0.774,
+   0.911,
+   0.939,
+   0.905,
+   0.67,
+   0.375,
+   -0.007,
+   -0.564,
+   -1.148,
+   -1.671,
+   -2.056,
+   -2.221,
+   -2.269,
+   -2.219,
+   -2.137,
+   -2.018,
+   -1.743,
+   -1.316,
+   -0.97,
+   -0.628,
+   -0.424,
+   -0.261,
+   -0.07,
+   0.143,
+   0.386,
+   0.58,
+   0.648,
+   0.758,
+   0.781,
+   0.801,
+   0.892,
+   0.912,
+   0.892,
+   0.901,
+   0.864,
+   0.732,
+   0.58,
+   0.463,
+   0.382,
+   0.205,
+   0.029,
+   -0.137,
+   -0.357,
+   -0.494,
+   -0.466,
+   -0.348,
+   -0.227,
+   -0.02,
+   0.333,
+   0.754,
+   1.122,
+   1.518,
+   1.845,
+   2.065,
+   2.128,
+   2.187,
+   2.005,
+   1.556,
+   1.001,
+   0.527,
+   -0.046,
+   -0.6,
+   -0.927,
+   -1.245,
+   -1.663,
+   -2.002
+  ],
+  "chapter_marks": [
+   0.0,
+   0.89,
+   2.17,
+   3.14,
+   4.87,
+   6.31,
+   7.99,
+   9.06,
+   10.33,
+   11.31,
+   12.13,
+   14.16,
+   15.31,
+   16.93,
+   19.4,
+   20.56,
+   21.72,
+   22.85,
+   24.52,
+   25.96,
+   27.35,
+   28.61,
+   29.82,
+   30.68,
+   32.56,
+   35.23,
+   36.32,
+   37.21,
+   38.49,
+   40.32,
+   41.68,
+   43.29,
+   45.57,
+   47.01,
+   49.35,
+   50.89,
+   52.07,
+   54.16,
+   56.2,
+   57.48,
+   58.67,
+   60.31,
+   61.35,
+   62.68,
+   64.14,
+   65.41,
+   66.57,
+   67.77,
+   69.36,
+   70.4,
+   71.67,
+   74.2,
+   75.63,
+   76.88,
+   78.13,
+   80.23,
+   81.9,
+   83.08,
+   84.69,
+   86.22,
+   87.04,
+   89.0,
+   90.46,
+   92.09,
+   94.35,
+   95.46,
+   97.58
+  ],
+  "method": "VADER sentence sentiment, 100 equal slices, smoothed, z-scored"
+ },
+ "cast": {
+  "nodes": [
+   {
+    "id": "Crawley",
+    "mentions": 1040,
+    "first_chapter": 2,
+    "by_chapter": [
+     0,
+     1,
+     0,
+     1,
+     0,
+     0,
+     45,
+     30,
+     30,
+     29,
+     82,
+     0,
+     2,
+     94,
+     39,
+     37,
+     10,
+     0,
+     40,
+     5,
+     0,
+     11,
+     0,
+     0,
+     53,
+     1,
+     0,
+     0,
+     15,
+     2,
+     9,
+     11,
+     60,
+     77,
+     0,
+     28,
+     43,
+     0,
+     27,
+     27,
+     21,
+     0,
+     0,
+     14,
+     20,
+     0,
+     2,
+     10,
+     11,
+     0,
+     24,
+     17,
+     9,
+     16,
+     41,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     1,
+     1,
+     15,
+     1,
+     7,
+     21
+    ]
+   },
+   {
+    "id": "George",
+    "mentions": 658,
+    "first_chapter": 4,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     13,
+     9,
+     16,
+     2,
+     0,
+     0,
+     0,
+     0,
+     21,
+     41,
+     9,
+     0,
+     1,
+     2,
+     13,
+     0,
+     23,
+     38,
+     22,
+     18,
+     35,
+     39,
+     25,
+     10,
+     11,
+     59,
+     13,
+     9,
+     5,
+     0,
+     0,
+     13,
+     0,
+     1,
+     16,
+     0,
+     0,
+     0,
+     8,
+     1,
+     0,
+     0,
+     14,
+     8,
+     1,
+     5,
+     12,
+     3,
+     0,
+     0,
+     2,
+     0,
+     31,
+     13,
+     13,
+     10,
+     10,
+     20,
+     5,
+     6,
+     2,
+     4,
+     14,
+     12
+    ]
+   },
+   {
+    "id": "Amelia",
+    "mentions": 634,
+    "first_chapter": 1,
+    "by_chapter": [
+     11,
+     17,
+     9,
+     34,
+     5,
+     33,
+     1,
+     3,
+     0,
+     3,
+     3,
+     22,
+     21,
+     21,
+     1,
+     1,
+     7,
+     18,
+     0,
+     12,
+     15,
+     3,
+     3,
+     4,
+     19,
+     14,
+     16,
+     12,
+     24,
+     4,
+     23,
+     26,
+     0,
+     2,
+     16,
+     0,
+     0,
+     23,
+     0,
+     0,
+     1,
+     7,
+     11,
+     0,
+     0,
+     13,
+     0,
+     2,
+     0,
+     18,
+     0,
+     0,
+     1,
+     1,
+     0,
+     12,
+     13,
+     16,
+     24,
+     9,
+     10,
+     2,
+     6,
+     0,
+     9,
+     31,
+     22
+    ]
+   },
+   {
+    "id": "Osborne",
+    "mentions": 625,
+    "first_chapter": 4,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     20,
+     23,
+     26,
+     0,
+     0,
+     0,
+     0,
+     0,
+     17,
+     33,
+     21,
+     0,
+     0,
+     6,
+     26,
+     0,
+     12,
+     26,
+     17,
+     26,
+     56,
+     19,
+     11,
+     10,
+     5,
+     16,
+     6,
+     6,
+     4,
+     0,
+     0,
+     42,
+     0,
+     1,
+     13,
+     0,
+     0,
+     0,
+     29,
+     7,
+     0,
+     0,
+     13,
+     0,
+     0,
+     0,
+     14,
+     0,
+     0,
+     0,
+     0,
+     0,
+     33,
+     6,
+     8,
+     5,
+     7,
+     32,
+     6,
+     4,
+     1,
+     2,
+     13,
+     3
+    ]
+   },
+   {
+    "id": "Rawdon",
+    "mentions": 540,
+    "first_chapter": 7,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     1,
+     1,
+     2,
+     4,
+     13,
+     0,
+     0,
+     22,
+     1,
+     13,
+     11,
+     0,
+     21,
+     1,
+     0,
+     8,
+     0,
+     0,
+     47,
+     0,
+     0,
+     0,
+     24,
+     11,
+     6,
+     5,
+     10,
+     7,
+     0,
+     10,
+     33,
+     0,
+     1,
+     14,
+     25,
+     0,
+     0,
+     32,
+     18,
+     0,
+     0,
+     17,
+     5,
+     0,
+     19,
+     33,
+     35,
+     36,
+     29,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     14,
+     0,
+     4,
+     7
+    ]
+   },
+   {
+    "id": "Dobbin",
+    "mentions": 534,
+    "first_chapter": 5,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     0,
+     49,
+     24,
+     0,
+     0,
+     0,
+     0,
+     0,
+     7,
+     20,
+     2,
+     0,
+     0,
+     4,
+     18,
+     0,
+     26,
+     5,
+     19,
+     20,
+     43,
+     23,
+     7,
+     6,
+     6,
+     26,
+     7,
+     1,
+     4,
+     0,
+     0,
+     20,
+     0,
+     0,
+     13,
+     0,
+     0,
+     0,
+     5,
+     21,
+     0,
+     0,
+     5,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     1,
+     10,
+     28,
+     16,
+     13,
+     17,
+     8,
+     5,
+     0,
+     8,
+     26,
+     21
+    ]
+   },
+   {
+    "id": "Rebecca",
+    "mentions": 508,
+    "first_chapter": 2,
+    "by_chapter": [
+     0,
+     32,
+     18,
+     33,
+     2,
+     26,
+     8,
+     2,
+     1,
+     8,
+     14,
+     0,
+     0,
+     47,
+     32,
+     13,
+     5,
+     0,
+     9,
+     3,
+     0,
+     6,
+     0,
+     0,
+     33,
+     2,
+     0,
+     0,
+     22,
+     8,
+     31,
+     17,
+     2,
+     5,
+     0,
+     12,
+     13,
+     0,
+     0,
+     7,
+     27,
+     1,
+     0,
+     9,
+     7,
+     0,
+     1,
+     6,
+     2,
+     0,
+     2,
+     2,
+     6,
+     0,
+     3,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     1,
+     3,
+     4,
+     11,
+     12
+    ]
+   },
+   {
+    "id": "Pitt",
+    "mentions": 472,
+    "first_chapter": 2,
+    "by_chapter": [
+     0,
+     1,
+     0,
+     0,
+     0,
+     0,
+     21,
+     36,
+     14,
+     8,
+     24,
+     0,
+     0,
+     21,
+     22,
+     11,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     1,
+     0,
+     0,
+     0,
+     1,
+     0,
+     0,
+     0,
+     21,
+     38,
+     0,
+     0,
+     8,
+     0,
+     36,
+     37,
+     31,
+     0,
+     0,
+     38,
+     24,
+     0,
+     4,
+     9,
+     0,
+     0,
+     3,
+     9,
+     3,
+     18,
+     23,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     1,
+     0,
+     7,
+     0,
+     0,
+     2
+    ]
+   },
+   {
+    "id": "Sedley",
+    "mentions": 432,
+    "first_chapter": 1,
+    "by_chapter": [
+     19,
+     13,
+     15,
+     52,
+     7,
+     27,
+     3,
+     2,
+     0,
+     1,
+     1,
+     8,
+     8,
+     4,
+     2,
+     1,
+     6,
+     25,
+     0,
+     27,
+     3,
+     14,
+     6,
+     6,
+     2,
+     7,
+     2,
+     4,
+     3,
+     2,
+     11,
+     11,
+     0,
+     1,
+     0,
+     0,
+     2,
+     32,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     10,
+     0,
+     2,
+     0,
+     6,
+     0,
+     0,
+     0,
+     0,
+     0,
+     2,
+     15,
+     14,
+     15,
+     6,
+     15,
+     4,
+     5,
+     0,
+     2,
+     4,
+     5
+    ]
+   },
+   {
+    "id": "Jos",
+    "mentions": 422,
+    "first_chapter": 4,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     15,
+     2,
+     31,
+     0,
+     0,
+     0,
+     1,
+     0,
+     1,
+     0,
+     1,
+     0,
+     0,
+     2,
+     1,
+     0,
+     4,
+     0,
+     18,
+     4,
+     0,
+     9,
+     5,
+     4,
+     14,
+     8,
+     10,
+     35,
+     46,
+     0,
+     2,
+     1,
+     0,
+     0,
+     9,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     3,
+     0,
+     0,
+     0,
+     2,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     10,
+     15,
+     26,
+     14,
+     14,
+     12,
+     23,
+     0,
+     31,
+     14,
+     35
+    ]
+   },
+   {
+    "id": "Becky",
+    "mentions": 416,
+    "first_chapter": 1,
+    "by_chapter": [
+     7,
+     1,
+     0,
+     0,
+     0,
+     0,
+     0,
+     1,
+     0,
+     0,
+     5,
+     2,
+     0,
+     9,
+     8,
+     4,
+     5,
+     0,
+     0,
+     0,
+     0,
+     2,
+     0,
+     0,
+     17,
+     0,
+     0,
+     0,
+     3,
+     3,
+     2,
+     3,
+     2,
+     5,
+     0,
+     1,
+     9,
+     0,
+     1,
+     12,
+     17,
+     0,
+     0,
+     16,
+     10,
+     0,
+     0,
+     28,
+     15,
+     0,
+     40,
+     22,
+     9,
+     5,
+     16,
+     0,
+     0,
+     0,
+     0,
+     1,
+     0,
+     0,
+     0,
+     53,
+     16,
+     30,
+     36
+    ]
+   },
+   {
+    "id": "Briggs",
+    "mentions": 252,
+    "first_chapter": 1,
+    "by_chapter": [
+     1,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     3,
+     0,
+     0,
+     29,
+     23,
+     25,
+     0,
+     0,
+     6,
+     0,
+     0,
+     0,
+     0,
+     0,
+     44,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     22,
+     25,
+     0,
+     0,
+     1,
+     0,
+     0,
+     23,
+     2,
+     0,
+     0,
+     11,
+     0,
+     0,
+     0,
+     8,
+     0,
+     0,
+     1,
+     26,
+     1,
+     1,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "id": "Steyne",
+    "mentions": 199,
+    "first_chapter": 37,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     8,
+     0,
+     0,
+     3,
+     1,
+     0,
+     0,
+     8,
+     6,
+     0,
+     19,
+     13,
+     31,
+     0,
+     23,
+     16,
+     14,
+     11,
+     30,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     13,
+     0,
+     3,
+     0
+    ]
+   },
+   {
+    "id": "Dowd",
+    "mentions": 133,
+    "first_chapter": 13,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     6,
+     0,
+     0,
+     0,
+     0,
+     2,
+     0,
+     0,
+     0,
+     1,
+     1,
+     0,
+     3,
+     0,
+     21,
+     13,
+     11,
+     4,
+     8,
+     18,
+     0,
+     0,
+     3,
+     3,
+     0,
+     3,
+     0,
+     0,
+     0,
+     1,
+     21,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     1,
+     0,
+     2,
+     0,
+     0,
+     1,
+     0,
+     0,
+     0,
+     0,
+     10
+    ]
+   }
+  ],
+  "edges": [
+   {
+    "a": "George",
+    "b": "Osborne",
+    "w": 202
+   },
+   {
+    "a": "Crawley",
+    "b": "Rawdon",
+    "w": 192
+   },
+   {
+    "a": "Crawley",
+    "b": "Pitt",
+    "w": 174
+   },
+   {
+    "a": "Amelia",
+    "b": "George",
+    "w": 167
+   },
+   {
+    "a": "Dobbin",
+    "b": "Osborne",
+    "w": 148
+   },
+   {
+    "a": "Amelia",
+    "b": "Osborne",
+    "w": 142
+   },
+   {
+    "a": "Dobbin",
+    "b": "George",
+    "w": 138
+   },
+   {
+    "a": "Crawley",
+    "b": "Rebecca",
+    "w": 137
+   },
+   {
+    "a": "Amelia",
+    "b": "Sedley",
+    "w": 119
+   },
+   {
+    "a": "Amelia",
+    "b": "Dobbin",
+    "w": 109
+   },
+   {
+    "a": "Amelia",
+    "b": "Rebecca",
+    "w": 97
+   },
+   {
+    "a": "Briggs",
+    "b": "Crawley",
+    "w": 96
+   },
+   {
+    "a": "Rawdon",
+    "b": "Rebecca",
+    "w": 94
+   },
+   {
+    "a": "Becky",
+    "b": "Rawdon",
+    "w": 92
+   },
+   {
+    "a": "Osborne",
+    "b": "Sedley",
+    "w": 89
+   },
+   {
+    "a": "George",
+    "b": "Sedley",
+    "w": 88
+   },
+   {
+    "a": "Amelia",
+    "b": "Jos",
+    "w": 82
+   },
+   {
+    "a": "Jos",
+    "b": "Sedley",
+    "w": 82
+   },
+   {
+    "a": "Becky",
+    "b": "Crawley",
+    "w": 78
+   },
+   {
+    "a": "Pitt",
+    "b": "Rawdon",
+    "w": 75
+   },
+   {
+    "a": "Dobbin",
+    "b": "Sedley",
+    "w": 73
+   },
+   {
+    "a": "Dobbin",
+    "b": "Jos",
+    "w": 69
+   },
+   {
+    "a": "Pitt",
+    "b": "Rebecca",
+    "w": 66
+   },
+   {
+    "a": "George",
+    "b": "Jos",
+    "w": 57
+   },
+   {
+    "a": "Rebecca",
+    "b": "Sedley",
+    "w": 55
+   },
+   {
+    "a": "Jos",
+    "b": "Osborne",
+    "w": 54
+   },
+   {
+    "a": "Briggs",
+    "b": "Rawdon",
+    "w": 50
+   },
+   {
+    "a": "George",
+    "b": "Rebecca",
+    "w": 49
+   },
+   {
+    "a": "Rawdon",
+    "b": "Steyne",
+    "w": 46
+   },
+   {
+    "a": "Crawley",
+    "b": "Steyne",
+    "w": 45
+   },
+   {
+    "a": "Becky",
+    "b": "Steyne",
+    "w": 43
+   },
+   {
+    "a": "Becky",
+    "b": "Pitt",
+    "w": 41
+   },
+   {
+    "a": "Briggs",
+    "b": "Rebecca",
+    "w": 41
+   },
+   {
+    "a": "Jos",
+    "b": "Rebecca",
+    "w": 40
+   },
+   {
+    "a": "Crawley",
+    "b": "George",
+    "w": 40
+   },
+   {
+    "a": "Amelia",
+    "b": "Crawley",
+    "w": 39
+   },
+   {
+    "a": "Amelia",
+    "b": "Dowd",
+    "w": 37
+   },
+   {
+    "a": "Dobbin",
+    "b": "Dowd",
+    "w": 36
+   },
+   {
+    "a": "Becky",
+    "b": "Rebecca",
+    "w": 35
+   },
+   {
+    "a": "Osborne",
+    "b": "Rebecca",
+    "w": 35
+   },
+   {
+    "a": "Becky",
+    "b": "Briggs",
+    "w": 34
+   },
+   {
+    "a": "Dobbin",
+    "b": "Rebecca",
+    "w": 31
+   },
+   {
+    "a": "Crawley",
+    "b": "Jos",
+    "w": 31
+   },
+   {
+    "a": "Briggs",
+    "b": "Pitt",
+    "w": 30
+   },
+   {
+    "a": "Amelia",
+    "b": "Rawdon",
+    "w": 30
+   },
+   {
+    "a": "Becky",
+    "b": "Jos",
+    "w": 29
+   },
+   {
+    "a": "George",
+    "b": "Rawdon",
+    "w": 27
+   },
+   {
+    "a": "Amelia",
+    "b": "Becky",
+    "w": 26
+   },
+   {
+    "a": "Crawley",
+    "b": "Osborne",
+    "w": 26
+   },
+   {
+    "a": "Dowd",
+    "b": "Osborne",
+    "w": 25
+   },
+   {
+    "a": "Jos",
+    "b": "Rawdon",
+    "w": 24
+   },
+   {
+    "a": "Crawley",
+    "b": "Dobbin",
+    "w": 23
+   },
+   {
+    "a": "Osborne",
+    "b": "Rawdon",
+    "w": 22
+   },
+   {
+    "a": "Dowd",
+    "b": "Jos",
+    "w": 22
+   },
+   {
+    "a": "Dobbin",
+    "b": "Rawdon",
+    "w": 19
+   },
+   {
+    "a": "Becky",
+    "b": "Osborne",
+    "w": 17
+   },
+   {
+    "a": "Becky",
+    "b": "Dobbin",
+    "w": 17
+   },
+   {
+    "a": "Rebecca",
+    "b": "Steyne",
+    "w": 17
+   },
+   {
+    "a": "Crawley",
+    "b": "Sedley",
+    "w": 16
+   },
+   {
+    "a": "Pitt",
+    "b": "Steyne",
+    "w": 16
+   },
+   {
+    "a": "Dowd",
+    "b": "George",
+    "w": 15
+   },
+   {
+    "a": "Becky",
+    "b": "George",
+    "w": 14
+   },
+   {
+    "a": "Rawdon",
+    "b": "Sedley",
+    "w": 13
+   },
+   {
+    "a": "Briggs",
+    "b": "Steyne",
+    "w": 13
+   },
+   {
+    "a": "Becky",
+    "b": "Sedley",
+    "w": 12
+   },
+   {
+    "a": "George",
+    "b": "Steyne",
+    "w": 7
+   },
+   {
+    "a": "Dowd",
+    "b": "Sedley",
+    "w": 6
+   },
+   {
+    "a": "Amelia",
+    "b": "Briggs",
+    "w": 5
+   },
+   {
+    "a": "George",
+    "b": "Pitt",
+    "w": 5
+   },
+   {
+    "a": "Crawley",
+    "b": "Dowd",
+    "w": 5
+   },
+   {
+    "a": "Dowd",
+    "b": "Rebecca",
+    "w": 5
+   },
+   {
+    "a": "Dowd",
+    "b": "Rawdon",
+    "w": 4
+   },
+   {
+    "a": "Amelia",
+    "b": "Pitt",
+    "w": 3
+   },
+   {
+    "a": "Dobbin",
+    "b": "Pitt",
+    "w": 3
+   },
+   {
+    "a": "Becky",
+    "b": "Dowd",
+    "w": 3
+   },
+   {
+    "a": "Pitt",
+    "b": "Sedley",
+    "w": 2
+   },
+   {
+    "a": "Briggs",
+    "b": "George",
+    "w": 2
+   },
+   {
+    "a": "Jos",
+    "b": "Pitt",
+    "w": 2
+   }
+  ],
+  "method": "Name mentions; two characters are linked when named in the same paragraph (2+ times). Names found automatically: the most-named capitalised words, which can include places."
+ }
+}

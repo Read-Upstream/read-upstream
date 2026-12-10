@@ -1,0 +1,766 @@
+{
+ "slug": "the-handmaids-tale",
+ "source": {
+  "name": "HathiTrust",
+  "id": "pst.000013408435",
+  "title": "The handmaid's tale /",
+  "url": "https://babel.hathitrust.org/cgi/pt?id=pst.000013408435",
+  "edition": "1986"
+ },
+ "method": "word-counts",
+ "auto": true,
+ "role": "page",
+ "label": null,
+ "words": 97952,
+ "sentences": 8286,
+ "pages": 323,
+ "hours_silent": 6.5,
+ "hours_aloud": 10.9,
+ "difficulty": {
+  "fk_grade": 4.3,
+  "words_per_sentence": 11.8,
+  "median_sentence": null,
+  "long_sentence_share": null,
+  "syllables_per_word": 1.3
+ },
+ "dialogue_share": null,
+ "generated": "2026-12-10",
+ "vocabulary": {
+  "unique_words": 8820,
+  "ttr_1000": 0.416,
+  "rare_share": 0.0241,
+  "distinctive": [
+   {
+    "w": "nightgown",
+    "n": 9
+   },
+   {
+    "w": "washroom",
+    "n": 14
+   },
+   {
+    "w": "tulips",
+    "n": 10
+   },
+   {
+    "w": "pauses",
+    "n": 15
+   },
+   {
+    "w": "kneeling",
+    "n": 15
+   },
+   {
+    "w": "cupboard",
+    "n": 18
+   },
+   {
+    "w": "nods",
+    "n": 11
+   },
+   {
+    "w": "kneel",
+    "n": 9
+   },
+   {
+    "w": "whispers",
+    "n": 19
+   },
+   {
+    "w": "lotion",
+    "n": 12
+   },
+   {
+    "w": "curtains",
+    "n": 19
+   },
+   {
+    "w": "knitting",
+    "n": 11
+   },
+   {
+    "w": "cloak",
+    "n": 14
+   },
+   {
+    "w": "tray",
+    "n": 21
+   },
+   {
+    "w": "whispering",
+    "n": 9
+   },
+   {
+    "w": "oranges",
+    "n": 11
+   },
+   {
+    "w": "checkpoint",
+    "n": 8
+   },
+   {
+    "w": "sideways",
+    "n": 11
+   },
+   {
+    "w": "cushion",
+    "n": 12
+   },
+   {
+    "w": "veil",
+    "n": 14
+   },
+   {
+    "w": "beside",
+    "n": 46
+   },
+   {
+    "w": "cigarette",
+    "n": 32
+   },
+   {
+    "w": "damp",
+    "n": 11
+   },
+   {
+    "w": "flesh",
+    "n": 39
+   }
+  ],
+  "words_to_know": [
+   {
+    "w": "pauses",
+    "n": 15
+   },
+   {
+    "w": "washroom",
+    "n": 14
+   },
+   {
+    "w": "tulips",
+    "n": 10
+   },
+   {
+    "w": "nightgown",
+    "n": 9
+   },
+   {
+    "w": "kneel",
+    "n": 9
+   },
+   {
+    "w": "shears",
+    "n": 7
+   },
+   {
+    "w": "scarves",
+    "n": 7
+   },
+   {
+    "w": "murmur",
+    "n": 7
+   },
+   {
+    "w": "searchlight",
+    "n": 6
+   },
+   {
+    "w": "oblong",
+    "n": 6
+   },
+   {
+    "w": "gymnasium",
+    "n": 6
+   },
+   {
+    "w": "chandelier",
+    "n": 6
+   },
+   {
+    "w": "supposing",
+    "n": 5
+   },
+   {
+    "w": "subversive",
+    "n": 5
+   },
+   {
+    "w": "smuggled",
+    "n": 5
+   },
+   {
+    "w": "pleases",
+    "n": 5
+   },
+   {
+    "w": "ovens",
+    "n": 5
+   },
+   {
+    "w": "napkin",
+    "n": 5
+   },
+   {
+    "w": "moustache",
+    "n": 5
+   },
+   {
+    "w": "mauve",
+    "n": 5
+   },
+   {
+    "w": "headdress",
+    "n": 5
+   },
+   {
+    "w": "freckles",
+    "n": 5
+   },
+   {
+    "w": "flickering",
+    "n": 5
+   },
+   {
+    "w": "faintly",
+    "n": 5
+   },
+   {
+    "w": "eighties",
+    "n": 5
+   },
+   {
+    "w": "daffodils",
+    "n": 5
+   },
+   {
+    "w": "bedsheet",
+    "n": 5
+   },
+   {
+    "w": "banister",
+    "n": 5
+   },
+   {
+    "w": "ashtray",
+    "n": 5
+   },
+   {
+    "w": "zippered",
+    "n": 4
+   }
+  ]
+ },
+ "arc": {
+  "points": [
+   0.374,
+   0.615,
+   0.726,
+   0.843,
+   0.911,
+   1.056,
+   1.135,
+   1.344,
+   1.405,
+   1.422,
+   1.2,
+   0.935,
+   0.609,
+   0.328,
+   0.051,
+   -0.328,
+   -0.73,
+   -1.027,
+   -1.333,
+   -1.459,
+   -1.404,
+   -1.2,
+   -0.984,
+   -0.711,
+   -0.417,
+   -0.041,
+   0.225,
+   0.52,
+   0.77,
+   0.939,
+   0.885,
+   0.736,
+   0.604,
+   0.498,
+   0.156,
+   -0.088,
+   -0.316,
+   -0.418,
+   -0.568,
+   -0.469,
+   -0.317,
+   -0.2,
+   0.032,
+   0.391,
+   0.675,
+   0.889,
+   0.918,
+   0.996,
+   0.728,
+   0.47,
+   0.198,
+   -0.153,
+   -0.46,
+   -0.695,
+   -0.933,
+   -1.115,
+   -1.25,
+   -1.136,
+   -0.975,
+   -0.731,
+   -0.528,
+   -0.374,
+   -0.199,
+   0.066,
+   0.451,
+   0.707,
+   1.035,
+   1.323,
+   1.534,
+   1.75,
+   1.947,
+   2.106,
+   2.149,
+   1.927,
+   1.769,
+   1.324,
+   0.776,
+   0.229,
+   -0.296,
+   -0.756,
+   -1.207,
+   -1.606,
+   -1.804,
+   -1.941,
+   -1.836,
+   -1.621,
+   -1.521,
+   -1.301,
+   -1.116,
+   -1.083,
+   -0.949,
+   -0.817,
+   -0.765,
+   -0.778,
+   -0.77,
+   -0.476,
+   -0.483,
+   -0.493,
+   -0.307,
+   -0.196
+  ],
+  "chapter_marks": [],
+  "method": "VADER word sentiment on each page's word counts (no text), 100 equal slices, smoothed, z-scored"
+ },
+ "cast": {
+  "nodes": [
+   {
+    "id": "Commander",
+    "mentions": 138,
+    "first_chapter": 1,
+    "by_chapter": [
+     15,
+     5,
+     22,
+     13,
+     12,
+     16,
+     9,
+     28,
+     11,
+     7
+    ]
+   },
+   {
+    "id": "Moira",
+    "mentions": 129,
+    "first_chapter": 1,
+    "by_chapter": [
+     2,
+     13,
+     17,
+     5,
+     28,
+     12,
+     17,
+     21,
+     10,
+     4
+    ]
+   },
+   {
+    "id": "Lydia",
+    "mentions": 105,
+    "first_chapter": 1,
+    "by_chapter": [
+     10,
+     13,
+     12,
+     16,
+     26,
+     1,
+     4,
+     5,
+     15,
+     3
+    ]
+   },
+   {
+    "id": "Janine",
+    "mentions": 95,
+    "first_chapter": 1,
+    "by_chapter": [
+     3,
+     0,
+     6,
+     23,
+     33,
+     0,
+     25,
+     1,
+     1,
+     3
+    ]
+   },
+   {
+    "id": "Luke",
+    "mentions": 85,
+    "first_chapter": 1,
+    "by_chapter": [
+     3,
+     14,
+     8,
+     14,
+     1,
+     21,
+     6,
+     6,
+     7,
+     5
+    ]
+   },
+   {
+    "id": "Serena",
+    "mentions": 70,
+    "first_chapter": 1,
+    "by_chapter": [
+     2,
+     6,
+     21,
+     7,
+     11,
+     4,
+     5,
+     4,
+     5,
+     5
+    ]
+   },
+   {
+    "id": "Ofglen",
+    "mentions": 70,
+    "first_chapter": 1,
+    "by_chapter": [
+     9,
+     5,
+     0,
+     2,
+     0,
+     11,
+     14,
+     2,
+     6,
+     21
+    ]
+   },
+   {
+    "id": "Rita",
+    "mentions": 53,
+    "first_chapter": 1,
+    "by_chapter": [
+     21,
+     16,
+     4,
+     1,
+     4,
+     0,
+     4,
+     0,
+     2,
+     1
+    ]
+   },
+   {
+    "id": "Cora",
+    "mentions": 50,
+    "first_chapter": 1,
+    "by_chapter": [
+     12,
+     6,
+     9,
+     2,
+     9,
+     0,
+     6,
+     2,
+     2,
+     2
+    ]
+   },
+   {
+    "id": "Nick",
+    "mentions": 40,
+    "first_chapter": 1,
+    "by_chapter": [
+     2,
+     4,
+     3,
+     2,
+     1,
+     1,
+     6,
+     5,
+     3,
+     13
+    ]
+   },
+   {
+    "id": "Elizabeth",
+    "mentions": 36,
+    "first_chapter": 1,
+    "by_chapter": [
+     1,
+     0,
+     2,
+     12,
+     19,
+     0,
+     1,
+     1,
+     0,
+     0
+    ]
+   },
+   {
+    "id": "Gilead",
+    "mentions": 30,
+    "first_chapter": 1,
+    "by_chapter": [
+     3,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     2,
+     0,
+     25
+    ]
+   }
+  ],
+  "edges": [
+   {
+    "a": "Commander",
+    "b": "Serena",
+    "w": 22
+   },
+   {
+    "a": "Commander",
+    "b": "Nick",
+    "w": 17
+   },
+   {
+    "a": "Commander",
+    "b": "Moira",
+    "w": 16
+   },
+   {
+    "a": "Cora",
+    "b": "Rita",
+    "w": 14
+   },
+   {
+    "a": "Lydia",
+    "b": "Moira",
+    "w": 14
+   },
+   {
+    "a": "Luke",
+    "b": "Moira",
+    "w": 14
+   },
+   {
+    "a": "Janine",
+    "b": "Lydia",
+    "w": 13
+   },
+   {
+    "a": "Janine",
+    "b": "Moira",
+    "w": 12
+   },
+   {
+    "a": "Elizabeth",
+    "b": "Janine",
+    "w": 11
+   },
+   {
+    "a": "Commander",
+    "b": "Lydia",
+    "w": 11
+   },
+   {
+    "a": "Luke",
+    "b": "Ofglen",
+    "w": 11
+   },
+   {
+    "a": "Commander",
+    "b": "Luke",
+    "w": 10
+   },
+   {
+    "a": "Commander",
+    "b": "Rita",
+    "w": 9
+   },
+   {
+    "a": "Commander",
+    "b": "Cora",
+    "w": 9
+   },
+   {
+    "a": "Moira",
+    "b": "Ofglen",
+    "w": 9
+   },
+   {
+    "a": "Lydia",
+    "b": "Ofglen",
+    "w": 9
+   },
+   {
+    "a": "Nick",
+    "b": "Serena",
+    "w": 9
+   },
+   {
+    "a": "Luke",
+    "b": "Lydia",
+    "w": 8
+   },
+   {
+    "a": "Janine",
+    "b": "Ofglen",
+    "w": 8
+   },
+   {
+    "a": "Luke",
+    "b": "Nick",
+    "w": 8
+   },
+   {
+    "a": "Nick",
+    "b": "Ofglen",
+    "w": 8
+   },
+   {
+    "a": "Moira",
+    "b": "Nick",
+    "w": 8
+   },
+   {
+    "a": "Elizabeth",
+    "b": "Moira",
+    "w": 7
+   },
+   {
+    "a": "Elizabeth",
+    "b": "Lydia",
+    "w": 7
+   },
+   {
+    "a": "Commander",
+    "b": "Janine",
+    "w": 7
+   },
+   {
+    "a": "Commander",
+    "b": "Ofglen",
+    "w": 6
+   },
+   {
+    "a": "Cora",
+    "b": "Serena",
+    "w": 5
+   },
+   {
+    "a": "Moira",
+    "b": "Serena",
+    "w": 5
+   },
+   {
+    "a": "Nick",
+    "b": "Rita",
+    "w": 4
+   },
+   {
+    "a": "Janine",
+    "b": "Luke",
+    "w": 4
+   },
+   {
+    "a": "Lydia",
+    "b": "Serena",
+    "w": 4
+   },
+   {
+    "a": "Rita",
+    "b": "Serena",
+    "w": 4
+   },
+   {
+    "a": "Cora",
+    "b": "Lydia",
+    "w": 4
+   },
+   {
+    "a": "Commander",
+    "b": "Elizabeth",
+    "w": 4
+   },
+   {
+    "a": "Cora",
+    "b": "Nick",
+    "w": 3
+   },
+   {
+    "a": "Gilead",
+    "b": "Luke",
+    "w": 3
+   },
+   {
+    "a": "Lydia",
+    "b": "Nick",
+    "w": 3
+   },
+   {
+    "a": "Commander",
+    "b": "Gilead",
+    "w": 3
+   },
+   {
+    "a": "Gilead",
+    "b": "Nick",
+    "w": 3
+   }
+  ],
+  "slices": 10,
+  "method": "The most-named proper nouns in HathiTrust's per-page word counts (can include places). Two are linked when named on the same page 3+ times. Columns are tenths of the book."
+ }
+}

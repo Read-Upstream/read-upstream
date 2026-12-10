@@ -1,0 +1,1180 @@
+{
+ "slug": "the-trumpeter-of-krakow",
+ "source": {
+  "name": "Project Gutenberg",
+  "id": 72600,
+  "title": "The trumpeter of Krakow",
+  "url": "https://www.gutenberg.org/ebooks/72600"
+ },
+ "method": "full-text",
+ "auto": true,
+ "role": "page",
+ "label": null,
+ "words": 58076,
+ "sentences": 2762,
+ "hours_silent": 3.9,
+ "hours_aloud": 6.5,
+ "difficulty": {
+  "fk_grade": 8.2,
+  "words_per_sentence": 21.0,
+  "median_sentence": 17.5,
+  "long_sentence_share": 0.12,
+  "syllables_per_word": 1.32
+ },
+ "sentence_hist": [
+  0.1039,
+  0.1861,
+  0.1539,
+  0.1354,
+  0.1108,
+  0.084,
+  0.1173,
+  0.0579,
+  0.0507
+ ],
+ "dialogue_share": 0.389,
+ "generated": "2026-12-10",
+ "vocabulary": {
+  "unique_words": 5850,
+  "ttr_1000": 0.419,
+  "rare_share": 0.0309,
+  "distinctive": [
+   {
+    "w": "trances",
+    "n": 8
+   },
+   {
+    "w": "alchemist",
+    "n": 103
+   },
+   {
+    "w": "trumpeter",
+    "n": 34
+   },
+   {
+    "w": "leaped",
+    "n": 28
+   },
+   {
+    "w": "watchman",
+    "n": 27
+   },
+   {
+    "w": "exclaimed",
+    "n": 28
+   },
+   {
+    "w": "brazier",
+    "n": 8
+   },
+   {
+    "w": "astonishment",
+    "n": 12
+   },
+   {
+    "w": "lodgings",
+    "n": 8
+   },
+   {
+    "w": "trumpet",
+    "n": 37
+   },
+   {
+    "w": "loft",
+    "n": 31
+   },
+   {
+    "w": "lantern",
+    "n": 37
+   },
+   {
+    "w": "magicians",
+    "n": 10
+   },
+   {
+    "w": "stairway",
+    "n": 11
+   },
+   {
+    "w": "parchment",
+    "n": 11
+   },
+   {
+    "w": "sprang",
+    "n": 8
+   },
+   {
+    "w": "leaping",
+    "n": 10
+   },
+   {
+    "w": "lighted",
+    "n": 8
+   },
+   {
+    "w": "staircase",
+    "n": 21
+   },
+   {
+    "w": "swung",
+    "n": 16
+   },
+   {
+    "w": "glanced",
+    "n": 8
+   },
+   {
+    "w": "carts",
+    "n": 15
+   },
+   {
+    "w": "sulphur",
+    "n": 8
+   },
+   {
+    "w": "gazing",
+    "n": 8
+   }
+  ],
+  "words_to_know": [
+   {
+    "w": "alchemist",
+    "n": 103
+   },
+   {
+    "w": "trumpeter",
+    "n": 34
+   },
+   {
+    "w": "leaped",
+    "n": 28
+   },
+   {
+    "w": "exclaimed",
+    "n": 28
+   },
+   {
+    "w": "watchman",
+    "n": 27
+   },
+   {
+    "w": "astonishment",
+    "n": 12
+   },
+   {
+    "w": "stairway",
+    "n": 11
+   },
+   {
+    "w": "parchment",
+    "n": 11
+   },
+   {
+    "w": "magicians",
+    "n": 10
+   },
+   {
+    "w": "leaping",
+    "n": 10
+   },
+   {
+    "w": "sulphur",
+    "n": 8
+   },
+   {
+    "w": "sprang",
+    "n": 8
+   },
+   {
+    "w": "lodgings",
+    "n": 8
+   },
+   {
+    "w": "lighted",
+    "n": 8
+   },
+   {
+    "w": "glanced",
+    "n": 8
+   },
+   {
+    "w": "gazing",
+    "n": 8
+   },
+   {
+    "w": "brazier",
+    "n": 8
+   },
+   {
+    "w": "ruffians",
+    "n": 7
+   },
+   {
+    "w": "peered",
+    "n": 7
+   },
+   {
+    "w": "motionless",
+    "n": 7
+   },
+   {
+    "w": "collegium",
+    "n": 7
+   },
+   {
+    "w": "astrologers",
+    "n": 7
+   },
+   {
+    "w": "wondrous",
+    "n": 6
+   },
+   {
+    "w": "hurried",
+    "n": 6
+   },
+   {
+    "w": "hesitated",
+    "n": 6
+   },
+   {
+    "w": "fastened",
+    "n": 6
+   },
+   {
+    "w": "darted",
+    "n": 6
+   },
+   {
+    "w": "tripod",
+    "n": 5
+   },
+   {
+    "w": "trembled",
+    "n": 5
+   },
+   {
+    "w": "scaffolding",
+    "n": 5
+   }
+  ]
+ },
+ "chapters": [
+  {
+   "n": 1,
+   "label": "CHAPTER I",
+   "title": "THE MAN WHO WOULDN’T SELL HIS PUMPKIN",
+   "words": 2800,
+   "aloud_min": 19,
+   "silent_min": 11
+  },
+  {
+   "n": 2,
+   "label": "CHAPTER II",
+   "title": "KRAKOW",
+   "words": 4476,
+   "aloud_min": 30,
+   "silent_min": 18
+  },
+  {
+   "n": 3,
+   "label": "CHAPTER III",
+   "title": "THE ALCHEMIST",
+   "words": 4445,
+   "aloud_min": 30,
+   "silent_min": 18
+  },
+  {
+   "n": 4,
+   "label": "CHAPTER IV",
+   "title": "THE GOOD JAN KANTY",
+   "words": 3126,
+   "aloud_min": 21,
+   "silent_min": 13
+  },
+  {
+   "n": 5,
+   "label": "CHAPTER V",
+   "title": "IN THE STREET OF THE PIGEONS",
+   "words": 3999,
+   "aloud_min": 27,
+   "silent_min": 16
+  },
+  {
+   "n": 6,
+   "label": "CHAPTER VI",
+   "title": "THE TOWER OF THE TRUMPETER",
+   "words": 2735,
+   "aloud_min": 18,
+   "silent_min": 11
+  },
+  {
+   "n": 7,
+   "label": "CHAPTER VII",
+   "title": "IN THE ALCHEMIST’S LOFT",
+   "words": 3320,
+   "aloud_min": 22,
+   "silent_min": 13
+  },
+  {
+   "n": 8,
+   "label": "CHAPTER VIII",
+   "title": "PETER OF THE BUTTON FACE",
+   "words": 3998,
+   "aloud_min": 27,
+   "silent_min": 16
+  },
+  {
+   "n": 9,
+   "label": "CHAPTER IX",
+   "title": "BUTTON FACE PETER ATTACKS",
+   "words": 2827,
+   "aloud_min": 19,
+   "silent_min": 11
+  },
+  {
+   "n": 10,
+   "label": "CHAPTER X",
+   "title": "THE EVIL ONE TAKES A HAND",
+   "words": 2981,
+   "aloud_min": 20,
+   "silent_min": 12
+  },
+  {
+   "n": 11,
+   "label": "CHAPTER XI",
+   "title": "THE ATTACK ON THE CHURCH",
+   "words": 3855,
+   "aloud_min": 26,
+   "silent_min": 15
+  },
+  {
+   "n": 12,
+   "label": "CHAPTER XII",
+   "title": "ELZBIETKA MISSES THE BROKEN NOTE",
+   "words": 4183,
+   "aloud_min": 28,
+   "silent_min": 17
+  },
+  {
+   "n": 13,
+   "label": "CHAPTER XIII",
+   "title": "THE GREAT TARNOV CRYSTAL",
+   "words": 4915,
+   "aloud_min": 33,
+   "silent_min": 20
+  },
+  {
+   "n": 14,
+   "label": "CHAPTER XIV",
+   "title": "A GREAT FIRE RAGES",
+   "words": 3461,
+   "aloud_min": 23,
+   "silent_min": 14
+  },
+  {
+   "n": 15,
+   "label": "CHAPTER XV",
+   "title": "KING KAZIMIR JAGIELLO",
+   "words": 4539,
+   "aloud_min": 30,
+   "silent_min": 18
+  },
+  {
+   "n": 16,
+   "label": "CHAPTER XVI",
+   "title": "THE LAST OF THE GREAT TARNOV CRYSTAL",
+   "words": 2416,
+   "aloud_min": 16,
+   "silent_min": 10
+  }
+ ],
+ "first_line": "It was in late July of the year 1461 that the sun rose one morning red and fiery as if ushering in midsummer’s hottest day.",
+ "arc": {
+  "points": [
+   1.274,
+   1.216,
+   1.217,
+   1.221,
+   1.233,
+   1.349,
+   1.234,
+   1.106,
+   0.931,
+   0.859,
+   0.85,
+   0.733,
+   0.621,
+   0.468,
+   0.341,
+   0.299,
+   0.251,
+   0.276,
+   0.175,
+   -0.007,
+   -0.036,
+   -0.053,
+   -0.016,
+   0.011,
+   0.113,
+   0.228,
+   0.297,
+   0.506,
+   0.789,
+   0.962,
+   1.052,
+   1.131,
+   1.136,
+   1.018,
+   0.903,
+   0.817,
+   0.646,
+   0.512,
+   0.432,
+   0.439,
+   0.436,
+   0.496,
+   0.667,
+   0.81,
+   0.878,
+   0.918,
+   0.811,
+   0.587,
+   0.259,
+   -0.089,
+   -0.454,
+   -1.003,
+   -1.475,
+   -1.845,
+   -2.143,
+   -2.314,
+   -2.324,
+   -2.158,
+   -1.994,
+   -1.829,
+   -1.427,
+   -1.085,
+   -0.843,
+   -0.623,
+   -0.459,
+   -0.332,
+   -0.337,
+   -0.266,
+   -0.139,
+   -0.131,
+   -0.165,
+   -0.123,
+   -0.055,
+   0.068,
+   0.046,
+   0.019,
+   -0.149,
+   -0.452,
+   -0.784,
+   -1.051,
+   -1.281,
+   -1.531,
+   -1.792,
+   -1.869,
+   -1.885,
+   -1.78,
+   -1.514,
+   -1.123,
+   -0.713,
+   -0.46,
+   -0.151,
+   0.099,
+   0.316,
+   0.585,
+   0.863,
+   1.054,
+   1.085,
+   1.083,
+   1.227,
+   1.309
+  ],
+  "chapter_marks": [
+   0.0,
+   4.82,
+   12.53,
+   20.18,
+   25.56,
+   32.45,
+   37.16,
+   42.88,
+   49.76,
+   54.63,
+   59.76,
+   66.4,
+   73.6,
+   82.06,
+   88.02,
+   95.84
+  ],
+  "method": "VADER sentence sentiment, 100 equal slices, smoothed, z-scored"
+ },
+ "cast": {
+  "nodes": [
+   {
+    "id": "Joseph",
+    "mentions": 203,
+    "first_chapter": 1,
+    "by_chapter": [
+     5,
+     17,
+     20,
+     14,
+     26,
+     17,
+     18,
+     17,
+     2,
+     2,
+     16,
+     18,
+     0,
+     14,
+     13,
+     4
+    ]
+   },
+   {
+    "id": "Pan",
+    "mentions": 173,
+    "first_chapter": 1,
+    "by_chapter": [
+     6,
+     20,
+     9,
+     13,
+     20,
+     10,
+     3,
+     6,
+     13,
+     15,
+     11,
+     5,
+     8,
+     12,
+     17,
+     5
+    ]
+   },
+   {
+    "id": "Andrew",
+    "mentions": 152,
+    "first_chapter": 1,
+    "by_chapter": [
+     5,
+     14,
+     9,
+     13,
+     19,
+     10,
+     0,
+     8,
+     11,
+     9,
+     11,
+     4,
+     8,
+     9,
+     16,
+     6
+    ]
+   },
+   {
+    "id": "Tring",
+    "mentions": 94,
+    "first_chapter": 5,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     0,
+     10,
+     1,
+     17,
+     2,
+     0,
+     0,
+     0,
+     14,
+     42,
+     5,
+     0,
+     3
+    ]
+   },
+   {
+    "id": "Peter",
+    "mentions": 69,
+    "first_chapter": 8,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     3,
+     6,
+     27,
+     18,
+     3,
+     1,
+     3,
+     8,
+     0
+    ]
+   },
+   {
+    "id": "Jan",
+    "mentions": 63,
+    "first_chapter": 3,
+    "by_chapter": [
+     0,
+     0,
+     3,
+     16,
+     13,
+     0,
+     1,
+     2,
+     2,
+     0,
+     2,
+     3,
+     0,
+     6,
+     9,
+     6
+    ]
+   },
+   {
+    "id": "Kanty",
+    "mentions": 62,
+    "first_chapter": 3,
+    "by_chapter": [
+     0,
+     0,
+     3,
+     16,
+     11,
+     0,
+     1,
+     2,
+     2,
+     0,
+     3,
+     3,
+     0,
+     6,
+     9,
+     6
+    ]
+   },
+   {
+    "id": "Krakow",
+    "mentions": 53,
+    "first_chapter": 1,
+    "by_chapter": [
+     8,
+     3,
+     2,
+     4,
+     1,
+     3,
+     2,
+     4,
+     1,
+     2,
+     4,
+     0,
+     1,
+     7,
+     1,
+     10
+    ]
+   },
+   {
+    "id": "Ukraine",
+    "mentions": 52,
+    "first_chapter": 1,
+    "by_chapter": [
+     1,
+     6,
+     5,
+     3,
+     0,
+     0,
+     0,
+     6,
+     1,
+     3,
+     5,
+     0,
+     3,
+     0,
+     17,
+     2
+    ]
+   },
+   {
+    "id": "Elzbietka",
+    "mentions": 50,
+    "first_chapter": 3,
+    "by_chapter": [
+     0,
+     0,
+     2,
+     0,
+     3,
+     1,
+     4,
+     9,
+     1,
+     2,
+     3,
+     16,
+     0,
+     6,
+     1,
+     2
+    ]
+   },
+   {
+    "id": "Kreutz",
+    "mentions": 48,
+    "first_chapter": 3,
+    "by_chapter": [
+     0,
+     0,
+     2,
+     1,
+     6,
+     1,
+     8,
+     0,
+     2,
+     5,
+     0,
+     6,
+     11,
+     4,
+     1,
+     1
+    ]
+   },
+   {
+    "id": "Charnetski",
+    "mentions": 36,
+    "first_chapter": 1,
+    "by_chapter": [
+     15,
+     7,
+     3,
+     0,
+     0,
+     0,
+     0,
+     3,
+     0,
+     0,
+     1,
+     0,
+     6,
+     0,
+     1,
+     0
+    ]
+   },
+   {
+    "id": "Heynal",
+    "mentions": 35,
+    "first_chapter": 2,
+    "by_chapter": [
+     0,
+     2,
+     0,
+     0,
+     3,
+     4,
+     0,
+     5,
+     2,
+     0,
+     8,
+     8,
+     0,
+     0,
+     0,
+     3
+    ]
+   },
+   {
+    "id": "Tarnov",
+    "mentions": 30,
+    "first_chapter": 1,
+    "by_chapter": [
+     1,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     2,
+     0,
+     0,
+     3,
+     2,
+     12,
+     2,
+     7,
+     1
+    ]
+   }
+  ],
+  "edges": [
+   {
+    "a": "Andrew",
+    "b": "Pan",
+    "w": 124
+   },
+   {
+    "a": "Jan",
+    "b": "Kanty",
+    "w": 59
+   },
+   {
+    "a": "Joseph",
+    "b": "Pan",
+    "w": 32
+   },
+   {
+    "a": "Andrew",
+    "b": "Joseph",
+    "w": 31
+   },
+   {
+    "a": "Elzbietka",
+    "b": "Joseph",
+    "w": 27
+   },
+   {
+    "a": "Kreutz",
+    "b": "Pan",
+    "w": 27
+   },
+   {
+    "a": "Andrew",
+    "b": "Jan",
+    "w": 20
+   },
+   {
+    "a": "Andrew",
+    "b": "Kanty",
+    "w": 19
+   },
+   {
+    "a": "Jan",
+    "b": "Pan",
+    "w": 18
+   },
+   {
+    "a": "Kanty",
+    "b": "Pan",
+    "w": 17
+   },
+   {
+    "a": "Pan",
+    "b": "Peter",
+    "w": 16
+   },
+   {
+    "a": "Charnetski",
+    "b": "Pan",
+    "w": 15
+   },
+   {
+    "a": "Joseph",
+    "b": "Kanty",
+    "w": 15
+   },
+   {
+    "a": "Jan",
+    "b": "Joseph",
+    "w": 15
+   },
+   {
+    "a": "Andrew",
+    "b": "Ukraine",
+    "w": 14
+   },
+   {
+    "a": "Andrew",
+    "b": "Charnetski",
+    "w": 13
+   },
+   {
+    "a": "Pan",
+    "b": "Ukraine",
+    "w": 13
+   },
+   {
+    "a": "Andrew",
+    "b": "Peter",
+    "w": 13
+   },
+   {
+    "a": "Heynal",
+    "b": "Joseph",
+    "w": 12
+   },
+   {
+    "a": "Joseph",
+    "b": "Kreutz",
+    "w": 11
+   },
+   {
+    "a": "Joseph",
+    "b": "Tring",
+    "w": 11
+   },
+   {
+    "a": "Kreutz",
+    "b": "Tring",
+    "w": 11
+   },
+   {
+    "a": "Andrew",
+    "b": "Elzbietka",
+    "w": 11
+   },
+   {
+    "a": "Elzbietka",
+    "b": "Pan",
+    "w": 11
+   },
+   {
+    "a": "Peter",
+    "b": "Ukraine",
+    "w": 10
+   },
+   {
+    "a": "Andrew",
+    "b": "Krakow",
+    "w": 9
+   },
+   {
+    "a": "Andrew",
+    "b": "Kreutz",
+    "w": 9
+   },
+   {
+    "a": "Joseph",
+    "b": "Peter",
+    "w": 9
+   },
+   {
+    "a": "Krakow",
+    "b": "Pan",
+    "w": 8
+   },
+   {
+    "a": "Charnetski",
+    "b": "Ukraine",
+    "w": 8
+   },
+   {
+    "a": "Joseph",
+    "b": "Ukraine",
+    "w": 7
+   },
+   {
+    "a": "Kanty",
+    "b": "Krakow",
+    "w": 7
+   },
+   {
+    "a": "Jan",
+    "b": "Krakow",
+    "w": 7
+   },
+   {
+    "a": "Charnetski",
+    "b": "Joseph",
+    "w": 6
+   },
+   {
+    "a": "Pan",
+    "b": "Tring",
+    "w": 6
+   },
+   {
+    "a": "Elzbietka",
+    "b": "Kreutz",
+    "w": 6
+   },
+   {
+    "a": "Heynal",
+    "b": "Jan",
+    "w": 5
+   },
+   {
+    "a": "Elzbietka",
+    "b": "Heynal",
+    "w": 5
+   },
+   {
+    "a": "Elzbietka",
+    "b": "Kanty",
+    "w": 5
+   },
+   {
+    "a": "Elzbietka",
+    "b": "Jan",
+    "w": 5
+   },
+   {
+    "a": "Krakow",
+    "b": "Ukraine",
+    "w": 4
+   },
+   {
+    "a": "Charnetski",
+    "b": "Krakow",
+    "w": 4
+   },
+   {
+    "a": "Elzbietka",
+    "b": "Tring",
+    "w": 4
+   },
+   {
+    "a": "Heynal",
+    "b": "Kanty",
+    "w": 4
+   },
+   {
+    "a": "Kreutz",
+    "b": "Peter",
+    "w": 4
+   },
+   {
+    "a": "Krakow",
+    "b": "Peter",
+    "w": 4
+   },
+   {
+    "a": "Pan",
+    "b": "Tarnov",
+    "w": 4
+   },
+   {
+    "a": "Andrew",
+    "b": "Tarnov",
+    "w": 4
+   },
+   {
+    "a": "Krakow",
+    "b": "Tarnov",
+    "w": 3
+   },
+   {
+    "a": "Kanty",
+    "b": "Kreutz",
+    "w": 3
+   },
+   {
+    "a": "Jan",
+    "b": "Kreutz",
+    "w": 3
+   },
+   {
+    "a": "Andrew",
+    "b": "Heynal",
+    "w": 3
+   },
+   {
+    "a": "Heynal",
+    "b": "Pan",
+    "w": 3
+   },
+   {
+    "a": "Tarnov",
+    "b": "Ukraine",
+    "w": 3
+   },
+   {
+    "a": "Heynal",
+    "b": "Peter",
+    "w": 3
+   },
+   {
+    "a": "Joseph",
+    "b": "Krakow",
+    "w": 2
+   },
+   {
+    "a": "Andrew",
+    "b": "Tring",
+    "w": 2
+   },
+   {
+    "a": "Elzbietka",
+    "b": "Peter",
+    "w": 2
+   },
+   {
+    "a": "Charnetski",
+    "b": "Kanty",
+    "w": 2
+   },
+   {
+    "a": "Charnetski",
+    "b": "Jan",
+    "w": 2
+   },
+   {
+    "a": "Elzbietka",
+    "b": "Krakow",
+    "w": 2
+   },
+   {
+    "a": "Joseph",
+    "b": "Tarnov",
+    "w": 2
+   },
+   {
+    "a": "Tarnov",
+    "b": "Tring",
+    "w": 2
+   },
+   {
+    "a": "Kreutz",
+    "b": "Tarnov",
+    "w": 2
+   },
+   {
+    "a": "Charnetski",
+    "b": "Tarnov",
+    "w": 2
+   },
+   {
+    "a": "Krakow",
+    "b": "Tring",
+    "w": 2
+   },
+   {
+    "a": "Elzbietka",
+    "b": "Ukraine",
+    "w": 2
+   }
+  ],
+  "method": "Name mentions; two characters are linked when named in the same paragraph (2+ times). Names found automatically: the most-named capitalised words, which can include places."
+ }
+}

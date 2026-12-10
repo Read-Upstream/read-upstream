@@ -1,0 +1,891 @@
+{
+ "slug": "the-witch-of-blackbird-pond",
+ "source": {
+  "name": "HathiTrust",
+  "id": "mdp.39015001507808",
+  "title": "The witch of Blackbird Pond /",
+  "url": "https://babel.hathitrust.org/cgi/pt?id=mdp.39015001507808",
+  "edition": "1958"
+ },
+ "method": "word-counts",
+ "auto": true,
+ "role": "page",
+ "label": null,
+ "words": 60376,
+ "sentences": 5509,
+ "pages": 251,
+ "hours_silent": 4.0,
+ "hours_aloud": 6.7,
+ "difficulty": {
+  "fk_grade": 4.3,
+  "words_per_sentence": 11.0,
+  "median_sentence": null,
+  "long_sentence_share": null,
+  "syllables_per_word": 1.32
+ },
+ "dialogue_share": null,
+ "generated": "2026-12-10",
+ "vocabulary": {
+  "unique_words": 5943,
+  "ttr_1000": 0.445,
+  "rare_share": 0.0346,
+  "distinctive": [
+   {
+    "w": "hornbook",
+    "n": 12
+   },
+   {
+    "w": "husking",
+    "n": 12
+   },
+   {
+    "w": "copybook",
+    "n": 8
+   },
+   {
+    "w": "woolen",
+    "n": 11
+   },
+   {
+    "w": "exclaimed",
+    "n": 18
+   },
+   {
+    "w": "glimpsed",
+    "n": 8
+   },
+   {
+    "w": "leaped",
+    "n": 8
+   },
+   {
+    "w": "hearth",
+    "n": 17
+   },
+   {
+    "w": "bewitched",
+    "n": 8
+   },
+   {
+    "w": "hesitated",
+    "n": 14
+   },
+   {
+    "w": "inquired",
+    "n": 10
+   },
+   {
+    "w": "eagerness",
+    "n": 8
+   },
+   {
+    "w": "scarcely",
+    "n": 21
+   },
+   {
+    "w": "fastened",
+    "n": 9
+   },
+   {
+    "w": "glanced",
+    "n": 12
+   },
+   {
+    "w": "sprang",
+    "n": 9
+   },
+   {
+    "w": "meadow",
+    "n": 26
+   },
+   {
+    "w": "gravely",
+    "n": 8
+   },
+   {
+    "w": "dared",
+    "n": 21
+   },
+   {
+    "w": "stared",
+    "n": 24
+   },
+   {
+    "w": "sighed",
+    "n": 8
+   },
+   {
+    "w": "leaned",
+    "n": 15
+   },
+   {
+    "w": "whispered",
+    "n": 15
+   },
+   {
+    "w": "shawl",
+    "n": 8
+   }
+  ],
+  "words_to_know": [
+   {
+    "w": "exclaimed",
+    "n": 18
+   },
+   {
+    "w": "hearth",
+    "n": 17
+   },
+   {
+    "w": "hesitated",
+    "n": 14
+   },
+   {
+    "w": "glanced",
+    "n": 12
+   },
+   {
+    "w": "woolen",
+    "n": 11
+   },
+   {
+    "w": "inquired",
+    "n": 10
+   },
+   {
+    "w": "sprang",
+    "n": 9
+   },
+   {
+    "w": "fastened",
+    "n": 9
+   },
+   {
+    "w": "sighed",
+    "n": 8
+   },
+   {
+    "w": "shawl",
+    "n": 8
+   },
+   {
+    "w": "leaped",
+    "n": 8
+   },
+   {
+    "w": "gravely",
+    "n": 8
+   },
+   {
+    "w": "glimpsed",
+    "n": 8
+   },
+   {
+    "w": "eagerness",
+    "n": 8
+   },
+   {
+    "w": "bewitched",
+    "n": 8
+   },
+   {
+    "w": "schoolmaster",
+    "n": 7
+   },
+   {
+    "w": "quilt",
+    "n": 7
+   },
+   {
+    "w": "pewter",
+    "n": 7
+   },
+   {
+    "w": "jerked",
+    "n": 7
+   },
+   {
+    "w": "hurried",
+    "n": 7
+   },
+   {
+    "w": "hoarse",
+    "n": 7
+   },
+   {
+    "w": "gasped",
+    "n": 7
+   },
+   {
+    "w": "ached",
+    "n": 7
+   },
+   {
+    "w": "ventured",
+    "n": 6
+   },
+   {
+    "w": "thoughtfully",
+    "n": 6
+   },
+   {
+    "w": "thatch",
+    "n": 6
+   },
+   {
+    "w": "seaman",
+    "n": 6
+   },
+   {
+    "w": "rowboat",
+    "n": 6
+   },
+   {
+    "w": "quill",
+    "n": 6
+   },
+   {
+    "w": "lingered",
+    "n": 6
+   }
+  ]
+ },
+ "arc": {
+  "points": [
+   -0.527,
+   -0.572,
+   -0.617,
+   -0.628,
+   -0.573,
+   -0.519,
+   -0.431,
+   -0.305,
+   -0.177,
+   -0.084,
+   0.092,
+   0.233,
+   0.366,
+   0.371,
+   0.36,
+   0.355,
+   0.28,
+   0.169,
+   0.145,
+   0.068,
+   0.076,
+   0.098,
+   0.217,
+   0.295,
+   0.326,
+   0.449,
+   0.587,
+   0.645,
+   0.682,
+   0.703,
+   0.693,
+   0.645,
+   0.624,
+   0.676,
+   0.678,
+   0.689,
+   0.729,
+   0.802,
+   0.824,
+   0.848,
+   0.902,
+   0.964,
+   0.962,
+   0.951,
+   0.928,
+   0.922,
+   0.885,
+   0.898,
+   0.915,
+   0.911,
+   0.934,
+   0.968,
+   0.979,
+   1.003,
+   0.977,
+   1.009,
+   1.009,
+   0.961,
+   0.853,
+   0.678,
+   0.53,
+   0.438,
+   0.331,
+   0.222,
+   0.001,
+   -0.285,
+   -0.566,
+   -0.776,
+   -0.97,
+   -1.206,
+   -1.501,
+   -1.804,
+   -2.079,
+   -2.224,
+   -2.281,
+   -2.285,
+   -2.305,
+   -2.274,
+   -2.244,
+   -2.136,
+   -1.997,
+   -1.812,
+   -1.663,
+   -1.485,
+   -1.291,
+   -1.084,
+   -0.898,
+   -0.637,
+   -0.423,
+   -0.169,
+   0.018,
+   0.2,
+   0.366,
+   0.519,
+   0.701,
+   0.894,
+   0.96,
+   1.048,
+   1.089,
+   1.178
+  ],
+  "chapter_marks": [],
+  "method": "VADER word sentiment on each page's word counts (no text), 100 equal slices, smoothed, z-scored"
+ },
+ "cast": {
+  "nodes": [
+   {
+    "id": "Judith",
+    "mentions": 238,
+    "first_chapter": 2,
+    "by_chapter": [
+     0,
+     42,
+     43,
+     15,
+     22,
+     46,
+     28,
+     15,
+     5,
+     22
+    ]
+   },
+   {
+    "id": "Hannah",
+    "mentions": 163,
+    "first_chapter": 4,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     20,
+     47,
+     16,
+     27,
+     36,
+     6,
+     11
+    ]
+   },
+   {
+    "id": "Matthew",
+    "mentions": 135,
+    "first_chapter": 1,
+    "by_chapter": [
+     1,
+     16,
+     28,
+     4,
+     5,
+     7,
+     18,
+     41,
+     12,
+     3
+    ]
+   },
+   {
+    "id": "John",
+    "mentions": 131,
+    "first_chapter": 1,
+    "by_chapter": [
+     14,
+     5,
+     22,
+     3,
+     23,
+     35,
+     5,
+     9,
+     3,
+     12
+    ]
+   },
+   {
+    "id": "William",
+    "mentions": 130,
+    "first_chapter": 2,
+    "by_chapter": [
+     0,
+     1,
+     38,
+     5,
+     8,
+     27,
+     16,
+     0,
+     7,
+     28
+    ]
+   },
+   {
+    "id": "Rachel",
+    "mentions": 121,
+    "first_chapter": 1,
+    "by_chapter": [
+     3,
+     24,
+     23,
+     10,
+     9,
+     4,
+     11,
+     17,
+     10,
+     10
+    ]
+   },
+   {
+    "id": "Prudence",
+    "mentions": 87,
+    "first_chapter": 1,
+    "by_chapter": [
+     2,
+     3,
+     1,
+     0,
+     30,
+     3,
+     20,
+     1,
+     24,
+     3
+    ]
+   },
+   {
+    "id": "Wethersfield",
+    "mentions": 57,
+    "first_chapter": 1,
+    "by_chapter": [
+     13,
+     5,
+     7,
+     4,
+     1,
+     6,
+     10,
+     1,
+     1,
+     9
+    ]
+   },
+   {
+    "id": "Bulkeley",
+    "mentions": 56,
+    "first_chapter": 1,
+    "by_chapter": [
+     2,
+     0,
+     16,
+     4,
+     3,
+     4,
+     5,
+     9,
+     10,
+     3
+    ]
+   },
+   {
+    "id": "Cruff",
+    "mentions": 49,
+    "first_chapter": 1,
+    "by_chapter": [
+     3,
+     2,
+     1,
+     0,
+     3,
+     1,
+     0,
+     10,
+     28,
+     1
+    ]
+   },
+   {
+    "id": "Holbrook",
+    "mentions": 38,
+    "first_chapter": 1,
+    "by_chapter": [
+     8,
+     2,
+     10,
+     1,
+     4,
+     5,
+     1,
+     1,
+     1,
+     5
+    ]
+   },
+   {
+    "id": "Barbados",
+    "mentions": 35,
+    "first_chapter": 1,
+    "by_chapter": [
+     8,
+     2,
+     3,
+     3,
+     3,
+     4,
+     2,
+     3,
+     1,
+     6
+    ]
+   }
+  ],
+  "edges": [
+   {
+    "a": "Judith",
+    "b": "Rachel",
+    "w": 46
+   },
+   {
+    "a": "Matthew",
+    "b": "Rachel",
+    "w": 39
+   },
+   {
+    "a": "Judith",
+    "b": "Matthew",
+    "w": 37
+   },
+   {
+    "a": "Holbrook",
+    "b": "John",
+    "w": 35
+   },
+   {
+    "a": "Judith",
+    "b": "William",
+    "w": 35
+   },
+   {
+    "a": "John",
+    "b": "Judith",
+    "w": 33
+   },
+   {
+    "a": "John",
+    "b": "William",
+    "w": 23
+   },
+   {
+    "a": "Rachel",
+    "b": "William",
+    "w": 21
+   },
+   {
+    "a": "Judith",
+    "b": "Wethersfield",
+    "w": 20
+   },
+   {
+    "a": "Matthew",
+    "b": "William",
+    "w": 20
+   },
+   {
+    "a": "Bulkeley",
+    "b": "John",
+    "w": 19
+   },
+   {
+    "a": "John",
+    "b": "Rachel",
+    "w": 19
+   },
+   {
+    "a": "Holbrook",
+    "b": "Judith",
+    "w": 18
+   },
+   {
+    "a": "Hannah",
+    "b": "Prudence",
+    "w": 18
+   },
+   {
+    "a": "Cruff",
+    "b": "Prudence",
+    "w": 17
+   },
+   {
+    "a": "John",
+    "b": "Matthew",
+    "w": 16
+   },
+   {
+    "a": "Bulkeley",
+    "b": "Matthew",
+    "w": 16
+   },
+   {
+    "a": "Bulkeley",
+    "b": "Judith",
+    "w": 16
+   },
+   {
+    "a": "Holbrook",
+    "b": "Rachel",
+    "w": 13
+   },
+   {
+    "a": "Barbados",
+    "b": "Judith",
+    "w": 13
+   },
+   {
+    "a": "Wethersfield",
+    "b": "William",
+    "w": 13
+   },
+   {
+    "a": "Hannah",
+    "b": "Judith",
+    "w": 13
+   },
+   {
+    "a": "John",
+    "b": "Wethersfield",
+    "w": 12
+   },
+   {
+    "a": "Holbrook",
+    "b": "William",
+    "w": 12
+   },
+   {
+    "a": "Bulkeley",
+    "b": "William",
+    "w": 11
+   },
+   {
+    "a": "Bulkeley",
+    "b": "Rachel",
+    "w": 11
+   },
+   {
+    "a": "Rachel",
+    "b": "Wethersfield",
+    "w": 10
+   },
+   {
+    "a": "Hannah",
+    "b": "Matthew",
+    "w": 10
+   },
+   {
+    "a": "Matthew",
+    "b": "Wethersfield",
+    "w": 9
+   },
+   {
+    "a": "Bulkeley",
+    "b": "Holbrook",
+    "w": 9
+   },
+   {
+    "a": "Hannah",
+    "b": "Rachel",
+    "w": 9
+   },
+   {
+    "a": "Hannah",
+    "b": "William",
+    "w": 9
+   },
+   {
+    "a": "Holbrook",
+    "b": "Wethersfield",
+    "w": 8
+   },
+   {
+    "a": "Barbados",
+    "b": "Matthew",
+    "w": 8
+   },
+   {
+    "a": "Bulkeley",
+    "b": "Wethersfield",
+    "w": 8
+   },
+   {
+    "a": "Barbados",
+    "b": "John",
+    "w": 8
+   },
+   {
+    "a": "Cruff",
+    "b": "Matthew",
+    "w": 8
+   },
+   {
+    "a": "Holbrook",
+    "b": "Matthew",
+    "w": 8
+   },
+   {
+    "a": "Barbados",
+    "b": "Hannah",
+    "w": 7
+   },
+   {
+    "a": "Barbados",
+    "b": "Wethersfield",
+    "w": 6
+   },
+   {
+    "a": "Matthew",
+    "b": "Prudence",
+    "w": 6
+   },
+   {
+    "a": "Barbados",
+    "b": "William",
+    "w": 6
+   },
+   {
+    "a": "Hannah",
+    "b": "Wethersfield",
+    "w": 6
+   },
+   {
+    "a": "Hannah",
+    "b": "John",
+    "w": 6
+   },
+   {
+    "a": "Cruff",
+    "b": "Hannah",
+    "w": 6
+   },
+   {
+    "a": "Judith",
+    "b": "Prudence",
+    "w": 6
+   },
+   {
+    "a": "Barbados",
+    "b": "Holbrook",
+    "w": 5
+   },
+   {
+    "a": "Barbados",
+    "b": "Rachel",
+    "w": 5
+   },
+   {
+    "a": "Bulkeley",
+    "b": "Cruff",
+    "w": 5
+   },
+   {
+    "a": "Barbados",
+    "b": "Bulkeley",
+    "w": 5
+   },
+   {
+    "a": "Cruff",
+    "b": "Wethersfield",
+    "w": 4
+   },
+   {
+    "a": "Cruff",
+    "b": "John",
+    "w": 4
+   },
+   {
+    "a": "John",
+    "b": "Prudence",
+    "w": 4
+   },
+   {
+    "a": "Holbrook",
+    "b": "Prudence",
+    "w": 4
+   },
+   {
+    "a": "Bulkeley",
+    "b": "Prudence",
+    "w": 4
+   },
+   {
+    "a": "Bulkeley",
+    "b": "Hannah",
+    "w": 4
+   },
+   {
+    "a": "Cruff",
+    "b": "William",
+    "w": 4
+   },
+   {
+    "a": "Prudence",
+    "b": "Rachel",
+    "w": 4
+   },
+   {
+    "a": "Cruff",
+    "b": "Rachel",
+    "w": 4
+   },
+   {
+    "a": "Cruff",
+    "b": "Holbrook",
+    "w": 3
+   },
+   {
+    "a": "Barbados",
+    "b": "Cruff",
+    "w": 3
+   },
+   {
+    "a": "Barbados",
+    "b": "Prudence",
+    "w": 3
+   },
+   {
+    "a": "Prudence",
+    "b": "William",
+    "w": 3
+   },
+   {
+    "a": "Hannah",
+    "b": "Holbrook",
+    "w": 3
+   }
+  ],
+  "slices": 10,
+  "method": "The most-named proper nouns in HathiTrust's per-page word counts (can include places). Two are linked when named on the same page 3+ times. Columns are tenths of the book."
+ }
+}

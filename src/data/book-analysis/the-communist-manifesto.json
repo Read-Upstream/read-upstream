@@ -1,0 +1,424 @@
+{
+ "slug": "the-communist-manifesto",
+ "source": {
+  "name": "Project Gutenberg",
+  "id": 61,
+  "title": "The Communist Manifesto",
+  "url": "https://www.gutenberg.org/ebooks/61"
+ },
+ "method": "full-text",
+ "auto": true,
+ "role": "page",
+ "label": null,
+ "words": 11335,
+ "sentences": 445,
+ "hours_silent": 0.8,
+ "hours_aloud": 1.3,
+ "difficulty": {
+  "fk_grade": 14.6,
+  "words_per_sentence": 25.5,
+  "median_sentence": 22,
+  "long_sentence_share": 0.146,
+  "syllables_per_word": 1.72
+ },
+ "sentence_hist": [
+  0.027,
+  0.1236,
+  0.1416,
+  0.1573,
+  0.1393,
+  0.1169,
+  0.1573,
+  0.0427,
+  0.0944
+ ],
+ "dialogue_share": 0.012,
+ "generated": "2026-12-10",
+ "vocabulary": {
+  "unique_words": 2186,
+  "ttr_1000": 0.4,
+  "rare_share": 0.0382,
+  "distinctive": [
+   {
+    "w": "antagonisms",
+    "n": 13
+   },
+   {
+    "w": "proletarians",
+    "n": 15
+   },
+   {
+    "w": "bourgeoisie",
+    "n": 91
+   },
+   {
+    "w": "proletariat",
+    "n": 63
+   },
+   {
+    "w": "bourgeois",
+    "n": 100
+   },
+   {
+    "w": "proletarian",
+    "n": 8
+   },
+   {
+    "w": "feudal",
+    "n": 25
+   },
+   {
+    "w": "abolition",
+    "n": 20
+   },
+   {
+    "w": "reactionary",
+    "n": 10
+   },
+   {
+    "w": "crises",
+    "n": 8
+   },
+   {
+    "w": "exploitation",
+    "n": 12
+   },
+   {
+    "w": "revolutionary",
+    "n": 19
+   },
+   {
+    "w": "petty",
+    "n": 13
+   },
+   {
+    "w": "proportion",
+    "n": 12
+   },
+   {
+    "w": "existence",
+    "n": 32
+   },
+   {
+    "w": "machinery",
+    "n": 9
+   },
+   {
+    "w": "labour",
+    "n": 37
+   },
+   {
+    "w": "ruling",
+    "n": 14
+   },
+   {
+    "w": "mere",
+    "n": 8
+   },
+   {
+    "w": "productive",
+    "n": 9
+   },
+   {
+    "w": "relations",
+    "n": 25
+   },
+   {
+    "w": "conditions",
+    "n": 50
+   },
+   {
+    "w": "wage",
+    "n": 14
+   },
+   {
+    "w": "instruments",
+    "n": 10
+   }
+  ],
+  "words_to_know": [
+   {
+    "w": "bourgeoisie",
+    "n": 91
+   },
+   {
+    "w": "proletariat",
+    "n": 63
+   },
+   {
+    "w": "proletarians",
+    "n": 15
+   },
+   {
+    "w": "reactionary",
+    "n": 10
+   },
+   {
+    "w": "proletarian",
+    "n": 8
+   },
+   {
+    "w": "labourers",
+    "n": 7
+   },
+   {
+    "w": "labourer",
+    "n": 6
+   },
+   {
+    "w": "aristocracy",
+    "n": 6
+   },
+   {
+    "w": "antagonism",
+    "n": 6
+   },
+   {
+    "w": "individuality",
+    "n": 5
+   },
+   {
+    "w": "emancipation",
+    "n": 5
+   },
+   {
+    "w": "undeveloped",
+    "n": 4
+   },
+   {
+    "w": "subsistence",
+    "n": 4
+   },
+   {
+    "w": "epoch",
+    "n": 4
+   },
+   {
+    "w": "asunder",
+    "n": 4
+   },
+   {
+    "w": "workman",
+    "n": 3
+   },
+   {
+    "w": "vanishes",
+    "n": 3
+   },
+   {
+    "w": "springing",
+    "n": 3
+   },
+   {
+    "w": "reproached",
+    "n": 3
+   },
+   {
+    "w": "patriarchal",
+    "n": 3
+   },
+   {
+    "w": "hitherto",
+    "n": 3
+   },
+   {
+    "w": "guilds",
+    "n": 3
+   },
+   {
+    "w": "epochs",
+    "n": 3
+   },
+   {
+    "w": "compels",
+    "n": 3
+   },
+   {
+    "w": "civilised",
+    "n": 3
+   },
+   {
+    "w": "barbarian",
+    "n": 3
+   },
+   {
+    "w": "appropriating",
+    "n": 3
+   }
+  ]
+ },
+ "chapters": [
+  {
+   "n": 1,
+   "label": "I.",
+   "title": "BOURGEOIS AND PROLETARIANS",
+   "words": 4421,
+   "aloud_min": 29,
+   "silent_min": 18
+  },
+  {
+   "n": 2,
+   "label": "II.",
+   "title": "PROLETARIANS AND COMMUNISTS",
+   "words": 3191,
+   "aloud_min": 21,
+   "silent_min": 13
+  },
+  {
+   "n": 3,
+   "label": "III.",
+   "title": "SOCIALIST AND COMMUNIST LITERATURE",
+   "words": 3248,
+   "aloud_min": 22,
+   "silent_min": 13
+  },
+  {
+   "n": 4,
+   "label": "IV.",
+   "title": "POSITION OF THE COMMUNISTS IN RELATION TO THE VARIOUS EXISTING",
+   "words": 475,
+   "aloud_min": 3,
+   "silent_min": 2
+  }
+ ],
+ "first_line": "The history of all hitherto existing societies is the history of class struggles.",
+ "arc": {
+  "points": [
+   -0.544,
+   -0.351,
+   -0.209,
+   -0.072,
+   0.063,
+   0.335,
+   0.464,
+   0.582,
+   0.621,
+   0.639,
+   0.495,
+   0.338,
+   0.124,
+   -0.067,
+   -0.301,
+   -0.472,
+   -0.739,
+   -0.992,
+   -1.086,
+   -1.126,
+   -1.127,
+   -1.106,
+   -1.265,
+   -1.396,
+   -1.45,
+   -1.415,
+   -1.272,
+   -1.348,
+   -1.39,
+   -1.506,
+   -1.632,
+   -1.552,
+   -1.31,
+   -1.161,
+   -0.954,
+   -0.841,
+   -0.576,
+   -0.371,
+   -0.02,
+   0.419,
+   0.735,
+   0.721,
+   0.737,
+   0.697,
+   0.699,
+   0.648,
+   0.644,
+   0.452,
+   0.194,
+   -0.01,
+   0.028,
+   0.082,
+   0.11,
+   0.137,
+   0.164,
+   0.22,
+   0.415,
+   0.561,
+   0.688,
+   0.715,
+   0.631,
+   0.55,
+   0.46,
+   0.376,
+   0.195,
+   -0.04,
+   -0.355,
+   -0.637,
+   -0.87,
+   -0.884,
+   -0.924,
+   -1.069,
+   -1.205,
+   -1.271,
+   -1.353,
+   -1.221,
+   -1.086,
+   -0.897,
+   -0.854,
+   -0.68,
+   -0.401,
+   -0.144,
+   0.115,
+   0.435,
+   0.723,
+   0.99,
+   1.147,
+   1.309,
+   1.421,
+   1.523,
+   1.669,
+   1.806,
+   1.866,
+   1.879,
+   1.856,
+   1.909,
+   1.967,
+   1.988,
+   2.016,
+   1.991
+  ],
+  "chapter_marks": [
+   0.0,
+   39.0,
+   67.15,
+   95.81
+  ],
+  "method": "VADER sentence sentiment, 100 equal slices, smoothed, z-scored"
+ },
+ "cast": {
+  "nodes": [
+   {
+    "id": "Socialism",
+    "mentions": 24,
+    "first_chapter": 3,
+    "by_chapter": [
+     0,
+     0,
+     24,
+     0
+    ]
+   },
+   {
+    "id": "Communists",
+    "mentions": 20,
+    "first_chapter": 2,
+    "by_chapter": [
+     0,
+     14,
+     0,
+     6
+    ]
+   }
+  ],
+  "edges": [],
+  "method": "Name mentions; two characters are linked when named in the same paragraph (2+ times). Names found automatically: the most-named capitalised words, which can include places."
+ }
+}

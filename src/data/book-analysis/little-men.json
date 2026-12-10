@@ -1,0 +1,1405 @@
+{
+ "slug": "little-men",
+ "source": {
+  "name": "Project Gutenberg",
+  "id": 2788,
+  "title": "Little Men: Life at Plumfield With Jo's Boys",
+  "url": "https://www.gutenberg.org/ebooks/2788"
+ },
+ "method": "full-text",
+ "auto": true,
+ "role": "page",
+ "label": null,
+ "words": 105537,
+ "sentences": 4282,
+ "hours_silent": 7.0,
+ "hours_aloud": 11.7,
+ "difficulty": {
+  "fk_grade": 9.1,
+  "words_per_sentence": 24.6,
+  "median_sentence": 23.0,
+  "long_sentence_share": 0.157,
+  "syllables_per_word": 1.28
+ },
+ "sentence_hist": [
+  0.0841,
+  0.1102,
+  0.1154,
+  0.131,
+  0.134,
+  0.1217,
+  0.1576,
+  0.0813,
+  0.0647
+ ],
+ "dialogue_share": 0.463,
+ "generated": "2026-12-10",
+ "vocabulary": {
+  "unique_words": 7803,
+  "ttr_1000": 0.439,
+  "rare_share": 0.0301,
+  "distinctive": [
+   {
+    "w": "soberly",
+    "n": 11
+   },
+   {
+    "w": "droll",
+    "n": 11
+   },
+   {
+    "w": "merriment",
+    "n": 9
+   },
+   {
+    "w": "trotted",
+    "n": 12
+   },
+   {
+    "w": "briskly",
+    "n": 9
+   },
+   {
+    "w": "pail",
+    "n": 11
+   },
+   {
+    "w": "grieved",
+    "n": 8
+   },
+   {
+    "w": "frolic",
+    "n": 8
+   },
+   {
+    "w": "boyish",
+    "n": 10
+   },
+   {
+    "w": "motherly",
+    "n": 8
+   },
+   {
+    "w": "muttered",
+    "n": 10
+   },
+   {
+    "w": "melons",
+    "n": 11
+   },
+   {
+    "w": "unconsciously",
+    "n": 11
+   },
+   {
+    "w": "lads",
+    "n": 72
+   },
+   {
+    "w": "kites",
+    "n": 9
+   },
+   {
+    "w": "heartily",
+    "n": 8
+   },
+   {
+    "w": "murmur",
+    "n": 8
+   },
+   {
+    "w": "sighed",
+    "n": 12
+   },
+   {
+    "w": "shone",
+    "n": 15
+   },
+   {
+    "w": "longed",
+    "n": 10
+   },
+   {
+    "w": "tarts",
+    "n": 8
+   },
+   {
+    "w": "pausing",
+    "n": 9
+   },
+   {
+    "w": "cried",
+    "n": 127
+   },
+   {
+    "w": "spoilt",
+    "n": 10
+   }
+  ],
+  "words_to_know": [
+   {
+    "w": "shone",
+    "n": 15
+   },
+   {
+    "w": "trotted",
+    "n": 12
+   },
+   {
+    "w": "sighed",
+    "n": 12
+   },
+   {
+    "w": "unconsciously",
+    "n": 11
+   },
+   {
+    "w": "soberly",
+    "n": 11
+   },
+   {
+    "w": "melons",
+    "n": 11
+   },
+   {
+    "w": "handkerchief",
+    "n": 11
+   },
+   {
+    "w": "feeble",
+    "n": 11
+   },
+   {
+    "w": "droll",
+    "n": 11
+   },
+   {
+    "w": "spoilt",
+    "n": 10
+   },
+   {
+    "w": "muttered",
+    "n": 10
+   },
+   {
+    "w": "longed",
+    "n": 10
+   },
+   {
+    "w": "faithfully",
+    "n": 10
+   },
+   {
+    "w": "boyish",
+    "n": 10
+   },
+   {
+    "w": "plump",
+    "n": 9
+   },
+   {
+    "w": "pausing",
+    "n": 9
+   },
+   {
+    "w": "merriment",
+    "n": 9
+   },
+   {
+    "w": "kites",
+    "n": 9
+   },
+   {
+    "w": "briskly",
+    "n": 9
+   },
+   {
+    "w": "amuse",
+    "n": 9
+   },
+   {
+    "w": "tarts",
+    "n": 8
+   },
+   {
+    "w": "murmur",
+    "n": 8
+   },
+   {
+    "w": "motherly",
+    "n": 8
+   },
+   {
+    "w": "hurried",
+    "n": 8
+   },
+   {
+    "w": "heartily",
+    "n": 8
+   },
+   {
+    "w": "grieved",
+    "n": 8
+   },
+   {
+    "w": "frolic",
+    "n": 8
+   },
+   {
+    "w": "flushed",
+    "n": 8
+   },
+   {
+    "w": "charmed",
+    "n": 8
+   },
+   {
+    "w": "tumbled",
+    "n": 7
+   }
+  ]
+ },
+ "chapters": [
+  {
+   "n": 1,
+   "label": "CHAPTER I.",
+   "title": "NAT",
+   "words": 4874,
+   "aloud_min": 32,
+   "silent_min": 19
+  },
+  {
+   "n": 2,
+   "label": "CHAPTER II.",
+   "title": "THE BOYS",
+   "words": 2869,
+   "aloud_min": 19,
+   "silent_min": 11
+  },
+  {
+   "n": 3,
+   "label": "CHAPTER III.",
+   "title": "SUNDAY",
+   "words": 6536,
+   "aloud_min": 44,
+   "silent_min": 26
+  },
+  {
+   "n": 4,
+   "label": "CHAPTER IV.",
+   "title": "STEPPING-STONES",
+   "words": 3891,
+   "aloud_min": 26,
+   "silent_min": 16
+  },
+  {
+   "n": 5,
+   "label": "CHAPTER V.",
+   "title": "PATTYPANS",
+   "words": 6474,
+   "aloud_min": 43,
+   "silent_min": 26
+  },
+  {
+   "n": 6,
+   "label": "CHAPTER VI.",
+   "title": "A FIRE BRAND",
+   "words": 6572,
+   "aloud_min": 44,
+   "silent_min": 26
+  },
+  {
+   "n": 7,
+   "label": "CHAPTER VII.",
+   "title": "NAUGHTY NAN",
+   "words": 3376,
+   "aloud_min": 23,
+   "silent_min": 14
+  },
+  {
+   "n": 8,
+   "label": "CHAPTER VIII.",
+   "title": "PRANKS AND PLAYS",
+   "words": 3935,
+   "aloud_min": 26,
+   "silent_min": 16
+  },
+  {
+   "n": 9,
+   "label": "CHAPTER IX.",
+   "title": "DAISY'S BALL",
+   "words": 4028,
+   "aloud_min": 27,
+   "silent_min": 16
+  },
+  {
+   "n": 10,
+   "label": "CHAPTER X.",
+   "title": "HOME AGAIN",
+   "words": 5884,
+   "aloud_min": 39,
+   "silent_min": 24
+  },
+  {
+   "n": 11,
+   "label": "CHAPTER XI.",
+   "title": "UNCLE TEDDY",
+   "words": 4709,
+   "aloud_min": 31,
+   "silent_min": 19
+  },
+  {
+   "n": 12,
+   "label": "CHAPTER XII.",
+   "title": "HUCKLEBERRIES",
+   "words": 7955,
+   "aloud_min": 53,
+   "silent_min": 32
+  },
+  {
+   "n": 13,
+   "label": "CHAPTER XIII.",
+   "title": "GOLDILOCKS",
+   "words": 2785,
+   "aloud_min": 19,
+   "silent_min": 11
+  },
+  {
+   "n": 14,
+   "label": "CHAPTER XIV.",
+   "title": "DAMON AND PYTHIAS",
+   "words": 6848,
+   "aloud_min": 46,
+   "silent_min": 27
+  },
+  {
+   "n": 15,
+   "label": "CHAPTER XV.",
+   "title": "IN THE WILLOW",
+   "words": 6146,
+   "aloud_min": 41,
+   "silent_min": 25
+  },
+  {
+   "n": 16,
+   "label": "CHAPTER XVI.",
+   "title": "TAMING THE COLT",
+   "words": 3513,
+   "aloud_min": 23,
+   "silent_min": 14
+  },
+  {
+   "n": 17,
+   "label": "CHAPTER XVII.",
+   "title": "COMPOSITION DAY",
+   "words": 4404,
+   "aloud_min": 29,
+   "silent_min": 18
+  },
+  {
+   "n": 18,
+   "label": "CHAPTER XVIII.",
+   "title": "CROPS",
+   "words": 3443,
+   "aloud_min": 23,
+   "silent_min": 14
+  },
+  {
+   "n": 19,
+   "label": "CHAPTER XIX.",
+   "title": "JOHN BROOKE",
+   "words": 4481,
+   "aloud_min": 30,
+   "silent_min": 18
+  },
+  {
+   "n": 20,
+   "label": "CHAPTER XX.",
+   "title": "ROUND THE FIRE",
+   "words": 7203,
+   "aloud_min": 48,
+   "silent_min": 29
+  },
+  {
+   "n": 21,
+   "label": "CHAPTER XXI.",
+   "title": "THANKSGIVING",
+   "words": 5611,
+   "aloud_min": 37,
+   "silent_min": 22
+  }
+ ],
+ "first_line": "“Please, sir, is this Plumfield?” asked a ragged boy of the man who opened the great gate at which the omnibus left him.",
+ "arc": {
+  "points": [
+   1.282,
+   1.211,
+   1.16,
+   1.174,
+   1.194,
+   1.167,
+   1.149,
+   1.222,
+   1.267,
+   1.321,
+   1.423,
+   1.56,
+   1.618,
+   1.63,
+   1.639,
+   1.554,
+   1.465,
+   1.417,
+   1.26,
+   1.056,
+   0.719,
+   0.4,
+   0.061,
+   -0.291,
+   -0.553,
+   -0.862,
+   -1.198,
+   -1.363,
+   -1.499,
+   -1.518,
+   -1.552,
+   -1.444,
+   -1.298,
+   -1.259,
+   -1.165,
+   -0.984,
+   -0.884,
+   -0.77,
+   -0.609,
+   -0.378,
+   -0.248,
+   -0.111,
+   0.133,
+   0.332,
+   0.387,
+   0.349,
+   0.276,
+   0.109,
+   -0.142,
+   -0.365,
+   -0.593,
+   -0.798,
+   -0.967,
+   -1.058,
+   -1.02,
+   -0.968,
+   -0.931,
+   -0.869,
+   -0.836,
+   -0.813,
+   -0.898,
+   -1.02,
+   -1.118,
+   -1.189,
+   -1.208,
+   -1.139,
+   -0.979,
+   -0.812,
+   -0.652,
+   -0.428,
+   -0.172,
+   0.087,
+   0.318,
+   0.482,
+   0.569,
+   0.508,
+   0.443,
+   0.395,
+   0.372,
+   0.358,
+   0.268,
+   0.046,
+   -0.15,
+   -0.352,
+   -0.436,
+   -0.49,
+   -0.594,
+   -0.753,
+   -0.908,
+   -0.95,
+   -0.8,
+   -0.56,
+   -0.202,
+   0.178,
+   0.587,
+   1.132,
+   1.432,
+   1.785,
+   2.155,
+   2.505
+  ],
+  "chapter_marks": [
+   0.0,
+   4.62,
+   7.34,
+   13.53,
+   17.22,
+   23.35,
+   29.58,
+   32.78,
+   36.51,
+   40.32,
+   45.9,
+   50.36,
+   57.9,
+   60.54,
+   67.02,
+   72.85,
+   76.18,
+   80.35,
+   83.61,
+   87.86,
+   94.68
+  ],
+  "method": "VADER sentence sentiment, 100 equal slices, smoothed, z-scored"
+ },
+ "cast": {
+  "nodes": [
+   {
+    "id": "Dan",
+    "mentions": 398,
+    "first_chapter": 6,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     79,
+     1,
+     0,
+     0,
+     55,
+     31,
+     20,
+     2,
+     68,
+     33,
+     52,
+     15,
+     7,
+     6,
+     16,
+     13
+    ]
+   },
+   {
+    "id": "Bhaer",
+    "mentions": 371,
+    "first_chapter": 1,
+    "by_chapter": [
+     37,
+     7,
+     44,
+     23,
+     12,
+     42,
+     24,
+     6,
+     8,
+     25,
+     13,
+     17,
+     5,
+     38,
+     13,
+     13,
+     11,
+     3,
+     16,
+     3,
+     11
+    ]
+   },
+   {
+    "id": "Nat",
+    "mentions": 353,
+    "first_chapter": 1,
+    "by_chapter": [
+     53,
+     2,
+     61,
+     48,
+     2,
+     40,
+     3,
+     6,
+     17,
+     5,
+     12,
+     0,
+     2,
+     64,
+     7,
+     1,
+     6,
+     3,
+     3,
+     10,
+     8
+    ]
+   },
+   {
+    "id": "Demi",
+    "mentions": 298,
+    "first_chapter": 1,
+    "by_chapter": [
+     12,
+     8,
+     35,
+     8,
+     26,
+     22,
+     6,
+     16,
+     26,
+     12,
+     15,
+     4,
+     2,
+     7,
+     31,
+     0,
+     12,
+     3,
+     19,
+     18,
+     16
+    ]
+   },
+   {
+    "id": "Nan",
+    "mentions": 245,
+    "first_chapter": 7,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     43,
+     4,
+     18,
+     2,
+     6,
+     92,
+     11,
+     2,
+     16,
+     0,
+     11,
+     2,
+     0,
+     24,
+     14
+    ]
+   },
+   {
+    "id": "Tommy",
+    "mentions": 229,
+    "first_chapter": 1,
+    "by_chapter": [
+     14,
+     6,
+     30,
+     13,
+     1,
+     34,
+     10,
+     1,
+     17,
+     1,
+     2,
+     5,
+     4,
+     36,
+     10,
+     0,
+     14,
+     8,
+     1,
+     16,
+     6
+    ]
+   },
+   {
+    "id": "Daisy",
+    "mentions": 222,
+    "first_chapter": 1,
+    "by_chapter": [
+     4,
+     6,
+     8,
+     8,
+     70,
+     0,
+     15,
+     16,
+     19,
+     1,
+     7,
+     8,
+     5,
+     4,
+     14,
+     0,
+     7,
+     3,
+     5,
+     14,
+     8
+    ]
+   },
+   {
+    "id": "Rob",
+    "mentions": 132,
+    "first_chapter": 1,
+    "by_chapter": [
+     7,
+     2,
+     5,
+     0,
+     0,
+     1,
+     3,
+     7,
+     0,
+     1,
+     3,
+     56,
+     3,
+     1,
+     0,
+     0,
+     1,
+     16,
+     6,
+     11,
+     9
+    ]
+   },
+   {
+    "id": "Teddy",
+    "mentions": 126,
+    "first_chapter": 1,
+    "by_chapter": [
+     4,
+     2,
+     4,
+     1,
+     11,
+     5,
+     3,
+     8,
+     7,
+     18,
+     15,
+     4,
+     2,
+     1,
+     7,
+     1,
+     4,
+     7,
+     8,
+     1,
+     13
+    ]
+   },
+   {
+    "id": "Franz",
+    "mentions": 75,
+    "first_chapter": 1,
+    "by_chapter": [
+     2,
+     1,
+     6,
+     4,
+     3,
+     5,
+     2,
+     1,
+     0,
+     0,
+     3,
+     8,
+     1,
+     4,
+     2,
+     1,
+     2,
+     2,
+     18,
+     5,
+     5
+    ]
+   },
+   {
+    "id": "Emil",
+    "mentions": 68,
+    "first_chapter": 2,
+    "by_chapter": [
+     0,
+     1,
+     1,
+     6,
+     0,
+     8,
+     1,
+     1,
+     0,
+     0,
+     1,
+     7,
+     1,
+     7,
+     7,
+     1,
+     2,
+     4,
+     6,
+     8,
+     6
+    ]
+   },
+   {
+    "id": "Ned",
+    "mentions": 58,
+    "first_chapter": 2,
+    "by_chapter": [
+     0,
+     1,
+     2,
+     3,
+     2,
+     4,
+     1,
+     0,
+     0,
+     0,
+     0,
+     3,
+     4,
+     20,
+     4,
+     0,
+     0,
+     2,
+     0,
+     10,
+     2
+    ]
+   },
+   {
+    "id": "Stuffy",
+    "mentions": 55,
+    "first_chapter": 1,
+    "by_chapter": [
+     2,
+     2,
+     5,
+     0,
+     3,
+     4,
+     11,
+     0,
+     0,
+     0,
+     1,
+     2,
+     8,
+     0,
+     1,
+     0,
+     1,
+     7,
+     0,
+     6,
+     2
+    ]
+   },
+   {
+    "id": "Silas",
+    "mentions": 52,
+    "first_chapter": 2,
+    "by_chapter": [
+     0,
+     2,
+     1,
+     0,
+     0,
+     4,
+     1,
+     0,
+     0,
+     0,
+     1,
+     9,
+     0,
+     2,
+     0,
+     7,
+     1,
+     5,
+     1,
+     12,
+     6
+    ]
+   }
+  ],
+  "edges": [
+   {
+    "a": "Nat",
+    "b": "Tommy",
+    "w": 64
+   },
+   {
+    "a": "Bhaer",
+    "b": "Nat",
+    "w": 58
+   },
+   {
+    "a": "Bhaer",
+    "b": "Dan",
+    "w": 56
+   },
+   {
+    "a": "Daisy",
+    "b": "Demi",
+    "w": 51
+   },
+   {
+    "a": "Daisy",
+    "b": "Nan",
+    "w": 51
+   },
+   {
+    "a": "Dan",
+    "b": "Nat",
+    "w": 49
+   },
+   {
+    "a": "Demi",
+    "b": "Nat",
+    "w": 41
+   },
+   {
+    "a": "Demi",
+    "b": "Tommy",
+    "w": 38
+   },
+   {
+    "a": "Dan",
+    "b": "Demi",
+    "w": 37
+   },
+   {
+    "a": "Bhaer",
+    "b": "Demi",
+    "w": 35
+   },
+   {
+    "a": "Nan",
+    "b": "Tommy",
+    "w": 33
+   },
+   {
+    "a": "Bhaer",
+    "b": "Teddy",
+    "w": 31
+   },
+   {
+    "a": "Bhaer",
+    "b": "Tommy",
+    "w": 31
+   },
+   {
+    "a": "Dan",
+    "b": "Tommy",
+    "w": 29
+   },
+   {
+    "a": "Daisy",
+    "b": "Nat",
+    "w": 28
+   },
+   {
+    "a": "Dan",
+    "b": "Teddy",
+    "w": 25
+   },
+   {
+    "a": "Bhaer",
+    "b": "Nan",
+    "w": 24
+   },
+   {
+    "a": "Nan",
+    "b": "Rob",
+    "w": 24
+   },
+   {
+    "a": "Bhaer",
+    "b": "Franz",
+    "w": 23
+   },
+   {
+    "a": "Bhaer",
+    "b": "Daisy",
+    "w": 23
+   },
+   {
+    "a": "Daisy",
+    "b": "Tommy",
+    "w": 22
+   },
+   {
+    "a": "Bhaer",
+    "b": "Rob",
+    "w": 19
+   },
+   {
+    "a": "Rob",
+    "b": "Teddy",
+    "w": 18
+   },
+   {
+    "a": "Bhaer",
+    "b": "Emil",
+    "w": 18
+   },
+   {
+    "a": "Ned",
+    "b": "Tommy",
+    "w": 16
+   },
+   {
+    "a": "Demi",
+    "b": "Nan",
+    "w": 16
+   },
+   {
+    "a": "Demi",
+    "b": "Teddy",
+    "w": 15
+   },
+   {
+    "a": "Daisy",
+    "b": "Teddy",
+    "w": 14
+   },
+   {
+    "a": "Dan",
+    "b": "Emil",
+    "w": 14
+   },
+   {
+    "a": "Dan",
+    "b": "Nan",
+    "w": 14
+   },
+   {
+    "a": "Demi",
+    "b": "Franz",
+    "w": 13
+   },
+   {
+    "a": "Emil",
+    "b": "Franz",
+    "w": 13
+   },
+   {
+    "a": "Bhaer",
+    "b": "Silas",
+    "w": 12
+   },
+   {
+    "a": "Ned",
+    "b": "Stuffy",
+    "w": 12
+   },
+   {
+    "a": "Emil",
+    "b": "Tommy",
+    "w": 12
+   },
+   {
+    "a": "Nat",
+    "b": "Ned",
+    "w": 12
+   },
+   {
+    "a": "Dan",
+    "b": "Franz",
+    "w": 12
+   },
+   {
+    "a": "Nan",
+    "b": "Nat",
+    "w": 12
+   },
+   {
+    "a": "Demi",
+    "b": "Rob",
+    "w": 11
+   },
+   {
+    "a": "Demi",
+    "b": "Stuffy",
+    "w": 11
+   },
+   {
+    "a": "Dan",
+    "b": "Ned",
+    "w": 11
+   },
+   {
+    "a": "Dan",
+    "b": "Silas",
+    "w": 11
+   },
+   {
+    "a": "Emil",
+    "b": "Nan",
+    "w": 11
+   },
+   {
+    "a": "Demi",
+    "b": "Ned",
+    "w": 10
+   },
+   {
+    "a": "Daisy",
+    "b": "Rob",
+    "w": 10
+   },
+   {
+    "a": "Franz",
+    "b": "Nat",
+    "w": 10
+   },
+   {
+    "a": "Franz",
+    "b": "Tommy",
+    "w": 10
+   },
+   {
+    "a": "Bhaer",
+    "b": "Ned",
+    "w": 10
+   },
+   {
+    "a": "Franz",
+    "b": "Silas",
+    "w": 10
+   },
+   {
+    "a": "Daisy",
+    "b": "Dan",
+    "w": 10
+   },
+   {
+    "a": "Franz",
+    "b": "Rob",
+    "w": 9
+   },
+   {
+    "a": "Teddy",
+    "b": "Tommy",
+    "w": 9
+   },
+   {
+    "a": "Emil",
+    "b": "Ned",
+    "w": 9
+   },
+   {
+    "a": "Nan",
+    "b": "Teddy",
+    "w": 9
+   },
+   {
+    "a": "Bhaer",
+    "b": "Stuffy",
+    "w": 8
+   },
+   {
+    "a": "Silas",
+    "b": "Tommy",
+    "w": 8
+   },
+   {
+    "a": "Stuffy",
+    "b": "Tommy",
+    "w": 8
+   },
+   {
+    "a": "Daisy",
+    "b": "Emil",
+    "w": 8
+   },
+   {
+    "a": "Emil",
+    "b": "Silas",
+    "w": 8
+   },
+   {
+    "a": "Silas",
+    "b": "Teddy",
+    "w": 7
+   },
+   {
+    "a": "Daisy",
+    "b": "Silas",
+    "w": 7
+   },
+   {
+    "a": "Emil",
+    "b": "Teddy",
+    "w": 7
+   },
+   {
+    "a": "Franz",
+    "b": "Nan",
+    "w": 7
+   },
+   {
+    "a": "Nan",
+    "b": "Silas",
+    "w": 7
+   },
+   {
+    "a": "Demi",
+    "b": "Emil",
+    "w": 7
+   },
+   {
+    "a": "Rob",
+    "b": "Silas",
+    "w": 7
+   },
+   {
+    "a": "Nat",
+    "b": "Rob",
+    "w": 6
+   },
+   {
+    "a": "Nat",
+    "b": "Teddy",
+    "w": 6
+   },
+   {
+    "a": "Daisy",
+    "b": "Franz",
+    "w": 6
+   },
+   {
+    "a": "Franz",
+    "b": "Teddy",
+    "w": 6
+   },
+   {
+    "a": "Nat",
+    "b": "Stuffy",
+    "w": 6
+   },
+   {
+    "a": "Daisy",
+    "b": "Ned",
+    "w": 6
+   },
+   {
+    "a": "Emil",
+    "b": "Nat",
+    "w": 6
+   },
+   {
+    "a": "Nan",
+    "b": "Ned",
+    "w": 6
+   },
+   {
+    "a": "Franz",
+    "b": "Stuffy",
+    "w": 5
+   },
+   {
+    "a": "Ned",
+    "b": "Rob",
+    "w": 5
+   },
+   {
+    "a": "Franz",
+    "b": "Ned",
+    "w": 5
+   },
+   {
+    "a": "Emil",
+    "b": "Rob",
+    "w": 5
+   },
+   {
+    "a": "Daisy",
+    "b": "Stuffy",
+    "w": 5
+   },
+   {
+    "a": "Dan",
+    "b": "Stuffy",
+    "w": 5
+   },
+   {
+    "a": "Nan",
+    "b": "Stuffy",
+    "w": 5
+   },
+   {
+    "a": "Dan",
+    "b": "Rob",
+    "w": 5
+   },
+   {
+    "a": "Rob",
+    "b": "Stuffy",
+    "w": 4
+   },
+   {
+    "a": "Rob",
+    "b": "Tommy",
+    "w": 4
+   },
+   {
+    "a": "Emil",
+    "b": "Stuffy",
+    "w": 4
+   },
+   {
+    "a": "Ned",
+    "b": "Teddy",
+    "w": 4
+   },
+   {
+    "a": "Nat",
+    "b": "Silas",
+    "w": 3
+   },
+   {
+    "a": "Demi",
+    "b": "Silas",
+    "w": 3
+   },
+   {
+    "a": "Ned",
+    "b": "Silas",
+    "w": 2
+   }
+  ],
+  "method": "Name mentions; two characters are linked when named in the same paragraph (2+ times). Names found automatically: the most-named capitalised words, which can include places."
+ }
+}

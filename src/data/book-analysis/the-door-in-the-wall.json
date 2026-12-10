@@ -1,0 +1,754 @@
+{
+ "slug": "the-door-in-the-wall",
+ "source": {
+  "name": "HathiTrust",
+  "id": "uva.x001326200",
+  "title": "The door in the wall.",
+  "url": "https://babel.hathitrust.org/cgi/pt?id=uva.x001326200",
+  "edition": "1949"
+ },
+ "method": "word-counts",
+ "auto": true,
+ "role": "page",
+ "label": null,
+ "words": 27757,
+ "sentences": 2031,
+ "pages": 116,
+ "hours_silent": 1.9,
+ "hours_aloud": 3.1,
+ "difficulty": {
+  "fk_grade": 4.6,
+  "words_per_sentence": 13.7,
+  "median_sentence": null,
+  "long_sentence_share": null,
+  "syllables_per_word": 1.26
+ },
+ "dialogue_share": null,
+ "generated": "2026-12-10",
+ "vocabulary": {
+  "unique_words": 3410,
+  "ttr_1000": 0.412,
+  "rare_share": 0.0304,
+  "distinctive": [
+   {
+    "w": "jennet",
+    "n": 8
+   },
+   {
+    "w": "friar",
+    "n": 55
+   },
+   {
+    "w": "crutches",
+    "n": 50
+   },
+   {
+    "w": "twill",
+    "n": 10
+   },
+   {
+    "w": "minstrel",
+    "n": 9
+   },
+   {
+    "w": "harp",
+    "n": 32
+   },
+   {
+    "w": "hast",
+    "n": 16
+   },
+   {
+    "w": "sentry",
+    "n": 11
+   },
+   {
+    "w": "stair",
+    "n": 12
+   },
+   {
+    "w": "porridge",
+    "n": 8
+   },
+   {
+    "w": "thee",
+    "n": 62
+   },
+   {
+    "w": "thine",
+    "n": 8
+   },
+   {
+    "w": "whispered",
+    "n": 9
+   },
+   {
+    "w": "hath",
+    "n": 13
+   },
+   {
+    "w": "nodded",
+    "n": 8
+   },
+   {
+    "w": "courtyard",
+    "n": 12
+   },
+   {
+    "w": "cloak",
+    "n": 9
+   },
+   {
+    "w": "slid",
+    "n": 8
+   },
+   {
+    "w": "thou",
+    "n": 32
+   },
+   {
+    "w": "plague",
+    "n": 13
+   },
+   {
+    "w": "shouted",
+    "n": 10
+   },
+   {
+    "w": "monks",
+    "n": 8
+   },
+   {
+    "w": "bells",
+    "n": 12
+   },
+   {
+    "w": "wished",
+    "n": 15
+   }
+  ],
+  "words_to_know": [
+   {
+    "w": "friar",
+    "n": 55
+   },
+   {
+    "w": "crutches",
+    "n": 50
+   },
+   {
+    "w": "stair",
+    "n": 12
+   },
+   {
+    "w": "sentry",
+    "n": 11
+   },
+   {
+    "w": "twill",
+    "n": 10
+   },
+   {
+    "w": "minstrel",
+    "n": 9
+   },
+   {
+    "w": "porridge",
+    "n": 8
+   },
+   {
+    "w": "yonder",
+    "n": 7
+   },
+   {
+    "w": "shoemaker",
+    "n": 7
+   },
+   {
+    "w": "saddlebags",
+    "n": 7
+   },
+   {
+    "w": "chisel",
+    "n": 7
+   },
+   {
+    "w": "yeomen",
+    "n": 6
+   },
+   {
+    "w": "thump",
+    "n": 6
+   },
+   {
+    "w": "straighten",
+    "n": 6
+   },
+   {
+    "w": "nought",
+    "n": 6
+   },
+   {
+    "w": "woodman",
+    "n": 5
+   },
+   {
+    "w": "hounds",
+    "n": 5
+   },
+   {
+    "w": "goeth",
+    "n": 5
+   },
+   {
+    "w": "fastened",
+    "n": 5
+   },
+   {
+    "w": "drawbridge",
+    "n": 5
+   },
+   {
+    "w": "workbench",
+    "n": 4
+   },
+   {
+    "w": "trundle",
+    "n": 4
+   },
+   {
+    "w": "sighed",
+    "n": 4
+   },
+   {
+    "w": "portcullis",
+    "n": 4
+   },
+   {
+    "w": "parchment",
+    "n": 4
+   },
+   {
+    "w": "pallets",
+    "n": 4
+   },
+   {
+    "w": "paces",
+    "n": 4
+   },
+   {
+    "w": "nightfall",
+    "n": 4
+   },
+   {
+    "w": "jerkin",
+    "n": 4
+   },
+   {
+    "w": "fasten",
+    "n": 4
+   }
+  ]
+ },
+ "arc": {
+  "points": [
+   -0.626,
+   -0.597,
+   -0.484,
+   -0.467,
+   -0.435,
+   -0.366,
+   -0.234,
+   -0.071,
+   0.115,
+   0.21,
+   0.3,
+   0.312,
+   0.367,
+   0.363,
+   0.33,
+   0.205,
+   0.088,
+   -0.028,
+   -0.046,
+   -0.082,
+   -0.116,
+   -0.059,
+   0.097,
+   0.252,
+   0.453,
+   0.627,
+   0.799,
+   0.946,
+   1.087,
+   1.195,
+   1.167,
+   0.982,
+   0.732,
+   0.431,
+   0.114,
+   -0.193,
+   -0.577,
+   -0.978,
+   -1.365,
+   -1.677,
+   -1.801,
+   -1.836,
+   -1.777,
+   -1.617,
+   -1.421,
+   -1.138,
+   -0.787,
+   -0.407,
+   0.024,
+   0.354,
+   0.658,
+   0.899,
+   1.001,
+   1.057,
+   1.072,
+   1.077,
+   1.132,
+   1.106,
+   1.061,
+   1.0,
+   0.983,
+   0.982,
+   0.96,
+   0.898,
+   0.764,
+   0.49,
+   0.189,
+   -0.056,
+   -0.308,
+   -0.665,
+   -0.963,
+   -1.261,
+   -1.489,
+   -1.658,
+   -1.695,
+   -1.66,
+   -1.684,
+   -1.704,
+   -1.605,
+   -1.478,
+   -1.317,
+   -1.183,
+   -1.002,
+   -0.818,
+   -0.688,
+   -0.521,
+   -0.313,
+   -0.103,
+   0.063,
+   0.288,
+   0.586,
+   0.786,
+   0.909,
+   1.115,
+   1.388,
+   1.652,
+   1.766,
+   1.912,
+   2.004,
+   2.01
+  ],
+  "chapter_marks": [],
+  "method": "VADER word sentiment on each page's word counts (no text), 100 equal slices, smoothed, z-scored"
+ },
+ "cast": {
+  "nodes": [
+   {
+    "id": "Robin",
+    "mentions": 443,
+    "first_chapter": 1,
+    "by_chapter": [
+     45,
+     55,
+     40,
+     45,
+     35,
+     37,
+     43,
+     46,
+     44,
+     53
+    ]
+   },
+   {
+    "id": "John",
+    "mentions": 164,
+    "first_chapter": 1,
+    "by_chapter": [
+     8,
+     2,
+     5,
+     24,
+     22,
+     23,
+     14,
+     11,
+     47,
+     8
+    ]
+   },
+   {
+    "id": "Luke",
+    "mentions": 110,
+    "first_chapter": 1,
+    "by_chapter": [
+     12,
+     25,
+     17,
+     16,
+     13,
+     7,
+     5,
+     5,
+     0,
+     10
+    ]
+   },
+   {
+    "id": "Peter",
+    "mentions": 42,
+    "first_chapter": 1,
+    "by_chapter": [
+     2,
+     0,
+     1,
+     3,
+     0,
+     8,
+     8,
+     3,
+     3,
+     14
+    ]
+   },
+   {
+    "id": "Wynd",
+    "mentions": 35,
+    "first_chapter": 3,
+    "by_chapter": [
+     0,
+     0,
+     2,
+     11,
+     6,
+     6,
+     3,
+     1,
+     4,
+     2
+    ]
+   },
+   {
+    "id": "Welsh",
+    "mentions": 21,
+    "first_chapter": 5,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     0,
+     1,
+     5,
+     4,
+     3,
+     8,
+     0
+    ]
+   },
+   {
+    "id": "Constance",
+    "mentions": 19,
+    "first_chapter": 6,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     4,
+     7,
+     2,
+     0,
+     6
+    ]
+   },
+   {
+    "id": "Ellen",
+    "mentions": 18,
+    "first_chapter": 1,
+    "by_chapter": [
+     15,
+     0,
+     3,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "id": "Matthew",
+    "mentions": 18,
+    "first_chapter": 2,
+    "by_chapter": [
+     0,
+     4,
+     8,
+     6,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "id": "Adam",
+    "mentions": 17,
+    "first_chapter": 6,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     5,
+     4,
+     3,
+     0,
+     5
+    ]
+   },
+   {
+    "id": "London",
+    "mentions": 15,
+    "first_chapter": 1,
+    "by_chapter": [
+     3,
+     1,
+     2,
+     4,
+     2,
+     0,
+     0,
+     0,
+     0,
+     3
+    ]
+   }
+  ],
+  "edges": [
+   {
+    "a": "John",
+    "b": "Robin",
+    "w": 57
+   },
+   {
+    "a": "Luke",
+    "b": "Robin",
+    "w": 51
+   },
+   {
+    "a": "John",
+    "b": "Luke",
+    "w": 30
+   },
+   {
+    "a": "Robin",
+    "b": "Wynd",
+    "w": 30
+   },
+   {
+    "a": "John",
+    "b": "Wynd",
+    "w": 30
+   },
+   {
+    "a": "Peter",
+    "b": "Robin",
+    "w": 24
+   },
+   {
+    "a": "Luke",
+    "b": "Wynd",
+    "w": 20
+   },
+   {
+    "a": "John",
+    "b": "Peter",
+    "w": 18
+   },
+   {
+    "a": "London",
+    "b": "Robin",
+    "w": 12
+   },
+   {
+    "a": "Luke",
+    "b": "Peter",
+    "w": 12
+   },
+   {
+    "a": "Constance",
+    "b": "Robin",
+    "w": 11
+   },
+   {
+    "a": "London",
+    "b": "Luke",
+    "w": 10
+   },
+   {
+    "a": "Matthew",
+    "b": "Robin",
+    "w": 10
+   },
+   {
+    "a": "Peter",
+    "b": "Wynd",
+    "w": 10
+   },
+   {
+    "a": "Robin",
+    "b": "Welsh",
+    "w": 10
+   },
+   {
+    "a": "Constance",
+    "b": "Peter",
+    "w": 10
+   },
+   {
+    "a": "Adam",
+    "b": "Robin",
+    "w": 9
+   },
+   {
+    "a": "Adam",
+    "b": "Peter",
+    "w": 9
+   },
+   {
+    "a": "Ellen",
+    "b": "Robin",
+    "w": 8
+   },
+   {
+    "a": "John",
+    "b": "Welsh",
+    "w": 8
+   },
+   {
+    "a": "Luke",
+    "b": "Matthew",
+    "w": 7
+   },
+   {
+    "a": "John",
+    "b": "London",
+    "w": 6
+   },
+   {
+    "a": "Welsh",
+    "b": "Wynd",
+    "w": 6
+   },
+   {
+    "a": "Constance",
+    "b": "John",
+    "w": 6
+   },
+   {
+    "a": "Adam",
+    "b": "John",
+    "w": 6
+   },
+   {
+    "a": "Constance",
+    "b": "Luke",
+    "w": 6
+   },
+   {
+    "a": "Ellen",
+    "b": "John",
+    "w": 5
+   },
+   {
+    "a": "London",
+    "b": "Wynd",
+    "w": 5
+   },
+   {
+    "a": "Adam",
+    "b": "Constance",
+    "w": 5
+   },
+   {
+    "a": "Ellen",
+    "b": "Luke",
+    "w": 4
+   },
+   {
+    "a": "Adam",
+    "b": "Luke",
+    "w": 4
+   },
+   {
+    "a": "Adam",
+    "b": "Wynd",
+    "w": 4
+   },
+   {
+    "a": "Peter",
+    "b": "Welsh",
+    "w": 4
+   },
+   {
+    "a": "Ellen",
+    "b": "Peter",
+    "w": 3
+   },
+   {
+    "a": "John",
+    "b": "Matthew",
+    "w": 3
+   },
+   {
+    "a": "Matthew",
+    "b": "Wynd",
+    "w": 3
+   },
+   {
+    "a": "London",
+    "b": "Matthew",
+    "w": 3
+   },
+   {
+    "a": "London",
+    "b": "Peter",
+    "w": 3
+   },
+   {
+    "a": "Luke",
+    "b": "Welsh",
+    "w": 3
+   },
+   {
+    "a": "Constance",
+    "b": "Wynd",
+    "w": 3
+   }
+  ],
+  "slices": 10,
+  "method": "The most-named proper nouns in HathiTrust's per-page word counts (can include places). Two are linked when named on the same page 3+ times. Columns are tenths of the book."
+ }
+}

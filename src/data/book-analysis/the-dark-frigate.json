@@ -1,0 +1,1384 @@
+{
+ "slug": "the-dark-frigate",
+ "source": {
+  "name": "Project Gutenberg",
+  "id": 50598,
+  "title": "The Dark Frigate",
+  "url": "https://www.gutenberg.org/ebooks/50598"
+ },
+ "method": "full-text",
+ "auto": true,
+ "role": "page",
+ "label": null,
+ "words": 71270,
+ "sentences": 3551,
+ "hours_silent": 4.8,
+ "hours_aloud": 7.9,
+ "difficulty": {
+  "fk_grade": 6.9,
+  "words_per_sentence": 20.1,
+  "median_sentence": 15,
+  "long_sentence_share": 0.129,
+  "syllables_per_word": 1.24
+ },
+ "sentence_hist": [
+  0.1715,
+  0.1892,
+  0.1464,
+  0.1121,
+  0.0935,
+  0.0749,
+  0.0896,
+  0.0617,
+  0.0611
+ ],
+ "dialogue_share": 0.376,
+ "generated": "2026-12-10",
+ "vocabulary": {
+  "unique_words": 6439,
+  "ttr_1000": 0.423,
+  "rare_share": 0.042,
+  "distinctive": [
+   {
+    "w": "mizzenmast",
+    "n": 8
+   },
+   {
+    "w": "boatswain",
+    "n": 61
+   },
+   {
+    "w": "quoth",
+    "n": 33
+   },
+   {
+    "w": "foresail",
+    "n": 8
+   },
+   {
+    "w": "forecastle",
+    "n": 29
+   },
+   {
+    "w": "mainmast",
+    "n": 11
+   },
+   {
+    "w": "alehouse",
+    "n": 12
+   },
+   {
+    "w": "ketch",
+    "n": 21
+   },
+   {
+    "w": "nought",
+    "n": 22
+   },
+   {
+    "w": "steerage",
+    "n": 11
+   },
+   {
+    "w": "smithy",
+    "n": 11
+   },
+   {
+    "w": "leaped",
+    "n": 17
+   },
+   {
+    "w": "bade",
+    "n": 12
+   },
+   {
+    "w": "hath",
+    "n": 89
+   },
+   {
+    "w": "perceiving",
+    "n": 14
+   },
+   {
+    "w": "flamed",
+    "n": 8
+   },
+   {
+    "w": "clamour",
+    "n": 8
+   },
+   {
+    "w": "whence",
+    "n": 25
+   },
+   {
+    "w": "frigate",
+    "n": 20
+   },
+   {
+    "w": "whispered",
+    "n": 43
+   },
+   {
+    "w": "doubtless",
+    "n": 19
+   },
+   {
+    "w": "heave",
+    "n": 12
+   },
+   {
+    "w": "haste",
+    "n": 33
+   },
+   {
+    "w": "wits",
+    "n": 29
+   }
+  ],
+  "words_to_know": [
+   {
+    "w": "boatswain",
+    "n": 61
+   },
+   {
+    "w": "quoth",
+    "n": 33
+   },
+   {
+    "w": "forecastle",
+    "n": 29
+   },
+   {
+    "w": "whence",
+    "n": 25
+   },
+   {
+    "w": "nought",
+    "n": 22
+   },
+   {
+    "w": "ketch",
+    "n": 21
+   },
+   {
+    "w": "frigate",
+    "n": 20
+   },
+   {
+    "w": "doubtless",
+    "n": 19
+   },
+   {
+    "w": "leaped",
+    "n": 17
+   },
+   {
+    "w": "aloft",
+    "n": 16
+   },
+   {
+    "w": "perceiving",
+    "n": 14
+   },
+   {
+    "w": "sorely",
+    "n": 13
+   },
+   {
+    "w": "heave",
+    "n": 12
+   },
+   {
+    "w": "glances",
+    "n": 12
+   },
+   {
+    "w": "yonder",
+    "n": 11
+   },
+   {
+    "w": "steerage",
+    "n": 11
+   },
+   {
+    "w": "smithy",
+    "n": 11
+   },
+   {
+    "w": "shrewd",
+    "n": 11
+   },
+   {
+    "w": "frowned",
+    "n": 11
+   },
+   {
+    "w": "roared",
+    "n": 10
+   },
+   {
+    "w": "coals",
+    "n": 10
+   },
+   {
+    "w": "clapped",
+    "n": 10
+   },
+   {
+    "w": "shrill",
+    "n": 9
+   },
+   {
+    "w": "oaths",
+    "n": 9
+   },
+   {
+    "w": "muttered",
+    "n": 9
+   },
+   {
+    "w": "glanced",
+    "n": 9
+   },
+   {
+    "w": "chuckled",
+    "n": 9
+   },
+   {
+    "w": "sprang",
+    "n": 8
+   },
+   {
+    "w": "flamed",
+    "n": 8
+   },
+   {
+    "w": "countryman",
+    "n": 8
+   }
+  ]
+ },
+ "chapters": [
+  {
+   "n": 1,
+   "label": "CHAPTER I",
+   "title": "FLIGHT",
+   "words": 2571,
+   "aloud_min": 17,
+   "silent_min": 10
+  },
+  {
+   "n": 2,
+   "label": "CHAPTER II",
+   "title": "A LEAL MAN AND A FOOL",
+   "words": 4564,
+   "aloud_min": 30,
+   "silent_min": 18
+  },
+  {
+   "n": 3,
+   "label": "CHAPTER III",
+   "title": "TWO SAILORS ON FOOT",
+   "words": 2498,
+   "aloud_min": 17,
+   "silent_min": 10
+  },
+  {
+   "n": 4,
+   "label": "CHAPTER IV",
+   "title": "THE GIRL AT THE INN",
+   "words": 2953,
+   "aloud_min": 20,
+   "silent_min": 12
+  },
+  {
+   "n": 5,
+   "label": "CHAPTER V",
+   "title": "SIR JOHN BRISTOL",
+   "words": 3498,
+   "aloud_min": 23,
+   "silent_min": 14
+  },
+  {
+   "n": 6,
+   "label": "CHAPTER VI",
+   "title": "THE ROSE OF DEVON",
+   "words": 5176,
+   "aloud_min": 35,
+   "silent_min": 21
+  },
+  {
+   "n": 7,
+   "label": "CHAPTER VII",
+   "title": "THE SHIP'S LIAR",
+   "words": 2097,
+   "aloud_min": 14,
+   "silent_min": 8
+  },
+  {
+   "n": 8,
+   "label": "CHAPTER VIII",
+   "title": "STORM",
+   "words": 3231,
+   "aloud_min": 22,
+   "silent_min": 13
+  },
+  {
+   "n": 9,
+   "label": "CHAPTER IX",
+   "title": "THE MASTER'S GUEST",
+   "words": 2071,
+   "aloud_min": 14,
+   "silent_min": 8
+  },
+  {
+   "n": 10,
+   "label": "CHAPTER X",
+   "title": "BETWEEN MIDNIGHT AND MORNING",
+   "words": 1784,
+   "aloud_min": 12,
+   "silent_min": 7
+  },
+  {
+   "n": 11,
+   "label": "CHAPTER XI",
+   "title": "HEAD WINDS AND A ROUGH SEA",
+   "words": 3330,
+   "aloud_min": 22,
+   "silent_min": 13
+  },
+  {
+   "n": 12,
+   "label": "CHAPTER XII",
+   "title": "THE PORCUPINE KETCH",
+   "words": 5242,
+   "aloud_min": 35,
+   "silent_min": 21
+  },
+  {
+   "n": 13,
+   "label": "CHAPTER XIII",
+   "title": "A BIRD TO BE LIMED",
+   "words": 1842,
+   "aloud_min": 12,
+   "silent_min": 7
+  },
+  {
+   "n": 14,
+   "label": "CHAPTER XIV",
+   "title": "A WONDERFUL EXCELLENT COOK",
+   "words": 4137,
+   "aloud_min": 28,
+   "silent_min": 17
+  },
+  {
+   "n": 15,
+   "label": "CHAPTER XV",
+   "title": "A LONESOME LITTLE TOWN",
+   "words": 3954,
+   "aloud_min": 26,
+   "silent_min": 16
+  },
+  {
+   "n": 16,
+   "label": "CHAPTER XVI",
+   "title": "THE HARBOUR OF REFUGE",
+   "words": 3134,
+   "aloud_min": 21,
+   "silent_min": 13
+  },
+  {
+   "n": 17,
+   "label": "CHAPTER XVII",
+   "title": "WILL CANTY",
+   "words": 2758,
+   "aloud_min": 18,
+   "silent_min": 11
+  },
+  {
+   "n": 18,
+   "label": "CHAPTER XVIII",
+   "title": "TOM JORDAN'S MERCY",
+   "words": 1813,
+   "aloud_min": 12,
+   "silent_min": 7
+  },
+  {
+   "n": 19,
+   "label": "CHAPTER XIX",
+   "title": "A MAN SEEN BEFORE",
+   "words": 3094,
+   "aloud_min": 21,
+   "silent_min": 12
+  },
+  {
+   "n": 20,
+   "label": "CHAPTER XX",
+   "title": "A PRIZE FOR THE TAKING",
+   "words": 2070,
+   "aloud_min": 14,
+   "silent_min": 8
+  },
+  {
+   "n": 21,
+   "label": "CHAPTER XXI",
+   "title": "ILL WORDS COME TRUE",
+   "words": 4629,
+   "aloud_min": 31,
+   "silent_min": 19
+  },
+  {
+   "n": 22,
+   "label": "CHAPTER XXII",
+   "title": "BACK TO THE INN",
+   "words": 1708,
+   "aloud_min": 11,
+   "silent_min": 7
+  },
+  {
+   "n": 23,
+   "label": "CHAPTER XXIII",
+   "title": "AND OLD SIR JOHN",
+   "words": 1230,
+   "aloud_min": 8,
+   "silent_min": 5
+  },
+  {
+   "n": 24,
+   "label": "CHAPTER XXIV",
+   "title": "AND AGAIN THE ROSE OF DEVON",
+   "words": 1886,
+   "aloud_min": 13,
+   "silent_min": 8
+  }
+ ],
+ "first_line": "Philip Marsham was bred to the sea as far back as the days when he was cutting his milk teeth, and he never thought he should leave it; but leave it he did, once and again, as I shall tell you.",
+ "arc": {
+  "points": [
+   2.31,
+   2.045,
+   1.866,
+   1.722,
+   1.563,
+   1.397,
+   1.141,
+   0.892,
+   0.719,
+   0.525,
+   0.435,
+   0.379,
+   0.305,
+   0.371,
+   0.404,
+   0.388,
+   0.332,
+   0.261,
+   0.286,
+   0.502,
+   0.651,
+   0.829,
+   0.865,
+   0.939,
+   1.011,
+   1.128,
+   1.169,
+   1.091,
+   0.844,
+   0.482,
+   0.102,
+   -0.23,
+   -0.589,
+   -0.887,
+   -1.21,
+   -1.431,
+   -1.625,
+   -1.803,
+   -1.666,
+   -1.434,
+   -1.102,
+   -0.741,
+   -0.371,
+   0.001,
+   0.328,
+   0.649,
+   1.041,
+   1.189,
+   1.242,
+   1.077,
+   0.914,
+   0.771,
+   0.658,
+   0.557,
+   0.544,
+   0.438,
+   0.439,
+   0.471,
+   0.656,
+   0.666,
+   0.51,
+   0.225,
+   -0.051,
+   -0.359,
+   -0.69,
+   -1.075,
+   -1.513,
+   -1.999,
+   -2.231,
+   -2.209,
+   -1.964,
+   -1.807,
+   -1.773,
+   -1.583,
+   -1.376,
+   -1.121,
+   -0.853,
+   -0.681,
+   -0.505,
+   -0.422,
+   -0.292,
+   -0.034,
+   0.033,
+   0.079,
+   0.186,
+   0.328,
+   0.451,
+   0.314,
+   0.153,
+   0.022,
+   -0.158,
+   -0.195,
+   -0.173,
+   -0.329,
+   -0.548,
+   -0.748,
+   -0.762,
+   -0.77,
+   -0.795,
+   -0.79
+  ],
+  "chapter_marks": [
+   0.0,
+   3.61,
+   10.01,
+   13.52,
+   17.66,
+   22.57,
+   29.83,
+   32.77,
+   37.31,
+   40.21,
+   42.72,
+   47.39,
+   54.74,
+   57.33,
+   63.13,
+   68.68,
+   73.08,
+   76.95,
+   79.49,
+   83.83,
+   86.74,
+   93.23,
+   95.63,
+   97.35
+  ],
+  "method": "VADER sentence sentiment, 100 equal slices, smoothed, z-scored"
+ },
+ "cast": {
+  "nodes": [
+   {
+    "id": "Phil",
+    "mentions": 229,
+    "first_chapter": 1,
+    "by_chapter": [
+     7,
+     20,
+     11,
+     14,
+     31,
+     28,
+     13,
+     8,
+     3,
+     3,
+     5,
+     9,
+     5,
+     4,
+     1,
+     19,
+     9,
+     1,
+     12,
+     4,
+     3,
+     9,
+     6,
+     4
+    ]
+   },
+   {
+    "id": "Martin",
+    "mentions": 203,
+    "first_chapter": 3,
+    "by_chapter": [
+     0,
+     0,
+     20,
+     21,
+     23,
+     49,
+     16,
+     10,
+     6,
+     20,
+     6,
+     6,
+     1,
+     1,
+     7,
+     2,
+     3,
+     2,
+     0,
+     1,
+     8,
+     0,
+     1,
+     0
+    ]
+   },
+   {
+    "id": "Marsham",
+    "mentions": 146,
+    "first_chapter": 1,
+    "by_chapter": [
+     13,
+     8,
+     4,
+     10,
+     8,
+     2,
+     4,
+     6,
+     1,
+     3,
+     4,
+     5,
+     4,
+     2,
+     4,
+     4,
+     5,
+     3,
+     7,
+     8,
+     15,
+     5,
+     10,
+     11
+    ]
+   },
+   {
+    "id": "Devon",
+    "mentions": 119,
+    "first_chapter": 2,
+    "by_chapter": [
+     0,
+     5,
+     1,
+     0,
+     0,
+     11,
+     3,
+     9,
+     12,
+     3,
+     8,
+     13,
+     0,
+     5,
+     6,
+     8,
+     0,
+     3,
+     12,
+     5,
+     7,
+     0,
+     0,
+     8
+    ]
+   },
+   {
+    "id": "Philip",
+    "mentions": 98,
+    "first_chapter": 1,
+    "by_chapter": [
+     7,
+     9,
+     2,
+     1,
+     8,
+     1,
+     4,
+     2,
+     1,
+     2,
+     0,
+     2,
+     5,
+     2,
+     2,
+     4,
+     4,
+     2,
+     5,
+     5,
+     11,
+     3,
+     6,
+     10
+    ]
+   },
+   {
+    "id": "Jacob",
+    "mentions": 72,
+    "first_chapter": 12,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     10,
+     11,
+     2,
+     22,
+     17,
+     7,
+     1,
+     0,
+     0,
+     0,
+     0,
+     0,
+     2
+    ]
+   },
+   {
+    "id": "John",
+    "mentions": 59,
+    "first_chapter": 2,
+    "by_chapter": [
+     0,
+     10,
+     0,
+     0,
+     16,
+     2,
+     0,
+     0,
+     0,
+     0,
+     2,
+     1,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     3,
+     18,
+     7
+    ]
+   },
+   {
+    "id": "Malcolm",
+    "mentions": 54,
+    "first_chapter": 10,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     2,
+     2,
+     12,
+     5,
+     9,
+     10,
+     4,
+     4,
+     0,
+     0,
+     3,
+     3,
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "id": "Harry",
+    "mentions": 53,
+    "first_chapter": 10,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     2,
+     5,
+     9,
+     4,
+     9,
+     10,
+     5,
+     3,
+     0,
+     0,
+     3,
+     3,
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "id": "Barwick",
+    "mentions": 46,
+    "first_chapter": 1,
+    "by_chapter": [
+     2,
+     6,
+     0,
+     0,
+     16,
+     1,
+     1,
+     0,
+     0,
+     1,
+     3,
+     0,
+     0,
+     0,
+     2,
+     0,
+     1,
+     0,
+     0,
+     1,
+     5,
+     4,
+     3,
+     0
+    ]
+   },
+   {
+    "id": "Tom",
+    "mentions": 40,
+    "first_chapter": 1,
+    "by_chapter": [
+     4,
+     0,
+     1,
+     3,
+     0,
+     2,
+     0,
+     0,
+     2,
+     0,
+     1,
+     1,
+     4,
+     1,
+     1,
+     0,
+     2,
+     1,
+     0,
+     4,
+     10,
+     1,
+     1,
+     1
+    ]
+   },
+   {
+    "id": "Jordan",
+    "mentions": 39,
+    "first_chapter": 6,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     2,
+     0,
+     0,
+     4,
+     5,
+     3,
+     1,
+     3,
+     1,
+     1,
+     0,
+     1,
+     1,
+     0,
+     5,
+     11,
+     0,
+     0,
+     1
+    ]
+   },
+   {
+    "id": "England",
+    "mentions": 36,
+    "first_chapter": 1,
+    "by_chapter": [
+     1,
+     5,
+     2,
+     3,
+     0,
+     2,
+     1,
+     0,
+     0,
+     0,
+     1,
+     5,
+     0,
+     1,
+     1,
+     0,
+     1,
+     0,
+     2,
+     1,
+     2,
+     3,
+     0,
+     5
+    ]
+   },
+   {
+    "id": "Canty",
+    "mentions": 35,
+    "first_chapter": 6,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     2,
+     1,
+     1,
+     0,
+     0,
+     2,
+     7,
+     0,
+     5,
+     5,
+     0,
+     3,
+     9,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   }
+  ],
+  "edges": [
+   {
+    "a": "Marsham",
+    "b": "Philip",
+    "w": 88
+   },
+   {
+    "a": "Martin",
+    "b": "Phil",
+    "w": 55
+   },
+   {
+    "a": "Harry",
+    "b": "Malcolm",
+    "w": 44
+   },
+   {
+    "a": "Marsham",
+    "b": "Phil",
+    "w": 38
+   },
+   {
+    "a": "Marsham",
+    "b": "Martin",
+    "w": 24
+   },
+   {
+    "a": "Jordan",
+    "b": "Tom",
+    "w": 24
+   },
+   {
+    "a": "Barwick",
+    "b": "Martin",
+    "w": 18
+   },
+   {
+    "a": "Devon",
+    "b": "Marsham",
+    "w": 16
+   },
+   {
+    "a": "Devon",
+    "b": "Martin",
+    "w": 13
+   },
+   {
+    "a": "Marsham",
+    "b": "Tom",
+    "w": 12
+   },
+   {
+    "a": "Martin",
+    "b": "Philip",
+    "w": 12
+   },
+   {
+    "a": "Jacob",
+    "b": "Phil",
+    "w": 12
+   },
+   {
+    "a": "Barwick",
+    "b": "Phil",
+    "w": 11
+   },
+   {
+    "a": "Barwick",
+    "b": "Marsham",
+    "w": 11
+   },
+   {
+    "a": "John",
+    "b": "Phil",
+    "w": 11
+   },
+   {
+    "a": "Devon",
+    "b": "Phil",
+    "w": 11
+   },
+   {
+    "a": "Devon",
+    "b": "Philip",
+    "w": 11
+   },
+   {
+    "a": "Phil",
+    "b": "Philip",
+    "w": 10
+   },
+   {
+    "a": "England",
+    "b": "Marsham",
+    "w": 10
+   },
+   {
+    "a": "Harry",
+    "b": "Jacob",
+    "w": 10
+   },
+   {
+    "a": "Jacob",
+    "b": "Malcolm",
+    "w": 9
+   },
+   {
+    "a": "Barwick",
+    "b": "Philip",
+    "w": 8
+   },
+   {
+    "a": "Martin",
+    "b": "Tom",
+    "w": 8
+   },
+   {
+    "a": "John",
+    "b": "Marsham",
+    "w": 8
+   },
+   {
+    "a": "John",
+    "b": "Philip",
+    "w": 7
+   },
+   {
+    "a": "Jordan",
+    "b": "Martin",
+    "w": 7
+   },
+   {
+    "a": "Jordan",
+    "b": "Marsham",
+    "w": 7
+   },
+   {
+    "a": "England",
+    "b": "Philip",
+    "w": 6
+   },
+   {
+    "a": "Devon",
+    "b": "England",
+    "w": 6
+   },
+   {
+    "a": "Phil",
+    "b": "Tom",
+    "w": 6
+   },
+   {
+    "a": "Harry",
+    "b": "Martin",
+    "w": 6
+   },
+   {
+    "a": "Canty",
+    "b": "Jacob",
+    "w": 6
+   },
+   {
+    "a": "Philip",
+    "b": "Tom",
+    "w": 5
+   },
+   {
+    "a": "England",
+    "b": "Phil",
+    "w": 5
+   },
+   {
+    "a": "Barwick",
+    "b": "Devon",
+    "w": 5
+   },
+   {
+    "a": "Malcolm",
+    "b": "Martin",
+    "w": 5
+   },
+   {
+    "a": "Malcolm",
+    "b": "Marsham",
+    "w": 5
+   },
+   {
+    "a": "Harry",
+    "b": "Marsham",
+    "w": 5
+   },
+   {
+    "a": "Jacob",
+    "b": "Marsham",
+    "w": 5
+   },
+   {
+    "a": "Devon",
+    "b": "John",
+    "w": 4
+   },
+   {
+    "a": "Barwick",
+    "b": "John",
+    "w": 4
+   },
+   {
+    "a": "Canty",
+    "b": "Phil",
+    "w": 4
+   },
+   {
+    "a": "Canty",
+    "b": "Martin",
+    "w": 4
+   },
+   {
+    "a": "Devon",
+    "b": "Malcolm",
+    "w": 4
+   },
+   {
+    "a": "Jordan",
+    "b": "Malcolm",
+    "w": 4
+   },
+   {
+    "a": "Harry",
+    "b": "Jordan",
+    "w": 4
+   },
+   {
+    "a": "Malcolm",
+    "b": "Phil",
+    "w": 4
+   },
+   {
+    "a": "Harry",
+    "b": "Phil",
+    "w": 4
+   },
+   {
+    "a": "Canty",
+    "b": "Devon",
+    "w": 4
+   },
+   {
+    "a": "Jordan",
+    "b": "Philip",
+    "w": 4
+   },
+   {
+    "a": "Jacob",
+    "b": "Philip",
+    "w": 4
+   },
+   {
+    "a": "Malcolm",
+    "b": "Philip",
+    "w": 4
+   },
+   {
+    "a": "Harry",
+    "b": "Philip",
+    "w": 4
+   },
+   {
+    "a": "Malcolm",
+    "b": "Tom",
+    "w": 4
+   },
+   {
+    "a": "Harry",
+    "b": "Tom",
+    "w": 4
+   },
+   {
+    "a": "England",
+    "b": "Martin",
+    "w": 3
+   },
+   {
+    "a": "John",
+    "b": "Martin",
+    "w": 3
+   },
+   {
+    "a": "Jordan",
+    "b": "Phil",
+    "w": 3
+   },
+   {
+    "a": "Devon",
+    "b": "Harry",
+    "w": 3
+   },
+   {
+    "a": "Devon",
+    "b": "Jordan",
+    "w": 3
+   },
+   {
+    "a": "Barwick",
+    "b": "Malcolm",
+    "w": 3
+   },
+   {
+    "a": "Barwick",
+    "b": "Harry",
+    "w": 3
+   },
+   {
+    "a": "Canty",
+    "b": "Marsham",
+    "w": 3
+   },
+   {
+    "a": "Jacob",
+    "b": "Tom",
+    "w": 3
+   },
+   {
+    "a": "Jacob",
+    "b": "Martin",
+    "w": 3
+   },
+   {
+    "a": "Barwick",
+    "b": "England",
+    "w": 2
+   },
+   {
+    "a": "England",
+    "b": "Tom",
+    "w": 2
+   },
+   {
+    "a": "Canty",
+    "b": "Philip",
+    "w": 2
+   },
+   {
+    "a": "Jacob",
+    "b": "Jordan",
+    "w": 2
+   },
+   {
+    "a": "Canty",
+    "b": "Harry",
+    "w": 2
+   },
+   {
+    "a": "Devon",
+    "b": "Jacob",
+    "w": 2
+   }
+  ],
+  "method": "Name mentions; two characters are linked when named in the same paragraph (2+ times). Names found automatically: the most-named capitalised words, which can include places."
+ }
+}

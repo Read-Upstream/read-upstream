@@ -1,0 +1,901 @@
+{
+ "slug": "i-claudius",
+ "source": {
+  "name": "HathiTrust",
+  "id": "uc1.32106005430829",
+  "title": "I, Claudius; from the autobiography of Tiberius Claudius,",
+  "url": "https://babel.hathitrust.org/cgi/pt?id=uc1.32106005430829",
+  "edition": "1934"
+ },
+ "method": "word-counts",
+ "auto": true,
+ "role": "page",
+ "label": null,
+ "words": 169386,
+ "sentences": 8731,
+ "pages": 507,
+ "hours_silent": 11.3,
+ "hours_aloud": 18.8,
+ "difficulty": {
+  "fk_grade": 8.9,
+  "words_per_sentence": 19.4,
+  "median_sentence": null,
+  "long_sentence_share": null,
+  "syllables_per_word": 1.43
+ },
+ "dialogue_share": null,
+ "generated": "2026-12-10",
+ "vocabulary": {
+  "unique_words": 11104,
+  "ttr_1000": 0.429,
+  "rare_share": 0.0491,
+  "distinctive": [
+   {
+    "w": "assegai",
+    "n": 8
+   },
+   {
+    "w": "provincials",
+    "n": 19
+   },
+   {
+    "w": "treasonable",
+    "n": 11
+   },
+   {
+    "w": "stammer",
+    "n": 20
+   },
+   {
+    "w": "epigram",
+    "n": 9
+   },
+   {
+    "w": "freedmen",
+    "n": 20
+   },
+   {
+    "w": "watchword",
+    "n": 9
+   },
+   {
+    "w": "informers",
+    "n": 23
+   },
+   {
+    "w": "deputation",
+    "n": 12
+   },
+   {
+    "w": "mutineers",
+    "n": 12
+   },
+   {
+    "w": "banishment",
+    "n": 22
+   },
+   {
+    "w": "regiments",
+    "n": 67
+   },
+   {
+    "w": "galloped",
+    "n": 8
+   },
+   {
+    "w": "oration",
+    "n": 11
+   },
+   {
+    "w": "amphitheatre",
+    "n": 19
+   },
+   {
+    "w": "triumphal",
+    "n": 12
+   },
+   {
+    "w": "chieftains",
+    "n": 10
+   },
+   {
+    "w": "auxiliaries",
+    "n": 10
+   },
+   {
+    "w": "grieved",
+    "n": 9
+   },
+   {
+    "w": "saluted",
+    "n": 9
+   },
+   {
+    "w": "hurriedly",
+    "n": 10
+   },
+   {
+    "w": "accusers",
+    "n": 11
+   },
+   {
+    "w": "grandsons",
+    "n": 9
+   },
+   {
+    "w": "betrothed",
+    "n": 10
+   }
+  ],
+  "words_to_know": [
+   {
+    "w": "mutiny",
+    "n": 23
+   },
+   {
+    "w": "informers",
+    "n": 23
+   },
+   {
+    "w": "banishment",
+    "n": 22
+   },
+   {
+    "w": "stammer",
+    "n": 20
+   },
+   {
+    "w": "freedmen",
+    "n": 20
+   },
+   {
+    "w": "provincials",
+    "n": 19
+   },
+   {
+    "w": "amphitheatre",
+    "n": 19
+   },
+   {
+    "w": "hurried",
+    "n": 17
+   },
+   {
+    "w": "avenge",
+    "n": 16
+   },
+   {
+    "w": "hitherto",
+    "n": 15
+   },
+   {
+    "w": "excused",
+    "n": 15
+   },
+   {
+    "w": "chariot",
+    "n": 15
+   },
+   {
+    "w": "battalions",
+    "n": 15
+   },
+   {
+    "w": "trident",
+    "n": 13
+   },
+   {
+    "w": "triumphal",
+    "n": 12
+   },
+   {
+    "w": "mutineers",
+    "n": 12
+   },
+   {
+    "w": "freedman",
+    "n": 12
+   },
+   {
+    "w": "dowry",
+    "n": 12
+   },
+   {
+    "w": "deputation",
+    "n": 12
+   },
+   {
+    "w": "cipher",
+    "n": 12
+   },
+   {
+    "w": "astonished",
+    "n": 12
+   },
+   {
+    "w": "oration",
+    "n": 11
+   },
+   {
+    "w": "informer",
+    "n": 11
+   },
+   {
+    "w": "flattered",
+    "n": 11
+   },
+   {
+    "w": "accusers",
+    "n": 11
+   },
+   {
+    "w": "hurriedly",
+    "n": 10
+   },
+   {
+    "w": "graciously",
+    "n": 10
+   },
+   {
+    "w": "decreed",
+    "n": 10
+   },
+   {
+    "w": "chieftains",
+    "n": 10
+   },
+   {
+    "w": "betrothed",
+    "n": 10
+   }
+  ]
+ },
+ "arc": {
+  "points": [
+   0.732,
+   0.865,
+   0.983,
+   1.088,
+   1.14,
+   1.345,
+   1.481,
+   1.433,
+   1.358,
+   1.173,
+   0.995,
+   0.813,
+   0.71,
+   0.712,
+   0.712,
+   0.666,
+   0.74,
+   0.921,
+   1.207,
+   1.476,
+   1.755,
+   1.86,
+   1.79,
+   1.747,
+   1.726,
+   1.617,
+   1.394,
+   1.098,
+   0.77,
+   0.419,
+   0.148,
+   -0.023,
+   -0.161,
+   -0.243,
+   -0.286,
+   -0.333,
+   -0.291,
+   -0.19,
+   -0.093,
+   0.002,
+   0.14,
+   0.198,
+   0.219,
+   0.322,
+   0.452,
+   0.428,
+   0.379,
+   0.311,
+   0.267,
+   0.151,
+   0.03,
+   -0.189,
+   -0.517,
+   -0.845,
+   -1.002,
+   -1.147,
+   -1.256,
+   -1.38,
+   -1.514,
+   -1.566,
+   -1.454,
+   -1.272,
+   -1.038,
+   -0.904,
+   -0.816,
+   -0.75,
+   -0.718,
+   -0.646,
+   -0.642,
+   -0.698,
+   -0.847,
+   -1.1,
+   -1.36,
+   -1.535,
+   -1.689,
+   -1.773,
+   -1.821,
+   -1.862,
+   -1.902,
+   -1.784,
+   -1.562,
+   -1.29,
+   -1.048,
+   -0.768,
+   -0.578,
+   -0.431,
+   -0.231,
+   -0.036,
+   0.076,
+   0.217,
+   0.355,
+   0.405,
+   0.365,
+   0.383,
+   0.402,
+   0.377,
+   0.391,
+   0.397,
+   0.303,
+   0.151
+  ],
+  "chapter_marks": [],
+  "method": "VADER word sentiment on each page's word counts (no text), 100 equal slices, smoothed, z-scored"
+ },
+ "cast": {
+  "nodes": [
+   {
+    "id": "Tiberius",
+    "mentions": 806,
+    "first_chapter": 1,
+    "by_chapter": [
+     27,
+     82,
+     23,
+     50,
+     130,
+     82,
+     142,
+     187,
+     77,
+     6
+    ]
+   },
+   {
+    "id": "Augustus",
+    "mentions": 664,
+    "first_chapter": 1,
+    "by_chapter": [
+     168,
+     132,
+     68,
+     117,
+     63,
+     28,
+     31,
+     23,
+     22,
+     12
+    ]
+   },
+   {
+    "id": "Livia",
+    "mentions": 426,
+    "first_chapter": 1,
+    "by_chapter": [
+     80,
+     76,
+     69,
+     63,
+     32,
+     24,
+     47,
+     22,
+     9,
+     4
+    ]
+   },
+   {
+    "id": "Germanicus",
+    "mentions": 421,
+    "first_chapter": 1,
+    "by_chapter": [
+     2,
+     17,
+     33,
+     65,
+     126,
+     117,
+     32,
+     16,
+     7,
+     6
+    ]
+   },
+   {
+    "id": "Caligula",
+    "mentions": 380,
+    "first_chapter": 2,
+    "by_chapter": [
+     0,
+     3,
+     0,
+     0,
+     8,
+     10,
+     9,
+     41,
+     138,
+     171
+    ]
+   },
+   {
+    "id": "Rome",
+    "mentions": 337,
+    "first_chapter": 1,
+    "by_chapter": [
+     48,
+     44,
+     25,
+     28,
+     37,
+     55,
+     21,
+     27,
+     29,
+     23
+    ]
+   },
+   {
+    "id": "Sejanus",
+    "mentions": 208,
+    "first_chapter": 5,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     0,
+     12,
+     11,
+     75,
+     102,
+     6,
+     2
+    ]
+   },
+   {
+    "id": "Senate",
+    "mentions": 194,
+    "first_chapter": 1,
+    "by_chapter": [
+     20,
+     8,
+     5,
+     16,
+     31,
+     14,
+     28,
+     46,
+     16,
+     10
+    ]
+   },
+   {
+    "id": "Postumus",
+    "mentions": 181,
+    "first_chapter": 2,
+    "by_chapter": [
+     0,
+     25,
+     28,
+     61,
+     27,
+     32,
+     1,
+     6,
+     0,
+     1
+    ]
+   },
+   {
+    "id": "Claudius",
+    "mentions": 132,
+    "first_chapter": 1,
+    "by_chapter": [
+     23,
+     8,
+     24,
+     10,
+     12,
+     4,
+     9,
+     12,
+     9,
+     21
+    ]
+   },
+   {
+    "id": "Emperor",
+    "mentions": 123,
+    "first_chapter": 1,
+    "by_chapter": [
+     4,
+     0,
+     1,
+     4,
+     10,
+     5,
+     11,
+     30,
+     30,
+     28
+    ]
+   },
+   {
+    "id": "Castor",
+    "mentions": 117,
+    "first_chapter": 2,
+    "by_chapter": [
+     0,
+     5,
+     8,
+     23,
+     11,
+     10,
+     52,
+     6,
+     0,
+     2
+    ]
+   }
+  ],
+  "edges": [
+   {
+    "a": "Augustus",
+    "b": "Tiberius",
+    "w": 143
+   },
+   {
+    "a": "Augustus",
+    "b": "Livia",
+    "w": 139
+   },
+   {
+    "a": "Rome",
+    "b": "Tiberius",
+    "w": 132
+   },
+   {
+    "a": "Augustus",
+    "b": "Rome",
+    "w": 128
+   },
+   {
+    "a": "Livia",
+    "b": "Tiberius",
+    "w": 117
+   },
+   {
+    "a": "Germanicus",
+    "b": "Tiberius",
+    "w": 109
+   },
+   {
+    "a": "Senate",
+    "b": "Tiberius",
+    "w": 89
+   },
+   {
+    "a": "Livia",
+    "b": "Rome",
+    "w": 85
+   },
+   {
+    "a": "Augustus",
+    "b": "Germanicus",
+    "w": 82
+   },
+   {
+    "a": "Germanicus",
+    "b": "Rome",
+    "w": 76
+   },
+   {
+    "a": "Germanicus",
+    "b": "Livia",
+    "w": 72
+   },
+   {
+    "a": "Augustus",
+    "b": "Senate",
+    "w": 69
+   },
+   {
+    "a": "Rome",
+    "b": "Senate",
+    "w": 68
+   },
+   {
+    "a": "Sejanus",
+    "b": "Tiberius",
+    "w": 68
+   },
+   {
+    "a": "Emperor",
+    "b": "Tiberius",
+    "w": 55
+   },
+   {
+    "a": "Livia",
+    "b": "Senate",
+    "w": 54
+   },
+   {
+    "a": "Caligula",
+    "b": "Rome",
+    "w": 51
+   },
+   {
+    "a": "Caligula",
+    "b": "Tiberius",
+    "w": 50
+   },
+   {
+    "a": "Castor",
+    "b": "Tiberius",
+    "w": 47
+   },
+   {
+    "a": "Germanicus",
+    "b": "Senate",
+    "w": 45
+   },
+   {
+    "a": "Augustus",
+    "b": "Postumus",
+    "w": 44
+   },
+   {
+    "a": "Postumus",
+    "b": "Tiberius",
+    "w": 41
+   },
+   {
+    "a": "Germanicus",
+    "b": "Postumus",
+    "w": 41
+   },
+   {
+    "a": "Livia",
+    "b": "Postumus",
+    "w": 40
+   },
+   {
+    "a": "Caligula",
+    "b": "Emperor",
+    "w": 40
+   },
+   {
+    "a": "Emperor",
+    "b": "Rome",
+    "w": 39
+   },
+   {
+    "a": "Augustus",
+    "b": "Emperor",
+    "w": 37
+   },
+   {
+    "a": "Claudius",
+    "b": "Tiberius",
+    "w": 37
+   },
+   {
+    "a": "Augustus",
+    "b": "Caligula",
+    "w": 34
+   },
+   {
+    "a": "Claudius",
+    "b": "Livia",
+    "w": 33
+   },
+   {
+    "a": "Augustus",
+    "b": "Castor",
+    "w": 33
+   },
+   {
+    "a": "Castor",
+    "b": "Germanicus",
+    "w": 33
+   },
+   {
+    "a": "Augustus",
+    "b": "Claudius",
+    "w": 32
+   },
+   {
+    "a": "Sejanus",
+    "b": "Senate",
+    "w": 31
+   },
+   {
+    "a": "Claudius",
+    "b": "Rome",
+    "w": 30
+   },
+   {
+    "a": "Emperor",
+    "b": "Livia",
+    "w": 29
+   },
+   {
+    "a": "Emperor",
+    "b": "Senate",
+    "w": 29
+   },
+   {
+    "a": "Rome",
+    "b": "Sejanus",
+    "w": 29
+   },
+   {
+    "a": "Caligula",
+    "b": "Senate",
+    "w": 29
+   },
+   {
+    "a": "Claudius",
+    "b": "Germanicus",
+    "w": 28
+   },
+   {
+    "a": "Postumus",
+    "b": "Rome",
+    "w": 27
+   },
+   {
+    "a": "Castor",
+    "b": "Livia",
+    "w": 27
+   },
+   {
+    "a": "Castor",
+    "b": "Rome",
+    "w": 27
+   },
+   {
+    "a": "Augustus",
+    "b": "Sejanus",
+    "w": 26
+   },
+   {
+    "a": "Caligula",
+    "b": "Germanicus",
+    "w": 26
+   },
+   {
+    "a": "Germanicus",
+    "b": "Sejanus",
+    "w": 25
+   },
+   {
+    "a": "Caligula",
+    "b": "Livia",
+    "w": 23
+   },
+   {
+    "a": "Emperor",
+    "b": "Germanicus",
+    "w": 23
+   },
+   {
+    "a": "Emperor",
+    "b": "Sejanus",
+    "w": 23
+   },
+   {
+    "a": "Castor",
+    "b": "Sejanus",
+    "w": 22
+   },
+   {
+    "a": "Livia",
+    "b": "Sejanus",
+    "w": 22
+   },
+   {
+    "a": "Caligula",
+    "b": "Claudius",
+    "w": 21
+   },
+   {
+    "a": "Castor",
+    "b": "Senate",
+    "w": 20
+   },
+   {
+    "a": "Claudius",
+    "b": "Postumus",
+    "w": 18
+   },
+   {
+    "a": "Caligula",
+    "b": "Sejanus",
+    "w": 18
+   },
+   {
+    "a": "Claudius",
+    "b": "Emperor",
+    "w": 15
+   },
+   {
+    "a": "Castor",
+    "b": "Postumus",
+    "w": 15
+   },
+   {
+    "a": "Postumus",
+    "b": "Senate",
+    "w": 15
+   },
+   {
+    "a": "Claudius",
+    "b": "Senate",
+    "w": 13
+   },
+   {
+    "a": "Castor",
+    "b": "Emperor",
+    "w": 10
+   },
+   {
+    "a": "Caligula",
+    "b": "Castor",
+    "w": 8
+   },
+   {
+    "a": "Castor",
+    "b": "Claudius",
+    "w": 6
+   },
+   {
+    "a": "Claudius",
+    "b": "Sejanus",
+    "w": 6
+   },
+   {
+    "a": "Emperor",
+    "b": "Postumus",
+    "w": 5
+   },
+   {
+    "a": "Postumus",
+    "b": "Sejanus",
+    "w": 4
+   },
+   {
+    "a": "Caligula",
+    "b": "Postumus",
+    "w": 4
+   }
+  ],
+  "slices": 10,
+  "method": "The most-named proper nouns in HathiTrust's per-page word counts (can include places). Two are linked when named on the same page 3+ times. Columns are tenths of the book."
+ }
+}

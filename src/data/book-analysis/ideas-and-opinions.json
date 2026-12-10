@@ -1,0 +1,781 @@
+{
+ "slug": "ideas-and-opinions",
+ "source": {
+  "name": "HathiTrust",
+  "id": "uva.x006027661",
+  "title": "Ideas and opinions. Based on Mein Weltbild,",
+  "url": "https://babel.hathitrust.org/cgi/pt?id=uva.x006027661",
+  "edition": "1954"
+ },
+ "method": "word-counts",
+ "auto": true,
+ "role": "page",
+ "label": null,
+ "words": 125970,
+ "sentences": 5417,
+ "pages": 382,
+ "hours_silent": 8.4,
+ "hours_aloud": 14.0,
+ "difficulty": {
+  "fk_grade": 12.8,
+  "words_per_sentence": 23.3,
+  "median_sentence": null,
+  "long_sentence_share": null,
+  "syllables_per_word": 1.63
+ },
+ "dialogue_share": null,
+ "generated": "2026-12-10",
+ "vocabulary": {
+  "unique_words": 8578,
+  "ttr_1000": 0.413,
+  "rare_share": 0.0235,
+  "distinctive": [
+   {
+    "w": "ponderable",
+    "n": 25
+   },
+   {
+    "w": "atomistic",
+    "n": 13
+   },
+   {
+    "w": "simultaneity",
+    "n": 14
+   },
+   {
+    "w": "supranational",
+    "n": 38
+   },
+   {
+    "w": "gravitation",
+    "n": 53
+   },
+   {
+    "w": "corpuscles",
+    "n": 10
+   },
+   {
+    "w": "inertial",
+    "n": 78
+   },
+   {
+    "w": "covariant",
+    "n": 14
+   },
+   {
+    "w": "relativity",
+    "n": 183
+   },
+   {
+    "w": "electrodynamics",
+    "n": 17
+   },
+   {
+    "w": "axiomatic",
+    "n": 19
+   },
+   {
+    "w": "singularities",
+    "n": 10
+   },
+   {
+    "w": "metrical",
+    "n": 9
+   },
+   {
+    "w": "gravitational",
+    "n": 103
+   },
+   {
+    "w": "inertia",
+    "n": 40
+   },
+   {
+    "w": "ascribe",
+    "n": 15
+   },
+   {
+    "w": "postulates",
+    "n": 9
+   },
+   {
+    "w": "propositions",
+    "n": 30
+   },
+   {
+    "w": "axioms",
+    "n": 17
+   },
+   {
+    "w": "equations",
+    "n": 138
+   },
+   {
+    "w": "priori",
+    "n": 14
+   },
+   {
+    "w": "equivalence",
+    "n": 34
+   },
+   {
+    "w": "postulate",
+    "n": 9
+   },
+   {
+    "w": "totality",
+    "n": 19
+   }
+  ],
+  "words_to_know": [
+   {
+    "w": "inertial",
+    "n": 78
+   },
+   {
+    "w": "gravitation",
+    "n": 53
+   },
+   {
+    "w": "inertia",
+    "n": 40
+   },
+   {
+    "w": "supranational",
+    "n": 38
+   },
+   {
+    "w": "equivalence",
+    "n": 34
+   },
+   {
+    "w": "propositions",
+    "n": 30
+   },
+   {
+    "w": "disarmament",
+    "n": 27
+   },
+   {
+    "w": "generalization",
+    "n": 24
+   },
+   {
+    "w": "symmetrical",
+    "n": 20
+   },
+   {
+    "w": "totality",
+    "n": 19
+   },
+   {
+    "w": "tensor",
+    "n": 19
+   },
+   {
+    "w": "axiomatic",
+    "n": 19
+   },
+   {
+    "w": "electrodynamics",
+    "n": 17
+   },
+   {
+    "w": "axioms",
+    "n": 17
+   },
+   {
+    "w": "velocities",
+    "n": 16
+   },
+   {
+    "w": "hypotheses",
+    "n": 15
+   },
+   {
+    "w": "deduced",
+    "n": 15
+   },
+   {
+    "w": "conceivable",
+    "n": 15
+   },
+   {
+    "w": "ascribe",
+    "n": 15
+   },
+   {
+    "w": "priori",
+    "n": 14
+   },
+   {
+    "w": "covariant",
+    "n": 14
+   },
+   {
+    "w": "hitherto",
+    "n": 13
+   },
+   {
+    "w": "geometrical",
+    "n": 13
+   },
+   {
+    "w": "relativistic",
+    "n": 12
+   },
+   {
+    "w": "unsatisfactory",
+    "n": 11
+   },
+   {
+    "w": "inert",
+    "n": 11
+   },
+   {
+    "w": "furnish",
+    "n": 11
+   },
+   {
+    "w": "empirically",
+    "n": 11
+   },
+   {
+    "w": "uniformly",
+    "n": 10
+   },
+   {
+    "w": "singularities",
+    "n": 10
+   }
+  ]
+ },
+ "arc": {
+  "points": [
+   0.891,
+   0.854,
+   0.788,
+   0.731,
+   0.702,
+   0.662,
+   0.623,
+   0.6,
+   0.567,
+   0.515,
+   0.548,
+   0.638,
+   0.762,
+   0.871,
+   0.921,
+   0.919,
+   0.891,
+   0.823,
+   0.714,
+   0.548,
+   0.306,
+   -0.016,
+   -0.354,
+   -0.633,
+   -0.909,
+   -1.14,
+   -1.336,
+   -1.499,
+   -1.656,
+   -1.767,
+   -1.835,
+   -1.931,
+   -1.984,
+   -1.949,
+   -1.96,
+   -1.993,
+   -2.008,
+   -1.973,
+   -1.877,
+   -1.722,
+   -1.483,
+   -1.359,
+   -1.24,
+   -1.099,
+   -0.902,
+   -0.747,
+   -0.687,
+   -0.707,
+   -0.778,
+   -0.834,
+   -0.749,
+   -0.739,
+   -0.694,
+   -0.666,
+   -0.561,
+   -0.375,
+   -0.156,
+   0.071,
+   0.213,
+   0.318,
+   0.49,
+   0.66,
+   0.835,
+   0.965,
+   1.088,
+   1.203,
+   1.287,
+   1.41,
+   1.495,
+   1.489,
+   1.42,
+   1.302,
+   1.132,
+   0.933,
+   0.718,
+   0.523,
+   0.305,
+   0.082,
+   -0.038,
+   -0.118,
+   -0.126,
+   -0.024,
+   0.094,
+   0.235,
+   0.388,
+   0.56,
+   0.74,
+   0.829,
+   0.893,
+   0.901,
+   0.841,
+   0.78,
+   0.701,
+   0.619,
+   0.512,
+   0.405,
+   0.364,
+   0.331,
+   0.313,
+   0.301
+  ],
+  "chapter_marks": [],
+  "method": "VADER word sentiment on each page's word counts (no text), 100 equal slices, smoothed, z-scored"
+ },
+ "cast": {
+  "nodes": [
+   {
+    "id": "Newton",
+    "mentions": 112,
+    "first_chapter": 1,
+    "by_chapter": [
+     1,
+     2,
+     0,
+     0,
+     0,
+     8,
+     57,
+     22,
+     13,
+     9
+    ]
+   },
+   {
+    "id": "Lorentz",
+    "mentions": 71,
+    "first_chapter": 1,
+    "by_chapter": [
+     3,
+     24,
+     1,
+     0,
+     0,
+     3,
+     4,
+     10,
+     6,
+     20
+    ]
+   },
+   {
+    "id": "Verlag",
+    "mentions": 66,
+    "first_chapter": 1,
+    "by_chapter": [
+     13,
+     11,
+     23,
+     0,
+     10,
+     5,
+     2,
+     2,
+     0,
+     0
+    ]
+   },
+   {
+    "id": "Weltbild",
+    "mentions": 66,
+    "first_chapter": 1,
+    "by_chapter": [
+     13,
+     11,
+     23,
+     0,
+     10,
+     5,
+     2,
+     2,
+     0,
+     0
+    ]
+   },
+   {
+    "id": "Mein",
+    "mentions": 66,
+    "first_chapter": 1,
+    "by_chapter": [
+     13,
+     11,
+     23,
+     0,
+     10,
+     5,
+     2,
+     2,
+     0,
+     0
+    ]
+   },
+   {
+    "id": "Maxwell",
+    "mentions": 64,
+    "first_chapter": 1,
+    "by_chapter": [
+     1,
+     5,
+     0,
+     0,
+     0,
+     3,
+     17,
+     13,
+     14,
+     11
+    ]
+   },
+   {
+    "id": "Einstein",
+    "mentions": 63,
+    "first_chapter": 1,
+    "by_chapter": [
+     9,
+     2,
+     3,
+     17,
+     2,
+     29,
+     1,
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "id": "Amsterdam",
+    "mentions": 62,
+    "first_chapter": 1,
+    "by_chapter": [
+     12,
+     8,
+     23,
+     0,
+     10,
+     5,
+     2,
+     2,
+     0,
+     0
+    ]
+   },
+   {
+    "id": "Querido",
+    "mentions": 62,
+    "first_chapter": 1,
+    "by_chapter": [
+     12,
+     8,
+     23,
+     0,
+     10,
+     5,
+     2,
+     2,
+     0,
+     0
+    ]
+   },
+   {
+    "id": "Europe",
+    "mentions": 40,
+    "first_chapter": 1,
+    "by_chapter": [
+     15,
+     0,
+     18,
+     0,
+     3,
+     4,
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "id": "Palestine",
+    "mentions": 36,
+    "first_chapter": 1,
+    "by_chapter": [
+     2,
+     0,
+     3,
+     0,
+     27,
+     4,
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "id": "Germany",
+    "mentions": 31,
+    "first_chapter": 1,
+    "by_chapter": [
+     3,
+     1,
+     7,
+     2,
+     4,
+     13,
+     1,
+     0,
+     0,
+     0
+    ]
+   }
+  ],
+  "edges": [
+   {
+    "a": "Verlag",
+    "b": "Weltbild",
+    "w": 55
+   },
+   {
+    "a": "Mein",
+    "b": "Verlag",
+    "w": 55
+   },
+   {
+    "a": "Mein",
+    "b": "Weltbild",
+    "w": 55
+   },
+   {
+    "a": "Amsterdam",
+    "b": "Verlag",
+    "w": 52
+   },
+   {
+    "a": "Querido",
+    "b": "Verlag",
+    "w": 52
+   },
+   {
+    "a": "Amsterdam",
+    "b": "Weltbild",
+    "w": 52
+   },
+   {
+    "a": "Querido",
+    "b": "Weltbild",
+    "w": 52
+   },
+   {
+    "a": "Amsterdam",
+    "b": "Querido",
+    "w": 52
+   },
+   {
+    "a": "Amsterdam",
+    "b": "Mein",
+    "w": 52
+   },
+   {
+    "a": "Mein",
+    "b": "Querido",
+    "w": 52
+   },
+   {
+    "a": "Maxwell",
+    "b": "Newton",
+    "w": 22
+   },
+   {
+    "a": "Lorentz",
+    "b": "Maxwell",
+    "w": 18
+   },
+   {
+    "a": "Lorentz",
+    "b": "Newton",
+    "w": 14
+   },
+   {
+    "a": "Einstein",
+    "b": "Verlag",
+    "w": 11
+   },
+   {
+    "a": "Einstein",
+    "b": "Weltbild",
+    "w": 11
+   },
+   {
+    "a": "Einstein",
+    "b": "Mein",
+    "w": 11
+   },
+   {
+    "a": "Amsterdam",
+    "b": "Einstein",
+    "w": 10
+   },
+   {
+    "a": "Einstein",
+    "b": "Querido",
+    "w": 10
+   },
+   {
+    "a": "Germany",
+    "b": "Verlag",
+    "w": 10
+   },
+   {
+    "a": "Germany",
+    "b": "Weltbild",
+    "w": 10
+   },
+   {
+    "a": "Amsterdam",
+    "b": "Germany",
+    "w": 10
+   },
+   {
+    "a": "Germany",
+    "b": "Querido",
+    "w": 10
+   },
+   {
+    "a": "Germany",
+    "b": "Mein",
+    "w": 10
+   },
+   {
+    "a": "Europe",
+    "b": "Verlag",
+    "w": 8
+   },
+   {
+    "a": "Europe",
+    "b": "Weltbild",
+    "w": 8
+   },
+   {
+    "a": "Amsterdam",
+    "b": "Europe",
+    "w": 8
+   },
+   {
+    "a": "Europe",
+    "b": "Querido",
+    "w": 8
+   },
+   {
+    "a": "Europe",
+    "b": "Mein",
+    "w": 8
+   },
+   {
+    "a": "Europe",
+    "b": "Germany",
+    "w": 5
+   },
+   {
+    "a": "Europe",
+    "b": "Palestine",
+    "w": 4
+   },
+   {
+    "a": "Germany",
+    "b": "Palestine",
+    "w": 4
+   },
+   {
+    "a": "Palestine",
+    "b": "Verlag",
+    "w": 4
+   },
+   {
+    "a": "Palestine",
+    "b": "Weltbild",
+    "w": 4
+   },
+   {
+    "a": "Amsterdam",
+    "b": "Palestine",
+    "w": 4
+   },
+   {
+    "a": "Palestine",
+    "b": "Querido",
+    "w": 4
+   },
+   {
+    "a": "Mein",
+    "b": "Palestine",
+    "w": 4
+   },
+   {
+    "a": "Einstein",
+    "b": "Germany",
+    "w": 4
+   },
+   {
+    "a": "Lorentz",
+    "b": "Verlag",
+    "w": 3
+   },
+   {
+    "a": "Lorentz",
+    "b": "Weltbild",
+    "w": 3
+   },
+   {
+    "a": "Amsterdam",
+    "b": "Lorentz",
+    "w": 3
+   },
+   {
+    "a": "Lorentz",
+    "b": "Querido",
+    "w": 3
+   },
+   {
+    "a": "Lorentz",
+    "b": "Mein",
+    "w": 3
+   }
+  ],
+  "slices": 10,
+  "method": "The most-named proper nouns in HathiTrust's per-page word counts (can include places). Two are linked when named on the same page 3+ times. Columns are tenths of the book."
+ }
+}

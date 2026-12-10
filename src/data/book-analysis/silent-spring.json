@@ -1,0 +1,726 @@
+{
+ "slug": "silent-spring",
+ "source": {
+  "name": "HathiTrust",
+  "id": "mdp.39015031697553",
+  "title": "Silent spring /",
+  "url": "https://babel.hathitrust.org/cgi/pt?id=mdp.39015031697553",
+  "edition": "1962"
+ },
+ "method": "word-counts",
+ "auto": true,
+ "role": "page",
+ "label": null,
+ "words": 98382,
+ "sentences": 5368,
+ "pages": 381,
+ "hours_silent": 6.6,
+ "hours_aloud": 10.9,
+ "difficulty": {
+  "fk_grade": 10.7,
+  "words_per_sentence": 18.3,
+  "median_sentence": null,
+  "long_sentence_share": null,
+  "syllables_per_word": 1.62
+ },
+ "dialogue_share": null,
+ "generated": "2026-12-10",
+ "vocabulary": {
+  "unique_words": 9455,
+  "ttr_1000": 0.454,
+  "rare_share": 0.0475,
+  "distinctive": [
+   {
+    "w": "dieldrin",
+    "n": 80
+   },
+   {
+    "w": "chlordane",
+    "n": 33
+   },
+   {
+    "w": "endrin",
+    "n": 16
+   },
+   {
+    "w": "methoxychlor",
+    "n": 13
+   },
+   {
+    "w": "parathion",
+    "n": 31
+   },
+   {
+    "w": "budworm",
+    "n": 21
+   },
+   {
+    "w": "lindane",
+    "n": 17
+   },
+   {
+    "w": "arsenical",
+    "n": 14
+   },
+   {
+    "w": "insecticides",
+    "n": 230
+   },
+   {
+    "w": "malathion",
+    "n": 16
+   },
+   {
+    "w": "nitrification",
+    "n": 10
+   },
+   {
+    "w": "cholinesterase",
+    "n": 10
+   },
+   {
+    "w": "insecticidal",
+    "n": 15
+   },
+   {
+    "w": "entomologists",
+    "n": 28
+   },
+   {
+    "w": "chlorinated",
+    "n": 51
+   },
+   {
+    "w": "codling",
+    "n": 8
+   },
+   {
+    "w": "crabgrass",
+    "n": 11
+   },
+   {
+    "w": "grebes",
+    "n": 13
+   },
+   {
+    "w": "insecticide",
+    "n": 100
+   },
+   {
+    "w": "spraying",
+    "n": 234
+   },
+   {
+    "w": "epoxide",
+    "n": 9
+   },
+   {
+    "w": "aldrin",
+    "n": 34
+   },
+   {
+    "w": "herbicides",
+    "n": 42
+   },
+   {
+    "w": "roadsides",
+    "n": 15
+   }
+  ],
+  "words_to_know": [
+   {
+    "w": "insecticides",
+    "n": 230
+   },
+   {
+    "w": "insecticide",
+    "n": 100
+   },
+   {
+    "w": "residues",
+    "n": 81
+   },
+   {
+    "w": "poisons",
+    "n": 64
+   },
+   {
+    "w": "arsenic",
+    "n": 56
+   },
+   {
+    "w": "chlorinated",
+    "n": 51
+   },
+   {
+    "w": "hydrocarbons",
+    "n": 44
+   },
+   {
+    "w": "herbicides",
+    "n": 42
+   },
+   {
+    "w": "robins",
+    "n": 40
+   },
+   {
+    "w": "sprays",
+    "n": 34
+   },
+   {
+    "w": "aldrin",
+    "n": 34
+   },
+   {
+    "w": "entomologists",
+    "n": 28
+   },
+   {
+    "w": "pesticide",
+    "n": 25
+   },
+   {
+    "w": "orchards",
+    "n": 24
+   },
+   {
+    "w": "eradication",
+    "n": 24
+   },
+   {
+    "w": "carcinogens",
+    "n": 24
+   },
+   {
+    "w": "quail",
+    "n": 23
+   },
+   {
+    "w": "earthworms",
+    "n": 23
+   },
+   {
+    "w": "phosphates",
+    "n": 22
+   },
+   {
+    "w": "benzene",
+    "n": 22
+   },
+   {
+    "w": "biologists",
+    "n": 21
+   },
+   {
+    "w": "mites",
+    "n": 20
+   },
+   {
+    "w": "malignancy",
+    "n": 20
+   },
+   {
+    "w": "borer",
+    "n": 20
+   },
+   {
+    "w": "pheasants",
+    "n": 19
+   },
+   {
+    "w": "hydrocarbon",
+    "n": 19
+   },
+   {
+    "w": "exposures",
+    "n": 19
+   },
+   {
+    "w": "carcinogen",
+    "n": 19
+   },
+   {
+    "w": "marshes",
+    "n": 16
+   },
+   {
+    "w": "sterilization",
+    "n": 15
+   }
+  ]
+ },
+ "arc": {
+  "points": [
+   0.28,
+   0.132,
+   0.0,
+   -0.118,
+   -0.256,
+   -0.449,
+   -0.644,
+   -0.831,
+   -0.938,
+   -0.994,
+   -0.987,
+   -0.879,
+   -0.701,
+   -0.442,
+   -0.212,
+   0.035,
+   0.333,
+   0.589,
+   0.827,
+   1.012,
+   1.082,
+   1.091,
+   1.076,
+   1.039,
+   0.934,
+   0.738,
+   0.52,
+   0.326,
+   0.171,
+   0.034,
+   -0.105,
+   -0.274,
+   -0.392,
+   -0.419,
+   -0.443,
+   -0.459,
+   -0.531,
+   -0.582,
+   -0.598,
+   -0.628,
+   -0.624,
+   -0.644,
+   -0.745,
+   -0.763,
+   -0.739,
+   -0.66,
+   -0.579,
+   -0.508,
+   -0.414,
+   -0.361,
+   -0.299,
+   -0.111,
+   0.047,
+   0.182,
+   0.313,
+   0.41,
+   0.477,
+   0.533,
+   0.668,
+   0.799,
+   0.786,
+   0.722,
+   0.617,
+   0.461,
+   0.312,
+   0.194,
+   0.113,
+   -0.056,
+   -0.234,
+   -0.318,
+   -0.306,
+   -0.212,
+   -0.064,
+   0.102,
+   0.287,
+   0.48,
+   0.782,
+   1.139,
+   1.459,
+   1.746,
+   1.979,
+   2.13,
+   2.207,
+   2.19,
+   2.075,
+   1.805,
+   1.419,
+   1.02,
+   0.522,
+   -0.032,
+   -0.538,
+   -1.0,
+   -1.402,
+   -1.748,
+   -2.011,
+   -2.191,
+   -2.341,
+   -2.437,
+   -2.473,
+   -2.504
+  ],
+  "chapter_marks": [],
+  "method": "VADER word sentiment on each page's word counts (no text), 100 equal slices, smoothed, z-scored"
+ },
+ "cast": {
+  "nodes": [
+   {
+    "id": "Jour",
+    "mentions": 89,
+    "first_chapter": 9,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     17,
+     72
+    ]
+   },
+   {
+    "id": "United",
+    "mentions": 87,
+    "first_chapter": 1,
+    "by_chapter": [
+     8,
+     6,
+     13,
+     8,
+     10,
+     6,
+     3,
+     7,
+     18,
+     8
+    ]
+   },
+   {
+    "id": "York",
+    "mentions": 54,
+    "first_chapter": 1,
+    "by_chapter": [
+     1,
+     0,
+     1,
+     9,
+     9,
+     2,
+     1,
+     0,
+     5,
+     26
+    ]
+   },
+   {
+    "id": "California",
+    "mentions": 44,
+    "first_chapter": 1,
+    "by_chapter": [
+     4,
+     6,
+     2,
+     5,
+     1,
+     1,
+     1,
+     7,
+     10,
+     7
+    ]
+   },
+   {
+    "id": "Florida",
+    "mentions": 40,
+    "first_chapter": 1,
+    "by_chapter": [
+     2,
+     1,
+     0,
+     6,
+     6,
+     4,
+     2,
+     1,
+     11,
+     7
+    ]
+   },
+   {
+    "id": "Alabama",
+    "mentions": 34,
+    "first_chapter": 2,
+    "by_chapter": [
+     0,
+     1,
+     0,
+     2,
+     16,
+     7,
+     0,
+     0,
+     3,
+     5
+    ]
+   },
+   {
+    "id": "Agric",
+    "mentions": 34,
+    "first_chapter": 9,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     3,
+     31
+    ]
+   },
+   {
+    "id": "Illinois",
+    "mentions": 33,
+    "first_chapter": 1,
+    "by_chapter": [
+     1,
+     0,
+     13,
+     7,
+     0,
+     0,
+     0,
+     2,
+     0,
+     10
+    ]
+   },
+   {
+    "id": "Hueper",
+    "mentions": 32,
+    "first_chapter": 1,
+    "by_chapter": [
+     2,
+     1,
+     0,
+     0,
+     0,
+     0,
+     4,
+     9,
+     2,
+     14
+    ]
+   },
+   {
+    "id": "England",
+    "mentions": 25,
+    "first_chapter": 1,
+    "by_chapter": [
+     1,
+     2,
+     3,
+     5,
+     6,
+     0,
+     0,
+     2,
+     0,
+     6
+    ]
+   },
+   {
+    "id": "Society",
+    "mentions": 25,
+    "first_chapter": 1,
+    "by_chapter": [
+     1,
+     0,
+     4,
+     5,
+     5,
+     0,
+     1,
+     0,
+     0,
+     9
+    ]
+   },
+   {
+    "id": "Michigan",
+    "mentions": 24,
+    "first_chapter": 1,
+    "by_chapter": [
+     1,
+     0,
+     7,
+     5,
+     2,
+     1,
+     1,
+     0,
+     0,
+     7
+    ]
+   }
+  ],
+  "edges": [
+   {
+    "a": "Agric",
+    "b": "Jour",
+    "w": 17
+   },
+   {
+    "a": "Jour",
+    "b": "York",
+    "w": 15
+   },
+   {
+    "a": "California",
+    "b": "United",
+    "w": 10
+   },
+   {
+    "a": "Illinois",
+    "b": "United",
+    "w": 9
+   },
+   {
+    "a": "Alabama",
+    "b": "Florida",
+    "w": 8
+   },
+   {
+    "a": "Alabama",
+    "b": "United",
+    "w": 7
+   },
+   {
+    "a": "Florida",
+    "b": "United",
+    "w": 6
+   },
+   {
+    "a": "Hueper",
+    "b": "Jour",
+    "w": 6
+   },
+   {
+    "a": "Hueper",
+    "b": "York",
+    "w": 6
+   },
+   {
+    "a": "Hueper",
+    "b": "United",
+    "w": 5
+   },
+   {
+    "a": "California",
+    "b": "England",
+    "w": 5
+   },
+   {
+    "a": "England",
+    "b": "Society",
+    "w": 5
+   },
+   {
+    "a": "Alabama",
+    "b": "Society",
+    "w": 5
+   },
+   {
+    "a": "Florida",
+    "b": "Society",
+    "w": 5
+   },
+   {
+    "a": "Michigan",
+    "b": "Society",
+    "w": 4
+   },
+   {
+    "a": "Michigan",
+    "b": "United",
+    "w": 4
+   },
+   {
+    "a": "Society",
+    "b": "United",
+    "w": 4
+   },
+   {
+    "a": "United",
+    "b": "York",
+    "w": 4
+   },
+   {
+    "a": "England",
+    "b": "United",
+    "w": 4
+   },
+   {
+    "a": "Agric",
+    "b": "York",
+    "w": 4
+   },
+   {
+    "a": "Jour",
+    "b": "United",
+    "w": 4
+   },
+   {
+    "a": "Illinois",
+    "b": "Michigan",
+    "w": 3
+   },
+   {
+    "a": "England",
+    "b": "Michigan",
+    "w": 3
+   },
+   {
+    "a": "California",
+    "b": "Michigan",
+    "w": 3
+   },
+   {
+    "a": "England",
+    "b": "Florida",
+    "w": 3
+   },
+   {
+    "a": "England",
+    "b": "York",
+    "w": 3
+   },
+   {
+    "a": "California",
+    "b": "Florida",
+    "w": 3
+   },
+   {
+    "a": "Hueper",
+    "b": "Society",
+    "w": 3
+   },
+   {
+    "a": "California",
+    "b": "Jour",
+    "w": 3
+   },
+   {
+    "a": "California",
+    "b": "York",
+    "w": 3
+   },
+   {
+    "a": "California",
+    "b": "Illinois",
+    "w": 3
+   }
+  ],
+  "slices": 10,
+  "method": "The most-named proper nouns in HathiTrust's per-page word counts (can include places). Two are linked when named on the same page 3+ times. Columns are tenths of the book."
+ }
+}

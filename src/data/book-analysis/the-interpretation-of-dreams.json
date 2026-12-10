@@ -1,0 +1,1093 @@
+{
+ "slug": "the-interpretation-of-dreams",
+ "source": {
+  "name": "Project Gutenberg",
+  "id": 40739,
+  "title": "Die Traumdeutung",
+  "url": "https://www.gutenberg.org/ebooks/40739"
+ },
+ "method": "full-text",
+ "auto": true,
+ "role": "page",
+ "label": null,
+ "words": 228292,
+ "sentences": 8863,
+ "hours_silent": 15.2,
+ "hours_aloud": 25.4,
+ "difficulty": {
+  "fk_grade": 13.3,
+  "words_per_sentence": 25.8,
+  "median_sentence": 22,
+  "long_sentence_share": 0.198,
+  "syllables_per_word": 1.6
+ },
+ "sentence_hist": [
+  0.1571,
+  0.1106,
+  0.102,
+  0.1066,
+  0.1013,
+  0.0965,
+  0.1386,
+  0.0812,
+  0.1062
+ ],
+ "dialogue_share": 0.0,
+ "generated": "2026-12-10",
+ "vocabulary": {
+  "unique_words": 22338,
+  "ttr_1000": 0.508,
+  "rare_share": 0.3169,
+  "distinctive": [
+   {
+    "w": "solche",
+    "n": 157
+   },
+   {
+    "w": "scheint",
+    "n": 117
+   },
+   {
+    "w": "bereits",
+    "n": 120
+   },
+   {
+    "w": "etwa",
+    "n": 121
+   },
+   {
+    "w": "sondern",
+    "n": 221
+   },
+   {
+    "w": "hatte",
+    "n": 356
+   },
+   {
+    "w": "darauf",
+    "n": 88
+   },
+   {
+    "w": "darum",
+    "n": 116
+   },
+   {
+    "w": "denen",
+    "n": 184
+   },
+   {
+    "w": "gerade",
+    "n": 117
+   },
+   {
+    "w": "findet",
+    "n": 90
+   },
+   {
+    "w": "welche",
+    "n": 386
+   },
+   {
+    "w": "konnte",
+    "n": 88
+   },
+   {
+    "w": "zeigt",
+    "n": 84
+   },
+   {
+    "w": "anderer",
+    "n": 109
+   },
+   {
+    "w": "sonst",
+    "n": 85
+   },
+   {
+    "w": "beiden",
+    "n": 168
+   },
+   {
+    "w": "dieser",
+    "n": 532
+   },
+   {
+    "w": "diesem",
+    "n": 200
+   },
+   {
+    "w": "diese",
+    "n": 580
+   },
+   {
+    "w": "dabei",
+    "n": 126
+   },
+   {
+    "w": "anderen",
+    "n": 371
+   },
+   {
+    "w": "vielleicht",
+    "n": 98
+   },
+   {
+    "w": "vergessen",
+    "n": 68
+   }
+  ],
+  "words_to_know": [
+   {
+    "w": "nicht",
+    "n": 1698
+   },
+   {
+    "w": "durch",
+    "n": 930
+   },
+   {
+    "w": "einen",
+    "n": 784
+   },
+   {
+    "w": "einer",
+    "n": 754
+   },
+   {
+    "w": "diese",
+    "n": 580
+   },
+   {
+    "w": "haben",
+    "n": 571
+   },
+   {
+    "w": "einem",
+    "n": 559
+   },
+   {
+    "w": "werden",
+    "n": 514
+   },
+   {
+    "w": "eines",
+    "n": 394
+   },
+   {
+    "w": "andere",
+    "n": 277
+   },
+   {
+    "w": "gegen",
+    "n": 263
+   },
+   {
+    "w": "seine",
+    "n": 260
+   },
+   {
+    "w": "meine",
+    "n": 245
+   },
+   {
+    "w": "seiner",
+    "n": 243
+   },
+   {
+    "w": "wieder",
+    "n": 211
+   },
+   {
+    "w": "unter",
+    "n": 194
+   },
+   {
+    "w": "zwischen",
+    "n": 171
+   },
+   {
+    "w": "seinen",
+    "n": 160
+   },
+   {
+    "w": "schon",
+    "n": 158
+   },
+   {
+    "w": "worden",
+    "n": 157
+   },
+   {
+    "w": "immer",
+    "n": 141
+   },
+   {
+    "w": "lassen",
+    "n": 140
+   },
+   {
+    "w": "machen",
+    "n": 130
+   },
+   {
+    "w": "macht",
+    "n": 115
+   },
+   {
+    "w": "keine",
+    "n": 113
+   },
+   {
+    "w": "recht",
+    "n": 103
+   },
+   {
+    "w": "alles",
+    "n": 92
+   },
+   {
+    "w": "erste",
+    "n": 79
+   },
+   {
+    "w": "unser",
+    "n": 75
+   },
+   {
+    "w": "kleine",
+    "n": 58
+   }
+  ]
+ },
+ "chapters": [
+  {
+   "n": 1,
+   "label": "I.",
+   "title": null,
+   "words": 31845,
+   "aloud_min": 212,
+   "silent_min": 127
+  },
+  {
+   "n": 2,
+   "label": "II.",
+   "title": null,
+   "words": 9343,
+   "aloud_min": 62,
+   "silent_min": 37
+  },
+  {
+   "n": 3,
+   "label": "III.",
+   "title": null,
+   "words": 4435,
+   "aloud_min": 30,
+   "silent_min": 18
+  },
+  {
+   "n": 4,
+   "label": "IV.",
+   "title": null,
+   "words": 9911,
+   "aloud_min": 66,
+   "silent_min": 40
+  },
+  {
+   "n": 5,
+   "label": "V.",
+   "title": null,
+   "words": 38574,
+   "aloud_min": 257,
+   "silent_min": 154
+  },
+  {
+   "n": 6,
+   "label": "VI.",
+   "title": null,
+   "words": 86664,
+   "aloud_min": 578,
+   "silent_min": 347
+  },
+  {
+   "n": 7,
+   "label": "VII.",
+   "title": null,
+   "words": 47520,
+   "aloud_min": 317,
+   "silent_min": 190
+  }
+ ],
+ "first_line": "Auf den folgenden Blättern werde ich den Nachweis erbringen, daß es eine psychologische Technik gibt, welche gestattet, Träume zu deuten, und daß bei Anwendung dieses Verfahrens jeder Traum sich als ein sinnvolles psychisches Gebilde herausstellt, welches an angebbarer Stelle in das seelische Treiben des Wachens einzureihen ist.",
+ "arc": {
+  "points": [
+   -0.385,
+   -0.395,
+   -0.44,
+   -0.502,
+   -0.547,
+   -0.653,
+   -0.717,
+   -0.795,
+   -0.836,
+   -0.872,
+   -0.854,
+   -0.792,
+   -0.663,
+   -0.519,
+   -0.312,
+   -0.11,
+   0.097,
+   0.28,
+   0.424,
+   0.49,
+   0.561,
+   0.565,
+   0.543,
+   0.489,
+   0.395,
+   0.269,
+   0.105,
+   -0.044,
+   -0.173,
+   -0.326,
+   -0.453,
+   -0.588,
+   -0.717,
+   -0.814,
+   -0.864,
+   -0.855,
+   -0.807,
+   -0.762,
+   -0.723,
+   -0.703,
+   -0.658,
+   -0.625,
+   -0.578,
+   -0.533,
+   -0.516,
+   -0.518,
+   -0.484,
+   -0.422,
+   -0.337,
+   -0.252,
+   -0.14,
+   -0.052,
+   0.024,
+   0.098,
+   0.139,
+   0.155,
+   0.139,
+   0.138,
+   0.137,
+   0.095,
+   0.042,
+   -0.008,
+   -0.058,
+   -0.095,
+   -0.116,
+   -0.109,
+   -0.137,
+   -0.171,
+   -0.217,
+   -0.207,
+   -0.209,
+   -0.197,
+   -0.158,
+   -0.156,
+   -0.18,
+   -0.191,
+   -0.221,
+   -0.184,
+   -0.238,
+   -0.262,
+   -0.295,
+   -0.36,
+   -0.395,
+   -0.438,
+   -0.507,
+   -0.561,
+   -0.611,
+   -0.51,
+   -0.368,
+   -0.143,
+   0.167,
+   0.553,
+   1.03,
+   1.628,
+   2.325,
+   3.047,
+   3.388,
+   3.745,
+   4.1,
+   4.469
+  ],
+  "chapter_marks": [
+   0.0,
+   13.95,
+   18.04,
+   19.98,
+   24.33,
+   41.22,
+   79.18
+  ],
+  "method": "VADER sentence sentiment, 100 equal slices, smoothed, z-scored"
+ },
+ "cast": {
+  "nodes": [
+   {
+    "id": "Traum",
+    "mentions": 1240,
+    "first_chapter": 1,
+    "by_chapter": [
+     205,
+     46,
+     37,
+     65,
+     170,
+     437,
+     280
+    ]
+   },
+   {
+    "id": "Traume",
+    "mentions": 726,
+    "first_chapter": 1,
+    "by_chapter": [
+     145,
+     27,
+     10,
+     31,
+     107,
+     326,
+     80
+    ]
+   },
+   {
+    "id": "Traumes",
+    "mentions": 593,
+    "first_chapter": 1,
+    "by_chapter": [
+     118,
+     23,
+     10,
+     28,
+     87,
+     217,
+     110
+    ]
+   },
+   {
+    "id": "Traumgedanken",
+    "mentions": 295,
+    "first_chapter": 2,
+    "by_chapter": [
+     0,
+     1,
+     2,
+     5,
+     13,
+     223,
+     51
+    ]
+   },
+   {
+    "id": "Analyse",
+    "mentions": 198,
+    "first_chapter": 1,
+    "by_chapter": [
+     4,
+     6,
+     2,
+     15,
+     44,
+     94,
+     33
+    ]
+   },
+   {
+    "id": "Deutung",
+    "mentions": 188,
+    "first_chapter": 1,
+    "by_chapter": [
+     6,
+     15,
+     0,
+     20,
+     46,
+     69,
+     32
+    ]
+   },
+   {
+    "id": "Trauminhalt",
+    "mentions": 179,
+    "first_chapter": 1,
+    "by_chapter": [
+     9,
+     5,
+     0,
+     4,
+     48,
+     97,
+     16
+    ]
+   },
+   {
+    "id": "Wunsch",
+    "mentions": 166,
+    "first_chapter": 1,
+    "by_chapter": [
+     1,
+     1,
+     8,
+     32,
+     34,
+     27,
+     63
+    ]
+   },
+   {
+    "id": "Gedanken",
+    "mentions": 161,
+    "first_chapter": 1,
+    "by_chapter": [
+     19,
+     8,
+     1,
+     2,
+     13,
+     78,
+     40
+    ]
+   },
+   {
+    "id": "Vater",
+    "mentions": 156,
+    "first_chapter": 1,
+    "by_chapter": [
+     2,
+     0,
+     1,
+     1,
+     40,
+     98,
+     14
+    ]
+   },
+   {
+    "id": "Material",
+    "mentions": 156,
+    "first_chapter": 1,
+    "by_chapter": [
+     20,
+     3,
+     2,
+     4,
+     31,
+     77,
+     19
+    ]
+   },
+   {
+    "id": "Bedeutung",
+    "mentions": 156,
+    "first_chapter": 1,
+    "by_chapter": [
+     7,
+     12,
+     1,
+     1,
+     19,
+     87,
+     29
+    ]
+   },
+   {
+    "id": "Erinnerung",
+    "mentions": 154,
+    "first_chapter": 1,
+    "by_chapter": [
+     31,
+     3,
+     2,
+     5,
+     39,
+     45,
+     29
+    ]
+   },
+   {
+    "id": "Zeit",
+    "mentions": 137,
+    "first_chapter": 1,
+    "by_chapter": [
+     24,
+     7,
+     6,
+     8,
+     32,
+     41,
+     19
+    ]
+   }
+  ],
+  "edges": [
+   {
+    "a": "Traum",
+    "b": "Traume",
+    "w": 244
+   },
+   {
+    "a": "Traum",
+    "b": "Traumes",
+    "w": 216
+   },
+   {
+    "a": "Traume",
+    "b": "Traumes",
+    "w": 178
+   },
+   {
+    "a": "Traum",
+    "b": "Traumgedanken",
+    "w": 100
+   },
+   {
+    "a": "Analyse",
+    "b": "Traum",
+    "w": 95
+   },
+   {
+    "a": "Deutung",
+    "b": "Traum",
+    "w": 92
+   },
+   {
+    "a": "Traum",
+    "b": "Trauminhalt",
+    "w": 83
+   },
+   {
+    "a": "Analyse",
+    "b": "Traumes",
+    "w": 81
+   },
+   {
+    "a": "Traumes",
+    "b": "Traumgedanken",
+    "w": 78
+   },
+   {
+    "a": "Erinnerung",
+    "b": "Traum",
+    "w": 75
+   },
+   {
+    "a": "Traume",
+    "b": "Traumgedanken",
+    "w": 74
+   },
+   {
+    "a": "Material",
+    "b": "Traum",
+    "w": 70
+   },
+   {
+    "a": "Analyse",
+    "b": "Traume",
+    "w": 70
+   },
+   {
+    "a": "Deutung",
+    "b": "Traumes",
+    "w": 68
+   },
+   {
+    "a": "Traume",
+    "b": "Trauminhalt",
+    "w": 67
+   },
+   {
+    "a": "Bedeutung",
+    "b": "Traum",
+    "w": 67
+   },
+   {
+    "a": "Traum",
+    "b": "Wunsch",
+    "w": 67
+   },
+   {
+    "a": "Erinnerung",
+    "b": "Traume",
+    "w": 66
+   },
+   {
+    "a": "Gedanken",
+    "b": "Traum",
+    "w": 64
+   },
+   {
+    "a": "Material",
+    "b": "Traume",
+    "w": 63
+   },
+   {
+    "a": "Traumes",
+    "b": "Trauminhalt",
+    "w": 63
+   },
+   {
+    "a": "Deutung",
+    "b": "Traume",
+    "w": 61
+   },
+   {
+    "a": "Traum",
+    "b": "Zeit",
+    "w": 57
+   },
+   {
+    "a": "Erinnerung",
+    "b": "Traumes",
+    "w": 55
+   },
+   {
+    "a": "Bedeutung",
+    "b": "Traumes",
+    "w": 54
+   },
+   {
+    "a": "Material",
+    "b": "Traumes",
+    "w": 53
+   },
+   {
+    "a": "Traumgedanken",
+    "b": "Trauminhalt",
+    "w": 52
+   },
+   {
+    "a": "Traume",
+    "b": "Zeit",
+    "w": 51
+   },
+   {
+    "a": "Gedanken",
+    "b": "Traume",
+    "w": 46
+   },
+   {
+    "a": "Bedeutung",
+    "b": "Traume",
+    "w": 42
+   },
+   {
+    "a": "Traume",
+    "b": "Wunsch",
+    "w": 42
+   },
+   {
+    "a": "Material",
+    "b": "Traumgedanken",
+    "w": 42
+   },
+   {
+    "a": "Gedanken",
+    "b": "Traumes",
+    "w": 39
+   },
+   {
+    "a": "Traumes",
+    "b": "Wunsch",
+    "w": 36
+   },
+   {
+    "a": "Analyse",
+    "b": "Traumgedanken",
+    "w": 36
+   },
+   {
+    "a": "Traumes",
+    "b": "Zeit",
+    "w": 35
+   },
+   {
+    "a": "Material",
+    "b": "Trauminhalt",
+    "w": 33
+   },
+   {
+    "a": "Analyse",
+    "b": "Erinnerung",
+    "w": 33
+   },
+   {
+    "a": "Traum",
+    "b": "Vater",
+    "w": 30
+   },
+   {
+    "a": "Traume",
+    "b": "Vater",
+    "w": 30
+   },
+   {
+    "a": "Gedanken",
+    "b": "Traumgedanken",
+    "w": 30
+   },
+   {
+    "a": "Traumes",
+    "b": "Vater",
+    "w": 30
+   },
+   {
+    "a": "Deutung",
+    "b": "Material",
+    "w": 27
+   },
+   {
+    "a": "Deutung",
+    "b": "Trauminhalt",
+    "w": 25
+   },
+   {
+    "a": "Analyse",
+    "b": "Gedanken",
+    "w": 25
+   },
+   {
+    "a": "Analyse",
+    "b": "Trauminhalt",
+    "w": 25
+   },
+   {
+    "a": "Erinnerung",
+    "b": "Trauminhalt",
+    "w": 24
+   },
+   {
+    "a": "Deutung",
+    "b": "Traumgedanken",
+    "w": 24
+   },
+   {
+    "a": "Analyse",
+    "b": "Deutung",
+    "w": 22
+   },
+   {
+    "a": "Analyse",
+    "b": "Material",
+    "w": 22
+   },
+   {
+    "a": "Erinnerung",
+    "b": "Gedanken",
+    "w": 21
+   },
+   {
+    "a": "Erinnerung",
+    "b": "Traumgedanken",
+    "w": 21
+   },
+   {
+    "a": "Analyse",
+    "b": "Wunsch",
+    "w": 21
+   },
+   {
+    "a": "Erinnerung",
+    "b": "Zeit",
+    "w": 19
+   },
+   {
+    "a": "Analyse",
+    "b": "Bedeutung",
+    "w": 18
+   },
+   {
+    "a": "Erinnerung",
+    "b": "Material",
+    "w": 17
+   },
+   {
+    "a": "Bedeutung",
+    "b": "Deutung",
+    "w": 17
+   },
+   {
+    "a": "Analyse",
+    "b": "Vater",
+    "w": 17
+   },
+   {
+    "a": "Erinnerung",
+    "b": "Vater",
+    "w": 16
+   },
+   {
+    "a": "Bedeutung",
+    "b": "Gedanken",
+    "w": 16
+   },
+   {
+    "a": "Deutung",
+    "b": "Gedanken",
+    "w": 16
+   },
+   {
+    "a": "Gedanken",
+    "b": "Trauminhalt",
+    "w": 16
+   },
+   {
+    "a": "Bedeutung",
+    "b": "Traumgedanken",
+    "w": 15
+   },
+   {
+    "a": "Bedeutung",
+    "b": "Trauminhalt",
+    "w": 14
+   },
+   {
+    "a": "Wunsch",
+    "b": "Zeit",
+    "w": 14
+   },
+   {
+    "a": "Material",
+    "b": "Zeit",
+    "w": 13
+   },
+   {
+    "a": "Deutung",
+    "b": "Erinnerung",
+    "w": 13
+   },
+   {
+    "a": "Material",
+    "b": "Vater",
+    "w": 13
+   },
+   {
+    "a": "Deutung",
+    "b": "Zeit",
+    "w": 12
+   },
+   {
+    "a": "Bedeutung",
+    "b": "Material",
+    "w": 12
+   },
+   {
+    "a": "Gedanken",
+    "b": "Zeit",
+    "w": 12
+   },
+   {
+    "a": "Traumgedanken",
+    "b": "Wunsch",
+    "w": 12
+   },
+   {
+    "a": "Deutung",
+    "b": "Wunsch",
+    "w": 12
+   },
+   {
+    "a": "Traumgedanken",
+    "b": "Vater",
+    "w": 12
+   },
+   {
+    "a": "Traumgedanken",
+    "b": "Zeit",
+    "w": 12
+   },
+   {
+    "a": "Bedeutung",
+    "b": "Erinnerung",
+    "w": 11
+   },
+   {
+    "a": "Analyse",
+    "b": "Zeit",
+    "w": 11
+   },
+   {
+    "a": "Material",
+    "b": "Wunsch",
+    "w": 11
+   },
+   {
+    "a": "Bedeutung",
+    "b": "Wunsch",
+    "w": 11
+   },
+   {
+    "a": "Vater",
+    "b": "Zeit",
+    "w": 11
+   },
+   {
+    "a": "Trauminhalt",
+    "b": "Zeit",
+    "w": 10
+   },
+   {
+    "a": "Gedanken",
+    "b": "Wunsch",
+    "w": 10
+   },
+   {
+    "a": "Bedeutung",
+    "b": "Zeit",
+    "w": 10
+   },
+   {
+    "a": "Bedeutung",
+    "b": "Vater",
+    "w": 10
+   },
+   {
+    "a": "Trauminhalt",
+    "b": "Wunsch",
+    "w": 9
+   },
+   {
+    "a": "Erinnerung",
+    "b": "Wunsch",
+    "w": 8
+   },
+   {
+    "a": "Gedanken",
+    "b": "Vater",
+    "w": 8
+   },
+   {
+    "a": "Vater",
+    "b": "Wunsch",
+    "w": 8
+   },
+   {
+    "a": "Trauminhalt",
+    "b": "Vater",
+    "w": 7
+   },
+   {
+    "a": "Gedanken",
+    "b": "Material",
+    "w": 7
+   },
+   {
+    "a": "Deutung",
+    "b": "Vater",
+    "w": 5
+   }
+  ],
+  "method": "Name mentions; two characters are linked when named in the same paragraph (2+ times). Names found automatically: the most-named capitalised words, which can include places."
+ }
+}

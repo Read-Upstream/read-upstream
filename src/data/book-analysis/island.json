@@ -1,0 +1,866 @@
+{
+ "slug": "island",
+ "source": {
+  "name": "HathiTrust",
+  "id": "coo.31924014497618",
+  "title": "Island, a novel.",
+  "url": "https://babel.hathitrust.org/cgi/pt?id=coo.31924014497618",
+  "edition": "1962"
+ },
+ "method": "word-counts",
+ "auto": true,
+ "role": "page",
+ "label": null,
+ "words": 109548,
+ "sentences": 8968,
+ "pages": 345,
+ "hours_silent": 7.3,
+ "hours_aloud": 12.2,
+ "difficulty": {
+  "fk_grade": 6.3,
+  "words_per_sentence": 12.2,
+  "median_sentence": null,
+  "long_sentence_share": null,
+  "syllables_per_word": 1.46
+ },
+ "dialogue_share": null,
+ "generated": "2026-12-10",
+ "vocabulary": {
+  "unique_words": 10592,
+  "ttr_1000": 0.441,
+  "rare_share": 0.0472,
+  "distinctive": [
+   {
+    "w": "mynah",
+    "n": 29
+   },
+   {
+    "w": "moksha",
+    "n": 36
+   },
+   {
+    "w": "parenthetically",
+    "n": 8
+   },
+   {
+    "w": "jackdaws",
+    "n": 8
+   },
+   {
+    "w": "enquired",
+    "n": 20
+   },
+   {
+    "w": "predestined",
+    "n": 12
+   },
+   {
+    "w": "fluttered",
+    "n": 9
+   },
+   {
+    "w": "alcove",
+    "n": 13
+   },
+   {
+    "w": "maggots",
+    "n": 19
+   },
+   {
+    "w": "nodded",
+    "n": 59
+   },
+   {
+    "w": "astonishment",
+    "n": 12
+   },
+   {
+    "w": "odious",
+    "n": 8
+   },
+   {
+    "w": "shrill",
+    "n": 10
+   },
+   {
+    "w": "whispered",
+    "n": 36
+   },
+   {
+    "w": "patted",
+    "n": 8
+   },
+   {
+    "w": "emphatically",
+    "n": 13
+   },
+   {
+    "w": "delinquency",
+    "n": 9
+   },
+   {
+    "w": "uttered",
+    "n": 15
+   },
+   {
+    "w": "industrialization",
+    "n": 9
+   },
+   {
+    "w": "hesitated",
+    "n": 9
+   },
+   {
+    "w": "aloud",
+    "n": 24
+   },
+   {
+    "w": "contemplation",
+    "n": 10
+   },
+   {
+    "w": "metaphysics",
+    "n": 8
+   },
+   {
+    "w": "unhappiness",
+    "n": 9
+   }
+  ],
+  "words_to_know": [
+   {
+    "w": "moksha",
+    "n": 36
+   },
+   {
+    "w": "enquired",
+    "n": 20
+   },
+   {
+    "w": "maggots",
+    "n": 19
+   },
+   {
+    "w": "uttered",
+    "n": 15
+   },
+   {
+    "w": "emphatically",
+    "n": 13
+   },
+   {
+    "w": "alcove",
+    "n": 13
+   },
+   {
+    "w": "predestined",
+    "n": 12
+   },
+   {
+    "w": "astonishment",
+    "n": 12
+   },
+   {
+    "w": "luminous",
+    "n": 11
+   },
+   {
+    "w": "emptiness",
+    "n": 11
+   },
+   {
+    "w": "shrill",
+    "n": 10
+   },
+   {
+    "w": "contemplation",
+    "n": 10
+   },
+   {
+    "w": "unhappiness",
+    "n": 9
+   },
+   {
+    "w": "industrialization",
+    "n": 9
+   },
+   {
+    "w": "incense",
+    "n": 9
+   },
+   {
+    "w": "hesitated",
+    "n": 9
+   },
+   {
+    "w": "fluttered",
+    "n": 9
+   },
+   {
+    "w": "delinquency",
+    "n": 9
+   },
+   {
+    "w": "tropics",
+    "n": 8
+   },
+   {
+    "w": "trembling",
+    "n": 8
+   },
+   {
+    "w": "patted",
+    "n": 8
+   },
+   {
+    "w": "odious",
+    "n": 8
+   },
+   {
+    "w": "metaphysics",
+    "n": 8
+   },
+   {
+    "w": "eyelids",
+    "n": 8
+   },
+   {
+    "w": "vulgarity",
+    "n": 7
+   },
+   {
+    "w": "veranda",
+    "n": 7
+   },
+   {
+    "w": "unquote",
+    "n": 7
+   },
+   {
+    "w": "transfigured",
+    "n": 7
+   },
+   {
+    "w": "swelled",
+    "n": 7
+   },
+   {
+    "w": "specialization",
+    "n": 7
+   }
+  ]
+ },
+ "arc": {
+  "points": [
+   -1.463,
+   -1.345,
+   -1.214,
+   -1.068,
+   -0.915,
+   -0.628,
+   -0.392,
+   -0.138,
+   0.126,
+   0.39,
+   0.631,
+   0.876,
+   1.068,
+   1.22,
+   1.334,
+   1.426,
+   1.471,
+   1.494,
+   1.485,
+   1.43,
+   1.28,
+   1.16,
+   1.057,
+   0.949,
+   0.778,
+   0.619,
+   0.41,
+   0.195,
+   0.01,
+   -0.09,
+   -0.25,
+   -0.477,
+   -0.656,
+   -0.772,
+   -0.929,
+   -1.002,
+   -1.011,
+   -1.03,
+   -1.081,
+   -1.062,
+   -0.923,
+   -0.8,
+   -0.608,
+   -0.429,
+   -0.28,
+   -0.168,
+   -0.047,
+   0.045,
+   0.077,
+   -0.007,
+   -0.072,
+   -0.196,
+   -0.207,
+   -0.19,
+   -0.181,
+   -0.148,
+   -0.027,
+   0.193,
+   0.514,
+   0.817,
+   1.119,
+   1.367,
+   1.545,
+   1.73,
+   1.883,
+   1.938,
+   1.894,
+   1.782,
+   1.677,
+   1.533,
+   1.321,
+   1.164,
+   0.953,
+   0.723,
+   0.496,
+   0.245,
+   -0.007,
+   -0.349,
+   -0.647,
+   -0.9,
+   -1.232,
+   -1.452,
+   -1.603,
+   -1.678,
+   -1.641,
+   -1.586,
+   -1.396,
+   -1.252,
+   -1.158,
+   -0.94,
+   -0.767,
+   -0.634,
+   -0.556,
+   -0.544,
+   -0.596,
+   -0.718,
+   -0.741,
+   -0.695,
+   -0.727,
+   -0.795
+  ],
+  "chapter_marks": [],
+  "method": "VADER word sentiment on each page's word counts (no text), 100 equal slices, smoothed, z-scored"
+ },
+ "cast": {
+  "nodes": [
+   {
+    "id": "Murugan",
+    "mentions": 160,
+    "first_chapter": 1,
+    "by_chapter": [
+     11,
+     52,
+     9,
+     2,
+     36,
+     19,
+     1,
+     6,
+     20,
+     4
+    ]
+   },
+   {
+    "id": "Susila",
+    "mentions": 141,
+    "first_chapter": 1,
+    "by_chapter": [
+     13,
+     1,
+     5,
+     30,
+     4,
+     2,
+     2,
+     13,
+     38,
+     33
+    ]
+   },
+   {
+    "id": "Robert",
+    "mentions": 140,
+    "first_chapter": 1,
+    "by_chapter": [
+     4,
+     21,
+     2,
+     11,
+     31,
+     49,
+     4,
+     1,
+     6,
+     11
+    ]
+   },
+   {
+    "id": "Vijaya",
+    "mentions": 122,
+    "first_chapter": 1,
+    "by_chapter": [
+     10,
+     1,
+     0,
+     0,
+     19,
+     29,
+     62,
+     0,
+     1,
+     0
+    ]
+   },
+   {
+    "id": "Pala",
+    "mentions": 114,
+    "first_chapter": 1,
+    "by_chapter": [
+     9,
+     31,
+     12,
+     12,
+     17,
+     7,
+     10,
+     4,
+     10,
+     2
+    ]
+   },
+   {
+    "id": "Mary",
+    "mentions": 100,
+    "first_chapter": 1,
+    "by_chapter": [
+     21,
+     0,
+     1,
+     4,
+     0,
+     1,
+     13,
+     2,
+     53,
+     5
+    ]
+   },
+   {
+    "id": "Rani",
+    "mentions": 99,
+    "first_chapter": 1,
+    "by_chapter": [
+     3,
+     50,
+     8,
+     3,
+     5,
+     8,
+     2,
+     11,
+     5,
+     4
+    ]
+   },
+   {
+    "id": "Raja",
+    "mentions": 78,
+    "first_chapter": 1,
+    "by_chapter": [
+     2,
+     13,
+     9,
+     5,
+     38,
+     1,
+     5,
+     1,
+     2,
+     2
+    ]
+   },
+   {
+    "id": "Farnaby",
+    "mentions": 71,
+    "first_chapter": 1,
+    "by_chapter": [
+     21,
+     11,
+     1,
+     10,
+     2,
+     4,
+     7,
+     5,
+     5,
+     5
+    ]
+   },
+   {
+    "id": "Sarojini",
+    "mentions": 69,
+    "first_chapter": 1,
+    "by_chapter": [
+     21,
+     0,
+     0,
+     0,
+     0,
+     1,
+     13,
+     1,
+     33,
+     0
+    ]
+   },
+   {
+    "id": "Andrew",
+    "mentions": 66,
+    "first_chapter": 3,
+    "by_chapter": [
+     0,
+     0,
+     10,
+     8,
+     45,
+     0,
+     2,
+     1,
+     0,
+     0
+    ]
+   },
+   {
+    "id": "MacPhail",
+    "mentions": 63,
+    "first_chapter": 1,
+    "by_chapter": [
+     22,
+     3,
+     1,
+     22,
+     7,
+     2,
+     2,
+     2,
+     2,
+     0
+    ]
+   }
+  ],
+  "edges": [
+   {
+    "a": "Mary",
+    "b": "Sarojini",
+    "w": 39
+   },
+   {
+    "a": "Murugan",
+    "b": "Rani",
+    "w": 31
+   },
+   {
+    "a": "Murugan",
+    "b": "Pala",
+    "w": 28
+   },
+   {
+    "a": "Murugan",
+    "b": "Robert",
+    "w": 28
+   },
+   {
+    "a": "Robert",
+    "b": "Vijaya",
+    "w": 26
+   },
+   {
+    "a": "Pala",
+    "b": "Rani",
+    "w": 24
+   },
+   {
+    "a": "Pala",
+    "b": "Robert",
+    "w": 22
+   },
+   {
+    "a": "Pala",
+    "b": "Raja",
+    "w": 20
+   },
+   {
+    "a": "Murugan",
+    "b": "Vijaya",
+    "w": 18
+   },
+   {
+    "a": "MacPhail",
+    "b": "Susila",
+    "w": 18
+   },
+   {
+    "a": "Mary",
+    "b": "Susila",
+    "w": 18
+   },
+   {
+    "a": "Farnaby",
+    "b": "Murugan",
+    "w": 17
+   },
+   {
+    "a": "Farnaby",
+    "b": "Rani",
+    "w": 17
+   },
+   {
+    "a": "Andrew",
+    "b": "Raja",
+    "w": 17
+   },
+   {
+    "a": "Farnaby",
+    "b": "Susila",
+    "w": 15
+   },
+   {
+    "a": "Farnaby",
+    "b": "Pala",
+    "w": 14
+   },
+   {
+    "a": "Robert",
+    "b": "Susila",
+    "w": 14
+   },
+   {
+    "a": "MacPhail",
+    "b": "Pala",
+    "w": 13
+   },
+   {
+    "a": "Farnaby",
+    "b": "MacPhail",
+    "w": 13
+   },
+   {
+    "a": "MacPhail",
+    "b": "Raja",
+    "w": 13
+   },
+   {
+    "a": "MacPhail",
+    "b": "Robert",
+    "w": 12
+   },
+   {
+    "a": "MacPhail",
+    "b": "Mary",
+    "w": 11
+   },
+   {
+    "a": "MacPhail",
+    "b": "Sarojini",
+    "w": 11
+   },
+   {
+    "a": "Mary",
+    "b": "Vijaya",
+    "w": 11
+   },
+   {
+    "a": "Sarojini",
+    "b": "Vijaya",
+    "w": 11
+   },
+   {
+    "a": "Raja",
+    "b": "Susila",
+    "w": 11
+   },
+   {
+    "a": "Raja",
+    "b": "Robert",
+    "w": 11
+   },
+   {
+    "a": "Pala",
+    "b": "Susila",
+    "w": 11
+   },
+   {
+    "a": "Mary",
+    "b": "Pala",
+    "w": 10
+   },
+   {
+    "a": "Farnaby",
+    "b": "Mary",
+    "w": 10
+   },
+   {
+    "a": "Mary",
+    "b": "Murugan",
+    "w": 10
+   },
+   {
+    "a": "Murugan",
+    "b": "Sarojini",
+    "w": 10
+   },
+   {
+    "a": "Murugan",
+    "b": "Raja",
+    "w": 10
+   },
+   {
+    "a": "Pala",
+    "b": "Vijaya",
+    "w": 10
+   },
+   {
+    "a": "Andrew",
+    "b": "Pala",
+    "w": 10
+   },
+   {
+    "a": "Pala",
+    "b": "Sarojini",
+    "w": 9
+   },
+   {
+    "a": "Farnaby",
+    "b": "Sarojini",
+    "w": 9
+   },
+   {
+    "a": "Farnaby",
+    "b": "Robert",
+    "w": 9
+   },
+   {
+    "a": "Sarojini",
+    "b": "Susila",
+    "w": 9
+   },
+   {
+    "a": "Andrew",
+    "b": "MacPhail",
+    "w": 9
+   },
+   {
+    "a": "Raja",
+    "b": "Rani",
+    "w": 8
+   },
+   {
+    "a": "Rani",
+    "b": "Robert",
+    "w": 8
+   },
+   {
+    "a": "MacPhail",
+    "b": "Vijaya",
+    "w": 7
+   },
+   {
+    "a": "MacPhail",
+    "b": "Murugan",
+    "w": 7
+   },
+   {
+    "a": "Mary",
+    "b": "Robert",
+    "w": 6
+   },
+   {
+    "a": "Farnaby",
+    "b": "Vijaya",
+    "w": 6
+   },
+   {
+    "a": "Farnaby",
+    "b": "Raja",
+    "w": 6
+   },
+   {
+    "a": "Murugan",
+    "b": "Susila",
+    "w": 6
+   },
+   {
+    "a": "Rani",
+    "b": "Susila",
+    "w": 6
+   },
+   {
+    "a": "Robert",
+    "b": "Sarojini",
+    "w": 5
+   },
+   {
+    "a": "MacPhail",
+    "b": "Rani",
+    "w": 5
+   },
+   {
+    "a": "Andrew",
+    "b": "Robert",
+    "w": 5
+   },
+   {
+    "a": "Andrew",
+    "b": "Susila",
+    "w": 5
+   },
+   {
+    "a": "Mary",
+    "b": "Rani",
+    "w": 4
+   },
+   {
+    "a": "Rani",
+    "b": "Sarojini",
+    "w": 4
+   },
+   {
+    "a": "Mary",
+    "b": "Raja",
+    "w": 3
+   },
+   {
+    "a": "Raja",
+    "b": "Sarojini",
+    "w": 3
+   },
+   {
+    "a": "Andrew",
+    "b": "Rani",
+    "w": 3
+   },
+   {
+    "a": "Raja",
+    "b": "Vijaya",
+    "w": 3
+   }
+  ],
+  "slices": 10,
+  "method": "The most-named proper nouns in HathiTrust's per-page word counts (can include places). Two are linked when named on the same page 3+ times. Columns are tenths of the book."
+ }
+}

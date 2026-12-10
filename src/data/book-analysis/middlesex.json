@@ -1,0 +1,806 @@
+{
+ "slug": "middlesex",
+ "source": {
+  "name": "HathiTrust",
+  "id": "ucbk.ark:/28722/h2tb0xx47",
+  "title": "Middlesex /",
+  "url": "https://babel.hathitrust.org/cgi/pt?id=ucbk.ark:/28722/h2tb0xx47",
+  "edition": "2002"
+ },
+ "method": "word-counts",
+ "auto": true,
+ "role": "page",
+ "label": null,
+ "words": 197391,
+ "sentences": 17829,
+ "pages": 536,
+ "hours_silent": 13.2,
+ "hours_aloud": 21.9,
+ "difficulty": {
+  "fk_grade": 5.2,
+  "words_per_sentence": 11.1,
+  "median_sentence": null,
+  "long_sentence_share": null,
+  "syllables_per_word": 1.4
+ },
+ "dialogue_share": null,
+ "generated": "2026-12-10",
+ "vocabulary": {
+  "unique_words": 16895,
+  "ttr_1000": 0.475,
+  "rare_share": 0.0441,
+  "distinctive": [
+   {
+    "w": "papou",
+    "n": 12
+   },
+   {
+    "w": "silkworms",
+    "n": 17
+   },
+   {
+    "w": "silkworm",
+    "n": 34
+   },
+   {
+    "w": "muncher",
+    "n": 10
+   },
+   {
+    "w": "boardinghouse",
+    "n": 10
+   },
+   {
+    "w": "brassiere",
+    "n": 10
+   },
+   {
+    "w": "cocoons",
+    "n": 17
+   },
+   {
+    "w": "smokestacks",
+    "n": 8
+   },
+   {
+    "w": "hermaphrodites",
+    "n": 9
+   },
+   {
+    "w": "crocus",
+    "n": 16
+   },
+   {
+    "w": "backgammon",
+    "n": 13
+   },
+   {
+    "w": "camshaft",
+    "n": 10
+   },
+   {
+    "w": "hermaphrodite",
+    "n": 9
+   },
+   {
+    "w": "peeked",
+    "n": 13
+   },
+   {
+    "w": "speakeasy",
+    "n": 10
+   },
+   {
+    "w": "underpants",
+    "n": 21
+   },
+   {
+    "w": "gazed",
+    "n": 15
+   },
+   {
+    "w": "newsreel",
+    "n": 8
+   },
+   {
+    "w": "clarinet",
+    "n": 29
+   },
+   {
+    "w": "eunuchs",
+    "n": 8
+   },
+   {
+    "w": "reductase",
+    "n": 9
+   },
+   {
+    "w": "squinting",
+    "n": 8
+   },
+   {
+    "w": "chalkboard",
+    "n": 10
+   },
+   {
+    "w": "streetcar",
+    "n": 18
+   }
+  ],
+  "words_to_know": [
+   {
+    "w": "silkworm",
+    "n": 34
+   },
+   {
+    "w": "clarinet",
+    "n": 29
+   },
+   {
+    "w": "underpants",
+    "n": 21
+   },
+   {
+    "w": "lifeboat",
+    "n": 20
+   },
+   {
+    "w": "streetcar",
+    "n": 18
+   },
+   {
+    "w": "hurried",
+    "n": 18
+   },
+   {
+    "w": "silkworms",
+    "n": 17
+   },
+   {
+    "w": "corset",
+    "n": 17
+   },
+   {
+    "w": "cocoons",
+    "n": 17
+   },
+   {
+    "w": "crocus",
+    "n": 16
+   },
+   {
+    "w": "backseat",
+    "n": 16
+   },
+   {
+    "w": "gazed",
+    "n": 15
+   },
+   {
+    "w": "mulberry",
+    "n": 14
+   },
+   {
+    "w": "thermometer",
+    "n": 13
+   },
+   {
+    "w": "peeked",
+    "n": 13
+   },
+   {
+    "w": "overalls",
+    "n": 13
+   },
+   {
+    "w": "cocoon",
+    "n": 13
+   },
+   {
+    "w": "braids",
+    "n": 13
+   },
+   {
+    "w": "backgammon",
+    "n": 13
+   },
+   {
+    "w": "darkened",
+    "n": 12
+   },
+   {
+    "w": "navel",
+    "n": 11
+   },
+   {
+    "w": "gazing",
+    "n": 11
+   },
+   {
+    "w": "briefcase",
+    "n": 11
+   },
+   {
+    "w": "undressed",
+    "n": 10
+   },
+   {
+    "w": "speakeasy",
+    "n": 10
+   },
+   {
+    "w": "nostrils",
+    "n": 10
+   },
+   {
+    "w": "intercom",
+    "n": 10
+   },
+   {
+    "w": "genitalia",
+    "n": 10
+   },
+   {
+    "w": "freckles",
+    "n": 10
+   },
+   {
+    "w": "complexion",
+    "n": 10
+   }
+  ]
+ },
+ "arc": {
+  "points": [
+   2.039,
+   1.967,
+   1.772,
+   1.482,
+   1.315,
+   0.987,
+   0.732,
+   0.436,
+   0.161,
+   -0.144,
+   -0.393,
+   -0.477,
+   -0.408,
+   -0.496,
+   -0.564,
+   -0.703,
+   -0.827,
+   -0.986,
+   -1.065,
+   -1.193,
+   -1.425,
+   -1.677,
+   -1.789,
+   -1.8,
+   -1.63,
+   -1.475,
+   -1.291,
+   -1.121,
+   -0.964,
+   -0.695,
+   -0.425,
+   -0.166,
+   -0.001,
+   0.024,
+   0.05,
+   0.038,
+   -0.022,
+   -0.089,
+   -0.302,
+   -0.5,
+   -0.729,
+   -0.904,
+   -1.151,
+   -1.332,
+   -1.438,
+   -1.438,
+   -1.42,
+   -1.226,
+   -1.046,
+   -0.846,
+   -0.618,
+   -0.249,
+   0.074,
+   0.406,
+   0.688,
+   1.002,
+   1.204,
+   1.342,
+   1.418,
+   1.361,
+   1.199,
+   1.032,
+   0.794,
+   0.444,
+   0.103,
+   -0.185,
+   -0.365,
+   -0.509,
+   -0.518,
+   -0.365,
+   -0.166,
+   0.085,
+   0.489,
+   0.867,
+   1.199,
+   1.422,
+   1.638,
+   1.776,
+   1.762,
+   1.659,
+   1.519,
+   1.254,
+   1.014,
+   0.83,
+   0.762,
+   0.7,
+   0.63,
+   0.58,
+   0.53,
+   0.455,
+   0.454,
+   0.372,
+   0.168,
+   -0.123,
+   -0.381,
+   -0.632,
+   -0.784,
+   -0.914,
+   -1.036,
+   -1.23
+  ],
+  "chapter_marks": [],
+  "method": "VADER word sentiment on each page's word counts (no text), 100 equal slices, smoothed, z-scored"
+ },
+ "cast": {
+  "nodes": [
+   {
+    "id": "Milton",
+    "mentions": 615,
+    "first_chapter": 1,
+    "by_chapter": [
+     16,
+     4,
+     15,
+     140,
+     115,
+     54,
+     21,
+     43,
+     55,
+     152
+    ]
+   },
+   {
+    "id": "Desdemona",
+    "mentions": 529,
+    "first_chapter": 1,
+    "by_chapter": [
+     116,
+     113,
+     127,
+     67,
+     30,
+     49,
+     0,
+     1,
+     1,
+     25
+    ]
+   },
+   {
+    "id": "Lefty",
+    "mentions": 404,
+    "first_chapter": 1,
+    "by_chapter": [
+     100,
+     132,
+     72,
+     44,
+     38,
+     12,
+     0,
+     0,
+     1,
+     5
+    ]
+   },
+   {
+    "id": "Tessie",
+    "mentions": 350,
+    "first_chapter": 1,
+    "by_chapter": [
+     34,
+     1,
+     0,
+     102,
+     27,
+     44,
+     23,
+     33,
+     40,
+     46
+    ]
+   },
+   {
+    "id": "Luce",
+    "mentions": 153,
+    "first_chapter": 1,
+    "by_chapter": [
+     6,
+     2,
+     0,
+     1,
+     5,
+     1,
+     0,
+     91,
+     43,
+     4
+    ]
+   },
+   {
+    "id": "Zizmo",
+    "mentions": 135,
+    "first_chapter": 1,
+    "by_chapter": [
+     1,
+     45,
+     70,
+     15,
+     0,
+     3,
+     0,
+     0,
+     0,
+     1
+    ]
+   },
+   {
+    "id": "Stephanides",
+    "mentions": 117,
+    "first_chapter": 1,
+    "by_chapter": [
+     17,
+     23,
+     7,
+     20,
+     13,
+     11,
+     4,
+     7,
+     10,
+     5
+    ]
+   },
+   {
+    "id": "Jerome",
+    "mentions": 114,
+    "first_chapter": 5,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     0,
+     1,
+     0,
+     40,
+     72,
+     1,
+     0
+    ]
+   },
+   {
+    "id": "Mike",
+    "mentions": 97,
+    "first_chapter": 1,
+    "by_chapter": [
+     13,
+     2,
+     0,
+     9,
+     12,
+     2,
+     19,
+     0,
+     3,
+     37
+    ]
+   },
+   {
+    "id": "Detroit",
+    "mentions": 96,
+    "first_chapter": 1,
+    "by_chapter": [
+     5,
+     23,
+     20,
+     11,
+     15,
+     11,
+     0,
+     2,
+     0,
+     9
+    ]
+   },
+   {
+    "id": "Callie",
+    "mentions": 90,
+    "first_chapter": 1,
+    "by_chapter": [
+     1,
+     0,
+     1,
+     0,
+     11,
+     8,
+     18,
+     17,
+     31,
+     3
+    ]
+   },
+   {
+    "id": "Sourmelina",
+    "mentions": 88,
+    "first_chapter": 1,
+    "by_chapter": [
+     3,
+     36,
+     30,
+     10,
+     1,
+     6,
+     1,
+     0,
+     0,
+     1
+    ]
+   }
+  ],
+  "edges": [
+   {
+    "a": "Desdemona",
+    "b": "Lefty",
+    "w": 117
+   },
+   {
+    "a": "Milton",
+    "b": "Tessie",
+    "w": 106
+   },
+   {
+    "a": "Desdemona",
+    "b": "Milton",
+    "w": 59
+   },
+   {
+    "a": "Desdemona",
+    "b": "Tessie",
+    "w": 43
+   },
+   {
+    "a": "Desdemona",
+    "b": "Stephanides",
+    "w": 41
+   },
+   {
+    "a": "Lefty",
+    "b": "Milton",
+    "w": 41
+   },
+   {
+    "a": "Lefty",
+    "b": "Zizmo",
+    "w": 41
+   },
+   {
+    "a": "Milton",
+    "b": "Stephanides",
+    "w": 38
+   },
+   {
+    "a": "Desdemona",
+    "b": "Detroit",
+    "w": 38
+   },
+   {
+    "a": "Lefty",
+    "b": "Stephanides",
+    "w": 37
+   },
+   {
+    "a": "Desdemona",
+    "b": "Sourmelina",
+    "w": 36
+   },
+   {
+    "a": "Lefty",
+    "b": "Sourmelina",
+    "w": 36
+   },
+   {
+    "a": "Desdemona",
+    "b": "Zizmo",
+    "w": 34
+   },
+   {
+    "a": "Detroit",
+    "b": "Milton",
+    "w": 31
+   },
+   {
+    "a": "Detroit",
+    "b": "Lefty",
+    "w": 30
+   },
+   {
+    "a": "Callie",
+    "b": "Milton",
+    "w": 30
+   },
+   {
+    "a": "Callie",
+    "b": "Tessie",
+    "w": 29
+   },
+   {
+    "a": "Stephanides",
+    "b": "Tessie",
+    "w": 28
+   },
+   {
+    "a": "Lefty",
+    "b": "Tessie",
+    "w": 24
+   },
+   {
+    "a": "Mike",
+    "b": "Milton",
+    "w": 21
+   },
+   {
+    "a": "Sourmelina",
+    "b": "Zizmo",
+    "w": 18
+   },
+   {
+    "a": "Luce",
+    "b": "Milton",
+    "w": 18
+   },
+   {
+    "a": "Mike",
+    "b": "Tessie",
+    "w": 17
+   },
+   {
+    "a": "Luce",
+    "b": "Tessie",
+    "w": 16
+   },
+   {
+    "a": "Detroit",
+    "b": "Stephanides",
+    "w": 15
+   },
+   {
+    "a": "Callie",
+    "b": "Luce",
+    "w": 14
+   },
+   {
+    "a": "Milton",
+    "b": "Zizmo",
+    "w": 13
+   },
+   {
+    "a": "Detroit",
+    "b": "Tessie",
+    "w": 13
+   },
+   {
+    "a": "Milton",
+    "b": "Sourmelina",
+    "w": 13
+   },
+   {
+    "a": "Stephanides",
+    "b": "Zizmo",
+    "w": 12
+   },
+   {
+    "a": "Detroit",
+    "b": "Zizmo",
+    "w": 12
+   },
+   {
+    "a": "Detroit",
+    "b": "Sourmelina",
+    "w": 12
+   },
+   {
+    "a": "Luce",
+    "b": "Stephanides",
+    "w": 11
+   },
+   {
+    "a": "Tessie",
+    "b": "Zizmo",
+    "w": 11
+   },
+   {
+    "a": "Desdemona",
+    "b": "Mike",
+    "w": 9
+   },
+   {
+    "a": "Callie",
+    "b": "Desdemona",
+    "w": 9
+   },
+   {
+    "a": "Callie",
+    "b": "Stephanides",
+    "w": 9
+   },
+   {
+    "a": "Callie",
+    "b": "Jerome",
+    "w": 7
+   },
+   {
+    "a": "Sourmelina",
+    "b": "Stephanides",
+    "w": 6
+   },
+   {
+    "a": "Sourmelina",
+    "b": "Tessie",
+    "w": 6
+   },
+   {
+    "a": "Callie",
+    "b": "Mike",
+    "w": 5
+   },
+   {
+    "a": "Desdemona",
+    "b": "Luce",
+    "w": 4
+   },
+   {
+    "a": "Mike",
+    "b": "Stephanides",
+    "w": 4
+   },
+   {
+    "a": "Lefty",
+    "b": "Luce",
+    "w": 3
+   },
+   {
+    "a": "Lefty",
+    "b": "Mike",
+    "w": 3
+   },
+   {
+    "a": "Callie",
+    "b": "Detroit",
+    "w": 3
+   },
+   {
+    "a": "Jerome",
+    "b": "Stephanides",
+    "w": 3
+   }
+  ],
+  "slices": 10,
+  "method": "The most-named proper nouns in HathiTrust's per-page word counts (can include places). Two are linked when named on the same page 3+ times. Columns are tenths of the book."
+ }
+}

@@ -1,0 +1,881 @@
+{
+ "slug": "the-magic-mountain",
+ "source": {
+  "name": "HathiTrust",
+  "id": "mdp.39015002382888",
+  "title": "The magic mountain /",
+  "url": "https://babel.hathitrust.org/cgi/pt?id=mdp.39015002382888",
+  "edition": "1927"
+ },
+ "method": "word-counts",
+ "auto": true,
+ "role": "page",
+ "label": null,
+ "words": 329337,
+ "sentences": 16386,
+ "pages": 908,
+ "hours_silent": 22.0,
+ "hours_aloud": 36.6,
+ "difficulty": {
+  "fk_grade": 9.0,
+  "words_per_sentence": 20.1,
+  "median_sentence": null,
+  "long_sentence_share": null,
+  "syllables_per_word": 1.42
+ },
+ "dialogue_share": null,
+ "generated": "2026-12-10",
+ "vocabulary": {
+  "unique_words": 19367,
+  "ttr_1000": 0.453,
+  "rare_share": 0.0465,
+  "distinctive": [
+   {
+    "w": "spirituel",
+    "n": 10
+   },
+   {
+    "w": "schoolmistress",
+    "n": 30
+   },
+   {
+    "w": "goggling",
+    "n": 10
+   },
+   {
+    "w": "serviette",
+    "n": 13
+   },
+   {
+    "w": "straightway",
+    "n": 18
+   },
+   {
+    "w": "sidewise",
+    "n": 10
+   },
+   {
+    "w": "pleura",
+    "n": 20
+   },
+   {
+    "w": "pedagogic",
+    "n": 29
+   },
+   {
+    "w": "coverlet",
+    "n": 14
+   },
+   {
+    "w": "vouchsafed",
+    "n": 8
+   },
+   {
+    "w": "catarrh",
+    "n": 14
+   },
+   {
+    "w": "loggia",
+    "n": 23
+   },
+   {
+    "w": "protoplasm",
+    "n": 8
+   },
+   {
+    "w": "pallor",
+    "n": 16
+   },
+   {
+    "w": "forefinger",
+    "n": 25
+   },
+   {
+    "w": "moustaches",
+    "n": 27
+   },
+   {
+    "w": "kingly",
+    "n": 19
+   },
+   {
+    "w": "albumen",
+    "n": 11
+   },
+   {
+    "w": "pedagogue",
+    "n": 10
+   },
+   {
+    "w": "aussi",
+    "n": 10
+   },
+   {
+    "w": "fleshly",
+    "n": 8
+   },
+   {
+    "w": "wreathed",
+    "n": 11
+   },
+   {
+    "w": "connexion",
+    "n": 24
+   },
+   {
+    "w": "soundless",
+    "n": 10
+   }
+  ],
+  "words_to_know": [
+   {
+    "w": "humanistic",
+    "n": 52
+   },
+   {
+    "w": "thermometer",
+    "n": 46
+   },
+   {
+    "w": "humanist",
+    "n": 34
+   },
+   {
+    "w": "sanatorium",
+    "n": 32
+   },
+   {
+    "w": "uttered",
+    "n": 29
+   },
+   {
+    "w": "pedagogic",
+    "n": 29
+   },
+   {
+    "w": "handkerchief",
+    "n": 29
+   },
+   {
+    "w": "lighted",
+    "n": 28
+   },
+   {
+    "w": "moustaches",
+    "n": 27
+   },
+   {
+    "w": "mingled",
+    "n": 26
+   },
+   {
+    "w": "gazed",
+    "n": 26
+   },
+   {
+    "w": "forefinger",
+    "n": 25
+   },
+   {
+    "w": "reverence",
+    "n": 24
+   },
+   {
+    "w": "connexion",
+    "n": 24
+   },
+   {
+    "w": "loggia",
+    "n": 23
+   },
+   {
+    "w": "moustache",
+    "n": 22
+   },
+   {
+    "w": "frock",
+    "n": 22
+   },
+   {
+    "w": "bosom",
+    "n": 22
+   },
+   {
+    "w": "ailing",
+    "n": 21
+   },
+   {
+    "w": "overcoat",
+    "n": 20
+   },
+   {
+    "w": "natured",
+    "n": 20
+   },
+   {
+    "w": "hastened",
+    "n": 20
+   },
+   {
+    "w": "aristocratic",
+    "n": 20
+   },
+   {
+    "w": "whence",
+    "n": 19
+   },
+   {
+    "w": "kingly",
+    "n": 19
+   },
+   {
+    "w": "inwardly",
+    "n": 19
+   },
+   {
+    "w": "individualism",
+    "n": 19
+   },
+   {
+    "w": "conceptions",
+    "n": 19
+   },
+   {
+    "w": "comme",
+    "n": 19
+   },
+   {
+    "w": "scorn",
+    "n": 18
+   }
+  ]
+ },
+ "arc": {
+  "points": [
+   1.219,
+   1.256,
+   1.198,
+   1.121,
+   1.069,
+   0.938,
+   0.839,
+   0.638,
+   0.474,
+   0.306,
+   0.113,
+   0.047,
+   -0.012,
+   -0.008,
+   0.178,
+   0.401,
+   0.691,
+   0.861,
+   1.053,
+   1.253,
+   1.352,
+   1.466,
+   1.42,
+   1.152,
+   0.852,
+   0.523,
+   0.238,
+   -0.047,
+   -0.199,
+   -0.304,
+   -0.38,
+   -0.36,
+   -0.207,
+   -0.09,
+   0.034,
+   0.185,
+   0.327,
+   0.335,
+   0.363,
+   0.325,
+   0.301,
+   0.295,
+   0.292,
+   0.313,
+   0.409,
+   0.461,
+   0.486,
+   0.489,
+   0.618,
+   0.731,
+   0.794,
+   0.954,
+   1.068,
+   1.065,
+   1.075,
+   0.954,
+   0.721,
+   0.348,
+   -0.026,
+   -0.488,
+   -0.972,
+   -1.463,
+   -1.893,
+   -2.226,
+   -2.239,
+   -2.111,
+   -1.915,
+   -1.738,
+   -1.336,
+   -1.032,
+   -0.677,
+   -0.389,
+   -0.225,
+   -0.223,
+   -0.219,
+   -0.157,
+   -0.032,
+   0.009,
+   0.056,
+   0.034,
+   0.024,
+   0.174,
+   0.325,
+   0.521,
+   0.579,
+   0.571,
+   0.447,
+   0.307,
+   0.219,
+   0.217,
+   -0.011,
+   -0.284,
+   -0.737,
+   -1.148,
+   -1.61,
+   -2.017,
+   -2.176,
+   -2.385,
+   -2.737,
+   -3.013
+  ],
+  "chapter_marks": [],
+  "method": "VADER word sentiment on each page's word counts (no text), 100 equal slices, smoothed, z-scored"
+ },
+ "cast": {
+  "nodes": [
+   {
+    "id": "Castorp",
+    "mentions": 1689,
+    "first_chapter": 1,
+    "by_chapter": [
+     213,
+     200,
+     244,
+     163,
+     147,
+     143,
+     114,
+     159,
+     167,
+     139
+    ]
+   },
+   {
+    "id": "Hans",
+    "mentions": 1666,
+    "first_chapter": 1,
+    "by_chapter": [
+     201,
+     199,
+     236,
+     161,
+     147,
+     148,
+     115,
+     157,
+     157,
+     145
+    ]
+   },
+   {
+    "id": "Joachim",
+    "mentions": 656,
+    "first_chapter": 1,
+    "by_chapter": [
+     120,
+     70,
+     127,
+     72,
+     39,
+     93,
+     13,
+     109,
+     4,
+     9
+    ]
+   },
+   {
+    "id": "Settembrini",
+    "mentions": 638,
+    "first_chapter": 1,
+    "by_chapter": [
+     27,
+     39,
+     88,
+     50,
+     53,
+     114,
+     88,
+     69,
+     53,
+     57
+    ]
+   },
+   {
+    "id": "Hofrat",
+    "mentions": 285,
+    "first_chapter": 1,
+    "by_chapter": [
+     8,
+     20,
+     53,
+     53,
+     47,
+     26,
+     18,
+     34,
+     23,
+     3
+    ]
+   },
+   {
+    "id": "Naphta",
+    "mentions": 284,
+    "first_chapter": 6,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     80,
+     80,
+     48,
+     29,
+     47
+    ]
+   },
+   {
+    "id": "Chauchat",
+    "mentions": 205,
+    "first_chapter": 2,
+    "by_chapter": [
+     0,
+     52,
+     32,
+     34,
+     21,
+     3,
+     3,
+     21,
+     38,
+     1
+    ]
+   },
+   {
+    "id": "Behrens",
+    "mentions": 197,
+    "first_chapter": 1,
+    "by_chapter": [
+     22,
+     12,
+     38,
+     30,
+     36,
+     9,
+     3,
+     24,
+     23,
+     0
+    ]
+   },
+   {
+    "id": "Peeperkorn",
+    "mentions": 161,
+    "first_chapter": 8,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     57,
+     104,
+     0
+    ]
+   },
+   {
+    "id": "Krokowski",
+    "mentions": 139,
+    "first_chapter": 1,
+    "by_chapter": [
+     18,
+     33,
+     19,
+     3,
+     4,
+     19,
+     3,
+     2,
+     3,
+     35
+    ]
+   },
+   {
+    "id": "Berghof",
+    "mentions": 110,
+    "first_chapter": 1,
+    "by_chapter": [
+     3,
+     9,
+     9,
+     12,
+     16,
+     14,
+     10,
+     9,
+     18,
+     10
+    ]
+   },
+   {
+    "id": "Clavdia",
+    "mentions": 89,
+    "first_chapter": 2,
+    "by_chapter": [
+     0,
+     6,
+     10,
+     7,
+     15,
+     2,
+     3,
+     10,
+     35,
+     1
+    ]
+   }
+  ],
+  "edges": [
+   {
+    "a": "Castorp",
+    "b": "Hans",
+    "w": 705
+   },
+   {
+    "a": "Castorp",
+    "b": "Joachim",
+    "w": 276
+   },
+   {
+    "a": "Hans",
+    "b": "Joachim",
+    "w": 275
+   },
+   {
+    "a": "Hans",
+    "b": "Settembrini",
+    "w": 252
+   },
+   {
+    "a": "Castorp",
+    "b": "Settembrini",
+    "w": 250
+   },
+   {
+    "a": "Castorp",
+    "b": "Hofrat",
+    "w": 145
+   },
+   {
+    "a": "Hans",
+    "b": "Hofrat",
+    "w": 144
+   },
+   {
+    "a": "Naphta",
+    "b": "Settembrini",
+    "w": 126
+   },
+   {
+    "a": "Behrens",
+    "b": "Castorp",
+    "w": 121
+   },
+   {
+    "a": "Behrens",
+    "b": "Hans",
+    "w": 121
+   },
+   {
+    "a": "Castorp",
+    "b": "Chauchat",
+    "w": 121
+   },
+   {
+    "a": "Chauchat",
+    "b": "Hans",
+    "w": 121
+   },
+   {
+    "a": "Hans",
+    "b": "Naphta",
+    "w": 101
+   },
+   {
+    "a": "Behrens",
+    "b": "Hofrat",
+    "w": 99
+   },
+   {
+    "a": "Castorp",
+    "b": "Naphta",
+    "w": 99
+   },
+   {
+    "a": "Hofrat",
+    "b": "Joachim",
+    "w": 85
+   },
+   {
+    "a": "Castorp",
+    "b": "Krokowski",
+    "w": 83
+   },
+   {
+    "a": "Hans",
+    "b": "Krokowski",
+    "w": 82
+   },
+   {
+    "a": "Joachim",
+    "b": "Settembrini",
+    "w": 82
+   },
+   {
+    "a": "Behrens",
+    "b": "Joachim",
+    "w": 79
+   },
+   {
+    "a": "Berghof",
+    "b": "Castorp",
+    "w": 78
+   },
+   {
+    "a": "Berghof",
+    "b": "Hans",
+    "w": 78
+   },
+   {
+    "a": "Castorp",
+    "b": "Peeperkorn",
+    "w": 58
+   },
+   {
+    "a": "Hans",
+    "b": "Peeperkorn",
+    "w": 58
+   },
+   {
+    "a": "Castorp",
+    "b": "Clavdia",
+    "w": 57
+   },
+   {
+    "a": "Clavdia",
+    "b": "Hans",
+    "w": 57
+   },
+   {
+    "a": "Chauchat",
+    "b": "Joachim",
+    "w": 46
+   },
+   {
+    "a": "Chauchat",
+    "b": "Clavdia",
+    "w": 46
+   },
+   {
+    "a": "Chauchat",
+    "b": "Settembrini",
+    "w": 38
+   },
+   {
+    "a": "Joachim",
+    "b": "Krokowski",
+    "w": 36
+   },
+   {
+    "a": "Berghof",
+    "b": "Settembrini",
+    "w": 36
+   },
+   {
+    "a": "Berghof",
+    "b": "Joachim",
+    "w": 34
+   },
+   {
+    "a": "Chauchat",
+    "b": "Hofrat",
+    "w": 33
+   },
+   {
+    "a": "Chauchat",
+    "b": "Peeperkorn",
+    "w": 33
+   },
+   {
+    "a": "Behrens",
+    "b": "Settembrini",
+    "w": 32
+   },
+   {
+    "a": "Hofrat",
+    "b": "Settembrini",
+    "w": 31
+   },
+   {
+    "a": "Hofrat",
+    "b": "Krokowski",
+    "w": 28
+   },
+   {
+    "a": "Peeperkorn",
+    "b": "Settembrini",
+    "w": 28
+   },
+   {
+    "a": "Behrens",
+    "b": "Chauchat",
+    "w": 27
+   },
+   {
+    "a": "Clavdia",
+    "b": "Settembrini",
+    "w": 24
+   },
+   {
+    "a": "Joachim",
+    "b": "Naphta",
+    "w": 23
+   },
+   {
+    "a": "Berghof",
+    "b": "Hofrat",
+    "w": 21
+   },
+   {
+    "a": "Clavdia",
+    "b": "Peeperkorn",
+    "w": 21
+   },
+   {
+    "a": "Behrens",
+    "b": "Krokowski",
+    "w": 19
+   },
+   {
+    "a": "Behrens",
+    "b": "Berghof",
+    "w": 19
+   },
+   {
+    "a": "Krokowski",
+    "b": "Settembrini",
+    "w": 19
+   },
+   {
+    "a": "Clavdia",
+    "b": "Joachim",
+    "w": 18
+   },
+   {
+    "a": "Berghof",
+    "b": "Chauchat",
+    "w": 16
+   },
+   {
+    "a": "Naphta",
+    "b": "Peeperkorn",
+    "w": 16
+   },
+   {
+    "a": "Chauchat",
+    "b": "Krokowski",
+    "w": 14
+   },
+   {
+    "a": "Berghof",
+    "b": "Naphta",
+    "w": 14
+   },
+   {
+    "a": "Berghof",
+    "b": "Krokowski",
+    "w": 12
+   },
+   {
+    "a": "Clavdia",
+    "b": "Hofrat",
+    "w": 12
+   },
+   {
+    "a": "Behrens",
+    "b": "Clavdia",
+    "w": 12
+   },
+   {
+    "a": "Chauchat",
+    "b": "Naphta",
+    "w": 11
+   },
+   {
+    "a": "Berghof",
+    "b": "Peeperkorn",
+    "w": 10
+   },
+   {
+    "a": "Clavdia",
+    "b": "Naphta",
+    "w": 9
+   },
+   {
+    "a": "Hofrat",
+    "b": "Peeperkorn",
+    "w": 9
+   },
+   {
+    "a": "Behrens",
+    "b": "Peeperkorn",
+    "w": 9
+   },
+   {
+    "a": "Berghof",
+    "b": "Clavdia",
+    "w": 6
+   },
+   {
+    "a": "Behrens",
+    "b": "Naphta",
+    "w": 5
+   },
+   {
+    "a": "Clavdia",
+    "b": "Krokowski",
+    "w": 4
+   }
+  ],
+  "slices": 10,
+  "method": "The most-named proper nouns in HathiTrust's per-page word counts (can include places). Two are linked when named on the same page 3+ times. Columns are tenths of the book."
+ }
+}

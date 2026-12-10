@@ -1,0 +1,596 @@
+{
+ "slug": "the-painted-bird",
+ "source": {
+  "name": "HathiTrust",
+  "id": "mdp.39015020699693",
+  "title": "The painted bird /",
+  "url": "https://babel.hathitrust.org/cgi/pt?id=mdp.39015020699693",
+  "edition": "1965"
+ },
+ "method": "word-counts",
+ "auto": true,
+ "role": "page",
+ "label": null,
+ "words": 77477,
+ "sentences": 5023,
+ "pages": 242,
+ "hours_silent": 5.2,
+ "hours_aloud": 8.6,
+ "difficulty": {
+  "fk_grade": 6.6,
+  "words_per_sentence": 15.4,
+  "median_sentence": null,
+  "long_sentence_share": null,
+  "syllables_per_word": 1.37
+ },
+ "dialogue_share": null,
+ "generated": "2026-12-10",
+ "vocabulary": {
+  "unique_words": 8656,
+  "ttr_1000": 0.459,
+  "rare_share": 0.0405,
+  "distinctive": [
+   {
+    "w": "plowboy",
+    "n": 15
+   },
+   {
+    "w": "stiffly",
+    "n": 8
+   },
+   {
+    "w": "missal",
+    "n": 10
+   },
+   {
+    "w": "jabbed",
+    "n": 8
+   },
+   {
+    "w": "storks",
+    "n": 9
+   },
+   {
+    "w": "peasants",
+    "n": 116
+   },
+   {
+    "w": "groaned",
+    "n": 9
+   },
+   {
+    "w": "peered",
+    "n": 8
+   },
+   {
+    "w": "hoarse",
+    "n": 8
+   },
+   {
+    "w": "crouched",
+    "n": 10
+   },
+   {
+    "w": "undergrowth",
+    "n": 8
+   },
+   {
+    "w": "thatched",
+    "n": 12
+   },
+   {
+    "w": "partisans",
+    "n": 21
+   },
+   {
+    "w": "indulgence",
+    "n": 25
+   },
+   {
+    "w": "blacksmith",
+    "n": 29
+   },
+   {
+    "w": "moaned",
+    "n": 9
+   },
+   {
+    "w": "leapt",
+    "n": 15
+   },
+   {
+    "w": "huts",
+    "n": 23
+   },
+   {
+    "w": "slung",
+    "n": 8
+   },
+   {
+    "w": "regimental",
+    "n": 11
+   },
+   {
+    "w": "comet",
+    "n": 46
+   },
+   {
+    "w": "taut",
+    "n": 8
+   },
+   {
+    "w": "intently",
+    "n": 9
+   },
+   {
+    "w": "hens",
+    "n": 16
+   }
+  ],
+  "words_to_know": [
+   {
+    "w": "blacksmith",
+    "n": 29
+   },
+   {
+    "w": "indulgence",
+    "n": 25
+   },
+   {
+    "w": "partisans",
+    "n": 21
+   },
+   {
+    "w": "leapt",
+    "n": 15
+   },
+   {
+    "w": "trembling",
+    "n": 14
+   },
+   {
+    "w": "crawled",
+    "n": 14
+   },
+   {
+    "w": "thatched",
+    "n": 12
+   },
+   {
+    "w": "regimental",
+    "n": 11
+   },
+   {
+    "w": "embankment",
+    "n": 11
+   },
+   {
+    "w": "barns",
+    "n": 11
+   },
+   {
+    "w": "missal",
+    "n": 10
+   },
+   {
+    "w": "crouched",
+    "n": 10
+   },
+   {
+    "w": "binoculars",
+    "n": 10
+   },
+   {
+    "w": "storks",
+    "n": 9
+   },
+   {
+    "w": "sprang",
+    "n": 9
+   },
+   {
+    "w": "reeds",
+    "n": 9
+   },
+   {
+    "w": "moaned",
+    "n": 9
+   },
+   {
+    "w": "lashed",
+    "n": 9
+   },
+   {
+    "w": "intently",
+    "n": 9
+   },
+   {
+    "w": "innumerable",
+    "n": 9
+   },
+   {
+    "w": "howling",
+    "n": 9
+   },
+   {
+    "w": "groaned",
+    "n": 9
+   },
+   {
+    "w": "glanced",
+    "n": 9
+   },
+   {
+    "w": "circled",
+    "n": 9
+   },
+   {
+    "w": "undergrowth",
+    "n": 8
+   },
+   {
+    "w": "trampled",
+    "n": 8
+   },
+   {
+    "w": "stiffly",
+    "n": 8
+   },
+   {
+    "w": "slung",
+    "n": 8
+   },
+   {
+    "w": "skates",
+    "n": 8
+   },
+   {
+    "w": "peered",
+    "n": 8
+   }
+  ]
+ },
+ "arc": {
+  "points": [
+   -0.697,
+   -0.597,
+   -0.544,
+   -0.527,
+   -0.535,
+   -0.519,
+   -0.462,
+   -0.407,
+   -0.355,
+   -0.362,
+   -0.415,
+   -0.469,
+   -0.504,
+   -0.524,
+   -0.587,
+   -0.686,
+   -0.836,
+   -0.991,
+   -1.138,
+   -1.317,
+   -1.452,
+   -1.544,
+   -1.61,
+   -1.607,
+   -1.569,
+   -1.482,
+   -1.418,
+   -1.229,
+   -0.998,
+   -0.792,
+   -0.618,
+   -0.478,
+   -0.332,
+   -0.277,
+   -0.22,
+   -0.095,
+   -0.106,
+   -0.139,
+   -0.239,
+   -0.342,
+   -0.446,
+   -0.639,
+   -0.696,
+   -0.764,
+   -0.897,
+   -0.987,
+   -1.025,
+   -0.933,
+   -0.866,
+   -0.779,
+   -0.548,
+   -0.372,
+   -0.227,
+   -0.082,
+   0.038,
+   0.114,
+   0.108,
+   0.147,
+   0.228,
+   0.186,
+   0.155,
+   0.189,
+   0.267,
+   0.369,
+   0.446,
+   0.492,
+   0.52,
+   0.468,
+   0.466,
+   0.389,
+   0.336,
+   0.301,
+   0.306,
+   0.395,
+   0.527,
+   0.683,
+   0.893,
+   1.062,
+   1.268,
+   1.333,
+   1.284,
+   1.174,
+   1.016,
+   0.895,
+   0.698,
+   0.515,
+   0.333,
+   0.162,
+   0.153,
+   0.309,
+   0.53,
+   0.814,
+   1.112,
+   1.491,
+   1.857,
+   2.324,
+   2.613,
+   2.882,
+   3.103,
+   3.331
+  ],
+  "chapter_marks": [],
+  "method": "VADER word sentiment on each page's word counts (no text), 100 equal slices, smoothed, z-scored"
+ },
+ "cast": {
+  "nodes": [
+   {
+    "id": "Mitka",
+    "mentions": 74,
+    "first_chapter": 8,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     2,
+     68,
+     4
+    ]
+   },
+   {
+    "id": "Garbos",
+    "mentions": 63,
+    "first_chapter": 5,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     0,
+     36,
+     26,
+     0,
+     1,
+     0,
+     0
+    ]
+   },
+   {
+    "id": "Lekh",
+    "mentions": 61,
+    "first_chapter": 2,
+    "by_chapter": [
+     0,
+     51,
+     9,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     1
+    ]
+   },
+   {
+    "id": "Gavrila",
+    "mentions": 47,
+    "first_chapter": 8,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     26,
+     13,
+     8
+    ]
+   },
+   {
+    "id": "Ewka",
+    "mentions": 40,
+    "first_chapter": 6,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     23,
+     16,
+     0,
+     0,
+     1
+    ]
+   },
+   {
+    "id": "Judas",
+    "mentions": 39,
+    "first_chapter": 5,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     0,
+     13,
+     23,
+     1,
+     0,
+     1,
+     1
+    ]
+   },
+   {
+    "id": "Olga",
+    "mentions": 38,
+    "first_chapter": 1,
+    "by_chapter": [
+     24,
+     8,
+     0,
+     0,
+     5,
+     0,
+     1,
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "id": "Marta",
+    "mentions": 37,
+    "first_chapter": 1,
+    "by_chapter": [
+     34,
+     0,
+     0,
+     0,
+     1,
+     0,
+     1,
+     1,
+     0,
+     0
+    ]
+   },
+   {
+    "id": "Makar",
+    "mentions": 34,
+    "first_chapter": 6,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     14,
+     17,
+     0,
+     0,
+     3
+    ]
+   },
+   {
+    "id": "Laba",
+    "mentions": 34,
+    "first_chapter": 7,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     34,
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "id": "Ludmila",
+    "mentions": 33,
+    "first_chapter": 2,
+    "by_chapter": [
+     0,
+     19,
+     14,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "id": "Labina",
+    "mentions": 29,
+    "first_chapter": 7,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     29,
+     0,
+     0,
+     0
+    ]
+   }
+  ],
+  "edges": [
+   {
+    "a": "Garbos",
+    "b": "Judas",
+    "w": 16
+   },
+   {
+    "a": "Lekh",
+    "b": "Ludmila",
+    "w": 9
+   },
+   {
+    "a": "Ewka",
+    "b": "Makar",
+    "w": 8
+   },
+   {
+    "a": "Gavrila",
+    "b": "Mitka",
+    "w": 8
+   },
+   {
+    "a": "Laba",
+    "b": "Labina",
+    "w": 6
+   }
+  ],
+  "slices": 10,
+  "method": "The most-named proper nouns in HathiTrust's per-page word counts (can include places). Two are linked when named on the same page 3+ times. Columns are tenths of the book."
+ }
+}

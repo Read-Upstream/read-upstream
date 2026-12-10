@@ -1,0 +1,729 @@
+{
+ "slug": "a-separate-peace",
+ "source": {
+  "name": "HathiTrust",
+  "id": "mdp.39015054096089",
+  "title": "A separate peace; a novel.",
+  "url": "https://babel.hathitrust.org/cgi/pt?id=mdp.39015054096089",
+  "edition": "1959"
+ },
+ "method": "word-counts",
+ "auto": true,
+ "role": "page",
+ "label": null,
+ "words": 56917,
+ "sentences": 3953,
+ "pages": 189,
+ "hours_silent": 3.8,
+ "hours_aloud": 6.3,
+ "difficulty": {
+  "fk_grade": 6.0,
+  "words_per_sentence": 14.4,
+  "median_sentence": null,
+  "long_sentence_share": null,
+  "syllables_per_word": 1.36
+ },
+ "dialogue_share": null,
+ "generated": "2026-12-10",
+ "vocabulary": {
+  "unique_words": 6485,
+  "ttr_1000": 0.422,
+  "rare_share": 0.0378,
+  "distinctive": [
+   {
+    "w": "blitzball",
+    "n": 9
+   },
+   {
+    "w": "shrubbery",
+    "n": 8
+   },
+   {
+    "w": "dormitory",
+    "n": 27
+   },
+   {
+    "w": "dormitories",
+    "n": 9
+   },
+   {
+    "w": "sprang",
+    "n": 10
+   },
+   {
+    "w": "crutches",
+    "n": 9
+   },
+   {
+    "w": "enlist",
+    "n": 16
+   },
+   {
+    "w": "glanced",
+    "n": 9
+   },
+   {
+    "w": "cider",
+    "n": 13
+   },
+   {
+    "w": "limb",
+    "n": 18
+   },
+   {
+    "w": "marble",
+    "n": 19
+   },
+   {
+    "w": "careless",
+    "n": 8
+   },
+   {
+    "w": "chapel",
+    "n": 21
+   },
+   {
+    "w": "sewing",
+    "n": 8
+   },
+   {
+    "w": "psycho",
+    "n": 8
+   },
+   {
+    "w": "sharply",
+    "n": 11
+   },
+   {
+    "w": "roommate",
+    "n": 9
+   },
+   {
+    "w": "toward",
+    "n": 71
+   },
+   {
+    "w": "skiing",
+    "n": 9
+   },
+   {
+    "w": "dull",
+    "n": 11
+   },
+   {
+    "w": "beside",
+    "n": 19
+   },
+   {
+    "w": "stairs",
+    "n": 16
+   },
+   {
+    "w": "steadily",
+    "n": 8
+   },
+   {
+    "w": "locker",
+    "n": 10
+   }
+  ],
+  "words_to_know": [
+   {
+    "w": "dormitory",
+    "n": 27
+   },
+   {
+    "w": "sprang",
+    "n": 10
+   },
+   {
+    "w": "glanced",
+    "n": 9
+   },
+   {
+    "w": "dormitories",
+    "n": 9
+   },
+   {
+    "w": "crutches",
+    "n": 9
+   },
+   {
+    "w": "shrubbery",
+    "n": 8
+   },
+   {
+    "w": "muttered",
+    "n": 7
+   },
+   {
+    "w": "trigonometry",
+    "n": 6
+   },
+   {
+    "w": "snails",
+    "n": 6
+   },
+   {
+    "w": "rungs",
+    "n": 6
+   },
+   {
+    "w": "maids",
+    "n": 6
+   },
+   {
+    "w": "hesitated",
+    "n": 6
+   },
+   {
+    "w": "foyer",
+    "n": 6
+   },
+   {
+    "w": "enlistment",
+    "n": 6
+   },
+   {
+    "w": "badminton",
+    "n": 6
+   },
+   {
+    "w": "schoolboy",
+    "n": 5
+   },
+   {
+    "w": "quadrangle",
+    "n": 5
+   },
+   {
+    "w": "mumbled",
+    "n": 5
+   },
+   {
+    "w": "expressionless",
+    "n": 5
+   },
+   {
+    "w": "amazement",
+    "n": 5
+   },
+   {
+    "w": "acoustics",
+    "n": 5
+   },
+   {
+    "w": "whistling",
+    "n": 4
+   },
+   {
+    "w": "trembling",
+    "n": 4
+   },
+   {
+    "w": "splendor",
+    "n": 4
+   },
+   {
+    "w": "pitying",
+    "n": 4
+   },
+   {
+    "w": "nighttime",
+    "n": 4
+   },
+   {
+    "w": "motionless",
+    "n": 4
+   },
+   {
+    "w": "khaki",
+    "n": 4
+   },
+   {
+    "w": "instructing",
+    "n": 4
+   },
+   {
+    "w": "indignant",
+    "n": 4
+   }
+  ]
+ },
+ "arc": {
+  "points": [
+   1.372,
+   1.397,
+   1.525,
+   1.666,
+   1.721,
+   1.831,
+   1.84,
+   1.91,
+   1.976,
+   1.99,
+   1.974,
+   1.827,
+   1.622,
+   1.443,
+   1.398,
+   1.333,
+   1.169,
+   0.991,
+   0.857,
+   0.747,
+   0.648,
+   0.529,
+   0.609,
+   0.524,
+   0.422,
+   0.367,
+   0.336,
+   0.276,
+   0.178,
+   0.197,
+   0.267,
+   0.186,
+   0.187,
+   0.219,
+   0.233,
+   0.254,
+   0.385,
+   0.55,
+   0.553,
+   0.548,
+   0.418,
+   0.259,
+   0.141,
+   0.185,
+   0.204,
+   0.076,
+   -0.034,
+   -0.084,
+   -0.167,
+   -0.171,
+   -0.172,
+   -0.176,
+   -0.494,
+   -0.742,
+   -0.803,
+   -0.876,
+   -0.917,
+   -0.902,
+   -0.834,
+   -0.741,
+   -0.739,
+   -0.483,
+   -0.42,
+   -0.55,
+   -0.639,
+   -0.746,
+   -0.853,
+   -0.961,
+   -1.098,
+   -1.055,
+   -1.127,
+   -0.928,
+   -0.595,
+   -0.382,
+   -0.176,
+   0.001,
+   0.184,
+   0.327,
+   0.279,
+   0.301,
+   0.104,
+   -0.219,
+   -0.41,
+   -0.582,
+   -0.831,
+   -1.274,
+   -1.627,
+   -1.762,
+   -1.839,
+   -1.845,
+   -1.712,
+   -1.743,
+   -1.79,
+   -1.713,
+   -1.332,
+   -0.932,
+   -0.816,
+   -0.778,
+   -0.716,
+   -0.75
+  ],
+  "chapter_marks": [],
+  "method": "VADER word sentiment on each page's word counts (no text), 100 equal slices, smoothed, z-scored"
+ },
+ "cast": {
+  "nodes": [
+   {
+    "id": "Finny",
+    "mentions": 235,
+    "first_chapter": 1,
+    "by_chapter": [
+     25,
+     51,
+     23,
+     12,
+     14,
+     25,
+     14,
+     22,
+     35,
+     14
+    ]
+   },
+   {
+    "id": "Brinker",
+    "mentions": 161,
+    "first_chapter": 4,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     16,
+     35,
+     14,
+     21,
+     22,
+     38,
+     15
+    ]
+   },
+   {
+    "id": "Phineas",
+    "mentions": 157,
+    "first_chapter": 1,
+    "by_chapter": [
+     15,
+     10,
+     21,
+     15,
+     14,
+     17,
+     19,
+     10,
+     20,
+     16
+    ]
+   },
+   {
+    "id": "Leper",
+    "mentions": 144,
+    "first_chapter": 1,
+    "by_chapter": [
+     4,
+     4,
+     3,
+     6,
+     14,
+     22,
+     24,
+     44,
+     18,
+     5
+    ]
+   },
+   {
+    "id": "Devon",
+    "mentions": 123,
+    "first_chapter": 1,
+    "by_chapter": [
+     14,
+     13,
+     5,
+     26,
+     18,
+     11,
+     6,
+     8,
+     7,
+     15
+    ]
+   },
+   {
+    "id": "Stanpole",
+    "mentions": 30,
+    "first_chapter": 3,
+    "by_chapter": [
+     0,
+     0,
+     4,
+     1,
+     0,
+     1,
+     1,
+     2,
+     15,
+     6
+    ]
+   },
+   {
+    "id": "Quackenbush",
+    "mentions": 21,
+    "first_chapter": 4,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     13,
+     5,
+     0,
+     1,
+     1,
+     0,
+     1
+    ]
+   },
+   {
+    "id": "Chet",
+    "mentions": 19,
+    "first_chapter": 1,
+    "by_chapter": [
+     2,
+     2,
+     6,
+     0,
+     2,
+     0,
+     6,
+     0,
+     0,
+     1
+    ]
+   },
+   {
+    "id": "Lepellier",
+    "mentions": 18,
+    "first_chapter": 1,
+    "by_chapter": [
+     2,
+     2,
+     3,
+     1,
+     2,
+     3,
+     3,
+     1,
+     1,
+     0
+    ]
+   },
+   {
+    "id": "Ludsbury",
+    "mentions": 16,
+    "first_chapter": 4,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     6,
+     1,
+     6,
+     1,
+     0,
+     1,
+     1
+    ]
+   },
+   {
+    "id": "Phil",
+    "mentions": 16,
+    "first_chapter": 9,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     15,
+     1
+    ]
+   }
+  ],
+  "edges": [
+   {
+    "a": "Finny",
+    "b": "Phineas",
+    "w": 68
+   },
+   {
+    "a": "Devon",
+    "b": "Finny",
+    "w": 41
+   },
+   {
+    "a": "Devon",
+    "b": "Phineas",
+    "w": 39
+   },
+   {
+    "a": "Brinker",
+    "b": "Finny",
+    "w": 36
+   },
+   {
+    "a": "Brinker",
+    "b": "Phineas",
+    "w": 29
+   },
+   {
+    "a": "Brinker",
+    "b": "Leper",
+    "w": 24
+   },
+   {
+    "a": "Finny",
+    "b": "Leper",
+    "w": 22
+   },
+   {
+    "a": "Leper",
+    "b": "Phineas",
+    "w": 21
+   },
+   {
+    "a": "Brinker",
+    "b": "Devon",
+    "w": 21
+   },
+   {
+    "a": "Finny",
+    "b": "Stanpole",
+    "w": 18
+   },
+   {
+    "a": "Devon",
+    "b": "Leper",
+    "w": 14
+   },
+   {
+    "a": "Lepellier",
+    "b": "Leper",
+    "w": 13
+   },
+   {
+    "a": "Phineas",
+    "b": "Stanpole",
+    "w": 12
+   },
+   {
+    "a": "Chet",
+    "b": "Finny",
+    "w": 10
+   },
+   {
+    "a": "Chet",
+    "b": "Phineas",
+    "w": 10
+   },
+   {
+    "a": "Finny",
+    "b": "Lepellier",
+    "w": 8
+   },
+   {
+    "a": "Chet",
+    "b": "Leper",
+    "w": 6
+   },
+   {
+    "a": "Ludsbury",
+    "b": "Phineas",
+    "w": 6
+   },
+   {
+    "a": "Brinker",
+    "b": "Chet",
+    "w": 6
+   },
+   {
+    "a": "Finny",
+    "b": "Phil",
+    "w": 6
+   },
+   {
+    "a": "Phil",
+    "b": "Stanpole",
+    "w": 6
+   },
+   {
+    "a": "Lepellier",
+    "b": "Phineas",
+    "w": 5
+   },
+   {
+    "a": "Brinker",
+    "b": "Lepellier",
+    "w": 5
+   },
+   {
+    "a": "Devon",
+    "b": "Quackenbush",
+    "w": 5
+   },
+   {
+    "a": "Brinker",
+    "b": "Quackenbush",
+    "w": 5
+   },
+   {
+    "a": "Devon",
+    "b": "Stanpole",
+    "w": 5
+   },
+   {
+    "a": "Brinker",
+    "b": "Stanpole",
+    "w": 5
+   },
+   {
+    "a": "Chet",
+    "b": "Devon",
+    "w": 4
+   },
+   {
+    "a": "Devon",
+    "b": "Lepellier",
+    "w": 4
+   },
+   {
+    "a": "Phineas",
+    "b": "Quackenbush",
+    "w": 4
+   },
+   {
+    "a": "Leper",
+    "b": "Quackenbush",
+    "w": 4
+   },
+   {
+    "a": "Finny",
+    "b": "Ludsbury",
+    "w": 4
+   },
+   {
+    "a": "Finny",
+    "b": "Quackenbush",
+    "w": 3
+   },
+   {
+    "a": "Devon",
+    "b": "Ludsbury",
+    "w": 3
+   },
+   {
+    "a": "Ludsbury",
+    "b": "Stanpole",
+    "w": 3
+   }
+  ],
+  "slices": 10,
+  "method": "The most-named proper nouns in HathiTrust's per-page word counts (can include places). Two are linked when named on the same page 3+ times. Columns are tenths of the book."
+ }
+}

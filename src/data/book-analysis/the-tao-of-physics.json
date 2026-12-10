@@ -1,0 +1,846 @@
+{
+ "slug": "the-tao-of-physics",
+ "source": {
+  "name": "HathiTrust",
+  "id": "mdp.39015002348475",
+  "title": "The Tao of physics : an exploration of the parallels between modern physics and eastern mysticism /",
+  "url": "https://babel.hathitrust.org/cgi/pt?id=mdp.39015002348475",
+  "edition": "1975"
+ },
+ "method": "word-counts",
+ "auto": true,
+ "role": "page",
+ "label": null,
+ "words": 87814,
+ "sentences": 3856,
+ "pages": 320,
+ "hours_silent": 5.9,
+ "hours_aloud": 9.8,
+ "difficulty": {
+  "fk_grade": 12.7,
+  "words_per_sentence": 22.8,
+  "median_sentence": null,
+  "long_sentence_share": null,
+  "syllables_per_word": 1.64
+ },
+ "dialogue_share": null,
+ "generated": "2026-12-10",
+ "vocabulary": {
+  "unique_words": 5936,
+  "ttr_1000": 0.382,
+  "rare_share": 0.0362,
+  "distinctive": [
+   {
+    "w": "hadrons",
+    "n": 60
+   },
+   {
+    "w": "hexagrams",
+    "n": 15
+   },
+   {
+    "w": "suchness",
+    "n": 13
+   },
+   {
+    "w": "antiparticles",
+    "n": 14
+   },
+   {
+    "w": "submicroscopic",
+    "n": 8
+   },
+   {
+    "w": "interpenetration",
+    "n": 15
+   },
+   {
+    "w": "antiparticle",
+    "n": 15
+   },
+   {
+    "w": "trigrams",
+    "n": 17
+   },
+   {
+    "w": "pions",
+    "n": 15
+   },
+   {
+    "w": "subatomic",
+    "n": 108
+   },
+   {
+    "w": "mesons",
+    "n": 28
+   },
+   {
+    "w": "koans",
+    "n": 10
+   },
+   {
+    "w": "antiproton",
+    "n": 13
+   },
+   {
+    "w": "nucleons",
+    "n": 16
+   },
+   {
+    "w": "interrelation",
+    "n": 13
+   },
+   {
+    "w": "pion",
+    "n": 17
+   },
+   {
+    "w": "koan",
+    "n": 17
+   },
+   {
+    "w": "hadron",
+    "n": 65
+   },
+   {
+    "w": "mystics",
+    "n": 76
+   },
+   {
+    "w": "hexagram",
+    "n": 10
+   },
+   {
+    "w": "baryons",
+    "n": 8
+   },
+   {
+    "w": "meson",
+    "n": 13
+   },
+   {
+    "w": "regularities",
+    "n": 9
+   },
+   {
+    "w": "mysticism",
+    "n": 96
+   }
+  ],
+  "words_to_know": [
+   {
+    "w": "subatomic",
+    "n": 108
+   },
+   {
+    "w": "mysticism",
+    "n": 96
+   },
+   {
+    "w": "mystics",
+    "n": 76
+   },
+   {
+    "w": "hadron",
+    "n": 65
+   },
+   {
+    "w": "bootstrap",
+    "n": 59
+   },
+   {
+    "w": "relativistic",
+    "n": 57
+   },
+   {
+    "w": "opposites",
+    "n": 53
+   },
+   {
+    "w": "probabilities",
+    "n": 32
+   },
+   {
+    "w": "mesons",
+    "n": 28
+   },
+   {
+    "w": "photons",
+    "n": 27
+   },
+   {
+    "w": "nuclei",
+    "n": 27
+   },
+   {
+    "w": "protons",
+    "n": 25
+   },
+   {
+    "w": "manifestations",
+    "n": 25
+   },
+   {
+    "w": "quarks",
+    "n": 24
+   },
+   {
+    "w": "mechanistic",
+    "n": 24
+   },
+   {
+    "w": "velocities",
+    "n": 23
+   },
+   {
+    "w": "macroscopic",
+    "n": 23
+   },
+   {
+    "w": "sutra",
+    "n": 22
+   },
+   {
+    "w": "symmetries",
+    "n": 21
+   },
+   {
+    "w": "sages",
+    "n": 21
+   },
+   {
+    "w": "philosophies",
+    "n": 21
+   },
+   {
+    "w": "interplay",
+    "n": 21
+   },
+   {
+    "w": "emptiness",
+    "n": 21
+   },
+   {
+    "w": "neutrons",
+    "n": 19
+   },
+   {
+    "w": "formalism",
+    "n": 19
+   },
+   {
+    "w": "paradoxical",
+    "n": 18
+   },
+   {
+    "w": "curvature",
+    "n": 18
+   },
+   {
+    "w": "inseparable",
+    "n": 17
+   },
+   {
+    "w": "transcended",
+    "n": 16
+   },
+   {
+    "w": "quark",
+    "n": 15
+   }
+  ]
+ },
+ "arc": {
+  "points": [
+   0.757,
+   0.786,
+   0.749,
+   0.727,
+   0.67,
+   0.681,
+   0.542,
+   0.479,
+   0.398,
+   0.297,
+   0.112,
+   -0.044,
+   -0.241,
+   -0.365,
+   -0.539,
+   -0.578,
+   -0.646,
+   -0.784,
+   -0.877,
+   -0.822,
+   -0.681,
+   -0.557,
+   -0.395,
+   -0.212,
+   -0.009,
+   0.245,
+   0.624,
+   0.975,
+   1.239,
+   1.41,
+   1.705,
+   1.889,
+   1.978,
+   1.938,
+   1.8,
+   1.533,
+   1.236,
+   0.956,
+   0.625,
+   0.216,
+   -0.231,
+   -0.58,
+   -0.751,
+   -0.874,
+   -0.888,
+   -0.895,
+   -0.925,
+   -0.835,
+   -0.777,
+   -0.652,
+   -0.545,
+   -0.619,
+   -0.617,
+   -0.704,
+   -0.75,
+   -0.79,
+   -0.908,
+   -0.936,
+   -0.903,
+   -0.888,
+   -0.8,
+   -0.824,
+   -0.8,
+   -0.804,
+   -0.831,
+   -0.872,
+   -0.989,
+   -1.182,
+   -1.377,
+   -1.541,
+   -1.618,
+   -1.697,
+   -1.701,
+   -1.642,
+   -1.478,
+   -1.297,
+   -1.059,
+   -0.766,
+   -0.499,
+   -0.334,
+   -0.131,
+   0.022,
+   0.191,
+   0.312,
+   0.498,
+   0.669,
+   0.796,
+   0.931,
+   1.227,
+   1.458,
+   1.571,
+   1.595,
+   1.592,
+   1.527,
+   1.445,
+   1.361,
+   1.328,
+   1.153,
+   0.955,
+   0.862
+  ],
+  "chapter_marks": [],
+  "method": "VADER word sentiment on each page's word counts (no text), 100 equal slices, smoothed, z-scored"
+ },
+ "cast": {
+  "nodes": [
+   {
+    "id": "Eastern",
+    "mentions": 211,
+    "first_chapter": 1,
+    "by_chapter": [
+     52,
+     16,
+     6,
+     9,
+     26,
+     23,
+     17,
+     7,
+     15,
+     40
+    ]
+   },
+   {
+    "id": "Zen",
+    "mentions": 100,
+    "first_chapter": 1,
+    "by_chapter": [
+     10,
+     20,
+     0,
+     40,
+     1,
+     2,
+     0,
+     1,
+     0,
+     26
+    ]
+   },
+   {
+    "id": "Buddhism",
+    "mentions": 94,
+    "first_chapter": 1,
+    "by_chapter": [
+     8,
+     3,
+     12,
+     22,
+     7,
+     3,
+     4,
+     0,
+     0,
+     35
+    ]
+   },
+   {
+    "id": "Tao",
+    "mentions": 88,
+    "first_chapter": 1,
+    "by_chapter": [
+     10,
+     2,
+     0,
+     33,
+     3,
+     2,
+     13,
+     3,
+     11,
+     11
+    ]
+   },
+   {
+    "id": "Buddha",
+    "mentions": 54,
+    "first_chapter": 1,
+    "by_chapter": [
+     6,
+     1,
+     15,
+     14,
+     0,
+     1,
+     8,
+     0,
+     0,
+     9
+    ]
+   },
+   {
+    "id": "Einstein",
+    "mentions": 51,
+    "first_chapter": 2,
+    "by_chapter": [
+     0,
+     15,
+     1,
+     0,
+     0,
+     13,
+     13,
+     1,
+     0,
+     8
+    ]
+   },
+   {
+    "id": "Mahayana",
+    "mentions": 50,
+    "first_chapter": 3,
+    "by_chapter": [
+     0,
+     0,
+     6,
+     13,
+     3,
+     2,
+     0,
+     0,
+     0,
+     26
+    ]
+   },
+   {
+    "id": "Hinduism",
+    "mentions": 48,
+    "first_chapter": 1,
+    "by_chapter": [
+     3,
+     2,
+     27,
+     4,
+     0,
+     0,
+     2,
+     1,
+     1,
+     8
+    ]
+   },
+   {
+    "id": "York",
+    "mentions": 47,
+    "first_chapter": 1,
+    "by_chapter": [
+     1,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     1,
+     0,
+     45
+    ]
+   },
+   {
+    "id": "Suzuki",
+    "mentions": 43,
+    "first_chapter": 1,
+    "by_chapter": [
+     3,
+     4,
+     0,
+     4,
+     1,
+     5,
+     1,
+     0,
+     1,
+     24
+    ]
+   },
+   {
+    "id": "Ching",
+    "mentions": 43,
+    "first_chapter": 1,
+    "by_chapter": [
+     4,
+     1,
+     0,
+     11,
+     0,
+     0,
+     0,
+     1,
+     9,
+     17
+    ]
+   },
+   {
+    "id": "Chuang",
+    "mentions": 36,
+    "first_chapter": 1,
+    "by_chapter": [
+     2,
+     1,
+     0,
+     13,
+     2,
+     3,
+     1,
+     0,
+     0,
+     14
+    ]
+   }
+  ],
+  "edges": [
+   {
+    "a": "Buddhism",
+    "b": "Eastern",
+    "w": 25
+   },
+   {
+    "a": "Eastern",
+    "b": "Tao",
+    "w": 21
+   },
+   {
+    "a": "Ching",
+    "b": "Tao",
+    "w": 19
+   },
+   {
+    "a": "Buddhism",
+    "b": "Suzuki",
+    "w": 19
+   },
+   {
+    "a": "Buddhism",
+    "b": "Tao",
+    "w": 19
+   },
+   {
+    "a": "Buddhism",
+    "b": "Mahayana",
+    "w": 19
+   },
+   {
+    "a": "Eastern",
+    "b": "Zen",
+    "w": 18
+   },
+   {
+    "a": "Buddhism",
+    "b": "Zen",
+    "w": 16
+   },
+   {
+    "a": "Buddhism",
+    "b": "Hinduism",
+    "w": 16
+   },
+   {
+    "a": "Buddha",
+    "b": "Buddhism",
+    "w": 16
+   },
+   {
+    "a": "Suzuki",
+    "b": "Zen",
+    "w": 14
+   },
+   {
+    "a": "Buddha",
+    "b": "Eastern",
+    "w": 14
+   },
+   {
+    "a": "Chuang",
+    "b": "Tao",
+    "w": 14
+   },
+   {
+    "a": "Eastern",
+    "b": "Hinduism",
+    "w": 13
+   },
+   {
+    "a": "Eastern",
+    "b": "Suzuki",
+    "w": 13
+   },
+   {
+    "a": "Buddha",
+    "b": "Zen",
+    "w": 12
+   },
+   {
+    "a": "Mahayana",
+    "b": "Suzuki",
+    "w": 12
+   },
+   {
+    "a": "Ching",
+    "b": "Eastern",
+    "w": 11
+   },
+   {
+    "a": "Buddhism",
+    "b": "Ching",
+    "w": 11
+   },
+   {
+    "a": "Tao",
+    "b": "Zen",
+    "w": 11
+   },
+   {
+    "a": "Chuang",
+    "b": "Eastern",
+    "w": 10
+   },
+   {
+    "a": "Suzuki",
+    "b": "Tao",
+    "w": 10
+   },
+   {
+    "a": "Ching",
+    "b": "Zen",
+    "w": 10
+   },
+   {
+    "a": "Buddhism",
+    "b": "Chuang",
+    "w": 10
+   },
+   {
+    "a": "Buddha",
+    "b": "Tao",
+    "w": 9
+   },
+   {
+    "a": "Eastern",
+    "b": "Mahayana",
+    "w": 9
+   },
+   {
+    "a": "Eastern",
+    "b": "Einstein",
+    "w": 8
+   },
+   {
+    "a": "Buddha",
+    "b": "Hinduism",
+    "w": 8
+   },
+   {
+    "a": "Chuang",
+    "b": "Suzuki",
+    "w": 8
+   },
+   {
+    "a": "Buddha",
+    "b": "Suzuki",
+    "w": 7
+   },
+   {
+    "a": "Chuang",
+    "b": "Zen",
+    "w": 7
+   },
+   {
+    "a": "Ching",
+    "b": "Chuang",
+    "w": 7
+   },
+   {
+    "a": "Einstein",
+    "b": "Zen",
+    "w": 7
+   },
+   {
+    "a": "Buddha",
+    "b": "Mahayana",
+    "w": 7
+   },
+   {
+    "a": "Hinduism",
+    "b": "Tao",
+    "w": 7
+   },
+   {
+    "a": "Ching",
+    "b": "Suzuki",
+    "w": 7
+   },
+   {
+    "a": "Ching",
+    "b": "Hinduism",
+    "w": 6
+   },
+   {
+    "a": "Mahayana",
+    "b": "Zen",
+    "w": 6
+   },
+   {
+    "a": "Hinduism",
+    "b": "Zen",
+    "w": 5
+   },
+   {
+    "a": "Einstein",
+    "b": "Suzuki",
+    "w": 5
+   },
+   {
+    "a": "Hinduism",
+    "b": "Mahayana",
+    "w": 5
+   },
+   {
+    "a": "Hinduism",
+    "b": "Suzuki",
+    "w": 5
+   },
+   {
+    "a": "Chuang",
+    "b": "Hinduism",
+    "w": 5
+   },
+   {
+    "a": "Mahayana",
+    "b": "Tao",
+    "w": 5
+   },
+   {
+    "a": "Ching",
+    "b": "Einstein",
+    "w": 5
+   },
+   {
+    "a": "Ching",
+    "b": "Mahayana",
+    "w": 5
+   },
+   {
+    "a": "York",
+    "b": "Zen",
+    "w": 4
+   },
+   {
+    "a": "Buddha",
+    "b": "Ching",
+    "w": 4
+   },
+   {
+    "a": "Buddha",
+    "b": "Chuang",
+    "w": 4
+   },
+   {
+    "a": "Einstein",
+    "b": "Tao",
+    "w": 4
+   },
+   {
+    "a": "Buddhism",
+    "b": "Einstein",
+    "w": 4
+   },
+   {
+    "a": "Suzuki",
+    "b": "York",
+    "w": 3
+   },
+   {
+    "a": "Chuang",
+    "b": "Mahayana",
+    "w": 3
+   },
+   {
+    "a": "Einstein",
+    "b": "Mahayana",
+    "w": 3
+   },
+   {
+    "a": "Buddhism",
+    "b": "York",
+    "w": 3
+   }
+  ],
+  "slices": 10,
+  "method": "The most-named proper nouns in HathiTrust's per-page word counts (can include places). Two are linked when named on the same page 3+ times. Columns are tenths of the book."
+ }
+}

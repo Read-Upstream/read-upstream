@@ -1,0 +1,696 @@
+{
+ "slug": "tales-of-a-fourth-grade-nothing",
+ "source": {
+  "name": "HathiTrust",
+  "id": "pst.000055159494",
+  "title": "Tales of a fourth grade nothing /",
+  "url": "https://babel.hathitrust.org/cgi/pt?id=pst.000055159494",
+  "edition": "1972"
+ },
+ "method": "word-counts",
+ "auto": true,
+ "role": "page",
+ "label": null,
+ "words": 24378,
+ "sentences": 3274,
+ "pages": 127,
+ "hours_silent": 1.6,
+ "hours_aloud": 2.7,
+ "difficulty": {
+  "fk_grade": 2.0,
+  "words_per_sentence": 7.4,
+  "median_sentence": null,
+  "long_sentence_share": null,
+  "syllables_per_word": 1.25
+ },
+ "dialogue_share": null,
+ "generated": "2026-12-10",
+ "vocabulary": {
+  "unique_words": 2258,
+  "ttr_1000": 0.349,
+  "rare_share": 0.0148,
+  "distinctive": [
+   {
+    "w": "cooties",
+    "n": 11
+   },
+   {
+    "w": "hollered",
+    "n": 13
+   },
+   {
+    "w": "omelet",
+    "n": 9
+   },
+   {
+    "w": "whispered",
+    "n": 23
+   },
+   {
+    "w": "turtle",
+    "n": 52
+   },
+   {
+    "w": "chops",
+    "n": 10
+   },
+   {
+    "w": "booklet",
+    "n": 12
+   },
+   {
+    "w": "tummy",
+    "n": 9
+   },
+   {
+    "w": "suitcase",
+    "n": 11
+   },
+   {
+    "w": "shouted",
+    "n": 15
+   },
+   {
+    "w": "screamed",
+    "n": 12
+   },
+   {
+    "w": "yelled",
+    "n": 12
+   },
+   {
+    "w": "mother",
+    "n": 308
+   },
+   {
+    "w": "supper",
+    "n": 8
+   },
+   {
+    "w": "cereal",
+    "n": 8
+   },
+   {
+    "w": "poster",
+    "n": 20
+   },
+   {
+    "w": "laughed",
+    "n": 21
+   },
+   {
+    "w": "grabbed",
+    "n": 14
+   },
+   {
+    "w": "balloon",
+    "n": 9
+   },
+   {
+    "w": "cried",
+    "n": 16
+   },
+   {
+    "w": "elevator",
+    "n": 8
+   },
+   {
+    "w": "father",
+    "n": 162
+   },
+   {
+    "w": "teeth",
+    "n": 31
+   },
+   {
+    "w": "jumped",
+    "n": 14
+   }
+  ],
+  "words_to_know": [
+   {
+    "w": "hollered",
+    "n": 13
+   },
+   {
+    "w": "cooties",
+    "n": 11
+   },
+   {
+    "w": "omelet",
+    "n": 9
+   },
+   {
+    "w": "mugged",
+    "n": 6
+   },
+   {
+    "w": "loafers",
+    "n": 6
+   },
+   {
+    "w": "goldfish",
+    "n": 6
+   },
+   {
+    "w": "slurping",
+    "n": 5
+   },
+   {
+    "w": "monorail",
+    "n": 5
+   },
+   {
+    "w": "doggie",
+    "n": 5
+   },
+   {
+    "w": "birdie",
+    "n": 5
+   },
+   {
+    "w": "vroom",
+    "n": 4
+   },
+   {
+    "w": "pocketbook",
+    "n": 4
+   },
+   {
+    "w": "fangs",
+    "n": 4
+   },
+   {
+    "w": "tubman",
+    "n": 3
+   },
+   {
+    "w": "spanked",
+    "n": 3
+   },
+   {
+    "w": "puddles",
+    "n": 3
+   },
+   {
+    "w": "puddle",
+    "n": 3
+   },
+   {
+    "w": "omelets",
+    "n": 3
+   },
+   {
+    "w": "clapped",
+    "n": 3
+   },
+   {
+    "w": "castor",
+    "n": 3
+   }
+  ]
+ },
+ "arc": {
+  "points": [
+   1.916,
+   1.799,
+   1.721,
+   1.593,
+   1.425,
+   1.106,
+   0.937,
+   0.727,
+   0.519,
+   0.324,
+   0.009,
+   -0.365,
+   -0.753,
+   -1.118,
+   -1.427,
+   -1.844,
+   -2.102,
+   -2.256,
+   -2.345,
+   -2.178,
+   -1.993,
+   -1.747,
+   -1.383,
+   -1.143,
+   -0.823,
+   -0.61,
+   -0.564,
+   -0.654,
+   -0.895,
+   -1.061,
+   -1.162,
+   -1.344,
+   -1.382,
+   -1.375,
+   -1.317,
+   -1.105,
+   -0.753,
+   -0.34,
+   0.082,
+   0.491,
+   0.914,
+   1.281,
+   1.539,
+   1.685,
+   1.698,
+   1.646,
+   1.491,
+   1.22,
+   0.878,
+   0.557,
+   0.162,
+   -0.198,
+   -0.349,
+   -0.323,
+   -0.281,
+   -0.203,
+   0.031,
+   0.238,
+   0.419,
+   0.685,
+   0.974,
+   1.081,
+   1.073,
+   1.034,
+   1.033,
+   0.909,
+   0.888,
+   0.86,
+   0.803,
+   0.725,
+   0.642,
+   0.551,
+   0.465,
+   0.376,
+   0.299,
+   0.178,
+   0.075,
+   0.025,
+   -0.095,
+   -0.154,
+   -0.167,
+   -0.158,
+   -0.103,
+   -0.046,
+   0.044,
+   0.092,
+   -0.021,
+   0.036,
+   0.094,
+   0.02,
+   -0.081,
+   -0.198,
+   -0.263,
+   -0.345,
+   -0.422,
+   -0.335,
+   -0.39,
+   -0.469,
+   -0.42,
+   -0.317
+  ],
+  "chapter_marks": [],
+  "method": "VADER word sentiment on each page's word counts (no text), 100 equal slices, smoothed, z-scored"
+ },
+ "cast": {
+  "nodes": [
+   {
+    "id": "Fudge",
+    "mentions": 413,
+    "first_chapter": 1,
+    "by_chapter": [
+     36,
+     47,
+     42,
+     43,
+     44,
+     36,
+     15,
+     54,
+     44,
+     52
+    ]
+   },
+   {
+    "id": "Peter",
+    "mentions": 96,
+    "first_chapter": 1,
+    "by_chapter": [
+     7,
+     8,
+     9,
+     9,
+     13,
+     13,
+     5,
+     10,
+     5,
+     17
+    ]
+   },
+   {
+    "id": "Sheila",
+    "mentions": 88,
+    "first_chapter": 1,
+    "by_chapter": [
+     1,
+     0,
+     33,
+     11,
+     0,
+     14,
+     29,
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "id": "Jimmy",
+    "mentions": 68,
+    "first_chapter": 1,
+    "by_chapter": [
+     5,
+     0,
+     22,
+     3,
+     2,
+     9,
+     24,
+     0,
+     1,
+     2
+    ]
+   },
+   {
+    "id": "Yarby",
+    "mentions": 37,
+    "first_chapter": 1,
+    "by_chapter": [
+     7,
+     29,
+     0,
+     0,
+     0,
+     0,
+     0,
+     1,
+     0,
+     0
+    ]
+   },
+   {
+    "id": "Hatcher",
+    "mentions": 35,
+    "first_chapter": 1,
+    "by_chapter": [
+     2,
+     3,
+     5,
+     4,
+     2,
+     1,
+     3,
+     13,
+     0,
+     2
+    ]
+   },
+   {
+    "id": "Jennie",
+    "mentions": 33,
+    "first_chapter": 4,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     10,
+     22,
+     0,
+     1,
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "id": "Janet",
+    "mentions": 30,
+    "first_chapter": 8,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     29,
+     1,
+     0
+    ]
+   },
+   {
+    "id": "Berman",
+    "mentions": 29,
+    "first_chapter": 5,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     0,
+     6,
+     23,
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "id": "Fudgie",
+    "mentions": 28,
+    "first_chapter": 1,
+    "by_chapter": [
+     1,
+     7,
+     9,
+     2,
+     1,
+     3,
+     1,
+     0,
+     1,
+     3
+    ]
+   },
+   {
+    "id": "Vincent",
+    "mentions": 28,
+    "first_chapter": 8,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     27,
+     1,
+     0
+    ]
+   },
+   {
+    "id": "Grandma",
+    "mentions": 26,
+    "first_chapter": 1,
+    "by_chapter": [
+     2,
+     2,
+     0,
+     15,
+     3,
+     0,
+     0,
+     0,
+     0,
+     4
+    ]
+   }
+  ],
+  "edges": [
+   {
+    "a": "Fudge",
+    "b": "Peter",
+    "w": 56
+   },
+   {
+    "a": "Fudge",
+    "b": "Hatcher",
+    "w": 22
+   },
+   {
+    "a": "Fudge",
+    "b": "Fudgie",
+    "w": 21
+   },
+   {
+    "a": "Jimmy",
+    "b": "Sheila",
+    "w": 16
+   },
+   {
+    "a": "Hatcher",
+    "b": "Peter",
+    "w": 14
+   },
+   {
+    "a": "Jimmy",
+    "b": "Peter",
+    "w": 13
+   },
+   {
+    "a": "Fudge",
+    "b": "Jimmy",
+    "w": 13
+   },
+   {
+    "a": "Fudge",
+    "b": "Grandma",
+    "w": 12
+   },
+   {
+    "a": "Fudgie",
+    "b": "Peter",
+    "w": 12
+   },
+   {
+    "a": "Fudge",
+    "b": "Jennie",
+    "w": 11
+   },
+   {
+    "a": "Fudge",
+    "b": "Yarby",
+    "w": 10
+   },
+   {
+    "a": "Peter",
+    "b": "Sheila",
+    "w": 10
+   },
+   {
+    "a": "Fudge",
+    "b": "Sheila",
+    "w": 10
+   },
+   {
+    "a": "Fudge",
+    "b": "Janet",
+    "w": 10
+   },
+   {
+    "a": "Grandma",
+    "b": "Jennie",
+    "w": 8
+   },
+   {
+    "a": "Fudge",
+    "b": "Vincent",
+    "w": 8
+   },
+   {
+    "a": "Berman",
+    "b": "Fudge",
+    "w": 7
+   },
+   {
+    "a": "Hatcher",
+    "b": "Janet",
+    "w": 7
+   },
+   {
+    "a": "Janet",
+    "b": "Vincent",
+    "w": 7
+   },
+   {
+    "a": "Jennie",
+    "b": "Peter",
+    "w": 6
+   },
+   {
+    "a": "Peter",
+    "b": "Vincent",
+    "w": 6
+   },
+   {
+    "a": "Grandma",
+    "b": "Peter",
+    "w": 5
+   },
+   {
+    "a": "Fudgie",
+    "b": "Hatcher",
+    "w": 5
+   },
+   {
+    "a": "Fudgie",
+    "b": "Sheila",
+    "w": 5
+   },
+   {
+    "a": "Fudgie",
+    "b": "Jimmy",
+    "w": 5
+   },
+   {
+    "a": "Berman",
+    "b": "Peter",
+    "w": 5
+   },
+   {
+    "a": "Janet",
+    "b": "Peter",
+    "w": 5
+   },
+   {
+    "a": "Hatcher",
+    "b": "Vincent",
+    "w": 5
+   },
+   {
+    "a": "Hatcher",
+    "b": "Jimmy",
+    "w": 4
+   },
+   {
+    "a": "Peter",
+    "b": "Yarby",
+    "w": 4
+   },
+   {
+    "a": "Hatcher",
+    "b": "Yarby",
+    "w": 4
+   },
+   {
+    "a": "Hatcher",
+    "b": "Sheila",
+    "w": 3
+   },
+   {
+    "a": "Fudgie",
+    "b": "Grandma",
+    "w": 3
+   }
+  ],
+  "slices": 10,
+  "method": "The most-named proper nouns in HathiTrust's per-page word counts (can include places). Two are linked when named on the same page 3+ times. Columns are tenths of the book."
+ }
+}

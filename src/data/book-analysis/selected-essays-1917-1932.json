@@ -1,0 +1,766 @@
+{
+ "slug": "selected-essays-1917-1932",
+ "source": {
+  "name": "HathiTrust",
+  "id": "mdp.39015035319543",
+  "title": "Selected essays, 1917-1932 /",
+  "url": "https://babel.hathitrust.org/cgi/pt?id=mdp.39015035319543",
+  "edition": "1932"
+ },
+ "method": "word-counts",
+ "auto": true,
+ "role": "page",
+ "label": null,
+ "words": 138194,
+ "sentences": 5494,
+ "pages": 448,
+ "hours_silent": 9.2,
+ "hours_aloud": 15.4,
+ "difficulty": {
+  "fk_grade": 12.3,
+  "words_per_sentence": 25.2,
+  "median_sentence": null,
+  "long_sentence_share": null,
+  "syllables_per_word": 1.53
+ },
+ "dialogue_share": null,
+ "generated": "2026-12-10",
+ "vocabulary": {
+  "unique_words": 12234,
+  "ttr_1000": 0.421,
+  "rare_share": 0.0484,
+  "distinctive": [
+   {
+    "w": "profounder",
+    "n": 9
+   },
+   {
+    "w": "versification",
+    "n": 22
+   },
+   {
+    "w": "dramatists",
+    "n": 49
+   },
+   {
+    "w": "cruder",
+    "n": 8
+   },
+   {
+    "w": "humours",
+    "n": 11
+   },
+   {
+    "w": "dramatist",
+    "n": 43
+   },
+   {
+    "w": "erudition",
+    "n": 15
+   },
+   {
+    "w": "bombast",
+    "n": 10
+   },
+   {
+    "w": "personages",
+    "n": 10
+   },
+   {
+    "w": "simile",
+    "n": 10
+   },
+   {
+    "w": "invective",
+    "n": 8
+   },
+   {
+    "w": "quando",
+    "n": 8
+   },
+   {
+    "w": "philosophic",
+    "n": 8
+   },
+   {
+    "w": "humanists",
+    "n": 10
+   },
+   {
+    "w": "tragedies",
+    "n": 47
+   },
+   {
+    "w": "sensibility",
+    "n": 37
+   },
+   {
+    "w": "mediaeval",
+    "n": 14
+   },
+   {
+    "w": "melodrama",
+    "n": 22
+   },
+   {
+    "w": "humanist",
+    "n": 23
+   },
+   {
+    "w": "melodramatic",
+    "n": 17
+   },
+   {
+    "w": "impersonal",
+    "n": 15
+   },
+   {
+    "w": "universality",
+    "n": 9
+   },
+   {
+    "w": "labours",
+    "n": 8
+   },
+   {
+    "w": "humanistic",
+    "n": 12
+   }
+  ],
+  "words_to_know": [
+   {
+    "w": "dramatists",
+    "n": 49
+   },
+   {
+    "w": "tragedies",
+    "n": 47
+   },
+   {
+    "w": "dramatist",
+    "n": 43
+   },
+   {
+    "w": "sensibility",
+    "n": 37
+   },
+   {
+    "w": "humanist",
+    "n": 23
+   },
+   {
+    "w": "dogma",
+    "n": 23
+   },
+   {
+    "w": "melodrama",
+    "n": 22
+   },
+   {
+    "w": "melodramatic",
+    "n": 17
+   },
+   {
+    "w": "allegory",
+    "n": 17
+   },
+   {
+    "w": "metaphysical",
+    "n": 16
+   },
+   {
+    "w": "impersonal",
+    "n": 15
+   },
+   {
+    "w": "erudition",
+    "n": 15
+   },
+   {
+    "w": "epoch",
+    "n": 15
+   },
+   {
+    "w": "mediaeval",
+    "n": 14
+   },
+   {
+    "w": "prejudices",
+    "n": 13
+   },
+   {
+    "w": "humanistic",
+    "n": 12
+   },
+   {
+    "w": "liturgy",
+    "n": 11
+   },
+   {
+    "w": "humours",
+    "n": 11
+   },
+   {
+    "w": "vices",
+    "n": 10
+   },
+   {
+    "w": "unconsciously",
+    "n": 10
+   },
+   {
+    "w": "simile",
+    "n": 10
+   },
+   {
+    "w": "personages",
+    "n": 10
+   },
+   {
+    "w": "ingenuity",
+    "n": 10
+   },
+   {
+    "w": "humanists",
+    "n": 10
+   },
+   {
+    "w": "damnation",
+    "n": 10
+   },
+   {
+    "w": "cynicism",
+    "n": 10
+   },
+   {
+    "w": "bombast",
+    "n": 10
+   },
+   {
+    "w": "universality",
+    "n": 9
+   },
+   {
+    "w": "skilful",
+    "n": 9
+   },
+   {
+    "w": "conversational",
+    "n": 9
+   }
+  ]
+ },
+ "arc": {
+  "points": [
+   -0.815,
+   -0.69,
+   -0.631,
+   -0.546,
+   -0.476,
+   -0.401,
+   -0.229,
+   -0.151,
+   -0.173,
+   -0.371,
+   -0.604,
+   -0.826,
+   -1.112,
+   -1.415,
+   -1.69,
+   -1.986,
+   -2.16,
+   -2.276,
+   -2.164,
+   -2.008,
+   -1.832,
+   -1.651,
+   -1.468,
+   -1.265,
+   -1.074,
+   -0.93,
+   -0.785,
+   -0.7,
+   -0.672,
+   -0.638,
+   -0.569,
+   -0.518,
+   -0.563,
+   -0.615,
+   -0.744,
+   -0.823,
+   -0.932,
+   -1.018,
+   -1.103,
+   -1.156,
+   -1.085,
+   -0.823,
+   -0.571,
+   -0.216,
+   0.074,
+   0.352,
+   0.681,
+   1.002,
+   1.28,
+   1.429,
+   1.44,
+   1.521,
+   1.567,
+   1.619,
+   1.68,
+   1.658,
+   1.592,
+   1.529,
+   1.492,
+   1.428,
+   1.291,
+   1.116,
+   0.946,
+   0.75,
+   0.591,
+   0.486,
+   0.364,
+   0.284,
+   0.266,
+   0.219,
+   0.193,
+   0.174,
+   0.223,
+   0.246,
+   0.257,
+   0.312,
+   0.288,
+   0.286,
+   0.309,
+   0.389,
+   0.478,
+   0.558,
+   0.669,
+   0.732,
+   0.725,
+   0.75,
+   0.699,
+   0.688,
+   0.633,
+   0.568,
+   0.451,
+   0.373,
+   0.366,
+   0.421,
+   0.531,
+   0.736,
+   0.795,
+   0.872,
+   0.964,
+   1.132
+  ],
+  "chapter_marks": [],
+  "method": "VADER word sentiment on each page's word counts (no text), 100 equal slices, smoothed, z-scored"
+ },
+ "cast": {
+  "nodes": [
+   {
+    "id": "Shakespeare",
+    "mentions": 364,
+    "first_chapter": 1,
+    "by_chapter": [
+     38,
+     31,
+     149,
+     40,
+     64,
+     16,
+     13,
+     0,
+     2,
+     11
+    ]
+   },
+   {
+    "id": "Dante",
+    "mentions": 213,
+    "first_chapter": 1,
+    "by_chapter": [
+     3,
+     6,
+     26,
+     2,
+     54,
+     105,
+     6,
+     3,
+     6,
+     2
+    ]
+   },
+   {
+    "id": "Seneca",
+    "mentions": 186,
+    "first_chapter": 1,
+    "by_chapter": [
+     1,
+     144,
+     40,
+     0,
+     1,
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "id": "Jonson",
+    "mentions": 135,
+    "first_chapter": 1,
+    "by_chapter": [
+     9,
+     4,
+     0,
+     96,
+     15,
+     2,
+     9,
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "id": "Elizabethan",
+    "mentions": 135,
+    "first_chapter": 1,
+    "by_chapter": [
+     14,
+     33,
+     46,
+     27,
+     9,
+     3,
+     3,
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "id": "Dryden",
+    "mentions": 91,
+    "first_chapter": 1,
+    "by_chapter": [
+     11,
+     8,
+     1,
+     1,
+     2,
+     5,
+     62,
+     0,
+     0,
+     1
+    ]
+   },
+   {
+    "id": "Arnold",
+    "mentions": 89,
+    "first_chapter": 1,
+    "by_chapter": [
+     3,
+     0,
+     0,
+     0,
+     1,
+     1,
+     3,
+     1,
+     78,
+     2
+    ]
+   },
+   {
+    "id": "Marlowe",
+    "mentions": 84,
+    "first_chapter": 1,
+    "by_chapter": [
+     4,
+     8,
+     38,
+     19,
+     12,
+     1,
+     2,
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "id": "Middleton",
+    "mentions": 81,
+    "first_chapter": 1,
+    "by_chapter": [
+     1,
+     1,
+     5,
+     59,
+     12,
+     1,
+     0,
+     1,
+     0,
+     1
+    ]
+   },
+   {
+    "id": "Massinger",
+    "mentions": 78,
+    "first_chapter": 2,
+    "by_chapter": [
+     0,
+     3,
+     0,
+     1,
+     74,
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "id": "England",
+    "mentions": 76,
+    "first_chapter": 1,
+    "by_chapter": [
+     2,
+     5,
+     10,
+     0,
+     5,
+     1,
+     4,
+     40,
+     5,
+     4
+    ]
+   },
+   {
+    "id": "Baudelaire",
+    "mentions": 65,
+    "first_chapter": 1,
+    "by_chapter": [
+     2,
+     0,
+     0,
+     0,
+     0,
+     2,
+     2,
+     26,
+     33,
+     0
+    ]
+   }
+  ],
+  "edges": [
+   {
+    "a": "Elizabethan",
+    "b": "Shakespeare",
+    "w": 37
+   },
+   {
+    "a": "Dante",
+    "b": "Shakespeare",
+    "w": 29
+   },
+   {
+    "a": "Elizabethan",
+    "b": "Seneca",
+    "w": 28
+   },
+   {
+    "a": "Jonson",
+    "b": "Shakespeare",
+    "w": 28
+   },
+   {
+    "a": "Marlowe",
+    "b": "Shakespeare",
+    "w": 26
+   },
+   {
+    "a": "Seneca",
+    "b": "Shakespeare",
+    "w": 24
+   },
+   {
+    "a": "Middleton",
+    "b": "Shakespeare",
+    "w": 22
+   },
+   {
+    "a": "Jonson",
+    "b": "Marlowe",
+    "w": 21
+   },
+   {
+    "a": "Elizabethan",
+    "b": "Jonson",
+    "w": 16
+   },
+   {
+    "a": "Elizabethan",
+    "b": "Marlowe",
+    "w": 14
+   },
+   {
+    "a": "Elizabethan",
+    "b": "Middleton",
+    "w": 14
+   },
+   {
+    "a": "Massinger",
+    "b": "Shakespeare",
+    "w": 13
+   },
+   {
+    "a": "Jonson",
+    "b": "Middleton",
+    "w": 12
+   },
+   {
+    "a": "Elizabethan",
+    "b": "England",
+    "w": 10
+   },
+   {
+    "a": "Dryden",
+    "b": "Shakespeare",
+    "w": 8
+   },
+   {
+    "a": "Dryden",
+    "b": "Jonson",
+    "w": 8
+   },
+   {
+    "a": "Dante",
+    "b": "Seneca",
+    "w": 7
+   },
+   {
+    "a": "Marlowe",
+    "b": "Seneca",
+    "w": 7
+   },
+   {
+    "a": "England",
+    "b": "Seneca",
+    "w": 7
+   },
+   {
+    "a": "England",
+    "b": "Shakespeare",
+    "w": 6
+   },
+   {
+    "a": "Marlowe",
+    "b": "Middleton",
+    "w": 6
+   },
+   {
+    "a": "Marlowe",
+    "b": "Massinger",
+    "w": 6
+   },
+   {
+    "a": "Jonson",
+    "b": "Massinger",
+    "w": 6
+   },
+   {
+    "a": "Massinger",
+    "b": "Middleton",
+    "w": 6
+   },
+   {
+    "a": "Dryden",
+    "b": "Elizabethan",
+    "w": 5
+   },
+   {
+    "a": "Dante",
+    "b": "Elizabethan",
+    "w": 5
+   },
+   {
+    "a": "Elizabethan",
+    "b": "Massinger",
+    "w": 5
+   },
+   {
+    "a": "Dante",
+    "b": "Jonson",
+    "w": 4
+   },
+   {
+    "a": "Dante",
+    "b": "Marlowe",
+    "w": 4
+   },
+   {
+    "a": "Jonson",
+    "b": "Seneca",
+    "w": 4
+   },
+   {
+    "a": "Baudelaire",
+    "b": "Dante",
+    "w": 4
+   },
+   {
+    "a": "Arnold",
+    "b": "Shakespeare",
+    "w": 3
+   },
+   {
+    "a": "Baudelaire",
+    "b": "Dryden",
+    "w": 3
+   },
+   {
+    "a": "Massinger",
+    "b": "Seneca",
+    "w": 3
+   },
+   {
+    "a": "Dryden",
+    "b": "Marlowe",
+    "w": 3
+   },
+   {
+    "a": "England",
+    "b": "Marlowe",
+    "w": 3
+   },
+   {
+    "a": "England",
+    "b": "Massinger",
+    "w": 3
+   },
+   {
+    "a": "Dante",
+    "b": "Dryden",
+    "w": 3
+   },
+   {
+    "a": "Dante",
+    "b": "England",
+    "w": 3
+   }
+  ],
+  "slices": 10,
+  "method": "The most-named proper nouns in HathiTrust's per-page word counts (can include places). Two are linked when named on the same page 3+ times. Columns are tenths of the book."
+ }
+}

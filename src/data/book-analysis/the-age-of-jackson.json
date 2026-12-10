@@ -1,0 +1,901 @@
+{
+ "slug": "the-age-of-jackson",
+ "source": {
+  "name": "HathiTrust",
+  "id": "uc1.b3911524",
+  "title": "The age of Jackson.",
+  "url": "https://babel.hathitrust.org/cgi/pt?id=uc1.b3911524",
+  "edition": "1945"
+ },
+ "method": "word-counts",
+ "auto": true,
+ "role": "page",
+ "label": null,
+ "words": 225499,
+ "sentences": 11401,
+ "pages": 585,
+ "hours_silent": 15.0,
+ "hours_aloud": 25.1,
+ "difficulty": {
+  "fk_grade": 11.6,
+  "words_per_sentence": 19.8,
+  "median_sentence": null,
+  "long_sentence_share": null,
+  "syllables_per_word": 1.65
+ },
+ "dialogue_share": null,
+ "generated": "2026-12-10",
+ "vocabulary": {
+  "unique_words": 15530,
+  "ttr_1000": 0.484,
+  "rare_share": 0.0551,
+  "distinctive": [
+   {
+    "w": "recharter",
+    "n": 26
+   },
+   {
+    "w": "priestcraft",
+    "n": 14
+   },
+   {
+    "w": "industrialism",
+    "n": 35
+   },
+   {
+    "w": "anticlericalism",
+    "n": 10
+   },
+   {
+    "w": "antislavery",
+    "n": 46
+   },
+   {
+    "w": "workingman",
+    "n": 19
+   },
+   {
+    "w": "transcendentalists",
+    "n": 11
+   },
+   {
+    "w": "agrarianism",
+    "n": 8
+   },
+   {
+    "w": "specie",
+    "n": 73
+   },
+   {
+    "w": "proslavery",
+    "n": 10
+   },
+   {
+    "w": "laboring",
+    "n": 67
+   },
+   {
+    "w": "passim",
+    "n": 16
+   },
+   {
+    "w": "pamphleteer",
+    "n": 8
+   },
+   {
+    "w": "doctrinaire",
+    "n": 11
+   },
+   {
+    "w": "transcendentalism",
+    "n": 9
+   },
+   {
+    "w": "majoritarian",
+    "n": 10
+   },
+   {
+    "w": "despotism",
+    "n": 25
+   },
+   {
+    "w": "moneyed",
+    "n": 22
+   },
+   {
+    "w": "abolitionism",
+    "n": 8
+   },
+   {
+    "w": "radicalism",
+    "n": 52
+   },
+   {
+    "w": "aristocracy",
+    "n": 105
+   },
+   {
+    "w": "slaveholders",
+    "n": 10
+   },
+   {
+    "w": "journeymen",
+    "n": 11
+   },
+   {
+    "w": "invective",
+    "n": 15
+   }
+  ],
+  "words_to_know": [
+   {
+    "w": "aristocracy",
+    "n": 105
+   },
+   {
+    "w": "specie",
+    "n": 73
+   },
+   {
+    "w": "laboring",
+    "n": 67
+   },
+   {
+    "w": "radicalism",
+    "n": 52
+   },
+   {
+    "w": "antislavery",
+    "n": 46
+   },
+   {
+    "w": "thirties",
+    "n": 38
+   },
+   {
+    "w": "doctrines",
+    "n": 36
+   },
+   {
+    "w": "exclaimed",
+    "n": 35
+   },
+   {
+    "w": "monopolies",
+    "n": 26
+   },
+   {
+    "w": "majorities",
+    "n": 26
+   },
+   {
+    "w": "laborer",
+    "n": 25
+   },
+   {
+    "w": "despotism",
+    "n": 25
+   },
+   {
+    "w": "agitation",
+    "n": 25
+   },
+   {
+    "w": "laborers",
+    "n": 24
+   },
+   {
+    "w": "moneyed",
+    "n": 22
+   },
+   {
+    "w": "forties",
+    "n": 22
+   },
+   {
+    "w": "ardent",
+    "n": 20
+   },
+   {
+    "w": "charters",
+    "n": 19
+   },
+   {
+    "w": "nullification",
+    "n": 18
+   },
+   {
+    "w": "ordinarily",
+    "n": 17
+   },
+   {
+    "w": "orator",
+    "n": 17
+   },
+   {
+    "w": "planters",
+    "n": 16
+   },
+   {
+    "w": "misgivings",
+    "n": 16
+   },
+   {
+    "w": "indignation",
+    "n": 16
+   },
+   {
+    "w": "abolitionists",
+    "n": 16
+   },
+   {
+    "w": "invective",
+    "n": 15
+   },
+   {
+    "w": "ascendancy",
+    "n": 15
+   },
+   {
+    "w": "speculators",
+    "n": 14
+   },
+   {
+    "w": "reformers",
+    "n": 14
+   },
+   {
+    "w": "laissez",
+    "n": 14
+   }
+  ]
+ },
+ "arc": {
+  "points": [
+   1.074,
+   1.113,
+   1.121,
+   1.084,
+   1.067,
+   0.97,
+   1.028,
+   1.129,
+   1.165,
+   1.146,
+   1.075,
+   0.946,
+   0.841,
+   0.711,
+   0.587,
+   0.338,
+   -0.018,
+   -0.315,
+   -0.526,
+   -0.718,
+   -0.755,
+   -0.777,
+   -0.808,
+   -0.768,
+   -0.616,
+   -0.333,
+   -0.074,
+   0.068,
+   0.239,
+   0.336,
+   0.434,
+   0.534,
+   0.476,
+   0.31,
+   0.062,
+   -0.204,
+   -0.37,
+   -0.604,
+   -0.897,
+   -1.194,
+   -1.421,
+   -1.508,
+   -1.489,
+   -1.404,
+   -1.285,
+   -1.175,
+   -1.01,
+   -0.769,
+   -0.478,
+   -0.191,
+   0.083,
+   0.286,
+   0.447,
+   0.611,
+   0.779,
+   0.93,
+   1.088,
+   1.184,
+   1.184,
+   1.095,
+   1.041,
+   0.949,
+   0.822,
+   0.71,
+   0.668,
+   0.515,
+   0.349,
+   0.21,
+   0.155,
+   0.009,
+   -0.031,
+   -0.089,
+   -0.272,
+   -0.583,
+   -0.838,
+   -1.0,
+   -1.127,
+   -1.279,
+   -1.308,
+   -1.461,
+   -1.623,
+   -1.686,
+   -1.704,
+   -1.62,
+   -1.622,
+   -1.628,
+   -1.557,
+   -1.471,
+   -1.182,
+   -0.796,
+   -0.383,
+   0.071,
+   0.461,
+   0.869,
+   1.281,
+   1.575,
+   1.805,
+   1.918,
+   1.989,
+   2.03
+  ],
+  "chapter_marks": [],
+  "method": "VADER word sentiment on each page's word counts (no text), 100 equal slices, smoothed, z-scored"
+ },
+ "cast": {
+  "nodes": [
+   {
+    "id": "York",
+    "mentions": 739,
+    "first_chapter": 1,
+    "by_chapter": [
+     20,
+     23,
+     27,
+     79,
+     66,
+     53,
+     35,
+     54,
+     59,
+     323
+    ]
+   },
+   {
+    "id": "Van",
+    "mentions": 729,
+    "first_chapter": 1,
+    "by_chapter": [
+     74,
+     88,
+     25,
+     75,
+     87,
+     50,
+     21,
+     119,
+     135,
+     55
+    ]
+   },
+   {
+    "id": "Buren",
+    "mentions": 708,
+    "first_chapter": 1,
+    "by_chapter": [
+     73,
+     88,
+     25,
+     74,
+     87,
+     42,
+     21,
+     116,
+     130,
+     52
+    ]
+   },
+   {
+    "id": "Jackson",
+    "mentions": 670,
+    "first_chapter": 1,
+    "by_chapter": [
+     104,
+     176,
+     60,
+     52,
+     36,
+     32,
+     32,
+     31,
+     50,
+     97
+    ]
+   },
+   {
+    "id": "Boston",
+    "mentions": 458,
+    "first_chapter": 1,
+    "by_chapter": [
+     6,
+     15,
+     44,
+     50,
+     45,
+     41,
+     42,
+     10,
+     7,
+     198
+    ]
+   },
+   {
+    "id": "John",
+    "mentions": 392,
+    "first_chapter": 1,
+    "by_chapter": [
+     45,
+     32,
+     22,
+     31,
+     28,
+     22,
+     24,
+     38,
+     57,
+     93
+    ]
+   },
+   {
+    "id": "Bancroft",
+    "mentions": 265,
+    "first_chapter": 1,
+    "by_chapter": [
+     8,
+     5,
+     59,
+     27,
+     20,
+     12,
+     52,
+     30,
+     29,
+     23
+    ]
+   },
+   {
+    "id": "Calhoun",
+    "mentions": 256,
+    "first_chapter": 1,
+    "by_chapter": [
+     24,
+     20,
+     4,
+     9,
+     55,
+     2,
+     2,
+     93,
+     24,
+     23
+    ]
+   },
+   {
+    "id": "Washington",
+    "mentions": 249,
+    "first_chapter": 1,
+    "by_chapter": [
+     23,
+     42,
+     20,
+     20,
+     37,
+     11,
+     14,
+     17,
+     9,
+     56
+    ]
+   },
+   {
+    "id": "William",
+    "mentions": 240,
+    "first_chapter": 1,
+    "by_chapter": [
+     13,
+     21,
+     15,
+     34,
+     28,
+     15,
+     10,
+     14,
+     10,
+     80
+    ]
+   },
+   {
+    "id": "Wright",
+    "mentions": 231,
+    "first_chapter": 1,
+    "by_chapter": [
+     4,
+     21,
+     5,
+     33,
+     22,
+     9,
+     6,
+     42,
+     65,
+     24
+    ]
+   },
+   {
+    "id": "Benton",
+    "mentions": 222,
+    "first_chapter": 1,
+    "by_chapter": [
+     15,
+     59,
+     24,
+     13,
+     19,
+     9,
+     10,
+     13,
+     36,
+     24
+    ]
+   }
+  ],
+  "edges": [
+   {
+    "a": "Buren",
+    "b": "Van",
+    "w": 247
+   },
+   {
+    "a": "Jackson",
+    "b": "Van",
+    "w": 147
+   },
+   {
+    "a": "Buren",
+    "b": "Jackson",
+    "w": 143
+   },
+   {
+    "a": "Van",
+    "b": "York",
+    "w": 141
+   },
+   {
+    "a": "Buren",
+    "b": "York",
+    "w": 137
+   },
+   {
+    "a": "John",
+    "b": "York",
+    "w": 127
+   },
+   {
+    "a": "John",
+    "b": "Van",
+    "w": 126
+   },
+   {
+    "a": "Jackson",
+    "b": "York",
+    "w": 124
+   },
+   {
+    "a": "Buren",
+    "b": "John",
+    "w": 124
+   },
+   {
+    "a": "Jackson",
+    "b": "John",
+    "w": 115
+   },
+   {
+    "a": "Boston",
+    "b": "York",
+    "w": 91
+   },
+   {
+    "a": "William",
+    "b": "York",
+    "w": 89
+   },
+   {
+    "a": "Jackson",
+    "b": "Washington",
+    "w": 88
+   },
+   {
+    "a": "Jackson",
+    "b": "William",
+    "w": 84
+   },
+   {
+    "a": "Washington",
+    "b": "York",
+    "w": 83
+   },
+   {
+    "a": "John",
+    "b": "William",
+    "w": 83
+   },
+   {
+    "a": "Van",
+    "b": "Washington",
+    "w": 80
+   },
+   {
+    "a": "Buren",
+    "b": "Washington",
+    "w": 78
+   },
+   {
+    "a": "John",
+    "b": "Washington",
+    "w": 74
+   },
+   {
+    "a": "Van",
+    "b": "William",
+    "w": 74
+   },
+   {
+    "a": "Boston",
+    "b": "Jackson",
+    "w": 73
+   },
+   {
+    "a": "Buren",
+    "b": "William",
+    "w": 73
+   },
+   {
+    "a": "Wright",
+    "b": "York",
+    "w": 72
+   },
+   {
+    "a": "Benton",
+    "b": "Van",
+    "w": 70
+   },
+   {
+    "a": "Benton",
+    "b": "Jackson",
+    "w": 70
+   },
+   {
+    "a": "Boston",
+    "b": "John",
+    "w": 70
+   },
+   {
+    "a": "Benton",
+    "b": "Buren",
+    "w": 69
+   },
+   {
+    "a": "Boston",
+    "b": "Van",
+    "w": 68
+   },
+   {
+    "a": "Boston",
+    "b": "Buren",
+    "w": 66
+   },
+   {
+    "a": "Boston",
+    "b": "Washington",
+    "w": 65
+   },
+   {
+    "a": "Van",
+    "b": "Wright",
+    "w": 64
+   },
+   {
+    "a": "Buren",
+    "b": "Wright",
+    "w": 64
+   },
+   {
+    "a": "Bancroft",
+    "b": "Van",
+    "w": 60
+   },
+   {
+    "a": "Bancroft",
+    "b": "Buren",
+    "w": 60
+   },
+   {
+    "a": "Boston",
+    "b": "William",
+    "w": 58
+   },
+   {
+    "a": "Calhoun",
+    "b": "Van",
+    "w": 58
+   },
+   {
+    "a": "Buren",
+    "b": "Calhoun",
+    "w": 58
+   },
+   {
+    "a": "Bancroft",
+    "b": "York",
+    "w": 55
+   },
+   {
+    "a": "Washington",
+    "b": "William",
+    "w": 53
+   },
+   {
+    "a": "John",
+    "b": "Wright",
+    "w": 53
+   },
+   {
+    "a": "Calhoun",
+    "b": "John",
+    "w": 53
+   },
+   {
+    "a": "Benton",
+    "b": "John",
+    "w": 49
+   },
+   {
+    "a": "Bancroft",
+    "b": "Boston",
+    "w": 48
+   },
+   {
+    "a": "Benton",
+    "b": "York",
+    "w": 46
+   },
+   {
+    "a": "Bancroft",
+    "b": "Jackson",
+    "w": 46
+   },
+   {
+    "a": "Calhoun",
+    "b": "Jackson",
+    "w": 46
+   },
+   {
+    "a": "Jackson",
+    "b": "Wright",
+    "w": 45
+   },
+   {
+    "a": "Calhoun",
+    "b": "York",
+    "w": 42
+   },
+   {
+    "a": "Bancroft",
+    "b": "John",
+    "w": 39
+   },
+   {
+    "a": "Bancroft",
+    "b": "Washington",
+    "w": 36
+   },
+   {
+    "a": "Benton",
+    "b": "William",
+    "w": 35
+   },
+   {
+    "a": "Washington",
+    "b": "Wright",
+    "w": 34
+   },
+   {
+    "a": "Benton",
+    "b": "Washington",
+    "w": 34
+   },
+   {
+    "a": "Calhoun",
+    "b": "Washington",
+    "w": 31
+   },
+   {
+    "a": "Calhoun",
+    "b": "William",
+    "w": 29
+   },
+   {
+    "a": "William",
+    "b": "Wright",
+    "w": 29
+   },
+   {
+    "a": "Calhoun",
+    "b": "Wright",
+    "w": 27
+   },
+   {
+    "a": "Boston",
+    "b": "Wright",
+    "w": 27
+   },
+   {
+    "a": "Benton",
+    "b": "Boston",
+    "w": 26
+   },
+   {
+    "a": "Benton",
+    "b": "Calhoun",
+    "w": 23
+   },
+   {
+    "a": "Bancroft",
+    "b": "William",
+    "w": 22
+   },
+   {
+    "a": "Benton",
+    "b": "Wright",
+    "w": 22
+   },
+   {
+    "a": "Boston",
+    "b": "Calhoun",
+    "w": 22
+   },
+   {
+    "a": "Bancroft",
+    "b": "Wright",
+    "w": 18
+   },
+   {
+    "a": "Bancroft",
+    "b": "Benton",
+    "w": 17
+   },
+   {
+    "a": "Bancroft",
+    "b": "Calhoun",
+    "w": 15
+   }
+  ],
+  "slices": 10,
+  "method": "The most-named proper nouns in HathiTrust's per-page word counts (can include places). Two are linked when named on the same page 3+ times. Columns are tenths of the book."
+ }
+}

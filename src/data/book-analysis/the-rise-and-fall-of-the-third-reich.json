@@ -1,0 +1,901 @@
+{
+ "slug": "the-rise-and-fall-of-the-third-reich",
+ "source": {
+  "name": "HathiTrust",
+  "id": "mdp.39015000677297",
+  "title": "The rise and fall of the Third Reich : a history of Nazi Germany.",
+  "url": "https://babel.hathitrust.org/cgi/pt?id=mdp.39015000677297",
+  "edition": "1960"
+ },
+ "method": "word-counts",
+ "auto": true,
+ "role": "page",
+ "label": null,
+ "words": 581659,
+ "sentences": 28354,
+ "pages": 1255,
+ "hours_silent": 38.8,
+ "hours_aloud": 64.6,
+ "difficulty": {
+  "fk_grade": 10.5,
+  "words_per_sentence": 20.5,
+  "median_sentence": null,
+  "long_sentence_share": null,
+  "syllables_per_word": 1.54
+ },
+ "dialogue_share": null,
+ "generated": "2026-12-10",
+ "vocabulary": {
+  "unique_words": 20588,
+  "ttr_1000": 0.438,
+  "rare_share": 0.0467,
+  "distinctive": [
+   {
+    "w": "nonaggression",
+    "n": 44
+   },
+   {
+    "w": "folkish",
+    "n": 13
+   },
+   {
+    "w": "putsch",
+    "n": 91
+   },
+   {
+    "w": "kidnaping",
+    "n": 10
+   },
+   {
+    "w": "stenographic",
+    "n": 11
+   },
+   {
+    "w": "convoked",
+    "n": 23
+   },
+   {
+    "w": "chancellorship",
+    "n": 25
+   },
+   {
+    "w": "rearmament",
+    "n": 34
+   },
+   {
+    "w": "plotters",
+    "n": 67
+   },
+   {
+    "w": "harangue",
+    "n": 16
+   },
+   {
+    "w": "mimeographed",
+    "n": 8
+   },
+   {
+    "w": "jotted",
+    "n": 21
+   },
+   {
+    "w": "conspirators",
+    "n": 139
+   },
+   {
+    "w": "plebiscite",
+    "n": 54
+   },
+   {
+    "w": "commissars",
+    "n": 14
+   },
+   {
+    "w": "encirclement",
+    "n": 18
+   },
+   {
+    "w": "parachutists",
+    "n": 10
+   },
+   {
+    "w": "defeatism",
+    "n": 12
+   },
+   {
+    "w": "generals",
+    "n": 449
+   },
+   {
+    "w": "hesitations",
+    "n": 13
+   },
+   {
+    "w": "treasonable",
+    "n": 8
+   },
+   {
+    "w": "shrewdness",
+    "n": 8
+   },
+   {
+    "w": "telephoned",
+    "n": 64
+   },
+   {
+    "w": "memoranda",
+    "n": 23
+   }
+  ],
+  "words_to_know": [
+   {
+    "w": "conspirators",
+    "n": 139
+   },
+   {
+    "w": "putsch",
+    "n": 91
+   },
+   {
+    "w": "ultimatum",
+    "n": 82
+   },
+   {
+    "w": "warlord",
+    "n": 78
+   },
+   {
+    "w": "armistice",
+    "n": 71
+   },
+   {
+    "w": "plotters",
+    "n": 67
+   },
+   {
+    "w": "telephoned",
+    "n": 64
+   },
+   {
+    "w": "fateful",
+    "n": 60
+   },
+   {
+    "w": "plebiscite",
+    "n": 54
+   },
+   {
+    "w": "mobilization",
+    "n": 49
+   },
+   {
+    "w": "frontiers",
+    "n": 43
+   },
+   {
+    "w": "fanatical",
+    "n": 42
+   },
+   {
+    "w": "democracies",
+    "n": 42
+   },
+   {
+    "w": "recounted",
+    "n": 39
+   },
+   {
+    "w": "extermination",
+    "n": 39
+   },
+   {
+    "w": "dispatches",
+    "n": 38
+   },
+   {
+    "w": "armament",
+    "n": 37
+   },
+   {
+    "w": "rearmament",
+    "n": 34
+   },
+   {
+    "w": "exclaimed",
+    "n": 32
+   },
+   {
+    "w": "fortifications",
+    "n": 31
+   },
+   {
+    "w": "adjutant",
+    "n": 31
+   },
+   {
+    "w": "treachery",
+    "n": 28
+   },
+   {
+    "w": "confided",
+    "n": 28
+   },
+   {
+    "w": "destroyers",
+    "n": 27
+   },
+   {
+    "w": "swastika",
+    "n": 26
+   },
+   {
+    "w": "battleship",
+    "n": 25
+   },
+   {
+    "w": "armaments",
+    "n": 25
+   },
+   {
+    "w": "emissary",
+    "n": 24
+   },
+   {
+    "w": "memoranda",
+    "n": 23
+   },
+   {
+    "w": "bitterly",
+    "n": 23
+   }
+  ]
+ },
+ "arc": {
+  "points": [
+   1.043,
+   1.086,
+   1.116,
+   1.172,
+   1.228,
+   1.264,
+   1.324,
+   1.434,
+   1.529,
+   1.612,
+   1.651,
+   1.662,
+   1.631,
+   1.577,
+   1.531,
+   1.456,
+   1.359,
+   1.269,
+   1.149,
+   1.046,
+   0.994,
+   0.957,
+   0.909,
+   0.843,
+   0.805,
+   0.746,
+   0.681,
+   0.668,
+   0.627,
+   0.563,
+   0.487,
+   0.432,
+   0.42,
+   0.401,
+   0.415,
+   0.423,
+   0.404,
+   0.437,
+   0.46,
+   0.473,
+   0.515,
+   0.54,
+   0.538,
+   0.508,
+   0.499,
+   0.486,
+   0.419,
+   0.36,
+   0.333,
+   0.234,
+   0.117,
+   0.023,
+   -0.065,
+   -0.171,
+   -0.263,
+   -0.312,
+   -0.365,
+   -0.453,
+   -0.456,
+   -0.444,
+   -0.419,
+   -0.404,
+   -0.367,
+   -0.351,
+   -0.372,
+   -0.373,
+   -0.342,
+   -0.381,
+   -0.425,
+   -0.479,
+   -0.511,
+   -0.607,
+   -0.693,
+   -0.754,
+   -0.856,
+   -0.977,
+   -1.075,
+   -1.177,
+   -1.27,
+   -1.359,
+   -1.363,
+   -1.362,
+   -1.381,
+   -1.353,
+   -1.321,
+   -1.28,
+   -1.227,
+   -1.207,
+   -1.207,
+   -1.219,
+   -1.263,
+   -1.3,
+   -1.348,
+   -1.405,
+   -1.486,
+   -1.598,
+   -1.633,
+   -1.665,
+   -1.737,
+   -1.776
+  ],
+  "chapter_marks": [],
+  "method": "VADER word sentiment on each page's word counts (no text), 100 equal slices, smoothed, z-scored"
+ },
+ "cast": {
+  "nodes": [
+   {
+    "id": "Hitler",
+    "mentions": 4382,
+    "first_chapter": 1,
+    "by_chapter": [
+     522,
+     617,
+     471,
+     508,
+     404,
+     330,
+     357,
+     369,
+     296,
+     508
+    ]
+   },
+   {
+    "id": "Germany",
+    "mentions": 1722,
+    "first_chapter": 1,
+    "by_chapter": [
+     180,
+     156,
+     254,
+     208,
+     227,
+     190,
+     120,
+     180,
+     82,
+     125
+    ]
+   },
+   {
+    "id": "Fuehrer",
+    "mentions": 1095,
+    "first_chapter": 1,
+    "by_chapter": [
+     11,
+     64,
+     102,
+     162,
+     141,
+     103,
+     121,
+     123,
+     111,
+     157
+    ]
+   },
+   {
+    "id": "Berlin",
+    "mentions": 1080,
+    "first_chapter": 1,
+    "by_chapter": [
+     73,
+     86,
+     94,
+     136,
+     151,
+     113,
+     88,
+     84,
+     118,
+     137
+    ]
+   },
+   {
+    "id": "Nazi",
+    "mentions": 976,
+    "first_chapter": 1,
+    "by_chapter": [
+     93,
+     205,
+     174,
+     54,
+     70,
+     75,
+     59,
+     96,
+     70,
+     80
+    ]
+   },
+   {
+    "id": "Reich",
+    "mentions": 656,
+    "first_chapter": 1,
+    "by_chapter": [
+     87,
+     81,
+     128,
+     62,
+     50,
+     40,
+     24,
+     48,
+     37,
+     99
+    ]
+   },
+   {
+    "id": "Poland",
+    "mentions": 641,
+    "first_chapter": 1,
+    "by_chapter": [
+     9,
+     15,
+     12,
+     87,
+     277,
+     150,
+     17,
+     18,
+     15,
+     41
+    ]
+   },
+   {
+    "id": "Britain",
+    "mentions": 575,
+    "first_chapter": 1,
+    "by_chapter": [
+     2,
+     0,
+     53,
+     99,
+     118,
+     83,
+     128,
+     42,
+     7,
+     43
+    ]
+   },
+   {
+    "id": "Russia",
+    "mentions": 566,
+    "first_chapter": 1,
+    "by_chapter": [
+     20,
+     4,
+     14,
+     41,
+     107,
+     49,
+     108,
+     158,
+     37,
+     28
+    ]
+   },
+   {
+    "id": "France",
+    "mentions": 565,
+    "first_chapter": 1,
+    "by_chapter": [
+     24,
+     8,
+     68,
+     112,
+     90,
+     101,
+     73,
+     33,
+     19,
+     37
+    ]
+   },
+   {
+    "id": "Goering",
+    "mentions": 506,
+    "first_chapter": 1,
+    "by_chapter": [
+     12,
+     78,
+     82,
+     43,
+     80,
+     38,
+     43,
+     33,
+     25,
+     72
+    ]
+   },
+   {
+    "id": "Ribbentrop",
+    "mentions": 497,
+    "first_chapter": 2,
+    "by_chapter": [
+     0,
+     1,
+     27,
+     72,
+     136,
+     83,
+     58,
+     72,
+     7,
+     41
+    ]
+   }
+  ],
+  "edges": [
+   {
+    "a": "Germany",
+    "b": "Hitler",
+    "w": 688
+   },
+   {
+    "a": "Fuehrer",
+    "b": "Hitler",
+    "w": 562
+   },
+   {
+    "a": "Hitler",
+    "b": "Nazi",
+    "w": 527
+   },
+   {
+    "a": "Berlin",
+    "b": "Hitler",
+    "w": 507
+   },
+   {
+    "a": "Hitler",
+    "b": "Reich",
+    "w": 385
+   },
+   {
+    "a": "Germany",
+    "b": "Nazi",
+    "w": 378
+   },
+   {
+    "a": "Berlin",
+    "b": "Germany",
+    "w": 365
+   },
+   {
+    "a": "Fuehrer",
+    "b": "Germany",
+    "w": 356
+   },
+   {
+    "a": "Britain",
+    "b": "Hitler",
+    "w": 302
+   },
+   {
+    "a": "Berlin",
+    "b": "Fuehrer",
+    "w": 296
+   },
+   {
+    "a": "France",
+    "b": "Hitler",
+    "w": 286
+   },
+   {
+    "a": "Germany",
+    "b": "Reich",
+    "w": 278
+   },
+   {
+    "a": "Berlin",
+    "b": "Nazi",
+    "w": 266
+   },
+   {
+    "a": "Fuehrer",
+    "b": "Nazi",
+    "w": 265
+   },
+   {
+    "a": "Hitler",
+    "b": "Russia",
+    "w": 257
+   },
+   {
+    "a": "Britain",
+    "b": "Germany",
+    "w": 244
+   },
+   {
+    "a": "Goering",
+    "b": "Hitler",
+    "w": 240
+   },
+   {
+    "a": "Hitler",
+    "b": "Poland",
+    "w": 236
+   },
+   {
+    "a": "Nazi",
+    "b": "Reich",
+    "w": 234
+   },
+   {
+    "a": "France",
+    "b": "Germany",
+    "w": 229
+   },
+   {
+    "a": "Hitler",
+    "b": "Ribbentrop",
+    "w": 211
+   },
+   {
+    "a": "Germany",
+    "b": "Russia",
+    "w": 207
+   },
+   {
+    "a": "Fuehrer",
+    "b": "Reich",
+    "w": 193
+   },
+   {
+    "a": "Britain",
+    "b": "France",
+    "w": 192
+   },
+   {
+    "a": "Germany",
+    "b": "Poland",
+    "w": 190
+   },
+   {
+    "a": "Berlin",
+    "b": "Reich",
+    "w": 177
+   },
+   {
+    "a": "Berlin",
+    "b": "Britain",
+    "w": 170
+   },
+   {
+    "a": "Britain",
+    "b": "Fuehrer",
+    "w": 167
+   },
+   {
+    "a": "Berlin",
+    "b": "Ribbentrop",
+    "w": 161
+   },
+   {
+    "a": "Germany",
+    "b": "Ribbentrop",
+    "w": 160
+   },
+   {
+    "a": "Berlin",
+    "b": "France",
+    "w": 151
+   },
+   {
+    "a": "Fuehrer",
+    "b": "Goering",
+    "w": 148
+   },
+   {
+    "a": "France",
+    "b": "Fuehrer",
+    "w": 147
+   },
+   {
+    "a": "Germany",
+    "b": "Goering",
+    "w": 144
+   },
+   {
+    "a": "Fuehrer",
+    "b": "Ribbentrop",
+    "w": 143
+   },
+   {
+    "a": "Berlin",
+    "b": "Poland",
+    "w": 142
+   },
+   {
+    "a": "Nazi",
+    "b": "Russia",
+    "w": 140
+   },
+   {
+    "a": "Fuehrer",
+    "b": "Poland",
+    "w": 140
+   },
+   {
+    "a": "Goering",
+    "b": "Nazi",
+    "w": 134
+   },
+   {
+    "a": "Britain",
+    "b": "Poland",
+    "w": 134
+   },
+   {
+    "a": "Fuehrer",
+    "b": "Russia",
+    "w": 133
+   },
+   {
+    "a": "Britain",
+    "b": "Nazi",
+    "w": 132
+   },
+   {
+    "a": "Berlin",
+    "b": "Russia",
+    "w": 131
+   },
+   {
+    "a": "Nazi",
+    "b": "Poland",
+    "w": 126
+   },
+   {
+    "a": "France",
+    "b": "Poland",
+    "w": 126
+   },
+   {
+    "a": "Berlin",
+    "b": "Goering",
+    "w": 126
+   },
+   {
+    "a": "Britain",
+    "b": "Russia",
+    "w": 126
+   },
+   {
+    "a": "France",
+    "b": "Nazi",
+    "w": 121
+   },
+   {
+    "a": "Nazi",
+    "b": "Ribbentrop",
+    "w": 113
+   },
+   {
+    "a": "France",
+    "b": "Russia",
+    "w": 111
+   },
+   {
+    "a": "Poland",
+    "b": "Russia",
+    "w": 110
+   },
+   {
+    "a": "Goering",
+    "b": "Reich",
+    "w": 96
+   },
+   {
+    "a": "Britain",
+    "b": "Ribbentrop",
+    "w": 96
+   },
+   {
+    "a": "France",
+    "b": "Reich",
+    "w": 92
+   },
+   {
+    "a": "Poland",
+    "b": "Reich",
+    "w": 90
+   },
+   {
+    "a": "Reich",
+    "b": "Russia",
+    "w": 86
+   },
+   {
+    "a": "Poland",
+    "b": "Ribbentrop",
+    "w": 84
+   },
+   {
+    "a": "Ribbentrop",
+    "b": "Russia",
+    "w": 84
+   },
+   {
+    "a": "Britain",
+    "b": "Reich",
+    "w": 83
+   },
+   {
+    "a": "Reich",
+    "b": "Ribbentrop",
+    "w": 73
+   },
+   {
+    "a": "France",
+    "b": "Ribbentrop",
+    "w": 73
+   },
+   {
+    "a": "Britain",
+    "b": "Goering",
+    "w": 68
+   },
+   {
+    "a": "Goering",
+    "b": "Ribbentrop",
+    "w": 62
+   },
+   {
+    "a": "Goering",
+    "b": "Poland",
+    "w": 54
+   },
+   {
+    "a": "France",
+    "b": "Goering",
+    "w": 54
+   },
+   {
+    "a": "Goering",
+    "b": "Russia",
+    "w": 47
+   }
+  ],
+  "slices": 10,
+  "method": "The most-named proper nouns in HathiTrust's per-page word counts (can include places). Two are linked when named on the same page 3+ times. Columns are tenths of the book."
+ }
+}

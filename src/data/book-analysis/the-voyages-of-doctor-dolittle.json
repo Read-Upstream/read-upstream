@@ -1,0 +1,684 @@
+{
+ "slug": "the-voyages-of-doctor-dolittle",
+ "source": {
+  "name": "Project Gutenberg",
+  "id": 1154,
+  "title": "The Voyages of Doctor Dolittle",
+  "url": "https://www.gutenberg.org/ebooks/1154"
+ },
+ "method": "full-text",
+ "auto": true,
+ "role": "page",
+ "label": null,
+ "words": 75028,
+ "sentences": 4669,
+ "hours_silent": 5.0,
+ "hours_aloud": 8.3,
+ "difficulty": {
+  "fk_grade": 5.8,
+  "words_per_sentence": 16.1,
+  "median_sentence": 13,
+  "long_sentence_share": 0.035,
+  "syllables_per_word": 1.28
+ },
+ "sentence_hist": [
+  0.1287,
+  0.2484,
+  0.1998,
+  0.1555,
+  0.1028,
+  0.066,
+  0.0675,
+  0.0186,
+  0.0126
+ ],
+ "dialogue_share": 0.392,
+ "generated": "2026-12-10",
+ "vocabulary": {
+  "unique_words": 5596,
+  "ttr_1000": 0.411,
+  "rare_share": 0.0251,
+  "distinctive": [
+   {
+    "w": "porpoises",
+    "n": 29
+   },
+   {
+    "w": "matadors",
+    "n": 10
+   },
+   {
+    "w": "bullfight",
+    "n": 11
+   },
+   {
+    "w": "frightfully",
+    "n": 11
+   },
+   {
+    "w": "murmured",
+    "n": 13
+   },
+   {
+    "w": "bullfighting",
+    "n": 9
+   },
+   {
+    "w": "shellfish",
+    "n": 37
+   },
+   {
+    "w": "parrots",
+    "n": 19
+   },
+   {
+    "w": "mussel",
+    "n": 9
+   },
+   {
+    "w": "dreadfully",
+    "n": 8
+   },
+   {
+    "w": "naturalist",
+    "n": 20
+   },
+   {
+    "w": "matador",
+    "n": 8
+   },
+   {
+    "w": "canoes",
+    "n": 12
+   },
+   {
+    "w": "snail",
+    "n": 49
+   },
+   {
+    "w": "voyages",
+    "n": 17
+   },
+   {
+    "w": "whispered",
+    "n": 23
+   },
+   {
+    "w": "starfish",
+    "n": 8
+   },
+   {
+    "w": "seaman",
+    "n": 12
+   },
+   {
+    "w": "beetle",
+    "n": 25
+   },
+   {
+    "w": "southward",
+    "n": 8
+   },
+   {
+    "w": "presently",
+    "n": 35
+   },
+   {
+    "w": "parrot",
+    "n": 19
+   },
+   {
+    "w": "morrow",
+    "n": 16
+   },
+   {
+    "w": "marshes",
+    "n": 8
+   }
+  ],
+  "words_to_know": [
+   {
+    "w": "shellfish",
+    "n": 37
+   },
+   {
+    "w": "porpoises",
+    "n": 29
+   },
+   {
+    "w": "naturalist",
+    "n": 20
+   },
+   {
+    "w": "parrots",
+    "n": 19
+   },
+   {
+    "w": "voyages",
+    "n": 17
+   },
+   {
+    "w": "murmured",
+    "n": 13
+   },
+   {
+    "w": "seaman",
+    "n": 12
+   },
+   {
+    "w": "canoes",
+    "n": 12
+   },
+   {
+    "w": "frightfully",
+    "n": 11
+   },
+   {
+    "w": "bullfight",
+    "n": 11
+   },
+   {
+    "w": "matadors",
+    "n": 10
+   },
+   {
+    "w": "mussel",
+    "n": 9
+   },
+   {
+    "w": "bullfighting",
+    "n": 9
+   },
+   {
+    "w": "starfish",
+    "n": 8
+   },
+   {
+    "w": "southward",
+    "n": 8
+   },
+   {
+    "w": "matador",
+    "n": 8
+   },
+   {
+    "w": "marshes",
+    "n": 8
+   },
+   {
+    "w": "dreadfully",
+    "n": 8
+   },
+   {
+    "w": "urchin",
+    "n": 7
+   },
+   {
+    "w": "pesetas",
+    "n": 7
+   },
+   {
+    "w": "perched",
+    "n": 7
+   },
+   {
+    "w": "muttering",
+    "n": 7
+   },
+   {
+    "w": "totem",
+    "n": 6
+   },
+   {
+    "w": "supposing",
+    "n": 6
+   },
+   {
+    "w": "petrel",
+    "n": 6
+   },
+   {
+    "w": "muttered",
+    "n": 6
+   },
+   {
+    "w": "lighted",
+    "n": 6
+   },
+   {
+    "w": "leant",
+    "n": 6
+   },
+   {
+    "w": "frowning",
+    "n": 6
+   },
+   {
+    "w": "wearily",
+    "n": 5
+   }
+  ]
+ },
+ "chapters": [
+  {
+   "n": 1,
+   "label": "Whole book",
+   "title": null,
+   "words": 75028,
+   "aloud_min": 500,
+   "silent_min": 300
+  }
+ ],
+ "arc": {
+  "points": [
+   1.379,
+   1.263,
+   1.094,
+   0.989,
+   0.938,
+   0.798,
+   0.639,
+   0.553,
+   0.503,
+   0.399,
+   0.391,
+   0.49,
+   0.562,
+   0.577,
+   0.673,
+   0.828,
+   0.892,
+   0.9,
+   0.899,
+   0.852,
+   0.735,
+   0.577,
+   0.448,
+   0.205,
+   -0.143,
+   -0.461,
+   -0.739,
+   -0.978,
+   -1.192,
+   -1.345,
+   -1.415,
+   -1.464,
+   -1.398,
+   -1.204,
+   -0.939,
+   -0.639,
+   -0.309,
+   -0.015,
+   0.22,
+   0.407,
+   0.559,
+   0.658,
+   0.681,
+   0.559,
+   0.348,
+   0.157,
+   -0.008,
+   -0.147,
+   -0.295,
+   -0.454,
+   -0.662,
+   -0.826,
+   -0.927,
+   -0.977,
+   -1.113,
+   -1.192,
+   -1.259,
+   -1.216,
+   -1.146,
+   -1.09,
+   -1.079,
+   -1.031,
+   -0.872,
+   -0.703,
+   -0.591,
+   -0.53,
+   -0.611,
+   -0.708,
+   -0.794,
+   -0.904,
+   -1.119,
+   -1.393,
+   -1.549,
+   -1.697,
+   -1.761,
+   -1.766,
+   -1.642,
+   -1.403,
+   -0.998,
+   -0.361,
+   0.122,
+   0.488,
+   0.854,
+   1.188,
+   1.48,
+   1.601,
+   1.679,
+   1.626,
+   1.435,
+   1.35,
+   1.297,
+   1.247,
+   1.172,
+   1.171,
+   1.197,
+   1.183,
+   1.191,
+   1.197,
+   1.206,
+   1.209
+  ],
+  "chapter_marks": [
+   0.0
+  ],
+  "method": "VADER sentence sentiment, 100 equal slices, smoothed, z-scored"
+ },
+ "cast": {
+  "nodes": [
+   {
+    "id": "Polynesia",
+    "mentions": 156,
+    "first_chapter": 1,
+    "by_chapter": [
+     156
+    ]
+   },
+   {
+    "id": "Bumpo",
+    "mentions": 119,
+    "first_chapter": 1,
+    "by_chapter": [
+     119
+    ]
+   },
+   {
+    "id": "Chee",
+    "mentions": 96,
+    "first_chapter": 1,
+    "by_chapter": [
+     96
+    ]
+   },
+   {
+    "id": "Dolittle",
+    "mentions": 68,
+    "first_chapter": 1,
+    "by_chapter": [
+     68
+    ]
+   },
+   {
+    "id": "Dab",
+    "mentions": 62,
+    "first_chapter": 1,
+    "by_chapter": [
+     62
+    ]
+   },
+   {
+    "id": "Jip",
+    "mentions": 60,
+    "first_chapter": 1,
+    "by_chapter": [
+     60
+    ]
+   },
+   {
+    "id": "Luke",
+    "mentions": 57,
+    "first_chapter": 1,
+    "by_chapter": [
+     57
+    ]
+   },
+   {
+    "id": "John",
+    "mentions": 54,
+    "first_chapter": 1,
+    "by_chapter": [
+     54
+    ]
+   },
+   {
+    "id": "Stubbins",
+    "mentions": 48,
+    "first_chapter": 1,
+    "by_chapter": [
+     48
+    ]
+   },
+   {
+    "id": "Puddleby",
+    "mentions": 43,
+    "first_chapter": 1,
+    "by_chapter": [
+     43
+    ]
+   },
+   {
+    "id": "Bob",
+    "mentions": 32,
+    "first_chapter": 1,
+    "by_chapter": [
+     32
+    ]
+   },
+   {
+    "id": "Miranda",
+    "mentions": 32,
+    "first_chapter": 1,
+    "by_chapter": [
+     32
+    ]
+   },
+   {
+    "id": "Popsipetel",
+    "mentions": 29,
+    "first_chapter": 1,
+    "by_chapter": [
+     29
+    ]
+   },
+   {
+    "id": "Illustration",
+    "mentions": 26,
+    "first_chapter": 1,
+    "by_chapter": [
+     26
+    ]
+   }
+  ],
+  "edges": [
+   {
+    "a": "Dolittle",
+    "b": "John",
+    "w": 52
+   },
+   {
+    "a": "Bumpo",
+    "b": "Polynesia",
+    "w": 17
+   },
+   {
+    "a": "Chee",
+    "b": "Polynesia",
+    "w": 16
+   },
+   {
+    "a": "Jip",
+    "b": "Polynesia",
+    "w": 12
+   },
+   {
+    "a": "Bumpo",
+    "b": "Chee",
+    "w": 11
+   },
+   {
+    "a": "Bob",
+    "b": "Luke",
+    "w": 9
+   },
+   {
+    "a": "Chee",
+    "b": "Jip",
+    "w": 8
+   },
+   {
+    "a": "Dolittle",
+    "b": "Polynesia",
+    "w": 7
+   },
+   {
+    "a": "John",
+    "b": "Polynesia",
+    "w": 7
+   },
+   {
+    "a": "Bumpo",
+    "b": "Jip",
+    "w": 7
+   },
+   {
+    "a": "Polynesia",
+    "b": "Puddleby",
+    "w": 6
+   },
+   {
+    "a": "Dolittle",
+    "b": "Puddleby",
+    "w": 5
+   },
+   {
+    "a": "Chee",
+    "b": "Dab",
+    "w": 4
+   },
+   {
+    "a": "Luke",
+    "b": "Puddleby",
+    "w": 4
+   },
+   {
+    "a": "Bumpo",
+    "b": "Dolittle",
+    "w": 4
+   },
+   {
+    "a": "Bumpo",
+    "b": "John",
+    "w": 4
+   },
+   {
+    "a": "John",
+    "b": "Puddleby",
+    "w": 4
+   },
+   {
+    "a": "Bumpo",
+    "b": "Popsipetel",
+    "w": 3
+   },
+   {
+    "a": "Dab",
+    "b": "Stubbins",
+    "w": 3
+   },
+   {
+    "a": "Dab",
+    "b": "Jip",
+    "w": 3
+   },
+   {
+    "a": "Polynesia",
+    "b": "Stubbins",
+    "w": 3
+   },
+   {
+    "a": "Dab",
+    "b": "Polynesia",
+    "w": 3
+   },
+   {
+    "a": "Bob",
+    "b": "Jip",
+    "w": 3
+   },
+   {
+    "a": "Miranda",
+    "b": "Stubbins",
+    "w": 3
+   },
+   {
+    "a": "Dab",
+    "b": "Puddleby",
+    "w": 2
+   },
+   {
+    "a": "Chee",
+    "b": "Stubbins",
+    "w": 2
+   },
+   {
+    "a": "Chee",
+    "b": "Puddleby",
+    "w": 2
+   },
+   {
+    "a": "Jip",
+    "b": "Puddleby",
+    "w": 2
+   },
+   {
+    "a": "Luke",
+    "b": "Stubbins",
+    "w": 2
+   },
+   {
+    "a": "Dab",
+    "b": "Miranda",
+    "w": 2
+   },
+   {
+    "a": "Chee",
+    "b": "Miranda",
+    "w": 2
+   },
+   {
+    "a": "Chee",
+    "b": "Dolittle",
+    "w": 2
+   },
+   {
+    "a": "Chee",
+    "b": "John",
+    "w": 2
+   },
+   {
+    "a": "Dolittle",
+    "b": "Miranda",
+    "w": 2
+   },
+   {
+    "a": "John",
+    "b": "Miranda",
+    "w": 2
+   },
+   {
+    "a": "Dolittle",
+    "b": "Popsipetel",
+    "w": 2
+   },
+   {
+    "a": "John",
+    "b": "Popsipetel",
+    "w": 2
+   }
+  ],
+  "method": "Name mentions; two characters are linked when named in the same paragraph (2+ times). Names found automatically: the most-named capitalised words, which can include places."
+ }
+}

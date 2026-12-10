@@ -1,0 +1,851 @@
+{
+ "slug": "diceys-song",
+ "source": {
+  "name": "HathiTrust",
+  "id": "pst.000026566450",
+  "title": "Dicey's song /",
+  "url": "https://babel.hathitrust.org/cgi/pt?id=pst.000026566450",
+  "edition": "1982"
+ },
+ "method": "word-counts",
+ "auto": true,
+ "role": "page",
+ "label": null,
+ "words": 75535,
+ "sentences": 7654,
+ "pages": 230,
+ "hours_silent": 5.0,
+ "hours_aloud": 8.4,
+ "difficulty": {
+  "fk_grade": 3.3,
+  "words_per_sentence": 9.9,
+  "median_sentence": null,
+  "long_sentence_share": null,
+  "syllables_per_word": 1.27
+ },
+ "dialogue_share": null,
+ "generated": "2026-12-10",
+ "vocabulary": {
+  "unique_words": 4689,
+  "ttr_1000": 0.368,
+  "rare_share": 0.0344,
+  "distinctive": [
+   {
+    "w": "saleslady",
+    "n": 15
+   },
+   {
+    "w": "nodded",
+    "n": 61
+   },
+   {
+    "w": "grinned",
+    "n": 14
+   },
+   {
+    "w": "snorted",
+    "n": 10
+   },
+   {
+    "w": "scraper",
+    "n": 8
+   },
+   {
+    "w": "marbles",
+    "n": 20
+   },
+   {
+    "w": "shrugged",
+    "n": 27
+   },
+   {
+    "w": "hurried",
+    "n": 12
+   },
+   {
+    "w": "stared",
+    "n": 32
+   },
+   {
+    "w": "leaned",
+    "n": 17
+   },
+   {
+    "w": "undertaker",
+    "n": 10
+   },
+   {
+    "w": "checkers",
+    "n": 8
+   },
+   {
+    "w": "sighed",
+    "n": 8
+   },
+   {
+    "w": "guessed",
+    "n": 30
+   },
+   {
+    "w": "mulberry",
+    "n": 8
+   },
+   {
+    "w": "smiled",
+    "n": 40
+   },
+   {
+    "w": "grandmother",
+    "n": 75
+   },
+   {
+    "w": "shone",
+    "n": 9
+   },
+   {
+    "w": "scraped",
+    "n": 8
+   },
+   {
+    "w": "protested",
+    "n": 19
+   },
+   {
+    "w": "remarked",
+    "n": 18
+   },
+   {
+    "w": "fractions",
+    "n": 9
+   },
+   {
+    "w": "sweaters",
+    "n": 8
+   },
+   {
+    "w": "shook",
+    "n": 46
+   }
+  ],
+  "words_to_know": [
+   {
+    "w": "marbles",
+    "n": 20
+   },
+   {
+    "w": "grinned",
+    "n": 14
+   },
+   {
+    "w": "hurried",
+    "n": 12
+   },
+   {
+    "w": "undertaker",
+    "n": 10
+   },
+   {
+    "w": "snorted",
+    "n": 10
+   },
+   {
+    "w": "shone",
+    "n": 9
+   },
+   {
+    "w": "sweaters",
+    "n": 8
+   },
+   {
+    "w": "sighed",
+    "n": 8
+   },
+   {
+    "w": "scraper",
+    "n": 8
+   },
+   {
+    "w": "scraped",
+    "n": 8
+   },
+   {
+    "w": "mulberry",
+    "n": 8
+   },
+   {
+    "w": "checkers",
+    "n": 8
+   },
+   {
+    "w": "giggled",
+    "n": 7
+   },
+   {
+    "w": "sailboat",
+    "n": 6
+   },
+   {
+    "w": "memorize",
+    "n": 6
+   },
+   {
+    "w": "buttoned",
+    "n": 6
+   },
+   {
+    "w": "briskly",
+    "n": 6
+   },
+   {
+    "w": "puzzled",
+    "n": 5
+   },
+   {
+    "w": "muttered",
+    "n": 5
+   },
+   {
+    "w": "mumbled",
+    "n": 5
+   },
+   {
+    "w": "impatiently",
+    "n": 5
+   },
+   {
+    "w": "hurrying",
+    "n": 5
+   },
+   {
+    "w": "grasses",
+    "n": 5
+   },
+   {
+    "w": "bosom",
+    "n": 5
+   },
+   {
+    "w": "wailed",
+    "n": 4
+   },
+   {
+    "w": "unbuttoned",
+    "n": 4
+   },
+   {
+    "w": "tightened",
+    "n": 4
+   },
+   {
+    "w": "sanding",
+    "n": 4
+   },
+   {
+    "w": "rattled",
+    "n": 4
+   },
+   {
+    "w": "obeyed",
+    "n": 4
+   }
+  ]
+ },
+ "arc": {
+  "points": [
+   -0.602,
+   -0.816,
+   -1.09,
+   -0.967,
+   -0.945,
+   -1.055,
+   -1.341,
+   -1.502,
+   -1.596,
+   -1.515,
+   -1.308,
+   -1.194,
+   -1.307,
+   -1.433,
+   -1.33,
+   -0.956,
+   -0.695,
+   -0.535,
+   -0.528,
+   -0.515,
+   -0.226,
+   -0.128,
+   0.103,
+   0.208,
+   0.205,
+   0.24,
+   0.27,
+   0.238,
+   0.169,
+   0.079,
+   0.191,
+   0.241,
+   0.23,
+   0.157,
+   -0.006,
+   -0.169,
+   -0.26,
+   -0.407,
+   -0.694,
+   -1.067,
+   -1.343,
+   -1.426,
+   -1.505,
+   -1.445,
+   -1.409,
+   -1.387,
+   -1.221,
+   -0.779,
+   -0.31,
+   0.031,
+   0.097,
+   0.081,
+   -0.108,
+   -0.13,
+   0.05,
+   0.054,
+   -0.208,
+   -0.44,
+   -0.533,
+   -0.416,
+   -0.131,
+   0.274,
+   0.412,
+   0.311,
+   0.422,
+   0.732,
+   0.924,
+   1.113,
+   1.206,
+   1.319,
+   1.328,
+   1.541,
+   1.958,
+   2.149,
+   1.973,
+   1.706,
+   1.072,
+   0.517,
+   -0.018,
+   -0.212,
+   -0.281,
+   -0.654,
+   -0.832,
+   -0.717,
+   -0.412,
+   0.537,
+   1.379,
+   1.897,
+   2.023,
+   1.809,
+   1.824,
+   1.779,
+   1.71,
+   1.758,
+   1.188,
+   0.687,
+   0.474,
+   0.378,
+   0.5,
+   0.565
+  ],
+  "chapter_marks": [],
+  "method": "VADER word sentiment on each page's word counts (no text), 100 equal slices, smoothed, z-scored"
+ },
+ "cast": {
+  "nodes": [
+   {
+    "id": "Dicey",
+    "mentions": 1614,
+    "first_chapter": 1,
+    "by_chapter": [
+     162,
+     178,
+     151,
+     179,
+     137,
+     151,
+     161,
+     166,
+     172,
+     157
+    ]
+   },
+   {
+    "id": "Gram",
+    "mentions": 978,
+    "first_chapter": 1,
+    "by_chapter": [
+     92,
+     88,
+     85,
+     193,
+     60,
+     42,
+     97,
+     82,
+     107,
+     132
+    ]
+   },
+   {
+    "id": "Sammy",
+    "mentions": 359,
+    "first_chapter": 1,
+    "by_chapter": [
+     36,
+     32,
+     36,
+     25,
+     48,
+     25,
+     82,
+     31,
+     9,
+     35
+    ]
+   },
+   {
+    "id": "Maybeth",
+    "mentions": 308,
+    "first_chapter": 1,
+    "by_chapter": [
+     41,
+     37,
+     48,
+     39,
+     61,
+     13,
+     14,
+     19,
+     12,
+     24
+    ]
+   },
+   {
+    "id": "James",
+    "mentions": 291,
+    "first_chapter": 1,
+    "by_chapter": [
+     46,
+     27,
+     37,
+     42,
+     47,
+     14,
+     21,
+     16,
+     11,
+     30
+    ]
+   },
+   {
+    "id": "Mina",
+    "mentions": 151,
+    "first_chapter": 2,
+    "by_chapter": [
+     0,
+     5,
+     19,
+     0,
+     4,
+     32,
+     51,
+     39,
+     0,
+     1
+    ]
+   },
+   {
+    "id": "Millie",
+    "mentions": 129,
+    "first_chapter": 1,
+    "by_chapter": [
+     23,
+     11,
+     23,
+     5,
+     2,
+     26,
+     29,
+     10,
+     0,
+     0
+    ]
+   },
+   {
+    "id": "Jeff",
+    "mentions": 67,
+    "first_chapter": 3,
+    "by_chapter": [
+     0,
+     0,
+     4,
+     0,
+     7,
+     3,
+     25,
+     27,
+     0,
+     1
+    ]
+   },
+   {
+    "id": "Lingerle",
+    "mentions": 62,
+    "first_chapter": 2,
+    "by_chapter": [
+     0,
+     2,
+     24,
+     7,
+     1,
+     0,
+     15,
+     7,
+     0,
+     6
+    ]
+   },
+   {
+    "id": "Chappelle",
+    "mentions": 46,
+    "first_chapter": 2,
+    "by_chapter": [
+     0,
+     15,
+     2,
+     0,
+     3,
+     23,
+     2,
+     1,
+     0,
+     0
+    ]
+   },
+   {
+    "id": "Tillerman",
+    "mentions": 37,
+    "first_chapter": 1,
+    "by_chapter": [
+     13,
+     1,
+     3,
+     1,
+     3,
+     2,
+     2,
+     2,
+     5,
+     5
+    ]
+   },
+   {
+    "id": "Eversleigh",
+    "mentions": 34,
+    "first_chapter": 1,
+    "by_chapter": [
+     2,
+     0,
+     5,
+     0,
+     4,
+     10,
+     0,
+     13,
+     0,
+     0
+    ]
+   }
+  ],
+  "edges": [
+   {
+    "a": "Dicey",
+    "b": "Gram",
+    "w": 177
+   },
+   {
+    "a": "Dicey",
+    "b": "Sammy",
+    "w": 123
+   },
+   {
+    "a": "Gram",
+    "b": "Sammy",
+    "w": 112
+   },
+   {
+    "a": "Dicey",
+    "b": "Maybeth",
+    "w": 100
+   },
+   {
+    "a": "Dicey",
+    "b": "James",
+    "w": 100
+   },
+   {
+    "a": "Gram",
+    "b": "Maybeth",
+    "w": 94
+   },
+   {
+    "a": "Gram",
+    "b": "James",
+    "w": 92
+   },
+   {
+    "a": "James",
+    "b": "Maybeth",
+    "w": 81
+   },
+   {
+    "a": "James",
+    "b": "Sammy",
+    "w": 78
+   },
+   {
+    "a": "Maybeth",
+    "b": "Sammy",
+    "w": 77
+   },
+   {
+    "a": "Dicey",
+    "b": "Millie",
+    "w": 43
+   },
+   {
+    "a": "Gram",
+    "b": "Millie",
+    "w": 34
+   },
+   {
+    "a": "Dicey",
+    "b": "Mina",
+    "w": 33
+   },
+   {
+    "a": "Dicey",
+    "b": "Lingerle",
+    "w": 27
+   },
+   {
+    "a": "Gram",
+    "b": "Lingerle",
+    "w": 27
+   },
+   {
+    "a": "Dicey",
+    "b": "Tillerman",
+    "w": 26
+   },
+   {
+    "a": "Millie",
+    "b": "Sammy",
+    "w": 25
+   },
+   {
+    "a": "Dicey",
+    "b": "Jeff",
+    "w": 22
+   },
+   {
+    "a": "Chappelle",
+    "b": "Dicey",
+    "w": 21
+   },
+   {
+    "a": "Lingerle",
+    "b": "Sammy",
+    "w": 21
+   },
+   {
+    "a": "Lingerle",
+    "b": "Maybeth",
+    "w": 21
+   },
+   {
+    "a": "James",
+    "b": "Lingerle",
+    "w": 20
+   },
+   {
+    "a": "Gram",
+    "b": "Mina",
+    "w": 20
+   },
+   {
+    "a": "Gram",
+    "b": "Tillerman",
+    "w": 18
+   },
+   {
+    "a": "Mina",
+    "b": "Sammy",
+    "w": 17
+   },
+   {
+    "a": "Maybeth",
+    "b": "Millie",
+    "w": 15
+   },
+   {
+    "a": "Jeff",
+    "b": "Sammy",
+    "w": 14
+   },
+   {
+    "a": "Gram",
+    "b": "Jeff",
+    "w": 14
+   },
+   {
+    "a": "James",
+    "b": "Millie",
+    "w": 13
+   },
+   {
+    "a": "James",
+    "b": "Tillerman",
+    "w": 12
+   },
+   {
+    "a": "Jeff",
+    "b": "Maybeth",
+    "w": 12
+   },
+   {
+    "a": "Sammy",
+    "b": "Tillerman",
+    "w": 11
+   },
+   {
+    "a": "Dicey",
+    "b": "Eversleigh",
+    "w": 11
+   },
+   {
+    "a": "James",
+    "b": "Mina",
+    "w": 11
+   },
+   {
+    "a": "Jeff",
+    "b": "Mina",
+    "w": 9
+   },
+   {
+    "a": "Chappelle",
+    "b": "Mina",
+    "w": 9
+   },
+   {
+    "a": "Jeff",
+    "b": "Millie",
+    "w": 9
+   },
+   {
+    "a": "Maybeth",
+    "b": "Tillerman",
+    "w": 8
+   },
+   {
+    "a": "Maybeth",
+    "b": "Mina",
+    "w": 8
+   },
+   {
+    "a": "James",
+    "b": "Jeff",
+    "w": 8
+   },
+   {
+    "a": "Chappelle",
+    "b": "Gram",
+    "w": 7
+   },
+   {
+    "a": "Mina",
+    "b": "Tillerman",
+    "w": 7
+   },
+   {
+    "a": "Millie",
+    "b": "Mina",
+    "w": 7
+   },
+   {
+    "a": "Eversleigh",
+    "b": "Gram",
+    "w": 6
+   },
+   {
+    "a": "Chappelle",
+    "b": "James",
+    "w": 6
+   },
+   {
+    "a": "Eversleigh",
+    "b": "Sammy",
+    "w": 6
+   },
+   {
+    "a": "Eversleigh",
+    "b": "Maybeth",
+    "w": 5
+   },
+   {
+    "a": "Eversleigh",
+    "b": "James",
+    "w": 4
+   },
+   {
+    "a": "Chappelle",
+    "b": "Maybeth",
+    "w": 4
+   },
+   {
+    "a": "Jeff",
+    "b": "Tillerman",
+    "w": 4
+   },
+   {
+    "a": "Chappelle",
+    "b": "Jeff",
+    "w": 4
+   },
+   {
+    "a": "Chappelle",
+    "b": "Tillerman",
+    "w": 4
+   },
+   {
+    "a": "Lingerle",
+    "b": "Tillerman",
+    "w": 4
+   },
+   {
+    "a": "Millie",
+    "b": "Tillerman",
+    "w": 3
+   },
+   {
+    "a": "Chappelle",
+    "b": "Sammy",
+    "w": 3
+   },
+   {
+    "a": "Eversleigh",
+    "b": "Millie",
+    "w": 3
+   }
+  ],
+  "slices": 10,
+  "method": "The most-named proper nouns in HathiTrust's per-page word counts (can include places). Two are linked when named on the same page 3+ times. Columns are tenths of the book."
+ }
+}

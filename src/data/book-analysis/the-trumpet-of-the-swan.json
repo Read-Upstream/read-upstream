@@ -1,0 +1,756 @@
+{
+ "slug": "the-trumpet-of-the-swan",
+ "source": {
+  "name": "HathiTrust",
+  "id": "mdp.39015005095487",
+  "title": "The trumpet of the swan /",
+  "url": "https://babel.hathitrust.org/cgi/pt?id=mdp.39015005095487",
+  "edition": "1970"
+ },
+ "method": "word-counts",
+ "auto": true,
+ "role": "page",
+ "label": null,
+ "words": 41962,
+ "sentences": 3982,
+ "pages": 218,
+ "hours_silent": 2.8,
+ "hours_aloud": 4.7,
+ "difficulty": {
+  "fk_grade": 3.7,
+  "words_per_sentence": 10.5,
+  "median_sentence": null,
+  "long_sentence_share": null,
+  "syllables_per_word": 1.29
+ },
+ "dialogue_share": null,
+ "generated": "2026-12-10",
+ "vocabulary": {
+  "unique_words": 4104,
+  "ttr_1000": 0.395,
+  "rare_share": 0.0231,
+  "distinctive": [
+   {
+    "w": "moneybag",
+    "n": 31
+   },
+   {
+    "w": "cygnets",
+    "n": 37
+   },
+   {
+    "w": "cygnet",
+    "n": 14
+   },
+   {
+    "w": "storekeeper",
+    "n": 31
+   },
+   {
+    "w": "trumpet",
+    "n": 160
+   },
+   {
+    "w": "glided",
+    "n": 10
+   },
+   {
+    "w": "swans",
+    "n": 71
+   },
+   {
+    "w": "swan",
+    "n": 192
+   },
+   {
+    "w": "trumpeting",
+    "n": 8
+   },
+   {
+    "w": "skunk",
+    "n": 24
+   },
+   {
+    "w": "gazed",
+    "n": 12
+   },
+   {
+    "w": "waterfowl",
+    "n": 12
+   },
+   {
+    "w": "swam",
+    "n": 31
+   },
+   {
+    "w": "slate",
+    "n": 79
+   },
+   {
+    "w": "lifesaving",
+    "n": 9
+   },
+   {
+    "w": "gracefully",
+    "n": 14
+   },
+   {
+    "w": "springtime",
+    "n": 9
+   },
+   {
+    "w": "chalk",
+    "n": 35
+   },
+   {
+    "w": "pond",
+    "n": 67
+   },
+   {
+    "w": "circled",
+    "n": 10
+   },
+   {
+    "w": "glide",
+    "n": 14
+   },
+   {
+    "w": "nodded",
+    "n": 15
+   },
+   {
+    "w": "beep",
+    "n": 15
+   },
+   {
+    "w": "canoe",
+    "n": 16
+   }
+  ],
+  "words_to_know": [
+   {
+    "w": "storekeeper",
+    "n": 31
+   },
+   {
+    "w": "skunk",
+    "n": 24
+   },
+   {
+    "w": "gracefully",
+    "n": 14
+   },
+   {
+    "w": "waterfowl",
+    "n": 12
+   },
+   {
+    "w": "gazed",
+    "n": 12
+   },
+   {
+    "w": "glided",
+    "n": 10
+   },
+   {
+    "w": "circled",
+    "n": 10
+   },
+   {
+    "w": "springtime",
+    "n": 9
+   },
+   {
+    "w": "lifesaving",
+    "n": 9
+   },
+   {
+    "w": "trumpeting",
+    "n": 8
+   },
+   {
+    "w": "dreamer",
+    "n": 8
+   },
+   {
+    "w": "splashed",
+    "n": 7
+   },
+   {
+    "w": "hatched",
+    "n": 7
+   },
+   {
+    "w": "greening",
+    "n": 7
+   },
+   {
+    "w": "campers",
+    "n": 7
+   },
+   {
+    "w": "watercress",
+    "n": 6
+   },
+   {
+    "w": "splashing",
+    "n": 6
+   },
+   {
+    "w": "rapture",
+    "n": 6
+   },
+   {
+    "w": "crawled",
+    "n": 6
+   },
+   {
+    "w": "bugle",
+    "n": 6
+   },
+   {
+    "w": "swamps",
+    "n": 5
+   },
+   {
+    "w": "spied",
+    "n": 5
+   },
+   {
+    "w": "paddled",
+    "n": 5
+   },
+   {
+    "w": "clipped",
+    "n": 5
+   },
+   {
+    "w": "bough",
+    "n": 5
+   },
+   {
+    "w": "splashdown",
+    "n": 4
+   },
+   {
+    "w": "shoelace",
+    "n": 4
+   },
+   {
+    "w": "roared",
+    "n": 4
+   },
+   {
+    "w": "rapped",
+    "n": 4
+   },
+   {
+    "w": "noose",
+    "n": 4
+   }
+  ]
+ },
+ "arc": {
+  "points": [
+   0.401,
+   0.25,
+   0.057,
+   0.092,
+   0.115,
+   0.154,
+   0.177,
+   0.141,
+   0.186,
+   0.384,
+   0.687,
+   1.132,
+   1.227,
+   1.277,
+   1.246,
+   1.101,
+   1.01,
+   0.851,
+   0.657,
+   0.264,
+   -0.194,
+   -0.396,
+   -0.616,
+   -0.845,
+   -0.992,
+   -1.166,
+   -1.317,
+   -1.478,
+   -1.443,
+   -1.461,
+   -1.586,
+   -1.623,
+   -1.558,
+   -1.466,
+   -1.378,
+   -1.226,
+   -1.144,
+   -1.246,
+   -1.246,
+   -1.077,
+   -0.928,
+   -0.915,
+   -0.993,
+   -1.017,
+   -1.093,
+   -1.061,
+   -0.899,
+   -0.793,
+   -0.84,
+   -0.762,
+   -0.62,
+   -0.323,
+   -0.075,
+   0.111,
+   0.187,
+   0.312,
+   0.428,
+   0.595,
+   0.569,
+   0.706,
+   0.774,
+   0.863,
+   1.053,
+   1.29,
+   1.442,
+   1.48,
+   1.461,
+   1.552,
+   1.468,
+   1.35,
+   1.223,
+   1.06,
+   0.936,
+   0.8,
+   0.901,
+   1.026,
+   1.063,
+   1.111,
+   1.205,
+   1.321,
+   1.439,
+   1.422,
+   1.306,
+   0.952,
+   0.584,
+   0.238,
+   -0.104,
+   -0.539,
+   -0.965,
+   -1.322,
+   -1.556,
+   -1.583,
+   -1.406,
+   -1.196,
+   -0.902,
+   -0.555,
+   -0.319,
+   -0.058,
+   0.179,
+   0.467
+  ],
+  "chapter_marks": [],
+  "method": "VADER word sentiment on each page's word counts (no text), 100 equal slices, smoothed, z-scored"
+ },
+ "cast": {
+  "nodes": [
+   {
+    "id": "Louis",
+    "mentions": 476,
+    "first_chapter": 2,
+    "by_chapter": [
+     0,
+     18,
+     57,
+     55,
+     51,
+     67,
+     83,
+     64,
+     51,
+     30
+    ]
+   },
+   {
+    "id": "Sam",
+    "mentions": 234,
+    "first_chapter": 1,
+    "by_chapter": [
+     31,
+     31,
+     45,
+     13,
+     39,
+     12,
+     4,
+     0,
+     43,
+     16
+    ]
+   },
+   {
+    "id": "Serena",
+    "mentions": 95,
+    "first_chapter": 4,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     2,
+     2,
+     7,
+     5,
+     43,
+     23,
+     13
+    ]
+   },
+   {
+    "id": "Beaver",
+    "mentions": 63,
+    "first_chapter": 1,
+    "by_chapter": [
+     11,
+     4,
+     11,
+     3,
+     11,
+     2,
+     2,
+     0,
+     5,
+     14
+    ]
+   },
+   {
+    "id": "Applegate",
+    "mentions": 44,
+    "first_chapter": 5,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     0,
+     10,
+     32,
+     0,
+     1,
+     0,
+     1
+    ]
+   },
+   {
+    "id": "Boatman",
+    "mentions": 35,
+    "first_chapter": 6,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     21,
+     12,
+     0,
+     0,
+     2
+    ]
+   },
+   {
+    "id": "Montana",
+    "mentions": 31,
+    "first_chapter": 1,
+    "by_chapter": [
+     2,
+     5,
+     11,
+     3,
+     1,
+     1,
+     2,
+     1,
+     4,
+     1
+    ]
+   },
+   {
+    "id": "Philadelphia",
+    "mentions": 31,
+    "first_chapter": 7,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     10,
+     9,
+     8,
+     4
+    ]
+   },
+   {
+    "id": "Boston",
+    "mentions": 25,
+    "first_chapter": 1,
+    "by_chapter": [
+     1,
+     0,
+     0,
+     0,
+     0,
+     13,
+     6,
+     0,
+     2,
+     3
+    ]
+   },
+   {
+    "id": "Brickle",
+    "mentions": 25,
+    "first_chapter": 5,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     0,
+     15,
+     10,
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "id": "Canada",
+    "mentions": 24,
+    "first_chapter": 1,
+    "by_chapter": [
+     12,
+     0,
+     1,
+     1,
+     1,
+     0,
+     0,
+     1,
+     2,
+     6
+    ]
+   },
+   {
+    "id": "Lucas",
+    "mentions": 17,
+    "first_chapter": 7,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     16,
+     1,
+     0,
+     0
+    ]
+   }
+  ],
+  "edges": [
+   {
+    "a": "Louis",
+    "b": "Sam",
+    "w": 47
+   },
+   {
+    "a": "Louis",
+    "b": "Serena",
+    "w": 42
+   },
+   {
+    "a": "Beaver",
+    "b": "Sam",
+    "w": 37
+   },
+   {
+    "a": "Beaver",
+    "b": "Louis",
+    "w": 26
+   },
+   {
+    "a": "Louis",
+    "b": "Philadelphia",
+    "w": 21
+   },
+   {
+    "a": "Louis",
+    "b": "Montana",
+    "w": 18
+   },
+   {
+    "a": "Boston",
+    "b": "Louis",
+    "w": 16
+   },
+   {
+    "a": "Sam",
+    "b": "Serena",
+    "w": 15
+   },
+   {
+    "a": "Boatman",
+    "b": "Louis",
+    "w": 15
+   },
+   {
+    "a": "Philadelphia",
+    "b": "Serena",
+    "w": 13
+   },
+   {
+    "a": "Canada",
+    "b": "Sam",
+    "w": 12
+   },
+   {
+    "a": "Montana",
+    "b": "Sam",
+    "w": 10
+   },
+   {
+    "a": "Canada",
+    "b": "Louis",
+    "w": 10
+   },
+   {
+    "a": "Beaver",
+    "b": "Serena",
+    "w": 10
+   },
+   {
+    "a": "Applegate",
+    "b": "Louis",
+    "w": 9
+   },
+   {
+    "a": "Philadelphia",
+    "b": "Sam",
+    "w": 9
+   },
+   {
+    "a": "Beaver",
+    "b": "Canada",
+    "w": 8
+   },
+   {
+    "a": "Brickle",
+    "b": "Louis",
+    "w": 8
+   },
+   {
+    "a": "Louis",
+    "b": "Lucas",
+    "w": 8
+   },
+   {
+    "a": "Brickle",
+    "b": "Sam",
+    "w": 7
+   },
+   {
+    "a": "Applegate",
+    "b": "Sam",
+    "w": 7
+   },
+   {
+    "a": "Beaver",
+    "b": "Montana",
+    "w": 6
+   },
+   {
+    "a": "Montana",
+    "b": "Serena",
+    "w": 6
+   },
+   {
+    "a": "Boston",
+    "b": "Sam",
+    "w": 6
+   },
+   {
+    "a": "Boatman",
+    "b": "Boston",
+    "w": 6
+   },
+   {
+    "a": "Canada",
+    "b": "Serena",
+    "w": 6
+   },
+   {
+    "a": "Applegate",
+    "b": "Brickle",
+    "w": 5
+   },
+   {
+    "a": "Boston",
+    "b": "Serena",
+    "w": 5
+   },
+   {
+    "a": "Boston",
+    "b": "Philadelphia",
+    "w": 5
+   },
+   {
+    "a": "Lucas",
+    "b": "Philadelphia",
+    "w": 5
+   },
+   {
+    "a": "Canada",
+    "b": "Montana",
+    "w": 4
+   },
+   {
+    "a": "Applegate",
+    "b": "Beaver",
+    "w": 4
+   },
+   {
+    "a": "Canada",
+    "b": "Philadelphia",
+    "w": 4
+   },
+   {
+    "a": "Beaver",
+    "b": "Philadelphia",
+    "w": 4
+   },
+   {
+    "a": "Montana",
+    "b": "Philadelphia",
+    "w": 4
+   },
+   {
+    "a": "Beaver",
+    "b": "Brickle",
+    "w": 3
+   },
+   {
+    "a": "Beaver",
+    "b": "Boston",
+    "w": 3
+   }
+  ],
+  "slices": 10,
+  "method": "The most-named proper nouns in HathiTrust's per-page word counts (can include places). Two are linked when named on the same page 3+ times. Columns are tenths of the book."
+ }
+}

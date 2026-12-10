@@ -1,0 +1,955 @@
+{
+ "slug": "nostromo",
+ "source": {
+  "name": "Project Gutenberg",
+  "id": 2021,
+  "title": "Nostromo: A Tale of the Seaboard",
+  "url": "https://www.gutenberg.org/ebooks/2021"
+ },
+ "method": "full-text",
+ "auto": true,
+ "role": "page",
+ "label": null,
+ "words": 171970,
+ "sentences": 9532,
+ "hours_silent": 11.5,
+ "hours_aloud": 19.1,
+ "difficulty": {
+  "fk_grade": 8.3,
+  "words_per_sentence": 18.0,
+  "median_sentence": 14.0,
+  "long_sentence_share": 0.086,
+  "syllables_per_word": 1.43
+ },
+ "sentence_hist": [
+  0.1622,
+  0.2183,
+  0.1666,
+  0.12,
+  0.0981,
+  0.0686,
+  0.0859,
+  0.043,
+  0.0372
+ ],
+ "dialogue_share": 0.266,
+ "generated": "2026-12-10",
+ "vocabulary": {
+  "unique_words": 12353,
+  "ttr_1000": 0.47,
+  "rare_share": 0.0503,
+  "distinctive": [
+   {
+    "w": "corredor",
+    "n": 17
+   },
+   {
+    "w": "telegraphist",
+    "n": 10
+   },
+   {
+    "w": "senora",
+    "n": 38
+   },
+   {
+    "w": "moodily",
+    "n": 8
+   },
+   {
+    "w": "mozo",
+    "n": 13
+   },
+   {
+    "w": "caballeros",
+    "n": 19
+   },
+   {
+    "w": "leonine",
+    "n": 8
+   },
+   {
+    "w": "murmured",
+    "n": 42
+   },
+   {
+    "w": "whiskered",
+    "n": 8
+   },
+   {
+    "w": "immobility",
+    "n": 22
+   },
+   {
+    "w": "muttered",
+    "n": 59
+   },
+   {
+    "w": "gleamed",
+    "n": 8
+   },
+   {
+    "w": "moustaches",
+    "n": 15
+   },
+   {
+    "w": "ingots",
+    "n": 20
+   },
+   {
+    "w": "incorruptible",
+    "n": 15
+   },
+   {
+    "w": "motionless",
+    "n": 43
+   },
+   {
+    "w": "ponchos",
+    "n": 8
+   },
+   {
+    "w": "peons",
+    "n": 8
+   },
+   {
+    "w": "sala",
+    "n": 25
+   },
+   {
+    "w": "balustrade",
+    "n": 8
+   },
+   {
+    "w": "sombre",
+    "n": 19
+   },
+   {
+    "w": "murmur",
+    "n": 22
+   },
+   {
+    "w": "clasped",
+    "n": 10
+   },
+   {
+    "w": "sombrero",
+    "n": 9
+   }
+  ],
+  "words_to_know": [
+   {
+    "w": "muttered",
+    "n": 59
+   },
+   {
+    "w": "motionless",
+    "n": 43
+   },
+   {
+    "w": "murmured",
+    "n": 42
+   },
+   {
+    "w": "senora",
+    "n": 38
+   },
+   {
+    "w": "lighted",
+    "n": 30
+   },
+   {
+    "w": "jetty",
+    "n": 26
+   },
+   {
+    "w": "stillness",
+    "n": 22
+   },
+   {
+    "w": "murmur",
+    "n": 22
+   },
+   {
+    "w": "mules",
+    "n": 22
+   },
+   {
+    "w": "immobility",
+    "n": 22
+   },
+   {
+    "w": "scorn",
+    "n": 21
+   },
+   {
+    "w": "exclaimed",
+    "n": 21
+   },
+   {
+    "w": "ingots",
+    "n": 20
+   },
+   {
+    "w": "gleam",
+    "n": 20
+   },
+   {
+    "w": "sombre",
+    "n": 19
+   },
+   {
+    "w": "moustache",
+    "n": 19
+   },
+   {
+    "w": "caballeros",
+    "n": 19
+   },
+   {
+    "w": "ravine",
+    "n": 18
+   },
+   {
+    "w": "obscurity",
+    "n": 18
+   },
+   {
+    "w": "horseman",
+    "n": 16
+   },
+   {
+    "w": "trembling",
+    "n": 15
+   },
+   {
+    "w": "moustaches",
+    "n": 15
+   },
+   {
+    "w": "incorruptible",
+    "n": 15
+   },
+   {
+    "w": "impatience",
+    "n": 15
+   },
+   {
+    "w": "glanced",
+    "n": 14
+   },
+   {
+    "w": "workmen",
+    "n": 13
+   },
+   {
+    "w": "uttered",
+    "n": 13
+   },
+   {
+    "w": "thoughtfully",
+    "n": 12
+   },
+   {
+    "w": "tenderness",
+    "n": 12
+   },
+   {
+    "w": "seaboard",
+    "n": 12
+   }
+  ]
+ },
+ "chapters": [
+  {
+   "n": 1,
+   "label": "Whole book",
+   "title": null,
+   "words": 171970,
+   "aloud_min": 1146,
+   "silent_min": 688
+  }
+ ],
+ "first_line": "“So foul a sky clears not without a storm.” --SHAKESPEARE",
+ "arc": {
+  "points": [
+   0.301,
+   0.367,
+   0.349,
+   0.303,
+   0.295,
+   0.371,
+   0.464,
+   0.527,
+   0.572,
+   0.576,
+   0.592,
+   0.732,
+   0.939,
+   1.144,
+   1.298,
+   1.431,
+   1.518,
+   1.622,
+   1.756,
+   1.873,
+   1.924,
+   1.929,
+   1.877,
+   1.813,
+   1.731,
+   1.732,
+   1.685,
+   1.629,
+   1.549,
+   1.446,
+   1.338,
+   1.241,
+   1.145,
+   1.055,
+   0.902,
+   0.785,
+   0.637,
+   0.52,
+   0.405,
+   0.271,
+   0.113,
+   -0.053,
+   -0.209,
+   -0.343,
+   -0.536,
+   -0.671,
+   -0.818,
+   -0.955,
+   -1.021,
+   -0.983,
+   -0.925,
+   -0.9,
+   -0.88,
+   -0.798,
+   -0.775,
+   -0.752,
+   -0.736,
+   -0.807,
+   -0.982,
+   -1.163,
+   -1.245,
+   -1.294,
+   -1.304,
+   -1.246,
+   -1.184,
+   -1.091,
+   -0.953,
+   -0.757,
+   -0.547,
+   -0.464,
+   -0.417,
+   -0.492,
+   -0.626,
+   -0.776,
+   -0.971,
+   -1.131,
+   -1.288,
+   -1.403,
+   -1.422,
+   -1.432,
+   -1.323,
+   -1.182,
+   -0.997,
+   -0.76,
+   -0.55,
+   -0.331,
+   -0.194,
+   -0.084,
+   0.016,
+   0.062,
+   0.08,
+   0.044,
+   -0.029,
+   -0.118,
+   -0.273,
+   -0.399,
+   -0.469,
+   -0.547,
+   -0.635,
+   -0.723
+  ],
+  "chapter_marks": [
+   0.0
+  ],
+  "method": "VADER sentence sentiment, 100 equal slices, smoothed, z-scored"
+ },
+ "cast": {
+  "nodes": [
+   {
+    "id": "Gould",
+    "mentions": 602,
+    "first_chapter": 1,
+    "by_chapter": [
+     602
+    ]
+   },
+   {
+    "id": "Nostromo",
+    "mentions": 355,
+    "first_chapter": 1,
+    "by_chapter": [
+     355
+    ]
+   },
+   {
+    "id": "Sulaco",
+    "mentions": 311,
+    "first_chapter": 1,
+    "by_chapter": [
+     311
+    ]
+   },
+   {
+    "id": "Decoud",
+    "mentions": 282,
+    "first_chapter": 1,
+    "by_chapter": [
+     282
+    ]
+   },
+   {
+    "id": "Charles",
+    "mentions": 216,
+    "first_chapter": 1,
+    "by_chapter": [
+     216
+    ]
+   },
+   {
+    "id": "Capataz",
+    "mentions": 206,
+    "first_chapter": 1,
+    "by_chapter": [
+     206
+    ]
+   },
+   {
+    "id": "Mitchell",
+    "mentions": 172,
+    "first_chapter": 1,
+    "by_chapter": [
+     172
+    ]
+   },
+   {
+    "id": "Sotillo",
+    "mentions": 153,
+    "first_chapter": 1,
+    "by_chapter": [
+     153
+    ]
+   },
+   {
+    "id": "San",
+    "mentions": 147,
+    "first_chapter": 1,
+    "by_chapter": [
+     147
+    ]
+   },
+   {
+    "id": "Tome",
+    "mentions": 134,
+    "first_chapter": 1,
+    "by_chapter": [
+     134
+    ]
+   },
+   {
+    "id": "Antonia",
+    "mentions": 125,
+    "first_chapter": 1,
+    "by_chapter": [
+     125
+    ]
+   },
+   {
+    "id": "Costaguana",
+    "mentions": 114,
+    "first_chapter": 1,
+    "by_chapter": [
+     114
+    ]
+   },
+   {
+    "id": "Montero",
+    "mentions": 114,
+    "first_chapter": 1,
+    "by_chapter": [
+     114
+    ]
+   },
+   {
+    "id": "Jose",
+    "mentions": 95,
+    "first_chapter": 1,
+    "by_chapter": [
+     95
+    ]
+   }
+  ],
+  "edges": [
+   {
+    "a": "Charles",
+    "b": "Gould",
+    "w": 160
+   },
+   {
+    "a": "San",
+    "b": "Tome",
+    "w": 110
+   },
+   {
+    "a": "Gould",
+    "b": "Sulaco",
+    "w": 94
+   },
+   {
+    "a": "Gould",
+    "b": "San",
+    "w": 66
+   },
+   {
+    "a": "Gould",
+    "b": "Tome",
+    "w": 62
+   },
+   {
+    "a": "Decoud",
+    "b": "Nostromo",
+    "w": 56
+   },
+   {
+    "a": "Capataz",
+    "b": "Nostromo",
+    "w": 52
+   },
+   {
+    "a": "Costaguana",
+    "b": "Gould",
+    "w": 44
+   },
+   {
+    "a": "Decoud",
+    "b": "Gould",
+    "w": 44
+   },
+   {
+    "a": "Capataz",
+    "b": "Decoud",
+    "w": 43
+   },
+   {
+    "a": "Charles",
+    "b": "San",
+    "w": 41
+   },
+   {
+    "a": "Costaguana",
+    "b": "Sulaco",
+    "w": 40
+   },
+   {
+    "a": "San",
+    "b": "Sulaco",
+    "w": 40
+   },
+   {
+    "a": "Charles",
+    "b": "Tome",
+    "w": 39
+   },
+   {
+    "a": "Nostromo",
+    "b": "Sulaco",
+    "w": 37
+   },
+   {
+    "a": "Sulaco",
+    "b": "Tome",
+    "w": 37
+   },
+   {
+    "a": "Charles",
+    "b": "Sulaco",
+    "w": 36
+   },
+   {
+    "a": "Decoud",
+    "b": "Sulaco",
+    "w": 36
+   },
+   {
+    "a": "Mitchell",
+    "b": "Nostromo",
+    "w": 36
+   },
+   {
+    "a": "Capataz",
+    "b": "Sulaco",
+    "w": 34
+   },
+   {
+    "a": "Gould",
+    "b": "Jose",
+    "w": 34
+   },
+   {
+    "a": "Gould",
+    "b": "Nostromo",
+    "w": 32
+   },
+   {
+    "a": "Montero",
+    "b": "Sulaco",
+    "w": 31
+   },
+   {
+    "a": "Antonia",
+    "b": "Gould",
+    "w": 30
+   },
+   {
+    "a": "Antonia",
+    "b": "Decoud",
+    "w": 29
+   },
+   {
+    "a": "Mitchell",
+    "b": "Sulaco",
+    "w": 29
+   },
+   {
+    "a": "Mitchell",
+    "b": "Sotillo",
+    "w": 27
+   },
+   {
+    "a": "Gould",
+    "b": "Mitchell",
+    "w": 26
+   },
+   {
+    "a": "Jose",
+    "b": "Sulaco",
+    "w": 24
+   },
+   {
+    "a": "Gould",
+    "b": "Montero",
+    "w": 22
+   },
+   {
+    "a": "Costaguana",
+    "b": "San",
+    "w": 22
+   },
+   {
+    "a": "Capataz",
+    "b": "Gould",
+    "w": 22
+   },
+   {
+    "a": "Capataz",
+    "b": "Mitchell",
+    "w": 21
+   },
+   {
+    "a": "Costaguana",
+    "b": "Tome",
+    "w": 21
+   },
+   {
+    "a": "Decoud",
+    "b": "Jose",
+    "w": 20
+   },
+   {
+    "a": "Charles",
+    "b": "Costaguana",
+    "w": 20
+   },
+   {
+    "a": "Antonia",
+    "b": "Jose",
+    "w": 18
+   },
+   {
+    "a": "Nostromo",
+    "b": "Sotillo",
+    "w": 18
+   },
+   {
+    "a": "Antonia",
+    "b": "Sulaco",
+    "w": 17
+   },
+   {
+    "a": "Charles",
+    "b": "Jose",
+    "w": 16
+   },
+   {
+    "a": "Costaguana",
+    "b": "Jose",
+    "w": 15
+   },
+   {
+    "a": "Jose",
+    "b": "Montero",
+    "w": 14
+   },
+   {
+    "a": "Sotillo",
+    "b": "Sulaco",
+    "w": 14
+   },
+   {
+    "a": "Decoud",
+    "b": "Montero",
+    "w": 12
+   },
+   {
+    "a": "Costaguana",
+    "b": "Montero",
+    "w": 11
+   },
+   {
+    "a": "Montero",
+    "b": "San",
+    "w": 11
+   },
+   {
+    "a": "Charles",
+    "b": "Decoud",
+    "w": 11
+   },
+   {
+    "a": "Decoud",
+    "b": "Mitchell",
+    "w": 11
+   },
+   {
+    "a": "Charles",
+    "b": "Mitchell",
+    "w": 10
+   },
+   {
+    "a": "Jose",
+    "b": "San",
+    "w": 10
+   },
+   {
+    "a": "Jose",
+    "b": "Tome",
+    "w": 10
+   },
+   {
+    "a": "Costaguana",
+    "b": "Decoud",
+    "w": 10
+   },
+   {
+    "a": "Gould",
+    "b": "Sotillo",
+    "w": 10
+   },
+   {
+    "a": "Montero",
+    "b": "Sotillo",
+    "w": 10
+   },
+   {
+    "a": "Montero",
+    "b": "Tome",
+    "w": 9
+   },
+   {
+    "a": "Decoud",
+    "b": "San",
+    "w": 9
+   },
+   {
+    "a": "Nostromo",
+    "b": "San",
+    "w": 8
+   },
+   {
+    "a": "Nostromo",
+    "b": "Tome",
+    "w": 8
+   },
+   {
+    "a": "Antonia",
+    "b": "Nostromo",
+    "w": 8
+   },
+   {
+    "a": "Costaguana",
+    "b": "Mitchell",
+    "w": 8
+   },
+   {
+    "a": "Costaguana",
+    "b": "Nostromo",
+    "w": 8
+   },
+   {
+    "a": "Mitchell",
+    "b": "San",
+    "w": 8
+   },
+   {
+    "a": "Mitchell",
+    "b": "Tome",
+    "w": 8
+   },
+   {
+    "a": "Charles",
+    "b": "Montero",
+    "w": 8
+   },
+   {
+    "a": "Antonia",
+    "b": "Costaguana",
+    "w": 8
+   },
+   {
+    "a": "Decoud",
+    "b": "Tome",
+    "w": 8
+   },
+   {
+    "a": "Antonia",
+    "b": "Charles",
+    "w": 8
+   },
+   {
+    "a": "Decoud",
+    "b": "Sotillo",
+    "w": 8
+   },
+   {
+    "a": "Montero",
+    "b": "Nostromo",
+    "w": 7
+   },
+   {
+    "a": "Capataz",
+    "b": "Charles",
+    "w": 7
+   },
+   {
+    "a": "Charles",
+    "b": "Nostromo",
+    "w": 7
+   },
+   {
+    "a": "Capataz",
+    "b": "San",
+    "w": 7
+   },
+   {
+    "a": "Capataz",
+    "b": "Tome",
+    "w": 7
+   },
+   {
+    "a": "San",
+    "b": "Sotillo",
+    "w": 7
+   },
+   {
+    "a": "Sotillo",
+    "b": "Tome",
+    "w": 7
+   },
+   {
+    "a": "Capataz",
+    "b": "Sotillo",
+    "w": 7
+   },
+   {
+    "a": "Antonia",
+    "b": "Montero",
+    "w": 6
+   },
+   {
+    "a": "Jose",
+    "b": "Mitchell",
+    "w": 5
+   },
+   {
+    "a": "Jose",
+    "b": "Nostromo",
+    "w": 5
+   },
+   {
+    "a": "Antonia",
+    "b": "Capataz",
+    "w": 5
+   },
+   {
+    "a": "Charles",
+    "b": "Sotillo",
+    "w": 4
+   },
+   {
+    "a": "Capataz",
+    "b": "Costaguana",
+    "w": 3
+   },
+   {
+    "a": "Mitchell",
+    "b": "Montero",
+    "w": 3
+   },
+   {
+    "a": "Capataz",
+    "b": "Jose",
+    "w": 3
+   },
+   {
+    "a": "Antonia",
+    "b": "San",
+    "w": 3
+   },
+   {
+    "a": "Antonia",
+    "b": "Tome",
+    "w": 3
+   },
+   {
+    "a": "Capataz",
+    "b": "Montero",
+    "w": 3
+   },
+   {
+    "a": "Jose",
+    "b": "Sotillo",
+    "w": 3
+   },
+   {
+    "a": "Antonia",
+    "b": "Mitchell",
+    "w": 2
+   },
+   {
+    "a": "Antonia",
+    "b": "Sotillo",
+    "w": 2
+   },
+   {
+    "a": "Costaguana",
+    "b": "Sotillo",
+    "w": 2
+   }
+  ],
+  "method": "Name mentions; two characters are linked when named in the same paragraph (2+ times). Names found automatically: the most-named capitalised words, which can include places."
+ }
+}

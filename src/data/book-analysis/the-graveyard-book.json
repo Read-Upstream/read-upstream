@@ -1,0 +1,756 @@
+{
+ "slug": "the-graveyard-book",
+ "source": {
+  "name": "HathiTrust",
+  "id": "ucbk.ark:/28722/h2348gg9w",
+  "title": "The graveyard book /",
+  "url": "https://babel.hathitrust.org/cgi/pt?id=ucbk.ark:/28722/h2348gg9w",
+  "edition": "2008"
+ },
+ "method": "word-counts",
+ "auto": true,
+ "role": "page",
+ "label": null,
+ "words": 68574,
+ "sentences": 6472,
+ "pages": 317,
+ "hours_silent": 4.6,
+ "hours_aloud": 7.6,
+ "difficulty": {
+  "fk_grade": 3.5,
+  "words_per_sentence": 10.6,
+  "median_sentence": null,
+  "long_sentence_share": null,
+  "syllables_per_word": 1.27
+ },
+ "dialogue_share": null,
+ "generated": "2026-12-10",
+ "vocabulary": {
+  "unique_words": 5838,
+  "ttr_1000": 0.386,
+  "rare_share": 0.0252,
+  "distinctive": [
+   {
+    "w": "graveyard",
+    "n": 221
+   },
+   {
+    "w": "ghouls",
+    "n": 34
+   },
+   {
+    "w": "brooch",
+    "n": 33
+   },
+   {
+    "w": "headstone",
+    "n": 17
+   },
+   {
+    "w": "mausoleum",
+    "n": 18
+   },
+   {
+    "w": "ghoul",
+    "n": 16
+   },
+   {
+    "w": "storeroom",
+    "n": 8
+   },
+   {
+    "w": "sniffed",
+    "n": 13
+   },
+   {
+    "w": "growled",
+    "n": 8
+   },
+   {
+    "w": "crypt",
+    "n": 19
+   },
+   {
+    "w": "gaunt",
+    "n": 9
+   },
+   {
+    "w": "nodded",
+    "n": 29
+   },
+   {
+    "w": "grinned",
+    "n": 8
+   },
+   {
+    "w": "hesitated",
+    "n": 11
+   },
+   {
+    "w": "tangle",
+    "n": 10
+   },
+   {
+    "w": "hurried",
+    "n": 9
+   },
+   {
+    "w": "sighed",
+    "n": 8
+   },
+   {
+    "w": "glanced",
+    "n": 8
+   },
+   {
+    "w": "shrugged",
+    "n": 11
+   },
+   {
+    "w": "stared",
+    "n": 20
+   },
+   {
+    "w": "puzzled",
+    "n": 9
+   },
+   {
+    "w": "whispered",
+    "n": 13
+   },
+   {
+    "w": "smiled",
+    "n": 32
+   },
+   {
+    "w": "chapel",
+    "n": 44
+   }
+  ],
+  "words_to_know": [
+   {
+    "w": "ghouls",
+    "n": 34
+   },
+   {
+    "w": "brooch",
+    "n": 33
+   },
+   {
+    "w": "crypt",
+    "n": 19
+   },
+   {
+    "w": "mausoleum",
+    "n": 18
+   },
+   {
+    "w": "headstone",
+    "n": 17
+   },
+   {
+    "w": "ghoul",
+    "n": 16
+   },
+   {
+    "w": "sniffed",
+    "n": 13
+   },
+   {
+    "w": "hesitated",
+    "n": 11
+   },
+   {
+    "w": "tangle",
+    "n": 10
+   },
+   {
+    "w": "puzzled",
+    "n": 9
+   },
+   {
+    "w": "hurried",
+    "n": 9
+   },
+   {
+    "w": "gaunt",
+    "n": 9
+   },
+   {
+    "w": "storeroom",
+    "n": 8
+   },
+   {
+    "w": "sighed",
+    "n": 8
+   },
+   {
+    "w": "growled",
+    "n": 8
+   },
+   {
+    "w": "grinned",
+    "n": 8
+   },
+   {
+    "w": "glanced",
+    "n": 8
+   },
+   {
+    "w": "spire",
+    "n": 7
+   },
+   {
+    "w": "railings",
+    "n": 7
+   },
+   {
+    "w": "gravestone",
+    "n": 7
+   },
+   {
+    "w": "gloved",
+    "n": 7
+   },
+   {
+    "w": "crouched",
+    "n": 7
+   },
+   {
+    "w": "clambered",
+    "n": 7
+   },
+   {
+    "w": "headstones",
+    "n": 6
+   },
+   {
+    "w": "goblet",
+    "n": 6
+   },
+   {
+    "w": "glared",
+    "n": 6
+   },
+   {
+    "w": "coffins",
+    "n": 6
+   },
+   {
+    "w": "cobwebs",
+    "n": 6
+   },
+   {
+    "w": "amphitheater",
+    "n": 6
+   },
+   {
+    "w": "unimpressed",
+    "n": 5
+   }
+  ]
+ },
+ "arc": {
+  "points": [
+   -1.097,
+   -1.018,
+   -0.795,
+   -0.52,
+   -0.191,
+   0.412,
+   0.798,
+   1.13,
+   1.399,
+   1.595,
+   1.775,
+   1.798,
+   1.546,
+   1.059,
+   0.59,
+   0.139,
+   -0.179,
+   -0.427,
+   -0.5,
+   -0.611,
+   -0.757,
+   -0.62,
+   -0.21,
+   0.028,
+   0.257,
+   0.222,
+   0.227,
+   -0.0,
+   0.01,
+   0.102,
+   0.085,
+   -0.17,
+   -0.256,
+   -0.324,
+   -0.139,
+   -0.033,
+   0.263,
+   0.246,
+   0.252,
+   0.261,
+   0.361,
+   0.416,
+   0.531,
+   0.516,
+   0.512,
+   0.45,
+   0.476,
+   0.435,
+   0.398,
+   0.383,
+   0.295,
+   0.138,
+   -0.017,
+   -0.15,
+   -0.348,
+   -0.377,
+   -0.503,
+   -0.751,
+   -1.006,
+   -1.219,
+   -1.567,
+   -1.876,
+   -2.124,
+   -2.252,
+   -2.483,
+   -2.43,
+   -2.222,
+   -2.015,
+   -1.731,
+   -1.177,
+   -0.61,
+   -0.131,
+   0.213,
+   0.556,
+   0.762,
+   1.004,
+   1.218,
+   1.391,
+   1.337,
+   1.195,
+   1.033,
+   0.883,
+   0.722,
+   0.513,
+   0.118,
+   -0.314,
+   -0.733,
+   -0.939,
+   -0.994,
+   -1.003,
+   -0.848,
+   -0.652,
+   -0.444,
+   0.006,
+   0.538,
+   1.126,
+   1.39,
+   1.62,
+   1.909,
+   2.121
+  ],
+  "chapter_marks": [],
+  "method": "VADER word sentiment on each page's word counts (no text), 100 equal slices, smoothed, z-scored"
+ },
+ "cast": {
+  "nodes": [
+   {
+    "id": "Bod",
+    "mentions": 876,
+    "first_chapter": 2,
+    "by_chapter": [
+     0,
+     145,
+     102,
+     91,
+     94,
+     98,
+     81,
+     48,
+     99,
+     118
+    ]
+   },
+   {
+    "id": "Silas",
+    "mentions": 258,
+    "first_chapter": 1,
+    "by_chapter": [
+     22,
+     37,
+     9,
+     20,
+     27,
+     27,
+     39,
+     12,
+     3,
+     62
+    ]
+   },
+   {
+    "id": "Scarlett",
+    "mentions": 214,
+    "first_chapter": 2,
+    "by_chapter": [
+     0,
+     64,
+     0,
+     0,
+     0,
+     0,
+     16,
+     70,
+     37,
+     27
+    ]
+   },
+   {
+    "id": "Owens",
+    "mentions": 152,
+    "first_chapter": 1,
+    "by_chapter": [
+     62,
+     6,
+     4,
+     10,
+     8,
+     16,
+     27,
+     4,
+     3,
+     12
+    ]
+   },
+   {
+    "id": "Jack",
+    "mentions": 139,
+    "first_chapter": 1,
+    "by_chapter": [
+     33,
+     0,
+     0,
+     0,
+     8,
+     8,
+     1,
+     0,
+     51,
+     38
+    ]
+   },
+   {
+    "id": "Frost",
+    "mentions": 70,
+    "first_chapter": 8,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     33,
+     33,
+     4
+    ]
+   },
+   {
+    "id": "Lupescu",
+    "mentions": 61,
+    "first_chapter": 2,
+    "by_chapter": [
+     0,
+     9,
+     24,
+     8,
+     0,
+     0,
+     4,
+     10,
+     2,
+     4
+    ]
+   },
+   {
+    "id": "Nick",
+    "mentions": 48,
+    "first_chapter": 4,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     1,
+     0,
+     27,
+     20,
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "id": "Abanazer",
+    "mentions": 47,
+    "first_chapter": 4,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     23,
+     23,
+     1,
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "id": "Bolger",
+    "mentions": 44,
+    "first_chapter": 4,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     20,
+     23,
+     1,
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "id": "Liza",
+    "mentions": 40,
+    "first_chapter": 4,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     6,
+     18,
+     4,
+     4,
+     1,
+     4,
+     3
+    ]
+   },
+   {
+    "id": "Sleer",
+    "mentions": 34,
+    "first_chapter": 2,
+    "by_chapter": [
+     0,
+     2,
+     0,
+     7,
+     1,
+     0,
+     0,
+     3,
+     1,
+     20
+    ]
+   }
+  ],
+  "edges": [
+   {
+    "a": "Bod",
+    "b": "Silas",
+    "w": 71
+   },
+   {
+    "a": "Bod",
+    "b": "Scarlett",
+    "w": 53
+   },
+   {
+    "a": "Bod",
+    "b": "Owens",
+    "w": 47
+   },
+   {
+    "a": "Bod",
+    "b": "Jack",
+    "w": 31
+   },
+   {
+    "a": "Bod",
+    "b": "Lupescu",
+    "w": 28
+   },
+   {
+    "a": "Frost",
+    "b": "Scarlett",
+    "w": 26
+   },
+   {
+    "a": "Owens",
+    "b": "Silas",
+    "w": 25
+   },
+   {
+    "a": "Lupescu",
+    "b": "Silas",
+    "w": 22
+   },
+   {
+    "a": "Bod",
+    "b": "Liza",
+    "w": 22
+   },
+   {
+    "a": "Bod",
+    "b": "Sleer",
+    "w": 19
+   },
+   {
+    "a": "Bod",
+    "b": "Frost",
+    "w": 19
+   },
+   {
+    "a": "Jack",
+    "b": "Scarlett",
+    "w": 17
+   },
+   {
+    "a": "Abanazer",
+    "b": "Bolger",
+    "w": 16
+   },
+   {
+    "a": "Scarlett",
+    "b": "Sleer",
+    "w": 12
+   },
+   {
+    "a": "Abanazer",
+    "b": "Bod",
+    "w": 12
+   },
+   {
+    "a": "Bod",
+    "b": "Bolger",
+    "w": 12
+   },
+   {
+    "a": "Bod",
+    "b": "Nick",
+    "w": 11
+   },
+   {
+    "a": "Frost",
+    "b": "Jack",
+    "w": 10
+   },
+   {
+    "a": "Scarlett",
+    "b": "Silas",
+    "w": 8
+   },
+   {
+    "a": "Jack",
+    "b": "Sleer",
+    "w": 8
+   },
+   {
+    "a": "Lupescu",
+    "b": "Owens",
+    "w": 7
+   },
+   {
+    "a": "Owens",
+    "b": "Scarlett",
+    "w": 6
+   },
+   {
+    "a": "Liza",
+    "b": "Silas",
+    "w": 6
+   },
+   {
+    "a": "Abanazer",
+    "b": "Liza",
+    "w": 6
+   },
+   {
+    "a": "Bolger",
+    "b": "Liza",
+    "w": 6
+   },
+   {
+    "a": "Jack",
+    "b": "Silas",
+    "w": 6
+   },
+   {
+    "a": "Abanazer",
+    "b": "Jack",
+    "w": 5
+   },
+   {
+    "a": "Bolger",
+    "b": "Jack",
+    "w": 5
+   },
+   {
+    "a": "Liza",
+    "b": "Owens",
+    "w": 5
+   },
+   {
+    "a": "Nick",
+    "b": "Owens",
+    "w": 5
+   },
+   {
+    "a": "Jack",
+    "b": "Owens",
+    "w": 4
+   },
+   {
+    "a": "Silas",
+    "b": "Sleer",
+    "w": 4
+   },
+   {
+    "a": "Jack",
+    "b": "Liza",
+    "w": 4
+   },
+   {
+    "a": "Lupescu",
+    "b": "Scarlett",
+    "w": 4
+   },
+   {
+    "a": "Nick",
+    "b": "Silas",
+    "w": 3
+   },
+   {
+    "a": "Jack",
+    "b": "Lupescu",
+    "w": 3
+   },
+   {
+    "a": "Frost",
+    "b": "Sleer",
+    "w": 3
+   }
+  ],
+  "slices": 10,
+  "method": "The most-named proper nouns in HathiTrust's per-page word counts (can include places). Two are linked when named on the same page 3+ times. Columns are tenths of the book."
+ }
+}

@@ -1,0 +1,776 @@
+{
+ "slug": "2666",
+ "source": {
+  "name": "HathiTrust",
+  "id": "mdp.39015082755987",
+  "title": "2666 /",
+  "url": "https://babel.hathitrust.org/cgi/pt?id=mdp.39015082755987",
+  "edition": "2008"
+ },
+ "method": "word-counts",
+ "auto": true,
+ "role": "page",
+ "label": null,
+ "words": 390218,
+ "sentences": 22573,
+ "pages": 915,
+ "hours_silent": 26.0,
+ "hours_aloud": 43.4,
+ "difficulty": {
+  "fk_grade": 7.5,
+  "words_per_sentence": 17.3,
+  "median_sentence": null,
+  "long_sentence_share": null,
+  "syllables_per_word": 1.39
+ },
+ "dialogue_share": null,
+ "generated": "2026-12-10",
+ "vocabulary": {
+  "unique_words": 17646,
+  "ttr_1000": 0.412,
+  "rare_share": 0.0368,
+  "distinctive": [
+   {
+    "w": "maquiladora",
+    "n": 59
+   },
+   {
+    "w": "maquiladoras",
+    "n": 28
+   },
+   {
+    "w": "posole",
+    "n": 8
+   },
+   {
+    "w": "semblances",
+    "n": 8
+   },
+   {
+    "w": "boardinghouse",
+    "n": 16
+   },
+   {
+    "w": "doormen",
+    "n": 19
+   },
+   {
+    "w": "vaginally",
+    "n": 13
+   },
+   {
+    "w": "lordly",
+    "n": 11
+   },
+   {
+    "w": "gaucho",
+    "n": 16
+   },
+   {
+    "w": "hyoid",
+    "n": 13
+   },
+   {
+    "w": "baroness",
+    "n": 165
+   },
+   {
+    "w": "peacefulness",
+    "n": 11
+   },
+   {
+    "w": "gringo",
+    "n": 24
+   },
+   {
+    "w": "narco",
+    "n": 23
+   },
+   {
+    "w": "anally",
+    "n": 13
+   },
+   {
+    "w": "burro",
+    "n": 10
+   },
+   {
+    "w": "sharpener",
+    "n": 14
+   },
+   {
+    "w": "essayist",
+    "n": 18
+   },
+   {
+    "w": "ventriloquist",
+    "n": 11
+   },
+   {
+    "w": "gazed",
+    "n": 26
+   },
+   {
+    "w": "narcos",
+    "n": 9
+   },
+   {
+    "w": "murmured",
+    "n": 12
+   },
+   {
+    "w": "glimpsed",
+    "n": 17
+   },
+   {
+    "w": "armchairs",
+    "n": 9
+   }
+  ],
+  "words_to_know": [
+   {
+    "w": "ravine",
+    "n": 39
+   },
+   {
+    "w": "seaweed",
+    "n": 29
+   },
+   {
+    "w": "glanced",
+    "n": 27
+   },
+   {
+    "w": "gazed",
+    "n": 26
+   },
+   {
+    "w": "waiters",
+    "n": 25
+   },
+   {
+    "w": "strangled",
+    "n": 25
+   },
+   {
+    "w": "congresswoman",
+    "n": 25
+   },
+   {
+    "w": "gringo",
+    "n": 24
+   },
+   {
+    "w": "narco",
+    "n": 23
+   },
+   {
+    "w": "rancher",
+    "n": 22
+   },
+   {
+    "w": "gazing",
+    "n": 22
+   },
+   {
+    "w": "mathematician",
+    "n": 21
+   },
+   {
+    "w": "motionless",
+    "n": 19
+   },
+   {
+    "w": "doormen",
+    "n": 19
+   },
+   {
+    "w": "typewriter",
+    "n": 18
+   },
+   {
+    "w": "paratroopers",
+    "n": 18
+   },
+   {
+    "w": "essayist",
+    "n": 18
+   },
+   {
+    "w": "armchair",
+    "n": 18
+   },
+   {
+    "w": "semblance",
+    "n": 17
+   },
+   {
+    "w": "glimpsed",
+    "n": 17
+   },
+   {
+    "w": "bodyguards",
+    "n": 17
+   },
+   {
+    "w": "astonishment",
+    "n": 17
+   },
+   {
+    "w": "showered",
+    "n": 16
+   },
+   {
+    "w": "gaucho",
+    "n": 16
+   },
+   {
+    "w": "strangulation",
+    "n": 14
+   },
+   {
+    "w": "sharpener",
+    "n": 14
+   },
+   {
+    "w": "morgue",
+    "n": 14
+   },
+   {
+    "w": "madmen",
+    "n": 14
+   },
+   {
+    "w": "doorman",
+    "n": 14
+   },
+   {
+    "w": "vaginally",
+    "n": 13
+   }
+  ]
+ },
+ "arc": {
+  "points": [
+   1.711,
+   1.664,
+   1.615,
+   1.537,
+   1.461,
+   1.35,
+   1.253,
+   1.133,
+   1.049,
+   1.026,
+   0.999,
+   0.97,
+   0.985,
+   1.011,
+   1.026,
+   1.045,
+   1.067,
+   1.078,
+   1.014,
+   0.929,
+   0.821,
+   0.708,
+   0.608,
+   0.458,
+   0.285,
+   0.156,
+   0.045,
+   0.004,
+   -0.009,
+   0.052,
+   0.055,
+   0.036,
+   0.072,
+   0.112,
+   0.082,
+   -0.023,
+   -0.191,
+   -0.394,
+   -0.637,
+   -0.766,
+   -0.883,
+   -1.015,
+   -1.106,
+   -1.157,
+   -1.131,
+   -1.094,
+   -1.05,
+   -1.063,
+   -1.195,
+   -1.341,
+   -1.479,
+   -1.669,
+   -1.852,
+   -2.043,
+   -2.198,
+   -2.32,
+   -2.331,
+   -2.225,
+   -2.071,
+   -1.901,
+   -1.66,
+   -1.398,
+   -1.154,
+   -0.884,
+   -0.597,
+   -0.333,
+   -0.129,
+   0.046,
+   0.222,
+   0.372,
+   0.47,
+   0.593,
+   0.654,
+   0.679,
+   0.655,
+   0.603,
+   0.546,
+   0.451,
+   0.299,
+   0.211,
+   0.091,
+   0.006,
+   -0.058,
+   -0.085,
+   -0.073,
+   -0.05,
+   0.024,
+   0.166,
+   0.239,
+   0.336,
+   0.426,
+   0.486,
+   0.515,
+   0.56,
+   0.596,
+   0.6,
+   0.575,
+   0.583,
+   0.576,
+   0.561
+  ],
+  "chapter_marks": [],
+  "method": "VADER word sentiment on each page's word counts (no text), 100 equal slices, smoothed, z-scored"
+ },
+ "cast": {
+  "nodes": [
+   {
+    "id": "Archimboldi",
+    "mentions": 566,
+    "first_chapter": 1,
+    "by_chapter": [
+     138,
+     86,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     66,
+     276
+    ]
+   },
+   {
+    "id": "Espinoza",
+    "mentions": 519,
+    "first_chapter": 1,
+    "by_chapter": [
+     320,
+     199,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "id": "Pelletier",
+    "mentions": 490,
+    "first_chapter": 1,
+    "by_chapter": [
+     341,
+     149,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "id": "Santa",
+    "mentions": 478,
+    "first_chapter": 2,
+    "by_chapter": [
+     0,
+     35,
+     47,
+     54,
+     86,
+     123,
+     102,
+     9,
+     0,
+     22
+    ]
+   },
+   {
+    "id": "Teresa",
+    "mentions": 452,
+    "first_chapter": 2,
+    "by_chapter": [
+     0,
+     35,
+     40,
+     51,
+     74,
+     123,
+     98,
+     9,
+     0,
+     22
+    ]
+   },
+   {
+    "id": "Amalfitano",
+    "mentions": 433,
+    "first_chapter": 2,
+    "by_chapter": [
+     0,
+     137,
+     217,
+     77,
+     0,
+     0,
+     0,
+     0,
+     0,
+     2
+    ]
+   },
+   {
+    "id": "Reiter",
+    "mentions": 433,
+    "first_chapter": 2,
+    "by_chapter": [
+     0,
+     8,
+     0,
+     0,
+     0,
+     0,
+     0,
+     230,
+     193,
+     2
+    ]
+   },
+   {
+    "id": "Norton",
+    "mentions": 381,
+    "first_chapter": 1,
+    "by_chapter": [
+     256,
+     125,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "id": "Rosa",
+    "mentions": 345,
+    "first_chapter": 2,
+    "by_chapter": [
+     0,
+     27,
+     53,
+     242,
+     0,
+     21,
+     2,
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "id": "Morini",
+    "mentions": 276,
+    "first_chapter": 1,
+    "by_chapter": [
+     187,
+     89,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "id": "Haas",
+    "mentions": 255,
+    "first_chapter": 6,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     186,
+     60,
+     5,
+     0,
+     4
+    ]
+   },
+   {
+    "id": "Lotte",
+    "mentions": 234,
+    "first_chapter": 8,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     6,
+     5,
+     223
+    ]
+   }
+  ],
+  "edges": [
+   {
+    "a": "Santa",
+    "b": "Teresa",
+    "w": 265
+   },
+   {
+    "a": "Espinoza",
+    "b": "Pelletier",
+    "w": 117
+   },
+   {
+    "a": "Norton",
+    "b": "Pelletier",
+    "w": 94
+   },
+   {
+    "a": "Espinoza",
+    "b": "Norton",
+    "w": 92
+   },
+   {
+    "a": "Archimboldi",
+    "b": "Pelletier",
+    "w": 68
+   },
+   {
+    "a": "Archimboldi",
+    "b": "Espinoza",
+    "w": 64
+   },
+   {
+    "a": "Morini",
+    "b": "Pelletier",
+    "w": 51
+   },
+   {
+    "a": "Archimboldi",
+    "b": "Norton",
+    "w": 51
+   },
+   {
+    "a": "Espinoza",
+    "b": "Morini",
+    "w": 50
+   },
+   {
+    "a": "Morini",
+    "b": "Norton",
+    "w": 47
+   },
+   {
+    "a": "Amalfitano",
+    "b": "Rosa",
+    "w": 47
+   },
+   {
+    "a": "Haas",
+    "b": "Santa",
+    "w": 39
+   },
+   {
+    "a": "Haas",
+    "b": "Teresa",
+    "w": 39
+   },
+   {
+    "a": "Amalfitano",
+    "b": "Santa",
+    "w": 38
+   },
+   {
+    "a": "Amalfitano",
+    "b": "Teresa",
+    "w": 38
+   },
+   {
+    "a": "Archimboldi",
+    "b": "Morini",
+    "w": 33
+   },
+   {
+    "a": "Rosa",
+    "b": "Teresa",
+    "w": 24
+   },
+   {
+    "a": "Rosa",
+    "b": "Santa",
+    "w": 23
+   },
+   {
+    "a": "Espinoza",
+    "b": "Santa",
+    "w": 20
+   },
+   {
+    "a": "Espinoza",
+    "b": "Teresa",
+    "w": 20
+   },
+   {
+    "a": "Amalfitano",
+    "b": "Pelletier",
+    "w": 20
+   },
+   {
+    "a": "Amalfitano",
+    "b": "Espinoza",
+    "w": 19
+   },
+   {
+    "a": "Pelletier",
+    "b": "Santa",
+    "w": 17
+   },
+   {
+    "a": "Pelletier",
+    "b": "Teresa",
+    "w": 17
+   },
+   {
+    "a": "Archimboldi",
+    "b": "Santa",
+    "w": 16
+   },
+   {
+    "a": "Archimboldi",
+    "b": "Teresa",
+    "w": 16
+   },
+   {
+    "a": "Amalfitano",
+    "b": "Norton",
+    "w": 16
+   },
+   {
+    "a": "Amalfitano",
+    "b": "Archimboldi",
+    "w": 15
+   },
+   {
+    "a": "Norton",
+    "b": "Santa",
+    "w": 13
+   },
+   {
+    "a": "Norton",
+    "b": "Teresa",
+    "w": 13
+   },
+   {
+    "a": "Archimboldi",
+    "b": "Lotte",
+    "w": 12
+   },
+   {
+    "a": "Lotte",
+    "b": "Santa",
+    "w": 12
+   },
+   {
+    "a": "Lotte",
+    "b": "Teresa",
+    "w": 12
+   },
+   {
+    "a": "Lotte",
+    "b": "Reiter",
+    "w": 10
+   },
+   {
+    "a": "Archimboldi",
+    "b": "Reiter",
+    "w": 9
+   },
+   {
+    "a": "Espinoza",
+    "b": "Reiter",
+    "w": 4
+   },
+   {
+    "a": "Pelletier",
+    "b": "Reiter",
+    "w": 4
+   },
+   {
+    "a": "Norton",
+    "b": "Reiter",
+    "w": 4
+   },
+   {
+    "a": "Amalfitano",
+    "b": "Morini",
+    "w": 3
+   },
+   {
+    "a": "Morini",
+    "b": "Santa",
+    "w": 3
+   },
+   {
+    "a": "Morini",
+    "b": "Teresa",
+    "w": 3
+   }
+  ],
+  "slices": 10,
+  "method": "The most-named proper nouns in HathiTrust's per-page word counts (can include places). Two are linked when named on the same page 3+ times. Columns are tenths of the book."
+ }
+}

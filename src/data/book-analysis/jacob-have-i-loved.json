@@ -1,0 +1,791 @@
+{
+ "slug": "jacob-have-i-loved",
+ "source": {
+  "name": "HathiTrust",
+  "id": "mdp.39015002301938",
+  "title": "Jacob have I loved /",
+  "url": "https://babel.hathitrust.org/cgi/pt?id=mdp.39015002301938",
+  "edition": "1980"
+ },
+ "method": "word-counts",
+ "auto": true,
+ "role": "page",
+ "label": null,
+ "words": 53637,
+ "sentences": 4472,
+ "pages": 221,
+ "hours_silent": 3.6,
+ "hours_aloud": 6.0,
+ "difficulty": {
+  "fk_grade": 4.3,
+  "words_per_sentence": 12.0,
+  "median_sentence": null,
+  "long_sentence_share": null,
+  "syllables_per_word": 1.29
+ },
+ "dialogue_share": null,
+ "generated": "2026-12-10",
+ "vocabulary": {
+  "unique_words": 5463,
+  "ttr_1000": 0.414,
+  "rare_share": 0.0246,
+  "distinctive": [
+   {
+    "w": "eelgrass",
+    "n": 10
+   },
+   {
+    "w": "watermen",
+    "n": 8
+   },
+   {
+    "w": "crabbing",
+    "n": 10
+   },
+   {
+    "w": "skiff",
+    "n": 18
+   },
+   {
+    "w": "waterman",
+    "n": 21
+   },
+   {
+    "w": "crabs",
+    "n": 32
+   },
+   {
+    "w": "culling",
+    "n": 9
+   },
+   {
+    "w": "crab",
+    "n": 66
+   },
+   {
+    "w": "oysters",
+    "n": 21
+   },
+   {
+    "w": "sighed",
+    "n": 9
+   },
+   {
+    "w": "nodded",
+    "n": 17
+   },
+   {
+    "w": "grinning",
+    "n": 10
+   },
+   {
+    "w": "floats",
+    "n": 13
+   },
+   {
+    "w": "grandmother",
+    "n": 56
+   },
+   {
+    "w": "supper",
+    "n": 22
+   },
+   {
+    "w": "oyster",
+    "n": 13
+   },
+   {
+    "w": "ferry",
+    "n": 32
+   },
+   {
+    "w": "islanders",
+    "n": 8
+   },
+   {
+    "w": "smiled",
+    "n": 20
+   },
+   {
+    "w": "marsh",
+    "n": 19
+   },
+   {
+    "w": "aloud",
+    "n": 8
+   },
+   {
+    "w": "porch",
+    "n": 17
+   },
+   {
+    "w": "mainland",
+    "n": 19
+   },
+   {
+    "w": "preacher",
+    "n": 10
+   }
+  ],
+  "words_to_know": [
+   {
+    "w": "waterman",
+    "n": 21
+   },
+   {
+    "w": "skiff",
+    "n": 18
+   },
+   {
+    "w": "grinning",
+    "n": 10
+   },
+   {
+    "w": "crabbing",
+    "n": 10
+   },
+   {
+    "w": "sighed",
+    "n": 9
+   },
+   {
+    "w": "culling",
+    "n": 9
+   },
+   {
+    "w": "patted",
+    "n": 7
+   },
+   {
+    "w": "islander",
+    "n": 7
+   },
+   {
+    "w": "heathen",
+    "n": 7
+   },
+   {
+    "w": "picket",
+    "n": 6
+   },
+   {
+    "w": "jerked",
+    "n": 6
+   },
+   {
+    "w": "terrapin",
+    "n": 5
+   },
+   {
+    "w": "snorted",
+    "n": 5
+   },
+   {
+    "w": "sloshing",
+    "n": 5
+   },
+   {
+    "w": "obeyed",
+    "n": 5
+   },
+   {
+    "w": "muttered",
+    "n": 5
+   },
+   {
+    "w": "grinned",
+    "n": 5
+   },
+   {
+    "w": "crock",
+    "n": 5
+   },
+   {
+    "w": "warmly",
+    "n": 4
+   },
+   {
+    "w": "tomcat",
+    "n": 4
+   },
+   {
+    "w": "tinned",
+    "n": 4
+   },
+   {
+    "w": "thwart",
+    "n": 4
+   },
+   {
+    "w": "stoop",
+    "n": 4
+   },
+   {
+    "w": "slyly",
+    "n": 4
+   },
+   {
+    "w": "shanty",
+    "n": 4
+   },
+   {
+    "w": "perched",
+    "n": 4
+   },
+   {
+    "w": "nodding",
+    "n": 4
+   },
+   {
+    "w": "gulls",
+    "n": 4
+   },
+   {
+    "w": "glittering",
+    "n": 4
+   },
+   {
+    "w": "fingernails",
+    "n": 4
+   }
+  ]
+ },
+ "arc": {
+  "points": [
+   2.537,
+   2.45,
+   2.324,
+   2.104,
+   1.917,
+   1.608,
+   1.306,
+   0.839,
+   0.471,
+   0.105,
+   -0.259,
+   -0.484,
+   -0.525,
+   -0.594,
+   -0.552,
+   -0.59,
+   -0.474,
+   -0.417,
+   -0.363,
+   -0.262,
+   -0.253,
+   -0.387,
+   -0.447,
+   -0.497,
+   -0.433,
+   -0.391,
+   -0.286,
+   -0.153,
+   -0.082,
+   -0.006,
+   0.192,
+   0.316,
+   0.304,
+   0.19,
+   -0.007,
+   -0.304,
+   -0.667,
+   -1.009,
+   -1.397,
+   -1.835,
+   -2.147,
+   -2.38,
+   -2.501,
+   -2.477,
+   -2.215,
+   -1.853,
+   -1.417,
+   -0.971,
+   -0.582,
+   -0.3,
+   0.058,
+   0.417,
+   0.606,
+   0.52,
+   0.381,
+   0.185,
+   0.029,
+   -0.02,
+   0.002,
+   -0.012,
+   -0.164,
+   -0.258,
+   -0.166,
+   -0.073,
+   0.083,
+   0.248,
+   0.332,
+   0.28,
+   0.158,
+   0.186,
+   0.245,
+   0.146,
+   -0.001,
+   -0.336,
+   -0.64,
+   -0.859,
+   -0.86,
+   -0.801,
+   -0.898,
+   -0.862,
+   -0.713,
+   -0.449,
+   -0.012,
+   0.311,
+   0.51,
+   0.566,
+   0.579,
+   0.788,
+   0.841,
+   0.867,
+   0.811,
+   0.752,
+   0.781,
+   0.95,
+   1.12,
+   1.315,
+   1.346,
+   1.414,
+   1.501,
+   1.648
+  ],
+  "chapter_marks": [],
+  "method": "VADER word sentiment on each page's word counts (no text), 100 equal slices, smoothed, z-scored"
+ },
+ "cast": {
+  "nodes": [
+   {
+    "id": "Caroline",
+    "mentions": 226,
+    "first_chapter": 1,
+    "by_chapter": [
+     28,
+     42,
+     9,
+     4,
+     18,
+     21,
+     45,
+     31,
+     18,
+     10
+    ]
+   },
+   {
+    "id": "Wheeze",
+    "mentions": 58,
+    "first_chapter": 1,
+    "by_chapter": [
+     2,
+     7,
+     9,
+     9,
+     4,
+     5,
+     12,
+     5,
+     5,
+     0
+    ]
+   },
+   {
+    "id": "Louise",
+    "mentions": 53,
+    "first_chapter": 1,
+    "by_chapter": [
+     3,
+     5,
+     3,
+     0,
+     8,
+     4,
+     5,
+     13,
+     8,
+     4
+    ]
+   },
+   {
+    "id": "Rass",
+    "mentions": 44,
+    "first_chapter": 1,
+    "by_chapter": [
+     10,
+     6,
+     5,
+     2,
+     3,
+     0,
+     2,
+     6,
+     2,
+     8
+    ]
+   },
+   {
+    "id": "Braxton",
+    "mentions": 43,
+    "first_chapter": 1,
+    "by_chapter": [
+     1,
+     0,
+     1,
+     9,
+     16,
+     0,
+     15,
+     0,
+     1,
+     0
+    ]
+   },
+   {
+    "id": "Auntie",
+    "mentions": 40,
+    "first_chapter": 1,
+    "by_chapter": [
+     1,
+     0,
+     1,
+     8,
+     15,
+     0,
+     14,
+     0,
+     1,
+     0
+    ]
+   },
+   {
+    "id": "Momma",
+    "mentions": 39,
+    "first_chapter": 2,
+    "by_chapter": [
+     0,
+     8,
+     5,
+     4,
+     8,
+     4,
+     3,
+     1,
+     4,
+     2
+    ]
+   },
+   {
+    "id": "Bay",
+    "mentions": 36,
+    "first_chapter": 1,
+    "by_chapter": [
+     10,
+     4,
+     6,
+     3,
+     5,
+     2,
+     0,
+     4,
+     1,
+     1
+    ]
+   },
+   {
+    "id": "Wallace",
+    "mentions": 35,
+    "first_chapter": 3,
+    "by_chapter": [
+     0,
+     0,
+     24,
+     4,
+     1,
+     1,
+     1,
+     2,
+     2,
+     0
+    ]
+   },
+   {
+    "id": "Rice",
+    "mentions": 31,
+    "first_chapter": 1,
+    "by_chapter": [
+     8,
+     17,
+     0,
+     3,
+     0,
+     3,
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "id": "Sara",
+    "mentions": 23,
+    "first_chapter": 2,
+    "by_chapter": [
+     0,
+     1,
+     3,
+     0,
+     6,
+     2,
+     3,
+     5,
+     3,
+     0
+    ]
+   },
+   {
+    "id": "Hiram",
+    "mentions": 22,
+    "first_chapter": 3,
+    "by_chapter": [
+     0,
+     0,
+     13,
+     4,
+     3,
+     1,
+     0,
+     0,
+     1,
+     0
+    ]
+   }
+  ],
+  "edges": [
+   {
+    "a": "Auntie",
+    "b": "Braxton",
+    "w": 27
+   },
+   {
+    "a": "Caroline",
+    "b": "Rass",
+    "w": 20
+   },
+   {
+    "a": "Caroline",
+    "b": "Wheeze",
+    "w": 20
+   },
+   {
+    "a": "Caroline",
+    "b": "Louise",
+    "w": 19
+   },
+   {
+    "a": "Louise",
+    "b": "Sara",
+    "w": 15
+   },
+   {
+    "a": "Caroline",
+    "b": "Momma",
+    "w": 14
+   },
+   {
+    "a": "Braxton",
+    "b": "Caroline",
+    "w": 13
+   },
+   {
+    "a": "Auntie",
+    "b": "Caroline",
+    "w": 12
+   },
+   {
+    "a": "Hiram",
+    "b": "Wallace",
+    "w": 12
+   },
+   {
+    "a": "Bay",
+    "b": "Rass",
+    "w": 8
+   },
+   {
+    "a": "Bay",
+    "b": "Caroline",
+    "w": 8
+   },
+   {
+    "a": "Caroline",
+    "b": "Rice",
+    "w": 8
+   },
+   {
+    "a": "Caroline",
+    "b": "Sara",
+    "w": 7
+   },
+   {
+    "a": "Louise",
+    "b": "Wheeze",
+    "w": 6
+   },
+   {
+    "a": "Sara",
+    "b": "Wheeze",
+    "w": 5
+   },
+   {
+    "a": "Louise",
+    "b": "Momma",
+    "w": 5
+   },
+   {
+    "a": "Bay",
+    "b": "Wallace",
+    "w": 5
+   },
+   {
+    "a": "Bay",
+    "b": "Louise",
+    "w": 4
+   },
+   {
+    "a": "Rass",
+    "b": "Rice",
+    "w": 4
+   },
+   {
+    "a": "Louise",
+    "b": "Rass",
+    "w": 4
+   },
+   {
+    "a": "Bay",
+    "b": "Wheeze",
+    "w": 4
+   },
+   {
+    "a": "Rass",
+    "b": "Wheeze",
+    "w": 4
+   },
+   {
+    "a": "Rass",
+    "b": "Wallace",
+    "w": 4
+   },
+   {
+    "a": "Bay",
+    "b": "Hiram",
+    "w": 4
+   },
+   {
+    "a": "Louise",
+    "b": "Wallace",
+    "w": 4
+   },
+   {
+    "a": "Hiram",
+    "b": "Louise",
+    "w": 4
+   },
+   {
+    "a": "Braxton",
+    "b": "Hiram",
+    "w": 4
+   },
+   {
+    "a": "Auntie",
+    "b": "Hiram",
+    "w": 4
+   },
+   {
+    "a": "Braxton",
+    "b": "Rass",
+    "w": 4
+   },
+   {
+    "a": "Auntie",
+    "b": "Rass",
+    "w": 4
+   },
+   {
+    "a": "Braxton",
+    "b": "Louise",
+    "w": 4
+   },
+   {
+    "a": "Auntie",
+    "b": "Louise",
+    "w": 4
+   },
+   {
+    "a": "Braxton",
+    "b": "Momma",
+    "w": 4
+   },
+   {
+    "a": "Auntie",
+    "b": "Momma",
+    "w": 4
+   },
+   {
+    "a": "Braxton",
+    "b": "Wheeze",
+    "w": 4
+   },
+   {
+    "a": "Auntie",
+    "b": "Wheeze",
+    "w": 4
+   },
+   {
+    "a": "Momma",
+    "b": "Wheeze",
+    "w": 3
+   },
+   {
+    "a": "Hiram",
+    "b": "Rass",
+    "w": 3
+   },
+   {
+    "a": "Braxton",
+    "b": "Wallace",
+    "w": 3
+   },
+   {
+    "a": "Auntie",
+    "b": "Wallace",
+    "w": 3
+   },
+   {
+    "a": "Wallace",
+    "b": "Wheeze",
+    "w": 3
+   },
+   {
+    "a": "Sara",
+    "b": "Wallace",
+    "w": 3
+   },
+   {
+    "a": "Braxton",
+    "b": "Sara",
+    "w": 3
+   },
+   {
+    "a": "Auntie",
+    "b": "Sara",
+    "w": 3
+   }
+  ],
+  "slices": 10,
+  "method": "The most-named proper nouns in HathiTrust's per-page word counts (can include places). Two are linked when named on the same page 3+ times. Columns are tenths of the book."
+ }
+}

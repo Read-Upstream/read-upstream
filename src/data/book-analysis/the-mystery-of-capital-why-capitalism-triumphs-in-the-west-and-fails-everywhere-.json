@@ -1,0 +1,726 @@
+{
+ "slug": "the-mystery-of-capital-why-capitalism-triumphs-in-the-west-and-fails-everywhere-",
+ "source": {
+  "name": "HathiTrust",
+  "id": "uc1.32106018435278",
+  "title": "The mystery of capital : why captitalism triumphs in the West and fails everywhere else /",
+  "url": "https://babel.hathitrust.org/cgi/pt?id=uc1.32106018435278",
+  "edition": "2000"
+ },
+ "method": "word-counts",
+ "auto": true,
+ "role": "page",
+ "label": null,
+ "words": 72742,
+ "sentences": 3491,
+ "pages": 294,
+ "hours_silent": 4.8,
+ "hours_aloud": 8.1,
+ "difficulty": {
+  "fk_grade": 12.8,
+  "words_per_sentence": 20.8,
+  "median_sentence": null,
+  "long_sentence_share": null,
+  "syllables_per_word": 1.72
+ },
+ "dialogue_share": null,
+ "generated": "2026-12-10",
+ "vocabulary": {
+  "unique_words": 8458,
+  "ttr_1000": 0.453,
+  "rare_share": 0.0348,
+  "distinctive": [
+   {
+    "w": "extralegal",
+    "n": 330
+   },
+   {
+    "w": "undercapitalized",
+    "n": 20
+   },
+   {
+    "w": "shantytowns",
+    "n": 11
+   },
+   {
+    "w": "preemption",
+    "n": 27
+   },
+   {
+    "w": "fungible",
+    "n": 14
+   },
+   {
+    "w": "squatters",
+    "n": 67
+   },
+   {
+    "w": "jours",
+    "n": 14
+   },
+   {
+    "w": "squatter",
+    "n": 25
+   },
+   {
+    "w": "mafias",
+    "n": 8
+   },
+   {
+    "w": "formalization",
+    "n": 9
+   },
+   {
+    "w": "titling",
+    "n": 10
+   },
+   {
+    "w": "representational",
+    "n": 18
+   },
+   {
+    "w": "squatting",
+    "n": 22
+   },
+   {
+    "w": "urbanization",
+    "n": 20
+   },
+   {
+    "w": "informal",
+    "n": 86
+   },
+   {
+    "w": "reformers",
+    "n": 15
+   },
+   {
+    "w": "representations",
+    "n": 50
+   },
+   {
+    "w": "guilds",
+    "n": 12
+   },
+   {
+    "w": "capitalism",
+    "n": 93
+   },
+   {
+    "w": "enforceable",
+    "n": 10
+   },
+   {
+    "w": "settlers",
+    "n": 51
+   },
+   {
+    "w": "settler",
+    "n": 12
+   },
+   {
+    "w": "capitalization",
+    "n": 11
+   },
+   {
+    "w": "statutes",
+    "n": 26
+   }
+  ],
+  "words_to_know": [
+   {
+    "w": "squatters",
+    "n": 67
+   },
+   {
+    "w": "preemption",
+    "n": 27
+   },
+   {
+    "w": "squatter",
+    "n": 25
+   },
+   {
+    "w": "squatting",
+    "n": 22
+   },
+   {
+    "w": "urbanization",
+    "n": 20
+   },
+   {
+    "w": "representational",
+    "n": 18
+   },
+   {
+    "w": "reformers",
+    "n": 15
+   },
+   {
+    "w": "jours",
+    "n": 14
+   },
+   {
+    "w": "fungible",
+    "n": 14
+   },
+   {
+    "w": "settler",
+    "n": 12
+   },
+   {
+    "w": "privatization",
+    "n": 12
+   },
+   {
+    "w": "guilds",
+    "n": 12
+   },
+   {
+    "w": "capitalization",
+    "n": 11
+   },
+   {
+    "w": "agrarian",
+    "n": 11
+   },
+   {
+    "w": "titling",
+    "n": 10
+   },
+   {
+    "w": "enforceable",
+    "n": 10
+   },
+   {
+    "w": "specialization",
+    "n": 9
+   },
+   {
+    "w": "formalization",
+    "n": 9
+   },
+   {
+    "w": "mafias",
+    "n": 8
+   },
+   {
+    "w": "systematized",
+    "n": 7
+   },
+   {
+    "w": "macroeconomic",
+    "n": 7
+   },
+   {
+    "w": "traffickers",
+    "n": 6
+   },
+   {
+    "w": "technocrats",
+    "n": 6
+   },
+   {
+    "w": "scrip",
+    "n": 6
+   },
+   {
+    "w": "registries",
+    "n": 6
+   },
+   {
+    "w": "momentous",
+    "n": 6
+   },
+   {
+    "w": "modernity",
+    "n": 6
+   },
+   {
+    "w": "favelas",
+    "n": 6
+   },
+   {
+    "w": "enclaves",
+    "n": 6
+   },
+   {
+    "w": "dwellers",
+    "n": 6
+   }
+  ]
+ },
+ "arc": {
+  "points": [
+   -1.779,
+   -1.709,
+   -1.7,
+   -1.687,
+   -1.689,
+   -1.681,
+   -1.544,
+   -1.366,
+   -1.158,
+   -0.944,
+   -0.716,
+   -0.381,
+   -0.024,
+   0.344,
+   0.718,
+   1.013,
+   1.233,
+   1.372,
+   1.479,
+   1.467,
+   1.338,
+   1.14,
+   0.946,
+   0.693,
+   0.411,
+   0.12,
+   -0.124,
+   -0.402,
+   -0.623,
+   -0.785,
+   -0.93,
+   -1.067,
+   -1.147,
+   -1.207,
+   -1.226,
+   -1.253,
+   -1.263,
+   -1.201,
+   -1.166,
+   -1.097,
+   -1.086,
+   -1.109,
+   -1.127,
+   -1.135,
+   -1.138,
+   -1.036,
+   -1.004,
+   -0.931,
+   -0.8,
+   -0.592,
+   -0.402,
+   -0.211,
+   -0.006,
+   0.203,
+   0.329,
+   0.475,
+   0.572,
+   0.55,
+   0.504,
+   0.513,
+   0.548,
+   0.556,
+   0.576,
+   0.578,
+   0.577,
+   0.606,
+   0.703,
+   0.78,
+   0.794,
+   0.719,
+   0.621,
+   0.477,
+   0.398,
+   0.301,
+   0.184,
+   0.02,
+   -0.12,
+   -0.184,
+   -0.145,
+   -0.09,
+   -0.006,
+   0.027,
+   0.167,
+   0.369,
+   0.67,
+   1.01,
+   1.346,
+   1.593,
+   1.814,
+   1.975,
+   2.092,
+   2.009,
+   1.839,
+   1.538,
+   1.112,
+   0.499,
+   0.237,
+   -0.064,
+   -0.378,
+   -0.724
+  ],
+  "chapter_marks": [],
+  "method": "VADER word sentiment on each page's word counts (no text), 100 equal slices, smoothed, z-scored"
+ },
+ "cast": {
+  "nodes": [
+   {
+    "id": "West",
+    "mentions": 111,
+    "first_chapter": 1,
+    "by_chapter": [
+     23,
+     13,
+     18,
+     4,
+     3,
+     7,
+     11,
+     7,
+     18,
+     7
+    ]
+   },
+   {
+    "id": "University",
+    "mentions": 87,
+    "first_chapter": 1,
+    "by_chapter": [
+     26,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     8,
+     53
+    ]
+   },
+   {
+    "id": "United",
+    "mentions": 72,
+    "first_chapter": 1,
+    "by_chapter": [
+     10,
+     3,
+     1,
+     2,
+     25,
+     11,
+     2,
+     1,
+     4,
+     13
+    ]
+   },
+   {
+    "id": "Library",
+    "mentions": 59,
+    "first_chapter": 1,
+    "by_chapter": [
+     30,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     2,
+     27
+    ]
+   },
+   {
+    "id": "America",
+    "mentions": 45,
+    "first_chapter": 1,
+    "by_chapter": [
+     7,
+     6,
+     4,
+     2,
+     10,
+     2,
+     2,
+     0,
+     2,
+     10
+    ]
+   },
+   {
+    "id": "Peru",
+    "mentions": 39,
+    "first_chapter": 1,
+    "by_chapter": [
+     4,
+     5,
+     1,
+     5,
+     0,
+     3,
+     7,
+     2,
+     3,
+     9
+    ]
+   },
+   {
+    "id": "Marx",
+    "mentions": 37,
+    "first_chapter": 1,
+    "by_chapter": [
+     1,
+     5,
+     1,
+     0,
+     0,
+     0,
+     0,
+     0,
+     23,
+     7
+    ]
+   },
+   {
+    "id": "Congress",
+    "mentions": 37,
+    "first_chapter": 2,
+    "by_chapter": [
+     0,
+     1,
+     0,
+     0,
+     18,
+     15,
+     0,
+     1,
+     0,
+     2
+    ]
+   },
+   {
+    "id": "York",
+    "mentions": 35,
+    "first_chapter": 1,
+    "by_chapter": [
+     2,
+     1,
+     0,
+     1,
+     4,
+     0,
+     0,
+     0,
+     5,
+     22
+    ]
+   },
+   {
+    "id": "Haiti",
+    "mentions": 33,
+    "first_chapter": 1,
+    "by_chapter": [
+     7,
+     6,
+     1,
+     3,
+     0,
+     0,
+     0,
+     4,
+     2,
+     10
+    ]
+   },
+   {
+    "id": "Egypt",
+    "mentions": 30,
+    "first_chapter": 1,
+    "by_chapter": [
+     3,
+     5,
+     2,
+     2,
+     0,
+     0,
+     0,
+     0,
+     5,
+     13
+    ]
+   },
+   {
+    "id": "Europe",
+    "mentions": 27,
+    "first_chapter": 1,
+    "by_chapter": [
+     3,
+     3,
+     0,
+     5,
+     2,
+     0,
+     2,
+     3,
+     3,
+     6
+    ]
+   }
+  ],
+  "edges": [
+   {
+    "a": "United",
+    "b": "West",
+    "w": 19
+   },
+   {
+    "a": "America",
+    "b": "West",
+    "w": 13
+   },
+   {
+    "a": "America",
+    "b": "United",
+    "w": 13
+   },
+   {
+    "a": "Congress",
+    "b": "United",
+    "w": 13
+   },
+   {
+    "a": "Europe",
+    "b": "West",
+    "w": 11
+   },
+   {
+    "a": "Egypt",
+    "b": "Haiti",
+    "w": 9
+   },
+   {
+    "a": "United",
+    "b": "York",
+    "w": 8
+   },
+   {
+    "a": "University",
+    "b": "York",
+    "w": 8
+   },
+   {
+    "a": "Haiti",
+    "b": "Peru",
+    "w": 7
+   },
+   {
+    "a": "Marx",
+    "b": "West",
+    "w": 7
+   },
+   {
+    "a": "Europe",
+    "b": "United",
+    "w": 7
+   },
+   {
+    "a": "Library",
+    "b": "University",
+    "w": 6
+   },
+   {
+    "a": "West",
+    "b": "York",
+    "w": 6
+   },
+   {
+    "a": "Egypt",
+    "b": "Peru",
+    "w": 6
+   },
+   {
+    "a": "America",
+    "b": "Peru",
+    "w": 6
+   },
+   {
+    "a": "America",
+    "b": "York",
+    "w": 5
+   },
+   {
+    "a": "America",
+    "b": "Europe",
+    "w": 5
+   },
+   {
+    "a": "Egypt",
+    "b": "United",
+    "w": 5
+   },
+   {
+    "a": "Congress",
+    "b": "West",
+    "w": 5
+   },
+   {
+    "a": "Peru",
+    "b": "West",
+    "w": 5
+   },
+   {
+    "a": "United",
+    "b": "University",
+    "w": 5
+   },
+   {
+    "a": "University",
+    "b": "West",
+    "w": 4
+   },
+   {
+    "a": "Haiti",
+    "b": "West",
+    "w": 3
+   },
+   {
+    "a": "Haiti",
+    "b": "United",
+    "w": 3
+   },
+   {
+    "a": "America",
+    "b": "Congress",
+    "w": 3
+   },
+   {
+    "a": "Marx",
+    "b": "University",
+    "w": 3
+   },
+   {
+    "a": "Marx",
+    "b": "York",
+    "w": 3
+   },
+   {
+    "a": "Egypt",
+    "b": "University",
+    "w": 3
+   },
+   {
+    "a": "Europe",
+    "b": "Haiti",
+    "w": 3
+   },
+   {
+    "a": "Egypt",
+    "b": "Europe",
+    "w": 3
+   },
+   {
+    "a": "America",
+    "b": "University",
+    "w": 3
+   }
+  ],
+  "slices": 10,
+  "method": "The most-named proper nouns in HathiTrust's per-page word counts (can include places). Two are linked when named on the same page 3+ times. Columns are tenths of the book."
+ }
+}

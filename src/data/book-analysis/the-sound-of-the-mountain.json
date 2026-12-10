@@ -1,0 +1,826 @@
+{
+ "slug": "the-sound-of-the-mountain",
+ "source": {
+  "name": "HathiTrust",
+  "id": "mdp.39015007061784",
+  "title": "The sound of the mountain /",
+  "url": "https://babel.hathitrust.org/cgi/pt?id=mdp.39015007061784",
+  "edition": "1970"
+ },
+ "method": "word-counts",
+ "auto": true,
+ "role": "page",
+ "label": null,
+ "words": 67533,
+ "sentences": 6676,
+ "pages": 283,
+ "hours_silent": 4.5,
+ "hours_aloud": 7.5,
+ "difficulty": {
+  "fk_grade": 4.2,
+  "words_per_sentence": 10.1,
+  "median_sentence": null,
+  "long_sentence_share": null,
+  "syllables_per_word": 1.34
+ },
+ "dialogue_share": null,
+ "generated": "2026-12-10",
+ "vocabulary": {
+  "unique_words": 5287,
+  "ttr_1000": 0.381,
+  "rare_share": 0.0572,
+  "distinctive": [
+   {
+    "w": "gyokuro",
+    "n": 9
+   },
+   {
+    "w": "kotatsu",
+    "n": 10
+   },
+   {
+    "w": "gingko",
+    "n": 14
+   },
+   {
+    "w": "buntings",
+    "n": 8
+   },
+   {
+    "w": "kerchief",
+    "n": 10
+   },
+   {
+    "w": "pampas",
+    "n": 8
+   },
+   {
+    "w": "kimono",
+    "n": 36
+   },
+   {
+    "w": "muttered",
+    "n": 26
+   },
+   {
+    "w": "gazed",
+    "n": 17
+   },
+   {
+    "w": "sunflowers",
+    "n": 16
+   },
+   {
+    "w": "geisha",
+    "n": 14
+   },
+   {
+    "w": "veranda",
+    "n": 18
+   },
+   {
+    "w": "locusts",
+    "n": 12
+   },
+   {
+    "w": "sparrows",
+    "n": 13
+   },
+   {
+    "w": "startled",
+    "n": 20
+   },
+   {
+    "w": "nodded",
+    "n": 22
+   },
+   {
+    "w": "blossoms",
+    "n": 18
+   },
+   {
+    "w": "awakened",
+    "n": 13
+   },
+   {
+    "w": "flushed",
+    "n": 12
+   },
+   {
+    "w": "kite",
+    "n": 21
+   },
+   {
+    "w": "trembling",
+    "n": 11
+   },
+   {
+    "w": "sensed",
+    "n": 12
+   },
+   {
+    "w": "lilies",
+    "n": 8
+   },
+   {
+    "w": "shutters",
+    "n": 8
+   }
+  ],
+  "words_to_know": [
+   {
+    "w": "kimono",
+    "n": 36
+   },
+   {
+    "w": "muttered",
+    "n": 26
+   },
+   {
+    "w": "veranda",
+    "n": 18
+   },
+   {
+    "w": "gazed",
+    "n": 17
+   },
+   {
+    "w": "sunflowers",
+    "n": 16
+   },
+   {
+    "w": "geisha",
+    "n": 14
+   },
+   {
+    "w": "sparrows",
+    "n": 13
+   },
+   {
+    "w": "locusts",
+    "n": 12
+   },
+   {
+    "w": "flushed",
+    "n": 12
+   },
+   {
+    "w": "trembling",
+    "n": 11
+   },
+   {
+    "w": "kerchief",
+    "n": 10
+   },
+   {
+    "w": "shutters",
+    "n": 8
+   },
+   {
+    "w": "pampas",
+    "n": 8
+   },
+   {
+    "w": "lilies",
+    "n": 8
+   },
+   {
+    "w": "whiskers",
+    "n": 7
+   },
+   {
+    "w": "snoring",
+    "n": 7
+   },
+   {
+    "w": "puzzled",
+    "n": 7
+   },
+   {
+    "w": "stalks",
+    "n": 6
+   },
+   {
+    "w": "precincts",
+    "n": 6
+   },
+   {
+    "w": "locust",
+    "n": 6
+   },
+   {
+    "w": "kimonos",
+    "n": 6
+   },
+   {
+    "w": "hurried",
+    "n": 6
+   },
+   {
+    "w": "grandchild",
+    "n": 6
+   },
+   {
+    "w": "glanced",
+    "n": 6
+   },
+   {
+    "w": "gazing",
+    "n": 6
+   },
+   {
+    "w": "camellia",
+    "n": 6
+   },
+   {
+    "w": "astonished",
+    "n": 6
+   },
+   {
+    "w": "whiter",
+    "n": 5
+   },
+   {
+    "w": "sentimentality",
+    "n": 5
+   },
+   {
+    "w": "prawns",
+    "n": 5
+   }
+  ]
+ },
+ "arc": {
+  "points": [
+   0.005,
+   0.014,
+   0.063,
+   0.13,
+   0.207,
+   0.307,
+   0.343,
+   0.411,
+   0.576,
+   0.697,
+   0.839,
+   0.957,
+   1.032,
+   1.034,
+   1.124,
+   1.151,
+   1.06,
+   0.95,
+   0.864,
+   0.73,
+   0.556,
+   0.449,
+   0.415,
+   0.317,
+   0.353,
+   0.495,
+   0.578,
+   0.725,
+   0.859,
+   0.942,
+   0.936,
+   0.842,
+   0.672,
+   0.349,
+   -0.086,
+   -0.463,
+   -0.975,
+   -1.462,
+   -1.75,
+   -1.929,
+   -2.041,
+   -2.026,
+   -1.869,
+   -1.614,
+   -1.42,
+   -1.108,
+   -0.715,
+   -0.509,
+   -0.409,
+   -0.26,
+   -0.212,
+   -0.311,
+   -0.422,
+   -0.435,
+   -0.438,
+   -0.566,
+   -0.578,
+   -0.62,
+   -0.72,
+   -0.626,
+   -0.265,
+   0.089,
+   0.387,
+   0.605,
+   0.91,
+   1.236,
+   1.681,
+   2.08,
+   2.226,
+   1.998,
+   1.743,
+   1.502,
+   1.222,
+   0.854,
+   0.4,
+   -0.135,
+   -0.587,
+   -0.862,
+   -0.898,
+   -0.887,
+   -0.945,
+   -0.954,
+   -0.908,
+   -0.943,
+   -0.987,
+   -1.045,
+   -1.22,
+   -1.388,
+   -1.464,
+   -1.425,
+   -1.344,
+   -1.221,
+   -0.93,
+   -0.496,
+   -0.101,
+   0.421,
+   0.711,
+   0.94,
+   1.16,
+   1.416
+  ],
+  "chapter_marks": [],
+  "method": "VADER word sentiment on each page's word counts (no text), 100 equal slices, smoothed, z-scored"
+ },
+ "cast": {
+  "nodes": [
+   {
+    "id": "Shingo",
+    "mentions": 728,
+    "first_chapter": 1,
+    "by_chapter": [
+     77,
+     71,
+     78,
+     79,
+     73,
+     72,
+     55,
+     71,
+     76,
+     76
+    ]
+   },
+   {
+    "id": "Kikuko",
+    "mentions": 486,
+    "first_chapter": 1,
+    "by_chapter": [
+     46,
+     50,
+     28,
+     31,
+     71,
+     55,
+     63,
+     72,
+     26,
+     44
+    ]
+   },
+   {
+    "id": "Shuichi",
+    "mentions": 322,
+    "first_chapter": 1,
+    "by_chapter": [
+     31,
+     29,
+     23,
+     20,
+     51,
+     11,
+     21,
+     51,
+     38,
+     47
+    ]
+   },
+   {
+    "id": "Yasuko",
+    "mentions": 265,
+    "first_chapter": 1,
+    "by_chapter": [
+     31,
+     44,
+     22,
+     37,
+     19,
+     28,
+     31,
+     15,
+     11,
+     27
+    ]
+   },
+   {
+    "id": "Fusako",
+    "mentions": 196,
+    "first_chapter": 1,
+    "by_chapter": [
+     15,
+     22,
+     10,
+     15,
+     20,
+     31,
+     31,
+     23,
+     10,
+     19
+    ]
+   },
+   {
+    "id": "Eiko",
+    "mentions": 105,
+    "first_chapter": 2,
+    "by_chapter": [
+     0,
+     12,
+     28,
+     16,
+     24,
+     0,
+     9,
+     6,
+     6,
+     4
+    ]
+   },
+   {
+    "id": "Kinu",
+    "mentions": 81,
+    "first_chapter": 3,
+    "by_chapter": [
+     0,
+     0,
+     2,
+     7,
+     10,
+     0,
+     5,
+     6,
+     43,
+     8
+    ]
+   },
+   {
+    "id": "Satoko",
+    "mentions": 73,
+    "first_chapter": 1,
+    "by_chapter": [
+     6,
+     5,
+     0,
+     14,
+     2,
+     30,
+     4,
+     4,
+     1,
+     7
+    ]
+   },
+   {
+    "id": "Aihara",
+    "mentions": 54,
+    "first_chapter": 1,
+    "by_chapter": [
+     1,
+     1,
+     2,
+     4,
+     4,
+     2,
+     14,
+     23,
+     2,
+     1
+    ]
+   },
+   {
+    "id": "Teru",
+    "mentions": 45,
+    "first_chapter": 3,
+    "by_chapter": [
+     0,
+     0,
+     15,
+     17,
+     5,
+     6,
+     0,
+     0,
+     0,
+     2
+    ]
+   },
+   {
+    "id": "Tokyo",
+    "mentions": 33,
+    "first_chapter": 1,
+    "by_chapter": [
+     3,
+     0,
+     0,
+     3,
+     3,
+     6,
+     4,
+     2,
+     5,
+     7
+    ]
+   },
+   {
+    "id": "Kamakura",
+    "mentions": 24,
+    "first_chapter": 1,
+    "by_chapter": [
+     4,
+     1,
+     0,
+     2,
+     5,
+     7,
+     1,
+     2,
+     1,
+     1
+    ]
+   }
+  ],
+  "edges": [
+   {
+    "a": "Kikuko",
+    "b": "Shingo",
+    "w": 165
+   },
+   {
+    "a": "Shingo",
+    "b": "Shuichi",
+    "w": 136
+   },
+   {
+    "a": "Shingo",
+    "b": "Yasuko",
+    "w": 110
+   },
+   {
+    "a": "Kikuko",
+    "b": "Shuichi",
+    "w": 103
+   },
+   {
+    "a": "Kikuko",
+    "b": "Yasuko",
+    "w": 90
+   },
+   {
+    "a": "Fusako",
+    "b": "Shingo",
+    "w": 72
+   },
+   {
+    "a": "Fusako",
+    "b": "Kikuko",
+    "w": 65
+   },
+   {
+    "a": "Shuichi",
+    "b": "Yasuko",
+    "w": 60
+   },
+   {
+    "a": "Fusako",
+    "b": "Yasuko",
+    "w": 50
+   },
+   {
+    "a": "Fusako",
+    "b": "Shuichi",
+    "w": 41
+   },
+   {
+    "a": "Eiko",
+    "b": "Shingo",
+    "w": 39
+   },
+   {
+    "a": "Kinu",
+    "b": "Shingo",
+    "w": 37
+   },
+   {
+    "a": "Kinu",
+    "b": "Shuichi",
+    "w": 33
+   },
+   {
+    "a": "Satoko",
+    "b": "Shingo",
+    "w": 32
+   },
+   {
+    "a": "Fusako",
+    "b": "Satoko",
+    "w": 28
+   },
+   {
+    "a": "Eiko",
+    "b": "Shuichi",
+    "w": 26
+   },
+   {
+    "a": "Kikuko",
+    "b": "Satoko",
+    "w": 25
+   },
+   {
+    "a": "Shingo",
+    "b": "Tokyo",
+    "w": 23
+   },
+   {
+    "a": "Aihara",
+    "b": "Shingo",
+    "w": 23
+   },
+   {
+    "a": "Aihara",
+    "b": "Fusako",
+    "w": 23
+   },
+   {
+    "a": "Kamakura",
+    "b": "Shingo",
+    "w": 21
+   },
+   {
+    "a": "Satoko",
+    "b": "Yasuko",
+    "w": 21
+   },
+   {
+    "a": "Kikuko",
+    "b": "Kinu",
+    "w": 21
+   },
+   {
+    "a": "Aihara",
+    "b": "Kikuko",
+    "w": 19
+   },
+   {
+    "a": "Eiko",
+    "b": "Kikuko",
+    "w": 18
+   },
+   {
+    "a": "Shingo",
+    "b": "Teru",
+    "w": 16
+   },
+   {
+    "a": "Kamakura",
+    "b": "Kikuko",
+    "w": 15
+   },
+   {
+    "a": "Aihara",
+    "b": "Shuichi",
+    "w": 15
+   },
+   {
+    "a": "Kikuko",
+    "b": "Teru",
+    "w": 15
+   },
+   {
+    "a": "Kikuko",
+    "b": "Tokyo",
+    "w": 15
+   },
+   {
+    "a": "Eiko",
+    "b": "Kinu",
+    "w": 15
+   },
+   {
+    "a": "Shuichi",
+    "b": "Tokyo",
+    "w": 12
+   },
+   {
+    "a": "Kamakura",
+    "b": "Shuichi",
+    "w": 12
+   },
+   {
+    "a": "Aihara",
+    "b": "Yasuko",
+    "w": 12
+   },
+   {
+    "a": "Satoko",
+    "b": "Shuichi",
+    "w": 9
+   },
+   {
+    "a": "Eiko",
+    "b": "Yasuko",
+    "w": 8
+   },
+   {
+    "a": "Teru",
+    "b": "Yasuko",
+    "w": 8
+   },
+   {
+    "a": "Tokyo",
+    "b": "Yasuko",
+    "w": 8
+   },
+   {
+    "a": "Kinu",
+    "b": "Yasuko",
+    "w": 8
+   },
+   {
+    "a": "Shuichi",
+    "b": "Teru",
+    "w": 7
+   },
+   {
+    "a": "Fusako",
+    "b": "Kamakura",
+    "w": 6
+   },
+   {
+    "a": "Kamakura",
+    "b": "Yasuko",
+    "w": 5
+   },
+   {
+    "a": "Fusako",
+    "b": "Tokyo",
+    "w": 5
+   },
+   {
+    "a": "Fusako",
+    "b": "Kinu",
+    "w": 5
+   },
+   {
+    "a": "Eiko",
+    "b": "Fusako",
+    "w": 4
+   },
+   {
+    "a": "Aihara",
+    "b": "Satoko",
+    "w": 4
+   },
+   {
+    "a": "Kamakura",
+    "b": "Satoko",
+    "w": 4
+   },
+   {
+    "a": "Kinu",
+    "b": "Tokyo",
+    "w": 4
+   },
+   {
+    "a": "Eiko",
+    "b": "Kamakura",
+    "w": 3
+   },
+   {
+    "a": "Fusako",
+    "b": "Teru",
+    "w": 3
+   },
+   {
+    "a": "Kamakura",
+    "b": "Tokyo",
+    "w": 3
+   }
+  ],
+  "slices": 10,
+  "method": "The most-named proper nouns in HathiTrust's per-page word counts (can include places). Two are linked when named on the same page 3+ times. Columns are tenths of the book."
+ }
+}

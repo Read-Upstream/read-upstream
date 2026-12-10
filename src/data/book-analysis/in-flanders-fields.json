@@ -1,0 +1,526 @@
+{
+ "slug": "in-flanders-fields",
+ "source": {
+  "name": "Project Gutenberg",
+  "id": 353,
+  "title": "In Flanders Fields, and Other Poems",
+  "url": "https://www.gutenberg.org/ebooks/353"
+ },
+ "method": "full-text",
+ "auto": true,
+ "role": "page",
+ "label": null,
+ "words": 24774,
+ "sentences": 1396,
+ "hours_silent": 1.7,
+ "hours_aloud": 2.8,
+ "difficulty": {
+  "fk_grade": 7.4,
+  "words_per_sentence": 17.7,
+  "median_sentence": 15.0,
+  "long_sentence_share": 0.046,
+  "syllables_per_word": 1.36
+ },
+ "sentence_hist": [
+  0.1175,
+  0.1748,
+  0.2099,
+  0.1562,
+  0.1375,
+  0.0759,
+  0.0852,
+  0.0272,
+  0.0158
+ ],
+ "dialogue_share": 0.079,
+ "generated": "2026-12-10",
+ "vocabulary": {
+  "unique_words": 4113,
+  "ttr_1000": 0.437,
+  "rare_share": 0.0267,
+  "distinctive": [
+   {
+    "w": "dugout",
+    "n": 11
+   },
+   {
+    "w": "trenches",
+    "n": 12
+   },
+   {
+    "w": "artillery",
+    "n": 30
+   },
+   {
+    "w": "wagons",
+    "n": 9
+   },
+   {
+    "w": "trench",
+    "n": 12
+   },
+   {
+    "w": "shells",
+    "n": 19
+   },
+   {
+    "w": "infantry",
+    "n": 19
+   },
+   {
+    "w": "intervals",
+    "n": 8
+   },
+   {
+    "w": "wagon",
+    "n": 10
+   },
+   {
+    "w": "ammunition",
+    "n": 10
+   },
+   {
+    "w": "batteries",
+    "n": 12
+   },
+   {
+    "w": "slope",
+    "n": 8
+   },
+   {
+    "w": "guns",
+    "n": 44
+   },
+   {
+    "w": "shell",
+    "n": 23
+   },
+   {
+    "w": "verse",
+    "n": 14
+   },
+   {
+    "w": "burst",
+    "n": 12
+   },
+   {
+    "w": "ridge",
+    "n": 11
+   },
+   {
+    "w": "wounded",
+    "n": 17
+   },
+   {
+    "w": "firing",
+    "n": 14
+   },
+   {
+    "w": "physician",
+    "n": 11
+   },
+   {
+    "w": "horses",
+    "n": 20
+   },
+   {
+    "w": "yards",
+    "n": 22
+   },
+   {
+    "w": "fifteen",
+    "n": 8
+   },
+   {
+    "w": "canal",
+    "n": 9
+   }
+  ],
+  "words_to_know": [
+   {
+    "w": "dugout",
+    "n": 11
+   },
+   {
+    "w": "shelling",
+    "n": 7
+   },
+   {
+    "w": "shelled",
+    "n": 6
+   },
+   {
+    "w": "billet",
+    "n": 6
+   },
+   {
+    "w": "ambulances",
+    "n": 5
+   },
+   {
+    "w": "shrapnel",
+    "n": 4
+   },
+   {
+    "w": "rations",
+    "n": 4
+   },
+   {
+    "w": "gunners",
+    "n": 4
+   },
+   {
+    "w": "gravely",
+    "n": 4
+   },
+   {
+    "w": "parapet",
+    "n": 3
+   },
+   {
+    "w": "laborious",
+    "n": 3
+   },
+   {
+    "w": "gallop",
+    "n": 3
+   },
+   {
+    "w": "austere",
+    "n": 3
+   },
+   {
+    "w": "aeroplanes",
+    "n": 3
+   },
+   {
+    "w": "adjutant",
+    "n": 3
+   }
+  ]
+ },
+ "chapters": [
+  {
+   "n": 1,
+   "label": "I.",
+   "title": "In Flanders Fields",
+   "words": 2095,
+   "aloud_min": 14,
+   "silent_min": 8
+  },
+  {
+   "n": 2,
+   "label": "II.",
+   "title": "With the Guns",
+   "words": 7948,
+   "aloud_min": 53,
+   "silent_min": 32
+  },
+  {
+   "n": 3,
+   "label": "III.",
+   "title": "The Brand of War",
+   "words": 910,
+   "aloud_min": 6,
+   "silent_min": 4
+  },
+  {
+   "n": 4,
+   "label": "IV.",
+   "title": "Going to the Wars",
+   "words": 1189,
+   "aloud_min": 8,
+   "silent_min": 5
+  },
+  {
+   "n": 5,
+   "label": "V.",
+   "title": "South Africa",
+   "words": 3489,
+   "aloud_min": 23,
+   "silent_min": 14
+  },
+  {
+   "n": 6,
+   "label": "VI.",
+   "title": "Children and Animals",
+   "words": 2353,
+   "aloud_min": 16,
+   "silent_min": 9
+  },
+  {
+   "n": 7,
+   "label": "VII.",
+   "title": "The Old Land and the New",
+   "words": 1395,
+   "aloud_min": 9,
+   "silent_min": 6
+  },
+  {
+   "n": 8,
+   "label": "VIII.",
+   "title": "The Civil Years",
+   "words": 2753,
+   "aloud_min": 18,
+   "silent_min": 11
+  },
+  {
+   "n": 9,
+   "label": "IX.",
+   "title": "Dead in His Prime",
+   "words": 2642,
+   "aloud_min": 18,
+   "silent_min": 11
+  }
+ ],
+ "first_line": "\"In Flanders Fields\", the piece of verse from which this little book takes its title, first appeared in 'Punch' in the issue of December 8th, 1915.",
+ "arc": {
+  "points": [
+   0.768,
+   0.755,
+   0.732,
+   0.721,
+   0.719,
+   0.669,
+   0.544,
+   0.463,
+   0.303,
+   0.055,
+   -0.153,
+   -0.39,
+   -0.675,
+   -0.99,
+   -1.255,
+   -1.47,
+   -1.655,
+   -1.815,
+   -1.928,
+   -1.987,
+   -1.995,
+   -1.942,
+   -1.82,
+   -1.691,
+   -1.561,
+   -1.438,
+   -1.237,
+   -1.012,
+   -0.878,
+   -0.732,
+   -0.609,
+   -0.584,
+   -0.571,
+   -0.536,
+   -0.534,
+   -0.618,
+   -0.735,
+   -0.779,
+   -0.85,
+   -0.914,
+   -0.867,
+   -0.816,
+   -0.794,
+   -0.741,
+   -0.67,
+   -0.585,
+   -0.531,
+   -0.477,
+   -0.406,
+   -0.438,
+   -0.458,
+   -0.444,
+   -0.455,
+   -0.426,
+   -0.401,
+   -0.376,
+   -0.298,
+   -0.216,
+   -0.089,
+   0.062,
+   0.197,
+   0.397,
+   0.634,
+   0.874,
+   1.103,
+   1.263,
+   1.348,
+   1.498,
+   1.605,
+   1.669,
+   1.64,
+   1.55,
+   1.474,
+   1.398,
+   1.322,
+   1.371,
+   1.328,
+   1.261,
+   1.234,
+   1.249,
+   1.277,
+   1.289,
+   1.262,
+   1.26,
+   1.142,
+   1.014,
+   0.936,
+   0.848,
+   0.715,
+   0.505,
+   0.314,
+   0.261,
+   0.202,
+   0.168,
+   0.185,
+   0.19,
+   0.162,
+   0.178,
+   0.295,
+   0.431
+  ],
+  "chapter_marks": [
+   0.0,
+   8.46,
+   40.54,
+   44.21,
+   49.01,
+   63.09,
+   72.59,
+   78.22,
+   89.34
+  ],
+  "method": "VADER sentence sentiment, 100 equal slices, smoothed, z-scored"
+ },
+ "cast": {
+  "nodes": [
+   {
+    "id": "John",
+    "mentions": 46,
+    "first_chapter": 1,
+    "by_chapter": [
+     5,
+     3,
+     2,
+     2,
+     4,
+     1,
+     9,
+     13,
+     7
+    ]
+   },
+   {
+    "id": "Bonfire",
+    "mentions": 27,
+    "first_chapter": 2,
+    "by_chapter": [
+     0,
+     6,
+     1,
+     0,
+     0,
+     19,
+     0,
+     0,
+     1
+    ]
+   },
+   {
+    "id": "Ypres",
+    "mentions": 18,
+    "first_chapter": 1,
+    "by_chapter": [
+     1,
+     15,
+     1,
+     0,
+     0,
+     0,
+     0,
+     0,
+     1
+    ]
+   },
+   {
+    "id": "Flanders",
+    "mentions": 18,
+    "first_chapter": 1,
+    "by_chapter": [
+     10,
+     3,
+     0,
+     0,
+     2,
+     1,
+     0,
+     0,
+     2
+    ]
+   },
+   {
+    "id": "Canada",
+    "mentions": 17,
+    "first_chapter": 1,
+    "by_chapter": [
+     1,
+     0,
+     2,
+     3,
+     4,
+     0,
+     5,
+     1,
+     1
+    ]
+   },
+   {
+    "id": "Montreal",
+    "mentions": 16,
+    "first_chapter": 1,
+    "by_chapter": [
+     1,
+     0,
+     1,
+     4,
+     1,
+     0,
+     2,
+     6,
+     1
+    ]
+   }
+  ],
+  "edges": [
+   {
+    "a": "Canada",
+    "b": "John",
+    "w": 6
+   },
+   {
+    "a": "Flanders",
+    "b": "John",
+    "w": 5
+   },
+   {
+    "a": "Canada",
+    "b": "Montreal",
+    "w": 5
+   },
+   {
+    "a": "John",
+    "b": "Ypres",
+    "w": 4
+   },
+   {
+    "a": "John",
+    "b": "Montreal",
+    "w": 4
+   },
+   {
+    "a": "Flanders",
+    "b": "Ypres",
+    "w": 2
+   }
+  ],
+  "method": "Name mentions; two characters are linked when named in the same paragraph (2+ times). Names found automatically: the most-named capitalised words, which can include places."
+ }
+}

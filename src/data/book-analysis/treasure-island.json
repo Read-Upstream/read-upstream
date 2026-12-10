@@ -6,6 +6,8 @@
   "title": "Treasure Island",
   "url": "https://www.gutenberg.org/ebooks/120"
  },
+ "method": "full-text",
+ "auto": false,
  "role": "anchor",
  "label": "Treasure Island",
  "words": 69089,
@@ -31,7 +33,7 @@
   0.0347
  ],
  "dialogue_share": 0.3,
- "generated": "2026-12-09",
+ "generated": "2026-12-10",
  "vocabulary": {
   "unique_words": 6043,
   "ttr_1000": 0.423,

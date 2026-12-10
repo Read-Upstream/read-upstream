@@ -1,0 +1,896 @@
+{
+ "slug": "shogun",
+ "source": {
+  "name": "HathiTrust",
+  "id": "mdp.39015000661705",
+  "title": "Shōgun : a novel of Japan /",
+  "url": "https://babel.hathitrust.org/cgi/pt?id=mdp.39015000661705",
+  "edition": "1975"
+ },
+ "method": "word-counts",
+ "auto": true,
+ "role": "page",
+ "label": null,
+ "words": 444217,
+ "sentences": 45509,
+ "pages": 826,
+ "hours_silent": 29.6,
+ "hours_aloud": 49.4,
+ "difficulty": {
+  "fk_grade": 4.5,
+  "words_per_sentence": 9.8,
+  "median_sentence": null,
+  "long_sentence_share": null,
+  "syllables_per_word": 1.38
+ },
+ "dialogue_share": null,
+ "generated": "2026-12-10",
+ "vocabulary": {
+  "unique_words": 14984,
+  "ttr_1000": 0.413,
+  "rare_share": 0.0604,
+  "distinctive": [
+   {
+    "w": "daimyos",
+    "n": 123
+   },
+   {
+    "w": "nasai",
+    "n": 49
+   },
+   {
+    "w": "pillowing",
+    "n": 35
+   },
+   {
+    "w": "hatamoto",
+    "n": 59
+   },
+   {
+    "w": "matsu",
+    "n": 264
+   },
+   {
+    "w": "honto",
+    "n": 25
+   },
+   {
+    "w": "daimyo",
+    "n": 173
+   },
+   {
+    "w": "pillowed",
+    "n": 18
+   },
+   {
+    "w": "koban",
+    "n": 19
+   },
+   {
+    "w": "bosun",
+    "n": 55
+   },
+   {
+    "w": "quarterdeck",
+    "n": 71
+   },
+   {
+    "w": "gunwale",
+    "n": 29
+   },
+   {
+    "w": "koku",
+    "n": 87
+   },
+   {
+    "w": "donjon",
+    "n": 37
+   },
+   {
+    "w": "futons",
+    "n": 26
+   },
+   {
+    "w": "senhor",
+    "n": 65
+   },
+   {
+    "w": "senhora",
+    "n": 39
+   },
+   {
+    "w": "seppuku",
+    "n": 90
+   },
+   {
+    "w": "companionway",
+    "n": 17
+   },
+   {
+    "w": "desu",
+    "n": 73
+   },
+   {
+    "w": "arigato",
+    "n": 25
+   },
+   {
+    "w": "palanquin",
+    "n": 44
+   },
+   {
+    "w": "shoji",
+    "n": 59
+   },
+   {
+    "w": "deferentially",
+    "n": 10
+   }
+  ],
+  "words_to_know": [
+   {
+    "w": "barbarian",
+    "n": 281
+   },
+   {
+    "w": "matsu",
+    "n": 264
+   },
+   {
+    "w": "kimono",
+    "n": 176
+   },
+   {
+    "w": "galley",
+    "n": 175
+   },
+   {
+    "w": "daimyo",
+    "n": 173
+   },
+   {
+    "w": "consort",
+    "n": 98
+   },
+   {
+    "w": "liege",
+    "n": 94
+   },
+   {
+    "w": "glanced",
+    "n": 92
+   },
+   {
+    "w": "seppuku",
+    "n": 90
+   },
+   {
+    "w": "knelt",
+    "n": 81
+   },
+   {
+    "w": "vassals",
+    "n": 77
+   },
+   {
+    "w": "paces",
+    "n": 75
+   },
+   {
+    "w": "veranda",
+    "n": 74
+   },
+   {
+    "w": "ronin",
+    "n": 74
+   },
+   {
+    "w": "vassal",
+    "n": 71
+   },
+   {
+    "w": "quarterdeck",
+    "n": 71
+   },
+   {
+    "w": "motioned",
+    "n": 70
+   },
+   {
+    "w": "senhor",
+    "n": 65
+   },
+   {
+    "w": "maids",
+    "n": 65
+   },
+   {
+    "w": "frigate",
+    "n": 64
+   },
+   {
+    "w": "hurried",
+    "n": 61
+   },
+   {
+    "w": "shoji",
+    "n": 59
+   },
+   {
+    "w": "obeyed",
+    "n": 56
+   },
+   {
+    "w": "seamen",
+    "n": 52
+   },
+   {
+    "w": "heretic",
+    "n": 50
+   },
+   {
+    "w": "treachery",
+    "n": 47
+   },
+   {
+    "w": "palanquin",
+    "n": 44
+   },
+   {
+    "w": "bowing",
+    "n": 43
+   },
+   {
+    "w": "hesitated",
+    "n": 42
+   },
+   {
+    "w": "forecourt",
+    "n": 41
+   }
+  ]
+ },
+ "arc": {
+  "points": [
+   -2.138,
+   -2.066,
+   -1.962,
+   -1.856,
+   -1.722,
+   -1.525,
+   -1.359,
+   -1.118,
+   -0.947,
+   -0.719,
+   -0.578,
+   -0.507,
+   -0.457,
+   -0.459,
+   -0.418,
+   -0.379,
+   -0.379,
+   -0.374,
+   -0.378,
+   -0.299,
+   -0.173,
+   -0.071,
+   0.015,
+   -0.006,
+   -0.083,
+   -0.173,
+   -0.266,
+   -0.404,
+   -0.589,
+   -0.77,
+   -0.896,
+   -1.013,
+   -1.037,
+   -0.964,
+   -0.837,
+   -0.71,
+   -0.555,
+   -0.325,
+   -0.182,
+   -0.067,
+   0.049,
+   0.107,
+   0.114,
+   0.026,
+   -0.051,
+   -0.176,
+   -0.394,
+   -0.518,
+   -0.591,
+   -0.613,
+   -0.572,
+   -0.443,
+   -0.18,
+   0.119,
+   0.494,
+   0.894,
+   1.283,
+   1.565,
+   1.778,
+   1.937,
+   2.008,
+   1.983,
+   1.9,
+   1.767,
+   1.625,
+   1.485,
+   1.401,
+   1.338,
+   1.248,
+   1.17,
+   1.11,
+   1.08,
+   1.06,
+   1.084,
+   1.07,
+   1.054,
+   1.004,
+   1.014,
+   0.992,
+   0.897,
+   0.719,
+   0.526,
+   0.273,
+   0.035,
+   -0.289,
+   -0.586,
+   -0.899,
+   -1.172,
+   -1.302,
+   -1.251,
+   -1.126,
+   -0.945,
+   -0.75,
+   -0.394,
+   0.033,
+   0.466,
+   0.739,
+   1.003,
+   1.192,
+   1.357
+  ],
+  "chapter_marks": [],
+  "method": "VADER word sentiment on each page's word counts (no text), 100 equal slices, smoothed, z-scored"
+ },
+ "cast": {
+  "nodes": [
+   {
+    "id": "Toranaga",
+    "mentions": 2468,
+    "first_chapter": 1,
+    "by_chapter": [
+     72,
+     180,
+     371,
+     382,
+     183,
+     313,
+     263,
+     281,
+     165,
+     258
+    ]
+   },
+   {
+    "id": "Blackthorne",
+    "mentions": 1684,
+    "first_chapter": 1,
+    "by_chapter": [
+     216,
+     269,
+     166,
+     170,
+     163,
+     163,
+     78,
+     169,
+     135,
+     155
+    ]
+   },
+   {
+    "id": "Yabu",
+    "mentions": 1283,
+    "first_chapter": 1,
+    "by_chapter": [
+     131,
+     95,
+     106,
+     127,
+     260,
+     65,
+     48,
+     185,
+     152,
+     114
+    ]
+   },
+   {
+    "id": "Mariko",
+    "mentions": 1281,
+    "first_chapter": 3,
+    "by_chapter": [
+     0,
+     0,
+     115,
+     166,
+     217,
+     207,
+     114,
+     153,
+     238,
+     71
+    ]
+   },
+   {
+    "id": "Omi",
+    "mentions": 828,
+    "first_chapter": 1,
+    "by_chapter": [
+     195,
+     108,
+     2,
+     22,
+     160,
+     162,
+     69,
+     20,
+     1,
+     89
+    ]
+   },
+   {
+    "id": "Ishido",
+    "mentions": 687,
+    "first_chapter": 1,
+    "by_chapter": [
+     27,
+     57,
+     139,
+     52,
+     54,
+     59,
+     34,
+     53,
+     162,
+     50
+    ]
+   },
+   {
+    "id": "Buntaro",
+    "mentions": 401,
+    "first_chapter": 3,
+    "by_chapter": [
+     0,
+     0,
+     43,
+     46,
+     98,
+     78,
+     58,
+     45,
+     4,
+     29
+    ]
+   },
+   {
+    "id": "Osaka",
+    "mentions": 351,
+    "first_chapter": 1,
+    "by_chapter": [
+     19,
+     39,
+     28,
+     29,
+     26,
+     31,
+     37,
+     56,
+     28,
+     58
+    ]
+   },
+   {
+    "id": "Alvito",
+    "mentions": 290,
+    "first_chapter": 2,
+    "by_chapter": [
+     0,
+     34,
+     60,
+     46,
+     0,
+     0,
+     79,
+     47,
+     4,
+     20
+    ]
+   },
+   {
+    "id": "Fujiko",
+    "mentions": 290,
+    "first_chapter": 2,
+    "by_chapter": [
+     0,
+     3,
+     0,
+     25,
+     143,
+     58,
+     2,
+     31,
+     0,
+     28
+    ]
+   },
+   {
+    "id": "Kiyama",
+    "mentions": 276,
+    "first_chapter": 2,
+    "by_chapter": [
+     0,
+     5,
+     31,
+     15,
+     2,
+     8,
+     13,
+     27,
+     121,
+     54
+    ]
+   },
+   {
+    "id": "Hiro",
+    "mentions": 264,
+    "first_chapter": 1,
+    "by_chapter": [
+     39,
+     85,
+     47,
+     9,
+     9,
+     7,
+     19,
+     25,
+     4,
+     20
+    ]
+   }
+  ],
+  "edges": [
+   {
+    "a": "Mariko",
+    "b": "Toranaga",
+    "w": 312
+   },
+   {
+    "a": "Blackthorne",
+    "b": "Toranaga",
+    "w": 273
+   },
+   {
+    "a": "Blackthorne",
+    "b": "Mariko",
+    "w": 253
+   },
+   {
+    "a": "Toranaga",
+    "b": "Yabu",
+    "w": 222
+   },
+   {
+    "a": "Ishido",
+    "b": "Toranaga",
+    "w": 213
+   },
+   {
+    "a": "Osaka",
+    "b": "Toranaga",
+    "w": 182
+   },
+   {
+    "a": "Blackthorne",
+    "b": "Yabu",
+    "w": 157
+   },
+   {
+    "a": "Omi",
+    "b": "Toranaga",
+    "w": 154
+   },
+   {
+    "a": "Omi",
+    "b": "Yabu",
+    "w": 140
+   },
+   {
+    "a": "Buntaro",
+    "b": "Toranaga",
+    "w": 133
+   },
+   {
+    "a": "Mariko",
+    "b": "Yabu",
+    "w": 133
+   },
+   {
+    "a": "Ishido",
+    "b": "Yabu",
+    "w": 127
+   },
+   {
+    "a": "Ishido",
+    "b": "Mariko",
+    "w": 118
+   },
+   {
+    "a": "Ishido",
+    "b": "Osaka",
+    "w": 113
+   },
+   {
+    "a": "Buntaro",
+    "b": "Mariko",
+    "w": 103
+   },
+   {
+    "a": "Hiro",
+    "b": "Toranaga",
+    "w": 97
+   },
+   {
+    "a": "Kiyama",
+    "b": "Toranaga",
+    "w": 97
+   },
+   {
+    "a": "Blackthorne",
+    "b": "Omi",
+    "w": 96
+   },
+   {
+    "a": "Mariko",
+    "b": "Osaka",
+    "w": 94
+   },
+   {
+    "a": "Alvito",
+    "b": "Toranaga",
+    "w": 90
+   },
+   {
+    "a": "Osaka",
+    "b": "Yabu",
+    "w": 84
+   },
+   {
+    "a": "Fujiko",
+    "b": "Toranaga",
+    "w": 83
+   },
+   {
+    "a": "Blackthorne",
+    "b": "Ishido",
+    "w": 82
+   },
+   {
+    "a": "Mariko",
+    "b": "Omi",
+    "w": 82
+   },
+   {
+    "a": "Fujiko",
+    "b": "Mariko",
+    "w": 82
+   },
+   {
+    "a": "Ishido",
+    "b": "Kiyama",
+    "w": 81
+   },
+   {
+    "a": "Blackthorne",
+    "b": "Fujiko",
+    "w": 77
+   },
+   {
+    "a": "Kiyama",
+    "b": "Mariko",
+    "w": 76
+   },
+   {
+    "a": "Blackthorne",
+    "b": "Osaka",
+    "w": 74
+   },
+   {
+    "a": "Blackthorne",
+    "b": "Buntaro",
+    "w": 74
+   },
+   {
+    "a": "Buntaro",
+    "b": "Yabu",
+    "w": 70
+   },
+   {
+    "a": "Ishido",
+    "b": "Omi",
+    "w": 67
+   },
+   {
+    "a": "Alvito",
+    "b": "Blackthorne",
+    "w": 64
+   },
+   {
+    "a": "Hiro",
+    "b": "Yabu",
+    "w": 58
+   },
+   {
+    "a": "Omi",
+    "b": "Osaka",
+    "w": 57
+   },
+   {
+    "a": "Hiro",
+    "b": "Ishido",
+    "w": 56
+   },
+   {
+    "a": "Buntaro",
+    "b": "Omi",
+    "w": 56
+   },
+   {
+    "a": "Kiyama",
+    "b": "Osaka",
+    "w": 49
+   },
+   {
+    "a": "Buntaro",
+    "b": "Osaka",
+    "w": 49
+   },
+   {
+    "a": "Hiro",
+    "b": "Osaka",
+    "w": 48
+   },
+   {
+    "a": "Blackthorne",
+    "b": "Kiyama",
+    "w": 48
+   },
+   {
+    "a": "Buntaro",
+    "b": "Ishido",
+    "w": 48
+   },
+   {
+    "a": "Alvito",
+    "b": "Mariko",
+    "w": 46
+   },
+   {
+    "a": "Blackthorne",
+    "b": "Hiro",
+    "w": 38
+   },
+   {
+    "a": "Hiro",
+    "b": "Mariko",
+    "w": 37
+   },
+   {
+    "a": "Fujiko",
+    "b": "Yabu",
+    "w": 35
+   },
+   {
+    "a": "Kiyama",
+    "b": "Yabu",
+    "w": 34
+   },
+   {
+    "a": "Fujiko",
+    "b": "Omi",
+    "w": 34
+   },
+   {
+    "a": "Buntaro",
+    "b": "Hiro",
+    "w": 32
+   },
+   {
+    "a": "Alvito",
+    "b": "Ishido",
+    "w": 31
+   },
+   {
+    "a": "Buntaro",
+    "b": "Fujiko",
+    "w": 30
+   },
+   {
+    "a": "Hiro",
+    "b": "Omi",
+    "w": 29
+   },
+   {
+    "a": "Alvito",
+    "b": "Osaka",
+    "w": 28
+   },
+   {
+    "a": "Buntaro",
+    "b": "Kiyama",
+    "w": 22
+   },
+   {
+    "a": "Alvito",
+    "b": "Kiyama",
+    "w": 22
+   },
+   {
+    "a": "Alvito",
+    "b": "Yabu",
+    "w": 19
+   },
+   {
+    "a": "Fujiko",
+    "b": "Osaka",
+    "w": 19
+   },
+   {
+    "a": "Hiro",
+    "b": "Kiyama",
+    "w": 18
+   },
+   {
+    "a": "Kiyama",
+    "b": "Omi",
+    "w": 13
+   },
+   {
+    "a": "Fujiko",
+    "b": "Ishido",
+    "w": 10
+   },
+   {
+    "a": "Alvito",
+    "b": "Hiro",
+    "w": 9
+   },
+   {
+    "a": "Alvito",
+    "b": "Buntaro",
+    "w": 9
+   },
+   {
+    "a": "Alvito",
+    "b": "Omi",
+    "w": 7
+   },
+   {
+    "a": "Fujiko",
+    "b": "Hiro",
+    "w": 5
+   },
+   {
+    "a": "Fujiko",
+    "b": "Kiyama",
+    "w": 3
+   }
+  ],
+  "slices": 10,
+  "method": "The most-named proper nouns in HathiTrust's per-page word counts (can include places). Two are linked when named on the same page 3+ times. Columns are tenths of the book."
+ }
+}

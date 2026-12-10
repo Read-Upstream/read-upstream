@@ -1,0 +1,801 @@
+{
+ "slug": "the-rights-of-man",
+ "source": {
+  "name": "HathiTrust",
+  "id": "osu.32435010970366",
+  "title": "Rights of man:",
+  "url": "https://babel.hathitrust.org/cgi/pt?id=osu.32435010970366",
+  "edition": "1791"
+ },
+ "method": "word-counts",
+ "auto": true,
+ "role": "page",
+ "label": null,
+ "words": 42284,
+ "sentences": 1687,
+ "pages": 171,
+ "hours_silent": 2.8,
+ "hours_aloud": 4.7,
+ "difficulty": {
+  "fk_grade": 11.5,
+  "words_per_sentence": 25.1,
+  "median_sentence": null,
+  "long_sentence_share": null,
+  "syllables_per_word": 1.47
+ },
+ "dialogue_share": null,
+ "generated": "2026-12-10",
+ "vocabulary": {
+  "unique_words": 4991,
+  "ttr_1000": 0.376,
+  "rare_share": 0.0299,
+  "distinctive": [
+   {
+    "w": "fuch",
+    "n": 74
+   },
+   {
+    "w": "lefs",
+    "n": 18
+   },
+   {
+    "w": "faid",
+    "n": 21
+   },
+   {
+    "w": "fays",
+    "n": 36
+   },
+   {
+    "w": "controul",
+    "n": 11
+   },
+   {
+    "w": "expence",
+    "n": 18
+   },
+   {
+    "w": "fome",
+    "n": 64
+   },
+   {
+    "w": "expences",
+    "n": 10
+   },
+   {
+    "w": "fent",
+    "n": 17
+   },
+   {
+    "w": "foon",
+    "n": 8
+   },
+   {
+    "w": "contrivance",
+    "n": 10
+   },
+   {
+    "w": "monarchical",
+    "n": 8
+   },
+   {
+    "w": "hereditary",
+    "n": 53
+   },
+   {
+    "w": "aristocracy",
+    "n": 19
+   },
+   {
+    "w": "hitherto",
+    "n": 10
+   },
+   {
+    "w": "monopolies",
+    "n": 8
+   },
+   {
+    "w": "revolutions",
+    "n": 14
+   },
+   {
+    "w": "fide",
+    "n": 11
+   },
+   {
+    "w": "prejudices",
+    "n": 8
+   },
+   {
+    "w": "cafes",
+    "n": 10
+   },
+   {
+    "w": "monarchy",
+    "n": 20
+   },
+   {
+    "w": "folly",
+    "n": 9
+   },
+   {
+    "w": "antiquity",
+    "n": 10
+   },
+   {
+    "w": "cafe",
+    "n": 43
+   }
+  ],
+  "words_to_know": [
+   {
+    "w": "aristocracy",
+    "n": 19
+   },
+   {
+    "w": "hitherto",
+    "n": 10
+   },
+   {
+    "w": "contrivance",
+    "n": 10
+   },
+   {
+    "w": "prejudices",
+    "n": 8
+   },
+   {
+    "w": "monopolies",
+    "n": 8
+   },
+   {
+    "w": "monarchical",
+    "n": 8
+   },
+   {
+    "w": "edicts",
+    "n": 7
+   },
+   {
+    "w": "livres",
+    "n": 6
+   },
+   {
+    "w": "contended",
+    "n": 6
+   },
+   {
+    "w": "chivalry",
+    "n": 6
+   },
+   {
+    "w": "prudence",
+    "n": 5
+   },
+   {
+    "w": "pretence",
+    "n": 5
+   },
+   {
+    "w": "endeavoured",
+    "n": 5
+   },
+   {
+    "w": "effectually",
+    "n": 5
+   },
+   {
+    "w": "accommodated",
+    "n": 5
+   },
+   {
+    "w": "reverence",
+    "n": 4
+   },
+   {
+    "w": "reproach",
+    "n": 4
+   },
+   {
+    "w": "propriety",
+    "n": 4
+   },
+   {
+    "w": "procure",
+    "n": 4
+   },
+   {
+    "w": "generality",
+    "n": 4
+   },
+   {
+    "w": "excite",
+    "n": 4
+   },
+   {
+    "w": "electors",
+    "n": 4
+   },
+   {
+    "w": "diminutive",
+    "n": 4
+   },
+   {
+    "w": "contending",
+    "n": 4
+   },
+   {
+    "w": "concerted",
+    "n": 4
+   },
+   {
+    "w": "worshipped",
+    "n": 3
+   },
+   {
+    "w": "tranquillity",
+    "n": 3
+   },
+   {
+    "w": "remarking",
+    "n": 3
+   },
+   {
+    "w": "quitted",
+    "n": 3
+   },
+   {
+    "w": "precedents",
+    "n": 3
+   }
+  ]
+ },
+ "arc": {
+  "points": [
+   -1.914,
+   -1.952,
+   -1.998,
+   -1.98,
+   -1.938,
+   -1.874,
+   -1.79,
+   -1.815,
+   -1.643,
+   -1.441,
+   -1.301,
+   -1.156,
+   -1.123,
+   -1.112,
+   -1.064,
+   -1.059,
+   -0.978,
+   -1.045,
+   -1.151,
+   -1.162,
+   -1.092,
+   -0.881,
+   -0.589,
+   -0.355,
+   -0.08,
+   0.137,
+   0.444,
+   0.753,
+   1.077,
+   1.311,
+   1.346,
+   1.178,
+   0.936,
+   0.669,
+   0.402,
+   0.15,
+   -0.097,
+   -0.416,
+   -0.712,
+   -0.753,
+   -0.603,
+   -0.286,
+   0.03,
+   0.425,
+   0.692,
+   0.931,
+   1.232,
+   1.561,
+   1.737,
+   1.802,
+   1.763,
+   1.675,
+   1.497,
+   1.388,
+   1.357,
+   1.275,
+   1.13,
+   0.954,
+   0.814,
+   0.671,
+   0.589,
+   0.556,
+   0.542,
+   0.446,
+   0.304,
+   0.15,
+   0.093,
+   0.047,
+   -0.022,
+   -0.073,
+   -0.181,
+   -0.32,
+   -0.469,
+   -0.521,
+   -0.479,
+   -0.445,
+   -0.429,
+   -0.332,
+   -0.245,
+   -0.09,
+   0.102,
+   0.372,
+   0.65,
+   0.822,
+   0.954,
+   1.065,
+   1.113,
+   1.087,
+   1.013,
+   0.922,
+   0.73,
+   0.47,
+   0.263,
+   0.011,
+   -0.187,
+   -0.325,
+   -0.406,
+   -0.488,
+   -0.604,
+   -0.66
+  ],
+  "chapter_marks": [],
+  "method": "VADER word sentiment on each page's word counts (no text), 100 equal slices, smoothed, z-scored"
+ },
+ "cast": {
+  "nodes": [
+   {
+    "id": "Burke",
+    "mentions": 180,
+    "first_chapter": 1,
+    "by_chapter": [
+     40,
+     30,
+     26,
+     18,
+     12,
+     9,
+     2,
+     22,
+     11,
+     10
+    ]
+   },
+   {
+    "id": "France",
+    "mentions": 136,
+    "first_chapter": 1,
+    "by_chapter": [
+     12,
+     15,
+     5,
+     9,
+     16,
+     21,
+     2,
+     9,
+     21,
+     26
+    ]
+   },
+   {
+    "id": "England",
+    "mentions": 99,
+    "first_chapter": 1,
+    "by_chapter": [
+     15,
+     2,
+     2,
+     9,
+     15,
+     8,
+     0,
+     9,
+     26,
+     13
+    ]
+   },
+   {
+    "id": "Affembly",
+    "mentions": 83,
+    "first_chapter": 1,
+    "by_chapter": [
+     6,
+     13,
+     6,
+     7,
+     5,
+     22,
+     17,
+     1,
+     1,
+     5
+    ]
+   },
+   {
+    "id": "Paris",
+    "mentions": 46,
+    "first_chapter": 1,
+    "by_chapter": [
+     1,
+     10,
+     23,
+     0,
+     2,
+     5,
+     5,
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "id": "America",
+    "mentions": 45,
+    "first_chapter": 1,
+    "by_chapter": [
+     5,
+     1,
+     0,
+     0,
+     12,
+     11,
+     0,
+     3,
+     8,
+     5
+    ]
+   },
+   {
+    "id": "Europe",
+    "mentions": 30,
+    "first_chapter": 1,
+    "by_chapter": [
+     1,
+     2,
+     2,
+     0,
+     2,
+     2,
+     0,
+     1,
+     9,
+     11
+    ]
+   },
+   {
+    "id": "Count",
+    "mentions": 24,
+    "first_chapter": 1,
+    "by_chapter": [
+     1,
+     4,
+     0,
+     0,
+     3,
+     11,
+     5,
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "id": "Fayette",
+    "mentions": 22,
+    "first_chapter": 1,
+    "by_chapter": [
+     4,
+     3,
+     4,
+     0,
+     1,
+     8,
+     1,
+     1,
+     0,
+     0
+    ]
+   },
+   {
+    "id": "Baftille",
+    "mentions": 19,
+    "first_chapter": 1,
+    "by_chapter": [
+     1,
+     14,
+     0,
+     0,
+     1,
+     2,
+     1,
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "id": "Pitt",
+    "mentions": 16,
+    "first_chapter": 4,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     1,
+     0,
+     2,
+     0,
+     0,
+     11,
+     2
+    ]
+   },
+   {
+    "id": "William",
+    "mentions": 15,
+    "first_chapter": 1,
+    "by_chapter": [
+     1,
+     0,
+     0,
+     9,
+     1,
+     1,
+     0,
+     1,
+     2,
+     0
+    ]
+   }
+  ],
+  "edges": [
+   {
+    "a": "Burke",
+    "b": "France",
+    "w": 49
+   },
+   {
+    "a": "Burke",
+    "b": "England",
+    "w": 35
+   },
+   {
+    "a": "England",
+    "b": "France",
+    "w": 33
+   },
+   {
+    "a": "Affembly",
+    "b": "Burke",
+    "w": 24
+   },
+   {
+    "a": "Affembly",
+    "b": "France",
+    "w": 22
+   },
+   {
+    "a": "America",
+    "b": "France",
+    "w": 18
+   },
+   {
+    "a": "Burke",
+    "b": "Paris",
+    "w": 16
+   },
+   {
+    "a": "Affembly",
+    "b": "Paris",
+    "w": 14
+   },
+   {
+    "a": "Affembly",
+    "b": "England",
+    "w": 13
+   },
+   {
+    "a": "America",
+    "b": "Burke",
+    "w": 12
+   },
+   {
+    "a": "America",
+    "b": "England",
+    "w": 12
+   },
+   {
+    "a": "Burke",
+    "b": "Europe",
+    "w": 12
+   },
+   {
+    "a": "Burke",
+    "b": "William",
+    "w": 11
+   },
+   {
+    "a": "England",
+    "b": "Europe",
+    "w": 11
+   },
+   {
+    "a": "Europe",
+    "b": "France",
+    "w": 11
+   },
+   {
+    "a": "France",
+    "b": "Paris",
+    "w": 10
+   },
+   {
+    "a": "Affembly",
+    "b": "Fayette",
+    "w": 8
+   },
+   {
+    "a": "Affembly",
+    "b": "Baftille",
+    "w": 8
+   },
+   {
+    "a": "Count",
+    "b": "France",
+    "w": 8
+   },
+   {
+    "a": "Affembly",
+    "b": "Count",
+    "w": 8
+   },
+   {
+    "a": "England",
+    "b": "William",
+    "w": 7
+   },
+   {
+    "a": "Affembly",
+    "b": "Europe",
+    "w": 7
+   },
+   {
+    "a": "Burke",
+    "b": "Fayette",
+    "w": 6
+   },
+   {
+    "a": "Baftille",
+    "b": "Burke",
+    "w": 6
+   },
+   {
+    "a": "Baftille",
+    "b": "France",
+    "w": 6
+   },
+   {
+    "a": "Baftille",
+    "b": "Paris",
+    "w": 6
+   },
+   {
+    "a": "Fayette",
+    "b": "Paris",
+    "w": 6
+   },
+   {
+    "a": "France",
+    "b": "William",
+    "w": 6
+   },
+   {
+    "a": "France",
+    "b": "Pitt",
+    "w": 6
+   },
+   {
+    "a": "Fayette",
+    "b": "France",
+    "w": 5
+   },
+   {
+    "a": "Baftille",
+    "b": "Fayette",
+    "w": 5
+   },
+   {
+    "a": "Count",
+    "b": "Fayette",
+    "w": 5
+   },
+   {
+    "a": "America",
+    "b": "Fayette",
+    "w": 4
+   },
+   {
+    "a": "America",
+    "b": "Count",
+    "w": 4
+   },
+   {
+    "a": "Europe",
+    "b": "Paris",
+    "w": 4
+   },
+   {
+    "a": "Baftille",
+    "b": "Count",
+    "w": 4
+   },
+   {
+    "a": "Affembly",
+    "b": "William",
+    "w": 4
+   },
+   {
+    "a": "England",
+    "b": "Pitt",
+    "w": 4
+   },
+   {
+    "a": "Affembly",
+    "b": "Pitt",
+    "w": 4
+   },
+   {
+    "a": "America",
+    "b": "William",
+    "w": 4
+   },
+   {
+    "a": "America",
+    "b": "Europe",
+    "w": 4
+   },
+   {
+    "a": "Burke",
+    "b": "Count",
+    "w": 3
+   },
+   {
+    "a": "Count",
+    "b": "England",
+    "w": 3
+   },
+   {
+    "a": "England",
+    "b": "Paris",
+    "w": 3
+   },
+   {
+    "a": "Affembly",
+    "b": "America",
+    "w": 3
+   },
+   {
+    "a": "Burke",
+    "b": "Pitt",
+    "w": 3
+   }
+  ],
+  "slices": 10,
+  "method": "The most-named proper nouns in HathiTrust's per-page word counts (can include places). Two are linked when named on the same page 3+ times. Columns are tenths of the book."
+ }
+}

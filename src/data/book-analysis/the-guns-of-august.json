@@ -1,0 +1,896 @@
+{
+ "slug": "the-guns-of-august",
+ "source": {
+  "name": "HathiTrust",
+  "id": "mdp.39015000027584",
+  "title": "The guns of August /",
+  "url": "https://babel.hathitrust.org/cgi/pt?id=mdp.39015000027584",
+  "edition": "1962"
+ },
+ "method": "word-counts",
+ "auto": true,
+ "role": "page",
+ "label": null,
+ "words": 203870,
+ "sentences": 10023,
+ "pages": 589,
+ "hours_silent": 13.6,
+ "hours_aloud": 22.7,
+ "difficulty": {
+  "fk_grade": 10.5,
+  "words_per_sentence": 20.3,
+  "median_sentence": null,
+  "long_sentence_share": null,
+  "syllables_per_word": 1.54
+ },
+ "dialogue_share": null,
+ "generated": "2026-12-10",
+ "vocabulary": {
+  "unique_words": 14034,
+  "ttr_1000": 0.464,
+  "rare_share": 0.0584,
+  "distinctive": [
+   {
+    "w": "outrance",
+    "n": 12
+   },
+   {
+    "w": "envelopment",
+    "n": 49
+   },
+   {
+    "w": "passim",
+    "n": 55
+   },
+   {
+    "w": "chasseurs",
+    "n": 8
+   },
+   {
+    "w": "belligerents",
+    "n": 13
+   },
+   {
+    "w": "cran",
+    "n": 11
+   },
+   {
+    "w": "encirclement",
+    "n": 14
+   },
+   {
+    "w": "generalissimo",
+    "n": 12
+   },
+   {
+    "w": "foresees",
+    "n": 15
+   },
+   {
+    "w": "telegraphed",
+    "n": 20
+   },
+   {
+    "w": "counteroffensive",
+    "n": 9
+   },
+   {
+    "w": "mobilization",
+    "n": 95
+   },
+   {
+    "w": "enveloping",
+    "n": 17
+   },
+   {
+    "w": "ibid",
+    "n": 18
+   },
+   {
+    "w": "ultimatum",
+    "n": 62
+   },
+   {
+    "w": "forts",
+    "n": 59
+   },
+   {
+    "w": "prewar",
+    "n": 15
+   },
+   {
+    "w": "armies",
+    "n": 257
+   },
+   {
+    "w": "rearguard",
+    "n": 10
+   },
+   {
+    "w": "envelop",
+    "n": 8
+   },
+   {
+    "w": "proclamations",
+    "n": 10
+   },
+   {
+    "w": "telegram",
+    "n": 85
+   },
+   {
+    "w": "cavalry",
+    "n": 149
+   },
+   {
+    "w": "trembled",
+    "n": 8
+   }
+  ],
+  "words_to_know": [
+   {
+    "w": "mobilization",
+    "n": 95
+   },
+   {
+    "w": "ultimatum",
+    "n": 62
+   },
+   {
+    "w": "forts",
+    "n": 59
+   },
+   {
+    "w": "frontiers",
+    "n": 36
+   },
+   {
+    "w": "retreating",
+    "n": 30
+   },
+   {
+    "w": "cruisers",
+    "n": 26
+   },
+   {
+    "w": "transports",
+    "n": 23
+   },
+   {
+    "w": "maneuvers",
+    "n": 23
+   },
+   {
+    "w": "brigades",
+    "n": 21
+   },
+   {
+    "w": "telegraphed",
+    "n": 20
+   },
+   {
+    "w": "enveloping",
+    "n": 17
+   },
+   {
+    "w": "divisional",
+    "n": 17
+   },
+   {
+    "w": "counterattack",
+    "n": 17
+   },
+   {
+    "w": "mobilize",
+    "n": 16
+   },
+   {
+    "w": "debacle",
+    "n": 16
+   },
+   {
+    "w": "annihilation",
+    "n": 16
+   },
+   {
+    "w": "prewar",
+    "n": 15
+   },
+   {
+    "w": "mobilized",
+    "n": 15
+   },
+   {
+    "w": "foresees",
+    "n": 15
+   },
+   {
+    "w": "contraband",
+    "n": 15
+   },
+   {
+    "w": "encirclement",
+    "n": 14
+   },
+   {
+    "w": "telephoned",
+    "n": 13
+   },
+   {
+    "w": "quotations",
+    "n": 13
+   },
+   {
+    "w": "belligerents",
+    "n": 13
+   },
+   {
+    "w": "squadrons",
+    "n": 12
+   },
+   {
+    "w": "hurriedly",
+    "n": 12
+   },
+   {
+    "w": "generalissimo",
+    "n": 12
+   },
+   {
+    "w": "franc",
+    "n": 12
+   },
+   {
+    "w": "fortresses",
+    "n": 12
+   },
+   {
+    "w": "bayonet",
+    "n": 12
+   }
+  ]
+ },
+ "arc": {
+  "points": [
+   2.055,
+   1.994,
+   1.907,
+   1.85,
+   1.779,
+   1.711,
+   1.624,
+   1.527,
+   1.415,
+   1.296,
+   1.188,
+   1.146,
+   1.099,
+   1.051,
+   0.961,
+   0.879,
+   0.859,
+   0.891,
+   0.923,
+   0.975,
+   0.937,
+   0.893,
+   0.917,
+   0.935,
+   0.978,
+   0.913,
+   0.814,
+   0.74,
+   0.662,
+   0.635,
+   0.619,
+   0.573,
+   0.51,
+   0.441,
+   0.503,
+   0.568,
+   0.579,
+   0.557,
+   0.554,
+   0.484,
+   0.378,
+   0.259,
+   0.113,
+   -0.122,
+   -0.356,
+   -0.531,
+   -0.673,
+   -0.782,
+   -0.817,
+   -0.838,
+   -0.833,
+   -0.8,
+   -0.754,
+   -0.728,
+   -0.774,
+   -0.817,
+   -0.924,
+   -1.017,
+   -1.039,
+   -1.042,
+   -1.072,
+   -1.041,
+   -0.99,
+   -0.836,
+   -0.672,
+   -0.522,
+   -0.428,
+   -0.435,
+   -0.444,
+   -0.378,
+   -0.361,
+   -0.342,
+   -0.39,
+   -0.453,
+   -0.477,
+   -0.471,
+   -0.389,
+   -0.297,
+   -0.265,
+   -0.265,
+   -0.235,
+   -0.196,
+   -0.155,
+   -0.106,
+   -0.072,
+   -0.099,
+   -0.16,
+   -0.205,
+   -0.253,
+   -0.393,
+   -0.543,
+   -0.765,
+   -1.022,
+   -1.288,
+   -1.564,
+   -1.888,
+   -2.073,
+   -2.263,
+   -2.422,
+   -2.617
+  ],
+  "chapter_marks": [],
+  "method": "VADER word sentiment on each page's word counts (no text), 100 equal slices, smoothed, z-scored"
+ },
+ "cast": {
+  "nodes": [
+   {
+    "id": "Joffre",
+    "mentions": 568,
+    "first_chapter": 1,
+    "by_chapter": [
+     20,
+     14,
+     2,
+     47,
+     61,
+     13,
+     26,
+     93,
+     104,
+     188
+    ]
+   },
+   {
+    "id": "France",
+    "mentions": 422,
+    "first_chapter": 1,
+    "by_chapter": [
+     89,
+     85,
+     55,
+     22,
+     24,
+     17,
+     19,
+     30,
+     34,
+     47
+    ]
+   },
+   {
+    "id": "Paris",
+    "mentions": 391,
+    "first_chapter": 1,
+    "by_chapter": [
+     20,
+     14,
+     9,
+     5,
+     4,
+     3,
+     32,
+     74,
+     151,
+     79
+    ]
+   },
+   {
+    "id": "Germany",
+    "mentions": 349,
+    "first_chapter": 1,
+    "by_chapter": [
+     59,
+     81,
+     53,
+     25,
+     4,
+     14,
+     62,
+     0,
+     7,
+     44
+    ]
+   },
+   {
+    "id": "Belgium",
+    "mentions": 297,
+    "first_chapter": 1,
+    "by_chapter": [
+     48,
+     36,
+     59,
+     38,
+     24,
+     5,
+     22,
+     9,
+     14,
+     42
+    ]
+   },
+   {
+    "id": "Lanrezac",
+    "mentions": 271,
+    "first_chapter": 4,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     14,
+     92,
+     11,
+     1,
+     68,
+     27,
+     58
+    ]
+   },
+   {
+    "id": "Kaiser",
+    "mentions": 243,
+    "first_chapter": 1,
+    "by_chapter": [
+     41,
+     42,
+     29,
+     8,
+     2,
+     6,
+     18,
+     4,
+     21,
+     72
+    ]
+   },
+   {
+    "id": "Kluck",
+    "mentions": 221,
+    "first_chapter": 1,
+    "by_chapter": [
+     1,
+     0,
+     1,
+     6,
+     30,
+     12,
+     8,
+     44,
+     59,
+     60
+    ]
+   },
+   {
+    "id": "John",
+    "mentions": 210,
+    "first_chapter": 1,
+    "by_chapter": [
+     5,
+     6,
+     3,
+     20,
+     30,
+     8,
+     1,
+     60,
+     20,
+     57
+    ]
+   },
+   {
+    "id": "Wilson",
+    "mentions": 199,
+    "first_chapter": 1,
+    "by_chapter": [
+     10,
+     26,
+     2,
+     20,
+     12,
+     9,
+     17,
+     16,
+     19,
+     68
+    ]
+   },
+   {
+    "id": "Gallieni",
+    "mentions": 199,
+    "first_chapter": 1,
+    "by_chapter": [
+     4,
+     0,
+     0,
+     10,
+     7,
+     1,
+     15,
+     21,
+     71,
+     70
+    ]
+   },
+   {
+    "id": "Russia",
+    "mentions": 188,
+    "first_chapter": 1,
+    "by_chapter": [
+     30,
+     68,
+     19,
+     6,
+     0,
+     10,
+     8,
+     3,
+     6,
+     38
+    ]
+   }
+  ],
+  "edges": [
+   {
+    "a": "France",
+    "b": "Germany",
+    "w": 98
+   },
+   {
+    "a": "Joffre",
+    "b": "Paris",
+    "w": 85
+   },
+   {
+    "a": "France",
+    "b": "Joffre",
+    "w": 82
+   },
+   {
+    "a": "France",
+    "b": "Paris",
+    "w": 80
+   },
+   {
+    "a": "Belgium",
+    "b": "France",
+    "w": 79
+   },
+   {
+    "a": "Belgium",
+    "b": "Germany",
+    "w": 73
+   },
+   {
+    "a": "Germany",
+    "b": "Kaiser",
+    "w": 72
+   },
+   {
+    "a": "Joffre",
+    "b": "Lanrezac",
+    "w": 67
+   },
+   {
+    "a": "Germany",
+    "b": "Russia",
+    "w": 66
+   },
+   {
+    "a": "France",
+    "b": "Russia",
+    "w": 64
+   },
+   {
+    "a": "Joffre",
+    "b": "John",
+    "w": 60
+   },
+   {
+    "a": "Gallieni",
+    "b": "Joffre",
+    "w": 56
+   },
+   {
+    "a": "France",
+    "b": "Kaiser",
+    "w": 54
+   },
+   {
+    "a": "Joffre",
+    "b": "Kluck",
+    "w": 54
+   },
+   {
+    "a": "Kluck",
+    "b": "Paris",
+    "w": 53
+   },
+   {
+    "a": "Gallieni",
+    "b": "Paris",
+    "w": 51
+   },
+   {
+    "a": "John",
+    "b": "Wilson",
+    "w": 50
+   },
+   {
+    "a": "France",
+    "b": "John",
+    "w": 49
+   },
+   {
+    "a": "Germany",
+    "b": "Paris",
+    "w": 47
+   },
+   {
+    "a": "Kaiser",
+    "b": "Paris",
+    "w": 47
+   },
+   {
+    "a": "France",
+    "b": "Wilson",
+    "w": 45
+   },
+   {
+    "a": "Joffre",
+    "b": "Wilson",
+    "w": 45
+   },
+   {
+    "a": "John",
+    "b": "Lanrezac",
+    "w": 44
+   },
+   {
+    "a": "Belgium",
+    "b": "Paris",
+    "w": 43
+   },
+   {
+    "a": "Kaiser",
+    "b": "Russia",
+    "w": 41
+   },
+   {
+    "a": "Belgium",
+    "b": "Kaiser",
+    "w": 40
+   },
+   {
+    "a": "Belgium",
+    "b": "Joffre",
+    "w": 38
+   },
+   {
+    "a": "John",
+    "b": "Kluck",
+    "w": 38
+   },
+   {
+    "a": "France",
+    "b": "Kluck",
+    "w": 37
+   },
+   {
+    "a": "John",
+    "b": "Paris",
+    "w": 35
+   },
+   {
+    "a": "Kluck",
+    "b": "Lanrezac",
+    "w": 35
+   },
+   {
+    "a": "Germany",
+    "b": "Joffre",
+    "w": 32
+   },
+   {
+    "a": "France",
+    "b": "Lanrezac",
+    "w": 32
+   },
+   {
+    "a": "Lanrezac",
+    "b": "Paris",
+    "w": 32
+   },
+   {
+    "a": "Joffre",
+    "b": "Kaiser",
+    "w": 31
+   },
+   {
+    "a": "Paris",
+    "b": "Russia",
+    "w": 30
+   },
+   {
+    "a": "Paris",
+    "b": "Wilson",
+    "w": 30
+   },
+   {
+    "a": "Belgium",
+    "b": "Kluck",
+    "w": 30
+   },
+   {
+    "a": "Lanrezac",
+    "b": "Wilson",
+    "w": 29
+   },
+   {
+    "a": "Kluck",
+    "b": "Wilson",
+    "w": 29
+   },
+   {
+    "a": "Belgium",
+    "b": "Wilson",
+    "w": 27
+   },
+   {
+    "a": "Kaiser",
+    "b": "Kluck",
+    "w": 27
+   },
+   {
+    "a": "France",
+    "b": "Gallieni",
+    "w": 26
+   },
+   {
+    "a": "Gallieni",
+    "b": "Kluck",
+    "w": 26
+   },
+   {
+    "a": "Belgium",
+    "b": "Russia",
+    "w": 25
+   },
+   {
+    "a": "Belgium",
+    "b": "John",
+    "w": 25
+   },
+   {
+    "a": "Joffre",
+    "b": "Russia",
+    "w": 23
+   },
+   {
+    "a": "Belgium",
+    "b": "Lanrezac",
+    "w": 23
+   },
+   {
+    "a": "Germany",
+    "b": "Wilson",
+    "w": 22
+   },
+   {
+    "a": "Germany",
+    "b": "John",
+    "w": 21
+   },
+   {
+    "a": "John",
+    "b": "Kaiser",
+    "w": 21
+   },
+   {
+    "a": "Kaiser",
+    "b": "Wilson",
+    "w": 21
+   },
+   {
+    "a": "Gallieni",
+    "b": "Lanrezac",
+    "w": 20
+   },
+   {
+    "a": "Germany",
+    "b": "Kluck",
+    "w": 16
+   },
+   {
+    "a": "Kaiser",
+    "b": "Lanrezac",
+    "w": 15
+   },
+   {
+    "a": "Gallieni",
+    "b": "John",
+    "w": 15
+   },
+   {
+    "a": "John",
+    "b": "Russia",
+    "w": 14
+   },
+   {
+    "a": "Belgium",
+    "b": "Gallieni",
+    "w": 14
+   },
+   {
+    "a": "Gallieni",
+    "b": "Wilson",
+    "w": 14
+   },
+   {
+    "a": "Russia",
+    "b": "Wilson",
+    "w": 11
+   },
+   {
+    "a": "Gallieni",
+    "b": "Germany",
+    "w": 11
+   },
+   {
+    "a": "Gallieni",
+    "b": "Kaiser",
+    "w": 11
+   },
+   {
+    "a": "Germany",
+    "b": "Lanrezac",
+    "w": 9
+   },
+   {
+    "a": "Gallieni",
+    "b": "Russia",
+    "w": 7
+   },
+   {
+    "a": "Kluck",
+    "b": "Russia",
+    "w": 7
+   }
+  ],
+  "slices": 10,
+  "method": "The most-named proper nouns in HathiTrust's per-page word counts (can include places). Two are linked when named on the same page 3+ times. Columns are tenths of the book."
+ }
+}

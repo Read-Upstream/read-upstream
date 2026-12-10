@@ -1,0 +1,881 @@
+{
+ "slug": "cancer-ward",
+ "source": {
+  "name": "HathiTrust",
+  "id": "uc1.32106001609038",
+  "title": "The cancer ward",
+  "url": "https://babel.hathitrust.org/cgi/pt?id=uc1.32106001609038",
+  "edition": "1968"
+ },
+ "method": "word-counts",
+ "auto": true,
+ "role": "page",
+ "label": null,
+ "words": 195141,
+ "sentences": 15003,
+ "pages": 631,
+ "hours_silent": 13.0,
+ "hours_aloud": 21.7,
+ "difficulty": {
+  "fk_grade": 5.9,
+  "words_per_sentence": 13.0,
+  "median_sentence": null,
+  "long_sentence_share": null,
+  "syllables_per_word": 1.39
+ },
+ "dialogue_share": null,
+ "generated": "2026-12-10",
+ "vocabulary": {
+  "unique_words": 12456,
+  "ttr_1000": 0.43,
+  "rare_share": 0.0307,
+  "distinctive": [
+   {
+    "w": "chaga",
+    "n": 21
+   },
+   {
+    "w": "shashlik",
+    "n": 11
+   },
+   {
+    "w": "oncological",
+    "n": 15
+   },
+   {
+    "w": "knapsack",
+    "n": 32
+   },
+   {
+    "w": "quivered",
+    "n": 8
+   },
+   {
+    "w": "poplars",
+    "n": 11
+   },
+   {
+    "w": "bandaging",
+    "n": 8
+   },
+   {
+    "w": "orderlies",
+    "n": 13
+   },
+   {
+    "w": "kerchief",
+    "n": 8
+   },
+   {
+    "w": "metastases",
+    "n": 15
+   },
+   {
+    "w": "windowsill",
+    "n": 12
+   },
+   {
+    "w": "wearily",
+    "n": 8
+   },
+   {
+    "w": "businesslike",
+    "n": 8
+   },
+   {
+    "w": "hypodermic",
+    "n": 11
+   },
+   {
+    "w": "bathrobe",
+    "n": 17
+   },
+   {
+    "w": "yawned",
+    "n": 8
+   },
+   {
+    "w": "streetcar",
+    "n": 37
+   },
+   {
+    "w": "rubles",
+    "n": 36
+   },
+   {
+    "w": "grumbled",
+    "n": 9
+   },
+   {
+    "w": "sighed",
+    "n": 36
+   },
+   {
+    "w": "streetcars",
+    "n": 8
+   },
+   {
+    "w": "ruble",
+    "n": 10
+   },
+   {
+    "w": "eyeglasses",
+    "n": 14
+   },
+   {
+    "w": "commandant",
+    "n": 39
+   }
+  ],
+  "words_to_know": [
+   {
+    "w": "commandant",
+    "n": 39
+   },
+   {
+    "w": "streetcar",
+    "n": 37
+   },
+   {
+    "w": "sighed",
+    "n": 36
+   },
+   {
+    "w": "rubles",
+    "n": 36
+   },
+   {
+    "w": "knapsack",
+    "n": 32
+   },
+   {
+    "w": "transfusion",
+    "n": 20
+   },
+   {
+    "w": "shone",
+    "n": 17
+   },
+   {
+    "w": "frowned",
+    "n": 17
+   },
+   {
+    "w": "exiles",
+    "n": 17
+   },
+   {
+    "w": "bathrobe",
+    "n": 17
+   },
+   {
+    "w": "straightened",
+    "n": 15
+   },
+   {
+    "w": "metastases",
+    "n": 15
+   },
+   {
+    "w": "exclaimed",
+    "n": 15
+   },
+   {
+    "w": "violets",
+    "n": 14
+   },
+   {
+    "w": "veranda",
+    "n": 14
+   },
+   {
+    "w": "gowns",
+    "n": 14
+   },
+   {
+    "w": "eyeglasses",
+    "n": 14
+   },
+   {
+    "w": "swaying",
+    "n": 13
+   },
+   {
+    "w": "rations",
+    "n": 13
+   },
+   {
+    "w": "orderlies",
+    "n": 13
+   },
+   {
+    "w": "checkup",
+    "n": 13
+   },
+   {
+    "w": "windowsill",
+    "n": 12
+   },
+   {
+    "w": "vestibule",
+    "n": 12
+   },
+   {
+    "w": "transfusions",
+    "n": 12
+   },
+   {
+    "w": "glanced",
+    "n": 12
+   },
+   {
+    "w": "geologist",
+    "n": 12
+   },
+   {
+    "w": "embroidery",
+    "n": 12
+   },
+   {
+    "w": "armchair",
+    "n": 12
+   },
+   {
+    "w": "poplars",
+    "n": 11
+   },
+   {
+    "w": "hypodermic",
+    "n": 11
+   }
+  ]
+ },
+ "arc": {
+  "points": [
+   -2.382,
+   -2.158,
+   -1.998,
+   -1.902,
+   -1.837,
+   -1.627,
+   -1.434,
+   -1.286,
+   -1.178,
+   -1.094,
+   -1.151,
+   -1.219,
+   -1.204,
+   -1.136,
+   -1.138,
+   -1.126,
+   -1.076,
+   -0.978,
+   -0.879,
+   -0.683,
+   -0.487,
+   -0.318,
+   -0.152,
+   0.102,
+   0.372,
+   0.561,
+   0.669,
+   0.811,
+   0.87,
+   0.967,
+   0.956,
+   0.816,
+   0.563,
+   0.195,
+   -0.126,
+   -0.407,
+   -0.68,
+   -0.905,
+   -1.143,
+   -1.324,
+   -1.365,
+   -1.359,
+   -1.178,
+   -0.946,
+   -0.641,
+   -0.34,
+   -0.028,
+   0.272,
+   0.614,
+   0.924,
+   1.312,
+   1.556,
+   1.679,
+   1.64,
+   1.59,
+   1.484,
+   1.389,
+   1.257,
+   1.157,
+   0.989,
+   0.864,
+   0.828,
+   0.929,
+   0.967,
+   1.02,
+   1.025,
+   1.045,
+   0.978,
+   0.867,
+   0.727,
+   0.539,
+   0.273,
+   0.111,
+   -0.133,
+   -0.362,
+   -0.563,
+   -0.737,
+   -0.803,
+   -0.775,
+   -0.67,
+   -0.504,
+   -0.43,
+   -0.203,
+   0.08,
+   0.355,
+   0.607,
+   0.787,
+   0.872,
+   0.864,
+   0.797,
+   0.812,
+   0.803,
+   0.75,
+   0.634,
+   0.591,
+   0.589,
+   0.573,
+   0.606,
+   0.692,
+   0.739
+  ],
+  "chapter_marks": [],
+  "method": "VADER word sentiment on each page's word counts (no text), 100 equal slices, smoothed, z-scored"
+ },
+ "cast": {
+  "nodes": [
+   {
+    "id": "Oleg",
+    "mentions": 437,
+    "first_chapter": 3,
+    "by_chapter": [
+     0,
+     0,
+     15,
+     27,
+     25,
+     33,
+     23,
+     47,
+     63,
+     204
+    ]
+   },
+   {
+    "id": "Kostoglotov",
+    "mentions": 351,
+    "first_chapter": 1,
+    "by_chapter": [
+     27,
+     60,
+     62,
+     15,
+     32,
+     4,
+     21,
+     57,
+     44,
+     29
+    ]
+   },
+   {
+    "id": "Pavel",
+    "mentions": 303,
+    "first_chapter": 1,
+    "by_chapter": [
+     93,
+     0,
+     27,
+     47,
+     19,
+     47,
+     16,
+     46,
+     8,
+     0
+    ]
+   },
+   {
+    "id": "Nikolayevich",
+    "mentions": 294,
+    "first_chapter": 1,
+    "by_chapter": [
+     91,
+     0,
+     27,
+     45,
+     14,
+     47,
+     16,
+     46,
+     8,
+     0
+    ]
+   },
+   {
+    "id": "Rusanov",
+    "mentions": 228,
+    "first_chapter": 1,
+    "by_chapter": [
+     28,
+     12,
+     19,
+     49,
+     41,
+     26,
+     14,
+     26,
+     13,
+     0
+    ]
+   },
+   {
+    "id": "Demka",
+    "mentions": 184,
+    "first_chapter": 1,
+    "by_chapter": [
+     12,
+     0,
+     80,
+     7,
+     3,
+     28,
+     9,
+     41,
+     0,
+     4
+    ]
+   },
+   {
+    "id": "Zoya",
+    "mentions": 175,
+    "first_chapter": 1,
+    "by_chapter": [
+     42,
+     1,
+     14,
+     59,
+     22,
+     2,
+     7,
+     17,
+     6,
+     5
+    ]
+   },
+   {
+    "id": "Vadim",
+    "mentions": 142,
+    "first_chapter": 2,
+    "by_chapter": [
+     0,
+     3,
+     0,
+     5,
+     55,
+     28,
+     9,
+     33,
+     9,
+     0
+    ]
+   },
+   {
+    "id": "Dontsova",
+    "mentions": 135,
+    "first_chapter": 1,
+    "by_chapter": [
+     23,
+     55,
+     2,
+     0,
+     3,
+     2,
+     7,
+     18,
+     25,
+     0
+    ]
+   },
+   {
+    "id": "Vera",
+    "mentions": 124,
+    "first_chapter": 1,
+    "by_chapter": [
+     6,
+     30,
+     0,
+     0,
+     13,
+     1,
+     45,
+     7,
+     20,
+     2
+    ]
+   },
+   {
+    "id": "Lyudmila",
+    "mentions": 115,
+    "first_chapter": 1,
+    "by_chapter": [
+     17,
+     49,
+     4,
+     1,
+     5,
+     0,
+     8,
+     9,
+     22,
+     0
+    ]
+   },
+   {
+    "id": "Afanasyevna",
+    "mentions": 113,
+    "first_chapter": 1,
+    "by_chapter": [
+     16,
+     49,
+     4,
+     1,
+     5,
+     0,
+     8,
+     9,
+     21,
+     0
+    ]
+   }
+  ],
+  "edges": [
+   {
+    "a": "Nikolayevich",
+    "b": "Pavel",
+    "w": 131
+   },
+   {
+    "a": "Pavel",
+    "b": "Rusanov",
+    "w": 78
+   },
+   {
+    "a": "Nikolayevich",
+    "b": "Rusanov",
+    "w": 77
+   },
+   {
+    "a": "Afanasyevna",
+    "b": "Lyudmila",
+    "w": 70
+   },
+   {
+    "a": "Kostoglotov",
+    "b": "Oleg",
+    "w": 58
+   },
+   {
+    "a": "Dontsova",
+    "b": "Lyudmila",
+    "w": 44
+   },
+   {
+    "a": "Afanasyevna",
+    "b": "Dontsova",
+    "w": 43
+   },
+   {
+    "a": "Kostoglotov",
+    "b": "Rusanov",
+    "w": 41
+   },
+   {
+    "a": "Kostoglotov",
+    "b": "Pavel",
+    "w": 33
+   },
+   {
+    "a": "Kostoglotov",
+    "b": "Nikolayevich",
+    "w": 33
+   },
+   {
+    "a": "Kostoglotov",
+    "b": "Zoya",
+    "w": 33
+   },
+   {
+    "a": "Oleg",
+    "b": "Zoya",
+    "w": 32
+   },
+   {
+    "a": "Dontsova",
+    "b": "Kostoglotov",
+    "w": 30
+   },
+   {
+    "a": "Kostoglotov",
+    "b": "Vera",
+    "w": 28
+   },
+   {
+    "a": "Kostoglotov",
+    "b": "Lyudmila",
+    "w": 27
+   },
+   {
+    "a": "Afanasyevna",
+    "b": "Kostoglotov",
+    "w": 27
+   },
+   {
+    "a": "Lyudmila",
+    "b": "Vera",
+    "w": 24
+   },
+   {
+    "a": "Afanasyevna",
+    "b": "Vera",
+    "w": 23
+   },
+   {
+    "a": "Demka",
+    "b": "Pavel",
+    "w": 20
+   },
+   {
+    "a": "Demka",
+    "b": "Nikolayevich",
+    "w": 19
+   },
+   {
+    "a": "Dontsova",
+    "b": "Vera",
+    "w": 19
+   },
+   {
+    "a": "Rusanov",
+    "b": "Vadim",
+    "w": 18
+   },
+   {
+    "a": "Dontsova",
+    "b": "Rusanov",
+    "w": 17
+   },
+   {
+    "a": "Oleg",
+    "b": "Vera",
+    "w": 17
+   },
+   {
+    "a": "Demka",
+    "b": "Kostoglotov",
+    "w": 16
+   },
+   {
+    "a": "Kostoglotov",
+    "b": "Vadim",
+    "w": 15
+   },
+   {
+    "a": "Rusanov",
+    "b": "Vera",
+    "w": 13
+   },
+   {
+    "a": "Vera",
+    "b": "Zoya",
+    "w": 12
+   },
+   {
+    "a": "Lyudmila",
+    "b": "Rusanov",
+    "w": 12
+   },
+   {
+    "a": "Afanasyevna",
+    "b": "Rusanov",
+    "w": 12
+   },
+   {
+    "a": "Demka",
+    "b": "Rusanov",
+    "w": 11
+   },
+   {
+    "a": "Demka",
+    "b": "Vadim",
+    "w": 11
+   },
+   {
+    "a": "Pavel",
+    "b": "Vadim",
+    "w": 11
+   },
+   {
+    "a": "Nikolayevich",
+    "b": "Vadim",
+    "w": 11
+   },
+   {
+    "a": "Oleg",
+    "b": "Rusanov",
+    "w": 10
+   },
+   {
+    "a": "Dontsova",
+    "b": "Pavel",
+    "w": 9
+   },
+   {
+    "a": "Dontsova",
+    "b": "Nikolayevich",
+    "w": 9
+   },
+   {
+    "a": "Lyudmila",
+    "b": "Zoya",
+    "w": 9
+   },
+   {
+    "a": "Afanasyevna",
+    "b": "Zoya",
+    "w": 9
+   },
+   {
+    "a": "Demka",
+    "b": "Oleg",
+    "w": 9
+   },
+   {
+    "a": "Oleg",
+    "b": "Vadim",
+    "w": 9
+   },
+   {
+    "a": "Rusanov",
+    "b": "Zoya",
+    "w": 7
+   },
+   {
+    "a": "Pavel",
+    "b": "Zoya",
+    "w": 5
+   },
+   {
+    "a": "Nikolayevich",
+    "b": "Zoya",
+    "w": 5
+   },
+   {
+    "a": "Dontsova",
+    "b": "Oleg",
+    "w": 5
+   },
+   {
+    "a": "Oleg",
+    "b": "Pavel",
+    "w": 5
+   },
+   {
+    "a": "Nikolayevich",
+    "b": "Oleg",
+    "w": 5
+   },
+   {
+    "a": "Dontsova",
+    "b": "Vadim",
+    "w": 4
+   },
+   {
+    "a": "Lyudmila",
+    "b": "Vadim",
+    "w": 4
+   },
+   {
+    "a": "Afanasyevna",
+    "b": "Vadim",
+    "w": 4
+   },
+   {
+    "a": "Vadim",
+    "b": "Vera",
+    "w": 4
+   },
+   {
+    "a": "Vadim",
+    "b": "Zoya",
+    "w": 4
+   },
+   {
+    "a": "Demka",
+    "b": "Zoya",
+    "w": 3
+   },
+   {
+    "a": "Lyudmila",
+    "b": "Pavel",
+    "w": 3
+   },
+   {
+    "a": "Afanasyevna",
+    "b": "Pavel",
+    "w": 3
+   },
+   {
+    "a": "Lyudmila",
+    "b": "Nikolayevich",
+    "w": 3
+   },
+   {
+    "a": "Afanasyevna",
+    "b": "Nikolayevich",
+    "w": 3
+   },
+   {
+    "a": "Demka",
+    "b": "Lyudmila",
+    "w": 3
+   },
+   {
+    "a": "Afanasyevna",
+    "b": "Demka",
+    "w": 3
+   },
+   {
+    "a": "Lyudmila",
+    "b": "Oleg",
+    "w": 3
+   },
+   {
+    "a": "Afanasyevna",
+    "b": "Oleg",
+    "w": 3
+   },
+   {
+    "a": "Dontsova",
+    "b": "Zoya",
+    "w": 3
+   }
+  ],
+  "slices": 10,
+  "method": "The most-named proper nouns in HathiTrust's per-page word counts (can include places). Two are linked when named on the same page 3+ times. Columns are tenths of the book."
+ }
+}

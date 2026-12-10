@@ -6,6 +6,8 @@
   "title": "Adventures of Huckleberry Finn",
   "url": "https://www.gutenberg.org/ebooks/76"
  },
+ "method": "full-text",
+ "auto": false,
  "role": "anchor",
  "label": "Huckleberry Finn",
  "words": 113358,
@@ -31,7 +33,7 @@
   0.0654
  ],
  "dialogue_share": 0.356,
- "generated": "2026-12-09",
+ "generated": "2026-12-10",
  "vocabulary": {
   "unique_words": 6352,
   "ttr_1000": 0.372,
