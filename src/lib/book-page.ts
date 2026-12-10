@@ -106,7 +106,7 @@ export function bookPageData(b: Book) {
 export async function bookContext(b: Book) {
   const d = bookPageData(b);
   const clubs = await clubRecordsFor(b);
-  const copies = copiesFor(b, d.analysis?.source.url);
+  const copies = copiesFor(b, d.analysis?.source.name === "Project Gutenberg" ? d.analysis.source.url : undefined);
   return { b, ...d, clubs, copies };
 }
 export type BookContext = Awaited<ReturnType<typeof bookContext>>;

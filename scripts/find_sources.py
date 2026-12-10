@@ -92,10 +92,10 @@ def author_matches(ours: str, theirs: str) -> bool:
 
 
 def isbn13(s: str) -> str | None:
-    d = re.sub(r"[^0-9Xx]", "", s or "")
-    if len(d) == 13:
+    d = re.sub(r"[^0-9Xx]", "", s or "").upper()
+    if re.fullmatch(r"97[89]\d{10}", d):
         return d
-    if len(d) == 10:
+    if re.fullmatch(r"\d{9}[\dX]", d):
         core = "978" + d[:9]
         tot = sum(int(c) * (1 if i % 2 == 0 else 3) for i, c in enumerate(core))
         return core + str((10 - tot % 10) % 10)
@@ -162,7 +162,10 @@ def scan_hathifile(want_titles: dict[str, list[dict]], want_isbns: dict[str, lis
                 continue
             title = row[ix["title"]]
             key = norm_title(title)
-            isbns = [isbn13(x) for x in row[ix["isbn"]].split(",") if x.strip()]
+            try:
+                isbns = [isbn13(x) for x in row[ix["isbn"]].split(",") if x.strip()]
+            except Exception:  # noqa: BLE001
+                isbns = []
             hits: list[tuple[dict, str]] = []
             for b in want_titles.get(key, []):
                 hits.append((b, "title"))
@@ -232,6 +235,8 @@ def main() -> None:
         if hit:
             out[s] = hit
     print(f"Gutenberg: {len(out)} books", flush=True)
+    pd_missing = [f"{b['t']} ({b['a']})" for b in books if (b.get("y") or 9999) <= PD_YEAR and b["slug"] not in out]
+    print(f"Public domain, no Gutenberg match ({len(pd_missing)}): " + "; ".join(pd_missing), flush=True)
 
     # 2. HathiTrust for the rest
     want_titles: dict[str, list[dict]] = {}

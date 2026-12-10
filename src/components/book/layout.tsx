@@ -63,7 +63,7 @@ export const SLOTS: Slot[] = [
   { id: "P5", section: "The book in its world", applies: (c) => !!c.enrich?.adaptations?.length, Render: AdaptationsModule },
   { id: "M14", section: "Inside the book", applies: (c) => !!c.analysis?.arc, Render: MoodArcModule },
   { id: "M15", section: "Inside the book", applies: (c) => (c.analysis?.cast?.nodes.length ?? 0) >= 3, Render: CastModule },
-  { id: "M16", section: "Inside the book", applies: (c) => (c.analysis?.cast?.nodes.length ?? 0) >= 3 && !!c.analysis?.chapters, Render: PresenceModule },
+  { id: "M16", section: "Inside the book", applies: (c) => (c.analysis?.cast?.nodes.length ?? 0) >= 3 && (!!c.analysis?.chapters?.length || !!c.analysis?.cast?.slices), Render: PresenceModule },
   { id: "M17", section: "Inside the book", applies: (c) => !!c.analysis, Render: WordsModule },
   { id: "M18", section: "What clubs thought", applies: () => true, Render: ClubsModule },
   { id: "P14", section: "What clubs thought", applies: () => true, Render: ChooseModule },

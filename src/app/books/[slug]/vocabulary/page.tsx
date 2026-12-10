@@ -51,7 +51,7 @@ export default async function VocabularySheet({ params }: PageProps<"/books/[slu
         </tbody>
       </table>
       <p className="mt-6 text-xs text-fg-muted">
-        From Read Upstream&rsquo;s analysis of the public domain text ({an.source.name}). Free to copy and share, CC BY 4.0. readupstream.org{bookHref(b)}
+        From Read Upstream&rsquo;s analysis of {an.method === "word-counts" ? "HathiTrust’s word counts for the book" : `the public domain text (${an.source.name})`}. Free to copy and share, CC BY 4.0. readupstream.org{bookHref(b)}
       </p>
     </div>
   );

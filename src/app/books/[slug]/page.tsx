@@ -36,7 +36,7 @@ export default async function BookPage({ params }: PageProps<"/books/[slug]">) {
   const { featured, more } = planPage(ctx);
   const sections = PAGE_SECTIONS.map((s) => ({
     ...s,
-    intro: s.id === "read" ? consensusIntro(ctx) : s.intro,
+    intro: s.id === "read" ? consensusIntro(ctx) : s.id === "inside" && ctx.analysis?.method === "word-counts" ? "Patterns we measured from HathiTrust’s word counts for a scanned edition (we never see the text). These charts give away the shape of the story." : s.intro,
     featured: featured.filter((m) => m.section === s.title),
     more: more.filter((m) => m.section === s.title),
   }));
