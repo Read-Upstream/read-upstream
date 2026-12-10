@@ -1,13 +1,15 @@
 "use client";
 
-import { useMemo, useState } from "react";
+import { useEffect, useMemo, useState } from "react";
 import { Cover } from "./Cover";
 import { coverFromId, coverFromIsbn } from "@/lib/covers";
 import booksData from "@/data/books.json";
+import { fold, matchScore, sameBookKey, type FoundBook } from "@/lib/book-search";
 
 type B = { t: string; a: string; y?: number; c?: number; isbn?: string; l: string[]; k?: boolean };
 type L = { id: string; audience: string };
-export type PickedBook = { title: string; author: string };
+/** `cover` is only for showing the choice here; the server finds the cover it keeps. */
+export type PickedBook = { title: string; author: string; cover?: string };
 
 const lists = booksData.lists as L[];
 const books = booksData.books as B[];
@@ -15,11 +17,34 @@ const aud = new Map(lists.map((l) => [l.id, l.audience]));
 const kidsCount = (b: B) => b.l.filter((id) => aud.get(id) === "kids").length;
 const adultCount = (b: B) => b.l.filter((id) => aud.get(id) === "adult").length;
 const isKidsBook = (b: B) => b.k === true || (b.k !== false && kidsCount(b) > adultCount(b));
-const norm = (s: string) => s.normalize("NFKD").replace(/[̀-ͯ]/g, "").toLowerCase();
+const catalogKeys = new Set(books.map((b) => sameBookKey(b.t, b.a)));
+const coverOf = (b: B, size: "S" | "M" = "M") => coverFromId(b.c, size) ?? coverFromIsbn(b.isbn, size);
+
+/** Books beyond the catalog for a query, after a pause in typing; [] while waiting or if the search fails. */
+function useBeyondCatalog(q: string) {
+  const [found, setFound] = useState<{ q: string; books: FoundBook[] }>({ q: "", books: [] });
+  useEffect(() => {
+    const query = q.trim();
+    if (fold(query).length < 3) return;
+    const ctl = new AbortController();
+    const t = setTimeout(() => {
+      fetch(`/api/book-search?${new URLSearchParams({ q: query })}`, { signal: ctl.signal })
+        .then((r) => (r.ok ? r.json() : { books: [] }))
+        .then((j: { books?: FoundBook[] }) => setFound({ q: query, books: j.books ?? [] }))
+        .catch(() => {});
+    }, 300);
+    return () => {
+      clearTimeout(t);
+      ctl.abort();
+    };
+  }, [q]);
+  const searching = fold(q.trim()).length >= 3 && found.q !== q.trim();
+  return { books: found.q === q.trim() ? found.books : [], searching };
+}
 
 /**
- * Choose a book: the books most trusted lists agree on (for kids or grown-ups),
- * a search across all of them, or any title typed in.
+ * Choose a book: the books most trusted lists agree on (for kids or grown-ups), a forgiving search across all of
+ * them and, beyond the lists, Open Library and Google Books; or any title typed in.
  */
 export function BookPicker({
   forKids,
@@ -43,23 +68,28 @@ export function BookPicker({
   );
 
   const results = useMemo(() => {
-    const n = norm(q.trim());
-    if (n.length < 2) return [];
+    if (fold(q).length < 2) return [];
     return books
-      .filter((b) => norm(b.t).includes(n) || norm(b.a ?? "").includes(n))
-      .sort((x, y) => {
-        const xs = norm(x.t).startsWith(n) ? 1 : 0;
-        const ys = norm(y.t).startsWith(n) ? 1 : 0;
-        return ys - xs || (isKidsBook(y) === forKids ? 1 : 0) - (isKidsBook(x) === forKids ? 1 : 0) || y.l.length - x.l.length;
-      })
-      .slice(0, 8);
+      .map((b) => ({ b, score: matchScore(q, b.t, b.a) }))
+      .filter((r) => r.score > 0)
+      .sort(
+        (x, y) =>
+          y.score - x.score ||
+          (isKidsBook(y.b) === forKids ? 1 : 0) - (isKidsBook(x.b) === forKids ? 1 : 0) ||
+          y.b.l.length - x.b.l.length,
+      )
+      .slice(0, 8)
+      .map((r) => r.b);
   }, [q, forKids]);
+
+  const beyond = useBeyondCatalog(q);
+  const more = beyond.books.filter((f) => !catalogKeys.has(sameBookKey(f.title, f.author))).slice(0, 6);
 
   if (value) {
     const known = books.find((b) => b.t === value.title);
     return (
       <div className="flex items-center gap-4">
-        <Cover src={known ? coverFromId(known.c) ?? coverFromIsbn(known.isbn) : null} title={value.title} author={value.author} className="w-16 text-[8px]" />
+        <Cover src={known ? coverOf(known) : (value.cover ?? null)} title={value.title} author={value.author} className="w-16 text-[8px]" />
         <div className="min-w-0">
           <p className="serif text-subheading leading-tight">{value.title}</p>
           {value.author && <p className="text-fg-muted">{value.author}</p>}
@@ -71,7 +101,8 @@ export function BookPicker({
     );
   }
 
-  const exact = results.some((b) => norm(b.t) === norm(q.trim()));
+  const typed = fold(q).replace(/^(the|a|an) /, "");
+  const exact = [...results.map((b) => b.t), ...more.map((f) => f.title)].some((t) => fold(t).replace(/^(the|a|an) /, "") === typed);
 
   return (
     <div>
@@ -94,7 +125,7 @@ export function BookPicker({
                 onClick={() => onPick({ title: b.t, author: b.a })}
                 className="flex w-full items-center gap-3 px-3 py-2 text-left hover:bg-page"
               >
-                <Cover src={coverFromId(b.c, "S") ?? coverFromIsbn(b.isbn, "S")} title={b.t} author={b.a} className="w-9 text-[5px]" />
+                <Cover src={coverOf(b, "S")} title={b.t} author={b.a} className="w-9 text-[5px]" />
                 <span className="min-w-0 flex-1">
                   <span className="block font-semibold leading-tight">{b.t}</span>
                   <span className="block text-sm text-fg-muted">
@@ -105,10 +136,29 @@ export function BookPicker({
               </button>
             </li>
           ))}
-          {!exact && (
+          {more.map((f) => (
+            <li key={`${f.source}:${f.title}:${f.author}`}>
+              <button
+                type="button"
+                onClick={() => onPick({ title: f.title, author: f.author, cover: f.cover })}
+                className="flex w-full items-center gap-3 px-3 py-2 text-left hover:bg-page"
+              >
+                <Cover src={f.cover ?? null} title={f.title} author={f.author} className="w-9 text-[5px]" />
+                <span className="min-w-0 flex-1">
+                  <span className="block font-semibold leading-tight">{f.title}</span>
+                  <span className="block text-sm text-fg-muted">
+                    {f.author}
+                    {f.year ? `, ${f.year}` : ""}
+                  </span>
+                </span>
+              </button>
+            </li>
+          ))}
+          {beyond.searching && <li className="px-3 py-2 text-sm text-fg-muted" aria-live="polite">Searching more books…</li>}
+          {!exact && !beyond.searching && (
             <li className="space-y-2 p-3">
               <p className="text-sm">
-                Not on the lists? Use <span className="serif italic">&ldquo;{q.trim()}&rdquo;</span> anyway.
+                Not here? Use <span className="serif italic">&ldquo;{q.trim()}&rdquo;</span> anyway.
               </p>
               <div className="flex flex-wrap gap-2">
                 <input
@@ -132,7 +182,7 @@ export function BookPicker({
             {top.map((b) => (
               <li key={b.t} className="w-24 shrink-0">
                 <button type="button" onClick={() => onPick({ title: b.t, author: b.a })} className="block w-full text-left">
-                  <Cover src={coverFromId(b.c) ?? coverFromIsbn(b.isbn)} title={b.t} author={b.a} className="w-full text-[8px]" />
+                  <Cover src={coverOf(b)} title={b.t} author={b.a} className="w-full text-[8px]" />
                   <span className="mt-1 line-clamp-2 block text-sm leading-tight font-semibold">{b.t}</span>
                   <span className="block text-xs text-fg-muted">On {b.l.length} lists</span>
                 </button>
