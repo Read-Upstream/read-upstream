@@ -3,6 +3,7 @@ import { promises as fs } from "fs";
 import path from "path";
 import { randomBytes, randomUUID } from "crypto";
 import { hashKey, keyMatches, serviceClient } from "./db";
+import { currentPerson } from "./members";
 import { MARATHONS } from "./marathons";
 import type { Answer, EventDetails, EventPrivate, Help, PublicEvent, Response } from "./marathon-event-types";
 
@@ -21,6 +22,8 @@ type EventRow = {
   organizer_key_hash: string;
   creator_ip_hash: string | null;
   created_at: string;
+  /** The signed-in account that organizes it (migration 0028). */
+  organizer_id?: string | null;
 };
 type ResponseRow = {
   id: string;
@@ -62,6 +65,13 @@ function mutateLocal<T>(fn: (l: Local) => T): Promise<T> {
 function must<T>(res: { data: T | null; error: { message: string } | null }): T {
   if (res.error) throw new Error(res.error.message);
   return res.data as T;
+}
+
+/** The private organizer key, or being signed in as the account that organizes it. */
+async function canOrganize(e: EventRow, key: string) {
+  if (keyMatches(e, key)) return true;
+  if (!e.organizer_id) return false;
+  return (await currentPerson())?.id === e.organizer_id;
 }
 
 async function eventBySlug(slug: string): Promise<EventRow | null> {
@@ -119,6 +129,7 @@ export async function createEvent(input: {
     if ((count ?? 0) >= MAX_EVENTS_PER_DAY) return "rate_limited";
   }
   const key = randomBytes(12).toString("base64url");
+  const me = await currentPerson();
   for (let i = 1; i <= 50; i++) {
     const slug = i === 1 ? input.baseSlug : `${input.baseSlug}-${i}`;
     const row = {
@@ -129,6 +140,7 @@ export async function createEvent(input: {
       final_date: null,
       organizer_key_hash: hashKey(key),
       creator_ip_hash: input.ipHash,
+      ...(me ? { organizer_id: me.id } : {}),
     };
     if (db) {
       const { error } = await db.from("marathon_events").insert(row);
@@ -151,7 +163,7 @@ export type OrganizerEvent = PublicEvent & { priv: EventPrivate; responses: Resp
 /** The event with its private parts and replies, if the organizer key is right. */
 export async function organizerEvent(slug: string, key: string): Promise<OrganizerEvent | null> {
   const e = await eventBySlug(slug);
-  if (!e || !keyMatches(e, key)) return null;
+  if (!e || !(await canOrganize(e, key))) return null;
   const db = serviceClient();
   const rows: ResponseRow[] = db
     ? must(await db.from("marathon_responses").select("*").eq("event_id", e.id).order("created_at"))
@@ -165,7 +177,7 @@ export async function updateEvent(
   patch: { details?: EventDetails; priv?: EventPrivate; finalDate?: string | null },
 ): Promise<boolean> {
   const e = await eventBySlug(slug);
-  if (!e || !keyMatches(e, key)) return false;
+  if (!e || !(await canOrganize(e, key))) return false;
   const row: Partial<EventRow> & { updated_at?: string } = {};
   if (patch.details) row.details = patch.details;
   if (patch.priv) row.private = patch.priv;
@@ -219,7 +231,7 @@ export async function addResponse(slug: string, r: NewResponse, ipHash: string):
 
 export async function removeResponse(slug: string, key: string, id: string): Promise<boolean> {
   const e = await eventBySlug(slug);
-  if (!e || !keyMatches(e, key)) return false;
+  if (!e || !(await canOrganize(e, key))) return false;
   const db = serviceClient();
   if (db) must(await db.from("marathon_responses").delete().eq("id", id).eq("event_id", e.id));
   else await mutateLocal((l) => void (l.responses = l.responses.filter((r) => !(r.id === id && r.event_id === e.id))));
@@ -293,4 +305,51 @@ export async function listedMarathonEvents(): Promise<ListedMarathonEvent[]> {
     })
     .filter((e) => addDays(e.startDate, e.days - 1) >= addDays(today, -1))
     .sort((a, b) => a.startDate.localeCompare(b.startDate));
+}
+
+/** Opening a valid organizer link while signed in ties the marathon to that account, if nobody has it yet. */
+export async function claimEvent(slug: string, key: string, personId: string) {
+  const e = await eventBySlug(slug);
+  if (!e || e.organizer_id || !keyMatches(e, key)) return;
+  const db = serviceClient();
+  if (db) {
+    const { error } = await db.from("marathon_events").update({ organizer_id: personId }).eq("id", e.id).is("organizer_id", null);
+    if (error) console.error("claimEvent", error.message); // before migration 0028
+    return;
+  }
+  await mutateLocal((l) => {
+    const x = l.events.find((y) => y.id === e.id);
+    if (x && !x.organizer_id) x.organizer_id = personId;
+  });
+}
+
+export type MyMarathon = { slug: string; marathonId: string; title: string; group: string; town: string; dates: string[]; finalDate: string | null; days: number };
+
+/** Marathons a person organizes, soonest first, for My Events. */
+export async function marathonsOrganizedBy(personId: string): Promise<MyMarathon[]> {
+  let rows: EventRow[] = [];
+  const db = serviceClient();
+  if (db) {
+    const { data, error } = await db.from("marathon_events").select("*").eq("organizer_id", personId);
+    if (error) {
+      console.error("marathonsOrganizedBy", error.message); // before migration 0028
+      return [];
+    }
+    rows = (data ?? []) as EventRow[];
+  } else {
+    rows = (await loadLocal()).events.filter((e) => e.organizer_id === personId);
+  }
+  const titles = new Map(MARATHONS.map((m) => [m.id, m.title]));
+  return rows
+    .map((e) => ({
+      slug: e.slug,
+      marathonId: e.marathon_id,
+      title: titles.get(e.marathon_id) ?? "Read-a-thon",
+      group: e.details.group,
+      town: e.details.town ?? "",
+      dates: e.details.dates ?? [],
+      finalDate: e.final_date,
+      days: Math.max(1, e.details.days?.length ?? 1),
+    }))
+    .sort((a, b) => (a.finalDate ?? [...a.dates].sort()[0] ?? "9999").localeCompare(b.finalDate ?? [...b.dates].sort()[0] ?? "9999"));
 }

@@ -111,7 +111,7 @@ export async function startSession(personId: string) {
     path: "/",
     expires,
   });
-  // A harmless readable flag so static pages can show "My clubs" instead of "Sign in".
+  // A harmless readable flag so static pages can show "My Events" instead of "Sign in".
   (await cookies()).set("ru_in", "1", { sameSite: "lax", path: "/", expires, secure: process.env.NODE_ENV === "production" });
 }
 

@@ -1,18 +1,45 @@
 "use client";
 
 import Link from "next/link";
-import { useSyncExternalStore } from "react";
+import { useRouter } from "next/navigation";
+import { useSyncExternalStore, useTransition } from "react";
+import { signOut } from "@/app/member-actions";
 
-/** "My clubs" when signed in, otherwise "Sign in". Reads a non-secret flag cookie. */
+const subscribe = () => () => {};
+
+/** Signed out: Sign up and Sign in. Signed in: My Events and Sign out. Reads a non-secret flag cookie. */
 export function AccountLink() {
   const signedIn = useSyncExternalStore(
-    () => () => {},
+    subscribe,
     () => document.cookie.split("; ").includes("ru_in=1"),
     () => false,
   );
+  const [pending, start] = useTransition();
+  const router = useRouter();
+  if (!signedIn)
+    return (
+      <>
+        <Link href="/signup" className="hidden text-fg hover:underline sm:inline">Sign up</Link>
+        <Link href="/signin" className="text-fg hover:underline">Sign in</Link>
+      </>
+    );
   return (
-    <Link href={signedIn ? "/me" : "/signin"} className="text-fg hover:underline">
-      {signedIn ? "My clubs" : "Sign in"}
-    </Link>
+    <>
+      <Link href="/me" className="text-fg hover:underline">My Events</Link>
+      <button
+        type="button"
+        disabled={pending}
+        onClick={() =>
+          start(async () => {
+            await signOut();
+            router.push("/");
+            router.refresh();
+          })
+        }
+        className="hidden font-semibold text-fg hover:underline sm:inline"
+      >
+        {pending ? "Signing out…" : "Sign out"}
+      </button>
+    </>
   );
 }
