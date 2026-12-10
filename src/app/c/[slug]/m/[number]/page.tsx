@@ -117,7 +117,7 @@ export default async function MeetingPage({ params }: PageProps<"/c/[slug]/m/[nu
           <p className="mt-4 text-sm text-fg-muted">The video link isn&rsquo;t set yet. Ask the organizer to add it.</p>
         )}
         {!past && !isUndated(m.date) && (
-          <CalendarButtons slug={c.slug} number={m.number} signedIn={Boolean(me)} className="mt-4" />
+          <CalendarButtons slug={c.slug} number={m.number} signedIn={Boolean(me)} dated={m.date_precision === "day"} className="mt-4" />
         )}
         {!past && member?.canRun && !m.imported && (
           <Link href={`/c/${c.slug}/email`} className="btn-secondary ml-2 mt-4">

@@ -158,7 +158,7 @@ export default async function ChapterPage({ params, searchParams }: PageProps<"/
               {member ? "RSVP and questions" : "Meeting details"}
             </Link>
             {!isUndated(next.date) && (
-              <CalendarButtons slug={c.slug} number={next.number} signedIn={Boolean(me)} />
+              <CalendarButtons slug={c.slug} number={next.number} signedIn={Boolean(me)} dated={next.date_precision === "day"} className="order-last mt-2" />
             )}
             <CopyShare
               url={`${SITE.url}/c/${c.slug}`}
