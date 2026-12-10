@@ -9,11 +9,17 @@ import { loadLocal, mutate, serviceClient } from "./db";
  */
 
 export type Answer = "yes" | "maybe" | "no";
-export type MeetingDetails = { place: string | null; start_time: string | null; host_id: string | null };
+export type MeetingDetails = {
+  place: string | null;
+  start_time: string | null;
+  host_id: string | null;
+  /** Online clubs: a different video link for just this meeting. */
+  video_url: string | null;
+};
 export type Rsvp = { person_id: string; name: string; answer: Answer; guests: number };
 export type Question = { id: string; body: string; by: string | null; by_id: string | null; hidden: boolean; created_at: string };
 
-const EMPTY: MeetingDetails = { place: null, start_time: null, host_id: null };
+const EMPTY: MeetingDetails = { place: null, start_time: null, host_id: null, video_url: null };
 
 function must<T>(res: { data: T | null; error: { message: string } | null }): T {
   if (res.error) throw new Error(res.error.message);
@@ -28,12 +34,13 @@ export async function detailsFor(meetingIds: string[]): Promise<Record<string, M
   const out: Record<string, MeetingDetails> = {};
   if (db) {
     const rows = must(
-      await db.from("meetings").select("id, place, start_time, host_id").in("id", meetingIds),
+      await db.from("meetings").select("id, place, start_time, host_id, video_url").in("id", meetingIds),
     ) as (MeetingDetails & { id: string })[];
-    for (const r of rows) out[r.id] = { place: r.place ?? null, start_time: r.start_time ?? null, host_id: r.host_id ?? null };
+    for (const r of rows)
+      out[r.id] = { place: r.place ?? null, start_time: r.start_time ?? null, host_id: r.host_id ?? null, video_url: r.video_url ?? null };
   } else {
     const l = await loadLocal();
-    for (const r of l.meeting_details ?? []) if (meetingIds.includes(r.meeting_id)) out[r.meeting_id] = { place: r.place, start_time: r.start_time, host_id: r.host_id };
+    for (const r of l.meeting_details ?? []) if (meetingIds.includes(r.meeting_id)) out[r.meeting_id] = { place: r.place, start_time: r.start_time, host_id: r.host_id, video_url: r.video_url ?? null };
   }
   for (const id of meetingIds) out[id] ??= { ...EMPTY };
   return out;

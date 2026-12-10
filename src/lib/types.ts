@@ -1,4 +1,4 @@
-export type Audience = "adults" | "dads" | "moms" | "kids" | "family";
+export type Audience = "adults" | "parents" | "dads" | "moms" | "kids" | "family";
 
 export type Chapter = {
   id: string;
@@ -14,6 +14,12 @@ export type Chapter = {
   criteria: string[];
   format: string[];
   founded: string | null; // YYYY-MM-01: the month an existing club started meeting
+  /** Meets online, by video call, instead of in person. The link itself is members-only. */
+  virtual: boolean;
+  /** IANA zone, e.g. "America/Denver". Online clubs: meeting times are in this zone. */
+  time_zone: string | null;
+  /** Anyone can leave their email on the club page to hear when it starts or to join. */
+  open_signup: boolean;
 };
 
 export type Results = {

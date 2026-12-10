@@ -2,12 +2,13 @@ import Link from "next/link";
 import { notFound } from "next/navigation";
 import type { Metadata } from "next";
 import { chapterPrivate, getChapter } from "@/lib/db";
+import { videoLabel } from "@/lib/where";
 import { currentPerson, membersOf, roleIn } from "@/lib/members";
 import { attendanceFor, detailsFor, headCount, mapsUrl, meetingAddress, publicReviewsFor, questionsFor, reviewsFor, rsvpsFor } from "@/lib/meetings";
 import { isKidsClub } from "@/lib/clubs";
 import { isUndated, todayISO } from "@/lib/dates";
 import { MeetingHeader, MeetingRecord } from "@/components/MeetingCard";
-import { PinIcon } from "@/components/ClubIcons";
+import { PinIcon, VideoIcon } from "@/components/ClubIcons";
 import { CalendarButtons } from "@/components/CalendarButtons";
 import { ReviewQuote } from "@/components/ReviewQuote";
 import { RecordOpener } from "../../RecordOpener";
@@ -34,7 +35,7 @@ export default async function MeetingPage({ params }: PageProps<"/c/[slug]/m/[nu
   const isToday = m.date === today;
   const details = (await detailsFor([m.id]))[m.id];
   const role = me ? await roleIn(c.id, me.id) : null;
-  const place = details.place ?? c.place;
+  const place = c.virtual ? null : details.place ?? c.place;
   const time = details.start_time ?? c.meeting_time;
 
   const member =
@@ -60,12 +61,15 @@ export default async function MeetingPage({ params }: PageProps<"/c/[slug]/m/[nu
             clubAddress: priv?.address ?? "",
             ownAddress: own?.address ?? "",
             virtual: Boolean(priv?.virtual),
+            videoUrl: priv?.videoUrl ?? "",
           };
         })()
       : null;
   const publicReviews = member ? [] : (await publicReviewsFor([m.id]))[m.id] ?? [];
   const host = member?.members.find((x) => x.id === details.host_id) ?? null;
-  const address = member ? member.ownAddress || member.clubAddress : "";
+  const address = member && !c.virtual ? member.ownAddress || member.clubAddress : "";
+  // Online clubs: the call link is for members only.
+  const video = c.virtual && member ? details.video_url ?? (member.videoUrl || null) : null;
   const index = c.meetings.findIndex((x) => x.id === m.id);
   const prev = c.meetings[index - 1];
   const next = c.meetings[index + 1];
@@ -78,8 +82,8 @@ export default async function MeetingPage({ params }: PageProps<"/c/[slug]/m/[nu
       <p className="eyebrow mt-4">{past ? "Past meeting" : isToday ? "Today" : "Upcoming meeting"}</p>
 
       <section className="card mt-2 p-5">
-        <MeetingHeader m={m} time={time} big />
-        {(place || host || address) && <ul className="mt-4 space-y-1.5">
+        <MeetingHeader m={m} time={time} tz={c.virtual ? c.time_zone : null} big />
+        {(place || host || address || c.virtual) && <ul className="mt-4 space-y-1.5">
           {place && (
             <li className="flex items-center gap-2">
               <PinIcon size={22} />
@@ -92,8 +96,26 @@ export default async function MeetingPage({ params }: PageProps<"/c/[slug]/m/[nu
               <a href={mapsUrl(address)} target="_blank" rel="noopener" className="link">{address}</a>
             </li>
           )}
+          {c.virtual && (
+            <li className="flex items-center gap-2">
+              <VideoIcon size={22} />
+              <span>
+                Online, by video call
+                {!role && !past && <span className="text-fg-muted"> · Members get the link</span>}
+              </span>
+            </li>
+          )}
           {host && <li className="text-sm text-fg-muted">Hosted by {host.name}</li>}
         </ul>}
+        {video && !past && (
+          <a href={video} target="_blank" rel="noopener noreferrer" className={`${isToday ? "btn-primary" : "btn-secondary"} mt-4 mr-2 gap-2`}>
+            <VideoIcon size={20} />
+            {videoLabel(video)}
+          </a>
+        )}
+        {c.virtual && role && !video && !past && (
+          <p className="mt-4 text-sm text-fg-muted">The video link isn&rsquo;t set yet. Ask the organizer to add it.</p>
+        )}
         {!past && !isUndated(m.date) && (
           <CalendarButtons slug={c.slug} number={m.number} signedIn={Boolean(me)} className="mt-4" />
         )}
@@ -124,8 +146,8 @@ export default async function MeetingPage({ params }: PageProps<"/c/[slug]/m/[nu
           count={headCount(member.rsvps)}
           questions={member.questions}
           members={member.members}
-          details={{ place: details.place ?? "", start_time: details.start_time ?? "", host_id: details.host_id, address: member.ownAddress }}
-          defaults={{ place: c.place ?? "", time: c.meeting_time ?? "", address: member.clubAddress, virtual: member.virtual }}
+          details={{ place: details.place ?? "", start_time: details.start_time ?? "", host_id: details.host_id, address: member.ownAddress, video_url: details.video_url ?? "" }}
+          defaults={{ place: c.place ?? "", time: c.meeting_time ?? "", address: member.clubAddress, virtual: c.virtual, video_url: member.videoUrl }}
         />
       ) : (
         <p className="card mt-6 p-5">

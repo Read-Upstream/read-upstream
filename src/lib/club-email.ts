@@ -1,4 +1,5 @@
 import "server-only";
+import { zoneShort } from "./where";
 import { createHmac, randomUUID, timingSafeEqual } from "crypto";
 import { chapterPrivate, getChapter, getChapters, loadLocal, mutate, rawChapter, serviceClient, updateClub } from "./db";
 import type { ChapterWithMeetings as Chapter } from "./types";
@@ -226,7 +227,18 @@ export async function sendClubEmail(c: Chapter, me: Person, subject: string, bod
 
 // ---------- Templates ----------
 
-function toTemplateMeeting(c: Chapter, m: Chapter["meetings"][number] | undefined, details: Record<string, MeetingDetails>, names: Map<string, string>): TemplateMeeting | null {
+/** Online clubs span time zones: "8 PM" -> "8 PM Mountain time". */
+function withZone(time: string | null, c: Chapter) {
+  return time && c.virtual && c.time_zone ? `${time} ${zoneShort(c.time_zone)} time` : time;
+}
+
+function toTemplateMeeting(
+  c: Chapter,
+  m: Chapter["meetings"][number] | undefined,
+  details: Record<string, MeetingDetails>,
+  names: Map<string, string>,
+  clubVideo: string | null = null,
+): TemplateMeeting | null {
   if (!m) return null;
   const d = details[m.id];
   return {
@@ -235,9 +247,12 @@ function toTemplateMeeting(c: Chapter, m: Chapter["meetings"][number] | undefine
     date: m.date,
     title: m.book_title,
     author: m.book_author,
-    time: d?.start_time ?? c.meeting_time,
-    place: d?.place ?? c.place,
+    time: withZone(d?.start_time ?? c.meeting_time, c),
+    place: c.virtual ? null : d?.place ?? c.place,
     host: d?.host_id ? (names.get(d.host_id) ?? null) : null,
+    online: c.virtual,
+    // Club emails only go to members, so the link can go in them.
+    video: c.virtual ? d?.video_url ?? clubVideo : null,
   };
 }
 
@@ -255,8 +270,8 @@ export async function templateData(c: Chapter, sender: Person, member?: string):
     clubUrl: `${SITE.url}/c/${c.slug}`,
     voting: priv?.bookPicking === "vote",
     sender: sender.name,
-    next: toTemplateMeeting(c, next, details, names),
-    last: toTemplateMeeting(c, last, details, names),
+    next: toTemplateMeeting(c, next, details, names, priv?.videoUrl ?? null),
+    last: toTemplateMeeting(c, last, details, names, priv?.videoUrl ?? null),
     openProposals: proposals.length,
     member,
   };

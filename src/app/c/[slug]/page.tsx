@@ -4,6 +4,7 @@ import { chapterPrivate, getChapter } from "@/lib/db";
 import { currentPerson, membersOf, openProposals, roleIn } from "@/lib/members";
 import { isKidsClub } from "@/lib/clubs";
 import { MemberArea } from "./MemberArea";
+import { ClubSignup } from "./ClubSignup";
 import { isUndated, todayISO } from "@/lib/dates";
 import { MeetingHeader, MeetingRecord } from "@/components/MeetingCard";
 import { RecordOpener } from "./RecordOpener";
@@ -11,7 +12,8 @@ import { CalendarButtons } from "@/components/CalendarButtons";
 import { Cover } from "@/components/Cover";
 import { Stars } from "@/components/Stars";
 import { CopyShare } from "@/components/CopyShare";
-import { AudienceIcon, CalendarIcon, PinIcon, ShelfIcon } from "@/components/ClubIcons";
+import { AudienceIcon, CalendarIcon, PinIcon, ShelfIcon, VideoIcon } from "@/components/ClubIcons";
+import { videoLabel, zoneShort } from "@/lib/where";
 import { AUDIENCE_LABEL, cityOf } from "@/lib/clubs";
 import { SITE } from "@/lib/site";
 import { weeklyPicks } from "@/lib/switchups";
@@ -24,7 +26,9 @@ export const dynamic = "force-dynamic";
 export async function generateMetadata({ params }: PageProps<"/c/[slug]">): Promise<Metadata> {
   const { slug } = await params;
   const c = await getChapter(slug).catch(() => null);
-  return c ? { title: c.name, description: `${c.name}: ${c.schedule ?? ""} at ${c.place ?? ""}.` } : {};
+  return c
+    ? { title: c.name, description: `${c.name}: ${c.schedule ?? ""}${c.virtual ? ", online" : c.place ? ` at ${c.place}` : ""}.` }
+    : {};
 }
 
 export default async function ChapterPage({ params, searchParams }: PageProps<"/c/[slug]">) {
@@ -47,6 +51,7 @@ export default async function ChapterPage({ params, searchParams }: PageProps<"/
             together: priv?.bookPicking === "group",
             picks,
             cap: priv?.proposalCap ?? null,
+            videoUrl: priv?.videoUrl ?? null,
             address: priv?.address ?? null,
           };
         })()
@@ -63,13 +68,17 @@ export default async function ChapterPage({ params, searchParams }: PageProps<"/
   const recordable = tonight ?? (past[0] && !past[0].imported ? past[0] : null);
   const nextDetails = next ? (await detailsFor([next.id]))[next.id] : null;
   // Members only: where exactly the next meeting is.
-  const nextAddress = next && member ? (await meetingAddress(next.id))?.address ?? member.address : null;
+  const nextAddress = next && member && !c.virtual ? (await meetingAddress(next.id))?.address ?? member.address : null;
   const nextRsvp =
     next && me && member
       ? await Promise.all([myRsvps(me.id, [next.id]), rsvpsFor(next.id)]).then(([mine, all]) => ({ mine: mine[next.id] ?? null, count: headCount(all) }))
       : null;
   const city = c.town ? cityOf(c.town) : null;
-  const where = [c.place, city && c.place?.includes(city) ? null : c.town].filter(Boolean).join(", ");
+  const where = c.virtual
+    ? `Meets online${c.town ? `, from ${c.town}` : ""}`
+    : [c.place, city && c.place?.includes(city) ? null : c.town].filter(Boolean).join(", ");
+  // Online clubs: this meeting's link, or the club's usual one. Members only.
+  const nextVideo = c.virtual && member ? nextDetails?.video_url ?? member.videoUrl : null;
 
   return (
     <div className="mx-auto max-w-3xl px-4 py-10">
@@ -85,14 +94,17 @@ export default async function ChapterPage({ params, searchParams }: PageProps<"/
       <ul className="mt-4 space-y-1.5">
         {where && (
           <li className="flex items-center gap-2 text-lg">
-            <PinIcon size={22} />
+            {c.virtual ? <VideoIcon size={22} /> : <PinIcon size={22} />}
             <span>{where}</span>
           </li>
         )}
         {c.schedule && (
           <li className="flex items-center gap-2">
             <CalendarIcon size={22} />
-            <span>{c.schedule}</span>
+            <span>
+              {c.schedule}
+              {c.virtual && c.time_zone && c.meeting_time ? `, ${zoneShort(c.time_zone)} time` : ""}
+            </span>
           </li>
         )}
         {c.founded && (
@@ -103,13 +115,21 @@ export default async function ChapterPage({ params, searchParams }: PageProps<"/
         )}
       </ul>
 
+      {c.open_signup && !member && (
+        <ClubSignup
+          slug={c.slug}
+          clubName={c.name}
+          starts={c.meetings.some((m) => m.date < today) || !next || isUndated(next.date) ? null : meetingDateLabel(next, { weekday: false })}
+        />
+      )}
+
       {next && (
         <section className="card mt-8 p-5" aria-labelledby="next">
           <h2 id="next" className="mb-4 text-sm font-semibold">
             {tonight ? "Today" : "Next meeting"}
           </h2>
-          <MeetingHeader m={next} time={nextDetails?.start_time ?? c.meeting_time} big />
-          {nextDetails?.place && nextDetails.place !== c.place && (
+          <MeetingHeader m={next} time={nextDetails?.start_time ?? c.meeting_time} tz={c.virtual ? c.time_zone : null} big />
+          {!c.virtual && nextDetails?.place && nextDetails.place !== c.place && (
             <p className="mt-3 flex items-center gap-2">
               <PinIcon size={20} />
               <span>{nextDetails.place}</span>
@@ -128,7 +148,13 @@ export default async function ChapterPage({ params, searchParams }: PageProps<"/
             </p>
           )}
           <div className="mt-4 flex flex-wrap gap-2">
-            <Link href={`/c/${c.slug}/m/${next.number}`} className={member ? "btn-primary" : "btn-secondary"}>
+            {nextVideo && (
+              <a href={nextVideo} target="_blank" rel="noopener noreferrer" className={`${tonight ? "btn-primary" : "btn-secondary"} gap-2`}>
+                <VideoIcon size={20} />
+                {videoLabel(nextVideo)}
+              </a>
+            )}
+            <Link href={`/c/${c.slug}/m/${next.number}`} className={member && !(tonight && nextVideo) ? "btn-primary" : "btn-secondary"}>
               {member ? "RSVP and questions" : "Meeting details"}
             </Link>
             {!isUndated(next.date) && (

@@ -69,6 +69,13 @@ export function AudienceIcon({ audience, size = 44 }: { audience: Audience; size
           <Grown x={33} hair="long" />
         </>
       )}
+      {audience === "parents" && (
+        <>
+          <Grown x={12} hair="short" />
+          <Grown x={27} hair="long" />
+          <Kid x={39} />
+        </>
+      )}
       {audience === "dads" && (
         <>
           <Grown x={18} hair="short" />
@@ -147,6 +154,17 @@ export function PinIcon({ size = 24 }: { size?: number }) {
     <Svg size={size}>
       <path d="M24 43 C24 43 11 29 11 19 A13 13 0 0 1 37 19 C37 29 24 43 24 43 Z" />
       <circle cx={24} cy={19} r={4.5} fill={SALMON} stroke={SALMON} />
+    </Svg>
+  );
+}
+
+/** Online clubs: a video camera. */
+export function VideoIcon({ size = 24 }: { size?: number }) {
+  return (
+    <Svg size={size}>
+      <rect x={6} y={14} width={26} height={20} rx={4} />
+      <path d="M32 21 L42 15 V33 L32 27 Z" />
+      <circle cx={13} cy={21} r={2.5} fill={SALMON} stroke={SALMON} />
     </Svg>
   );
 }

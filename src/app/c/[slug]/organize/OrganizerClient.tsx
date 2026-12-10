@@ -39,9 +39,10 @@ import { BookPicker, type PickedBook } from "@/components/BookPicker";
 import { AddressInput, type AddressValue } from "@/components/AddressInput";
 import { Cover } from "@/components/Cover";
 import { CopyShare } from "@/components/CopyShare";
-import { AudienceIcon, CalendarIcon, KeyIcon, RecordIcon, ShareIcon, ShelfIcon } from "@/components/ClubIcons";
+import { AudienceIcon, CalendarIcon, KeyIcon, ListIcon, RecordIcon, ShareIcon, ShelfIcon } from "@/components/ClubIcons";
 import { QR_COLORS } from "@/design/brand";
 import { GENRES, defaultMix, type GenreCode } from "@/lib/genres";
+import { TIME_ZONES, isTimeZone } from "@/lib/where";
 
 type Props = { slug: string; orgKey: string; initial: OrganizerView; startInSetup: boolean };
 type Auth = { slug: string; key: string };
@@ -119,6 +120,73 @@ export function OrganizerClient({ slug, orgKey, initial, startInSetup }: Props) 
 // Setup: the follow-up step right after someone starts a club.
 // ---------------------------------------------------------------------------
 
+/** The visitor's own time zone, as a starting point for an online club. */
+function browserZone() {
+  const tz = Intl.DateTimeFormat().resolvedOptions().timeZone;
+  return isTimeZone(tz) ? tz : "America/New_York";
+}
+
+type Meets = { virtual: boolean; video: string; tz: string };
+
+/** In person or online. Online clubs need a video call link (members only) and a time zone. */
+function HowYouMeet({ value, onChange }: { value: Meets; onChange: (v: Meets) => void }) {
+  const zones = TIME_ZONES.some((z) => z.id === value.tz) || !value.tz ? TIME_ZONES : [{ id: value.tz, label: value.tz, short: value.tz }, ...TIME_ZONES];
+  return (
+    <div className="space-y-4">
+      <fieldset>
+        <legend className="label">How you meet</legend>
+        <div className="flex flex-wrap gap-2" role="group">
+          {([
+            [false, "In person"],
+            [true, "Online, by video call"],
+          ] as const).map(([v, label]) => (
+            <button
+              key={label}
+              type="button"
+              aria-pressed={value.virtual === v}
+              onClick={() => onChange({ ...value, virtual: v, tz: v && !value.tz ? browserZone() : value.tz })}
+              className="chip"
+            >
+              {label}
+            </button>
+          ))}
+        </div>
+      </fieldset>
+      {value.virtual && (
+        <div className="grid gap-5 sm:grid-cols-[1fr_16rem]">
+          <div>
+            <label htmlFor="video" className="label">Video call link</label>
+            <input
+              id="video"
+              type="url"
+              inputMode="url"
+              required
+              value={value.video}
+              onChange={(e) => onChange({ ...value, video: e.target.value })}
+              placeholder="https://zoom.us/j/123456789"
+              maxLength={500}
+              className="field"
+            />
+            <p className="mt-1 text-sm text-fg-muted">
+              Zoom, Google Meet, Teams or any link. Only members see it, on meeting pages, calendar invites and reminders. Use a
+              recurring link so it works every time; you can change it for one meeting.
+            </p>
+          </div>
+          <div>
+            <label htmlFor="tz" className="label">Time zone</label>
+            <select id="tz" value={value.tz} onChange={(e) => onChange({ ...value, tz: e.target.value })} className="field">
+              {zones.map((z) => <option key={z.id} value={z.id}>{z.label}</option>)}
+            </select>
+            <p className="mt-1 text-sm text-fg-muted">Your meeting time is in this zone. Members elsewhere also see it in their own time.</p>
+          </div>
+        </div>
+      )}
+    </div>
+  );
+}
+
+const meetsInput = (m: Meets) => (m.virtual ? { virtual: true, video_url: m.video, time_zone: m.tz || browserZone() } : { virtual: false });
+
 const NEW_STEPS = ["Name and place", "When you meet", "How you choose books", "First book", "Share"];
 const EXISTING_STEPS = ["Your club", "When you meet", "What you’ve read", "Next meeting", "Bring your members"];
 
@@ -149,6 +217,7 @@ function Setup({
   // Step 1
   const [name, setName] = useState(c.name);
   const [place, setPlace] = useState(c.place ?? "");
+  const [meets, setMeets] = useState<Meets>({ virtual: c.virtual, video: view.videoUrl ?? "", tz: c.time_zone ?? "" });
   const [address, setAddress] = useState<AddressValue>({ address: view.address ?? "", lat: view.lat, lng: view.lng });
   const [about, setAbout] = useState(c.about ?? "");
   const [ages, setAges] = useState(c.ages ?? "");
@@ -174,7 +243,7 @@ function Setup({
 
   function save() {
     if (existing) {
-      if (step === 0) act.run(() => saveDetails(auth, { name, place, about, ages, founded, ...(view.virtual ? {} : { address }) }), next);
+      if (step === 0) act.run(() => saveDetails(auth, { name, place, about, ages, founded, ...meetsInput(meets), ...(meets.virtual ? {} : { address }) }), next);
       if (step === 1) act.run(() => saveDetails(auth, noTime ? { freq, noTime } : { weekday, time, freq }), next);
       if (step === 2) {
         if (!history.text.trim()) return next();
@@ -191,7 +260,7 @@ function Setup({
         }, next);
       return;
     }
-    if (step === 0) act.run(() => saveDetails(auth, { name, place, about, ages, ...(view.virtual ? {} : { address }) }), next);
+    if (step === 0) act.run(() => saveDetails(auth, { name, place, about, ages, ...meetsInput(meets), ...(meets.virtual ? {} : { address }) }), next);
     if (step === 1)
       act.run(async () => {
         const r = await saveDetails(auth, { weekday, time, freq });
@@ -253,17 +322,20 @@ function Setup({
                 <p className="mt-1 text-sm text-fg-muted">Shows on your page as &ldquo;Meeting since&rdquo; the month you started.</p>
               </div>
             )}
+            <HowYouMeet value={meets} onChange={setMeets} />
+            {!meets.virtual && (
+            <>
             <div>
               <label htmlFor="place" className="label">Name of location <span className="font-normal text-fg-muted">(optional)</span></label>
               <input id="place" value={place} onChange={(e) => setPlace(e.target.value)} placeholder={placeHint} maxLength={120} className="field" />
               <p className="mt-1 text-sm text-fg-muted">This shows on your public page.</p>
             </div>
-            {!view.virtual && (
               <div>
                 <label htmlFor="address" className="label">Address</label>
                 <AddressInput id="address" value={address} onChange={setAddress} auth={auth} />
                 <p className="mt-1 text-sm text-fg-muted">Only members see the address. Pick it from the list so it lands right on the map.</p>
               </div>
+            </>
             )}
             {kids && (
               <div>
@@ -315,7 +387,9 @@ function Setup({
             </fieldset>}
             <div className="grid gap-5 sm:grid-cols-2">
               {!(existing && noTime) && <div>
-                <label htmlFor="time" className="label">Time</label>
+                <label htmlFor="time" className="label">
+                  Time{meets.virtual && meets.tz ? <span className="font-normal text-fg-muted"> ({TIME_ZONES.find((z) => z.id === meets.tz)?.short ?? meets.tz} time)</span> : null}
+                </label>
                 <input id="time" type="time" value={time} onChange={(e) => setTime(e.target.value)} step={900} className="field" />
               </div>}
               <div>
@@ -591,6 +665,7 @@ function Dashboard({ auth, view, setView }: { auth: Auth; view: OrganizerView; s
       </p>
       <MixSection auth={auth} view={view} setView={setView} />
       <Members auth={auth} view={view} setView={setView} />
+      {(view.chapter.open_signup || view.signups.length > 0) && <Signups view={view} />}
       <Details auth={auth} view={view} setView={setView} />
 
       <div className="mt-10 space-y-4">
@@ -815,6 +890,8 @@ function Details({ auth, view, setView }: { auth: Auth; view: OrganizerView; set
   const [address, setAddress] = useState<AddressValue>({ address: view.address ?? "", lat: view.lat, lng: view.lng });
   const [noTime, setNoTime] = useState(Boolean(c.schedule) && !c.meeting_time);
   const [listed, setListed] = useState(view.listed);
+  const [meets, setMeets] = useState<Meets>({ virtual: c.virtual, video: view.videoUrl ?? "", tz: c.time_zone ?? "" });
+  const [openSignup, setOpenSignup] = useState(c.open_signup);
   const set = (k: keyof typeof f) => (e: React.ChangeEvent<HTMLInputElement | HTMLTextAreaElement | HTMLSelectElement>) =>
     setF((x) => ({ ...x, [k]: k === "weekday" ? Number(e.target.value) : e.target.value }));
   const act = useAction(auth, setView);
@@ -834,7 +911,10 @@ function Details({ auth, view, setView }: { auth: Auth; view: OrganizerView; set
             criteria: f.criteria.split("\n"),
             format: f.format.split("\n"),
             listed,
-            ...(view.virtual ? {} : { address }),
+            open_signup: openSignup,
+            ...meetsInput(meets),
+            ...(meets.virtual ? { place: undefined } : {}),
+            ...(meets.virtual ? {} : { address }),
             ...(noTime ? { noTime: true, weekday: undefined, time: undefined } : {}),
           };
           act.run(() => saveDetails(auth, input));
@@ -844,17 +924,20 @@ function Details({ auth, view, setView }: { auth: Auth; view: OrganizerView; set
           <label htmlFor="n" className="label">Club name</label>
           <input id="n" value={f.name} onChange={set("name")} maxLength={80} className="field" />
         </div>
+        <HowYouMeet value={meets} onChange={setMeets} />
         <div className="grid gap-5 sm:grid-cols-2">
+          {!meets.virtual && (
           <div>
             <label htmlFor="p" className="label">Name of location <span className="font-normal text-fg-muted">(optional)</span></label>
             <input id="p" value={f.place} onChange={set("place")} maxLength={120} className="field" />
           </div>
+          )}
           <div>
-            <label htmlFor="t" className="label">Town</label>
+            <label htmlFor="t" className="label">Town{meets.virtual && <span className="font-normal text-fg-muted"> (optional)</span>}</label>
             <input id="t" value={f.town} onChange={set("town")} maxLength={80} className="field" />
           </div>
         </div>
-        {!view.virtual && (
+        {!meets.virtual && (
           <div>
             <label htmlFor="addr" className="label">Address</label>
             <AddressInput id="addr" value={address} onChange={setAddress} auth={auth} />
@@ -916,12 +999,63 @@ function Details({ auth, view, setView }: { auth: Auth; view: OrganizerView; set
             </span>
           </span>
         </label>
+        <label className="flex cursor-pointer items-start gap-3">
+          <input type="checkbox" checked={openSignup} onChange={(e) => setOpenSignup(e.target.checked)} className="check mt-1" />
+          <span>
+            <span className="font-semibold">Let anyone sign up with their email on our page</span>
+            <span className="block text-sm text-fg-muted">
+              For a club that&rsquo;s open to new people. You see the emails under Sign-ups and send each person an invite.
+            </span>
+          </span>
+        </label>
         {act.error && <p role="alert" className="font-semibold">{act.error}</p>}
         <div className="flex items-center gap-3">
           <button disabled={act.pending} className="btn-primary">{act.pending ? "Saving…" : "Save changes"}</button>
           {act.saved && !act.pending && <p role="status" className="text-fg-muted">Saved.</p>}
         </div>
       </form>
+    </section>
+  );
+}
+
+/** Emails people left on the club page. */
+function Signups({ view }: { view: OrganizerView }) {
+  const [copied, setCopied] = useState(false);
+  const list = view.signups;
+  return (
+    <section className="mt-10" aria-labelledby="signups">
+      <div className="flex items-center gap-2">
+        <ListIcon size={28} />
+        <h2 id="signups" className="text-heading">Sign-ups</h2>
+        <span className="text-fg-muted">· {list.length}</span>
+      </div>
+      <div className="card mt-4 p-5">
+        {list.length === 0 ? (
+          <p className="text-fg-muted">No one yet. People who sign up on your club page show up here.</p>
+        ) : (
+          <>
+            <ul className="divide-y divide-line">
+              {list.map((s) => (
+                <li key={s.email} className="flex flex-wrap justify-between gap-x-4 py-2">
+                  <span>
+                    {s.name ? <span className="font-semibold">{s.name} </span> : null}
+                    <a href={`mailto:${s.email}`} className="link">{s.email}</a>
+                  </span>
+                  <span className="text-sm text-fg-muted">{formatDate(s.created_at.slice(0, 10), { year: false })}</span>
+                </li>
+              ))}
+            </ul>
+            <button
+              type="button"
+              className="btn-secondary mt-4"
+              onClick={() => navigator.clipboard?.writeText(list.map((s) => s.email).join(", ")).then(() => setCopied(true))}
+            >
+              {copied ? "Copied" : "Copy all emails"}
+            </button>
+            <p className="mt-2 text-sm text-fg-muted">Paste them into an email with your invite link from Members above.</p>
+          </>
+        )}
+      </div>
     </section>
   );
 }

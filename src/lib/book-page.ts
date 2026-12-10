@@ -41,7 +41,7 @@ export async function clubRecordsFor(b: Book): Promise<ClubRecord[]> {
       if (!m.book_title || titleKey(m.book_title) !== key) continue;
       out.push({
         club: c.name,
-        place: c.town ?? c.place ?? undefined,
+        place: c.virtual ? "Online" : c.town ?? c.place ?? undefined,
         href: `/c/${c.slug}/m/${m.number}`,
         year: Number(m.date.slice(0, 4)),
         rating: m.results.avg_stars,

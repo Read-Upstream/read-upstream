@@ -23,8 +23,11 @@ export async function GET(req: Request, ctx: RouteContext<"/c/[slug]/m/[number]/
 
   const [d, role] = await Promise.all([detailsFor([m.id]).then((x) => x[m.id]), roleIn(c.id, me.id)]);
   // Only members get the street address in their calendar.
-  const address = role ? (await meetingAddress(m.id))?.address ?? (await chapterPrivate(slug))?.address ?? null : null;
-  const e = eventFor(c, m, { ...d, address });
+  const priv = role ? await chapterPrivate(slug) : null;
+  const address = role && !c.virtual ? (await meetingAddress(m.id))?.address ?? priv?.address ?? null : null;
+  // Online clubs: only members get the video call link.
+  const video_url = role && c.virtual ? d.video_url ?? priv?.videoUrl ?? null : null;
+  const e = eventFor(c, m, { ...d, address, video_url });
   if (!e) return new Response("Not found", { status: 404 });
 
   if (u.searchParams.get("as") === "ics") {

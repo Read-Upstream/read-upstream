@@ -3,6 +3,8 @@ import { Stars } from "./Stars";
 import { meetingDateLabel } from "@/lib/history";
 import type { Meeting } from "@/lib/types";
 import { isUndated } from "@/lib/dates";
+import { zoneShort } from "@/lib/where";
+import { YourTime } from "./YourTime";
 
 export function ResultsLine({ m }: { m: Meeting }) {
   const r = m.results;
@@ -61,7 +63,9 @@ export function MeetingRecord({ m }: { m: Meeting }) {
   );
 }
 
-export function MeetingHeader({ m, time, big = false }: { m: Meeting; time?: string | null; big?: boolean }) {
+/** `tz`: online clubs only. The time is in the club's zone, and readers elsewhere also see their own time. */
+export function MeetingHeader({ m, time, tz, big = false }: { m: Meeting; time?: string | null; tz?: string | null; big?: boolean }) {
+  const timed = Boolean(time && m.date_precision === "day" && !isUndated(m.date));
   return (
     <div className="flex gap-4">
       <Cover
@@ -74,7 +78,8 @@ export function MeetingHeader({ m, time, big = false }: { m: Meeting; time?: str
         <p className="eyebrow">
           No. {m.number}
           {meetingDateLabel(m) ? ` · ${meetingDateLabel(m)}` : ""}
-          {time && m.date_precision === "day" && !isUndated(m.date) ? `, ${time}` : ""}
+          {timed ? `, ${time}${tz ? ` ${zoneShort(tz)}` : ""}` : ""}
+          {timed && tz ? <YourTime date={m.date} time={time ?? null} tz={tz} className="normal-case" /> : null}
         </p>
         <h3 className={`${big ? "text-heading" : "text-subheading"} mt-1 leading-snug`}>
           {m.book_title ? <em className="not-italic">{m.book_title}</em> : "Book to be chosen"}

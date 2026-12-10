@@ -23,6 +23,8 @@ import {
   suggestName,
 } from "@/lib/clubs";
 import { lookupBook } from "@/lib/covers";
+import { cleanVideoUrl, isTimeZone } from "@/lib/where";
+import { addSignup } from "@/lib/signups";
 import { UNDATED, addDays, isUndated, isValidISODate, todayISO } from "@/lib/dates";
 import booksData from "@/data/books.json";
 
@@ -64,10 +66,13 @@ export async function startClub(_prev: StartState, form: FormData): Promise<Star
   const existing = form.get("kind") === "existing";
   const name = clean(form.get("name"), 80);
   const founded = monthToDate(clean(form.get("founded"), 7));
+  const virtual = form.get("meets") === "online";
+  const tz = clean(form.get("tz"), 64);
 
   if (!isAudience(audience)) return { status: "error", field: "audience", message: "Choose who the club is for." };
   if (existing && name.length < 3) return { status: "error", field: "name", message: "Add your club's name, as you call it." };
-  if (town.length < 2) return { status: "error", field: "town", message: "Add your town, like “Provo, Utah”." };
+  // Online clubs can be from anywhere; the town is optional.
+  if (!virtual && town.length < 2) return { status: "error", field: "town", message: "Add your town, like “Provo, Utah”." };
   if (zip && !/^\d{5}$/.test(zip)) return { status: "error", field: "zip", message: "Zip code should be 5 digits." };
   if (email && !/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(email))
     return { status: "error", field: "email", message: "Please check your email address." };
@@ -80,16 +85,18 @@ export async function startClub(_prev: StartState, form: FormData): Promise<Star
 
   try {
     const r = await createClub({
-      name: existing ? name : suggestName(audience, town),
+      name: existing ? name : suggestName(audience, town, virtual),
       audience,
-      town,
+      town: town || null,
+      virtual,
+      time_zone: virtual && isTimeZone(tz) ? tz : null,
       ages: isKidsClub(audience) ? ages || null : null,
       // A club that already meets has its own ways; it can add them later instead of inheriting ours.
       criteria: existing ? [] : CRITERIA_SUGGESTIONS[audience].slice(0, 3),
       format: existing ? [] : FORMAT_DEFAULTS[audience],
       founded: existing ? founded : null,
       existing,
-      baseSlug: baseSlug(audience, town),
+      baseSlug: baseSlug(audience, town, virtual),
       zip: zip || null,
       email: email || null,
       ip_hash: await ipHash(),
@@ -103,6 +110,28 @@ export async function startClub(_prev: StartState, form: FormData): Promise<Star
   } catch (e) {
     console.error("startClub", e);
     return { status: "error", message: "We couldn't create your club just now. Please try again." };
+  }
+}
+
+// ---------- Open sign-up ----------
+
+export type SignupState = { status: "idle" | "ok" | "error"; message: string };
+
+/** Someone leaves their email on a club page that takes sign-ups. */
+export async function signUpForClub(slug: string, _prev: SignupState, form: FormData): Promise<SignupState> {
+  if (clean(form.get("website"), 100)) return { status: "error", message: "Something went wrong. Please try again." };
+  const email = clean(form.get("email"), 254).toLowerCase();
+  const name = clean(form.get("name"), 80) || null;
+  if (!/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(email)) return { status: "error", message: "Please check your email address." };
+  const c = await rawChapter(slug);
+  if (!c || !c.open_signup) return { status: "error", message: "This club isn't taking sign-ups right now." };
+  try {
+    const r = await addSignup(c.id, { email, name, ip_hash: await ipHash() });
+    if (r === "rate_limited") return { status: "error", message: "That's a lot of sign-ups from here. Please try again later." };
+    return { status: "ok", message: r === "duplicate" ? "You're already on the list." : "You're on the list." };
+  } catch (e) {
+    console.error("signUpForClub", e);
+    return { status: "error", message: "We couldn't save that just now. Please try again." };
   }
 }
 
@@ -140,6 +169,13 @@ export type DetailsInput = {
   listed?: boolean;
   /** No set day or time: the schedule is just how often ("About once a month"). */
   noTime?: boolean;
+  /** Meets online instead of in person. */
+  virtual?: boolean;
+  /** Online clubs: the video call link (required) and time zone. */
+  video_url?: string;
+  time_zone?: string;
+  /** Anyone can leave their email on the club page. */
+  open_signup?: boolean;
   /** Street address, members only. Required for in-person clubs. */
   address?: { address: string; lat: number | null; lng: number | null; town?: string | null };
 };
@@ -154,6 +190,24 @@ export async function saveDetails(a: Auth, input: DetailsInput): Promise<Result>
     patch.name = name;
   }
   if (input.place !== undefined) patch.place = clean(input.place, 120) || null;
+  const virtual = input.virtual ?? v.chapter.virtual;
+  if (input.virtual !== undefined) patch.virtual = Boolean(input.virtual);
+  if (virtual) {
+    // An online club always has a link members can click.
+    if (input.video_url !== undefined || input.virtual) {
+      const url = cleanVideoUrl(input.video_url ?? v.videoUrl);
+      if (!url) return { ok: false, error: "Add your video call link, like https://zoom.us/j/123456789 or https://meet.google.com/abc-defg-hij." };
+      patch.video_url = url;
+    }
+    if (input.time_zone !== undefined) {
+      if (!isTimeZone(input.time_zone)) return { ok: false, error: "Choose your club's time zone." };
+      patch.time_zone = input.time_zone;
+    }
+    // A club is in person or online, never both: no place for an online club.
+    if (input.virtual) Object.assign(patch, { place: null, address: null, lat: null, lng: null });
+  } else if (input.virtual === false) {
+    patch.video_url = null;
+  }
   if (input.about !== undefined) patch.about = clean(input.about, 280) || null;
   if (input.town !== undefined) patch.town = clean(input.town, 80) || null;
   if (input.ages !== undefined) patch.ages = isKidsClub(v.chapter.audience) ? clean(input.ages, 40) || null : null;
@@ -173,11 +227,12 @@ export async function saveDetails(a: Auth, input: DetailsInput): Promise<Result>
   if (input.criteria !== undefined) patch.criteria = cleanLines(input.criteria, 10, 200);
   if (input.format !== undefined) patch.format = cleanLines(input.format, 8, 240);
   if (input.listed !== undefined) patch.listed = Boolean(input.listed);
+  if (input.open_signup !== undefined) patch.open_signup = Boolean(input.open_signup);
   if (input.founded !== undefined) patch.founded = monthToDate(clean(input.founded, 7));
   if (input.setup_done !== undefined) patch.setup_done = Boolean(input.setup_done);
-  if (input.address !== undefined) {
+  if (input.address !== undefined && !virtual) {
     const address = clean(input.address.address ?? "", 300);
-    if (!address && !v.virtual) return { ok: false, error: "Add the address where you meet. Only members see it." };
+    if (!address && !virtual) return { ok: false, error: "Add the address where you meet. Only members see it." };
     const num = (n: unknown) => (typeof n === "number" && Number.isFinite(n) ? n : null);
     patch.address = address || null;
     // Coordinates come with an address picked from the list. A typed-in address keeps the old pin.
@@ -237,7 +292,9 @@ export async function saveMeetingAction(a: Auth, input: MeetingInput): Promise<R
     existing && title && existing.book_title === title
       ? { book_title: existing.book_title, book_author: author ?? existing.book_author, book_cover_url: existing.book_cover_url }
       : await resolveBook(title, author);
-  await saveMeeting(v.chapter.id, { number, date: input.date, ...book });
+  // A real date replaces a placeholder like "February 2027".
+  const precision = existing?.date_precision === "month" && input.date !== existing.date ? { date_precision: "day" as const } : {};
+  await saveMeeting(v.chapter.id, { number, date: input.date, ...book, ...precision });
   if (book.book_title && book.book_title !== existing?.book_title) after(() => autoAnnounce(v.chapter.slug).catch((e) => console.error("autoAnnounce", e)));
   return refreshed(a);
 }

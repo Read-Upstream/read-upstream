@@ -3,6 +3,7 @@ import type { Audience } from "./types";
 /** Who a club is for. The order is the order shown on /start. */
 export const AUDIENCES: { id: Audience; label: string; blurb: string; kids: boolean }[] = [
   { id: "adults", label: "Adults", blurb: "Grown-ups reading for themselves", kids: false },
+  { id: "parents", label: "Parents", blurb: "Moms and dads reading together", kids: false },
   { id: "dads", label: "Dads", blurb: "Fathers reading together", kids: false },
   { id: "moms", label: "Moms", blurb: "Mothers reading together", kids: false },
   { id: "kids", label: "Kids", blurb: "Kids read, a parent runs it", kids: true },
@@ -26,9 +27,16 @@ export function cityOf(town: string) {
   return town.split(",")[0].trim();
 }
 
-export function suggestName(audience: Audience, town: string) {
+/** Online clubs with no town are named for being online: "Online Dad Book Club". */
+export function suggestName(audience: Audience, town: string, virtual = false) {
+  if (virtual && !town.trim()) {
+    const kind = { adults: "", parents: "Parents ", dads: "Dad ", moms: "Mom ", kids: "Kids ", family: "Family " }[audience];
+    return `Online ${kind}Book Club`;
+  }
   const city = cityOf(town);
   switch (audience) {
+    case "parents":
+      return `Parents Book Club, ${city}`;
     case "dads":
       return `Dad Book Club, ${city}`;
     case "moms":
@@ -44,6 +52,7 @@ export function suggestName(audience: Audience, town: string) {
 
 const SLUG_WORD: Record<Audience, string> = {
   adults: "readers",
+  parents: "parents",
   dads: "dads",
   moms: "moms",
   kids: "kids",
@@ -61,8 +70,9 @@ export function slugify(s: string) {
     .replace(/-+$/g, "");
 }
 
-export function baseSlug(audience: Audience, town: string) {
-  return `${slugify(cityOf(town)) || "club"}-${SLUG_WORD[audience]}`;
+export function baseSlug(audience: Audience, town: string, virtual = false) {
+  const where = slugify(cityOf(town)) || (virtual ? "online" : "club");
+  return `${virtual && town.trim() ? "online-" : ""}${where}-${SLUG_WORD[audience]}`;
 }
 
 /** Starting points for a club's book criteria. Organizers tick, edit or add their own. */
@@ -72,6 +82,14 @@ export const CRITERIA_SUGGESTIONS: Record<Audience, string[]> = {
     "Fiction and nonfiction both welcome",
     "Under 400 pages, or about 12 hours on audio",
     "Outside the feed: nothing we'd see trending this week",
+    "No how-to or productivity self-help",
+    "Classics welcome",
+  ],
+  parents: [
+    "Ties back to parenting, family or the life of the mind",
+    "Readable in a busy month",
+    "Fiction and nonfiction both welcome",
+    "Outside the feed",
     "No how-to or productivity self-help",
     "Classics welcome",
   ],
@@ -113,6 +131,12 @@ export const FORMAT_DEFAULTS: Record<Audience, string[]> = {
     "Go round until everyone is done",
     "Together, pick the next book and date. No vote needed",
     "Fill in the record on our phones before we leave",
+  ],
+  parents: [
+    "Each of us in turn rates the book, 1 to 5 whole stars, and makes our points while the others chime in",
+    "Go round until everyone is done",
+    "Together we pick the next book and date, no vote",
+    "Fill in the record before we sign off",
   ],
   dads: [
     "Each of us in turn rates the book, 1 to 5 whole stars, and makes his own points while the others chime in",

@@ -1,3 +1,5 @@
+import { zoneShort } from "@/lib/where";
+import { YourTime } from "@/components/YourTime";
 import Link from "next/link";
 import type { Metadata } from "next";
 import { redirect } from "next/navigation";
@@ -63,9 +65,11 @@ export default async function Me() {
                       <span className="eyebrow block">
                         {formatDate(m!.date)}
                         {(d?.start_time ?? c?.meeting_time) ? `, ${d?.start_time ?? c?.meeting_time}` : ""}
+                        {c?.virtual && c.time_zone && (d?.start_time ?? c.meeting_time) ? ` ${zoneShort(c.time_zone)}` : ""}
+                        {c?.virtual && c.time_zone ? <YourTime date={m!.date} time={d?.start_time ?? c.meeting_time} tz={c.time_zone} className="normal-case" /> : null}
                       </span>
                       <span className="serif block text-subheading leading-tight text-fg">{m!.book_title ?? "Book to be chosen"}</span>
-                      <span className="block text-sm text-fg-muted">{club.name}{(d?.place ?? c?.place) ? ` · ${d?.place ?? c?.place}` : ""}</span>
+                      <span className="block text-sm text-fg-muted">{club.name}{c?.virtual ? " · Online" : (d?.place ?? c?.place) ? ` · ${d?.place ?? c?.place}` : ""}</span>
                       <span className={`mt-1 block text-sm ${a ? "text-fg" : "font-semibold text-fg"}`}>{a ? ANSWER[a] : "RSVP now"}</span>
                     </span>
                   </Link>

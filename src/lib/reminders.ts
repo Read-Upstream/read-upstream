@@ -1,5 +1,6 @@
 import "server-only";
-import { getChapters, loadLocal, mutate, serviceClient } from "./db";
+import { getChapters, loadLocal, mutate, rawChapter, serviceClient } from "./db";
+import { videoLabel, zoneShort } from "./where";
 import { membersOf } from "./members";
 import { detailsFor, rsvpsFor } from "./meetings";
 import { addDays, formatDate, todayISO } from "./dates";
@@ -62,14 +63,22 @@ export async function sendDueReminders(): Promise<{ status: "off" | "ok"; meetin
       const answer = new Map(rsvps.map((r) => [r.person_id, r.answer]));
       const people = await contacts(members.map((x) => x.id).filter((id) => !done.has(id) && answer.get(id) !== "no"));
       const time = d.start_time ?? c.meeting_time;
-      const place = d.place ?? c.place;
-      const when = `${formatDate(m.date)}${time ? `, ${time}` : ""}`;
+      const place = c.virtual ? null : d.place ?? c.place;
+      // Reminders only go to members, so online clubs' call link can go in them.
+      const video = c.virtual ? d.video_url ?? (await rawChapter(c.slug))?.video_url ?? null : null;
+      const zone = c.virtual && c.time_zone && time ? ` ${zoneShort(c.time_zone)} time` : "";
+      const when = `${formatDate(m.date)}${time ? `, ${time}${zone}` : ""}`;
       const url = `${SITE.url}/c/${c.slug}/m/${m.number}`;
       const book = m.book_title ? `${m.book_title}${m.book_author ? ` by ${m.book_author}` : ""}` : "the book still to be chosen";
       for (const p of people.filter((x) => x.email_reminders)) {
         const a = answer.get(p.id);
         const status = a === "yes" ? "You said you're coming." : a === "maybe" ? "You said maybe. Let the group know if you can make it." : "Let the group know if you're coming.";
-        const lines = [`Hi ${p.name},`, `${c.name} meets ${when}${place ? ` at ${place}` : ""}. You're reading ${book}.`, status];
+        const lines = [
+          `Hi ${p.name},`,
+          `${c.name} meets ${when}${c.virtual ? " online" : place ? ` at ${place}` : ""}. You're reading ${book}.`,
+          ...(video ? [`${videoLabel(video)}: ${video}`] : []),
+          status,
+        ];
         const r = await sendEmail({
           to: p.email,
           subject: `${c.name}: ${m.book_title ?? "next meeting"}, ${formatDate(m.date, { year: false })}`,
