@@ -71,13 +71,13 @@ const REGION_RULES: [RegExp, string][] = [
   [/united states|^usa$|confederate states|thirteen colonies|colonial america/i, "us"],
   [/united kingdom|great britain|england|scotland|wales|ireland|british empire/i, "uk"],
   [/france|french/i, "fr"],
-  [/german|prussia|bavaria|austria|weimar|holy roman empire|saxony/i, "de"],
+  [/german|prussia|bavaria|austria|cisleithania|weimar|holy roman empire|saxony|hesse|württemberg|hanover/i, "de"],
   [/russia|soviet/i, "ru"],
   [/canada|australia|new zealand/i, "commonwealth"],
   [/mexico|brazil|argentina|chile|colombia|peru|cuba|venezuela|uruguay|guatemala|dominican|puerto rico|nicaragua|ecuador|bolivia|paraguay|haiti|jamaica|trinidad|barbados/i, "latam"],
-  [/china|japan|india|british raj|korea|vietnam|pakistan|bangladesh|sri lanka|indonesia|philippines|thailand|taiwan|tibet|mongolia|burma|myanmar|malaysia|singapore|nepal|cambodia|laos/i, "asia"],
+  [/china|qing|ming dynasty|japan|india|british raj|korea|vietnam|pakistan|bangladesh|sri lanka|indonesia|philippines|thailand|taiwan|tibet|mongolia|burma|myanmar|malaysia|singapore|nepal|cambodia|laos/i, "asia"],
   [/israel|palestine|iran|persia|iraq|turkey|ottoman|egypt|lebanon|syria|saudi|arab|afghanistan|nigeria|kenya|south africa|ghana|ethiopia|algeria|morocco|tunisia|senegal|zimbabwe|rhodesia|uganda|tanzania|somalia|sudan|congo|cameroon|libya|jordan|yemen|mali|botswana|zambia|malawi|rwanda|kingdom of judah|kingdom of israel|babylon|assyria/i, "mea"],
-  [/italy|spain|portugal|netherlands|belgium|denmark|norway|sweden|iceland|finland|poland|czech|bohemia|slovakia|hungary|switzerland|greece|ukraine|romania|bulgaria|serbia|croatia|yugoslavia|bosnia|slovenia|albania|lithuania|latvia|estonia|belarus|venice|florence|papal states|sicily|naples|castile|aragon|habsburg|luxembourg|malta|cyprus|kingdom of the two sicilies|denmark-norway/i, "eu"],
+  [/italy|spain|portugal|netherlands|belgium|denmark|norway|sweden|iceland|finland|poland|czech|bohemia|slovakia|hungary|switzerland|greece|ukraine|romania|bulgaria|serbia|croatia|yugoslavia|bosnia|slovenia|albania|lithuania|latvia|estonia|belarus|venice|florence|tuscany|papal states|milan|genoa|sicily|naples|castile|aragon|habsburg|luxembourg|malta|cyprus|kingdom of the two sicilies|denmark-norway/i, "eu"],
 ];
 
 /** Language as a last resort, when it pins down a region (English alone does not). */
