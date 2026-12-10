@@ -48,6 +48,20 @@ export type MemberStat = {
   quiet: boolean;
 };
 
+/** Clubs with fewer past meetings than this see the getting-started view. */
+export const NEW_CLUB_MEETINGS = 4;
+
+export type Step = { label: string; done: boolean; actionable?: boolean; href: "details" | "members" | "meetings" | "next" | "invite"; hint: string };
+export type Sign = { label: string; good: boolean | null; detail: string; tip: string | null };
+
+export type Starter = {
+  steps: Step[];
+  meetings: { number: number; date: string; title: string | null; came: number | null; rated: number; finished: number; stars: number | null; questions: number }[];
+  signs: Sign[];
+  newest: { name: string; joined: string }[];
+  signupsLatest: { label: string; at: string }[];
+};
+
 export type Dashboard = {
   since: string | null;
   booksRead: number;
@@ -77,6 +91,8 @@ export type Dashboard = {
   };
   growth: { newThisYear: number; total: number; cameBack: number | null; newcomers: number; /** Days until the first meeting, for a club that hasn't met. */ firstIn: number | null };
   signups: { total: number; last30: number; weeks: { week: string; count: number }[] } | null;
+  /** Set while the club has had fewer than NEW_CLUB_MEETINGS meetings. */
+  starter: Starter | null;
 };
 
 async function chunked<T>(ids: string[], get: (part: string[]) => Promise<T[]>): Promise<T[]> {
@@ -96,13 +112,14 @@ async function loadRows(meetingIds: string[]) {
       }
       return (data ?? []) as T[];
     };
-    const [attendance, reviews, ratings, rsvps] = await Promise.all([
+    const [attendance, reviews, ratings, rsvps, questions] = await Promise.all([
       chunked(meetingIds, (p) => q<{ meeting_id: string; person_id: string }>("attendance", "meeting_id, person_id", p)),
       chunked(meetingIds, (p) => q<Rating & { person_id: string }>("member_reviews", "meeting_id, person_id, finished, stars", p)),
       chunked(meetingIds, (p) => q<Rating>("ratings", "meeting_id, finished, stars", p)),
       chunked(meetingIds, (p) => q<Rsvp>("rsvps", "meeting_id, person_id, answer", p)),
+      chunked(meetingIds, (p) => q<{ meeting_id: string; hidden: boolean }>("meeting_questions", "meeting_id, hidden", p)),
     ]);
-    return { attendance, reviews, ratings, rsvps };
+    return { attendance, reviews, ratings, rsvps, questions };
   }
   const l = await loadLocal();
   const has = (r: { meeting_id: string }) => meetingIds.includes(r.meeting_id);
@@ -111,9 +128,11 @@ async function loadRows(meetingIds: string[]) {
     reviews: (l.member_reviews ?? []).filter(has),
     ratings: l.ratings.filter(has),
     rsvps: (l.rsvps ?? []).filter(has),
+    questions: (l.meeting_questions ?? []).filter(has),
   };
 }
 
+const plural = (n: number, w: string) => `${n} ${n === 1 ? w : `${w}s`}`;
 const avg = (xs: number[]) => (xs.length ? xs.reduce((a, b) => a + b, 0) / xs.length : null);
 const year = (iso: string) => Number(iso.slice(0, 4));
 const daysBetween = (a: string, b: string) => Math.round((Date.parse(b) - Date.parse(a)) / 86_400_000);
@@ -290,7 +309,108 @@ export async function dashboardFor(v: OrganizerView): Promise<Dashboard> {
     signupStats = { total: signups.length, last30: signups.filter((s) => s.created_at.slice(0, 10) > addDays(today, -30)).length, weeks };
   }
 
+  // ---- Getting started (new clubs) ----
+  let starter: Starter | null = null;
+  if (past.length < NEW_CLUB_MEETINGS) {
+    const next = ups[0] ?? null;
+    const dated = sorted.filter((m) => !isUndated(m.date));
+    const firstPast = past[0];
+    const others = members.filter((p) => p.role !== "organizer").length;
+    const steps: Step[] = [
+      { label: "Describe the club on its page", done: Boolean(c.about), href: "details", hint: "A line or two on who it's for and how meetings go." },
+      { label: "Choose the first book", done: meetings.some((m) => m.book_title), href: "meetings", hint: "People say yes to a book more readily than to a club." },
+      {
+        label: c.virtual ? "Set a date and video link" : "Set a date and place",
+        done: Boolean(next && next.date && next.place),
+        href: "meetings",
+        hint: "Members can't RSVP or add it to their calendar without them.",
+      },
+      { label: "Invite your first member", done: others > 0, href: "invite", hint: "Send the invite link to two or three friends directly." },
+      { label: "Get to 3 members", done: members.length >= 3, href: "invite", hint: "Three is enough for a good conversation." },
+      { label: "Post a question for the next meeting", done: Boolean(next && next.questions > 0), href: "next", hint: "A question or two gives people a reason to finish the book." },
+      {
+        label: "Mark who came to the first meeting",
+        done: Boolean(firstPast && (att.get(firstPast.id)?.length ?? 0) > 0),
+        href: "meetings",
+        actionable: Boolean(firstPast),
+        hint: firstPast ? "Open the meeting and tick who was there." : "After your first meeting, tick who was there.",
+      },
+      { label: "Plan two meetings ahead", done: dated.length >= 2, href: "meetings", hint: "Clubs that know the next date before they leave keep meeting." },
+    ];
+    const qCount = (id: string) => rows.questions.filter((x) => x.meeting_id === id && !x.hidden).length;
+    const starterMeetings = past.map((m) => {
+      const rs = rated.get(m.id) ?? [];
+      const stars = rs.filter((r) => r.finished && r.stars).map((r) => r.stars!);
+      const came = att.get(m.id)?.length ?? 0;
+      return {
+        number: m.number,
+        date: m.date,
+        title: m.book_title,
+        came: came || null,
+        rated: rs.length,
+        finished: rs.filter((r) => r.finished).length,
+        stars: stars.length ? avg(stars) : null,
+        questions: qCount(m.id),
+      };
+    });
+
+    const signs: Sign[] = [];
+    if (next && members.length >= 2) {
+      const answered = next.rsvp.yes + next.rsvp.maybe + next.rsvp.no;
+      const share = answered / members.length;
+      signs.push({
+        label: "RSVPs for the next meeting",
+        good: share >= 0.6,
+        detail: `${answered} of ${members.length} members have answered.`,
+        tip: share >= 0.6 ? null : "A personal text a week before works better than a group message.",
+      });
+    }
+    if (marked.length >= 2) {
+      const first = new Set(att.get(marked[0].id)!.map((a) => a.person_id));
+      const back = att.get(marked[1].id)!.filter((a) => first.has(a.person_id)).length;
+      const share = back / first.size;
+      signs.push({
+        label: "People coming back",
+        good: share >= 0.6,
+        detail: `${back} of ${first.size} people from the first meeting came to the second.`,
+        tip: share >= 0.6 ? null : "Ask the ones who didn't return what would make it easier. Often it's the day or the book length.",
+      });
+      const firstN = counts[0];
+      const lastN = counts[counts.length - 1];
+      signs.push({
+        label: "Attendance",
+        good: lastN >= firstN,
+        detail: `${firstN} came to the first meeting and ${lastN} to the most recent.`,
+        tip: lastN >= firstN ? null : "Ask each regular to bring one friend to the next meeting.",
+      });
+    } else if (marked.length === 1) {
+      signs.push({ label: "People coming back", good: null, detail: "Shows after attendance is marked for a second meeting.", tip: null });
+    }
+    if (next) {
+      const days = next.date ? daysBetween(today, next.date) : null;
+      const ok = Boolean(next.title);
+      signs.push({
+        label: "Book picked ahead",
+        good: ok,
+        detail: next.title ? `The next book is set${days != null ? `, ${plural(days, "day")} out` : ""}.` : "The next meeting doesn't have a book yet.",
+        tip: ok ? null : "Members need about three weeks to read a book. Pick it at the end of the meeting before.",
+      });
+    }
+
+    starter = {
+      steps,
+      meetings: starterMeetings,
+      signs,
+      newest: [...members].sort((a, b) => b.joined_at.localeCompare(a.joined_at)).slice(0, 5).map((p) => ({ name: p.name, joined: p.joined_at.slice(0, 10) })),
+      signupsLatest: (signups ?? [])
+        .slice(-5)
+        .reverse()
+        .map((x) => ({ label: x.name ? x.name : x.email, at: x.created_at.slice(0, 10) })),
+    };
+  }
+
   return {
+    starter,
     since: c.founded ?? past.find((m) => m.date_precision !== "none")?.date ?? null,
     booksRead: read.length,
     rating: { value: avg(withRating.map((b) => b.rating!)), books: withRating.length },
