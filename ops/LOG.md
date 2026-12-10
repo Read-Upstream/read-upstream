@@ -76,3 +76,8 @@ Newest first. One line per change that visitors can see, plus setup milestones.
 ## 2026-12-10 Homepage: clubs and read-a-thons side by side
 - Under the map, book clubs take 2/3 of the width and upcoming read-a-thons the other 1/3, listing as many read-a-thons as clubs.
 - Past 5 clubs, the homepage lists the 5 longest-standing and links "See all N book clubs" to /clubs.
+
+## 2026-12-10 Homepage section order; read-a-thon tools
+- New homepage section 1, "Tried and true solutions and tools": the map with book clubs and upcoming read-a-thons. Book lists is now 2, and the rest move down one.
+- "See a real one" is now "See real ones" and goes to /clubs.
+- /read-a-thons "Free tools" uses the same top-three-plus-other-features list as the homepage book club section, with new wall chart and clock icons.
