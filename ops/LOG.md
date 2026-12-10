@@ -92,3 +92,4 @@ Newest first. One line per change that visitors can see, plus setup milestones.
 ## 2026-12-10 Homepage bottom bands
 - Read-a-thons band is navy and the "Start a book club" band is white, and one current runs through both with no break at the seam.
 - The cream strip between the last band and the footer is gone (the homepage cancels the footer's top margin).
+- Map current now moves at the same on-screen speed as the hero and band currents (about 28px a second; was about 8). The map itself stays still.
