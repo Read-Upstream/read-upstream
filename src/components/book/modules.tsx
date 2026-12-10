@@ -166,8 +166,8 @@ export function ShelvesModule({ ctx }: ModuleProps) {
             {(list as typeof shelves).map((s) => (
               <li key={s.slug}>
                 {s.hasPage ? (
-                  <Link href={`/books/themes/${s.slug}`} className="inline-block rounded-md border border-line px-3 py-1 text-sm hover:border-line-strong">
-                    {s.name} <span className="text-fg-muted">{s.books.length}</span>
+                  <Link href={`/books/themes/${s.slug}`} title={`See all ${s.books.length} books`} className="inline-block rounded-md border border-line px-3 py-1 text-sm hover:border-line-strong">
+                    {s.name}
                   </Link>
                 ) : (
                   <span className="inline-block rounded-md border border-line px-3 py-1 text-sm">{s.name}</span>
@@ -475,15 +475,18 @@ export function AdaptationsModule({ ctx }: ModuleProps) {
   );
 }
 
-/* ---------- How to run it ---------- */
+/* ---------- Discussion questions ---------- */
 
-export function QuestionsModule({ ctx }: ModuleProps) {
+export const QUESTIONS_NOTE = "For one meeting on the finished book. They talk about the whole story, ending included.";
+
+/** On book pages the section itself is titled "Discussion questions", so the module drops its own heading there. */
+export function QuestionsModule({ ctx, titled = true }: ModuleProps & { titled?: boolean }) {
   const g = ctx.guide;
   if (!g) return null;
   return (
     <div>
-      <Heading sub="For one meeting on the finished book. They talk about the whole story, ending included.">Discussion questions</Heading>
-      <div className="mt-4 grid items-start gap-4 md:grid-cols-2">
+      {titled && <Heading sub={QUESTIONS_NOTE}>Discussion questions</Heading>}
+      <div className={`${titled ? "mt-4 " : ""}grid items-start gap-4 md:grid-cols-2`}>
         {g.discussion.map((grp) => (
           <section key={grp.title} className="card p-5">
             <h4 className="serif text-subheading">{grp.title}</h4>
