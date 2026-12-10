@@ -7,6 +7,7 @@ import { meetingDateLabel, monthLabel } from "@/lib/history";
 import { AudienceIcon } from "@/components/ClubIcons";
 import { Cover } from "@/components/Cover";
 import { Stars } from "@/components/Stars";
+import { BookCarousel, type CarouselBook } from "@/components/BookCarousel";
 import type { ChapterWithMeetings, Meeting } from "@/lib/types";
 
 export const dynamic = "force-dynamic";
@@ -38,15 +39,39 @@ export default async function ClubsPage() {
     club.meetings.filter((m) => m.date < today && m.book_title).map((m) => ({ m, club, rating: ratingOf(m) })),
   );
 
+  const planned = clubs.flatMap((club) => club.meetings.filter((m) => m.date >= today && m.book_title).map((m) => ({ m, club })));
+
   const recent = reads
     .filter((r) => r.m.date_precision !== "none")
     .sort((a, b) => b.m.date.localeCompare(a.m.date))
     .slice(0, 9);
 
-  const top = reads
-    .filter((r) => r.rating !== null && r.rating >= 4)
-    .sort((a, b) => (b.rating ?? 0) - (a.rating ?? 0) || b.m.date.localeCompare(a.m.date))
-    .slice(0, 12);
+  // Loved: a book's rating averaged across every club that rated it; 4 stars or more.
+  const ratedByBook = new Map<string, Read[]>();
+  for (const r of reads) {
+    if (r.rating === null) continue;
+    const k = norm(r.m.book_title!);
+    ratedByBook.set(k, [...(ratedByBook.get(k) ?? []), r]);
+  }
+  const loved: CarouselBook[] = [...ratedByBook.values()]
+    .map((rs) => {
+      const latest = [...rs].sort((a, b) => b.m.date.localeCompare(a.m.date))[0];
+      const avg = Math.round((rs.reduce((n, r) => n + r.rating!, 0) / rs.length) * 2) / 2;
+      const names = [...new Set(rs.map((r) => r.club.name))];
+      return { latest, avg, names };
+    })
+    .filter((x) => x.avg >= 4)
+    .sort((a, b) => b.avg - a.avg || b.names.length - a.names.length || b.latest.m.date.localeCompare(a.latest.m.date))
+    .slice(0, 24)
+    .map(({ latest, avg, names }) => ({
+      t: latest.m.book_title!,
+      a: latest.m.book_author ?? "",
+      src: latest.m.book_cover_url,
+      rating: avg,
+      note: names.length > 1 ? `${names.length} clubs` : names[0],
+      noteTitle: names.length > 1 ? names.join(", ") : undefined,
+      href: `/c/${latest.club.slug}#m${latest.m.number}`,
+    }));
 
   const byBook = new Map<string, Read[]>();
   for (const r of reads) {
@@ -73,6 +98,7 @@ export default async function ClubsPage() {
       </p>
       <p className="mt-2 text-fg-muted">
         {clubs.length} {clubs.length === 1 ? "club" : "clubs"} · {reads.length} {reads.length === 1 ? "book" : "books"} read together
+        {planned.length > 0 && ` · ${planned.length} planned`}
       </p>
 
       <section className="mt-10" aria-labelledby="clubs">
@@ -80,6 +106,7 @@ export default async function ClubsPage() {
         <ul className="mt-4 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
           {clubs.map((c) => {
             const past = c.meetings.filter((m) => m.date < today && m.book_title);
+            const ahead = c.meetings.filter((m) => m.date >= today && m.book_title);
             const shelf = past.slice(-4).reverse();
             return (
               <li key={c.id}>
@@ -90,7 +117,12 @@ export default async function ClubsPage() {
                   </div>
                   <p className="serif mt-2 text-heading leading-tight text-fg">{c.name}</p>
                   <p className="text-sm text-fg-muted">
-                    {[c.virtual ? "Online" : c.town ? cityOf(c.town) : null, c.founded ? `since ${monthLabel(c.founded)}` : null, `${past.length} ${past.length === 1 ? "book" : "books"}`]
+                    {[
+                      c.virtual ? "Online" : c.town ? cityOf(c.town) : null,
+                      c.founded ? `since ${monthLabel(c.founded)}` : null,
+                      `${past.length} ${past.length === 1 ? "book" : "books"}`,
+                      ahead.length ? `${ahead.length} planned` : null,
+                    ]
                       .filter(Boolean)
                       .join(" · ")}
                   </p>
@@ -99,6 +131,22 @@ export default async function ClubsPage() {
                       {shelf.map((m) => (
                         <Cover key={m.id} src={m.book_cover_url} title={m.book_title!} author={m.book_author} className="w-12 text-[6px]" />
                       ))}
+                    </div>
+                  )}
+                  {ahead.length > 0 && (
+                    <div className="mt-4">
+                      <p className="text-xs font-semibold uppercase tracking-wide text-fg-muted">Planned</p>
+                      <ul className="mt-2 space-y-2">
+                        {ahead.map((m) => (
+                          <li key={m.id} className="flex items-center gap-3">
+                            <Cover src={m.book_cover_url} title={m.book_title!} author={m.book_author} className="w-9 shrink-0 text-[5px]" />
+                            <div className="min-w-0 text-sm leading-tight">
+                              <p className="font-semibold text-fg">{m.book_title}</p>
+                              <p className="text-fg-muted">{[m.book_author, meetingDateLabel(m, { weekday: false })].filter(Boolean).join(" · ")}</p>
+                            </div>
+                          </li>
+                        ))}
+                      </ul>
                     </div>
                   )}
                 </Link>
@@ -117,22 +165,13 @@ export default async function ClubsPage() {
         </section>
       )}
 
-      {top.length > 0 && (
+      {loved.length > 0 && (
         <section className="mt-14" aria-labelledby="top">
           <h2 id="top" className="text-headline">Clubs loved these</h2>
-          <p className="mt-1 text-fg-muted">Rated 4 stars or more by the club that read it.</p>
-          <ul className="mt-4 flex gap-4 overflow-x-auto pb-3">
-            {top.map((r) => (
-              <li key={r.m.id} className="w-28 shrink-0">
-                <Link href={`/c/${r.club.slug}#m${r.m.number}`} className="block no-underline">
-                  <Cover src={r.m.book_cover_url} title={r.m.book_title!} author={r.m.book_author} className="w-full text-[8px]" />
-                  <p className="mt-1 line-clamp-2 text-sm leading-tight font-semibold text-fg">{r.m.book_title}</p>
-                  <Stars value={r.rating!} size={14} />
-                  <p className="text-xs text-fg-muted">{r.club.name}</p>
-                </Link>
-              </li>
-            ))}
-          </ul>
+          <p className="mt-1 text-fg-muted">Rated 4 stars or more, averaged across every club that read it.</p>
+          <div className="mt-4">
+            <BookCarousel books={loved} label="Books clubs loved" />
+          </div>
         </section>
       )}
 
