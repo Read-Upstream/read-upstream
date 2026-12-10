@@ -1,0 +1,297 @@
+{
+ "slug": "the-egg-tree",
+ "source": {
+  "name": "HathiTrust",
+  "id": "mdp.39015013273290",
+  "title": "The egg tree /",
+  "url": "https://babel.hathitrust.org/cgi/pt?id=mdp.39015013273290",
+  "edition": "1950"
+ },
+ "method": "word-counts",
+ "auto": true,
+ "role": "page",
+ "label": null,
+ "words": 2755,
+ "sentences": 276,
+ "pages": 39,
+ "hours_silent": 0.2,
+ "hours_aloud": 0.3,
+ "difficulty": {
+  "fk_grade": 3.3,
+  "words_per_sentence": 10.0,
+  "median_sentence": null,
+  "long_sentence_share": null,
+  "syllables_per_word": 1.27
+ },
+ "dialogue_share": null,
+ "generated": "2026-12-10",
+ "vocabulary": {
+  "unique_words": 725,
+  "ttr_1000": 0.371,
+  "rare_share": 0.033,
+  "distinctive": [
+   {
+    "w": "eggs",
+    "n": 47
+   },
+   {
+    "w": "tree",
+    "n": 45
+   },
+   {
+    "w": "painted",
+    "n": 8
+   },
+   {
+    "w": "children",
+    "n": 19
+   },
+   {
+    "w": "round",
+    "n": 8
+   },
+   {
+    "w": "found",
+    "n": 16
+   },
+   {
+    "w": "came",
+    "n": 10
+   },
+   {
+    "w": "little",
+    "n": 11
+   },
+   {
+    "w": "house",
+    "n": 8
+   },
+   {
+    "w": "come",
+    "n": 8
+   },
+   {
+    "w": "make",
+    "n": 8
+   }
+  ],
+  "words_to_know": [
+   {
+    "w": "crowed",
+    "n": 3
+   }
+  ]
+ },
+ "arc": {
+  "points": [
+   0.166,
+   0.208,
+   0.055,
+   -0.06,
+   -0.149,
+   -0.226,
+   -0.324,
+   -0.373,
+   -0.385,
+   -0.557,
+   -0.73,
+   -0.759,
+   -0.653,
+   -0.547,
+   -0.441,
+   -0.55,
+   -0.658,
+   -0.767,
+   -0.781,
+   -0.562,
+   -0.343,
+   -0.395,
+   -0.448,
+   -0.501,
+   -0.403,
+   -0.305,
+   -0.17,
+   -0.034,
+   -0.365,
+   -0.697,
+   -0.893,
+   -1.088,
+   -1.284,
+   -1.403,
+   -1.523,
+   -1.719,
+   -1.915,
+   -1.877,
+   -1.839,
+   -1.715,
+   -1.591,
+   -1.466,
+   -1.494,
+   -1.305,
+   -1.078,
+   -0.67,
+   -0.262,
+   0.146,
+   0.381,
+   0.616,
+   1.087,
+   1.634,
+   1.748,
+   1.995,
+   1.881,
+   1.767,
+   1.653,
+   1.822,
+   1.991,
+   1.687,
+   1.383,
+   1.296,
+   0.944,
+   0.771,
+   0.804,
+   0.837,
+   0.476,
+   0.116,
+   0.257,
+   0.398,
+   0.54,
+   0.814,
+   1.272,
+   1.32,
+   1.367,
+   1.611,
+   1.856,
+   1.568,
+   1.281,
+   1.117,
+   0.954,
+   0.422,
+   0.097,
+   -0.229,
+   -0.424,
+   -0.618,
+   -0.547,
+   -0.475,
+   -0.506,
+   -0.536,
+   -0.382,
+   -0.228,
+   -0.04,
+   -0.107,
+   -0.143,
+   -0.135,
+   -0.128,
+   -0.149,
+   -0.176,
+   -0.214
+  ],
+  "chapter_marks": [],
+  "method": "VADER word sentiment on each page's word counts (no text), 100 equal slices, smoothed, z-scored"
+ },
+ "cast": {
+  "nodes": [
+   {
+    "id": "Katy",
+    "mentions": 38,
+    "first_chapter": 1,
+    "by_chapter": [
+     1,
+     4,
+     8,
+     5,
+     9,
+     4,
+     0,
+     3,
+     4,
+     0
+    ]
+   },
+   {
+    "id": "Easter",
+    "mentions": 30,
+    "first_chapter": 1,
+    "by_chapter": [
+     4,
+     3,
+     3,
+     1,
+     2,
+     3,
+     1,
+     0,
+     9,
+     4
+    ]
+   },
+   {
+    "id": "Grandmom",
+    "mentions": 26,
+    "first_chapter": 1,
+    "by_chapter": [
+     1,
+     0,
+     2,
+     0,
+     4,
+     3,
+     7,
+     4,
+     5,
+     0
+    ]
+   },
+   {
+    "id": "Carl",
+    "mentions": 25,
+    "first_chapter": 1,
+    "by_chapter": [
+     1,
+     4,
+     9,
+     2,
+     4,
+     1,
+     1,
+     2,
+     1,
+     0
+    ]
+   }
+  ],
+  "edges": [
+   {
+    "a": "Carl",
+    "b": "Katy",
+    "w": 10
+   },
+   {
+    "a": "Easter",
+    "b": "Katy",
+    "w": 9
+   },
+   {
+    "a": "Grandmom",
+    "b": "Katy",
+    "w": 8
+   },
+   {
+    "a": "Carl",
+    "b": "Easter",
+    "w": 8
+   },
+   {
+    "a": "Easter",
+    "b": "Grandmom",
+    "w": 7
+   },
+   {
+    "a": "Carl",
+    "b": "Grandmom",
+    "w": 7
+   }
+  ],
+  "slices": 10,
+  "method": "The most-named proper nouns in HathiTrust's per-page word counts (can include places). Two are linked when named on the same page 3+ times. Columns are tenths of the book."
+ }
+}
