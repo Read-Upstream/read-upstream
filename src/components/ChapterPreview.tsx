@@ -36,6 +36,7 @@ const OTHER = [
   "Club emails and ready-made templates",
   "Reminders two days before each meeting",
   "Your shelf: every book, its stars and questions",
+  "Share your review on Amazon or Goodreads",
   "Bring your past books from before",
   "Download your club's record any time",
   "Organizer settings for invites and proposals",
