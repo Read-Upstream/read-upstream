@@ -83,11 +83,11 @@ export function StartForm({ initialKind = "new" }: { initialKind?: "new" | "exis
 
       <fieldset>
         <legend className="serif text-heading">Who is it for?</legend>
-        <div className="mt-3 grid grid-cols-2 gap-3 sm:grid-cols-5">
+        <div className="mt-3 grid grid-cols-2 gap-3 sm:grid-cols-3">
           {AUDIENCES.map((a) => (
             <label
               key={a.id}
-              className="card flex cursor-pointer flex-col items-center gap-1 px-2 py-4 text-center transition-colors hover:border-fg has-[:checked]:border-fg has-[:checked]:bg-page has-[:checked]:ring-2 has-[:checked]:ring-fg has-[:focus-visible]:outline-3 has-[:focus-visible]:outline-fg last:col-span-2 sm:last:col-span-1"
+              className="card flex cursor-pointer flex-col items-center gap-1 px-2 py-4 text-center transition-colors hover:border-fg has-[:checked]:border-fg has-[:checked]:bg-page has-[:checked]:ring-2 has-[:checked]:ring-fg has-[:focus-visible]:outline-3 has-[:focus-visible]:outline-fg"
             >
               <input
                 type="radio"

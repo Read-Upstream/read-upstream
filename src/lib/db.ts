@@ -37,7 +37,7 @@ type ChapterRow = Row<Chapter> & {
 export type ChapterPatch = Partial<
   Pick<
     ChapterRow,
-    "name" | "place" | "schedule" | "meeting_time" | "criteria" | "format" | "ages" | "about" | "town" | "setup_done" | "invite_code" | "who_can_invite" | "founded" | "listed" | "book_picking" | "mix" | "proposal_cap" | "auto_emails" | "auto_sender_id" | "virtual" | "video_url" | "time_zone"
+    "name" | "place" | "schedule" | "meeting_time" | "criteria" | "format" | "ages" | "about" | "town" | "setup_done" | "invite_code" | "who_can_invite" | "founded" | "listed" | "book_picking" | "mix" | "proposal_cap" | "auto_emails" | "auto_sender_id" | "virtual" | "video_url" | "time_zone" | "open_signup"
   >
 >;
 type MeetingExtras = "date_precision" | "club_rating" | "imported";
@@ -183,6 +183,7 @@ type LocalDB = {
   reminder_log?: { meeting_id: string; person_id: string; kind: "two_days"; sent_at: string }[];
   club_emails?: { id: string; chapter_id: string; sender_id: string | null; subject: string; body: string; recipients: number; sent_at: string; kind?: string; meeting_id?: string | null; to_person?: string | null }[];
   sessions?: { token_hash: string; person_id: string; expires_at: string }[];
+  club_signups?: { chapter_id: string; email: string; name: string | null; ip_hash: string; created_at: string }[];
   memberships?: { chapter_id: string; person_id: string; role: "organizer" | "member"; joined_at: string }[];
   proposals?: {
     id: string;
@@ -410,6 +411,7 @@ function strip(c: ChapterRow): Chapter {
     founded: c.founded ?? null,
     virtual: Boolean(c.virtual),
     time_zone: c.time_zone ?? null,
+    open_signup: Boolean(c.open_signup),
   };
 }
 
@@ -566,6 +568,7 @@ export async function createClub(c: NewClub): Promise<{ slug: string; key: strin
       virtual: c.virtual,
       time_zone: c.time_zone,
       video_url: null,
+      open_signup: false,
       about: null,
       place: null,
       schedule: null,
@@ -665,7 +668,14 @@ export async function updateClub(chapterId: string, patch: ChapterPatch) {
 
 export async function saveMeeting(
   chapterId: string,
-  m: { number: number; date: string; book_title: string | null; book_author: string | null; book_cover_url: string | null },
+  m: {
+    number: number;
+    date: string;
+    book_title: string | null;
+    book_author: string | null;
+    book_cover_url: string | null;
+    date_precision?: Meeting["date_precision"];
+  },
 ) {
   await store().upsertMeeting({ chapter_id: chapterId, ...m });
 }

@@ -11,6 +11,7 @@ export const PROVO = {
   about: null as string | null,
   founded: null as string | null,
   virtual: false,
+  open_signup: false,
   time_zone: null as string | null,
   place: "Startup Building, Provo, Utah",
   schedule: "Saturdays at 8 PM, about once a month",

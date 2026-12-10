@@ -1,4 +1,4 @@
-export type Audience = "adults" | "dads" | "moms" | "kids" | "family";
+export type Audience = "adults" | "parents" | "dads" | "moms" | "kids" | "family";
 
 export type Chapter = {
   id: string;
@@ -18,6 +18,8 @@ export type Chapter = {
   virtual: boolean;
   /** IANA zone, e.g. "America/Denver". Online clubs: meeting times are in this zone. */
   time_zone: string | null;
+  /** Anyone can leave their email on the club page to hear when it starts or to join. */
+  open_signup: boolean;
 };
 
 export type Results = {

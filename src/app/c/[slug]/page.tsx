@@ -4,6 +4,7 @@ import { chapterPrivate, getChapter } from "@/lib/db";
 import { currentPerson, membersOf, openProposals, roleIn } from "@/lib/members";
 import { isKidsClub } from "@/lib/clubs";
 import { MemberArea } from "./MemberArea";
+import { ClubSignup } from "./ClubSignup";
 import { isUndated, todayISO } from "@/lib/dates";
 import { MeetingHeader, MeetingRecord } from "@/components/MeetingCard";
 import { RecordOpener } from "./RecordOpener";
@@ -109,6 +110,14 @@ export default async function ChapterPage({ params, searchParams }: PageProps<"/
           </li>
         )}
       </ul>
+
+      {c.open_signup && !member && (
+        <ClubSignup
+          slug={c.slug}
+          clubName={c.name}
+          starts={c.meetings.some((m) => m.date < today) || !next || isUndated(next.date) ? null : meetingDateLabel(next, { weekday: false })}
+        />
+      )}
 
       {next && (
         <section className="card mt-8 p-5" aria-labelledby="next">

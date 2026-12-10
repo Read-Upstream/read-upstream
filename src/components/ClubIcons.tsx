@@ -69,6 +69,13 @@ export function AudienceIcon({ audience, size = 44 }: { audience: Audience; size
           <Grown x={33} hair="long" />
         </>
       )}
+      {audience === "parents" && (
+        <>
+          <Grown x={12} hair="short" />
+          <Grown x={27} hair="long" />
+          <Kid x={39} />
+        </>
+      )}
       {audience === "dads" && (
         <>
           <Grown x={18} hair="short" />

@@ -38,7 +38,7 @@ import { SITE } from "@/lib/site";
 import { BookPicker, type PickedBook } from "@/components/BookPicker";
 import { Cover } from "@/components/Cover";
 import { CopyShare } from "@/components/CopyShare";
-import { AudienceIcon, CalendarIcon, KeyIcon, RecordIcon, ShareIcon, ShelfIcon } from "@/components/ClubIcons";
+import { AudienceIcon, CalendarIcon, KeyIcon, ListIcon, RecordIcon, ShareIcon, ShelfIcon } from "@/components/ClubIcons";
 import { QR_COLORS } from "@/design/brand";
 import { GENRES, defaultMix, type GenreCode } from "@/lib/genres";
 import { TIME_ZONES, isTimeZone } from "@/lib/where";
@@ -659,6 +659,7 @@ function Dashboard({ auth, view, setView }: { auth: Auth; view: OrganizerView; s
       </p>
       <MixSection auth={auth} view={view} setView={setView} />
       <Members auth={auth} view={view} setView={setView} />
+      {(view.chapter.open_signup || view.signups.length > 0) && <Signups view={view} />}
       <Details auth={auth} view={view} setView={setView} />
 
       <div className="mt-10 space-y-4">
@@ -883,6 +884,7 @@ function Details({ auth, view, setView }: { auth: Auth; view: OrganizerView; set
   const [noTime, setNoTime] = useState(Boolean(c.schedule) && !c.meeting_time);
   const [listed, setListed] = useState(view.listed);
   const [meets, setMeets] = useState<Meets>({ virtual: c.virtual, video: view.videoUrl ?? "", tz: c.time_zone ?? "" });
+  const [openSignup, setOpenSignup] = useState(c.open_signup);
   const set = (k: keyof typeof f) => (e: React.ChangeEvent<HTMLInputElement | HTMLTextAreaElement | HTMLSelectElement>) =>
     setF((x) => ({ ...x, [k]: k === "weekday" ? Number(e.target.value) : e.target.value }));
   const act = useAction(auth, setView);
@@ -902,6 +904,7 @@ function Details({ auth, view, setView }: { auth: Auth; view: OrganizerView; set
             criteria: f.criteria.split("\n"),
             format: f.format.split("\n"),
             listed,
+            open_signup: openSignup,
             ...meetsInput(meets),
             ...(meets.virtual ? { place: undefined } : {}),
             ...(noTime ? { noTime: true, weekday: undefined, time: undefined } : {}),
@@ -981,12 +984,63 @@ function Details({ auth, view, setView }: { auth: Auth; view: OrganizerView; set
             </span>
           </span>
         </label>
+        <label className="flex cursor-pointer items-start gap-3">
+          <input type="checkbox" checked={openSignup} onChange={(e) => setOpenSignup(e.target.checked)} className="check mt-1" />
+          <span>
+            <span className="font-semibold">Let anyone sign up with their email on our page</span>
+            <span className="block text-sm text-fg-muted">
+              For a club that&rsquo;s open to new people. You see the emails under Sign-ups and send each person an invite.
+            </span>
+          </span>
+        </label>
         {act.error && <p role="alert" className="font-semibold">{act.error}</p>}
         <div className="flex items-center gap-3">
           <button disabled={act.pending} className="btn-primary">{act.pending ? "Saving…" : "Save changes"}</button>
           {act.saved && !act.pending && <p role="status" className="text-fg-muted">Saved.</p>}
         </div>
       </form>
+    </section>
+  );
+}
+
+/** Emails people left on the club page. */
+function Signups({ view }: { view: OrganizerView }) {
+  const [copied, setCopied] = useState(false);
+  const list = view.signups;
+  return (
+    <section className="mt-10" aria-labelledby="signups">
+      <div className="flex items-center gap-2">
+        <ListIcon size={28} />
+        <h2 id="signups" className="text-heading">Sign-ups</h2>
+        <span className="text-fg-muted">· {list.length}</span>
+      </div>
+      <div className="card mt-4 p-5">
+        {list.length === 0 ? (
+          <p className="text-fg-muted">No one yet. People who sign up on your club page show up here.</p>
+        ) : (
+          <>
+            <ul className="divide-y divide-line">
+              {list.map((s) => (
+                <li key={s.email} className="flex flex-wrap justify-between gap-x-4 py-2">
+                  <span>
+                    {s.name ? <span className="font-semibold">{s.name} </span> : null}
+                    <a href={`mailto:${s.email}`} className="link">{s.email}</a>
+                  </span>
+                  <span className="text-sm text-fg-muted">{formatDate(s.created_at.slice(0, 10), { year: false })}</span>
+                </li>
+              ))}
+            </ul>
+            <button
+              type="button"
+              className="btn-secondary mt-4"
+              onClick={() => navigator.clipboard?.writeText(list.map((s) => s.email).join(", ")).then(() => setCopied(true))}
+            >
+              {copied ? "Copied" : "Copy all emails"}
+            </button>
+            <p className="mt-2 text-sm text-fg-muted">Paste them into an email with your invite link from Members above.</p>
+          </>
+        )}
+      </div>
     </section>
   );
 }

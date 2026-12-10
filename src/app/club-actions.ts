@@ -24,6 +24,7 @@ import {
 } from "@/lib/clubs";
 import { lookupBook } from "@/lib/covers";
 import { cleanVideoUrl, isTimeZone } from "@/lib/where";
+import { addSignup } from "@/lib/signups";
 import { UNDATED, addDays, isUndated, isValidISODate, todayISO } from "@/lib/dates";
 import booksData from "@/data/books.json";
 
@@ -112,6 +113,28 @@ export async function startClub(_prev: StartState, form: FormData): Promise<Star
   }
 }
 
+// ---------- Open sign-up ----------
+
+export type SignupState = { status: "idle" | "ok" | "error"; message: string };
+
+/** Someone leaves their email on a club page that takes sign-ups. */
+export async function signUpForClub(slug: string, _prev: SignupState, form: FormData): Promise<SignupState> {
+  if (clean(form.get("website"), 100)) return { status: "error", message: "Something went wrong. Please try again." };
+  const email = clean(form.get("email"), 254).toLowerCase();
+  const name = clean(form.get("name"), 80) || null;
+  if (!/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(email)) return { status: "error", message: "Please check your email address." };
+  const c = await rawChapter(slug);
+  if (!c || !c.open_signup) return { status: "error", message: "This club isn't taking sign-ups right now." };
+  try {
+    const r = await addSignup(c.id, { email, name, ip_hash: await ipHash() });
+    if (r === "rate_limited") return { status: "error", message: "That's a lot of sign-ups from here. Please try again later." };
+    return { status: "ok", message: r === "duplicate" ? "You're already on the list." : "You're on the list." };
+  } catch (e) {
+    console.error("signUpForClub", e);
+    return { status: "error", message: "We couldn't save that just now. Please try again." };
+  }
+}
+
 // ---------- Organizer tools ----------
 
 type Auth = { slug: string; key: string };
@@ -151,6 +174,8 @@ export type DetailsInput = {
   /** Online clubs: the video call link (required) and time zone. */
   video_url?: string;
   time_zone?: string;
+  /** Anyone can leave their email on the club page. */
+  open_signup?: boolean;
 };
 
 export async function saveDetails(a: Auth, input: DetailsInput): Promise<Result> {
@@ -200,6 +225,7 @@ export async function saveDetails(a: Auth, input: DetailsInput): Promise<Result>
   if (input.criteria !== undefined) patch.criteria = cleanLines(input.criteria, 10, 200);
   if (input.format !== undefined) patch.format = cleanLines(input.format, 8, 240);
   if (input.listed !== undefined) patch.listed = Boolean(input.listed);
+  if (input.open_signup !== undefined) patch.open_signup = Boolean(input.open_signup);
   if (input.founded !== undefined) patch.founded = monthToDate(clean(input.founded, 7));
   if (input.setup_done !== undefined) patch.setup_done = Boolean(input.setup_done);
   await updateClub(v.chapter.id, patch);
@@ -249,7 +275,9 @@ export async function saveMeetingAction(a: Auth, input: MeetingInput): Promise<R
     existing && title && existing.book_title === title
       ? { book_title: existing.book_title, book_author: author ?? existing.book_author, book_cover_url: existing.book_cover_url }
       : await resolveBook(title, author);
-  await saveMeeting(v.chapter.id, { number, date: input.date, ...book });
+  // A real date replaces a placeholder like "February 2027".
+  const precision = existing?.date_precision === "month" && input.date !== existing.date ? { date_precision: "day" as const } : {};
+  await saveMeeting(v.chapter.id, { number, date: input.date, ...book, ...precision });
   if (book.book_title && book.book_title !== existing?.book_title) after(() => autoAnnounce(v.chapter.slug).catch((e) => console.error("autoAnnounce", e)));
   return refreshed(a);
 }

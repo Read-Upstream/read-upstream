@@ -3,6 +3,7 @@ import { authorizeOrganizer, organizerViewFor, rawChapter, type OrganizerView } 
 import { detailsFor, headCount, rsvpsFor } from "./meetings";
 import { todayISO } from "./dates";
 import { weeklyPicks, mixReport, type Pick, type MixReport } from "./switchups";
+import { signupsFor, type Signup } from "./signups";
 import { currentPerson, membersOf, openProposals, roleIn, type Member, type Proposal } from "./members";
 
 export type OrganizerData = OrganizerView & {
@@ -14,6 +15,8 @@ export type OrganizerData = OrganizerView & {
   /** This week's switch-up picks (listed clubs with a mix set). */
   picks: Pick[];
   report: MixReport;
+  /** Emails left on the club page (open sign-up). */
+  signups: Signup[];
   next: { number: number; yes: number; people: number; maybe: number; host: string | null; missing: string[] } | null;
 };
 
@@ -30,7 +33,7 @@ export async function organizerAccess(slug: string, key: string): Promise<Organi
 
 export async function withExtras(v: OrganizerView): Promise<OrganizerData> {
   const me = await currentPerson();
-  const [members, proposals] = await Promise.all([membersOf(v.chapter.id), openProposals(v.chapter.id)]);
+  const [members, proposals, signups] = await Promise.all([membersOf(v.chapter.id), openProposals(v.chapter.id), signupsFor(v.chapter.id)]);
   const m = v.chapter.meetings.find((x) => x.date >= todayISO());
   let next: OrganizerData["next"] = null;
   if (m) {
@@ -48,5 +51,5 @@ export async function withExtras(v: OrganizerView): Promise<OrganizerData> {
   }
   const picks = v.mix && v.listed ? weeklyPicks(v.chapter, v.mix) : [];
   const { window, counts, unknown } = mixReport(v.chapter);
-  return { ...v, members, proposals, me: me ? { id: me.id, name: me.name } : null, next, picks, report: { window, counts, unknown } };
+  return { ...v, members, proposals, me: me ? { id: me.id, name: me.name } : null, next, picks, report: { window, counts, unknown }, signups };
 }
