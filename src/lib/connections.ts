@@ -130,6 +130,7 @@ export type Connection = {
   status: "active" | "needs_reconnect";
   connected_at: string;
   backfilled_at: string | null;
+  delivering_until?: string | null;
 };
 export type SentEvent = {
   id: string;
@@ -258,15 +259,15 @@ async function insertEvent(e: SentEvent): Promise<boolean> {
 }
 
 async function pendingEvents(appId: string, personId?: string, limit = 100): Promise<SentEvent[]> {
-  const now = new Date().toISOString();
   const db = serviceClient();
   if (db) {
-    let q = db.from("connection_events").select("*").eq("app", appId).eq("status", "pending").lte("next_attempt_at", now);
+    // Not filtered by time: an event still waiting for a retry holds back the member's later ones.
+    let q = db.from("connection_events").select("*").eq("app", appId).eq("status", "pending");
     if (personId) q = q.eq("person_id", personId);
     return must(await q.order("created_at").limit(limit));
   }
   return ((await loadLocal()).connection_events ?? [])
-    .filter((e) => e.app === appId && e.status === "pending" && e.next_attempt_at <= now && (!personId || e.person_id === personId))
+    .filter((e) => e.app === appId && e.status === "pending" && (!personId || e.person_id === personId))
     .sort((a, b) => a.created_at.localeCompare(b.created_at))
     .slice(0, limit);
 }
@@ -375,63 +376,149 @@ function later(fn: () => Promise<unknown>) {
 const BACKOFF_MIN = [1, 5, 30, 120, 360, 720, 1440, 1440, 1440];
 const MAX_ATTEMPTS = BACKOFF_MIN.length + 1;
 
-/** Sends what's due. Called after each action and by the daily cron. */
+const CLAIM_MS = 5 * 60_000;
+
+/** Claims a member's link for sending, so their events go one at a time. */
+async function claim(personId: string, appId: string): Promise<boolean> {
+  const now = new Date();
+  const until = new Date(now.getTime() + CLAIM_MS).toISOString();
+  const db = serviceClient();
+  if (db) {
+    const rows = must(
+      await db
+        .from("connections")
+        .update({ delivering_until: until })
+        .eq("person_id", personId)
+        .eq("app", appId)
+        .eq("status", "active")
+        .or(`delivering_until.is.null,delivering_until.lt.${now.toISOString()}`)
+        .select("person_id"),
+    ) as unknown[];
+    return rows.length > 0;
+  }
+  const r = await mutate((l) => {
+    const c = l.connections?.find((x) => x.person_id === personId && x.app === appId && x.status === "active");
+    if (!c || (c.delivering_until && c.delivering_until > now.toISOString())) return "busy";
+    c.delivering_until = until;
+  });
+  return r !== "busy";
+}
+
+async function release(personId: string, appId: string) {
+  const db = serviceClient();
+  if (db) {
+    must(await db.from("connections").update({ delivering_until: null }).eq("person_id", personId).eq("app", appId));
+    return;
+  }
+  await mutate((l) => {
+    const c = l.connections?.find((x) => x.person_id === personId && x.app === appId);
+    if (c) c.delivering_until = null;
+  });
+}
+
+/**
+ * Sends what's due. Called after each action and by the daily cron. Each member's
+ * events go one at a time, oldest first; if one has to wait for a retry, the ones
+ * after it wait too, so the app sees them in order.
+ */
 export async function deliverPending(personId?: string, limit = 100): Promise<{ sent: number; failed: number; retrying: number }> {
   const app = appConfig();
   const out = { sent: 0, failed: 0, retrying: 0 };
   if (!app) return out;
   const due = await pendingEvents(app.id, personId, limit);
-  const conns = new Map<string, Connection | null>();
-  for (const ev of due) {
-    if (!conns.has(ev.person_id)) conns.set(ev.person_id, await getConnection(ev.person_id, app.id));
-    const conn = conns.get(ev.person_id);
-    if (!conn || conn.status !== "active") continue;
-    const token = openToken(app, conn.token_enc);
-    if (!token) {
-      await updateConnection(ev.person_id, app.id, { status: "needs_reconnect" });
-      conns.set(ev.person_id, { ...conn, status: "needs_reconnect" });
-      continue;
-    }
-    const body = JSON.stringify(ev.payload);
-    const { ts, sig } = sign(app, body);
-    let status = 0;
-    let error: string | null = null;
+  const byPerson = new Map<string, SentEvent[]>();
+  for (const ev of due) byPerson.set(ev.person_id, [...(byPerson.get(ev.person_id) ?? []), ev]);
+  for (const [pid, events] of byPerson) {
+    if (!(await claim(pid, app.id))) continue; // someone else is sending for this member right now
     try {
-      const res = await fetch(app.eventsUrl, {
-        method: "POST",
-        headers: {
-          Authorization: `Bearer ${token}`,
-          "Content-Type": "application/json",
-          "X-ReadUpstream-Event": ev.type,
-          "X-ReadUpstream-Delivery": ev.id,
-          "X-ReadUpstream-Timestamp": String(ts),
-          "X-ReadUpstream-Signature": sig,
-        },
-        body,
-        signal: AbortSignal.timeout(10_000),
-      });
-      status = res.status;
-      if (!res.ok) error = `HTTP ${res.status}`;
-    } catch (e) {
-      error = e instanceof Error ? e.message.slice(0, 200) : "Network error";
+      const r = await deliverFor(app, pid, events);
+      out.sent += r.sent;
+      out.failed += r.failed;
+      out.retrying += r.retrying;
+      // More may have queued while we were sending.
+      if (r.drained) {
+        const more = await pendingEvents(app.id, pid, limit);
+        if (more.length) {
+          const r2 = await deliverFor(app, pid, more);
+          out.sent += r2.sent;
+          out.failed += r2.failed;
+          out.retrying += r2.retrying;
+        }
+      }
+    } finally {
+      await release(pid, app.id);
     }
+  }
+  return out;
+}
+
+async function post(app: AppConfig, token: string, ev: SentEvent) {
+  const body = JSON.stringify(ev.payload);
+  const { ts, sig } = sign(app, body);
+  try {
+    const res = await fetch(app.eventsUrl, {
+      method: "POST",
+      headers: {
+        Authorization: `Bearer ${token}`,
+        "Content-Type": "application/json",
+        "X-ReadUpstream-Event": ev.type,
+        "X-ReadUpstream-Delivery": ev.id,
+        "X-ReadUpstream-Timestamp": String(ts),
+        "X-ReadUpstream-Signature": sig,
+      },
+      body,
+      signal: AbortSignal.timeout(10_000),
+    });
+    return {
+      status: res.status,
+      error: res.ok ? null : `HTTP ${res.status}`,
+      retryAfter: Math.min(3600, Number(res.headers.get("retry-after")) || 0),
+    };
+  } catch (e) {
+    return { status: 0, error: e instanceof Error ? e.message.slice(0, 200) : "Network error", retryAfter: 0 };
+  }
+}
+
+async function deliverFor(app: AppConfig, personId: string, events: SentEvent[]) {
+  const out = { sent: 0, failed: 0, retrying: 0, drained: true };
+  const conn = await getConnection(personId, app.id);
+  if (!conn || conn.status !== "active") return { ...out, drained: false };
+  const token = openToken(app, conn.token_enc);
+  if (!token) {
+    await updateConnection(personId, app.id, { status: "needs_reconnect" });
+    return { ...out, drained: false };
+  }
+  for (const ev of events) {
+    if (ev.next_attempt_at > new Date().toISOString()) return { ...out, drained: false }; // still waiting to retry
+    let r = await post(app, token, ev);
+    // The app is busy with this member's previous event: a short wait, then try again.
+    for (let busy = 0; r.status === 429 && r.retryAfter > 0 && r.retryAfter <= 30 && busy < 3; busy++) {
+      await new Promise((ok) => setTimeout(ok, r.retryAfter * 1000));
+      r = await post(app, token, ev);
+    }
+    const { status, error, retryAfter } = r;
     const attempts = ev.attempts + 1;
     if (status >= 200 && status < 300) {
       await markEvent(ev.id, { status: "sent", attempts, sent_at: new Date().toISOString(), last_error: null });
       out.sent++;
-    } else if (status === 401 || status === 403) {
+      continue;
+    }
+    if (status === 401 || status === 403) {
       await markEvent(ev.id, { attempts, last_error: "The app says this link is no longer valid." });
-      await updateConnection(ev.person_id, app.id, { status: "needs_reconnect" });
-      conns.set(ev.person_id, { ...conn, status: "needs_reconnect" });
+      await updateConnection(personId, app.id, { status: "needs_reconnect" });
       out.retrying++;
-    } else if ((status >= 400 && status < 500 && status !== 429) || attempts >= MAX_ATTEMPTS) {
+      return { ...out, drained: false };
+    }
+    if ((status >= 400 && status < 500 && status !== 429) || attempts >= MAX_ATTEMPTS) {
       await markEvent(ev.id, { status: "failed", attempts, last_error: error });
       out.failed++;
-    } else {
-      const wait = BACKOFF_MIN[Math.min(attempts - 1, BACKOFF_MIN.length - 1)] * 60_000;
-      await markEvent(ev.id, { attempts, last_error: error, next_attempt_at: new Date(Date.now() + wait).toISOString() });
-      out.retrying++;
+      continue;
     }
+    // Busy (429), down or slow: wait, and hold this member's later events behind it.
+    const wait = status === 429 && retryAfter ? retryAfter * 1000 : BACKOFF_MIN[Math.min(attempts - 1, BACKOFF_MIN.length - 1)] * 60_000;
+    await markEvent(ev.id, { attempts, last_error: error, next_attempt_at: new Date(Date.now() + wait).toISOString() });
+    out.retrying++;
+    return { ...out, drained: false };
   }
   return out;
 }

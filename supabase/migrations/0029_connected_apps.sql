@@ -11,6 +11,7 @@ create table if not exists public.connections (
   status text not null default 'active' check (status in ('active', 'needs_reconnect')),
   connected_at timestamptz not null default now(),
   backfilled_at timestamptz,
+  delivering_until timestamptz,            -- one sender at a time per link
   primary key (person_id, app)
 );
 
