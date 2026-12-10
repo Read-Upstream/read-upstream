@@ -1,46 +1,55 @@
 {
  "slug": "walden",
  "source": {
-  "name": "HathiTrust",
-  "id": "uc1.c040585795",
-  "title": "Walden /",
-  "url": "https://babel.hathitrust.org/cgi/pt?id=uc1.c040585795",
-  "edition": "1878"
+  "name": "Project Gutenberg",
+  "id": 205,
+  "title": "Walden, and On The Duty Of Civil Disobedience",
+  "url": "https://www.gutenberg.org/ebooks/205"
  },
- "method": "word-counts",
+ "method": "full-text",
  "auto": true,
  "role": "page",
  "label": null,
- "words": 107434,
- "sentences": 4119,
- "pages": 357,
- "hours_silent": 7.2,
- "hours_aloud": 11.9,
+ "words": 116919,
+ "sentences": 3961,
+ "hours_silent": 7.8,
+ "hours_aloud": 13.0,
  "difficulty": {
-  "fk_grade": 10.6,
-  "words_per_sentence": 26.1,
-  "median_sentence": null,
-  "long_sentence_share": null,
-  "syllables_per_word": 1.35
+  "fk_grade": 12.0,
+  "words_per_sentence": 29.5,
+  "median_sentence": 23,
+  "long_sentence_share": 0.232,
+  "syllables_per_word": 1.36
  },
- "dialogue_share": null,
+ "sentence_hist": [
+  0.0235,
+  0.1308,
+  0.1439,
+  0.1363,
+  0.1121,
+  0.0995,
+  0.1315,
+  0.0843,
+  0.1381
+ ],
+ "dialogue_share": 0.044,
  "generated": "2026-12-10",
  "vocabulary": {
-  "unique_words": 10811,
-  "ttr_1000": 0.447,
-  "rare_share": 0.036,
+  "unique_words": 11097,
+  "ttr_1000": 0.446,
+  "rare_share": 0.0345,
   "distinctive": [
    {
     "w": "townsmen",
-    "n": 13
+    "n": 16
+   },
+   {
+    "w": "perchance",
+    "n": 39
    },
    {
     "w": "muskrats",
     "n": 8
-   },
-   {
-    "w": "perchance",
-    "n": 35
    },
    {
     "w": "woodchucks",
@@ -48,7 +57,7 @@
    },
    {
     "w": "pickerel",
-    "n": 11
+    "n": 12
    },
    {
     "w": "hoeing",
@@ -59,8 +68,20 @@
     "n": 12
    },
    {
+    "w": "endeavoring",
+    "n": 8
+   },
+   {
     "w": "thither",
     "n": 13
+   },
+   {
+    "w": "meanness",
+    "n": 8
+   },
+   {
+    "w": "fain",
+    "n": 9
    },
    {
     "w": "dwelt",
@@ -68,7 +89,7 @@
    },
    {
     "w": "pond",
-    "n": 201
+    "n": 203
    },
    {
     "w": "plastering",
@@ -103,34 +124,22 @@
     "n": 27
    },
    {
+    "w": "ponds",
+    "n": 25
+   },
+   {
     "w": "nearer",
     "n": 20
    },
    {
-    "w": "ponds",
-    "n": 24
-   },
-   {
-    "w": "hearth",
-    "n": 10
-   },
-   {
-    "w": "traveller",
-    "n": 24
-   },
-   {
     "w": "haste",
-    "n": 18
-   },
-   {
-    "w": "stumps",
-    "n": 10
+    "n": 19
    }
   ],
   "words_to_know": [
    {
     "w": "perchance",
-    "n": 35
+    "n": 39
    },
    {
     "w": "perch",
@@ -145,12 +154,12 @@
     "n": 12
    },
    {
-    "w": "hoeing",
+    "w": "pickerel",
     "n": 12
    },
    {
-    "w": "pickerel",
-    "n": 11
+    "w": "hoeing",
+    "n": 12
    },
    {
     "w": "partridge",
@@ -158,6 +167,10 @@
    },
    {
     "w": "stumps",
+    "n": 10
+   },
+   {
+    "w": "serene",
     "n": 10
    },
    {
@@ -177,14 +190,6 @@
     "n": 10
    },
    {
-    "w": "serene",
-    "n": 9
-   },
-   {
-    "w": "plough",
-    "n": 9
-   },
-   {
     "w": "manure",
     "n": 9
    },
@@ -194,6 +199,10 @@
    },
    {
     "w": "pastures",
+    "n": 8
+   },
+   {
+    "w": "meanness",
     "n": 8
    },
    {
@@ -210,6 +219,10 @@
    },
    {
     "w": "fable",
+    "n": 8
+   },
+   {
+    "w": "endeavoring",
     "n": 8
    },
    {
@@ -233,128 +246,137 @@
     "n": 7
    },
    {
-    "w": "necessaries",
+    "w": "superfluous",
     "n": 7
    },
    {
-    "w": "meanness",
+    "w": "rafters",
     "n": 7
    },
    {
-    "w": "endeavoring",
-    "n": 7
-   },
-   {
-    "w": "coves",
+    "w": "plough",
     "n": 7
    }
   ]
  },
+ "chapters": [
+  {
+   "n": 1,
+   "label": "Whole book",
+   "title": null,
+   "words": 116919,
+   "aloud_min": 779,
+   "silent_min": 468
+  }
+ ],
+ "first_line": "Economy Where I Lived, and What I Lived For Reading Sounds Solitude Visitors The Bean-Field The Village The Ponds Baker Farm Higher Laws Brute Neighbors House-Warming Former Inhabitants and Winter Visitors Winter Animals The Pond in Winter Spring Conclusion",
  "arc": {
   "points": [
-   -0.329,
-   -0.352,
-   -0.346,
-   -0.311,
-   -0.31,
-   -0.268,
-   -0.337,
-   -0.318,
-   -0.27,
-   -0.227,
-   -0.047,
-   0.136,
-   0.259,
-   0.461,
+   -0.628,
+   -0.679,
+   -0.628,
+   -0.644,
+   -0.614,
+   -0.573,
+   -0.565,
+   -0.497,
+   -0.467,
+   -0.325,
+   -0.152,
+   -0.037,
+   0.147,
+   0.261,
+   0.449,
+   0.702,
+   0.847,
+   0.964,
+   1.039,
+   1.142,
+   1.249,
+   1.429,
+   1.61,
+   1.678,
+   1.686,
+   1.713,
+   1.736,
+   1.736,
+   1.692,
+   1.568,
+   1.305,
+   1.06,
+   0.865,
+   0.677,
+   0.568,
+   0.529,
+   0.523,
+   0.526,
+   0.58,
    0.633,
-   0.848,
-   1.043,
-   1.206,
-   1.358,
-   1.357,
-   1.348,
-   1.394,
-   1.385,
-   1.51,
-   1.663,
-   1.728,
-   1.776,
-   1.781,
-   1.828,
-   1.845,
-   1.79,
-   1.681,
-   1.402,
-   1.026,
-   0.656,
-   0.312,
-   0.018,
-   -0.217,
-   -0.403,
-   -0.519,
-   -0.54,
-   -0.461,
-   -0.365,
-   -0.264,
-   -0.116,
-   0.018,
-   0.051,
-   0.102,
-   0.167,
-   0.163,
-   0.102,
-   0.139,
-   0.271,
-   0.29,
-   0.253,
-   0.259,
-   0.165,
-   0.05,
-   -0.09,
-   -0.173,
-   -0.363,
-   -0.694,
-   -0.945,
-   -1.071,
-   -1.12,
-   -1.124,
-   -1.131,
-   -1.023,
-   -0.977,
-   -0.962,
+   0.727,
+   0.795,
+   0.816,
+   0.816,
+   0.777,
+   0.712,
+   0.596,
+   0.513,
+   0.469,
+   0.35,
+   0.241,
+   0.202,
+   0.13,
+   0.037,
+   -0.053,
+   -0.159,
+   -0.288,
+   -0.366,
+   -0.328,
+   -0.256,
+   -0.163,
+   -0.07,
+   0.041,
+   0.069,
+   0.184,
+   0.292,
+   0.325,
+   0.206,
+   -0.039,
+   -0.391,
+   -0.715,
+   -1.052,
+   -1.241,
+   -1.37,
+   -1.486,
+   -1.522,
+   -1.461,
+   -1.215,
    -0.848,
-   -0.762,
-   -0.754,
-   -0.899,
-   -1.088,
-   -1.383,
-   -1.727,
-   -1.98,
-   -2.047,
-   -2.113,
-   -2.122,
-   -2.121,
-   -2.001,
-   -1.725,
-   -1.234,
-   -0.734,
-   -0.312,
-   -0.021,
-   0.245,
-   0.415,
-   0.577,
-   0.802,
-   0.894,
-   0.805,
-   0.675,
-   0.569,
-   0.531,
-   0.491,
-   0.511,
-   0.557
+   -0.534,
+   -0.192,
+   0.08,
+   0.214,
+   0.39,
+   0.469,
+   0.499,
+   0.34,
+   0.042,
+   -0.221,
+   -0.517,
+   -0.836,
+   -1.079,
+   -1.441,
+   -1.79,
+   -2.104,
+   -2.211,
+   -2.269,
+   -2.343,
+   -2.413,
+   -2.46
   ],
-  "chapter_marks": [],
-  "method": "VADER word sentiment on each page's word counts (no text), 100 equal slices, smoothed, z-scored"
+  "chapter_marks": [
+   0.0
+  ],
+  "method": "VADER sentence sentiment, 100 equal slices, smoothed, z-scored"
  },
  "cast": {
   "nodes": [
@@ -363,33 +385,15 @@
     "mentions": 82,
     "first_chapter": 1,
     "by_chapter": [
-     3,
-     1,
-     0,
-     2,
-     4,
-     25,
-     3,
-     11,
-     26,
-     7
+     82
     ]
    },
    {
     "id": "Concord",
-    "mentions": 42,
+    "mentions": 43,
     "first_chapter": 1,
     "by_chapter": [
-     4,
-     4,
-     5,
-     7,
-     0,
-     7,
-     3,
-     5,
-     6,
-     1
+     43
     ]
    },
    {
@@ -397,16 +401,7 @@
     "mentions": 34,
     "first_chapter": 1,
     "by_chapter": [
-     3,
-     5,
-     4,
-     6,
-     1,
-     0,
-     3,
-     3,
-     2,
-     7
+     34
     ]
    }
   ],
@@ -414,15 +409,19 @@
    {
     "a": "Concord",
     "b": "Walden",
-    "w": 9
+    "w": 11
+   },
+   {
+    "a": "Concord",
+    "b": "England",
+    "w": 4
    },
    {
     "a": "England",
     "b": "Walden",
-    "w": 4
+    "w": 2
    }
   ],
-  "slices": 10,
-  "method": "The most-named proper nouns in HathiTrust's per-page word counts (can include places). Two are linked when named on the same page 3+ times. Columns are tenths of the book."
+  "method": "Name mentions; two characters are linked when named in the same paragraph (2+ times). Names found automatically: the most-named capitalised words, which can include places."
  }
 }

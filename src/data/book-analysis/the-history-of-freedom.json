@@ -1,0 +1,1283 @@
+{
+ "slug": "the-history-of-freedom",
+ "source": {
+  "name": "Project Gutenberg",
+  "id": 31278,
+  "title": "The History of Freedom, and Other Essays",
+  "url": "https://www.gutenberg.org/ebooks/31278"
+ },
+ "method": "full-text",
+ "auto": true,
+ "role": "page",
+ "label": null,
+ "words": 233896,
+ "sentences": 7653,
+ "hours_silent": 15.6,
+ "hours_aloud": 26.0,
+ "difficulty": {
+  "fk_grade": 15.6,
+  "words_per_sentence": 30.6,
+  "median_sentence": 25,
+  "long_sentence_share": 0.21,
+  "syllables_per_word": 1.63
+ },
+ "sentence_hist": [
+  0.0481,
+  0.0764,
+  0.1194,
+  0.1397,
+  0.1358,
+  0.1179,
+  0.1652,
+  0.0911,
+  0.1065
+ ],
+ "dialogue_share": 0.085,
+ "generated": "2026-12-10",
+ "vocabulary": {
+  "unique_words": 20634,
+  "ttr_1000": 0.475,
+  "rare_share": 0.0674,
+  "distinctive": [
+   {
+    "w": "ultramontane",
+    "n": 23
+   },
+   {
+    "w": "etiam",
+    "n": 36
+   },
+   {
+    "w": "ceste",
+    "n": 10
+   },
+   {
+    "w": "quidem",
+    "n": 15
+   },
+   {
+    "w": "esset",
+    "n": 8
+   },
+   {
+    "w": "eorum",
+    "n": 12
+   },
+   {
+    "w": "fidem",
+    "n": 9
+   },
+   {
+    "w": "religionis",
+    "n": 8
+   },
+   {
+    "w": "tamen",
+    "n": 15
+   },
+   {
+    "w": "aliis",
+    "n": 8
+   },
+   {
+    "w": "potest",
+    "n": 12
+   },
+   {
+    "w": "illud",
+    "n": 10
+   },
+   {
+    "w": "sondern",
+    "n": 10
+   },
+   {
+    "w": "homines",
+    "n": 9
+   },
+   {
+    "w": "divines",
+    "n": 83
+   },
+   {
+    "w": "ejus",
+    "n": 10
+   },
+   {
+    "w": "quibus",
+    "n": 12
+   },
+   {
+    "w": "infallibility",
+    "n": 105
+   },
+   {
+    "w": "neque",
+    "n": 10
+   },
+   {
+    "w": "igitur",
+    "n": 13
+   },
+   {
+    "w": "autem",
+    "n": 15
+   },
+   {
+    "w": "religione",
+    "n": 9
+   },
+   {
+    "w": "fuer",
+    "n": 17
+   },
+   {
+    "w": "enim",
+    "n": 22
+   }
+  ],
+  "words_to_know": [
+   {
+    "w": "infallibility",
+    "n": 105
+   },
+   {
+    "w": "divines",
+    "n": 83
+   },
+   {
+    "w": "toleration",
+    "n": 79
+   },
+   {
+    "w": "doctrines",
+    "n": 67
+   },
+   {
+    "w": "dogma",
+    "n": 66
+   },
+   {
+    "w": "despotism",
+    "n": 61
+   },
+   {
+    "w": "heretics",
+    "n": 57
+   },
+   {
+    "w": "mediaeval",
+    "n": 53
+   },
+   {
+    "w": "reformers",
+    "n": 49
+   },
+   {
+    "w": "absolutism",
+    "n": 46
+   },
+   {
+    "w": "nicht",
+    "n": 42
+   },
+   {
+    "w": "aristocracy",
+    "n": 42
+   },
+   {
+    "w": "sects",
+    "n": 38
+   },
+   {
+    "w": "dogmatic",
+    "n": 38
+   },
+   {
+    "w": "episcopate",
+    "n": 37
+   },
+   {
+    "w": "massacres",
+    "n": 32
+   },
+   {
+    "w": "decrees",
+    "n": 29
+   },
+   {
+    "w": "infallible",
+    "n": 26
+   },
+   {
+    "w": "censure",
+    "n": 25
+   },
+   {
+    "w": "adversaries",
+    "n": 24
+   },
+   {
+    "w": "statesmen",
+    "n": 23
+   },
+   {
+    "w": "excommunication",
+    "n": 23
+   },
+   {
+    "w": "prelates",
+    "n": 22
+   },
+   {
+    "w": "reproach",
+    "n": 21
+   },
+   {
+    "w": "despotic",
+    "n": 21
+   },
+   {
+    "w": "antagonism",
+    "n": 21
+   },
+   {
+    "w": "schism",
+    "n": 20
+   },
+   {
+    "w": "prerogative",
+    "n": 19
+   },
+   {
+    "w": "heretic",
+    "n": 19
+   },
+   {
+    "w": "expediency",
+    "n": 19
+   }
+  ]
+ },
+ "chapters": [
+  {
+   "n": 1,
+   "label": "I",
+   "title": "THE HISTORY OF FREEDOM IN ANTIQUITY[2]",
+   "words": 10163,
+   "aloud_min": 68,
+   "silent_min": 41
+  },
+  {
+   "n": 2,
+   "label": "II",
+   "title": "THE HISTORY OF FREEDOM IN CHRISTIANITY[3]",
+   "words": 10811,
+   "aloud_min": 72,
+   "silent_min": 43
+  },
+  {
+   "n": 3,
+   "label": "III",
+   "title": "SIR ERSKINE MAY'S DEMOCRACY IN EUROPE[5]",
+   "words": 13638,
+   "aloud_min": 91,
+   "silent_min": 55
+  },
+  {
+   "n": 4,
+   "label": "IV",
+   "title": "THE MASSACRE OF ST. BARTHOLOMEW[6]",
+   "words": 19830,
+   "aloud_min": 132,
+   "silent_min": 79
+  },
+  {
+   "n": 5,
+   "label": "V",
+   "title": "THE PROTESTANT THEORY OF PERSECUTION[193]",
+   "words": 15811,
+   "aloud_min": 105,
+   "silent_min": 63
+  },
+  {
+   "n": 6,
+   "label": "VI",
+   "title": "POLITICAL THOUGHTS ON THE CHURCH[300]",
+   "words": 8486,
+   "aloud_min": 57,
+   "silent_min": 34
+  },
+  {
+   "n": 7,
+   "label": "VII",
+   "title": null,
+   "words": 6727,
+   "aloud_min": 45,
+   "silent_min": 27
+  },
+  {
+   "n": 8,
+   "label": "VIII",
+   "title": "MR. GOLDWIN SMITH'S IRISH HISTORY[322]",
+   "words": 13501,
+   "aloud_min": 90,
+   "silent_min": 54
+  },
+  {
+   "n": 9,
+   "label": "IX",
+   "title": "NATIONALITY[326]",
+   "words": 10762,
+   "aloud_min": 72,
+   "silent_min": 43
+  },
+  {
+   "n": 10,
+   "label": "X",
+   "title": "DOeLLINGER ON THE TEMPORAL POWER[334]",
+   "words": 28065,
+   "aloud_min": 187,
+   "silent_min": 112
+  },
+  {
+   "n": 11,
+   "label": "XI",
+   "title": "DOeLLINGER'S HISTORICAL WORK[338]",
+   "words": 21399,
+   "aloud_min": 143,
+   "silent_min": 86
+  },
+  {
+   "n": 12,
+   "label": "XII",
+   "title": "CARDINAL WISEMAN AND THE HOME AND FOREIGN REVIEW[339]",
+   "words": 8859,
+   "aloud_min": 59,
+   "silent_min": 35
+  },
+  {
+   "n": 13,
+   "label": "XIII",
+   "title": "CONFLICTS WITH ROME[340]",
+   "words": 10832,
+   "aloud_min": 72,
+   "silent_min": 43
+  },
+  {
+   "n": 14,
+   "label": "XIV",
+   "title": "THE VATICAN COUNCIL[370]",
+   "words": 21933,
+   "aloud_min": 146,
+   "silent_min": 88
+  },
+  {
+   "n": 15,
+   "label": "XV",
+   "title": null,
+   "words": 8336,
+   "aloud_min": 56,
+   "silent_min": 33
+  },
+  {
+   "n": 16,
+   "label": "XVI",
+   "title": "THE AMERICAN COMMONWEALTH. By JAMES BRYCE[402]",
+   "words": 4567,
+   "aloud_min": 30,
+   "silent_min": 18
+  },
+  {
+   "n": 17,
+   "label": "XVII",
+   "title": null,
+   "words": 20176,
+   "aloud_min": 135,
+   "silent_min": 81
+  }
+ ],
+ "first_line": "Liberty, next to religion, has been the motive of good deeds and the common pretext of crime, from the sowing of the seed at Athens, two thousand four hundred and sixty years ago, until the ripened harvest was gathered by men of our race.",
+ "arc": {
+  "points": [
+   0.317,
+   0.296,
+   0.289,
+   0.282,
+   0.256,
+   0.204,
+   0.144,
+   0.092,
+   0.044,
+   -0.018,
+   -0.068,
+   -0.142,
+   -0.237,
+   -0.322,
+   -0.407,
+   -0.47,
+   -0.526,
+   -0.598,
+   -0.678,
+   -0.773,
+   -0.843,
+   -0.886,
+   -0.901,
+   -0.906,
+   -0.911,
+   -0.907,
+   -0.883,
+   -0.824,
+   -0.762,
+   -0.691,
+   -0.618,
+   -0.577,
+   -0.541,
+   -0.526,
+   -0.53,
+   -0.534,
+   -0.557,
+   -0.545,
+   -0.555,
+   -0.577,
+   -0.565,
+   -0.548,
+   -0.514,
+   -0.463,
+   -0.41,
+   -0.351,
+   -0.334,
+   -0.309,
+   -0.267,
+   -0.252,
+   -0.227,
+   -0.206,
+   -0.176,
+   -0.148,
+   -0.111,
+   -0.057,
+   -0.008,
+   0.022,
+   0.057,
+   0.067,
+   0.075,
+   0.046,
+   0.016,
+   -0.043,
+   -0.115,
+   -0.182,
+   -0.238,
+   -0.274,
+   -0.29,
+   -0.298,
+   -0.269,
+   -0.255,
+   -0.234,
+   -0.192,
+   -0.147,
+   -0.121,
+   -0.126,
+   -0.155,
+   -0.204,
+   -0.278,
+   -0.352,
+   -0.409,
+   -0.477,
+   -0.542,
+   -0.577,
+   -0.515,
+   -0.348,
+   -0.145,
+   0.148,
+   0.54,
+   0.999,
+   1.445,
+   1.924,
+   2.447,
+   2.857,
+   3.13,
+   3.362,
+   3.56,
+   3.689,
+   3.739
+  ],
+  "chapter_marks": [
+   0.0,
+   4.35,
+   8.97,
+   14.8,
+   23.28,
+   30.04,
+   33.66,
+   36.54,
+   42.31,
+   46.91,
+   58.91,
+   68.06,
+   71.85,
+   76.48,
+   85.86,
+   89.42,
+   91.37
+  ],
+  "method": "VADER sentence sentiment, 100 equal slices, smoothed, z-scored"
+ },
+ "cast": {
+  "nodes": [
+   {
+    "id": "Footnote",
+    "mentions": 403,
+    "first_chapter": 1,
+    "by_chapter": [
+     1,
+     2,
+     1,
+     187,
+     107,
+     22,
+     0,
+     4,
+     8,
+     4,
+     1,
+     1,
+     30,
+     31,
+     1,
+     1,
+     2
+    ]
+   },
+   {
+    "id": "Rome",
+    "mentions": 294,
+    "first_chapter": 1,
+    "by_chapter": [
+     9,
+     6,
+     13,
+     55,
+     3,
+     6,
+     3,
+     1,
+     4,
+     27,
+     31,
+     5,
+     21,
+     74,
+     11,
+     0,
+     25
+    ]
+   },
+   {
+    "id": "Catholic",
+    "mentions": 278,
+    "first_chapter": 2,
+    "by_chapter": [
+     0,
+     2,
+     2,
+     12,
+     24,
+     28,
+     3,
+     27,
+     3,
+     60,
+     19,
+     24,
+     33,
+     22,
+     1,
+     0,
+     18
+    ]
+   },
+   {
+    "id": "Doellinger",
+    "mentions": 264,
+    "first_chapter": 5,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     0,
+     1,
+     0,
+     0,
+     0,
+     0,
+     17,
+     74,
+     0,
+     0,
+     5,
+     0,
+     0,
+     167
+    ]
+   },
+   {
+    "id": "France",
+    "mentions": 243,
+    "first_chapter": 1,
+    "by_chapter": [
+     2,
+     16,
+     19,
+     58,
+     2,
+     7,
+     2,
+     18,
+     17,
+     15,
+     10,
+     1,
+     7,
+     10,
+     5,
+     1,
+     53
+    ]
+   },
+   {
+    "id": "Catholics",
+    "mentions": 181,
+    "first_chapter": 2,
+    "by_chapter": [
+     0,
+     4,
+     1,
+     27,
+     26,
+     8,
+     1,
+     12,
+     0,
+     23,
+     10,
+     14,
+     19,
+     20,
+     2,
+     0,
+     14
+    ]
+   },
+   {
+    "id": "Protestant",
+    "mentions": 165,
+    "first_chapter": 2,
+    "by_chapter": [
+     0,
+     6,
+     0,
+     14,
+     30,
+     11,
+     0,
+     22,
+     1,
+     42,
+     9,
+     6,
+     1,
+     4,
+     0,
+     0,
+     19
+    ]
+   },
+   {
+    "id": "Roman",
+    "mentions": 155,
+    "first_chapter": 1,
+    "by_chapter": [
+     10,
+     4,
+     10,
+     2,
+     0,
+     12,
+     2,
+     7,
+     4,
+     31,
+     13,
+     0,
+     14,
+     27,
+     2,
+     0,
+     17
+    ]
+   },
+   {
+    "id": "Charles",
+    "mentions": 137,
+    "first_chapter": 1,
+    "by_chapter": [
+     2,
+     8,
+     5,
+     69,
+     0,
+     1,
+     0,
+     0,
+     2,
+     1,
+     1,
+     0,
+     0,
+     0,
+     1,
+     0,
+     47
+    ]
+   },
+   {
+    "id": "Protestants",
+    "mentions": 120,
+    "first_chapter": 2,
+    "by_chapter": [
+     0,
+     2,
+     1,
+     23,
+     20,
+     1,
+     1,
+     7,
+     0,
+     26,
+     12,
+     3,
+     2,
+     7,
+     2,
+     0,
+     13
+    ]
+   },
+   {
+    "id": "Machiavelli",
+    "mentions": 109,
+    "first_chapter": 2,
+    "by_chapter": [
+     0,
+     5,
+     0,
+     1,
+     0,
+     0,
+     35,
+     0,
+     0,
+     1,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     67
+    ]
+   },
+   {
+    "id": "England",
+    "mentions": 95,
+    "first_chapter": 1,
+    "by_chapter": [
+     2,
+     16,
+     10,
+     4,
+     2,
+     8,
+     0,
+     6,
+     7,
+     7,
+     6,
+     4,
+     0,
+     4,
+     0,
+     0,
+     19
+    ]
+   },
+   {
+    "id": "Vatican",
+    "mentions": 94,
+    "first_chapter": 4,
+    "by_chapter": [
+     0,
+     0,
+     0,
+     1,
+     0,
+     0,
+     0,
+     0,
+     0,
+     1,
+     3,
+     0,
+     0,
+     5,
+     0,
+     0,
+     84
+    ]
+   },
+   {
+    "id": "Europe",
+    "mentions": 94,
+    "first_chapter": 1,
+    "by_chapter": [
+     3,
+     9,
+     10,
+     3,
+     3,
+     6,
+     3,
+     7,
+     8,
+     23,
+     1,
+     1,
+     1,
+     3,
+     2,
+     0,
+     11
+    ]
+   }
+  ],
+  "edges": [
+   {
+    "a": "Catholic",
+    "b": "Protestant",
+    "w": 66
+   },
+   {
+    "a": "Catholic",
+    "b": "Catholics",
+    "w": 57
+   },
+   {
+    "a": "Catholic",
+    "b": "Rome",
+    "w": 54
+   },
+   {
+    "a": "Roman",
+    "b": "Rome",
+    "w": 48
+   },
+   {
+    "a": "Catholics",
+    "b": "Protestants",
+    "w": 47
+   },
+   {
+    "a": "France",
+    "b": "Rome",
+    "w": 42
+   },
+   {
+    "a": "Catholics",
+    "b": "Rome",
+    "w": 41
+   },
+   {
+    "a": "Protestant",
+    "b": "Protestants",
+    "w": 36
+   },
+   {
+    "a": "Catholics",
+    "b": "Protestant",
+    "w": 35
+   },
+   {
+    "a": "Catholic",
+    "b": "Protestants",
+    "w": 33
+   },
+   {
+    "a": "Charles",
+    "b": "France",
+    "w": 31
+   },
+   {
+    "a": "Catholics",
+    "b": "France",
+    "w": 31
+   },
+   {
+    "a": "Charles",
+    "b": "Footnote",
+    "w": 30
+   },
+   {
+    "a": "Catholic",
+    "b": "France",
+    "w": 28
+   },
+   {
+    "a": "Catholics",
+    "b": "Roman",
+    "w": 28
+   },
+   {
+    "a": "England",
+    "b": "France",
+    "w": 27
+   },
+   {
+    "a": "Catholic",
+    "b": "Roman",
+    "w": 27
+   },
+   {
+    "a": "Charles",
+    "b": "Rome",
+    "w": 26
+   },
+   {
+    "a": "France",
+    "b": "Protestant",
+    "w": 26
+   },
+   {
+    "a": "France",
+    "b": "Protestants",
+    "w": 26
+   },
+   {
+    "a": "Protestants",
+    "b": "Rome",
+    "w": 26
+   },
+   {
+    "a": "Doellinger",
+    "b": "Rome",
+    "w": 25
+   },
+   {
+    "a": "Protestant",
+    "b": "Rome",
+    "w": 24
+   },
+   {
+    "a": "Catholic",
+    "b": "Europe",
+    "w": 24
+   },
+   {
+    "a": "Catholic",
+    "b": "England",
+    "w": 21
+   },
+   {
+    "a": "France",
+    "b": "Roman",
+    "w": 20
+   },
+   {
+    "a": "England",
+    "b": "Europe",
+    "w": 19
+   },
+   {
+    "a": "Catholic",
+    "b": "Doellinger",
+    "w": 19
+   },
+   {
+    "a": "Europe",
+    "b": "France",
+    "w": 18
+   },
+   {
+    "a": "Catholics",
+    "b": "England",
+    "w": 18
+   },
+   {
+    "a": "Doellinger",
+    "b": "France",
+    "w": 18
+   },
+   {
+    "a": "Charles",
+    "b": "Protestants",
+    "w": 17
+   },
+   {
+    "a": "Catholics",
+    "b": "Doellinger",
+    "w": 17
+   },
+   {
+    "a": "Europe",
+    "b": "Roman",
+    "w": 16
+   },
+   {
+    "a": "Catholics",
+    "b": "Charles",
+    "w": 16
+   },
+   {
+    "a": "Doellinger",
+    "b": "Protestant",
+    "w": 16
+   },
+   {
+    "a": "Doellinger",
+    "b": "Vatican",
+    "w": 16
+   },
+   {
+    "a": "Europe",
+    "b": "Rome",
+    "w": 15
+   },
+   {
+    "a": "Charles",
+    "b": "Protestant",
+    "w": 15
+   },
+   {
+    "a": "England",
+    "b": "Protestant",
+    "w": 15
+   },
+   {
+    "a": "Footnote",
+    "b": "Rome",
+    "w": 15
+   },
+   {
+    "a": "Doellinger",
+    "b": "Roman",
+    "w": 14
+   },
+   {
+    "a": "England",
+    "b": "Roman",
+    "w": 13
+   },
+   {
+    "a": "England",
+    "b": "Protestants",
+    "w": 13
+   },
+   {
+    "a": "Europe",
+    "b": "Protestant",
+    "w": 13
+   },
+   {
+    "a": "Charles",
+    "b": "England",
+    "w": 13
+   },
+   {
+    "a": "England",
+    "b": "Rome",
+    "w": 12
+   },
+   {
+    "a": "Catholics",
+    "b": "Europe",
+    "w": 11
+   },
+   {
+    "a": "Protestants",
+    "b": "Roman",
+    "w": 10
+   },
+   {
+    "a": "Doellinger",
+    "b": "Protestants",
+    "w": 10
+   },
+   {
+    "a": "Europe",
+    "b": "Protestants",
+    "w": 9
+   },
+   {
+    "a": "Protestant",
+    "b": "Roman",
+    "w": 9
+   },
+   {
+    "a": "Catholic",
+    "b": "Charles",
+    "w": 8
+   },
+   {
+    "a": "Doellinger",
+    "b": "England",
+    "w": 8
+   },
+   {
+    "a": "Doellinger",
+    "b": "Machiavelli",
+    "w": 8
+   },
+   {
+    "a": "France",
+    "b": "Machiavelli",
+    "w": 7
+   },
+   {
+    "a": "Rome",
+    "b": "Vatican",
+    "w": 6
+   },
+   {
+    "a": "France",
+    "b": "Vatican",
+    "w": 5
+   },
+   {
+    "a": "Footnote",
+    "b": "France",
+    "w": 5
+   },
+   {
+    "a": "Doellinger",
+    "b": "Europe",
+    "w": 5
+   },
+   {
+    "a": "Catholics",
+    "b": "Machiavelli",
+    "w": 4
+   },
+   {
+    "a": "Roman",
+    "b": "Vatican",
+    "w": 4
+   },
+   {
+    "a": "Footnote",
+    "b": "Protestants",
+    "w": 4
+   },
+   {
+    "a": "Machiavelli",
+    "b": "Rome",
+    "w": 4
+   },
+   {
+    "a": "Charles",
+    "b": "Doellinger",
+    "w": 4
+   },
+   {
+    "a": "Charles",
+    "b": "Machiavelli",
+    "w": 3
+   },
+   {
+    "a": "Europe",
+    "b": "Machiavelli",
+    "w": 3
+   },
+   {
+    "a": "Charles",
+    "b": "Vatican",
+    "w": 3
+   },
+   {
+    "a": "England",
+    "b": "Vatican",
+    "w": 3
+   },
+   {
+    "a": "Catholic",
+    "b": "Footnote",
+    "w": 3
+   },
+   {
+    "a": "Catholic",
+    "b": "Machiavelli",
+    "w": 3
+   },
+   {
+    "a": "Machiavelli",
+    "b": "Roman",
+    "w": 3
+   },
+   {
+    "a": "Protestants",
+    "b": "Vatican",
+    "w": 3
+   },
+   {
+    "a": "Machiavelli",
+    "b": "Protestant",
+    "w": 2
+   },
+   {
+    "a": "Charles",
+    "b": "Europe",
+    "w": 2
+   },
+   {
+    "a": "Charles",
+    "b": "Roman",
+    "w": 2
+   },
+   {
+    "a": "Europe",
+    "b": "Vatican",
+    "w": 2
+   },
+   {
+    "a": "England",
+    "b": "Machiavelli",
+    "w": 2
+   },
+   {
+    "a": "Footnote",
+    "b": "Protestant",
+    "w": 2
+   },
+   {
+    "a": "Catholics",
+    "b": "Footnote",
+    "w": 2
+   },
+   {
+    "a": "Catholic",
+    "b": "Vatican",
+    "w": 2
+   },
+   {
+    "a": "Catholics",
+    "b": "Vatican",
+    "w": 2
+   },
+   {
+    "a": "Machiavelli",
+    "b": "Vatican",
+    "w": 2
+   }
+  ],
+  "method": "Name mentions; two characters are linked when named in the same paragraph (2+ times). Names found automatically: the most-named capitalised words, which can include places."
+ }
+}

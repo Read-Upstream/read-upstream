@@ -1,848 +1,608 @@
 {
  "slug": "buddenbrooks",
  "source": {
-  "name": "HathiTrust",
-  "id": "mdp.39076006301159",
-  "title": "Buddenbrooks; translated by H.T. Lowe-Porter.",
-  "url": "https://babel.hathitrust.org/cgi/pt?id=mdp.39076006301159",
-  "edition": "1930"
+  "name": "Project Gutenberg",
+  "id": 72961,
+  "title": "Buddenbrooks, volume 1 of 2",
+  "url": "https://www.gutenberg.org/ebooks/72961"
  },
- "method": "word-counts",
+ "method": "full-text",
  "auto": true,
  "role": "page",
  "label": null,
- "words": 233868,
- "sentences": 14144,
- "pages": 752,
- "hours_silent": 15.6,
- "hours_aloud": 26.0,
+ "words": 120465,
+ "sentences": 7146,
+ "hours_silent": 8.0,
+ "hours_aloud": 13.4,
  "difficulty": {
   "fk_grade": 7.1,
-  "words_per_sentence": 16.5,
-  "median_sentence": null,
-  "long_sentence_share": null,
-  "syllables_per_word": 1.37
+  "words_per_sentence": 16.9,
+  "median_sentence": 14.0,
+  "long_sentence_share": 0.058,
+  "syllables_per_word": 1.36
  },
- "dialogue_share": null,
+ "sentence_hist": [
+  0.146,
+  0.2352,
+  0.1837,
+  0.135,
+  0.0964,
+  0.0726,
+  0.077,
+  0.0332,
+  0.0209
+ ],
+ "dialogue_share": 0.339,
  "generated": "2026-12-10",
  "vocabulary": {
-  "unique_words": 13298,
-  "ttr_1000": 0.446,
-  "rare_share": 0.0348,
+  "unique_words": 9402,
+  "ttr_1000": 0.455,
+  "rare_share": 0.0337,
   "distinctive": [
    {
-    "w": "sidewise",
-    "n": 12
-   },
-   {
-    "w": "coverlet",
-    "n": 9
+    "w": "porti",
+    "n": 8
    },
    {
     "w": "thaler",
-    "n": 25
-   },
-   {
-    "w": "pillared",
-    "n": 13
-   },
-   {
-    "w": "moustaches",
-    "n": 32
-   },
-   {
-    "w": "pince",
-    "n": 8
-   },
-   {
-    "w": "harmonium",
-    "n": 15
-   },
-   {
-    "w": "absently",
-    "n": 8
+    "n": 12
    },
    {
     "w": "gaily",
-    "n": 14
-   },
-   {
-    "w": "frightfully",
-    "n": 15
-   },
-   {
-    "w": "granaries",
-    "n": 9
-   },
-   {
-    "w": "stammered",
-    "n": 9
+    "n": 10
    },
    {
     "w": "betrothal",
-    "n": 17
+    "n": 15
    },
    {
-    "w": "murmured",
-    "n": 18
-   },
-   {
-    "w": "trembled",
-    "n": 17
-   },
-   {
-    "w": "frock",
-    "n": 36
-   },
-   {
-    "w": "waistcoat",
-    "n": 21
-   },
-   {
-    "w": "worsted",
-    "n": 12
-   },
-   {
-    "w": "frightful",
-    "n": 25
-   },
-   {
-    "w": "verandah",
-    "n": 16
-   },
-   {
-    "w": "drooping",
+    "w": "gers",
     "n": 14
    },
    {
-    "w": "shrieked",
+    "w": "waistcoat",
+    "n": 18
+   },
+   {
+    "w": "frock",
+    "n": 29
+   },
+   {
+    "w": "verandah",
+    "n": 13
+   },
+   {
+    "w": "trembled",
+    "n": 9
+   },
+   {
+    "w": "whiskers",
+    "n": 21
+   },
+   {
+    "w": "dowry",
+    "n": 24
+   },
+   {
+    "w": "wrinkled",
+    "n": 15
+   },
+   {
+    "w": "flowered",
     "n": 8
    },
    {
-    "w": "imploring",
-    "n": 12
+    "w": "moustache",
+    "n": 19
    },
    {
-    "w": "bier",
+    "w": "mingled",
+    "n": 8
+   },
+   {
+    "w": "handkerchief",
+    "n": 16
+   },
+   {
+    "w": "gilt",
+    "n": 13
+   },
+   {
+    "w": "bowed",
+    "n": 22
+   },
+   {
+    "w": "heartily",
+    "n": 8
+   },
+   {
+    "w": "hurried",
+    "n": 13
+   },
+   {
+    "w": "natured",
     "n": 10
+   },
+   {
+    "w": "lighted",
+    "n": 13
+   },
+   {
+    "w": "flung",
+    "n": 18
+   },
+   {
+    "w": "morrow",
+    "n": 21
    }
   ],
   "words_to_know": [
    {
     "w": "frock",
-    "n": 36
-   },
-   {
-    "w": "trembling",
-    "n": 32
-   },
-   {
-    "w": "moustaches",
-    "n": 32
-   },
-   {
-    "w": "lighted",
     "n": 29
    },
    {
-    "w": "handkerchief",
-    "n": 27
-   },
-   {
     "w": "dowry",
-    "n": 27
-   },
-   {
-    "w": "thaler",
-    "n": 25
-   },
-   {
-    "w": "frightful",
-    "n": 25
-   },
-   {
-    "w": "moustache",
-    "n": 23
+    "n": 24
    },
    {
     "w": "whiskers",
-    "n": 22
-   },
-   {
-    "w": "wrinkled",
     "n": 21
    },
    {
-    "w": "waistcoat",
-    "n": 21
-   },
-   {
-    "w": "hurried",
-    "n": 20
-   },
-   {
-    "w": "odour",
+    "w": "moustache",
     "n": 19
    },
    {
-    "w": "murmured",
+    "w": "waistcoat",
     "n": 18
    },
    {
-    "w": "mingled",
-    "n": 18
-   },
-   {
-    "w": "uttered",
-    "n": 17
-   },
-   {
-    "w": "trembled",
-    "n": 17
-   },
-   {
-    "w": "betrothal",
-    "n": 17
-   },
-   {
-    "w": "verandah",
+    "w": "handkerchief",
     "n": 16
    },
    {
-    "w": "vestibule",
+    "w": "wrinkled",
     "n": 15
+   },
+   {
+    "w": "betrothal",
+    "n": 15
+   },
+   {
+    "w": "verandah",
+    "n": 13
+   },
+   {
+    "w": "lighted",
+    "n": 13
+   },
+   {
+    "w": "hurried",
+    "n": 13
+   },
+   {
+    "w": "trembling",
+    "n": 12
+   },
+   {
+    "w": "thaler",
+    "n": 12
+   },
+   {
+    "w": "uttered",
+    "n": 10
    },
    {
     "w": "sprang",
-    "n": 15
+    "n": 10
    },
    {
-    "w": "sobbed",
-    "n": 15
-   },
-   {
-    "w": "harmonium",
-    "n": 15
-   },
-   {
-    "w": "frightfully",
-    "n": 15
-   },
-   {
-    "w": "agreeable",
-    "n": 15
-   },
-   {
-    "w": "gazing",
-    "n": 14
+    "w": "natured",
+    "n": 10
    },
    {
     "w": "gaily",
-    "n": 14
+    "n": 10
    },
    {
-    "w": "drooping",
-    "n": 14
+    "w": "aristocratic",
+    "n": 10
    },
    {
-    "w": "breathed",
-    "n": 14
+    "w": "trembled",
+    "n": 9
+   },
+   {
+    "w": "sighed",
+    "n": 8
+   },
+   {
+    "w": "shrewd",
+    "n": 8
+   },
+   {
+    "w": "piety",
+    "n": 8
+   },
+   {
+    "w": "mingled",
+    "n": 8
+   },
+   {
+    "w": "heartily",
+    "n": 8
+   },
+   {
+    "w": "flowered",
+    "n": 8
+   },
+   {
+    "w": "sobbed",
+    "n": 7
+   },
+   {
+    "w": "reproach",
+    "n": 7
+   },
+   {
+    "w": "plump",
+    "n": 7
+   },
+   {
+    "w": "murmured",
+    "n": 7
+   },
+   {
+    "w": "governess",
+    "n": 7
    }
   ]
  },
+ "chapters": [
+  {
+   "n": 1,
+   "label": "Whole book",
+   "title": null,
+   "words": 120465,
+   "aloud_min": 803,
+   "silent_min": 482
+  }
+ ],
+ "first_line": "Translated from the German by H.",
  "arc": {
   "points": [
-   1.258,
-   1.207,
-   1.169,
-   1.165,
-   1.151,
-   1.092,
-   1.059,
-   1.014,
-   1.01,
-   1.036,
-   1.073,
-   1.088,
-   1.085,
-   1.105,
-   1.139,
-   1.128,
-   1.083,
-   1.034,
-   0.984,
-   0.865,
-   0.767,
-   0.656,
-   0.496,
-   0.339,
-   0.235,
-   0.193,
-   0.146,
-   0.083,
-   0.147,
-   0.257,
-   0.374,
-   0.531,
-   0.675,
-   0.835,
-   0.965,
-   1.119,
-   1.297,
-   1.364,
-   1.348,
-   1.294,
-   1.212,
-   1.132,
-   0.969,
-   0.813,
-   0.59,
-   0.328,
-   0.116,
-   -0.052,
-   -0.17,
-   -0.218,
-   -0.223,
-   -0.173,
-   -0.179,
-   -0.154,
-   -0.097,
-   -0.032,
-   0.02,
-   0.1,
-   0.097,
-   0.04,
-   -0.038,
-   -0.028,
-   0.025,
-   0.051,
-   0.04,
-   0.008,
+   1.008,
+   0.943,
+   0.871,
+   0.792,
+   0.721,
+   0.677,
+   0.677,
+   0.535,
+   0.358,
+   0.202,
+   0.135,
+   0.123,
+   0.14,
+   0.178,
+   0.174,
+   0.186,
+   0.313,
+   0.486,
+   0.612,
+   0.688,
+   0.719,
+   0.724,
+   0.713,
+   0.663,
+   0.554,
+   0.365,
+   0.144,
+   0.033,
+   -0.044,
+   -0.125,
+   -0.207,
+   -0.258,
+   -0.194,
    -0.086,
-   -0.175,
-   -0.262,
-   -0.337,
-   -0.451,
-   -0.616,
-   -0.762,
-   -0.871,
-   -0.902,
-   -0.89,
-   -0.82,
-   -0.74,
-   -0.669,
-   -0.619,
-   -0.586,
-   -0.585,
-   -0.634,
-   -0.785,
-   -0.997,
-   -1.228,
-   -1.422,
-   -1.605,
-   -1.766,
-   -1.896,
-   -1.985,
-   -2.028,
-   -2.016,
-   -1.95,
-   -1.907,
-   -1.915,
-   -1.908,
-   -1.895,
-   -1.873,
-   -1.863
+   0.156,
+   0.412,
+   0.533,
+   0.6,
+   0.648,
+   0.714,
+   0.705,
+   0.53,
+   0.341,
+   0.023,
+   -0.292,
+   -0.559,
+   -0.822,
+   -1.021,
+   -1.236,
+   -1.357,
+   -1.353,
+   -1.347,
+   -1.34,
+   -1.335,
+   -1.271,
+   -1.096,
+   -0.996,
+   -0.831,
+   -0.667,
+   -0.547,
+   -0.423,
+   -0.22,
+   -0.01,
+   0.245,
+   0.466,
+   0.796,
+   1.092,
+   1.269,
+   1.468,
+   1.648,
+   1.765,
+   1.837,
+   1.734,
+   1.534,
+   1.254,
+   0.98,
+   0.762,
+   0.55,
+   0.414,
+   0.307,
+   0.26,
+   0.291,
+   0.364,
+   0.429,
+   0.424,
+   0.412,
+   0.269,
+   0.008,
+   -0.277,
+   -0.609,
+   -0.962,
+   -1.32,
+   -1.68,
+   -1.986,
+   -2.261,
+   -2.328,
+   -2.399,
+   -2.466,
+   -2.52,
+   -2.535
   ],
-  "chapter_marks": [],
-  "method": "VADER word sentiment on each page's word counts (no text), 100 equal slices, smoothed, z-scored"
+  "chapter_marks": [
+   0.0
+  ],
+  "method": "VADER sentence sentiment, 100 equal slices, smoothed, z-scored"
  },
  "cast": {
   "nodes": [
    {
     "id": "Consul",
-    "mentions": 764,
+    "mentions": 615,
     "first_chapter": 1,
     "by_chapter": [
-     143,
-     90,
-     143,
-     111,
-     116,
-     72,
-     26,
-     46,
-     12,
-     5
-    ]
-   },
-   {
-    "id": "Buddenbrook",
-    "mentions": 508,
-    "first_chapter": 1,
-    "by_chapter": [
-     92,
-     38,
-     46,
-     39,
-     22,
-     59,
-     50,
-     34,
-     63,
-     65
+     615
     ]
    },
    {
     "id": "Tony",
-    "mentions": 492,
+    "mentions": 430,
     "first_chapter": 1,
     "by_chapter": [
-     32,
-     175,
-     68,
-     69,
-     71,
-     37,
-     18,
-     16,
-     3,
-     3
+     430
     ]
    },
    {
-    "id": "Permaneder",
-    "mentions": 292,
-    "first_chapter": 4,
-    "by_chapter": [
-     0,
-     0,
-     0,
-     2,
-     114,
-     55,
-     22,
-     58,
-     20,
-     21
-    ]
-   },
-   {
-    "id": "Thomas",
-    "mentions": 276,
+    "id": "Buddenbrook",
+    "mentions": 248,
     "first_chapter": 1,
     "by_chapter": [
-     11,
-     6,
-     9,
-     48,
-     41,
-     39,
-     23,
-     43,
-     46,
-     10
-    ]
-   },
-   {
-    "id": "Hanno",
-    "mentions": 275,
-    "first_chapter": 6,
-    "by_chapter": [
-     0,
-     0,
-     0,
-     0,
-     0,
-     11,
-     89,
-     22,
-     57,
-     96
-    ]
-   },
-   {
-    "id": "Senator",
-    "mentions": 270,
-    "first_chapter": 1,
-    "by_chapter": [
-     11,
-     4,
-     5,
-     1,
-     2,
-     50,
-     50,
-     82,
-     58,
-     7
+     248
     ]
    },
    {
     "id": "Tom",
-    "mentions": 222,
+    "mentions": 150,
     "first_chapter": 1,
     "by_chapter": [
-     14,
-     34,
-     4,
-     48,
-     40,
-     46,
-     6,
-     27,
-     2,
-     1
+     150
     ]
    },
    {
-    "id": "Gerda",
-    "mentions": 171,
-    "first_chapter": 2,
+    "id": "Permaneder",
+    "mentions": 128,
+    "first_chapter": 1,
     "by_chapter": [
-     0,
-     11,
-     0,
-     32,
-     22,
-     20,
-     27,
-     16,
-     20,
-     23
+     128
     ]
    },
    {
-    "id": "Johann",
-    "mentions": 160,
+    "id": "Thomas",
+    "mentions": 121,
     "first_chapter": 1,
     "by_chapter": [
-     39,
-     2,
-     18,
-     5,
-     0,
-     10,
-     24,
-     10,
-     31,
-     21
+     121
     ]
    },
    {
     "id": "Ida",
-    "mentions": 135,
+    "mentions": 68,
     "first_chapter": 1,
     "by_chapter": [
-     8,
-     5,
-     2,
-     11,
-     40,
-     14,
-     29,
-     6,
-     18,
-     2
+     68
+    ]
+   },
+   {
+    "id": "Gerda",
+    "mentions": 67,
+    "first_chapter": 1,
+    "by_chapter": [
+     67
+    ]
+   },
+   {
+    "id": "Jungmann",
+    "mentions": 55,
+    "first_chapter": 1,
+    "by_chapter": [
+     55
+    ]
+   },
+   {
+    "id": "Hamburg",
+    "mentions": 55,
+    "first_chapter": 1,
+    "by_chapter": [
+     55
     ]
    },
    {
     "id": "Erica",
-    "mentions": 102,
-    "first_chapter": 3,
+    "mentions": 55,
+    "first_chapter": 1,
     "by_chapter": [
-     0,
-     0,
-     11,
-     17,
-     23,
-     29,
-     3,
-     12,
-     4,
-     3
+     55
+    ]
+   },
+   {
+    "id": "Kesselmeyer",
+    "mentions": 55,
+    "first_chapter": 1,
+    "by_chapter": [
+     55
+    ]
+   },
+   {
+    "id": "Jean",
+    "mentions": 50,
+    "first_chapter": 1,
+    "by_chapter": [
+     50
+    ]
+   },
+   {
+    "id": "Munich",
+    "mentions": 46,
+    "first_chapter": 1,
+    "by_chapter": [
+     46
     ]
    }
   ],
   "edges": [
    {
+    "a": "Consul",
+    "b": "Tony",
+    "w": 99
+   },
+   {
     "a": "Buddenbrook",
     "b": "Consul",
-    "w": 165
-   },
-   {
-    "a": "Consul",
-    "b": "Tony",
-    "w": 131
-   },
-   {
-    "a": "Buddenbrook",
-    "b": "Thomas",
-    "w": 110
-   },
-   {
-    "a": "Buddenbrook",
-    "b": "Senator",
-    "w": 98
+    "w": 97
    },
    {
     "a": "Consul",
     "b": "Thomas",
-    "w": 96
+    "w": 40
    },
    {
     "a": "Buddenbrook",
     "b": "Tony",
-    "w": 94
-   },
-   {
-    "a": "Buddenbrook",
-    "b": "Johann",
-    "w": 88
+    "w": 39
    },
    {
     "a": "Consul",
     "b": "Permaneder",
-    "w": 76
+    "w": 39
    },
    {
     "a": "Consul",
-    "b": "Senator",
-    "w": 71
+    "b": "Tom",
+    "w": 37
    },
    {
     "a": "Tom",
     "b": "Tony",
-    "w": 69
+    "w": 33
    },
    {
-    "a": "Senator",
+    "a": "Consul",
+    "b": "Jungmann",
+    "w": 32
+   },
+   {
+    "a": "Buddenbrook",
     "b": "Thomas",
-    "w": 69
-   },
-   {
-    "a": "Permaneder",
-    "b": "Tony",
-    "w": 68
-   },
-   {
-    "a": "Buddenbrook",
-    "b": "Permaneder",
-    "w": 67
-   },
-   {
-    "a": "Consul",
-    "b": "Tom",
-    "w": 66
-   },
-   {
-    "a": "Permaneder",
-    "b": "Thomas",
-    "w": 62
-   },
-   {
-    "a": "Permaneder",
-    "b": "Senator",
-    "w": 61
-   },
-   {
-    "a": "Buddenbrook",
-    "b": "Gerda",
-    "w": 58
-   },
-   {
-    "a": "Consul",
-    "b": "Johann",
-    "w": 55
-   },
-   {
-    "a": "Thomas",
-    "b": "Tom",
-    "w": 53
-   },
-   {
-    "a": "Thomas",
-    "b": "Tony",
-    "w": 51
-   },
-   {
-    "a": "Gerda",
-    "b": "Thomas",
-    "w": 49
-   },
-   {
-    "a": "Buddenbrook",
-    "b": "Hanno",
-    "w": 49
-   },
-   {
-    "a": "Buddenbrook",
-    "b": "Tom",
-    "w": 47
-   },
-   {
-    "a": "Consul",
-    "b": "Erica",
-    "w": 44
-   },
-   {
-    "a": "Consul",
-    "b": "Gerda",
-    "w": 43
-   },
-   {
-    "a": "Gerda",
-    "b": "Permaneder",
-    "w": 42
-   },
-   {
-    "a": "Gerda",
-    "b": "Tony",
-    "w": 41
-   },
-   {
-    "a": "Erica",
-    "b": "Tony",
-    "w": 41
-   },
-   {
-    "a": "Permaneder",
-    "b": "Tom",
-    "w": 41
-   },
-   {
-    "a": "Johann",
-    "b": "Senator",
-    "w": 39
-   },
-   {
-    "a": "Erica",
-    "b": "Permaneder",
-    "w": 39
-   },
-   {
-    "a": "Hanno",
-    "b": "Senator",
-    "w": 38
-   },
-   {
-    "a": "Consul",
-    "b": "Ida",
-    "w": 37
-   },
-   {
-    "a": "Hanno",
-    "b": "Johann",
-    "w": 36
+    "w": 32
    },
    {
     "a": "Ida",
+    "b": "Jungmann",
+    "w": 28
+   },
+   {
+    "a": "Permaneder",
     "b": "Tony",
-    "w": 35
-   },
-   {
-    "a": "Gerda",
-    "b": "Senator",
-    "w": 35
-   },
-   {
-    "a": "Senator",
-    "b": "Tony",
-    "w": 34
-   },
-   {
-    "a": "Ida",
-    "b": "Permaneder",
-    "w": 31
-   },
-   {
-    "a": "Johann",
-    "b": "Thomas",
-    "w": 30
-   },
-   {
-    "a": "Senator",
-    "b": "Tom",
-    "w": 29
-   },
-   {
-    "a": "Hanno",
-    "b": "Ida",
-    "w": 29
-   },
-   {
-    "a": "Gerda",
-    "b": "Tom",
     "w": 27
    },
    {
-    "a": "Buddenbrook",
-    "b": "Ida",
-    "w": 26
-   },
-   {
-    "a": "Buddenbrook",
-    "b": "Erica",
-    "w": 26
-   },
-   {
-    "a": "Johann",
+    "a": "Munich",
     "b": "Permaneder",
     "w": 26
-   },
-   {
-    "a": "Erica",
-    "b": "Thomas",
-    "w": 23
-   },
-   {
-    "a": "Ida",
-    "b": "Senator",
-    "w": 23
-   },
-   {
-    "a": "Hanno",
-    "b": "Permaneder",
-    "w": 22
-   },
-   {
-    "a": "Gerda",
-    "b": "Johann",
-    "w": 21
-   },
-   {
-    "a": "Erica",
-    "b": "Gerda",
-    "w": 21
    },
    {
     "a": "Consul",
-    "b": "Hanno",
-    "w": 21
+    "b": "Hamburg",
+    "w": 25
    },
    {
-    "a": "Johann",
+    "a": "Consul",
+    "b": "Ida",
+    "w": 24
+   },
+   {
+    "a": "Jungmann",
+    "b": "Tony",
+    "w": 23
+   },
+   {
+    "a": "Consul",
+    "b": "Erica",
+    "w": 23
+   },
+   {
+    "a": "Thomas",
     "b": "Tony",
     "w": 20
    },
    {
-    "a": "Ida",
-    "b": "Tom",
+    "a": "Erica",
+    "b": "Tony",
     "w": 20
    },
    {
-    "a": "Erica",
-    "b": "Tom",
+    "a": "Consul",
+    "b": "Gerda",
     "w": 20
+   },
+   {
+    "a": "Consul",
+    "b": "Munich",
+    "w": 19
    },
    {
     "a": "Gerda",
-    "b": "Hanno",
-    "w": 20
+    "b": "Tony",
+    "w": 18
    },
    {
     "a": "Ida",
-    "b": "Johann",
-    "w": 19
+    "b": "Tony",
+    "w": 17
    },
    {
     "a": "Erica",
@@ -850,47 +610,246 @@
     "w": 17
    },
    {
-    "a": "Gerda",
-    "b": "Ida",
+    "a": "Erica",
+    "b": "Permaneder",
     "w": 16
    },
    {
-    "a": "Ida",
+    "a": "Hamburg",
+    "b": "Tony",
+    "w": 15
+   },
+   {
+    "a": "Munich",
+    "b": "Tony",
+    "w": 15
+   },
+   {
+    "a": "Permaneder",
     "b": "Thomas",
+    "w": 15
+   },
+   {
+    "a": "Buddenbrook",
+    "b": "Jean",
     "w": 14
    },
    {
     "a": "Erica",
-    "b": "Senator",
+    "b": "Jungmann",
+    "w": 14
+   },
+   {
+    "a": "Buddenbrook",
+    "b": "Tom",
     "w": 13
    },
    {
-    "a": "Johann",
+    "a": "Consul",
+    "b": "Kesselmeyer",
+    "w": 13
+   },
+   {
+    "a": "Buddenbrook",
+    "b": "Hamburg",
+    "w": 12
+   },
+   {
+    "a": "Gerda",
+    "b": "Thomas",
+    "w": 12
+   },
+   {
+    "a": "Consul",
+    "b": "Jean",
+    "w": 11
+   },
+   {
+    "a": "Thomas",
     "b": "Tom",
-    "w": 12
+    "w": 11
    },
    {
-    "a": "Hanno",
-    "b": "Tony",
-    "w": 12
-   },
-   {
-    "a": "Hanno",
+    "a": "Erica",
     "b": "Thomas",
     "w": 11
    },
    {
-    "a": "Hanno",
+    "a": "Erica",
+    "b": "Munich",
+    "w": 11
+   },
+   {
+    "a": "Buddenbrook",
+    "b": "Permaneder",
+    "w": 11
+   },
+   {
+    "a": "Gerda",
     "b": "Tom",
+    "w": 10
+   },
+   {
+    "a": "Erica",
+    "b": "Gerda",
+    "w": 10
+   },
+   {
+    "a": "Ida",
+    "b": "Tom",
+    "w": 9
+   },
+   {
+    "a": "Ida",
+    "b": "Permaneder",
+    "w": 9
+   },
+   {
+    "a": "Buddenbrook",
+    "b": "Gerda",
+    "w": 8
+   },
+   {
+    "a": "Buddenbrook",
+    "b": "Kesselmeyer",
     "w": 8
    },
    {
     "a": "Erica",
-    "b": "Johann",
+    "b": "Tom",
+    "w": 8
+   },
+   {
+    "a": "Gerda",
+    "b": "Ida",
+    "w": 8
+   },
+   {
+    "a": "Permaneder",
+    "b": "Tom",
+    "w": 8
+   },
+   {
+    "a": "Jungmann",
+    "b": "Permaneder",
+    "w": 7
+   },
+   {
+    "a": "Gerda",
+    "b": "Permaneder",
+    "w": 7
+   },
+   {
+    "a": "Buddenbrook",
+    "b": "Ida",
     "w": 6
+   },
+   {
+    "a": "Buddenbrook",
+    "b": "Jungmann",
+    "w": 6
+   },
+   {
+    "a": "Kesselmeyer",
+    "b": "Tony",
+    "w": 6
+   },
+   {
+    "a": "Jungmann",
+    "b": "Thomas",
+    "w": 6
+   },
+   {
+    "a": "Munich",
+    "b": "Thomas",
+    "w": 6
+   },
+   {
+    "a": "Ida",
+    "b": "Thomas",
+    "w": 5
+   },
+   {
+    "a": "Buddenbrook",
+    "b": "Erica",
+    "w": 5
+   },
+   {
+    "a": "Buddenbrook",
+    "b": "Munich",
+    "w": 5
+   },
+   {
+    "a": "Gerda",
+    "b": "Munich",
+    "w": 4
+   },
+   {
+    "a": "Gerda",
+    "b": "Jungmann",
+    "w": 4
+   },
+   {
+    "a": "Munich",
+    "b": "Tom",
+    "w": 4
+   },
+   {
+    "a": "Ida",
+    "b": "Munich",
+    "w": 4
+   },
+   {
+    "a": "Jean",
+    "b": "Tom",
+    "w": 3
+   },
+   {
+    "a": "Jungmann",
+    "b": "Tom",
+    "w": 3
+   },
+   {
+    "a": "Jungmann",
+    "b": "Munich",
+    "w": 3
+   },
+   {
+    "a": "Hamburg",
+    "b": "Permaneder",
+    "w": 3
+   },
+   {
+    "a": "Hamburg",
+    "b": "Ida",
+    "w": 2
+   },
+   {
+    "a": "Hamburg",
+    "b": "Jungmann",
+    "w": 2
+   },
+   {
+    "a": "Hamburg",
+    "b": "Kesselmeyer",
+    "w": 2
+   },
+   {
+    "a": "Hamburg",
+    "b": "Thomas",
+    "w": 2
+   },
+   {
+    "a": "Gerda",
+    "b": "Hamburg",
+    "w": 2
+   },
+   {
+    "a": "Kesselmeyer",
+    "b": "Permaneder",
+    "w": 2
    }
   ],
-  "slices": 10,
-  "method": "The most-named proper nouns in HathiTrust's per-page word counts (can include places). Two are linked when named on the same page 3+ times. Columns are tenths of the book."
+  "method": "Name mentions; two characters are linked when named in the same paragraph (2+ times). Names found automatically: the most-named capitalised words, which can include places."
  }
 }
