@@ -14,6 +14,7 @@ import { addMember, addProposal, currentPerson, getProposal, removeMember, setPr
 import {
   CRITERIA_SUGGESTIONS,
   FORMAT_DEFAULTS,
+  DEFAULT_FREQUENCY,
   FREQUENCIES,
   baseSlug,
   formatTime,
@@ -212,7 +213,7 @@ export async function saveDetails(a: Auth, input: DetailsInput): Promise<Result>
   if (input.town !== undefined) patch.town = clean(input.town, 80) || null;
   if (input.ages !== undefined) patch.ages = isKidsClub(v.chapter.audience) ? clean(input.ages, 40) || null : null;
   if (input.noTime) {
-    const f = FREQUENCIES.find((x) => x.id === input.freq) ?? FREQUENCIES[0];
+    const f = FREQUENCIES.find((x) => x.id === input.freq) ?? DEFAULT_FREQUENCY;
     patch.schedule = f.label;
     patch.meeting_time = null;
   } else if (input.weekday !== undefined || input.time !== undefined) {

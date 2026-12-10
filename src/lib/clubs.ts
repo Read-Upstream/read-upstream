@@ -168,10 +168,14 @@ export const FORMAT_DEFAULTS: Record<Audience, string[]> = {
 export const WEEKDAYS = ["Sundays", "Mondays", "Tuesdays", "Wednesdays", "Thursdays", "Fridays", "Saturdays"];
 
 export const FREQUENCIES = [
-  { id: "monthly", label: "About once a month", weeks: 4 },
+  { id: "weekly", label: "Every week", weeks: 1 },
+  { id: "every2", label: "Every two weeks", weeks: 2 },
   { id: "every3", label: "Every three weeks", weeks: 3 },
-  { id: "every6", label: "Every six weeks", weeks: 6 },
+  { id: "monthly", label: "About once a month", weeks: 4 },
 ] as const;
+
+/** Clubs that haven't said otherwise meet monthly. */
+export const DEFAULT_FREQUENCY = FREQUENCIES[3];
 
 /** "19:30" -> "7:30 PM" */
 export function formatTime(hhmm: string) {
@@ -194,6 +198,6 @@ export function parseTime(t: string | null): string | null {
 }
 
 export function scheduleText(weekday: number, time: string, freq: string) {
-  const f = FREQUENCIES.find((x) => x.id === freq) ?? FREQUENCIES[0];
+  const f = FREQUENCIES.find((x) => x.id === freq) ?? DEFAULT_FREQUENCY;
   return `${WEEKDAYS[weekday]} at ${formatTime(time)}, ${f.label.charAt(0).toLowerCase()}${f.label.slice(1)}`;
 }
