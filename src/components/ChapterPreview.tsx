@@ -8,7 +8,7 @@ import { formatDate, todayISO } from "@/lib/dates";
 import type { ChapterWithMeetings } from "@/lib/types";
 
 /**
- * Homepage section 3, "A page for your book club", shown rather than told:
+ * Homepage section 4, "A page for your book club", shown rather than told:
  * a phone with a real chapter page on it, and what each part does beside it.
  * Pass the Provo club (from getChapter("provo-dads")). Parts it hasn't filled in yet
  * show as empty outlines, never made-up data.
@@ -146,7 +146,7 @@ export function ChapterPreview({ chapter }: { chapter?: ChapterWithMeetings | nu
         <FeatureCallouts items={TOP} more={OTHER} />
         <div className="mt-8 flex flex-wrap gap-3">
           <Link href="/start" className="btn-primary">Start a book club with your community</Link>
-          <Link href="/c/provo-dads" className="btn-secondary">See a real one</Link>
+          <Link href="/clubs" className="btn-secondary">See real ones</Link>
         </div>
       </div>
     </div>
