@@ -674,11 +674,12 @@ export default async function Home() {
             lead="A lasting record of everything your club has read, and plenty of ideas for what to read next."
           >
             <RecordDemo
+              chapter={provo}
               aside={
                 <div className="max-w-md">
                   <FeatureCallouts items={REFLECT} />
                   <p className="mt-6 text-sm text-fg-muted">
-                    The phone is the real meeting record form with sample answers. Tap a rating or edit a question. Nothing here is saved.
+                    The phone shows the real meeting record form that members fill in after each meeting. Scroll it to see the whole record.
                   </p>
                 </div>
               }
