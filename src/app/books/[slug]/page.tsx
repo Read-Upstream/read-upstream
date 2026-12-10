@@ -3,7 +3,7 @@ import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 import { bookBySlug, LISTS } from "@/lib/books";
 import { bookContext } from "@/lib/book-page";
-import { AboutModule, consensusIntro, CopiesModule, HeaderModule } from "@/components/book/modules";
+import { AboutModule, consensusIntro, CopiesModule, GlanceModule, HeaderModule } from "@/components/book/modules";
 import { ModuleRun, PAGE_SECTIONS, planPage } from "@/components/book/layout";
 import { after } from "next/server";
 import { clubBookBySlug, refreshClubBookLookups } from "@/lib/club-books";
@@ -61,6 +61,15 @@ export default async function BookPage({ params }: PageProps<"/books/[slug]">) {
       </p>
 
       <div className="mt-4"><HeaderModule ctx={ctx} /></div>
+      <div className="mt-8"><GlanceModule ctx={ctx} /></div>
+
+      <nav aria-label="On this page" className="mt-6 flex flex-wrap gap-x-5 gap-y-2 text-sm">
+        {shown.map((s) => <a key={s.id} className="link" href={`#${s.id}`}>{s.title.replace("?", "")}</a>)}
+        <Link className="link font-semibold" href={`/books/${b.slug}/analysis`}>In-depth analysis</Link>
+        {more.length > 0 && <a className="link" href="#more">More about this book</a>}
+        <a className="link" href="#copy">Get a copy</a>
+        <a className="link" href="#about">About this page</a>
+      </nav>
 
       {shown.map((s) => (
         <Section key={s.id} id={s.id} title={s.title} intro={s.intro}>
@@ -95,11 +104,6 @@ export default async function BookPage({ params }: PageProps<"/books/[slug]">) {
       </Section>
 
       <Section id="about" title="About this page">
-        {!shown.some((s) => s.id === "inside") && (
-          <p className="mb-6">
-            <Link href={`/books/${b.slug}/analysis`} className="link">See the in-depth analysis</Link>
-          </p>
-        )}
         <AboutModule ctx={ctx} />
       </Section>
     </div>

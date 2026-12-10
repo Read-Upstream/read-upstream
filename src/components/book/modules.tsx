@@ -33,7 +33,7 @@ function weeks(h: number) {
 
 export function statusLabel(ctx: BookContext) {
   const g = ctx.guide;
-  return g ? "AI-drafted guide" : "Guide coming";
+  return g ? null : "Guide coming";
 }
 
 function wordsOf(ctx: BookContext) {
@@ -63,7 +63,7 @@ export function HeaderModule({ ctx, titleAs = "h1" }: ModuleProps & { titleAs?: 
       <Cover src={coverFor(b, "L")} title={b.t} author={b.a} credit={foundCover(b.id)?.cr} shape={coverShape(b.id)} className="w-36 shrink-0 text-xs sm:w-44" />
       <div className="min-w-0">
         <div className="flex flex-wrap gap-2">
-          <span className="badge">{statusLabel(ctx)}</span>
+          {statusLabel(ctx) && <span className="badge">{statusLabel(ctx)}</span>}
           {ctx.publicDomain && <span className="badge">Public domain</span>}
           {ctx.kids && <span className="badge">Kids</span>}
         </div>
@@ -751,9 +751,9 @@ export function AboutModule({ ctx }: ModuleProps) {
       <div>
         <Heading>Status</Heading>
         <p className="mt-2">
-          <span className="badge">{status}</span>{" "}
-          {g && "Written with AI and checked against the sources below. Spot a mistake? Suggest a change and we’ll fix it."}
-          {!g && "No club guide yet. The summary is AI-drafted; the lists and numbers are built automatically. A full guide is on the way."}
+          {status && <><span className="badge">{status}</span>{" "}</>}
+          {g && "Checked against the sources below. Spot a mistake? Suggest a change and we’ll fix it."}
+          {!g && "No club guide yet; the lists and numbers are built automatically. A full guide is on the way."}
         </p>
         {g && <p className="mt-2 text-sm text-fg-muted">Version {g.version} · updated {g.updated}</p>}
 

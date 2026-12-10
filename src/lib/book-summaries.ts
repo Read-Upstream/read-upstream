@@ -1,5 +1,5 @@
 /**
- * Short, AI-drafted "what the book is about" summaries for books that don't have a club guide yet,
+ * Short "what the book is about" summaries for books that don't have a club guide yet,
  * so every book page says what the book is about. A guide's own summary takes over once it exists.
  * Written from general knowledge, in our own words: no publisher copy, no quotes.
  */

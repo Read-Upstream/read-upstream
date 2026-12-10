@@ -39,7 +39,7 @@ const hasMarathon = (b: Book) => MARATHONS.some((m) => titleKey(m.title) === tit
 
 export const MODULES: BookModule[] = [
   // Identity
-  { id: "M1", name: "Header", section: "Identity", status: "live", what: "Cover, title, author, year, status badges (AI-drafted guide, Public domain, Kids), the summary when there is a guide, and the two actions: start a club, send to my club.", rule: "Every book. Summary only with a guide.", data: "Book lists, Open Library covers, guide", applies: () => true, example: "anne-of-green-gables" },
+  { id: "M1", name: "Header", section: "Identity", status: "live", what: "Cover, title, author, year, status badges (Guide coming, Public domain, Kids), the summary when there is a guide, and the two actions: start a club, send to my club.", rule: "Every book. Summary only with a guide.", data: "Book lists, Open Library covers, guide", applies: () => true, example: "anne-of-green-gables" },
   { id: "M2", name: "At a glance", section: "Identity", status: "live", what: "Up to four cards: lists, reading time, reading level, kids’ ages. Each card appears only when we have its number.", rule: "Every book; reading time with text analysis or page facts; level with text analysis; ages with a guide.", data: "Lists, text analysis, guide", applies: () => true, example: "to-kill-a-mockingbird" },
 
   // Should we read it?
