@@ -1015,6 +1015,12 @@ function Details({ auth, view, setView }: { auth: Auth; view: OrganizerView; set
             <span className="block text-sm text-fg-muted">
               Other clubs see your books, ratings and the questions they raised, and you see theirs. Your page stays public either way.
             </span>
+            {listed && !view.shared && (
+              <span className="mt-1 block text-sm text-fg-muted">
+                Your club shows up there after its first meeting here that 3 or more people finish and rate. It keeps the
+                site to real clubs, not people passing through.
+              </span>
+            )}
           </span>
         </label>
         <label className="flex cursor-pointer items-start gap-3">

@@ -2,6 +2,7 @@
 
 Newest first. One line per change that visitors can see, plus setup milestones.
 
+- 2026-12-10: Shared pages stay organic. A new club shows on What clubs are reading, the homepage, the public API and the catalog only after its first meeting here that 3 or more people finished and rated; clubs from before today are unchanged. Its own page always shows what it chooses. A title from a newer club gets a catalog book page only once Open Library knows the book. Organizers and the Bring your club FAQ say so. Migration 0034.
 - 2026-12-10: Read-a-thons page: a "How it works" section shows an organizer's four steps (plan the day, make the invite, share one link, get the headcount and set the date), each in a demo phone running the real app with example answers. The "time a chunk" pace stopwatch is gone.
 - 2026-12-10: Homepage phones: both demo phones (club page, meeting record) are now one design-system component (DemoPhone), the same size, showing the real club page and the real record form inside, so they keep up with the app. Their contents can be scrolled but not tapped or typed in.
 - 2026-12-10: Faster clicks. The homepage, /clubs, /lists and /books are built ahead and served from Vercel's cache (refreshed at most once a minute) instead of being rebuilt on every visit, and every click now shows a loading bar and page outline at once while the next page arrives.
