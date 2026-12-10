@@ -9,7 +9,8 @@ import { Cover } from "@/components/Cover";
 import { Stars } from "@/components/Stars";
 import type { ChapterWithMeetings, Meeting } from "@/lib/types";
 
-export const dynamic = "force-dynamic";
+/** Served from cache, refreshed at most once a minute (Jordan, 10 Dec: clicks were slow on fully dynamic pages). */
+export const revalidate = 60;
 
 export const metadata: Metadata = {
   title: "What clubs are reading",
