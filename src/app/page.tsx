@@ -341,6 +341,8 @@ export default async function Home() {
     return xy ? [{ x: xy[0], y: xy[1], label: m.town }] : [];
   });
   const provo = clubs.find((c) => c.slug === "provo-dads") ?? null;
+  // Step 5 demos the record with the online club (Jordan, 10 Dec).
+  const virtualClub = clubs.find((c) => c.slug === "read-upstream-parents") ?? clubs.find((c) => c.online) ?? provo;
   const stats = clubStats(clubs);
   // Up to 5 clubs, longest-standing first; past that, /clubs lists them all. As many read-a-thons as clubs.
   const shownClubs = stats.all.slice(0, 5);
@@ -701,7 +703,7 @@ export default async function Home() {
             lead="A lasting record of everything your club has read, and plenty of ideas for what to read next."
           >
             <RecordDemo
-              chapter={provo}
+              chapter={virtualClub}
               aside={
                 <div className="max-w-md">
                   <FeatureCallouts items={REFLECT} />
