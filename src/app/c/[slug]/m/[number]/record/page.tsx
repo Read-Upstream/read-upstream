@@ -3,6 +3,9 @@ import type { Metadata } from "next";
 import { getRecord } from "@/app/actions";
 import { getChapter, rawChapter } from "@/lib/db";
 import { RecordClient } from "./RecordClient";
+import booksData from "@/data/books.json";
+
+const TITLES = Array.from(new Set((booksData.books as { t: string }[]).map((b) => b.t))).sort();
 
 export const dynamic = "force-dynamic";
 export const metadata: Metadata = { title: "Meeting record", robots: { index: false } };
@@ -25,5 +28,5 @@ export default async function RecordPage({ params, searchParams }: PageProps<"/c
   }
   const [chapter, raw] = await Promise.all([getChapter(slug), rawChapter(slug)]);
   // Members get in without the code; the share link and QR code still carry it for guests.
-  return <RecordClient refInfo={{ slug, number: n, key: raw?.record_key ?? key }} chapterName={chapter?.name ?? ""} meetingTime={chapter?.meeting_time ?? null} initial={snap} />;
+  return <RecordClient refInfo={{ slug, number: n, key: raw?.record_key ?? key }} chapterName={chapter?.name ?? ""} meetingTime={chapter?.meeting_time ?? null} initial={snap} titles={TITLES} />;
 }
