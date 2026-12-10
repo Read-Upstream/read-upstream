@@ -34,7 +34,7 @@ function ratingOf(m: Meeting) {
 }
 
 export default async function ClubsPage() {
-  const clubs = await getListedChapters();
+  const clubs = await getListedChapters().catch(() => []); // empty rather than a failed build where the database isn't connected (previews); refreshed within a minute
   const today = todayISO();
   const reads: Read[] = clubs.flatMap((club) =>
     club.meetings.filter((m) => m.date < today && m.book_title).map((m) => ({ m, club, rating: ratingOf(m) })),
