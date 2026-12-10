@@ -65,7 +65,7 @@ REMAINING = Path(os.environ.get("RUNNER_TEMP", "/tmp")) / "covers-remaining"  # 
 TRIED = ROOT / "data" / "covers" / "tried.json"  # key -> date of the last search that found nothing
 UA = "ReadUpstream-covers/1.0 (https://readupstream.org; open source book club tools)"
 GKEY = os.environ.get("GOOGLE_BOOKS_API_KEY", "").strip()
-RULES = 2  # bump when the choosing rules change: every book is looked at again on the next run
+RULES = 3  # bump when the choosing rules change: every book is looked at again on the next run
 REFRESH_DAYS = 180
 RETRY_DAYS = 30
 THIS_YEAR = dt.date.today().year
@@ -149,25 +149,44 @@ def fetch(url: str, params: dict | None = None, raw: bool = False, tries: int = 
     return None
 
 
-def measure(url: str) -> float | None:
-    """Width / height of a real picture at least 100 px wide; None for placeholders, 1x1 pixels and failures."""
+def plain(img) -> bool:
+    """True for a blank library binding: the middle of the picture is one flat colour."""
+    w, h = img.size
+    mid = img.convert("L").crop((w // 5, h // 5, w - w // 5, h - h // 5))
+    hist = mid.histogram()
+    total, seen, lo, hi = sum(hist), 0, None, None
+    for v, n in enumerate(hist):
+        seen += n
+        if lo is None and seen >= total * 0.1:
+            lo = v
+        if hi is None and seen >= total * 0.9:
+            hi = v
+    return (hi or 0) - (lo or 0) < 25
+
+
+def measure(url: str, scan: bool = False) -> float | None:
+    """Width / height of a real picture at least 100 px wide; None for placeholders, 1x1 pixels and failures.
+    scan=True (Internet Archive) also refuses a blank binding, which is what many old scans start with."""
     body = fetch(url, raw=True)
     if not body or len(body) < 2500:
         return None
     if Image is None:
         return 0.667
     try:
-        w, h = Image.open(io.BytesIO(body)).size
+        img = Image.open(io.BytesIO(body))
+        w, h = img.size
+        if scan and plain(img):
+            return None
     except Exception:  # noqa: BLE001
         return None
     return round(w / h, 3) if w >= 100 and h >= 60 else None
 
 
-def checked(hit: dict) -> bool:
+def checked(hit: dict, scan: bool = False) -> bool:
     """Download the picture: keep it only if it is real, and record its shape."""
     if hit.get("r"):
         return True
-    r = measure(hit["u"])
+    r = measure(hit["u"], scan)
     if r:
         hit["r"] = r
     return bool(r)
@@ -260,7 +279,7 @@ def internet_archive(c: dict) -> dict | None:
     for d in ((res or {}).get("response") or {}).get("docs", []):
         if title_ok(c["q"], d.get("title", "")) and author_ok(c["a"], d.get("creator")):
             hit = {"u": f"https://archive.org/services/img/{d['identifier']}", "s": "Internet Archive", "y": year_of(d.get("year")), "p": f"https://archive.org/details/{d['identifier']}"}
-            if checked(hit):
+            if checked(hit, scan=True):
                 return hit
     return None
 
