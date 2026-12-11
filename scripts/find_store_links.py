@@ -9,6 +9,7 @@ Only open data is read, never the stores themselves (their robots rules forbid c
   2. Open Library, for the book's work (`olWork`, else a title + author search): its editions. We pick one
      English print edition (the catalog's ISBN if it has one, else the one with the most identifiers) and keep its
      ISBN and its Goodreads and Amazon ids, filling a missing Goodreads or LibraryThing id from other editions.
+  Books clubs added that are on no list come from readupstream.org/api/book-queue and are looked up the same way.
   3. data/store-links/overrides.json: hand fixes, which always win. A field set to null removes it.
      {"<slug>": {"goodreads": "12345", "storygraph": "<uuid>", "librarything": "678", "asin": "B0...", "isbn13": "978..."}}
 
@@ -200,8 +201,16 @@ def asin_from(url: str | None) -> str | None:
     return m.group(1) if m else None
 
 
+def club_books() -> list[dict]:
+    """Books clubs added that are on no list, from the live book queue (src/lib/book-queue.ts)."""
+    r = get("https://readupstream.org/api/book-queue", {"limit": 1})
+    return [{"slug": x["slug"], "t": x["title"], "a": x["author"], "id": None} for x in (r or {}).get("clubs", []) if not x.get("lists")]
+
+
 def main(argv: list[str]):
     books = load_books()
+    known = {b["slug"] for b in books}
+    books += [b for b in club_books() if b["slug"] not in known]
     enrich = json.loads(ENRICH.read_text()) if ENRICH.exists() else {}
     overrides = json.loads(OVERRIDES.read_text()) if OVERRIDES.exists() else {}
     old = json.loads(OUT.read_text()) if OUT.exists() else {}

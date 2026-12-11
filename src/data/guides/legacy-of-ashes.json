@@ -1,0 +1,72 @@
+{
+ "slug": "legacy-of-ashes",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Tim Weiner, a New York Times reporter, tells the history of the CIA from its founding in 1947 into the 2000s, drawing on declassified records and interviews. He argues that the agency, for all its bravery, has repeatedly failed at its main job of understanding the world for the president, from Korea and the Bay of Pigs to the failures before 9/11 and Iraq.",
+ "whyNow": "It is the standard critical history of America's spy agency. A club can talk about secrecy in a democracy, the limits of intelligence and what the country needs to know about the world.",
+ "setting": {
+  "place": "Washington, and CIA operations worldwide",
+  "time": "1947 to the 2000s; published 2007"
+ },
+ "themes": [
+  "Secrecy",
+  "Intelligence and failure",
+  "Power",
+  "The Cold War",
+  "Democracy and accountability"
+ ],
+ "kids": {
+  "ages": "Teens from 16",
+  "short": "16 and up",
+  "mode": "Dense adult history; an older teen interested in foreign affairs could tackle it.",
+  "notes": [
+   "Accounts of coups, assassinations and torture."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "Which episode in the CIA's history surprised you most?",
+    "Did the book change how you see the agency?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "Weiner argues the CIA mostly failed at its core job. Did he convince you?",
+    "How can a democracy oversee a secret agency?",
+    "Which failure had the biggest consequences?",
+    "Is the book fair to the people who served?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "How much should citizens know about what their government does in secret?",
+    "How do you talk with your kids about trust in institutions?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "What should the CIA have been all along?"
+   ]
+  }
+ ],
+ "further": [],
+ "sources": [],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ],
+ "awards": [
+  "National Book Award for Nonfiction, 2007"
+ ]
+}

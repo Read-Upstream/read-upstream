@@ -24,7 +24,8 @@ Tick every line. The queue checks the first six from the site's data; the others
 2. **Club guide.** The pilot-style guide: summary, why read it now, setting, themes, kids' notes with ages, and
    discussion questions (to open, the big questions, closer to home, last word). Catalog books: draft
    `data/guides/<slug>.json`, then run `python3 scripts/build_guides.py`. Books only clubs added (not on any list):
-   add to `CLUB_BOOK_GUIDES` in `src/data/club-book-guides.ts`.
+   draft `data/guides/<slug>.json` the same way, with `"title"` and `"author"` (and `"olWork"` if known), using the
+   slug from the queue. The `store-links` Action looks up these books too.
 3. **Cover.** A real cover for the edition clubs are likely to read. If the covers Action finds none or a wrong one,
    add a hint in `data/covers/hints.json` (`{"<book id>": {"q": "...", "olWork": "OL…W"}}` or a direct `url`).
    Club-added books take the cover from Open Library through the book lookup.

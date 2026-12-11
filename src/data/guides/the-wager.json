@@ -1,0 +1,69 @@
+{
+ "slug": "the-wager",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "David Grann tells the story of HMS Wager, a British warship that wrecked off the coast of Patagonia in 1741 during a secret mission against Spain. The stranded crew descended into hunger and mutiny, and two groups of survivors eventually reached home with very different accounts of what happened, leading to a court martial.",
+ "whyNow": "It is a gripping survival story and a sharp study of how people tell the story of their own conduct. A club can talk about leadership, duty and who gets to write history.",
+ "setting": {
+  "place": "The Atlantic and Pacific, and Wager Island off Patagonia",
+  "time": "1740 to 1746; published 2023"
+ },
+ "themes": [
+  "Survival",
+  "Leadership and mutiny",
+  "Truth and storytelling",
+  "Duty",
+  "Empire"
+ ],
+ "kids": {
+  "ages": "Teens from 14",
+  "short": "14 and up",
+  "mode": "A strong teen could read it alone; a gripping shared read for parent and teen.",
+  "notes": [
+   "Starvation, disease and violent deaths, including hints of cannibalism."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "What was the worst moment of the ordeal for you?",
+    "Whose side were you on?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "Was Captain Cheap a bad leader, or doomed by the situation?",
+    "When, if ever, is mutiny justified?",
+    "How did each group of survivors shape its story? Whom did you believe?",
+    "What does the court martial's outcome say about empire and justice?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "When have you had to lead in a crisis, or follow someone you doubted?",
+    "How do you teach your kids to tell the truth about their own mistakes?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "What would you have done on Wager Island?"
+   ]
+  }
+ ],
+ "further": [],
+ "sources": [],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}

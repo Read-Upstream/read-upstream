@@ -5,6 +5,9 @@ Drafts live in data/guides/<slug>.json (written in batches, most-listed books fi
    "kids": {"ages": "...", "short": "...", "mode": "...", "notes": [...]},
    "open": [...], "big": [...], "home": [...], "last": [...], "awards": [...]?, "version": "0.1.0"?, "note": "..."?}
 
+A book a club added that is on no list gets a draft too, with "title" and "author" (and "olWork" if known) and
+the slug its /books page uses.
+
 This script adds the parts that come from data, not writing (sources from the text analysis, Wikidata and Open
 Library links, credits, changelog), writes src/data/guides/<slug>.json and regenerates src/data/guides/index.ts.
 
@@ -36,11 +39,16 @@ def main() -> None:
     built = []
     for f in sorted(DRAFTS.glob("*.json")):
         slug = f.stem
-        if slug not in books:
-            sys.exit(f"{f}: no book with slug {slug}")
         d = json.loads(f.read_text())
-        b = books[slug]
-        e = enrich.get(str(b["id"]), {})
+        if slug in books:
+            b = books[slug]
+            e = enrich.get(str(b["id"]), {})
+        elif d.get("title"):
+            # A book a club added that is on no list: its slug is the one its /books page uses (src/lib/club-books.ts).
+            b = {"t": d["title"], "a": d.get("author", "")}
+            e = {"olWork": d["olWork"]} if d.get("olWork") else {}
+        else:
+            sys.exit(f"{f}: no book with slug {slug} (a club-added book needs a \"title\" field)")
         sources = []
         a = ANALYSIS / f"{slug}.json"
         if a.exists():
@@ -53,9 +61,11 @@ def main() -> None:
         if e.get("wd"):
             further.append({"label": f"{b['t']} (facts)", "url": f"https://www.wikidata.org/wiki/{e['wd']}", "by": "Wikidata"})
         version = d.get("version", "0.1.0")
-        date = d.get("date", time.strftime("%Y-%m-%d"))
         old = OUT / f"{slug}.json"
-        changelog = json.loads(old.read_text())["changelog"] if old.exists() else []
+        prev = json.loads(old.read_text()) if old.exists() else {}
+        changelog = prev.get("changelog", [])
+        # Rebuilding an unchanged version keeps its date.
+        date = d.get("date") or (prev.get("updated") if prev.get("version") == version else None) or time.strftime("%Y-%m-%d")
         if not any(c["version"] == version for c in changelog):
             changelog.append({"version": version, "date": date, "note": d.get("note", "First draft: summary, why read it now, themes, kids notes and questions for one meeting.")})
         guide = {

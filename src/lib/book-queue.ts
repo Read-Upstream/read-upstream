@@ -12,6 +12,7 @@ import { clubCatalog } from "@/lib/club-books";
 import { guideFor } from "@/data/book-guides";
 import { summaryFor } from "@/lib/book-summaries";
 import { enrichmentFor } from "@/lib/book-enrichment";
+import { amazonPage } from "@/lib/store-links";
 
 /** The checklist steps the queue can see from the site's data. The rest are checked by hand while preparing. */
 export const STEPS = {
@@ -48,7 +49,7 @@ function catalogMissing(b: Book): Step[] {
   if (!g) m.push("guide");
   if (!coverFor(b)) m.push("cover");
   if (!b.y || !b.a) m.push("facts");
-  if (!isDirectStoreLink(b.amz)) m.push("store");
+  if (!amazonPage(b) && !isDirectStoreLink(b.amz)) m.push("store");
   if (!g?.sources?.length && !enrichmentFor(b.id)) m.push("source");
   return m;
 }
@@ -65,7 +66,7 @@ export async function bookQueue(): Promise<{ generated: string; steps: typeof ST
     if (!g) missing.push("guide");
     if (!c.cover) missing.push("cover");
     if (!c.y || !c.a || !c.pages) missing.push("facts");
-    missing.push("store"); // club-added books have no store link field yet
+    if (!amazonPage(c)) missing.push("store");
     if (!c.olWork && !g?.sources?.length) missing.push("source");
     clubs.push({ slug: c.slug, title: c.t, author: c.a, url: site + c.slug, why: "clubs", lists: 0, clubs: c.clubs, missing });
   }

@@ -1,0 +1,69 @@
+{
+ "slug": "the-code-breaker",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Walter Isaacson tells the story of Jennifer Doudna, the biochemist who helped develop CRISPR, a tool that lets scientists edit genes. He follows her from her childhood in Hawaii to the race to understand CRISPR, the rivalry over patents, the Nobel Prize she shared with Emmanuelle Charpentier in 2020, and the first gene-edited babies, and asks how far we should go in editing human life.",
+ "whyNow": "Gene editing is one of the biggest moral questions of our time. Isaacson makes the science clear and the people vivid, and gives a club real questions about health, ethics and the future of our children.",
+ "setting": {
+  "place": "Berkeley, Boston, China and labs worldwide",
+  "time": "About 1970 to 2020; published 2021"
+ },
+ "themes": [
+  "Science and discovery",
+  "Ethics",
+  "Competition",
+  "Gene editing",
+  "Women in science"
+ ],
+ "kids": {
+  "ages": "Teens from 14",
+  "short": "14 and up",
+  "mode": "A good book for a science-minded teen to read alongside a parent.",
+  "notes": [
+   "Nothing a parent needs to worry about."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "Did you understand CRISPR better after reading?",
+    "What did you make of Doudna?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "Should we ever edit genes in human embryos? Where would you draw the line?",
+    "How did competition help and hurt the science?",
+    "What did you think of the scientist who made the first gene-edited babies?",
+    "Who should decide how this technology is used?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "If you could spare your child a disease by editing genes, would you?",
+    "How do you talk about science and faith at home?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "What should our grandchildren thank or blame us for?"
+   ]
+  }
+ ],
+ "further": [],
+ "sources": [],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}

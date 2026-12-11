@@ -1,0 +1,70 @@
+{
+ "slug": "all-the-presidents-men",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Bob Woodward and Carl Bernstein, two young reporters at The Washington Post, tell how they followed a 1972 break-in at the Democratic headquarters in the Watergate building back to President Nixon's re-election campaign and the White House. Through late-night door-knocking, reluctant sources and a secret informant they called Deep Throat, they uncovered the scandal that led to Nixon's resignation.",
+ "whyNow": "It is the classic story of journalism holding power to account, written as a detective story. A club can talk about truth, trust in the press and what it takes to stand up to the powerful, all more debated now than in 1974.",
+ "setting": {
+  "place": "Washington, D.C.",
+  "time": "1972 to 1974; published 1974"
+ },
+ "themes": [
+  "Journalism",
+  "Abuse of power",
+  "Truth and sources",
+  "Persistence",
+  "Law and politics",
+  "Trust"
+ ],
+ "kids": {
+  "ages": "Teens from 14",
+  "short": "14 and up",
+  "mode": "A good read for a teen interested in politics or writing, then watch the film together.",
+  "notes": [
+   "Some strong language; nothing graphic."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "Had you seen the film? How did the book compare?",
+    "What surprised you about how reporting actually works?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "Woodward and Bernstein sometimes bent the rules to get a story. Were they justified?",
+    "Why did so few people talk, and why did some finally talk?",
+    "What does the story say about the press's role in a democracy?",
+    "Would this investigation be possible today? Would people believe it?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "Have you ever had to keep pushing for the truth when no one wanted to tell it?",
+    "How do you help your kids know whom to trust in the news?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "What is the lesson of Watergate for us now?"
+   ]
+  }
+ ],
+ "further": [],
+ "sources": [],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}

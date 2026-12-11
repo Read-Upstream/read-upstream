@@ -1,0 +1,69 @@
+{
+ "slug": "the-spy-and-the-traitor",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Ben Macintyre tells the true story of Oleg Gordievsky, a KGB officer who became a secret agent for British intelligence in the 1970s and 1980s, gave the West a view inside Soviet thinking at a dangerous point of the Cold War, and, after being betrayed, was smuggled out of the Soviet Union in a daring escape in 1985.",
+ "whyNow": "It reads like the best spy novel, but it's true. A club can talk about loyalty, betrayal, courage and what it costs a man and his family to switch sides.",
+ "setting": {
+  "place": "Moscow, Copenhagen, London and the Finnish border",
+  "time": "The 1960s to 1985; published 2018"
+ },
+ "themes": [
+  "Loyalty and betrayal",
+  "Courage",
+  "The Cold War",
+  "Family",
+  "Espionage"
+ ],
+ "kids": {
+  "ages": "Teens from 14",
+  "short": "14 and up",
+  "mode": "A thrilling read for a teen who likes spy stories.",
+  "notes": [
+   "Some violence and strong language."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "When did you start holding your breath?",
+    "What did you make of Gordievsky's reasons for spying?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "Was Gordievsky a traitor or a hero? Can he be both?",
+    "What did his work do for the world at the height of the Cold War?",
+    "Gordievsky's family paid a price. What do you think of his choices?",
+    "How does Macintyre build suspense in a true story?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "When has loyalty to a group clashed with your conscience?",
+    "How do you teach kids the difference between loyalty and blind obedience?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Could you have done what he did?"
+   ]
+  }
+ ],
+ "further": [],
+ "sources": [],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}
