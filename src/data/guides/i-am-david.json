@@ -1,0 +1,79 @@
+{
+ "slug": "i-am-david",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Anne Holm's novel follows twelve-year-old David, who escapes from a prison camp in Eastern Europe, where he has lived as long as he can remember. With only a compass, a loaf of bread and a message to go to Denmark, he travels alone across Europe, learning to trust and to feel joy.",
+ "whyNow": "It is a moving classic about freedom and trust.",
+ "setting": {
+  "place": "Eastern Europe, Italy, Switzerland and Denmark",
+  "time": "After the Second World War; published 1963"
+ },
+ "themes": [
+  "Freedom",
+  "Trust",
+  "Survival",
+  "Faith"
+ ],
+ "kids": {
+  "ages": "Alone from 10",
+  "short": "10 and up",
+  "mode": "Read it with your child.",
+  "notes": [
+   "Memories of prison camp cruelty and a friend's death."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "What did David learn about people?",
+    "Who was Johannes?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "Why does David trust no one?",
+    "What surprises him about freedom?",
+    "How does he find God?",
+    "Who does he find in Denmark?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "What does freedom mean to you?",
+    "How do kids learn to trust?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Trace David's route on a map."
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "I am David (editions)",
+   "url": "https://openlibrary.org/works/OL4791389W",
+   "by": "Open Library"
+  },
+  {
+   "label": "I am David (facts)",
+   "url": "https://www.wikidata.org/wiki/Q1767509",
+   "by": "Wikidata"
+  }
+ ],
+ "sources": [],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}

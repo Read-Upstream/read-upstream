@@ -1,0 +1,79 @@
+{
+ "slug": "the-hunt-for-red-october",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Tom Clancy's first thriller follows Marko Ramius, a Soviet submarine captain who tries to defect to the United States with Red October, a new submarine with a silent drive. CIA analyst Jack Ryan must convince the U.S. Navy of Ramius's intentions while the Soviet fleet hunts him.",
+ "whyNow": "It is a classic Cold War techno-thriller.",
+ "setting": {
+  "place": "The North Atlantic",
+  "time": "The 1980s; published 1984"
+ },
+ "themes": [
+  "Loyalty",
+  "Defection",
+  "Technology",
+  "Cold War"
+ ],
+ "kids": {
+  "ages": "Teens from 13",
+  "short": "13 and up",
+  "mode": "Fine for teens who like thrillers.",
+  "notes": [
+   "Military violence."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "Why did Ramius defect?",
+    "Was Ryan's hunch right?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "What is the caterpillar drive?",
+    "How does Ryan guess Ramius's plan?",
+    "How do they fool the Soviets?",
+    "What does it show about the Cold War?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "What do you remember about the Cold War?",
+    "When would you defect?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Visit a submarine museum."
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "The Hunt for Red October (editions)",
+   "url": "https://openlibrary.org/works/OL449016W",
+   "by": "Open Library"
+  },
+  {
+   "label": "The Hunt for Red October (facts)",
+   "url": "https://www.wikidata.org/wiki/Q5255573",
+   "by": "Wikidata"
+  }
+ ],
+ "sources": [],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}

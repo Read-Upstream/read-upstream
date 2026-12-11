@@ -1,0 +1,85 @@
+{
+ "slug": "hunger",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Knut Hamsun's novel follows a starving young writer wandering the streets of Kristiania, now Oslo, in the 1880s. Too proud to beg, he grows more desperate, erratic and strange, narrating his own mind's swings with eerie clarity.",
+ "whyNow": "It is a pioneering psychological novel about pride and starvation.",
+ "setting": {
+  "place": "Kristiania, Norway",
+  "time": "The 1880s; published 1890"
+ },
+ "themes": [
+  "Hunger",
+  "Pride",
+  "Madness",
+  "Art"
+ ],
+ "kids": {
+  "ages": "Teens from 16",
+  "short": "16 and up",
+  "mode": "Better for adults.",
+  "notes": [
+   "Starvation and mental breakdown."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "Why won't he ask for help?",
+    "Did the style unsettle you?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "What does hunger do to his mind?",
+    "Who is Ylajali?",
+    "Why does he pawn his things?",
+    "What does the ending mean?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "When has pride kept you from asking for help?",
+    "How do you think about Hamsun's later politics?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Read about Hamsun's life and Nobel."
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "Hunger (editions)",
+   "url": "https://openlibrary.org/works/OL573193W",
+   "by": "Open Library"
+  },
+  {
+   "label": "Hunger (facts)",
+   "url": "https://www.wikidata.org/wiki/Q1062365",
+   "by": "Wikidata"
+  }
+ ],
+ "sources": [
+  {
+   "label": "Hunger, ebook #8387",
+   "url": "https://www.gutenberg.org/ebooks/8387",
+   "by": "Project Gutenberg"
+  }
+ ],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}

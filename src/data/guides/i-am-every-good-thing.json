@@ -1,0 +1,74 @@
+{
+ "slug": "i-am-every-good-thing",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Derrick Barnes's picture book, illustrated by Gordon C. James, is a confident celebration in the voice of a young Black boy, who says he is a builder, a friend, a nonstop ball of energy, and every good thing, and deserves to be loved.",
+ "whyNow": "It is a joyful, affirming book for every child.",
+ "setting": {
+  "place": "A boy's everyday world",
+  "time": "Published 2020"
+ },
+ "themes": [
+  "Self-worth",
+  "Joy",
+  "Identity",
+  "Love"
+ ],
+ "kids": {
+  "ages": "Aloud from 3",
+  "short": "3 and up",
+  "mode": "Read it aloud with energy.",
+  "notes": [
+   "Nothing a parent needs to worry about."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "Which line did you love?",
+    "What good things are you?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "What does the boy say he is?",
+    "How do the pictures show joy?",
+    "Why does he say he's worthy?",
+    "What does 'every good thing' mean?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "How do you build kids' confidence?",
+    "What good things is your child?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Make an 'I am' poster."
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "I Am Every Good Thing (editions)",
+   "url": "https://openlibrary.org/works/OL20760105W",
+   "by": "Open Library"
+  }
+ ],
+ "sources": [],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}

@@ -1,0 +1,79 @@
+{
+ "slug": "the-hungry-brain",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Stephan Guyenet, a neuroscientist, explains how the brain regulates hunger and body fat. He argues that our brains evolved for scarcity, and that today's abundant, tasty, cheap processed food overwhelms the systems meant to keep us at a healthy weight.",
+ "whyNow": "It is a clear, science-based look at why we overeat.",
+ "setting": {
+  "place": "The brain and modern food",
+  "time": "Published 2017"
+ },
+ "themes": [
+  "Health",
+  "Science",
+  "Food",
+  "Habits"
+ ],
+ "kids": {
+  "ages": "Teens from 15",
+  "short": "15 and up",
+  "mode": "Read it with older teens.",
+  "notes": [
+   "Discussion of weight."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "What surprised you?",
+    "Will you eat differently?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "What is the lipostat?",
+    "Why are processed foods so rewarding?",
+    "How does sleep affect hunger?",
+    "What does Guyenet recommend?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "How do you talk about food with kids?",
+    "What food habits did you grow up with?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Cook a simple whole-food meal together."
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "The Hungry Brain (editions)",
+   "url": "https://openlibrary.org/works/OL20048779W",
+   "by": "Open Library"
+  },
+  {
+   "label": "The Hungry Brain (facts)",
+   "url": "https://www.wikidata.org/wiki/Q96409043",
+   "by": "Wikidata"
+  }
+ ],
+ "sources": [],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}

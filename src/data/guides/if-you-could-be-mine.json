@@ -1,0 +1,79 @@
+{
+ "slug": "if-you-could-be-mine",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Sara Farizan's novel follows Sahar, a seventeen-year-old girl in Tehran who has loved her best friend Nasrin since childhood. When Nasrin's family arranges her marriage, Sahar considers gender transition, which is legal in Iran while same-sex love is not, to be with her.",
+ "whyNow": "It is a moving novel about love, identity and law in Iran.",
+ "setting": {
+  "place": "Tehran, Iran",
+  "time": "Published 2013"
+ },
+ "themes": [
+  "Love",
+  "Identity",
+  "Law",
+  "Family"
+ ],
+ "kids": {
+  "ages": "Teens from 14",
+  "short": "14 and up",
+  "mode": "Read it with your teen.",
+  "notes": [
+   "Homophobia, legal danger and a discussion of gender transition."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "What would you do in Sahar's place?",
+    "Is Nasrin fair to Sahar?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "Why is Sahar's love dangerous?",
+    "What does she learn from the transgender women she meets?",
+    "How does her father react?",
+    "What does she decide?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "How do laws shape love?",
+    "How do you support kids figuring out who they are?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Learn about life in modern Iran."
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "If You Could Be Mine (editions)",
+   "url": "https://openlibrary.org/works/OL17582766W",
+   "by": "Open Library"
+  },
+  {
+   "label": "If You Could Be Mine (facts)",
+   "url": "https://www.wikidata.org/wiki/Q99828110",
+   "by": "Wikidata"
+  }
+ ],
+ "sources": [],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}

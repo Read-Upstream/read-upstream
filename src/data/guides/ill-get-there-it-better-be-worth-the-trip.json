@@ -1,0 +1,80 @@
+{
+ "slug": "ill-get-there-it-better-be-worth-the-trip",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "John Donovan's novel follows Davy Ross, a thirteen-year-old who moves to New York City to live with his divorced, heavy-drinking mother after the grandmother who raised him dies. His dachshund Fred is his closest companion, until a confusing closeness with his friend Altschuler brings shame and loss.",
+ "whyNow": "It is often called the first young adult novel to address a same-sex relationship.",
+ "setting": {
+  "place": "New York City",
+  "time": "The late 1960s; published 1969"
+ },
+ "themes": [
+  "Loneliness",
+  "Identity",
+  "Family",
+  "Grief"
+ ],
+ "kids": {
+  "ages": "Teens from 13",
+  "short": "13 and up",
+  "mode": "Read it with your teen and talk about the era.",
+  "notes": [
+   "A parent's alcoholism, a dog's death and the shame of the era around gay feelings."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "Why did Davy feel guilty?",
+    "What did Fred mean to him?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "What does Davy lose when his grandmother dies?",
+    "How does his mother cope?",
+    "What happens with Altschuler?",
+    "What does the title mean?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "How have attitudes changed since 1969?",
+    "How do you help a lonely kid?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Compare it with a recent YA novel."
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "I’ll Get There. It Better Be Worth the Trip. (editions)",
+   "url": "https://openlibrary.org/works/OL6833027W",
+   "by": "Open Library"
+  }
+ ],
+ "sources": [
+  {
+   "label": "I'll get there, it better be worth the trip; a novel.",
+   "url": "https://babel.hathitrust.org/cgi/pt?id=mdp.39015000576002",
+   "by": "HathiTrust"
+  }
+ ],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}
