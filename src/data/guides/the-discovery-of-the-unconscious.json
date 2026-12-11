@@ -1,0 +1,85 @@
+{
+ "slug": "the-discovery-of-the-unconscious",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Henri Ellenberger's massive history traces the idea of the unconscious mind, from exorcists and magnetizers like Mesmer through hypnotism to the great systems of Janet, Freud, Adler and Jung, placing each in his time and culture.",
+ "whyNow": "It is the classic history of dynamic psychiatry.",
+ "setting": {
+  "place": "Europe",
+  "time": "The 1700s to 1900s; published 1970"
+ },
+ "themes": [
+  "Psychology",
+  "The unconscious",
+  "History",
+  "Healing"
+ ],
+ "kids": {
+  "ages": "Teens from 17",
+  "short": "17 and up",
+  "mode": "Better for adults.",
+  "notes": [
+   "Nothing a parent needs to worry about."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "Which thinker surprised you?",
+    "Was Freud original?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "Who was Mesmer?",
+    "What did Janet discover?",
+    "How did Freud and Jung split?",
+    "What is 'creative illness'?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "How do you think about the unconscious?",
+    "Which ideas about the mind shaped you?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Read one chapter on a thinker you know."
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "The Discovery of the Unconscious (editions)",
+   "url": "https://openlibrary.org/works/OL4319347W",
+   "by": "Open Library"
+  },
+  {
+   "label": "The Discovery of the Unconscious (facts)",
+   "url": "https://www.wikidata.org/wiki/Q3656259",
+   "by": "Wikidata"
+  }
+ ],
+ "sources": [
+  {
+   "label": "The discovery of the unconscious; the history and evolution of dynamic psychiatry /",
+   "url": "https://babel.hathitrust.org/cgi/pt?id=mdp.39015070044121",
+   "by": "HathiTrust"
+  }
+ ],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}

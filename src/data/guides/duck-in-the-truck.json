@@ -1,0 +1,74 @@
+{
+ "slug": "duck-in-the-truck",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Jez Alborough's rhyming picture book follows Duck, whose truck gets stuck in the muck. Frog, Sheep and Goat all try to push it out, and the more they help the muddier everyone gets.",
+ "whyNow": "It is a bouncy, funny read-aloud about helping.",
+ "setting": {
+  "place": "A muddy country road",
+  "time": "Published 1999"
+ },
+ "themes": [
+  "Helping",
+  "Teamwork",
+  "Rhyme",
+  "Humor"
+ ],
+ "kids": {
+  "ages": "Aloud from 2",
+  "short": "2 and up",
+  "mode": "Read it aloud and enjoy the rhymes.",
+  "notes": [
+   "Nothing a parent needs to worry about."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "Who helped Duck?",
+    "What got stuck next?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "Why is the truck stuck?",
+    "How do they push?",
+    "What happens to Goat's boat?",
+    "How do they get out?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "When have friends helped you?",
+    "How do you encourage kids to help?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Play in the mud and make a little 'muck.'"
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "Duck in the Truck (editions)",
+   "url": "https://openlibrary.org/works/OL58452W",
+   "by": "Open Library"
+  }
+ ],
+ "sources": [],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}

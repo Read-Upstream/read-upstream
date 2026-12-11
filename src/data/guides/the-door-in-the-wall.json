@@ -1,0 +1,88 @@
+{
+ "slug": "the-door-in-the-wall",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Marguerite de Angeli's novel follows Robin, a nobleman's son in 14th-century England, who falls ill and loses the use of his legs while his parents are away. Taken in by Brother Luke, a monk, he learns to carve, read, swim and use crutches, and when his town is besieged he finds a way to help.",
+ "whyNow": "It is a Newbery winner about disability, patience and courage.",
+ "setting": {
+  "place": "Medieval London and the Welsh border",
+  "time": "The 1300s; published 1949"
+ },
+ "themes": [
+  "Courage",
+  "Disability",
+  "Patience",
+  "Faith"
+ ],
+ "kids": {
+  "ages": "Alone from 9",
+  "short": "9 and up",
+  "mode": "Read it aloud together.",
+  "notes": [
+   "Illness, plague and a siege."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "What is the door in the wall?",
+    "How did Robin help?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "What does Brother Luke teach?",
+    "How does Robin learn to move?",
+    "What happens at the siege?",
+    "How does his father react?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "How do you face setbacks?",
+    "How do you talk with kids about disability?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Carve something simple out of soap."
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "The Door in the Wall (editions)",
+   "url": "https://openlibrary.org/works/OL112822W",
+   "by": "Open Library"
+  },
+  {
+   "label": "The Door in the Wall (facts)",
+   "url": "https://www.wikidata.org/wiki/Q7730695",
+   "by": "Wikidata"
+  }
+ ],
+ "sources": [
+  {
+   "label": "The door in the wall.",
+   "url": "https://babel.hathitrust.org/cgi/pt?id=uva.x001326200",
+   "by": "HathiTrust"
+  }
+ ],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ],
+ "awards": [
+  "Newbery Medal, 1950"
+ ]
+}

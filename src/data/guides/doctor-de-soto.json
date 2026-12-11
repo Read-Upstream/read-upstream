@@ -1,0 +1,85 @@
+{
+ "slug": "doctor-de-soto",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "William Steig's picture book follows Doctor De Soto, a mouse dentist who won't treat dangerous animals. When a fox with a toothache begs for help, De Soto and his wife take pity on him, but realize the fox plans to eat them, and outfox him.",
+ "whyNow": "It is a clever, funny book about kindness and wits.",
+ "setting": {
+  "place": "Doctor De Soto's dental office",
+  "time": "Published 1982"
+ },
+ "themes": [
+  "Cleverness",
+  "Kindness",
+  "Danger",
+  "Teamwork"
+ ],
+ "kids": {
+  "ages": "Aloud from 4",
+  "short": "4 and up",
+  "mode": "Read it aloud.",
+  "notes": [
+   "Nothing a parent needs to worry about."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "How did they outfox the fox?",
+    "Should they have helped him?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "Why do they help the fox?",
+    "What does the fox plan?",
+    "What is the secret formula?",
+    "Who is the cleverest?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "When should you help someone risky?",
+    "How do you teach kids about tricks?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Visit the dentist and talk about it."
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "Doctor De Soto (editions)",
+   "url": "https://openlibrary.org/works/OL15211387W",
+   "by": "Open Library"
+  },
+  {
+   "label": "Doctor De Soto (facts)",
+   "url": "https://www.wikidata.org/wiki/Q5287304",
+   "by": "Wikidata"
+  }
+ ],
+ "sources": [
+  {
+   "label": "Doctor De Soto /",
+   "url": "https://babel.hathitrust.org/cgi/pt?id=mdp.39015064789426",
+   "by": "HathiTrust"
+  }
+ ],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}

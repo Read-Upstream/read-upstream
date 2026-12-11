@@ -1,0 +1,88 @@
+{
+ "slug": "drummer-hoff",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Barbara Emberley's cumulative rhyme, illustrated in bold woodcuts by Ed Emberley, adapts an old folk verse. Soldiers each bring a part of a cannon, from the barrel to the powder, but 'Drummer Hoff fired it off.' Flowers and birds take over the cannon at the end.",
+ "whyNow": "It is a Caldecott winner, bright and rhythmic.",
+ "setting": {
+  "place": "A battlefield",
+  "time": "Published 1967"
+ },
+ "themes": [
+  "Rhythm",
+  "War and peace",
+  "Cooperation",
+  "Art"
+ ],
+ "kids": {
+  "ages": "Aloud from 2",
+  "short": "2 and up",
+  "mode": "Read it aloud and say the refrain together.",
+  "notes": [
+   "A cannon blast."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "What happens to the cannon at the end?",
+    "Which soldier did you like?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "What does each soldier bring?",
+    "How does the rhyme build?",
+    "What does the ending show?",
+    "Why are the pictures so bold?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "How do you talk with kids about war?",
+    "Which rhymes did you know as a child?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Make a woodcut-style print with potato stamps."
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "Drummer Hoff (editions)",
+   "url": "https://openlibrary.org/works/OL15138268W",
+   "by": "Open Library"
+  },
+  {
+   "label": "Drummer Hoff (facts)",
+   "url": "https://www.wikidata.org/wiki/Q5309193",
+   "by": "Wikidata"
+  }
+ ],
+ "sources": [
+  {
+   "label": "Drummer Hoff /",
+   "url": "https://babel.hathitrust.org/cgi/pt?id=mdp.39015011527846",
+   "by": "HathiTrust"
+  }
+ ],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ],
+ "awards": [
+  "Caldecott Medal, 1968"
+ ]
+}

@@ -1,0 +1,88 @@
+{
+ "slug": "dobry",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Monica Shannon's novel follows Dobry, a peasant boy in a Bulgarian mountain village in the early 1900s, who dreams of becoming an artist. His grandfather tells stories and supports him, while his mother wants him to farm, until a sculpture of the Nativity in snow shows his gift.",
+ "whyNow": "It is a Newbery winner about art and village life.",
+ "setting": {
+  "place": "A Bulgarian village",
+  "time": "The early 1900s; published 1934"
+ },
+ "themes": [
+  "Art",
+  "Family",
+  "Tradition",
+  "Dreams"
+ ],
+ "kids": {
+  "ages": "Alone from 10",
+  "short": "10 and up",
+  "mode": "Read it aloud.",
+  "notes": [
+   "Nothing a parent needs to worry about."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "What did Dobry sculpt?",
+    "Who believed in him?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "What does Grandfather teach?",
+    "Why does his mother hesitate?",
+    "What happens with the snow sculpture?",
+    "What is village life like?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "Who supported your dreams?",
+    "How do you balance tradition and new paths?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Build a snow or clay sculpture."
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "Dobry (editions)",
+   "url": "https://openlibrary.org/works/OL4303388W",
+   "by": "Open Library"
+  },
+  {
+   "label": "Dobry (facts)",
+   "url": "https://www.wikidata.org/wiki/Q5286883",
+   "by": "Wikidata"
+  }
+ ],
+ "sources": [
+  {
+   "label": "Dobry /",
+   "url": "https://babel.hathitrust.org/cgi/pt?id=mdp.39015011687004",
+   "by": "HathiTrust"
+  }
+ ],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ],
+ "awards": [
+  "Newbery Medal, 1935"
+ ]
+}

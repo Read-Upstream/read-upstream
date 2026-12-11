@@ -1,0 +1,68 @@
+{
+ "slug": "the-doctor-dolittle-series",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Hugh Lofting's books follow Doctor John Dolittle, a kind English doctor in Puddleby-on-the-Marsh who learns to talk to animals from his parrot Polynesia. He travels the world with his animal friends and young Tommy Stubbins, curing animals and finding adventures. Some editions have been revised to remove racist content.",
+ "whyNow": "They are classic animal adventures; families should know the originals contain racist stereotypes.",
+ "setting": {
+  "place": "Puddleby-on-the-Marsh and around the world",
+  "time": "Published 1920 to 1952"
+ },
+ "themes": [
+  "Animals",
+  "Kindness",
+  "Adventure",
+  "Curiosity"
+ ],
+ "kids": {
+  "ages": "Alone from 8",
+  "short": "8 and up",
+  "mode": "Choose a revised edition and talk about the originals.",
+  "notes": [
+   "Racist stereotypes in original editions."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "Which animal would you talk to?",
+    "Who is the pushmi-pullyu?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "How does Dolittle learn animal language?",
+    "What happens in Africa?",
+    "Who is Tommy Stubbins?",
+    "Why were the books revised?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "How do you read old books with racist content?",
+    "What animal would you want to talk to?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Invent your own strange animal."
+   ]
+  }
+ ],
+ "further": [],
+ "sources": [],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}

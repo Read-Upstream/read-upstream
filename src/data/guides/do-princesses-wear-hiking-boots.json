@@ -1,0 +1,74 @@
+{
+ "slug": "do-princesses-wear-hiking-boots",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Carmela LaVigna Coyle's rhyming picture book, illustrated by Mike Gordon and Carl Gordon, follows a girl in a tiara who asks her mother questions about what princesses do. Can they climb trees, play in the dirt, ride bikes? The answer is yes.",
+ "whyNow": "It is a cheerful book about girls being adventurous.",
+ "setting": {
+  "place": "A girl's everyday adventures",
+  "time": "Published 2003"
+ },
+ "themes": [
+  "Girls",
+  "Adventure",
+  "Confidence",
+  "Play"
+ ],
+ "kids": {
+  "ages": "Aloud from 3",
+  "short": "3 and up",
+  "mode": "Read it aloud.",
+  "notes": [
+   "Nothing a parent needs to worry about."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "What would your princess do?",
+    "Can princesses be messy?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "What does the girl ask?",
+    "How does Mom answer?",
+    "What adventures does she have?",
+    "What makes a princess?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "How do you encourage girls to be adventurous?",
+    "What did you dream of being?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Go on a hike in a crown."
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "Do Princesses Wear Hiking Boots? (editions)",
+   "url": "https://openlibrary.org/works/OL5714466W",
+   "by": "Open Library"
+  }
+ ],
+ "sources": [],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}
