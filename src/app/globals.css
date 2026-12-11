@@ -232,7 +232,6 @@ select.field {
 /* A header section link (SectionLink) is underlined while its section's sub-menu (SubNav) is on the page. */
 body:has([data-subnav="upstream"]) [data-section="upstream"],
 body:has([data-subnav="books"]) [data-section="books"],
-body:has([data-subnav="clubs"]) [data-section="clubs"],
 body:has([data-subnav="account"]) [data-section="account"] {
   @apply underline decoration-accent decoration-2;
 }
