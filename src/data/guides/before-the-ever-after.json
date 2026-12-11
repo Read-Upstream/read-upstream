@@ -1,0 +1,82 @@
+{
+ "slug": "before-the-ever-after",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Jacqueline Woodson's novel in verse follows ZJ, a twelve-year-old boy whose father is a beloved professional football star. When his dad begins to suffer memory loss, headaches and rage from head injuries, ZJ and his friends struggle to understand.",
+ "whyNow": "It is a moving story about a family facing a father's brain injury.",
+ "setting": {
+  "place": "The United States",
+  "time": "Published 2020"
+ },
+ "themes": [
+  "Family",
+  "Illness",
+  "Friendship",
+  "Sports"
+ ],
+ "kids": {
+  "ages": "Alone from 10",
+  "short": "10 and up",
+  "mode": "Read with a parent.",
+  "notes": [
+   "A parent's brain injury and decline."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "What helps ZJ most?",
+    "What should the game do?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "What changed in ZJ's dad?",
+    "How do ZJ's friends help?",
+    "What music does ZJ make?",
+    "What does the title mean?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "How would you talk with kids about a parent's illness?",
+    "What do you think of football's risks?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Write a song about someone you love."
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "Before the Ever After (editions)",
+   "url": "https://openlibrary.org/works/OL20904971W",
+   "by": "Open Library"
+  },
+  {
+   "label": "Before the Ever After (facts)",
+   "url": "https://www.wikidata.org/wiki/Q109537591",
+   "by": "Wikidata"
+  }
+ ],
+ "sources": [],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ],
+ "awards": [
+  "Coretta Scott King Author Award, 2021"
+ ]
+}

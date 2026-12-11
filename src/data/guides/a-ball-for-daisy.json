@@ -1,0 +1,82 @@
+{
+ "slug": "a-ball-for-daisy",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Chris Raschka's wordless picture book follows Daisy, a little dog who loves her red ball. When another dog pops it, Daisy is heartbroken, until the other dog's owner brings a new blue ball.",
+ "whyNow": "It is a tender, wordless story about loss and friendship.",
+ "setting": {
+  "place": "A park",
+  "time": "Published 2011"
+ },
+ "themes": [
+  "Loss",
+  "Friendship",
+  "Love",
+  "Sharing"
+ ],
+ "kids": {
+  "ages": "Read aloud from 2",
+  "short": "2 and up",
+  "mode": "Perfect for small kids.",
+  "notes": [
+   "Nothing a parent needs to worry about."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "How does Daisy feel?",
+    "How can you tell without words?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "What happens to the ball?",
+    "How does Daisy show sadness?",
+    "Who helps?",
+    "How does it end?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "How do you help kids through small losses?",
+    "What toy did you lose as a child?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Tell the story together in your own words."
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "A Ball for Daisy (editions)",
+   "url": "https://openlibrary.org/works/OL15455338W",
+   "by": "Open Library"
+  },
+  {
+   "label": "A Ball for Daisy (facts)",
+   "url": "https://www.wikidata.org/wiki/Q4655331",
+   "by": "Wikidata"
+  }
+ ],
+ "sources": [],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ],
+ "awards": [
+  "Caldecott Medal, 2012"
+ ]
+}

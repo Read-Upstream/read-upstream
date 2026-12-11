@@ -1,0 +1,85 @@
+{
+ "slug": "berlin-alexanderplatz",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Alfred Döblin's novel follows Franz Biberkopf, a former transport worker just released from prison, who swears to go straight in 1920s Berlin. Betrayed by friends and drawn back into crime, he suffers terrible blows in a city rendered through a collage of voices, ads and songs.",
+ "whyNow": "It is a landmark modernist novel of the big city.",
+ "setting": {
+  "place": "Berlin, Germany",
+  "time": "1927 to 1929; published 1929"
+ },
+ "themes": [
+  "Fate",
+  "The city",
+  "Crime",
+  "Redemption"
+ ],
+ "kids": {
+  "ages": "Adults",
+  "short": "18 and up",
+  "mode": "For adults only.",
+  "notes": [
+   "Murder, violence against women and crime."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "Can Franz go straight?",
+    "Why does Döblin use a collage?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "What does Reinhold do?",
+    "Why does Franz trust him?",
+    "What happens to Mieze?",
+    "Is the ending hopeful?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "What helps people start again?",
+    "How does a city shape a life?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Walk a busy city street and note every sound."
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "Berlin Alexanderplatz (editions)",
+   "url": "https://openlibrary.org/works/OL1434640W",
+   "by": "Open Library"
+  },
+  {
+   "label": "Berlin Alexanderplatz (facts)",
+   "url": "https://www.wikidata.org/wiki/Q694245",
+   "by": "Wikidata"
+  }
+ ],
+ "sources": [
+  {
+   "label": "Berlin Alexanderplatz : the story of Franz Biberkopf /",
+   "url": "https://babel.hathitrust.org/cgi/pt?id=uc1.32106011860282",
+   "by": "HathiTrust"
+  }
+ ],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}

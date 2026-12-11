@@ -1,0 +1,74 @@
+{
+ "slug": "beyond-me",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Annie Donwerth-Chikamatsu's novel in verse follows Maya, an eleven-year-old girl living in Japan, during and after the great earthquake and tsunami of March 2011. Frightened by aftershocks and news of the disaster, she finds ways to help others and face her fears.",
+ "whyNow": "It is a gentle story about fear, hope and helping after disaster.",
+ "setting": {
+  "place": "Japan",
+  "time": "2011; published 2020"
+ },
+ "themes": [
+  "Fear",
+  "Helping",
+  "Resilience",
+  "Family"
+ ],
+ "kids": {
+  "ages": "Alone from 9",
+  "short": "9 and up",
+  "mode": "Read with a parent.",
+  "notes": [
+   "Earthquake, tsunami and news of deaths."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "How does Maya face her fears?",
+    "How does she help?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "What happened in March 2011?",
+    "What scares Maya most?",
+    "How does her family cope?",
+    "What does 'beyond me' mean?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "How do you talk with kids about disasters?",
+    "How does your family help others?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Make an emergency kit together."
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "Beyond Me (editions)",
+   "url": "https://openlibrary.org/works/OL20759290W",
+   "by": "Open Library"
+  }
+ ],
+ "sources": [],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}

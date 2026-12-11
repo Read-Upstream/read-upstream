@@ -1,0 +1,88 @@
+{
+ "slug": "before-we-were-free",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Julia Alvarez's novel follows Anita de la Torre, a twelve-year-old girl in the Dominican Republic in 1960 and 1961, under the dictator Rafael Trujillo. As her relatives flee and her father joins a plot against the regime, her family's life becomes dangerous, and Anita must hide.",
+ "whyNow": "It is a gripping story of growing up under dictatorship.",
+ "setting": {
+  "place": "Santo Domingo, Dominican Republic",
+  "time": "1960 to 1961; published 2002"
+ },
+ "themes": [
+  "Freedom",
+  "Fear",
+  "Family",
+  "Courage"
+ ],
+ "kids": {
+  "ages": "Alone from 11",
+  "short": "11 and up",
+  "mode": "Read with a parent.",
+  "notes": [
+   "Political violence and a predatory dictator."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "What does freedom mean to Anita?",
+    "How does she stay strong?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "Why does her family stay?",
+    "What is the plot?",
+    "How does hiding change her?",
+    "What does she learn from her diary?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "What freedoms do you take for granted?",
+    "What would you risk for freedom?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Look up the Mirabal sisters."
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "Before We Were Free (editions)",
+   "url": "https://openlibrary.org/works/OL20179931W",
+   "by": "Open Library"
+  },
+  {
+   "label": "Before We Were Free (facts)",
+   "url": "https://www.wikidata.org/wiki/Q137808554",
+   "by": "Wikidata"
+  }
+ ],
+ "sources": [
+  {
+   "label": "Before we were free /",
+   "url": "https://babel.hathitrust.org/cgi/pt?id=mdp.39015056265740",
+   "by": "HathiTrust"
+  }
+ ],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ],
+ "awards": [
+  "Pura Belpré Author Award, 2004"
+ ]
+}
