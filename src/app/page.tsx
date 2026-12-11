@@ -454,14 +454,14 @@ export default async function Home() {
         </h2>
         <p className="serif mt-4 max-w-2xl text-heading leading-snug">The decline of reading is the biggest cultural shift of our time.</p>
 
-        {/* 2x2: screen time and reading time across, adults and young people down. On phones each row's name sits above its pair. */}
+        {/* 2x2: screen time and reading time across, everyone and young people down. On phones each row's name sits above its pair. */}
         <div className="mt-10 grid max-w-5xl grid-cols-2 gap-3 sm:grid-cols-[auto_1fr_1fr] sm:gap-4">
           <span className="hidden sm:block" />
           <p className="eyebrow">Screen time</p>
           <p className="eyebrow">Reading time</p>
-          {(["adults", "kids"] as const).map((row) => (
+          {(["everyone", "kids"] as const).map((row) => (
             <Fragment key={row}>
-              <p className="eyebrow col-span-2 mt-3 sm:col-span-1 sm:mt-0 sm:self-center sm:pr-2">{row === "adults" ? "Adults" : "Young people"}</p>
+              <p className="eyebrow col-span-2 mt-3 sm:col-span-1 sm:mt-0 sm:self-center sm:pr-2">{row === "everyone" ? "Everyone" : "Young people"}</p>
               {(["screen", "reading"] as const).map((col) => {
                 const s = STATS.find((x) => x.row === row && x.col === col)!;
                 const Icon = STAT_ICON[s.icon];
