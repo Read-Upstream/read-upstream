@@ -1,0 +1,87 @@
+{
+ "slug": "fahrenheit-451",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Ray Bradbury's novel imagines a future America where books are banned and firemen burn them. Guy Montag, a fireman, begins to question his work after meeting Clarisse, a curious teenage neighbor, and stealing a book. As his wife loses herself in giant TV screens, he joins a hidden group of people who memorize books to save them.",
+ "whyNow": "It is a classic about censorship, screens and thinking for yourself, more relevant than ever. A family can talk about what screens and books do to us.",
+ "setting": {
+  "place": "An unnamed American city and the countryside",
+  "time": "The future; published 1953"
+ },
+ "themes": [
+  "Censorship",
+  "Screens and distraction",
+  "Knowledge",
+  "Courage",
+  "Memory"
+ ],
+ "kids": {
+  "ages": "Teens from 13",
+  "short": "13 and up",
+  "mode": "A great book for a parent and teen to read and discuss.",
+  "notes": [
+   "A woman burns herself with her books.",
+   "A killing by flamethrower."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "What book would you memorize?",
+    "Which part felt most like today?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "Why did people stop reading, according to Beatty?",
+    "What does Clarisse give Montag?",
+    "How do the 'parlor walls' compare to our screens?",
+    "What does the ending hope for?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "How do screens shape your family's attention?",
+    "How do you help kids love books?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Which book would you be?"
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "Fahrenheit 451 (editions)",
+   "url": "https://openlibrary.org/works/OL103200W",
+   "by": "Open Library"
+  },
+  {
+   "label": "Fahrenheit 451 (facts)",
+   "url": "https://www.wikidata.org/wiki/Q202009",
+   "by": "Wikidata"
+  }
+ ],
+ "sources": [
+  {
+   "label": "Fahrenheit 451 /",
+   "url": "https://babel.hathitrust.org/cgi/pt?id=mdp.39015046337054",
+   "by": "HathiTrust"
+  }
+ ],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}

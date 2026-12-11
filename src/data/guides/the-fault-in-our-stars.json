@@ -1,0 +1,81 @@
+{
+ "slug": "the-fault-in-our-stars",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "John Green's novel is narrated by Hazel Grace Lancaster, sixteen, living with terminal thyroid cancer, who meets Augustus Waters, a charming boy in remission, at a cancer support group. They fall in love, and travel to Amsterdam to meet the author of Hazel's favorite novel, hoping for answers about how its story ends.",
+ "whyNow": "It is a funny, heartbreaking love story about illness and meaning. A parent and teen can talk about death, love and living well.",
+ "setting": {
+  "place": "Indianapolis and Amsterdam",
+  "time": "The present; published 2012"
+ },
+ "themes": [
+  "Love",
+  "Mortality",
+  "Meaning",
+  "Illness",
+  "Family"
+ ],
+ "kids": {
+  "ages": "Teens from 13",
+  "short": "13 and up",
+  "mode": "A great book for a parent and teen; have tissues ready.",
+  "notes": [
+   "A main character's death from cancer.",
+   "A sexual relationship, not explicit; some language."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "What did you love about Hazel and Gus?",
+    "Did the ending surprise you?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "What does Gus fear most?",
+    "Why does Hazel need to know how her favorite book ends?",
+    "What did you make of Peter Van Houten?",
+    "What makes a life matter?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "How do you talk about death in your family?",
+    "What would you want your kids to know about loving well?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Okay?"
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "The Fault in Our Stars (editions)",
+   "url": "https://openlibrary.org/works/OL16444438W",
+   "by": "Open Library"
+  },
+  {
+   "label": "The Fault in Our Stars (facts)",
+   "url": "https://www.wikidata.org/wiki/Q658375",
+   "by": "Wikidata"
+  }
+ ],
+ "sources": [],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}

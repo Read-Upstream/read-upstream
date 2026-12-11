@@ -1,0 +1,80 @@
+{
+ "slug": "fifty-shades-of-grey",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "E. L. James's romance follows Anastasia Steele, a college senior in Washington State, who interviews the young billionaire Christian Grey for her school newspaper and is drawn into a relationship in which he asks her to sign a contract making her his submissive partner.",
+ "whyNow": "It was one of the fastest-selling books ever and a cultural phenomenon. A club of adults can talk about why, and about power and consent in relationships.",
+ "setting": {
+  "place": "Vancouver and Seattle, Washington",
+  "time": "The present; published 2011"
+ },
+ "themes": [
+  "Power",
+  "Consent",
+  "Romance",
+  "Control",
+  "Wealth"
+ ],
+ "kids": {
+  "ages": "Adults",
+  "short": "Adults",
+  "mode": "An adult book only.",
+  "notes": [
+   "Explicit sexual content throughout, including BDSM."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "Why do you think this book sold so many copies?",
+    "What did you make of Ana?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "Is Christian romantic or controlling?",
+    "What does the book say about consent?",
+    "How does wealth shape the story?",
+    "Why do critics and readers disagree so much about it?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "What do you want your kids to know about healthy relationships?",
+    "How do you talk with teens about media like this?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Is this a love story?"
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "Fifty Shades of Grey (editions)",
+   "url": "https://openlibrary.org/works/OL16336633W",
+   "by": "Open Library"
+  },
+  {
+   "label": "Fifty Shades of Grey (facts)",
+   "url": "https://www.wikidata.org/wiki/Q557867",
+   "by": "Wikidata"
+  }
+ ],
+ "sources": [],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}

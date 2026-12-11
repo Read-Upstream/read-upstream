@@ -1,0 +1,86 @@
+{
+ "slug": "democracy-in-america",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Alexis de Tocqueville, a young French aristocrat, traveled the United States in 1831 and 1832 and wrote this study of American democracy. He praised its equality, local self-government, voluntary associations and religion, and warned of the tyranny of the majority, individualism and a soft despotism that could come from leaning too much on government.",
+ "whyNow": "It is the most famous book ever written about America. A club can test his praise and warnings against the country today.",
+ "setting": {
+  "place": "The United States",
+  "time": "1831 to 1832; published 1835 and 1840"
+ },
+ "themes": [
+  "Democracy",
+  "Equality",
+  "Associations",
+  "Religion",
+  "Liberty"
+ ],
+ "kids": {
+  "ages": "Teens from 16",
+  "short": "16 and up",
+  "mode": "Read in parts with an older teen.",
+  "notes": [
+   "Nothing a parent needs to worry about."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "What did Tocqueville get most right?",
+    "What surprised you about 1830s America?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "What does he mean by the tyranny of the majority?",
+    "Why does he value associations so much?",
+    "What is soft despotism?",
+    "How did he see slavery and race?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "Which associations hold your community together?",
+    "How do you teach kids to be citizens?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Would Tocqueville recognize America today?"
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "Democracy in America (editions)",
+   "url": "https://openlibrary.org/works/OL487272W",
+   "by": "Open Library"
+  },
+  {
+   "label": "Democracy in America (facts)",
+   "url": "https://www.wikidata.org/wiki/Q784882",
+   "by": "Wikidata"
+  }
+ ],
+ "sources": [
+  {
+   "label": "Democracy in America — Volume 2, ebook #816",
+   "url": "https://www.gutenberg.org/ebooks/816",
+   "by": "Project Gutenberg"
+  }
+ ],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}

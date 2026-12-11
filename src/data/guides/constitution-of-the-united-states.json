@@ -1,0 +1,69 @@
+{
+ "slug": "constitution-of-the-united-states",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Written in Philadelphia in the summer of 1787 and ratified in 1788, the Constitution sets up the U.S. government in seven articles: a Congress to make laws, a President to carry them out, and courts to judge cases, each checking the others, with powers divided between the national government and the states. The Bill of Rights and later amendments protect individual freedoms.",
+ "whyNow": "It is the oldest written national constitution still in use. A family can read it together and talk about how it shapes their lives.",
+ "setting": {
+  "place": "Philadelphia and the United States",
+  "time": "Written 1787, with amendments to 1992"
+ },
+ "themes": [
+  "Self-government",
+  "Separation of powers",
+  "Rights",
+  "Federalism",
+  "Law"
+ ],
+ "kids": {
+  "ages": "Alone from 12; aloud from 10",
+  "short": "10 and up",
+  "mode": "Read it together in parts, starting with the Preamble and the Bill of Rights.",
+  "notes": [
+   "Its original compromises on slavery, such as the three-fifths clause."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "Which part surprised you?",
+    "Which amendment matters most to you?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "Why did the framers divide power?",
+    "How did the Constitution handle slavery, and how was that changed?",
+    "Why is it so hard to amend?",
+    "What would you add or change?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "How do the Constitution's rights show up in your daily life?",
+    "How do you teach kids to be good citizens?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "What does 'We the People' mean?"
+   ]
+  }
+ ],
+ "further": [],
+ "sources": [],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}

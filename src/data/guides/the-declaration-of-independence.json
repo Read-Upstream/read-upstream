@@ -1,0 +1,75 @@
+{
+ "slug": "the-declaration-of-independence",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Adopted by the Second Continental Congress on July 4, 1776, and drafted mainly by Thomas Jefferson, the Declaration announced that the thirteen American colonies were independent of Britain. It states that all men are created equal, with rights to life, liberty and the pursuit of happiness, that governments get their power from the consent of the governed, and lists the colonists' grievances against King George III.",
+ "whyNow": "It is the founding statement of American ideals, short enough to read aloud together on the Fourth of July.",
+ "setting": {
+  "place": "Philadelphia",
+  "time": "1776"
+ },
+ "themes": [
+  "Liberty",
+  "Equality",
+  "Self-government",
+  "Rights",
+  "Revolution"
+ ],
+ "kids": {
+  "ages": "Alone from 10; aloud from 8",
+  "short": "8 and up",
+  "mode": "Read it aloud as a family on the Fourth of July.",
+  "notes": [
+   "Nothing a parent needs to worry about."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "What line would you put on a poster?",
+    "What surprised you in the list of grievances?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "What does 'all men are created equal' mean, then and now?",
+    "Where do rights come from, according to the Declaration?",
+    "How do slavery and the Declaration fit together?",
+    "Which grievance seems most modern?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "How does your family celebrate the Fourth?",
+    "How do you teach kids what rights mean?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "What would you pledge your life to?"
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "The Declaration of Independence (editions)",
+   "url": "https://openlibrary.org/works/OL622723W",
+   "by": "Open Library"
+  }
+ ],
+ "sources": [],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}

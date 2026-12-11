@@ -1,0 +1,39 @@
+{
+ "summary": "Rod Campbell's lift-the-flap book tells of a child who writes to the zoo for a pet. The zoo sends an elephant (too big), a giraffe (too tall), a lion (too fierce) and more, each hidden under a flap, until at last they send the perfect pet: a puppy.",
+ "whyNow": "It is a toddler favorite, simple, repetitive and fun to lift and guess.",
+ "setting": [
+  "Home, with boxes from the zoo",
+  "Published 1982"
+ ],
+ "themes": [
+  "Animals",
+  "Guessing",
+  "Repetition",
+  "Pets"
+ ],
+ "kids": {
+  "ages": "Aloud from 1",
+  "short": "1 and up",
+  "mode": "A lift-the-flap read-aloud for babies and toddlers.",
+  "notes": [
+   "Nothing a parent needs to worry about."
+  ]
+ },
+ "open": [
+  "Which animal was your favorite?",
+  "What pet would you want?"
+ ],
+ "big": [
+  "Why did each animal go back?",
+  "What sound does each animal make?",
+  "Why is the puppy perfect?",
+  "What would you send back?"
+ ],
+ "home": [
+  "What pet did you want as a kid?",
+  "How do you make reading interactive?"
+ ],
+ "last": [
+  "Dear Zoo, please send me..."
+ ]
+}
