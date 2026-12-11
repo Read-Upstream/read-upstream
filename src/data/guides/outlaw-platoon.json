@@ -1,0 +1,70 @@
+{
+ "slug": "outlaw-platoon",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Sean Parnell, an Army lieutenant in the 10th Mountain Division, tells of leading his infantry platoon through sixteen months of fighting near the Pakistan border in eastern Afghanistan in 2006 and 2007, and of the bonds among his men.",
+ "whyNow": "It is an honest account of small-unit combat and leadership. A club can talk about brotherhood, courage and what soldiers carry home.",
+ "setting": {
+  "place": "Paktika province, eastern Afghanistan",
+  "time": "2006 to 2007; published 2012"
+ },
+ "themes": [
+  "Brotherhood",
+  "Leadership",
+  "Courage",
+  "War",
+  "Coming home"
+ ],
+ "kids": {
+  "ages": "Teens from 16",
+  "short": "16 and up",
+  "mode": "Graphic and intense; for older teens with a parent.",
+  "notes": [
+   "Graphic combat and deaths.",
+   "Very strong language."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "Which soldier in the platoon stayed with you?",
+    "What surprised you about the fighting?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "What made the platoon close?",
+    "How did Parnell grow as a leader?",
+    "What does the book say about the Afghan war as a whole?",
+    "How did the war follow the men home?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "Who are your 'brothers', and what made you close?",
+    "How do you talk to kids about veterans?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "What do we owe soldiers like these?"
+   ]
+  }
+ ],
+ "further": [],
+ "sources": [],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}

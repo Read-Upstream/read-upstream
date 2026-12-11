@@ -1,0 +1,69 @@
+{
+ "slug": "talking-to-strangers",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Malcolm Gladwell asks why we so often misread people we don't know. Using cases such as the arrest of Sandra Bland, Neville Chamberlain's meetings with Hitler, Bernie Madoff's fraud and the Amanda Knox case, he argues that we default to trusting others, expect people's faces to show their feelings, and forget how much context matters.",
+ "whyNow": "It is a quick, provocative read with real-world stakes, from policing to dating. A club can test Gladwell's ideas against its own experience.",
+ "setting": {
+  "place": "The United States and Europe",
+  "time": "Mostly the present; published 2019"
+ },
+ "themes": [
+  "Trust",
+  "Deception",
+  "Policing",
+  "Context",
+  "Judgment"
+ ],
+ "kids": {
+  "ages": "Teens from 15",
+  "short": "15 and up",
+  "mode": "A good book for a parent and older teen to discuss.",
+  "notes": [
+   "Discussion of suicide, sexual assault and police violence."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "Which case stayed with you?",
+    "Did you agree that we default to trust?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "Is defaulting to trust a weakness or a strength?",
+    "What did you think of Gladwell's account of the Sandra Bland arrest?",
+    "Do faces really tell us little about feelings?",
+    "Are his conclusions supported, or too neat?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "When have you badly misread a stranger?",
+    "How do you teach your kids to read people?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "What will you do differently with strangers?"
+   ]
+  }
+ ],
+ "further": [],
+ "sources": [],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}

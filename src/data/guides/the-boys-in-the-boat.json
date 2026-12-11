@@ -1,0 +1,69 @@
+{
+ "slug": "the-boys-in-the-boat",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Daniel James Brown tells the story of the University of Washington rowing crew, nine working-class young men who in 1936 won gold at the Berlin Olympics in front of Hitler. At its heart is Joe Rantz, abandoned by his family as a boy, who learns to trust his teammates.",
+ "whyNow": "It is an uplifting true story of teamwork, grit and the Depression generation. A club of any age can enjoy it.",
+ "setting": {
+  "place": "Seattle, the American West and Berlin",
+  "time": "1933 to 1936; published 2013"
+ },
+ "themes": [
+  "Teamwork",
+  "Grit",
+  "Belonging",
+  "The Depression",
+  "Trust"
+ ],
+ "kids": {
+  "ages": "Alone from 12",
+  "short": "12 and up",
+  "mode": "A great family book; there's also a version for young readers.",
+  "notes": [
+   "Joe's abandonment by his family is painful to read."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "What part of Joe's story moved you most?",
+    "Did the races grip you?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "What made this crew great?",
+    "How did the Depression shape these boys?",
+    "What role did George Pocock play?",
+    "How does the book use the Berlin Olympics?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "When have you been part of a team that clicked?",
+    "How do you teach your kids to trust others?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "What is the 'swing' in your own life?"
+   ]
+  }
+ ],
+ "further": [],
+ "sources": [],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}

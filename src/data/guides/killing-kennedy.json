@@ -1,0 +1,69 @@
+{
+ "slug": "killing-kennedy",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Bill O'Reilly and Martin Dugard tell the story of John F. Kennedy's presidency, from his inauguration in 1961 through the Bay of Pigs, the Cuban missile crisis and the civil rights struggle, alongside the life of Lee Harvey Oswald, until the assassination in Dallas on November 22, 1963.",
+ "whyNow": "It is a fast-paced telling of one of America's defining tragedies. A club can talk about leadership, character and how one day changed the country.",
+ "setting": {
+  "place": "Washington, D.C., Dallas, and the Soviet Union",
+  "time": "1961 to 1963; published 2012"
+ },
+ "themes": [
+  "Leadership",
+  "Character",
+  "Assassination",
+  "The Cold War",
+  "Grief"
+ ],
+ "kids": {
+  "ages": "Teens from 13",
+  "short": "13 and up",
+  "mode": "A teen studying American history could read it with a parent.",
+  "notes": [
+   "The assassination is described in detail."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "Where were your parents or grandparents when Kennedy was shot?",
+    "What surprised you about Kennedy's presidency?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "How does the book portray Kennedy as a man and leader?",
+    "Did the book convince you Oswald acted alone?",
+    "What did the Cuban missile crisis show about Kennedy?",
+    "What did America lose that day?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "What public tragedy do you remember most clearly?",
+    "How do you talk with kids about leaders' flaws?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "How would history differ if Kennedy had lived?"
+   ]
+  }
+ ],
+ "further": [],
+ "sources": [],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}

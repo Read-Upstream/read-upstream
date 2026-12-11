@@ -1,0 +1,42 @@
+{
+ "title": "Sandworm",
+ "author": "Andy Greenberg",
+ "summary": "Andy Greenberg, a technology reporter, tells the story of Sandworm, a team of hackers in Russia's military intelligence service that attacked Ukraine's power grid, knocking out electricity to hundreds of thousands of people, and in 2017 released NotPetya, a cyberweapon that spread worldwide and caused billions of dollars in damage.",
+ "whyNow": "It is a gripping detective story about a new kind of war that now touches everyone. A club can talk about security, technology and how nations should answer cyberattacks.",
+ "setting": [
+  "Ukraine, Russia and computer networks worldwide",
+  "2014 to 2018; published 2019"
+ ],
+ "themes": [
+  "Cyberwar",
+  "Security",
+  "Technology",
+  "Russia and Ukraine",
+  "Accountability"
+ ],
+ "kids": {
+  "ages": "Teens from 14",
+  "short": "14 and up",
+  "mode": "Great for a teen interested in computers or security.",
+  "notes": [
+   "Nothing graphic."
+  ]
+ },
+ "open": [
+  "Did you know cyberattacks could turn off a country's power?",
+  "Which part of the investigation gripped you?"
+ ],
+ "big": [
+  "Why did the world pay so little attention at first?",
+  "How should countries answer a cyberattack?",
+  "What does NotPetya show about how connected we are?",
+  "How does the book read in light of Russia's 2022 invasion of Ukraine?"
+ ],
+ "home": [
+  "How secure is your family online?",
+  "How do you teach kids about online safety?"
+ ],
+ "last": [
+  "What is the next Sandworm?"
+ ]
+}

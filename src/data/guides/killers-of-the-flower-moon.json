@@ -1,0 +1,69 @@
+{
+ "slug": "killers-of-the-flower-moon",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "David Grann tells the story of the Osage Nation in Oklahoma, made rich in the 1920s by oil found beneath their land, and of the wave of murders in which many Osage were killed for their wealth. The case became one of the first major investigations by the new Bureau of Investigation, later the FBI, led on the ground by agent Tom White, and Grann shows the killings went far wider than anyone was charged for.",
+ "whyNow": "It is gripping true crime and a hard chapter of American history most readers never learned. A club can talk about greed, justice, racism and memory.",
+ "setting": {
+  "place": "Osage County, Oklahoma",
+  "time": "The 1920s, with Grann's own research; published 2017"
+ },
+ "themes": [
+  "Greed",
+  "Justice",
+  "Racism",
+  "Memory",
+  "The early FBI"
+ ],
+ "kids": {
+  "ages": "Teens from 15",
+  "short": "15 and up",
+  "mode": "An older teen could read it with a parent; good paired with the film.",
+  "notes": [
+   "Murders described, including poisonings and a bombing."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "Had you heard of the Osage murders before?",
+    "Which person's story stayed with you most?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "How did the system make the Osage targets?",
+    "What does the case say about the early FBI?",
+    "Grann's last section widens the story. How did it change your view?",
+    "Why was this history forgotten?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "What hard history in your own region is rarely told?",
+    "How do you teach your kids about injustice in America's past?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "What does justice look like for crimes this old?"
+   ]
+  }
+ ],
+ "further": [],
+ "sources": [],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}

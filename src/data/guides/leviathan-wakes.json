@@ -1,0 +1,70 @@
+{
+ "slug": "leviathan-wakes",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "In a future where humanity has settled the solar system, Earth, Mars and the asteroid belt are close to war. Jim Holden, an officer on an ice-hauling ship, finds a derelict vessel and a secret that could destroy everyone, while Miller, a worn-out detective on the asteroid Ceres, searches for a missing young woman. Their paths cross around a terrifying discovery. It is the first book of The Expanse. James S. A. Corey is the pen name of Daniel Abraham and Ty Franck.",
+ "whyNow": "It is smart, fast science fiction with real politics. A club can talk about power, class, truth and what humanity might do with the stars.",
+ "setting": {
+  "place": "The asteroid belt, Ceres, Eros and space",
+  "time": "A few centuries from now; published 2011"
+ },
+ "themes": [
+  "Truth and power",
+  "Class and colonialism",
+  "Duty",
+  "Humanity",
+  "War"
+ ],
+ "kids": {
+  "ages": "Teens from 15",
+  "short": "15 and up",
+  "mode": "An older teen who likes science fiction could read it; parents may want to preview.",
+  "notes": [
+   "Graphic violence and body horror.",
+   "Strong language and some sexual content."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "Holden or Miller: which did you prefer?",
+    "Had you seen the TV series? How did they compare?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "Holden broadcasts the truth no matter what. Is that wise?",
+    "What does the book say about the Belters and the inner planets?",
+    "How does Miller change over the book?",
+    "What is the protomolecule really about, as a theme?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "When has telling the truth made things worse before better?",
+    "How do you talk with kids about the future?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Would you want to live in the Belt?"
+   ]
+  }
+ ],
+ "further": [],
+ "sources": [],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}

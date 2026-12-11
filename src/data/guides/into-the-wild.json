@@ -1,0 +1,69 @@
+{
+ "slug": "into-the-wild",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Jon Krakauer tells the story of Chris McCandless, a bright young man from a comfortable family who, after college in 1990, gave away his savings, took the name Alexander Supertramp and wandered across America. In 1992 he walked into the Alaskan wilderness alone, and four months later he was found dead in an abandoned bus. Krakauer retraces his journey and tries to understand him.",
+ "whyNow": "It is a haunting book that divides readers between admiration and frustration. A club can talk about freedom, family, risk and what young people are searching for.",
+ "setting": {
+  "place": "The American West and Alaska",
+  "time": "1990 to 1992; published 1996"
+ },
+ "themes": [
+  "Freedom",
+  "Risk",
+  "Family",
+  "Nature",
+  "Youth and idealism"
+ ],
+ "kids": {
+  "ages": "Teens from 14",
+  "short": "14 and up",
+  "mode": "A great book for a parent and teen to read and argue about.",
+  "notes": [
+   "A young man's death, described in detail."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "Did you admire Chris, pity him or both?",
+    "What did you make of the people he met on the road?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "What was Chris looking for? Did he find it?",
+    "How much do his family troubles explain his choices?",
+    "Krakauer sees himself in Chris. Does that make him a fair guide?",
+    "Was Chris brave or reckless?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "When you were young, what did you want to escape?",
+    "How would you respond if your child chose a path like Chris's?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "What would you say to Chris if you met him?"
+   ]
+  }
+ ],
+ "further": [],
+ "sources": [],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}

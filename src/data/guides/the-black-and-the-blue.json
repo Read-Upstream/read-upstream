@@ -1,0 +1,69 @@
+{
+ "slug": "the-black-and-the-blue",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Matthew Horace, a Black former federal agent and police officer with nearly thirty years in law enforcement, writes about race and policing in America from the inside. He draws on his own career and interviews with officers and community members to explain why mistrust runs so deep and what could change.",
+ "whyNow": "It is a rare view from someone who has worn the badge and faced bias himself. A club can talk honestly about policing, race and reform.",
+ "setting": {
+  "place": "Cities across the United States",
+  "time": "The 1980s to 2018; published 2018"
+ },
+ "themes": [
+  "Policing",
+  "Race",
+  "Justice",
+  "Reform",
+  "Trust"
+ ],
+ "kids": {
+  "ages": "Teens from 15",
+  "short": "15 and up",
+  "mode": "A good book for a parent and older teen to talk through together.",
+  "notes": [
+   "Accounts of police shootings and violence."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "What surprised you in Horace's story?",
+    "Which interview stayed with you?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "What does Horace say police culture gets wrong, and right?",
+    "How has being both Black and an officer shaped his view?",
+    "Which reforms did you find most convincing?",
+    "How has the debate changed since 2018?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "What has shaped your view of police?",
+    "How do you talk with your kids about police?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "What would build trust where you live?"
+   ]
+  }
+ ],
+ "further": [],
+ "sources": [],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}
