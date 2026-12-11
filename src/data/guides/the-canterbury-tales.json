@@ -1,0 +1,86 @@
+{
+ "slug": "the-canterbury-tales",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Geoffrey Chaucer's poem, written in Middle English in the late 1300s, gathers a group of pilgrims from every rank of society, a knight, a miller, a nun, a wife from Bath, a pardoner and more, who agree to tell stories on their way from London to Thomas Becket's shrine at Canterbury. Their tales range from romance and saints' lives to bawdy comedy.",
+ "whyNow": "It is the founding work of English literature, funny and full of life. A club can read a few tales in a modern translation and talk about human nature.",
+ "setting": {
+  "place": "The road from Southwark to Canterbury, England",
+  "time": "The late 1300s; written about 1387 to 1400"
+ },
+ "themes": [
+  "Human nature",
+  "Class",
+  "Religion and hypocrisy",
+  "Love and marriage",
+  "Storytelling"
+ ],
+ "kids": {
+  "ages": "Teens from 15",
+  "short": "15 and up",
+  "mode": "Read selected tales in a modern translation with an older teen.",
+  "notes": [
+   "Bawdy humor and sexual content in several tales."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "Which pilgrim would you want to travel with?",
+    "Which tale did you enjoy most?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "What does the Wife of Bath want?",
+    "How does Chaucer mock the church?",
+    "Why does the Pardoner admit he's a fraud?",
+    "How do the tales reveal their tellers?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "What story would you tell on the road?",
+    "How do you teach kids about hypocrisy?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Who wins the storytelling contest?"
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "The Canterbury Tales (editions)",
+   "url": "https://openlibrary.org/works/OL531767W",
+   "by": "Open Library"
+  },
+  {
+   "label": "The Canterbury Tales (facts)",
+   "url": "https://www.wikidata.org/wiki/Q191663",
+   "by": "Wikidata"
+  }
+ ],
+ "sources": [
+  {
+   "label": "The Canterbury tales /",
+   "url": "https://babel.hathitrust.org/cgi/pt?id=mdp.39015047538635",
+   "by": "HathiTrust"
+  }
+ ],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}

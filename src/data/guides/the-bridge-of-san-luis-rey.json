@@ -1,0 +1,86 @@
+{
+ "slug": "the-bridge-of-san-luis-rey",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Thornton Wilder's short novel opens in 1714, when an old rope bridge in Peru breaks and five travelers fall to their deaths. Brother Juniper, a Franciscan friar who saw it happen, sets out to prove that God had a reason, investigating the lives of the five, and their stories unfold.",
+ "whyNow": "It is a short, profound novel about fate, love and meaning. A club can talk about why bad things happen.",
+ "setting": {
+  "place": "Lima and the Andes, Peru",
+  "time": "Early 1700s; published 1927"
+ },
+ "themes": [
+  "Fate and providence",
+  "Love",
+  "Meaning",
+  "Death",
+  "Faith"
+ ],
+ "kids": {
+  "ages": "Teens from 14",
+  "short": "14 and up",
+  "mode": "A short, thoughtful read for a teen and parent.",
+  "notes": [
+   "Five deaths in the bridge's collapse."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "Which of the five lives moved you most?",
+    "Did Brother Juniper find his answer?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "Was there a reason for their deaths?",
+    "What happens to Brother Juniper?",
+    "How do the five lives connect?",
+    "What does the last line say about love?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "How do you make sense of sudden loss?",
+    "How do you talk with kids about why bad things happen?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Is love the bridge?"
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "The Bridge of San Luis Rey (editions)",
+   "url": "https://openlibrary.org/works/OL482894W",
+   "by": "Open Library"
+  },
+  {
+   "label": "The Bridge of San Luis Rey (facts)",
+   "url": "https://www.wikidata.org/wiki/Q941462",
+   "by": "Wikidata"
+  }
+ ],
+ "sources": [
+  {
+   "label": "The bridge of San Luis Rey, ebook #69768",
+   "url": "https://www.gutenberg.org/ebooks/69768",
+   "by": "Project Gutenberg"
+  }
+ ],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}

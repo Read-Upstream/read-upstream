@@ -1,0 +1,86 @@
+{
+ "slug": "the-clan-of-the-cave-bear",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Jean M. Auel's novel follows Ayla, a five-year-old Cro-Magnon girl orphaned by an earthquake about 30,000 years ago, who is taken in by a clan of Neanderthals. Different from them in mind and body, she learns their ways while defying their rules, and grows up a misfit gifted with skills they cannot accept in a woman.",
+ "whyNow": "It was a huge bestseller that made the Ice Age come alive. A club can talk about belonging, difference and what makes us human.",
+ "setting": {
+  "place": "Ice Age Europe, around the Black Sea",
+  "time": "About 30,000 years ago; published 1980"
+ },
+ "themes": [
+  "Belonging",
+  "Difference",
+  "Survival",
+  "Women's roles",
+  "Nature"
+ ],
+ "kids": {
+  "ages": "Adults",
+  "short": "Adults",
+  "mode": "An adult novel.",
+  "notes": [
+   "A rape and violence."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "What did you think of the clan's way of life?",
+    "Was Ayla a believable heroine?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "Why can't the clan accept Ayla?",
+    "How does Creb care for her?",
+    "What does Broud represent?",
+    "How do the clan's memories work?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "When have you been an outsider in your own family or group?",
+    "How do you raise a child who doesn't fit in?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Is Ayla right to defy the clan?"
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "The Clan of the Cave Bear (editions)",
+   "url": "https://openlibrary.org/works/OL2746369W",
+   "by": "Open Library"
+  },
+  {
+   "label": "The Clan of the Cave Bear (facts)",
+   "url": "https://www.wikidata.org/wiki/Q2328959",
+   "by": "Wikidata"
+  }
+ ],
+ "sources": [
+  {
+   "label": "The clan of the cave bear : a novel /",
+   "url": "https://babel.hathitrust.org/cgi/pt?id=mdp.39015020746072",
+   "by": "HathiTrust"
+  }
+ ],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}

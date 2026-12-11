@@ -1,0 +1,87 @@
+{
+ "slug": "the-big-sleep",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Raymond Chandler's first novel introduces Philip Marlowe, a Los Angeles private detective hired by the dying General Sternwood to handle a blackmail threat against his wild younger daughter, Carmen. The case pulls Marlowe into pornography, gambling, murders and the missing husband of the General's older daughter, Vivian.",
+ "whyNow": "It is the classic hard-boiled detective novel, with dazzling, witty prose. A club can talk about honor in a corrupt world.",
+ "setting": {
+  "place": "Los Angeles",
+  "time": "The late 1930s; published 1939"
+ },
+ "themes": [
+  "Corruption",
+  "Honor",
+  "Wealth",
+  "Crime",
+  "Loyalty"
+ ],
+ "kids": {
+  "ages": "Adults",
+  "short": "Adults",
+  "mode": "An adult crime novel.",
+  "notes": [
+   "Murders and violence.",
+   "Drugs and pornography referenced."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "What did you think of Marlowe's voice?",
+    "Could you follow the plot?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "What code does Marlowe live by?",
+    "What does the Sternwood family say about wealth?",
+    "Who killed the chauffeur?",
+    "What is 'the big sleep'?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "When have you kept your word at a cost?",
+    "How do you teach kids honor?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Is Marlowe a knight?"
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "The Big Sleep (editions)",
+   "url": "https://openlibrary.org/works/OL15400582W",
+   "by": "Open Library"
+  },
+  {
+   "label": "The Big Sleep (facts)",
+   "url": "https://www.wikidata.org/wiki/Q1649862",
+   "by": "Wikidata"
+  }
+ ],
+ "sources": [
+  {
+   "label": "The big sleep /",
+   "url": "https://babel.hathitrust.org/cgi/pt?id=uc1.31822023862923",
+   "by": "HathiTrust"
+  }
+ ],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}

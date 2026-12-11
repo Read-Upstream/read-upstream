@@ -1,0 +1,86 @@
+{
+ "slug": "atlas-shrugged",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Ayn Rand's long novel imagines an America sliding into collapse as government controls and appeals to 'the common good' choke industry. Dagny Taggart, who runs a railroad, fights to keep it alive while the country's most productive people vanish one by one, and she hunts for the mysterious John Galt, who has persuaded them to go on strike.",
+ "whyNow": "It is one of the most influential and polarizing novels of the twentieth century. A club can argue about self-interest, work and the state.",
+ "setting": {
+  "place": "The United States",
+  "time": "An undated near-future; published 1957"
+ },
+ "themes": [
+  "Self-interest",
+  "Work and achievement",
+  "The state",
+  "Individualism",
+  "Reason"
+ ],
+ "kids": {
+  "ages": "Adults",
+  "short": "Adults",
+  "mode": "An adult novel; very long.",
+  "notes": [
+   "Sexual content and some violence."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "Did the book persuade you, or provoke you?",
+    "What did you think of Dagny?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "What does Rand mean by the virtue of selfishness?",
+    "Why do the producers go on strike?",
+    "Is the book fair to those who need help?",
+    "Why does it still sell so well?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "Where do work and generosity fit together in your life?",
+    "How do you talk with kids about ambition and helping others?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Who is John Galt?"
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "Atlas Shrugged (editions)",
+   "url": "https://openlibrary.org/works/OL731735W",
+   "by": "Open Library"
+  },
+  {
+   "label": "Atlas Shrugged (facts)",
+   "url": "https://www.wikidata.org/wiki/Q374098",
+   "by": "Wikidata"
+  }
+ ],
+ "sources": [
+  {
+   "label": "Atlas shrugged /",
+   "url": "https://babel.hathitrust.org/cgi/pt?id=mdp.39015058014633",
+   "by": "HathiTrust"
+  }
+ ],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}
