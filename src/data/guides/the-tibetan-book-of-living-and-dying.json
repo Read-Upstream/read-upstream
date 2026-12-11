@@ -1,0 +1,80 @@
+{
+ "slug": "the-tibetan-book-of-living-and-dying",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Sogyal Rinpoche, a Tibetan Buddhist teacher, presents Tibetan teachings on death and dying for Western readers. He explains impermanence, meditation, the bardos or states between death and rebirth, and how to care for the dying. In 2017, former students accused him of abuse, and he stepped down.",
+ "whyNow": "It is one of the best-known introductions to Tibetan Buddhism. A club can talk about preparing for death.",
+ "setting": {
+  "place": "Tibet and the West",
+  "time": "Published 1992"
+ },
+ "themes": [
+  "Death",
+  "Meditation",
+  "Impermanence",
+  "Compassion",
+  "Faith"
+ ],
+ "kids": {
+  "ages": "Teens from 16",
+  "short": "16 and up",
+  "mode": "Better for adults.",
+  "notes": [
+   "Frank talk about death; readers may want to know of the abuse allegations."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "Did the book change how you think about death?",
+    "What practice would you try?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "What are the bardos?",
+    "How does the book say we should care for the dying?",
+    "What is impermanence?",
+    "How should we weigh a teacher's conduct?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "How does your family talk about death?",
+    "How would you want to die?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Sit in quiet for ten minutes."
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "The Tibetan Book of Living and Dying (editions)",
+   "url": "https://openlibrary.org/works/OL9009094W",
+   "by": "Open Library"
+  },
+  {
+   "label": "The Tibetan Book of Living and Dying (facts)",
+   "url": "https://www.wikidata.org/wiki/Q2588558",
+   "by": "Wikidata"
+  }
+ ],
+ "sources": [],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}

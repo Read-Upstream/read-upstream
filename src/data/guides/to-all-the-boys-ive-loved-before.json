@@ -1,0 +1,79 @@
+{
+ "slug": "to-all-the-boys-ive-loved-before",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Jenny Han's novel follows Lara Jean Song Covey, a Korean American high school junior who has written secret love letters to every boy she's had a crush on. One day the letters are mailed, and to hide her feelings for her sister's ex-boyfriend, she starts a fake relationship with Peter Kavinsky.",
+ "whyNow": "It is a sweet, funny romance about sisters, family and growing up.",
+ "setting": {
+  "place": "Charlottesville, Virginia",
+  "time": "The present; published 2014"
+ },
+ "themes": [
+  "Love",
+  "Sisters",
+  "Family",
+  "Growing up"
+ ],
+ "kids": {
+  "ages": "Teens from 13",
+  "short": "13 and up",
+  "mode": "A light read your teen may enjoy, with a film to watch together.",
+  "notes": [
+   "Teen romance and a rumor about a hot tub."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "Who would you have written a letter to?",
+    "Team Peter or Team Josh?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "Why does Lara Jean write the letters?",
+    "How does the fake relationship become real?",
+    "What do the sisters mean to each other?",
+    "How does her mother's death shape the family?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "How do you talk with teens about crushes?",
+    "How do your kids get along?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Write a letter you'll never send."
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "To All the Boys I’ve Loved Before (editions)",
+   "url": "https://openlibrary.org/works/OL17203233W",
+   "by": "Open Library"
+  },
+  {
+   "label": "To All the Boys I’ve Loved Before (facts)",
+   "url": "https://www.wikidata.org/wiki/Q110946230",
+   "by": "Wikidata"
+  }
+ ],
+ "sources": [],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}

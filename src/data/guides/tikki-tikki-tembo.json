@@ -1,0 +1,79 @@
+{
+ "slug": "tikki-tikki-tembo",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Arlene Mosel's picture book, illustrated by Blair Lent, tells of two brothers in old China. When the younger one, Chang, falls in the well, his brother quickly gets help, but when the older brother with the very long name falls in, it takes so long to say his name that help nearly comes too late.",
+ "whyNow": "It is a famous read-aloud with a fun chant. A family can also talk about how it portrays China; many critics say it is not a real Chinese tale.",
+ "setting": {
+  "place": "A village in old China",
+  "time": "Published 1968"
+ },
+ "themes": [
+  "Names",
+  "Siblings",
+  "Folktales",
+  "Rescue"
+ ],
+ "kids": {
+  "ages": "Aloud from 3",
+  "short": "3 and up",
+  "mode": "Chant the long name together; talk about the critics too.",
+  "notes": [
+   "Some see its portrayal of Chinese naming as inaccurate."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "Can you say the long name?",
+    "Which brother did you like?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "Why does the long name cause trouble?",
+    "How does Chang help?",
+    "Is it a real Chinese tale?",
+    "Why do some people criticize it?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "What does your name mean?",
+    "How do you choose books about other cultures?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Look up the meaning of your name."
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "Tikki Tikki Tembo (editions)",
+   "url": "https://openlibrary.org/works/OL4510657W",
+   "by": "Open Library"
+  },
+  {
+   "label": "Tikki Tikki Tembo (facts)",
+   "url": "https://www.wikidata.org/wiki/Q7801951",
+   "by": "Wikidata"
+  }
+ ],
+ "sources": [],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}

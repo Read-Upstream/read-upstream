@@ -1,0 +1,80 @@
+{
+ "slug": "tomorrow-and-tomorrow-and-tomorrow",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Gabrielle Zevin's novel follows Sam and Sadie, who meet as children in a hospital game room in Los Angeles, lose touch, and reunite in college at Harvard and MIT. Together with Sam's roommate Marx, they create video games and build a company over thirty years of friendship, rivalry and love.",
+ "whyNow": "It is a big-hearted novel about creative partnership and a friendship that is not a romance.",
+ "setting": {
+  "place": "Los Angeles, Cambridge and Venice Beach",
+  "time": "The 1980s to 2010s; published 2022"
+ },
+ "themes": [
+  "Friendship",
+  "Creativity",
+  "Games",
+  "Love",
+  "Grief"
+ ],
+ "kids": {
+  "ages": "Teens from 15",
+  "short": "15 and up",
+  "mode": "Read it alongside your teen, especially a gamer.",
+  "notes": [
+   "A shooting, disability, sex and language."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "Did you want Sam and Sadie to get together?",
+    "Which game would you play?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "Why do games matter so much to them?",
+    "What drives them apart?",
+    "What does Marx mean to them?",
+    "What does the title mean?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "Who have you made something with?",
+    "How do you work with a close friend?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Design a simple game together."
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "Tomorrow, and Tomorrow, and Tomorrow (editions)",
+   "url": "https://openlibrary.org/works/OL26004554W",
+   "by": "Open Library"
+  },
+  {
+   "label": "Tomorrow, and Tomorrow, and Tomorrow (facts)",
+   "url": "https://www.wikidata.org/wiki/Q115818209",
+   "by": "Wikidata"
+  }
+ ],
+ "sources": [],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}
