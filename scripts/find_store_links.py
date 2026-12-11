@@ -7,8 +7,8 @@ Only open data is read, never the stores themselves (their robots rules forbid c
   1. Wikidata (CC0), for books matched in src/data/book-enrichment.json (`wd`):
      P2969 Goodreads edition ID, P1085 LibraryThing work ID, P5749 Amazon ASIN, and any StoryGraph property.
   2. Open Library, for the book's work (`olWork`, else a title + author search): its editions. We pick one
-     English edition (the catalog's ISBN if it has one, else the one with the most identifiers) and keep its
-     ISBN and its Goodreads, LibraryThing and Amazon identifiers.
+     English print edition (the catalog's ISBN if it has one, else the one with the most identifiers) and keep its
+     ISBN and its Goodreads and Amazon ids, filling a missing Goodreads or LibraryThing id from other editions.
   3. data/store-links/overrides.json: hand fixes, which always win. A field set to null removes it.
      {"<slug>": {"goodreads": "12345", "storygraph": "<uuid>", "librarything": "678", "asin": "B0...", "isbn13": "978..."}}
 
@@ -138,44 +138,58 @@ def ol_work_by_search(b: dict) -> str | None:
     return None
 
 
-def best_edition(work: str, isbn: str | None) -> dict | None:
-    r = get(f"https://openlibrary.org/works/{work}/editions.json", {"limit": 200})
-    eds = (r or {}).get("entries", [])
+def editions(work: str) -> list[dict]:
+    """Up to 1,000 editions of a work, English (or unknown language) only."""
+    out: list[dict] = []
+    for offset in range(0, 1000, 200):
+        r = get(f"https://openlibrary.org/works/{work}/editions.json", {"limit": 200, "offset": offset})
+        page = (r or {}).get("entries", [])
+        out += page
+        if len(page) < 200:
+            break
+        time.sleep(0.3)
+    english = []
+    for e in out:
+        langs = [l.get("key", "") for l in e.get("languages") or []]
+        if not langs or "/languages/eng" in langs:
+            english.append(e)
+    return english
 
-    def isbns(e):
-        return [clean_isbn(x) for x in (e.get("isbn_13") or []) + (e.get("isbn_10") or [])]
 
-    if isbn:
-        for e in eds:
-            if isbn in isbns(e) or isbn13_of(isbn) in isbns(e) or isbn10_of(isbn) in isbns(e):
-                return e
+def isbns_of(e: dict) -> list[str]:
+    return [i for i in (clean_isbn(x) for x in (e.get("isbn_13") or []) + (e.get("isbn_10") or [])) if i]
+
+
+def pick(eds: list[dict], isbn: str | None) -> dict:
+    """ISBN and store ids, preferring one print edition that has them all, then filling gaps from any edition."""
+    def ebook(e):
+        fmt = (e.get("physical_format") or "").lower()
+        return any(w in fmt for w in ("ebook", "audio", "cd", "kindle", "mp3"))
 
     def score(e):
         ids = e.get("identifiers") or {}
-        langs = [l.get("key", "") for l in e.get("languages") or []]
-        if langs and "/languages/eng" not in langs:
-            return -1
-        fmt = (e.get("physical_format") or "").lower()
-        return (
-            3 * bool(ids.get("goodreads"))
-            + 2 * bool(e.get("isbn_13") or e.get("isbn_10"))
-            + bool(ids.get("librarything"))
-            + bool(ids.get("amazon"))
-            - 2 * any(w in fmt for w in ("ebook", "audio", "cd", "kindle"))
-        )
+        return 3 * bool(ids.get("goodreads")) + 3 * bool(isbns_of(e)) + bool(ids.get("librarything")) + bool(ids.get("amazon")) - 4 * ebook(e)
 
-    eds = [e for e in eds if score(e) >= 0]
-    return max(eds, key=score) if eds else None
-
-
-def any_id(work: str, key: str) -> str | None:
-    """A Goodreads or LibraryThing id from any English edition, when the chosen one has none."""
-    r = get(f"https://openlibrary.org/works/{work}/editions.json", {"limit": 200})
-    for e in (r or {}).get("entries", []):
-        v = ((e.get("identifiers") or {}).get(key) or [None])[0]
-        if v:
-            return v
-    return None
+    best = None
+    if isbn:
+        want = {isbn, isbn13_of(isbn), isbn10_of(isbn)}
+        best = next((e for e in eds if want & set(isbns_of(e))), None)
+    if best is None and eds:
+        best = max(eds, key=score)
+    rec: dict = {}
+    order = ([best] if best else []) + sorted(eds, key=score, reverse=True)
+    for e in order:
+        ids = e.get("identifiers") or {}
+        if "isbn" not in rec and isbns_of(e) and not ebook(e):
+            rec["isbn"] = next((i for i in isbns_of(e) if len(i) == 13), isbns_of(e)[0])
+            # Amazon and Goodreads ids from the same edition as the ISBN, when it has them.
+            for key, field in (("goodreads", "goodreads"), ("amazon", "asin")):
+                if ids.get(key) and field not in rec:
+                    rec[field] = ids[key][0]
+        for key, field in (("goodreads", "goodreads"), ("librarything", "librarything")):
+            if ids.get(key) and field not in rec:
+                rec[field] = ids[key][0]
+    return rec
 
 
 # ---------- Main ----------
@@ -208,24 +222,13 @@ def main(argv: list[str]):
         w = wd.get(e.get("wd") or "", {})
         rec.update(w)
         work = e.get("olWork") or ol_work_by_search(b)
-        ed = best_edition(work, isbn) if work else None
-        if ed:
-            ids = ed.get("identifiers") or {}
-            i13 = next((clean_isbn(x) for x in ed.get("isbn_13") or [] if clean_isbn(x)), None)
-            i10 = next((clean_isbn(x) for x in ed.get("isbn_10") or [] if clean_isbn(x)), None)
+        if work:
+            got = pick(editions(work), isbn)
             if not isbn:
-                isbn = i13 or i10
-            for key, field in (("goodreads", "goodreads"), ("librarything", "librarything"), ("amazon", "asin")):
-                if ids.get(key) and field not in rec:
-                    rec[field] = ids[key][0]
-            if "goodreads" not in rec and work:
-                g = any_id(work, "goodreads")
-                if g:
-                    rec["goodreads"] = g
-            if "librarything" not in rec and work:
-                lt = any_id(work, "librarything")
-                if lt:
-                    rec["librarything"] = lt
+                isbn = got.pop("isbn", None)
+            for k, v in got.items():
+                if k != "isbn":
+                    rec.setdefault(k, v)
         if isbn:
             rec["isbn13"] = isbn if len(isbn) == 13 else isbn13_of(isbn)
             rec["isbn10"] = isbn if len(isbn) == 10 else isbn10_of(isbn)
