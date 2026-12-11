@@ -125,7 +125,8 @@ export default async function ClubsPage() {
           {clubs.map((c) => {
             const past = c.meetings.filter((m) => m.date < today && m.book_title);
             const ahead = c.meetings.filter((m) => m.date >= today && m.book_title);
-            const shelf = past.slice(-4).reverse();
+            // Planned and read books share one row of covers (Jordan, 11 Dec): next up first, then the latest read.
+            const shelf = [...ahead, ...past.slice(-4).reverse()].slice(0, 6);
             return (
               <Link key={c.id} href={`/c/${c.slug}`} className="card-link flex h-full flex-col p-5">
                 <div className="flex items-center gap-3">
@@ -144,26 +145,10 @@ export default async function ClubsPage() {
                     .join(" · ")}
                 </p>
                 {shelf.length > 0 && (
-                  <div className="mt-4 flex gap-2">
+                  <div className="mt-4 flex flex-wrap gap-2">
                     {shelf.map((m) => (
                       <Cover key={m.id} src={m.book_cover_url} title={m.book_title!} author={m.book_author} className="w-12" />
                     ))}
-                  </div>
-                )}
-                {ahead.length > 0 && (
-                  <div className="mt-4">
-                    <p className="text-xs font-semibold uppercase tracking-wide text-fg-muted">Planned</p>
-                    <ul className="mt-2 space-y-2">
-                      {ahead.map((m) => (
-                        <li key={m.id} className="flex items-center gap-3">
-                          <Cover src={m.book_cover_url} title={m.book_title!} author={m.book_author} className="w-9 shrink-0" />
-                          <div className="min-w-0 text-sm leading-tight">
-                            <p className="font-semibold text-fg">{m.book_title}</p>
-                            <p className="text-fg-muted">{[m.book_author, publicDateLabel(m)].filter(Boolean).join(" · ")}</p>
-                          </div>
-                        </li>
-                      ))}
-                    </ul>
                   </div>
                 )}
               </Link>

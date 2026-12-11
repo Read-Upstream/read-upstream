@@ -158,14 +158,14 @@ export function GenreTag({ code, className = "" }: { code: string; className?: s
   );
 }
 
-/** A row of genre tags, e.g. a club's "Mostly reads". */
+/** A row of genre tags, with an optional label on its own line above (e.g. a club's "Mostly reads:"). */
 export function GenreTags({ codes, label, className = "" }: { codes: string[]; label?: string; className?: string }) {
   const known = codes.filter(isGenre);
   if (!known.length) return null;
   return (
-    <div className={`flex flex-wrap items-center gap-1.5 ${className}`}>
-      {label && <span className="text-sm text-fg-muted">{label}</span>}
-      <ul className="contents">
+    <div className={className}>
+      {label && <p className="text-sm text-fg-muted">{label}</p>}
+      <ul className={`flex flex-wrap items-center gap-1.5 ${label ? "mt-1" : ""}`}>
         {known.map((c) => (
           <li key={c}><GenreTag code={c} /></li>
         ))}
