@@ -1,0 +1,80 @@
+{
+ "slug": "a-wish-in-the-dark",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Christina Soontornvat's fantasy, set in a Thai-inspired world, follows Pong, a boy born in prison in the city of Chattana, where the Governor controls all light with magic orbs. Pong escapes and is hunted by Nok, the warden's daughter, determined to prove herself, until both discover that the Governor's justice is not what it seems. It reimagines Les Misérables for young readers.",
+ "whyNow": "It is a gripping fantasy about justice, mercy and light. Families can talk about fairness and second chances.",
+ "setting": {
+  "place": "Chattana, a city of magic light",
+  "time": "A fantasy world; published 2020"
+ },
+ "themes": [
+  "Justice and mercy",
+  "Second chances",
+  "Courage",
+  "Friendship",
+  "Power"
+ ],
+ "kids": {
+  "ages": "Alone from 9; aloud from 8",
+  "short": "8 and up",
+  "mode": "A great family read for middle grade.",
+  "notes": [
+   "Prison life and some peril."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "Pong or Nok: whom did you root for?",
+    "What did you love about the city of lights?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "How is the story like Les Misérables?",
+    "Why is the Governor's justice unfair?",
+    "What does Pong learn at the temple?",
+    "How does Nok change?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "When have you given or gotten a second chance?",
+    "How do you teach kids about mercy?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "What does light stand for in the book?"
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "A Wish in the Dark (editions)",
+   "url": "https://openlibrary.org/works/OL20660047W",
+   "by": "Open Library"
+  },
+  {
+   "label": "A Wish in the Dark (facts)",
+   "url": "https://www.wikidata.org/wiki/Q105773198",
+   "by": "Wikidata"
+  }
+ ],
+ "sources": [],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}

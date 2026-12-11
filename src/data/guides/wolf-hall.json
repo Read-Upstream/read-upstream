@@ -1,0 +1,81 @@
+{
+ "slug": "wolf-hall",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Hilary Mantel's novel follows Thomas Cromwell, the son of a brutal blacksmith, who rises by brains and nerve to become Henry VIII's most powerful adviser in the 1520s and 1530s, as he works to free the king from his first marriage so he can marry Anne Boleyn, and faces Thomas More over the break with Rome.",
+ "whyNow": "It is a brilliant, absorbing historical novel that makes the past feel present. A club can talk about power, faith and loyalty.",
+ "setting": {
+  "place": "London and the English court",
+  "time": "1500 to 1535; published 2009"
+ },
+ "themes": [
+  "Power",
+  "Loyalty",
+  "Faith",
+  "Ambition",
+  "History"
+ ],
+ "kids": {
+  "ages": "Adults",
+  "short": "Adults",
+  "mode": "An adult novel.",
+  "notes": [
+   "Executions and violence.",
+   "Some sexual content."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "Did you get used to Mantel's 'he'?",
+    "What did you think of Cromwell?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "How does Mantel make Cromwell sympathetic?",
+    "How does the book portray Thomas More?",
+    "What does Henry want, and what does it cost?",
+    "Is Cromwell a good man?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "When have ambition and loyalty clashed for you?",
+    "How do you teach kids about power?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Who would you trust in Henry's court?"
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "Wolf Hall (editions)",
+   "url": "https://openlibrary.org/works/OL464512W",
+   "by": "Open Library"
+  },
+  {
+   "label": "Wolf Hall (facts)",
+   "url": "https://www.wikidata.org/wiki/Q2657795",
+   "by": "Wikidata"
+  }
+ ],
+ "sources": [],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}
