@@ -1,0 +1,73 @@
+{
+ "slug": "my-best-friend",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Julie Fogliano's picture book, illustrated by Jillian Tamaki, follows a girl who meets a new girl at school. They play, laugh and share secrets, and the narrator decides they are best friends, though she doesn't even know her name yet.",
+ "whyNow": "It is a sweet, simple book about how friendships begin.",
+ "setting": {
+  "place": "A school",
+  "time": "Published 2020"
+ },
+ "themes": [
+  "Friendship",
+  "Play",
+  "Belonging"
+ ],
+ "kids": {
+  "ages": "Aloud from 3",
+  "short": "3 and up",
+  "mode": "Talk about how your child made a friend.",
+  "notes": [
+   "Nothing a parent needs to worry about."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "How do you make a new friend?",
+    "What did they play?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "Why does she feel they are best friends?",
+    "What do they share?",
+    "Why doesn't she know her name?",
+    "What makes a best friend?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "How did you meet your best friend?",
+    "How do you help kids make friends?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Draw a picture of your best friend."
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "My Best Friend (editions)",
+   "url": "https://openlibrary.org/works/OL20652093W",
+   "by": "Open Library"
+  }
+ ],
+ "sources": [],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}

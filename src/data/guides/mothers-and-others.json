@@ -1,0 +1,74 @@
+{
+ "slug": "mothers-and-others",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Sarah Blaffer Hrdy, an anthropologist, argues that humans evolved as 'cooperative breeders': unlike other apes, human mothers have always relied on others, such as grandmothers, fathers, siblings and neighbors, to help raise children. This shared care, she says, helped make us social and empathetic.",
+ "whyNow": "It is a fascinating book about how we raise children and why community matters.",
+ "setting": {
+  "place": "Human evolution and cultures",
+  "time": "Published 2009"
+ },
+ "themes": [
+  "Motherhood",
+  "Community",
+  "Evolution",
+  "Empathy"
+ ],
+ "kids": {
+  "ages": "Adults only",
+  "short": "17 and up",
+  "mode": "For parents.",
+  "notes": [
+   "Nothing a parent needs to worry about."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "Who helps raise your children?",
+    "Did Hrdy's argument persuade you?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "What is cooperative breeding?",
+    "Why do grandmothers matter?",
+    "How did shared care make us empathetic?",
+    "What does this mean for families today?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "Who is in your child-rearing village?",
+    "How do you build community for your kids?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Thank someone who helps raise your kids."
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "Mothers and Others (editions)",
+   "url": "https://openlibrary.org/works/OL18805358W",
+   "by": "Open Library"
+  }
+ ],
+ "sources": [],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}

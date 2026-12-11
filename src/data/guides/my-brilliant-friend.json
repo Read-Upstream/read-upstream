@@ -1,0 +1,80 @@
+{
+ "slug": "my-brilliant-friend",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Elena Ferrante's novel, translated by Ann Goldstein, follows two girls, Elena Greco and Lila Cerullo, growing up in a poor, violent neighborhood of Naples in the 1950s. Lila is fierce and brilliant, Elena hardworking and studious, and their friendship and rivalry shape both their lives.",
+ "whyNow": "It is the first of the acclaimed Neapolitan novels. A club can talk about friendship and rivalry.",
+ "setting": {
+  "place": "Naples, Italy",
+  "time": "The 1950s; published 2011"
+ },
+ "themes": [
+  "Friendship",
+  "Rivalry",
+  "Education",
+  "Class",
+  "Women"
+ ],
+ "kids": {
+  "ages": "Teens from 16",
+  "short": "16 and up",
+  "mode": "Better for adults.",
+  "notes": [
+   "Violence, sexual harassment and a murder."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "Who is the brilliant friend?",
+    "Which girl did you relate to?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "Why does Lila leave school?",
+    "How does education change Elena?",
+    "What does the neighborhood do to them?",
+    "Why does Lila marry Stefano?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "Who was your childhood best friend?",
+    "How do you help kids handle rivalry?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Write about a friend who shaped you."
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "My Brilliant Friend (editions)",
+   "url": "https://openlibrary.org/works/OL20751002W",
+   "by": "Open Library"
+  },
+  {
+   "label": "My Brilliant Friend (facts)",
+   "url": "https://www.wikidata.org/wiki/Q22263533",
+   "by": "Wikidata"
+  }
+ ],
+ "sources": [],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}

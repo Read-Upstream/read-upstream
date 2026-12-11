@@ -1,0 +1,74 @@
+{
+ "slug": "the-myth-of-sex-addiction",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "David Ley, a clinical psychologist, argues that 'sex addiction' is not a valid medical diagnosis. He says the label often reflects moral judgments and excuses bad behavior rather than describing a disease, and that people struggling with sexual behavior need other kinds of help.",
+ "whyNow": "It is a provocative, debated book. A club should be ready for frank conversation.",
+ "setting": {
+  "place": "The United States",
+  "time": "Published 2012"
+ },
+ "themes": [
+  "Sexuality",
+  "Psychology",
+  "Responsibility",
+  "Diagnosis"
+ ],
+ "kids": {
+  "ages": "Adults only",
+  "short": "18 and up",
+  "mode": "For adults.",
+  "notes": [
+   "Frank discussion of sexual behavior."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "Did Ley persuade you?",
+    "What do his critics say?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "Why does Ley reject the label?",
+    "What role does morality play?",
+    "How should people get help?",
+    "What does the science say?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "How do you talk about sexuality in your family?",
+    "How do you think about responsibility and illness?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Read a counterpoint article."
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "The Myth of Sex Addiction (editions)",
+   "url": "https://openlibrary.org/works/OL16263364W",
+   "by": "Open Library"
+  }
+ ],
+ "sources": [],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}

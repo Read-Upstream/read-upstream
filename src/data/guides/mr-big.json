@@ -1,0 +1,74 @@
+{
+ "slug": "mr-big",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Ed Vere's picture book follows Mr. Big, a huge gorilla who is lonely because everyone is scared of him. He buys a piano and plays his lonely songs, and when other musicians hear him, he finally finds friends in a jazz band.",
+ "whyNow": "It is a gentle story about loneliness, music and not judging by appearances.",
+ "setting": {
+  "place": "A city",
+  "time": "Published 2008"
+ },
+ "themes": [
+  "Loneliness",
+  "Music",
+  "Friendship",
+  "Judging others"
+ ],
+ "kids": {
+  "ages": "Aloud from 3",
+  "short": "3 and up",
+  "mode": "Play some jazz after reading.",
+  "notes": [
+   "Nothing a parent needs to worry about."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "Why were people scared of Mr. Big?",
+    "How did music help him?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "Why is Mr. Big lonely?",
+    "What does he do with the piano?",
+    "How does he find friends?",
+    "What does the book teach about judging?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "Have you judged someone too quickly?",
+    "How do you help a lonely child?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Play or listen to a jazz song."
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "Mr. Big (editions)",
+   "url": "https://openlibrary.org/works/OL17380664W",
+   "by": "Open Library"
+  }
+ ],
+ "sources": [],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}

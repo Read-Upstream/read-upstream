@@ -1,0 +1,86 @@
+{
+ "slug": "the-name-of-the-rose-il-nome-della-rosa",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Umberto Eco's novel is set in an Italian abbey in 1327. William of Baskerville, a learned Franciscan friar, and his young novice Adso investigate a series of strange deaths of monks, which lead them to the abbey's labyrinth library and a forbidden book.",
+ "whyNow": "It is a brilliant medieval mystery about books, faith and the dangers of certainty.",
+ "setting": {
+  "place": "A Benedictine abbey in northern Italy",
+  "time": "1327; published 1980"
+ },
+ "themes": [
+  "Knowledge",
+  "Faith",
+  "Laughter",
+  "Power",
+  "Mystery"
+ ],
+ "kids": {
+  "ages": "Teens from 16",
+  "short": "16 and up",
+  "mode": "Better for older readers; it is dense.",
+  "notes": [
+   "Murders, torture, the Inquisition and a sexual encounter."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "Did you guess the killer?",
+    "What did you think of the library?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "Why are the monks dying?",
+    "What is the forbidden book?",
+    "Why does Jorge fear laughter?",
+    "What does William learn about certainty?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "What books are too dangerous to read?",
+    "How do you teach kids to question?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Draw the labyrinth library."
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "The Name of the Rose (Il Nome della Rosa) (editions)",
+   "url": "https://openlibrary.org/works/OL8996439W",
+   "by": "Open Library"
+  },
+  {
+   "label": "The Name of the Rose (Il Nome della Rosa) (facts)",
+   "url": "https://www.wikidata.org/wiki/Q172850",
+   "by": "Wikidata"
+  }
+ ],
+ "sources": [
+  {
+   "label": "The name of the rose /",
+   "url": "https://babel.hathitrust.org/cgi/pt?id=wu.89085145860",
+   "by": "HathiTrust"
+  }
+ ],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}

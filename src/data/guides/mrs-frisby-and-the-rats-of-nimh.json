@@ -1,0 +1,88 @@
+{
+ "slug": "mrs-frisby-and-the-rats-of-nimh",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Robert C. O'Brien's novel follows Mrs. Frisby, a widowed field mouse whose son Timothy is too sick to be moved before the farmer plows her garden home. She seeks help from the mysterious rats under the rosebush, who escaped from a laboratory, NIMH, where experiments made them super-intelligent.",
+ "whyNow": "It is a gripping, thoughtful adventure about courage and science.",
+ "setting": {
+  "place": "The Fitzgibbon farm and NIMH",
+  "time": "Published 1971"
+ },
+ "themes": [
+  "Courage",
+  "Science",
+  "Community",
+  "Freedom"
+ ],
+ "kids": {
+  "ages": "Alone from 9; aloud from 8",
+  "short": "8 and up",
+  "mode": "Read it aloud, a chapter a night.",
+  "notes": [
+   "Animal experiments and some peril."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "What did you think of the rats' plan?",
+    "How did Mrs. Frisby show courage?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "Why must Mrs. Frisby move?",
+    "What happened at NIMH?",
+    "Why do the rats want to leave the farm?",
+    "What did Jonathan Frisby do?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "What should science do with animals?",
+    "How do you show courage for your kids?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Draw the rats' underground home."
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "Mrs. Frisby and the Rats of NIMH (editions)",
+   "url": "https://openlibrary.org/works/OL5092623W",
+   "by": "Open Library"
+  },
+  {
+   "label": "Mrs. Frisby and the Rats of NIMH (facts)",
+   "url": "https://www.wikidata.org/wiki/Q6929758",
+   "by": "Wikidata"
+  }
+ ],
+ "sources": [
+  {
+   "label": "Mrs. Frisby and the rats of Nimh /",
+   "url": "https://babel.hathitrust.org/cgi/pt?id=mdp.39015004174259",
+   "by": "HathiTrust"
+  }
+ ],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ],
+ "awards": [
+  "Newbery Medal, 1972"
+ ]
+}

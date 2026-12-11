@@ -1,0 +1,74 @@
+{
+ "slug": "my-truck-is-stuck",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Kevin Lewis's rhyming picture book, illustrated by Daniel Kirk, follows two dogs whose truck full of bones gets stuck in a hole. One by one, other vehicles and animals try to push it out, while a prairie dog sneaks off with the bones.",
+ "whyNow": "It is a bouncy, funny read-aloud for vehicle lovers.",
+ "setting": {
+  "place": "A desert road",
+  "time": "Published 2002"
+ },
+ "themes": [
+  "Teamwork",
+  "Humor",
+  "Vehicles",
+  "Persistence"
+ ],
+ "kids": {
+  "ages": "Aloud from 2",
+  "short": "2 and up",
+  "mode": "Read the rhymes together and spot the prairie dog.",
+  "notes": [
+   "Nothing a parent needs to worry about."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "Who stole the bones?",
+    "Who finally got the truck out?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "Why is the truck stuck?",
+    "Who tries to help?",
+    "What is the prairie dog doing?",
+    "What happens at the end?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "When has your family been stuck?",
+    "How do you teach kids to help?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Build a truck from blocks and get it unstuck."
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "My Truck Is Stuck! (editions)",
+   "url": "https://openlibrary.org/works/OL28671W",
+   "by": "Open Library"
+  }
+ ],
+ "sources": [],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}
