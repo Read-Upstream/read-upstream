@@ -14,6 +14,7 @@ import { VideoIcon } from "@/components/ClubIcons";
 import { PlaceLines } from "@/components/PlaceLines";
 import { CalendarButtons } from "@/components/CalendarButtons";
 import { ReviewQuote } from "@/components/ReviewQuote";
+import { storeLinksForTitle } from "@/lib/store-links";
 import { RecordClient } from "./RecordClient";
 import { MeetingClient } from "./MeetingClient";
 import { OpenRsvp } from "./OpenRsvp";
@@ -158,6 +159,7 @@ export default async function MeetingPage({ params }: PageProps<"/c/[slug]/m/[nu
           myId={me.id}
           myName={me.name}
           clubName={c.name}
+          shareLinks={m.book_title ? storeLinksForTitle(m.book_title, m.book_author) : []}
           canRun={member.canRun}
           isOrganizer={role === "organizer"}
           forFamilies={isKidsClub(c.audience)}

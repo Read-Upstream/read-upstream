@@ -1,3 +1,4 @@
+import type React from "react";
 import Link from "next/link";
 import { zoneShort } from "@/lib/where";
 import { YourTime } from "@/components/YourTime";
@@ -22,6 +23,8 @@ export function MeetingRow({
   organizer = false,
   next = null,
   dashboard,
+  status,
+  more,
 }: {
   club: { slug: string; name: string };
   c: ChapterWithMeetings | null;
@@ -34,6 +37,10 @@ export function MeetingRow({
   next?: Upcoming | null;
   /** Where the club's dashboard is, linked under an organizer's meeting. Left out on the dashboard itself. */
   dashboard?: string;
+  /** In place of your RSVP answer, e.g. "You came" on a past meeting. */
+  status?: string;
+  /** More under the status, when there's no organizer view (e.g. a past meeting's "Mark who came"). */
+  more?: React.ReactNode;
 }) {
   // A time only when the day is set: a tentative date shows just its month.
   const time = m.date_precision === "day" ? d?.start_time ?? c?.meeting_time ?? null : null;
@@ -53,10 +60,10 @@ export function MeetingRow({
       }
       title={m.book_title ?? "Book to be chosen"}
       sub={`${club.name}${c?.virtual ? " · Virtual" : place ? ` · ${place}` : c?.town ? ` · ${c.town}` : ""}`}
-      status={answer ? ANSWER[answer] : "RSVP now"}
-      statusStrong={!answer}
+      status={status ?? (answer ? ANSWER[answer] : "RSVP now")}
+      statusStrong={!status && !answer}
       manage={organizer ? { href: `/c/${club.slug}/organize`, label: "Edit" } : undefined}
-      more={next ? <OrganizerNext n={next} dashboard={dashboard} /> : undefined}
+      more={next ? <OrganizerNext n={next} dashboard={dashboard} /> : more}
     />
   );
 }
