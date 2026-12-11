@@ -1,0 +1,85 @@
+{
+ "slug": "norwegian-wood",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Haruki Murakami's novel is narrated by Toru Watanabe, who remembers his student years in Tokyo in the late 1960s. He loves Naoko, his dead best friend's fragile girlfriend, who goes to a sanatorium, while he grows close to Midori, a lively, outspoken classmate.",
+ "whyNow": "It is a melancholy, beautiful coming-of-age novel that made Murakami famous in Japan.",
+ "setting": {
+  "place": "Tokyo and a sanatorium near Kyoto",
+  "time": "The late 1960s; published 1987"
+ },
+ "themes": [
+  "Grief",
+  "Love",
+  "Growing up",
+  "Mental illness"
+ ],
+ "kids": {
+  "ages": "Adults only",
+  "short": "17 and up",
+  "mode": "For adults.",
+  "notes": [
+   "Explicit sex and several suicides."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "Who did you want Toru to choose?",
+    "What did the Beatles song mean?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "How does Kizuki's death shape Toru and Naoko?",
+    "What does Midori offer?",
+    "How does the book treat mental illness?",
+    "What does growing up cost?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "What loss shaped your young adult years?",
+    "How do you help a friend who is struggling?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Listen to the Beatles song 'Norwegian Wood'."
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "Norwegian Wood (ノルウェイの森) (editions)",
+   "url": "https://openlibrary.org/works/OL2625517W",
+   "by": "Open Library"
+  },
+  {
+   "label": "Norwegian Wood (ノルウェイの森) (facts)",
+   "url": "https://www.wikidata.org/wiki/Q751348",
+   "by": "Wikidata"
+  }
+ ],
+ "sources": [
+  {
+   "label": "Norwegian wood /",
+   "url": "https://babel.hathitrust.org/cgi/pt?id=mdp.39015049523973",
+   "by": "HathiTrust"
+  }
+ ],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}

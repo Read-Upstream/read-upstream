@@ -1,0 +1,74 @@
+{
+ "slug": "the-new-executive-brain",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Elkhonon Goldberg, a neuropsychologist who studied under Alexander Luria, explains how the frontal lobes, the brain's 'executive', make plans, control impulses and guide decisions. He describes what happens when they are damaged, how they develop, and how they shape leadership and creativity.",
+ "whyNow": "It is a readable introduction to the brain's command center. A club can talk about self-control and the brain.",
+ "setting": {
+  "place": "The brain",
+  "time": "Published 2009"
+ },
+ "themes": [
+  "The brain",
+  "Self-control",
+  "Decisions",
+  "Psychology"
+ ],
+ "kids": {
+  "ages": "Adults only",
+  "short": "17 and up",
+  "mode": "For adults interested in the brain.",
+  "notes": [
+   "Nothing a parent needs to worry about."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "What did you learn about the frontal lobes?",
+    "How does this help you understand teens?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "What do the frontal lobes do?",
+    "What happens when they are damaged?",
+    "Why are teenagers' brains still developing?",
+    "How do the hemispheres differ?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "How do you help teens with impulse control?",
+    "How do you make good decisions?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Plan a family project step by step."
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "The New Executive Brain (editions)",
+   "url": "https://openlibrary.org/works/OL8003928W",
+   "by": "Open Library"
+  }
+ ],
+ "sources": [],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}

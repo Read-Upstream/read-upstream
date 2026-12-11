@@ -1,0 +1,74 @@
+{
+ "slug": "nonsense-the-curious-story-of-edward-gorey",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Lori Mortensen's picture book biography, illustrated by Chloe Bristol, tells the life of Edward Gorey, the odd, brilliant artist and writer who loved cats, ballet, fur coats and sneakers, and who drew strange, darkly funny little books.",
+ "whyNow": "It is a fun introduction to an unusual artist and to being yourself.",
+ "setting": {
+  "place": "Chicago, New York and Cape Cod",
+  "time": "1925 to 2000; published 2020"
+ },
+ "themes": [
+  "Art",
+  "Being yourself",
+  "Creativity",
+  "Humor"
+ ],
+ "kids": {
+  "ages": "Aloud from 6",
+  "short": "6 and up",
+  "mode": "Look at some of Gorey's drawings together.",
+  "notes": [
+   "Gorey's books mention odd, mock-gruesome deaths."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "What was strange about Gorey?",
+    "Would you like his books?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "Why did Gorey love nonsense?",
+    "How was he different?",
+    "What did he draw?",
+    "Why did people love his work?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "What makes your child unique?",
+    "How do you encourage creativity?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Draw a strange little picture with a funny caption."
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "Nonsense! The Curious Story of Edward Gorey (editions)",
+   "url": "https://openlibrary.org/works/OL39182131W",
+   "by": "Open Library"
+  }
+ ],
+ "sources": [],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}

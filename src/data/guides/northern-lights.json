@@ -1,0 +1,83 @@
+{
+ "slug": "northern-lights",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Philip Pullman's novel, published in America as The Golden Compass, follows Lyra Belacqua, a wild girl raised at an Oxford college in a world where every person has a daemon, an animal companion. When children start disappearing, Lyra travels to the Arctic with an armored bear, Iorek Byrnison, and a truth-telling alethiometer.",
+ "whyNow": "It is a thrilling fantasy and a debate about authority and faith.",
+ "setting": {
+  "place": "Oxford, London and the Arctic, in a parallel world",
+  "time": "Published 1995"
+ },
+ "themes": [
+  "Courage",
+  "Authority",
+  "Truth",
+  "Friendship",
+  "Innocence"
+ ],
+ "kids": {
+  "ages": "Alone from 11",
+  "short": "11 and up",
+  "mode": "Read it alongside your child; families may want to talk about its view of religion.",
+  "notes": [
+   "Child experiments, a severed daemon, violence and a critical view of the church."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "What would your daemon be?",
+    "What did you think of Iorek?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "Why are the children being taken?",
+    "What is Dust?",
+    "How does Lyra lie and tell the truth?",
+    "What does the Magisterium stand for?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "How do you talk with kids about authority?",
+    "What would you sacrifice for a friend?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Draw your daemon."
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "Northern Lights (editions)",
+   "url": "https://openlibrary.org/works/OL28988W",
+   "by": "Open Library"
+  },
+  {
+   "label": "Northern Lights (facts)",
+   "url": "https://www.wikidata.org/wiki/Q169976",
+   "by": "Wikidata"
+  }
+ ],
+ "sources": [],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ],
+ "awards": [
+  "Carnegie Medal, 1995"
+ ]
+}

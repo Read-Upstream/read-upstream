@@ -1,0 +1,86 @@
+{
+ "slug": "night-watch",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Terry Pratchett's Discworld novel follows Commander Sam Vimes of the Ankh-Morpork City Watch, who is thrown back in time thirty years by a magical storm while chasing a murderer. He must take the place of his own mentor, John Keel, and teach his younger self how to be a good copper during a revolution.",
+ "whyNow": "It is often called the best Discworld novel, funny and serious about duty and justice.",
+ "setting": {
+  "place": "Ankh-Morpork, on the Discworld",
+  "time": "Thirty years in the past; published 2002"
+ },
+ "themes": [
+  "Duty",
+  "Justice",
+  "Time",
+  "Revolution",
+  "Mentors"
+ ],
+ "kids": {
+  "ages": "Teens from 13",
+  "short": "13 and up",
+  "mode": "A great starting point for older Discworld readers.",
+  "notes": [
+   "Violence, torture and death."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "What did you think of Vimes?",
+    "Which side would you have been on?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "Why does Vimes become Keel?",
+    "What makes a good copper?",
+    "How does Vimes see the revolution?",
+    "Why do they wear the lilac?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "Who mentored you?",
+    "What does duty mean in your work?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Write down the rules of a good leader."
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "Night Watch (editions)",
+   "url": "https://openlibrary.org/works/OL453809W",
+   "by": "Open Library"
+  },
+  {
+   "label": "Night Watch (facts)",
+   "url": "https://www.wikidata.org/wiki/Q2410203",
+   "by": "Wikidata"
+  }
+ ],
+ "sources": [
+  {
+   "label": "Night watch /",
+   "url": "https://babel.hathitrust.org/cgi/pt?id=mdp.39015066045579",
+   "by": "HathiTrust"
+  }
+ ],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}

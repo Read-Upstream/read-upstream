@@ -1,0 +1,86 @@
+{
+ "slug": "night-un-di-velt-hot-geshvign",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Elie Wiesel's memoir tells of his deportation as a fifteen-year-old with his family from Sighet, Romania, to Auschwitz in 1944. He describes the camps, the death of his faith and the death of his father in Buchenwald, and asks how the world could stay silent.",
+ "whyNow": "It is one of the most important books about the Holocaust. A family can read it together with older teens.",
+ "setting": {
+  "place": "Sighet, Auschwitz and Buchenwald",
+  "time": "1944 to 1945; Yiddish version 1956, French 1958"
+ },
+ "themes": [
+  "The Holocaust",
+  "Faith",
+  "Fathers and sons",
+  "Memory",
+  "Silence"
+ ],
+ "kids": {
+  "ages": "Teens from 13",
+  "short": "13 and up",
+  "mode": "Read it alongside your teen.",
+  "notes": [
+   "Mass murder, the deaths of children and cruelty."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "What part stayed with you most?",
+    "What happened to Wiesel's faith?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "Why didn't the Jews of Sighet believe Moishe?",
+    "How does Eliezer's relationship with his father change?",
+    "Where is God in the book?",
+    "Why must we remember?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "How do you talk with kids about the Holocaust?",
+    "What do we owe to those who suffered?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Read Wiesel's Nobel Peace Prize speech."
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "Night (Un di Velt Hot Geshvign) (editions)",
+   "url": "https://openlibrary.org/works/OL14856842W",
+   "by": "Open Library"
+  },
+  {
+   "label": "Night (Un di Velt Hot Geshvign) (facts)",
+   "url": "https://www.wikidata.org/wiki/Q592503",
+   "by": "Wikidata"
+  }
+ ],
+ "sources": [
+  {
+   "label": "Night.",
+   "url": "https://babel.hathitrust.org/cgi/pt?id=dul1.ark:/13960/t08w9qq74",
+   "by": "HathiTrust"
+  }
+ ],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}

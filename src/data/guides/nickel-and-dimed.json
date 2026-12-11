@@ -1,0 +1,79 @@
+{
+ "slug": "nickel-and-dimed",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Barbara Ehrenreich, a journalist, spent months working low-wage jobs as a waitress, hotel maid, house cleaner, nursing home aide and Walmart clerk in Florida, Maine and Minnesota. She found that she could barely afford rent and food, and wrote about the people she worked beside.",
+ "whyNow": "It is an eye-opening book about the working poor. A club can talk about work and dignity.",
+ "setting": {
+  "place": "Key West, Portland and Minneapolis",
+  "time": "1998 to 2000; published 2001"
+ },
+ "themes": [
+  "Work",
+  "Poverty",
+  "Dignity",
+  "Class"
+ ],
+ "kids": {
+  "ages": "Teens from 15",
+  "short": "15 and up",
+  "mode": "Good for a teen starting a first job.",
+  "notes": [
+   "Some language and drug testing."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "Which job seemed hardest?",
+    "Has anything changed since 2001?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "Why couldn't she get by?",
+    "How were workers treated?",
+    "What did she learn from co-workers?",
+    "What is the limit of her experiment?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "What low-wage jobs have you worked?",
+    "How do you teach kids to respect all work?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Thank someone who works a hard job."
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "Nickel and Dimed (editions)",
+   "url": "https://openlibrary.org/works/OL2520811W",
+   "by": "Open Library"
+  },
+  {
+   "label": "Nickel and Dimed (facts)",
+   "url": "https://www.wikidata.org/wiki/Q1985615",
+   "by": "Wikidata"
+  }
+ ],
+ "sources": [],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}

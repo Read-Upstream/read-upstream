@@ -1,0 +1,86 @@
+{
+ "slug": "notes-of-a-native-son",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "James Baldwin's first essay collection examines race in America and abroad. In the title essay, he writes about his father's death, which happened on the day of the 1943 Harlem riot, and about his own rage. Other essays discuss protest novels, Harlem, and being a Black American in Paris.",
+ "whyNow": "It is one of the great American essay collections. A club can read the title essay together.",
+ "setting": {
+  "place": "Harlem, New Jersey, Paris and Switzerland",
+  "time": "The 1940s and early 1950s; published 1955"
+ },
+ "themes": [
+  "Race",
+  "Family",
+  "Anger",
+  "Identity",
+  "America"
+ ],
+ "kids": {
+  "ages": "Teens from 15",
+  "short": "15 and up",
+  "mode": "Read the title essay with a teen.",
+  "notes": [
+   "Racism, violence and a father's death."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "Which essay stayed with you?",
+    "What did Baldwin learn from his father?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "Why does Baldwin criticize protest novels?",
+    "What happens in the title essay?",
+    "How does Paris change his view of America?",
+    "How does he deal with hatred?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "What did you learn from your father, good and bad?",
+    "How do you talk with kids about race?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Read 'Stranger in the Village' together."
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "Notes of a Native Son (editions)",
+   "url": "https://openlibrary.org/works/OL2683365W",
+   "by": "Open Library"
+  },
+  {
+   "label": "Notes of a Native Son (facts)",
+   "url": "https://www.wikidata.org/wiki/Q7062618",
+   "by": "Wikidata"
+  }
+ ],
+ "sources": [
+  {
+   "label": "Notes of a native son.",
+   "url": "https://babel.hathitrust.org/cgi/pt?id=mdp.39015000361173",
+   "by": "HathiTrust"
+  }
+ ],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}
