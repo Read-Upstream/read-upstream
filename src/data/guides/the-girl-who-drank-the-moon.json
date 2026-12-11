@@ -1,0 +1,82 @@
+{
+ "slug": "the-girl-who-drank-the-moon",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Kelly Barnhill's fantasy follows Luna, a baby left in the forest each year as a sacrifice to a witch. The witch, Xan, is kind and rescues the babies, but one night she accidentally feeds Luna moonlight, filling her with magic. As Luna nears thirteen, her powers awaken and the truth about the town's sorrow comes out.",
+ "whyNow": "It is a Newbery winner about love, sorrow and the lies communities tell.",
+ "setting": {
+  "place": "The Protectorate and the forest",
+  "time": "Published 2016"
+ },
+ "themes": [
+  "Love",
+  "Truth",
+  "Sorrow",
+  "Magic"
+ ],
+ "kids": {
+  "ages": "Alone from 10",
+  "short": "10 and up",
+  "mode": "Read it aloud together.",
+  "notes": [
+   "A mother's grief and madness."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "Who was the real villain?",
+    "What did the moonlight give Luna?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "Why does the town sacrifice babies?",
+    "Who is the madwoman in the tower?",
+    "What is Glerk?",
+    "How does sorrow feed power?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "Which stories does your town tell?",
+    "How do you raise a child to question lies?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Write a poem about the moon."
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "The Girl Who Drank the Moon (editions)",
+   "url": "https://openlibrary.org/works/OL17627845W",
+   "by": "Open Library"
+  },
+  {
+   "label": "The Girl Who Drank the Moon (facts)",
+   "url": "https://www.wikidata.org/wiki/Q54489105",
+   "by": "Wikidata"
+  }
+ ],
+ "sources": [],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ],
+ "awards": [
+  "Newbery Medal, 2017"
+ ]
+}

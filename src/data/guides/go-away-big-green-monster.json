@@ -1,0 +1,74 @@
+{
+ "slug": "go-away-big-green-monster",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Ed Emberley's die-cut picture book builds a big green monster one feature at a time, from yellow eyes to scraggly purple hair, then takes him away piece by piece as the child tells him to go away.",
+ "whyNow": "It is a playful book that helps kids master their fears.",
+ "setting": {
+  "place": "A child's imagination",
+  "time": "Published 1992"
+ },
+ "themes": [
+  "Fear",
+  "Control",
+  "Colors",
+  "Fun"
+ ],
+ "kids": {
+  "ages": "Aloud from 2",
+  "short": "2 and up",
+  "mode": "Read it at bedtime and shout 'Go away!'",
+  "notes": [
+   "Nothing a parent needs to worry about."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "What part was scariest?",
+    "How did it feel to make him go away?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "What colors make the monster?",
+    "How does he disappear?",
+    "Why does he go away?",
+    "What would your monster look like?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "How do you help kids with fears?",
+    "What scared you as a child?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Draw your own monster and cut it away."
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "Go Away, Big Green Monster! (editions)",
+   "url": "https://openlibrary.org/works/OL2725701W",
+   "by": "Open Library"
+  }
+ ],
+ "sources": [],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}

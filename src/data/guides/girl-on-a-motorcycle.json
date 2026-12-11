@@ -1,0 +1,74 @@
+{
+ "slug": "girl-on-a-motorcycle",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Amy Novesky's picture book, illustrated by Julie Morstad, tells the true story of Anne-France Dautheville, a young Frenchwoman who in 1973 rode a motorcycle around the world alone, through Europe, Asia and the Americas.",
+ "whyNow": "It is an inspiring true story about independence and adventure.",
+ "setting": {
+  "place": "Around the world",
+  "time": "1973; published 2020"
+ },
+ "themes": [
+  "Adventure",
+  "Independence",
+  "Courage",
+  "Travel"
+ ],
+ "kids": {
+  "ages": "Aloud from 4",
+  "short": "4 and up",
+  "mode": "Read it aloud and trace her route.",
+  "notes": [
+   "Nothing a parent needs to worry about."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "Where would you ride?",
+    "What was hardest on her trip?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "Why did she go alone?",
+    "What did she see?",
+    "How did people react?",
+    "What did she bring home?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "What adventure would you take?",
+    "How do you encourage kids to be brave?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Trace her route on a globe."
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "Girl on a Motorcycle (editions)",
+   "url": "https://openlibrary.org/works/OL21889028W",
+   "by": "Open Library"
+  }
+ ],
+ "sources": [],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}

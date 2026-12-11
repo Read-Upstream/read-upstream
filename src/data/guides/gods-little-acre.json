@@ -1,0 +1,85 @@
+{
+ "slug": "gods-little-acre",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Erskine Caldwell's novel follows Ty Ty Walden, a poor Georgia farmer who has spent fifteen years digging for gold on his land while neglecting his crops. His family's lust, jealousy and despair play out alongside a mill strike in a nearby Carolina town.",
+ "whyNow": "It is a bawdy, once-banned novel about poverty in the Depression-era South.",
+ "setting": {
+  "place": "Rural Georgia and a South Carolina mill town",
+  "time": "The early 1930s; published 1933"
+ },
+ "themes": [
+  "Poverty",
+  "Desire",
+  "Labor",
+  "Family"
+ ],
+ "kids": {
+  "ages": "Not for kids",
+  "short": "Adults",
+  "mode": "Adults only.",
+  "notes": [
+   "Sexual content, racism, violence and a killing."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "Why did Ty Ty keep digging?",
+    "Was the book obscene?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "What is God's little acre?",
+    "What happens in the mill town?",
+    "How does lust drive the family?",
+    "Why was it banned?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "How do you read books that shocked their era?",
+    "How does poverty shape families?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Read about the obscenity trial."
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "God's Little Acre (editions)",
+   "url": "https://openlibrary.org/works/OL1164756W",
+   "by": "Open Library"
+  },
+  {
+   "label": "God's Little Acre (facts)",
+   "url": "https://www.wikidata.org/wiki/Q2739184",
+   "by": "Wikidata"
+  }
+ ],
+ "sources": [
+  {
+   "label": "God's little acre.",
+   "url": "https://babel.hathitrust.org/cgi/pt?id=pst.000029583027",
+   "by": "HathiTrust"
+  }
+ ],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}

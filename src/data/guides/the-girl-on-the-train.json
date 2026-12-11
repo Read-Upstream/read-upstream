@@ -1,0 +1,79 @@
+{
+ "slug": "the-girl-on-the-train",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Paula Hawkins's thriller follows Rachel, a divorced, heavy-drinking woman who rides the same commuter train into London every day and watches a seemingly perfect couple from the window. When the woman, Megan, disappears, Rachel gets drawn into the investigation, though she can't trust her own blackouts.",
+ "whyNow": "It is a gripping psychological thriller about memory and deception.",
+ "setting": {
+  "place": "The London suburbs",
+  "time": "Published 2015"
+ },
+ "themes": [
+  "Memory",
+  "Addiction",
+  "Deception",
+  "Abuse"
+ ],
+ "kids": {
+  "ages": "Not for kids",
+  "short": "Adults",
+  "mode": "Adults only.",
+  "notes": [
+   "Domestic abuse, murder, alcoholism and sexual content."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "When did you guess?",
+    "Could you trust Rachel?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "What does Rachel see from the train?",
+    "Who is Megan really?",
+    "How does alcohol shape the story?",
+    "Who is the killer?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "How do addiction and memory interact?",
+    "How do you spot manipulation?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Watch the film and compare."
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "The Girl on the Train (editions)",
+   "url": "https://openlibrary.org/works/OL17112428W",
+   "by": "Open Library"
+  },
+  {
+   "label": "The Girl on the Train (facts)",
+   "url": "https://www.wikidata.org/wiki/Q19843206",
+   "by": "Wikidata"
+  }
+ ],
+ "sources": [],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}

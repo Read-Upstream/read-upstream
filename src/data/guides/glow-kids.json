@@ -1,0 +1,79 @@
+{
+ "slug": "glow-kids",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Nicholas Kardaras, an addiction specialist, argues that screens, video games and smartphones act on children's brains like a drug. He describes cases from his practice and research, and urges parents and schools to limit kids' screen time.",
+ "whyNow": "It is an alarm-sounding book about kids and screens.",
+ "setting": {
+  "place": "American families and schools",
+  "time": "Published 2016"
+ },
+ "themes": [
+  "Technology",
+  "Addiction",
+  "Childhood",
+  "Mental health"
+ ],
+ "kids": {
+  "ages": "Not for kids",
+  "short": "Adults",
+  "mode": "For parents.",
+  "notes": [
+   "Nothing a parent needs to worry about."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "Did his cases convince you?",
+    "Is 'digital heroin' fair?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "How do screens affect the brain?",
+    "What happens in schools?",
+    "What does Kardaras recommend?",
+    "Where might critics disagree?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "What are your family's screen rules?",
+    "How did you play as a child?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Plan a screen-free weekend."
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "Glow Kids (editions)",
+   "url": "https://openlibrary.org/works/OL20695407W",
+   "by": "Open Library"
+  },
+  {
+   "label": "Glow Kids (facts)",
+   "url": "https://www.wikidata.org/wiki/Q77255213",
+   "by": "Wikidata"
+  }
+ ],
+ "sources": [],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}

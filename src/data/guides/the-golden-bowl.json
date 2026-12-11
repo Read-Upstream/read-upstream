@@ -1,0 +1,85 @@
+{
+ "slug": "the-golden-bowl",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Henry James's late novel follows Maggie Verver, the devoted daughter of an American millionaire, who marries an Italian prince, Amerigo. Her father marries Maggie's friend Charlotte, not knowing that Charlotte and the prince were once lovers, and Maggie must quietly fight to save her marriage.",
+ "whyNow": "It is a subtle, demanding novel about marriage, money and knowledge.",
+ "setting": {
+  "place": "London and the English countryside",
+  "time": "Around 1900; published 1904"
+ },
+ "themes": [
+  "Marriage",
+  "Betrayal",
+  "Money",
+  "Knowledge"
+ ],
+ "kids": {
+  "ages": "Teens from 17",
+  "short": "17 and up",
+  "mode": "Better for adults.",
+  "notes": [
+   "Adultery."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "What did Maggie know, and when?",
+    "Who won in the end?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "What does the flawed bowl mean?",
+    "Why do Charlotte and Amerigo resume their affair?",
+    "How does Maggie act?",
+    "What does Adam Verver understand?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "How do couples handle betrayal?",
+    "What do families keep unsaid?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Read a single long James sentence aloud."
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "The Golden Bowl (editions)",
+   "url": "https://openlibrary.org/works/OL276338W",
+   "by": "Open Library"
+  },
+  {
+   "label": "The Golden Bowl (facts)",
+   "url": "https://www.wikidata.org/wiki/Q1248585",
+   "by": "Wikidata"
+  }
+ ],
+ "sources": [
+  {
+   "label": "The Golden Bowl — Complete, ebook #4264",
+   "url": "https://www.gutenberg.org/ebooks/4264",
+   "by": "Project Gutenberg"
+  }
+ ],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}

@@ -1,0 +1,85 @@
+{
+ "slug": "the-golden-bough",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "James George Frazer's vast study of magic and religion begins with an ancient Italian rite, in which a priest of Diana at Nemi held his office until a challenger killed him. Frazer gathers myths and customs from around the world about sacred kings, fertility and dying and reviving gods.",
+ "whyNow": "It is a hugely influential, if outdated, classic of anthropology.",
+ "setting": {
+  "place": "World cultures",
+  "time": "Published 1890 to 1915"
+ },
+ "themes": [
+  "Myth",
+  "Religion",
+  "Magic",
+  "Ritual"
+ ],
+ "kids": {
+  "ages": "Teens from 16",
+  "short": "16 and up",
+  "mode": "Read the abridged edition.",
+  "notes": [
+   "Descriptions of sacrifice and outdated views of 'primitive' peoples."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "What was the priest of Nemi?",
+    "Was Frazer fair to the cultures he described?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "What is sympathetic magic?",
+    "Why the dying and reviving god?",
+    "How did Frazer influence writers like Eliot?",
+    "What do anthropologists criticize?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "Which rituals does your family keep?",
+    "How do you teach kids about other religions?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Learn about a harvest festival."
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "The Golden Bough (editions)",
+   "url": "https://openlibrary.org/works/OL1159648W",
+   "by": "Open Library"
+  },
+  {
+   "label": "The Golden Bough (facts)",
+   "url": "https://www.wikidata.org/wiki/Q651283",
+   "by": "Wikidata"
+  }
+ ],
+ "sources": [
+  {
+   "label": "The Golden Bough: A Study of Magic and Religion, ebook #3623",
+   "url": "https://www.gutenberg.org/ebooks/3623",
+   "by": "Project Gutenberg"
+  }
+ ],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}

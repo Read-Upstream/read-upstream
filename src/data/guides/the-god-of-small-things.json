@@ -1,0 +1,88 @@
+{
+ "slug": "the-god-of-small-things",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Arundhati Roy's novel follows fraternal twins Estha and Rahel in Ayemenem, Kerala, in 1969. Their mother Ammu's forbidden love for Velutha, an 'Untouchable' carpenter, and the visit of their English cousin Sophie Mol lead to a tragedy that shapes the twins' lives.",
+ "whyNow": "It is a Booker winner, lush and devastating, about love and caste.",
+ "setting": {
+  "place": "Ayemenem, Kerala, India",
+  "time": "1969 and 1993; published 1997"
+ },
+ "themes": [
+  "Caste",
+  "Love",
+  "Family",
+  "Loss"
+ ],
+ "kids": {
+  "ages": "Teens from 16",
+  "short": "16 and up",
+  "mode": "Better for adults.",
+  "notes": [
+   "Child sexual abuse, a drowning, police violence and incest."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "Who made the love laws?",
+    "What did the twins lose?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "What happens to Sophie Mol?",
+    "Why is Velutha punished?",
+    "How does Roy play with language?",
+    "What does the ending reveal?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "How do rules about who to love hurt people?",
+    "How do families keep secrets?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Read about caste in India."
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "The God of Small Things (editions)",
+   "url": "https://openlibrary.org/works/OL1052138W",
+   "by": "Open Library"
+  },
+  {
+   "label": "The God of Small Things (facts)",
+   "url": "https://www.wikidata.org/wiki/Q378786",
+   "by": "Wikidata"
+  }
+ ],
+ "sources": [
+  {
+   "label": "The god of small things /",
+   "url": "https://babel.hathitrust.org/cgi/pt?id=mdp.39015054074037",
+   "by": "HathiTrust"
+  }
+ ],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ],
+ "awards": [
+  "Booker Prize, 1997"
+ ]
+}
