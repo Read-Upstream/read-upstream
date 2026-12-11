@@ -1,0 +1,85 @@
+{
+ "slug": "this-present-darkness",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Frank Peretti's Christian thriller is set in the small college town of Ashton. Newspaper editor Marshall Hogan and pastor Hank Busche uncover a plot by a New Age group to take over the town, while angels and demons battle unseen around them, strengthened by the people's prayers.",
+ "whyNow": "It was a huge Christian best seller. A club can talk about prayer and spiritual warfare.",
+ "setting": {
+  "place": "Ashton, a small American college town",
+  "time": "The 1980s; published 1986"
+ },
+ "themes": [
+  "Prayer",
+  "Good and evil",
+  "Faith",
+  "Courage"
+ ],
+ "kids": {
+  "ages": "Teens from 14",
+  "short": "14 and up",
+  "mode": "Read it alongside your teen and talk about the theology.",
+  "notes": [
+   "Demonic possession, violence and menace."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "What did you think of the angels and demons?",
+    "Which human character did you like?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "How does prayer work in the book?",
+    "What do the demons want?",
+    "How does the book see New Age beliefs?",
+    "Is it good theology?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "How does your family pray?",
+    "What do you believe about angels?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Pray for your town this week."
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "This Present Darkness (editions)",
+   "url": "https://openlibrary.org/works/OL26292665W",
+   "by": "Open Library"
+  },
+  {
+   "label": "This Present Darkness (facts)",
+   "url": "https://www.wikidata.org/wiki/Q1212439",
+   "by": "Wikidata"
+  }
+ ],
+ "sources": [
+  {
+   "label": "This present darkness /",
+   "url": "https://babel.hathitrust.org/cgi/pt?id=uva.x004995072",
+   "by": "HathiTrust"
+  }
+ ],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}

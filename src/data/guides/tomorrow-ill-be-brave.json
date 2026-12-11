@@ -1,0 +1,74 @@
+{
+ "slug": "tomorrow-ill-be-brave",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Jessica Hische, a lettering artist, made this picture book of hand-lettered words for the qualities a child can try for tomorrow: being brave, adventurous, curious, kind and more. Each page shows a word drawn in beautiful, playful letters.",
+ "whyNow": "It is an encouraging bedtime book about growing into your best self.",
+ "setting": {
+  "place": "A child's imagination",
+  "time": "Published 2018"
+ },
+ "themes": [
+  "Courage",
+  "Growth",
+  "Kindness",
+  "Curiosity"
+ ],
+ "kids": {
+  "ages": "Aloud from 3",
+  "short": "3 and up",
+  "mode": "Pick one word to try tomorrow.",
+  "notes": [
+   "Nothing a parent needs to worry about."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "Which word do you want to be tomorrow?",
+    "Which letters were the prettiest?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "What does it mean to be brave?",
+    "Why does the book say 'tomorrow'?",
+    "How do the letters show each word?",
+    "Which word is hardest?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "What qualities do you hope your kids grow into?",
+    "What do you want to try tomorrow?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Draw your own word in fancy letters."
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "Tomorrow I'll Be Brave (editions)",
+   "url": "https://openlibrary.org/works/OL20177491W",
+   "by": "Open Library"
+  }
+ ],
+ "sources": [],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}

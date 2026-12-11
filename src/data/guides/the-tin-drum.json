@@ -1,0 +1,86 @@
+{
+ "slug": "the-tin-drum",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Günter Grass's novel is narrated by Oskar Matzerath, who, writing from a mental hospital, tells how he decided at three to stop growing. Drumming on his tin drum and breaking glass with his scream, he lives through Nazi rule and the war in Danzig and the postwar years in West Germany.",
+ "whyNow": "It is a wild, grotesque masterpiece about Germany's guilt. A club can talk about memory and responsibility.",
+ "setting": {
+  "place": "Danzig and Düsseldorf",
+  "time": "1899 to 1954; published 1959"
+ },
+ "themes": [
+  "Guilt",
+  "War",
+  "Childhood",
+  "History",
+  "Responsibility"
+ ],
+ "kids": {
+  "ages": "Adults only",
+  "short": "18 and up",
+  "mode": "For adults.",
+  "notes": [
+   "Explicit sex, violence and disturbing scenes."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "What did you think of Oskar?",
+    "Which scene stayed with you?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "Why does Oskar stop growing?",
+    "What does the drum mean?",
+    "How does the book face German guilt?",
+    "Is Oskar reliable?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "How should a country remember its crimes?",
+    "What do you refuse to grow out of?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Write a scene from another character's view."
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "The Tin Drum (editions)",
+   "url": "https://openlibrary.org/works/OL67334W",
+   "by": "Open Library"
+  },
+  {
+   "label": "The Tin Drum (facts)",
+   "url": "https://www.wikidata.org/wiki/Q899334",
+   "by": "Wikidata"
+  }
+ ],
+ "sources": [
+  {
+   "label": "The tin drum /",
+   "url": "https://babel.hathitrust.org/cgi/pt?id=mdp.39015002133182",
+   "by": "HathiTrust"
+  }
+ ],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}

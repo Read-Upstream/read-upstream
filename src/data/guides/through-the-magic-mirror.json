@@ -1,0 +1,74 @@
+{
+ "slug": "through-the-magic-mirror",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Anthony Browne's picture book follows Toby, a bored boy who walks through his mirror into a strange world where everything is topsy-turvy: a man carries his own head, a dog walks a man, and pictures come alive. Then he steps back home.",
+ "whyNow": "It is a surreal, playful picture book full of odd details.",
+ "setting": {
+  "place": "Toby's house and a world beyond the mirror",
+  "time": "Published 1976"
+ },
+ "themes": [
+  "Imagination",
+  "Boredom",
+  "Surrealism",
+  "Seeing"
+ ],
+ "kids": {
+  "ages": "Aloud from 4",
+  "short": "4 and up",
+  "mode": "Hunt for the strange details together.",
+  "notes": [
+   "Some surreal images may puzzle small children."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "What was the strangest thing Toby saw?",
+    "Would you go through the mirror?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "Why is Toby bored?",
+    "What is odd in the mirror world?",
+    "How does Browne play with pictures?",
+    "Was it a dream?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "How do you help kids out of boredom?",
+    "What made you wonder as a child?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Draw your house upside down."
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "Through the Magic Mirror (editions)",
+   "url": "https://openlibrary.org/works/OL49783W",
+   "by": "Open Library"
+  }
+ ],
+ "sources": [],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}

@@ -1,0 +1,74 @@
+{
+ "slug": "the-three-questions",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Jon J. Muth's picture book, based on a story by Leo Tolstoy, follows Nikolai, a boy who wants to know: When is the best time to do things? Who is the most important one? What is the right thing to do? He asks his animal friends and Leo, a wise turtle, and finds the answers by helping others.",
+ "whyNow": "It is a gentle, wise book about living in the present and being kind.",
+ "setting": {
+  "place": "A mountain and a turtle's garden",
+  "time": "Published 2002"
+ },
+ "themes": [
+  "Kindness",
+  "The present",
+  "Wisdom",
+  "Friendship"
+ ],
+ "kids": {
+  "ages": "Aloud from 4",
+  "short": "4 and up",
+  "mode": "Read it, then ask the three questions at dinner.",
+  "notes": [
+   "A storm and an injured panda."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "What are the three answers?",
+    "Which friend did you like best?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "What does Leo teach Nikolai?",
+    "Why is now the most important time?",
+    "Who is the most important one?",
+    "How does helping answer the questions?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "Who is the most important one in front of you right now?",
+    "How do you stay present?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Do one kind thing right now."
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "The Three Questions (editions)",
+   "url": "https://openlibrary.org/works/OL2222907W",
+   "by": "Open Library"
+  }
+ ],
+ "sources": [],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}

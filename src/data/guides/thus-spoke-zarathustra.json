@@ -1,0 +1,86 @@
+{
+ "slug": "thus-spoke-zarathustra",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Friedrich Nietzsche's philosophical novel follows Zarathustra, a prophet who comes down from the mountains to teach that God is dead and humanity must create its own values. He teaches the overman, the will to power and the eternal return, often to crowds who mock him.",
+ "whyNow": "It is a poetic, provocative book that shaped modern thought. A club can argue with it.",
+ "setting": {
+  "place": "Mountains and towns",
+  "time": "Published 1883 to 1885"
+ },
+ "themes": [
+  "Meaning",
+  "God",
+  "Values",
+  "Will",
+  "Philosophy"
+ ],
+ "kids": {
+  "ages": "Teens from 17",
+  "short": "17 and up",
+  "mode": "Read it with a guide; it's easy to misread.",
+  "notes": [
+   "Attacks on religion and some harsh views of women."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "Which saying stayed with you?",
+    "Did Zarathustra persuade you?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "What does 'God is dead' mean here?",
+    "What is the overman?",
+    "What is the eternal return?",
+    "Who is the last man?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "Where do your values come from?",
+    "How do you talk with teens about meaning?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Would you live your life again, exactly the same?"
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "Thus Spoke Zarathustra (editions)",
+   "url": "https://openlibrary.org/works/OL98175W",
+   "by": "Open Library"
+  },
+  {
+   "label": "Thus Spoke Zarathustra (facts)",
+   "url": "https://www.wikidata.org/wiki/Q199774",
+   "by": "Wikidata"
+  }
+ ],
+ "sources": [
+  {
+   "label": "Thus spoke Zarathustra : a book for everyone and no one /",
+   "url": "https://babel.hathitrust.org/cgi/pt?id=pst.000059707141",
+   "by": "HathiTrust"
+  }
+ ],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}

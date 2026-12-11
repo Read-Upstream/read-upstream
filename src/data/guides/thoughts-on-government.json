@@ -1,0 +1,86 @@
+{
+ "slug": "thoughts-on-government",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "John Adams wrote this short pamphlet in 1776 as advice to colonies writing their own constitutions. He argues that the best government is a republic, with power divided among a two-house legislature, an executive and independent judges, and that good government rests on virtue and education.",
+ "whyNow": "It is a founding blueprint for American constitutions. A family can read it with the Constitution.",
+ "setting": {
+  "place": "Philadelphia",
+  "time": "Published 1776"
+ },
+ "themes": [
+  "Government",
+  "Liberty",
+  "Virtue",
+  "Education",
+  "Founding"
+ ],
+ "kids": {
+  "ages": "Teens from 13",
+  "short": "13 and up",
+  "mode": "It's short; read it together.",
+  "notes": [
+   "Nothing a parent needs to worry about."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "What idea do you see in our government today?",
+    "Did anything surprise you?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "Why does Adams want two houses?",
+    "Why should judges be independent?",
+    "Why does virtue matter?",
+    "Why does he call for public education?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "What makes government good?",
+    "How do you teach kids civics?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Compare Adams's plan with your state constitution."
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "Thoughts on Government (editions)",
+   "url": "https://openlibrary.org/works/OL493145W",
+   "by": "Open Library"
+  },
+  {
+   "label": "Thoughts on Government (facts)",
+   "url": "https://www.wikidata.org/wiki/Q7797016",
+   "by": "Wikidata"
+  }
+ ],
+ "sources": [
+  {
+   "label": "Thoughts on government : applicable to the present state of the American colonies : in a letter from a gentleman to his friend.",
+   "url": "https://babel.hathitrust.org/cgi/pt?id=chi.40832257",
+   "by": "HathiTrust"
+  }
+ ],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}
