@@ -1,0 +1,85 @@
+{
+ "slug": "fear-and-trembling",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Søren Kierkegaard, writing as 'Johannes de Silentio,' meditates on the story of Abraham, whom God commanded to sacrifice his son Isaac. He asks how Abraham could be the father of faith rather than a murderer, and describes faith as a leap beyond ethics and reason.",
+ "whyNow": "It is a profound, unsettling classic of philosophy and faith.",
+ "setting": {
+  "place": "Copenhagen",
+  "time": "Published 1843"
+ },
+ "themes": [
+  "Faith",
+  "Ethics",
+  "Sacrifice",
+  "Anxiety"
+ ],
+ "kids": {
+  "ages": "Teens from 16",
+  "short": "16 and up",
+  "mode": "Better for adults.",
+  "notes": [
+   "Discussion of a father commanded to sacrifice his son."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "Was Abraham a hero?",
+    "What is the leap of faith?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "What is the 'teleological suspension of the ethical'?",
+    "Who is the knight of faith?",
+    "Why the pseudonym?",
+    "How does faith differ from resignation?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "How does faith shape your choices?",
+    "How do you talk with kids about hard Bible stories?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Read Genesis 22 together."
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "Fear and Trembling (editions)",
+   "url": "https://openlibrary.org/works/OL15280171W",
+   "by": "Open Library"
+  },
+  {
+   "label": "Fear and Trembling (facts)",
+   "url": "https://www.wikidata.org/wiki/Q1193229",
+   "by": "Wikidata"
+  }
+ ],
+ "sources": [
+  {
+   "label": "Fear and trembling : a dialectical lyric by Johannes de Silentio [pseud.] /",
+   "url": "https://babel.hathitrust.org/cgi/pt?id=pst.000019732954",
+   "by": "HathiTrust"
+  }
+ ],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}

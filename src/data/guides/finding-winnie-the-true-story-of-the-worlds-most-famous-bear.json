@@ -1,0 +1,71 @@
+{
+ "slug": "finding-winnie-the-true-story-of-the-worlds-most-famous-bear",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Lindsay Mattick's picture book, illustrated by Sophie Blackall, tells her son the true story of her great-grandfather, Harry Colebourn, a Canadian veterinarian who bought a bear cub on his way to the First World War. He named her Winnipeg, and she later lived at the London Zoo, where a boy named Christopher Robin Milne loved her.",
+ "whyNow": "It is a Caldecott winner, a tender true story behind Winnie-the-Pooh.",
+ "setting": {
+  "place": "Canada, England and London Zoo",
+  "time": "1914 onward; published 2015"
+ },
+ "themes": [
+  "Family history",
+  "Friendship",
+  "Animals",
+  "War"
+ ],
+ "kids": {
+  "ages": "Aloud from 4",
+  "short": "4 and up",
+  "mode": "Read it aloud and look at the photos at the end.",
+  "notes": [
+   "Mention of war."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "Why did Harry buy the bear?",
+    "How did Winnie become Pooh?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "Where did Harry find the bear?",
+    "Why did Winnie go to the zoo?",
+    "Who was Christopher Robin?",
+    "Why tell this story to a son?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "What stories do you tell about your ancestors?",
+    "Which stuffed animal did you love?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Read Winnie-the-Pooh together."
+   ]
+  }
+ ],
+ "further": [],
+ "sources": [],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ],
+ "awards": [
+  "Caldecott Medal, 2016"
+ ]
+}

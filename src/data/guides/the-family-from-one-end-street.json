@@ -1,0 +1,79 @@
+{
+ "slug": "the-family-from-one-end-street",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Eve Garnett's novel follows the Ruggles family, a dustman, a washerwoman and their seven children, living in a poor English town in the 1930s. Each chapter follows a child's adventure, from Lily Rose's ironing disaster to Kate's scholarship and Jo's trip with a circus.",
+ "whyNow": "It is a warm, funny classic about a working-class family.",
+ "setting": {
+  "place": "Otwell, an English town",
+  "time": "The 1930s; published 1937"
+ },
+ "themes": [
+  "Family",
+  "Poverty",
+  "Adventure",
+  "Humor"
+ ],
+ "kids": {
+  "ages": "Alone from 8; aloud from 6",
+  "short": "6 and up",
+  "mode": "Read a chapter a night.",
+  "notes": [
+   "Nothing a parent needs to worry about."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "Which Ruggles child did you like?",
+    "What was the funniest adventure?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "How does the family make ends meet?",
+    "What happens to Lily Rose?",
+    "What does Kate win?",
+    "What is the bank holiday trip?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "What was your family like when you were small?",
+    "How do big families get along?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Plan a family day trip."
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "The Family From One End Street (editions)",
+   "url": "https://openlibrary.org/works/OL5537695W",
+   "by": "Open Library"
+  },
+  {
+   "label": "The Family From One End Street (facts)",
+   "url": "https://www.wikidata.org/wiki/Q7733343",
+   "by": "Wikidata"
+  }
+ ],
+ "sources": [],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}

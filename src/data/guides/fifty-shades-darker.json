@@ -1,0 +1,79 @@
+{
+ "slug": "fifty-shades-darker",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "E.L. James's second Fifty Shades novel follows Ana Steele, who reunites with billionaire Christian Grey on her own terms. As they renegotiate their relationship, figures from his past threaten them, and Ana learns more about his troubled childhood.",
+ "whyNow": "It is the bestselling sequel to an erotic romance phenomenon.",
+ "setting": {
+  "place": "Seattle",
+  "time": "Published 2012"
+ },
+ "themes": [
+  "Romance",
+  "Control",
+  "Trauma",
+  "Sexuality"
+ ],
+ "kids": {
+  "ages": "Not for kids",
+  "short": "Adults",
+  "mode": "Adults only.",
+  "notes": [
+   "Explicit sexual content and controlling behavior."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "Is the relationship healthy?",
+    "Why was the series so popular?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "What changes between Ana and Christian?",
+    "Who are Leila and Elena?",
+    "What happened in Christian's childhood?",
+    "Does love fix control?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "How do you talk with teens about healthy relationships?",
+    "Why are romance novels so popular?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Discuss what makes a relationship healthy."
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "Fifty Shades Darker (editions)",
+   "url": "https://openlibrary.org/works/OL16550681W",
+   "by": "Open Library"
+  },
+  {
+   "label": "Fifty Shades Darker (facts)",
+   "url": "https://www.wikidata.org/wiki/Q2195511",
+   "by": "Wikidata"
+  }
+ ],
+ "sources": [],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}

@@ -1,0 +1,74 @@
+{
+ "slug": "the-fantastic-flying-books-of-mr-morris-lessmore",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "William Joyce's picture book follows Morris Lessmore, a man who loves books, whose world is blown away in a storm. He finds a magical library of flying books that need his care, and spends his life reading, mending and sharing them.",
+ "whyNow": "It is a magical love letter to books and reading.",
+ "setting": {
+  "place": "A magical library",
+  "time": "Published 2012"
+ },
+ "themes": [
+  "Books",
+  "Stories",
+  "Life",
+  "Kindness"
+ ],
+ "kids": {
+  "ages": "Aloud from 4",
+  "short": "4 and up",
+  "mode": "Read it aloud, then watch the short film.",
+  "notes": [
+   "The gentle death of Mr. Lessmore."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "What do the books need?",
+    "What happens at the end?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "What storm blows Morris away?",
+    "How do the books come alive?",
+    "Why do books need care?",
+    "Who takes over the library?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "Which books changed your life?",
+    "How do you share books with kids?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Mend or care for an old book."
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "The Fantastic Flying Books of Mr. Morris Lessmore (editions)",
+   "url": "https://openlibrary.org/works/OL16564019W",
+   "by": "Open Library"
+  }
+ ],
+ "sources": [],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}

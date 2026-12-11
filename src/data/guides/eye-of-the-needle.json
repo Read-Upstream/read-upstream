@@ -1,0 +1,85 @@
+{
+ "slug": "eye-of-the-needle",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Ken Follett's thriller follows Henry Faber, a ruthless German spy in Britain known as 'the Needle,' who discovers the Allies' secret plans for D-Day in 1944. Racing to reach a U-boat, he is stranded on a remote Scottish island with a lonely young woman, Lucy, her bitter husband and their son.",
+ "whyNow": "It is a classic World War II spy thriller.",
+ "setting": {
+  "place": "London and Storm Island, Scotland",
+  "time": "1944; published 1978"
+ },
+ "themes": [
+  "War",
+  "Espionage",
+  "Courage",
+  "Love"
+ ],
+ "kids": {
+  "ages": "Teens from 15",
+  "short": "15 and up",
+  "mode": "Fine for older teens.",
+  "notes": [
+   "Violence, murders and sexual content."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "Could Lucy have stopped him sooner?",
+    "What made Faber so dangerous?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "What does Faber discover?",
+    "How does he end up on the island?",
+    "What does Lucy feel for him?",
+    "How does she stop him?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "What do you know about D-Day deception?",
+    "What would you do in Lucy's place?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Read about Operation Fortitude."
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "Eye of the Needle (editions)",
+   "url": "https://openlibrary.org/works/OL1914088W",
+   "by": "Open Library"
+  },
+  {
+   "label": "Eye of the Needle (facts)",
+   "url": "https://www.wikidata.org/wiki/Q1215095",
+   "by": "Wikidata"
+  }
+ ],
+ "sources": [
+  {
+   "label": "Eye of the needle : a novel /",
+   "url": "https://babel.hathitrust.org/cgi/pt?id=mdp.39015046419035",
+   "by": "HathiTrust"
+  }
+ ],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}

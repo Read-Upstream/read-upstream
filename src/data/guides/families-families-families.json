@@ -1,0 +1,74 @@
+{
+ "slug": "families-families-families",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Suzanne Lang's picture book, illustrated by Max Lang, shows animal families in framed portraits: a family with two moms, two dads, one parent, stepfamilies, grandparents, adopted kids and many pets. If you love each other, it says, you are a family.",
+ "whyNow": "It is a funny, inclusive book about families of every kind.",
+ "setting": {
+  "place": "Family portraits",
+  "time": "Published 2015"
+ },
+ "themes": [
+  "Family",
+  "Love",
+  "Diversity",
+  "Belonging"
+ ],
+ "kids": {
+  "ages": "Aloud from 2",
+  "short": "2 and up",
+  "mode": "Read it aloud and spot your family.",
+  "notes": [
+   "Nothing a parent needs to worry about."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "Which family is most like yours?",
+    "What makes a family?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "How are the families different?",
+    "What do they share?",
+    "Which picture is funniest?",
+    "Why do the frames matter?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "How do you talk with kids about different families?",
+    "Who is in your family?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Draw a framed portrait of your family."
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "Families, Families, Families (editions)",
+   "url": "https://openlibrary.org/works/OL19670176W",
+   "by": "Open Library"
+  }
+ ],
+ "sources": [],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}

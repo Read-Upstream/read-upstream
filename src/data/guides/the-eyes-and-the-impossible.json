@@ -1,0 +1,82 @@
+{
+ "slug": "the-eyes-and-the-impossible",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Dave Eggers's novel is narrated by Johannes, a free dog who lives in a big city park and is the 'Eyes' for three ancient bison, keeping watch and reporting what he sees. When changes come to the park, Johannes and his friends must work out how to help the bison be free.",
+ "whyNow": "It is a Newbery winner, funny and joyful, about freedom and seeing.",
+ "setting": {
+  "place": "A city park much like Golden Gate Park",
+  "time": "Published 2023"
+ },
+ "themes": [
+  "Freedom",
+  "Friendship",
+  "Seeing",
+  "Joy"
+ ],
+ "kids": {
+  "ages": "Alone from 8",
+  "short": "8 and up",
+  "mode": "Read it aloud together.",
+  "notes": [
+   "Nothing a parent needs to worry about."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "What did Johannes love about running?",
+    "Should the bison be freed?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "What does being the Eyes mean?",
+    "Who are Johannes's friends?",
+    "What changes in the park?",
+    "What is the impossible?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "What do you notice that others miss?",
+    "What does freedom look like for animals?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Go to a park and be the 'Eyes' for an hour."
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "The Eyes and the Impossible (editions)",
+   "url": "https://openlibrary.org/works/OL28933582W",
+   "by": "Open Library"
+  },
+  {
+   "label": "The Eyes and the Impossible (facts)",
+   "url": "https://www.wikidata.org/wiki/Q124881655",
+   "by": "Wikidata"
+  }
+ ],
+ "sources": [],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ],
+ "awards": [
+  "Newbery Medal, 2024"
+ ]
+}

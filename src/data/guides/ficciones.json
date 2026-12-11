@@ -1,0 +1,85 @@
+{
+ "slug": "ficciones",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Jorge Luis Borges's short-story collection includes 'Tlön, Uqbar, Orbis Tertius,' 'The Library of Babel,' 'The Garden of Forking Paths,' 'Funes the Memorious' and 'Death and the Compass.' The stories play with infinite libraries, labyrinths, mirrors and imaginary books.",
+ "whyNow": "It is one of the most influential story collections of the century.",
+ "setting": {
+  "place": "Buenos Aires and imagined worlds",
+  "time": "Published 1944"
+ },
+ "themes": [
+  "Infinity",
+  "Time",
+  "Reality",
+  "Books"
+ ],
+ "kids": {
+  "ages": "Teens from 15",
+  "short": "15 and up",
+  "mode": "Read one story at a time.",
+  "notes": [
+   "Nothing a parent needs to worry about."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "Which story twisted your mind most?",
+    "What is the Library of Babel?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "What is Tlön?",
+    "Why can't Funes forget?",
+    "What are forking paths?",
+    "How do Borges's stories fool the reader?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "Would you want a perfect memory?",
+    "Which ideas boggle your mind?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Draw a hexagon of the Library of Babel."
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "Ficciones (editions)",
+   "url": "https://openlibrary.org/works/OL110971W",
+   "by": "Open Library"
+  },
+  {
+   "label": "Ficciones (facts)",
+   "url": "https://www.wikidata.org/wiki/Q2483432",
+   "by": "Wikidata"
+  }
+ ],
+ "sources": [
+  {
+   "label": "Ficciones /",
+   "url": "https://babel.hathitrust.org/cgi/pt?id=mdp.39015032523048",
+   "by": "HathiTrust"
+  }
+ ],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}
