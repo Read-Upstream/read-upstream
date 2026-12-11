@@ -12,7 +12,7 @@ import { initials, useSignedIn, useWho } from "./Who";
 const pageSection = () => (document.querySelector("[data-subnav]")?.getAttribute("data-subnav") as Section | null) ?? null;
 
 /**
- * The header on computers and tablets (Jordan, 11 Dec): Read Upstream, Books, Clubs and My Account, each opening a dropdown of its
+ * The header on computers and tablets (Jordan, 11 Dec): Read Upstream, Books and My Account, each opening a dropdown of its
  * pages on hover (or keyboard focus), and at the far right the avatar: your initials, opening Settings and Sign out
  * (Sign in and Sign up when signed out). The sub-menu bar under the header is gone. Phones use MobileMenu.
  */
