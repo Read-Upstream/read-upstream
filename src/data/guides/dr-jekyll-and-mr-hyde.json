@@ -1,0 +1,85 @@
+{
+ "slug": "dr-jekyll-and-mr-hyde",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Robert Louis Stevenson's novella follows Gabriel Utterson, a London lawyer, as he investigates the link between his respectable friend Dr. Henry Jekyll and the brutal Edward Hyde. The truth, revealed in Jekyll's final confession, is that Jekyll has used a potion to release his evil side.",
+ "whyNow": "It is a short, gripping classic about the duality of human nature.",
+ "setting": {
+  "place": "Victorian London",
+  "time": "The 1880s; published 1886"
+ },
+ "themes": [
+  "Good and evil",
+  "Identity",
+  "Science",
+  "Secrets"
+ ],
+ "kids": {
+  "ages": "Teens from 12",
+  "short": "12 and up",
+  "mode": "Read it aloud on a dark night.",
+  "notes": [
+   "Violence and a murder."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "Is Hyde part of everyone?",
+    "Why couldn't Jekyll stop?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "What does Utterson suspect?",
+    "What happens to Carew?",
+    "How does the potion work?",
+    "What does Jekyll confess?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "How do people hide their dark sides?",
+    "How do you talk with kids about temptation?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Read Jekyll's final statement aloud."
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "Dr. Jekyll and Mr. Hyde (editions)",
+   "url": "https://openlibrary.org/works/OL24160W",
+   "by": "Open Library"
+  },
+  {
+   "label": "Dr. Jekyll and Mr. Hyde (facts)",
+   "url": "https://www.wikidata.org/wiki/Q217352",
+   "by": "Wikidata"
+  }
+ ],
+ "sources": [
+  {
+   "label": "The strange case of Dr. Jekyll and Mr. Hyde, ebook #43",
+   "url": "https://www.gutenberg.org/ebooks/43",
+   "by": "Project Gutenberg"
+  }
+ ],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}

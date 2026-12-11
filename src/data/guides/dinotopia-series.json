@@ -1,0 +1,68 @@
+{
+ "slug": "dinotopia-series",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "James Gurney's illustrated books begin with Arthur Denison and his son Will, shipwrecked in 1862 on Dinotopia, a hidden island where humans and dinosaurs live together in peace. Through Arthur's journal and lavish paintings, they explore its cities, schools and customs.",
+ "whyNow": "They are gorgeous, imaginative books about a peaceful world.",
+ "setting": {
+  "place": "The island of Dinotopia",
+  "time": "1862; published from 1992"
+ },
+ "themes": [
+  "Imagination",
+  "Peace",
+  "Cooperation",
+  "Exploration"
+ ],
+ "kids": {
+  "ages": "Alone from 8; aloud from 6",
+  "short": "6 and up",
+  "mode": "Linger over the paintings.",
+  "notes": [
+   "Nothing a parent needs to worry about."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "Which dinosaur would you ride?",
+    "How is Dinotopia peaceful?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "How do humans and dinosaurs live together?",
+    "What is the Code of Dinotopia?",
+    "What does Will become?",
+    "What is Waterfall City?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "What makes a peaceful community?",
+    "How do you encourage imagination?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Write your own Dinotopia journal page."
+   ]
+  }
+ ],
+ "further": [],
+ "sources": [],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}

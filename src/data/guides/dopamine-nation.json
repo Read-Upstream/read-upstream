@@ -1,0 +1,79 @@
+{
+ "slug": "dopamine-nation",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Anna Lembke, a Stanford psychiatrist who treats addiction, explains how our brains balance pleasure and pain, and how a world of easy pleasures, from phones to food to drugs, tips us toward compulsion. She shares patient stories and steps for resetting through abstinence and honesty.",
+ "whyNow": "It is a clear, practical book about addiction in an age of plenty.",
+ "setting": {
+  "place": "Modern life",
+  "time": "Published 2021"
+ },
+ "themes": [
+  "Addiction",
+  "Pleasure",
+  "Self-control",
+  "Honesty"
+ ],
+ "kids": {
+  "ages": "Teens from 16",
+  "short": "16 and up",
+  "mode": "Better for adults and older teens.",
+  "notes": [
+   "Frank patient stories about addiction and sex."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "What's your 'drug'?",
+    "Did the pleasure-pain balance make sense?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "What is the pleasure-pain balance?",
+    "Why does Lembke prescribe a dopamine fast?",
+    "What does radical honesty mean?",
+    "What is self-binding?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "How do you handle screens in your family?",
+    "How do you model self-control?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Try a 30-day break from one habit."
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "Dopamine Nation (editions)",
+   "url": "https://openlibrary.org/works/OL24868953W",
+   "by": "Open Library"
+  },
+  {
+   "label": "Dopamine Nation (facts)",
+   "url": "https://www.wikidata.org/wiki/Q136750265",
+   "by": "Wikidata"
+  }
+ ],
+ "sources": [],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}

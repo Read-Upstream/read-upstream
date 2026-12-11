@@ -1,0 +1,82 @@
+{
+ "slug": "duffy-and-the-devil",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Harve Zemach's retelling of a Cornish folktale, illustrated by Margot Zemach, follows Duffy, a lazy servant girl who claims she can spin and knit. A small devil does the work for her for three years, but then she must guess his name or go away with him.",
+ "whyNow": "It is a Caldecott winner, a funny Cornish cousin of Rumpelstiltskin.",
+ "setting": {
+  "place": "A Cornish manor",
+  "time": "Published 1973"
+ },
+ "themes": [
+  "Trickery",
+  "Bargains",
+  "Humor",
+  "Folktales"
+ ],
+ "kids": {
+  "ages": "Aloud from 4",
+  "short": "4 and up",
+  "mode": "Read it aloud with the dialect.",
+  "notes": [
+   "Nothing a parent needs to worry about."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "How did Duffy find out his name?",
+    "What happened to the clothes?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "What does Duffy promise?",
+    "Who helps her guess?",
+    "What does the devil's name sound like?",
+    "Why does everything unravel?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "When have you bitten off more than you could chew?",
+    "How is it like Rumpelstiltskin?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Compare it with Rumpelstiltskin."
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "Duffy and the Devil (editions)",
+   "url": "https://openlibrary.org/works/OL15964785W",
+   "by": "Open Library"
+  },
+  {
+   "label": "Duffy and the Devil (facts)",
+   "url": "https://www.wikidata.org/wiki/Q5312406",
+   "by": "Wikidata"
+  }
+ ],
+ "sources": [],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ],
+ "awards": [
+  "Caldecott Medal, 1974"
+ ]
+}

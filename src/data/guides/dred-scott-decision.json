@@ -1,0 +1,74 @@
+{
+ "slug": "dred-scott-decision",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "This book for young readers explains the Supreme Court's 1857 decision in Dred Scott v. Sandford. Dred Scott, an enslaved man, sued for his freedom after living in free territory. The Court ruled that Black Americans could not be citizens and that Congress could not ban slavery in the territories.",
+ "whyNow": "It explains one of the worst decisions in Supreme Court history.",
+ "setting": {
+  "place": "Missouri and Washington, D.C.",
+  "time": "1846 to 1857"
+ },
+ "themes": [
+  "Slavery",
+  "Justice",
+  "Law",
+  "Citizenship"
+ ],
+ "kids": {
+  "ages": "Alone from 10",
+  "short": "10 and up",
+  "mode": "Read it with your child.",
+  "notes": [
+   "Slavery and racist legal reasoning."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "Why was the decision wrong?",
+    "What happened to Dred Scott?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "Why did Scott sue?",
+    "What did Chief Justice Taney rule?",
+    "How did it push the nation toward war?",
+    "Which amendment overturned it?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "How do courts protect or fail people?",
+    "How do you talk with kids about injustice?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Read the Fourteenth Amendment."
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "Dred Scott Decision (editions)",
+   "url": "https://openlibrary.org/works/OL15186164W",
+   "by": "Open Library"
+  }
+ ],
+ "sources": [],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}

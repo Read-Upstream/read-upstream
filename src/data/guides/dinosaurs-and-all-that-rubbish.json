@@ -1,0 +1,74 @@
+{
+ "slug": "dinosaurs-and-all-that-rubbish",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Michael Foreman's picture book follows a rich man who uses up the Earth to build a rocket to a distant star, leaving the planet polluted. While he's gone, the dinosaurs wake and clean the Earth. When he returns, he finds a paradise, and learns the Earth belongs to everyone.",
+ "whyNow": "It is a simple, early environmental fable.",
+ "setting": {
+  "place": "The Earth",
+  "time": "Published 1972"
+ },
+ "themes": [
+  "Environment",
+  "Greed",
+  "Sharing",
+  "Nature"
+ ],
+ "kids": {
+  "ages": "Aloud from 4",
+  "short": "4 and up",
+  "mode": "Read it aloud and talk about the planet.",
+  "notes": [
+   "Nothing a parent needs to worry about."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "Why did the man leave Earth?",
+    "What did the dinosaurs do?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "How does the man ruin the Earth?",
+    "What does he find on the star?",
+    "How do the dinosaurs clean up?",
+    "What does the ending teach?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "How does your family care for the planet?",
+    "Who does the Earth belong to?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Pick up litter together."
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "Dinosaurs and All That Rubbish (editions)",
+   "url": "https://openlibrary.org/works/OL3010117W",
+   "by": "Open Library"
+  }
+ ],
+ "sources": [],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}

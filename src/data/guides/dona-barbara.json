@@ -1,0 +1,80 @@
+{
+ "slug": "dona-barbara",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Rómulo Gallegos's novel is set on the vast Venezuelan plains, the llanos. Santos Luzardo, a lawyer from Caracas, returns to his family's ranch and clashes with Doña Bárbara, a powerful, ruthless woman landowner said to use witchcraft. Their struggle stands for civilization against barbarism.",
+ "whyNow": "It is the great Venezuelan classic of the plains.",
+ "setting": {
+  "place": "The llanos of Venezuela",
+  "time": "The early 1900s; published 1929"
+ },
+ "themes": [
+  "Civilization",
+  "Power",
+  "Land",
+  "Love"
+ ],
+ "kids": {
+  "ages": "Teens from 15",
+  "short": "15 and up",
+  "mode": "Read it with older teens.",
+  "notes": [
+   "Violence and sexual assault in Bárbara's past."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "Was Doña Bárbara a villain?",
+    "What does Marisela represent?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "Why does Santos return?",
+    "How did Bárbara become ruthless?",
+    "How does Santos change Marisela?",
+    "Who wins the land?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "How do places shape people?",
+    "What does 'civilization' mean?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Look up photos of the Venezuelan llanos."
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "Doña Bárbara (editions)",
+   "url": "https://openlibrary.org/works/OL1277046W",
+   "by": "Open Library"
+  }
+ ],
+ "sources": [
+  {
+   "label": "Doña Barbara, by Romulo Gallegos, translated by Robert Malloy.",
+   "url": "https://babel.hathitrust.org/cgi/pt?id=uc1.b4278910",
+   "by": "HathiTrust"
+  }
+ ],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}

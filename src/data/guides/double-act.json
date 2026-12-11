@@ -1,0 +1,85 @@
+{
+ "slug": "double-act",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Jacqueline Wilson's novel is narrated by identical twins Ruby and Garnet, who write it together. After their mother's death, their father moves them to the country with his new girlfriend, Rose. Bossy Ruby wants to stay a double act forever, but quiet Garnet wants a life of her own.",
+ "whyNow": "It is a funny, touching book about twins, grief and change.",
+ "setting": {
+  "place": "London and the countryside",
+  "time": "Published 1995"
+ },
+ "themes": [
+  "Twins",
+  "Grief",
+  "Identity",
+  "Change"
+ ],
+ "kids": {
+  "ages": "Alone from 9",
+  "short": "9 and up",
+  "mode": "Fine for kids.",
+  "notes": [
+   "A mother's death."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "Are you more Ruby or Garnet?",
+    "Was Rose kind?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "Why does Ruby hate Rose?",
+    "What audition do they try?",
+    "How does Garnet get her chance?",
+    "How do they change?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "How do siblings become individuals?",
+    "How do kids cope with a new stepparent?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Write a diary entry in two voices."
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "Double Act (editions)",
+   "url": "https://openlibrary.org/works/OL14911478W",
+   "by": "Open Library"
+  },
+  {
+   "label": "Double Act (facts)",
+   "url": "https://www.wikidata.org/wiki/Q5299647",
+   "by": "Wikidata"
+  }
+ ],
+ "sources": [
+  {
+   "label": "Double act /",
+   "url": "https://babel.hathitrust.org/cgi/pt?id=mdp.49015002468024",
+   "by": "HathiTrust"
+  }
+ ],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}

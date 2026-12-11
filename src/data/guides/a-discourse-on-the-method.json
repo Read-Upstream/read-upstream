@@ -1,0 +1,74 @@
+{
+ "slug": "a-discourse-on-the-method",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "René Descartes's short work describes how he decided to doubt everything he had been taught and rebuild knowledge on what he could know for certain, arriving at 'I think, therefore I am.' He lays out four rules of method and sketches his views on God, the body and science.",
+ "whyNow": "It is a founding text of modern philosophy.",
+ "setting": {
+  "place": "The Netherlands",
+  "time": "Published 1637"
+ },
+ "themes": [
+  "Doubt",
+  "Reason",
+  "Knowledge",
+  "Method"
+ ],
+ "kids": {
+  "ages": "Teens from 15",
+  "short": "15 and up",
+  "mode": "Read it with a teen.",
+  "notes": [
+   "Nothing a parent needs to worry about."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "Can you doubt everything?",
+    "What do you know for certain?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "What are his four rules?",
+    "Why does he doubt his senses?",
+    "What does 'I think, therefore I am' prove?",
+    "How does he see animals?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "How do you decide what's true?",
+    "How do you teach kids to think for themselves?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Try Descartes's method on one belief."
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "A Discourse on the Method (editions)",
+   "url": "https://openlibrary.org/works/OL17388193W",
+   "by": "Open Library"
+  }
+ ],
+ "sources": [],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}
