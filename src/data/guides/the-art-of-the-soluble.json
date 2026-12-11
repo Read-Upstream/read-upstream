@@ -1,0 +1,80 @@
+{
+ "slug": "the-art-of-the-soluble",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Peter Medawar, the Nobel Prize-winning biologist, collected essays and reviews on how science really works. He argues that good scientists pick problems they can actually solve, and he writes sharply about scientific method, evolution and fashionable nonsense.",
+ "whyNow": "It is a witty, clear guide to the scientific mind.",
+ "setting": {
+  "place": "The world of science",
+  "time": "Published 1967"
+ },
+ "themes": [
+  "Science",
+  "Method",
+  "Reason",
+  "Curiosity"
+ ],
+ "kids": {
+  "ages": "Teens from 15",
+  "short": "15 and up",
+  "mode": "Fine for older teens.",
+  "notes": [
+   "Nothing a parent needs to worry about."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "What is the art of the soluble?",
+    "Which essay was sharpest?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "What does Medawar think of the scientific method?",
+    "Why is he hard on Teilhard de Chardin?",
+    "What makes a good scientist?",
+    "What is a solvable problem?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "How do you encourage curiosity?",
+    "What problem would you like to solve?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Pick one small question and test it."
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "The Art of the Soluble (editions)",
+   "url": "https://openlibrary.org/works/OL2471130W",
+   "by": "Open Library"
+  }
+ ],
+ "sources": [
+  {
+   "label": "The art of the soluble",
+   "url": "https://babel.hathitrust.org/cgi/pt?id=uc1.b3258546",
+   "by": "HathiTrust"
+  }
+ ],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}

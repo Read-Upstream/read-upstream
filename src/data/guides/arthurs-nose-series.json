@@ -1,0 +1,79 @@
+{
+ "slug": "arthurs-nose-series",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Marc Brown's first Arthur book, Arthur's Nose, follows Arthur, a young aardvark who is unhappy with his long nose. He visits a rhinologist to try a new one, but no other nose seems right. It launched the long-running series about Arthur, his family and friends.",
+ "whyNow": "It is the start of a beloved series about everyday childhood.",
+ "setting": {
+  "place": "Elwood City",
+  "time": "Published 1976 onward"
+ },
+ "themes": [
+  "Self-acceptance",
+  "Friendship",
+  "Family",
+  "School"
+ ],
+ "kids": {
+  "ages": "Read aloud from 4",
+  "short": "4 and up",
+  "mode": "Fine for kids.",
+  "notes": [
+   "Nothing a parent needs to worry about."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "Would you change anything about yourself?",
+    "Which Arthur friend is your favorite?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "Why doesn't Arthur like his nose?",
+    "What noses does he try?",
+    "What does he decide?",
+    "How do his friends react?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "How do you help kids accept themselves?",
+    "What did you wish to change as a child?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Draw yourself with a silly new nose."
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "Arthur's Nose (series) (editions)",
+   "url": "https://openlibrary.org/works/OL18921W",
+   "by": "Open Library"
+  },
+  {
+   "label": "Arthur's Nose (series) (facts)",
+   "url": "https://www.wikidata.org/wiki/Q4797715",
+   "by": "Wikidata"
+  }
+ ],
+ "sources": [],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}

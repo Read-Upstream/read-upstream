@@ -1,0 +1,85 @@
+{
+ "slug": "awakenings",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Oliver Sacks's book tells the stories of patients at a hospital in the Bronx who had been frozen for decades by sleeping sickness. In 1969 Sacks gave them the new drug L-dopa, and many 'awakened' for a time, then faced severe side effects, as Sacks tried to understand what illness and health mean.",
+ "whyNow": "It is a humane, moving classic of medical writing.",
+ "setting": {
+  "place": "Mount Carmel Hospital, the Bronx, New York",
+  "time": "1969; published 1973"
+ },
+ "themes": [
+  "Illness",
+  "Hope",
+  "Identity",
+  "Medicine"
+ ],
+ "kids": {
+  "ages": "Teens from 15",
+  "short": "15 and up",
+  "mode": "Fine for older teens.",
+  "notes": [
+   "Severe illness and suffering."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "Which patient's story stayed with you?",
+    "Was the awakening worth it?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "What was encephalitis lethargica?",
+    "What did L-dopa do?",
+    "Why did effects change?",
+    "How does Sacks see his patients?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "How do you care for someone who is ill?",
+    "What does being 'awake' to life mean?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Watch the 1990 film and compare it to the book."
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "Awakenings (editions)",
+   "url": "https://openlibrary.org/works/OL1811911W",
+   "by": "Open Library"
+  },
+  {
+   "label": "Awakenings (facts)",
+   "url": "https://www.wikidata.org/wiki/Q4829745",
+   "by": "Wikidata"
+  }
+ ],
+ "sources": [
+  {
+   "label": "Awakenings /",
+   "url": "https://babel.hathitrust.org/cgi/pt?id=mdp.39015004417542",
+   "by": "HathiTrust"
+  }
+ ],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}

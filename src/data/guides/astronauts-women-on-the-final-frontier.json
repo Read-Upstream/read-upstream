@@ -1,0 +1,74 @@
+{
+ "slug": "astronauts-women-on-the-final-frontier",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Jim Ottaviani's graphic novel, illustrated by Maris Wicks, tells the true story of women who fought to fly in space, from Valentina Tereshkova, the first woman in space, to NASA's first female astronauts, narrated by astronaut Mary Cleave.",
+ "whyNow": "It is a fun, informative comic about women in space.",
+ "setting": {
+  "place": "The United States and the Soviet Union",
+  "time": "The 1960s to the 1980s; published 2020"
+ },
+ "themes": [
+  "Space",
+  "Courage",
+  "Science",
+  "Equality"
+ ],
+ "kids": {
+  "ages": "Alone from 9",
+  "short": "9 and up",
+  "mode": "Fine for kids.",
+  "notes": [
+   "Nothing a parent needs to worry about."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "Would you go to space?",
+    "Who was most inspiring?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "Why weren't women allowed at first?",
+    "What was astronaut training like?",
+    "Who was Sally Ride?",
+    "What did Mary Cleave do?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "How do you encourage girls in science?",
+    "What did you dream of being?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Build a paper rocket and launch it."
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "Astronauts: Women on the Final Frontier (facts)",
+   "url": "https://www.wikidata.org/wiki/Q117406126",
+   "by": "Wikidata"
+  }
+ ],
+ "sources": [],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}

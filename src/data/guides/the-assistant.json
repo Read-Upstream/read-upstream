@@ -1,0 +1,85 @@
+{
+ "slug": "the-assistant",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Bernard Malamud's novel follows Morris Bober, a poor, honest Jewish grocer in Brooklyn whose store is failing. After he is robbed, a drifter named Frank Alpine, who took part in the robbery, begins working in the store, falls in love with Morris's daughter Helen and slowly changes.",
+ "whyNow": "It is a moving novel about suffering, guilt and redemption.",
+ "setting": {
+  "place": "Brooklyn, New York",
+  "time": "The 1950s; published 1957"
+ },
+ "themes": [
+  "Redemption",
+  "Suffering",
+  "Honesty",
+  "Faith"
+ ],
+ "kids": {
+  "ages": "Teens from 16",
+  "short": "16 and up",
+  "mode": "Better for adults.",
+  "notes": [
+   "A sexual assault and robbery."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "Does Frank redeem himself?",
+    "What makes Morris good?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "Why does Frank stay?",
+    "What does Helen want?",
+    "What does Morris say about being a Jew?",
+    "What does the ending mean?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "What does honesty cost?",
+    "Who suffered for your family?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Visit a family-run shop and thank the owner."
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "The Assistant (editions)",
+   "url": "https://openlibrary.org/works/OL1937852W",
+   "by": "Open Library"
+  },
+  {
+   "label": "The Assistant (facts)",
+   "url": "https://www.wikidata.org/wiki/Q7714719",
+   "by": "Wikidata"
+  }
+ ],
+ "sources": [
+  {
+   "label": "The assistant : a novel /",
+   "url": "https://babel.hathitrust.org/cgi/pt?id=inu.30000042744742",
+   "by": "HathiTrust"
+  }
+ ],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}

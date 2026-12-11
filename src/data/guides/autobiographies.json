@@ -1,0 +1,80 @@
+{
+ "slug": "autobiographies",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "W. B. Yeats's collected memoirs recall his childhood in Dublin, London and Sligo, his youth among the poets of the 1890s, his love for Maud Gonne and his work in the Irish literary revival and theater.",
+ "whyNow": "It is a rich, poetic memoir of Ireland's great poet and his times.",
+ "setting": {
+  "place": "Ireland and London",
+  "time": "The 1860s to the 1920s; collected 1926"
+ },
+ "themes": [
+  "Poetry",
+  "Ireland",
+  "Memory",
+  "Friendship"
+ ],
+ "kids": {
+  "ages": "Teens from 16",
+  "short": "16 and up",
+  "mode": "Better for adults.",
+  "notes": [
+   "Nothing a parent needs to worry about."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "Which memory moved you?",
+    "What made Yeats a poet?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "What was Sligo to Yeats?",
+    "Who was Maud Gonne?",
+    "What was the Rhymers' Club?",
+    "How did the Abbey Theatre start?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "Which places shaped your childhood?",
+    "What dreams did you have young?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Read 'The Lake Isle of Innisfree' aloud."
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "Autobiographies (editions)",
+   "url": "https://openlibrary.org/works/OL38786W",
+   "by": "Open Library"
+  }
+ ],
+ "sources": [
+  {
+   "label": "Autobiographies: Reveries over childhood and youth and The trembling of the veil /",
+   "url": "https://babel.hathitrust.org/cgi/pt?id=mdp.39015000691108",
+   "by": "HathiTrust"
+  }
+ ],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}

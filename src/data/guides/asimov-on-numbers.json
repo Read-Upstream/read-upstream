@@ -1,0 +1,80 @@
+{
+ "slug": "asimov-on-numbers",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Isaac Asimov's collection of essays explores the world of numbers: very large and very small ones, how numbers are written, pi, imaginary numbers, measurement and more, in his clear, playful style.",
+ "whyNow": "It makes mathematics fun and understandable.",
+ "setting": {
+  "place": "The world of numbers",
+  "time": "A 1970s collection"
+ },
+ "themes": [
+  "Mathematics",
+  "Curiosity",
+  "History",
+  "Science"
+ ],
+ "kids": {
+  "ages": "Alone from 12",
+  "short": "12 and up",
+  "mode": "Fine for curious kids.",
+  "notes": [
+   "Nothing a parent needs to worry about."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "Which essay surprised you?",
+    "What is the biggest number?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "How did people write numbers?",
+    "What is pi?",
+    "What are imaginary numbers?",
+    "How does Asimov explain big numbers?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "How do you make math fun?",
+    "What number puzzles did you love?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Estimate a big number together, like grains of rice in a bag."
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "Asimov on Numbers (editions)",
+   "url": "https://openlibrary.org/works/OL46212W",
+   "by": "Open Library"
+  }
+ ],
+ "sources": [
+  {
+   "label": "Asimov on numbers /",
+   "url": "https://babel.hathitrust.org/cgi/pt?id=mdp.49015001035964",
+   "by": "HathiTrust"
+  }
+ ],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}

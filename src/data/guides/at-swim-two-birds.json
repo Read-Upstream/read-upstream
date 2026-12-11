@@ -1,0 +1,74 @@
+{
+ "slug": "at-swim-two-birds",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Flann O'Brien's comic novel is narrated by a lazy Dublin student who is writing a novel about Dermot Trellis, a writer whose own characters rebel against him while he sleeps. Irish legends, cowboys and pookas all crowd into the story.",
+ "whyNow": "It is a wildly inventive, funny Irish classic about storytelling.",
+ "setting": {
+  "place": "Dublin, Ireland",
+  "time": "The 1930s; published 1939"
+ },
+ "themes": [
+  "Storytelling",
+  "Humor",
+  "Ireland",
+  "Freedom"
+ ],
+ "kids": {
+  "ages": "Teens from 16",
+  "short": "16 and up",
+  "mode": "Better for adults.",
+  "notes": [
+   "Drinking."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "How many stories are there?",
+    "Who is in control?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "Why do the characters rebel?",
+    "Who is Finn MacCool?",
+    "What is the student's uncle like?",
+    "How does it end?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "What stories do you make up together?",
+    "Does your family have a storyteller?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Write a story where characters argue with their author."
+   ]
+  }
+ ],
+ "further": [],
+ "sources": [
+  {
+   "label": "At Swim-Two-Birds /",
+   "url": "https://babel.hathitrust.org/cgi/pt?id=mdp.39015002159393",
+   "by": "HathiTrust"
+  }
+ ],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}

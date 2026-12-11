@@ -1,0 +1,85 @@
+{
+ "slug": "artemis-fowl",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Eoin Colfer's novel follows Artemis Fowl II, a twelve-year-old Irish criminal genius who sets out to restore his family's fortune by kidnapping a fairy. He captures Captain Holly Short of the high-tech LEPrecon unit and holds her for a ransom of fairy gold.",
+ "whyNow": "It is a fast, funny fantasy with an antihero hero.",
+ "setting": {
+  "place": "Fowl Manor, Ireland, and the fairy world below",
+  "time": "Published 2001"
+ },
+ "themes": [
+  "Cleverness",
+  "Family",
+  "Morality",
+  "Adventure"
+ ],
+ "kids": {
+  "ages": "Alone from 9",
+  "short": "9 and up",
+  "mode": "Fine for kids.",
+  "notes": [
+   "Kidnapping and fantasy violence."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "Is Artemis a villain?",
+    "Who did you root for?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "Why does Artemis want gold?",
+    "What is the Book?",
+    "Who is Butler?",
+    "How does Holly outwit him?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "Is cleverness without kindness enough?",
+    "What do kids need from parents?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Invent your own fairy code."
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "Artemis Fowl (editions)",
+   "url": "https://openlibrary.org/works/OL5725956W",
+   "by": "Open Library"
+  },
+  {
+   "label": "Artemis Fowl (facts)",
+   "url": "https://www.wikidata.org/wiki/Q325283",
+   "by": "Wikidata"
+  }
+ ],
+ "sources": [
+  {
+   "label": "Artemis Fowl /",
+   "url": "https://babel.hathitrust.org/cgi/pt?id=mdp.39015051816901",
+   "by": "HathiTrust"
+  }
+ ],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}

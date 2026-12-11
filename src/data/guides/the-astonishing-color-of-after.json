@@ -1,0 +1,79 @@
+{
+ "slug": "the-astonishing-color-of-after",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Emily X. R. Pan's novel follows Leigh, a half-Taiwanese American teen, after her mother dies by suicide. Convinced her mother has become a red bird, Leigh travels to Taiwan to meet her grandparents for the first time and uncover family secrets.",
+ "whyNow": "It is a vivid, magical story about grief and family.",
+ "setting": {
+  "place": "The United States and Taiwan",
+  "time": "Published 2018"
+ },
+ "themes": [
+  "Grief",
+  "Family",
+  "Art",
+  "Mental health"
+ ],
+ "kids": {
+  "ages": "Teens from 14",
+  "short": "14 and up",
+  "mode": "Read with older teens.",
+  "notes": [
+   "Parental suicide and depression."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "Is the bird real?",
+    "What do the colors mean?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "Why does Leigh go to Taiwan?",
+    "What does she learn about her mother?",
+    "Who is Axel?",
+    "How does grief change her?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "How do you talk with kids about depression?",
+    "What family secrets have you uncovered?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Paint your feelings in colors."
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "The Astonishing Color of After (editions)",
+   "url": "https://openlibrary.org/works/OL19734248W",
+   "by": "Open Library"
+  },
+  {
+   "label": "The Astonishing Color of After (facts)",
+   "url": "https://www.wikidata.org/wiki/Q110895880",
+   "by": "Wikidata"
+  }
+ ],
+ "sources": [],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}
