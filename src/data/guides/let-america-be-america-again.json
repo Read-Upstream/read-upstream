@@ -1,0 +1,80 @@
+{
+ "slug": "let-america-be-america-again",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Langston Hughes's poem contrasts the American dream with the reality for the poor, Black Americans, Native Americans, immigrants and workers, who never knew the America of the dream. Yet it ends by calling to make America that land at last.",
+ "whyNow": "It is a powerful, hopeful poem about the promise of America.",
+ "setting": {
+  "place": "America",
+  "time": "Written in the mid-1930s"
+ },
+ "themes": [
+  "The American dream",
+  "Justice",
+  "Hope",
+  "Democracy"
+ ],
+ "kids": {
+  "ages": "Teens from 12",
+  "short": "12 and up",
+  "mode": "Read it aloud together.",
+  "notes": [
+   "Nothing a parent needs to worry about."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "Which line stuck with you?",
+    "Is the poem hopeful?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "Who speaks in the poem?",
+    "What does 'America never was America to me' mean?",
+    "How does the ending turn?",
+    "How does it speak to today?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "What does America mean to your family?",
+    "How do you talk about the nation's flaws and promise?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Write your own stanza."
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "Let America Be America Again (editions)",
+   "url": "https://openlibrary.org/works/OL15002929W",
+   "by": "Open Library"
+  }
+ ],
+ "sources": [
+  {
+   "label": "Let America be America again /",
+   "url": "https://babel.hathitrust.org/cgi/pt?id=mdp.39015059237563",
+   "by": "HathiTrust"
+  }
+ ],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}

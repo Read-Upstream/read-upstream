@@ -1,0 +1,85 @@
+{
+ "slug": "life-after-life-moody",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Raymond Moody, a doctor and philosopher, gathered accounts from people who nearly died and revived. He describes common features, such as a tunnel, a being of light, a life review and great peace, and coined the term 'near-death experience.'",
+ "whyNow": "It is an influential bestseller about death and what may come after.",
+ "setting": {
+  "place": "Hospitals and interviews",
+  "time": "Published 1975"
+ },
+ "themes": [
+  "Death",
+  "Faith",
+  "Science",
+  "Meaning"
+ ],
+ "kids": {
+  "ages": "Teens from 14",
+  "short": "14 and up",
+  "mode": "Better for teens and adults.",
+  "notes": [
+   "Discussion of death."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "Did the accounts convince you?",
+    "What's your view of afterlife?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "What patterns does Moody see?",
+    "How do scientists explain them?",
+    "Why do people change afterward?",
+    "What can't the book prove?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "How do you talk with kids about death?",
+    "What do you believe happens?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Read one account aloud and talk it through."
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "Life After Life (editions)",
+   "url": "https://openlibrary.org/works/OL2024064W",
+   "by": "Open Library"
+  },
+  {
+   "label": "Life After Life (facts)",
+   "url": "https://www.wikidata.org/wiki/Q890874",
+   "by": "Wikidata"
+  }
+ ],
+ "sources": [
+  {
+   "label": "Life after life : the investigation of a phenomenon -- survival of bodily death /",
+   "url": "https://babel.hathitrust.org/cgi/pt?id=pst.000030514928",
+   "by": "HathiTrust"
+  }
+ ],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}

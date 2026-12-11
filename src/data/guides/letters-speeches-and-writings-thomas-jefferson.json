@@ -1,0 +1,68 @@
+{
+ "slug": "letters-speeches-and-writings-thomas-jefferson",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "This collection gathers Thomas Jefferson's writings, including the Declaration of Independence, Notes on the State of Virginia, his inaugural addresses and letters to Adams, Madison and others, on liberty, religion, science, farming and education.",
+ "whyNow": "It lets readers meet Jefferson in his own words, contradictions and all.",
+ "setting": {
+  "place": "Virginia, Paris and Washington",
+  "time": "1770s to 1826"
+ },
+ "themes": [
+  "Liberty",
+  "Religion",
+  "Education",
+  "Slavery"
+ ],
+ "kids": {
+  "ages": "Teens from 14",
+  "short": "14 and up",
+  "mode": "Read selections together.",
+  "notes": [
+   "Jefferson's racist writings and slaveholding."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "Which letter moved you?",
+    "How do you square his ideals and slavery?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "What does Jefferson say about religious freedom?",
+    "What do the Adams letters show?",
+    "What did he write about slavery?",
+    "What did he want from education?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "Which founder would you have dinner with?",
+    "How do you teach kids about flawed heroes?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Read the Declaration aloud."
+   ]
+  }
+ ],
+ "further": [],
+ "sources": [],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}

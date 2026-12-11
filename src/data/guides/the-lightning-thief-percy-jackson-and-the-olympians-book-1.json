@@ -1,0 +1,79 @@
+{
+ "slug": "the-lightning-thief-percy-jackson-and-the-olympians-book-1",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Rick Riordan's novel follows Percy Jackson, a twelve-year-old with dyslexia and ADHD who discovers he is a son of Poseidon. At Camp Half-Blood he learns he's been accused of stealing Zeus's master lightning bolt and sets out across America with Annabeth and Grover to find it before the gods go to war.",
+ "whyNow": "It is a funny, fast adventure that makes Greek myths come alive.",
+ "setting": {
+  "place": "Camp Half-Blood and across the U.S.",
+  "time": "Published 2005"
+ },
+ "themes": [
+  "Friendship",
+  "Family",
+  "Mythology",
+  "Courage"
+ ],
+ "kids": {
+  "ages": "Alone from 9",
+  "short": "9 and up",
+  "mode": "A great first big book for a reader.",
+  "notes": [
+   "Monster fights and peril."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "Which god would be your parent?",
+    "Who stole the bolt?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "How do Percy's challenges help him?",
+    "Why is Annabeth important?",
+    "Who is the real thief?",
+    "How are the myths updated?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "Which myths did you love as a kid?",
+    "How do you help kids with learning differences?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Read the myth of Medusa."
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "The Lightning Thief: Percy Jackson and the Olympians, Book 1 (editions)",
+   "url": "https://openlibrary.org/works/OL492658W",
+   "by": "Open Library"
+  },
+  {
+   "label": "The Lightning Thief: Percy Jackson and the Olympians, Book 1 (facts)",
+   "url": "https://www.wikidata.org/wiki/Q501514",
+   "by": "Wikidata"
+  }
+ ],
+ "sources": [],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}

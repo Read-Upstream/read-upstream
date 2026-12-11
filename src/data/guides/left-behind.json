@@ -1,0 +1,85 @@
+{
+ "slug": "left-behind",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Tim LaHaye and Jerry B. Jenkins's novel imagines the end times as some Christians understand them. Millions vanish in an instant in the Rapture. Airline pilot Rayford Steele and journalist Buck Williams search for answers as a charismatic Romanian leader, Nicolae Carpathia, rises at the United Nations.",
+ "whyNow": "It is a bestselling Christian thriller about faith and the end of the world.",
+ "setting": {
+  "place": "Chicago, New York and the world",
+  "time": "Published 1995"
+ },
+ "themes": [
+  "Faith",
+  "Prophecy",
+  "Loss",
+  "Evil"
+ ],
+ "kids": {
+  "ages": "Teens from 13",
+  "short": "13 and up",
+  "mode": "Fine for teens; talk about the theology.",
+  "notes": [
+   "Violence and disappearances of children."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "What did you think of the Rapture?",
+    "Who is Carpathia?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "Why does Rayford come to faith?",
+    "What does Buck discover?",
+    "How do the authors read Revelation?",
+    "How do other Christians read it?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "How does your family talk about the end times?",
+    "How do you approach scary beliefs with kids?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Read 1 Thessalonians 4 together."
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "Left Behind (editions)",
+   "url": "https://openlibrary.org/works/OL137696W",
+   "by": "Open Library"
+  },
+  {
+   "label": "Left Behind (facts)",
+   "url": "https://www.wikidata.org/wiki/Q2307461",
+   "by": "Wikidata"
+  }
+ ],
+ "sources": [
+  {
+   "label": "Left behind : a novel of the earth's last days /",
+   "url": "https://babel.hathitrust.org/cgi/pt?id=mdp.39015049522256",
+   "by": "HathiTrust"
+  }
+ ],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}

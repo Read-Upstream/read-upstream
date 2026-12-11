@@ -1,0 +1,68 @@
+{
+ "slug": "legend-book-1",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Marie Lu's dystopian novel is set in a future Republic of America. Day is the Republic's most wanted criminal, a teenager from the slums who protects his family. June is a military prodigy from a wealthy family. When June's brother is killed and Day is blamed, she hunts him, until she discovers the Republic's secrets.",
+ "whyNow": "It is a fast, gripping dystopian thriller with two strong narrators.",
+ "setting": {
+  "place": "Los Angeles in a future Republic",
+  "time": "Published 2011"
+ },
+ "themes": [
+  "Justice",
+  "Government",
+  "Loyalty",
+  "Family"
+ ],
+ "kids": {
+  "ages": "Teens from 12",
+  "short": "12 and up",
+  "mode": "Fine for teens.",
+  "notes": [
+   "Violence, deaths and a plague."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "Whose side were you on?",
+    "What is the Trial?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "Why is Day a criminal?",
+    "Who really killed Metias?",
+    "What is the plague?",
+    "How does June change?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "How do you teach kids to question authority?",
+    "What would you do for your family?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Compare it with Les Misérables."
+   ]
+  }
+ ],
+ "further": [],
+ "sources": [],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}
