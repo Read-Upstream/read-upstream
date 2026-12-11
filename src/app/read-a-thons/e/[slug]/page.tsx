@@ -3,6 +3,9 @@ import { notFound } from "next/navigation";
 import { getEvent, getInvite, marathonCover } from "@/lib/marathon-events";
 import { shareMeta } from "@/lib/share";
 import { eventMarathon } from "@/lib/book-marathon";
+import { eventTitle } from "@/lib/marathon-event-types";
+import { currentPerson } from "@/lib/members";
+import { Breadcrumbs, eventsRoot } from "@/components/Breadcrumbs";
 import { EventInviteView } from "./EventInviteView";
 import { OrganizerBar } from "./OrganizerBar";
 
@@ -13,7 +16,7 @@ export async function generateMetadata({ params }: PageProps<"/read-a-thons/e/[s
   const ev = await getEvent(slug);
   const m = ev && eventMarathon(ev.details);
   if (!ev || !m) return { title: "Read-a-thon invite" };
-  const title = `${ev.details.group}: ${m.title} read-a-thon`;
+  const title = `${eventTitle(m.title)} · ${ev.details.group}`;
   const description = `You're invited to read ${m.title} aloud together, cover to cover. Say which dates work and who's coming.`;
   // The shared link previews with ./opengraph-image.tsx: the book's cover and the group, never the place or dates.
   return shareMeta({ path: `/read-a-thons/e/${ev.slug}`, title, description, robots: { index: false, follow: true } });
@@ -25,6 +28,13 @@ export default async function EventPage({ params, searchParams }: PageProps<"/re
   const ev = await getInvite(slug);
   const m = ev && eventMarathon(ev.details);
   if (!ev || !m) notFound();
-  const cover = await marathonCover(m).catch(() => null);
-  return <EventInviteView ev={ev} m={m} cover={cover} top={<OrganizerBar slug={ev.slug} saved={saved} />} />;
+  const [cover, me] = await Promise.all([marathonCover(m).catch(() => null), currentPerson()]);
+  // Signed in: a way back to My Account's Events tab (Jordan, 11 Dec). Families without an account don't have one.
+  const top = (
+    <>
+      {me && <Breadcrumbs items={[eventsRoot, { label: eventTitle(m.title) }]} className="mb-6" />}
+      <OrganizerBar slug={ev.slug} saved={saved} />
+    </>
+  );
+  return <EventInviteView ev={ev} m={m} cover={cover} top={top} />;
 }

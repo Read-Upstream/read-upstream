@@ -7,7 +7,7 @@ import { MARATHONS, readingPlan } from "@/lib/marathons";
 import { PaceWarning } from "@/components/ReadingSchedule";
 import { MIN_PAGES, OWN_BOOK_ID, bookMarathon } from "@/lib/book-marathon";
 import { BookChoice, type Choice } from "./BookChoice";
-import { SAMPLE_RULES, type EventDetails, type EventPrivate, type Visibility } from "@/lib/marathon-event-types";
+import { ASKABLE_HELPS, SAMPLE_RULES, type EventDetails, type EventPrivate, type Visibility } from "@/lib/marathon-event-types";
 import { rememberKey } from "@/lib/organizer-key";
 import { AudiencePicker, OptionCards, OrganizerEmail } from "@/components/FormChoices";
 import type { Audience } from "@/lib/types";
@@ -341,6 +341,18 @@ export function EventForm({
         <Field id="f-bring" label="What to bring (optional)">
           <textarea id="f-bring" name="bring" rows={2} className="field" defaultValue={d?.bring} placeholder="e.g. Your own copy of the book if you have one, a water bottle, warm clothes for an outdoor break." />
         </Field>
+        <fieldset>
+          <legend className="label">Ask families to help (optional)</legend>
+          <p className="mb-1 text-sm text-fg-muted">Ticked ones show on the reply form as &ldquo;Can you help?&rdquo;. Chaperones have their own sign-up.</p>
+          <div className="grid gap-1 @xl:grid-cols-3">
+            {ASKABLE_HELPS.map(([id, label]) => (
+              <label key={id} className="flex min-h-11 items-center gap-2">
+                <input type="checkbox" name="askHelp" value={id} defaultChecked={d?.askHelp?.includes(id)} />
+                {label}
+              </label>
+            ))}
+          </div>
+        </fieldset>
       </fieldset>
 
       <fieldset className="space-y-4">

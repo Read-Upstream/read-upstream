@@ -309,9 +309,9 @@ export function clockBreaks(days: DaySpec[]): ClockBreak[] {
 
 /**
  * The reading schedule for any book and any hours (Jordan, 11 Dec): breaks at their times of day (clockBreaks), and
- * every chunk read at one pace. The overnight stops are put where they keep that pace lowest, so no day has to read
- * faster than another, and the pace is the one the busiest day needs once its breaks are taken out. No day runs past
- * its end time; a day with a little room left finishes a few minutes early.
+ * the overnight stops put where they keep the pace lowest. Each day then fills its whole window, start to end time,
+ * at the pace that takes (Jordan, 11 Dec: "space out the readings as much as possible"), so the days' paces differ
+ * only by what whole chunks allow. `wpm` is the fastest day's pace.
  */
 export function readingPlan(m: Marathon, daySpecs: DaySpec[]) {
   const n = daySpecs.length;
@@ -383,17 +383,31 @@ export function readingPlan(m: Marathon, daySpecs: DaySpec[]) {
   }
   const bounds = [C];
   for (let i = n; i > 0; i--) bounds.unshift(from[i][bounds[0]]);
-  let wpm = best[n][C];
-  // Make sure no day runs over at that pace.
-  for (let r = 0; r < 4; r++) {
-    const over = daySpecs.some((_, i) => layDay(i, bounds[i], bounds[i + 1], wpm).overrun > 0.5);
-    if (!over) break;
-    wpm *= 1.005;
-  }
+  // Each day at the pace that ends it right at its end time: never over, and no time left unused.
   const days: DayResult[] = daySpecs.map((_, i) => {
-    const { breakMinutes: _b, ...d } = layDay(i, bounds[i], bounds[i + 1], wpm);
+    let w = need(i, bounds[i], bounds[i + 1], best[n][C]);
+    let fit = Infinity; // the slowest pace seen that doesn't run over
+    for (let r = 0; r < 10; r++) {
+      const d = layDay(i, bounds[i], bounds[i + 1], w);
+      if (d.overrun <= 0.5) fit = Math.min(fit, w);
+      if (Math.abs(d.overrun) <= 0.5) break;
+      // Stretch or squeeze the reading by the minutes it's off (breaks may come or go as the times move).
+      const reading = d.finishAt - d.start - d.breakMinutes;
+      w *= reading / Math.max(1, reading - d.overrun);
+    }
+    if (fit === Infinity) fit = w;
+    const { breakMinutes: _b, ...d } = layDay(i, bounds[i], bounds[i + 1], fit);
+    // A few minutes left (a break that would tip it over was left out): give them to the last break.
+    const slack = -d.overrun;
+    const lb = d.rows.findLastIndex((x) => x.kind === "break");
+    if (slack > 0.5 && slack <= 15 && lb >= 0) {
+      d.rows[lb].end += slack;
+      for (const x of d.rows.slice(lb + 1)) { x.start += slack; x.end += slack; }
+      d.finishAt += slack;
+      d.overrun = 0;
+    }
     return d;
   });
   const cuts = bounds.slice(1, -1);
-  return { days, cuts, night: cuts[0] ?? C, wpm };
+  return { days, cuts, night: cuts[0] ?? C, wpm: Math.max(...days.map((d) => d.wpm)) };
 }

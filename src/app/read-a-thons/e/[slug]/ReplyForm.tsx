@@ -3,7 +3,7 @@
 import Link from "next/link";
 import { useState, useTransition } from "react";
 import { replyToMarathon, type ReplyState } from "@/app/marathon-actions";
-import { HELPS, dateLabel } from "@/lib/marathon-event-types";
+import { HELPS, dateLabel, type Help } from "@/lib/marathon-event-types";
 
 
 /**
@@ -18,6 +18,7 @@ export function ReplyForm({
   final,
   host,
   chaperone,
+  askHelp = [],
 }: {
   slug: string;
   dates: string[];
@@ -25,6 +26,8 @@ export function ReplyForm({
   final: boolean;
   host: string;
   chaperone?: "day" | "overnight";
+  /** The help the organizer chose to ask for; none, no "Can you help?". */
+  askHelp?: Help[];
 }) {
   const [state, setState] = useState<ReplyState>({ status: "idle", message: "" });
   const [pending, startTransition] = useTransition();
@@ -121,15 +124,11 @@ export function ReplyForm({
         {err?.field === "kids" && <p role="alert" className="mt-1 font-semibold">{err.message}</p>}
       </fieldset>
 
-      <div className="max-w-40">
-        <label htmlFor={`r-adults${chaperone ? "-c" : ""}`} className="label">Adults coming</label>
-        <input id={`r-adults${chaperone ? "-c" : ""}`} name="adults" type="number" min={0} max={20} defaultValue={1} className="field" />
-      </div>
-
+      {askHelp.length > 0 && (
       <fieldset>
         <legend className="label">Can you help?</legend>
         <div className="grid gap-1 @xl:grid-cols-2">
-          {HELPS.map(([id, label]) => (
+          {HELPS.filter(([id]) => askHelp.includes(id)).map(([id, label]) => (
             <label key={id} className="flex min-h-11 items-center gap-2">
               <input type="checkbox" name="help" value={id} />
               {label}
@@ -137,6 +136,7 @@ export function ReplyForm({
           ))}
         </div>
       </fieldset>
+      )}
 
         </>
       )}

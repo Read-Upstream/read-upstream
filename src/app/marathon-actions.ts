@@ -17,7 +17,7 @@ import {
   type OrganizerEvent,
 } from "@/lib/marathon-events";
 import { trackMarathonReply } from "@/lib/connections";
-import { audienceText, HELPS, type Answer, type EventDetails, type EventPrivate, type Help, type Where } from "@/lib/marathon-event-types";
+import { ASKABLE_HELPS, audienceText, HELPS, type Answer, type EventDetails, type EventPrivate, type Help, type Where } from "@/lib/marathon-event-types";
 import { townPoint } from "@/lib/address";
 import { AUDIENCE_LABEL, isAudience } from "@/lib/clubs";
 
@@ -130,6 +130,7 @@ function parseEvent(form: FormData, isNew: boolean): { details: EventDetails; pr
       replyBy: isValidISODate(replyBy) ? replyBy : "",
       note: cleanBlock(form.get("note"), 800),
       timeFormat: form.get("timeFormat") === "24h" ? "24h" : "12h",
+      askHelp: form.getAll("askHelp").map(String).filter((h): h is Help => ASKABLE_HELPS.some(([id]) => id === h)),
     },
     priv: { address: clean(form.get("address"), 200), email },
     // Set outright: the date is final from the start, so the invite says "It's on" and families only RSVP.
