@@ -1,0 +1,85 @@
+{
+ "slug": "angels-demons",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Dan Brown's thriller follows Harvard symbologist Robert Langdon, called to Rome when a physicist is murdered and a canister of antimatter is stolen from CERN. As cardinals gather to choose a new pope, Langdon races through Rome's churches to stop an ancient secret society.",
+ "whyNow": "It is a fast, puzzle-packed thriller.",
+ "setting": {
+  "place": "CERN and Rome",
+  "time": "Published 2000"
+ },
+ "themes": [
+  "Science",
+  "Faith",
+  "Mystery",
+  "Power"
+ ],
+ "kids": {
+  "ages": "Teens from 14",
+  "short": "14 and up",
+  "mode": "Fine for older teens.",
+  "notes": [
+   "Graphic murders."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "Did you guess the villain?",
+    "Is science opposed to faith?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "What are the Illuminati?",
+    "What is the Path of Illumination?",
+    "What does the camerlengo do?",
+    "How accurate is the book about Rome?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "How do science and faith fit together for you?",
+    "Which city would you explore?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Look up Bernini's fountains in Rome."
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "Angels & Demons (editions)",
+   "url": "https://openlibrary.org/works/OL76833W",
+   "by": "Open Library"
+  },
+  {
+   "label": "Angels & Demons (facts)",
+   "url": "https://www.wikidata.org/wiki/Q182502",
+   "by": "Wikidata"
+  }
+ ],
+ "sources": [
+  {
+   "label": "Angels & demons /",
+   "url": "https://babel.hathitrust.org/cgi/pt?id=mdp.39015058018162",
+   "by": "HathiTrust"
+  }
+ ],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}

@@ -1,0 +1,88 @@
+{
+ "slug": "amos-fortune-free-man",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Elizabeth Yates's novel tells the life of Amos Fortune, born a prince in Africa around 1710, captured and sold into slavery in Massachusetts. After decades of work he buys his freedom at nearly sixty, then buys others' freedom and settles in Jaffrey, New Hampshire.",
+ "whyNow": "It is a story of dignity and freedom, based on a real man.",
+ "setting": {
+  "place": "Africa, Massachusetts and New Hampshire",
+  "time": "The 1700s; published 1950"
+ },
+ "themes": [
+  "Freedom",
+  "Dignity",
+  "Faith",
+  "Work"
+ ],
+ "kids": {
+  "ages": "Alone from 9",
+  "short": "9 and up",
+  "mode": "Read with a parent.",
+  "notes": [
+   "Slavery and dated treatment of it."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "What did freedom mean to Amos?",
+    "How did he use it?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "How was Amos captured?",
+    "Why did he wait to buy his freedom?",
+    "Whom did he free?",
+    "How has the book aged?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "How do you teach kids about slavery?",
+    "What does freedom cost?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Look up the real Amos Fortune's grave in Jaffrey."
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "Amos Fortune, Free Man (editions)",
+   "url": "https://openlibrary.org/works/OL18433W",
+   "by": "Open Library"
+  },
+  {
+   "label": "Amos Fortune, Free Man (facts)",
+   "url": "https://www.wikidata.org/wiki/Q4747865",
+   "by": "Wikidata"
+  }
+ ],
+ "sources": [
+  {
+   "label": "Amos Fortune, free man.",
+   "url": "https://babel.hathitrust.org/cgi/pt?id=uc1.b3372490",
+   "by": "HathiTrust"
+  }
+ ],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ],
+ "awards": [
+  "Newbery Medal, 1951"
+ ]
+}

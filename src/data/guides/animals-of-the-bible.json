@@ -1,0 +1,82 @@
+{
+ "slug": "animals-of-the-bible",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Dorothy P. Lathrop's picture book pairs passages from the King James Bible with her detailed black-and-white drawings of the animals they mention, from the serpent in Eden and Noah's ark to the lions of Daniel and the animals of the nativity.",
+ "whyNow": "It is the first Caldecott winner, a quiet book of art and scripture.",
+ "setting": {
+  "place": "Bible lands",
+  "time": "Published 1937"
+ },
+ "themes": [
+  "Animals",
+  "Faith",
+  "Creation",
+  "Art"
+ ],
+ "kids": {
+  "ages": "Read aloud from 5",
+  "short": "5 and up",
+  "mode": "Fine for kids.",
+  "notes": [
+   "Nothing a parent needs to worry about."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "Which animal picture did you love?",
+    "Which Bible story is your favorite?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "Which animals appear?",
+    "What is the story of the ark?",
+    "How does Lathrop draw animals?",
+    "Why does it matter that it's the first Caldecott winner?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "How do you share scripture with kids?",
+    "Which Bible story did you love as a child?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Draw an animal from a Bible story."
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "Animals of the Bible (editions)",
+   "url": "https://openlibrary.org/works/OL8075072W",
+   "by": "Open Library"
+  },
+  {
+   "label": "Animals of the Bible (facts)",
+   "url": "https://www.wikidata.org/wiki/Q4765042",
+   "by": "Wikidata"
+  }
+ ],
+ "sources": [],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ],
+ "awards": [
+  "Caldecott Medal, 1938"
+ ]
+}

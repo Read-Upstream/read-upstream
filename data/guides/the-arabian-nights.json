@@ -1,0 +1,39 @@
+{
+ "summary": "The Arabian Nights, or One Thousand and One Nights, is a vast collection of Middle Eastern and South Asian tales framed by the story of Scheherazade, who tells the cruel king Shahryar a new story each night to save her life. It includes the tales of Sinbad the Sailor, Ali Baba and Aladdin, which Antoine Galland added in his French translation from 1704.",
+ "whyNow": "It is one of the world's great treasuries of stories.",
+ "setting": [
+  "Baghdad, Cairo, Persia and beyond",
+  "Gathered over centuries; Galland's French edition from 1704"
+ ],
+ "themes": [
+  "Storytelling",
+  "Cleverness",
+  "Adventure",
+  "Fate"
+ ],
+ "kids": {
+  "ages": "Alone from 9",
+  "short": "9 and up",
+  "mode": "Choose a children's edition for kids.",
+  "notes": [
+   "Some violence and adult themes in full editions."
+  ]
+ },
+ "open": [
+  "Which tale was your favorite?",
+  "How does Scheherazade save herself?"
+ ],
+ "big": [
+  "Why does the king kill his wives?",
+  "What happens to Sinbad?",
+  "How does Ali Baba outwit the thieves?",
+  "Why stories within stories?"
+ ],
+ "home": [
+  "What stories do you tell at bedtime?",
+  "How can stories change people?"
+ ],
+ "last": [
+  "Tell a story that stops at a cliffhanger, and finish it tomorrow."
+ ]
+}

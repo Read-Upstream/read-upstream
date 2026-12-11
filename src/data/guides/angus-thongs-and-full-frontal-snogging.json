@@ -1,0 +1,79 @@
+{
+ "slug": "angus-thongs-and-full-frontal-snogging",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Louise Rennison's novel is the comic diary of Georgia Nicolson, a fourteen-year-old in an English seaside town, who agonizes over her looks, her friends, a boy she calls the Sex God, her embarrassing parents and her wild cat, Angus.",
+ "whyNow": "It is a hilarious, cheeky diary of teenage life.",
+ "setting": {
+  "place": "Eastbourne, England",
+  "time": "Published 1999"
+ },
+ "themes": [
+  "Growing up",
+  "Friendship",
+  "Crushes",
+  "Family"
+ ],
+ "kids": {
+  "ages": "Teens from 12",
+  "short": "12 and up",
+  "mode": "Fine for young teens.",
+  "notes": [
+   "Kissing, crushes and some cheeky language."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "What was the funniest entry?",
+    "Is Georgia like anyone you know?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "Why does Georgia shave her eyebrows?",
+    "Who is the Sex God?",
+    "What does Angus do?",
+    "How does Georgia treat her friends?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "How do you talk with teens about crushes?",
+    "What did you worry about at fourteen?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Keep a funny diary for a week."
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "Angus, Thongs and Full-Frontal Snogging (editions)",
+   "url": "https://openlibrary.org/works/OL92939W",
+   "by": "Open Library"
+  },
+  {
+   "label": "Angus, Thongs and Full-Frontal Snogging (facts)",
+   "url": "https://www.wikidata.org/wiki/Q4764055",
+   "by": "Wikidata"
+  }
+ ],
+ "sources": [],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}
