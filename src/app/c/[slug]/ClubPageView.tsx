@@ -11,12 +11,13 @@ import { Stars } from "@/components/Stars";
 import { CopyShare } from "@/components/CopyShare";
 import { AudienceIcon, CalendarIcon, PinIcon, ShelfIcon, VideoIcon } from "@/components/ClubIcons";
 import { videoLabel, zoneShort } from "@/lib/where";
-import { AUDIENCE_LABEL, cityOf, publicClub, publicWhere } from "@/lib/clubs";
+import { AUDIENCE_LABEL, cityOf, placeName, publicClub, publicWhere } from "@/lib/clubs";
+import { PlaceLines } from "@/components/PlaceLines";
 import { SITE } from "@/lib/site";
 import { meetingDateLabel, monthLabel, publicDateLabel } from "@/lib/history";
 import { BookCarousel } from "@/components/BookCarousel";
 import { ClubCharts } from "./ClubCharts";
-import { mapsUrl, type MeetingDetails } from "@/lib/meetings";
+import type { MeetingDetails } from "@/lib/meetings";
 import type { ChapterWithMeetings } from "@/lib/types";
 
 /**
@@ -60,6 +61,7 @@ export function ClubPageView({ c: club, signedIn, role, member, nextDetails: det
   const recordable = today_ ?? (past[0] && !past[0].imported ? past[0] : null);
   const city = c.town ? cityOf(c.town) : null;
   const where = c.virtual || !c.place ? publicWhere(c) : [c.place, city && c.place.includes(city) ? null : c.town].filter(Boolean).join(", ");
+  const placeLine = !c.virtual && c.place ? { name: placeName(c.place, c.town), town: c.town } : null;
   // Online clubs: this meeting's link, or the club's usual one. Members only.
   const nextVideo = c.virtual && member ? nextDetails?.video_url ?? member.videoUrl : null;
 
@@ -88,9 +90,18 @@ export function ClubPageView({ c: club, signedIn, role, member, nextDetails: det
       {c.about && <p className="serif mt-2 text-subheading leading-snug">{c.about}</p>}
       <ul className="mt-4 space-y-1.5">
         {where && (
-          <li className="flex items-center gap-2 text-lg">
+          <li className="flex items-center gap-2">
             {c.virtual ? <VideoIcon size={22} /> : <PinIcon size={22} />}
-            <span>{where}</span>
+            {/* The place's name in the serif, apart from the schedule lines under it; the town after it,
+                quieter, since visitors see no address and the club's name leaves the town out. */}
+            {placeLine ? (
+              <span>
+                <span className="serif text-subheading">{placeLine.name}</span>
+                {placeLine.town && <span className="text-fg-muted"> · {placeLine.town}</span>}
+              </span>
+            ) : (
+              <span className="text-lg">{where}</span>
+            )}
           </li>
         )}
         {c.schedule && (
@@ -120,22 +131,17 @@ export function ClubPageView({ c: club, signedIn, role, member, nextDetails: det
 
       {next && (
         <section className="card mt-8 p-5" aria-labelledby="next">
-          <h2 id="next" className="mb-4 text-sm font-semibold">
+          <h2 id="next" className="mb-4 text-subheading">
             {tonight ? "Today" : "Next meeting"}
           </h2>
           <MeetingHeader m={next} time={nextDetails?.start_time ?? c.meeting_time} tz={c.virtual ? c.time_zone : null} big />
-          {!c.virtual && nextDetails?.place && nextDetails.place !== c.place && (
-            <p className="mt-3 flex items-center gap-2">
-              <PinIcon size={20} />
-              <span>{nextDetails.place}</span>
-            </p>
-          )}
-          {nextAddress && (
-            <p className="mt-3 flex items-center gap-2">
-              <PinIcon size={20} />
-              <a href={mapsUrl(nextAddress)} target="_blank" rel="noopener" className="link">{nextAddress}</a>
-            </p>
-          )}
+          <PlaceLines
+            place={!c.virtual && nextDetails?.place && nextDetails.place !== c.place ? nextDetails.place : null}
+            address={nextAddress}
+            town={c.town}
+            size={20}
+            className="mt-3"
+          />
           {nextRsvp && (
             <p className="mt-3 text-sm">
               {nextRsvp.mine === "yes" ? "You're coming." : nextRsvp.mine === "maybe" ? "You said maybe." : nextRsvp.mine === "no" ? "You can't make it." : "You haven't answered yet."}

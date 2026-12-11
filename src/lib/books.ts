@@ -131,7 +131,8 @@ export function yearLabel(y: number | null | undefined) {
 }
 
 const KIDS_LISTS = new Set(LISTS.filter((l) => l.audience === "kids").map((l) => l.id));
-export const isKidsBook = (b: BookRow) => (b.k !== undefined ? b.k : b.l.every((id) => KIDS_LISTS.has(id)));
+// A book on no list at all (the Foundation's newer adult nonfiction) is not a kids book: `every` is true of an empty list.
+export const isKidsBook = (b: BookRow) => (b.k !== undefined ? b.k : b.l.length > 0 && b.l.every((id) => KIDS_LISTS.has(id)));
 /** Read with kids: a kids book, or on at least one kids' list (Anne of Green Gables, Treasure Island). */
 export const readWithKids = (b: BookRow) => isKidsBook(b) || b.l.some((id) => KIDS_LISTS.has(id));
 

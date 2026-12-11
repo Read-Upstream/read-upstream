@@ -6,6 +6,8 @@ import { mixLabel, tagsForId, tagsForTitle } from "./tags";
 import { todayISO } from "./dates";
 import { bookById, bookHref, coverFor, isKidsBook, readWithKids } from "./books";
 import { isKidsClub } from "./clubs";
+import { isForYoungChildren } from "./age-fit";
+import tagsData from "@/data/book-tags.json";
 import type { ChapterWithMeetings } from "./types";
 
 /**
@@ -14,7 +16,7 @@ import type { ChapterWithMeetings } from "./types";
  * book row. Same picks all week; new ones each Monday.
  */
 
-type Book = { id: number; t: string; a: string; y: number | null; c?: number; l?: string[] };
+type Book = { id: number; t: string; a: string; y: number | null; c?: number; l?: string[]; k?: boolean };
 export type Pick = {
   id: number;
   title: string;
@@ -30,6 +32,8 @@ export type MixReport = { window: number; counts: Record<string, number>; unknow
 
 const BOOKS = (booksData as { books: Book[] }).books;
 const GENRE = genresData as Record<string, GenreCode>;
+const TAG_IDS = tagsData as Record<string, string[]>;
+const youngKids = (b: Book) => isForYoungChildren({ k: b.k, l: b.l ?? [], tags: TAG_IDS[String(b.id)] ?? [] });
 const WINDOW = 12;
 const COUNT = 6;
 
@@ -119,9 +123,11 @@ export function weeklyPicks(c: ChapterWithMeetings, mix: Mix, exclude: string[] 
   const seen = new Set([...c.meetings.map((m) => m.book_title ?? ""), ...exclude].filter(Boolean).map(norm));
   const rand = seeded(`${c.id}:${week}`);
   const eraOrder = (["old", "mid", "new"] as const).slice().sort((a, b) => rep.eras[a] - rep.eras[b]);
-  // Grown-ups' clubs don't get picture books; kids' clubs get books to read with kids.
+  // Grown-ups' clubs never get picture books or early readers (see age-fit.ts for why the list test
+  // alone let "Where the Wild Things Are" through to a dads' club); kids' clubs get books to read with kids.
   const kidsClub = isKidsClub(c.audience);
   const fitsAudience = (b: Book) => {
+    if (!kidsClub && youngKids(b)) return false;
     const full = bookById(b.id);
     if (!full) return !kidsClub;
     return kidsClub ? readWithKids(full) : !isKidsBook(full);
@@ -161,6 +167,8 @@ export function weeklyPicks(c: ChapterWithMeetings, mix: Mix, exclude: string[] 
   for (const p of picks) byType.set(p.genre, [...(byType.get(p.genre) ?? []), p]);
   const dealt: Pick[] = [];
   for (let i = 0; dealt.length < picks.length; i++) for (const list of byType.values()) if (list[i]) dealt.push(list[i]);
+  // Last line of defence: whatever changes above, a grown-ups' club is never shown a young children's book.
+  if (!kidsClub) return dealt.filter((p) => !youngKids(BOOKS.find((b) => b.id === p.id)!));
   return dealt;
 }
 
