@@ -4,7 +4,6 @@ import { useMemo, useState } from "react";
 import {
   type Marathon,
   type Plan,
-  HARD,
   STEADY_WPM,
   TYPICAL_HIGH,
   TYPICAL_LOW,
@@ -16,6 +15,7 @@ import {
   schedule,
   toInputTime,
 } from "@/lib/marathons";
+import { ReadingSchedule } from "@/components/ReadingSchedule";
 
 /** `chartOnly` shows just the wall chart for the book's first format (the demo's step 1); the planning form is hidden. */
 export function Planner({ m, chartOnly = false }: { m: Marathon; chartOnly?: boolean }) {
@@ -155,18 +155,6 @@ export function Planner({ m, chartOnly = false }: { m: Marathon; chartOnly?: boo
             >
               Add a break
             </button>
-            <label className="flex items-center gap-2 text-sm font-semibold">
-              Time to finish together
-              <input
-                type="number"
-                min={0}
-                step={5}
-                className="field w-24"
-                value={plan.finishMinutes}
-                onChange={(e) => set({ finishMinutes: Math.max(0, Number(e.target.value) || 0) })}
-              />
-              min
-            </label>
           </div>
         </div>
 
@@ -249,46 +237,8 @@ export function Planner({ m, chartOnly = false }: { m: Marathon; chartOnly?: boo
           })}
         </div>
 
-        <div className={`mt-4 grid gap-6 ${two ? "@4xl:grid-cols-2" : ""} print:block`}>
-          {days.map((d, i) => (
-            <div key={i} className="card overflow-hidden print:mb-6 print:break-inside-avoid print:border-fg">
-              <p className="band px-4 py-2 font-semibold print:text-lg">
-                {d.label} · {fmtTime(d.start, tf)} to {fmtTime(d.end, tf)}
-              </p>
-              <table className="w-full text-left">
-                <thead>
-                  <tr className="text-xs font-semibold tracking-wide text-fg-muted uppercase">
-                    <th className="px-4 pt-2 pb-1">Done by</th>
-                    <th className="pt-2 pb-1">Read</th>
-                  </tr>
-                </thead>
-                <tbody>
-                  {d.rows.map((r, j) =>
-                    r.kind === "chunk" ? (
-                      <tr key={j} className={`border-t border-line ${r.done ? "text-fg-muted line-through" : ""}`}>
-                        <td className="w-32 px-4 py-2 align-top font-semibold whitespace-nowrap tabular-nums print:text-lg">
-                          {r.done ? "Done" : fmtTime(r.end, tf)}
-                        </td>
-                        <td className="py-2 pr-4 print:text-lg">
-                          <span className="serif text-lg print:text-subheading">{r.chunk.label}</span>
-                          {r.chunk.difficulty >= HARD && (
-                            <span className="ml-2 badge">Strong readers</span>
-                          )}
-                        </td>
-                      </tr>
-                    ) : (
-                      <tr key={j} className="border-t border-line bg-page/70">
-                        <td className="px-4 py-2 align-top text-sm whitespace-nowrap tabular-nums text-fg-muted">{fmtTime(r.start, tf)}</td>
-                        <td className="py-2 pr-4 text-sm font-semibold">
-                          {r.kind === "break" ? `${r.label}, ${fmtDuration(r.end - r.start)}` : `Finish together, ${fmtDuration(r.end - r.start)}`}
-                        </td>
-                      </tr>
-                    ),
-                  )}
-                </tbody>
-              </table>
-            </div>
-          ))}
+        <div className="mt-4">
+          <ReadingSchedule days={days} tf={tf} />
         </div>
         {two && (
           <p className="mt-3 text-sm text-fg-muted print:hidden">
