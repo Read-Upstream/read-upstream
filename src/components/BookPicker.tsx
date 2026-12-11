@@ -50,8 +50,11 @@ export function BookPicker({
   forKids,
   value,
   onPick,
+  showTop = true,
 }: {
   forKids: boolean;
+  /** The row of books on the most lists, shown before anything is typed. */
+  showTop?: boolean;
   value: PickedBook | null;
   onPick: (b: PickedBook | null) => void;
 }) {
@@ -122,7 +125,7 @@ export function BookPicker({
             <li key={b.t + b.a}>
               <button
                 type="button"
-                onClick={() => onPick({ title: b.t, author: b.a })}
+                onClick={() => onPick({ title: b.t, author: b.a, cover: coverOf(b) ?? undefined })}
                 className="flex w-full items-center gap-3 px-3 py-2 text-left hover:bg-page"
               >
                 <Cover src={coverOf(b, "S")} title={b.t} author={b.a} className="w-9" />
@@ -175,7 +178,7 @@ export function BookPicker({
             </li>
           )}
         </ul>
-      ) : (
+      ) : showTop && (
         <div className="mt-4">
           <p className="text-sm font-semibold">On the most lists {forKids ? "for kids" : "for grown-ups"}</p>
           <ul className="mt-2 flex gap-3 overflow-x-auto pb-2">
