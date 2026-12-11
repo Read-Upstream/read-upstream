@@ -1,0 +1,69 @@
+{
+ "slug": "undaunted-courage",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Stephen E. Ambrose tells the story of Meriwether Lewis, Thomas Jefferson's secretary and protégé, who led the Lewis and Clark expedition with William Clark from 1804 to 1806 to explore the lands of the Louisiana Purchase to the Pacific, and of Lewis's troubled life and death after his return.",
+ "whyNow": "It is a classic of American history and adventure. A club can talk about exploration, leadership and the cost of the West for the peoples who lived there.",
+ "setting": {
+  "place": "Virginia, the Missouri River and the Pacific Northwest",
+  "time": "1774 to 1809; published 1996"
+ },
+ "themes": [
+  "Exploration",
+  "Leadership",
+  "Friendship",
+  "The West",
+  "Tragedy"
+ ],
+ "kids": {
+  "ages": "Teens from 13",
+  "short": "13 and up",
+  "mode": "A great shared read for a parent and teen.",
+  "notes": [
+   "Lewis's depression and death."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "What part of the journey thrilled you most?",
+    "What did you think of Lewis as a man?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "Why did Lewis and Clark work so well together?",
+    "What role did Sacagawea and York play?",
+    "How does Ambrose treat the Native nations they met?",
+    "Why did Lewis's life end so sadly?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "Where would you explore if you could?",
+    "How do you teach your kids about the West?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "What does undaunted courage look like today?"
+   ]
+  }
+ ],
+ "further": [],
+ "sources": [],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}

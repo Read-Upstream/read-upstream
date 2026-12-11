@@ -1,0 +1,70 @@
+{
+ "slug": "unbroken",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Laura Hillenbrand tells the story of Louis Zamperini, a troubled boy from California who became an Olympic runner at the 1936 Berlin Games, then a bombardier in World War II. After his plane crashed in the Pacific, he survived 47 days on a raft and more than two years of brutal treatment in Japanese prison camps, then struggled after the war until he found faith and forgiveness.",
+ "whyNow": "It is one of the great survival stories of the twentieth century. A club can talk about resilience, cruelty, faith and forgiveness.",
+ "setting": {
+  "place": "Torrance, California, Berlin, the Pacific and Japan",
+  "time": "The 1920s to the 1950s; published 2010"
+ },
+ "themes": [
+  "Resilience",
+  "Survival",
+  "Forgiveness",
+  "Faith",
+  "Cruelty and dignity"
+ ],
+ "kids": {
+  "ages": "Teens from 14",
+  "short": "14 and up",
+  "mode": "A strong read for teens; a young adult edition also exists.",
+  "notes": [
+   "Torture and abuse in prison camps.",
+   "Starvation and death at sea."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "Which part of Louie's ordeal was hardest to read?",
+    "What kept him going?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "How did Louie survive the raft?",
+    "What did the Bird do to him, and why?",
+    "How did Louie find peace after the war?",
+    "Is forgiveness ever impossible?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "Whom have you struggled to forgive?",
+    "How do you help kids build resilience?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "What does 'unbroken' really mean?"
+   ]
+  }
+ ],
+ "further": [],
+ "sources": [],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}

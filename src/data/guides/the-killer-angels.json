@@ -1,0 +1,89 @@
+{
+ "slug": "the-killer-angels",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Michael Shaara's novel retells the battle of Gettysburg in July 1863 over four days, through the eyes of its commanders, including Robert E. Lee, James Longstreet, Joshua Chamberlain and John Buford, from the first clashes to Pickett's Charge.",
+ "whyNow": "It is the most loved novel of the Civil War, and it makes the battle human. A club can talk about duty, leadership and why the men fought.",
+ "setting": {
+  "place": "Gettysburg, Pennsylvania",
+  "time": "June 29 to July 3, 1863; published 1974"
+ },
+ "themes": [
+  "Duty",
+  "Leadership",
+  "Courage",
+  "The Civil War",
+  "Brotherhood"
+ ],
+ "kids": {
+  "ages": "Teens from 13",
+  "short": "13 and up",
+  "mode": "A great book for a teen and parent, before or after visiting Gettysburg.",
+  "notes": [
+   "Battle violence and death."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "Which commander did you find most human?",
+    "Had you visited Gettysburg?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "Why did Lee order Pickett's Charge?",
+    "What makes Chamberlain a hero?",
+    "How does Shaara handle slavery and the causes of the war?",
+    "Why is Longstreet's view so important?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "When have you followed orders you doubted?",
+    "How do you teach your kids about the Civil War?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Who are the killer angels?"
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "The Killer Angels (editions)",
+   "url": "https://openlibrary.org/works/OL82664W",
+   "by": "Open Library"
+  },
+  {
+   "label": "The Killer Angels (facts)",
+   "url": "https://www.wikidata.org/wiki/Q3521472",
+   "by": "Wikidata"
+  }
+ ],
+ "sources": [
+  {
+   "label": "The killer angels; a novel.",
+   "url": "https://babel.hathitrust.org/cgi/pt?id=uc1.32106014536020",
+   "by": "HathiTrust"
+  }
+ ],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ],
+ "awards": [
+  "Pulitzer Prize for Fiction, 1975"
+ ]
+}

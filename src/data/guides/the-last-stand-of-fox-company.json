@@ -1,0 +1,70 @@
+{
+ "slug": "the-last-stand-of-fox-company",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Bob Drury and Tom Clavin tell the story of Fox Company of the 7th Marines, about 240 men who in November and December 1950, during the Korean War, held a hill above the Toktong Pass near the Chosin Reservoir for five days and nights against thousands of Chinese troops in bitter cold, keeping open the road for the trapped Marine divisions.",
+ "whyNow": "It is a gripping account of one of the great stands in Marine history, from a war often forgotten. A club can talk about courage, endurance and leadership.",
+ "setting": {
+  "place": "The Toktong Pass near the Chosin Reservoir, North Korea",
+  "time": "Late 1950; published 2009"
+ },
+ "themes": [
+  "Courage",
+  "Endurance",
+  "Leadership",
+  "Brotherhood",
+  "The Korean War"
+ ],
+ "kids": {
+  "ages": "Teens from 15",
+  "short": "15 and up",
+  "mode": "For older teens who love military history.",
+  "notes": [
+   "Graphic combat and wounds.",
+   "Frostbite and suffering in extreme cold."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "What did you know about the Korean War before?",
+    "Which Marine's story stayed with you?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "How did Fox Company hold out?",
+    "What did Captain Barber's leadership mean to his men?",
+    "Why is Korea called 'the forgotten war'?",
+    "What did the stand achieve?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "Did anyone in your family serve in Korea?",
+    "How do you teach kids about endurance?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "What would you have needed to survive on that hill?"
+   ]
+  }
+ ],
+ "further": [],
+ "sources": [],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}

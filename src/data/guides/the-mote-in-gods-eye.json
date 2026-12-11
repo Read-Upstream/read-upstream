@@ -1,0 +1,69 @@
+{
+ "slug": "the-mote-in-gods-eye",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Larry Niven and Jerry Pournelle's science fiction novel imagines a human empire in the 3000s that makes first contact with an alien species, the Moties, living in an isolated star system. As a naval expedition studies them, the humans slowly uncover the Moties' secret, and must decide what it means for humanity's safety.",
+ "whyNow": "It is classic first-contact science fiction with big ideas about biology, culture and survival. A club that likes sci-fi will find plenty to discuss.",
+ "setting": {
+  "place": "The Empire of Man, and the Mote star system",
+  "time": "Around the year 3000; published 1974"
+ },
+ "themes": [
+  "First contact",
+  "Survival",
+  "Culture",
+  "Duty",
+  "Trust"
+ ],
+ "kids": {
+  "ages": "Teens from 14",
+  "short": "14 and up",
+  "mode": "A good read for a teen who loves science fiction.",
+  "notes": [
+   "Some violence and dated attitudes toward women."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "What did you think of the Moties?",
+    "When did you start to suspect their secret?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "Was the humans' final decision right?",
+    "What does the book say about how biology shapes culture?",
+    "How does the Empire's military culture shape first contact?",
+    "Which parts of the book have aged well or badly?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "How do you approach people very different from you?",
+    "How do you talk with kids about the unknown?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "What would you have done in the admiral's place?"
+   ]
+  }
+ ],
+ "further": [],
+ "sources": [],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}

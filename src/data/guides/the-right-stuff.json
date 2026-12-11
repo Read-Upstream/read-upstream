@@ -1,0 +1,80 @@
+{
+ "slug": "the-right-stuff",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Tom Wolfe tells the story of America's test pilots and the first astronauts of Project Mercury, the 'Mercury Seven', from Chuck Yeager breaking the sound barrier in 1947 through the space race with the Soviets in the early 1960s, and of the hard-to-define quality of courage and nerve he calls 'the right stuff'.",
+ "whyNow": "It is a dazzling, funny piece of journalism about courage and fame. A club can talk about bravery, competition and how heroes are made.",
+ "setting": {
+  "place": "Edwards Air Force Base, Cape Canaveral and Houston",
+  "time": "1947 to 1963; published 1979"
+ },
+ "themes": [
+  "Courage",
+  "Competition",
+  "Fame",
+  "The space race",
+  "Masculinity"
+ ],
+ "kids": {
+  "ages": "Teens from 15",
+  "short": "15 and up",
+  "mode": "A great book for older teens who love flight or space.",
+  "notes": [
+   "Some strong language and crude humor."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "What did you make of Wolfe's style?",
+    "Which pilot or astronaut did you like most?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "What is 'the right stuff'?",
+    "Why does Yeager matter so much to the story?",
+    "How did fame change the astronauts?",
+    "What does the book say about the astronauts' wives?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "Who is the bravest person you know?",
+    "How do you teach kids courage?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Do you have the right stuff?"
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "The Right Stuff (editions)",
+   "url": "https://openlibrary.org/works/OL1925474W",
+   "by": "Open Library"
+  },
+  {
+   "label": "The Right Stuff (facts)",
+   "url": "https://www.wikidata.org/wiki/Q3301814",
+   "by": "Wikidata"
+  }
+ ],
+ "sources": [],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}

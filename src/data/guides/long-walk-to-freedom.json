@@ -1,0 +1,80 @@
+{
+ "slug": "long-walk-to-freedom",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Nelson Mandela tells his own life, from his childhood in a village in the Transkei to his years as a young lawyer and activist against apartheid, his 27 years in prison, most of them on Robben Island, his release in 1990 and his election as South Africa's first Black president in 1994.",
+ "whyNow": "It is one of the great autobiographies of the century. A club can talk about justice, forgiveness, leadership and the long patience of change.",
+ "setting": {
+  "place": "South Africa",
+  "time": "1918 to 1994; published 1994"
+ },
+ "themes": [
+  "Freedom",
+  "Justice",
+  "Forgiveness",
+  "Leadership",
+  "Patience"
+ ],
+ "kids": {
+  "ages": "Teens from 14",
+  "short": "14 and up",
+  "mode": "A great book for a parent and teen, perhaps in parts.",
+  "notes": [
+   "Accounts of violence and prison hardship."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "What part of Mandela's life surprised you?",
+    "How did prison change him?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "How did Mandela avoid bitterness?",
+    "Was he right to turn to armed struggle?",
+    "What made his leadership possible after prison?",
+    "What did his family pay for his cause?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "Whom have you had to forgive?",
+    "How do you teach kids about justice?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "What does freedom mean to you after reading?"
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "Long Walk to Freedom (editions)",
+   "url": "https://openlibrary.org/works/OL1783377W",
+   "by": "Open Library"
+  },
+  {
+   "label": "Long Walk to Freedom (facts)",
+   "url": "https://www.wikidata.org/wiki/Q1199342",
+   "by": "Wikidata"
+  }
+ ],
+ "sources": [],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}

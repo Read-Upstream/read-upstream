@@ -1,0 +1,80 @@
+{
+ "slug": "the-martian",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Astronaut Mark Watney is stranded alone on Mars after a dust storm forces his crew to leave, believing him dead. With limited supplies and no way to call home, he uses botany, engineering and stubborn humor to survive, while NASA and his crew work to bring him back.",
+ "whyNow": "It is a fun, gripping survival story that celebrates science and problem-solving. A family or club can enjoy it and talk about ingenuity and teamwork.",
+ "setting": {
+  "place": "Mars, NASA, and the spaceship Hermes",
+  "time": "The 2030s; published 2011"
+ },
+ "themes": [
+  "Problem-solving",
+  "Survival",
+  "Humor",
+  "Teamwork",
+  "Science"
+ ],
+ "kids": {
+  "ages": "Teens from 13",
+  "short": "13 and up",
+  "mode": "A great book for a teen who loves science; there's a classroom edition with less swearing.",
+  "notes": [
+   "Frequent strong language."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "What was Mark's cleverest fix?",
+    "Did the humor work for you?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "What keeps Mark sane?",
+    "Is it right to risk many lives to save one?",
+    "What does the book say about science?",
+    "How realistic is it?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "When have you solved a problem with what you had?",
+    "How do you build problem-solving in kids?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Would you go to Mars?"
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "The Martian (editions)",
+   "url": "https://openlibrary.org/works/OL17091839W",
+   "by": "Open Library"
+  },
+  {
+   "label": "The Martian (facts)",
+   "url": "https://www.wikidata.org/wiki/Q17111624",
+   "by": "Wikidata"
+  }
+ ],
+ "sources": [],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}

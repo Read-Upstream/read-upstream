@@ -1,0 +1,75 @@
+{
+ "slug": "code-talker",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Joseph Bruchac's novel for young readers follows Ned Begay, a Navajo boy punished at a boarding school for speaking his own language, who joins the Marines in World War II and becomes a code talker, using Navajo to send messages the Japanese could never break, through battles in the Pacific.",
+ "whyNow": "It is a moving, accessible war story that honors a little-known group of heroes. A family can read it together and talk about identity, language and service.",
+ "setting": {
+  "place": "The Navajo Nation, boarding school, and the Pacific islands",
+  "time": "The 1930s to 1945; published 2005"
+ },
+ "themes": [
+  "Identity",
+  "Language",
+  "Service",
+  "Prejudice",
+  "Courage"
+ ],
+ "kids": {
+  "ages": "Alone from 11",
+  "short": "11 and up",
+  "mode": "A good read for a preteen; a parent can read alongside.",
+  "notes": [
+   "War violence, kept for young readers."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "What did you learn about the Navajo code talkers?",
+    "What part of Ned's story moved you most?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "Why was it ironic that Ned's language became a weapon?",
+    "How did Ned keep his identity in two worlds?",
+    "What did the code talkers give their country, and what did they get back?",
+    "How does the book handle the war's violence for young readers?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "What language or tradition does your family hold onto?",
+    "How do you teach kids about Native history?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Why were the code talkers kept secret for so long?"
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "Code Talker (editions)",
+   "url": "https://openlibrary.org/works/OL121184W",
+   "by": "Open Library"
+  }
+ ],
+ "sources": [],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}

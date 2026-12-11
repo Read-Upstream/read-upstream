@@ -1,0 +1,80 @@
+{
+ "slug": "the-deficit-myth",
+ "version": "0.1.0",
+ "updated": "2026-12-11",
+ "summary": "Stephanie Kelton, an economist and a leading voice of Modern Monetary Theory, argues that a country that issues its own currency, like the United States, can't run out of money the way a household can. She says the real limit on government spending is inflation, not deficits, and that this frees government to pay for jobs and public goods.",
+ "whyNow": "It is a provocative challenge to common sense about government debt. A club with a mix of views can argue about it, especially after the inflation of the early 2020s.",
+ "setting": {
+  "place": "The United States",
+  "time": "The present; published 2020"
+ },
+ "themes": [
+  "Government debt",
+  "Money",
+  "Inflation",
+  "Public spending",
+  "Economic ideas"
+ ],
+ "kids": {
+  "ages": "Teens from 16",
+  "short": "16 and up",
+  "mode": "An adult economics book; an older teen interested in economics could try it.",
+  "notes": [
+   "Nothing a parent needs to worry about."
+  ]
+ },
+ "discussion": [
+  {
+   "title": "To open",
+   "questions": [
+    "Did the book change how you think about the national debt?",
+    "Which argument was hardest to accept?"
+   ]
+  },
+  {
+   "title": "The big questions",
+   "questions": [
+    "Is government spending really unlike a household's?",
+    "What did the inflation of 2021 to 2023 do to Kelton's argument?",
+    "What would her ideas mean in practice?",
+    "What do critics of MMT say, and are they right?"
+   ]
+  },
+  {
+   "title": "Closer to home",
+   "questions": [
+    "How do you think about debt in your own household?",
+    "How do you teach kids about money?"
+   ]
+  },
+  {
+   "title": "Last word",
+   "questions": [
+    "Is the deficit a myth?"
+   ]
+  }
+ ],
+ "further": [
+  {
+   "label": "The Deficit Myth (editions)",
+   "url": "https://openlibrary.org/works/OL21164606W",
+   "by": "Open Library"
+  },
+  {
+   "label": "The Deficit Myth (facts)",
+   "url": "https://www.wikidata.org/wiki/Q105688040",
+   "by": "Wikidata"
+  }
+ ],
+ "sources": [],
+ "credits": [
+  "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
+ ],
+ "changelog": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-11",
+   "note": "First draft: summary, why read it now, themes, kids notes and questions for one meeting."
+  }
+ ]
+}
