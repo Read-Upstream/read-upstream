@@ -220,6 +220,12 @@ export function YearStrip({ years, mine, story }: { years: number[]; mine: numbe
       </g>
     );
   };
+  // The year over this book's bar, centred on the bar, but kept inside the chart at either end
+  // (a 2020s book's year used to run off the right edge).
+  const mineLabel = mine < 0 ? `${-mine} BC` : String(mine);
+  const half = mineLabel.length * 3.6; // about half the label's width at 12px bold
+  const cx = myBin === 0 ? bw / 2 : L + (myBin - 1) * bw + bw / 2;
+  const [labelX, labelAnchor]: [number, "start" | "middle" | "end"] = cx + half > W ? [W, "end"] : cx - half < 0 ? [0, "start"] : [cx, "middle"];
   const [s0, s1] = story ?? [null, null];
   const showStory = s0 !== null && s0 >= START - 50;
   return (
@@ -238,7 +244,7 @@ export function YearStrip({ years, mine, story }: { years: number[]; mine: numbe
         {[1800, 1850, 1900, 1950, 2000].map((y) => (
           <text key={y} x={x(y) + bw / 2} y={H + 16} textAnchor="middle" fontSize="11" fill="var(--fg-muted)">{y}</text>
         ))}
-        <text x={x(mine) + bw / 2} y={H - h(bins[myBin]) - 6} textAnchor="middle" fontSize="12" fontWeight={700} fill="var(--fg)">{mine < 0 ? `${-mine} BC` : mine}</text>
+        <text x={labelX} y={H - h(bins[myBin]) - 6} textAnchor={labelAnchor} fontSize="12" fontWeight={700} fill="var(--fg)">{mineLabel}</text>
       </svg>
       <figcaption className="text-xs text-fg-muted">Each bar: books on our lists published in that decade. Highlighted: this book.</figcaption>
     </figure>
