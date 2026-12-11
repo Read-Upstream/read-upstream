@@ -1590,161 +1590,162 @@ import g1586 from "./the-woman-in-white.json";
 import g1587 from "./the-womens-room.json";
 import g1588 from "./the-wonderful-wizard-of-oz.json";
 import g1589 from "./the-worlds-religions.json";
-import g1590 from "./the-year-of-magical-thinking.json";
-import g1591 from "./the-years.json";
-import g1592 from "./the-young-guard.json";
-import g1593 from "./their-eyes-were-watching-god.json";
-import g1594 from "./them.json";
-import g1595 from "./theodore-roosevelt-trilogy.json";
-import g1596 from "./they-were-strong-and-good.json";
-import g1597 from "./thimble-summer.json";
-import g1598 from "./things-fall-apart.json";
-import g1599 from "./this-boys-life.json";
-import g1600 from "./this-is-how-we-do-it.json";
-import g1601 from "./this-is-not-my-hat.json";
-import g1602 from "./this-is-our-house.json";
-import g1603 from "./this-present-darkness.json";
-import g1604 from "./this-time-is-different.json";
-import g1605 from "./thoughts-on-government.json";
-import g1606 from "./through-the-magic-mirror.json";
-import g1607 from "./thunder-boy-jr.json";
-import g1608 from "./thus-spoke-zarathustra.json";
-import g1609 from "./tikki-tikki-tembo.json";
-import g1610 from "./time-of-wonder.json";
-import g1611 from "./tip-of-the-spear.json";
-import g1612 from "./to-all-the-boys-ive-loved-before.json";
-import g1613 from "./to-the-lighthouse.json";
-import g1614 from "./tobacco-road.json";
-import g1615 from "./tolstoy.json";
-import g1616 from "./tom-sawyer.json";
-import g1617 from "./tom-thumb.json";
-import g1618 from "./tomorrow-and-tomorrow-and-tomorrow.json";
-import g1619 from "./tomorrow-ill-be-brave.json";
-import g1620 from "./totto-chan-the-little-girl-at-the-window.json";
-import g1621 from "./train-dreams.json";
-import g1622 from "./treasure-island.json";
-import g1623 from "./tree-of-smoke.json";
-import g1624 from "./tristram-shandy.json";
-import g1625 from "./triumph-of-the-city.json";
-import g1626 from "./tropic-of-cancer.json";
-import g1627 from "./trust.json";
-import g1628 from "./tuck-everlasting.json";
-import g1629 from "./tuesday.json";
-import g1630 from "./tuesdays-with-morrie.json";
-import g1631 from "./twas-the-night-before-christmas.json";
-import g1632 from "./twenty-thousand-leagues-under-the-sea.json";
-import g1633 from "./twilight.json";
-import g1634 from "./two-essays-on-analytical-psychology.json";
-import g1635 from "./two-new-sciences.json";
-import g1636 from "./tyrell.json";
-import g1637 from "./u-s-a.json";
-import g1638 from "./ubik.json";
-import g1639 from "./ultra-processed-people.json";
-import g1640 from "./ulysses.json";
-import g1641 from "./unbroken.json";
-import g1642 from "./uncle-bobbys-wedding.json";
-import g1643 from "./uncle-styopa.json";
-import g1644 from "./uncle-toms-cabin.json";
-import g1645 from "./undaunted-courage.json";
-import g1646 from "./under-pressure.json";
-import g1647 from "./under-the-moon-and-over-the-sea.json";
-import g1648 from "./under-the-net.json";
-import g1649 from "./under-the-volcano.json";
-import g1650 from "./unlocked.json";
-import g1651 from "./up-a-road-slowly.json";
-import g1652 from "./up-from-slavery.json";
-import g1653 from "./utopia.json";
-import g1654 from "./valiant-ambition.json";
-import g1655 from "./valley-of-the-dolls.json";
-import g1656 from "./vanity-fair.json";
-import g1657 from "./varjak-paw.json";
-import g1658 from "./vermeer.json";
-import g1659 from "./veronica.json";
-import g1660 from "./vicky-angel.json";
-import g1661 from "./virgin-soil-upturned.json";
-import g1662 from "./walden.json";
-import g1663 from "./walk-two-moons.json";
-import g1664 from "./war-and-peace.json";
-import g1665 from "./watchers.json";
-import g1666 from "./watchmen.json";
-import g1667 from "./watercress.json";
-import g1668 from "./waterless-mountain.json";
-import g1669 from "./watership-down.json";
-import g1670 from "./ways-to-make-sunshine.json";
-import g1671 from "./wayward-lives-beautiful-experiments.json";
-import g1672 from "./we-are-not-free.json";
-import g1673 from "./we-are-okay.json";
-import g1674 from "./we-are-the-ants.json";
-import g1675 from "./we-are-the-ship.json";
-import g1676 from "./we-are-water-protectors.json";
-import g1677 from "./we-dream-of-space.json";
-import g1678 from "./we-the-animals.json";
-import g1679 from "./we-were-soldiers-once-and-young.json";
-import g1680 from "./weetzie-bat.json";
-import g1681 from "./were-different-were-the-same.json";
-import g1682 from "./were-going-on-a-bear-hunt.json";
-import g1683 from "./werewolf-club-rules.json";
-import g1684 from "./west-with-the-night.json";
-import g1685 from "./what-color-is-your-parachute.json";
-import g1686 from "./what-happened-to-you.json";
-import g1687 from "./what-sound-is-morning.json";
-import g1688 from "./what-to-expect-when-no-ones-expecting.json";
-import g1689 from "./what-to-expect-when-youre-expecting.json";
-import g1690 from "./when-dimple-met-rishi.json";
-import g1691 from "./when-mckinsey-comes-to-town.json";
-import g1692 from "./when-stars-are-scattered.json";
-import g1693 from "./when-the-moon-was-ours.json";
-import g1694 from "./when-the-sea-turned-to-silver.json";
-import g1695 from "./when-we-cease-to-understand-the-world.json";
-import g1696 from "./when-you-reach-me.json";
-import g1697 from "./when-you-trap-a-tiger.json";
-import g1698 from "./where-the-crawdads-sing.json";
-import g1699 from "./where-the-red-fern-grows.json";
-import g1700 from "./where-the-sidewalk-ends.json";
-import g1701 from "./where-the-wild-things-are.json";
-import g1702 from "./whistle-for-willie.json";
-import g1703 from "./white-fang.json";
-import g1704 from "./white-noise.json";
-import g1705 from "./white-snow-bright-snow.json";
-import g1706 from "./white-teeth.json";
-import g1707 from "./who-moved-my-cheese.json";
-import g1708 from "./why-mosquitoes-buzz-in-peoples-ears.json";
-import g1709 from "./why-we-cant-wait.json";
-import g1710 from "./why-we-sleep.json";
-import g1711 from "./wide-sargasso-sea.json";
-import g1712 from "./wild-at-heart.json";
-import g1713 from "./wild-swans.json";
-import g1714 from "./winesburg-ohio.json";
-import g1715 from "./wink.json";
-import g1716 from "./winnie-the-pooh.json";
-import g1717 from "./witches-of-brooklyn.json";
-import g1718 from "./with-the-fire-on-high.json";
-import g1719 from "./with-the-old-breed.json";
-import g1720 from "./woke-a-young-poets-call-to-justice.json";
-import g1721 from "./wolf-hall.json";
-import g1722 from "./wolf-in-the-snow.json";
-import g1723 from "./wolf-totem.json";
-import g1724 from "./women-in-love.json";
-import g1725 from "./wonder.json";
-import g1726 from "./words-with-power.json";
-import g1727 from "./working.json";
-import g1728 from "./would-you-rather.json";
-import g1729 from "./wrath-of-the-khans.json";
-import g1730 from "./wuthering-heights.json";
-import g1731 from "./yertle-the-turtle-and-other-stories.json";
-import g1732 from "./you-can-heal-your-life.json";
-import g1733 from "./you-matter.json";
-import g1734 from "./you-should-see-me-in-a-crown.json";
-import g1735 from "./young-fu-of-the-upper-yangtze.json";
-import g1736 from "./your-brain-on-porn.json";
-import g1737 from "./your-erroneous-zones.json";
-import g1738 from "./your-name-is-a-song.json";
-import g1739 from "./youre-a-bad-man-mr-gum.json";
-import g1740 from "./yuzu-the-pet-vet.json";
-import g1741 from "./zen-and-the-art-of-motorcycle-maintenance.json";
-import g1742 from "./zodiac.json";
-import g1743 from "./zorba-the-greek.json";
-import g1744 from "./zuleika-dobson.json";
+import g1590 from "./the-wright-brothers.json";
+import g1591 from "./the-year-of-magical-thinking.json";
+import g1592 from "./the-years.json";
+import g1593 from "./the-young-guard.json";
+import g1594 from "./their-eyes-were-watching-god.json";
+import g1595 from "./them.json";
+import g1596 from "./theodore-roosevelt-trilogy.json";
+import g1597 from "./they-were-strong-and-good.json";
+import g1598 from "./thimble-summer.json";
+import g1599 from "./things-fall-apart.json";
+import g1600 from "./this-boys-life.json";
+import g1601 from "./this-is-how-we-do-it.json";
+import g1602 from "./this-is-not-my-hat.json";
+import g1603 from "./this-is-our-house.json";
+import g1604 from "./this-present-darkness.json";
+import g1605 from "./this-time-is-different.json";
+import g1606 from "./thoughts-on-government.json";
+import g1607 from "./through-the-magic-mirror.json";
+import g1608 from "./thunder-boy-jr.json";
+import g1609 from "./thus-spoke-zarathustra.json";
+import g1610 from "./tikki-tikki-tembo.json";
+import g1611 from "./time-of-wonder.json";
+import g1612 from "./tip-of-the-spear.json";
+import g1613 from "./to-all-the-boys-ive-loved-before.json";
+import g1614 from "./to-the-lighthouse.json";
+import g1615 from "./tobacco-road.json";
+import g1616 from "./tolstoy.json";
+import g1617 from "./tom-sawyer.json";
+import g1618 from "./tom-thumb.json";
+import g1619 from "./tomorrow-and-tomorrow-and-tomorrow.json";
+import g1620 from "./tomorrow-ill-be-brave.json";
+import g1621 from "./totto-chan-the-little-girl-at-the-window.json";
+import g1622 from "./train-dreams.json";
+import g1623 from "./treasure-island.json";
+import g1624 from "./tree-of-smoke.json";
+import g1625 from "./tristram-shandy.json";
+import g1626 from "./triumph-of-the-city.json";
+import g1627 from "./tropic-of-cancer.json";
+import g1628 from "./trust.json";
+import g1629 from "./tuck-everlasting.json";
+import g1630 from "./tuesday.json";
+import g1631 from "./tuesdays-with-morrie.json";
+import g1632 from "./twas-the-night-before-christmas.json";
+import g1633 from "./twenty-thousand-leagues-under-the-sea.json";
+import g1634 from "./twilight.json";
+import g1635 from "./two-essays-on-analytical-psychology.json";
+import g1636 from "./two-new-sciences.json";
+import g1637 from "./tyrell.json";
+import g1638 from "./u-s-a.json";
+import g1639 from "./ubik.json";
+import g1640 from "./ultra-processed-people.json";
+import g1641 from "./ulysses.json";
+import g1642 from "./unbroken.json";
+import g1643 from "./uncle-bobbys-wedding.json";
+import g1644 from "./uncle-styopa.json";
+import g1645 from "./uncle-toms-cabin.json";
+import g1646 from "./undaunted-courage.json";
+import g1647 from "./under-pressure.json";
+import g1648 from "./under-the-moon-and-over-the-sea.json";
+import g1649 from "./under-the-net.json";
+import g1650 from "./under-the-volcano.json";
+import g1651 from "./unlocked.json";
+import g1652 from "./up-a-road-slowly.json";
+import g1653 from "./up-from-slavery.json";
+import g1654 from "./utopia.json";
+import g1655 from "./valiant-ambition.json";
+import g1656 from "./valley-of-the-dolls.json";
+import g1657 from "./vanity-fair.json";
+import g1658 from "./varjak-paw.json";
+import g1659 from "./vermeer.json";
+import g1660 from "./veronica.json";
+import g1661 from "./vicky-angel.json";
+import g1662 from "./virgin-soil-upturned.json";
+import g1663 from "./walden.json";
+import g1664 from "./walk-two-moons.json";
+import g1665 from "./war-and-peace.json";
+import g1666 from "./watchers.json";
+import g1667 from "./watchmen.json";
+import g1668 from "./watercress.json";
+import g1669 from "./waterless-mountain.json";
+import g1670 from "./watership-down.json";
+import g1671 from "./ways-to-make-sunshine.json";
+import g1672 from "./wayward-lives-beautiful-experiments.json";
+import g1673 from "./we-are-not-free.json";
+import g1674 from "./we-are-okay.json";
+import g1675 from "./we-are-the-ants.json";
+import g1676 from "./we-are-the-ship.json";
+import g1677 from "./we-are-water-protectors.json";
+import g1678 from "./we-dream-of-space.json";
+import g1679 from "./we-the-animals.json";
+import g1680 from "./we-were-soldiers-once-and-young.json";
+import g1681 from "./weetzie-bat.json";
+import g1682 from "./were-different-were-the-same.json";
+import g1683 from "./were-going-on-a-bear-hunt.json";
+import g1684 from "./werewolf-club-rules.json";
+import g1685 from "./west-with-the-night.json";
+import g1686 from "./what-color-is-your-parachute.json";
+import g1687 from "./what-happened-to-you.json";
+import g1688 from "./what-sound-is-morning.json";
+import g1689 from "./what-to-expect-when-no-ones-expecting.json";
+import g1690 from "./what-to-expect-when-youre-expecting.json";
+import g1691 from "./when-dimple-met-rishi.json";
+import g1692 from "./when-mckinsey-comes-to-town.json";
+import g1693 from "./when-stars-are-scattered.json";
+import g1694 from "./when-the-moon-was-ours.json";
+import g1695 from "./when-the-sea-turned-to-silver.json";
+import g1696 from "./when-we-cease-to-understand-the-world.json";
+import g1697 from "./when-you-reach-me.json";
+import g1698 from "./when-you-trap-a-tiger.json";
+import g1699 from "./where-the-crawdads-sing.json";
+import g1700 from "./where-the-red-fern-grows.json";
+import g1701 from "./where-the-sidewalk-ends.json";
+import g1702 from "./where-the-wild-things-are.json";
+import g1703 from "./whistle-for-willie.json";
+import g1704 from "./white-fang.json";
+import g1705 from "./white-noise.json";
+import g1706 from "./white-snow-bright-snow.json";
+import g1707 from "./white-teeth.json";
+import g1708 from "./who-moved-my-cheese.json";
+import g1709 from "./why-mosquitoes-buzz-in-peoples-ears.json";
+import g1710 from "./why-we-cant-wait.json";
+import g1711 from "./why-we-sleep.json";
+import g1712 from "./wide-sargasso-sea.json";
+import g1713 from "./wild-at-heart.json";
+import g1714 from "./wild-swans.json";
+import g1715 from "./winesburg-ohio.json";
+import g1716 from "./wink.json";
+import g1717 from "./winnie-the-pooh.json";
+import g1718 from "./witches-of-brooklyn.json";
+import g1719 from "./with-the-fire-on-high.json";
+import g1720 from "./with-the-old-breed.json";
+import g1721 from "./woke-a-young-poets-call-to-justice.json";
+import g1722 from "./wolf-hall.json";
+import g1723 from "./wolf-in-the-snow.json";
+import g1724 from "./wolf-totem.json";
+import g1725 from "./women-in-love.json";
+import g1726 from "./wonder.json";
+import g1727 from "./words-with-power.json";
+import g1728 from "./working.json";
+import g1729 from "./would-you-rather.json";
+import g1730 from "./wrath-of-the-khans.json";
+import g1731 from "./wuthering-heights.json";
+import g1732 from "./yertle-the-turtle-and-other-stories.json";
+import g1733 from "./you-can-heal-your-life.json";
+import g1734 from "./you-matter.json";
+import g1735 from "./you-should-see-me-in-a-crown.json";
+import g1736 from "./young-fu-of-the-upper-yangtze.json";
+import g1737 from "./your-brain-on-porn.json";
+import g1738 from "./your-erroneous-zones.json";
+import g1739 from "./your-name-is-a-song.json";
+import g1740 from "./youre-a-bad-man-mr-gum.json";
+import g1741 from "./yuzu-the-pet-vet.json";
+import g1742 from "./zen-and-the-art-of-motorcycle-maintenance.json";
+import g1743 from "./zodiac.json";
+import g1744 from "./zorba-the-greek.json";
+import g1745 from "./zuleika-dobson.json";
 
 export const JSON_GUIDES: Record<string, BookGuide> = {
   "10-04": g0 as BookGuide,
@@ -3337,159 +3338,160 @@ export const JSON_GUIDES: Record<string, BookGuide> = {
   "the-womens-room": g1587 as BookGuide,
   "the-wonderful-wizard-of-oz": g1588 as BookGuide,
   "the-worlds-religions": g1589 as BookGuide,
-  "the-year-of-magical-thinking": g1590 as BookGuide,
-  "the-years": g1591 as BookGuide,
-  "the-young-guard": g1592 as BookGuide,
-  "their-eyes-were-watching-god": g1593 as BookGuide,
-  "them": g1594 as BookGuide,
-  "theodore-roosevelt-trilogy": g1595 as BookGuide,
-  "they-were-strong-and-good": g1596 as BookGuide,
-  "thimble-summer": g1597 as BookGuide,
-  "things-fall-apart": g1598 as BookGuide,
-  "this-boys-life": g1599 as BookGuide,
-  "this-is-how-we-do-it": g1600 as BookGuide,
-  "this-is-not-my-hat": g1601 as BookGuide,
-  "this-is-our-house": g1602 as BookGuide,
-  "this-present-darkness": g1603 as BookGuide,
-  "this-time-is-different": g1604 as BookGuide,
-  "thoughts-on-government": g1605 as BookGuide,
-  "through-the-magic-mirror": g1606 as BookGuide,
-  "thunder-boy-jr": g1607 as BookGuide,
-  "thus-spoke-zarathustra": g1608 as BookGuide,
-  "tikki-tikki-tembo": g1609 as BookGuide,
-  "time-of-wonder": g1610 as BookGuide,
-  "tip-of-the-spear": g1611 as BookGuide,
-  "to-all-the-boys-ive-loved-before": g1612 as BookGuide,
-  "to-the-lighthouse": g1613 as BookGuide,
-  "tobacco-road": g1614 as BookGuide,
-  "tolstoy": g1615 as BookGuide,
-  "tom-sawyer": g1616 as BookGuide,
-  "tom-thumb": g1617 as BookGuide,
-  "tomorrow-and-tomorrow-and-tomorrow": g1618 as BookGuide,
-  "tomorrow-ill-be-brave": g1619 as BookGuide,
-  "totto-chan-the-little-girl-at-the-window": g1620 as BookGuide,
-  "train-dreams": g1621 as BookGuide,
-  "treasure-island": g1622 as BookGuide,
-  "tree-of-smoke": g1623 as BookGuide,
-  "tristram-shandy": g1624 as BookGuide,
-  "triumph-of-the-city": g1625 as BookGuide,
-  "tropic-of-cancer": g1626 as BookGuide,
-  "trust": g1627 as BookGuide,
-  "tuck-everlasting": g1628 as BookGuide,
-  "tuesday": g1629 as BookGuide,
-  "tuesdays-with-morrie": g1630 as BookGuide,
-  "twas-the-night-before-christmas": g1631 as BookGuide,
-  "twenty-thousand-leagues-under-the-sea": g1632 as BookGuide,
-  "twilight": g1633 as BookGuide,
-  "two-essays-on-analytical-psychology": g1634 as BookGuide,
-  "two-new-sciences": g1635 as BookGuide,
-  "tyrell": g1636 as BookGuide,
-  "u-s-a": g1637 as BookGuide,
-  "ubik": g1638 as BookGuide,
-  "ultra-processed-people": g1639 as BookGuide,
-  "ulysses": g1640 as BookGuide,
-  "unbroken": g1641 as BookGuide,
-  "uncle-bobbys-wedding": g1642 as BookGuide,
-  "uncle-styopa": g1643 as BookGuide,
-  "uncle-toms-cabin": g1644 as BookGuide,
-  "undaunted-courage": g1645 as BookGuide,
-  "under-pressure": g1646 as BookGuide,
-  "under-the-moon-and-over-the-sea": g1647 as BookGuide,
-  "under-the-net": g1648 as BookGuide,
-  "under-the-volcano": g1649 as BookGuide,
-  "unlocked": g1650 as BookGuide,
-  "up-a-road-slowly": g1651 as BookGuide,
-  "up-from-slavery": g1652 as BookGuide,
-  "utopia": g1653 as BookGuide,
-  "valiant-ambition": g1654 as BookGuide,
-  "valley-of-the-dolls": g1655 as BookGuide,
-  "vanity-fair": g1656 as BookGuide,
-  "varjak-paw": g1657 as BookGuide,
-  "vermeer": g1658 as BookGuide,
-  "veronica": g1659 as BookGuide,
-  "vicky-angel": g1660 as BookGuide,
-  "virgin-soil-upturned": g1661 as BookGuide,
-  "walden": g1662 as BookGuide,
-  "walk-two-moons": g1663 as BookGuide,
-  "war-and-peace": g1664 as BookGuide,
-  "watchers": g1665 as BookGuide,
-  "watchmen": g1666 as BookGuide,
-  "watercress": g1667 as BookGuide,
-  "waterless-mountain": g1668 as BookGuide,
-  "watership-down": g1669 as BookGuide,
-  "ways-to-make-sunshine": g1670 as BookGuide,
-  "wayward-lives-beautiful-experiments": g1671 as BookGuide,
-  "we-are-not-free": g1672 as BookGuide,
-  "we-are-okay": g1673 as BookGuide,
-  "we-are-the-ants": g1674 as BookGuide,
-  "we-are-the-ship": g1675 as BookGuide,
-  "we-are-water-protectors": g1676 as BookGuide,
-  "we-dream-of-space": g1677 as BookGuide,
-  "we-the-animals": g1678 as BookGuide,
-  "we-were-soldiers-once-and-young": g1679 as BookGuide,
-  "weetzie-bat": g1680 as BookGuide,
-  "were-different-were-the-same": g1681 as BookGuide,
-  "were-going-on-a-bear-hunt": g1682 as BookGuide,
-  "werewolf-club-rules": g1683 as BookGuide,
-  "west-with-the-night": g1684 as BookGuide,
-  "what-color-is-your-parachute": g1685 as BookGuide,
-  "what-happened-to-you": g1686 as BookGuide,
-  "what-sound-is-morning": g1687 as BookGuide,
-  "what-to-expect-when-no-ones-expecting": g1688 as BookGuide,
-  "what-to-expect-when-youre-expecting": g1689 as BookGuide,
-  "when-dimple-met-rishi": g1690 as BookGuide,
-  "when-mckinsey-comes-to-town": g1691 as BookGuide,
-  "when-stars-are-scattered": g1692 as BookGuide,
-  "when-the-moon-was-ours": g1693 as BookGuide,
-  "when-the-sea-turned-to-silver": g1694 as BookGuide,
-  "when-we-cease-to-understand-the-world": g1695 as BookGuide,
-  "when-you-reach-me": g1696 as BookGuide,
-  "when-you-trap-a-tiger": g1697 as BookGuide,
-  "where-the-crawdads-sing": g1698 as BookGuide,
-  "where-the-red-fern-grows": g1699 as BookGuide,
-  "where-the-sidewalk-ends": g1700 as BookGuide,
-  "where-the-wild-things-are": g1701 as BookGuide,
-  "whistle-for-willie": g1702 as BookGuide,
-  "white-fang": g1703 as BookGuide,
-  "white-noise": g1704 as BookGuide,
-  "white-snow-bright-snow": g1705 as BookGuide,
-  "white-teeth": g1706 as BookGuide,
-  "who-moved-my-cheese": g1707 as BookGuide,
-  "why-mosquitoes-buzz-in-peoples-ears": g1708 as BookGuide,
-  "why-we-cant-wait": g1709 as BookGuide,
-  "why-we-sleep": g1710 as BookGuide,
-  "wide-sargasso-sea": g1711 as BookGuide,
-  "wild-at-heart": g1712 as BookGuide,
-  "wild-swans": g1713 as BookGuide,
-  "winesburg-ohio": g1714 as BookGuide,
-  "wink": g1715 as BookGuide,
-  "winnie-the-pooh": g1716 as BookGuide,
-  "witches-of-brooklyn": g1717 as BookGuide,
-  "with-the-fire-on-high": g1718 as BookGuide,
-  "with-the-old-breed": g1719 as BookGuide,
-  "woke-a-young-poets-call-to-justice": g1720 as BookGuide,
-  "wolf-hall": g1721 as BookGuide,
-  "wolf-in-the-snow": g1722 as BookGuide,
-  "wolf-totem": g1723 as BookGuide,
-  "women-in-love": g1724 as BookGuide,
-  "wonder": g1725 as BookGuide,
-  "words-with-power": g1726 as BookGuide,
-  "working": g1727 as BookGuide,
-  "would-you-rather": g1728 as BookGuide,
-  "wrath-of-the-khans": g1729 as BookGuide,
-  "wuthering-heights": g1730 as BookGuide,
-  "yertle-the-turtle-and-other-stories": g1731 as BookGuide,
-  "you-can-heal-your-life": g1732 as BookGuide,
-  "you-matter": g1733 as BookGuide,
-  "you-should-see-me-in-a-crown": g1734 as BookGuide,
-  "young-fu-of-the-upper-yangtze": g1735 as BookGuide,
-  "your-brain-on-porn": g1736 as BookGuide,
-  "your-erroneous-zones": g1737 as BookGuide,
-  "your-name-is-a-song": g1738 as BookGuide,
-  "youre-a-bad-man-mr-gum": g1739 as BookGuide,
-  "yuzu-the-pet-vet": g1740 as BookGuide,
-  "zen-and-the-art-of-motorcycle-maintenance": g1741 as BookGuide,
-  "zodiac": g1742 as BookGuide,
-  "zorba-the-greek": g1743 as BookGuide,
-  "zuleika-dobson": g1744 as BookGuide,
+  "the-wright-brothers": g1590 as BookGuide,
+  "the-year-of-magical-thinking": g1591 as BookGuide,
+  "the-years": g1592 as BookGuide,
+  "the-young-guard": g1593 as BookGuide,
+  "their-eyes-were-watching-god": g1594 as BookGuide,
+  "them": g1595 as BookGuide,
+  "theodore-roosevelt-trilogy": g1596 as BookGuide,
+  "they-were-strong-and-good": g1597 as BookGuide,
+  "thimble-summer": g1598 as BookGuide,
+  "things-fall-apart": g1599 as BookGuide,
+  "this-boys-life": g1600 as BookGuide,
+  "this-is-how-we-do-it": g1601 as BookGuide,
+  "this-is-not-my-hat": g1602 as BookGuide,
+  "this-is-our-house": g1603 as BookGuide,
+  "this-present-darkness": g1604 as BookGuide,
+  "this-time-is-different": g1605 as BookGuide,
+  "thoughts-on-government": g1606 as BookGuide,
+  "through-the-magic-mirror": g1607 as BookGuide,
+  "thunder-boy-jr": g1608 as BookGuide,
+  "thus-spoke-zarathustra": g1609 as BookGuide,
+  "tikki-tikki-tembo": g1610 as BookGuide,
+  "time-of-wonder": g1611 as BookGuide,
+  "tip-of-the-spear": g1612 as BookGuide,
+  "to-all-the-boys-ive-loved-before": g1613 as BookGuide,
+  "to-the-lighthouse": g1614 as BookGuide,
+  "tobacco-road": g1615 as BookGuide,
+  "tolstoy": g1616 as BookGuide,
+  "tom-sawyer": g1617 as BookGuide,
+  "tom-thumb": g1618 as BookGuide,
+  "tomorrow-and-tomorrow-and-tomorrow": g1619 as BookGuide,
+  "tomorrow-ill-be-brave": g1620 as BookGuide,
+  "totto-chan-the-little-girl-at-the-window": g1621 as BookGuide,
+  "train-dreams": g1622 as BookGuide,
+  "treasure-island": g1623 as BookGuide,
+  "tree-of-smoke": g1624 as BookGuide,
+  "tristram-shandy": g1625 as BookGuide,
+  "triumph-of-the-city": g1626 as BookGuide,
+  "tropic-of-cancer": g1627 as BookGuide,
+  "trust": g1628 as BookGuide,
+  "tuck-everlasting": g1629 as BookGuide,
+  "tuesday": g1630 as BookGuide,
+  "tuesdays-with-morrie": g1631 as BookGuide,
+  "twas-the-night-before-christmas": g1632 as BookGuide,
+  "twenty-thousand-leagues-under-the-sea": g1633 as BookGuide,
+  "twilight": g1634 as BookGuide,
+  "two-essays-on-analytical-psychology": g1635 as BookGuide,
+  "two-new-sciences": g1636 as BookGuide,
+  "tyrell": g1637 as BookGuide,
+  "u-s-a": g1638 as BookGuide,
+  "ubik": g1639 as BookGuide,
+  "ultra-processed-people": g1640 as BookGuide,
+  "ulysses": g1641 as BookGuide,
+  "unbroken": g1642 as BookGuide,
+  "uncle-bobbys-wedding": g1643 as BookGuide,
+  "uncle-styopa": g1644 as BookGuide,
+  "uncle-toms-cabin": g1645 as BookGuide,
+  "undaunted-courage": g1646 as BookGuide,
+  "under-pressure": g1647 as BookGuide,
+  "under-the-moon-and-over-the-sea": g1648 as BookGuide,
+  "under-the-net": g1649 as BookGuide,
+  "under-the-volcano": g1650 as BookGuide,
+  "unlocked": g1651 as BookGuide,
+  "up-a-road-slowly": g1652 as BookGuide,
+  "up-from-slavery": g1653 as BookGuide,
+  "utopia": g1654 as BookGuide,
+  "valiant-ambition": g1655 as BookGuide,
+  "valley-of-the-dolls": g1656 as BookGuide,
+  "vanity-fair": g1657 as BookGuide,
+  "varjak-paw": g1658 as BookGuide,
+  "vermeer": g1659 as BookGuide,
+  "veronica": g1660 as BookGuide,
+  "vicky-angel": g1661 as BookGuide,
+  "virgin-soil-upturned": g1662 as BookGuide,
+  "walden": g1663 as BookGuide,
+  "walk-two-moons": g1664 as BookGuide,
+  "war-and-peace": g1665 as BookGuide,
+  "watchers": g1666 as BookGuide,
+  "watchmen": g1667 as BookGuide,
+  "watercress": g1668 as BookGuide,
+  "waterless-mountain": g1669 as BookGuide,
+  "watership-down": g1670 as BookGuide,
+  "ways-to-make-sunshine": g1671 as BookGuide,
+  "wayward-lives-beautiful-experiments": g1672 as BookGuide,
+  "we-are-not-free": g1673 as BookGuide,
+  "we-are-okay": g1674 as BookGuide,
+  "we-are-the-ants": g1675 as BookGuide,
+  "we-are-the-ship": g1676 as BookGuide,
+  "we-are-water-protectors": g1677 as BookGuide,
+  "we-dream-of-space": g1678 as BookGuide,
+  "we-the-animals": g1679 as BookGuide,
+  "we-were-soldiers-once-and-young": g1680 as BookGuide,
+  "weetzie-bat": g1681 as BookGuide,
+  "were-different-were-the-same": g1682 as BookGuide,
+  "were-going-on-a-bear-hunt": g1683 as BookGuide,
+  "werewolf-club-rules": g1684 as BookGuide,
+  "west-with-the-night": g1685 as BookGuide,
+  "what-color-is-your-parachute": g1686 as BookGuide,
+  "what-happened-to-you": g1687 as BookGuide,
+  "what-sound-is-morning": g1688 as BookGuide,
+  "what-to-expect-when-no-ones-expecting": g1689 as BookGuide,
+  "what-to-expect-when-youre-expecting": g1690 as BookGuide,
+  "when-dimple-met-rishi": g1691 as BookGuide,
+  "when-mckinsey-comes-to-town": g1692 as BookGuide,
+  "when-stars-are-scattered": g1693 as BookGuide,
+  "when-the-moon-was-ours": g1694 as BookGuide,
+  "when-the-sea-turned-to-silver": g1695 as BookGuide,
+  "when-we-cease-to-understand-the-world": g1696 as BookGuide,
+  "when-you-reach-me": g1697 as BookGuide,
+  "when-you-trap-a-tiger": g1698 as BookGuide,
+  "where-the-crawdads-sing": g1699 as BookGuide,
+  "where-the-red-fern-grows": g1700 as BookGuide,
+  "where-the-sidewalk-ends": g1701 as BookGuide,
+  "where-the-wild-things-are": g1702 as BookGuide,
+  "whistle-for-willie": g1703 as BookGuide,
+  "white-fang": g1704 as BookGuide,
+  "white-noise": g1705 as BookGuide,
+  "white-snow-bright-snow": g1706 as BookGuide,
+  "white-teeth": g1707 as BookGuide,
+  "who-moved-my-cheese": g1708 as BookGuide,
+  "why-mosquitoes-buzz-in-peoples-ears": g1709 as BookGuide,
+  "why-we-cant-wait": g1710 as BookGuide,
+  "why-we-sleep": g1711 as BookGuide,
+  "wide-sargasso-sea": g1712 as BookGuide,
+  "wild-at-heart": g1713 as BookGuide,
+  "wild-swans": g1714 as BookGuide,
+  "winesburg-ohio": g1715 as BookGuide,
+  "wink": g1716 as BookGuide,
+  "winnie-the-pooh": g1717 as BookGuide,
+  "witches-of-brooklyn": g1718 as BookGuide,
+  "with-the-fire-on-high": g1719 as BookGuide,
+  "with-the-old-breed": g1720 as BookGuide,
+  "woke-a-young-poets-call-to-justice": g1721 as BookGuide,
+  "wolf-hall": g1722 as BookGuide,
+  "wolf-in-the-snow": g1723 as BookGuide,
+  "wolf-totem": g1724 as BookGuide,
+  "women-in-love": g1725 as BookGuide,
+  "wonder": g1726 as BookGuide,
+  "words-with-power": g1727 as BookGuide,
+  "working": g1728 as BookGuide,
+  "would-you-rather": g1729 as BookGuide,
+  "wrath-of-the-khans": g1730 as BookGuide,
+  "wuthering-heights": g1731 as BookGuide,
+  "yertle-the-turtle-and-other-stories": g1732 as BookGuide,
+  "you-can-heal-your-life": g1733 as BookGuide,
+  "you-matter": g1734 as BookGuide,
+  "you-should-see-me-in-a-crown": g1735 as BookGuide,
+  "young-fu-of-the-upper-yangtze": g1736 as BookGuide,
+  "your-brain-on-porn": g1737 as BookGuide,
+  "your-erroneous-zones": g1738 as BookGuide,
+  "your-name-is-a-song": g1739 as BookGuide,
+  "youre-a-bad-man-mr-gum": g1740 as BookGuide,
+  "yuzu-the-pet-vet": g1741 as BookGuide,
+  "zen-and-the-art-of-motorcycle-maintenance": g1742 as BookGuide,
+  "zodiac": g1743 as BookGuide,
+  "zorba-the-greek": g1744 as BookGuide,
+  "zuleika-dobson": g1745 as BookGuide,
 };

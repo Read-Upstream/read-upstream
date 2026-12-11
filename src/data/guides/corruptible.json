@@ -55,7 +55,13 @@
   }
  ],
  "further": [],
- "sources": [],
+ "sources": [
+  {
+   "label": "Corruptible",
+   "url": "https://www.simonandschuster.com/books/Corruptible/Brian-Klaas/9781982154110",
+   "by": "Simon & Schuster"
+  }
+ ],
  "credits": [
   "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
  ],

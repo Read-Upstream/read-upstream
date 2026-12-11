@@ -55,7 +55,13 @@
   }
  ],
  "further": [],
- "sources": [],
+ "sources": [
+  {
+   "label": "Marco Polo: From Venice to Xanadu",
+   "url": "https://www.penguinrandomhouse.com/books/12480/marco-polo-by-laurence-bergreen/",
+   "by": "Penguin Random House"
+  }
+ ],
  "credits": [
   "Written for Read Upstream from what is widely known about the book. Spot a mistake? Suggest a change."
  ],
